@@ -13,1053 +13,1543 @@
       "id": "01",
       "word": "a roll of",
       "chinese": "一卷",
-      "ipa": "ə ˈroʊl əv",
+      "ipa": "/əˈroʊləv/",
       "image": "vocab/measure-words/01.webp",
       "analysis": {
-        "sense": "One rolled-up length of something flexible, such as paper, tape, or film.",
-        "definition": "A measure phrase for things wound into a cylinder: a roll of paper towels, tape, toilet paper, or film.",
-        "examples": [
-          "We need a new roll of paper towels.",
-          "He bought a roll of tape to fix the box."
-        ],
-        "forms": [
-          "two rolls of"
-        ],
-        "wordFamily": [
-          {
-            "word": "roll",
-            "pos": "noun",
-            "chinese": "卷；面包卷"
-          },
-          {
-            "word": "roll",
-            "pos": "verb",
-            "chinese": "滚动；卷起"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a loaf of"
-        ],
-        "history": "roll 源自拉丁语 rotulus（小轮子、卷轴），卷起来的东西像小轮子，量词义由此而来。",
-        "mnemonic": "roll 是卷：纸巾、胶带卷成筒，就是 a roll of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a roll of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物、家居语境高频；美国超市 paper towels 按 roll 计价。"
-        },
+        "translation": "一卷",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市 a roll of paper towels 是日常说法。",
+          "explanation": "Yes — 'a roll of' is the everyday American measure phrase for anything wound into a cylinder: paper towels, toilet paper, tape, foil, wrapping paper, film, or coins.",
           "evidence": [
-            "美国超市纸巾按 roll 卖",
-            "a roll of tape 是美国五金店日常说法"
+            "US store shelves and packaging count by the roll: 'paper towels, 6 double rolls'.",
+            "Banks hand out 'a roll of quarters' — coins wrapped in a paper tube.",
+            "Used the same way in British English; nothing regional about it."
           ]
         },
+        "terms": [
+          {
+            "term": "a roll of",
+            "chinese": "一卷",
+            "ipa": "/ə ˈroʊl əv/",
+            "originalMeaning": "A quantity of flexible material wound around itself or a core into a cylinder, counted as one unit; neutral, everyday register.",
+            "synonyms": [
+              "a spool of",
+              "a reel of",
+              "a coil of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you grab a roll of paper towels from the garage? We're out.",
+              "I used an entire roll of tape wrapping the moving boxes."
+            ],
+            "historicalEvolution": "'Roll' comes from Old French 'rolle' (a rolled document), from Latin 'rotulus', a diminutive of 'rota' (wheel). It first meant a scroll of parchment in Middle English, then any material wound into a cylinder."
+          },
+          {
+            "term": "a roll of toilet paper",
+            "chinese": "一卷卫生纸",
+            "ipa": "/ə ˈroʊl əv ˈtɔɪlət ˌpeɪpɚ/",
+            "originalMeaning": "One cylinder of bathroom tissue; Americans also say 'a roll of TP' casually, and the paper itself is 'toilet paper', not 'toilet roll'.",
+            "synonyms": [
+              "a roll of TP",
+              "a roll of bathroom tissue"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's an extra roll of toilet paper under the sink.",
+              "The kids toilet-papered the tree with a whole roll of toilet paper on Halloween."
+            ],
+            "historicalEvolution": "Perforated toilet paper on a roll was patented and marketed in the US in the late 1800s. 'Toilet roll' became the usual British name, while Americans kept 'toilet paper'."
+          },
+          {
+            "term": "a roll of film",
+            "chinese": "一卷胶卷",
+            "ipa": "/ə ˈroʊl əv ˈfɪlm/",
+            "originalMeaning": "One spool of photographic film for a camera, typically 24 or 36 exposures; now associated with film photography as a hobby.",
+            "synonyms": [
+              "a film roll",
+              "a reel of film"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She shot a whole roll of film at the wedding with her dad's old camera.",
+              "Getting a roll of film developed now costs around fifteen dollars."
+            ],
+            "historicalEvolution": "Kodak popularized roll film in the late 1880s, replacing glass plates. The phrase faded with digital cameras and came back with the film-photography revival of the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈroʊl əv",
-          "fastIpa": "ə ˈroʊl əv",
-          "notes": "重音落在 roll 上，a 和 of 都弱读：ə ROHL əv；of 别读成重读的『欧夫』。"
+          "slowIpa": "/ə ˈroʊl əv/",
+          "fastIpa": "/əˈroʊləv/",
+          "carefulSpeakerGuide": "Three syllables: uh-ROLL-uv. Stress only 'roll', with the gliding 'oh' vowel /oʊ/ and a dark l; 'a' and 'of' are weak schwas.",
+          "fastSpeechFeatures": [
+            "The dark l of 'roll' links straight into 'of': ROH-luv.",
+            "'Of' reduces to /əv/, and before a consonant often to just /ə/: 'a roll a tape'."
+          ],
+          "intonationAndChunking": "In 'a roll of PAper towels' the phrase is one chunk; 'roll' gets a secondary beat and the main stress falls on the noun that follows.",
+          "keyDifference": "Keep the American l dark and fully pronounced at the end of 'roll'; do not drop it or turn the vowel into a flat 'o'."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标，of 弱读为 əv。a roll of 用于卷状物，面包的一条用 a loaf of。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a roll of",
+              "explanation": "Turns an uncountable or bulk noun into countable units: 'a roll of tape', 'two rolls of tape'. Pluralize 'roll', not the following noun when it is uncountable. The verb usually agrees with 'roll': 'A roll of quarters is ten dollars.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person in a sunny kitchen pulls a single roll of paper towels from a large plastic multipack on the counter, with a roll of packing tape and a roll of foil beside it; medium close-up, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈroʊləv/"
       }
     },
     {
       "id": "02",
       "word": "a loaf of",
       "chinese": "一条",
-      "ipa": "ə ˈloʊf əv",
+      "ipa": "/əˈloʊfəv/",
       "image": "vocab/measure-words/02.webp",
       "analysis": {
-        "sense": "One whole baked unit of bread, before it is sliced.",
-        "definition": "A measure phrase for a whole unsliced bread: a loaf of bread, a loaf of banana bread.",
-        "examples": [
-          "She bought a loaf of whole wheat bread.",
-          "We finished a loaf of bread in two days."
-        ],
-        "forms": [
-          "two loaves of"
-        ],
-        "wordFamily": [
-          {
-            "word": "loaf",
-            "pos": "noun",
-            "chinese": "一条面包"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a slice of",
-          "a roll of"
-        ],
-        "history": "loaf 源自古英语 hlāf（面包），是英语里最古老的食物词之一，lord 和 lady 的词源都与『面包』有关。",
-        "mnemonic": "loaf 是整条面包：没切片的一整条就是 a loaf of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a loaf of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "买面包、烘焙语境高频；美国超市面包按 loaf 卖。"
-        },
+        "translation": "一条；一个",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市 a loaf of bread 是日常说法。",
+          "explanation": "Yes — 'a loaf of' is the standard American way to count whole breads, and also meatloaf-style or quick breads like banana bread.",
           "evidence": [
-            "美国超市面包区按 loaf 计价",
-            "banana loaf 是美国咖啡店常见糕点"
+            "Grocery store bakeries and labels say 'a loaf of sourdough' or 'sandwich loaf'.",
+            "Americans say 'a loaf of banana bread' for sweet quick breads baked in a loaf pan.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a loaf of",
+            "chinese": "一条；一个（面包）",
+            "ipa": "/ə ˈloʊf əv/",
+            "originalMeaning": "One whole baked mass of bread, shaped and baked in one piece and usually sliced later; also any food baked in a loaf shape.",
+            "synonyms": [
+              "a whole loaf of",
+              "a boule of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Pick up a loaf of sourdough on your way home, would you?",
+              "My neighbor dropped off a loaf of banana bread to welcome us."
+            ],
+            "historicalEvolution": "From Old English 'hlāf' (bread, loaf), a word shared with Gothic and Old Norse. 'Lord' itself comes from 'hlāfweard', literally 'loaf-keeper'."
+          },
+          {
+            "term": "a loaf of bread",
+            "chinese": "一条面包",
+            "ipa": "/ə ˈloʊf əv ˈbrɛd/",
+            "originalMeaning": "One whole bread as bought or baked; the default pairing, often in everyday shopping lists ('milk, eggs, and a loaf of bread').",
+            "synonyms": [
+              "a whole loaf",
+              "a sandwich loaf"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We ran to the store for a loaf of bread and a gallon of milk before the snowstorm.",
+              "A loaf of bread at the farmers market costs eight dollars now."
+            ],
+            "historicalEvolution": "The pairing goes back to Old English, when 'hlāf' alone meant bread. Once 'bread' took over as the general word, 'loaf' narrowed to the counted unit."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈloʊf əv",
-          "fastIpa": "ə ˈloʊf əv",
-          "notes": "重音落在 loaf 上，双元音 /oʊ/；复数 loaves 的 f 变 v，读音也跟着变。"
+          "slowIpa": "/ə ˈloʊf əv/",
+          "fastIpa": "/əˈloʊfəv/",
+          "carefulSpeakerGuide": "uh-LOAF-uv. Stress 'loaf' with the diphthong /oʊ/ and a clear final f. The plural is 'loaves' with a voiced v: LOHVZ.",
+          "fastSpeechFeatures": [
+            "The f links into 'of': loh-fuv.",
+            "Before a consonant 'of' can shrink to /ə/: 'a loaf a bread' /əˈloʊfəˈbrɛd/."
+          ],
+          "intonationAndChunking": "'a loaf of BREAD' — one chunk with the main stress on the noun after 'of'.",
+          "keyDifference": "Say the plural 'loaves' /loʊvz/ with v, not 'loafs', and keep /oʊ/ a glide rather than a flat 'o'."
         },
-        "usageNotes": "海报标音方向接近，本卡按美式重标，of 弱读为 əv。a loaf of 是整条，切下的一片用 a slice of；复数是 loaves 不是 loafs。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Irregular plural",
+              "excerpt": "loaf",
+              "explanation": "Plural 'loaves' (f → v + es), like 'knife/knives' and 'leaf/leaves': 'two loaves of bread'. 'Loafs' exists only as the verb 'loaf' (to laze around): 'He loafs around all weekend.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a baker in a small neighborhood bakery sets a freshly baked, crusty loaf of bread into a paper bag for a smiling customer, other loaves cooling on a wooden rack behind; medium shot, warm natural light from the shop window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈloʊfəv/"
       }
     },
     {
       "id": "03",
       "word": "a bar of",
       "chinese": "一块",
-      "ipa": "ə ˈbɑr əv",
+      "ipa": "/əˈbɑrəv/",
       "image": "vocab/measure-words/03.webp",
       "analysis": {
-        "sense": "One solid rectangular block of something, such as soap or chocolate.",
-        "definition": "A measure phrase for solid blocks molded in a bar shape: a bar of soap, a bar of chocolate, a bar of gold.",
-        "examples": [
-          "There is a new bar of soap by the sink.",
-          "He ate a whole bar of chocolate."
-        ],
-        "forms": [
-          "two bars of"
-        ],
-        "wordFamily": [
-          {
-            "word": "bar",
-            "pos": "noun",
-            "chinese": "条；块；酒吧"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "bar 源自古法语 barre（横杆），长条形的块状物像横杆，量词义由此而来。",
-        "mnemonic": "bar 是长条块：肥皂、巧克力压成长条，就是 a bar of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a bar of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物、家居语境高频；美国酒店 bar soap 是固定说法。"
-        },
+        "translation": "一块；一条",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国酒店和超市 bar of soap 是日常说法。",
+          "explanation": "Yes — Americans count soap, chocolate, and gold by 'a bar of'; for chocolate they also simply say 'a chocolate bar' or 'a candy bar'.",
           "evidence": [
-            "美国酒店浴室标配 a bar of soap",
-            "巧克力在美国按 bar 卖，如 candy bar"
+            "'A bar of soap' is the everyday term, contrasted with 'liquid soap' or 'body wash'.",
+            "'Candy bar' is distinctly American for a packaged chocolate snack; British English says 'chocolate bar'.",
+            "Also in finance and news: 'a bar of gold', 'gold bars'."
           ]
         },
+        "terms": [
+          {
+            "term": "a bar of",
+            "chinese": "一块；一条",
+            "ipa": "/ə ˈbɑr əv/",
+            "originalMeaning": "One solid, roughly rectangular block of a substance molded to that shape, such as soap, chocolate, or metal.",
+            "synonyms": [
+              "a block of",
+              "a cake of",
+              "a slab of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The hotel left a little bar of soap wrapped in paper by the sink.",
+              "I keep a bar of dark chocolate in my desk for emergencies."
+            ],
+            "historicalEvolution": "From Old French 'barre', from Vulgar Latin 'barra', of uncertain origin. It first meant a long rod or rail used as a barrier, then any solid rectangular block, like a bar of soap or metal."
+          },
+          {
+            "term": "candy bar",
+            "chinese": "巧克力棒；糖果棒",
+            "ipa": "/ˈkændi ˌbɑr/",
+            "originalMeaning": "A packaged, single-serving bar of chocolate or chocolate-covered filling sold as a snack; the usual American word, where British English says 'chocolate bar'.",
+            "synonyms": [
+              "chocolate bar",
+              "candy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He grabbed a candy bar from the vending machine between classes.",
+              "The checkout lane is lined with candy bars and gum."
+            ],
+            "historicalEvolution": "Mass-produced candy bars spread in the US in the early 1900s and especially after World War I. 'Candy' itself is the American word for sweets in general."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈbɑr əv",
-          "fastIpa": "ə ˈbɑr əv",
-          "notes": "重音落在 bar 上，元音带 r 色彩 /ɑr/；a 和 of 弱读。"
+          "slowIpa": "/ə ˈbɑr əv/",
+          "fastIpa": "/əˈbɑrəv/",
+          "carefulSpeakerGuide": "uh-BAR-uv. Stress 'bar' with an open 'ah' vowel and a strong American r; the r links directly into 'of'.",
+          "fastSpeechFeatures": [
+            "The r of 'bar' links into 'of': BAH-ruv.",
+            "'Of' weakens to /ə/ before a consonant: 'a bar a soap'."
+          ],
+          "intonationAndChunking": "'a bar of SOAP' — one chunk with the main stress on the noun after 'of'.",
+          "keyDifference": "Pronounce the r: American 'bar' is /bɑr/, not a long British /bɑː/ without r."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标，of 弱读为 əv。a bar of 用于长条块状物，奶酪、蛋糕的一块常用 a piece of。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a bar of",
+              "explanation": "Counts mass nouns: 'a bar of soap', 'three bars of chocolate'. Pluralize 'bar' only. With soap, Americans also use 'bar soap' as a compound noun meaning the solid kind: 'Do you prefer bar soap or body wash?'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a person's hands at a bathroom sink unwrapping a new bar of soap, a half-unwrapped bar of dark chocolate on a nearby shelf; shallow depth of field, soft daylight from a frosted window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈbɑrəv/"
       }
     },
     {
       "id": "04",
       "word": "a bottle of",
       "chinese": "一瓶",
-      "ipa": "ə ˈbɑtəl əv",
+      "ipa": "/əˈbɑɾl̩əv/",
       "image": "vocab/measure-words/04.webp",
       "analysis": {
-        "sense": "One bottle as a container measure for liquids.",
-        "definition": "A measure phrase counting liquids by the bottle: a bottle of water, wine, or sauce.",
-        "examples": [
-          "Please bring a bottle of water for the hike.",
-          "We opened a bottle of wine at dinner."
-        ],
-        "forms": [
-          "two bottles of"
-        ],
-        "wordFamily": [
-          {
-            "word": "bottle",
-            "pos": "noun",
-            "chinese": "瓶子"
-          },
-          {
-            "word": "bottled",
-            "pos": "adjective",
-            "chinese": "瓶装的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a can of",
-          "a jar of"
-        ],
-        "history": "bottle 源自拉丁语 butticula（小酒桶），经法语进入英语，指装液体的窄口容器。",
-        "mnemonic": "bottle 是瓶子：按瓶数的液体就是 a bottle of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a bottle of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐饮、购物语境最高频的量词之一。"
-        },
+        "translation": "一瓶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐厅 a bottle of water 是日常点单说法。",
+          "explanation": "Yes — 'a bottle of' is the normal American measure for drinks and condiments sold in bottles: water, wine, soda, ketchup, shampoo.",
           "evidence": [
-            "美国餐厅点水常说 a bottle of water",
-            "bottled water 瓶装水在美国超市成箱卖"
+            "Restaurants offer wine 'by the glass or by the bottle'.",
+            "Americans say 'a bottle of water' or simply 'a water bottle' for the container.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a bottle of",
+            "chinese": "一瓶",
+            "ipa": "/ə ˈbɑtl̩ əv/",
+            "originalMeaning": "The amount a bottle holds, usually a liquid; used to count drinks, sauces, and toiletries sold in glass or plastic bottles.",
+            "synonyms": [
+              "a bottleful of",
+              "a jug of",
+              "a flask of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We brought a bottle of wine to their dinner party.",
+              "Grab me a bottle of water from the cooler, please."
+            ],
+            "historicalEvolution": "From Old French 'bouteille', from Medieval Latin 'butticula', a diminutive of 'buttis' (cask). It entered English in the 1300s for leather or glass containers."
+          },
+          {
+            "term": "split a bottle of wine",
+            "chinese": "合喝一瓶葡萄酒",
+            "ipa": "/ˈsplɪt ə ˈbɑtl̩ əv ˈwaɪn/",
+            "originalMeaning": "To share one bottle of wine between two or more people, especially at a meal; a very common American phrasing.",
+            "synonyms": [
+              "share a bottle of wine",
+              "go halves on a bottle"
+            ],
+            "antonyms": [
+              "order by the glass"
+            ],
+            "examples": [
+              "We split a bottle of wine and talked until the restaurant closed.",
+              "Want to split a bottle of red instead of ordering glasses?"
+            ],
+            "historicalEvolution": "'Split' meaning to share something between people dates from the 1800s; pairing it with a bottle or a check became common in twentieth-century American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈbɑtəl əv",
-          "fastIpa": "ə ˈbɑtəl əv",
-          "notes": "重音落在 bottle 第一音节，词尾是弱读 /təl/；of 弱读为 əv。"
+          "slowIpa": "/ə ˈbɑ.tl̩ əv/",
+          "fastIpa": "/əˈbɑɾl̩əv/",
+          "carefulSpeakerGuide": "uh-BAH-dl-uv. Stress the first syllable of 'bottle' with an open 'ah'. The second syllable has no real vowel: it is a syllabic l after t.",
+          "fastSpeechFeatures": [
+            "The t of 'bottle' becomes a quick flap, so it sounds like 'bah-dl'.",
+            "Syllabic dark l links into 'of': BAH-dl-uv."
+          ],
+          "intonationAndChunking": "'a bottle of WAter' — one chunk; 'bot-' takes a secondary beat, the main stress is the noun after 'of'.",
+          "keyDifference": "Do not add a vowel between t and l ('bot-tuh-lo'); go straight from a flapped t into a dark syllabic l."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标 ˈbɑtəl，of 弱读为 əv。玻璃瓶用 bottle，金属罐用 can，广口瓶用 jar。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a bottle of",
+              "explanation": "'A bottle of water' means the contents; 'a water bottle' means the container itself, often reusable. Plural: 'two bottles of wine'. The verb usually agrees with 'bottle': 'A bottle of wine costs twenty dollars.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends at a candlelit restaurant table as a server pours from a bottle of red wine into their glasses; medium shot, warm low ambient lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈbɑɾl̩əv/"
       }
     },
     {
       "id": "05",
       "word": "a cup of",
       "chinese": "一杯",
-      "ipa": "ə ˈkʌp əv",
+      "ipa": "/əˈkʌpə/",
       "image": "vocab/measure-words/05.webp",
       "analysis": {
-        "sense": "One cup as a measure, for drinks or for cooking ingredients.",
-        "definition": "A measure phrase for a cupful: a cup of coffee, or in recipes about 237 milliliters of flour, sugar, or milk (often rounded to 240 on labels).",
-        "examples": [
-          "Would you like a cup of coffee?",
-          "Add a cup of flour to the bowl."
-        ],
-        "forms": [
-          "two cups of"
-        ],
-        "wordFamily": [
-          {
-            "word": "cup",
-            "pos": "noun",
-            "chinese": "杯子"
-          },
-          {
-            "word": "cupful",
-            "pos": "noun",
-            "chinese": "一杯的量"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a glass of",
-          "a mug of"
-        ],
-        "history": "cup 源自拉丁语 cupa（桶），经古英语进入日常；美国食谱里一杯约 237 毫升，食品标签上常取整标 240 毫升，是标准量具单位。",
-        "mnemonic": "cup 是杯子：喝的一杯、食谱里约 237 毫升的一杯，都是 a cup of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a cup of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐饮和烘焙双高频；美国食谱不用克重，cup 是核心量具。"
-        },
+        "translation": "一杯；一量杯",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国食谱 a cup of flour 是标准计量。",
+          "status": "american",
+          "explanation": "Yes — 'a cup of' is everyday American English for hot drinks, and in American recipes 'cup' is a standard unit of volume (about 240 milliliters), which most other countries measure by weight instead.",
           "evidence": [
-            "美国食谱以 cup 为基本量具单位",
-            "咖啡店 a cup of coffee 是日常点单"
+            "US recipes list ingredients in cups: '2 cups of flour, 1 cup of sugar'.",
+            "Americans use measuring cups at home; British and European recipes usually weigh in grams.",
+            "'A cup of coffee' and 'a cup of tea' are shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a cup of",
+            "chinese": "一杯；一量杯",
+            "ipa": "/ə ˈkʌp əv/",
+            "originalMeaning": "The amount a cup holds, usually a hot drink; in American cooking, also a fixed unit of eight US fluid ounces (about 237 milliliters).",
+            "synonyms": [
+              "a mug of",
+              "a cupful of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I can't function until I've had a cup of coffee.",
+              "The recipe calls for a cup of flour and half a cup of milk."
+            ],
+            "historicalEvolution": "From Old English 'cuppe', from Late Latin 'cuppa' (drinking vessel). The cup as a standardized cooking measure became common in American cookbooks in the late 1800s, notably through Fannie Farmer's recipes."
+          },
+          {
+            "term": "not my cup of tea",
+            "chinese": "不合我的口味；不是我喜欢的",
+            "ipa": "/ˌnɑt maɪ ˈkʌp əv ˈti/",
+            "originalMeaning": "Something you do not particularly like or enjoy; a polite, mild way to express a preference. Literally, not the tea you would choose.",
+            "synonyms": [
+              "not my thing",
+              "not for me",
+              "not my style"
+            ],
+            "antonyms": [
+              "right up my alley",
+              "my kind of thing"
+            ],
+            "examples": [
+              "Horror movies just aren't my cup of tea.",
+              "Camping is fun for some people, but it's not really my cup of tea."
+            ],
+            "historicalEvolution": "Originally British: 'my cup of tea' meant something one liked, attested from the early 1900s. The negative form spread in the 1930s and is now common in American speech too."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈkʌp əv",
-          "fastIpa": "ə ˈkʌp əv",
-          "notes": "重音落在 cup 上，元音短促 /ʌ/；of 弱读为 əv。"
+          "slowIpa": "/ə ˈkʌp əv/",
+          "fastIpa": "/əˈkʌpə/",
+          "carefulSpeakerGuide": "uh-CUP-uv. Stress 'cup' with the short, relaxed vowel /ʌ/ (like 'up'); 'a' and 'of' are schwas.",
+          "fastSpeechFeatures": [
+            "Before a consonant, 'of' loses its v: 'a cup of coffee' sounds like 'a cuppa coffee' /əˈkʌpəˈkɑfi/.",
+            "The p is released into the following vowel, not held."
+          ],
+          "intonationAndChunking": "'a cup of COFfee' — one chunk with the main stress on the drink, falling at the end.",
+          "keyDifference": "Use the short /ʌ/ of 'cup', not the 'ah' of 'cop' or the 'oo' of 'coop'."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标，of 弱读为 əv。⚠️ cup 本身在《常用餐具》里是『杯子』，这里 a cup of 是量词『一杯』，同词不同义；热饮用 cup，冷饮玻璃杯用 glass。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a cup of",
+              "explanation": "Counts drinks and measures ingredients: 'two cups of coffee', 'three cups of flour'. Fractions are common in recipes: 'half a cup of sugar', 'a cup and a half of milk'. Compare 'a coffee cup' (the container) with 'a cup of coffee' (the contents)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home baker levels flour in a metal measuring cup over a mixing bowl while a steaming cup of coffee sits nearby on the kitchen counter; medium close-up, bright natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈkʌpə/"
       }
     },
     {
       "id": "06",
       "word": "a glass of",
       "chinese": "一玻璃杯",
-      "ipa": "ə ˈɡlæs əv",
+      "ipa": "/əˈɡlæsəv/",
       "image": "vocab/measure-words/06.webp",
       "analysis": {
-        "sense": "One drinking glass as a measure for cold drinks.",
-        "definition": "A measure phrase for cold drinks served in a glass: a glass of water, milk, or juice.",
-        "examples": [
-          "She drank a glass of water after her run.",
-          "He poured a glass of orange juice."
-        ],
-        "forms": [
-          "two glasses of"
-        ],
-        "wordFamily": [
-          {
-            "word": "glass",
-            "pos": "noun",
-            "chinese": "玻璃；玻璃杯"
-          },
-          {
-            "word": "glassy",
-            "pos": "adjective",
-            "chinese": "玻璃般的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a cup of"
-        ],
-        "history": "glass 源自古英语 glæs（玻璃），容器借材料得名；冷饮用玻璃杯装，量词随之固定。",
-        "mnemonic": "glass 是玻璃杯：冷水、牛奶、果汁按玻璃杯数，就是 a glass of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a glass of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐饮语境高频；美国餐厅 a glass of water 是默认上桌的。"
-        },
+        "translation": "一杯；一玻璃杯",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐厅入座先上 a glass of water。",
+          "explanation": "Yes — Americans use 'a glass of' for drinks served in a glass, mainly cold drinks and wine: 'a glass of water, milk, juice, wine'. Hot drinks take 'a cup of' or 'a mug of' instead.",
           "evidence": [
-            "美国餐厅默认给每位客人 a glass of water",
-            "a glass of milk 是美式早餐常见搭配"
+            "Restaurant menus price wine 'by the glass'.",
+            "Parents say 'drink a glass of milk', never 'a cup of milk' at the table, though 'cup' is the recipe measure.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a glass of",
+            "chinese": "一杯（玻璃杯装）",
+            "ipa": "/ə ˈɡlæs əv/",
+            "originalMeaning": "The amount a drinking glass holds; used for cold drinks, wine, and beer served in a glass rather than a mug or cup.",
+            "synonyms": [
+              "a glassful of",
+              "a tumbler of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could I just get a glass of water while I look at the menu?",
+              "She unwinds with a glass of wine after the kids go to bed."
+            ],
+            "historicalEvolution": "Old English 'glæs' meant the material. By the 1300s it also named a drinking vessel made of glass, and 'a glass of' became a measure for its contents."
+          },
+          {
+            "term": "a glass of wine",
+            "chinese": "一杯葡萄酒",
+            "ipa": "/ə ˈɡlæs əv ˈwaɪn/",
+            "originalMeaning": "One serving of wine, usually about five ounces in the US; standard on menus as wine 'by the glass'.",
+            "synonyms": [
+              "a pour of wine",
+              "a glass of red",
+              "a glass of white"
+            ],
+            "antonyms": [
+              "a bottle of wine"
+            ],
+            "examples": [
+              "I'll have a glass of the house red, please.",
+              "One glass of wine is my limit on a work night."
+            ],
+            "historicalEvolution": "Selling wine by the glass became widespread in American restaurants in the 1980s and 1990s, making 'a glass of' the default way to order it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈɡlæs əv",
-          "fastIpa": "ə ˈɡlæs əv",
-          "notes": "重音落在 glass 上，元音 /æ/ 嘴张大；of 弱读为 əv。"
+          "slowIpa": "/ə ˈɡlæs əv/",
+          "fastIpa": "/əˈɡlæsəv/",
+          "carefulSpeakerGuide": "uh-GLASS-uv. Stress 'glass' with the American flat 'a' /æ/ as in 'cat', not the British 'ah'.",
+          "fastSpeechFeatures": [
+            "The s links into 'of': GLASS-uv sounds like 'gla-suv'.",
+            "'Of' can reduce to /ə/ before a consonant: 'a glass a milk'."
+          ],
+          "intonationAndChunking": "'a glass of WAter' — one chunk with the main stress on the drink.",
+          "keyDifference": "Use American /æ/ in 'glass'; open your mouth wider than for 'e' in 'get', and do not use the British /ɑː/."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标 ɡlæs，of 弱读为 əv。⚠️ glass 本身在《常用餐具》里是『玻璃杯』，这里 a glass of 是量词『一玻璃杯』，同词不同义；热饮用 cup of。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "glass",
+              "explanation": "As a container, 'glass' is countable: 'a glass, two glasses'. As the material it is uncountable: 'made of glass'. Plural with -es: 'two glasses of juice'. 'Glasses' alone also means eyeglasses."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a server sets a tall glass of ice water and a glass of white wine on a café table in front of a diner; medium close-up, condensation on the glass, bright natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈɡlæsəv/"
       }
     },
     {
       "id": "07",
       "word": "a bowl of",
       "chinese": "一碗",
-      "ipa": "ə ˈboʊl əv",
+      "ipa": "/əˈboʊləv/",
       "image": "vocab/measure-words/07.webp",
       "analysis": {
-        "sense": "One bowl as a measure for food served in a bowl.",
-        "definition": "A measure phrase for bowlfuls of food: a bowl of soup, rice, cereal, or salad.",
-        "examples": [
-          "He had a bowl of cereal for breakfast.",
-          "A bowl of soup warmed her up."
-        ],
-        "forms": [
-          "two bowls of"
-        ],
-        "wordFamily": [
-          {
-            "word": "bowl",
-            "pos": "noun",
-            "chinese": "碗"
-          },
-          {
-            "word": "bowlful",
-            "pos": "noun",
-            "chinese": "一碗的量"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a plate of"
-        ],
-        "history": "bowl 源自古英语 bolla（圆容器），圆底深口的容器装汤饭，量词义随容器固定。",
-        "mnemonic": "bowl 是碗：汤、饭、麦片按碗数，就是 a bowl of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a bowl of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐饮语境高频；美国早餐 a bowl of cereal 是经典搭配。"
-        },
+        "translation": "一碗",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国早餐 cereal 按 bowl 吃。",
+          "explanation": "Yes — 'a bowl of' is everyday American English for soups, cereal, rice, chili, ice cream, and salads; restaurants offer soup as 'a cup or a bowl'.",
           "evidence": [
-            "a bowl of cereal 是美国早餐的标志性说法",
-            "快餐店 a bowl of soup 是常见菜单项"
+            "Diner menus list soup 'cup $4 / bowl $6', with the bowl as the larger serving.",
+            "'A bowl of cereal' is the stock American breakfast phrase.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a bowl of",
+            "chinese": "一碗",
+            "ipa": "/ə ˈboʊl əv/",
+            "originalMeaning": "The amount of food a bowl holds; used for soups, cereal, rice, noodles, salads, and other foods served in a deep round dish.",
+            "synonyms": [
+              "a bowlful of",
+              "a serving of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Nothing beats a hot bowl of chicken noodle soup when you're sick.",
+              "He ate two bowls of cereal standing at the counter."
+            ],
+            "historicalEvolution": "From Old English 'bolla' (round vessel, cup), related to 'ball'. The measure use followed naturally as bowls became everyday dishes."
+          },
+          {
+            "term": "a cup or a bowl",
+            "chinese": "小碗还是大碗",
+            "ipa": "/ə ˈkʌp ɔr ə ˈboʊl/",
+            "originalMeaning": "The two soup sizes on American menus: a cup is the small serving and a bowl the larger one; servers often ask 'cup or bowl?'",
+            "synonyms": [
+              "small or large"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Would you like a cup or a bowl of the clam chowder?\" \"A bowl, please.\"",
+              "The lunch special comes with a cup of soup, but you can upgrade to a bowl."
+            ],
+            "historicalEvolution": "A twentieth-century American menu convention from diners and lunch counters, where soup was served in two standard sizes."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈboʊl əv",
-          "fastIpa": "ə ˈboʊl əv",
-          "notes": "重音落在 bowl 上，双元音 /oʊ/ 后接 l；of 弱读为 əv。"
+          "slowIpa": "/ə ˈboʊl əv/",
+          "fastIpa": "/əˈboʊləv/",
+          "carefulSpeakerGuide": "uh-BOWL-uv. Stress 'bowl', which rhymes with 'hole' and 'roll', not with 'howl'. End it with a dark l.",
+          "fastSpeechFeatures": [
+            "The dark l links into 'of': BOH-luv.",
+            "'Of' can reduce to /ə/ before a consonant: 'a bowl a rice'."
+          ],
+          "intonationAndChunking": "'a bowl of SOUP' — one chunk with the main stress on the food.",
+          "keyDifference": "Say 'bowl' with /oʊ/ like 'bole', not /aʊ/ like 'bowel' or 'howl'."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标 boʊl，of 弱读为 əv。⚠️ bowl 本身在《常用餐具》和《生活用品》里是『碗』，这里 a bowl of 是量词『一碗』，同词不同义。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a bowl of",
+              "explanation": "'A bowl of soup' is the contents; 'a soup bowl' is the dish. Plural: 'two bowls of rice'. Note that 'rice' and 'soup' stay singular and uncountable after 'of'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person at a cozy diner booth lifts a spoon from a steaming bowl of chicken noodle soup on a rainy day, rain streaking the window beside them; medium shot, soft gray daylight mixed with warm interior light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈboʊləv/"
       }
     },
     {
       "id": "08",
       "word": "a plate of",
       "chinese": "一盘",
-      "ipa": "ə ˈpleɪt əv",
+      "ipa": "/əˈpleɪɾəv/",
       "image": "vocab/measure-words/08.webp",
       "analysis": {
-        "sense": "One plate as a measure for food served on a plate.",
-        "definition": "A measure phrase for platefuls of food: a plate of pasta, cookies, or fried rice.",
-        "examples": [
-          "She set a plate of cookies on the table.",
-          "He finished a whole plate of pasta."
-        ],
-        "forms": [
-          "two plates of"
-        ],
-        "wordFamily": [
-          {
-            "word": "plate",
-            "pos": "noun",
-            "chinese": "盘子"
-          },
-          {
-            "word": "plateful",
-            "pos": "noun",
-            "chinese": "一盘的量"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a bowl of"
-        ],
-        "history": "plate 源自古法语 plate（平板），扁平的盘子借形状得名，量词义随容器固定。",
-        "mnemonic": "plate 是盘子：意面、饼干按盘数，就是 a plate of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a plate of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐饮语境高频；美国自助餐 a plate of food 是日常说法。"
-        },
+        "translation": "一盘",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐厅 a plate of pasta 是常见菜单说法。",
+          "explanation": "Yes — Americans say 'a plate of' for food served on a plate: 'a plate of pasta, cookies, nachos, fries'. 'Plate' also means a full meal served to one person at an event.",
           "evidence": [
-            "美国自助餐按 plate 取餐",
-            "a plate of cookies 是美式家庭常见说法"
+            "Fundraisers sell dinners 'at $50 a plate', meaning per person.",
+            "Common home phrasing: 'She brought over a plate of cookies.'",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a plate of",
+            "chinese": "一盘",
+            "ipa": "/ə ˈpleɪt əv/",
+            "originalMeaning": "The amount of food on one plate; used for a serving or a shared pile of food on a flat dish.",
+            "synonyms": [
+              "a plateful of",
+              "a platter of",
+              "a serving of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She left a plate of cookies on the counter for whoever came home first.",
+              "I ordered a big plate of nachos for the table."
+            ],
+            "historicalEvolution": "From Old French 'plate' (flat piece of metal), from Vulgar Latin 'plattus' (flat). It meant a flat metal sheet, then a shallow dish, first of metal and later of china."
+          },
+          {
+            "term": "have a lot on your plate",
+            "chinese": "要处理的事很多；忙得不可开交",
+            "ipa": "/hæv ə ˈlɑt ɑn jɚ ˈpleɪt/",
+            "originalMeaning": "To have many tasks, problems, or responsibilities to deal with at once. Literally, a plate piled high with food.",
+            "synonyms": [
+              "be swamped",
+              "have your hands full",
+              "be stretched thin"
+            ],
+            "antonyms": [
+              "have time on your hands",
+              "be free"
+            ],
+            "examples": [
+              "I'd love to help, but I have a lot on my plate this month.",
+              "Go easy on him; he's got a lot on his plate with his dad in the hospital."
+            ],
+            "historicalEvolution": "An American figurative use that spread in the mid-twentieth century, picturing responsibilities as a heaped plate of food one has to get through."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈpleɪt əv",
-          "fastIpa": "ə ˈpleɪt əv",
-          "notes": "重音落在 plate 上，双元音 /eɪ/；of 弱读为 əv。"
+          "slowIpa": "/ə ˈpleɪt əv/",
+          "fastIpa": "/əˈpleɪɾəv/",
+          "carefulSpeakerGuide": "uh-PLATE-uv. Stress 'plate' with the diphthong /eɪ/ ('ay'). In careful speech the t is a clear stop.",
+          "fastSpeechFeatures": [
+            "The t between vowels becomes a flap: 'plate of' sounds like 'play-duv'.",
+            "'Of' may reduce to /ə/ before a consonant: 'a plate a fries' /əˈpleɪɾəˈfraɪz/."
+          ],
+          "intonationAndChunking": "'a plate of COOKies' — one chunk with the main stress on the food.",
+          "keyDifference": "Flap the t in fast speech ('play-duv') instead of a hard t followed by an extra vowel."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标 pleɪt，of 弱读为 əv。⚠️ plate 本身在《常用餐具》和《生活用品》里是『盘子』，这里 a plate of 是量词『一盘』，同词不同义。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a plate of",
+              "explanation": "Countable nouns after 'of' are plural ('a plate of cookies'), uncountable ones stay singular ('a plate of pasta'). Pluralize 'plate' for more servings: 'two plates of fried rice'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling neighbor at a front door holds out a plate of fresh chocolate chip cookies to a young couple; medium shot, warm late-afternoon sunlight on the porch. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈpleɪɾəv/"
       }
     },
     {
       "id": "09",
       "word": "a slice of",
       "chinese": "一片",
-      "ipa": "ə ˈslaɪs əv",
+      "ipa": "/əˈslaɪsəv/",
       "image": "vocab/measure-words/09.webp",
       "analysis": {
-        "sense": "One thin flat piece cut from a larger food.",
-        "definition": "A measure phrase for thin cut pieces: a slice of bread, pizza, cake, or cheese.",
-        "examples": [
-          "She took a slice of pizza from the box.",
-          "A slice of lemon floated in the tea."
-        ],
-        "forms": [
-          "two slices of"
-        ],
-        "wordFamily": [
-          {
-            "word": "slice",
-            "pos": "noun",
-            "chinese": "薄片"
-          },
-          {
-            "word": "slice",
-            "pos": "verb",
-            "chinese": "切片"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a piece of"
-        ],
-        "history": "slice 源自古法语 esclice（碎片），切下来的薄片就是 slice，量词义由此而来。",
-        "mnemonic": "slice 是切下来的薄片：面包、披萨、蛋糕一片片切，就是 a slice of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a slice of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐饮语境高频；美国披萨按 slice 卖是日常景象。"
-        },
+        "translation": "一片；一块",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国披萨店 a slice of pizza 是经典点单。",
+          "explanation": "Yes — 'a slice of' is the everyday American way to count cut pieces of bread, pizza, cake, pie, cheese, and deli meat; pizzerias sell pizza 'by the slice'.",
           "evidence": [
-            "纽约披萨按 slice 卖",
-            "a slice of pie 是美式餐馆常见甜点"
+            "New York pizzerias sell 'a slice' as the standard single serving.",
+            "Deli counters ask how thin you want it sliced and sell cheese by the slice in packs.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a slice of",
+            "chinese": "一片；一块",
+            "ipa": "/ə ˈslaɪs əv/",
+            "originalMeaning": "One thin, flat piece cut from a larger food, or a wedge cut from something round like a pizza, pie, or cake.",
+            "synonyms": [
+              "a piece of",
+              "a wedge of",
+              "a sliver of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll take two slices of pepperoni and a soda.",
+              "Put a slice of cheese on each burger while it's still on the grill."
+            ],
+            "historicalEvolution": "From Old French 'esclice' (splinter, piece split off), from a Germanic root related to 'slit'. By the 1400s it meant a thin piece cut from something."
+          },
+          {
+            "term": "a slice of life",
+            "chinese": "生活片段；生活写照",
+            "ipa": "/ə ˈslaɪs əv ˈlaɪf/",
+            "originalMeaning": "A realistic portrayal of ordinary everyday life in a story, film, or show, without a dramatic plot; often used as an adjective, 'slice-of-life'.",
+            "synonyms": [
+              "a snapshot of everyday life",
+              "realistic portrayal"
+            ],
+            "antonyms": [
+              "escapism",
+              "fantasy"
+            ],
+            "examples": [
+              "The film is a quiet slice of life about a family running a diner.",
+              "She loves slice-of-life comics about roommates and office jobs."
+            ],
+            "historicalEvolution": "A translation of French 'tranche de vie', a term from late-1800s French naturalist theater. It entered English criticism around 1900."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈslaɪs əv",
-          "fastIpa": "ə ˈslaɪs əv",
-          "notes": "重音落在 slice 上，双元音 /aɪ/；of 弱读为 əv。"
+          "slowIpa": "/ə ˈslaɪs əv/",
+          "fastIpa": "/əˈslaɪsəv/",
+          "carefulSpeakerGuide": "uh-SLICE-uv. Stress 'slice' with the 'eye' diphthong /aɪ/ and a clear l right after the s.",
+          "fastSpeechFeatures": [
+            "The s links into 'of': 'sly-suv'.",
+            "'Of' reduces to /ə/ before a consonant: 'a slice a pizza'."
+          ],
+          "intonationAndChunking": "'a slice of PIZza' — one chunk with the main stress on the food.",
+          "keyDifference": "Do not insert a vowel between s and l ('suh-lice'); the cluster sl- starts the syllable."
         },
-        "usageNotes": "海报标音方向接近，本卡按美式重标，of 弱读为 əv。a slice of 是切出的薄片，不规则的一块用 a piece of。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a slice of",
+              "explanation": "Counts cut pieces: 'a slice of bread', 'three slices of pizza'. In casual speech 'slice' can stand alone: 'I'll grab a slice.' 'Slice' is also a verb: 'slice the bread thin'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a busy New York pizzeria counter, a worker lifts a single slice of pepperoni pizza onto a paper plate for a customer, cheese stretching; medium close-up, bright fluorescent and street light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈslaɪsəv/"
       }
     },
     {
       "id": "10",
       "word": "a pair of",
       "chinese": "一双；一对",
-      "ipa": "ə ˈpɛr əv",
+      "ipa": "/əˈpɛrəv/",
       "image": "vocab/measure-words/10.webp",
       "analysis": {
-        "sense": "Two matching things used together, such as shoes, gloves, or scissors.",
-        "definition": "A measure phrase for two things that belong together: a pair of shoes, socks, gloves, glasses, or scissors.",
-        "examples": [
-          "She bought a new pair of running shoes.",
-          "I need a pair of scissors to open this."
-        ],
-        "forms": [
-          "two pairs of"
-        ],
-        "wordFamily": [
-          {
-            "word": "pair",
-            "pos": "noun",
-            "chinese": "一双；一对"
-          },
-          {
-            "word": "pair",
-            "pos": "verb",
-            "chinese": "配对"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a couple of"
-        ],
-        "history": "pair 源自拉丁语 par（相等、同等），两个相等配成一套，就是 pair。",
-        "mnemonic": "pair 是配成套的两个：鞋、手套、眼镜都论 pair。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a pair of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物、穿衣语境高频；美国鞋店按 pair 计价。"
-        },
+        "translation": "一双；一对；一副；一条",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国鞋店 a pair of shoes 是日常说法。",
+          "explanation": "Yes — 'a pair of' is standard American English for two matching things used together (shoes, socks, earrings) and for one item with two joined parts (pants, jeans, scissors, glasses).",
           "evidence": [
-            "美国鞋类按 pair 卖",
-            "a pair of glasses 指一副眼镜"
+            "Americans say 'a pair of jeans' or 'a pair of pants' for a single garment.",
+            "Stores sell socks 'three pairs for $10'.",
+            "Shared with British English, though British 'trousers' is American 'pants'."
           ]
         },
+        "terms": [
+          {
+            "term": "a pair of",
+            "chinese": "一双；一对；一副",
+            "ipa": "/ə ˈpɛr əv/",
+            "originalMeaning": "Two matching things used together as a set, or a single object made of two connected parts, such as scissors, pants, or glasses.",
+            "synonyms": [
+              "a set of",
+              "a couple of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I need a new pair of running shoes before the race.",
+              "Have you seen my pair of scissors? It was right here."
+            ],
+            "historicalEvolution": "From Old French 'paire', from Latin 'paria' (equal things), from 'par' (equal). It entered English around 1300 for two matching items."
+          },
+          {
+            "term": "a pair of pants",
+            "chinese": "一条裤子",
+            "ipa": "/ə ˈpɛr əv ˈpænts/",
+            "originalMeaning": "One pair of trousers; in American English 'pants' means trousers, while in British English it means underwear.",
+            "synonyms": [
+              "a pair of trousers",
+              "slacks"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I spilled coffee on my only nice pair of pants.",
+              "Pack an extra pair of pants in case it rains."
+            ],
+            "historicalEvolution": "'Pants' is a shortening of 'pantaloons', after Pantalone, a comic character in Italian theater who wore tight trousers. Americans settled on 'pants' for trousers by the mid-1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈpɛr əv",
-          "fastIpa": "ə ˈpɛr əv",
-          "notes": "重音落在 pair 上，元音带 r 色彩 /ɛr/，与 pear（梨）同音；of 弱读为 əv。"
+          "slowIpa": "/ə ˈpɛr əv/",
+          "fastIpa": "/əˈpɛrəv/",
+          "carefulSpeakerGuide": "uh-PAIR-uv. Stress 'pair', a single syllable /pɛr/ like 'pear' and 'pare', with a strong American r.",
+          "fastSpeechFeatures": [
+            "The r links straight into 'of': PAIR-uv.",
+            "'Of' reduces to /ə/ before a consonant: 'a pair a shoes'."
+          ],
+          "intonationAndChunking": "'a pair of SHOES' — one chunk with the main stress on the noun after 'of'.",
+          "keyDifference": "Keep 'pair' to one syllable with r; do not say 'pay-er' or drop the r into a British 'peə'."
         },
-        "usageNotes": "⚠️ 海报中文把 a pair of 误标为『一瓶』，本卡订正为『一双；一对』——一瓶是 a bottle of。海报标音把 pair 写成 pear 的拼法，两词同音但拼写不同；of 按美式弱读为 əv。裤子、眼镜、剪刀虽是一件也用 a pair of。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + plural noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "a pair of",
+              "explanation": "Plural-only nouns (pants, jeans, scissors, glasses, pliers) are counted with 'pair': 'two pairs of jeans', never 'two jeans'. Agreement follows 'pair': 'This pair of jeans is too tight', but 'These jeans are too tight'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shopper in a sneaker store sits on a bench trying on a new pair of running shoes, the box open beside her; medium shot, bright natural store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈpɛrəv/"
       }
     },
     {
       "id": "11",
       "word": "a group of",
       "chinese": "一群",
-      "ipa": "ə ˈɡrup əv",
+      "ipa": "/əˈɡrupəv/",
       "image": "vocab/measure-words/11.webp",
       "analysis": {
-        "sense": "A number of people or things gathered together.",
-        "definition": "A general measure phrase for people or things together: a group of students, friends, or trees.",
-        "examples": [
-          "A group of students waited outside the library.",
-          "A group of tourists gathered at the entrance."
-        ],
-        "forms": [
-          "two groups of"
-        ],
-        "wordFamily": [
-          {
-            "word": "group",
-            "pos": "noun",
-            "chinese": "群；组"
-          },
-          {
-            "word": "group",
-            "pos": "verb",
-            "chinese": "分组"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a bunch of",
-          "a crowd of"
-        ],
-        "history": "group 源自意大利语 gruppo（团、结），经法语进入英语，指聚在一起的一团人或物。",
-        "mnemonic": "group 是最通用的『一群』：人、动物、东西都能用。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a group of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最通用的集合量词，学校、工作、旅行语境都高频。"
-        },
+        "translation": "一群；一组",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国学校 group project 是日常说法。",
+          "explanation": "Yes — 'a group of' is the general, neutral American word for several people or things together; it works where you don't know or need a specific collective noun.",
           "evidence": [
-            "美国课堂 group work 是固定说法",
-            "旅游团在美国叫 tour group"
+            "Used everywhere from news ('a group of protesters') to school ('work in groups of four').",
+            "Americans default to 'a group of' over specialized collectives in conversation.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a group of",
+            "chinese": "一群；一组",
+            "ipa": "/ə ˈɡrup əv/",
+            "originalMeaning": "A number of people or things that are together, or that are considered or classed together; neutral and usable in any register.",
+            "synonyms": [
+              "a bunch of",
+              "a set of",
+              "a cluster of",
+              "a party of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A group of teenagers was skateboarding in the parking lot.",
+              "Our book club is a small group of neighbors who meet once a month."
+            ],
+            "historicalEvolution": "From French 'groupe', from Italian 'gruppo' (knot, cluster), probably of Germanic origin. It entered English in the late 1600s as an art term for figures arranged together, then spread to people and things in general."
+          },
+          {
+            "term": "group chat",
+            "chinese": "群聊",
+            "ipa": "/ˈɡrup ˌtʃæt/",
+            "originalMeaning": "A text-message or messaging-app conversation among three or more people; very common in everyday American speech.",
+            "synonyms": [
+              "group text",
+              "group thread"
+            ],
+            "antonyms": [
+              "direct message",
+              "private chat"
+            ],
+            "examples": [
+              "I'll post the address in the group chat.",
+              "Our family group chat is mostly photos of the dog."
+            ],
+            "historicalEvolution": "Online 'chat' rooms date from the 1980s and 1990s; 'group chat' became an everyday term with smartphone messaging apps in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈɡrup əv",
-          "fastIpa": "ə ˈɡrup əv",
-          "notes": "重音落在 group 上，长元音 /u/；of 弱读为 əv。"
+          "slowIpa": "/ə ˈɡrup əv/",
+          "fastIpa": "/əˈɡrupəv/",
+          "carefulSpeakerGuide": "uh-GROOP-uv. Stress 'group' with a long 'oo' /u/ and an American r right after the g.",
+          "fastSpeechFeatures": [
+            "The p links into 'of': GROO-puv.",
+            "'Of' reduces to /ə/ before a consonant: 'a group a friends'."
+          ],
+          "intonationAndChunking": "'a group of STUdents' — one chunk with the main stress on the noun after 'of'.",
+          "keyDifference": "Keep the gr- cluster tight, with no vowel between g and r, and use a long /u/, not a short 'oo' as in 'good'."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标，of 弱读为 əv。a group of 最通用，鸟群用 flock、兽群用 herd 更具体。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + collective noun + 'of' + plural noun",
+          "points": [
+            {
+              "label": "Collective noun",
+              "excerpt": "group",
+              "explanation": "In American English, 'a group of + plural noun' usually takes a singular verb in formal writing ('A group of students is waiting') but often a plural one in speech when the members are in focus ('A group of students are waiting'). 'Group' alone is normally singular in AmE: 'The group is meeting at noon.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a group of college students sits around a library table working on a project together, laptops and notebooks open; medium-wide shot, soft natural light from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈɡrupəv/"
       }
     },
     {
       "id": "12",
       "word": "a herd of",
       "chinese": "一群（动物）",
-      "ipa": "ə ˈhɝd əv",
+      "ipa": "/əˈhɝɾəv/",
       "image": "vocab/measure-words/12.webp",
       "analysis": {
-        "sense": "A large group of hoofed animals living or moving together.",
-        "definition": "A measure phrase for groups of cattle, sheep, elephants, or deer: a herd of cows, a herd of elephants.",
-        "examples": [
-          "A herd of cattle grazed by the river.",
-          "We watched a herd of elephants cross the plain."
-        ],
-        "forms": [
-          "two herds of"
-        ],
-        "wordFamily": [
-          {
-            "word": "herd",
-            "pos": "noun",
-            "chinese": "兽群"
-          },
-          {
-            "word": "herd",
-            "pos": "verb",
-            "chinese": "放牧；驱赶"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a flock of",
-          "a pack of"
-        ],
-        "history": "herd 源自古英语 heord（兽群），与 herdsman（牧人）同根，专指被放牧或群居的蹄类动物。",
-        "mnemonic": "herd 是蹄类动物的群：牛、羊、象、鹿都论 herd。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a herd of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "多见于农场、自然纪录片和新闻语境，日常口语不如 group 常用。"
-        },
+        "translation": "一群",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国西部牧场 a herd of cattle 是经典画面。",
+          "explanation": "Yes — 'a herd of' is the standard American term for a large group of hoofed animals such as cattle, bison, horses, elephants, or deer; applied to people it suggests mindless crowd behavior.",
           "evidence": [
-            "美国西部 a herd of cattle 是牧场日常",
-            "自然节目里 a herd of elephants 高频出现"
+            "Ranching and nature documentaries: 'a herd of cattle', 'a herd of bison in Yellowstone'.",
+            "Figurative 'herd mentality' and 'herd immunity' are common in American news.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a herd of",
+            "chinese": "一群（牲畜或大型兽）",
+            "ipa": "/ə ˈhɝd əv/",
+            "originalMeaning": "A large group of animals of one kind, especially hoofed grazing animals, that live, feed, or move together; of people, an uncritical crowd (disapproving).",
+            "synonyms": [
+              "a drove of",
+              "a pack of",
+              "a group of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We had to stop the car while a herd of bison crossed the road.",
+              "The rancher drives his herd of cattle to the high pasture every summer."
+            ],
+            "historicalEvolution": "From Old English 'heord' (herd, flock, keeping), from a Germanic root. The verb 'herd' and the word 'shepherd' ('sheep herder') share the same source."
+          },
+          {
+            "term": "herd mentality",
+            "chinese": "从众心理；羊群心理",
+            "ipa": "/ˈhɝd mɛnˌtæləɾi/",
+            "originalMeaning": "The tendency of people to follow what a crowd does or thinks instead of judging for themselves; usually critical.",
+            "synonyms": [
+              "groupthink",
+              "mob mentality",
+              "conformity"
+            ],
+            "antonyms": [
+              "independent thinking",
+              "individualism"
+            ],
+            "examples": [
+              "The stock bubble was driven by herd mentality, not fundamentals.",
+              "Don't buy it just because everyone else is; that's pure herd mentality."
+            ],
+            "historicalEvolution": "Draws on the 'herd instinct' idea in late-1800s and early-1900s social psychology. 'Herd mentality' became common in finance and media commentary in the late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈhɝd əv",
-          "fastIpa": "ə ˈhɝd əv",
-          "notes": "重音落在 herd 上，元音是带 r 色彩的 /ɝ/；of 弱读为 əv。"
+          "slowIpa": "/ə ˈhɝd əv/",
+          "fastIpa": "/əˈhɝɾəv/",
+          "carefulSpeakerGuide": "uh-HERD-uv. 'Herd' sounds exactly like 'heard': h plus the r-colored vowel /ɝ/ plus d. Stress it.",
+          "fastSpeechFeatures": [
+            "The d between the r-vowel and 'of' becomes a soft flap: HER-duv.",
+            "'Of' reduces to /ə/ before a consonant: 'a herd a cows'."
+          ],
+          "intonationAndChunking": "'a herd of ELephants' — one chunk with the main stress on the animal.",
+          "keyDifference": "Say /ɝ/ as one r-colored vowel, not 'huh' plus a separate r, and keep the h audible."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标 hɝd，of 弱读为 əv。兽群用 herd，鸟群、羊群也可用 flock，狼群用 pack。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + collective noun + 'of' + plural noun",
+          "points": [
+            {
+              "label": "Collective noun",
+              "excerpt": "herd",
+              "explanation": "Countable: 'a herd, two herds'. Pairs with plural animal nouns ('a herd of cows'); 'cattle' is already plural ('a herd of cattle'). 'Herd' is also a verb: 'herd the sheep into the pen', 'herd tourists onto a bus'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a herd of bison crosses a two-lane road in a wide grassy valley while a car waits, its driver watching through the window; wide shot, golden early-morning light with mist. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈhɝɾəv/"
       }
     },
     {
       "id": "13",
       "word": "a flock of",
       "chinese": "一群（鸟）",
-      "ipa": "ə ˈflɑk əv",
+      "ipa": "/əˈflɑkəv/",
       "image": "vocab/measure-words/13.webp",
       "analysis": {
-        "sense": "A group of birds flying or feeding together, also used for sheep.",
-        "definition": "A measure phrase mainly for birds: a flock of geese, sheep, or tourists in humorous use.",
-        "examples": [
-          "A flock of geese flew over the lake.",
-          "The shepherd counted his flock of sheep."
-        ],
-        "forms": [
-          "two flocks of"
-        ],
-        "wordFamily": [
-          {
-            "word": "flock",
-            "pos": "noun",
-            "chinese": "鸟群；羊群"
-          },
-          {
-            "word": "flock",
-            "pos": "verb",
-            "chinese": "聚集；蜂拥"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a herd of"
-        ],
-        "history": "flock 源自古英语 flocc（一群），原指一群人或动物，后来专指鸟群和羊群。",
-        "mnemonic": "flock 是鸟的群：大雁、鸽子成群飞，就是 a flock of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a flock of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "自然、农场语境常用；flock to（蜂拥而至）在美国新闻里也高频。"
-        },
+        "translation": "一群",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国候鸟季 a flock of geese 是常见画面。",
+          "explanation": "Yes — 'a flock of' is the standard American term for a group of birds, and also for sheep or goats; used for people it is humorous or describes a congregation.",
           "evidence": [
-            "美国秋天 a flock of geese 南飞是经典景象",
-            "新闻里 people flock to 指人群蜂拥而至"
+            "Birdwatchers and news say 'a flock of geese' or 'a flock of starlings'.",
+            "The verb 'flock' (crowds flock to the beach) is very common in American news.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a flock of",
+            "chinese": "一群（鸟或羊）",
+            "ipa": "/ə ˈflɑk əv/",
+            "originalMeaning": "A group of birds, sheep, or goats that feed, live, or travel together; of people, a large crowd, or a church congregation.",
+            "synonyms": [
+              "a group of",
+              "a herd of",
+              "a swarm of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A flock of Canada geese landed on the pond behind the office.",
+              "The pastor greeted his flock at the door after the service."
+            ],
+            "historicalEvolution": "From Old English 'flocc' (band of people, troop). The sense 'group of animals, especially birds or sheep' came later and is now the main one, while the religious sense comes from the shepherd image in the Bible."
+          },
+          {
+            "term": "flock to",
+            "chinese": "蜂拥而至",
+            "ipa": "/ˈflɑk tə/",
+            "originalMeaning": "Of people, to go somewhere in large numbers because it is popular or attractive; common in news and travel writing.",
+            "synonyms": [
+              "crowd into",
+              "throng to",
+              "pour into"
+            ],
+            "antonyms": [
+              "avoid",
+              "shun",
+              "stay away from"
+            ],
+            "examples": [
+              "Tourists flock to the beach towns every Fourth of July.",
+              "Shoppers flocked to the new store on opening day."
+            ],
+            "historicalEvolution": "The verb 'flock' (to gather in a crowd) dates from the 1200s, modeled on birds gathering. The pattern 'flock to a place' is now the usual way it is used."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈflɑk əv",
-          "fastIpa": "ə ˈflɑk əv",
-          "notes": "重音落在 flock 上，元音 /ɑ/；of 弱读为 əv。"
+          "slowIpa": "/ə ˈflɑk əv/",
+          "fastIpa": "/əˈflɑkəv/",
+          "carefulSpeakerGuide": "uh-FLOCK-uv. Stress 'flock' with the open American 'ah' /ɑ/, as in 'father', not a rounded British 'o'.",
+          "fastSpeechFeatures": [
+            "The k links into 'of': FLAH-kuv.",
+            "'Of' reduces to /ə/ before a consonant: 'a flock a geese'."
+          ],
+          "intonationAndChunking": "'a flock of GEESE' — one chunk with the main stress on the animal.",
+          "keyDifference": "Keep fl- as one cluster with no vowel between f and l, and use American /ɑ/, so it rhymes with 'rock'."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标 flɑk，of 弱读为 əv。鸟群和羊群用 flock，牛象等兽群用 herd。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + collective noun + 'of' + plural noun",
+          "points": [
+            {
+              "label": "Collective noun",
+              "excerpt": "flock",
+              "explanation": "Countable: 'a flock, two flocks'. Followed by a plural noun: 'a flock of birds'; 'sheep' is the same in singular and plural. As a verb it is intransitive and usually takes 'to' or 'in': 'Fans flocked to the stadium.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a flock of Canada geese flies low in a V formation over a calm lake at sunset, a lone jogger on the shore path looking up; wide shot, warm orange evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈflɑkəv/"
       }
     },
     {
       "id": "14",
       "word": "a bunch of",
       "chinese": "一束；一串",
-      "ipa": "ə ˈbʌntʃ əv",
+      "ipa": "/əˈbʌntʃə/",
       "image": "vocab/measure-words/14.webp",
       "analysis": {
-        "sense": "A number of things of the same kind fastened or growing together, such as flowers or bananas.",
-        "definition": "A measure phrase for clustered things: a bunch of flowers, grapes, or keys; informally also a group of people or a lot of things.",
-        "examples": [
-          "He bought a bunch of flowers for his mother.",
-          "She ate a bunch of grapes after lunch."
-        ],
-        "forms": [
-          "two bunches of"
-        ],
-        "wordFamily": [
-          {
-            "word": "bunch",
-            "pos": "noun",
-            "chinese": "束；串"
-          },
-          {
-            "word": "bunch",
-            "pos": "verb",
-            "chinese": "聚集；扎成束"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a bundle of",
-          "a group of"
-        ],
-        "history": "bunch 源自中古英语 bunche（肿块、隆起），一团隆起的东西引申为一束、一串。",
-        "mnemonic": "bunch 是扎在一起的一束：花、葡萄、钥匙都论 bunch。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a bunch of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物和口语都高频；a bunch of 在美国口语里还表示『很多』。"
-        },
+        "translation": "一束；一串；一堆",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国口语 a bunch of people 指一群人。",
+          "status": "american",
+          "explanation": "Yes — 'a bunch of' is used for things growing or tied together (flowers, bananas, grapes, keys), and in casual American speech it is one of the most common ways to say 'a lot of' or 'a group of'.",
           "evidence": [
-            "美国超市香蕉按 bunch 卖",
-            "口语 thanks a bunch 是美式日常说法"
+            "Grocery stores sell 'a bunch of bananas' or 'a bunch of cilantro'.",
+            "Casual 'a bunch of stuff', 'a bunch of people' is far more frequent in American than British speech, where 'loads of' is typical.",
+            "'Thanks a bunch' is a common, sometimes sarcastic, American thank-you."
           ]
         },
+        "terms": [
+          {
+            "term": "a bunch of",
+            "chinese": "一束；一串；一堆",
+            "ipa": "/ə ˈbʌntʃ əv/",
+            "originalMeaning": "A number of things of the same kind growing or fastened together, such as flowers or bananas; informally, a large amount or a group of people.",
+            "synonyms": [
+              "a cluster of",
+              "a bouquet of",
+              "a lot of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He showed up with a bunch of sunflowers from the farmers market.",
+              "I have a bunch of emails to answer before lunch."
+            ],
+            "historicalEvolution": "Of uncertain origin; it first appears in the 1300s meaning a swelling or hump. By the 1400s it meant a cluster of things growing or tied together, and the casual 'a lot of' sense grew up in nineteenth-century American English."
+          },
+          {
+            "term": "a whole bunch of",
+            "chinese": "一大堆；很多",
+            "ipa": "/ə ˈhoʊl ˈbʌntʃ əv/",
+            "originalMeaning": "Informal intensifier meaning a great many or a great deal of; typical of relaxed American conversation.",
+            "synonyms": [
+              "a ton of",
+              "loads of",
+              "a lot of"
+            ],
+            "antonyms": [
+              "a few",
+              "a little"
+            ],
+            "examples": [
+              "We got a whole bunch of snow overnight.",
+              "There were a whole bunch of people waiting outside the club."
+            ],
+            "historicalEvolution": "An American intensified form of the informal 'a bunch of (a lot of)', in use since at least the early twentieth century."
+          },
+          {
+            "term": "thanks a bunch",
+            "chinese": "多谢啦",
+            "ipa": "/ˈθæŋks ə ˈbʌntʃ/",
+            "originalMeaning": "A casual, friendly 'thank you very much'; with a flat tone it is often sarcastic, meaning 'thanks for nothing'.",
+            "synonyms": [
+              "thanks a lot",
+              "thanks a million"
+            ],
+            "antonyms": [
+              "thanks for nothing"
+            ],
+            "examples": [
+              "Thanks a bunch for picking up the kids today!",
+              "You told everyone my secret? Well, thanks a bunch."
+            ],
+            "historicalEvolution": "A twentieth-century American informal expression built on 'a bunch' as 'a lot'; the sarcastic use developed alongside the sincere one."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈbʌntʃ əv",
-          "fastIpa": "ə ˈbʌntʃ əv",
-          "notes": "重音落在 bunch 上，词尾 /ntʃ/ 连读；of 弱读为 əv。"
+          "slowIpa": "/ə ˈbʌntʃ əv/",
+          "fastIpa": "/əˈbʌntʃə/",
+          "carefulSpeakerGuide": "uh-BUNCH-uv. Stress 'bunch' with the short vowel /ʌ/ as in 'up', then n plus the 'ch' sound.",
+          "fastSpeechFeatures": [
+            "Before a consonant 'of' drops its v: 'a bunch of stuff' sounds like 'a buncha stuff' /əˈbʌntʃəˈstʌf/.",
+            "The ch links into the next vowel: BUN-chuv."
+          ],
+          "intonationAndChunking": "'a BUNCH of FLOWers' — 'bunch' and the noun both carry stress; in the casual 'a lot' sense, 'a buncha' is unstressed and the noun stands out.",
+          "keyDifference": "Use /ʌ/ in 'bunch', not the 'ah' of 'bonch' or the 'oo' of 'book', and finish with a crisp 'ch'."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标，of 弱读为 əv。⚠️ 海报 gloss 只写『一束』，本卡扩为『一束；一串』，如 a bunch of grapes（一串葡萄）。a bunch of 既可指一束花，也可口语指一群人、一堆东西。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a bunch of",
+              "explanation": "With the literal sense, agreement follows 'bunch': 'A bunch of grapes is on the table.' In the informal 'a lot of' sense, agreement follows the noun after 'of': 'A bunch of people are coming.' The informal sense also takes uncountable nouns: 'a bunch of work'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a farmers market stall, a smiling man holds a big bunch of sunflowers while a vendor hands him a bunch of bananas; medium shot, bright natural midday sun under a canvas awning. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈbʌntʃə/"
       }
     },
     {
       "id": "15",
       "word": "a handful of",
       "chinese": "一把",
-      "ipa": "ə ˈhændˌfʊl əv",
+      "ipa": "/əˈhænfələv/",
       "image": "vocab/measure-words/15.webp",
       "analysis": {
-        "sense": "As much as one hand can hold; also a small number of people or things.",
-        "definition": "A measure phrase for a hand-sized amount: a handful of nuts, coins, or sand; figuratively a small number, like a handful of students.",
-        "examples": [
-          "She grabbed a handful of almonds for a snack.",
-          "Only a handful of people showed up."
-        ],
-        "forms": [
-          "two handfuls of"
-        ],
-        "wordFamily": [
-          {
-            "word": "handful",
-            "pos": "noun",
-            "chinese": "一把；少数"
-          },
-          {
-            "word": "hand",
-            "pos": "noun",
-            "chinese": "手"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a pinch of"
-        ],
-        "history": "handful 由 hand（手）加 -ful（满）构成，字面就是『一手满』，一把的量。",
-        "mnemonic": "handful 是 hand 加 full：一手抓满，就是一把。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a handful of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "吃零食、抓东西语境高频；引申『少数几个』在美国口语也常用。"
-        },
+        "translation": "一把；少数",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语 a handful of people 指寥寥几人。",
+          "explanation": "Yes — Americans use 'a handful of' both literally (what one hand can hold) and, very often, to mean a small number of people or things.",
           "evidence": [
-            "美国零食广告常说 a handful of nuts",
-            "a handful of students 指只有几个学生"
+            "Recipes and snack talk: 'a handful of almonds'.",
+            "News uses it for small numbers: 'only a handful of voters showed up'.",
+            "'He's a handful' (hard to control) is common for kids and pets."
           ]
         },
+        "terms": [
+          {
+            "term": "a handful of",
+            "chinese": "一把；少数几个",
+            "ipa": "/ə ˈhændˌfʊl əv/",
+            "originalMeaning": "As much as one hand can hold, especially of small loose things; figuratively, a small number of people or things.",
+            "synonyms": [
+              "a fistful of",
+              "a few",
+              "a small number of"
+            ],
+            "antonyms": [
+              "a lot of",
+              "dozens of"
+            ],
+            "examples": [
+              "Toss in a handful of fresh spinach right before serving.",
+              "Only a handful of people know the real story."
+            ],
+            "historicalEvolution": "From Old English 'handfull', a compound of 'hand' and 'full'. The figurative sense 'a small number' dates from the 1500s."
+          },
+          {
+            "term": "be a handful",
+            "chinese": "很难管；不好对付",
+            "ipa": "/bi ə ˈhændˌfʊl/",
+            "originalMeaning": "To be difficult to control or manage, used mostly of lively children, pets, or demanding people; affectionate or mildly critical.",
+            "synonyms": [
+              "be a lot to handle",
+              "be a troublemaker",
+              "be hard to manage"
+            ],
+            "antonyms": [
+              "be easygoing",
+              "be well-behaved"
+            ],
+            "examples": [
+              "Their two-year-old is sweet, but he's a real handful.",
+              "That new puppy is going to be a handful."
+            ],
+            "historicalEvolution": "Recorded from the 1700s, from the idea of something that fills both hands or more than one can hold."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈhændˌfʊl əv",
-          "fastIpa": "ə ˈhændˌfʊl əv",
-          "notes": "两音节重音在第一音节、次重音在第二音节：HAND-ful；of 弱读为 əv。"
+          "slowIpa": "/ə ˈhænd.fʊl əv/",
+          "fastIpa": "/əˈhænfələv/",
+          "carefulSpeakerGuide": "uh-HAND-full-uv. Main stress on 'hand' with the American /æ/, a lighter second syllable 'ful' with a dark l.",
+          "fastSpeechFeatures": [
+            "The d in 'hand' usually drops between n and f: 'han-ful'.",
+            "The 'ful' syllable reduces toward /fəl/, and the dark l links into 'of': HAN-fuh-luv."
+          ],
+          "intonationAndChunking": "'a HANDful of NUTS' — strong stress on 'hand' and on the noun; 'only a HANDful' puts the focus on how few.",
+          "keyDifference": "Stress 'hand', not 'ful', and do not pronounce the second syllable as a full 'fool'."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标，of 弱读为 əv。a handful of 既是一把的量，也可指少数几个人或东西。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a handful of",
+              "explanation": "Plural is 'handfuls' (not 'handsful'): 'two handfuls of rice'. In the 'small number' sense it takes plural nouns and a plural verb: 'A handful of students were late.' 'Only' often precedes it to stress how few."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hiker sitting on a rock at a trail overlook pours a handful of trail mix from a bag into her open palm; close-up on the hand with the valley blurred behind, bright clear afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈhænfələv/"
       }
     },
     {
       "id": "16",
       "word": "a packet of",
       "chinese": "一包",
-      "ipa": "ə ˈpækɪt əv",
+      "ipa": "/əˈpækəɾəv/",
       "image": "vocab/measure-words/16.webp",
       "analysis": {
-        "sense": "A small paper or plastic package of something, such as sugar or seeds.",
-        "definition": "A measure phrase for small sealed packages: a packet of sugar, seeds, or seasoning.",
-        "examples": [
-          "She tore open a packet of sugar for her coffee.",
-          "He planted a packet of tomato seeds."
-        ],
-        "forms": [
-          "two packets of"
-        ],
-        "wordFamily": [
-          {
-            "word": "packet",
-            "pos": "noun",
-            "chinese": "小包"
-          },
-          {
-            "word": "pack",
-            "pos": "noun",
-            "chinese": "包；盒"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a pack of",
-          "a bag of"
-        ],
-        "history": "packet 是 pack（包）的小称形式，原指小包裹，后来专指小包装的一包。",
-        "mnemonic": "packet 是小小的一包：糖包、种子包都是 packet。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a packet of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐饮、园艺语境常用；美国咖啡店 sugar packet 是固定说法。"
-        },
+        "translation": "一小包；一袋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国咖啡店桌上 sugar packets 随处可见。",
+          "explanation": "Yes, with a limit — Americans say 'a packet of' for small single-use paper or foil packages (sugar, ketchup, seeds, seasoning), but use 'a pack of' for gum or cigarettes and 'a bag of' for snacks, where British English says 'packet'.",
           "evidence": [
-            "美国咖啡店 a packet of sugar 是日常说法",
-            "种子在美国按 packet 卖"
+            "Diners and fast-food places hand out 'sugar packets' and 'ketchup packets'.",
+            "British 'a packet of crisps' is American 'a bag of chips'; British 'a packet of cigarettes' is American 'a pack of cigarettes'.",
+            "Seed companies sell 'seed packets' in US garden centers."
           ]
         },
+        "terms": [
+          {
+            "term": "a packet of",
+            "chinese": "一小包",
+            "ipa": "/ə ˈpækət əv/",
+            "originalMeaning": "A small sealed paper, foil, or plastic envelope holding a single portion or small amount, such as sugar, sauce, seeds, or seasoning.",
+            "synonyms": [
+              "a sachet of",
+              "a pouch of",
+              "an envelope of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She stirred two packets of sugar into her iced tea.",
+              "The instant ramen comes with a packet of seasoning."
+            ],
+            "historicalEvolution": "From Anglo-French 'pacquet', a diminutive of 'pak' (pack), probably from Middle Dutch. It entered English in the 1500s for a small bundle of letters or papers."
+          },
+          {
+            "term": "a pack of",
+            "chinese": "一包；一盒",
+            "ipa": "/ə ˈpæk əv/",
+            "originalMeaning": "The usual American word for a store-bought package of several identical items, such as gum, cigarettes, batteries, or cards.",
+            "synonyms": [
+              "a package of",
+              "a box of",
+              "a carton of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you grab a pack of gum at the register?",
+              "He used to smoke a pack of cigarettes a day."
+            ],
+            "historicalEvolution": "'Pack' is from Middle Dutch or Low German 'pak' (bundle), in English from the 1200s. American English prefers 'pack' where British English often uses 'packet'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈpækɪt əv",
-          "fastIpa": "ə ˈpækɪt əv",
-          "notes": "重音落在 packet 第一音节，词尾弱读 /kɪt/；of 弱读为 əv。"
+          "slowIpa": "/ə ˈpæk.ət əv/",
+          "fastIpa": "/əˈpækəɾəv/",
+          "carefulSpeakerGuide": "uh-PACK-it-uv. Stress the first syllable of 'packet' with the American /æ/; the second syllable is weak, 'it' or 'uht'.",
+          "fastSpeechFeatures": [
+            "The t of 'packet' becomes a flap before 'of': PACK-uh-duv.",
+            "'Of' reduces to /ə/ before a consonant: 'a packet a sugar'."
+          ],
+          "intonationAndChunking": "'a PACKet of SUgar' — stress on 'pack-' and on the noun that follows.",
+          "keyDifference": "Keep 'packet' (two syllables) and 'pack' (one) distinct, and use 'pack' or 'bag' where Americans would."
         },
-        "usageNotes": "海报标音方向接近，本卡按美式重标，of 弱读为 əv。packet 是小包（糖、种子），pack 是较大的包或盒（口香糖、香烟），两者别混。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "packet",
+              "explanation": "Countable: 'two packets of ketchup'. Often used as a compound with the contents first: 'a sugar packet', 'ketchup packets', 'a seed packet'. Do not confuse with 'pocket' or with 'package' (a parcel sent by mail)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a diner counter, a woman tears open a sugar packet over a cup of coffee, a small caddy of more packets beside her plate; close-up, warm morning light through the diner window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈpækəɾəv/"
       }
     },
     {
       "id": "17",
       "word": "a box of",
       "chinese": "一盒",
-      "ipa": "ə ˈbɑks əv",
+      "ipa": "/əˈbɑksəv/",
       "image": "vocab/measure-words/17.webp",
       "analysis": {
-        "sense": "One box as a container measure for things packed in a box.",
-        "definition": "A measure phrase counting by the box: a box of cereal, chocolates, tissues, or crayons.",
-        "examples": [
-          "We finished a box of cereal this week.",
-          "She bought a box of chocolates for the host."
-        ],
-        "forms": [
-          "two boxes of"
-        ],
-        "wordFamily": [
-          {
-            "word": "box",
-            "pos": "noun",
-            "chinese": "盒子；箱子"
-          },
-          {
-            "word": "boxed",
-            "pos": "adjective",
-            "chinese": "盒装的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a carton of"
-        ],
-        "history": "box 源自拉丁语 buxis（黄杨木盒），经古英语进入日常，指硬质的盒子或箱子。",
-        "mnemonic": "box 是盒子：麦片、巧克力按盒数，就是 a box of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a box of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物语境最高频的量词之一，美国超市商品多按 box 卖。"
-        },
+        "translation": "一盒；一箱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市 a box of cereal 是日常说法。",
+          "explanation": "Yes — 'a box of' is everyday American English for anything packed in a box, from cereal and tissues to chocolates, crayons, and pizza.",
           "evidence": [
-            "美国早餐麦片按 box 卖",
-            "a box of tissues 是美式家庭常备"
+            "Americans buy 'a box of cereal' or 'a box of Kleenex' (tissues).",
+            "'Boxed wine' and 'box of wine' are common American terms.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "a box of",
+            "chinese": "一盒；一箱",
+            "ipa": "/ə ˈbɑks əv/",
+            "originalMeaning": "The amount a box holds; used to count products sold or packed in cardboard or other boxes.",
+            "synonyms": [
+              "a carton of",
+              "a case of",
+              "a package of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He brought a box of donuts to the morning meeting.",
+              "We go through a box of tissues a week during allergy season."
+            ],
+            "historicalEvolution": "From Old English 'box', from Late Latin 'buxis', from Greek 'pyxis' (boxwood container). It originally named the boxwood tree, then a container made of its wood, then any container."
+          },
+          {
+            "term": "think outside the box",
+            "chinese": "跳出框框思考；打破常规",
+            "ipa": "/ˈθɪŋk ˌaʊtˈsaɪd ðə ˈbɑks/",
+            "originalMeaning": "To think creatively and unconventionally, not limited by usual assumptions; common in business speech and now somewhat clichéd.",
+            "synonyms": [
+              "think creatively",
+              "be innovative",
+              "think differently"
+            ],
+            "antonyms": [
+              "play it safe",
+              "think conventionally"
+            ],
+            "examples": [
+              "We need someone who can think outside the box on this marketing campaign.",
+              "The teacher encouraged the kids to think outside the box with their science projects."
+            ],
+            "historicalEvolution": "Popularized in American management consulting in the 1970s and 1980s, often linked to the nine-dots puzzle, which is solved only by drawing lines beyond the square formed by the dots."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈbɑks əv",
-          "fastIpa": "ə ˈbɑks əv",
-          "notes": "重音落在 box 上，元音 /ɑ/，词尾 /ks/ 连读；of 弱读为 əv。"
+          "slowIpa": "/ə ˈbɑks əv/",
+          "fastIpa": "/əˈbɑksəv/",
+          "carefulSpeakerGuide": "uh-BOX-uv. Stress 'box' with the open American 'ah' /ɑ/, then the cluster ks.",
+          "fastSpeechFeatures": [
+            "The s of 'box' links into 'of': BAHK-suv.",
+            "'Of' reduces to /ə/ before a consonant: 'a box a cereal'."
+          ],
+          "intonationAndChunking": "'a box of DOnuts' — one chunk with the main stress on the contents.",
+          "keyDifference": "Use the open /ɑ/ ('bahks'), not a rounded British 'o', and keep both k and s in the ending."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标 bɑks，of 弱读为 əv。硬盒用 box，纸盒装的牛奶、鸡蛋常用 carton。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Partitive construction",
+              "excerpt": "a box of",
+              "explanation": "Plural 'boxes' /ˈbɑksəz/: 'two boxes of cereal'. 'A box of chocolates' is the contents; 'a chocolate box' is the container. Agreement normally follows 'box': 'A box of tissues costs two dollars.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an office worker opens a box of assorted donuts on a conference table as smiling coworkers reach in; medium shot, bright natural office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈbɑksəv/"
       }
     },
     {
       "id": "18",
       "word": "a can of",
       "chinese": "一罐",
-      "ipa": "ə ˈkæn əv",
+      "ipa": "/əˈkænəv/",
       "image": "vocab/measure-words/18.webp",
       "analysis": {
-        "sense": "One metal can as a container measure for food or drink.",
-        "definition": "A measure phrase counting by the can: a can of soup, beans, soda, or tuna.",
-        "examples": [
-          "Open a can of tomatoes for the sauce.",
-          "He drank a can of soda with lunch."
-        ],
-        "forms": [
-          "two cans of"
-        ],
-        "wordFamily": [
-          {
-            "word": "can",
-            "pos": "noun",
-            "chinese": "罐；听"
-          },
-          {
-            "word": "canned",
-            "pos": "adjective",
-            "chinese": "罐装的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "a tin of",
-          "a bottle of"
-        ],
-        "history": "can 源自古英语 canne（容器、杯），后来专指金属罐；美国罐头食品工业让 can 成了标准量词。",
-        "mnemonic": "can 是金属罐：汤、豆子、汽水按罐数，就是 a can of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a can of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物、做饭语境高频；美国超市罐头区全是 can。"
-        },
+        "translation": "一罐；一听",
         "americanEnglish": {
           "status": "american",
-          "explanation": "a can of 是美式标准说法，英式更常说 a tin of；美国超市、食谱一律用 can。",
+          "explanation": "Yes — 'a can of' is the American word for food or drink in a sealed metal container; British English usually says 'a tin of' for food and 'a can of' only for drinks.",
           "evidence": [
-            "美国食谱 a can of beans 是标准计量",
-            "汽水在美国按 can 卖"
+            "American recipes call for 'one 15-ounce can of black beans'.",
+            "British 'tinned tomatoes' is American 'canned tomatoes'.",
+            "'A can of soda' is the everyday American phrase for one serving of soft drink."
           ]
         },
+        "terms": [
+          {
+            "term": "a can of",
+            "chinese": "一罐；一听",
+            "ipa": "/ə ˈkæn əv/",
+            "originalMeaning": "The amount a sealed metal can holds, used for preserved food, soft drinks, and beer, or aerosol products like paint.",
+            "synonyms": [
+              "a tin of",
+              "a cylinder of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add a can of diced tomatoes and let it simmer for twenty minutes.",
+              "He cracked open a can of soda and sat down to watch the game."
+            ],
+            "historicalEvolution": "From Old English 'canne' (cup, vessel). 'Can' for a sealed tin container came into American use in the 1800s as canned food spread, while British English adopted 'tin'."
+          },
+          {
+            "term": "open a can of worms",
+            "chinese": "自找麻烦；捅马蜂窝",
+            "ipa": "/ˈoʊpən ə ˈkæn əv ˈwɝmz/",
+            "originalMeaning": "To start dealing with a matter that will cause many new, complicated problems; the image is a can of fishing bait that spills everywhere.",
+            "synonyms": [
+              "stir up trouble",
+              "open Pandora's box",
+              "kick a hornet's nest"
+            ],
+            "antonyms": [
+              "let sleeping dogs lie",
+              "leave well enough alone"
+            ],
+            "examples": [
+              "Asking who paid for the trip would open a can of worms at the family dinner.",
+              "Changing the vacation policy opened a whole can of worms with the union."
+            ],
+            "historicalEvolution": "American in origin, recorded from the mid-twentieth century; it refers to the cans of live worms sold as fishing bait."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈkæn əv",
-          "fastIpa": "ə ˈkæn əv",
-          "notes": "重音落在 can 上，元音 /æ/ 嘴张大；of 弱读为 əv。"
+          "slowIpa": "/ə ˈkæn əv/",
+          "fastIpa": "/əˈkænəv/",
+          "carefulSpeakerGuide": "uh-CAN-uv. Stress the noun 'can' and give it the full /æ/ vowel, as in 'cat'.",
+          "fastSpeechFeatures": [
+            "The n links into 'of': CAN-nuv.",
+            "'Of' reduces to /ə/ before a consonant: 'a can a soup'."
+          ],
+          "intonationAndChunking": "'a can of SOda' — one chunk with the main stress on the contents.",
+          "keyDifference": "The noun 'can' is always a full, stressed /kæn/; do not reduce it to /kən/ the way the verb 'can' reduces."
         },
-        "usageNotes": "海报标音不规范，本卡按美式重标 kæn，of 弱读为 əv。⚠️ 美国说 a can of，英国常说 a tin of，在美国购物、看食谱请用 can。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "can",
+              "explanation": "Countable: 'two cans of beans'. Compounds put the contents first: 'a soda can', 'a paint can'. The adjective is 'canned' (canned soup) and the verb 'can' means to preserve food in cans or jars."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home cook pours a can of diced tomatoes into a simmering pot on the stove, an opened can of beans waiting on the counter; medium close-up, warm kitchen light with a little steam. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈkænəv/"
       }
     },
     {
       "id": "19",
       "word": "a tube of",
       "chinese": "一管",
-      "ipa": "ə ˈtub əv",
+      "ipa": "/əˈtubəv/",
       "image": "vocab/measure-words/19.webp",
       "analysis": {
-        "sense": "One tube as a container measure for paste-like products.",
-        "definition": "A measure phrase for squeezable tubes: a tube of toothpaste, paint, or cream.",
-        "examples": [
-          "We need a new tube of toothpaste.",
-          "She used up a whole tube of paint on the mural."
-        ],
-        "forms": [
-          "two tubes of"
-        ],
-        "wordFamily": [
-          {
-            "word": "tube",
-            "pos": "noun",
-            "chinese": "管子；软管"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "tube 源自拉丁语 tubus（管子），经法语进入英语；可挤压的软管装牙膏、颜料，量词随之固定。",
-        "mnemonic": "tube 是软管：牙膏、颜料挤着用的，就是 a tube of。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common measure words showing the English word 'a tube of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物、家居语境高频；美国牙膏按 tube 卖。"
-        },
+        "translation": "一管；一支",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市 a tube of toothpaste 是日常说法。",
+          "explanation": "Yes — 'a tube of' is the normal American measure for paste-like products in a squeezable container: toothpaste, lotion, ointment, paint, lipstick.",
           "evidence": [
-            "美国牙膏、药膏按 tube 卖",
-            "画材店 a tube of paint 是标准说法"
+            "Drugstores sell 'a tube of toothpaste' or 'a tube of Neosporin'.",
+            "'A tube of lipstick' is the standard phrase in cosmetics.",
+            "Shared with British English; Americans say /tub/ with no y sound."
           ]
         },
+        "terms": [
+          {
+            "term": "a tube of",
+            "chinese": "一管；一支",
+            "ipa": "/ə ˈtub əv/",
+            "originalMeaning": "The amount held in a soft, squeezable container with a cap, used for pastes and creams such as toothpaste, ointment, or paint.",
+            "synonyms": [
+              "a squeeze tube of",
+              "a container of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I packed a travel-size tube of toothpaste in my carry-on.",
+              "She bought a tube of blue paint for her art class."
+            ],
+            "historicalEvolution": "From French 'tube', from Latin 'tubus' (pipe). Collapsible metal paint tubes were invented in 1841, and toothpaste in tubes followed in the 1890s, giving the measure phrase its modern use."
+          },
+          {
+            "term": "go down the tubes",
+            "chinese": "完蛋；付诸东流",
+            "ipa": "/ˌɡoʊ ˌdaʊn ðə ˈtubz/",
+            "originalMeaning": "To fail or be ruined, often gradually; informal American idiom picturing something being flushed down a drain.",
+            "synonyms": [
+              "go down the drain",
+              "fall apart",
+              "go to pot"
+            ],
+            "antonyms": [
+              "take off",
+              "thrive",
+              "turn around"
+            ],
+            "examples": [
+              "The company went down the tubes after the CEO left.",
+              "All my plans for the weekend went down the tubes when I got sick."
+            ],
+            "historicalEvolution": "American slang recorded from the 1960s, probably from the image of drainpipes or a toilet; its exact origin is uncertain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈtub əv",
-          "fastIpa": "ə ˈtub əv",
-          "notes": "重音落在 tube 上，美式读 /tub/，t 后直接接长元音 u；of 弱读为 əv。"
+          "slowIpa": "/ə ˈtub əv/",
+          "fastIpa": "/əˈtubəv/",
+          "carefulSpeakerGuide": "uh-TOOB-uv. Stress 'tube', said like 'toob' with a long /u/ and no y sound after t in American English.",
+          "fastSpeechFeatures": [
+            "The b links into 'of': TOO-buv.",
+            "'Of' reduces to /ə/ before a consonant: 'a tube a toothpaste'."
+          ],
+          "intonationAndChunking": "'a tube of TOOTHpaste' — one chunk with the main stress on the product.",
+          "keyDifference": "Say American /tub/ ('toob'), not British /tjuːb/ ('tyoob') or 'choob', and voice the final b."
         },
-        "usageNotes": "⚠️ 海报把 tube 标成带 j 的读法（英式倾向），美式读 tub、不加 j 音，本卡按美式重标；of 弱读为 əv。a tube of 用于可挤压的软管装产品。"
+        "grammar": {
+          "structure": "Partitive measure phrase: article + countable noun + 'of' + noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tube",
+              "explanation": "Countable: 'two tubes of paint'. 'The tube' is also informal American for television ('watching the tube') and British slang for the London Underground."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person at a bathroom sink squeezes a strip of toothpaste from a nearly empty tube onto a toothbrush; close-up of hands and tube, soft morning light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈtubəv/"
       }
     }
   ]

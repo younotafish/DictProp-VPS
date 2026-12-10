@@ -13,1009 +13,1497 @@
       "id": "01",
       "word": "acne",
       "chinese": "痤疮",
-      "ipa": "ˈækni",
+      "ipa": "/ˈækni/",
       "image": "vocab/skin-problems/01.webp",
       "analysis": {
-        "sense": "A skin condition where pores get clogged and inflamed, causing pimples, most common on the face during the teenage years.",
-        "definition": "Inflamed, clogged pores that produce pimples, blackheads, and sometimes painful bumps, mainly on the face, back, and shoulders.",
-        "examples": [
-          "Teenagers often get acne on their foreheads and chins.",
-          "She tried a new cleanser to clear up her acne."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "acneic",
-            "pos": "adjective",
-            "chinese": "易生痤疮的"
-          }
-        ],
-        "synonyms": [
-          "breakouts",
-          "pimples"
-        ],
-        "antonyms": [
-          "clear skin"
-        ],
-        "confusables": [
-          "eczema"
-        ],
-        "history": "源自希腊语 akme（尖点、顶峰）的误拼，经新拉丁语进入英语；本指皮肤上冒出的『尖点』，19 世纪起固定指痤疮这种毛孔堵塞发炎的皮肤问题。",
-        "mnemonic": "acne 里的 ac- 像『冒尖』：毛孔堵住后一个个尖尖的小包冒出来，就是痤疮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Acne' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "日常与皮肤科都通用；美国人日常也常说 breakouts（爆痘），acne 是更准确的统称。"
-        },
+        "translation": "痤疮；粉刺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国皮肤科与护肤品说明里 acne 是标准词。",
+          "explanation": "Yes — 'acne' is the normal American word for the skin condition, used by dermatologists, drugstores and teenagers alike; individual spots are 'pimples' or 'zits'.",
           "evidence": [
-            "美国护肤品标签常见 acne treatment / acne-prone skin",
-            "美国人口语常说 adult acne（成人痘）"
+            "American drugstore aisles and product labels say 'acne treatment', 'acne wash' and 'acne spot treatment'.",
+            "'Acne' names the condition and is uncountable; for one spot Americans say 'a pimple' or, casually, 'a zit', never 'an acne'.",
+            "Shared with British English; there is no regional difference in meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "acne",
+            "chinese": "痤疮；粉刺",
+            "ipa": "/ˈækni/",
+            "originalMeaning": "A skin condition in which clogged, inflamed pores produce pimples, blackheads and sometimes painful bumps, mostly on the face, chest and back. Neutral; used in both medical and everyday speech.",
+            "synonyms": [
+              "pimples",
+              "breakouts",
+              "zits"
+            ],
+            "antonyms": [
+              "clear skin"
+            ],
+            "examples": [
+              "My acne got a lot better after the dermatologist switched my prescription.",
+              "She still gets acne along her jaw whenever she's stressed about work."
+            ],
+            "historicalEvolution": "From Modern Latin, ultimately Greek; it is usually explained as a copyist's misspelling of Greek 'akmē' (point, peak) in a late-ancient medical text. It appears in English medical writing in the early 1800s and became the everyday name for the condition in the 20th century."
+          },
+          {
+            "term": "acne scars",
+            "chinese": "痘疤；痘印",
+            "ipa": "/ˈækni ˌskɑrz/",
+            "originalMeaning": "Permanent marks, pits or uneven patches left on the skin after severe or picked acne has healed. Common in skincare and dermatology talk.",
+            "synonyms": [
+              "pockmarks",
+              "pitting"
+            ],
+            "antonyms": [
+              "smooth skin"
+            ],
+            "examples": [
+              "He's looking into laser treatment for the acne scars on his cheeks.",
+              "Picking at pimples is the fastest way to end up with acne scars."
+            ],
+            "historicalEvolution": "A transparent compound of 'acne' and 'scar'. It became a standard phrase in the 20th century as cosmetic dermatology developed treatments aimed specifically at it."
+          },
+          {
+            "term": "cystic acne",
+            "chinese": "囊肿性痤疮",
+            "ipa": "/ˈsɪstɪk ˈækni/",
+            "originalMeaning": "A severe form of acne with deep, painful, pus-filled lumps under the skin that often leave scars. Medical, but widely used by patients.",
+            "synonyms": [
+              "severe acne",
+              "nodular acne"
+            ],
+            "antonyms": [
+              "mild acne"
+            ],
+            "examples": [
+              "Her cystic acne didn't respond to drugstore products, so her doctor prescribed Accutane.",
+              "Cystic acne can hurt even when you're not touching it."
+            ],
+            "historicalEvolution": "'Cystic' comes from 'cyst', from Greek 'kystis' (bladder, pouch). Dermatologists used the phrase from the late 1800s, and it entered everyday American speech with the spread of prescription acne drugs in the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæk ni",
-          "fastIpa": "ˈækni",
-          "notes": "重音在第一音节；结尾 -ne 读 /ni/，别读成『尼』的拖长音。"
+          "slowIpa": "/ˈæk.ni/",
+          "fastIpa": "/ˈækni/",
+          "carefulSpeakerGuide": "Two syllables: AK-nee, stress on the first. The first vowel is the wide æ of 'cat', not 'eh'; close the k fully before the n, with no vowel slipped in between.",
+          "fastSpeechFeatures": [
+            "The k is unreleased into the n: 'acne' sounds like /ˈæk̚ni/.",
+            "In 'acne scars' the final ee of acne links straight into the s cluster."
+          ],
+          "intonationAndChunking": "Alone it falls: AC-ne↘. In compounds the stress stays on acne's first syllable: 'AC-ne scars', 'AC-ne treatment'; in 'CYS-tic AC-ne' the second word carries the main beat.",
+          "keyDifference": "Do not say 'ak-uh-nee' with three syllables, and do not flatten æ to 'eh'; it is a crisp two-syllable AK-nee."
         },
-        "usageNotes": "acne 是统称（痤疮），单个痘更常说 a pimple 或 a zit（俚语）；护肤语境的 breakout 指突然爆痘。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "acne",
+              "explanation": "No plural and no 'an': say 'I have acne', 'bad acne', 'a lot of acne'. For a single spot use 'a pimple' or 'a zit'. Common patterns: 'suffer from acne', 'treat acne', 'acne-prone skin' (hyphenated before a noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage boy leans toward a bathroom mirror in soft morning window light, frowning as he looks at a cluster of red pimples on his cheek and chin; close-up over-the-shoulder shot with the reflection in focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈækni/"
       }
     },
     {
       "id": "02",
       "word": "allergy",
       "chinese": "过敏",
-      "ipa": "ˈælərdʒi",
+      "ipa": "/ˈælɚdʒi/",
       "image": "vocab/skin-problems/02.webp",
       "analysis": {
-        "sense": "A reaction by the body's immune system to something normally harmless, like pollen, dust, certain foods, or a skin cream.",
-        "definition": "An immune-system overreaction to a normally harmless substance, causing sneezing, itching, rashes, or swelling.",
-        "examples": [
-          "Her allergy to dust makes her sneeze every spring.",
-          "He has a peanut allergy, so he reads every label."
-        ],
-        "forms": [
-          "allergies"
-        ],
-        "wordFamily": [
-          {
-            "word": "allergic",
-            "pos": "adjective",
-            "chinese": "过敏的"
-          },
-          {
-            "word": "allergen",
-            "pos": "noun",
-            "chinese": "过敏原"
-          }
-        ],
-        "synonyms": [
-          "hypersensitivity",
-          "reaction"
-        ],
-        "antonyms": [
-          "immunity",
-          "tolerance"
-        ],
-        "confusables": [
-          "energy"
-        ],
-        "history": "源自希腊语 allos（别的、异常的）加 ergon（作用），经德语 Allergie 在 20 世纪初进入英语；字面是身体对寻常物质起了『异常反应』。",
-        "mnemonic": "allergy 开头的 all- 像『全都』：全身免疫系统对一样普通东西全体过度反应，就是过敏。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Allergy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；have an allergy to + 物质是最标准句型。"
-        },
+        "translation": "过敏；过敏症",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国医疗与食品标签语境里 allergy 是核心词。",
+          "explanation": "Yes — 'allergy' is the standard American word, both for the condition and for a specific sensitivity ('a peanut allergy'); in conversation Americans often use the adjective: 'I'm allergic to cats.'",
           "evidence": [
-            "美国食品标签上的 allergy warning（过敏警告）",
-            "美国人常说 seasonal allergies（季节性过敏）"
+            "Restaurant menus and school forms ask about 'food allergies'; pharmacies sell 'allergy medicine' such as antihistamines.",
+            "Americans say 'allergy season' for spring pollen and 'my allergies are acting up' for hay fever symptoms.",
+            "For a skin response, the usual phrase is 'an allergic reaction', with 'allergy' naming the underlying sensitivity."
           ]
         },
+        "terms": [
+          {
+            "term": "allergy",
+            "chinese": "过敏；过敏症",
+            "ipa": "/ˈælɚdʒi/",
+            "originalMeaning": "An abnormal immune reaction to a normally harmless substance such as pollen, a food, a metal or a skincare ingredient, causing itching, rashes, sneezing or swelling.",
+            "synonyms": [
+              "sensitivity",
+              "hypersensitivity",
+              "intolerance"
+            ],
+            "antonyms": [
+              "tolerance",
+              "immunity"
+            ],
+            "examples": [
+              "The new face cream gave me hives, so I think I have an allergy to one of the fragrances.",
+              "My son's school is nut-free because so many kids have allergies."
+            ],
+            "historicalEvolution": "Coined in German as 'Allergie' in 1906 by the Austrian pediatrician Clemens von Pirquet, from Greek 'allos' (other, different) and 'ergon' (work, action), meaning an altered reaction. It entered English within a few years."
+          },
+          {
+            "term": "food allergy",
+            "chinese": "食物过敏",
+            "ipa": "/ˈfud ˌælɚdʒi/",
+            "originalMeaning": "An immune reaction to a particular food, such as peanuts, shellfish, milk or eggs, which can range from hives to life-threatening anaphylaxis.",
+            "synonyms": [
+              "food sensitivity"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our server asked if anyone at the table had a food allergy before we ordered.",
+              "She carries an EpiPen because of a severe food allergy."
+            ],
+            "historicalEvolution": "A compound formed soon after 'allergy' entered English in the early 20th century. It became an everyday American phrase from the 1990s as peanut allergies drew public attention and food labeling laws followed."
+          },
+          {
+            "term": "allergy season",
+            "chinese": "过敏季节；花粉季",
+            "ipa": "/ˈælɚdʒi ˌsizən/",
+            "originalMeaning": "The time of year, mainly spring and early fall, when pollen counts are high and people with hay fever have symptoms. Very common in American weather reports and ads.",
+            "synonyms": [
+              "pollen season",
+              "hay fever season"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Allergy season hit early this year, and I've been sneezing since March.",
+              "The local news gives a pollen count every morning during allergy season."
+            ],
+            "historicalEvolution": "Formed from 'allergy' and 'season' in 20th-century American usage, popularized by antihistamine advertising and TV weather forecasts."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæ lɚ dʒi",
-          "fastIpa": "ˈælərdʒi",
-          "notes": "重音在第一音节；中间 -ler- 美式带儿化 /lɚ/，结尾 -gy 读 /dʒi/。"
+          "slowIpa": "/ˈæl.ɚ.dʒi/",
+          "fastIpa": "/ˈælɚdʒi/",
+          "carefulSpeakerGuide": "Three syllables: AL-er-jee, stress on the first. Start with the open æ of 'cat'; the middle is a light r-colored schwa; the g is the soft 'j' sound, not a hard g.",
+          "fastSpeechFeatures": [
+            "The middle syllable is a short r-colored schwa /ɚ/, almost swallowed between the stressed AL and -gy.",
+            "The l before ɚ is a light l that slides straight into the r-coloring."
+          ],
+          "intonationAndChunking": "Alone it falls: AL-ler-gy↘. In compounds the first word of the compound takes the main stress: 'FOOD allergy', 'ALlergy season', 'ALlergy medicine'.",
+          "keyDifference": "Keep the stress on the first syllable; the adjective 'allergic' moves it (a-LER-gic), and mixing the two patterns is the most common mistake."
         },
-        "usageNotes": "⚠️ 海报 IPA 把中间音节标得含混，本卡按标准美式 ˈælərdʒi 重标。be allergic to 某物 = 对某物过敏。"
+        "grammar": {
+          "structure": "Countable noun (also used uncountably for the condition in general)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "allergy",
+              "explanation": "Plural 'allergies'. Use 'an allergy to something' (not 'of' or 'for'): 'an allergy to penicillin'. 'My allergies' in casual speech usually means seasonal hay fever. Word family: 'allergic' (adjective, stress on -LER-), 'allergen' (the trigger), 'allergist' (the doctor). Common error: 'I am allergy to…' should be 'I am allergic to…' or 'I have an allergy to…'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a bright bathroom holds her forearm up to the window light, studying red, raised, itchy blotches that appeared after trying a new lotion, the open unlabeled bottle on the counter; medium close-up, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈælɚdʒi/"
       }
     },
     {
       "id": "03",
       "word": "blister",
       "chinese": "水泡",
-      "ipa": "ˈblɪstɚ",
+      "ipa": "/ˈblɪstɚ/",
       "image": "vocab/skin-problems/03.webp",
       "analysis": {
-        "sense": "A small raised bubble of skin filled with clear fluid, caused by rubbing, burning, or friction.",
-        "definition": "A small pocket of fluid that forms under the skin after friction, a burn, or an infection; also the verb for forming one.",
-        "examples": [
-          "New shoes gave her a blister on her heel.",
-          "Don't pop that blister — let it heal on its own."
-        ],
-        "forms": [
-          "blisters",
-          "blistered",
-          "blistering"
-        ],
-        "wordFamily": [
-          {
-            "word": "blistering",
-            "pos": "adjective",
-            "chinese": "起泡的；极热的"
-          }
-        ],
-        "synonyms": [
-          "bubble",
-          "sore"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "blizzard"
-        ],
-        "history": "源自中古英语 blister，与古法语 blestre（肿块、疙瘩）有关，可能来自日耳曼语源的『膨胀』一词；核心画面是皮肤被顶起一个鼓包。",
-        "mnemonic": "blister 像被吹起的『鼓包』：皮肤下面顶着一包水，鼓起来就是水泡。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Blister' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，新鞋磨脚、烫伤话题里最常用。"
-        },
+        "translation": "水泡；水疱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音带儿化尾音 /tɚ/，本卡已按美式重标。",
+          "explanation": "Yes — 'blister' is the everyday American word for a fluid-filled bubble on the skin, from new shoes, a burn or rowing.",
           "evidence": [
-            "美国人常说 a blister on my heel",
-            "急救建议里常见的 don't pop a blister"
+            "Drugstores sell 'blister bandages' and 'blister pads'; runners and hikers talk constantly about 'getting blisters'.",
+            "It works as a verb too: 'my feet blistered', and as an adjective in 'blistering heat' (very hot) and 'a blistering review' (harsh).",
+            "Shared with British English; no regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "blister",
+            "chinese": "水泡；水疱",
+            "ipa": "/ˈblɪstɚ/",
+            "originalMeaning": "A small raised pocket of clear fluid under the outer layer of skin, caused by friction, a burn, frost or infection.",
+            "synonyms": [
+              "bubble",
+              "vesicle",
+              "bleb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I broke in my new hiking boots too fast and got a huge blister on my heel.",
+              "Grabbing the hot pan handle left a blister on my palm."
+            ],
+            "historicalEvolution": "Recorded in Middle English around 1300. Its source is uncertain; it may come from Old French 'blestre' (a swelling) or be related to Middle Dutch 'bluyster', both perhaps connected with words for blowing or swelling up."
+          },
+          {
+            "term": "pop a blister",
+            "chinese": "挑破水泡",
+            "ipa": "/ˌpɑp ə ˈblɪstɚ/",
+            "originalMeaning": "To break a blister so the fluid drains out. Doctors usually advise against it because the intact skin protects against infection.",
+            "synonyms": [
+              "drain a blister",
+              "lance a blister"
+            ],
+            "antonyms": [
+              "leave a blister alone"
+            ],
+            "examples": [
+              "My coach told me not to pop the blister and just cover it with a bandage.",
+              "If you have to pop a blister, sterilize the needle first."
+            ],
+            "historicalEvolution": "Uses 'pop' in its sense of bursting with a small sound, a sense dating from the 1500s, combined with 'blister' in modern informal American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈblɪ stɚ",
-          "fastIpa": "ˈblɪstɚ",
-          "notes": "重音在第一音节；词尾 -ter 美式读 /tɚ/ 带儿化，别读成英式的 /tə/。"
+          "slowIpa": "/ˈblɪs.tɚ/",
+          "fastIpa": "/ˈblɪstɚ/",
+          "carefulSpeakerGuide": "Two syllables: BLIS-ter, stress on the first. Keep 'bl' as one cluster with no vowel between b and l; the i is short as in 'sit', not 'ee'; end with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The t after s is not flapped; it stays a plain unaspirated t: /ˈblɪstɚ/.",
+            "The final -er is a single r-colored vowel /ɚ/, with no separate 'uh' before the r."
+          ],
+          "intonationAndChunking": "Alone it falls: BLIS-ter↘. In 'pop a BLIS-ter' the noun carries the main stress; in 'got a BLIS-ter on my HEEL' both nouns are stressed.",
+          "keyDifference": "Use the short lax i of 'sit'; 'bleester' with a long ee is the most noticeable error."
         },
-        "usageNotes": "⚠️ 海报 IPA 写成英式无儿化形式，本卡按美式 ˈblɪstɚ 重标。fever blister 指唇疱疹，是美国常见说法。"
+        "grammar": {
+          "structure": "Countable noun (also an intransitive or transitive verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "blister",
+              "explanation": "Plural 'blisters'. Typical patterns: 'get a blister', 'a blister on my heel/toe/palm', 'the blister burst/popped'. As a verb: 'my hands blistered' (intransitive), 'the sun blistered the paint' (transitive). The participle adjective 'blistering' means extremely hot or harsh: 'blistering heat', 'blistering criticism'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hiker sitting on a rock beside a forest trail, one boot off, inspecting a swollen fluid-filled blister on her heel while holding an adhesive bandage; close-up at foot level, dappled afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈblɪstɚ/"
       }
     },
     {
       "id": "04",
       "word": "burn",
       "chinese": "烧伤",
-      "ipa": "bɝn",
+      "ipa": "/bɝn/",
       "image": "vocab/skin-problems/04.webp",
       "analysis": {
-        "sense": "An injury to the skin or body caused by heat, fire, chemicals, electricity, or the sun.",
-        "definition": "Damage to skin or tissue from heat, flame, chemicals, or radiation; as a verb, to be injured or to injure this way, or to be on fire.",
-        "examples": [
-          "He got a burn on his hand from the hot pan.",
-          "Be careful — that soup will burn your tongue."
-        ],
-        "forms": [
-          "burns",
-          "burned",
-          "burning"
-        ],
-        "wordFamily": [
-          {
-            "word": "burning",
-            "pos": "adjective",
-            "chinese": "灼热的；燃烧的"
-          }
-        ],
-        "synonyms": [
-          "scald",
-          "singe"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "barn"
-        ],
-        "history": "源自古英语 byrnan / beornan（燃烧），是日耳曼语老词；动词『燃烧』与名词『烧伤』同形，烧伤就是被燃烧伤到的结果。",
-        "mnemonic": "burn 一个词两头通：火在 burn（烧），皮肤被烧到的伤也叫 burn。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Burn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；烫伤程度用 first-degree / second-degree burn 描述。"
-        },
+        "translation": "烧伤；烫伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法是单个儿化元音 /bɝn/，海报 IPA 末尾字符已失真。",
+          "explanation": "Yes — 'burn' is the everyday and medical American word for skin damage from heat, flame, chemicals, electricity or the sun.",
           "evidence": [
-            "美国急救语境的 treat a burn",
-            "厨房里常见的 I burned my hand"
+            "Doctors and first-aid guides grade them as 'first-degree', 'second-degree' and 'third-degree burns'; hospitals have 'burn units'.",
+            "Americans use 'burn' for scalds from hot liquid too ('I burned my tongue on the coffee'), where British speakers sometimes say 'scald'.",
+            "As a verb it is regular in American English: 'burned', rarely 'burnt' except as an adjective ('burnt toast')."
           ]
         },
+        "terms": [
+          {
+            "term": "burn",
+            "chinese": "烧伤；烫伤",
+            "ipa": "/bɝn/",
+            "originalMeaning": "An injury to skin or tissue caused by heat, fire, hot liquid, chemicals, electricity or radiation; as a verb, to injure the skin this way.",
+            "synonyms": [
+              "scald",
+              "scorch"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She ran the burn under cool water for ten minutes after touching the oven rack.",
+              "I burned my fingers on the curling iron again this morning."
+            ],
+            "historicalEvolution": "From two Old English verbs, 'beornan' (to be on fire) and 'bærnan' (to set on fire), which merged in Middle English. The noun meaning an injury caused by burning is recorded from the 1500s."
+          },
+          {
+            "term": "first-degree burn",
+            "chinese": "一度烧伤",
+            "ipa": "/ˌfɝst dɪˌɡri ˈbɝn/",
+            "originalMeaning": "The mildest burn, affecting only the outer layer of skin, which turns red and sore but does not blister; second-degree burns blister, and third-degree burns destroy the full skin thickness.",
+            "synonyms": [
+              "superficial burn",
+              "minor burn"
+            ],
+            "antonyms": [
+              "third-degree burn"
+            ],
+            "examples": [
+              "Most sunburns are first-degree burns, though a bad one can blister.",
+              "The nurse said it was just a first-degree burn and to keep it moisturized."
+            ],
+            "historicalEvolution": "Grading burns by degree goes back to European surgeons of the 1600s–1800s. 'Third degree' later gave English the idiom 'give someone the third degree' (interrogate harshly), though its origin is debated."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bɝn",
-          "fastIpa": "bɝn",
-          "notes": "只有一个音节，核心是儿化元音 /ɝ/，嘴唇收圆、舌尖微卷。"
+          "slowIpa": "/ˈbɝn/",
+          "fastIpa": "/bɝn/",
+          "carefulSpeakerGuide": "One syllable: BURN. The vowel is the r-colored /ɝ/ of 'bird' and 'her', held as one sound; finish with a clear n.",
+          "fastSpeechFeatures": [
+            "The past tense 'burned' is one syllable /bɝnd/, and the d often drops before a consonant: 'burned my hand' sounds like /bɝn maɪ hænd/."
+          ],
+          "intonationAndChunking": "Alone it falls: BURN↘. In 'a first-degree BURN' the noun takes the main stress; in 'I BURNED my HAND' both verb and noun are stressed.",
+          "keyDifference": "Do not split the vowel into 'buh-ern' or say 'bun'; the tongue curls back for one continuous r-colored vowel."
         },
-        "usageNotes": "⚠️ 海报 IPA 末尾印成 m 一类字符（/bɜ:m/），系字符失真，本卡按美式 bɝn 重标。与 scald 区别：scald 专指被热水/蒸汽烫伤。 与《形容疼痛》主题的 burn（灼痛，疼痛质地义）区分：本条指烧伤这一损伤本身。"
+        "grammar": {
+          "structure": "Countable noun (also a verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "burn",
+              "explanation": "Plural 'burns': 'a burn on my arm', 'treat a burn', 'a minor/serious/severe burn'. As a verb: 'burn yourself', 'burn your hand on something'. American English uses 'burned' for the past tense and past participle; 'burnt' is mostly an adjective ('burnt toast'). Related: 'sunburn', 'heartburn', 'burn cream'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a home kitchen, a man holds the back of his reddened hand under cool running tap water, a hot baking sheet on the stove behind him; medium close-up at sink level, warm evening kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bɝn/"
       }
     },
     {
       "id": "05",
       "word": "chapping",
       "chinese": "皲裂",
-      "ipa": "ˈtʃæpɪŋ",
+      "ipa": "/ˈtʃæpɪŋ/",
       "image": "vocab/skin-problems/05.webp",
       "analysis": {
-        "sense": "Skin becoming dry, rough, cracked, and sore, usually on the lips or hands, from cold or dry weather.",
-        "definition": "The process or result of skin cracking and becoming sore from dryness or cold — most often chapped lips and hands in winter.",
-        "examples": [
-          "Winter wind causes chapping on his hands every year.",
-          "She uses hand cream to prevent chapping."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "chap",
-            "pos": "verb",
-            "chinese": "（皮肤）皲裂"
-          },
-          {
-            "word": "chapped",
-            "pos": "adjective",
-            "chinese": "皲裂的；干裂的"
-          }
-        ],
-        "synonyms": [
-          "cracking",
-          "dryness"
-        ],
-        "antonyms": [
-          "smoothness",
-          "moisture"
-        ],
-        "confusables": [
-          "chopping"
-        ],
-        "history": "chap 源自中古英语 chappen（裂开、劈开），是拟声兼动作的老词；chapping 就是皮肤干到『裂开』的进行与结果，冬天嘴唇和手背最典型。",
-        "mnemonic": "chap 是『裂开』：皮肤干裂的过程叫 chapping，裂好的状态叫 chapped。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Chapping' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "多见于护肤说明与健康写作；日常口语里美国人更常直接用形容词 chapped（如 chapped lips）。"
-        },
+        "translation": "皲裂；干裂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国护肤品语境里 prevents chapping 是常见表述。",
+          "explanation": "No — 'chapping' is a real word, but as a noun it sounds clinical and rare; Americans almost always use the adjective: 'chapped lips', 'my hands are chapped'.",
           "evidence": [
-            "美国唇膏广告常说 stops chapping",
-            "口语高频搭配 chapped lips / chapped hands"
+            "Lip balm ads and pharmacists say 'chapped lips' or 'dry, chapped skin'; 'chapping' appears mainly on product labels ('helps prevent chapping').",
+            "In conversation the verb is common in the passive or adjective form: 'My lips get so chapped in winter.'",
+            "Shared with British English; the American brand name 'ChapStick' is often used generically for lip balm."
           ]
         },
+        "terms": [
+          {
+            "term": "chapping",
+            "chinese": "皲裂；干裂",
+            "ipa": "/ˈtʃæpɪŋ/",
+            "originalMeaning": "The cracking, roughening and soreness of skin, especially lips and hands, caused by cold, wind or dry air. Mostly found on product labels and in medical writing.",
+            "synonyms": [
+              "cracking",
+              "windburn"
+            ],
+            "antonyms": [],
+            "examples": [
+              "This hand cream says it protects against chapping in cold weather.",
+              "Licking your lips actually makes the chapping worse."
+            ],
+            "historicalEvolution": "From the verb 'chap', Middle English 'chappen' (to split, crack), probably related to Middle Dutch and Low German words for splitting. Skin was described as 'chapped' by the 1400s; the noun 'chapping' followed."
+          },
+          {
+            "term": "chapped lips",
+            "chinese": "嘴唇干裂",
+            "ipa": "/ˌtʃæpt ˈlɪps/",
+            "originalMeaning": "Lips that are dry, cracked, flaky and sometimes sore, usually from cold wind, low humidity or lip-licking. The most common use of the word.",
+            "synonyms": [
+              "cracked lips",
+              "dry lips"
+            ],
+            "antonyms": [
+              "soft lips"
+            ],
+            "examples": [
+              "I always keep lip balm in my coat pocket because I get chapped lips every January.",
+              "Skiing all day in the wind gave him badly chapped lips."
+            ],
+            "historicalEvolution": "Uses the past-participle adjective 'chapped', recorded for skin since late Middle English. 'Chapped lips' became the standard phrase in modern English and anchors American lip balm marketing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃæ pɪŋ",
-          "fastIpa": "ˈtʃæpɪŋ",
-          "notes": "重音在第一音节；开头 ch 读 /tʃ/，结尾 -ing 读 /ɪŋ/ 鼻音收尾。"
+          "slowIpa": "/ˈtʃæp.ɪŋ/",
+          "fastIpa": "/ˈtʃæpɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: CHAP-ing, stress on the first. The vowel is the wide æ of 'cat'; -ing ends in the velar ŋ with no hard g released after it. In 'chapped', the -ed is just t: one syllable, CHAPT.",
+          "fastSpeechFeatures": [
+            "In 'chapped lips' the p of chapped is unreleased and the t is very light: /ˌtʃæp̚t ˈlɪps/.",
+            "The p links straight into -ing with no break: CHA-ping."
+          ],
+          "intonationAndChunking": "Alone it falls: CHAP-ping↘. In 'chapped LIPS' and 'chapped HANDS' the noun carries the main stress.",
+          "keyDifference": "Say 'chapped' as one syllable ending in t (CHAPT), never 'chap-ped'."
         },
-        "usageNotes": "本词以动名词形式入卡，指『皮肤干裂（的现象）』；日常说话优先用 chapped：My lips are chapped."
+        "grammar": {
+          "structure": "Uncountable noun (gerund of the verb 'chap')",
+          "points": [
+            {
+              "label": "Gerund",
+              "excerpt": "chapping",
+              "explanation": "Formed from the verb 'chap' (chap, chapped, chapping; the p doubles). As a noun it is uncountable: 'prevent chapping', not 'a chapping'. The adjective 'chapped' is far more common: 'chapped lips/skin/hands', 'My hands are chapped'. Word family: 'ChapStick' (a brand, used generically), 'lip balm'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a snowy city sidewalk, a woman in a knit hat applies lip balm to visibly dry, cracked lips, her breath fogging in the cold air; tight close-up on her face, flat overcast winter light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃæpɪŋ/"
       }
     },
     {
       "id": "06",
       "word": "wrinkle",
       "chinese": "皱纹",
-      "ipa": "ˈrɪŋkəl",
+      "ipa": "/ˈrɪŋkl̩/",
       "image": "vocab/skin-problems/06.webp",
       "analysis": {
-        "sense": "A small line or fold in skin, especially on the face, that appears as a person gets older; also a crease in cloth.",
-        "definition": "A line or fold on the skin caused by aging, sun, or repeated expressions; as a verb, to form such lines or creases.",
-        "examples": [
-          "She noticed a new wrinkle at the corner of her eye.",
-          "Smoking can cause wrinkles to appear earlier."
-        ],
-        "forms": [
-          "wrinkles",
-          "wrinkled",
-          "wrinkling"
-        ],
-        "wordFamily": [
-          {
-            "word": "wrinkled",
-            "pos": "adjective",
-            "chinese": "起皱的"
-          },
-          {
-            "word": "wrinkly",
-            "pos": "adjective",
-            "chinese": "多皱纹的"
-          }
-        ],
-        "synonyms": [
-          "crease",
-          "fine line",
-          "fold"
-        ],
-        "antonyms": [
-          "smooth skin"
-        ],
-        "confusables": [
-          "twinkle"
-        ],
-        "history": "源自古英语 gewrinclian（弯曲、缠绕）一系，本义是『弯出来的纹路』；皮肤或布料上一道道弯弯的折痕，就是 wrinkle。",
-        "mnemonic": "wrinkle 里有 ring 的弯曲感：一圈圈弯出来的细纹，就是皱纹。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Wrinkle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，护肤广告里 anti-wrinkle（抗皱）随处可见。"
-        },
+        "translation": "皱纹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法第二个音节是 /kəl/，海报 IPA 省略了弱元音。",
+          "explanation": "Yes — 'wrinkle' is the everyday American word for lines on aging skin, used on every anti-aging product; 'fine lines' and 'crow's feet' name specific kinds.",
           "evidence": [
-            "美国护肤品常见 anti-wrinkle cream",
-            "口语常说 laugh lines 是 wrinkle 的委婉说法"
+            "Skincare ads promise to 'reduce the appearance of fine lines and wrinkles'.",
+            "Americans also use it for creases in fabric ('iron out the wrinkles') and, figuratively, for a complication or a new twist: 'a new wrinkle'.",
+            "Shared with British English; the figurative 'new wrinkle' is especially common in American journalism."
           ]
         },
+        "terms": [
+          {
+            "term": "wrinkle",
+            "chinese": "皱纹",
+            "ipa": "/ˈrɪŋkəl/",
+            "originalMeaning": "A small line or fold in the skin, especially on the face, that forms with age, sun exposure or repeated expressions; also a crease in fabric or paper.",
+            "synonyms": [
+              "line",
+              "crease",
+              "furrow",
+              "crow's feet"
+            ],
+            "antonyms": [
+              "smoothness"
+            ],
+            "examples": [
+              "My mom swears sunscreen is the reason she has so few wrinkles at sixty.",
+              "He started getting wrinkles around his eyes from squinting at his laptop."
+            ],
+            "historicalEvolution": "Late Middle English, of uncertain origin; it may be a back-formation from Old English 'gewrinclod' (wound, twisted). The sense of lines on aging skin is recorded from the 1500s."
+          },
+          {
+            "term": "iron out the wrinkles",
+            "chinese": "解决小问题；理顺细节",
+            "ipa": "/ˈaɪɚn ˌaʊt ðə ˈrɪŋkəlz/",
+            "originalMeaning": "To fix the small problems or rough spots in a plan, product or process before it works smoothly; literally, to press creases out of cloth with an iron.",
+            "synonyms": [
+              "work out the kinks",
+              "smooth out",
+              "fine-tune"
+            ],
+            "antonyms": [
+              "complicate"
+            ],
+            "examples": [
+              "The app still has bugs, but we'll iron out the wrinkles before launch.",
+              "Let's meet Friday to iron out the wrinkles in the contract."
+            ],
+            "historicalEvolution": "A 20th-century figurative extension of ironing clothes. American business English also says 'work out the kinks' with the same meaning."
+          },
+          {
+            "term": "a new wrinkle",
+            "chinese": "新变化；新问题",
+            "ipa": "/ə ˌnu ˈrɪŋkəl/",
+            "originalMeaning": "An unexpected development, complication or clever new feature in a situation. Common in American news and business writing.",
+            "synonyms": [
+              "a new twist",
+              "a complication",
+              "a curveball"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The CEO's resignation added a new wrinkle to the merger talks.",
+              "This year's tournament has a new wrinkle: a play-in round for the last two spots."
+            ],
+            "historicalEvolution": "American slang from the early 1800s used 'wrinkle' for a clever trick or idea; 'a new wrinkle' kept that sense of novelty and later broadened to mean a complication."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɪŋ kəl",
-          "fastIpa": "ˈrɪŋkəl",
-          "notes": "开头 wr- 只读 /r/，w 不发音；重音在第一音节。"
+          "slowIpa": "/ˈrɪŋ.kəl/",
+          "fastIpa": "/ˈrɪŋkl̩/",
+          "carefulSpeakerGuide": "Two syllables: RING-kul, stress on the first. The w is silent: it starts with r. The n before k is the velar ŋ of 'sing'; the ending is a dark l with almost no vowel before it.",
+          "fastSpeechFeatures": [
+            "The final -le is a syllabic dark l /l̩/: RINK-l.",
+            "The ŋk cluster: the tongue stays at the back of the mouth from ŋ into k."
+          ],
+          "intonationAndChunking": "Alone it falls: WRIN-kle↘. In 'iron OUT the WRIN-kles' the particle and the noun are stressed; in 'a NEW WRIN-kle' the main beat is on wrinkle.",
+          "keyDifference": "Do not pronounce the w, and end in a dark l, not 'wrin-ko' or 'wrin-kuh-lee'."
         },
-        "usageNotes": "⚠️ 海报 IPA 省略弱元音，正确读法是 ˈrɪŋkəl。细纹初期常称 fine lines，深皱纹才多用 wrinkles。"
+        "grammar": {
+          "structure": "Countable noun (also a verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "wrinkle",
+              "explanation": "Plural 'wrinkles', usually used in the plural for faces: 'get wrinkles', 'fine lines and wrinkles'. As a verb it is intransitive or transitive: 'linen wrinkles easily', 'she wrinkled her nose'. Adjectives: 'wrinkled' (having wrinkles), 'wrinkly' (informal), 'wrinkle-free' (of fabric)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling woman in her late sixties on a sunny porch, with deep laugh lines and crow's feet visible around her eyes; close-up portrait, soft late-afternoon side light emphasizing skin texture. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɪŋkl̩/"
       }
     },
     {
       "id": "07",
       "word": "dermatitis",
       "chinese": "皮炎",
-      "ipa": "ˌdɝməˈtaɪtɪs",
+      "ipa": "/ˌdɝməˈtaɪɾɪs/",
       "image": "vocab/skin-problems/07.webp",
       "analysis": {
-        "sense": "Inflammation of the skin that makes it red, itchy, and sometimes swollen or sore, from irritation, allergy, or disease.",
-        "definition": "A general medical term for inflamed skin — red, itchy, irritated patches caused by contact with irritants, allergens, or internal conditions.",
-        "examples": [
-          "The new soap gave him dermatitis on his hands.",
-          "The doctor said the rash was contact dermatitis."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "dermatologist",
-            "pos": "noun",
-            "chinese": "皮肤科医生"
-          },
-          {
-            "word": "dermal",
-            "pos": "adjective",
-            "chinese": "皮肤的"
-          }
-        ],
-        "synonyms": [
-          "eczema",
-          "skin inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "diabetes"
-        ],
-        "history": "由希腊语 derma（皮肤）加 -itis（炎症后缀）构成，是典型的医学构词：dermat-（皮肤）+ -itis（发炎）= 皮炎，与 hepatitis（肝炎）同一种造法。",
-        "mnemonic": "拆开记：derma 是皮肤，-itis 是发炎，拼起来就是皮肤发炎——皮炎。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Dermatitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，医生诊断与药品说明里使用；日常口语里美国人更常说 a rash 或 eczema 描述具体情形。"
-        },
+        "translation": "皮炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法带儿化 /dɝ/，海报 IPA 后半段字符失真，本卡已重标。",
+          "explanation": "Yes — 'dermatitis' is the standard American medical term for inflamed skin; in casual talk people more often say 'a rash' or 'irritated skin'.",
           "evidence": [
-            "美国诊断常见 contact dermatitis（接触性皮炎）",
-            "药房标签上的 dermatitis relief"
+            "American dermatologists and product labels use it in fixed types: 'contact dermatitis', 'atopic dermatitis', 'seborrheic dermatitis'.",
+            "In ordinary conversation, Americans tend to say 'I broke out in a rash' rather than 'I have dermatitis'.",
+            "Shared international medical vocabulary with no regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "dermatitis",
+            "chinese": "皮炎",
+            "ipa": "/ˌdɝməˈtaɪtɪs/",
+            "originalMeaning": "Inflammation of the skin, making it red, itchy, swollen or flaky, caused by irritants, allergens or underlying conditions. A medical umbrella term.",
+            "synonyms": [
+              "skin inflammation",
+              "rash",
+              "eczema"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The dermatologist said the itchy patches on my wrist were dermatitis from my watchband.",
+              "Hairdressers sometimes develop dermatitis from handling dye and shampoo all day."
+            ],
+            "historicalEvolution": "Medical Latin, from Greek 'derma, dermatos' (skin) and '-itis' (inflammation). It appears in English medical writing in the 19th century."
+          },
+          {
+            "term": "contact dermatitis",
+            "chinese": "接触性皮炎",
+            "ipa": "/ˌkɑntækt ˌdɝməˈtaɪtɪs/",
+            "originalMeaning": "Skin inflammation caused by touching something that irritates the skin or triggers an allergy, such as nickel, latex, poison ivy or a fragrance.",
+            "synonyms": [
+              "contact allergy",
+              "irritant rash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Poison ivy is the most common cause of contact dermatitis in the US.",
+              "Her contact dermatitis cleared up once she stopped wearing cheap earrings."
+            ],
+            "historicalEvolution": "Formed in 20th-century dermatology to separate reactions from outside contact from internal causes; patch testing for it was developed in the early 1900s."
+          },
+          {
+            "term": "atopic dermatitis",
+            "chinese": "特应性皮炎",
+            "ipa": "/eɪˌtɑpɪk ˌdɝməˈtaɪtɪs/",
+            "originalMeaning": "The medical name for the most common form of eczema, a long-term, itchy inflammation often beginning in childhood and linked to allergies and asthma.",
+            "synonyms": [
+              "eczema"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our pediatrician diagnosed the baby with atopic dermatitis and recommended a fragrance-free cream.",
+              "Drug ads on American TV often mention atopic dermatitis by name."
+            ],
+            "historicalEvolution": "'Atopic' comes from 'atopy', coined in the 1920s from Greek 'atopia' (out of place, unusualness) for inherited allergic tendencies; the full term became standard in the 1930s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɝ mə ˈtaɪ tɪs",
-          "fastIpa": "ˌdɝməˈtaɪtɪs",
-          "notes": "主重音在第三音节 -ti-；开头 derma 美式读 /dɝmə/ 带儿化。"
+          "slowIpa": "/ˌdɝ.məˈtaɪ.tɪs/",
+          "fastIpa": "/ˌdɝməˈtaɪɾɪs/",
+          "carefulSpeakerGuide": "Four syllables: der-muh-TIE-tis, main stress on the third, secondary on the first. The first vowel is the r-colored /ɝ/ of 'bird'; the second is a quick schwa; -tis has a short i.",
+          "fastSpeechFeatures": [
+            "The second t is flapped between vowels: -TIE-dis, /ˈtaɪɾɪs/.",
+            "The 'ma' syllable reduces to a short schwa: DER-muh."
+          ],
+          "intonationAndChunking": "Alone it falls on the third syllable: der-ma-TI↘-tis. In two-word terms the main stress stays on dermatitis: 'contact derma-TI-tis', 'atopic derma-TI-tis'.",
+          "keyDifference": "Put the main stress on TIE, not on DER; all -itis words (arthritis, bronchitis) stress the syllable before -tis."
         },
-        "usageNotes": "⚠️ 海报 IPA 后半段印成 tartɪs 一类失真字符，本卡按标准美式重标。dermatitis 是大类统称，eczema 常被视为其下的一种。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dermatitis",
+              "explanation": "Usually no article and no plural: 'She has dermatitis', 'a case/flare of dermatitis'. Types are named with a modifier in front: 'contact dermatitis', 'atopic dermatitis'. The suffix -itis always means inflammation (tonsillitis, arthritis). Related: 'dermatologist', 'dermatology'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright clinic exam room, a dermatologist in a white coat examines a patient's forearm, where a red, flaky, irritated patch of skin sits under the band of a wristwatch held aside; medium close-up, clean diffuse clinical lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdɝməˈtaɪɾɪs/"
       }
     },
     {
       "id": "08",
       "word": "sunburn",
       "chinese": "晒伤",
-      "ipa": "ˈsʌnbɝn",
+      "ipa": "/ˈsʌmbɝn/",
       "image": "vocab/skin-problems/08.webp",
       "analysis": {
-        "sense": "Red, painful skin caused by spending too much time in strong sunlight.",
-        "definition": "Skin damage from too much ultraviolet sun exposure — skin turns red, hot, and sore, and may peel afterward.",
-        "examples": [
-          "He got a bad sunburn at the beach and his shoulders peeled.",
-          "Wear sunscreen so you don't get a sunburn."
-        ],
-        "forms": [
-          "sunburns",
-          "sunburned",
-          "sunburnt"
-        ],
-        "wordFamily": [
-          {
-            "word": "sunburned",
-            "pos": "adjective",
-            "chinese": "晒伤的"
-          },
-          {
-            "word": "sunscreen",
-            "pos": "noun",
-            "chinese": "防晒霜"
-          }
-        ],
-        "synonyms": [
-          "sun damage",
-          "burn"
-        ],
-        "antonyms": [
-          "tan"
-        ],
-        "confusables": [
-          "sunblock"
-        ],
-        "history": "复合词：sun（太阳）加 burn（烧伤）——被太阳『烧』伤，就是晒伤；18 世纪起在英语里固定使用，构词一望而知。",
-        "mnemonic": "sun + burn：太阳把皮肤烧红烧疼，就是 sunburn。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Sunburn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，夏天海滩话题必备词；常与 sunscreen 成对出现。"
-        },
+        "translation": "晒伤",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式读法 -burn 带儿化 /bɝn/，本卡已按美式重标。",
+          "status": "american",
+          "explanation": "Yes — 'sunburn' is the everyday American word, and Americans usually say 'get a sunburn' and 'sunburned', where British English favors 'get sunburnt'.",
           "evidence": [
-            "美国人口语常说 I got sunburned",
-            "防晒产品上的 prevents sunburn"
+            "American speakers say 'I got a bad sunburn at the beach'; 'sunburnt' sounds British or old-fashioned to many.",
+            "Drugstores sell 'sunburn relief' gels, usually aloe vera.",
+            "The noun is shared; the countable 'a sunburn' is especially typical of American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "sunburn",
+            "chinese": "晒伤",
+            "ipa": "/ˈsʌnˌbɝn/",
+            "originalMeaning": "Red, hot, painful skin caused by too much ultraviolet light from the sun or a tanning bed; bad cases blister and later peel.",
+            "synonyms": [
+              "burn",
+              "sun damage"
+            ],
+            "antonyms": [
+              "tan"
+            ],
+            "examples": [
+              "I fell asleep by the pool and woke up with a terrible sunburn on my back.",
+              "Put on more sunscreen, or you'll have a sunburn by lunchtime."
+            ],
+            "historicalEvolution": "A compound of 'sun' and 'burn'; the participle 'sunburnt' is recorded from the 1500s and the noun 'sunburn' from the 1600s. American English later regularized the participle to 'sunburned'."
+          },
+          {
+            "term": "get sunburned",
+            "chinese": "被晒伤",
+            "ipa": "/ˌɡɛt ˈsʌnˌbɝnd/",
+            "originalMeaning": "To be burned by the sun. The usual American way to talk about it, alongside 'get a sunburn'.",
+            "synonyms": [
+              "get a sunburn",
+              "get burned",
+              "burn"
+            ],
+            "antonyms": [
+              "get a tan"
+            ],
+            "examples": [
+              "I get sunburned in about fifteen minutes, so I wear a hat everywhere.",
+              "The kids got sunburned at the lake even though it was cloudy."
+            ],
+            "historicalEvolution": "Combines 'get' as a change-of-state verb with the past participle 'sunburned', the regular form American English prefers over 'sunburnt'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsʌn bɝn",
-          "fastIpa": "ˈsʌnbɝn",
-          "notes": "重音在第一音节；burn 部分读儿化 /bɝn/，别读成英式长音。"
+          "slowIpa": "/ˈsʌn.bɝn/",
+          "fastIpa": "/ˈsʌmbɝn/",
+          "carefulSpeakerGuide": "Two syllables: SUN-burn, main stress on SUN. The first vowel is the short /ʌ/ of 'cup'; the second is the r-colored /ɝ/ of 'bird'.",
+          "fastSpeechFeatures": [
+            "The n of sun assimilates to m before b: 'sunburn' sounds like /ˈsʌmbɝn/.",
+            "'sunburned' ends in d, which often drops before a consonant: 'sunburned shoulders'."
+          ],
+          "intonationAndChunking": "As a compound noun the stress is on the first part: SUN-burn↘. In 'a terrible SUN-burn' the noun keeps its first-syllable stress.",
+          "keyDifference": "Stress SUN, not BURN; stressing the second part makes it sound like the phrase 'sun burn' instead of the noun."
         },
-        "usageNotes": "⚠️ 海报 IPA 用英式长音标法，本卡按美式 ˈsʌnbɝn 重标。晒伤后脱皮说 peeling；晒黑是 tan，别混淆。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sunburn",
+              "explanation": "American English treats it as countable in 'a sunburn' ('I got a sunburn'); it can also be uncountable ('protect against sunburn'). The adjective/participle is 'sunburned' (US) or 'sunburnt' (UK). Pattern: 'get a sunburn', 'get sunburned', 'sunburn on my shoulders'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a sandy beach, a man with bright red shoulders and a pale strap line winces as a friend dabs aloe gel onto his back; medium shot from behind, strong late-afternoon sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsʌmbɝn/"
       }
     },
     {
       "id": "09",
       "word": "dryness",
       "chinese": "干燥",
-      "ipa": "ˈdraɪnəs",
+      "ipa": "/ˈdraɪnəs/",
       "image": "vocab/skin-problems/09.webp",
       "analysis": {
-        "sense": "The state of skin having too little moisture, feeling tight, rough, or flaky.",
-        "definition": "Lack of moisture in the skin — it feels tight and rough and may flake, crack, or itch, especially in winter or after washing.",
-        "examples": [
-          "This lotion helps with dryness on my elbows.",
-          "Winter air causes dryness and itching."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "dry",
-            "pos": "adjective",
-            "chinese": "干燥的"
-          },
-          {
-            "word": "dry out",
-            "pos": "phrasal verb",
-            "chinese": "（皮肤等）变干"
-          }
-        ],
-        "synonyms": [
-          "dehydration",
-          "flakiness"
-        ],
-        "antonyms": [
-          "moisture",
-          "oiliness"
-        ],
-        "confusables": [
-          "dizziness"
-        ],
-        "history": "由 dry（干的，源自古英语 dryge）加名词后缀 -ness（状态）构成；X + -ness 就是『处于 X 的状态』，dryness 即『干的状态』。",
-        "mnemonic": "dry + -ness（状态后缀）：皮肤处于『干』的状态，就是 dryness。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Dryness' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，护肤品说明里极常见（relieves dryness）。"
-        },
+        "translation": "干燥；皮肤干燥",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 字符失真较重，本卡按标准美式重标。",
+          "explanation": "Yes — 'dryness' is natural American English, especially on product labels and in medical writing, though in conversation Americans usually just say 'dry skin'.",
           "evidence": [
-            "美国润肤产品常见 for dryness and itching",
-            "口语常说 skin dryness in winter"
+            "Moisturizer labels say 'relieves dryness' or 'for dryness and irritation'.",
+            "In speech, 'My skin gets really dry in winter' is far more common than 'I have dryness'.",
+            "Shared with British English; no regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "dryness",
+            "chinese": "干燥",
+            "ipa": "/ˈdraɪnəs/",
+            "originalMeaning": "The state of skin having too little moisture or oil, so it feels tight and rough and may flake, crack or itch. Somewhat formal; common in skincare and medical descriptions.",
+            "synonyms": [
+              "dehydration",
+              "roughness",
+              "flakiness"
+            ],
+            "antonyms": [
+              "moisture",
+              "hydration",
+              "oiliness"
+            ],
+            "examples": [
+              "This cream is meant to relieve dryness without clogging pores.",
+              "Hot showers can make the dryness on your legs a lot worse."
+            ],
+            "historicalEvolution": "From Old English 'drȳgnes', formed from 'drȳge' (dry) and the noun suffix '-nes'. It has meant lack of moisture throughout its history."
+          },
+          {
+            "term": "dry skin",
+            "chinese": "皮肤干燥；干性皮肤",
+            "ipa": "/ˌdraɪ ˈskɪn/",
+            "originalMeaning": "Skin lacking moisture, or a skin type that tends to be dry; the everyday phrase Americans use instead of 'dryness'.",
+            "synonyms": [
+              "flaky skin",
+              "dehydrated skin"
+            ],
+            "antonyms": [
+              "oily skin"
+            ],
+            "examples": [
+              "I have really dry skin, so I skip foaming cleansers.",
+              "Indoor heating gives everybody dry skin by February."
+            ],
+            "historicalEvolution": "A plain adjective-noun phrase; the skincare industry turned it into a standard skin-type label alongside 'oily' and 'combination' skin in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdraɪ nəs",
-          "fastIpa": "ˈdraɪnəs",
-          "notes": "重音在第一音节；dry 读 /draɪ/ 双元音要滑满，别读成单音。"
+          "slowIpa": "/ˈdraɪ.nəs/",
+          "fastIpa": "/ˈdraɪnəs/",
+          "carefulSpeakerGuide": "Two syllables: DRY-ness, stress on the first. 'dr' is one cluster, often sounding close to 'jr'; the suffix -ness is a weak 'nus' with a schwa.",
+          "fastSpeechFeatures": [
+            "The d before r is affricated toward /dʒ/: 'dry' sounds close to 'jry'.",
+            "The suffix -ness reduces to /nəs/."
+          ],
+          "intonationAndChunking": "Alone it falls: DRY-ness↘. In 'dryness and ir-RI-tation' both nouns carry a beat; in 'dry SKIN' the noun takes the main stress.",
+          "keyDifference": "Do not stress or fully pronounce -ness as 'NESS'; it is a light, unstressed 'nus'."
         },
-        "usageNotes": "⚠️ 海报 IPA 印成 dratnes 一类失真形式（双元音丢失），本卡按 ˈdraɪnəs 重标。形容皮肤干直接说 dry skin 更口语。"
+        "grammar": {
+          "structure": "Uncountable noun (adjective + -ness)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dryness",
+              "explanation": "Formed from 'dry' plus -ness; spelled 'dryness' (the y stays, unlike 'drier'). Normally no article or plural: 'relieve dryness', 'dryness and itching'. In everyday speech Americans prefer the adjective: 'My skin is dry'. The -ness suffix makes abstract nouns from adjectives (redness, tightness)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a close-up of a person's hands rubbing moisturizer into rough, flaky, slightly cracked knuckles beside a frosted winter window; macro-style shot, cool soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdraɪnəs/"
       }
     },
     {
       "id": "10",
       "word": "scar",
       "chinese": "疤；疤痕",
-      "ipa": "skɑr",
+      "ipa": "/skɑr/",
       "image": "vocab/skin-problems/10.webp",
       "analysis": {
-        "sense": "A permanent mark left on the skin after a cut, wound, or burn has healed.",
-        "definition": "A mark that stays on the skin after an injury heals — the body's repair tissue, sometimes raised or lighter than the skin around it.",
-        "examples": [
-          "He has a small scar above his left eyebrow.",
-          "The scar from her surgery faded over time."
-        ],
-        "forms": [
-          "scars",
-          "scarred",
-          "scarring"
-        ],
-        "wordFamily": [
-          {
-            "word": "scarred",
-            "pos": "adjective",
-            "chinese": "有疤痕的"
-          }
-        ],
-        "synonyms": [
-          "mark",
-          "blemish"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scare"
-        ],
-        "history": "源自古法语 escare（伤口的痂、焦痂），再上溯希腊语 eskhara（炉灶、烧伤的痂）；伤口结痂愈合后留下的印记，就是 scar。",
-        "mnemonic": "scar 和 scare 只差一个字母：吓人的伤口好了，留下的是 scar。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Scar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；动词 scarred 还可比喻心理创伤（scarred for life）。"
-        },
+        "translation": "疤；疤痕；伤疤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法是带儿化的 /skɑr/。",
+          "explanation": "Yes — 'scar' is the everyday American word for the mark a healed wound leaves, and it is widely used figuratively for lasting emotional damage.",
           "evidence": [
-            "美国人常说 leave a scar",
-            "比喻用法 emotionally scarred"
+            "Doctors speak of 'scar tissue' and 'scarring'; drugstores sell 'scar gel' and silicone 'scar sheets'.",
+            "Figurative uses are common in American speech: 'the divorce left scars', 'I was scarred for life' (usually joking).",
+            "Shared with British English; no regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "scar",
+            "chinese": "疤；疤痕",
+            "ipa": "/skɑr/",
+            "originalMeaning": "A mark left on the skin after a cut, burn, surgery or acne has healed, formed by tougher repair tissue; figuratively, lasting emotional damage.",
+            "synonyms": [
+              "mark",
+              "cicatrix",
+              "blemish"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He has a small scar on his chin from falling off his bike as a kid.",
+              "The surgeon said the scar will fade a lot over the next year."
+            ],
+            "historicalEvolution": "Late Middle English, from Old French 'escharre', via Late Latin 'eschara' from Greek 'eskhara' (hearth, and by extension the scab from a burn). The figurative sense of emotional damage is recorded from the 1600s."
+          },
+          {
+            "term": "leave a scar",
+            "chinese": "留疤；留下创伤",
+            "ipa": "/ˌliv ə ˈskɑr/",
+            "originalMeaning": "To heal with a permanent mark, of a wound; figuratively, to cause lasting emotional harm.",
+            "synonyms": [
+              "scar",
+              "leave a mark"
+            ],
+            "antonyms": [
+              "heal cleanly"
+            ],
+            "examples": [
+              "Don't pick at that scab, or it'll leave a scar.",
+              "Losing his father so young left a scar he still talks about."
+            ],
+            "historicalEvolution": "A natural verb-noun collocation in English for centuries; the emotional sense follows the figurative use of 'scar' that developed in early modern English."
+          },
+          {
+            "term": "scarred for life",
+            "chinese": "留下终生阴影；终身留疤",
+            "ipa": "/ˌskɑrd fɚ ˈlaɪf/",
+            "originalMeaning": "Permanently marked by an injury, or, much more often in casual American speech, jokingly 'traumatized' by something embarrassing or gross one saw.",
+            "synonyms": [
+              "traumatized",
+              "permanently affected"
+            ],
+            "antonyms": [
+              "unscathed",
+              "unaffected"
+            ],
+            "examples": [
+              "I walked in on my parents slow dancing in the kitchen, and now I'm scarred for life.",
+              "The burn from the accident left her scarred for life, but she's open about it."
+            ],
+            "historicalEvolution": "A literal phrase about permanent injury that, in late 20th-century American informal speech, became a common humorous exaggeration."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skɑr",
-          "fastIpa": "skɑr",
-          "notes": "只有一个音节，结尾 r 美式要卷舌读出儿化。"
+          "slowIpa": "/ˈskɑr/",
+          "fastIpa": "/skɑr/",
+          "carefulSpeakerGuide": "One syllable: SCAR. The k after s has no puff of air; the vowel is the open 'ah' of 'father' followed by a clear American r.",
+          "fastSpeechFeatures": [
+            "The k after s is unaspirated, so it can sound close to 'sgar'.",
+            "In 'scarred for life', 'for' reduces to /fɚ/: SCARD-fer-LIFE."
+          ],
+          "intonationAndChunking": "Alone it falls: SCAR↘. In 'leave a SCAR' the noun takes the main stress; in 'SCARRED for LIFE' both content words are stressed, with the fall on LIFE.",
+          "keyDifference": "Pronounce the final r fully, and say 'scarred' as one syllable, SCARD, never 'scar-red'."
         },
-        "usageNotes": "海报 gloss 只写单字『疤』，本卡订正为『疤；疤痕』。注意与 scare（惊吓）拼写只差一字母，别读混。"
+        "grammar": {
+          "structure": "Countable noun (also a verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scar",
+              "explanation": "Plural 'scars': 'a scar on his arm', 'a surgical scar', 'acne scars'. As a verb it doubles the r: 'scar, scarred, scarring' — 'The burn scarred her hand'. 'Scarring' is also an uncountable noun for scars in general ('minimize scarring'). Do not confuse with 'scare' /skɛr/."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a close-up of a man's forearm resting on a wooden table, showing a pale, slightly raised healed scar along the skin as his other hand's fingertip traces it; shallow depth of field, warm window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skɑr/"
       }
     },
     {
       "id": "11",
       "word": "eczema",
       "chinese": "湿疹",
-      "ipa": "ˈɛɡzəmə",
+      "ipa": "/ˈɛɡzəmə/",
       "image": "vocab/skin-problems/11.webp",
       "analysis": {
-        "sense": "A skin condition that makes patches of skin red, dry, itchy, and sometimes cracked or weepy.",
-        "definition": "A chronic inflammatory skin condition causing itchy, red, dry patches; common in children and often linked to allergies and sensitive skin.",
-        "examples": [
-          "The baby has eczema on her cheeks.",
-          "His eczema flares up whenever the weather turns dry."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "eczematous",
-            "pos": "adjective",
-            "chinese": "湿疹的"
-          }
-        ],
-        "synonyms": [
-          "dermatitis",
-          "rash"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "enigma"
-        ],
-        "history": "源自希腊语 ekzema（沸腾冒出的东西），来自 ek-（出）加 zein（沸腾）；古希腊人把湿疹看作皮肤里『沸出来』的疹子，形象地抓住了它红肿渗出的样子。",
-        "mnemonic": "eczema 的希腊词源是『沸出来』：皮肤像冒泡一样红痒起疹，就是湿疹。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Eczema' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与日常兼用；美国家长与皮肤科语境里 eczema 是最高频的儿童皮肤词之一。"
-        },
+        "translation": "湿疹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 中间塞入了多余的 st 音，本卡按常见美式读法 ˈɛɡzəmə 重标。",
+          "explanation": "Yes — 'eczema' is the normal American word for the chronic itchy skin condition, used by doctors and patients; doctors may also say 'atopic dermatitis'.",
           "evidence": [
-            "美国儿科常说 baby eczema",
-            "药房货架上的 eczema cream"
+            "Drugstore creams are labeled 'eczema relief' and 'for eczema-prone skin'.",
+            "Americans commonly say 'my eczema is flaring up' or 'an eczema flare'.",
+            "Pronunciation varies in the US: EG-zuh-muh, EK-suh-muh and ig-ZEE-muh are all heard."
           ]
         },
+        "terms": [
+          {
+            "term": "eczema",
+            "chinese": "湿疹",
+            "ipa": "/ˈɛɡzəmə/ or /ɪɡˈzimə/",
+            "originalMeaning": "A chronic, non-contagious skin condition that causes itchy, red, dry and sometimes cracked or oozing patches, often starting in childhood and coming and going in flares.",
+            "synonyms": [
+              "atopic dermatitis",
+              "dermatitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My daughter's eczema gets worse in winter, so we use a thick fragrance-free cream every night.",
+              "He's had eczema on the backs of his knees since he was a baby."
+            ],
+            "historicalEvolution": "Modern Latin, from Greek 'ekzema', from 'ekzein' (to boil out, break out), from 'ek-' (out) and 'zein' (to boil). It entered English medical writing in the mid-1700s."
+          },
+          {
+            "term": "flare-up",
+            "chinese": "发作；复发",
+            "ipa": "/ˈflɛr ˌʌp/",
+            "originalMeaning": "A sudden worsening of a chronic condition such as eczema, psoriasis or arthritis after a calmer period; also used for sudden outbreaks of violence or anger.",
+            "synonyms": [
+              "flare",
+              "outbreak",
+              "relapse"
+            ],
+            "antonyms": [
+              "remission"
+            ],
+            "examples": [
+              "Stress at work always triggers an eczema flare-up for me.",
+              "The doctor gave her a steroid cream to use only during flare-ups."
+            ],
+            "historicalEvolution": "From the phrasal verb 'flare up' (to blaze suddenly, of a fire), recorded from the 1600s; the medical sense of a symptom suddenly worsening developed in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛɡ zə mə",
-          "fastIpa": "ˈɛɡzəmə",
-          "notes": "重音在第一音节；cz 读 /ɡz/，别逐字母硬读。"
+          "slowIpa": "/ˈɛɡ.zə.mə/",
+          "fastIpa": "/ˈɛɡzəmə/",
+          "carefulSpeakerGuide": "Three syllables. The most common American form is EG-zuh-muh, stress on the first; ig-ZEE-muh, stress on the second, is also standard. Pick one and keep the last two vowels as short schwas.",
+          "fastSpeechFeatures": [
+            "Both unstressed vowels reduce to schwa: EG-zuh-muh.",
+            "The cz is voiced /ɡz/ in the common variant, as in 'example'."
+          ],
+          "intonationAndChunking": "Alone it falls: EC-ze-ma↘. In 'an ECZEMA flare-up' the compound's stress falls on eczema; in 'my eczema is FLARING up' the verb takes the focus.",
+          "keyDifference": "Do not stress the last syllable or pronounce it 'ek-ZEE-mah' with a full final 'ah'; the final vowel is a weak schwa."
         },
-        "usageNotes": "⚠️ 海报 IPA 印成 ekstmə（多出 st），系字符失真，本卡已订正。flare up 指湿疹发作加重，是常用搭配。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "eczema",
+              "explanation": "No article and no plural: 'She has eczema', 'eczema on her hands'. Count instances with 'a patch of eczema', 'an eczema flare'. Before nouns: 'eczema cream', 'eczema-prone skin'. Adjective: 'eczematous' (medical)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mother gently applies thick white cream to dry, red, rough patches in the crook of her toddler's elbow while the child sits on a bed; close-up, soft natural bedroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛɡzəmə/"
       }
     },
     {
       "id": "12",
       "word": "redness",
       "chinese": "泛红",
-      "ipa": "ˈrɛdnəs",
+      "ipa": "/ˈrɛdnəs/",
       "image": "vocab/skin-problems/12.webp",
       "analysis": {
-        "sense": "Skin looking red, usually because of irritation, sun, heat, or inflammation.",
-        "definition": "The quality of skin being red — a sign of irritation, inflammation, heat, or sensitivity, common on the face and around rashes.",
-        "examples": [
-          "This cream reduces redness on sensitive skin.",
-          "Redness around the cut may mean infection."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "redden",
-            "pos": "verb",
-            "chinese": "变红；脸红"
-          }
-        ],
-        "synonyms": [
-          "flushing",
-          "inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "readiness"
-        ],
-        "history": "由 red（红）加 -ness（状态后缀）构成，与 dryness 同一种构词：『红的状态』，用在皮肤上就是泛红、发红。",
-        "mnemonic": "red + -ness：皮肤处于『红』的状态，就是 redness 泛红。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Redness' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "护肤与医疗语境常用；reduces redness 是美国护肤品的招牌表述。"
-        },
+        "translation": "发红；泛红",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 中段字符失真，本卡按标准美式重标。",
+          "explanation": "Yes — 'redness' is natural American English for red, irritated skin, especially in skincare, medical instructions and product claims.",
           "evidence": [
-            "美国护肤广告高频句 reduces redness",
-            "医护语境 redness and swelling（红肿）"
+            "American skincare labels promise to 'reduce redness'; doctors tell patients to watch for 'redness and swelling' as signs of infection.",
+            "In casual speech people often use the adjective instead: 'My face gets really red.'",
+            "Shared with British English; no regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "redness",
+            "chinese": "发红；泛红",
+            "ipa": "/ˈrɛdnəs/",
+            "originalMeaning": "The state of skin being red, usually a sign of irritation, inflammation, heat, blushing or a skin condition such as rosacea.",
+            "synonyms": [
+              "flushing",
+              "inflammation",
+              "irritation"
+            ],
+            "antonyms": [
+              "paleness",
+              "pallor"
+            ],
+            "examples": [
+              "This serum is supposed to calm the redness around my nose.",
+              "Call the doctor if the redness around the cut starts spreading."
+            ],
+            "historicalEvolution": "Old English 'rēadnes', from 'rēad' (red) and the noun suffix '-nes'. It has described a red color or flush throughout recorded English."
+          },
+          {
+            "term": "redness and swelling",
+            "chinese": "红肿",
+            "ipa": "/ˈrɛdnəs ən ˈswɛlɪŋ/",
+            "originalMeaning": "The pair of visible signs of inflammation or infection, used together in American medical instructions and first-aid advice.",
+            "synonyms": [
+              "inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some redness and swelling at the injection site is normal for a day or two.",
+              "She iced her ankle to bring down the redness and swelling."
+            ],
+            "historicalEvolution": "Reflects the classical description of inflammation, whose Latin signs 'rubor' (redness) and 'tumor' (swelling) go back to the Roman writer Celsus; English medical writing has paired the two words for centuries."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛd nəs",
-          "fastIpa": "ˈrɛdnəs",
-          "notes": "重音在第一音节；red 读短音 /rɛd/，别拖长。"
+          "slowIpa": "/ˈrɛd.nəs/",
+          "fastIpa": "/ˈrɛdnəs/",
+          "carefulSpeakerGuide": "Two syllables: RED-ness, stress on the first. Round the lips slightly for the American r; the vowel is the short e of 'bed'; -ness is a weak 'nus'.",
+          "fastSpeechFeatures": [
+            "The d before n is released through the nose (nasal release), with no vowel between them: /ˈrɛdⁿnəs/.",
+            "The suffix -ness reduces to /nəs/."
+          ],
+          "intonationAndChunking": "Alone it falls: RED-ness↘. In 'REDness and SWELLing' each noun gets a beat, with the fall on SWELLing.",
+          "keyDifference": "Start with a true American r, not l; 'ledness' is the error to avoid."
         },
-        "usageNotes": "⚠️ 海报 IPA 印成 reduəs 一类失真形式，本卡已重标。redness 常与 swelling（肿）、pain 一起作为感染信号被提及。"
+        "grammar": {
+          "structure": "Uncountable noun (adjective + -ness)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "redness",
+              "explanation": "Formed from 'red' plus -ness; the d is not doubled. Normally no article or plural: 'reduce redness', 'some redness', 'redness around the eyes'. Everyday speech often uses the adjective or verb instead: 'my skin is red', 'her face reddened'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man looks into a bathroom mirror at red, irritated blotches across his cheeks and nose after shaving, a towel over his shoulder; close-up of his reflection, bright neutral vanity lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛdnəs/"
       }
     },
     {
       "id": "13",
       "word": "freckle",
       "chinese": "雀斑",
-      "ipa": "ˈfrɛkəl",
+      "ipa": "/ˈfrɛkl̩/",
       "image": "vocab/skin-problems/13.webp",
       "analysis": {
-        "sense": "A small, light-brown spot on the skin, often on the face, caused or darkened by sunlight.",
-        "definition": "One of the small flat brown spots that appear on skin, especially fair skin, after sun exposure; usually harmless and often genetic.",
-        "examples": [
-          "She has freckles across her nose and cheeks.",
-          "His freckles get darker every summer."
-        ],
-        "forms": [
-          "freckles",
-          "freckled"
-        ],
-        "wordFamily": [
-          {
-            "word": "freckled",
-            "pos": "adjective",
-            "chinese": "有雀斑的"
-          }
-        ],
-        "synonyms": [
-          "spot",
-          "beauty mark"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "mole"
-        ],
-        "history": "源自中古英语 freken / frakle，可能来自古诺斯语 freknur（雀斑）；是北方日耳曼语的老词，专指阳光下显出来的小褐色斑点。",
-        "mnemonic": "freckle 记成『脸上的小星星』：鼻梁两边一颗颗小褐点，就是雀斑。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Freckle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，多以复数 freckles 出现；美国人对雀斑态度中性偏喜爱。"
-        },
+        "translation": "雀斑",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 省略弱元音，正确读法是 ˈfrɛkəl。",
+          "explanation": "Yes — 'freckle' is the everyday American word for the small brown spots on fair skin, usually used in the plural: 'freckles'.",
           "evidence": [
-            "美国口语常说 a face full of freckles",
-            "儿童文学里 freckles 是常见外貌描写"
+            "Americans describe people as 'freckled' or having 'freckles across the nose'; 'faux freckles' are a makeup trend.",
+            "Unlike most words on this list, freckles are generally seen as harmless or even charming, not a skin problem; dermatologists distinguish them from 'sunspots' or 'age spots'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "freckle",
+            "chinese": "雀斑",
+            "ipa": "/ˈfrɛkəl/",
+            "originalMeaning": "A small, flat, light-brown spot on the skin, common on fair-skinned people, that appears or darkens with sun exposure; usually harmless and partly genetic.",
+            "synonyms": [
+              "spot",
+              "sunspot",
+              "fleck"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She gets more freckles on her nose every summer.",
+              "He's a redhead with freckles all over his arms."
+            ],
+            "historicalEvolution": "Late Middle English 'frecken', from Old Norse 'freknur' (freckles); the form 'freckle' appears in the 1500s, perhaps influenced by the suffix '-le'."
+          },
+          {
+            "term": "freckle-faced",
+            "chinese": "满脸雀斑的",
+            "ipa": "/ˈfrɛkəl ˌfeɪst/",
+            "originalMeaning": "Having many freckles on the face; an affectionate, slightly old-fashioned American description, often of children.",
+            "synonyms": [
+              "freckled"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In the old photo, my dad is a skinny, freckle-faced ten-year-old.",
+              "The movie's hero is a freckle-faced kid from small-town Ohio."
+            ],
+            "historicalEvolution": "A compound adjective of 'freckle' and 'faced', recorded from the 1800s and common in American storytelling about wholesome small-town childhood."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfrɛ kəl",
-          "fastIpa": "ˈfrɛkəl",
-          "notes": "重音在第一音节；结尾 -le 读 /kəl/ 弱化音节。"
+          "slowIpa": "/ˈfrɛk.əl/",
+          "fastIpa": "/ˈfrɛkl̩/",
+          "carefulSpeakerGuide": "Two syllables: FREK-ul, stress on the first. Keep 'fr' as one cluster; the vowel is the short e of 'bed'; the ending is a dark l with almost no vowel before it.",
+          "fastSpeechFeatures": [
+            "The final -le is a syllabic dark l: FREK-l, /ˈfrɛkl̩/.",
+            "In the plural 'freckles' the ending is /kl̩z/."
+          ],
+          "intonationAndChunking": "Alone it falls: FRECK-le↘. In 'FRECK-les across her NOSE' the stress falls on freckles and nose; the compound 'FRECKLE-faced' stresses the first part.",
+          "keyDifference": "End with a dark l, not 'frek-ko' or 'frek-kuh-lee'; the tongue tip touches behind the teeth while the back of the tongue stays raised."
         },
-        "usageNotes": "⚠️ 海报 IPA 省略弱元音，正确读法是 ˈfrɛkəl。freckle 是晒后显现的小斑点，与 mole（痣，凸起或色深）不同。"
+        "grammar": {
+          "structure": "Countable noun (mostly plural)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "freckle",
+              "explanation": "Usually plural: 'She has freckles', 'freckles on her shoulders'. The singular names one spot. Adjective: 'freckled' ('a freckled face'). Distinguish from 'mole' (a darker, often raised spot) and 'age spots' or 'sunspots' (larger patches from sun damage)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling red-haired girl of about ten in a sunny backyard, her nose and cheeks dotted with light-brown freckles; tight close-up portrait, warm golden-hour backlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfrɛkl̩/"
       }
     },
     {
       "id": "14",
       "word": "rash",
       "chinese": "皮疹",
-      "ipa": "ræʃ",
+      "ipa": "/ræʃ/",
       "image": "vocab/skin-problems/14.webp",
       "analysis": {
-        "sense": "An area of red, itchy, irritated spots or bumps on the skin that appears suddenly.",
-        "definition": "A sudden outbreak of red, itchy, or bumpy skin, often caused by allergy, heat, infection, or irritation; it usually needs the cause found, not just cream.",
-        "examples": [
-          "The baby developed a rash after eating eggs.",
-          "He broke out in a rash from the new detergent."
-        ],
-        "forms": [
-          "rashes"
-        ],
-        "wordFamily": [
-          {
-            "word": "rash",
-            "pos": "adjective",
-            "chinese": "鲁莽的（同形异义）"
-          }
-        ],
-        "synonyms": [
-          "eruption",
-          "outbreak",
-          "hives"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "rush"
-        ],
-        "history": "源自古法语 rasche（皮疹、疮痂），可能与拉丁语 radere（刮擦）有关；皮肤上突然冒出、让人想抓挠的一片红疹，就是 rash。形容词 rash（鲁莽）是另一个同形词。",
-        "mnemonic": "rash 是皮肤突然『爆发』的红疹：来得急、痒得慌，先找原因再抹药。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Rash' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与医疗兼用；break out in a rash 是标准搭配。"
-        },
+        "translation": "皮疹；疹子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 ʃ 印成 J 形失真字符，本卡按 ræʃ 重标。",
+          "explanation": "Yes — 'rash' is the everyday American word for a patch of red, itchy or bumpy skin, and Americans typically say 'break out in a rash'.",
           "evidence": [
-            "美国人常说 a heat rash（痱子）",
-            "儿科语境 diaper rash（尿布疹）"
+            "Common American compounds: 'diaper rash' (British 'nappy rash'), 'heat rash', 'razor burn' for shaving irritation.",
+            "Parents and doctors say 'a rash on his chest' or 'an itchy rash'.",
+            "Figuratively, 'a rash of' means a sudden series of unwelcome events: 'a rash of break-ins'."
           ]
         },
+        "terms": [
+          {
+            "term": "rash",
+            "chinese": "皮疹；疹子",
+            "ipa": "/ræʃ/",
+            "originalMeaning": "An area of red, itchy, bumpy or irritated skin that appears fairly suddenly, caused by an allergy, heat, infection or irritation.",
+            "synonyms": [
+              "breakout",
+              "hives",
+              "eruption"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got an itchy rash on my neck from the new laundry detergent.",
+              "The pediatrician wanted to see the rash before prescribing anything."
+            ],
+            "historicalEvolution": "Recorded from the early 1700s and probably borrowed from French 'rache' (sores, scurf), which may go back to Latin 'radere' (to scrape). It is unrelated to the adjective 'rash' (reckless)."
+          },
+          {
+            "term": "break out in a rash",
+            "chinese": "出疹子；起疹子",
+            "ipa": "/ˌbreɪk ˈaʊt ɪn ə ˈræʃ/",
+            "originalMeaning": "To suddenly develop a rash on the skin; 'break out' can also be used with 'hives' or 'a sweat'.",
+            "synonyms": [
+              "get a rash",
+              "break out"
+            ],
+            "antonyms": [
+              "clear up"
+            ],
+            "examples": [
+              "I break out in a rash every time I wear wool.",
+              "She broke out in a rash after taking the new antibiotic."
+            ],
+            "historicalEvolution": "The phrasal verb 'break out' (to appear suddenly, burst forth) dates from Middle English; its use for spots and sores appearing on the skin is recorded from the 1500s."
+          },
+          {
+            "term": "diaper rash",
+            "chinese": "尿布疹",
+            "ipa": "/ˈdaɪpɚ ˌræʃ/",
+            "originalMeaning": "Red, sore skin in a baby's diaper area caused by moisture, friction or irritation. The American term; British English says 'nappy rash'.",
+            "synonyms": [
+              "diaper dermatitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We keep a tube of zinc cream in the diaper bag for diaper rash.",
+              "Changing him more often cleared up his diaper rash in a couple of days."
+            ],
+            "historicalEvolution": "Built on 'diaper', which in American English has meant a baby's cloth since the 1800s (originally a patterned linen fabric); British English kept 'nappy' instead."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ræʃ",
-          "fastIpa": "ræʃ",
-          "notes": "只有一个音节；结尾 sh 读 /ʃ/，气流摩擦，别读成普通 s。"
+          "slowIpa": "/ˈræʃ/",
+          "fastIpa": "/ræʃ/",
+          "carefulSpeakerGuide": "One syllable: RASH. Start with a rounded American r, open the jaw for the wide æ of 'cat', and end with a long 'sh'.",
+          "fastSpeechFeatures": [
+            "In 'break out in a rash', 'break out' links: /ˌbreɪk‿ˈaʊt/, and the t flaps before 'in': /ˈaʊɾɪn/.",
+            "'in a' reduces to /ɪnə/."
+          ],
+          "intonationAndChunking": "Alone it falls: RASH↘. In 'break OUT in a RASH' the particle and noun are stressed; in 'DIAper rash' the stress falls on the first word of the compound.",
+          "keyDifference": "Open the mouth wide for æ; 'resh' with the vowel of 'bed' sounds wrong, and the r must not become l."
         },
-        "usageNotes": "⚠️ 海报 IPA 末尾字符失真（ʃ 形变），本卡已订正。注意同形词 rash（形容词，鲁莽的）与本义无关，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "rash",
+              "explanation": "Plural 'rashes': 'a rash on my arm', 'an itchy/red/bumpy rash'. Typical verbs: 'get a rash', 'break out in a rash', 'develop a rash'; the rash 'spreads', 'clears up' or 'goes away'. 'A rash of + plural noun' means a sudden series: 'a rash of complaints'. The adjective 'rash' (hasty, reckless) is a separate word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman on her couch pulls up her sleeve to show a patch of red, bumpy, itchy-looking rash on her inner forearm, scratching near it with her other hand; close-up, soft indoor daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ræʃ/"
       }
     },
     {
       "id": "15",
       "word": "herpes",
       "chinese": "疱疹",
-      "ipa": "ˈhɝpiz",
+      "ipa": "/ˈhɝpiz/",
       "image": "vocab/skin-problems/15.webp",
       "analysis": {
-        "sense": "A group of viral infections that cause painful blisters or sores, commonly on the lips or genitals.",
-        "definition": "Infections caused by herpes simplex viruses, producing clusters of small blisters — cold sores on the lips are the most familiar form.",
-        "examples": [
-          "A cold sore is a common form of herpes on the lip.",
-          "Herpes blisters usually heal within two weeks."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "herpetic",
-            "pos": "adjective",
-            "chinese": "疱疹的"
-          }
-        ],
-        "synonyms": [
-          "cold sore",
-          "viral blister"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "herbs"
-        ],
-        "history": "源自希腊语 herpes（爬行），来自 herpein（爬）；古希腊医生觉得这种疱疹会沿着皮肤『爬行』扩散，故以此命名，这个画面沿用至今。",
-        "mnemonic": "herpes 的词源是『爬』：一簇小水泡沿着皮肤爬着扩散，就是疱疹。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Herpes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语；日常里美国人更常说 cold sore 指唇疱疹，说 herpes 时多指病毒感染本身。"
-        },
+        "translation": "疱疹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法带儿化 /hɝ/，海报 IPA 为英式长音标法，本卡已重标。",
+          "explanation": "Yes — 'herpes' is the standard American word for the viral infection, but in everyday talk about the lips Americans say 'a cold sore', because 'herpes' strongly suggests the sexually transmitted kind.",
           "evidence": [
-            "美国医疗语境 herpes simplex（单纯疱疹）",
-            "口语 cold sore 是 herpes 的常见指代"
+            "Drugstore products are marketed as 'cold sore treatment', not 'herpes cream', even though cold sores are caused by herpes simplex.",
+            "Unqualified 'herpes' in American conversation is usually heard as genital herpes and carries stigma; doctors specify 'oral herpes' or 'genital herpes'.",
+            "Shingles is caused by a related virus but is called 'shingles', not 'herpes', in everyday American English."
           ]
         },
+        "terms": [
+          {
+            "term": "herpes",
+            "chinese": "疱疹",
+            "ipa": "/ˈhɝpiz/",
+            "originalMeaning": "A contagious viral infection caused by herpes simplex viruses that produces painful clusters of small blisters, mainly around the mouth or genitals, and recurs over time.",
+            "synonyms": [
+              "herpes simplex",
+              "cold sores",
+              "fever blisters"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most adults carry the virus that causes oral herpes, even if they never get symptoms.",
+              "The clinic offers free testing for herpes and other STDs."
+            ],
+            "historicalEvolution": "Latin, from Greek 'herpēs' (shingles, a creeping skin disease), from 'herpein' (to creep), describing how the sores seemed to spread. It is recorded in English from the late 1300s for various spreading skin eruptions; the modern viral meaning came with 20th-century medicine."
+          },
+          {
+            "term": "herpes simplex",
+            "chinese": "单纯疱疹",
+            "ipa": "/ˌhɝpiz ˈsɪmplɛks/",
+            "originalMeaning": "The medical name for the virus, in two types (HSV-1 and HSV-2), that causes cold sores and genital herpes, as distinguished from the related virus behind chickenpox and shingles.",
+            "synonyms": [
+              "HSV"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her doctor confirmed the sore on her lip was herpes simplex and prescribed an antiviral.",
+              "Herpes simplex can be spread even when no sores are visible."
+            ],
+            "historicalEvolution": "Medical Latin, 'simplex' meaning simple, chosen to separate it from 'herpes zoster' (shingles); the terms were standardized in 19th- and 20th-century medicine."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhɝ piz",
-          "fastIpa": "ˈhɝpiz",
-          "notes": "重音在第一音节；开头 her- 美式读儿化 /hɝ/。"
+          "slowIpa": "/ˈhɝ.piz/",
+          "fastIpa": "/ˈhɝpiz/",
+          "carefulSpeakerGuide": "Two syllables: HER-peez, stress on the first. The first vowel is the r-colored /ɝ/ of 'her'; the final s is voiced, so it ends in z.",
+          "fastSpeechFeatures": [
+            "The final -es is /iz/ with a voiced z, not /is/."
+          ],
+          "intonationAndChunking": "Alone it falls: HER-pes↘. In 'herpes SIMplex' the stress falls on simplex; in 'oral HERpes' and 'genital HERpes' it falls on herpes.",
+          "keyDifference": "Say HER-peez with a z sound; 'her-pess' or 'her-pees' with s sounds wrong."
         },
-        "usageNotes": "⚠️ 海报 IPA 用英式标法，本卡按美式 ˈhɝpiz 重标。cold sore（唇疱疹）与 canker sore（口腔溃疡）不同，别混淆。"
+        "grammar": {
+          "structure": "Uncountable noun (singular despite the -s)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "herpes",
+              "explanation": "Despite ending in -s, it is singular and uncountable, with no article: 'Herpes is very common', 'He has herpes'. Types are named with a modifier: 'oral herpes', 'genital herpes'. Adjective: 'herpetic' (medical). Everyday American speech uses 'a cold sore' for one lip blister."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman examines a small cluster of blisters at the corner of her upper lip in a handheld mirror, holding a cotton swab; tight close-up on her lips, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhɝpiz/"
       }
     },
     {
       "id": "16",
       "word": "psoriasis",
       "chinese": "银屑病",
-      "ipa": "səˈraɪəsɪs",
+      "ipa": "/səˈraɪəsɪs/",
       "image": "vocab/skin-problems/16.webp",
       "analysis": {
-        "sense": "A chronic skin disease that causes thick, red patches covered with silvery-white scales, often on elbows, knees, and the scalp.",
-        "definition": "A long-term autoimmune skin condition where skin cells build up too fast, forming itchy, scaly patches; it flares and calms in cycles and is not contagious.",
-        "examples": [
-          "His psoriasis is worst on his elbows and knees.",
-          "Psoriasis isn't contagious, but it can be very itchy."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "psoriatic",
-            "pos": "adjective",
-            "chinese": "银屑病的"
-          }
-        ],
-        "synonyms": [
-          "scaly patches",
-          "eczema（易混）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cirrhosis"
-        ],
-        "history": "源自希腊语 psora（痒、疥癣）加 -iasis（病症后缀）；字面就是『以痒和鳞屑为特征的病』，中文名银屑病抓的也是它银白色鳞屑的外观。",
-        "mnemonic": "psoriasis 开头的 p 不发音；记『银屑』：红斑上盖着银白色的屑，就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Psoriasis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，诊断与药品广告里常见；患者日常也直接用这个词。"
-        },
+        "translation": "银屑病；牛皮癣",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 词尾字符失真，本卡按标准美式重标。",
+          "explanation": "Yes — 'psoriasis' is the standard American word for the chronic scaly skin disease, used by doctors, patients and in widely aired drug commercials.",
           "evidence": [
-            "美国药品广告常见 plaque psoriasis（斑块状银屑病）",
-            "患者口语 my psoriasis flared up"
+            "American TV drug ads routinely name 'moderate to severe plaque psoriasis'.",
+            "The p is silent in American pronunciation: suh-RYE-uh-sis.",
+            "Shared international medical term; no everyday synonym replaces it."
           ]
         },
+        "terms": [
+          {
+            "term": "psoriasis",
+            "chinese": "银屑病；牛皮癣",
+            "ipa": "/səˈraɪəsɪs/",
+            "originalMeaning": "A chronic, non-contagious autoimmune skin disease in which skin cells build up too fast, forming thick, red, itchy patches with silvery scales, often on the elbows, knees and scalp.",
+            "synonyms": [
+              "plaque psoriasis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His psoriasis flares up whenever he's under a lot of stress.",
+              "She wears long sleeves because the psoriasis on her elbows makes her self-conscious."
+            ],
+            "historicalEvolution": "Modern Latin, from Greek 'psōriasis' (itching condition), from 'psōra' (itch, mange). It is recorded in English from the late 1600s, though for centuries it was confused with leprosy and other scaly conditions."
+          },
+          {
+            "term": "plaque psoriasis",
+            "chinese": "斑块型银屑病",
+            "ipa": "/ˈplæk səˌraɪəsɪs/",
+            "originalMeaning": "The most common form of psoriasis, with raised, well-defined red patches (plaques) covered in silvery-white scales.",
+            "synonyms": [
+              "psoriasis vulgaris"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The commercial was for a new injectable drug for moderate to severe plaque psoriasis.",
+              "Her dermatologist said it was mild plaque psoriasis and started her on a topical cream."
+            ],
+            "historicalEvolution": "'Plaque' comes from French 'plaque' (a flat plate), used in medicine for a raised, flat patch; the term is standard in modern dermatology."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sə ˈraɪ ə sɪs",
-          "fastIpa": "səˈraɪəsɪs",
-          "notes": "开头 ps- 只读 /s/，p 不发音；重音在第二音节。"
+          "slowIpa": "/sə.ˈraɪ.ə.sɪs/",
+          "fastIpa": "/səˈraɪəsɪs/",
+          "carefulSpeakerGuide": "Four syllables: suh-RYE-uh-sis, stress on the second. The p is silent; begin with a plain s. The stressed vowel is the 'eye' diphthong; the other vowels are weak.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a quick schwa: /sə/.",
+            "The 'eye-uh' sequence glides smoothly from /aɪ/ into a schwa with no break."
+          ],
+          "intonationAndChunking": "Alone it falls on RYE: pso-RI↘-a-sis. In 'PLAQUE psoriasis' the first word gets the main stress as a type label; in 'my psoRIasis is BACK' the stress moves to the new information.",
+          "keyDifference": "Do not pronounce the p, and stress the second syllable: suh-RYE-uh-sis, not PSO-ri-a-sis."
         },
-        "usageNotes": "⚠️ 海报 IPA 词尾印成 sts 一类失真字符，本卡已订正。psoriasis 不传染（not contagious）是美国患者科普最常强调的一句。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "psoriasis",
+              "explanation": "No article and no plural: 'He has psoriasis', 'treatment for psoriasis'. Instances are 'patches' or 'plaques' of psoriasis, and it 'flares up' or 'goes into remission'. Adjective: 'psoriatic' ('psoriatic arthritis'). Like other Greek medical words beginning with ps- (psychology, pseudo-), the p is silent."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man sitting on the edge of a bed applies ointment to a thick, red, silvery-scaled patch on his elbow; close-up on the arm and hands, soft morning bedroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈraɪəsɪs/"
       }
     },
     {
       "id": "17",
       "word": "melasma",
       "chinese": "黄褐斑",
-      "ipa": "məˈlæzmə",
+      "ipa": "/məˈlæzmə/",
       "image": "vocab/skin-problems/17.webp",
       "analysis": {
-        "sense": "Brown or gray-brown patches on the face, especially the cheeks and forehead, often linked to sun and hormones.",
-        "definition": "A common pigmentation condition causing symmetrical brown patches on the face; it often appears during pregnancy or with sun exposure and is more common in women.",
-        "examples": [
-          "Her melasma showed up during pregnancy.",
-          "Daily sunscreen helps keep melasma from getting darker."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "melanin",
-            "pos": "noun",
-            "chinese": "黑色素"
-          }
-        ],
-        "synonyms": [
-          "dark patches",
-          "hyperpigmentation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "melanoma（完全不同，勿混）"
-        ],
-        "history": "源自希腊语 melas（黑、暗色）加名词后缀 -ma；字面是『变暗（的皮肤）』——色素沉着成片变深，就是黄褐斑，与 melatonin 等词同根于『黑』。",
-        "mnemonic": "melasma 的 mela- 是『暗色』：脸上一片片变暗的褐色斑，就是黄褐斑。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Melasma' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "皮肤科与医美语境常用；美国皮肤科把 melasma 与防晒、孕期激素变化联系在一起讲。"
-        },
+        "translation": "黄褐斑",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 与标准美式基本一致，仅按规范补重音符号。",
+          "explanation": "Yes — 'melasma' is the standard American medical term, though it is mostly heard from dermatologists and skincare enthusiasts; many Americans just say 'dark spots' or 'pigmentation'.",
           "evidence": [
-            "美国皮肤科常说 melasma treatment",
-            "孕期出现的 melasma 也叫 the mask of pregnancy"
+            "American dermatology sites and skincare brands use 'melasma' for symmetrical facial patches, separate from 'sunspots' and 'age spots'.",
+            "When it appears in pregnancy it is popularly called 'the mask of pregnancy'.",
+            "Shared international medical term; average speakers may not know it."
           ]
         },
+        "terms": [
+          {
+            "term": "melasma",
+            "chinese": "黄褐斑",
+            "ipa": "/məˈlæzmə/",
+            "originalMeaning": "A common skin condition causing symmetrical brown or gray-brown patches on the face, especially the cheeks, forehead and upper lip, linked to sun exposure and hormones; more common in women.",
+            "synonyms": [
+              "chloasma",
+              "hyperpigmentation",
+              "mask of pregnancy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her melasma got darker during her pregnancy, so her dermatologist stressed daily sunscreen.",
+              "Lasers can sometimes make melasma worse, so ask a specialist first."
+            ],
+            "historicalEvolution": "Modern medical Latin, from Greek 'melas' (black, dark), the same root as 'melanin', with a noun-forming ending. It came into English dermatology in the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mə ˈlæz mə",
-          "fastIpa": "məˈlæzmə",
-          "notes": "重音在第二音节；s 读浊音 /z/，别读成 /s/。"
+          "slowIpa": "/mə.ˈlæz.mə/",
+          "fastIpa": "/məˈlæzmə/",
+          "carefulSpeakerGuide": "Three syllables: muh-LAZ-muh, stress on the second. The stressed vowel is the wide æ of 'cat'; the s is voiced as z before m; both other vowels are schwas.",
+          "fastSpeechFeatures": [
+            "The s is voiced to /z/ before the m: -LAZ-, not -LAS-.",
+            "The first and last syllables reduce to schwa."
+          ],
+          "intonationAndChunking": "Alone it falls on LAS: me-LAS↘-ma. In 'my me-LAS-ma got WORSE' the focus shifts to the new information.",
+          "keyDifference": "Stress the middle syllable and use z, not s: muh-LAZ-muh."
         },
-        "usageNotes": "⚠️ 严防与 melanoma（黑色素瘤，恶性）混淆：melasma 只是色素斑，melanoma 是皮肤癌，拼写相近但性质完全不同。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "melasma",
+              "explanation": "No article and no plural: 'She has melasma', 'treating melasma'. Talk about the patches themselves as 'patches of melasma'. Related words share the Greek root melas: 'melanin', 'melanoma' (a skin cancer, not the same thing)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in her thirties examines symmetrical light-brown patches on her cheeks and upper lip in a bathroom mirror, a sunscreen bottle with no label in her hand; close-up of her reflection, even soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/məˈlæzmə/"
       }
     },
     {
       "id": "18",
       "word": "hives",
       "chinese": "荨麻疹",
-      "ipa": "haɪvz",
+      "ipa": "/haɪvz/",
       "image": "vocab/skin-problems/18.webp",
       "analysis": {
-        "sense": "Raised, itchy, red welts on the skin that appear suddenly, usually as an allergic reaction, and can move around the body.",
-        "definition": "An outbreak of swollen, itchy welts (urticaria) triggered by allergies, stress, heat, or infection; individual welts often fade within a day but new ones may appear.",
-        "examples": [
-          "She broke out in hives after eating shrimp.",
-          "Stress can trigger hives in some people."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "urticaria",
-            "pos": "noun",
-            "chinese": "荨麻疹（医学名）"
-          }
-        ],
-        "synonyms": [
-          "welts",
-          "rash",
-          "urticaria"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "hive 本是蜂巢的古词，荨麻疹的风团又肿又痒、成片隆起，形似蜂巢表面的鼓包，故借此名；医学名 urticaria 来自拉丁语 urtica（荨麻），指被荨麻刺到的灼痒感。",
-        "mnemonic": "hives 的风团像蜂巢鼓包：一片片肿起、痒到不行，就是荨麻疹。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about skin problems showing the English word 'Hives' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语用 hives，医学名是 urticaria；break out in hives 是标准搭配。"
-        },
+        "translation": "荨麻疹；风疹块",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把双元音 aɪ 印成 ar 形失真字符，本卡按 haɪvz 重标。",
+          "explanation": "Yes — 'hives' is the everyday American word for itchy raised welts on the skin; doctors may say 'urticaria', but patients almost always say hives.",
           "evidence": [
-            "美国人常说 break out in hives",
-            "急诊语境 hives and swelling 需警惕过敏反应"
+            "Americans say 'I broke out in hives' after a food, a drug or stress.",
+            "Antihistamine packaging in US drugstores lists 'hives' among the symptoms it treats.",
+            "Informally, 'that gives me hives' means something makes you very anxious or uncomfortable."
           ]
         },
+        "terms": [
+          {
+            "term": "hives",
+            "chinese": "荨麻疹；风疹块",
+            "ipa": "/haɪvz/",
+            "originalMeaning": "Raised, itchy, red or skin-colored welts that appear suddenly, often from an allergic reaction, stress or heat; individual welts usually fade within hours as new ones appear.",
+            "synonyms": [
+              "urticaria",
+              "welts",
+              "nettle rash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I broke out in hives all over my neck after eating shrimp.",
+              "The ER doctor gave him an antihistamine for the hives."
+            ],
+            "historicalEvolution": "Of uncertain origin; it is first recorded in early 1500s Scots for a skin eruption. It is not known to be connected with 'hive', a beehive."
+          },
+          {
+            "term": "break out in hives",
+            "chinese": "起荨麻疹",
+            "ipa": "/ˌbreɪk ˈaʊt ɪn ˈhaɪvz/",
+            "originalMeaning": "To suddenly develop hives; used jokingly for a strong anxious reaction to something.",
+            "synonyms": [
+              "break out in a rash",
+              "get hives"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She breaks out in hives if she takes penicillin.",
+              "I break out in hives just thinking about public speaking."
+            ],
+            "historicalEvolution": "Combines the phrasal verb 'break out' (of spots or sores appearing on the skin), used since the 1500s, with 'hives'; the joking anxiety sense is modern American informal usage."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "haɪvz",
-          "fastIpa": "haɪvz",
-          "notes": "只有一个音节；hi- 读双元音 /haɪ/，词尾 -ves 读 /vz/ 浊音收尾。"
+          "slowIpa": "/ˈhaɪvz/",
+          "fastIpa": "/haɪvz/",
+          "carefulSpeakerGuide": "One syllable: HIVES. Start with a light h, glide through the 'eye' diphthong, then voice both v and z: the lower lip touches the upper teeth for v, then the z buzzes.",
+          "fastSpeechFeatures": [
+            "The vz cluster stays voiced: /haɪvz/, not /haɪfs/.",
+            "In 'break out in hives' the t of 'out' flaps before 'in': /ˈaʊɾɪn/."
+          ],
+          "intonationAndChunking": "Alone it falls: HIVES↘. In 'I broke OUT in HIVES' the particle and the noun are stressed, with the fall on HIVES.",
+          "keyDifference": "Make the v with the teeth on the lip, not a w, and end on a buzzing z."
         },
-        "usageNotes": "⚠️ 海报 IPA 失真，本卡已订正。若 hives 同时伴呼吸困难，可能是严重过敏（anaphylaxis），需立即就医——这是美国急救科普的固定提醒。"
+        "grammar": {
+          "structure": "Plural-only noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "hives",
+              "explanation": "Has no singular in this sense ('a hive' means a beehive) and takes no article: 'I have hives', 'break out in hives', 'get hives'. It can take a singular or plural verb ('Hives is common' / 'The hives are gone'); the plural is more natural for a person's symptoms. For one welt, say 'a welt' or 'a hive' only informally."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a kitchen looks down with alarm at raised, pinkish, blotchy welts spreading across his neck and upper chest, his hand hovering as if about to scratch; medium close-up, bright overhead kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪvz/"
       }
     }
   ]

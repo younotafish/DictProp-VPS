@@ -12,1122 +12,1701 @@
       "id": "01",
       "word": "testicles",
       "chinese": "睾丸",
-      "ipa": "ˈtɛstɪkəlz",
+      "ipa": "/ˈtɛstɪkl̩z/",
       "image": "vocab/body-organs/01.webp",
       "analysis": {
-        "sense": "The two male reproductive glands in the scrotum that produce sperm and testosterone.",
-        "definition": "The pair of egg-shaped glands in a man's scrotum that make sperm and the hormone testosterone; the singular is testicle, and the informal word is balls.",
-        "examples": [
-          "He went to the doctor because of pain in his left testicle.",
-          "Testicles produce testosterone, the main male hormone."
-        ],
-        "forms": [
-          "testicle"
-        ],
-        "wordFamily": [
-          {
-            "word": "testicular",
-            "pos": "adjective",
-            "chinese": "睾丸的"
-          },
-          {
-            "word": "testosterone",
-            "pos": "noun",
-            "chinese": "睾酮；雄性激素"
-          }
-        ],
-        "synonyms": [
-          "gonads",
-          "balls（俚语）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "testosterone"
-        ],
-        "history": "源自拉丁语 testiculus，是 testis（睾丸；本义『见证人』）的指小形式——古罗马人认为睾丸是男子气概的『见证』，testify（作证）与之同源。",
-        "mnemonic": "testicles 和 testify 同根：它们是男子气概的『证人』，记词根 test- 就不会忘。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Testicles' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与日常健康语境用词；口语里美国人更常用俚语 balls，但正式场合和医生面前一律用 testicles/testicle。"
-        },
+        "translation": "睾丸",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用解剖词；美式发音首音节为 /ɛ/，与英式基本一致。",
+          "explanation": "Yes — 'testicles' is the standard, neutral American word for these organs, used by doctors, health classes and news; casual speech says 'balls', which is slangy and somewhat crude, and 'testes' is more technical.",
           "evidence": [
-            "美国体检报告里的 testicular exam",
-            "泌尿科常用词 testicle / testicles"
+            "Health sites and doctors say 'testicular self-exam' and 'testicular cancer'.",
+            "'Balls' is the everyday slang term, fine among friends but crude in polite company.",
+            "'Testes' (singular 'testis') appears mostly in biology textbooks and medical writing."
           ]
         },
+        "terms": [
+          {
+            "term": "testicles",
+            "chinese": "睾丸",
+            "ipa": "/ˈtɛstɪkəlz/",
+            "originalMeaning": "The two oval male reproductive glands held in the scrotum, which produce sperm and the hormone testosterone. Neutral, medical-everyday register.",
+            "synonyms": [
+              "testes",
+              "balls"
+            ],
+            "antonyms": [
+              "ovaries"
+            ],
+            "examples": [
+              "The doctor showed him how to check his testicles for lumps once a month.",
+              "A soccer ball to the testicles sent him to the ground in pain."
+            ],
+            "historicalEvolution": "From Latin 'testiculus', a diminutive of 'testis', testicle. A popular but unproven theory links 'testis' to the same word meaning witness. 'Testicle' has been used in English since the 1400s."
+          },
+          {
+            "term": "testicular cancer",
+            "chinese": "睾丸癌",
+            "ipa": "/tɛˈstɪkjəlɚ ˈkænsɚ/",
+            "originalMeaning": "Cancer that starts in one or both testicles; one of the most common cancers in young men. 'Testicular' is the adjective form.",
+            "synonyms": [
+              "cancer of the testicle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Lance Armstrong survived testicular cancer before returning to cycling.",
+              "Testicular cancer is very treatable when it's caught early."
+            ],
+            "historicalEvolution": "'Testicular' was formed in the 1600s from Latin 'testiculus'. The disease name became familiar to the American public through awareness campaigns from the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɛs tɪ kəlz",
-          "fastIpa": "ˈtɛstɪkəlz",
-          "notes": "重音在第一音节；-cles 读 /kəlz/ 弱化，别读成『扣斯』。"
+          "slowIpa": "/ˈtɛs.tɪ.kəlz/",
+          "fastIpa": "/ˈtɛstɪkl̩z/",
+          "carefulSpeakerGuide": "TES-ti-cles: three syllables, stress on TES. The middle vowel is short ɪ, and the last syllable is a weak 'kuhlz' ending in z, not s. The adjective 'testicular' moves the stress: tes-TIC-u-lar.",
+          "fastSpeechFeatures": [
+            "The final '-cles' becomes a syllabic l: 'TES-tick-lz', with no clear vowel.",
+            "The plural ending is voiced z after the l."
+          ],
+          "intonationAndChunking": "Check your TESticles ↘. Adjective phrase: tesTICular CANcer ↘, main fall on CAN-.",
+          "keyDifference": "Finish with 'kəlz'; dropping the l or saying 'tes-ti-KO' makes the word unclear."
         },
-        "usageNotes": "海报用复数 testicles（成对器官的常态）；单数是 testicle。配套词 scrotum（阴囊）指外面的囊袋，别混淆。"
+        "grammar": {
+          "structure": "Countable noun (plural)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "testicles",
+              "explanation": "Plural of 'testicle'; 'one testicle', 'both testicles'. The technical singular/plural is 'testis/testes'. Adjective: 'testicular' (tes-TIC-u-lar). In everyday talk use 'testicles' with doctors and 'balls' only informally."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a male doctor in a bright clinic office pointing to an anatomical model of the male reproductive system on his desk while explaining to a young male patient, soft natural light, eye-level camera, clinical and non-explicit. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈtɛstɪkl̩z/"
       }
     },
     {
       "id": "02",
       "word": "prostate",
       "chinese": "前列腺",
-      "ipa": "ˈprɑsteɪt",
+      "ipa": "/ˈprɑsteɪt̚/",
       "image": "vocab/body-organs/02.webp",
       "analysis": {
-        "sense": "A small gland in men, around the urethra below the bladder, that produces part of the fluid in semen.",
-        "definition": "A walnut-sized gland found only in men, sitting just below the bladder; it makes fluid that carries sperm, and it commonly enlarges with age.",
-        "examples": [
-          "His doctor checks his prostate every year.",
-          "An enlarged prostate can make it hard to urinate."
-        ],
-        "forms": [
-          "prostates"
-        ],
-        "wordFamily": [
-          {
-            "word": "prostatic",
-            "pos": "adjective",
-            "chinese": "前列腺的"
-          },
-          {
-            "word": "prostatitis",
-            "pos": "noun",
-            "chinese": "前列腺炎"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "prostrate"
-        ],
-        "history": "源自希腊语 prostates（站在前面的、守卫者），由 pro-（在前）加 statos（站立）构成——它『站在』膀胱出口前面守着尿道，名字就是它的位置。",
-        "mnemonic": "prostate 是『站岗的守卫』：它站在膀胱出口前，守着尿道。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Prostate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学词，男性健康新闻里高频（prostate cancer 前列腺癌是美国男性最常见癌症之一）；日常聊天里多直接说 prostate exam/check。"
-        },
+        "translation": "前列腺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意拼写：prostate（前列腺）与 prostrate（俯卧的；筋疲力尽的）只差一个字母，美国医疗语境里写错会闹笑话。",
+          "explanation": "Yes — 'prostate' is the only standard word for this gland in American English, used by doctors and the public alike; many Americans mistakenly say 'prostrate', which means lying face down.",
           "evidence": [
-            "美国公共卫生宣传里的 prostate cancer screening",
-            "PSA test 是美国常见的说法"
+            "Common American health phrases: 'prostate exam', 'prostate cancer', 'enlarged prostate', 'PSA test'.",
+            "Men over fifty in the US are commonly advised to discuss prostate screening with their doctor.",
+            "The slip 'prostrate gland' is a well-known error that careful speakers avoid."
           ]
         },
+        "terms": [
+          {
+            "term": "prostate",
+            "chinese": "前列腺",
+            "ipa": "/ˈprɑsteɪt/",
+            "originalMeaning": "A walnut-sized gland in men, located below the bladder and around the urethra, that produces part of the fluid in semen. It often enlarges with age.",
+            "synonyms": [
+              "prostate gland"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My dad had his prostate checked at his annual physical.",
+              "An enlarged prostate is why he gets up three times a night to use the bathroom."
+            ],
+            "historicalEvolution": "From French 'prostate', from Medieval Latin, from Greek 'prostatēs', one who stands in front, because the gland lies in front of the bladder. It entered English in the mid-1600s."
+          },
+          {
+            "term": "prostate exam",
+            "chinese": "前列腺检查",
+            "ipa": "/ˈprɑsteɪt ɪɡˌzæm/",
+            "originalMeaning": "A medical check of the prostate, often a digital rectal exam, sometimes together with a PSA blood test. A routine topic in American men's health.",
+            "synonyms": [
+              "prostate screening",
+              "prostate check"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Nobody looks forward to a prostate exam, but it takes about ten seconds.",
+              "His doctor recommended a prostate exam after his PSA level came back high."
+            ],
+            "historicalEvolution": "'Exam' is a 19th-century American clipping of 'examination'. Routine prostate exams became standard in American preventive medicine in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɑ steɪt",
-          "fastIpa": "ˈprɑsteɪt",
-          "notes": "重音在第一音节；美式读 /prɑ-/，不要读成英式的 /prɒ-/。"
+          "slowIpa": "/ˈprɑs.teɪt/",
+          "fastIpa": "/ˈprɑsteɪt̚/",
+          "carefulSpeakerGuide": "PROS-tate: two syllables, stress on PROS. The first vowel is the open 'ah' of 'father'. There is only one r, right after the p; do not add a second r ('pros-TRATE').",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased before a pause.",
+            "The t after s has no puff of air."
+          ],
+          "intonationAndChunking": "an enLARGED PROState ↘. Compound: PROState CANcer ↘, both stressed, main fall on CAN-.",
+          "keyDifference": "Say 'PROS-tate', not 'PROS-trate'; the extra r turns it into a different word."
         },
-        "usageNotes": "⚠️ 易混词：prostate（前列腺，名词）≠ prostrate（俯卧的；完全垮掉的）。海报海报 IPA 用英式 /ɒ/，本卡按美式 ˈprɑsteɪt 重标。"
+        "grammar": {
+          "structure": "Countable noun (usually singular, often used as a modifier)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "prostate",
+              "explanation": "Normally singular with 'the' or a possessive ('the prostate', 'his prostate'), since each man has one. It often works as a noun modifier: 'prostate cancer', 'prostate health'. Adjective: 'prostatic' (medical). Do not confuse with the adjective 'prostrate', lying face down."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a gray-haired man in his sixties sitting in a doctor's office as a physician points to a prostate on an anatomical model, both calm and attentive, soft daylight from a window, eye-level camera, clinical and non-explicit. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈprɑsteɪt̚/"
       }
     },
     {
       "id": "03",
       "word": "brain",
       "chinese": "大脑",
-      "ipa": "breɪn",
+      "ipa": "/breɪn/",
       "image": "vocab/body-organs/03.webp",
       "analysis": {
-        "sense": "The organ inside the head that controls thought, memory, feelings, and the whole body.",
-        "definition": "The soft organ inside your skull that thinks, remembers, feels, and sends signals to every part of the body; also used informally for intelligence.",
-        "examples": [
-          "The brain controls everything your body does.",
-          "She has a great brain for math."
-        ],
-        "forms": [
-          "brains",
-          "brained",
-          "braining"
-        ],
-        "wordFamily": [
-          {
-            "word": "brainy",
-            "pos": "adjective",
-            "chinese": "聪明的"
-          },
-          {
-            "word": "brainstorm",
-            "pos": "verb",
-            "chinese": "头脑风暴；集思广益"
-          }
-        ],
-        "synonyms": [
-          "mind",
-          "intellect"
-        ],
-        "antonyms": [
-          "mindlessness"
-        ],
-        "confusables": [],
-        "history": "源自古英语 brægen（脑），来自原始日耳曼语，本义可能与『髓』有关；现代英语里 brain 既是器官名，也是『智力』的代称（the brains of the operation 策划者）。",
-        "mnemonic": "brain 是头骨里的『总司令』：想、记、指挥全身，都归它管。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Brain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面全通用，既是解剖词也是日常词；美国人夸人聪明常说 She's the brains of the team。"
-        },
+        "translation": "脑；大脑",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，发音一致。",
+          "explanation": "Yes — 'brain' is the everyday and medical American word for the organ in the skull, and it also has many common informal uses for intelligence and thinking.",
           "evidence": [
-            "美国日常说法 use your brain",
-            "神经科学新闻里的 brain scan"
+            "Medical phrases include 'brain injury', 'brain tumor' and 'brain scan'.",
+            "Informal idioms are very common: 'pick someone's brain', 'brain freeze', 'no-brainer'.",
+            "'Brains' in the plural is used informally for intelligence: 'She's got brains.'"
           ]
         },
+        "terms": [
+          {
+            "term": "brain",
+            "chinese": "脑；大脑",
+            "ipa": "/breɪn/",
+            "originalMeaning": "The organ inside the skull that controls thought, memory, emotion, the senses and movement. Informally, intelligence or a very smart person.",
+            "synonyms": [
+              "mind",
+              "gray matter",
+              "head"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wearing a helmet protects your brain if you fall off your bike.",
+              "My brain just shuts off after nine p.m., so let's talk tomorrow."
+            ],
+            "historicalEvolution": "From Old English 'brægen', related to Dutch 'brein'; its deeper origin is uncertain. The sense of intellect or mental capacity developed in Middle English."
+          },
+          {
+            "term": "pick someone's brain",
+            "chinese": "向某人请教；讨教点子",
+            "ipa": "/ˈpɪk ˌsʌmwʌnz ˈbreɪn/",
+            "originalMeaning": "To ask a knowledgeable person for advice or information, usually informally. Common in American workplaces.",
+            "synonyms": [
+              "ask for advice",
+              "consult",
+              "get someone's input"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I pick your brain about buying a house sometime this week?",
+              "She took the senior engineer to lunch to pick his brain about the project."
+            ],
+            "historicalEvolution": "Recorded since the 1800s, the phrase uses 'pick' in the sense of taking bits out, as in picking a bone clean; it became a staple of American business talk in the 20th century."
+          },
+          {
+            "term": "rack your brain",
+            "chinese": "绞尽脑汁",
+            "ipa": "/ˈræk jɚ ˈbreɪn/",
+            "originalMeaning": "To think very hard, trying to remember or solve something. 'Rack your brains' is also common.",
+            "synonyms": [
+              "think hard",
+              "wrack your brain",
+              "puzzle over"
+            ],
+            "antonyms": [
+              "draw a blank",
+              "give up"
+            ],
+            "examples": [
+              "I racked my brain all morning trying to remember where I parked.",
+              "We racked our brains for a gift idea and finally got her concert tickets."
+            ],
+            "historicalEvolution": "From the rack, an old torture device that stretched the body; to 'rack' something came to mean to strain it. The phrase has been used since the 1500s; 'wrack' is a common variant spelling."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "breɪn",
-          "fastIpa": "breɪn",
-          "notes": "单音节；ai 读 /eɪ/ 双元音，滑到位再收尾。"
+          "slowIpa": "/breɪn/",
+          "fastIpa": "/breɪn/",
+          "carefulSpeakerGuide": "BRAIN: one syllable. b and r start together with no vowel between them. The vowel is the glide eɪ as in 'day'. End with a clear n; do not turn it into 'ng'.",
+          "fastSpeechFeatures": [
+            "In 'pick your brain', 'your' reduces to 'yer'.",
+            "Final n links into a following vowel: 'brain injury' sounds like 'brai-ninjury'."
+          ],
+          "intonationAndChunking": "Can I PICK your BRAIN ↗? Medical: a BRAIN injury ↘, with front stress on BRAIN in compounds.",
+          "keyDifference": "Keep b-r as one cluster and finish with n; 'bu-rain' or 'brang' are common errors."
         },
-        "usageNotes": "brains 复数除了解剖上的『脑子』，口语里还指『聪明人/主谋』：He's the brains behind the plan。"
+        "grammar": {
+          "structure": "Countable noun; plural 'brains' also uncountable-like for intelligence",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "brain",
+              "explanation": "Countable: 'the human brain', 'animal brains'. Informal plural 'brains' means intelligence: 'It takes brains.' 'Brain' is common as a noun modifier ('brain cells', 'brain damage'). Adjectives: 'brainy' (smart, informal), 'cerebral' (formal or medical)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a neurologist in a hospital reading room pointing at an MRI scan of a human brain on a large monitor while a patient's family member listens, cool soft lighting, medium shot from the side. No text, letters, captions, logos or watermarks on screens; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/breɪn/"
       }
     },
     {
       "id": "04",
       "word": "heart",
       "chinese": "心脏",
-      "ipa": "hɑrt",
+      "ipa": "/hɑrt̚/",
       "image": "vocab/body-organs/04.webp",
       "analysis": {
-        "sense": "The muscular organ in the chest that pumps blood around the body.",
-        "definition": "The fist-sized muscle in your chest that beats nonstop and pumps blood to every part of the body; figuratively, the center of your feelings and courage.",
-        "examples": [
-          "Your heart beats about 100,000 times a day.",
-          "Exercise keeps your heart strong."
-        ],
-        "forms": [
-          "hearts",
-          "hearted"
-        ],
-        "wordFamily": [
-          {
-            "word": "heartbeat",
-            "pos": "noun",
-            "chinese": "心跳"
-          },
-          {
-            "word": "heart attack",
-            "pos": "noun",
-            "chinese": "心脏病发作"
-          }
-        ],
-        "synonyms": [
-          "pump（比喻）"
-        ],
-        "antonyms": [
-          "heartlessness"
-        ],
-        "confusables": [],
-        "history": "源自古英语 heorte，来自原始日耳曼语，与拉丁语 cor（心，cardiology 心脏病学的词根）是远亲；英语里 heart 很早就兼指情感中心，所以才有 heartbroken、learn by heart 等说法。",
-        "mnemonic": "heart 在胸口正中央像个泵：既泵血，也『泵』感情——英文里一半的情感词都围着它转。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Heart' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面全通用；既是器官名，也是情感词的核心，美国日常表达里出现频率极高。"
-        },
+        "translation": "心脏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音带 r 音 /hɑrt/，海报标的 [hɑːrt] 是英式长音标法，本卡按美式收录。",
+          "explanation": "Yes — 'heart' is the everyday and medical American word for the organ that pumps blood, and it is also the main word for the seat of emotions.",
           "evidence": [
-            "美国健康宣传里的 heart health",
-            "急诊常用说法 heart attack"
+            "Heart disease is the leading cause of death in the US, so phrases like 'heart attack' and 'heart health' are extremely common.",
+            "Doctors also use 'cardiac' as the formal adjective ('cardiac arrest').",
+            "Figurative uses are everywhere: 'learn by heart', 'heartbroken', 'have a heart'."
           ]
         },
+        "terms": [
+          {
+            "term": "heart",
+            "chinese": "心脏；心",
+            "ipa": "/hɑrt/",
+            "originalMeaning": "The hollow muscular organ in the chest that pumps blood through the body. Figuratively, the center of emotion, courage or kindness.",
+            "synonyms": [
+              "ticker"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My heart was pounding after I ran up six flights of stairs.",
+              "The cardiologist said his heart is in great shape for a man of seventy."
+            ],
+            "historicalEvolution": "From Old English 'heorte', related to German 'Herz', Latin 'cor' and Greek 'kardia', all from one ancient root. The figurative sense of feelings and courage is as old as English itself."
+          },
+          {
+            "term": "heart attack",
+            "chinese": "心脏病发作；心肌梗死",
+            "ipa": "/ˈhɑrt əˌtæk/",
+            "originalMeaning": "A sudden blockage of blood flow to part of the heart muscle, damaging it; medically a myocardial infarction. Also used jokingly for a big shock.",
+            "synonyms": [
+              "myocardial infarction",
+              "coronary"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Chest pain and shortness of breath can be signs of a heart attack, so call 911.",
+              "You nearly gave me a heart attack sneaking up like that."
+            ],
+            "historicalEvolution": "The phrase appears in the late 1800s and became the standard everyday name for the condition in the 20th century, alongside medical terms like 'coronary thrombosis'."
+          },
+          {
+            "term": "by heart",
+            "chinese": "凭记忆；背下来",
+            "ipa": "/baɪ ˈhɑrt/",
+            "originalMeaning": "From memory, word for word. Used with 'know', 'learn' or 'recite'.",
+            "synonyms": [
+              "from memory",
+              "word for word",
+              "memorized"
+            ],
+            "antonyms": [
+              "from notes",
+              "off the page"
+            ],
+            "examples": [
+              "My daughter knows every song in that movie by heart.",
+              "Actors have to learn their lines by heart before rehearsals start."
+            ],
+            "historicalEvolution": "Recorded since the late 1300s, reflecting the old belief that the heart, not the brain, was the seat of memory and understanding."
+          },
+          {
+            "term": "heartburn",
+            "chinese": "烧心；胃灼热",
+            "ipa": "/ˈhɑrtˌbɝn/",
+            "originalMeaning": "A burning pain in the chest caused by stomach acid rising into the esophagus. Despite the name, it has nothing to do with the heart.",
+            "synonyms": [
+              "acid reflux",
+              "indigestion",
+              "acid indigestion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Spicy food late at night always gives me heartburn.",
+              "She keeps antacids in her purse because pregnancy gave her terrible heartburn."
+            ],
+            "historicalEvolution": "Recorded from the 1500s, named for the burning feeling felt behind the breastbone near the heart. Antacid advertising made it an everyday American word."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hɑrt",
-          "fastIpa": "hɑrt",
-          "notes": "单音节；ear 在此读 /ɑr/，带明显的美式 r 音。"
+          "slowIpa": "/hɑrt/",
+          "fastIpa": "/hɑrt̚/",
+          "carefulSpeakerGuide": "HEART: one syllable, rhymes with 'start'. A soft breathy h, the open vowel of 'father', then a full American r and t. It is not 'hurt' (ɝ) or 'hat' (æ).",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased: 'har''.",
+            "In 'heart attack' the t flaps into the next vowel: 'har-da-TACK'."
+          ],
+          "intonationAndChunking": "Compound with front stress: HEART attack ↘, HEARTburn ↘. Idiom: I know it by HEART ↘.",
+          "keyDifference": "Keep the 'ah' vowel plus r: 'heart' versus 'hurt' versus 'hot' is a key contrast for Chinese speakers."
         },
-        "usageNotes": "⚠️ 海报 IPA [hɑːrt] 是英式标法（长音、无 r 化标注），美式实际读 hɑrt，词尾 r 要发出来。heart attack 是『心脏病发作』的日常说法，医学名是 myocardial infarction。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "heart",
+              "explanation": "Countable ('a healthy heart', 'two hearts'). Used constantly as a noun modifier: 'heart rate', 'heart disease', 'heart surgery'. The formal or medical adjective is 'cardiac'. In 'by heart' it takes no article."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a cardiologist holding a stethoscope to the chest of a middle-aged woman sitting on an exam table in a bright clinic, both relaxed, soft window light, medium shot at eye level. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/hɑrt̚/"
       }
     },
     {
       "id": "05",
       "word": "lungs",
       "chinese": "肺",
-      "ipa": "lʌŋz",
+      "ipa": "/lʌŋz/",
       "image": "vocab/body-organs/05.webp",
       "analysis": {
-        "sense": "The two organs in the chest that take in oxygen when you breathe.",
-        "definition": "The pair of spongy organs in your chest that pull oxygen from the air into your blood and push carbon dioxide out every time you breathe.",
-        "examples": [
-          "Smoking damages your lungs over time.",
-          "Take a deep breath and fill your lungs."
-        ],
-        "forms": [
-          "lung"
-        ],
-        "wordFamily": [
-          {
-            "word": "lung",
-            "pos": "noun",
-            "chinese": "肺（单个）"
-          },
-          {
-            "word": "pulmonary",
-            "pos": "adjective",
-            "chinese": "肺的（医学）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 lungen，与 light（轻的）同源——肺充满空气后轻得能浮在水上，古代屠夫因此管它叫 lights；医学形容词则改用拉丁词根 pulmonary。",
-        "mnemonic": "lung 的词源是『轻』：肺吸满气轻得能漂在水上，记住这个画面就记住这个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Lungs' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与医学都通用；海报用复数 lungs，因为人有左右两片肺，谈器官时几乎总是复数出现。"
-        },
+        "translation": "肺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，发音一致。",
+          "explanation": "Yes — 'lungs' is the everyday and medical American word for the breathing organs; the singular 'lung' is used for one side or in compounds like 'lung cancer'.",
           "evidence": [
-            "美国禁烟广告里的 healthy lungs",
-            "体检说法 lung capacity（肺活量）"
+            "Medical phrases: 'lung cancer', 'lung capacity', 'collapsed lung'; formal adjective 'pulmonary'.",
+            "The idiom 'at the top of your lungs' is the usual American version; British speakers more often say 'at the top of your voice'.",
+            "Anti-smoking campaigns in the US made 'healthy lungs' a common phrase."
           ]
         },
+        "terms": [
+          {
+            "term": "lungs",
+            "chinese": "肺",
+            "ipa": "/lʌŋz/",
+            "originalMeaning": "The two spongy organs in the chest that take in oxygen from the air and release carbon dioxide when you breathe.",
+            "synonyms": [
+              "respiratory organs"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Years of smoking had badly damaged his lungs.",
+              "Swimming laps is great for building strong lungs."
+            ],
+            "historicalEvolution": "From Old English 'lungen', related to German 'Lunge'. The word is thought to come from the same root as 'light', because the lungs are light organs that float in water."
+          },
+          {
+            "term": "at the top of your lungs",
+            "chinese": "扯着嗓子；声嘶力竭地",
+            "ipa": "/æt ðə ˈtɑp əv jɚ ˈlʌŋz/",
+            "originalMeaning": "As loudly as possible, usually with 'scream', 'yell' or 'sing'. The common American form of the idiom.",
+            "synonyms": [
+              "at the top of your voice",
+              "full blast",
+              "as loud as you can"
+            ],
+            "antonyms": [
+              "under your breath",
+              "in a whisper"
+            ],
+            "examples": [
+              "The kids sang at the top of their lungs the whole drive to the beach.",
+              "He was yelling at the top of his lungs when his team scored."
+            ],
+            "historicalEvolution": "The image of using your lungs to their fullest has been used since at least the 19th century; American English favors 'lungs', while British English more often says 'at the top of your voice'."
+          },
+          {
+            "term": "lung capacity",
+            "chinese": "肺活量",
+            "ipa": "/ˈlʌŋ kəˌpæsəɾi/",
+            "originalMeaning": "The amount of air the lungs can hold; often used in fitness, singing and health contexts.",
+            "synonyms": [
+              "vital capacity",
+              "breathing capacity"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Running at high altitude helped increase her lung capacity.",
+              "Opera singers train for years to build their lung capacity."
+            ],
+            "historicalEvolution": "Physicians began measuring how much air the lungs hold in the 1800s; 'lung capacity' became the everyday name for what doctors call 'vital capacity'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "lʌŋz",
-          "fastIpa": "lʌŋz",
-          "notes": "单音节；u 读 /ʌ/ 短促，词尾 -ngs 读 /ŋz/，别把 g 发出来。"
+          "slowIpa": "/lʌŋz/",
+          "fastIpa": "/lʌŋz/",
+          "carefulSpeakerGuide": "LUNGS: one syllable. A clear light l, the vowel ʌ of 'cup', then the back nasal ŋ (as in 'sing') and a voiced z. Do not add a g sound ('lung-guz').",
+          "fastSpeechFeatures": [
+            "ŋ goes straight into z with no g released.",
+            "In 'top of your lungs', 'of your' reduces to 'uh-yer'."
+          ],
+          "intonationAndChunking": "She yelled at the TOP of her LUNGS ↘, main fall on LUNGS. Compound: LUNG capacity, stress on LUNG.",
+          "keyDifference": "End with ŋz, not 'n' and not 'ngg'; 'lunz' and 'lung-guz' are both off."
         },
-        "usageNotes": "单数 lung 指一片肺；说肺活量是 lung capacity。医学形容词不用 lung 而用 pulmonary（如 pulmonary disease 肺部疾病）。"
+        "grammar": {
+          "structure": "Countable noun (plural)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "lungs",
+              "explanation": "Plural of 'lung'; people have two lungs, so the plural is usual, while the singular appears for one side ('her left lung') and in compounds ('lung cancer', not 'lungs cancer'). Formal adjective: 'pulmonary'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a doctor in a bright hospital room holding a chest X-ray up to a light panel and pointing to the lungs while a young patient looks on, crisp natural light, medium shot at eye level. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/lʌŋz/"
       }
     },
     {
       "id": "06",
       "word": "ovaries",
       "chinese": "卵巢",
-      "ipa": "ˈoʊvəriz",
+      "ipa": "/ˈoʊvəriz/",
       "image": "vocab/body-organs/06.webp",
       "analysis": {
-        "sense": "The two female reproductive organs that produce eggs and hormones like estrogen.",
-        "definition": "The pair of small organs in a woman's pelvis that release an egg each month and make the hormones estrogen and progesterone; the singular is ovary.",
-        "examples": [
-          "The ovaries release one egg about once a month.",
-          "She had surgery to remove one of her ovaries."
-        ],
-        "forms": [
-          "ovary"
-        ],
-        "wordFamily": [
-          {
-            "word": "ovarian",
-            "pos": "adjective",
-            "chinese": "卵巢的"
-          },
-          {
-            "word": "ovulation",
-            "pos": "noun",
-            "chinese": "排卵"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 ovarium（放蛋的地方），来自 ovum（蛋、卵），与 egg 的拉丁亲戚同源；ovary 就是身体里『存卵的仓库』，ovarian cancer（卵巢癌）是其最常见的医学搭配。",
-        "mnemonic": "ovary 里藏着 ov-（蛋）：卵巢就是身体里存『蛋』（卵子）的小仓库。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Ovaries' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "女性健康医学词；日常谈生育、月经话题时也常用，美国妇科语境的标准词。"
-        },
+        "translation": "卵巢",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 用 oo 代替 /oʊ/ 是海报简标，本卡按标准美式 ˈoʊvəriz 重标。",
+          "explanation": "Yes — 'ovaries' is the standard American word for these organs in medicine, health education and everyday conversation; there is no common informal substitute.",
           "evidence": [
-            "美国妇科检查说法 ovarian cyst（卵巢囊肿）",
-            "生育科普里的 ovulation（排卵）"
+            "Health phrases include 'ovarian cancer', 'ovarian cyst' and 'polycystic ovary syndrome (PCOS)'.",
+            "Women's health sites and OB-GYNs use the word plainly in everyday advice.",
+            "The adjective is 'ovarian', with stress on the second syllable."
           ]
         },
+        "terms": [
+          {
+            "term": "ovaries",
+            "chinese": "卵巢",
+            "ipa": "/ˈoʊvəriz/",
+            "originalMeaning": "The two small female reproductive organs in the pelvis that release eggs and produce the hormones estrogen and progesterone.",
+            "synonyms": [
+              "female gonads"
+            ],
+            "antonyms": [
+              "testicles"
+            ],
+            "examples": [
+              "An ultrasound showed a small cyst on one of her ovaries.",
+              "The ovaries make less estrogen as a woman approaches menopause."
+            ],
+            "historicalEvolution": "From Modern Latin 'ovarium', from Latin 'ovum', egg. It entered English in the mid-1600s as anatomists studied reproduction, and the plural is 'ovaries'."
+          },
+          {
+            "term": "ovarian cyst",
+            "chinese": "卵巢囊肿",
+            "ipa": "/oʊˌvɛriən ˈsɪst/",
+            "originalMeaning": "A fluid-filled sac on or in an ovary; usually harmless and often goes away on its own.",
+            "synonyms": [
+              "cyst on the ovary"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her sharp side pain turned out to be a ruptured ovarian cyst.",
+              "Most ovarian cysts are harmless and disappear within a few months."
+            ],
+            "historicalEvolution": "'Ovarian' is formed from 'ovary' plus '-an' and dates from the early 1800s. 'Cyst' comes from Greek 'kystis', bladder or pouch."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ və riz",
-          "fastIpa": "ˈoʊvəriz",
-          "notes": "重音在第一音节；美式首音节读 /oʊ/ 双元音，海报标的 oo 是自创简标。"
+          "slowIpa": "/ˈoʊ.və.riz/",
+          "fastIpa": "/ˈoʊvəriz/",
+          "carefulSpeakerGuide": "O-va-ries: three syllables, stress on O (the glide 'oh'). Middle syllable is a weak schwa with a true v. The end is 'reez' with a voiced z. 'Ovarian' moves the stress: o-VAR-i-an.",
+          "fastSpeechFeatures": [
+            "The middle vowel can almost disappear: 'OHV-reez'.",
+            "Plural ending is voiced z."
+          ],
+          "intonationAndChunking": "a CYST on her Ovary ↘. Adjective phrase: oVARian CANcer ↘, main fall on CAN-.",
+          "keyDifference": "Use a real v and stress the first syllable; 'o-WA-ries' with a w and second-syllable stress is a common error."
         },
-        "usageNotes": "海报用复数 ovaries（左右各一）；单数 ovary。形容词是 ovarian，如 ovarian cancer 卵巢癌。"
+        "grammar": {
+          "structure": "Countable noun (plural)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ovaries",
+              "explanation": "Plural of 'ovary' (y changes to -ies). Singular for one side: 'her left ovary'. Adjective: 'ovarian'. In compounds the singular is used: 'ovary removal', 'polycystic ovary syndrome'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a female gynecologist in a bright clinic showing a woman an ultrasound image of an ovary on a monitor, both seated and engaged, soft natural light, eye-level camera, clinical and non-explicit. No text, letters, captions, logos or watermarks on screens; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈoʊvəriz/"
       }
     },
     {
       "id": "07",
       "word": "liver",
       "chinese": "肝脏",
-      "ipa": "ˈlɪvɚ",
+      "ipa": "/ˈlɪvɚ/",
       "image": "vocab/body-organs/07.webp",
       "analysis": {
-        "sense": "The large organ in the upper right belly that cleans the blood and processes nutrients and alcohol.",
-        "definition": "The largest internal organ, sitting under your right ribs; it filters your blood, stores energy, makes bile, and breaks down alcohol and toxins.",
-        "examples": [
-          "Drinking too much alcohol can damage your liver.",
-          "The liver can actually grow back after surgery."
-        ],
-        "forms": [
-          "livers"
-        ],
-        "wordFamily": [
-          {
-            "word": "hepatic",
-            "pos": "adjective",
-            "chinese": "肝的（医学）"
-          },
-          {
-            "word": "cirrhosis",
-            "pos": "noun",
-            "chinese": "肝硬化"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "lever"
-        ],
-        "history": "源自古英语 lifer，可能与 life（生命）同源——古人相信肝是生命与情感的居所；医学形容词改用希腊词根 hepatic（hepatitis 肝炎即由此而来）。",
-        "mnemonic": "liver 和 life 只差一个字母：古人说肝是生命的居所，伤肝就是伤命。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Liver' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与医学通用；美国健康语境里 fatty liver（脂肪肝）、liver function（肝功能）是体检高频词。"
-        },
+        "translation": "肝；肝脏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式词尾读儿化音 /vɚ/，海报标的 [ˈlɪvər] 与之等价，本卡按美式记法收录。",
+          "explanation": "Yes — 'liver' is the everyday and medical American word for the organ, and it also names the organ as food, as in 'liver and onions' or 'chicken livers'.",
           "evidence": [
-            "美国体检报告里的 liver function test",
-            "饮食健康话题的 fatty liver"
+            "Health phrases: 'liver damage', 'fatty liver', 'liver transplant'; formal adjective 'hepatic'.",
+            "Traditional American diners serve 'liver and onions', and Southern cooking uses fried 'chicken livers'.",
+            "Talk about drinking often mentions the liver ('That's rough on your liver')."
           ]
         },
+        "terms": [
+          {
+            "term": "liver",
+            "chinese": "肝；肝脏",
+            "ipa": "/ˈlɪvɚ/",
+            "originalMeaning": "The large organ in the upper right abdomen that filters blood, stores energy, makes bile and breaks down alcohol and toxins; also this organ from an animal eaten as food.",
+            "synonyms": [
+              "hepatic organ"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Heavy drinking for years can permanently damage your liver.",
+              "My grandpa still orders liver and onions every time we go to the diner."
+            ],
+            "historicalEvolution": "From Old English 'lifer', related to German 'Leber' and Dutch 'lever'. It may be related to 'life', since the liver was once thought to make blood, but that link is uncertain."
+          },
+          {
+            "term": "fatty liver",
+            "chinese": "脂肪肝",
+            "ipa": "/ˌfæɾi ˈlɪvɚ/",
+            "originalMeaning": "A condition in which too much fat builds up in the liver, often linked to obesity, diabetes or heavy drinking.",
+            "synonyms": [
+              "hepatic steatosis",
+              "fatty liver disease"
+            ],
+            "antonyms": [
+              "healthy liver"
+            ],
+            "examples": [
+              "His blood test showed early fatty liver, so he cut back on beer and sugar.",
+              "Fatty liver often causes no symptoms until it becomes serious."
+            ],
+            "historicalEvolution": "Physicians described fatty degeneration of the liver in the 1800s; 'fatty liver disease' became a common term in American health news in the 2000s as obesity rates rose."
+          },
+          {
+            "term": "liver spots",
+            "chinese": "老年斑；肝斑",
+            "ipa": "/ˈlɪvɚ ˌspɑts/",
+            "originalMeaning": "Flat brown spots on the skin, especially the hands and face of older people, caused by sun exposure; they have nothing to do with the liver.",
+            "synonyms": [
+              "age spots",
+              "sunspots"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She started wearing sunscreen on her hands after noticing liver spots.",
+              "The dermatologist said the liver spots were harmless."
+            ],
+            "historicalEvolution": "The name comes from an old, mistaken belief that the spots were caused by liver problems, and possibly from their liver-brown color. Dermatologists now prefer 'age spots' or 'solar lentigines'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɪ vɚ",
-          "fastIpa": "ˈlɪvɚ",
-          "notes": "重音在第一音节；词尾 -er 美式读儿化 /ɚ/。"
+          "slowIpa": "/ˈlɪ.vɚ/",
+          "fastIpa": "/ˈlɪvɚ/",
+          "carefulSpeakerGuide": "LIV-er: two syllables, stress on LIV. Short ɪ as in 'sit', a true v with the upper teeth on the lower lip, and an r-colored ending ɚ like 'butter'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a single r-colored vowel.",
+            "In 'fatty liver' the t in 'fatty' is a flap: 'FAD-ee LIV-er'."
+          ],
+          "intonationAndChunking": "It's bad for your LIVer ↘. Compound: LIVer SPOTS, front-weighted; diner dish: LIVer and ONions ↘.",
+          "keyDifference": "Use a real v and the short vowel; 'lee-wer' changes it to a different-sounding word."
         },
-        "usageNotes": "liver 还是食物名（动物肝脏，如 chicken liver 鸡肝）；说人体器官时一般不加冠词：The liver filters blood。"
+        "grammar": {
+          "structure": "Countable noun; uncountable as food",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "liver",
+              "explanation": "Countable as an organ ('a healthy liver', 'liver transplants'). Uncountable as food: 'I don't eat liver', 'a pound of chicken liver', though 'chicken livers' is also common. Formal adjective: 'hepatic'. Common modifier use: 'liver disease', 'liver function'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a hepatologist in a clinic pointing to the liver on a life-size anatomical torso model while explaining to a middle-aged man, bright natural light, medium shot at eye level. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈlɪvɚ/"
       }
     },
     {
       "id": "08",
       "word": "kidneys",
       "chinese": "肾脏",
-      "ipa": "ˈkɪdniz",
+      "ipa": "/ˈkɪdniz/",
       "image": "vocab/body-organs/08.webp",
       "analysis": {
-        "sense": "The two bean-shaped organs in the lower back that filter waste from the blood and make urine.",
-        "definition": "The pair of fist-sized organs on either side of your spine that clean your blood, balance fluids, and turn waste into urine; the singular is kidney.",
-        "examples": [
-          "Your kidneys filter about 50 gallons of blood every day.",
-          "He donated one of his kidneys to his brother."
-        ],
-        "forms": [
-          "kidney"
-        ],
-        "wordFamily": [
-          {
-            "word": "kidney",
-            "pos": "noun",
-            "chinese": "肾（单个）"
-          },
-          {
-            "word": "renal",
-            "pos": "adjective",
-            "chinese": "肾的（医学）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "kidney beans（红腰豆）"
-        ],
-        "history": "kidney 的来源不确定，可能来自古英语 cwið（子宫/腹部）加 ne（肾的古称）；形状像大豆子，所以红腰豆叫 kidney beans——词和豆互相借名，医学形容词用拉丁词根 renal。",
-        "mnemonic": "kidney 长得就像一颗大腰豆（kidney bean）：一对豆子在后腰帮你过滤血液。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Kidneys' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与医学通用；海报用复数 kidneys（左右各一）。kidney stone（肾结石）是美国急诊最常见的剧痛病因之一。"
-        },
+        "translation": "肾；肾脏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 带英式长音标法 [ˈkɪdniːz]，美式记法为 ˈkɪdniz，实际读音相同。",
+          "explanation": "Yes — 'kidneys' is the everyday and medical American word for these organs; Americans also know the word from 'kidney beans' and 'kidney stones'.",
           "evidence": [
-            "美国急诊说法 kidney stone",
-            "体检词 kidney function"
+            "Medical phrases: 'kidney stones', 'kidney failure', 'kidney transplant', 'dialysis'; formal adjective 'renal'.",
+            "Chili recipes across the US call for canned 'kidney beans', named for their shape.",
+            "'Steak and kidney pie' is a British dish; organ meat is far less common on American menus."
           ]
         },
+        "terms": [
+          {
+            "term": "kidneys",
+            "chinese": "肾；肾脏",
+            "ipa": "/ˈkɪdniz/",
+            "originalMeaning": "The two bean-shaped organs near the spine in the lower back that filter waste from the blood, balance fluids and make urine.",
+            "synonyms": [
+              "renal organs"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Drinking enough water helps your kidneys flush out waste.",
+              "Her father donated one of his kidneys to her when she was twenty."
+            ],
+            "historicalEvolution": "Middle English 'kidenei', of uncertain origin; the second part may be the old word 'ey', egg, describing the shape. It has been the usual English name since the 1300s."
+          },
+          {
+            "term": "kidney stone",
+            "chinese": "肾结石",
+            "ipa": "/ˈkɪdni ˌstoʊn/",
+            "originalMeaning": "A small, hard mineral deposit that forms in the kidney and can cause severe pain when it moves through the urinary tract.",
+            "synonyms": [
+              "renal calculus"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He said passing a kidney stone was the worst pain of his life.",
+              "Cutting back on salt can lower your risk of kidney stones."
+            ],
+            "historicalEvolution": "Stones in the kidney have been described since ancient medicine; the plain English name 'kidney stone' became standard as medical writing moved from Latin to English."
+          },
+          {
+            "term": "kidney bean",
+            "chinese": "芸豆；红腰豆",
+            "ipa": "/ˈkɪdni ˌbin/",
+            "originalMeaning": "A large, dark red bean shaped like a kidney, common in American chili and bean salads.",
+            "synonyms": [
+              "red bean"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add a can of kidney beans to the chili about half an hour before serving.",
+              "Raw kidney beans are toxic, so they have to be boiled thoroughly."
+            ],
+            "historicalEvolution": "Named in the 1500s for its kidney-like shape after beans from the Americas reached Europe; it is a staple in American home cooking."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɪd niz",
-          "fastIpa": "ˈkɪdniz",
-          "notes": "重音在第一音节；-neys 读 /niz/，别读成『内斯』。"
+          "slowIpa": "/ˈkɪd.niz/",
+          "fastIpa": "/ˈkɪdniz/",
+          "carefulSpeakerGuide": "KID-neys: two syllables, stress on KID. Short ɪ as in 'kid', then d straight into n with no vowel between them, then 'neez' ending in z.",
+          "fastSpeechFeatures": [
+            "d before n is released through the nose (nasal release): the tongue stays put and air goes out the nose.",
+            "Plural ending is voiced z."
+          ],
+          "intonationAndChunking": "her KIDneys ↘. Compounds take front stress: KIDney stone, KIDney bean.",
+          "keyDifference": "Join d and n without inserting a vowel; 'ki-duh-nees' sounds unnatural."
         },
-        "usageNotes": "单数 kidney 还指食物红腰豆（kidney beans）；医学形容词是 renal，如 renal failure（肾衰竭）。"
+        "grammar": {
+          "structure": "Countable noun (plural)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "kidneys",
+              "explanation": "Plural of 'kidney' (y stays, add -s, because a vowel comes before y). The singular appears in compounds ('kidney failure', 'kidney transplant') and for one side. Formal adjective: 'renal' ('renal failure')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a nephrologist in a bright clinic pointing to the kidneys on a life-size anatomical model while a young woman holding a water bottle listens attentively, soft natural light, eye-level camera. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkɪdniz/"
       }
     },
     {
       "id": "09",
       "word": "uterus",
       "chinese": "子宫",
-      "ipa": "ˈjutərəs",
+      "ipa": "/ˈjuɾɚəs/",
       "image": "vocab/body-organs/09.webp",
       "analysis": {
-        "sense": "The hollow, muscular organ in a woman's pelvis where a baby develops during pregnancy; also called the womb in everyday language.",
-        "definition": "The pear-shaped organ whose lining is shed each month during menstruation and which holds and nourishes a fetus during pregnancy.",
-        "examples": [
-          "The ultrasound showed a healthy uterus.",
-          "A fetus grows inside the uterus for about nine months."
-        ],
-        "forms": [
-          "uteri",
-          "uteruses"
-        ],
-        "wordFamily": [
-          {
-            "word": "uterine",
-            "pos": "adjective",
-            "chinese": "子宫的"
-          },
-          {
-            "word": "womb",
-            "pos": "noun",
-            "chinese": "子宫（日常说法）"
-          }
-        ],
-        "synonyms": [
-          "womb"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "uterine"
-        ],
-        "history": "源自拉丁语 uterus（子宫、腹部），是解剖学沿用至今的正式名；它的形容词 uterine 来自同根，日常同义词 womb 则来自古英语，两个词在美国英语里分工明确：报告写 uterus，聊天说 womb。",
-        "mnemonic": "uterus 是报告用词，womb 是聊天用词：同一个器官，两种场合。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Uterus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖学正式术语；日常口语美国人多说 womb，但就诊和检查报告一律 uterus / uterine。"
-        },
+        "translation": "子宫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标的 [ˈjuːtərəs] 长音标法与美式读音一致，本卡按美式记法收录。",
+          "explanation": "Yes — 'uterus' is the standard American medical and health-education term; 'womb' is the more literary, emotional or biblical word, common in pregnancy talk and writing.",
           "evidence": [
-            "美国产科说法 uterus during pregnancy",
-            "医学新闻里的 uterine fibroids（子宫肌瘤）"
+            "Doctors and health sites say 'uterus', 'uterine lining' and 'uterine fibroids'.",
+            "'Womb' appears in phrases like 'in the womb' and in religious or poetic language.",
+            "'Uterus' is also central in American political and legal debates about reproductive rights."
           ]
         },
+        "terms": [
+          {
+            "term": "uterus",
+            "chinese": "子宫",
+            "ipa": "/ˈjutərəs/",
+            "originalMeaning": "The hollow, muscular organ in a woman's pelvis where a fertilized egg implants and a baby develops during pregnancy; its lining is shed during menstruation.",
+            "synonyms": [
+              "womb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ultrasound showed the baby moving inside the uterus.",
+              "Her doctor found small fibroids in her uterus and said they were common."
+            ],
+            "historicalEvolution": "Borrowed directly from Latin 'uterus', womb or belly, in the early 1600s. It replaced older terms in medical English, while the native word 'womb' survived in everyday and literary use."
+          },
+          {
+            "term": "uterine fibroids",
+            "chinese": "子宫肌瘤",
+            "ipa": "/ˈjutəˌraɪn ˈfaɪbrɔɪdz/",
+            "originalMeaning": "Noncancerous growths of muscle tissue in the uterus, very common in women of childbearing age. 'Uterine' is the adjective of 'uterus'.",
+            "synonyms": [
+              "fibroids",
+              "leiomyomas"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Uterine fibroids can cause heavy periods and back pain.",
+              "Her gynecologist recommended surgery to remove her uterine fibroids."
+            ],
+            "historicalEvolution": "'Uterine' comes from Latin 'uterinus'. 'Fibroid', meaning fiber-like, was coined in the 19th century from 'fibre' and '-oid'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈju tə rəs",
-          "fastIpa": "ˈjutərəs",
-          "notes": "重音在第一音节；u 读长音 /ju/，中间音节轻读带过。"
+          "slowIpa": "/ˈju.tə.rəs/",
+          "fastIpa": "/ˈjuɾɚəs/",
+          "carefulSpeakerGuide": "U-ter-us: three syllables, stress on U, which sounds like 'you'. The t is a quick flap like 'd', and the last two syllables are weak: 'YOU-der-us'.",
+          "fastSpeechFeatures": [
+            "t between vowels flaps to ɾ.",
+            "The middle syllable merges with r into ɚ: 'YOU-der-us'."
+          ],
+          "intonationAndChunking": "LINing of the Uterus ↘, main fall on U-. Adjective: Uterine FIbroids ↘.",
+          "keyDifference": "Start with the 'you' sound and stress it; 'oo-TE-rus' with second-syllable stress is hard to understand."
         },
-        "usageNotes": "记搭配：uterine fibroid（子宫肌瘤）、uterine lining（子宫内膜）；uterus 的复数在医学写作里可见 uteri，日常说 uteruses 也可以。"
+        "grammar": {
+          "structure": "Countable noun (usually singular)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "uterus",
+              "explanation": "Usually singular with 'the' or a possessive ('the uterus', 'her uterus'). The plural is 'uteruses' or, in medical writing, 'uteri' (YOO-tuh-rye). Adjective: 'uterine'. Everyday alternative: 'womb' ('in the womb')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a smiling pregnant woman lying on an exam table while a sonographer moves an ultrasound probe over her belly and a fetal image appears on a monitor, dim warm clinic lighting, medium shot from the side. No text, letters, numbers, captions, logos or watermarks on screens; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈjuɾɚəs/"
       }
     },
     {
       "id": "10",
       "word": "diaphragm",
       "chinese": "膈肌",
-      "ipa": "ˈdaɪəˌfræm",
+      "ipa": "/ˈdaɪəfræm/",
       "image": "vocab/body-organs/10.webp",
       "analysis": {
-        "sense": "The large dome-shaped muscle under the lungs that does most of the work of breathing.",
-        "definition": "The strong sheet of muscle separating your chest from your belly; it flattens when you breathe in and relaxes when you breathe out, and its spasms cause hiccups.",
-        "examples": [
-          "Breathing exercises strengthen your diaphragm.",
-          "When your diaphragm spasms, you get the hiccups."
-        ],
-        "forms": [
-          "diaphragms"
-        ],
-        "wordFamily": [
-          {
-            "word": "diaphragmatic",
-            "pos": "adjective",
-            "chinese": "膈的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "diagram"
-        ],
-        "history": "源自希腊语 diaphragma（隔板、栅栏），由 dia-（穿过）加 phragma（围栏）构成——它正是胸腔与腹腔之间那道会上下运动的『活隔板』。",
-        "mnemonic": "diaphragm 是胸腔和腹腔之间的『隔板』（phragma=栅栏）：这道隔板一上一下，你就呼吸了。注意词尾 gm 只读 m。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Diaphragm' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖与声乐/呼吸训练用词；日常美国人很少主动提它，但打嗝（hiccups）原理、腹式呼吸教学里必出现。"
-        },
+        "translation": "膈；横膈膜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；拼写里的 g 在两国发音中都不读。",
+          "explanation": "Yes — 'diaphragm' is the standard American word for the dome-shaped breathing muscle, used by doctors, singers and fitness coaches; it also names a cup-shaped birth-control device and a part of a microphone or camera.",
           "evidence": [
-            "美国声乐教学说法 breathe from your diaphragm",
-            "医学词 diaphragmatic breathing（腹式呼吸）"
+            "Singing teachers and yoga instructors say 'breathe from your diaphragm' or 'diaphragmatic breathing'.",
+            "Health writing explains that hiccups are spasms of the diaphragm.",
+            "The silent g in the spelling is a well-known trap in American spelling bees."
           ]
         },
+        "terms": [
+          {
+            "term": "diaphragm",
+            "chinese": "膈；横膈膜",
+            "ipa": "/ˈdaɪəˌfræm/",
+            "originalMeaning": "The dome-shaped sheet of muscle that separates the chest from the abdomen; it contracts and flattens when you breathe in. Also a contraceptive device and a vibrating disk in microphones.",
+            "synonyms": [
+              "thoracic diaphragm"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hiccups happen when your diaphragm suddenly spasms.",
+              "My voice teacher made me lie on the floor with a book on my belly to feel my diaphragm move."
+            ],
+            "historicalEvolution": "From Late Latin 'diaphragma', from Greek 'diaphragma', a partition or barrier, from 'dia-', across, and 'phrassein', to fence in. It entered English in the late Middle Ages for the muscle that divides the body cavity."
+          },
+          {
+            "term": "breathe from your diaphragm",
+            "chinese": "用横膈膜呼吸；腹式呼吸",
+            "ipa": "/ˈbrið frəm jɚ ˈdaɪəˌfræm/",
+            "originalMeaning": "To breathe deeply so the belly expands rather than the chest and shoulders rising; common advice in singing, public speaking, yoga and anxiety relief.",
+            "synonyms": [
+              "belly breathing",
+              "diaphragmatic breathing",
+              "deep breathing"
+            ],
+            "antonyms": [
+              "shallow breathing",
+              "chest breathing"
+            ],
+            "examples": [
+              "Before a big presentation, I breathe from my diaphragm to calm down.",
+              "Choir directors are always telling us to breathe from the diaphragm, not the chest."
+            ],
+            "historicalEvolution": "Vocal coaches have taught diaphragm-based breathing since at least the 19th century; the phrase spread into American wellness and therapy language in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdaɪ ə ˌfræm",
-          "fastIpa": "ˈdaɪəˌfræm",
-          "notes": "重音在第一音节；词尾 -gm 只读 /m/，g 不发音——这是最容易读错的器官词。"
+          "slowIpa": "/ˈdaɪ.ə.ˌfræm/",
+          "fastIpa": "/ˈdaɪəfræm/",
+          "carefulSpeakerGuide": "DI-a-phragm: three syllables, stress on DI, which sounds like 'die'. The middle is a weak schwa, and the end is 'fram' with the wide æ of 'cat'. The g is silent. In 'diaphragmatic' the g is pronounced: di-a-frag-MAT-ic.",
+          "fastSpeechFeatures": [
+            "The schwa in the middle can nearly disappear: 'DIE-fram'.",
+            "The g is silent; the word ends on m."
+          ],
+          "intonationAndChunking": "BREATHE from your DIaphragm ↘, main fall on DI-.",
+          "keyDifference": "Do not pronounce the g; 'dia-frag-um' is the most common error."
         },
-        "usageNotes": "⚠️ 发音陷阱：diaphragm 的 g 不发音，读 ˈdaɪəˌfræm；与 diagram（图表）只差一个字母、读音也不同，别混。打嗝就是这块肌肉痉挛。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "diaphragm",
+              "explanation": "Countable, usually 'the diaphragm' for the body part. Plural: 'diaphragms'. Adjective: 'diaphragmatic', where the g is pronounced. Spelling keeps the silent g, as in 'phlegm' and 'paradigm'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a voice teacher placing her hand on a young singer's upper belly to show diaphragm breathing in a sunlit rehearsal room with a piano in the background, soft natural light, eye-level camera. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈdaɪəfræm/"
       }
     },
     {
       "id": "11",
       "word": "bronchi",
       "chinese": "支气管",
-      "ipa": "ˈbrɑŋkaɪ",
+      "ipa": "/ˈbrɑŋkaɪ/",
       "image": "vocab/body-organs/11.webp",
       "analysis": {
-        "sense": "The two main air tubes that split off from the windpipe and carry air into each lung.",
-        "definition": "The two large branches where the windpipe divides, one going into each lung, before splitting into smaller and smaller airways; the singular is bronchus.",
-        "examples": [
-          "The bronchi carry air from the windpipe into the lungs.",
-          "Smoke irritates the bronchi and causes coughing."
-        ],
-        "forms": [
-          "bronchus"
-        ],
-        "wordFamily": [
-          {
-            "word": "bronchial",
-            "pos": "adjective",
-            "chinese": "支气管的"
-          },
-          {
-            "word": "bronchitis",
-            "pos": "noun",
-            "chinese": "支气管炎"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "bronchitis（相关病名）"
-        ],
-        "history": "源自希腊语 bronkhos（气管），bronchi 是 bronchus 的拉丁式复数（-us → -i）；支气管像树干分出的两根大枝，所以医学影像里整套气道被叫做 bronchial tree（支气管树）。",
-        "mnemonic": "bronchi 是气管分出的两根『树枝』：一根进左肺、一根进右肺，后面越分越细。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Bronchi' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学词；日常美国人更熟悉它的病名 bronchitis（支气管炎），感冒看病时医生会说这个词。"
-        },
+        "translation": "支气管",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用词，但读音有别：美式 ˈbrɑŋkaɪ，海报标的 [ˈbrɒŋkaɪ] 是英式元音，本卡按美式重标。",
+          "explanation": "Yes — 'bronchi' is the standard medical term in American English for the two main airways branching from the windpipe; it is technical, and laypeople meet it mostly through 'bronchitis' and 'bronchial'.",
           "evidence": [
-            "美国看病高频词 bronchitis",
-            "哮喘药物说明里的 bronchial"
+            "Everyday Americans rarely say 'bronchi' but often say 'bronchitis' and 'bronchial infection'.",
+            "Doctors and anatomy classes use the Latin plural 'bronchi' and singular 'bronchus'.",
+            "Inhaler ads describe a 'bronchodilator' that opens the airways."
           ]
         },
+        "terms": [
+          {
+            "term": "bronchi",
+            "chinese": "支气管",
+            "ipa": "/ˈbrɑŋkaɪ/",
+            "originalMeaning": "The two main air tubes that branch off the lower end of the windpipe, one into each lung, and then divide into smaller airways. Technical medical term.",
+            "synonyms": [
+              "bronchial tubes",
+              "airways"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The X-ray showed inflammation in both bronchi.",
+              "Asthma causes the muscles around the bronchi to tighten."
+            ],
+            "historicalEvolution": "From Late Latin 'bronchus', from Greek 'bronchos', windpipe. English anatomists adopted the Latin singular and plural in the 1600s and 1700s."
+          },
+          {
+            "term": "bronchitis",
+            "chinese": "支气管炎",
+            "ipa": "/brɑŋˈkaɪɾɪs/",
+            "originalMeaning": "Inflammation of the bronchial tubes, causing a persistent cough with mucus; usually caused by a viral infection. Common everyday word.",
+            "synonyms": [
+              "chest cold",
+              "bronchial infection"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've had bronchitis for two weeks, and this cough just won't quit.",
+              "Smokers are more likely to get chronic bronchitis."
+            ],
+            "historicalEvolution": "Coined in the early 1800s from 'bronchi' plus the Greek-derived suffix '-itis', inflammation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbrɑŋ kaɪ",
-          "fastIpa": "ˈbrɑŋkaɪ",
-          "notes": "重音在第一音节；美式首元音读 /ɑ/，海报的 [ɒ] 是英式；词尾 -i 读 /aɪ/。"
+          "slowIpa": "/ˈbrɑŋ.kaɪ/",
+          "fastIpa": "/ˈbrɑŋkaɪ/",
+          "carefulSpeakerGuide": "BRON-kye: two syllables, stress on BRON. The 'ch' is a k sound, not 'ch'. Many Americans say the ending 'kee' instead of 'kye'; both are accepted. The n before k becomes the back nasal ŋ.",
+          "fastSpeechFeatures": [
+            "n before k assimilates to ŋ: 'brong-kye'.",
+            "In 'bronchitis' the t flaps: 'brong-KYE-dis'."
+          ],
+          "intonationAndChunking": "BOTH BRONchi ↘. Related word: bronCHItis, stress on the second syllable.",
+          "keyDifference": "Say 'ch' as k; 'bron-chee' with a 'ch' sound marks a reading-from-spelling error."
         },
-        "usageNotes": "⚠️ 海报 IPA 用英式 /ɒ/，美式读 /ɑ/。单数是 bronchus，复数 bronchi 词尾读 /kaɪ/，不要读成『七』。"
+        "grammar": {
+          "structure": "Plural noun (Latin plural of 'bronchus')",
+          "points": [
+            {
+              "label": "Irregular plural noun",
+              "excerpt": "bronchi",
+              "explanation": "Latin plural of 'bronchus' (one bronchus, two bronchi), like 'stimulus/stimuli'. Takes a plural verb: 'The bronchi branch into bronchioles.' Adjective: 'bronchial' ('bronchial tubes'). In everyday speech 'bronchial tubes' is more common than 'bronchi'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a pulmonologist in a bright hospital office tracing the branching airways on a transparent anatomical lung model with a pen while a patient listens, soft natural light, medium close-up. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈbrɑŋkaɪ/"
       }
     },
     {
       "id": "12",
       "word": "stomach",
       "chinese": "胃",
-      "ipa": "ˈstʌmək",
+      "ipa": "/ˈstʌmək/",
       "image": "vocab/body-organs/12.webp",
       "analysis": {
-        "sense": "The organ in the upper belly that receives food and starts digesting it with acid.",
-        "definition": "The J-shaped muscular bag between the esophagus and the intestines that churns food and mixes it with acid and enzymes to start digestion.",
-        "examples": [
-          "Don't take this medicine on an empty stomach.",
-          "His stomach hurt after eating too fast."
-        ],
-        "forms": [
-          "stomachs",
-          "stomached",
-          "stomaching"
-        ],
-        "wordFamily": [
-          {
-            "word": "stomachache",
-            "pos": "noun",
-            "chinese": "胃痛；肚子痛"
-          },
-          {
-            "word": "gastric",
-            "pos": "adjective",
-            "chinese": "胃的（医学）"
-          }
-        ],
-        "synonyms": [
-          "belly（口语）",
-          "tummy（儿语）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "stomachache（词义）"
-        ],
-        "history": "源自希腊语 stomakhos（喉咙、食道口），来自 stoma（嘴、开口）——它原指消化道的『入口』，后固定为胃；医学词根换成 gastr-（gastric 胃的、gastritis 胃炎）。",
-        "mnemonic": "stomach 的词源是『入口』：食物进了嘴，下一站的大口袋就是它。记住词尾 ach 不读 ch。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Stomach' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常超高频词，既指器官也泛指肚子（belly 区域）；美国人说 stomach ache / upset stomach 都是日常说法。"
-        },
+        "translation": "胃",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；读音两国一致，海报标音与标准美式相符。",
+          "status": "american",
+          "explanation": "Yes — 'stomach' is the standard word for the digestive organ, and Americans also use it very commonly for the whole belly area, as in 'stomachache' or 'lie on your stomach'.",
           "evidence": [
-            "美国日常说法 upset stomach（胃不舒服）",
-            "药瓶说明 on an empty stomach（空腹）"
+            "Americans say 'my stomach hurts' for almost any belly pain, even below the actual organ.",
+            "'Tummy' is the child-friendly word; 'belly' is casual; 'abdomen' is clinical.",
+            "Idioms like 'butterflies in my stomach' and 'I can't stomach it' are everyday American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "stomach",
+            "chinese": "胃；肚子",
+            "ipa": "/ˈstʌmək/",
+            "originalMeaning": "The muscular, bag-shaped organ between the esophagus and the small intestine that holds food and begins digestion with acid; informally, the belly area.",
+            "synonyms": [
+              "belly",
+              "tummy",
+              "gut",
+              "abdomen"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I can't eat spicy food on an empty stomach.",
+              "Lie on your stomach so the massage therapist can reach your back."
+            ],
+            "historicalEvolution": "From Old French 'estomac', from Latin 'stomachus', from Greek 'stomachos', throat or gullet, from 'stoma', mouth. It entered English in the 1300s and soon also meant appetite or inclination."
+          },
+          {
+            "term": "stomachache",
+            "chinese": "肚子疼；胃痛",
+            "ipa": "/ˈstʌməkˌeɪk/",
+            "originalMeaning": "A pain in the stomach or belly area. Americans write it as one word and use it for most abdominal pain.",
+            "synonyms": [
+              "bellyache",
+              "tummy ache",
+              "upset stomach"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He stayed home from school with a stomachache.",
+              "Too much Halloween candy gave the kids stomachaches."
+            ],
+            "historicalEvolution": "Compounded from 'stomach' and 'ache' in the 1700s; American spelling settled on the closed form 'stomachache'."
+          },
+          {
+            "term": "can't stomach",
+            "chinese": "无法忍受；受不了",
+            "ipa": "/ˈkænt ˌstʌmək/",
+            "originalMeaning": "To be unable to tolerate or accept something unpleasant, either food or a situation. 'Stomach' here is a verb.",
+            "synonyms": [
+              "can't stand",
+              "can't bear",
+              "can't tolerate"
+            ],
+            "antonyms": [
+              "put up with",
+              "enjoy"
+            ],
+            "examples": [
+              "I can't stomach horror movies with a lot of gore.",
+              "She couldn't stomach the idea of working for her old rival."
+            ],
+            "historicalEvolution": "The verb 'stomach', meaning to tolerate, has been used since the 1500s, drawn from the idea of being able to keep food down; it is now mostly used in the negative."
+          },
+          {
+            "term": "butterflies in my stomach",
+            "chinese": "紧张得心里发慌；心里七上八下",
+            "ipa": "/ˈbʌɾɚˌflaɪz ɪn maɪ ˈstʌmək/",
+            "originalMeaning": "A nervous, fluttery feeling in the belly before something important, like a performance or a date. The possessive changes: 'butterflies in your/her stomach'.",
+            "synonyms": [
+              "jitters",
+              "nerves",
+              "a knot in my stomach"
+            ],
+            "antonyms": [
+              "calm",
+              "composure"
+            ],
+            "examples": [
+              "I always get butterflies in my stomach before a job interview.",
+              "She had butterflies in her stomach waiting for her date to arrive."
+            ],
+            "historicalEvolution": "This image is recorded in the early 20th century and became one of the most common everyday expressions for nervousness in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstʌ mək",
-          "fastIpa": "ˈstʌmək",
-          "notes": "重音在第一音节；词尾 -ach 读 /ək/，ch 不发音，别读成『吃』。"
+          "slowIpa": "/ˈstʌ.mək/",
+          "fastIpa": "/ˈstʌmək/",
+          "carefulSpeakerGuide": "STOM-ach: two syllables, stress on STOM, which uses the ʌ of 'cup', not 'o'. The 'ch' is a k. The second syllable is a weak 'muk'. So: STUH-muk.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated.",
+            "The second vowel is a schwa; final k is often unreleased."
+          ],
+          "intonationAndChunking": "My STOMach HURTS ↘. Idiom: I've got BUTterflies in my STOMach ↘.",
+          "keyDifference": "Say 'STUH-muk', not 'STO-match'; the spelling misleads on both the vowel and the 'ch'."
         },
-        "usageNotes": "⚠️ 拼写陷阱：stomach 词尾 -ach 读 /ək/。stomach 作动词还有『忍受』义：I can't stomach that smell（我受不了那味儿）。"
+        "grammar": {
+          "structure": "Countable noun; also transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "stomach",
+              "explanation": "Countable: 'an upset stomach', 'on an empty stomach'. Plural 'stomachs' (k sound, not 'stomaches'). As a verb ('can't stomach something') it is transitive and mostly negative. Formal adjective: 'gastric'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a young man sitting on a couch clutching his stomach with a pained expression, a half-eaten plate of food on the coffee table, warm evening lamp light, medium shot at eye level. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈstʌmək/"
       }
     },
     {
       "id": "13",
       "word": "intestines",
       "chinese": "肠",
-      "ipa": "ɪnˈtɛstɪnz",
+      "ipa": "/ɪnˈtɛstɪnz/",
       "image": "vocab/body-organs/13.webp",
       "analysis": {
-        "sense": "The long tube below the stomach that digests food, absorbs nutrients, and forms waste.",
-        "definition": "The winding tube — small intestine plus large intestine (colon) — where most digestion and nutrient absorption happen and solid waste is prepared.",
-        "examples": [
-          "The intestines absorb nutrients from the food you eat.",
-          "His intestines were checked with a camera test."
-        ],
-        "forms": [
-          "intestine"
-        ],
-        "wordFamily": [
-          {
-            "word": "intestinal",
-            "pos": "adjective",
-            "chinese": "肠的"
-          },
-          {
-            "word": "colon",
-            "pos": "noun",
-            "chinese": "结肠"
-          }
-        ],
-        "synonyms": [
-          "bowels",
-          "guts（口语）"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 intestinus（内部的），来自 intus（在里面）——肠就是『藏在身体里面的』那条长管；其形容词 intestinal 保留了完整的拉丁词形。",
-        "mnemonic": "intestine 的词根是『里面』（intus）：身体里面那条绕来绕去的长管子，就是肠。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Intestines' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与医学通用，常以复数 intestines 出现；口语里美国人也说 guts 或 bowels，但正式场合用 intestines。"
-        },
+        "translation": "肠；肠道",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [ɪnˈtestɪnz] 与标准美式基本一致，本卡统一记法。",
+          "explanation": "Yes — 'intestines' is the standard American word for the long digestive tube below the stomach; in everyday speech Americans also say 'gut' or 'bowels', and doctors divide it into 'small intestine' and 'large intestine (colon)'.",
           "evidence": [
-            "美国体检说法 intestinal health",
-            "科普词 gut health 讨论的多是 intestines"
+            "Health writing commonly uses 'gut health', 'bowel movement' and 'colon' alongside 'intestines'.",
+            "The singular 'intestine' appears with 'small' and 'large'.",
+            "'Guts' is the informal plural for intestines, and figuratively for courage."
           ]
         },
+        "terms": [
+          {
+            "term": "intestines",
+            "chinese": "肠；肠道",
+            "ipa": "/ɪnˈtɛstɪnz/",
+            "originalMeaning": "The long, coiled tube from the stomach to the anus where food is digested, nutrients and water are absorbed, and waste is formed; made up of the small and large intestine.",
+            "synonyms": [
+              "bowels",
+              "guts",
+              "gut"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The virus caused inflammation in his intestines and a week of cramps.",
+              "Fiber helps keep your intestines working smoothly."
+            ],
+            "historicalEvolution": "From Latin 'intestinum', gut, from 'intestinus', internal, from 'intus', within. It entered English in the late Middle Ages through French and medical Latin."
+          },
+          {
+            "term": "small intestine",
+            "chinese": "小肠",
+            "ipa": "/ˌsmɔl ɪnˈtɛstɪn/",
+            "originalMeaning": "The long, narrow first part of the intestines, about twenty feet in adults, where most digestion and nutrient absorption take place.",
+            "synonyms": [
+              "small bowel"
+            ],
+            "antonyms": [
+              "large intestine"
+            ],
+            "examples": [
+              "Most nutrients are absorbed in the small intestine.",
+              "Celiac disease damages the lining of the small intestine."
+            ],
+            "historicalEvolution": "Anatomists distinguished the narrower and wider parts of the gut since antiquity; the English names 'small' and 'large intestine' became standard in modern anatomy."
+          },
+          {
+            "term": "large intestine",
+            "chinese": "大肠",
+            "ipa": "/ˌlɑrdʒ ɪnˈtɛstɪn/",
+            "originalMeaning": "The wider, shorter final part of the intestines, mainly the colon, where water is absorbed and stool is formed.",
+            "synonyms": [
+              "colon",
+              "large bowel"
+            ],
+            "antonyms": [
+              "small intestine"
+            ],
+            "examples": [
+              "A colonoscopy lets the doctor examine the lining of the large intestine.",
+              "The large intestine absorbs water from what's left of the food."
+            ],
+            "historicalEvolution": "The name contrasts width rather than length, since the large intestine is much shorter but wider than the small intestine; it parallels Latin 'intestinum crassum', thick intestine."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈtɛs tɪnz",
-          "fastIpa": "ɪnˈtɛstɪnz",
-          "notes": "重音在第二音节；-tines 读 /tɪnz/ 弱化，别把每个音节读满。"
+          "slowIpa": "/ɪn.ˈtɛs.tɪnz/",
+          "fastIpa": "/ɪnˈtɛstɪnz/",
+          "carefulSpeakerGuide": "in-TES-tines: three syllables, stress on TES. The last syllable is a short 'tinz' with ɪ as in 'tin', not 'tines' with 'eye'. Voiced z at the end.",
+          "fastSpeechFeatures": [
+            "First syllable is weak and short: 'in'.",
+            "The t after s is unaspirated; plural ending is z."
+          ],
+          "intonationAndChunking": "the SMALL inTEStine ↘, with the main fall on -TES- and contrastive stress on SMALL or LARGE.",
+          "keyDifference": "End with 'tinz', not 'tines'; and stress the second syllable, not the first."
         },
-        "usageNotes": "分清两段：small intestine（小肠，吸收营养）与 large intestine（大肠，即 colon 结肠）；合称 intestines。"
+        "grammar": {
+          "structure": "Countable noun (usually plural)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "intestines",
+              "explanation": "Usually plural ('the intestines') for the whole tube, but singular with 'small' and 'large'. Adjective: 'intestinal' (in-TES-tin-al). Informal equivalents 'guts' and 'bowels' are also plural."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a gastroenterologist in a bright clinic pointing to the coiled intestines on a life-size anatomical torso model while a middle-aged woman listens, natural light from a window, medium shot at eye level. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪnˈtɛstɪnz/"
       }
     },
     {
       "id": "14",
       "word": "trachea",
       "chinese": "气管",
-      "ipa": "ˈtreɪkiə",
+      "ipa": "/ˈtreɪkiə/",
       "image": "vocab/body-organs/14.webp",
       "analysis": {
-        "sense": "The tube that carries air from the throat down to the bronchi; the windpipe.",
-        "definition": "The stiff, ringed tube in the front of your neck that moves air from your throat into your chest, where it splits into the two bronchi; commonly called the windpipe.",
-        "examples": [
-          "Food went down the wrong way and made him cough — it nearly entered his trachea.",
-          "The trachea is protected by rings of cartilage."
-        ],
-        "forms": [
-          "tracheas",
-          "tracheae"
-        ],
-        "wordFamily": [
-          {
-            "word": "tracheal",
-            "pos": "adjective",
-            "chinese": "气管的"
-          }
-        ],
-        "synonyms": [
-          "windpipe"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "esophagus（位置易混）"
-        ],
-        "history": "源自希腊语 trakheia（粗糙的），原指『粗糙的动脉』——气管表面有一圈圈软骨环，摸起来粗糙不平，古希腊人就按手感给它起了这个名；通俗名 windpipe 是它的本土说法。",
-        "mnemonic": "trachea 表面一圈圈软骨环、摸着『粗糙』（希腊语 trakheia），这正是它的名字来源；位置在脖子正前方。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Trachea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学标准词；日常美国人说 windpipe，但急救（窒息、气管切开）新闻和医疗剧里都用 trachea。"
-        },
+        "translation": "气管",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [ˈtreɪkiə] 与标准美式一致。",
+          "explanation": "Yes — 'trachea' is the standard medical term in American English; in everyday conversation Americans usually say 'windpipe'.",
           "evidence": [
-            "医疗剧与急救新闻里的 trachea",
-            "插管说法 tracheal tube"
+            "Doctors, EMTs and anatomy classes use 'trachea' and 'tracheal'.",
+            "Laypeople say food 'went down the wrong pipe' or 'down the windpipe'.",
+            "'Tracheotomy' is familiar from TV medical dramas."
           ]
         },
+        "terms": [
+          {
+            "term": "trachea",
+            "chinese": "气管",
+            "ipa": "/ˈtreɪkiə/",
+            "originalMeaning": "The tube, stiffened by rings of cartilage, that carries air from the larynx down into the chest, where it splits into the two bronchi. Medical term; everyday word 'windpipe'.",
+            "synonyms": [
+              "windpipe",
+              "airway"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The paramedic checked that the boy's trachea was clear before giving oxygen.",
+              "The tumor was pressing on her trachea and making it hard to breathe."
+            ],
+            "historicalEvolution": "From Medieval Latin 'trachea', from Greek 'artēria tracheia', rough artery, named for its ridged cartilage rings; ancient anatomists thought arteries carried air. English used it from the late Middle Ages."
+          },
+          {
+            "term": "windpipe",
+            "chinese": "气管",
+            "ipa": "/ˈwɪndˌpaɪp/",
+            "originalMeaning": "The everyday word for the trachea, the tube that carries air to the lungs.",
+            "synonyms": [
+              "trachea",
+              "airway"
+            ],
+            "antonyms": [
+              "esophagus"
+            ],
+            "examples": [
+              "A piece of steak got stuck in his windpipe, and a waiter did the Heimlich maneuver.",
+              "Swallowing too fast can send water down your windpipe."
+            ],
+            "historicalEvolution": "A plain English compound of 'wind', air, and 'pipe', recorded from the 1500s as a native alternative to the learned 'trachea'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtreɪ ki ə",
-          "fastIpa": "ˈtreɪkiə",
-          "notes": "重音在第一音节；ch 在此读 /k/，别读成『茶』。"
+          "slowIpa": "/ˈtreɪ.ki.ə/",
+          "fastIpa": "/ˈtreɪkiə/",
+          "carefulSpeakerGuide": "TRAY-kee-uh: three syllables, stress on TRAY. The 'ch' is a k sound. End with a weak schwa.",
+          "fastSpeechFeatures": [
+            "tr- sounds close to 'chr' in American speech because the t is pulled back by the r.",
+            "The final two vowels glide together: 'TRAY-kyuh'."
+          ],
+          "intonationAndChunking": "It's PRESSing on her TRAchea ↘, main fall on TRA-.",
+          "keyDifference": "Read 'ch' as k and stress the first syllable: 'TRAY-kee-uh', not 'tra-CHEE-a'."
         },
-        "usageNotes": "⚠️ 别和后面的 esophagus 搞混：trachea 在前（走气），esophagus 在后（走食物）；吃呛了就是食物误入气管方向。ch 读 /k/。"
+        "grammar": {
+          "structure": "Countable noun (usually singular)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "trachea",
+              "explanation": "Usually 'the trachea' or a possessive; the plural, rarely needed, is 'tracheae' (TRAY-kee-ee) or 'tracheas'. Adjective: 'tracheal'. Related surgical words: 'tracheotomy', 'tracheostomy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a medical instructor pointing to the ringed windpipe on a transparent anatomical model of the throat and lungs in a bright classroom, students blurred in the background, natural light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈtreɪkiə/"
       }
     },
     {
       "id": "15",
       "word": "esophagus",
       "chinese": "食道",
-      "ipa": "ɪˈsɑfəɡəs",
+      "ipa": "/əˈsɑfəɡəs/",
       "image": "vocab/body-organs/15.webp",
       "analysis": {
-        "sense": "The muscular tube that carries food and drink from the throat down to the stomach.",
-        "definition": "The tube behind the windpipe that squeezes food and liquids down from your mouth to your stomach; acid reflux happens when stomach acid climbs back up into it.",
-        "examples": [
-          "The esophagus moves food down to the stomach.",
-          "Heartburn is actually pain in the esophagus, not the heart."
-        ],
-        "forms": [
-          "esophagi",
-          "esophaguses"
-        ],
-        "wordFamily": [
-          {
-            "word": "esophageal",
-            "pos": "adjective",
-            "chinese": "食道的"
-          },
-          {
-            "word": "reflux",
-            "pos": "noun",
-            "chinese": "反流"
-          }
-        ],
-        "synonyms": [
-          "food pipe（通俗）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "trachea（位置易混）"
-        ],
-        "history": "源自希腊语 oisophagos，由 oisein（搬运）加 phagein（吃）构成，字面是『把吃的东西搬下去的管子』——名字直接写了它的工作；美式拼写省去 oe 连写，英式作 oesophagus。",
-        "mnemonic": "esophagus = 『运食物的管子』（搬运 + 吃）：食物从嘴到胃，全靠它一段段往下送。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Esophagus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学词，但美国人因为胃灼热（heartburn）、反流（acid reflux）太常见，在药店广告里经常听到它。"
-        },
+        "translation": "食道；食管",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写本身就是美式：esophagus 是美式拼法，英式作 oesophagus；海报用的正是美式拼写，本卡按美式读音 ɪˈsɑfəɡəs 收录。",
+          "explanation": "Yes — 'esophagus' is the standard American spelling and word for the food tube; British English spells it 'oesophagus', and everyday Americans sometimes just say 'food pipe' or 'throat'.",
           "evidence": [
-            "美国药店广告里的 acid reflux 与 esophagus",
-            "体检词 esophageal cancer（食道癌）"
+            "The spelling 'esophagus' is American; 'oesophagus' is British.",
+            "Doctors and antacid ads mention acid reflux and heartburn affecting the esophagus.",
+            "Laypeople often say food 'went down the wrong pipe', meaning the windpipe instead of the esophagus."
           ]
         },
+        "terms": [
+          {
+            "term": "esophagus",
+            "chinese": "食道；食管",
+            "ipa": "/ɪˈsɑfəɡəs/",
+            "originalMeaning": "The muscular tube that carries food and liquid from the throat down to the stomach by rhythmic squeezing. Medical but widely known.",
+            "synonyms": [
+              "gullet",
+              "food pipe"
+            ],
+            "antonyms": [
+              "windpipe"
+            ],
+            "examples": [
+              "Acid reflux can irritate the lining of your esophagus.",
+              "The pill got stuck in my esophagus, so I drank a whole glass of water."
+            ],
+            "historicalEvolution": "From Greek 'oisophagos', gullet; the second part relates to 'phagein', to eat, while the first part is of uncertain origin, perhaps 'to carry'. It entered English through medical Latin by the late Middle Ages."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈsɑ fə ɡəs",
-          "fastIpa": "ɪˈsɑfəɡəs",
-          "notes": "重音在第二音节；美式第二音节读 /sɑ/，词尾 -gus 读 /ɡəs/。"
+          "slowIpa": "/ɪ.ˈsɑ.fə.ɡəs/",
+          "fastIpa": "/əˈsɑfəɡəs/",
+          "carefulSpeakerGuide": "e-SOPH-a-gus: four syllables, stress on SOPH ('sah'). The 'ph' is f. The first vowel is weak ('ih' or 'uh'), and the last two syllables are weak: 'fuh-gus'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to schwa: 'uh-SAH-fuh-gus'.",
+            "The g is hard, as in 'go'."
+          ],
+          "intonationAndChunking": "It irRItated her eSOPHagus ↘, main fall on -SOPH-.",
+          "keyDifference": "Stress the second syllable; 'E-so-pha-gus' with first-syllable stress is hard for Americans to recognize."
         },
-        "usageNotes": "⚠️ 海报 IPA [ɪˈspfəɡes] 字符失真（元音缺失），本卡已按标准美式重标。位置记牢：esophagus 在气管后面，专走食物；heartburn（烧心）痛的其实是它。"
+        "grammar": {
+          "structure": "Countable noun (usually singular)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "esophagus",
+              "explanation": "Usually 'the esophagus' or a possessive. Plural, rarely needed: 'esophagi' (medical) or 'esophaguses'. Adjective: 'esophageal' (e-soph-a-GEE-al), as in 'esophageal cancer'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a gastroenterologist showing a patient a detailed anatomical model of the throat, esophagus and stomach in a bright clinic, the doctor tracing the tube with a pen, soft natural light, eye-level camera. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈsɑfəɡəs/"
       }
     },
     {
       "id": "16",
       "word": "pancreas",
       "chinese": "胰腺",
-      "ipa": "ˈpæŋkriəs",
+      "ipa": "/ˈpæŋkriəs/",
       "image": "vocab/body-organs/16.webp",
       "analysis": {
-        "sense": "The gland behind the stomach that makes insulin and digestive juices.",
-        "definition": "The soft gland tucked behind your stomach that releases insulin to control blood sugar and pours digestive enzymes into the small intestine.",
-        "examples": [
-          "The pancreas produces insulin to control blood sugar.",
-          "Diabetes is linked to how the pancreas works."
-        ],
-        "forms": [
-          "pancreases"
-        ],
-        "wordFamily": [
-          {
-            "word": "pancreatic",
-            "pos": "adjective",
-            "chinese": "胰腺的"
-          },
-          {
-            "word": "insulin",
-            "pos": "noun",
-            "chinese": "胰岛素"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "pancreatic（词性）"
-        ],
-        "history": "源自希腊语 pankreas，由 pan-（全部）加 kreas（肉）构成，字面『全是肉』——古希腊解剖者觉得这块腺体通体是软组织、没有骨头管道，故得此名。",
-        "mnemonic": "pancreas = pan（全部）+ kreas（肉）：一整块『全是肉』的软腺体，躲在胃后面管血糖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Pancreas' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学词；因为糖尿病（diabetes）与胰腺癌（pancreatic cancer）在美国极受关注，新闻里出镜率很高。"
-        },
+        "translation": "胰腺；胰脏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [ˈpæŋkriəs] 与标准美式一致。",
+          "explanation": "Yes — 'pancreas' is the standard American word for this gland; Americans know it mostly through diabetes and insulin, and through 'pancreatic cancer'.",
           "evidence": [
-            "美国健康新闻里的 pancreatic cancer",
-            "糖尿病科普必提 pancreas 与 insulin"
+            "Diabetes education explains that the pancreas makes insulin.",
+            "'Pancreatic cancer' and 'pancreatitis' are common in American health news.",
+            "There is no common everyday synonym; even casual speech says 'pancreas'."
           ]
         },
+        "terms": [
+          {
+            "term": "pancreas",
+            "chinese": "胰腺；胰脏",
+            "ipa": "/ˈpæŋkriəs/",
+            "originalMeaning": "A long, soft gland behind the stomach that releases insulin and glucagon to control blood sugar and sends digestive enzymes into the small intestine.",
+            "synonyms": [
+              "pancreatic gland"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In type 1 diabetes, the pancreas makes little or no insulin.",
+              "Heavy drinking can inflame the pancreas and cause severe pain."
+            ],
+            "historicalEvolution": "From Greek 'pankreas', literally 'all flesh', from 'pan-', all, and 'kreas', flesh, probably because it has no bone or cartilage. It entered English in the 1500s."
+          },
+          {
+            "term": "pancreatic cancer",
+            "chinese": "胰腺癌",
+            "ipa": "/ˌpæŋkriˈæɾɪk ˈkænsɚ/",
+            "originalMeaning": "Cancer that starts in the pancreas; often found late and hard to treat. 'Pancreatic' is the adjective of 'pancreas'.",
+            "synonyms": [
+              "cancer of the pancreas"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Steve Jobs had a rare form of pancreatic cancer.",
+              "Pancreatic cancer rarely causes symptoms in its early stages."
+            ],
+            "historicalEvolution": "'Pancreatic' was formed in the 1600s from Modern Latin. The disease name became widely known in the US through high-profile cases and awareness campaigns."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpæŋ kri əs",
-          "fastIpa": "ˈpæŋkriəs",
-          "notes": "重音在第一音节；-creas 读 /kriəs/ 两拍带过，别读成『克瑞斯』的重音。"
+          "slowIpa": "/ˈpæŋ.kri.əs/",
+          "fastIpa": "/ˈpæŋkriəs/",
+          "carefulSpeakerGuide": "PAN-cree-us: three syllables, stress on PAN. The vowel is the wide æ of 'cat', and the n becomes the back nasal ŋ before k. The adjective shifts the stress: pan-cree-AT-ic.",
+          "fastSpeechFeatures": [
+            "n before k assimilates to ŋ: 'pang-kree-us'.",
+            "In 'pancreatic' the t flaps: 'pang-kree-AD-ic'."
+          ],
+          "intonationAndChunking": "Your PANcreas makes INsulin ↘. Phrase: pancreATic CANcer ↘.",
+          "keyDifference": "Keep the 'cat' vowel and three clear syllables; 'pan-CREES' with stress on the end is a common mistake."
         },
-        "usageNotes": "记搭配：pancreas 分泌 insulin（胰岛素）；1 型糖尿病就是它罢工。形容词 pancreatic，如 pancreatic cancer 胰腺癌。"
+        "grammar": {
+          "structure": "Countable noun (usually singular)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pancreas",
+              "explanation": "Singular despite the final s: 'The pancreas is behind the stomach.' Plural, rarely needed: 'pancreases'. Adjective: 'pancreatic'. Inflammation is 'pancreatitis'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of an endocrinologist in a bright clinic pointing to the pancreas behind the stomach on an anatomical torso model while a teenage patient with an insulin pump listens, soft natural light, medium shot at eye level. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpæŋkriəs/"
       }
     },
     {
       "id": "17",
       "word": "spleen",
       "chinese": "脾脏",
-      "ipa": "splin",
+      "ipa": "/splin/",
       "image": "vocab/body-organs/17.webp",
       "analysis": {
-        "sense": "The organ on the left side under the ribs that filters blood and helps fight infection.",
-        "definition": "The fist-sized organ tucked under your left ribs that filters old blood cells, stores blood, and supports the immune system; it can be removed in an emergency and you can live without it.",
-        "examples": [
-          "His spleen was removed after the car accident.",
-          "The spleen helps your body fight infections."
-        ],
-        "forms": [
-          "spleens"
-        ],
-        "wordFamily": [
-          {
-            "word": "splenic",
-            "pos": "adjective",
-            "chinese": "脾的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "splendid（形近）"
-        ],
-        "history": "源自希腊语 splen；古希腊医学认为脾与情绪（忧郁、怒气）有关，所以英语里 vent your spleen 至今表示『发泄怒气』——脾是少数还留着情绪引申义的器官名。",
-        "mnemonic": "spleen 藏在左肋下像个血液过滤器；老外发脾气叫 vent your spleen——『脾气』这个词中英都赖在脾身上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Spleen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖词，日常少用；多见于外伤（脾破裂 ruptured spleen）与血液病语境，成语 vent one's spleen 是例外。"
-        },
+        "translation": "脾；脾脏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 [spliːn] 为英式长音标法，本卡按美式记法 splin 收录，实际读音无差别。",
+          "explanation": "Yes — 'spleen' is the standard American word for this organ; the old figurative sense of anger survives in the literary phrase 'vent one's spleen'.",
           "evidence": [
-            "美国急诊说法 ruptured spleen（脾破裂）",
-            "成语 vent your spleen（发泄怒气）"
+            "Doctors talk about a 'ruptured spleen', a risk in car crashes and contact sports.",
+            "Mononucleosis patients are told to avoid sports because of the risk to the spleen.",
+            "'Vent one's spleen' is literary or journalistic, not everyday speech."
           ]
         },
+        "terms": [
+          {
+            "term": "spleen",
+            "chinese": "脾；脾脏",
+            "ipa": "/splin/",
+            "originalMeaning": "An organ under the left ribs that filters blood, removes old red blood cells and helps fight infection. A person can live without it.",
+            "synonyms": [
+              "lien"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He ruptured his spleen in a skiing accident and needed emergency surgery.",
+              "With mono, your spleen can swell, so the doctor said no football for a month."
+            ],
+            "historicalEvolution": "From Old French 'esplen', from Latin 'splen', from Greek 'splēn'. In ancient and medieval medicine the spleen was thought to cause melancholy and bad temper, which gave English 'spleen' the sense of anger by the 1500s."
+          },
+          {
+            "term": "vent one's spleen",
+            "chinese": "发泄怒气；大发牢骚",
+            "ipa": "/ˈvɛnt wʌnz ˈsplin/",
+            "originalMeaning": "To express anger or bitter frustration openly, often at length. Literary or journalistic; the possessive changes ('vent his spleen').",
+            "synonyms": [
+              "let off steam",
+              "rant",
+              "lash out"
+            ],
+            "antonyms": [
+              "bottle up",
+              "keep your cool"
+            ],
+            "examples": [
+              "He vented his spleen in a long online review of the hotel.",
+              "Talk radio callers love to vent their spleen about traffic."
+            ],
+            "historicalEvolution": "The phrase draws on the old belief that the spleen produced bad temper; to 'vent' it, letting it out like air, is recorded from the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "splin",
-          "fastIpa": "splin",
-          "notes": "单音节；ee 读 /i/，海报标的长音 iː 是英式标法，美式记作 /i/，读音相同。"
+          "slowIpa": "/splin/",
+          "fastIpa": "/splin/",
+          "carefulSpeakerGuide": "SPLEEN: one syllable. s, p and l together with no vowel between them; the p has no puff of air after s. Long 'ee' vowel, then n.",
+          "fastSpeechFeatures": [
+            "spl- is a tight three-consonant cluster with an unaspirated p.",
+            "In 'vent his spleen', 'his' reduces to 'iz'."
+          ],
+          "intonationAndChunking": "a rupTURED SPLEEN ↘. Idiom: He VENTed his SPLEEN ↘, both verb and noun stressed.",
+          "keyDifference": "Keep 'spl' as one cluster; 'suh-pleen' or 'suh-puh-leen' sounds broken."
         },
-        "usageNotes": "中文 gloss『脾脏』无误；注意它和胃（stomach）位置相邻但功能完全不同：脾管血液与免疫，不管消化。"
+        "grammar": {
+          "structure": "Countable noun; uncountable in the anger sense",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "spleen",
+              "explanation": "As an organ, countable and usually 'the spleen' or a possessive. In the old figurative sense of anger it is uncountable ('full of spleen'). Adjective: 'splenic' (medical); 'splenetic' means bad-tempered, a literary word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a sports medicine doctor in a clinic pointing to the spleen under the left ribs on an anatomical model while a young hockey player in a team hoodie listens, bright natural light, medium shot at eye level. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/splin/"
       }
     },
     {
       "id": "18",
       "word": "thyroid",
       "chinese": "甲状腺",
-      "ipa": "ˈθaɪrɔɪd",
+      "ipa": "/ˈθaɪrɔɪd/",
       "image": "vocab/body-organs/18.webp",
       "analysis": {
-        "sense": "The butterfly-shaped gland in the front of the neck that controls metabolism with its hormones.",
-        "definition": "The small gland wrapped around the front of your windpipe that releases hormones setting how fast your body burns energy, affecting weight, energy, and heart rate.",
-        "examples": [
-          "Her thyroid was underactive, so she felt tired all the time.",
-          "The doctor felt her neck to check her thyroid."
-        ],
-        "forms": [
-          "thyroids"
-        ],
-        "wordFamily": [
-          {
-            "word": "hypothyroidism",
-            "pos": "noun",
-            "chinese": "甲状腺功能减退（甲减）"
-          },
-          {
-            "word": "hyperthyroidism",
-            "pos": "noun",
-            "chinese": "甲状腺功能亢进（甲亢）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "thyroid gland（全称）"
-        ],
-        "history": "源自希腊语 thyreos（长方形盾牌）加 -oid（像……的）——这块腺体的软骨与腺体形状像一面盾牌；它管着全身的『油门』：甲状腺激素决定新陈代谢的快慢。",
-        "mnemonic": "thyroid 长得像面小盾牌（thyreos=盾），却是全身的油门：它慢了人发胖犯困，它快了人心慌手抖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Thyroid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学词，但在美国极日常：甲状腺检查是常规体检项，很多人每天吃甲状腺药（如 levothyroxine）。"
-        },
+        "translation": "甲状腺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [ˈθaɪrɔɪd] 与标准美式一致。",
+          "explanation": "Yes — 'thyroid' is the standard American word for the gland in the neck, used by doctors and the public; Americans often say 'my thyroid' for thyroid problems in general.",
           "evidence": [
-            "美国体检高频项 thyroid test / TSH",
-            "常见说法 underactive thyroid（甲减）"
+            "Common health phrases: 'thyroid gland', 'thyroid medication', 'underactive thyroid', 'overactive thyroid'.",
+            "Many Americans take daily thyroid hormone pills, so the word is familiar in casual talk ('It's my thyroid').",
+            "Medical terms 'hypothyroidism' and 'hyperthyroidism' are often replaced in conversation by 'underactive' and 'overactive'."
           ]
         },
+        "terms": [
+          {
+            "term": "thyroid",
+            "chinese": "甲状腺",
+            "ipa": "/ˈθaɪrɔɪd/",
+            "originalMeaning": "The butterfly-shaped gland at the front of the neck that makes hormones controlling metabolism, energy use and body temperature. Short for 'thyroid gland'.",
+            "synonyms": [
+              "thyroid gland"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her doctor ordered blood work to check her thyroid.",
+              "He's been tired all the time, and it turned out to be his thyroid."
+            ],
+            "historicalEvolution": "From Greek 'thyreoeidēs', shield-shaped, from 'thyreos', a large door-shaped shield. The name first described the shield-like cartilage of the larynx, and in the 1650s English anatomist Thomas Wharton applied it to the nearby gland."
+          },
+          {
+            "term": "underactive thyroid",
+            "chinese": "甲状腺功能减退",
+            "ipa": "/ˌʌndɚˈæktɪv ˈθaɪrɔɪd/",
+            "originalMeaning": "A thyroid that makes too little hormone, causing tiredness, weight gain and feeling cold; medically hypothyroidism.",
+            "synonyms": [
+              "hypothyroidism",
+              "low thyroid"
+            ],
+            "antonyms": [
+              "overactive thyroid",
+              "hyperthyroidism"
+            ],
+            "examples": [
+              "An underactive thyroid can make you gain weight even if you eat less.",
+              "She takes a small pill every morning for her underactive thyroid."
+            ],
+            "historicalEvolution": "'Underactive' and 'overactive' became the everyday plain-language labels in the 20th century for the medical terms 'hypothyroidism' and 'hyperthyroidism'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈθaɪ rɔɪd",
-          "fastIpa": "ˈθaɪrɔɪd",
-          "notes": "重音在第一音节；th 读咬舌音 /θ/，-roid 读 /rɔɪd/。"
+          "slowIpa": "/ˈθaɪ.rɔɪd/",
+          "fastIpa": "/ˈθaɪrɔɪd/",
+          "carefulSpeakerGuide": "THY-roid: two syllables, stress on THY. Start with θ (tongue between the teeth, voiceless), not s or t. Then the glide aɪ of 'eye', then 'royd' with the glide ɔɪ of 'boy' and a final d.",
+          "fastSpeechFeatures": [
+            "Final d is often unreleased or softly voiced.",
+            "θ stays a breathy, voiceless sound even in fast speech."
+          ],
+          "intonationAndChunking": "It's my THYroid ↘. Phrase: an UNderACtive THYroid ↘, main fall on THY-.",
+          "keyDifference": "Begin with a real θ; 'sigh-roid' or 'tie-roid' is the most common learner error."
         },
-        "usageNotes": "全称 thyroid gland；常见病：hypothyroidism（甲减）与 hyperthyroidism（甲亢），记 hypo-=低、hyper-=高 就不会反。"
+        "grammar": {
+          "structure": "Countable noun; also used as a noun modifier",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "thyroid",
+              "explanation": "Usually 'the thyroid' or a possessive ('my thyroid'). Often a modifier: 'thyroid gland', 'thyroid hormone', 'thyroid cancer'. Medical conditions: 'hypothyroidism' (underactive) and 'hyperthyroidism' (overactive)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a doctor gently feeling the front of a middle-aged woman's neck to examine her thyroid while she swallows, bright clinic room with soft window light, eye-level camera. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈθaɪrɔɪd/"
       }
     },
     {
       "id": "19",
       "word": "gallbladder",
       "chinese": "胆囊",
-      "ipa": "ˈɡɔlˌblædɚ",
+      "ipa": "/ˈɡɔlblæɾɚ/",
       "image": "vocab/body-organs/19.webp",
       "analysis": {
-        "sense": "The small pouch under the liver that stores bile and releases it to help digest fat.",
-        "definition": "The pear-shaped little sac tucked under the liver that stores bile and squeezes it into the intestine after fatty meals; it is famous for forming gallstones.",
-        "examples": [
-          "She had her gallbladder removed last year.",
-          "Gallstones form inside the gallbladder."
-        ],
-        "forms": [
-          "gallbladders"
-        ],
-        "wordFamily": [
-          {
-            "word": "gallstone",
-            "pos": "noun",
-            "chinese": "胆结石"
-          },
-          {
-            "word": "bile",
-            "pos": "noun",
-            "chinese": "胆汁"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "bladder（包含关系易混）"
-        ],
-        "history": "复合词：gall（胆汁，源自古英语 gealla）加 bladder（囊袋）——直译就是『装胆汁的袋子』，与 urinary bladder（膀胱，装尿的袋子）是一对按内容命名的囊袋。",
-        "mnemonic": "gallbladder = gall（胆汁）+ bladder（袋子）：挂在肝下面装胆汁的小袋子，名字就是说明书。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Gallbladder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学词，但美国人很熟：胆囊切除是美国最常见的手术之一，身边常有人 had my gallbladder out。"
-        },
+        "translation": "胆囊",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报拼写把 gallbladder 连写正确（易误写成 gall bladder 两词），IPA 带英式长音 [ˈɡɔːlˌblædər]，本卡按美式 ˈɡɔlˌblædɚ 重标。",
+          "explanation": "Yes — 'gallbladder' is the standard everyday and medical American word for this organ, normally written as one word; British usage is the same, though 'gall bladder' as two words also appears there.",
           "evidence": [
-            "美国日常医疗说法 gallbladder surgery / gallstones",
-            "病历词 cholecystectomy 是它的手术名"
+            "American medical sites write 'gallbladder' as one word.",
+            "Gallbladder removal is one of the most common surgeries in the US.",
+            "'Gallstones' and 'gallbladder attack' are familiar everyday phrases."
           ]
         },
+        "terms": [
+          {
+            "term": "gallbladder",
+            "chinese": "胆囊",
+            "ipa": "/ˈɡɔlˌblædɚ/",
+            "originalMeaning": "A small, pear-shaped sac under the liver that stores bile and releases it into the small intestine to help digest fat.",
+            "synonyms": [
+              "gall bladder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She had her gallbladder removed after months of pain after fatty meals.",
+              "You can live a normal life without a gallbladder."
+            ],
+            "historicalEvolution": "A compound of 'gall', bile, from Old English 'gealla', and 'bladder', from Old English 'blǣdre'. It has been used as one name since at least the 1600s."
+          },
+          {
+            "term": "gallstones",
+            "chinese": "胆结石",
+            "ipa": "/ˈɡɔlˌstoʊnz/",
+            "originalMeaning": "Hard deposits, usually of cholesterol, that form in the gallbladder and can block bile flow, causing sharp pain.",
+            "synonyms": [
+              "biliary calculi"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Gallstones can cause sudden pain under the right ribs after a big meal.",
+              "The ultrasound showed several small gallstones."
+            ],
+            "historicalEvolution": "'Gallstone' appears in English in the 1700s, joining 'gall', bile, with 'stone'."
+          },
+          {
+            "term": "have the gall to",
+            "chinese": "竟有脸；居然敢",
+            "ipa": "/ˈhæv ðə ˈɡɔl tu/",
+            "originalMeaning": "To be rude or bold enough to do something shocking or disrespectful. 'Gall' here means nerve or impudence, from the bitter bile.",
+            "synonyms": [
+              "have the nerve to",
+              "have the audacity to",
+              "dare to"
+            ],
+            "antonyms": [
+              "be too timid to",
+              "be modest about"
+            ],
+            "examples": [
+              "He showed up two hours late and had the gall to ask why dinner was cold.",
+              "She had the gall to take credit for my idea in the meeting."
+            ],
+            "historicalEvolution": "'Gall' meant bile and then bitterness. American English developed the sense of brazen boldness in the late 1800s, giving phrases like 'have the gall to'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡɔl ˌblæ dɚ",
-          "fastIpa": "ˈɡɔlˌblædɚ",
-          "notes": "重音在第一音节；gall 读 /ɡɔl/，词尾 -er 儿化 /ɚ/；整个词是一个词，不要断开。"
+          "slowIpa": "/ˈɡɔl.ˌblæ.dɚ/",
+          "fastIpa": "/ˈɡɔlblæɾɚ/",
+          "carefulSpeakerGuide": "GALL-blad-der: three syllables, main stress on GALL, lighter stress on BLAD. 'Gall' rhymes with 'call' (many Americans say 'gahl'). End with a flapped d and r-colored ɚ.",
+          "fastSpeechFeatures": [
+            "The dd between vowels is a quick flap: 'BLAD-er' sounds like 'BLA-der' with a soft d.",
+            "Dark l in 'gall' leads straight into the b."
+          ],
+          "intonationAndChunking": "She had her GALLbladder reMOVED ↘. Idiom: He had the GALL to ASK ↘.",
+          "keyDifference": "Put the main stress on GALL, not on BLAD; 'gall-BLAD-der' sounds off."
         },
-        "usageNotes": "⚠️ 区分：gallbladder（胆囊，存胆汁）是 bladder 家族的一员但不是膀胱；膀胱单说 bladder 指 urinary bladder。胆结石是 gallstones。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "gallbladder",
+              "explanation": "A closed compound written as one word in American English; plural 'gallbladders'. It takes 'the' or a possessive. 'Gall' alone is uncountable and means bile or, in modern use, nerve ('the gall to')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a surgeon in scrubs explaining to a seated woman in a hospital consultation room, pointing to the gallbladder under the liver on an anatomical model, soft natural light, medium shot at eye level. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɡɔlblæɾɚ/"
       }
     },
     {
       "id": "20",
       "word": "bladder",
       "chinese": "膀胱",
-      "ipa": "ˈblædɚ",
+      "ipa": "/ˈblæɾɚ/",
       "image": "vocab/body-organs/20.webp",
       "analysis": {
-        "sense": "The stretchy muscular sac in the pelvis that stores urine until it is released.",
-        "definition": "A hollow muscular organ that collects and holds urine from the kidneys before urination; the word can also mean any similar inflatable bag.",
-        "examples": [
-          "Wait, I need a bathroom — my bladder is full.",
-          "The doctor checked his bladder with an ultrasound."
-        ],
-        "forms": [
-          "bladders"
-        ],
-        "wordFamily": [
-          {
-            "word": "gallbladder",
-            "pos": "noun",
-            "chinese": "胆囊"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "gallbladder"
-        ],
-        "history": "源自古英语 blædre（囊、膀胱），本义就是『可以充气的囊』；所以 bladder 既指膀胱，也能指球胆、水袋这类充气囊。",
-        "mnemonic": "bladder 和 blow（吹）画面相通：像气球一样能胀大的囊——装满尿时胀起来的，就是膀胱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body organs showing the English word 'Bladder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与医学都用；美国人口语常说 My bladder is about to burst 表示尿急。"
-        },
+        "translation": "膀胱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法词尾 -der 读儿化 /dɚ/。",
+          "explanation": "Yes — 'bladder' is the everyday and medical American word for the organ that stores urine, used freely in conversation about needing the bathroom.",
           "evidence": [
-            "美国口语 I have a small bladder（我总想上厕所）",
-            "医学说法 urinary bladder 是正式全称"
+            "Americans joke about having 'a small bladder' or 'a bladder the size of a walnut' on road trips.",
+            "Medical phrases include 'bladder infection', often used for a UTI, and 'overactive bladder'.",
+            "The word also names inflatable bags, such as the bladder inside a football or a hydration pack."
           ]
         },
+        "terms": [
+          {
+            "term": "bladder",
+            "chinese": "膀胱",
+            "ipa": "/ˈblædɚ/",
+            "originalMeaning": "The stretchy, muscular sac in the lower abdomen that collects urine from the kidneys and holds it until urination. Also any inflatable inner bag.",
+            "synonyms": [
+              "urinary bladder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I have a tiny bladder, so let's stop at the next rest area.",
+              "Drinking a lot of coffee can irritate your bladder."
+            ],
+            "historicalEvolution": "From Old English 'blǣdre', bladder or blister, related to 'blow', since it is a bag that fills and swells. Animal bladders were once used as balls and floats."
+          },
+          {
+            "term": "bladder infection",
+            "chinese": "膀胱炎；膀胱感染",
+            "ipa": "/ˈblædɚ ɪnˌfɛkʃən/",
+            "originalMeaning": "A bacterial infection of the bladder, causing burning and frequent urination; in everyday American speech often used interchangeably with 'UTI'.",
+            "synonyms": [
+              "UTI",
+              "cystitis",
+              "urinary tract infection"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She went to urgent care because she thought she had a bladder infection.",
+              "Drinking plenty of water can help prevent bladder infections."
+            ],
+            "historicalEvolution": "Infections of the bladder have long been called 'cystitis' in medicine; 'bladder infection' and 'UTI' became the usual American lay terms in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈblæ dɚ",
-          "fastIpa": "ˈblædɚ",
-          "notes": "重音在第一音节；词尾 -er 美式读儿化 /ɚ/，海报标的 -ər 与之等价。"
+          "slowIpa": "/ˈblæ.dɚ/",
+          "fastIpa": "/ˈblæɾɚ/",
+          "carefulSpeakerGuide": "BLAD-der: two syllables, stress on BLAD. b and l together with no vowel between them. The vowel is the wide æ of 'cat'. The dd is a quick flap, and the ending is r-colored ɚ.",
+          "fastSpeechFeatures": [
+            "dd between vowels becomes a flap ɾ: 'BLA-der' with a light tap.",
+            "The second syllable is a single r-colored vowel."
+          ],
+          "intonationAndChunking": "I've got a TINy BLADder ↘. Compound: BLADder infection, front stress on BLAD-.",
+          "keyDifference": "Keep b-l as a cluster and finish with ɚ; 'buh-la-da' with no r sounds foreign."
         },
-        "usageNotes": "正式全称是 urinary bladder；单说 bladder 在身体语境里默认就是膀胱。别和 gallbladder（胆囊）混，那是肝下面的消化器官。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bladder",
+              "explanation": "Countable: 'a full bladder', 'a weak bladder'. Often a modifier: 'bladder control', 'bladder cancer'. Do not confuse with 'gallbladder', a different organ, or 'blister', a bubble on the skin."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot of a family minivan pulled into a highway rest area, a dad hurrying a young child toward the building while the mom laughs from the driver's seat, bright midday sunlight, wide medium shot. No text, letters, captions, logos, road signs or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈblæɾɚ/"
       }
     }
   ]

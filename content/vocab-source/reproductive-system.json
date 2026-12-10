@@ -12,1085 +12,1423 @@
       "id": "01",
       "word": "placenta",
       "chinese": "胎盘",
-      "ipa": "pləˈsentə",
+      "ipa": "/pləˈsɛnə/",
       "image": "vocab/reproductive-system/01.webp",
       "analysis": {
-        "sense": "The organ that grows in the uterus during pregnancy and supplies the fetus with oxygen and nutrients through the umbilical cord.",
-        "definition": "The temporary organ linking mother and baby: it delivers oxygen and food to the fetus, removes waste, and makes pregnancy hormones; it is delivered after the baby.",
-        "examples": [
-          "The placenta provides oxygen to the baby.",
-          "Problems with the placenta can affect the baby's growth."
-        ],
-        "forms": [
-          "placentas",
-          "placentae"
-        ],
-        "wordFamily": [
-          {
-            "word": "placental",
-            "pos": "adjective",
-            "chinese": "胎盘的"
-          },
-          {
-            "word": "umbilical cord",
-            "pos": "noun",
-            "chinese": "脐带"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "placental"
-        ],
-        "history": "源自拉丁语 placenta（扁平的饼），来自希腊语 plakous（平板蛋糕），因为它的形状像一块圆扁的饼；分娩后娩出的胎盘在英语里也叫 afterbirth。",
-        "mnemonic": "placenta 的词源是『扁饼』：圆圆扁扁贴在子宫壁上给宝宝送饭的，就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Placenta' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "产科核心术语；日常孕产讨论里也直接使用，没有通俗替代词。"
-        },
+        "translation": "胎盘",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用产科术语；美国产检与分娩记录里 placenta 是唯一标准写法。",
+          "explanation": "Yes — 'placenta' is the standard American medical and everyday word; 'afterbirth' is the older lay term for it once delivered.",
           "evidence": [
-            "美国产科就诊中常说 the placenta is healthy",
-            "分娩记录里的 placental abruption（胎盘早剥）是固定术语"
+            "US obstetricians, prenatal classes and pregnancy apps all say 'placenta'.",
+            "'Afterbirth' survives in lay and farm use for the placenta and membranes expelled after birth.",
+            "The same Latin-based term is used in British and international medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "placenta",
+            "chinese": "胎盘",
+            "ipa": "/pləˈsɛntə/",
+            "originalMeaning": "A temporary organ that develops in the uterus during pregnancy, attached to the fetus by the umbilical cord; it passes oxygen and nutrients to the fetus, removes waste, and makes hormones.",
+            "synonyms": [
+              "afterbirth"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ultrasound showed the placenta was low, so her doctor wants another scan at 32 weeks.",
+              "After the baby arrived, the midwife checked that the whole placenta had been delivered."
+            ],
+            "historicalEvolution": "From Latin 'placenta', a flat cake, borrowed from Greek 'plakous'. Sixteenth-century anatomists applied it to the organ because of its flat, round shape, and it entered English medical use in the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "plə ˈsen tə",
-          "fastIpa": "pləˈsentə",
-          "notes": "重音在第二音节 -cen-，读 /sen/；首尾两个 a 都弱读成 /ə/。"
+          "slowIpa": "/plə.ˈsɛn.tə/",
+          "fastIpa": "/pləˈsɛnə/",
+          "carefulSpeakerGuide": "Three syllables: pluh-SEN-tuh, stress on SEN. The first and last vowels are weak schwas. Keep the pl cluster tight with no vowel between p and l.",
+          "fastSpeechFeatures": [
+            "After n the t often drops: pluh-SEN-uh.",
+            "The first syllable is very short: pl'SEN-tuh."
+          ],
+          "intonationAndChunking": "SEN is the peak: the pluh-SEN-tuh is LOW↘. In 'placenta previa', stress SEN and PREE: pluh-SEN-tuh PREE-vee-uh↘.",
+          "keyDifference": "Don't insert a vowel in pl ('puh-la-'); say pluh-SEN-tuh with only SEN strong."
         },
-        "usageNotes": "胎盘是『临时器官』：怀孕时才长，宝宝出生后随即娩出。placenta previa（前置胎盘）是产检报告里要留意的关键词。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "placenta",
+              "explanation": "Usually singular with 'the': 'the placenta'. Plural 'placentas' in everyday and clinical use; 'placentae' is rare and technical. Adjective: 'placental' ('placental abruption'). Common pattern: 'deliver the placenta'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pregnant woman lies on an exam table as an obstetrician moves an ultrasound probe over her belly and both look at a monitor showing a grainy gray ultrasound image; medium shot, dim exam room with soft monitor glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pləˈsɛnə/"
       }
     },
     {
       "id": "02",
       "word": "urethra",
       "chinese": "尿道",
-      "ipa": "jʊˈriθrə",
+      "ipa": "/jəˈriθrə/",
       "image": "vocab/reproductive-system/02.webp",
       "analysis": {
-        "sense": "The tube that carries urine from the bladder out of the body.",
-        "definition": "The duct through which urine leaves the bladder and exits the body; in males it also carries semen.",
-        "examples": [
-          "The catheter is passed through the urethra into the bladder.",
-          "Burning during urination can mean the urethra is inflamed."
-        ],
-        "forms": [
-          "urethras",
-          "urethrae"
-        ],
-        "wordFamily": [
-          {
-            "word": "urethral",
-            "pos": "adjective",
-            "chinese": "尿道的"
-          },
-          {
-            "word": "urethritis",
-            "pos": "noun",
-            "chinese": "尿道炎"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "ureter"
-        ],
-        "history": "源自希腊语 ourethra（尿道），来自 ouron（尿）；解剖学沿用希腊语原名，与 ureter（输尿管）同源不同道，位置一前一后。",
-        "mnemonic": "urethra 是尿的『出口匝道』：膀胱之后最后一截通向体外的管子，词尾 -thra 读出气声 /θ/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Urethra' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖与临床术语；日常美国人很少说这个词，一般只说尿道不舒服时由医生说出。"
-        },
+        "translation": "尿道",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用拼写一致（urethra，不写作 urethre）。",
+          "explanation": "Yes — 'urethra' is the standard American medical term, and the one used in health class and patient materials.",
           "evidence": [
-            "美国临床常用 urethral catheter（经尿道导管）",
-            "复数可作 urethras 或拉丁式 urethrae"
+            "US doctors use it when explaining urinary tract infections and catheters.",
+            "There is no common everyday synonym; laypeople often just say 'urinary tract'.",
+            "The term is the same in British and international medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "urethra",
+            "chinese": "尿道",
+            "ipa": "/jʊˈriθrə/",
+            "originalMeaning": "The tube that carries urine from the bladder out of the body; in males it also carries semen. Medical term.",
+            "synonyms": [
+              "urinary canal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "UTIs are more common in women partly because the female urethra is shorter.",
+              "The nurse explained that the catheter goes through the urethra into the bladder."
+            ],
+            "historicalEvolution": "From Late Latin 'urethra', from Greek 'ourēthra', from 'ourein', to urinate. It entered English in the 1600s as an anatomical term."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jʊ ˈri θrə",
-          "fastIpa": "jʊˈriθrə",
-          "notes": "重音在第二音节；θ 是清齿擦音，舌尖轻触上齿送气，别读成 /s/。"
+          "slowIpa": "/jʊ.ˈri.θrə/",
+          "fastIpa": "/jəˈriθrə/",
+          "carefulSpeakerGuide": "Three syllables: yuh-REE-thruh, stress on REE. Start with a y glide. The th is voiceless /θ/, tongue between the teeth, followed straight by r. Don't replace th with s or f.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to yuh: yuh-REE-thruh.",
+            "The thr cluster is said in one movement, with the tongue sliding back from th to r."
+          ],
+          "intonationAndChunking": "REE carries the stress: through the yuh-REE-thruh↘. In 'the urethra and bladder', REE and BLAD are the two peaks.",
+          "keyDifference": "Make a real θ in -thra; 'yu-REE-sra' or 'yu-REE-fra' is the usual error."
         },
-        "usageNotes": "⚠️ 与 ureter（输尿管）严防混淆：ureter 在肾和膀胱之间，urethra 在膀胱和体外之间。《泌尿系统》主题收有 urethritis（尿道炎），就是 urethra 发炎。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "urethra",
+              "explanation": "Almost always singular with 'the': 'the urethra'. Plural 'urethras' is rare. Adjective: 'urethral' ('urethral opening'). Related terms: 'ureter' (from kidney to bladder) is a different tube, a common mix-up."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a urologist in a white coat points with a pen to the bladder area of a plastic anatomical model of the urinary system on her desk while a patient listens; medium shot, bright clinic daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jəˈriθrə/"
       }
     },
     {
       "id": "03",
       "word": "ovary",
       "chinese": "卵巢",
-      "ipa": "ˈoʊvəri",
+      "ipa": "/ˈoʊvri/",
       "image": "vocab/reproductive-system/03.webp",
       "analysis": {
-        "sense": "One of the two female reproductive organs that produce eggs and the hormones estrogen and progesterone.",
-        "definition": "The small, oval glands on either side of the uterus where eggs are stored and released, and where key female hormones are made.",
-        "examples": [
-          "Each month, one ovary releases an egg.",
-          "The scan showed a cyst on her right ovary."
-        ],
-        "forms": [
-          "ovaries"
-        ],
-        "wordFamily": [
-          {
-            "word": "ovarian",
-            "pos": "adjective",
-            "chinese": "卵巢的"
-          },
-          {
-            "word": "ovulate",
-            "pos": "verb",
-            "chinese": "排卵"
-          }
-        ],
-        "synonyms": [
-          "gonad (technical)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "oval (shape link)"
-        ],
-        "history": "源自拉丁语 ovum（蛋、卵）加后缀，字面是『产卵的地方』；ovary 与 oval、ovum 同源，卵巢的形状也确实接近椭圆。",
-        "mnemonic": "ovary 里有 ov-（卵）：卵巢就是存放和释放『卵』的器官。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Ovary' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖学术语，日常健康对话里也直接使用；复数是 ovaries，形容词是 ovarian。"
-        },
+        "translation": "卵巢",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式首音节读双元音 /oʊ/，不是海报用 oo 表示的长音。",
+          "explanation": "Yes — 'ovary' is the standard term in American medicine, health class and everyday talk; there is no common informal alternative.",
           "evidence": [
-            "美国妇科常说 an ovarian cyst（卵巢囊肿）",
-            "美式发音 OH-və-ree，三音节"
+            "Used widely in patient settings: 'ovarian cyst', 'polycystic ovary syndrome (PCOS)', 'ovarian cancer'.",
+            "Americans usually speak of 'ovaries' in the plural, since there are two.",
+            "Identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "ovary",
+            "chinese": "卵巢",
+            "ipa": "/ˈoʊvəri/",
+            "originalMeaning": "One of the two small female organs on either side of the uterus that store and release eggs and produce the hormones estrogen and progesterone.",
+            "synonyms": [
+              "female gonad"
+            ],
+            "antonyms": [
+              "testis"
+            ],
+            "examples": [
+              "The scan showed a small cyst on her left ovary, nothing to worry about.",
+              "Each month, one of the ovaries usually releases a mature egg."
+            ],
+            "historicalEvolution": "From Modern Latin 'ovarium', from Latin 'ovum', egg. It entered English in the 1600s; the botanical sense, the part of a flower holding the seeds, appeared soon after."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ və ri",
-          "fastIpa": "ˈoʊvəri",
-          "notes": "重音在第一音节；美式首音节 /oʊ/ 圆唇滑音，别按英式读成 /əʊ/。"
+          "slowIpa": "/ˈoʊ.və.ri/",
+          "fastIpa": "/ˈoʊvri/",
+          "carefulSpeakerGuide": "Three syllables: OH-vuh-ree, stress on OH. Start with the diphthong oh, glide into a voiced v (lip on teeth), then a weak uh and a light ree.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: OHV-ree.",
+            "The plural 'ovaries' ends in a voiced z: OH-vuh-reez."
+          ],
+          "intonationAndChunking": "OH carries stress: on her LEFT OH-va-ry↘. Its adjective shifts stress: oh-VAIR-ee-an CAN-cer↘.",
+          "keyDifference": "Use v, not w, and stress OH; also note 'ovarian' moves the stress to VAIR."
         },
-        "usageNotes": "⚠️ 海报 IPA ['oovari] 用 oo 代替 /oʊ/，已重标。ovary 是器官（卵巢），ovum/egg 是它排出的卵子本身，勿混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ovary",
+              "explanation": "Plural 'ovaries' (y changes to ies). Usually with 'the', 'her' or 'left/right': 'her right ovary'. Adjective 'ovarian' ('ovarian cyst'). Related verb: 'ovulate'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a gynecologist holds a plastic anatomical model of the female reproductive organs in a consultation room, pointing to one side while a woman patient leans in to look; medium shot, soft clinic daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊvri/"
       }
     },
     {
       "id": "04",
       "word": "testis",
       "chinese": "睾丸",
-      "ipa": "ˈtɛstɪs",
+      "ipa": "/ˈtɛstəs/",
       "image": "vocab/reproductive-system/04.webp",
       "analysis": {
-        "sense": "One of the two male organs, inside the scrotum, that produce sperm and testosterone.",
-        "definition": "A male reproductive gland that makes sperm and the hormone testosterone; the plural is the irregular Latin form testes.",
-        "examples": [
-          "Each testis produces sperm and testosterone.",
-          "The doctor examined the testis for swelling or pain."
-        ],
-        "forms": [
-          "testes"
-        ],
-        "wordFamily": [
-          {
-            "word": "testicular",
-            "pos": "adjective",
-            "chinese": "睾丸的"
-          }
-        ],
-        "synonyms": [
-          "testicle"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 testis（睾丸，其原义为『见证人』），古罗马以它象征男子气概与作证资格，词义由此固定为解剖学名称；复数 testes 是拉丁式不规则变化。",
-        "mnemonic": "testis 的复数是 testes，不是 testises：记住『一个 testis，两个 testes』，医学写作和考试都这么用。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Testis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与考试用词；日常口语美国人更常说 testicle，俚语说法则属粗俗场合。"
-        },
+        "translation": "睾丸",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；复数 testes 的拉丁式变化在美英医学写作中完全一致。",
+          "explanation": "Yes — 'testis' is a correct medical term in American English, but in clinics and everyday speech Americans much more often say 'testicle'.",
           "evidence": [
-            "美国医学考试常考 the plural of testis is testes",
-            "临床术语 testicular cancer（睾丸癌）"
+            "Doctors and patient handouts mostly say 'testicle' ('testicular cancer', 'testicular self-exam').",
+            "'Testis' and the plural 'testes' appear mainly in textbooks, biology class and medical writing.",
+            "Casual slang ('balls') is common but vulgar; 'testicles' is the neutral spoken word."
           ]
         },
+        "terms": [
+          {
+            "term": "testis",
+            "chinese": "睾丸",
+            "ipa": "/ˈtɛstɪs/",
+            "originalMeaning": "One of the two male reproductive glands, held in the scrotum, that produce sperm and the hormone testosterone. Technical; 'testicle' is the usual spoken word.",
+            "synonyms": [
+              "testicle",
+              "male gonad"
+            ],
+            "antonyms": [
+              "ovary"
+            ],
+            "examples": [
+              "In biology we learned that sperm are produced in the testes.",
+              "The urologist found that one testis had not fully descended."
+            ],
+            "historicalEvolution": "From Latin 'testis', which also meant witness; why the same word named the organ is uncertain, and popular explanations are speculative. It has been used in English anatomical writing since the 1400s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɛs tɪs",
-          "fastIpa": "ˈtɛstɪs",
-          "notes": "两音节，重音在第一音节；两个元音都是短音 /ɛ/ 与 /ɪ/，别拉长。"
+          "slowIpa": "/ˈtɛs.tɪs/",
+          "fastIpa": "/ˈtɛstəs/",
+          "carefulSpeakerGuide": "Two syllables: TES-tis, stress on TES. Both s sounds are voiceless. The plural 'testes' is TES-teez, with a long ee and a z.",
+          "fastSpeechFeatures": [
+            "The second vowel weakens to schwa: TES-tus.",
+            "The plural 'testes' keeps a full ee: TES-teez."
+          ],
+          "intonationAndChunking": "TES carries stress: pro-DUCED in the TES-teez↘. Its relative 'testicle' also stresses TES: TES-ti-cle↘.",
+          "keyDifference": "Distinguish singular TES-tis from plural TES-teez; mixing them up is the common mistake."
         },
-        "usageNotes": "⚠️ 海报 IPA 为简化标音，已按美式 ˈtɛstɪs 重标。本词与日常词 testicle 同指一物：写病历用 testis，日常聊天用 testicle。"
+        "grammar": {
+          "structure": "Countable noun with an irregular Latin plural",
+          "points": [
+            {
+              "label": "Irregular plural noun",
+              "excerpt": "testis",
+              "explanation": "Plural 'testes' (TES-teez), from Latin; never 'testises'. Usually with 'the' in technical writing. Adjective: 'testicular' ('testicular cancer'), formed from 'testicle'. The same -is to -es pattern appears in 'analysis/analyses'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a high-school biology teacher holds up a plastic anatomical model of the male reproductive system in front of a classroom of attentive teenagers; medium-wide shot, bright fluorescent classroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɛstəs/"
       }
     },
     {
       "id": "05",
       "word": "uterus",
       "chinese": "子宫",
-      "ipa": "ˈjutərəs",
+      "ipa": "/ˈjuɾərəs/",
       "image": "vocab/reproductive-system/05.webp",
       "analysis": {
-        "sense": "The hollow, muscular organ in a woman's pelvis where a baby develops during pregnancy; also called the womb in everyday language.",
-        "definition": "The pear-shaped organ whose lining is shed each month during menstruation and which holds and nourishes a fetus during pregnancy.",
-        "examples": [
-          "The ultrasound showed a healthy uterus.",
-          "A fetus grows inside the uterus for about nine months."
-        ],
-        "forms": [
-          "uteri",
-          "uteruses"
-        ],
-        "wordFamily": [
-          {
-            "word": "uterine",
-            "pos": "adjective",
-            "chinese": "子宫的"
-          },
-          {
-            "word": "womb",
-            "pos": "noun",
-            "chinese": "子宫（日常说法）"
-          }
-        ],
-        "synonyms": [
-          "womb"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "uterine"
-        ],
-        "history": "源自拉丁语 uterus（子宫、腹部），是解剖学沿用至今的正式名；它的形容词 uterine 来自同根，日常同义词 womb 则来自古英语，两个词在美国英语里分工明确：报告写 uterus，聊天说 womb。",
-        "mnemonic": "uterus 是报告用词，womb 是聊天用词：同一个器官，两种场合。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Uterus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖学正式术语；日常口语美国人多说 womb，但就诊和检查报告一律 uterus / uterine。"
-        },
+        "translation": "子宫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式尾音节带 r 音读 /rəs/，海报标音缺失这一点。",
+          "explanation": "Yes — 'uterus' is the standard American medical term and what most people say with a doctor; 'womb' is the softer, more literary or religious word.",
           "evidence": [
-            "美国产检报告常写 the uterus measures...",
-            "美式发音 YOO-tər-əs，重音在第一音节"
+            "US clinics and health classes say 'uterus'; adjective 'uterine' appears in 'uterine fibroids'.",
+            "'Womb' is common in emotional, biblical or poetic contexts: 'a baby in the womb'.",
+            "Identical in British medical usage."
           ]
         },
+        "terms": [
+          {
+            "term": "uterus",
+            "chinese": "子宫",
+            "ipa": "/ˈjutərəs/",
+            "originalMeaning": "The hollow, muscular, pear-shaped organ in the female pelvis where a fetus develops during pregnancy and whose lining is shed during menstruation.",
+            "synonyms": [
+              "womb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Fibroids are noncancerous growths in the wall of the uterus.",
+              "At twelve weeks, the uterus is about the size of a grapefruit."
+            ],
+            "historicalEvolution": "From Latin 'uterus', womb or belly. It has been used in English medical writing since the early 1600s, gradually displacing 'womb' in clinical contexts."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈju tə rəs",
-          "fastIpa": "ˈjutərəs",
-          "notes": "重音在第一音节；u 读长音 /ju/，中间音节轻读带过。"
+          "slowIpa": "/ˈju.tə.rəs/",
+          "fastIpa": "/ˈjuɾərəs/",
+          "carefulSpeakerGuide": "Three syllables: YOO-tuh-rus, stress on YOO. Begin with a y glide. The last two syllables are weak. In American speech the t flaps.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: YOO-duh-rus.",
+            "The final -us is a weak schwa plus s: -rus, not -roos."
+          ],
+          "intonationAndChunking": "YOO is the stressed beat: the WALL of the YOO-tuh-rus↘. Adjective: YOO-tuh-rine FI-broids↘.",
+          "keyDifference": "Flap the t and keep the last syllable weak: YOO-duh-rus, not 'oo-TE-roos'."
         },
-        "usageNotes": "记搭配：uterine fibroid（子宫肌瘤）、uterine lining（子宫内膜）；uterus 的复数在医学写作里可见 uteri，日常说 uteruses 也可以。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "uterus",
+              "explanation": "Usually singular with 'the' or 'her'. Plural 'uteruses' in general use, 'uteri' in technical writing. Adjective: 'uterine'. Prepositions: 'in the uterus', 'the lining of the uterus'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a gynecologist's office, a doctor holds a small pear-shaped anatomical model of a uterus and explains it to a seated woman patient; medium close-up, soft daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjuɾərəs/"
       }
     },
     {
       "id": "06",
       "word": "vagina",
       "chinese": "阴道",
-      "ipa": "vəˈdʒaɪnə",
+      "ipa": "/vəˈdʒaɪnə/",
       "image": "vocab/reproductive-system/06.webp",
       "analysis": {
-        "sense": "The muscular canal in a woman's body that leads from the cervix to the outside of the body; the birth canal.",
-        "definition": "The internal passage connecting the uterus to the outside, involved in menstruation, intercourse, and childbirth; in accurate usage it is internal, unlike the vulva.",
-        "examples": [
-          "The baby passes through the vagina during birth.",
-          "The doctor used a speculum to examine the vagina."
-        ],
-        "forms": [
-          "vaginas",
-          "vaginae"
-        ],
-        "wordFamily": [
-          {
-            "word": "vaginal",
-            "pos": "adjective",
-            "chinese": "阴道的"
-          },
-          {
-            "word": "vulva",
-            "pos": "noun",
-            "chinese": "外阴"
-          }
-        ],
-        "synonyms": [
-          "birth canal"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "vulva"
-        ],
-        "history": "源自拉丁语 vagina（剑鞘），是解剖学家借用的比喻词；形容词 vaginal 在妇科报告里出现频率比名词本身还高，如 vaginal ultrasound（阴道超声）。",
-        "mnemonic": "vagina 的形容词 vaginal 更高频：报告里的 vaginal ultrasound 先认下这个词形。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Vagina' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式解剖学术语；日常美国英语里也用它指代，但口语中常被与 vulva（外阴）混用，医学语境要分清。"
-        },
+        "translation": "阴道",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用标准术语；美国性教育课程统一用 vagina 指阴道、vulva 指外阴。",
+          "explanation": "Yes — 'vagina' is the standard American medical and educational term, though in everyday speech many Americans misuse it to mean the whole external area, which is the vulva.",
           "evidence": [
-            "美国性教育材料强调 the vagina is internal",
-            "妇科术语 vaginal exam（阴道检查）"
+            "US doctors, sex-ed classes and health sites use 'vagina' for the internal canal.",
+            "Health educators increasingly correct the common lay use of 'vagina' for the vulva.",
+            "Identical in British usage; it is the neutral, non-slang word."
           ]
         },
+        "terms": [
+          {
+            "term": "vagina",
+            "chinese": "阴道",
+            "ipa": "/vəˈdʒaɪnə/",
+            "originalMeaning": "The muscular internal canal leading from the cervix to the outside of the body, through which menstrual blood leaves and a baby is born. Clinical and neutral; strictly it does not include the external genitals.",
+            "synonyms": [
+              "birth canal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor explained that the vagina naturally keeps itself clean.",
+              "During labor, the baby moves down through the cervix and the vagina."
+            ],
+            "historicalEvolution": "From Latin 'vagina', a sheath or scabbard for a sword. Anatomists applied it to the female canal in the 1600s, and it entered English medical use in the late 1600s."
+          },
+          {
+            "term": "vaginal birth",
+            "chinese": "顺产；阴道分娩",
+            "ipa": "/ˈvædʒənəl ˈbɝθ/",
+            "originalMeaning": "Childbirth in which the baby is delivered through the vagina, as opposed to by cesarean section.",
+            "synonyms": [
+              "vaginal delivery",
+              "natural birth"
+            ],
+            "antonyms": [
+              "C-section",
+              "cesarean section"
+            ],
+            "examples": [
+              "She hoped for a vaginal birth but ended up needing a C-section.",
+              "Recovery after a vaginal birth is usually quicker than after surgery."
+            ],
+            "historicalEvolution": "A clinical compound that became common in the late 20th century as cesarean rates rose and patients compared the two options."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "və ˈdʒaɪ nə",
-          "fastIpa": "vəˈdʒaɪnə",
-          "notes": "重音在第二音节 -gi-，读 /dʒaɪ/；首音节轻轻带 /və/，别读成 /ve/。"
+          "slowIpa": "/və.ˈdʒaɪ.nə/",
+          "fastIpa": "/vəˈdʒaɪnə/",
+          "carefulSpeakerGuide": "Three syllables: vuh-JY-nuh, stress on JY, which rhymes with 'eye'. Use a voiced v and the j of 'jam'. The adjective 'vaginal' is VAJ-ih-nul, with stress on the first syllable.",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick vuh.",
+            "In 'vaginal', the middle vowel reduces: VAJ-nul."
+          ],
+          "intonationAndChunking": "Noun: the vuh-JY-nuh↘. Adjective: VAJ-i-nal BIRTH↘, with BIRTH as the focus.",
+          "keyDifference": "Remember the stress shift: vuh-JY-nuh for the noun but VAJ-ih-nul for the adjective."
         },
-        "usageNotes": "⚠️ 海报 IPA 尾音节误标为 na，已重标 vəˈdʒaɪnə。vagina 指体内的阴道管腔，vulva 指外部可见的外阴，两者不能混用，详见本主题 vulva 条。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vagina",
+              "explanation": "Usually singular with 'the' or a possessive. Plural 'vaginas'. Adjective 'vaginal' ('vaginal discharge', 'vaginal birth'). In careful use, distinguish 'vagina' (internal) from 'vulva' (external)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a midwife in scrubs uses a plastic pelvis model and a doll to show an expectant couple how a baby moves through the birth canal during a prenatal class; medium shot, warm classroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/vəˈdʒaɪnə/"
       }
     },
     {
       "id": "07",
       "word": "penis",
       "chinese": "阴茎",
-      "ipa": "ˈpinɪs",
+      "ipa": "/ˈpinəs/",
       "image": "vocab/reproductive-system/07.webp",
       "analysis": {
-        "sense": "The male external organ used for urination and sexual reproduction.",
-        "definition": "The male sex organ through which urine and semen leave the body; the standard clinical and educational term.",
-        "examples": [
-          "The penis carries urine and semen out of the body through the urethra.",
-          "In sex education, students learn the correct term: penis."
-        ],
-        "forms": [
-          "penises",
-          "penes"
-        ],
-        "wordFamily": [
-          {
-            "word": "penile",
-            "pos": "adjective",
-            "chinese": "阴茎的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 penis（尾巴，后转指阴茎），17世纪起成为英语医学标准词，是临床、科普与性教育中唯一正式的名称。",
-        "mnemonic": "penis 是报告和课堂上用的正式词：记住它和 penile（阴茎的）是一家人，写病历、看科普都用这一组。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Penis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "中性医学词，本身不带任何俚语或冒犯色彩；日常俚语说法很多且多属粗俗，正式场合不用。"
-        },
+        "translation": "阴茎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用标准术语；美国学校性教育从小学起就教这个正式名称。",
+          "explanation": "Yes — 'penis' is the standard neutral American term in medicine, education and polite speech; the many alternatives are slang or vulgar.",
           "evidence": [
-            "美国性教育课程用 penis 作为正式名称教学",
-            "临床术语 penile cancer（阴茎癌）"
+            "US pediatricians and sex-ed curricula teach 'penis' as the correct name.",
+            "Slang terms are common in casual speech but range from childish to vulgar.",
+            "Identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "penis",
+            "chinese": "阴茎",
+            "ipa": "/ˈpinɪs/",
+            "originalMeaning": "The external male organ through which urine and semen leave the body. The standard clinical and educational term.",
+            "synonyms": [
+              "phallus"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Pediatricians encourage parents to teach kids the correct words, like penis and vulva.",
+              "The urologist asked if he had any pain or swelling in the penis."
+            ],
+            "historicalEvolution": "From Latin 'penis', originally meaning tail. It took on the anatomical sense in Latin and entered English medical writing in the late 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpi nɪs",
-          "fastIpa": "ˈpinɪs",
-          "notes": "两音节，重音在第一音节；pe 读 /pi/ 长音，尾音节读短 /ɪs/。"
+          "slowIpa": "/ˈpi.nɪs/",
+          "fastIpa": "/ˈpinəs/",
+          "carefulSpeakerGuide": "Two syllables: PEE-nis, stress on PEE. The p is aspirated and the first vowel is a long ee. The second syllable is short and weak.",
+          "fastSpeechFeatures": [
+            "The second vowel reduces to schwa: PEE-nus.",
+            "Final s links to a following vowel: 'penis and' sounds like PEE-nuh-sand."
+          ],
+          "intonationAndChunking": "PEE carries stress: PAIN in the PEE-nis↘.",
+          "keyDifference": "Keep the first vowel long ee (PEE-nis); a short i makes it sound like 'pinnace' and confuses listeners."
         },
-        "usageNotes": "penis 是中性医学词；日常俚语说法多属粗俗，正式场合与就医时只用 penis。海报 IPA 元音为简化标音，已按美式 ˈpinɪs 收录。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "penis",
+              "explanation": "Usually singular with 'the' or a possessive. Plural 'penises' in general use; 'penes' is rare and technical. Adjective 'penile' ('penile cancer')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pediatrician sits across from a father in a bright clinic office, holding a children's body-safety pamphlet and gesturing as she explains, a toddler playing with blocks on the floor; medium shot, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpinəs/"
       }
     },
     {
       "id": "08",
       "word": "sperm",
       "chinese": "精子",
-      "ipa": "spɝm",
+      "ipa": "/ˈspɝm/",
       "image": "vocab/reproductive-system/08.webp",
       "analysis": {
-        "sense": "The male reproductive cell that can fertilize an egg; the plural is also sperm.",
-        "definition": "A tiny male reproductive cell produced in the testes that swims through fluid to reach and fertilize an egg.",
-        "examples": [
-          "A sperm must reach and fertilize the egg for pregnancy to begin.",
-          "Millions of sperm are released, but only one fertilizes the egg."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "spermatic",
-            "pos": "adjective",
-            "chinese": "精子的；与精子有关的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "semen"
-        ],
-        "history": "源自希腊语 sperma（种子），来自 speirein（播撒）；古人把精子理解为播向卵子的『种子』，这个词根至今留在 sperm 与 spermatic 等词里。",
-        "mnemonic": "sperm 的祖先就是『种子』：seed 播进土里发芽，sperm 游向 egg 受精——同一个画面，记住不忘。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Sperm' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "科普与日常都通用；计数时 sperm 既是单数也是常用复数形式，不必加 -s。"
-        },
+        "translation": "精子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法带儿化元音 /ɝ/，海报的 ė 是自创符号而非标准 IPA。",
+          "explanation": "Yes — 'sperm' is the everyday and medical word in American English for the male reproductive cell, and loosely for semen.",
           "evidence": [
-            "美国科普常说 sperm count（精子数量）",
-            "美式发音为一个音节 spɝm，带卷舌音"
+            "Fertility clinics talk about 'sperm count', 'sperm donor' and 'sperm motility'.",
+            "Its plural is usually also 'sperm': 'millions of sperm'.",
+            "Shared with British English; 'spermatozoon' is the rare technical form."
           ]
         },
+        "terms": [
+          {
+            "term": "sperm",
+            "chinese": "精子",
+            "ipa": "/spɝm/",
+            "originalMeaning": "A male reproductive cell, made in the testes, that swims to and can fertilize an egg; loosely, the fluid (semen) that carries these cells.",
+            "synonyms": [
+              "spermatozoon",
+              "sperm cell"
+            ],
+            "antonyms": [
+              "egg",
+              "ovum"
+            ],
+            "examples": [
+              "Only one sperm out of millions actually fertilizes the egg.",
+              "Heat from a laptop on your lap may lower sperm production."
+            ],
+            "historicalEvolution": "From Late Latin 'sperma', from Greek 'sperma', seed, from 'speirein', to sow. In Middle English it meant semen; the sense of a single cell followed the microscope discovery of spermatozoa in the late 1600s and became usual in the 1800s."
+          },
+          {
+            "term": "sperm count",
+            "chinese": "精子数量",
+            "ipa": "/ˈspɝm ˌkaʊnt/",
+            "originalMeaning": "The number of sperm in a sample of semen, measured as a basic test of male fertility.",
+            "synonyms": [
+              "semen analysis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The fertility doctor ordered a sperm count for both partners' workup.",
+              "Smoking can lower your sperm count."
+            ],
+            "historicalEvolution": "A 20th-century clinical compound that became everyday vocabulary as fertility treatment grew common."
+          },
+          {
+            "term": "sperm donor",
+            "chinese": "捐精者",
+            "ipa": "/ˈspɝm ˌdoʊnɚ/",
+            "originalMeaning": "A man who gives his sperm, usually through a sperm bank, so others can conceive.",
+            "synonyms": [
+              "donor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The couple chose a sperm donor from a bank in California.",
+              "Some children conceived with a sperm donor later find half-siblings through DNA tests."
+            ],
+            "historicalEvolution": "Common from the 1970s with the rise of sperm banks and donor insemination."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "spɝm",
-          "fastIpa": "spɝm",
-          "notes": "单音节：sp- 后直接卷舌读 /ɝ/ 收尾，别读成两个音节的『斯佩尔姆』。"
+          "slowIpa": "/ˈspɝm/",
+          "fastIpa": "/ˈspɝm/",
+          "carefulSpeakerGuide": "One syllable: SPURM. The p after s is not aspirated, so it sounds close to 'sburm'. The vowel is the r-colored ur of 'her'. End with closed lips for m.",
+          "fastSpeechFeatures": [
+            "The p after s is unaspirated.",
+            "In 'sperm count', the m and k meet with no vowel between: SPURM-COUNT."
+          ],
+          "intonationAndChunking": "In compounds, 'sperm' takes the main stress: SPERM count↘, SPERM donor↘.",
+          "keyDifference": "Keep it one syllable: don't add a vowel between s and p ('suh-perm') or after r ('sper-um')."
         },
-        "usageNotes": "⚠️ 海报 IPA [spėrm] 用了自创符号 ė，已按美式重标 spɝm。sperm 是精子（细胞），semen 是精液（液体），中文 gloss『精子』只对应 sperm。"
+        "grammar": {
+          "structure": "Countable noun with an identical plural; also used as a mass noun",
+          "points": [
+            {
+              "label": "Zero plural noun",
+              "excerpt": "sperm",
+              "explanation": "The plural is usually 'sperm' ('millions of sperm'), though 'sperms' is occasionally seen in science. Used as a mass noun for semen ('a sample of sperm'). As a modifier: 'sperm cell', 'sperm count', 'sperm bank'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a lab technician in a fertility clinic looks into a microscope with a sample slide under it, test tubes in a rack beside her; medium close-up, cool clean laboratory light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspɝm/"
       }
     },
     {
       "id": "09",
       "word": "egg",
       "chinese": "卵子",
-      "ipa": "ɛɡ",
+      "ipa": "/ˈɛɡ/",
       "image": "vocab/reproductive-system/09.webp",
       "analysis": {
-        "sense": "In reproduction, the female reproductive cell (the ovum) that can develop after fertilization.",
-        "definition": "The female reproductive cell released by the ovary; after a sperm fertilizes it, it can grow into an embryo. In everyday life the same word means a bird's egg eaten as food.",
-        "examples": [
-          "The ovary releases one egg during each cycle.",
-          "Pregnancy begins when a sperm fertilizes an egg."
-        ],
-        "forms": [
-          "eggs"
-        ],
-        "wordFamily": [
-          {
-            "word": "egg cell",
-            "pos": "noun",
-            "chinese": "卵细胞"
-          }
-        ],
-        "synonyms": [
-          "ovum"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古诺尔斯语 egg，经中古英语成为日常词汇，本是鸟卵、蛋的通称；生物学借它指雌性生殖细胞，与拉丁语系统的 ovum、ovary 指同一对象。",
-        "mnemonic": "egg 一词两头用：早餐桌上是鸡蛋，卵巢里排出的是卵子——形状和『生命起点』的画面完全一样，看语境区分。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Egg' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词；在生殖语境里是卵子的通俗说法，医学正式词是 ovum，美国科普和医生对患者说话时也常用 egg。"
-        },
+        "translation": "卵子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；生殖语境用 egg 指卵子是美国科普与临床口语的常态。",
+          "explanation": "Yes — in reproduction Americans say 'egg' for the female cell in everyday and clinical speech; 'ovum' is the technical term.",
           "evidence": [
-            "美国生育科普常说 egg quality（卵子质量）",
-            "诊所对患者常说 we retrieved twelve eggs"
+            "Fertility clinics speak of 'egg retrieval', 'egg donors' and 'freezing your eggs'.",
+            "'Ovum' and its plural 'ova' appear mostly in textbooks.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "egg",
+            "chinese": "卵子",
+            "ipa": "/ɛɡ/",
+            "originalMeaning": "In human reproduction, the female reproductive cell released by an ovary, which can develop into an embryo after being fertilized by a sperm. Everyday term; 'ovum' is technical.",
+            "synonyms": [
+              "ovum",
+              "egg cell",
+              "oocyte"
+            ],
+            "antonyms": [
+              "sperm"
+            ],
+            "examples": [
+              "A woman is born with all the eggs she will ever have.",
+              "The fertilized egg travels down the tube and implants in the uterus."
+            ],
+            "historicalEvolution": "From Old Norse 'egg', which replaced the native Old English 'ǣg' in the 1400s. The reproductive-cell sense extended the everyday word after the mammalian ovum was identified in 1827."
+          },
+          {
+            "term": "freeze one's eggs",
+            "chinese": "冻卵",
+            "ipa": "/ˈfriz wʌnz ˈɛɡz/",
+            "originalMeaning": "To have eggs retrieved from the ovaries and stored frozen for possible future pregnancy.",
+            "synonyms": [
+              "egg freezing",
+              "oocyte cryopreservation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She decided to freeze her eggs at 34 while she focused on her career.",
+              "Some tech companies cover the cost for employees who want to freeze their eggs."
+            ],
+            "historicalEvolution": "Everyday phrasing that spread in the 2010s after the procedure stopped being labeled experimental in the US in 2012."
+          },
+          {
+            "term": "fertilized egg",
+            "chinese": "受精卵",
+            "ipa": "/ˈfɝtəlaɪzd ˈɛɡ/",
+            "originalMeaning": "An egg that has joined with a sperm and can begin developing into an embryo.",
+            "synonyms": [
+              "zygote"
+            ],
+            "antonyms": [
+              "unfertilized egg"
+            ],
+            "examples": [
+              "A fertilized egg usually takes about a week to implant.",
+              "In IVF, the fertilized eggs are watched in the lab for several days."
+            ],
+            "historicalEvolution": "A descriptive phrase that became common in biology teaching in the 19th century; 'zygote' is the technical equivalent."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɛɡ",
-          "fastIpa": "ɛɡ",
-          "notes": "单音节 /ɛɡ/：元音是短促的 /ɛ/，别读成双元音 /eɪɡ/。"
+          "slowIpa": "/ˈɛɡ/",
+          "fastIpa": "/ˈɛɡ/",
+          "carefulSpeakerGuide": "One syllable: EGG. The vowel is short e as in 'bed' (some Americans raise it toward 'ayg'). End with a voiced g; the vowel before it is slightly lengthened.",
+          "fastSpeechFeatures": [
+            "Final g is often unreleased before a consonant: 'egg cell' sounds like EH(G)-CELL.",
+            "In 'eggs' the ending is a voiced z: EGZ."
+          ],
+          "intonationAndChunking": "In compounds 'egg' leads: EGG donor↘, EGG retrieval↘. In 'fertilized egg', EGG is the focus.",
+          "keyDifference": "Voice the final g and lengthen the vowel a little; a short, voiceless ending sounds like 'eck'."
         },
-        "usageNotes": "⚠️ 本主题中 egg 指卵子（即 ovum），不是食物的蛋；海报 gloss『卵子』正确。医学写作里更常用 ovum（复数 ova），日常与科普用 egg。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "egg",
+              "explanation": "Regular plural 'eggs'. Takes 'an' because it starts with a vowel: 'an egg'. Common verbs: 'release', 'fertilize', 'retrieve', 'freeze'. The technical equivalent 'ovum' has the irregular plural 'ova'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an embryologist in a sterile IVF lab works at a microscope with a petri dish under it, wearing gloves and a mask; medium shot, cool clean laboratory light with a warm glow from the microscope stage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛɡ/"
       }
     },
     {
       "id": "10",
       "word": "fallopian tube",
       "chinese": "输卵管",
-      "ipa": "fəˈloʊpiən tub",
+      "ipa": "/fəˈloʊpjən ˈtub/",
       "image": "vocab/reproductive-system/10.webp",
       "analysis": {
-        "sense": "One of the two tubes that carry an egg from an ovary to the uterus; fertilization usually happens inside this tube.",
-        "definition": "The paired tubes connecting the ovaries to the uterus, where sperm usually meets the egg; a blocked tube is a common cause of infertility, and a pregnancy implanted here is an ectopic emergency.",
-        "examples": [
-          "The egg travels down the fallopian tube.",
-          "A blocked fallopian tube can prevent pregnancy."
-        ],
-        "forms": [
-          "fallopian tubes"
-        ],
-        "wordFamily": [
-          {
-            "word": "oviduct",
-            "pos": "noun",
-            "chinese": "输卵管（解剖学别名）"
-          },
-          {
-            "word": "ectopic pregnancy",
-            "pos": "noun",
-            "chinese": "异位妊娠；宫外孕"
-          }
-        ],
-        "synonyms": [
-          "oviduct"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ovarian tube (nonstandard)"
-        ],
-        "history": "以 16 世纪意大利解剖学家 Gabriele Falloppio 命名，他最早详细描述了这条管道；英语里这类人名词还有 capitalizing 的旧写法 Fallopian，今天美国医学写作多用小写 fallopian。",
-        "mnemonic": "fallopian 是人名：记住 Falloppio 这位解剖学家，输卵管就不会忘。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Fallopian tube' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖学术语，生育与宫外孕语境的核心词；写作时 tube 常复数，因为左右各一条。"
-        },
+        "translation": "输卵管",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；关键区别在 tube 的读法：美式读 /tub/，英式读 /tjuːb/，海报标的是英式。",
+          "explanation": "Yes — 'fallopian tube' is the standard term in American medicine and conversation, often shortened to 'tubes'.",
           "evidence": [
-            "美国妇科常说 blocked fallopian tubes",
-            "美式读法 tube 不带 /j/ 音，读作 toob"
+            "US patients say 'getting your tubes tied' for tubal ligation.",
+            "Doctors use 'fallopian tube' or 'uterine tube'; the latter is the newer anatomical name.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "fallopian tube",
+            "chinese": "输卵管",
+            "ipa": "/fəˈloʊpiən ˌtub/",
+            "originalMeaning": "Either of the two narrow tubes that carry an egg from an ovary to the uterus; fertilization usually happens inside one of them.",
+            "synonyms": [
+              "uterine tube",
+              "oviduct"
+            ],
+            "antonyms": [],
+            "examples": [
+              "An ectopic pregnancy most often happens when the embryo implants in a fallopian tube.",
+              "The test showed that one of her fallopian tubes was blocked."
+            ],
+            "historicalEvolution": "Named after Gabriele Falloppio (Latin Fallopius), the 16th-century Italian anatomist who described the tubes in 1561. Some writers capitalize 'Fallopian' because it comes from a name."
+          },
+          {
+            "term": "get one's tubes tied",
+            "chinese": "做输卵管结扎",
+            "ipa": "/ˈɡɛt wʌnz ˈtubz ˈtaɪd/",
+            "originalMeaning": "Informal phrase for having tubal ligation, surgery that blocks or cuts the fallopian tubes as permanent birth control.",
+            "synonyms": [
+              "tubal ligation",
+              "sterilization"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After her third child, she decided to get her tubes tied.",
+              "Getting your tubes tied is usually done as an outpatient procedure."
+            ],
+            "historicalEvolution": "A plain-English description of the procedure that became the standard American lay term in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fə ˈloʊ pi ən tub",
-          "fastIpa": "fəˈloʊpiən tub",
-          "notes": "fallopian 重音在第二音节 -lo-；tube 美式读 /tub/ 一声到底，不要加 /j/ 读成『替优布』。"
+          "slowIpa": "/fə.ˈloʊ.pi.ən ˌtub/",
+          "fastIpa": "/fəˈloʊpjən ˈtub/",
+          "carefulSpeakerGuide": "Fuh-LOH-pee-un TOOB: main stress on LOH, secondary on TOOB. The first syllable is a weak fuh. In American English 'tube' is TOOB, with no y glide.",
+          "fastSpeechFeatures": [
+            "The -pian part merges into two syllables: fuh-LOH-pyun.",
+            "Final b of 'tube' is lightly released; plural 'tubes' ends in a voiced z."
+          ],
+          "intonationAndChunking": "One chunk: fuh-LOH-pee-un TOOB↘, with LOH the peak. In 'tubes tied', both are stressed: TUBES TIED↘.",
+          "keyDifference": "Say TOOB, not British TYOOB, and stress LOH, not the first syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 fallopian 误标为 larpiān、tube 用英式 tju:b，均已按美式订正。临床上也称 uterine tube，两者同指输卵管。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "fallopian tube",
+              "explanation": "Countable: 'a fallopian tube', 'both fallopian tubes'. Often lowercase in American medical writing, sometimes capitalized as 'Fallopian'. Informally shortened to 'tubes' ('blocked tubes'). Adjective form: 'tubal' ('tubal pregnancy')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a fertility doctor traces the curved tubes of a plastic female reproductive model with a pen while a couple sitting across the desk watches closely; medium shot, soft daylight in a calm consultation room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fəˈloʊpjən ˈtub/"
       }
     },
     {
       "id": "11",
       "word": "vas deferens",
       "chinese": "输精管",
-      "ipa": "ˈvæs ˈdɛfərənz",
+      "ipa": "/ˌvæsˈdɛfrənz/",
       "image": "vocab/reproductive-system/11.webp",
       "analysis": {
-        "sense": "The tube that carries sperm from the epididymis toward the urethra in males.",
-        "definition": "A muscular duct that transports sperm from the epididymis to the ejaculatory duct; it is the tube cut in a vasectomy.",
-        "examples": [
-          "Sperm travel through the vas deferens on their way out of the body.",
-          "A vasectomy cuts the vas deferens to prevent pregnancy."
-        ],
-        "forms": [
-          "vasa deferentia"
-        ],
-        "wordFamily": [
-          {
-            "word": "vasectomy",
-            "pos": "noun",
-            "chinese": "输精管结扎术"
-          }
-        ],
-        "synonyms": [
-          "ductus deferens"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fallopian tube"
-        ],
-        "history": "拉丁语 vas deferens 字面是『带走（精子）的管子』：vas 是管子、器皿，deferens 是带走的；它把精子从附睾送往尿道，名字就是它的工作路线。",
-        "mnemonic": "vas 是管子，deferens 是带走：精子坐上这班『带走号』管道从附睾出发——这就是 vas deferens。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Vas deferens' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖学拉丁术语，美英医学界原样使用；日常没有通俗替代词。"
-        },
+        "translation": "输精管",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用拉丁术语；美国临床口语常直接说 the vas，如 cut the vas。",
+          "explanation": "Yes — 'vas deferens' is the standard medical term in American English; most laypeople know it only from vasectomy.",
           "evidence": [
-            "美国泌尿科手术名 vasectomy 就来自 vas deferens",
-            "美式读法 vas 读 /væs/，重音分别在两词首音节"
+            "US urologists explain a vasectomy as cutting or sealing the vas deferens.",
+            "Doctors often shorten it to 'the vas'.",
+            "The Latin term is shared internationally."
           ]
         },
+        "terms": [
+          {
+            "term": "vas deferens",
+            "chinese": "输精管",
+            "ipa": "/ˌvæs ˈdɛfərənz/",
+            "originalMeaning": "Either of the two muscular tubes that carry sperm from the epididymis toward the urethra; it is the duct cut or sealed in a vasectomy. Technical term.",
+            "synonyms": [
+              "ductus deferens",
+              "sperm duct"
+            ],
+            "antonyms": [],
+            "examples": [
+              "During a vasectomy, the surgeon cuts and seals each vas deferens.",
+              "Our anatomy professor traced the path of sperm from the testis through the vas deferens."
+            ],
+            "historicalEvolution": "Medieval Latin for 'carrying-away vessel': 'vas', vessel, plus 'deferens', carrying down, from 'deferre'. It entered English anatomical writing in the 1600s."
+          },
+          {
+            "term": "vasectomy",
+            "chinese": "输精管结扎术",
+            "ipa": "/vəˈsɛktəmi/",
+            "originalMeaning": "A minor surgery that cuts or blocks the vas deferens so that semen no longer contains sperm, used as permanent male birth control.",
+            "synonyms": [
+              "male sterilization"
+            ],
+            "antonyms": [
+              "vasectomy reversal"
+            ],
+            "examples": [
+              "He got a vasectomy after they decided two kids was enough.",
+              "A vasectomy takes about twenty minutes in a urologist's office."
+            ],
+            "historicalEvolution": "Formed from 'vas' plus '-ectomy', surgical removal, from Greek 'ektomē', a cutting out. Recorded from the 1890s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvæs ˈdɛ fər ənz",
-          "fastIpa": "ˈvæs ˈdɛfərənz",
-          "notes": "vas 读 /væs/ 短音；deferens 重音在第一音节，尾音节弱化带 r 音色彩。"
+          "slowIpa": "/ˌvæs ˈdɛ.fə.rənz/",
+          "fastIpa": "/ˌvæsˈdɛfrənz/",
+          "carefulSpeakerGuide": "Vass DEF-er-enz: stress on DEF. 'Vas' has the a of 'cat' and a voiced v. The ending is -enz with a z sound, even though it is spelled -ens.",
+          "fastSpeechFeatures": [
+            "The middle vowel drops: vass-DEF-renz.",
+            "The s of 'vas' links straight into the d."
+          ],
+          "intonationAndChunking": "One chunk with the peak on DEF: the vass DEF-er-enz↘. 'Vasectomy': vuh-SEK-tuh-mee↘.",
+          "keyDifference": "Stress DEF, not FER, and end with z: vass DEF-er-enz."
         },
-        "usageNotes": "结扎手术 vasectomy 切断的就是 vas deferens，两词同根。注意与女性的 fallopian tube（输卵管，见本主题）区分：一个输精，一个输卵。海报 IPA [vāas 'deferanz] 为自创标音，已重标。"
+        "grammar": {
+          "structure": "Countable noun (Latin compound)",
+          "points": [
+            {
+              "label": "Irregular plural noun",
+              "excerpt": "vas deferens",
+              "explanation": "Singular 'vas deferens'; the technical plural is 'vasa deferentia', but speakers usually say 'both vas deferens' or 'each vas deferens'. Takes 'the'. Adjective form: 'vasal'. Related noun: 'vasectomy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a urologist in a clinic office points with a pen to the tubes on a plastic male anatomical model while a middle-aged man considering a vasectomy listens; medium shot, bright neutral clinic light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌvæsˈdɛfrənz/"
       }
     },
     {
       "id": "12",
       "word": "prostate",
       "chinese": "前列腺",
-      "ipa": "ˈprɑsteɪt",
+      "ipa": "/ˈprɑsteɪt̚/",
       "image": "vocab/reproductive-system/12.webp",
       "analysis": {
-        "sense": "A small gland in men, around the urethra below the bladder, that produces part of the fluid in semen.",
-        "definition": "A walnut-sized gland found only in men, sitting just below the bladder; it makes fluid that carries sperm, and it commonly enlarges with age.",
-        "examples": [
-          "His doctor checks his prostate every year.",
-          "An enlarged prostate can make it hard to urinate."
-        ],
-        "forms": [
-          "prostates"
-        ],
-        "wordFamily": [
-          {
-            "word": "prostatic",
-            "pos": "adjective",
-            "chinese": "前列腺的"
-          },
-          {
-            "word": "prostatitis",
-            "pos": "noun",
-            "chinese": "前列腺炎"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "prostrate"
-        ],
-        "history": "源自希腊语 prostates（站在前面的、守卫者），由 pro-（在前）加 statos（站立）构成——它『站在』膀胱出口前面守着尿道，名字就是它的位置。",
-        "mnemonic": "prostate 是『站岗的守卫』：它站在膀胱出口前，守着尿道。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Prostate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学词，男性健康新闻里高频（prostate cancer 前列腺癌是美国男性最常见癌症之一）；日常聊天里多直接说 prostate exam/check。"
-        },
+        "translation": "前列腺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意拼写：prostate（前列腺）与 prostrate（俯卧的；筋疲力尽的）只差一个字母，美国医疗语境里写错会闹笑话。",
+          "explanation": "Yes — 'prostate' is the standard American word in medicine and everyday health talk.",
           "evidence": [
-            "美国公共卫生宣传里的 prostate cancer screening",
-            "PSA test 是美国常见的说法"
+            "Common US phrases: 'prostate exam', 'prostate cancer', 'enlarged prostate', 'PSA test'.",
+            "Many Americans mistakenly say 'prostrate' (lying face down); it is a well-known error.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "prostate",
+            "chinese": "前列腺",
+            "ipa": "/ˈprɑsteɪt/",
+            "originalMeaning": "A walnut-sized gland in men, below the bladder and around the urethra, that makes part of the fluid in semen; it commonly enlarges with age.",
+            "synonyms": [
+              "prostate gland"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His doctor recommended a prostate screening once he turned fifty.",
+              "An enlarged prostate is why he gets up three times a night."
+            ],
+            "historicalEvolution": "From Medieval Latin 'prostata', from Greek 'prostatēs', one who stands before, because the gland sits in front of the bladder. It entered English in the 1640s."
+          },
+          {
+            "term": "prostate exam",
+            "chinese": "前列腺检查",
+            "ipa": "/ˈprɑsteɪt ɪɡˌzæm/",
+            "originalMeaning": "A medical check of the prostate, usually a digital rectal exam, often paired with a PSA blood test, to screen for enlargement or cancer.",
+            "synonyms": [
+              "prostate screening",
+              "digital rectal exam"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Nobody looks forward to a prostate exam, but it takes less than a minute.",
+              "My dad finally scheduled a prostate exam after months of nagging."
+            ],
+            "historicalEvolution": "Everyday American phrase for prostate screening, widespread since PSA testing spread in the late 1980s and 1990s."
+          },
+          {
+            "term": "enlarged prostate",
+            "chinese": "前列腺增生",
+            "ipa": "/ɪnˈlɑrdʒd ˈprɑsteɪt/",
+            "originalMeaning": "A prostate that has grown larger, usually with age and not from cancer, which can make urination slow or frequent; medically benign prostatic hyperplasia (BPH).",
+            "synonyms": [
+              "BPH",
+              "benign prostatic hyperplasia"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Lots of men over sixty have an enlarged prostate.",
+              "He takes a daily pill for his enlarged prostate."
+            ],
+            "historicalEvolution": "Plain-language name for the condition, used in American patient education and drug advertising."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɑ steɪt",
-          "fastIpa": "ˈprɑsteɪt",
-          "notes": "重音在第一音节；美式读 /prɑ-/，不要读成英式的 /prɒ-/。"
+          "slowIpa": "/ˈprɑ.steɪt/",
+          "fastIpa": "/ˈprɑsteɪt̚/",
+          "carefulSpeakerGuide": "Two syllables: PRAH-state, stress on PRAH. There is only one r, after the p; don't add an r after the t ('prostrate'). The second syllable keeps a full ay vowel.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: PRAH-stay(t).",
+            "Before 'exam', the t may flap: PRAH-stay-dig-ZAM."
+          ],
+          "intonationAndChunking": "PRAH carries stress: PROS-tate CAN-cer↘; an en-LARGED PROS-tate↘.",
+          "keyDifference": "Say PROSS-tate with one r; 'prostrate' is a different word meaning lying face down."
         },
-        "usageNotes": "⚠️ 拼写陷阱：prostate（前列腺）≠ prostrate（俯卧的；筋疲力尽的），只差一个 r。海报 IPA ['prosteit] 元音不准，已按美式 ˈprɑˌsteɪt 重标。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "prostate",
+              "explanation": "Usually singular with 'the' or 'his'. Also used as a modifier: 'prostate cancer', 'prostate health'. Adjective: 'prostatic' (technical). Common error: writing or saying 'prostrate'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a gray-haired man in his sixties sits on an exam table in a hospital gown, talking calmly with a male doctor who holds a tablet; medium shot, soft clinic light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑsteɪt̚/"
       }
     },
     {
       "id": "13",
       "word": "cervix",
       "chinese": "宫颈",
-      "ipa": "ˈsɝvɪks",
+      "ipa": "/ˈsɝvɪks/",
       "image": "vocab/reproductive-system/13.webp",
       "analysis": {
-        "sense": "The narrow lower part of the uterus that opens into the vagina; it is the part screened by a Pap smear.",
-        "definition": "The neck-like passage at the bottom of the uterus connecting it to the vagina, which dilates during childbirth and is checked for cancer with a Pap test.",
-        "examples": [
-          "The Pap smear takes cells from the cervix.",
-          "The cervix dilates to ten centimeters during labor."
-        ],
-        "forms": [
-          "cervixes",
-          "cervices"
-        ],
-        "wordFamily": [
-          {
-            "word": "cervical",
-            "pos": "adjective",
-            "chinese": "宫颈的；颈部的"
-          },
-          {
-            "word": "cervical cancer",
-            "pos": "noun",
-            "chinese": "宫颈癌"
-          }
-        ],
-        "synonyms": [
-          "neck of the uterus"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cervical"
-        ],
-        "history": "源自拉丁语 cervix（脖子），因为宫颈是子宫细长的『颈部』；同一个词根也用在颈椎（cervical spine）上，所以 cervical 既可指宫颈也可指脖子，靠语境区分。",
-        "mnemonic": "cervix 在拉丁语里就是『脖子』：宫颈就是子宫的脖子，细而关键。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Cervix' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，宫颈癌筛查语境里是核心词；美国女性对 Pap smear 查 cervix 这一语境非常熟悉。"
-        },
+        "translation": "宫颈；子宫颈",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式首音节是儿化元音 /ɝ/，海报用长音符号标错。",
+          "explanation": "Yes — 'cervix' is the standard American term in medicine and everyday health talk, especially around Pap tests and childbirth.",
           "evidence": [
-            "美国妇科术语 Pap test 取样部位就是 cervix",
-            "固定词 cervical cancer（宫颈癌）"
+            "US patients hear it in 'Pap smear', 'cervical cancer', 'HPV vaccine' and 'the cervix is dilated'.",
+            "Labor and delivery staff report progress as 'centimeters dilated'.",
+            "Shared with British medicine; 'cervical' also means 'of the neck' in 'cervical spine'."
           ]
         },
+        "terms": [
+          {
+            "term": "cervix",
+            "chinese": "宫颈",
+            "ipa": "/ˈsɝvɪks/",
+            "originalMeaning": "The narrow lower part of the uterus that opens into the vagina; it widens during childbirth and is screened for cancer with a Pap test. Literally 'neck' in Latin.",
+            "synonyms": [
+              "cervix uteri",
+              "neck of the womb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse said her cervix was already four centimeters dilated.",
+              "A Pap test checks the cells of the cervix for early changes."
+            ],
+            "historicalEvolution": "From Latin 'cervix', neck. In English from the 1700s, first for the neck itself and then for neck-like parts of organs; for the uterus it was originally 'cervix uteri', neck of the womb."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɝ vɪks",
-          "fastIpa": "ˈsɝvɪks",
-          "notes": "重音在第一音节；cer- 读儿化音 /sɝ/，嘴唇不用圆，别读成『赛尔』。"
+          "slowIpa": "/ˈsɝ.vɪks/",
+          "fastIpa": "/ˈsɝvɪks/",
+          "carefulSpeakerGuide": "Two syllables: SUR-viks, stress on SUR. SUR has the r-colored vowel of 'her'. The v is voiced, then a short i and a clear ks at the end.",
+          "fastSpeechFeatures": [
+            "The ks cluster stays complete; only the vowel before it shortens.",
+            "The adjective 'cervical' is SUR-vih-kul: SUR-vuh-kl in quick speech."
+          ],
+          "intonationAndChunking": "SUR carries stress: her SUR-vix was DI-lat-ed↘. Adjective: SUR-vi-cal CAN-cer↘.",
+          "keyDifference": "Make SUR r-colored, not 'sah' or 'see', and keep the v voiced, not w or f."
         },
-        "usageNotes": "⚠️ 海报 IPA ['se:rvɪks] 首音节标错，已按美式重标 ˈsɝvɪks。cervical 在妇科指宫颈、在骨科指颈部，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cervix",
+              "explanation": "Usually singular with 'the' or 'her'. Plural 'cervixes' or technical 'cervices'. Adjective 'cervical' ('cervical cancer', 'cervical screening'). Common verb collocations: 'the cervix dilates', 'effaces', 'is checked'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in labor in a hospital bed holds her partner's hand while a nurse in scrubs adjusts a monitor beside her; medium shot, warm dimmed delivery-room light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɝvɪks/"
       }
     },
     {
       "id": "14",
       "word": "endometrium",
       "chinese": "子宫内膜",
-      "ipa": "ˌɛndoʊˈmitriəm",
+      "ipa": "/ˌɛndəˈmitriəm/",
       "image": "vocab/reproductive-system/14.webp",
       "analysis": {
-        "sense": "The inner lining of the uterus that thickens each month and is shed during a period.",
-        "definition": "The tissue lining the inside of the uterus; a fertilized egg implants in it, and it is shed as menstrual blood when there is no pregnancy.",
-        "examples": [
-          "The endometrium thickens each month to prepare for a possible pregnancy.",
-          "If no pregnancy happens, the endometrium is shed during a period."
-        ],
-        "forms": [
-          "endometria"
-        ],
-        "wordFamily": [
-          {
-            "word": "endometrial",
-            "pos": "adjective",
-            "chinese": "子宫内膜的"
-          }
-        ],
-        "synonyms": [
-          "uterine lining"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "myometrium"
-        ],
-        "history": "由希腊语 endo-（内部）加 metra（子宫）构成，字面是『子宫内部的那一层』；同一词根家族还有 myometrium（子宫肌层）与 perimetrium（子宫浆膜层）。",
-        "mnemonic": "endo- 是『里面』：子宫最里面那层膜就是 endometrium，每个月脱落又重建的正是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Endometrium' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "妇科专业术语；日常对患者解释时医生常换成 uterine lining（子宫内衬）这个说法。"
-        },
+        "translation": "子宫内膜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用专业术语；美式读法中 -do- 读 /doʊ/、重音在 -me- 音节。",
+          "explanation": "Yes — 'endometrium' is the correct medical term in American English; in conversation people usually say 'the uterine lining' or 'the lining of the uterus'.",
           "evidence": [
-            "美国妇科术语 endometrial thickness（内膜厚度）",
-            "固定词 endometriosis（子宫内膜异位症）与本词同根"
+            "Patients meet it most in 'endometriosis' and 'endometrial cancer'.",
+            "Doctors often say 'lining' when talking to patients: 'your lining looks thick enough'.",
+            "The term is shared internationally."
           ]
         },
+        "terms": [
+          {
+            "term": "endometrium",
+            "chinese": "子宫内膜",
+            "ipa": "/ˌɛndoʊˈmitriəm/",
+            "originalMeaning": "The inner lining of the uterus, which thickens each cycle to receive a fertilized egg and is shed as menstrual blood if no pregnancy occurs. Technical term.",
+            "synonyms": [
+              "uterine lining",
+              "lining of the uterus"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Before the embryo transfer, the clinic checked that her endometrium was thick enough.",
+              "Each month the endometrium builds up and then sheds during a period."
+            ],
+            "historicalEvolution": "Modern Latin, coined in the late 1800s from Greek 'endo-', within, and 'mētra', womb. The adjective 'endometrial' and the condition 'endometriosis' followed in the early 20th century."
+          },
+          {
+            "term": "endometriosis",
+            "chinese": "子宫内膜异位症",
+            "ipa": "/ˌɛndoʊˌmitriˈoʊsɪs/",
+            "originalMeaning": "A chronic condition in which tissue similar to the uterine lining grows outside the uterus, often causing severe pelvic pain and fertility problems; often called 'endo'.",
+            "synonyms": [
+              "endo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It took eight years for her to get diagnosed with endometriosis.",
+              "Endometriosis can make periods so painful that people miss work."
+            ],
+            "historicalEvolution": "Formed from 'endometrium' plus '-osis', a condition. It was named in the 1920s and has become widely discussed in American health media in recent years."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɛn doʊ ˈmi tri əm",
-          "fastIpa": "ˌɛndoʊˈmitriəm",
-          "notes": "五音节，主重音在第三音节 -me-；开头 en-do 两节轻读，别逐字读满。"
+          "slowIpa": "/ˌɛn.doʊ.ˈmi.tri.əm/",
+          "fastIpa": "/ˌɛndəˈmitriəm/",
+          "carefulSpeakerGuide": "Five syllables: en-doh-MEE-tree-um, main stress on MEE, lighter stress on EN. The tr cluster sounds close to chr.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces: en-duh-MEE-tree-um.",
+            "The tr sounds like chr: en-duh-MEE-chree-um."
+          ],
+          "intonationAndChunking": "Peak on MEE: the en-do-MEE-tri-um↘. In 'endometriosis' the stress moves to OH: en-do-mee-tree-OH-sis↘.",
+          "keyDifference": "Put the main stress on MEE, not on EN, and note how it moves to OH in 'endometriosis'."
         },
-        "usageNotes": "⚠️ 海报 IPA [,endā.'mietriam] 多处失真，已按美式重标。endometrium 是子宫内膜（内层），myometrium 是子宫肌层（中层），勿混。"
+        "grammar": {
+          "structure": "Countable noun (usually singular)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "endometrium",
+              "explanation": "Almost always singular with 'the' or 'her'. The rare plural is 'endometria'. Adjective 'endometrial' ('endometrial thickness', 'endometrial cancer'). The related condition name is 'endometriosis'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a reproductive endocrinologist sits beside a woman and points to a grayscale ultrasound image on a monitor in a dim fertility clinic room; medium shot, soft monitor glow and low ambient light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɛndəˈmitriəm/"
       }
     },
     {
       "id": "15",
       "word": "scrotum",
       "chinese": "阴囊",
-      "ipa": "ˈskroʊtəm",
+      "ipa": "/ˈskroʊɾəm/",
       "image": "vocab/reproductive-system/15.webp",
       "analysis": {
-        "sense": "The pouch of skin behind the penis that holds the testes.",
-        "definition": "The external sac that contains the testes and helps keep them slightly cooler than body temperature, which sperm production needs.",
-        "examples": [
-          "The scrotum holds the testes outside the body to keep them cooler.",
-          "The doctor checked the scrotum for lumps or swelling."
-        ],
-        "forms": [
-          "scrotums",
-          "scrota"
-        ],
-        "wordFamily": [
-          {
-            "word": "scrotal",
-            "pos": "adjective",
-            "chinese": "阴囊的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 scrotum（皮袋），与 scortum（皮革）相关，本义就是『装睾丸的皮囊』；词源直白地描述了它的形态与功能。",
-        "mnemonic": "scrotum 就是拉丁语的『皮袋子』：装着两个 testis 的袋子——画面记住，词就记住。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Scrotum' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "泌尿科与性教育标准词，中性无俚气；日常俚语说法属粗俗场合。"
-        },
+        "translation": "阴囊",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用标准术语；美式首音节读双元音 /oʊ/，海报标成 oc 是字符失真。",
+          "explanation": "Yes — 'scrotum' is the standard American medical and educational term; everyday speech often uses slang instead.",
           "evidence": [
-            "美国性教育材料用 scrotum 作为正式名称",
-            "临床术语 scrotal swelling（阴囊肿胀）"
+            "US doctors and sex-ed materials use 'scrotum' for the pouch holding the testicles.",
+            "Casual speech tends to refer to the area with slang, which is informal or vulgar.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "scrotum",
+            "chinese": "阴囊",
+            "ipa": "/ˈskroʊtəm/",
+            "originalMeaning": "The pouch of skin below the penis that holds the testicles and keeps them slightly cooler than the rest of the body. Standard clinical term.",
+            "synonyms": [
+              "scrotal sac"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor checked for swelling in the scrotum after the injury.",
+              "The scrotum keeps the testes a few degrees cooler, which helps sperm production."
+            ],
+            "historicalEvolution": "From Latin 'scrotum', perhaps related to 'scortum', hide or skin, though this is uncertain. It entered English anatomical writing in the late 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskroʊ təm",
-          "fastIpa": "ˈskroʊtəm",
-          "notes": "重音在第一音节；scro- 读 /skroʊ/ 双元音，尾音节弱读 /təm/。"
+          "slowIpa": "/ˈskroʊ.təm/",
+          "fastIpa": "/ˈskroʊɾəm/",
+          "carefulSpeakerGuide": "Two syllables: SKROH-tum, stress on SKROH. The skr cluster is said with no vowel between the consonants. The second syllable is weak.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: SKROH-dum.",
+            "The k after s is unaspirated."
+          ],
+          "intonationAndChunking": "SKROH carries stress: SWELL-ing in the SKRO-tum↘. Adjective: SKRO-tal↘.",
+          "keyDifference": "Don't break up skr with a vowel ('suh-kuh-ro'); say it as one tight cluster."
         },
-        "usageNotes": "⚠️ 海报 IPA ['skroctam] 把 /oʊ/ 写成 oc、尾音节元音也错，已按美式 ˈskroʊtəm 重标。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scrotum",
+              "explanation": "Usually singular with 'the'. Plural 'scrotums' or technical 'scrota'. Adjective 'scrotal' ('scrotal ultrasound'). Prepositions: 'in the scrotum', 'swelling of the scrotum'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a male nurse at a school health fair explains a plastic male anatomical model to a small group of attentive teenage boys at a table; medium shot, bright gymnasium daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskroʊɾəm/"
       }
     },
     {
       "id": "16",
       "word": "clitoris",
       "chinese": "阴蒂",
-      "ipa": "ˈklɪtərəs",
+      "ipa": "/ˈklɪɾərəs/",
       "image": "vocab/reproductive-system/16.webp",
       "analysis": {
-        "sense": "A small, very sensitive part of the vulva at its front, important in sexual pleasure.",
-        "definition": "A small organ of erectile tissue at the front of the vulva with thousands of nerve endings; it is the main center of female sexual pleasure.",
-        "examples": [
-          "The clitoris is a sensitive part of the vulva, located at its front.",
-          "The clitoris contains thousands of nerve endings."
-        ],
-        "forms": [
-          "clitorises",
-          "clitorides"
-        ],
-        "wordFamily": [
-          {
-            "word": "clitoral",
-            "pos": "adjective",
-            "chinese": "阴蒂的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "vulva"
-        ],
-        "history": "源自希腊语 kleitoris，词源与 kleiein（关闭、隐藏）相关，指其位置隐蔽；近代解剖学定名后成为标准医学词沿用至今。",
-        "mnemonic": "clitoris 的标准读法是 KLIT-ər-əs：海报把首音节标成 kii 是错的——记住重音在第一音节、读短促的 /ɪ/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Clitoris' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式医学与性教育用词；口语里有缩略俚语说法，正式场合与就医时只用全称。"
-        },
+        "translation": "阴蒂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式标准读法为 ˈklɪtərəs，与海报的 kiiteris 标音完全不同。",
+          "explanation": "Yes — 'clitoris' is the standard American medical and educational term; Americans split on its stress, with both KLIT- and kli-TOR- heard.",
           "evidence": [
-            "美国性教育材料用 clitoris 作为正式名称",
-            "美式发音首音节为短音 /klɪ/，不是 /kiː/"
+            "US sex-education and medical sources use 'clitoris' as the neutral term.",
+            "Dictionaries list both stress patterns, first-syllable stress being more common in American speech.",
+            "Shared with British English; casual slang is informal or vulgar."
           ]
         },
+        "terms": [
+          {
+            "term": "clitoris",
+            "chinese": "阴蒂",
+            "ipa": "/ˈklɪtərɪs/",
+            "originalMeaning": "A small, highly sensitive organ of erectile tissue at the front of the vulva, the main center of female sexual pleasure. Standard clinical term.",
+            "synonyms": [
+              "clit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The anatomy textbook finally showed the full structure of the clitoris, most of which is internal.",
+              "Sex educators say most people were never taught where the clitoris actually is."
+            ],
+            "historicalEvolution": "From Modern Latin, from Greek 'kleitoris', of uncertain origin. It entered English anatomical writing in the early 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈklɪ tə rəs",
-          "fastIpa": "ˈklɪtərəs",
-          "notes": "重音在第一音节；cli- 读短 /klɪ/，后两音节弱化，尾音节带轻 r 音色彩。"
+          "slowIpa": "/ˈklɪ.tə.rɪs/",
+          "fastIpa": "/ˈklɪɾərəs/",
+          "carefulSpeakerGuide": "Three syllables: KLIT-uh-ris, stress on KLIT, which has a short i as in 'kit'. The kl cluster is tight. A second accepted pronunciation stresses the middle: klih-TOR-is.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: KLID-uh-rus.",
+            "The final vowel weakens to schwa."
+          ],
+          "intonationAndChunking": "KLIT carries stress as a single chunk: the KLIT-o-ris↘.",
+          "keyDifference": "Keep the first vowel short (KLIT, not 'kly'), and don't insert a vowel between k and l."
         },
-        "usageNotes": "⚠️ 海报 IPA ['kiiteris] 首音节严重失真，已按美式 ˈklɪtərəs 重标。clitoris 是 vulva 的一个部分，两者是局部与整体的关系，详见本主题 vulva 条。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "clitoris",
+              "explanation": "Usually singular with 'the'. Plural 'clitorises' (rare 'clitorides'). Adjective 'clitoral'. 'Clit' is an informal, sometimes vulgar, short form."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a sex-education instructor stands at the front of a college lecture hall pointing to a plastic anatomical pelvis model on a table while students take notes; wide shot, bright even classroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈklɪɾərəs/"
       }
     },
     {
       "id": "17",
       "word": "vulva",
       "chinese": "外阴",
-      "ipa": "ˈvʌlvə",
+      "ipa": "/ˈvʌlvə/",
       "image": "vocab/reproductive-system/17.webp",
       "analysis": {
-        "sense": "The outer, visible parts of the female genitals, including the labia and clitoris.",
-        "definition": "The external female genital organs as a whole — the labia, clitoris, and opening of the vagina — as distinct from the internal vagina.",
-        "examples": [
-          "The vulva is the outer part of the female genitals.",
-          "Itching of the vulva can have many simple causes."
-        ],
-        "forms": [
-          "vulvas",
-          "vulvae"
-        ],
-        "wordFamily": [
-          {
-            "word": "vulvar",
-            "pos": "adjective",
-            "chinese": "外阴的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "vagina"
-        ],
-        "history": "源自拉丁语 vulva（覆盖物、包裹），本义是包在外面的部分；解剖学用它统称女性外生殖器，与体内的 vagina 正好内外相对。",
-        "mnemonic": "vulva 是『外』阴：v 开头的这个词指外面看得见的整体，vagina 指里面的通道——靠『内外』分清这对词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Vulva' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "妇科标准术语；美国性教育特别强调它与 vagina 的区别，日常误用率很高。"
-        },
+        "translation": "外阴",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式元音为 /ʌ/，海报标成 a 是错误的。",
+          "explanation": "Yes — 'vulva' is the correct American medical term for the external female genitals, though many Americans wrongly say 'vagina' for this area.",
           "evidence": [
-            "美国性教育名句 the vulva is external, the vagina is internal",
-            "妇科术语 vulvar itching（外阴瘙痒）"
+            "US pediatricians and sex educators now teach 'vulva' as the correct word for the outside parts.",
+            "Correcting 'vagina' to 'vulva' is a common theme in American health writing.",
+            "Shared with British medical usage."
           ]
         },
+        "terms": [
+          {
+            "term": "vulva",
+            "chinese": "外阴",
+            "ipa": "/ˈvʌlvə/",
+            "originalMeaning": "The external female genitals as a whole, including the labia, the clitoris and the openings of the urethra and vagina, as distinct from the internal vagina.",
+            "synonyms": [
+              "external genitalia"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Pediatricians recommend teaching girls the word vulva along with vagina.",
+              "The dermatologist examined the itchy patch on her vulva and prescribed a cream."
+            ],
+            "historicalEvolution": "From Latin 'vulva' (also 'volva'), womb or covering. It entered English in late Middle English; its modern sense of the external genitals is now standard in medicine."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvʌl və",
-          "fastIpa": "ˈvʌlvə",
-          "notes": "重音在第一音节；vu- 读 /vʌ/ 短而干脆，别读成 /va/。"
+          "slowIpa": "/ˈvʌl.və/",
+          "fastIpa": "/ˈvʌlvə/",
+          "carefulSpeakerGuide": "Two syllables: VUL-vuh, stress on VUL. Both v's are voiced, with the lower lip touching the upper teeth. The l is dark, made with the back of the tongue raised.",
+          "fastSpeechFeatures": [
+            "The l before v is dark: VUHL-vuh.",
+            "The final vowel is a weak schwa."
+          ],
+          "intonationAndChunking": "VUL carries the stress: the VUL-va and the va-GI-na↘, with stress contrast in each word.",
+          "keyDifference": "Make both v sounds with lip and teeth; 'wul-wa' with w is the typical error."
         },
-        "usageNotes": "⚠️ 海报 IPA ['valva] 元音错误，已按美式 ˈvʌlvə 重标。本条与 vagina（见本主题）互注：vulva 指外部整体，vagina 指内部管腔，美国妇科问诊严格区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vulva",
+              "explanation": "Usually singular with 'the' or 'her'. Plural 'vulvas' (technical 'vulvae'). Adjective 'vulvar' ('vulvar pain'). In careful usage, 'vulva' (external) contrasts with 'vagina' (internal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a female pediatrician sits with a mother in a cheerful clinic office, both looking at an open children's anatomy picture book on the desk turned away from camera; medium shot, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvʌlvə/"
       }
     },
     {
       "id": "18",
       "word": "epididymis",
       "chinese": "附睾",
-      "ipa": "ˌɛpəˈdɪdəmɪs",
+      "ipa": "/ˌɛpəˈdɪdəməs/",
       "image": "vocab/reproductive-system/18.webp",
       "analysis": {
-        "sense": "The coiled tube behind each testis where sperm mature and are stored.",
-        "definition": "A tightly coiled duct on the back of the testis; sperm pass through it to mature and are stored there before traveling to the vas deferens.",
-        "examples": [
-          "Sperm mature and are stored in the epididymis.",
-          "Pain at the back of the testicle may come from the epididymis."
-        ],
-        "forms": [
-          "epididymides"
-        ],
-        "wordFamily": [
-          {
-            "word": "epididymal",
-            "pos": "adjective",
-            "chinese": "附睾的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自希腊语 epididymis：epi-（在……之上）加 didymoi（双生子，古时指睾丸），字面是『躺在睾丸上面的东西』——附睾正盘在睾丸后上方，名字就是位置说明。",
-        "mnemonic": "epi- 是『在上面』：趴在 testis 上面的那条盘曲小管就是 epididymis（附睾），精子在里面成熟。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Epididymis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "泌尿科专业术语，日常没有通俗替代词；其炎症名 epididymitis（附睾炎）是临床常见词。"
-        },
+        "translation": "附睾",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用专业术语；美式重音落在第三音节 -di- 上。",
+          "explanation": "Yes — 'epididymis' is the standard medical term in American English; laypeople mostly hear it in 'epididymitis'.",
           "evidence": [
-            "美国泌尿科常见诊断 epididymitis 源自本词",
-            "美式发音 ep-i-DID-ə-mis，重音在第三音节"
+            "US urologists use it when diagnosing testicular pain from 'epididymitis'.",
+            "There is no everyday synonym.",
+            "Shared with international medical terminology."
           ]
         },
+        "terms": [
+          {
+            "term": "epididymis",
+            "chinese": "附睾",
+            "ipa": "/ˌɛpəˈdɪdəmɪs/",
+            "originalMeaning": "A tightly coiled tube along the back of each testis where sperm mature and are stored before passing into the vas deferens. Technical term.",
+            "synonyms": [
+              "epididymal duct"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sperm take about two weeks to travel through the epididymis.",
+              "The ultrasound showed a small harmless cyst on the epididymis."
+            ],
+            "historicalEvolution": "From Greek 'epididymis', from 'epi-', upon, and 'didymos', twin, a word also used for the testicles. It entered English anatomical writing in the 1600s."
+          },
+          {
+            "term": "epididymitis",
+            "chinese": "附睾炎",
+            "ipa": "/ˌɛpəˌdɪdəˈmaɪtɪs/",
+            "originalMeaning": "Inflammation of the epididymis, usually from an infection, causing pain and swelling in the scrotum.",
+            "synonyms": [
+              "epididymal inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He thought he'd pulled a muscle, but it turned out to be epididymitis.",
+              "Epididymitis is usually treated with antibiotics and rest."
+            ],
+            "historicalEvolution": "Formed from 'epididymis' plus '-itis', inflammation; recorded from the early 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɛ pə ˈdɪ də mɪs",
-          "fastIpa": "ˌɛpəˈdɪdəmɪs",
-          "notes": "五音节，主重音在第三音节；首两节轻读，别把每个音节都读满。"
+          "slowIpa": "/ˌɛ.pə.ˈdɪ.də.mɪs/",
+          "fastIpa": "/ˌɛpəˈdɪdəməs/",
+          "carefulSpeakerGuide": "Five syllables: ep-uh-DID-uh-mis, main stress on DID, secondary on EP. The unstressed vowels are schwas.",
+          "fastSpeechFeatures": [
+            "Unstressed vowels reduce: ep-uh-DID-uh-mus.",
+            "In 'epididymitis', the stress moves to MY: ep-uh-did-uh-MY-tis, with a flap: -MY-dis."
+          ],
+          "intonationAndChunking": "Peak on DID: the ep-i-DID-y-mis↘. For the inflammation: ep-i-did-y-MY-tis↘.",
+          "keyDifference": "Stress DID and keep the other vowels weak; don't give every syllable equal weight."
         },
-        "usageNotes": "⚠️ 海报 IPA [,epɪ'didemis] 元音多处不准，已按美式 ˌɛpəˈdɪdəmɪs 重标。"
+        "grammar": {
+          "structure": "Countable noun with an irregular plural",
+          "points": [
+            {
+              "label": "Irregular plural noun",
+              "excerpt": "epididymis",
+              "explanation": "Plural 'epididymides' (ep-uh-DID-uh-mih-deez), from Greek; 'epididymises' is rare. Usually with 'the'. Adjective 'epididymal'. Related condition: 'epididymitis'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a medical student in a white coat studies a detailed plastic anatomical model of the male reproductive system on a lab bench, notebook open beside it; medium close-up, bright overhead lab light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɛpəˈdɪdəməs/"
       }
     },
     {
       "id": "19",
       "word": "ovulation",
       "chinese": "排卵",
-      "ipa": "ˌɑvjuˈleɪʃən",
+      "ipa": "/ˌɑvjəˈleɪʃn̩/",
       "image": "vocab/reproductive-system/19.webp",
       "analysis": {
-        "sense": "The release of a mature egg from an ovary, usually around the middle of the menstrual cycle, when pregnancy is most likely.",
-        "definition": "The point in the cycle when an egg leaves the ovary and enters the fallopian tube; the days around ovulation are the fertile window.",
-        "examples": [
-          "Ovulation usually happens about 14 days before the next period.",
-          "She tracks ovulation with test strips."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ovulate",
-            "pos": "verb",
-            "chinese": "排卵"
-          },
-          {
-            "word": "ovulatory",
-            "pos": "adjective",
-            "chinese": "排卵的"
-          }
-        ],
-        "synonyms": [
-          "egg release"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ovary"
-        ],
-        "history": "源自拉丁语 ovum（卵）加动词后缀，字面是『放出卵』的过程；ovulation kit / ovulation test（排卵试纸）是美国药店的常见商品名，词根 ov- 贯穿 ovary、ovum、ovulate 一整族。",
-        "mnemonic": "ov- 家族一起记：ovary（卵巢）里放出 ovum（卵），这个动作叫 ovulation（排卵）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Ovulation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与备孕日常的交叉词；备孕人群口语高频（track ovulation），医学写作也用同一词。"
-        },
+        "translation": "排卵",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式首音节读 /ɑ/，海报的 ovju 拼读后半段失真。",
+          "explanation": "Yes — 'ovulation' is the standard American term in medicine and in everyday talk about periods and fertility.",
           "evidence": [
-            "美国备孕应用的核心功能就是 ovulation tracking",
-            "固定说法 ovulation test（排卵试纸）"
+            "US drugstores sell 'ovulation tests' or 'ovulation predictor kits'.",
+            "Period-tracking apps label the 'fertile window' around ovulation.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "ovulation",
+            "chinese": "排卵",
+            "ipa": "/ˌɑvjəˈleɪʃən/",
+            "originalMeaning": "The release of a mature egg from an ovary, usually around the middle of the menstrual cycle; the days around it are when pregnancy is most likely.",
+            "synonyms": [
+              "egg release"
+            ],
+            "antonyms": [
+              "anovulation"
+            ],
+            "examples": [
+              "Ovulation usually happens about two weeks before your next period.",
+              "Some women feel a twinge on one side during ovulation."
+            ],
+            "historicalEvolution": "From Modern Latin 'ovulum', little egg, plus '-ation'. The term appeared in English medical writing in the mid-1800s, along with the verb 'ovulate'."
+          },
+          {
+            "term": "ovulation test",
+            "chinese": "排卵试纸；排卵测试",
+            "ipa": "/ˌɑvjəˈleɪʃən ˌtɛst/",
+            "originalMeaning": "A home urine test that detects the hormone surge (LH) that comes a day or two before ovulation.",
+            "synonyms": [
+              "ovulation predictor kit",
+              "OPK"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She started using ovulation tests when they began trying for a baby.",
+              "You can buy a box of ovulation tests at any drugstore."
+            ],
+            "historicalEvolution": "Home kits reached US drugstores in the 1980s, and the name became everyday vocabulary for people trying to conceive."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɑ vju ˈleɪ ʃən",
-          "fastIpa": "ˌɑvjuˈleɪʃən",
-          "notes": "主重音在 -la- 一节；首音节美式读 /ɑ/，别按英式读成圆唇 /ɒ/。"
+          "slowIpa": "/ˌɑv.jə.ˈleɪ.ʃən/",
+          "fastIpa": "/ˌɑvjəˈleɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: ahv-yuh-LAY-shun, main stress on LAY, secondary on AHV. The first vowel is the open ah of 'father', not oh. A y glide links v to the second syllable.",
+          "fastSpeechFeatures": [
+            "-tion becomes a syllabic n: -LAY-shn.",
+            "The second syllable reduces to yuh."
+          ],
+          "intonationAndChunking": "LAY is the peak: a-ROUND ov-u-LAY-tion↘. The verb shifts stress: AHV-yuh-late↘.",
+          "keyDifference": "Start with ah, not oh: AHV-yuh-LAY-shun. 'OH-vu-lay-shun' is a common learner error."
         },
-        "usageNotes": "⚠️ 海报 IPA [,ovju'lecjān] 后半段失真，已按美式 ˌɑvjəˈleɪʃən 重标。ovulation（排卵）在周期中段，menstruation（月经）在周期开头，勿混。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ovulation",
+              "explanation": "Usually no article: 'during ovulation', 'track ovulation', 'before ovulation'. Verb 'ovulate' ('she ovulated late this month'); adjective 'ovulatory'. As a modifier: 'ovulation test', 'ovulation pain'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman sits on her bed holding her phone, looking at a calendar app, a wall calendar and a mug of tea beside her; medium shot, soft morning light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɑvjəˈleɪʃn̩/"
       }
     },
     {
       "id": "20",
       "word": "gestation",
       "chinese": "妊娠",
-      "ipa": "dʒɛˈsteɪʃən",
+      "ipa": "/dʒɛˈsteɪʃn̩/",
       "image": "vocab/reproductive-system/20.webp",
       "analysis": {
-        "sense": "The period of carrying a baby in the uterus, from conception to birth; pregnancy.",
-        "definition": "The process and length of time a fetus develops inside the uterus; in humans it lasts about forty weeks and is counted as gestational age.",
-        "examples": [
-          "The gestation period for humans is about forty weeks.",
-          "Diabetes that starts during gestation is called gestational diabetes."
-        ],
-        "forms": [
-          "gestations"
-        ],
-        "wordFamily": [
-          {
-            "word": "gestational",
-            "pos": "adjective",
-            "chinese": "妊娠的"
-          },
-          {
-            "word": "gestate",
-            "pos": "verb",
-            "chinese": "孕育；妊娠"
-          }
-        ],
-        "synonyms": [
-          "pregnancy"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 gestare（携带、怀抱），来自 gerere（携带、做），字面是『怀着、带着』——gestation 就是怀着宝宝的那段时期，与 gesture（手势）同根。",
-        "mnemonic": "gestation 是『怀着』的过程词：gest- 是携带，妈妈『带着』宝宝的整段时间，就是妊娠期。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the reproductive system showing the English word 'Gestation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "日常美国人说 pregnancy，gestation 多见于医学、产科记录与书面语境，如 gestational age（胎龄）。"
-        },
+        "translation": "妊娠；孕期",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用书面医学词；美式首音节读 /dʒɛ/，海报标成 dje 是失真。",
+          "explanation": "Yes — 'gestation' is standard American medical and scientific English; in conversation Americans just say 'pregnancy' or count weeks.",
           "evidence": [
-            "美国产科核心术语 gestational age（胎龄）",
-            "固定词 gestational diabetes（妊娠糖尿病）"
+            "US doctors write 'weeks of gestation' or 'gestational age' and talk about 'gestational diabetes'.",
+            "In daily speech people say 'She's 30 weeks pregnant', not '30 weeks of gestation'.",
+            "Used the same way in British English, and also for animals ('an elephant's gestation')."
           ]
         },
+        "terms": [
+          {
+            "term": "gestation",
+            "chinese": "妊娠；孕期",
+            "ipa": "/dʒɛˈsteɪʃən/",
+            "originalMeaning": "The process, and the period of time, of carrying a developing baby in the uterus from conception to birth; about 40 weeks in humans. Formal or technical; figuratively, the slow development of an idea.",
+            "synonyms": [
+              "pregnancy",
+              "gestation period"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Babies born before 37 weeks of gestation are considered premature.",
+              "The novel had a long gestation; she worked on it for ten years."
+            ],
+            "historicalEvolution": "From Latin 'gestatio', a carrying, from 'gestare', to carry. In English from the 1500s for being carried about; the sense of carrying young in the womb followed in the 1600s."
+          },
+          {
+            "term": "gestational age",
+            "chinese": "孕周；胎龄",
+            "ipa": "/dʒɛˈsteɪʃənəl ˈeɪdʒ/",
+            "originalMeaning": "How far along a pregnancy is, counted in weeks from the first day of the last menstrual period.",
+            "synonyms": [
+              "weeks pregnant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ultrasound confirmed a gestational age of eleven weeks.",
+              "The baby was small for his gestational age, so they monitored him closely."
+            ],
+            "historicalEvolution": "A clinical compound standardized in 20th-century obstetrics as ultrasound dating spread."
+          },
+          {
+            "term": "gestation period",
+            "chinese": "妊娠期",
+            "ipa": "/dʒɛˈsteɪʃən ˌpɪriəd/",
+            "originalMeaning": "The typical length of pregnancy in a species; used most often for animals.",
+            "synonyms": [
+              "term"
+            ],
+            "antonyms": [],
+            "examples": [
+              "An elephant's gestation period is almost two years.",
+              "Cats have a gestation period of about nine weeks."
+            ],
+            "historicalEvolution": "Common in natural history writing from the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dʒɛ ˈsteɪ ʃən",
-          "fastIpa": "dʒɛˈsteɪʃən",
-          "notes": "重音在第二音节；首音节读 /dʒɛ/ 一带而过，不要读成『杰』的拖长音。"
+          "slowIpa": "/dʒɛ.ˈsteɪ.ʃən/",
+          "fastIpa": "/dʒɛˈsteɪʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: jeh-STAY-shun, stress on STAY. Start with the j of 'jam', not a hard g. The t after s is unaspirated.",
+          "fastSpeechFeatures": [
+            "-tion becomes a syllabic n: jeh-STAY-shn.",
+            "The first vowel may reduce: juh-STAY-shn."
+          ],
+          "intonationAndChunking": "STAY is the peak: thir-ty-SEV-en weeks of ges-TAY-tion↘. In 'gestational age': jeh-STAY-shun-ul AGE↘.",
+          "keyDifference": "Use a soft j sound at the start, never a hard g: jeh-STAY-shun."
         },
-        "usageNotes": "⚠️ 海报 IPA [dje'stehān] 首尾音节均失真，已按美式 dʒɛˈsteɪʃən 重标。gestation 与 pregnancy 同义，但 gestation 更书面，常指『时期与过程』本身。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for a specific period)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "gestation",
+              "explanation": "Often with 'of' and a number: '28 weeks of gestation', 'at 32 weeks' gestation'. Countable when naming a length: 'a long gestation'. Adjective 'gestational' ('gestational diabetes'); verb 'gestate' is formal or technical."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a heavily pregnant woman sits on a sofa with her hands on her belly while her partner kneels beside her assembling a crib in a nursery; medium-wide shot, warm late-afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒɛˈsteɪʃn̩/"
       }
     }
   ]

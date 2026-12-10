@@ -12,1193 +12,1706 @@
       "id": "01",
       "word": "vector",
       "chinese": "传播媒介；载体",
-      "ipa": "ˈvɛktɚ",
+      "ipa": "/ˈvɛktɚ/",
       "image": "vocab/bacteria-viruses/01.webp",
       "analysis": {
-        "sense": "An organism such as a mosquito or tick that carries a pathogen from one host to another; also anything that delivers something into a system, such as a gene-carrying virus.",
-        "definition": "In disease biology, a living carrier — usually a biting insect — that transmits a pathogen between hosts; in labs, a vehicle used to deliver DNA into cells.",
-        "examples": [
-          "Mosquitoes are the main vector for malaria in the region.",
-          "Scientists used a harmless virus as a vector to deliver the gene into the cells."
-        ],
-        "forms": [
-          "vectors"
-        ],
-        "wordFamily": [
-          {
-            "word": "vector-borne",
-            "pos": "adjective",
-            "chinese": "病媒传播的"
-          },
-          {
-            "word": "vector",
-            "pos": "verb",
-            "chinese": "引导；定向"
-          }
-        ],
-        "synonyms": [
-          "carrier",
-          "transmitter"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "carrier"
-        ],
-        "history": "源自拉丁语 vector（搬运者、携带者），来自 vehere（运送、携带）；本义就是『运东西的人』——蚊子把病原体『运』到下一个人身上，它就是 vector。",
-        "mnemonic": "vector 里有『运』的心：蚊子像一辆小货车，把病原体运来运去，它就是传播媒介。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Vector' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与生物学专业词，日常新闻报道传染病时也常出现；日常口语里普通人更常直接说 mosquitoes spread it。"
-        },
+        "translation": "传播媒介；病媒",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国疾控中心（CDC）谈虫媒传染病时 vector 是标准术语。",
+          "explanation": "Yes — 'vector' is the standard American term in public health for an animal, usually an insect, that carries disease; it is technical but common in news about mosquitoes and ticks.",
           "evidence": [
-            "美国 CDC 官网高频说法 vector-borne diseases（病媒传播疾病）",
-            "美国疫情新闻里常说 mosquitoes are the vector"
+            "The CDC and US news coverage use 'vector-borne diseases' for illnesses like Lyme disease, West Nile and dengue.",
+            "In casual speech Americans more often say 'carrier' or name the insect: 'mosquitoes spread it'.",
+            "The same word means a math or physics quantity with direction and, in labs, a DNA carrier; context makes the sense clear."
           ]
         },
+        "terms": [
+          {
+            "term": "vector",
+            "chinese": "传播媒介；病媒",
+            "ipa": "/ˈvɛktɚ/",
+            "originalMeaning": "An organism, typically a biting insect or tick, that carries a pathogen from one host to another without usually being harmed by it.",
+            "synonyms": [
+              "carrier",
+              "transmitter"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Deer ticks are the main vector of Lyme disease in the Northeast.",
+              "The county sprays the marshes because the mosquitoes there are a vector for West Nile virus."
+            ],
+            "historicalEvolution": "From Latin 'vector', carrier or rider, from 'vehere', to carry. It was used in astronomy and mathematics from the 1700s and 1800s; the sense of a disease-carrying organism appeared around 1910 as insect transmission of malaria and yellow fever was understood."
+          },
+          {
+            "term": "vector-borne disease",
+            "chinese": "媒介传播疾病；虫媒病",
+            "ipa": "/ˈvɛktɚ ˌbɔrn dɪˈziz/",
+            "originalMeaning": "An illness passed to people or animals through the bite of an infected vector such as a mosquito, tick or flea, for example malaria, Lyme disease or Zika.",
+            "synonyms": [
+              "insect-borne disease",
+              "mosquito-borne illness",
+              "tick-borne illness"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Warmer winters are letting vector-borne diseases spread farther north.",
+              "The state health department tracks every vector-borne disease reported each summer."
+            ],
+            "historicalEvolution": "Formed on the model of 'waterborne' and 'airborne'; the phrase became standard in public-health writing in the late 20th century."
+          },
+          {
+            "term": "disease vector",
+            "chinese": "疾病传播媒介",
+            "ipa": "/dɪˈziz ˌvɛktɚ/",
+            "originalMeaning": "Any living carrier that spreads a disease between hosts; the general label for mosquitoes, ticks, fleas and similar animals in this role.",
+            "synonyms": [
+              "carrier",
+              "vector"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Rats were once blamed for the plague, but their fleas were the real disease vector.",
+              "The documentary called the mosquito the deadliest disease vector on Earth."
+            ],
+            "historicalEvolution": "A descriptive combination in use since the early 20th century in tropical medicine."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɛk tɚ",
-          "fastIpa": "ˈvɛktɚ",
-          "notes": "重音在第一音节；词尾 -tor 美式读儿化 /tɚ/，别读成『塔』。"
+          "slowIpa": "/ˈvɛk.tɚ/",
+          "fastIpa": "/ˈvɛktɚ/",
+          "carefulSpeakerGuide": "Two syllables: VEK-ter, stress on the first. Start with v, teeth on the lower lip, not w. End in the American r-colored schwa /ɚ/, not 'tah'.",
+          "fastSpeechFeatures": [
+            "The k and t form a tight cluster with no vowel between them.",
+            "In 'vector-borne' the two r-colored syllables run together: VEK-ter-born."
+          ],
+          "intonationAndChunking": "Ticks are a VEC-tor↘ / for LYME disease↘; in the compound, stress VEC: VEC-tor-borne di-SEASE.",
+          "keyDifference": "Use v, not w, and finish with r-colored /ɚ/; 'wek-tuh' is the typical error."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『载体』，在传染病语境里 vector 首先指蚊子、蜱虫这类『传播媒介』，本卡已订正为『传播媒介；载体』。基因工程里它才是实验室用的『载体』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vector",
+              "explanation": "Plural 'vectors'. Common patterns: 'a vector for/of [disease]', 'act as a vector'. Adjective: 'vector-borne'. Related: 'vector control' (efforts to reduce mosquitoes and ticks). Do not confuse with 'virus': the vector carries the pathogen; it is not the pathogen."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: macro photo of a mosquito resting on a person's forearm in a backyard at dusk, its body visible against the skin, a blurred garden behind; close-up, soft golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɛktɚ/"
       }
     },
     {
       "id": "02",
       "word": "bacteria",
       "chinese": "细菌（复数）",
-      "ipa": "bækˈtɪriə",
+      "ipa": "/bækˈtɪriə/",
       "image": "vocab/bacteria-viruses/02.webp",
       "analysis": {
-        "sense": "Tiny single-celled living organisms, found almost everywhere; some are harmless or helpful, and some cause disease. This is the plural form.",
-        "definition": "Microscopic single-celled organisms that can live in soil, water, and the human body; a few kinds cause infections, while most are harmless or even helpful.",
-        "examples": [
-          "Good bacteria in your gut help you digest food.",
-          "The doctor said bacteria were growing in the wound, so she prescribed antibiotics."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "bacterium",
-            "pos": "noun",
-            "chinese": "细菌（单数）"
-          },
-          {
-            "word": "bacterial",
-            "pos": "adjective",
-            "chinese": "细菌的；细菌性的"
-          }
-        ],
-        "synonyms": [
-          "microbes",
-          "germs"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "virus"
-        ],
-        "history": "源自希腊语 bakterion（小棍子），因为最早在显微镜下看到的细菌多呈杆状；bacteria 本是复数形式，单数是 bacterium，19 世纪才随微生物学进入日常英语。",
-        "mnemonic": "bacteria 是一群『小棍子』（杆菌的杆）：记住它是复数，一群细菌才叫 bacteria。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Bacteria' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，健康科普里最高频的微生物词之一；口语里美国人也常笼统说 germs。"
-        },
+        "translation": "细菌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国健康科普与新闻里 bacteria 是标准说法。",
+          "explanation": "Yes — 'bacteria' is the everyday American word for these microbes; in casual speech it is often treated as a mass noun, though careful writing keeps it plural.",
           "evidence": [
-            "美国媒体健康报道的常词 harmful bacteria",
-            "美式发音中 -teria 读 /ˈtɪriə/，带清晰的 r 音"
+            "Americans say 'bacteria are' in careful writing, but 'this bacteria is' is common in speech and widely criticized by editors.",
+            "In everyday talk 'germs' covers bacteria and viruses together.",
+            "Advertising uses phrases like 'kills 99.9% of bacteria' and 'good bacteria' for probiotics.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "bacteria",
+            "chinese": "细菌",
+            "ipa": "/bækˈtɪriə/",
+            "originalMeaning": "Microscopic single-celled organisms without a nucleus, found almost everywhere; some cause disease, but most are harmless or helpful. Plural of 'bacterium'.",
+            "synonyms": [
+              "germs",
+              "microbes",
+              "microorganisms"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wash the cutting board after you cut raw chicken so the bacteria don't spread.",
+              "Yogurt contains live bacteria that help with digestion."
+            ],
+            "historicalEvolution": "From New Latin, plural of 'bacterium', from Greek 'baktērion', little staff or rod, because the first ones studied were rod-shaped. Christian Ehrenberg used the name in 1838; it entered general English in the late 1800s with germ theory."
+          },
+          {
+            "term": "good bacteria",
+            "chinese": "有益菌",
+            "ipa": "/ˈɡʊd bækˈtɪriə/",
+            "originalMeaning": "Bacteria that benefit the body, especially those living in the gut; a popular, informal phrase in health writing and food advertising.",
+            "synonyms": [
+              "beneficial bacteria",
+              "probiotics",
+              "gut flora"
+            ],
+            "antonyms": [
+              "harmful bacteria",
+              "bad bacteria"
+            ],
+            "examples": [
+              "Antibiotics can wipe out the good bacteria in your gut along with the bad.",
+              "The label says this kombucha is full of good bacteria."
+            ],
+            "historicalEvolution": "A plain phrase that spread in American marketing and health media from the 1990s with the popularity of probiotics."
+          },
+          {
+            "term": "strain of bacteria",
+            "chinese": "菌株",
+            "ipa": "/ˈstreɪn əv bækˈtɪriə/",
+            "originalMeaning": "A genetic variant or subtype of a bacterial species, such as a particular strain of E. coli; used in news about outbreaks and resistance.",
+            "synonyms": [
+              "bacterial strain",
+              "variant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Health officials traced the outbreak to a strain of bacteria found in lettuce.",
+              "This strain of bacteria doesn't respond to the usual antibiotics."
+            ],
+            "historicalEvolution": "'Strain' in the sense of a line of descent dates from Old English 'strēon', offspring; its use for microbial lines dates from the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bæk ˈtɪ ri ə",
-          "fastIpa": "bækˈtɪriə",
-          "notes": "重音在第二音节；开头的 bac 读 /bæk/，别读成『巴克特』一字一顿。"
+          "slowIpa": "/bæk.ˈtɪr.i.ə/",
+          "fastIpa": "/bækˈtɪriə/",
+          "carefulSpeakerGuide": "Four syllables: back-TEER-ee-uh, stress on TEER. The first vowel is /æ/ as in 'cat'. The r is fully American, and the ending is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The k and t form one cluster: bak-TEER.",
+            "The final -ia is often said as two quick syllables, -ee-uh, almost run together: -yuh."
+          ],
+          "intonationAndChunking": "Wash your HANDS↘ / to KILL the bac-TE-ri-a↘.",
+          "keyDifference": "Stress TEER, not BACK; and keep the r in TEER clearly rhotic."
         },
-        "usageNotes": "⚠️ bacteria 是复数：一个细菌是 a bacterium，一群才是 bacteria。口语里说『一种细菌』要用 a type of bacteria，别说 a bacteria。海报上 bacteria 与 bacterium 两条 gloss 同为『细菌』，靠单复数区分。"
+        "grammar": {
+          "structure": "Plural noun (singular: bacterium)",
+          "points": [
+            {
+              "label": "Plural noun",
+              "excerpt": "bacteria",
+              "explanation": "Formally plural: 'bacteria are', 'these bacteria'. Singular is 'bacterium', though Americans in speech often say 'a type of bacteria' instead. Treating it as singular ('this bacteria is') is common but marked as an error in careful writing. Adjective: 'bacterial' ('bacterial infection')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up in a microbiology lab, a scientist in purple gloves holds up an agar plate dotted with cream and yellow bacterial colonies against a window; shallow depth of field, cool daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bækˈtɪriə/"
       }
     },
     {
       "id": "03",
       "word": "virus",
       "chinese": "病毒",
-      "ipa": "ˈvaɪrəs",
+      "ipa": "/ˈvaɪrəs/",
       "image": "vocab/bacteria-viruses/03.webp",
       "analysis": {
+        "translation": "病毒",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'virus' is the everyday American word for these infectious agents and for illnesses they cause; Americans say 'I have a virus' or 'a stomach bug'.",
           "evidence": [
-            "美国新闻里的 respiratory virus",
-            "网络说法 go viral（爆火）源自病毒传播的比喻"
-          ],
-          "explanation": "美英通用；形容词 viral 在美国网络语境里还有『爆火』义（go viral），与医学义靠语境区分。",
-          "status": "shared"
+            "Doctors tell patients 'It's just a virus' to explain that antibiotics won't help.",
+            "'There's a virus going around' is a very common American expression in offices and schools.",
+            "The computer sense ('computer virus') is equally common in everyday speech."
+          ]
         },
-        "antonyms": [
-          "bacteria (different kind of germ)"
-        ],
-        "confusables": [
-          "bacteria"
-        ],
-        "definition": "A microscopic particle of genetic material in a protein coat that infects living cells and copies itself, causing disease; by extension, a harmful computer program that spreads the same way.",
-        "examples": [
-          "Colds are caused by viruses, so antibiotics won't help.",
-          "The virus spread quickly through the whole office."
-        ],
-        "forms": [
-          "viruses"
-        ],
-        "history": "直接来自拉丁语 virus，本义是『毒液、黏液』；19 世纪末科学家发现比细菌还小的致病因子时借用了这个老词——先有『毒』的画面，后有显微镜下的实体。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Virus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "virus 在拉丁语里就是『毒液』：一滴看不见的毒，钻进细胞里复制自己。",
-        "pronunciation": {
-          "fastIpa": "ˈvaɪrəs",
-          "notes": "重音在第一音节；末尾 -rus 读 /rəs/ 弱化，别按海报的 ['vaɪras] 读成 a。",
-          "slowIpa": "ˈvaɪ rəs"
-        },
-        "register": {
-          "explanation": "口语与科普都通用；日常说『染上病毒』美国人还会说 pick up a virus / a stomach virus。",
-          "level": "中性"
-        },
-        "sense": "A tiny infectious agent that can only multiply inside living cells and causes illnesses from the common cold to the flu; also, malicious computer software.",
-        "synonyms": [
-          "pathogen (broader term)",
-          "bug (informal)"
-        ],
-        "usageNotes": "virus 不是活细胞，不能用抗生素治：抗生素对付的是 bacteria（细菌），病毒感染靠免疫系统和抗病毒药——这是美国医生最常向病人解释的一句。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "病毒的；病毒性的；（网络）爆火的",
-            "pos": "adjective",
-            "word": "viral"
+            "term": "virus",
+            "chinese": "病毒",
+            "ipa": "/ˈvaɪrəs/",
+            "originalMeaning": "A microscopic infectious agent made of genetic material inside a protein coat, able to multiply only inside living cells; also, informally, an illness caused by one.",
+            "synonyms": [
+              "germ",
+              "bug",
+              "pathogen"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor said it was a virus and would clear up on its own in a week.",
+              "Scientists are still studying how the virus jumped from bats to humans."
+            ],
+            "historicalEvolution": "From Latin 'virus', poison or slimy liquid. In English it meant venom or a poisonous agent from the late 1300s; the modern sense of a particle smaller than bacteria dates from the 1890s, after work on tobacco mosaic disease."
           },
           {
-            "chinese": "抗病毒药",
-            "pos": "noun",
-            "word": "antiviral"
+            "term": "stomach virus",
+            "chinese": "肠胃病毒；病毒性肠胃炎",
+            "ipa": "/ˈstʌmək ˌvaɪrəs/",
+            "originalMeaning": "An informal American term for viral gastroenteritis, a short illness with vomiting and diarrhea; also called a 'stomach bug'.",
+            "synonyms": [
+              "stomach bug",
+              "stomach flu",
+              "gastroenteritis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Half of the second grade was out this week with a stomach virus.",
+              "I caught a stomach virus on the cruise and spent two days in my cabin."
+            ],
+            "historicalEvolution": "A plain everyday compound; 'stomach flu' is also common in American speech, though it has nothing to do with influenza."
+          },
+          {
+            "term": "going around",
+            "chinese": "（病）在流行",
+            "ipa": "/ˈɡoʊɪŋ əˈraʊnd/",
+            "originalMeaning": "Spreading among people in a community at the moment; used of colds, flu and viruses in everyday speech.",
+            "synonyms": [
+              "circulating",
+              "spreading"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a nasty virus going around the office, so I'm working from home.",
+              "My pediatrician said strep is going around the school."
+            ],
+            "historicalEvolution": "A sense of the phrasal verb 'go around', to circulate, used of rumors and illnesses since at least the 1800s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈvaɪ.rəs/",
+          "fastIpa": "/ˈvaɪrəs/",
+          "carefulSpeakerGuide": "Two syllables: VY-rus, stress on the first. Begin with v, teeth on the lower lip, not w. The first vowel is 'eye' /aɪ/, not 'ee'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a schwa: -rus /rəs/.",
+            "In 'stomach virus' stress falls on STOM: STOM-ach vi-rus."
+          ],
+          "intonationAndChunking": "There's a VI-rus / going a-ROUND↘ — stress VI, then ROUND.",
+          "keyDifference": "Say /ˈvaɪrəs/ with a real v and the 'eye' vowel; 'wee-rus' or 'way-rus' is the usual error."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "virus",
+              "explanation": "Plural 'viruses' (never 'virii' or 'viri'). Countable: 'a virus', 'the flu virus'. Adjective: 'viral'. Patterns: 'catch a virus', 'have a virus', 'be infected with a virus'. Note antibiotics treat bacteria, not viruses."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home office, a woman wrapped in a blanket on the couch blows her nose next to a box of tissues, a thermometer and a mug of tea on the coffee table; medium shot, soft gray daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvaɪrəs/"
       }
     },
     {
       "id": "04",
       "word": "microbe",
       "chinese": "微生物",
-      "ipa": "ˈmaɪkroʊb",
+      "ipa": "/ˈmaɪkroʊb/",
       "image": "vocab/bacteria-viruses/04.webp",
       "analysis": {
-        "sense": "A microscopic living thing — a bacterium, virus, fungus, or similar organism too small to see without a microscope.",
-        "definition": "A general word for any tiny organism you need a microscope to see, including bacteria and many fungi; microbes live everywhere, including inside the human body.",
-        "examples": [
-          "Most microbes in your body are harmless or even helpful.",
-          "Scientists found microbes living deep under the ocean floor."
-        ],
-        "forms": [
-          "microbes"
-        ],
-        "wordFamily": [
-          {
-            "word": "microbial",
-            "pos": "adjective",
-            "chinese": "微生物的"
-          },
-          {
-            "word": "microorganism",
-            "pos": "noun",
-            "chinese": "微生物（正式说法）"
-          }
-        ],
-        "synonyms": [
-          "microorganism",
-          "germ"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "bacteria"
-        ],
-        "history": "由希腊语 mikros（小的）加 bios（生命）构成，字面是『微小的生命』；19 世纪微生物学兴起时造出这个词，统称显微镜下才看得见的生物。",
-        "mnemonic": "microbe = micro（微小）+ be（生命）：显微镜下才看得见的小生命，就是微生物。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Microbe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "科普与新闻里常用，语气比 germ 中性、比 microorganism 口语化；日常聊天里美国人更常说 germs。"
-        },
+        "translation": "微生物",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国科普写作里 gut microbes（肠道微生物）是高频搭配。",
+          "explanation": "Yes — 'microbe' is natural American English, a bit more scientific than 'germ' but common in journalism and popular science, especially about the gut.",
           "evidence": [
-            "美国健康科普常写 gut microbes",
-            "microbe 是美国中学科学课的标准词"
+            "Popular science and US news often use 'microbe' and 'gut microbes' in stories about the microbiome.",
+            "In casual speech Americans say 'germs' for microbes that make you sick.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "microbe",
+            "chinese": "微生物",
+            "ipa": "/ˈmaɪˌkroʊb/",
+            "originalMeaning": "Any living organism too small to see without a microscope, such as a bacterium, archaeon, fungus or protozoan; viruses are often included in casual use.",
+            "synonyms": [
+              "microorganism",
+              "germ",
+              "bug"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Trillions of microbes live in your intestines.",
+              "Scientists found microbes surviving in the ice deep below Antarctica."
+            ],
+            "historicalEvolution": "From French 'microbe', coined in 1878 by Charles-Emmanuel Sédillot from Greek 'mikros' (small) + 'bios' (life). It entered English in the same period with the rise of germ theory."
+          },
+          {
+            "term": "gut microbes",
+            "chinese": "肠道微生物",
+            "ipa": "/ˈɡʌt ˈmaɪˌkroʊbz/",
+            "originalMeaning": "The bacteria and other microorganisms living in the digestive tract, together called the gut microbiome; a common phrase in American health news.",
+            "synonyms": [
+              "gut bacteria",
+              "gut flora",
+              "microbiome"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Eating more fiber feeds the gut microbes that help digestion.",
+              "Researchers are studying whether gut microbes affect mood."
+            ],
+            "historicalEvolution": "A modern combination of the informal 'gut' with 'microbes', widespread since microbiome research expanded in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "maɪ kroʊb",
-          "fastIpa": "ˈmaɪkroʊb",
-          "notes": "两音节，重音在第一音节；micro- 读 /maɪkroʊ/，和 microscope 的开头一样。"
+          "slowIpa": "/ˈmaɪ.ˌkroʊb/",
+          "fastIpa": "/ˈmaɪkroʊb/",
+          "carefulSpeakerGuide": "Two syllables: MY-krobe, stress on MY. The second vowel is a full long o /oʊ/, and the word ends in a voiced b.",
+          "fastSpeechFeatures": [
+            "The final b is often unreleased before a consonant: 'microbe count'.",
+            "In the plural, -bz is voiced: MY-krobez."
+          ],
+          "intonationAndChunking": "TRIL-lions of MI-crobes↘ / live in your GUT↘.",
+          "keyDifference": "Keep the final b and make the plural /bz/, not /ps/; Chinese speakers often drop or devoice it."
         },
-        "usageNotes": "microbe 是总称：bacteria（细菌）是 microbe 的一种。海报标音把 -crobe 写成带 /aʊ/ 的音，本卡按美式 ˈmaɪkroʊb 重标。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "microbe",
+              "explanation": "Plural 'microbes'. Adjective: 'microbial' ('microbial life'). Related: 'microbiology', 'microbiome'. More casual synonyms: 'germ' (harmful) and 'bug'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a scientist in a lab looks through a microscope while the monitor beside her shows magnified rod-shaped and round microorganisms; medium shot, cool blue lab light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmaɪkroʊb/"
       }
     },
     {
       "id": "05",
       "word": "pathogen",
       "chinese": "病原体",
-      "ipa": "ˈpæθədʒən",
+      "ipa": "/ˈpæθədʒən/",
       "image": "vocab/bacteria-viruses/05.webp",
       "analysis": {
-        "sense": "Any microorganism — a bacterium, virus, or fungus — that can cause disease in a person, animal, or plant.",
-        "definition": "A disease-causing agent: the bacteria, viruses, and fungi that make hosts sick, as opposed to the many microbes that are harmless.",
-        "examples": [
-          "Hand washing removes pathogens from your skin.",
-          "The lab tests water samples for dangerous pathogens."
-        ],
-        "forms": [
-          "pathogens"
-        ],
-        "wordFamily": [
-          {
-            "word": "pathogenic",
-            "pos": "adjective",
-            "chinese": "致病的"
-          },
-          {
-            "word": "pathology",
-            "pos": "noun",
-            "chinese": "病理学"
-          }
-        ],
-        "synonyms": [
-          "germ",
-          "disease-causing agent"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pathogenic"
-        ],
-        "history": "由希腊语 pathos（痛苦、疾病）加 -gen（产生）构成，字面是『产生疾病的东西』；与 pathology（病理学）、sympathy 里的 path- 同源。",
-        "mnemonic": "pathogen = patho（病）+ gen（产生）：专门『制造疾病』的微生物，就是病原体。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Pathogen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与公共卫生专业词，新闻报道疫情时也高频；日常口语里普通人多说 germs。"
-        },
+        "translation": "病原体",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 CDC 与医院感染控制文件里 pathogen 是标准术语。",
+          "explanation": "Yes — 'pathogen' is the standard American term in medicine, science and public-health news; in everyday talk people say 'germ' or 'bug'.",
           "evidence": [
-            "美国 CDC 文件高频词 bloodborne pathogens（血源性病原体）",
-            "美国医院标识里常写 pathogen testing"
+            "Common in CDC guidance and news phrases like 'foodborne pathogen' and 'bloodborne pathogens'.",
+            "US workplace safety training uses the phrase 'bloodborne pathogens'.",
+            "Too technical for casual chat, where 'germ' is usual."
           ]
         },
+        "terms": [
+          {
+            "term": "pathogen",
+            "chinese": "病原体",
+            "ipa": "/ˈpæθədʒən/",
+            "originalMeaning": "A microorganism or other agent, such as a bacterium, virus, fungus or parasite, that causes disease in a host.",
+            "synonyms": [
+              "germ",
+              "disease agent",
+              "infectious agent"
+            ],
+            "antonyms": [
+              "harmless microbe"
+            ],
+            "examples": [
+              "Salmonella is one of the most common pathogens found in undercooked chicken.",
+              "Hospitals screen donated blood for several pathogens."
+            ],
+            "historicalEvolution": "From Greek 'pathos' (suffering, disease) + '-gen' (producing). The word appeared in English in the late 1800s as germ theory developed."
+          },
+          {
+            "term": "foodborne pathogen",
+            "chinese": "食源性病原体",
+            "ipa": "/ˈfudˌbɔrn ˈpæθədʒən/",
+            "originalMeaning": "A disease-causing microbe spread through contaminated food, such as Salmonella, E. coli or Listeria.",
+            "synonyms": [
+              "foodborne bacteria",
+              "food poisoning bug"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Listeria is a foodborne pathogen that can grow even in the refrigerator.",
+              "The FDA recalled the spinach after finding a foodborne pathogen."
+            ],
+            "historicalEvolution": "Formed with '-borne' on the model of 'airborne'; standard in US food-safety language since the 1980s and 1990s."
+          },
+          {
+            "term": "bloodborne pathogens",
+            "chinese": "血源性病原体",
+            "ipa": "/ˈblʌdˌbɔrn ˈpæθədʒənz/",
+            "originalMeaning": "Microbes such as HIV and hepatitis B that spread through contact with infected blood; a fixed phrase in US workplace safety training.",
+            "synonyms": [
+              "bloodborne viruses"
+            ],
+            "antonyms": [],
+            "examples": [
+              "All the nurses have to complete annual bloodborne pathogens training.",
+              "Tattoo artists must follow strict rules to avoid spreading bloodborne pathogens."
+            ],
+            "historicalEvolution": "The phrase became standard in the US after OSHA's Bloodborne Pathogens Standard of 1991."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpæ θə dʒən",
-          "fastIpa": "ˈpæθədʒən",
-          "notes": "重音在第一音节；path- 读 /pæθ/，舌尖轻触上齿发出 /θ/。"
+          "slowIpa": "/ˈpæθ.ə.dʒən/",
+          "fastIpa": "/ˈpæθədʒən/",
+          "carefulSpeakerGuide": "Three syllables: PATH-uh-jin, stress on the first. Use /æ/ as in 'cat' and a true th /θ/ with the tongue between the teeth, not s or f.",
+          "fastSpeechFeatures": [
+            "The second and third vowels reduce to schwa: PATH-uh-jun.",
+            "Before a vowel in fast speech the final n links: 'pathogen in food' sounds like PATH-uh-jen-in."
+          ],
+          "intonationAndChunking": "Sal-mo-NEL-la / is a PATH-o-gen↘ — stress PATH.",
+          "keyDifference": "Say /θ/ and stress PATH; 'pa-so-jen' with s is the usual error."
         },
-        "usageNotes": "pathogen 是『能致病的微生物』的总称，不等于所有 microbe：绝大多数微生物无害，只有能让你生病的才配叫 pathogen。海报标音元音混乱，本卡按美式 ˈpæθədʒən 重标。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pathogen",
+              "explanation": "Plural 'pathogens'. Adjective: 'pathogenic'. Patterns: 'a pathogen that causes...', 'exposure to pathogens'. In compounds it follows a modifier: 'foodborne pathogen', 'airborne pathogen'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a food safety lab, a technician in a face shield swabs a raw chicken breast on a steel tray and places the swab into a test tube; close-up, bright clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpæθədʒən/"
       }
     },
     {
       "id": "06",
       "word": "antibiotic",
       "chinese": "抗生素",
-      "ipa": "ˌæntaɪbaɪˈɑtɪk",
+      "ipa": "/ˌæntibaɪˈɑɾɪk/",
       "image": "vocab/bacteria-viruses/06.webp",
       "analysis": {
-        "sense": "A medicine that kills bacteria or stops them from growing, used to treat bacterial infections; it does not work on viruses.",
-        "definition": "A drug made to fight bacteria — it can kill them or stop them multiplying — prescribed for infections like strep throat or pneumonia, but useless against colds and flu.",
-        "examples": [
-          "The doctor prescribed an antibiotic for her ear infection.",
-          "Don't stop taking the antibiotic early, even if you feel better."
-        ],
-        "forms": [
-          "antibiotics"
-        ],
-        "wordFamily": [
-          {
-            "word": "antibacterial",
-            "pos": "adjective",
-            "chinese": "抗菌的"
-          },
-          {
-            "word": "antibiotic resistance",
-            "pos": "noun",
-            "chinese": "抗生素耐药性"
-          }
-        ],
-        "synonyms": [
-          "antibacterial drug"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "antiviral"
-        ],
-        "history": "由 anti-（对抗）加希腊语 bios（生命）构成，字面是『对抗（细菌）生命的』；20 世纪青霉素问世后，antibiotic 成为现代医学最具代表性的词之一。",
-        "mnemonic": "anti（对抗）+ biotic（生命）：专门对抗细菌生命的药，就是抗生素。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Antibiotic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗语境标准词，日常就医时也天天用；既是名词（药）也是形容词（如 antibiotic cream）。"
-        },
+        "translation": "抗生素",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国就医场景里 antibiotic 是必备词。",
+          "explanation": "Yes — 'antibiotic' is the everyday American word; people often use the plural, as in 'I'm on antibiotics'.",
           "evidence": [
-            "美国医生常说 You need an antibiotic for that",
-            "美国药房标识里的 antibiotic ointment（抗生素软膏）"
+            "'Be on antibiotics' is the usual American way to say you are taking them.",
+            "US doctors and the CDC repeat that 'antibiotics don't work on viruses' to curb overuse.",
+            "Shared with British English; Americans pronounce the first part 'an-tee' or 'an-tie'."
           ]
         },
+        "terms": [
+          {
+            "term": "antibiotic",
+            "chinese": "抗生素",
+            "ipa": "/ˌæntibaɪˈɑtɪk/",
+            "originalMeaning": "A medicine that kills bacteria or stops them from multiplying, used to treat bacterial infections; it has no effect on viruses.",
+            "synonyms": [
+              "antibacterial",
+              "antimicrobial"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The vet sent us home with antibiotics for the cat's infected paw.",
+              "Doctors won't prescribe an antibiotic for a common cold."
+            ],
+            "historicalEvolution": "From 'anti-' (against) + Greek 'biōtikos' (relating to life). The adjective existed earlier, but Selman Waksman popularized the noun in the early 1940s for substances made by microbes that kill other microbes."
+          },
+          {
+            "term": "on antibiotics",
+            "chinese": "在服用抗生素",
+            "ipa": "/ɑn ˌæntibaɪˈɑtɪks/",
+            "originalMeaning": "Currently taking a course of antibiotics; the standard everyday American phrasing.",
+            "synonyms": [
+              "taking antibiotics"
+            ],
+            "antonyms": [
+              "off antibiotics"
+            ],
+            "examples": [
+              "I've been on antibiotics for three days and I already feel better.",
+              "She can't drink at the party because she's on antibiotics."
+            ],
+            "historicalEvolution": "Part of the general pattern 'on + medication' ('on blood thinners', 'on steroids'), common in American speech since the mid-20th century."
+          },
+          {
+            "term": "a course of antibiotics",
+            "chinese": "一个疗程的抗生素",
+            "ipa": "/ə ˈkɔrs əv ˌæntibaɪˈɑtɪks/",
+            "originalMeaning": "The full prescribed series of antibiotic doses over a set number of days.",
+            "synonyms": [
+              "a round of antibiotics"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Make sure you finish the whole course of antibiotics, even if you feel fine.",
+              "It took two courses of antibiotics to clear his sinus infection."
+            ],
+            "historicalEvolution": "'Course' in the sense of a planned series of treatments dates from the 1700s; Americans also say 'a round of antibiotics'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæn taɪ baɪ ˈɑ tɪk",
-          "fastIpa": "ˌæntaɪbaɪˈɑtɪk",
-          "notes": "主重音在第四音节 -ot-；anti- 美式常读 /æntaɪ/，bi 读 /baɪ/。"
+          "slowIpa": "/ˌæn.ti.baɪ.ˈɑt.ɪk/",
+          "fastIpa": "/ˌæntibaɪˈɑɾɪk/",
+          "carefulSpeakerGuide": "Five syllables: an-tee-by-AH-tik, main stress on AH. The first part may be 'an-tee' or 'an-tie'. Use the open American 'ah' in the stressed syllable.",
+          "fastSpeechFeatures": [
+            "The t after the stressed vowel flaps: 'by-AH-dik' /baɪˈɑɾɪk/.",
+            "After n, the t in 'anti-' often drops in fast speech: 'an-ee-by-AH-dik'."
+          ],
+          "intonationAndChunking": "I'm on an-ti-bi-OT-ics↘ / for my EAR↘.",
+          "keyDifference": "Stress OT and flap the second t; Chinese speakers often stress BI or say the t's hard."
         },
-        "usageNotes": "铁律：antibiotic 只杀 bacteria（细菌），对 virus（病毒）无效——普通感冒是病毒引起的，美国医生不给开抗生素正是这个原因。整个疗程要吃完，半途停药会养出抗药性。"
+        "grammar": {
+          "structure": "Countable noun (also adjective)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "antibiotic",
+              "explanation": "Plural 'antibiotics', often used generally: 'on antibiotics'. Adjective use: 'antibiotic cream', 'antibiotic resistance'. Patterns: 'prescribe an antibiotic', 'respond to antibiotics'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pediatrician's office, a doctor hands a mother a prescription bottle while her son sits on the exam table holding his ear; medium shot, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæntibaɪˈɑɾɪk/"
       }
     },
     {
       "id": "07",
       "word": "immune",
       "chinese": "免疫的",
-      "ipa": "ɪˈmjun",
+      "ipa": "/ɪˈmjun/",
       "image": "vocab/bacteria-viruses/07.webp",
       "analysis": {
-        "sense": "Protected against a disease, because your body has learned to fight it; also, relating to the body's defense system.",
-        "definition": "Having protection against an infection — from a vaccine or a past illness — so the same pathogen cannot easily make you sick again; immune to can also mean unaffected by something.",
-        "examples": [
-          "After getting the vaccine, most people are immune to the disease.",
-          "Kids who had chickenpox are usually immune for life."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "immunity",
-            "pos": "noun",
-            "chinese": "免疫力"
-          },
-          {
-            "word": "immune system",
-            "pos": "noun",
-            "chinese": "免疫系统"
-          },
-          {
-            "word": "immunize",
-            "pos": "verb",
-            "chinese": "使免疫；给…接种"
-          }
-        ],
-        "synonyms": [
-          "protected",
-          "resistant"
-        ],
-        "antonyms": [
-          "vulnerable",
-          "susceptible"
-        ],
-        "confusables": [
-          "immunize"
-        ],
-        "history": "源自拉丁语 immunis（免除义务的），由 in-（不）加 munus（义务、税负）构成；本义是『不用交税的人』，后引申为身体『免于』疾病侵袭。",
-        "mnemonic": "immune 的老本行是『免税』：身体对病原体说『我免交』——疾病这笔『税』收不到它头上，就是免疫。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Immune' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；immune to 既可指免疫疾病，也可引申指『对批评/诱惑无动于衷』。"
-        },
+        "translation": "免疫的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国疫苗与健康讨论里 immune 是核心词。",
+          "explanation": "Yes — 'immune' is the standard American word in medicine and everyday speech, and figuratively in 'immune to criticism'.",
           "evidence": [
-            "美国疫苗宣传常说 protect yourself and stay immune",
-            "immune system 是美国健康科普的固定说法"
+            "'Immune system' is everyday American vocabulary; supplement ads promise to 'boost your immune system'.",
+            "The figurative 'immune to' (unaffected by) is common in news and conversation.",
+            "Legal use ('immune from prosecution') takes 'from', not 'to'."
           ]
         },
+        "terms": [
+          {
+            "term": "immune",
+            "chinese": "免疫的",
+            "ipa": "/ɪˈmjun/",
+            "originalMeaning": "Protected against a particular disease because the body has antibodies or other defenses, as from vaccination or past infection; also relating to the body's defense system.",
+            "synonyms": [
+              "protected",
+              "resistant",
+              "unsusceptible"
+            ],
+            "antonyms": [
+              "susceptible",
+              "vulnerable"
+            ],
+            "examples": [
+              "Once you've had chickenpox, you're usually immune for life.",
+              "Babies are partly immune to some infections thanks to their mothers' antibodies."
+            ],
+            "historicalEvolution": "From Latin 'immunis', exempt from public duty (in- 'not' + 'munis' 'serving'). English used it for legal exemption from the 1400s; the medical sense of being protected from disease dates from the late 1800s."
+          },
+          {
+            "term": "immune system",
+            "chinese": "免疫系统",
+            "ipa": "/ɪˈmjun ˌsɪstəm/",
+            "originalMeaning": "The network of cells, tissues and organs that defends the body against infection and disease.",
+            "synonyms": [
+              "body's defenses"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Stress and lack of sleep can weaken your immune system.",
+              "Chemotherapy suppresses the immune system, so patients have to avoid crowds."
+            ],
+            "historicalEvolution": "A 20th-century medical phrase that became everyday American vocabulary by the 1980s, partly through news about AIDS."
+          },
+          {
+            "term": "immune to",
+            "chinese": "对……免疫；不受……影响",
+            "ipa": "/ɪˈmjun tə/",
+            "originalMeaning": "Not affected by something, literally a disease or figuratively criticism, charm, pressure or trends.",
+            "synonyms": [
+              "impervious to",
+              "unaffected by",
+              "resistant to"
+            ],
+            "antonyms": [
+              "susceptible to",
+              "vulnerable to"
+            ],
+            "examples": [
+              "After twenty years in politics, she seems immune to criticism.",
+              "No one is immune to a good sale."
+            ],
+            "historicalEvolution": "The figurative use grew from the medical sense in the late 1800s and early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈmjun",
-          "fastIpa": "ɪˈmjun",
-          "notes": "重音在第二音节；-mune 读 /mjun/，先有 /j/ 的滑音再收 /un/。"
+          "slowIpa": "/ɪ.ˈmjun/",
+          "fastIpa": "/ɪˈmjun/",
+          "carefulSpeakerGuide": "Two syllables: ih-MYOON, stress on the second. The m is followed by a y-glide /mj/: 'myoon', not 'moon'. End with a clear n.",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick weak 'ih' or schwa.",
+            "In 'immune system', stress shifts to the noun phrase pattern: im-MUNE SYS-tem, with the stronger beat on SYS."
+          ],
+          "intonationAndChunking": "I'm im-MUNE↘ / I had it as a KID↘; in the compound: your im-MUNE SYS-tem↘.",
+          "keyDifference": "Keep the y-glide: /mjun/ ('myoon'), not /mun/."
         },
-        "usageNotes": "immune 是形容词：be immune to + 疾病；它的名词是 immunity（免疫力）。海报标音的长音 uː 已按美式 ɪˈmjun 统一。"
+        "grammar": {
+          "structure": "Adjective (non-gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "immune",
+              "explanation": "Usually predicative with 'to': 'immune to measles', 'immune to criticism'. Legal sense uses 'from': 'immune from prosecution'. Attributive in compounds: 'immune system', 'immune response'. Word family: 'immunity' (noun), 'immunize' (verb), 'immunization'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a school nurse's office, a nurse gives a young girl a vaccine shot in her upper arm while her mother holds her hand; close-up, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪˈmjun/"
       }
     },
     {
       "id": "08",
       "word": "infection",
       "chinese": "感染",
-      "ipa": "ɪnˈfɛkʃən",
+      "ipa": "/ɪnˈfɛkʃən/",
       "image": "vocab/bacteria-viruses/08.webp",
       "analysis": {
+        "translation": "感染",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'infection' is the everyday American word; Americans name the site, as in 'ear infection', 'sinus infection' and 'urinary tract infection'.",
           "evidence": [
-            "美国诊所常见诊断 an ear infection",
-            "伤口护理说明里的 signs of infection"
-          ],
-          "explanation": "美英通用；美国就诊时 infection 是医生解释病情的核心词之一。",
-          "status": "shared"
+            "Americans say 'ear infection', 'sinus infection', 'UTI' and 'respiratory infection'; 'chest infection' is more British.",
+            "'Staph infection' and 'yeast infection' are also common American terms.",
+            "Shared in meaning with British English."
+          ]
         },
-        "antonyms": [
-          "sterility",
-          "recovery"
-        ],
-        "confusables": [
-          "inflammation"
-        ],
-        "definition": "The invasion of the body or a body part by disease-causing germs, and the illness that follows; doctors specify the site, as in a chest infection or an ear infection.",
-        "examples": [
-          "The cut got red and swollen — it might be an infection.",
-          "She's on antibiotics for a sinus infection."
-        ],
-        "forms": [
-          "infections"
-        ],
-        "history": "源自拉丁语 inficere（浸入、玷污、毒害），由 in- 加 facere（做）构成；本义是『把坏东西做进（身体）里』——细菌病毒潜入繁殖，就是 infection 的词源画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Infection' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "infection 是 in（进入）+ 做坏事：病菌潜入身体里搞破坏，就是感染。",
-        "pronunciation": {
-          "fastIpa": "ɪnˈfɛkʃən",
-          "notes": "重音在第二音节；末尾 -tion 读 /ʃən/ 弱化，别按海报的 [ʃan] 读成 a。",
-          "slowIpa": "ɪn ˈfɛk ʃən"
-        },
-        "register": {
-          "explanation": "口语医疗都通用；说部位时用 a + 部位 + infection（ear/chest/sinus infection）是最地道的描述法。",
-          "level": "中性"
-        },
-        "sense": "An illness caused by germs — bacteria or viruses — entering and multiplying in the body, or in one part of it.",
-        "synonyms": [
-          "contamination (of a wound)",
-          "sepsis (severe, medical)"
-        ],
-        "usageNotes": "infection（感染，病原体引起）别和 inflammation（炎症，身体的反应）混：感染常引起炎症，但过敏引起的炎症没有感染。海报标音尾音写成 jan，本卡按美式 ɪnˈfɛkʃən 重标。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "感染；传染",
-            "pos": "verb",
-            "word": "infect"
+            "term": "infection",
+            "chinese": "感染",
+            "ipa": "/ɪnˈfɛkʃən/",
+            "originalMeaning": "The entry and multiplication of disease-causing microbes in the body or a part of it, and the illness or inflammation that results.",
+            "synonyms": [
+              "illness",
+              "contagion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My son gets an ear infection almost every winter.",
+              "Keep the cut clean and covered to prevent infection."
+            ],
+            "historicalEvolution": "From Latin 'infectio', from 'inficere', to stain or taint (in- 'into' + 'facere' 'to make'). In English from the late 1300s for contamination; the modern sense of microbial invasion followed germ theory in the 1800s."
           },
           {
-            "chinese": "传染性的",
-            "pos": "adjective",
-            "word": "infectious"
+            "term": "sinus infection",
+            "chinese": "鼻窦炎",
+            "ipa": "/ˈsaɪnəs ɪnˌfɛkʃən/",
+            "originalMeaning": "An infection and inflammation of the sinuses, causing facial pressure, congestion and thick mucus; the common American name for sinusitis.",
+            "synonyms": [
+              "sinusitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've had a sinus infection for a week and my whole face hurts.",
+              "Most sinus infections are viral and clear up without antibiotics."
+            ],
+            "historicalEvolution": "A plain compound; Americans use it far more than the medical 'sinusitis'."
           },
           {
-            "chinese": "被感染的",
-            "pos": "adjective",
-            "word": "infected"
+            "term": "fight off an infection",
+            "chinese": "抵抗感染",
+            "ipa": "/ˈfaɪt ˈɔf ən ɪnˈfɛkʃən/",
+            "originalMeaning": "For the body or immune system, to defeat an infection without getting seriously ill.",
+            "synonyms": [
+              "beat an infection",
+              "shake off"
+            ],
+            "antonyms": [
+              "succumb to"
+            ],
+            "examples": [
+              "Your body is fighting off an infection, which is why you have a fever.",
+              "Older patients have a harder time fighting off infections."
+            ],
+            "historicalEvolution": "'Fight off' (to repel) dates from the 1800s and has been applied to illness since the early 20th century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪn.ˈfɛk.ʃən/",
+          "fastIpa": "/ɪnˈfɛkʃən/",
+          "carefulSpeakerGuide": "Three syllables: in-FEK-shun, stress on FEK. Use f with teeth on the lip; the k and sh form one cluster /kʃ/.",
+          "fastSpeechFeatures": [
+            "The final syllable reduces to schwa: -shun /ʃən/.",
+            "In 'ear infection' the first word links: EAR-in-FEK-shun."
+          ],
+          "intonationAndChunking": "She has an EAR in-fec-tion↘ — stress EAR in compounds naming the site.",
+          "keyDifference": "In compounds, stress the site word: EAR infection, SINUS infection; do not stress 'infection'."
+        },
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "infection",
+              "explanation": "Countable for a case: 'an ear infection', 'two infections'. Uncountable for the process: 'risk of infection', 'prevent infection'. Patterns: 'get/have/develop an infection', 'treat an infection'. Word family: 'infect' (verb), 'infectious' (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pediatric clinic, a doctor uses an otoscope to look into a toddler's ear while the child sits on a parent's lap; close-up, soft clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈfɛkʃən/"
       }
     },
     {
       "id": "09",
       "word": "bacterium",
       "chinese": "细菌（单数）",
-      "ipa": "bækˈtɪriəm",
+      "ipa": "/bækˈtɪriəm/",
       "image": "vocab/bacteria-viruses/09.webp",
       "analysis": {
-        "sense": "One single bacterium: a single microscopic single-celled organism. This is the singular form of bacteria.",
-        "definition": "The singular of bacteria — one individual microscopic cell of the kind that lives almost everywhere, some kinds causing disease and many kinds harmless.",
-        "examples": [
-          "A single bacterium can divide into millions within hours.",
-          "This bacterium lives in hot springs where almost nothing else survives."
-        ],
-        "forms": [
-          "bacteria"
-        ],
-        "wordFamily": [
-          {
-            "word": "bacteria",
-            "pos": "noun",
-            "chinese": "细菌（复数）"
-          },
-          {
-            "word": "bacterial",
-            "pos": "adjective",
-            "chinese": "细菌的；细菌性的"
-          }
-        ],
-        "synonyms": [
-          "microbe",
-          "germ"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "bacteria"
-        ],
-        "history": "源自希腊语 bakterion（小棍子）的单数形式；显微镜下杆状细菌像小棍子，拉丁语借来作单数 bacterium，复数按拉丁语规则变成 bacteria。",
-        "mnemonic": "bacterium 是『一根小棍子』：一根是 bacterium，一把棍子（复数）就是 bacteria。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Bacterium' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式与科学写作里区分单复数时用；日常口语里美国人很少单说一个 bacterium，多用 bacteria 笼统指代。"
-        },
+        "translation": "单个细菌；细菌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国科学写作里单复数区分严格，bacterium 是规范单数。",
+          "explanation": "Yes — 'bacterium' is correct American English, but it is mostly scientific; in everyday speech Americans say 'a type of bacteria' or 'a germ' instead.",
           "evidence": [
-            "美国教材写法 a single bacterium",
-            "美式发音词尾 /iəm/ 带 m 音，与 bacteria 区分"
+            "Science journalists and textbooks use 'bacterium' for one organism or species.",
+            "Many Americans avoid the singular and say 'a bacteria', which editors treat as an error.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "bacterium",
+            "chinese": "细菌（单个）",
+            "ipa": "/bækˈtɪriəm/",
+            "originalMeaning": "A single microscopic one-celled organism without a nucleus, or a single species of such organisms; the singular of 'bacteria'.",
+            "synonyms": [
+              "microbe",
+              "germ",
+              "microorganism"
+            ],
+            "antonyms": [],
+            "examples": [
+              "E. coli is a bacterium that normally lives in the human gut.",
+              "The bacterium that causes Lyme disease is spread by ticks."
+            ],
+            "historicalEvolution": "New Latin, from Greek 'baktērion', little staff or rod, a diminutive of 'baktron', stick, because the first bacteria seen under the microscope were rod-shaped. The term came into English in the mid-1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bæk ˈtɪ ri əm",
-          "fastIpa": "bækˈtɪriəm",
-          "notes": "重音在第二音节；词尾 -ium 读 /iəm/，比 bacteria 的词尾多一个 /m/。"
+          "slowIpa": "/bæk.ˈtɪr.i.əm/",
+          "fastIpa": "/bækˈtɪriəm/",
+          "carefulSpeakerGuide": "Four syllables: back-TEER-ee-um, stress on TEER. Use /æ/ in the first syllable and a fully rhotic r.",
+          "fastSpeechFeatures": [
+            "The final -ium is often almost two syllables run together: -yum.",
+            "The k and t form one cluster: bak-TEER."
+          ],
+          "intonationAndChunking": "It's a bac-TE-ri-um↘ / that CAUS-es the disease↘ — stress TE inside the word.",
+          "keyDifference": "Stress TEER and end with a closed m; do not say 'a bacteria' for one."
         },
-        "usageNotes": "⚠️ 本条与第 02 条 bacteria 是同一词的单复数：一个用 bacterium，一群用 bacteria。海报特意标注『细菌（单数）』，本卡 gloss 保留这一区分；标音中的双 t 与尾音已按美式重标。"
+        "grammar": {
+          "structure": "Countable noun (irregular plural: bacteria)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bacterium",
+              "explanation": "Singular of 'bacteria' (Latin -um to -a, like 'medium/media'). Use 'a bacterium' or 'a type of bacteria' for one; 'this bacteria' is common but considered an error in careful writing. Adjective: 'bacterial'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a scientist in a dim lab studies a magnified rod-shaped single cell on a large monitor connected to an electron microscope; medium shot, cool blue screen glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bækˈtɪriəm/"
       }
     },
     {
       "id": "10",
       "word": "viral",
       "chinese": "病毒的；病毒性的",
-      "ipa": "ˈvaɪrəl",
+      "ipa": "/ˈvaɪrəl/",
       "image": "vocab/bacteria-viruses/10.webp",
       "analysis": {
-        "sense": "Caused by a virus, or relating to a virus — as in a viral infection, which antibiotics cannot cure.",
-        "definition": "Connected with viruses: a viral infection is an illness a virus causes (like the flu), and viral also describes tests, loads, and treatments in virus medicine.",
-        "examples": [
-          "It's a viral infection, so antibiotics won't help.",
-          "The doctor ordered a test for viral pneumonia."
-        ],
-        "forms": [
-          "virally"
-        ],
-        "wordFamily": [
-          {
-            "word": "virus",
-            "pos": "noun",
-            "chinese": "病毒"
-          },
-          {
-            "word": "antiviral",
-            "pos": "adjective",
-            "chinese": "抗病毒的"
-          }
-        ],
-        "synonyms": [
-          "virus-caused"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "bacterial"
-        ],
-        "history": "由 virus（拉丁语『毒液』）加形容词后缀 -al 构成，本义就是『病毒的』；这个医学义是它的老本行，20 世纪末才借病毒传播的画面引申出网络爆红义。",
-        "mnemonic": "viral 的老家在医院：先记住『病毒性的』（viral infection），爆红义是从这个画面借走的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Viral' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "本卡取医学义，语气专业中性；就医时听懂 viral 还是 bacterial，直接决定医生给不给抗生素。"
-        },
+        "translation": "病毒性的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国医生解释病情时 viral infection 是最高频的说法之一。",
+          "explanation": "Yes — 'viral' is standard American English in medicine, and today Americans use it even more often in the figurative sense of spreading fast online.",
           "evidence": [
-            "美国医生常说 It's viral, not bacterial",
-            "美国检验报告里的 viral load（病毒载量）"
+            "Doctors say 'it's viral' to mean antibiotics won't help.",
+            "'Go viral' is everyday American vocabulary for online content that spreads quickly.",
+            "Medical compounds such as 'viral infection' and 'viral load' are common in US health news."
           ]
         },
+        "terms": [
+          {
+            "term": "viral",
+            "chinese": "病毒性的",
+            "ipa": "/ˈvaɪrəl/",
+            "originalMeaning": "Caused by or relating to a virus, as in a viral infection; figuratively, spreading rapidly and widely online.",
+            "synonyms": [
+              "virus-caused"
+            ],
+            "antonyms": [
+              "bacterial"
+            ],
+            "examples": [
+              "The doctor said it was a viral infection, so antibiotics wouldn't help.",
+              "Viral pneumonia is usually milder than bacterial pneumonia."
+            ],
+            "historicalEvolution": "From 'virus' + '-al'. The medical adjective dates from the 1940s; the internet sense of spreading quickly appeared in the late 1990s, from 'viral marketing'."
+          },
+          {
+            "term": "go viral",
+            "chinese": "走红；在网上疯传",
+            "ipa": "/ˈɡoʊ ˈvaɪrəl/",
+            "originalMeaning": "For a video, post or image, to spread rapidly online as people share it widely.",
+            "synonyms": [
+              "blow up",
+              "take off",
+              "spread like wildfire"
+            ],
+            "antonyms": [
+              "flop"
+            ],
+            "examples": [
+              "Her video of the cat opening the fridge went viral overnight.",
+              "Brands spend millions trying to make an ad go viral."
+            ],
+            "historicalEvolution": "Grew out of 'viral marketing' in the late 1990s and became common in American speech in the late 2000s with YouTube and social media."
+          },
+          {
+            "term": "viral load",
+            "chinese": "病毒载量",
+            "ipa": "/ˈvaɪrəl ˈloʊd/",
+            "originalMeaning": "The amount of virus in a person's blood or body fluids, measured to track infections such as HIV.",
+            "synonyms": [
+              "virus level"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His viral load is now undetectable thanks to his HIV medication.",
+              "Doctors measure viral load to see whether the treatment is working."
+            ],
+            "historicalEvolution": "A medical phrase from the 1990s, used widely in HIV care."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvaɪ rəl",
-          "fastIpa": "ˈvaɪrəl",
-          "notes": "重音在第一音节；vi- 读 /vaɪ/，词尾 -ral 轻读 /rəl/ 并带 r 音。"
+          "slowIpa": "/ˈvaɪ.rəl/",
+          "fastIpa": "/ˈvaɪrəl/",
+          "carefulSpeakerGuide": "Two syllables: VY-rul, stress on the first. Start with v, not w; the vowel is 'eye' /aɪ/. End with a dark l.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces: /rəl/, nearly a syllabic l.",
+            "The final l is dark /ɫ/, with the back of the tongue raised."
+          ],
+          "intonationAndChunking": "The VIDEO / went VI-ral↘ — stress VI.",
+          "keyDifference": "Use v and end with a dark l; avoid 'wai-ro' with no l."
         },
-        "usageNotes": "⚠️ 本条与《社交媒体》主题的 viral 不同义：那条指内容在网上『病毒式传播、爆红』（go viral）；本条是医学义『病毒的、病毒性的』（viral infection 病毒感染）。两条不要互相替换。"
+        "grammar": {
+          "structure": "Adjective (non-gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "viral",
+              "explanation": "Mostly attributive in medicine: 'viral infection', 'viral load'. Predicative too: 'It's viral'. In 'go viral' it works as a complement after 'go'. Comparison ('more viral') appears only in the online sense. Noun: 'virus'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a café stares in surprise at her phone as notifications pile up, a friend leaning over her shoulder to look; medium close-up, warm afternoon window light, screen not legible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvaɪrəl/"
       }
     },
     {
       "id": "11",
       "word": "colony",
       "chinese": "菌落",
-      "ipa": "ˈkɑləni",
+      "ipa": "/ˈkɑləni/",
       "image": "vocab/bacteria-viruses/11.webp",
       "analysis": {
-        "sense": "In a lab, a visible cluster of bacteria or fungi that grew from a single cell on a culture dish; in general use, a group living together in one place.",
-        "definition": "A mass of microbes grown in one spot on a petri dish, all descended from one original cell — scientists count colonies to measure how many bacteria a sample contains.",
-        "examples": [
-          "Each colony on the dish started from a single bacterium.",
-          "The lab counted over a hundred colonies in the water sample."
-        ],
-        "forms": [
-          "colonies"
-        ],
-        "wordFamily": [
-          {
-            "word": "colonize",
-            "pos": "verb",
-            "chinese": "定殖；殖民"
-          },
-          {
-            "word": "bacterial colony",
-            "pos": "noun",
-            "chinese": "细菌菌落"
-          }
-        ],
-        "synonyms": [
-          "cluster",
-          "culture"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "culture"
-        ],
-        "history": "源自拉丁语 colonia（殖民地、定居点），来自 colonus（农夫、定居者）；实验室里一群细菌在培养皿上『定居开荒』长成一团，科学家就借用了这个词。",
-        "mnemonic": "colony 本是『殖民地』：细菌在培养皿上占一块地、安家繁衍，长成的那一团就是菌落。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Colony' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "本卡取微生物学义；colony 的日常义是『殖民地/聚居地』（如 a colony of ants 蚁群），靠语境区分。"
-        },
+        "translation": "菌落",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国生物实验课里 colony 是培养皿计数的标准词。",
+          "explanation": "Yes — 'colony' is the standard American lab term for a visible cluster of microbes on a culture plate; in everyday speech it also means a group of animals living together.",
           "evidence": [
-            "美国实验室常说 count the colonies",
-            "bacterial colony 是美国教材的固定说法"
+            "Microbiology courses and labs use 'colony' and 'colony count' routinely.",
+            "Everyday Americans know 'ant colony' and 'bee colony' better than the lab sense.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "colony",
+            "chinese": "菌落",
+            "ipa": "/ˈkɑləni/",
+            "originalMeaning": "In microbiology, a visible mass of bacteria or fungi on a culture medium, all grown from a single original cell.",
+            "synonyms": [
+              "cluster",
+              "culture"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After two days in the incubator, small white colonies appeared on the plate.",
+              "The lab counted the colonies to estimate how contaminated the water was."
+            ],
+            "historicalEvolution": "From Latin 'colonia', a settlement of farmers, from 'colonus', farmer. It referred to human settlements from the late 1300s, to groups of animals from the 1700s, and to clusters of microbes from the late 1800s."
+          },
+          {
+            "term": "bacterial colony",
+            "chinese": "细菌菌落",
+            "ipa": "/bækˈtɪriəl ˈkɑləni/",
+            "originalMeaning": "A visible spot of bacteria grown from one cell on a petri dish or agar plate.",
+            "synonyms": [
+              "colony"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Each bacterial colony on the plate started from a single cell.",
+              "Students learned to identify species by the shape and color of a bacterial colony."
+            ],
+            "historicalEvolution": "A descriptive phrase standard in microbiology since the late 1800s, when Robert Koch's lab introduced solid culture media."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑ lə ni",
-          "fastIpa": "ˈkɑləni",
-          "notes": "重音在第一音节；开头的 co 读 /kɑ/，别读成『科』的长音。"
+          "slowIpa": "/ˈkɑ.lə.ni/",
+          "fastIpa": "/ˈkɑləni/",
+          "carefulSpeakerGuide": "Three syllables: KAH-luh-nee, stress on KAH. Use the open American 'ah', not 'oh'. The l is clear before the vowel.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to schwa: KAH-luh-nee.",
+            "Plural 'colonies' ends in a voiced /z/."
+          ],
+          "intonationAndChunking": "Count the COL-o-nies↘ / on each PLATE↘.",
+          "keyDifference": "Use the American 'ah' /ɑ/ in the first syllable, not 'koh-lo-ny'."
         },
-        "usageNotes": "⚠️ 海报 gloss『菌落』是本帖语境义：一团由单个细菌繁殖出的后代。看到 colony 别只想到殖民地——在培养皿和蚂蚁话题里它都是『一群聚居者』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "colony",
+              "explanation": "Plural 'colonies'. Patterns: 'a colony of bacteria', 'grow colonies', 'colony count'. Related: 'colonize' (bacteria colonize a surface), 'colonization'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a lab technician's gloved hand holding an agar petri dish dotted with round cream-colored bacterial colonies over a light box; shallow depth of field, bright clean light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑləni/"
       }
     },
     {
       "id": "12",
       "word": "host",
       "chinese": "宿主",
-      "ipa": "hoʊst",
+      "ipa": "/hoʊs(t)/",
       "image": "vocab/bacteria-viruses/12.webp",
       "analysis": {
-        "sense": "The living organism — a person, animal, plant, or cell — in or on which a pathogen, parasite, or virus lives and multiplies.",
-        "definition": "In biology, the body that shelters and feeds another organism: bacteria live in a human host, and a virus must enter a host cell to replicate.",
-        "examples": [
-          "The virus jumps from its animal host to humans.",
-          "A healthy host can often fight off the infection on its own."
-        ],
-        "forms": [
-          "hosts"
-        ],
-        "wordFamily": [
-          {
-            "word": "host cell",
-            "pos": "noun",
-            "chinese": "宿主细胞"
-          },
-          {
-            "word": "host",
-            "pos": "verb",
-            "chinese": "主办；主持"
-          }
-        ],
-        "synonyms": [
-          "carrier organism"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "guest"
-        ],
-        "history": "源自拉丁语 hospes（主人、客人），与 hospital、hotel 同根，都是『接待者』的意思；生物学借它指『接待』病原体住下的那个身体——这位主人并不情愿。",
-        "mnemonic": "host 和 hotel 同根：宿主就是被病原体『住店』的身体，而且这位客人还不付钱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Host' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "本卡取生物学义；host 的日常义是『主人、主持人、主办方』，是美国口语高频词，靠语境区分。"
-        },
+        "translation": "宿主",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [həʊst] 是英式读法，美式读 hoʊst，本卡已重标。",
+          "explanation": "Yes — 'host' is the standard American term in biology for the organism a pathogen or parasite lives in; the everyday sense of a person entertaining guests is far more common.",
           "evidence": [
-            "美国疫情报道常说 the virus's animal host",
-            "美国生物课的固定说法 host cell（宿主细胞）"
+            "Biology and medicine use 'host', 'host cell' and 'host species' routinely.",
+            "News coverage of viruses says they 'jump to a new host'.",
+            "The everyday senses (party host, TV host) are more frequent but rarely cause confusion in context."
           ]
         },
+        "terms": [
+          {
+            "term": "host",
+            "chinese": "宿主",
+            "ipa": "/hoʊst/",
+            "originalMeaning": "A living organism, such as a person, animal or plant, or a cell that a pathogen, parasite or symbiont lives in or on and gets nourishment from.",
+            "synonyms": [
+              "carrier"
+            ],
+            "antonyms": [
+              "parasite"
+            ],
+            "examples": [
+              "Ticks need a host such as a deer or a mouse to feed on.",
+              "Some viruses can survive only a few hours outside a host."
+            ],
+            "historicalEvolution": "From Old French 'hoste', from Latin 'hospes', host or guest. It meant a person who receives guests from the 1200s; biologists adopted it in the mid-1800s for an organism that supports a parasite."
+          },
+          {
+            "term": "host cell",
+            "chinese": "宿主细胞",
+            "ipa": "/ˈhoʊst ˌsɛl/",
+            "originalMeaning": "A cell that a virus or other microbe enters and uses to reproduce.",
+            "synonyms": [
+              "infected cell"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The virus hijacks the host cell's machinery to make copies of itself.",
+              "Once the copies are made, the host cell bursts and releases them."
+            ],
+            "historicalEvolution": "A standard compound in biology from the 20th century, especially with the rise of virology."
+          },
+          {
+            "term": "jump to a new host",
+            "chinese": "跨宿主传播",
+            "ipa": "/ˈdʒʌmp tə ə ˈnu ˈhoʊst/",
+            "originalMeaning": "For a pathogen, to start infecting a different species, such as moving from animals to humans.",
+            "synonyms": [
+              "spill over",
+              "cross species"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Scientists worry that bird flu could jump to a new host.",
+              "The virus probably jumped to a new host at an animal market."
+            ],
+            "historicalEvolution": "A journalistic and scientific phrase that became common in American news coverage of emerging diseases from the 1990s on."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hoʊst",
-          "fastIpa": "hoʊst",
-          "notes": "只有一个音节；ho- 读 /hoʊ/ 双元音，收尾 /st/ 要发干净。"
+          "slowIpa": "/hoʊst/",
+          "fastIpa": "/hoʊs(t)/",
+          "carefulSpeakerGuide": "One syllable: HOHST. Use the long o /oʊ/ and end with both s and t.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final t often drops: 'host cell' sounds like 'hohs sell'.",
+            "The /oʊ/ is a glide, starting at o and moving toward u."
+          ],
+          "intonationAndChunking": "The vi-rus needs a HOST↘; in the compound, stress HOST: HOST cell.",
+          "keyDifference": "Keep the final st cluster and do not add a vowel after it ('hos-tuh')."
         },
-        "usageNotes": "⚠️ 海报 IPA 是英式 [həʊst]，已按美式 hoʊst 重标。本帖里 host 不是请客的主人，而是被病原体寄居的身体；病毒离开宿主细胞就无法复制。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "host",
+              "explanation": "Plural 'hosts'. Patterns: 'a host for/of [parasite]', 'host organism', 'host species', 'host cell'. Also a verb in other senses ('host a party'), but not in this biology sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a researcher's gloved hands use tweezers to examine a tick attached to the fur of a white lab mouse; macro close-up, soft clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hoʊs(t)/"
       }
     },
     {
       "id": "13",
       "word": "antibody",
       "chinese": "抗体",
-      "ipa": "ˈæntaɪˌbɑdi",
+      "ipa": "/ˈæɾ̃iˌbɑɾi/",
       "image": "vocab/bacteria-viruses/13.webp",
       "analysis": {
-        "sense": "A protein the immune system makes to recognize and attack a specific antigen, helping the body destroy that pathogen.",
-        "definition": "A Y-shaped protein produced by immune cells that locks onto a specific invader and marks it for destruction — vaccines work by teaching the body to make antibodies in advance.",
-        "examples": [
-          "After the vaccine, her body produced antibodies against the virus.",
-          "The blood test checks for antibodies to the disease."
-        ],
-        "forms": [
-          "antibodies"
-        ],
-        "wordFamily": [
-          {
-            "word": "antigen",
-            "pos": "noun",
-            "chinese": "抗原"
-          },
-          {
-            "word": "immune system",
-            "pos": "noun",
-            "chinese": "免疫系统"
-          }
-        ],
-        "synonyms": [
-          "immune protein"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "antigen"
-        ],
-        "history": "20 世纪初由德语 Antikörper 直译而来：anti-（对抗）加 body（体），字面是『对抗（外来物）的体』；它与 antigen 是免疫学里成对出现的核心词。",
-        "mnemonic": "antibody = anti（对抗）+ body（体）：身体造出来专门对抗入侵者的蛋白质，就是抗体。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Antibody' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学专业词，疫苗与体检报道里高频；美国人聊疫苗时 antibody 是必懂词。"
-        },
+        "translation": "抗体",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国疫苗与抗体检测报道里 antibody 是标准词。",
+          "explanation": "Yes — 'antibody' is standard American English in medicine, and since COVID-19 it is common in everyday conversation about tests and vaccines.",
           "evidence": [
-            "美国新闻常写 antibody test（抗体检测）",
-            "美国医生说 Your body will make antibodies"
+            "Americans talk about 'antibody tests' and 'having antibodies' after illness or vaccination.",
+            "News uses 'monoclonal antibodies' for antibody-based treatments.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "antibody",
+            "chinese": "抗体",
+            "ipa": "/ˈæntiˌbɑdi/",
+            "originalMeaning": "A Y-shaped protein made by the immune system that binds to a specific antigen, such as part of a virus, and helps neutralize or destroy it.",
+            "synonyms": [
+              "immunoglobulin"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The blood test showed she still had antibodies from the vaccine.",
+              "Babies get some antibodies from breast milk."
+            ],
+            "historicalEvolution": "A loan translation of German 'Antikörper' ('anti-' against + 'Körper' body), used by Paul Ehrlich and others in the 1890s. The English form appears around 1900."
+          },
+          {
+            "term": "antibody test",
+            "chinese": "抗体检测",
+            "ipa": "/ˈæntiˌbɑdi ˌtɛst/",
+            "originalMeaning": "A blood test that checks for antibodies to show whether someone has been infected or vaccinated in the past.",
+            "synonyms": [
+              "serology test",
+              "blood test"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The antibody test showed I'd had COVID without knowing it.",
+              "An antibody test can't tell you whether you're sick right now."
+            ],
+            "historicalEvolution": "A plain compound in medical use for decades, widely known to the American public from 2020."
+          },
+          {
+            "term": "monoclonal antibody",
+            "chinese": "单克隆抗体",
+            "ipa": "/ˌmɑnəˈkloʊnəl ˈæntiˌbɑdi/",
+            "originalMeaning": "A lab-made antibody copied from a single immune cell line, used as a drug to target a specific virus or disease.",
+            "synonyms": [
+              "mAb",
+              "antibody therapy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He was given a monoclonal antibody infusion to keep his COVID from getting worse.",
+              "Many new cancer drugs are monoclonal antibodies."
+            ],
+            "historicalEvolution": "From 'mono-' (single) + 'clonal' (from one clone). The technique was developed in 1975 by César Milstein and Georges Köhler."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæn taɪ ˌbɑ di",
-          "fastIpa": "ˈæntaɪˌbɑdi",
-          "notes": "主重音在第一音节；anti- 读 /æntaɪ/，body 部分读 /bɑdi/，别读成『波迪』。"
+          "slowIpa": "/ˈæn.ti.ˌbɑ.di/",
+          "fastIpa": "/ˈæɾ̃iˌbɑɾi/",
+          "carefulSpeakerGuide": "Four syllables: AN-tee-bah-dee, main stress on AN, lighter stress on BAH. Use /æ/ in AN and the open 'ah' in BAH.",
+          "fastSpeechFeatures": [
+            "After n the t can drop or become a nasal flap: 'AN-ee-bah-dee'.",
+            "The d between vowels is flapped: 'bah-dee' sounds like 'bah-ree' with a quick tap."
+          ],
+          "intonationAndChunking": "Do I still have AN-ti-bod-ies↘ — stress AN.",
+          "keyDifference": "Stress the first syllable, AN, not BOD; Chinese speakers often stress the third syllable."
         },
-        "usageNotes": "antibody（抗体，身体造的武器）和 antigen（抗原，入侵者身上的标记）是一对：先有抗原这个『通缉令照片』，身体才照着造抗体。别把两者说反。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "antibody",
+              "explanation": "Plural 'antibodies' (y to ies). Patterns: 'antibodies to/against a virus', 'have antibodies', 'produce antibodies'. Often plural in everyday use. Related: 'antigen' (what an antibody targets)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a clinic lab, a nurse in gloves holds a small vial of drawn blood labeled with a blank sticker, a rack of tubes beside her; close-up, bright clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈæɾ̃iˌbɑɾi/"
       }
     },
     {
       "id": "14",
       "word": "antigen",
       "chinese": "抗原",
-      "ipa": "ˈæntɪdʒən",
+      "ipa": "/ˈæɾ̃ɪdʒən/",
       "image": "vocab/bacteria-viruses/14.webp",
       "analysis": {
-        "sense": "A substance — usually part of a pathogen — that triggers the immune system to react and produce antibodies against it.",
-        "definition": "Any molecule the immune system treats as foreign and worth attacking: antigens sit on the surface of viruses and bacteria, and rapid antigen tests look for them directly.",
-        "examples": [
-          "The rapid antigen test came back positive.",
-          "Vaccines present a harmless antigen so the body can practice its response."
-        ],
-        "forms": [
-          "antigens"
-        ],
-        "wordFamily": [
-          {
-            "word": "antibody",
-            "pos": "noun",
-            "chinese": "抗体"
-          },
-          {
-            "word": "antigen test",
-            "pos": "noun",
-            "chinese": "抗原检测"
-          }
-        ],
-        "synonyms": [
-          "foreign substance"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "antibody"
-        ],
-        "history": "由 anti- 加希腊语 -gen（产生）构成的缩合词，本义是『促使（抗体）产生的东西』；名字本身就写明了它的功能：抗原是因，抗体是果。",
-        "mnemonic": "antigen 的名字自带剧本：它一出现，就『催产』抗体——抗原负责触发，抗体负责攻击。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Antigen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学专业词；疫情期间 antigen test（抗原快筛）让这个词进入了美国千家万户。"
-        },
+        "translation": "抗原",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人家用快筛盒上印的 antigen test 就是这个词。",
+          "explanation": "Yes — 'antigen' is a standard American medical term, and since COVID-19 most Americans know it from 'rapid antigen tests'.",
           "evidence": [
-            "美国药房出售的 at-home antigen tests",
-            "美国学校通知里常写 antigen testing"
+            "'Rapid antigen test' and 'at-home antigen test' are familiar American phrases from 2021 onward.",
+            "Outside testing, the word is mostly used by doctors and science writers.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "antigen",
+            "chinese": "抗原",
+            "ipa": "/ˈæntɪdʒən/",
+            "originalMeaning": "A substance, usually a protein on the surface of a virus, bacterium or foreign cell, that the immune system recognizes and responds to by making antibodies.",
+            "synonyms": [
+              "immunogen"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The vaccine teaches the body to recognize an antigen on the virus's surface.",
+              "Blood types are defined by which antigens sit on the red blood cells."
+            ],
+            "historicalEvolution": "From German 'Antigen', coined around 1900 from 'anti-' (against, as in 'antibody') + '-gen' (producing), meaning something that generates antibodies."
+          },
+          {
+            "term": "rapid antigen test",
+            "chinese": "快速抗原检测",
+            "ipa": "/ˈræpɪd ˈæntɪdʒən ˌtɛst/",
+            "originalMeaning": "A quick test, often done at home with a nose swab, that detects proteins from a virus and gives results in about 15 minutes.",
+            "synonyms": [
+              "rapid test",
+              "at-home test",
+              "home test"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I took a rapid antigen test before visiting my grandmother.",
+              "A rapid antigen test is less sensitive than a PCR test."
+            ],
+            "historicalEvolution": "A descriptive compound that became everyday American vocabulary in 2021 during the COVID-19 pandemic."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæn tɪ dʒən",
-          "fastIpa": "ˈæntɪdʒən",
-          "notes": "重音在第一音节；-gen 读 /dʒən/，别读成『根』。"
+          "slowIpa": "/ˈæn.tɪ.dʒən/",
+          "fastIpa": "/ˈæɾ̃ɪdʒən/",
+          "carefulSpeakerGuide": "Three syllables: AN-tih-jin, stress on AN. Use /æ/ as in 'cat' and a soft g /dʒ/.",
+          "fastSpeechFeatures": [
+            "After n the t can drop: 'AN-ih-jin'.",
+            "The last vowel reduces to schwa: -jun."
+          ],
+          "intonationAndChunking": "I took a RAP-id AN-ti-gen test↘ — stress AN.",
+          "keyDifference": "Use a soft g /dʒ/ and stress the first syllable; 'an-ti-GEN' with a hard g is wrong."
         },
-        "usageNotes": "antigen test（抗原检测）查的是病原体本身的零件，antibody test（抗体检测）查的是身体留下的免疫记录——一个查『现在有没有』，一个查『以前得过没』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "antigen",
+              "explanation": "Plural 'antigens'. Patterns: 'an antigen on the surface of...', 'detect an antigen'. Attributive: 'antigen test'. Do not confuse with 'antibody': the antigen is the target; the antibody is the body's response."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a kitchen table at home, a man reads a plastic rapid test cassette while the swab and its box lie beside a cup of coffee; close-up, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈæɾ̃ɪdʒən/"
       }
     },
     {
       "id": "15",
       "word": "resistance",
       "chinese": "抗性；抗药性",
-      "ipa": "rɪˈzɪstəns",
+      "ipa": "/rɪˈzɪstəns/",
       "image": "vocab/bacteria-viruses/15.webp",
       "analysis": {
-        "sense": "The ability of bacteria to survive and keep growing despite a drug meant to kill them — antibiotic resistance; in general, the act of fighting against something.",
-        "definition": "When bacteria evolve so an antibiotic no longer works on them, that is resistance; doctors call antibiotic resistance one of the biggest threats in modern medicine.",
-        "examples": [
-          "Antibiotic resistance makes some infections very hard to treat.",
-          "Overusing antibiotics speeds up resistance in bacteria."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "resistant",
-            "pos": "adjective",
-            "chinese": "有抗性的；耐药的"
-          },
-          {
-            "word": "resist",
-            "pos": "verb",
-            "chinese": "抵抗；抗拒"
-          }
-        ],
-        "synonyms": [
-          "drug resistance",
-          "immunity (of germs)"
-        ],
-        "antonyms": [
-          "susceptibility",
-          "sensitivity"
-        ],
-        "confusables": [
-          "resistant"
-        ],
-        "history": "源自拉丁语 resistere（站住、顶住），由 re-（回）加 sistere（站立）构成；字面是『顶回去、站着不倒』——细菌顶住了药物，就是抗性。",
-        "mnemonic": "resistance 里有 sist（站）：药物压过来，细菌还站着不倒，这就是抗药性。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Resistance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "本卡取微生物抗药性义；resistance 的通用义是『抵抗、阻力』，健身与电学语境也常见。"
-        },
+        "translation": "耐药性；抗药性",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公共卫生机构把 antibiotic resistance 列为重大威胁，报道极多。",
+          "explanation": "Yes — 'resistance' is the standard American term, especially in 'antibiotic resistance' and 'drug resistance', common in news and medicine.",
           "evidence": [
-            "美国 CDC 常用说法 antibiotic resistance is rising",
-            "美国新闻里的 drug-resistant bacteria（耐药菌）"
+            "The CDC calls antibiotic resistance one of the world's most urgent public-health threats.",
+            "Doctors say bacteria 'develop resistance' or are 'resistant to' a drug.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "resistance",
+            "chinese": "耐药性；抗药性",
+            "ipa": "/rɪˈzɪstəns/",
+            "originalMeaning": "The ability of a microbe to survive and keep growing despite a drug designed to kill or stop it; more broadly, the ability to withstand an infection or disease.",
+            "synonyms": [
+              "drug resistance",
+              "immunity",
+              "tolerance"
+            ],
+            "antonyms": [
+              "susceptibility",
+              "sensitivity"
+            ],
+            "examples": [
+              "Overusing antibiotics speeds up resistance in bacteria.",
+              "Doctors test the bacteria for resistance before choosing a drug."
+            ],
+            "historicalEvolution": "From French 'résistance', from Latin 'resistere', to stand against (re- 'back' + 'sistere' 'to stand'). It meant opposition from the 1300s; the medical sense of withstanding disease appeared in the 1800s, and drug resistance became a topic in the 1940s soon after penicillin."
+          },
+          {
+            "term": "antibiotic resistance",
+            "chinese": "抗生素耐药性",
+            "ipa": "/ˌæntibaɪˈɑtɪk rɪˈzɪstəns/",
+            "originalMeaning": "The ability of bacteria to survive antibiotics that once killed them, making infections harder to treat.",
+            "synonyms": [
+              "antimicrobial resistance",
+              "drug resistance",
+              "AMR"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Antibiotic resistance could make simple infections deadly again.",
+              "Farmers are under pressure to cut antibiotic use to slow antibiotic resistance."
+            ],
+            "historicalEvolution": "A standard phrase since the 1950s; 'antimicrobial resistance' (AMR) is the broader term used by global health agencies."
+          },
+          {
+            "term": "build up resistance",
+            "chinese": "产生抗药性",
+            "ipa": "/ˈbɪld ˈʌp rɪˈzɪstəns/",
+            "originalMeaning": "To gradually develop the ability to withstand something, such as a drug or a disease.",
+            "synonyms": [
+              "develop resistance",
+              "become resistant"
+            ],
+            "antonyms": [
+              "lose resistance"
+            ],
+            "examples": [
+              "Bacteria can build up resistance if you stop your antibiotics too early.",
+              "Some people build up resistance to sleeping pills over time."
+            ],
+            "historicalEvolution": "From the phrasal verb 'build up' (to increase gradually), used of resistance and tolerance since the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈzɪs təns",
-          "fastIpa": "rɪˈzɪstəns",
-          "notes": "重音在第二音节；-sis- 读 /zɪs/，别按海报读成 /zes/。"
+          "slowIpa": "/rɪ.ˈzɪs.təns/",
+          "fastIpa": "/rɪˈzɪstəns/",
+          "carefulSpeakerGuide": "Three syllables: rih-ZIS-tunce, stress on ZIS. The s in the second syllable is voiced /z/. The last syllable is a weak 'tuns'.",
+          "fastSpeechFeatures": [
+            "The final syllable reduces: /təns/; the t may be lightly released or nearly dropped.",
+            "The first vowel is a weak 'rih', not 'ree'."
+          ],
+          "intonationAndChunking": "an-ti-bi-OT-ic re-SIS-tance↘ — stress OT and SIS.",
+          "keyDifference": "Voice the first s as /z/ (ri-ZIS) and stress ZIS; 'ree-sis-tance' with s and flat stress is the error."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『抗性』，在本帖细菌语境里它主要指『抗药性』（antibiotic resistance），本卡已补全。海报标音把中间元音写成 e，本卡按美式 rɪˈzɪstəns 重标。"
+        "grammar": {
+          "structure": "Uncountable noun (also countable in some senses)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "resistance",
+              "explanation": "Usually uncountable: 'resistance to penicillin', 'drug resistance'. The preposition is 'to'. Word family: 'resist' (verb), 'resistant' (adjective: 'resistant to antibiotics', 'drug-resistant')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a microbiology lab, a scientist compares two agar plates side by side, one clear around white antibiotic discs and one fully covered with bacterial growth; close-up, bright clean light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪˈzɪstəns/"
       }
     },
     {
       "id": "16",
       "word": "mutation",
       "chinese": "突变",
-      "ipa": "mjuˈteɪʃən",
+      "ipa": "/mjuˈteɪʃən/",
       "image": "vocab/bacteria-viruses/16.webp",
       "analysis": {
-        "sense": "A permanent change in the genetic code of an organism or virus, which can make it behave differently — for example, spread faster.",
-        "definition": "A random change in DNA or RNA that is passed on when a cell or virus copies itself; most mutations do nothing, but some create new variants.",
-        "examples": [
-          "A mutation made this version of the virus spread faster.",
-          "Scientists track each new mutation in the virus's genes."
-        ],
-        "forms": [
-          "mutations"
-        ],
-        "wordFamily": [
-          {
-            "word": "mutate",
-            "pos": "verb",
-            "chinese": "突变；变异"
-          },
-          {
-            "word": "mutant",
-            "pos": "noun",
-            "chinese": "突变体；变种"
-          }
-        ],
-        "synonyms": [
-          "genetic change",
-          "variation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "mutagen"
-        ],
-        "history": "源自拉丁语 mutatio（变化），来自 mutare（改变），与 mutual 里的『交换、改变』同根；基因在复制时『改了一个字』，就是突变。",
-        "mnemonic": "mutation 的核心就是 change：基因抄写时改错一个字，新版本就诞生了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Mutation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "科普与新闻里高频，疫情报道让 mutation 成为美国大众熟词；语气中性偏专业。"
-        },
+        "translation": "突变",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国疫情报道里 mutation 与 variant 是成对高频词。",
+          "explanation": "Yes — 'mutation' is the standard American word in science and news, and Americans use it for viral variants and genetic changes in people.",
           "evidence": [
-            "美国新闻常写 a new mutation in the virus",
-            "美国科普说法 random mutations drive evolution"
+            "News coverage uses 'mutation' for changes that create new virus variants.",
+            "Americans also hear 'genetic mutation', as in the 'BRCA mutation' linked to breast cancer.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "mutation",
+            "chinese": "突变",
+            "ipa": "/mjuˈteɪʃən/",
+            "originalMeaning": "A permanent change in the DNA or RNA sequence of an organism or virus, which may be harmless, harmful or occasionally helpful and can be passed on.",
+            "synonyms": [
+              "genetic change",
+              "alteration"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A single mutation can help a virus spread more easily.",
+              "She had genetic testing to see whether she carried the family mutation."
+            ],
+            "historicalEvolution": "From Latin 'mutatio', a change, from 'mutare', to change. In English it meant change in general from the late 1300s; the biological sense was introduced around 1901 by Hugo de Vries."
+          },
+          {
+            "term": "genetic mutation",
+            "chinese": "基因突变",
+            "ipa": "/dʒəˈnɛtɪk mjuˈteɪʃən/",
+            "originalMeaning": "A change in a gene, inherited or acquired, that can affect how a cell or organism works.",
+            "synonyms": [
+              "gene mutation",
+              "genetic variant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The disease is caused by a rare genetic mutation.",
+              "Some genetic mutations give people resistance to certain infections."
+            ],
+            "historicalEvolution": "A standard 20th-century scientific phrase; doctors now often say 'genetic variant' to sound less alarming."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mju ˈteɪ ʃən",
-          "fastIpa": "mjuˈteɪʃən",
-          "notes": "重音在第二音节；开头 mu- 读 /mju/ 带滑音，-ta- 读 /teɪ/。"
+          "slowIpa": "/mju.ˈteɪ.ʃən/",
+          "fastIpa": "/mjuˈteɪʃən/",
+          "carefulSpeakerGuide": "Three syllables: myoo-TAY-shun, stress on TAY. Start with /mj/ ('myoo', not 'moo'). The stressed vowel is 'ay' /eɪ/.",
+          "fastSpeechFeatures": [
+            "The t at the start of the stressed syllable is fully aspirated, not flapped.",
+            "The last syllable reduces to schwa: -shun."
+          ],
+          "intonationAndChunking": "A SIN-gle mu-TA-tion↘ / can CHANGE everything↘.",
+          "keyDifference": "Keep the y-glide in myoo- and stress TAY."
         },
-        "usageNotes": "mutation（突变，基因层面的改变）是过程和事件，variant（变异株）是突变积累出的结果：先有突变，才有新变异株。海报标音缺 /ɪ/ 等细节，已按美式重标。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mutation",
+              "explanation": "Countable for one change: 'a mutation', 'new mutations'. Uncountable for the process: 'the rate of mutation'. Word family: 'mutate' (verb: 'the virus mutated'), 'mutant' (noun/adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a genetics lab, a scientist points at a monitor showing colored DNA sequence bars while a colleague leans in to look; medium shot, cool screen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mjuˈteɪʃən/"
       }
     },
     {
       "id": "17",
       "word": "toxin",
       "chinese": "毒素",
-      "ipa": "ˈtɑksɪn",
+      "ipa": "/ˈtɑksn̩/",
       "image": "vocab/bacteria-viruses/17.webp",
       "analysis": {
-        "sense": "A poisonous substance made by a living organism — some bacteria release toxins that damage the body and cause symptoms.",
-        "definition": "A poison produced by bacteria, plants, or animals: bacterial toxins, not always the bacteria themselves, are what make people feel sick in many infections and food poisoning.",
-        "examples": [
-          "The bacteria release a toxin that causes severe stomach pain.",
-          "This toxin attacks the nervous system."
-        ],
-        "forms": [
-          "toxins"
-        ],
-        "wordFamily": [
-          {
-            "word": "toxic",
-            "pos": "adjective",
-            "chinese": "有毒的"
-          },
-          {
-            "word": "toxicity",
-            "pos": "noun",
-            "chinese": "毒性"
-          }
-        ],
-        "synonyms": [
-          "poison",
-          "venom (animal-made)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "poison"
-        ],
-        "history": "源自希腊语 toxikon（箭毒），来自 toxon（弓）；古希腊人把毒涂在箭头上，toxin 的老本行就是『箭上的毒』，后专指生物产生的毒物。",
-        "mnemonic": "toxin 出身于箭头上的毒：细菌造出来的毒物，就是 toxin。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Toxin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与食品安全语境标准词；日常夸张说法里的 detox（排毒）与它同根但语境不同。"
-        },
+        "translation": "毒素",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食品安全报道里 bacterial toxin 是常见说法。",
+          "explanation": "Yes — 'toxin' is standard American English in science; in everyday use it is also a wellness buzzword ('flush out toxins') that doctors often criticize as vague.",
           "evidence": [
-            "美国食源性疾病报道常写 a toxin produced by the bacteria",
-            "美国医生说 The toxin is what makes you sick"
+            "Medical uses include 'bacterial toxin' and 'botulinum toxin' (Botox).",
+            "American wellness marketing sells 'detox' products to 'flush toxins'; scientists call this vague.",
+            "In science, a toxin is made by a living thing; a man-made poison is a 'toxicant' or simply a 'poison'."
           ]
         },
+        "terms": [
+          {
+            "term": "toxin",
+            "chinese": "毒素",
+            "ipa": "/ˈtɑksən/",
+            "originalMeaning": "A poisonous substance produced by a living organism, such as a bacterium, plant or animal, that harms the body.",
+            "synonyms": [
+              "poison",
+              "venom"
+            ],
+            "antonyms": [
+              "antitoxin",
+              "antidote"
+            ],
+            "examples": [
+              "Some food poisoning is caused by toxins the bacteria release, not by the bacteria themselves.",
+              "Puffer fish contain a toxin that can be deadly if the fish is prepared incorrectly."
+            ],
+            "historicalEvolution": "Formed in the 1880s from 'toxic' + '-in', ultimately from Greek 'toxikon', poison for arrows (from 'toxon', bow). It was coined as scientists found that bacteria produce poisons."
+          },
+          {
+            "term": "flush out toxins",
+            "chinese": "排毒",
+            "ipa": "/ˈflʌʃ ˈaʊt ˈtɑksənz/",
+            "originalMeaning": "An informal wellness phrase meaning to clear supposed harmful substances from the body, often by drinking water or using detox products; scientifically vague.",
+            "synonyms": [
+              "detox",
+              "cleanse"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The juice bar claims its green smoothie will flush out toxins.",
+              "My doctor said the kidneys and liver flush out toxins on their own, no cleanse needed."
+            ],
+            "historicalEvolution": "A phrase from American health and diet marketing from the late 20th century, built on the phrasal verb 'flush out'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɑk sɪn",
-          "fastIpa": "ˈtɑksɪn",
-          "notes": "重音在第一音节；tox- 读 /tɑk/，-in 读 /sɪn/ 别读成『辛』的重音。"
+          "slowIpa": "/ˈtɑk.sən/",
+          "fastIpa": "/ˈtɑksn̩/",
+          "carefulSpeakerGuide": "Two syllables: TAHK-sin, stress on the first. Use the open American 'ah', not 'oh'. The x is /ks/.",
+          "fastSpeechFeatures": [
+            "The final syllable can be a syllabic n: TAHK-sn.",
+            "Plural 'toxins' ends in a voiced /z/."
+          ],
+          "intonationAndChunking": "The BAC-te-ri-a / re-LEASE a TOX-in↘.",
+          "keyDifference": "Use the American 'ah' in TOX, and do not confuse 'toxin' (the substance) with 'toxic' (the adjective)."
         },
-        "usageNotes": "toxin 专指『生物产生的』毒（细菌、动植物），化学合成的毒物用 poison 更合适；蛇毒液作为名词还常说 venom。海报标音用 o，已按美式 ˈtɑksɪn 重标。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toxin",
+              "explanation": "Plural 'toxins'. Patterns: 'produce/release a toxin', 'exposure to toxins'. Word family: 'toxic' (adjective), 'toxicity' (noun), 'detox'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a seafood restaurant kitchen, a licensed chef in whites carefully trims a puffer fish on a cutting board with a long knife; close-up on hands, focused warm light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɑksn̩/"
       }
     },
     {
       "id": "18",
       "word": "lysosome",
       "chinese": "溶酶体",
-      "ipa": "ˈlaɪsəˌsoʊm",
+      "ipa": "/ˈlaɪsəsoʊm/",
       "image": "vocab/bacteria-viruses/18.webp",
       "analysis": {
-        "sense": "A small sac inside a cell filled with enzymes that break down waste, worn-out parts, and invading germs — the cell's cleanup crew.",
-        "definition": "An organelle inside cells that digests waste and destroys swallowed bacteria with powerful enzymes; without lysosomes, garbage would pile up inside the cell.",
-        "examples": [
-          "Lysosomes break down old cell parts and recycle the pieces.",
-          "Inside the cell, a lysosome can digest an invading bacterium."
-        ],
-        "forms": [
-          "lysosomes"
-        ],
-        "wordFamily": [
-          {
-            "word": "enzyme",
-            "pos": "noun",
-            "chinese": "酶"
-          },
-          {
-            "word": "lysozyme",
-            "pos": "noun",
-            "chinese": "溶菌酶"
-          }
-        ],
-        "synonyms": [
-          "digestive sac (of a cell)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "lysozyme"
-        ],
-        "history": "由希腊语 lysis（溶解、分解）加 soma（体）构成，字面是『负责溶解的小体』；20 世纪 50 年代发现这种细胞器时，按它的消化功能命了名。",
-        "mnemonic": "lysosome = lyso（溶解）+ some（小体）：细胞里专门溶解垃圾的小体，就是溶酶体。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Lysosome' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "细胞生物学专业词，美国高中与大学生物课必学；日常口语几乎不用。"
-        },
+        "translation": "溶酶体",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国生物教材里 lysosome 是细胞器清单的固定成员。",
+          "explanation": "Yes — 'lysosome' is the standard American term in biology, but it is a textbook word heard mostly in science classes and research.",
           "evidence": [
-            "美国生物课常说 the lysosome is the cell's cleanup crew",
-            "美式发音 -some 读 /soʊm/"
+            "Standard in US high school and college biology courses alongside 'mitochondria' and 'ribosome'.",
+            "Rarely used outside science; laypeople may know it only from school.",
+            "Shared international scientific term."
           ]
         },
+        "terms": [
+          {
+            "term": "lysosome",
+            "chinese": "溶酶体",
+            "ipa": "/ˈlaɪsəˌsoʊm/",
+            "originalMeaning": "A small membrane-bound organelle in animal cells containing digestive enzymes that break down waste, worn-out cell parts and engulfed bacteria.",
+            "synonyms": [
+              "organelle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "White blood cells use lysosomes to destroy the bacteria they swallow.",
+              "On the biology test we had to label the lysosome on a diagram of an animal cell."
+            ],
+            "historicalEvolution": "From Greek 'lysis' (loosening, dissolving) + 'sōma' (body). Christian de Duve named it in 1955 after discovering it, work that earned him a Nobel Prize in 1974."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlaɪ sə ˌsoʊm",
-          "fastIpa": "ˈlaɪsəˌsoʊm",
-          "notes": "主重音在第一音节；-some 读 /soʊm/，别按海报读成 /suːm/。"
+          "slowIpa": "/ˈlaɪ.sə.ˌsoʊm/",
+          "fastIpa": "/ˈlaɪsəsoʊm/",
+          "carefulSpeakerGuide": "Three syllables: LY-suh-sohm, main stress on LY. Use 'eye' /aɪ/ in LY and a long o /oʊ/ at the end. Keep the s sounds unvoiced.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to schwa.",
+            "The final m is closed with the lips; do not let it become n."
+          ],
+          "intonationAndChunking": "The LY-so-some / BREAKS DOWN the waste↘.",
+          "keyDifference": "Stress the first syllable and keep the last syllable 'sohm', not 'some' with a short u."
         },
-        "usageNotes": "⚠️ 最易混的一对：lysosome 是『溶酶体』（细胞器，装酶的囊），lysozyme 是『溶菌酶』（一种能溶细菌的酶，眼泪唾液里有）。海报 gloss 溶酶体对应 lysosome，没写错；其标音尾音失真，已重标。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "lysosome",
+              "explanation": "Plural 'lysosomes'. Adjective: 'lysosomal' ('lysosomal storage disease'). Usually with 'the' in textbook descriptions: 'the lysosome digests...'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a biology classroom, a teacher points to a large detailed 3D model of an animal cell on a desk while students lean in to look; medium shot, bright daylight from windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlaɪsəsoʊm/"
       }
     },
     {
       "id": "19",
       "word": "replicate",
       "chinese": "复制",
-      "ipa": "ˈrɛpləˌkeɪt",
+      "ipa": "/ˈrɛpləkeɪt/",
       "image": "vocab/bacteria-viruses/19.webp",
       "analysis": {
-        "sense": "To make exact copies of yourself or itself — what a virus or bacterium does when it multiplies inside a host; also, to repeat a study or result.",
-        "definition": "For viruses, to produce new copies inside a host cell until the cell bursts or releases them; in science generally, to reproduce an experiment or finding.",
-        "examples": [
-          "The virus replicates quickly inside the nose and throat.",
-          "A single bacterium can replicate every twenty minutes."
-        ],
-        "forms": [
-          "replicates",
-          "replicated",
-          "replicating"
-        ],
-        "wordFamily": [
-          {
-            "word": "replication",
-            "pos": "noun",
-            "chinese": "复制（过程）"
-          },
-          {
-            "word": "replica",
-            "pos": "noun",
-            "chinese": "复制品；仿制品"
-          }
-        ],
-        "synonyms": [
-          "copy",
-          "multiply",
-          "reproduce"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "duplicate"
-        ],
-        "history": "源自拉丁语 replicare（折回、重复），由 re-（再）加 plicare（折叠）构成；本义是『再折一次』，引申为照原样再做一份——复制就是这样来的。",
-        "mnemonic": "replicate 是『照着再折一份』：病毒在细胞里一份变两份、两份变四份，就是复制。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Replicate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生物学与科研语境高频；美国疫情科普里 virus replicates 是核心句型。"
-        },
+        "translation": "复制；自我复制",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国科普报道病毒增殖时 replicate 是标准动词。",
+          "explanation": "Yes — 'replicate' is the standard American term for a virus or cell making copies of itself; it is also common in science for repeating a study.",
           "evidence": [
-            "美国科普常写 the virus replicates in the airways",
-            "科研新闻里的 replicate the study（重复实验）"
+            "Science writing says viruses 'replicate inside host cells'; everyday speech prefers 'multiply' or 'copy itself'.",
+            "'Replicate the results' is a standard phrase in American research and news about science.",
+            "Somewhat formal; in casual talk Americans say 'copy'."
           ]
         },
+        "terms": [
+          {
+            "term": "replicate",
+            "chinese": "复制；自我复制",
+            "ipa": "/ˈrɛplɪˌkeɪt/",
+            "originalMeaning": "Of a virus, cell or molecule, to make copies of itself; more generally, to reproduce or repeat something exactly, such as an experiment.",
+            "synonyms": [
+              "multiply",
+              "reproduce",
+              "copy itself"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The virus replicates in the cells lining the throat.",
+              "Cancer cells replicate much faster than normal cells."
+            ],
+            "historicalEvolution": "From Latin 'replicare', to fold back or repeat (re- + 'plicare' 'to fold'). English used it from the late 1300s; the biological sense of copying DNA or reproducing a virus dates from the mid-20th century."
+          },
+          {
+            "term": "replicate the results",
+            "chinese": "重复实验结果",
+            "ipa": "/ˈrɛplɪˌkeɪt ðə rɪˈzʌlts/",
+            "originalMeaning": "To repeat a study or experiment and get the same findings, confirming that they are reliable.",
+            "synonyms": [
+              "reproduce the findings",
+              "duplicate the results"
+            ],
+            "antonyms": [
+              "fail to replicate"
+            ],
+            "examples": [
+              "Other labs couldn't replicate the results, so the paper was retracted.",
+              "We need a bigger sample to replicate the results."
+            ],
+            "historicalEvolution": "A standard phrase in the scientific method since the mid-20th century; the 'replication crisis' of the 2010s made it common in news."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛ plə ˌkeɪt",
-          "fastIpa": "ˈrɛpləˌkeɪt",
-          "notes": "主重音在第一音节；中间 -pli- 弱读 /plə/，别读成海报那样一字一顿。"
+          "slowIpa": "/ˈrɛp.lɪ.ˌkeɪt/",
+          "fastIpa": "/ˈrɛpləkeɪt/",
+          "carefulSpeakerGuide": "Three syllables: REP-lih-kate, main stress on REP, lighter stress on KATE. The final t is often unreleased.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to schwa: REP-luh-kate.",
+            "Before a vowel in the past tense the t flaps: 'replicated' sounds like REP-luh-kay-did."
+          ],
+          "intonationAndChunking": "The VI-rus / REP-li-cates in-SIDE the cell↘.",
+          "keyDifference": "Stress REP, not KATE; and pronounce the final t, or hold it unreleased, without adding a vowel."
         },
-        "usageNotes": "⚠️ 海报标音漏掉中间的弱读 /ə/，本卡按美式 ˈrɛpləˌkeɪt 重标。病毒自己不会复制——它要钻进 host cell（宿主细胞）借别人的机器复制，这正是它和细菌最大的不同。"
+        "grammar": {
+          "structure": "Regular verb (intransitive and transitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "replicate",
+              "explanation": "Forms: 'replicates', 'replicated', 'replicating'. Intransitive for viruses and cells ('the virus replicates'); transitive for studies ('replicate a finding'). Noun: 'replication'. Adjective: 'replicable'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a virology lab, a researcher in a white coat watches a monitor showing a magnified time-lapse of cells, her colleague taking notes beside her; medium shot, cool blue screen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛpləkeɪt/"
       }
     },
     {
       "id": "20",
       "word": "pathogenic",
       "chinese": "致病的",
-      "ipa": "ˌpæθəˈdʒɛnɪk",
+      "ipa": "/ˌpæθəˈdʒɛnɪk/",
       "image": "vocab/bacteria-viruses/20.webp",
       "analysis": {
-        "sense": "Able to cause disease — used for bacteria, viruses, and other microbes that make people, animals, or plants sick.",
-        "definition": "Disease-causing: a pathogenic bacterium is one that harms its host, unlike the many harmless or helpful bacteria living on and in us.",
-        "examples": [
-          "Only a few of these bacteria are pathogenic to humans.",
-          "The test checks whether the strain is pathogenic."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pathogen",
-            "pos": "noun",
-            "chinese": "病原体"
-          },
-          {
-            "word": "pathogenicity",
-            "pos": "noun",
-            "chinese": "致病性"
-          }
-        ],
-        "synonyms": [
-          "disease-causing",
-          "harmful (of microbes)"
-        ],
-        "antonyms": [
-          "harmless",
-          "nonpathogenic"
-        ],
-        "confusables": [
-          "pathogen"
-        ],
-        "history": "由希腊语 pathos（疾病）加 -genic（产生的）构成，字面是『能产生疾病的』；它是 pathogen（病原体）对应的形容词，19 世纪细菌学说兴起时进入医学英语。",
-        "mnemonic": "pathogenic 是 pathogen 的形容词版：pathogen 是『致病的东西』，pathogenic 是『致病的』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Pathogenic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学专业形容词，检验报告与论文高频；日常口语里普通人会说 It can make you sick。"
-        },
+        "translation": "致病的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国实验室报告描述菌株时 pathogenic 是标准用词。",
+          "explanation": "Yes — 'pathogenic' is standard American English in science and medicine, but too technical for casual speech, where people say 'harmful' or 'that make you sick'.",
           "evidence": [
-            "美国检验报告常写 pathogenic bacteria detected",
-            "美式发音 -gen- 读 /dʒɛn/，重音在此"
+            "Used in phrases like 'pathogenic bacteria', 'pathogenic E. coli' and 'highly pathogenic avian influenza' in USDA and news reports.",
+            "Casual speakers would say 'harmful bacteria' or 'bad bacteria'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "pathogenic",
+            "chinese": "致病的",
+            "ipa": "/ˌpæθəˈdʒɛnɪk/",
+            "originalMeaning": "Capable of causing disease; describing a microorganism or agent that makes its host sick.",
+            "synonyms": [
+              "disease-causing",
+              "harmful",
+              "infectious"
+            ],
+            "antonyms": [
+              "nonpathogenic",
+              "harmless",
+              "benign"
+            ],
+            "examples": [
+              "Most strains of E. coli are harmless, but a few are highly pathogenic.",
+              "The lab is approved to handle pathogenic organisms."
+            ],
+            "historicalEvolution": "From 'pathogen' + '-ic', or from Greek 'pathos' (suffering) + '-genic' (producing). Recorded in English from the mid-1800s."
+          },
+          {
+            "term": "highly pathogenic",
+            "chinese": "高致病性的",
+            "ipa": "/ˈhaɪli ˌpæθəˈdʒɛnɪk/",
+            "originalMeaning": "Extremely likely to cause severe disease; used officially for dangerous strains, especially bird flu.",
+            "synonyms": [
+              "highly virulent",
+              "deadly"
+            ],
+            "antonyms": [
+              "low pathogenic"
+            ],
+            "examples": [
+              "Highly pathogenic bird flu forced the farm to cull its entire flock.",
+              "Officials confirmed a highly pathogenic strain in wild ducks."
+            ],
+            "historicalEvolution": "An official classification used by veterinary and agricultural agencies, as in 'highly pathogenic avian influenza' (HPAI), common in US news."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌpæ θə ˈdʒɛ nɪk",
-          "fastIpa": "ˌpæθəˈdʒɛnɪk",
-          "notes": "主重音在第三音节 -gen-；-nic 读 /nɪk/ 收尾干净。"
+          "slowIpa": "/ˌpæθ.ə.ˈdʒɛn.ɪk/",
+          "fastIpa": "/ˌpæθəˈdʒɛnɪk/",
+          "carefulSpeakerGuide": "Four syllables: path-uh-JEN-ik, main stress on JEN. Use /æ/ in the first syllable and th /θ/. The g is soft /dʒ/.",
+          "fastSpeechFeatures": [
+            "The second vowel reduces to schwa.",
+            "The final k is often unreleased before a consonant: 'pathogenic strain'."
+          ],
+          "intonationAndChunking": "a HIGH-ly path-o-GEN-ic STRAIN↘.",
+          "keyDifference": "Move the stress to JEN; in 'pathogen' it is on PATH, but in 'pathogenic' it shifts to the third syllable."
         },
-        "usageNotes": "本条是第 05 条 pathogen 的形容词搭档：名词说『病原体』，形容词说『致病的』。海报标音把 -gen- 的元音写成 eɪ 一类音，本卡按美式 ˌpæθəˈdʒɛnɪk 重标。"
+        "grammar": {
+          "structure": "Adjective (mostly non-gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "pathogenic",
+              "explanation": "Mostly attributive: 'pathogenic bacteria', 'pathogenic strains'. Modified by 'highly' or 'potentially'. Antonym prefix: 'nonpathogenic'. Noun forms: 'pathogen', 'pathogenicity'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a poultry farm at dawn, workers in white protective suits and masks stand by a long barn while a veterinarian collects a swab sample from a chicken; medium-wide shot, soft overcast light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌpæθəˈdʒɛnɪk/"
       }
     }
   ]

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import type { SentenceData, StoredItem, WordAnalysis } from '../../types.ts';
+import type { SentenceData, StoredItem } from '../../types.ts';
+import { EYE_GUNK_ANALYSIS as analysis } from '../support/word-analysis-fixture.ts';
 import type { VocabTheme, VocabWord } from '../../services/vocabCatalog.ts';
 import { catalogProgressKind } from '../../services/catalogProgressIdentity.ts';
 import { isOwnSentence } from '../../services/learningLoop/standing.ts';
@@ -12,12 +13,11 @@ import { filterVocabWords } from '../../views/reading/vocabFilter.ts';
 
 // The themed Vocabulary's deletions (services/vocabDeletions): catalogDeletions' rules for kind 'vocab'.
 
-const analysis = { examples: ['One.', 'Two.'], register: { level: '中性' }, pronunciation: { fastIpa: '/x/' } } as unknown as WordAnalysis;
-
 const word = (themeId: string, n: number, text: string, chinese: string): VocabWord => ({
   id: `${themeId}:${String(n).padStart(2, '0')}`,
   themeId,
   themeTitle: themeId,
+  themeName: themeId,
   word: text,
   ipa: '/x/',
   chinese,

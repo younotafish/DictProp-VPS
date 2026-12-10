@@ -12,1414 +12,1685 @@
       "id": "01",
       "word": "corpulent",
       "chinese": "肥胖的",
-      "ipa": "ˈkɔrpjələnt",
+      "ipa": "/ˈkɔrpjələnt/",
       "image": "vocab/body-types/01.webp",
       "analysis": {
-        "sense": "Noticeably fat, especially in a heavy, bulky way; a formal, somewhat old-fashioned word for a very overweight body.",
-        "definition": "Very fat and heavy-bodied; used more in writing than in everyday speech, and softer-sounding than 'obese' but still direct about size.",
-        "examples": [
-          "The corpulent man squeezed carefully into the airplane seat.",
-          "In the old novel, the mayor is described as corpulent and red-faced."
-        ],
-        "forms": [
-          "more corpulent",
-          "most corpulent"
-        ],
-        "wordFamily": [
-          {
-            "word": "corpulence",
-            "pos": "noun",
-            "chinese": "肥胖；臃肿"
-          }
-        ],
-        "synonyms": [
-          "obese",
-          "overweight",
-          "portly"
-        ],
-        "antonyms": [
-          "slim",
-          "lean",
-          "skinny"
-        ],
-        "confusables": [
-          "corporate",
-          "corpse"
-        ],
-        "history": "源自拉丁语 corpulentus（肥大的），来自 corpus（身体）；字面就是『身体的量很大』，17 世纪起在英语里专指体态肥胖，语气比 fat 文雅、比 obese 少医学味。",
-        "mnemonic": "corpulent 里有 corp（身体，如 corporation 的 corp 不是，但 corpse/corps 同根）：身体『量大』就是肥胖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Corpulent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式偏书面，日常口语里美国人很少当面这样说人，更多用 heavy 或 overweight；小说和新闻评论里更常见。"
-        },
+        "translation": "肥胖的；臃肿的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用书面词；美国报刊描写人物体态时仍会用 corpulent。",
+          "explanation": "Yes, but mainly in writing — Americans understand 'corpulent', yet it sounds formal and old-fashioned; in speech they say 'overweight', 'heavy' or 'obese'.",
           "evidence": [
-            "美国小说与评论中描写体态的 corpulent gentleman",
-            "日常口语中被 heavy / overweight 取代大半"
+            "Found in novels, history writing and descriptions of 19th-century figures ('a corpulent banker'), rarely in conversation.",
+            "Doctors and news reports use 'obese' or 'overweight' instead.",
+            "Its formality can sound mocking or comic when applied to someone today."
           ]
         },
+        "terms": [
+          {
+            "term": "corpulent",
+            "chinese": "肥胖的",
+            "ipa": "/ˈkɔrpjələnt/",
+            "originalMeaning": "Having a large, heavy, fat body; formal and somewhat dated, often used in literary or historical descriptions.",
+            "synonyms": [
+              "obese",
+              "portly",
+              "rotund",
+              "stout"
+            ],
+            "antonyms": [
+              "thin",
+              "slender",
+              "skinny"
+            ],
+            "examples": [
+              "The portrait showed a corpulent mayor in a tight velvet coat.",
+              "The novel's villain is a corpulent, wheezing landlord who never leaves his chair."
+            ],
+            "historicalEvolution": "Borrowed in the 1400s from Latin 'corpulentus', from 'corpus' (body). It first meant simply 'bodily' or 'solid', then narrowed to 'fat' by the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɔr pjə lənt",
-          "fastIpa": "ˈkɔrpjələnt",
-          "notes": "重音在第一音节；美式带 r 音 /kɔr/，中间 pj 连读别拆成两个重音节。"
+          "slowIpa": "/ˈkɔr.pjə.lənt/",
+          "fastIpa": "/ˈkɔrpjələnt/",
+          "carefulSpeakerGuide": "Three syllables: COR-pyuh-lent, stress on the first. Strong American r after the o, a 'y' glide after p, and two weak schwa vowels.",
+          "fastSpeechFeatures": [
+            "The second and third syllables reduce to schwa: /pjə.lənt/.",
+            "The final t is often unreleased: /ˈkɔrpjələnt̚/."
+          ],
+          "intonationAndChunking": "In 'a CORpulent MAN' the stress falls on COR- and MAN, with the middle syllables light and quick.",
+          "keyDifference": "Keep the 'y' glide after p ('pyuh'), and keep the second and third vowels weak; don't say 'cor-POO-lent'."
         },
-        "usageNotes": "⚠️ 海报 IPA 用英式长音 [ɔː] 且无 r 音感，本卡按美式 ˈkɔrpjələnt 收录。corpulent 语气正式，当面形容真人容易冒犯，日常请优先用 heavy 或 overweight。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "corpulent",
+              "explanation": "Used before a noun ('a corpulent man') or after a linking verb ('he had grown corpulent'). Comparative 'more corpulent'. Noun: 'corpulence'. It describes the whole body, not one part, so 'corpulent arms' is unusual."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a very heavyset older man in a Victorian-style three-piece suit seated in a leather armchair in a wood-paneled study, waistcoat straining, warm lamplight, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɔrpjələnt/"
       }
     },
     {
       "id": "02",
       "word": "trim",
       "chinese": "匀称的",
-      "ipa": "trɪm",
+      "ipa": "/trɪm/",
       "image": "vocab/body-types/02.webp",
       "analysis": {
-        "sense": "Neat, slim, and in good shape; a body that looks fit and well-proportioned, with no extra fat.",
-        "definition": "Slim and fit in an attractive, tidy way — the body shape people associate with regular exercise and good health.",
-        "examples": [
-          "At sixty, she stays trim by swimming every morning.",
-          "He has the trim build of a high-school athlete."
-        ],
-        "forms": [
-          "trimmer",
-          "trimmest"
-        ],
-        "wordFamily": [
-          {
-            "word": "trim",
-            "pos": "verb",
-            "chinese": "修剪；使匀称"
-          },
-          {
-            "word": "trimness",
-            "pos": "noun",
-            "chinese": "匀称；整洁"
-          }
-        ],
-        "synonyms": [
-          "fit",
-          "slim",
-          "lean"
-        ],
-        "antonyms": [
-          "overweight",
-          "flabby",
-          "out of shape"
-        ],
-        "confusables": [
-          "slim"
-        ],
-        "history": "源自古英语 trymman（使强壮、整理好），本义是『把状态调好』；形容体型时引申为线条利落、没有赘肉的匀称。",
-        "mnemonic": "trim 本是『修剪整齐』：身材像被修剪整齐过一样利落匀称，就是 trim。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Trim' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，语气是夸奖；健身语境里 stay trim / keep trim 是高频说法。"
-        },
+        "translation": "苗条健美的；匀称的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健身与健康类内容里 trim 是标准褒义词。",
+          "explanation": "Yes — 'trim' is natural American English for a slim, fit body, used approvingly in conversation, fitness writing and descriptions.",
           "evidence": [
-            "美国健身杂志标题常见的 stay trim",
-            "夸人状态好时说 You look trim"
+            "Common in phrases like 'a trim figure', 'stay trim', 'trim and fit'.",
+            "Often used for older adults who have kept in shape ('a trim sixty-year-old').",
+            "Sounds neat and positive, less dramatic than 'skinny' or 'ripped'."
           ]
         },
+        "terms": [
+          {
+            "term": "trim",
+            "chinese": "苗条健美的",
+            "ipa": "/trɪm/",
+            "originalMeaning": "Slim and fit in a neat, healthy-looking way, with no extra weight.",
+            "synonyms": [
+              "fit",
+              "slim",
+              "lean",
+              "in shape"
+            ],
+            "antonyms": [
+              "flabby",
+              "out of shape",
+              "paunchy"
+            ],
+            "examples": [
+              "My grandfather walks five miles a day and is still trim at eighty.",
+              "She looks trim and rested after her summer of hiking."
+            ],
+            "historicalEvolution": "From Old English 'trymian' (to make firm, arrange). The adjective meaning 'neat, in good order' appeared in the 1500s, and from there it came to describe a neat, fit body."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "trɪm",
-          "fastIpa": "trɪm",
-          "notes": "单音节，短促的 /ɪ/，收尾 m 别拖长。"
+          "slowIpa": "/ˈtrɪm/",
+          "fastIpa": "/trɪm/",
+          "carefulSpeakerGuide": "One syllable: TRIM, with a tight 'tr' cluster (no vowel between t and r), the short 'i' of 'sit', and a closed m.",
+          "fastSpeechFeatures": [
+            "The 'tr' cluster often sounds close to 'chr': /tʃrɪm/.",
+            "Before a vowel the m links: 'trim and fit' /ˈtrɪ mən ˈfɪt/."
+          ],
+          "intonationAndChunking": "In 'a TRIM FIGure' both words take stress; in 'stay TRIM' the adjective is stressed.",
+          "keyDifference": "Keep the vowel short /ɪ/, not 'treem', and don't insert a vowel between t and r."
         },
-        "usageNotes": "trim 既夸匀称也带『紧致利落』感，比 slim 多一层健康有型的意味；它还是动词『修剪』，靠语境区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "trim",
+              "explanation": "Comparative 'trimmer', superlative 'trimmest'. Used before a noun ('a trim waist') or after a verb ('stay trim', 'keep trim'). As a verb, 'trim' means to cut a little off ('trim the hedge', 'trim the budget'); 'trim down' means to lose weight."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a fit, trim man in his sixties jogging along a lakeside path in running clothes, early-morning light, full-body medium-wide shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/trɪm/"
       }
     },
     {
       "id": "03",
       "word": "slim",
       "chinese": "苗条的",
-      "ipa": "slɪm",
+      "ipa": "/slɪm/",
       "image": "vocab/body-types/03.webp",
       "analysis": {
-        "sense": "Thin in an attractive, healthy way — slender, with a neat, well-proportioned figure; a compliment in most contexts.",
-        "definition": "Attractively thin and graceful in build. Unlike skinny, slim sounds positive: it suggests fitness and proportion rather than not eating enough.",
-        "examples": [
-          "She stays slim by walking to work every day.",
-          "He has a slim build and looks great in a suit."
-        ],
-        "forms": [
-          "slimmer",
-          "slimmest",
-          "slimmed",
-          "slimming"
-        ],
-        "wordFamily": [
-          {
-            "word": "slimness",
-            "pos": "noun",
-            "chinese": "苗条"
-          },
-          {
-            "word": "slim",
-            "pos": "verb",
-            "chinese": "变苗条；减肥（尤英式）"
-          }
-        ],
-        "synonyms": [
-          "slender",
-          "lean",
-          "thin"
-        ],
-        "antonyms": [
-          "fat",
-          "chubby",
-          "heavy"
-        ],
-        "confusables": [
-          "slender"
-        ],
-        "history": "源自荷兰语 slim（苗条的；早先还有瘦弱、狡猾等义），17 世纪进入英语；在现代英语里它完成了口碑逆袭，成了夸人瘦得好看的首选词。",
-        "mnemonic": "slim 的身材像一条细长的线：线条细而顺，就是苗条。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Slim' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "夸人瘦的褒义词，口语与时尚、健身内容里都高频；与 fat 相对时是最礼貌的一档。"
-        },
+        "translation": "苗条的；纤细的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国时尚与健身语境里 slim 是标准褒义瘦。",
+          "explanation": "Yes — 'slim' is the everyday, positive American word for an attractively thin body, used in conversation, fashion and ads.",
           "evidence": [
-            "美国健身内容里的 slim and fit",
-            "牛仔裤版型 slim fit（修身款）源自同一词"
+            "Common in clothing labels ('slim fit', 'slim jeans').",
+            "Positive in tone, unlike 'skinny', which can suggest too thin.",
+            "Also used for objects and chances: 'slim phone', 'slim chance'."
           ]
         },
+        "terms": [
+          {
+            "term": "slim",
+            "chinese": "苗条的",
+            "ipa": "/slɪm/",
+            "originalMeaning": "Thin in an attractive, healthy way; slender and well-proportioned.",
+            "synonyms": [
+              "slender",
+              "thin",
+              "trim",
+              "lean"
+            ],
+            "antonyms": [
+              "heavy",
+              "overweight",
+              "chubby"
+            ],
+            "examples": [
+              "He's tall and slim, so most suits fit him off the rack.",
+              "These pants are cut slim through the leg."
+            ],
+            "historicalEvolution": "Borrowed in the 1600s from Dutch or Low German 'slim', which meant 'crooked, bad' (modern Dutch 'slim' means 'clever'). In English it shifted to 'thin, slender', and the sense 'small, slight', as in 'slim chance', followed."
+          },
+          {
+            "term": "slim down",
+            "chinese": "减肥；变瘦",
+            "ipa": "/ˌslɪm ˈdaʊn/",
+            "originalMeaning": "To lose weight and become thinner; also, to make something smaller, like a budget or staff.",
+            "synonyms": [
+              "lose weight",
+              "drop a few pounds"
+            ],
+            "antonyms": [
+              "put on weight",
+              "bulk up"
+            ],
+            "examples": [
+              "He slimmed down for his wedding by cutting out soda.",
+              "The company plans to slim down its product line next year."
+            ],
+            "historicalEvolution": "From the verb 'slim' (to make or become thinner), recorded from the early 20th century; 'slim down' is the usual American form."
+          },
+          {
+            "term": "slim chance",
+            "chinese": "希望渺茫",
+            "ipa": "/ˌslɪm ˈtʃæns/",
+            "originalMeaning": "A very small possibility that something will happen.",
+            "synonyms": [
+              "long shot",
+              "outside chance"
+            ],
+            "antonyms": [
+              "good chance",
+              "sure thing"
+            ],
+            "examples": [
+              "There's a slim chance we'll make the flight if traffic clears.",
+              "They have a slim chance of making the playoffs."
+            ],
+            "historicalEvolution": "From the extended sense of 'slim' meaning small or meager, common from the 1800s; often in the jokey American phrase 'slim to none'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "slɪm",
-          "fastIpa": "slɪm",
-          "notes": "只有一个音节；sl 连读一气呵成，i 读短音 /ɪ/，m 收尾闭口。"
+          "slowIpa": "/ˈslɪm/",
+          "fastIpa": "/slɪm/",
+          "carefulSpeakerGuide": "One syllable: SLIM, a tight 'sl' cluster (no vowel between s and l), the short 'i' of 'sit', and a closed m.",
+          "fastSpeechFeatures": [
+            "In 'slim down' the m is held briefly before d: /ˌslɪm ˈdaʊn/.",
+            "Before a vowel the m links: 'slim and fit' /ˈslɪ mən ˈfɪt/."
+          ],
+          "intonationAndChunking": "In 'SLIM FIT' both are stressed; in 'slim DOWN' the particle takes the main stress.",
+          "keyDifference": "Don't insert a vowel ('suh-lim'), and keep the vowel short /ɪ/, not 'sleem'."
         },
-        "usageNotes": "瘦词分档：slim 是夸奖（苗条好看），thin 是中性陈述，skinny 偏贬义（瘦过头）。想夸美国人瘦，用 slim 或 slender 最稳妥。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "slim",
+              "explanation": "Comparative 'slimmer', superlative 'slimmest'. Used before a noun or after a verb ('she looks slim'). As a verb: 'slim, slimmed, slimming' ('slim down'). 'Slimming' describes clothes that make you look thinner: 'Black is slimming.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a slim young woman trying on a fitted blazer in front of a boutique mirror, natural daylight from the shop window, full-length medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/slɪm/"
       }
     },
     {
       "id": "04",
       "word": "plump",
       "chinese": "丰满的",
-      "ipa": "plʌmp",
+      "ipa": "/plʌmp/",
       "image": "vocab/body-types/04.webp",
       "analysis": {
-        "sense": "pleasantly rounded and a little fat — soft and full in a way that looks healthy and attractive, not obese.",
-        "definition": "Having a soft, rounded body with a little extra flesh; it sounds gentle and often positive — used for babies, cheeks, and people described kindly.",
-        "examples": [
-          "The baby has cute, plump cheeks.",
-          "She's plump and happy, and she doesn't care about dieting."
-        ],
-        "forms": [
-          "plumper",
-          "plumpest",
-          "plumped",
-          "plumping"
-        ],
-        "wordFamily": [
-          {
-            "word": "plumpness",
-            "pos": "noun",
-            "chinese": "丰满；圆润"
-          }
-        ],
-        "synonyms": [
-          "chubby",
-          "rounded",
-          "full-figured"
-        ],
-        "antonyms": [
-          "skinny",
-          "slim",
-          "gaunt"
-        ],
-        "confusables": [
-          "plum"
-        ],
-        "history": "源自中古荷兰语 / 低地德语 plomp（钝的、粗笨的），进入英语后语气一路变软：从『粗笨』变成了今天圆润可爱的『丰满』，是少有的越用越温柔的词。",
-        "mnemonic": "plump 的画面是婴儿的脸蛋：圆鼓鼓、软乎乎，就是丰满圆润。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Plump' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "语气温和，常带好感；形容婴儿、脸颊和食物（多汁饱满）都很自然。"
-        },
+        "translation": "丰满的；胖乎乎的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人形容食物饱满多汁也爱用 plump，如 plump grapes。",
+          "explanation": "Yes — Americans use 'plump' for a pleasantly rounded body, especially babies, cheeks and food; for adults it sounds gentle but can be a little old-fashioned or euphemistic.",
           "evidence": [
-            "美国食谱里的 plump raisins（饱满的葡萄干）",
-            "plump cheeks 圆润脸颊"
+            "Very common for food: 'plump tomatoes', 'plump shrimp', 'plump raisins'.",
+            "For babies and cheeks it is affectionate ('plump little cheeks').",
+            "For an adult, many Americans would choose 'curvy', 'heavy' or 'a little overweight' instead, since 'plump' can sound quaint."
           ]
         },
+        "terms": [
+          {
+            "term": "plump",
+            "chinese": "丰满的；胖乎乎的",
+            "ipa": "/plʌmp/",
+            "originalMeaning": "Having a full, rounded shape with a little extra fat, usually in a pleasant or healthy-looking way.",
+            "synonyms": [
+              "chubby",
+              "rounded",
+              "full-figured",
+              "well-padded"
+            ],
+            "antonyms": [
+              "thin",
+              "skinny",
+              "scrawny"
+            ],
+            "examples": [
+              "The baby has plump little legs with rolls at the knees.",
+              "Grill the shrimp just until they turn pink and plump."
+            ],
+            "historicalEvolution": "From Middle Dutch or Low German 'plomp' (blunt, thick, dull), recorded in English from the 1400s. It first meant 'dull, blunt' and by the late 1500s meant 'well-rounded, full'."
+          },
+          {
+            "term": "plump up",
+            "chinese": "拍松；使鼓起来",
+            "ipa": "/ˌplʌmp ˈʌp/",
+            "originalMeaning": "To shake or pat something soft, such as a pillow, so it becomes fuller and rounder; also to become fuller.",
+            "synonyms": [
+              "fluff up",
+              "puff up"
+            ],
+            "antonyms": [
+              "flatten",
+              "squash"
+            ],
+            "examples": [
+              "She plumped up the couch cushions before the guests arrived.",
+              "Soak the raisins in warm water so they plump up."
+            ],
+            "historicalEvolution": "From the verb 'plump' (to make or become round and full), recorded from the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "plʌmp",
-          "fastIpa": "plʌmp",
-          "notes": "只有一个音节；pl 连读，u 读 /ʌ/，mp 收尾时嘴唇闭合带出轻 p 音。"
+          "slowIpa": "/ˈplʌmp/",
+          "fastIpa": "/plʌmp/",
+          "carefulSpeakerGuide": "One syllable: PLUMP, a tight 'pl' cluster, the short 'uh' of 'cup', then m and a light p at the end.",
+          "fastSpeechFeatures": [
+            "The final p is often unreleased before a consonant: 'plump cheeks' /plʌmp̚ tʃiks/.",
+            "In 'plump up' the p links into the vowel: /ˌplʌm ˈpʌp/."
+          ],
+          "intonationAndChunking": "In 'PLUMP CHEEKS' both words are stressed, CHEEKS slightly more; in 'plump UP' the particle is stressed.",
+          "keyDifference": "Keep the 'mp' together at the end and use the short /ʌ/; don't say 'plom' or add a vowel after p."
         },
-        "usageNotes": "胖词分档里 plump 偏温柔正面：比 fat 礼貌得多，常用于孩子和女性；但当面说成年人 plump 仍要看关系，别乱用。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "plump",
+              "explanation": "Comparative 'plumper', superlative 'plumpest'. Used for people, body parts, animals and food. As a verb ('plump up') it means to make fuller. British 'plump for' (choose) is rare in American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling, plump baby sitting on a blanket in a sunny living room, chubby arms reaching toward the camera, soft window light, eye-level medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/plʌmp/"
       }
     },
     {
       "id": "05",
       "word": "athletic",
       "chinese": "健壮的",
-      "ipa": "æθˈlɛtɪk",
+      "ipa": "/æθˈlɛɾɪk/",
       "image": "vocab/body-types/05.webp",
       "analysis": {
-        "sense": "Having the strong, fit, well-muscled body of someone who plays sports; physically powerful and in shape.",
-        "definition": "Strong, fit, and muscular like an athlete; describes both a person's build and their physical abilities.",
-        "examples": [
-          "He has an athletic build — broad shoulders and strong legs.",
-          "Years of rowing gave her an athletic figure."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "athlete",
-            "pos": "noun",
-            "chinese": "运动员"
-          },
-          {
-            "word": "athletically",
-            "pos": "adverb",
-            "chinese": "运动地；健壮地"
-          },
-          {
-            "word": "athleticism",
-            "pos": "noun",
-            "chinese": "运动能力；健壮"
-          }
-        ],
-        "synonyms": [
-          "fit",
-          "muscular",
-          "sporty"
-        ],
-        "antonyms": [
-          "flabby",
-          "out of shape",
-          "frail"
-        ],
-        "confusables": [
-          "aesthetic"
-        ],
-        "history": "源自希腊语 athletikos（运动员的），来自 athlos（竞赛）；本义是『竞赛者的（体格）』，后泛指运动员般强健的体型。",
-        "mnemonic": "athletic 的根是 athlete（运动员）：运动员的身板，就是健壮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Athletic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；athletic build 是美国人描述体型时最正面的说法之一，招聘和相亲资料里也常用。"
-        },
+        "translation": "健壮的；体格健美的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国校园与健身文化里 athletic 是核心褒义词。",
+          "explanation": "Yes — 'athletic' is the everyday American word for a fit, strong, sporty body, very common in dating profiles, clothing and casual description.",
           "evidence": [
-            "美国人描述体型的 athletic build",
-            "大学体育部门通称 athletics"
+            "'Athletic build' is a standard phrase in American personal descriptions and dating profiles.",
+            "US clothing brands sell 'athletic fit' shirts and pants with more room in the chest and thighs.",
+            "Also describes ability: 'She's very athletic' means good at sports."
           ]
         },
+        "terms": [
+          {
+            "term": "athletic",
+            "chinese": "健壮的；擅长运动的",
+            "ipa": "/æθˈlɛtɪk/",
+            "originalMeaning": "Having a strong, fit, muscular body like someone who plays sports; also good at physical activities.",
+            "synonyms": [
+              "fit",
+              "sporty",
+              "muscular",
+              "in shape"
+            ],
+            "antonyms": [
+              "unathletic",
+              "out of shape",
+              "frail"
+            ],
+            "examples": [
+              "He has an athletic build from years of playing college soccer.",
+              "My daughter is really athletic; she does swimming and gymnastics."
+            ],
+            "historicalEvolution": "From Latin 'athleticus', from Greek 'athlētikos', from 'athlon' (prize in a contest). It entered English in the 1600s, and the sense 'strong and well built' followed soon after."
+          },
+          {
+            "term": "athletic build",
+            "chinese": "运动员般的体格",
+            "ipa": "/æθˌlɛtɪk ˈbɪld/",
+            "originalMeaning": "A fit, strong, well-proportioned body shape, with muscle but without bulk.",
+            "synonyms": [
+              "fit physique",
+              "sporty frame"
+            ],
+            "antonyms": [
+              "slight build",
+              "heavy build"
+            ],
+            "examples": [
+              "The suspect was described as six feet tall with an athletic build.",
+              "Her profile says she's looking for someone with an athletic build."
+            ],
+            "historicalEvolution": "Formed from 'athletic' and 'build' (body shape, recorded from the 1600s); the phrase became standard in 20th-century American descriptions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "æθ ˈlɛ tɪk",
-          "fastIpa": "æθˈlɛtɪk",
-          "notes": "重音在第二音节；开头 th 是咬舌音 /θ/，别读成 /s/。"
+          "slowIpa": "/æθ.ˈlɛ.tɪk/",
+          "fastIpa": "/æθˈlɛɾɪk/",
+          "carefulSpeakerGuide": "Three syllables: ath-LET-ic, stress on the middle. Start with the 'a' of 'cat' and th (tongue between teeth); there is no extra vowel between th and l.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: 'athletic' /æθˈlɛɾɪk/.",
+            "The final k links into a vowel: 'athletic build' keeps /k/ released lightly."
+          ],
+          "intonationAndChunking": "In 'an athLETic BUILD' the stress falls on -LET- and BUILD, with BUILD carrying the fall.",
+          "keyDifference": "Don't add a syllable ('ath-uh-letic'), a common error; and use /θ/, not /s/ or /t/."
         },
-        "usageNotes": "⚠️ 海报把词中元音标为 [e] 一类且重音含混，本卡按美式 æθˈlɛtɪk 收录。athletic 强调『运动练出来的强健』，不只是肌肉大。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "athletic",
+              "explanation": "Comparative 'more athletic'. Used before a noun ('an athletic build') or after a verb ('he's athletic'). Related: 'athlete' (noun), 'athletics' (sports in general; in British English, track and field), 'unathletic'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a fit young woman with an athletic build sprinting on an outdoor running track at sunrise, muscles defined, motion frozen, side view medium-wide shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/æθˈlɛɾɪk/"
       }
     },
     {
       "id": "06",
       "word": "curvy",
       "chinese": "曲线优美的",
-      "ipa": "ˈkɝvi",
+      "ipa": "/ˈkɝvi/",
       "image": "vocab/body-types/06.webp",
       "analysis": {
-        "sense": "Having attractive natural curves — used mainly about a woman's body, with a body-positive tone; also for roads and shapes that bend.",
-        "definition": "Shaped with rounded curves, especially a woman's figure with a defined waist and fuller hips and bust; in modern American use it is often a proud, positive label.",
-        "examples": [
-          "She's curvy and confident, and she loves how she looks.",
-          "The curvy road up the mountain made everyone carsick."
-        ],
-        "forms": [
-          "curvier",
-          "curviest"
-        ],
-        "wordFamily": [
-          {
-            "word": "curve",
-            "pos": "noun",
-            "chinese": "曲线；弯道"
-          },
-          {
-            "word": "curves",
-            "pos": "noun",
-            "chinese": "（女性的）身体曲线"
-          }
-        ],
-        "synonyms": [
-          "voluptuous",
-          "shapely",
-          "full-figured"
-        ],
-        "antonyms": [
-          "skinny",
-          "slim",
-          "straight up and down"
-        ],
-        "confusables": [
-          "curly"
-        ],
-        "history": "由 curve（曲线，源自拉丁语 curvus『弯曲的』）加 -y 构成；20 世纪后随美国身材积极（body positivity）文化流行，成了夸女性曲线的当红词。",
-        "mnemonic": "curvy 对 curly：curvy 是身材的曲线，curly 是头发的卷，别拼混。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Curvy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "现代美国口语与时尚圈的高频褒义词，语气积极自信；美国服装品牌设有专门的 curvy 版型线。"
-        },
+        "translation": "曲线玲珑的；丰满有致的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，但现代身材积极语境的 curvy 主要由美国时尚与社交媒体推向全球。",
+          "explanation": "Yes — 'curvy' is very common in present-day American English for a woman's figure with a defined waist and fuller hips and bust, and it is usually positive.",
           "evidence": [
-            "美国服装品牌的 curvy fit 版型线",
-            "社交媒体 body positivity 语境的 curvy and proud"
+            "American clothing brands sell 'curvy fit' jeans cut for fuller hips and a smaller waist.",
+            "Body-positive media use 'curvy' as a proud label, though some people hear it as a euphemism for overweight.",
+            "Also neutral for roads and objects: 'a curvy mountain road'."
           ]
         },
+        "terms": [
+          {
+            "term": "curvy",
+            "chinese": "曲线玲珑的；丰满有致的",
+            "ipa": "/ˈkɝvi/",
+            "originalMeaning": "Having a body with pronounced curves, especially a woman's figure with fuller hips and bust and a smaller waist; also, having many bends.",
+            "synonyms": [
+              "shapely",
+              "full-figured",
+              "voluptuous",
+              "hourglass"
+            ],
+            "antonyms": [
+              "boyish",
+              "straight-figured",
+              "angular"
+            ],
+            "examples": [
+              "The store finally has jeans that fit curvy women without gaping at the waist.",
+              "Drive slowly; the road gets really curvy past the bridge."
+            ],
+            "historicalEvolution": "Formed from 'curve' (from Latin 'curvus', bent) plus '-y'. It is recorded from the early 1900s for winding shapes, and its use for a woman's figure spread in the later 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɝr vi",
-          "fastIpa": "ˈkɝvi",
-          "notes": "重音在第一音节；cur 读儿化音 /kɝr/，是美式标志性的卷舌元音。"
+          "slowIpa": "/ˈkɝ.vi/",
+          "fastIpa": "/ˈkɝvi/",
+          "carefulSpeakerGuide": "Two syllables: CUR-vy, stress on the first. The first vowel is the r-colored sound of 'her'; then a real v with top teeth on the lower lip, not w.",
+          "fastSpeechFeatures": [
+            "The stressed vowel is a single r-colored sound /ɝ/, with no separate r after a vowel.",
+            "The v stays voiced and does not weaken to w."
+          ],
+          "intonationAndChunking": "In 'a CURvy FIGure' the stress falls on CUR- and FIG-.",
+          "keyDifference": "Use /v/ (teeth on lip), not /w/; 'curwy' is a typical slip."
         },
-        "usageNotes": "⚠️ 海报 IPA 是英式读法（无 r 音），本卡按美式 ˈkɝvi 收录。curvy 在当代美国语境基本是褒义，但仍属体型评论，初次见面别随便用。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "curvy",
+              "explanation": "Comparative 'curvier', superlative 'curviest'. Used before a noun ('a curvy figure') or after a verb ('she's curvy'). Related: 'curve', 'curvaceous' (more formal, and more openly about sex appeal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a confident curvy woman in a fitted wrap dress walking down a sunny city sidewalk, smiling, natural daylight, full-body medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɝvi/"
       }
     },
     {
       "id": "07",
       "word": "slender",
       "chinese": "纤细的",
-      "ipa": "ˈslɛndɚ",
+      "ipa": "/ˈslɛndɚ/",
       "image": "vocab/body-types/07.webp",
       "analysis": {
-        "sense": "Thin in a graceful, attractive way; slim and delicate in build, often suggesting elegance.",
-        "definition": "Gracefully slim; thinner and more delicate-sounding than 'slim,' often used for women, fingers, necks, and figures in writing.",
-        "examples": [
-          "She has a slender figure and long, slender fingers.",
-          "The slender dancer crossed the stage almost silently."
-        ],
-        "forms": [
-          "slenderer",
-          "slenderest"
-        ],
-        "wordFamily": [
-          {
-            "word": "slenderness",
-            "pos": "noun",
-            "chinese": "纤细"
-          }
-        ],
-        "synonyms": [
-          "slim",
-          "graceful",
-          "willowy"
-        ],
-        "antonyms": [
-          "stocky",
-          "bulky",
-          "heavyset"
-        ],
-        "confusables": [
-          "slim"
-        ],
-        "history": "源自中古英语 slender，来源与荷兰语/低地德语的『细长』词有关，最初就有『细弱』义；后在文学描写里固定为优雅褒义的纤细。",
-        "mnemonic": "slender 读起来又细又长：发音拉得开，身材也拉得开，就是纤细。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Slender' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气比 slim 更文雅、更书面一点；口语和写作都用，形容女性身材与手指、脖颈最常见。"
-        },
+        "translation": "苗条的；纤细的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 无儿化且尾音处理含混，本卡按美式 ˈslɛndɚ 收录。",
+          "explanation": "Yes — 'slender' is natural in American English for a gracefully thin build, though it sounds a bit more written and elegant than 'slim'.",
           "evidence": [
-            "美国文学描写常见的 slender figure",
-            "日常夸人也可说 slender and elegant"
+            "Common in descriptive writing and fashion: 'slender fingers', 'a slender neck', 'a slender figure'.",
+            "In casual speech Americans more often say 'slim' or 'thin'.",
+            "Also used for things and amounts: 'a slender vase', 'a slender majority'."
           ]
         },
+        "terms": [
+          {
+            "term": "slender",
+            "chinese": "苗条的；纤细的",
+            "ipa": "/ˈslɛndɚ/",
+            "originalMeaning": "Gracefully thin, with a narrow, delicate build; also long and narrow in shape.",
+            "synonyms": [
+              "slim",
+              "willowy",
+              "svelte",
+              "lithe"
+            ],
+            "antonyms": [
+              "stocky",
+              "heavyset",
+              "stout"
+            ],
+            "examples": [
+              "The dancer was tall and slender, with long arms.",
+              "She wrapped her slender fingers around the coffee mug."
+            ],
+            "historicalEvolution": "Recorded from the late 1300s as 'sclendre'; its origin is uncertain, possibly from an Old French or Dutch word. The sense of something narrow or small, as in 'slender means', appeared by the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslɛn dɚ",
-          "fastIpa": "ˈslɛndɚ",
-          "notes": "重音在第一音节；词尾 -der 美式读儿化弱音 /dɚ/。"
+          "slowIpa": "/ˈslɛn.dɚ/",
+          "fastIpa": "/ˈslɛndɚ/",
+          "carefulSpeakerGuide": "Two syllables: SLEN-der, stress on the first. Tight 'sl' with no vowel inside, short /ɛ/, then 'nd', and a weak r-colored 'er' at the end.",
+          "fastSpeechFeatures": [
+            "The final syllable reduces to /dɚ/.",
+            "The n and d are made at the same tongue position, flowing straight into each other."
+          ],
+          "intonationAndChunking": "In 'a SLENder FIGure' the stress falls on SLEN- and FIG-.",
+          "keyDifference": "Pronounce the American r in '-der'; 'slenda' sounds British."
         },
-        "usageNotes": "slender 与 slim 同义，但 slender 更优雅、更偏描写；slim 更日常。两者都是安全的夸瘦词。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "slender",
+              "explanation": "Comparative 'slenderer' or, more often, 'more slender'. Used for whole bodies and body parts ('slender legs', 'a slender waist') and for objects and abstract amounts ('slender hopes', 'a slender lead'). Noun: 'slenderness'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tall, slender ballet dancer stretching at the barre in a sunlit studio with wooden floors, graceful pose, soft natural light, full-body medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈslɛndɚ/"
       }
     },
     {
       "id": "08",
       "word": "stocky",
       "chinese": "矮壮的",
-      "ipa": "ˈstɑki",
+      "ipa": "/ˈstɑki/",
       "image": "vocab/body-types/08.webp",
       "analysis": {
-        "sense": "Short, broad, and solidly built; thick in the body without being fat.",
-        "definition": "Short and strongly built, with a broad, solid frame — muscle and bone rather than fat give the body its width.",
-        "examples": [
-          "He's short but stocky, with powerful shoulders.",
-          "Stocky wrestlers are hard to knock off balance."
-        ],
-        "forms": [
-          "stockier",
-          "stockiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "stock",
-            "pos": "noun",
-            "chinese": "原木；库存（同形）"
-          }
-        ],
-        "synonyms": [
-          "sturdy",
-          "heavyset",
-          "solidly built"
-        ],
-        "antonyms": [
-          "lanky",
-          "willowy",
-          "slender"
-        ],
-        "confusables": [
-          "stocking"
-        ],
-        "history": "源自 stock（树桩、原木）加 -y：像树桩一样短而粗实；19 世纪起在英语里固定形容矮而结实的人或动物。",
-        "mnemonic": "stocky 的根是 stock（树桩）：人长得像树桩，短、粗、稳，就是矮壮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Stocky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，中性偏褒；形容男性、运动员和狗（如斗牛犬）都很自然。"
-        },
+        "translation": "矮壮的；粗壮结实的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 用英式 [ɒ]，本卡按美式 ˈstɑki 收录。",
+          "explanation": "Yes — 'stocky' is the natural American word for a short, broad, solidly built person, neutral to mildly positive.",
           "evidence": [
-            "美国体育解说形容球员的 stocky running back",
-            "形容犬种体型的 stocky build"
+            "Common in descriptions of athletes ('a stocky linebacker') and in police descriptions.",
+            "Suggests solid muscle and bone rather than fat, so it is less negative than 'fat'.",
+            "Also used for animals and plants: 'a stocky terrier'."
           ]
         },
+        "terms": [
+          {
+            "term": "stocky",
+            "chinese": "矮壮的",
+            "ipa": "/ˈstɑki/",
+            "originalMeaning": "Short or medium in height but broad and solidly built, with a thick, sturdy frame.",
+            "synonyms": [
+              "thickset",
+              "sturdy",
+              "burly",
+              "solidly built"
+            ],
+            "antonyms": [
+              "lanky",
+              "slender",
+              "willowy"
+            ],
+            "examples": [
+              "The wrestler was short and stocky, with a neck like a tree trunk.",
+              "Our new puppy is a stocky little bulldog mix."
+            ],
+            "historicalEvolution": "Formed from 'stock' (a tree stump or trunk) plus '-y', recorded from the 1600s. The image of a thick, solid stump led to the sense 'short and sturdy'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstɑ ki",
-          "fastIpa": "ˈstɑki",
-          "notes": "重音在第一音节；sto 美式读 /stɑ/，嘴巴张开，别读成英式圆唇 [ɒ]。"
+          "slowIpa": "/ˈstɑ.ki/",
+          "fastIpa": "/ˈstɑki/",
+          "carefulSpeakerGuide": "Two syllables: STOCK-y, stress on the first. The vowel is the open American 'ah' of 'father', not 'oh'; the t after s is not aspirated.",
+          "fastSpeechFeatures": [
+            "After s, the t has no puff of air: /st/ sounds close to 'sd'.",
+            "The k is released into the final short 'ee'."
+          ],
+          "intonationAndChunking": "In 'a STOCKy BUILD' the stress falls on STOCK- and BUILD.",
+          "keyDifference": "Use the American /ɑ/ ('stah-kee'), not a rounded 'o'."
         },
-        "usageNotes": "stocky 是『矮而壮』，宽在骨架和肌肉，不在脂肪；与 chubby（圆胖）方向完全不同。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "stocky",
+              "explanation": "Comparative 'stockier', superlative 'stockiest'. Used before a noun ('a stocky man') or after a verb ('he's stocky'). Common pairings: 'short and stocky', 'stocky build', 'stocky frame'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a short, stocky construction worker with broad shoulders carrying a stack of lumber on a job site, hard hat on, bright midday sun, full-body medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈstɑki/"
       }
     },
     {
       "id": "09",
       "word": "lean",
       "chinese": "精瘦的",
-      "ipa": "lin",
+      "ipa": "/lin/",
       "image": "vocab/body-types/09.webp",
       "analysis": {
-        "sense": "Thin and healthy, with little body fat and visible muscle; wiry rather than soft.",
-        "definition": "Slim with low body fat and firm muscle — the look associated with runners and fighters in fighting shape.",
-        "examples": [
-          "After a year of training, he became lean and strong.",
-          "She has the lean build of a distance runner."
-        ],
-        "forms": [
-          "leaner",
-          "leanest"
-        ],
-        "wordFamily": [
-          {
-            "word": "lean",
-            "pos": "verb",
-            "chinese": "倾斜；倚靠（同形动词）"
-          },
-          {
-            "word": "leanness",
-            "pos": "noun",
-            "chinese": "精瘦"
-          }
-        ],
-        "synonyms": [
-          "wiry",
-          "toned",
-          "slim"
-        ],
-        "antonyms": [
-          "flabby",
-          "chubby",
-          "corpulent"
-        ],
-        "confusables": [
-          "learn"
-        ],
-        "history": "源自古英语 hlaene（瘦的、无脂肪的），本义就与『肉少』有关；现代健身语境里 lean 专指低体脂、肌肉线条清楚的精瘦。",
-        "mnemonic": "lean 和 clean 只差一个字母联想：身上『干净』得没有多余脂肪，就是精瘦。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Lean' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，健身与营养语境里是标准词（lean muscle、lean body）；语气正面。"
-        },
+        "translation": "精瘦的；瘦而结实的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健身文化里 lean 是最受推崇的体型目标词之一。",
+          "explanation": "Yes — 'lean' is common American English for a body with little fat and firm muscle, especially in fitness and sports talk.",
           "evidence": [
-            "美国健身圈的 get lean / lean muscle",
-            "食品标签上的 lean beef（瘦牛肉）是同一词义"
+            "Very common in fitness language: 'lean muscle', 'get lean', 'lean and mean'.",
+            "Also used for meat ('lean ground beef') on American grocery labels.",
+            "Positive; suggests fitness rather than weakness, unlike 'skinny'."
           ]
         },
+        "terms": [
+          {
+            "term": "lean",
+            "chinese": "精瘦的",
+            "ipa": "/lin/",
+            "originalMeaning": "Thin with little body fat and firm muscle, in a healthy, fit way; also, of meat, containing little fat.",
+            "synonyms": [
+              "wiry",
+              "trim",
+              "fit",
+              "rangy"
+            ],
+            "antonyms": [
+              "flabby",
+              "fat",
+              "soft"
+            ],
+            "examples": [
+              "Distance runners tend to be lean rather than bulky.",
+              "Buy the 93 percent lean ground turkey for this recipe."
+            ],
+            "historicalEvolution": "From Old English 'hlǣne' (thin), from Proto-Germanic. It has nothing to do with the verb 'lean' (to bend), which comes from a different Old English word."
+          },
+          {
+            "term": "lean muscle",
+            "chinese": "精瘦肌肉",
+            "ipa": "/ˌlin ˈmʌsəl/",
+            "originalMeaning": "Muscle with little fat around it; in fitness talk, the toned, defined muscle people try to build without gaining fat.",
+            "synonyms": [
+              "lean mass",
+              "muscle tone"
+            ],
+            "antonyms": [
+              "body fat"
+            ],
+            "examples": [
+              "The program promises to help you build lean muscle in twelve weeks.",
+              "Protein after a workout helps you maintain lean muscle."
+            ],
+            "historicalEvolution": "A fitness and nutrition term from the late 20th century, from 'lean body mass', the body's weight without fat."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "lin",
-          "fastIpa": "lin",
-          "notes": "单音节长元音 /i/，舌尖抵下齿，别读成短音的『林』一带而过，要拉够长度。"
+          "slowIpa": "/ˈlin/",
+          "fastIpa": "/lin/",
+          "carefulSpeakerGuide": "One syllable: LEEN, with a light l, the long tense 'ee' of 'see', and a final n.",
+          "fastSpeechFeatures": [
+            "Before m the n can lengthen or assimilate: 'lean muscle' /lim ˈmʌsəl/.",
+            "The vowel is long before the voiced n."
+          ],
+          "intonationAndChunking": "In 'lean MUScle' the stress falls on MUS-; in 'LEAN and MEAN' both are stressed.",
+          "keyDifference": "Keep the vowel long /i/; a short vowel makes it 'Lynn' /lɪn/."
         },
-        "usageNotes": "lean 的精瘦是『有肌肉、低脂肪』，和 scrawny（瘦弱难看）相反；注意 lean 还是动词『倾斜』，靠语境区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "lean",
+              "explanation": "Comparative 'leaner', superlative 'leanest'. Used for bodies, meat, and organizations ('a lean startup'). Distinct from the verb 'lean' (to bend or rest against: 'lean on the wall'), which has past 'leaned'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a lean marathon runner with visible muscle definition jogging along a coastal road at dawn, wearing a tank top and shorts, side view, medium-wide shot in soft golden light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lin/"
       }
     },
     {
       "id": "10",
       "word": "chubby",
       "chinese": "圆胖的",
-      "ipa": "ˈtʃʌbi",
+      "ipa": "/ˈtʃʌbi/",
       "image": "vocab/body-types/10.webp",
       "analysis": {
-        "sense": "Slightly fat in a cute, soft way — round-faced and cuddly, especially babies and children; affectionate rather than insulting.",
-        "definition": "A little bit fat, with soft round features; used mostly for babies, kids, and cheeks, and usually said with affection, not criticism.",
-        "examples": [
-          "Look at those chubby little hands!",
-          "He was a chubby baby with a huge smile."
-        ],
-        "forms": [
-          "chubbier",
-          "chubbiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "chubbiness",
-            "pos": "noun",
-            "chinese": "圆润可爱；肉乎乎"
-          }
-        ],
-        "synonyms": [
-          "plump",
-          "pudgy",
-          "round"
-        ],
-        "antonyms": [
-          "skinny",
-          "slim",
-          "bony"
-        ],
-        "confusables": [
-          "plump"
-        ],
-        "history": "源自 chub（一种体型短粗的淡水鱼）加 -y：像小胖鱼一样圆滚滚、肉乎乎——词源自带可爱滤镜，所以 chubby 天生比 fat 温柔。",
-        "mnemonic": "chubby 来自小胖鱼 chub：圆滚滚、肉乎乎，自带可爱感。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Chubby' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语高频，语气亲昵；最常形容婴儿、孩子和脸颊（chubby cheeks）。"
-        },
+        "translation": "胖乎乎的；圆嘟嘟的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人夸宝宝可爱时 chubby cheeks 是标配说法。",
+          "explanation": "Yes — 'chubby' is everyday American English for slightly fat in a soft, round way, affectionate for babies and kids but potentially hurtful for adults.",
           "evidence": [
-            "美国育儿语境的 chubby cheeks",
-            "chubby baby 是亲昵而非贬义的说法"
+            "Very common for babies and body parts: 'chubby cheeks', 'chubby little hands'.",
+            "For an adult it can sound teasing; 'a little heavy' or 'a few extra pounds' is gentler.",
+            "The informal noun 'chubby' or 'chub' is slang and best avoided."
           ]
         },
+        "terms": [
+          {
+            "term": "chubby",
+            "chinese": "胖乎乎的",
+            "ipa": "/ˈtʃʌbi/",
+            "originalMeaning": "Slightly fat and round in a soft, often cute way; informal.",
+            "synonyms": [
+              "plump",
+              "pudgy",
+              "roly-poly",
+              "chunky"
+            ],
+            "antonyms": [
+              "skinny",
+              "thin",
+              "scrawny"
+            ],
+            "examples": [
+              "He was a chubby kid but shot up and slimmed down in high school.",
+              "Our cat got a little chubby over the winter."
+            ],
+            "historicalEvolution": "Formed from 'chub', a thick-bodied river fish, plus '-y'; recorded from the early 1700s in the sense 'round and plump'."
+          },
+          {
+            "term": "chubby cheeks",
+            "chinese": "胖乎乎的脸蛋",
+            "ipa": "/ˌtʃʌbi ˈtʃiks/",
+            "originalMeaning": "Full, round cheeks, especially on a baby or young child.",
+            "synonyms": [
+              "round cheeks",
+              "full cheeks"
+            ],
+            "antonyms": [
+              "hollow cheeks",
+              "sunken cheeks"
+            ],
+            "examples": [
+              "Everyone wants to pinch the baby's chubby cheeks.",
+              "Even as an adult, she still has the chubby cheeks she had as a toddler."
+            ],
+            "historicalEvolution": "A natural collocation of 'chubby' with 'cheeks', common since the 1800s in descriptions of children."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃʌ bi",
-          "fastIpa": "ˈtʃʌbi",
-          "notes": "重音在第一音节；ch 读 /tʃ/，u 读 /ʌ/，bby 收尾读 /bi/。"
+          "slowIpa": "/ˈtʃʌ.bi/",
+          "fastIpa": "/ˈtʃʌbi/",
+          "carefulSpeakerGuide": "Two syllables: CHUB-by, stress on the first. Start with 'ch' as in 'church', use the short 'uh' of 'cup', and end with a short 'ee'.",
+          "fastSpeechFeatures": [
+            "The double b is a single /b/ sound.",
+            "In 'chubby cheeks' both syllables beginning with ch are clear: /ˌtʃʌbi ˈtʃiks/."
+          ],
+          "intonationAndChunking": "In 'CHUBby CHEEKS' the stress falls on CHUB- and CHEEKS, with CHEEKS strongest.",
+          "keyDifference": "Use /ʌ/ ('uh'), not 'a' or 'oo'; 'choo-bee' is a common error."
         },
-        "usageNotes": "chubby 的安全区是孩子和脸蛋；形容成年人请改用 plump 或 curvy 等更得体的词，避免当面说人 chubby。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "chubby",
+              "explanation": "Comparative 'chubbier', superlative 'chubbiest'. Used before a noun ('chubby cheeks') or after a verb ('he got chubby'). Softer than 'fat' but stronger than 'a bit heavy'; the noun form 'chubbiness' is rare."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a chubby, laughing toddler with round cheeks sitting in a high chair, smeared with banana, bright kitchen morning light, close-up at eye level. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃʌbi/"
       }
     },
     {
       "id": "11",
       "word": "muscular",
       "chinese": "肌肉发达的",
-      "ipa": "ˈmʌskjəlɚ",
+      "ipa": "/ˈmʌskjəlɚ/",
       "image": "vocab/body-types/11.webp",
       "analysis": {
-        "sense": "Having large, well-developed muscles; strong and athletic in build — the classic gym-built body.",
-        "definition": "With strong, clearly developed muscles, like a bodybuilder or an athlete; it describes muscle mass and definition, not just size.",
-        "examples": [
-          "The muscular trainer showed us how to lift safely.",
-          "He has muscular arms from years of swimming."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "muscle",
-            "pos": "noun",
-            "chinese": "肌肉"
-          },
-          {
-            "word": "muscularity",
-            "pos": "noun",
-            "chinese": "肌肉发达程度"
-          }
-        ],
-        "synonyms": [
-          "brawny",
-          "strong",
-          "athletic"
-        ],
-        "antonyms": [
-          "weak",
-          "scrawny",
-          "flabby"
-        ],
-        "confusables": [
-          "muscle"
-        ],
-        "history": "源自拉丁语 musculus，字面是『小老鼠』——古罗马人觉得肌肉在皮肤下隆起的样子像小老鼠在跑；muscle 和 muscular 都出自这个生动的比喻。",
-        "mnemonic": "muscular 的词根是『小老鼠』：手臂一用力，皮肤下像有小老鼠在跑，那就是肌肉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Muscular' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语书面通用，健身语境的标准词；夸人练得好用 muscular 或 jacked（俚语）都很地道。"
-        },
+        "translation": "肌肉发达的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健身文化里 muscular 是评价体格的核心词之一。",
+          "explanation": "Yes — 'muscular' is the standard American word for a body with large, well-developed muscles, neutral in register.",
           "evidence": [
-            "美国健身语境的 muscular build",
-            "muscular arms / legs 是高频搭配"
+            "Used in sports, fitness and descriptions: 'a muscular build', 'muscular arms'.",
+            "Casual American alternatives include 'buff', 'jacked' and 'ripped'.",
+            "Also has a medical sense: 'muscular dystrophy', 'muscular pain'."
           ]
         },
+        "terms": [
+          {
+            "term": "muscular",
+            "chinese": "肌肉发达的",
+            "ipa": "/ˈmʌskjəlɚ/",
+            "originalMeaning": "Having large, strong, well-developed muscles; also relating to muscles.",
+            "synonyms": [
+              "brawny",
+              "buff",
+              "burly",
+              "beefy"
+            ],
+            "antonyms": [
+              "scrawny",
+              "puny",
+              "flabby"
+            ],
+            "examples": [
+              "The lifeguard had broad, muscular shoulders.",
+              "He's muscular but surprisingly fast on the basketball court."
+            ],
+            "historicalEvolution": "Formed in the 1600s from Latin 'musculus' (muscle, literally 'little mouse', from the look of a flexing muscle) plus '-ar'. The sense 'having strong muscles' followed in the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmʌs kjə lɚ",
-          "fastIpa": "ˈmʌskjəlɚ",
-          "notes": "重音在第一音节；-cu- 读 /kjə/ 连读带过，词尾 -lar 读儿化弱音 /lɚ/。"
+          "slowIpa": "/ˈmʌs.kjə.lɚ/",
+          "fastIpa": "/ˈmʌskjəlɚ/",
+          "carefulSpeakerGuide": "Three syllables: MUS-kyuh-ler, stress on the first. Keep the 'y' glide after k, and end with a weak r-colored 'ler'.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to /kjə/.",
+            "The ending is a weak /lɚ/, with no full vowel."
+          ],
+          "intonationAndChunking": "In 'a MUScular BUILD' the stress falls on MUS- and BUILD.",
+          "keyDifference": "Say 'MUS-kyuh-ler' with the y glide; dropping it ('mus-ka-la') sounds foreign."
         },
-        "usageNotes": "muscular 只说肌肉量，不带身高信息；和 athletic 的区别是 athletic 还包含运动能力与整体状态。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "muscular",
+              "explanation": "Comparative 'more muscular'. Used before a noun ('muscular legs') or after a verb ('he's muscular'). Related: 'muscle' (noun), 'musculature' (formal: the arrangement of muscles). Do not confuse with 'muscly', an informal variant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a muscular man doing pull-ups on an outdoor bar at a beach gym, back and arm muscles defined, bright morning sun, medium shot from behind and to the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmʌskjəlɚ/"
       }
     },
     {
       "id": "12",
       "word": "petite",
       "chinese": "娇小的",
-      "ipa": "pəˈtit",
+      "ipa": "/pəˈtit̚/",
       "image": "vocab/body-types/12.webp",
       "analysis": {
-        "sense": "Small and dainty in build — used mainly for a woman who is short and slender, in a complimentary way.",
-        "definition": "Small, short, and delicately built, almost always describing a woman and meant as a compliment; in US stores it is also a women's clothing size for shorter frames.",
-        "examples": [
-          "She's petite, so most regular dresses are too long for her.",
-          "The petite dancer moved across the stage with ease."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "petite",
-            "pos": "noun",
-            "chinese": "（女装）小码；娇小尺码"
-          }
-        ],
-        "synonyms": [
-          "small",
-          "dainty",
-          "diminutive"
-        ],
-        "antonyms": [
-          "large",
-          "tall",
-          "hefty"
-        ],
-        "confusables": [
-          "petty"
-        ],
-        "history": "直接借自法语 petite（petit『小的』的阴性形式）；进入英语后专门用来形容女性娇小玲珑，后来又被美国服装业借去做了尺码名。",
-        "mnemonic": "petite 是法语来的『小』：带一点法式精致感的小，就是娇小。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Petite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "夸女性娇小的礼貌词，美国服装店里 Petite 是正式尺码分区（专为约 163cm 以下身材设计）。"
-        },
+        "translation": "娇小的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，在美国零售语境里尤其制度化：各大百货都有 Petites 尺码区。",
+          "explanation": "Yes — 'petite' is common American English for a small, short, slender woman, used as a compliment and as a women's clothing size.",
           "evidence": [
-            "美国百货商店的 Petite 尺码专区",
-            "电商服装筛选里的 petite sizes"
+            "US department stores have 'petite' sections for women about 5 feet 4 inches and under.",
+            "Almost always describes women; for men Americans say 'short' or 'small'.",
+            "Borrowed from French and still pronounced with stress on the second syllable."
           ]
         },
+        "terms": [
+          {
+            "term": "petite",
+            "chinese": "娇小的",
+            "ipa": "/pəˈtit/",
+            "originalMeaning": "Small, short and delicately built, usually describing a woman and meant positively.",
+            "synonyms": [
+              "small",
+              "dainty",
+              "slight",
+              "diminutive"
+            ],
+            "antonyms": [
+              "tall",
+              "statuesque",
+              "large"
+            ],
+            "examples": [
+              "She's petite, so she usually has to get her pants hemmed.",
+              "The jacket comes in regular and petite sizes."
+            ],
+            "historicalEvolution": "Borrowed in the 1700s from French 'petite', the feminine of 'petit' (small). Its use as a clothing size for shorter women became established in the 20th century."
+          },
+          {
+            "term": "petite sizes",
+            "chinese": "小码女装；娇小尺码",
+            "ipa": "/pəˌtit ˈsaɪzɪz/",
+            "originalMeaning": "Women's clothing cut for shorter frames, usually about 5 feet 4 inches or under, with shorter sleeves, inseams and torsos.",
+            "synonyms": [
+              "petites"
+            ],
+            "antonyms": [
+              "tall sizes",
+              "plus sizes"
+            ],
+            "examples": [
+              "Most of the dresses I like don't come in petite sizes.",
+              "This brand carries petite sizes online but not in stores."
+            ],
+            "historicalEvolution": "American retail terminology from the mid-20th century, when stores began offering lines for shorter women."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pə ˈtit",
-          "fastIpa": "pəˈtit",
-          "notes": "重音在第二音节；首音节弱读 /pə/，tite 读 /tit/，不要按法语读得太重。"
+          "slowIpa": "/pə.ˈtit/",
+          "fastIpa": "/pəˈtit̚/",
+          "carefulSpeakerGuide": "Two syllables: puh-TEET, stress on the second. The first vowel is a weak schwa; the second is a long 'ee' followed by a final t.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /pə/ or /pɪ/.",
+            "The final t is often unreleased: /pəˈtit̚/; before a vowel it flaps, as in 'petite and' /pəˈtiɾ ən/."
+          ],
+          "intonationAndChunking": "In 'a peTITE WOMan' the stress falls on -TITE and WOM-.",
+          "keyDifference": "Stress the second syllable (puh-TEET), not the first; 'PE-tite' is wrong."
         },
-        "usageNotes": "⚠️ 海报 IPA [peˈtiːt] 首音节与长音都不合美式读法，本卡按 pəˈtit 收录。petite 只用于女性或女装尺码，形容男性请用 small / compact。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a countable noun for a clothing size",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "petite",
+              "explanation": "Usually 'more petite' rather than 'petiter'. Used before a noun ('a petite woman') or after a verb ('she's petite'). In retail it is a size category, both adjective ('petite jeans') and noun ('She wears a petite')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a petite young woman trying on a coat in a department store, standing next to her much taller friend for scale, warm store lighting, full-body medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pəˈtit̚/"
       }
     },
     {
       "id": "13",
       "word": "svelte",
       "chinese": "优雅苗条的",
-      "ipa": "svɛlt",
+      "ipa": "/svɛlt/",
       "image": "vocab/body-types/13.webp",
       "analysis": {
-        "sense": "Slim, graceful, and elegant in an almost polished way; attractively thin with poise.",
-        "definition": "Slender and graceful with an air of sophistication — a compliment often used in fashion and entertainment writing.",
-        "examples": [
-          "The svelte actress glided down the red carpet.",
-          "He kept his svelte figure well into his fifties."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "svelteness",
-            "pos": "noun",
-            "chinese": "苗条优雅"
-          }
-        ],
-        "synonyms": [
-          "slender",
-          "willowy",
-          "graceful"
-        ],
-        "antonyms": [
-          "bulky",
-          "heavyset",
-          "corpulent"
-        ],
-        "confusables": [
-          "sweet"
-        ],
-        "history": "借自法语 svelte，又源自意大利语 svelto（轻盈、敏捷），本义含『抽拉出来般修长』；英语里固定为带高级感的褒义苗条。",
-        "mnemonic": "svelte 读起来就修长利落：一个音节收得干净，身材也收得干净优雅。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Svelte' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式、带时尚感，多见于红毯、时尚与娱乐报道；日常口语里美国人更常说 slim。"
-        },
+        "translation": "苗条优雅的；身材修长的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国娱乐报道写明星身材时 svelte 是高频词。",
+          "explanation": "Yes, but in a polished register — Americans use 'svelte' mostly in fashion, entertainment and lifestyle writing, often for someone who has lost weight; in casual talk 'slim' is more usual.",
           "evidence": [
-            "美国红毯报道的 svelte figure",
-            "时尚杂志标题里的 svelte silhouette"
+            "Common in celebrity and red-carpet coverage ('a svelte new look').",
+            "Sounds sophisticated and slightly playful in speech, partly because it is a French loan.",
+            "Rarely used for men in everyday talk, though not limited to women."
           ]
         },
+        "terms": [
+          {
+            "term": "svelte",
+            "chinese": "苗条优雅的",
+            "ipa": "/svɛlt/",
+            "originalMeaning": "Slender and graceful in an elegant, polished way; often implies a sleek, well-kept look.",
+            "synonyms": [
+              "slender",
+              "sleek",
+              "willowy",
+              "lithe"
+            ],
+            "antonyms": [
+              "stout",
+              "heavyset",
+              "dumpy"
+            ],
+            "examples": [
+              "The actor showed up to the premiere looking svelte after months of training.",
+              "The new laptop is svelte enough to slide into a folder."
+            ],
+            "historicalEvolution": "Borrowed in the early 1800s from French 'svelte', from Italian 'svelto' (stretched out, slender, nimble), ultimately from Latin 'ex-' plus 'vellere' (to pluck). It kept its fashionable French flavor in English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "svɛlt",
-          "fastIpa": "svɛlt",
-          "notes": "单音节；开头 sv 连读，先 /s/ 再 /v/，中间别加元音。"
+          "slowIpa": "/ˈsvɛlt/",
+          "fastIpa": "/svɛlt/",
+          "carefulSpeakerGuide": "One syllable: SVELT. The 'sv' cluster is unusual in English: no vowel between s and v. Short /ɛ/, a dark l, and a final t.",
+          "fastSpeechFeatures": [
+            "The l before t is dark: /svɛɫt/.",
+            "The final t is often unreleased before a consonant: 'svelte figure' /svɛlt̚ ˈfɪɡjɚ/."
+          ],
+          "intonationAndChunking": "In 'looking SVELTE' the adjective carries the final stress and fall.",
+          "keyDifference": "Don't break the 'sv' cluster with a vowel ('suh-velt'), and keep v voiced, not w or f."
         },
-        "usageNotes": "svelte 是 slim 的『高级版』：同样苗条，但多一层优雅与时尚感，适合书面夸赞，不适合日常闲聊硬凹。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "svelte",
+              "explanation": "Comparative 'more svelte' (the forms 'svelter' and 'sveltest' exist but are rare). Used before a noun ('a svelte figure') or after a linking verb ('she looks svelte'). Also used for sleek objects like cars and phones."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a svelte woman in an elegant black evening gown posing on a red carpet under soft camera flashes, full-body medium shot, warm event lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/svɛlt/"
       }
     },
     {
       "id": "14",
       "word": "bulky",
       "chinese": "庞大的",
-      "ipa": "ˈbʌlki",
+      "ipa": "/ˈbʌɫki/",
       "image": "vocab/body-types/14.webp",
       "analysis": {
-        "sense": "Large, heavy, and taking up a lot of space; big-framed and thick in build.",
-        "definition": "Big and massive in body — broad, thick, and heavy-looking, whether from muscle, fat, or sheer frame size.",
-        "examples": [
-          "The bulky linebacker barely fit through the door.",
-          "He's bulky from years of powerlifting."
-        ],
-        "forms": [
-          "bulkier",
-          "bulkiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "bulk",
-            "pos": "noun",
-            "chinese": "体积；大块头"
-          },
-          {
-            "word": "bulk up",
-            "pos": "verb",
-            "chinese": "增肌增重"
-          }
-        ],
-        "synonyms": [
-          "heavyset",
-          "massive",
-          "stocky"
-        ],
-        "antonyms": [
-          "slender",
-          "petite",
-          "slim"
-        ],
-        "confusables": [
-          "bully"
-        ],
-        "history": "源自 bulk（体积、大块，源自古诺尔斯语 bulki 船舱货物）加 -y；本义是『占地方的大』，形容人时指体格庞大厚实。",
-        "mnemonic": "bulk 是『一大堆的体积』：人占的体积大，就是 bulky。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Bulky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，中性描写；健身语境里 bulk up 是增肌增重的固定说法。"
-        },
+        "translation": "块头大的；魁梧的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国橄榄球解说形容 lineman 体格时 bulky 很常见。",
+          "explanation": "Yes, but less often for people than for things — Americans mostly say 'bulky' about objects ('a bulky sweater'); for a big, heavy body they more often say 'big', 'burly', 'beefy' or 'bulked up'.",
           "evidence": [
-            "美国体育语境的 bulky lineman",
-            "健身短语 bulk up（增肌期）"
+            "'Bulky' is very common for objects and clothes: 'bulky luggage', 'a bulky coat'.",
+            "For a person it often refers to heavy muscle, as in 'bulky bodybuilders'.",
+            "Gym talk prefers the verb: 'bulk up', 'bulking season'."
           ]
         },
+        "terms": [
+          {
+            "term": "bulky",
+            "chinese": "块头大的；笨重的",
+            "ipa": "/ˈbʌlki/",
+            "originalMeaning": "Large, thick and heavy in a way that takes up a lot of space; of a person, big and massive in build.",
+            "synonyms": [
+              "burly",
+              "beefy",
+              "hefty",
+              "hulking"
+            ],
+            "antonyms": [
+              "slight",
+              "slender",
+              "petite"
+            ],
+            "examples": [
+              "The bouncer was bulky enough to block the whole doorway.",
+              "I don't want to look bulky, so I lift lighter weights with more reps."
+            ],
+            "historicalEvolution": "Formed in the 1400s from 'bulk' plus '-y'; 'bulk' comes from Old Norse 'búlki' (cargo, heap). The sense 'massive, large' developed as 'bulk' came to mean size or volume."
+          },
+          {
+            "term": "bulk up",
+            "chinese": "增肌；使块头变大",
+            "ipa": "/ˌbʌlk ˈʌp/",
+            "originalMeaning": "To gain weight, especially muscle, so the body becomes bigger; also to make something larger.",
+            "synonyms": [
+              "put on muscle",
+              "beef up"
+            ],
+            "antonyms": [
+              "slim down",
+              "cut (in gym slang)"
+            ],
+            "examples": [
+              "He bulked up by twenty pounds before football season.",
+              "The studio bulked up the movie's budget for special effects."
+            ],
+            "historicalEvolution": "From the verb 'bulk' (to grow in size), recorded from the 1600s; 'bulk up' for muscle gain is mid-20th-century American sports usage."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌl ki",
-          "fastIpa": "ˈbʌlki",
-          "notes": "重音在第一音节；bul 读 /bʌl/，l 要发清楚再接 ki。"
+          "slowIpa": "/ˈbʌl.ki/",
+          "fastIpa": "/ˈbʌɫki/",
+          "carefulSpeakerGuide": "Two syllables: BUL-ky, stress on the first. Short 'uh' as in 'cup', then a dark l (back of the tongue raised) before k.",
+          "fastSpeechFeatures": [
+            "The l before k is dark: /bʌɫki/.",
+            "In 'bulk up' the k links into the vowel: /ˌbʌɫ ˈkʌp/."
+          ],
+          "intonationAndChunking": "In 'a BULky SWEATer' the stress falls on BUL- and SWEAT-.",
+          "keyDifference": "Keep the l before k; dropping it makes 'bucky'."
         },
-        "usageNotes": "bulky 强调『占体积的大』，肌肉脂肪都可能；形容人时语气中性，但不如 athletic 褒义，别拿它当夸奖硬用。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "bulky",
+              "explanation": "Comparative 'bulkier', superlative 'bulkiest'. Used for people, clothing and objects. Related: 'bulk' (noun: size, mass; 'in bulk' = in large quantities), verb phrase 'bulk up'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bulky, broad-shouldered bodybuilder in a tank top carrying heavy dumbbells across a busy gym floor, overhead fluorescent lighting, medium-wide shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌɫki/"
       }
     },
     {
       "id": "15",
       "word": "lanky",
       "chinese": "瘦长的",
-      "ipa": "ˈlæŋki",
+      "ipa": "/ˈlæŋki/",
       "image": "vocab/body-types/15.webp",
       "analysis": {
-        "sense": "Tall and thin, with long arms and legs that can look a little awkward or loose-limbed.",
-        "definition": "Very tall and slim, with long limbs; often suggests youthful, not-yet-filled-out slenderness rather than elegance.",
-        "examples": [
-          "The lanky teenager towered over his classmates.",
-          "Lanky runners often do well at long distances."
-        ],
-        "forms": [
-          "lankier",
-          "lankiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "lank",
-            "pos": "adjective",
-            "chinese": "瘦长的；垂直的"
-          }
-        ],
-        "synonyms": [
-          "gangly",
-          "long-limbed",
-          "lean"
-        ],
-        "antonyms": [
-          "stocky",
-          "compact",
-          "muscular"
-        ],
-        "confusables": [
-          "lucky"
-        ],
-        "history": "源自 lank（瘦长、松垂，源自古英语 hlanc 瘦弱）加 -y；19 世纪起形容四肢细长、个子高挑的人，尤指青少年。",
-        "mnemonic": "lanky 里有 long 的影子联想：四肢长长地垂着，就是瘦长。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Lanky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，中性；形容青少年和运动员很自然，略带『还没长结实』的意味。"
-        },
+        "translation": "瘦高的；细长的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把首元音标为 [ɛe] 一类失真，本卡按美式 ˈlæŋki 收录。",
+          "explanation": "Yes — 'lanky' is common, neutral-to-affectionate American English for someone tall and thin with long limbs.",
           "evidence": [
-            "美国校园里形容高个少年的 lanky kid",
-            "篮球解说里的 lanky forward"
+            "Common in sports coverage ('a lanky forward', 'a lanky pitcher').",
+            "Often used for teenagers and young men who haven't filled out yet.",
+            "Less negative than 'scrawny', less awkward-sounding than 'gangly'."
           ]
         },
+        "terms": [
+          {
+            "term": "lanky",
+            "chinese": "瘦高的",
+            "ipa": "/ˈlæŋki/",
+            "originalMeaning": "Tall and thin, with long arms and legs, sometimes looking a little loose or awkward.",
+            "synonyms": [
+              "gangly",
+              "rangy",
+              "lean",
+              "long-limbed"
+            ],
+            "antonyms": [
+              "stocky",
+              "squat",
+              "heavyset"
+            ],
+            "examples": [
+              "The lanky center blocked three shots in the first quarter.",
+              "He was a lanky fifteen-year-old whose jeans were always too short."
+            ],
+            "historicalEvolution": "Formed from 'lank' (thin, long and limp, from Old English 'hlanc') plus '-y'; 'lanky' itself is recorded from the early 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlæŋ ki",
-          "fastIpa": "ˈlæŋki",
-          "notes": "重音在第一音节；ŋ 是鼻音，舌根抬起，别读成 n 加 g 的两个音。"
+          "slowIpa": "/ˈlæŋ.ki/",
+          "fastIpa": "/ˈlæŋki/",
+          "carefulSpeakerGuide": "Two syllables: LANK-y, stress on the first. The vowel is the 'a' of 'cat', followed by the 'ng' sound and k; there is no separate n then g.",
+          "fastSpeechFeatures": [
+            "Before 'ng', American /æ/ often rises toward 'ay': /ˈleɪŋki/ for many speakers.",
+            "The ng and k flow together: /ŋk/."
+          ],
+          "intonationAndChunking": "In 'a LANKy TEENager' the stress falls on LANK- and TEEN-.",
+          "keyDifference": "Make it 'lang-kee' with the ng sound, not 'lan-kee' with a plain n."
         },
-        "usageNotes": "lanky 与 gangly 接近，但 lanky 只强调瘦长，gangly 多一层笨拙感；与 slender 的区别是 lanky 不带优雅感。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "lanky",
+              "explanation": "Comparative 'lankier', superlative 'lankiest'. Used before a noun ('a lanky kid') or after a verb ('he's lanky'). Related: 'lank' (now mostly for hair: 'lank, greasy hair'), 'lankiness'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a lanky teenage boy with long arms and legs shooting a basketball on an outdoor court, slightly awkward pose, late-afternoon sunlight, full-body medium-wide shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlæŋki/"
       }
     },
     {
       "id": "16",
       "word": "stout",
       "chinese": "敦实结实的",
-      "ipa": "staʊt",
+      "ipa": "/staʊt̚/",
       "image": "vocab/body-types/16.webp",
       "analysis": {
-        "sense": "Short and solidly built, somewhat fat but strong-looking — a stocky body type; also an old word for brave, and a dark strong beer.",
-        "definition": "Rather fat and strong in a compact way: not tall, but solid. It is a slightly old-fashioned body word; as a noun it is also a strong dark beer.",
-        "examples": [
-          "The stout farmer lifted the heavy crate by himself.",
-          "He's short and stout, but surprisingly fast on his feet."
-        ],
-        "forms": [
-          "stouter",
-          "stoutest"
-        ],
-        "wordFamily": [
-          {
-            "word": "stoutness",
-            "pos": "noun",
-            "chinese": "矮壮；结实"
-          },
-          {
-            "word": "stout",
-            "pos": "noun",
-            "chinese": "世涛啤酒（烈性黑啤）"
-          }
-        ],
-        "synonyms": [
-          "stocky",
-          "heavyset",
-          "burly"
-        ],
-        "antonyms": [
-          "slim",
-          "lanky",
-          "frail"
-        ],
-        "confusables": [
-          "stocky"
-        ],
-        "history": "源自古法语 estout（勇敢的、自豪的），本是日耳曼语源的『硬气』词；从『勇敢结实』到『矮壮结实』，词义从性格慢慢长到了体格上。",
-        "mnemonic": "stout 的人像一只矮墩墩的啤酒桶：不高，但结实得推不动。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Stout' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气略显老派，现代美国年轻人更常用 stocky 或 heavyset；stout 作名词指世涛黑啤时则非常日常。"
-        },
+        "translation": "矮胖结实的；粗壮的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；体格义在两地都偏老派，啤酒义（stout beer）在美国酒吧菜单上天天见。",
+          "explanation": "Yes, but somewhat dated for bodies — Americans understand 'stout' for a solid, somewhat fat build, yet in everyday speech they more often say 'stocky', 'heavyset' or 'big'.",
           "evidence": [
-            "美国酒吧菜单上的 stout（世涛黑啤）",
-            "经典文学里形容矮壮人物的 stout fellow"
+            "Common in older literature and descriptions ('a stout old woman').",
+            "Modern American speech uses 'stout' more for beer ('an Irish stout') than for people.",
+            "Also means strong and sturdy in phrases like 'stout boots' and 'stout resistance'."
           ]
         },
+        "terms": [
+          {
+            "term": "stout",
+            "chinese": "矮胖结实的",
+            "ipa": "/staʊt/",
+            "originalMeaning": "Rather fat and solidly built, usually not tall; also strong and sturdy, of things.",
+            "synonyms": [
+              "portly",
+              "heavyset",
+              "stocky",
+              "thickset"
+            ],
+            "antonyms": [
+              "slender",
+              "thin",
+              "willowy"
+            ],
+            "examples": [
+              "The innkeeper was a stout, red-faced man with a booming laugh.",
+              "Wear stout hiking boots; the trail is rocky."
+            ],
+            "historicalEvolution": "From Old French 'estout' (bold, fierce), of Germanic origin, recorded in English around 1300 for 'proud, brave'. It moved to 'strong, sturdy' and by the 1800s to 'thick-bodied, fat'; the beer sense comes from 'stout ale' (strong ale)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "staʊt",
-          "fastIpa": "staʊt",
-          "notes": "只有一个音节；st 连读，ou 读双元音 /aʊ/，从『啊』滑向『乌』。"
+          "slowIpa": "/ˈstaʊt/",
+          "fastIpa": "/staʊt̚/",
+          "carefulSpeakerGuide": "One syllable: STOUT, rhyming with 'out'. Unaspirated t after s, the 'ow' diphthong of 'now', and a final t.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased: /staʊt̚/.",
+            "Before a vowel it flaps: 'a stout old man' /ə ˈstaʊɾ ˈoʊld ˈmæn/."
+          ],
+          "intonationAndChunking": "In 'a STOUT old MAN' the stress falls on STOUT and MAN.",
+          "keyDifference": "Use the full 'ow' diphthong /aʊ/, not 'stoat' /oʊ/ or 'stot'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『结实的』，漏了 stout 的微胖面：它指敦实带肉、粗壮有力，本卡订正为『敦实结实的』。与 stocky 的区别：stout 不强调矮。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a noun (a dark beer)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "stout",
+              "explanation": "Comparative 'stouter', superlative 'stoutest'. Used before a noun ('a stout man') or after a verb ('he grew stout'). Figurative uses: 'stout defense', 'stout-hearted' (brave). As an uncountable or countable noun: 'a pint of stout'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a stout, rosy-cheeked middle-aged innkeeper in an apron standing behind a wooden bar in a cozy old tavern, warm lamplight, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/staʊt̚/"
       }
     },
     {
       "id": "17",
       "word": "paunchy",
       "chinese": "大腹便便的",
-      "ipa": "ˈpɔntʃi",
+      "ipa": "/ˈpɑntʃi/",
       "image": "vocab/body-types/17.webp",
       "analysis": {
-        "sense": "Having a noticeable round belly that sticks out, especially on a middle-aged man.",
-        "definition": "With a protruding belly (a paunch); describes the classic middle-aged spread rather than overall fatness.",
-        "examples": [
-          "The paunchy professor patted his stomach after lunch.",
-          "Years at a desk left him a little paunchy."
-        ],
-        "forms": [
-          "paunchier",
-          "paunchiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "paunch",
-            "pos": "noun",
-            "chinese": "大肚子；啤酒肚"
-          }
-        ],
-        "synonyms": [
-          "potbellied",
-          "round-bellied",
-          "heavy"
-        ],
-        "antonyms": [
-          "flat-bellied",
-          "toned",
-          "lean"
-        ],
-        "confusables": [
-          "punchy"
-        ],
-        "history": "源自 paunch（肚子，来自拉丁语 pantex 内脏、腹部，经古法语进入英语）加 -y；专指腹部隆起这一处体态，不指全身肥胖。",
-        "mnemonic": "paunch 就是『肚子』本体：肚子鼓出来的人，就是 paunchy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Paunchy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，带一点调侃；多形容中年男性，当面用容易冒犯，更多用于自嘲或描写。"
-        },
+        "translation": "大腹便便的；有啤酒肚的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 用英式长音 [ɔː]，本卡按美式 ˈpɔntʃi 收录。",
+          "explanation": "Yes, mostly in writing — Americans understand 'paunchy' for a man with a protruding belly, but in conversation they usually say 'has a gut', 'beer belly' or 'dad bod'.",
           "evidence": [
-            "美国人自嘲的 a little paunchy",
-            "描写人物的 paunchy middle-aged man"
+            "Found in descriptions and reviews ('a paunchy, balding detective').",
+            "Everyday speech prefers 'beer belly', 'gut' or the jokey 'dad bod'.",
+            "Slightly unkind in tone, but less blunt than 'fat'."
           ]
         },
+        "terms": [
+          {
+            "term": "paunchy",
+            "chinese": "大腹便便的",
+            "ipa": "/ˈpɔntʃi/",
+            "originalMeaning": "Having a large belly that sticks out, especially as a sign of middle age or inactivity, rather than being fat all over.",
+            "synonyms": [
+              "potbellied",
+              "pudgy",
+              "thick around the middle"
+            ],
+            "antonyms": [
+              "trim",
+              "flat-stomached",
+              "lean"
+            ],
+            "examples": [
+              "The movie's hero is a paunchy, tired cop near retirement.",
+              "He'd gotten a bit paunchy since he started working from home."
+            ],
+            "historicalEvolution": "Formed from 'paunch' plus '-y', recorded from the 1500s; 'paunch' comes from Old French 'panche', from Latin 'pantex' (belly)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɔn tʃi",
-          "fastIpa": "ˈpɔntʃi",
-          "notes": "重音在第一音节；tch 读 /tʃ/，像『吃』的开头但送气更轻。"
+          "slowIpa": "/ˈpɔn.tʃi/",
+          "fastIpa": "/ˈpɑntʃi/",
+          "carefulSpeakerGuide": "Two syllables: PAWN-chee, stress on the first. Many Americans use the 'ah' of 'father' instead of 'aw'. The middle is 'n' plus 'ch'.",
+          "fastSpeechFeatures": [
+            "In the cot-caught merger, common across the US, the vowel becomes /ɑ/: /ˈpɑntʃi/.",
+            "The n is short before 'ch', and the 'ch' is fully released into the final 'ee'."
+          ],
+          "intonationAndChunking": "In 'a PAUNCHy middle-aged MAN' the stress falls on PAUNCH- and MAN.",
+          "keyDifference": "Don't pronounce the 'au' as 'ow' ('pownchy'); it is /ɔ/ or /ɑ/."
         },
-        "usageNotes": "paunchy 只锁定肚子：人可以四肢不胖、独有一个大肚腩。中文『啤酒肚』的体态就是 paunch。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "paunchy",
+              "explanation": "Comparative 'paunchier', superlative 'paunchiest'. Used before a noun ('a paunchy man') or after a verb ('he's gotten paunchy'). Noun: 'paunch' ('a middle-aged paunch')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a paunchy middle-aged man in a tucked polo shirt grilling burgers in a suburban backyard, belly pushing against his belt, warm summer evening light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑntʃi/"
       }
     },
     {
       "id": "18",
       "word": "gangly",
       "chinese": "瘦长笨拙的",
-      "ipa": "ˈɡæŋɡli",
+      "ipa": "/ˈɡæŋɡli/",
       "image": "vocab/body-types/18.webp",
       "analysis": {
-        "sense": "Tall, thin, and awkward-looking, with long limbs that seem not fully under control — typical of fast-growing teenagers.",
-        "definition": "Long-limbed and loosely built, moving with youthful awkwardness; thinner and clumsier in feel than simply 'lanky.'",
-        "examples": [
-          "The gangly freshman tripped over his own feet.",
-          "Gangly puppies grow into their paws eventually."
-        ],
-        "forms": [
-          "ganglier",
-          "gangliest"
-        ],
-        "wordFamily": [
-          {
-            "word": "gangling",
-            "pos": "adjective",
-            "chinese": "瘦长笨拙的（同义变体）"
-          }
-        ],
-        "synonyms": [
-          "lanky",
-          "awkward",
-          "long-limbed"
-        ],
-        "antonyms": [
-          "compact",
-          "graceful",
-          "stocky"
-        ],
-        "confusables": [
-          "gangling"
-        ],
-        "history": "源自方言 gang（走路，源自古诺尔斯语 ganga 行走）加 -ly，本义与『走路时长手长脚甩来甩去』有关；后固定形容瘦高而动作笨拙的人。",
-        "mnemonic": "gangly 的画面是走路甩着长胳膊长腿：瘦长加上不协调，就是瘦长笨拙。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Gangly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；形容青少年、年轻人和小动物最自然，带善意调侃，不算恶意词。"
-        },
+        "translation": "瘦长笨拙的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国校园语境里 gangly teenager 是经典搭配。",
+          "explanation": "Yes — 'gangly' is natural American English for someone tall, thin and awkward, typically a growing teenager; 'gangling' is a less common variant.",
           "evidence": [
-            "美国口语的 gangly teenager",
-            "形容小狗小马的 gangly legs"
+            "Commonly paired with youth: 'a gangly teenager', 'gangly legs'.",
+            "Adds a sense of clumsiness that 'lanky' does not always carry.",
+            "Also used for young animals like colts and puppies."
           ]
         },
+        "terms": [
+          {
+            "term": "gangly",
+            "chinese": "瘦长笨拙的",
+            "ipa": "/ˈɡæŋɡli/",
+            "originalMeaning": "Tall, thin and long-limbed in an awkward, loosely coordinated way, typical of a fast-growing young person.",
+            "synonyms": [
+              "gangling",
+              "lanky",
+              "gawky",
+              "rangy"
+            ],
+            "antonyms": [
+              "graceful",
+              "compact",
+              "stocky"
+            ],
+            "examples": [
+              "He was a gangly kid who tripped over his own feet in gym class.",
+              "The colt took a few gangly steps beside its mother."
+            ],
+            "historicalEvolution": "Recorded from the 1870s as a variant of 'gangling' (early 1800s), probably related to dialect 'gang' (to go, walk), an old Germanic word."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡæŋ ɡli",
-          "fastIpa": "ˈɡæŋɡli",
-          "notes": "重音在第一音节；中间 ŋg 连读，两个 g 感都要带到。"
+          "slowIpa": "/ˈɡæŋ.ɡli/",
+          "fastIpa": "/ˈɡæŋɡli/",
+          "carefulSpeakerGuide": "Two syllables: GANG-glee, stress on the first. After the 'ng' sound there is a real g, then a light l and a short 'ee'.",
+          "fastSpeechFeatures": [
+            "The vowel before 'ng' often rises toward 'ay': /ˈɡeɪŋɡli/ for many speakers.",
+            "The g after ng is pronounced, as in 'finger'."
+          ],
+          "intonationAndChunking": "In 'a GANGly TEENager' the stress falls on GANG- and TEEN-.",
+          "keyDifference": "Keep both parts of 'ng-g'; 'gang-lee' without the second g sounds incomplete."
         },
-        "usageNotes": "gangly = lanky + 笨拙感：只说瘦长用 lanky，说瘦长且手脚不协调、还在长身体的感觉，用 gangly。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "gangly",
+              "explanation": "Comparative 'ganglier' or 'more gangly'. Used before a noun ('gangly limbs') or after a verb ('he was gangly'). Variant: 'gangling'. Often paired with 'awkward' or with 'teenager'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a gangly thirteen-year-old boy with long arms and legs awkwardly carrying a stack of books down a school hallway, sleeves too short, natural school lighting, full-body medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡæŋɡli/"
       }
     },
     {
       "id": "19",
       "word": "toned",
       "chinese": "紧实的",
-      "ipa": "toʊnd",
+      "ipa": "/toʊn/",
       "image": "vocab/body-types/19.webp",
       "analysis": {
-        "sense": "Firm and well-shaped, with muscles that show definition without being big; the opposite of soft or flabby.",
-        "definition": "Having firm, defined muscles and little loose fat — the sculpted look people mean when they say they want to 'tone up.'",
-        "examples": [
-          "She has toned arms from years of yoga and swimming.",
-          "He wants a toned stomach before summer."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "tone",
-            "pos": "verb",
-            "chinese": "使紧实；塑造线条"
-          },
-          {
-            "word": "tone up",
-            "pos": "verb",
-            "chinese": "锻炼塑形"
-          }
-        ],
-        "synonyms": [
-          "firm",
-          "defined",
-          "lean"
-        ],
-        "antonyms": [
-          "flabby",
-          "soft",
-          "saggy"
-        ],
-        "confusables": [
-          "tuned"
-        ],
-        "history": "源自 tone（张力、色调，来自希腊语 tonos 拉紧的弦）；健身义取『肌肉有张力』，20 世纪健身文化里固定为紧实有线条的体态词。",
-        "mnemonic": "tone 本是『拉紧的弦的张力』：肌肉像拉紧的弦一样有张力，就是紧实。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Toned' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与健身语境高频；tone up 是美国人塑形口头禅，语气完全正面。"
-        },
+        "translation": "紧致的；有线条的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA [toond] 把双元音写成单元音，本卡按美式 toʊnd 收录。",
+          "explanation": "Yes — 'toned' is very common American fitness and lifestyle language for firm, defined muscles without bulk.",
           "evidence": [
-            "美国健身口头禅 tone up",
-            "广告里的 toned arms / toned abs"
+            "Standard in gym ads and magazines: 'toned arms', 'a toned body'.",
+            "Often contrasted with 'bulky': many people say they want to 'get toned, not bulky'.",
+            "The phrasal verb 'tone up' is everyday American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "toned",
+            "chinese": "紧致的；有线条的",
+            "ipa": "/toʊnd/",
+            "originalMeaning": "Having firm, well-defined muscles and little loose fat, without being large or bulky.",
+            "synonyms": [
+              "firm",
+              "fit",
+              "sculpted",
+              "defined"
+            ],
+            "antonyms": [
+              "flabby",
+              "soft",
+              "out of shape"
+            ],
+            "examples": [
+              "She's been doing Pilates for a year, and her arms are really toned.",
+              "The trainer said I'd get toned faster if I added weights."
+            ],
+            "historicalEvolution": "The past participle of the verb 'tone', from 'tone' meaning muscle firmness (from Greek 'tonos', a stretching). The sense of a firm, fit body became common in fitness language in the late 20th century."
+          },
+          {
+            "term": "tone up",
+            "chinese": "塑形；使肌肉更紧致",
+            "ipa": "/ˌtoʊn ˈʌp/",
+            "originalMeaning": "To make your body or muscles firmer and more defined through exercise.",
+            "synonyms": [
+              "firm up",
+              "get in shape"
+            ],
+            "antonyms": [
+              "let yourself go"
+            ],
+            "examples": [
+              "I'm trying to tone up before summer.",
+              "Squats are great for toning up your legs."
+            ],
+            "historicalEvolution": "From 'tone' (to give firmness or strength to), recorded from the 1800s; 'tone up' for exercise spread with 20th-century fitness culture."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "toʊnd",
-          "fastIpa": "toʊnd",
-          "notes": "单音节；o 读双元音 /oʊ/ 滑到位，收尾 nd 干净利落。"
+          "slowIpa": "/ˈtoʊnd/",
+          "fastIpa": "/toʊn/",
+          "carefulSpeakerGuide": "One syllable: TONED, like 'tone' plus d. Aspirated t, the gliding vowel of 'go', then n and a light d without an extra vowel.",
+          "fastSpeechFeatures": [
+            "The final d often drops before a consonant: 'toned legs' /toʊn ˈlɛɡz/.",
+            "In 'tone up' the n links into the vowel: /ˌtoʊ ˈnʌp/."
+          ],
+          "intonationAndChunking": "In 'TONED ARMS' both words are stressed, ARMS most; in 'tone UP' the particle is stressed.",
+          "keyDifference": "Don't add a syllable ('tone-ed'); the -ed is just /d/."
         },
-        "usageNotes": "toned 强调线条与紧致，不强调肌肉块头：想要『穿衣显瘦、脱衣有线条』的身材，英文就是 toned。"
+        "grammar": {
+          "structure": "Participial adjective (gradable)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "toned",
+              "explanation": "From the verb 'tone' (tone, toned, toning). Comparative 'more toned'. Used before a noun ('toned abs') or after a verb ('she looks toned'). Often modified: 'well-toned', 'nicely toned'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in workout clothes with toned arms and shoulders lifting light dumbbells in a bright, airy gym with large windows, medium shot from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/toʊn/"
       }
     },
     {
       "id": "20",
       "word": "flabby",
       "chinese": "松弛的",
-      "ipa": "ˈflæbi",
+      "ipa": "/ˈflæbi/",
       "image": "vocab/body-types/20.webp",
       "analysis": {
-        "sense": "Soft, loose, and hanging, with fat that is not firm — used for arms, stomachs, and thighs that have lost muscle tone.",
-        "definition": "Soft and loose rather than firm; describes body parts where fat hangs without muscle underneath to hold it up.",
-        "examples": [
-          "After months without exercise, his arms got flabby.",
-          "She's working on her flabby stomach with core training."
-        ],
-        "forms": [
-          "flabbier",
-          "flabbiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "flab",
-            "pos": "noun",
-            "chinese": "赘肉；松弛的肉"
-          }
-        ],
-        "synonyms": [
-          "soft",
-          "saggy",
-          "loose"
-        ],
-        "antonyms": [
-          "toned",
-          "firm",
-          "muscular"
-        ],
-        "confusables": [
-          "flappy"
-        ],
-        "history": "源自 flab（松软的肉，可能是 flap 的变体，拟声/拟态『松垂摆动』）；19 世纪起形容肌肉松弛、脂肪松垂的体态。",
-        "mnemonic": "flabby 里有个 flap 的影子：肉松得会『晃荡』，就是松弛。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Flabby' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，语气负面；美国人多用于自嘲或健身前后对比，当面说别人属于直接冒犯。"
-        },
+        "translation": "松垮的；肉松弛的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健身内容里 flabby arms 是经典痛点说法。",
+          "explanation": "Yes — 'flabby' is common, informal American English for soft, loose body fat without muscle tone; it is mildly insulting.",
           "evidence": [
-            "美国健身广告的 flabby arms",
-            "自嘲说法 my flabby belly"
+            "Used about body parts: 'flabby arms', 'a flabby stomach'.",
+            "Fitness ads use it as the problem to fix ('Say goodbye to flabby arms').",
+            "Also figurative for weak writing or arguments ('a flabby plot')."
           ]
         },
+        "terms": [
+          {
+            "term": "flabby",
+            "chinese": "松弛的；赘肉多的",
+            "ipa": "/ˈflæbi/",
+            "originalMeaning": "Soft and loose, with fat that is not held firm by muscle; used for bodies and body parts.",
+            "synonyms": [
+              "saggy",
+              "soft",
+              "flaccid",
+              "out of shape"
+            ],
+            "antonyms": [
+              "toned",
+              "firm",
+              "taut"
+            ],
+            "examples": [
+              "After a winter on the couch, I feel flabby and slow.",
+              "The movie is fun but a little flabby in the middle; it could lose twenty minutes."
+            ],
+            "historicalEvolution": "Recorded from the 1690s as an alteration of 'flappy' (from 'flap'), describing flesh that hangs and moves loosely. The noun 'flab' was formed from it later, in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈflæ bi",
-          "fastIpa": "ˈflæbi",
-          "notes": "重音在第一音节；bb 只发一个 /b/，别读出停顿。"
+          "slowIpa": "/ˈflæ.bi/",
+          "fastIpa": "/ˈflæbi/",
+          "carefulSpeakerGuide": "Two syllables: FLAB-by, stress on the first. Tight 'fl' cluster, the wide 'a' of 'cat', a single b, and a short 'ee'.",
+          "fastSpeechFeatures": [
+            "The double b is one /b/ sound.",
+            "The /æ/ is long and open in American speech."
+          ],
+          "intonationAndChunking": "In 'FLABby ARMS' the stress falls on FLAB- and ARMS, ARMS most strongly.",
+          "keyDifference": "Use /æ/ (mouth wide open), not 'fleb-ee' or 'flub-ee'."
         },
-        "usageNotes": "flabby 是 toned 的反义词：问题不在胖瘦，在松 — 没肌肉托着的软肉才叫 flabby。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "flabby",
+              "explanation": "Comparative 'flabbier', superlative 'flabbiest'. Used before a noun ('flabby thighs') or after a verb ('I've gotten flabby'). Noun: 'flab' (uncountable: 'belly flab'). Figurative use for prose, plots and organizations that lack tightness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man in a T-shirt pinching the soft flab on his upper arm while looking in a bedroom mirror, morning window light, medium shot from behind his shoulder. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈflæbi/"
       }
     },
     {
       "id": "21",
       "word": "scrawny",
       "chinese": "骨瘦如柴的",
-      "ipa": "ˈskrɔni",
+      "ipa": "/ˈskrɑni/",
       "image": "vocab/body-types/21.webp",
       "analysis": {
-        "sense": "Unattractively thin and bony, as if underfed — skinny in a weak, unhealthy-looking way, with bones showing.",
-        "definition": "Very thin and bony in a way that looks weak or unhealthy; stronger and more negative than skinny, often used for skinny arms, necks, or stray animals.",
-        "examples": [
-          "The scrawny stray cat followed us home, so we fed it.",
-          "He was a scrawny kid who grew into a strong man."
-        ],
-        "forms": [
-          "scrawnier",
-          "scrawniest"
-        ],
-        "wordFamily": [
-          {
-            "word": "scrawniness",
-            "pos": "noun",
-            "chinese": "瘦骨嶙峋"
-          }
-        ],
-        "synonyms": [
-          "bony",
-          "skinny",
-          "gaunt"
-        ],
-        "antonyms": [
-          "muscular",
-          "brawny",
-          "plump"
-        ],
-        "confusables": [
-          "skinny"
-        ],
-        "history": "来源不完全确定，一般认为与斯堪的纳维亚语源的方言词有关（瘦弱多骨之义）；19 世纪在美国英语中流行开来，专指瘦得只剩骨头的样子。",
-        "mnemonic": "scrawny 听起来又 scratch（抓挠）又 bony（多骨）：瘦得只剩一把骨头，就是瘦骨嶙峋。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Scrawny' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "语气带贬义和怜悯，常形容营养不良的人或流浪动物；当面说人 scrawny 很不礼貌。"
-        },
+        "translation": "骨瘦如柴的；瘦弱的",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "19 世纪在美国英语中流行并固定下来，如今美英都能懂、美国口语里更常见。",
+          "status": "shared",
+          "explanation": "Yes — 'scrawny' is common, informal American English for unattractively thin and bony; it is clearly negative.",
           "evidence": [
-            "美国口语形容流浪猫狗的 scrawny stray",
-            "形容瘦弱新兵、瘦小孩的 scrawny kid"
+            "Common in phrases like 'scrawny arms', 'a scrawny kid', 'a scrawny stray cat'.",
+            "Stronger and more negative than 'skinny'.",
+            "Often used self-deprecatingly about one's younger self ('I was a scrawny kid')."
           ]
         },
+        "terms": [
+          {
+            "term": "scrawny",
+            "chinese": "骨瘦如柴的",
+            "ipa": "/ˈskrɔni/",
+            "originalMeaning": "Very thin and bony in a way that looks weak, unhealthy or underfed.",
+            "synonyms": [
+              "skinny",
+              "bony",
+              "puny",
+              "emaciated"
+            ],
+            "antonyms": [
+              "brawny",
+              "muscular",
+              "plump"
+            ],
+            "examples": [
+              "I was a scrawny kid until I started lifting in college.",
+              "A scrawny stray cat was hanging around our back porch."
+            ],
+            "historicalEvolution": "Recorded from the early 1800s, especially in American English, as a variant of dialect 'scranny'; its earlier origin is uncertain, possibly Scandinavian."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskrɔ ni",
-          "fastIpa": "ˈskrɔni",
-          "notes": "重音在第一音节；scr 三个辅音连读 /skr/ 一气带出，aw 读 /ɔ/。"
+          "slowIpa": "/ˈskrɔ.ni/",
+          "fastIpa": "/ˈskrɑni/",
+          "carefulSpeakerGuide": "Two syllables: SCRAW-nee, stress on the first. The 'scr' cluster has no vowels inside it; many Americans say the vowel as 'ah'.",
+          "fastSpeechFeatures": [
+            "With the cot-caught merger, common across the US, the vowel is /ɑ/: /ˈskrɑni/.",
+            "The k after s is unaspirated."
+          ],
+          "intonationAndChunking": "In 'a SCRAWny KID' the stress falls on SCRAW- and KID.",
+          "keyDifference": "Keep 'scr' tight with no inserted vowel ('suh-cuh-rawny'), and don't say 'scrow-nee' with 'ow'."
         },
-        "usageNotes": "瘦词里贬义最强的一档：scrawny 强调骨头突出、看着不健康；skinny 次之；thin 中性；slim 褒义。别拿 scrawny 夸人。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "scrawny",
+              "explanation": "Comparative 'scrawnier', superlative 'scrawniest'. Used before a noun ('scrawny legs') or after a verb ('he was scrawny'). Applies to people, body parts, animals and even plants ('a scrawny tree')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a scrawny, bony teenage boy in an oversized T-shirt flexing his thin arm in front of a bathroom mirror, natural light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskrɑni/"
       }
     },
     {
       "id": "22",
       "word": "heavyset",
       "chinese": "敦实的",
-      "ipa": "ˌhɛviˈsɛt",
+      "ipa": "/ˈhɛviˌsɛt̚/",
       "image": "vocab/body-types/22.webp",
       "analysis": {
-        "sense": "Solidly and rather heavily built; broad and thick in frame, with weight that looks sturdy rather than soft.",
-        "definition": "Big-boned and solidly built, somewhat fat but in a strong, grounded way — a polite everyday word for a large frame.",
-        "examples": [
-          "The heavyset security guard filled the doorway.",
-          "He's heavyset like his father, broad and strong."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "heavy-set",
-            "pos": "adjective",
-            "chinese": "敦实的（连字符变体拼写）"
-          }
-        ],
-        "synonyms": [
-          "stocky",
-          "stout",
-          "solidly built"
-        ],
-        "antonyms": [
-          "slender",
-          "petite",
-          "lanky"
-        ],
-        "confusables": [
-          "heavy"
-        ],
-        "history": "由 heavy（重的）加 set（体格、架子）复合而成，20 世纪美国英语里固定下来，指骨架大、体格敦实的人，是 fat 的委婉替代说法之一。",
-        "mnemonic": "heavyset = heavy + set（架子）：架子本身就重、就大，就是敦实。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Heavyset' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，语气比 fat 得体得多；美国人需要礼貌描述大体格时常用 heavyset。"
-        },
+        "translation": "体格粗壮的；身材敦实的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "这个复合词在美国英语里最常用，是美国人礼貌描述大体格的惯用委婉说法。",
+          "explanation": "Yes — 'heavyset' is especially common in American English as a polite, neutral way to describe a large, solidly built person; British English more often uses 'thickset' or 'heavily built'.",
           "evidence": [
-            "美国口语的 a heavyset guy",
-            "人物描写里常见的 heavyset build"
+            "Standard in American police descriptions and news ('a heavyset man in his forties').",
+            "Softer and more neutral than 'fat' or 'overweight'.",
+            "Usually spelled as one word in American dictionaries; 'heavy-set' also appears."
           ]
         },
+        "terms": [
+          {
+            "term": "heavyset",
+            "chinese": "体格粗壮的",
+            "ipa": "/ˈhɛviˌsɛt/",
+            "originalMeaning": "Having a large, broad, heavy body that looks solid rather than soft; a polite descriptive word.",
+            "synonyms": [
+              "stocky",
+              "thickset",
+              "burly",
+              "solidly built"
+            ],
+            "antonyms": [
+              "slight",
+              "slender",
+              "lanky"
+            ],
+            "examples": [
+              "Witnesses described the driver as a heavyset man with a gray beard.",
+              "Her uncle is a heavyset guy with a gentle voice."
+            ],
+            "historicalEvolution": "Formed from 'heavy' plus 'set' in the sense 'built, formed', as in 'thickset'. It became common in the 20th century, especially in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌhɛ vi ˈsɛt",
-          "fastIpa": "ˌhɛviˈsɛt",
-          "notes": "重音在最后一个音节 set；heavy 部分轻读带过。"
+          "slowIpa": "/ˈhɛ.viˌsɛt/",
+          "fastIpa": "/ˈhɛviˌsɛt̚/",
+          "carefulSpeakerGuide": "Three syllables: HEAV-y-set, main stress on the first, secondary on 'set'. Short /ɛ/ in both 'heav' and 'set', and a real v, not w or b.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: /ˈhɛviˌsɛt̚/.",
+            "Before a vowel it may flap: 'heavyset and tall' /ˈhɛviˌsɛɾ ən ˈtɔl/."
+          ],
+          "intonationAndChunking": "In 'a HEAVyset MAN' the strongest stress falls on HEAV- and MAN.",
+          "keyDifference": "Use /v/ (teeth on lip) in 'heavy'; 'hebby' or 'hewy' are common slips."
         },
-        "usageNotes": "heavyset 是『有分量的敦实』，比 stocky 更强调体重感、比 stout 更现代口语；是当面描述大体格时相对安全的词。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "heavyset",
+              "explanation": "Comparative 'more heavyset'. Used before a noun ('a heavyset woman') or after a verb ('he's heavyset'). Describes a person's overall build, not individual body parts."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a heavyset, broad-shouldered man in a flannel shirt laughing while carrying a cooler at a lakeside campsite, bright afternoon light, full-body medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhɛviˌsɛt̚/"
       }
     },
     {
       "id": "23",
       "word": "willowy",
       "chinese": "婀娜多姿的",
-      "ipa": "ˈwɪloʊi",
+      "ipa": "/ˈwɪloʊi/",
       "image": "vocab/body-types/23.webp",
       "analysis": {
-        "sense": "Tall, slim, and graceful, moving like a willow branch — used especially of an elegant woman's figure.",
-        "definition": "Gracefully tall and slender, with a soft, swaying elegance suggested by the branches of a willow tree.",
-        "examples": [
-          "The willowy model moved down the runway like she was floating.",
-          "She has a willowy figure, tall and effortlessly graceful."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "willow",
-            "pos": "noun",
-            "chinese": "柳树"
-          }
-        ],
-        "synonyms": [
-          "slender",
-          "graceful",
-          "svelte"
-        ],
-        "antonyms": [
-          "stocky",
-          "heavyset",
-          "compact"
-        ],
-        "confusables": [
-          "willow"
-        ],
-        "history": "由 willow（柳树，源自古英语 welig）加 -y 构成；柳枝细长柔软、随风轻摆，英语里借它形容高挑纤细、姿态柔美的身材。",
-        "mnemonic": "willowy 的画面就是柳枝：细长、柔软、走路带 sway（轻摆），就是婀娜多姿。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body types showing the English word 'Willowy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气优雅偏书面，时尚与文学描写常见；日常口语里夸人更常用 slender，但 willowy 的画面感最强。"
-        },
+        "translation": "身材修长苗条的；袅娜的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 /oʊ/ 写成 [oo] 一类，本卡按美式 ˈwɪloʊi 收录。",
+          "explanation": "Yes, in a literary register — Americans understand 'willowy' for a tall, slender, graceful figure, but it appears mainly in writing, fashion and descriptions rather than casual speech.",
           "evidence": [
-            "美国时尚描写里的 willowy figure",
-            "芭蕾与模特语境的 willowy build"
+            "Common in novels and fashion writing ('a willowy model').",
+            "Casual speech would use 'tall and thin' or 'tall and slender'.",
+            "Almost always used for women, and always as a compliment."
           ]
         },
+        "terms": [
+          {
+            "term": "willowy",
+            "chinese": "身材修长苗条的",
+            "ipa": "/ˈwɪloʊi/",
+            "originalMeaning": "Tall, slim and graceful, like the thin, bending branches of a willow tree.",
+            "synonyms": [
+              "slender",
+              "svelte",
+              "lithe",
+              "graceful"
+            ],
+            "antonyms": [
+              "stocky",
+              "squat",
+              "heavyset"
+            ],
+            "examples": [
+              "The willowy model glided down the runway in a silk dress.",
+              "She was tall and willowy, with long arms that moved like a dancer's."
+            ],
+            "historicalEvolution": "Formed from 'willow' plus '-y' in the mid-1700s, first meaning 'full of willows'. By the late 1700s it described a slender, graceful, gently swaying figure."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɪ loʊ i",
-          "fastIpa": "ˈwɪloʊi",
-          "notes": "重音在第一音节；中间 low 读双元音 /oʊ/，别读成单元音。"
+          "slowIpa": "/ˈwɪ.loʊ.i/",
+          "fastIpa": "/ˈwɪloʊi/",
+          "carefulSpeakerGuide": "Three syllables: WIL-o-ee, stress on the first. Start with rounded lips for w, not v; the middle is the 'o' of 'go', gliding into a final 'ee'.",
+          "fastSpeechFeatures": [
+            "The 'oh' glides straight into 'ee' with a slight w between them: /ˈwɪloʊ(w)i/.",
+            "The l is light, between two vowels."
+          ],
+          "intonationAndChunking": "In 'a WILlowy MODel' the stress falls on WIL- and MOD-.",
+          "keyDifference": "Start with /w/, not /v/ ('villowy'), and keep all three syllables."
         },
-        "usageNotes": "willowy 基本只形容女性身材，且自带『高』的信息：娇小的人不用 willowy，那是 petite 的地盘。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "willowy",
+              "explanation": "Comparative 'more willowy'. Used before a noun ('a willowy figure') or after a verb ('she was willowy'). Often paired: 'tall and willowy'. Formed with the suffix '-y' meaning 'like', as in 'silky' or 'feathery'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tall, willowy woman in a flowing light dress walking beside a lake lined with weeping willow trees, gentle breeze, soft golden-hour light, full-body medium-wide shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɪloʊi/"
       }
     }
   ]

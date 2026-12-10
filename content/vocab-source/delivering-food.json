@@ -13,1009 +13,1726 @@
       "id": "01",
       "word": "extra sauce",
       "chinese": "额外酱料",
-      "ipa": "ˈɛkstrə ˌsɔs",
+      "ipa": "/ˈɛkstrə ˈsɔs/",
       "image": "vocab/delivering-food/01.webp",
       "analysis": {
-        "sense": "An additional serving of sauce added to a dish, beyond what normally comes with it.",
-        "definition": "Extra sauce is sauce added on request in addition to the standard amount, often packed in a small cup for takeout or delivery.",
-        "examples": [
-          "Can I get extra sauce on the side?",
-          "The wings come with extra sauce for dipping."
-        ],
-        "forms": [
-          "extra sauces"
-        ],
-        "wordFamily": [
-          {
-            "word": "sauce",
-            "pos": "noun",
-            "chinese": "酱汁；调味汁"
-          },
-          {
-            "word": "extra",
-            "pos": "adjective",
-            "chinese": "额外的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "extra 来自拉丁语 extra『在外、超出』，19 世纪起作形容词指『额外的』；sauce 经古法语来自拉丁语 salsa『加盐调味的东西』。extra sauce 字面就是『多加的那份酱』。",
-        "mnemonic": "extra 是『多出来』，sauce 是『酱』：多出来的那一小盒，就是 extra sauce。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'extra sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "点餐和外卖备注里的日常说法，on the side（另放）常与它连用。"
-        },
+        "translation": "额外酱料；多加酱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国快餐和外卖 app 的加料选项里 extra sauce 是固定写法。",
+          "explanation": "Yes — 'extra sauce' is exactly what Americans say and tap on an app when they want more sauce than the dish normally comes with; it is plain, everyday wording.",
           "evidence": [
-            "美国外卖 app 备注常写 extra sauce, please",
-            "英式英语同样用 extra sauce"
+            "Delivery apps and restaurant menus list it as an add-on, often with a small charge: 'Extra sauce +$0.50'.",
+            "At a counter people say 'Can I get extra sauce?' or 'extra ranch, please', naming the sauce when it matters.",
+            "'Sauce on the side' is the related request when the sauce should come in a separate cup rather than on the food."
           ]
         },
+        "terms": [
+          {
+            "term": "extra sauce",
+            "chinese": "额外酱料；多加的酱",
+            "ipa": "/ˈɛkstrə ˈsɔs/",
+            "originalMeaning": "More sauce than a dish normally comes with, added at the customer's request and sometimes for a small extra charge. Neutral, everyday ordering language.",
+            "synonyms": [
+              "more sauce",
+              "additional sauce",
+              "a side of sauce"
+            ],
+            "antonyms": [
+              "light sauce",
+              "no sauce"
+            ],
+            "examples": [
+              "I always get extra sauce with my wings because the regular amount is never enough.",
+              "The app charged me seventy-five cents for extra sauce, but it came in a tiny cup."
+            ],
+            "historicalEvolution": "'Extra' comes from Latin 'extra' (outside, beyond) and became an English adjective meaning 'additional' in the 1700s. 'Sauce' comes from Old French 'sauce', from Latin 'salsa' (salted). The ordering phrase is simply a modern combination of the two."
+          },
+          {
+            "term": "on the side",
+            "chinese": "（酱料等）另外装；放在旁边",
+            "ipa": "/ɑn ðə ˈsaɪd/",
+            "originalMeaning": "Served separately in its own small container or dish instead of being poured over or mixed into the food; a standard American restaurant request, especially for sauces and dressings.",
+            "synonyms": [
+              "separately",
+              "in a separate cup"
+            ],
+            "antonyms": [
+              "on top",
+              "mixed in"
+            ],
+            "examples": [
+              "Could I get the dressing on the side? I don't want the salad to get soggy.",
+              "She ordered the fries with ketchup on the side so they'd stay crispy on the drive home."
+            ],
+            "historicalEvolution": "'On the side' meant 'in addition, as a sideline' in the 1800s. The restaurant sense of food served separately became common in American diners in the twentieth century and is now standard ordering language."
+          },
+          {
+            "term": "dipping sauce",
+            "chinese": "蘸酱",
+            "ipa": "/ˈdɪpɪŋ ˌsɔs/",
+            "originalMeaning": "A sauce served in a small cup or dish for dipping pieces of food into, such as nuggets, dumplings, or fries.",
+            "synonyms": [
+              "dip",
+              "dipping cup"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The dumplings come with a soy-vinegar dipping sauce.",
+              "My kids care more about the dipping sauce than the chicken nuggets themselves."
+            ],
+            "historicalEvolution": "Formed from the verb 'dip' (Old English 'dyppan') and 'sauce'. The compound spread in American English in the later twentieth century with fast food and Asian restaurant menus."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛk strə ˌsɔs",
-          "fastIpa": "ˈɛkstrə ˌsɔs",
-          "notes": "重音在 extra 的首音节，sauce 带次重音；sauce 的元音是 /ɔ/，词尾 s 清晰收尾。"
+          "slowIpa": "/ˈɛk.strə ˈsɔs/",
+          "fastIpa": "/ˈɛkstrə ˈsɔs/",
+          "carefulSpeakerGuide": "EK-struh SAWSS. Two stressed words, with the heavier stress on SAUCE. 'Extra' has the cluster k-s-t-r with no vowel inserted between the consonants, and a weak schwa at the end. 'Sauce' ends in a clean 's', not 'sh'.",
+          "fastSpeechFeatures": [
+            "The final vowel of 'extra' is a quick schwa that runs straight into 'sauce': /ˈɛkstrəˈsɔs/.",
+            "Many Americans say 'sauce' with /ɑ/, so /sɑs/ is also normal."
+          ],
+          "intonationAndChunking": "Can I get / extra SAUCE↘? The main stress lands on SAUCE; if you are contrasting sauces, stress the name instead: extra RANCH, not extra BARBECUE.",
+          "keyDifference": "Keep 'extra' to two syllables with no added vowels, EK-struh, not 'ai-ke-si-te-la'."
         },
-        "usageNotes": "海报标音 ['ekstrə sɔ:s] 把 sauce 元音写成长音，本卡按美式写 ˈɛkstrə ˌsɔs。想要酱另装就说 extra sauce on the side；不要酱是 no sauce。"
+        "grammar": {
+          "structure": "Noun phrase (adjective + uncountable noun)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "extra sauce",
+              "explanation": "'Sauce' is normally uncountable here: 'extra sauce', 'some sauce', not 'an extra sauce'. Count it with a container: 'two extra cups of sauce', 'an extra side of sauce'. 'Sauces' (plural) means different kinds: 'They have five sauces.' 'Extra' comes before the noun and means 'additional', as in 'extra cheese', 'extra napkins'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of an open takeout box of chicken wings on a kitchen counter with three small lidded plastic cups of sauce lined up beside it, a hand peeling the lid off one cup; warm evening kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛkstrə ˈsɔs/"
       }
     },
     {
       "id": "02",
       "word": "takeout",
       "chinese": "外卖",
-      "ipa": "ˈteɪkˌaʊt",
+      "ipa": "/ˈteɪkaʊt/",
       "image": "vocab/delivering-food/02.webp",
       "analysis": {
-        "sense": "Food bought at a restaurant to be eaten somewhere else; also the act of ordering food that way.",
-        "definition": "Takeout is prepared food you buy from a restaurant and take away to eat at home or elsewhere, rather than eating in the restaurant.",
-        "examples": [
-          "We ordered takeout because nobody felt like cooking.",
-          "This place does takeout until ten."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "take out",
-            "pos": "verb phrase",
-            "chinese": "打包带走；点外带"
-          },
-          {
-            "word": "takeout menu",
-            "pos": "noun",
-            "chinese": "外带菜单"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "takeout 是 take out『拿出去』的名词化，20 世纪在美国餐饮业定型：把饭菜『拿出店外』吃，就是 takeout。",
-        "mnemonic": "take（拿）+ out（出去）：拿出店门带回家吃的饭，就是 takeout。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'takeout' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国日常高频词，名词、形容词都常用，如 takeout food、get takeout。"
-        },
+        "translation": "外卖；外带食物",
         "americanEnglish": {
           "status": "american",
-          "explanation": "外带食物在美国说 takeout（也可写 take-out、take out）；英式对应说法是 takeaway，美国人日常不这样说。",
+          "explanation": "Yes — 'takeout' is the standard American word; British English says 'takeaway', which sounds foreign in the US.",
           "evidence": [
-            "美国人说 order takeout / get takeout",
-            "美国餐厅窗口标 Takeout / Pickup"
+            "American usage: 'Let's just get takeout tonight', 'Chinese takeout', 'takeout containers'.",
+            "British and Australian English use 'takeaway' for both the food and the shop; Americans do not.",
+            "At the counter Americans also say 'for here or to go?' and 'to go', rather than 'takeout', for the individual order.",
+            "Strictly, takeout is food you collect; delivery is brought to you, but in casual talk 'takeout' covers both."
           ]
         },
+        "terms": [
+          {
+            "term": "takeout",
+            "chinese": "外卖；外带食物",
+            "ipa": "/ˈteɪkˌaʊt/",
+            "originalMeaning": "Prepared restaurant food bought to eat somewhere else, usually at home; also used before a noun, as in 'takeout menu'. Casual and very common.",
+            "synonyms": [
+              "food to go",
+              "carryout"
+            ],
+            "antonyms": [
+              "dine-in",
+              "home cooking"
+            ],
+            "examples": [
+              "We were too tired to cook, so we grabbed Thai takeout on the way home.",
+              "The fridge is full of leftover takeout from the weekend."
+            ],
+            "historicalEvolution": "From the verb phrase 'take out' (to carry something away). The noun and adjective for restaurant food to be eaten elsewhere developed in American English around the mid-twentieth century; 'carryout' is a regional American variant."
+          },
+          {
+            "term": "order takeout",
+            "chinese": "叫外卖；点外卖",
+            "ipa": "/ˈɔrdɚ ˈteɪkˌaʊt/",
+            "originalMeaning": "To order restaurant food to be picked up or delivered rather than cooking or eating at the restaurant.",
+            "synonyms": [
+              "get takeout",
+              "order in",
+              "grab takeout"
+            ],
+            "antonyms": [
+              "cook at home",
+              "eat out"
+            ],
+            "examples": [
+              "Let's order takeout and watch a movie instead of going out.",
+              "During finals week, half my dorm ordered takeout every night."
+            ],
+            "historicalEvolution": "A natural verb-noun pairing that became common as takeout itself spread in late twentieth-century American life; delivery apps have made it an everyday phrase."
+          },
+          {
+            "term": "to go",
+            "chinese": "外带；打包带走",
+            "ipa": "/tə ˈɡoʊ/",
+            "originalMeaning": "Of food or drink bought at a restaurant or café: packed to be taken away rather than eaten there; the standard counter phrase in the US.",
+            "synonyms": [
+              "for takeout",
+              "to take out"
+            ],
+            "antonyms": [
+              "for here"
+            ],
+            "examples": [
+              "Can I get a large iced coffee to go?",
+              "The cashier asked whether our order was for here or to go."
+            ],
+            "historicalEvolution": "An American usage from the early-to-mid twentieth century, from 'to go' in the sense 'to be taken away'. It became standard at lunch counters and later at fast-food and coffee chains."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈteɪk ˌaʊt",
-          "fastIpa": "ˈteɪkˌaʊt",
-          "notes": "重音在 take，out 带次重音；两个双元音 /eɪ/ 和 /aʊ/ 都要滑开。"
+          "slowIpa": "/ˈteɪk.ˌaʊt/",
+          "fastIpa": "/ˈteɪkaʊt/",
+          "carefulSpeakerGuide": "TAKE-out. Strong stress on TAKE, lighter stress on 'out'. The 'k' links directly into 'out', so it sounds like 'tay-kout'. End with a light or unreleased 't'.",
+          "fastSpeechFeatures": [
+            "Linking: the 'k' of 'take' starts the second syllable, /teɪ.kaʊt/.",
+            "Final 't' is often unreleased or a glottal stop before a pause: /ˈteɪkaʊʔ/.",
+            "Before a vowel in a phrase like 'takeout order' the final 't' flaps: /ˈteɪkaʊɾ ˈɔrdɚ/."
+          ],
+          "intonationAndChunking": "Let's get TAKEout↘ / toNIGHT. In compounds the stress stays on TAKE: TAKEout menu, TAKEout container.",
+          "keyDifference": "Stress the first syllable, TAKE-out, and don't add a vowel after the final 't'."
         },
-        "usageNotes": "海报标音 ['teɪkəut] 把 out 的双元音写成了 əu，本卡订正为 ˈteɪkˌaʊt。⚠️ 在美国说 takeout，不要用英式的 takeaway；自取外带常说 pickup，送到家是 delivery。"
+        "grammar": {
+          "structure": "Noun (uncountable), also used before nouns",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "takeout",
+              "explanation": "Used without 'a' for the food: 'get takeout', 'Chinese takeout'. Before a noun it works like an adjective: 'takeout menu', 'takeout box'. The verb is the separate phrase 'take out' (two words): 'We'll take it out.' Spellings 'take-out' and 'takeout' both occur; 'takeout' is now usual in the US."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young couple sitting on a living-room floor eating noodles straight from white folded takeout cartons with chopsticks, a coffee table covered with open containers; warm lamp light in the evening, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈteɪkaʊt/"
       }
     },
     {
       "id": "03",
       "word": "delivery",
       "chinese": "配送",
-      "ipa": "dɪˈlɪvɚi",
+      "ipa": "/dəˈlɪvri/",
       "image": "vocab/delivering-food/03.webp",
       "analysis": {
-        "sense": "The service or process of bringing ordered food or packages to the customer.",
-        "definition": "The act or service of bringing food, packages or other goods to the person who ordered them.",
-        "examples": [
-          "The delivery arrived in about thirty minutes.",
-          "This restaurant offers free delivery on weekends."
-        ],
-        "forms": [
-          "deliveries"
-        ],
-        "wordFamily": [
-          {
-            "word": "deliver",
-            "pos": "verb",
-            "chinese": "递送；交付"
-          },
-          {
-            "word": "delivery driver",
-            "pos": "noun",
-            "chinese": "配送员；外卖骑手"
-          },
-          {
-            "word": "deliverable",
-            "pos": "noun/adjective",
-            "chinese": "交付物；可交付的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "shipping"
-        ],
-        "history": "delivery 是 deliver 的名词：deliver 经盎格鲁-法语 delivrer 来自拉丁语 deliberare『使自由、交出』（de- 加 liber『自由的』）——『交到你手上、让你脱手等待』就是它从『释放』义发展出『递送』义的路径，delivery 的名词用法在 15 世纪定型。",
-        "mnemonic": "deliver 是『送到手』，delivery 就是这趟『送到家门口』的活儿本身。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'delivery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "外卖 app、电商和日常对话的通用词，正式商务文件里也照样用，没有口语随意感。"
-        },
+        "translation": "配送；送货；外送",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；DoorDash、Uber Eats 等美国平台把送餐服务统称 delivery，美式口语里点外卖直接说 order delivery。",
+          "explanation": "Yes — 'delivery' is the normal American word for food or packages brought to your door, and it is the same in British English.",
           "evidence": [
-            "美国平台结账页固定有 delivery / pickup 二选一",
-            "英式英语同样用 delivery，无变体"
+            "Apps offer a choice between 'delivery' and 'pickup'; Americans say 'Is this for delivery or pickup?'",
+            "Common collocations: 'free delivery', 'delivery fee', 'delivery driver', 'contactless delivery'.",
+            "'Get delivery' is idiomatic: 'Let's just get delivery tonight.'"
           ]
         },
+        "terms": [
+          {
+            "term": "delivery",
+            "chinese": "配送；送货上门",
+            "ipa": "/dɪˈlɪvəri/",
+            "originalMeaning": "The act or service of bringing ordered goods, such as a meal or package, to the customer's address; in casual speech also the food itself ('Let's get delivery').",
+            "synonyms": [
+              "drop-off",
+              "home delivery"
+            ],
+            "antonyms": [
+              "pickup",
+              "carryout"
+            ],
+            "examples": [
+              "The pizza place offers free delivery on orders over twenty dollars.",
+              "My package was marked delivered, but there was nothing on the porch."
+            ],
+            "historicalEvolution": "From Anglo-French 'delivrer' (to hand over, set free), from Late Latin 'deliberare' (to set free). In Middle English 'delivery' meant release or handing over; the commercial sense of bringing goods to a buyer developed by the 1600s and is now dominant."
+          },
+          {
+            "term": "delivery or pickup",
+            "chinese": "外送还是自取",
+            "ipa": "/dɪˈlɪvəri ɚ ˈpɪkˌʌp/",
+            "originalMeaning": "The standard choice a restaurant or app gives: have the order brought to you, or collect it yourself.",
+            "synonyms": [
+              "delivery or carryout",
+              "delivery or takeout"
+            ],
+            "antonyms": [],
+            "examples": [
+              "When I called the restaurant, the first thing they asked was 'Delivery or pickup?'",
+              "Choosing pickup instead of delivery saves you the fees and the tip."
+            ],
+            "historicalEvolution": "A modern American ordering formula from phone orders at pizza chains, now built into every delivery app's checkout screen."
+          },
+          {
+            "term": "contactless delivery",
+            "chinese": "无接触配送",
+            "ipa": "/ˈkɑnˌtæktləs dɪˈlɪvəri/",
+            "originalMeaning": "Delivery in which the driver leaves the order at the door without meeting the customer in person, often confirming it with a photo.",
+            "synonyms": [
+              "leave at door",
+              "no-contact delivery"
+            ],
+            "antonyms": [
+              "hand it to me",
+              "in-person delivery"
+            ],
+            "examples": [
+              "I picked contactless delivery because the baby was asleep and I didn't want the doorbell to ring.",
+              "With contactless delivery, the driver texts you a photo of the bag on your doormat."
+            ],
+            "historicalEvolution": "'Contactless' earlier described payment cards. The phrase 'contactless delivery' became widespread in 2020 during the COVID-19 pandemic, when apps made it a default option."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈlɪv ɚ i",
-          "fastIpa": "dɪˈlɪvɚi",
-          "notes": "重音在第二个音节 -liv-；首音节弱读 /dɪ/，词尾 -ery 读 /ɚi/ 带卷舌；四个音节别吞成三个。"
+          "slowIpa": "/dɪ.ˈlɪv.ə.ri/",
+          "fastIpa": "/dəˈlɪvri/",
+          "carefulSpeakerGuide": "dih-LIV-uh-ree. Stress the second syllable, LIV. The 'v' is voiced with the top teeth on the lower lip, not a 'w'. Many Americans squeeze it to three syllables: duh-LIV-ree.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /də/.",
+            "The schwa before 'r' often drops: /dəˈlɪvri/."
+          ],
+          "intonationAndChunking": "Is it for deLIVery↗ / or PICKup↘? Stress stays on LIV inside compounds: deLIVery fee, deLIVery driver.",
+          "keyDifference": "Make the 'v' a true 'v' (teeth on lip) and keep the stress on LIV, not on the first syllable."
         },
-        "usageNotes": "海报标音 [dɪ'lɪvəri] 方向对，本卡按美式写 dɪˈlɪvɚi。搭配：food delivery、delivery app、free delivery。delivery 指把东西送到顾客手中的服务，也可指一次送达：a delivery of groceries。shipping 多指电商邮寄、数天达，delivery 更泛且含当日送餐。"
+        "grammar": {
+          "structure": "Noun (uncountable for the service, countable for a single drop-off)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "delivery",
+              "explanation": "Uncountable for the service: 'We offer delivery', 'get delivery'. Countable for individual drop-offs: 'The driver made twelve deliveries.' Plural: 'deliveries'. Verb: 'deliver' ('They deliver until midnight'); adjective form 'delivered' ('Your order has been delivered'). Say 'for delivery', not 'for deliver'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a delivery driver in a rain jacket handing an insulated food bag to a smiling woman at the front door of a suburban house at dusk, porch light on; medium shot from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈlɪvri/"
       }
     },
     {
       "id": "04",
       "word": "order",
       "chinese": "订单",
-      "ipa": "ˈɔrdɚ",
+      "ipa": "/ˈɔrdɚ/",
       "image": "vocab/delivering-food/04.webp",
       "analysis": {
-        "sense": "(noun) the items you ask for, such as food at a restaurant; (verb) to ask for them.",
-        "definition": "The food or drink you ask for in a restaurant (noun); or to ask for it (verb).",
-        "examples": [
-          "Are you ready to order, or do you need a few more minutes?",
-          "Your order will be right out."
-        ],
-        "forms": [
-          "orders",
-          "ordered",
-          "ordering"
-        ],
-        "wordFamily": [
-          {
-            "word": "ordering",
-            "pos": "noun",
-            "chinese": "点单（行为）"
-          },
-          {
-            "word": "reorder",
-            "pos": "verb",
-            "chinese": "再次点单；重新订购"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "order 经古法语 ordre 源自拉丁语 ordo（排、列、行列），其最原始的画面是织机上的一排经线；ordo 更深的印欧来源未定论——一说与『拼合』义的词根 *ar- 有关，一说只是原始意大利语 *ordn-（排、列），两说都未成定论。『按序列安排』后来引申出命令、订购与点餐。",
-        "mnemonic": "把 ordo 想成一排整齐的经线：点餐就是把你想要的菜一排排『列』给服务员——order 就是列单。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'order' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "点餐全程的核心动词，服务员和顾客都用；order 作名词（你的单）同样高频。正式菜单文案里也通用。"
-        },
+        "translation": "订单；点的餐",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美点餐都用 order，无地区差异；美式快餐柜台最常见的问句就是 What would you like to order? / Can I take your order?",
+          "explanation": "Yes — 'order' is the everyday American word both for the food you ask for and for the transaction in an app.",
           "evidence": [
-            "美式服务员固定句：Can I take your order?",
-            "英式同样用 order 点餐，无变体说法"
+            "Restaurants and apps use it constantly: 'Your order is on its way', 'order number', 'cancel order'.",
+            "Servers ask 'Are you ready to order?' and staff call out 'Order for Mike!' at pickup counters.",
+            "Common collocations: 'place an order', 'get someone's order wrong', 'a large order of fries'."
           ]
         },
+        "terms": [
+          {
+            "term": "order",
+            "chinese": "订单；所点的餐",
+            "ipa": "/ˈɔrdɚ/",
+            "originalMeaning": "A request for food or goods, or the items requested, as in a restaurant or delivery app; also a single portion ('an order of fries'). As a verb, to ask for such items.",
+            "synonyms": [
+              "purchase",
+              "request"
+            ],
+            "antonyms": [
+              "cancellation"
+            ],
+            "examples": [
+              "My order was missing the drinks, so I reported it in the app.",
+              "We got two orders of fries for the table."
+            ],
+            "historicalEvolution": "From Old French 'ordre', from Latin 'ordo' (row, rank, arrangement). The meaning moved from 'arrangement' to 'command' in Middle English, and the commercial sense of an instruction to supply goods developed by the 1800s."
+          },
+          {
+            "term": "place an order",
+            "chinese": "下单",
+            "ipa": "/ˈpleɪs ən ˈɔrdɚ/",
+            "originalMeaning": "To submit an order for food or goods, by phone, online, or in person; slightly more formal than 'order'.",
+            "synonyms": [
+              "put in an order",
+              "order",
+              "check out"
+            ],
+            "antonyms": [
+              "cancel an order"
+            ],
+            "examples": [
+              "I placed an order at six, and it still hasn't been picked up.",
+              "You can place an order on the website and pick it up in fifteen minutes."
+            ],
+            "historicalEvolution": "'Place' in the sense 'to put in the hands of someone' combined with 'order' in nineteenth-century business English; it remains the standard formula on apps and websites."
+          },
+          {
+            "term": "order ahead",
+            "chinese": "提前下单",
+            "ipa": "/ˈɔrdɚ əˈhɛd/",
+            "originalMeaning": "To order before arriving so the food is ready when you get there; widely used by coffee chains and restaurant apps.",
+            "synonyms": [
+              "pre-order",
+              "mobile order"
+            ],
+            "antonyms": [
+              "order at the counter"
+            ],
+            "examples": [
+              "If you order ahead on the app, you can skip the line at the coffee shop.",
+              "We ordered ahead so the pizzas would be ready when the kids got out of practice."
+            ],
+            "historicalEvolution": "A plain combination of 'order' and the adverb 'ahead' (in advance). It became a marketed feature with smartphone ordering apps in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔr dɚ",
-          "fastIpa": "ˈɔrdɚ",
-          "notes": "美式发音两个 r 都卷舌；重音在第一音节；不要读成英式的无 r 音 ɔːdə。"
+          "slowIpa": "/ˈɔr.dɚ/",
+          "fastIpa": "/ˈɔrdɚ/",
+          "carefulSpeakerGuide": "OR-der. Stress the first syllable. Both syllables have an American 'r': the tongue curls back after 'o' and again at the end. Don't drop the 'r' to say 'aw-duh'.",
+          "fastSpeechFeatures": [
+            "The second syllable is a weak r-colored vowel /dɚ/, short and unstressed.",
+            "In 'an order' the 'n' links into the vowel: /əˈnɔrdɚ/."
+          ],
+          "intonationAndChunking": "Your ORder / is on its WAY↘. In 'place an order' the stress falls on PLACE and OR: PLACE an ORder.",
+          "keyDifference": "Pronounce both American r's, OR-der, instead of the r-less 'aw-duh'."
         },
-        "usageNotes": "海报标音 ['ɔ:rdər] 把元音写成长音，本卡按美式写 ˈɔrdɚ。送餐工作视角里 order 多是名词『订单』：check the order、the order is ready；点餐时作动词：I'm ready to order。order 还能作『命令』讲，靠场景区分。"
+        "grammar": {
+          "structure": "Countable noun; also regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "order",
+              "explanation": "Countable: 'an order', 'two orders'. Common patterns: 'an order of + food' ('an order of wings'), 'order for + person' ('an order for Sam'). As a verb it is regular (ordered, ordering) and takes a direct object without 'for': 'I ordered a pizza', not 'I ordered for a pizza'. 'Order in' means have food delivered."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a busy restaurant pickup shelf lined with stapled paper takeout bags while a worker sets down another bag and a customer reaches for one; bright interior light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔrdɚ/"
       }
     },
     {
       "id": "05",
       "word": "contact number",
       "chinese": "联系电话",
-      "ipa": "ˈkɑnˌtækt ˌnʌmbɚ",
+      "ipa": "/ˈkɑntæk ˌnʌmbɚ/",
       "image": "vocab/delivering-food/05.webp",
       "analysis": {
-        "sense": "A phone number where a person can be reached.",
-        "definition": "A contact number is the telephone number you give so that someone — a restaurant, a driver, a delivery service — can call or text you.",
-        "examples": [
-          "Please leave a contact number in case the driver can't find you.",
-          "Is this the best contact number for you?"
-        ],
-        "forms": [
-          "contact numbers"
-        ],
-        "wordFamily": [
-          {
-            "word": "contact",
-            "pos": "verb",
-            "chinese": "联系"
-          }
-        ],
-        "synonyms": [
-          "phone number"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "contact 来自拉丁语 contactus『接触』，16 世纪进入英语；number 来自拉丁语 numerus『数目』。contact number 就是『能联系上你的那个号码』，是表单时代的说法。",
-        "mnemonic": "contact（联系）+ number（号码）：留给对方联系你用的号码。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'contact number' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "表单、订单和客服场景的标准说法；朋友间闲聊更常直接说 phone number。"
-        },
+        "translation": "联系电话；联系号码",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国外卖和快递表单里 contact number 与 phone number 都常见，前者更偏正式表单语气。",
+          "explanation": "Yes — 'contact number' is understood and appears on American forms, but in conversation Americans usually just say 'phone number' or 'the best number to reach you'.",
           "evidence": [
-            "美国配送表单常设 contact number 一栏",
-            "英式表单同样用 contact number"
+            "Forms and checkout pages often label the field 'Phone number' or 'Contact phone'; 'contact number' sounds a bit formal or British-leaning in speech.",
+            "Staff on the phone say 'What's a good number to reach you at?' or 'Can I get a callback number?'",
+            "In speech, 'Can I get your number?' is the natural everyday request."
           ]
         },
+        "terms": [
+          {
+            "term": "contact number",
+            "chinese": "联系电话",
+            "ipa": "/ˈkɑnˌtækt ˌnʌmbɚ/",
+            "originalMeaning": "A telephone number where someone can be reached, given on a form, an order, or a business listing. Somewhat formal; everyday speech prefers 'phone number'.",
+            "synonyms": [
+              "phone number",
+              "callback number",
+              "contact phone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Please double-check your contact number so the driver can call you if they can't find the building.",
+              "The flyer lists a contact number for anyone with questions about the event."
+            ],
+            "historicalEvolution": "'Contact' comes from Latin 'contactus' (a touching); its sense of communication with someone dates from the early twentieth century. 'Number' comes from Old French 'nombre', from Latin 'numerus'. The compound became common on forms in the later twentieth century."
+          },
+          {
+            "term": "the best number to reach you",
+            "chinese": "最方便联系你的电话",
+            "ipa": "/ðə ˈbɛst ˈnʌmbɚ tə ˈritʃ ju/",
+            "originalMeaning": "A polite American phrase used by businesses and staff to ask which phone number they should call.",
+            "synonyms": [
+              "a good number for you",
+              "your callback number"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Before we hang up, what's the best number to reach you?",
+              "Leave the best number to reach you, and someone from the office will call back today."
+            ],
+            "historicalEvolution": "Built from 'reach' in its sense 'to contact by phone', which became common in the twentieth century as telephones spread. The phrase is standard in American customer service."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑn ˌtækt ˌnʌm bɚ",
-          "fastIpa": "ˈkɑnˌtækt ˌnʌmbɚ",
-          "notes": "主重音在 contact 的首音节 con-，number 带次重音；contact 第二音节是 /tækt/，词尾 -ber 弱读带卷舌 /bɚ/。"
+          "slowIpa": "/ˈkɑn.ˌtækt ˌnʌm.bɚ/",
+          "fastIpa": "/ˈkɑntæk ˌnʌmbɚ/",
+          "carefulSpeakerGuide": "KON-tact NUM-ber. Main stress on KON, a lighter stress on NUM. 'Con' has the open American 'ah' vowel. 'Number' ends in an r-colored vowel, not 'buh'.",
+          "fastSpeechFeatures": [
+            "The 't' of 'contact' is usually unreleased or dropped before 'n': /ˈkɑntæk ˌnʌmbɚ/.",
+            "The 'b' in 'number' is pronounced but light: /ˈnʌmbɚ/."
+          ],
+          "intonationAndChunking": "Please enter a CONtact number↘. As a compound noun the stress falls on the first word: CONtact number, PHONE number.",
+          "keyDifference": "Stress CONtact, not conTACT, and finish 'number' with an American 'r'."
         },
-        "usageNotes": "海报标音 ['kɑ:ntækt 'nʌmbər] 给两个词都标了主重音，本卡按词组重音写 ˈkɑnˌtækt ˌnʌmbɚ。送餐场景里骑手找不到人就打这个号码，口头报号码时说 My number is… 即可。"
+        "grammar": {
+          "structure": "Compound noun (noun + countable noun)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "contact number",
+              "explanation": "'Contact' acts as a noun modifier, so the stress goes on it and it does not take a plural: 'two contact numbers', not 'contacts numbers'. Countable: 'a contact number'. Related: 'contact information', 'emergency contact'. As a verb, 'contact' takes a direct object: 'contact us', not 'contact with us'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a delivery driver standing in a dim apartment hallway holding a takeout bag in one hand and a phone to his ear with the other, looking at door numbers; cool hallway light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑntæk ˌnʌmbɚ/"
       }
     },
     {
       "id": "06",
       "word": "merchant",
       "chinese": "商家",
-      "ipa": "ˈmɝtʃənt",
+      "ipa": "/ˈmɝtʃənt/",
       "image": "vocab/delivering-food/06.webp",
       "analysis": {
-        "sense": "A person or business that buys and sells goods, especially in large quantities or as a trade.",
-        "definition": "A merchant is a person or company whose business is buying and selling goods; in everyday speech it can also mean the seller or store you bought from.",
-        "examples": [
-          "She is a wine merchant with shops in three cities.",
-          "Local merchants support the farmers market."
-        ],
-        "forms": [
-          "merchants"
-        ],
-        "wordFamily": [
-          {
-            "word": "merchandise",
-            "pos": "noun",
-            "chinese": "商品；货品"
-          },
-          {
-            "word": "merchant services",
-            "pos": "noun",
-            "chinese": "商户（支付）服务"
-          }
-        ],
-        "synonyms": [
-          "seller",
-          "vendor"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "merchant 来自中古英语 marchant，经盎格鲁-法语来自俗拉丁语 *mercatant-（动词 mercatare『做买卖』的现在分词），再往上是拉丁语 mercari『交易』、merx『货物』——和 market、merchandise 是同一个『买卖』家族。",
-        "mnemonic": "merchant 和 market 是亲戚：都是拉丁语『买卖（merx 货物）』家族里的人——在 market 里卖货的人就是 merchant。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'merchant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "偏商务和书面用语：指以买卖为业的人或商家；日常口语里指具体店铺更常说 the store，指卖家说 seller。"
-        },
+        "translation": "商家；商户",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美国支付行业固定说法 merchant account（商户账户），日常指店铺时更常说 store。",
+          "explanation": "Yes, but mostly as business jargon — delivery and payment platforms call restaurants and stores 'merchants', while customers just say 'the restaurant' or 'the store'.",
           "evidence": [
-            "美国支付服务商的 merchant account（商户账户）",
-            "英式英语同样用 merchant，无变体"
+            "Delivery platforms and card processors use 'merchant' in partner portals and fee terms, such as 'merchant fees'.",
+            "A customer would say 'The restaurant forgot my drink', not 'The merchant forgot my drink'.",
+            "In general English, 'merchant' also has an older, literary feel: 'a wealthy merchant', 'merchant ships'."
           ]
         },
+        "terms": [
+          {
+            "term": "merchant",
+            "chinese": "商家；商户",
+            "ipa": "/ˈmɝtʃənt/",
+            "originalMeaning": "A business that sells goods to customers; on delivery and payment platforms, the restaurant or store that receives orders. In general use, a person or company that buys and sells goods as a trade.",
+            "synonyms": [
+              "seller",
+              "vendor",
+              "retailer",
+              "restaurant"
+            ],
+            "antonyms": [
+              "customer",
+              "buyer"
+            ],
+            "examples": [
+              "The app takes a commission from every merchant on the platform.",
+              "If your card was charged twice, contact the merchant before disputing it with the bank."
+            ],
+            "historicalEvolution": "From Old French 'marcheant', from Vulgar Latin 'mercatant-' (trading), from Latin 'mercari' (to trade). In Middle English it meant a trader, especially in foreign goods; the modern payment-industry sense of any business accepting payments dates from the twentieth century."
+          },
+          {
+            "term": "merchant fee",
+            "chinese": "商户手续费",
+            "ipa": "/ˈmɝtʃənt ˌfi/",
+            "originalMeaning": "A fee a business pays to a card processor or delivery platform for handling its sales, often a percentage of each order.",
+            "synonyms": [
+              "processing fee",
+              "commission",
+              "transaction fee"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some small shops add a surcharge for credit cards to cover the merchant fee.",
+              "Restaurants complain that merchant fees on delivery apps eat most of their profit."
+            ],
+            "historicalEvolution": "A twentieth-century business compound that spread with credit cards and, later, online delivery platforms."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɝ tʃənt",
-          "fastIpa": "ˈmɝtʃənt",
-          "notes": "重音在第一音节；ɝ 卷舌；中间 tʃ 是『吃』的近似音，不要读成 mɝ-kənt。"
+          "slowIpa": "/ˈmɝ.tʃənt/",
+          "fastIpa": "/ˈmɝtʃənt/",
+          "carefulSpeakerGuide": "MER-chunt. Stress the first syllable, which is the American r-vowel as in 'her'. The second syllable is a weak schwa: chunt, not 'chant'.",
+          "fastSpeechFeatures": [
+            "The final 't' is often unreleased: /ˈmɝtʃən(t)/.",
+            "The 'ch' is a single sound /tʃ/; don't add a vowel between 'r' and 'ch'."
+          ],
+          "intonationAndChunking": "Con-TACT the MERchant↘. In compounds the stress stays on MER: MERchant fee, MERchant account.",
+          "keyDifference": "Say the first vowel as the American r-vowel /ɝ/, like 'her', not 'ma-'."
         },
-        "usageNotes": "海报标音 ['ms:rtʃənt] 首音节字形失真，本卡按美式订正为 ˈmɝtʃənt。日常说话指店铺说 store、指卖家说 seller；merchant 多见于商务文件和支付语境，如 merchant account。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "merchant",
+              "explanation": "Countable: 'a merchant', 'merchants'. Often used before another noun: 'merchant account', 'merchant fee', 'merchant portal'. Related words: 'merchandise' (goods for sale), 'merch' (casual, branded goods like T-shirts). In everyday talk about food orders, 'restaurant' or 'store' is more natural."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a restaurant owner behind a counter checking an order tablet while a delivery driver waits for a bagged order; kitchen staff blurred in the background, warm interior light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɝtʃənt/"
       }
     },
     {
       "id": "07",
       "word": "minimum order",
       "chinese": "起送价",
-      "ipa": "ˈmɪnəməm ˌɔrdɚ",
+      "ipa": "/ˈmɪnməm ˈɔrdɚ/",
       "image": "vocab/delivering-food/07.webp",
       "analysis": {
-        "sense": "The smallest order amount a merchant will accept for delivery; below it, they will not deliver.",
-        "definition": "The smallest amount of money a customer must spend before a restaurant will accept an order for delivery.",
-        "examples": [
-          "There is a fifteen-dollar minimum order for delivery.",
-          "We added a drink to reach the minimum order."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "minimum",
-            "pos": "adjective/noun",
-            "chinese": "最低的；最低限度"
-          }
-        ],
-        "synonyms": [
-          "order minimum",
-          "minimum order amount"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "delivery fee"
-        ],
-        "history": "minimum order 是 minimum 加 order 的透明组合：minimum 来自拉丁语 minimus『最小的』（minus『更少』的最高级），17 世纪进入英语作名词『最低限度』；order『订单』经法语 ordre 来自拉丁语 ordo『行列、次序』。两个词都古老，但『起送价』这个组合义是外卖平台时代的新用法。",
-        "mnemonic": "minimum 是『地板线』：订单金额够不到这条线，厨房就不开火——地板之上才起送。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'minimum order' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "app 界面用语，日常对话里说出来也能懂；美国平台更常见的界面写法是 order minimum 或直接标 subtotal 门槛。"
-        },
+        "translation": "起送价；最低消费额",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "概念英美都有，但说法重心不同：『起送价』是中国外卖 app 的成熟概念，美式平台（如 DoorDash）确实存在最低订单额，界面多写 order minimum 或 minimum order amount，部分平台已取消小额订单门槛改为收 small order fee；直译 minimum order 能懂，本卡一并给出地道说法。",
+          "explanation": "Yes — 'minimum order' is used in American apps and on menus, alongside 'order minimum' and 'a $15 minimum'.",
           "evidence": [
-            "DoorDash 帮助文档用 order minimum 指最低订单额",
-            "美式完整说法 minimum order amount 比光秃秃的 minimum order 更清楚"
+            "Menus and listings say 'Minimum order: $15', 'order minimum', or simply '$10 minimum for delivery'.",
+            "Many US apps let you order below a threshold but add a 'small order fee' instead of refusing the order.",
+            "Wholesale and catering businesses also use 'minimum order' for the smallest quantity they will sell."
           ]
         },
+        "terms": [
+          {
+            "term": "minimum order",
+            "chinese": "起送价；最低订单金额",
+            "ipa": "/ˈmɪnəməm ˈɔrdɚ/",
+            "originalMeaning": "The smallest amount of money, or quantity of goods, that a restaurant or seller requires before it will accept an order, especially for delivery.",
+            "synonyms": [
+              "order minimum",
+              "delivery minimum"
+            ],
+            "antonyms": [
+              "no minimum"
+            ],
+            "examples": [
+              "The sushi place has a twenty-dollar minimum order for delivery, so we added a second roll.",
+              "Our bakery's minimum order for custom cookies is two dozen."
+            ],
+            "historicalEvolution": "'Minimum' is Latin for 'smallest thing' and entered English in the 1600s, becoming an adjective in the 1800s. The phrase 'minimum order' is standard commercial English from the twentieth century."
+          },
+          {
+            "term": "small order fee",
+            "chinese": "小额订单费",
+            "ipa": "/ˈsmɔl ˈɔrdɚ ˌfi/",
+            "originalMeaning": "An extra charge some delivery apps add when an order is below a set amount, instead of refusing it.",
+            "synonyms": [
+              "low-order fee",
+              "small basket fee"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I only wanted a coffee, but the app added a three-dollar small order fee.",
+              "To avoid the small order fee, she added a cookie to reach the minimum."
+            ],
+            "historicalEvolution": "A recent compound that spread with app-based delivery in the 2010s as platforms replaced strict minimums with fees."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɪn ə məm ˌɔr dɚ",
-          "fastIpa": "ˈmɪnəməm ˌɔrdɚ",
-          "notes": "minimum 三个音节，中间元音弱化成 ə；order 的 ɔr 卷舌；词组主重音在 min-，or- 带次重音。"
+          "slowIpa": "/ˈmɪn.ə.məm ˈɔr.dɚ/",
+          "fastIpa": "/ˈmɪnməm ˈɔrdɚ/",
+          "carefulSpeakerGuide": "MIN-uh-mum OR-der. Stress MIN and OR. The middle syllables of 'minimum' are weak schwas. Close the lips fully on the final 'm' of 'minimum' before 'order'.",
+          "fastSpeechFeatures": [
+            "The middle schwa of 'minimum' often drops: /ˈmɪnməm/.",
+            "The final 'm' links into 'order': /ˈmɪnməˈmɔrdɚ/."
+          ],
+          "intonationAndChunking": "There's a fifteen-dollar MINimum↘ / for deLIVery. When said alone: MINimum ORder, with the stronger stress on OR.",
+          "keyDifference": "Reduce the middle of 'minimum' to schwas, MIN-uh-mum, instead of giving every syllable full weight."
         },
-        "usageNotes": "海报标音 ['mɪnɪməm 'ɔ:rdər] 给两个词都标了主重音，本卡按词组重音写 ˈmɪnəməm ˌɔrdɚ。用词提示：『起送价』最稳妥的美式说法是 minimum order amount 或 order minimum；凑单可以说 add something to meet the minimum。它和 delivery fee 是两笔账：一个是门槛，一个是运费。"
+        "grammar": {
+          "structure": "Noun phrase (adjective + countable noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "minimum order",
+              "explanation": "Countable: 'a minimum order of $15', 'There's no minimum order.' Typical patterns: 'a $15 minimum order', 'the minimum order for delivery', 'meet the minimum'. 'Minimum' can stand alone as a noun: 'There's a ten-dollar minimum.' Plural of the noun 'minimum' is 'minimums' in everyday American use; 'minima' is technical."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man on a couch frowning at his phone's food-ordering screen while holding an open wallet, a cat beside him; soft evening lamp light, medium close-up with the screen angled away from the camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɪnməm ˈɔrdɚ/"
       }
     },
     {
       "id": "08",
       "word": "courier",
       "chinese": "快递员；骑手（平台用语）",
-      "ipa": "ˈkʊriɚ",
+      "ipa": "/ˈkʊriɚ/",
       "image": "vocab/delivering-food/08.webp",
       "analysis": {
-        "sense": "A person or company that delivers packages and documents quickly to customers.",
-        "definition": "A person or company that delivers packages, documents or messages quickly, traditionally urgent parcels and documents rather than meals.",
-        "examples": [
-          "The courier dropped off the signed documents this morning.",
-          "She works as a bike courier downtown."
-        ],
-        "forms": [
-          "couriers"
-        ],
-        "wordFamily": [
-          {
-            "word": "courier service",
-            "pos": "noun",
-            "chinese": "快递服务"
-          }
-        ],
-        "synonyms": [
-          "messenger"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "courier 源自意大利语 corriere『跑腿送信的人』，由 correre『跑』加职业后缀构成，再往上是拉丁语 currere『跑』（印欧语根 *kers-『跑』，current、course 都是同根亲戚）；16 世纪进入英语时指『快马信使』，词源里自带『跑腿赶路』的画面。",
-        "mnemonic": "courier 的词根是『跑』（currere）：古代骑马狂奔送信的信使，就是 courier 的祖先。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'courier' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏商务和物流用语：说文件、包裹速递时正式自然；指送餐的人时美国日常口语更常用 delivery driver。"
-        },
+        "translation": "快递员；配送员；骑手",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "词本身英美共享，但用法重心不同：在美式日常英语里 courier 首先让人想到快递员、文件速递和自行车信使，送餐的人一般叫 delivery driver 或 delivery rider；把 courier 直接等同于『外卖骑手』是中国外卖语境的套用，本卡保留词条并在此纠偏。",
+          "explanation": "Yes, with a caveat — 'courier' is correct and used in news and by some platforms, but everyday Americans call the person bringing their food a 'delivery driver' or 'delivery guy'.",
           "evidence": [
-            "美国人说 The courier brought the contract，不说 courier 送餐",
-            "DoorDash 的送餐员官方称呼是 Dasher / delivery driver，不是 courier"
+            "News and labor reporting use 'couriers' or 'delivery workers' for app-based delivery people.",
+            "Platforms use their own terms, such as DoorDash's 'Dashers'; customers mostly say 'the driver'.",
+            "'Courier' alone traditionally suggests documents and parcels, as in 'bike courier' or 'courier service'."
           ]
         },
+        "terms": [
+          {
+            "term": "courier",
+            "chinese": "快递员；配送员",
+            "ipa": "/ˈkʊriɚ/",
+            "originalMeaning": "A person or company that delivers packages, documents, or, on some apps, meals to customers. Neutral to slightly formal; in casual speech Americans prefer 'delivery driver'.",
+            "synonyms": [
+              "delivery driver",
+              "delivery person",
+              "messenger"
+            ],
+            "antonyms": [
+              "recipient",
+              "sender"
+            ],
+            "examples": [
+              "The contract was sent across town by courier so it would arrive before noon.",
+              "Food couriers in the city rallied for higher minimum pay."
+            ],
+            "historicalEvolution": "From Old French 'courier', from Italian 'corriere', from 'correre' (to run), from Latin 'currere'. It first meant a running messenger carrying urgent letters; the modern sense of a delivery company or worker developed in the twentieth century."
+          },
+          {
+            "term": "bike courier",
+            "chinese": "自行车快递员",
+            "ipa": "/ˈbaɪk ˌkʊriɚ/",
+            "originalMeaning": "A courier who delivers packages, documents, or food by bicycle, especially in dense city centers.",
+            "synonyms": [
+              "bike messenger",
+              "cycle courier"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In Manhattan, bike couriers weave through traffic faster than any car.",
+              "He worked as a bike courier during college and knows every shortcut downtown."
+            ],
+            "historicalEvolution": "Bicycle messengers have worked in American cities since the late 1800s; 'bike messenger' is the classic American term, while 'bike courier' grew common later."
+          },
+          {
+            "term": "delivery driver",
+            "chinese": "外卖司机；送餐员",
+            "ipa": "/dɪˈlɪvəri ˌdraɪvɚ/",
+            "originalMeaning": "The person who drives an order to your address; the everyday American term for someone delivering food from an app or restaurant.",
+            "synonyms": [
+              "delivery guy",
+              "driver",
+              "courier"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Make sure to tip the delivery driver, especially when it's pouring rain.",
+              "The delivery driver couldn't find our building, so he called from the parking lot."
+            ],
+            "historicalEvolution": "A twentieth-century American compound from pizza and grocery delivery, now the default word for app-based food delivery workers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʊ ri ɚ",
-          "fastIpa": "ˈkʊriɚ",
-          "notes": "重音在第一音节；ʊ 是短促的『乌』音，不要读成 u 长音；美式发音也可弱化近似 ˈkɝiɚ，标音取 ˈkʊriɚ。"
+          "slowIpa": "/ˈkʊr.i.ɚ/",
+          "fastIpa": "/ˈkʊriɚ/",
+          "carefulSpeakerGuide": "KOOR-ee-er. Stress the first syllable. The first vowel is the short 'oo' of 'book', not 'cow'. Some Americans say KER-ee-er /ˈkɝiɚ/; both are standard.",
+          "fastSpeechFeatures": [
+            "The last two syllables blend into a quick glide: /ˈkʊrjɚ/.",
+            "Ends in an r-colored schwa, not a full 'er-uh'."
+          ],
+          "intonationAndChunking": "It came by COURier↘. In compounds the stress falls on the first noun: BIKE courier, deLIVery driver.",
+          "keyDifference": "Start with the 'oo' of 'book', KOOR-ee-er, and do not pronounce 'cou-' like 'cow'."
         },
-        "usageNotes": "海报标音 ['kəriər] 把首元音写成了 ə，本卡按美式订正为 ˈkʊriɚ。⚠️ 图上 gloss『骑手』是平台用语的套用，本卡 chinese 改为『快递员；骑手（平台用语）』：在美国 courier 首先指送包裹、文件的快递员，送餐的人最自然的说法是 delivery driver（开车）/ delivery rider（骑车），或直接说 the Dasher。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "courier",
+              "explanation": "Countable: 'a courier', 'couriers'. 'By courier' works like 'by mail', without an article: 'send it by courier'. It can also be a verb in business English: 'We'll courier the documents to you.' Do not confuse with 'currier' (a leather worker) or 'carrier' (a mail carrier or company)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bike courier with an insulated delivery backpack riding through a busy downtown street beside yellow taxis, slight motion blur on the wheels; bright overcast daylight, medium-wide shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʊriɚ/"
       }
     },
     {
       "id": "09",
       "word": "coupon",
       "chinese": "优惠券",
-      "ipa": "ˈkuˌpɑn",
+      "ipa": "/ˈkupɑn/",
       "image": "vocab/delivering-food/09.webp",
       "analysis": {
-        "sense": "A ticket or code that gives you a discount or a free item when you buy something.",
-        "definition": "A coupon is a printed or digital ticket or code you present or enter at checkout to pay less, get a free item, or unlock a deal.",
-        "examples": [
-          "I used a coupon and saved five dollars.",
-          "Do you have any coupons for this store?"
-        ],
-        "forms": [
-          "coupons"
-        ],
-        "wordFamily": [
-          {
-            "word": "coupon code",
-            "pos": "noun",
-            "chinese": "优惠码"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "coupon 来自法语 coupon『剪下的一段』（couper『剪』），19 世纪指债券上剪下来兑息的票根，后来引申为一切『剪下来抵钱』的券；今天电子券不用剪，名字留了下来。",
-        "mnemonic": "coupon 本是『剪下来的一段』：把券剪下来抵钱，就是优惠券。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'coupon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物日常词；超市、电商结账都用，电子券常说 digital coupon、coupon code。"
-        },
+        "translation": "优惠券",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国超市和电商结账页都有 coupon / coupon code 一栏，英式同样用 coupon。",
+          "status": "american",
+          "explanation": "Yes — 'coupon' is a core American shopping word for paper or digital discounts; Americans also say 'promo code' for codes typed at checkout.",
           "evidence": [
-            "美国超市结账问 Any coupons today?",
-            "结账页的 coupon code 输入框"
+            "Coupon culture is strongly American: Sunday-paper coupons, 'clipping coupons', store apps with digital coupons.",
+            "Online, the field is usually labeled 'promo code' or 'coupon code'.",
+            "British English uses 'voucher' more often for the same idea."
           ]
         },
+        "terms": [
+          {
+            "term": "coupon",
+            "chinese": "优惠券",
+            "ipa": "/ˈkuˌpɑn/",
+            "originalMeaning": "A printed ticket or digital offer that gives a discount, a free item, or a special deal when you buy something.",
+            "synonyms": [
+              "voucher",
+              "discount",
+              "promo code"
+            ],
+            "antonyms": [
+              "surcharge"
+            ],
+            "examples": [
+              "I had a coupon for twenty percent off, so the whole order came to twelve dollars.",
+              "My grandmother still clips coupons from the Sunday paper every week."
+            ],
+            "historicalEvolution": "From French 'coupon' (a piece cut off), from 'couper' (to cut). In the 1800s it meant a detachable slip on a bond or ticket; the sense of a slip that gives a discount on goods spread in the United States in the late nineteenth century."
+          },
+          {
+            "term": "coupon code",
+            "chinese": "优惠码",
+            "ipa": "/ˈkuˌpɑn ˌkoʊd/",
+            "originalMeaning": "A short string of letters or numbers entered at online checkout to get a discount.",
+            "synonyms": [
+              "promo code",
+              "discount code"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Enter the coupon code at checkout to get free delivery on your first order.",
+              "The coupon code expired yesterday, so I paid full price."
+            ],
+            "historicalEvolution": "A compound from online shopping in the late 1990s and 2000s, when paper coupons moved to websites and apps."
+          },
+          {
+            "term": "clip coupons",
+            "chinese": "剪优惠券；收集优惠券",
+            "ipa": "/ˈklɪp ˈkuˌpɑnz/",
+            "originalMeaning": "To cut discount coupons out of newspapers or flyers, or to save digital ones in a store app, to save money on shopping.",
+            "synonyms": [
+              "coupon",
+              "use coupons"
+            ],
+            "antonyms": [
+              "pay full price"
+            ],
+            "examples": [
+              "When money was tight, my parents clipped coupons and planned meals around sales.",
+              "You can clip coupons in the grocery app and they apply automatically at the register."
+            ],
+            "historicalEvolution": "From 'clip' (to cut with scissors). The phrase reflects American newspaper coupon inserts of the twentieth century and now also covers tapping digital coupons."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈku ˌpɑn",
-          "fastIpa": "ˈkuˌpɑn",
-          "notes": "重音在首音节，第二个音节带次重音读 /pɑn/；也有人读 ˈkjuˌpɑn，两种都通行。"
+          "slowIpa": "/ˈku.ˌpɑn/",
+          "fastIpa": "/ˈkupɑn/",
+          "carefulSpeakerGuide": "KOO-pahn. Stress the first syllable. The second syllable has the open American 'ah', not 'pong'. 'KYOO-pahn' /ˈkjupɑn/ is also widely heard in the US; both are standard.",
+          "fastSpeechFeatures": [
+            "The second syllable keeps a full 'ah' vowel even in fast speech: /ˈkupɑn/.",
+            "Final 'n' is a clear 'n', not 'ng'."
+          ],
+          "intonationAndChunking": "Do you have a COUpon↗? In compounds: COUpon code, with the main stress on COU.",
+          "keyDifference": "End with a clean 'n', KOO-pahn, not 'koo-pong'."
         },
-        "usageNotes": "海报标音 ['ku:pɑ:n] 把两个音节都写成长音，本卡按美式写 ˈkuˌpɑn。coupon 是抵扣券或优惠码，结账时输入或出示；voucher 偏英式或正式抵扣凭证，美国日常购物先说 coupon。和按比例打折的 discount 分工不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "coupon",
+              "explanation": "Countable: 'a coupon', 'two coupons'. Typical patterns: 'a coupon for 20% off', 'a coupon for a free drink', 'use a coupon', 'redeem a coupon'. Prepositions: 'for' the discount or item, 'on' a purchase ('$5 off on orders over $30'). Word family: 'couponing', 'couponer' (someone who uses many coupons)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an older woman at a kitchen table cutting blank-faced paper coupons from a folded newspaper insert with scissors, a small stack of clipped slips beside her coffee mug; soft morning window light, close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkupɑn/"
       }
     },
     {
       "id": "10",
       "word": "note",
       "chinese": "备注",
-      "ipa": "noʊt",
+      "ipa": "/noʊʔ/",
       "image": "vocab/delivering-food/10.webp",
       "analysis": {
-        "sense": "A short written message added to an order, telling the restaurant or driver what you need.",
-        "definition": "In delivery apps, a note is the short instruction you attach to your order — for example where to leave the food or how spicy to make it.",
-        "examples": [
-          "I left a note asking the driver to ring the bell.",
-          "Add a note if you have any allergies."
-        ],
-        "forms": [
-          "notes"
-        ],
-        "wordFamily": [
-          {
-            "word": "note",
-            "pos": "verb",
-            "chinese": "注意到；记下"
-          },
-          {
-            "word": "notepad",
-            "pos": "noun",
-            "chinese": "记事本"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "note 来自拉丁语 nota『记号、标记』，中古英语时期指『写下来的记号』，后来发展出笔记、备注、音符、纸币等一串义项，核心都是『留下的标记』。",
-        "mnemonic": "note 是『留下的记号』：给订单留一句话，就是备注。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'note' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "外卖 app 界面和日常对话都常用，leave a note、add a note 是固定搭配。"
-        },
+        "translation": "备注；留言",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国外卖 app 的备注栏就叫 note 或 delivery instructions。",
+          "explanation": "Yes — Americans say 'add a note' or 'leave a note', though US delivery apps usually label the field 'special instructions' or 'delivery instructions'.",
           "evidence": [
-            "DoorDash 结账页可 add a note 给骑手",
-            "英式 app 同样用 note 指备注"
+            "Apps show prompts like 'Add a note for the restaurant' and 'Delivery instructions'.",
+            "In speech: 'I left a note saying to text when you're here.'",
+            "For the kitchen, 'special instructions' (e.g., 'no onions') is the standard menu wording."
           ]
         },
+        "terms": [
+          {
+            "term": "note",
+            "chinese": "备注；便条",
+            "ipa": "/noʊt/",
+            "originalMeaning": "A short written message or instruction, such as one attached to an order telling the restaurant or driver what you need.",
+            "synonyms": [
+              "message",
+              "instructions",
+              "memo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I put a note on the order asking them to leave it with the front desk.",
+              "There was a handwritten thank-you note taped to the pizza box."
+            ],
+            "historicalEvolution": "From Old French 'note', from Latin 'nota' (mark, sign). In Middle English it meant a mark or a musical sign; the sense 'short written message' developed by the 1500s."
+          },
+          {
+            "term": "add a note",
+            "chinese": "添加备注",
+            "ipa": "/ˈæd ə ˈnoʊt/",
+            "originalMeaning": "To attach a short written instruction or comment to an order, message, or document.",
+            "synonyms": [
+              "leave a note",
+              "add instructions"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add a note if you want the sauce on the side.",
+              "When you book the table, you can add a note that it's a birthday."
+            ],
+            "historicalEvolution": "A plain verb-object phrase that became a common button label in apps and websites in the 2010s."
+          },
+          {
+            "term": "special instructions",
+            "chinese": "特殊要求；备注",
+            "ipa": "/ˈspɛʃəl ɪnˈstrʌkʃənz/",
+            "originalMeaning": "The standard American menu and app label for requests about how food should be made or delivered, such as 'no onions' or 'ring the doorbell'.",
+            "synonyms": [
+              "requests",
+              "delivery instructions",
+              "notes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In special instructions, I wrote 'no cilantro, please'.",
+              "The driver ignored the special instructions and left the food at the wrong door."
+            ],
+            "historicalEvolution": "A twentieth-century commercial phrase used on order forms; it moved onto restaurant websites and delivery apps as a standard text field."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "noʊt",
-          "fastIpa": "noʊt",
-          "notes": "单音节，双元音 /oʊ/ 要滑开；词尾 t 轻收，不要读成 not。"
+          "slowIpa": "/noʊt/",
+          "fastIpa": "/noʊʔ/",
+          "carefulSpeakerGuide": "NOHT. One syllable with the American gliding vowel 'oh-oo' /oʊ/, not a flat 'o'. End with a light 't'.",
+          "fastSpeechFeatures": [
+            "Final 't' often becomes a glottal stop before a pause: /noʊʔ/.",
+            "Before a vowel it flaps: 'a note on it' /ə ˈnoʊɾ ɑn ɪt/."
+          ],
+          "intonationAndChunking": "I left a NOTE↘ / on the ORder. In 'add a note' both ADD and NOTE carry stress, with the main one on NOTE.",
+          "keyDifference": "Use the gliding American 'oh' /oʊ/ and keep the final 't' short, not 'no-tuh'."
         },
-        "usageNotes": "海报标音 [noʊt] 与美式一致。⚠️ 同形词在《音乐基础》主题里是『音符』（whole note 全音符），本卡是订单备注义：leave a note for the driver。 纸币义见《各种钱》主题（英式日常说法）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "note",
+              "explanation": "Countable: 'a note', 'notes'. Prepositions: 'a note on/with the order', 'a note to the driver', 'a note for the kitchen'. Verbs: 'leave', 'add', 'write' a note. As a verb, 'note' means 'notice or mention' ('Please note that delivery takes longer tonight'), not 'write a note'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a delivery driver at an apartment door reading a small blank sticky note taped beside the doorbell, a takeout bag in his hand; warm hallway light, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊʔ/"
       }
     },
     {
       "id": "11",
       "word": "menu",
       "chinese": "菜单",
-      "ipa": "ˈmɛnju",
+      "ipa": "/ˈmɛnju/",
       "image": "vocab/delivering-food/11.webp",
       "analysis": {
-        "sense": "A list of the dishes available to order, with their prices.",
-        "definition": "The list of food and drinks that a restaurant offers, often with prices, printed on a card or shown on a screen.",
-        "examples": [
-          "Could we see the menu, please?",
-          "What's on the menu today — anything seasonal?"
-        ],
-        "forms": [
-          "menus"
-        ],
-        "wordFamily": [
-          {
-            "word": "tasting menu",
-            "pos": "noun",
-            "chinese": "主厨品鉴套餐"
-          },
-          {
-            "word": "set menu",
-            "pos": "noun",
-            "chinese": "固定套餐菜单"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "menu 1837 年进入英语，来自法语 menu de repas（这一餐所上菜品的清单）；法语形容词 menu 意为『细小、详尽的』，源自拉丁语 minutus（被缩小的、细微的）。菜单就是把一顿饭的全部内容写成一张『细目清单』，menu 的本义正是『小而细的清单』。",
-        "mnemonic": "menu 和 minute、mini 同根，都是『小』：把一桌菜压缩成一小张细清单，这张小清单就是 menu。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'menu' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "餐饮场景的标准词，任何场合都适用；如今也引申指软件里的选项列表（电脑 menu 义 1967 年出现）。"
-        },
+        "translation": "菜单",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美拼写和用法完全一致；美式餐厅常见 drink menu、kids' menu 等细分菜单，英式亦同。",
+          "explanation": "Yes — 'menu' is the universal word in American English for a restaurant's list of dishes, printed or on an app.",
           "evidence": [
-            "美式固定句：Could I see the menu?",
-            "英美菜单一词无任何地区变体"
+            "Common phrases: 'Can we see a menu?', 'What's on the menu?', 'kids' menu', 'secret menu'.",
+            "Restaurants post 'online menus' and apps show 'the full menu' for each restaurant.",
+            "Same word and meaning in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "menu",
+            "chinese": "菜单",
+            "ipa": "/ˈmɛnju/",
+            "originalMeaning": "A list of the food and drinks a restaurant offers, usually with prices, on paper, a board, or a screen.",
+            "synonyms": [
+              "bill of fare",
+              "food list"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new taco place has a short menu, but everything on it is good.",
+              "I scrolled through the menu for twenty minutes and still ordered the same thing."
+            ],
+            "historicalEvolution": "From French 'menu' (detailed list), a noun use of the adjective 'menu' (small, detailed), from Latin 'minutus' (small). It entered English in the 1830s for a list of dishes; the computer sense came in the twentieth century."
+          },
+          {
+            "term": "secret menu",
+            "chinese": "隐藏菜单",
+            "ipa": "/ˈsikrət ˌmɛnju/",
+            "originalMeaning": "Unofficial dishes or variations not listed on a chain's menu but known to fans and made on request.",
+            "synonyms": [
+              "off-menu items",
+              "hidden menu"
+            ],
+            "antonyms": [
+              "regular menu"
+            ],
+            "examples": [
+              "Fans swear by a secret menu burger that isn't printed anywhere.",
+              "The barista laughed when I tried to order a drink from the coffee shop's secret menu."
+            ],
+            "historicalEvolution": "A recent American phrase popularized by fast-food fans online in the 2000s and 2010s."
+          },
+          {
+            "term": "on the menu",
+            "chinese": "在菜单上；（比喻）在计划中",
+            "ipa": "/ɑn ðə ˈmɛnju/",
+            "originalMeaning": "Offered by a restaurant; figuratively, planned or expected ('What's on the menu for the weekend?').",
+            "synonyms": [
+              "available",
+              "being served"
+            ],
+            "antonyms": [
+              "off the menu"
+            ],
+            "examples": [
+              "Is the clam chowder still on the menu?",
+              "Pancakes are on the menu for Saturday morning."
+            ],
+            "historicalEvolution": "Literal since the 1800s; the figurative sense of 'planned' became common in the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɛn ju",
-          "fastIpa": "ˈmɛnju",
-          "notes": "重音在第一音节；e 读 ɛ 不要读成 iː；结尾 u 读 ju，像名字里的『尤』。"
+          "slowIpa": "/ˈmɛn.ju/",
+          "fastIpa": "/ˈmɛnju/",
+          "carefulSpeakerGuide": "MEN-yoo. Stress the first syllable, with the short 'e' of 'bed'. The second syllable is 'yoo', with the 'y' glide clearly present.",
+          "fastSpeechFeatures": [
+            "The 'n' links straight into the 'y' glide: /ˈmɛnju/.",
+            "The final vowel stays full 'oo', never reduced."
+          ],
+          "intonationAndChunking": "Can we SEE a MENu↗? In 'on the menu' the stress falls on MEN.",
+          "keyDifference": "Keep the 'y' glide, MEN-yoo, not 'men-oo' or 'may-noo'."
         },
-        "usageNotes": "海报标音 ['menju:] 把首元音写成了 e、词尾写成长音，本卡按美式订正为 ˈmɛnju。高频搭配：see / look at the menu、on the menu（菜单上有的）。送餐工作视角里 menu 是商家挂在平台上的菜品清单，顾客照着它下单。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "menu",
+              "explanation": "Countable: 'a menu', 'menus'. Prepositions: 'on the menu' (offered), 'off the menu' (no longer offered, or not listed). Collocations: 'look at / check the menu', 'order off the menu', 'a kids' menu', 'a lunch menu'. Use 'the menu' to mean the whole selection: 'The menu changes every season.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends in a diner booth studying large laminated menus held up in front of them, the pages turned away from the camera, a waitress approaching with a notepad; warm overhead lighting, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɛnju/"
       }
     },
     {
       "id": "12",
       "word": "address",
       "chinese": "地址",
-      "ipa": "ˈæˌdrɛs",
+      "ipa": "/ˈædrɛs/",
       "image": "vocab/delivering-food/12.webp",
       "analysis": {
-        "sense": "The details of where a building is — street, number, city — used so mail or deliveries can find it.",
-        "definition": "An address is the written location of a home or business, given so that letters or packages can be brought to the right place.",
-        "examples": [
-          "Please double-check your shipping address.",
-          "What's your home address?"
-        ],
-        "forms": [
-          "addresses"
-        ],
-        "wordFamily": [
-          {
-            "word": "address",
-            "pos": "verb",
-            "chinese": "处理；向……讲话"
-          },
-          {
-            "word": "email address",
-            "pos": "noun",
-            "chinese": "电子邮箱地址"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "address 经古法语来自拉丁语 directus『笔直的、直接的』一系，本义是『把话或东西径直送向某人』，后来专指信件和包裹要送达的地点。",
-        "mnemonic": "address 是『径直送达的去向』：写清地址，信件包裹才送得到。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'address' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常和表单都高频；shipping address（收货地址）、home address（家庭地址）都是固定说法。"
-        },
+        "translation": "地址",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国地址写法如 123 Main St, Springfield, IL 62701（门牌、街道、城市、州、ZIP code）。",
+          "explanation": "Yes — 'address' is the standard word in both American and British English; Americans commonly stress the noun on the first syllable, AD-dress.",
           "evidence": [
-            "美国结账页的 shipping address 表单",
-            "地址示例写法 123 Main St, Springfield, IL 62701"
+            "Apps ask for a 'delivery address' and an 'apartment or suite number'.",
+            "Americans say 'What's your address?' and 'street address'; 'apt.' and 'zip code' are American parts of an address.",
+            "Noun stress varies in the US: AD-dress and ad-DRESS both occur, while the verb is always ad-DRESS."
           ]
         },
+        "terms": [
+          {
+            "term": "address",
+            "chinese": "地址",
+            "ipa": "/ˈæˌdrɛs/",
+            "originalMeaning": "The details of where a home or business is, such as street number, street name, city, and zip code, used for mail and deliveries.",
+            "synonyms": [
+              "location",
+              "street address"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Make sure your address includes the apartment number, or the driver won't find you.",
+              "We moved last month, and I keep forgetting to update my address."
+            ],
+            "historicalEvolution": "From Old French 'adresser' (to direct, guide), from Vulgar Latin 'addirectiare'. The verb came first; the noun meaning 'directions written on a letter' arose in the 1700s, and the general sense 'where someone lives' followed."
+          },
+          {
+            "term": "delivery address",
+            "chinese": "收货地址；配送地址",
+            "ipa": "/dɪˈlɪvəri ˈæˌdrɛs/",
+            "originalMeaning": "The address an order should be brought to, which may differ from the billing address on the card.",
+            "synonyms": [
+              "shipping address",
+              "drop-off address"
+            ],
+            "antonyms": [
+              "billing address"
+            ],
+            "examples": [
+              "I accidentally left my old delivery address in the app, and the food went to my previous apartment.",
+              "You can save your office as a second delivery address."
+            ],
+            "historicalEvolution": "A twentieth-century commercial compound; online ordering made it a standard form field."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæ ˌdrɛs",
-          "fastIpa": "ˈæˌdrɛs",
-          "notes": "名词重音在首音节 /ˈæ/，第二音节带次重音；不要按动词的后重音读。"
+          "slowIpa": "/ˈæ.ˌdrɛs/",
+          "fastIpa": "/ˈædrɛs/",
+          "carefulSpeakerGuide": "AD-dress. Most Americans stress the noun on the first syllable, with the 'a' of 'cat'. The 'dr' is a single cluster, with no vowel between 'd' and 'r'. The verb is uh-DRESS.",
+          "fastSpeechFeatures": [
+            "The 'd' and 'r' merge into a 'j'-like affricate: /ˈædʒrɛs/.",
+            "Many Americans also say the noun as /əˈdrɛs/; both are correct."
+          ],
+          "intonationAndChunking": "What's your ADdress↘? In 'delivery address' both words are stressed: deLIVery ADdress.",
+          "keyDifference": "Keep 'dr' as one tight cluster, AD-dress, without adding a vowel between 'd' and 'r'."
         },
-        "usageNotes": "⚠️ 海报标音 [ə'dres] 是动词『处理、讲话』的后重音读法；名词『地址』美式重音在前，本卡订正为 ˈæˌdrɛs。报地址时先说门牌号再说街道名。"
+        "grammar": {
+          "structure": "Countable noun; also verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "address",
+              "explanation": "Countable: 'an address', 'addresses'. Prepositions: 'at an address' ('He lives at 12 Oak Street'), 'to an address' ('deliver to this address'), 'on' a street. American addresses run number, street, apartment, city, state, zip code. The verb 'address' means 'deal with' or 'speak to' ('address the problem'), not 'write an address'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a delivery driver on a sidewalk at night holding a takeout bag and looking up at the brass number plates beside the door of a brick row house; streetlight glow, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈædrɛs/"
       }
     },
     {
       "id": "13",
       "word": "estimated time",
       "chinese": "预计送达时间",
-      "ipa": "ˈɛstɪmeɪtɪd ˌtaɪm",
+      "ipa": "/ˈɛstəmeɪɾɪd ˈtaɪm/",
       "image": "vocab/delivering-food/13.webp",
       "analysis": {
-        "sense": "The expected delivery time or duration calculated by the system from distance, order volume, and similar factors.",
-        "definition": "The predicted time or time window when an order is expected to arrive, calculated by the app before delivery.",
-        "examples": [
-          "The estimated time is forty minutes, but it may arrive sooner.",
-          "Check the estimated time before you order lunch."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "estimate",
-            "pos": "verb/noun",
-            "chinese": "估计；估算"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "actual arrival time"
-        ],
-        "history": "estimated 是 estimate 的分词：estimate 来自拉丁语 aestimare『估价、评估』（16 世纪进入英语），本义是给货物估个价，后来泛指一切估算。把它和 time 拼起来指『估算出来的时间』，是物流和外卖 app 时代才高频起来的组合；缩略词 ETA（estimated time of arrival）则早在航海航空时代就已通行。",
-        "mnemonic": "estimate 是『估个价』出身：系统给你的送达时间，也是个估出来的『价』——八九不离十，但不是承诺。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'estimated time' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "app 界面和客服用语，日常对话里美国人更常直接说 ETA 或问 How long will it take?"
-        },
+        "translation": "预计送达时间；预计时间",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "概念和说法英美通用；但要指出：estimated time 单独成词略显生硬，美式 app 界面更常见的完整说法是 estimated delivery time，或直接标 ETA、Arrives by 7:30。",
+          "explanation": "Yes — 'estimated time' is understood, but American apps and people more often say 'estimated arrival', 'estimated delivery time', or just 'ETA'.",
           "evidence": [
-            "美国外卖 app 常用 Arrives by + 具体时刻的写法",
-            "ETA 是英美航运、航空、外卖共用的缩略词"
+            "Apps display 'Estimated arrival 7:25–7:35' or 'ETA 20 min'.",
+            "In speech: 'What's the ETA?' or 'It says thirty minutes.'",
+            "'Estimated time' alone sounds incomplete; Americans usually add 'of arrival' or 'delivery'."
           ]
         },
+        "terms": [
+          {
+            "term": "estimated time",
+            "chinese": "预计时间",
+            "ipa": "/ˈɛstəˌmeɪtɪd ˈtaɪm/",
+            "originalMeaning": "The predicted time when something will happen or the predicted length of a task, calculated from current information; usually followed by 'of arrival' or 'delivery' in apps.",
+            "synonyms": [
+              "projected time",
+              "expected time"
+            ],
+            "antonyms": [
+              "actual time"
+            ],
+            "examples": [
+              "The estimated time keeps jumping from fifteen to twenty-five minutes.",
+              "The mechanic gave us an estimated time of two hours for the repair."
+            ],
+            "historicalEvolution": "'Estimate' comes from Latin 'aestimare' (to value, assess), entering English in the 1500s. 'Time' is from Old English 'tima'. The phrase is ordinary modern English, much used in logistics and travel."
+          },
+          {
+            "term": "estimated time of arrival",
+            "chinese": "预计到达时间",
+            "ipa": "/ˈɛstəˌmeɪtɪd ˈtaɪm əv əˈraɪvəl/",
+            "originalMeaning": "The time something or someone is expected to arrive; usually shortened to 'ETA', said as three letters.",
+            "synonyms": [
+              "ETA",
+              "expected arrival"
+            ],
+            "antonyms": [
+              "actual arrival time"
+            ],
+            "examples": [
+              "The pilot announced an estimated time of arrival of 4:15 local time.",
+              "What's our ETA? I told Mom we'd be there by six."
+            ],
+            "historicalEvolution": "A transport and military term from the early twentieth century; the abbreviation 'ETA' became everyday American slang for 'when will you get here?'"
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛs tɪ meɪ tɪd ˌtaɪm",
-          "fastIpa": "ˈɛstɪmeɪtɪd ˌtaɪm",
-          "notes": "estimated 四个音节，重音在首音节 es-，time 带次重音；美式口语里中间的 t 常闪音化。"
+          "slowIpa": "/ˈɛs.tə.ˌmeɪ.tɪd ˈtaɪm/",
+          "fastIpa": "/ˈɛstəmeɪɾɪd ˈtaɪm/",
+          "carefulSpeakerGuide": "ES-tuh-may-tid TIME. Main stress on ES, secondary on MAY, and a strong stress on TIME. The middle 'i' of 'estimated' is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The 't' in '-mated' flaps to a quick 'd'-like sound: /ˈɛstəmeɪɾɪd/.",
+            "The final 'd' of 'estimated' links straight into 'time' and is often unreleased."
+          ],
+          "intonationAndChunking": "The ESTimated TIME↘ / is seven-THIRty. 'ETA' is said E-T-A with stress on the last letter: ee-tee-AY.",
+          "keyDifference": "Flap the 't' in '-mated' and say '-ed' as /ɪd/, ES-tuh-may-did, not 'es-ti-mei-ted'."
         },
-        "usageNotes": "海报标音 ['estɪmeɪtɪd taɪm] 未标词组重音，本卡写 ˈɛstɪmeɪtɪd ˌtaɪm。完整说法提示：单独说 estimated time 容易让人问『什么的 estimated time』，地道写法是 estimated delivery time（预计送达时间）或 ETA；美国 app 更爱给具体时刻，如 Arriving by 6:45 PM。estimated time 是预估，actual arrival time 是实际到达时间，两者别混。 ETA（estimated time of arrival）是预计到达时刻的缩略说法，与 estimated time 指同一预估、不是严格同义词形，口语里更常用。"
+        "grammar": {
+          "structure": "Noun phrase (past participle + noun)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "estimated",
+              "explanation": "'Estimated' is a past participle used as an adjective meaning 'calculated as a rough guess'. It goes before the noun: 'estimated time', 'estimated cost'. The '-ed' is pronounced /ɪd/ because the verb ends in 't'. Related noun: 'an estimate' ('a rough estimate of 30 minutes')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hungry office worker at her desk glancing at a phone propped against her monitor that shows a map with a moving dot, her takeout fork already in hand; bright office daylight, close-up from the side with the screen slightly out of focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛstəmeɪɾɪd ˈtaɪm/"
       }
     },
     {
       "id": "14",
       "word": "cutlery",
       "chinese": "餐具",
-      "ipa": "ˈkʌtlɚi",
+      "ipa": "/ˈkʌtləri/",
       "image": "vocab/delivering-food/14.webp",
       "analysis": {
-        "sense": "Knives, forks, and spoons used for eating; in delivery orders, the disposable utensil set.",
-        "definition": "Cutlery means the knives, forks, and spoons used at a meal; on a delivery order it usually means a disposable plastic set packed with the food.",
-        "examples": [
-          "Please include cutlery for two people.",
-          "The hotel restaurant sets out polished cutlery."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "cut",
-            "pos": "verb",
-            "chinese": "切"
-          },
-          {
-            "word": "cutlery set",
-            "pos": "noun",
-            "chinese": "餐具套装"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "cutlery 来自古法语 coutelerie『刀具业』（coutel『刀』，源自拉丁语 cultellus『小刀』），本义偏『刀具』，后来在英式英语里扩大为整套餐具。",
-        "mnemonic": "cutlery 的老家是『刀』：从刀具扩大成整套餐具。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'cutlery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "菜单、酒店和零售用语；美国日常口语指一次性餐具时更常说 utensils。"
-        },
+        "translation": "餐具；刀叉勺",
         "americanEnglish": {
-          "status": "british-leaning",
-          "explanation": "英式日常用 cutlery 统称刀叉勺；美国真实在用，但多指刀具套装或正式餐具，外卖里要一次性餐具美国人更常说 utensils。",
+          "status": "not_american",
+          "explanation": "No — 'cutlery' is British-leaning; Americans call metal knives, forks, and spoons 'silverware' and the disposable set in a delivery order 'utensils' or 'plastic utensils'.",
           "evidence": [
-            "美国零售的 cutlery set 多指刀具套装",
-            "DoorDash 选项写 include utensils"
+            "US delivery apps ask 'Include utensils?' or offer 'utensils, napkins, and condiments'.",
+            "At home, Americans say 'Put the silverware away' or 'flatware'; 'cutlery' sounds British.",
+            "In the US, 'cutlery' often means knives specifically, as in a cutlery store or cutlery set.",
+            "'Plastic cutlery' does appear on American packaging, but 'plasticware' and 'plastic utensils' are more common."
           ]
         },
+        "terms": [
+          {
+            "term": "cutlery",
+            "chinese": "餐具（刀叉勺）",
+            "ipa": "/ˈkʌtləri/",
+            "originalMeaning": "Knives, forks, and spoons used for eating or serving food. Mainly British; Americans say 'silverware' or 'utensils', and use 'cutlery' mostly for knives.",
+            "synonyms": [
+              "utensils",
+              "silverware",
+              "flatware"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The hotel in London set the table with heavy silver cutlery.",
+              "The kitchen store had a whole wall of cutlery, from paring knives to cleavers."
+            ],
+            "historicalEvolution": "From Old French 'coutellerie', from 'coutel' (knife), from Latin 'cultellus', a diminutive of 'culter' (knife). It first meant the trade of a cutler, a maker of knives, and later the knives and other eating tools themselves."
+          },
+          {
+            "term": "plastic utensils",
+            "chinese": "一次性塑料餐具",
+            "ipa": "/ˈplæstɪk juˈtɛnsəlz/",
+            "originalMeaning": "Disposable plastic forks, knives, and spoons packed with takeout or used at parties; the usual American term for the delivery cutlery set.",
+            "synonyms": [
+              "plasticware",
+              "plastic cutlery",
+              "disposable utensils"
+            ],
+            "antonyms": [
+              "silverware",
+              "reusable utensils"
+            ],
+            "examples": [
+              "Please don't send plastic utensils; we have forks at home.",
+              "The picnic bag had plates, napkins, and plastic utensils for everyone."
+            ],
+            "historicalEvolution": "'Utensil' comes from Latin 'utensilia' (useful things). Plastic utensils spread with American fast food and takeout after World War II; recent laws in some states make restaurants include them only on request."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʌt lɚ i",
-          "fastIpa": "ˈkʌtlɚi",
-          "notes": "重音在首音节 cut-；中间音节弱读带卷舌 /lɚ/，词尾读 /i/。"
+          "slowIpa": "/ˈkʌt.lə.ri/",
+          "fastIpa": "/ˈkʌtləri/",
+          "carefulSpeakerGuide": "KUT-luh-ree. Stress the first syllable, which has the short 'uh' of 'cup'. The 't' sits right before 'l' with no vowel between them.",
+          "fastSpeechFeatures": [
+            "The 't' before 'l' is often a glottal stop: /ˈkʌʔləri/.",
+            "The middle syllable is a light schwa."
+          ],
+          "intonationAndChunking": "Do you need CUTlery↗? For American speech, swap it: Do you need UTENsils↗?",
+          "keyDifference": "In the US, say 'utensils' or 'silverware' instead; if you do say 'cutlery', stress KUT and avoid 'ca-te-li'."
         },
-        "usageNotes": "海报标音 ['kʌtləri] 方向对，本卡按美式写 ˈkʌtlɚi。⚠️ 在美国点外卖要餐具，说 Can I get some utensils? 最自然；cutlery 美国人听得懂，但日常更像英式说法。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cutlery",
+              "explanation": "Uncountable: 'some cutlery', 'a set of cutlery', 'a piece of cutlery', never 'a cutlery' or 'cutleries'. 'Silverware' and 'flatware' are also uncountable, while 'utensils' is countable ('two utensils'). Related: 'cutler' (a knife maker)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a delivery takeout bag on a table being unpacked, revealing a clear packet of white plastic fork, knife, and spoon with a folded paper napkin beside two food containers; soft daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʌtləri/"
       }
     },
     {
       "id": "15",
       "word": "delivery fee",
       "chinese": "配送费",
-      "ipa": "dɪˈlɪvɚi ˌfi",
+      "ipa": "/dəˈlɪvri ˌfi/",
       "image": "vocab/delivering-food/15.webp",
       "analysis": {
-        "sense": "A separate charge for the delivery service, calculated apart from the price of the food.",
-        "definition": "The charge added to an order for the service of delivering it to your address.",
-        "examples": [
-          "The delivery fee is five dollars, but the food itself is cheap.",
-          "Members get free delivery with no delivery fee."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "fee",
-            "pos": "noun",
-            "chinese": "费用；服务费"
-          }
-        ],
-        "synonyms": [
-          "delivery charge"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tip"
-        ],
-        "history": "delivery fee 里 fee 是古英语老词 feoh，本义是『牲口、财产』（与拉丁语 pecu『牲口』、pecunia『钱』同源），中古英语时期转指『付给领主或专业人士的报酬』，今天泛指各种服务收费；delivery 的来源见 delivery 条。两个词拼起来，就是『为送这一趟付的钱』。",
-        "mnemonic": "fee 的祖先 feoh 是『牛』：古代拿牲口当钱付账——今天这笔钱付给了把饭送来的人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'delivery fee' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "结账页和日常对话的标准词，美国人对账时第一眼就找这一行。"
-        },
+        "translation": "配送费",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式结账页固定三行并列：delivery fee、service fee、tip，三者分工是美国点外卖的常识。",
+          "explanation": "Yes — 'delivery fee' is the standard American term on apps and menus for the charge to bring an order to you.",
           "evidence": [
-            "DoorDash 结账页单列 Delivery Fee 一行",
-            "英式英语同样用 delivery fee / delivery charge"
+            "US apps itemize 'Delivery fee', 'Service fee', and 'Tip' separately at checkout.",
+            "Ads promise '$0 delivery fee' or 'free delivery on your first order'.",
+            "In speech: 'The delivery fee was more than the fries.'"
           ]
         },
+        "terms": [
+          {
+            "term": "delivery fee",
+            "chinese": "配送费",
+            "ipa": "/dɪˈlɪvəri ˌfi/",
+            "originalMeaning": "A charge added to an order to pay for bringing it to the customer, separate from the price of the food, taxes, and tip.",
+            "synonyms": [
+              "delivery charge",
+              "shipping fee"
+            ],
+            "antonyms": [
+              "free delivery"
+            ],
+            "examples": [
+              "The delivery fee doubles when it's raining and everyone is ordering in.",
+              "Members of the app's subscription plan pay no delivery fee on orders over twelve dollars."
+            ],
+            "historicalEvolution": "'Fee' comes from Anglo-French 'fee', a feudal term for land held in return for service, of Germanic origin; it came to mean payment for a service. 'Delivery fee' is a modern commercial compound."
+          },
+          {
+            "term": "free delivery",
+            "chinese": "免配送费；免费配送",
+            "ipa": "/ˈfri dɪˈlɪvəri/",
+            "originalMeaning": "Delivery with no delivery fee, often offered as a promotion or above a minimum order amount.",
+            "synonyms": [
+              "$0 delivery fee",
+              "no delivery charge"
+            ],
+            "antonyms": [
+              "paid delivery"
+            ],
+            "examples": [
+              "The pizza place has free delivery within three miles.",
+              "Spend thirty dollars and you get free delivery."
+            ],
+            "historicalEvolution": "A long-standing retail promise that became a central marketing hook of American delivery apps and subscription plans."
+          },
+          {
+            "term": "waive the delivery fee",
+            "chinese": "免除配送费",
+            "ipa": "/ˈweɪv ðə dɪˈlɪvəri ˌfi/",
+            "originalMeaning": "To choose not to charge the delivery fee, often as an apology or a promotion.",
+            "synonyms": [
+              "drop the delivery fee",
+              "comp the delivery fee"
+            ],
+            "antonyms": [
+              "charge a delivery fee"
+            ],
+            "examples": [
+              "Since the order came an hour late, they agreed to waive the delivery fee.",
+              "Local restaurants waived delivery fees for health-care workers during the pandemic."
+            ],
+            "historicalEvolution": "'Waive' comes from Anglo-French 'weyver' (to abandon); its sense of giving up a right or claim is legal English from the Middle Ages, now common for fees."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈlɪv ɚ i ˌfi",
-          "fastIpa": "dɪˈlɪvɚi ˌfi",
-          "notes": "delivery 的重音在 -liv-，词尾 -ery 读 /ɚi/；fee 带次重音，美式标音不带长音符号。"
+          "slowIpa": "/dɪ.ˈlɪv.ə.ri ˌfi/",
+          "fastIpa": "/dəˈlɪvri ˌfi/",
+          "carefulSpeakerGuide": "dih-LIV-uh-ree FEE. Main stress on LIV, a lighter stress on FEE. 'Fee' starts with 'f' (top teeth on lip) and has the long 'ee' of 'see'.",
+          "fastSpeechFeatures": [
+            "'Delivery' shrinks to three syllables: /dəˈlɪvri/.",
+            "The compound runs together with no pause: /dəˈlɪvriˌfi/."
+          ],
+          "intonationAndChunking": "The deLIVery fee was SIX dollars↘. In a compound the main stress stays on the first noun: deLIVery fee; contrast deLIVery FEE versus SERvice fee when comparing.",
+          "keyDifference": "Keep the main stress on LIV in 'delivery', not on 'fee', and make 'v' a real 'v'."
         },
-        "usageNotes": "海报词头写成 delivery-fee 带连字符，日常书写一般不带连字符写 delivery fee；海报标音 [dɪ'lɪvəri fi:] 把 fee 写成长音，本卡按美式写 dɪˈlɪvɚi ˌfi。美国结账页要分清三笔钱：delivery fee（配送费）、service fee（服务费）、tip（小费，给骑手）。"
+        "grammar": {
+          "structure": "Compound noun (noun + countable noun)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "delivery fee",
+              "explanation": "Countable: 'a delivery fee', 'delivery fees'. Only the second noun takes the plural. Prepositions: 'a $3 delivery fee', 'a delivery fee on/for the order'. Verbs: 'charge', 'pay', 'waive' a fee. 'Fee' is for a service; 'fare' is for transport and 'toll' for roads."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman at her kitchen counter raising her eyebrows at her phone's checkout screen; soft evening light, medium close-up with the screen angled away. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈlɪvri ˌfi/"
       }
     },
     {
       "id": "16",
       "word": "napkin",
       "chinese": "餐巾纸",
-      "ipa": "ˈnæpkɪn",
+      "ipa": "/ˈnæpkɪn/",
       "image": "vocab/delivering-food/16.webp",
       "analysis": {
-        "sense": "A piece of cloth or paper used at meals to wipe the mouth and protect clothing.",
-        "definition": "A square of cloth or paper placed on the lap or beside the plate during a meal, used to wipe the mouth and fingers and catch spills.",
-        "examples": [
-          "He unfolded his napkin and placed it on his lap.",
-          "Could I get an extra napkin?"
-        ],
-        "forms": [
-          "napkins"
-        ],
-        "wordFamily": [
-          {
-            "word": "napkin ring",
-            "pos": "noun",
-            "chinese": "餐巾环"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tissue"
-        ],
-        "history": "源自古法语 nappe（桌布）加指小后缀 -kin，字面是『小桌布』——中世纪人把桌布一角搭在腿上擦手，后来单独做成小方巾，名字保留了下来。",
-        "mnemonic": "napkin 是『小桌布』：从桌布一角独立出来的擦嘴小方巾。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'napkin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐桌日常词；paper napkin 与 cloth napkin 按材质区分。"
-        },
+        "translation": "餐巾纸；餐巾",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美国统一以 napkin 为标准说法；英国也用 napkin（尤其布餐巾和较正式语境），日常口语里 serviette 更具英式色彩。",
+          "explanation": "Yes — 'napkin' is the normal American word for both paper and cloth napkins; some British speakers say 'serviette' for the paper kind, which sounds odd in the US.",
           "evidence": [
-            "美国餐厅 paper napkins 随餐提供",
-            "美国超市 napkins 是独立货架品类"
+            "Apps ask whether to include 'napkins and utensils'.",
+            "Common American collocations: 'paper napkins', 'a stack of napkins', 'napkin dispenser'.",
+            "In British English 'nappy' (a baby's diaper) is historically short for 'napkin'; in the US, 'napkin' only means the table item."
           ]
         },
+        "terms": [
+          {
+            "term": "napkin",
+            "chinese": "餐巾纸；餐巾",
+            "ipa": "/ˈnæpkɪn/",
+            "originalMeaning": "A square of paper or cloth used during a meal to wipe the mouth and hands and protect clothing.",
+            "synonyms": [
+              "serviette",
+              "paper towel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you grab extra napkins? These ribs are messy.",
+              "She unfolded the cloth napkin and laid it across her lap."
+            ],
+            "historicalEvolution": "Middle English 'napekin', from Old French 'nappe' (tablecloth), from Latin 'mappa' (cloth), plus the diminutive suffix '-kin'. So a napkin was originally a little tablecloth."
+          },
+          {
+            "term": "back of a napkin",
+            "chinese": "（在餐巾纸背面）随手粗略计算或构思",
+            "ipa": "/ˈbæk əv ə ˈnæpkɪn/",
+            "originalMeaning": "Used for a rough, quick plan or calculation, literally one sketched on a paper napkin at a restaurant; often 'on the back of a napkin' or 'back-of-the-napkin math'.",
+            "synonyms": [
+              "back of the envelope",
+              "rough sketch",
+              "ballpark estimate"
+            ],
+            "antonyms": [
+              "detailed plan",
+              "formal analysis"
+            ],
+            "examples": [
+              "The founders sketched the whole business plan on the back of a napkin.",
+              "My back-of-the-napkin math says we'll run out of money by June."
+            ],
+            "historicalEvolution": "An American variant of the older 'back of an envelope', reflecting stories of famous ideas drawn on diner napkins in the later twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnæp kɪn",
-          "fastIpa": "ˈnæpkɪn",
-          "notes": "重音在第一音节；a 读 /æ/ 张大嘴；第二音节弱读 /kɪn/。"
+          "slowIpa": "/ˈnæp.kɪn/",
+          "fastIpa": "/ˈnæpkɪn/",
+          "carefulSpeakerGuide": "NAP-kin. Stress the first syllable, with the wide 'a' of 'cat'. The 'p' is released lightly into 'k'; don't insert a vowel between them.",
+          "fastSpeechFeatures": [
+            "The 'p' is usually unreleased before 'k': /ˈnæp̚kɪn/.",
+            "The second vowel is very short and can approach a schwa: /ˈnæpkən/."
+          ],
+          "intonationAndChunking": "Can I get some NAPkins↗? In 'paper napkin' both words are stressed, with the main stress on PAper.",
+          "keyDifference": "Use the wide 'a' of 'cat', NAP-kin, not 'nep-kin' or 'nup-kin'."
         },
-        "usageNotes": "海报标音 ['næpkɪn] 与美式一致。送餐场景里 napkin 多是一次性纸餐巾，常和餐具一起打包；在美国要餐巾就说 napkin，serviette 是偏英式的日常说法。paper napkin 是纸餐巾这一具体材质，不是 napkin 的同义替换；tissue 是纸巾，和餐巾分工不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "napkin",
+              "explanation": "Countable: 'a napkin', 'some napkins', 'a stack of napkins'. Prepositions: 'wipe your hands on/with a napkin', 'put the napkin in your lap'. 'Paper towel' is the larger kitchen roll, not the same thing. 'Tissue' is for your nose."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man at a picnic table eating barbecue ribs, wiping sauce off his fingers with a white paper napkin, a pile of fresh napkins beside his plate; bright summer daylight, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnæpkɪn/"
       }
     },
     {
       "id": "17",
       "word": "rating",
       "chinese": "评分",
-      "ipa": "ˈreɪtɪŋ",
+      "ipa": "/ˈreɪɾɪŋ/",
       "image": "vocab/delivering-food/17.webp",
       "analysis": {
-        "sense": "A score, often shown as stars or a number, that customers give a product or seller.",
-        "definition": "A score or grade, often shown as stars or a number, that shows how good customers judge something to be.",
-        "examples": [
-          "This jacket has a 4.9 rating from over two thousand buyers.",
-          "Sellers need to keep a high rating to stay on the platform."
-        ],
-        "forms": [
-          "ratings"
-        ],
-        "wordFamily": [
-          {
-            "word": "rate",
-            "pos": "verb",
-            "chinese": "评价；给……打分"
-          }
-        ],
-        "synonyms": [
-          "score"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "review"
-        ],
-        "history": "rating 是 rate 的动名词：rate『估价、评级』义在 15 世纪中叶出现，源头经盎格鲁-法语与拉丁语 rata（固定份额，按比例算出的部分）相关；rating『评级结果』的用法在 16 世纪定型，20 世纪又被广播业拿去指收视率（Crossley ratings），今天 app 里的星级评分是同一逻辑的数字化。",
-        "mnemonic": "rate 是『按比例估价』：把一堆评价按比例算成一个数，就是 rating。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'rating' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "app 界面、商务和日常对话都通用，是评分体系的标准词。"
-        },
+        "translation": "评分；评级",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式 app 里 a 4.9-star rating 是固定说法，英国同样用 rating 表示星级。",
+          "explanation": "Yes — 'rating' is the standard American word for a star or number score on apps, products, and services.",
           "evidence": [
-            "美国 Yelp、DoorDash 都用 rating 指星级分",
-            "无英美拼写差异"
+            "App stores and delivery apps show 'a 4.7 rating' or '4.7 stars'.",
+            "Drivers and customers both have ratings, and people say 'leave a rating' or 'rate your order'.",
+            "Also used for TV ('ratings'), movies ('rated R'), and credit ('credit rating')."
           ]
         },
+        "terms": [
+          {
+            "term": "rating",
+            "chinese": "评分；评级",
+            "ipa": "/ˈreɪtɪŋ/",
+            "originalMeaning": "A score, often shown as stars or a number, that judges how good a product, place, or person is, usually based on customers' opinions.",
+            "synonyms": [
+              "score",
+              "review score",
+              "grade"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I never order from a place with less than a four-star rating.",
+              "If customers give bad ratings, drivers can lose access to the app."
+            ],
+            "historicalEvolution": "From the verb 'rate', from Old French 'rate', from Medieval Latin 'rata' (fixed amount), from Latin 'pro rata parte' (according to a fixed part). 'Rating' meant classification in the 1700s; the sense of a quality score is modern."
+          },
+          {
+            "term": "five-star rating",
+            "chinese": "五星好评",
+            "ipa": "/ˈfaɪv ˌstɑr ˈreɪtɪŋ/",
+            "originalMeaning": "The highest score on a common one-to-five star scale, used for apps, restaurants, drivers, and products.",
+            "synonyms": [
+              "five stars",
+              "top rating"
+            ],
+            "antonyms": [
+              "one-star rating"
+            ],
+            "examples": [
+              "The driver called to say he was outside, so I gave him a five-star rating.",
+              "Even with a five-star rating, the restaurant had a long wait."
+            ],
+            "historicalEvolution": "Star ratings come from travel guides and hotel classifications of the twentieth century; online reviews and apps made the five-star scale everyday."
+          },
+          {
+            "term": "leave a rating",
+            "chinese": "留下评分；打分",
+            "ipa": "/ˈliv ə ˈreɪtɪŋ/",
+            "originalMeaning": "To give a score to a product, service, or person in an app or website, sometimes with a written review.",
+            "synonyms": [
+              "rate",
+              "leave a review"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Please take a moment to leave a rating for your driver.",
+              "I never leave a rating unless something goes really well or really badly."
+            ],
+            "historicalEvolution": "A twenty-first-century phrase from app and e-commerce interfaces, modeled on 'leave a review' and 'leave a comment'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈreɪ tɪŋ",
-          "fastIpa": "ˈreɪtɪŋ",
-          "notes": "重音在第一音节；eɪ 双元音要滑开；词尾 -ting 美式口语常读成闪音加 ŋ，标音保留 tɪŋ。"
+          "slowIpa": "/ˈreɪ.tɪŋ/",
+          "fastIpa": "/ˈreɪɾɪŋ/",
+          "carefulSpeakerGuide": "RAY-ting. Stress the first syllable, with the gliding 'ay'. The 'r' is the American curled 'r', not an 'l'. End with 'ng', not 'n'.",
+          "fastSpeechFeatures": [
+            "The 't' between vowels flaps: /ˈreɪɾɪŋ/, sounding like 'ray-ding'.",
+            "The ending '-ing' is /ɪŋ/ with no 'g' release."
+          ],
+          "intonationAndChunking": "It has a FOUR-point-NINE RATing↘. In 'five-star rating' the strongest stress usually falls on FIVE.",
+          "keyDifference": "Flap the 't' to a quick 'd'-like sound, RAY-ding, and start with an American 'r', not 'l'."
         },
-        "usageNotes": "海报标音 ['reɪtɪŋ] 与美式一致。rating 与 review 的分工：rating 是数字或星级（4.9 stars），review 是文字评价。送餐工作视角里骑手和商家都要 keep a high rating（保持高评分）。grade 多指成绩或等级，星级评分说 rating。"
+        "grammar": {
+          "structure": "Countable noun (from the verb 'rate')",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "rating",
+              "explanation": "Countable: 'a rating', 'ratings'. Patterns: 'a rating of 4.5', 'a four-star rating', 'give someone/something a rating'. Verb: 'rate' ('I rated it five stars'), passive 'highly rated'. 'The ratings' (plural) often means TV audience numbers."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a person's thumb tapping a row of five gold stars on a phone screen while a takeout bag sits on the table beside it; soft evening kitchen light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈreɪɾɪŋ/"
       }
     },
     {
       "id": "18",
       "word": "container",
       "chinese": "打包盒",
-      "ipa": "kənˈteɪnɚ",
+      "ipa": "/kənˈteɪnɚ/",
       "image": "vocab/delivering-food/18.webp",
       "analysis": {
-        "sense": "A box or tub with a lid, used to hold and carry food.",
-        "definition": "A container is a box, tub, or jar used for storing or carrying food; takeout food is packed in plastic or paper containers.",
-        "examples": [
-          "The soup comes in a sealed container.",
-          "Put the leftovers in a container and refrigerate them."
-        ],
-        "forms": [
-          "containers"
-        ],
-        "wordFamily": [
-          {
-            "word": "contain",
-            "pos": "verb",
-            "chinese": "包含；容纳"
-          },
-          {
-            "word": "food container",
-            "pos": "noun",
-            "chinese": "食品保鲜盒"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "container 来自拉丁语 continere『把东西兜在一起』（con- 加 tenere『握持』），16 世纪进入英语指『容器』，打包盒是它在外卖时代最常见的样子。",
-        "mnemonic": "contain 是『兜住』：兜住饭菜的盒子就是 container。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'container' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；外卖打包盒、保鲜盒都叫 container，to-go container 是美国餐厅固定说法。"
-        },
+        "translation": "打包盒；容器",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐厅打包剩菜会问 Want a to-go container?，英式同样用 container。",
+          "explanation": "Yes — 'container' is the normal American word, and for food Americans often say 'takeout container', 'to-go container', or 'to-go box'.",
           "evidence": [
-            "美国餐厅打包固定句 to-go container",
-            "超市货架 food containers 是独立品类"
+            "Restaurants say 'Do you need a to-go box?' for leftovers.",
+            "Stores sell 'food storage containers'; the hinged foam or plastic box is a 'clamshell'.",
+            "Brand names are used generically too: 'a Tupperware' for a plastic food container at home."
           ]
         },
+        "terms": [
+          {
+            "term": "container",
+            "chinese": "容器；打包盒",
+            "ipa": "/kənˈteɪnɚ/",
+            "originalMeaning": "A box, tub, or jar, usually with a lid, used to hold, store, or carry food or other things.",
+            "synonyms": [
+              "box",
+              "tub",
+              "carton"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The soup came in a sealed container, so nothing spilled in the bag.",
+              "Put the leftovers in a container and stick them in the fridge."
+            ],
+            "historicalEvolution": "From the verb 'contain', from Old French 'contenir', from Latin 'continere' (to hold together). 'Container' appears in the 1400s; the shipping-container sense dates from the twentieth century."
+          },
+          {
+            "term": "takeout container",
+            "chinese": "外卖盒；打包盒",
+            "ipa": "/ˈteɪkˌaʊt kənˌteɪnɚ/",
+            "originalMeaning": "A disposable or reusable box, often plastic, foam, aluminum, or folded paper, that restaurants pack takeout food in.",
+            "synonyms": [
+              "to-go box",
+              "to-go container",
+              "clamshell"
+            ],
+            "antonyms": [
+              "plate",
+              "dish"
+            ],
+            "examples": [
+              "Our kitchen cabinet is full of plastic takeout containers we never throw away.",
+              "The city banned foam takeout containers, so restaurants switched to paper."
+            ],
+            "historicalEvolution": "Takeout packaging spread in American cities in the twentieth century; the folded paper 'oyster pail' became the iconic Chinese-takeout carton."
+          },
+          {
+            "term": "to-go box",
+            "chinese": "打包盒（剩菜用）",
+            "ipa": "/təˈɡoʊ ˌbɑks/",
+            "originalMeaning": "A container a restaurant gives you to take uneaten food home; the everyday American term in sit-down restaurants.",
+            "synonyms": [
+              "to-go container",
+              "doggy bag",
+              "takeout container"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could we get a to-go box? I can't finish this pasta.",
+              "The server brought two to-go boxes without our even asking."
+            ],
+            "historicalEvolution": "Built on the American phrase 'to go'; it largely replaced the jokey 'doggy bag' in everyday restaurant talk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈteɪ nɚ",
-          "fastIpa": "kənˈteɪnɚ",
-          "notes": "重音在第二音节 -tain-，首音节弱读 /kən/，词尾弱读带卷舌 /nɚ/。"
+          "slowIpa": "/kən.ˈteɪ.nɚ/",
+          "fastIpa": "/kənˈteɪnɚ/",
+          "carefulSpeakerGuide": "kun-TAY-ner. Stress the middle syllable. The first syllable is a weak schwa, not 'con' with a full vowel. The 't' is a clear aspirated 't' because the syllable is stressed. End with an American 'r'.",
+          "fastSpeechFeatures": [
+            "First syllable reduces to /kən/ or even a syllabic /kn̩/.",
+            "Some Americans nasalize the 't' after 'n' in other words, but here the stressed 't' stays clear: /kənˈtʰeɪnɚ/."
+          ],
+          "intonationAndChunking": "Can I get a conTAINer↗ / for this? In compounds: TAKEout container, to-GO box.",
+          "keyDifference": "Put the stress on TAY, kun-TAY-ner, and weaken the first syllable."
         },
-        "usageNotes": "海报标音 [kənˈteɪnər] 方向对，本卡按美式把词尾写成卷舌的 kənˈteɪnɚ。打包盒口头常简称 box（a box of noodles），container 更偏带盖的盒。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "container",
+              "explanation": "Countable: 'a container', 'containers'. Patterns: 'a container of soup' (its contents), 'a soup container' (its purpose), 'a plastic container' (its material). Related verb 'contain' ('The container contains rice'). 'Box' is more casual for food; 'container' is more general."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a restaurant worker at a stainless-steel prep counter spooning fried rice into a hinged plastic takeout container, a row of filled containers waiting beside paper bags; bright kitchen light, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənˈteɪnɚ/"
       }
     },
     {
       "id": "19",
       "word": "plastic bag",
       "chinese": "塑料袋",
-      "ipa": "ˈplæstɪk ˌbæɡ",
+      "ipa": "/ˈplæstɪk ˈbæɡ/",
       "image": "vocab/delivering-food/19.webp",
       "analysis": {
-        "sense": "A thin bag made of plastic, used to carry groceries or other purchases.",
-        "definition": "A plastic bag is a lightweight bag made of thin plastic film, handed out at stores to carry purchases.",
-        "examples": [
-          "The groceries were packed in a plastic bag.",
-          "Do you need a plastic bag, or did you bring your own?"
-        ],
-        "forms": [
-          "plastic bags"
-        ],
-        "wordFamily": [
-          {
-            "word": "plastic",
-            "pos": "noun/adjective",
-            "chinese": "塑料；塑料的"
-          },
-          {
-            "word": "bag",
-            "pos": "noun",
-            "chinese": "袋子"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "plastic 来自希腊语 plastikos『可塑的』，20 世纪指可塑的合成材料；bag 是古诺尔斯语老词。plastic bag 是塑料袋普及后才有的透明组合说法。",
-        "mnemonic": "plastic（塑料）+ bag（袋子）：塑料做的袋子，一目了然。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Food Delivery Work showing the English word 'plastic bag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市和商店日常词；美国不少城市对塑料袋收费或禁用，结账常被问要不要袋子。"
-        },
+        "translation": "塑料袋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市结账固定问 Paper or plastic?（纸袋还是塑料袋）。",
+          "explanation": "Yes — 'plastic bag' is the everyday American term; the classic US checkout question is 'Paper or plastic?'",
           "evidence": [
-            "美国超市结账问 Paper or plastic?",
-            "英式同样用 plastic bag"
+            "Several US states and cities ban or charge for single-use plastic bags; the debate is called the 'plastic bag ban'.",
+            "Cashiers ask 'Do you need a bag?' and shoppers say 'I brought my own bags.'",
+            "British English uses the same term, though 'carrier bag' is also common there."
           ]
         },
+        "terms": [
+          {
+            "term": "plastic bag",
+            "chinese": "塑料袋",
+            "ipa": "/ˈplæstɪk ˈbæɡ/",
+            "originalMeaning": "A lightweight bag made of thin plastic film, given out by stores and restaurants for carrying purchases.",
+            "synonyms": [
+              "grocery bag",
+              "shopping bag",
+              "carrier bag"
+            ],
+            "antonyms": [
+              "paper bag",
+              "reusable bag"
+            ],
+            "examples": [
+              "The restaurant put both containers in a plastic bag and tied the handles.",
+              "We keep old plastic bags under the sink for the trash."
+            ],
+            "historicalEvolution": "'Plastic' comes from Greek 'plastikos' (fit for molding); as a noun for synthetic material it dates from the early twentieth century. 'Bag' is from Old Norse 'baggi'. Plastic shopping bags spread from the 1960s and became standard in American supermarkets in the 1980s."
+          },
+          {
+            "term": "plastic bag ban",
+            "chinese": "限塑令；塑料袋禁令",
+            "ipa": "/ˈplæstɪk ˈbæɡ ˌbæn/",
+            "originalMeaning": "A law that prohibits stores from giving out single-use plastic bags or requires a fee for them.",
+            "synonyms": [
+              "bag ban",
+              "bag fee"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Since the plastic bag ban, I keep reusable bags in my trunk.",
+              "The state passed a plastic bag ban, but paper bags still cost ten cents."
+            ],
+            "historicalEvolution": "Local bans began in the United States in the late 2000s, with San Francisco among the first in 2007; several states followed in the 2010s and 2020s."
+          },
+          {
+            "term": "paper or plastic",
+            "chinese": "要纸袋还是塑料袋",
+            "ipa": "/ˈpeɪpɚ ɚ ˈplæstɪk/",
+            "originalMeaning": "A classic American cashier's question asking whether a customer wants purchases bagged in paper or plastic bags.",
+            "synonyms": [
+              "Do you need a bag?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The cashier asked 'Paper or plastic?' and I said I had my own bag.",
+              "Kids today might not even recognize 'Paper or plastic?' because of the bag bans."
+            ],
+            "historicalEvolution": "Became a familiar phrase in American grocery stores in the 1980s, when plastic bags arrived alongside paper ones; it is now used jokingly for any trivial choice."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈplæs tɪk ˌbæɡ",
-          "fastIpa": "ˈplæstɪk ˌbæɡ",
-          "notes": "主重音在 plastic 首音节，bag 带次重音；plastic 第二音节弱读 /tɪk/。"
+          "slowIpa": "/ˈplæs.tɪk ˈbæɡ/",
+          "fastIpa": "/ˈplæstɪk ˈbæɡ/",
+          "carefulSpeakerGuide": "PLAS-tik BAG. Both words carry stress, the heavier on BAG. Both have the wide 'a' of 'cat'. 'Bag' ends in a voiced 'g'; keep the vowel long before it so it doesn't sound like 'back'.",
+          "fastSpeechFeatures": [
+            "The 'k' of 'plastic' is unreleased before 'b': /ˈplæstɪk̚ ˈbæɡ/.",
+            "Many Americans raise the vowel in 'bag' toward 'ay': /beɪɡ/, a common regional variant."
+          ],
+          "intonationAndChunking": "Do you want a PLAStic BAG↗? In 'paper or plastic', each choice gets a stress with a rise and fall: PAper↗ / or PLAStic↘?",
+          "keyDifference": "Make the 'g' in 'bag' voiced and the vowel longer, so 'bag' does not sound like 'back'."
         },
-        "usageNotes": "海报把词头写成 plastic-bag 带连字符，日常书写一般不带连字符写 plastic bag；海报标音 ['plæstɪk bæɡ] 方向对，本卡按词组重音写 ˈplæstɪk ˌbæɡ。"
+        "grammar": {
+          "structure": "Noun phrase (noun modifier + countable noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "plastic bag",
+              "explanation": "Countable: 'a plastic bag', 'plastic bags'. 'Plastic' is a noun used as a modifier to describe the material, so it never takes '-s' here. Patterns: 'a plastic bag of groceries', 'put it in a plastic bag'. 'Plastic' alone can mean the bag in context ('paper or plastic') or a credit card ('pay with plastic')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a delivery driver at a building entrance handing over a thin white plastic bag holding two takeout containers, the handles knotted at the top; overcast daylight, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈplæstɪk ˈbæɡ/"
       }
     }
   ]

@@ -13,1150 +13,2052 @@
       "id": "01",
       "word": "sponsor",
       "chinese": "担保人",
-      "ipa": "ˈspɑnsɚ",
+      "ipa": "/ˈspɑnsɚ/",
       "image": "vocab/visas/01.webp",
       "analysis": {
-        "sense": "A person or organization that supports someone, for example by paying or vouching for them.",
-        "definition": "A person or organization that takes responsibility for another person, such as an employer or family member who petitions for a visa, or a company that funds an event.",
-        "examples": [
-          "Her employer agreed to be her sponsor for the work visa.",
-          "The sponsor must show enough income to support the applicant."
-        ],
-        "forms": [
-          "sponsors"
-        ],
-        "wordFamily": [
-          {
-            "word": "sponsor",
-            "pos": "verb",
-            "chinese": "赞助；担保"
-          },
-          {
-            "word": "sponsorship",
-            "pos": "noun",
-            "chinese": "赞助；担保关系"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 spondere（郑重承诺），sponsor 本义是『作保的人』，后来也指赞助商。",
-        "mnemonic": "sponsor 是『站出来作保的人』：签证里是担保人，比赛里是赞助商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'sponsor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "移民和商务都用；visa sponsor 指为申请人作保的雇主或亲属。"
-        },
+        "translation": "担保人；资助方",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国移民流程里 sponsor 是为亲属或雇员递交申请的人。",
+          "explanation": "Yes — 'sponsor' is the standard American word for the employer or relative who files for and backs someone's visa or green card, as well as for a company that funds an event.",
           "evidence": [
-            "美国亲属移民要 sponsor 填经济担保表",
-            "employer sponsor 是工作签证的固定说法"
+            "US immigration language is built on it: employers 'sponsor' H-1B workers, and family members 'sponsor' relatives for green cards.",
+            "Job postings commonly state 'unable to sponsor visas' or 'visa sponsorship available'.",
+            "The same word covers corporate sponsors of sports teams, podcasts, and charity runs.",
+            "Used identically in British English; not regionally marked."
           ]
         },
+        "terms": [
+          {
+            "term": "sponsor",
+            "chinese": "担保人；赞助者",
+            "ipa": "/ˈspɑnsɚ/",
+            "originalMeaning": "A person or organization that formally takes responsibility for someone, such as an employer or relative who petitions for and supports a visa applicant; also one who funds an event. Neutral, official register.",
+            "synonyms": [
+              "guarantor",
+              "backer",
+              "petitioner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her uncle in Chicago agreed to be her sponsor for the family visa.",
+              "The local credit union is the main sponsor of this year's 5K run."
+            ],
+            "historicalEvolution": "From Latin 'sponsor' (one who makes a solemn promise, a surety), from 'spondere' (to pledge). It entered English in the 1600s for a godparent who answers for a child at baptism; the sense of a backer or funder spread in the 1900s, including radio advertisers and later immigration petitioners."
+          },
+          {
+            "term": "visa sponsorship",
+            "chinese": "签证担保",
+            "ipa": "/ˈvizə ˈspɑnsɚˌʃɪp/",
+            "originalMeaning": "An employer's agreement to file the paperwork and pay the costs needed for a foreign worker to get a work visa.",
+            "synonyms": [
+              "work visa support",
+              "employer sponsorship"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The listing says the company does not offer visa sponsorship, so I skipped it.",
+              "He only applied to firms that provide visa sponsorship for recent graduates."
+            ],
+            "historicalEvolution": "Built from 'sponsorship', recorded from the late 1800s, plus 'visa'; the compound became a fixed phrase in US hiring language as employer-backed work visas such as the H-1B grew from the 1990s on."
+          },
+          {
+            "term": "sponsor someone for a visa",
+            "chinese": "为某人担保签证",
+            "ipa": "/ˈspɑnsɚ ˈsʌmˌwʌn fɚ ə ˈvizə/",
+            "originalMeaning": "To act officially as the person or company that petitions for someone's visa and takes on legal or financial responsibility for them.",
+            "synonyms": [
+              "petition for",
+              "vouch for",
+              "back"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My company is willing to sponsor me for a visa if I accept the transfer.",
+              "You need to earn a certain income to sponsor your parents for a visa."
+            ],
+            "historicalEvolution": "A modern verb pattern: 'sponsor' has been used as a verb since the late 1800s, and the 'for a visa' frame became routine with 20th-century immigration systems."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈspɑn sɚ",
-          "fastIpa": "ˈspɑnsɚ",
-          "notes": "两音节，重音在首音节 ˈspɑn；o 读 /ɑ/，词尾 -sor 弱读儿化 /sɚ/。"
+          "slowIpa": "/ˈspɑn.sɚ/",
+          "fastIpa": "/ˈspɑnsɚ/",
+          "carefulSpeakerGuide": "Two syllables: SPON-ser, stress on the first. Start with a tight 'sp' cluster with no vowel slipped in before or between them. The first vowel is the open 'ah' of 'father'; the second syllable is a weak r-colored 'er'.",
+          "fastSpeechFeatures": [
+            "The p after s is unaspirated, so it sounds close to 'sbon-ser'.",
+            "The final syllable is a single r-colored schwa /ɚ/, never a full 'saw'."
+          ],
+          "intonationAndChunking": "In 'find a SPONsor' and 'visa SPONsorship', stress stays on SPON; in 'the company will SPONsor you', the verb takes the main beat before the pronoun.",
+          "keyDifference": "Do not insert a vowel before s ('e-sponsor') or between s and p; keep 'sp' as one tight cluster and end with a clear r."
         },
-        "usageNotes": "海报标音 ['spa:nser] 元音带长音符号、词尾标错，本卡订正为 ˈspɑnsɚ。sponsor 在签证语境是担保人，在体育赛事里是赞助商，靠场景区分。"
+        "grammar": {
+          "structure": "Countable noun; also a transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sponsor",
+              "explanation": "Plural 'sponsors'; takes articles ('a sponsor', 'the main sponsor'). Common patterns: 'sponsor for someone', 'act as a sponsor'. Word family: sponsorship (uncountable noun), sponsored (adjective, as in 'sponsored content')."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "sponsor",
+              "explanation": "Regular: sponsors, sponsored, sponsoring. Takes a direct object: 'sponsor an employee', 'sponsor someone for a green card', 'sponsor an event'. Do not say 'sponsor to someone'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged HR manager in a bright office slides a thick folder of visa petition paperwork across a desk to a young foreign engineer, both seated and smiling, medium shot, soft daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspɑnsɚ/"
       }
     },
     {
       "id": "02",
       "word": "proof",
       "chinese": "证明",
-      "ipa": "pruf",
+      "ipa": "/pruf/",
       "image": "vocab/visas/02.webp",
       "analysis": {
-        "sense": "Evidence that shows something is true.",
-        "definition": "Information or documents that show a fact is true, such as proof of income, proof of address, or proof of enrollment required with an application.",
-        "examples": [
-          "Bring proof of income to the interview.",
-          "The officer asked for proof that she would return home."
-        ],
-        "forms": [
-          "proofs"
-        ],
-        "wordFamily": [
-          {
-            "word": "prove",
-            "pos": "verb",
-            "chinese": "证明；证实"
-          },
-          {
-            "word": "proven",
-            "pos": "adjective",
-            "chinese": "已被证实的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "evidence"
-        ],
-        "history": "源自拉丁语 probare（检验、证明），经法语进入英语，本义是『检验的结果』。",
-        "mnemonic": "proof 和 prove 同根：能把事情证实的东西，就是 proof 证明。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'proof' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "行政和日常都用；proof of income、proof of address 是申请材料的固定说法。"
-        },
+        "translation": "证明；证据",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国签证和贷款申请都要 proof of income。",
+          "explanation": "Yes — 'proof' is the everyday American word for the documents an office asks for, as in 'proof of income' or 'proof of address'.",
           "evidence": [
-            "美国签证面谈带 proof of ties",
-            "proof of address 是办事材料固定词"
+            "US government and bank forms routinely list 'proof of residency', 'proof of income', and 'proof of identity'.",
+            "Consulate checklists ask for 'proof of ties' or 'proof of funds' to show you will return home.",
+            "'Proof' is the plain word; 'evidence' sounds more legal or scientific.",
+            "Same meaning in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "proof",
+            "chinese": "证明；证据",
+            "ipa": "/pruf/",
+            "originalMeaning": "Documents or facts that establish that something is true, such as papers showing your income, address, or identity. Usually uncountable in this sense.",
+            "synonyms": [
+              "evidence",
+              "documentation",
+              "verification"
+            ],
+            "antonyms": [
+              "disproof"
+            ],
+            "examples": [
+              "The bank wouldn't open the account until I showed proof of address.",
+              "Do you have any proof that you paid the bill on time?"
+            ],
+            "historicalEvolution": "From Old French 'prueve', from Late Latin 'proba' (a test, proof), from 'probare' (to test, prove). It entered Middle English around 1200; the sense of a document serving as evidence developed alongside the idea of proving a claim."
+          },
+          {
+            "term": "proof of funds",
+            "chinese": "资金证明",
+            "ipa": "/ˈpruf əv ˈfʌndz/",
+            "originalMeaning": "Bank statements or similar records showing you have enough money to cover a trip, study, or purchase.",
+            "synonyms": [
+              "bank statement",
+              "financial evidence"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The student visa checklist asks for proof of funds covering one full year of tuition.",
+              "Our real estate agent needed proof of funds before she would submit our offer."
+            ],
+            "historicalEvolution": "A 20th-century administrative phrase combining 'proof' and 'funds'; it is now standard in visa, real estate, and banking paperwork."
+          },
+          {
+            "term": "proof of address",
+            "chinese": "住址证明",
+            "ipa": "/ˈpruf əv ˈædrɛs/",
+            "originalMeaning": "A document, such as a utility bill or lease, that shows where you live.",
+            "synonyms": [
+              "proof of residency",
+              "address verification"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bring a utility bill as proof of address when you renew your driver's license.",
+              "My lease worked as proof of address for the library card."
+            ],
+            "historicalEvolution": "A modern bureaucratic phrase from the late 20th century; many Americans use 'proof of residency' for the same idea on DMV and school forms."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pruf",
-          "fastIpa": "pruf",
-          "notes": "单音节，oo 读长音 /u/，词尾 f 是清音；不要读成 prove 的 /v/ 结尾。"
+          "slowIpa": "/pruf/",
+          "fastIpa": "/pruf/",
+          "carefulSpeakerGuide": "One syllable: PROOF. Use the long 'oo' of 'food', and end with a clear voiceless f made with upper teeth on lower lip.",
+          "fastSpeechFeatures": [
+            "In 'proof of income' the f links straight into 'of', which reduces to a weak 'uv': 'PROO-fuv-IN-come'.",
+            "The p is aspirated, with a small puff of air before the r."
+          ],
+          "intonationAndChunking": "In 'proof of inCOME' or 'proof of ADdress', the last noun carries the main stress; 'of' is weak: /ˈpruf əv/.",
+          "keyDifference": "End with a real f; Chinese speakers sometimes drop it or add a vowel ('proo-fu')."
         },
-        "usageNotes": "海报标音 [pru:f] 方向对，本卡按美式去掉长音符号写 pruf。proof 是能定案的证明，evidence 是证据材料；签证材料里 proof of ... 是固定搭配。"
+        "grammar": {
+          "structure": "Uncountable noun (in the sense of evidence)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "proof",
+              "explanation": "In the evidence sense it takes no 'a' and no plural: 'proof of income', 'some proof', 'no proof'. Usually followed by 'of' + noun or 'that' + clause. The plural 'proofs' means printer's proofs or mathematical proofs. Verb: prove (proved, proven)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a bank service desk, a young woman hands a folded utility bill and a lease to a clerk who checks it against a computer screen, medium shot from the side, warm indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pruf/"
       }
     },
     {
       "id": "03",
       "word": "visa",
       "chinese": "签证",
-      "ipa": "ˈvizə",
+      "ipa": "/ˈvizə/",
       "image": "vocab/visas/03.webp",
       "analysis": {
-        "sense": "An official mark or document that allows a person to enter a foreign country.",
-        "definition": "Official permission, usually a sticker in a passport or an electronic record, that allows a person to travel to and request entry into another country for a stated purpose and period.",
-        "examples": [
-          "She applied for a student visa.",
-          "His visa expires in June."
-        ],
-        "forms": [
-          "visas"
-        ],
-        "wordFamily": [
-          {
-            "word": "visa-free",
-            "pos": "adjective",
-            "chinese": "免签的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 videre（看）的过去分词 visa，本义是『已查验』：文件被官员看过盖章，就是签证。",
-        "mnemonic": "visa 本义『已查验』：护照上被查验盖章的那页，就是签证。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'visa' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "旅行和移民通用词；tourist visa、student visa、work visa 按目的分类。"
-        },
+        "translation": "签证",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国签证由国务院签发，入境停留期由海关决定。",
+          "explanation": "Yes — 'visa' is the only standard word in American English for official permission to enter a foreign country.",
           "evidence": [
-            "美国 B1/B2 是商务旅游 visa",
-            "visa interview 是面签的固定说法"
+            "The US State Department, consulates, and news coverage use 'visa' throughout: 'student visa', 'work visa', 'H-1B visa'.",
+            "Travelers commonly ask, 'Do I need a visa for Japan?'",
+            "Identical in British English; there is no regional alternative."
           ]
         },
+        "terms": [
+          {
+            "term": "visa",
+            "chinese": "签证",
+            "ipa": "/ˈvizə/",
+            "originalMeaning": "Official permission from a country, usually a sticker in a passport or an electronic record, allowing a foreigner to enter, stay, or work there for a stated purpose and period.",
+            "synonyms": [
+              "entry permit",
+              "travel authorization"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She finally got her student visa two weeks before classes started.",
+              "Americans don't need a visa for short trips to Mexico."
+            ],
+            "historicalEvolution": "From French 'visa', from Latin 'charta visa' (paper that has been seen), past participle of 'videre' (to see). It entered English in the 1830s for an endorsement stamped on a passport showing it had been examined."
+          },
+          {
+            "term": "apply for a visa",
+            "chinese": "申请签证",
+            "ipa": "/əˈplaɪ fɚ ə ˈvizə/",
+            "originalMeaning": "To submit the forms, fees, and documents needed to ask a country for a visa.",
+            "synonyms": [
+              "file for a visa",
+              "request a visa"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You should apply for a visa at least three months before your trip.",
+              "He applied for a visa online and booked his interview the same day."
+            ],
+            "historicalEvolution": "A regular verb-noun collocation in use since visas became routine in the early 20th century."
+          },
+          {
+            "term": "overstay a visa",
+            "chinese": "签证逾期滞留",
+            "ipa": "/ˌoʊvɚˈsteɪ ə ˈvizə/",
+            "originalMeaning": "To remain in a country after your visa's permitted stay has ended, which can lead to fines or bans.",
+            "synonyms": [
+              "overstay",
+              "stay past your visa"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you overstay your visa, you could be barred from coming back for years.",
+              "The article says most undocumented immigrants in the US overstayed a visa rather than crossing a border."
+            ],
+            "historicalEvolution": "'Overstay' dates from the 1600s in the sense of staying too long; its use with 'visa' became common in 20th-century immigration language, and 'visa overstay' is now a standard noun phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvi zə",
-          "fastIpa": "ˈvizə",
-          "notes": "两音节，重音在首音节 ˈvi；s 读浊音 /z/，词尾 a 弱读 /ə/。"
+          "slowIpa": "/ˈvi.zə/",
+          "fastIpa": "/ˈvizə/",
+          "carefulSpeakerGuide": "Two syllables: VEE-zuh, stress on the first. Start with a voiced v, lower lip touching upper teeth, not a w. The middle sound is a buzzing z, not s.",
+          "fastSpeechFeatures": [
+            "The final vowel is a weak schwa /ə/, not 'ah'.",
+            "In 'a visa application' the schwa links smoothly into the next vowel."
+          ],
+          "intonationAndChunking": "In 'STUdent visa' and 'WORK visa', the type word usually takes the main stress; in 'a VIsa', VI is stressed.",
+          "keyDifference": "Use v and z, both voiced: 'VEE-zuh', not 'wee-sa'."
         },
-        "usageNotes": "海报标音 ['vi:za] 词尾元音标错，本卡订正为 ˈvizə。⚠️ visa 是入境许可贴纸，有效期和每次停留时长是两回事，入境时海关给的停留期才算数。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "visa",
+              "explanation": "Plural 'visas'. Often modified by a type noun: 'tourist visa', 'student visa', 'work visa'. Prepositions: 'a visa for China', 'a visa to enter', 'on a visa' (I'm here on a student visa). Verbs: apply for, get, issue, grant, renew, extend, deny."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a traveler's hands holding an open passport with a colorful visa sticker on one page, at an airport counter, soft overhead light, shallow depth of field so the sticker's printing is blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvizə/"
       }
     },
     {
       "id": "04",
       "word": "passport",
       "chinese": "护照",
-      "ipa": "ˈpæˌspɔrt",
+      "ipa": "/ˈpæspɔrt/",
       "image": "vocab/visas/04.webp",
       "analysis": {
-        "sense": "The official booklet that proves your identity and nationality when you travel abroad.",
-        "definition": "A passport is a government-issued travel document with your photo and personal details, required for international flights and checked at check-in and border control.",
-        "examples": [
-          "The agent asked for my passport and boarding pass.",
-          "Make sure your passport is valid for at least six months."
-        ],
-        "forms": [
-          "passports"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 pass（通过）+ port（港口）构成：中世纪出入港口、关口需要官方许可文书，pass the port 的凭证后来演变成现代护照。",
-        "mnemonic": "pass（通过）+ port（口岸）：能让你通过口岸的那本小册子就是护照。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'passport' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "出境旅行必备词；美国国内航班不用护照，用驾照等带照片的 ID 即可。"
-        },
+        "translation": "护照",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国国务院签发 U.S. passport，机场查验说法一致。",
+          "explanation": "Yes — 'passport' is the universal American word for the government booklet used for international travel.",
           "evidence": [
-            "美国机场国际柜台查验 passport",
-            "TSA 接受 passport 作为身份证件"
+            "The State Department issues 'US passports' and also a wallet-size 'passport card'.",
+            "Everyday phrases: 'renew my passport', 'passport photo', 'my passport expires in May'.",
+            "Same word and meaning in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "passport",
+            "chinese": "护照",
+            "ipa": "/ˈpæsˌpɔrt/",
+            "originalMeaning": "An official booklet issued by a government that shows a person's identity and citizenship and lets them travel abroad and return home.",
+            "synonyms": [
+              "travel document"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I almost missed my flight because I left my passport in the hotel safe.",
+              "Kids need their own passports, even if they're babies."
+            ],
+            "historicalEvolution": "From French 'passeport', literally 'pass the port' (permission to leave or enter a harbor or gate). It entered English around 1500 for a document granting safe passage; the modern standardized passport booklet dates from the early 20th century."
+          },
+          {
+            "term": "renew a passport",
+            "chinese": "更新护照；换发护照",
+            "ipa": "/rɪˈnu ə ˈpæsˌpɔrt/",
+            "originalMeaning": "To apply for a new passport to replace one that has expired or will soon expire.",
+            "synonyms": [
+              "replace a passport"
+            ],
+            "antonyms": [
+              "let a passport expire"
+            ],
+            "examples": [
+              "You can renew a passport by mail if your old one isn't damaged.",
+              "I need to renew my passport before our trip to Italy in June."
+            ],
+            "historicalEvolution": "'Renew' has meant making something valid again since the 1500s; the pairing with 'passport' became routine once passports carried fixed expiration dates in the 20th century."
+          },
+          {
+            "term": "passport photo",
+            "chinese": "护照照片",
+            "ipa": "/ˈpæsˌpɔrt ˈfoʊˌtoʊ/",
+            "originalMeaning": "A small, standardized headshot meeting official size and background rules, required for a passport or visa application.",
+            "synonyms": [
+              "ID photo",
+              "headshot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can get a passport photo taken at most drugstores for about fifteen dollars.",
+              "My passport photo makes me look like I haven't slept in a week."
+            ],
+            "historicalEvolution": "Photos became required in passports after World War I, and 'passport photo' has been a common compound since then."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpæ ˌspɔrt",
-          "fastIpa": "ˈpæˌspɔrt",
-          "notes": "主重音在第一音节、次重音在 port：ˈpæˌspɔrt；第一音节元音 /æ/，port 带儿化 /ɔr/。"
+          "slowIpa": "/ˈpæs.pɔrt/",
+          "fastIpa": "/ˈpæspɔrt/",
+          "carefulSpeakerGuide": "Two syllables: PASS-port, stress on the first. The first vowel is the open American 'a' of 'cat'; the second syllable has 'or' with a clear American r.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottalized: 'PASS-por(t)'.",
+            "In 'passport photo' the t of passport is held and released into the p of photo."
+          ],
+          "intonationAndChunking": "Compound stress: PASSport. In 'passport PHOto' and 'passport conTROL', the second word carries the main stress.",
+          "keyDifference": "Use the American æ in the first syllable (like 'cat'), and pronounce the r in '-port'."
         },
-        "usageNotes": "海报标音 ['pæspo:rt] 元音带长音符号，本卡订正为 ˈpæˌspɔrt。⚠️ 签证贴在护照上，护照有效期不足六个月时很多国家不让入境，申请签证前先查护照到期日。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "passport",
+              "explanation": "Plural 'passports'. Usually with a possessive: 'my passport', 'your passport'. Common verbs: apply for, renew, show, scan, stamp. Prepositions: 'a passport from Canada', 'traveling on a US passport'. Figurative use: 'a passport to success'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a border officer in a glass booth at an airport checks a traveler's open passport while the traveler waits at the counter, medium shot, cool fluorescent lighting, the passport's pages blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpæspɔrt/"
       }
     },
     {
       "id": "05",
       "word": "consulate",
       "chinese": "领事馆",
-      "ipa": "ˈkɑnsələt",
+      "ipa": "/ˈkɑnsələt/",
       "image": "vocab/visas/05.webp",
       "analysis": {
-        "sense": "The office of a country's officials in a foreign city, handling visas and citizens' needs.",
-        "definition": "A government office in a foreign city that issues visas and helps its own citizens abroad; it is smaller than an embassy and there can be several in one country.",
-        "examples": [
-          "She renewed her passport at the consulate.",
-          "The consulate is closed on local holidays."
-        ],
-        "forms": [
-          "consulates"
-        ],
-        "wordFamily": [
-          {
-            "word": "consul",
-            "pos": "noun",
-            "chinese": "领事"
-          },
-          {
-            "word": "consular",
-            "pos": "adjective",
-            "chinese": "领事的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "embassy"
-        ],
-        "history": "源自拉丁语 consul（执政官、领事），consulate 就是领事办公的地方。",
-        "mnemonic": "consul（领事）加 -ate（机构）：领事办公处就是 consulate 领事馆。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'consulate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "外交和行政用语；consulate general 指总领事馆，consular services 指领事服务。"
-        },
+        "translation": "领事馆",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国在各国大城市设 consulate 办签证业务。",
+          "explanation": "Yes — 'consulate' is the standard American word for a country's government office in a foreign city that handles visas and citizens' needs.",
           "evidence": [
-            "美国驻外 consulate 负责 visa interview",
-            "consulate general 是总领事馆的固定说法"
+            "Americans speak of 'the Chinese consulate in San Francisco' or 'the US Consulate General in Shanghai'.",
+            "Visa instructions say where to apply: 'your nearest consulate'.",
+            "Same term in British English; 'consulate general' is the formal title of larger posts."
           ]
         },
+        "terms": [
+          {
+            "term": "consulate",
+            "chinese": "领事馆",
+            "ipa": "/ˈkɑnsələt/",
+            "originalMeaning": "An official office of a country's government in a foreign city, headed by a consul, that issues visas and helps its own citizens there. Usually smaller than an embassy and not limited to the capital.",
+            "synonyms": [
+              "consular office",
+              "consulate general"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I had to drive to the consulate in Houston to pick up my visa.",
+              "When she lost her passport in Milan, the US consulate issued her an emergency one."
+            ],
+            "historicalEvolution": "From Latin 'consulatus', the office of a Roman consul. In English it first meant that Roman office; from the 1700s it came to mean the residence or office of a consul representing a country abroad."
+          },
+          {
+            "term": "consulate general",
+            "chinese": "总领事馆",
+            "ipa": "/ˈkɑnsələt ˈdʒɛnərəl/",
+            "originalMeaning": "A larger consulate headed by a consul general, often serving several states or provinces.",
+            "synonyms": [
+              "consulate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The Consulate General in Chicago covers applicants from ten Midwestern states.",
+              "The consulate general is closed on both countries' national holidays."
+            ],
+            "historicalEvolution": "Follows the French word order 'consulat général', with the adjective after the noun, as in 'attorney general'; it is a formal diplomatic title."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑn sə lət",
-          "fastIpa": "ˈkɑnsələt",
-          "notes": "三音节，重音在首音节 ˈkɑn；后两音节弱读，词尾 -ate 读 /ət/ 不读 /eɪt/。"
+          "slowIpa": "/ˈkɑn.sə.lət/",
+          "fastIpa": "/ˈkɑnsələt/",
+          "carefulSpeakerGuide": "Three syllables: KON-suh-lit, stress on the first. The first vowel is open 'ah'; the last two are weak schwas. The l is a clear l, not an r or n.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased or glottal: 'KON-suh-li(t)'.",
+            "The middle and final vowels both reduce to schwa; do not say 'con-su-LATE'."
+          ],
+          "intonationAndChunking": "In 'the Chinese CONsulate' or 'at the conSUlate', stress the first syllable of consulate: the CHInese CONsulate.",
+          "keyDifference": "End with a weak 'lit', not 'late'; the stress is on the first syllable only."
         },
-        "usageNotes": "海报标音 ['ka:nsəlat] 元音和词尾都标错，本卡订正为 ˈkɑnsələt。consulate 办签证和公民事务，一国可有多个；embassy 是使馆，通常一国一个、在首都。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "consulate",
+              "explanation": "Plural 'consulates'. Usually with 'the' and a nationality or place: 'the Mexican consulate', 'the consulate in Los Angeles'. Prepositions: 'at the consulate', 'apply through the consulate'. Related: consul (the official), consular (adjective: 'consular services')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a line of applicants holding document folders waits on the sidewalk outside a stately stone government building with a flag over the entrance on a city street, wide shot, morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑnsələt/"
       }
     },
     {
       "id": "06",
       "word": "application",
       "chinese": "申请",
-      "ipa": "ˌæplɪˈkeɪʃən",
+      "ipa": "/ˌæpləˈkeɪʃn̩/",
       "image": "vocab/visas/06.webp",
       "analysis": {
-        "sense": "A formal request for a visa or other official permission, usually made on a form.",
-        "definition": "A formal written request submitted to an authority, such as a visa application with its form and supporting documents; also used for jobs, school admission, or loans.",
-        "examples": [
-          "Submit your visa application before the interview.",
-          "The application asks for your travel history."
-        ],
-        "forms": [
-          "applications"
-        ],
-        "wordFamily": [
-          {
-            "word": "apply",
-            "pos": "verb",
-            "chinese": "申请；应用"
-          },
-          {
-            "word": "applicant",
-            "pos": "noun",
-            "chinese": "申请人"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 apply，来自拉丁语 applicare（贴上去、附上），ad- 向 + plicare 折叠；把请求『贴』到机构面前，就是申请。",
-        "mnemonic": "把请求贴到机构面前，就是 application 申请。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'application' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "行政通用词；visa application、application form、application fee 是固定搭配。"
-        },
+        "translation": "申请；申请书",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国签证申请要交 online application，求职、大学申请也交 application。",
+          "explanation": "Yes — 'application' is the standard American word for a formal request on a form, for a visa, a job, a school, or a loan.",
           "evidence": [
-            "美国签证申请表 DS-160 是 online application",
-            "application fee 是美国办事的固定说法"
+            "The US uses 'visa application', 'job application', 'college application', and 'loan application' everywhere.",
+            "Online forms say 'Submit your application' or 'Your application is being processed'.",
+            "In tech contexts 'application' also means software (usually shortened to 'app'), so context decides.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "application",
+            "chinese": "申请；申请表",
+            "ipa": "/ˌæpləˈkeɪʃən/",
+            "originalMeaning": "A formal written request to an authority or organization for something such as a visa, job, or school place, usually made on a form with supporting documents.",
+            "synonyms": [
+              "request",
+              "petition",
+              "submission"
+            ],
+            "antonyms": [
+              "withdrawal"
+            ],
+            "examples": [
+              "My visa application was approved after just one week.",
+              "She sent out twenty job applications before she got an interview."
+            ],
+            "historicalEvolution": "From Latin 'applicatio' (a joining to), from 'applicare' (to attach). It entered English in the 1400s; the sense of a formal request developed in the 1700s from 'applying to' someone for help."
+          },
+          {
+            "term": "submit an application",
+            "chinese": "提交申请",
+            "ipa": "/səbˈmɪt ən ˌæpləˈkeɪʃən/",
+            "originalMeaning": "To officially hand in or send a completed application.",
+            "synonyms": [
+              "file an application",
+              "send in an application",
+              "apply"
+            ],
+            "antonyms": [
+              "withdraw an application"
+            ],
+            "examples": [
+              "You must submit your application at least 90 days before your current visa expires.",
+              "I submitted my application online, but I still have to mail the original documents."
+            ],
+            "historicalEvolution": "'Submit' in the sense of formally presenting something for consideration dates from the 1500s; this collocation is standard in modern administrative English."
+          },
+          {
+            "term": "application fee",
+            "chinese": "申请费",
+            "ipa": "/ˌæpləˈkeɪʃən ˈfi/",
+            "originalMeaning": "The non-refundable charge you pay to have an application processed.",
+            "synonyms": [
+              "processing fee",
+              "filing fee"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The visa application fee is non-refundable, even if you are denied.",
+              "Some colleges waive the application fee for low-income students."
+            ],
+            "historicalEvolution": "A 20th-century compound from administrative and academic use, now standard on government and university websites."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæ plɪ ˈkeɪ ʃən",
-          "fastIpa": "ˌæplɪˈkeɪʃən",
-          "notes": "四音节，主重音在第三音节 ˈkeɪ，词首有次重音；第二音节读 /plɪ/ 不是 r。"
+          "slowIpa": "/ˌæ.plə.ˈkeɪ.ʃən/",
+          "fastIpa": "/ˌæpləˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: ap-luh-KAY-shun, main stress on KAY, lighter stress on AP. The first vowel is the American 'a' of 'cat'; the second is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The final '-tion' becomes a syllabic n: /ʃn̩/, like 'shn'.",
+            "The second syllable reduces to a quick 'pluh'."
+          ],
+          "intonationAndChunking": "In 'visa appliCAtion' the main stress falls on CA. In the compound 'appliCAtion fee' the first word carries the compound stress, so 'fee' is lower.",
+          "keyDifference": "Put the main stress on '-ca-' (KAY), not on the first syllable."
         },
-        "usageNotes": "海报标音 [,æplı'keıʃn] 方向接近，本卡按美式写 ˌæplɪˈkeɪʃən，词尾 -tion 展开读 /ʃən/。application 是申请表和申请材料；申请人是 applicant，动词是 apply for。"
+        "grammar": {
+          "structure": "Countable noun (formal request); uncountable in the sense of applying a substance",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "application",
+              "explanation": "Plural 'applications'. Patterns: 'an application for a visa', 'an application to Harvard', 'an application to do something'. Verbs: fill out (American; British 'fill in'), submit, process, approve, reject. Verb: apply for / apply to; person: applicant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man at a kitchen table at night carefully fills out a printed application form, surrounded by a passport, photos, and a laptop, close-medium shot, warm lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text; the form's printing is blurred.",
+        "naturalSpeechIpa": "/ˌæpləˈkeɪʃn̩/"
       }
     },
     {
       "id": "07",
       "word": "embassy",
       "chinese": "大使馆",
-      "ipa": "ˈɛmbəsi",
+      "ipa": "/ˈɛmbəsi/",
       "image": "vocab/visas/07.webp",
       "analysis": {
-        "sense": "The official office of a country's ambassador in a foreign capital.",
-        "definition": "The headquarters of a country's diplomatic mission in another country's capital, headed by an ambassador; it handles relations between the two governments.",
-        "examples": [
-          "The embassy issued a travel warning.",
-          "Protesters gathered outside the embassy."
-        ],
-        "forms": [
-          "embassies"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "consulate"
-        ],
-        "history": "经法语 ambassade 进入英语，与 ambassador（大使）同源，本义是『大使的使命和驻地』。",
-        "mnemonic": "embassy 是大使驻地：一个国家在外国首都的官方代表处。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'embassy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "外交用语；U.S. Embassy 指美国大使馆，embassy staff 指使馆工作人员。"
-        },
+        "translation": "大使馆",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国大使馆通常只设在各国首都，签证业务多在领事馆办。",
+          "explanation": "Yes — 'embassy' is the standard American word for a country's main diplomatic mission in another country's capital.",
           "evidence": [
-            "U.S. Embassy 发布旅行警告",
-            "embassy 和 consulate 分工不同"
+            "News and government sites refer to 'the US Embassy in Beijing' or 'the French Embassy in Washington'.",
+            "Americans often use 'embassy' loosely for any consular office, though officially consulates are separate.",
+            "Same term in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "embassy",
+            "chinese": "大使馆",
+            "ipa": "/ˈɛmbəsi/",
+            "originalMeaning": "The official headquarters of a country's diplomatic mission in another country's capital, headed by an ambassador, which handles relations between the two governments and often consular services.",
+            "synonyms": [
+              "diplomatic mission",
+              "chancery"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The embassy closed for two days because of the protests outside.",
+              "If you're arrested abroad, ask to contact your country's embassy right away."
+            ],
+            "historicalEvolution": "From Old French 'ambassee', from Medieval Latin 'ambactia' (mission, service), ultimately of Celtic or Germanic origin. In English from the 1500s it meant the mission or duty of an ambassador; the sense of the building dates from the 1800s."
+          },
+          {
+            "term": "ambassador",
+            "chinese": "大使",
+            "ipa": "/æmˈbæsədɚ/",
+            "originalMeaning": "The highest-ranking diplomat sent by one country to represent it in another, who heads the embassy.",
+            "synonyms": [
+              "envoy",
+              "diplomat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new ambassador presented her credentials to the president on Monday.",
+              "He served as ambassador to Japan for four years."
+            ],
+            "historicalEvolution": "From Old French 'ambassadeur', from the same root as 'embassy'; it entered English in the 1300s. The figurative 'brand ambassador' is a late 20th-century marketing use."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛm bə si",
-          "fastIpa": "ˈɛmbəsi",
-          "notes": "三音节，重音在首音节 ˈɛm；ss 读 /s/，词尾 -y 弱读 /si/。"
+          "slowIpa": "/ˈɛm.bə.si/",
+          "fastIpa": "/ˈɛmbəsi/",
+          "carefulSpeakerGuide": "Three syllables: EM-buh-see, stress on the first. The middle vowel is a quick schwa. Note that embassy and ambassador are stressed differently: EM-bassy but am-BASS-a-dor.",
+          "fastSpeechFeatures": [
+            "The m and b join smoothly with the lips closed: 'EMbuh-see'.",
+            "The middle syllable is very short, almost 'EM-b'see'."
+          ],
+          "intonationAndChunking": "In 'the US EMbassy' or 'the Chinese EMbassy', stress the first syllable of embassy, with the nationality also prominent.",
+          "keyDifference": "Stress the first syllable, EM, and keep the middle vowel weak; do not say 'em-BAS-sy'."
         },
-        "usageNotes": "海报标音 ['embesi] 第二音节元音标错，本卡订正为 ˈɛmbəsi。embassy 在首都、一国一个；consulate 在各大城市办签证和公民事务，别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "embassy",
+              "explanation": "Plural 'embassies' (y becomes ies). Usually 'the' + nationality: 'the Canadian embassy'. Prepositions: 'at the embassy', 'the embassy in Tokyo'. Related: ambassador, ambassadorial."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a modern embassy compound behind tall security fencing in a capital city, a national flag flying above the entrance and a guard at the gate, wide shot, clear afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛmbəsi/"
       }
     },
     {
       "id": "08",
       "word": "interview",
       "chinese": "面试",
-      "ipa": "ˈɪntɚˌvju",
+      "ipa": "/ˈɪnɚvju/",
       "image": "vocab/visas/08.webp",
       "analysis": {
-        "sense": "A formal meeting where an officer or employer asks a person questions to decide on a visa or a job.",
-        "definition": "A formal meeting in which an official asks an applicant questions, for example a visa officer deciding whether to grant a visa, or an employer deciding whether to hire a candidate.",
-        "examples": [
-          "Her visa interview is scheduled for next Tuesday.",
-          "The interview lasted only three minutes."
-        ],
-        "forms": [
-          "interviews"
-        ],
-        "wordFamily": [
-          {
-            "word": "interviewer",
-            "pos": "noun",
-            "chinese": "面试官"
-          },
-          {
-            "word": "interviewee",
-            "pos": "noun",
-            "chinese": "受访者；应聘者"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 entrevue（会面），来自 s'entrevoir（互相看见），entre- 之间 + voir 看；两个人面对面『互看』，就是面试、采访。",
-        "mnemonic": "inter（之间）+ view（看）：面对面互看，就是 interview 面试。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'interview' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "行政和求职通用词；visa interview（面签）、job interview 都是固定搭配。"
-        },
+        "translation": "面谈；面试",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国求职流程 phone screen 后就是 interview。",
+          "explanation": "Yes — Americans say 'visa interview' for the meeting with a consular officer, and 'job interview' for hiring.",
           "evidence": [
-            "美国签证流程有 visa interview 环节",
-            "mock interview 是面签和求职练习的说法"
+            "US consulates schedule 'visa interviews' and list documents to bring 'to your interview'.",
+            "The word also covers job interviews and media interviews, so 'interview' alone depends on context.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "interview",
+            "chinese": "面谈；面试",
+            "ipa": "/ˈɪntɚˌvju/",
+            "originalMeaning": "A formal meeting at which an official or employer asks someone questions to decide whether to grant a visa, hire them, or admit them.",
+            "synonyms": [
+              "meeting",
+              "screening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My visa interview lasted about three minutes, and the officer only asked two questions.",
+              "I have a second-round interview at the hospital on Friday."
+            ],
+            "historicalEvolution": "From Middle French 'entrevue', from 'entrevoir' (to see each other, glimpse). It entered English in the early 1500s for a face-to-face meeting; the job-interview sense dates from the late 1800s."
+          },
+          {
+            "term": "schedule an interview",
+            "chinese": "预约面谈",
+            "ipa": "/ˈskɛdʒul ən ˈɪntɚˌvju/",
+            "originalMeaning": "To book a date and time for an interview.",
+            "synonyms": [
+              "book an interview",
+              "set up an interview"
+            ],
+            "antonyms": [
+              "cancel an interview"
+            ],
+            "examples": [
+              "After paying the fee, you can schedule an interview at the consulate online.",
+              "The recruiter called to schedule an interview for next Tuesday."
+            ],
+            "historicalEvolution": "'Schedule' as a verb meaning to plan for a time is an American usage from the early 1900s; the collocation is now standard in US English."
+          },
+          {
+            "term": "ace the interview",
+            "chinese": "面试表现出色",
+            "ipa": "/ˈeɪs ði ˈɪntɚˌvju/",
+            "originalMeaning": "To do extremely well in an interview. Informal and very common in American speech.",
+            "synonyms": [
+              "nail the interview",
+              "crush the interview"
+            ],
+            "antonyms": [
+              "bomb the interview",
+              "blow the interview"
+            ],
+            "examples": [
+              "She practiced her answers for a week and completely aced the interview.",
+              "Don't worry, you're going to ace the interview."
+            ],
+            "historicalEvolution": "'Ace' as a verb meaning to do perfectly is American slang from the 1920s, from the ace as the top playing card and the tennis or golf ace; it spread from tests to interviews and exams."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪn tɚ ˌvju",
-          "fastIpa": "ˈɪntɚˌvju",
-          "notes": "三音节，主重音在第一音节 ˈɪn，view 有次重音；ter 儿化成 tɚ，别读成 /ter/。"
+          "slowIpa": "/ˈɪn.tɚ.vju/",
+          "fastIpa": "/ˈɪnɚvju/",
+          "carefulSpeakerGuide": "Three syllables: IN-ter-vyoo, stress on the first. The middle is a weak r-colored 'er', and the last syllable is 'vyoo' with a voiced v and a y-glide.",
+          "fastSpeechFeatures": [
+            "After n, the t often drops in casual American speech: 'IN-er-view'.",
+            "The v is voiced and the glide /j/ is clear: /vju/, not 'wu'."
+          ],
+          "intonationAndChunking": "In 'VIsa interview' and 'JOB interview', the type word usually takes the main stress; alone: INterview↘.",
+          "keyDifference": "Stress IN, and keep the v in 'view' voiced with the y-glide: 'vyoo', not 'wu'."
         },
-        "usageNotes": "海报标音 ['ıntervju:] 方向接近，本卡按美式写 ˈɪntɚˌvju，ter 儿化。interview 在签证语境是面签，在求职语境是面试；提问的人是 interviewer。"
+        "grammar": {
+          "structure": "Countable noun; also a transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "interview",
+              "explanation": "Plural 'interviews'. Patterns: 'an interview for a job', 'an interview with the officer', 'at the interview'. Verbs: have, go to, schedule, pass, ace. People: interviewer (asks), interviewee (answers)."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "interview",
+              "explanation": "Regular: interviewed, interviewing. 'The officer interviewed me for ten minutes.' Passive is common: 'I was interviewed by two officers.' The intransitive 'interview for' also works: 'She's interviewing for a job at Google.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a nervous young applicant stands at a consular service window holding a document folder while an officer behind thick glass asks questions, medium shot from the applicant's side, cool indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪnɚvju/"
       }
     },
     {
       "id": "09",
       "word": "bilateral",
       "chinese": "双边的",
-      "ipa": "baɪˈlætərəl",
+      "ipa": "/baɪˈlæɾɚəl/",
       "image": "vocab/visas/09.webp",
       "analysis": {
-        "sense": "Involving two countries or two sides.",
-        "definition": "Involving or agreed between two countries, groups, or sides, such as a bilateral agreement on trade or visa policy between two governments.",
-        "examples": [
-          "The two countries signed a bilateral trade agreement.",
-          "Bilateral talks resumed after a long pause."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "lateral",
-            "pos": "adjective",
-            "chinese": "侧面的；横向的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "unilateral"
-        ],
-        "confusables": [],
-        "history": "源自拉丁语 bi-（二）加 latus（侧面），本义是『两侧的』，外交上指两国之间的。",
-        "mnemonic": "bi（二）+ lateral（侧）：两侧都参与，就是 bilateral 双边的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'bilateral' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "外交和新闻用语；bilateral agreement、bilateral relations 是固定搭配。"
-        },
+        "translation": "双边的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻里 bilateral talks 指双边会谈。",
+          "explanation": "Yes — 'bilateral' is the normal word in American news, government, and business writing for something agreed between two countries or sides.",
           "evidence": [
-            "bilateral trade agreement 是新闻固定词",
-            "美国与盟国的 bilateral relations"
+            "News reports say 'bilateral talks', 'a bilateral agreement', 'bilateral relations'.",
+            "It is formal; in conversation people say 'between the two countries'.",
+            "In medicine it also means 'on both sides of the body' ('bilateral knee replacement').",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "bilateral",
+            "chinese": "双边的",
+            "ipa": "/baɪˈlætərəl/",
+            "originalMeaning": "Involving or agreed between two countries, groups, or sides. Formal register used in diplomacy, trade, and law; in medicine, affecting both sides of the body.",
+            "synonyms": [
+              "two-sided",
+              "mutual",
+              "reciprocal"
+            ],
+            "antonyms": [
+              "unilateral",
+              "multilateral"
+            ],
+            "examples": [
+              "The two countries signed a bilateral agreement that lets citizens visit without visas.",
+              "The president will hold bilateral talks with the prime minister after the summit."
+            ],
+            "historicalEvolution": "From 'bi-' (two) plus Latin 'lateralis' (of the side), from 'latus' (side). It appeared in English in the 1700s in anatomy and botany; the political sense of agreements between two parties became common in the 1900s."
+          },
+          {
+            "term": "bilateral agreement",
+            "chinese": "双边协议",
+            "ipa": "/baɪˈlætərəl əˈɡrimənt/",
+            "originalMeaning": "A formal arrangement between two countries on matters such as trade, visas, or taxes.",
+            "synonyms": [
+              "bilateral treaty",
+              "two-way pact"
+            ],
+            "antonyms": [
+              "multilateral agreement"
+            ],
+            "examples": [
+              "A bilateral agreement allows students from both countries to work part-time while studying.",
+              "The trade deal is bilateral, so it doesn't affect the rest of the region."
+            ],
+            "historicalEvolution": "A 20th-century diplomatic term formed as international treaty-making expanded after World War I."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "baɪ ˈlæ tə rəl",
-          "fastIpa": "baɪˈlætərəl",
-          "notes": "四音节，重音在第二音节 ˈlæ；bi 读双元音 /baɪ/，词尾 -al 弱读 /əl/。"
+          "slowIpa": "/baɪ.ˈlæ.tə.rəl/",
+          "fastIpa": "/baɪˈlæɾɚəl/",
+          "carefulSpeakerGuide": "Four syllables: by-LAT-er-ul, stress on the second. The first syllable is 'by' as in 'buy', the stressed vowel is the American 'a' of 'cat', and it ends in a dark l.",
+          "fastSpeechFeatures": [
+            "The t flaps between vowels, so it sounds like 'by-LAD-er-ul'.",
+            "The last two syllables often blend: /ɾɚəl/ or even /ɾrəl/, ending in a dark l."
+          ],
+          "intonationAndChunking": "In 'biLATeral TALKS' or 'a biLATeral AGREEment', the noun carries the main stress, with secondary stress on LAT.",
+          "keyDifference": "Stress LAT, not the first syllable, and finish with a real dark l rather than dropping it."
         },
-        "usageNotes": "海报标音不规范，本卡按美式写 baɪˈlætərəl。bilateral 是两国双边的，unilateral 是单边的，multilateral 是多边的。⚠️ 海报 gloss 只写『双边』，本卡写『双边的』：bilateral 是形容词，修饰 agreement、relations 等名词，如 bilateral agreement（双边协议）。"
+        "grammar": {
+          "structure": "Adjective (non-gradable), used mainly before nouns",
+          "points": [
+            {
+              "label": "Non-gradable adjective",
+              "excerpt": "bilateral",
+              "explanation": "Not used with 'very' or 'more'. Usually attributive: 'bilateral trade', 'bilateral relations'; predicative use is possible but less common: 'The deal is bilateral.' Adverb: bilaterally. Related prefixes: unilateral (one side), trilateral (three), multilateral (many)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two government leaders shake hands across a long polished table after signing documents, each flanked by aides, two different national flags behind them, wide shot, bright formal room lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/baɪˈlæɾɚəl/"
       }
     },
     {
       "id": "10",
       "word": "document",
       "chinese": "文件",
-      "ipa": "ˈdɑkjəmənt",
+      "ipa": "/ˈdɑkjəmənt/",
       "image": "vocab/visas/10.webp",
       "analysis": {
-        "sense": "A written or electronic record that contains information.",
-        "definition": "A piece of writing or an electronic file that records information, such as a contract, a report, or an official form.",
-        "examples": [
-          "Please sign the document and send it back.",
-          "I saved the document to the shared drive."
-        ],
-        "forms": [
-          "documents"
-        ],
-        "wordFamily": [
-          {
-            "word": "documentation",
-            "pos": "noun",
-            "chinese": "文档；证明文件"
-          },
-          {
-            "word": "documentary",
-            "pos": "noun",
-            "chinese": "纪录片"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 documentum（教训、证据），来自 docere（教）；最初是『用来证明、教导的东西』，后来专指文件、文书。",
-        "mnemonic": "doc- 是『教、证明』：能拿来作证的纸面记录，就是 document 文件。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'document' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和行政通用词；sign a document、official document、document file 都是常见搭配。"
-        },
+        "translation": "文件；证件",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国办公室和政府机构都用 document 指文件。",
+          "explanation": "Yes — 'document' is the standard American word for an official paper or file; in visa contexts the plural 'documents' covers everything you must submit.",
           "evidence": [
-            "美国入职要签一堆 documents",
-            "Google Docs 在美国日常就叫 document"
+            "Consulate checklists are headed 'Required Documents' or 'Supporting Documents'.",
+            "Americans say 'paperwork' informally for the same set of papers.",
+            "'Undocumented' in US news means living in the country without legal immigration status.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "document",
+            "chinese": "文件；证件",
+            "ipa": "/ˈdɑkjəmənt/",
+            "originalMeaning": "A paper or electronic file that records information officially, such as a passport, certificate, contract, or form.",
+            "synonyms": [
+              "paper",
+              "record",
+              "file"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Make copies of all your documents before you mail the originals.",
+              "I saved the signed document as a PDF and emailed it to the landlord."
+            ],
+            "historicalEvolution": "From Latin 'documentum' (lesson, proof, example), from 'docere' (to teach). In Middle English it meant teaching or instruction; the sense of a written record serving as evidence developed in the 1700s."
+          },
+          {
+            "term": "supporting documents",
+            "chinese": "证明材料；辅助文件",
+            "ipa": "/səˈpɔrtɪŋ ˈdɑkjəmənts/",
+            "originalMeaning": "The additional papers, such as bank statements or letters, that back up the claims in an application.",
+            "synonyms": [
+              "supporting documentation",
+              "paperwork"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bring your supporting documents to the interview, even if they were uploaded online.",
+              "The application was delayed because one of my supporting documents was missing a signature."
+            ],
+            "historicalEvolution": "A 20th-century administrative phrase that grew with formal application processes in government, banking, and education."
+          },
+          {
+            "term": "travel documents",
+            "chinese": "旅行证件",
+            "ipa": "/ˈtrævəl ˈdɑkjəmənts/",
+            "originalMeaning": "The official papers needed to cross borders, mainly a passport and any required visa.",
+            "synonyms": [
+              "travel papers",
+              "ID"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Please have your travel documents ready before you reach the gate.",
+              "Airlines can refuse to board you if your travel documents aren't in order."
+            ],
+            "historicalEvolution": "A formal compound used by governments and airlines since the mid-20th century; travelers often just say 'my passport and visa'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɑ kjə mənt",
-          "fastIpa": "ˈdɑkjəmənt",
-          "notes": "三音节，重音在第一音节 ˈdɑkjəmənt；cu 读 /kjə/，后两个音节弱读，别读成 /kjuːment/。"
+          "slowIpa": "/ˈdɑ.kjə.mənt/",
+          "fastIpa": "/ˈdɑkjəmənt/",
+          "carefulSpeakerGuide": "Three syllables: DOK-yuh-ment, stress on the first. The first vowel is open 'ah'; the second has a y-glide, 'kyuh'; the last is a weak 'ment'.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: 'DOK-yuh-men(t)'.",
+            "As a verb, the last syllable is stronger: /ˈdɑkjəˌmɛnt/."
+          ],
+          "intonationAndChunking": "In 'supporting DOCuments' and 'TRAVel documents', stress the first syllable of document; in the compound 'TRAVel documents', the first word leads.",
+          "keyDifference": "Keep the y-glide: 'DOK-yuh-ment', not 'DOK-u-ment' or 'do-CU-ment'."
         },
-        "usageNotes": "海报标音 ['da:kjument] 元音带长音符号、音节标错，本卡订正为 ˈdɑkjəmənt。签证材料里的 supporting documents 指辅助证明文件；document 也可作动词『记录、留档』。"
+        "grammar": {
+          "structure": "Countable noun; also a transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "document",
+              "explanation": "Plural 'documents'. Often plural in visa contexts: 'submit the required documents'. Do not confuse with uncountable 'documentation' (the whole set): 'Do you have any documentation?' Verb 'to document' means to record in detail: 'document every expense'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: overhead view of a desk with neatly stacked official papers, a passport, passport photos, and a paper clip being organized into a folder by a person's hands, soft natural daylight, the papers' printing blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɑkjəmənt/"
       }
     },
     {
       "id": "11",
       "word": "visa-free",
       "chinese": "免签的",
-      "ipa": "ˈvizə ˌfri",
+      "ipa": "/ˈvizəˌfri/",
       "image": "vocab/visas/11.webp",
       "analysis": {
-        "sense": "Not requiring a visa for entry into a country.",
-        "definition": "Describing travel or entry that does not require a visa in advance, usually under an agreement between countries for short tourist or business stays.",
-        "examples": [
-          "Citizens of many countries enjoy visa-free entry for tourism.",
-          "The visa-free stay is limited to ninety days."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "visa（签证）加 free（免除的）：-free 作后缀表示『没有、免除』，visa-free 就是免签证。",
-        "mnemonic": "visa + free：不用签证就能入境，就是 visa-free 免签。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'visa-free' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "旅行和新闻用语；visa-free entry、visa-free travel 是固定搭配，常带停留天数上限。"
-        },
+        "translation": "免签的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 Visa Waiver Program 让符合条件国家的公民免签入境。",
+          "explanation": "Yes — 'visa-free' is the normal term in American travel news and government material for entry that needs no visa in advance.",
           "evidence": [
-            "visa-free entry 通常限 90 天",
-            "美国免签项目叫 Visa Waiver Program"
+            "News and travel sites write 'visa-free travel', 'visa-free entry', and 'visa-free access to 180 countries'.",
+            "It works as an adverb too: 'Americans can travel visa-free to the UK.'",
+            "The US program for this is officially called the Visa Waiver Program, so 'visa waiver' also appears.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "visa-free",
+            "chinese": "免签的",
+            "ipa": "/ˈvizəˌfri/",
+            "originalMeaning": "Not requiring a visa obtained in advance to enter a country, usually for a short tourist or business stay under an agreement between countries.",
+            "synonyms": [
+              "visa-exempt",
+              "without a visa"
+            ],
+            "antonyms": [
+              "visa-required"
+            ],
+            "examples": [
+              "The country just extended visa-free entry to travelers from fifteen more nations.",
+              "We flew to Seoul visa-free, but we still had to register online before the trip."
+            ],
+            "historicalEvolution": "Formed in English from 'visa' plus the suffix '-free' (without), on the pattern of 'tax-free' and 'duty-free'; it became common in the later 20th century as countries signed visa-waiver agreements."
+          },
+          {
+            "term": "visa waiver",
+            "chinese": "免签计划",
+            "ipa": "/ˈvizə ˈweɪvɚ/",
+            "originalMeaning": "An arrangement that excuses travelers from certain countries from needing a visa; in the US, the Visa Waiver Program lets eligible visitors stay up to 90 days with an approved ESTA.",
+            "synonyms": [
+              "visa exemption"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Travelers coming under the visa waiver still have to apply for ESTA online.",
+              "Her country joined the visa waiver program last year."
+            ],
+            "historicalEvolution": "'Waiver' is a legal term from Anglo-French for giving up a right or requirement; the US Visa Waiver Program began as a pilot in 1986."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvi zə ˌfri",
-          "fastIpa": "ˈvizə ˌfri",
-          "notes": "visa 两音节主重音在 ˈvi，free 带次重音；s 读浊音 /z/。"
+          "slowIpa": "/ˈvi.zə.ˌfri/",
+          "fastIpa": "/ˈvizəˌfri/",
+          "carefulSpeakerGuide": "Three syllables: VEE-zuh-FREE. Both words carry stress; in front of a noun the first is stronger ('VISA-free TRAVel'), at the end of a sentence 'free' is stronger ('travel visa-FREE').",
+          "fastSpeechFeatures": [
+            "The schwa of 'visa' links straight into the f: 'VEE-zuh-free'.",
+            "The f is made with teeth on lip, not with both lips."
+          ],
+          "intonationAndChunking": "Stress shifts with position: 'VIsa-free ENtry' before a noun, but 'You can go visa-FREE↘' at the end.",
+          "keyDifference": "Keep v voiced and f voiceless, both with teeth on lip: 'VEE-zuh-free', not 'wee-sa-hree'."
         },
-        "usageNotes": "海报标音 ['vi:za fri:] 词尾元音标错，本卡订正为 ˈvizə ˌfri。visa-free 只免签证，护照和入境审查照常，停留天数也有上限。⚠️ 海报 gloss 只写『免签』，本卡写『免签的』：visa-free 是形容词，修饰 entry、travel、stay，如 visa-free entry（免签入境）。"
+        "grammar": {
+          "structure": "Compound adjective; also used as an adverb",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "visa-free",
+              "explanation": "Hyphenated before a noun: 'visa-free travel', 'a visa-free policy'. After a verb it acts as an adverb: 'travel visa-free', 'enter visa-free'. Not gradable. Pattern: 'visa-free for up to 90 days'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling backpacker walks through an airport arrivals gate past passport control, an officer waving her through, wide shot, bright modern terminal with daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvizəˌfri/"
       }
     },
     {
       "id": "12",
       "word": "approval",
       "chinese": "批准",
-      "ipa": "əˈpruvəl",
+      "ipa": "/əˈpruvl̩/",
       "image": "vocab/visas/12.webp",
       "analysis": {
-        "sense": "Official permission or agreement for something to happen.",
-        "definition": "Official authorization granting a request, such as approval of a visa application by a consulate; also formal permission for a plan or expense.",
-        "examples": [
-          "Her visa application received approval last week.",
-          "We are still waiting for approval from the consulate."
-        ],
-        "forms": [
-          "approvals"
-        ],
-        "wordFamily": [
-          {
-            "word": "approve",
-            "pos": "verb",
-            "chinese": "批准；赞成"
-          },
-          {
-            "word": "approved",
-            "pos": "adjective",
-            "chinese": "已批准的"
-          }
-        ],
-        "synonyms": [
-          "authorization"
-        ],
-        "antonyms": [
-          "rejection",
-          "disapproval"
-        ],
-        "confusables": [],
-        "history": "由 approve（批准）加 -al 构成；approve 源自拉丁语 approbare『证明为好』——认定是好的、放行，就是批准。",
-        "mnemonic": "approve 是『认定为好并放行』：放行的结果，就是批准。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'approval' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "行政流程常用词；pending approval 指待批准，approval notice 指批准通知。"
-        },
+        "translation": "批准；核准",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国移民和行政流程里 pending approval、approval notice 是固定说法。",
+          "explanation": "Yes — 'approval' is the standard American word for official permission granting a request, as in 'visa approval'.",
           "evidence": [
-            "pending approval 是美国行政系统的固定状态名",
-            "approval notice 是美国移民局的通知说法"
+            "Applicants say 'I got my approval' or 'still waiting for approval'; USCIS sends an 'approval notice'.",
+            "Also common for plans, budgets, and drugs: 'FDA approval', 'manager approval'.",
+            "'Approval rating' is a fixed American political term.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "approval",
+            "chinese": "批准；认可",
+            "ipa": "/əˈpruvəl/",
+            "originalMeaning": "Official permission or acceptance of a request, plan, or application by someone with authority; in a wider sense, a favorable opinion of someone.",
+            "synonyms": [
+              "authorization",
+              "permission",
+              "go-ahead",
+              "sign-off"
+            ],
+            "antonyms": [
+              "denial",
+              "rejection",
+              "refusal"
+            ],
+            "examples": [
+              "We got final approval for my wife's visa the week before our wedding.",
+              "Any purchase over five hundred dollars needs your manager's approval."
+            ],
+            "historicalEvolution": "Formed in English in the late 1600s from the verb 'approve' plus '-al'. 'Approve' comes from Old French 'aprover', from Latin 'approbare' (to assent to, approve), from 'probare' (to test, find good)."
+          },
+          {
+            "term": "pending approval",
+            "chinese": "待批准",
+            "ipa": "/ˈpɛndɪŋ əˈpruvəl/",
+            "originalMeaning": "Waiting for an official decision to approve something; often used as a status label.",
+            "synonyms": [
+              "under review",
+              "awaiting approval",
+              "in process"
+            ],
+            "antonyms": [
+              "approved",
+              "finalized"
+            ],
+            "examples": [
+              "My case status still says pending approval after four months.",
+              "The new parking rules are pending approval by the city council."
+            ],
+            "historicalEvolution": "'Pending' as a preposition meaning 'until' or 'awaiting' dates from the 1600s, from French 'pendant'; this phrase is standard in legal and administrative English."
+          },
+          {
+            "term": "seal of approval",
+            "chinese": "认可；首肯",
+            "ipa": "/ˈsil əv əˈpruvəl/",
+            "originalMeaning": "An expression of official or authoritative endorsement; literally, the stamp a body puts on something it has approved. Informal and figurative in everyday use.",
+            "synonyms": [
+              "endorsement",
+              "blessing",
+              "thumbs-up"
+            ],
+            "antonyms": [
+              "disapproval",
+              "thumbs-down"
+            ],
+            "examples": [
+              "The restaurant finally got my mom's seal of approval.",
+              "The plan won't move forward without the board's seal of approval."
+            ],
+            "historicalEvolution": "From the literal wax or stamped seal used to authenticate approved documents; the figurative sense spread in 20th-century American usage, helped by product endorsements such as the Good Housekeeping Seal."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈpruv əl",
-          "fastIpa": "əˈpruvəl",
-          "notes": "三个音节，重音在第二音节 /pruv/；首尾弱读，词尾 /vəl/ 轻读。"
+          "slowIpa": "/ə.ˈpru.vəl/",
+          "fastIpa": "/əˈpruvl̩/",
+          "carefulSpeakerGuide": "Three syllables: uh-PROO-vul, stress on the second. The first is a weak schwa; the stressed vowel is the long 'oo' of 'food'; the v is voiced; end with a dark l.",
+          "fastSpeechFeatures": [
+            "The ending '-val' becomes a syllabic dark l: /vl̩/.",
+            "The opening schwa is very short and links to the previous word: 'final-uh-PROO-vl'."
+          ],
+          "intonationAndChunking": "In 'FInal apPROVal' and 'pending apPROVal', the main stress lands on PROO.",
+          "keyDifference": "Voice the v (not f or w) and finish with a dark l instead of a vowel."
         },
-        "usageNotes": "海报标音 [ə'pru:vl] 词尾弱音节未展开、长音符号多余，本卡订正为 əˈpruvəl。approval 是批准、通过；反义是 denial 或 rejection。"
+        "grammar": {
+          "structure": "Uncountable noun (often countable for a specific decision)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "approval",
+              "explanation": "Usually uncountable: 'get approval', 'need approval for something', 'subject to approval'. Countable for individual decisions: 'two approvals came in today'. Preposition: 'approval of the plan', 'approval for a visa'. Verb: approve (approve a request; approve of someone = think well of)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young couple at home read an email on a laptop and celebrate, one with arms raised and the other hugging them, medium shot, warm evening living room light, the screen turned away from the camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈpruvl̩/"
       }
     },
     {
       "id": "13",
       "word": "transit",
       "chinese": "过境",
-      "ipa": "ˈtrænzɪt",
+      "ipa": "/ˈtrænzɪt/",
       "image": "vocab/visas/13.webp",
       "analysis": {
-        "sense": "Passing through a place on the way to somewhere else.",
-        "definition": "The act of passing through a country or airport on the way to a final destination, sometimes requiring a transit visa even if you do not leave the airport.",
-        "examples": [
-          "Passengers in transit must stay in the international area.",
-          "Some countries require a transit visa for a short layover."
-        ],
-        "forms": [
-          "transits"
-        ],
-        "wordFamily": [
-          {
-            "word": "transit",
-            "pos": "verb",
-            "chinese": "通过；过境"
-          },
-          {
-            "word": "transition",
-            "pos": "noun",
-            "chinese": "过渡；转变"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 transire（穿过），trans-（穿过）加 ire（走），本义是『穿行而过』。",
-        "mnemonic": "trans- 是『穿过』：穿过一国去别处，就是 transit 过境。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'transit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "旅行和交通用语；in transit 指在途、过境中，transit visa 指过境签证。"
-        },
+        "translation": "过境；中转",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场没有国际过境区，过境也要入境审查。",
+          "explanation": "Yes — Americans use 'transit' for passing through a country or airport on the way elsewhere, as in 'transit visa' or 'in transit'.",
           "evidence": [
-            "in transit 是行李和航班的固定状态词",
-            "transit visa 是过境签的说法"
+            "Airlines and governments say 'transit passengers', 'transit visa', and 'transit area'.",
+            "In everyday American speech travelers more often say 'layover' or 'connection' for a stop between flights.",
+            "In the US, 'transit' alone also commonly means public transportation ('take transit', 'transit agency').",
+            "Same travel sense in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "transit",
+            "chinese": "过境；中转",
+            "ipa": "/ˈtrænzɪt/",
+            "originalMeaning": "The act of passing through a country or airport on the way to a final destination, usually without officially entering it. In American English, also public transportation.",
+            "synonyms": [
+              "passage",
+              "connection",
+              "layover"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You may need a transit visa even if you never leave the airport.",
+              "Our bags were lost in transit somewhere between Denver and Lisbon."
+            ],
+            "historicalEvolution": "From Latin 'transitus' (a going across), from 'transire' (to go across), from 'trans-' plus 'ire' (to go). It entered English in the 1400s; the travel sense of passing through a place is from the 1600s, and the US sense of public transportation from the 1900s."
+          },
+          {
+            "term": "in transit",
+            "chinese": "在途中；运输中",
+            "ipa": "/ɪn ˈtrænzɪt/",
+            "originalMeaning": "While traveling or being carried from one place to another.",
+            "synonyms": [
+              "on the way",
+              "en route",
+              "underway"
+            ],
+            "antonyms": [
+              "delivered",
+              "arrived"
+            ],
+            "examples": [
+              "The tracking page says my package is still in transit.",
+              "Passengers in transit must stay in the secure area of the airport."
+            ],
+            "historicalEvolution": "A fixed prepositional phrase from the 1700s; it became very common with shipping and online order tracking."
+          },
+          {
+            "term": "transit visa",
+            "chinese": "过境签证",
+            "ipa": "/ˈtrænzɪt ˈvizə/",
+            "originalMeaning": "A short-term visa that allows a traveler to pass through a country on the way to another one.",
+            "synonyms": [
+              "airport transit visa"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Check whether your layover country requires a transit visa for your passport.",
+              "He was stuck in Frankfurt because he hadn't applied for a transit visa."
+            ],
+            "historicalEvolution": "A 20th-century compound from international travel regulations, used by governments and airlines."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtræn zɪt",
-          "fastIpa": "ˈtrænzɪt",
-          "notes": "两音节，重音在首音节 ˈtræn；s 在两元音间读浊音 /z/。"
+          "slowIpa": "/ˈtræn.zɪt/",
+          "fastIpa": "/ˈtrænzɪt/",
+          "carefulSpeakerGuide": "Two syllables: TRAN-zit, stress on the first. The first vowel is the American 'a' of 'cat'. Most Americans voice the s as z; 'TRAN-sit' is also correct.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: 'TRAN-zi(t)'.",
+            "In 'in transit' the n of 'in' links straight into the t."
+          ],
+          "intonationAndChunking": "In 'in TRANsit' the main stress is on TRAN; in the compound 'TRANsit visa', the first word leads.",
+          "keyDifference": "Use the American æ ('cat') in the first syllable and keep the second syllable short."
         },
-        "usageNotes": "海报标音 ['trænzıt] 方向对，本卡按美式写 ˈtrænzɪt。transit 是过境、在途；美国转机即使不入境也要过海关，过境前先查签证要求。"
+        "grammar": {
+          "structure": "Uncountable noun; also used before nouns",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "transit",
+              "explanation": "Uncountable: 'in transit', 'during transit', 'transit through Dubai'. Used before nouns like an adjective: 'transit visa', 'transit passenger', 'transit time'. Related: transition, transitory, transient. Rarely a verb ('transit through') in airline and logistics language."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: travelers with carry-on bags walk along a long airport connecting corridor toward departure gates, one man checking his boarding pass, wide shot, bright terminal light with planes visible through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtrænzɪt/"
       }
     },
     {
       "id": "14",
       "word": "denial",
       "chinese": "拒绝",
-      "ipa": "dɪˈnaɪəl",
+      "ipa": "/dɪˈnaɪl/",
       "image": "vocab/visas/14.webp",
       "analysis": {
-        "sense": "An official refusal to grant a request, such as a visa.",
-        "definition": "The act of refusing to grant something requested, for example a visa denial when an officer decides an applicant does not qualify; also a statement that something is not true.",
-        "examples": [
-          "A visa denial can be hard to appeal.",
-          "The denial letter did not give a detailed reason."
-        ],
-        "forms": [
-          "denials"
-        ],
-        "wordFamily": [
-          {
-            "word": "deny",
-            "pos": "verb",
-            "chinese": "拒绝；否认"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "approval"
-        ],
-        "confusables": [],
-        "history": "deny（拒绝）加 -al：deny 源自拉丁语 denegare（完全拒绝），denial 就是拒绝这一结果。",
-        "mnemonic": "deny 的名词是 denial：申请被拒，就是收到 denial。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'denial' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "行政和法律用语；visa denial 指拒签，denial letter 指拒绝信。"
-        },
+        "translation": "拒签；拒绝",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国签证拒签后给的说明信常被叫 denial letter。",
+          "explanation": "Yes — Americans say 'visa denial' and 'my visa was denied'; 'denial' is the usual word for an official refusal of a request.",
           "evidence": [
-            "visa denial 后可重新申请",
-            "denial of entry 指拒绝入境"
+            "US consulates and immigration lawyers speak of 'visa denials' and 'denial letters'.",
+            "Also common for insurance and loans: 'claim denial', 'loan denial'.",
+            "British usage prefers 'refusal' for visas ('visa refusal'); 'denial' is the American default.",
+            "In psychology, 'in denial' means refusing to accept a painful fact."
           ]
         },
+        "terms": [
+          {
+            "term": "denial",
+            "chinese": "拒绝；拒签",
+            "ipa": "/dɪˈnaɪəl/",
+            "originalMeaning": "An official refusal to grant something that was requested, such as a visa, claim, or permit; also a statement that something is not true.",
+            "synonyms": [
+              "refusal",
+              "rejection",
+              "turndown"
+            ],
+            "antonyms": [
+              "approval",
+              "acceptance"
+            ],
+            "examples": [
+              "After his second visa denial, he hired an immigration lawyer.",
+              "The insurance company sent a denial letter for the surgery."
+            ],
+            "historicalEvolution": "Formed in English in the 1500s from the verb 'deny' plus '-al'. 'Deny' comes from Old French 'denier', from Latin 'denegare' (to refuse, say no). The psychological sense 'in denial' spread from the mid-1900s."
+          },
+          {
+            "term": "in denial",
+            "chinese": "拒绝承认；自欺欺人",
+            "ipa": "/ɪn dɪˈnaɪəl/",
+            "originalMeaning": "Refusing to accept an unpleasant truth about yourself or your situation. Informal and very common in American speech.",
+            "synonyms": [
+              "in self-deception",
+              "refusing to face facts"
+            ],
+            "antonyms": [
+              "facing reality",
+              "accepting"
+            ],
+            "examples": [
+              "He's in denial about how much money he spends on takeout.",
+              "She was in denial for weeks after the breakup."
+            ],
+            "historicalEvolution": "From psychoanalytic 'denial', a defense mechanism described in the early 1900s; the everyday phrase 'in denial' became popular in the US in the 1980s and 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈnaɪ əl",
-          "fastIpa": "dɪˈnaɪəl",
-          "notes": "三音节，重音在第二音节 ˈnaɪ；首音节弱读 /dɪ/，词尾 -al 弱读 /əl/。"
+          "slowIpa": "/dɪ.ˈnaɪ.əl/",
+          "fastIpa": "/dɪˈnaɪl/",
+          "carefulSpeakerGuide": "Three syllables in careful speech: dih-NYE-ul, stress on the second. The stressed vowel is the 'eye' sound; end with a dark l.",
+          "fastSpeechFeatures": [
+            "In fast speech it can shrink to two syllables: 'dih-NILE'.",
+            "The final l is dark, with the tongue back."
+          ],
+          "intonationAndChunking": "In 'VIsa deNIal' or 'in deNIal', the main stress falls on NI.",
+          "keyDifference": "Stress the second syllable (NYE) and keep a clear final l."
         },
-        "usageNotes": "海报标音不规范，本卡按美式写 dɪˈnaɪəl。denial 在签证语境是拒签、拒绝；日常还可指否认，如 in denial（不肯接受现实）。"
+        "grammar": {
+          "structure": "Countable noun (an instance of refusal); uncountable in the psychological sense",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "denial",
+              "explanation": "Plural 'denials'. Patterns: 'a visa denial', 'the denial of a request', 'issue a denial'. Uncountable in 'be in denial'. Verb: deny (denied, denying): 'My visa was denied.' Note: Americans say 'denied', while British officials say 'refused'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a disappointed young man sits on a bench outside a government office, holding a returned passport and a single sheet of paper, head lowered, medium shot, overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪˈnaɪl/"
       }
     },
     {
       "id": "15",
       "word": "residence",
       "chinese": "居留",
-      "ipa": "ˈrɛzɪdəns",
+      "ipa": "/ˈrɛzədəns/",
       "image": "vocab/visas/15.webp",
       "analysis": {
-        "sense": "The legal right or status of living in a country.",
-        "definition": "The status of legally living in a place, as in permanent residence, the right to live in a country indefinitely; a residence permit is the document that proves this status.",
-        "examples": [
-          "Permanent residence allows her to live and work in the country.",
-          "His residence permit expires next year."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "resident",
-            "pos": "noun",
-            "chinese": "居民；居留者"
-          },
-          {
-            "word": "reside",
-            "pos": "verb",
-            "chinese": "居住"
-          },
-          {
-            "word": "residential",
-            "pos": "adjective",
-            "chinese": "住宅的；居住的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 residere（坐下、停留），本义是『安顿下来住』，移民语境里指合法居留身份。",
-        "mnemonic": "residence 在签证语境是居留身份：permanent residence 就是永久居留。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'residence' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "移民和行政用语；permanent residence（永久居留）、residence permit（居留许可）是固定搭配。"
-        },
+        "translation": "居留；居住",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国永久居民身份叫 lawful permanent residence，证件是绿卡。",
+          "explanation": "Yes — Americans use 'residence' for legal living status, especially in 'permanent residence' and 'permanent resident' (green card holder).",
           "evidence": [
-            "美国 lawful permanent residence 是绿卡身份",
-            "residence permit 是居留许可的说法"
+            "USCIS uses 'lawful permanent residence' and calls green card holders 'permanent residents'.",
+            "In ordinary speech Americans say 'residency' more often ('establish residency', 'residency requirements').",
+            "'Residence permit' is used for other countries; the US itself issues green cards, not residence permits.",
+            "'Residence' also means a home in formal use: 'the governor's residence'."
           ]
         },
+        "terms": [
+          {
+            "term": "residence",
+            "chinese": "居留；居所",
+            "ipa": "/ˈrɛzədəns/",
+            "originalMeaning": "The status of legally living in a country or place; also, formally, the house where someone lives.",
+            "synonyms": [
+              "residency",
+              "domicile"
+            ],
+            "antonyms": [
+              "nonresidence"
+            ],
+            "examples": [
+              "After five years of permanent residence, she applied for citizenship.",
+              "You must prove your residence in the state to get in-state tuition."
+            ],
+            "historicalEvolution": "From Old French 'residence', from Medieval Latin 'residentia', from Latin 'residere' (to remain, sit back). It entered English in the late 1300s for living in a place; the legal-status sense grew with modern immigration law."
+          },
+          {
+            "term": "permanent residence",
+            "chinese": "永久居留",
+            "ipa": "/ˈpɝmənənt ˈrɛzədəns/",
+            "originalMeaning": "The legal right to live in a country indefinitely without being a citizen; in the US, the status shown by a green card.",
+            "synonyms": [
+              "green card status",
+              "permanent residency"
+            ],
+            "antonyms": [
+              "temporary residence"
+            ],
+            "examples": [
+              "Her employer sponsored her for permanent residence after three years on an H-1B.",
+              "Permanent residence lets you work for any employer without a visa."
+            ],
+            "historicalEvolution": "A legal term in US immigration law since the early 20th century; 'lawful permanent resident' became the formal category under the Immigration and Nationality Act of 1952."
+          },
+          {
+            "term": "residence permit",
+            "chinese": "居留许可",
+            "ipa": "/ˈrɛzədəns ˈpɝmɪt/",
+            "originalMeaning": "An official document that allows a foreigner to live in a country for a set period.",
+            "synonyms": [
+              "residency card",
+              "resident permit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In Germany, students need a residence permit if they stay longer than ninety days.",
+              "His residence permit expires next spring, so he has to renew it soon."
+            ],
+            "historicalEvolution": "A 20th-century compound used mainly for European and Asian immigration systems; Americans mention it when talking about living abroad."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛ zɪ dəns",
-          "fastIpa": "ˈrɛzɪdəns",
-          "notes": "三音节，重音在首音节 ˈrɛ；s 读浊音 /z/，词尾 -ence 弱读 /əns/。"
+          "slowIpa": "/ˈrɛ.zə.dəns/",
+          "fastIpa": "/ˈrɛzədəns/",
+          "carefulSpeakerGuide": "Three syllables: REZ-uh-dunce, stress on the first. The s is voiced as z. The second and third vowels are weak schwas.",
+          "fastSpeechFeatures": [
+            "A small t-like sound often appears between n and s: /ˈrɛzədənts/.",
+            "The middle schwa can shrink almost to nothing: 'REZ-dunce'."
+          ],
+          "intonationAndChunking": "In 'PERmanent RESidence', both words are stressed, with the strongest beat on RES at the end of a statement.",
+          "keyDifference": "Say z, not s, after the first vowel: 'REZ-i-dence', and keep the stress on the first syllable."
         },
-        "usageNotes": "海报标音 ['rezıdans] 词尾元音标错，本卡订正为 ˈrɛzɪdəns。此处 residence 是居留身份；《身份》主题里 residence 指居住地、住所，靠搭配区分。"
+        "grammar": {
+          "structure": "Uncountable noun (legal status); countable for a home",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "residence",
+              "explanation": "As status it is uncountable: 'apply for permanent residence', 'proof of residence', 'take up residence in'. As a home it is countable: 'a private residence', 'their summer residence'. Related: resident (person), residency (status, also a doctor's training), residential (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family stands smiling in front of their new suburban house, the father holding a laminated ID card up to show the others, medium-wide shot, soft late-afternoon sunlight, the card's printing too small to read. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛzədəns/"
       }
     },
     {
       "id": "16",
       "word": "extension",
       "chinese": "延期",
-      "ipa": "ɪkˈstɛnʃən",
+      "ipa": "/ɪkˈstɛnʃn̩/",
       "image": "vocab/visas/16.webp",
       "analysis": {
-        "sense": "Extra time added to a deadline or a permitted stay.",
-        "definition": "An act of making something longer, especially extra time granted beyond an original limit, such as an extension of stay for a visitor or an extension of a deadline.",
-        "examples": [
-          "He filed for an extension of his tourist stay.",
-          "The deadline extension gave us two more weeks."
-        ],
-        "forms": [
-          "extensions"
-        ],
-        "wordFamily": [
-          {
-            "word": "extend",
-            "pos": "verb",
-            "chinese": "延长；延伸"
-          },
-          {
-            "word": "extensive",
-            "pos": "adjective",
-            "chinese": "广泛的；大量的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 extendere（伸展），ex-（向外）加 tendere（伸），本义是『向外伸长』，时间上就是延期。",
-        "mnemonic": "extend 是『拉长』：把期限拉长，就是 extension 延期。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'extension' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "行政和日常都用；extension of stay 指延长停留期，file an extension 指递交延期申请。"
-        },
+        "translation": "延期；延长",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国访客延长停留要向移民局递交 extension 申请。",
+          "explanation": "Yes — Americans use 'extension' for extra time granted beyond a limit, as in 'visa extension', 'extension of stay', or 'deadline extension'.",
           "evidence": [
-            "extension of stay 是美国移民表格用语",
-            "deadline extension 是日常固定搭配"
+            "USCIS uses 'extension of stay' for visitors who want to remain longer.",
+            "Students and taxpayers ask for 'an extension' on a paper or a tax return.",
+            "In US offices, 'extension' also means a phone line number ('call extension 204').",
+            "Same time sense in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "extension",
+            "chinese": "延期；延长",
+            "ipa": "/ɪkˈstɛnʃən/",
+            "originalMeaning": "An additional period of time granted beyond an original limit, such as a longer permitted stay or a later deadline; more broadly, the act of making something longer.",
+            "synonyms": [
+              "prolongation",
+              "more time",
+              "grace period"
+            ],
+            "antonyms": [
+              "reduction",
+              "shortening"
+            ],
+            "examples": [
+              "I applied for a visa extension so I could stay for my sister's wedding.",
+              "The professor gave the whole class a two-day extension on the essay."
+            ],
+            "historicalEvolution": "From Latin 'extensio', from 'extendere' (to stretch out). It entered English in the late 1300s; the sense of additional time granted appears by the 1600s in legal and commercial use."
+          },
+          {
+            "term": "ask for an extension",
+            "chinese": "申请延期",
+            "ipa": "/ˈæsk fɚ ən ɪkˈstɛnʃən/",
+            "originalMeaning": "To request more time to finish something or to stay somewhere.",
+            "synonyms": [
+              "request an extension",
+              "apply for an extension"
+            ],
+            "antonyms": [
+              "meet the deadline"
+            ],
+            "examples": [
+              "If you can't finish the report by Friday, ask for an extension now, not on Thursday night.",
+              "Many people ask for an extension on their taxes and file in October."
+            ],
+            "historicalEvolution": "A regular collocation; it became especially common in American academic and tax contexts in the 20th century."
+          },
+          {
+            "term": "extension of stay",
+            "chinese": "延长停留期",
+            "ipa": "/ɪkˈstɛnʃən əv ˈsteɪ/",
+            "originalMeaning": "Official permission to remain in a country longer than originally allowed, without leaving and reentering.",
+            "synonyms": [
+              "visa extension"
+            ],
+            "antonyms": [
+              "departure"
+            ],
+            "examples": [
+              "She filed for an extension of stay before her tourist status expired.",
+              "An extension of stay is not guaranteed, so book a flight you can change."
+            ],
+            "historicalEvolution": "A formal US immigration term used by USCIS and in its forms."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈstɛn ʃən",
-          "fastIpa": "ɪkˈstɛnʃən",
-          "notes": "三音节，重音在第二音节 ˈstɛn；x 读 /ks/，tion 读 /ʃən/。"
+          "slowIpa": "/ɪk.ˈstɛn.ʃən/",
+          "fastIpa": "/ɪkˈstɛnʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: ik-STEN-shun, stress on the second. The first syllable is a short 'ik', and the 'ks' cluster runs straight into 'st'. The ending is a light 'shun'.",
+          "fastSpeechFeatures": [
+            "The ending '-sion' becomes a syllabic n: /ʃn̩/.",
+            "The t after s is unaspirated: 'ik-sden-shn'."
+          ],
+          "intonationAndChunking": "In 'VIsa exTENsion' and 'ask for an exTENsion', the main stress lands on TEN; 'for an' is weak: /fɚ ən/.",
+          "keyDifference": "Do not add vowels inside the 'kst' cluster; say 'ik-STEN', not 'e-ke-si-ten'."
         },
-        "usageNotes": "海报标音 [ık'stenʃn] 词尾弱音节未展开，本卡订正为 ɪkˈstɛnʃən。extension 是延期、延长；电话分机也叫 extension，靠场景区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "extension",
+              "explanation": "Plural 'extensions'. Patterns: 'an extension on a deadline' (American), 'an extension of my visa', 'a two-week extension'. Verbs: ask for, get, grant, apply for. Verb: extend (extend a visa, extend a deadline)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tourist sits at an immigration office counter handing a passport and a form to a clerk, a wall calendar softly blurred in the background, medium shot, even fluorescent office lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈstɛnʃn̩/"
       }
     },
     {
       "id": "17",
       "word": "business",
       "chinese": "商务",
-      "ipa": "ˈbɪznəs",
+      "ipa": "/ˈbɪznəs/",
       "image": "vocab/visas/17.webp",
       "analysis": {
-        "sense": "Work and commercial activity; a business visa is for work-related travel, not tourism.",
-        "definition": "Commercial activity and the work of companies; in business visa or business travel it means travel done for work, such as meetings or conferences, rather than for vacation.",
-        "examples": [
-          "She traveled on a business visa for a conference.",
-          "The trip was for business, not pleasure."
-        ],
-        "forms": [
-          "businesses"
-        ],
-        "wordFamily": [
-          {
-            "word": "busy",
-            "pos": "adjective",
-            "chinese": "忙的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "busy（忙）加 -ness：本义是『忙碌的状态』，后来落到『生意、事务』上；拼写保留了 busy 的 y 变 i，读音却弱化成了 /ˈbɪznəs/。",
-        "mnemonic": "business 商务：busy 加 -ness，忙的事就是 business；出差就是 business trip。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'business' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词；business visa（商务签证）、on business（因公）是签证和出差场景的核心搭配。"
-        },
+        "translation": "商务；业务",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场 business trip、business travel 是固定说法。",
+          "explanation": "Yes — Americans use 'business' for work-related activity, as in 'business visa', 'business trip', and 'here on business'.",
           "evidence": [
-            "美国 B-1 是 business visitor 签证类别",
-            "on business 与 on vacation 相对"
+            "The US B-1 visa is commonly called a 'business visa', and the B-1/B-2 a 'visitor visa for business or tourism'.",
+            "At US border control officers ask, 'Business or pleasure?'",
+            "'Business class' on flights and 'business casual' at work are everyday terms.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "business",
+            "chinese": "商务；生意",
+            "ipa": "/ˈbɪznəs/",
+            "originalMeaning": "Commercial activity and work done for a company or a living; in travel and visa contexts, travel for meetings, conferences, or deals rather than vacation.",
+            "synonyms": [
+              "commerce",
+              "work",
+              "trade"
+            ],
+            "antonyms": [
+              "pleasure",
+              "leisure"
+            ],
+            "examples": [
+              "He's flying to Singapore for business and will be back on Thursday.",
+              "A business visa lets you attend meetings, but you can't take a paid job."
+            ],
+            "historicalEvolution": "From Old English 'bisignis' (anxiety, occupation), from 'bisig' (busy) plus '-ness'. It meant the state of being busy, then one's occupation (1300s), and from the 1700s commercial activity and trade."
+          },
+          {
+            "term": "on business",
+            "chinese": "出差；因公",
+            "ipa": "/ɑn ˈbɪznəs/",
+            "originalMeaning": "For work purposes rather than for personal reasons.",
+            "synonyms": [
+              "for work",
+              "on a business trip"
+            ],
+            "antonyms": [
+              "on vacation",
+              "for pleasure"
+            ],
+            "examples": [
+              "I'm in Chicago on business, so I can only meet for dinner.",
+              "Are you traveling on business or for pleasure?"
+            ],
+            "historicalEvolution": "A fixed phrase from the 1600s; 'business or pleasure' became a standard border-control question in the 20th century."
+          },
+          {
+            "term": "business trip",
+            "chinese": "出差",
+            "ipa": "/ˈbɪznəs ˌtrɪp/",
+            "originalMeaning": "A journey made for work, such as to meet clients or attend a conference.",
+            "synonyms": [
+              "work trip"
+            ],
+            "antonyms": [
+              "vacation"
+            ],
+            "examples": [
+              "My boss is on a business trip, so the meeting is moved to next week.",
+              "I took my family along on my last business trip to San Diego."
+            ],
+            "historicalEvolution": "A 20th-century compound that grew with corporate travel; 'work trip' is a common informal alternative."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɪz nəs",
-          "fastIpa": "ˈbɪznəs",
-          "notes": "重音在第一音节，只有两个音节；busi 读 /bɪz/，不要按拼写读成三个音节。"
+          "slowIpa": "/ˈbɪz.nəs/",
+          "fastIpa": "/ˈbɪznəs/",
+          "carefulSpeakerGuide": "Two syllables: BIZ-nuss, stress on the first. The spelling 'busi-' is said 'biz': the u is silent and the s is voiced as z. Never say three syllables ('bu-si-ness').",
+          "fastSpeechFeatures": [
+            "The second vowel reduces to schwa or nearly disappears: /ˈbɪznəs/, sometimes /ˈbɪzns/.",
+            "In 'business trip', the final s links into the t."
+          ],
+          "intonationAndChunking": "In compounds the first word leads: 'BUSiness trip', 'BUSiness class', 'BUSiness visa'; in 'on BUSiness' the noun is stressed.",
+          "keyDifference": "Say 'BIZ-ness', two syllables with a z, not 'bu-si-ness'."
         },
-        "usageNotes": "海报标音 ['bıznəs] 方向对，本卡按美式写 ˈbɪznəs 并提醒：business 只有两个音节。business visa 是商务签证，on business 是因公出行，和 tourist 旅游相对。"
+        "grammar": {
+          "structure": "Uncountable noun (commercial activity); countable for a company",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "business",
+              "explanation": "Uncountable for activity: 'on business', 'do business with', 'business is slow'. Countable for a company: 'she runs two businesses'. Used before nouns: 'business visa', 'business trip', 'business hours'. Do not say 'a business' for a trip; say 'a business trip'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a suit pulls a carry-on suitcase through an airport terminal while talking on her phone, a laptop bag on her shoulder, medium-wide shot, bright morning light through tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɪznəs/"
       }
     },
     {
       "id": "18",
       "word": "renewal",
       "chinese": "续签；续期",
-      "ipa": "rɪˈnuəl",
+      "ipa": "/rɪˈnul/",
       "image": "vocab/visas/18.webp",
       "analysis": {
-        "sense": "The act of extending the validity of a document or permission for another period.",
-        "definition": "The process of making a visa, passport, license, or contract valid again for a new period, usually by applying and paying a fee before it expires.",
-        "examples": [
-          "Passport renewal takes about six weeks.",
-          "Visa renewal may not require another interview."
-        ],
-        "forms": [
-          "renewals"
-        ],
-        "wordFamily": [
-          {
-            "word": "renew",
-            "pos": "verb",
-            "chinese": "更新；续期"
-          },
-          {
-            "word": "renewable",
-            "pos": "adjective",
-            "chinese": "可续期的；可再生的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "renew（更新）加 -al：renew 源自 re-（再）加 new（新），本义是『再变新一次』，证件上就是续期。",
-        "mnemonic": "re（再）+ new（新）：让证件再新一轮，就是 renewal 续签。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'renewal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "行政和日常都用；passport renewal、visa renewal、license renewal 都是固定搭配。"
-        },
+        "translation": "续签；续期",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国护照和驾照到期都要 renewal，可邮寄或在线办。",
+          "explanation": "Yes — Americans use 'renewal' for making a passport, license, visa, or contract valid for a new period.",
           "evidence": [
-            "passport renewal 是美国国务院固定业务名",
-            "visa renewal 常可免面谈"
+            "The State Department offers 'passport renewal by mail'; DMVs handle 'license renewal'.",
+            "Subscriptions and leases have 'renewal dates' and 'automatic renewal'.",
+            "In everyday speech the verb is more common: 'I need to renew my visa.'",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "renewal",
+            "chinese": "续签；续期",
+            "ipa": "/rɪˈnuəl/",
+            "originalMeaning": "The process of making a document, permission, or contract valid again for a new period, usually by applying and paying a fee before it expires; in a broader sense, restoration or revival.",
+            "synonyms": [
+              "extension",
+              "reissue"
+            ],
+            "antonyms": [
+              "expiration",
+              "cancellation",
+              "lapse"
+            ],
+            "examples": [
+              "Passport renewal takes about six weeks, so don't wait until the month before your trip.",
+              "The lease renewal comes with a fifty-dollar rent increase."
+            ],
+            "historicalEvolution": "Formed in English in the 1680s from 'renew' plus '-al'. 'Renew' combines 're-' (again) with 'new' and has meant making valid again since the 1400s; the sense of spiritual or urban restoration ('urban renewal') is later."
+          },
+          {
+            "term": "automatic renewal",
+            "chinese": "自动续费；自动续期",
+            "ipa": "/ˌɔtəˈmæɾɪk rɪˈnuəl/",
+            "originalMeaning": "An arrangement in which a subscription or contract continues for another period unless you cancel it.",
+            "synonyms": [
+              "auto-renewal",
+              "auto-renew"
+            ],
+            "antonyms": [
+              "cancellation"
+            ],
+            "examples": [
+              "Turn off automatic renewal if you only want the free trial.",
+              "The gym charged me again because of the automatic renewal clause."
+            ],
+            "historicalEvolution": "A late 20th-century commercial term, now very common with streaming and software subscriptions; often shortened to 'auto-renewal'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈnu əl",
-          "fastIpa": "rɪˈnuəl",
-          "notes": "三音节，重音在第二音节 ˈnu；首音节弱读 /rɪ/，词尾 -al 弱读 /əl/。"
+          "slowIpa": "/rɪ.ˈnu.əl/",
+          "fastIpa": "/rɪˈnul/",
+          "carefulSpeakerGuide": "Three syllables in careful speech: rih-NOO-ul, stress on the second. Americans say 'noo', not 'nyoo'. End with a dark l.",
+          "fastSpeechFeatures": [
+            "In fast speech it often shrinks to two syllables: 'rih-NOOL'.",
+            "The final l is dark, with the back of the tongue raised."
+          ],
+          "intonationAndChunking": "In 'PASSport reNEWal' and 'license reNEWal', the main stress falls on NEW.",
+          "keyDifference": "Use the American 'noo' (no y-glide) and finish with a dark l."
         },
-        "usageNotes": "海报标音 [rı'nu:əl] 方向接近，本卡按美式去掉长音符号写 rɪˈnuəl。⚠️ 海报 gloss 只写『续签』，本卡扩为『续签；续期』，护照、驾照到期续办也用 renewal。过期后再办可能要重新申请，提前办最稳妥。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "renewal",
+              "explanation": "Countable for an individual act: 'a renewal', 'two renewals'; uncountable for the process: 'up for renewal', 'eligible for renewal'. Before nouns: 'renewal fee', 'renewal date', 'renewal form'. Verb: renew (renew a passport, renew a lease)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man stands at a counter in a busy post office handing an envelope and an old passport to a clerk, medium shot, natural light from front windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪˈnul/"
       }
     },
     {
       "id": "19",
       "word": "tourist",
       "chinese": "游客；旅游的",
-      "ipa": "ˈtʊrɪst",
+      "ipa": "/ˈtʊrɪst/",
       "image": "vocab/visas/19.webp",
       "analysis": {
-        "sense": "A person who travels to a place for pleasure.",
-        "definition": "A person who visits a place for sightseeing and leisure rather than work; as an adjective it describes things for such travelers, such as a tourist visa or tourist season.",
-        "examples": [
-          "The city is full of tourists in summer.",
-          "She entered on a tourist visa."
-        ],
-        "forms": [
-          "tourists"
-        ],
-        "wordFamily": [
-          {
-            "word": "tour",
-            "pos": "noun",
-            "chinese": "旅行；游览"
-          },
-          {
-            "word": "tourism",
-            "pos": "noun",
-            "chinese": "旅游业"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "tour（旅行）加 -ist（人）：tour 源自法语 tour（绕一圈），tourist 就是绕着游览的人。",
-        "mnemonic": "tour + ist：出去游览的人是 tourist 游客，旅游业是 tourism。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'tourist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；tourist visa（旅游签证）、tourist attraction（景点）是固定搭配。"
-        },
+        "translation": "游客；旅游的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 B-2 是 tourist visa 类别，入境时官员问 purpose of visit。",
+          "explanation": "Yes — Americans use 'tourist' both for a person traveling for pleasure and before nouns, as in 'tourist visa' or 'tourist season'.",
           "evidence": [
-            "tourist visa 是美国 B-2 的通俗说法",
-            "tourist season 指旅游旺季"
+            "The US visitor visa is widely called a 'tourist visa', officially the B-2.",
+            "'Tourist trap' is an everyday American term for an overpriced attraction.",
+            "Calling someone 'a tourist' can mildly suggest they look out of place; 'traveler' sounds more flattering.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "tourist",
+            "chinese": "游客；旅游的",
+            "ipa": "/ˈtʊrɪst/",
+            "originalMeaning": "A person who visits a place for pleasure and sightseeing rather than work; before a noun, relating to such travel, as in 'tourist visa'.",
+            "synonyms": [
+              "visitor",
+              "sightseer",
+              "traveler",
+              "vacationer"
+            ],
+            "antonyms": [
+              "local",
+              "resident"
+            ],
+            "examples": [
+              "In August the beach town is packed with tourists.",
+              "She entered on a tourist visa, so she can't accept a job offer here."
+            ],
+            "historicalEvolution": "Formed in English around 1780 from 'tour' plus '-ist'. 'Tour' comes from French 'tour' (a turn, circuit), ultimately from Greek 'tornos' (a lathe). The word often carried a slightly mocking tone from the 1800s onward."
+          },
+          {
+            "term": "tourist visa",
+            "chinese": "旅游签证",
+            "ipa": "/ˈtʊrɪst ˈvizə/",
+            "originalMeaning": "A visa that allows a visit for sightseeing, vacation, or visiting family, without the right to work.",
+            "synonyms": [
+              "visitor visa",
+              "B-2 visa"
+            ],
+            "antonyms": [
+              "work visa"
+            ],
+            "examples": [
+              "A tourist visa doesn't let you study full-time, even for a semester.",
+              "Her parents came over on tourist visas to help with the new baby."
+            ],
+            "historicalEvolution": "A 20th-century compound that grew with mass international travel after World War II."
+          },
+          {
+            "term": "tourist trap",
+            "chinese": "坑游客的地方",
+            "ipa": "/ˈtʊrɪst ˌtræp/",
+            "originalMeaning": "A place that attracts many tourists and charges high prices for poor value. Informal, disapproving.",
+            "synonyms": [
+              "rip-off"
+            ],
+            "antonyms": [
+              "hidden gem",
+              "local favorite"
+            ],
+            "examples": [
+              "Skip the restaurants on the main square; they're all tourist traps.",
+              "The gift shop was a total tourist trap, but the kids loved it."
+            ],
+            "historicalEvolution": "An American coinage from the mid-20th century, combining 'tourist' with 'trap' in its sense of a device that catches the unwary."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʊ rɪst",
-          "fastIpa": "ˈtʊrɪst",
-          "notes": "两音节，重音在首音节 ˈtʊ；ou 读短音 /ʊ/，不要读成 /tu/ 的长音。"
+          "slowIpa": "/ˈtʊ.rɪst/",
+          "fastIpa": "/ˈtʊrɪst/",
+          "carefulSpeakerGuide": "Two syllables: TOOR-ist, stress on the first. The first vowel is the short 'oo' of 'book', followed by a clear American r. Many Americans say /ˈtɔrɪst/ ('TORE-ist').",
+          "fastSpeechFeatures": [
+            "The final t often drops before a consonant: 'touris' trap', 'touris' visa'.",
+            "In 'tourists' the cluster /sts/ is often simplified to a long s."
+          ],
+          "intonationAndChunking": "In compounds the first word leads: 'TOURist visa', 'TOURist trap', 'TOURist season'.",
+          "keyDifference": "Keep the r strong after the vowel and do not add a vowel at the end ('tourist-uh')."
         },
-        "usageNotes": "⚠️ 海报只译『旅游』，本卡订正为『游客；旅游的』：tourist 是人或形容词，『旅游』这个活动是 tourism 或 travel。海报标音 ['turıst] 首元音标错，本卡订正为 ˈtʊrɪst。"
+        "grammar": {
+          "structure": "Countable noun; also used before nouns as a modifier",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tourist",
+              "explanation": "Plural 'tourists'. As a modifier it stays singular: 'tourist visa', 'tourist attractions', 'tourist season'. Related: tour, tourism (uncountable industry), touristy (informal, disapproving: 'a touristy area')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a group of tourists with cameras and a paper map stand in a historic European square looking up at a cathedral, wide shot, bright summer daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʊrɪst/"
       }
     },
     {
       "id": "20",
       "word": "type",
       "chinese": "类型",
-      "ipa": "taɪp",
+      "ipa": "/taɪp/",
       "image": "vocab/visas/20.webp",
       "analysis": {
-        "sense": "A category of things that share common features.",
-        "definition": "A group or category of things with shared characteristics, such as visa type, blood type, or file type; on forms it asks which category applies.",
-        "examples": [
-          "What type of visa do you need?",
-          "This type of document must be signed."
-        ],
-        "forms": [
-          "types"
-        ],
-        "wordFamily": [
-          {
-            "word": "type",
-            "pos": "verb",
-            "chinese": "打字"
-          },
-          {
-            "word": "typical",
-            "pos": "adjective",
-            "chinese": "典型的"
-          }
-        ],
-        "synonyms": [
-          "kind",
-          "category"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自希腊语 typos（印记、模型），本义是『打出的印子』，后来指按模型分的类别。",
-        "mnemonic": "type 本义是印模：按同一个模子分的，就是同一 type 类型。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'type' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常和表格都高频；visa type、type of ... 是固定问法。"
-        },
+        "translation": "类型；种类",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国表格常问 type of visa、document type。",
+          "explanation": "Yes — Americans use 'type' for a category, and on visa forms 'visa type' asks which category applies.",
           "evidence": [
-            "type of visa 是面签常见问法",
-            "file type 是电脑日常词"
+            "US forms have a 'Visa Type' or 'Visa Class' field (B-1/B-2, F-1, H-1B).",
+            "Everyday phrases: 'blood type', 'file type', 'not my type'.",
+            "In casual speech Americans often say 'kind': 'what kind of visa do you have?'",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "type",
+            "chinese": "类型；种类",
+            "ipa": "/taɪp/",
+            "originalMeaning": "A category of things or people that share particular features, such as a class of visa defined by its purpose and rules.",
+            "synonyms": [
+              "kind",
+              "category",
+              "class",
+              "sort"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Which visa type should I choose if I'm attending a three-day conference?",
+              "This type of plant needs very little water."
+            ],
+            "historicalEvolution": "From Latin 'typus' (figure, image), from Greek 'typos' (a blow, impression, model). It first meant a symbol in the 1400s; the sense of a class or kind dates from the 1800s, and the verb 'to type' on a typewriter from the late 1800s."
+          },
+          {
+            "term": "type of visa",
+            "chinese": "签证类型",
+            "ipa": "/ˈtaɪp əv ˈvizə/",
+            "originalMeaning": "The category of a visa, determined by its purpose, such as tourism, study, or work.",
+            "synonyms": [
+              "visa type",
+              "visa category",
+              "visa class"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The type of visa you need depends on how long you'll stay and what you'll do.",
+              "She switched to a different type of visa after getting married."
+            ],
+            "historicalEvolution": "A regular 'type of' + noun pattern; Americans often reduce 'type of' to 'type-uh' or replace it with 'kind of'."
+          },
+          {
+            "term": "not my type",
+            "chinese": "不是我喜欢的类型",
+            "ipa": "/ˈnɑt maɪ ˈtaɪp/",
+            "originalMeaning": "Not the kind of person or thing I am attracted to or tend to like. Informal.",
+            "synonyms": [
+              "not my cup of tea",
+              "not my thing"
+            ],
+            "antonyms": [
+              "just my type",
+              "right up my alley"
+            ],
+            "examples": [
+              "He's nice, but honestly he's not my type.",
+              "Horror movies aren't really my type of thing."
+            ],
+            "historicalEvolution": "An informal use of 'type' for a kind of person one finds attractive, common in American speech since the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "taɪp",
-          "fastIpa": "taɪp",
-          "notes": "单音节，y 读双元音 /aɪ/，词尾 p 是清音、收尾干脆。"
+          "slowIpa": "/taɪp/",
+          "fastIpa": "/taɪp/",
+          "carefulSpeakerGuide": "One syllable: TYPE, with the 'eye' diphthong and an aspirated t. End with a clear p; do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "In 'type of' the p links into a weak 'of': 'TIE-puv', often 'TIE-puh' casually.",
+            "Before a consonant the final p may be unreleased: 'type B'."
+          ],
+          "intonationAndChunking": "In 'VIsa type' the first word leads; in 'what TYPE of visa↘' the main stress falls on TYPE, or on VIsa when the type is already known.",
+          "keyDifference": "End with a crisp p and no extra vowel: 'type', not 'tie-pu'."
         },
-        "usageNotes": "海报标音 [taıp] 方向对，本卡按美式写 taɪp。type 作名词是类型，作动词是打字；问类别常用 What type of ...?"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "type",
+              "explanation": "Plural 'types'. Patterns: 'a type of visa', 'this type of', 'all types of'. After 'type of' Americans normally use a singular noun without an article: 'this type of visa' (not 'this type of a visa'). Informal American speech sometimes drops 'of' ('this type visa'), which is nonstandard in writing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an applicant at a laptop compares several printed visa category brochures spread on a desk, finger resting on one of them, close-medium shot, soft window light, all printing blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/taɪp/"
       }
     },
     {
       "id": "21",
       "word": "duration",
       "chinese": "持续时间",
-      "ipa": "dʊˈreɪʃən",
+      "ipa": "/dəˈreɪʃn̩/",
       "image": "vocab/visas/21.webp",
       "analysis": {
-        "sense": "The length of time something lasts, such as a permitted stay.",
-        "definition": "The length of time that something continues, for example how long a visitor may stay in a country or how long a visa remains valid.",
-        "examples": [
-          "The duration of stay is decided at the border.",
-          "Check the duration of your visa before booking flights."
-        ],
-        "forms": [
-          "durations"
-        ],
-        "wordFamily": [
-          {
-            "word": "durable",
-            "pos": "adjective",
-            "chinese": "耐用的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 durare（持续、变硬），与 durable（耐用）同根：持续多久，就是 duration。",
-        "mnemonic": "duration 是『持续多久』：停留多久、有效多久，都问 duration。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'duration' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "条款和表格用语；口语问多久常说 How long?，duration of stay 是入境停留期的固定说法。"
-        },
+        "translation": "期限；持续时间",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国入境时给的停留时长叫 duration of stay，签证页标注 duration of validity（有效期）。",
+          "explanation": "Yes — 'duration' is the standard American word for how long something lasts, as in 'duration of stay'; it is somewhat formal.",
           "evidence": [
-            "美国入境记录写 duration of stay",
-            "签证页标注 duration of validity"
+            "US forms ask for the 'intended duration of stay'.",
+            "The phrase 'duration of status' (D/S) is a US immigration term for students on F-1 visas.",
+            "In conversation people usually ask 'How long are you staying?' instead.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "duration",
+            "chinese": "期限；持续时间",
+            "ipa": "/dʊˈreɪʃən/",
+            "originalMeaning": "The length of time that something lasts or continues, such as how long a visitor may stay. Formal; common on forms and in technical writing.",
+            "synonyms": [
+              "length",
+              "period",
+              "span",
+              "term"
+            ],
+            "antonyms": [],
+            "examples": [
+              "On the form, enter the expected duration of your stay in days.",
+              "The flight's total duration, including the layover, is nineteen hours."
+            ],
+            "historicalEvolution": "From Medieval Latin 'duratio', from Latin 'durare' (to last, harden), from 'durus' (hard). It entered English in the late 1300s, related to 'endure' and 'durable'."
+          },
+          {
+            "term": "duration of stay",
+            "chinese": "停留期限",
+            "ipa": "/dʊˈreɪʃən əv ˈsteɪ/",
+            "originalMeaning": "The length of time a visitor is permitted or plans to remain in a country.",
+            "synonyms": [
+              "length of stay",
+              "authorized stay"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The officer asked about the duration of my stay and where I would be living.",
+              "Your duration of stay is set at the border, not by the visa itself."
+            ],
+            "historicalEvolution": "A formal immigration and hospitality phrase; 'length of stay' is the more common everyday equivalent."
+          },
+          {
+            "term": "for the duration",
+            "chinese": "在整个期间",
+            "ipa": "/fɚ ðə dʊˈreɪʃən/",
+            "originalMeaning": "Until something ends; for as long as a situation lasts.",
+            "synonyms": [
+              "throughout",
+              "until the end",
+              "the whole time"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Once the storm hit, we were stuck in the airport hotel for the duration.",
+              "My mom moved in with us for the duration of my recovery."
+            ],
+            "historicalEvolution": "Popularized in World War I as 'for the duration of the war', often shortened to 'for the duration'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dʊ ˈreɪ ʃən",
-          "fastIpa": "dʊˈreɪʃən",
-          "notes": "三音节，重音在第二音节 /ˈreɪ/；首音节弱读 /dʊ/，别读成『丢瑞深』。"
+          "slowIpa": "/dʊ.ˈreɪ.ʃən/",
+          "fastIpa": "/dəˈreɪʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: duh-RAY-shun, stress on the second. Americans say 'doo' or 'duh' for the first syllable, not 'dyoo'. The r is a clear American r.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /dəˈreɪʃn̩/.",
+            "The ending '-tion' becomes a syllabic n."
+          ],
+          "intonationAndChunking": "In 'duRAtion of STAY', both RA and STAY are stressed, with STAY taking the final fall.",
+          "keyDifference": "Stress RAY, not the first syllable, and drop the British 'dyoo'."
         },
-        "usageNotes": "海报标音 [du'reıʃn] 词尾弱音节未展开，本卡订正为 dʊˈreɪʃən。duration of stay 是入境时给的停留时长，和签证本身的有效期是两回事。"
+        "grammar": {
+          "structure": "Uncountable noun (also countable for a specific length)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "duration",
+              "explanation": "Usually 'the duration of + noun': 'the duration of the program'. Countable for a specific length: 'a duration of six months'. Do not use 'duration' for a fixed future moment; use 'deadline' or 'expiration date'. Related: durable, endure, during."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an international student at a desk marks the end of a stay on a large paper wall calendar with a pen, suitcase in the corner, medium shot, soft daylight, the calendar's printing blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈreɪʃn̩/"
       }
     },
     {
       "id": "22",
       "word": "validity",
       "chinese": "有效期",
-      "ipa": "vəˈlɪdəti",
+      "ipa": "/vəˈlɪɾəɾi/",
       "image": "vocab/visas/22.webp",
       "analysis": {
-        "sense": "The period during which a document or permission is legally effective.",
-        "definition": "The state of being legally effective, and the period for which a visa, passport, or license remains in force before it expires.",
-        "examples": [
-          "Check the validity of your passport before you travel.",
-          "The visa has a validity of ten years."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "valid",
-            "pos": "adjective",
-            "chinese": "有效的"
-          },
-          {
-            "word": "validate",
-            "pos": "verb",
-            "chinese": "使生效；验证"
-          },
-          {
-            "word": "validation",
-            "pos": "noun",
-            "chinese": "验证；确认"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "valid（有效的）加 -ity：valid 源自拉丁语 validus（强壮的、有力的），validity 就是『有法律效力的状态和期限』。",
-        "mnemonic": "valid（有效）加 -ity：有效到什么时候，就是 validity 有效期。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'validity' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "行政和法律用语；period of validity、validity period 指有效期，valid ID 指有效证件。"
-        },
+        "translation": "有效期；有效性",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国签证页的 validity 指签证可用期限。",
+          "explanation": "Yes — 'validity' is used in American visa and passport language for the period a document stays in force, though everyday speech prefers 'valid until' or 'expiration date'.",
           "evidence": [
-            "visa validity 和停留期是两回事",
-            "valid ID 是美国日常固定说法"
+            "Consulate rules say a passport must have 'six months' validity' beyond your stay.",
+            "Visa pages list 'validity' alongside 'number of entries'.",
+            "Americans normally ask 'When does it expire?' rather than about validity.",
+            "In research and law, 'validity' also means soundness: 'the validity of the study'."
           ]
         },
+        "terms": [
+          {
+            "term": "validity",
+            "chinese": "有效期；有效性",
+            "ipa": "/vəˈlɪdəti/",
+            "originalMeaning": "The state of being legally in force, and the period during which a visa, passport, or license remains usable before it expires; also, in reasoning, the quality of being sound.",
+            "synonyms": [
+              "effectiveness",
+              "legality",
+              "term"
+            ],
+            "antonyms": [
+              "invalidity",
+              "expiration"
+            ],
+            "examples": [
+              "Your passport needs at least six months of validity left when you land.",
+              "The visa has ten years of validity, but each stay is limited to six months."
+            ],
+            "historicalEvolution": "From Latin 'validitas' (strength), from 'validus' (strong), from 'valere' (to be strong). It entered English in the 1500s; the legal sense of being in force developed early, and the research sense in the 1900s."
+          },
+          {
+            "term": "valid until",
+            "chinese": "有效期至",
+            "ipa": "/ˈvælɪd ənˈtɪl/",
+            "originalMeaning": "Usable or in force up to a stated date; the everyday way to give a document's expiration.",
+            "synonyms": [
+              "good until",
+              "good through",
+              "expires on"
+            ],
+            "antonyms": [
+              "expired"
+            ],
+            "examples": [
+              "My visa is valid until next March, so I have time to plan.",
+              "This coupon is valid until Sunday."
+            ],
+            "historicalEvolution": "'Valid' entered English in the 1500s from French 'valide'; 'valid until' is standard on tickets, coupons, and official documents."
+          },
+          {
+            "term": "six months' validity",
+            "chinese": "六个月有效期",
+            "ipa": "/ˈsɪks ˈmʌnθs vəˈlɪdəti/",
+            "originalMeaning": "The common rule that a passport must remain valid for at least six months after the traveler's planned stay or arrival.",
+            "synonyms": [
+              "six-month rule"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The airline wouldn't let him board because his passport didn't have six months' validity.",
+              "Check whether the country requires six months' validity before you book."
+            ],
+            "historicalEvolution": "A 20th-century travel rule used by many countries; Americans often call it 'the six-month rule'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "və ˈlɪ də ti",
-          "fastIpa": "vəˈlɪdəti",
-          "notes": "四音节，重音在第二音节 ˈlɪ；首音节弱读 /və/，词尾 -ty 弱读 /ti/。"
+          "slowIpa": "/və.ˈlɪ.də.ti/",
+          "fastIpa": "/vəˈlɪɾəɾi/",
+          "carefulSpeakerGuide": "Four syllables: vuh-LID-uh-tee, stress on the second. Start with a voiced v. The stressed vowel is short 'i' as in 'lid'.",
+          "fastSpeechFeatures": [
+            "Both the d and the t flap: /vəˈlɪɾəɾi/, sounding like 'vuh-LID-uh-dee'.",
+            "The first syllable reduces to schwa: 'vuh', not 'va'."
+          ],
+          "intonationAndChunking": "In 'six months' vaLIDity', MONTHS and LID both stand out, with LID carrying the final prominence.",
+          "keyDifference": "Stress LID, not the first syllable, and use a real voiced v instead of w."
         },
-        "usageNotes": "海报标音 [və'lıdəti] 方向接近，本卡按美式写 vəˈlɪdəti。validity 是有效期；签证 validity 长不等于单次停留久，停留期入境时另定。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "validity",
+              "explanation": "No plural in normal use. Patterns: 'six months of validity', 'six months' validity', 'the validity of a document', 'check the validity'. Adjective: valid ('valid for ten years'); opposite: invalid. Verb: validate."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airline check-in counter, an agent holds a traveler's open passport and points to the photo page while the traveler leans in anxiously, medium shot, bright airport lighting, the passport's printing blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/vəˈlɪɾəɾi/"
       }
     }
   ]

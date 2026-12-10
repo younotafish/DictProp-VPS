@@ -13,1019 +13,1890 @@
       "id": "01",
       "word": "attendance",
       "chinese": "出勤",
-      "ipa": "əˈtɛndəns",
+      "ipa": "/əˈtɛndəns/",
       "image": "vocab/workplace/01.webp",
       "analysis": {
-        "sense": "Being present at work, school, or an event, or the record of who is present.",
-        "definition": "The act of being present at a place such as work or class, or an official record showing who showed up and when.",
-        "examples": [
-          "Attendance is tracked through the badge reader.",
-          "Her attendance has been perfect all year."
-        ],
-        "forms": [
-          "attendances"
-        ],
-        "wordFamily": [
-          {
-            "word": "attend",
-            "pos": "verb",
-            "chinese": "出席；参加"
-          },
-          {
-            "word": "attendant",
-            "pos": "noun",
-            "chinese": "服务员；乘务员"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "absence"
-        ],
-        "confusables": [],
-        "history": "源自 attend，来自拉丁语 attendere（把注意力伸向、留意），-ance 是名词后缀；从『留意到场』发展为『出勤、出席』。",
-        "mnemonic": "attend（出席）+ -ance，出席这件事的记录就是 attendance。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'attendance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和学校行政用语；attendance record、perfect attendance 是固定搭配。"
-        },
+        "translation": "出勤；出席；出勤记录",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司考勤系统里 attendance 是标准词。",
+          "explanation": "Yes — 'attendance' is the standard American word for showing up at work, school, or an event, and for the record of who showed up.",
           "evidence": [
-            "美国公司用 attendance tracking 记录出勤",
-            "学校 perfect attendance award 是常见奖项"
+            "American HR handbooks routinely have an 'attendance policy' covering absences, lateness, and call-outs.",
+            "US schools 'take attendance' every morning, and students get 'perfect attendance' awards.",
+            "News reports give event 'attendance' figures for games, concerts, and conferences.",
+            "Shared with British English; British teachers more often say 'take the register' where Americans say 'take attendance'."
           ]
         },
+        "terms": [
+          {
+            "term": "attendance",
+            "chinese": "出勤；出席",
+            "ipa": "/əˈtɛndəns/",
+            "originalMeaning": "The fact of being present at work, school, or an event regularly or on a given occasion; also the record or number of people present. Neutral, used in HR and school settings.",
+            "synonyms": [
+              "presence",
+              "turnout",
+              "showing up"
+            ],
+            "antonyms": [
+              "absence",
+              "absenteeism"
+            ],
+            "examples": [
+              "Her manager flagged her attendance after she missed four Mondays in a row.",
+              "Attendance at the farmers market has doubled since they moved it to Saturdays."
+            ],
+            "historicalEvolution": "From Old French 'atendance' (waiting, attention), from 'atendre' (to wait for, attend), from Latin 'attendere' (to stretch toward, give heed to). In Middle English it meant waiting on someone as a servant; the sense of simply being present at a place or meeting developed by the 1500s."
+          },
+          {
+            "term": "take attendance",
+            "chinese": "点名；记录出勤",
+            "ipa": "/ˌteɪk əˈtɛndəns/",
+            "originalMeaning": "To check and record who is present, typically by calling names or using a sign-in sheet at the start of a class, shift, or meeting.",
+            "synonyms": [
+              "call roll",
+              "take roll",
+              "do a roll call"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The professor takes attendance with a QR code you scan when you walk in.",
+              "Our shift lead takes attendance at the morning huddle before we open the store."
+            ],
+            "historicalEvolution": "A transparent combination of 'take' in its sense of recording or noting (as in 'take notes') with 'attendance'. It became the everyday American school phrase in the 20th century, alongside the older 'call the roll'."
+          },
+          {
+            "term": "perfect attendance",
+            "chinese": "全勤",
+            "ipa": "/ˌpɝfɪkt əˈtɛndəns/",
+            "originalMeaning": "A record of never being absent over a set period, such as a school year or a work quarter, often rewarded with a certificate or bonus.",
+            "synonyms": [
+              "a clean attendance record",
+              "zero absences"
+            ],
+            "antonyms": [
+              "chronic absenteeism"
+            ],
+            "examples": [
+              "My son got a certificate for perfect attendance in third grade.",
+              "The warehouse pays a fifty-dollar bonus for perfect attendance each month."
+            ],
+            "historicalEvolution": "Formed from 'perfect' in its sense of complete or without fault plus 'attendance'. Perfect-attendance awards spread through American schools and factories in the late 1800s and early 1900s as tools for encouraging punctuality."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈtɛn dəns",
-          "fastIpa": "əˈtɛndəns",
-          "notes": "三音节，重音在第二音节 ˈtɛn；首尾两个音节都弱读成 ə，别把 a 读成 /æ/。"
+          "slowIpa": "/ə.ˈtɛn.dəns/",
+          "fastIpa": "/əˈtɛndəns/",
+          "carefulSpeakerGuide": "Three syllables: uh-TEN-dunce, stress on the second. The first and last vowels are weak schwas; the stressed vowel is a short open 'e' as in 'ten', not 'tan' or 'tain'. End with a clear 'ns', not 'nz'.",
+          "fastSpeechFeatures": [
+            "The unstressed first vowel shrinks to a very short schwa: /ə/.",
+            "In 'take attendance' the k links straight into the schwa: /teɪkəˈtɛndəns/."
+          ],
+          "intonationAndChunking": "Alone: at-TEN-dance↘. In phrases the stress stays on TEN: 'take at-TEN-dance', 'perfect at-TEN-dance', 'at-TEN-dance policy'.",
+          "keyDifference": "Put the stress on TEN and reduce the other two vowels; do not give every syllable equal weight as 'a-ten-dan-si'."
         },
-        "usageNotes": "海报标音 [ə'tendəns] 方向对，本卡按美式写 əˈtɛndəns。attendance 指『出勤/出席』本身或考勤记录；请假缺勤是 absence，迟到是 tardiness，美国学校和公司都常用这两个对照词。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable; countable for a number of people present)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "attendance",
+              "explanation": "Usually no plural: 'Her attendance is excellent', not 'her attendances'. Countable when it means the number present: 'an attendance of 20,000'. Common patterns: 'attendance at a meeting', 'in attendance' (formal: present), 'attendance policy'. Word family: 'attend' (verb, transitive: 'attend a meeting', not 'attend to a meeting'), 'attendee' (person who attends)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an office employee taps an ID badge on a wall-mounted time clock at a building entrance in the morning while coworkers queue behind her with coffee cups; medium shot, soft natural light through glass doors. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈtɛndəns/"
       }
     },
     {
       "id": "02",
       "word": "deadline",
       "chinese": "截止日期",
-      "ipa": "ˈdɛdˌlaɪn",
+      "ipa": "/ˈdɛdlaɪn/",
       "image": "vocab/workplace/02.webp",
       "analysis": {
-        "sense": "The last time by which something must be finished or submitted.",
-        "definition": "A fixed time or date by which a task, application, or payment must be completed, after which it is late or no longer accepted.",
-        "examples": [
-          "The deadline for the report is Friday at 5 p.m.",
-          "We moved the deadline up by two days."
-        ],
-        "forms": [
-          "deadlines"
-        ],
-        "wordFamily": [
-          {
-            "word": "dead",
-            "pos": "adjective",
-            "chinese": "死的；无生气的"
-          },
-          {
-            "word": "line",
-            "pos": "noun",
-            "chinese": "线；界线"
-          }
-        ],
-        "synonyms": [
-          "due date"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "headline"
-        ],
-        "history": "据传源自美国南北战争时期战俘营里的一条『死线』，越线者会被射杀，后来引申为不可逾越的最后期限；这一说法流传很广，但细节未必完全确凿。",
-        "mnemonic": "dead（死）+ line（线）：过了这条线就『死』了，就是最后期限。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'deadline' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "职场高频词；meet/miss/extend a deadline 是最常用的三个动词搭配。"
-        },
+        "translation": "截止日期；最后期限",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国职场和学校都用 deadline 指最后期限。",
+          "status": "american",
+          "explanation": "Yes — 'deadline' is the everyday American word for the time by which work must be done, and the word itself was coined in the US.",
           "evidence": [
-            "美国大学申请页标注 application deadline",
-            "meet the deadline 是美国职场固定说法"
+            "American offices constantly talk about 'meeting', 'missing', and 'pushing back' deadlines.",
+            "Government and school notices use it for applications and filings, e.g. the April 15 tax deadline.",
+            "The word originated in American English and has since spread to all varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "deadline",
+            "chinese": "截止日期；最后期限",
+            "ipa": "/ˈdɛdˌlaɪn/",
+            "originalMeaning": "A fixed date or time by which a task, payment, or submission must be completed. Neutral, used at work, in school, and in official notices.",
+            "synonyms": [
+              "due date",
+              "cutoff",
+              "time limit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The deadline for open enrollment is Friday at midnight.",
+              "I can't come out tonight; I have a deadline at nine tomorrow morning."
+            ],
+            "historicalEvolution": "First recorded in the American Civil War for a line around a prison camp beyond which prisoners could be shot. By the 1920s newspapers used it for the time copy had to be ready for printing, and from there it became the general word for a time limit."
+          },
+          {
+            "term": "meet a deadline",
+            "chinese": "按期完成",
+            "ipa": "/ˌmit ə ˈdɛdˌlaɪn/",
+            "originalMeaning": "To finish required work by the agreed time.",
+            "synonyms": [
+              "make a deadline",
+              "finish on time",
+              "deliver on time"
+            ],
+            "antonyms": [
+              "miss a deadline"
+            ],
+            "examples": [
+              "We pulled two late nights to meet the deadline for the grant.",
+              "If the contractor doesn't meet the deadline, he pays a penalty for each day."
+            ],
+            "historicalEvolution": "Uses 'meet' in its sense of satisfying a requirement, as in 'meet a standard' or 'meet expectations'. The collocation grew common in 20th-century newspaper and business English."
+          },
+          {
+            "term": "tight deadline",
+            "chinese": "期限紧迫",
+            "ipa": "/ˌtaɪt ˈdɛdˌlaɪn/",
+            "originalMeaning": "A deadline that leaves very little time to do the work.",
+            "synonyms": [
+              "short turnaround",
+              "crunch"
+            ],
+            "antonyms": [
+              "generous deadline",
+              "plenty of lead time"
+            ],
+            "examples": [
+              "We're on a tight deadline, so let's skip the long intro and get to the numbers.",
+              "Planning a wedding in six weeks is a tight deadline."
+            ],
+            "historicalEvolution": "'Tight' in the sense of limited or with little room, applied to time and money from the 1800s on ('money is tight'); paired with 'deadline' in 20th-century business usage."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɛd ˌlaɪn",
-          "fastIpa": "ˈdɛdˌlaɪn",
-          "notes": "两音节复合词，前主重音后次重音 ˈdɛdˌlaɪn；line 读 /laɪn/，结尾是 n 不是 m。"
+          "slowIpa": "/ˈdɛd.ˌlaɪn/",
+          "fastIpa": "/ˈdɛdlaɪn/",
+          "carefulSpeakerGuide": "Two syllables: DED-line, main stress on DED. The first vowel is short 'e' as in 'bed'; 'line' rhymes with 'fine'. Keep the d at the end of 'dead' and go straight into l with no vowel between them.",
+          "fastSpeechFeatures": [
+            "The d of 'dead' is unreleased before l: the tongue stays up and the air escapes sideways as the l starts.",
+            "In 'meet a deadline' the t flaps: /ˈmiɾə ˈdɛdlaɪn/."
+          ],
+          "intonationAndChunking": "Alone: DEAD-line↘. In phrases the adjective or verb also gets stress: 'MEET the DEADline', 'a TIGHT DEADline', 'MISS the DEADline'.",
+          "keyDifference": "Say 'dead' with a short vowel and a held d, not 'day-d' or 'deh-duh-line'."
         },
-        "usageNotes": "⚠️ 海报标音 ['dedlam] 把结尾的 n 写成了 m，本卡订正为 ˈdɛdˌlaɪn。deadline 强调『最后期限』，日常作业的到期日也可说 due date；赶在期限前完成是 meet the deadline，错过是 miss the deadline。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "deadline",
+              "explanation": "Plural 'deadlines'. Prepositions: 'the deadline for applications', 'a deadline of March 1', 'by the deadline', 'ahead of the deadline', 'past the deadline'. Common verbs: meet, miss, make, set, extend, push back. Do not say 'the deadline is due'; say 'the deadline is Friday' or 'it's due Friday'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a stressed young professional works late at a desk in a dark open-plan office, laptop glowing, a wall clock nearing midnight behind her and a calendar on the desk with one date circled in red; medium shot, cool monitor light with a warm desk lamp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɛdlaɪn/"
       }
     },
     {
       "id": "03",
       "word": "project",
       "chinese": "项目",
-      "ipa": "ˈprɑdʒɛkt",
+      "ipa": "/ˈprɑdʒɛk(t)/",
       "image": "vocab/workplace/03.webp",
       "analysis": {
-        "sense": "A planned piece of work with a goal, done over a period of time.",
-        "definition": "A planned undertaking with a specific goal and timeline, such as building a product feature, writing a report, or renovating an office.",
-        "examples": [
-          "She leads a project to redesign the app.",
-          "The project is due at the end of the quarter."
-        ],
-        "forms": [
-          "projects"
-        ],
-        "wordFamily": [
-          {
-            "word": "project",
-            "pos": "verb",
-            "chinese": "投射；预计"
-          },
-          {
-            "word": "projection",
-            "pos": "noun",
-            "chinese": "预测；投影"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 proicere（向前抛出），pro- 向前 + iacere 扔；先有『抛出去的方案』，再发展为『项目、工程』。",
-        "mnemonic": "把想法『抛』到前面去推进，就是一个 project 项目。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'project' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；project manager、project deadline、side project 都是美国高频搭配。"
-        },
+        "translation": "项目；工程；计划",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国科技公司 project 是日常工作单位。",
+          "explanation": "Yes — 'project' is the normal American word for a planned piece of work with a goal and timeline, at work and in school.",
           "evidence": [
-            "美国公司岗位名 project manager 极常见",
-            "side project 指业余项目"
+            "Job titles such as 'project manager' and tools described as 'project management software' are everywhere in American workplaces.",
+            "American students do 'group projects' and 'science projects'.",
+            "In American English 'the projects' also means public housing, so context matters for the plural with 'the'."
           ]
         },
+        "terms": [
+          {
+            "term": "project",
+            "chinese": "项目；工程",
+            "ipa": "/ˈprɑˌdʒɛkt/",
+            "originalMeaning": "A planned piece of work with a specific goal, carried out over a period of time, often by a team. Neutral; the verb 'project' (to forecast, to throw forward) is stressed differently.",
+            "synonyms": [
+              "initiative",
+              "undertaking",
+              "assignment",
+              "venture"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The website redesign is my biggest project this quarter.",
+              "We spent the whole weekend on a backyard project: building a fence."
+            ],
+            "historicalEvolution": "From Latin 'proiectum' (something thrown forward), from 'proicere' (to throw forth). In late Middle English it meant a design or plan; the modern sense of an organized piece of work with a goal developed by the 1600s and spread widely in 20th-century business and school use."
+          },
+          {
+            "term": "side project",
+            "chinese": "副业项目；业余项目",
+            "ipa": "/ˈsaɪd ˌprɑdʒɛkt/",
+            "originalMeaning": "A project someone works on outside their main job or main responsibilities, often for interest, learning, or extra income.",
+            "synonyms": [
+              "side hustle",
+              "passion project",
+              "hobby project"
+            ],
+            "antonyms": [
+              "day job",
+              "main project"
+            ],
+            "examples": [
+              "His side project, a budgeting app, now makes more money than his day job.",
+              "She keeps a side project going just to try out new design tools."
+            ],
+            "historicalEvolution": "Built from 'side' in its sense of secondary or subsidiary (as in 'side dish') plus 'project'. It became common in American tech and creative circles in the 2000s."
+          },
+          {
+            "term": "project manager",
+            "chinese": "项目经理",
+            "ipa": "/ˈprɑdʒɛkt ˌmænɪdʒɚ/",
+            "originalMeaning": "The person responsible for planning a project, tracking its schedule and budget, and coordinating the people working on it.",
+            "synonyms": [
+              "PM",
+              "project lead",
+              "program manager"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The project manager sent out a revised timeline after the client changed the scope.",
+              "Before tech, she was a project manager for a construction company."
+            ],
+            "historicalEvolution": "A job title from mid-20th-century American engineering and defense industries, where large projects needed a single coordinator. It is now standard across business."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɑ dʒɛkt",
-          "fastIpa": "ˈprɑdʒɛkt",
-          "notes": "名词重音在第一音节 ˈprɑdʒɛkt，j 读 /dʒ/；注意动词 project（投射、预计）重音移到第二音节 prəˈdʒɛkt。"
+          "slowIpa": "/ˈprɑ.ˌdʒɛkt/",
+          "fastIpa": "/ˈprɑdʒɛk(t)/",
+          "carefulSpeakerGuide": "As a noun: PRAH-ject, stress on the first syllable, with an open 'ah' as in 'father'. As a verb it is pro-JECT. Finish with both k and t; Chinese speakers often drop them or add a vowel after them.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped or unreleased before a consonant: 'project manager' /ˈprɑdʒɛk ˈmænɪdʒɚ/.",
+            "In GA the first vowel is the open 'ah' /ɑ/, not the rounded British /ɒ/."
+          ],
+          "intonationAndChunking": "Alone: PRO-ject↘. In compounds the first word carries the main stress: 'SIDE project', 'GROUP project', 'PROJECT manager'.",
+          "keyDifference": "Stress the noun on the first syllable (PRAH-ject); stressing the second makes it sound like the verb."
         },
-        "usageNotes": "海报标音 ['prodʒekt] 中 ʒ 字形应为 /dʒ/，本卡按美式写 ˈprɑdʒɛkt。⚠️ 名词『项目』重音在前，动词『投射/预计』重音在后，读错重音听者会先愣一下。"
+        "grammar": {
+          "structure": "Countable noun (also a verb with a different stress)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "project",
+              "explanation": "Plural 'projects'. Prepositions: 'work on a project', 'a project on climate change' (school), 'the project for the client'. Common verbs: launch, lead, manage, wrap up, put on hold. Noun-verb stress pair: noun PROject, verb proJECT ('Sales are projected to rise')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small team stands around a whiteboard wall covered in sticky notes arranged in columns, one woman moving a note while others discuss the plan; medium-wide shot in a bright modern office, daylight from large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑdʒɛk(t)/"
       }
     },
     {
       "id": "04",
       "word": "report",
       "chinese": "报告",
-      "ipa": "rɪˈpɔrt",
+      "ipa": "/rəˈpɔrt/",
       "image": "vocab/workplace/04.webp",
       "analysis": {
-        "sense": "A written or spoken account that gives information about something.",
-        "definition": "A document or spoken account that presents facts, findings, or progress, such as a weekly status report or a research report.",
-        "examples": [
-          "Please send me the report by noon.",
-          "The report shows sales grew 10 percent."
-        ],
-        "forms": [
-          "reports"
-        ],
-        "wordFamily": [
-          {
-            "word": "reporter",
-            "pos": "noun",
-            "chinese": "记者"
-          },
-          {
-            "word": "reportedly",
-            "pos": "adverb",
-            "chinese": "据报道"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 reportare（带回来、回报），re- 回 + portare 携带；把信息『带回来』给上级，就是报告。",
-        "mnemonic": "re（回）+ port（带）：把消息带回来，就是 report 报告。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'report' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；status report、annual report、report to（向……汇报）都是固定用法。"
-        },
+        "translation": "报告；报道",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司 weekly report、annual report 都是标准说法。",
+          "explanation": "Yes — 'report' is the standard American word for a document or spoken account that presents facts, findings, or progress.",
           "evidence": [
-            "美国上市公司每年发布 annual report",
-            "direct report 在美国职场指直接下属"
+            "American offices produce 'status reports', 'quarterly reports', and 'expense reports'.",
+            "Schools send home 'report cards' and assign 'book reports'.",
+            "As a verb, 'report to' is how Americans state who their boss is: 'I report to the CFO'."
           ]
         },
+        "terms": [
+          {
+            "term": "report",
+            "chinese": "报告",
+            "ipa": "/rɪˈpɔrt/",
+            "originalMeaning": "A document or spoken account that presents facts, findings, or progress on a subject, usually for a manager, client, or official body.",
+            "synonyms": [
+              "account",
+              "write-up",
+              "summary",
+              "briefing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I need the sales report on my desk by Thursday.",
+              "According to a police report, the driver ran a red light."
+            ],
+            "historicalEvolution": "From Old French 'report' (account), from 'reporter' (to carry back), from Latin 'reportare' ('re-' back + 'portare' to carry). In Middle English it meant an account brought back; the sense of a formal written document is recorded from the 1600s."
+          },
+          {
+            "term": "report to",
+            "chinese": "向……汇报；直属于（某上司）",
+            "ipa": "/rɪˈpɔrt tu/",
+            "originalMeaning": "To be directly supervised by someone in an organization; also to go to a place or person and announce that you have arrived.",
+            "synonyms": [
+              "work under",
+              "answer to"
+            ],
+            "antonyms": [
+              "manage",
+              "supervise"
+            ],
+            "examples": [
+              "In the new structure, the design team reports to the head of product.",
+              "New hires should report to the front desk at 8:30 on Monday."
+            ],
+            "historicalEvolution": "The 'present yourself' sense comes from military usage ('report for duty'), recorded from the 1800s. The 'be supervised by' sense spread with 20th-century corporate organization charts."
+          },
+          {
+            "term": "expense report",
+            "chinese": "报销单；费用报告",
+            "ipa": "/ɪkˈspɛns rɪˌpɔrt/",
+            "originalMeaning": "A form an employee submits listing work-related costs, with receipts, so the company will pay them back.",
+            "synonyms": [
+              "reimbursement request",
+              "expense claim"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't forget to file an expense report for the client dinner.",
+              "Finance rejected my expense report because I lost the hotel receipt."
+            ],
+            "historicalEvolution": "A 20th-century American business compound of 'expense' and 'report'. British offices more often say 'expense claim' or 'expenses claim'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈpɔrt",
-          "fastIpa": "rɪˈpɔrt",
-          "notes": "两音节，重音在第二音节 rɪˈpɔrt；or 读 /ɔr/ 带儿化，别读成长 o 加 r 两段。"
+          "slowIpa": "/rɪ.ˈpɔrt/",
+          "fastIpa": "/rəˈpɔrt/",
+          "carefulSpeakerGuide": "Two syllables: ri-PORT, stress on the second for both noun and verb. Begin with a real American r, lips slightly rounded, not an l. The stressed vowel is 'or' with a strong r, and end with a clear t.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces toward schwa: /rə/.",
+            "Before a vowel the final t flaps: 'report it' /rəˈpɔrɾɪt/.",
+            "In 'report to' the two t sounds merge into one: /rəˈpɔr tə/."
+          ],
+          "intonationAndChunking": "Alone: re-PORT↘. In compounds the first noun carries the main stress: 'STATUS report', 'EXPENSE report', 'REPORT card'.",
+          "keyDifference": "Stress the second syllable and pronounce the r in 'port'; a stressed first syllable or a dropped r sounds foreign."
         },
-        "usageNotes": "海报标音 [rɪ'po:rt] 把元音写成长 o，本卡按美式写 rɪˈpɔrt。⚠️ 与《办理入职》主题里的 report 分清：那是动词『报到』，本词是名词『报告』，读音相同，靠词性和语境区分。职场里 direct report 还指『直接下属』。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "report",
+              "explanation": "Plural 'reports'. Prepositions: 'a report on the market', 'a report from the auditors', 'a report to the board'. Verbs: write, file, submit, issue, pull (data: 'pull a report'). The verb is regular ('reported') and is used as 'report something', 'report to someone', 'report that…'. Word family: 'reporter', 'reporting'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a manager in a glass-walled conference room flips through a bound printed report with charts while a colleague points to a page; medium close-up, soft daylight from a window, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈpɔrt/"
       }
     },
     {
       "id": "05",
       "word": "resignation",
       "chinese": "辞职",
-      "ipa": "ˌrɛzɪɡˈneɪʃən",
+      "ipa": "/ˌrɛzɪɡˈneɪʃn̩/",
       "image": "vocab/workplace/05.webp",
       "analysis": {
-        "sense": "The act of officially leaving a job, or a letter saying you are leaving.",
-        "definition": "A formal statement, often in writing, that you are leaving your job or position; also the act of resigning itself.",
-        "examples": [
-          "She handed in her resignation on Monday.",
-          "His resignation takes effect in two weeks."
-        ],
-        "forms": [
-          "resignations"
-        ],
-        "wordFamily": [
-          {
-            "word": "resign",
-            "pos": "verb",
-            "chinese": "辞职；辞去"
-          },
-          {
-            "word": "resigned",
-            "pos": "adjective",
-            "chinese": "顺从的；已辞职的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 resign，来自拉丁语 resignare（拆封、交还），re- 回 + signare 盖章签字；把印章交回去，就是辞去职务。",
-        "mnemonic": "re（交回）+ sign（签字盖章）：把章交回去，就是 resignation 辞职。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'resignation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "正式职场用语；hand in / submit your resignation 是标准搭配，口语里更常直接说 quit。"
-        },
+        "translation": "辞职；辞呈",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司离职流程里 resignation letter 是标准文件。",
+          "explanation": "Yes — 'resignation' is the standard word for formally leaving a job, used in American HR, news, and office talk, though in casual speech Americans usually just say they 'quit'.",
           "evidence": [
-            "美国职场 resignation letter 是正式辞职信",
-            "two weeks' notice 是美国辞职惯例说法"
+            "American news reports a CEO's or official's 'resignation'.",
+            "HR asks for a 'resignation letter' with two weeks' notice.",
+            "In everyday talk Americans say 'I quit' or 'I put in my notice' more than 'I resigned'.",
+            "It also has a separate sense of calm acceptance of something bad ('a sigh of resignation')."
           ]
         },
+        "terms": [
+          {
+            "term": "resignation",
+            "chinese": "辞职；辞呈",
+            "ipa": "/ˌrɛzɪɡˈneɪʃən/",
+            "originalMeaning": "The act of formally giving up a job or position, or the letter or statement announcing it. Formal; casual speech prefers 'quitting'.",
+            "synonyms": [
+              "notice",
+              "departure",
+              "stepping down"
+            ],
+            "antonyms": [
+              "appointment",
+              "hiring"
+            ],
+            "examples": [
+              "The senator announced his resignation after the scandal broke.",
+              "She handed her resignation to her manager on Monday and offered to train her replacement."
+            ],
+            "historicalEvolution": "From Old French 'resignation', from Medieval Latin 'resignatio', from Latin 'resignare' (to unseal, give back). It was used from the 1300s for giving up an office, especially a church post; the meaning of quitting any job followed."
+          },
+          {
+            "term": "hand in one's resignation",
+            "chinese": "递交辞呈",
+            "ipa": "/ˌhænd ˈɪn wʌnz ˌrɛzɪɡˈneɪʃən/",
+            "originalMeaning": "To formally tell your employer, usually in writing, that you are leaving your job.",
+            "synonyms": [
+              "submit one's resignation",
+              "put in one's notice",
+              "give notice"
+            ],
+            "antonyms": [
+              "accept an offer",
+              "sign on"
+            ],
+            "examples": [
+              "He handed in his resignation the day after his bonus cleared.",
+              "If you hand in your resignation, expect them to make a counteroffer."
+            ],
+            "historicalEvolution": "Combines the phrasal verb 'hand in' (submit), recorded from the 1700s, with 'resignation' in its sense of a resignation letter. Formal variants include 'tender one's resignation'."
+          },
+          {
+            "term": "resignation letter",
+            "chinese": "辞职信",
+            "ipa": "/ˌrɛzɪɡˈneɪʃən ˌlɛɾɚ/",
+            "originalMeaning": "A short formal letter or email telling an employer you are leaving, usually stating your last day.",
+            "synonyms": [
+              "letter of resignation",
+              "notice letter"
+            ],
+            "antonyms": [
+              "offer letter"
+            ],
+            "examples": [
+              "Keep your resignation letter short and polite, and include your last day.",
+              "I drafted my resignation letter three times before I sent it."
+            ],
+            "historicalEvolution": "A modern compound of 'resignation' and 'letter'; the older, more formal form is 'letter of resignation'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌrɛ zɪɡ ˈneɪ ʃən",
-          "fastIpa": "ˌrɛzɪɡˈneɪʃən",
-          "notes": "四音节，主重音在第三音节 ˈneɪ，词首有次重音；g 要发音 /ɡ/，别吞掉。"
+          "slowIpa": "/ˌrɛ.zɪɡ.ˈneɪ.ʃən/",
+          "fastIpa": "/ˌrɛzɪɡˈneɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: rez-ig-NAY-shun, main stress on NAY, lighter stress on REZ. The s sounds like z, and the g is pronounced here even though it is silent in 'resign'. The ending -tion is a weak 'shun'.",
+          "fastSpeechFeatures": [
+            "The final syllable becomes a syllabic n: /ʃn̩/.",
+            "The g and n blend tightly with no vowel between them: /ɡˈn/."
+          ],
+          "intonationAndChunking": "Alone: rez-ig-NA-tion↘. In phrases: 'hand IN my rez-ig-NA-tion', 'res-ig-NA-tion letter' with the main beat still on NA.",
+          "keyDifference": "Pronounce the g (rez-ig-NAY-shun) even though 'resign' has a silent g, and use z, not s."
         },
-        "usageNotes": "海报标音 [,rezɪɡ'neɪʃn] 方向对，本卡按美式写全词尾弱音节 ˌrɛzɪɡˈneɪʃən。口语说『我辞职了』常用 I quit；resignation 更正式，多用于辞职信和新闻报道。"
+        "grammar": {
+          "structure": "Noun (countable for the act or letter; uncountable for the attitude of acceptance)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "resignation",
+              "explanation": "Plural 'resignations' ('a wave of resignations'). Possessive patterns: 'his resignation from the board', 'her resignation as CEO'. Verbs: hand in, submit, tender (formal), accept, announce. Word family: 'resign' (verb, silent g; 'resign from a job'), 'resigned' (adjective: accepting something bad). Uncountable when it means acceptance: 'with quiet resignation'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an employee slides a folded sealed envelope across a manager's desk while the manager looks up with surprise; a half-packed cardboard box with a plant sits on a chair nearby; medium shot in a quiet office, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌrɛzɪɡˈneɪʃn̩/"
       }
     },
     {
       "id": "06",
       "word": "budget",
       "chinese": "预算",
-      "ipa": "ˈbʌdʒɪt",
+      "ipa": "/ˈbʌdʒɪt/",
       "image": "vocab/workplace/06.webp",
       "analysis": {
-        "sense": "A plan for how much money will be spent, or the amount available to spend.",
-        "definition": "A financial plan that sets how much money can be spent on something over a period, or the total amount of money available for a purpose.",
-        "examples": [
-          "We need to stay within budget this quarter.",
-          "The project budget is fifty thousand dollars."
-        ],
-        "forms": [
-          "budgets"
-        ],
-        "wordFamily": [
-          {
-            "word": "budgetary",
-            "pos": "adjective",
-            "chinese": "预算的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 bougette（小皮包），据传英国财政大臣向议会提交财政计划时把文件装在皮包里打开，budget 于是成了『预算』。",
-        "mnemonic": "财政大臣打开小皮包公布花钱计划，就是 budget 预算。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'budget' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和家庭财务通用词；within budget、over budget、budget cut 都是高频搭配。"
-        },
+        "translation": "预算；经费",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司和家庭都用 budget 管理开支。",
+          "explanation": "Yes — 'budget' is the normal American word for planned spending and for the money available for something, at work, in government, and at home.",
           "evidence": [
-            "美国人常用 budget app 记账",
-            "on a budget 在美国指手头紧、精打细算"
+            "American companies set annual budgets, and projects come in 'on budget' or 'over budget'.",
+            "Congress fights over the 'federal budget'; cities announce 'budget cuts'.",
+            "As an adjective it means cheap: 'budget airline', 'budget hotel'.",
+            "In the UK 'the Budget' is also the Chancellor's yearly announcement; Americans don't use it that way."
           ]
         },
+        "terms": [
+          {
+            "term": "budget",
+            "chinese": "预算；经费",
+            "ipa": "/ˈbʌdʒɪt/",
+            "originalMeaning": "A plan setting how much money can be spent on something over a period, or the total amount of money available for a purpose.",
+            "synonyms": [
+              "spending plan",
+              "allocation",
+              "funds"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our team's travel budget was cut in half this year.",
+              "We set a monthly grocery budget of six hundred dollars."
+            ],
+            "historicalEvolution": "From Old French 'bougette' (small leather bag or pouch), a diminutive of 'bouge' (bag), from Latin 'bulga'. In English it first meant a pouch or its contents; in 18th-century Britain the Chancellor was said to 'open the budget' when presenting the yearly finances, which gave the modern financial sense."
+          },
+          {
+            "term": "over budget",
+            "chinese": "超出预算",
+            "ipa": "/ˌoʊvɚ ˈbʌdʒɪt/",
+            "originalMeaning": "Costing more than the amount planned. The opposite, 'under budget', means costing less; 'on budget' means costing what was planned.",
+            "synonyms": [
+              "over cost",
+              "in the red"
+            ],
+            "antonyms": [
+              "under budget",
+              "on budget"
+            ],
+            "examples": [
+              "The stadium came in two years late and three hundred million dollars over budget.",
+              "We went way over budget on the kitchen remodel."
+            ],
+            "historicalEvolution": "Uses 'over' in its sense of exceeding a limit plus 'budget'. The pattern 'over/under/on budget' became standard in 20th-century business and project reporting."
+          },
+          {
+            "term": "on a budget",
+            "chinese": "精打细算；手头紧",
+            "ipa": "/ˌɑn ə ˈbʌdʒɪt/",
+            "originalMeaning": "Spending carefully because you have a limited amount of money.",
+            "synonyms": [
+              "on a shoestring",
+              "cheaply",
+              "frugally"
+            ],
+            "antonyms": [
+              "money is no object",
+              "splurging"
+            ],
+            "examples": [
+              "We're on a budget this month, so let's cook at home.",
+              "She runs a popular blog about traveling Europe on a budget."
+            ],
+            "historicalEvolution": "Formed from 'budget' in its general sense of a spending plan; the phrase 'on a budget' became a common American lifestyle expression in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌ dʒɪt",
-          "fastIpa": "ˈbʌdʒɪt",
-          "notes": "两音节，重音在第一音节 ˈbʌdʒɪt；g 读 /dʒ/，词尾 t 轻读。"
+          "slowIpa": "/ˈbʌ.dʒɪt/",
+          "fastIpa": "/ˈbʌdʒɪt/",
+          "carefulSpeakerGuide": "Two syllables: BUJ-it, stress on the first. The first vowel is the short 'u' of 'cup'; the d is silent, so 'dg' is one sound, the j in 'jump'. The second syllable is short and weak, ending in a real t.",
+          "fastSpeechFeatures": [
+            "Before a vowel the final t flaps: 'budget it' /ˈbʌdʒɪɾɪt/.",
+            "Before a consonant the t is often unreleased: 'budget cuts' /ˈbʌdʒɪt̚ kʌts/."
+          ],
+          "intonationAndChunking": "Alone: BUD-get↘. In phrases: 'Over BUDget', 'on a BUDget', 'BUDget cuts' with BUD as the main beat in each.",
+          "keyDifference": "Say 'dg' as a single j sound and keep the second syllable short: BUJ-it, not 'bud-get' with a hard g."
         },
-        "usageNotes": "海报标音 ['bʌdʒɪt] 中 ʒ 字形应为 /dʒ/，本卡按美式写 ˈbʌdʒɪt。budget 既可作名词『预算』也可作动词『做预算』；on a budget 不是『在预算上』，而是『预算有限、省着花』。"
+        "grammar": {
+          "structure": "Countable noun (also a verb and an attributive adjective)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "budget",
+              "explanation": "Plural 'budgets'. Prepositions: 'a budget for marketing', 'a budget of $50,000', 'within budget'. As a verb: 'budget $200 for gifts', 'budget for something'. As an adjective before a noun it means low-cost: 'budget airline'. Word family: 'budgetary' (formal adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two colleagues at a desk review a spreadsheet of numbers on a large monitor, one holding a calculator and pointing at a column while the other takes notes; medium shot in a modern office, soft overhead and window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌdʒɪt/"
       }
     },
     {
       "id": "07",
       "word": "vacation",
       "chinese": "假期",
-      "ipa": "veɪˈkeɪʃən",
+      "ipa": "/veɪˈkeɪʃn̩/",
       "image": "vocab/workplace/07.webp",
       "analysis": {
-        "sense": "Time away from work or school for rest and travel.",
-        "definition": "A period of time when you are away from work or school to rest, travel, or relax; also the trip you take during that time.",
-        "examples": [
-          "We're taking a vacation in Hawaii next month.",
-          "She has ten vacation days left this year."
-        ],
-        "forms": [
-          "vacations"
-        ],
-        "wordFamily": [
-          {
-            "word": "vacate",
-            "pos": "verb",
-            "chinese": "腾出；离开"
-          },
-          {
-            "word": "vacant",
-            "pos": "adjective",
-            "chinese": "空着的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 vacare（空着、闲着），vacation 本义是『空出来的时间』，后来专指离开工作去休息的假期。",
-        "mnemonic": "vac- 是『空』：把工作清空一段时间，就是 vacation 假期。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'vacation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国日常高频词；vacation days、on vacation、vacation time 都是固定说法。"
-        },
+        "translation": "假期；休假",
         "americanEnglish": {
           "status": "american",
-          "explanation": "『假期、休假旅行』义是美式标志词；英式日常更常说 holiday，holiday 在美国主要指法定节假日。",
+          "explanation": "Yes — 'vacation' is the American word for time off work or school to rest or travel; British English usually says 'holiday' or 'holidays' for this.",
           "evidence": [
-            "美国公司福利写 paid vacation days",
-            "美国人问 How was your vacation 是寒暄常句"
+            "Americans say 'I'm on vacation next week'; a British speaker would say 'I'm on holiday'.",
+            "US job offers list 'paid vacation' or 'vacation days', often folded into 'PTO' (paid time off).",
+            "In American English 'holiday' mainly means a public or religious day off like Thanksgiving, not a personal trip.",
+            "British English uses 'vacation' mainly for university breaks, so the personal-trip sense is distinctly American."
           ]
         },
+        "terms": [
+          {
+            "term": "vacation",
+            "chinese": "假期；休假",
+            "ipa": "/veɪˈkeɪʃən/",
+            "originalMeaning": "A period away from work or school for rest, travel, or recreation; also the trip taken during that time.",
+            "synonyms": [
+              "time off",
+              "trip",
+              "getaway",
+              "leave"
+            ],
+            "antonyms": [
+              "workday",
+              "staycation"
+            ],
+            "examples": [
+              "We're taking a week-long vacation in Maine this August.",
+              "I have twelve vacation days left, and they don't roll over."
+            ],
+            "historicalEvolution": "From Latin 'vacatio' (freedom, exemption), from 'vacare' (to be empty, be free). In Middle English it meant freedom from duties; in 19th-century America it became the ordinary word for a work or school break, while Britain kept 'holiday'."
+          },
+          {
+            "term": "on vacation",
+            "chinese": "在休假",
+            "ipa": "/ˌɑn veɪˈkeɪʃən/",
+            "originalMeaning": "Away from work or school during a period of time off, often traveling.",
+            "synonyms": [
+              "away",
+              "out of the office",
+              "off"
+            ],
+            "antonyms": [
+              "at work",
+              "on duty"
+            ],
+            "examples": [
+              "Sorry for the slow reply; I'm on vacation until the twelfth.",
+              "Our neighbors are on vacation, so we're watering their plants."
+            ],
+            "historicalEvolution": "Formed on the pattern of 'on leave' and 'on holiday', using 'on' for a state or activity someone is in. Common in American English since the late 1800s."
+          },
+          {
+            "term": "take a vacation",
+            "chinese": "去度假；休假",
+            "ipa": "/ˌteɪk ə veɪˈkeɪʃən/",
+            "originalMeaning": "To use time off from work or school, usually to travel or rest.",
+            "synonyms": [
+              "take time off",
+              "get away",
+              "go on vacation"
+            ],
+            "antonyms": [
+              "work through",
+              "skip vacation"
+            ],
+            "examples": [
+              "You've been working nonstop since spring; you really need to take a vacation.",
+              "We take a vacation every winter to visit my wife's family in Florida."
+            ],
+            "historicalEvolution": "Uses 'take' as in 'take a break' or 'take leave'. The phrase is standard American English from the late 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "veɪ ˈkeɪ ʃən",
-          "fastIpa": "veɪˈkeɪʃən",
-          "notes": "三音节，重音在第二音节 ˈkeɪ；首音节读 /veɪ/，不是 /və/，更没有 r 音。"
+          "slowIpa": "/veɪ.ˈkeɪ.ʃən/",
+          "fastIpa": "/veɪˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: vay-KAY-shun, stress on the second. Start with a real v, upper teeth touching the lower lip; do not round the lips into w. The ending -tion is a weak 'shun'.",
+          "fastSpeechFeatures": [
+            "The last syllable becomes a syllabic n: /ʃn̩/.",
+            "The first vowel is often reduced in fast speech: /vəˈkeɪʃn̩/."
+          ],
+          "intonationAndChunking": "Alone: va-CA-tion↘. In phrases: 'I'm on va-CA-tion', 'take a va-CA-tion', 'va-CA-tion days', with the main beat on CA.",
+          "keyDifference": "Make the first sound a buzzing v with teeth on the lip, not w ('wa-cation')."
         },
-        "usageNotes": "⚠️ 海报标音 [ver'keɪʃn] 多了一个 r 音，本卡订正为 veɪˈkeɪʃən。⚠️ 在美国说假期用 vacation；holiday 多指感恩节、圣诞节这类法定节假日。带薪假期在美国公司常缩写为 PTO。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable); also an intransitive verb in American English",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vacation",
+              "explanation": "Countable for a trip ('a vacation', 'two vacations a year'); often uncountable after 'on' ('on vacation', no article). Prepositions: 'on vacation', 'a vacation in Italy', 'vacation from work'. American English also uses it as a verb: 'They vacation in Cape Cod every summer.' Word family: 'vacationer' (American; British 'holidaymaker')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a relaxed couple in sun hats lounge on beach chairs under an umbrella on a sunny coastline, a laptop closed and a book open, waves in the background; wide shot, bright natural midday light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/veɪˈkeɪʃn̩/"
       }
     },
     {
       "id": "08",
       "word": "client",
       "chinese": "客户",
-      "ipa": "ˈklaɪənt",
+      "ipa": "/ˈklaɪn̩t/",
       "image": "vocab/workplace/08.webp",
       "analysis": {
-        "sense": "A person or company that pays for professional services.",
-        "definition": "A person or organization that buys professional services, such as legal, consulting, or design work, from a person or firm.",
-        "examples": [
-          "Our biggest client renewed the contract.",
-          "She meets clients at their offices."
-        ],
-        "forms": [
-          "clients"
-        ],
-        "wordFamily": [
-          {
-            "word": "clientele",
-            "pos": "noun",
-            "chinese": "客户群"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 cliens（受庇护者、依附者），古罗马平民依附贵族寻求庇护，后来发展为『接受专业服务的人』。",
-        "mnemonic": "古代受贵族庇护的人，今天就是接受专业服务的 client 客户。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'client' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "专业服务行业用语；client meeting、client base 是固定搭配，零售业更常用 customer。"
-        },
+        "translation": "客户；委托人",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国律所、咨询公司都称服务对象为 client。",
+          "explanation": "Yes — 'client' is the standard American word for a person or organization that pays for professional services such as legal, consulting, design, or financial work.",
           "evidence": [
-            "美国律所称当事人为 client",
-            "client-facing role 是美国招聘高频词"
+            "Lawyers, accountants, agencies, and consultants in the US all speak of 'clients'.",
+            "Americans distinguish 'clients' (services) from 'customers' (goods in a store) and 'patients' (doctors).",
+            "Business jargon such as 'client-facing' and 'client relationship' is standard in American offices."
           ]
         },
+        "terms": [
+          {
+            "term": "client",
+            "chinese": "客户；委托人",
+            "ipa": "/ˈklaɪənt/",
+            "originalMeaning": "A person or organization that pays a professional or a firm for services, as opposed to a customer who buys goods.",
+            "synonyms": [
+              "customer",
+              "account",
+              "patron"
+            ],
+            "antonyms": [
+              "provider",
+              "vendor",
+              "contractor"
+            ],
+            "examples": [
+              "I have a call with a new client at ten, so let's push our meeting.",
+              "The lawyer advised her client not to answer any more questions."
+            ],
+            "historicalEvolution": "From Latin 'cliens' (a dependent or follower of a powerful patron in ancient Rome), via Anglo-French. In late Middle English it meant someone who depends on a lawyer for help; the general sense of a paying customer of any professional came later."
+          },
+          {
+            "term": "client-facing",
+            "chinese": "直接面对客户的",
+            "ipa": "/ˈklaɪənt ˌfeɪsɪŋ/",
+            "originalMeaning": "Describing a job or task that involves dealing directly with clients rather than working behind the scenes. Business jargon.",
+            "synonyms": [
+              "customer-facing",
+              "front-of-house"
+            ],
+            "antonyms": [
+              "back-office",
+              "internal"
+            ],
+            "examples": [
+              "It's a client-facing role, so you'll travel a lot and run presentations.",
+              "Engineers don't usually attend the client-facing meetings."
+            ],
+            "historicalEvolution": "A late-20th-century business compound using '-facing' (dealing with, directed at). It spread in consulting and tech in the 1990s and 2000s alongside 'customer-facing'."
+          },
+          {
+            "term": "client base",
+            "chinese": "客户群",
+            "ipa": "/ˈklaɪənt ˌbeɪs/",
+            "originalMeaning": "All the clients a business or professional regularly serves.",
+            "synonyms": [
+              "clientele",
+              "customer base",
+              "book of business"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She built her client base from referrals rather than ads.",
+              "Losing our two biggest accounts shrank the client base by a third."
+            ],
+            "historicalEvolution": "A modern business compound of 'client' and 'base' in its sense of a foundation of support, on the model of 'customer base'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈklaɪ ənt",
-          "fastIpa": "ˈklaɪənt",
-          "notes": "两音节，重音在第一音节 ˈklaɪənt；i 读双元音 /aɪ/，不是 r 音。"
+          "slowIpa": "/ˈklaɪ.ənt/",
+          "fastIpa": "/ˈklaɪn̩t/",
+          "carefulSpeakerGuide": "Two syllables: KLY-unt, stress on the first. 'Cli' rhymes with 'fly'; the second syllable is a weak schwa. Keep both final consonants, n and t.",
+          "fastSpeechFeatures": [
+            "The schwa often drops so it sounds almost one syllable: /ˈklaɪn̩t/.",
+            "The final t is often unreleased before a consonant: 'client base' /ˈklaɪənt̚ beɪs/."
+          ],
+          "intonationAndChunking": "Alone: CLI-ent↘. In compounds the first word carries the main beat: 'CLIENT base', 'CLIENT-facing', 'a NEW CLIENT'.",
+          "keyDifference": "Keep the final nt; dropping the t makes it sound like 'Klein'."
         },
-        "usageNotes": "⚠️ 海报标音 ['klarənt] 把 /aɪ/ 写成了 r，本卡订正为 ˈklaɪənt。⚠️ client 多指律师、咨询、设计等专业服务的客户；商店里买东西的顾客是 customer，两者别混用。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "client",
+              "explanation": "Plural 'clients'. Prepositions: 'a client of the firm', 'work with clients', 'on behalf of a client'. The collective noun is 'clientele' (uncountable, a little formal). Word choice: 'clients' for services, 'customers' for buying goods, 'patients' for medical care, 'guests' for hotels."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a consultant in a blazer shakes hands with a client across a polished conference table, a printed slide deck and coffee cups between them; medium shot in a glass-walled meeting room, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈklaɪn̩t/"
       }
     },
     {
       "id": "09",
       "word": "conference",
       "chinese": "会议",
-      "ipa": "ˈkɑnfɚəns",
+      "ipa": "/ˈkɑnfrəns/",
       "image": "vocab/workplace/09.webp",
       "analysis": {
-        "sense": "A large formal meeting where people discuss a topic over one or more days.",
-        "definition": "A formal gathering, often lasting several days, where people in a field meet to present talks, discuss ideas, and network.",
-        "examples": [
-          "She's speaking at a tech conference in Austin.",
-          "The conference runs from Monday to Wednesday."
-        ],
-        "forms": [
-          "conferences"
-        ],
-        "wordFamily": [
-          {
-            "word": "confer",
-            "pos": "verb",
-            "chinese": "商议；授予"
-          },
-          {
-            "word": "conference room",
-            "pos": "noun",
-            "chinese": "会议室"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 confer，来自拉丁语 conferre（带到一起），con- 一起 + ferre 带；把人『带到一起』讨论，就是会议。",
-        "mnemonic": "con（一起）+ fer（带）：把人带到一起开大会，就是 conference。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'conference' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和学术通用词；conference call、press conference、conference room 都是固定搭配。"
-        },
+        "translation": "会议；大会；研讨会",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国行业大会、学术会议都叫 conference。",
+          "explanation": "Yes — Americans use 'conference' for a large organized gathering, often over several days, where people in a field hear talks and network; for an ordinary office meeting they just say 'meeting'.",
           "evidence": [
-            "美国科技圈 yearly conference 是行业盛会",
-            "conference room 是美国办公室标配说法"
+            "Industry events are 'conferences': 'a tech conference', 'a medical conference'.",
+            "Small internal get-togethers are 'meetings', not 'conferences'; mixing them up is a common learner error.",
+            "Office fixtures use it as a modifier: 'conference room', 'conference call'.",
+            "American sports also use it for a group of teams: 'the Eastern Conference'."
           ]
         },
+        "terms": [
+          {
+            "term": "conference",
+            "chinese": "会议；大会；研讨会",
+            "ipa": "/ˈkɑnf(ə)rəns/",
+            "originalMeaning": "A formal organized gathering, often lasting one or more days, where people in a field present talks, discuss issues, and network.",
+            "synonyms": [
+              "convention",
+              "summit",
+              "symposium"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Half the marketing team is in Austin this week for a conference.",
+              "She presented her research at a national conference on early childhood education."
+            ],
+            "historicalEvolution": "From Medieval Latin 'conferentia', from Latin 'conferre' (to bring together, compare). In the 1500s it meant a serious conversation or consultation; the sense of an organized meeting of many people grew in the 1800s and 1900s."
+          },
+          {
+            "term": "conference call",
+            "chinese": "电话会议",
+            "ipa": "/ˈkɑnfrəns ˌkɔl/",
+            "originalMeaning": "A phone or video call joined by three or more people in different places.",
+            "synonyms": [
+              "video call",
+              "group call",
+              "teleconference"
+            ],
+            "antonyms": [
+              "one-on-one",
+              "in-person meeting"
+            ],
+            "examples": [
+              "I'll be on a conference call with the Tokyo office until noon.",
+              "The conference call kept dropping, so we switched to video."
+            ],
+            "historicalEvolution": "A 20th-century American telephone-industry compound. Bell systems offered conference calling by the mid-1900s; the term now covers video meetings too."
+          },
+          {
+            "term": "conference room",
+            "chinese": "会议室",
+            "ipa": "/ˈkɑnfrəns ˌrum/",
+            "originalMeaning": "A room in an office set aside for meetings, usually with a large table and a screen.",
+            "synonyms": [
+              "meeting room",
+              "boardroom"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you book the big conference room for the client visit?",
+              "Someone left lunch leftovers in the conference room again."
+            ],
+            "historicalEvolution": "A compound of 'conference' and 'room', common in American offices since the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑn fɚ əns",
-          "fastIpa": "ˈkɑnfɚəns",
-          "notes": "三音节，重音在第一音节 ˈkɑn；第二音节弱读儿化 /fɚ/，词尾弱读 /əns/，别逐个重读。"
+          "slowIpa": "/ˈkɑn.fə.rəns/",
+          "fastIpa": "/ˈkɑnfrəns/",
+          "carefulSpeakerGuide": "Usually two syllables in speech: KAHN-frunce, stress on the first, with an open 'ah' as in 'father'. Use a real f, not p, and keep the r. End with s, not z.",
+          "fastSpeechFeatures": [
+            "The middle schwa is usually dropped: three syllables become two, /ˈkɑnfrəns/.",
+            "The n often becomes m before f: /ˈkɑɱfrəns/."
+          ],
+          "intonationAndChunking": "Alone: CON-fer-ence↘. In compounds the first word carries the main stress: 'CONference call', 'CONference room', 'PRESS conference'.",
+          "keyDifference": "Stress only the first syllable and let the rest reduce: KAHN-frunce, not con-FER-ence."
         },
-        "usageNotes": "海报标音 ['kunferans] 首音节元音误标，本卡按美式写 ˈkɑnfɚəns。⚠️ conference 是大型正式会议（行业大会、学术会议）；日常小会是 meeting，电话会议是 conference call。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "conference",
+              "explanation": "Plural 'conferences'. Prepositions: 'at a conference', 'a conference on cybersecurity', 'go to a conference'. Verbs: attend, speak at, present at, host, organize. Often used as a modifier: 'conference room', 'conference call', 'conference badge'. Related verb: 'confer' (formal: to discuss)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a speaker on a lit stage gives a talk to a large audience seated in rows in a hotel ballroom, lanyards around their necks, some taking notes on laptops; wide shot from the back of the room, warm stage lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑnfrəns/"
       }
     },
     {
       "id": "10",
       "word": "proposal",
       "chinese": "提案",
-      "ipa": "prəˈpoʊzəl",
+      "ipa": "/prəˈpoʊzl̩/",
       "image": "vocab/workplace/10.webp",
       "analysis": {
-        "sense": "A formal plan or suggestion put forward for others to consider.",
-        "definition": "A formal suggestion or plan presented to a group for discussion and approval, often in writing, such as a business or research proposal.",
-        "examples": [
-          "We submitted a proposal for the new project.",
-          "The board approved her proposal."
-        ],
-        "forms": [
-          "proposals"
-        ],
-        "wordFamily": [
-          {
-            "word": "propose",
-            "pos": "verb",
-            "chinese": "提议；求婚"
-          },
-          {
-            "word": "proposition",
-            "pos": "noun",
-            "chinese": "提议；主张"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 propose，来自拉丁语 proponere（摆到前面），pro- 向前 + ponere 放；把方案『摆到台面上』，就是提案。",
-        "mnemonic": "pro（向前）+ pose（放）：把方案摆到前面，就是 proposal 提案。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'proposal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场正式程度中等；submit a proposal、proposal deadline 是固定搭配。"
-        },
+        "translation": "提案；建议书；计划书",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司竞标、学校申请都交 proposal。",
+          "explanation": "Yes — 'proposal' is the normal American word for a formal plan or suggestion put forward for approval, in business, research, and government.",
           "evidence": [
-            "美国政府招标要求 submit a proposal",
-            "research proposal 是美国研究生申请材料"
+            "American firms write 'business proposals' and answer an 'RFP' (request for proposal).",
+            "Universities and agencies review 'grant proposals' and 'research proposals'.",
+            "In everyday talk 'proposal' also means a marriage proposal, so context sets the sense."
           ]
         },
+        "terms": [
+          {
+            "term": "proposal",
+            "chinese": "提案；建议书",
+            "ipa": "/prəˈpoʊzəl/",
+            "originalMeaning": "A formal plan or suggestion, often written, put forward for others to consider and approve, such as a business, budget, or research plan.",
+            "synonyms": [
+              "plan",
+              "pitch",
+              "bid",
+              "suggestion"
+            ],
+            "antonyms": [
+              "rejection",
+              "counterproposal"
+            ],
+            "examples": [
+              "The board approved her proposal to open a second location in Denver.",
+              "We're sending the client a proposal with three pricing options."
+            ],
+            "historicalEvolution": "From the verb 'propose' (from Old French 'proposer', 'pro-' forward + 'poser' to put) plus the suffix '-al'. Recorded from the mid-1600s for something put forward for consideration; the marriage sense is from the 1700s."
+          },
+          {
+            "term": "submit a proposal",
+            "chinese": "提交提案",
+            "ipa": "/səbˌmɪt ə prəˈpoʊzəl/",
+            "originalMeaning": "To formally send a written plan or bid to the person or body that will decide on it.",
+            "synonyms": [
+              "put forward a proposal",
+              "send in a bid",
+              "pitch"
+            ],
+            "antonyms": [
+              "withdraw a proposal",
+              "reject a proposal"
+            ],
+            "examples": [
+              "Three agencies submitted proposals for the rebranding job.",
+              "You have to submit a proposal before the committee will fund your trip."
+            ],
+            "historicalEvolution": "Uses 'submit' in its sense of presenting something for judgment, from Latin 'submittere' (to put under). Standard in formal business and academic English."
+          },
+          {
+            "term": "request for proposal",
+            "chinese": "招标书；征求建议书",
+            "ipa": "/rɪˌkwɛst fɚ prəˈpoʊzəl/",
+            "originalMeaning": "A formal document in which an organization describes a job and invites companies to bid on it. Usually abbreviated RFP.",
+            "synonyms": [
+              "RFP",
+              "call for bids",
+              "tender"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The city issued a request for proposal for a new bike-share program.",
+              "We spend most of December answering RFPs from hospitals."
+            ],
+            "historicalEvolution": "A US government procurement term from the mid-20th century that spread to private business; the British equivalent is often 'invitation to tender'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prə ˈpoʊ zəl",
-          "fastIpa": "prəˈpoʊzəl",
-          "notes": "三音节，重音在第二音节 ˈpoʊ；s 读浊音 /z/，词尾是成音节 /zəl/。"
+          "slowIpa": "/prə.ˈpoʊ.zəl/",
+          "fastIpa": "/prəˈpoʊzl̩/",
+          "carefulSpeakerGuide": "Three syllables: pruh-POH-zul, stress on the second. The first vowel is a weak schwa; the stressed vowel is a gliding 'oh' with rounded lips. The s sounds like z, and the word ends in a dark l, not 'o'.",
+          "fastSpeechFeatures": [
+            "The final syllable becomes a syllabic dark l: /zl̩/.",
+            "The first vowel almost disappears: /prəˈpoʊzl̩/, nearly 'p'POH-zl'."
+          ],
+          "intonationAndChunking": "Alone: pro-PO-sal↘. In phrases: 'subMIT a proPOsal', 'a GRANT proposal', with PO as the main beat on the word itself.",
+          "keyDifference": "Finish with a real dark l (tongue tip up) instead of dropping it or turning it into 'o'."
         },
-        "usageNotes": "海报标音 [pre'poozl] 首音节应弱读，本卡按美式写 prəˈpoʊzəl。proposal 是正式提交的方案；口头随口一提的想法是 idea 或 suggestion。求婚也叫 proposal，如 marriage proposal。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "proposal",
+              "explanation": "Plural 'proposals'. Patterns: 'a proposal for a new office', 'a proposal to cut costs' (to-infinitive), 'a proposal that we merge' (that-clause, often with the subjunctive base verb). Verbs: submit, put forward, draft, approve, reject. Word family: 'propose' (verb), 'proposition'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young professional stands at the head of a meeting table presenting a printed bound proposal to three seated executives who are reading copies; medium-wide shot in a bright office meeting room, natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prəˈpoʊzl̩/"
       }
     },
     {
       "id": "11",
       "word": "negotiation",
       "chinese": "谈判",
-      "ipa": "nɪˌɡoʊʃiˈeɪʃən",
+      "ipa": "/nəˌɡoʊʃiˈeɪʃn̩/",
       "image": "vocab/workplace/11.webp",
       "analysis": {
-        "sense": "Discussion between two sides aimed at reaching an agreement.",
-        "definition": "A formal discussion between two or more parties who are trying to reach an agreement on price, terms, salary, or other conditions.",
-        "examples": [
-          "Salary negotiation is normal after a job offer.",
-          "The negotiations lasted three weeks."
-        ],
-        "forms": [
-          "negotiations"
-        ],
-        "wordFamily": [
-          {
-            "word": "negotiate",
-            "pos": "verb",
-            "chinese": "谈判；协商"
-          },
-          {
-            "word": "negotiator",
-            "pos": "noun",
-            "chinese": "谈判者"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 negotiari（做生意、处理事务），由 neg-（不）+ otium（闲暇）构成，本义是『不得闲地忙事务』，后来专指谈判协商。",
-        "mnemonic": "neg（不）+ oti（闲）：没空闲、坐下来谈条件，就是 negotiation 谈判。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'negotiation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "商务和外交用语；salary negotiation、under negotiation 是美国职场高频说法。"
-        },
+        "translation": "谈判；协商",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国求职谈薪资就叫 salary negotiation。",
+          "explanation": "Yes — 'negotiation' is the standard American word for discussion aimed at reaching an agreement on price, salary, terms, or a settlement.",
           "evidence": [
-            "美国求职指南必讲 salary negotiation",
-            "contract negotiation 是美国体育新闻常词"
+            "American career advice talks constantly about 'salary negotiation'.",
+            "News reports cover 'contract negotiations' between unions and employers.",
+            "The plural 'negotiations' is often used for an ongoing formal process: 'negotiations broke down'."
           ]
         },
+        "terms": [
+          {
+            "term": "negotiation",
+            "chinese": "谈判；协商",
+            "ipa": "/nɪˌɡoʊʃiˈeɪʃən/",
+            "originalMeaning": "Formal discussion between two or more parties who are trying to reach an agreement on price, terms, pay, or other conditions.",
+            "synonyms": [
+              "bargaining",
+              "talks",
+              "discussion",
+              "haggling"
+            ],
+            "antonyms": [
+              "standoff",
+              "impasse"
+            ],
+            "examples": [
+              "After weeks of negotiation, the union and the hospital reached a deal.",
+              "Buying a used car always involves a little negotiation."
+            ],
+            "historicalEvolution": "From Latin 'negotiatio' (trade, business), from 'negotiari' (to do business), from 'negotium' (business; literally 'not leisure', 'nec' + 'otium'). In English from the 1500s, first for trading and then for discussions aimed at agreement."
+          },
+          {
+            "term": "salary negotiation",
+            "chinese": "薪资谈判",
+            "ipa": "/ˈsæləri nɪˌɡoʊʃiˈeɪʃən/",
+            "originalMeaning": "Discussion with an employer about the pay and terms of a job offer or a raise.",
+            "synonyms": [
+              "negotiating pay",
+              "comp negotiation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most recruiters expect some salary negotiation after the first offer.",
+              "She practiced her salary negotiation with a friend before the call."
+            ],
+            "historicalEvolution": "A 20th-century compound that became a staple of American career advice from the 1980s on."
+          },
+          {
+            "term": "up for negotiation",
+            "chinese": "可以商量；有谈判余地",
+            "ipa": "/ˌʌp fɚ nɪˌɡoʊʃiˈeɪʃən/",
+            "originalMeaning": "Able to be discussed and changed; not yet fixed. 'Not up for negotiation' means firmly decided.",
+            "synonyms": [
+              "negotiable",
+              "open to discussion",
+              "on the table"
+            ],
+            "antonyms": [
+              "non-negotiable",
+              "set in stone",
+              "off the table"
+            ],
+            "examples": [
+              "The start date is up for negotiation, but the salary isn't.",
+              "Bedtime is not up for negotiation on school nights."
+            ],
+            "historicalEvolution": "Uses 'up for' meaning 'being offered for or subject to', as in 'up for sale' and 'up for discussion'. Common in American English since the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "nɪ ˌɡoʊ ʃi ˈeɪ ʃən",
-          "fastIpa": "nɪˌɡoʊʃiˈeɪʃən",
-          "notes": "五音节，主重音在第四音节 ˈeɪ，第二音节有次重音；ti 读 /ʃi/，别读成 /ti/。"
+          "slowIpa": "/nɪ.ˌɡoʊ.ʃi.ˈeɪ.ʃən/",
+          "fastIpa": "/nəˌɡoʊʃiˈeɪʃn̩/",
+          "carefulSpeakerGuide": "Five syllables: ni-GO-shee-AY-shun, main stress on AY, secondary on GO. The 'ti' in the middle is 'sh', and the final '-tion' is a weak 'shun'. Some Americans say 'see' instead of 'shee' in the middle; both are fine.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /nə/.",
+            "The final syllable becomes a syllabic n: /ʃn̩/.",
+            "The 'shee-AY' vowels glide together: /ʃiˈeɪ/ often sounds like /ʃjeɪ/."
+          ],
+          "intonationAndChunking": "Alone: ne-GO-ti-A-tion↘. In phrases: 'SALary negotiation', 'NOT up for negoti-A-tion' with a strong fall on A.",
+          "keyDifference": "Put the main stress on the fourth syllable, AY, not on GO; Chinese speakers often stress GO and flatten the rest."
         },
-        "usageNotes": "海报标音 [m,gooʃi'eɪʃn] 首字符写成了 m、oo 应为双元音 /oʊ/，本卡按美式写 nɪˌɡoʊʃiˈeɪʃən。日常『商量』用 discuss 就够了；negotiation 指双方各有立场、要谈出条件的正式谈判，如谈薪资、谈合同。"
+        "grammar": {
+          "structure": "Noun (uncountable for the process; countable, often plural, for specific talks)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "negotiation",
+              "explanation": "Uncountable for the activity ('This takes skill and negotiation'); countable and usually plural for a formal round of talks ('negotiations with the union'). Prepositions: 'negotiations with someone', 'negotiations over or on something', 'under negotiation'. Word family: 'negotiate' (verb: 'negotiate a deal', 'negotiate with someone'), 'negotiator', 'negotiable'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two business teams sit facing each other across a long table, one lead leaning forward with open hands while the other studies a printed contract with a pen; medium-wide shot in a corporate meeting room, cool daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nəˌɡoʊʃiˈeɪʃn̩/"
       }
     },
     {
       "id": "12",
       "word": "document",
       "chinese": "文件",
-      "ipa": "ˈdɑkjəmənt",
+      "ipa": "/ˈdɑkjəmən(t)/",
       "image": "vocab/workplace/12.webp",
       "analysis": {
-        "sense": "A written or electronic record that contains information.",
-        "definition": "A piece of writing or an electronic file that records information, such as a contract, a report, or an official form.",
-        "examples": [
-          "Please sign the document and send it back.",
-          "I saved the document to the shared drive."
-        ],
-        "forms": [
-          "documents"
-        ],
-        "wordFamily": [
-          {
-            "word": "documentation",
-            "pos": "noun",
-            "chinese": "文档；证明文件"
-          },
-          {
-            "word": "documentary",
-            "pos": "noun",
-            "chinese": "纪录片"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 documentum（教训、证据），来自 docere（教）；最初是『用来证明、教导的东西』，后来专指文件、文书。",
-        "mnemonic": "doc- 是『教、证明』：能拿来作证的纸面记录，就是 document 文件。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'document' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和行政通用词；sign a document、official document、document file 都是常见搭配。"
-        },
+        "translation": "文件；文档",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国办公室和政府机构都用 document 指文件。",
+          "explanation": "Yes — 'document' is the standard American word for a written or electronic record such as a contract, form, or report; in casual office talk people often shorten it to 'doc'.",
           "evidence": [
-            "美国入职要签一堆 documents",
-            "Google Docs 在美国日常就叫 document"
+            "Offices share 'Word documents' and 'Google Docs'; 'doc' is common informal shorthand.",
+            "Legal and government contexts speak of 'documents' to sign or submit, e.g. 'supporting documents'.",
+            "Americans use 'file' for the computer object and for a folder of papers; 'document' stresses the content."
           ]
         },
+        "terms": [
+          {
+            "term": "document",
+            "chinese": "文件；文档",
+            "ipa": "/ˈdɑkjəmənt/",
+            "originalMeaning": "A piece of writing, printed or electronic, that records information, especially an official record such as a contract, form, or report.",
+            "synonyms": [
+              "file",
+              "doc",
+              "paper",
+              "record"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll put the meeting notes in a shared document so everyone can edit them.",
+              "Bring two forms of ID and any documents showing your address."
+            ],
+            "historicalEvolution": "From Latin 'documentum' (lesson, proof, example), from 'docere' (to teach). In late Middle English it meant teaching or instruction; the sense of a written record used as proof arose in the 1700s, and the computer-file sense in the late 20th century."
+          },
+          {
+            "term": "supporting documents",
+            "chinese": "证明文件；辅助材料",
+            "ipa": "/səˌpɔrɾɪŋ ˈdɑkjəmənts/",
+            "originalMeaning": "Papers or files submitted with an application or claim to prove the facts stated in it.",
+            "synonyms": [
+              "supporting documentation",
+              "paperwork",
+              "proof"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Upload your pay stubs and other supporting documents with the loan application.",
+              "The claim was denied because it had no supporting documents."
+            ],
+            "historicalEvolution": "Uses 'supporting' in its sense of giving evidence for a claim. A standard phrase in American legal, tax, and immigration paperwork."
+          },
+          {
+            "term": "legal document",
+            "chinese": "法律文件",
+            "ipa": "/ˈliɡəl ˈdɑkjəmənt/",
+            "originalMeaning": "A document with legal force or significance, such as a contract, will, deed, or court filing.",
+            "synonyms": [
+              "legal paper",
+              "instrument"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Never sign a legal document you haven't read all the way through.",
+              "A lease is a legal document, so keep a signed copy."
+            ],
+            "historicalEvolution": "A straightforward combination of 'legal' and 'document'; 'instrument' is the older technical legal term for the same thing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɑ kjə mənt",
-          "fastIpa": "ˈdɑkjəmənt",
-          "notes": "三音节，重音在第一音节 ˈdɑkjəmənt；cu 读 /kjə/，后两个音节弱读，别读成 /kjuːment/。"
+          "slowIpa": "/ˈdɑ.kjə.mənt/",
+          "fastIpa": "/ˈdɑkjəmən(t)/",
+          "carefulSpeakerGuide": "Three syllables: DAHK-yuh-ment, stress on the first, with an open 'ah' as in 'father'. The 'cu' is 'kyuh' with a y glide. The last two vowels are weak schwas; end with nt.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped or unreleased before a consonant: 'document sharing' /ˈdɑkjəmən ˈʃɛrɪŋ/.",
+            "Both unstressed vowels reduce to schwa: /kjə/ and /mən/."
+          ],
+          "intonationAndChunking": "Alone: DOC-u-ment↘. In phrases: 'a SHARED DOCument', 'LEGAL DOCument', 'supporting DOCuments'.",
+          "keyDifference": "Keep the y glide in 'kyuh' and reduce the ending: DAHK-yuh-mnt, not 'dok-oo-men'."
         },
-        "usageNotes": "海报标音 ['dokjument] 方向接近，本卡按美式写 ˈdɑkjəmənt。document 既可指纸质文件也可指电子文档；动词 document 是『记录、留档』，如 document the process。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb with a different final vowel quality)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "document",
+              "explanation": "Plural 'documents'. Prepositions: 'in the document', 'a document about the merger', 'documents for the visa'. As a verb ('document something': record in detail), the last syllable is said with a clearer vowel, /ˈdɑkjəˌmɛnt/. Word family: 'documentation' (uncountable), 'documentary' (film)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a person's hands at an office desk flipping through a stack of printed documents with paper clips and sticky tabs beside an open laptop and a pen; medium close-up, soft natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɑkjəmən(t)/"
       }
     },
     {
       "id": "13",
       "word": "efficiency",
       "chinese": "效率",
-      "ipa": "ɪˈfɪʃənsi",
+      "ipa": "/ɪˈfɪʃn̩si/",
       "image": "vocab/workplace/13.webp",
       "analysis": {
-        "sense": "The ability to do something well without wasting time, money, or energy.",
-        "definition": "The quality of achieving good results with little wasted time, effort, or resources; how productively a person, team, or machine works.",
-        "examples": [
-          "The new tool improved our efficiency a lot.",
-          "Energy efficiency saves money on bills."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "efficient",
-            "pos": "adjective",
-            "chinese": "高效的"
-          },
-          {
-            "word": "efficiently",
-            "pos": "adverb",
-            "chinese": "高效地"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "inefficiency"
-        ],
-        "confusables": [],
-        "history": "源自 efficient，来自拉丁语 efficere（做出来、达成），ex- 出 + facere 做；能把事情『做出来』而不浪费，就是效率。",
-        "mnemonic": "efficient（高效的）+ -cy，高效的程度就是 efficiency 效率。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'efficiency' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和技术通用词；energy efficiency、work efficiency、efficiency gains 都是固定搭配。"
-        },
+        "translation": "效率",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司绩效和能耗标签都用 efficiency。",
+          "explanation": "Yes — 'efficiency' is the normal American word for getting good results with little wasted time, money, or energy, in business, engineering, and everyday talk.",
           "evidence": [
-            "美国电器有 energy efficiency 标签",
-            "efficiency apartment 在美国指单间公寓"
+            "American companies talk about 'improving efficiency' and finding 'efficiencies', a business-jargon plural meaning cost savings.",
+            "Consumer labels and ads highlight 'energy efficiency' and 'fuel efficiency'.",
+            "In American real estate 'efficiency' also names a small studio apartment, an unrelated sense."
           ]
         },
+        "terms": [
+          {
+            "term": "efficiency",
+            "chinese": "效率",
+            "ipa": "/ɪˈfɪʃənsi/",
+            "originalMeaning": "The quality of producing good results with little wasted time, effort, money, or energy; in engineering, the ratio of useful output to input.",
+            "synonyms": [
+              "productivity",
+              "effectiveness",
+              "streamlining"
+            ],
+            "antonyms": [
+              "inefficiency",
+              "waste"
+            ],
+            "examples": [
+              "The new scheduling software boosted the clinic's efficiency by cutting wait times.",
+              "She packs for trips with amazing efficiency: one carry-on for two weeks."
+            ],
+            "historicalEvolution": "From Latin 'efficientia' (power to accomplish), from 'efficere' (to bring about). In the 1500s it meant the power to cause an effect; the modern sense of doing things without waste came in the 1800s with industrial engineering."
+          },
+          {
+            "term": "improve efficiency",
+            "chinese": "提高效率",
+            "ipa": "/ɪmˌpruv ɪˈfɪʃənsi/",
+            "originalMeaning": "To make a process or organization produce more or better results with the same or fewer resources.",
+            "synonyms": [
+              "boost efficiency",
+              "streamline",
+              "optimize"
+            ],
+            "antonyms": [
+              "reduce efficiency",
+              "slow down"
+            ],
+            "examples": [
+              "We moved to a single project tracker to improve efficiency across teams.",
+              "Automating invoices improved efficiency more than hiring another clerk would have."
+            ],
+            "historicalEvolution": "A standard collocation from early-20th-century American management writing, when 'efficiency experts' studied factory work."
+          },
+          {
+            "term": "energy efficiency",
+            "chinese": "能效",
+            "ipa": "/ˈɛnɚdʒi ɪˌfɪʃənsi/",
+            "originalMeaning": "Using less energy to provide the same service, such as heating, cooling, or lighting.",
+            "synonyms": [
+              "energy savings",
+              "fuel economy"
+            ],
+            "antonyms": [
+              "energy waste"
+            ],
+            "examples": [
+              "New windows improved the energy efficiency of our house, and the heating bill dropped.",
+              "The office switched to LED lights for better energy efficiency."
+            ],
+            "historicalEvolution": "Became common in American English after the 1970s energy crisis, when government programs began rating appliances and buildings."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈfɪ ʃən si",
-          "fastIpa": "ɪˈfɪʃənsi",
-          "notes": "四音节，重音在第二音节 ˈfɪ；ci 读 /ʃ/，词尾 -cy 读 /si/。"
+          "slowIpa": "/ɪ.ˈfɪ.ʃən.si/",
+          "fastIpa": "/ɪˈfɪʃn̩si/",
+          "carefulSpeakerGuide": "Four syllables: ih-FISH-un-see, stress on the second. Start with a short 'ih', not 'ee'. Use a clear f, and the 'ci' is 'sh', not 's'. The last two syllables are light.",
+          "fastSpeechFeatures": [
+            "The schwa before n drops, giving a syllabic n: /ʃn̩si/.",
+            "The first vowel is short and quick: /ɪ/, sometimes /ə/."
+          ],
+          "intonationAndChunking": "Alone: ef-FI-cien-cy↘. In phrases: 'imPROVE efFIciency', 'ENergy efficiency' with the main beat on ENergy.",
+          "keyDifference": "Say 'sh' in the middle (ih-FISH-un-see), not 's' (ih-FIS-en-see)."
         },
-        "usageNotes": "海报标音 [ɪ'fɪʃnsi] 方向对，本卡按美式写全弱音节 ɪˈfɪʃənsi。efficiency 是不可数名词，一般不加 s；形容词是 efficient，别把 efficient 和 effective（有效的）混为一谈。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "efficiency",
+              "explanation": "Usually uncountable: 'improve efficiency', 'with great efficiency'. The plural 'efficiencies' is business jargon for specific cost savings ('find efficiencies'). Word family: 'efficient' (adjective), 'efficiently' (adverb), 'inefficient'. Do not confuse with 'effectiveness' (achieving the goal at all)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: workers in a clean, organized warehouse move parcels quickly along a conveyor line with neatly organized shelving behind them, one worker scanning a box in a smooth motion; wide shot, bright even overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪˈfɪʃn̩si/"
       }
     },
     {
       "id": "14",
       "word": "contract",
       "chinese": "合同",
-      "ipa": "ˈkɑnˌtrækt",
+      "ipa": "/ˈkɑntræk(t)/",
       "image": "vocab/workplace/14.webp",
       "analysis": {
-        "sense": "A formal written agreement that is legally binding.",
-        "definition": "A formal agreement between two or more parties, usually written and signed, that creates legal obligations for each side.",
-        "examples": [
-          "Read the contract carefully before you sign it.",
-          "Her contract runs through next June."
-        ],
-        "forms": [
-          "contracts"
-        ],
-        "wordFamily": [
-          {
-            "word": "contractor",
-            "pos": "noun",
-            "chinese": "承包商；合同工"
-          },
-          {
-            "word": "contractual",
-            "pos": "adjective",
-            "chinese": "合同的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "contrast"
-        ],
-        "history": "源自拉丁语 contrahere（拉到一起、订约），con- 一起 + trahere 拉；把双方『拉到一起』绑定的，就是合同。",
-        "mnemonic": "con（一起）+ tract（拉）：把双方拉到一起绑住，就是 contract 合同。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'contract' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "法律和职场正式用语；sign a contract、contract terms、under contract 都是固定搭配。"
-        },
+        "translation": "合同；合约",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国租房、入职、签约都用 contract。",
+          "explanation": "Yes — 'contract' is the standard American word for a formal agreement, usually written and signed, that creates legal obligations.",
           "evidence": [
-            "美国租房要签 lease contract",
-            "independent contractor 是美国税务身份说法"
+            "American workers speak of 'employment contracts', though most US jobs are at-will and many have only an offer letter.",
+            "Sports news is full of players who 'sign a contract' or play out the last year of a deal.",
+            "Freelancers in the US are 'contractors' working 'on contract', in contrast to salaried employees."
           ]
         },
+        "terms": [
+          {
+            "term": "contract",
+            "chinese": "合同；合约",
+            "ipa": "/ˈkɑnˌtrækt/",
+            "originalMeaning": "A formal agreement between two or more parties, usually written and signed, that is enforceable by law. The verb 'contract' (to shrink, to catch an illness) is stressed on the second syllable.",
+            "synonyms": [
+              "agreement",
+              "deal",
+              "contract of employment"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Read the contract carefully before you sign; the cancellation fee is on page four.",
+              "Our contract with the cleaning company runs through the end of the year."
+            ],
+            "historicalEvolution": "From Old French 'contract', from Latin 'contractus' (an agreement), past participle of 'contrahere' (to draw together). In English from the 1300s for a legal agreement; the separate verb sense of shrinking comes from the same 'draw together' idea."
+          },
+          {
+            "term": "sign a contract",
+            "chinese": "签合同",
+            "ipa": "/ˌsaɪn ə ˈkɑntrækt/",
+            "originalMeaning": "To put your signature on a contract, legally accepting its terms.",
+            "synonyms": [
+              "sign on",
+              "seal a deal",
+              "enter into an agreement"
+            ],
+            "antonyms": [
+              "break a contract",
+              "terminate a contract"
+            ],
+            "examples": [
+              "The rookie signed a four-year contract worth forty million dollars.",
+              "We can't start work until you sign the contract and pay the deposit."
+            ],
+            "historicalEvolution": "A natural combination of 'sign' (to write one's name) and 'contract'; signatures became the standard way to accept a contract as literacy spread from the 1500s on."
+          },
+          {
+            "term": "breach of contract",
+            "chinese": "违约",
+            "ipa": "/ˌbritʃ əv ˈkɑntrækt/",
+            "originalMeaning": "The failure to do what a contract requires, which gives the other side a right to sue. A legal term also used in everyday news.",
+            "synonyms": [
+              "violation of contract",
+              "default"
+            ],
+            "antonyms": [
+              "performance",
+              "compliance"
+            ],
+            "examples": [
+              "The supplier sued the restaurant for breach of contract over unpaid invoices.",
+              "Walking off the job mid-season would be a breach of contract."
+            ],
+            "historicalEvolution": "'Breach' (from Old English 'bryce', a breaking) has meant breaking a law or promise since the 1300s. 'Breach of contract' is a long-standing term in English common law, which American law inherited."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑn ˌtrækt",
-          "fastIpa": "ˈkɑnˌtrækt",
-          "notes": "名词主重音在第一音节、第二音节次重音 ˈkɑnˌtrækt；动词 contract（收缩、订约）重音移到第二音节 kənˈtrækt。"
+          "slowIpa": "/ˈkɑn.ˌtrækt/",
+          "fastIpa": "/ˈkɑntræk(t)/",
+          "carefulSpeakerGuide": "As a noun: KAHN-tract, stress on the first syllable, with an open 'ah' as in 'father' and the 'a' of 'cat'. As a verb: con-TRACT. Pronounce the final k and t; do not add a vowel after them.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or dropped before a consonant: 'contract law' /ˈkɑntræk lɔ/.",
+            "The 'tr' cluster has an affricated, 'ch'-like start: /tʃr/."
+          ],
+          "intonationAndChunking": "Alone: CON-tract↘. In phrases: 'SIGN the CONtract', 'BREACH of CONtract', 'on CONtract'.",
+          "keyDifference": "Stress the noun on the first syllable, KAHN-tract; stressing the second makes it the verb meaning 'to shrink' or 'to catch an illness'."
         },
-        "usageNotes": "海报标音 ['kontrækt] 方向接近，本卡按美式写 ˈkɑnˌtrækt。⚠️ 名词『合同』重音在前，动词『收缩』重音在后；别和 contrast（对比）听混，两词只差中间一个音。"
+        "grammar": {
+          "structure": "Countable noun (also a verb with a different stress)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "contract",
+              "explanation": "Plural 'contracts'. Prepositions: 'a contract with a client', 'a contract for services', 'under contract' (bound by one), 'on contract' (working as a contractor). Verbs: sign, negotiate, renew, terminate, breach. Noun-verb stress pair: noun CONtract, verb conTRACT. Word family: 'contractor', 'contractual'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: across a wooden desk, a woman signs a printed multi-page agreement with a fountain pen while a man across from her waits with his own copy, a second pen resting beside it; close-medium shot in a law office, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑntræk(t)/"
       }
     },
     {
       "id": "15",
       "word": "teamwork",
       "chinese": "团队合作",
-      "ipa": "ˈtimˌwɝk",
+      "ipa": "/ˈtimwɝk/",
       "image": "vocab/workplace/15.webp",
       "analysis": {
-        "sense": "Working together with others in a group to achieve a shared goal.",
-        "definition": "The combined effort of a group of people working together effectively, where each member contributes toward a common goal.",
-        "examples": [
-          "Good teamwork got the launch done on time.",
-          "The job requires strong teamwork skills."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "team",
-            "pos": "noun",
-            "chinese": "团队"
-          },
-          {
-            "word": "teammate",
-            "pos": "noun",
-            "chinese": "队友"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 team + work 构成的复合词：team 源自古英语 tēam（后代、家系，后指一组人、一队牲口），work 源自古英语 weorc（工作）；teamwork 19 世纪成词，随着现代企业组织兴起而流行。",
-        "mnemonic": "team（团队）+ work（工作）：团队一起干活，就是 teamwork 团队合作。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'teamwork' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；teamwork skills 是美国招聘和绩效评估的固定说法。"
-        },
+        "translation": "团队合作；协作",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司价值观和招聘要求里 teamwork 是标配词。",
+          "explanation": "Yes — 'teamwork' is the standard American word for people working together effectively toward a shared goal, at work, in school, and in sports.",
           "evidence": [
-            "美国招聘广告常写 teamwork skills",
-            "teamwork makes the dream work 是美国流行语"
+            "American job postings and performance reviews routinely list 'teamwork' as a skill.",
+            "Coaches and managers praise 'great teamwork' after a win or a launch.",
+            "The related phrase 'team player' is the usual American way to praise a cooperative person."
           ]
         },
+        "terms": [
+          {
+            "term": "teamwork",
+            "chinese": "团队合作；协作",
+            "ipa": "/ˈtimˌwɝk/",
+            "originalMeaning": "The combined effort of a group working together effectively, with each member contributing toward a common goal.",
+            "synonyms": [
+              "collaboration",
+              "cooperation",
+              "team effort"
+            ],
+            "antonyms": [
+              "individualism",
+              "infighting"
+            ],
+            "examples": [
+              "Shipping the app on time took real teamwork between design and engineering.",
+              "The coach said the win came down to teamwork, not one star player."
+            ],
+            "historicalEvolution": "A compound of 'team' and 'work'. It first meant work done by a team of draft animals, recorded from the early 1800s; by the late 1800s it meant people cooperating, and it became a sports and business buzzword in the 20th century."
+          },
+          {
+            "term": "teamwork makes the dream work",
+            "chinese": "团结就是力量",
+            "ipa": "/ˈtimˌwɝk ˌmeɪks ðə ˈdrim ˌwɝk/",
+            "originalMeaning": "A rhyming slogan saying that success comes from working together. Common in American offices and schools, but widely felt to be corny, so often said jokingly.",
+            "synonyms": [
+              "many hands make light work",
+              "we're better together"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our manager ended the kickoff with 'teamwork makes the dream work', and everyone groaned.",
+              "We finished the move in two hours; teamwork makes the dream work, I guess."
+            ],
+            "historicalEvolution": "A modern American motivational slogan of uncertain origin; it was popularized in the 2000s through leadership books and office culture."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtim ˌwɝk",
-          "fastIpa": "ˈtimˌwɝk",
-          "notes": "两音节复合词，前主重音后次重音 ˈtimˌwɝk；work 的 or 读重读儿化音 /ɝ/。"
+          "slowIpa": "/ˈtim.ˌwɝk/",
+          "fastIpa": "/ˈtimwɝk/",
+          "carefulSpeakerGuide": "Two syllables: TEEM-wurk, main stress on TEEM. 'Team' has a long tense 'ee'; 'work' has the r-colored vowel of 'bird', with lips rounded for w first. End with a clear k.",
+          "fastSpeechFeatures": [
+            "The m and w link smoothly with no break: /ˈtimwɝk/.",
+            "The final k is often unreleased at the end of a phrase."
+          ],
+          "intonationAndChunking": "Alone: TEAM-work↘. In phrases: 'GREAT TEAMwork', 'TEAMwork makes the DREAM work' with beats on TEAM and DREAM.",
+          "keyDifference": "Say 'work' with the r-colored 'er' vowel /ɝ/, not 'walk' /wɔk/; Chinese speakers often confuse the two."
         },
-        "usageNotes": "海报标音 ['ti:mwə:rk] 中 work 的元音应为重读儿化音，本卡按美式写 ˈtimˌwɝk。teamwork 是不可数名词；说『队友』是 teammate，『团队精神』也可说 team spirit。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "teamwork",
+              "explanation": "No plural and no article: 'Teamwork is key', not 'a teamwork' or 'teamworks'. Patterns: 'teamwork between departments', 'teamwork skills', 'good teamwork'. Written as one word. For a person who cooperates, say 'a team player'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: four coworkers of different ages lean over a table together assembling a large cardboard prototype, hands working on different parts at once and smiling; medium shot in a bright, open studio office, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtimwɝk/"
       }
     },
     {
       "id": "16",
       "word": "overtime",
       "chinese": "加班",
-      "ipa": "ˈoʊvɚˌtaɪm",
+      "ipa": "/ˈoʊvɚtaɪm/",
       "image": "vocab/workplace/16.webp",
       "analysis": {
-        "sense": "Time worked beyond regular working hours, or pay for that extra time.",
-        "definition": "Hours worked beyond the normal schedule, and the extra pay received for those hours, often at a higher rate.",
-        "examples": [
-          "She worked overtime three nights this week.",
-          "Overtime pay is time and a half."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "over",
-            "pos": "preposition",
-            "chinese": "超过"
-          },
-          {
-            "word": "time",
-            "pos": "noun",
-            "chinese": "时间"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 over（超过）+ time（时间）构成的复合词，字面就是『超出正常工时的时间』，后来也指加班费。",
-        "mnemonic": "over（超过）+ time（时间）：超过正常工时的时间，就是 overtime 加班。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'overtime' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "职场日常词；work overtime、overtime pay 是固定搭配，体育里还指加时赛。"
-        },
+        "translation": "加班；加班时间；加班费",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国劳动法和工资单上 overtime 是正式术语。",
+          "status": "american",
+          "explanation": "Yes — 'overtime' is the standard American word for hours worked beyond the normal schedule and for the extra pay for them, a concept written into US labor law.",
           "evidence": [
-            "美国工资单单列 overtime pay",
-            "NBA 加时赛也叫 overtime"
+            "US federal law (the Fair Labor Standards Act) requires 'time and a half' overtime pay for nonexempt workers after 40 hours a week.",
+            "American job ads say a role is 'exempt' or 'nonexempt' from overtime.",
+            "Salaried office workers who stay late usually say they 'worked late'; 'overtime' most often implies hourly pay.",
+            "In American sports 'overtime' also means extra playing time after a tie."
           ]
         },
+        "terms": [
+          {
+            "term": "overtime",
+            "chinese": "加班；加班费",
+            "ipa": "/ˈoʊvɚˌtaɪm/",
+            "originalMeaning": "Time worked beyond one's regular hours, or the extra pay earned for that time, often at a higher hourly rate.",
+            "synonyms": [
+              "extra hours",
+              "OT",
+              "overtime pay"
+            ],
+            "antonyms": [
+              "regular hours",
+              "part-time"
+            ],
+            "examples": [
+              "The nurses have been working a lot of overtime since flu season started.",
+              "Holiday shifts pay double overtime at the warehouse."
+            ],
+            "historicalEvolution": "A compound of 'over' (beyond) and 'time'. It is recorded from the 1500s for time beyond a set limit; the labor sense of extra paid work hours spread in the 1800s with factory wages."
+          },
+          {
+            "term": "work overtime",
+            "chinese": "加班",
+            "ipa": "/ˌwɝk ˈoʊvɚˌtaɪm/",
+            "originalMeaning": "To work more hours than your normal schedule; figuratively, to be extremely busy or active.",
+            "synonyms": [
+              "put in extra hours",
+              "work late",
+              "pull a double"
+            ],
+            "antonyms": [
+              "clock out early",
+              "take time off"
+            ],
+            "examples": [
+              "I'm working overtime all month to save for a new car.",
+              "My brain was working overtime trying to remember her name."
+            ],
+            "historicalEvolution": "A regular verb-object pairing from the industrial era; the figurative 'working overtime' (very active) became common in 20th-century American speech."
+          },
+          {
+            "term": "overtime pay",
+            "chinese": "加班费",
+            "ipa": "/ˈoʊvɚˌtaɪm ˌpeɪ/",
+            "originalMeaning": "Extra wages paid for hours beyond the standard workweek; in the US usually one and a half times the normal rate.",
+            "synonyms": [
+              "time and a half",
+              "OT pay"
+            ],
+            "antonyms": [
+              "base pay",
+              "straight time"
+            ],
+            "examples": [
+              "Because she's salaried and exempt, she doesn't get overtime pay.",
+              "The union is fighting for overtime pay after eight hours in a day, not just forty in a week."
+            ],
+            "historicalEvolution": "Overtime pay became a legal requirement in the US with the Fair Labor Standards Act of 1938, which set the time-and-a-half rule after a standard workweek."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ vɚ ˌtaɪm",
-          "fastIpa": "ˈoʊvɚˌtaɪm",
-          "notes": "三音节，主重音在第一音节 ˈoʊ，time 有次重音；首音节是双元音 /oʊ/，不是长 oo。"
+          "slowIpa": "/ˈoʊ.vɚ.ˌtaɪm/",
+          "fastIpa": "/ˈoʊvɚtaɪm/",
+          "carefulSpeakerGuide": "Three syllables: OH-ver-time, main stress on OH, secondary on TIME. Use a real v (teeth on the lip), not w, and an American r-colored 'er'. 'Time' has a crisp aspirated t.",
+          "fastSpeechFeatures": [
+            "The middle syllable is a quick r-colored schwa: /vɚ/.",
+            "In 'work overtime' the k links into the vowel: /wɝˈkoʊvɚtaɪm/."
+          ],
+          "intonationAndChunking": "Alone: O-ver-time↘. In phrases: 'WORK OVertime', 'OVertime pay', 'go into OVertime' with OH as the strongest beat.",
+          "keyDifference": "Keep a true v and an American 'er': OH-ver, not 'oh-wa' or 'oh-vuh'."
         },
-        "usageNotes": "⚠️ 海报标音 ['oovertarm] 把双元音写成 oo、把 /aɪ/ 写成 r，本卡订正为 ˈoʊvɚˌtaɪm。美国加班费常见说法是 time and a half（1.5 倍工资）；体育比赛的『加时赛』也叫 overtime。"
+        "grammar": {
+          "structure": "Uncountable noun (also an adverb and an attributive adjective)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "overtime",
+              "explanation": "No plural or article as a noun: 'ten hours of overtime', 'do overtime'. As an adverb: 'work overtime', 'stay overtime'. As a modifier: 'overtime pay', 'overtime hours'. In sports: 'The game went into overtime' (British: 'extra time'). Written as one word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a factory worker in a hard hat and safety vest clocks out at a punch-clock station late at night, a nearly empty, dimly lit production floor behind him; medium shot, cool fluorescent light mixed with dark windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊvɚtaɪm/"
       }
     },
     {
       "id": "17",
       "word": "benefit",
       "chinese": "福利",
-      "ipa": "ˈbɛnɪfɪt",
+      "ipa": "/ˈbɛnəfɪt/",
       "image": "vocab/workplace/17.webp",
       "analysis": {
-        "sense": "An advantage or extra thing an employer provides, such as health insurance.",
-        "definition": "Something good or helpful that you receive, especially extras from an employer such as health insurance, paid leave, or a retirement plan.",
-        "examples": [
-          "Health insurance is her most important benefit.",
-          "The job comes with great benefits."
-        ],
-        "forms": [
-          "benefits"
-        ],
-        "wordFamily": [
-          {
-            "word": "beneficial",
-            "pos": "adjective",
-            "chinese": "有益的"
-          },
-          {
-            "word": "beneficiary",
-            "pos": "noun",
-            "chinese": "受益人"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 beneficium（恩惠、好处），由 bene（好）+ -ficium（源自 facere，做）构成；『为你做的好事、给的好处』发展为福利、益处。",
-        "mnemonic": "bene（好）+ -fic（做，源自 facere）：公司为你做的好事、给的好处，就是 benefit 福利。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'benefit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；employee benefits、benefits package 是美国求职谈判的固定说法。"
-        },
+        "translation": "福利；员工福利",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国求职时 benefits 指医保、假期等福利包。",
+          "status": "american",
+          "explanation": "Yes — in American English the job-perk sense is normally plural, 'benefits', meaning employer-provided health insurance, retirement plans, and paid time off; it is central to how Americans judge a job.",
           "evidence": [
-            "美国 offer 谈判必谈 benefits package",
-            "open enrollment 是美国选 benefits 的时期"
+            "Job offers in the US list 'salary and benefits'; people ask 'Does it come with benefits?'",
+            "Because health insurance is mostly employer-based in the US, 'benefits' usually means health coverage first.",
+            "HR departments run 'benefits enrollment' each fall; the singular 'a benefit' is used for one specific perk.",
+            "In British English 'benefits' more often means government welfare payments; Americans call those 'welfare' or name the program."
           ]
         },
+        "terms": [
+          {
+            "term": "benefit",
+            "chinese": "福利；好处",
+            "ipa": "/ˈbɛnəfɪt/",
+            "originalMeaning": "A non-wage extra an employer provides, such as health insurance, a retirement plan, or paid leave; usually plural in this sense. More generally, an advantage or good effect.",
+            "synonyms": [
+              "perk",
+              "fringe benefit",
+              "advantage"
+            ],
+            "antonyms": [
+              "drawback",
+              "downside"
+            ],
+            "examples": [
+              "The pay is a little lower, but the benefits are excellent, including full dental.",
+              "Free lunch is a nice benefit, but I care more about the 401(k) match."
+            ],
+            "historicalEvolution": "From Anglo-French 'benfet' (a good deed), from Latin 'benefactum' ('bene' well + 'facere' to do). It meant a kind deed in Middle English, then an advantage; the employment sense of non-wage compensation grew in 20th-century America, especially after employer health plans spread in the 1940s."
+          },
+          {
+            "term": "benefits package",
+            "chinese": "福利待遇",
+            "ipa": "/ˈbɛnəfɪts ˌpækɪdʒ/",
+            "originalMeaning": "The full set of non-wage benefits that come with a job, such as health, dental, and vision insurance, retirement contributions, and paid time off.",
+            "synonyms": [
+              "total compensation",
+              "perks",
+              "benefits"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Their benefits package includes twelve weeks of paid parental leave.",
+              "Compare the benefits package, not just the salary, before you accept an offer."
+            ],
+            "historicalEvolution": "A late-20th-century American HR term using 'package' for a bundled offer, as in 'compensation package'."
+          },
+          {
+            "term": "fringe benefit",
+            "chinese": "附加福利",
+            "ipa": "/ˈfrɪndʒ ˌbɛnəfɪt/",
+            "originalMeaning": "An extra given to employees beyond their wages, such as a company car, a gym membership, or tuition aid. Slightly formal; casual speech says 'perk'.",
+            "synonyms": [
+              "perk",
+              "perquisite",
+              "extra"
+            ],
+            "antonyms": [],
+            "examples": [
+              "One fringe benefit of working at the airline is cheap flights for your family.",
+              "The IRS treats some fringe benefits as taxable income."
+            ],
+            "historicalEvolution": "Coined in the US in the 1940s, using 'fringe' in its sense of something at the edge or extra; it is usually credited to the National War Labor Board era, when wages were frozen and employers competed with extras instead."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɛ nɪ fɪt",
-          "fastIpa": "ˈbɛnɪfɪt",
-          "notes": "三音节，重音在第一音节 ˈbɛnɪfɪt；后两个音节弱读，t 轻读。"
+          "slowIpa": "/ˈbɛ.nə.fɪt/",
+          "fastIpa": "/ˈbɛnəfɪt/",
+          "carefulSpeakerGuide": "Three syllables: BEN-uh-fit, stress on the first. The middle vowel is a weak schwa; the last syllable is a short 'ih' as in 'fit'. Use a clear f, not p or h, and end with t.",
+          "fastSpeechFeatures": [
+            "Before a vowel the final t flaps: 'benefit of' /ˈbɛnəfɪɾəv/.",
+            "In 'benefits package' the ts cluster stays crisp before p: /ˈbɛnəfɪts ˈpækɪdʒ/."
+          ],
+          "intonationAndChunking": "Alone: BEN-e-fit↘. In phrases: 'salary and BENefits', 'BENefits package', 'FRINGE benefit'.",
+          "keyDifference": "Stress only the first syllable and keep the middle one tiny: BEN-uh-fit, not ben-NE-fit."
         },
-        "usageNotes": "海报标音 ['benɪfɪt] 方向对，本卡按美式写 ˈbɛnɪfɪt。⚠️ 指公司福利时多用复数 benefits（医保、假期、退休计划一整包）；单数 benefit 更常指『好处、益处』。"
+        "grammar": {
+          "structure": "Countable noun (job-perk sense usually plural); also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "benefit",
+              "explanation": "The employment sense is usually plural: 'The job has great benefits', 'health benefits'. Singular for one perk: 'Parking is a nice benefit.' Prepositions: 'the benefits of a job', 'benefits for employees'. As a verb: 'benefit from something', 'This will benefit everyone' (past 'benefited' in American spelling). Word family: 'beneficial' (adjective), 'beneficiary'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an HR representative sits beside a new employee at a small table, pointing to a printed brochure with photos of a doctor and a family while the employee listens; medium shot in a bright office, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɛnəfɪt/"
       }
     },
     {
       "id": "18",
       "word": "salary",
       "chinese": "薪水",
-      "ipa": "ˈsælɚi",
+      "ipa": "/ˈsælri/",
       "image": "vocab/workplace/18.webp",
       "analysis": {
-        "sense": "Fixed pay received regularly for a job, usually stated per year.",
-        "definition": "A fixed amount of money paid regularly by an employer for work, usually quoted as a yearly figure and paid monthly or biweekly.",
-        "examples": [
-          "Her starting salary is ninety thousand dollars.",
-          "The company pays her salary every two weeks."
-        ],
-        "forms": [
-          "salaries"
-        ],
-        "wordFamily": [
-          {
-            "word": "salaried",
-            "pos": "adjective",
-            "chinese": "拿固定薪水的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "celery"
-        ],
-        "history": "源自拉丁语 salarium，民间说法称罗马士兵领钱买盐（sal 是盐），但这多半是传说；可以确定的是它很早就指固定发放的报酬。",
-        "mnemonic": "传说 salary 和盐有关：古代拿钱买盐，今天拿固定薪水。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'salary' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；starting salary、salary range、annual salary 是美国求职高频搭配。"
-        },
+        "translation": "薪水；薪资；年薪",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国招聘广告常标注 salary range。",
+          "explanation": "Yes — 'salary' is the standard American word for fixed pay for a job, usually stated as a yearly amount; for hourly pay Americans say 'wage' instead.",
           "evidence": [
-            "美国多州要求招聘广告写 salary range",
-            "salary negotiation 是美国求职必修课"
+            "US job postings give a 'salary range' such as '$90,000–$110,000', a legal requirement in several states.",
+            "Americans distinguish 'salaried' employees from 'hourly' workers who earn 'wages'.",
+            "In casual talk people often say 'pay' or 'what they make' rather than 'salary'."
           ]
         },
+        "terms": [
+          {
+            "term": "salary",
+            "chinese": "薪水；年薪",
+            "ipa": "/ˈsæləri/",
+            "originalMeaning": "A fixed amount of money an employer pays for a job, usually stated per year and paid in regular installments, as opposed to hourly wages.",
+            "synonyms": [
+              "pay",
+              "earnings",
+              "compensation",
+              "income"
+            ],
+            "antonyms": [
+              "hourly wage"
+            ],
+            "examples": [
+              "The job pays a starting salary of sixty-five thousand a year.",
+              "He took a lower salary to work somewhere with a four-day week."
+            ],
+            "historicalEvolution": "From Anglo-French 'salarie', from Latin 'salarium' (a payment, stipend), related to 'sal' (salt). The popular story that Roman soldiers were paid in salt is not well supported; the exact link to salt is debated. In English since the 1300s for fixed pay."
+          },
+          {
+            "term": "starting salary",
+            "chinese": "起薪",
+            "ipa": "/ˌstɑrɾɪŋ ˈsæləri/",
+            "originalMeaning": "The salary paid when someone begins a job, before any raises.",
+            "synonyms": [
+              "entry-level pay",
+              "base pay"
+            ],
+            "antonyms": [
+              "current salary",
+              "top of the range"
+            ],
+            "examples": [
+              "Starting salaries for new nurses here are higher than the state average.",
+              "Ask about the starting salary before you go to a second interview."
+            ],
+            "historicalEvolution": "A 20th-century compound using 'starting' (initial) with 'salary'; common in American hiring and graduate-employment reports."
+          },
+          {
+            "term": "salary range",
+            "chinese": "薪资范围",
+            "ipa": "/ˈsæləri ˌreɪndʒ/",
+            "originalMeaning": "The lowest and highest pay an employer is willing to offer for a position.",
+            "synonyms": [
+              "pay range",
+              "pay band",
+              "compensation range"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The posting lists a salary range of eighty to ninety-five thousand.",
+              "Recruiters often ask for your expected salary range on the first call."
+            ],
+            "historicalEvolution": "A standard HR compound; it became much more visible in American job ads in the 2020s as pay-transparency laws spread through states such as Colorado, California, and New York."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsæ lɚ i",
-          "fastIpa": "ˈsælɚi",
-          "notes": "三音节，重音在第一音节 ˈsælɚi；首元音是 /æ/，词尾是 /ɚi/，没有 n 音。"
+          "slowIpa": "/ˈsæ.lə.ri/",
+          "fastIpa": "/ˈsælri/",
+          "carefulSpeakerGuide": "Three syllables: SAL-uh-ree, stress on the first. The first vowel is the 'a' of 'cat', mouth wide open. Keep the l and r distinct: tongue tip up for l, then curl back for r. Do not confuse it with 'celery' (SEL-uh-ree).",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: /ˈsælri/, two syllables.",
+            "The l before r is a dark l: /ɫr/."
+          ],
+          "intonationAndChunking": "Alone: SAL-a-ry↘. In phrases: 'STARTing SALary', 'SALary range', 'a SIX-figure SALary'.",
+          "keyDifference": "Use the wide 'a' of 'cat' (SAL), not the 'e' of 'celery', and keep l and r separate."
         },
-        "usageNotes": "⚠️ 海报标音 ['seelan] 严重失真，结尾并无 n 音，本卡订正为 ˈsælɚi。salary 指固定年薪（白领多用），按小时计酬是 wage/hourly pay；别和 celery（芹菜）听混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "salary",
+              "explanation": "Plural 'salaries'. Prepositions: 'a salary of $70,000', 'on a salary' (paid one), 'salary for the role'. Verbs: earn, draw, negotiate, offer, raise. Adjective: 'salaried' ('salaried employees'). Word choice: 'salary' for fixed yearly pay, 'wage' for hourly or daily pay, 'pay' as the general word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young professional sits at a kitchen table in the evening reviewing a printed pay stub beside a laptop and a mug of tea, looking pleased; medium close-up, warm lamp light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsælri/"
       }
     },
     {
       "id": "19",
       "word": "promotion",
       "chinese": "晋升",
-      "ipa": "prəˈmoʊʃən",
+      "ipa": "/prəˈmoʊʃn̩/",
       "image": "vocab/workplace/19.webp",
       "analysis": {
-        "sense": "Being moved to a higher position at work with more responsibility and pay.",
-        "definition": "An advancement to a higher rank or job title, usually with greater responsibility and higher pay, given for good performance.",
-        "examples": [
-          "She earned a promotion to senior manager.",
-          "He's hoping for a promotion this year."
-        ],
-        "forms": [
-          "promotions"
-        ],
-        "wordFamily": [
-          {
-            "word": "promote",
-            "pos": "verb",
-            "chinese": "晋升；推广"
-          },
-          {
-            "word": "promotional",
-            "pos": "adjective",
-            "chinese": "促销的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "demotion"
-        ],
-        "confusables": [],
-        "history": "源自 promote，来自拉丁语 promovere（向前推进），pro- 向前 + movere 动；把人『向前推』一级，就是晋升。",
-        "mnemonic": "pro（向前）+ motion（动）：被向前推一级，就是 promotion 晋升。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'promotion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；get a promotion、promotion criteria 是固定搭配，商业里还指促销推广。"
-        },
+        "translation": "晋升；升职",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司晋升流程就叫 promotion cycle。",
+          "explanation": "Yes — 'promotion' is the standard American word for moving up to a higher position at work, usually with more pay and responsibility.",
           "evidence": [
-            "美国科技公司有 promotion packet 说法",
-            "Black Friday promotion 在美国指促销活动"
+            "Americans 'get a promotion', are 'up for promotion', or are 'passed over for promotion'.",
+            "In casual speech people also say they 'got promoted' or 'moved up'.",
+            "The word also means marketing activity ('a holiday promotion'), so context decides the sense."
           ]
         },
+        "terms": [
+          {
+            "term": "promotion",
+            "chinese": "晋升；升职",
+            "ipa": "/prəˈmoʊʃən/",
+            "originalMeaning": "A move to a higher rank or job title at work, usually with more responsibility and higher pay.",
+            "synonyms": [
+              "advancement",
+              "step up",
+              "move up"
+            ],
+            "antonyms": [
+              "demotion"
+            ],
+            "examples": [
+              "She got a promotion to senior engineer after the product launch.",
+              "We're taking you out to dinner to celebrate your promotion."
+            ],
+            "historicalEvolution": "From Latin 'promotio', from 'promovere' (to move forward). In English from the 1400s for advancement in rank or position; the marketing sense of publicizing a product came in the 20th century."
+          },
+          {
+            "term": "up for promotion",
+            "chinese": "有望晋升；在晋升考核中",
+            "ipa": "/ˌʌp fɚ prəˈmoʊʃən/",
+            "originalMeaning": "Being officially considered for a promotion in the current cycle.",
+            "synonyms": [
+              "in line for a promotion",
+              "being considered for promotion"
+            ],
+            "antonyms": [
+              "passed over"
+            ],
+            "examples": [
+              "He's up for promotion this cycle, so he's been extra careful with his projects.",
+              "Only two people on the team are up for promotion this year."
+            ],
+            "historicalEvolution": "Uses 'up for' meaning 'being considered for', as in 'up for election' and 'up for review'. Common in American workplace English from the mid-20th century."
+          },
+          {
+            "term": "passed over for promotion",
+            "chinese": "晋升时被跳过",
+            "ipa": "/ˌpæst ˈoʊvɚ fɚ prəˈmoʊʃən/",
+            "originalMeaning": "Not given a promotion that you expected or deserved, while someone else gets it.",
+            "synonyms": [
+              "overlooked",
+              "skipped over"
+            ],
+            "antonyms": [
+              "promoted",
+              "fast-tracked"
+            ],
+            "examples": [
+              "After being passed over for promotion twice, she started looking for another job.",
+              "He felt he was passed over for promotion because he worked remotely."
+            ],
+            "historicalEvolution": "Uses the phrasal verb 'pass over' (to ignore or skip someone), recorded since the 1500s, in its later military and corporate sense of skipping someone for advancement."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prə ˈmoʊ ʃən",
-          "fastIpa": "prəˈmoʊʃən",
-          "notes": "三音节，重音在第二音节 ˈmoʊ；首音节弱读 /prə/，ti 读 /ʃ/。"
+          "slowIpa": "/prə.ˈmoʊ.ʃən/",
+          "fastIpa": "/prəˈmoʊʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: pruh-MOH-shun, stress on the second. The first vowel is a weak schwa; MOH is a gliding 'oh' with rounded lips. The '-tion' ending is a light 'shun'.",
+          "fastSpeechFeatures": [
+            "The last syllable becomes a syllabic n: /ʃn̩/.",
+            "The first vowel nearly disappears: /prəˈmoʊʃn̩/, almost 'p'MOH-shn'."
+          ],
+          "intonationAndChunking": "Alone: pro-MO-tion↘. In phrases: 'GOT a proMOtion', 'UP for proMOtion', 'PASSED OVer for proMOtion'.",
+          "keyDifference": "Reduce the first syllable to 'pruh' and stress MOH; saying 'PRO-mo-tion' with a full first vowel sounds unnatural."
         },
-        "usageNotes": "海报标音 [pre'mooʃn] 首音节应弱读、oo 应为双元音，本卡按美式写 prəˈmoʊʃən。⚠️ promotion 在职场是『晋升』，在商场是『促销/推广』，靠语境区分；反义词 demotion 是『降职』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "promotion",
+              "explanation": "Plural 'promotions'. Prepositions: 'a promotion to manager', 'promotion from associate to senior associate', 'up for promotion' (no article). Verbs: get, earn, receive, be passed over for, deserve. Verb form: 'be promoted to director'. Word family: 'promote' (verb), 'demotion' (opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling manager shakes hands with a delighted employee while coworkers applaud around them in an open-plan office, a small cake on a nearby desk; medium-wide shot, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prəˈmoʊʃn̩/"
       }
     }
   ]

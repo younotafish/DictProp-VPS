@@ -13,1082 +13,1943 @@
       "id": "01",
       "word": "reservation",
       "chinese": "预订",
-      "ipa": "ˌrɛzɚˈveɪʃən",
+      "ipa": "/ˌrɛzɚˈveɪʃn̩/",
       "image": "vocab/business-trips/01.webp",
       "analysis": {
-        "sense": "A table, room, seat, or ticket booked in advance, such as a restaurant table, a hotel room, or a flight.",
-        "definition": "An arrangement to keep a table, room, seat, or ticket for someone at a particular time, made in advance; used for dining and for travel bookings alike.",
-        "examples": [
-          "I made a reservation at a hotel near the airport.",
-          "The hotel couldn't find my reservation when I checked in."
-        ],
-        "forms": [
-          "reservations"
-        ],
-        "wordFamily": [
-          {
-            "word": "reserve",
-            "pos": "verb",
-            "chinese": "预订；保留"
-          },
-          {
-            "word": "reserved",
-            "pos": "adjective",
-            "chinese": "已预订的；预留的"
-          }
-        ],
-        "synonyms": [
-          "booking"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "recommendation"
-        ],
-        "history": "reservation 来自 reserve，后者经古法语 reserver 源自拉丁语 reservare：re-（回、往后）加 servare（保存、留住），字面『留到以后』；reserve 作『预订』解是 1935 年才有的新义（Etymonline）——订位就是提前把桌子『留住』。",
-        "mnemonic": "reserve 是『留住』：出差前提前订好酒店房间或航班座位，把位置先『留』在你名下，就是 reservation。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'reservation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "订酒店、机票、餐厅的标准词，出差出行和日常场合都自然；电话和 App 预订都用它。"
-        },
+        "translation": "预订；预约",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国订酒店、餐厅更偏好 reservation，英国口语也常用 booking，但 reservation 在英国同样通行。",
+          "status": "american",
+          "explanation": "Yes — 'reservation' is the usual American word for a table, room, seat, or car held in advance; British English prefers 'booking', which Americans understand but use less.",
           "evidence": [
-            "美国酒店和餐厅常问 Do you have a reservation?",
-            "英国口语也常用 booking，但 reservation 通行无碍"
+            "Americans say 'make a reservation' for restaurants and hotels, and 'Do you have a reservation?' is the standard host and front-desk question.",
+            "British English typically says 'booking' ('I've made a booking'), which sounds slightly British in the US.",
+            "Americans do use the verb 'book' freely: 'book a flight', 'book a hotel'."
           ]
         },
+        "terms": [
+          {
+            "term": "reservation",
+            "chinese": "预订；预约",
+            "ipa": "/ˌrɛzɚˈveɪʃən/",
+            "originalMeaning": "An arrangement to have a table, room, seat, ticket, or rental car kept for you at a particular time, made in advance.",
+            "synonyms": [
+              "booking",
+              "appointment"
+            ],
+            "antonyms": [
+              "walk-in",
+              "cancellation"
+            ],
+            "examples": [
+              "I made a dinner reservation for six at seven-thirty.",
+              "The front desk couldn't find my reservation, so I showed them the confirmation email."
+            ],
+            "historicalEvolution": "From Latin 'reservatio', from 'reservare' (to keep back), via Old French. It first meant a legal right kept back; the sense of a seat or room held for someone arose in the early 1900s, mainly in American English."
+          },
+          {
+            "term": "make a reservation",
+            "chinese": "预订；订位",
+            "ipa": "/ˌmeɪk ə ˌrɛzɚˈveɪʃən/",
+            "originalMeaning": "To arrange in advance for a table, room, or seat to be held for you; the standard American collocation.",
+            "synonyms": [
+              "book",
+              "reserve",
+              "make a booking"
+            ],
+            "antonyms": [
+              "cancel a reservation"
+            ],
+            "examples": [
+              "That place is always packed, so make a reservation a week ahead.",
+              "I'd like to make a reservation for two nights, checking in Friday."
+            ],
+            "historicalEvolution": "A twentieth-century collocation that became standard with American hotel and restaurant culture."
+          },
+          {
+            "term": "have reservations",
+            "chinese": "有所保留；心存疑虑",
+            "ipa": "/ˌhæv ˌrɛzɚˈveɪʃənz/",
+            "originalMeaning": "To have doubts about a plan or idea and not fully support it; a different sense of the same word, common in business discussions.",
+            "synonyms": [
+              "have doubts",
+              "have misgivings",
+              "have concerns"
+            ],
+            "antonyms": [
+              "fully support",
+              "be all in"
+            ],
+            "examples": [
+              "I have some reservations about sending the whole team to the trade show.",
+              "She signed the deal, but she had serious reservations."
+            ],
+            "historicalEvolution": "Comes from the older sense of holding something back: an unstated condition or doubt kept in reserve, recorded since the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌrɛz ɚ ˈveɪ ʃən",
-          "fastIpa": "ˌrɛzɚˈveɪʃən",
-          "notes": "重音在第三音节 veɪ；开头 rɛ 不要读成 riː；-tion 读 ʃən，不要逐字读成『提翁』。"
+          "slowIpa": "/ˌrɛ.zɚ.ˈveɪ.ʃən/",
+          "fastIpa": "/ˌrɛzɚˈveɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: rez-er-VAY-shun. Main stress on VAY, secondary on REZ; the second syllable is an r-colored 'er', and the s is a voiced z.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic n: /ʃn̩/.",
+            "In 'make a reservation', 'a' is a quick schwa linked to 'make': /meɪk‿ə/."
+          ],
+          "intonationAndChunking": "In 'make a reserVAtion' and 'dinner reserVAtion' the main stress falls on VA.",
+          "keyDifference": "Use a voiced /z/ and a real /v/ (not 'res-er-WAY-shun'), with the main stress on VAY."
         },
-        "usageNotes": "最常用搭配 make a reservation（预订）、a reservation for two / for 7 p.m.。到酒店前台或餐厅时报名字：I have a reservation under Song。reserve 是动词，reservation 是名词，别说 make a reserve。另一个义项『保留意见』靠语境区分，如 I have reservations about that plan。图上标音把元音标弱了，美式读作 ˌrɛzɚˈveɪʃən。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "reservation",
+              "explanation": "Plural 'reservations'. Patterns: 'a reservation for two', 'a reservation at a restaurant', 'a reservation for 7 p.m.', 'under the name Chen' ('a reservation under Chen'). Verbs: make, have, confirm, cancel. Family: reserve (verb), reserved."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a restaurant host at a podium checking a tablet while a couple in smart casual clothes stands waiting to be seated, the dining room softly lit behind them; medium shot, warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌrɛzɚˈveɪʃn̩/"
       }
     },
     {
       "id": "02",
       "word": "abroad",
       "chinese": "在国外",
-      "ipa": "əˈbrɔd",
+      "ipa": "/əˈbrɑd/",
       "image": "vocab/business-trips/02.webp",
       "analysis": {
-        "sense": "In or to a foreign country.",
-        "definition": "In or to a country other than your own, especially for travel, work, or study.",
-        "examples": [
-          "She travels abroad for work twice a year.",
-          "He studied abroad in Germany for a semester."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "broad",
-            "pos": "adjective",
-            "chinese": "宽的；广泛的"
-          }
-        ],
-        "synonyms": [
-          "overseas"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 a-（在……状态）加 broad（宽广）构成，本义是『在外面、敞着』，后来收窄成『在国外』；study abroad 已是固定说法。",
-        "mnemonic": "abroad 在国外：a + broad，走到宽广的外面去，就是出国。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'abroad' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，口语书面都自然；go abroad、travel abroad、study abroad 是三大固定搭配。"
-        },
+        "translation": "在国外；到国外",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国大学 study abroad 项目是固定说法，商务出行也常用 travel abroad。",
+          "explanation": "Yes — 'abroad' is correct and common in American English, especially in fixed phrases like 'study abroad', but in everyday speech Americans often say 'overseas' or 'out of the country'.",
           "evidence": [
-            "美国大学 study abroad 是正式项目名",
-            "travel abroad for work 是商务高频搭配"
+            "'Study abroad' is the standard American college term for a semester in another country.",
+            "Americans frequently say 'overseas' (since most foreign travel from the US crosses an ocean) or 'out of the country': 'He's out of the country this week.'",
+            "Slightly more formal than 'overseas' in casual talk."
           ]
         },
+        "terms": [
+          {
+            "term": "abroad",
+            "chinese": "在国外；到国外",
+            "ipa": "/əˈbrɔd/",
+            "originalMeaning": "In or to a foreign country. An adverb, so it takes no preposition: 'go abroad', not 'go to abroad'.",
+            "synonyms": [
+              "overseas",
+              "out of the country",
+              "internationally"
+            ],
+            "antonyms": [
+              "at home",
+              "domestically",
+              "stateside"
+            ],
+            "examples": [
+              "She spent two years working abroad before moving back to Ohio.",
+              "My phone plan charges a fortune for data when I'm abroad."
+            ],
+            "historicalEvolution": "From Middle English 'on brode' (widely, over a wide area). It meant 'out of doors' or 'widely spread' first; the sense 'in a foreign country' developed in the 1400s."
+          },
+          {
+            "term": "study abroad",
+            "chinese": "出国留学；海外交换学习",
+            "ipa": "/ˈstʌdi əˌbrɔd/",
+            "originalMeaning": "To spend a period, usually a semester or year, studying at a school in another country; in American colleges it is also a noun ('a study abroad program').",
+            "synonyms": [
+              "study overseas",
+              "do an exchange"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I studied abroad in Madrid my junior year.",
+              "Our university's study abroad office helped me with the visa."
+            ],
+            "historicalEvolution": "American colleges began organized study abroad programs in the 1920s; the phrase became a standard noun in the later twentieth century."
+          },
+          {
+            "term": "overseas",
+            "chinese": "海外；在国外",
+            "ipa": "/ˌoʊvɚˈsiz/",
+            "originalMeaning": "In or to foreign countries across the sea; the word Americans often choose over 'abroad' in everyday speech and business.",
+            "synonyms": [
+              "abroad",
+              "internationally"
+            ],
+            "antonyms": [
+              "domestic",
+              "at home"
+            ],
+            "examples": [
+              "Most of our customers are overseas now.",
+              "He was stationed overseas for six years."
+            ],
+            "historicalEvolution": "A compound of 'over' and 'sea' used since the 1500s; it is especially natural in American English because foreign travel from the US usually crosses an ocean."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈbrɔd",
-          "fastIpa": "əˈbrɔd",
-          "notes": "重音在第二音节；开头 a 弱读 /ə/，broad 读 /brɔd/，r 要读出来。"
+          "slowIpa": "/ə.ˈbrɔd/",
+          "fastIpa": "/əˈbrɑd/",
+          "carefulSpeakerGuide": "Two syllables: uh-BRAWD. Main stress on BRAWD; the first syllable is a weak schwa. The 'oa' is the vowel of 'law', not the 'oh' of 'road'.",
+          "fastSpeechFeatures": [
+            "Many Americans merge the vowel with 'ah', giving /əˈbrɑd/.",
+            "The final d is often unreleased before a consonant, as in 'abroad next year'."
+          ],
+          "intonationAndChunking": "In 'go aBROAD' and 'study aBROAD' the stress falls on BROAD; in the noun phrase 'STUDY abroad program', STUDY gets the main stress.",
+          "keyDifference": "Do not say 'a-BROHD' as the spelling suggests: the vowel is 'aw' or 'ah', and the final d must be voiced."
         },
-        "usageNotes": "图上标音带长音符号，美式读作 əˈbrɔd。⚠️ abroad 前面不加 to：go abroad，不要说 go to abroad。"
+        "grammar": {
+          "structure": "Adverb",
+          "points": [
+            {
+              "label": "Adverb",
+              "excerpt": "abroad",
+              "explanation": "An adverb of place, so no preposition comes before it: 'live abroad', 'travel abroad', not 'go to abroad'. The exception is 'from abroad' ('students from abroad'). It does not modify nouns directly; use 'foreign' or 'overseas' instead ('an overseas trip')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young American businesswoman with a roller bag walking along a cobblestone street in a European old town, glancing up at the historic buildings; medium-wide shot, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈbrɑd/"
       }
     },
     {
       "id": "03",
       "word": "accommodation",
       "chinese": "住宿",
-      "ipa": "əˌkɑməˈdeɪʃən",
+      "ipa": "/əˌkɑməˈdeɪʃn̩/",
       "image": "vocab/business-trips/03.webp",
       "analysis": {
-        "sense": "A place to stay, such as a hotel room, while traveling.",
-        "definition": "A room or place where travelers sleep and stay, such as a hotel, apartment, or dormitory.",
-        "examples": [
-          "The company booked accommodation near the conference center.",
-          "Hotel accommodations are included in the trip budget."
-        ],
-        "forms": [
-          "accommodations"
-        ],
-        "wordFamily": [
-          {
-            "word": "accommodate",
-            "pos": "verb",
-            "chinese": "容纳；为……提供住宿"
-          }
-        ],
-        "synonyms": [
-          "lodging"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 accommodare（使适应、安排妥当）：先有『调整适应』义，后来落到『为旅客安排的住处』上。",
-        "mnemonic": "accommodation 住宿：accommodate 是安排妥当，安排好的住处就是它；注意双 c 双 m。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'accommodation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式；商务旅行文件里常见，美国口语更常直接说 hotel 或 place to stay。"
-        },
+        "translation": "住宿；住处",
         "americanEnglish": {
-          "status": "british-leaning",
-          "explanation": "单数 accommodation 指住宿在英式更常见；美国人说住宿多用复数 accommodations，或直接说 hotel/lodging。美国真实在用，但形式偏英式。",
+          "status": "shared",
+          "explanation": "Yes, but Americans usually use the plural — 'accommodations' — for places to stay, and more often just say 'lodging', 'hotel', or 'a place to stay'; singular uncountable 'accommodation' in this sense is more British.",
           "evidence": [
-            "美国酒店业说 accommodations 指客房住宿",
-            "英式旅行指南单数 accommodation 高频出现"
+            "American travel sites and companies write 'travel and accommodations' or 'lodging'; British writing uses 'accommodation' as uncountable.",
+            "In US law and workplaces, singular 'accommodation' often means an adjustment for a disability: 'reasonable accommodation'.",
+            "In conversation, Americans say 'Where are you staying?' rather than ask about accommodation."
           ]
         },
+        "terms": [
+          {
+            "term": "accommodation",
+            "chinese": "住宿；住处",
+            "ipa": "/əˌkɑməˈdeɪʃən/",
+            "originalMeaning": "A place to stay or live, such as a hotel room or rented apartment. Americans normally use the plural 'accommodations' in this sense; British English uses the singular as uncountable.",
+            "synonyms": [
+              "lodging",
+              "housing",
+              "a place to stay"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The company covers airfare and accommodations for the conference.",
+              "Accommodations near the venue fill up fast, so book early."
+            ],
+            "historicalEvolution": "From Latin 'accommodatio', from 'accommodare' (to make fit, adapt). In English from the 1600s for adapting or fitting; the sense of lodging provided for someone followed in the 1700s."
+          },
+          {
+            "term": "reasonable accommodation",
+            "chinese": "合理便利",
+            "ipa": "/ˈrizənəbəl əˌkɑməˈdeɪʃən/",
+            "originalMeaning": "In US employment law, a change to a job or workplace that helps a person with a disability do the work, such as a flexible schedule or special equipment.",
+            "synonyms": [
+              "workplace adjustment",
+              "accommodation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She asked HR for a reasonable accommodation after her back surgery.",
+              "Employers must provide reasonable accommodations unless they cause undue hardship."
+            ],
+            "historicalEvolution": "A legal term made central by the Americans with Disabilities Act of 1990; it reflects the original Latin sense of adapting something to fit."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˌkɑ mə ˈdeɪ ʃən",
-          "fastIpa": "əˌkɑməˈdeɪʃən",
-          "notes": "主重音在第四音节 deɪ，第二音节带次重音；开头 a 弱读 /ə/，不要逐字读成『阿康莫得神』。"
+          "slowIpa": "/ə.ˌkɑ.mə.ˈdeɪ.ʃən/",
+          "fastIpa": "/əˌkɑməˈdeɪʃn̩/",
+          "carefulSpeakerGuide": "Five syllables: uh-kah-muh-DAY-shun. Main stress on DAY, secondary on KAH with the open 'ah'; the double c and double m are pronounced as single sounds.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic n: /ʃn̩/.",
+            "The plural adds /z/: /əˌkɑməˈdeɪʃn̩z/."
+          ],
+          "intonationAndChunking": "In 'travel and accommoDAtions' the main stress falls on DA; 'and' shrinks to /ən/.",
+          "keyDifference": "Stress DAY, not the first syllable, and use the American 'ah' in the second syllable."
         },
-        "usageNotes": "⚠️ 图上标音与美式读音不符，美式读作 əˌkɑməˈdeɪʃən。拼写双 c 双 m（ac-com-mo-da-tion），美国说住宿多用复数 accommodations。"
+        "grammar": {
+          "structure": "Noun (uncountable in British use; usually plural in American use)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "accommodation",
+              "explanation": "For a place to stay, American English uses the plural 'accommodations' ('The accommodations were basic'); British English treats 'accommodation' as uncountable ('The accommodation was basic'). The countable singular means an adjustment or compromise ('reach an accommodation'). Spelling: double c and double m. Family: accommodate (verb), accommodating."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a business traveler opening the door to a tidy hotel room with a made bed, a desk, and a window view of a city, rolling her suitcase in behind her; medium-wide shot from inside the room, natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˌkɑməˈdeɪʃn̩/"
       }
     },
     {
       "id": "04",
       "word": "passport",
       "chinese": "护照",
-      "ipa": "ˈpæˌspɔrt",
+      "ipa": "/ˈpæspɔrt/",
       "image": "vocab/business-trips/04.webp",
       "analysis": {
-        "sense": "The official booklet that proves your identity and nationality when you travel abroad.",
-        "definition": "A passport is a government-issued travel document with your photo and personal details, required for international flights and checked at check-in and border control.",
-        "examples": [
-          "The agent asked for my passport and boarding pass.",
-          "Make sure your passport is valid for at least six months."
-        ],
-        "forms": [
-          "passports"
-        ],
-        "wordFamily": [
-          {
-            "word": "passport control",
-            "pos": "noun",
-            "chinese": "护照查验；边检"
-          },
-          {
-            "word": "passport photo",
-            "pos": "noun",
-            "chinese": "护照照片"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 pass（通过）+ port（港口）构成：中世纪出入港口、关口需要官方许可文书，pass the port 的凭证后来演变成现代护照。",
-        "mnemonic": "pass（通过）+ port（口岸）：能让你通过口岸的那本小册子就是护照。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'passport' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "出境旅行必备词；美国国内航班不用护照，用驾照等带照片的 ID 即可。"
-        },
+        "translation": "护照",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场和边境都说 passport control / passport check。",
+          "explanation": "Yes — 'passport' is the standard word in American English, identical to British usage; airport procedures around it have American names, such as 'immigration' and 'customs' rather than 'passport control'.",
           "evidence": [
-            "美国机场标识 passport control",
-            "passport photo 是证件照的固定说法"
+            "Common American phrases: 'renew my passport', 'passport photo', 'passport expires'.",
+            "US airports call the arrival check 'immigration' or 'customs'; 'passport control' is more common in British and European signage.",
+            "Figurative use is common: 'Education is a passport to opportunity.'"
           ]
         },
+        "terms": [
+          {
+            "term": "passport",
+            "chinese": "护照",
+            "ipa": "/ˈpæsˌpɔrt/",
+            "originalMeaning": "An official booklet issued by a government that proves a person's identity and citizenship and allows them to travel to and from other countries.",
+            "synonyms": [
+              "travel document",
+              "ID"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Make sure your passport is valid for at least six months after your trip.",
+              "I left my passport in the hotel safe and had to go back for it."
+            ],
+            "historicalEvolution": "From French 'passeport', from 'passer' (to pass) + 'port' (port), originally permission to leave or enter through a harbor. In English since the 1500s; the modern booklet became standard after World War I."
+          },
+          {
+            "term": "renew a passport",
+            "chinese": "续办护照；更新护照",
+            "ipa": "/rɪˌnu ə ˈpæsˌpɔrt/",
+            "originalMeaning": "To get a new passport to replace one that has expired or is about to expire.",
+            "synonyms": [
+              "replace a passport",
+              "update a passport"
+            ],
+            "antonyms": [
+              "let a passport expire"
+            ],
+            "examples": [
+              "You can renew a passport by mail if your old one isn't damaged.",
+              "I need to renew my passport before the Tokyo trip."
+            ],
+            "historicalEvolution": "A routine modern collocation; 'renew' (to make new again) has applied to licenses and documents since the 1700s."
+          },
+          {
+            "term": "passport to",
+            "chinese": "通往……的途径",
+            "ipa": "/ˈpæsˌpɔrt tu/",
+            "originalMeaning": "Figuratively, something that makes it possible to achieve or reach something, such as success or a new life.",
+            "synonyms": [
+              "key to",
+              "ticket to",
+              "gateway to"
+            ],
+            "antonyms": [
+              "barrier to",
+              "obstacle to"
+            ],
+            "examples": [
+              "For many immigrants, learning English was a passport to better jobs.",
+              "A law degree isn't an automatic passport to success."
+            ],
+            "historicalEvolution": "A metaphor from the literal sense of a document that grants entry, in use since the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpæ ˌspɔrt",
-          "fastIpa": "ˈpæˌspɔrt",
-          "notes": "主重音在第一音节，port 带次重音；pass 读 /pæ/ 张大嘴，port 的 r 要读出来。"
+          "slowIpa": "/ˈpæs.ˌpɔrt/",
+          "fastIpa": "/ˈpæspɔrt/",
+          "carefulSpeakerGuide": "Two syllables: PASS-port. Main stress on PASS with the 'a' of 'cat'; 'port' has an American r and a light secondary stress.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased: /ˈpæspɔr(t)/.",
+            "Before a vowel the t flaps: 'passport office' sounds like /ˈpæspɔrɾ‿ɔfɪs/."
+          ],
+          "intonationAndChunking": "In 'renew my PASSport' the stress falls on PASS; in the compound 'PASSport photo', PASS takes the main stress.",
+          "keyDifference": "Use the American /æ/ in PASS (not 'pahss') and pronounce the r in 'port'."
         },
-        "usageNotes": "⚠️ 图上标音与美式读音不符（长音、无 r），美式读作 ˈpæˌspɔrt。美国护照是深蓝色小本，出行前先看有效期。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "passport",
+              "explanation": "Plural 'passports'. Patterns: 'a US passport', 'a passport photo', 'apply for/renew/show/lose a passport'; 'travel on a passport' (use it for travel). Figurative: 'a passport to something'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a traveler's hand passing an open passport across an airport immigration counter to an officer, with the bright terminal blurred in the background; shallow depth of field, cool fluorescent light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpæspɔrt/"
       }
     },
     {
       "id": "05",
       "word": "airport",
       "chinese": "机场",
-      "ipa": "ˈɛrˌpɔrt",
+      "ipa": "/ˈɛrpɔrt/",
       "image": "vocab/business-trips/05.webp",
       "analysis": {
-        "sense": "A place where planes take off and land, with terminals for passengers.",
-        "definition": "A place with runways and terminal buildings where aircraft take off and land and passengers board or arrive.",
-        "examples": [
-          "We need to be at the airport two hours early.",
-          "The airport is about 30 minutes from downtown."
-        ],
-        "forms": [
-          "airports"
-        ],
-        "wordFamily": [
-          {
-            "word": "air",
-            "pos": "noun",
-            "chinese": "空气；空中"
-          },
-          {
-            "word": "port",
-            "pos": "noun",
-            "chinese": "港口；口岸"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "air（空中）加 port（港口）：20 世纪初航空兴起时仿照 seaport（海港）造的新词，字面就是『空中的港口』。",
-        "mnemonic": "airport 机场：air + port，天上的港口，飞机在这里靠岸。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'airport' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词；airport code（机场代码）、airport shuttle（机场接驳车）是出行高频搭配。"
-        },
+        "translation": "机场",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场代码如 SFO、LAX 是日常说法的一部分。",
+          "explanation": "Yes — 'airport' is the standard word everywhere; Americans commonly refer to airports by their three-letter codes or names (JFK, LAX, O'Hare).",
           "evidence": [
-            "美国人用三字代码指代机场，如 fly into SFO",
-            "airport shuttle 是酒店接驳的固定说法"
+            "Everyday American phrases: 'pick someone up at the airport', 'get to the airport early', 'airport security'.",
+            "US travelers often say 'I fly out of SFO' or 'land at LaGuardia' instead of naming the airport generically.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "airport",
+            "chinese": "机场",
+            "ipa": "/ˈɛrˌpɔrt/",
+            "originalMeaning": "A place where aircraft take off and land, with runways and terminal buildings where passengers check in, board, and arrive.",
+            "synonyms": [
+              "airfield",
+              "terminal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you drop me off at the airport around six?",
+              "The airport was packed the day before Thanksgiving."
+            ],
+            "historicalEvolution": "A compound of 'air' and 'port' (harbor), first recorded around 1919, modeled on 'seaport', as commercial aviation began."
+          },
+          {
+            "term": "airport security",
+            "chinese": "机场安检",
+            "ipa": "/ˈɛrˌpɔrt sɪˌkjʊrəɾi/",
+            "originalMeaning": "The screening area where passengers and bags are checked before entering the gates; in the US it is run by the TSA.",
+            "synonyms": [
+              "security",
+              "TSA checkpoint",
+              "security screening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Leave extra time for airport security on Monday mornings.",
+              "I got through airport security in five minutes thanks to PreCheck."
+            ],
+            "historicalEvolution": "Passenger screening began in the US in the early 1970s and was expanded under the TSA after 2001; Americans now often just say 'security' ('Meet me after security')."
+          },
+          {
+            "term": "pick someone up at the airport",
+            "chinese": "去机场接某人",
+            "ipa": "/ˌpɪk ˌsʌmwʌn ˈʌp æt ði ˈɛrˌpɔrt/",
+            "originalMeaning": "To drive to the airport to collect an arriving passenger; the opposite is 'drop someone off at the airport'.",
+            "synonyms": [
+              "meet someone at the airport",
+              "collect someone from the airport"
+            ],
+            "antonyms": [
+              "drop someone off at the airport"
+            ],
+            "examples": [
+              "My brother is picking me up at the airport tonight.",
+              "Do you need someone to pick you up at the airport?"
+            ],
+            "historicalEvolution": "Built on the phrasal verb 'pick up' (to collect someone in a vehicle), recorded from the 1800s; 'collect from' is the more British choice."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛr ˌpɔrt",
-          "fastIpa": "ˈɛrˌpɔrt",
-          "notes": "主重音在第一音节，port 带次重音；air 读 /ɛr/，两个 r 都要读出来。"
+          "slowIpa": "/ˈɛr.ˌpɔrt/",
+          "fastIpa": "/ˈɛrpɔrt/",
+          "carefulSpeakerGuide": "Two syllables: AIR-port. Main stress on AIR, said like 'air' with a strong American r; 'port' carries a light secondary stress and ends in t.",
+          "fastSpeechFeatures": [
+            "The final t is unreleased before a consonant: /ˈɛrpɔr(t) sɪˈkjʊrəɾi/.",
+            "In 'the airport', 'the' is /ði/ before the vowel: /ði‿ˈɛrpɔrt/."
+          ],
+          "intonationAndChunking": "In 'at the AIRport' the stress falls on AIR; in 'AIRport security', AIR leads the phrase.",
+          "keyDifference": "Say both r sounds; don't drop the r in AIR or say 'eh-port'."
         },
-        "usageNotes": "⚠️ 图上标音与美式卷舌读音不符，美式读作 ˈɛrˌpɔrt。美国大城市常有多个机场，订票先看代码。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "airport",
+              "explanation": "Plural 'airports'. Prepositions: 'at the airport' (location), 'to/from the airport' (movement), 'in the airport' (inside the building). Often used as a modifier: 'airport hotel', 'airport shuttle', 'airport lounge'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a busy airport terminal with travelers pulling roller bags across a polished floor, large windows showing a parked airliner outside; wide shot at eye level, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛrpɔrt/"
       }
     },
     {
       "id": "06",
       "word": "meeting",
       "chinese": "会议",
-      "ipa": "ˈmitɪŋ",
+      "ipa": "/ˈmiɾɪŋ/",
       "image": "vocab/business-trips/06.webp",
       "analysis": {
-        "sense": "An event where people come together to talk about work or make decisions.",
-        "definition": "A gathering of people, in person or online, to discuss something or make decisions, especially at work.",
-        "examples": [
-          "We have a meeting with the client at 10.",
-          "The meeting ran an hour longer than planned."
-        ],
-        "forms": [
-          "meetings"
-        ],
-        "wordFamily": [
-          {
-            "word": "meet",
-            "pos": "verb",
-            "chinese": "见面；开会"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "meet（见面）加 -ing：源自古英语 metan（相遇）；从『相遇』到『开会』，核心都是人聚到一起。",
-        "mnemonic": "meeting 开会：meet 是见面，见面谈事就是 meeting。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'meeting' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，职场最高频词之一；schedule a meeting、join a meeting 是固定搭配。"
-        },
+        "translation": "会议；会面",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场 meeting 可大可小，两个人碰头也叫 meeting。",
+          "explanation": "Yes — 'meeting' is the everyday American word for people gathering, in person or online, to discuss work or make decisions.",
           "evidence": [
-            "美国职场日历上 meeting 占满工作日",
-            "meeting room 是会议室的固定说法"
+            "Common American office phrases: 'I'm in a meeting', 'set up a meeting', 'back-to-back meetings', 'this could have been an email'.",
+            "Americans use 'meeting' for small gatherings and 'conference' for large multi-day events.",
+            "Online meetings are commonly called 'calls' or 'Zooms' in casual American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "meeting",
+            "chinese": "会议；会面",
+            "ipa": "/ˈmitɪŋ/",
+            "originalMeaning": "An occasion when people come together, in person or online, to discuss something or make decisions, especially at work.",
+            "synonyms": [
+              "get-together",
+              "session",
+              "call",
+              "sit-down"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sorry, I can't talk right now; I'm about to go into a meeting.",
+              "We have a meeting with the client in Denver on Tuesday."
+            ],
+            "historicalEvolution": "From the verb 'meet' (Old English 'metan') plus '-ing'. It meant a coming together of people from the 1200s; the sense of a scheduled gathering for discussion became central with modern office work."
+          },
+          {
+            "term": "set up a meeting",
+            "chinese": "安排会议",
+            "ipa": "/ˌsɛt ˌʌp ə ˈmitɪŋ/",
+            "originalMeaning": "To arrange a time and place for a meeting; the most common American way to say 'schedule a meeting'.",
+            "synonyms": [
+              "schedule a meeting",
+              "arrange a meeting",
+              "book a meeting"
+            ],
+            "antonyms": [
+              "cancel a meeting",
+              "call off a meeting"
+            ],
+            "examples": [
+              "Let's set up a meeting next week to go over the numbers.",
+              "Could you set up a meeting with their sales team while we're in town?"
+            ],
+            "historicalEvolution": "Uses the phrasal verb 'set up' (to arrange or establish), common in American English since the twentieth century."
+          },
+          {
+            "term": "back-to-back meetings",
+            "chinese": "连续不断的会议",
+            "ipa": "/ˌbæktəˈbæk ˈmitɪŋz/",
+            "originalMeaning": "Meetings scheduled one right after another with no break between them; common in American office complaints.",
+            "synonyms": [
+              "wall-to-wall meetings",
+              "a packed schedule"
+            ],
+            "antonyms": [
+              "a free afternoon",
+              "an open calendar"
+            ],
+            "examples": [
+              "I've got back-to-back meetings until four, so text me.",
+              "After a day of back-to-back meetings, she skipped the team dinner."
+            ],
+            "historicalEvolution": "'Back-to-back' (consecutive) developed in American English in the mid-twentieth century from the image of things placed back against back."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmi tɪŋ",
-          "fastIpa": "ˈmitɪŋ",
-          "notes": "重音在第一音节；mee 读长音 /mi/，词尾 -ting 读 /tɪŋ/，不要读成 /tɪn/。"
+          "slowIpa": "/ˈmi.tɪŋ/",
+          "fastIpa": "/ˈmiɾɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: MEE-ting. Main stress on MEE with a long 'ee'; the ending is '-ing' with the ng sound, not a hard g.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: /ˈmiɾɪŋ/, sounding like 'mee-ding'.",
+            "The final ng is a single nasal /ŋ/ with no k or g after it."
+          ],
+          "intonationAndChunking": "In 'set up a MEETing' the stress falls on MEET; in 'CLIENT meeting' as a compound, CLIENT takes the main stress.",
+          "keyDifference": "Flap the t (MEE-ding) and end with /ŋ/, not 'meetin-g'."
         },
-        "usageNotes": "图上标音方向对，美式读作 ˈmitɪŋ。meeting 偏日常碰头，大型正式会议用 conference。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "meeting",
+              "explanation": "Plural 'meetings'. Prepositions: 'in a meeting' (attending), 'at the meeting' (at the event), 'a meeting with someone', 'a meeting about/on something'. Verbs: have, hold, attend, schedule, run, reschedule, cancel."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: five colleagues seated around a table in a hotel meeting room, one presenting from a laptop connected to a wall screen while others take notes and drink coffee; medium-wide shot, soft daylight through sheer curtains. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmiɾɪŋ/"
       }
     },
     {
       "id": "07",
       "word": "arrival",
       "chinese": "到达",
-      "ipa": "əˈraɪvəl",
+      "ipa": "/əˈraɪvl̩/",
       "image": "vocab/business-trips/07.webp",
       "analysis": {
-        "sense": "The act of reaching a place, or the time when a plane, train, or person gets there.",
-        "definition": "The act or time of arriving at a place; at airports, arrivals is the area where passengers come out after landing.",
-        "examples": [
-          "Our arrival time is 6:40 p.m.",
-          "Meet me in the arrivals area."
-        ],
-        "forms": [
-          "arrivals"
-        ],
-        "wordFamily": [
-          {
-            "word": "arrive",
-            "pos": "verb",
-            "chinese": "到达"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "departure"
-        ],
-        "confusables": [],
-        "history": "arrive 经古法语 ariver 源自拉丁语 ad ripam（到岸边）：航海时代『靠岸』就是到达，arrival 是它的名词形式。",
-        "mnemonic": "arrival 到达：arrive 的名词，机场 arrivals 和 departures 成对出现。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'arrival' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词；arrival time、arrivals hall 是出行高频搭配。"
-        },
+        "translation": "到达；抵达",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场标识 Arrivals 与 Departures 成对出现。",
+          "explanation": "Yes — 'arrival' is standard American English for the act or time of arriving, especially in travel; in casual speech Americans usually use the verb ('when we get in', 'when you land').",
           "evidence": [
-            "美国机场大屏分 Arrivals 和 Departures",
-            "estimated arrival time 是航班信息的固定说法"
+            "US airport signs say 'Arrivals' for incoming flights and the pickup level.",
+            "Common phrases: 'arrival time', 'upon arrival', 'estimated time of arrival (ETA)'.",
+            "In conversation, 'What's your ETA?' or 'When do you land?' is more natural than 'What is your arrival time?'"
           ]
         },
+        "terms": [
+          {
+            "term": "arrival",
+            "chinese": "到达；抵达",
+            "ipa": "/əˈraɪvəl/",
+            "originalMeaning": "The act of reaching a place at the end of a journey, or the time when this happens; also a person or thing that has just arrived.",
+            "synonyms": [
+              "coming",
+              "landing",
+              "entrance"
+            ],
+            "antonyms": [
+              "departure"
+            ],
+            "examples": [
+              "Our flight's arrival was delayed by two hours because of fog.",
+              "Guests can pick up their badges at the front desk upon arrival."
+            ],
+            "historicalEvolution": "From Anglo-French 'arrivaille', from 'arriver' (to arrive), from Vulgar Latin 'arripare' (to come to shore), from Latin 'ad' (to) + 'ripa' (shore). In English since the 1300s."
+          },
+          {
+            "term": "upon arrival",
+            "chinese": "抵达时；一到达就",
+            "ipa": "/əˌpɑn əˈraɪvəl/",
+            "originalMeaning": "At the moment someone arrives, or as soon as they arrive; formal, used in instructions and notices ('on arrival' is a less formal variant).",
+            "synonyms": [
+              "on arrival",
+              "when you arrive",
+              "as soon as you get there"
+            ],
+            "antonyms": [
+              "upon departure"
+            ],
+            "examples": [
+              "Payment is due upon arrival at the hotel.",
+              "Please call me upon arrival so I know you made it safely."
+            ],
+            "historicalEvolution": "A formal prepositional phrase common in travel and hospitality writing since the 1800s."
+          },
+          {
+            "term": "estimated time of arrival",
+            "chinese": "预计到达时间",
+            "ipa": "/ˈɛstəˌmeɪɾəd ˈtaɪm əv əˈraɪvəl/",
+            "originalMeaning": "The time when someone or something is expected to arrive; almost always shortened to ETA in American speech and texts.",
+            "synonyms": [
+              "ETA",
+              "expected arrival"
+            ],
+            "antonyms": [
+              "estimated time of departure"
+            ],
+            "examples": [
+              "The pilot announced our estimated time of arrival as 3:40.",
+              "Running late; my ETA is about fifteen minutes."
+            ],
+            "historicalEvolution": "Military and aviation jargon from the World War II era; the initialism ETA moved into everyday American speech for any expected arrival."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈraɪ vəl",
-          "fastIpa": "əˈraɪvəl",
-          "notes": "重音在第二音节；开头 a 弱读 /ə/，ri 读 /raɪ/，词尾 -val 弱读 /vəl/。"
+          "slowIpa": "/ə.ˈraɪ.vəl/",
+          "fastIpa": "/əˈraɪvl̩/",
+          "carefulSpeakerGuide": "Three syllables: uh-RY-vul. Main stress on RY with the 'eye' sound; the first syllable is a weak schwa and the end is a dark l.",
+          "fastSpeechFeatures": [
+            "The ending is a syllabic dark l: /vl̩/.",
+            "In 'upon arrival', the n links into the schwa: /əˈpɑn‿əˈraɪvl̩/."
+          ],
+          "intonationAndChunking": "In 'upon arRIval' and 'arRIval time' the stress falls on RI.",
+          "keyDifference": "Use a clear American r (not l) at the start of RY and a real /v/, ending in a dark l."
         },
-        "usageNotes": "图上标音方向对，美式读作 əˈraɪvəl，词尾有弱读元音。反义词 departure（出发），机场标识里成对记。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "arrival",
+              "explanation": "Uncountable for the act ('on/upon arrival'); countable for a specific event or a newly arrived person or thing ('new arrivals'), plural 'arrivals'. 'Arrivals' is also the airport area or board for incoming flights. Patterns: 'arrival at/in a place', 'arrival of something'. Family: arrive (at/in), opposite 'departure'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: travelers walking out through the doors of an airport arrivals hall, a man with a roller bag waving to a colleague who is waiting to greet him; medium-wide shot, bright terminal lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈraɪvl̩/"
       }
     },
     {
       "id": "08",
       "word": "luggage",
       "chinese": "行李",
-      "ipa": "ˈlʌɡɪdʒ",
+      "ipa": "/ˈlʌɡɪdʒ/",
       "image": "vocab/business-trips/08.webp",
       "analysis": {
-        "sense": "Bags and suitcases you take when you travel, treated as a whole rather than counted one by one.",
-        "definition": "Luggage is the bags, suitcases, and belongings a traveler takes on a trip; it is uncountable, so one item is a piece of luggage and it is divided into carry-on and checked luggage.",
-        "examples": [
-          "How many pieces of luggage are you checking?",
-          "Keep your luggage with you at all times."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "carry-on luggage",
-            "pos": "noun",
-            "chinese": "随身行李"
-          },
-          {
-            "word": "checked luggage",
-            "pos": "noun",
-            "chinese": "托运行李"
-          },
-          {
-            "word": "luggage storage",
-            "pos": "noun",
-            "chinese": "行李寄存"
-          }
-        ],
-        "synonyms": [
-          "baggage"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 lug（拖、拽）加 -age 构成，字面是『拖着走的东西』；早期行李靠人拖拽搬运，词义由此固定。",
-        "mnemonic": "luggage 是 lug（拖）着走的东西：行李箱拖着走，画面就是词义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'luggage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "旅行通用词，不可数；美国机场寄存和提取处 luggage 与 baggage 都能见到。"
-        },
+        "translation": "行李",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场托运、提取多说 baggage，luggage 更偏泛指旅行行李。",
+          "explanation": "Yes — 'luggage' is everyday American English for suitcases and travel bags; Americans also use 'bags' in speech and 'baggage' in airline contexts.",
           "evidence": [
-            "美国机场标识 baggage claim 指行李提取",
-            "carry-on luggage 指随身行李"
+            "American stores sell 'luggage' (a 'luggage store', 'a luggage set'), and people speak of 'luggage tags'.",
+            "In conversation Americans most often just say 'bags': 'Did you check your bags?'",
+            "Airlines in the US prefer 'baggage' in official terms: 'baggage claim', 'checked baggage'."
           ]
         },
+        "terms": [
+          {
+            "term": "luggage",
+            "chinese": "行李",
+            "ipa": "/ˈlʌɡɪdʒ/",
+            "originalMeaning": "The suitcases and bags that a person takes when traveling, treated as a mass; uncountable, so one item is 'a piece of luggage'.",
+            "synonyms": [
+              "baggage",
+              "bags",
+              "suitcases"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our luggage didn't make the connection, so we wore the same clothes for two days.",
+              "She bought a new set of luggage before the honeymoon."
+            ],
+            "historicalEvolution": "Formed in the late 1500s from the verb 'lug' (to drag something heavy) plus '-age', on the model of 'baggage'; it first suggested heavy, awkward belongings."
+          },
+          {
+            "term": "carry-on luggage",
+            "chinese": "随身行李",
+            "ipa": "/ˈkæriˌɑn ˈlʌɡɪdʒ/",
+            "originalMeaning": "A small bag or suitcase that you bring into the airplane cabin instead of checking it; Americans often just say 'a carry-on'.",
+            "synonyms": [
+              "carry-on",
+              "hand luggage",
+              "cabin bag"
+            ],
+            "antonyms": [
+              "checked luggage",
+              "checked bag"
+            ],
+            "examples": [
+              "I only bring carry-on luggage on short work trips.",
+              "Your carry-on has to fit in the overhead bin."
+            ],
+            "historicalEvolution": "'Carry-on' as a travel term appeared in American English in the 1950s and 1960s with commercial jet travel; 'hand luggage' is the more British equivalent."
+          },
+          {
+            "term": "piece of luggage",
+            "chinese": "一件行李",
+            "ipa": "/ˈpis əv ˈlʌɡɪdʒ/",
+            "originalMeaning": "A single bag or suitcase, used because 'luggage' cannot be counted directly.",
+            "synonyms": [
+              "bag",
+              "suitcase"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Each passenger is allowed one piece of luggage and one personal item.",
+              "We lost a piece of luggage somewhere between Seoul and Chicago."
+            ],
+            "historicalEvolution": "Follows the regular English pattern for uncountable nouns ('a piece of furniture', 'a piece of advice')."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlʌ ɡɪdʒ",
-          "fastIpa": "ˈlʌɡɪdʒ",
-          "notes": "重音在第一音节；lu 读 /lʌ/，词尾 -gage 读 /ɡɪdʒ/，不要读成 /luːɡɪdʒ/。"
+          "slowIpa": "/ˈlʌ.ɡɪdʒ/",
+          "fastIpa": "/ˈlʌɡɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: LUG-ij. Main stress on LUG with the short 'u' of 'cup'; 'gg' is a hard g and the ending 'age' is a weak 'ij'.",
+          "fastSpeechFeatures": [
+            "The ending is a quick /ɪdʒ/, never 'age' with the vowel of 'day'.",
+            "In 'luggage tag' the two consonants blend: /ˈlʌɡɪdʒ tæɡ/."
+          ],
+          "intonationAndChunking": "In 'LUGgage tag' and 'carry-on LUGgage' the stress falls on LUG.",
+          "keyDifference": "Keep the ending short and weak, 'LUG-ij', and don't say 'lug-gay-j'."
         },
-        "usageNotes": "⚠️ luggage 不可数：一件行李说 a piece of luggage，不要说 a luggage。《出差》里的 baggage 是近义词，机场场景更常用。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "luggage",
+              "explanation": "Uncountable: 'a lot of luggage', 'too much luggage', 'one piece of luggage'; never 'a luggage' or 'luggages'. Takes a singular verb: 'My luggage is lost.' Used as a modifier: 'luggage tag', 'luggage cart', 'luggage rack'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a business traveler at a hotel entrance lifting a hard-shell suitcase onto a brass luggage cart already holding a garment bag and a backpack; medium shot, natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlʌɡɪdʒ/"
       }
     },
     {
       "id": "09",
       "word": "baggage",
       "chinese": "行李",
-      "ipa": "ˈbæɡɪdʒ",
+      "ipa": "/ˈbæɡɪdʒ/",
       "image": "vocab/business-trips/09.webp",
       "analysis": {
-        "sense": "The bags you check in or carry on a trip, especially as handled by the airline.",
-        "definition": "Baggage is a traveler's bags and belongings, especially in airline contexts: checked baggage goes in the hold, and you collect it at baggage claim after landing.",
-        "examples": [
-          "Baggage claim is on the lower level.",
-          "The airline lost my baggage in Denver."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "baggage claim",
-            "pos": "noun",
-            "chinese": "行李提取处"
-          },
-          {
-            "word": "checked baggage",
-            "pos": "noun",
-            "chinese": "托运行李"
-          },
-          {
-            "word": "baggage fee",
-            "pos": "noun",
-            "chinese": "行李费"
-          }
-        ],
-        "synonyms": [
-          "luggage"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 bagage（行李、辎重），由 bag 加 -age 构成，中世纪指军队随行物资，后来专指旅客行李。",
-        "mnemonic": "baggage 是 bag 的集合：所有 bag 打包成一堆，就是 baggage。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'baggage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场官方用语偏多：baggage claim、baggage fee 都是固定搭配；不可数。"
-        },
+        "translation": "行李",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国机场 baggage claim 是标准标识，英式也说 baggage reclaim。",
+          "status": "american",
+          "explanation": "Yes — 'baggage' is the standard American airline word for travelers' bags, as in 'baggage claim' and 'checked baggage'; British English leans more on 'luggage'.",
           "evidence": [
-            "美国机场标识 Baggage Claim",
-            "checked baggage 指托运行李，carry-on 指随身行李"
+            "US airports universally label the pickup area 'Baggage Claim' (British airports often say 'baggage reclaim').",
+            "American airlines and the TSA write 'checked baggage', 'baggage fees', 'baggage allowance'.",
+            "Figurative 'emotional baggage' is very common in American conversation."
           ]
         },
+        "terms": [
+          {
+            "term": "baggage",
+            "chinese": "行李",
+            "ipa": "/ˈbæɡɪdʒ/",
+            "originalMeaning": "The bags and suitcases a traveler brings, especially as handled by an airline or other carrier; uncountable. Figuratively, past experiences or feelings that weigh on someone.",
+            "synonyms": [
+              "luggage",
+              "bags"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The airline raised its checked baggage fee to $40 this year.",
+              "We waited forty minutes for our baggage to come out."
+            ],
+            "historicalEvolution": "From Old French 'bagage', from 'bague' (bundle, pack). In English since the 1400s, first for an army's portable equipment; the figurative sense of emotional burdens became common in the late twentieth century."
+          },
+          {
+            "term": "baggage claim",
+            "chinese": "行李提取处",
+            "ipa": "/ˈbæɡɪdʒ ˌkleɪm/",
+            "originalMeaning": "The area of an airport where arriving passengers pick up their checked bags from a carousel; the standard American term.",
+            "synonyms": [
+              "baggage carousel",
+              "baggage reclaim"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll meet you at baggage claim, carousel six.",
+              "Our driver was waiting at baggage claim with a sign."
+            ],
+            "historicalEvolution": "A mid-twentieth-century American airport term, from 'claim' in the sense of retrieving something you own; British airports usually say 'baggage reclaim'."
+          },
+          {
+            "term": "emotional baggage",
+            "chinese": "情感包袱",
+            "ipa": "/ɪˈmoʊʃənəl ˈbæɡɪdʒ/",
+            "originalMeaning": "Painful past experiences, worries, or unresolved feelings that affect how a person acts in new situations or relationships.",
+            "synonyms": [
+              "hang-ups",
+              "issues",
+              "scars"
+            ],
+            "antonyms": [
+              "a clean slate",
+              "a fresh start"
+            ],
+            "examples": [
+              "He brought a lot of emotional baggage from his last job into this one.",
+              "Everyone has some emotional baggage; the question is how you deal with it."
+            ],
+            "historicalEvolution": "Popularized in American self-help and therapy language from the 1970s, extending the burden image of heavy bags."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbæ ɡɪdʒ",
-          "fastIpa": "ˈbæɡɪdʒ",
-          "notes": "重音在第一音节；ba 读 /bæ/ 张大嘴，词尾 -gage 读 /ɡɪdʒ/。"
+          "slowIpa": "/ˈbæ.ɡɪdʒ/",
+          "fastIpa": "/ˈbæɡɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: BAG-ij. Main stress on BAG with the 'a' of 'cat'; the ending 'age' is a weak 'ij'.",
+          "fastSpeechFeatures": [
+            "The /æ/ before g is often raised and lengthened in American speech, sounding close to 'bayg-ij'.",
+            "In 'baggage claim' the /dʒ/ runs straight into /k/: /ˈbæɡɪdʒ kleɪm/."
+          ],
+          "intonationAndChunking": "In the compound 'BAGgage claim', BAG takes the main stress; in 'emotional BAGgage', BAG carries the phrase stress.",
+          "keyDifference": "Keep the ending short, 'BAG-ij', not 'bag-gay-j', and use the open American 'a' of 'cat', not 'beg'."
         },
-        "usageNotes": "⚠️ baggage 不可数：一件行李说 a piece of baggage。与《出差》里的 luggage 同义，机场场景优先 baggage。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "baggage",
+              "explanation": "Uncountable: 'checked baggage', 'too much baggage', 'a piece of baggage'; never 'a baggage' or 'baggages'. Singular verb: 'Your baggage has been transferred.' Common as a modifier: 'baggage claim', 'baggage fee', 'baggage allowance', 'baggage handler'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: passengers gathered around a moving airport baggage carousel, a woman in a blazer reaching to pull a black suitcase off the belt; medium-wide shot, cool overhead terminal lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbæɡɪdʒ/"
       }
     },
     {
       "id": "10",
       "word": "itinerary",
       "chinese": "行程",
-      "ipa": "aɪˈtɪnəˌrɛri",
+      "ipa": "/aɪˈtɪnəˌrɛri/",
       "image": "vocab/business-trips/10.webp",
       "analysis": {
-        "sense": "A plan or list of the places you will visit and things you will do on a trip.",
-        "definition": "A detailed plan for a journey, listing where you will go, when, and how you will get there, including flights and hotels.",
-        "examples": [
-          "The travel agent emailed our itinerary.",
-          "According to the itinerary, we land in Denver at noon."
-        ],
-        "forms": [
-          "itineraries"
-        ],
-        "wordFamily": [
-          {
-            "word": "itinerant",
-            "pos": "adjective",
-            "chinese": "巡回的；流动的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 itinerarium（路线图、旅行指南），词根 iter 是『旅程』；古罗马人就有行程表，这个词一路用到今天的航班确认单。",
-        "mnemonic": "itinerary 行程表：订完机票酒店，邮箱里那张总表就是 itinerary。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'itinerary' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式；航空公司和旅行 App 的行程单都叫 itinerary。"
-        },
+        "translation": "行程；旅行日程",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，但美式读音重音和元音与英式不同，按美式 aɪˈtɪnəˌrɛri 读。",
+          "explanation": "Yes — 'itinerary' is the standard American word for a detailed trip plan, used by travel agents, airlines, and business travelers; casual speech may just say 'schedule' or 'plans'.",
           "evidence": [
-            "美国航司确认邮件标题常带 itinerary",
-            "旅行 App 里 itinerary 是行程页的标准名"
+            "American airlines and booking sites email 'your itinerary' with flight and hotel details.",
+            "Common phrases: 'travel itinerary', 'send me your itinerary', 'on the itinerary'.",
+            "In casual talk Americans may say 'What's the plan?' or 'What's your schedule?'"
           ]
         },
+        "terms": [
+          {
+            "term": "itinerary",
+            "chinese": "行程；旅行日程",
+            "ipa": "/aɪˈtɪnəˌrɛri/",
+            "originalMeaning": "A detailed plan of a trip listing where you will go, when, and how, including flights, hotels, and appointments; also the document that lists this.",
+            "synonyms": [
+              "schedule",
+              "travel plan",
+              "agenda",
+              "route"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My assistant emailed me the itinerary with all three flights and the hotel addresses.",
+              "We left one free day in the itinerary just to wander around Lisbon."
+            ],
+            "historicalEvolution": "From Late Latin 'itinerarium' (an account of a journey), from 'iter' (journey, road). In English from the 1400s for a travel record or guidebook; the sense of a planned route became standard later."
+          },
+          {
+            "term": "on the itinerary",
+            "chinese": "在行程安排中",
+            "ipa": "/ˌɑn ði aɪˈtɪnəˌrɛri/",
+            "originalMeaning": "Included in the plan for a trip.",
+            "synonyms": [
+              "scheduled",
+              "planned",
+              "on the schedule"
+            ],
+            "antonyms": [
+              "off the itinerary",
+              "unplanned"
+            ],
+            "examples": [
+              "A factory tour in Shenzhen is on the itinerary for Thursday.",
+              "Is the Grand Canyon on the itinerary, or are we skipping it?"
+            ],
+            "historicalEvolution": "A modern phrase on the pattern of 'on the agenda' and 'on the schedule'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "aɪ ˈtɪ nə ˌrɛ ri",
-          "fastIpa": "aɪˈtɪnəˌrɛri",
-          "notes": "主重音在第二音节 tɪ，第四音节带次重音；开头 i 读 /aɪ/，不要读成 /ɪ/。"
+          "slowIpa": "/aɪ.ˈtɪ.nə.ˌrɛ.ri/",
+          "fastIpa": "/aɪˈtɪnəˌrɛri/",
+          "carefulSpeakerGuide": "Five syllables: eye-TIN-uh-rair-ee. Main stress on TIN, secondary on RAIR; the first syllable is 'eye', and Americans pronounce every syllable, including the 'rair'.",
+          "fastSpeechFeatures": [
+            "The first syllable can weaken to /ə/ in quick speech: /əˈtɪnəˌrɛri/.",
+            "The American form keeps the full /ɛr/ syllable, unlike the clipped British /aɪˈtɪnərəri/."
+          ],
+          "intonationAndChunking": "In 'send me your iTINerary' the main stress falls on TIN, with a lighter beat on RAIR.",
+          "keyDifference": "Stress TIN (not the first or last syllable) and don't swallow the middle: eye-TIN-uh-rair-ee, not 'i-TIN-ry'."
         },
-        "usageNotes": "⚠️ 图上标音词尾标音不准，美式读作 aɪˈtɪnəˌrɛri。拼写注意中间是 -ner-，不要写成 itenerary。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "itinerary",
+              "explanation": "Plural 'itineraries' (y to ies). Patterns: 'an itinerary for the trip', 'plan/draw up/send/change an itinerary', 'on the itinerary'. A common spelling error is 'itenary' or 'itinery'; the word has five syllables and two r's."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a business traveler sitting in an airport lounge reviewing a printed multi-page trip schedule beside her phone and passport on a small table, a highlighter in her hand; medium close-up, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪˈtɪnəˌrɛri/"
       }
     },
     {
       "id": "11",
       "word": "boarding",
       "chinese": "登机",
-      "ipa": "ˈbɔrdɪŋ",
+      "ipa": "/ˈbɔrɾɪŋ/",
       "image": "vocab/business-trips/11.webp",
       "analysis": {
-        "sense": "Getting on a plane, train, or ship at the start of a trip.",
-        "definition": "The process of getting onto an aircraft, train, or ship; airlines call passengers by group when boarding begins.",
-        "examples": [
-          "Boarding starts 40 minutes before departure.",
-          "Have your boarding pass ready at the gate."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "board",
-            "pos": "verb",
-            "chinese": "登（机/船）；上车"
-          },
-          {
-            "word": "boarding pass",
-            "pos": "noun",
-            "chinese": "登机牌"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "board 本指木板、船舷：登船就是『上板』（走跳板上船），航空时代 boarding 原样搬到了登机上。",
-        "mnemonic": "boarding 登机：board 是上船上机，boarding pass 就是登机牌。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'boarding' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词；boarding pass（登机牌）、boarding time（登机时间）是机场高频搭配。"
-        },
+        "translation": "登机；上车；上船",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国航司按 group 叫号登机，广播里 boarding 是最高频词之一。",
+          "explanation": "Yes — 'boarding' is the standard American term for getting on a plane, train, or ship, heard in every US airport announcement.",
           "evidence": [
-            "美国机场广播 Now boarding 是固定句式",
-            "mobile boarding pass 指手机登机牌"
+            "US gate announcements: 'We will now begin boarding', 'Group 3 is now boarding', 'final boarding call'.",
+            "Common compounds: 'boarding pass', 'boarding gate', 'boarding time'.",
+            "Unrelated senses also exist: 'boarding school', and 'boarding' in hockey (checking an opponent into the boards)."
           ]
         },
+        "terms": [
+          {
+            "term": "boarding",
+            "chinese": "登机；上车；上船",
+            "ipa": "/ˈbɔrdɪŋ/",
+            "originalMeaning": "The process of passengers getting onto an aircraft, train, bus, or ship before it departs.",
+            "synonyms": [
+              "embarkation",
+              "getting on"
+            ],
+            "antonyms": [
+              "deplaning",
+              "disembarkation",
+              "getting off"
+            ],
+            "examples": [
+              "Boarding starts thirty minutes before departure, so don't wander too far.",
+              "We were halfway through boarding when the flight was canceled."
+            ],
+            "historicalEvolution": "From the verb 'board' (to go onto a ship), from the noun 'board' meaning a ship's side or deck, Old English 'bord'. Used for ships first, then trains, and for aircraft from the twentieth century."
+          },
+          {
+            "term": "boarding pass",
+            "chinese": "登机牌",
+            "ipa": "/ˈbɔrdɪŋ ˌpæs/",
+            "originalMeaning": "The paper or digital document that shows your seat and gate and allows you onto the plane.",
+            "synonyms": [
+              "boarding card",
+              "ticket"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Have your boarding pass and ID ready for the TSA agent.",
+              "I keep my boarding pass in my phone's wallet app."
+            ],
+            "historicalEvolution": "A mid-twentieth-century airline term; 'boarding card' is the more British variant."
+          },
+          {
+            "term": "now boarding",
+            "chinese": "正在登机",
+            "ipa": "/ˌnaʊ ˈbɔrdɪŋ/",
+            "originalMeaning": "Used in announcements and departure screens to say that passengers for a flight or group may get on now.",
+            "synonyms": [
+              "boarding now",
+              "ready for boarding"
+            ],
+            "antonyms": [
+              "boarding closed",
+              "gate closed"
+            ],
+            "examples": [
+              "The screen said 'now boarding' just as I reached the gate.",
+              "Flight 218 to Atlanta is now boarding at gate B12."
+            ],
+            "historicalEvolution": "Formulaic airport announcement language from the jet age."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɔr dɪŋ",
-          "fastIpa": "ˈbɔrdɪŋ",
-          "notes": "重音在第一音节；boar 读 /bɔr/，r 要读出来，词尾 -ding 读 /dɪŋ/。"
+          "slowIpa": "/ˈbɔr.dɪŋ/",
+          "fastIpa": "/ˈbɔrɾɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: BOR-ding. Main stress on BOR with the vowel of 'more' and an American r; end with ng, no hard g.",
+          "fastSpeechFeatures": [
+            "After r, the d is often flapped: /ˈbɔrɾɪŋ/.",
+            "In 'boarding pass' the final ng flows into p without a g sound: /ˈbɔrɾɪŋ pæs/."
+          ],
+          "intonationAndChunking": "In the compound 'BOARDing pass', BOARD takes the main stress; in 'now BOARDing' the stress lands on BOARD with a falling tone.",
+          "keyDifference": "Pronounce the r after the vowel (not 'baw-ding') and end in /ŋ/, not '-in-g'."
         },
-        "usageNotes": "⚠️ 图上标音与美式卷舌读音不符，美式读作 ˈbɔrdɪŋ。boarding pass 是登机牌，手机版叫 mobile boarding pass。"
+        "grammar": {
+          "structure": "Gerund noun (from the verb 'board')",
+          "points": [
+            {
+              "label": "Gerund",
+              "excerpt": "boarding",
+              "explanation": "The -ing form of 'board' used as an uncountable noun ('Boarding will begin shortly') and as a modifier ('boarding pass', 'boarding gate'). The verb is transitive or intransitive: 'board the plane', 'We're boarding now'; 'board' takes no 'on' ('board the train', not 'board on the train')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a line of passengers at an airport gate handing their phones and passports to an agent who scans them, an airliner visible through the window behind; medium-wide shot, natural daylight mixed with terminal lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɔrɾɪŋ/"
       }
     },
     {
       "id": "12",
       "word": "hotel",
       "chinese": "酒店",
-      "ipa": "hoʊˈtɛl",
+      "ipa": "/hoʊˈtɛl/",
       "image": "vocab/business-trips/12.webp",
       "analysis": {
-        "sense": "A building where travelers pay to sleep in a room for one or more nights.",
-        "definition": "A place that provides rooms for travelers to stay in for pay, usually with a front desk, housekeeping, and other services.",
-        "examples": [
-          "We booked a hotel near the airport.",
-          "Check-in at the hotel starts at 3 p.m."
-        ],
-        "forms": [
-          "hotels"
-        ],
-        "wordFamily": [
-          {
-            "word": "hostel",
-            "pos": "noun",
-            "chinese": "青年旅舍"
-          },
-          {
-            "word": "hospitality",
-            "pos": "noun",
-            "chinese": "酒店业；款待"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "经法语 hôtel 源自拉丁语 hospitale（客舍）：hotel、hostel、hospital 同源，都是『接待客人的地方』，后来各走各的路。",
-        "mnemonic": "hotel 酒店：重音在后，ho-TEL，像前台把房卡递给你。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'hotel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词；hotel room、hotel reservation 是出行高频搭配。"
-        },
+        "translation": "酒店；旅馆",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国连锁酒店品牌遍布高速出口，motel 指汽车旅馆。",
+          "explanation": "Yes — 'hotel' is the standard word everywhere; Americans also distinguish 'motel' (roadside, cheaper, parking at the door) and 'inn' (small or historic).",
           "evidence": [
-            "美国高速出口 hotel 和 motel 成排出现",
-            "hotel loyalty program 指酒店会员计划"
+            "Everyday phrases: 'book a hotel', 'stay at a hotel', 'hotel room', 'check into the hotel'.",
+            "Americans use 'motel' for low-cost roadside lodging, which many other countries lack as a category.",
+            "Business travelers often name chains rather than say 'hotel' ('I'm at the Marriott')."
           ]
         },
+        "terms": [
+          {
+            "term": "hotel",
+            "chinese": "酒店；旅馆",
+            "ipa": "/hoʊˈtɛl/",
+            "originalMeaning": "A building where people pay to stay in rooms for one or more nights, usually with a front desk, housekeeping, and other services.",
+            "synonyms": [
+              "inn",
+              "lodge",
+              "motel",
+              "resort"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The company put us up in a hotel right next to the convention center.",
+              "Our hotel had a gym, but I never found time to use it."
+            ],
+            "historicalEvolution": "From French 'hôtel' (a large house, an inn), from Old French 'hostel', from Latin 'hospitale' (guesthouse), from 'hospes' (guest, host). In English from the 1600s; the modern sense of a commercial lodging spread in the 1700s."
+          },
+          {
+            "term": "check into a hotel",
+            "chinese": "入住酒店",
+            "ipa": "/ˌtʃɛk ˈɪntu ə hoʊˈtɛl/",
+            "originalMeaning": "To arrive at a hotel and register at the front desk to get your room; the opposite is 'check out of a hotel'.",
+            "synonyms": [
+              "check in",
+              "register"
+            ],
+            "antonyms": [
+              "check out of a hotel"
+            ],
+            "examples": [
+              "We checked into the hotel around midnight after the flight delay.",
+              "You can't check into most hotels before 3 p.m."
+            ],
+            "historicalEvolution": "'Check in' arose in American English in the early 1900s from checking a register or a name on a list."
+          },
+          {
+            "term": "hotel room",
+            "chinese": "酒店房间",
+            "ipa": "/hoʊˈtɛl ˌrum/",
+            "originalMeaning": "A rented room in a hotel.",
+            "synonyms": [
+              "room",
+              "suite"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I ended up working from my hotel room all afternoon.",
+              "Hotel rooms near the stadium were sold out for the weekend."
+            ],
+            "historicalEvolution": "A straightforward compound in use since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hoʊ ˈtɛl",
-          "fastIpa": "hoʊˈtɛl",
-          "notes": "重音在第二音节；ho 读 /hoʊ/，tel 读 /tɛl/，不要把重音放在第一音节。"
+          "slowIpa": "/hoʊ.ˈtɛl/",
+          "fastIpa": "/hoʊˈtɛl/",
+          "carefulSpeakerGuide": "Two syllables: hoh-TEL. Main stress on TEL with a clear aspirated t; the first syllable has the 'oh' glide, and the l at the end is dark.",
+          "fastSpeechFeatures": [
+            "The final l is dark, with the back of the tongue raised: /hoʊˈtɛɫ/.",
+            "The t is not flapped here because it begins the stressed syllable."
+          ],
+          "intonationAndChunking": "In 'at the hoTEL' the stress falls on TEL; in 'hoTEL room' both TEL and ROOM carry weight, with TEL often strongest.",
+          "keyDifference": "Stress the second syllable (not 'HOH-tel') and finish with a real dark l, not a vowel."
         },
-        "usageNotes": "⚠️ 图上标音元音标法不准，美式读作 hoʊˈtɛl。hostel 是青年旅舍（多人间），和 hotel 只差一个 s，订房别看错。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hotel",
+              "explanation": "Plural 'hotels'. Use 'a hotel' (h is pronounced), not 'an hotel', in American English. Prepositions: 'stay at/in a hotel', 'check into/out of a hotel'. Common modifiers: 'hotel lobby', 'hotel bar', 'hotel chain'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a business traveler in a suit at the front desk of a modern hotel lobby, receiving a key card from a smiling receptionist, roller bag by his side; medium shot, warm ambient lobby lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hoʊˈtɛl/"
       }
     },
     {
       "id": "13",
       "word": "business",
       "chinese": "商务",
-      "ipa": "ˈbɪznəs",
+      "ipa": "/ˈbɪznɪs/",
       "image": "vocab/business-trips/13.webp",
       "analysis": {
-        "sense": "Work related to buying, selling, or running a company; business travel is travel for work.",
-        "definition": "Commercial activity and the work of companies; in business trip it means travel done for your job rather than for vacation.",
-        "examples": [
-          "She's in Chicago on business this week.",
-          "The hotel caters to business travelers."
-        ],
-        "forms": [
-          "businesses"
-        ],
-        "wordFamily": [
-          {
-            "word": "busy",
-            "pos": "adjective",
-            "chinese": "忙的"
-          },
-          {
-            "word": "business trip",
-            "pos": "noun",
-            "chinese": "出差"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "busy（忙）加 -ness：本义是『忙碌的状态』，后来落到『生意、事务』上；拼写保留了 busy 的 y 变 i，读音却弱化成了 /ˈbɪznəs/。",
-        "mnemonic": "business 商务：busy 加 -ness，忙的事就是 business；出差就是 business trip。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'business' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词；business trip（出差）、on business（因公）是出差场景的核心搭配。"
-        },
+        "translation": "商务；生意；公事",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场 business trip、business travel 是固定说法。",
+          "explanation": "Yes — 'business' meaning work done for a company, as in 'business trip' or 'on business', is standard American English and very frequent.",
           "evidence": [
-            "美国公司报销系统里 business travel 是类目名",
-            "on business 与 on vacation 相对"
+            "Common US phrases: 'business trip', 'travel for business', 'business class', 'business hours'.",
+            "Immigration officers ask 'Business or pleasure?' to find the purpose of a visit.",
+            "The word also means a company ('a small business') and a person's concern ('none of your business')."
           ]
         },
+        "terms": [
+          {
+            "term": "business",
+            "chinese": "商务；公事",
+            "ipa": "/ˈbɪznəs/",
+            "originalMeaning": "Commercial activity and work done for a company, as opposed to personal or leisure activity; also a company itself.",
+            "synonyms": [
+              "work",
+              "commerce",
+              "trade"
+            ],
+            "antonyms": [
+              "pleasure",
+              "leisure",
+              "personal"
+            ],
+            "examples": [
+              "I'm in town on business until Thursday.",
+              "Business has been slow since the new mall opened."
+            ],
+            "historicalEvolution": "From Old English 'bisignes' (care, anxiety), from 'bisig' (busy) + '-ness'. It meant the state of being busy, then one's occupation, and from the 1700s commercial activity."
+          },
+          {
+            "term": "business trip",
+            "chinese": "出差",
+            "ipa": "/ˈbɪznəs ˌtrɪp/",
+            "originalMeaning": "A journey made for your job rather than for vacation; Americans also say 'work trip'.",
+            "synonyms": [
+              "work trip",
+              "business travel"
+            ],
+            "antonyms": [
+              "vacation",
+              "pleasure trip"
+            ],
+            "examples": [
+              "He's away on a business trip to Singapore this week.",
+              "I try to add a day of sightseeing to every business trip."
+            ],
+            "historicalEvolution": "A twentieth-century compound that became everyday vocabulary with the growth of corporate air travel."
+          },
+          {
+            "term": "on business",
+            "chinese": "因公；出差",
+            "ipa": "/ˌɑn ˈbɪznəs/",
+            "originalMeaning": "For work purposes, used after verbs of travel: 'go/travel/be somewhere on business'.",
+            "synonyms": [
+              "for work",
+              "for business"
+            ],
+            "antonyms": [
+              "on vacation",
+              "for pleasure"
+            ],
+            "examples": [
+              "She travels to Mexico City on business about once a month.",
+              "Are you here on business or on vacation?"
+            ],
+            "historicalEvolution": "A long-standing prepositional phrase; the matching 'business or pleasure' question has been standard at borders and hotels since the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɪz nəs",
-          "fastIpa": "ˈbɪznəs",
-          "notes": "重音在第一音节，只有两个音节；busi 读 /bɪz/，不要按拼写读成三个音节。"
+          "slowIpa": "/ˈbɪz.nəs/",
+          "fastIpa": "/ˈbɪznɪs/",
+          "carefulSpeakerGuide": "Two syllables only: BIZ-niss. Main stress on BIZ; the 'u' and 'i' in the spelling are not pronounced as separate vowels, and the s in the middle is a voiced z.",
+          "fastSpeechFeatures": [
+            "In 'business trip' the final s blends into t: /ˈbɪznəs trɪp/.",
+            "The second vowel varies between /ə/ and /ɪ/, both natural in GA."
+          ],
+          "intonationAndChunking": "In the compounds 'BUSiness trip' and 'BUSiness class', BUS takes the main stress; in 'on BUSiness' the stress also falls on BUS.",
+          "keyDifference": "Say two syllables, BIZ-niss, not three ('bu-si-ness'), with a /z/ sound in the middle."
         },
-        "usageNotes": "⚠️ 图上标音方向对，美式读作 ˈbɪznəs 并提醒：business 只有两个音节。business trip 是『出差』，on business 是『因公出行』。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for a company)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "business",
+              "explanation": "Uncountable for commercial activity or work ('do business with', 'on business', 'Business is good'); countable for a company ('a small business', plural 'businesses'). Often a modifier: 'business trip', 'business card', 'business casual'. Family: businessman, businesswoman, businesslike."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a businessman in a dark suit walking through an airport terminal with a laptop bag and a carry-on, talking on his phone; medium-wide tracking shot at eye level, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɪznɪs/"
       }
     },
     {
       "id": "14",
       "word": "flight",
       "chinese": "航班",
-      "ipa": "flaɪt",
+      "ipa": "/flaɪt/",
       "image": "vocab/business-trips/14.webp",
       "analysis": {
-        "sense": "A scheduled trip by plane, identified by an airline and number such as UA 857.",
-        "definition": "A flight is a journey made by aircraft, or a scheduled service on a route; passengers refer to it by airline and flight number and check its status before leaving for the airport.",
-        "examples": [
-          "Our flight to Denver is delayed by an hour.",
-          "What's your flight number?"
-        ],
-        "forms": [
-          "flights"
-        ],
-        "wordFamily": [
-          {
-            "word": "fly",
-            "pos": "verb",
-            "chinese": "飞；乘飞机"
-          },
-          {
-            "word": "flight attendant",
-            "pos": "noun",
-            "chinese": "乘务员"
-          },
-          {
-            "word": "connecting flight",
-            "pos": "noun",
-            "chinese": "转机航班"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 flyht（飞行），与 fly 同根；从『飞这个动作』引申为『一趟航班』，是民航时代的固定用法。",
-        "mnemonic": "flight 是 fly 的名词：一趟飞，就是一个 flight。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'flight' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "旅行核心词；转机说 connecting flight，直飞说 nonstop flight。"
-        },
+        "translation": "航班；飞行",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国订票网站 flight 是核心类目词。",
+          "explanation": "Yes — 'flight' is the standard word everywhere for a scheduled plane trip or a journey by air.",
           "evidence": [
-            "美国航司 App 里 flight status 查航班动态",
-            "direct flight 与 nonstop 在美国口语里常混用"
+            "Everyday American phrases: 'catch a flight', 'my flight got delayed', 'connecting flight', 'red-eye'.",
+            "Americans identify flights by airline and number: 'United 857'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "flight",
+            "chinese": "航班；飞行",
+            "ipa": "/flaɪt/",
+            "originalMeaning": "A journey by aircraft, or a regularly scheduled airline service on a particular route, identified by a number.",
+            "synonyms": [
+              "plane trip",
+              "trip"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My flight got delayed three hours, so I missed the dinner.",
+              "It's a five-hour flight from New York to San Francisco."
+            ],
+            "historicalEvolution": "From Old English 'flyht', related to 'fly'. It meant the act of flying, for birds, from the earliest records; the sense of an airline journey arrived with commercial aviation in the 1920s."
+          },
+          {
+            "term": "connecting flight",
+            "chinese": "转机航班；衔接航班",
+            "ipa": "/kəˈnɛktɪŋ ˌflaɪt/",
+            "originalMeaning": "A second flight you take to continue a journey after changing planes; Americans often just say 'connection'.",
+            "synonyms": [
+              "connection",
+              "layover flight"
+            ],
+            "antonyms": [
+              "direct flight",
+              "nonstop flight"
+            ],
+            "examples": [
+              "I have a connecting flight in Chicago with only forty minutes to make it.",
+              "We missed our connecting flight and had to stay overnight in Denver."
+            ],
+            "historicalEvolution": "Borrowed from railroad language, where 'connecting trains' was common in the 1800s; applied to air travel in the twentieth century."
+          },
+          {
+            "term": "red-eye",
+            "chinese": "红眼航班",
+            "ipa": "/ˈrɛdˌaɪ/",
+            "originalMeaning": "An overnight flight that leaves late at night and arrives early in the morning, leaving passengers tired; informal, very common in American English.",
+            "synonyms": [
+              "overnight flight",
+              "red-eye flight"
+            ],
+            "antonyms": [
+              "morning flight",
+              "daytime flight"
+            ],
+            "examples": [
+              "I took the red-eye from LA so I could be at the meeting by nine.",
+              "Never again; that red-eye wrecked me for two days."
+            ],
+            "historicalEvolution": "American slang from the 1960s, from the red, tired eyes of passengers who barely slept."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "flaɪt",
-          "fastIpa": "flaɪt",
-          "notes": "单音节，双元音 /aɪ/ 从 /ɑ/ 滑向 /ɪ/；fl 连读，不要读成 /flɪt/。"
+          "slowIpa": "/flaɪt/",
+          "fastIpa": "/flaɪt/",
+          "carefulSpeakerGuide": "One syllable: FLYT. Start with a clear light l after f, then the 'eye' sound, and close with t; 'gh' is silent.",
+          "fastSpeechFeatures": [
+            "The final t is unreleased or glottal before a consonant: /flaɪ(t) dɪˈleɪd/.",
+            "Before a vowel it flaps: 'flight attendant' sounds like /ˈflaɪɾ‿əˌtɛndənt/."
+          ],
+          "intonationAndChunking": "In 'catch a FLIGHT' the stress falls on FLIGHT; in 'conNECTing flight', NECT takes the main stress.",
+          "keyDifference": "Keep the fl cluster tight (no vowel between f and l) and don't confuse l with r ('fright')."
         },
-        "usageNotes": "⚠️ 图上标音把 flight 的字母拼写写进了音标位置，美式读作 flaɪt。flight 和 fight（打架）只差一个 l，读音也只差 /l/。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "flight",
+              "explanation": "Plural 'flights'. Prepositions: 'on a flight' (aboard), 'a flight to/from a city', 'a flight at 6 a.m.' Verbs: book, catch, take, miss, cancel. Also uncountable for the act of flying ('birds in flight'), and 'flight of stairs' means a set of steps."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a passenger in a window seat looking out at an airliner wing above the clouds at sunrise, a laptop closed on the tray table; medium close-up from the aisle, golden natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/flaɪt/"
       }
     },
     {
       "id": "15",
       "word": "check-in",
       "chinese": "登机/入住登记手续",
-      "ipa": "ˈtʃɛkˌɪn",
+      "ipa": "/ˈtʃɛkɪn/",
       "image": "vocab/business-trips/15.webp",
       "analysis": {
-        "sense": "The process of reporting your arrival for a flight, confirming your seat, and dropping off checked bags.",
-        "definition": "Check-in is the airline process before a flight where your reservation and ID are confirmed, bags are tagged, and a boarding pass is issued; it can be done online, at a kiosk, or at the counter.",
-        "examples": [
-          "Online check-in opens 24 hours before departure.",
-          "Check-in closes 45 minutes before the flight."
-        ],
-        "forms": [
-          "check-ins"
-        ],
-        "wordFamily": [
-          {
-            "word": "check in",
-            "pos": "verb",
-            "chinese": "办理登机手续；入住"
-          },
-          {
-            "word": "check-in counter",
-            "pos": "noun",
-            "chinese": "值机柜台"
-          },
-          {
-            "word": "check-in kiosk",
-            "pos": "noun",
-            "chinese": "自助值机机"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 check 加 in 构成；check 源自国际象棋的『将军』（经古法语 eschec 来自波斯语 shāh『王』），由此引申出核对、查验义，并非来自棋盘格纹。航空值机义随民航普及在 20 世纪固定下来，酒店入住也用同一词。",
-        "mnemonic": "check（核对）+ in（进来）：先核对身份，才算正式『进』了这趟航班。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'check-in' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场与酒店通用词；名词和定语都写 check-in，动词分开写 check in。"
-        },
+        "translation": "办理登机手续；入住登记",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国航司 online check-in 提前 24 小时开放是行业惯例。",
+          "explanation": "Yes — 'check-in' is standard American English for the process of registering at an airport or hotel; the noun is hyphenated, while the verb is two words ('check in').",
           "evidence": [
-            "美国航司 App 推送 online check-in 提醒",
-            "酒店 check-in time 多为下午 3 点"
+            "Airlines say 'Online check-in opens 24 hours before departure'; hotels list 'Check-in: 3 p.m.'",
+            "Common compounds: 'check-in counter', 'check-in time', 'self check-in kiosk'.",
+            "In American offices, a 'check-in' is also a short status meeting: 'a quick check-in with my manager'."
           ]
         },
+        "terms": [
+          {
+            "term": "check-in",
+            "chinese": "办理登机手续；入住登记",
+            "ipa": "/ˈtʃɛkˌɪn/",
+            "originalMeaning": "The process of registering on arrival at an airport, where your ID and booking are confirmed and bags dropped off, or at a hotel, where you get your room; also the place or time for this.",
+            "synonyms": [
+              "registration",
+              "sign-in"
+            ],
+            "antonyms": [
+              "check-out"
+            ],
+            "examples": [
+              "Online check-in saves a lot of time at the airport.",
+              "Hotel check-in isn't until four, so we left our bags with the bellhop."
+            ],
+            "historicalEvolution": "The verb 'check in' (to register on arrival) appeared in American English in the early 1900s, from checking names on a list; the hyphenated noun followed by the mid-twentieth century."
+          },
+          {
+            "term": "check in",
+            "chinese": "办理登机手续；办理入住",
+            "ipa": "/ˌtʃɛk ˈɪn/",
+            "originalMeaning": "Phrasal verb: to register at an airport or hotel on arrival; also, informally, to contact someone to see how they are or how work is going ('check in with someone').",
+            "synonyms": [
+              "register",
+              "sign in",
+              "touch base"
+            ],
+            "antonyms": [
+              "check out"
+            ],
+            "examples": [
+              "We need to check in at least an hour before an international flight.",
+              "I'll check in with you on Friday to see how the report's going."
+            ],
+            "historicalEvolution": "An American phrasal verb from the early twentieth century; the sense of contacting someone for an update is later and now very common in workplaces."
+          },
+          {
+            "term": "check-in counter",
+            "chinese": "值机柜台",
+            "ipa": "/ˈtʃɛkˌɪn ˌkaʊntɚ/",
+            "originalMeaning": "The airline desk at an airport where passengers check in and drop off bags; British English often says 'check-in desk'.",
+            "synonyms": [
+              "ticket counter",
+              "check-in desk"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The line at the check-in counter wrapped around the terminal.",
+              "Bring oversized bags to the check-in counter, not the kiosk."
+            ],
+            "historicalEvolution": "A mid-twentieth-century airport compound; American English favors 'counter' where British English often uses 'desk'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɛk ˌɪn",
-          "fastIpa": "ˈtʃɛkˌɪn",
-          "notes": "主重音在 check，in 带次重音；che 读 /tʃɛ/，不要读成 /tʃɪ/。"
+          "slowIpa": "/ˈtʃɛk.ˌɪn/",
+          "fastIpa": "/ˈtʃɛkɪn/",
+          "carefulSpeakerGuide": "Two syllables: CHECK-in. The noun stresses CHECK; the phrasal verb 'check IN' stresses IN. The k links straight into the vowel of 'in'.",
+          "fastSpeechFeatures": [
+            "The k links into the vowel: /ˈtʃɛk‿ɪn/, sounding like 'chekin'.",
+            "In 'online check-in', 'online' and 'check' run together: /ˌɑnlaɪn ˈtʃɛkɪn/."
+          ],
+          "intonationAndChunking": "Noun: 'Online CHECK-in opens at noon.' Verb: 'We need to check IN by ten.' The stress shift marks the part of speech.",
+          "keyDifference": "Stress CHECK for the noun and IN for the verb, and link the words without a pause or extra vowel."
         },
-        "usageNotes": "⚠️ 图上标音字形失真，美式读作 ˈtʃɛkˌɪn。⚠️ 图上译『办理登机手续』；check-in 同样指酒店入住登记，这里作『登机/入住登记手续』。名词带连字符，动词写 check in。"
+        "grammar": {
+          "structure": "Compound noun (from the phrasal verb 'check in')",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "check-in",
+              "explanation": "The noun and adjective are hyphenated ('check-in', 'the check-in desk'); the verb is two words ('check in', checked in, checking in). Noun use is usually uncountable ('Check-in closes at 9:40'), countable for a short meeting ('weekly check-ins'). Patterns: 'check in at the airport', 'check in for a flight', 'check into a hotel'. Opposite: check-out / check out."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler at an airline check-in counter placing a suitcase on the scale while an agent hands back her passport and a boarding pass; medium shot, bright airport terminal lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɛkɪn/"
       }
     },
     {
       "id": "16",
       "word": "expense",
       "chinese": "费用",
-      "ipa": "ɪkˈspɛns",
+      "ipa": "/ɪkˈspɛns/",
       "image": "vocab/business-trips/16.webp",
       "analysis": {
-        "sense": "Money that you spend on something, especially costs from a work trip that the company pays back.",
-        "definition": "An amount of money spent on something; on a business trip, expenses are the costs you report so the company reimburses you.",
-        "examples": [
-          "Keep receipts for every travel expense.",
-          "The company covers hotel and meal expenses."
-        ],
-        "forms": [
-          "expenses"
-        ],
-        "wordFamily": [
-          {
-            "word": "expensive",
-            "pos": "adjective",
-            "chinese": "昂贵的"
-          },
-          {
-            "word": "expense report",
-            "pos": "noun",
-            "chinese": "报销单"
-          }
-        ],
-        "synonyms": [
-          "cost"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 expensa（付出去的钱），动词 expendere 是『称量支出』：古罗马用天平称银子付款，expense 里藏着这个画面。",
-        "mnemonic": "expense 费用：出差花出去的钱，攒好小票填 expense report 报销。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'expense' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式；expense report（报销单）、travel expenses（差旅费）是职场高频搭配。"
-        },
+        "translation": "费用；开支",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司报销流程 expense report 是标准说法。",
+          "explanation": "Yes — 'expense' is standard American English for money spent, and the plural 'expenses' is the everyday word for work costs a company pays back.",
           "evidence": [
-            "美国职场 expense report 是报销的固定说法",
-            "per diem 指按天发放的差旅补贴"
+            "American office phrases: 'expense report', 'submit expenses', 'expense it' (charge it to the company), 'all expenses paid'.",
+            "Americans say 'The company will reimburse you'; British offices also say 'claim expenses'.",
+            "'At the expense of' is common for a trade-off: 'speed at the expense of quality'."
           ]
         },
+        "terms": [
+          {
+            "term": "expense",
+            "chinese": "费用；开支",
+            "ipa": "/ɪkˈspɛns/",
+            "originalMeaning": "An amount of money spent on something; in the plural, the costs an employee pays for work, such as travel and meals, which the employer pays back.",
+            "synonyms": [
+              "cost",
+              "expenditure",
+              "outlay",
+              "charge"
+            ],
+            "antonyms": [
+              "income",
+              "revenue",
+              "savings"
+            ],
+            "examples": [
+              "Keep your receipts; the company covers travel expenses.",
+              "Rent is our biggest monthly expense."
+            ],
+            "historicalEvolution": "From Anglo-French 'expense', from Late Latin 'expensa' (money spent), from Latin 'expendere' (to pay out, weigh out). In English since the late 1300s."
+          },
+          {
+            "term": "expense report",
+            "chinese": "报销单；费用报告",
+            "ipa": "/ɪkˈspɛns rɪˌpɔrt/",
+            "originalMeaning": "A form an employee fills out listing work-related costs, with receipts, so the company can reimburse them; the standard American office term.",
+            "synonyms": [
+              "expense claim",
+              "reimbursement request"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I still haven't filed my expense report from the Boston trip.",
+              "Expense reports are due by the fifth of each month."
+            ],
+            "historicalEvolution": "A twentieth-century American corporate term, now usually filed through software."
+          },
+          {
+            "term": "at the company's expense",
+            "chinese": "由公司承担费用；公费",
+            "ipa": "/æt ðə ˈkʌmpəniz ɪkˈspɛns/",
+            "originalMeaning": "Paid for by the employer rather than by the employee; the pattern 'at someone's expense' also means at someone's cost or to their embarrassment ('a joke at my expense').",
+            "synonyms": [
+              "on the company",
+              "on the company's dime",
+              "paid for by the company"
+            ],
+            "antonyms": [
+              "out of pocket",
+              "at your own expense"
+            ],
+            "examples": [
+              "New hires fly out for training at the company's expense.",
+              "If you upgrade to first class, it's at your own expense, not the company's."
+            ],
+            "historicalEvolution": "'At the expense of' (paid for by) has been used since the 1600s; the figurative sense of at someone's cost or embarrassment followed."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈspɛns",
-          "fastIpa": "ɪkˈspɛns",
-          "notes": "重音在第二音节；开头 ex 弱读 /ɪk/，pense 读 /spɛns/，不要把重音放第一音节。"
+          "slowIpa": "/ɪk.ˈspɛns/",
+          "fastIpa": "/ɪkˈspɛns/",
+          "carefulSpeakerGuide": "Two syllables: ik-SPENSE. Main stress on SPENSE with the short 'e' of 'bed'; 'ex' is a weak 'ik', and the word ends in a voiceless s.",
+          "fastSpeechFeatures": [
+            "The first vowel is weak and short: /ɪk-/ or /ək-/.",
+            "Between n and s a slight t sound often appears: /ɪkˈspɛnts/."
+          ],
+          "intonationAndChunking": "In 'travel exPENses' and 'at the company's exPENSE' the stress falls on PEN; in the compound 'exPENSE report', PENSE takes the main stress.",
+          "keyDifference": "Stress the second syllable and say the 'ksp' cluster without an inserted vowel: ik-SPENSE, not 'ek-si-pens'."
         },
-        "usageNotes": "图上标音方向对，美式元音是 /ɛ/：ɪkˈspɛns。出差费用复数 expenses 更常用，报销单叫 expense report。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "expense",
+              "explanation": "Countable for specific costs, very often plural ('travel expenses', 'living expenses'); uncountable for cost in general ('at great expense', 'spare no expense'). Patterns: 'at someone's expense', 'at the expense of something'. It can also be a verb in office English: 'expense the dinner'. Family: expensive, expenditure, expend."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a business traveler in a hotel room photographing a restaurant receipt with her phone, other receipts and a taxi slip spread on the desk beside her laptop; overhead three-quarter shot, warm lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈspɛns/"
       }
     },
     {
       "id": "17",
       "word": "conference",
       "chinese": "会议",
-      "ipa": "ˈkɑnfɚəns",
+      "ipa": "/ˈkɑnfrəns/",
       "image": "vocab/business-trips/17.webp",
       "analysis": {
-        "sense": "A large formal meeting where people discuss a topic over one or more days.",
-        "definition": "A formal gathering, often lasting several days, where people in a field meet to present talks, discuss ideas, and network.",
-        "examples": [
-          "She's speaking at a tech conference in Austin.",
-          "The conference runs from Monday to Wednesday."
-        ],
-        "forms": [
-          "conferences"
-        ],
-        "wordFamily": [
-          {
-            "word": "confer",
-            "pos": "verb",
-            "chinese": "商议；授予"
-          },
-          {
-            "word": "conference room",
-            "pos": "noun",
-            "chinese": "会议室"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 confer，来自拉丁语 conferre（带到一起），con- 一起 + ferre 带；把人『带到一起』讨论，就是会议。",
-        "mnemonic": "con（一起）+ fer（带）：把人带到一起开大会，就是 conference。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'conference' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和学术通用词；conference call、press conference、conference room 都是固定搭配。"
-        },
+        "translation": "会议；研讨会；大会",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国行业大会如 tech conference 是出差的常见事由。",
+          "explanation": "Yes — 'conference' is the standard American word for a large, often multi-day professional gathering with talks and networking; smaller gatherings are 'meetings'.",
           "evidence": [
-            "美国大城市 conference center 是地标建筑",
-            "conference badge 指参会胸牌"
+            "American professionals 'go to a conference', 'speak at a conference', and get 'conference badges'.",
+            "Trade-focused events are often called 'conventions', 'expos', or 'trade shows' in the US.",
+            "In US sports, a 'conference' is also a grouping of teams (the Big Ten Conference)."
           ]
         },
+        "terms": [
+          {
+            "term": "conference",
+            "chinese": "会议；大会；研讨会",
+            "ipa": "/ˈkɑnfərəns/",
+            "originalMeaning": "A formal event, often lasting one or more days, where people in a field gather to hear talks, discuss ideas, and network; also a formal meeting for discussion.",
+            "synonyms": [
+              "convention",
+              "summit",
+              "symposium",
+              "forum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm flying to Las Vegas next week for a tech conference.",
+              "She's giving a keynote at a medical conference in Boston."
+            ],
+            "historicalEvolution": "From Medieval Latin 'conferentia', from Latin 'conferre' (to bring together, to consult). In English from the 1500s for a consultation; the sense of a large organized gathering developed in the 1800s."
+          },
+          {
+            "term": "conference call",
+            "chinese": "电话会议",
+            "ipa": "/ˈkɑnfərəns ˌkɔl/",
+            "originalMeaning": "A phone or video call with three or more participants, usually for work.",
+            "synonyms": [
+              "group call",
+              "video call",
+              "teleconference"
+            ],
+            "antonyms": [
+              "one-on-one call"
+            ],
+            "examples": [
+              "I have a conference call with the London office at 7 a.m.",
+              "Please mute yourself on the conference call when you're not speaking."
+            ],
+            "historicalEvolution": "Dates from the mid-twentieth century telephone era; in casual speech it is now often replaced by 'call' or 'Zoom'."
+          },
+          {
+            "term": "press conference",
+            "chinese": "新闻发布会；记者招待会",
+            "ipa": "/ˈprɛs ˌkɑnfərəns/",
+            "originalMeaning": "An event where a person or organization makes an announcement to journalists and answers their questions.",
+            "synonyms": [
+              "news conference",
+              "briefing",
+              "press briefing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The CEO held a press conference to announce the merger.",
+              "The coach refused to answer questions at the postgame press conference."
+            ],
+            "historicalEvolution": "Recorded from the early twentieth century in American political journalism; 'news conference' is a common US variant."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑn fɚ əns",
-          "fastIpa": "ˈkɑnfɚəns",
-          "notes": "重音在第一音节；con 读 /kɑn/，中间 -fer- 弱读成儿化的 /fɚ/，不要逐字读满。"
+          "slowIpa": "/ˈkɑn.fɚ.əns/",
+          "fastIpa": "/ˈkɑnfrəns/",
+          "carefulSpeakerGuide": "Three syllables in careful speech: KAHN-fer-ence, often two in fast speech: KAHN-frence. Main stress on KAHN with the open American 'ah'.",
+          "fastSpeechFeatures": [
+            "The middle vowel usually drops, giving two syllables: /ˈkɑnfrəns/.",
+            "Between n and s a slight t can appear: /ˈkɑnfrənts/."
+          ],
+          "intonationAndChunking": "In 'a tech CONference' the stress falls on CON; in the compounds 'CONference call' and 'PRESS conference', the first word takes the main stress.",
+          "keyDifference": "Stress the first syllable (not 'con-FER-ence', which is the verb 'confer' pattern) and use the American 'ah'."
         },
-        "usageNotes": "⚠️ 图上标音与美式读音不符，美式读作 ˈkɑnfɚəns。conference 是大型正式会议，日常小会用 meeting。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "conference",
+              "explanation": "Plural 'conferences'. Prepositions: 'at a conference', 'go to/attend a conference', 'a conference on/about a topic', 'in conference' (formally in a meeting). Common modifiers: 'conference room', 'conference call', 'conference center'. Family: confer (verb, stress on second syllable)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a large convention hall with hundreds of attendees in rows watching a speaker on a lit stage with a blank projection screen behind her; wide shot from the back of the room, dim audience lighting and bright stage light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑnfrəns/"
       }
     },
     {
       "id": "18",
       "word": "destination",
       "chinese": "目的地",
-      "ipa": "ˌdɛstəˈneɪʃən",
+      "ipa": "/ˌdɛstəˈneɪʃn̩/",
       "image": "vocab/business-trips/18.webp",
       "analysis": {
-        "sense": "The place where you are going on a trip.",
-        "definition": "The place that someone or something is traveling to, the final stop of a journey.",
-        "examples": [
-          "Our final destination is Seattle.",
-          "The flight's destination changed because of weather."
-        ],
-        "forms": [
-          "destinations"
-        ],
-        "wordFamily": [
-          {
-            "word": "destine",
-            "pos": "verb",
-            "chinese": "注定；指定"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "destiny"
-        ],
-        "history": "源自拉丁语 destinare（固定、指定）：先定死要去的地方，就是 destination；与 destiny（命运）同源，都是『事先定好的』。",
-        "mnemonic": "destination 目的地：destine 是指定，指定要去的地方就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'destination' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词；final destination（最终目的地）是机场广播的固定说法。"
-        },
+        "translation": "目的地；终点",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场广播 final destination 是标准句式。",
+          "explanation": "Yes — 'destination' is the standard word for the place you are traveling to, common in travel, shipping, and tourism.",
           "evidence": [
-            "机场广播 Our final destination is... 是固定句式",
-            "旅行 App 用 destination 指目的地城市"
+            "Common American phrases: 'final destination', 'popular destination', 'arrive at your destination' (the GPS voice).",
+            "Tourism marketing uses it heavily: 'a top vacation destination', 'destination wedding'.",
+            "In casual speech Americans often say 'where we're going' instead."
           ]
         },
+        "terms": [
+          {
+            "term": "destination",
+            "chinese": "目的地",
+            "ipa": "/ˌdɛstəˈneɪʃən/",
+            "originalMeaning": "The place that a person or thing is traveling to or being sent to; also a place that many people visit.",
+            "synonyms": [
+              "endpoint",
+              "stop",
+              "goal"
+            ],
+            "antonyms": [
+              "origin",
+              "starting point",
+              "point of departure"
+            ],
+            "examples": [
+              "Our final destination is Kyoto, but we're stopping in Tokyo first.",
+              "Austin has become a major destination for tech companies."
+            ],
+            "historicalEvolution": "From Latin 'destinatio' (purpose, design), from 'destinare' (to make firm, determine). In English from the 1300s meaning a purpose or intention; the sense of a place someone is going to dates from the 1700s."
+          },
+          {
+            "term": "final destination",
+            "chinese": "最终目的地",
+            "ipa": "/ˈfaɪnəl ˌdɛstəˈneɪʃən/",
+            "originalMeaning": "The last place on a journey that has stops or connections, as opposed to places passed through along the way.",
+            "synonyms": [
+              "end point",
+              "last stop"
+            ],
+            "antonyms": [
+              "layover",
+              "stopover"
+            ],
+            "examples": [
+              "Your bags are checked through to your final destination.",
+              "We stopped in Denver, but our final destination was Salt Lake City."
+            ],
+            "historicalEvolution": "A travel and shipping phrase common since the nineteenth century, now heard in airline announcements."
+          },
+          {
+            "term": "tourist destination",
+            "chinese": "旅游胜地；旅游目的地",
+            "ipa": "/ˈtʊrɪst ˌdɛstəˈneɪʃən/",
+            "originalMeaning": "A city, region, or attraction that many visitors travel to.",
+            "synonyms": [
+              "vacation spot",
+              "hot spot",
+              "attraction"
+            ],
+            "antonyms": [
+              "off the beaten path"
+            ],
+            "examples": [
+              "Once a quiet fishing town, it's now a major tourist destination.",
+              "Orlando is the most visited tourist destination in the US."
+            ],
+            "historicalEvolution": "A twentieth-century collocation from the tourism industry; travel marketing often shortens it to 'destination'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɛ stə ˈneɪ ʃən",
-          "fastIpa": "ˌdɛstəˈneɪʃən",
-          "notes": "主重音在第三音节 neɪ，第一音节带次重音；中间 -ti- 弱读 /stə/，不要读满。"
+          "slowIpa": "/ˌdɛs.tə.ˈneɪ.ʃən/",
+          "fastIpa": "/ˌdɛstəˈneɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: des-tuh-NAY-shun. Main stress on NAY, secondary on DES; the second syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic n: /ʃn̩/.",
+            "The second vowel is a quick schwa, so it sounds like 'des-tuh-NAY-shn'."
+          ],
+          "intonationAndChunking": "In 'final destiNAtion' and 'tourist destiNAtion' the main stress falls on NA.",
+          "keyDifference": "Stress the third syllable NAY and keep the second syllable weak ('tuh', not 'tee')."
         },
-        "usageNotes": "⚠️ 图上标音元音标法不准，美式读作 ˌdɛstəˈneɪʃən。destiny 是『命运』，和 destination 只差词尾，别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "destination",
+              "explanation": "Plural 'destinations'. Patterns: 'arrive at / reach your destination', 'a destination for tourists', 'a popular destination'. Used as a modifier: 'destination wedding', 'destination address'. Related: destined (for), destiny."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler stepping out of a taxi with a roller bag in front of a seaside hotel, palm trees and the ocean visible behind, looking around as she arrives; medium-wide shot, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdɛstəˈneɪʃn̩/"
       }
     },
     {
       "id": "19",
       "word": "departure",
       "chinese": "出发",
-      "ipa": "dɪˈpɑrtʃɚ",
+      "ipa": "/dəˈpɑrtʃɚ/",
       "image": "vocab/business-trips/19.webp",
       "analysis": {
-        "sense": "The act of leaving, and the time a flight is scheduled to take off.",
-        "definition": "Departure is the act of leaving a place; at the airport, departures are outgoing flights, shown on the departures board with times, gates, and status.",
-        "examples": [
-          "The departure time is 9:40 a.m.",
-          "Follow signs for Departures on the upper level."
-        ],
-        "forms": [
-          "departures"
-        ],
-        "wordFamily": [
-          {
-            "word": "depart",
-            "pos": "verb",
-            "chinese": "出发；离开"
-          },
-          {
-            "word": "departures board",
-            "pos": "noun",
-            "chinese": "出发信息屏"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "arrival"
-        ],
-        "confusables": [],
-        "history": "由 depart（离开，源自古法语 departir，原义『分开』）加 -ure 构成：与一地『分开』就是出发。",
-        "mnemonic": "departure 是 depart（离开）的名词：大屏上 Departures 全是离开的航班。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'departure' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "机场指示牌和时刻表用语；口语问时间常说 What time do we leave?"
-        },
+        "translation": "出发；离开；起飞",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场标识 Departures 与 Arrivals 成对出现。",
+          "explanation": "Yes — 'departure' is standard American English for leaving, especially in travel; US airports label outgoing flights 'Departures'. In casual speech Americans usually use verbs: 'When do you leave?'",
           "evidence": [
-            "美国机场大屏分 Departures 和 Arrivals",
-            "departure gate 指登机口"
+            "US airport signs: 'Departures' (upper level), 'departure time', 'departures board'.",
+            "Also used for leaving a job: 'the CEO's departure'.",
+            "'A departure from' means a change from the usual: 'a departure from tradition'."
           ]
         },
+        "terms": [
+          {
+            "term": "departure",
+            "chinese": "出发；离开；起飞",
+            "ipa": "/dɪˈpɑrtʃɚ/",
+            "originalMeaning": "The act of leaving a place, especially at the start of a journey; also a flight or train that is leaving, or the time it leaves.",
+            "synonyms": [
+              "leaving",
+              "takeoff",
+              "exit"
+            ],
+            "antonyms": [
+              "arrival"
+            ],
+            "examples": [
+              "Please be at the gate at least twenty minutes before departure.",
+              "The departures board showed our flight as delayed."
+            ],
+            "historicalEvolution": "From Old French 'departeure', from 'departir' (to divide, to go away), from Latin 'dis-' + 'partire' (to divide). In English from the 1400s for going away, and for leaving a job or this life."
+          },
+          {
+            "term": "departure time",
+            "chinese": "出发时间；起飞时间",
+            "ipa": "/dɪˈpɑrtʃɚ ˌtaɪm/",
+            "originalMeaning": "The scheduled time when a plane, train, or bus leaves.",
+            "synonyms": [
+              "takeoff time",
+              "leaving time"
+            ],
+            "antonyms": [
+              "arrival time"
+            ],
+            "examples": [
+              "Our departure time got pushed back to 9:15.",
+              "Check the departure time again before you leave for the airport."
+            ],
+            "historicalEvolution": "A routine compound from railroad timetables of the 1800s, later used by airlines."
+          },
+          {
+            "term": "a departure from",
+            "chinese": "背离；偏离",
+            "ipa": "/ə dɪˈpɑrtʃɚ frʌm/",
+            "originalMeaning": "A change from the usual way of doing something; common in business and news writing.",
+            "synonyms": [
+              "a break from",
+              "a shift from",
+              "a deviation from"
+            ],
+            "antonyms": [
+              "a continuation of",
+              "in line with"
+            ],
+            "examples": [
+              "The new logo is a big departure from the brand's classic look.",
+              "Working from home was a departure from the company's old culture."
+            ],
+            "historicalEvolution": "Extends the sense of moving away from a place to moving away from a standard or tradition, recorded since the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈpɑr tʃɚ",
-          "fastIpa": "dɪˈpɑrtʃɚ",
-          "notes": "重音在第二音节；par 读 /pɑr/，r 要读出来，词尾 -ture 读 /tʃɚ/。"
+          "slowIpa": "/dɪ.ˈpɑr.tʃɚ/",
+          "fastIpa": "/dəˈpɑrtʃɚ/",
+          "carefulSpeakerGuide": "Three syllables: dih-PAR-cher. Main stress on PAR with the open 'ah' and an American r; 'ture' is pronounced 'cher' with an r-colored ending.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /də-/.",
+            "The 'ture' is /tʃɚ/, with t and the following sound merged into 'ch'."
+          ],
+          "intonationAndChunking": "In 'before dePARture' and 'dePARture time' the stress falls on PAR.",
+          "keyDifference": "Say the ending as 'cher' /tʃɚ/, not 'ture' or 'tyoor', and stress PAR."
         },
-        "usageNotes": "⚠️ 图上标音与美式读音不符，美式读作 dɪˈpɑrtʃɚ。反义词 arrival（到达），机场标识里成对记。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "departure",
+              "explanation": "Uncountable for the act ('before departure', 'on departure'); countable for a specific instance or a leaving flight ('three departures per day', 'Departures'). Patterns: 'departure from a place', 'departure for a place' (heading to), 'a departure from something' (a change). Family: depart (formal verb), opposite 'arrival'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a business traveler with a roller bag standing in an airport terminal looking up at a large flight information board with rows of glowing indicators, its characters too blurred to read; medium-wide shot from behind, cool terminal light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈpɑrtʃɚ/"
       }
     },
     {
       "id": "20",
       "word": "currency",
       "chinese": "货币",
-      "ipa": "ˈkɝənsi",
+      "ipa": "/ˈkɝənsi/",
       "image": "vocab/business-trips/20.webp",
       "analysis": {
-        "sense": "The money system used in a particular country, such as dollars or euros.",
-        "definition": "The type of money officially used in a country, including its bills and coins, such as the U.S. dollar or the Japanese yen.",
-        "examples": [
-          "The local currency is the peso.",
-          "You can exchange currency at the airport."
-        ],
-        "forms": [
-          "currencies"
-        ],
-        "wordFamily": [
-          {
-            "word": "foreign currency",
-            "pos": "noun",
-            "chinese": "外币"
-          },
-          {
-            "word": "currency exchange",
-            "pos": "noun",
-            "chinese": "货币兑换"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 currere（奔跑、流动）。货币要在市场里『流通』才有价值，currency 和 current（水流、当前的）同源。",
-        "mnemonic": "currency 是『流动的钱』：和 current 一样，流起来才叫货币。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business trips showing the English word 'currency' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "财经与旅行语境常用；foreign currency（外币）、currency exchange（换汇）是固定搭配。"
-        },
+        "translation": "货币；通货",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场 currency exchange 柜台是标准配置。",
+          "explanation": "Yes — 'currency' is the standard word for a country's money system; in everyday speech Americans often just say 'money' ('local money', 'change money').",
           "evidence": [
-            "美国机场标识 Currency Exchange",
-            "foreign currency 指外币"
+            "Common American travel phrases: 'foreign currency', 'exchange currency', 'currency exchange' (the booth at the airport).",
+            "Finance news uses it for exchange markets: 'currency rates', 'a strong currency'.",
+            "Americans call US paper money 'bills' (British 'notes')."
           ]
         },
+        "terms": [
+          {
+            "term": "currency",
+            "chinese": "货币；通货",
+            "ipa": "/ˈkɝənsi/",
+            "originalMeaning": "The system of money officially used in a country, including its coins and paper money, such as the US dollar or the euro.",
+            "synonyms": [
+              "money",
+              "cash",
+              "legal tender"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most hotels in Mexico accept US dollars, but local currency gets you better prices.",
+              "Investors sold off the currency after the central bank cut interest rates again."
+            ],
+            "historicalEvolution": "From Medieval Latin 'currentia' (a flowing), from Latin 'currere' (to run). In English from the 1600s for flowing or circulation; the sense of money in circulation dates from the early 1700s."
+          },
+          {
+            "term": "foreign currency",
+            "chinese": "外币；外汇",
+            "ipa": "/ˈfɔrən ˈkɝənsi/",
+            "originalMeaning": "Money from a country other than your own.",
+            "synonyms": [
+              "foreign money",
+              "foreign exchange",
+              "forex"
+            ],
+            "antonyms": [
+              "local currency",
+              "domestic currency"
+            ],
+            "examples": [
+              "My credit card doesn't charge fees for purchases in a foreign currency.",
+              "I brought back a jar of foreign currency from all my trips."
+            ],
+            "historicalEvolution": "A standard finance and travel phrase since the nineteenth century."
+          },
+          {
+            "term": "currency exchange",
+            "chinese": "货币兑换；外币兑换处",
+            "ipa": "/ˈkɝənsi ɪksˌtʃeɪndʒ/",
+            "originalMeaning": "The act of changing money from one currency to another, or a booth or shop that does this, often at airports.",
+            "synonyms": [
+              "money exchange",
+              "foreign exchange",
+              "money changer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The currency exchange at the airport gave a terrible rate.",
+              "Most travelers skip currency exchange now and just use a card."
+            ],
+            "historicalEvolution": "A twentieth-century compound; the booth sense is common in American travel speech, alongside 'foreign exchange'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɝ ən si",
-          "fastIpa": "ˈkɝənsi",
-          "notes": "重音在第一音节；cur 读重读的儿化音 /kɝ/，不要读成 /kʌ/；词尾 -cy 读 /si/。"
+          "slowIpa": "/ˈkɝ.ən.si/",
+          "fastIpa": "/ˈkɝənsi/",
+          "carefulSpeakerGuide": "Three syllables: KUR-en-see. Main stress on KUR with the r-colored vowel of 'her'; the middle is a weak schwa and the end is a long 'ee'.",
+          "fastSpeechFeatures": [
+            "The first two syllables can blend: /ˈkɝnsi/ in quick speech.",
+            "In 'currency exchange' the final 'ee' links into the vowel of 'ex': /ˈkɝənsi‿ɪksˈtʃeɪndʒ/."
+          ],
+          "intonationAndChunking": "In 'local CURrency' the stress falls on CUR; in the compound 'CURrency exchange', CUR takes the main stress.",
+          "keyDifference": "Use the r-colored /ɝ/ of 'her' (not the 'u' of 'cup' or 'cur-ren-cy' with a rolled r), and keep the middle syllable weak."
         },
-        "usageNotes": "⚠️ 图上标音把第一音节标成了 /ʌ/，美式读作 ˈkɝənsi。current 是『当前的』，和 currency 同源但意思不同。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "currency",
+              "explanation": "Countable for a specific money system ('the euro is a currency', plural 'currencies', y to ies); uncountable for money in general ('$500 in local currency'). Also means acceptance or popularity of an idea ('The theory gained currency in the 1990s')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler at an airport currency exchange counter sliding US dollar bills under the glass while a clerk counts out colorful foreign banknotes; close-medium shot, bright terminal lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɝənsi/"
       }
     }
   ]

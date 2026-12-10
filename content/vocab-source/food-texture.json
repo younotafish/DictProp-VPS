@@ -13,1456 +13,1878 @@
       "id": "01",
       "word": "dry",
       "chinese": "干的",
-      "ipa": "draɪ",
+      "ipa": "/dʒraɪ/",
       "image": "vocab/food-texture/01.webp",
       "analysis": {
-        "sense": "Food that lacks moisture or juice — sometimes pleasantly crisp, more often tough, stale, or hard to swallow.",
-        "definition": "Containing little or no moisture or juice; of cake, meat or bread, not moist or juicy, often in a disappointing way.",
-        "examples": [
-          "The chicken came out dry, so we added extra sauce.",
-          "This cake is a little dry — it needs more butter."
-        ],
-        "forms": [
-          "drier",
-          "driest"
-        ],
-        "wordFamily": [
-          {
-            "word": "dry",
-            "pos": "verb",
-            "chinese": "弄干；晾干"
-          },
-          {
-            "word": "dryness",
-            "pos": "noun",
-            "chinese": "干燥；干巴巴"
-          }
-        ],
-        "synonyms": [
-          "dried-out",
-          "parched"
-        ],
-        "antonyms": [
-          "moist",
-          "juicy"
-        ],
-        "confusables": [],
-        "history": "源自古英语 dryge（干的、无水的），与 drought（干旱）同源；本义就是『没有水』，用在食物上专指缺少水分和汁水，蛋糕发干、肉烤老了都用它。",
-        "mnemonic": "dry 和 drought 同根：干旱的土地没有一滴水，dry 的食物也一样干巴巴。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Dry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐桌上最直接的评价词；说肉或蛋糕 dry 是明确的差评，说酒 dry 则是中性的『不甜』。"
-        },
+        "translation": "干的；发柴的；干涩的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食谱里 dry 与 moist 是固定反义对，葡萄酒的 dry（不甜）义两地也都用。",
+          "explanation": "Yes — Americans use 'dry' constantly for food that lacks moisture, usually as a complaint: 'The turkey's dry,' 'This cake is a little dry.'",
           "evidence": [
-            "美国菜单和食谱里 dry 与 moist 成对出现",
-            "葡萄酒语境 dry（不甜）英美通用"
+            "The standard criticism of overcooked meat and baked goods in American homes and food reviews: 'dry chicken breast,' 'dry brisket,' 'dry cake.'",
+            "The phrasal verb 'dry out' is the usual way to say food lost its moisture while cooking.",
+            "Shared with British English with the same meaning.",
+            "With wine, 'dry' means not sweet, a separate sense that context separates."
           ]
         },
+        "terms": [
+          {
+            "term": "dry",
+            "chinese": "干的；发柴的",
+            "ipa": "/draɪ/",
+            "originalMeaning": "Lacking the moisture or juiciness food should have, so it feels tough, crumbly, or hard to swallow; of meat and baked goods, usually a sign of overcooking.",
+            "synonyms": [
+              "dried-out",
+              "parched",
+              "tough",
+              "crumbly"
+            ],
+            "antonyms": [
+              "moist",
+              "juicy",
+              "tender"
+            ],
+            "examples": [
+              "The pork chops were so dry I needed a whole glass of water to get through them.",
+              "This cornbread is a little dry; pass the butter and honey."
+            ],
+            "historicalEvolution": "Old English 'dryge,' from a Germanic root shared with Dutch 'droog' and German 'trocken.' The basic sense 'without water' is ancient; its use for wine meaning 'not sweet' dates from the 1700s."
+          },
+          {
+            "term": "dry out",
+            "chinese": "变干；烤干",
+            "ipa": "/ˌdraɪ ˈaʊt/",
+            "originalMeaning": "To lose moisture, especially during cooking or storage, so food becomes dry and tough; also to make something dry.",
+            "synonyms": [
+              "dry up",
+              "lose moisture",
+              "overcook"
+            ],
+            "antonyms": [
+              "stay moist",
+              "rehydrate"
+            ],
+            "examples": [
+              "Cover the turkey with foil so the breast meat doesn't dry out.",
+              "Leftover rice dries out in the fridge, so add a splash of water when you reheat it."
+            ],
+            "historicalEvolution": "'Out' adds the sense of completion or removal, as in 'wear out' and 'burn out.' The phrasal verb has been used since the 1600s; it also means to get sober, a 20th-century American extension."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "draɪ",
-          "fastIpa": "draɪ",
-          "notes": "单音节；aɪ 双元音从 a 滑到 ɪ，一口气读完，别拖成长音。"
+          "slowIpa": "/ˈdraɪ/",
+          "fastIpa": "/dʒraɪ/",
+          "carefulSpeakerGuide": "One syllable: DRY. Start the d and r together with no vowel between them, then glide through the 'eye' diphthong.",
+          "fastSpeechFeatures": [
+            "The d before r is affricated toward 'j': 'dry' often sounds like 'jry.'",
+            "In 'dry out' the vowels link with a y glide: /draɪ ˈjaʊt/."
+          ],
+          "intonationAndChunking": "Alone: DRY↘. In 'a little DRY' the adjective takes the fall; in 'dry OUT' the particle carries the main stress.",
+          "keyDifference": "Keep 'dr' as one tight cluster with an American r; do not say 'duh-rye' or roll the r."
         },
-        "usageNotes": "⚠️ dry 在食物上有两副面孔：说肉、蛋糕是差评（干巴巴）；说葡萄酒 dry 是『不甜』，是中性术语。本主题取口感义，与 moist 正相对。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "dry",
+              "explanation": "Comparative 'drier,' superlative 'driest' (the y becomes i). Used before nouns ('dry chicken') and after 'be,' 'taste,' and 'turn out' ('The cake turned out dry'). As a verb it is regular: dry, dried, dried; 'dried' as an adjective means dehydrated on purpose ('dried mango'). Noun: 'dryness.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a family dinner table, a man saws at a pale, overcooked slice of turkey breast that crumbles into dry fibers, then reaches for a glass of water; close-up on the plate and his hands, warm indoor evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒraɪ/"
       }
     },
     {
       "id": "02",
       "word": "moist",
       "chinese": "湿润的",
-      "ipa": "mɔɪst",
+      "ipa": "/mɔɪst/",
       "image": "vocab/food-texture/02.webp",
       "analysis": {
-        "sense": "Pleasantly wet in a soft way — food that is juicy-soft and not dry, especially cakes and roasted meats.",
-        "definition": "Slightly wet in an appealing way; of food, soft and juicy rather than dry, without being soggy or dripping.",
-        "examples": [
-          "The banana bread stayed moist for three days.",
-          "A moist turkey is the goal of every Thanksgiving cook."
-        ],
-        "forms": [
-          "moister",
-          "moistest"
-        ],
-        "wordFamily": [
-          {
-            "word": "moisture",
-            "pos": "noun",
-            "chinese": "水分；湿气"
-          },
-          {
-            "word": "moisten",
-            "pos": "verb",
-            "chinese": "使湿润"
-          }
-        ],
-        "synonyms": [
-          "damp"
-        ],
-        "antonyms": [
-          "dry",
-          "dried-out"
-        ],
-        "confusables": [
-          "soggy"
-        ],
-        "history": "源自古法语 moiste（湿润的），可能与拉丁语 mucidus（黏湿的）有关；14 世纪进入英语后一直专指『恰到好处的湿』，与中性的 wet、过湿的 soggy 相对。",
-        "mnemonic": "moist 里 oi 的滑润感：蛋糕咬下去润润的、软软的，就是 moist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Moist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "食谱和食品包装高频词；夸蛋糕和烤肉时用 moist 最贴切，是烘焙食谱里的标准褒义词。"
-        },
+        "translation": "湿润的；松软不干的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国感恩节火鸡和烘焙文化里 moist 是出现频率最高的口感褒义词之一。",
+          "explanation": "Yes — 'moist' is the standard American compliment for cake, muffins, and roasted meat that are not dry, though the word itself is famously disliked by many Americans.",
           "evidence": [
-            "美国食谱常用 moist cake / moist turkey",
-            "感恩节火鸡讨论里 moist 是关键词"
+            "Standard on menus, recipes, and boxed cake mixes: 'moist chocolate cake,' 'moist and tender chicken.'",
+            "Surveys and comedians regularly name 'moist' as one of the most disliked English words, so some speakers swap in 'not dry' or 'juicy.'",
+            "Its opposite in food talk is 'dry'; 'wet' or 'soggy' would mean too much liquid.",
+            "Shared with British English with the same meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "moist",
+            "chinese": "湿润的；松软多汁的",
+            "ipa": "/mɔɪst/",
+            "originalMeaning": "Slightly damp in a pleasant way; of cake, bread, or meat, soft and holding its moisture rather than dry, but not wet or soggy.",
+            "synonyms": [
+              "tender",
+              "juicy",
+              "succulent"
+            ],
+            "antonyms": [
+              "dry",
+              "dried-out"
+            ],
+            "examples": [
+              "The secret to a moist banana bread is using really overripe bananas.",
+              "Brining the chicken overnight keeps it moist even if you grill it a little too long."
+            ],
+            "historicalEvolution": "From Old French 'moiste' (damp, wet), possibly from Latin 'mucidus' (moldy, slimy) mixed with 'musteus' (fresh, like new wine). It entered English in the late 1300s; its use as a praise word for cakes is modern."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mɔɪst",
-          "fastIpa": "mɔɪst",
-          "notes": "单音节；ɔɪ 双元音要滑开，结尾 st 收干净，别吞掉 t。"
+          "slowIpa": "/ˈmɔɪst/",
+          "fastIpa": "/mɔɪst/",
+          "carefulSpeakerGuide": "One syllable: MOIST. Glide from 'aw' to 'ee' as in 'boy,' then finish with a clear s and t.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final t is often dropped: 'moist cake' sounds like /mɔɪs ˈkeɪk/.",
+            "Before a vowel the t is kept and links: 'moist and' sounds like 'mois-tand.'"
+          ],
+          "intonationAndChunking": "Alone: MOIST↘. In 'MOIST and TENder' both adjectives carry beats with the fall on TENder.",
+          "keyDifference": "Keep the 'oy' diphthong full and end with s plus t; do not add a vowel after t ('moist-uh')."
         },
-        "usageNotes": "moist 是褒义的『湿润』：程度刚好。再湿一档变 soggy（湿软塌），说食物时别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "moist",
+              "explanation": "Comparative 'moister,' superlative 'moistest,' or 'more moist.' Used before nouns ('moist crumb') and after 'be,' 'stay,' 'keep,' and 'turn out' ('Keep the dough moist'). Related words: noun 'moisture' (uncountable), verbs 'moisten' and 'moisturize' (the second is for skin)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a fork pressing into a thick slice of chocolate layer cake on a white plate, the soft, dense crumb compressing and springing back, a few tender crumbs clinging to the fork; warm natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mɔɪst/"
       }
     },
     {
       "id": "03",
       "word": "crispy",
       "chinese": "酥脆的",
-      "ipa": "ˈkrɪspi",
+      "ipa": "/ˈkrɪspi/",
       "image": "vocab/food-texture/03.webp",
       "analysis": {
-        "sense": "Thin and brittle, breaking with a light crunch when bitten — the thin, shattering kind of crisp.",
-        "definition": "Pleasantly thin, dry and easily broken, making a sharp cracking sound when bitten, like fried chicken skin or a thin cracker.",
-        "examples": [
-          "The fried chicken skin is golden and crispy.",
-          "Bake the fries a little longer so they get crispy."
-        ],
-        "forms": [
-          "crispier",
-          "crispiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "crisp",
-            "pos": "adjective",
-            "chinese": "酥脆的；清脆的"
-          },
-          {
-            "word": "crispiness",
-            "pos": "noun",
-            "chinese": "酥脆度"
-          },
-          {
-            "word": "crisp up",
-            "pos": "phrasal verb",
-            "chinese": "烤/炸到酥脆"
-          }
-        ],
-        "synonyms": [
-          "crisp",
-          "crunchy"
-        ],
-        "antonyms": [
-          "soggy",
-          "soft"
-        ],
-        "confusables": [
-          "crunchy"
-        ],
-        "history": "crispy 是 crisp 加 -y：crisp 来自古英语 crisp『卷曲的』，源自拉丁语 crispus『卷曲的、起皱的』——最早形容头发和布料的卷曲，后来转指『干而易碎』，19 世纪起在食物语境里定型为『酥脆』，crispy 随之成为菜单上的常用形。",
-        "mnemonic": "crispy 是薄脆：一咬『咔』地碎成片——想象薯片在嘴里裂开的画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Crispy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "菜单和食品包装上的高频词，KFC 式的 crispy chicken 就是美国人最熟悉的搭配；日常聊天夸口感也用它。"
-        },
+        "translation": "酥脆的；脆的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "英美通用；注意名词分工是英美差异：薯片在美式叫 chips、英式叫 crisps，但形容词 crispy 两边完全一致。",
+          "status": "american",
+          "explanation": "Yes — Americans say 'crispy' all the time for fried and roasted food, like fries, bacon, chicken skin, and spring rolls, while 'crisp' is preferred for fresh produce and crackers.",
           "evidence": [
-            "美式菜单 crispy fried chicken 全球通用",
-            "英式名词 crisps ≠ 美式 chips，但 crispy 本身无差异"
+            "Common American menu words: 'crispy chicken sandwich,' 'crispy fries,' 'extra crispy,' 'crispy bacon.'",
+            "Fresh apples, lettuce, and celery are usually 'crisp' rather than 'crispy.'",
+            "In British English 'crisps' are what Americans call 'chips'; 'crispy' itself is shared.",
+            "The phrase 'crispy on the outside, tender on the inside' is a stock description in American food writing."
           ]
         },
+        "terms": [
+          {
+            "term": "crispy",
+            "chinese": "酥脆的；脆的",
+            "ipa": "/ˈkrɪspi/",
+            "originalMeaning": "Firm, dry, and easily broken, with a light, sharp crunch when bitten; used mainly for fried, roasted, or toasted food. Informal and very common on menus.",
+            "synonyms": [
+              "crisp",
+              "crunchy",
+              "brittle",
+              "golden"
+            ],
+            "antonyms": [
+              "soggy",
+              "limp",
+              "soft"
+            ],
+            "examples": [
+              "I like my bacon extra crispy, almost burnt.",
+              "Pat the chicken thighs dry so the skin gets crispy in the oven."
+            ],
+            "historicalEvolution": "From 'crisp' plus the adjective suffix '-y'; 'crisp' comes from Latin 'crispus' (curly), and in Old English it meant curly-haired. The sense 'brittle, crunchy' appeared in the 1500s, and 'crispy' is recorded from the 1400s, becoming a menu favorite in 20th-century America."
+          },
+          {
+            "term": "crispy on the outside",
+            "chinese": "外皮酥脆",
+            "ipa": "/ˈkrɪspi ɑn ði ˌaʊtˈsaɪd/",
+            "originalMeaning": "Having a crisp outer crust or skin, usually followed by a contrast such as 'and soft on the inside'; a fixed way Americans praise fried or roasted food.",
+            "synonyms": [
+              "crisp outside",
+              "golden and crunchy outside"
+            ],
+            "antonyms": [
+              "soggy on the outside"
+            ],
+            "examples": [
+              "Good falafel should be crispy on the outside and fluffy on the inside.",
+              "These roasted potatoes come out crispy on the outside and creamy in the middle."
+            ],
+            "historicalEvolution": "A descriptive formula from cookbooks and food advertising that became a set phrase in 20th-century American English, usually paired with an 'inside' contrast."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkrɪs pi",
-          "fastIpa": "ˈkrɪspi",
-          "notes": "重音在第一音节；ɪ 短促；中间 sp 连读不要加元音读成『克斯比』。"
+          "slowIpa": "/ˈkrɪs.pi/",
+          "fastIpa": "/ˈkrɪspi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: KRIS-pee. Begin with a tight 'kr' cluster, use the short 'i' of 'sit,' then 'pee' with an unaspirated p after s.",
+          "fastSpeechFeatures": [
+            "The p after s is unaspirated, so it sounds close to 'kris-bee.'",
+            "The k at the start is aspirated, with the puff of air running into the r."
+          ],
+          "intonationAndChunking": "Alone: CRIS-py↘. In 'extra CRISpy' the main stress falls on CRIS; in 'CRISpy on the OUTside' the beats fall on CRIS and OUT.",
+          "keyDifference": "Keep the first vowel short ('kris,' not 'kreese') and do not separate k and r with a vowel."
         },
-        "usageNotes": "crispy vs crunchy 是本主题的经典易混对：crispy = 薄、轻、易碎（薯片、炸鸡皮、天妇罗面衣），crunchy = 厚、硬、耐嚼（坚果、生胡萝卜、厚薯片）。说『脆』之前先问一句：是一咬就碎，还是要使劲嚼？ ⚠️ 海报 IPA 印作 ['knspi]，字符失真，已按标准美式 ˈkrɪspi 重标。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "crispy",
+              "explanation": "Comparative 'crispier,' superlative 'crispiest.' Used before nouns ('crispy tofu') and after 'be,' 'get,' and 'stay' ('The fries stayed crispy'). Often intensified with 'extra' or 'super.' 'Crisp' is also an adjective and verb ('Crisp the bacon in a pan'), and in American English 'a crisp' is a baked fruit dessert."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of hands breaking a golden piece of fried chicken in half over a paper-lined basket, the craggy crust cracking and flaking while steam rises from the white meat inside; casual diner table, warm natural light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkrɪspi/"
       }
     },
     {
       "id": "04",
       "word": "juicy",
       "chinese": "多汁的",
-      "ipa": "ˈdʒusi",
+      "ipa": "/ˈdʒusi/",
       "image": "vocab/food-texture/04.webp",
       "analysis": {
-        "sense": "Full of juice; fruit or meat that releases lots of flavorful liquid when you bite or cut into it.",
-        "definition": "Containing plenty of juice; food, especially fruit and meat, that is moist and flavorful inside, the opposite of dry.",
-        "examples": [
-          "These oranges are sweet and juicy.",
-          "A juicy burger is hard to beat."
-        ],
-        "forms": [
-          "juicier",
-          "juiciest"
-        ],
-        "wordFamily": [
-          {
-            "word": "juice",
-            "pos": "noun",
-            "chinese": "果汁；汁水"
-          },
-          {
-            "word": "juiciness",
-            "pos": "noun",
-            "chinese": "多汁程度"
-          }
-        ],
-        "synonyms": [
-          "succulent",
-          "moist"
-        ],
-        "antonyms": [
-          "dry",
-          "tough"
-        ],
-        "confusables": [
-          "succulent"
-        ],
-        "history": "由 juice（汁液，源自拉丁语 jus，汤汁、酱汁）加 -y 构成；juice 在中古英语里先指肉汁，后扩展到水果的汁水，juicy 随之成为『汁水丰富』的标准形容词。",
-        "mnemonic": "juicy = juice（汁）+ y：一咬汁水四溅，就是多汁。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Juicy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语高频；除食物外还有俚语义『劲爆的（消息、八卦）』（juicy gossip），靠语境区分。"
-        },
+        "translation": "多汁的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国烧烤文化里 juicy burger / juicy steak 是最经典的搭配。",
+          "explanation": "Yes — 'juicy' is the everyday American word for fruit and meat full of juice, and a top compliment for burgers and steak.",
           "evidence": [
-            "美国烧烤语境 juicy burger / juicy steak",
-            "引申义 juicy details（劲爆细节）源自美国口语"
+            "Common American pairings: 'a juicy burger,' 'juicy steak,' 'juicy peaches,' 'juicy watermelon.'",
+            "Restaurant and fast-food advertising leans on it heavily: 'big, juicy burger.'",
+            "Shared with British English with the same meaning.",
+            "Common figuratively for interesting, scandalous information: 'juicy gossip,' 'the juicy details.'"
           ]
         },
+        "terms": [
+          {
+            "term": "juicy",
+            "chinese": "多汁的",
+            "ipa": "/ˈdʒusi/",
+            "originalMeaning": "Full of juice, so it releases flavorful liquid when bitten or cut; said of ripe fruit and well-cooked meat, and always positive in food talk.",
+            "synonyms": [
+              "succulent",
+              "moist",
+              "ripe"
+            ],
+            "antonyms": [
+              "dry",
+              "juiceless"
+            ],
+            "examples": [
+              "These peaches are so juicy you need to eat them over the sink.",
+              "Let the steak rest for five minutes so it stays juicy when you cut it."
+            ],
+            "historicalEvolution": "From 'juice' plus '-y'; 'juice' comes from Old French 'jus,' from Latin 'ius' (broth, sauce). 'Juicy' appeared in the 1400s; the figurative sense of 'interesting, scandalous' developed in the 1800s."
+          },
+          {
+            "term": "juicy gossip",
+            "chinese": "劲爆的八卦",
+            "ipa": "/ˌdʒusi ˈɡɑsɪp/",
+            "originalMeaning": "Gossip that is especially interesting, shocking, or scandalous; informal. The figurative sense of 'juicy' means rich in exciting content.",
+            "synonyms": [
+              "hot gossip",
+              "dirt",
+              "scandal"
+            ],
+            "antonyms": [
+              "boring news"
+            ],
+            "examples": [
+              "She leaned in and said she had some juicy gossip about the new manager.",
+              "The magazine's whole cover was juicy gossip about celebrity breakups."
+            ],
+            "historicalEvolution": "Uses the figurative sense of 'juicy' as 'rich, full of interest,' recorded from the 1800s; 'juicy gossip' and 'the juicy details' became common in 20th-century American speech and media."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒu si",
-          "fastIpa": "ˈdʒusi",
-          "notes": "重音在第一音节；美式标音不写长音符号，海报的 [dʒu:si] 已按美式习惯去掉长音号。"
+          "slowIpa": "/ˈdʒu.si/",
+          "fastIpa": "/ˈdʒusi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: JOO-see. Start with 'j' as in 'jump,' hold the long 'oo' of 'food,' then a clear unvoiced s and 'ee.'",
+          "fastSpeechFeatures": [
+            "The s between vowels stays voiceless, unlike the z in 'easy.'",
+            "The stressed 'oo' is long and slightly fronted in many American accents."
+          ],
+          "intonationAndChunking": "Alone: JUI-cy↘. In 'a big JUIcy BURger' the beats fall on JUI and BUR, with the fall on BUR.",
+          "keyDifference": "Use a voiceless s: 'JOO-see,' not 'JOO-zee.'"
         },
-        "usageNotes": "juicy 是褒义的『水多』；同样水多但寡淡难吃是 watery（贬义），夸水果和牛排只用 juicy。juicy 与 succulent 都表多汁：juicy 更口语、侧重汁水多，succulent 更讲究、兼指肉质鲜嫩。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "juicy",
+              "explanation": "Comparative 'juicier,' superlative 'juiciest.' Used before nouns ('juicy oranges') and after 'be' and 'stay.' Spelling: 'juice' drops its e before -y. Noun: 'juiciness.' Unlike 'moist,' it suggests visible liquid running out, so cake is 'moist,' not 'juicy.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a person biting into a ripe peach outdoors on a summer porch, juice running down the fruit and their fingers, a few drops falling; bright warm afternoon sunlight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒusi/"
       }
     },
     {
       "id": "05",
       "word": "tender",
       "chinese": "嫩的",
-      "ipa": "ˈtɛndɚ",
+      "ipa": "/ˈtɛndɚ/",
       "image": "vocab/food-texture/05.webp",
       "analysis": {
-        "sense": "Soft and easy to chew or cut — used for meat and vegetables cooked just right, the opposite of tough.",
-        "definition": "Soft, delicate, and easy to bite through; meat or vegetables that are cooked well and give way easily, not chewy or tough.",
-        "examples": [
-          "The chicken was so tender it fell apart with a fork.",
-          "Cook the greens until just tender."
-        ],
-        "forms": [
-          "tenderer",
-          "tenderest"
-        ],
-        "wordFamily": [
-          {
-            "word": "tenderness",
-            "pos": "noun",
-            "chinese": "嫩度；柔软"
-          },
-          {
-            "word": "tenderize",
-            "pos": "verb",
-            "chinese": "使（肉）变嫩"
-          }
-        ],
-        "synonyms": [
-          "soft",
-          "delicate"
-        ],
-        "antonyms": [
-          "tough",
-          "chewy"
-        ],
-        "confusables": [
-          "tendon"
-        ],
-        "history": "源自拉丁语 tener（柔软的、娇嫩的），经古法语 tendre 进入英语；本义就是『软而娇嫩』，用于食物指肉质软嫩，用于人则引申为温柔、年幼。",
-        "mnemonic": "tender 的画面是叉子一碰就散的肉：软到不用刀切，就是嫩。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Tender' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语与菜单高频；cook until tender（煮到软嫩）是美国食谱里出现率最高的指令之一。"
-        },
+        "translation": "嫩的；软嫩的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法词尾儿化 /dɚ/，菜单词 tenderloin（里脊）用的就是此义。",
+          "explanation": "Yes — 'tender' is the standard American word for meat and vegetables that are soft and easy to chew or cut, the main praise for steak, ribs, and pot roast.",
           "evidence": [
-            "美式菜单 tenderloin（里脊）用的就是此义",
-            "快餐连锁的 chicken tenders 是美国日常词"
+            "Common American pairings: 'tender steak,' 'fall-off-the-bone tender ribs,' 'fork-tender pot roast.'",
+            "Recipes use it as a doneness test: 'Cook until the carrots are tender.'",
+            "'Chicken tenders' (strips of breast meat) is a standard American menu item, especially on kids' menus.",
+            "Shared with British English, though 'fork-tender' and 'chicken tenders' are especially American."
           ]
         },
+        "terms": [
+          {
+            "term": "tender",
+            "chinese": "嫩的；软嫩的",
+            "ipa": "/ˈtɛndɚ/",
+            "originalMeaning": "Soft and easy to cut or chew, without toughness; said of meat that is well cooked or a good cut, and of vegetables cooked just enough.",
+            "synonyms": [
+              "soft",
+              "succulent",
+              "melt-in-your-mouth"
+            ],
+            "antonyms": [
+              "tough",
+              "chewy",
+              "stringy"
+            ],
+            "examples": [
+              "Slow-cook the brisket for ten hours and it'll be incredibly tender.",
+              "Boil the potatoes until they're tender when you poke them with a knife."
+            ],
+            "historicalEvolution": "From Old French 'tendre' (soft, delicate), from Latin 'tener' (soft, young). It entered English around 1300; the meanings 'gentle, loving' and 'painful to touch' developed alongside the food sense."
+          },
+          {
+            "term": "fork-tender",
+            "chinese": "用叉子就能分开的软烂",
+            "ipa": "/ˈfɔrk ˌtɛndɚ/",
+            "originalMeaning": "So tender that a fork alone can pull it apart or pierce it with no resistance; a common doneness cue in American recipes for braised meat and root vegetables.",
+            "synonyms": [
+              "fall-apart tender",
+              "fall-off-the-bone"
+            ],
+            "antonyms": [
+              "tough",
+              "undercooked"
+            ],
+            "examples": [
+              "Braise the short ribs until they're fork-tender, about three hours.",
+              "Roast the beets until they're fork-tender, then peel them while warm."
+            ],
+            "historicalEvolution": "A compound adjective from 20th-century American cookbooks, built from 'fork' and 'tender' to describe a simple kitchen test."
+          },
+          {
+            "term": "chicken tenders",
+            "chinese": "鸡柳；炸鸡条",
+            "ipa": "/ˈtʃɪkən ˌtɛndɚz/",
+            "originalMeaning": "Strips of chicken breast, usually breaded and fried, served with dipping sauces; a staple of American casual restaurants and kids' menus.",
+            "synonyms": [
+              "chicken strips",
+              "chicken fingers"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My son orders chicken tenders and fries at every restaurant we go to.",
+              "We picked up a box of chicken tenders with honey mustard on the way home."
+            ],
+            "historicalEvolution": "'Tender' as a noun for the small inner muscle of a chicken breast (the tenderloin) gave the dish its name; chicken tenders spread through American restaurants and fast-food chains from the 1970s and 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɛn dɚ",
-          "fastIpa": "ˈtɛndɚ",
-          "notes": "重音在第一音节；词尾 -der 美式读儿化弱音 /dɚ/。海报 IPA 直接照抄了英文拼写 [tender]，不是音标，已重标。"
+          "slowIpa": "/ˈtɛn.dɚ/",
+          "fastIpa": "/ˈtɛndɚ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: TEN-der. Start with an aspirated t, use the short 'e' of 'ten,' then an unstressed r-colored syllable as in 'under.'",
+          "fastSpeechFeatures": [
+            "The ending '-der' is a single r-colored vowel /dɚ/, never 'duh.'",
+            "In 'fork-tender' the k is unreleased before t: /ˈfɔrk̚ ˌtɛndɚ/."
+          ],
+          "intonationAndChunking": "Alone: TEN-der↘. In 'TENder STEAK' both words carry beats with the fall on STEAK; in 'FORK-tender' the main stress is on FORK.",
+          "keyDifference": "Use the short 'e' of 'ten' (not 'tan') and end with an American r, not a British 'tenduh.'"
         },
-        "usageNotes": "⚠️ tender 与《形容疼痛》主题的 tender 不同义：那条是『一碰就痛的触痛』（医学义），本条是食物的『嫩』；同根『娇嫩』，靠语境区分。注意别和 tendon（肌腱，名词）混，拼写相近。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "tender",
+              "explanation": "Comparative 'tenderer' is rare; Americans say 'more tender' and 'most tender.' Used before nouns ('tender beef') and after 'be,' 'cook until,' and 'turn out.' Related words: verb 'tenderize' (to make meat tender), noun 'tenderness,' and 'tenderloin' (a cut of meat). As a noun, 'tender' also means an offer or payment ('legal tender')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a fork pulling apart a piece of slow-braised pot roast in a cast-iron Dutch oven, the beef falling into soft shreds with carrots and gravy around it; home kitchen, warm natural evening light, gentle steam. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɛndɚ/"
       }
     },
     {
       "id": "06",
       "word": "chewy",
       "chinese": "有嚼劲的",
-      "ipa": "ˈtʃui",
+      "ipa": "/ˈtʃui/",
       "image": "vocab/food-texture/06.webp",
       "analysis": {
-        "sense": "Food that takes real chewing — firm and elastic, so your jaw works before you can swallow.",
-        "definition": "Needing to be chewed a lot before swallowing; firm, springy and resistant, like bagels, gummies or well-made noodles.",
-        "examples": [
-          "I love chewy noodles with a good bite to them.",
-          "The cookies came out soft and chewy in the middle."
-        ],
-        "forms": [
-          "chewier",
-          "chewiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "chew",
-            "pos": "verb",
-            "chinese": "咀嚼"
-          },
-          {
-            "word": "chewiness",
-            "pos": "noun",
-            "chinese": "嚼劲"
-          }
-        ],
-        "synonyms": [
-          "springy",
-          "elastic"
-        ],
-        "antonyms": [
-          "mushy",
-          "tender"
-        ],
-        "confusables": [
-          "tough"
-        ],
-        "history": "chew 源自古英语 ceowan（咀嚼），是日耳曼语老词；chewy 是 chew 加 -y，形容食物『需要动下巴嚼上好一阵』，是美国软糖和烘焙文化带火的词。",
-        "mnemonic": "chewy 里藏着 chew（嚼）：下巴要一直动的食物，就是 chewy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Chewy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "软糖、贝果、珍珠都用 chewy 描述；美国人夸面条有嚼劲就说 nice and chewy。"
-        },
+        "translation": "有嚼劲的；耐嚼的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国软糖包装和奶茶点单里 chewy 是固定说法。",
+          "explanation": "Yes — Americans use 'chewy' for food that needs a lot of chewing; it is praise for bagels, cookies, and candy but a complaint about meat.",
           "evidence": [
-            "美国软糖包装常见 chewy candy",
-            "珍珠奶茶在美国点单时 chewy boba 是固定说法"
+            "Positive American uses: 'chewy chocolate chip cookies,' 'a chewy bagel,' 'chewy candy.'",
+            "Negative with meat: 'The steak was tough and chewy.'",
+            "The 'chewy versus crispy' cookie debate is a familiar American food topic.",
+            "Shared with British English with the same meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "chewy",
+            "chinese": "有嚼劲的；耐嚼的",
+            "ipa": "/ˈtʃui/",
+            "originalMeaning": "Firm and elastic, so it must be chewed a lot before swallowing; pleasant for breads, noodles, cookies, and candy, unpleasant for meat that should be tender.",
+            "synonyms": [
+              "springy",
+              "gummy",
+              "rubbery",
+              "tough"
+            ],
+            "antonyms": [
+              "tender",
+              "crumbly",
+              "crisp"
+            ],
+            "examples": [
+              "I like my chocolate chip cookies soft and chewy in the middle.",
+              "The calamari was overcooked and chewy, like eating rubber bands."
+            ],
+            "historicalEvolution": "From the verb 'chew' (Old English 'ceowan') plus '-y'; the adjective is recorded from the early 20th century in American English, first for candy and gum."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃu i",
-          "fastIpa": "ˈtʃui",
-          "notes": "重音在第一音节；tʃ 是『吃』的近似音，u 拉满但不拖拍。海报 IPA 带长音号，已按美式 ˈtʃui 收录。"
+          "slowIpa": "/ˈtʃu.i/",
+          "fastIpa": "/ˈtʃui/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: CHOO-ee. Start with a strong 'ch' as in 'church,' hold the long 'oo,' then glide into a short 'ee.'",
+          "fastSpeechFeatures": [
+            "A small w glide joins the two vowels: /ˈtʃuwi/.",
+            "The 'ch' is strongly aspirated at the start of the stressed syllable."
+          ],
+          "intonationAndChunking": "Alone: CHEW-y↘. In 'SOFT and CHEWy' both adjectives carry beats with the fall on CHEW.",
+          "keyDifference": "Make it two clear beats, CHOO-ee, and round the lips for the 'oo'; do not shorten it to 'chwee.'"
         },
-        "usageNotes": "⚠️ 海报 gloss 印作『有嚼动的』，不通，已订正为『有嚼劲的』。chewy 多为褒义（有嚼头），嚼不动、咽不下是 tough，别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "chewy",
+              "explanation": "Comparative 'chewier,' superlative 'chewiest.' Used before nouns ('chewy noodles') and after 'be,' 'get,' and 'turn out.' Noun: 'chewiness.' Whether it is praise depends on the food: say 'chewy' approvingly for bread and cookies, and use 'tough' or 'rubbery' to make a complaint about meat clear."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of hands pulling apart a warm chocolate chip cookie at a kitchen counter, the soft center stretching between the halves with melted chocolate, a cooling rack of cookies behind; warm natural afternoon light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃui/"
       }
     },
     {
       "id": "07",
       "word": "crunchy",
       "chinese": "松脆的",
-      "ipa": "ˈkrʌntʃi",
+      "ipa": "/ˈkrʌntʃi/",
       "image": "vocab/food-texture/07.webp",
       "analysis": {
-        "sense": "Firm and thick, making a loud crunch and needing real chewing — the hearty kind of crisp.",
-        "definition": "Firm and thick enough to make a loud crunching noise when chewed, like raw carrots, nuts or a fresh apple.",
-        "examples": [
-          "I love the crunchy texture of a fresh apple.",
-          "These granola bars are nice and crunchy."
-        ],
-        "forms": [
-          "crunchier",
-          "crunchiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "crunch",
-            "pos": "verb/noun",
-            "chinese": "嘎吱嚼；咯吱声"
-          },
-          {
-            "word": "crunchiness",
-            "pos": "noun",
-            "chinese": "脆嚼感"
-          }
-        ],
-        "synonyms": [
-          "crisp",
-          "crispy"
-        ],
-        "antonyms": [
-          "soggy",
-          "mushy"
-        ],
-        "confusables": [
-          "crispy"
-        ],
-        "history": "crunchy 是 crunch 加 -y：crunch 是 19 世纪出现的拟声词，模仿牙齿咬碎硬物时『咯吱咯吱』的声音（由更早的 craunch 变体而来，属于英语里典型的声音造词）。crunchy 的食物义随早餐麦片和零食工业在 20 世纪流行开来。",
-        "mnemonic": "crunch 是牙齿碾碎硬物的拟声：嘴里『咯吱咯吱』响个不停，就是 crunchy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Crunchy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "形容零食、水果蔬菜口感的日常词；美式俚语里 crunchy 还能形容『崇尚自然生活的（嬉皮风）』，说食物时不涉及此义。"
-        },
+        "translation": "脆的；嘎嘣脆的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；crunchy peanut butter（带颗粒的花生酱）是英美超市共用标签，与 creamy 相对。",
+          "explanation": "Yes — 'crunchy' is the everyday American word for firm food that makes a loud, satisfying noise when chewed, like raw carrots, nuts, granola, and taco shells.",
           "evidence": [
-            "美式超市固定对子：crunchy vs creamy peanut butter",
-            "英式英语同样用 crunchy 形容坚果和生蔬菜"
+            "Common American pairings: 'crunchy peanut butter,' 'crunchy granola,' 'crunchy taco shells,' 'a crunchy apple.'",
+            "Americans often contrast it with 'crispy': crunchy is thicker and louder, crispy is thinner and lighter.",
+            "US peanut butter jars are labeled 'Crunchy' or 'Creamy'; British jars say 'Crunchy' or 'Smooth.'",
+            "Slang 'crunchy' also describes a natural-living, granola-eating lifestyle ('a crunchy mom'), a separate American usage."
           ]
         },
+        "terms": [
+          {
+            "term": "crunchy",
+            "chinese": "脆的；嘎嘣脆的",
+            "ipa": "/ˈkrʌntʃi/",
+            "originalMeaning": "Firm and hard enough to make a loud cracking or grinding sound when chewed; heartier and noisier than 'crispy.'",
+            "synonyms": [
+              "crisp",
+              "crispy",
+              "crackly"
+            ],
+            "antonyms": [
+              "soft",
+              "soggy",
+              "mushy"
+            ],
+            "examples": [
+              "I keep a bag of baby carrots in the fridge for a crunchy snack.",
+              "Toast the walnuts first so they're crunchy in the salad."
+            ],
+            "historicalEvolution": "From the verb 'crunch,' which appeared in the early 1800s as a variant of earlier 'craunch,' probably imitating the sound of chewing. 'Crunchy' is recorded from the late 1800s."
+          },
+          {
+            "term": "crunchy peanut butter",
+            "chinese": "颗粒花生酱",
+            "ipa": "/ˌkrʌntʃi ˈpinət ˌbʌtɚ/",
+            "originalMeaning": "Peanut butter with small pieces of peanut mixed in; the standard American label, opposite 'creamy peanut butter.' Some brands say 'chunky.'",
+            "synonyms": [
+              "chunky peanut butter"
+            ],
+            "antonyms": [
+              "creamy peanut butter",
+              "smooth peanut butter"
+            ],
+            "examples": [
+              "I can only eat crunchy peanut butter; the creamy kind sticks to the roof of my mouth.",
+              "Grab a jar of crunchy peanut butter for the kids' sandwiches."
+            ],
+            "historicalEvolution": "Peanut butter with peanut bits was marketed in the US from the 1930s, and 'crunchy' and 'chunky' became the standard labels for it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkrʌn tʃi",
-          "fastIpa": "ˈkrʌntʃi",
-          "notes": "重音在第一音节；ʌ 是短促的『啊』音；tʃ 是『吃』的近似音，crunch 的 -nch 连读不要拆开。"
+          "slowIpa": "/ˈkrʌn.tʃi/",
+          "fastIpa": "/ˈkrʌntʃi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: KRUN-chee. Begin with a tight 'kr,' use the short 'uh' of 'cup,' then n followed straight by 'ch' and a light 'ee.'",
+          "fastSpeechFeatures": [
+            "Some speakers say it as 'krun-shee' with a softer ch after n: /ˈkrʌnʃi/.",
+            "The k is aspirated into the r at the start."
+          ],
+          "intonationAndChunking": "Alone: CRUN-chy↘. In 'CRUNchy PEAnut butter' the beats fall on CRUN and PEA.",
+          "keyDifference": "Use the 'cup' vowel (KRUN, not 'krawn' or 'kran') and keep the 'ch' after n."
         },
-        "usageNotes": "与 crispy 互为易混（见 crispy 条）：crunchy 强调『厚、硬、响、耐嚼』——生胡萝卜、坚果、苹果、厚切薯片；crispy 强调『薄、轻、碎』。中文『脆生生的』正对应 crunchy 的生脆感。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "crunchy",
+              "explanation": "Comparative 'crunchier,' superlative 'crunchiest.' Used before nouns ('crunchy croutons') and after 'be,' 'stay,' and 'get.' Related: verb and noun 'crunch' ('I love the crunch of fresh lettuce'). Noun: 'crunchiness.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a young woman biting into a fresh green apple at an outdoor farmers market, a visible spray of tiny juice droplets and the white flesh snapping; bright natural daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkrʌntʃi/"
       }
     },
     {
       "id": "08",
       "word": "creamy",
       "chinese": "奶油般的",
-      "ipa": "ˈkrimi",
+      "ipa": "/ˈkrimi/",
       "image": "vocab/food-texture/08.webp",
       "analysis": {
-        "sense": "Smooth, soft, and rich like cream — used for soups, sauces, desserts, and drinks with a silky texture.",
-        "definition": "Having the smooth, thick, soft texture or taste of cream; food that feels silky and rich in the mouth, whether or not it contains actual cream.",
-        "examples": [
-          "The creamy soup went perfectly with the crusty bread.",
-          "This avocado dressing is creamy without any dairy."
-        ],
-        "forms": [
-          "creamier",
-          "creamiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "cream",
-            "pos": "noun",
-            "chinese": "奶油；乳脂"
-          },
-          {
-            "word": "creaminess",
-            "pos": "noun",
-            "chinese": "绵密顺滑的程度"
-          }
-        ],
-        "synonyms": [
-          "smooth",
-          "silky",
-          "rich"
-        ],
-        "antonyms": [
-          "watery",
-          "thin",
-          "grainy"
-        ],
-        "confusables": [
-          "dreamy"
-        ],
-        "history": "由 cream（奶油，源自古法语 cresme，再往上是拉丁语 chrisma 圣油）加 -y 构成；字面就是『像奶油一样的』，19 世纪起广泛用于形容汤与酱汁的质地。",
-        "mnemonic": "creamy = cream（奶油）+ y：像奶油一样顺滑绵密，就是 creamy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Creamy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语与菜单高频；形容汤、酱、冰淇淋、咖啡口感时最常用，不限于真的加了奶油。"
-        },
+        "translation": "顺滑浓稠的；奶香浓郁的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；creamy vs crunchy 的花生酱分档在英美超市都通用。",
+          "explanation": "Yes — Americans use 'creamy' for anything smooth, thick, and rich in the mouth, whether or not it contains cream: soups, sauces, dressings, peanut butter, and even potatoes.",
           "evidence": [
-            "美国超市花生酱标签 creamy vs crunchy",
-            "菜单上的 creamy soup / creamy pasta"
+            "Common pairings: 'creamy tomato soup,' 'creamy pasta,' 'creamy mashed potatoes,' 'creamy coleslaw.'",
+            "US peanut butter jars say 'Creamy' where British jars say 'Smooth.'",
+            "Packaged-food marketing uses it widely for dairy-free products too: 'creamy oat milk.'",
+            "Shared with British English with the same basic meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "creamy",
+            "chinese": "顺滑浓稠的；奶香浓郁的",
+            "ipa": "/ˈkrimi/",
+            "originalMeaning": "Smooth, thick, and soft in the mouth, like cream; also tasting rich with cream or fat. Not limited to foods made with cream.",
+            "synonyms": [
+              "smooth",
+              "velvety",
+              "silky",
+              "rich"
+            ],
+            "antonyms": [
+              "chunky",
+              "grainy",
+              "watery"
+            ],
+            "examples": [
+              "Blend half the soup so it's creamy but still has some chunks of vegetables.",
+              "This avocado dressing is super creamy, and there's no dairy in it at all."
+            ],
+            "historicalEvolution": "From 'cream' plus '-y'; 'cream' comes from Old French 'cresme,' influenced by Church Latin 'chrisma' (holy oil). 'Creamy' is recorded from the 1400s."
+          },
+          {
+            "term": "creamy peanut butter",
+            "chinese": "顺滑花生酱",
+            "ipa": "/ˌkrimi ˈpinət ˌbʌtɚ/",
+            "originalMeaning": "Smooth peanut butter with no peanut pieces; the standard American label, opposite 'crunchy,' called 'smooth' in Britain.",
+            "synonyms": [
+              "smooth peanut butter"
+            ],
+            "antonyms": [
+              "crunchy peanut butter",
+              "chunky peanut butter"
+            ],
+            "examples": [
+              "The recipe calls for a cup of creamy peanut butter, not natural.",
+              "He spread creamy peanut butter on celery sticks for an after-school snack."
+            ],
+            "historicalEvolution": "American peanut butter brands adopted 'creamy' as the label for the smooth style in the 20th century, while British labeling settled on 'smooth.'"
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkri mi",
-          "fastIpa": "ˈkrimi",
-          "notes": "重音在第一音节；美式不写长音号，海报的 [kri:mi] 已按美式习惯收为 ˈkrimi。"
+          "slowIpa": "/ˈkri.mi/",
+          "fastIpa": "/ˈkrimi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: KREE-mee. Begin with a tight 'kr' cluster, hold the long 'ee' of 'see,' then a short 'mee.'",
+          "fastSpeechFeatures": [
+            "The k is aspirated, so the r after it is briefly devoiced: the start sounds breathy.",
+            "The stressed 'ee' is long; the final 'ee' is short and light."
+          ],
+          "intonationAndChunking": "Alone: CREA-my↘. In 'CREAmy TOmato SOUP' the main fall lands on SOUP.",
+          "keyDifference": "Keep 'kr' together with an American r and no vowel between: KREE-mee, not 'ke-ree-mee.'"
         },
-        "usageNotes": "⚠️ 海报 gloss 误印『奶油股的』，应为『奶油般的』，本卡已订正。creamy 夸的是质地绵密顺滑，不一定真加了奶油——牛油果、腰果酱打出来的酱也可以很 creamy。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "creamy",
+              "explanation": "Comparative 'creamier,' superlative 'creamiest.' Used before nouns ('creamy risotto') and after 'be,' 'turn out,' and 'blend until' ('Blend until creamy'). Noun: 'creaminess.' Also describes colors ('creamy white') and textures in cosmetics."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a spoon lifting thick, smooth tomato soup from a white bowl, the soup flowing back in a glossy ribbon, a grilled cheese sandwich beside it on a wooden table; warm natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkrimi/"
       }
     },
     {
       "id": "09",
       "word": "fluffy",
       "chinese": "蓬松的",
-      "ipa": "ˈflʌfi",
+      "ipa": "/ˈflʌfi/",
       "image": "vocab/food-texture/09.webp",
       "analysis": {
-        "sense": "Light, soft and full of air — food that feels pillowy rather than dense or heavy.",
-        "definition": "Soft and airy in texture, like whipped egg whites, fresh pancakes or mashed potatoes beaten until light.",
-        "examples": [
-          "The pancakes came out tall and fluffy.",
-          "Whip the potatoes until they're fluffy."
-        ],
-        "forms": [
-          "fluffier",
-          "fluffiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "fluff",
-            "pos": "noun",
-            "chinese": "绒毛；蓬松物"
-          },
-          {
-            "word": "fluffiness",
-            "pos": "noun",
-            "chinese": "蓬松度"
-          }
-        ],
-        "synonyms": [
-          "airy",
-          "light"
-        ],
-        "antonyms": [
-          "dense",
-          "heavy"
-        ],
-        "confusables": [
-          "puffy"
-        ],
-        "history": "fluff 本是『绒毛、软毛团』；fluffy 先形容绒毛蓬松，19 世纪后转到食物上，专指『打进空气、轻得像云』的质地。",
-        "mnemonic": "fluff 是绒毛团：食物像绒毛一样轻软蓬松，就是 fluffy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Fluffy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "烘焙和早餐语境高频（fluffy pancakes / fluffy eggs），夸质地轻盈时用它。"
-        },
+        "translation": "蓬松的；松软的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式早餐店菜单和家庭食谱里 fluffy pancakes 是经典搭配。",
+          "explanation": "Yes — 'fluffy' is the everyday American word for light, airy food such as pancakes, scrambled eggs, mashed potatoes, rice, and biscuits.",
           "evidence": [
-            "美式早餐店菜单的 fluffy pancakes",
-            "打发蛋白的食谱说法 beat until fluffy"
+            "Common pairings: 'fluffy pancakes,' 'fluffy scrambled eggs,' 'light and fluffy mashed potatoes,' 'fluffy rice.'",
+            "Recipes use it as an instruction: 'Beat the butter and sugar until light and fluffy,' 'Fluff the rice with a fork.'",
+            "Shared with British English with the same meaning.",
+            "Also used for animals, towels, and clouds, and figuratively for writing with no substance: 'a fluffy article.'"
           ]
         },
+        "terms": [
+          {
+            "term": "fluffy",
+            "chinese": "蓬松的；松软的",
+            "ipa": "/ˈflʌfi/",
+            "originalMeaning": "Light, soft, and full of air, rather than dense or heavy; said of baked goods, eggs, potatoes, and rice.",
+            "synonyms": [
+              "airy",
+              "light",
+              "pillowy",
+              "soft"
+            ],
+            "antonyms": [
+              "dense",
+              "heavy",
+              "flat",
+              "gummy"
+            ],
+            "examples": [
+              "The diner is famous for pancakes so fluffy they're almost two inches thick.",
+              "Let the rice sit covered for ten minutes, then stir it with a fork so it stays fluffy."
+            ],
+            "historicalEvolution": "From 'fluff' plus '-y'; 'fluff' appeared in the 1700s, probably an imitative alteration of 'flue' (soft down). 'Fluffy' is recorded from the early 1800s."
+          },
+          {
+            "term": "light and fluffy",
+            "chinese": "轻盈蓬松",
+            "ipa": "/ˌlaɪt ən ˈflʌfi/",
+            "originalMeaning": "A fixed pair describing food that is airy and soft; also a standard recipe instruction for beating butter, sugar, or egg whites until full of air.",
+            "synonyms": [
+              "airy",
+              "feathery"
+            ],
+            "antonyms": [
+              "heavy and dense"
+            ],
+            "examples": [
+              "Cream the butter and sugar until light and fluffy, about three minutes.",
+              "Her biscuits always come out light and fluffy, and mine come out like hockey pucks."
+            ],
+            "historicalEvolution": "A cookbook formula that became a set phrase in 20th-century American English, especially in baking instructions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈflʌ fi",
-          "fastIpa": "ˈflʌfi",
-          "notes": "重音在第一音节；ʌ 是短促的『啊』。海报 IPA 把第二个 f 误写成 t（['flʌti]），已订正为 ˈflʌfi。"
+          "slowIpa": "/ˈflʌ.fi/",
+          "fastIpa": "/ˈflʌfi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: FLUFF-ee. Start with a tight 'fl' (teeth on the lower lip, then tongue up for l), use the short 'uh' of 'cup,' then 'fee.'",
+          "fastSpeechFeatures": [
+            "The l in 'fl' is light and comes right after the f.",
+            "In 'light and fluffy' the t of 'light' is usually glottalized and 'and' reduces to /ən/: /ˈlaɪʔ n̩ ˈflʌfi/."
+          ],
+          "intonationAndChunking": "Alone: FLUF-fy↘. In 'LIGHT and FLUFfy' the beats fall on LIGHT and FLUF, with the fall on FLUF.",
+          "keyDifference": "Make the f with teeth on the lower lip; do not turn it into 'h' or 'p,' and do not insert a vowel into 'fl.'"
         },
-        "usageNotes": "fluffy 强调『含气、轻盈』，和 soft 不同：舒芙蕾、松饼是 fluffy，布丁再软也只是 soft 或 creamy。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "fluffy",
+              "explanation": "Comparative 'fluffier,' superlative 'fluffiest.' Used before nouns ('fluffy omelet') and after 'be,' 'stay,' and 'beat until.' Related: noun 'fluff' (uncountable), verb 'fluff' ('fluff the rice'), and 'fluff up' ('fluff up a pillow'). Noun: 'fluffiness.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a tall stack of thick pancakes on a diner plate, a fork cutting through to show the soft, airy interior, butter melting and syrup dripping down the sides; warm morning window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈflʌfi/"
       }
     },
     {
       "id": "10",
       "word": "greasy",
       "chinese": "油腻的",
-      "ipa": "ˈɡrisi",
+      "ipa": "/ˈɡrisi/",
       "image": "vocab/food-texture/10.webp",
       "analysis": {
-        "sense": "Covered in or full of grease; about a person, unpleasantly smooth and insincere, like a pushy salesman.",
-        "definition": "Covered with grease or oil, or containing a lot of it; used about a person, it means smooth-talking and insincere in a way that feels unpleasantly slick.",
-        "examples": [
-          "A greasy guy at the bar kept trying to buy her drinks.",
-          "The pizza was so greasy it soaked through the box."
-        ],
-        "forms": [
-          "greasier",
-          "greasiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "grease",
-            "pos": "noun/verb",
-            "chinese": "油脂；涂油"
-          },
-          {
-            "word": "greasiness",
-            "pos": "noun",
-            "chinese": "油腻"
-          }
-        ],
-        "synonyms": [
-          "oily",
-          "slimy",
-          "slick"
-        ],
-        "antonyms": [
-          "dry",
-          "genuine",
-          "upfront"
-        ],
-        "confusables": [
-          "easy"
-        ],
-        "history": "由 grease（油脂，源自古法语 graisse、拉丁语 crassus『肥厚的』）加 -y 构成；油脂的滑腻感引申到人身上，就是油滑、不真诚。",
-        "mnemonic": "greasy 的人满身 grease（油）：头发油、话也油，滑得让人想躲。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Greasy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，本义说食物和头发油腻；形容人时是明确的贬义，指油滑讨好。"
-        },
+        "translation": "油腻的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国快餐语境 greasy food 是高频搭配，形容人的用法两地都懂。",
+          "explanation": "Yes — 'greasy' is the everyday American word for food covered in or soaked with oil or fat, from fried food and pizza to a cheap diner breakfast.",
           "evidence": [
-            "日常搭配 greasy food / greasy hair",
-            "形容人 a greasy salesman"
+            "Common pairings: 'greasy fries,' 'greasy pizza,' 'greasy burger,' 'greasy food.'",
+            "Can be mildly positive for comfort food ('I just want something greasy after a long night') or negative.",
+            "'Greasy spoon' is a distinctly American nickname for a cheap, no-frills diner.",
+            "Some Southern and Midland Americans pronounce it with a z sound; both pronunciations are standard."
           ]
         },
+        "terms": [
+          {
+            "term": "greasy",
+            "chinese": "油腻的",
+            "ipa": "/ˈɡrisi/",
+            "originalMeaning": "Covered with or containing a lot of grease or melted fat, often leaving a slick feel on the fingers and lips; of a person, unpleasantly smooth and insincere.",
+            "synonyms": [
+              "oily",
+              "fatty",
+              "slick"
+            ],
+            "antonyms": [
+              "lean",
+              "light",
+              "dry"
+            ],
+            "examples": [
+              "The pizza was so greasy that the paper plate went see-through.",
+              "After the party, all I wanted was a greasy breakfast sandwich."
+            ],
+            "historicalEvolution": "From 'grease,' Old French 'graisse' (fat), from Latin 'crassus' (thick, fat). 'Greasy' is recorded from the early 1500s; its sense of 'slippery and insincere' came later."
+          },
+          {
+            "term": "greasy spoon",
+            "chinese": "廉价小餐馆；苍蝇馆子",
+            "ipa": "/ˌɡrisi ˈspun/",
+            "originalMeaning": "A small, cheap, informal diner serving fried food like eggs, bacon, burgers, and hash browns; informal and usually affectionate.",
+            "synonyms": [
+              "diner",
+              "hole-in-the-wall",
+              "dive"
+            ],
+            "antonyms": [
+              "fine-dining restaurant"
+            ],
+            "examples": [
+              "There's a greasy spoon by the highway that serves breakfast all day.",
+              "We ended up at a greasy spoon at two in the morning after the concert."
+            ],
+            "historicalEvolution": "An American expression recorded from the early 1900s, from the joke that such places never quite wash the grease off their spoons; it later spread to British English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡri si",
-          "fastIpa": "ˈɡrisi",
-          "notes": "重音在第一音节；美式多读 /ˈɡrisi/，也有人读 /ˈɡrizi/，两种都被接受，卡面取前者。"
+          "slowIpa": "/ˈɡri.si/",
+          "fastIpa": "/ˈɡrisi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: GREE-see. Start with a tight 'gr' cluster, hold the long 'ee,' then 'see' with a voiceless s. Some Americans say GREE-zee; either is fine, but pick one.",
+          "fastSpeechFeatures": [
+            "Regional variation: /ˈɡrisi/ is general; /ˈɡrizi/ is common in the South and lower Midwest.",
+            "In 'greasy spoon' the final 'ee' links smoothly into the s of 'spoon.'"
+          ],
+          "intonationAndChunking": "Alone: GREA-sy↘. In 'a greasy SPOON' the noun carries the main fall, as in a compound name.",
+          "keyDifference": "Keep 'gr' together with an American r; do not insert a vowel ('guh-ree-see')."
         },
-        "usageNotes": "本主题取食物义：greasy 说食物油大、吃起来腻（greasy fries / greasy pizza）。它在《形容猥琐》主题里还延伸到形容人油滑——中文网络说的『油腻中年』和 greasy guy 的画面高度重合：外形油、言行更油。注意它和 slimy 的分工：greasy 偏外形和油滑感，slimy 偏谄媚恶心。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "greasy",
+              "explanation": "Comparative 'greasier,' superlative 'greasiest.' Used before nouns ('greasy hash browns') and after 'be,' 'feel,' and 'look.' Spelling: 'grease' drops its e before -y. Noun 'grease' is uncountable. 'Greasy' focuses on visible fat and a slick feel; 'oily' is more neutral and is used for oils, fish, and skin."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a slice of pepperoni pizza being lifted from a paper plate, orange oil pooling in the curled pepperoni cups and soaking a translucent spot into the plate; casual pizzeria counter, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡrisi/"
       }
     },
     {
       "id": "11",
       "word": "spicy",
       "chinese": "辛辣的",
-      "ipa": "ˈspaɪsi",
+      "ipa": "/ˈspaɪsi/",
       "image": "vocab/food-texture/11.webp",
       "analysis": {
-        "sense": "Hot and pungent from chili peppers or strong spices, producing a burning sensation.",
-        "definition": "Having a hot, burning flavor from chili peppers or strong spices.",
-        "examples": [
-          "Careful — that sauce is really spicy.",
-          "I love spicy food, but this soup is too hot even for me."
-        ],
-        "forms": [
-          "spicier",
-          "spiciest"
-        ],
-        "wordFamily": [
-          {
-            "word": "spice",
-            "pos": "noun",
-            "chinese": "香辛料"
-          },
-          {
-            "word": "spice up",
-            "pos": "phrasal verb",
-            "chinese": "给……增添风味/趣味"
-          },
-          {
-            "word": "spiciness",
-            "pos": "noun",
-            "chinese": "辣度"
-          }
-        ],
-        "synonyms": [
-          "hot",
-          "fiery"
-        ],
-        "antonyms": [
-          "mild",
-          "bland"
-        ],
-        "confusables": [
-          "hot"
-        ],
-        "history": "spicy 是 spice 加 -y，16 世纪已见记载；spice 经古法语 espice 来自拉丁语 species『种类、外观』——中世纪时香料按『种类』论价进口，species 先专指『香料这一类货物』，再缩成 spice。spicy 的『辣』义是后来从『加了香辛料的』发展出来的。",
-        "mnemonic": "spice 是香料，spicy 就是『香料拉满』：舌头冒火之前，先闻到香料味。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Spicy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "点餐和评价食物的高频词，美国人问辣度就问 How spicy is it?；网络俚语里还有『劲爆、带劲』的引申义。"
-        },
+        "translation": "辣的；辛辣的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "『辣』义英美通用；美式餐饮里 hot 与 spicy 常混用，但菜单标辣度等级时多用 spicy 或直接标辣椒图标。",
+          "explanation": "Yes — 'spicy' is the standard American word for food with chili heat, and Americans also say 'hot'; 'spicy' avoids confusion with temperature.",
           "evidence": [
-            "美国菜单常用 mild / medium / hot 标辣度，spicy 是总称",
-            "英式英语同样用 spicy，无变体"
+            "Common American phrasing: 'Is it spicy?' 'Too spicy for me,' 'spicy chicken sandwich,' 'spicy tuna roll.'",
+            "Menus and salsa jars often grade heat as 'mild,' 'medium,' and 'hot,' while servers ask 'How spicy do you want it?'",
+            "'Spicy' can also mean full of spices without heat, such as cinnamon or clove, so 'warmly spiced' is used for that.",
+            "Shared with British English with the same meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "spicy",
+            "chinese": "辣的；辛辣的",
+            "ipa": "/ˈspaɪsi/",
+            "originalMeaning": "Having a hot, burning flavor from chili peppers or strong spices; also, more broadly, strongly flavored with spices. Informally, of stories or opinions, mildly scandalous.",
+            "synonyms": [
+              "hot",
+              "fiery",
+              "peppery"
+            ],
+            "antonyms": [
+              "mild",
+              "bland"
+            ],
+            "examples": [
+              "Be careful, the green curry is way spicier than it looks.",
+              "I ordered the wings medium because the hot ones are too spicy for me."
+            ],
+            "historicalEvolution": "From 'spice,' Old French 'espice,' from Latin 'species' (kind, goods, later spices). 'Spicy' is recorded from the 1500s; its common sense of chili heat grew in 20th-century America as Mexican and Asian food spread."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈspaɪ si",
-          "fastIpa": "ˈspaɪsi",
-          "notes": "重音在第一音节；aɪ 双元音要滑开；词尾 -cy 读 si，不要读成『斯派克西』。"
+          "slowIpa": "/ˈspaɪ.si/",
+          "fastIpa": "/ˈspaɪsi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SPY-see. The p after s is unaspirated, the vowel is the 'eye' diphthong, and the second s is voiceless.",
+          "fastSpeechFeatures": [
+            "Unaspirated p after s: it sounds close to 'sby-see.'",
+            "The final 'ee' is short and light."
+          ],
+          "intonationAndChunking": "Alone: SPI-cy↘. In 'too SPIcy for me' the fall lands on SPI; in 'a SPIcy chicken SANDwich' the main fall is on SAND.",
+          "keyDifference": "Do not add a vowel before s ('es-spicy'); start the word directly with 'sp.'"
         },
-        "usageNotes": "和 hot 的分工：hot 还能指温度烫口，spicy 只指辣味和辛香。说『这道菜辣』用 spicy 最稳；辣椒素带来的灼烧感不是味觉而是痛觉，可以顺带一提，但词条义项仍按辣味处理。 ⚠️ 海报 IPA 印作 ['sparsi]（aɪ 误写成 ar），已按标准美式 ˈspaɪsi 重标。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "spicy",
+              "explanation": "Comparative 'spicier,' superlative 'spiciest.' Used before nouns ('spicy noodles') and after 'be,' 'taste,' and 'make' ('Don't make it too spicy'). Spelling: 'spice' drops its e before -y. Noun: 'spiciness.' Americans also use 'heat' as a noun: 'This salsa has a lot of heat.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a busy noodle restaurant, a young man with flushed cheeks fans his open mouth with one hand and reaches for a glass of water, a bowl of red chili-oil noodles in front of him; medium close-up, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspaɪsi/"
       }
     },
     {
       "id": "12",
       "word": "sweet",
       "chinese": "甜的",
-      "ipa": "swit",
+      "ipa": "/swit/",
       "image": "vocab/food-texture/12.webp",
       "analysis": {
-        "sense": "The taste of sugar or honey — food or drink that tastes sugary-sweet.",
-        "definition": "Having the pleasant taste of sugar or honey; not bitter, sour, salty or spicy.",
-        "examples": [
-          "This mango is so sweet it almost tastes like candy.",
-          "Would you like your iced tea sweet or unsweetened?"
-        ],
-        "forms": [
-          "sweeter",
-          "sweetest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sweetness",
-            "pos": "noun",
-            "chinese": "甜味；甜美"
-          },
-          {
-            "word": "sweeten",
-            "pos": "verb",
-            "chinese": "使变甜；加糖"
-          },
-          {
-            "word": "sweetener",
-            "pos": "noun",
-            "chinese": "甜味剂；代糖"
-          }
-        ],
-        "synonyms": [
-          "sugary",
-          "honeyed"
-        ],
-        "antonyms": [
-          "bitter",
-          "sour"
-        ],
-        "confusables": [
-          "sweat"
-        ],
-        "history": "sweet 来自古英语 swete『令人愉悦的、甜的』，源自原始日耳曼语 *swotja-，再往上是印欧语根 *swad-『甜的、令人愉快的』，与梵语 svadus、希腊语 hedys（愉悦）同源；它一开始就不只指味觉，还兼指一切让人舒服的感觉。",
-        "mnemonic": "sweet 里的 ee 是两颗糖豆：舌尖先碰到长长的甜——读 swit，一口到底。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Sweet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "点餐、评价食物时最基础的五味词之一，口语和菜单上都天天见；夸人『贴心、可爱』也是这个词的引申用法。"
-        },
+        "translation": "甜的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美拼写、发音（去掉英式长音符号后）和用法完全一致，是两边共有的古老基础词。",
+          "explanation": "Yes — 'sweet' is the universal American word for the taste of sugar or honey, and the most frequent taste word on menus and packaging.",
           "evidence": [
-            "英美菜单都写 sweet tea / sweet potato，无地区变体",
-            "英式转写 /swiːt/ 的长音符号只是标法差异，美式标作 /swit/"
+            "Common phrases: 'too sweet,' 'sweet tea,' 'sweet potato,' 'sweet and spicy.'",
+            "'Sweet tea' (iced tea sweetened while hot) is a distinctly Southern American staple.",
+            "Shared with British English with the same meaning.",
+            "Very common figuratively: 'a sweet guy' (kind), 'That's sweet of you,' and older slang 'Sweet!' (great)."
           ]
         },
+        "terms": [
+          {
+            "term": "sweet",
+            "chinese": "甜的",
+            "ipa": "/swit/",
+            "originalMeaning": "Having the taste of sugar or honey; one of the basic tastes, opposite bitter and sour. Also used figuratively for things that are pleasant or kind.",
+            "synonyms": [
+              "sugary",
+              "sweetened",
+              "honeyed"
+            ],
+            "antonyms": [
+              "bitter",
+              "sour",
+              "savory"
+            ],
+            "examples": [
+              "This lemonade is way too sweet; did you put the whole bag of sugar in?",
+              "Roasting brings out the natural sweetness of carrots, so they taste sweet without any honey."
+            ],
+            "historicalEvolution": "Old English 'swete,' from a very old Indo-European root that also gave Latin 'suavis' (pleasant) and Greek 'hedys.' The figurative sense of pleasant or kind is also found in Old English."
+          },
+          {
+            "term": "sweet tooth",
+            "chinese": "爱吃甜食；嗜甜",
+            "ipa": "/ˈswit ˌtuθ/",
+            "originalMeaning": "A strong liking for sweet foods such as candy, desserts, and pastries; used in 'have a sweet tooth.'",
+            "synonyms": [
+              "love of sweets",
+              "sugar craving"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My dad has a huge sweet tooth; he keeps a candy jar on his desk.",
+              "If you have a sweet tooth, save room for the bakery's pecan pie."
+            ],
+            "historicalEvolution": "'Tooth' has meant taste or liking since the 1300s, as in 'a tooth for' something; 'sweet tooth' has been used in this sense since the late 1500s."
+          },
+          {
+            "term": "sweet and sour",
+            "chinese": "酸甜的；糖醋",
+            "ipa": "/ˌswit ən ˈsaʊɚ/",
+            "originalMeaning": "Combining sugar and acid in one flavor; in the US, especially the bright red sauce of American Chinese takeout, as in 'sweet and sour chicken.'",
+            "synonyms": [
+              "tangy-sweet",
+              "sweet-tart"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We always order sweet and sour pork with extra sauce from the takeout place.",
+              "The cocktail is a little sweet and sour, with lime and simple syrup."
+            ],
+            "historicalEvolution": "The phrase describing mixed flavors goes back centuries in English cooking, but 'sweet and sour' became a fixed dish name in the US through American Chinese restaurants in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "swit",
-          "fastIpa": "swit",
-          "notes": "单音节，长音 i 一滑到底；不要按英式转写的 ː 拖长，美式标音不写长音符号。"
+          "slowIpa": "/ˈswit/",
+          "fastIpa": "/swit/",
+          "carefulSpeakerGuide": "One syllable: SWEET. Round the lips for w right after s with no vowel between them, hold the long 'ee,' and end with a t.",
+          "fastSpeechFeatures": [
+            "Before a consonant the t is unreleased or glottalized: 'sweet tea' sounds like /swiʔ ˈti/.",
+            "Before a vowel the t flaps: 'sweet and sour' sounds like 'swee-dən-sour.'"
+          ],
+          "intonationAndChunking": "Alone: SWEET↘. In 'way too SWEET' the adjective takes the fall; in 'SWEET tooth' the stress falls on SWEET; in 'sweet and SOUR' the main fall is on SOUR.",
+          "keyDifference": "Make a real w with rounded lips after s (not 'sveet'), and keep the 'ee' long so it does not sound like 'swit.'"
         },
-        "usageNotes": "搭配：sweet tea（美式南方甜冰茶）、sweet tooth（爱吃甜食）、sweet and sour（糖醋味）。⚠️ 海报 IPA 印作 [switt]，末尾多了一个 t，已按标准美式 swit 收录。注意别和 sweat（汗，读 swɛt）混，拼写只差一个字母。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sweet",
+              "explanation": "Comparative 'sweeter,' superlative 'sweetest.' Used before nouns ('sweet corn') and after 'be,' 'taste,' and 'smell.' As a countable noun, 'sweets' means candy or desserts. Related verbs: 'sweeten,' and noun 'sweetener.' Adverb 'sweetly' is not used for taste."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a Southern front porch, a woman stirs a spoonful of sugar into a tall glass of iced tea while a pitcher and a plate of pecan pie sit on a small table beside her; medium shot, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/swit/"
       }
     },
     {
       "id": "13",
       "word": "sour",
       "chinese": "酸的",
-      "ipa": "ˈsaʊɚ",
+      "ipa": "/saʊɚ/",
       "image": "vocab/food-texture/13.webp",
       "analysis": {
-        "sense": "A sharp, acidic taste like lemon or vinegar; also, of food or milk, gone bad through fermentation.",
-        "definition": "Having a sharp, acidic taste like lemon juice or vinegar; also, of food or milk, having gone bad through fermentation.",
-        "examples": [
-          "These grapes are still sour — they are not ripe yet.",
-          "The milk smells sour, so I poured it down the sink."
-        ],
-        "forms": [
-          "sourer",
-          "sourest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sourness",
-            "pos": "noun",
-            "chinese": "酸味"
-          },
-          {
-            "word": "sour cream",
-            "pos": "noun",
-            "chinese": "酸奶油"
-          }
-        ],
-        "synonyms": [
-          "tart",
-          "acidic"
-        ],
-        "antonyms": [
-          "sweet"
-        ],
-        "confusables": [
-          "tart"
-        ],
-        "history": "sour 来自古英语 sur『尖酸的、发酵的』，源自原始日耳曼语 *sura-，印欧语根 *suro- 本义就兼含『酸的、咸的、苦的』；同根词还有立陶宛语 suras『咸的』和酸菜 sauerkraut 里的 sauer。后来它又引申出『脾气坏、脸色难看』，如 sour face。",
-        "mnemonic": "咬一口柠檬，嘴型先张大 aʊ 再收圆——sour 的双元音就是被酸到的表情。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Sour' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "五味基础词，口语里还常说食物『馊了』（gone sour）和态度『酸溜溜』；正式写作里描述味道多用 acidic 或 tart 细分。"
-        },
+        "translation": "酸的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用，无拼写差异；美式发音带卷舌 r，词尾读 ɚ。",
+          "explanation": "Yes — 'sour' is the standard American word for a sharp, acidic taste like lemon, vinegar, or sour candy; 'tart' is a common alternative for fruit.",
           "evidence": [
-            "美式读 ˈsaʊɚ，词尾 r 要卷舌",
-            "sour cream、sweet and sour 都是英美共用搭配"
+            "Common pairings: 'sour candy,' 'sour cream,' 'sourdough,' 'whiskey sour.'",
+            "Americans often say 'tart' for fruit ('tart cherries,' 'tart green apples'), which sounds more pleasant than 'sour.'",
+            "Sour candy is a large American candy category, sometimes coated in sour sugar.",
+            "Shared with British English; context separates the taste sense from 'spoiled' ('the milk went sour')."
           ]
         },
+        "terms": [
+          {
+            "term": "sour",
+            "chinese": "酸的",
+            "ipa": "/ˈsaʊɚ/",
+            "originalMeaning": "Having a sharp, acidic taste like lemon juice or vinegar; one of the basic tastes, which can be pleasant (sour candy, sourdough) or a sign of spoilage.",
+            "synonyms": [
+              "tart",
+              "acidic",
+              "tangy",
+              "sharp"
+            ],
+            "antonyms": [
+              "sweet",
+              "mild"
+            ],
+            "examples": [
+              "These gummy worms are so sour they make my eyes water.",
+              "Green mangoes are sour, so people often eat them with salt and chili."
+            ],
+            "historicalEvolution": "Old English 'sur' (sour, acidic), from a Germanic root found in German 'sauer' and Dutch 'zuur.' The sense of a sharp acidic taste has been central since the earliest records."
+          },
+          {
+            "term": "sour cream",
+            "chinese": "酸奶油",
+            "ipa": "/ˌsaʊɚ ˈkrim/",
+            "originalMeaning": "Thick cream soured with lactic-acid bacteria, used as a topping and ingredient; a staple of American food on baked potatoes, tacos, and dips.",
+            "synonyms": [
+              "crème fraîche"
+            ],
+            "antonyms": [
+              "sweet cream"
+            ],
+            "examples": [
+              "Do you want sour cream and chives on your baked potato?",
+              "The dip is just sour cream mixed with onion soup mix."
+            ],
+            "historicalEvolution": "Soured cream is an old food in Central and Eastern Europe; commercial 'sour cream' spread in the US in the 20th century, helped by immigrants and by Tex-Mex cooking."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsaʊ ɚ",
-          "fastIpa": "ˈsaʊɚ",
-          "notes": "aʊ 是双元音，从 a 滑到 ʊ；词尾 ɚ 是卷舌的弱读音节，美式发音不要吞掉 r。"
+          "slowIpa": "/ˈsaʊ.ɚ/",
+          "fastIpa": "/saʊɚ/",
+          "carefulSpeakerGuide": "One or two syllables, stress on the first: SOW-er, rhyming with 'power.' Glide from 'ah' to 'oo,' then end with a strong American r-colored vowel.",
+          "fastSpeechFeatures": [
+            "Often squeezed into one syllable: /saʊr/.",
+            "In 'sour cream' the r links straight into k: /ˌsaʊrˈkrim/."
+          ],
+          "intonationAndChunking": "Alone: SOUR↘. In 'sour CREAM' the main stress falls on CREAM; in 'so SOUR' the adjective takes the fall.",
+          "keyDifference": "Pronounce the final r ('SOW-er,' not 'sow-ah') and use the 'ow' of 'cow,' not the 'oh' of 'so.'"
         },
-        "usageNotes": "sour 有两副面孔：天然的酸（柠檬、酸奶）是中性偏褒义，牛奶 gone sour 则是变质发馊。⚠️ 海报 IPA 印作 ['saper]，字符严重失真，已按标准美式 ˈsaʊɚ 重标。与 tart 的区别：tart 是清爽明快的酸（多为褒义，常形容水果），sour 是酸的泛称，也可指食物变质发酸。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sour",
+              "explanation": "Comparative 'sourer,' superlative 'sourest,' though 'more sour' is common in speech. Used before nouns ('sour candy') and after 'be' and 'taste.' Noun: 'sourness.' As a noun, 'a sour' is a cocktail type ('a whiskey sour'). 'Tart' is the gentler word for pleasantly sour fruit."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a child bites into a lemon wedge at a kitchen table and scrunches up her whole face, eyes squeezed shut, while a parent laughs beside her; medium close-up, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/saʊɚ/"
       }
     },
     {
       "id": "14",
       "word": "bitter",
       "chinese": "苦的",
-      "ipa": "ˈbɪtɚ",
+      "ipa": "/ˈbɪɾɚ/",
       "image": "vocab/food-texture/14.webp",
       "analysis": {
-        "sense": "A sharp, unpleasant taste like black coffee or bitter melon.",
-        "definition": "Having a sharp, unpleasant taste like black coffee or dark chocolate without sugar; the opposite of sweet.",
-        "examples": [
-          "Black coffee tastes bitter without any sugar.",
-          "The medicine left a bitter taste in my mouth."
-        ],
-        "forms": [
-          "bitterer",
-          "bitterest"
-        ],
-        "wordFamily": [
-          {
-            "word": "bitterness",
-            "pos": "noun",
-            "chinese": "苦味；怨恨"
-          },
-          {
-            "word": "bitterly",
-            "pos": "adverb",
-            "chinese": "苦涩地；激烈地"
-          }
-        ],
-        "synonyms": [
-          "acrid"
-        ],
-        "antonyms": [
-          "sweet",
-          "honeyed"
-        ],
-        "confusables": [
-          "sour"
-        ],
-        "history": "bitter 来自古英语 biter『咬人的、刺痛的』，与 bite（咬）同源，源自原始日耳曼语 *bitras——苦味像被什么东西『咬』了一下舌头，这个通感就是它的词源本义。后来它引申出『痛苦的、充满怨恨的』，如 a bitter divorce。",
-        "mnemonic": "苦味像被 bite（咬）了一口舌头：bitter 和 bite 本是一家人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Bitter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "五味基础词，口语和书面都常用；形容经历和情绪时带明显的负面色彩。"
-        },
+        "translation": "苦的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用、无差异；美式口语里中间的 t 常弱化成闪音，听起来接近 ˈbɪdər，但标音仍写 t。",
+          "explanation": "Yes — 'bitter' is the standard American word for the sharp taste of black coffee, dark chocolate, kale, IPA beer, or grapefruit pith.",
           "evidence": [
-            "英美都说 bitter coffee / a bitter taste",
-            "美式连读中 t 的闪音化是发音现象，不是拼写差异"
+            "Common pairings: 'bitter coffee,' 'bitter greens,' 'bitter chocolate,' 'a bitter aftertaste.'",
+            "Craft-beer culture in the US talks about bitterness constantly, especially in IPAs.",
+            "Shared with British English, where 'bitter' is also a type of beer.",
+            "Very common figuratively: 'bitter about losing,' 'bitter cold.'"
           ]
         },
+        "terms": [
+          {
+            "term": "bitter",
+            "chinese": "苦的",
+            "ipa": "/ˈbɪtɚ/",
+            "originalMeaning": "Having a sharp, often harsh taste, like black coffee or unsweetened chocolate; one of the basic tastes, opposite sweet. It can be pleasant in small amounts.",
+            "synonyms": [
+              "acrid",
+              "sharp",
+              "harsh"
+            ],
+            "antonyms": [
+              "sweet",
+              "mellow",
+              "mild"
+            ],
+            "examples": [
+              "Kale can taste bitter, so I massage it with lemon and olive oil first.",
+              "I drink my coffee black, even though most people find it too bitter."
+            ],
+            "historicalEvolution": "Old English 'biter,' from a Germanic root related to 'bite'; a bitter taste was one that bites. Figurative uses for pain and resentment are also found in Old English."
+          },
+          {
+            "term": "bittersweet",
+            "chinese": "苦乐参半的；苦甜的",
+            "ipa": "/ˈbɪtɚˌswit/",
+            "originalMeaning": "Tasting both bitter and sweet, as in dark baking chocolate; figuratively, happy and sad at the same time, such as a graduation or farewell.",
+            "synonyms": [
+              "semisweet",
+              "mixed",
+              "poignant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use bittersweet chocolate for the brownies, not milk chocolate.",
+              "Moving away from my hometown was bittersweet."
+            ],
+            "historicalEvolution": "A compound of 'bitter' and 'sweet' found in English since the 1300s, echoing the ancient Greek poet Sappho's word for love, 'glykypikros.' The American label 'bittersweet chocolate' dates from the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɪ tɚ",
-          "fastIpa": "ˈbɪtɚ",
-          "notes": "重音在第一音节；ɪ 是短促的『衣』音，不要读成长音 i；词尾 ɚ 卷舌弱读。"
+          "slowIpa": "/ˈbɪ.tɚ/",
+          "fastIpa": "/ˈbɪɾɚ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: BIT-ter. Use the short lax 'i' of 'sit,' and end with an unstressed r-colored vowel as in 'butter.'",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps to a quick d-like tap: it sounds close to 'bidder.'",
+            "In 'bittersweet' the flap stays and the stress is strongest on BIT, with secondary stress on sweet."
+          ],
+          "intonationAndChunking": "Alone: BIT-ter↘. In 'too BITter' the adjective takes the fall; in 'BITtersweet' the main stress is on BIT.",
+          "keyDifference": "Flap the t and use an American r ending: 'BID-er,' not 'bee-ter' and not 'bi-tuh.'"
         },
-        "usageNotes": "最常被混的是 bitter 与 sour：bitter 是咖啡、药片式的苦，sour 是柠檬、醋式的酸，中文『酸苦』在英语里必须拆开说。搭配：bitter taste、bitter melon（苦瓜）。 海报 IPA 把词尾弱读音节写作 a（['bɪtar]），已按美式 ˈbɪtɚ 收录。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "bitter",
+              "explanation": "Comparative 'more bitter' is most common in American English; 'bitterer' exists but is rare. Used before nouns ('bitter melon') and after 'be' and 'taste.' Noun: 'bitterness.' Adverb 'bitterly' is used for emotions and cold ('bitterly disappointed,' 'bitterly cold'), not for taste."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a coffee shop takes his first sip of a black espresso and grimaces, while his friend across the table laughs and slides a sugar dispenser toward him; medium shot, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɪɾɚ/"
       }
     },
     {
       "id": "15",
       "word": "salty",
       "chinese": "咸的",
-      "ipa": "ˈsɔlti",
+      "ipa": "/ˈsɔɫti/",
       "image": "vocab/food-texture/15.webp",
       "analysis": {
-        "sense": "Tasting of salt.",
-        "definition": "Tasting of salt or containing a lot of salt.",
-        "examples": [
-          "The fries are way too salty — I need a glass of water.",
-          "She likes her popcorn salty with extra butter."
-        ],
-        "forms": [
-          "saltier",
-          "saltiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "salt",
-            "pos": "noun",
-            "chinese": "盐"
-          },
-          {
-            "word": "saltiness",
-            "pos": "noun",
-            "chinese": "咸味"
-          },
-          {
-            "word": "salted",
-            "pos": "adjective",
-            "chinese": "加盐的；盐腌的"
-          }
-        ],
-        "synonyms": [
-          "briny"
-        ],
-        "antonyms": [
-          "bland",
-          "unsalted"
-        ],
-        "confusables": [
-          "savory"
-        ],
-        "history": "salty 就是 salt 加形容词后缀 -y：salt 来自古英语 sealt，源自原始日耳曼语 *saltom，与拉丁语 sal 同源（salary『薪水』、salad『沙拉』都和盐有关：古罗马士兵有买盐的津贴，沙拉本义是『加了盐的菜』）。salty 的字面义在 15 世纪中叶已见记载。",
-        "mnemonic": "salt 加个 y 尾巴：往菜里撒把盐，咸味立刻『立起来』——salty。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Salty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐桌上的日常词；但要注意它还有一个美式俚语义『输了不服气、气鼓鼓的』，说食物时靠语境区分。"
-        },
+        "translation": "咸的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "字面的『咸』义英美完全通用；它的俚语义『不服气』源自美国（1930 年代见于美国黑人报刊），但本主题只取食物义。",
+          "explanation": "Yes — 'salty' is the standard American word for food that tastes of salt, often as a complaint ('too salty'); it is also current slang for being bitter or annoyed.",
           "evidence": [
-            "英美都说 too salty 形容菜太咸",
-            "俚语义 He's salty 是美式用法，不属本卡义项"
+            "Common phrasing: 'too salty,' 'salty snacks,' 'salty pretzels,' 'sweet and salty.'",
+            "'Sweet and salty' (salted caramel, kettle corn, chocolate-covered pretzels) is a popular American flavor category.",
+            "Slang 'salty' meaning resentful or irritated ('He's still salty about losing') is widely used by younger Americans and online.",
+            "Shared with British English for the taste sense."
           ]
         },
+        "terms": [
+          {
+            "term": "salty",
+            "chinese": "咸的",
+            "ipa": "/ˈsɔlti/",
+            "originalMeaning": "Tasting of salt or containing a lot of it; one of the basic tastes. In current informal American slang, also annoyed or resentful over something minor.",
+            "synonyms": [
+              "salted",
+              "briny"
+            ],
+            "antonyms": [
+              "unsalted",
+              "sweet",
+              "bland"
+            ],
+            "examples": [
+              "The soup is way too salty; I think I added the salt twice.",
+              "Movie theater popcorn is so salty that I always end up buying a huge soda."
+            ],
+            "historicalEvolution": "From 'salt' (Old English 'sealt') plus '-y'; 'salty' is recorded from the 1400s. The slang sense of 'angry, resentful' is older American usage, revived and spread widely online in the 2010s."
+          },
+          {
+            "term": "sweet and salty",
+            "chinese": "咸甜的",
+            "ipa": "/ˌswit ən ˈsɔlti/",
+            "originalMeaning": "Combining sugar and salt in one snack or dish, such as salted caramel, kettle corn, or chocolate-covered pretzels; a common American flavor description.",
+            "synonyms": [
+              "salty-sweet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Kettle corn is the perfect sweet and salty snack.",
+              "I love sweet and salty desserts, like brownies with sea salt on top."
+            ],
+            "historicalEvolution": "A descriptive pairing that became a marketing category in the US in the 2000s with the popularity of salted caramel and trail mixes."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɔl ti",
-          "fastIpa": "ˈsɔlti",
-          "notes": "重音在第一音节；ɔ 是开口的『奥』音，美式里后面紧跟 l，不要读成英式带长音的 sɔːlti。"
+          "slowIpa": "/ˈsɔl.ti/",
+          "fastIpa": "/ˈsɔɫti/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SAWL-tee. The vowel is 'aw' (many Americans say 'ah'), then a dark l, a real t, and 'ee.'",
+          "fastSpeechFeatures": [
+            "The l before t is dark: /ˈsɔɫti/.",
+            "The t after l is not flapped; it stays a clear t."
+          ],
+          "intonationAndChunking": "Alone: SAL-ty↘. In 'way too SALty' the fall lands on SAL; in 'sweet and SALty' the main fall is on SAL.",
+          "keyDifference": "Pronounce the l before t ('SAWL-tee'); dropping it makes it sound like 'sotty.'"
         },
-        "usageNotes": "海报转写 /ˈsɔːlti/ 带英式长音符号，本卡规范为美式 ˈsɔlti。区分 salty（咸，味觉）和 savory（咸香/不甜，风味类别）：甜点之外的菜都可以叫 savory，但只有盐多的才叫 salty。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "salty",
+              "explanation": "Comparative 'saltier,' superlative 'saltiest.' Used before nouns ('salty chips') and after 'be' and 'taste.' Related: 'salted' (with salt added on purpose: 'salted butter') versus 'salty' (tasting of salt). Noun: 'saltiness.' In the slang sense it is predicative: 'Don't be salty.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a warm soft pretzel on a parchment-lined tray at a ballpark concession stand, coarse white salt crystals scattered over its glossy brown crust, a hand tearing off a piece; bright natural daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɔɫti/"
       }
     },
     {
       "id": "16",
       "word": "savory",
       "chinese": "咸香的",
-      "ipa": "ˈseɪvɚi",
+      "ipa": "/ˈseɪvri/",
       "image": "vocab/food-texture/16.webp",
       "analysis": {
-        "sense": "Salty or spicy rather than sweet, with a rich, mouth-watering taste — the flavor of roasted meat, cheese, and well-seasoned dishes.",
-        "definition": "Having a pleasantly salty, rich, umami-like taste instead of sweetness; used for main dishes, snacks, and baked goods that are seasoned rather than sugary.",
-        "examples": [
-          "I prefer savory snacks like cheese and nuts over sweet ones.",
-          "The savory sauce made the whole dish come alive."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "savor",
-            "pos": "verb",
-            "chinese": "细细品味"
-          },
-          {
-            "word": "savor",
-            "pos": "noun",
-            "chinese": "滋味；风味"
-          }
-        ],
-        "synonyms": [
-          "flavorful",
-          "umami-rich",
-          "piquant"
-        ],
-        "antonyms": [
-          "sweet",
-          "sugary",
-          "bland"
-        ],
-        "confusables": [
-          "savvy"
-        ],
-        "history": "源自拉丁语 sapor（味道、滋味），经古法语进入英语；sapor 本是『能尝出来的味道』，savory 后来专门定型为与甜相对的咸鲜香。",
-        "mnemonic": "savory 和 savor（细品）同根：值得慢慢细品的咸鲜味，就是 savory。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Savory' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；点餐时 savory 是与 sweet 对举的类别词（savory crepes 咸味可丽饼、savory pies）。"
-        },
+        "translation": "咸香的；鲜咸可口的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "本词用美式拼写 savory 收录；英式拼 savoury（多一个 u），词义读音相同。",
+          "explanation": "Yes — 'savory,' spelled without a u, is the American form, and Americans use it constantly to mean 'salty or rich, not sweet,' as in 'savory breakfast' or 'savory pie.'",
           "evidence": [
-            "美国菜单一律写 savory（如 savory pie）",
-            "英式写作 savoury，美式写作 savory"
+            "American spelling is 'savory'; 'savoury' is British.",
+            "Common contrast: 'sweet or savory?' for crepes, waffles, and snacks.",
+            "It is close to 'umami' and covers meaty, cheesy, salty, and herby flavors.",
+            "In British English 'a savoury' can also be a noun for a small salty snack or dish, which is rare in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "savory",
+            "chinese": "咸香的；鲜咸可口的",
+            "ipa": "/ˈseɪvəri/",
+            "originalMeaning": "Salty, meaty, cheesy, or herby rather than sweet; describes rich, seasoned flavors and the dishes that have them.",
+            "synonyms": [
+              "salty",
+              "umami",
+              "meaty",
+              "hearty"
+            ],
+            "antonyms": [
+              "sweet",
+              "sugary"
+            ],
+            "examples": [
+              "I'm not a pancake person; I prefer a savory breakfast like eggs and sausage.",
+              "The bakery sells savory scones with cheddar and chives."
+            ],
+            "historicalEvolution": "From Old French 'savoure' (tasty), from Latin 'sapor' (taste, flavor), related to 'sapere' (to taste, be wise). It entered English around 1200 meaning pleasant-tasting; the sense 'salty rather than sweet' became the main one in the 20th century."
+          },
+          {
+            "term": "sweet or savory",
+            "chinese": "甜口还是咸口",
+            "ipa": "/ˈswit ɔr ˈseɪvəri/",
+            "originalMeaning": "A common choice offered for dishes that can go either way, like crepes, waffles, and pies; asking which kind of flavor someone wants.",
+            "synonyms": [
+              "sweet or salty"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The crepe stand asks if you want sweet or savory before you order.",
+              "Are you more of a sweet or savory person when it comes to snacks?"
+            ],
+            "historicalEvolution": "A fixed contrast that became common in American food talk in the late 20th century as brunch menus and dessert-style dishes offered both versions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈseɪ vɚ i",
-          "fastIpa": "ˈseɪvɚi",
-          "notes": "重音在第一音节；中间 v 别丢，词尾弱读 ɚi。海报 IPA 印作 ['seɪven]，尾部字符失真，已重标。"
+          "slowIpa": "/ˈseɪ.və.ri/",
+          "fastIpa": "/ˈseɪvri/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: SAY-vuh-ree. Use the 'ay' of 'say,' a voiced v with teeth on the lower lip, a weak middle schwa, then 'ree' with an American r.",
+          "fastSpeechFeatures": [
+            "The middle vowel often drops, making it two syllables: 'SAVE-ree.'",
+            "The v stays voiced and must not become w or b."
+          ],
+          "intonationAndChunking": "Alone: SA-vo-ry↘. In 'sweet or SAvory?' the voice rises on SA for a choice question, or falls on it if it's the last option in a list.",
+          "keyDifference": "Make a real v (teeth on the lower lip) and stress the first syllable: 'SAY-vree,' not 'sa-WO-ry.'"
         },
-        "usageNotes": "savory ≠ salty：salty 只说盐多，savory 说整体咸香醇厚、好吃。甜点之外的菜大多可称 savory，但只有盐重的才称 salty。注意别和 savvy（精明的、懂行的）混，读音相近但意思完全不同。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "savory",
+              "explanation": "Compared with 'more' and 'most.' Used before nouns ('savory dishes') and after 'be' and 'taste.' Related: verb 'savor' (American spelling; to enjoy slowly: 'savor every bite') and noun 'savor.' 'Savory' is also the name of an herb. As a plural noun, 'savories' (small salty snacks) is rare in the US."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: overhead view of a brunch table with a savory spread of a cheese omelet, sausage links, roasted potatoes, and herb biscuits, a hand reaching in with a fork; bright natural morning light, cafe setting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈseɪvri/"
       }
     },
     {
       "id": "17",
       "word": "tangy",
       "chinese": "酸香浓烈的",
-      "ipa": "ˈtæŋi",
+      "ipa": "/ˈtæŋi/",
       "image": "vocab/food-texture/17.webp",
       "analysis": {
-        "sense": "Having a sharp, pleasantly sour or citrusy bite — a lively flavor that wakes up your taste buds.",
-        "definition": "Sharply and pleasantly sour, citrusy, or zesty in taste; a bright, mouth-watering tang, like pickles, citrus, or fermented foods.",
-        "examples": [
-          "The barbecue sauce is sweet with a tangy finish.",
-          "I love the tangy taste of Greek yogurt."
-        ],
-        "forms": [
-          "tangier",
-          "tangiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "tang",
-            "pos": "noun",
-            "chinese": "浓烈的气味；酸香的刺激感"
-          }
-        ],
-        "synonyms": [
-          "zesty",
-          "sharp",
-          "citrusy"
-        ],
-        "antonyms": [
-          "bland",
-          "mild",
-          "flat"
-        ],
-        "confusables": [
-          "tingly"
-        ],
-        "history": "来自 tang（强烈的味道或气味，可能源自古诺斯语 tangi，尖点），本指舌尖上那股尖锐的刺激；tangy 就是『带一股鲜明酸香冲劲』的味道。",
-        "mnemonic": "tangy 里有 tang（尖锐的刺激味）：像咬一口腌黄瓜，酸香直冲舌尖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Tangy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语与美食评论高频；形容酸奶、泡菜、柑橘、烧烤酱那种酸而带劲的味道最贴切。"
-        },
+        "translation": "酸爽的；带酸味的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国烧烤酱的经典描述 sweet and tangy 用的就是此义。",
+          "explanation": "Yes — 'tangy' is a common American word for a pleasantly sharp, slightly sour flavor, used for barbecue sauce, yogurt, citrus, pickles, and goat cheese.",
           "evidence": [
-            "美国烧烤酱常用 sweet and tangy 描述",
-            "英美菜单都用 tangy dressing"
+            "Common pairings: 'tangy barbecue sauce,' 'tangy Greek yogurt,' 'tangy lemon bars,' 'tangy coleslaw.'",
+            "It is positive, whereas 'sour' can be neutral or negative.",
+            "Frequent on American packaging and menus as an appealing flavor word.",
+            "Shared with British English with the same meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "tangy",
+            "chinese": "酸爽的；带酸味的",
+            "ipa": "/ˈtæŋi/",
+            "originalMeaning": "Having a sharp, pleasantly sour or slightly acidic flavor that is bright and refreshing; usually a compliment.",
+            "synonyms": [
+              "tart",
+              "zesty",
+              "zingy",
+              "sharp"
+            ],
+            "antonyms": [
+              "mild",
+              "bland",
+              "sweet"
+            ],
+            "examples": [
+              "Carolina barbecue sauce is thin and tangy because it's mostly vinegar.",
+              "I like adding a spoonful of tangy Greek yogurt to my tacos instead of sour cream."
+            ],
+            "historicalEvolution": "From 'tang' (a sharp taste), which came from Old Norse 'tangi' (a point, spike), the idea being a flavor with a sharp point. 'Tang' in the taste sense is from the 1500s; 'tangy' appeared in the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtæ ŋi",
-          "fastIpa": "ˈtæŋi",
-          "notes": "重音在第一音节；æ 是大口『哎』音，ŋ 是鼻音收尾，不要读成 n 加 g。海报 IPA 印作 ['tesni]，多处失真，已重标。"
+          "slowIpa": "/ˈtæŋ.i/",
+          "fastIpa": "/ˈtæŋi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: TANG-ee. Use the 'cat' vowel (raised toward 'tayng' in many American accents before ng), then the 'ng' sound with no g released, and a short 'ee.'",
+          "fastSpeechFeatures": [
+            "There is no hard g: 'ng' is one nasal sound /ŋ/, and the vowel 'ee' follows straight after.",
+            "The vowel before ng is often raised: 'tangy' can sound close to 'tayng-ee.'"
+          ],
+          "intonationAndChunking": "Alone: TAN-gy↘. In 'TANgy BARbecue sauce' the beats fall on TAN and BAR.",
+          "keyDifference": "Do not say 'tan-jee' or 'tang-gee'; it is TANG-ee with only the nasal 'ng.'"
         },
-        "usageNotes": "⚠️ 海报 gloss『味道浓烈的』太宽：tangy 的核心是带酸味的浓烈（柠檬、醋、发酵味），不辣不咸的浓重不算 tangy，本卡 gloss 订正为『酸香浓烈的』。注意别和 tingly 混：tingly 是刺麻的口感刺激，tangy 是酸香的味道刺激。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "tangy",
+              "explanation": "Comparative 'tangier,' superlative 'tangiest.' Used before nouns ('tangy dressing') and after 'be' and 'taste.' Related noun 'tang' (countable or uncountable: 'a nice tang of lime'). Noun: 'tanginess.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a backyard barbecue, a man brushes thin, glossy reddish barbecue sauce onto pulled pork sandwiches on a picnic table, a bowl of coleslaw and pickles beside them; medium close-up, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtæŋi/"
       }
     },
     {
       "id": "18",
       "word": "zesty",
       "chinese": "风味浓郁的",
-      "ipa": "ˈzɛsti",
+      "ipa": "/ˈzɛsti/",
       "image": "vocab/food-texture/18.webp",
       "analysis": {
-        "sense": "Having a strong, fresh, exciting flavor — sharp and lively, like citrus peel, herbs, or a well-spiced sauce.",
-        "definition": "Full of strong, lively flavor; pleasantly sharp and fresh-tasting, the way lemon zest, spices, or salsa wake a dish up.",
-        "examples": [
-          "The salad dressing is zesty with lemon and garlic.",
-          "Try the zesty salsa — it has a real kick."
-        ],
-        "forms": [
-          "zestier",
-          "zestiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "zest",
-            "pos": "noun",
-            "chinese": "柑橘皮屑；热情"
-          },
-          {
-            "word": "zestful",
-            "pos": "adjective",
-            "chinese": "兴致勃勃的"
-          }
-        ],
-        "synonyms": [
-          "tangy",
-          "flavorful",
-          "piquant"
-        ],
-        "antonyms": [
-          "bland",
-          "dull",
-          "flat"
-        ],
-        "confusables": [
-          "tangy"
-        ],
-        "history": "zest 本指柠檬、橙子的外皮（来自法语 zeste，柑橘皮），厨师削皮屑入菜增香；zesty 由此引申为『味道浓烈鲜活』，再扩展到形容人精力充沛。",
-        "mnemonic": "zesty 来自 zest（柑橘皮屑）：撒一把柠檬皮屑，整道菜立刻鲜活浓烈起来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Zesty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语与食品广告高频，语气活泼；形容酱汁、沙拉、腌料的浓烈鲜香最常用。"
-        },
+        "translation": "味道清新浓烈的；开胃的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国快餐菜单常用 zesty 描述酱料，英国同样使用，无拼写差异。",
+          "explanation": "Yes — Americans use 'zesty' for bright, lively flavors from citrus, herbs, or spice, and it is a favorite word on US salad dressing and snack labels.",
           "evidence": [
-            "美国快餐菜单常用 zesty 描述酱料",
-            "英式英语同样用 zesty，无变体"
+            "Common pairings: 'zesty Italian dressing,' 'zesty lemon chicken,' 'zesty salsa.'",
+            "More of a marketing and menu word than an everyday conversational one; people more often say 'It's got a kick' or 'really fresh.'",
+            "Linked to 'zest,' the grated outer peel of citrus used in recipes.",
+            "Shared with British English, where 'zingy' is also common."
           ]
         },
+        "terms": [
+          {
+            "term": "zesty",
+            "chinese": "味道清新浓烈的；开胃的",
+            "ipa": "/ˈzɛsti/",
+            "originalMeaning": "Having a strong, fresh, lively flavor, especially from citrus peel, herbs, or mild spice; also used figuratively for energetic and enthusiastic.",
+            "synonyms": [
+              "tangy",
+              "lively",
+              "zingy",
+              "bright"
+            ],
+            "antonyms": [
+              "bland",
+              "mild",
+              "dull"
+            ],
+            "examples": [
+              "Marinate the shrimp in lime juice, garlic, and cilantro for a zesty kick.",
+              "That bottle of zesty Italian dressing has been in our fridge for months."
+            ],
+            "historicalEvolution": "From 'zest,' French 'zeste,' originally the membrane inside a walnut or the peel of citrus used for flavor. 'Zest' came to mean keen enjoyment in the 1700s; 'zesty' is recorded from the 1930s in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈzɛs ti",
-          "fastIpa": "ˈzɛsti",
-          "notes": "重音在第一音节；ɛ 是短『哎』音。海报把 ɛ 写成 e，已按标准美式 ˈzɛsti 收录。"
+          "slowIpa": "/ˈzɛs.ti/",
+          "fastIpa": "/ˈzɛsti/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: ZES-tee. Start with a buzzing, voiced z, use the short 'e' of 'yes,' then 'tee' with an unaspirated t after s.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated, so it sounds close to 'zes-dee.'",
+            "The initial z is fully voiced, unlike the s in the middle."
+          ],
+          "intonationAndChunking": "Alone: ZES-ty↘. In 'ZESty ITalian DRESSing' the main fall is on DRESS.",
+          "keyDifference": "Start with a voiced z, not 'j' or 's': 'ZES-tee,' not 'JES-tee' or 'SES-tee.'"
         },
-        "usageNotes": "zesty 与 tangy 互为近义：zesty 强调鲜活、辛香、带劲，tangy 强调酸味的扎口感；柠檬蒜香酱两者都可用。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "zesty",
+              "explanation": "Comparative 'zestier,' superlative 'zestiest.' Used before nouns ('zesty marinade') and after 'be' and 'taste.' Related: noun 'zest' (uncountable for enthusiasm, 'a zest for life'; countable or uncountable for peel, 'lemon zest'), verb 'zest' ('zest the orange'), noun 'zester' (the tool)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a cook grating bright yellow lemon peel with a fine grater over a bowl of grilled shrimp and chopped cilantro, tiny flecks of zest falling; kitchen counter, bright natural daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈzɛsti/"
       }
     },
     {
       "id": "19",
       "word": "mild",
       "chinese": "温和的；清淡的",
-      "ipa": "maɪld",
+      "ipa": "/maɪɫd/",
       "image": "vocab/food-texture/19.webp",
       "analysis": {
-        "sense": "Gentle in flavor — not hot, strong, or sharp; light and smooth-tasting.",
-        "definition": "Gentle and not strong in flavor; not spicy, bitter or harsh, especially of sauces, cheese and curries.",
-        "examples": [
-          "The salsa comes in mild, medium and hot.",
-          "This cheese is mild, so even the kids like it."
-        ],
-        "forms": [
-          "milder",
-          "mildest"
-        ],
-        "wordFamily": [
-          {
-            "word": "mildly",
-            "pos": "adverb",
-            "chinese": "温和地；轻微地"
-          },
-          {
-            "word": "mildness",
-            "pos": "noun",
-            "chinese": "温和；清淡"
-          }
-        ],
-        "synonyms": [
-          "gentle",
-          "light"
-        ],
-        "antonyms": [
-          "spicy",
-          "hot",
-          "strong"
-        ],
-        "confusables": [
-          "bland"
-        ],
-        "history": "mild 来自古英语 milde『温和的、仁慈的』，源自原始日耳曼语 *meldijaz，本义形容人的性情和天气——『温和不极端』，后来才扩展到味道：不辣、不冲、刺激性低。它的同源词遍布日耳曼语族，如德语 mild。",
-        "mnemonic": "mild 里有个温柔的 i：像微风（mild weather）一样，味道也轻轻的、不冲人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Mild' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "菜单辣度分级（mild / medium / hot）里的标准词，日常和正式场合都自然；形容天气、性格时同样通用。"
-        },
+        "translation": "不辣的；温和的；清淡的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美国菜单的辣度三级 mild-medium-hot 是全美连锁餐饮的固定标法，英国咖喱店也同样用 mild。",
+          "explanation": "Yes — 'mild' is the standard American word for food that is not spicy or strong, and the lowest heat level on salsa jars, wing menus, and curry orders.",
           "evidence": [
-            "美国 Taco Bell 等连锁的酱料分级就是 mild 起步",
-            "无拼写或发音上的英美差异"
+            "Common pairings: 'mild salsa,' 'mild cheddar,' 'a mild curry,' 'mild Italian sausage.'",
+            "US heat scales are usually 'mild, medium, hot,' sometimes with 'extra hot.'",
+            "It is neutral: 'mild' means gentle, while 'bland' is a complaint about too little flavor.",
+            "Shared with British English, where 'mild' is also a type of beer."
           ]
         },
+        "terms": [
+          {
+            "term": "mild",
+            "chinese": "不辣的；温和的；清淡的",
+            "ipa": "/maɪld/",
+            "originalMeaning": "Gentle in flavor: not spicy, sharp, or strong. Used for chili heat, cheese, and seasoning; neutral rather than negative.",
+            "synonyms": [
+              "gentle",
+              "subtle",
+              "delicate"
+            ],
+            "antonyms": [
+              "spicy",
+              "hot",
+              "strong",
+              "sharp"
+            ],
+            "examples": [
+              "Can I get the chicken curry mild? I can't handle much heat.",
+              "Kids usually like mild cheddar better than the sharp kind."
+            ],
+            "historicalEvolution": "Old English 'milde' (gentle, merciful), from a Germanic root shared with German 'mild.' It described people and weather long before food; its use for gentle flavors is recorded from the 1600s."
+          },
+          {
+            "term": "mild, medium, or hot",
+            "chinese": "微辣、中辣还是特辣",
+            "ipa": "/ˈmaɪld | ˈmidiəm | ɔr ˈhɑt/",
+            "originalMeaning": "The standard three-level American heat scale on salsa, wings, curry, and chili; servers ask which one you want.",
+            "synonyms": [
+              "spice level",
+              "heat level"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you want your wings mild, medium, or hot?",
+              "The salsa comes in mild, medium, or hot, and the hot one is no joke."
+            ],
+            "historicalEvolution": "A labeling convention that spread with jarred salsa and chicken-wing restaurants in the US from the 1970s and 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "maɪld",
-          "fastIpa": "maɪld",
-          "notes": "单音节；aɪ 双元音后紧跟 ld 两个辅音，尾音 d 要轻收，不要加元音读成『麦尔德』。"
+          "slowIpa": "/ˈmaɪld/",
+          "fastIpa": "/maɪɫd/",
+          "carefulSpeakerGuide": "One syllable: MILD. Use the 'eye' diphthong, then a dark l and a voiced d. It rhymes with 'child' and 'wild.'",
+          "fastSpeechFeatures": [
+            "The l is dark before d: /maɪɫd/, often making the diphthong sound longer.",
+            "Before a consonant the final d is often unreleased: 'mild cheddar' sounds like /maɪɫd̚ ˈtʃɛdɚ/."
+          ],
+          "intonationAndChunking": "Alone: MILD↘. In 'MILD, MEdium, or HOT?' the voice rises on MILD and MEdium and falls on HOT, the pattern of a closed list.",
+          "keyDifference": "Keep both the l and the d: 'MY-ld,' not 'my' or 'mile.'"
         },
-        "usageNotes": "mild 与 bland 的分工：mild 是中性的『温和清淡』，可以是夸奖；bland 是『淡而无味』，多为批评。本帖 gloss 作『温和的』，取其不辣、不刺激义；菜单辣度语境里 mild 就是最低的一档（微辣/不辣）。《形容疼痛》主题另有 mild 的疼痛分级义（轻微的疼痛），与本条的味道义不同，两条不要互相替换。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "mild",
+              "explanation": "Comparative 'milder,' superlative 'mildest.' Used before nouns ('mild salsa') and after 'be,' 'taste,' and in orders ('I'll get it mild'). Adverb 'mildly' means slightly ('mildly spicy'). Noun: 'mildness.' Also used for weather, illness, and people ('a mild winter,' 'a mild case')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a casual wing restaurant, a server holds a notepad while a customer points at a small dish of pale orange wing sauce, three sauce dishes of increasing redness lined up on the table; medium shot, warm indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪɫd/"
       }
     },
     {
       "id": "20",
       "word": "rich",
       "chinese": "浓郁的",
-      "ipa": "rɪtʃ",
+      "ipa": "/rɪtʃ/",
       "image": "vocab/food-texture/20.webp",
       "analysis": {
-        "sense": "Having a strong, deep, satisfying flavor and texture — food with plenty of fat, cream, or seasoning that feels indulgent.",
-        "definition": "Strong and full in flavor, often creamy or fatty in a satisfying way; used for sauces, desserts, coffee, and cheese that taste deep and indulgent.",
-        "examples": [
-          "The chocolate cake is rich and moist.",
-          "This sauce is too rich for me — a little goes a long way."
-        ],
-        "forms": [
-          "richer",
-          "richest"
-        ],
-        "wordFamily": [
-          {
-            "word": "richness",
-            "pos": "noun",
-            "chinese": "浓郁；丰富"
-          },
-          {
-            "word": "richly",
-            "pos": "adverb",
-            "chinese": "浓郁地；充分地"
-          }
-        ],
-        "synonyms": [
-          "flavorful",
-          "creamy",
-          "full-bodied"
-        ],
-        "antonyms": [
-          "bland",
-          "watery",
-          "light"
-        ],
-        "confusables": [
-          "thick"
-        ],
-        "history": "源自古英语 rice（强大的、有权势的），与德语 reich 同源；本义是『有权有势』，后引申为『丰盛、充足』，再到食物的味道浓厚、油脂丰润。",
-        "mnemonic": "rich 本是『有钱』：味道像富人一样『料足、丰厚』，就是浓郁。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Rich' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；夸酱汁、甜点、咖啡、奶酪时高频。注意它带『容易腻』的潜台词，too rich 就是有点腻了。"
-        },
+        "translation": "浓郁的；醇厚的；油腻厚重的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国菜单上 rich chocolate / rich sauce 是最常见的搭配之一。",
+          "explanation": "Yes — Americans call food 'rich' when it is full of fat, cream, butter, or deep flavor, which can be praise ('rich chocolate cake') or a warning ('too rich for me').",
           "evidence": [
-            "美国菜单常用 rich chocolate / rich sauce",
-            "英美用法一致，无变体"
+            "Common pairings: 'rich and creamy,' 'a rich sauce,' 'rich chocolate,' 'rich broth.'",
+            "Americans often say 'It's too rich' when food is so fatty or sweet that only a little is enjoyable.",
+            "Coffee and wine descriptions use it for full, deep flavor.",
+            "Shared with British English with the same meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "rich",
+            "chinese": "浓郁的；醇厚的",
+            "ipa": "/rɪtʃ/",
+            "originalMeaning": "Full of fat, butter, cream, eggs, or sugar, or having a deep, intense flavor; satisfying but filling, so a little goes a long way.",
+            "synonyms": [
+              "decadent",
+              "indulgent",
+              "heavy",
+              "full-bodied"
+            ],
+            "antonyms": [
+              "light",
+              "lean",
+              "plain"
+            ],
+            "examples": [
+              "The mac and cheese was so rich I could only finish half.",
+              "Simmer the bones overnight for a rich, golden broth."
+            ],
+            "historicalEvolution": "Old English 'rice' (powerful, wealthy), from a Germanic word related to 'reich' and ultimately to Celtic and Latin words for king ('rex'). It moved from powerful to wealthy to abundant, and by the 1300s to food that is full and costly in ingredients."
+          },
+          {
+            "term": "rich and creamy",
+            "chinese": "浓郁顺滑",
+            "ipa": "/ˌrɪtʃ ən ˈkrimi/",
+            "originalMeaning": "A stock pairing describing food that is both full of fat or flavor and smooth in texture, such as soups, sauces, cheesecake, and ice cream.",
+            "synonyms": [
+              "velvety",
+              "luscious"
+            ],
+            "antonyms": [
+              "thin and watery"
+            ],
+            "examples": [
+              "The restaurant's clam chowder is rich and creamy without being heavy.",
+              "This frozen yogurt tastes surprisingly rich and creamy."
+            ],
+            "historicalEvolution": "A descriptive formula common in 20th-century American advertising and recipe writing, especially for dairy products."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪtʃ",
-          "fastIpa": "rɪtʃ",
-          "notes": "单音节；ɪ 短促，结尾 tʃ 是『吃』的近似音。海报 IPA 只印出 [ntʃ]，缺了开头的 rɪ，已重标。"
+          "slowIpa": "/ˈrɪtʃ/",
+          "fastIpa": "/rɪtʃ/",
+          "carefulSpeakerGuide": "One syllable: RICH. Start with an American r (lips rounded, tongue tip not touching), use the short 'i' of 'sit,' and end with a clear 'ch.'",
+          "fastSpeechFeatures": [
+            "The vowel is short and lax; lengthening it to 'reech' changes the word.",
+            "In 'rich and creamy' the ch links into 'and': /ˈrɪtʃ ən ˈkrimi/ sounds like 'ri-chən.'"
+          ],
+          "intonationAndChunking": "Alone: RICH↘. In 'RICH and CREAmy' both adjectives carry beats with the main fall on CREAmy; in 'way too RICH' the adjective takes the fall.",
+          "keyDifference": "Start with an American r, not l ('lich'), and keep the vowel short."
         },
-        "usageNotes": "⚠️ 海报 IPA 严重残缺（[ntʃ]）。rich 说食物是『浓、重、足』，吃多了容易腻；它和 creamy 的区别是 rich 管味道浓度，creamy 管质地。别和 thick 混：thick 说稠度，rich 说风味浓度。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "rich",
+              "explanation": "Comparative 'richer,' superlative 'richest.' Used before nouns ('a rich dessert') and after 'be' and 'taste.' Often with 'too' as a mild complaint ('a little too rich'). Noun: 'richness.' The related plural noun 'riches' means wealth, not food."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a small slice of dense chocolate cake with glossy ganache on a dessert plate, a fork beside a piece taken out, a diner leaning back with a satisfied but full expression in soft focus behind it; warm restaurant lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪtʃ/"
       }
     },
     {
       "id": "21",
       "word": "buttery",
       "chinese": "黄油般的",
-      "ipa": "ˈbʌtɚi",
+      "ipa": "/ˈbʌɾɚi/",
       "image": "vocab/food-texture/21.webp",
       "analysis": {
-        "sense": "Tasting or feeling like butter — smooth, rich and slightly creamy, melting in the mouth.",
-        "definition": "Having the smooth, rich flavor or soft texture of butter; of pastry, sauces or wine, silky and melt-in-the-mouth.",
-        "examples": [
-          "The croissant is flaky and buttery.",
-          "She made a buttery sauce for the lobster."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "butter",
-            "pos": "noun",
-            "chinese": "黄油"
-          }
-        ],
-        "synonyms": [
-          "creamy",
-          "smooth"
-        ],
-        "antonyms": [
-          "dry"
-        ],
-        "confusables": [
-          "buttered"
-        ],
-        "history": "butter 源自拉丁语 butyrum、希腊语 boutyron（黄油）；buttery 是 butter 加 -y，19 世纪起在食评里固定为『黄油般顺滑浓香』，还被借去形容酒体的顺滑。",
-        "mnemonic": "buttery = butter（黄油）+ y：入口像黄油一样化开，就是 buttery。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Buttery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "烘焙和海鲜食评高频（buttery croissant / buttery lobster），语气是明确的夸奖。"
-        },
+        "translation": "黄油味浓的；如黄油般细滑的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式菜单 buttery mashed potatoes 是家常搭配。",
+          "explanation": "Yes — Americans use 'buttery' for food that tastes of butter or has butter's soft, rich, melt-in-the-mouth texture, from croissants and popcorn to Chardonnay.",
           "evidence": [
-            "美式菜单 buttery mashed potatoes 是家常搭配",
-            "英美用法一致"
+            "Common pairings: 'buttery popcorn,' 'a buttery croissant,' 'buttery pie crust,' 'buttery Chardonnay.'",
+            "Marketing uses 'buttery-smooth' or 'buttery soft' for textures beyond food, like leather or a car's ride.",
+            "It can describe texture without real butter: 'buttery avocado,' 'buttery salmon.'",
+            "Shared with British English with the same meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "buttery",
+            "chinese": "黄油味浓的；如黄油般细滑的",
+            "ipa": "/ˈbʌtəri/",
+            "originalMeaning": "Tasting rich with butter, or having butter's smooth, soft, melting texture; used for pastry, sauces, fish, avocado, and wine.",
+            "synonyms": [
+              "rich",
+              "creamy",
+              "smooth",
+              "melt-in-your-mouth"
+            ],
+            "antonyms": [
+              "dry",
+              "lean"
+            ],
+            "examples": [
+              "The croissants at that bakery are so buttery they leave grease on the paper bag.",
+              "Seared scallops should be sweet and almost buttery inside."
+            ],
+            "historicalEvolution": "From 'butter' (Old English 'butere,' from Latin 'butyrum' and Greek 'boutyron,' literally 'cow cheese') plus '-y.' 'Buttery' is recorded from the 1400s."
+          },
+          {
+            "term": "buttery smooth",
+            "chinese": "如黄油般顺滑",
+            "ipa": "/ˌbʌtəri ˈsmuð/",
+            "originalMeaning": "Extremely smooth and soft, like softened butter; used for textures, sauces, and also non-food things like leather, engines, or a performance.",
+            "synonyms": [
+              "silky",
+              "velvety",
+              "silky smooth"
+            ],
+            "antonyms": [
+              "rough",
+              "gritty"
+            ],
+            "examples": [
+              "Whip the mashed potatoes with warm cream until they're buttery smooth.",
+              "The new phone's scrolling feels buttery smooth."
+            ],
+            "historicalEvolution": "An intensifying compound on the pattern of 'silky smooth'; common in American advertising and reviews since the late 20th century, and widely used in tech reviews today."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌ tɚ i",
-          "fastIpa": "ˈbʌtɚi",
-          "notes": "重音在第一音节；中间 t 在美式口语里常读成闪音，听着像 d；词尾弱读 ɚi。海报 IPA 用 a 代替 ɚ，已重标。"
+          "slowIpa": "/ˈbʌ.tə.ri/",
+          "fastIpa": "/ˈbʌɾɚi/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: BUT-ter-ee. Use the short 'uh' of 'cup,' then a flapped t, an r-colored vowel, and 'ee.' In fast speech it often sounds like two beats.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: 'buttery' sounds close to 'budder-ee.'",
+            "The middle syllable merges into the r: /ˈbʌɾɚi/ or /ˈbʌɾri/."
+          ],
+          "intonationAndChunking": "Alone: BUT-ter-y↘. In 'BUTtery POPcorn' the beats fall on BUT and POP; in 'buttery SMOOTH' the main fall is on SMOOTH.",
+          "keyDifference": "Flap the t and keep the American r: 'BUD-er-ee,' not 'ba-tuh-ree.'"
         },
-        "usageNotes": "⚠️ 海报 gloss 误印『黄油股的』，应为『黄油般的』，本卡已订正。buttery 可以真有黄油（可颂），也可以只是口感像黄油（牛油果、白葡萄酒的 buttery 质地）。注意别和 buttered 混：buttered 是『涂了黄油的』（强调动作结果），buttery 是『带黄油香气与口感的』。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "buttery",
+              "explanation": "Compared with 'more' and 'most' ('the most buttery croissant'). Used before nouns ('buttery crust') and after 'be,' 'taste,' and 'feel.' Related: 'buttered' (with butter spread on: 'buttered toast') versus 'buttery' (tasting or feeling like butter). As a noun, 'buttery' is an old word for a pantry and survives at some colleges."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of hands tearing open a golden croissant on a cafe table, flaky layers separating and a few crisp shards falling onto a paper bag spotted with butter; warm morning window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌɾɚi/"
       }
     },
     {
       "id": "22",
       "word": "oily",
       "chinese": "油滑的",
-      "ipa": "ˈɔɪli",
+      "ipa": "/ˈɔɪli/",
       "image": "vocab/food-texture/22.webp",
       "analysis": {
-        "sense": "Covered in or containing too much oil — food that leaves a slick, greasy film in your mouth.",
-        "definition": "Having a lot of oil on the surface or soaked in; of food, slick and fatty in a way that often feels heavy or unpleasant.",
-        "examples": [
-          "The stir-fry came out too oily for my taste.",
-          "Oily fish like salmon are rich in omega-3s."
-        ],
-        "forms": [
-          "oilier",
-          "oiliest"
-        ],
-        "wordFamily": [
-          {
-            "word": "oil",
-            "pos": "noun",
-            "chinese": "油"
-          },
-          {
-            "word": "oiliness",
-            "pos": "noun",
-            "chinese": "油腻程度"
-          }
-        ],
-        "synonyms": [
-          "greasy",
-          "fatty"
-        ],
-        "antonyms": [
-          "dry",
-          "light"
-        ],
-        "confusables": [
-          "greasy"
-        ],
-        "history": "oil 源自拉丁语 oleum（橄榄油），经古法语 oile 进入英语；oily 是 oil 加 -y，本义就是『沾满油、油滑的』，用在食物上多带一点『油过头』的保留态度。",
-        "mnemonic": "oily = oil（油）+ y：表面浮着一层油、滑溜溜的，就是 oily。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Oily' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "点评菜品油大时常用；oily fish（多油鱼类）则是中性的营养学说法。"
-        },
+        "translation": "油腻的；油多的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国营养语境的 oily fish 是固定术语。",
+          "explanation": "Yes — Americans use 'oily' for food with too much oil on or in it, and for fish rich in natural oils, though in health talk 'fatty fish' is more common than British 'oily fish.'",
           "evidence": [
-            "美国营养语境的 oily fish 是固定术语",
-            "英美都说 too oily 批评菜油大"
+            "Common complaints: 'The stir-fry was really oily,' 'oily fries,' 'an oily film on the soup.'",
+            "'Oily fish' (salmon, mackerel, sardines) is the standard British nutrition term; US sources more often say 'fatty fish.'",
+            "'Greasy' is the more common American complaint about fried food; 'oily' fits dishes cooked in liquid oil, dressings, and fish.",
+            "Also widely used for skin and hair ('oily skin')."
           ]
         },
+        "terms": [
+          {
+            "term": "oily",
+            "chinese": "油腻的；油多的",
+            "ipa": "/ˈɔɪli/",
+            "originalMeaning": "Covered with, soaked in, or containing a lot of oil, so it feels slick in the mouth; usually a complaint about cooking, but neutral for naturally rich fish and nuts.",
+            "synonyms": [
+              "greasy",
+              "fatty",
+              "slick"
+            ],
+            "antonyms": [
+              "dry",
+              "lean",
+              "light"
+            ],
+            "examples": [
+              "The eggplant soaked up so much oil that the whole dish was oily.",
+              "There was an oily film floating on top of the chili, so I skimmed it off."
+            ],
+            "historicalEvolution": "From 'oil' (Old French 'oile,' from Latin 'oleum,' olive oil, from Greek 'elaion,' olive) plus '-y.' 'Oily' is recorded from the 1520s."
+          },
+          {
+            "term": "oily fish",
+            "chinese": "富含油脂的鱼；多脂鱼",
+            "ipa": "/ˌɔɪli ˈfɪʃ/",
+            "originalMeaning": "Fish whose flesh is rich in natural oils and omega-3 fats, such as salmon, mackerel, and sardines; the British nutrition term, where Americans usually say 'fatty fish.'",
+            "synonyms": [
+              "fatty fish"
+            ],
+            "antonyms": [
+              "lean fish",
+              "white fish"
+            ],
+            "examples": [
+              "Doctors recommend eating oily fish like salmon at least twice a week.",
+              "Sardines are an oily fish, so they're great grilled with just lemon and salt."
+            ],
+            "historicalEvolution": "A descriptive term long used in British cooking and nutrition writing; American health guidance adopted 'fatty fish' as the more common label in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔɪ li",
-          "fastIpa": "ˈɔɪli",
-          "notes": "重音在第一音节；ɔɪ 双元音从『奥』滑到『衣』。海报 IPA 首音节符号不规范，已重标。"
+          "slowIpa": "/ˈɔɪ.li/",
+          "fastIpa": "/ˈɔɪli/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: OY-lee. Glide from 'aw' to 'ee' as in 'boy,' then a light l and 'ee.'",
+          "fastSpeechFeatures": [
+            "The l between vowels is light, not dark, because a vowel follows it.",
+            "The diphthong 'oy' is long and full."
+          ],
+          "intonationAndChunking": "Alone: OI-ly↘. In 'really OIly' the adjective takes the fall; in 'oily FISH' the noun carries the main stress.",
+          "keyDifference": "Keep two clear syllables with a real l: OY-lee, not 'oy-yee' or 'aw-lee.'"
         },
-        "usageNotes": "oily 与同主题 greasy 的分工：oily 偏表面浮油、滑，语气较轻；greasy 偏油浸透、吃起来腻，贬义更重。本帖 gloss『油滑的』取表面油滑义。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "oily",
+              "explanation": "Comparative 'oilier,' superlative 'oiliest.' Used before nouns ('oily dressing') and after 'be,' 'feel,' and 'look.' Noun: 'oiliness.' Compare 'oily' (oil, often liquid) with 'greasy' (fat, often from frying); Americans use 'greasy' more for fast food."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a plate of stir-fried eggplant in a restaurant, a shiny pool of oil collecting on the plate around it, chopsticks lifting a glistening piece; warm restaurant lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔɪli/"
       }
     },
     {
       "id": "23",
       "word": "watery",
       "chinese": "水汪汪的；稀淡的",
-      "ipa": "ˈwɔtɚi",
+      "ipa": "/ˈwɔɾɚi/",
       "image": "vocab/food-texture/23.webp",
       "analysis": {
-        "sense": "Containing too much water — thin, weak and lacking flavor or body.",
-        "definition": "Too liquid and diluted; of soup, sauce or fruit, having excess water so the taste is weak and the texture thin.",
-        "examples": [
-          "The soup was watery and had almost no flavor.",
-          "These strawberries look big but taste watery."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "water",
-            "pos": "noun",
-            "chinese": "水"
-          },
-          {
-            "word": "wateriness",
-            "pos": "noun",
-            "chinese": "稀薄；水分过多"
-          }
-        ],
-        "synonyms": [
-          "thin",
-          "diluted"
-        ],
-        "antonyms": [
-          "thick",
-          "rich"
-        ],
-        "confusables": [
-          "juicy"
-        ],
-        "history": "water 源自古英语 wæter，与 wet 同属印欧语 *wed-（水）一族；watery 是 water 加 -y，字面『像水一样』——食物像水，就是稀、淡、没身子。",
-        "mnemonic": "watery = water（水）+ y：汤喝起来像水一样稀，就是 watery。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Watery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "差评高频词：汤、酱、水果太稀太淡都用它；语气明确偏贬义。"
-        },
+        "translation": "稀的；水分多而味淡的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食评里 watery soup / watery sauce 是标准差评说法。",
+          "explanation": "Yes — Americans call food 'watery' when it has too much water and too little flavor or body, like thin soup, weak coffee, or bland tomatoes.",
           "evidence": [
-            "美国食评常用 watery soup / watery sauce 作差评",
-            "英美用法一致"
+            "Common complaints: 'watery soup,' 'watery coffee,' 'watery tomatoes,' 'watery scrambled eggs.'",
+            "'Watered-down' is the related phrase for something diluted on purpose or weakened: 'a watered-down drink.'",
+            "Shared with British English with the same meaning.",
+            "Also used for eyes and color: 'watery eyes,' 'a watery blue.'"
           ]
         },
+        "terms": [
+          {
+            "term": "watery",
+            "chinese": "稀的；水分多而味淡的",
+            "ipa": "/ˈwɔtəri/",
+            "originalMeaning": "Containing too much water, so it is thin, weak, and lacking flavor or body; said of soups, sauces, drinks, and some fruits and vegetables.",
+            "synonyms": [
+              "thin",
+              "weak",
+              "diluted",
+              "runny"
+            ],
+            "antonyms": [
+              "thick",
+              "rich",
+              "concentrated"
+            ],
+            "examples": [
+              "Supermarket tomatoes in winter are pale and watery.",
+              "Let the sauce simmer longer; it's still too watery to coat the pasta."
+            ],
+            "historicalEvolution": "From 'water' (Old English 'wæter') plus '-y.' Old English already had 'wæterig' (full of water); the sense 'weak, insipid' is recorded from the 1500s."
+          },
+          {
+            "term": "watered-down",
+            "chinese": "掺水的；冲淡的",
+            "ipa": "/ˌwɔtɚd ˈdaʊn/",
+            "originalMeaning": "Diluted with water, so weaker in taste or strength; figuratively, a plan, law, or idea made weaker and less effective.",
+            "synonyms": [
+              "diluted",
+              "weakened",
+              "toned-down"
+            ],
+            "antonyms": [
+              "full-strength",
+              "undiluted"
+            ],
+            "examples": [
+              "The bar's margaritas were so watered-down we couldn't taste the tequila.",
+              "Congress passed a watered-down version of the original bill."
+            ],
+            "historicalEvolution": "From the phrasal verb 'water down,' recorded from the 1800s for diluting drinks to cheat customers; the figurative sense of weakening a proposal followed in the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɔ tɚ i",
-          "fastIpa": "ˈwɔtɚi",
-          "notes": "重音在第一音节；美式 t 常读闪音，词尾 ɚi 弱读带儿化。海报 IPA 用旧式写法，已按美式 ˈwɔtɚi 重标。"
+          "slowIpa": "/ˈwɔ.tə.ri/",
+          "fastIpa": "/ˈwɔɾɚi/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: WAW-ter-ee (many Americans say WAH-). Round the lips for w, flap the t, then an r-colored vowel and 'ee.' In fast speech it sounds like two beats.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: 'watery' sounds like 'WAH-der-ee.'",
+            "The middle syllable merges with the r: /ˈwɔɾɚi/ or /ˈwɑɾri/."
+          ],
+          "intonationAndChunking": "Alone: WA-ter-y↘. In 'too WAtery' the adjective takes the fall; in 'WAtery SOUP' the noun carries the main fall.",
+          "keyDifference": "Start with a rounded w (not v) and flap the t: 'WAH-der-ee,' not 'wo-tuh-ree.'"
         },
-        "usageNotes": "⚠️ 海报 gloss『水汪汪的』在中文里多形容眼睛；说食物 watery 是『稀、淡、没味』，是贬义，与褒义的 juicy（汁水丰盈好吃）正相反。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "watery",
+              "explanation": "Comparative 'more watery' is most common; 'waterier' is rare. Used before nouns ('watery broth') and after 'be,' 'taste,' and 'turn out.' Related: 'watered-down' (diluted, also figurative) and phrasal verb 'water down.' 'Watery' implies a fault; neutral liquid food is 'thin' or 'brothy.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a spoon lifted from a bowl of thin, pale vegetable soup, the clear liquid running straight off the spoon with a few lonely vegetable pieces, a disappointed diner's hand holding it; soft natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɔɾɚi/"
       }
     }
   ]

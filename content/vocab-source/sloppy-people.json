@@ -12,1354 +12,1761 @@
       "id": "01",
       "word": "squalid",
       "chinese": "肮脏的",
-      "ipa": "ˈskwɑlɪd",
+      "ipa": "/ˈskwɑlɪd/",
       "image": "vocab/sloppy-people/01.webp",
       "analysis": {
-        "sense": "Extremely dirty and unpleasant, especially because of poverty and neglect — used for places and living conditions.",
-        "definition": "Very dirty and neglected; describes homes, neighborhoods, or conditions so filthy and run-down that they feel unhealthy to live in.",
-        "examples": [
-          "Families were living in squalid conditions with no running water.",
-          "He grew up in a squalid one-room apartment above a bar."
-        ],
-        "forms": [
-          "squalidly"
-        ],
-        "wordFamily": [
-          {
-            "word": "squalor",
-            "pos": "noun",
-            "chinese": "肮脏；邋遢的环境"
-          }
-        ],
-        "synonyms": [
-          "filthy",
-          "grimy",
-          "dingy"
-        ],
-        "antonyms": [
-          "clean",
-          "spotless",
-          "tidy"
-        ],
-        "confusables": [
-          "squall",
-          "solid"
-        ],
-        "history": "源自拉丁语 squalidus（粗糙的、肮脏的），来自 squalere（粗糙、积垢）；16 世纪进入英语后一直专指因贫困和疏于打理而极度肮脏的环境，语气比 dirty 重得多。",
-        "mnemonic": "squalid 里藏着 squall（暴风雨）的前半截：想想暴风雨过后又脏又乱没人收拾的屋子——脏到刺眼，就是 squalid。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Squalid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "书面和新闻报道里常见，形容居住条件时语气严厉；日常口语里说脏一般用 dirty/filthy，squalid 更像记者和作家用的词。"
-        },
+        "translation": "肮脏破败的；污秽不堪的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国新闻报道贫困居住条件的标准词。",
+          "explanation": "Yes — Americans use it, but it is a written, somewhat formal word for filthy, run-down living conditions, heard in news reports and nonfiction more than in conversation.",
           "evidence": [
-            "美国新闻里报道住房危机时常用 squalid conditions",
-            "美式发音中 qua 读 /kwɑ/，元音是开后元音"
+            "It typically appears in fixed pairings such as 'squalid conditions', 'a squalid apartment' or 'squalid camps'.",
+            "In casual speech Americans usually say 'filthy', 'disgusting' or 'a dump' instead.",
+            "It is equally standard in British English, so it is not specifically American.",
+            "It implies poverty and neglect, not just a messy room; using it for an untidy bedroom sounds exaggerated."
           ]
         },
+        "terms": [
+          {
+            "term": "squalid",
+            "chinese": "肮脏破败的；污秽的",
+            "ipa": "/ˈskwɑlɪd/",
+            "originalMeaning": "Extremely dirty and unpleasant, especially as a result of poverty or long neglect. Also, figuratively, morally degraded or sordid, as in a 'squalid scandal'.",
+            "synonyms": [
+              "filthy",
+              "sordid",
+              "wretched",
+              "run-down",
+              "foul"
+            ],
+            "antonyms": [
+              "clean",
+              "spotless",
+              "pristine"
+            ],
+            "examples": [
+              "Inspectors found dozens of workers living in squalid trailers with no running water.",
+              "The documentary exposed the squalid conditions inside the county jail."
+            ],
+            "historicalEvolution": "Borrowed in the late 1500s from Latin squalidus 'rough, dirty', from squalere 'to be stiff with dirt'. The noun 'squalor' comes from the same root. The figurative sense 'sordid, morally low' developed alongside the physical one."
+          },
+          {
+            "term": "squalid conditions",
+            "chinese": "脏乱恶劣的环境",
+            "ipa": "/ˈskwɑlɪd kənˈdɪʃənz/",
+            "originalMeaning": "Living or working circumstances that are filthy, crowded and unhealthy. A standard phrase in news reporting about housing, shelters, prisons and animal hoarding cases.",
+            "synonyms": [
+              "deplorable conditions",
+              "unsanitary conditions",
+              "filth"
+            ],
+            "antonyms": [
+              "sanitary conditions",
+              "decent living conditions"
+            ],
+            "examples": [
+              "Rescuers removed forty cats that had been kept in squalid conditions.",
+              "Tenants sued the landlord over the squalid conditions in the building."
+            ],
+            "historicalEvolution": "A natural pairing of 'squalid' with 'conditions' that became a set phrase in journalism and official reports during the 1800s and 1900s, when slum housing was a major public issue."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskwɑ lɪd",
-          "fastIpa": "ˈskwɑlɪd",
-          "notes": "重音在第一音节；qua 连读成 /kwɑ/，不要拆成两个音节。海报标的 o 是英式短音，本卡按美式读法订正为 /ɑ/。"
+          "slowIpa": "/ˈskwɑ.lɪd/",
+          "fastIpa": "/ˈskwɑlɪd/",
+          "carefulSpeakerGuide": "Two syllables: SKWAH-lid, stress on the first. Say the 'skw' cluster without adding a vowel after s. The first vowel is the open 'ah' of 'father', not 'a' as in 'squad' said with a rounded o. End with a real, light d.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased before a consonant, as in 'squalid conditions'.",
+            "In 'squalid conditions', the first syllable of 'conditions' reduces to /kən/."
+          ],
+          "intonationAndChunking": "In 'SQUALID conDItions', both words carry stress; the strongest beat usually falls on 'conDItions' when the phrase is new information.",
+          "keyDifference": "Keep the vowel open and unrounded, SKWAH, and do not drop the final d."
         },
-        "usageNotes": "squalid 几乎只修饰地方和条件（conditions, housing, apartment），不直接说人邋遢；说人要用 slovenly/unkempt。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "squalid",
+              "explanation": "Used before a noun (a squalid motel) or after a linking verb (the room was squalid). Comparative forms are usually 'more squalid' and 'most squalid'. Related noun: squalor, as in 'living in squalor'. It describes places and conditions, rarely people's appearance."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cramped, run-down apartment kitchen with peeling wallpaper, a stained sink piled with old dishes, trash bags on the floor and a cracked window letting in gray daylight, wide shot from the doorway; no people; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈskwɑlɪd/"
       }
     },
     {
       "id": "02",
       "word": "frowsy",
       "chinese": "邋遢的",
-      "ipa": "ˈfraʊzi",
+      "ipa": "/ˈfraʊzi/",
       "image": "vocab/sloppy-people/02.webp",
       "analysis": {
-        "sense": "Untidy, dirty, and smelling stale; describes people, clothes, or rooms that look neglected and a bit musty.",
-        "definition": "Having an untidy, unkempt appearance, often with a stale or stuffy smell; used for people, clothing, and small stuffy rooms.",
-        "examples": [
-          "He showed up in a frowsy old sweater that smelled like cigarettes.",
-          "The frowsy little motel room needed a deep clean."
-        ],
-        "forms": [
-          "frowsier",
-          "frowsiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "frowst",
-            "pos": "noun",
-            "chinese": "闷热不流通的空气"
-          }
-        ],
-        "synonyms": [
-          "unkempt",
-          "slovenly",
-          "musty"
-        ],
-        "antonyms": [
-          "neat",
-          "fresh",
-          "tidy"
-        ],
-        "confusables": [
-          "frowzy",
-          "drowsy"
-        ],
-        "history": "可能源自古法语 froissier（弄皱、弄脏）或与 frowst（闷热的空气）同源，19 世纪起在英语里表示『不修边幅又带闷臭味的』；另有拼法 frowzy，美国词典（Merriam-Webster）两个拼法都收。",
-        "mnemonic": "frowsy 和 drowsy 只差一个字母：一个是困得迷糊、一个是脏得发闷——记住『发闷的邋遢』，别和『瞌睡』混了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Frowsy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "略带老派和文学色彩，日常口语里不如 unkempt/messy 常见，但在描写人物和房间时很有画面感。"
-        },
+        "translation": "邋遢的；不整洁的；霉臭的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；拼写 frowsy 与 frowzy 并存，美国词典两者都收录，不是英式专有词。",
+          "explanation": "Yes — it is English on both sides of the Atlantic, but it is rare and old-fashioned; Americans more often spell it 'frowzy' and in conversation would say 'frumpy', 'unkempt' or 'messy'.",
           "evidence": [
-            "Merriam-Webster 同时收录 frowsy 与 frowzy 两种拼法",
-            "美国小说里描写人物邋遢外貌时仍可见 frowsy"
+            "Merriam-Webster lists 'frowzy' as the main spelling and 'frowsy' as a variant.",
+            "It survives mostly in fiction and older journalism, for example 'a frowzy housecoat' or 'frowzy hair'.",
+            "Most American speakers under fifty would not use it and may not know it."
           ]
         },
+        "terms": [
+          {
+            "term": "frowsy",
+            "chinese": "邋遢的；霉臭的",
+            "ipa": "/ˈfraʊzi/",
+            "originalMeaning": "Having a neglected, untidy and dingy appearance, especially of a person, hair or clothes; also, of a room, stale and musty-smelling. Literary and dated.",
+            "synonyms": [
+              "frumpy",
+              "dowdy",
+              "unkempt",
+              "bedraggled",
+              "musty"
+            ],
+            "antonyms": [
+              "neat",
+              "well-groomed",
+              "spruce"
+            ],
+            "examples": [
+              "She answered the door in a frowsy bathrobe and slippers, clearly just out of bed.",
+              "The motel room was frowsy, with heavy curtains that smelled of old cigarettes."
+            ],
+            "historicalEvolution": "Recorded from the late 1600s; its origin is uncertain. It may be related to British dialect 'frowsty', meaning stale and stuffy. The spelling 'frowzy' became the more common one in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfraʊ zi",
-          "fastIpa": "ˈfraʊzi",
-          "notes": "两个音节，ow 读双元音 /aʊ/；重音在第一音节。"
+          "slowIpa": "/ˈfraʊ.zi/",
+          "fastIpa": "/ˈfraʊzi/",
+          "carefulSpeakerGuide": "Two syllables: FROW-zee, stress on the first. The vowel is 'ow' as in 'now', not 'oh' as in 'grow'. The s is voiced: a buzzing z.",
+          "fastSpeechFeatures": [
+            "The middle consonant is a clearly voiced /z/, never /s/."
+          ],
+          "intonationAndChunking": "In 'a FROWsy BATHrobe', the adjective and noun both carry stress, with the main beat on the noun.",
+          "keyDifference": "Say the vowel as in 'cow' and voice the z: FROW-zee, not 'fro-see'."
         },
-        "usageNotes": "frowsy 常带一点『闷、馊』的味道，不只是乱：a frowsy room 是又乱又闷臭的房间；只说乱用 messy 更准。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "frowsy",
+              "explanation": "Used before a noun (frowsy hair) or after a linking verb (the room felt frowsy). Comparatives frowsier and frowsiest exist but are rare. Also spelled frowzy, which is more common in American texts."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tired middle-aged woman in a faded, wrinkled bathrobe with flattened, uncombed hair opening an apartment door in the morning, dim hallway light, medium shot from the hallway; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈfraʊzi/"
       }
     },
     {
       "id": "03",
       "word": "sloppy",
       "chinese": "邋遢的；马虎的",
-      "ipa": "ˈslɑpi",
+      "ipa": "/ˈslɑpi/",
       "image": "vocab/sloppy-people/03.webp",
       "analysis": {
-        "sense": "Two related senses: (1) untidy in appearance or dress; (2) careless and imprecise in work. This card covers both, with the emphasis on the untidy-appearance sense.",
-        "definition": "Not careful or neat; describes clothes that hang loose and look messy, an untidy appearance, or work full of careless mistakes.",
-        "examples": [
-          "He came to the interview in a sloppy T-shirt and wrinkled pants.",
-          "This report is sloppy — there are typos on every page."
-        ],
-        "forms": [
-          "sloppily",
-          "sloppiness"
-        ],
-        "wordFamily": [
-          {
-            "word": "slop",
-            "pos": "verb",
-            "chinese": "泼洒；溅出"
-          },
-          {
-            "word": "slovenly",
-            "pos": "adjective",
-            "chinese": "邋遢的（较正式）"
-          }
-        ],
-        "synonyms": [
-          "messy",
-          "careless",
-          "untidy"
-        ],
-        "antonyms": [
-          "neat",
-          "careful",
-          "meticulous"
-        ],
-        "confusables": [
-          "sloping",
-          "slob"
-        ],
-        "history": "源自 slop（泥浆、泼洒的液体）加形容词后缀 -y，本义『沾满泥浆的』；18 世纪起先指衣服宽松邋遢，后引申为做事马虎、不用心。",
-        "mnemonic": "sloppy 的画面是 slop（泔水）泼了一身：衣服松垮沾着脏东西，做事也像泼水一样随手——邋遢和马虎是同一个画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sloppy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语高频词，既可说人穿着邋遢，也可批评工作马虎；批评同事时语气不重，属于随口吐槽级别。"
-        },
+        "translation": "邋遢的；马虎的；草率的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是美国人形容穿着和做事不用心的日常词；另有美式食品名 sloppy joe 指碎牛肉酱三明治。",
+          "explanation": "Yes — 'sloppy' is a core everyday American word, used constantly for both messy appearance and careless work.",
           "evidence": [
-            "美国职场口头批评常用 sloppy work",
-            "美式快餐 sloppy joe 的命名就来自这个词的『松散稀软』义"
+            "Teachers, coaches and bosses routinely say 'sloppy work', 'sloppy handwriting' or 'sloppy defense'.",
+            "For clothes it means loose and untidy, as in 'a sloppy sweatshirt', sometimes on purpose for comfort.",
+            "It is common in British English too, so it is natural rather than uniquely American.",
+            "Note the unrelated American food term 'sloppy joe', a loose ground-beef sandwich."
           ]
         },
+        "terms": [
+          {
+            "term": "sloppy",
+            "chinese": "邋遢的；马虎的",
+            "ipa": "/ˈslɑpi/",
+            "originalMeaning": "Untidy and careless in appearance, or done without care and attention to detail; of clothes, loose-fitting and casual. Informal and very common.",
+            "synonyms": [
+              "messy",
+              "careless",
+              "slapdash",
+              "untidy",
+              "slipshod"
+            ],
+            "antonyms": [
+              "neat",
+              "careful",
+              "meticulous",
+              "tidy"
+            ],
+            "examples": [
+              "He showed up to the interview in a sloppy T-shirt and wrinkled khakis.",
+              "Three sloppy turnovers in the fourth quarter cost them the game."
+            ],
+            "historicalEvolution": "Formed in the early 1700s from 'slop', meaning watery mud or spilled liquid, plus -y; it first described wet, muddy ground. The senses 'careless' and 'untidy, loose-fitting' developed in the 1800s."
+          },
+          {
+            "term": "get sloppy",
+            "chinese": "变得马虎；开始松懈",
+            "ipa": "/ɡɛt ˈslɑpi/",
+            "originalMeaning": "To start making careless mistakes, usually after being careful at first, because of tiredness, overconfidence or boredom.",
+            "synonyms": [
+              "get careless",
+              "slip up",
+              "let things slide"
+            ],
+            "antonyms": [
+              "stay sharp",
+              "stay focused"
+            ],
+            "examples": [
+              "We were up by twenty and started to get sloppy in the second half.",
+              "Don't get sloppy with your password just because the site seems safe."
+            ],
+            "historicalEvolution": "A modern combination of 'get', meaning become, with the 'careless' sense of 'sloppy'. It is especially common in sports talk and workplace feedback."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslɑ pi",
-          "fastIpa": "ˈslɑpi",
-          "notes": "重音在第一音节；o 读美式开后元音 /ɑ/，别读成英式的圆唇短音。"
+          "slowIpa": "/ˈslɑ.pi/",
+          "fastIpa": "/ˈslɑpi/",
+          "carefulSpeakerGuide": "Two syllables: SLAH-pee, stress on the first. The vowel is the open 'ah' of 'stop', not 'oh' as in 'slow'. Start with a tight 'sl' cluster; do not insert a vowel after s.",
+          "fastSpeechFeatures": [
+            "In 'get sloppy', the t of 'get' is unreleased before s: /ɡɛt̚ ˈslɑpi/."
+          ],
+          "intonationAndChunking": "In 'SLOPpy WORK' and 'get SLOPpy', the main stress lands on SLOP; 'get' stays light.",
+          "keyDifference": "Use the open American 'ah' vowel: SLAH-pee, not 'slow-pee' or 'slop-pee' with a rounded o."
         },
-        "usageNotes": "本帖海报只给了『马虎的』，在『形容邋遢』主题下还要记『邋遢的』一义，两义这样划界：说人外表、穿着不整洁是『邋遢的』，说做事不认真、成品粗糙是『马虎的』。⚠️ 同词不同侧重（与姊妹帖区分）：《摆烂》主题的 sloppy 主收『马虎的』（摆烂、糊弄），本卡主收『邋遢的』，两边配合着记。它比 slovenly 口语化得多。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sloppy",
+              "explanation": "Used before a noun (sloppy work) or after a linking verb (he got sloppy). Comparison: sloppier, sloppiest. Adverb: sloppily. Noun: sloppiness. Common patterns: 'sloppy with' something (sloppy with details) and 'sloppy about' something."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man at an office desk in a wrinkled, oversized sweatshirt with an untucked shirt hem, papers scattered and coffee rings on the desk, while a neatly dressed coworker glances over, medium shot, soft overhead office light; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈslɑpi/"
       }
     },
     {
       "id": "04",
       "word": "messy",
       "chinese": "凌乱的",
-      "ipa": "ˈmɛsi",
+      "ipa": "/ˈmɛsi/",
       "image": "vocab/sloppy-people/04.webp",
       "analysis": {
-        "sense": "Untidy and dirty — describes rooms, desks, hair, or situations that are disorganized and hard to deal with.",
-        "definition": "In a state of disorder; not neat or clean, and by extension complicated and unpleasant, like a messy divorce or a messy situation.",
-        "examples": [
-          "His desk is so messy that he can't find anything.",
-          "They went through a messy breakup last year."
-        ],
-        "forms": [
-          "messier",
-          "messiest",
-          "messily"
-        ],
-        "wordFamily": [
-          {
-            "word": "mess",
-            "pos": "noun",
-            "chinese": "混乱；脏乱"
-          }
-        ],
-        "synonyms": [
-          "untidy",
-          "chaotic",
-          "sloppy"
-        ],
-        "antonyms": [
-          "tidy",
-          "neat",
-          "organized"
-        ],
-        "confusables": [
-          "massy",
-          "missy"
-        ],
-        "history": "源自 mess：mess 最早指一餐的食物（来自拉丁语 missum，送上桌的东西），后来指食堂里混杂的食物，引申为一切『搅成一团的混乱』；messy 是 19 世纪才定型的形容词。",
-        "mnemonic": "mess 本来是『一桌混在一起的饭菜』：东西全搅成一团端不上台面，就是 messy——乱和脏都从这口锅里来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Messy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的『乱』，语气轻，父母说孩子房间、同事说桌面都用它；引申指关系和局面时带一点无奈。"
-        },
+        "translation": "凌乱的；脏乱的；棘手的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是美国人形容房间、桌面凌乱的第一词。",
+          "explanation": "Yes — 'messy' is the default everyday American word for an untidy room, desk, car or hairstyle, and also for complicated, unpleasant situations.",
           "evidence": [
-            "美国日常对话里 clean your messy room 是家长常用语",
-            "美式口语里 messy 还形容八卦混乱的人际局面"
+            "Americans say 'my room is messy' far more often than 'untidy', which can sound formal or British.",
+            "Figurative uses are very common: 'a messy divorce', 'a messy breakup', 'it got messy'.",
+            "'Messy bun' is a standard American hairstyle term in beauty and fashion talk."
           ]
         },
+        "terms": [
+          {
+            "term": "messy",
+            "chinese": "凌乱的；脏乱的",
+            "ipa": "/ˈmɛsi/",
+            "originalMeaning": "Untidy, disordered or dirty; of a situation, complicated and unpleasant, often with conflict. Neutral, everyday register.",
+            "synonyms": [
+              "untidy",
+              "cluttered",
+              "disorganized",
+              "sloppy",
+              "chaotic"
+            ],
+            "antonyms": [
+              "neat",
+              "tidy",
+              "organized",
+              "clean"
+            ],
+            "examples": [
+              "My car is so messy I'm embarrassed to give anyone a ride.",
+              "Eating ribs is always messy, so they hand out wet wipes with every order."
+            ],
+            "historicalEvolution": "From 'mess', which originally meant a portion of food, via Old French mes, 'a dish served'. Through senses like a mixed food for animals, 'mess' came to mean a jumbled, dirty state by the early 1800s, and 'messy' followed in the mid-1800s."
+          },
+          {
+            "term": "messy bun",
+            "chinese": "丸子头；随意盘的发髻",
+            "ipa": "/ˈmɛsi ˈbʌn/",
+            "originalMeaning": "A casual hairstyle in which long hair is twisted up loosely on the head, with strands deliberately left loose. Common in everyday and fashion talk.",
+            "synonyms": [
+              "topknot",
+              "loose bun"
+            ],
+            "antonyms": [
+              "sleek bun",
+              "slicked-back bun"
+            ],
+            "examples": [
+              "She threw her hair into a messy bun and ran out to catch the bus.",
+              "The video shows how to do a messy bun in under a minute."
+            ],
+            "historicalEvolution": "'Bun', for hair coiled at the back of the head, dates from the 1890s, from its resemblance to a bread roll. 'Messy bun' became a popular named style in the 2000s and 2010s through beauty blogs and social media."
+          },
+          {
+            "term": "messy divorce",
+            "chinese": "闹得很难看的离婚",
+            "ipa": "/ˈmɛsi dɪˈvɔrs/",
+            "originalMeaning": "A divorce involving bitter disputes over money, property or children, often dragged out in court. The literal sense of untidy is extended to emotional and legal chaos.",
+            "synonyms": [
+              "bitter divorce",
+              "acrimonious divorce",
+              "ugly divorce"
+            ],
+            "antonyms": [
+              "amicable divorce",
+              "clean break"
+            ],
+            "examples": [
+              "After a messy divorce, he moved across the country to start over.",
+              "The tabloids covered every detail of the couple's messy divorce."
+            ],
+            "historicalEvolution": "A twentieth-century extension of 'messy' from physical disorder to complicated, unpleasant situations. It is now a stock phrase in news and everyday conversation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɛ si",
-          "fastIpa": "ˈmɛsi",
-          "notes": "重音在第一音节；e 读短音 /ɛ/，ss 读 /s/ 不要读成 /z/。"
+          "slowIpa": "/ˈmɛ.si/",
+          "fastIpa": "/ˈmɛsi/",
+          "carefulSpeakerGuide": "Two syllables: MEH-see, stress on the first. The vowel is short 'e' as in 'bed', not 'ay' as in 'may'. The s is voiceless.",
+          "fastSpeechFeatures": [
+            "In 'messy bun', the two words run together smoothly: /ˈmɛsiˈbʌn/.",
+            "In 'messy divorce', the first syllable of 'divorce' is weak: /dɪ/."
+          ],
+          "intonationAndChunking": "In 'a MESsy DIVORCE', the stronger beat falls on 'diVORCE'; in 'MESsy BUN', both carry stress, with 'bun' slightly stronger.",
+          "keyDifference": "Keep the vowel short and lax as in 'bed': MEH-see, not 'may-see'."
         },
-        "usageNotes": "messy 侧重『乱、无序』，脏是其次；房间整齐但脏用 dirty，乱但不脏用 messy 就够了。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "messy",
+              "explanation": "Used before a noun (a messy room) or after a linking verb (things got messy). Comparison: messier, messiest. Noun: mess, as in 'What a mess!' and 'make a mess'. Avoid 'messy' for people's character; say 'disorganized' or 'sloppy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenager's bedroom with clothes heaped on an unmade bed, open snack bags, sneakers and textbooks scattered across the carpet, afternoon sunlight through blinds, wide shot from the doorway; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈmɛsi/"
       }
     },
     {
       "id": "05",
       "word": "untidy",
       "chinese": "不整洁的",
-      "ipa": "ʌnˈtaɪdi",
+      "ipa": "/ʌnˈtaɪɾi/",
       "image": "vocab/sloppy-people/05.webp",
       "analysis": {
-        "sense": "Not neat or well arranged; describes rooms, desks, hair, or appearance that lack order and tidiness.",
-        "definition": "Not tidy; with things out of place and an appearance that is not properly cared for, though not necessarily dirty.",
-        "examples": [
-          "Her room is always a bit untidy, with books everywhere.",
-          "He looked untidy in his wrinkled shirt and uncombed hair."
-        ],
-        "forms": [
-          "untidier",
-          "untidiest",
-          "untidily"
-        ],
-        "wordFamily": [
-          {
-            "word": "tidy",
-            "pos": "adjective",
-            "chinese": "整洁的"
-          }
-        ],
-        "synonyms": [
-          "messy",
-          "disorganized",
-          "unkempt"
-        ],
-        "antonyms": [
-          "tidy",
-          "neat",
-          "orderly"
-        ],
-        "confusables": [
-          "tidy"
-        ],
-        "history": "由否定前缀 un- 加 tidy 构成；tidy 源自古英语 tid（时间、季节），本义『合时宜的』，经『整齐有序』引申为整洁，untidy 就是『不在秩序里』。",
-        "mnemonic": "untidy 就是 un-（不）加 tidy（整洁）：记词先记 tidy 这个词根，否定版一眼就懂——不整洁就是『整洁的反面』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Untidy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气比 messy 稍正式、克制，老师和家长说孩子常用；成年人之间说对方 untidy 会显得像在管教，日常口语更常用 messy。"
-        },
+        "translation": "不整洁的；凌乱的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人更常随口说 messy，但 untidy 在美式英语里完全自然，学校和家庭教育语境里很常见。",
+          "explanation": "Yes — Americans understand and use it, but in everyday speech 'messy' is far more common; 'untidy' sounds slightly formal or British.",
           "evidence": [
-            "美国学校给家长的评语里常用 untidy 描述课桌和作业本",
-            "美式发音中重音在第二音节，tidy 的 t 读清晰的 /t/"
+            "An American parent would more naturally say 'Your room is messy' than 'Your room is untidy'.",
+            "'Untidy' is common in British English, where 'tidy up' and 'tidy' are everyday words.",
+            "In American writing it appears in descriptions such as 'untidy hair' or 'an untidy desk', where it means disordered rather than dirty."
           ]
         },
+        "terms": [
+          {
+            "term": "untidy",
+            "chinese": "不整洁的；凌乱的",
+            "ipa": "/ʌnˈtaɪdi/",
+            "originalMeaning": "Not neat or orderly; with things out of place or not arranged, though not necessarily dirty. Neutral, slightly formal in American use.",
+            "synonyms": [
+              "messy",
+              "disordered",
+              "cluttered",
+              "disheveled"
+            ],
+            "antonyms": [
+              "tidy",
+              "neat",
+              "orderly"
+            ],
+            "examples": [
+              "His desk was untidy, but he could always find the file he needed.",
+              "She pushed a few untidy strands of hair behind her ear before the call started."
+            ],
+            "historicalEvolution": "Built from un- plus 'tidy'. 'Tidy' comes from 'tide' in its old sense of 'time', and first meant timely or in good condition; the sense 'neat and orderly' developed by the 1700s, and 'untidy' followed it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌn ˈtaɪ di",
-          "fastIpa": "ʌnˈtaɪdi",
-          "notes": "重音在第二音节 tai 上；un- 轻读 /ʌn/，别读成带重音的『安』。"
+          "slowIpa": "/ʌn.ˈtaɪ.di/",
+          "fastIpa": "/ʌnˈtaɪɾi/",
+          "carefulSpeakerGuide": "Three syllables: un-TY-dee, stress on the second. 'Un' is short, like 'up' without the p. The middle vowel is 'eye'.",
+          "fastSpeechFeatures": [
+            "The d between vowels becomes a flap in fluent American speech, so it sounds close to 'un-TY-ree' with a quick tap.",
+            "The n of 'un' links straight into the t: /ʌnˈt/."
+          ],
+          "intonationAndChunking": "In 'an unTIdy DESK', the stress on TI is secondary to the main beat on the noun.",
+          "keyDifference": "Put the stress on TI, not on UN, and let the d tap lightly in fast speech."
         },
-        "usageNotes": "untidy 只说『不整齐』，不带脏的意思；又脏又乱要用 messy 或直接说 dirty and messy。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "untidy",
+              "explanation": "Used before a noun (untidy handwriting) or after a linking verb (the kitchen looked untidy). Comparison: untidier, untidiest, or 'more untidy'. Noun: untidiness. Opposite verb phrase: 'tidy up'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home office desk covered with loose papers, open folders, tangled charging cables and a few coffee mugs, a laptop half buried in the clutter, soft window light, high-angle medium shot; no people; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ʌnˈtaɪɾi/"
       }
     },
     {
       "id": "06",
       "word": "slovenly",
       "chinese": "邋遢的",
-      "ipa": "ˈslʌvənli",
+      "ipa": "/ˈslʌvənli/",
       "image": "vocab/sloppy-people/06.webp",
       "analysis": {
-        "sense": "Untidy and careless in appearance or habits; a somewhat formal word for a person who doesn't take care of how they look.",
-        "definition": "Having a dirty, untidy appearance or sloppy habits; stronger and more judgmental than messy, and more formal than sloppy.",
-        "examples": [
-          "His slovenly appearance cost him points in the interview.",
-          "She was tired of his slovenly habits around the house."
-        ],
-        "forms": [
-          "slovenlier",
-          "slovenliest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sloven",
-            "pos": "noun",
-            "chinese": "邋遢的人"
-          },
-          {
-            "word": "sloppy",
-            "pos": "adjective",
-            "chinese": "邋遢的；马虎的"
-          }
-        ],
-        "synonyms": [
-          "sloppy",
-          "unkempt",
-          "untidy"
-        ],
-        "antonyms": [
-          "neat",
-          "tidy",
-          "well-groomed"
-        ],
-        "confusables": [
-          "lovely",
-          "slowly"
-        ],
-        "history": "源自 sloven（邋遢鬼，15 世纪出现，可能来自佛兰芒语 sloef，邋遢的人）加 -ly；从出现起就带批评色彩，专指人的穿着和习惯不修边幅。",
-        "mnemonic": "slovenly 和 lovely 只差一个 s：加了 s 的『可爱』就翻车成『邋遢』——记住这一个字母之差，两个词一起拿下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Slovenly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "比 sloppy 正式、批评味更重，多见于书面评价和较严肃的口头批评；日常聊天说朋友邋遢一般用 sloppy/messy。"
-        },
+        "translation": "邋遢的；懒散不修边幅的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用。",
+          "explanation": "Yes — it is standard American English, but formal and judgmental; it appears in writing and careful speech, while everyday talk uses 'sloppy' or 'a slob'.",
           "evidence": [
-            "美国求职与职场礼仪文章里常用 slovenly appearance 提醒着装",
-            "美式发音中 o 读 /ʌ/，ven 连读成 /vən/"
+            "Typical uses are written: 'slovenly habits', 'a slovenly appearance', 'slovenly reporting'.",
+            "Calling someone 'a slob' is the casual American equivalent of describing them as slovenly.",
+            "It carries moral disapproval, suggesting laziness rather than a single messy day."
           ]
         },
+        "terms": [
+          {
+            "term": "slovenly",
+            "chinese": "邋遢的；懒散的",
+            "ipa": "/ˈslʌvənli/",
+            "originalMeaning": "Habitually untidy and careless in appearance, habits or work, suggesting laziness. Formal and disapproving.",
+            "synonyms": [
+              "slobbish",
+              "sloppy",
+              "unkempt",
+              "careless",
+              "slipshod"
+            ],
+            "antonyms": [
+              "neat",
+              "fastidious",
+              "well-groomed",
+              "meticulous"
+            ],
+            "examples": [
+              "The new manager had no patience for slovenly dress or late arrivals.",
+              "Critics blamed slovenly editing for the factual errors in the book."
+            ],
+            "historicalEvolution": "Formed in the 1500s from 'sloven', a dirty or careless person, recorded from the late 1400s. The source of 'sloven' is uncertain; it may come from Flemish or Dutch words meaning 'careless' or 'dirty'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslʌ vən li",
-          "fastIpa": "ˈslʌvənli",
-          "notes": "重音在第一音节；中间 ven 弱化成 /vən/，三音节别逐字硬读。"
+          "slowIpa": "/ˈslʌ.vən.li/",
+          "fastIpa": "/ˈslʌvənli/",
+          "carefulSpeakerGuide": "Three syllables: SLUV-un-lee, stress on the first. The vowel is 'u' as in 'love', not 'oh' as in 'slow'. Make a real v with the top teeth on the lower lip, not a w.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to a schwa or syllabic n: /ˈslʌvn̩li/."
+          ],
+          "intonationAndChunking": "In 'SLOVenly HAbits', the first syllable of each word carries the beat.",
+          "keyDifference": "Say SLUV as in 'love'; the spelling with o misleads many learners into 'slow-ven-ly'."
         },
-        "usageNotes": "slovenly 只形容人和人的习惯，不说房间乱——房间用 messy/untidy。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "slovenly",
+              "explanation": "Despite the -ly ending, this is an adjective, not an adverb: 'a slovenly roommate', 'his dress was slovenly'. There is no common adverb form; use 'in a slovenly way'. Noun: slovenliness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man slouched on a worn couch in a stained undershirt and sweatpants, surrounded by empty takeout containers and soda cans, TV glow lighting his unshaven face, medium-wide shot in a dim living room; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈslʌvənli/"
       }
     },
     {
       "id": "07",
       "word": "scruffy",
       "chinese": "不修边幅的；破旧的",
-      "ipa": "ˈskrʌfi",
+      "ipa": "/ˈskrʌfi/",
       "image": "vocab/sloppy-people/07.webp",
       "analysis": {
-        "sense": "Untidy and shabby in appearance; describes people who look rough and uncombed, or clothes and places that look worn and neglected.",
-        "definition": "Shabby and untidy; used for a person with messy hair and stubble, worn-out clothes, or a run-down-looking place.",
-        "examples": [
-          "He looked a little scruffy after the long flight.",
-          "They stayed in a scruffy little hostel near the station."
-        ],
-        "forms": [
-          "scruffier",
-          "scruffiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "scruff",
-            "pos": "noun",
-            "chinese": "后颈；脖子后部"
-          }
-        ],
-        "synonyms": [
-          "shabby",
-          "unkempt",
-          "ragged"
-        ],
-        "antonyms": [
-          "neat",
-          "smart",
-          "well-groomed"
-        ],
-        "confusables": [
-          "scuffed",
-          "scrumptious"
-        ],
-        "history": "源自 scruff（原指头皮屑、脖颈后的碎屑，后指后颈）加 -y；19 世纪起形容『脖子一圈都脏兮兮』的外观，后泛指整个人破旧邋遢。",
-        "mnemonic": "scruff 是后脖颈：一个人连脖子领口都灰扑扑、胡子拉碴，就是 scruffy——从脖子开始邋遢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scruffy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语里很常见，语气可以是批评也可以是带点亲昵的调侃，如 a scruffy but lovable dog；正式场合形容同事会显得失礼。"
-        },
+        "translation": "邋里邋遢的；不修边幅的；破旧的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里形容人胡子拉碴、穿着破旧时很常用。",
+          "explanation": "Yes — Americans use and understand 'scruffy', especially for a stubbly, rumpled look or a scrappy-looking dog, though it is somewhat more frequent in British English.",
           "evidence": [
-            "美国日常对话里 scruffy 常形容几天没刮胡子的脸",
-            "美式发音中 u 读 /ʌ/，ff 读单个 /f/"
+            "Common American pairings include 'a scruffy beard', 'scruffy jeans' and 'a scruffy little dog'.",
+            "It is often mild or even affectionate, unlike 'slovenly' or 'filthy'.",
+            "Americans also use 'scruffy-looking', as in the well-known line 'scruffy-looking nerf herder' from Star Wars."
           ]
         },
+        "terms": [
+          {
+            "term": "scruffy",
+            "chinese": "不修边幅的；邋遢的；破旧的",
+            "ipa": "/ˈskrʌfi/",
+            "originalMeaning": "Untidy and shabby in appearance, often with messy hair, stubble or worn clothes; of places or things, run-down. Informal and often mild.",
+            "synonyms": [
+              "unkempt",
+              "shabby",
+              "scraggly",
+              "disheveled",
+              "rumpled"
+            ],
+            "antonyms": [
+              "well-groomed",
+              "dapper",
+              "spruce",
+              "neat"
+            ],
+            "examples": [
+              "After two weeks of camping, he came home with a scruffy beard.",
+              "The shelter's scruffy terrier was the first dog adopted that weekend."
+            ],
+            "historicalEvolution": "From 'scruff', a variant of 'scurf', flakes of dry skin. 'Scruffy' first meant scurfy or scabby in the 1600s, and the sense 'shabby, untidy' developed in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskrʌ fi",
-          "fastIpa": "ˈskrʌfi",
-          "notes": "重音在第一音节；scr- 三个辅音连读，别在中间加元音读成『斯克拉菲』。"
+          "slowIpa": "/ˈskrʌ.fi/",
+          "fastIpa": "/ˈskrʌfi/",
+          "carefulSpeakerGuide": "Two syllables: SKRUF-ee, stress on the first. Say 'skr' as one tight cluster with no vowel after s or k. The vowel is 'u' as in 'cup'.",
+          "fastSpeechFeatures": [
+            "The American r in 'skr' is bunched or retroflex, never trilled or dropped."
+          ],
+          "intonationAndChunking": "In 'a SCRUFfy BEARD', the noun carries the main beat and the adjective a strong secondary one.",
+          "keyDifference": "Keep the 'skr' cluster tight and the vowel short: SKRUF-ee, not 'su-kuh-ruffy'."
         },
-        "usageNotes": "海报 gloss 只给『破旧的』，本卡订正补全为『不修边幅的；破旧的』——scruffy 形容人时核心是仪容邋遢，不只是东西旧。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "scruffy",
+              "explanation": "Used before a noun (a scruffy jacket) or after a linking verb (he looked scruffy). Comparison: scruffier, scruffiest. Compound: scruffy-looking. Do not confuse with 'scruff', the back of the neck, as in 'by the scruff of the neck'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man with uncombed hair, a week of stubble and a frayed flannel shirt leaning against a pickup truck at a campsite, morning sun, medium close-up; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈskrʌfi/"
       }
     },
     {
       "id": "08",
       "word": "grubby",
       "chinese": "肮脏的",
-      "ipa": "ˈɡrʌbi",
+      "ipa": "/ˈɡrʌbi/",
       "image": "vocab/sloppy-people/08.webp",
       "analysis": {
-        "sense": "Rather dirty, especially hands, faces, clothes, or small things that have been touched a lot and not washed.",
-        "definition": "Dirty and grimy, especially from being handled or not washed; often used for children's hands and faces or well-worn everyday objects.",
-        "examples": [
-          "Wash those grubby hands before dinner.",
-          "He pulled a grubby ten-dollar bill out of his pocket."
-        ],
-        "forms": [
-          "grubbier",
-          "grubbiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "grub",
-            "pos": "noun",
-            "chinese": "幼虫；食物（俚语）"
-          }
-        ],
-        "synonyms": [
-          "grimy",
-          "filthy",
-          "dingy"
-        ],
-        "antonyms": [
-          "clean",
-          "spotless",
-          "pristine"
-        ],
-        "confusables": [
-          "grabby",
-          "grumpy"
-        ],
-        "history": "源自动词 grub（掘土，来自古英语）加 -y，本义『像在土里刨过一样脏』；19 世纪起固定为『脏兮兮』，尤其指手和脸上的污垢。",
-        "mnemonic": "grub 是在土里钻的幼虫：手像在土里刨过一样黑乎乎的，就是 grubby——画面就是一双脏手。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Grubby' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语常用，语气带一点嫌弃但不严厉，家长说孩子的手最典型；程度比 filthy 轻。"
-        },
+        "translation": "脏兮兮的；污迹斑斑的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国家长和日常对话里说脏手脏脸常用 grubby。",
+          "explanation": "Yes — Americans use 'grubby' naturally for hands, faces, clothes and objects made dirty by handling, and in the figurative phrase 'grubby hands'.",
           "evidence": [
-            "美国日常用语 wash your grubby hands 是饭前常见提醒",
-            "美式发音中 u 读 /ʌ/，bb 读单个 /b/"
+            "Typical uses: 'grubby fingers', 'a grubby keyboard', 'grubby little kids'.",
+            "Its tone is milder than 'filthy'; it suggests everyday grime, not disgust.",
+            "It also has a figurative sense of sordid, especially about money: 'grubby politics'."
           ]
         },
+        "terms": [
+          {
+            "term": "grubby",
+            "chinese": "脏兮兮的",
+            "ipa": "/ˈɡrʌbi/",
+            "originalMeaning": "Somewhat dirty, especially from being handled, worn or not washed. Figuratively, sordid or greedy, as in 'grubby deals'. Informal.",
+            "synonyms": [
+              "grimy",
+              "dirty",
+              "soiled",
+              "smudgy",
+              "mucky"
+            ],
+            "antonyms": [
+              "clean",
+              "spotless",
+              "freshly washed"
+            ],
+            "examples": [
+              "The kids came in from the backyard with grubby knees and muddy shoes.",
+              "Wipe down that grubby phone screen before you hold it to your face."
+            ],
+            "historicalEvolution": "From 'grub', a larva, related to the verb 'grub', to dig in the soil. 'Grubby' is recorded from the 1600s, and its usual sense, dirty from handling or neglect, from the 1800s."
+          },
+          {
+            "term": "get one's grubby hands on",
+            "chinese": "（贪婪地）弄到手",
+            "ipa": "/ɡɛt wʌnz ˈɡrʌbi ˈhændz ɑn/",
+            "originalMeaning": "To obtain or take control of something, said with disapproval of the person's greed or unworthiness. Informal and usually playful or scornful; 'grubby' is figurative here.",
+            "synonyms": [
+              "get hold of",
+              "lay hands on",
+              "grab"
+            ],
+            "antonyms": [
+              "give up",
+              "hand over"
+            ],
+            "examples": [
+              "I hid the last cookie so my brother couldn't get his grubby hands on it.",
+              "Voters worry developers will get their grubby hands on the park land."
+            ],
+            "historicalEvolution": "A twentieth-century intensified variant of 'get one's hands on', adding 'grubby' to suggest dirty, grasping hands. It is common in American conversation and opinion writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡrʌ bi",
-          "fastIpa": "ˈɡrʌbi",
-          "notes": "重音在第一音节；gr- 连读，u 读短音 /ʌ/。"
+          "slowIpa": "/ˈɡrʌ.bi/",
+          "fastIpa": "/ˈɡrʌbi/",
+          "carefulSpeakerGuide": "Two syllables: GRUB-ee, stress on the first. The vowel is 'u' as in 'cup'. Keep the b fully voiced, not a p.",
+          "fastSpeechFeatures": [
+            "In 'grubby hands', the h of 'hands' is clearly pronounced in stressed position.",
+            "In 'get his grubby hands on it', 'his' often loses its h: /ɡɛɾɪz/."
+          ],
+          "intonationAndChunking": "In 'get his GRUBby HANDS on it', the beats fall on GRUB and HANDS; 'get his' and 'on it' are quick and light.",
+          "keyDifference": "Use the short 'u' of 'cup', GRUB-ee, and do not turn it into 'grab-ee' or 'groo-bee'."
         },
-        "usageNotes": "grubby 多指『摸得脏、蹭得脏』的局部污垢（手、脸、钞票、衣领），大面积的脏用 dirty/filthy；grub 本身在美式口语里还俚指『食物』，别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "grubby",
+              "explanation": "Used before a noun (grubby hands) or after a linking verb (the towel was grubby). Comparison: grubbier, grubbiest. Noun: grubbiness. In the idiom it usually takes a possessive: 'get his/their grubby hands on'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a small child's dirt-smudged hands holding a worn plastic toy truck on a kitchen table, afternoon window light, shallow depth of field; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈɡrʌbi/"
       }
     },
     {
       "id": "09",
       "word": "dingy",
       "chinese": "昏暗肮脏的",
-      "ipa": "ˈdɪndʒi",
+      "ipa": "/ˈdɪndʒi/",
       "image": "vocab/sloppy-people/09.webp",
       "analysis": {
-        "sense": "Dull, dark, and dirty-looking; describes rooms, buildings, clothes, or colors that have lost their brightness and look neglected.",
-        "definition": "Gloomy and rather dirty; lacking brightness or freshness, used for dim rooms, faded clothes, and run-down buildings.",
-        "examples": [
-          "They lived in a dingy basement apartment with one small window.",
-          "His white shirt had turned a dingy gray."
-        ],
-        "forms": [
-          "dingier",
-          "dingiest",
-          "dingily"
-        ],
-        "wordFamily": [
-          {
-            "word": "dinge",
-            "pos": "noun",
-            "chinese": "晦暗；污迹"
-          }
-        ],
-        "synonyms": [
-          "drab",
-          "shabby",
-          "grimy"
-        ],
-        "antonyms": [
-          "bright",
-          "clean",
-          "gleaming"
-        ],
-        "confusables": [
-          "dinghy",
-          "ding"
-        ],
-        "history": "来源不确定，可能与古英语 dinge（污秽）或 dung（粪便）有关；18 世纪起表示『暗沉肮脏』，核心画面是东西失去了光泽、蒙着一层灰。",
-        "mnemonic": "dingy 和 dinghy 只差一个 h：dinghy 是小破船，dingy 是小破船的『气质』——又暗又旧又脏；记住『暗沉』是 dingy 的灵魂。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dingy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都用，形容住所和衣物时带明显的贬义；比 dirty 多一层『暗、旧、没光』的感觉。"
-        },
+        "translation": "昏暗肮脏的；暗淡发旧的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国租房和日常描写里形容老旧昏暗的房间很常见。",
+          "explanation": "Yes — 'dingy' is common in American English for dim, grimy rooms and buildings and for whites that have turned grayish.",
           "evidence": [
-            "美国租房吐槽里 dingy apartment 是高频搭配",
-            "美式发音中读 /ˈdɪndʒi/，g 不单独发音"
+            "Real estate and reviews use it for places: 'a dingy basement', 'a dingy motel room', 'a dingy bar'.",
+            "Laundry ads and talk use it for faded fabric: 'dingy whites', 'dingy socks'.",
+            "It is equally common in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "dingy",
+            "chinese": "昏暗肮脏的；暗淡发旧的",
+            "ipa": "/ˈdɪndʒi/",
+            "originalMeaning": "Gloomy, drab and somewhat dirty, lacking light or freshness; of colors or fabric, dull and grayish from age or dirt. Neutral register.",
+            "synonyms": [
+              "drab",
+              "gloomy",
+              "grimy",
+              "dreary",
+              "shabby"
+            ],
+            "antonyms": [
+              "bright",
+              "spotless",
+              "fresh",
+              "gleaming"
+            ],
+            "examples": [
+              "Their first apartment was a dingy basement unit with one tiny window.",
+              "Add some baking soda to the wash if your white towels look dingy."
+            ],
+            "historicalEvolution": "Recorded from the 1730s; its origin is uncertain. It may be connected with 'dung' or with dialect 'dinge', meaning dirt. It has kept its sense of dull, dirty gloominess since then."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɪn dʒi",
-          "fastIpa": "ˈdɪndʒi",
-          "notes": "两个音节；中间是 /ndʒ/ 连读，别读成两个分开的音节硬拼。"
+          "slowIpa": "/ˈdɪn.dʒi/",
+          "fastIpa": "/ˈdɪndʒi/",
+          "carefulSpeakerGuide": "Two syllables: DIN-jee, stress on the first. The g is soft, like j in 'jeep', not a hard g. Do not confuse it with 'dinghy', a small boat, pronounced DING-ee.",
+          "fastSpeechFeatures": [
+            "The n is pronounced at the gum ridge before /dʒ/, never as 'ng'."
+          ],
+          "intonationAndChunking": "In 'a DINgy MOtel ROOM', the beats fall on DIN, MO and ROOM, with ROOM strongest.",
+          "keyDifference": "Say DIN-jee with a soft j sound; 'DING-ee' changes the word to 'dinghy'."
         },
-        "usageNotes": "海报 gloss 写成『昏败的』，不是规范说法，本卡订正为『昏暗肮脏的』。dingy 不单指脏：光线暗、颜色发灰发旧也是 dingy。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "dingy",
+              "explanation": "Used before a noun (a dingy hallway) or after a linking verb (the walls looked dingy). Comparison: dingier, dingiest. Noun: dinginess. It describes places, light, colors and fabrics, not people."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dim basement apartment with a single small high window, yellowed walls, a bare hanging bulb and a worn gray carpet, wide shot from a corner, low natural light; no people; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈdɪndʒi/"
       }
     },
     {
       "id": "10",
       "word": "shabby",
       "chinese": "破败的",
-      "ipa": "ˈʃæbi",
+      "ipa": "/ˈʃæbi/",
       "image": "vocab/sloppy-people/10.webp",
       "analysis": {
-        "sense": "Old, worn, and in poor condition from use and neglect; also used for behavior that is unfair or ungenerous.",
-        "definition": "In bad condition because of age, wear, and lack of care; describes clothes, furniture, and buildings, and unfair treatment of people.",
-        "examples": [
-          "He wore a shabby old coat with a torn pocket.",
-          "It was a shabby way to treat such a loyal employee."
-        ],
-        "forms": [
-          "shabbier",
-          "shabbiest",
-          "shabbily"
-        ],
-        "wordFamily": [
-          {
-            "word": "shabbiness",
-            "pos": "noun",
-            "chinese": "破旧；寒酸"
-          }
-        ],
-        "synonyms": [
-          "ragged",
-          "worn-out",
-          "scruffy"
-        ],
-        "antonyms": [
-          "new",
-          "smart",
-          "well-kept"
-        ],
-        "confusables": [
-          "shaky",
-          "chubby"
-        ],
-        "history": "源自古英语 sceabb（疥疮、结痂）加 -y，本义『结着痂的、粗糙的』；17 世纪起引申为衣物家具『破旧不堪』，后又引申出待人『寒酸刻薄』。",
-        "mnemonic": "shabby 的出身是『结痂的皮肤』：东西旧到像结了痂、起了皮，就是 shabby——破败感从皮肤感来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Shabby' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语书面通用；形容东西是『破旧』，形容待人接物是『寒酸、不厚道』，后一义在口语里也很常见。"
-        },
+        "translation": "破旧的；寒酸的；不厚道的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人形容旧衣服旧家具和不厚道的待遇都用 shabby。",
+          "explanation": "Yes — 'shabby' is fully natural in American English for worn-out clothes, furniture and buildings, and it appears in the American idiom 'not too shabby'.",
           "evidence": [
-            "美国口语里 not too shabby 是固定说法，意思是『还不错』",
-            "美式发音中 a 读 /æ/，bb 读单个 /b/"
+            "Common pairings: 'a shabby coat', 'a shabby motel', 'shabby furniture'.",
+            "'Not too shabby' is a frequent informal American compliment meaning 'pretty good'.",
+            "'Shabby treatment' means unfair, ungenerous treatment, used in both American and British English."
           ]
         },
+        "terms": [
+          {
+            "term": "shabby",
+            "chinese": "破旧的；寒酸的",
+            "ipa": "/ˈʃæbi/",
+            "originalMeaning": "In poor condition from long use and lack of care, or dressed in worn clothes; also, of behavior, mean or unfair. Neutral register.",
+            "synonyms": [
+              "worn",
+              "threadbare",
+              "run-down",
+              "tatty",
+              "dilapidated"
+            ],
+            "antonyms": [
+              "new",
+              "smart",
+              "well-kept",
+              "pristine"
+            ],
+            "examples": [
+              "He wore the same shabby corduroy jacket to every faculty meeting.",
+              "Laying her off by email after twenty years was a shabby way to treat her."
+            ],
+            "historicalEvolution": "Formed in the 1600s from the now obsolete 'shab', a scab, from Old English sceabb. It first meant scabby or mean, then shifted to worn and run-down."
+          },
+          {
+            "term": "not too shabby",
+            "chinese": "相当不错",
+            "ipa": "/ˌnɑt tu ˈʃæbi/",
+            "originalMeaning": "Pretty good; better than expected. An informal, understated American compliment, often slightly playful.",
+            "synonyms": [
+              "not bad",
+              "pretty good",
+              "respectable",
+              "impressive"
+            ],
+            "antonyms": [
+              "disappointing",
+              "lousy"
+            ],
+            "examples": [
+              "A 15 percent raise in your first year? Not too shabby.",
+              "We finished the half marathon in under two hours, which is not too shabby for beginners."
+            ],
+            "historicalEvolution": "An understatement built on 'shabby', popular in American speech since the late 1900s. It works like 'not bad', praising by denying the opposite."
+          },
+          {
+            "term": "shabby chic",
+            "chinese": "做旧风；旧式田园风",
+            "ipa": "/ˈʃæbi ˈʃik/",
+            "originalMeaning": "A decorating style that uses furniture and fabrics that look old, faded or worn on purpose, often painted white or pastel, for a soft, vintage effect.",
+            "synonyms": [
+              "distressed style",
+              "vintage style",
+              "farmhouse style"
+            ],
+            "antonyms": [
+              "minimalist",
+              "sleek modern"
+            ],
+            "examples": [
+              "She painted the dresser white and sanded the edges for a shabby chic look.",
+              "The café is decorated in shabby chic, with mismatched chairs and lace curtains."
+            ],
+            "historicalEvolution": "The name for this style dates from the 1980s and became widely known in the 1990s, especially through home-decor stores and books. It pairs 'shabby' with 'chic', from French, meaning stylish."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃæ bi",
-          "fastIpa": "ˈʃæbi",
-          "notes": "重音在第一音节；开头 sh 读 /ʃ/，别读成 /s/。"
+          "slowIpa": "/ˈʃæ.bi/",
+          "fastIpa": "/ˈʃæbi/",
+          "carefulSpeakerGuide": "Two syllables: SHAB-ee, stress on the first. The vowel is the wide, flat American 'a' of 'cat', not 'ah'. Start with 'sh', with rounded lips.",
+          "fastSpeechFeatures": [
+            "In 'not too shabby', the t of 'not' is held and merges with the t of 'too': /nɑt̚ tə/ or /nɑtə/.",
+            "'Too' often weakens to /tə/ in fast speech."
+          ],
+          "intonationAndChunking": "In 'not too SHABby', the main stress and a falling tone land on SHAB.",
+          "keyDifference": "Open the mouth wide for the 'a' of 'cat': SHAB-ee, not 'shub-ee' or 'shah-bee'."
         },
-        "usageNotes": "注意反着用的固定说法 Not too shabby!（还不错嘛）；shabby chic（破旧时尚风）是装修风格名，不带贬义。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "shabby",
+              "explanation": "Used before a noun (a shabby sofa) or after a linking verb (the hotel looked shabby). Comparison: shabbier, shabbiest. Adverb: shabbily, as in 'shabbily dressed' or 'treated shabbily'. Noun: shabbiness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elderly man in a worn, faded tweed jacket with frayed cuffs sitting on a park bench, autumn leaves around him, soft afternoon light, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈʃæbi/"
       }
     },
     {
       "id": "11",
       "word": "disheveled",
       "chinese": "蓬乱的",
-      "ipa": "dɪˈʃɛvəld",
+      "ipa": "/dɪˈʃɛvl̩d/",
       "image": "vocab/sloppy-people/11.webp",
       "analysis": {
-        "sense": "Untidy and messy in appearance, especially hair and clothes that look rumpled, as after sleep, travel, or a rush.",
-        "definition": "Having hair, clothes, or a general appearance that is very untidy and out of place; often suggests someone just woke up or rushed out.",
-        "examples": [
-          "He arrived disheveled, with his shirt untucked and hair everywhere.",
-          "She looked tired and disheveled after the red-eye flight."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "dishevel",
-            "pos": "verb",
-            "chinese": "使蓬乱；使不整洁"
-          }
-        ],
-        "synonyms": [
-          "unkempt",
-          "rumpled",
-          "messy"
-        ],
-        "antonyms": [
-          "neat",
-          "tidy",
-          "well-groomed"
-        ],
-        "confusables": [
-          "dishevelled"
-        ],
-        "history": "源自古法语 deschevelé（头发散乱的），由 des-（去掉）加 chevel（头发，来自拉丁语 capillus）构成，字面就是『头发失去了束缚』；15 世纪起在英语里专指仪容蓬乱。",
-        "mnemonic": "disheveled 的词根是『头发』：头发没梳、衣服没整，整个人像刚从被窝里被拽出来——画面感就是词义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Disheveled' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "比 messy 更具体、略书面，专指人的仪容（头发、衣着）；新闻和叙述里形容政客、旅客出场状态时很常见。"
-        },
+        "translation": "凌乱的；蓬头垢面的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，但拼写有别：美式拼 disheveled（一个 l），英式多拼 dishevelled（两个 l）；本卡用美式拼写。",
+          "status": "american",
+          "explanation": "Yes — 'disheveled' is standard American English, and this one-l spelling is the American form; British English writes 'dishevelled'.",
           "evidence": [
-            "美国出版物一律拼作 disheveled",
-            "美国新闻里形容通宵或长途飞行后的人物常用 disheveled"
+            "American dictionaries and newspapers use 'disheveled'; British style uses 'dishevelled'.",
+            "It is a common descriptive word in American writing: 'disheveled hair', 'looking disheveled after the flight'.",
+            "In speech Americans also say 'a mess' or 'rumpled' for the same look."
           ]
         },
+        "terms": [
+          {
+            "term": "disheveled",
+            "chinese": "凌乱的；蓬乱的",
+            "ipa": "/dɪˈʃɛvəld/",
+            "originalMeaning": "Untidy in appearance, especially with hair messed up and clothes rumpled, as after sleep, travel, a struggle or a rush. Neutral to slightly formal.",
+            "synonyms": [
+              "rumpled",
+              "tousled",
+              "unkempt",
+              "bedraggled",
+              "messy"
+            ],
+            "antonyms": [
+              "neat",
+              "well-groomed",
+              "put-together",
+              "polished"
+            ],
+            "examples": [
+              "He arrived disheveled and out of breath, ten minutes after the meeting started.",
+              "She looked a little disheveled after the red-eye flight from Seattle."
+            ],
+            "historicalEvolution": "From Old French deschevelé, 'with hair in disorder', from des- 'apart' and chevel 'hair', from Latin capillus. In late Middle English it described loose, uncombed hair, then untidy appearance generally. The verb 'dishevel' is a later back-formation and is rare."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈʃɛ vəld",
-          "fastIpa": "dɪˈʃɛvəld",
-          "notes": "重音在第二音节；sh 读 /ʃ/，尾音 -eled 弱化成 /əld/，别逐字读。"
+          "slowIpa": "/dɪ.ˈʃɛ.vəld/",
+          "fastIpa": "/dɪˈʃɛvl̩d/",
+          "carefulSpeakerGuide": "Three syllables: dih-SHEV-uld, stress on the second. The middle sound is 'sh', not 's'. Use a real v and finish with a dark l plus d.",
+          "fastSpeechFeatures": [
+            "The last syllable becomes a syllabic dark l: /vl̩d/.",
+            "The first syllable reduces to a quick /dɪ/."
+          ],
+          "intonationAndChunking": "In 'looking diSHEVeled', the main stress falls on SHEV.",
+          "keyDifference": "Stress SHEV and keep the final 'ld' cluster: dih-SHEV-uld, not 'DIS-hev-eled'."
         },
-        "usageNotes": "disheveled 几乎只形容人（和人的头发、衣着），不说房间；房间乱用 messy。美式拼写只有一个 l，写两个 l 是英式。"
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "disheveled",
+              "explanation": "Shaped like a past participle but used as an ordinary adjective: 'a disheveled man', 'he looked disheveled'. The verb 'dishevel' is rare, so learners should not build tenses from it. Comparison: 'more disheveled'. British spelling: dishevelled."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young businessman rushing out of an apartment building in the morning with his tie askew, shirt half untucked and hair sticking up, holding a coffee cup, medium shot on a city sidewalk, natural morning light; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/dɪˈʃɛvl̩d/"
       }
     },
     {
       "id": "12",
       "word": "unkempt",
       "chinese": "不修边幅的",
-      "ipa": "ʌnˈkɛmpt",
+      "ipa": "/ʌnˈkɛmt/",
       "image": "vocab/sloppy-people/12.webp",
       "analysis": {
-        "sense": "Untidy and not well cared for, especially hair, beards, or a person's whole appearance; also used for overgrown gardens.",
-        "definition": "Not combed or properly maintained; describes hair, appearance, or places like yards that look neglected and overgrown.",
-        "examples": [
-          "He had an unkempt beard and hadn't cut his hair in months.",
-          "The house sat behind an unkempt yard full of weeds."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "kempt",
-            "pos": "adjective",
-            "chinese": "整洁的（现多见于幽默用法）"
-          }
-        ],
-        "synonyms": [
-          "disheveled",
-          "untidy",
-          "scruffy"
-        ],
-        "antonyms": [
-          "neat",
-          "well-groomed",
-          "tidy"
-        ],
-        "confusables": [
-          "unknown",
-          "attempt"
-        ],
-        "history": "由 un- 加古英语 cemned（梳过的，来自 cemban，梳头）派生的 kempt 构成，字面『没梳过头的』；16 世纪起从头发扩展到整体仪容和疏于打理的庭院。",
-        "mnemonic": "unkempt 的核心动作是『没梳头』：kempt 是梳整齐的，加 un- 就是头发胡子全没打理——不修边幅从头开始。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Unkempt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "略正式但口语里也常见，是形容成年人仪容邋遢最准的一个词；语气是客观描述，不带 sloppy 的调侃。"
-        },
+        "translation": "蓬乱的；不修边幅的；疏于打理的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场和日常描述里形容仪容时很常用。",
+          "explanation": "Yes — 'unkempt' is standard American English, a slightly formal, descriptive word for hair, beards, appearance and neglected yards.",
           "evidence": [
-            "美国职场着装讨论里 unkempt appearance 是常见表述",
-            "美式发音中结尾 -pt 干脆收住"
+            "Common in American writing and news: 'unkempt hair', 'an unkempt beard', 'unkempt lawns'.",
+            "In conversation Americans often say 'messy', 'scruffy' or 'overgrown' instead.",
+            "The positive form 'kempt' exists but is rare and usually humorous."
           ]
         },
+        "terms": [
+          {
+            "term": "unkempt",
+            "chinese": "蓬乱的；不修边幅的",
+            "ipa": "/ʌnˈkɛmpt/",
+            "originalMeaning": "Not combed, groomed or maintained; of hair or a person, messy and uncared-for; of a yard or garden, overgrown. Neutral to slightly formal.",
+            "synonyms": [
+              "disheveled",
+              "scruffy",
+              "ungroomed",
+              "messy",
+              "overgrown"
+            ],
+            "antonyms": [
+              "well-groomed",
+              "neat",
+              "manicured",
+              "tidy"
+            ],
+            "examples": [
+              "He came back from the fishing trip with an unkempt beard and a sunburn.",
+              "The city fined the owners for the unkempt lawn and broken fence."
+            ],
+            "historicalEvolution": "Built from un- plus 'kempt', the old past participle of dialect 'kemb', to comb, from Old English cemban. 'Kempt' itself faded from use, so 'unkempt' now survives mostly on its own, extended from uncombed hair to anything neglected."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌn ˈkɛmpt",
-          "fastIpa": "ʌnˈkɛmpt",
-          "notes": "重音在第二音节；结尾 -mpt 三个辅音要收住，别加元音读成『普特』。"
+          "slowIpa": "/ʌn.ˈkɛmpt/",
+          "fastIpa": "/ʌnˈkɛmt/",
+          "carefulSpeakerGuide": "Two syllables: un-KEMPT, stress on the second. Say the full ending 'mpt': close the lips for m and p, then release a light t. Do not add a vowel after t.",
+          "fastSpeechFeatures": [
+            "In fluent speech the p in 'mpt' is often barely heard, so it sounds like 'un-KEMT'.",
+            "Before a consonant, as in 'unkempt hair', the final t is unreleased."
+          ],
+          "intonationAndChunking": "In 'unKEMPT HAIR', both words are stressed, with HAIR carrying the main beat.",
+          "keyDifference": "Keep the final consonant cluster tight and do not add a vowel: un-KEMPT, not 'un-kemp-tuh'."
         },
-        "usageNotes": "unkempt 的反义 kempt 单独几乎不用（只在幽默说法里出现）；它侧重『长期没打理』，刚睡醒的临时蓬乱用 disheveled 更贴。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "unkempt",
+              "explanation": "Used before a noun (unkempt hair) or after a linking verb (the yard looked unkempt). Comparison: 'more unkempt'. Although it comes from an old past participle, there is no verb 'unkemp'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a suburban house with a badly overgrown front lawn, tall weeds through the cracked walkway and untrimmed hedges, next to neatly mowed neighboring yards, wide shot from the street, overcast daylight; no people; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ʌnˈkɛmt/"
       }
     },
     {
       "id": "13",
       "word": "filthy",
       "chinese": "污秽的",
-      "ipa": "ˈfɪlθi",
+      "ipa": "/ˈfɪlθi/",
       "image": "vocab/sloppy-people/13.webp",
       "analysis": {
-        "sense": "Extremely dirty — the strong word for dirt that disgusts you; also used for obscene language and very bad weather or moods.",
-        "definition": "Very dirty, to a disgusting degree; also describes obscene words or jokes, and informally means extremely, as in filthy rich.",
-        "examples": [
-          "The bathroom was absolutely filthy.",
-          "He has a filthy mouth — he swears constantly."
-        ],
-        "forms": [
-          "filthier",
-          "filthiest",
-          "filthily"
-        ],
-        "wordFamily": [
-          {
-            "word": "filth",
-            "pos": "noun",
-            "chinese": "污秽；污物"
-          }
-        ],
-        "synonyms": [
-          "dirty",
-          "grimy",
-          "squalid"
-        ],
-        "antonyms": [
-          "clean",
-          "spotless",
-          "pure"
-        ],
-        "confusables": [
-          "filter",
-          "fifty"
-        ],
-        "history": "源自古英语 fylth（污秽，来自 ful，腐烂的）加 -y；从中世纪起就是英语里表示『脏到恶心』的强词，后来才发展出『下流的』和俚语里的强调用法。",
-        "mnemonic": "filthy 是 dirty 的『满格版』：filth 是名词『污秽物』，加 -y 就是浑身沾满污秽——脏的程度表里它排最前。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Filthy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语高频强词，嫌弃感明显；filthy language 指脏话，filthy rich 是口语里『富得流油』，褒贬看语境。"
-        },
+        "translation": "极脏的；污秽的；下流的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；filthy rich 这一强调说法在美国口语里尤其常见。",
+          "explanation": "Yes — 'filthy' is the everyday American word for extremely, disgustingly dirty, and it also appears in 'filthy rich' and for obscene language.",
           "evidence": [
-            "美国口语固定说法 filthy rich 表示非常有钱",
-            "美式发音中 th 读清齿擦音 /θ/，舌尖要轻咬"
+            "Americans use it for strong disgust: 'filthy bathrooms', 'a filthy kitchen'.",
+            "'Filthy rich' is a common informal intensifier meaning extremely wealthy.",
+            "It also means obscene: 'a filthy joke', 'a filthy mouth'.",
+            "As slang it can mean impressively skilled in sports talk, as in 'that pitch was filthy'."
           ]
         },
+        "terms": [
+          {
+            "term": "filthy",
+            "chinese": "极脏的；污秽的",
+            "ipa": "/ˈfɪlθi/",
+            "originalMeaning": "Extremely dirty, to a disgusting degree; also obscene or morally offensive. Neutral to informal; stronger than 'dirty'.",
+            "synonyms": [
+              "grimy",
+              "foul",
+              "squalid",
+              "disgusting",
+              "obscene"
+            ],
+            "antonyms": [
+              "spotless",
+              "immaculate",
+              "clean"
+            ],
+            "examples": [
+              "The gas station restroom was so filthy that I decided to wait.",
+              "His jeans were filthy after a whole day of digging in the garden."
+            ],
+            "historicalEvolution": "From 'filth', Old English fȳlþ, 'foulness', formed from fūl 'foul'. 'Filthy' has meant disgustingly dirty since Middle English, and the obscene and morally corrupt senses developed early alongside it."
+          },
+          {
+            "term": "filthy rich",
+            "chinese": "非常有钱的；富得流油",
+            "ipa": "/ˈfɪlθi ˈrɪtʃ/",
+            "originalMeaning": "Extremely wealthy, often with a hint of envy or disapproval. Informal; here 'filthy' works only as an intensifier.",
+            "synonyms": [
+              "loaded",
+              "rolling in money",
+              "super rich",
+              "wealthy"
+            ],
+            "antonyms": [
+              "broke",
+              "dirt poor",
+              "penniless"
+            ],
+            "examples": [
+              "The show follows a filthy rich family fighting over their media empire.",
+              "He got filthy rich selling software and bought an island."
+            ],
+            "historicalEvolution": "Recorded from the early 1900s, using 'filthy' as an intensifier with a suggestion that the wealth is excessive or tainted, in the spirit of the older phrase 'filthy lucre'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɪl θi",
-          "fastIpa": "ˈfɪlθi",
-          "notes": "重音在第一音节；l 后接 /θ/ 时舌尖迅速移到齿间，别读成 /s/。"
+          "slowIpa": "/ˈfɪl.θi/",
+          "fastIpa": "/ˈfɪlθi/",
+          "carefulSpeakerGuide": "Two syllables: FILL-thee, stress on the first. The 'th' is voiceless: put the tongue tip lightly between the teeth and blow air, not s or f. The l before it is dark.",
+          "fastSpeechFeatures": [
+            "The l is a dark l made with the back of the tongue raised, leading straight into /θ/.",
+            "In 'filthy rich', the two words are linked with no pause: /ˈfɪlθiˈrɪtʃ/."
+          ],
+          "intonationAndChunking": "In 'FILTHy RICH', both words are stressed, with a slight rise on FILTH and a fall on RICH.",
+          "keyDifference": "Make a true voiceless 'th': FILL-thee, not 'fil-see' or 'fil-fee'."
         },
-        "usageNotes": "程度排序：dirty < grubby/grimy < filthy；对朋友开玩笑可以，对服务人员或正式场合说 filthy 会显得很冲。"
+        "grammar": {
+          "structure": "Adjective (gradable); also an informal intensifying adverb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "filthy",
+              "explanation": "Used before a noun (a filthy rag) or after a linking verb (the floor was filthy). Comparison: filthier, filthiest. Noun: filth. In 'filthy rich' it works as an adverb meaning 'extremely', but only in a few set phrases."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in work clothes covered in mud and grease from head to toe standing in a garage doorway, holding dirty gloves, late afternoon light, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈfɪlθi/"
       }
     },
     {
       "id": "14",
       "word": "dirty",
       "chinese": "脏的",
-      "ipa": "ˈdɝti",
+      "ipa": "/ˈdɝɾi/",
       "image": "vocab/sloppy-people/14.webp",
       "analysis": {
-        "sense": "Covered in dirt or marks; the basic everyday word for not clean — also used for unfair tactics and obscene content.",
-        "definition": "Not clean; marked with dirt or stains. Also describes unfair or dishonest behavior, and jokes or language that are obscene.",
-        "examples": [
-          "Don't put your dirty shoes on the couch.",
-          "That was a dirty trick to pull on your own teammate."
-        ],
-        "forms": [
-          "dirtier",
-          "dirtiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "dirt",
-            "pos": "noun",
-            "chinese": "泥土；污垢"
-          },
-          {
-            "word": "dirty",
-            "pos": "verb",
-            "chinese": "弄脏"
-          }
-        ],
-        "synonyms": [
-          "filthy",
-          "soiled",
-          "stained"
-        ],
-        "antonyms": [
-          "clean",
-          "spotless",
-          "pure"
-        ],
-        "confusables": [
-          "thirty",
-          "duty"
-        ],
-        "history": "源自 dirt（泥土、污垢，来自古诺尔斯语 drit，泥泞、排泄物）加 -y；14 世纪起就是英语里最基础的『脏』，后引申出『卑鄙的、下流的』等义。",
-        "mnemonic": "dirty 就是 dirt（土）加 -y：沾了土就是脏——最基础的词配最直白的画面，不用绕弯子记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dirty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词，老少咸宜；dirty joke/dirty word 指带颜色的笑话和脏话，dirty look 指瞪人的一眼。"
-        },
+        "translation": "脏的；不干净的；下流的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共同的最基础『脏』词；海报给的 IPA 是英式读法（无 r 音），本卡按美式订正为 /ˈdɝti/。",
+          "explanation": "Yes — 'dirty' is the basic everyday American word for not clean, and it is also common in idioms such as 'a dirty look' and 'dirty laundry'.",
           "evidence": [
-            "美国日常口语里 dirty laundry 还喻指不可外扬的家丑",
-            "美式发音中 ir 读儿化元音 /ɝ/，带明显的 r 音"
+            "Everyday uses: 'dirty dishes', 'dirty clothes', 'dirty hands'.",
+            "Figurative senses are frequent: 'dirty tricks', 'a dirty joke', 'dirty money'.",
+            "'Give someone a dirty look' is the standard American way to describe an angry glance."
           ]
         },
+        "terms": [
+          {
+            "term": "dirty",
+            "chinese": "脏的；不干净的",
+            "ipa": "/ˈdɝti/",
+            "originalMeaning": "Covered or marked with dirt, stains or germs; not clean. Also unfair or dishonest, and obscene. The most basic, neutral word for this idea.",
+            "synonyms": [
+              "unclean",
+              "soiled",
+              "grimy",
+              "filthy",
+              "stained"
+            ],
+            "antonyms": [
+              "clean",
+              "spotless",
+              "washed"
+            ],
+            "examples": [
+              "Leave your dirty boots on the porch, please.",
+              "The sink is full of dirty dishes again."
+            ],
+            "historicalEvolution": "From 'dirt', Middle English drit, 'excrement, mud', borrowed from Old Norse drit. The sounds were later swapped, giving 'dirt'. 'Dirty' is recorded from the 1400s, and the senses 'obscene' and 'dishonest' developed by the 1500s and 1600s."
+          },
+          {
+            "term": "dirty look",
+            "chinese": "白眼；不满的眼神",
+            "ipa": "/ˈdɝti ˈlʊk/",
+            "originalMeaning": "An angry or disapproving glance at someone. Usually used with 'give' or 'get': 'She gave me a dirty look.' Informal.",
+            "synonyms": [
+              "glare",
+              "scowl",
+              "evil eye",
+              "side-eye"
+            ],
+            "antonyms": [
+              "warm smile",
+              "approving nod"
+            ],
+            "examples": [
+              "The guy in front of me gave me a dirty look when my phone rang during the movie.",
+              "I got a few dirty looks for bringing a crying baby into the restaurant."
+            ],
+            "historicalEvolution": "Recorded from the early 1900s, especially in American English, using 'dirty' in its sense of unpleasant or hostile."
+          },
+          {
+            "term": "air one's dirty laundry",
+            "chinese": "家丑外扬",
+            "ipa": "/ˈɛr wʌnz ˈdɝti ˈlɔndri/",
+            "originalMeaning": "To discuss private, embarrassing problems, especially family or company conflicts, in public. Literally, to hang soiled clothes outside where everyone can see them.",
+            "synonyms": [
+              "wash one's dirty linen in public",
+              "go public",
+              "spill the tea"
+            ],
+            "antonyms": [
+              "keep it in the family",
+              "keep it private"
+            ],
+            "examples": [
+              "The two founders aired their dirty laundry on social media for a week.",
+              "My mom hates it when relatives air the family's dirty laundry at Thanksgiving."
+            ],
+            "historicalEvolution": "An American variant of the older 'wash one's dirty linen in public', which goes back to a saying popularized in the 1800s and associated with Napoleon. Americans more often say 'laundry' than 'linen'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɝ ti",
-          "fastIpa": "ˈdɝti",
-          "notes": "美式读法核心是儿化音 /ɝ/：舌尖微卷，一个音节把 ir 读完；海报标的 [dɜːti] 是英式无 r 读法，已订正。"
+          "slowIpa": "/ˈdɝ.ti/",
+          "fastIpa": "/ˈdɝɾi/",
+          "carefulSpeakerGuide": "Two syllables: DUR-tee, stress on the first. The first vowel is the r-colored sound of 'bird', with the tongue bunched; do not say 'dee' or 'dah'.",
+          "fastSpeechFeatures": [
+            "The t after r and before an unstressed vowel becomes a flap, so it sounds like 'DUR-dee'.",
+            "In 'dirty laundry', the two words link smoothly: /ˈdɝɾiˈlɔndri/."
+          ],
+          "intonationAndChunking": "In 'a DIRty LOOK', the stress is strong on both, with the main fall on LOOK; in 'air your DIRty LAUNdry', the beats fall on DIR and LAUN.",
+          "keyDifference": "Make the r-colored 'ur' vowel of 'bird' and flap the t: DUR-dee, not 'der-tee' with a hard t."
         },
-        "usageNotes": "dirty 是这一组里最中性的基础词，程度最轻；真想强调恶心用 filthy。dirty 还是动词（弄脏），如 Don't dirty your new shirt。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "dirty",
+              "explanation": "Used before a noun (dirty socks) or after a linking verb (my hands are dirty). Comparison: dirtier, dirtiest. 'Get dirty' means become dirty. It is also a verb: 'Don't dirty your shoes' (dirties, dirtied, dirtying). Noun: dirt."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a kitchen sink overflowing with dirty plates, greasy pans and coffee mugs, crumbs on the counter, warm evening light from a window, medium close-up; no people; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈdɝɾi/"
       }
     },
     {
       "id": "15",
       "word": "stained",
       "chinese": "有污渍的",
-      "ipa": "steɪnd",
+      "ipa": "/steɪnd/",
       "image": "vocab/sloppy-people/15.webp",
       "analysis": {
-        "sense": "Marked with a stain — a patch of color or dirt that is hard to remove; used for clothes, teeth, carpets, and documents.",
-        "definition": "Having a stain or stains on it; describes fabric, teeth, wood, or surfaces marked by something spilled, absorbed, and not fully cleaned off.",
-        "examples": [
-          "His shirt was stained with coffee.",
-          "Years of smoking left his teeth stained."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "stain",
-            "pos": "noun",
-            "chinese": "污渍；污点"
-          },
-          {
-            "word": "stainless",
-            "pos": "adjective",
-            "chinese": "不锈的；无污点的"
-          }
-        ],
-        "synonyms": [
-          "spotted",
-          "soiled",
-          "discolored"
-        ],
-        "antonyms": [
-          "clean",
-          "spotless",
-          "unstained"
-        ],
-        "confusables": [
-          "strained",
-          "sustained"
-        ],
-        "history": "源自动词 stain，来自古法语 desteindre（褪色、染色），再上溯拉丁语 dis- 加 tingere（染）；本义是液体渗进材料留下的痕迹，stained 就是『留下了去不掉的印子』。",
-        "mnemonic": "stain 的画面是咖啡渗进白衬衫：洗也洗不掉的那一块印子，就是 stained 和其他『脏』的区别——它是点状的、渗进去的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Stained' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语常用，多指具体的点状污渍；stained glass（彩绘玻璃）是中性专名，不带贬义。"
-        },
+        "translation": "有污渍的；沾上污迹的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国洗衣和家居语境里 stain/stained 是高频词。",
+          "explanation": "Yes — 'stained' is the normal American word for clothes, carpets, teeth or surfaces marked by something spilled or absorbed.",
           "evidence": [
-            "美国洗衣产品广告里 remove stains 是核心卖点说法",
-            "美式发音中 ai 读双元音 /eɪ/，尾音 -ed 读 /d/"
+            "Everyday uses: 'a stained shirt', 'stained teeth', 'a coffee-stained mug'.",
+            "Compounds with a noun in front are very common: 'coffee-stained', 'ink-stained', 'grass-stained'.",
+            "'Stained glass' uses a different sense, colored glass in windows, not dirt."
           ]
         },
+        "terms": [
+          {
+            "term": "stained",
+            "chinese": "有污渍的",
+            "ipa": "/steɪnd/",
+            "originalMeaning": "Marked with a patch of color or dirt that has soaked in and is hard to remove, such as coffee, wine, sweat or ink. Neutral register.",
+            "synonyms": [
+              "soiled",
+              "spotted",
+              "discolored",
+              "marked",
+              "blotched"
+            ],
+            "antonyms": [
+              "spotless",
+              "clean",
+              "unblemished"
+            ],
+            "examples": [
+              "I can't wear this shirt to the meeting; the collar is stained.",
+              "Years of coffee left his teeth stained, so he finally booked a whitening."
+            ],
+            "historicalEvolution": "From the verb 'stain', late Middle English, shortened from 'distain', from Old French desteindre, 'to take away the color'. The meaning shifted from discoloring to marking with a spot, and 'stained' is its past participle used as an adjective."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "steɪnd",
-          "fastIpa": "steɪnd",
-          "notes": "只有一个音节；st- 连读，-ed 在 /n/ 后读 /d/，别读成两个音节。"
+          "slowIpa": "/steɪnd/",
+          "fastIpa": "/steɪnd/",
+          "carefulSpeakerGuide": "One syllable: STAYND. Start with 'st' and no vowel before or after s. The vowel is the 'ay' of 'day'. Finish with n plus a light d; the -ed adds no extra syllable.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated, so it sounds softer than t at the start of a word.",
+            "Before a consonant, as in 'stained shirt', the final d may be barely released."
+          ],
+          "intonationAndChunking": "In 'a STAINED SHIRT', both words are stressed, with the main beat on SHIRT unless you are contrasting 'stained' with 'clean'.",
+          "keyDifference": "Say it as one syllable, STAYND, without adding '-ed' as a separate syllable."
         },
-        "usageNotes": "stained 强调『有去不掉的印子』，不等于整体脏：一件衬衫可以很干净但有一块 stained 的领口。注意和 strained（拉伤的；紧张的）拼写只差一个字母。"
+        "grammar": {
+          "structure": "Participial adjective",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "stained",
+              "explanation": "The past participle of the verb 'stain', used as an adjective before a noun (a stained carpet) or after a linking verb (the rug is stained). It combines with nouns: coffee-stained, sweat-stained. Related: the noun 'stain' (a wine stain) and 'stain-resistant'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a white dress shirt collar and front with a large brown coffee stain, the shirt laid on a laundry room counter beside a stain remover bottle without a label, soft daylight; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/steɪnd/"
       }
     },
     {
       "id": "16",
       "word": "smudged",
       "chinese": "弄脏的",
-      "ipa": "smʌdʒd",
+      "ipa": "/smʌdʒd/",
       "image": "vocab/sloppy-people/16.webp",
       "analysis": {
-        "sense": "Made dirty or blurred by being rubbed or smeared; used for makeup, ink, fingerprints, glasses, and photos.",
-        "definition": "With a dirty mark or blurred area caused by rubbing; describes smeared makeup, ink, lipstick, or a blurry print or photo.",
-        "examples": [
-          "Her mascara was smudged after she cried.",
-          "The window was smudged with fingerprints."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "smudge",
-            "pos": "noun",
-            "chinese": "污迹；模糊的痕迹"
-          }
-        ],
-        "synonyms": [
-          "smeared",
-          "stained",
-          "blurred"
-        ],
-        "antonyms": [
-          "clean",
-          "crisp",
-          "clear"
-        ],
-        "confusables": [
-          "smuggled",
-          "snug"
-        ],
-        "history": "源自 smudge（污迹、涂抹，来历不确定，可能与中古英语的方言词有关），16 世纪起指被擦蹭出的脏印；smudged 强调『被蹭花、蹭糊』这个动作结果。",
-        "mnemonic": "smudged 的画面是手指蹭过湿墨：字迹糊了、妆花了——凡是『被蹭糊的脏』都是 smudged。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Smudged' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语常用，尤其化妆、眼镜、屏幕、字迹这些『蹭花』场景；比 stained 更强调摩擦和模糊感。"
-        },
+        "translation": "被蹭脏的；被抹花的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常里形容妆花了、眼镜脏了时很常用。",
+          "explanation": "Yes — 'smudged' is the normal American word for makeup, ink, glasses or screens blurred or marked by rubbing.",
           "evidence": [
-            "美国美妆语境里 smudged eyeliner 是高频说法",
-            "美式发音中 u 读 /ʌ/，-dged 读 /dʒd/ 一带而过"
+            "Common pairings: 'smudged mascara', 'smudged eyeliner', 'smudged glasses', 'smudged ink'.",
+            "Beauty product ads in the US often promise 'smudge-proof' or 'won't smudge' makeup.",
+            "It describes a blurred mark from rubbing, unlike 'stained', which suggests something soaked in."
           ]
         },
+        "terms": [
+          {
+            "term": "smudged",
+            "chinese": "被蹭脏的；被抹花的",
+            "ipa": "/smʌdʒd/",
+            "originalMeaning": "Marked with a blurry, dirty streak, or blurred, because something was rubbed or touched before it dried. Neutral register.",
+            "synonyms": [
+              "smeared",
+              "blurred",
+              "streaked",
+              "smeary"
+            ],
+            "antonyms": [
+              "crisp",
+              "clean",
+              "sharp",
+              "spotless"
+            ],
+            "examples": [
+              "Her mascara was smudged after she cried through the whole movie.",
+              "I can't read the signature; the ink got smudged."
+            ],
+            "historicalEvolution": "From the verb 'smudge', recorded in late Middle English with the sense 'to soil, blacken'. Its origin is uncertain. 'Smudged' is its past participle used as an adjective."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "smʌdʒd",
-          "fastIpa": "smʌdʒd",
-          "notes": "只有一个音节；sm- 连读开头，结尾 /dʒd/ 两个辅音挤在一起，读快了一带而过即可。"
+          "slowIpa": "/smʌdʒd/",
+          "fastIpa": "/smʌdʒd/",
+          "carefulSpeakerGuide": "One syllable: SMUJD. Start with 'sm' and no vowel in between. The vowel is 'u' as in 'cup'. End with the j sound of 'judge' plus a light d; the -ed is not a separate syllable.",
+          "fastSpeechFeatures": [
+            "The final /dʒd/ cluster often has a weak, unreleased d before a consonant, as in 'smudged lipstick'."
+          ],
+          "intonationAndChunking": "In 'SMUDGED maSCAra', the main beat falls on SCA in 'mascara', with a strong secondary stress on SMUDGED.",
+          "keyDifference": "Keep it one syllable with both final sounds: SMUJD, not 'smud-jid' or 'smudge'."
         },
-        "usageNotes": "smudged 是『蹭出来的脏和糊』：妆花了、字蹭糊了、玻璃上全是指纹印；液体渗进去的印子用 stained。"
+        "grammar": {
+          "structure": "Participial adjective",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "smudged",
+              "explanation": "The past participle of 'smudge', used before a noun (smudged glasses) or after a linking verb (my lipstick is smudged). The verb is both transitive (I smudged the drawing) and intransitive (this eyeliner smudges easily). Noun: a smudge. Adjective: smudge-proof."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a young woman's face with mascara smudged under her eyes after crying, looking into a bathroom mirror, soft warm light, shallow depth of field; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/smʌdʒd/"
       }
     },
     {
       "id": "17",
       "word": "grimy",
       "chinese": "积满污垢的",
-      "ipa": "ˈɡraɪmi",
+      "ipa": "/ˈɡraɪmi/",
       "image": "vocab/sloppy-people/17.webp",
       "analysis": {
-        "sense": "Covered with a layer of dirt and grime that has built up over time; used for windows, walls, hands, and city surfaces.",
-        "definition": "Thickly covered with ingrained dirt; describes surfaces that have not been cleaned for a long time and feel sticky or gritty.",
-        "examples": [
-          "He wiped the grimy window with an old rag.",
-          "The subway walls were grimy and covered in soot."
-        ],
-        "forms": [
-          "grimier",
-          "grimiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "grime",
-            "pos": "noun",
-            "chinese": "积垢；污垢"
-          }
-        ],
-        "synonyms": [
-          "grubby",
-          "filthy",
-          "sooty"
-        ],
-        "antonyms": [
-          "clean",
-          "shiny",
-          "polished"
-        ],
-        "confusables": [
-          "grim"
-        ],
-        "history": "源自 grime（积垢，来自中古英语 grim 一类表示污垢的词）加 -y；18 世纪起专指『日积月累结成层的脏』，和一次性的蹭脏不同。",
-        "mnemonic": "grime 是名词『积垢』：grimy 的脏不是今天蹭的，是攒了几个月结成壳的——记住『积』字，grimy 就和 grubby 分开了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Grimy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语书面都用，形容窗户、厨房、街道时很传神；程度介于 grubby 和 filthy 之间，强调积久。"
-        },
+        "translation": "积满污垢的；脏兮兮的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国城市生活描写里形容地铁、窗户积灰时常用。",
+          "explanation": "Yes — 'grimy' is natural American English for surfaces caked with built-up dirt, soot or grease.",
           "evidence": [
-            "美国日常描写里 grimy windows / grimy streets 是常见搭配",
-            "美式发音中 i 读双元音 /aɪ/，重音在第一音节"
+            "Typical uses: 'grimy windows', 'a grimy subway platform', 'grimy hands' after mechanical work.",
+            "It suggests a sticky or gritty layer that has built up over time, stronger than 'dirty'.",
+            "It is equally used in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "grimy",
+            "chinese": "积满污垢的",
+            "ipa": "/ˈɡraɪmi/",
+            "originalMeaning": "Covered with a layer of ingrained dirt, soot or grease that has built up over time. Neutral register; often used for urban or industrial settings.",
+            "synonyms": [
+              "grubby",
+              "filthy",
+              "sooty",
+              "greasy",
+              "dirty"
+            ],
+            "antonyms": [
+              "spotless",
+              "gleaming",
+              "clean"
+            ],
+            "examples": [
+              "The grimy windows of the old factory let in almost no light.",
+              "After changing the oil, his hands were grimy up to the wrists."
+            ],
+            "historicalEvolution": "From 'grime', recorded in the 1300s and probably borrowed from Middle Dutch or Middle Low German, where a related word meant soot or dirt. 'Grimy' is recorded from the early 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡraɪ mi",
-          "fastIpa": "ˈɡraɪmi",
-          "notes": "重音在第一音节；gr- 连读，i 读 /aɪ/ 别读成短音 /ɪ/。"
+          "slowIpa": "/ˈɡraɪ.mi/",
+          "fastIpa": "/ˈɡraɪmi/",
+          "carefulSpeakerGuide": "Two syllables: GRY-mee, stress on the first. Start with a tight 'gr' cluster and the American r. The vowel is 'eye', so it rhymes with 'slimy'.",
+          "fastSpeechFeatures": [
+            "The diphthong /aɪ/ stays full and long because it carries the stress."
+          ],
+          "intonationAndChunking": "In 'GRImy WINdows', each word stresses its first syllable, with the main beat on WIN.",
+          "keyDifference": "Say GRY-mee with the 'eye' vowel; do not confuse it with 'grim' (GRIM)."
         },
-        "usageNotes": "grimy vs grubby：grimy 是表面积了厚厚一层（窗、墙，也可说手），grubby 更偏手脸和随身小物件的蹭脏。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "grimy",
+              "explanation": "Used before a noun (a grimy floor) or after a linking verb (the stove was grimy). Comparison: grimier, grimiest. Noun: grime, usually uncountable, as in 'scrub off the grime'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mechanic's hands, blackened with grease and grime, wiping on a dirty rag next to an open car engine, garage fluorescent light, close-up; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈɡraɪmi/"
       }
     },
     {
       "id": "18",
       "word": "mangy",
       "chinese": "破旧邋遢的",
-      "ipa": "ˈmeɪndʒi",
+      "ipa": "/ˈmeɪndʒi/",
       "image": "vocab/sloppy-people/18.webp",
       "analysis": {
-        "sense": "Shabby, worn, and dirty-looking; originally describes an animal with mange, a skin disease that makes fur fall out in patches.",
-        "definition": "Affected by mange — a skin disease of animals, especially dogs, that causes hair loss and scabs; extended to mean shabby and squalid for things and places.",
-        "examples": [
-          "A mangy old dog followed us down the street.",
-          "They charged eighty dollars for a mangy motel room."
-        ],
-        "forms": [
-          "mangier",
-          "mangiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "mange",
-            "pos": "noun",
-            "chinese": "（动物的）疥癣"
-          }
-        ],
-        "synonyms": [
-          "scruffy",
-          "shabby",
-          "ragged"
-        ],
-        "antonyms": [
-          "healthy",
-          "well-kept",
-          "sleek"
-        ],
-        "confusables": [
-          "mango",
-          "mangey"
-        ],
-        "history": "源自 mange（兽疥癣，来自古法语 mangeue 瘙痒，再上溯拉丁语 manducare 咀嚼，形容寄生虫啃食皮肤）加 -y；本义只用于动物，引申义『破烂邋遢』是后来从病狗身上借到物和地方上的。",
-        "mnemonic": "mangy 的画面是一只掉毛结痂的流浪狗：先记住这只狗，再记它引申的『破烂不堪』——词义顺序不能反。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Mangy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "本义是兽医场景的词（狗的疥癣），日常口语里多用引申义骂东西破烂；直接说人 mangy 会很冒犯，慎用。"
-        },
+        "translation": "生疥癣的；破旧邋遢的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；本义属动物皮肤病用语，两地兽医语境一致，引申的贬义也通用。",
+          "explanation": "Yes — Americans use 'mangy' literally for animals with the skin disease mange and, informally and insultingly, for shabby, worn-out things or scruffy people.",
           "evidence": [
-            "美国日常口语里 mangy dog 是形容流浪病狗的固定说法",
-            "美式发音中 a 读 /eɪ/，g 读 /dʒ/"
+            "The most common pairing is with animals: 'a mangy dog', 'a mangy coyote'.",
+            "Figurative uses are insulting and informal: 'a mangy old couch', 'that mangy beard'.",
+            "'Mangy mutt' is a familiar American phrase, often used jokingly."
           ]
         },
+        "terms": [
+          {
+            "term": "mangy",
+            "chinese": "生疥癣的；破旧邋遢的",
+            "ipa": "/ˈmeɪndʒi/",
+            "originalMeaning": "Of an animal, having mange, a skin disease caused by mites that makes fur fall out in patches; of things or people, shabby, patchy and worn-out. Informal and insulting in the extended sense.",
+            "synonyms": [
+              "scabby",
+              "moth-eaten",
+              "shabby",
+              "scruffy",
+              "threadbare"
+            ],
+            "antonyms": [
+              "glossy",
+              "sleek",
+              "well-kept",
+              "pristine"
+            ],
+            "examples": [
+              "A mangy stray dog had been sleeping under the porch for weeks.",
+              "He finally threw out that mangy old armchair with the stuffing coming out."
+            ],
+            "historicalEvolution": "From 'mange', borrowed in late Middle English from Old French manjue, 'itch', from mangier 'to eat', because the disease seems to eat the skin. 'Mangy' appeared in the 1500s and was soon used figuratively for shabby things."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmeɪn dʒi",
-          "fastIpa": "ˈmeɪndʒi",
-          "notes": "两个音节；中间 /ndʒ/ 连读，a 读双元音 /eɪ/ 别读成 /æ/。"
+          "slowIpa": "/ˈmeɪn.dʒi/",
+          "fastIpa": "/ˈmeɪndʒi/",
+          "carefulSpeakerGuide": "Two syllables: MAYN-jee, stress on the first. The vowel is 'ay' as in 'range', and the g is soft like j. Do not say 'man-gee' with a hard g.",
+          "fastSpeechFeatures": [
+            "The n is pronounced at the gum ridge before /dʒ/, as in 'range' and 'change'."
+          ],
+          "intonationAndChunking": "In 'a MANgy DOG', both are stressed, with the main fall on DOG.",
+          "keyDifference": "Say MAYN-jee, rhyming with 'rangy'; the spelling tempts learners into 'mang-ee'."
         },
-        "usageNotes": "海报 gloss 写『污秽的』不准确，本卡订正为『破旧邋遢的』并注明本义：mangy 首先是动物患疥癣掉毛的样子，形容人时是借喻且很不客气。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "mangy",
+              "explanation": "Used before a noun (a mangy cat) or after a linking verb (the rug looked mangy). Comparison: mangier, mangiest. Noun: mange, uncountable. Sometimes spelled 'mangey', but 'mangy' is standard."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a thin stray dog with patchy fur and bare spots on its back standing near a rural roadside fence, late afternoon light, medium shot at the dog's eye level; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈmeɪndʒi/"
       }
     },
     {
       "id": "19",
       "word": "ragged",
       "chinese": "破烂的",
-      "ipa": "ˈræɡɪd",
+      "ipa": "/ˈræɡɪd/",
       "image": "vocab/sloppy-people/19.webp",
       "analysis": {
-        "sense": "Torn, frayed, and wearing out at the edges; describes clothes, paper, or hair with rough, uneven edges — also a hoarse voice or uneven breathing.",
-        "definition": "In bad condition with torn or uneven edges; used for old clothes, flags, and books, and for breathing or a voice that sounds rough and uneven.",
-        "examples": [
-          "He wore a ragged jacket with holes at the elbows.",
-          "After the race, his breathing was ragged."
-        ],
-        "forms": [
-          "raggedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "rag",
-            "pos": "noun",
-            "chinese": "破布；抹布"
-          }
-        ],
-        "synonyms": [
-          "tattered",
-          "worn",
-          "frayed"
-        ],
-        "antonyms": [
-          "new",
-          "neat",
-          "smooth"
-        ],
-        "confusables": [
-          "raging",
-          "rugged"
-        ],
-        "history": "源自 rag（破布，来自古诺尔斯语 rogg，粗毛、碎布）加 -ed；中世纪起形容『像破布一样边缘参差』，后引申到声音和呼吸的粗糙不匀。",
-        "mnemonic": "rag 是破布：ragged 就是『成了破布样』——边缘毛糙、这缺一块那豁一口，连声音都能像破布一样粗糙。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Ragged' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语书面通用；run someone ragged 是美式口头说法，意思是把人累垮、忙到脚不沾地。"
-        },
+        "translation": "破烂的；衣衫褴褛的；参差不齐的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；run ragged 这一习语在美国口语里很常见。",
+          "explanation": "Yes — 'ragged' is standard American English for torn, frayed clothes and rough edges, and the phrase 'run someone ragged' is common in everyday speech.",
           "evidence": [
-            "美国口语习语 run ragged 表示忙到精疲力尽",
-            "美式发音中 -ed 在此读完整的 /ɪd/，全词两个音节"
+            "Descriptive uses: 'ragged jeans', 'a ragged coat', 'ragged edges'.",
+            "Figurative uses are frequent: 'ragged breathing', 'a ragged voice', 'a ragged performance'.",
+            "'Run someone ragged' is a very common way to say a job or kids wear someone out."
           ]
         },
+        "terms": [
+          {
+            "term": "ragged",
+            "chinese": "破烂的；衣衫褴褛的",
+            "ipa": "/ˈræɡɪd/",
+            "originalMeaning": "Of clothes, torn and frayed from long wear; of a person, dressed in such clothes; of an edge or line, rough and uneven. Also, of breathing or a voice, uneven and strained.",
+            "synonyms": [
+              "tattered",
+              "frayed",
+              "threadbare",
+              "torn",
+              "uneven"
+            ],
+            "antonyms": [
+              "neat",
+              "smooth",
+              "intact",
+              "well-kept"
+            ],
+            "examples": [
+              "The kids in the old photo wore ragged clothes and no shoes.",
+              "She cut the paper too fast and left a ragged edge."
+            ],
+            "historicalEvolution": "Recorded from around 1300, from 'rag', a scrap of cloth, which is probably of Scandinavian origin, related to Old Norse rǫgg 'tuft'. The senses 'uneven' and 'strained' developed from the image of torn, uneven cloth."
+          },
+          {
+            "term": "run someone ragged",
+            "chinese": "把某人累得精疲力竭",
+            "ipa": "/ˈrʌn ˌsʌmwʌn ˈræɡɪd/",
+            "originalMeaning": "To make someone extremely tired by keeping them busy or rushing all the time. Informal; 'ragged' here means worn out.",
+            "synonyms": [
+              "wear out",
+              "exhaust",
+              "tire out",
+              "work to the bone"
+            ],
+            "antonyms": [
+              "give a break",
+              "let someone rest"
+            ],
+            "examples": [
+              "Twin toddlers will run you ragged before lunch.",
+              "The holiday rush ran the whole staff ragged."
+            ],
+            "historicalEvolution": "Recorded from the early 1900s, especially in American English, comparing an exhausted person to cloth worn into rags."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈræ ɡɪd",
-          "fastIpa": "ˈræɡɪd",
-          "notes": "注意 ragged 是两个音节 /ˈræɡɪd/，-ed 要读出来，别读成一个音节。"
+          "slowIpa": "/ˈræ.ɡɪd/",
+          "fastIpa": "/ˈræɡɪd/",
+          "carefulSpeakerGuide": "Two syllables: RAG-id, stress on the first. Unlike most -ed words, the ending here is a full syllable, -id. The first vowel is the flat 'a' of 'cat'.",
+          "fastSpeechFeatures": [
+            "The second syllable stays as /ɪd/ even in fast speech; it is never reduced to 'ragd'.",
+            "In 'run you ragged', 'you' weakens to /jə/."
+          ],
+          "intonationAndChunking": "In 'RUN you RAGged', the beats fall on RUN and RAG, with the final fall on RAG.",
+          "keyDifference": "Say two syllables, RAG-id; 'ragged' as the past tense of 'rag' (RAGD) is a different word."
         },
-        "usageNotes": "ragged 和 tattered 几乎同义：ragged 更强调边缘参差、整体粗糙，tattered 更强调破成条、碎片化。形容人疲惫邋遢时 ragged 也常用。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "ragged",
+              "explanation": "Used before a noun (a ragged shirt) or after a linking verb (his voice sounded ragged). Comparison: 'more ragged'. Adverb: raggedly. In the idiom 'run someone ragged' it is a complement after the object. Related: 'rags', as in 'dressed in rags'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of an old man's worn denim jacket with ragged, frayed cuffs and torn elbow patches as he rests his arms on a wooden fence, soft overcast daylight, shallow depth of field; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈræɡɪd/"
       }
     },
     {
       "id": "20",
       "word": "tattered",
       "chinese": "破旧的",
-      "ipa": "ˈtætɚd",
+      "ipa": "/ˈtæɾɚd/",
       "image": "vocab/sloppy-people/20.webp",
       "analysis": {
-        "sense": "Torn into pieces and hanging in strips; describes clothes, books, flags, or reputations that have been badly damaged over time.",
-        "definition": "Old and torn, with pieces hanging loose; used for worn-out clothing and books, and figuratively for a ruined reputation or plan.",
-        "examples": [
-          "He carried a tattered notebook everywhere he went.",
-          "After the scandal, her reputation was in tatters."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "tatter",
-            "pos": "noun",
-            "chinese": "碎布条；破烂衣服"
-          },
-          {
-            "word": "tatters",
-            "pos": "noun",
-            "chinese": "破布条（常用复数）"
-          }
-        ],
-        "synonyms": [
-          "ragged",
-          "shredded",
-          "worn-out"
-        ],
-        "antonyms": [
-          "new",
-          "intact",
-          "pristine"
-        ],
-        "confusables": [
-          "tattooed",
-          "mattered"
-        ],
-        "history": "源自 tatter（碎布条，来自古诺尔斯语 totrar，破布）加 -ed；14 世纪起形容衣物破成条状，固定搭配 in tatters 后来引申到名誉和计划的『支离破碎』。",
-        "mnemonic": "tattered 的画面是布被撕成一条一条垂下来：比 ragged 更『碎』——记住『成条』，就和 ragged 分开了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Tattered' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "略书面但口语里也用，固定搭配 in tatters（破烂不堪；支离破碎）使用频率很高。"
-        },
+        "translation": "破旧的；破烂不堪的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；in tatters 形容名誉和计划在美式新闻里很常见。",
+          "explanation": "Yes — 'tattered' is standard American English for clothes, books and flags worn into torn strips, and figuratively for a damaged reputation.",
           "evidence": [
-            "美国新闻里 in tatters 常形容破裂的协议和名誉",
-            "美式发音中词尾 -ered 儿化成 /ɚd/"
+            "Common pairings: 'a tattered flag', 'a tattered paperback', 'tattered jeans'.",
+            "Figurative uses appear in news: 'his tattered reputation', 'a tattered economy'.",
+            "The related phrase 'in tatters' is also common: 'Her plans were in tatters.'"
           ]
         },
+        "terms": [
+          {
+            "term": "tattered",
+            "chinese": "破旧的；破烂不堪的",
+            "ipa": "/ˈtætɚd/",
+            "originalMeaning": "Old and torn, with ragged pieces hanging loose, from long use; figuratively, badly damaged, as of a reputation or relationship. Neutral, somewhat descriptive register.",
+            "synonyms": [
+              "ragged",
+              "torn",
+              "frayed",
+              "threadbare",
+              "worn-out"
+            ],
+            "antonyms": [
+              "new",
+              "intact",
+              "pristine"
+            ],
+            "examples": [
+              "A tattered American flag still hung from the old farmhouse porch.",
+              "She keeps a tattered copy of her favorite novel on her nightstand."
+            ],
+            "historicalEvolution": "From 'tatter', a torn scrap, recorded in Middle English and borrowed from Old Norse tǫtrar 'rags'. 'Tattered' has described torn, ragged things since the 1300s, with figurative uses following later."
+          },
+          {
+            "term": "in tatters",
+            "chinese": "破烂不堪；彻底毁了",
+            "ipa": "/ɪn ˈtætɚz/",
+            "originalMeaning": "Torn into shreds; figuratively, ruined or badly damaged, used for plans, reputations, careers or economies.",
+            "synonyms": [
+              "in ruins",
+              "in shreds",
+              "destroyed",
+              "wrecked"
+            ],
+            "antonyms": [
+              "intact",
+              "in good shape"
+            ],
+            "examples": [
+              "After the scandal, his political career was in tatters.",
+              "The tent was in tatters by the end of the storm."
+            ],
+            "historicalEvolution": "Built on the plural noun 'tatters', torn pieces of cloth, recorded from Middle English. The figurative use for ruined plans and reputations became common in the 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtæ tɚd",
-          "fastIpa": "ˈtætɚd",
-          "notes": "重音在第一音节；美式读法里词尾读儿化的 /tɚd/。海报标的 ['teetəd] 把首元音读错了，已订正。"
+          "slowIpa": "/ˈtæ.tɚd/",
+          "fastIpa": "/ˈtæɾɚd/",
+          "carefulSpeakerGuide": "Two syllables: TAT-erd, stress on the first. The first vowel is the flat 'a' of 'cat'. The ending is an r-colored schwa plus d, like the end of 'better' plus d.",
+          "fastSpeechFeatures": [
+            "The middle t becomes a flap, so it sounds like 'TAD-erd'.",
+            "The second syllable is an r-colored schwa, /ɚ/, with no separate vowel before the r."
+          ],
+          "intonationAndChunking": "In 'a TATtered FLAG', the main beat falls on FLAG; in 'in TATters', the stress and the fall are on TAT.",
+          "keyDifference": "Flap the middle t and use the American r-colored ending: TAD-erd, not 'ta-ter-ed' in three syllables."
         },
-        "usageNotes": "tattered 常以 in tatters 出现（衣衫褴褛；名誉扫地）；单形容衣服时和 ragged 可互换，但 tattered 的破损程度更重。"
+        "grammar": {
+          "structure": "Adjective (participial in form)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "tattered",
+              "explanation": "Formed like a past participle, but the verb 'tatter' is rare; it is used as an ordinary adjective before a noun (tattered jeans) or after a linking verb (the sails were tattered). Related noun: 'tatters', usually plural, as in 'in tatters'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a faded American flag with torn, frayed edges flapping from a pole on an old wooden farmhouse porch, golden hour light, medium shot from slightly below; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈtæɾɚd/"
       }
     },
     {
       "id": "21",
       "word": "unwashed",
       "chinese": "未洗的",
-      "ipa": "ʌnˈwɑʃt",
+      "ipa": "/ʌnˈwɑʃt/",
       "image": "vocab/sloppy-people/21.webp",
       "analysis": {
-        "sense": "Not washed; describes bodies, hair, clothes, or dishes that have not been cleaned — literally, or in the old phrase 'the great unwashed' for ordinary people.",
-        "definition": "Not washed or cleaned; used literally for dirty dishes, clothes, and hair, and historically in the phrase the great unwashed, a mocking term for the common masses.",
-        "examples": [
-          "A pile of unwashed dishes filled the sink.",
-          "He showed up with unwashed hair and yesterday's clothes."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "wash",
-            "pos": "verb",
-            "chinese": "洗；洗涤"
-          },
-          {
-            "word": "washed",
-            "pos": "adjective",
-            "chinese": "洗过的"
-          }
-        ],
-        "synonyms": [
-          "dirty",
-          "grimy",
-          "unkempt"
-        ],
-        "antonyms": [
-          "washed",
-          "clean",
-          "laundered"
-        ],
-        "confusables": [
-          "unmatched",
-          "unwatched"
-        ],
-        "history": "由 un- 加 washed（wash 的过去分词）构成；wash 源自古英语 wascan，与 water 同源。unwashed 字面透明：没洗过的；19 世纪 the great unwashed 成了对平民大众的戏谑称呼。",
-        "mnemonic": "unwashed 不用巧记：un- 加 washed，『没洗过』三个字就是全部——难的是记住它还能出现在 the great unwashed 这个老说法里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Unwashed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "字面义是日常词（没洗的碗、没洗的头）；the great unwashed 是带优越感的旧式戏谑说法，现在多半开玩笑引用，正式场合别用。"
-        },
+        "translation": "未洗的；没洗过的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报给的 IPA 是英式读法（ɒ），本卡按美式订正为 /ʌnˈwɑʃt/。",
+          "explanation": "Yes — 'unwashed' is natural American English for dishes, clothes, hair or bodies that have not been washed, and it appears in the humorous phrase 'the great unwashed'.",
           "evidence": [
-            "美国日常口语里 a sink full of unwashed dishes 是常见居家画面",
-            "美式发音中 wash 的 a 读 /ɑ/"
+            "Common pairings: 'unwashed dishes', 'unwashed hair', 'unwashed produce'.",
+            "Food safety advice in the US often warns against eating 'unwashed fruits and vegetables'.",
+            "'The great unwashed' is a dated, snobbish phrase now used mostly with irony."
           ]
         },
+        "terms": [
+          {
+            "term": "unwashed",
+            "chinese": "未洗的",
+            "ipa": "/ʌnˈwɑʃt/",
+            "originalMeaning": "Not washed or cleaned; used for dishes, laundry, food, hair or a person's body. Neutral register.",
+            "synonyms": [
+              "dirty",
+              "unclean",
+              "uncleaned",
+              "grubby"
+            ],
+            "antonyms": [
+              "washed",
+              "clean",
+              "freshly laundered"
+            ],
+            "examples": [
+              "A pile of unwashed laundry sat by the door all week.",
+              "Rinse the berries; never eat unwashed produce straight from the store."
+            ],
+            "historicalEvolution": "Formed from un- plus 'washed', the past participle of 'wash', from Old English wascan. It has meant 'not cleaned with water' since Middle English."
+          },
+          {
+            "term": "the great unwashed",
+            "chinese": "平民百姓；下层民众",
+            "ipa": "/ðə ˈɡreɪt ʌnˈwɑʃt/",
+            "originalMeaning": "The ordinary masses, viewed from an elitist position. Originally contemptuous; today used mostly humorously or ironically to mock snobbery.",
+            "synonyms": [
+              "the masses",
+              "the common people",
+              "the hoi polloi",
+              "the rabble"
+            ],
+            "antonyms": [
+              "the elite",
+              "the upper class"
+            ],
+            "examples": [
+              "The band used to mock pop music as something for the great unwashed.",
+              "He joked that he was flying economy with the rest of the great unwashed."
+            ],
+            "historicalEvolution": "Recorded from the early 1800s; it is often credited to the novelist Edward Bulwer-Lytton, who used it in 1830, though similar phrasing had appeared earlier. It reflects the old association of poverty with lack of washing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌn ˈwɑʃt",
-          "fastIpa": "ʌnˈwɑʃt",
-          "notes": "重音在第二音节；美式 wash 读 /wɑʃ/，海报标的 [wɒʃt] 是英式圆唇音，已订正。"
+          "slowIpa": "/ʌn.ˈwɑʃt/",
+          "fastIpa": "/ʌnˈwɑʃt/",
+          "carefulSpeakerGuide": "Two syllables: un-WAHSHT, stress on the second. Round the lips for w, not v. The -ed is a t sound, not a separate syllable: 'washt'.",
+          "fastSpeechFeatures": [
+            "The -ed after 'sh' is pronounced /t/, giving the cluster /ʃt/.",
+            "Some American speakers use /ɔ/ instead of /ɑ/ in 'wash'; both are normal."
+          ],
+          "intonationAndChunking": "In 'the GREAT unWASHED', the beats fall on GREAT and WASHED, with the final fall on WASHED.",
+          "keyDifference": "End with 'sht' in one syllable: un-WAHSHT, not 'un-wash-ed' or 'un-wash'."
         },
-        "usageNotes": "unwashed 是很直白的字面词，说人时等于直接说『他没洗』，语气不留情面；委婉说法是提一句头发衣服该洗了，别直接贴标签。"
+        "grammar": {
+          "structure": "Participial adjective",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "unwashed",
+              "explanation": "A negative past participle used as an adjective: 'unwashed dishes', 'the cup was unwashed'. There is no verb 'unwash'. In 'the great unwashed' it is used as a plural noun phrase for people, like 'the rich' or 'the poor'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a laundry basket overflowing with crumpled dirty clothes next to a sink of unwashed dishes in a small apartment, morning light through a window, medium-wide shot; no people; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ʌnˈwɑʃt/"
       }
     },
     {
       "id": "22",
       "word": "slummy",
       "chinese": "贫民窟的",
-      "ipa": "ˈslʌmi",
+      "ipa": "/ˈslʌmi/",
       "image": "vocab/sloppy-people/22.webp",
       "analysis": {
-        "sense": "Like a slum — dirty, crowded, and run-down; describes neighborhoods, housing, or districts associated with poverty and neglect.",
-        "definition": "Resembling or characteristic of a slum; describes areas or housing that are squalid, overcrowded, and in poor condition.",
-        "examples": [
-          "They rented a room in a slummy part of town to save money.",
-          "The building had a slummy feel, with peeling paint and broken windows."
-        ],
-        "forms": [
-          "slummier",
-          "slummiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "slum",
-            "pos": "noun",
-            "chinese": "贫民窟"
-          }
-        ],
-        "synonyms": [
-          "squalid",
-          "run-down",
-          "seedy"
-        ],
-        "antonyms": [
-          "upscale",
-          "affluent",
-          "well-kept"
-        ],
-        "confusables": [
-          "slimy",
-          "slumber"
-        ],
-        "history": "源自 slum（贫民窟，19 世纪初伦敦俚语，原指一间房，后指破败街区，来历不确）加 -y；slummy 把贫民窟的整体气质——脏、挤、破——打包成一个形容词。",
-        "mnemonic": "slum 是贫民窟：slummy 就是『有贫民窟那味儿』——脏、挤、破败三件套一起出现时用它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Slummy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语里形容街区和住房时用，带明显的贬义和阶层色彩；当着住户的面说对方社区 slummy 很失礼，正式写作多用 run-down 或 low-income。"
-        },
+        "translation": "贫民窟似的；破败脏乱的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国城市话题里形容破败街区时能见到，但正式语境普遍避开这个词。",
+          "explanation": "Yes, but it is uncommon and informal; Americans usually say 'run-down', 'rough', 'seedy' or 'sketchy' for such a neighborhood.",
           "evidence": [
-            "美国日常对话里形容廉价破败出租房可用 slummy",
-            "美式发音中 u 读 /ʌ/，mm 读单个 /m/"
+            "'Slummy' is rare in American speech and writing; 'run-down' is the everyday word.",
+            "Calling a place a 'slum' or 'slummy' can sound insensitive in American public writing, so news outlets prefer 'low-income' or 'neglected'.",
+            "The related phrase 'slumming it' is common in informal American English."
           ]
         },
+        "terms": [
+          {
+            "term": "slummy",
+            "chinese": "贫民窟似的；破败脏乱的",
+            "ipa": "/ˈslʌmi/",
+            "originalMeaning": "Like a slum: run-down, dirty and overcrowded, typically because of poverty and neglect. Informal and somewhat disparaging.",
+            "synonyms": [
+              "run-down",
+              "squalid",
+              "seedy",
+              "dilapidated"
+            ],
+            "antonyms": [
+              "upscale",
+              "well-kept",
+              "affluent"
+            ],
+            "examples": [
+              "The apartment was cheap but in a slummy part of town.",
+              "They turned a slummy old warehouse into bright artist studios."
+            ],
+            "historicalEvolution": "From 'slum', which began in the early 1800s as London slang for a back room and then for a poor, crowded street or district; the origin of 'slum' is uncertain. 'Slummy' was formed with -y later in the 1800s."
+          },
+          {
+            "term": "slumming it",
+            "chinese": "屈尊过简陋生活；将就一下",
+            "ipa": "/ˈslʌmɪŋ ɪt/",
+            "originalMeaning": "Spending time in a cheaper, less comfortable place or way than you are used to, often said jokingly. Informal; can sound condescending.",
+            "synonyms": [
+              "roughing it",
+              "going cheap",
+              "slumming"
+            ],
+            "antonyms": [
+              "living it up",
+              "splurging"
+            ],
+            "examples": [
+              "The CEO was slumming it at a roadside diner with the crew.",
+              "We're slumming it in a hostel this trip to save money."
+            ],
+            "historicalEvolution": "'Slumming' arose in the 1880s for wealthy people touring poor districts out of curiosity or charity. Later it softened to mean choosing a cheaper or humbler experience than usual."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslʌ mi",
-          "fastIpa": "ˈslʌmi",
-          "notes": "重音在第一音节；sl- 连读，u 读短音 /ʌ/。"
+          "slowIpa": "/ˈslʌ.mi/",
+          "fastIpa": "/ˈslʌmi/",
+          "carefulSpeakerGuide": "Two syllables: SLUM-ee, stress on the first. The vowel is 'u' as in 'cup'. Keep 'sl' as one cluster with no vowel after s.",
+          "fastSpeechFeatures": [
+            "In 'slumming it', the -ing links into 'it': /ˈslʌmɪŋɪt/, and the final t is often unreleased or a glottal stop."
+          ],
+          "intonationAndChunking": "In 'SLUMming it', the stress and fall stay on SLUM; 'it' is unstressed.",
+          "keyDifference": "Keep the short 'u': SLUM-ee, not 'sloom-ee' or 'slam-ee'."
         },
-        "usageNotes": "slummy 形容的是地方不是人，且带阶层贬义；只说建筑破旧用 run-down/shabby 更中性，不会冒犯住户。注意和 slimy（黏滑的）拼写只差一个字母。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "slummy",
+              "explanation": "Used before a noun (a slummy neighborhood) or after a linking verb (the area felt slummy). Comparison: slummier, slummiest. Noun: slum, countable. Verb: slum, mainly in 'slumming' or 'slum it'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a narrow city street lined with run-down brick tenements, broken windows, overflowing trash cans and tangled overhead wires, overcast light, wide shot from street level; no people; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈslʌmi/"
       }
     }
   ]

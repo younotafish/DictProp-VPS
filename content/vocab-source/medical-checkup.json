@@ -13,1105 +13,1589 @@
       "id": "01",
       "word": "physical examination",
       "chinese": "体检",
-      "ipa": "ˌfɪzɪkəl ɪɡˌzæməˈneɪʃən",
+      "ipa": "/ˈfɪzɪkl̩ ɪɡˌzæməˈneɪʃn̩/",
       "image": "vocab/medical-checkup/01.webp",
       "analysis": {
-        "sense": "A complete medical checkup in which a doctor examines your body, listens to your heart and lungs, and reviews basic health measures.",
-        "definition": "A head-to-toe medical examination performed by a doctor or nurse to check your overall health, often together with blood and urine tests; in everyday American English it is usually shortened to 'a physical.'",
-        "examples": [
-          "You need a physical examination before you can join the team.",
-          "My annual physical examination includes blood work and a vision test."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "physical",
-            "pos": "adjective",
-            "chinese": "身体的；物理的"
-          },
-          {
-            "word": "examine",
-            "pos": "verb",
-            "chinese": "检查；审查"
-          },
-          {
-            "word": "exam",
-            "pos": "noun",
-            "chinese": "考试；检查"
-          }
-        ],
-        "synonyms": [
-          "checkup",
-          "medical exam",
-          "physical"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "physical education"
-        ],
-        "history": "examination 源自拉丁语 examinare（称量、检验），本义是用天平逐项称一称；physical 来自希腊语 physikos（自然的、身体的）——合起来就是『把身体逐项称量检查一遍』。",
-        "mnemonic": "physical examination 就是给身体做一次『称量检验』：从头量到脚，每一项都过一遍秤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Physical examination' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式的医学说法，体检报告、保险和学校入职表格上都用它；美国人日常口头只说 a physical 或 a checkup。"
-        },
+        "translation": "体检；身体检查",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用术语；美国语境里入职、入学、运动队体检表格上印的都是 physical examination，口头则普遍简称 physical。",
+          "explanation": "Yes — 'physical examination' is correct American English, but it is the formal, clinical name; in conversation Americans almost always say 'a physical', 'a physical exam' or 'a checkup'.",
           "evidence": [
-            "美国学校与雇主表格上的 pre-employment physical examination",
-            "口头高频说法 I have my annual physical next week"
+            "Insurance plans, medical forms and job requirements write 'physical examination' or 'physical exam'.",
+            "People say 'I have my physical next week' or 'my annual physical', not 'my physical examination'.",
+            "Sports and camps require 'a sports physical'; the noun 'physical' alone is a distinctly American shortening.",
+            "British speakers more often say 'a medical' or 'a health check' for the same visit."
           ]
         },
+        "terms": [
+          {
+            "term": "physical examination",
+            "chinese": "体检；身体检查",
+            "ipa": "/ˈfɪzɪkəl ɪɡˌzæməˈneɪʃən/",
+            "originalMeaning": "A medical check in which a doctor or nurse examines a person's body by looking, feeling, listening and measuring vital signs to assess overall health. Formal and clinical in register.",
+            "synonyms": [
+              "physical exam",
+              "physical",
+              "checkup",
+              "medical exam"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new job offer depends on passing a physical examination and a drug screen.",
+              "The physical examination found nothing unusual, so the doctor just ordered routine blood work."
+            ],
+            "historicalEvolution": "'Physical' comes through Latin from Greek 'physikos', 'of nature', and once meant 'medical' (a 'physic' was a medicine). 'Examination' comes from Latin 'examinare', 'to weigh or test'. The combined phrase became the standard medical term in the nineteenth century, and Americans shortened it to 'a physical' in the twentieth."
+          },
+          {
+            "term": "annual physical",
+            "chinese": "年度体检",
+            "ipa": "/ˈænjuəl ˈfɪzɪkəl/",
+            "originalMeaning": "A routine yearly checkup with one's regular doctor, often required or covered by American health insurance as preventive care. Everyday conversational register.",
+            "synonyms": [
+              "yearly checkup",
+              "annual checkup",
+              "wellness visit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My insurance covers an annual physical at no cost, so I booked mine for March.",
+              "He hadn't been to the doctor in years, so his wife made him schedule an annual physical."
+            ],
+            "historicalEvolution": "'Physical' as a standalone noun for a medical exam is recorded in American English from the early twentieth century. The pairing with 'annual' spread with employer health plans and preventive-care coverage after World War II."
+          },
+          {
+            "term": "get a physical",
+            "chinese": "做体检",
+            "ipa": "/ˈɡɛt ə ˈfɪzɪkəl/",
+            "originalMeaning": "To go to a doctor and have a routine physical examination. The ordinary spoken verb pattern; 'have a physical' is also common.",
+            "synonyms": [
+              "have a checkup",
+              "go in for a physical"
+            ],
+            "antonyms": [],
+            "examples": [
+              "All the kids on the soccer team have to get a physical before the season starts.",
+              "I'm going to get a physical before I start training for the marathon."
+            ],
+            "historicalEvolution": "Formed on the general American pattern 'get a haircut, get a checkup'. It followed the noun 'physical' into everyday speech during the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌfɪ zɪ kəl ɪɡ ˌzæ mə ˈneɪ ʃən",
-          "fastIpa": "ˌfɪzɪkəl ɪɡˌzæməˈneɪʃən",
-          "notes": "主重音在 -na- 上；examination 的 ex- 读 /ɪɡz/，别按字母读成『埃克斯』。"
+          "slowIpa": "/ˈfɪz.ɪ.kəl | ɪɡ.ˌzæm.ə.ˈneɪ.ʃən/",
+          "fastIpa": "/ˈfɪzɪkl̩ ɪɡˌzæməˈneɪʃn̩/",
+          "carefulSpeakerGuide": "FIZ-ih-kul / ig-zam-uh-NAY-shun. 'Physical' has three short syllables with stress on FIZ; the ph is f and the s is a buzzing z. In 'examination' the main stress is on NAY, and the x is said gz, not ks.",
+          "fastSpeechFeatures": [
+            "The final -cal of 'physical' becomes a syllabic dark l: FIZ-ih-kl.",
+            "-tion reduces to a syllabic n: -NAY-shn.",
+            "The dark l of 'physical' links smoothly into the vowel at the start of 'examination'."
+          ],
+          "intonationAndChunking": "The phrase is one chunk with the main stress on NAY: physical exami-NAY-tion↘. In the short form, stress lands on FIZ: get a PHYS-ical↘.",
+          "keyDifference": "Say 'examination' with gz and a strong NAY; Chinese speakers often say eks-a-mi-nei-shen with every syllable equal."
         },
-        "usageNotes": "⚠️ 海报标音把 examination 写成 zæamɪˈnatʃan 一类乱码，本卡已按标准美式重标。记住口语捷径：get a physical 就是『去做个体检』，比全称常用得多。"
+        "grammar": {
+          "structure": "Countable noun phrase (adjective + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "physical examination",
+              "explanation": "Takes an article and a plural: 'a physical examination', 'regular physical examinations'. Verbs: 'have, get, undergo, pass a physical examination'; a doctor 'performs' or 'does' one. In speech 'physical' itself works as a countable noun: 'a physical', 'two physicals'. Avoid 'make a physical examination' for the patient."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bright American doctor's exam room, a middle-aged man in a paper gown sits on the exam table while a female doctor listens to his back with a stethoscope; medium shot, soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɪzɪkl̩ ɪɡˌzæməˈneɪʃn̩/"
       }
     },
     {
       "id": "02",
       "word": "blood test",
       "chinese": "血液检查",
-      "ipa": "blʌd tɛst",
+      "ipa": "/ˈblʌd tɛst/",
       "image": "vocab/medical-checkup/02.webp",
       "analysis": {
-        "sense": "A laboratory test on a sample of your blood, used to check things like blood sugar, cholesterol, and cell counts.",
-        "definition": "A medical test in which a small sample of blood is taken and analyzed in a lab to measure substances such as glucose and cholesterol or to look for disease.",
-        "examples": [
-          "The doctor ordered a blood test to check my cholesterol.",
-          "Your blood test results will be ready tomorrow morning."
-        ],
-        "forms": [
-          "blood tests"
-        ],
-        "wordFamily": [
-          {
-            "word": "blood work",
-            "pos": "noun",
-            "chinese": "血液化验（总称）"
-          },
-          {
-            "word": "blood sample",
-            "pos": "noun",
-            "chinese": "血样"
-          }
-        ],
-        "synonyms": [
-          "blood work",
-          "lab test"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "blood pressure"
-        ],
-        "history": "blood 源自古英语 blod，test 源自拉丁语 testum（陶土坩埚，古时用来检验金属纯度）——blood test 的字面画面就是『把血样放进检验器皿里验一验』。",
-        "mnemonic": "test 原是验金属的陶锅：抽一管血放进『锅』里化验，就是 blood test。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Blood test' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗场景标准说法，日常口语也完全通用；美国人还会笼统地说 blood work 指一整套血液化验。"
-        },
+        "translation": "验血；血液检查",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国诊所里 order a blood test / get blood work done 都是日常说法。",
+          "explanation": "Yes — 'blood test' is the everyday American term; doctors and patients also say 'blood work' or 'labs' for a set of blood tests.",
           "evidence": [
-            "美国诊所常用句 The doctor ordered a blood test",
-            "化验总称 blood work 在美国口语里极高频"
+            "Patients say 'I need to get a blood test' or 'I'm getting blood work done'.",
+            "'Blood work' and 'labs' ('your labs came back normal') are especially common in American clinics.",
+            "The person who draws the blood is a 'phlebotomist', and the act is a 'blood draw'.",
+            "The term is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "blood test",
+            "chinese": "验血；血液检查",
+            "ipa": "/ˈblʌd ˌtɛst/",
+            "originalMeaning": "A medical test in which a small sample of blood is taken, usually from a vein in the arm, and analyzed in a lab to measure substances or detect disease.",
+            "synonyms": [
+              "blood work",
+              "labs",
+              "blood panel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't eat anything after midnight, because your blood test is first thing in the morning.",
+              "The blood test showed she was low on iron, which explained why she was always tired."
+            ],
+            "historicalEvolution": "A simple compound of Old English 'blod' and 'test', which came from Latin 'testum', an earthen pot used to assay metals. The compound became common in the early twentieth century as laboratory medicine developed."
+          },
+          {
+            "term": "blood work",
+            "chinese": "血液化验；验血结果",
+            "ipa": "/ˈblʌd ˌwɝk/",
+            "originalMeaning": "The set of laboratory tests done on a blood sample, or their results. Common in American clinical and everyday speech; uncountable.",
+            "synonyms": [
+              "labs",
+              "blood tests"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My doctor wants to repeat the blood work in three months to check my cholesterol again.",
+              "I got my blood work back, and everything was in the normal range."
+            ],
+            "historicalEvolution": "An American compound from the mid-twentieth century, using 'work' in its sense of a task done, as in 'lab work' and 'paperwork'."
+          },
+          {
+            "term": "fasting blood test",
+            "chinese": "空腹验血",
+            "ipa": "/ˈfæstɪŋ ˈblʌd ˌtɛst/",
+            "originalMeaning": "A blood test taken after not eating, usually for eight to twelve hours, so that glucose and fat levels are not skewed by a recent meal.",
+            "synonyms": [
+              "fasting labs"
+            ],
+            "antonyms": [
+              "non-fasting test"
+            ],
+            "examples": [
+              "It's a fasting blood test, so you can have water but no coffee beforehand.",
+              "She scheduled her fasting blood test for 7 a.m. so she wouldn't have to skip lunch."
+            ],
+            "historicalEvolution": "'Fast' in the sense 'to go without food' is Old English 'fæstan'. The phrase became standard as glucose and cholesterol screening spread in the second half of the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "blʌd tɛst",
-          "fastIpa": "blʌd tɛst",
-          "notes": "两个词各读一个音节，blood 读 /blʌd/ 不是『布拉德』；连读时 t 轻收即可。"
+          "slowIpa": "/ˈblʌd | ˌtɛst/",
+          "fastIpa": "/ˈblʌd tɛst/",
+          "carefulSpeakerGuide": "BLUD test, stress on BLUD. 'Blood' rhymes with 'mud', not 'mood'. 'Test' has a short e and ends in a clear s-t cluster.",
+          "fastSpeechFeatures": [
+            "The d of 'blood' is unreleased before t: BLUH(d)-test.",
+            "In 'blood tests', the final -sts is often simplified to a long s: tess."
+          ],
+          "intonationAndChunking": "Compound stress falls on the first word: BLOOD test↘. In a sentence: I need to get a / BLOOD test↘.",
+          "keyDifference": "Use the short vowel of 'mud' in 'blood'; saying 'blood' like 'blue-d' is the common mistake."
         },
-        "usageNotes": "blood test 是单项或泛指一次抽血化验；一整套抽血项目美国人更常说 blood work。海报标音把 test 的元音略去，本卡按 blʌd tɛst 收录。"
+        "grammar": {
+          "structure": "Countable compound noun (noun + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "blood test",
+              "explanation": "Plural 'blood tests'. Verbs: 'get, have, do, order a blood test'; a test 'shows' or 'comes back' with a result: 'The blood test came back normal.' Use 'for' with the target: 'a blood test for diabetes'. 'Blood work' is uncountable: say 'some blood work', not 'a blood work'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up in a clinic lab, a phlebotomist in blue gloves draws blood from a seated patient's inner arm into a small tube, the patient looking away calmly; shallow depth of field, clean fluorescent and window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈblʌd tɛst/"
       }
     },
     {
       "id": "03",
       "word": "weight",
       "chinese": "体重",
-      "ipa": "weɪt",
+      "ipa": "/weɪʔ/",
       "image": "vocab/medical-checkup/03.webp",
       "analysis": {
-        "sense": "How heavy a person or thing is.",
-        "definition": "The measure of how heavy someone or something is, measured in pounds in the US; also, importance or influence in a figurative sense.",
-        "examples": [
-          "The nurse recorded my weight and height at the checkup.",
-          "He has gained some weight since last winter."
-        ],
-        "forms": [
-          "weights"
-        ],
-        "wordFamily": [
-          {
-            "word": "weigh",
-            "pos": "verb",
-            "chinese": "称重；权衡"
-          },
-          {
-            "word": "weight loss",
-            "pos": "noun",
-            "chinese": "减重"
-          },
-          {
-            "word": "overweight",
-            "pos": "adjective",
-            "chinese": "超重的"
-          }
-        ],
-        "synonyms": [
-          "heaviness"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "wait"
-        ],
-        "history": "源自古英语 gewiht，与动词 weigh（称量）同根，本义就是『称出来的分量』；gh 是历史拼写残留，现代发音里已经不发音。",
-        "mnemonic": "weight 里的 gh 是『哑巴字母』：记住 weigh（称）加 t，分量就出来了，gh 不出声。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Weight' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的基础词，口语书面都用；美国以 pounds（磅）计重，诊所里常问 What's your weight?"
-        },
+        "translation": "体重",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；区别只在单位——美国用磅（lb），英国常用 stone 和公斤，词本身无差别。",
+          "explanation": "Yes — 'weight' is the standard word everywhere; the American difference is that weight is given in pounds, never in kilos or stones.",
           "evidence": [
-            "美国诊所问诊高频句 How much do you weigh",
-            "体重秤上的读数以 pounds 为单位"
+            "A nurse says 'Let's get your weight' or 'Step on the scale for me'.",
+            "Americans state weight in pounds: 'I weigh 160 pounds' or just '160'.",
+            "British speakers often use stones ('eleven stone'); Americans never do.",
+            "Asking an adult 'How much do you weigh?' is considered personal outside a medical setting."
           ]
         },
+        "terms": [
+          {
+            "term": "weight",
+            "chinese": "体重；重量",
+            "ipa": "/weɪt/",
+            "originalMeaning": "How heavy a person's body is, measured on a scale; more generally, the heaviness of any object.",
+            "synonyms": [
+              "body weight",
+              "heaviness"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse checked my weight and blood pressure before the doctor came in.",
+              "My dog's weight went up after we moved, so the vet put him on a diet."
+            ],
+            "historicalEvolution": "From Old English 'wiht' or 'gewiht', related to the verb 'weigh' (Old English 'wegan', 'to carry, lift'). The spelling with -gh reflects the influence of 'weigh'."
+          },
+          {
+            "term": "lose weight",
+            "chinese": "减肥；体重减轻",
+            "ipa": "/ˈluz ˈweɪt/",
+            "originalMeaning": "To become lighter, usually by losing body fat through diet or exercise, or sometimes because of illness.",
+            "synonyms": [
+              "slim down",
+              "drop a few pounds",
+              "shed pounds"
+            ],
+            "antonyms": [
+              "gain weight",
+              "put on weight"
+            ],
+            "examples": [
+              "He's trying to lose weight before his sister's wedding.",
+              "If you're losing weight without trying, you should mention it to your doctor."
+            ],
+            "historicalEvolution": "'Lose' is Old English 'losian', 'to perish, be lost'. The fixed phrase 'lose weight' for the body has been common since the nineteenth century and grew with diet culture in the twentieth."
+          },
+          {
+            "term": "gain weight",
+            "chinese": "体重增加；长胖",
+            "ipa": "/ˈɡeɪn ˈweɪt/",
+            "originalMeaning": "To become heavier, usually by adding body fat or muscle. The neutral, polite way to say someone got heavier; 'put on weight' is a close alternative.",
+            "synonyms": [
+              "put on weight",
+              "put on a few pounds"
+            ],
+            "antonyms": [
+              "lose weight"
+            ],
+            "examples": [
+              "I gained weight over the holidays, so I'm cutting back on sweets.",
+              "The baby is gaining weight nicely, so the pediatrician isn't worried."
+            ],
+            "historicalEvolution": "'Gain' came into English from Old French 'gaaignier', 'to earn, win', in the fifteenth century. Its use with 'weight' for the body became common in the nineteenth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "weɪt",
-          "fastIpa": "weɪt",
-          "notes": "单音节 /weɪt/，gh 不发音，别读成『喂格特』。"
+          "slowIpa": "/ˈweɪt/",
+          "fastIpa": "/weɪʔ/",
+          "carefulSpeakerGuide": "One syllable, WAYT, rhyming with 'eight' and 'late'. Round the lips for w; it is not a v. End with a real t so it doesn't sound like 'way'.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final t becomes a glottal stop: lose wei(t) fast.",
+            "Before a vowel the t flaps: 'weight is' sounds like WAY-diz."
+          ],
+          "intonationAndChunking": "In the phrases, the verb and noun both carry stress, with the last one strongest: lose WEIGHT↘, gain WEIGHT↘. When contrasting, stress the verb: I didn't GAIN weight, I LOST it.",
+          "keyDifference": "Start with rounded w and keep the final t; Chinese speakers often say 'vate' or drop the t to 'way'."
         },
-        "usageNotes": "体检三件套之一：weight（体重）、height（身高）、blood pressure（血压）通常一起量。动词是 weigh：I weigh 150 pounds。"
+        "grammar": {
+          "structure": "Uncountable noun (also countable for specific amounts and gym weights)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "weight",
+              "explanation": "For body weight it is usually uncountable: 'lose weight', 'my weight', 'a healthy weight'. Countable when it means an object for lifting: 'lift weights'. The verb is 'weigh': 'I weigh 150 pounds', not 'my weight is 150 pounds' in casual speech. Do not say 'lose my weight' unless you mean all of it; say 'lose weight'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a doctor's office hallway, a nurse in scrubs slides the weight on a classic upright balance scale while a young woman in socks stands on it; medium shot, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/weɪʔ/"
       }
     },
     {
       "id": "04",
       "word": "height",
       "chinese": "身高",
-      "ipa": "haɪt",
+      "ipa": "/haɪʔ/",
       "image": "vocab/medical-checkup/04.webp",
       "analysis": {
-        "sense": "How tall a person is, measured from head to foot; more generally, how high something is.",
-        "definition": "The measurement of someone or something from bottom to top; for a person it means how tall they are, measured in feet and inches in the US.",
-        "examples": [
-          "The form asks for your height and weight.",
-          "Her height is five feet six inches."
-        ],
-        "forms": [
-          "heights"
-        ],
-        "wordFamily": [
-          {
-            "word": "high",
-            "pos": "adjective",
-            "chinese": "高的"
-          },
-          {
-            "word": "heighten",
-            "pos": "verb",
-            "chinese": "增高；加强"
-          }
-        ],
-        "synonyms": [
-          "tallness",
-          "stature"
-        ],
-        "antonyms": [
-          "depth",
-          "lowness"
-        ],
-        "confusables": [
-          "weight"
-        ],
-        "history": "源自古英语 hiehthu（高处），与 high 同根；拼写里的 gh 同样是古英语摩擦音的残留，现代读音只剩 /haɪt/。",
-        "mnemonic": "height = high（高）换个名词脸：把『高』量出数字，就是身高。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Height' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常基础词；美国量身高用 feet and inches，如 five foot ten（5 英尺 10 英寸）。"
-        },
+        "translation": "身高；高度",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用词；美国身高单位是英尺英寸，驾照和体检表上都这么填。",
+          "explanation": "Yes — 'height' is standard, but in conversation Americans usually ask 'How tall are you?' rather than 'What's your height?', and answer in feet and inches.",
           "evidence": [
-            "美国驾照上 height 一栏填 5'10\"",
-            "诊所量身高的说法 height and weight"
+            "Forms and medical charts list 'height' and 'weight'; people answer 'five ten' for five feet ten inches.",
+            "Height is given in feet and inches in the US, not centimeters.",
+            "'What is your height?' sounds like a form; 'How tall are you?' is the spoken question.",
+            "The nonstandard pronunciation 'heighth' with a final th is heard in the US but is considered an error."
           ]
         },
+        "terms": [
+          {
+            "term": "height",
+            "chinese": "身高；高度",
+            "ipa": "/haɪt/",
+            "originalMeaning": "How tall a person is, measured from the feet to the top of the head; more generally, the distance from the bottom to the top of something.",
+            "synonyms": [
+              "stature",
+              "tallness"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pediatrician marks the kids' height on a growth chart at every visit.",
+              "The desk adjusts to your height, so you can work sitting or standing."
+            ],
+            "historicalEvolution": "From Old English 'hiehthu', formed from 'heah', 'high'. The old ending was th, which survives in the dialect form 'heighth'; standard English settled on final t by the seventeenth century."
+          },
+          {
+            "term": "of average height",
+            "chinese": "中等身高",
+            "ipa": "/əv ˈævrɪdʒ ˈhaɪt/",
+            "originalMeaning": "Neither noticeably tall nor short; a neutral phrase used in descriptions of people.",
+            "synonyms": [
+              "medium height",
+              "average build"
+            ],
+            "antonyms": [
+              "very tall",
+              "short"
+            ],
+            "examples": [
+              "The witness described the man as white, of average height, and wearing a gray hoodie.",
+              "I'm of average height, so most standard-length jeans fit me fine."
+            ],
+            "historicalEvolution": "'Average' came from Arabic and Italian maritime terms for shared damage costs and acquired the sense 'typical, middle' in the eighteenth century. The descriptive phrase is common in police reports and personal descriptions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "haɪt",
-          "fastIpa": "haɪt",
-          "notes": "单音节 /haɪt/，gh 不发音；海报标成 [həɪt] 首元音不对，本卡已订正。"
+          "slowIpa": "/ˈhaɪt/",
+          "fastIpa": "/haɪʔ/",
+          "carefulSpeakerGuide": "One syllable, HITE, rhyming with 'kite' and 'white'. The vowel is the 'eye' sound, not the 'ay' of 'weight', despite the spelling. End in t, not th.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final t becomes a glottal stop: my hei(t) was.",
+            "Before a vowel it flaps: 'height of' sounds like HY-duv."
+          ],
+          "intonationAndChunking": "Stress the noun at the end of the phrase: of average HEIGHT↘. In 'height and weight', both get stress: HEIGHT and WEIGHT↘.",
+          "keyDifference": "Say the 'eye' vowel as in 'high'; Chinese speakers often borrow the 'ay' from 'weight' or add a th at the end."
         },
-        "usageNotes": "⚠️ 海报标音 [həɪt] 把首元音标错，正确读法是 haɪt，和 high 的元音一致。问身高：How tall are you? 比 What's your height 更口语。"
+        "grammar": {
+          "structure": "Noun (countable or uncountable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "height",
+              "explanation": "Uncountable for the general quality ('people of different height'), countable for a specific measurement ('at a height of 6 feet', 'heights'). The adjective is 'tall' for people and 'high' for things: 'He is six feet tall', not 'His height is six feet high'. The plural 'heights' also means high places ('afraid of heights')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a pediatrician's office, a smiling boy in socks stands with his back against a wall-mounted measuring board while a nurse lowers the headpiece to the top of his head; medium shot, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪʔ/"
       }
     },
     {
       "id": "05",
       "word": "urine test",
       "chinese": "尿液检查",
-      "ipa": "ˈjʊrən tɛst",
+      "ipa": "/ˈjʊrən tɛst/",
       "image": "vocab/medical-checkup/05.webp",
       "analysis": {
-        "sense": "A laboratory test on a urine sample, used to check kidney health, blood sugar, infections, or drugs.",
-        "definition": "A medical test that analyzes a sample of urine to screen for kidney problems, diabetes, infections, pregnancy, or drug use; also called urinalysis in formal medical language.",
-        "examples": [
-          "A urine test can detect signs of kidney disease early.",
-          "He had to take a urine test for the new job."
-        ],
-        "forms": [
-          "urine tests"
-        ],
-        "wordFamily": [
-          {
-            "word": "urinalysis",
-            "pos": "noun",
-            "chinese": "尿液分析（正式医学名）"
-          },
-          {
-            "word": "urine sample",
-            "pos": "noun",
-            "chinese": "尿样"
-          }
-        ],
-        "synonyms": [
-          "urinalysis",
-          "urine screening"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "blood test"
-        ],
-        "history": "urine 源自拉丁语 urina，经古法语进入英语，是欧洲医学的老词根；test 同样源于『检验器皿』，合起来就是对尿样做化验筛查。",
-        "mnemonic": "urine test 的正式大名是 urinalysis：记住 -lysis 是『分析』，尿样送去分析就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Urine test' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "体检与入职筛查的标准说法；正式报告上写 urinalysis，美国入职药检也常包含 urine test。"
-        },
+        "translation": "尿检；尿液检查",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国入职、保险体检里 urine drug test 是常见项目。",
+          "explanation": "Yes — 'urine test' is the plain American term; doctors also say 'urinalysis' or 'urine sample', and patients often just say they have to 'give a urine sample'.",
           "evidence": [
-            "美国入职筛查的 pre-employment urine test",
-            "化验单上的 urinalysis"
+            "A nurse hands you a cup and says 'We'll need a urine sample'.",
+            "Lab orders and reports say 'urinalysis' (often 'UA').",
+            "'Drug test' is the common word when the urine test screens for drugs at a job.",
+            "Casual speech may say 'pee in a cup'; that is informal but very common."
           ]
         },
+        "terms": [
+          {
+            "term": "urine test",
+            "chinese": "尿检；尿液检查",
+            "ipa": "/ˈjʊrɪn ˌtɛst/",
+            "originalMeaning": "A medical test that analyzes a sample of urine to check for infection, kidney problems, diabetes, pregnancy or drugs.",
+            "synonyms": [
+              "urinalysis",
+              "urine screen"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The urine test confirmed she had a bladder infection, so the doctor prescribed antibiotics.",
+              "Some employers require a urine test before your first day."
+            ],
+            "historicalEvolution": "'Urine' came through Old French from Latin 'urina' in the fourteenth century. Examining urine is one of the oldest diagnostic practices; chemical urine tests became routine in the nineteenth century."
+          },
+          {
+            "term": "urine sample",
+            "chinese": "尿样",
+            "ipa": "/ˈjʊrɪn ˌsæmpəl/",
+            "originalMeaning": "A small amount of urine collected in a cup or container so that it can be tested in a lab.",
+            "synonyms": [
+              "urine specimen"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse asked me to leave my urine sample in the little window in the bathroom.",
+              "Bring a urine sample from first thing in the morning to your appointment."
+            ],
+            "historicalEvolution": "'Sample' is a shortening of 'example', from Old French 'essample'. The medical phrase is standard in British and American English."
+          },
+          {
+            "term": "urinalysis",
+            "chinese": "尿液分析",
+            "ipa": "/ˌjʊrəˈnæləsɪs/",
+            "originalMeaning": "The formal medical term for a lab analysis of urine, checking its color, chemistry and cells. Used on lab orders and by clinicians.",
+            "synonyms": [
+              "urine test",
+              "UA"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The urinalysis showed a little protein, so they're running a few more tests.",
+              "A routine urinalysis is part of most pre-surgery workups."
+            ],
+            "historicalEvolution": "A late-nineteenth-century blend of 'urine' and 'analysis'. It became the standard label for the routine urine panel in hospital medicine."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈjʊ rə n tɛst",
-          "fastIpa": "ˈjʊrən tɛst",
-          "notes": "urine 读 /ˈjʊrən/ 两音节，重音在第一音节；海报标的 joerm 是乱码，本卡已重标。"
+          "slowIpa": "/ˈjʊr.ɪn | ˌtɛst/",
+          "fastIpa": "/ˈjʊrən tɛst/",
+          "carefulSpeakerGuide": "YUR-in test, stress on YUR. 'Urine' begins with a y sound, as in 'your', followed by r. The second syllable is short: -in, not -ine.",
+          "fastSpeechFeatures": [
+            "The second vowel of 'urine' reduces toward schwa: YUR-un.",
+            "The n links straight into the t of 'test' with no gap."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: URINE test↘. In a sentence: they need a / URINE sample↘.",
+          "keyDifference": "Begin with y and keep the second syllable short; saying 'oo-rain' is the typical mistake."
         },
-        "usageNotes": "⚠️ 海报标音 [ˈjoerm test] 严重失真，已按美式 ˈjʊrən tɛst 重标。体检时护士会说 We need a urine sample（需要一份尿样）。"
+        "grammar": {
+          "structure": "Countable compound noun (noun + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "urine test",
+              "explanation": "Plural 'urine tests'. Verbs: 'do, take, give, order a urine test'; a patient 'gives' or 'provides' a sample. 'Urine' alone is uncountable: 'some urine', never 'a urine'. The verb is 'urinate' in formal use; 'pee' is the everyday word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a clinic counter, a nurse in scrubs hands a plain capped plastic specimen cup to a patient, both shown from the chest down with a clean exam room behind; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjʊrən tɛst/"
       }
     },
     {
       "id": "06",
       "word": "ultrasound",
       "chinese": "超声波检查",
-      "ipa": "ˈʌltrəˌsaʊnd",
+      "ipa": "/ˈʌɫtrəsaʊnd/",
       "image": "vocab/medical-checkup/06.webp",
       "analysis": {
-        "sense": "An imaging test that uses high-frequency sound waves to create pictures of the inside of the body; also the sound waves themselves.",
-        "definition": "A scan that uses sound waves too high for humans to hear to produce live images of organs, blood flow, or a baby during pregnancy, without radiation.",
-        "examples": [
-          "The ultrasound showed that the baby was healthy.",
-          "She had an ultrasound of her thyroid at the checkup."
-        ],
-        "forms": [
-          "ultrasounds"
-        ],
-        "wordFamily": [
-          {
-            "word": "sonogram",
-            "pos": "noun",
-            "chinese": "超声影像（图）"
-          },
-          {
-            "word": "ultrasonic",
-            "pos": "adjective",
-            "chinese": "超声的"
-          }
-        ],
-        "synonyms": [
-          "sonogram",
-          "scan"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "X-ray"
-        ],
-        "history": "由 ultra-（超、越）加 sound（声音）构成，字面是『超出听觉的声音』；20 世纪中期医学影像借它命名用声波成像的检查。",
-        "mnemonic": "ultra（超）+ sound（声）：听不见的超高声音拿来给身体『拍照』，就是 ultrasound。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Ultrasound' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗标准词，日常也通用；孕期产检、甲状腺和腹部检查都用它。口语里美国人也直接说 a scan。"
-        },
+        "translation": "超声波检查；B超",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国产检说 ultrasound，拍出的图叫 sonogram，两个词常被混用。",
+          "explanation": "Yes — 'ultrasound' is the normal American word for the scan itself; 'sonogram' is a common American synonym, especially for pregnancy scans.",
           "evidence": [
-            "美国产检高频句 an ultrasound appointment",
-            "检查图本身叫 sonogram"
+            "Patients say 'I'm getting an ultrasound of my abdomen' or 'We saw the baby on the ultrasound'.",
+            "The technician is an 'ultrasound tech' or 'sonographer'.",
+            "Americans also say 'sonogram' for a pregnancy scan; British speakers more often say 'scan'.",
+            "The Chinese 'B-mode' label is not used by patients in English."
           ]
         },
+        "terms": [
+          {
+            "term": "ultrasound",
+            "chinese": "超声波检查；B超",
+            "ipa": "/ˈʌltrəˌsaʊnd/",
+            "originalMeaning": "A painless imaging test that uses high-frequency sound waves to make live pictures of organs or a fetus inside the body; also the sound waves themselves.",
+            "synonyms": [
+              "sonogram",
+              "ultrasound scan",
+              "sonography"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor ordered an ultrasound to check my gallbladder.",
+              "They found out they were having twins at the twelve-week ultrasound."
+            ],
+            "historicalEvolution": "Formed from the Latin prefix 'ultra-', 'beyond', and 'sound', meaning sound above the range of human hearing; recorded in the 1920s. Medical imaging with it developed in the 1950s, and 'an ultrasound' for the scan itself became everyday usage later."
+          },
+          {
+            "term": "get an ultrasound",
+            "chinese": "做B超",
+            "ipa": "/ˈɡɛt ən ˈʌltrəˌsaʊnd/",
+            "originalMeaning": "To undergo an ultrasound scan. 'Have an ultrasound' is also used; the doctor 'orders' one and a technician 'does' it.",
+            "synonyms": [
+              "have an ultrasound",
+              "have a scan"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You'll need to drink a lot of water before you get an ultrasound of your bladder.",
+              "She got an ultrasound on her knee to see if the tendon was torn."
+            ],
+            "historicalEvolution": "Follows the general American pattern 'get an X-ray, get a blood test'. It became common in the late twentieth century as ultrasound became routine."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʌl trə ˌsaʊnd",
-          "fastIpa": "ˈʌltrəˌsaʊnd",
-          "notes": "重音在第一音节；sound 读 /saʊnd/，海报标的 saond 是乱码拼写，已订正。"
+          "slowIpa": "/ˈʌl.trə.ˌsaʊnd/",
+          "fastIpa": "/ˈʌɫtrəsaʊnd/",
+          "carefulSpeakerGuide": "UL-truh-sound, main stress on UL, lighter stress on sound. The first vowel is the short u of 'cup'. The middle syllable is a quick schwa, and the word ends in n-d.",
+          "fastSpeechFeatures": [
+            "The l before t is dark, with the tongue back: UHL-truh.",
+            "The tr cluster sounds close to chr: UHL-chruh-sound.",
+            "The final d is often barely released before a consonant."
+          ],
+          "intonationAndChunking": "Stress the first syllable: ULtrasound↘. In the phrase: get an / ULtrasound↘, and as a modifier: ULtrasound tech↘.",
+          "keyDifference": "Put the strongest stress on UL with a short cup vowel; avoid 'ool-tra-SOUND' with stress at the end."
         },
-        "usageNotes": "⚠️ 海报标音 [ˈʌltreˌsaond] 中 saond 失真，已重标。注意与 X-ray 区分：ultrasound 无辐射、靠声波成像。"
+        "grammar": {
+          "structure": "Noun (countable for a scan, uncountable for the technology)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ultrasound",
+              "explanation": "Countable for one scan: 'an ultrasound', 'two ultrasounds'. Uncountable for the method: 'diagnosed by ultrasound', 'ultrasound is safe in pregnancy'. Prepositions: 'an ultrasound of the liver', 'see something on the ultrasound'. Used as a modifier: 'ultrasound images'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a dim exam room, a sonographer moves a handheld ultrasound probe over a pregnant woman's belly while she and her partner watch a grainy gray image on the monitor; medium shot, soft monitor glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʌɫtrəsaʊnd/"
       }
     },
     {
       "id": "07",
       "word": "pulse",
       "chinese": "脉搏",
-      "ipa": "pʌls",
+      "ipa": "/pʌɫs/",
       "image": "vocab/medical-checkup/07.webp",
       "analysis": {
-        "sense": "The regular beating of blood through your arteries as your heart pumps, felt at the wrist or neck; the rate is counted in beats per minute.",
-        "definition": "The rhythmic throbbing you can feel at the wrist or neck each time the heart beats; also, figuratively, the mood or heartbeat of a place or group.",
-        "examples": [
-          "The nurse took my pulse and blood pressure.",
-          "After the run, his pulse was racing."
-        ],
-        "forms": [
-          "pulses"
-        ],
-        "wordFamily": [
-          {
-            "word": "pulse rate",
-            "pos": "noun",
-            "chinese": "脉率"
-          },
-          {
-            "word": "heartbeat",
-            "pos": "noun",
-            "chinese": "心跳"
-          }
-        ],
-        "synonyms": [
-          "heartbeat",
-          "pulse rate"
-        ],
-        "antonyms": [
-          "flatline"
-        ],
-        "confusables": [
-          "blood pressure"
-        ],
-        "history": "源自拉丁语 pulsus（推动、搏动），来自 pellere（推）；心脏每推一次血，动脉就跳一次——pulse 的词源就是『推』的动作。",
-        "mnemonic": "pulse 是心脏『推』血的节奏：手腕上一下一下跳的，就是那股推力。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Pulse' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与医疗都通用；体检时 take your pulse 是固定搭配，心率数值说 pulse rate 或 heart rate。"
-        },
+        "translation": "脉搏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国诊所查体时 pulse 与 heart rate 常互换，正式记录多写 heart rate (HR)。",
+          "explanation": "Yes — 'pulse' is the standard word for the beat felt in the wrist or neck; at a checkup Americans also say 'heart rate'.",
           "evidence": [
-            "美国诊所说法 take your pulse",
-            "体征记录里的 resting heart rate"
+            "A nurse says 'Let me take your pulse' or reads it from a clip on your finger.",
+            "Medical staff and fitness trackers usually say 'heart rate' or 'resting heart rate'.",
+            "The figurative 'have your finger on the pulse' is common in American business and media language.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "pulse",
+            "chinese": "脉搏",
+            "ipa": "/pʌls/",
+            "originalMeaning": "The regular beat of blood through the arteries as the heart pumps, felt at the wrist or neck; its rate is counted in beats per minute.",
+            "synonyms": [
+              "heart rate",
+              "heartbeat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My pulse was a little high because I'd run up the stairs to the office.",
+              "The paramedic checked for a pulse before starting CPR."
+            ],
+            "historicalEvolution": "From Latin 'pulsus', 'a beating', from 'pellere', 'to push, drive'. It entered English through Old French in the fourteenth century, already in its medical sense."
+          },
+          {
+            "term": "take someone's pulse",
+            "chinese": "量脉搏；把脉",
+            "ipa": "/ˈteɪk ˌsʌmwʌnz ˈpʌls/",
+            "originalMeaning": "To measure how fast someone's heart is beating by feeling an artery and counting the beats; figuratively, to gauge people's opinions or mood.",
+            "synonyms": [
+              "check someone's pulse",
+              "check someone's heart rate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse took my pulse and wrote it down: seventy-two.",
+              "The senator held town halls to take the pulse of voters back home."
+            ],
+            "historicalEvolution": "The medical phrase dates back centuries. The figurative use for measuring public feeling became common in the twentieth century, especially in journalism and politics."
+          },
+          {
+            "term": "have your finger on the pulse",
+            "chinese": "掌握动态；了解最新情况",
+            "ipa": "/ˈhæv jɚ ˈfɪŋɡɚ ɑn ðə ˈpʌls/",
+            "originalMeaning": "To know exactly what is happening and what people want in a field or group right now. Figurative idiom from a doctor feeling a pulse; common in business and media.",
+            "synonyms": [
+              "stay on top of things",
+              "be in the know"
+            ],
+            "antonyms": [
+              "be out of touch"
+            ],
+            "examples": [
+              "She really has her finger on the pulse of what teenagers are into.",
+              "A good editor keeps a finger on the pulse of the industry."
+            ],
+            "historicalEvolution": "Extends the image of a physician judging a patient's condition by touch. The figurative idiom is recorded from the early twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pʌls",
-          "fastIpa": "pʌls",
-          "notes": "单音节 /pʌls/，收尾的 -lse 要读全，别吞掉 l。"
+          "slowIpa": "/ˈpʌls/",
+          "fastIpa": "/pʌɫs/",
+          "carefulSpeakerGuide": "One syllable, PULSS, rhyming with 'dull's'. Short u as in 'cup', then a dark l and an s. Don't add a vowel after the s.",
+          "fastSpeechFeatures": [
+            "The l is dark, with the back of the tongue raised, so the vowel sounds slightly rounded.",
+            "In 'take your pulse', 'your' reduces to yer: TAKE-yer-PULSE."
+          ],
+          "intonationAndChunking": "In the phrase, the noun carries the main stress: take your PULSE↘. In the idiom: finger on the PULSE↘.",
+          "keyDifference": "Keep the l before s; Chinese speakers often drop it and say 'puss' or add a vowel: 'pul-suh'."
         },
-        "usageNotes": "take someone's pulse 是『给某人摸脉』；引申义 have your finger on the pulse 是『紧跟最新动态』，美国口语很常见。"
+        "grammar": {
+          "structure": "Countable noun (also a verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pulse",
+              "explanation": "Usually singular with a possessive or article: 'my pulse', 'a fast pulse', 'a pulse of 80'. Adjectives: 'weak, strong, rapid, irregular pulse'. As a verb it means to beat or throb: 'Music pulsed through the room.' Do not confuse with 'pulses', a British word for lentils and beans."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a nurse's two fingers pressed on the inside of an older man's wrist while she glances at a wristwatch, a clinic background softly blurred; natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pʌɫs/"
       }
     },
     {
       "id": "08",
       "word": "vision test",
       "chinese": "视力检查",
-      "ipa": "ˈvɪʒən tɛst",
+      "ipa": "/ˈvɪʒn̩ tɛst/",
       "image": "vocab/medical-checkup/08.webp",
       "analysis": {
-        "sense": "An eye examination that checks how clearly you can see, usually by reading letters on a chart from a distance.",
-        "definition": "A test of eyesight in which you read rows of shrinking letters on an eye chart; it measures visual acuity and helps decide whether you need glasses.",
-        "examples": [
-          "I need a vision test before I renew my driver's license.",
-          "The school gives every child a free vision test."
-        ],
-        "forms": [
-          "vision tests"
-        ],
-        "wordFamily": [
-          {
-            "word": "eye exam",
-            "pos": "noun",
-            "chinese": "眼科检查（更全面）"
-          },
-          {
-            "word": "vision",
-            "pos": "noun",
-            "chinese": "视力；视觉"
-          }
-        ],
-        "synonyms": [
-          "eye test",
-          "eye exam"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "hearing test"
-        ],
-        "history": "vision 源自拉丁语 visio（看），来自 videre（看见），与 video、visible 同根；vision test 就是『测一测看的能力』的直白组合。",
-        "mnemonic": "vision 和 video 同根（都是『看』）：vision test 测的就是你『看』的本事。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Vision test' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "体检与驾照更新场景的标准说法；全面的眼科检查美国人更常说 eye exam，单纯测视力表才是 vision test。"
-        },
+        "translation": "视力检查",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国各州考驾照、换驾照时 vision test 是必过项目。",
+          "explanation": "Yes — 'vision test' is natural American English, especially for a quick screening; for a full appointment Americans usually say 'eye exam'.",
           "evidence": [
-            "美国驾照更新的 vision test 要求",
-            "学校体检里的 vision screening"
+            "The DMV and schools give a 'vision test' or 'vision screening'.",
+            "A visit to an optometrist is 'an eye exam': 'I'm due for an eye exam'.",
+            "Patients say 'read the eye chart'; '20/20 vision' is the American way to describe normal sight.",
+            "British speakers more often say 'eye test'."
           ]
         },
+        "terms": [
+          {
+            "term": "vision test",
+            "chinese": "视力检查",
+            "ipa": "/ˈvɪʒən ˌtɛst/",
+            "originalMeaning": "A quick check of how clearly a person can see, usually by reading rows of shrinking letters on a chart from a set distance.",
+            "synonyms": [
+              "vision screening",
+              "eye test"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I had to take a vision test when I renewed my driver's license.",
+              "The school nurse does a vision test for every second grader."
+            ],
+            "historicalEvolution": "'Vision' comes through Old French from Latin 'visio', 'sight', from 'videre', 'to see'. Standardized vision testing dates from the Snellen eye chart of 1862."
+          },
+          {
+            "term": "eye exam",
+            "chinese": "眼科检查；验光",
+            "ipa": "/ˈaɪ ɪɡˌzæm/",
+            "originalMeaning": "A full appointment with an optometrist or ophthalmologist that checks sharpness of sight, need for glasses and eye health. The usual American word for the visit.",
+            "synonyms": [
+              "eye checkup",
+              "eye examination"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My glasses feel weak, so I booked an eye exam for next week.",
+              "They dilated my pupils during the eye exam, so I couldn't drive home."
+            ],
+            "historicalEvolution": "'Exam' is a clipping of 'examination' recorded from the late nineteenth century, first in schools. 'Eye exam' became the standard American term with the growth of optometry."
+          },
+          {
+            "term": "20/20 vision",
+            "chinese": "正常视力；视力1.0",
+            "ipa": "/ˌtwɛnti ˈtwɛnti ˈvɪʒən/",
+            "originalMeaning": "Normal sharpness of sight: seeing at 20 feet what a typical eye sees at 20 feet. Also used figuratively in 'hindsight is 20/20'.",
+            "synonyms": [
+              "perfect vision",
+              "normal eyesight"
+            ],
+            "antonyms": [
+              "poor eyesight"
+            ],
+            "examples": [
+              "Even at sixty, my dad still has 20/20 vision.",
+              "I didn't have 20/20 vision anymore, so the doctor gave me a prescription."
+            ],
+            "historicalEvolution": "Comes from the Snellen system measured in feet, which is used in the US; countries using meters say '6/6'. The figurative 'hindsight is 20/20' appeared in the mid-twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɪ ʒən tɛst",
-          "fastIpa": "ˈvɪʒən tɛst",
-          "notes": "vision 的 sion 读 /ʒən/，是浊音 /ʒ/，别读成 /ʃən/；海报标成 vɪʒen，元音已订正。"
+          "slowIpa": "/ˈvɪʒ.ən | ˌtɛst/",
+          "fastIpa": "/ˈvɪʒn̩ tɛst/",
+          "carefulSpeakerGuide": "VIZH-un test, stress on VIZH. Start with v, top teeth on the lower lip, not w. The middle sound is zh as in 'measure', not sh.",
+          "fastSpeechFeatures": [
+            "-sion becomes a syllabic n: VIZH-n.",
+            "The n links into the t of 'test' with no break."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: VISION test↘. In 'eye exam', stress the second part: eye exAM↘.",
+          "keyDifference": "Use a voiced zh and a real v; 'wishen' with w and sh is the common mistake."
         },
-        "usageNotes": "⚠️ 海报标音把 vision 第二音节标成 en，已按 ˈvɪʒən 订正。视力结果美国用 20/20 这种写法（20 英尺处能看清正常人 20 英尺该看清的字母）。"
+        "grammar": {
+          "structure": "Countable compound noun (noun + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vision test",
+              "explanation": "Plural 'vision tests'. Verbs: 'take, pass, fail a vision test'; a nurse 'gives' one. 'Vision' alone is uncountable for eyesight: 'good vision', 'blurry vision'. Note 'eye test' is more British, and 'eye exam' is the American term for a full checkup."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an optometrist's office, a young man covers one eye with a black paddle and squints at a lit eye chart across the room, viewed from behind his shoulder with the chart out of focus; soft indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɪʒn̩ tɛst/"
       }
     },
     {
       "id": "09",
       "word": "endoscopy",
       "chinese": "内窥镜检查",
-      "ipa": "ɛnˈdɑskəpi",
+      "ipa": "/ɛnˈdɑskəpi/",
       "image": "vocab/medical-checkup/09.webp",
       "analysis": {
-        "sense": "A medical procedure in which a thin tube with a camera is passed into the body to look at organs such as the stomach or colon.",
-        "definition": "A procedure using a flexible tube with a light and camera (an endoscope) to examine the inside of the digestive tract or other hollow organs, without major surgery.",
-        "examples": [
-          "The doctor recommended an endoscopy to find the cause of the stomach pain.",
-          "An upper endoscopy usually takes about twenty minutes."
-        ],
-        "forms": [
-          "endoscopies"
-        ],
-        "wordFamily": [
-          {
-            "word": "endoscope",
-            "pos": "noun",
-            "chinese": "内窥镜"
-          },
-          {
-            "word": "colonoscopy",
-            "pos": "noun",
-            "chinese": "结肠镜检查"
-          },
-          {
-            "word": "gastroscopy",
-            "pos": "noun",
-            "chinese": "胃镜检查"
-          }
-        ],
-        "synonyms": [
-          "scope procedure"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "colonoscopy"
-        ],
-        "history": "由希腊语 endon（内部）加 skopein（看）构成，字面是『往里面看』；19 世纪医生造出能伸进体内的窥镜后，这个词随之固定下来。",
-        "mnemonic": "endo-（内）+ -scopy（看）：伸一根带摄像头的管子『往里看』，就是 endoscopy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Endoscopy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "纯医学术语，日常口语里美国人常按部位说具体名：查胃说 upper endoscopy，查肠说 colonoscopy。"
-        },
+        "translation": "内窥镜检查；内镜检查",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；美国体检加项里 colonoscopy（结肠镜）是 45 岁后推荐筛查，知名度最高。",
+          "explanation": "Yes — 'endoscopy' is the standard medical term in American English; for the stomach, patients often say 'upper endoscopy' or 'scope', and for the colon 'colonoscopy'.",
           "evidence": [
-            "美国结直肠癌筛查指南推荐的 colonoscopy",
-            "胃镜的口头说法 an upper endoscopy"
+            "A gastroenterologist orders 'an upper endoscopy' (sometimes 'EGD') to look at the esophagus and stomach.",
+            "For the large intestine, Americans say 'colonoscopy', a routine screening from age 45.",
+            "Doctors and patients informally say 'they'll scope you' or 'have a scope'.",
+            "The term is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "endoscopy",
+            "chinese": "内窥镜检查；内镜检查",
+            "ipa": "/ɛnˈdɑskəpi/",
+            "originalMeaning": "A procedure in which a doctor passes a thin, flexible tube with a light and camera into the body, usually through the mouth, to look at organs such as the esophagus and stomach.",
+            "synonyms": [
+              "upper endoscopy",
+              "scope",
+              "EGD"
+            ],
+            "antonyms": [],
+            "examples": [
+              "They're doing an endoscopy to find out what's causing my heartburn.",
+              "You'll be sedated for the endoscopy, so someone needs to drive you home."
+            ],
+            "historicalEvolution": "Coined in the nineteenth century from Greek 'endon', 'within', and '-skopia', 'viewing'. Flexible fiber-optic endoscopes from the late 1950s made the procedure routine."
+          },
+          {
+            "term": "colonoscopy",
+            "chinese": "结肠镜检查；肠镜",
+            "ipa": "/ˌkoʊləˈnɑskəpi/",
+            "originalMeaning": "An endoscopic exam of the large intestine through the rectum, used to screen for and remove polyps and detect colon cancer.",
+            "synonyms": [
+              "colon screening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Doctors now recommend a first colonoscopy at forty-five.",
+              "Everyone says the prep is worse than the colonoscopy itself."
+            ],
+            "historicalEvolution": "Formed from 'colon' and '-scopy' in the twentieth century. Flexible colonoscopy became widespread in the 1970s, and American screening campaigns made the word familiar to the general public."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɛn ˈdɑ skə pi",
-          "fastIpa": "ɛnˈdɑskəpi",
-          "notes": "重音在第二音节 -dos-；海报标的 doske 是乱码，已按 ɛnˈdɑskəpi 重标。"
+          "slowIpa": "/ɛn.ˈdɑs.kə.pi/",
+          "fastIpa": "/ɛnˈdɑskəpi/",
+          "carefulSpeakerGuide": "en-DOSS-kuh-pee, four syllables, stress on DOSS. The stressed vowel is the open ah of 'father' in American English. The third syllable is a quick schwa.",
+          "fastSpeechFeatures": [
+            "The -co- reduces to a schwa: DOSS-kuh-pee.",
+            "The n and d blend so the first two syllables flow as en-DOSS."
+          ],
+          "intonationAndChunking": "Stress the second syllable: enDOScopy↘. In the phrase: an upper enDOScopy↘, and the related word: colon-OS-copy↘.",
+          "keyDifference": "Move the stress to DOSS; Chinese speakers often say EN-do-sco-py with stress on the first syllable, as in 'endoscope'."
         },
-        "usageNotes": "⚠️ 海报标音 [enˈdoske pi] 失真，已订正。endoscopy 是总称；具体到胃是 gastroscopy、到结肠是 colonoscopy，美国体检语境里后者出现率最高。"
+        "grammar": {
+          "structure": "Countable noun (medical procedure)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "endoscopy",
+              "explanation": "Plural 'endoscopies'. Verbs: 'have, undergo, schedule an endoscopy'; a doctor 'performs' or 'does' one. The instrument is an 'endoscope', and the doctor an 'endoscopist'. Note the stress shift: EN-do-scope but en-DOS-co-py."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital procedure room, a gastroenterologist in a gown holds a coiled flexible endoscope beside a patient lying on her side on a gurney, a nurse adjusting a monitor in the background; medium shot, cool clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɛnˈdɑskəpi/"
       }
     },
     {
       "id": "10",
       "word": "hearing test",
       "chinese": "听力检查",
-      "ipa": "ˈhɪrɪŋ tɛst",
+      "ipa": "/ˈhɪrɪŋ tɛst/",
       "image": "vocab/medical-checkup/10.webp",
       "analysis": {
-        "sense": "A test that checks how well you can hear sounds of different pitches and volumes, usually with headphones in a quiet booth.",
-        "definition": "An examination of hearing ability in which tones at different frequencies and loudness levels are played, and you signal which ones you can hear; formally called an audiometry test.",
-        "examples": [
-          "The hearing test showed some loss in his left ear.",
-          "Kids usually get a hearing test before starting school."
-        ],
-        "forms": [
-          "hearing tests"
-        ],
-        "wordFamily": [
-          {
-            "word": "audiometry",
-            "pos": "noun",
-            "chinese": "听力测定（正式名）"
-          },
-          {
-            "word": "hearing loss",
-            "pos": "noun",
-            "chinese": "听力损失"
-          }
-        ],
-        "synonyms": [
-          "audiometry test",
-          "hearing screening"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "vision test"
-        ],
-        "history": "hearing 是 hear（听，源自古英语 hieran）的名词形式，test 为检验义；组合直白，就是『测一测听的能力』，与 vision test 成对出现。",
-        "mnemonic": "hearing test 和 vision test 是体检里的一对：一个测耳朵（hear），一个测眼睛（vision）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Hearing test' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "体检、入学和职业健康场景的标准说法；正式医学名是 audiometry，日常和诊所口头都说 hearing test。"
-        },
+        "translation": "听力检查",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国学校和儿科体检里 hearing screening 是常规项目。",
+          "explanation": "Yes — 'hearing test' is the everyday American term; clinicians call it 'audiometry' or a 'hearing evaluation', and schools do 'hearing screenings'.",
           "evidence": [
-            "美国学校体检的 hearing screening",
-            "职业健康检查中的 annual hearing test"
+            "Patients say 'I need to get a hearing test' and are sent to an audiologist.",
+            "Schools and pediatricians run 'hearing screenings' for children.",
+            "Results are discussed as 'hearing loss' in one or both ears.",
+            "The term is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "hearing test",
+            "chinese": "听力检查",
+            "ipa": "/ˈhɪrɪŋ ˌtɛst/",
+            "originalMeaning": "A test of how well a person hears, usually by playing tones of different pitches and volumes through headphones and asking the person to signal which ones they hear.",
+            "synonyms": [
+              "audiometry",
+              "hearing screening",
+              "hearing evaluation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandfather finally agreed to a hearing test after missing half the conversation at dinner.",
+              "Newborns get a quick hearing test before they leave the hospital."
+            ],
+            "historicalEvolution": "'Hearing' is the verbal noun of Old English 'hieran', 'to hear'. Electronic audiometers in the 1920s made the standardized hearing test possible."
+          },
+          {
+            "term": "hearing loss",
+            "chinese": "听力损失；听力下降",
+            "ipa": "/ˈhɪrɪŋ ˌlɔs/",
+            "originalMeaning": "A partial or total reduction in the ability to hear, in one or both ears. The neutral, respectful American term.",
+            "synonyms": [
+              "hearing impairment",
+              "deafness"
+            ],
+            "antonyms": [
+              "normal hearing"
+            ],
+            "examples": [
+              "Years of loud concerts left him with some hearing loss in his left ear.",
+              "The test showed mild hearing loss, so the audiologist suggested hearing aids."
+            ],
+            "historicalEvolution": "A twentieth-century compound that became the standard medical and public term, preferred over the vaguer 'hard of hearing' in clinical writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhɪ rɪŋ tɛst",
-          "fastIpa": "ˈhɪrɪŋ tɛst",
-          "notes": "hearing 读 /ˈhɪrɪŋ/，带 r 音；-ing 收尾是鼻音 /ŋ/，别读成『希尔润』。"
+          "slowIpa": "/ˈhɪr.ɪŋ | ˌtɛst/",
+          "fastIpa": "/ˈhɪrɪŋ tɛst/",
+          "carefulSpeakerGuide": "HEER-ing test, stress on HEER. The vowel before r is short, like 'here'. End 'hearing' in ng, with no hard g.",
+          "fastSpeechFeatures": [
+            "The -ing ending is a nasal ng that runs straight into the t of 'test'.",
+            "In casual speech -ing may become -in: HEER-in test."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: HEARING test↘. Likewise: HEARING loss↘, HEARING aid↘.",
+          "keyDifference": "Keep the r strong after the vowel and end with ng; saying 'hee-ling' or 'hea-rin-ga' is a common error."
         },
-        "usageNotes": "结果异常时报告会写 hearing loss（听力损失）并按分贝（dB）分级；海报标音与标准美式基本一致，已统一重标为 ˈhɪrɪŋ tɛst。"
+        "grammar": {
+          "structure": "Countable compound noun (gerund + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hearing test",
+              "explanation": "Plural 'hearing tests'. Verbs: 'have, take, get, pass a hearing test'. 'Hearing' here is a noun meaning the sense of hearing; it is uncountable ('My hearing is getting worse'). Do not confuse with 'a hearing', a court or committee session."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an older woman wearing over-ear headphones sits in a small soundproof booth and raises her hand, while an audiologist watches her through a window at a control panel; medium shot, soft even lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhɪrɪŋ tɛst/"
       }
     },
     {
       "id": "11",
       "word": "thyroid",
       "chinese": "甲状腺",
-      "ipa": "ˈθaɪrɔɪd",
+      "ipa": "/ˈθaɪrɔɪd/",
       "image": "vocab/medical-checkup/11.webp",
       "analysis": {
-        "sense": "The butterfly-shaped gland in the front of the neck that controls metabolism with its hormones.",
-        "definition": "The small gland wrapped around the front of your windpipe that releases hormones setting how fast your body burns energy, affecting weight, energy, and heart rate.",
-        "examples": [
-          "Her thyroid was underactive, so she felt tired all the time.",
-          "The doctor felt her neck to check her thyroid."
-        ],
-        "forms": [
-          "thyroids"
-        ],
-        "wordFamily": [
-          {
-            "word": "hypothyroidism",
-            "pos": "noun",
-            "chinese": "甲状腺功能减退（甲减）"
-          },
-          {
-            "word": "hyperthyroidism",
-            "pos": "noun",
-            "chinese": "甲状腺功能亢进（甲亢）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "thyroid gland（全称）"
-        ],
-        "history": "源自希腊语 thyreos（长方形盾牌）加 -oid（像……的）——这块腺体的软骨与腺体形状像一面盾牌；它管着全身的『油门』：甲状腺激素决定新陈代谢的快慢。",
-        "mnemonic": "thyroid 长得像面小盾牌（thyreos=盾），却是全身的油门：它慢了人发胖犯困，它快了人心慌手抖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Thyroid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学词，但在美国极日常：甲状腺检查是常规体检项，很多人每天吃甲状腺药（如 levothyroxine）。"
-        },
+        "translation": "甲状腺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国体检化验单上查甲状腺功能的指标是 TSH，全民体检语境里知名度很高。",
+          "explanation": "Yes — 'thyroid' is the normal word for the gland in American English, used by doctors and in everyday talk about health and metabolism.",
           "evidence": [
-            "化验单上的 TSH (thyroid-stimulating hormone)",
-            "口语说法 an underactive thyroid 指甲减"
+            "Patients say 'I have a thyroid problem' or 'My doctor checked my thyroid'.",
+            "The everyday terms for disorders are 'underactive thyroid' and 'overactive thyroid'.",
+            "Doctors order 'thyroid levels' or a 'TSH test' at checkups.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "thyroid",
+            "chinese": "甲状腺",
+            "ipa": "/ˈθaɪˌrɔɪd/",
+            "originalMeaning": "The butterfly-shaped gland at the front of the neck that makes hormones controlling metabolism, energy and heart rate. Also an adjective: 'thyroid hormone'.",
+            "synonyms": [
+              "thyroid gland"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor felt my neck to check my thyroid for any lumps.",
+              "Her fatigue turned out to be caused by her thyroid, not stress."
+            ],
+            "historicalEvolution": "From Greek 'thyreoeides', 'shield-shaped', from 'thyreos', a large door-shaped shield. It first named the shield-like cartilage of the larynx (the Adam's apple) and was applied to the nearby gland in the seventeenth century."
+          },
+          {
+            "term": "underactive thyroid",
+            "chinese": "甲状腺功能减退；甲减",
+            "ipa": "/ˌʌndɚˈæktɪv ˈθaɪˌrɔɪd/",
+            "originalMeaning": "A thyroid that makes too little hormone, causing tiredness, weight gain and feeling cold; the everyday term for hypothyroidism.",
+            "synonyms": [
+              "hypothyroidism",
+              "low thyroid"
+            ],
+            "antonyms": [
+              "overactive thyroid",
+              "hyperthyroidism"
+            ],
+            "examples": [
+              "She takes a small pill every morning for an underactive thyroid.",
+              "An underactive thyroid can make it hard to lose weight."
+            ],
+            "historicalEvolution": "A plain-language rendering of the medical 'hypothyroidism' (Greek 'hypo-', 'under'). It spread in patient education in the late twentieth century."
+          },
+          {
+            "term": "overactive thyroid",
+            "chinese": "甲状腺功能亢进；甲亢",
+            "ipa": "/ˌoʊvɚˈæktɪv ˈθaɪˌrɔɪd/",
+            "originalMeaning": "A thyroid that makes too much hormone, causing weight loss, a racing heart and anxiety; the everyday term for hyperthyroidism.",
+            "synonyms": [
+              "hyperthyroidism"
+            ],
+            "antonyms": [
+              "underactive thyroid",
+              "hypothyroidism"
+            ],
+            "examples": [
+              "His racing heart and sudden weight loss were signs of an overactive thyroid.",
+              "Graves' disease is the most common cause of an overactive thyroid."
+            ],
+            "historicalEvolution": "A plain-language rendering of 'hyperthyroidism' (Greek 'hyper-', 'over'). It became the common patient-facing term in the late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈθaɪ rɔɪd",
-          "fastIpa": "ˈθaɪrɔɪd",
-          "notes": "重音在第一音节；th 读咬舌音 /θ/，-roid 读 /rɔɪd/。"
+          "slowIpa": "/ˈθaɪ.ˌrɔɪd/",
+          "fastIpa": "/ˈθaɪrɔɪd/",
+          "carefulSpeakerGuide": "THY-royd, stress on THY. Begin with th as in 'think', tongue between the teeth, not s or f. The second syllable has the 'oy' of 'boy' and ends in d.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased before another consonant: thyroi(d) levels.",
+            "Before a vowel it links: 'thyroid is' sounds like THY-roy-diz."
+          ],
+          "intonationAndChunking": "Stress the first syllable: THYroid↘. In phrases, the adjective takes stress first: underACTive THYroid↘.",
+          "keyDifference": "Make a real th with the tongue between the teeth; 'sigh-roid' or 'fie-roid' is the typical mistake."
         },
-        "usageNotes": "全称 thyroid gland；常见病：hypothyroidism（甲减）与 hyperthyroidism（甲亢），记 hypo-=低、hyper-=高 就不会反。"
+        "grammar": {
+          "structure": "Countable noun (also used as an adjective)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "thyroid",
+              "explanation": "Usually singular with 'the' or a possessive: 'the thyroid', 'my thyroid'. As a noun modifier: 'thyroid gland, thyroid hormone, thyroid cancer'. The adjective for disease is formed with hypo-/hyper-: 'hypothyroid patients'. A person is 'on thyroid medication'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a doctor stands behind a seated woman and gently presses the front of her neck with her fingertips while the patient swallows, in a calm exam room; medium close-up, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθaɪrɔɪd/"
       }
     },
     {
       "id": "12",
       "word": "blood pressure",
       "chinese": "血压",
-      "ipa": "blʌd ˈprɛʃɚ",
+      "ipa": "/ˈblʌd ˌprɛʃɚ/",
       "image": "vocab/medical-checkup/12.webp",
       "analysis": {
-        "sense": "The force of blood pushing against the walls of the arteries, measured with two numbers such as 120 over 80.",
-        "definition": "The pressure of circulating blood on artery walls, recorded as systolic over diastolic (for example 120/80 mmHg); a core vital sign measured at almost every checkup.",
-        "examples": [
-          "The nurse checked my blood pressure twice.",
-          "High blood pressure often has no symptoms."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "hypertension",
-            "pos": "noun",
-            "chinese": "高血压（正式医学名）"
-          },
-          {
-            "word": "systolic",
-            "pos": "adjective",
-            "chinese": "收缩期的"
-          },
-          {
-            "word": "diastolic",
-            "pos": "adjective",
-            "chinese": "舒张期的"
-          }
-        ],
-        "synonyms": [
-          "BP",
-          "hypertension（高血压时）"
-        ],
-        "antonyms": [
-          "low blood pressure"
-        ],
-        "confusables": [
-          "blood test"
-        ],
-        "history": "pressure 源自拉丁语 pressura（压），来自 premere（按压）；blood pressure 就是血液『按压』血管壁的力，量血压的袖带正是靠加压再放压来测它。",
-        "mnemonic": "量血压时袖带先把胳膊『压』紧再慢慢松——pressure 的词源动作就是袖带在做的事。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Blood pressure' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗标准词，日常也天天用；口头常缩写为 BP，读数说法是 120 over 80。"
-        },
+        "translation": "血压",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国心脏协会（AHA）的正常标准是低于 120/80，诊所每次就诊几乎必量。",
+          "explanation": "Yes — 'blood pressure' is the standard everyday and medical term; Americans read it as two numbers, 'one twenty over eighty'.",
           "evidence": [
-            "美国就诊必查的 vital signs 包含 blood pressure",
-            "读数口头说法 one-twenty over eighty"
+            "A nurse says 'Let me take your blood pressure' and wraps a cuff around your arm.",
+            "Results are spoken as 'one twenty over eighty' and written 120/80.",
+            "'High blood pressure' is the everyday term; doctors say 'hypertension'.",
+            "Clinicians often shorten it to 'BP'."
           ]
         },
+        "terms": [
+          {
+            "term": "blood pressure",
+            "chinese": "血压",
+            "ipa": "/ˈblʌd ˌprɛʃɚ/",
+            "originalMeaning": "The force of circulating blood against the walls of the arteries, given as two numbers: the pressure when the heart beats over the pressure between beats.",
+            "synonyms": [
+              "BP"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My blood pressure is always higher at the doctor's office than at home.",
+              "He bought a cuff so he could check his blood pressure every morning."
+            ],
+            "historicalEvolution": "A compound of 'blood' and 'pressure' (Latin 'pressura', from 'premere', 'to press'). Measuring it with an arm cuff became standard after the 1890s and 1900s."
+          },
+          {
+            "term": "high blood pressure",
+            "chinese": "高血压",
+            "ipa": "/ˈhaɪ ˈblʌd ˌprɛʃɚ/",
+            "originalMeaning": "Blood pressure that stays above the healthy range, raising the risk of heart attack and stroke; the everyday term for hypertension.",
+            "synonyms": [
+              "hypertension"
+            ],
+            "antonyms": [
+              "low blood pressure",
+              "hypotension"
+            ],
+            "examples": [
+              "High blood pressure runs in my family, so I watch how much salt I eat.",
+              "The doctor started him on medication for high blood pressure."
+            ],
+            "historicalEvolution": "The plain-language phrase spread in the twentieth century as public health campaigns made hypertension a household concern."
+          },
+          {
+            "term": "take someone's blood pressure",
+            "chinese": "给某人量血压",
+            "ipa": "/ˈteɪk ˌsʌmwʌnz ˈblʌd ˌprɛʃɚ/",
+            "originalMeaning": "To measure a person's blood pressure, usually with an inflatable cuff around the upper arm. The standard verb in American clinics; 'check' is also common.",
+            "synonyms": [
+              "check someone's blood pressure"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse took my blood pressure twice because the first reading was high.",
+              "Pharmacies often have a free machine where you can take your own blood pressure."
+            ],
+            "historicalEvolution": "Uses 'take' in its old sense of recording a measurement, as in 'take someone's temperature'. Standard since the early twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "blʌd ˈprɛ ʃɚ",
-          "fastIpa": "blʌd ˈprɛʃɚ",
-          "notes": "pressure 读 /ˈprɛʃɚ/ 带儿化尾；海报标成 preʃer（无儿化、元音含混），已按美式订正。"
+          "slowIpa": "/ˈblʌd | ˌprɛʃ.ɚ/",
+          "fastIpa": "/ˈblʌd ˌprɛʃɚ/",
+          "carefulSpeakerGuide": "BLUD presh-er, main stress on BLUD. 'Blood' rhymes with 'mud'. 'Pressure' has two syllables: PRESH-er, with sh and an r-colored final schwa.",
+          "fastSpeechFeatures": [
+            "The d of 'blood' is unreleased before p: BLUH(d)-presh-er.",
+            "The final -sure is a single r-colored vowel, not 'shu-ruh'."
+          ],
+          "intonationAndChunking": "Compound stress on 'blood': BLOOD pressure↘. In 'high blood pressure', stress both 'high' and 'blood': HIGH BLOOD pressure↘.",
+          "keyDifference": "Say 'pressure' as PRESH-er with sh and a rhotic ending; avoid 'pre-su-re'."
         },
-        "usageNotes": "⚠️ 海报标音 [blʌd ˈpreʃer] 非美式，已重标。高血压的正式名是 hypertension，但美国人日常只说 high blood pressure。"
+        "grammar": {
+          "structure": "Uncountable compound noun (noun + noun)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "blood pressure",
+              "explanation": "Uncountable: 'my blood pressure is high', 'have high blood pressure' (no article before 'high'). A single measurement is 'a blood pressure reading'. Verbs: 'take, check, monitor, lower blood pressure'. Avoid 'my blood pressure is too much'; say 'too high'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a nurse in scrubs squeezes the bulb of a blood pressure cuff wrapped around a seated man's upper arm, a stethoscope at the crook of his elbow, in a clinic room; medium close-up, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈblʌd ˌprɛʃɚ/"
       }
     },
     {
       "id": "13",
       "word": "kidney function",
       "chinese": "肾功能",
-      "ipa": "ˈkɪdni ˈfʌŋkʃən",
+      "ipa": "/ˈkɪdni ˌfʌŋkʃn̩/",
       "image": "vocab/medical-checkup/13.webp",
       "analysis": {
-        "sense": "How well the kidneys filter waste and extra fluid from the blood, usually judged by lab values such as creatinine and eGFR.",
-        "definition": "The kidneys' ability to clean the blood and balance fluids, assessed on a blood test through markers like creatinine and the estimated glomerular filtration rate (eGFR).",
-        "examples": [
-          "The blood test includes kidney function and liver function panels.",
-          "His kidney function has improved since he changed his diet."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "kidney",
-            "pos": "noun",
-            "chinese": "肾；肾脏"
-          },
-          {
-            "word": "creatinine",
-            "pos": "noun",
-            "chinese": "肌酐"
-          },
-          {
-            "word": "renal function",
-            "pos": "noun",
-            "chinese": "肾功能（正式医学说法）"
-          }
-        ],
-        "synonyms": [
-          "renal function"
-        ],
-        "antonyms": [
-          "kidney failure"
-        ],
-        "confusables": [
-          "liver function"
-        ],
-        "history": "kidney 源自中古英语 kidenei（词源有争议，一说与『腹部』的古词有关）；function 源自拉丁语 functio（执行、运作）——kidney function 就是『肾脏干活的本事』。",
-        "mnemonic": "function 是『干活的表现』：kidney function 就是看两颗肾干活干得怎么样，化验单上看肌酐和 eGFR。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Kidney function' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "化验单与医患沟通的标准说法；更正式的医学文书写 renal function，口头和报告通俗版都用 kidney function。"
-        },
+        "translation": "肾功能",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国体检化验套餐（metabolic panel）必含 kidney function 指标 creatinine 与 eGFR。",
+          "explanation": "Yes — 'kidney function' is the natural American term for how well the kidneys work, used by doctors and patients alike.",
           "evidence": [
-            "美国化验套餐 comprehensive metabolic panel 含肾功能",
-            "报告指标 creatinine / eGFR"
+            "Doctors say 'Your kidney function looks good' when reviewing lab results.",
+            "It is checked by blood tests such as creatinine and eGFR, often in a 'metabolic panel'.",
+            "The formal adjective 'renal' appears in medical writing ('renal function'), but patients say 'kidney'.",
+            "The term is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "kidney function",
+            "chinese": "肾功能",
+            "ipa": "/ˈkɪdni ˌfʌŋkʃən/",
+            "originalMeaning": "How well the kidneys filter waste and extra fluid from the blood, usually judged by lab values such as creatinine and estimated filtration rate.",
+            "synonyms": [
+              "renal function"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some pain relievers can affect kidney function if you take them every day.",
+              "His kidney function improved once his diabetes was under control."
+            ],
+            "historicalEvolution": "'Kidney' is a Middle English word of uncertain origin, possibly related to an old word for 'egg' because of the organ's shape. 'Function', from Latin 'functio', 'performance', was paired with organ names in nineteenth-century physiology."
+          },
+          {
+            "term": "kidney disease",
+            "chinese": "肾病",
+            "ipa": "/ˈkɪdni dɪˌziz/",
+            "originalMeaning": "Any condition that damages the kidneys and reduces their ability to filter blood, especially long-term chronic kidney disease.",
+            "synonyms": [
+              "renal disease",
+              "chronic kidney disease"
+            ],
+            "antonyms": [],
+            "examples": [
+              "High blood pressure and diabetes are the leading causes of kidney disease.",
+              "Her uncle has kidney disease and goes to dialysis three times a week."
+            ],
+            "historicalEvolution": "A straightforward compound in use since the nineteenth century; 'chronic kidney disease' became the standard American classification in the early 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɪd ni ˈfʌŋk ʃən",
-          "fastIpa": "ˈkɪdni ˈfʌŋkʃən",
-          "notes": "function 读 /ˈfʌŋkʃən/，-tion 是 /ʃən/ 不是 /ʃen/；海报标成 fʌŋkʃen，已订正。"
+          "slowIpa": "/ˈkɪd.ni | ˌfʌŋk.ʃən/",
+          "fastIpa": "/ˈkɪdni ˌfʌŋkʃn̩/",
+          "carefulSpeakerGuide": "KID-nee FUNK-shun, main stress on KID. 'Kidney' has a short i as in 'kid'. 'Function' starts with f and has the short u of 'fun'; the n before k is an ng sound.",
+          "fastSpeechFeatures": [
+            "-tion reduces to a syllabic n: FUNK-shn.",
+            "The n in 'function' is pronounced ng before k: FUNGK-shn."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: KIDNEY function↘. In a sentence: your KIDNEY function / looks GOOD↘.",
+          "keyDifference": "Use f, not h or p, and the short u of 'fun' in 'function'; 'fang-shen' is the typical mistake."
         },
-        "usageNotes": "⚠️ 海报把 function 标成 fʌŋkʃen，尾音节元音错误，已重标。kidney function 与 liver function 在化验单上总是成对出现，一起记最省事。"
+        "grammar": {
+          "structure": "Uncountable compound noun (noun + noun)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "kidney function",
+              "explanation": "Uncountable: 'normal kidney function', 'a decline in kidney function'. Verbs: 'check, test, monitor, affect kidney function'. 'Kidney' acts as a noun modifier and stays singular even though people have two kidneys: say 'kidney function', not 'kidneys function'. Formal synonym: 'renal function'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a doctor at a desk turns her laptop toward a middle-aged man to go over his lab results, the screen angled so nothing is legible, a plastic kidney model on the desk; medium shot, warm office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɪdni ˌfʌŋkʃn̩/"
       }
     },
     {
       "id": "14",
       "word": "liver function",
       "chinese": "肝功能",
-      "ipa": "ˈlɪvɚ ˈfʌŋkʃən",
+      "ipa": "/ˈlɪvɚ ˌfʌŋkʃn̩/",
       "image": "vocab/medical-checkup/14.webp",
       "analysis": {
-        "sense": "How well the liver is working, judged by blood tests measuring enzymes and proteins such as ALT, AST, and bilirubin.",
-        "definition": "The liver's performance in processing nutrients, filtering toxins, and making proteins, assessed through a liver function test (LFT) panel on a blood sample.",
-        "examples": [
-          "His liver function tests came back normal.",
-          "Drinking less alcohol improved her liver function."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "liver",
-            "pos": "noun",
-            "chinese": "肝；肝脏"
-          },
-          {
-            "word": "liver function test",
-            "pos": "noun",
-            "chinese": "肝功能检查（LFT）"
-          },
-          {
-            "word": "bilirubin",
-            "pos": "noun",
-            "chinese": "胆红素"
-          }
-        ],
-        "synonyms": [
-          "LFT panel",
-          "hepatic function"
-        ],
-        "antonyms": [
-          "liver failure"
-        ],
-        "confusables": [
-          "kidney function"
-        ],
-        "history": "liver 源自古英语 lifer，与 life（生命）自古纠缠——古人视肝为生命与情感的居所；function 为『运作』义，合起来是『肝脏运作得怎么样』。",
-        "mnemonic": "老英语里 liver 和 life 是一家：古人觉得肝就是命根子，所以 liver function 查的是命根子的状态。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Liver function' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "化验单标准说法，缩写 LFT；正式医学文书写 hepatic function，日常报告都用 liver function。"
-        },
+        "translation": "肝功能",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国体检 metabolic panel 里 ALT、AST 等肝功能指标是固定项。",
+          "explanation": "Yes — 'liver function' is the natural American term, and the blood panel that checks it is commonly called 'liver function tests' or 'LFTs'.",
           "evidence": [
-            "化验单缩写 LFT (liver function test)",
-            "指标 ALT / AST / bilirubin"
+            "Doctors say 'We'll check your liver function' when prescribing certain drugs.",
+            "Lab orders read 'liver function tests', 'LFTs' or 'hepatic function panel'.",
+            "'Liver enzymes' is the everyday term for the key values: 'Your liver enzymes are a little high'.",
+            "The term is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "liver function",
+            "chinese": "肝功能",
+            "ipa": "/ˈlɪvɚ ˌfʌŋkʃən/",
+            "originalMeaning": "How well the liver is working at processing nutrients, filtering toxins and making proteins, judged by blood levels of enzymes and substances such as ALT, AST and bilirubin.",
+            "synonyms": [
+              "hepatic function"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Heavy drinking over many years can damage liver function.",
+              "Because this medication is hard on the liver, they'll check your liver function every few months."
+            ],
+            "historicalEvolution": "'Liver' is Old English 'lifer', a Germanic word of uncertain deeper origin. Pairing it with 'function' became standard in nineteenth-century physiology."
+          },
+          {
+            "term": "liver function test",
+            "chinese": "肝功能检查",
+            "ipa": "/ˈlɪvɚ ˌfʌŋkʃən ˌtɛst/",
+            "originalMeaning": "A set of blood tests measuring liver enzymes, proteins and bilirubin to check for liver damage or disease; usually plural and often abbreviated LFTs.",
+            "synonyms": [
+              "LFTs",
+              "liver panel",
+              "hepatic function panel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her liver function tests came back slightly abnormal, so they ordered an ultrasound.",
+              "Routine liver function tests are part of the monitoring for this cholesterol drug."
+            ],
+            "historicalEvolution": "Developed as chemical blood tests for the liver multiplied in the twentieth century; the abbreviation LFTs is common in American hospital speech."
+          },
+          {
+            "term": "liver enzymes",
+            "chinese": "肝酶；转氨酶",
+            "ipa": "/ˈlɪvɚ ˈɛnzaɪmz/",
+            "originalMeaning": "Proteins such as ALT and AST that leak into the blood when liver cells are damaged; high levels suggest liver stress. Common in doctor-patient talk.",
+            "synonyms": [
+              "transaminases"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My liver enzymes were elevated, so the doctor asked about alcohol and supplements.",
+              "After he lost weight, his liver enzymes went back to normal."
+            ],
+            "historicalEvolution": "'Enzyme' was coined in German in 1878 from Greek 'en', 'in', and 'zyme', 'leaven'. Measuring liver enzymes in blood became routine from the 1950s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɪ vɚ ˈfʌŋk ʃən",
-          "fastIpa": "ˈlɪvɚ ˈfʌŋkʃən",
-          "notes": "liver 美式读 /ˈlɪvɚ/ 带儿化尾，海报写作 liver 的拼写式标音；function 同样订正为 ˈfʌŋkʃən。"
+          "slowIpa": "/ˈlɪv.ɚ | ˌfʌŋk.ʃən/",
+          "fastIpa": "/ˈlɪvɚ ˌfʌŋkʃn̩/",
+          "carefulSpeakerGuide": "LIV-er FUNK-shun, main stress on LIV. Use a clear l, a short i and a real v with top teeth on the lower lip. 'Liver' ends in an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "-tion reduces to a syllabic n: FUNK-shn.",
+            "The final r of 'liver' runs directly into the f of 'function'."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: LIVER function↘. In the test name: LIVER function tests↘.",
+          "keyDifference": "Keep v and r distinct in 'liver'; Chinese speakers often say 'li-wa' or 'li-fer'."
         },
-        "usageNotes": "⚠️ 海报 function 标成 fʌŋkʃen、liver 未标儿化音，已按美式重标。报告里说 liver function tests (LFTs) came back normal 就是『肝功能正常』。"
+        "grammar": {
+          "structure": "Uncountable compound noun (noun + noun)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "liver function",
+              "explanation": "Uncountable: 'normal liver function', 'impaired liver function'. Verbs: 'check, monitor, assess, affect liver function'. 'Liver function test' is countable and usually plural: 'liver function tests'. The formal adjective is 'hepatic'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital lab, a technician in a white coat and gloves loads a rack of capped blood tubes into an analyzer while a colleague watches; medium shot, bright clean lab lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɪvɚ ˌfʌŋkʃn̩/"
       }
     },
     {
       "id": "15",
       "word": "cholesterol",
       "chinese": "胆固醇",
-      "ipa": "kəˈlɛstəˌrɔl",
+      "ipa": "/kəˈlɛstəroʊɫ/",
       "image": "vocab/medical-checkup/15.webp",
       "analysis": {
-        "sense": "A fatty, waxy substance in the blood that the body needs in small amounts but that raises heart-disease risk when too high.",
-        "definition": "A waxy fat-like substance made by the liver and found in food; blood levels of LDL ('bad') and HDL ('good') cholesterol are key numbers on a checkup report.",
-        "examples": [
-          "My total cholesterol is a little high this year.",
-          "Eating more fiber can help lower your cholesterol."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "LDL",
-            "pos": "noun",
-            "chinese": "低密度脂蛋白（坏胆固醇）"
-          },
-          {
-            "word": "HDL",
-            "pos": "noun",
-            "chinese": "高密度脂蛋白（好胆固醇）"
-          },
-          {
-            "word": "triglycerides",
-            "pos": "noun",
-            "chinese": "甘油三酯"
-          }
-        ],
-        "synonyms": [
-          "blood fat（非正式）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "glucose"
-        ],
-        "history": "由希腊语 chole（胆汁）加 stereos（固体的）构成，再加化学后缀 -ol（醇）：最早正是从胆结石里分离出的固体物质，字面是『胆汁里的固体醇』。",
-        "mnemonic": "chole- 是『胆汁』：cholesterol 最早从胆结石里被发现，名字里就写着它的出身。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Cholesterol' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "健康语境高频词，日常新闻和食品广告里也天天见；报告上分 total、LDL、HDL 三项看。"
-        },
+        "translation": "胆固醇",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国体检报告里 cholesterol 是最受关注的数字之一，单位 mg/dL。",
+          "explanation": "Yes — 'cholesterol' is the standard word, and in American health talk it is very common in phrases like 'high cholesterol' and 'good and bad cholesterol'.",
           "evidence": [
-            "美国化验报告的 lipid panel 含 cholesterol",
-            "日常说法 lower your cholesterol"
+            "Patients say 'My cholesterol is high' or 'I'm on something for my cholesterol'.",
+            "Doctors and food labels refer to 'LDL' and 'HDL', explained to patients as 'bad' and 'good' cholesterol.",
+            "Cholesterol is part of a 'lipid panel' on routine blood work.",
+            "American food packaging lists cholesterol in milligrams on the nutrition label."
           ]
         },
+        "terms": [
+          {
+            "term": "cholesterol",
+            "chinese": "胆固醇",
+            "ipa": "/kəˈlɛstəˌroʊl/",
+            "originalMeaning": "A waxy, fat-like substance made by the liver and found in animal foods; the body needs some, but high blood levels raise the risk of heart disease.",
+            "synonyms": [
+              "blood lipids",
+              "blood fats"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My cholesterol was borderline, so my doctor told me to eat more fiber.",
+              "Eggs are high in cholesterol, but most people can still eat them in moderation."
+            ],
+            "historicalEvolution": "Coined in French from Greek 'chole', 'bile', and 'stereos', 'solid', because it was first found in solid form in gallstones in the eighteenth century; the '-ol' ending marking an alcohol was added later in the nineteenth century."
+          },
+          {
+            "term": "high cholesterol",
+            "chinese": "高胆固醇；血脂高",
+            "ipa": "/ˈhaɪ kəˈlɛstəˌroʊl/",
+            "originalMeaning": "Blood cholesterol levels above the healthy range, a major risk factor for heart attack and stroke.",
+            "synonyms": [
+              "hypercholesterolemia",
+              "high lipids"
+            ],
+            "antonyms": [
+              "low cholesterol"
+            ],
+            "examples": [
+              "He was diagnosed with high cholesterol at thirty-five and started on a statin.",
+              "High cholesterol usually has no symptoms, which is why regular blood work matters."
+            ],
+            "historicalEvolution": "The phrase spread in the 1960s to 1980s as American research and public campaigns linked blood cholesterol to heart disease."
+          },
+          {
+            "term": "good cholesterol",
+            "chinese": "好胆固醇；高密度脂蛋白",
+            "ipa": "/ˈɡʊd kəˈlɛstəˌroʊl/",
+            "originalMeaning": "Informal name for HDL, the type of cholesterol carrier that helps remove cholesterol from the arteries; 'bad cholesterol' is LDL, which builds up in them.",
+            "synonyms": [
+              "HDL"
+            ],
+            "antonyms": [
+              "bad cholesterol",
+              "LDL"
+            ],
+            "examples": [
+              "Regular exercise can raise your good cholesterol.",
+              "Her bad cholesterol was fine, but her good cholesterol was too low."
+            ],
+            "historicalEvolution": "Popularized in American health journalism in the 1980s as a simple way to explain HDL and LDL to the public."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kə ˈlɛ stə ˌrɔl",
-          "fastIpa": "kəˈlɛstəˌrɔl",
-          "notes": "首音节弱读 /kə/ 不是 /ke/，ch 读 /k/ 不读 /tʃ/；海报标成 keˈlesteˌrol，已订正。"
+          "slowIpa": "/kə.ˈlɛs.tə.ˌroʊl/",
+          "fastIpa": "/kəˈlɛstəroʊɫ/",
+          "carefulSpeakerGuide": "kuh-LESS-tuh-roll, four syllables, stress on LESS. The ch is a k. The first and third syllables are weak schwas; the last rhymes with 'roll' (some Americans say -rawl).",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick schwa: kuh-, almost swallowed.",
+            "The final l is dark: -rohl with the back of the tongue raised."
+          ],
+          "intonationAndChunking": "Stress the second syllable: choLESterol↘. In phrases: HIGH choLESterol↘, GOOD choLESterol↘.",
+          "keyDifference": "Put the stress on LESS and reduce the first syllable; saying 'KO-les-te-rol' with stress on the first syllable is the common error."
         },
-        "usageNotes": "⚠️ 海报标音首尾两处不准（ke、rol），已按 kəˈlɛstəˌrɔl 重标。记住搭配：high cholesterol（胆固醇高）、lower your cholesterol（降胆固醇）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cholesterol",
+              "explanation": "Uncountable: 'my cholesterol', 'high cholesterol', 'lower your cholesterol'; no article before 'high cholesterol' in 'I have high cholesterol'. Measured as 'cholesterol levels'. Used as a modifier: 'cholesterol medication', 'cholesterol test'. Verbs: 'lower, reduce, raise, check'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a kitchen table, a middle-aged man reviews a printed lab report with a concerned look while his wife places a bowl of oatmeal and berries in front of him; medium shot, warm morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəˈlɛstəroʊɫ/"
       }
     },
     {
       "id": "16",
       "word": "platelets",
       "chinese": "血小板",
-      "ipa": "ˈpleɪtləts",
+      "ipa": "/ˈpleɪʔləts/",
       "image": "vocab/medical-checkup/16.webp",
       "analysis": {
-        "sense": "Tiny cell fragments in the blood that gather at a wound and form clots to stop bleeding.",
-        "definition": "Small disc-shaped fragments in the blood, produced in the bone marrow, whose job is to clump together and plug injuries so bleeding stops; counted on a standard blood test (CBC).",
-        "examples": [
-          "His platelets were low, so the doctor repeated the blood test.",
-          "Platelets help your blood clot after a cut."
-        ],
-        "forms": [
-          "platelet"
-        ],
-        "wordFamily": [
-          {
-            "word": "platelet count",
-            "pos": "noun",
-            "chinese": "血小板计数"
-          },
-          {
-            "word": "clot",
-            "pos": "verb",
-            "chinese": "凝结；形成血块"
-          },
-          {
-            "word": "thrombocyte",
-            "pos": "noun",
-            "chinese": "血小板（正式医学名）"
-          }
-        ],
-        "synonyms": [
-          "thrombocytes"
-        ],
-        "antonyms": [
-          "hemoglobin"
-        ],
-        "confusables": [
-          "hemoglobin"
-        ],
-        "history": "platelet 是 plate（盘子）的小称：这种血细胞碎片在显微镜下像一只只小盘子，19 世纪命名时就按形状叫开了；正式名 thrombocyte 来自希腊语 thrombos（血块）。",
-        "mnemonic": "platelets 就是血里的一群『小盘子』：伤口一来，它们叠起来把口子堵住。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Platelets' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "化验单词汇；血常规（CBC）里写作 PLT，报告口头解读时医生会直接说 your platelets。"
-        },
+        "translation": "血小板",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国血常规报告 PLT 正常范围约 150–450 K/µL，体检必查。",
+          "explanation": "Yes — 'platelets' is the standard term in American medicine and everyday health talk, usually in the phrase 'platelet count'.",
           "evidence": [
-            "美国血常规 CBC 中的 platelet count",
-            "报告缩写 PLT"
+            "Doctors say 'Your platelets are a little low' when reviewing a complete blood count.",
+            "Blood centers like the Red Cross ask donors to 'donate platelets'.",
+            "Clinicians may say 'plts' or 'thrombocytes' in writing, but speak of 'platelets'.",
+            "The word is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "platelets",
+            "chinese": "血小板",
+            "ipa": "/ˈpleɪtləts/",
+            "originalMeaning": "Tiny disc-shaped cell fragments in the blood that clump together at a wound to form a clot and stop bleeding.",
+            "synonyms": [
+              "thrombocytes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her platelets dropped during chemotherapy, so she had to be careful about bruising.",
+              "Some people donate platelets every few weeks at the blood center."
+            ],
+            "historicalEvolution": "'Platelet' means 'little plate', formed from 'plate' and the diminutive '-let'. It was coined in the late nineteenth century when microscopists described these flat fragments."
+          },
+          {
+            "term": "platelet count",
+            "chinese": "血小板计数",
+            "ipa": "/ˈpleɪtlət ˌkaʊnt/",
+            "originalMeaning": "The number of platelets in a given volume of blood, reported as part of a complete blood count; too low raises the risk of bleeding.",
+            "synonyms": [
+              "PLT count"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My platelet count was normal, so the surgery could go ahead.",
+              "A low platelet count can cause easy bruising and nosebleeds."
+            ],
+            "historicalEvolution": "Counting platelets became possible with improved microscopes in the early twentieth century and is now automated in every routine blood count."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpleɪt ləts",
-          "fastIpa": "ˈpleɪtləts",
-          "notes": "读 /ˈpleɪtləts/，plate 的 a 是 /eɪ/；海报标成 plertluts 属乱码，已重标。"
+          "slowIpa": "/ˈpleɪt.ləts/",
+          "fastIpa": "/ˈpleɪʔləts/",
+          "carefulSpeakerGuide": "PLATE-lits, two syllables, stress on PLATE. The first syllable is exactly the word 'plate'. The second is a weak schwa syllable ending in the cluster -ts.",
+          "fastSpeechFeatures": [
+            "The t of 'plate' before l becomes a glottal stop: PLAY'-lits.",
+            "The final -ts is pronounced as one sound, as in 'cats'."
+          ],
+          "intonationAndChunking": "Stress the first syllable: PLATElets↘. In the compound: PLATElet count↘.",
+          "keyDifference": "Keep the second syllable short and end in -ts; Chinese speakers often say 'plate-let-s' with three full syllables."
         },
-        "usageNotes": "⚠️ 海报标音 [ˈplertluts] 严重失真，已订正。海报名词用复数 platelets（血小板在血里成群计数），单数是 platelet；数值低叫 low platelets。"
+        "grammar": {
+          "structure": "Countable noun, used mostly in the plural",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "platelets",
+              "explanation": "Usually plural: 'low platelets', 'donate platelets'. The singular 'platelet' appears mainly as a modifier: 'platelet count', 'platelet transfusion'. Verbs: platelets 'clump', 'clot', 'drop', 'recover'. Adjectives: 'low, high, normal'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a blood donation center, a woman reclines in a padded chair connected by a tube to an apheresis machine filling a bag of pale yellow platelets, a nurse checking the line; medium shot, soft clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpleɪʔləts/"
       }
     },
     {
       "id": "17",
       "word": "hemoglobin",
       "chinese": "血红蛋白",
-      "ipa": "ˈhiməˌɡloʊbɪn",
+      "ipa": "/ˈhiməɡloʊbən/",
       "image": "vocab/medical-checkup/17.webp",
       "analysis": {
-        "sense": "The protein inside red blood cells that carries oxygen from the lungs to the rest of the body; its level shows whether someone is anemic.",
-        "definition": "An iron-containing protein in red blood cells that binds oxygen in the lungs and delivers it to tissues; measured on a blood test (Hgb) to screen for anemia.",
-        "examples": [
-          "Her hemoglobin was low, which explained the fatigue.",
-          "The hemoglobin test is part of a routine blood panel."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "anemia",
-            "pos": "noun",
-            "chinese": "贫血"
-          },
-          {
-            "word": "red blood cell",
-            "pos": "noun",
-            "chinese": "红细胞"
-          },
-          {
-            "word": "hematocrit",
-            "pos": "noun",
-            "chinese": "红细胞压积"
-          }
-        ],
-        "synonyms": [
-          "Hgb（报告缩写）"
-        ],
-        "antonyms": [
-          "platelets"
-        ],
-        "confusables": [
-          "glucose"
-        ],
-        "history": "由希腊语 haima（血）加拉丁语 globus（球）构成：这种蛋白质是血红细胞里呈球状结构的『血球蛋白』，19 世纪血液化学兴起时定名。",
-        "mnemonic": "hemo- 是『血』、globin 是『球蛋白』：hemoglobin 就是红细胞里背着氧气跑的血球蛋白。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Hemoglobin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "化验单标准词，缩写 Hgb 或 Hb；数值低直接指向贫血，是体检报告的核心指标之一。"
-        },
+        "translation": "血红蛋白",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写是美式 hemoglobin（英式多写 haemoglobin，多一个 a）；发音与用法美英相同，美国化验单统一用 hemoglobin / Hgb。",
+          "explanation": "Yes — 'hemoglobin' is the American spelling; British English writes 'haemoglobin'. Americans hear it at checkups in phrases like 'low hemoglobin'.",
           "evidence": [
-            "美国化验单缩写 Hgb",
-            "美式拼写 hemoglobin 对比英式 haemoglobin"
+            "American spelling drops the a of the British 'haemo-', as in 'hemorrhage' and 'anemia'.",
+            "Doctors say 'Your hemoglobin is a little low' when screening for anemia.",
+            "Diabetes care uses 'hemoglobin A1C', usually shortened to 'A1C'.",
+            "Lab reports abbreviate it 'Hgb' or 'Hb'."
           ]
         },
+        "terms": [
+          {
+            "term": "hemoglobin",
+            "chinese": "血红蛋白",
+            "ipa": "/ˈhiməˌɡloʊbən/",
+            "originalMeaning": "The iron-containing protein in red blood cells that picks up oxygen in the lungs and delivers it to the body; low levels indicate anemia.",
+            "synonyms": [
+              "Hgb",
+              "Hb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She felt tired all the time, and her blood test showed low hemoglobin.",
+              "You can't donate blood if your hemoglobin is below the cutoff that day."
+            ],
+            "historicalEvolution": "Shortened in the nineteenth century from 'haematoglobulin', from Greek 'haima', 'blood', and 'globulin', a type of protein. American spelling simplified 'haemo-' to 'hemo-'."
+          },
+          {
+            "term": "hemoglobin A1C",
+            "chinese": "糖化血红蛋白",
+            "ipa": "/ˈhiməˌɡloʊbən ˌeɪ ˌwʌn ˈsi/",
+            "originalMeaning": "A blood test showing a person's average blood sugar over the past two to three months; the key number in diagnosing and managing diabetes. Usually just 'A1C'.",
+            "synonyms": [
+              "A1C",
+              "HbA1c",
+              "glycated hemoglobin"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My A1C dropped from 7.2 to 6.5 after I changed my diet.",
+              "The doctor said a hemoglobin A1C over 6.5 means diabetes."
+            ],
+            "historicalEvolution": "Named for a minor component of adult hemoglobin identified in the 1950s and 1960s. Its use for monitoring diabetes became standard from the late 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhi mə ˌɡloʊ bɪn",
-          "fastIpa": "ˈhiməˌɡloʊbɪn",
-          "notes": "重音在第一音节，glo- 读 /ɡloʊ/；海报标成 hi:meˈgloobɪn，重音与元音全错，已重标。"
+          "slowIpa": "/ˈhi.mə.ˌɡloʊ.bən/",
+          "fastIpa": "/ˈhiməɡloʊbən/",
+          "carefulSpeakerGuide": "HEE-muh-gloh-bin, main stress on HEE, lighter stress on gloh. The first vowel is the long ee of 'he'. The second syllable is a weak schwa; the last is short.",
+          "fastSpeechFeatures": [
+            "The second syllable is reduced to a quick schwa: HEE-muh-.",
+            "The final syllable reduces to -bn in quick speech."
+          ],
+          "intonationAndChunking": "Stress the first syllable: HEmoglobin↘. In the test name, the final letter carries the focus: hemoglobin A-one-C↘.",
+          "keyDifference": "Put the main stress on HEE and reduce the second syllable; avoid even stress on all four syllables or 'he-MO-glo-bin'."
         },
-        "usageNotes": "⚠️ 海报标音 [ˌhi:meˈgloobɪn] 失真，已订正。注意拼写用美式 hemoglobin，不要写成英式 haemoglobin；报告上数值低 = 可能贫血（anemia）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "hemoglobin",
+              "explanation": "Uncountable: 'low hemoglobin', 'your hemoglobin level'. No article in 'Her hemoglobin is 11'. Related forms: 'hemo-' in 'hemorrhage', 'hemophilia'; British spelling 'haemoglobin'. Collocations: 'hemoglobin level, hemoglobin count, drop in hemoglobin'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a blood donation drive, a nurse pricks a young man's fingertip and holds a small handheld meter beside a drop of blood, the donor watching; close-up, bright indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhiməɡloʊbən/"
       }
     },
     {
       "id": "18",
       "word": "glucose",
       "chinese": "葡萄糖",
-      "ipa": "ˈɡluˌkoʊs",
+      "ipa": "/ˈɡlukoʊs/",
       "image": "vocab/medical-checkup/18.webp",
       "analysis": {
-        "sense": "The main sugar in your blood and the body's primary quick fuel, made by breaking down carbohydrates.",
-        "definition": "A simple sugar (monosaccharide) that is the chief source of energy for cells; blood glucose levels are regulated by insulin and glucagon and monitored closely in diabetes.",
-        "examples": [
-          "The nurse checked his blood glucose before breakfast.",
-          "Carbohydrates are broken down into glucose during digestion."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "glycogen",
-            "pos": "noun",
-            "chinese": "糖原"
-          },
-          {
-            "word": "glucagon",
-            "pos": "noun",
-            "chinese": "胰高血糖素"
-          },
-          {
-            "word": "glycolysis",
-            "pos": "noun",
-            "chinese": "糖酵解"
-          }
-        ],
-        "synonyms": [
-          "blood sugar",
-          "dextrose"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "glycogen"
-        ],
-        "history": "源自希腊语 gleukos（甜酒、葡萄汁），19 世纪初由法语化学家命名；因最初从葡萄汁中分离得到而得名，中文『葡萄糖』即意译其来源。",
-        "mnemonic": "glucose 出自『葡萄』：从葡萄汁里分离出的甜糖，就是血液里跑的燃料葡萄糖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Glucose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语；美国日常口语更常说 blood sugar（血糖），化验单和医生口中则用 glucose。"
-        },
+        "translation": "葡萄糖；血糖",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 glu- 读 /ɡlu/，-cose 读 /koʊs/。美国糖尿病管理里 glucose monitor（血糖仪）是日常用品。",
+          "explanation": "Yes — 'glucose' is the standard scientific and medical term; in everyday American speech people more often say 'blood sugar'.",
           "evidence": [
-            "美国药房常见品 glucose monitor / glucose tablets",
-            "体检项目 fasting glucose（空腹血糖）"
+            "Lab reports and doctors say 'fasting glucose' or 'blood glucose'.",
+            "People with diabetes say 'My blood sugar is high' far more than 'my glucose'.",
+            "Diabetics use a 'glucose meter' or a 'continuous glucose monitor' (CGM).",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "glucose",
+            "chinese": "葡萄糖；血糖",
+            "ipa": "/ˈɡluˌkoʊs/",
+            "originalMeaning": "A simple sugar that is the body's main source of energy; its level in the blood is controlled by insulin and checked to screen for diabetes.",
+            "synonyms": [
+              "blood sugar",
+              "dextrose"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My fasting glucose was a little high, so they're testing me for prediabetes.",
+              "Runners sometimes carry glucose gels for a quick energy boost."
+            ],
+            "historicalEvolution": "Coined in French in 1838 from Greek 'gleukos', 'sweet wine', related to 'glykys', 'sweet', with the chemical '-ose' ending for sugars."
+          },
+          {
+            "term": "blood sugar",
+            "chinese": "血糖",
+            "ipa": "/ˈblʌd ˌʃʊɡɚ/",
+            "originalMeaning": "The amount of glucose in the blood; the everyday phrase people use instead of 'blood glucose', especially in talk about diabetes.",
+            "synonyms": [
+              "blood glucose"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She checks her blood sugar before every meal.",
+              "If I skip lunch, my blood sugar crashes and I get cranky."
+            ],
+            "historicalEvolution": "An everyday compound used since the early twentieth century, spreading with the discovery of insulin in 1921 and the growth of home testing."
+          },
+          {
+            "term": "glucose test",
+            "chinese": "血糖检测；糖耐量试验",
+            "ipa": "/ˈɡluˌkoʊs ˌtɛst/",
+            "originalMeaning": "A blood test measuring glucose, either a single fasting reading or, in pregnancy, a test after drinking a sweet liquid to check for gestational diabetes.",
+            "synonyms": [
+              "blood sugar test",
+              "glucose tolerance test"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Pregnant women usually take a glucose test around twenty-six weeks.",
+              "You have to drink a very sweet orange drink before the glucose test."
+            ],
+            "historicalEvolution": "Glucose testing developed from early chemical urine tests to blood tests in the twentieth century; the oral glucose tolerance test was standardized in the 1960s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡlu ˌkoʊs",
-          "fastIpa": "ˈɡluˌkoʊs",
-          "notes": "重音在第一音节；cose 读 /koʊs/ 带双元音滑音，别读成短促的『库斯』。"
+          "slowIpa": "/ˈɡlu.ˌkoʊs/",
+          "fastIpa": "/ˈɡlukoʊs/",
+          "carefulSpeakerGuide": "GLOO-kohss, stress on GLOO. The first vowel is a long oo as in 'blue'. The second rhymes with 'dose' and ends in s (some speakers say z).",
+          "fastSpeechFeatures": [
+            "The second syllable's stress weakens: GLOO-kus in fast speech.",
+            "In 'glucose test', the two s sounds merge before t."
+          ],
+          "intonationAndChunking": "Stress the first syllable: GLUcose↘. In phrases: FASTing GLUcose↘, BLOOD sugar↘.",
+          "keyDifference": "Keep l clearly in the gl cluster and stress GLOO; Chinese speakers sometimes say 'gu-lu-ko-si' with added vowels."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 /u/ 拉长写成 u: 且漏标次重音，本卡已重标。glucose 是流通形式，glycogen（本主题第 15 词）是它的仓储形式：血糖低时糖原分解放回 glucose，两词不要混用。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "glucose",
+              "explanation": "Uncountable: 'high glucose', 'glucose levels', 'a glucose reading'. Used as a modifier: 'glucose meter, glucose monitor, glucose test'. 'Blood sugar' is also uncountable: 'my blood sugar is low'. Avoid 'a glucose' for one reading."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a kitchen counter, a woman pricks her fingertip with a lancet and touches a drop of blood to a test strip in a small glucose meter, breakfast plate beside her; close-up, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡlukoʊs/"
       }
     }
   ]

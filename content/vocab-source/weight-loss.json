@@ -12,1183 +12,1869 @@
       "id": "01",
       "word": "satiety",
       "chinese": "饱腹感",
-      "ipa": "səˈtaɪəti",
+      "ipa": "/səˈtaɪəɾi/",
       "image": "vocab/weight-loss/01.webp",
       "analysis": {
-        "sense": "The feeling of being fully satisfied after eating — the point where you no longer feel hungry and could not comfortably eat more.",
-        "definition": "The state of feeling completely full and satisfied after eating, so that hunger disappears and eating stops naturally.",
-        "examples": [
-          "Eating slowly gives satiety time to kick in before you overeat.",
-          "Foods rich in protein and fiber tend to produce stronger satiety."
-        ],
-        "forms": [
-          "satieties"
-        ],
-        "wordFamily": [
-          {
-            "word": "satiate",
-            "pos": "verb",
-            "chinese": "使吃饱；使满足"
-          },
-          {
-            "word": "satiated",
-            "pos": "adjective",
-            "chinese": "吃饱满足的"
-          }
-        ],
-        "synonyms": [
-          "fullness",
-          "satisfaction",
-          "repletion"
-        ],
-        "antonyms": [
-          "hunger",
-          "craving",
-          "emptiness"
-        ],
-        "confusables": [
-          "society"
-        ],
-        "history": "源自拉丁语 satietas（充足、满足），来自 satis（足够），与 satisfy、saturate 同根；16 世纪进入英语，现代营养学里专指进食后『够了、吃不下了』的生理满足感。",
-        "mnemonic": "satiety 里有 sat（满足的根）：吃到 satis（足够）就停筷，那种『够了』的感觉就是饱腹感。",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式，是营养学和健康写作里的术语；日常口语里美国人更常说 I feel full 或 I'm stuffed。"
-        },
+        "translation": "饱腹感",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国营养与减肥内容里 satiety 是高频术语，读音按美式 səˈtaɪəti（带轻读的第二音节）。",
+          "explanation": "Yes — but 'satiety' is a technical word used in nutrition science, health journalism, and diet marketing; in conversation Americans say 'feeling full'.",
           "evidence": [
-            "美国健康媒体常写 foods that boost satiety",
-            "营养标签讨论中的 satiety index（饱腹感指数）"
+            "Health articles and dietitians write about foods that 'promote satiety' or 'increase satiety'.",
+            "Ordinary speakers say 'It keeps me full' or 'I feel full' instead.",
+            "Doctors use 'early satiety' as a symptom term for feeling full after very little food.",
+            "Same register in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "satiety",
+            "chinese": "饱腹感",
+            "ipa": "/səˈtaɪəti/",
+            "originalMeaning": "The state of being satisfied after eating, when hunger is gone and you no longer want more food. Formal or technical; mostly used in nutrition and medicine.",
+            "synonyms": [
+              "fullness",
+              "satiation",
+              "repletion"
+            ],
+            "antonyms": [
+              "hunger",
+              "appetite"
+            ],
+            "examples": [
+              "Protein and fiber both increase satiety, so a bean salad keeps me going until dinner.",
+              "Her doctor asked whether she had noticed early satiety along with the stomach pain."
+            ],
+            "historicalEvolution": "From Middle French 'satieté', from Latin 'satietas' (sufficiency, abundance), from 'satis' (enough). It entered English in the 1500s; in modern use it is mainly scientific, with 'fullness' in everyday speech."
+          },
+          {
+            "term": "promote satiety",
+            "chinese": "增加饱腹感",
+            "ipa": "/prəˈmoʊt səˈtaɪəti/",
+            "originalMeaning": "To help make someone feel full and satisfied, so they eat less. A common phrase in nutrition writing.",
+            "synonyms": [
+              "keep you full",
+              "curb hunger",
+              "increase fullness"
+            ],
+            "antonyms": [
+              "stimulate appetite"
+            ],
+            "examples": [
+              "Foods high in water and fiber promote satiety with fewer calories.",
+              "The study tested whether a high-protein breakfast could promote satiety through the morning."
+            ],
+            "historicalEvolution": "A modern scientific collocation using 'promote' in its sense of encouraging a process; widespread in diet research and health journalism since the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sə ˈtaɪ ə ti",
-          "fastIpa": "səˈtaɪəti",
-          "notes": "重音在第二音节；tie 读 /taɪ/，别按海报的伪标音读成『塔拉提』。"
+          "slowIpa": "/sə.ˈtaɪ.ə.ti/",
+          "fastIpa": "/səˈtaɪəɾi/",
+          "carefulSpeakerGuide": "Four syllables: suh-TIE-uh-tee, stress on the second. The stressed vowel is 'eye'. Do not say 'sa-ti-ty' or 'sa-SHE-ty'; the t stays a t.",
+          "fastSpeechFeatures": [
+            "The final t flaps between vowels: /əɾi/, sounding like 'suh-TIE-uh-dee'.",
+            "The first syllable is a weak schwa."
+          ],
+          "intonationAndChunking": "In 'proMOTE saTIEty' and 'a FEELing of saTIEty', the main stress lands on TIE.",
+          "keyDifference": "Stress TIE and keep all four syllables; do not confuse it with 'society' or 'satiate'."
         },
-        "usageNotes": "⚠️ 海报标音 [se'tarati] 为自创伪标且失真，已按标准美式重标。satiety 是不可数名词，常与信号搭配：satiety signals（饱腹信号）、feel satiety。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'satiety' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "satiety",
+              "explanation": "No plural and no 'a': 'increase satiety', 'a sense of satiety', 'feelings of satiety'. Related: satiate (verb, to fully satisfy), satiated (adjective), satiation (the process). In conversation use 'full': 'I'm full.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a relaxed woman at a dining table leans back and pushes away a half-finished bowl of salad with grilled chicken, one hand resting on her stomach, smiling contentedly, medium shot, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈtaɪəɾi/"
       }
     },
     {
       "id": "02",
       "word": "weight loss",
       "chinese": "减肥；体重下降",
-      "ipa": "ˈweɪt ˌlɔs",
+      "ipa": "/ˈweɪʔlɔs/",
       "image": "vocab/weight-loss/02.webp",
       "analysis": {
-        "sense": "A decrease in body weight, usually wanted and planned — the central goal of dieting and the name of this whole theme.",
-        "definition": "The process or result of becoming lighter in body weight, especially by losing fat through diet, exercise, or medical treatment; also used for unintended decreases that doctors watch for.",
-        "examples": [
-          "Healthy weight loss is usually about one to two pounds a week.",
-          "She credits her weight loss to walking after dinner every day."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "lose weight",
-            "pos": "phrasal verb",
-            "chinese": "减重"
-          },
-          {
-            "word": "weight-loss",
-            "pos": "adjective",
-            "chinese": "减肥的（作定语）"
-          }
-        ],
-        "synonyms": [
-          "slimming",
-          "reducing (old-fashioned)",
-          "fat loss"
-        ],
-        "antonyms": [
-          "weight gain",
-          "gaining weight"
-        ],
-        "confusables": [
-          "weightless"
-        ],
-        "history": "weight 源自古英语 gewiht（重量），与 weigh（称重）同根；loss 来自古英语 los（丢失、毁灭）。weight loss 作为固定搭配在 19 世纪末随现代减肥文化兴起，成为健康产业的核心词组。",
-        "mnemonic": "weight（体重）+ loss（减少）：体重往下掉，就是 weight loss——本帖的主题词。",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，是最中性的说法；广告里更爱用 slimming 或 transformation，医学语境里 unexplained weight loss 指不明原因消瘦，需警惕。"
-        },
+        "translation": "减重；体重下降",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健康产业里 weight loss 是标准术语，美式读音中 loss 读 /lɔs/。",
+          "explanation": "Yes — 'weight loss' is the everyday American noun for losing body weight, used in medicine, fitness, and the diet industry.",
           "evidence": [
-            "美国诊所与保险材料里的 weight loss program",
-            "美式说法 weight-loss surgery（减重手术）"
+            "Americans talk about 'weight loss drugs' (such as Ozempic and Wegovy), 'weight loss surgery', and 'weight loss goals'.",
+            "Doctors also flag 'unexplained weight loss' as a symptom.",
+            "Commonly hyphenated before a noun in edited writing: 'a weight-loss program'.",
+            "Same in British English; nothing regionally marked."
           ]
         },
+        "terms": [
+          {
+            "term": "weight loss",
+            "chinese": "减重；体重下降",
+            "ipa": "/ˈweɪt ˌlɔs/",
+            "originalMeaning": "A decrease in body weight, usually intentional through diet and exercise; in medicine, also an unintended drop that may signal illness.",
+            "synonyms": [
+              "slimming",
+              "losing weight",
+              "fat loss"
+            ],
+            "antonyms": [
+              "weight gain"
+            ],
+            "examples": [
+              "Her weight loss came mostly from cutting out soda and walking every day.",
+              "The doctor ordered blood tests because of his sudden weight loss."
+            ],
+            "historicalEvolution": "A compound of 'weight' (Old English 'wiht', heaviness) and 'loss' (Old English 'los', destruction). The compound became common in the 20th century with medical and dieting use."
+          },
+          {
+            "term": "weight-loss journey",
+            "chinese": "减肥历程",
+            "ipa": "/ˈweɪtˌlɔs ˈdʒɝni/",
+            "originalMeaning": "A person's ongoing process of losing weight over months or years. A popular, somewhat clichéd phrase on social media.",
+            "synonyms": [
+              "fitness journey",
+              "weight-loss process"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She posts weekly updates about her weight-loss journey on Instagram.",
+              "Every weight-loss journey has plateaus, so don't panic if the scale stalls."
+            ],
+            "historicalEvolution": "Social-media language from the 2010s, part of a broader trend of calling personal goals a 'journey'; some find it overused."
+          },
+          {
+            "term": "rapid weight loss",
+            "chinese": "快速减重",
+            "ipa": "/ˈræpɪd ˈweɪt ˌlɔs/",
+            "originalMeaning": "Losing a lot of weight in a short time, often through extreme diets; doctors frequently warn about it.",
+            "synonyms": [
+              "quick weight loss",
+              "crash dieting"
+            ],
+            "antonyms": [
+              "gradual weight loss"
+            ],
+            "examples": [
+              "Rapid weight loss can cause gallstones, so the program aims for one to two pounds a week.",
+              "The ad promised rapid weight loss without exercise, which should have been a red flag."
+            ],
+            "historicalEvolution": "A descriptive collocation common in medical writing and diet advertising since the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈweɪt ˌlɔs",
-          "fastIpa": "ˈweɪt ˌlɔs",
-          "notes": "主重音在 weight 上；loss 读 /lɔs/，别按海报伪标音读成 los。"
+          "slowIpa": "/ˈweɪt ˌlɔs/",
+          "fastIpa": "/ˈweɪʔlɔs/",
+          "carefulSpeakerGuide": "Two words, compound stress on the first: WEIGHT-loss. 'Weight' rhymes with 'late' (the gh is silent). 'Loss' has the open vowel of 'law'; many Americans say /lɑs/.",
+          "fastSpeechFeatures": [
+            "The t of 'weight' becomes a glottal stop or unreleased t before l: 'WAY(t)-loss'.",
+            "The final s is voiceless: 'loss', not 'lozz'."
+          ],
+          "intonationAndChunking": "Compound stress: WEIGHT loss. In 'WEIGHT loss DRUGS' the stress pattern is first word strong, then the final noun.",
+          "keyDifference": "Stress the first word and do not release a full t before l."
         },
-        "usageNotes": "作定语时加连字符：a weight-loss plan。注意区分：刻意的 weight loss 是减肥，无缘无故的 unexplained weight loss 是要看医生的症状。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'weight loss' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "weight loss",
+              "explanation": "Usually uncountable: 'weight loss is hard', 'some weight loss'. Hyphenated when used before another noun: 'a weight-loss plan', 'weight-loss surgery'. The verb phrase is 'lose weight', not 'loss weight' (a common learner error)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling man stands holding out the waistband of his old, now much too large jeans, in a bright bedroom, full-body medium shot, natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔlɔs/"
       }
     },
     {
       "id": "03",
       "word": "slim down",
       "chinese": "瘦身；变苗条",
-      "ipa": "slɪm ˈdaʊn",
+      "ipa": "/slɪmˈdaʊn/",
       "image": "vocab/weight-loss/03.webp",
       "analysis": {
-        "sense": "To become slimmer and lighter in a healthy, gradual way; also used for cutting something down to a smaller, leaner size.",
-        "definition": "A phrasal verb meaning to lose weight and become thinner, usually gradually through lifestyle changes; figuratively, to reduce the size of a company, budget, or product line.",
-        "examples": [
-          "She slimmed down by cutting out soda and walking daily.",
-          "He's trying to slim down before his wedding this fall."
-        ],
-        "forms": [
-          "slims down",
-          "slimmed down",
-          "slimming down"
-        ],
-        "wordFamily": [
-          {
-            "word": "slim",
-            "pos": "adjective",
-            "chinese": "苗条的"
-          },
-          {
-            "word": "slimming",
-            "pos": "noun",
-            "chinese": "瘦身；减肥"
-          }
-        ],
-        "synonyms": [
-          "lose weight",
-          "trim down",
-          "get in shape"
-        ],
-        "antonyms": [
-          "gain weight",
-          "bulk up",
-          "fatten up"
-        ],
-        "confusables": [
-          "slim (chance)"
-        ],
-        "history": "slim 源自荷兰语 slim（细、薄，后引申为狡猾），17 世纪进入英语后先表『单薄』，维多利亚时代起转褒义指身材苗条；加 down 构成的 slim down 在 20 世纪减肥文化中固定为『瘦下来』。",
-        "mnemonic": "slim（苗条）+ down（往下）：体重和围度一起往下走，人就 slim down 了。",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，语气轻松正面，常出现在健身、婚礼、度假前的语境；正式写作多用 lose weight。"
-        },
+        "translation": "瘦身；变苗条",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国生活方式媒体里 slim down 是标题党最爱用的减肥说法之一。",
+          "explanation": "Yes — 'slim down' is natural in American English, slightly more common in magazines, ads, and news than in casual talk, where people say 'lose weight'.",
           "evidence": [
-            "美国健身杂志标题里的 slim down for summer",
-            "美式口语 He's slimmed down a lot lately"
+            "Health and celebrity media write 'how she slimmed down' and 'slim down for summer'.",
+            "Everyday speech more often uses 'lose weight' or 'get in shape'.",
+            "Also used figuratively in business news: 'the company slimmed down its product line'.",
+            "Same in British English, where 'slimming' is more common than in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "slim down",
+            "chinese": "瘦身；精简",
+            "ipa": "/ˈslɪm ˈdaʊn/",
+            "originalMeaning": "To lose weight and become thinner, usually gradually; figuratively, to make an organization, budget, or product smaller and leaner. Informal to neutral.",
+            "synonyms": [
+              "lose weight",
+              "trim down",
+              "shed pounds"
+            ],
+            "antonyms": [
+              "bulk up",
+              "put on weight",
+              "gain weight"
+            ],
+            "examples": [
+              "He slimmed down by forty pounds after switching to a mostly plant-based diet.",
+              "The startup slimmed down its team to make the money last another year."
+            ],
+            "historicalEvolution": "'Slim' comes from Dutch or Low German 'slim' (crooked, bad), which in English shifted in the 1600s to mean slender. The phrasal verb 'slim down' appears in the 20th century, alongside 'slimming' as a British dieting word."
+          },
+          {
+            "term": "trim down",
+            "chinese": "减重；削减",
+            "ipa": "/ˈtrɪm ˈdaʊn/",
+            "originalMeaning": "To lose a little weight, or to reduce something to a smaller, neater size.",
+            "synonyms": [
+              "slim down",
+              "cut back",
+              "pare down"
+            ],
+            "antonyms": [
+              "bulk up",
+              "expand"
+            ],
+            "examples": [
+              "I'm trying to trim down a bit before the wedding.",
+              "We need to trim down this presentation to ten minutes."
+            ],
+            "historicalEvolution": "'Trim' comes from Old English 'trymman' (to make firm, arrange); the sense of cutting to make neat developed by the 1500s, and 'trim down' is a modern phrasal verb."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "slɪm ˈdaʊn",
-          "fastIpa": "slɪm ˈdaʊn",
-          "notes": "重音在 down 上；down 读 /daʊn/ 双元音滑到位，别按海报伪标音读成 daon。"
+          "slowIpa": "/ˈslɪm | ˈdaʊn/",
+          "fastIpa": "/slɪmˈdaʊn/",
+          "carefulSpeakerGuide": "Two syllables: slim-DOWN. In a phrasal verb the particle carries the main stress. 'Slim' has short 'i' as in 'sit'; keep 'sl' as one cluster.",
+          "fastSpeechFeatures": [
+            "The m of 'slim' links straight into the d of 'down' with no pause.",
+            "In the past tense, 'slimmed down' has the -ed blending into d: 'slim-DOWN'."
+          ],
+          "intonationAndChunking": "Particle stress: slim DOWN. With an object pronoun: 'slim it DOWN'. In 'slimmed down a LOT', LOT takes the final stress.",
+          "keyDifference": "Put the stress on 'down', not on 'slim', and avoid a vowel between s and l."
         },
-        "usageNotes": "slim down 强调『身形变苗条』的观感，比 lose weight 更侧重体型；也可用于公司裁员瘦身：The company slimmed down its workforce。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'slim down' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Phrasal verb (intransitive; separable when transitive)",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "slim down",
+              "explanation": "Regular: slims down, slimmed down (double m), slimming down. Intransitive for people: 'She slimmed down.' Transitive and separable for things: 'slim down the budget' or 'slim the budget down'. Adjective 'slimmed-down' means reduced: 'a slimmed-down version'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a fit middle-aged man jogs along a lakeside path at sunrise, wearing a loose running shirt, side-on medium-wide shot, golden light and soft reflections on the water. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/slɪmˈdaʊn/"
       }
     },
     {
       "id": "04",
       "word": "appetite",
       "chinese": "食欲",
-      "ipa": "ˈæpəˌtaɪt",
+      "ipa": "/ˈæpəˌtaɪt/",
       "image": "vocab/weight-loss/04.webp",
       "analysis": {
-        "sense": "A natural desire for food; more broadly, a strong desire or craving for anything — an appetite for success, for risk, for life.",
-        "definition": "The feeling that makes you want to eat; in a wider sense, any strong natural desire or eagerness, as in an appetite for adventure.",
-        "examples": [
-          "Exercise in the morning always gives me an appetite.",
-          "Stress can kill your appetite or send it through the roof."
-        ],
-        "forms": [
-          "appetites"
-        ],
-        "wordFamily": [
-          {
-            "word": "appetizing",
-            "pos": "adjective",
-            "chinese": "开胃的；诱人的"
-          },
-          {
-            "word": "appetizer",
-            "pos": "noun",
-            "chinese": "开胃菜；前菜"
-          }
-        ],
-        "synonyms": [
-          "hunger",
-          "craving",
-          "desire"
-        ],
-        "antonyms": [
-          "aversion",
-          "disgust",
-          "loss of appetite"
-        ],
-        "confusables": [
-          "appetizer"
-        ],
-        "history": "源自拉丁语 appetitus（渴望、欲求），来自 appetere（伸手去够、追求），由 ad-（向）加 petere（寻求）构成；字面是『伸手去够想要的东西』——食欲就是身体伸向食物的手。",
-        "mnemonic": "appetite 和 appetizer（开胃菜）是亲戚：前菜就是用来勾起 appetite 的。",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；餐桌礼貌说法 Bon appétit 是法语借词。lose your appetite / work up an appetite 都是日常高频搭配。"
-        },
+        "translation": "食欲；胃口",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐厅菜单上的 appetizer（前菜）正是 appetite 的派生词。",
+          "explanation": "Yes — 'appetite' is the standard American word for the desire to eat, and also for a strong desire for something.",
           "evidence": [
-            "美国菜单固定栏目 Appetizers",
-            "美式说法 work up an appetite（活动出食欲来）"
+            "Common phrases: 'lose your appetite', 'spoil your appetite', 'appetite suppressant'.",
+            "Weight-loss drugs are described as working by 'reducing appetite'.",
+            "Figurative uses are common in business news: 'investors' appetite for risk'.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "appetite",
+            "chinese": "食欲；胃口",
+            "ipa": "/ˈæpəˌtaɪt/",
+            "originalMeaning": "The natural desire to eat food; more broadly, a strong desire or enthusiasm for something, as in 'an appetite for risk'.",
+            "synonyms": [
+              "hunger",
+              "craving",
+              "desire"
+            ],
+            "antonyms": [
+              "satiety",
+              "fullness",
+              "distaste"
+            ],
+            "examples": [
+              "I've had no appetite since I caught this cold.",
+              "Voters seem to have little appetite for another tax increase."
+            ],
+            "historicalEvolution": "From Old French 'apetit', from Latin 'appetitus' (desire toward), from 'appetere' (to strive after), from 'ad-' plus 'petere' (to seek). It entered English in the 1300s for both bodily and general desire."
+          },
+          {
+            "term": "spoil your appetite",
+            "chinese": "影响食欲；吃了零食就吃不下正餐",
+            "ipa": "/ˈspɔɪl jɚ ˈæpəˌtaɪt/",
+            "originalMeaning": "To eat something before a meal that makes you less hungry for the meal itself. A classic thing American parents say.",
+            "synonyms": [
+              "ruin your appetite",
+              "fill up on"
+            ],
+            "antonyms": [
+              "work up an appetite"
+            ],
+            "examples": [
+              "Don't eat those chips now; you'll spoil your appetite for dinner.",
+              "I had a huge latte at four, and it totally spoiled my appetite."
+            ],
+            "historicalEvolution": "'Spoil' here means to damage or ruin, a sense from the 1500s; the phrase became a familiar household expression in the 20th century."
+          },
+          {
+            "term": "work up an appetite",
+            "chinese": "活动得饿了",
+            "ipa": "/ˈwɝk ʌp ən ˈæpəˌtaɪt/",
+            "originalMeaning": "To become hungry through physical activity.",
+            "synonyms": [
+              "get hungry",
+              "build up an appetite"
+            ],
+            "antonyms": [
+              "spoil your appetite",
+              "lose your appetite"
+            ],
+            "examples": [
+              "We hiked six miles and really worked up an appetite.",
+              "Nothing works up an appetite like a morning at the beach."
+            ],
+            "historicalEvolution": "'Work up' meaning to develop gradually through effort dates from the 1700s; this collocation is common in modern American speech."
+          },
+          {
+            "term": "appetite suppressant",
+            "chinese": "食欲抑制剂",
+            "ipa": "/ˈæpəˌtaɪt səˈprɛsənt/",
+            "originalMeaning": "A drug, supplement, or food that reduces hunger, often used for weight loss.",
+            "synonyms": [
+              "diet pill",
+              "hunger suppressant"
+            ],
+            "antonyms": [
+              "appetite stimulant"
+            ],
+            "examples": [
+              "Some people drink black coffee as a natural appetite suppressant.",
+              "The doctor warned that over-the-counter appetite suppressants can raise your heart rate."
+            ],
+            "historicalEvolution": "A 20th-century medical compound; 'suppressant' is formed from 'suppress' plus '-ant' and is recorded from the mid-1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæ pə ˌtaɪt",
-          "fastIpa": "ˈæpəˌtaɪt",
-          "notes": "重音在第一音节；末尾 -tite 读 /taɪt/，别按海报伪标音读成 tart。"
+          "slowIpa": "/ˈæ.pə.ˌtaɪt/",
+          "fastIpa": "/ˈæpəˌtaɪt/",
+          "carefulSpeakerGuide": "Three syllables: AP-uh-tite, main stress on the first, lighter stress on the last. The first vowel is the American 'a' of 'cat'; the middle is a weak schwa; the last rhymes with 'kite'.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottal: 'AP-uh-tie(t)'.",
+            "The middle vowel is very short: 'AP-tite' in rapid speech."
+          ],
+          "intonationAndChunking": "In 'lose your APpetite' and 'spoil your APpetite', the main stress falls on AP, with 'your' reduced to /jɚ/.",
+          "keyDifference": "Stress the first syllable and make the middle syllable weak: 'AP-uh-tite', not 'a-PE-tite'."
         },
-        "usageNotes": "⚠️ 海报标音末段误写为 tart 一类，已重标。appetite 可数可不均可：a healthy appetite（好胃口）；引申义 an appetite for risk（冒险的胃口）在美国商业写作里很常见。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'appetite' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "appetite",
+              "explanation": "Often used with 'a' or a possessive: 'a big appetite', 'a healthy appetite', 'my appetite'. Uncountable in 'loss of appetite'. Preposition: 'an appetite for something'. Related: appetizer (American for a starter course), appetizing (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hungry teenage boy fresh from soccer practice eagerly reaches for a plate of pasta at the family dinner table, medium shot, warm kitchen lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈæpəˌtaɪt/"
       }
     },
     {
       "id": "05",
       "word": "lose weight",
       "chinese": "减重",
-      "ipa": "luz ˈweɪt",
+      "ipa": "/luzˈweɪt/",
       "image": "vocab/weight-loss/05.webp",
       "analysis": {
-        "sense": "To become lighter in body weight — the plain, everyday way Americans say what dieting is for.",
-        "definition": "A verb phrase meaning to decrease your body weight, usually intentionally through eating less, moving more, or both; the opposite of gain weight.",
-        "examples": [
-          "He lost weight by biking to work every day.",
-          "She wants to lose weight before her class reunion."
-        ],
-        "forms": [
-          "loses weight",
-          "lost weight",
-          "losing weight"
-        ],
-        "wordFamily": [
-          {
-            "word": "weight loss",
-            "pos": "noun",
-            "chinese": "体重下降；减肥"
-          },
-          {
-            "word": "overweight",
-            "pos": "adjective",
-            "chinese": "超重的"
-          }
-        ],
-        "synonyms": [
-          "slim down",
-          "drop pounds",
-          "shed pounds"
-        ],
-        "antonyms": [
-          "gain weight",
-          "put on weight"
-        ],
-        "confusables": [
-          "loose weight（错误拼写）"
-        ],
-        "history": "lose 源自古英语 losian（失去、毁灭），weight 与 weigh 同源；lose weight 是最朴素的日耳曼式说法，比源自法语的 reduce 更早进入日常英语，至今仍是美国人说减肥的第一选择。",
-        "mnemonic": "lose（弄丢）+ weight（体重）：把多余的体重『弄丢』，就是 lose weight。",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的口语说法，没有广告腔也没有医学腔；量化时说 lose ten pounds / lose five kilos。"
-        },
+        "translation": "减肥；减重",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人量化减重几乎都用 pounds：lose 10 pounds。",
+          "explanation": "Yes — 'lose weight' is the plain, everyday American verb phrase for becoming lighter in body weight.",
           "evidence": [
-            "美式高频句 I need to lose weight",
-            "美国体重语境默认单位 pounds"
+            "Americans say 'I'm trying to lose weight' far more often than 'slim down' or 'diet'.",
+            "Doctors say 'You need to lose some weight', and ads promise to 'help you lose weight'.",
+            "Amounts are in pounds in the US: 'lose ten pounds'.",
+            "Same in British English, where amounts are often given in stone."
           ]
         },
+        "terms": [
+          {
+            "term": "lose weight",
+            "chinese": "减肥；减重",
+            "ipa": "/ˈluz ˈweɪt/",
+            "originalMeaning": "To decrease your body weight, usually on purpose by eating less, exercising more, or both.",
+            "synonyms": [
+              "slim down",
+              "shed pounds",
+              "drop weight"
+            ],
+            "antonyms": [
+              "gain weight",
+              "put on weight"
+            ],
+            "examples": [
+              "My doctor says I'd sleep better if I lost a little weight.",
+              "She lost weight after she started biking to work."
+            ],
+            "historicalEvolution": "'Lose' comes from Old English 'losian' (to perish, be lost), and 'weight' from Old English 'wiht'. The phrase 'lose weight' for the body became common in the 19th and 20th centuries."
+          },
+          {
+            "term": "shed pounds",
+            "chinese": "减掉体重",
+            "ipa": "/ˈʃɛd ˈpaʊndz/",
+            "originalMeaning": "To lose body weight, especially a noticeable amount. A media and headline-friendly phrase.",
+            "synonyms": [
+              "drop pounds",
+              "lose weight"
+            ],
+            "antonyms": [
+              "pack on pounds",
+              "gain weight"
+            ],
+            "examples": [
+              "He shed twenty pounds before the marathon.",
+              "Many people try to shed pounds in January and give up by March."
+            ],
+            "historicalEvolution": "'Shed' meaning to cast off, like a snake its skin, is old; 'shed pounds' with the US weight unit became a common headline phrase in the 20th century."
+          },
+          {
+            "term": "gain weight",
+            "chinese": "增重；长胖",
+            "ipa": "/ˈɡeɪn ˈweɪt/",
+            "originalMeaning": "To become heavier in body weight; the opposite of lose weight.",
+            "synonyms": [
+              "put on weight",
+              "pack on pounds",
+              "bulk up"
+            ],
+            "antonyms": [
+              "lose weight"
+            ],
+            "examples": [
+              "I always gain weight over the holidays.",
+              "The vet said our dog needs to gain a little weight."
+            ],
+            "historicalEvolution": "'Gain' comes from Old French 'gaaignier' (to earn, win); 'gain weight' has been standard since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "luz ˈweɪt",
-          "fastIpa": "luz ˈweɪt",
-          "notes": "lose 在这里读 /luz/（浊音 z 结尾），别读成名词 loose 的 /lus/；重音在 weight。"
+          "slowIpa": "/ˈluz | ˈweɪt/",
+          "fastIpa": "/luzˈweɪt/",
+          "carefulSpeakerGuide": "Two words: lose WEIGHT. 'Lose' ends in a voiced z, not s, and rhymes with 'shoes'; do not confuse it with 'loose' (s). 'Weight' rhymes with 'late'.",
+          "fastSpeechFeatures": [
+            "The z of 'lose' links into the w: 'looz-WAYT'.",
+            "The final t of 'weight' is often unreleased: 'lose wei(t)'."
+          ],
+          "intonationAndChunking": "Neutral stress falls on WEIGHT: 'I need to lose WEIGHT↘.' With an amount, the number is stressed: 'lose TEN pounds'.",
+          "keyDifference": "Say 'looz' with z; 'loose' with s is a different word."
         },
-        "usageNotes": "拼写大坑：是 lose 不是 loose（loose 是『松的』）。过去式 lost weight。与本帖 weight loss 是一动一名的关系：动词用 lose weight，名词用 weight loss。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'lose weight' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Verb phrase (irregular verb + uncountable noun)",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "lose",
+              "explanation": "lose, lost, lost, losing. 'I lost weight', 'I've lost five pounds'. Do not write 'loose weight' (loose is an adjective) or 'loss weight' (loss is the noun)."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "weight",
+              "explanation": "No article: 'lose weight', not 'lose a weight'. Quantifiers: 'lose some weight', 'lose a lot of weight', 'lose a little weight'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman steps onto a bathroom scale in a bright, clean bathroom and smiles down at it, close-medium shot from the side, soft morning window light, the scale's display not visible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/luzˈweɪt/"
       }
     },
     {
       "id": "06",
       "word": "metabolism",
       "chinese": "新陈代谢",
-      "ipa": "məˈtæbəˌlɪzəm",
+      "ipa": "/məˈtæbəlɪzm̩/",
       "image": "vocab/weight-loss/06.webp",
       "analysis": {
-        "sense": "All the chemical processes in the body that keep it alive — turning food into energy and building or breaking down substances.",
-        "definition": "The set of life-sustaining chemical reactions in the body, including converting food into energy; in everyday speech, how fast your body burns calories.",
-        "examples": [
-          "Exercise can speed up your metabolism.",
-          "His metabolism slowed down as he got older."
-        ],
-        "forms": [
-          "metabolisms"
-        ],
-        "wordFamily": [
-          {
-            "word": "metabolic",
-            "pos": "adjective",
-            "chinese": "代谢的"
-          },
-          {
-            "word": "metabolize",
-            "pos": "verb",
-            "chinese": "代谢；使新陈代谢"
-          },
-          {
-            "word": "metabolite",
-            "pos": "noun",
-            "chinese": "代谢物"
-          }
-        ],
-        "synonyms": [
-          "metabolic process",
-          "body chemistry"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "metabolite"
-        ],
-        "history": "源自希腊语 metabole（变化），由 meta-（改变）加 ballein（投掷）构成，19 世纪经德语 Stoffwechsel 的翻译进入英语生理学，指体内物质不断『变化转换』的总过程。",
-        "mnemonic": "meta- 是『变』：身体里的物质天天在变来变去、互相转换，这就是 metabolism（新陈代谢）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'metabolism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；健身减脂语境里 fast/slow metabolism（代谢快/慢）是美国人日常说法，医学语境里则指全部生化反应。"
-        },
+        "translation": "新陈代谢；代谢",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法第二音节 /tæb/ 清晰带 æ，词尾 -ism 读 /ɪzəm/。",
+          "explanation": "Yes — 'metabolism' is the standard American word, both in science and in everyday talk about how fast someone burns calories.",
           "evidence": [
-            "美国健身内容高频句 boost your metabolism",
-            "医学术语 metabolic syndrome（代谢综合征）在美国临床广泛使用"
+            "People say 'I have a fast metabolism' or 'My metabolism slowed down after forty'.",
+            "Diet marketing promises to 'boost your metabolism'; doctors are more cautious about such claims.",
+            "In biology it refers to all the body's chemical processes, not just calorie burning.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "metabolism",
+            "chinese": "新陈代谢",
+            "ipa": "/məˈtæbəˌlɪzəm/",
+            "originalMeaning": "All the chemical processes in a living body that turn food into energy and build or break down substances; in everyday speech, how fast your body burns calories.",
+            "synonyms": [
+              "metabolic rate",
+              "energy use"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My brother eats like a horse and never gains weight; he has a crazy fast metabolism.",
+              "Muscle burns more energy than fat, so strength training can help your metabolism."
+            ],
+            "historicalEvolution": "From Greek 'metabole' (change), from 'metaballein' (to change, throw over), plus '-ism'. It was coined in the 1870s from German 'Metabolismus' for the chemical changes in living cells."
+          },
+          {
+            "term": "boost your metabolism",
+            "chinese": "提高新陈代谢",
+            "ipa": "/ˈbust jɚ məˈtæbəˌlɪzəm/",
+            "originalMeaning": "To increase the rate at which your body burns energy. A popular marketing phrase whose claims are often exaggerated.",
+            "synonyms": [
+              "speed up your metabolism",
+              "rev up your metabolism"
+            ],
+            "antonyms": [
+              "slow down your metabolism"
+            ],
+            "examples": [
+              "No supplement will dramatically boost your metabolism, despite what the label says.",
+              "Lifting weights is one of the few proven ways to boost your metabolism a little."
+            ],
+            "historicalEvolution": "'Boost' is an American word from the early 1800s meaning to push up; this collocation became a staple of diet advertising from the 1980s on."
+          },
+          {
+            "term": "fast metabolism",
+            "chinese": "代谢快",
+            "ipa": "/ˈfæst məˈtæbəˌlɪzəm/",
+            "originalMeaning": "A body that burns calories quickly, so the person seems to stay thin easily. Informal; the science is more complicated.",
+            "synonyms": [
+              "high metabolism",
+              "high metabolic rate"
+            ],
+            "antonyms": [
+              "slow metabolism"
+            ],
+            "examples": [
+              "People always say she's lucky to have a fast metabolism.",
+              "Kids often have a fast metabolism and get hungry every two hours."
+            ],
+            "historicalEvolution": "An everyday expression from late 20th-century American health talk; 'slow metabolism' is the common opposite blamed for weight gain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mə ˈtæ bə ˌlɪ zəm",
-          "fastIpa": "məˈtæbəˌlɪzəm",
-          "notes": "重音在第二音节；开头 me 弱读 /mə/，别读成『梅』；tab 读 /tæb/ 嘴巴张开。"
+          "slowIpa": "/mə.ˈtæ.bə.ˌlɪ.zəm/",
+          "fastIpa": "/məˈtæbəlɪzm̩/",
+          "carefulSpeakerGuide": "Five syllables: muh-TAB-uh-liz-um, stress on the second. The stressed vowel is the American 'a' of 'cat'. The ending '-ism' is 'iz-um' with a voiced z.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic m: /lɪzm̩/.",
+            "The first syllable reduces to a quick 'muh'."
+          ],
+          "intonationAndChunking": "In 'boost your meTABolism' and 'a FAST meTABolism', the main stress falls on TAB, with FAST also strong.",
+          "keyDifference": "Stress the second syllable (TAB), not the first; say z, not s, in '-ism'."
         },
-        "usageNotes": "本主题的总称词：metabolism 包含 anabolism（合成代谢）与 catabolism（分解代谢）两面，产物叫 metabolite（代谢物），三词见本主题其他卡片。日常口语里单说 metabolism 多指『代谢速度』。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for a person's own)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "metabolism",
+              "explanation": "In science, uncountable: 'glucose metabolism'. For one person, often countable: 'a fast metabolism', 'your metabolism'. Related: metabolic (adjective: 'metabolic rate'), metabolize (verb: 'the body metabolizes alcohol')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a slim young man devours a large burger at a picnic table while his friends laugh and watch in disbelief, medium shot, bright outdoor daylight in a park. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/məˈtæbəlɪzm̩/"
       }
     },
     {
       "id": "07",
       "word": "calorie",
       "chinese": "卡路里",
-      "ipa": "ˈkæləri",
+      "ipa": "/ˈkæləri/",
       "image": "vocab/weight-loss/07.webp",
       "analysis": {
-        "sense": "A unit for measuring the energy in food and drink, and the energy your body uses.",
-        "definition": "A unit of energy; on US food labels, one Calorie (kilocalorie) is the energy needed to raise one kilogram of water by one degree Celsius — the number you count when dieting.",
-        "examples": [
-          "This salad has about 350 calories.",
-          "He tries to burn more calories than he eats."
-        ],
-        "forms": [
-          "calories"
-        ],
-        "wordFamily": [
-          {
-            "word": "caloric",
-            "pos": "adjective",
-            "chinese": "热量的；卡路里的"
-          },
-          {
-            "word": "calorimeter",
-            "pos": "noun",
-            "chinese": "热量计"
-          }
-        ],
-        "synonyms": [
-          "kilocalorie",
-          "energy unit"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "calcium"
-        ],
-        "history": "源自拉丁语 calor（热），19 世纪法国物理学家以此命名热量单位；食品标签上的 calorie 实际是大卡（kilocalorie），这个『名不副实』的用法在美国沿用至今。",
-        "mnemonic": "calorie 里有 calor（热）：吃下去的食物最后都变成热量，数热量就是数 calorie。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'calorie' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，食品包装、健身和减肥话题必备；count calories（计算卡路里）是最常用搭配。"
-        },
+        "translation": "卡路里；热量",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食品标签上的 Calories 指千卡（大卡），首字母大写的 Calorie 在营养学里专指大卡。",
+          "explanation": "Yes — 'calorie' is the everyday American word for food energy; US food labels and menus list 'Calories', and Americans almost never use kilojoules.",
           "evidence": [
-            "美国 FDA 食品标签的 Calories 一栏",
-            "日常说法 a low-calorie diet（低热量饮食）"
+            "US Nutrition Facts labels print 'Calories' in large type, and chain restaurants must post calorie counts on menus.",
+            "Americans say 'count calories', 'burn calories', and 'empty calories'.",
+            "Many other countries print kilojoules (kJ) on labels as well; in the US kilojoules are virtually unknown to ordinary shoppers.",
+            "A food 'Calorie' is technically a kilocalorie; scientists distinguish them, ordinary speakers do not."
           ]
         },
+        "terms": [
+          {
+            "term": "calorie",
+            "chinese": "卡路里；热量",
+            "ipa": "/ˈkæləri/",
+            "originalMeaning": "A unit of energy; in nutrition, the energy in food and drink and the energy the body uses, technically a kilocalorie.",
+            "synonyms": [
+              "kilocalorie",
+              "kcal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A can of soda has about 150 calories and almost no nutrition.",
+              "My watch says I burned 400 calories on that bike ride."
+            ],
+            "historicalEvolution": "From French 'calorie', coined in the early 1800s from Latin 'calor' (heat). It was a physics unit of heat; American chemist Wilbur Atwater popularized it for food energy in the 1890s."
+          },
+          {
+            "term": "count calories",
+            "chinese": "计算热量",
+            "ipa": "/ˈkaʊnt ˈkæləriz/",
+            "originalMeaning": "To keep track of how many calories you eat, usually to lose or control weight.",
+            "synonyms": [
+              "track calories",
+              "log your food"
+            ],
+            "antonyms": [
+              "eat intuitively"
+            ],
+            "examples": [
+              "I counted calories for a month just to see where they were coming from.",
+              "She doesn't count calories; she just avoids snacking after dinner."
+            ],
+            "historicalEvolution": "Popularized by Lulu Hunt Peters's 1918 bestseller 'Diet and Health', and later by calorie-tracking apps; 'calorie counting' is the noun form."
+          },
+          {
+            "term": "empty calories",
+            "chinese": "空热量",
+            "ipa": "/ˈɛmpti ˈkæləriz/",
+            "originalMeaning": "Calories from foods and drinks that provide energy but little nutritional value, such as soda, candy, and alcohol.",
+            "synonyms": [
+              "junk food",
+              "low-nutrient calories"
+            ],
+            "antonyms": [
+              "nutrient-dense food"
+            ],
+            "examples": [
+              "Beer is mostly empty calories, so I limit it to weekends.",
+              "Those breakfast pastries are basically empty calories."
+            ],
+            "historicalEvolution": "An American nutrition phrase from the mid-20th century, used by the USDA and dietitians."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæ lə ri",
-          "fastIpa": "ˈkæləri",
-          "notes": "重音在第一音节；ca 读 /kæ/，别读成『开』；三音节连读成 KAH-luh-ree 的美式节奏。"
+          "slowIpa": "/ˈkæ.lə.ri/",
+          "fastIpa": "/ˈkæləri/",
+          "carefulSpeakerGuide": "Three syllables: KAL-uh-ree, stress on the first. The first vowel is the American 'a' of 'cat'. Clearly separate the l and the r.",
+          "fastSpeechFeatures": [
+            "The middle schwa often almost disappears: 'KAL-ree'.",
+            "In the plural, the s is voiced: 'calories' /ˈkæləriz/."
+          ],
+          "intonationAndChunking": "In 'COUNT CALories' both words are stressed; in '400 CALories' the number and CAL share prominence; in 'EMPty CALories' EMP is strong.",
+          "keyDifference": "Use æ in the first syllable and make the l and r distinct: 'KAL-uh-ree', not 'ka-lu-li'."
         },
-        "usageNotes": "注意区分：物理学小卡是 calorie（小写），食品标签的大卡也是 calorie——美国日常语境里说 calorie 默认指大卡，不必纠结。calorie 与 metabolism 连用：burn calories（消耗卡路里）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "calorie",
+              "explanation": "Plural 'calories'. Patterns: '200 calories', 'high in calories', 'burn calories'. Compound adjectives are singular with a hyphen: 'a 500-calorie lunch', 'low-calorie'. Related: caloric (adjective: 'caloric intake')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a grocery store aisle holds a cereal box and studies its side panel carefully, cart beside her, medium shot, bright store lighting, the packaging printing blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkæləri/"
       }
     },
     {
       "id": "08",
       "word": "calorie deficit",
       "chinese": "热量缺口",
-      "ipa": "ˈkæləri ˈdefəsɪt",
+      "ipa": "/ˈkæləri ˈdɛfəsɪt/",
       "image": "vocab/weight-loss/08.webp",
       "analysis": {
-        "sense": "The state of eating fewer calories than your body burns, so it has to dip into stored fat — the basic math behind all weight loss.",
-        "definition": "A gap between calories consumed and calories burned, in which intake is lower; maintaining a moderate calorie deficit over time is the standard mechanism of fat loss.",
-        "examples": [
-          "A daily calorie deficit of about 500 calories leads to steady weight loss.",
-          "You can't lose fat without being in a calorie deficit."
-        ],
-        "forms": [
-          "calorie deficits"
-        ],
-        "wordFamily": [
-          {
-            "word": "calorie surplus",
-            "pos": "noun",
-            "chinese": "热量盈余"
-          },
-          {
-            "word": "deficit",
-            "pos": "noun",
-            "chinese": "赤字；缺口"
-          }
-        ],
-        "synonyms": [
-          "energy deficit",
-          "caloric deficit"
-        ],
-        "antonyms": [
-          "calorie surplus",
-          "energy surplus"
-        ],
-        "confusables": [
-          "budget deficit"
-        ],
-        "history": "deficit 源自拉丁语 deficere（缺少、不够），本是财政词（赤字）；20 世纪末营养学借它描述『吃进去的比烧掉的少』——身体的能量账本出现赤字，就只能动用脂肪存款补账。",
-        "mnemonic": "deficit 是『账本赤字』：热量账入不敷出，身体就去取脂肪这笔存款——这就是热量缺口。",
-        "register": {
-          "level": "中性",
-          "explanation": "健身与营养科普里的标准术语，略带专业感；日常聊天里美国人也会直接说 be in a deficit。"
-        },
+        "translation": "热量缺口",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；这一概念由美国健身与营养科普圈推广成减肥第一原理，搭配 be in a calorie deficit。",
+          "explanation": "Yes — 'calorie deficit' is the standard term in American fitness talk, nutrition articles, and social media for eating fewer calories than you burn.",
           "evidence": [
-            "美国健身博主口头禅 be in a calorie deficit",
-            "营养科普里的 500-calorie deficit"
+            "Fitness creators say 'You have to be in a calorie deficit to lose fat'.",
+            "Dietitians write about a 'moderate calorie deficit' of about 500 calories a day.",
+            "'Caloric deficit' is a more formal variant; 'eating at a deficit' is common gym slang.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "calorie deficit",
+            "chinese": "热量缺口",
+            "ipa": "/ˈkæləri ˈdɛfəsɪt/",
+            "originalMeaning": "A state in which you take in fewer calories than your body uses, so it draws on stored energy such as fat; the basic mechanism of weight loss.",
+            "synonyms": [
+              "caloric deficit",
+              "energy deficit"
+            ],
+            "antonyms": [
+              "calorie surplus"
+            ],
+            "examples": [
+              "As long as you stay in a calorie deficit, you can still eat pizza once in a while.",
+              "A huge calorie deficit can make you tired and cranky, so aim for a small one."
+            ],
+            "historicalEvolution": "'Deficit' comes from Latin 'deficit' (it is lacking), from 'deficere' (to fail, be wanting); in English it first meant a shortfall of money in the 1700s. 'Calorie deficit' grew from 20th-century nutrition science and became mainstream fitness vocabulary in the 2010s."
+          },
+          {
+            "term": "be in a calorie deficit",
+            "chinese": "处于热量缺口状态",
+            "ipa": "/bi ɪn ə ˈkæləri ˈdɛfəsɪt/",
+            "originalMeaning": "To be eating fewer calories than you burn over a period of time.",
+            "synonyms": [
+              "eat at a deficit",
+              "be on a cut"
+            ],
+            "antonyms": [
+              "be in a surplus",
+              "be bulking"
+            ],
+            "examples": [
+              "I've been in a calorie deficit for six weeks and I've lost about eight pounds.",
+              "You can't build much muscle while you're in a big calorie deficit."
+            ],
+            "historicalEvolution": "A modern fitness expression; 'be on a cut' and 'cutting' are related gym slang from bodybuilding."
+          },
+          {
+            "term": "calorie surplus",
+            "chinese": "热量盈余",
+            "ipa": "/ˈkæləri ˈsɝpləs/",
+            "originalMeaning": "Eating more calories than your body uses, which leads to weight gain; bodybuilders do it on purpose to build muscle.",
+            "synonyms": [
+              "caloric surplus",
+              "bulking"
+            ],
+            "antonyms": [
+              "calorie deficit"
+            ],
+            "examples": [
+              "He's eating in a calorie surplus to put on muscle for football season.",
+              "A small calorie surplus every day adds up over a year."
+            ],
+            "historicalEvolution": "Formed on the model of 'calorie deficit'; common in bodybuilding and fitness media."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæ lə ri ˈde fə sɪt",
-          "fastIpa": "ˈkæləri ˈdefəsɪt",
-          "notes": "两个词各带重音：calorie 重音在首音节，deficit 重音也在首音节 /ˈdefəsɪt/。"
+          "slowIpa": "/ˈkæ.lə.ri | ˈdɛ.fə.sɪt/",
+          "fastIpa": "/ˈkæləri ˈdɛfəsɪt/",
+          "carefulSpeakerGuide": "Six syllables: KAL-uh-ree DEF-uh-sit. 'Deficit' is stressed on the first syllable, DEF, with a short 'e' as in 'bed'.",
+          "fastSpeechFeatures": [
+            "The final t of 'deficit' is often unreleased: 'DEF-uh-si(t)'.",
+            "'Calorie' shrinks to 'KAL-ree' in quick speech."
+          ],
+          "intonationAndChunking": "In 'a CALorie DEFicit', both words are stressed, with DEF carrying the final fall in a neutral statement.",
+          "keyDifference": "Stress 'deficit' on DEF, not on the second syllable ('de-FI-cit' is wrong)."
         },
-        "usageNotes": "固定搭配 be in a calorie deficit（处于热量缺口状态）。缺口不是越大越好：科普共识是每天 300–500 大卡的可持续缺口。与 calorie surplus（热量盈余，增肌期用）成对记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'calorie deficit' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Compound noun (countable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "calorie deficit",
+              "explanation": "Usually with 'a': 'be in a calorie deficit', 'create a calorie deficit', 'a 500-calorie deficit'. 'Calorie' stays singular as a modifier. Verbs: create, maintain, stay in."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a kitchen weighs a portion of chicken breast on a small food scale next to a plate of vegetables, phone resting on the counter beside her, close-medium shot, bright daylight, the scale and phone screen turned away. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkæləri ˈdɛfəsɪt/"
       }
     },
     {
       "id": "09",
       "word": "strength training",
       "chinese": "力量训练",
-      "ipa": "ˈstreŋkθ ˌtreɪnɪŋ",
+      "ipa": "/ˈstrɛŋθ ˌtreɪnɪŋ/",
       "image": "vocab/weight-loss/09.webp",
       "analysis": {
-        "sense": "Exercise that builds muscle and strength by working against resistance — weights, bands, or your own body weight.",
-        "definition": "A form of training in which muscles contract against resistance such as dumbbells, machines, resistance bands, or body weight, in order to increase strength, muscle mass, and bone density.",
-        "examples": [
-          "Strength training twice a week helps protect your joints.",
-          "She added strength training to keep muscle while losing fat."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "resistance training",
-            "pos": "noun",
-            "chinese": "抗阻训练"
-          },
-          {
-            "word": "weightlifting",
-            "pos": "noun",
-            "chinese": "举重"
-          }
-        ],
-        "synonyms": [
-          "resistance training",
-          "weight training",
-          "lifting weights"
-        ],
-        "antonyms": [
-          "cardio",
-          "aerobic exercise"
-        ],
-        "confusables": [
-          "stretching"
-        ],
-        "history": "strength 源自古英语 strengthu（力量），与 strong 同根；training 来自拉丁语 trahere（拉、拖）的引申义『牵引着练』。strength training 作为术语在 20 世纪运动科学成型后普及，与有氧训练相对。",
-        "mnemonic": "strength（力量）+ training（训练）：专练力量的训练，就是力量训练——和练心肺的 cardio 正好相对。",
-        "register": {
-          "level": "中性",
-          "explanation": "健身与健康科普的标准术语，口语里美国人更常简称 lifting 或 weight training。"
-        },
+        "translation": "力量训练",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 CDC 与运动医学指南都把 strength training 列为每周必练项目。",
+          "explanation": "Yes — 'strength training' is the standard American term for exercise against resistance; gym talk also says 'lifting' or 'weight training'.",
           "evidence": [
-            "美国 CDC 运动指南里的 muscle-strengthening / strength training",
-            "健身房口语 strength day"
+            "US health guidelines recommend 'muscle-strengthening activities' or 'strength training' at least twice a week.",
+            "Gym-goers say 'I lift' or 'I'm lifting today'; trainers say 'resistance training'.",
+            "Fitness apps and classes are labeled 'strength' versus 'cardio'.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "strength training",
+            "chinese": "力量训练",
+            "ipa": "/ˈstrɛŋkθ ˌtreɪnɪŋ/",
+            "originalMeaning": "Exercise in which muscles work against resistance, such as weights, machines, bands, or body weight, to build strength, muscle, and bone density.",
+            "synonyms": [
+              "resistance training",
+              "weight training",
+              "weightlifting",
+              "lifting"
+            ],
+            "antonyms": [
+              "cardio"
+            ],
+            "examples": [
+              "My doctor recommended strength training twice a week to protect my bones.",
+              "She does strength training on Mondays and Thursdays and runs on the other days."
+            ],
+            "historicalEvolution": "A compound of 'strength' (Old English 'strengthu', from 'strang', strong) and 'training'. It became a common fitness term in the later 20th century as research showed its health benefits beyond bodybuilding."
+          },
+          {
+            "term": "lift weights",
+            "chinese": "举重；撸铁",
+            "ipa": "/ˈlɪft ˈweɪts/",
+            "originalMeaning": "To exercise with dumbbells, barbells, or weight machines. Informal everyday phrase; often shortened to 'lift'.",
+            "synonyms": [
+              "work out with weights",
+              "pump iron",
+              "lift"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I started lifting weights in college and never stopped.",
+              "Women who lift weights won't suddenly look bulky; that's a myth."
+            ],
+            "historicalEvolution": "A literal phrase that became the common name for gym exercise in 20th-century America; 'pump iron' was popularized by the 1977 documentary 'Pumping Iron'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstreŋkθ ˌtreɪ nɪŋ",
-          "fastIpa": "ˈstreŋkθ ˌtreɪnɪŋ",
-          "notes": "strength 是一长串辅音 /streŋkθ/，慢慢连读；别按海报伪标音读成 strend，training 也别读成 tremın。"
+          "slowIpa": "/ˈstrɛŋkθ | ˈtreɪ.nɪŋ/",
+          "fastIpa": "/ˈstrɛŋθ ˌtreɪnɪŋ/",
+          "carefulSpeakerGuide": "STRENGTH training: compound stress on the first word. 'Strength' is one syllable with a heavy cluster: s-t-r at the start, then 'eng', then 'th' (tongue between the teeth). 'Training' has two syllables: TRAY-ning.",
+          "fastSpeechFeatures": [
+            "The k in 'strength' is often dropped: /strɛŋθ/.",
+            "The 'th' at the end of strength links straight into the 'tr' of training without a vowel.",
+            "'Tr' sounds close to 'chr': 'CHRAY-ning'."
+          ],
+          "intonationAndChunking": "Compound stress: STRENGTH training. In 'STRENGTH training and CARdio', both first words are prominent.",
+          "keyDifference": "End 'strength' with a real θ (tongue between teeth), not s or f, and add no vowels inside 'str'."
         },
-        "usageNotes": "⚠️ 海报标音 [strend 'tremın] 两处失真，已重标。减肥期做 strength training 的意义是保住肌肉——只靠节食掉的多半还有肌肉。与本帖 cardio 构成健身房两大分区。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'strength training' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "strength training",
+              "explanation": "No article or plural: 'do strength training', 'start strength training', 'strength training is good for you'. Used before nouns: 'a strength-training routine', 'strength-training exercises'. The verb is 'do strength training' or 'strength-train' (informal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in her fifties performs a dumbbell squat in a bright community gym while a trainer watches her form, medium shot, natural light from large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈstrɛŋθ ˌtreɪnɪŋ/"
       }
     },
     {
       "id": "10",
       "word": "fat",
       "chinese": "脂肪",
-      "ipa": "fæt",
+      "ipa": "/fæt/",
       "image": "vocab/weight-loss/10.webp",
       "analysis": {
-        "sense": "The oily substance stored under the skin and around organs that stores energy; also the nutrient in foods like butter and oil, one of the three macronutrients.",
-        "definition": "A natural oily substance in animal and human bodies, stored as an energy reserve and insulation; as a nutrient, the most calorie-dense macronutrient at nine calories per gram.",
-        "examples": [
-          "The body stores extra energy as fat.",
-          "This yogurt is low in fat but high in protein."
-        ],
-        "forms": [
-          "fats",
-          "fatter",
-          "fattest"
-        ],
-        "wordFamily": [
-          {
-            "word": "fatty",
-            "pos": "adjective",
-            "chinese": "脂肪的；油腻的"
-          },
-          {
-            "word": "fatten",
-            "pos": "verb",
-            "chinese": "使长胖；育肥"
-          }
-        ],
-        "synonyms": [
-          "adipose tissue",
-          "lipid"
-        ],
-        "antonyms": [
-          "muscle",
-          "lean tissue"
-        ],
-        "confusables": [
-          "lipid"
-        ],
-        "history": "源自古英语 fætt（肥的、涂油的），是英语本土老词；本义与『油脂丰足』相关，后在营养学中固定为三大宏量营养素之一，与专业词 lipid 并行使用。",
-        "mnemonic": "fat 是最日常的『脂肪』：超市标签上 Total Fat 一栏，人人天天见。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'fat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，食品标签与减肥话题高频；形容人『胖』时 fat 带贬义、较冒犯，日常更委婉说 overweight。"
-        },
+        "translation": "脂肪",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 /fæt/，æ 张口音。美国食品标签的 Total Fat / Saturated Fat 是标准栏目。",
+          "explanation": "Yes — 'fat' is the standard American word for both body fat and dietary fat; calling a person 'fat' is blunt and often offensive.",
           "evidence": [
-            "美国食品标签 Total Fat（总脂肪）",
-            "日常说法 low-fat（低脂）、fat-free（脱脂）"
+            "US food labels list 'Total Fat', 'Saturated Fat', and 'Trans Fat'.",
+            "Fitness talk uses 'body fat', 'belly fat', and 'burn fat'.",
+            "As an adjective for people it is considered rude; Americans say 'overweight' or 'heavy' politely.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "fat",
+            "chinese": "脂肪",
+            "ipa": "/fæt/",
+            "originalMeaning": "The oily substance the body stores under the skin and around organs as an energy reserve; also, as a nutrient, the oils and fats in foods such as butter, nuts, and meat.",
+            "synonyms": [
+              "body fat",
+              "adipose tissue",
+              "grease"
+            ],
+            "antonyms": [
+              "muscle",
+              "lean tissue"
+            ],
+            "examples": [
+              "You can't target belly fat with crunches; you have to lose fat overall.",
+              "Avocados are high in fat, but it's mostly the healthy kind."
+            ],
+            "historicalEvolution": "From Old English 'fǣtt' (fatted, plump), a past participle related to Dutch 'vet'. The adjective came first; the noun for the oily substance appears by the 1300s."
+          },
+          {
+            "term": "burn fat",
+            "chinese": "燃脂",
+            "ipa": "/ˈbɝn ˈfæt/",
+            "originalMeaning": "To use stored body fat for energy, usually through exercise and a calorie deficit.",
+            "synonyms": [
+              "lose fat",
+              "shed fat"
+            ],
+            "antonyms": [
+              "store fat",
+              "gain fat"
+            ],
+            "examples": [
+              "Walking after meals is an easy way to burn fat without wrecking your knees.",
+              "The trainer said you burn fat mostly in the kitchen, not the gym."
+            ],
+            "historicalEvolution": "A fitness metaphor from the idea of 'burning' fuel; 'fat-burning' became a common marketing term in the 1980s."
+          },
+          {
+            "term": "body fat",
+            "chinese": "体脂",
+            "ipa": "/ˈbɑdi ˌfæt/",
+            "originalMeaning": "The fat stored in a person's body, often measured as a percentage of total weight.",
+            "synonyms": [
+              "adipose tissue",
+              "fat mass"
+            ],
+            "antonyms": [
+              "lean mass",
+              "muscle mass"
+            ],
+            "examples": [
+              "The gym's scale estimates your body fat percentage, though not very accurately.",
+              "He lost body fat but stayed the same weight because he gained muscle."
+            ],
+            "historicalEvolution": "A 20th-century compound from medicine and sports science; 'body fat percentage' became mainstream with home scales and fitness trackers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fæt",
-          "fastIpa": "fæt",
-          "notes": "单音节；a 读 /æ/，嘴巴张大，别读成 /fʌt/ 或『费特』。"
+          "slowIpa": "/fæt/",
+          "fastIpa": "/fæt/",
+          "carefulSpeakerGuide": "One syllable: FAT. The vowel is the wide American 'a' of 'cat', with the jaw dropped and the lips spread. End with a short t.",
+          "fastSpeechFeatures": [
+            "Before a consonant the t is unreleased or glottal: 'body fa(t) percentage'.",
+            "Between vowels it flaps: 'a fatty cut' /ˈfæɾi/."
+          ],
+          "intonationAndChunking": "In 'BELly fat' and 'BOdy fat', the first word takes the compound stress; in 'burn FAT', the noun is stressed.",
+          "keyDifference": "Keep the vowel æ (cat), not ɛ (bed): 'fat' vs 'fet' are different words to American ears."
         },
-        "usageNotes": "fat 是日常词，lipid 是同指的专业词：标签和聊天用 fat，论文和化验单用 lipid。fat 作形容词说人时不礼貌，描述食物和身体成分则中性。 《身材描述》主题另有 fat 的形容词义（肥胖的），指人胖；本条为名词「脂肪」。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for types of fat); also an adjective",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "fat",
+              "explanation": "Uncountable for the substance: 'too much fat', 'lose fat'. Countable for types: 'healthy fats', 'saturated fats'. As an adjective (fatter, fattest) it describes size but is impolite for people. Related: fatty (adjective, 'fatty foods'), fattening ('Fries are fattening')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a kitchen counter with a bottle of olive oil, an avocado cut in half, a handful of almonds, and a block of butter arranged on a wooden board, close-up, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fæt/"
       }
     },
     {
       "id": "11",
       "word": "cardio",
       "chinese": "有氧运动",
-      "ipa": "ˈkɑrdiˌoʊ",
+      "ipa": "/ˈkɑrdioʊ/",
       "image": "vocab/weight-loss/11.webp",
       "analysis": {
+        "translation": "有氧运动",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'cardio' is the everyday American gym word for exercise that keeps your heart rate up; it is informal but used by trainers and health writers too.",
           "evidence": [
-            "美式健身口语固定句：do cardio、cardio day",
-            "美式词典 cardio 标为 ˈkɑrdiˌoʊ"
-          ],
-          "explanation": "把 cardio 当名词指『有氧运动』是美国健身文化推广的用法，如今全球通用；美式发音 ɑr 卷舌、结尾 oʊ 双元音。",
-          "status": "american"
+            "Americans say 'do cardio', 'cardio day', and 'cardio machines' (treadmills, ellipticals, bikes).",
+            "Gyms divide floors into 'cardio' and 'weights' or 'strength' areas.",
+            "The full form 'cardiovascular exercise' or 'aerobic exercise' is used in medical writing.",
+            "The short form spread from American fitness culture and is now common in other English-speaking countries."
+          ]
         },
-        "antonyms": [
-          "strength training",
-          "resistance training"
-        ],
-        "confusables": [
-          "cardiac（心脏的：医学形容词，不能指运动）"
-        ],
-        "definition": "Exercise that raises the heart rate for a sustained period, such as running, cycling or swimming; short for cardiovascular exercise.",
-        "examples": [
-          "I usually do twenty minutes of cardio after lifting.",
-          "Running and cycling are both great cardio."
-        ],
-        "forms": [
-          "cardio session",
-          "cardio day",
-          "do cardio"
-        ],
-        "history": "cardio 是 cardiovascular『心血管的』的缩略，而 cardio- 这一构词成分源自希腊语 kardia『心脏』，与拉丁语 cor、英语 heart 共享印欧语根 *kerd-『心脏』。医学词 cardiovascular 先行，健身文化在 20 世纪后半叶把 cardio 截出来当名词，专指一切『练心脏』的有氧运动。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'cardio' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "cardio 的头是 cardi-『心脏』：跑到心怦怦跳的运动，就是在练 cardio。",
-        "pronunciation": {
-          "fastIpa": "ˈkɑrdiˌoʊ",
-          "notes": "重音在第一音节，ɑr 卷舌；结尾 oʊ 是双元音，别读成单音『欧』。海报标音末尾字符失真，本卡按美式 ˈkɑrdiˌoʊ 收录。",
-          "slowIpa": "k ɑr d i oʊ"
-        },
-        "register": {
-          "explanation": "健身房和社交媒体的绝对口语词；医学和正式写作里要说 cardiovascular exercise，cardio 只作口头简称。",
-          "level": "日常口语"
-        },
-        "sense": "健身房口语：一切让心率持续升高的有氧运动（跑步、骑行、椭圆机等）的统称",
-        "synonyms": [
-          "aerobic exercise",
-          "cardiovascular exercise"
-        ],
-        "usageNotes": "cardio 不可数：do some cardio、20 minutes of cardio，不说 a cardio。搭配：cardio machine（有氧器械区）、fasted cardio（空腹有氧）。与 weights／strength training 相对，是健身房的两大分区词。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "心血管的",
-            "pos": "adjective",
-            "word": "cardiovascular"
+            "term": "cardio",
+            "chinese": "有氧运动",
+            "ipa": "/ˈkɑrdiˌoʊ/",
+            "originalMeaning": "Exercise that raises your heart rate for a sustained period, such as running, cycling, swimming, or using an elliptical; short for cardiovascular exercise. Informal.",
+            "synonyms": [
+              "aerobic exercise",
+              "cardiovascular exercise",
+              "aerobics"
+            ],
+            "antonyms": [
+              "strength training",
+              "weightlifting"
+            ],
+            "examples": [
+              "I do thirty minutes of cardio before work, usually on the bike.",
+              "He hates cardio, so he plays pickup basketball instead."
+            ],
+            "historicalEvolution": "A clipping of 'cardiovascular', from Greek 'kardia' (heart) plus Latin 'vascularis' (of vessels). The short form 'cardio' became gym slang in the US in the 1980s and 1990s with the aerobics and fitness boom."
           },
           {
-            "chinese": "心脏的",
-            "pos": "adjective",
-            "word": "cardiac"
+            "term": "do cardio",
+            "chinese": "做有氧",
+            "ipa": "/ˈdu ˈkɑrdiˌoʊ/",
+            "originalMeaning": "To perform aerobic exercise as part of a workout routine.",
+            "synonyms": [
+              "get your cardio in",
+              "do aerobic exercise"
+            ],
+            "antonyms": [
+              "lift",
+              "do strength training"
+            ],
+            "examples": [
+              "Should I do cardio before or after lifting?",
+              "She does cardio three days a week and yoga on Sundays."
+            ],
+            "historicalEvolution": "A modern gym collocation; 'do' is the default verb with exercise nouns in American English ('do yoga', 'do Pilates')."
+          },
+          {
+            "term": "cardio machine",
+            "chinese": "有氧器械",
+            "ipa": "/ˈkɑrdiˌoʊ məˈʃin/",
+            "originalMeaning": "A piece of gym equipment for aerobic exercise, such as a treadmill, elliptical, rowing machine, or stationary bike.",
+            "synonyms": [
+              "treadmill",
+              "elliptical"
+            ],
+            "antonyms": [
+              "weight machine"
+            ],
+            "examples": [
+              "All the cardio machines were taken in January, so I ran outside.",
+              "The hotel gym only has two cardio machines and a rack of dumbbells."
+            ],
+            "historicalEvolution": "A late 20th-century term from commercial gyms, which grouped aerobic equipment as 'cardio'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkɑr.di.ˌoʊ/",
+          "fastIpa": "/ˈkɑrdioʊ/",
+          "carefulSpeakerGuide": "Three syllables: KAR-dee-oh, main stress on the first. The first syllable has a clear American r. End with the 'oh' diphthong, not a flat 'o'.",
+          "fastSpeechFeatures": [
+            "The middle 'ee' and final 'oh' glide together: 'KAR-dyoh'.",
+            "In 'cardio day', the 'oh' links smoothly into d."
+          ],
+          "intonationAndChunking": "In 'do CARdio' and 'CARdio day', CAR takes the main stress.",
+          "keyDifference": "Pronounce the r in 'car-' and end with a full 'oh' glide."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (informal)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cardio",
+              "explanation": "No article or plural: 'do cardio', 'too much cardio', 'thirty minutes of cardio'. Used before nouns: 'cardio workout', 'cardio class'. It is a clipped form, so formal writing prefers 'aerobic exercise'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a row of people running on treadmills and pedaling stationary bikes in a bright gym facing large windows, wide shot from behind at a slight angle, morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑrdioʊ/"
       }
     },
     {
       "id": "12",
       "word": "carbohydrate",
       "chinese": "碳水化合物",
-      "ipa": "ˌkɑrboʊˈhaɪdreɪt",
+      "ipa": "/ˌkɑrbəˈhaɪdreɪt/",
       "image": "vocab/weight-loss/12.webp",
       "analysis": {
-        "sense": "A nutrient in foods like bread, rice, and sugar that the body breaks down into glucose for energy; one of the three macronutrients.",
-        "definition": "Any of a class of energy-giving compounds made of carbon, hydrogen, and oxygen — sugars, starches, and fibers — found in grains, potatoes, and sweets.",
-        "examples": [
-          "Runners load up on carbohydrates before a big race.",
-          "She cut back on refined carbohydrates to manage her blood sugar."
-        ],
-        "forms": [
-          "carbohydrates"
-        ],
-        "wordFamily": [
-          {
-            "word": "carb",
-            "pos": "noun",
-            "chinese": "碳水（口语简称）"
-          },
-          {
-            "word": "carbohydrate",
-            "pos": "adjective",
-            "chinese": "碳水化合物的（少见）"
-          }
-        ],
-        "synonyms": [
-          "carbs",
-          "starches and sugars"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "carbon dioxide"
-        ],
-        "history": "由 carbo-（碳）加 hydrate（含水的化合物）构成，19 世纪化学家发现糖类可写成『碳的水合物』通式而得名；中文译名『碳水化合物』即由此直译。",
-        "mnemonic": "carbo（碳）+ hydrate（水合物）：碳穿着水的外衣，就是 carbohydrate（碳水化合物）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'carbohydrate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "完整形式偏书面/营养学；美国日常口语几乎都用简称 carbs（low-carb 低碳水、carb counting 计算碳水）。"
-        },
+        "translation": "碳水化合物",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 car- 带 r 音 /kɑr/，hy- 读 /haɪ/；美国饮食文化里 carbs 是国民级日常词。",
+          "explanation": "Yes — 'carbohydrate' is the standard scientific and label term; in everyday American speech people almost always say 'carbs'.",
           "evidence": [
-            "美国流行说法 low-carb diet（低碳水饮食）",
-            "糖尿病管理术语 carb counting"
+            "US Nutrition Facts labels list 'Total Carbohydrate'.",
+            "People say 'cut carbs', 'carb-loading', and 'I'm off carbs'.",
+            "The full word sounds technical in conversation; dietitians use both.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "carbohydrate",
+            "chinese": "碳水化合物",
+            "ipa": "/ˌkɑrboʊˈhaɪdreɪt/",
+            "originalMeaning": "A nutrient group made of carbon, hydrogen, and oxygen, including sugars, starches, and fiber, found in grains, potatoes, fruit, and sweets; the body's main source of quick energy.",
+            "synonyms": [
+              "carb",
+              "starch",
+              "sugar"
+            ],
+            "antonyms": [
+              "protein",
+              "fat"
+            ],
+            "examples": [
+              "A bowl of white rice is mostly carbohydrate with very little protein.",
+              "Endurance athletes need plenty of carbohydrate before a long race."
+            ],
+            "historicalEvolution": "Formed in the mid-1800s from 'carbo-' (carbon) plus 'hydrate' (a compound with water), because chemists thought these compounds were carbon combined with water. The clipped 'carbs' became common in the US from the 1970s."
+          },
+          {
+            "term": "carbs",
+            "chinese": "碳水",
+            "ipa": "/kɑrbz/",
+            "originalMeaning": "Informal plural for carbohydrates, especially starchy foods like bread, pasta, and rice.",
+            "synonyms": [
+              "starches",
+              "carbohydrates"
+            ],
+            "antonyms": [
+              "protein"
+            ],
+            "examples": [
+              "I'm trying to eat fewer carbs at night.",
+              "Pasta before a marathon is the classic way to load up on carbs."
+            ],
+            "historicalEvolution": "A clipping of 'carbohydrates', popular in American diet talk since the low-carb trends of the 1970s and the Atkins boom of the early 2000s."
+          },
+          {
+            "term": "cut carbs",
+            "chinese": "减碳水",
+            "ipa": "/ˈkʌt ˈkɑrbz/",
+            "originalMeaning": "To eat fewer carbohydrate-rich foods, usually to lose weight or control blood sugar.",
+            "synonyms": [
+              "go low-carb",
+              "cut back on carbs"
+            ],
+            "antonyms": [
+              "carb-load"
+            ],
+            "examples": [
+              "When I cut carbs, I lost five pounds in a week, mostly water.",
+              "My dad cut carbs after his diabetes diagnosis."
+            ],
+            "historicalEvolution": "A 20th-century diet expression combining 'cut' (to reduce) with the clipped 'carbs'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌkɑr boʊ ˈhaɪ dreɪt",
-          "fastIpa": "ˌkɑrboʊˈhaɪdreɪt",
-          "notes": "主重音在第三音节 hy-；car 读 /kɑr/ 带 r 音，别按英式读成 /kɑː/。"
+          "slowIpa": "/ˌkɑr.boʊ.ˈhaɪ.dreɪt/",
+          "fastIpa": "/ˌkɑrbəˈhaɪdreɪt/",
+          "carefulSpeakerGuide": "Five syllables: kar-bo-HY-drate, main stress on HY, lighter stress on KAR. Both r's are clear. The last syllable rhymes with 'late'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to schwa: 'kar-buh-HY-drate'.",
+            "The final t is often unreleased."
+          ],
+          "intonationAndChunking": "In 'TOtal carboHYdrate' the main stress falls on HY; in 'cut CARBS', CARBS is stressed.",
+          "keyDifference": "Put the main stress on HY, not on KAR or the last syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 中段把 /oʊ/ 写成 oo 一类失真字符，本卡已重标。三大宏量营养素：carbohydrate（碳水）、protein（蛋白质）、fat（脂肪），本主题三词齐全；口语优先用 carbs。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "carbohydrate",
+              "explanation": "Countable for types: 'complex carbohydrates', 'simple carbohydrates'; uncountable for the nutrient amount: 'high in carbohydrate', 'grams of carbohydrate'. In speech the plural clipping 'carbs' is normal. Adjective forms: 'high-carb', 'low-carb'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a wooden kitchen table spread with a loaf of crusty bread, a bowl of cooked pasta, rice, potatoes, and bananas, overhead view, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌkɑrbəˈhaɪdreɪt/"
       }
     },
     {
       "id": "13",
       "word": "exercise",
       "chinese": "运动；锻炼",
-      "ipa": "ˈeksɚˌsaɪz",
+      "ipa": "/ˈɛksɚsaɪz/",
       "image": "vocab/weight-loss/13.webp",
       "analysis": {
-        "sense": "Physical activity done to stay healthy and fit; also, a specific task or movement you practice, and practice problems in a textbook.",
-        "definition": "As a noun, planned physical activity for health or fitness, or a particular movement or study task; as a verb, to do physical activity, or to use a right or quality (exercise caution).",
-        "examples": [
-          "Regular exercise is the best habit for long-term health.",
-          "Swimming is great exercise for your whole body."
-        ],
-        "forms": [
-          "exercises",
-          "exercised",
-          "exercising"
-        ],
-        "wordFamily": [
-          {
-            "word": "exerciser",
-            "pos": "noun",
-            "chinese": "健身器械；锻炼者"
-          }
-        ],
-        "synonyms": [
-          "physical activity",
-          "workout",
-          "training"
-        ],
-        "antonyms": [
-          "inactivity",
-          "sedentary behavior"
-        ],
-        "confusables": [
-          "exorcise"
-        ],
-        "history": "源自拉丁语 exercere（使忙碌、操练），由 ex- 加 arcere（圈住、约束）构成，本义是『把牲口赶出去干活』；后引申为身体的操练与课本的练习题，两义沿用至今。",
-        "mnemonic": "exercise 既是操场上的『运动』，也是课本里的『练习』——身体和脑子都要练，才是 exercise。",
-        "register": {
-          "level": "中性",
-          "explanation": "最通用中性的『运动』词，口语书面都可；具体一次训练美国人更常说 workout，exercise 偏泛指与习惯。"
-        },
+        "translation": "运动；锻炼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读音第二音节带卷舌 /sɚ/，海报标音末段失真。",
+          "explanation": "Yes — 'exercise' is the standard American word for physical activity done for health; in casual speech people also say 'work out' or 'get some exercise'.",
           "evidence": [
-            "美国健康指南里的 regular exercise",
-            "美式搭配 get some exercise"
+            "Doctors say 'Get regular exercise'; US guidelines recommend 150 minutes of moderate exercise a week.",
+            "The noun is often uncountable ('exercise is good for you'); 'exercises' are specific movements.",
+            "The verb 'exercise' also means to use a right or quality: 'exercise caution', 'exercise your right to vote'.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "exercise",
+            "chinese": "运动；锻炼",
+            "ipa": "/ˈɛksɚˌsaɪz/",
+            "originalMeaning": "Physical activity done to stay healthy, fit, or lose weight; as a verb, to do such activity. Countable 'exercises' are specific movements or practice tasks.",
+            "synonyms": [
+              "physical activity",
+              "working out",
+              "training"
+            ],
+            "antonyms": [
+              "inactivity",
+              "rest"
+            ],
+            "examples": [
+              "Even a brisk twenty-minute walk counts as exercise.",
+              "My physical therapist gave me three exercises to strengthen my knee."
+            ],
+            "historicalEvolution": "From Old French 'exercice', from Latin 'exercitium', from 'exercere' (to keep busy, train). It entered English in the 1300s for practice or employment of a skill; the physical-fitness sense developed in the 1600s."
+          },
+          {
+            "term": "get some exercise",
+            "chinese": "活动一下；锻炼锻炼",
+            "ipa": "/ˈɡɛt səm ˈɛksɚˌsaɪz/",
+            "originalMeaning": "To do some physical activity, especially when you have not been moving much. Very common in American speech.",
+            "synonyms": [
+              "get moving",
+              "get some fresh air",
+              "work out"
+            ],
+            "antonyms": [
+              "sit around",
+              "be a couch potato"
+            ],
+            "examples": [
+              "Let's walk to the restaurant; we could all use some exercise.",
+              "The dog needs to get some exercise, or he'll chew the couch again."
+            ],
+            "historicalEvolution": "A natural collocation using 'get' with an uncountable noun; common in American English since the 20th century."
+          },
+          {
+            "term": "exercise routine",
+            "chinese": "锻炼计划",
+            "ipa": "/ˈɛksɚˌsaɪz ruˈtin/",
+            "originalMeaning": "A regular, planned set of exercises that someone follows.",
+            "synonyms": [
+              "workout plan",
+              "fitness routine",
+              "training program"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I switched up my exercise routine because I was getting bored.",
+              "Her exercise routine includes swimming, yoga, and weights."
+            ],
+            "historicalEvolution": "'Routine' comes from French 'route' (path); the compound became common with the 20th-century fitness industry."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈek sɚ ˌsaɪz",
-          "fastIpa": "ˈeksɚˌsaɪz",
-          "notes": "重音在第一音节；-cise 读 /saɪz/，别按海报伪标音读成 sarz。"
+          "slowIpa": "/ˈɛk.sɚ.ˌsaɪz/",
+          "fastIpa": "/ˈɛksɚsaɪz/",
+          "carefulSpeakerGuide": "Three syllables: EK-ser-size, main stress on the first, lighter stress on the last. The middle syllable is a weak r-colored 'er'. The ending sounds like the word 'size', with a voiced z.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to /sɚ/: 'EK-ser-size'.",
+            "The final z is voiced, though it partly devoices before a pause."
+          ],
+          "intonationAndChunking": "In 'get some EXercise' the main stress falls on EX, and 'some' is weak /səm/.",
+          "keyDifference": "Stress EX and end with a voiced 'size'; do not say 'ex-er-SIZE' or 'ex-er-cise' with s."
         },
-        "usageNotes": "exercise 作『运动』不可数（do exercise / get exercise），作『练习题、一项动作』可数（an exercise, knee exercises）。与 workout 的分工：exercise 是总称，workout 是具体一堂训练。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'exercise' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Uncountable noun (activity); countable noun (specific movement); verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "exercise",
+              "explanation": "Activity sense is uncountable: 'get exercise', 'regular exercise', 'lack of exercise' (not 'do an exercise' for general activity). Countable for specific movements or tasks: 'stretching exercises', 'grammar exercises'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "exercise",
+              "explanation": "exercises, exercised, exercising. Intransitive: 'I exercise every morning.' Transitive for animals or body parts: 'exercise the dog', 'exercise your core'. Formal: 'exercise caution', 'exercise a right'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a group of older adults doing gentle stretching exercises on yoga mats in a sunny park, led by an instructor, wide shot, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛksɚsaɪz/"
       }
     },
     {
       "id": "14",
       "word": "workout",
       "chinese": "锻炼",
-      "ipa": "ˈwərkˌaʊt",
+      "ipa": "/ˈwɝkaʊt/",
       "image": "vocab/weight-loss/14.webp",
       "analysis": {
+        "translation": "锻炼；一次训练",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'workout' is the everyday American noun for a session of exercise; the verb is written as two words, 'work out'.",
           "evidence": [
-            "美式词典标注 workout 发音为 ˈwərkˌaʊt，带卷舌 r",
-            "英美健身媒体都用 morning workout、full-body workout 等同一搭配"
-          ],
-          "explanation": "英美通用、无拼写差异；区别只在发音：美式保留卷舌 r，读 ˈwərkˌaʊt，英式无 r 且带长音符号。",
-          "status": "shared"
+            "Americans say 'a good workout', 'my morning workout', 'workout clothes', and 'post-workout'.",
+            "Fitness apps and YouTube channels label sessions 'a 20-minute workout'.",
+            "The one-word noun versus two-word verb ('I work out') is a common spelling error to avoid.",
+            "Same in British English, though the word spread from American fitness culture."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "warm-up（热身：只是 workout 的开头部分）"
-        ],
-        "definition": "A session of physical exercise, usually a planned routine done at a gym or at home to improve strength, fitness or endurance.",
-        "examples": [
-          "I do a full-body workout three times a week.",
-          "That leg workout left me sore for two days."
-        ],
-        "forms": [
-          "workouts",
-          "work out (verb)",
-          "worked out",
-          "working out"
-        ],
-        "history": "workout 是短语动词 work out 名词化的产物：名词首见于 1909 年，原指拳击手的陪练赛（practice boxing bout）；到 1922 年已泛指任何一段高强度体育锻炼。work 本身源自古英语 weorc『所做之事、劳动』，out 在这里取『做透、做完』之意。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'workout' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "把力气 work（干活）到 out（榨干、用尽）——一堂练到出汗的课就是 workout。",
-        "pronunciation": {
-          "fastIpa": "ˈwərkˌaʊt",
-          "notes": "重音在第一音节；美式 ər 要卷舌，不要按海报的英式长音标音读。",
-          "slowIpa": "w ər k aʊ t"
-        },
-        "register": {
-          "explanation": "健身房和日常聊天里的头号高频词，中性偏口语；正式运动科学写作里更常见 training session 或 exercise bout。",
-          "level": "日常口语"
-        },
-        "sense": "健身语境：一次完整的锻炼课／训练时段（名词）；动词写法是分开的 work out",
-        "synonyms": [
-          "training session",
-          "exercise session"
-        ],
-        "usageNotes": "名词连写 workout，动词分写 work out：I work out every day / a tough workout。work out 还有『解决、顺利』义（work out a problem、things worked out），靠语境区分。海报标音为英式长音式 ['wə:kaʊt]，本卡已规范为美式；海报 gloss 印作『银炼』，系『锻炼』之误，本卡 gloss 已订正。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "锻炼；解决（问题）",
-            "pos": "phrasal verb",
-            "word": "work out"
+            "term": "workout",
+            "chinese": "锻炼；一次训练",
+            "ipa": "/ˈwɝkˌaʊt/",
+            "originalMeaning": "A single session of physical exercise, usually a planned routine done at a gym or at home; figuratively, any activity that tires you out.",
+            "synonyms": [
+              "training session",
+              "exercise session",
+              "sweat session"
+            ],
+            "antonyms": [
+              "rest day"
+            ],
+            "examples": [
+              "I squeezed in a quick workout before my kids woke up.",
+              "Carrying all those boxes up three flights of stairs was a real workout."
+            ],
+            "historicalEvolution": "A noun formed from the phrasal verb 'work out'. It was used in American boxing and athletics by the 1890s for a practice session and became the general term for an exercise session in the 20th century."
           },
           {
-            "chinese": "健身服",
-            "pos": "noun",
-            "word": "workout clothes"
+            "term": "work out",
+            "chinese": "健身；锻炼",
+            "ipa": "/ˈwɝk ˈaʊt/",
+            "originalMeaning": "To exercise in order to improve fitness or strength. Phrasal verb, written as two words.",
+            "synonyms": [
+              "exercise",
+              "train",
+              "hit the gym"
+            ],
+            "antonyms": [
+              "take a rest day"
+            ],
+            "examples": [
+              "I try to work out four days a week, but some weeks it's two.",
+              "Do you want to work out together after class?"
+            ],
+            "historicalEvolution": "'Work out' has many senses (to solve, to succeed); the exercise sense developed in American English in the early 20th century from athletes 'working out' before competitions."
+          },
+          {
+            "term": "hit the gym",
+            "chinese": "去健身房",
+            "ipa": "/ˈhɪt ðə ˈdʒɪm/",
+            "originalMeaning": "To go to the gym to exercise. Informal and very common in American speech.",
+            "synonyms": [
+              "go to the gym",
+              "work out"
+            ],
+            "antonyms": [
+              "skip the gym"
+            ],
+            "examples": [
+              "I'm going to hit the gym after work, then grab dinner.",
+              "He hits the gym every morning at five."
+            ],
+            "historicalEvolution": "Uses 'hit' in its informal American sense of going to a place ('hit the road', 'hit the beach'), common since the mid-20th century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwɝk.aʊt/",
+          "fastIpa": "/ˈwɝkaʊt/",
+          "carefulSpeakerGuide": "Two syllables: WURK-out, stress on the first. The first vowel is the r-colored 'er' of 'bird', not 'walk' or 'work' with an o. The k links into 'out'.",
+          "fastSpeechFeatures": [
+            "The k links straight into the vowel of 'out': 'WUR-kout'.",
+            "The final t is often unreleased or glottal."
+          ],
+          "intonationAndChunking": "The noun is stressed on the first part: a GOOD WORKout. The verb is stressed on the particle: I work OUT every day.",
+          "keyDifference": "The noun 'WORKout' stresses the first syllable; the verb 'work OUT' stresses the second word."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "workout",
+              "explanation": "Plural 'workouts'. Patterns: 'a 30-minute workout', 'do a workout', 'get a good workout'. Used before nouns: 'workout clothes', 'workout routine'. Write the noun as one word and the verb as two: 'I work out', not 'I workout'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a sweaty young woman in workout clothes does push-ups on a mat in her living room, a water bottle and towel beside her, low medium shot, bright morning light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɝkaʊt/"
       }
     },
     {
       "id": "15",
       "word": "protein",
       "chinese": "蛋白质",
-      "ipa": "ˈproʊˌtin",
+      "ipa": "/ˈproʊtin/",
       "image": "vocab/weight-loss/15.webp",
       "analysis": {
-        "sense": "A nutrient made of amino acids that builds and repairs muscles and tissues; one of the three macronutrients, found in meat, eggs, beans, and dairy.",
-        "definition": "Large molecules made of amino acid chains that build body tissue, enzymes, and hormones; also the food nutrient class supplying them.",
-        "examples": [
-          "Chicken and Greek yogurt are great sources of protein.",
-          "He drinks a protein shake after every workout."
-        ],
-        "forms": [
-          "proteins"
-        ],
-        "wordFamily": [
-          {
-            "word": "protein-rich",
-            "pos": "adjective",
-            "chinese": "富含蛋白质的"
-          },
-          {
-            "word": "protease",
-            "pos": "noun",
-            "chinese": "蛋白酶"
-          }
-        ],
-        "synonyms": [
-          "macronutrient",
-          "building blocks"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "protean"
-        ],
-        "history": "源自希腊语 proteios（首要的），由 protos（第一）构成，1838 年命名时认为它是生命物质中『第一重要』的成分；中文『蛋白质』为后起译名。",
-        "mnemonic": "protein 的词根是『第一』：它是身体的第一建筑材料，肌肉、酶、激素都靠它搭。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'protein' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，健身与饮食话题核心词；protein shake（蛋白奶昔）、high-protein（高蛋白）是美国超市级日常表达。"
-        },
+        "translation": "蛋白质",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 pro- 读 /proʊ/ 双元音，-tein 读 /tin/。",
+          "explanation": "Yes — 'protein' is the standard American word for the nutrient, used constantly in fitness and diet talk.",
           "evidence": [
-            "美国健身说法 protein shake / protein powder",
-            "食品标签上的 Protein 一栏"
+            "Americans say 'get enough protein', 'high-protein snacks', and 'protein shake'.",
+            "Menus and grocery packaging advertise grams of protein; US labels list 'Protein'.",
+            "In restaurant talk 'protein' can mean the meat or tofu you add: 'add a protein to your salad'.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "protein",
+            "chinese": "蛋白质",
+            "ipa": "/ˈproʊˌtin/",
+            "originalMeaning": "A nutrient made of chains of amino acids that the body uses to build and repair muscle and tissue, found in meat, fish, eggs, dairy, beans, and tofu.",
+            "synonyms": [
+              "amino acids",
+              "lean protein"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Greek yogurt has twice as much protein as regular yogurt.",
+              "For your salad, you can add chicken, salmon, or tofu as your protein."
+            ],
+            "historicalEvolution": "Coined in 1838 by Swedish chemist Jöns Jacob Berzelius and adopted into English from French 'protéine', from Greek 'proteios' (primary, of first rank), reflecting the belief that it was the most basic substance of living things."
+          },
+          {
+            "term": "protein shake",
+            "chinese": "蛋白粉奶昔",
+            "ipa": "/ˈproʊˌtin ˈʃeɪk/",
+            "originalMeaning": "A drink made by mixing protein powder with water or milk, often taken after a workout.",
+            "synonyms": [
+              "protein drink",
+              "smoothie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He drinks a protein shake right after lifting.",
+              "I keep a protein shake in my bag in case I miss lunch."
+            ],
+            "historicalEvolution": "A 20th-century American compound tied to bodybuilding culture; ready-to-drink versions became mainstream grocery items in the 2010s."
+          },
+          {
+            "term": "high-protein",
+            "chinese": "高蛋白的",
+            "ipa": "/ˈhaɪ ˈproʊˌtin/",
+            "originalMeaning": "Containing a large amount of protein; used for foods and diets.",
+            "synonyms": [
+              "protein-rich",
+              "protein-packed"
+            ],
+            "antonyms": [
+              "low-protein"
+            ],
+            "examples": [
+              "A high-protein breakfast keeps me full until lunch.",
+              "The store has a whole aisle of high-protein snacks now."
+            ],
+            "historicalEvolution": "A compound adjective from 20th-century nutrition writing, now a common packaging claim in the US."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈproʊ ˌtin",
-          "fastIpa": "ˈproʊˌtin",
-          "notes": "重音在第一音节；tein 读 /tin/ 不是 /teɪn/，别读成『普柔테인』式的拖音。"
+          "slowIpa": "/ˈproʊ.ˌtin/",
+          "fastIpa": "/ˈproʊtin/",
+          "carefulSpeakerGuide": "Two syllables: PRO-teen, main stress on the first. The first syllable has the 'oh' diphthong; the second is a long 'ee'. Do not say three syllables ('pro-te-in').",
+          "fastSpeechFeatures": [
+            "The t is aspirated because the second syllable carries secondary stress: 'PRO-theen'.",
+            "In 'protein shake', the n links into sh."
+          ],
+          "intonationAndChunking": "Compound stress in 'PROtein shake' and 'PROtein bar'; in 'high-PROtein SNACKS', both PRO and SNACKS stand out.",
+          "keyDifference": "Two syllables only, 'PRO-teen', with the stress on the first."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 /oʊ/ 写成 oo 失真，本卡已重标。protein 由 amino acids（氨基酸）构成；代谢后氮废物以 urea（尿素）形式排出，正好串成一条代谢链。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for kinds)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "protein",
+              "explanation": "Usually uncountable: 'enough protein', 'grams of protein', 'high in protein'. Countable for types or for a menu item: 'plant proteins', 'choose a protein'. Used before nouns: 'protein bar', 'protein powder'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a plate with grilled salmon, boiled eggs, black beans, and a bowl of Greek yogurt on a white kitchen counter, a man reaching for a fork, close-medium shot, bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈproʊtin/"
       }
     },
     {
       "id": "16",
       "word": "low-fat",
       "chinese": "低脂",
-      "ipa": "ˈloʊ ˌfæt",
+      "ipa": "/ˌloʊˈfæt/",
       "image": "vocab/weight-loss/16.webp",
       "analysis": {
-        "sense": "Containing only a small amount of fat — a label and a choice for foods like milk, yogurt, and cheese when you're watching calories.",
-        "definition": "Describing food or a diet that is low in fat content; on US labels, a regulated claim for products meeting a set fat limit per serving.",
-        "examples": [
-          "She switched to low-fat milk in her coffee.",
-          "Low-fat yogurt with berries makes a good snack."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "fat-free",
-            "pos": "adjective",
-            "chinese": "脱脂的；无脂的"
-          },
-          {
-            "word": "low-calorie",
-            "pos": "adjective",
-            "chinese": "低热量的"
-          }
-        ],
-        "synonyms": [
-          "reduced-fat",
-          "lean"
-        ],
-        "antonyms": [
-          "full-fat",
-          "high-fat"
-        ],
-        "confusables": [
-          "low-carb"
-        ],
-        "history": "low 加 fat 的直白复合词，随 20 世纪后半叶美国『低脂饮食』风潮走红，超市货架被 low-fat 标签占领；后来的营养讨论提醒：低脂不等于低糖，读标签要看总热量。",
-        "mnemonic": "low（低）+ fat（脂肪）：脂肪含量低，就是 low-fat——货架上最好认的标签词之一。",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常购物与饮食口语高频；作定语修饰名词：low-fat cheese。连字符不可省。"
-        },
+        "translation": "低脂的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；low-fat 是美国 FDA 规范的标签声称之一，美式读音 low 读 /loʊ/。",
+          "explanation": "Yes — 'low-fat' is the normal American label and everyday word for foods with little fat; it is a regulated claim on US packaging.",
           "evidence": [
-            "美国超市标签声称 Low Fat",
-            "美式说法 low-fat dairy"
+            "US labels say 'low-fat milk', '1% low-fat', and 'low-fat yogurt'; the FDA sets a limit of 3 grams of fat per serving for the claim.",
+            "Americans also say 'skim' or 'nonfat' for milk with almost no fat.",
+            "The low-fat diet craze of the 1980s and 1990s is now often criticized because many products added sugar.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "low-fat",
+            "chinese": "低脂的",
+            "ipa": "/ˈloʊ ˈfæt/",
+            "originalMeaning": "Containing only a small amount of fat; used for foods, products, and diets.",
+            "synonyms": [
+              "reduced-fat",
+              "light",
+              "lean"
+            ],
+            "antonyms": [
+              "full-fat",
+              "high-fat",
+              "whole"
+            ],
+            "examples": [
+              "I switched to low-fat milk in my coffee, and honestly I can't tell the difference.",
+              "A lot of low-fat snacks make up for it with extra sugar."
+            ],
+            "historicalEvolution": "A compound adjective from 'low' and 'fat' that became common in the mid-20th century; low-fat products boomed in the US after dietary guidelines in the late 1970s urged Americans to cut fat."
+          },
+          {
+            "term": "full-fat",
+            "chinese": "全脂的",
+            "ipa": "/ˈfʊl ˈfæt/",
+            "originalMeaning": "Containing the normal amount of fat, with none removed; the opposite of low-fat.",
+            "synonyms": [
+              "whole",
+              "regular"
+            ],
+            "antonyms": [
+              "low-fat",
+              "nonfat",
+              "skim"
+            ],
+            "examples": [
+              "Full-fat yogurt keeps me fuller than the low-fat kind.",
+              "The recipe works best with full-fat cream cheese."
+            ],
+            "historicalEvolution": "Formed as a contrast to 'low-fat'; it became more common as attitudes toward dietary fat changed in the 2010s. Americans say 'whole milk' rather than 'full-fat milk'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈloʊ ˌfæt",
-          "fastIpa": "ˈloʊ ˌfæt",
-          "notes": "low 读 /loʊ/ 双元音，别按海报英式 /əʊ/ 读；fat 读 /fæt/（海报同样误标为 feet 一类）。"
+          "slowIpa": "/ˈloʊ | ˈfæt/",
+          "fastIpa": "/ˌloʊˈfæt/",
+          "carefulSpeakerGuide": "Two syllables: LOW-FAT, both stressed. Before a noun the first part often leads: 'LOW-fat MILK'. 'Low' has the 'oh' glide; 'fat' has the wide 'a' of 'cat'.",
+          "fastSpeechFeatures": [
+            "The final t is unreleased before a consonant: 'low-fa(t) milk'.",
+            "Before a noun, stress shifts toward 'low': 'LOW-fat YOgurt'."
+          ],
+          "intonationAndChunking": "Alone: low-FAT. Before a noun: LOW-fat MILK, with the noun carrying the final stress.",
+          "keyDifference": "Use æ in 'fat' and say the full 'oh' glide in 'low'."
         },
-        "usageNotes": "注意陷阱：low-fat 食品常加糖补偿口感，未必更减肥。与 fat-free（完全无脂）程度不同：low-fat 是『低』，fat-free 是『零』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'low-fat' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Compound adjective (non-gradable)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "low-fat",
+              "explanation": "Hyphenated before a noun: 'low-fat cheese', 'a low-fat diet'. After a verb, often still hyphenated in labels ('This yogurt is low-fat') or written 'low in fat'. Compare 'reduced-fat' (less fat than the original) and 'fat-free' or 'nonfat' (almost none)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shopper in a supermarket dairy aisle reaches into a refrigerated case and picks up a carton of milk, other cartons and yogurt cups lined up on the shelves, medium shot, bright cool store lighting, all labels blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌloʊˈfæt/"
       }
     },
     {
       "id": "17",
       "word": "low-carb",
       "chinese": "低碳水",
-      "ipa": "ˈloʊ ˌkɑrb",
+      "ipa": "/ˌloʊˈkɑrb/",
       "image": "vocab/weight-loss/17.webp",
       "analysis": {
-        "sense": "Eating or containing few carbohydrates — the diet style that cuts bread, rice, noodles and sugar to push the body toward burning fat.",
-        "definition": "Describing a food or eating plan that restricts carbohydrates, popularized by diets like Atkins and keto; the opposite approach to low-fat dieting.",
-        "examples": [
-          "He lost weight on a low-carb diet.",
-          "These low-carb wraps use lettuce instead of tortillas."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "carb",
-            "pos": "noun",
-            "chinese": "碳水（简称）"
-          },
-          {
-            "word": "keto",
-            "pos": "noun",
-            "chinese": "生酮饮食"
-          }
-        ],
-        "synonyms": [
-          "carb-restricted",
-          "ketogenic (stricter)"
-        ],
-        "antonyms": [
-          "high-carb",
-          "low-fat (rival approach)"
-        ],
-        "confusables": [
-          "low-calorie"
-        ],
-        "history": "carb 是 carbohydrate 的口语截短，20 世纪末随 Atkins 饮食法在美国走红，low-carb 成为与 low-fat 相对的饮食旗号；中文『低碳水』是 carb 按『碳水化合物』简称『碳水』再译的结果。",
-        "mnemonic": "low（低）+ carb（碳水简称）：把碳水压低，就是 low-carb——和 low-fat 是减肥界两大门派。",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常饮食口语高频；作定语用：a low-carb diet / low-carb options。"
-        },
+        "translation": "低碳水的",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "carb 这一截短与 low-carb 饮食风潮由美国 Atkins 饮食文化推广全球；美式读音 carb 带卷舌 /kɑrb/。",
+          "status": "shared",
+          "explanation": "Yes — 'low-carb' is the everyday American term for a diet or food with few carbohydrates; it is informal but used on packaging and in news.",
           "evidence": [
-            "美国饮食书与菜单里的 low-carb options",
-            "Atkins 以来美国超市的 low-carb 产品线"
+            "Americans say 'I'm doing low-carb', 'low-carb tortillas', and 'low-carb options'.",
+            "Diets like Atkins and keto made the term mainstream in the US; the early-2000s Atkins boom filled grocery stores with low-carb products.",
+            "Unlike 'low-fat', 'low-carb' has no official FDA definition.",
+            "The short 'carb' spread from American usage and is now used worldwide."
           ]
         },
+        "terms": [
+          {
+            "term": "low-carb",
+            "chinese": "低碳水的",
+            "ipa": "/ˈloʊ ˈkɑrb/",
+            "originalMeaning": "Containing or allowing few carbohydrates; describes foods and eating plans that limit bread, pasta, rice, potatoes, and sugar. Informal.",
+            "synonyms": [
+              "low-carbohydrate",
+              "keto-friendly",
+              "carb-free"
+            ],
+            "antonyms": [
+              "high-carb",
+              "carb-heavy"
+            ],
+            "examples": [
+              "She went low-carb for a month and swapped rice for cauliflower rice.",
+              "The restaurant now offers a low-carb lettuce wrap instead of a bun."
+            ],
+            "historicalEvolution": "Combines 'low' with 'carb', the clipping of 'carbohydrate'. It became common in the US in the 1970s with Dr. Atkins' diet and surged again around 2003 and later with keto."
+          },
+          {
+            "term": "go low-carb",
+            "chinese": "开始低碳饮食",
+            "ipa": "/ˈɡoʊ ˈloʊ ˈkɑrb/",
+            "originalMeaning": "To start following a diet that sharply limits carbohydrates.",
+            "synonyms": [
+              "cut carbs",
+              "go keto"
+            ],
+            "antonyms": [
+              "carb-load"
+            ],
+            "examples": [
+              "My uncle went low-carb after his doctor warned him about his blood sugar.",
+              "If you go low-carb, expect to feel tired for the first few days."
+            ],
+            "historicalEvolution": "Uses 'go' in its sense of changing to a state or style ('go vegan', 'go green'), common in American English."
+          },
+          {
+            "term": "keto",
+            "chinese": "生酮饮食",
+            "ipa": "/ˈkiˌtoʊ/",
+            "originalMeaning": "A very low-carbohydrate, high-fat diet meant to make the body burn fat for fuel; short for ketogenic. Informal.",
+            "synonyms": [
+              "ketogenic diet"
+            ],
+            "antonyms": [
+              "high-carb diet"
+            ],
+            "examples": [
+              "She's been doing keto since January and swears she has more energy.",
+              "These keto snacks are mostly cheese and nuts."
+            ],
+            "historicalEvolution": "Clipped from 'ketogenic', from 'ketone' plus '-genic'; the diet was used to treat epilepsy in the 1920s and became a mass weight-loss trend in the US in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈloʊ ˌkɑrb",
-          "fastIpa": "ˈloʊ ˌkɑrb",
-          "notes": "carb 读 /kɑrb/ 带卷舌；⚠️ 海报标音把 carb 误写成 ku:b 一类，已订正。"
+          "slowIpa": "/ˈloʊ | ˈkɑrb/",
+          "fastIpa": "/ˌloʊˈkɑrb/",
+          "carefulSpeakerGuide": "Two syllables: LOW-CARB, both stressed. 'Carb' has an open 'ah' plus a clear American r and a final b that is fully closed.",
+          "fastSpeechFeatures": [
+            "Before a noun the stress shifts forward: 'LOW-carb DIet'.",
+            "The final b is often unreleased before a consonant: 'low-car(b) bread'."
+          ],
+          "intonationAndChunking": "Alone: low-CARB. Before a noun: LOW-carb DIet. In 'I'm doing low-CARB↘', CARB carries the final fall.",
+          "keyDifference": "Pronounce the r in 'carb' and close the lips for the b instead of dropping it."
         },
-        "usageNotes": "⚠️ 海报标音 [ləʊ ku:b] 中 carb 部分明显失真。low-carb 与 low-fat 常被对比讨论；严格版 low-carb 的极端形态是 keto（生酮）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'low-carb' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Compound adjective (non-gradable); informally used as a noun",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "low-carb",
+              "explanation": "Hyphenated before a noun: 'a low-carb diet', 'low-carb pasta'. After a verb: 'This bread is low-carb'. Informally it works as a noun or adverb: 'I'm doing low-carb', 'eat low-carb'. Formal writing uses 'low-carbohydrate'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dinner plate with grilled steak, a fried egg, avocado slices, and roasted broccoli, with no bread or rice, on a rustic wooden table, overhead shot, warm natural evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌloʊˈkɑrb/"
       }
     },
     {
       "id": "18",
       "word": "diet",
       "chinese": "饮食",
-      "ipa": "ˈdaɪət",
+      "ipa": "/ˈdaɪət/",
       "image": "vocab/weight-loss/18.webp",
       "analysis": {
-        "sense": "What you habitually eat and drink; also, a planned way of eating to lose weight or manage health — and, as a verb, to follow such a plan.",
-        "definition": "As a noun, a person's usual food and drink, or a special eating plan for weight loss or health; as a verb, to eat according to such a plan. In this post it carries both the everyday and the weight-loss senses.",
-        "examples": [
-          "A balanced diet matters more than any single superfood.",
-          "She's on a diet and skipping dessert this month."
-        ],
-        "forms": [
-          "diets",
-          "dieted",
-          "dieting"
-        ],
-        "wordFamily": [
-          {
-            "word": "dietary",
-            "pos": "adjective",
-            "chinese": "饮食的"
-          },
-          {
-            "word": "dieter",
-            "pos": "noun",
-            "chinese": "节食者"
-          },
-          {
-            "word": "dietitian",
-            "pos": "noun",
-            "chinese": "注册营养师"
-          }
-        ],
-        "synonyms": [
-          "eating plan",
-          "nutrition",
-          "meal plan"
-        ],
-        "antonyms": [
-          "binge eating",
-          "overeating"
-        ],
-        "confusables": [
-          "dietitian vs nutritionist"
-        ],
-        "history": "源自希腊语 diaita（生活方式、日常 regimen），经拉丁语 diaeta 进入英语；本义是整套生活方式，近代才收窄到『吃什么』，再派生出『节食减肥』的专门义。",
-        "mnemonic": "diet 的老本义是『生活方式』：减肥成败靠的不是三天节食，而是长期的 diet（日常饮食）。",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；be on a diet 是『正在节食』，one's diet 则是中性的『日常饮食』，靠语境区分褒贬。"
-        },
+        "translation": "饮食；节食",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国饮食文化里 diet 一词无处不在，从 diet soda（无糖汽水）到各种命名饮食法。",
+          "explanation": "Yes — 'diet' is the standard American word both for what you normally eat and for a special eating plan to lose weight.",
           "evidence": [
-            "美国超市产品 Diet Coke / diet soda",
-            "美式说法 go on a diet"
+            "Americans say 'a healthy diet', 'go on a diet', 'I'm on a diet', and use 'diet' as a verb ('She's dieting').",
+            "'Diet soda' or 'diet Coke' means a sugar-free version with artificial sweetener.",
+            "Doctors and dietitians use the neutral sense: 'Your diet is low in fiber.'",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "diet",
+            "chinese": "饮食；节食",
+            "ipa": "/ˈdaɪət/",
+            "originalMeaning": "The food and drink a person usually eats; also a special eating plan followed to lose weight or for health reasons. As a verb, to follow such a plan.",
+            "synonyms": [
+              "eating habits",
+              "food intake",
+              "eating plan"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her diet is mostly vegetables, rice, and fish.",
+              "I've been on a diet since New Year's, and I'm already sick of salads."
+            ],
+            "historicalEvolution": "From Old French 'diete', from Latin 'diaeta', from Greek 'diaita' (way of life, regimen). It entered English around 1200 for a regular way of eating; the sense of restricting food to lose weight became dominant in the 20th century."
+          },
+          {
+            "term": "go on a diet",
+            "chinese": "开始节食",
+            "ipa": "/ˈɡoʊ ɑn ə ˈdaɪət/",
+            "originalMeaning": "To start eating less or differently in order to lose weight.",
+            "synonyms": [
+              "start a diet",
+              "start dieting",
+              "cut back"
+            ],
+            "antonyms": [
+              "go off a diet",
+              "pig out"
+            ],
+            "examples": [
+              "Every January half my office goes on a diet.",
+              "My doctor told me to go on a diet, but she didn't say which one."
+            ],
+            "historicalEvolution": "A standard 20th-century phrase; 'be on a diet' describes the state and 'go off a diet' the end."
+          },
+          {
+            "term": "balanced diet",
+            "chinese": "均衡饮食",
+            "ipa": "/ˈbælənst ˈdaɪət/",
+            "originalMeaning": "A way of eating that includes the right mix of nutrients and food groups for good health.",
+            "synonyms": [
+              "healthy diet",
+              "well-rounded diet"
+            ],
+            "antonyms": [
+              "junk-food diet",
+              "unhealthy diet"
+            ],
+            "examples": [
+              "You don't need supplements if you eat a balanced diet.",
+              "Kids need a balanced diet, not just chicken nuggets and fries."
+            ],
+            "historicalEvolution": "A nutrition phrase from the early 20th century, after scientists discovered vitamins and the idea of food groups took hold."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdaɪ ət",
-          "fastIpa": "ˈdaɪət",
-          "notes": "两音节，重音在第一音节；die 读 /daɪ/，别按海报伪标音读成带 r 的 darət。"
+          "slowIpa": "/ˈdaɪ.ət/",
+          "fastIpa": "/ˈdaɪət/",
+          "carefulSpeakerGuide": "Two syllables: DIE-ut, stress on the first. The first syllable is the word 'die'; the second is a quick weak 'ut'.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased: 'DIE-u(t)'.",
+            "Before a vowel it flaps: 'diet app' sounds like 'DIE-ud-app'."
+          ],
+          "intonationAndChunking": "In 'go on a DIet' the main stress falls on DI; 'on a' is weak: /ɑn ə/. In 'diet SOda', SOda carries the main stress.",
+          "keyDifference": "Keep two syllables, 'DIE-ut', and do not stress the second syllable."
         },
-        "usageNotes": "本帖 gloss『饮食』取日常义；减肥圈说 diet 多指节食计划（go on a diet）。注意 diet soda 里的 diet 指『低热量』。dietitian 是持证营养师，比 nutritionist 更正式。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'diet' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Countable noun; also a regular verb and a modifier",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "diet",
+              "explanation": "Plural 'diets'. Patterns: 'a healthy diet', 'on a diet', 'a diet high in sugar', 'a diet of rice and beans'. As a modifier: 'diet soda', 'diet pills'. Person: dieter. Adjective: dietary ('dietary fiber')."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "diet",
+              "explanation": "diets, dieted, dieting. Usually intransitive: 'She's been dieting for months.' Not 'to diet weight'; say 'to diet' or 'to lose weight'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man at a kitchen table pushes away a plate of donuts and pulls a bowl of salad toward himself with a determined expression, medium shot, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdaɪət/"
       }
     },
     {
       "id": "19",
       "word": "fiber",
       "chinese": "膳食纤维",
-      "ipa": "ˈfaɪbɚ",
+      "ipa": "/ˈfaɪbɚ/",
       "image": "vocab/weight-loss/19.webp",
       "analysis": {
-        "sense": "The parts of plant foods your body can't digest — they keep you full, feed your gut, and slow down sugar spikes; also, any thread-like material.",
-        "definition": "In nutrition, the indigestible carbohydrate in vegetables, fruit, beans and whole grains that aids digestion and satiety; more generally, a thin thread or thread-like structure.",
-        "examples": [
-          "Beans and oats are full of fiber.",
-          "Getting enough fiber helps you feel full on fewer calories."
-        ],
-        "forms": [
-          "fibers"
-        ],
-        "wordFamily": [
-          {
-            "word": "fibrous",
-            "pos": "adjective",
-            "chinese": "纤维状的"
-          },
-          {
-            "word": "high-fiber",
-            "pos": "adjective",
-            "chinese": "高纤维的"
-          }
-        ],
-        "synonyms": [
-          "dietary fiber",
-          "roughage (dated)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fibre (UK)"
-        ],
-        "history": "源自拉丁语 fibra（丝、纤维），本指动植物的丝状结构；营养学在 20 世纪发现植物中不可消化的这部分对肠道至关重要，dietary fiber 成为标签固定栏目。",
-        "mnemonic": "fiber 本是『丝线』：食物里那些像丝一样嚼不烂的筋络，就是膳食纤维。",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；营养语境固定搭配 dietary fiber / high in fiber。"
-        },
+        "translation": "膳食纤维",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写 fiber 是美式（英式 fibre）；海报用的正是美式拼写，美式读音词尾带卷舌 /bɚ/。",
+          "explanation": "Yes — 'fiber' is the American spelling and the everyday word for the indigestible part of plant foods; British English spells it 'fibre'.",
           "evidence": [
-            "美国食品标签栏目 Dietary Fiber",
-            "美式拼写 fiber 对比英式 fibre"
+            "US Nutrition Facts labels list 'Dietary Fiber'; UK labels say 'Fibre'.",
+            "Americans say 'high in fiber', 'get more fiber', and 'fiber supplement'.",
+            "The same spelling covers threads and cables in the US: 'fiber optics', 'fiber internet'.",
+            "Older Americans may still call dietary fiber 'roughage'."
           ]
         },
+        "terms": [
+          {
+            "term": "fiber",
+            "chinese": "膳食纤维",
+            "ipa": "/ˈfaɪbɚ/",
+            "originalMeaning": "The parts of plant foods the body cannot digest, found in vegetables, fruit, beans, and whole grains; it aids digestion and helps you feel full. More generally, a thin thread.",
+            "synonyms": [
+              "dietary fiber",
+              "roughage"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oatmeal with berries is an easy way to get more fiber at breakfast.",
+              "If you add fiber to your diet too fast, you'll feel bloated."
+            ],
+            "historicalEvolution": "From French 'fibre', from Latin 'fibra' (a fiber, filament). It entered English in the late 1300s for thread-like structures; Noah Webster's spelling reforms made 'fiber' standard in the US. The dietary sense became common from the 1970s."
+          },
+          {
+            "term": "high in fiber",
+            "chinese": "富含纤维",
+            "ipa": "/ˈhaɪ ɪn ˈfaɪbɚ/",
+            "originalMeaning": "Containing a lot of dietary fiber.",
+            "synonyms": [
+              "high-fiber",
+              "fiber-rich"
+            ],
+            "antonyms": [
+              "low in fiber"
+            ],
+            "examples": [
+              "Lentils are cheap, filling, and high in fiber.",
+              "Look for bread that's high in fiber and low in added sugar."
+            ],
+            "historicalEvolution": "A standard nutrition pattern ('high in' + nutrient); common on US packaging and in health writing."
+          },
+          {
+            "term": "fiber supplement",
+            "chinese": "纤维补充剂",
+            "ipa": "/ˈfaɪbɚ ˈsʌpləmənt/",
+            "originalMeaning": "A powder, pill, or gummy that adds fiber to your diet, often used to help with digestion.",
+            "synonyms": [
+              "fiber powder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My doctor suggested a fiber supplement until I eat more vegetables.",
+              "He stirs a fiber supplement into his water every morning."
+            ],
+            "historicalEvolution": "A late 20th-century compound; American brands such as Metamucil have sold fiber supplements since the 1930s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfaɪ bɚ",
-          "fastIpa": "ˈfaɪbɚ",
-          "notes": "重音在第一音节；词尾 -er 美式读卷舌 /ɚ/，别读成『伯』的平音。"
+          "slowIpa": "/ˈfaɪ.bɚ/",
+          "fastIpa": "/ˈfaɪbɚ/",
+          "carefulSpeakerGuide": "Two syllables: FIE-ber, stress on the first. The first syllable has the 'eye' diphthong; the second is a weak r-colored 'er'. The f is teeth on lip.",
+          "fastSpeechFeatures": [
+            "The ending is a single r-colored schwa /ɚ/, not 'bah'.",
+            "In 'fiber optics', the r links into the o."
+          ],
+          "intonationAndChunking": "In 'high in FIber' and 'DIEtary FIber', FI carries the main stress at the end of the phrase.",
+          "keyDifference": "End with a clear American r: 'FIE-ber', not 'FIE-bah'."
         },
-        "usageNotes": "拼写是美英分水岭：美国一律 fiber（fiber optics 光纤同理）。纤维属于碳水化合物但几乎不供能，是减肥期『吃饱不长胖』的关键营养素。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about weight loss showing the English word 'fiber' in bold black type, with its phonetic transcription and the Chinese translation beneath it."
+        "grammar": {
+          "structure": "Uncountable noun (dietary sense); countable for threads",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "fiber",
+              "explanation": "In nutrition it is uncountable: 'more fiber', 'grams of fiber', 'high in fiber'. Countable for threads: 'cotton fibers', 'muscle fibers'. Spelling: American 'fiber', British 'fibre'. Adjective: fibrous."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bowl of oatmeal topped with raspberries, chia seeds, and sliced pear beside a basket of whole-grain bread and a bowl of lentils on a kitchen counter, close-up, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfaɪbɚ/"
       }
     }
   ]

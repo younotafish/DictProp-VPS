@@ -12,1160 +12,1473 @@
       "id": "01",
       "word": "slander",
       "chinese": "诽谤",
-      "ipa": "ˈslændɚ",
+      "ipa": "/ˈslændɚ/",
       "image": "vocab/blaming-words/01.webp",
       "analysis": {
-        "sense": "口头诽谤；用不实之词中伤某人的名誉。",
-        "definition": "False spoken statements that damage someone's reputation; as a verb, to make such statements about someone. In law it is the spoken counterpart of libel.",
-        "forms": [
-          "slandered",
-          "slandering",
-          "slanders"
-        ],
-        "wordFamily": [
-          {
-            "word": "slanderous",
-            "pos": "adjective",
-            "chinese": "诽谤性的"
-          },
-          {
-            "word": "libel",
-            "pos": "noun",
-            "chinese": "文字诽谤"
-          }
-        ],
-        "synonyms": [
-          "defame",
-          "malign",
-          "smear"
-        ],
-        "antonyms": [
-          "praise",
-          "honor",
-          "defend"
-        ],
-        "confusables": [
-          "libel",
-          "defame"
-        ],
-        "examples": [
-          "He sued the magazine guest who slandered him on the podcast.",
-          "Spreading slander about a coworker can get you fired."
-        ],
-        "history": "源自古法语 esclandre（丑闻、诽谤），再上溯拉丁语 scandalum（绊脚石、丑闻），与 scandal 同根；13 世纪进入英语后词义固定在『用言语造谣中伤』上，法律上专指口头诽谤，与书面诽谤 libel 分工明确。",
-        "mnemonic": "slander 和 scandal 是亲戚：造谣中伤一旦传开就成了丑闻——记住『口头造谣→变成丑闻』这条线，slander 是动口的那个。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Slander' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻、法律和日常语境都通用；涉及名誉纠纷时是正式法律词，日常吵架里用会显得很严重。"
-        },
+        "translation": "诽谤；中伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报给的 IPA 是英式读法（长音 a、不发 r），本卡按美式读法 ˈslændɚ 收录（短 æ 加儿化尾音）。",
+          "explanation": "Yes — 'slander' is standard American English, both as a legal term for spoken defamation and, loosely, for any false, damaging claim.",
           "evidence": [
-            "美国诽谤诉讼中 slander 与 libel 的区分是媒体法常识",
-            "美式发音中词尾 -der 读儿化的 /dɚ/"
+            "US law distinguishes slander (spoken) from libel (written or published); together they are 'defamation'.",
+            "In everyday and political talk Americans use it loosely: 'That's slander!' about any unfair accusation.",
+            "Online, 'slander' is often used jokingly for mild criticism: 'Pineapple pizza slander will not be tolerated.'"
           ]
         },
+        "terms": [
+          {
+            "term": "slander",
+            "chinese": "诽谤；中伤",
+            "ipa": "/ˈslændɚ/",
+            "originalMeaning": "A false spoken statement that damages someone's reputation; as a verb, to make such statements about someone. In law, the spoken counterpart of libel.",
+            "synonyms": [
+              "defamation",
+              "smear",
+              "calumny",
+              "slur"
+            ],
+            "antonyms": [
+              "praise",
+              "vindication",
+              "endorsement"
+            ],
+            "examples": [
+              "She sued her former business partner for slander after he called her a thief at a conference.",
+              "He accused his opponent of slandering him in a campaign ad."
+            ],
+            "historicalEvolution": "From Anglo-Norman esclaundre, from Late Latin scandalum 'cause of offense', the same source as 'scandal'. It entered English around 1300, and the legal sense of spoken defamation became fixed in English common law."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslæn dɚ",
-          "fastIpa": "ˈslændɚ",
-          "notes": "重音在第一音节；a 读短音 /æ/，不要按英式读成长音 /ɑː/；词尾带 r 音。"
+          "slowIpa": "/ˈslæn.dɚ/",
+          "fastIpa": "/ˈslændɚ/",
+          "carefulSpeakerGuide": "SLAN-der, stress on the first syllable. Begin with a tight 'sl' cluster, no vowel between s and l. Use the wide /æ/ of 'cat', and end in an American r-colored schwa.",
+          "fastSpeechFeatures": [
+            "Before n, /æ/ is often raised and slightly nasal: close to 'SLEAN-der'.",
+            "The ending is a single r-colored vowel /ɚ/, with no separate r."
+          ],
+          "intonationAndChunking": "In 'That's SLANder!', the word takes the focus; as a verb, 'He SLANdered her', stress stays on SLAN.",
+          "keyDifference": "End with the American /ɚ/; 'slan-dah' sounds British, and 'si-lan-der' adds an extra vowel."
         },
-        "usageNotes": "slander 专指『口头』诽谤，写出来的文字诽谤是 libel——美国媒体法里这条界线很硬。海报 IPA 为英式读法，本卡已按美式重标。"
+        "grammar": {
+          "structure": "Noun (uncountable or countable) and regular transitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "slander",
+              "explanation": "Usually uncountable (sue for slander, an act of slander), but countable for a specific statement (a slander against her family). Adjective: slanderous. Agent noun: slanderer."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "slander",
+              "explanation": "Regular: slandered, slandering. Takes a direct object: slander someone, slander someone's name. Do not say 'slander about someone'; use the noun: 'spread slander about someone'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a crowded business networking event, a man in a suit leans toward two listeners and whispers behind his hand while glancing at a woman across the room, who notices and stiffens, warm event lighting, medium-wide shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈslændɚ/"
       }
     },
     {
       "id": "02",
       "word": "blame",
       "chinese": "指责",
-      "ipa": "bleɪm",
+      "ipa": "/bleɪm/",
       "image": "vocab/blaming-words/02.webp",
       "analysis": {
-        "sense": "责怪、归咎；把过错推到某人头上。",
-        "definition": "To say or think that someone is responsible for something bad that happened; also the responsibility itself, as a noun.",
-        "forms": [
-          "blamed",
-          "blaming",
-          "blames"
-        ],
-        "wordFamily": [
-          {
-            "word": "blameless",
-            "pos": "adjective",
-            "chinese": "无可指责的"
-          },
-          {
-            "word": "blameworthy",
-            "pos": "adjective",
-            "chinese": "该受指责的"
-          }
-        ],
-        "synonyms": [
-          "fault",
-          "accuse",
-          "criticize"
-        ],
-        "antonyms": [
-          "praise",
-          "credit",
-          "absolve"
-        ],
-        "confusables": [
-          "fault",
-          "shame"
-        ],
-        "examples": [
-          "Don't blame the intern for the server crash.",
-          "She took the blame for the team's mistake."
-        ],
-        "history": "源自古法语 blasmer（责备），再上溯拉丁语 blasphemare（亵渎、辱骂），与 blaspheme（亵渎神明）同根；最初带宗教色彩的『辱骂』，后来世俗化成日常的『责怪、归咎』，是这组词里最口语、最基础的一个。",
-        "mnemonic": "blame 里藏着 blaspheme（亵渎）的老根：古时候责骂人重到像亵渎——现在弱化了，但 blame 仍然是『把错扣在谁头上』的核心词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Blame' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语里最常用的『怪罪』词，家庭、职场、新闻里都高频出现，没有语域风险。"
-        },
+        "translation": "责怪；归咎于",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共同的默认责怪词；海报 IPA 与美式读法一致。",
+          "explanation": "Yes — 'blame' is the core everyday American word for holding someone responsible for something bad.",
           "evidence": [
-            "美国日常对话高频句 Don't blame me",
-            "职场与新闻中 take the blame 是固定搭配"
+            "Extremely common in speech: 'Don't blame me', 'I don't blame you', 'Who's to blame?'",
+            "'I don't blame you' is a very common idiom meaning 'your reaction is understandable'.",
+            "Used identically in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "blame",
+            "chinese": "责怪；归咎于",
+            "ipa": "/bleɪm/",
+            "originalMeaning": "To say or think that someone or something is responsible for a bad event or mistake; as a noun, responsibility for something bad.",
+            "synonyms": [
+              "hold responsible",
+              "fault",
+              "accuse",
+              "point the finger at"
+            ],
+            "antonyms": [
+              "absolve",
+              "exonerate",
+              "credit"
+            ],
+            "examples": [
+              "Don't blame the waiter; the kitchen got the order wrong.",
+              "If you quit after a week like that, I wouldn't blame you."
+            ],
+            "historicalEvolution": "From Old French blasmer, from Late Latin blasphemare 'to revile', the same source as 'blaspheme'. It entered English around 1200 and narrowed from 'revile' to 'find fault, hold responsible'."
+          },
+          {
+            "term": "take the blame",
+            "chinese": "承担责任；背锅",
+            "ipa": "/ˈteɪk ðə ˈbleɪm/",
+            "originalMeaning": "To accept responsibility for something bad, whether or not you actually caused it.",
+            "synonyms": [
+              "take responsibility",
+              "own it",
+              "take the fall",
+              "shoulder the blame"
+            ],
+            "antonyms": [
+              "shift the blame",
+              "pass the buck"
+            ],
+            "examples": [
+              "The manager took the blame for the outage, even though an intern caused it.",
+              "My brother broke the vase, but I took the blame so he wouldn't get grounded."
+            ],
+            "historicalEvolution": "A long-standing phrase with 'blame' as a noun, recorded from the 1500s; the parallel 'take the fall' is later American slang."
+          },
+          {
+            "term": "be to blame",
+            "chinese": "该负责；是罪魁祸首",
+            "ipa": "/bi tə ˈbleɪm/",
+            "originalMeaning": "To be responsible for something bad or the cause of a problem.",
+            "synonyms": [
+              "be at fault",
+              "be responsible",
+              "be the culprit"
+            ],
+            "antonyms": [
+              "be blameless",
+              "be innocent"
+            ],
+            "examples": [
+              "Investigators say a faulty sensor was to blame for the crash.",
+              "Nobody is to blame here; it was just bad luck."
+            ],
+            "historicalEvolution": "An old passive-like infinitive construction ('to be blamed' shortened to 'to blame'), standard since Middle English."
+          },
+          {
+            "term": "blame something on someone",
+            "chinese": "把某事归咎于某人",
+            "ipa": "/ˈbleɪm ˈsʌmθɪŋ ɑn ˈsʌmˌwʌn/",
+            "originalMeaning": "To say that a particular person or thing caused a bad situation; the problem is the object, the cause follows 'on'.",
+            "synonyms": [
+              "pin something on someone",
+              "attribute to",
+              "lay at someone's door"
+            ],
+            "antonyms": [
+              "take credit for"
+            ],
+            "examples": [
+              "He blamed the late delivery on the snowstorm.",
+              "Don't blame your bad mood on me."
+            ],
+            "historicalEvolution": "The 'blame X on Y' pattern developed in the 1800s, especially in American English, beside the older 'blame Y for X'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bleɪm",
-          "fastIpa": "bleɪm",
-          "notes": "只有一个音节；bl- 连读要干脆，别在 b 和 l 之间加元音。"
+          "slowIpa": "/bleɪm/",
+          "fastIpa": "/bleɪm/",
+          "carefulSpeakerGuide": "BLAYM, one syllable. Start with a tight 'bl', no vowel between b and l. The vowel is the diphthong 'ay'. Close the lips fully for the final m.",
+          "fastSpeechFeatures": [
+            "In 'blame it on me', the m links into the next vowel: 'BLAY-mi-dahn-me', with 'it' flapped."
+          ],
+          "intonationAndChunking": "In 'Don't BLAME ME', both can be stressed; in 'Who's to BLAME?', the main stress falls on BLAME.",
+          "keyDifference": "Keep the final /m/ closed and clear; do not drop it or add a vowel after it ('blay-mu')."
         },
-        "usageNotes": "核心搭配：blame somebody for something、blame something on somebody、take the blame（背锅）。注意 blame 是『认定谁有错』，不一定开口骂——心里怪罪也是 blame。"
+        "grammar": {
+          "structure": "Regular transitive verb and uncountable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "blame",
+              "explanation": "Regular: blamed, blaming. Two patterns: 'blame someone for something' (They blamed him for the delay) and 'blame something on someone' (They blamed the delay on him). Do not say 'blame someone of'."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "blame",
+              "explanation": "Uncountable: 'the blame', 'take/share/shift the blame', 'put the blame on'. Adjectives: blameless, blameworthy."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two young siblings standing beside a broken vase on a living-room floor, each pointing at the other while a parent stands in the doorway with hands on hips, soft afternoon window light, medium-wide shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/bleɪm/"
       }
     },
     {
       "id": "03",
       "word": "accuse",
       "chinese": "指控",
-      "ipa": "əˈkjuz",
+      "ipa": "/əˈkjuz/",
       "image": "vocab/blaming-words/03.webp",
       "analysis": {
-        "sense": "指控、控告；指责某人做了错事或犯了法。",
-        "definition": "To say that someone has done something wrong or illegal, often formally; the accusation may be spoken, written, or made in court.",
-        "forms": [
-          "accused",
-          "accusing",
-          "accuses"
-        ],
-        "wordFamily": [
-          {
-            "word": "accusation",
-            "pos": "noun",
-            "chinese": "指控、控告"
-          },
-          {
-            "word": "accuser",
-            "pos": "noun",
-            "chinese": "指控者"
-          },
-          {
-            "word": "the accused",
-            "pos": "noun",
-            "chinese": "被告"
-          }
-        ],
-        "synonyms": [
-          "charge",
-          "blame",
-          "allege"
-        ],
-        "antonyms": [
-          "defend",
-          "absolve",
-          "exonerate"
-        ],
-        "confusables": [
-          "excuse",
-          "accustom"
-        ],
-        "examples": [
-          "The police accused him of stealing the car.",
-          "She accused her brother of lying to their parents."
-        ],
-        "history": "源自拉丁语 accusare（传唤到庭、指控），由 ad-（向）加 causa（案件、缘由）构成，字面是『把人叫到案子跟前』；从罗马法庭一路走进现代英语，指控的正式感一直保留着。",
-        "mnemonic": "accuse 里藏着 cause（案件）：把一个人『叫到案子面前』当面指控——记住法庭画面，就记住 accuse 比 blame 更正式。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Accuse' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和正式语境都可用；涉及违法时语气严肃，日常小事用 accuse 会显得指控意味偏重。"
-        },
+        "translation": "指控；控告；指责",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报把词头元音误写成 e，本卡按标准美式读法 əˈkjuz 订正（词头是弱读的 /ə/）。",
+          "explanation": "Yes — 'accuse' is standard in American English for saying someone did something wrong, in both everyday and legal language.",
           "evidence": [
-            "美国新闻中 accused of 是报道案件的高频结构",
-            "法庭剧与警方通报中的标准用词"
+            "Everyday use: 'Are you accusing me of lying?'",
+            "News and law: 'He is accused of fraud'; 'the accused' for a defendant.",
+            "Used identically in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "accuse",
+            "chinese": "指控；指责",
+            "ipa": "/əˈkjuz/",
+            "originalMeaning": "To say that someone has done something wrong, dishonest or illegal, either informally or as a formal charge.",
+            "synonyms": [
+              "charge",
+              "allege",
+              "blame",
+              "point the finger at"
+            ],
+            "antonyms": [
+              "defend",
+              "exonerate",
+              "clear"
+            ],
+            "examples": [
+              "My roommate accused me of eating her leftovers, but it was the dog.",
+              "The company was accused of misleading customers about its fees."
+            ],
+            "historicalEvolution": "From Old French acuser, from Latin accusare 'to call to account', from ad- 'toward' plus causa 'lawsuit, cause'. It entered English around 1300."
+          },
+          {
+            "term": "stand accused of",
+            "chinese": "被控犯有",
+            "ipa": "/ˈstænd əˈkjuzd əv/",
+            "originalMeaning": "To be formally or publicly accused of a particular wrongdoing; slightly formal and common in news writing.",
+            "synonyms": [
+              "be charged with",
+              "face allegations of"
+            ],
+            "antonyms": [
+              "be cleared of",
+              "be acquitted of"
+            ],
+            "examples": [
+              "The former mayor stands accused of taking bribes from developers.",
+              "The brand stands accused of copying a small designer's work."
+            ],
+            "historicalEvolution": "Uses 'stand' in its old sense of 'be in a particular state', as in 'stand trial' and 'stand corrected'; long established in legal English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈkjuz",
-          "fastIpa": "əˈkjuz",
-          "notes": "重音在第二音节；词头 a 弱读成 /ə/，不要读成字母音；词尾 se 读 /z/ 不是 /s/。"
+          "slowIpa": "/ə.ˈkjuz/",
+          "fastIpa": "/əˈkjuz/",
+          "carefulSpeakerGuide": "uh-KYOOZ, stress on the second syllable. The first syllable is a weak schwa. The ending is a voiced z, not s; compare the noun 'excuse' /s/ versus the verb.",
+          "fastSpeechFeatures": [
+            "In 'accused of', the d links into 'of', which reduces: 'uh-KYOOZ-duv'."
+          ],
+          "intonationAndChunking": "In 'Are you acCUSing ME?', stress CUS and the object; in 'He was accused of FRAUD', the charge carries the main stress.",
+          "keyDifference": "End with voiced /z/, and keep the 'y' glide: 'kyooz', not 'kooz' or 'kyoos'."
         },
-        "usageNotes": "固定结构 accuse somebody of something；名词是 accusation，法律语境里 the accused 直接指『被告』。accuse 比 blame 多一层『言之凿凿、拿出说法』的正式感。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "accuse",
+              "explanation": "Regular: accused, accusing. Pattern: 'accuse someone of something / of doing something' (accused him of lying). Not 'accuse someone for'. Passive is common: 'be accused of'. Nouns: accusation, the accused (a defendant); adjective: accusatory."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a shared apartment kitchen, a young woman holds an empty takeout container and points at her roommate, who raises both hands defensively, bright morning light, medium shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/əˈkjuz/"
       }
     },
     {
       "id": "04",
       "word": "condemn",
       "chinese": "谴责",
-      "ipa": "kənˈdɛm",
+      "ipa": "/kənˈdɛm/",
       "image": "vocab/blaming-words/04.webp",
       "analysis": {
-        "sense": "谴责、强烈斥责；官方或公开地表达严厉反对。",
-        "definition": "To express very strong disapproval of something, especially publicly or officially; also, in law, to sentence someone or declare property unfit.",
-        "forms": [
-          "condemned",
-          "condemning",
-          "condemns"
-        ],
-        "wordFamily": [
-          {
-            "word": "condemnation",
-            "pos": "noun",
-            "chinese": "谴责"
-          },
-          {
-            "word": "condemned",
-            "pos": "adjective",
-            "chinese": "被谴责的；被判刑的"
-          }
-        ],
-        "synonyms": [
-          "denounce",
-          "censure",
-          "deplore"
-        ],
-        "antonyms": [
-          "praise",
-          "approve",
-          "endorse"
-        ],
-        "confusables": [
-          "condone",
-          "commend"
-        ],
-        "examples": [
-          "World leaders condemned the attack in a joint statement.",
-          "The mayor condemned the violence and called for calm."
-        ],
-        "history": "源自拉丁语 condemnare（宣判有罪），由 con- 加 damnare（判罚）构成，与 damn 同根；本义是法庭上的『定罪宣判』，引申为道德与舆论层面的强烈谴责，所以 condemn 天生带官方、分量重的语气。",
-        "mnemonic": "condemn 和 damn 同根：像法官宣判一样『定罪』——政府声明里用的谴责，就是这个分量。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Condemn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "政府声明、新闻报道和社论里的标准谴责词，语气庄重严厉；日常小事用它会过重。"
-        },
+        "translation": "谴责；强烈反对",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国官方声明与新闻报道谴责表态的标准词；海报 IPA 的词尾元音 e 已按标准美式读法订正为 /ɛ/。",
+          "explanation": "Yes — 'condemn' is standard American English for strong, usually public disapproval, and also for official decisions in law and building safety.",
           "evidence": [
-            "美国国务院与白宫声明中 condemned 是高频表态词",
-            "美国新闻标题中 condemn 是谴责义的默认动词"
+            "Constant in news: 'The White House condemned the attack.'",
+            "Americans also say a building is 'condemned' when officials declare it unsafe to live in.",
+            "Used the same way in British English, except the building sense is more typical of the US."
           ]
         },
+        "terms": [
+          {
+            "term": "condemn",
+            "chinese": "谴责；强烈反对",
+            "ipa": "/kənˈdɛm/",
+            "originalMeaning": "To express very strong disapproval of someone or something, especially publicly or officially. Other senses: to sentence someone to a punishment, or to declare a building unfit for use.",
+            "synonyms": [
+              "denounce",
+              "censure",
+              "decry",
+              "deplore"
+            ],
+            "antonyms": [
+              "praise",
+              "endorse",
+              "condone",
+              "applaud"
+            ],
+            "examples": [
+              "Leaders from both parties condemned the vandalism at the state capitol.",
+              "The city condemned the old apartment building after inspectors found major structural damage."
+            ],
+            "historicalEvolution": "From Old French condemner, from Latin condemnare, from con- (intensive) plus damnare 'to damage, condemn', the root of 'damn'. In English since around 1300, first in the legal sense of sentencing."
+          },
+          {
+            "term": "condemn in the strongest terms",
+            "chinese": "以最强烈的措辞谴责",
+            "ipa": "/kənˈdɛm ɪn ðə ˈstrɔŋɡəst ˈtɝmz/",
+            "originalMeaning": "A fixed formula in official statements meaning to disapprove as strongly as possible.",
+            "synonyms": [
+              "strongly condemn",
+              "denounce unequivocally"
+            ],
+            "antonyms": [
+              "welcome",
+              "applaud"
+            ],
+            "examples": [
+              "The university condemned the racist flyers in the strongest terms.",
+              "Our association condemns this attack on journalists in the strongest possible terms."
+            ],
+            "historicalEvolution": "Diplomatic and press-release language that became a stock phrase in the 1900s; 'in the strongest possible terms' is a common variant."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈdɛm",
-          "fastIpa": "kənˈdɛm",
-          "notes": "重音在第二音节；词尾 mn 只读 /m/，n 不发音，别读成『康戴姆恩』。"
+          "slowIpa": "/kən.ˈdɛm/",
+          "fastIpa": "/kənˈdɛm/",
+          "carefulSpeakerGuide": "kun-DEM, stress on the second syllable. The n in 'condemn' is silent at the end: say only m. But the n comes back in 'condemnation'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /kən/."
+          ],
+          "intonationAndChunking": "In 'We conDEMN this ATtack', stress DEM and the noun.",
+          "keyDifference": "Do not pronounce the final n: 'kun-DEM', not 'kun-DEM-n'."
         },
-        "usageNotes": "condemn 多用于公开、官方场合谴责行为或事件；它还有『判刑、宣布（建筑）危房』的法律义。别和 condone（纵容、宽恕）混，两词意思正相反。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "condemn",
+              "explanation": "Regular: condemned, condemning. Patterns: 'condemn something', 'condemn someone for something', 'be condemned to + noun/verb' (condemned to death; condemned to repeat it). Noun: condemnation, pronounced with the n. Adjective: condemned."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a stern government spokesperson at a podium with flags behind her, speaking firmly into microphones before a room of reporters, bright press-room lighting, medium shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/kənˈdɛm/"
       }
     },
     {
       "id": "05",
       "word": "criticize",
       "chinese": "批评",
-      "ipa": "ˈkrɪtɪˌsaɪz",
+      "ipa": "/ˈkrɪɾəˌsaɪz/",
       "image": "vocab/blaming-words/05.webp",
       "analysis": {
-        "sense": "批评、指责；指出缺点或表达不满。",
-        "definition": "To express disapproval of someone or something by pointing out their faults; it can be harsh or, in phrases like criticize constructively, meant to help.",
-        "forms": [
-          "criticized",
-          "criticizing",
-          "criticizes"
-        ],
-        "wordFamily": [
-          {
-            "word": "criticism",
-            "pos": "noun",
-            "chinese": "批评、评论"
-          },
-          {
-            "word": "critic",
-            "pos": "noun",
-            "chinese": "批评者；评论家"
-          },
-          {
-            "word": "critical",
-            "pos": "adjective",
-            "chinese": "批评的；关键的"
-          }
-        ],
-        "synonyms": [
-          "fault",
-          "condemn",
-          "rebuke"
-        ],
-        "antonyms": [
-          "praise",
-          "compliment",
-          "applaud"
-        ],
-        "confusables": [
-          "critical",
-          "critique"
-        ],
-        "examples": [
-          "The report criticized the city for ignoring the problem.",
-          "My boss criticized my first draft, but her comments helped."
-        ],
-        "history": "源自希腊语 kritikos（能判断的），来自 krinein（分辨、裁决）；critic 本义是『评判者』，criticize 就是行使评判——指出好坏，所以它既能是恶意指责，也能是建设性批评，全看语境与方式。",
-        "mnemonic": "criticize 的根是『评判』：像评论家一样逐条挑毛病——挑得有理是批评，挑得刻薄就是指责。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Criticize' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，是『批评』义最中性的词；职场里要注意 constructive criticism（建设性批评）的说法来软化语气。"
-        },
+        "translation": "批评；指责",
         "americanEnglish": {
           "status": "american",
-          "explanation": "词本身美英通用，但拼写是美式：美国拼 criticize（-ize），英国多拼 criticise；本卡用美式拼写。海报用的正是 -ize 拼法。",
+          "explanation": "Yes — 'criticize', spelled with -ize, is the standard American form; British English uses 'criticise' as well.",
           "evidence": [
-            "美国出版物与职场文件一律拼 criticize",
-            "美式拼写 -ize 是牛津与美国主流词典的共同标准"
+            "American spelling is always 'criticize'; 'criticise' looks British to US readers.",
+            "Everyday and news use alike: 'She was criticized for her comments.'",
+            "In casual speech Americans also say 'knock', 'trash' or 'rip into' for harsh criticism."
           ]
         },
+        "terms": [
+          {
+            "term": "criticize",
+            "chinese": "批评；指责",
+            "ipa": "/ˈkrɪtəˌsaɪz/",
+            "originalMeaning": "To express disapproval of someone or something by pointing out faults or mistakes. In a second sense, to analyze and judge the merits of a work, as a critic does.",
+            "synonyms": [
+              "find fault with",
+              "censure",
+              "knock",
+              "fault",
+              "disparage"
+            ],
+            "antonyms": [
+              "praise",
+              "commend",
+              "compliment"
+            ],
+            "examples": [
+              "The governor was criticized for taking a vacation during the storm.",
+              "Try not to criticize your kids in front of their friends."
+            ],
+            "historicalEvolution": "Formed in English in the 1600s from 'critic' plus -ize; 'critic' comes via Latin criticus from Greek kritikos 'able to judge', from krinein 'to separate, decide'."
+          },
+          {
+            "term": "constructive criticism",
+            "chinese": "建设性批评",
+            "ipa": "/kənˈstrʌktɪv ˈkrɪtəˌsɪzəm/",
+            "originalMeaning": "Criticism meant to help someone improve, given with specific, practical suggestions rather than just disapproval.",
+            "synonyms": [
+              "helpful feedback",
+              "useful critique"
+            ],
+            "antonyms": [
+              "destructive criticism",
+              "harsh criticism"
+            ],
+            "examples": [
+              "Our manager is great at giving constructive criticism without making anyone feel attacked.",
+              "I'm open to constructive criticism, so tell me what didn't work."
+            ],
+            "historicalEvolution": "A twentieth-century collocation, common in workplaces and education, contrasting helpful critique with merely negative comments."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkrɪ tɪ ˌsaɪz",
-          "fastIpa": "ˈkrɪtɪˌsaɪz",
-          "notes": "重音在第一音节；-cize 读 /saɪz/；三音节中间的 ti 轻读，别逐字硬读。"
+          "slowIpa": "/ˈkrɪ.tə.ˌsaɪz/",
+          "fastIpa": "/ˈkrɪɾəˌsaɪz/",
+          "carefulSpeakerGuide": "KRIT-uh-size, main stress on the first syllable, secondary on 'size'. The first vowel is short i as in 'sit'. End with a voiced z.",
+          "fastSpeechFeatures": [
+            "The t between vowels becomes a flap: 'KRID-uh-size'."
+          ],
+          "intonationAndChunking": "In 'She was CRITicized for her COMments', stress CRIT and the reason word.",
+          "keyDifference": "Put the main stress on KRIT, not on 'size'; keep the middle syllable a quick schwa."
         },
-        "usageNotes": "在美国请写 criticize（-ize）。criticize somebody/something for something 是常用结构；接受批评的地道说法是 take criticism well。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "criticize",
+              "explanation": "Regular: criticized, criticizing. Pattern: 'criticize someone/something (for something / for doing something)'. Passive is common: 'be criticized for'. Nouns: criticism (the act), critic (the person), critique (a detailed evaluation)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a senior designer at a table pointing to flaws on a printed poster layout while a junior colleague listens and takes notes, natural office daylight, medium shot; no text, letters, logos or captions visible on the poster or anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈkrɪɾəˌsaɪz/"
       }
     },
     {
       "id": "06",
       "word": "reproach",
       "chinese": "责备",
-      "ipa": "rɪˈproʊtʃ",
+      "ipa": "/rəˈproʊtʃ/",
       "image": "vocab/blaming-words/06.webp",
       "analysis": {
-        "sense": "责备、埋怨；因失望而温和或严肃地指责。",
-        "definition": "To criticize someone, often gently or with disappointment, for something they have done wrong; also used as a noun for the blame itself.",
-        "forms": [
-          "reproached",
-          "reproaching",
-          "reproaches"
-        ],
-        "wordFamily": [
-          {
-            "word": "reproachful",
-            "pos": "adjective",
-            "chinese": "责备的"
-          },
-          {
-            "word": "irreproachable",
-            "pos": "adjective",
-            "chinese": "无可指责的"
-          }
-        ],
-        "synonyms": [
-          "rebuke",
-          "blame",
-          "upbraid"
-        ],
-        "antonyms": [
-          "praise",
-          "approve",
-          "forgive"
-        ],
-        "confusables": [
-          "reproachful",
-          "approach"
-        ],
-        "examples": [
-          "She reproached him for forgetting their anniversary.",
-          "His mother gave him a look of reproach."
-        ],
-        "history": "源自古法语 reprochier（责备），再上溯拉丁语 re- 加 prope（靠近）一说，字面近于『把过错摆到人面前』；词义始终带着『失望多于愤怒』的色彩，是责备家族里语气较克制、较书面的一员。",
-        "mnemonic": "reproach 的画面是把错事『摆到对方面前』，眼神里全是失望——它骂人不靠嗓门，靠失望。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Reproach' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气克制、偏书面，常出现在叙述与较正式的表达里；日常口语里美国人更常用 call out 或 give someone a hard time。"
-        },
+        "translation": "责备；埋怨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 严重讹误（词头误作 n、元音误作 eo），本卡按标准美式读法 rɪˈproʊtʃ 全部重标。",
+          "explanation": "Yes — 'reproach' is understood in American English but is formal and literary as a verb; the idioms 'above reproach' and 'beyond reproach' are common.",
           "evidence": [
-            "美国文学与新闻叙述中 reproach 是常见的责备词",
-            "习语 beyond reproach（无可指摘）在美国正式文书中常见"
+            "In speech Americans say 'scold', 'blame' or 'criticize' rather than 'reproach'.",
+            "'Above reproach' is frequent in politics and business: 'His conduct must be above reproach.'",
+            "The noun is common in writing: 'a look of reproach'."
           ]
         },
+        "terms": [
+          {
+            "term": "reproach",
+            "chinese": "责备；埋怨",
+            "ipa": "/rɪˈproʊtʃ/",
+            "originalMeaning": "To express disapproval of or disappointment in someone's actions, often in a restrained or sorrowful way; as a noun, such disapproval. Formal.",
+            "synonyms": [
+              "rebuke",
+              "reprove",
+              "chide",
+              "admonish"
+            ],
+            "antonyms": [
+              "praise",
+              "commend"
+            ],
+            "examples": [
+              "She gave her son a look of quiet reproach when he checked his phone at the funeral.",
+              "He reproached himself for not calling his father sooner."
+            ],
+            "historicalEvolution": "From Old French reprochier, probably from a Vulgar Latin repropiare 'to bring back near', that is, to bring a fault close to someone. In English since the 1300s."
+          },
+          {
+            "term": "above reproach",
+            "chinese": "无可指责；无可挑剔",
+            "ipa": "/əˈbʌv rɪˈproʊtʃ/",
+            "originalMeaning": "So good or honest that no one could find fault; often used of conduct, motives or reputation. 'Beyond reproach' means the same.",
+            "synonyms": [
+              "beyond reproach",
+              "irreproachable",
+              "impeccable",
+              "squeaky clean"
+            ],
+            "antonyms": [
+              "questionable",
+              "suspect"
+            ],
+            "examples": [
+              "Anyone handling the donations has to be above reproach.",
+              "Her work ethic is above reproach; she's the first in and the last out."
+            ],
+            "historicalEvolution": "Formed on the noun 'reproach', with 'beyond reproach' recorded from the 1600s and 'above reproach' following in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈproʊtʃ",
-          "fastIpa": "rɪˈproʊtʃ",
-          "notes": "重音在第二音节；词头读 /rɪ/ 不是 /n/；-proach 读 /proʊtʃ/，与 approach 的后半相同。"
+          "slowIpa": "/rɪ.ˈproʊtʃ/",
+          "fastIpa": "/rəˈproʊtʃ/",
+          "carefulSpeakerGuide": "rih-PROHCH, stress on the second syllable. The first syllable is short and weak. The vowel is the 'oh' diphthong; end with a clear 'ch'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /rə/."
+          ],
+          "intonationAndChunking": "In 'above rePROACH', stress BUV and PROACH, with the main beat on PROACH.",
+          "keyDifference": "Stress the second syllable and finish with a full /tʃ/: ri-PROHCH, not REE-proach."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 reproach 误标成近乎 [n'preotʃ]，词头与元音都错，本卡已按标准美式读法重标。reproach 的语气是『失望式责备』，比 scold 温和；习语 beyond reproach 意为无可指摘。"
+        "grammar": {
+          "structure": "Regular transitive verb and noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "reproach",
+              "explanation": "Regular: reproached, reproaching. Pattern: 'reproach someone (for something / for doing something)'; reflexive 'reproach yourself'. Adjective: reproachful (a reproachful look)."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "reproach",
+              "explanation": "Usually uncountable (a look of reproach; above/beyond reproach); countable for a particular remark (his words felt like a reproach). Adjective: irreproachable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mother in a quiet church pew gives her teenage son a sorrowful, disapproving look as he glances guiltily up from his phone, soft natural light through stained-glass windows, medium close-up; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/rəˈproʊtʃ/"
       }
     },
     {
       "id": "07",
       "word": "reprimand",
       "chinese": "训诫",
-      "ipa": "ˈrɛprəˌmænd",
+      "ipa": "/ˈrɛprəˌmænd/",
       "image": "vocab/blaming-words/07.webp",
       "analysis": {
-        "sense": "训诫、申斥；（上级或官方的）正式批评。",
-        "definition": "To formally criticize someone for doing something wrong, usually by a person or body in authority; also the official criticism itself, as a noun.",
-        "forms": [
-          "reprimanded",
-          "reprimanding",
-          "reprimands"
-        ],
-        "wordFamily": [
-          {
-            "word": "reprimand",
-            "pos": "noun",
-            "chinese": "训诫、申斥"
-          }
-        ],
-        "synonyms": [
-          "rebuke",
-          "admonish",
-          "discipline"
-        ],
-        "antonyms": [
-          "commend",
-          "praise",
-          "reward"
-        ],
-        "confusables": [
-          "reprisal",
-          "remand"
-        ],
-        "examples": [
-          "The officer was reprimanded for breaking protocol.",
-          "She received a written reprimand from HR."
-        ],
-        "history": "源自法语 réprimande，再上溯拉丁语 reprimere（压回、制止），由 re- 加 premere（压）构成，与 repress 同根；字面是『把错误压回去』，后来专指上级对下级的正式申斥，人事档案里的书面训诫就是它。",
-        "mnemonic": "reprimand 的根是『压』：上级把你的错误当面压回去，还要记进档案——正式感就是这么来的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Reprimand' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "职场、军队和官方机构里的正式用词，常指写进记录的书面训诫；日常口语里几乎不用。"
-        },
+        "translation": "训诫；申斥",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把词尾元音标成英式长音 aː，本卡按美式读法 ˈrɛprəˌmænd 订正（读 /æ/）。",
+          "explanation": "Yes — 'reprimand' is standard American English for a formal rebuke from an employer, official body or authority.",
           "evidence": [
-            "美国公司 HR 文件中 written reprimand 是标准处分用语",
-            "美军与警务系统用 reprimand 指正式申斥处分"
+            "Common in workplace, military and legal contexts: 'a written reprimand', 'reprimanded by the board'.",
+            "In casual speech Americans say 'got written up' or 'got chewed out'.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "reprimand",
+            "chinese": "训诫；申斥",
+            "ipa": "/ˈrɛprəˌmænd/",
+            "originalMeaning": "To criticize someone formally and officially for doing something wrong, usually by a person or body with authority; as a noun, such a formal rebuke.",
+            "synonyms": [
+              "rebuke",
+              "admonish",
+              "censure",
+              "dress down"
+            ],
+            "antonyms": [
+              "commend",
+              "praise"
+            ],
+            "examples": [
+              "The officer was reprimanded for turning off his body camera.",
+              "She got a formal reprimand for missing three shifts without notice."
+            ],
+            "historicalEvolution": "From French réprimande, from Latin reprimenda 'things to be repressed', from reprimere 'to press back, check'. It entered English in the 1600s."
+          },
+          {
+            "term": "letter of reprimand",
+            "chinese": "书面警告；训诫信",
+            "ipa": "/ˈlɛɾɚ əv ˈrɛprəˌmænd/",
+            "originalMeaning": "An official written document stating that an employee or officer did something wrong, usually placed in their personnel file.",
+            "synonyms": [
+              "written warning",
+              "write-up",
+              "formal warning"
+            ],
+            "antonyms": [
+              "letter of commendation"
+            ],
+            "examples": [
+              "The teacher received a letter of reprimand after the field trip incident.",
+              "A letter of reprimand will stay in your file for two years."
+            ],
+            "historicalEvolution": "A fixed term in US military and civil-service discipline in the 1900s, now common in workplaces generally."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛ prə ˌmænd",
-          "fastIpa": "ˈrɛprəˌmænd",
-          "notes": "重音在第一音节，词尾带次重音；最后一音节读 /mænd/，不要读成长音 /mɑːnd/。"
+          "slowIpa": "/ˈrɛ.prə.ˌmænd/",
+          "fastIpa": "/ˈrɛprəˌmænd/",
+          "carefulSpeakerGuide": "REP-ruh-mand, main stress on the first syllable, secondary on 'mand'. Use the wide /æ/ in the last syllable and keep the final nd.",
+          "fastSpeechFeatures": [
+            "Before n, the /æ/ in the last syllable is raised and nasalized, so it can sound close to mehnd.",
+            "In reprimanded, the ending is mand-id with a clear d."
+          ],
+          "intonationAndChunking": "In 'a FORmal REPrimand', stress FOR and REP.",
+          "keyDifference": "Stress the first syllable, REP; do not say 're-pri-MAND' with the main stress at the end."
         },
-        "usageNotes": "reprimand 既是动词也是名词，典型场景是上级、HR、军方对下属的正式申斥，常以书面形式留档（a written reprimand）；比口头 scold 严重得多。"
+        "grammar": {
+          "structure": "Regular transitive verb and countable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "reprimand",
+              "explanation": "Regular: reprimanded, reprimanding. Pattern: 'reprimand someone (for something / for doing something)'. Often passive: 'be reprimanded for'."
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "reprimand",
+              "explanation": "Countable: a reprimand, a formal/written/verbal reprimand, issue/receive a reprimand."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a stern police captain behind a desk hands a document to a uniformed officer standing at attention with downcast eyes, office blinds casting strips of daylight, medium shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈrɛprəˌmænd/"
       }
     },
     {
       "id": "08",
       "word": "scold",
       "chinese": "责骂",
-      "ipa": "skoʊld",
+      "ipa": "/skoʊɫd/",
       "image": "vocab/blaming-words/08.webp",
       "analysis": {
-        "sense": "责骂、训斥；生气地当面数落。",
-        "definition": "To angrily criticize someone, usually a child or someone younger, for something they did wrong; the classic word for a parent or teacher telling someone off.",
-        "forms": [
-          "scolded",
-          "scolding",
-          "scolds"
-        ],
-        "wordFamily": [
-          {
-            "word": "scolding",
-            "pos": "noun",
-            "chinese": "责骂、训斥"
-          }
-        ],
-        "synonyms": [
-          "rebuke",
-          "chide",
-          "tell off"
-        ],
-        "antonyms": [
-          "praise",
-          "reward",
-          "comfort"
-        ],
-        "confusables": [
-          "scald",
-          "cold"
-        ],
-        "examples": [
-          "Mom scolded me for tracking mud into the house.",
-          "The teacher scolded the class for being late again."
-        ],
-        "history": "可能源自古诺斯语 skáld（诗人）——维京时代的诗人以尖刻讽刺诗闻名，scold 由此沾上『言语刻薄』的色彩，中古英语里先指『爱骂人的泼妇』，后泛化为动词『责骂』，是家庭场景里最典型的训斥词。",
-        "mnemonic": "scold 的祖先是维京的讽刺诗人：嘴上功夫厉害——现在专指爸妈老师当面数落孩子，画面感拉满。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scold' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，典型场景是长辈训孩子；成年人之间用 scold 会带一点『把对方当孩子训』的意味。"
-        },
+        "translation": "责骂；训斥",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把双元音误写成 eʊ，本卡按标准美式读法 skoʊld 订正。",
+          "explanation": "Yes — 'scold' is standard American English, especially for adults telling off children; in casual talk people often say 'yell at' or 'tell off'.",
           "evidence": [
-            "美国日常对话中 Mom scolded me 是高频家庭场景说法",
-            "名词 a scolding（挨一顿训）在美国口语里常见"
+            "Typical: 'My mom scolded me for being late.'",
+            "Very casual equivalents: 'got yelled at', 'got chewed out', 'told me off'.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "scold",
+            "chinese": "责骂；训斥",
+            "ipa": "/skoʊld/",
+            "originalMeaning": "To speak angrily to someone, usually a child or someone of lower status, because they have done something wrong.",
+            "synonyms": [
+              "tell off",
+              "chew out",
+              "reprimand",
+              "lecture",
+              "yell at"
+            ],
+            "antonyms": [
+              "praise",
+              "compliment"
+            ],
+            "examples": [
+              "The coach scolded the players for showing up without their gear.",
+              "Grandma scolded me for walking on her freshly mopped floor."
+            ],
+            "historicalEvolution": "From the noun 'scold', a person who quarrels and uses abusive language, probably from Old Norse skáld 'poet', since poets could compose insulting verse. The verb appears around 1300."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skoʊld",
-          "fastIpa": "skoʊld",
-          "notes": "只有一个音节；o 读双元音 /oʊ/，不要读成 /eʊ/；词尾 ld 连读要带上。"
+          "slowIpa": "/skoʊld/",
+          "fastIpa": "/skoʊɫd/",
+          "carefulSpeakerGuide": "SKOHLD, one syllable. The k after s is unaspirated. Use the 'oh' diphthong, then a dark l, and finish with d.",
+          "fastSpeechFeatures": [
+            "The l is dark, with the back of the tongue raised: /ɫ/.",
+            "In 'scolded me', the final d of 'scolded' is lightly released before m."
+          ],
+          "intonationAndChunking": "In 'She SCOLDed me for being LATE', stress SCOLD and LATE.",
+          "keyDifference": "Keep the dark /ɫ/ before d; 'skode' without l is the most common error."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 scold 误标为 [skeʊld]，元音完全错位，本卡已订正为 /skoʊld/。scold 的典型主语是父母、老师；名词用法 get a scolding 就是『挨一顿训』。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "scold",
+              "explanation": "Regular: scolded, scolding. Pattern: 'scold someone (for something / for doing something)'. Noun: a scolding (got a scolding). The noun 'a scold' (a nagging person) is dated."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a grandmother wagging her finger at a sheepish boy with muddy sneakers standing on her freshly mopped kitchen floor, bright daylight through the window, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/skoʊɫd/"
       }
     },
     {
       "id": "09",
       "word": "rebuke",
       "chinese": "斥责",
-      "ipa": "rɪˈbjuk",
+      "ipa": "/rəˈbjuk/",
       "image": "vocab/blaming-words/09.webp",
       "analysis": {
-        "sense": "斥责、严厉指责；正式而尖锐地表达不满。",
-        "definition": "To speak severely to someone because they have done something wrong; a rebuke is sharper and more formal than ordinary blame.",
-        "forms": [
-          "rebuked",
-          "rebuking",
-          "rebukes"
-        ],
-        "wordFamily": [
-          {
-            "word": "rebuke",
-            "pos": "noun",
-            "chinese": "斥责、指责"
-          }
-        ],
-        "synonyms": [
-          "reprimand",
-          "reproach",
-          "castigate"
-        ],
-        "antonyms": [
-          "praise",
-          "approve",
-          "commend"
-        ],
-        "confusables": [
-          "rebut",
-          "refute"
-        ],
-        "examples": [
-          "The judge rebuked the lawyer for interrupting.",
-          "He publicly rebuked the official for lying to voters."
-        ],
-        "history": "源自古法语 rebuker（击退、斥退），由 re-（回）加 buker（击打）构成，字面是『把人打回去』；进入英语后专指言语上的严厉斥退，所以 rebuke 天生比 blame 更尖锐、更正式。",
-        "mnemonic": "rebuke 字面是『用话把人打回去』：不是商量，是当面斥退——法官和上级训人用的就是这个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Rebuke' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "正式场合与新闻报道用词，语气严厉；日常口语里美国人更常用 call out 或 chew out。"
-        },
+        "translation": "斥责；指责",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 词头误作 n，本卡按标准美式读法 rɪˈbjuk 重标；其 gloss『指责』过轻，本卡订正为『斥责』。",
+          "explanation": "Yes — 'rebuke' is standard but formal in American English, typical of news, politics and courts rather than casual talk.",
           "evidence": [
-            "美国新闻中 publicly rebuked 是报道政界斥责的高频搭配",
-            "法庭与议会报道中 rebuke 是常见动词"
+            "News uses it constantly: 'The court rebuked the agency'; 'a sharp rebuke from allies'.",
+            "Election results are often called a 'rebuke' of a party or policy.",
+            "In conversation people say 'tell off', 'call out' or 'slam'."
           ]
         },
+        "terms": [
+          {
+            "term": "rebuke",
+            "chinese": "斥责；指责",
+            "ipa": "/rɪˈbjuk/",
+            "originalMeaning": "To criticize someone sharply and directly for something they have done; as a noun, such sharp criticism. More formal and more pointed than 'blame'.",
+            "synonyms": [
+              "reprimand",
+              "reproach",
+              "admonish",
+              "upbraid",
+              "censure"
+            ],
+            "antonyms": [
+              "praise",
+              "commend",
+              "endorse"
+            ],
+            "examples": [
+              "The judge rebuked the lawyer for making personal attacks during the trial.",
+              "The vote was widely seen as a rebuke of the mayor's housing plan."
+            ],
+            "historicalEvolution": "From Anglo-Norman rebuker, from Old French rebuchier 'to beat back', from re- 'back' plus buchier 'to strike'. It entered English in the 1300s and moved from physical repulsion to verbal reproof."
+          },
+          {
+            "term": "sharp rebuke",
+            "chinese": "严厉斥责",
+            "ipa": "/ˈʃɑrp rɪˈbjuk/",
+            "originalMeaning": "A strong, pointed criticism, often from someone whose disapproval matters, such as an ally, a court or voters.",
+            "synonyms": [
+              "stinging rebuke",
+              "harsh criticism",
+              "dressing-down"
+            ],
+            "antonyms": [
+              "ringing endorsement"
+            ],
+            "examples": [
+              "The senator's own party issued a sharp rebuke after his comments.",
+              "She delivered a sharp rebuke to colleagues who kept interrupting her."
+            ],
+            "historicalEvolution": "A common news collocation, alongside 'stinging rebuke' and 'stunning rebuke', especially in American political reporting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈbjuk",
-          "fastIpa": "rɪˈbjuk",
-          "notes": "重音在第二音节；词头读 /rɪ/ 不是 /n/；-buke 读 /bjuk/，与 duke 的后半近似。"
+          "slowIpa": "/rɪ.ˈbjuk/",
+          "fastIpa": "/rəˈbjuk/",
+          "carefulSpeakerGuide": "rih-BYOOK, stress on the second syllable. Include the 'y' glide after b: 'byook', not 'book'. End with a crisp k.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /rə/."
+          ],
+          "intonationAndChunking": "In 'a SHARP reBUKE', both SHARP and BUKE are stressed, with the main beat on BUKE.",
+          "keyDifference": "Keep the /j/ glide: 'ri-BYOOK'."
         },
-        "usageNotes": "⚠️ 海报把 rebuke 的 IPA 词头误标为 n、gloss 只写『指责』，都偏轻偏错，本卡已订正：rebuke 是带权威感的『斥责』，常见于法官、上级、议员当面严厉批评的场景。"
+        "grammar": {
+          "structure": "Regular transitive verb and countable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "rebuke",
+              "explanation": "Regular: rebuked, rebuking. Pattern: 'rebuke someone (for something / for doing something)'."
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "rebuke",
+              "explanation": "Countable: a rebuke, a sharp/stinging/public rebuke; 'a rebuke to/of someone or something'. Also used figuratively of results that show disapproval."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a gray-haired judge in a black robe leaning forward from the bench and pointing her pen sternly at a lawyer who stands frozen at the counsel table, wood-paneled courtroom with soft overhead light, medium-wide shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/rəˈbjuk/"
       }
     },
     {
       "id": "10",
       "word": "chide",
       "chinese": "轻斥",
-      "ipa": "tʃaɪd",
+      "ipa": "/tʃaɪd/",
       "image": "vocab/blaming-words/10.webp",
       "analysis": {
-        "sense": "轻斥、嗔怪；温和地责备，多带亲近或玩笑意味。",
-        "definition": "To mildly criticize or scold someone, often in a gentle, teasing, or affectionate way rather than in real anger.",
-        "forms": [
-          "chided",
-          "chiding",
-          "chides"
-        ],
-        "wordFamily": [
-          {
-            "word": "chiding",
-            "pos": "noun",
-            "chinese": "轻斥、责备"
-          }
-        ],
-        "synonyms": [
-          "scold",
-          "reproach",
-          "tease"
-        ],
-        "antonyms": [
-          "praise",
-          "approve",
-          "cheer"
-        ],
-        "confusables": [
-          "chime",
-          "child"
-        ],
-        "examples": [
-          "She chided him for leaving his wet towel on the bed.",
-          "He chided himself for forgetting the tickets."
-        ],
-        "history": "源自古英语 cidan（争吵、责骂），本是日耳曼语里很老的『拌嘴』词；现代英语里它的火气已经磨掉大半，多用于亲近的人之间带笑意的嗔怪，或文学叙述里温和的责备。",
-        "mnemonic": "chide 是『骂人词家族里脾气最好的一个』：像妈妈笑着嗔怪一句——记住这份温和，就不会把它用重了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Chide' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气是这组词里最温和的，多见于叙述和文学表达，日常口语里偶尔用，带一点文雅或玩笑感。"
-        },
+        "translation": "轻斥；温和地责备",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 gloss『责骂』过重，chide 实际是轻声嗔怪，本卡订正为『轻斥』。其 IPA 除用无点 ı 外与美式读法一致。",
+          "explanation": "Yes — 'chide' is understood but is a written, somewhat literary word in American English; in speech people say 'tease', 'scold' or 'get on someone about'.",
           "evidence": [
-            "美国小说与专栏叙述中 chided 是常见的温和责备词",
-            "口语里 gently chided 的搭配说明其语气之轻"
+            "Common in news and fiction: 'She chided him for forgetting her birthday.'",
+            "It often signals gentle or playful criticism, unlike 'berate'.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "chide",
+            "chinese": "轻斥；温和地责备",
+            "ipa": "/tʃaɪd/",
+            "originalMeaning": "To criticize or scold someone mildly, often gently, teasingly or affectionately rather than in real anger. Written, somewhat literary register.",
+            "synonyms": [
+              "tease",
+              "admonish",
+              "scold",
+              "reprove",
+              "tut-tut"
+            ],
+            "antonyms": [
+              "praise",
+              "commend"
+            ],
+            "examples": [
+              "My friends chided me for ordering a salad at a barbecue joint.",
+              "The editor gently chided the reporter for burying the main point in paragraph six."
+            ],
+            "historicalEvolution": "From Old English cīdan 'to quarrel, complain', of uncertain origin. Old English used it for loud quarreling; over centuries it softened to mild reproof."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʃaɪd",
-          "fastIpa": "tʃaɪd",
-          "notes": "只有一个音节；ch 读 /tʃ/，与 child 的开头相同，别读成 /ʃ/。"
+          "slowIpa": "/tʃaɪd/",
+          "fastIpa": "/tʃaɪd/",
+          "carefulSpeakerGuide": "CHYDE, one syllable, rhymes with 'side'. Start with 'ch', use the 'eye' diphthong, and end with a clear voiced d; the vowel is slightly longer before d.",
+          "fastSpeechFeatures": [
+            "In 'chided him', the h of 'him' drops and the words link: 'CHY-did-im'."
+          ],
+          "intonationAndChunking": "In 'She CHIDed him for being LATE', stress CHID and LATE.",
+          "keyDifference": "Voice the final /d/; 'chite' with a t changes the word."
         },
-        "usageNotes": "⚠️ 海报把 chide 译成『责骂』，强度明显过头：chide 是带亲近感的轻声责备，常出现在小说叙述里。过去式 chided，也可用旧式 chid，了解即可。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "chide",
+              "explanation": "Regular in modern English: chided, chiding (older 'chid', 'chidden' are archaic). Pattern: 'chide someone (for something / for doing something)'. It can also take a quotation: '\"You're late again,\" she chided.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: friends at a backyard barbecue picnic table laughing and playfully pointing at one man's small salad among plates of ribs, warm late-afternoon sunlight, medium shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/tʃaɪd/"
       }
     },
     {
       "id": "11",
       "word": "berate",
       "chinese": "严厉指责",
-      "ipa": "bɪˈreɪt",
+      "ipa": "/bəˈreɪt/",
       "image": "vocab/blaming-words/11.webp",
       "analysis": {
-        "sense": "严厉指责、怒斥；长时间地大声训斥。",
-        "definition": "To angrily and continuously criticize someone, often loudly and at length; berating is a sustained verbal attack, not a quick comment.",
-        "forms": [
-          "berated",
-          "berating",
-          "berates"
-        ],
-        "wordFamily": [
-          {
-            "word": "berating",
-            "pos": "noun",
-            "chinese": "严厉指责、痛骂"
-          }
-        ],
-        "synonyms": [
-          "scold",
-          "lambaste",
-          "castigate"
-        ],
-        "antonyms": [
-          "praise",
-          "console",
-          "encourage"
-        ],
-        "confusables": [
-          "irate",
-          "belated"
-        ],
-        "examples": [
-          "The coach berated the team after the embarrassing loss.",
-          "She berated her son for lying about his grades."
-        ],
-        "history": "由 be-（加强语气）加 rate（斥骂，源自古诺斯语 hrata 一说）构成，rate 本身在古英语里就有『责骂』义；berate 是它的加强版，强调骂得久、骂得凶、停不下来，是新闻里描写当众发飙训人的常用词。",
-        "mnemonic": "berate = 加强版的『骂』：不是一句两句，是连珠炮训个不停——记住『持续输出』这个画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Berate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻报道和日常叙述都常用，描写长时间训斥的场面；语气强烈，但用词本身不粗俗。"
-        },
+        "translation": "严厉斥责；痛骂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国新闻描写当众训斥的高频词；海报 IPA 用无点 ı 的简化写法，本卡按标准美式读法 bɪˈreɪt 重标。",
+          "explanation": "Yes — 'berate' is standard American English, slightly formal, for loud, sustained, angry criticism; in speech people say 'chew out' or 'yell at'.",
           "evidence": [
-            "美国体育与政治新闻中 berated 是描写训斥场面的常用词",
-            "名词 a berating 在报道中指一顿长时间痛骂"
+            "Common in news and viral-video coverage: 'a customer berated a cashier'.",
+            "Casual equivalents are 'chew out', 'lay into', 'tear into'.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "berate",
+            "chinese": "严厉斥责；痛骂",
+            "ipa": "/bɪˈreɪt/",
+            "originalMeaning": "To scold or criticize someone angrily and at length, usually loudly. Implies a sustained verbal attack rather than a brief remark.",
+            "synonyms": [
+              "chew out",
+              "lay into",
+              "tear into",
+              "upbraid",
+              "lambaste"
+            ],
+            "antonyms": [
+              "praise",
+              "compliment",
+              "commend"
+            ],
+            "examples": [
+              "A passenger berated the gate agent for ten minutes over a delay she couldn't control.",
+              "He regretted berating his son in front of the whole team."
+            ],
+            "historicalEvolution": "Formed in the 1500s from be- (thoroughly) plus 'rate', an old verb meaning to scold, of uncertain origin. It was rare in British English for a time but stayed common in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bɪ ˈreɪt",
-          "fastIpa": "bɪˈreɪt",
-          "notes": "重音在第二音节；第一音节读 /bɪ/，词尾 -rate 与 rate 同音。"
+          "slowIpa": "/bɪ.ˈreɪt/",
+          "fastIpa": "/bəˈreɪt/",
+          "carefulSpeakerGuide": "bih-RAYT, stress on the second syllable. The first syllable is short and weak. Use an American r, and end with a t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: /reɪt̚/.",
+            "In 'berated her', the t flaps and h drops: 'bih-RAY-dih-der'."
+          ],
+          "intonationAndChunking": "In 'She beRATed the CASHier', stress RAT and CASH.",
+          "keyDifference": "Stress the second syllable; 'BEH-rate' sounds wrong."
         },
-        "usageNotes": "berate 强调『持续地骂』：berate someone for something。若只是短促地批评一句，用 criticize 或 scold 更准确；berate 一出场就是一顿输出。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "berate",
+              "explanation": "Regular: berated, berating. Pattern: 'berate someone (for something / for doing something)'. Reflexive use is common: 'berate yourself'. It always needs a direct object."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an angry middle-aged traveler leaning over an airport gate counter and shouting with a pointed finger at a calm young gate agent, other passengers watching uncomfortably, cool terminal lighting, medium shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/bəˈreɪt/"
       }
     },
     {
       "id": "12",
       "word": "upbraid",
       "chinese": "责骂",
-      "ipa": "ʌpˈbreɪd",
+      "ipa": "/əpˈbreɪd/",
       "image": "vocab/blaming-words/12.webp",
       "analysis": {
-        "sense": "责骂、训斥；正式或文学色彩的严厉责备。",
-        "definition": "To criticize or scold someone angrily and formally; a somewhat literary word for expressing strong disapproval to someone's face.",
-        "forms": [
-          "upbraided",
-          "upbraiding",
-          "upbraids"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "rebuke",
-          "scold",
-          "berate"
-        ],
-        "antonyms": [
-          "praise",
-          "approve",
-          "forgive"
-        ],
-        "confusables": [
-          "upgrade",
-          "abrade"
-        ],
-        "examples": [
-          "The senator upbraided the agency for wasting public money.",
-          "She upbraided him for arriving an hour late."
-        ],
-        "history": "源自古英语 upbregdan，由 up（向上）加 bregdan（猛地拉动、编织）构成，原指『把罪名甩到人脸上』；中古英语后固定为『严厉责备』，现代主要出现在正式演说和文学作品里，日常口语已很少用。",
-        "mnemonic": "upbraid 的画面是把责备『甩到脸上』：up（向上甩）加猛拉的动作——正式场合当面训人，用的就是这个老派词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Upbraid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "正式演说、社论和文学作品用词，语气严厉而老派；美国日常口语里几乎不用，口语会说 call out 或 chew out。"
-        },
+        "translation": "责骂；斥责",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用但都偏书面，美国日常口语频率很低；本卡按共有正式词收录，海报 IPA 与美式读法基本一致。",
+          "explanation": "Yes — 'upbraid' is understood by educated Americans but is literary and rare; most people would say 'scold', 'chew out' or 'tell off'.",
           "evidence": [
-            "美国社论与政治演说中 upbraided 偶见于严厉批评场景",
-            "词典标注为 formal，非英式专有词"
+            "It appears in fiction and formal journalism: 'She upbraided him for his carelessness.'",
+            "It almost never occurs in casual American speech.",
+            "Equally literary in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "upbraid",
+            "chinese": "责骂；斥责",
+            "ipa": "/ʌpˈbreɪd/",
+            "originalMeaning": "To scold or criticize someone severely and directly for a fault. Literary; implies face-to-face reproach.",
+            "synonyms": [
+              "scold",
+              "berate",
+              "reprimand",
+              "rebuke",
+              "chew out"
+            ],
+            "antonyms": [
+              "praise",
+              "commend"
+            ],
+            "examples": [
+              "The captain upbraided the crew for leaving the deck in such a mess.",
+              "In the novel, her father upbraids her for wasting her talent."
+            ],
+            "historicalEvolution": "From Old English upbregdan 'to reproach', from up plus bregdan 'to pull, move quickly', the source of 'braid'. The exact path to the sense 'reproach' is uncertain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌp ˈbreɪd",
-          "fastIpa": "ʌpˈbreɪd",
-          "notes": "重音在第二音节；up 读 /ʌp/；-braid 与 braid（辫子）同音。"
+          "slowIpa": "/ʌp.ˈbreɪd/",
+          "fastIpa": "/əpˈbreɪd/",
+          "carefulSpeakerGuide": "up-BRAYD, stress on the second syllable. The p is closed but barely released before b. End with a voiced d.",
+          "fastSpeechFeatures": [
+            "The p is unreleased before b: /ʌp̚ˈbreɪd/."
+          ],
+          "intonationAndChunking": "In 'She upBRAIDed him for his CARElessness', stress BRAID and CARE.",
+          "keyDifference": "Stress BRAID, not UP, and do not add a vowel between p and b."
         },
-        "usageNotes": "upbraid 是这组词里最书面、最老派的一个：认识它能读懂社论和小说，但自己说话时用 scold、call out 更像美国人。结构是 upbraid somebody for something。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "upbraid",
+              "explanation": "Regular: upbraided, upbraiding. Pattern: 'upbraid someone (for something / for doing something)'. It always takes a person as object."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a weathered ship captain on a cluttered wooden deck sternly scolding two young deckhands who stand with heads bowed among tangled ropes, overcast coastal daylight, medium-wide shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/əpˈbreɪd/"
       }
     },
     {
       "id": "13",
       "word": "castigate",
       "chinese": "严厉批评",
-      "ipa": "ˈkæstɪˌɡeɪt",
+      "ipa": "/ˈkæstəˌɡeɪt/",
       "image": "vocab/blaming-words/13.webp",
       "analysis": {
-        "sense": "严厉批评、抨击；正式场合的猛烈谴责。",
-        "definition": "To criticize someone or something severely and formally, often in public or in print; a strong, formal word common in political commentary.",
-        "forms": [
-          "castigated",
-          "castigating",
-          "castigates"
-        ],
-        "wordFamily": [
-          {
-            "word": "castigation",
-            "pos": "noun",
-            "chinese": "严厉批评、抨击"
-          }
-        ],
-        "synonyms": [
-          "lambaste",
-          "condemn",
-          "rebuke"
-        ],
-        "antonyms": [
-          "praise",
-          "laud",
-          "celebrate"
-        ],
-        "confusables": [
-          "cast",
-          "investigate"
-        ],
-        "examples": [
-          "The editorial castigated the governor for ignoring the crisis.",
-          "He was castigated by both parties for the failed policy."
-        ],
-        "history": "源自拉丁语 castigare（惩戒、使纯洁），由 castus（纯洁的）派生，本义带『惩罚以纠正』的色彩；进入英语后肉体惩戒的意味消失，只剩下言语上最猛烈的一档批评，常见于政论与社论。",
-        "mnemonic": "castigate 的老本行是『惩戒纠正』：现在不动手了，改用笔和嘴——社论里最狠的那档批评就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Castigate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "社论、政论和正式评论用词，语气是这组词里最猛烈的一档；日常对话中用会显得非常隆重。"
-        },
+        "translation": "严厉批评；抨击",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国政治评论与社论抨击的高频词；海报 IPA 与美式读法基本一致。",
+          "explanation": "Yes — 'castigate' is used in educated American English, mostly in political commentary and journalism; it is too formal for casual speech.",
           "evidence": [
-            "美国报纸社论中 castigated 是抨击政客的常用词",
-            "政治新闻评论中 castigate 的出现频率很高"
+            "Common in news and editorials: 'The report castigated the agency's response.'",
+            "In speech Americans say 'slam', 'blast', 'rip' or 'tear apart'.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "castigate",
+            "chinese": "严厉批评；抨击",
+            "ipa": "/ˈkæstəˌɡeɪt/",
+            "originalMeaning": "To criticize someone or something severely, often in public or in print. Formal; in older use it also meant to punish physically.",
+            "synonyms": [
+              "lambaste",
+              "excoriate",
+              "slam",
+              "blast",
+              "censure"
+            ],
+            "antonyms": [
+              "praise",
+              "laud",
+              "commend"
+            ],
+            "examples": [
+              "The inspector general's report castigated the agency for ignoring repeated warnings.",
+              "Critics castigated the studio for releasing the film without subtitles."
+            ],
+            "historicalEvolution": "From Latin castigare 'to correct, chastise', from castus 'pure' plus agere 'to drive'. It entered English in the 1600s, first meaning to punish; the sense of harsh verbal criticism now dominates."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæs tɪ ˌɡeɪt",
-          "fastIpa": "ˈkæstɪˌɡeɪt",
-          "notes": "重音在第一音节，词尾带次重音；-gate 读 /ɡeɪt/，g 要发出来。"
+          "slowIpa": "/ˈkæs.tə.ˌɡeɪt/",
+          "fastIpa": "/ˈkæstəˌɡeɪt/",
+          "carefulSpeakerGuide": "KASS-tuh-gate, main stress on the first syllable, secondary on 'gate'. Use the wide /æ/. The middle syllable is a quick schwa.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated, close to 'KASS-duh-gate'.",
+            "The final t is often unreleased."
+          ],
+          "intonationAndChunking": "In 'The REport CASTigated the AGency', stress CAST and the object noun.",
+          "keyDifference": "Stress KAS first; do not stress 'GATE' alone as in 'cas-ti-GATE'."
         },
-        "usageNotes": "castigate 多用于书面抨击（社论、评论、公开声明），对象常是政策与公众人物；口语里想表达同样的狠劲，美国人会说 ripped into 或 slammed。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "castigate",
+              "explanation": "Regular: castigated, castigating. Pattern: 'castigate someone/something (for something / for doing something)'. Noun: castigation."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a grim-faced congressional committee chair at a raised dais leaning into a microphone and speaking forcefully toward a nervous official seated at the witness table, formal hearing-room lighting, wide shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈkæstəˌɡeɪt/"
       }
     },
     {
       "id": "14",
       "word": "lambaste",
       "chinese": "痛斥",
-      "ipa": "læmˈbeɪst",
+      "ipa": "/læmˈbeɪst/",
       "image": "vocab/blaming-words/14.webp",
       "analysis": {
-        "sense": "痛斥、猛烈抨击；在媒体或公开场合狠批。",
-        "definition": "To criticize someone or something harshly and publicly, especially in the media or in a speech; also spelled lambast in American English.",
-        "forms": [
-          "lambasted",
-          "lambasting",
-          "lambastes"
-        ],
-        "wordFamily": [
-          {
-            "word": "lambasting",
-            "pos": "noun",
-            "chinese": "痛斥、猛批"
-          }
-        ],
-        "synonyms": [
-          "castigate",
-          "berate",
-          "slam"
-        ],
-        "antonyms": [
-          "praise",
-          "endorse",
-          "applaud"
-        ],
-        "confusables": [
-          "lambast",
-          "lamb"
-        ],
-        "examples": [
-          "Critics lambasted the movie for its weak script.",
-          "The senator lambasted the proposal as a waste of money."
-        ],
-        "history": "由 lam（痛打，古诺斯语来源）加 baste（揍、浇汁）拼合而成，16 世纪本义是『狠狠揍一顿』；后来揍人的动作转成言语攻击，专指媒体与公开场合的猛烈抨击，是美国政治新闻的常客。",
-        "mnemonic": "lambaste 原本是『拿棍子痛打』：现在改成用舆论痛打——报纸标题里把政客骂得狗血淋头，就是 lambaste。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Lambaste' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻与评论用词，口语叙述里也常见；语气猛烈但不粗俗，是媒体抨击的标准动词之一。"
-        },
+        "translation": "痛斥；猛烈抨击",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，美国媒体尤其常用；海报 IPA 多出一个 r 音（误作 beɪrst），本卡按标准美式读法 læmˈbeɪst 订正。美式拼写 lambast 与 lambaste 并行。",
+          "explanation": "Yes — 'lambaste' is common in American journalism for harsh public criticism; it sounds vivid and a little informal for its length.",
           "evidence": [
-            "美国政治新闻标题中 lambasted 是高频抨击词",
-            "美式词典同时收 lambast 与 lambaste 两种拼法"
+            "US headlines use it often: 'Senator lambastes airline CEOs'.",
+            "Both spellings 'lambaste' and 'lambast' are used; 'lambaste' is more common in the US.",
+            "In speech Americans more often say 'slam', 'blast' or 'rip into'."
           ]
         },
+        "terms": [
+          {
+            "term": "lambaste",
+            "chinese": "痛斥；猛烈抨击",
+            "ipa": "/læmˈbeɪst/",
+            "originalMeaning": "To criticize someone or something harshly and publicly, especially in the media or a speech. Literally, in older use, to beat soundly.",
+            "synonyms": [
+              "blast",
+              "slam",
+              "castigate",
+              "excoriate",
+              "tear into"
+            ],
+            "antonyms": [
+              "praise",
+              "extol",
+              "laud"
+            ],
+            "examples": [
+              "Fans lambasted the team's owner for raising ticket prices again.",
+              "The review lambasted the sequel as lazy and overpriced."
+            ],
+            "historicalEvolution": "Recorded from the 1630s meaning 'to beat soundly', probably from 'lam' (to beat, from Old Norse) plus 'baste' (to thrash). The sense of verbal attack developed in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "læm ˈbeɪst",
-          "fastIpa": "læmˈbeɪst",
-          "notes": "重音在第二音节；-baste 读 /beɪst/，中间没有 r 音，别读成『贝尔斯特』。"
+          "slowIpa": "/læm.ˈbeɪst/",
+          "fastIpa": "/læmˈbeɪst/",
+          "carefulSpeakerGuide": "lam-BAYST, stress on the second syllable. Some Americans say 'lam-BAST' with the vowel of 'cat'; both are standard. Keep the final st cluster.",
+          "fastSpeechFeatures": [
+            "In 'lambasted', the ending is 'BAY-stid' with a clear t.",
+            "The final t of 'lambaste' may weaken before a consonant: 'lam-BAYS the CEO'."
+          ],
+          "intonationAndChunking": "In 'Critics lamBASTED the FILM', stress BAST and the object.",
+          "keyDifference": "Stress the second syllable and pronounce the final 'st' cluster."
         },
-        "usageNotes": "⚠️ 海报把 lambaste 的 IPA 误写成带 r 的 [læm'beɪrst]，本卡已订正。lambaste 在美国常拼作 lambast，两者同词；它和 slam、blast 一样是媒体痛批的常用词，但更正式一档。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "lambaste",
+              "explanation": "Regular: lambasted, lambasting. Pattern: 'lambaste someone/something (for something / as something)'. Alternative spelling: lambast. Mostly used in journalism and reviews."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a crowd of angry sports fans in team jerseys outside a stadium shouting and gesturing toward a man in a suit walking to a car, overcast daylight, wide shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/læmˈbeɪst/"
       }
     },
     {
       "id": "15",
       "word": "pillory",
       "chinese": "公开谴责",
-      "ipa": "ˈpɪlɚi",
+      "ipa": "/ˈpɪləri/",
       "image": "vocab/blaming-words/15.webp",
       "analysis": {
-        "sense": "公开谴责、当众抨击；让某人在舆论前丢脸。",
-        "definition": "To publicly criticize and humiliate someone, especially in the media; the word comes from the old punishment device that exposed offenders to public scorn.",
-        "forms": [
-          "pilloried",
-          "pillorying",
-          "pillories"
-        ],
-        "wordFamily": [
-          {
-            "word": "pillory",
-            "pos": "noun",
-            "chinese": "颈手枷（旧时刑具）"
-          }
-        ],
-        "synonyms": [
-          "ridicule",
-          "lambaste",
-          "shame"
-        ],
-        "antonyms": [
-          "praise",
-          "honor",
-          "defend"
-        ],
-        "confusables": [
-          "pillar",
-          "pill"
-        ],
-        "examples": [
-          "The CEO was pilloried online after the data leak.",
-          "She was pilloried in the press for her comments."
-        ],
-        "history": "源自古法语 pilori（颈手枷），指中世纪把犯人锁在广场木枷上任人羞辱的刑具；刑具早已废除，词却活了下来，比喻『在舆论广场上公开羞辱、抨击』，是英美媒体评论的经典词。",
-        "mnemonic": "pillory 本是广场上的木枷：被锁住任人指点——现在换成热搜和头条，公开谴责的画面一模一样。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Pillory' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "媒体评论与正式叙述用词，强调『公开羞辱式』的批评；日常口语里美国人会说 got slammed online。"
-        },
+        "translation": "公开谴责；使受公众嘲弄",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国媒体描写舆论围攻的标准词；海报 IPA 缺儿化音，本卡按美式读法 ˈpɪlɚi 订正。海报 gloss『当众批评』偏弱，本卡订正为『公开谴责』。",
+          "explanation": "Yes — Americans use 'pillory' as a verb in journalism and commentary for public attack and ridicule; it is formal and rarely heard in casual speech.",
           "evidence": [
-            "美国媒体常用 pilloried in the press 描写舆论抨击",
-            "美式发音中 -lor- 读儿化的 /lɚ/"
+            "Common in news: 'pilloried in the press', 'pilloried on social media'.",
+            "Casual equivalents are 'roasted', 'dragged' (online slang) and 'trashed'.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "pillory",
+            "chinese": "公开谴责；使当众受辱",
+            "ipa": "/ˈpɪləri/",
+            "originalMeaning": "To criticize and ridicule someone publicly so that they are widely mocked. Literally, a pillory was a wooden frame holding a person's head and hands for public punishment.",
+            "synonyms": [
+              "ridicule",
+              "lambaste",
+              "excoriate",
+              "drag",
+              "vilify"
+            ],
+            "antonyms": [
+              "praise",
+              "celebrate",
+              "honor"
+            ],
+            "examples": [
+              "The CEO was pilloried online after his tone-deaf memo leaked.",
+              "Columnists pilloried the city for spending millions on a bridge to nowhere."
+            ],
+            "historicalEvolution": "From Old French pilori, of uncertain origin, naming a wooden frame used to expose offenders to public abuse. The device was used in England until 1837; the figurative verb sense of public scorn dates from the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɪ lɚ i",
-          "fastIpa": "ˈpɪlɚi",
-          "notes": "重音在第一音节；中间读儿化的 /lɚ/，共三个音节，别读成两音节。"
+          "slowIpa": "/ˈpɪ.lə.ri/",
+          "fastIpa": "/ˈpɪləri/",
+          "carefulSpeakerGuide": "PILL-uh-ree, stress on the first syllable. The first vowel is short i as in 'pill'. Keep l and r distinct: l in the middle, American r at the end.",
+          "fastSpeechFeatures": [
+            "The middle vowel is a quick schwa; in 'pilloried' it may nearly disappear: 'PILL-reed'."
+          ],
+          "intonationAndChunking": "In 'He was PILloried in the PRESS', stress PILL and PRESS.",
+          "keyDifference": "Separate /l/ and /r/ clearly: 'PILL-uh-ree', not 'PILL-uh-lee'."
         },
-        "usageNotes": "⚠️ 海报 gloss『当众批评』低估了 pillory 的羞辱强度，本卡订正为『公开谴责』：它的核心是让对象在公众面前丢脸，常见搭配 be pilloried in the press / online。"
+        "grammar": {
+          "structure": "Regular transitive verb and countable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "pillory",
+              "explanation": "Regular with the y-to-i spelling change: pilloried, pillories, pillorying. Often passive: 'be pilloried (by critics / in the press / for something)'. The noun 'a pillory' names the historical punishment device."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a businessman in a suit hurrying through a crowd of reporters and photographers thrusting cameras and microphones at him on a city sidewalk, harsh flash and overcast daylight, medium-wide shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈpɪləri/"
       }
     },
     {
       "id": "16",
       "word": "fault",
       "chinese": "挑剔",
-      "ipa": "fɔlt",
+      "ipa": "/fɔɫt/",
       "image": "vocab/blaming-words/16.webp",
       "analysis": {
-        "sense": "挑剔、找茬；动词义为挑出毛病，名词义为过错。",
-        "definition": "As a verb, to find mistakes or flaws in someone or something; as a noun, a mistake, a weakness, or the responsibility for something bad.",
-        "forms": [
-          "faulted",
-          "faulting",
-          "faults"
-        ],
-        "wordFamily": [
-          {
-            "word": "faulty",
-            "pos": "adjective",
-            "chinese": "有缺陷的"
-          },
-          {
-            "word": "faultless",
-            "pos": "adjective",
-            "chinese": "完美无缺的"
-          }
-        ],
-        "synonyms": [
-          "criticize",
-          "blame",
-          "nitpick"
-        ],
-        "antonyms": [
-          "praise",
-          "compliment",
-          "perfect"
-        ],
-        "confusables": [
-          "default",
-          "flaw"
-        ],
-        "examples": [
-          "You can't fault her work ethic — she never misses a deadline.",
-          "It's not my fault the flight was canceled."
-        ],
-        "history": "源自古法语 faute（过失、缺乏），再上溯拉丁语 fallere（欺骗、使跌倒），与 fail、false 同出一源；名词『过错』义先行，动词『挑错』义后来居上，can't fault 就成了英语里夸人挑不出毛病的固定说法。",
-        "mnemonic": "fault 和 fail 是同根：名词是『犯下的错』，动词是『挑出的错』——can't fault 就是『挑不出错』，反而是夸人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fault' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "名词 fault 是日常超高频词（It's my fault）；动词挑剔义多出现在 can't fault 这类肯定评价的否定式里。"
-        },
+        "translation": "挑剔；指摘；找毛病",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；本卡收动词『挑剔』义，与名词『过错』义同为美式日常核心义。海报 IPA 的长音 ɔː 是英式标法，美式读短一些的 /fɔlt/。",
+          "explanation": "Yes — 'fault' as a verb is natural American English, though it occurs mostly in negative or limiting statements: 'You can't fault her for trying.'",
           "evidence": [
-            "美国日常对话中 It's not my fault 是超高频句",
-            "can't fault 在美国评论中是固定夸赞说法"
+            "The most common verb pattern is negative: 'I can't fault him for that', 'hard to fault'.",
+            "Positive uses are typical of reviews and commentary: 'Critics faulted the film's pacing.'",
+            "Noun phrases are frequent too: 'find fault with', 'at fault', 'to a fault'."
           ]
         },
+        "terms": [
+          {
+            "term": "fault",
+            "chinese": "挑剔；指摘",
+            "ipa": "/fɔlt/",
+            "originalMeaning": "As a verb, to criticize or find a flaw in someone or something; as a noun, a mistake, a weakness, or responsibility for something bad.",
+            "synonyms": [
+              "criticize",
+              "blame",
+              "find fault with",
+              "knock"
+            ],
+            "antonyms": [
+              "praise",
+              "commend",
+              "credit"
+            ],
+            "examples": [
+              "You can't fault her for trying; the plan just didn't work.",
+              "Reviewers faulted the phone's battery life but loved the camera."
+            ],
+            "historicalEvolution": "From Old French faute, from Vulgar Latin fallita 'a shortcoming', from Latin fallere 'to deceive, fail'. The l was added in the 1400s to match Latin and later came to be pronounced."
+          },
+          {
+            "term": "find fault with",
+            "chinese": "挑……的毛病；对……吹毛求疵",
+            "ipa": "/ˈfaɪnd ˈfɔlt wɪð/",
+            "originalMeaning": "To criticize something or someone, often too much or over small things.",
+            "synonyms": [
+              "nitpick",
+              "pick apart",
+              "criticize",
+              "carp about"
+            ],
+            "antonyms": [
+              "approve of",
+              "praise"
+            ],
+            "examples": [
+              "My boss always finds fault with my reports, no matter how careful I am.",
+              "It's hard to find fault with a free museum."
+            ],
+            "historicalEvolution": "A set phrase with 'fault' as a noun, recorded from the 1500s."
+          },
+          {
+            "term": "at fault",
+            "chinese": "有过错；应负责任",
+            "ipa": "/ət ˈfɔlt/",
+            "originalMeaning": "Responsible for a mistake, accident or problem; often used in insurance and legal contexts.",
+            "synonyms": [
+              "to blame",
+              "responsible",
+              "culpable",
+              "in the wrong"
+            ],
+            "antonyms": [
+              "blameless",
+              "not at fault"
+            ],
+            "examples": [
+              "The insurance company decided the other driver was at fault.",
+              "No one was really at fault; the instructions were confusing."
+            ],
+            "historicalEvolution": "Originally a hunting phrase for hounds that had lost the scent, recorded from the 1500s; the sense of being responsible for a mistake followed."
+          },
+          {
+            "term": "to a fault",
+            "chinese": "过分地；过度",
+            "ipa": "/tu ə ˈfɔlt/",
+            "originalMeaning": "To an excessive degree; used after a positive adjective to say a good quality is carried too far.",
+            "synonyms": [
+              "excessively",
+              "overly",
+              "too much"
+            ],
+            "antonyms": [
+              "in moderation"
+            ],
+            "examples": [
+              "She's generous to a fault; she'll lend money to anyone who asks.",
+              "My grandfather was honest to a fault, even when a white lie would have been kinder."
+            ],
+            "historicalEvolution": "Recorded from the 1700s, from 'fault' in the sense of a defect: a virtue taken so far it becomes one."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fɔlt",
-          "fastIpa": "fɔlt",
-          "notes": "只有一个音节；au 读 /ɔ/；词尾 lt 要带上，别吞掉 t。"
+          "slowIpa": "/fɔlt/",
+          "fastIpa": "/fɔɫt/",
+          "carefulSpeakerGuide": "FAWLT, one syllable. Many Americans use the 'ah' vowel instead: 'FAHLT'. Pronounce the dark l clearly before t, and do not add a vowel at the end.",
+          "fastSpeechFeatures": [
+            "The l is dark: /ɫ/.",
+            "The final t is often unreleased: 'can't fault him' sounds like 'can' fawl' him'."
+          ],
+          "intonationAndChunking": "In 'You can't FAULT her for TRYing', stress FAULT and TRY; in 'GENerous to a FAULT', stress the adjective and FAULT.",
+          "keyDifference": "Keep the dark /ɫ/; 'fot' without l is the usual error."
         },
-        "usageNotes": "本帖收的是动词义『挑剔、找茬』，海报 gloss 无误；但 fault 更常见的身份是名词『过错』：my fault 是美国人认错的口头禅。动词最地道的用法是否定式 can't fault（挑不出毛病）。"
+        "grammar": {
+          "structure": "Regular transitive verb and countable or uncountable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "fault",
+              "explanation": "Regular: faulted, faulting. Pattern: 'fault someone/something (for something / for doing something)'. Most often with negatives or modals: 'can't fault', 'hard to fault'."
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "fault",
+              "explanation": "Countable for a flaw (a fault in the design; everyone has faults); uncountable for responsibility (It's not my fault). Adjectives: faulty (of a machine), faultless."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a picky manager at a desk circling something on a printed report with a red pen while an exasperated employee stands beside him, bright office daylight, medium shot; no readable text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/fɔɫt/"
       }
     },
     {
       "id": "17",
       "word": "censure",
       "chinese": "谴责",
-      "ipa": "ˈsɛnʃɚ",
+      "ipa": "/ˈsɛnʃɚ/",
       "image": "vocab/blaming-words/17.webp",
       "analysis": {
-        "sense": "谴责、申斥；（议会等机构的）正式谴责决议。",
-        "definition": "To formally express strong disapproval, especially by an official body; as a noun, a formal statement of disapproval, such as a congressional censure.",
-        "forms": [
-          "censured",
-          "censuring",
-          "censures"
-        ],
-        "wordFamily": [
-          {
-            "word": "censure",
-            "pos": "noun",
-            "chinese": "谴责；谴责决议"
-          }
-        ],
-        "synonyms": [
-          "condemn",
-          "reprimand",
-          "rebuke"
-        ],
-        "antonyms": [
-          "praise",
-          "approve",
-          "honor"
-        ],
-        "confusables": [
-          "censor",
-          "census"
-        ],
-        "examples": [
-          "The House voted to censure the congressman for his remarks.",
-          "The board censured the executive over the scandal."
-        ],
-        "history": "源自拉丁语 censura（监察官的审查、评判），罗马监察官专管道德与人口审查，censure 从一开始就是『官方的道德审判』；美国国会沿用至今，众议院通过 censure 决议谴责议员，是仅次于开除的正式惩戒。",
-        "mnemonic": "censure 来自罗马监察官：官方盖章的谴责——美国众议院投票 censure 一名议员，就是这个词最真实的现场。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Censure' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "政治与机构正式用词，特指官方层面的公开谴责，常以决议形式出现；日常口语不用。"
-        },
+        "translation": "谴责；正式谴责",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，而国会谴责决议是极具美国特色的用法；海报 IPA 词尾为英式 ər，本卡按美式儿化读法 ˈsɛnʃɚ 收录。本帖中 censure 出现两次（左侧与底部），已合并为一条。",
+          "explanation": "Yes — 'censure' is standard American English, especially for the formal disapproval voted by Congress or other official bodies.",
           "evidence": [
-            "美国众议院 censure 决议是新闻中的标准政治术语",
-            "美式发音中词尾 -sure 读儿化的 /ʃɚ/"
+            "US news uses it for official actions: 'The House voted to censure the congressman.'",
+            "A censure is weaker than expulsion or impeachment; it is a formal statement of disapproval.",
+            "Learners often confuse it with 'censor' (to remove content); they are different words."
           ]
         },
+        "terms": [
+          {
+            "term": "censure",
+            "chinese": "谴责；正式谴责",
+            "ipa": "/ˈsɛnʃɚ/",
+            "originalMeaning": "To express strong, formal disapproval, especially by an official body; as a noun, such a formal statement of disapproval.",
+            "synonyms": [
+              "condemn",
+              "reprimand",
+              "rebuke",
+              "denounce"
+            ],
+            "antonyms": [
+              "commend",
+              "praise",
+              "endorse"
+            ],
+            "examples": [
+              "The medical board censured the doctor for overprescribing painkillers.",
+              "His remarks drew censure from both sides of the aisle."
+            ],
+            "historicalEvolution": "From Latin censura 'judgment, assessment', from censere 'to assess', the same root as 'censor' and 'census'. In English from the 1300s for a judgment, later for official reproof."
+          },
+          {
+            "term": "vote to censure",
+            "chinese": "投票通过谴责",
+            "ipa": "/ˈvoʊt tə ˈsɛnʃɚ/",
+            "originalMeaning": "Of a legislature or board: to pass a formal resolution officially disapproving of a member's conduct.",
+            "synonyms": [
+              "pass a censure resolution",
+              "formally reprimand"
+            ],
+            "antonyms": [
+              "vote to commend"
+            ],
+            "examples": [
+              "The House voted to censure the representative for his inflammatory posts.",
+              "The faculty senate voted to censure the president over the budget cuts."
+            ],
+            "historicalEvolution": "Censure votes have a long history in the US Congress, where they serve as a formal rebuke short of expulsion."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛn ʃɚ",
-          "fastIpa": "ˈsɛnʃɚ",
-          "notes": "重音在第一音节；-sure 读 /ʃɚ/ 带儿化音，不要读成『舒尔』的分离音。"
+          "slowIpa": "/ˈsɛn.ʃɚ/",
+          "fastIpa": "/ˈsɛnʃɚ/",
+          "carefulSpeakerGuide": "SEN-sher, stress on the first syllable. The 's' in the middle sounds like 'sh'. End with the American r-colored vowel /ɚ/.",
+          "fastSpeechFeatures": [
+            "The ending is one r-colored vowel /ɚ/ with no separate r."
+          ],
+          "intonationAndChunking": "In 'The House VOTED to CENsure him', stress VOT and CEN; 'to' reduces to 'tuh'.",
+          "keyDifference": "Say 'SEN-sher', not 'SEN-ser': 'censure' has /ʃ/, while 'censor' has /s/."
         },
-        "usageNotes": "censure 的招牌场景是美国国会：a vote of censure（谴责决议）。别和 censor（审查、删改）混——censor 管内容，censure 管人。本词在原帖出现两次，内容相同，已按规则合并为一条。"
+        "grammar": {
+          "structure": "Regular transitive verb and noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "censure",
+              "explanation": "Regular: censured, censuring. Pattern: 'censure someone (for something / for doing something)'. Typical subjects are official bodies: Congress, a board, a bar association."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "censure",
+              "explanation": "Uncountable for disapproval in general (drew public censure); countable for a formal act (a censure, a motion of censure). Do not confuse with the verb 'censor' (to suppress content)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a legislative chamber with members standing at their desks raising hands to vote while one isolated lawmaker sits with folded arms and a grim face, formal chamber lighting, wide shot; no text, letters, logos or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈsɛnʃɚ/"
       }
     },
     {
       "id": "18",
       "word": "defame",
       "chinese": "诽谤",
-      "ipa": "dɪˈfeɪm",
+      "ipa": "/dəˈfeɪm/",
       "image": "vocab/blaming-words/18.webp",
       "analysis": {
-        "sense": "诽谤、中伤；以不实言论损害他人名誉。",
-        "definition": "To damage someone's reputation by saying or writing false things about them; the general verb covering both spoken slander and written libel.",
-        "forms": [
-          "defamed",
-          "defaming",
-          "defames"
-        ],
-        "wordFamily": [
-          {
-            "word": "defamation",
-            "pos": "noun",
-            "chinese": "诽谤、中伤"
-          },
-          {
-            "word": "defamatory",
-            "pos": "adjective",
-            "chinese": "诽谤性的"
-          }
-        ],
-        "synonyms": [
-          "slander",
-          "malign",
-          "smear"
-        ],
-        "antonyms": [
-          "praise",
-          "honor",
-          "vindicate"
-        ],
-        "confusables": [
-          "fame",
-          "deface"
-        ],
-        "examples": [
-          "The actor sued the tabloid for defaming him.",
-          "She claimed her rival defamed her to win the contract."
-        ],
-        "history": "源自拉丁语 diffamare（散布坏名声），由 dis-（散开）加 fama（名声，与 fame 同根）构成，字面是『把坏名声散播出去』；名誉是 fame，毁掉它就是 de-fame，这个构词本身就是最好的定义。",
-        "mnemonic": "defame = de（去掉）加 fame（名声）：把一个人的好名声拿走——构词即定义，记住 fame 就记住 defame。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Defame' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻与法律语境的通用诽谤词，口语里也能用；比 slander 覆盖面更广，不分口头书面。"
-        },
+        "translation": "诽谤；中伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国诉讼中 defamation（诽谤）是统一的法律概念，defame 是其动词。海报 IPA 用无点 ı 简化写法，本卡按标准美式读法 dɪˈfeɪm 重标。",
+          "explanation": "Yes — 'defame' is standard American English, mainly in legal and formal contexts; the noun 'defamation' is more common than the verb.",
           "evidence": [
-            "美国诽谤诉讼以 defamation 为统称，defame 是报道中的常用动词",
-            "名人诉小报新闻中 defamed 是高频词"
+            "US lawsuits are filed for 'defamation', covering both slander and libel.",
+            "In everyday speech people say 'trash someone's reputation', 'smear' or 'slander'.",
+            "Used the same way in British English, where defamation law is notably stricter."
           ]
         },
+        "terms": [
+          {
+            "term": "defame",
+            "chinese": "诽谤；中伤",
+            "ipa": "/dɪˈfeɪm/",
+            "originalMeaning": "To damage someone's reputation by saying or writing false things about them. Formal and legal; covers both slander and libel.",
+            "synonyms": [
+              "slander",
+              "libel",
+              "smear",
+              "malign",
+              "vilify"
+            ],
+            "antonyms": [
+              "vindicate",
+              "praise",
+              "clear someone's name"
+            ],
+            "examples": [
+              "The restaurant owner claimed the fake reviews defamed her business.",
+              "He sued the network, saying the documentary defamed him by implying he took bribes."
+            ],
+            "historicalEvolution": "From Old French diffamer, from Latin diffamare 'to spread news of, especially bad news', from dis- plus fama 'report, reputation'. In English from around 1300."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈfeɪm",
-          "fastIpa": "dɪˈfeɪm",
-          "notes": "重音在第二音节；词头 de- 读 /dɪ/；-fame 与 fame 同音。"
+          "slowIpa": "/dɪ.ˈfeɪm/",
+          "fastIpa": "/dəˈfeɪm/",
+          "carefulSpeakerGuide": "dih-FAYM, stress on the second syllable. The first syllable is short and weak. Close the lips fully for the final m.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /də/."
+          ],
+          "intonationAndChunking": "In 'The ARticle deFAMED him', stress AR and FAME.",
+          "keyDifference": "Stress FAME and keep the first syllable light; 'DEE-fame' is wrong."
         },
-        "usageNotes": "defame 是诽谤家族的总称：口头是 slander、书面是 libel，统称 defamation。名词 defamation 在美国法律新闻里出现频率比动词还高，一并记住。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "defame",
+              "explanation": "Regular: defamed, defaming. Takes a person or organization as object: 'defame someone', 'defame a company'. Noun: defamation (sue for defamation). Adjective: defamatory (defamatory statements)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a distressed restaurant owner standing in her empty dining room staring at a smartphone with a stricken expression, chairs stacked on tables behind her, soft evening window light, medium shot; no text, letters, logos or captions visible on the phone or anywhere; no illustration.",
+        "naturalSpeechIpa": "/dəˈfeɪm/"
       }
     }
   ]

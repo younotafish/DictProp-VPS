@@ -4,7 +4,6 @@ import { Virtuoso } from 'react-virtuoso';
 import type { ReviewRating, StoredItem } from '../../types';
 import { activateOnEnterOrSpace } from '../../components/activateOnKey';
 import { SentenceSpeakerButton } from '../../components/SentenceSpeakerButton';
-import { REGISTER_PRESENTATION } from '../../components/WordAnalysisView';
 import type { SpeakHandle } from '../../services/neuralTts';
 import { SRSAlgorithm } from '../../services/srsAlgorithm';
 import { acceptListReview } from '../../services/actionGuards';
@@ -90,12 +89,7 @@ export const VocabWordRow = React.memo(function VocabWordRow({
             )}
             <p className="text-lg font-bold leading-snug text-slate-900 sm:text-xl">{word.word}</p>
             <p className="mt-0.5 break-words font-mono text-[11px] leading-relaxed text-indigo-700 sm:text-xs">{word.ipa}</p>
-            <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-              <span lang="zh-CN" className="text-sm text-slate-700">{word.chinese}</span>
-              <span lang="zh-CN" className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${REGISTER_PRESENTATION[word.analysis.register.level]}`}>
-                {word.analysis.register.level}
-              </span>
-            </div>
+            <p lang="zh-CN" className="mt-1.5 text-sm text-slate-700">{word.chinese}</p>
             <div className="mt-2 flex items-center gap-1">
               <ReviewStatePill state={state} masteryPercent={masteryPercent} />
               <div className="ml-auto flex shrink-0 items-center gap-0.5">

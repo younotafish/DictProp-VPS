@@ -12,1114 +12,1471 @@
       "id": "01",
       "word": "oliguria",
       "chinese": "少尿",
-      "ipa": "ˌɑləˈɡʊriə",
+      "ipa": "/ˌɑləˈɡjʊriə/",
       "image": "vocab/urinary-system/01.webp",
       "analysis": {
-        "sense": "A medical condition in which a person produces much less urine than normal, often a warning sign of kidney trouble or dehydration.",
-        "definition": "Abnormally low urine output — in adults, roughly less than 400–500 milliliters a day — usually signaling dehydration, poor kidney blood flow, or kidney injury.",
-        "examples": [
-          "The patient developed oliguria after the surgery, so the team watched his kidneys closely.",
-          "Severe dehydration can cause oliguria, which is why fluids were started right away."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "oliguric",
-            "pos": "adjective",
-            "chinese": "少尿的"
-          }
-        ],
-        "synonyms": [
-          "low urine output"
-        ],
-        "antonyms": [
-          "polyuria"
-        ],
-        "confusables": [
-          "polyuria"
-        ],
-        "history": "源自希腊语 oligos（少的）加 ouron（尿）再加名词后缀 -ia（状态）；字面就是『尿少的状态』，是现代医学按希腊语构词法造出的标准术语。",
-        "mnemonic": "oliguria 拆开记：olig- 是『少』（和 oligarchy 寡头同根），-uria 是『尿』——尿变少，就是少尿。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Oliguria' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "临床术语，病历、查房和肾内科讨论里用；日常说尿少，美国人会说 I'm barely peeing 或 low urine output。"
-        },
+        "translation": "少尿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用拼写与读法；美国病历里 oliguria 是标准写法。",
+          "explanation": "Yes — 'oliguria' is the standard medical term in American hospitals, but it is strictly clinical; patients and everyday speakers say 'low urine output' or 'not peeing much'.",
           "evidence": [
-            "美国肾内科病历常用 oliguria 与 anuria（无尿）对照记录尿量",
-            "美式读法重音在 -gur-，首音节读 /ɑ/"
+            "Doctors and nurses write it in charts and say 'the patient is oliguric'.",
+            "A layperson would say 'I'm barely peeing' or 'my urine output is down'.",
+            "The same Greek-Latin term is used in British medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "oliguria",
+            "chinese": "少尿",
+            "ipa": "/ˌɑlɪˈɡjʊriə/",
+            "originalMeaning": "Abnormally low production of urine, in adults roughly under 400 milliliters a day, often a sign of dehydration or kidney injury. Clinical register only.",
+            "synonyms": [
+              "low urine output",
+              "decreased urine output"
+            ],
+            "antonyms": [
+              "polyuria"
+            ],
+            "examples": [
+              "The ICU team noticed oliguria within hours of the patient's surgery.",
+              "Severe vomiting left the toddler dehydrated, and the doctor was worried about oliguria."
+            ],
+            "historicalEvolution": "Modern medical Latin from Greek 'oligos', few or little, and 'ouron', urine, with the noun ending '-ia'. It entered English medical writing in the 1800s alongside related terms such as 'anuria' and 'polyuria'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɑ lə ˈɡʊ ri ə",
-          "fastIpa": "ˌɑləˈɡʊriə",
-          "notes": "重音在第三音节；开头的 o 美式读 /ɑ/，不要按海报上的英式标音读。注意三兄弟：oliguria 少尿、polyuria 多尿、anuria 无尿，程度依次不同。"
+          "slowIpa": "/ˌɑ.lɪ.ˈɡjʊ.ri.ə/",
+          "fastIpa": "/ˌɑləˈɡjʊriə/",
+          "carefulSpeakerGuide": "Five syllables: ah-lih-GYUR-ee-uh, main stress on GYUR. Some speakers begin with oh- instead of ah-. Put a y glide after the g, as in 'regular'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to schwa: ah-luh-GYUR-ee-uh.",
+            "The final -ia runs together as ee-uh."
+          ],
+          "intonationAndChunking": "Alone: oli-GUR-ia↘. In a phrase: signs of oli-GUR-ia↘.",
+          "keyDifference": "Stress GYUR and keep the y glide: ah-lih-GYUR-ee-uh, not 'o-li-gu-ri-a' with even syllables."
         },
-        "usageNotes": "⚠️ 海报标音为英式且音素有误，已按美式 ˌɑləˈɡʊriə 重标。oliguria 是症状/体征名，不是病名本身，背后原因要另行诊断。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "oliguria",
+              "explanation": "Used without an article: 'develop oliguria', 'signs of oliguria'. Adjective: oliguric ('an oliguric patient'). Related terms: anuria (no urine), polyuria (too much urine)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital ICU, a nurse in blue scrubs examines a nearly empty urine collection bag hanging from the side of a patient's bed and makes a note on a tablet, cool clinical lighting, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɑləˈɡjʊriə/"
       }
     },
     {
       "id": "02",
       "word": "kidney",
       "chinese": "肾脏",
-      "ipa": "ˈkɪdni",
+      "ipa": "/ˈkɪdni/",
       "image": "vocab/urinary-system/02.webp",
       "analysis": {
-        "sense": "One of the two bean-shaped organs in the lower back that filter blood, remove waste, and make urine.",
-        "definition": "Either of a pair of organs that clean the blood, balance fluids and salts, and produce urine; also used for the same organ in animals as food.",
-        "examples": [
-          "One kidney can usually do the work of two.",
-          "He donated a kidney to his sister last year."
-        ],
-        "forms": [
-          "kidneys"
-        ],
-        "wordFamily": [
-          {
-            "word": "kidney bean",
-            "pos": "noun",
-            "chinese": "腰豆；芸豆"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "kidney bean"
-        ],
-        "history": "源自中古英语 kidenei，来源不完全确定，一说与古英语 cwið（子宫、腹部）有关；这个词在英语里历史很久，形状像豆子，所以 kidney bean（腰豆）也由此得名。",
-        "mnemonic": "kidney 的形状就是一颗大腰豆：记住 kidney bean 的样子，就记住了肾脏的位置和形状。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Kidney' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与医学都用，是人体器官的基础词；美国人谈捐肾、肾结石时都直接说 kidney。"
-        },
+        "translation": "肾；肾脏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国器官捐献与肾病宣传里 kidney 是核心词。",
+          "explanation": "Yes — 'kidney' is the everyday word in American English, used by doctors and patients alike; 'renal' is its medical adjective.",
           "evidence": [
-            "美国常见说法 kidney donor（肾脏捐献者）",
-            "kidney stone（肾结石）是美国急诊高频词"
+            "Common everyday phrases: 'kidney stones', 'kidney disease', 'kidney transplant'.",
+            "Doctors who treat kidneys are called nephrologists, but patients say 'my kidney doctor'.",
+            "In food, Americans know 'kidney beans' far better than kidney meat, which is more British (steak and kidney pie)."
           ]
         },
+        "terms": [
+          {
+            "term": "kidney",
+            "chinese": "肾；肾脏",
+            "ipa": "/ˈkɪdni/",
+            "originalMeaning": "Either of the two bean-shaped organs in the back of the abdomen that filter waste from the blood, balance fluids and salts, and produce urine.",
+            "synonyms": [
+              "renal organ"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She donated a kidney to her younger brother last year.",
+              "Drinking enough water is good for your kidneys."
+            ],
+            "historicalEvolution": "From Middle English 'kidenei', of uncertain origin; the second part may be 'ey', an old word for egg, from the organ's shape. The first part is unexplained."
+          },
+          {
+            "term": "kidney stone",
+            "chinese": "肾结石",
+            "ipa": "/ˈkɪdni ˌstoʊn/",
+            "originalMeaning": "A small, hard mineral deposit that forms in the kidney and can cause severe pain as it passes through the urinary tract.",
+            "synonyms": [
+              "renal calculus",
+              "nephrolith"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He ended up in the ER with a kidney stone, saying it was the worst pain of his life.",
+              "Her doctor told her to cut back on salt to prevent another kidney stone."
+            ],
+            "historicalEvolution": "A plain descriptive compound used since at least the 1700s; doctors use the Latin 'renal calculus' in formal writing, but 'kidney stone' is universal in American speech."
+          },
+          {
+            "term": "kidney failure",
+            "chinese": "肾衰竭",
+            "ipa": "/ˈkɪdni ˌfeɪljɚ/",
+            "originalMeaning": "A condition in which the kidneys can no longer filter the blood adequately, requiring dialysis or a transplant when it becomes severe.",
+            "synonyms": [
+              "renal failure",
+              "end-stage renal disease"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Untreated diabetes and high blood pressure are leading causes of kidney failure.",
+              "After his kidney failure, he went to dialysis three times a week."
+            ],
+            "historicalEvolution": "The phrase became standard in the 1900s as modern medicine identified chronic kidney disease; clinicians increasingly say 'kidney failure' rather than 'renal failure' to patients."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɪd ni",
-          "fastIpa": "ˈkɪdni",
-          "notes": "两音节，重音在第一音节；kid 读 /kɪd/ 短音，别读成『基德尼』的长音。"
+          "slowIpa": "/ˈkɪd.ni/",
+          "fastIpa": "/ˈkɪdni/",
+          "carefulSpeakerGuide": "Two syllables: KID-nee, stress on KID. Short i as in 'sit', not a long ee. The d is closed before the n, without adding a vowel ('ki-de-ni').",
+          "fastSpeechFeatures": [
+            "The d has nasal release: the air goes out through the nose straight into n.",
+            "In 'kidney stone' the final ee links straight into st."
+          ],
+          "intonationAndChunking": "Alone: KID-ney↘. In compounds the first word keeps the stress: KID-ney stone↘ / KID-ney failure↘ / a KID-ney transplant↘.",
+          "keyDifference": "No vowel between d and n: KID-nee, not 'ki-de-nee'."
         },
-        "usageNotes": "常用搭配：kidney stone 肾结石、kidney failure 肾衰竭、kidney transplant 肾移植。复数 kidneys；一侧用 left/right kidney。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "kidney",
+              "explanation": "Plural: kidneys. Usually with a possessive or article: 'my kidneys', 'a donated kidney'. Often used as a noun modifier ('kidney function', 'kidney disease'); the adjective in medical language is 'renal'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright exam room, a doctor points to an anatomical kidney model on the desk while explaining to a middle-aged male patient who listens attentively, soft window light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɪdni/"
       }
     },
     {
       "id": "03",
       "word": "ureter",
       "chinese": "输尿管",
-      "ipa": "jʊˈritɚ",
+      "ipa": "/ˈjʊrəɾɚ/",
       "image": "vocab/urinary-system/03.webp",
       "analysis": {
-        "sense": "The tube that carries urine from each kidney down to the bladder.",
-        "definition": "A narrow muscular tube on each side of the body that moves urine from the kidney's renal pelvis into the urinary bladder by peristalsis.",
-        "examples": [
-          "A kidney stone got stuck in his ureter and caused severe pain.",
-          "The surgeon carefully avoided the ureter during the operation."
-        ],
-        "forms": [
-          "ureters"
-        ],
-        "wordFamily": [
-          {
-            "word": "ureteral",
-            "pos": "adjective",
-            "chinese": "输尿管的"
-          },
-          {
-            "word": "ureteric",
-            "pos": "adjective",
-            "chinese": "输尿管的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "urethra"
-        ],
-        "history": "源自希腊语 oureter（输尿管），来自 ouron（尿）；它和 urethra（尿道）同源但指不同管道——ureter 在肾与膀胱之间，urethra 在膀胱之后。",
-        "mnemonic": "ureter 记成『尿的电梯』：尿从肾坐这根管子下行到膀胱；它在体内（-er 在里面运送），urethra 负责最后排出。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Ureter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖与泌尿外科术语；日常对话里美国人一般只说 the tube from the kidney to the bladder。"
-        },
+        "translation": "输尿管",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用；美式读法词尾带儿化音 /tɚ/。",
+          "explanation": "Yes — 'ureter' is the standard anatomical term in American medicine; ordinary speakers rarely use it and often confuse it with 'urethra'.",
           "evidence": [
-            "美国泌尿外科病历常用 ureteral stone（输尿管结石）",
-            "美式发音词尾 -ter 读 /tɚ/ 带 r 音"
+            "Patients hear it most in connection with kidney stones getting stuck in the ureter.",
+            "Many Americans mix up 'ureter' and 'urethra', so doctors often add 'the tube from the kidney to the bladder'.",
+            "Same term in British medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "ureter",
+            "chinese": "输尿管",
+            "ipa": "/ˈjʊrətɚ/",
+            "originalMeaning": "Either of the two narrow muscular tubes that carry urine from each kidney down to the bladder. Anatomical register.",
+            "synonyms": [
+              "urinary duct"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The scan showed a small stone lodged in her left ureter.",
+              "The surgeon placed a stent to keep the ureter open while it healed."
+            ],
+            "historicalEvolution": "From Greek 'ourētēr', from 'ourein', to urinate, through modern Latin. It has been used in English anatomy since the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jʊ ˈri tɚ",
-          "fastIpa": "jʊˈritɚ",
-          "notes": "重音在第二音节；词尾 -ter 美式读儿化 /tɚ/，海报标音的长音 /iː/ 已改短。最易混的是 urethra（尿道）：ureter 是两条、通膀胱；urethra 是一条、通体外。"
+          "slowIpa": "/ˈjʊ.rə.tɚ/",
+          "fastIpa": "/ˈjʊrəɾɚ/",
+          "carefulSpeakerGuide": "Three syllables: YUR-uh-ter, stress on YUR. Some doctors say yuh-REE-ter; both are standard. Begin with y as in 'you'. End with an American r.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: YUR-uh-der.",
+            "The middle e reduces to schwa."
+          ],
+          "intonationAndChunking": "Alone: U-re-ter↘. In a phrase: a stone in the U-reter↘.",
+          "keyDifference": "Keep it distinct from urethra: YUR-uh-ter ends in -ter, urethra ends in -thruh."
         },
-        "usageNotes": "⚠️ 本词与 urethra 只差几个字母，是本主题最容易混的一对，记牢位置：kidney → ureter → bladder → urethra。结石卡在 ureter 是经典急腹痛原因。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ureter",
+              "explanation": "Plural: ureters (each person has two). Typically with 'the', 'left' or 'right': 'the right ureter'. Adjective: ureteral (preferred in the US) or ureteric (more British)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a urologist in a white coat points with a pen to the tube running from the kidney to the bladder on a life-size anatomical torso model, a female patient leaning in to look, bright clinic lighting, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjʊrəɾɚ/"
       }
     },
     {
       "id": "04",
       "word": "bladder",
       "chinese": "膀胱",
-      "ipa": "ˈblædɚ",
+      "ipa": "/ˈblæɾɚ/",
       "image": "vocab/urinary-system/04.webp",
       "analysis": {
-        "sense": "The stretchy muscular sac in the pelvis that stores urine until it is released.",
-        "definition": "A hollow muscular organ that collects and holds urine from the kidneys before urination; the word can also mean any similar inflatable bag.",
-        "examples": [
-          "Wait, I need a bathroom — my bladder is full.",
-          "The doctor checked his bladder with an ultrasound."
-        ],
-        "forms": [
-          "bladders"
-        ],
-        "wordFamily": [
-          {
-            "word": "gallbladder",
-            "pos": "noun",
-            "chinese": "胆囊"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "gallbladder"
-        ],
-        "history": "源自古英语 blædre（囊、膀胱），本义就是『可以充气的囊』；所以 bladder 既指膀胱，也能指球胆、水袋这类充气囊。",
-        "mnemonic": "bladder 和 blow（吹）画面相通：像气球一样能胀大的囊——装满尿时胀起来的，就是膀胱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Bladder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与医学都用；美国人口语常说 My bladder is about to burst 表示尿急。"
-        },
+        "translation": "膀胱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法词尾 -der 读儿化 /dɚ/。",
+          "explanation": "Yes — 'bladder' is the everyday word for this organ in American English, used by doctors and in casual talk.",
           "evidence": [
-            "美国口语 I have a small bladder（我总想上厕所）",
-            "医学说法 urinary bladder 是正式全称"
+            "Everyday phrases: 'I have a small bladder', 'a full bladder', 'a bladder infection'.",
+            "Drug ads for 'overactive bladder' are common on American TV.",
+            "Also used for other inflatable sacs, such as the bladder inside a football or a hydration pack."
           ]
         },
+        "terms": [
+          {
+            "term": "bladder",
+            "chinese": "膀胱",
+            "ipa": "/ˈblædɚ/",
+            "originalMeaning": "The hollow, stretchy muscular organ in the lower abdomen that stores urine from the kidneys until it is released. Also a general word for an inflatable sac.",
+            "synonyms": [
+              "urinary bladder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I have a tiny bladder, so I always book an aisle seat.",
+              "Don't drink a big coffee before the movie unless you want a full bladder halfway through."
+            ],
+            "historicalEvolution": "From Old English 'blǣdre', related to 'blow' through a Germanic root meaning to swell or inflate. It has meant this organ and, by extension, any inflatable bag since the earliest records."
+          },
+          {
+            "term": "bladder infection",
+            "chinese": "膀胱感染",
+            "ipa": "/ˈblædɚ ɪnˌfɛkʃən/",
+            "originalMeaning": "An infection of the bladder, usually bacterial, causing burning and frequent urination; the everyday American term for what doctors call cystitis or a UTI.",
+            "synonyms": [
+              "UTI",
+              "urinary tract infection",
+              "cystitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She went to urgent care for a bladder infection and got a three-day antibiotic.",
+              "Cranberry juice won't cure a bladder infection, despite what people say."
+            ],
+            "historicalEvolution": "A descriptive phrase that became the common lay term in the 1900s; 'UTI' has become just as frequent in American speech since the late 1900s."
+          },
+          {
+            "term": "overactive bladder",
+            "chinese": "膀胱过度活动症",
+            "ipa": "/ˌoʊvɚˈæktɪv ˈblædɚ/",
+            "originalMeaning": "A condition that causes a sudden, frequent urge to urinate, sometimes with leaking. A familiar term from American drug advertising.",
+            "synonyms": [
+              "OAB",
+              "urge incontinence"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The TV commercial promised relief for overactive bladder.",
+              "Her doctor said cutting back on caffeine might help her overactive bladder."
+            ],
+            "historicalEvolution": "The term was standardized by urologists in the late 1990s and 2000s and popularized by pharmaceutical advertising in the US."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈblæ dɚ",
-          "fastIpa": "ˈblædɚ",
-          "notes": "重音在第一音节；词尾 -der 美式读 /dɚ/ 儿化弱读，海报标音已按美式收录。"
+          "slowIpa": "/ˈblæ.dɚ/",
+          "fastIpa": "/ˈblæɾɚ/",
+          "carefulSpeakerGuide": "Two syllables: BLAD-er, stress on BLAD. The vowel is open a as in 'cat', with the jaw dropped, not 'bled'. Pronounce bl as one cluster, with no vowel in between.",
+          "fastSpeechFeatures": [
+            "The d between vowels becomes a flap, so 'bladder' and 'blatter' sound alike.",
+            "The final -er is an r-colored schwa /ɚ/."
+          ],
+          "intonationAndChunking": "Alone: BLAD-der↘. In phrases: a full BLAD-der↘ / BLAD-der infection↘ / overactive BLAD-der↘.",
+          "keyDifference": "Open the vowel wide: BLAD, not 'bled' or 'blah'."
         },
-        "usageNotes": "正式全称是 urinary bladder；单说 bladder 在身体语境里默认就是膀胱。别和 gallbladder（胆囊）混，那是肝下面的消化器官。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bladder",
+              "explanation": "Plural: bladders. Usually 'my bladder', 'a full bladder', 'a weak bladder'. Common as a modifier: 'bladder control', 'bladder cancer'. Note the double d."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a long road trip, a woman in the passenger seat of a car anxiously points toward an approaching highway rest stop exit while the driver laughs, daytime light through the windshield, medium shot from the back seat. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈblæɾɚ/"
       }
     },
     {
       "id": "05",
       "word": "incontinence",
       "chinese": "失禁",
-      "ipa": "ɪnˈkɑntənəns",
+      "ipa": "/ɪnˈkɑnʔnəns/",
       "image": "vocab/urinary-system/05.webp",
       "analysis": {
-        "sense": "Loss of control over urination or bowel movements — urine or stool leaks when it shouldn't.",
-        "definition": "Inability to control the bladder or bowels, causing involuntary leakage of urine (urinary incontinence) or stool (fecal incontinence).",
-        "examples": [
-          "Urinary incontinence is common after childbirth, and pelvic exercises can help.",
-          "The clinic treats incontinence with therapy, not just pads."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "incontinent",
-            "pos": "adjective",
-            "chinese": "失禁的"
-          },
-          {
-            "word": "continence",
-            "pos": "noun",
-            "chinese": "自制；节制"
-          }
-        ],
-        "synonyms": [
-          "leakage"
-        ],
-        "antonyms": [
-          "continence"
-        ],
-        "confusables": [
-          "inconvenience"
-        ],
-        "history": "源自拉丁语 incontinentia（不能自制），由 in-（不）加 continere（握住、控制）构成；字面是『握不住』——控制不住排尿排便，就是失禁。",
-        "mnemonic": "incontinence = in（不）+ continence（控制住）：括约肌『控制不住』了，就是失禁。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Incontinence' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "临床与护理用语，语气正式委婉；日常美国人更常直白地说 leaks 或 can't hold it。"
-        },
+        "translation": "失禁；尿失禁",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用；美式读法第二音节读 /kɑ/，不是英式 /kɒ/。",
+          "explanation": "Yes — 'incontinence' is the standard American term, used by doctors and on products in drugstores; casually people say 'bladder leaks' or 'bladder control problems'.",
           "evidence": [
-            "美国医疗产品广告常用 urinary incontinence 全称",
-            "美式发音 con 读 /kɑn/"
+            "Drugstore aisles carry 'incontinence products' and 'bladder control pads'.",
+            "Doctors distinguish 'urinary incontinence' from 'fecal incontinence'.",
+            "Ads often use softer phrases such as 'light bladder leakage'."
           ]
         },
+        "terms": [
+          {
+            "term": "incontinence",
+            "chinese": "失禁",
+            "ipa": "/ɪnˈkɑntənəns/",
+            "originalMeaning": "Inability to control the bladder or bowels, so urine or stool leaks involuntarily. Neutral medical term; an older sense, lack of self-restraint, is now rare.",
+            "synonyms": [
+              "bladder leakage",
+              "loss of bladder control"
+            ],
+            "antonyms": [
+              "continence"
+            ],
+            "examples": [
+              "Many women experience some incontinence after giving birth.",
+              "The nursing home stocks incontinence pads for residents who need them."
+            ],
+            "historicalEvolution": "From Latin 'incontinentia', lack of self-restraint, from 'in-', not, and 'continere', to hold together. It entered English in the 1300s for lack of moral restraint, and the bodily medical sense became dominant from the 1700s."
+          },
+          {
+            "term": "urinary incontinence",
+            "chinese": "尿失禁",
+            "ipa": "/ˈjʊrəˌnɛri ɪnˈkɑntənəns/",
+            "originalMeaning": "Involuntary leakage of urine, the most common form of incontinence, especially among older adults and women after childbirth.",
+            "synonyms": [
+              "bladder leakage",
+              "loss of bladder control"
+            ],
+            "antonyms": [
+              "bladder control"
+            ],
+            "examples": [
+              "Pelvic floor exercises can help with mild urinary incontinence.",
+              "Urinary incontinence is common, but many people are too embarrassed to tell their doctor."
+            ],
+            "historicalEvolution": "The phrase became standard in twentieth-century medicine to separate leakage of urine from fecal incontinence."
+          },
+          {
+            "term": "stress incontinence",
+            "chinese": "压力性尿失禁",
+            "ipa": "/ˈstrɛs ɪnˌkɑntənəns/",
+            "originalMeaning": "Leakage of urine when pressure on the bladder rises, such as when coughing, sneezing, laughing or lifting. 'Stress' here means physical pressure, not anxiety.",
+            "synonyms": [
+              "stress urinary incontinence"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She has a little stress incontinence, so she avoids jumping jacks.",
+              "Stress incontinence often improves with physical therapy for the pelvic floor."
+            ],
+            "historicalEvolution": "A clinical term from mid-twentieth-century urology, using 'stress' in its engineering sense of physical force."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈkɑn tə nəns",
-          "fastIpa": "ɪnˈkɑntənəns",
-          "notes": "重音在第二音节；con 美式读 /kɑ/，海报上的英式 /ɒ/ 已改。医学上要分清 urinary incontinence（尿失禁）与 fecal incontinence（大便失禁）。"
+          "slowIpa": "/ɪn.ˈkɑn.tə.nəns/",
+          "fastIpa": "/ɪnˈkɑnʔnəns/",
+          "carefulSpeakerGuide": "Four syllables: in-KAHN-tuh-nunce, stress on KAHN. The vowel is the ah of 'father'. The last two syllables are weak schwas. End with ns, not n.",
+          "fastSpeechFeatures": [
+            "The t before the weak syllable often becomes a glottal stop or disappears: in-KAHN-nunce.",
+            "Both final syllables reduce to schwa."
+          ],
+          "intonationAndChunking": "Alone: in-CON-tinence↘. In phrases: urinary in-CON-tinence↘ / STRESS incontinence↘ (in this compound, stress moves to the first word).",
+          "keyDifference": "Stress CON and reduce the rest: in-KAHN-tuh-nunce, not 'in-con-ti-NENCE'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『失禁』，本卡保留并在释义里分清尿失禁与大便失禁；本主题语境默认指尿失禁。形容词是 incontinent。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "incontinence",
+              "explanation": "No plural: 'suffer from incontinence', 'treat incontinence'. Adjective: incontinent ('an incontinent patient'). Antonyms: continence, continent. Typically modified by type: 'urinary', 'fecal', 'stress', 'urge'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a physical therapy clinic, a female therapist coaches an older woman lying on a treatment mat through a pelvic floor exercise, calm bright room with natural light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈkɑnʔnəns/"
       }
     },
     {
       "id": "06",
       "word": "urethra",
       "chinese": "尿道",
-      "ipa": "jʊˈriθrə",
+      "ipa": "/jəˈriθrə/",
       "image": "vocab/urinary-system/06.webp",
       "analysis": {
-        "sense": "The tube that carries urine from the bladder out of the body.",
-        "definition": "The duct through which urine leaves the bladder and exits the body; in males it also carries semen.",
-        "examples": [
-          "The catheter is passed through the urethra into the bladder.",
-          "Burning during urination can mean the urethra is inflamed."
-        ],
-        "forms": [
-          "urethras",
-          "urethrae"
-        ],
-        "wordFamily": [
-          {
-            "word": "urethral",
-            "pos": "adjective",
-            "chinese": "尿道的"
-          },
-          {
-            "word": "urethritis",
-            "pos": "noun",
-            "chinese": "尿道炎"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "ureter"
-        ],
-        "history": "源自希腊语 ourethra（尿道），来自 ouron（尿）；解剖学沿用希腊语原名，与 ureter（输尿管）同源不同道，位置一前一后。",
-        "mnemonic": "urethra 是尿的『出口匝道』：膀胱之后最后一截通向体外的管子，词尾 -thra 读出气声 /θ/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Urethra' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖与临床术语；日常美国人很少说这个词，一般只说尿道不舒服时由医生说出。"
-        },
+        "translation": "尿道",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用拼写一致（urethra，不写作 urethre）。",
+          "explanation": "Yes — 'urethra' is the standard anatomical term in American English, used by doctors and in health information; casual speakers seldom say it.",
           "evidence": [
-            "美国临床常用 urethral catheter（经尿道导管）",
-            "复数可作 urethras 或拉丁式 urethrae"
+            "Health sites explain UTIs as bacteria entering through the urethra.",
+            "Often confused with 'ureter' by laypeople.",
+            "Same term in British medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "urethra",
+            "chinese": "尿道",
+            "ipa": "/jʊˈriθrə/",
+            "originalMeaning": "The tube through which urine passes from the bladder out of the body; in males it also carries semen.",
+            "synonyms": [
+              "urinary canal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Women get more UTIs partly because the female urethra is so short.",
+              "The doctor used a thin scope to check the urethra for narrowing."
+            ],
+            "historicalEvolution": "From Greek 'ourēthra', from 'ourein', to urinate, through late Latin. It has been used in English anatomical writing since the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jʊ ˈri θrə",
-          "fastIpa": "jʊˈriθrə",
-          "notes": "重音在第二音节；th 读清辅音 /θ/，中间的长音海报标 /iː/，美式收作 /i/。位置记牢：它是膀胱通向体外的最后一段。"
+          "slowIpa": "/jʊ.ˈri.θrə/",
+          "fastIpa": "/jəˈriθrə/",
+          "carefulSpeakerGuide": "Three syllables: yuh-REE-thruh, stress on REE. Use a real th /θ/ with the tongue between the teeth, then r: not 'sr' or 'fr'. The last syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to yuh.",
+            "The thr cluster is pronounced as one movement: tongue between teeth, then pulled back for r."
+          ],
+          "intonationAndChunking": "Alone: u-RE-thra↘. In a phrase: through the u-RE-thra↘.",
+          "keyDifference": "Use θ in -thra: yuh-REE-thruh, not 'yu-REE-sra'."
         },
-        "usageNotes": "⚠️ 与 ureter（输尿管）严防混淆：ureter 在肾和膀胱之间，urethra 在膀胱和体外之间。本主题的 urethritis（尿道炎）就是 urethra 发炎。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "urethra",
+              "explanation": "Usually with 'the': 'the urethra'. Plural: urethras (also the Latin urethrae in technical writing). Adjective: urethral ('a urethral catheter'). Inflammation: urethritis."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a female doctor in a clinic office points to the lower urinary tract on a life-size anatomical pelvis model, explaining to a young woman seated across the desk, warm natural light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jəˈriθrə/"
       }
     },
     {
       "id": "07",
       "word": "vesicle",
       "chinese": "囊泡",
-      "ipa": "ˈvɛsɪkəl",
+      "ipa": "/ˈvɛsɪkɫ̩/",
       "image": "vocab/urinary-system/07.webp",
       "analysis": {
-        "sense": "A small fluid-filled sac or blister, in a cell, on the skin, or in an organ.",
-        "definition": "A small sac containing fluid — in biology, a tiny membrane-bound bubble inside a cell; in medicine, a small blister on the skin or mucosa.",
-        "examples": [
-          "The rash turned into tiny vesicles filled with clear fluid.",
-          "Cells move proteins around in small vesicles."
-        ],
-        "forms": [
-          "vesicles"
-        ],
-        "wordFamily": [
-          {
-            "word": "vesicular",
-            "pos": "adjective",
-            "chinese": "囊泡的；水疱的"
-          }
-        ],
-        "synonyms": [
-          "blister",
-          "sac"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "vesticle（误拼）"
-        ],
-        "history": "源自拉丁语 vesicula（小囊、水疱），是 vesica（膀胱、囊）的指小形式；字面就是『小号的囊』——从细胞内的小泡到皮肤小水疱都用它。",
-        "mnemonic": "vesicle 就是 mini 版的『囊』：把 bladder（大囊）缩小成一个小泡，就是 vesicle。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Vesicle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生物学与皮肤科术语；日常说水疱美国人更常用 blister，vesicle 偏专业。"
-        },
+        "translation": "囊泡；小泡",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英科学界通用；美式首音节读 /vɛ/，海报标音的 /e/ 已按美式收作 /ɛ/。",
+          "explanation": "Yes — 'vesicle' is a standard but purely technical term in American biology and medicine; it is not an everyday word, and it is not a name for the bladder.",
           "evidence": [
-            "美国皮肤科用 vesicle 描述带状疱疹等皮疹的小水疱",
-            "细胞生物学里 vesicle 是标准术语"
+            "In cell biology classes it means a tiny membrane sac inside a cell.",
+            "Dermatologists use it for a small fluid-filled blister; patients just say 'blister'.",
+            "In urology it appears mainly in 'seminal vesicle'; the bladder itself is the 'vesica' only in Latin anatomical names."
           ]
         },
+        "terms": [
+          {
+            "term": "vesicle",
+            "chinese": "囊泡；小泡",
+            "ipa": "/ˈvɛsɪkəl/",
+            "originalMeaning": "A small fluid-filled sac or cavity in the body: a membrane-bound bubble in a cell, a small skin blister, or a sac-like gland. Technical register.",
+            "synonyms": [
+              "sac",
+              "blister",
+              "cyst"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The rash started as clusters of tiny vesicles on his forearm.",
+              "In biology class we learned how vesicles carry proteins out of the cell."
+            ],
+            "historicalEvolution": "From Latin 'vesicula', a little bladder or blister, the diminutive of 'vesica', bladder. It entered English in the 1500s and was later adopted in cell biology for membrane-bound sacs."
+          },
+          {
+            "term": "seminal vesicle",
+            "chinese": "精囊",
+            "ipa": "/ˈsɛmənəl ˈvɛsɪkəl/",
+            "originalMeaning": "Either of two small glands behind the male bladder that produce much of the fluid in semen.",
+            "synonyms": [
+              "seminal gland"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The MRI showed that the cancer had not spread to the seminal vesicles.",
+              "The urologist explained that the seminal vesicles sit just behind the bladder."
+            ],
+            "historicalEvolution": "Named in anatomical Latin as 'vesiculae seminales' in the 1600s and later rendered into English as 'seminal vesicles'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɛ sɪ kəl",
-          "fastIpa": "ˈvɛsɪkəl",
-          "notes": "重音在第一音节；首音节读 /vɛ/ 短音。注意拼写是 vesicle，不是 vesticle。"
+          "slowIpa": "/ˈvɛ.sɪ.kəl/",
+          "fastIpa": "/ˈvɛsɪkɫ̩/",
+          "carefulSpeakerGuide": "Three syllables: VESS-ih-kul, stress on VESS. Start with v (teeth on lower lip), not w. The s is voiceless. End with a dark l, not 'o'.",
+          "fastSpeechFeatures": [
+            "The last syllable becomes a syllabic dark l: VESS-ih-kl.",
+            "The middle vowel is short and weak."
+          ],
+          "intonationAndChunking": "Alone: VES-icle↘. In a phrase: SEM-inal VES-icle↘ with the main fall on VES.",
+          "keyDifference": "Use a real v and a voiceless s: VESS-ih-kul, not 'wes-' or 'vez-'."
         },
-        "usageNotes": "⚠️ 海报标音首音节不规范，已重标 ˈvɛsɪkəl。本词在泌尿语境里可见于精囊（seminal vesicle）等结构名，核心义始终是『小囊、水疱』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vesicle",
+              "explanation": "Plural: vesicles. Adjective: vesicular ('a vesicular rash'). Commonly modified: 'synaptic vesicle', 'seminal vesicle'. Don't confuse it with 'vehicle', which it can sound like to learners."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dermatologist wearing gloves examines a cluster of tiny clear fluid-filled blisters on a patient's forearm with a magnifying lamp, bright clinical light, close-up on the arm and lamp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɛsɪkɫ̩/"
       }
     },
     {
       "id": "08",
       "word": "urine",
       "chinese": "尿液",
-      "ipa": "ˈjʊrən",
+      "ipa": "/ˈjʊrən/",
       "image": "vocab/urinary-system/08.webp",
       "analysis": {
-        "sense": "The yellowish fluid made by the kidneys and stored in the bladder until you pee.",
-        "definition": "The liquid waste produced by the kidneys, containing water, urea, and salts, passed out of the body through the urethra.",
-        "examples": [
-          "The nurse asked for a urine sample for the test.",
-          "Dark urine can be a sign you need more water."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "urinate",
-            "pos": "verb",
-            "chinese": "排尿"
-          },
-          {
-            "word": "urinary",
-            "pos": "adjective",
-            "chinese": "尿的；泌尿的"
-          },
-          {
-            "word": "urinal",
-            "pos": "noun",
-            "chinese": "小便池"
-          }
-        ],
-        "synonyms": [
-          "pee（口语）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "urea"
-        ],
-        "history": "源自拉丁语 urina（尿），经古法语 urine 进入英语；是医学与日常之间最中性的说法，比口语 pee 正式，比委婉说法得体。",
-        "mnemonic": "urine 记成『肾工厂的产品』：kidney 生产、bladder 仓储、urethra 出货——产品本身就是 urine。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Urine' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式，化验与医疗场合的标准词；美国日常口语更常说 pee，医生面前说 urine 最稳妥。"
-        },
+        "translation": "尿；尿液",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式常见读法 /ˈjʊrən/，词尾弱化。",
+          "explanation": "Yes — 'urine' is the standard neutral term in American English, used by doctors and in polite contexts; casual speech uses 'pee'.",
           "evidence": [
-            "美国体检常用 urine test / urine sample",
-            "美式发音词尾读 /rən/ 弱化带 r 音"
+            "At a doctor's office you are asked for a 'urine sample'.",
+            "Everyday speech prefers 'pee' (noun and verb); 'piss' is vulgar.",
+            "The verb is 'urinate' in formal use, 'pee' in casual use."
           ]
         },
+        "terms": [
+          {
+            "term": "urine",
+            "chinese": "尿；尿液",
+            "ipa": "/ˈjʊrən/",
+            "originalMeaning": "The yellowish liquid waste made by the kidneys, stored in the bladder, and passed out of the body. Neutral and polite; casual equivalent 'pee'.",
+            "synonyms": [
+              "pee"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Dark urine can be a sign that you're dehydrated.",
+              "The puppy left urine stains all over the new carpet."
+            ],
+            "historicalEvolution": "From Old French 'urine', from Latin 'urina', related to Greek 'ouron'. It entered English around 1300 and has always been the polite and medical word."
+          },
+          {
+            "term": "urine sample",
+            "chinese": "尿样",
+            "ipa": "/ˈjʊrən ˌsæmpəl/",
+            "originalMeaning": "A small amount of urine collected in a cup for medical or drug testing.",
+            "synonyms": [
+              "urine specimen"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse handed me a cup and asked for a urine sample.",
+              "The new job required a urine sample for a drug test."
+            ],
+            "historicalEvolution": "A descriptive phrase that became routine in twentieth-century clinical practice and workplace drug testing; 'specimen' is the more formal word."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈjʊ rən",
-          "fastIpa": "ˈjʊrən",
-          "notes": "两音节，重音在第一音节；词尾美式读 /rən/，海报标音的 /ɪn/ 已收作弱化音。正式场合用 urine，朋友间才用 pee。"
+          "slowIpa": "/ˈjʊ.rən/",
+          "fastIpa": "/ˈjʊrən/",
+          "carefulSpeakerGuide": "Two syllables: YUR-in, stress on YUR. It does not rhyme with 'wine': the ending is a weak -in. Begin with y as in 'you'.",
+          "fastSpeechFeatures": [
+            "The second syllable is weak, almost YUR-n.",
+            "In 'urine sample' the n links straight into s."
+          ],
+          "intonationAndChunking": "Alone: U-rine↘. In a phrase: a U-rine sample↘ with the stress on the first word.",
+          "keyDifference": "Say YUR-in, not 'yu-RINE' with a long i."
         },
-        "usageNotes": "化验搭配记牢：urine sample 尿样、urine test 尿检。形容词 urinary 是本主题的主题词根：urinary system 泌尿系统、urinary tract 尿路。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "urine",
+              "explanation": "No plural and no 'a': 'blood in the urine', 'a urine test' (here 'urine' is a modifier). Verb: urinate. Adjective: urinary ('urinary tract'). Casual alternatives: 'pee' (noun and verb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a clinic hallway, a nurse in scrubs hands a small empty plastic specimen cup to a male patient by a restroom door, bright even lighting, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjʊrən/"
       }
     },
     {
       "id": "09",
       "word": "ureteral",
       "chinese": "输尿管的",
-      "ipa": "jʊˈritərəl",
+      "ipa": "/jəˈriɾərəl/",
       "image": "vocab/urinary-system/09.webp",
       "analysis": {
-        "sense": "Relating to the ureter, the tube carrying urine from the kidney to the bladder.",
-        "definition": "Of or relating to a ureter — used in medical phrases such as ureteral stone, ureteral stent, and ureteral obstruction.",
-        "examples": [
-          "A ureteral stone can cause pain that comes in waves.",
-          "The doctor placed a ureteral stent to keep the tube open."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ureter",
-            "pos": "noun",
-            "chinese": "输尿管"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "urethral"
-        ],
-        "history": "由 ureter（输尿管，源自希腊语 oureter）加形容词后缀 -al（……的）构成；构词透明，就是『输尿管的』，多用于修饰结石、支架、梗阻等名词。",
-        "mnemonic": "ureteral = ureter + al：先认准名词 ureter（那根管子），加上 -al 就变成形容它的词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Ureteral' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "泌尿外科与影像报告用语，日常对话几乎不用；美国报告里 ureteral 与 ureteric 都可见，美式以 ureteral 为主。"
-        },
+        "translation": "输尿管的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英医学界通用，美式文献以 ureteral 为主拼法。",
+          "status": "american",
+          "explanation": "Yes — 'ureteral' is the form American doctors prefer; British medicine more often says 'ureteric'.",
           "evidence": [
-            "美国放射报告常用 ureteral obstruction（输尿管梗阻）",
-            "美式读法带儿化音 /tər/"
+            "American urology uses 'ureteral stent', 'ureteral stone', 'ureteral obstruction'.",
+            "British and Commonwealth sources frequently use 'ureteric' for the same things.",
+            "Purely clinical; laypeople say 'a stone in the ureter'."
           ]
         },
+        "terms": [
+          {
+            "term": "ureteral",
+            "chinese": "输尿管的",
+            "ipa": "/jʊˈritərəl/",
+            "originalMeaning": "Relating to the ureter, the tube that carries urine from a kidney to the bladder. Clinical adjective, used only before nouns.",
+            "synonyms": [
+              "ureteric"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ER doctor suspected a ureteral stone from the location of the pain.",
+              "Ureteral injuries are a rare complication of pelvic surgery."
+            ],
+            "historicalEvolution": "Formed in the 1800s from 'ureter' plus the adjective suffix '-al'. American medicine settled on 'ureteral' while British usage kept 'ureteric' more often."
+          },
+          {
+            "term": "ureteral stent",
+            "chinese": "输尿管支架",
+            "ipa": "/jʊˈritərəl ˈstɛnt/",
+            "originalMeaning": "A thin, flexible tube placed inside the ureter to keep urine flowing from the kidney to the bladder, often after a kidney stone is removed.",
+            "synonyms": [
+              "double-J stent"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He had a ureteral stent for a week after the stone was removed.",
+              "The ureteral stent can cause discomfort, but it is usually temporary."
+            ],
+            "historicalEvolution": "'Stent' comes from the name of the nineteenth-century English dentist Charles Stent, whose molding compound gave its name to supports in surgery. Ureteral stents came into routine use in the 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jʊ ˈri tə rəl",
-          "fastIpa": "jʊˈritərəl",
-          "notes": "重音仍在第二音节，和 ureter 一致；海报标音的长音已按美式收短。注意别和 urethral（尿道的）混：差一个字母，差一根管子。"
+          "slowIpa": "/jʊ.ˈri.tə.rəl/",
+          "fastIpa": "/jəˈriɾərəl/",
+          "carefulSpeakerGuide": "Four syllables: yuh-REE-ter-ul, stress on REE. Note that the stress shifts from the noun (YUR-uh-ter) to REE in the adjective. End with a dark l.",
+          "fastSpeechFeatures": [
+            "The t flaps: yuh-REE-der-ul.",
+            "The first syllable reduces to yuh."
+          ],
+          "intonationAndChunking": "Alone: u-RE-te-ral↘. In phrases: u-RE-teral STENT↘ / u-RE-teral STONE↘, with the final fall on the noun.",
+          "keyDifference": "Move the stress to REE in the adjective: yuh-REE-der-ul."
         },
-        "usageNotes": "⚠️ ureteral（输尿管的）与 urethral（尿道的）是本主题第二对易混词：前者管子在肾与膀胱之间，后者在膀胱与体外之间。"
+        "grammar": {
+          "structure": "Adjective (non-gradable, attributive)",
+          "points": [
+            {
+              "label": "Relational adjective",
+              "excerpt": "ureteral",
+              "explanation": "Used only before a noun ('ureteral stone'), never after a verb ('The stone is ureteral' sounds wrong). It has no comparative. Word family: ureter (noun), ureteric (British variant)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a urologist in scrubs holds up a thin, flexible plastic stent with curled ends in gloved hands, explaining it to a male patient seated on an exam table, bright clinical light, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jəˈriɾərəl/"
       }
     },
     {
       "id": "10",
       "word": "nephron",
       "chinese": "肾单位",
-      "ipa": "ˈnɛfrɑn",
+      "ipa": "/ˈnɛfrɑn/",
       "image": "vocab/urinary-system/10.webp",
       "analysis": {
-        "sense": "The tiny working unit of the kidney that filters blood and makes urine.",
-        "definition": "The microscopic structural and functional unit of the kidney — a glomerulus plus its tubule — where blood is filtered and urine begins to form; each kidney has about a million.",
-        "examples": [
-          "Each kidney contains around a million nephrons.",
-          "When nephrons are damaged, the kidneys filter less waste."
-        ],
-        "forms": [
-          "nephrons"
-        ],
-        "wordFamily": [
-          {
-            "word": "nephrology",
-            "pos": "noun",
-            "chinese": "肾内科学"
-          },
-          {
-            "word": "nephrologist",
-            "pos": "noun",
-            "chinese": "肾内科医生"
-          },
-          {
-            "word": "nephritis",
-            "pos": "noun",
-            "chinese": "肾炎"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "neuron"
-        ],
-        "history": "源自希腊语 nephros（肾脏）加表示单位的后缀；nephro- 是医学里『肾』的词根，nephrology（肾内科）、nephritis（肾炎）都从它来。",
-        "mnemonic": "nephron 里有 nephr-（肾）：一台『肾机器』由上百万个 nephron 小车间组成，车间就是肾单位。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Nephron' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生理学与肾内科术语；日常谈肾病美国人只说 kidneys，nephron 出现在科普与医学语境。"
-        },
+        "translation": "肾单位",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用；美式尾音节读 /frɑn/，不是英式 /frɒn/。",
+          "explanation": "Yes — 'nephron' is the standard term in American biology and medicine, familiar from high school and college science, but not an everyday word.",
           "evidence": [
-            "美国生理学教材标准句 the functional unit of the kidney",
-            "美式发音 nephron 尾音节用 /ɑ/"
+            "AP Biology and anatomy courses teach the nephron as the kidney's basic unit.",
+            "Doctors use it when explaining kidney damage ('you've lost nephrons').",
+            "Same term worldwide."
           ]
         },
+        "terms": [
+          {
+            "term": "nephron",
+            "chinese": "肾单位",
+            "ipa": "/ˈnɛfrɑn/",
+            "originalMeaning": "The microscopic working unit of the kidney, a glomerulus plus its tubule, which filters blood and forms urine; each kidney has about a million.",
+            "synonyms": [
+              "renal unit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Each nephron filters a tiny amount of blood, but together they handle about 180 liters a day.",
+              "Years of high blood pressure can slowly destroy nephrons."
+            ],
+            "historicalEvolution": "Coined in German in the 1920s from Greek 'nephros', kidney, with the ending '-on' as in 'neuron'. It entered English medical writing in the 1930s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnɛ frɑn",
-          "fastIpa": "ˈnɛfrɑn",
-          "notes": "重音在第一音节；尾音节美式读 /ɑn/，海报上的英式 /ɒ/ 已改。拼写 nephron 别和 neuron（神经元）混，两词只差一个字母。"
+          "slowIpa": "/ˈnɛf.rɑn/",
+          "fastIpa": "/ˈnɛfrɑn/",
+          "carefulSpeakerGuide": "Two syllables: NEF-rahn, stress on NEF. Short e as in 'bed'. The f is made with the teeth on the lower lip and goes straight into r, without an added vowel.",
+          "fastSpeechFeatures": [
+            "Some speakers reduce the second syllable to -run: NEF-run.",
+            "fr is one cluster with no vowel between."
+          ],
+          "intonationAndChunking": "Alone: NEPH-ron↘. In a phrase: each NEPH-ron↘ / the loop of HEN-le in the NEPH-ron↘.",
+          "keyDifference": "Don't insert a vowel between f and r: NEF-rahn, not 'ne-fu-ron'."
         },
-        "usageNotes": "⚠️ 海报标音为英式，已按美式 ˈnɛfrɑn 重标。一个 nephron = 肾小球 + 肾小管，是本主题 glomerulus 的上级单位。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "nephron",
+              "explanation": "Plural: nephrons. Used in science contexts: 'the nephron filters', 'loss of nephrons'. The prefix nephr- (kidney) also appears in nephrology, nephrologist and nephritis."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a university anatomy lecturer gestures at an enlarged physical model of a kidney's filtering unit on a lab bench while students in a lecture hall lean forward to look, bright fluorescent classroom light, medium-wide shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɛfrɑn/"
       }
     },
     {
       "id": "11",
       "word": "pelvis",
       "chinese": "骨盆",
-      "ipa": "ˈpɛlvɪs",
+      "ipa": "/ˈpɛɫvəs/",
       "image": "vocab/urinary-system/11.webp",
       "analysis": {
-        "sense": "The bowl-shaped bony structure at the base of the spine that supports the organs of the lower abdomen.",
-        "definition": "The basin-like ring of bones (hip bones, sacrum, coccyx) connecting the spine to the legs and protecting the bladder and other pelvic organs.",
-        "examples": [
-          "She fractured her pelvis in the car accident.",
-          "The bladder sits low in the pelvis, protected by bone."
-        ],
-        "forms": [
-          "pelvises",
-          "pelves"
-        ],
-        "wordFamily": [
-          {
-            "word": "pelvic",
-            "pos": "adjective",
-            "chinese": "骨盆的；盆腔的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 pelvis（盆、洗脸盆）；解剖学家看这圈骨头形状像一只盆，就直接拿『盆』命名——骨盆的字面意思就是盆。",
-        "mnemonic": "pelvis 的拉丁原义就是『盆』：想象一只骨头做的盆托着膀胱等器官，就是骨盆。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Pelvis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖与日常健康语境都用，属基础医学词；形容词 pelvic 在美国健康内容里很常见（pelvic floor 盆底）。"
-        },
+        "translation": "骨盆",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式首音节读 /pɛ/。",
+          "explanation": "Yes — 'pelvis' is the standard word in American English, used by doctors and ordinary speakers; casually people often say 'hips'.",
           "evidence": [
-            "美国女性健康高频词 pelvic floor（盆底）",
-            "pelvic exam（盆腔检查）是美国体检常用说法"
+            "Common medical phrases: 'a fractured pelvis', 'pelvic exam', 'pelvic floor'.",
+            "Laypeople often say 'my hips' for the same general area.",
+            "In urology 'renal pelvis' means the funnel inside the kidney, a separate structure."
           ]
         },
+        "terms": [
+          {
+            "term": "pelvis",
+            "chinese": "骨盆",
+            "ipa": "/ˈpɛlvəs/",
+            "originalMeaning": "The basin-shaped ring of bones at the base of the spine, made of the hip bones, sacrum and tailbone, that supports the bladder and other lower abdominal organs.",
+            "synonyms": [
+              "pelvic girdle",
+              "hips"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She broke her pelvis in a skiing accident and spent weeks on crutches.",
+              "The bladder sits low in the pelvis, just behind the pubic bone."
+            ],
+            "historicalEvolution": "From Latin 'pelvis', a basin, so named for the bony basin's shape. It was adopted in English anatomy in the 1600s."
+          },
+          {
+            "term": "renal pelvis",
+            "chinese": "肾盂",
+            "ipa": "/ˈrinəl ˈpɛlvəs/",
+            "originalMeaning": "The funnel-shaped cavity inside the kidney that collects urine and passes it into the ureter.",
+            "synonyms": [
+              "kidney pelvis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ultrasound showed that the renal pelvis was swollen from a blockage.",
+              "Urine collects in the renal pelvis before draining into the ureter."
+            ],
+            "historicalEvolution": "Uses 'pelvis' in its original Latin sense of a basin; the anatomical phrase has been used since the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɛl vɪs",
-          "fastIpa": "ˈpɛlvɪs",
-          "notes": "重音在第一音节；首音节读 /pɛ/ 短音，海报标音已重标。注意泌尿里还有 renal pelvis，那是『肾盂』，不是骨盆。"
+          "slowIpa": "/ˈpɛl.vəs/",
+          "fastIpa": "/ˈpɛɫvəs/",
+          "carefulSpeakerGuide": "Two syllables: PEL-vis, stress on PEL. Use a dark l at the end of the first syllable and a real v (teeth on lip). The second syllable is weak.",
+          "fastSpeechFeatures": [
+            "The l is dark, with the back of the tongue raised.",
+            "The second vowel reduces to schwa or a short i."
+          ],
+          "intonationAndChunking": "Alone: PEL-vis↘. In phrases: a broken PEL-vis↘ / RE-nal PEL-vis↘.",
+          "keyDifference": "Keep the dark l before v: PEL-vis, not 'pe-wis' or 'peo-vis'."
         },
-        "usageNotes": "⚠️ 重点区分：pelvis 单用指骨盆（海报 gloss 正确）；但 renal pelvis 是肾内收集尿液的漏斗区，中文是『肾盂』，见到 renal 修饰时不能译成骨盆。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pelvis",
+              "explanation": "Plural: pelvises (medical writing also uses Latin pelves). Usually 'the pelvis' or 'her pelvis'. Adjective: pelvic ('pelvic floor', 'pelvic pain'), more common than 'pelvis' as a modifier."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an orthopedic doctor in a white coat holds a life-size anatomical model of the bony pelvis, turning it to show a patient who sits on an exam table, bright clinic lighting, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɛɫvəs/"
       }
     },
     {
       "id": "12",
       "word": "glomerulus",
       "chinese": "肾小球",
-      "ipa": "ɡləˈmɛrjələs",
+      "ipa": "/ɡloʊˈmɛrələs/",
       "image": "vocab/urinary-system/12.webp",
       "analysis": {
-        "sense": "A tiny ball of capillaries inside a nephron where blood filtration begins.",
-        "definition": "A small tuft of capillaries at the start of a nephron, enclosed by Bowman's capsule, where blood pressure forces water and small solutes out of the blood to begin urine formation.",
-        "examples": [
-          "Damage to the glomerulus can let protein leak into the urine.",
-          "The glomerulus filters blood before it enters the tubule."
-        ],
-        "forms": [
-          "glomeruli"
-        ],
-        "wordFamily": [
-          {
-            "word": "glomerular",
-            "pos": "adjective",
-            "chinese": "肾小球的"
-          },
-          {
-            "word": "glomerulonephritis",
-            "pos": "noun",
-            "chinese": "肾小球肾炎"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "glomeruli（复数）"
-        ],
-        "history": "源自拉丁语 glomerulus（小球、小线团），是 glomus（线团）的指小形式；显微镜下这团毛细血管正像一团小毛线球，名字就是照样子取的。",
-        "mnemonic": "glomerulus 想象成一团小毛线球：血液流经这团『毛线』时被筛一遍，过滤就从这里开始。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Glomerulus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "肾内科与生理学核心术语，日常对话不用；其形容词 glomerular 出现在化验指标 GFR（肾小球滤过率）里。"
-        },
+        "translation": "肾小球",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用；美式读法带 /r/ 音，重音在第二音节。",
+          "explanation": "Yes — 'glomerulus' is the standard term in American medicine and biology; outside science and medicine it is rarely used.",
           "evidence": [
-            "美国化验单上的 GFR 全称含 glomerular（肾小球的）",
-            "美式发音 -mer- 带 r 音"
+            "Doctors refer to it through kidney tests such as GFR, the glomerular filtration rate.",
+            "Kidney diseases are named from it: glomerulonephritis.",
+            "Same Latin term worldwide."
           ]
         },
+        "terms": [
+          {
+            "term": "glomerulus",
+            "chinese": "肾小球",
+            "ipa": "/ɡləˈmɛrjələs/",
+            "originalMeaning": "A tiny ball of capillaries at the start of each nephron, inside Bowman's capsule, where blood pressure pushes water and small molecules out of the blood to begin forming urine.",
+            "synonyms": [
+              "renal corpuscle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Protein in the urine can mean the glomeruli are leaking.",
+              "Under the microscope, each glomerulus looked like a tiny tangled ball of yarn."
+            ],
+            "historicalEvolution": "Modern Latin diminutive of 'glomus', a ball of thread, so literally 'little ball'. It was used for the kidney's capillary tufts from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡlə ˈmɛr jə ləs",
-          "fastIpa": "ɡləˈmɛrjələs",
-          "notes": "重音在第二音节；海报标音把首音节读成 /ɡloʊ/ 且重音含混，已按美式 ɡləˈmɛrjələs 重标。复数是拉丁式 glomeruli。"
+          "slowIpa": "/ɡlə.ˈmɛr.jə.ləs/",
+          "fastIpa": "/ɡloʊˈmɛrələs/",
+          "carefulSpeakerGuide": "Four syllables: gluh-MER-yuh-lus, stress on MER. Start with gl as one cluster, no vowel between. The y glide after r is optional; many say gloh-MER-uh-lus. Plural glomeruli: gluh-MER-yuh-lie.",
+          "fastSpeechFeatures": [
+            "The y glide is often dropped: gloh-MER-uh-lus.",
+            "The unstressed syllables reduce to schwa."
+          ],
+          "intonationAndChunking": "Alone: glo-MER-u-lus↘. In a phrase: in the glo-MER-ulus↘.",
+          "keyDifference": "Stress MER and reduce the rest: gluh-MER-yuh-lus."
         },
-        "usageNotes": "⚠️ 海报标音错误较明显，本卡已订正。记住链条：glomerulus 在 nephron 内部，是 filtration（过滤）发生的第一站。"
+        "grammar": {
+          "structure": "Countable noun (Latin plural)",
+          "points": [
+            {
+              "label": "Irregular plural noun",
+              "excerpt": "glomerulus",
+              "explanation": "Plural: glomeruli (Latin -us to -i), not 'glomeruluses'. Adjective: glomerular ('glomerular filtration rate'). Related: glomerulonephritis (inflammation of the glomeruli)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pathologist in a white lab coat looks through a laboratory microscope at a stained kidney tissue slide, a monitor beside her showing round clusters of red-stained capillaries, dim lab light with the monitor glow, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡloʊˈmɛrələs/"
       }
     },
     {
       "id": "13",
       "word": "adrenal",
       "chinese": "肾上腺",
-      "ipa": "əˈdrinəl",
+      "ipa": "/əˈdrinɫ̩/",
       "image": "vocab/urinary-system/13.webp",
       "analysis": {
-        "sense": "Relating to the adrenal glands — the small glands on top of the kidneys that make hormones like adrenaline and cortisol; also short for an adrenal gland itself.",
-        "definition": "Of or near the kidneys' adrenal glands, which release stress and salt-balancing hormones; as a noun, an adrenal gland.",
-        "examples": [
-          "The scan showed a small tumor on his left adrenal gland.",
-          "Adrenal hormones help the body respond to stress."
-        ],
-        "forms": [
-          "adrenals"
-        ],
-        "wordFamily": [
-          {
-            "word": "adrenaline",
-            "pos": "noun",
-            "chinese": "肾上腺素"
-          },
-          {
-            "word": "adrenal gland",
-            "pos": "noun",
-            "chinese": "肾上腺"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "adrenaline"
-        ],
-        "history": "源自拉丁语 ad-（靠近）加 renes（肾脏）：字面是『贴在肾旁边的』——肾上腺正好骑在肾脏顶端，名字就是它的位置说明书。",
-        "mnemonic": "adrenal = ad（旁边）+ renal（肾的）：骑在肾头顶上的那顶『小帽子』，就是肾上腺。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Adrenal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "内分泌与影像报告用语；美国人更熟悉它的产物 adrenaline（肾上腺素）。"
-        },
+        "translation": "肾上腺的；肾上腺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用；美式读法中间读 /i/ 短音，不是长音 /iː/。",
+          "explanation": "Yes — 'adrenal' is the standard American medical adjective, nearly always in 'adrenal gland(s)'; Americans know the hormone better as 'adrenaline'.",
           "evidence": [
-            "美国医学常用 adrenal gland 全称",
-            "adrenal fatigue 是美国健康媒体常见说法（医学上颇有争议）"
+            "Doctors speak of 'adrenal glands', 'adrenal insufficiency' and 'adrenal tumors'.",
+            "Everyday speech uses 'adrenaline' ('an adrenaline rush'); doctors often say 'epinephrine', which is also the name on an EpiPen.",
+            "'Adrenal fatigue' circulates in wellness media but is not a recognized medical diagnosis."
           ]
         },
+        "terms": [
+          {
+            "term": "adrenal",
+            "chinese": "肾上腺的",
+            "ipa": "/əˈdrinəl/",
+            "originalMeaning": "Relating to the adrenal glands, the small glands on top of the kidneys that produce hormones such as adrenaline and cortisol; also, informally, an adrenal gland itself.",
+            "synonyms": [
+              "suprarenal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The scan picked up a small adrenal nodule that turned out to be harmless.",
+              "Her fatigue was eventually traced to an adrenal problem."
+            ],
+            "historicalEvolution": "Formed in the 1800s from Latin 'ad-', near, and 'renalis', of the kidneys, describing the glands' position. 'Adrenaline' was coined from it around 1901."
+          },
+          {
+            "term": "adrenal gland",
+            "chinese": "肾上腺",
+            "ipa": "/əˈdrinəl ˌɡlænd/",
+            "originalMeaning": "Either of two small, triangular glands on top of the kidneys that release stress hormones and hormones that regulate salt and blood pressure.",
+            "synonyms": [
+              "suprarenal gland"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Your adrenal glands release adrenaline when you're suddenly frightened.",
+              "The endocrinologist ordered tests to check her adrenal glands."
+            ],
+            "historicalEvolution": "The phrase replaced older 'suprarenal capsules' in the late 1800s as the glands' hormone function became understood."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈdri nəl",
-          "fastIpa": "əˈdrinəl",
-          "notes": "重音在第二音节；中间的长音海报标 /iː/，美式收作 /i/。adrenal 本是形容词，做名词时是 adrenal gland 的简称。"
+          "slowIpa": "/ə.ˈdri.nəl/",
+          "fastIpa": "/əˈdrinɫ̩/",
+          "carefulSpeakerGuide": "Three syllables: uh-DREE-nul, stress on DREE. The first syllable is a weak schwa. Say dr as one cluster (like 'drink'). End with a dark l. 'Adrenaline' shifts to uh-DREN-uh-lin with a short e.",
+          "fastSpeechFeatures": [
+            "The last syllable becomes a syllabic dark l: uh-DREE-nl.",
+            "dr sounds close to j-r in fluent speech."
+          ],
+          "intonationAndChunking": "Alone: a-DRE-nal↘. In a phrase: a-DRE-nal gland↘ with the main stress on DRE.",
+          "keyDifference": "Long ee in adrenal (uh-DREE-nul), unlike the short e in adrenaline (uh-DREN-uh-lin)."
         },
-        "usageNotes": "⚠️ 海报 gloss『肾上腺』对应的是名词用法；严格说 adrenal 是形容词『肾上腺的』，名词要说 adrenal gland。本词与 renal（肾脏的）只差前缀，位置关系正好是词源本身。"
+        "grammar": {
+          "structure": "Adjective (attributive); occasionally a countable noun",
+          "points": [
+            {
+              "label": "Relational adjective",
+              "excerpt": "adrenal",
+              "explanation": "Mostly used before a noun: 'adrenal gland', 'adrenal function', 'adrenal insufficiency'. In clinical shorthand it can be a countable noun ('the left adrenal', plural 'adrenals'). Word family: adrenaline, adrenalin (spelling variant)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an endocrinologist in a bright office points with a pen to the small gland sitting on top of the kidney on a detailed anatomical model, while a female patient leans in to look, soft natural light, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈdrinɫ̩/"
       }
     },
     {
       "id": "14",
       "word": "renal",
       "chinese": "肾脏的",
-      "ipa": "ˈrinəl",
+      "ipa": "/ˈrinɫ̩/",
       "image": "vocab/urinary-system/14.webp",
       "analysis": {
-        "sense": "Relating to the kidneys.",
-        "definition": "Of, relating to, or involving the kidneys — the standard medical adjective, as in renal failure, renal artery, and renal pelvis.",
-        "examples": [
-          "The patient was treated for renal failure.",
-          "A renal ultrasound showed both kidneys looked normal."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "kidney",
-            "pos": "noun",
-            "chinese": "肾脏"
-          },
-          {
-            "word": "renal pelvis",
-            "pos": "noun",
-            "chinese": "肾盂"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "adrenal"
-        ],
-        "history": "源自拉丁语 renalis（肾脏的），来自 renes（肾）；医学英语里器官名词常用拉丁词根作形容词，kidney 的『官方形容词』就是 renal。",
-        "mnemonic": "renal 记成 kidney 的『西装版』：同一个意思，穿上拉丁外套 renal 就进了病历和报告。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Renal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "临床标准形容词，病历、报告、药名里高频；日常口语美国人直接用 kidney 作修饰（kidney problems）。"
-        },
+        "translation": "肾的；肾脏的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用；美式读法读 /i/ 短音，不是英式长音。",
+          "explanation": "Yes — 'renal' is the standard medical adjective in American English; with patients, doctors increasingly say 'kidney' instead.",
           "evidence": [
-            "美国病历高频词 renal failure（肾衰竭）",
-            "美式发音 renal 读 /ˈrinəl/"
+            "Medical terms: 'renal failure', 'renal artery', 'renal function'.",
+            "Patient education materials prefer 'kidney failure' and 'kidney function'.",
+            "'End-stage renal disease' (ESRD) is a formal category in the US Medicare system."
           ]
         },
+        "terms": [
+          {
+            "term": "renal",
+            "chinese": "肾的；肾脏的",
+            "ipa": "/ˈrinəl/",
+            "originalMeaning": "Relating to the kidneys. A formal, medical adjective; in everyday speech 'kidney' is used as a modifier instead.",
+            "synonyms": [
+              "kidney",
+              "nephric"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His renal function improved once he stopped taking the painkillers.",
+              "The surgeon had to work around the renal artery."
+            ],
+            "historicalEvolution": "From late Latin 'renalis', from 'renes', the kidneys. It came into English medical writing in the 1600s and has stayed technical."
+          },
+          {
+            "term": "renal failure",
+            "chinese": "肾衰竭",
+            "ipa": "/ˈrinəl ˈfeɪljɚ/",
+            "originalMeaning": "Loss of kidney function to the point that the kidneys cannot remove waste from the blood; the clinical equivalent of 'kidney failure'.",
+            "synonyms": [
+              "kidney failure",
+              "kidney injury"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The patient was admitted with acute renal failure after severe dehydration.",
+              "Chronic renal failure can develop silently over many years."
+            ],
+            "historicalEvolution": "A standard clinical phrase since the early 1900s; in American guidelines it is gradually being replaced by 'acute kidney injury' and 'chronic kidney disease'."
+          },
+          {
+            "term": "end-stage renal disease",
+            "chinese": "终末期肾病",
+            "ipa": "/ˈɛndˌsteɪdʒ ˈrinəl dɪˌziz/",
+            "originalMeaning": "The final stage of chronic kidney disease, when the kidneys have essentially stopped working and dialysis or a transplant is needed to survive.",
+            "synonyms": [
+              "ESRD",
+              "end-stage kidney disease"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Medicare covers dialysis for people with end-stage renal disease, regardless of age.",
+              "After years of diabetes, he was diagnosed with end-stage renal disease."
+            ],
+            "historicalEvolution": "Became a formal American category in 1972 when Congress extended Medicare to cover dialysis and transplants for people with failed kidneys."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈri nəl",
-          "fastIpa": "ˈrinəl",
-          "notes": "重音在第一音节；海报标音的长音 /iː/ 已按美式收作 /i/。renal 是形容词，不能单独指肾这个器官，器官本身用 kidney。"
+          "slowIpa": "/ˈri.nəl/",
+          "fastIpa": "/ˈrinɫ̩/",
+          "carefulSpeakerGuide": "Two syllables: REE-nul, stress on REE. Start with an American r (lips rounded, tongue not touching), not l. Long ee. End with a dark l.",
+          "fastSpeechFeatures": [
+            "The final syllable becomes a syllabic l: REE-nl.",
+            "In 'renal failure' the dark l links into f."
+          ],
+          "intonationAndChunking": "Alone: RE-nal↘. In phrases the noun carries the fall: RE-nal FAIL-ure↘ / end-stage RE-nal dis-EASE↘.",
+          "keyDifference": "Begin with r, not l: REE-nul, not 'lee-nul'."
         },
-        "usageNotes": "⚠️ 海报标音为长音版，已订正。搭配 renal pelvis 要译『肾盂』（见 pelvis 条）；renal 与 adrenal（肾上腺的）只差一个 ad-，别混。"
+        "grammar": {
+          "structure": "Adjective (non-gradable, attributive)",
+          "points": [
+            {
+              "label": "Relational adjective",
+              "excerpt": "renal",
+              "explanation": "Used only before a noun ('renal artery'); you can't say 'very renal' or 'The disease is renal' in normal use. Pairs with the noun 'kidney': 'renal' is the formal modifier, 'kidney' the everyday one."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a nephrologist sits beside a hospital bed reviewing lab results on a tablet with an older male patient and his wife, warm afternoon light through the window, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrinɫ̩/"
       }
     },
     {
       "id": "15",
       "word": "excretion",
       "chinese": "排泄",
-      "ipa": "ɪkˈskriʃən",
+      "ipa": "/ɪkˈskriʃn̩/",
       "image": "vocab/urinary-system/15.webp",
       "analysis": {
-        "sense": "The process of getting rid of waste products from the body, such as urine and sweat.",
-        "definition": "The elimination of metabolic waste from an organism — urine by the kidneys, sweat by the skin, carbon dioxide by the lungs — or the waste material itself.",
-        "examples": [
-          "The kidneys handle the excretion of urea in the urine.",
-          "Excretion keeps the body's internal chemistry in balance."
-        ],
-        "forms": [
-          "excretions"
-        ],
-        "wordFamily": [
-          {
-            "word": "excrete",
-            "pos": "verb",
-            "chinese": "排泄"
-          },
-          {
-            "word": "excretory",
-            "pos": "adjective",
-            "chinese": "排泄的"
-          }
-        ],
-        "synonyms": [
-          "elimination",
-          "discharge"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "secretion"
-        ],
-        "history": "源自拉丁语 excretio（筛出、排出），由 ex-（向外）加 cernere（筛分）构成；字面是『把废物筛出去』，与 filtration 的『筛』画面正好呼应。",
-        "mnemonic": "excretion 里有 ex-（向外）：身体把筛下来的废物往外送，就是排泄。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Excretion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生物学与医学用语，语气正式；日常说排尿美国人用 pee / go to the bathroom，不说 excretion。"
-        },
+        "translation": "排泄",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英科学界通用；美式读法重音在第二音节。",
+          "explanation": "Yes — 'excretion' is the standard term in American biology and medicine, but it is formal and technical; everyday speech talks about 'peeing', 'sweating' or 'going to the bathroom'.",
           "evidence": [
-            "美国生物教材把 excretion 列为生命基本特征之一",
-            "excretory system（排泄系统）是教材标准说法"
+            "Biology textbooks list excretion as a basic life process.",
+            "Pharmacology uses 'renal excretion' for how drugs leave the body through urine.",
+            "Not used in casual conversation, where it sounds clinical."
           ]
         },
+        "terms": [
+          {
+            "term": "excretion",
+            "chinese": "排泄",
+            "ipa": "/ɪkˈskriʃən/",
+            "originalMeaning": "The process by which the body gets rid of metabolic waste, such as urine through the kidneys or carbon dioxide through the lungs; also the waste itself. Formal and technical.",
+            "synonyms": [
+              "elimination",
+              "discharge"
+            ],
+            "antonyms": [
+              "absorption",
+              "ingestion"
+            ],
+            "examples": [
+              "Most of the drug leaves the body through excretion in the urine.",
+              "In biology class we compared excretion in fish and mammals."
+            ],
+            "historicalEvolution": "From Latin 'excretio', from 'excernere', to sift out or separate. It entered English in the 1600s and kept its technical biological sense."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈskri ʃən",
-          "fastIpa": "ɪkˈskriʃən",
-          "notes": "重音在第二音节；海报标音的长音 /iː/ 已按美式收作 /i/。最易混的是 secretion（分泌）：excretion 排的是废物，secretion 分泌的是有用物质。"
+          "slowIpa": "/ɪk.ˈskri.ʃən/",
+          "fastIpa": "/ɪkˈskriʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: ik-SKREE-shun, stress on SKREE. The cluster ks-kr is hard: say ik, then skree without adding vowels. Long ee. Weak -shun at the end.",
+          "fastSpeechFeatures": [
+            "The final -tion becomes a syllabic n: SKREE-shn.",
+            "The first syllable is short and unstressed."
+          ],
+          "intonationAndChunking": "Alone: ex-CRE-tion↘. In a phrase: re-nal ex-CRE-tion↘.",
+          "keyDifference": "No added vowels in the cluster: ik-SKREE-shun, not 'ek-si-ku-ri-shun'."
         },
-        "usageNotes": "⚠️ excretion 与 secretion 只差前缀且都带『出』义：ex- 是把废物排出（排泄），se- 是把有用物质分出（分泌），方向感完全不同，别混用。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for a substance)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "excretion",
+              "explanation": "Usually uncountable for the process ('excretion of waste'); countable for a substance ('bodily excretions'). Verb: excrete. Adjective: excretory ('the excretory system'). Don't confuse with 'secretion', which releases useful substances."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a high school biology teacher stands at the front of a classroom beside a full-size human anatomy model with the kidneys and bladder visible, students taking notes, bright fluorescent light, medium-wide shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈskriʃn̩/"
       }
     },
     {
       "id": "16",
       "word": "cystitis",
       "chinese": "膀胱炎",
-      "ipa": "sɪˈstaɪtɪs",
+      "ipa": "/sɪˈstaɪɾəs/",
       "image": "vocab/urinary-system/16.webp",
       "analysis": {
-        "sense": "Inflammation of the bladder, usually caused by a bacterial infection, causing burning and frequent urination.",
-        "definition": "Inflammation of the urinary bladder, most often from a bacterial urinary tract infection, with symptoms like burning when peeing, urgency, and pelvic discomfort.",
-        "examples": [
-          "Her cystitis came back twice this year, so the doctor ordered a culture.",
-          "Drinking water helps, but cystitis from bacteria usually needs antibiotics."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "cyst",
-            "pos": "noun",
-            "chinese": "囊肿"
-          },
-          {
-            "word": "cystoscopy",
-            "pos": "noun",
-            "chinese": "膀胱镜检查"
-          }
-        ],
-        "synonyms": [
-          "bladder infection"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "urethritis"
-        ],
-        "history": "源自希腊语 kystis（囊、膀胱）加表示炎症的后缀 -itis（炎症）；膀胱在古希腊语里就是『囊』，加 -itis 就是膀胱发炎，构词一目了然。",
-        "mnemonic": "cystitis 拆开记：cyst- 是膀胱那个『囊』，-itis 是『发炎』后缀——囊发炎，就是膀胱炎。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Cystitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "临床诊断名；美国日常更常说 bladder infection 或 UTI（尿路感染），cystitis 是医生写进病历的词。"
-        },
+        "translation": "膀胱炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用拼写与读法一致。",
+          "explanation": "Yes — 'cystitis' is the correct medical term in American English, but most Americans say 'bladder infection' or 'UTI'; the word is used in everyday speech more in Britain.",
           "evidence": [
-            "美国患者教育材料常把 cystitis 解释为 bladder infection",
-            "-itis 炎症后缀在美国医学词里系统通用"
+            "American patients usually say 'I have a UTI' rather than 'I have cystitis'.",
+            "Doctors use 'cystitis' in charts and for specific conditions like 'interstitial cystitis'.",
+            "In British English 'cystitis' is a common everyday word."
           ]
         },
+        "terms": [
+          {
+            "term": "cystitis",
+            "chinese": "膀胱炎",
+            "ipa": "/sɪˈstaɪtəs/",
+            "originalMeaning": "Inflammation of the bladder, most often caused by a bacterial infection, with burning, urgency and frequent urination. Clinical term in the US.",
+            "synonyms": [
+              "bladder infection",
+              "UTI"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor said it was a mild case of cystitis and prescribed antibiotics.",
+              "Some cancer treatments can cause cystitis even without an infection."
+            ],
+            "historicalEvolution": "Modern medical Latin from Greek 'kystis', bladder, plus '-itis', inflammation. It has been used in English medicine since the 1700s."
+          },
+          {
+            "term": "interstitial cystitis",
+            "chinese": "间质性膀胱炎",
+            "ipa": "/ˌɪntɚˈstɪʃəl sɪˈstaɪtəs/",
+            "originalMeaning": "A chronic bladder condition causing pelvic pain and pressure without an infection; also called painful bladder syndrome.",
+            "synonyms": [
+              "painful bladder syndrome",
+              "IC"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It took years before she was diagnosed with interstitial cystitis.",
+              "People with interstitial cystitis often avoid coffee and citrus."
+            ],
+            "historicalEvolution": "The name dates from the late 1800s and early 1900s; American urologists defined it more precisely in the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪ ˈstaɪ tɪs",
-          "fastIpa": "sɪˈstaɪtɪs",
-          "notes": "重音在第二音节；海报标音基本可用，本卡按标准美式 sɪˈstaɪtɪs 收录。记住 -itis = 炎症：urethritis、nephritis 同理。"
+          "slowIpa": "/sɪ.ˈstaɪ.təs/",
+          "fastIpa": "/sɪˈstaɪɾəs/",
+          "carefulSpeakerGuide": "Three syllables: sis-TIE-tis, stress on TIE. The c is pronounced s; the -itis ending sounds like 'tie-tis'. Unaspirated t after s.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: sis-TIE-dis.",
+            "The final syllable reduces to schwa."
+          ],
+          "intonationAndChunking": "Alone: cys-TI-tis↘. In phrases: a case of cys-TI-tis↘ / interSTI-tial cys-TI-tis↘.",
+          "keyDifference": "Stress -TI- like the 'tie' of every -itis word: sis-TIE-tis."
         },
-        "usageNotes": "cystitis 特指膀胱的炎症，是 UTI（尿路感染）最常见的类型；与 urethritis（尿道炎）按部位区分，别统称成一个词。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cystitis",
+              "explanation": "Usually no article: 'have cystitis', 'treat cystitis'; 'a case of cystitis' or 'a bout of cystitis' for one episode. The suffix -itis (inflammation) appears in arthritis, urethritis and appendicitis."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a pharmacy counter, a pharmacist hands a small prescription bag to a young woman who looks uncomfortable, holding a bottle of water, bright store light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɪˈstaɪɾəs/"
       }
     },
     {
       "id": "17",
       "word": "reabsorption",
       "chinese": "重吸收",
-      "ipa": "ˌriəbˈzɔrbʃən",
+      "ipa": "/ˌriəbˈsɔrpʃn̩/",
       "image": "vocab/urinary-system/17.webp",
       "analysis": {
-        "sense": "The process by which the kidney tubules take back water and useful substances from the filtrate into the blood.",
-        "definition": "Absorption again — in the nephron's tubules, reclaiming water, glucose, and salts from the filtered fluid so the body keeps what it needs and only true waste becomes urine.",
-        "examples": [
-          "Most of the water in the filtrate undergoes reabsorption in the tubules.",
-          "A hormone increases reabsorption of sodium in the kidney."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "reabsorb",
-            "pos": "verb",
-            "chinese": "重吸收"
-          },
-          {
-            "word": "absorption",
-            "pos": "noun",
-            "chinese": "吸收"
-          }
-        ],
-        "synonyms": [
-          "reuptake"
-        ],
-        "antonyms": [
-          "excretion"
-        ],
-        "confusables": [
-          "resorption"
-        ],
-        "history": "由 re-（再次）加 absorption（吸收，源自拉丁语 absorbere，吸入、吞没）构成；字面是『吸回去』——先滤出去、再吸回来，正是肾小管的工作顺序。",
-        "mnemonic": "reabsorption = re（再）+ absorption（吸收）：过滤时『误伤』的好东西，被肾小管再吸回来，就是重吸收。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Reabsorption' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生理学与肾内科术语，日常不用；理解它才能明白为什么每天滤出约 180 升原尿、最终只排出约 1–2 升。"
-        },
+        "translation": "重吸收",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用；美式读法 -sorb 读 /zɔrb/ 带 r 音。",
+          "explanation": "Yes — 'reabsorption' is the standard term in American biology and medicine for what the kidney tubules do; it is technical, not conversational.",
           "evidence": [
-            "美国生理教材标准说法 tubular reabsorption（肾小管重吸收）",
-            "美式发音 reabsorption 中段读 /zɔrb/"
+            "Physiology courses pair it with 'filtration' and 'secretion' as the three steps of urine formation.",
+            "Doctors use it when explaining how certain drugs act, such as diuretics that block sodium reabsorption.",
+            "Same term in British usage."
           ]
         },
+        "terms": [
+          {
+            "term": "reabsorption",
+            "chinese": "重吸收",
+            "ipa": "/ˌriəbˈsɔrpʃən/",
+            "originalMeaning": "The process of absorbing something again; in the kidney, the return of water, glucose and salts from the filtered fluid in the tubules back into the blood.",
+            "synonyms": [
+              "resorption",
+              "reuptake"
+            ],
+            "antonyms": [
+              "secretion",
+              "excretion"
+            ],
+            "examples": [
+              "Most of the water filtered by the kidneys is returned to the blood through reabsorption.",
+              "Some diabetes drugs work by blocking glucose reabsorption, so sugar leaves in the urine."
+            ],
+            "historicalEvolution": "Formed in the 1800s from the prefix 're-', again, and 'absorption', from Latin 'absorbere', to swallow up. It became a key term in kidney physiology in the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌri əb ˈzɔrb ʃən",
-          "fastIpa": "ˌriəbˈzɔrbʃən",
-          "notes": "重音在第三音节 -sorp-；海报标音把这段误写成 zoo:p 一类，已按美式 ˌriəbˈzɔrbʃən 重标。注意与 resorption（骨吸收等）拼写相近但不是一回事。"
+          "slowIpa": "/ˌri.əb.ˈsɔrp.ʃən/",
+          "fastIpa": "/ˌriəbˈsɔrpʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: ree-ub-SORP-shun, main stress on SORP, lighter stress on REE. Pronounce the p before -tion; it is often dropped by learners. Many Americans voice the s: ree-ub-ZORP-shun; both are fine.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to ub.",
+            "-tion becomes a syllabic n."
+          ],
+          "intonationAndChunking": "Alone: re-ab-SORP-tion↘. In a phrase: so-dium re-ab-SORP-tion↘.",
+          "keyDifference": "Note the spelling and sound change: absorb → absorption, with p, not 'absorbtion'."
         },
-        "usageNotes": "⚠️ 海报标音错误较明显，本卡已订正。流程记牢：filtration（过滤）→ reabsorption（重吸收）→ excretion（排泄），是 nephron 工作的三步。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "reabsorption",
+              "explanation": "No plural: 'reabsorption of sodium', 'water reabsorption'. Verb: reabsorb (b in the verb, p in the noun). Usually followed by 'of' + substance or preceded by the substance as a modifier."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a physiology professor at a lab bench demonstrates with a clear tube and colored liquid how fluid passes back through a membrane into a beaker, college students watching closely, bright lab lighting, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌriəbˈsɔrpʃn̩/"
       }
     },
     {
       "id": "18",
       "word": "urethritis",
       "chinese": "尿道炎",
-      "ipa": "ˌjʊrəˈθraɪtɪs",
+      "ipa": "/ˌjʊrəˈθraɪɾəs/",
       "image": "vocab/urinary-system/18.webp",
       "analysis": {
-        "sense": "Inflammation of the urethra, often from infection, causing burning when you pee.",
-        "definition": "Inflammation of the urethra, commonly due to bacterial infection (including sexually transmitted infections), causing painful urination and sometimes discharge.",
-        "examples": [
-          "The test confirmed urethritis, and antibiotics cleared it up.",
-          "Urethritis can cause a burning feeling every time you urinate."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "urethra",
-            "pos": "noun",
-            "chinese": "尿道"
-          },
-          {
-            "word": "urethral",
-            "pos": "adjective",
-            "chinese": "尿道的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cystitis"
-        ],
-        "history": "由 urethra（尿道，源自希腊语 ourethra）加炎症后缀 -itis 构成；构词透明：尿道 + 发炎 = 尿道炎，与 cystitis（膀胱炎）同一套造词法。",
-        "mnemonic": "urethritis = urethr-（尿道）+ -itis（发炎）：认出 -itis 这个『炎症标签』，一半的 -itis 词都能猜出大意。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Urethritis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "临床诊断名；美国患者口头更常描述症状（burning when I pee），诊断名由医生给出。"
-        },
+        "translation": "尿道炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用；美式读法首段弱读 /jʊrə/。",
+          "explanation": "Yes — 'urethritis' is the standard medical term in American English; patients usually describe it as 'burning when I pee' or think of it as a UTI or STI.",
           "evidence": [
-            "美国临床指南把 urethritis 列为常见尿路诊断",
-            "美式发音重音在 -thri-"
+            "US doctors use it especially in sexually transmitted infection contexts, as in 'nongonococcal urethritis'.",
+            "Patients rarely use the word themselves.",
+            "Same term in British medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "urethritis",
+            "chinese": "尿道炎",
+            "ipa": "/ˌjʊrəˈθraɪtəs/",
+            "originalMeaning": "Inflammation of the urethra, usually from a bacterial infection, often sexually transmitted, causing painful urination and sometimes discharge.",
+            "synonyms": [
+              "urethral inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The clinic tested him for chlamydia after he showed signs of urethritis.",
+              "Urethritis can also be caused by irritation from soaps or spermicides."
+            ],
+            "historicalEvolution": "Formed in the 1800s from 'urethra' plus '-itis', inflammation, following the Greek pattern used in medical naming."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌjʊ rə ˈθraɪ tɪs",
-          "fastIpa": "ˌjʊrəˈθraɪtɪs",
-          "notes": "重音在第三音节；海报标音首段与重音不规范，已按美式 ˌjʊrəˈθraɪtɪs 重标。它发炎的部位是 urethra，不是 bladder。"
+          "slowIpa": "/ˌjʊ.rə.ˈθraɪ.təs/",
+          "fastIpa": "/ˌjʊrəˈθraɪɾəs/",
+          "carefulSpeakerGuide": "Four syllables: yur-uh-THRY-tis, main stress on THRY. Use a real th /θ/ before r. Note that the stress moves from urethra (yuh-REE-thruh) to THRY in urethritis.",
+          "fastSpeechFeatures": [
+            "The t of -itis flaps: yur-uh-THRY-dis.",
+            "The second syllable reduces to schwa."
+          ],
+          "intonationAndChunking": "Alone: ure-THRI-tis↘. In a phrase: signs of ure-THRI-tis↘.",
+          "keyDifference": "Put the stress on THRY and use θ: yur-uh-THRY-tis, not 'yu-re-SRAI-tis'."
         },
-        "usageNotes": "⚠️ 海报标音已订正。与 cystitis 对照记：一个炎在尿道（urethritis）、一个炎在膀胱（cystitis），症状像、部位不同。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "urethritis",
+              "explanation": "Usually no article: 'diagnosed with urethritis', 'a case of urethritis'. Often modified by cause: 'gonococcal urethritis', 'nongonococcal urethritis'. Built from urethra + -itis, like cystitis from the Greek for bladder."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a sexual health clinic, a male doctor talks calmly with a young man seated on an exam table, a lab requisition clipboard and sample cup on the counter, soft clinical light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌjʊrəˈθraɪɾəs/"
       }
     },
     {
       "id": "19",
       "word": "filtration",
       "chinese": "过滤",
-      "ipa": "fɪlˈtreɪʃən",
+      "ipa": "/fɪɫˈtreɪʃn̩/",
       "image": "vocab/urinary-system/19.webp",
       "analysis": {
-        "sense": "The process of passing a liquid through a filter to remove unwanted parts; in the kidney, the first step of making urine.",
-        "definition": "The separation of particles or solutes from a fluid by passing it through a barrier; in the glomerulus, pressure-driven filtering of blood that starts urine formation.",
-        "examples": [
-          "Filtration in the glomerulus is the first step in making urine.",
-          "The lab used filtration to separate the solid from the liquid."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "filter",
-            "pos": "noun/verb",
-            "chinese": "过滤器；过滤"
-          },
-          {
-            "word": "filtrate",
-            "pos": "noun",
-            "chinese": "滤液"
-          }
-        ],
-        "synonyms": [
-          "filtering",
-          "straining"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "reabsorption"
-        ],
-        "history": "源自中世纪拉丁语 filtrum（毛毡滤布）——最早的过滤器就是一块毛毡；词根 filt- 与 felt（毛毡）同源，过滤的画面就是液体穿过一层毡。",
-        "mnemonic": "filtration 想到咖啡滤纸：液体漏下去、渣留下来——肾小球做的就是同款动作，只是滤的是血。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Filtration' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与科学语境都用（water filtration 净水过滤）；在肾脏语境里是生理学术语。"
-        },
+        "translation": "过滤；滤过",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法与海报标音接近，按标准收录。",
+          "explanation": "Yes — 'filtration' is standard American English, both in kidney physiology and in everyday product language such as water filtration systems.",
           "evidence": [
-            "美国净水广告高频词 filtration system",
-            "肾脏生理标准说法 glomerular filtration"
+            "Home-improvement stores sell 'water filtration systems' and 'air filtration' units.",
+            "Kidney tests report 'GFR', the glomerular filtration rate.",
+            "In casual speech people often use the verb 'filter' instead."
           ]
         },
+        "terms": [
+          {
+            "term": "filtration",
+            "chinese": "过滤；滤过",
+            "ipa": "/fɪlˈtreɪʃən/",
+            "originalMeaning": "The process of passing a liquid or gas through a filter or barrier to separate out particles; in the kidney, pressure pushing fluid from blood into the nephron.",
+            "synonyms": [
+              "filtering",
+              "straining",
+              "purification"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The cabin's water comes from a lake, so we installed a filtration system.",
+              "Filtration in the glomerulus is the first step in making urine."
+            ],
+            "historicalEvolution": "From medieval Latin 'filtrare', to filter, from 'filtrum', felt, because felt was originally used to strain liquids. It entered English in the 1600s."
+          },
+          {
+            "term": "glomerular filtration rate",
+            "chinese": "肾小球滤过率",
+            "ipa": "/ɡləˈmɛrjəlɚ fɪlˈtreɪʃən ˌreɪt/",
+            "originalMeaning": "A measure of how much blood the kidneys filter per minute, the main number used to judge kidney function. Usually shortened to GFR or eGFR.",
+            "synonyms": [
+              "GFR",
+              "eGFR"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His glomerular filtration rate dropped below 60, which suggests chronic kidney disease.",
+              "Doctors estimate the glomerular filtration rate from a simple blood test."
+            ],
+            "historicalEvolution": "The concept was developed in the 1920s and 1930s by kidney physiologists measuring clearance of substances like inulin; 'eGFR' became a standard line on American lab reports in the 2000s."
+          },
+          {
+            "term": "water filtration system",
+            "chinese": "净水系统；滤水系统",
+            "ipa": "/ˈwɔtɚ fɪlˈtreɪʃən ˌsɪstəm/",
+            "originalMeaning": "A device installed under a sink, on a faucet or for a whole house that removes contaminants from tap or well water.",
+            "synonyms": [
+              "water filter",
+              "water purifier"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We had a water filtration system installed under the kitchen sink.",
+              "The landlord said the building's water filtration system was replaced last year."
+            ],
+            "historicalEvolution": "A common American consumer-product phrase since the late 1900s, as home filters became widespread."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fɪl ˈtreɪ ʃən",
-          "fastIpa": "fɪlˈtreɪʃən",
-          "notes": "重音在第二音节 -tra-；tion 读 /ʃən/ 一带而过。名词 filtrate 是滤过后得到的液体（原尿）。"
+          "slowIpa": "/fɪl.ˈtreɪ.ʃən/",
+          "fastIpa": "/fɪɫˈtreɪʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: fil-TRAY-shun, stress on TRAY. Close the l with the tongue tip before t. Say tr as one cluster, close to 'chr'. Weak -shun at the end.",
+          "fastSpeechFeatures": [
+            "The l is dark before t.",
+            "tr is affricated, sounding like 'chr': fil-CHRAY-shun.",
+            "-tion becomes a syllabic n."
+          ],
+          "intonationAndChunking": "Alone: fil-TRA-tion↘. In phrases: water fil-TRA-tion system↘ / glomerular fil-TRA-tion rate↘.",
+          "keyDifference": "Stress TRAY and keep the l: fil-TRAY-shun, not 'fee-tray-shun'."
         },
-        "usageNotes": "在本主题里 filtration 特指肾小球的滤过，是做尿三步的第一步；后面接 reabsorption（重吸收），顺序不能反。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "filtration",
+              "explanation": "No plural in normal use: 'filtration of the blood', 'air filtration'. Commonly a modifier: 'filtration system', 'filtration rate'. Verb: filter (to filter water). 'Filtrate' is the liquid that has passed through the filter."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a plumber kneels under a kitchen sink installing a water filtration unit with clear canister filters while a homeowner watches, bright kitchen daylight, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fɪɫˈtreɪʃn̩/"
       }
     },
     {
       "id": "20",
       "word": "dialysis",
       "chinese": "透析",
-      "ipa": "daɪˈæləsɪs",
+      "ipa": "/daɪˈæləsəs/",
       "image": "vocab/urinary-system/20.webp",
       "analysis": {
-        "sense": "A medical treatment that cleans the blood with a machine or fluid when the kidneys can no longer do it.",
-        "definition": "The process of removing waste, excess water, and toxins from the blood artificially — by a machine (hemodialysis) or through the abdominal lining (peritoneal dialysis) — when kidneys fail.",
-        "examples": [
-          "After his kidneys failed, he started dialysis three times a week.",
-          "Dialysis keeps her alive while she waits for a transplant."
-        ],
-        "forms": [
-          "dialyses"
-        ],
-        "wordFamily": [
-          {
-            "word": "dialyze",
-            "pos": "verb",
-            "chinese": "透析"
-          },
-          {
-            "word": "hemodialysis",
-            "pos": "noun",
-            "chinese": "血液透析"
-          },
-          {
-            "word": "peritoneal dialysis",
-            "pos": "noun",
-            "chinese": "腹膜透析"
-          }
-        ],
-        "synonyms": [
-          "kidney dialysis"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "diagnosis"
-        ],
-        "history": "源自希腊语 dialysis（分开、溶解），由 dia-（穿过）加 lyein（松开）构成；本义是『隔着一层膜把东西分开』，正是透析膜分离废物的原理。",
-        "mnemonic": "dialysis 记成『隔膜分家』：血液和透析液隔着一层膜，废物穿膜过去、干净血留下来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the urinary system showing the English word 'Dialysis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "肾内科核心治疗名；美国人口语里 on dialysis（在做透析）是常见说法，指肾衰竭维持治疗。"
-        },
+        "translation": "透析",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用；美式读法重音在第二音节。",
+          "explanation": "Yes — 'dialysis' is the everyday word in American English for this kidney treatment, used by doctors and patients alike.",
           "evidence": [
-            "美国常见说法 be on dialysis（接受透析治疗）",
-            "Medicare 覆盖 end-stage renal disease 的透析治疗"
+            "Patients say 'I'm on dialysis' or 'I go to dialysis three times a week'.",
+            "US cities have many outpatient 'dialysis centers'.",
+            "Doctors distinguish 'hemodialysis' (by machine) from 'peritoneal dialysis' (through the abdomen)."
           ]
         },
+        "terms": [
+          {
+            "term": "dialysis",
+            "chinese": "透析",
+            "ipa": "/daɪˈæləsəs/",
+            "originalMeaning": "A medical treatment that removes waste and extra fluid from the blood when the kidneys no longer work, either with a machine or through the lining of the abdomen.",
+            "synonyms": [
+              "hemodialysis",
+              "renal replacement therapy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her father needs dialysis while he waits for a kidney transplant.",
+              "Some patients do dialysis at home overnight while they sleep."
+            ],
+            "historicalEvolution": "From Greek 'dialysis', separation, from 'dialyein', to separate or dissolve. Chemists used it in the 1860s for separating substances through a membrane; it came to mean the kidney treatment in the 1940s, when the artificial kidney was invented."
+          },
+          {
+            "term": "on dialysis",
+            "chinese": "接受透析治疗",
+            "ipa": "/ɑn daɪˈæləsəs/",
+            "originalMeaning": "Regularly receiving dialysis treatment. The usual way Americans describe a patient's status.",
+            "synonyms": [
+              "receiving dialysis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He's been on dialysis for two years now.",
+              "Patients on dialysis have to watch how much fluid they drink."
+            ],
+            "historicalEvolution": "Follows the familiar pattern 'on medication', 'on a ventilator'; it became common from the 1960s, when long-term dialysis became possible."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "daɪ ˈæ lə sɪs",
-          "fastIpa": "daɪˈæləsɪs",
-          "notes": "重音在第二音节；海报标音与标准美式基本一致，按 daɪˈæləsɪs 收录。复数是 dialyses。别和 diagnosis（诊断）混，两词长得像、意思无关。"
+          "slowIpa": "/daɪ.ˈæ.lə.səs/",
+          "fastIpa": "/daɪˈæləsəs/",
+          "carefulSpeakerGuide": "Four syllables: die-AL-uh-sis, stress on AL. The first syllable is 'die'. The stressed vowel is the open a of 'cat'. The last two syllables are weak.",
+          "fastSpeechFeatures": [
+            "The third syllable reduces to schwa: die-AL-uh-sis.",
+            "In 'on dialysis' the n links into d: ahn-die-AL-uh-sis."
+          ],
+          "intonationAndChunking": "Alone: di-AL-ysis↘. In phrases: on di-AL-ysis↘ / a di-AL-ysis center↘.",
+          "keyDifference": "Stress AL with a wide /æ/: die-AL-uh-sis, not 'dai-a-LY-sis'."
         },
-        "usageNotes": "两种主流方式记牢：hemodialysis 血液透析（机器血透）、peritoneal dialysis 腹膜透析（腹透）。dialysis 是肾衰竭后的替代治疗，不是治愈。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dialysis",
+              "explanation": "No plural in normal use: 'need dialysis', 'be on dialysis', 'a dialysis session'. Often a modifier: 'dialysis center', 'dialysis machine'. Verb: dialyze (rare outside medicine). Patients go 'to dialysis' like going to an appointment."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright outpatient dialysis center, an older man reclines in a padded chair connected by blood lines to a dialysis machine while a nurse checks the settings and chats with him, large windows with daylight, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/daɪˈæləsəs/"
       }
     }
   ]

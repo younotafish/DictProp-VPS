@@ -37,6 +37,8 @@ interface SentenceActionsRowProps {
    * in its catalog, and the undo pill offers it back.
    */
   onDeleteCatalogLine?: () => void;
+  /** What the catalog Delete takes away: an episode's line, or a theme's word. */
+  catalogLineNoun?: 'line' | 'word';
 }
 
 // The row holds 28 px with or without buttons (min-h-7, and the buttons' negative margins), so the sentence above never
@@ -51,6 +53,7 @@ const PRIMARY_BUTTON = '-my-1 flex min-h-9 items-center gap-1 rounded-lg px-4 te
 export function SentenceActionsRow({
   srs, mastery, masteryColors, memorizedCount, preview, catalog, onSaveSentence, onReset, onDelete,
   learnLater = false, onToggleLearnLater, catalogFavorite = false, onToggleCatalogFavorite, onDeleteCatalogLine,
+  catalogLineNoun = 'line',
 }: SentenceActionsRowProps) {
   const { showDelete, primary } = sentenceRowState({ catalog, preview, totalReviews: srs?.totalReviews ?? 0 });
   const memorizedLabel = memorizedCount === null ? null : `${memorizedCount} memorized in this list`;
@@ -105,8 +108,10 @@ export function SentenceActionsRow({
             type="button"
             onClick={(event) => { event.stopPropagation(); onDeleteCatalogLine(); }}
             className="-my-1 flex h-9 w-9 items-center justify-center text-slate-400 hover:text-rose-600 hover:bg-rose-50 rounded-lg transition-colors"
-            title="Delete this line from the episode — the undo pill brings it back"
-            aria-label="Delete this line"
+            title={catalogLineNoun === 'word'
+              ? 'Delete this word from its theme — the undo pill brings it back'
+              : 'Delete this line from the episode — the undo pill brings it back'}
+            aria-label={`Delete this ${catalogLineNoun}`}
           >
             <Trash2 size={15} />
           </button>

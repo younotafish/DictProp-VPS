@@ -12,1506 +12,2384 @@
       "id": "01",
       "word": "throw",
       "chinese": "扔；投掷",
-      "ipa": "θroʊ",
+      "ipa": "/θroʊ/",
       "image": "vocab/hand-gestures/01.webp",
       "analysis": {
-        "sense": "To send something through the air with a quick movement of your arm and hand; also, to put something somewhere quickly or carelessly.",
-        "definition": "To propel something through the air by swinging your arm and letting go; in everyday American English it also covers tossing things aside or putting them somewhere fast.",
-        "examples": [
-          "Throw me the ball — I'm open!",
-          "She threw her keys on the counter and walked in."
-        ],
-        "forms": [
-          "throws",
-          "threw",
-          "thrown",
-          "throwing"
-        ],
-        "wordFamily": [
-          {
-            "word": "throw",
-            "pos": "noun",
-            "chinese": "投掷；扔的动作"
-          },
-          {
-            "word": "throwaway",
-            "pos": "adjective",
-            "chinese": "一次性的；随口说出的"
-          }
-        ],
-        "synonyms": [
-          "toss",
-          "hurl",
-          "chuck"
-        ],
-        "antonyms": [
-          "catch",
-          "keep",
-          "hold on to"
-        ],
-        "confusables": [
-          "though"
-        ],
-        "history": "源自古英语 þrawan，本义是『扭转、旋转』，后来才转成『把东西旋出去、扔出去』；和 thread（线，扭成的）是远亲。",
-        "mnemonic": "throw 开头的 th 是咬舌音：舌尖轻触上齿再发力把东西『呼』地扔出去，动作和发音一起记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Throw' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频的手部动作词之一，口语里 toss、chuck 更随意，throw 最中性通用。"
-        },
+        "translation": "扔；投；掷",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国体育语境里 throw 是棒球、橄榄球的核心动作词。",
+          "explanation": "Yes — 'throw' is the everyday American verb for sending something through the air with your arm, used from playgrounds to pro sports.",
           "evidence": [
-            "美国人日常高频句 Throw me the keys",
-            "棒球解说里的 throw to first base"
+            "American sports talk is built on it: a quarterback 'throws a pass', a pitcher 'throws a strike', a fielder 'throws to first'.",
+            "In casual speech Americans also use 'throw' for putting something somewhere quickly: 'throw it in the wash', 'throw on a jacket'.",
+            "'Toss' is the lighter, gentler alternative; 'hurl' and 'fling' are more forceful or literary.",
+            "Shared with British English; British speakers also say 'chuck' informally, which Americans use less."
           ]
         },
+        "terms": [
+          {
+            "term": "throw",
+            "chinese": "扔；投掷",
+            "ipa": "/θroʊ/",
+            "originalMeaning": "To send an object through the air by moving the arm and hand quickly and then letting go of it. Neutral and very common; also used loosely for putting something somewhere fast.",
+            "synonyms": [
+              "toss",
+              "pitch",
+              "hurl",
+              "fling",
+              "chuck"
+            ],
+            "antonyms": [
+              "catch"
+            ],
+            "examples": [
+              "Can you throw me that roll of paper towels?",
+              "My nephew can already throw a football farther than I can."
+            ],
+            "historicalEvolution": "From Old English 'thrawan', meaning to twist or turn, related to 'thread'. The sense of hurling something through the air developed in Middle English, probably from the twisting motion of the arm, and gradually replaced 'cast' as the everyday word."
+          },
+          {
+            "term": "throw away",
+            "chinese": "扔掉；丢弃",
+            "ipa": "/ˌθroʊ əˈweɪ/",
+            "originalMeaning": "To get rid of something you no longer want by putting it in the trash; figuratively, to waste a chance or advantage. Separable phrasal verb.",
+            "synonyms": [
+              "throw out",
+              "toss",
+              "discard",
+              "get rid of"
+            ],
+            "antonyms": [
+              "keep",
+              "save",
+              "hold on to"
+            ],
+            "examples": [
+              "Don't throw away the receipt until you know the blender works.",
+              "He threw away a ten-point lead in the last quarter."
+            ],
+            "historicalEvolution": "A combination of 'throw' with the adverb 'away', recorded since the Middle Ages for casting something off. The figurative sense of wasting an opportunity is attested by the 1500s."
+          },
+          {
+            "term": "throw in the towel",
+            "chinese": "认输；放弃",
+            "ipa": "/ˌθroʊ ɪn ðə ˈtaʊ(ə)l/",
+            "originalMeaning": "To admit defeat and stop trying. Literally, a boxer's corner throws a towel into the ring to concede the fight. Informal and common.",
+            "synonyms": [
+              "give up",
+              "quit",
+              "call it quits",
+              "concede"
+            ],
+            "antonyms": [
+              "hang in there",
+              "keep going",
+              "persevere"
+            ],
+            "examples": [
+              "After three failed restaurants, she finally threw in the towel and went back to accounting.",
+              "We were tempted to throw in the towel on the puzzle, but my dad found the last edge piece."
+            ],
+            "historicalEvolution": "From boxing, where a fighter's corner tossed in a sponge, and later a towel, to stop a bout. 'Throw up the sponge' is recorded in the 1800s; the towel version became standard in the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "θroʊ",
-          "fastIpa": "θroʊ",
-          "notes": "只有一个音节；th 读咬舌音 /θ/，别读成『思』；结尾 /oʊ/ 是双元音，要滑满。"
+          "slowIpa": "/ˈθroʊ/",
+          "fastIpa": "/θroʊ/",
+          "carefulSpeakerGuide": "One syllable: THROH. Put the tongue tip lightly between the teeth for th, blow air, then go straight into r with no vowel in between, and glide the vowel from o to oo.",
+          "fastSpeechFeatures": [
+            "The th-r cluster is said as one blend: /θr/, not 'sur' or 'fur'.",
+            "In 'throw it' the diphthong links to the next vowel with a w-glide: /ˈθroʊ‿wɪt/.",
+            "In 'throw away' the same glide links the words: /ˌθroʊ‿wəˈweɪ/."
+          ],
+          "intonationAndChunking": "Alone it falls: THROW↘. In 'THROW it to ME' the verb and the target carry the beats; in 'throw a-WAY' and 'throw in the TOWEL' the stress moves to the last content word.",
+          "keyDifference": "Do not replace th with s or f ('srow', 'frow'); bite lightly with the tongue between the teeth before the r."
         },
-        "usageNotes": "throw 强调『出手让东西飞出去』；随手扔小东西口语常说 toss，粗鲁地猛扔是 hurl/chuck。throw a party 是固定搭配，意为『办派对』，与手部动作无关。"
+        "grammar": {
+          "structure": "Irregular verb, usually transitive",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "throw",
+              "explanation": "Forms: throw, threw, thrown, throwing. Pattern: throw something (to/at someone); 'to' means aiming for a catch, 'at' means aiming to hit: 'throw the ball to me' vs 'throw a rock at the window'. Also double object: 'throw me the keys'. Noun: 'a throw' (a long throw, a free throw). Common error: 'throwed' or 'I have threw'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a sunny suburban backyard, a father mid-motion throws a baseball underhand to his young daughter, the ball frozen in the air between them; medium-wide shot from the side, late-afternoon natural light, green lawn and wooden fence. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/θroʊ/"
       }
     },
     {
       "id": "02",
       "word": "catch",
       "chinese": "接住；抓住",
-      "ipa": "kætʃ",
+      "ipa": "/kætʃ/",
       "image": "vocab/hand-gestures/02.webp",
       "analysis": {
-        "sense": "To stop and hold something that is moving through the air, or to grab hold of something before it gets away.",
-        "definition": "To receive and hold a moving object with your hands; also to capture or get hold of someone or something, and to notice or hear something in time.",
-        "examples": [
-          "Catch the ball with both hands!",
-          "I didn't catch what you said — can you repeat that?"
-        ],
-        "forms": [
-          "catches",
-          "caught",
-          "catching"
-        ],
-        "wordFamily": [
-          {
-            "word": "catch",
-            "pos": "noun",
-            "chinese": "接球；隐患；门闩"
-          },
-          {
-            "word": "catchy",
-            "pos": "adjective",
-            "chinese": "（旋律）朗朗上口的"
-          }
-        ],
-        "synonyms": [
-          "grab",
-          "seize",
-          "capture"
-        ],
-        "antonyms": [
-          "drop",
-          "miss",
-          "release"
-        ],
-        "confusables": [
-          "cash"
-        ],
-        "history": "源自拉丁语 captiare（追捕、设法抓住），经古法语 cachier 进入英语；本义是『追着去抓』，后来才固定为接住空中来物。",
-        "mnemonic": "catch 和 capture（捕获）同源：手像一张网，把飞来的东西一把罩住，就是 catch。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Catch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；catch the bus（赶上车）、catch a cold（感冒）都是它的固定引申用法。"
-        },
+        "translation": "接住；抓住",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 catch 还常表示『听清、领会』，如 I didn't catch that。",
+          "explanation": "Yes — 'catch' is the standard American verb for stopping and holding something that is moving through the air, and one of the most frequent verbs in the language.",
           "evidence": [
-            "美国人没听清时常说 I didn't catch that",
-            "棒球里的 catch a fly ball"
+            "'Play catch' is a classic American phrase for tossing a ball back and forth, especially a baseball.",
+            "In football and baseball broadcasts 'catch' is also a noun: 'What a catch!'",
+            "Americans use it widely beyond hands: 'catch a bus', 'catch a cold', 'catch a show', 'I didn't catch your name'.",
+            "Shared with British English with no difference in meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "catch",
+            "chinese": "接住；抓住",
+            "ipa": "/kætʃ/",
+            "originalMeaning": "To stop and hold something moving through the air, usually with the hands; also to seize someone or something before it gets away. Neutral and very common.",
+            "synonyms": [
+              "grab",
+              "snag",
+              "seize",
+              "trap"
+            ],
+            "antonyms": [
+              "drop",
+              "throw",
+              "miss"
+            ],
+            "examples": [
+              "The outfielder caught the ball one-handed right at the wall.",
+              "I caught the vase just before it hit the floor."
+            ],
+            "historicalEvolution": "Borrowed in the 1200s from Anglo-Norman 'cachier', to hunt or chase, from Latin 'captare', to try to seize. It is a doublet of 'chase', which came from the Parisian French form; the hunting sense narrowed to taking hold of something."
+          },
+          {
+            "term": "catch someone's eye",
+            "chinese": "引起某人注意；吸引某人目光",
+            "ipa": "/ˌkætʃ ˌsʌmwənz ˈaɪ/",
+            "originalMeaning": "To attract someone's attention, either because something stands out or because you deliberately make eye contact with them. Neutral.",
+            "synonyms": [
+              "get someone's attention",
+              "attract notice",
+              "stand out"
+            ],
+            "antonyms": [
+              "go unnoticed",
+              "blend in"
+            ],
+            "examples": [
+              "A red vintage bike in the shop window caught my eye.",
+              "Try to catch the waiter's eye so we can get the check."
+            ],
+            "historicalEvolution": "An extension of 'catch' meaning to seize the senses or attention, used since the 1500s. The eye-contact sense, as with a waiter, is recorded by the 1800s."
+          },
+          {
+            "term": "catch up",
+            "chinese": "赶上；叙旧",
+            "ipa": "/ˌkætʃ ˈʌp/",
+            "originalMeaning": "To reach someone ahead of you or reach the expected level; in American conversation, also to talk with a friend about what has happened since you last met. Phrasal verb.",
+            "synonyms": [
+              "keep up",
+              "close the gap",
+              "touch base"
+            ],
+            "antonyms": [
+              "fall behind",
+              "lag"
+            ],
+            "examples": [
+              "You go ahead, I'll catch up with you at the trailhead.",
+              "Let's grab coffee next week and catch up."
+            ],
+            "historicalEvolution": "Formed from 'catch' plus 'up'; the sense of overtaking someone is recorded from the 1600s. The social sense of exchanging news is a 20th-century development, very common in American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kætʃ",
-          "fastIpa": "kætʃ",
-          "notes": "只有一个音节；a 读大口 /æ/，嘴巴张开；结尾 tch 发 /tʃ/，干脆收尾。"
+          "slowIpa": "/ˈkætʃ/",
+          "fastIpa": "/kætʃ/",
+          "carefulSpeakerGuide": "One syllable: KATCH. The vowel is the open 'a' of 'cat', with the jaw dropped, not the 'e' of 'ketch'. End with a crisp ch and no extra vowel.",
+          "fastSpeechFeatures": [
+            "In 'catch it' the ch links straight into the vowel: /ˈkætʃ‿ɪt/.",
+            "In 'catch up' the words run together: /ˌkætʃ‿ˈʌp/.",
+            "Some Americans say /kɛtʃ/, but /kætʃ/ is the safer standard form."
+          ],
+          "intonationAndChunking": "Alone it falls: CATCH↘. In 'Nice CATCH!' the stress lands on the noun; in 'catch UP' and 'catch my EYE' the last word takes the main stress.",
+          "keyDifference": "Open the jaw for the 'cat' vowel and finish with ch without adding a vowel ('catch-uh')."
         },
-        "usageNotes": "⚠️ 海报 gloss 印作『按住』，是错的：catch 是把运动中的东西『接住、抓住』，『按住』是 hold down / press。本卡已订正为『接住；抓住』。"
+        "grammar": {
+          "structure": "Irregular verb, transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "catch",
+              "explanation": "Forms: catch, caught, caught, catching. Pattern: catch something / catch someone doing something ('I caught him reading my texts'). As a noun: 'a great catch', 'play catch' (uncountable in that game sense), and 'What's the catch?' meaning a hidden problem. Common error: 'catched'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a city park lawn, a teenage boy leaps and catches a flying frisbee with one outstretched hand, friends watching in the background; medium shot, bright midday sunlight, slight motion blur on the grass. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kætʃ/"
       }
     },
     {
       "id": "03",
       "word": "clap",
       "chinese": "拍手；鼓掌",
-      "ipa": "klæp",
+      "ipa": "/klæp/",
       "image": "vocab/hand-gestures/03.webp",
       "analysis": {
-        "sense": "To strike your palms together to make a sharp sound, usually to show approval or to keep a rhythm.",
-        "definition": "To bring your hands together quickly and loudly, most often as applause for a performance, or along with the beat of music.",
-        "examples": [
-          "Everyone clapped when she finished the song.",
-          "Clap your hands to the beat!"
-        ],
-        "forms": [
-          "claps",
-          "clapped",
-          "clapping"
-        ],
-        "wordFamily": [
-          {
-            "word": "clap",
-            "pos": "noun",
-            "chinese": "拍手声；掌声"
-          },
-          {
-            "word": "clapping",
-            "pos": "noun",
-            "chinese": "鼓掌；拍手"
-          }
-        ],
-        "synonyms": [
-          "applaud",
-          "smack together"
-        ],
-        "antonyms": [
-          "boo",
-          "stay silent"
-        ],
-        "confusables": [
-          "clip"
-        ],
-        "history": "源自古英语 clæppan，本身就是模仿拍击声的拟声词；词的发音就是它描述的声音——啪的一下。",
-        "mnemonic": "clap 读起来就像拍手声：短促的 a 加上爆破的 p，像两只手『啪』地合上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Clap' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；正式场合表示鼓掌更常用动词 applaud 或名词 applause。"
-        },
+        "translation": "拍手；鼓掌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国教室里老师常用 Clap once if you can hear me 来让孩子安静。",
+          "explanation": "Yes — Americans 'clap' for a performance, clap along to music, and clap to get attention; it is the everyday word, with 'applaud' as the more formal choice.",
           "evidence": [
-            "美国课堂口令 Clap once if you can hear me",
-            "演唱会后的 clap along（跟着拍手）"
+            "Teachers and coaches say 'clap if you can hear me' or 'let's give them a clap'; American hosts more often say 'a round of applause' or 'give it up for…'.",
+            "'Clap along' and 'clap your hands' are common in American music and children's songs.",
+            "'Clap back' is current American slang for a sharp comeback, especially online.",
+            "Shared with British English; 'give someone a clap' is somewhat more British, while Americans favor 'a hand'."
           ]
         },
+        "terms": [
+          {
+            "term": "clap",
+            "chinese": "拍手；鼓掌",
+            "ipa": "/klæp/",
+            "originalMeaning": "To strike the palms of your hands together, making a short, sharp sound, usually to show approval or to keep time to music. Everyday and neutral.",
+            "synonyms": [
+              "applaud",
+              "give a hand",
+              "cheer"
+            ],
+            "antonyms": [
+              "boo",
+              "jeer"
+            ],
+            "examples": [
+              "The whole stadium started to clap in rhythm before the final play.",
+              "The kids clapped when the magician pulled a quarter out of his ear."
+            ],
+            "historicalEvolution": "From Old English 'clæppan', to throb or beat, probably imitative of the sound. The specific sense of striking the hands together in approval is recorded from the 1300s."
+          },
+          {
+            "term": "clap along",
+            "chinese": "跟着节拍拍手",
+            "ipa": "/ˌklæp əˈlɔŋ/",
+            "originalMeaning": "To clap in time with music or a beat while it is being played or sung. Intransitive phrasal verb, often followed by 'to'.",
+            "synonyms": [
+              "keep time",
+              "clap to the beat"
+            ],
+            "antonyms": [
+              "sit still"
+            ],
+            "examples": [
+              "The band asked everyone to clap along to the chorus.",
+              "My grandma clapped along to every song at the wedding."
+            ],
+            "historicalEvolution": "A straightforward 20th-century combination of 'clap' and 'along', meaning in step with something; it spread with participatory concerts and gospel and pop performance."
+          },
+          {
+            "term": "clap back",
+            "chinese": "犀利回怼",
+            "ipa": "/ˌklæp ˈbæk/",
+            "originalMeaning": "To respond quickly and sharply to criticism or an insult, often in public or online. Informal American slang, current since the 2010s.",
+            "synonyms": [
+              "fire back",
+              "hit back",
+              "retort"
+            ],
+            "antonyms": [
+              "let it slide",
+              "ignore it"
+            ],
+            "examples": [
+              "The singer clapped back at a troll who mocked her outfit.",
+              "When my brother teased me about my cooking, I clapped back about his parking."
+            ],
+            "historicalEvolution": "From African American English, where 'clap back' meaning to retaliate appears in the 1990s; it became mainstream through social media in the 2010s and is now widely recognized slang."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "klæp",
-          "fastIpa": "klæp",
-          "notes": "只有一个音节；a 读 /æ/ 大口音，别读成『克莱普』；结尾 p 爆破干脆。"
+          "slowIpa": "/ˈklæp/",
+          "fastIpa": "/klæp/",
+          "carefulSpeakerGuide": "One syllable: KLAP. Blend k and l without a vowel between them, open the jaw for the 'cat' vowel, and close the lips for a real final p.",
+          "fastSpeechFeatures": [
+            "Final p is often unreleased before a consonant: 'clap for them' /ˈklæp̚ fɚ ðəm/.",
+            "Before a vowel the p links on: 'clap along' /ˌklæp‿əˈlɔŋ/.",
+            "The l in kl is partly devoiced after k."
+          ],
+          "intonationAndChunking": "Alone it falls: CLAP↘. In 'CLAP your HANDS' the verb and noun both carry stress; in 'clap a-LONG' and 'clap BACK' the particle takes the main beat.",
+          "keyDifference": "Do not insert a vowel ('ka-lap') and do not drop the final p; the lips must close at the end."
         },
-        "usageNotes": "一个人拍手、众人鼓掌都用 clap；clap back 是美式俚语『回怼』，与拍手无关，属网络新义。"
+        "grammar": {
+          "structure": "Regular verb, intransitive or transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "clap",
+              "explanation": "Forms: clap, clapped, clapped, clapping (double the p). Intransitive: 'Everyone clapped.' Transitive with hands: 'clap your hands'. 'Clap for someone' means applaud them. Noun: 'a clap of thunder', 'a clap on the back'. Note that 'the clap' is slang for gonorrhea, so avoid that noun phrase."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small-town school auditorium where parents in folding chairs clap enthusiastically after a children's choir performance; medium-wide shot from the side aisle, warm stage light spilling onto smiling faces. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/klæp/"
       }
     },
     {
       "id": "04",
       "word": "wave",
       "chinese": "挥手；招手",
-      "ipa": "weɪv",
+      "ipa": "/weɪv/",
       "image": "vocab/hand-gestures/04.webp",
       "analysis": {
-        "sense": "To move your hand from side to side in the air, to say hello or goodbye or to get someone's attention.",
-        "definition": "To raise your hand and move it back and forth as a greeting or signal; also to move something gently through the air, or (as a noun) a swell of water or a sudden surge.",
-        "examples": [
-          "She waved at me from across the street.",
-          "He waved the taxi over to the curb."
-        ],
-        "forms": [
-          "waves",
-          "waved",
-          "waving"
-        ],
-        "wordFamily": [
-          {
-            "word": "wave",
-            "pos": "noun",
-            "chinese": "波浪；一阵（热浪、人潮）"
-          },
-          {
-            "word": "wavy",
-            "pos": "adjective",
-            "chinese": "波浪形的"
-          }
-        ],
-        "synonyms": [
-          "gesture",
-          "signal",
-          "beckon"
-        ],
-        "antonyms": [
-          "ignore",
-          "stay still"
-        ],
-        "confusables": [
-          "waive"
-        ],
-        "history": "源自古英语 wafian（来回摆动、飘动）；本义就是『在空中来回晃』，从挥手到海浪，都是同一种起伏的画面。",
-        "mnemonic": "wave 的手像海浪一样起伏摆动——挥手和波浪共用一个词，画面完全一致。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Wave' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；wave someone over（招手让人过来）是美国街头日常说法。"
-        },
+        "translation": "挥手；招手",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 wave off 还可表示『挥手打发、置之不理』。",
+          "explanation": "Yes — Americans 'wave' hello, goodbye, or to get someone's attention, and use phrasal patterns like 'wave someone over' and 'wave someone off' all the time.",
           "evidence": [
-            "美国人打招呼常说 wave hello",
-            "体育场的人浪就叫 the wave"
+            "'Wave goodbye' and 'wave hi' are standard in American speech; children are taught to 'wave bye-bye'.",
+            "Americans also 'wave someone through' at a checkpoint or 'wave down' a cab or a driver.",
+            "The noun covers the gesture as well: 'She gave me a little wave.'",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "wave",
+            "chinese": "挥手；招手",
+            "ipa": "/weɪv/",
+            "originalMeaning": "To raise your hand and move it from side to side or up and down, as a greeting, a goodbye, or a signal to someone. Neutral and very common.",
+            "synonyms": [
+              "gesture",
+              "signal",
+              "beckon",
+              "flag"
+            ],
+            "antonyms": [
+              "ignore"
+            ],
+            "examples": [
+              "Our neighbor always waves when we drive past his porch.",
+              "She waved from the window of the train until it pulled away."
+            ],
+            "historicalEvolution": "From Old English 'wafian', to move the hand back and forth. The noun for a swell of water came later, in the 1500s, influenced by this verb; the hand gesture remains the older sense."
+          },
+          {
+            "term": "wave someone over",
+            "chinese": "招手叫某人过来",
+            "ipa": "/ˌweɪv ˌsʌmwən ˈoʊvɚ/",
+            "originalMeaning": "To signal with your hand for someone to come to where you are. Informal and common.",
+            "synonyms": [
+              "beckon",
+              "motion over",
+              "call over"
+            ],
+            "antonyms": [
+              "wave off",
+              "shoo away"
+            ],
+            "examples": [
+              "My friends spotted me at the bar and waved me over.",
+              "The officer waved the driver over to the side of the road."
+            ],
+            "historicalEvolution": "A 20th-century pattern combining 'wave' with a direction particle, like 'wave through' and 'wave down'; it describes the hand signal by where it sends the person."
+          },
+          {
+            "term": "wave off",
+            "chinese": "挥手拒绝；不予理会",
+            "ipa": "/ˌweɪv ˈɔf/",
+            "originalMeaning": "To dismiss or refuse something with a wave of the hand, or to treat a concern as unimportant. Separable phrasal verb.",
+            "synonyms": [
+              "brush off",
+              "dismiss",
+              "shrug off"
+            ],
+            "antonyms": [
+              "accept",
+              "take seriously"
+            ],
+            "examples": [
+              "I offered to pay for dinner, but he waved me off.",
+              "The coach waved off questions about his contract."
+            ],
+            "historicalEvolution": "Formed from 'wave' plus 'off' in the sense of away; the literal gesture of sending someone away gave rise to the figurative sense of dismissing a question or offer, common in American journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "weɪv",
-          "fastIpa": "weɪv",
-          "notes": "只有一个音节；a 读双元音 /eɪ/，从『诶』滑到『衣』，别读成单个音。"
+          "slowIpa": "/ˈweɪv/",
+          "fastIpa": "/weɪv/",
+          "carefulSpeakerGuide": "One syllable: WAYV. Start with rounded lips for w (not v), glide the vowel from e to ee, and end with a voiced v, top teeth on the lower lip.",
+          "fastSpeechFeatures": [
+            "Final v links into a following vowel: 'wave at him' /ˈweɪv‿æt ɪm/.",
+            "Before a voiceless sound the final v is partly devoiced: 'wave to' /ˈweɪv tə/.",
+            "The vowel is noticeably longer than in 'waif' because v is voiced."
+          ],
+          "intonationAndChunking": "Alone it falls: WAVE↘. In 'WAVE good-BYE' the main stress falls on BYE; in 'wave me O-ver' it falls on the particle.",
+          "keyDifference": "Keep w and v distinct: rounded lips without teeth for the first sound, teeth on the lip for the last."
         },
-        "usageNotes": "wave at/to someone 是『向某人挥手』；挥手告别是 wave goodbye。注意与同音词 waive（放弃权利）拼写不同。"
+        "grammar": {
+          "structure": "Regular verb, intransitive or transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "wave",
+              "explanation": "Forms: wave, waved, waved, waving. Intransitive with 'at' or 'to': 'wave at someone', 'wave to the crowd'. Transitive: 'wave your hand', 'wave a flag', and 'wave goodbye'. Phrasal patterns: wave someone over / down / through / off. Noun: 'a wave' (the gesture, or water)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a suburban curb, a young girl with a backpack turns and waves goodbye to her mother standing in the doorway of their house; medium shot, soft morning light, a yellow school bus partly visible at the edge of the frame. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/weɪv/"
       }
     },
     {
       "id": "05",
       "word": "point",
       "chinese": "指；指向",
-      "ipa": "pɔɪnt",
+      "ipa": "/pɔɪnt/",
       "image": "vocab/hand-gestures/05.webp",
       "analysis": {
-        "sense": "To stretch out your finger toward something to show where it is or to draw attention to it.",
-        "definition": "To direct your finger — or someone's attention — toward a person, place, or thing; as a noun it also means a specific idea, moment, or score in a game.",
-        "examples": [
-          "She pointed at the map and said, 'We're here.'",
-          "He pointed to the scratch on the car door."
-        ],
-        "forms": [
-          "points",
-          "pointed",
-          "pointing"
-        ],
-        "wordFamily": [
-          {
-            "word": "point",
-            "pos": "noun",
-            "chinese": "要点；分数；时刻"
-          },
-          {
-            "word": "pointer",
-            "pos": "noun",
-            "chinese": "指针；指示棒"
-          },
-          {
-            "word": "pointless",
-            "pos": "adjective",
-            "chinese": "无意义的"
-          }
-        ],
-        "synonyms": [
-          "indicate",
-          "gesture toward",
-          "direct"
-        ],
-        "antonyms": [
-          "ignore",
-          "overlook"
-        ],
-        "confusables": [
-          "pound"
-        ],
-        "history": "源自拉丁语 punctum（刺出的点），经法语 point 进入英语；指尖点出的那个『点』，就是 point 的一切引申义的起点。",
-        "mnemonic": "point 的原点是『尖点』：食指伸出去，指尖落在哪里，哪里就是那个 point。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Point' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语书面都高频；point at 指人时略显不礼貌，成人之间更常用 point to 或直接用眼神示意。"
-        },
+        "translation": "指；指向",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 point out（指出）是开会、写作里的高频短语。",
+          "explanation": "Yes — 'point' is the ordinary American verb for directing a finger toward something, usually with 'at' or 'to'.",
           "evidence": [
-            "point out the mistake 是美国职场高频说法",
-            "比赛得分也叫 points"
+            "Parents tell children 'It's rude to point' or 'Don't point at people', a common American etiquette rule.",
+            "'Point out' is the everyday way to say you show or mention something: 'Can you point out where we are on the map?'",
+            "'Point the finger at' is a frequent American idiom for blaming someone.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "point",
+            "chinese": "指；指向",
+            "ipa": "/pɔɪnt/",
+            "originalMeaning": "To stretch out a finger, or hold an object, toward someone or something to show where it is or to draw attention to it. Neutral.",
+            "synonyms": [
+              "gesture",
+              "indicate",
+              "aim",
+              "motion"
+            ],
+            "antonyms": [
+              "look away"
+            ],
+            "examples": [
+              "The little boy pointed at the giraffe and shouted.",
+              "She pointed toward the exit when I asked where the restrooms were."
+            ],
+            "historicalEvolution": "From Old French 'point', a dot or sharp tip, from Latin 'punctum', a pricked mark. The verb meaning to indicate with a finger, as with a sharp tip, developed in late Middle English."
+          },
+          {
+            "term": "point out",
+            "chinese": "指出；指明",
+            "ipa": "/ˌpɔɪnt ˈaʊt/",
+            "originalMeaning": "To show someone where something is by pointing, or to mention a fact so that people notice it. Separable phrasal verb, often followed by a that-clause.",
+            "synonyms": [
+              "indicate",
+              "highlight",
+              "note",
+              "call attention to"
+            ],
+            "antonyms": [
+              "overlook",
+              "ignore",
+              "gloss over"
+            ],
+            "examples": [
+              "The tour guide pointed out the house where Lincoln once stayed.",
+              "My editor pointed out that the second paragraph contradicts the first."
+            ],
+            "historicalEvolution": "Formed from 'point' plus 'out' in the sense of making visible, recorded from the 1500s; the sense of mentioning a fact grew from the literal act of showing."
+          },
+          {
+            "term": "point the finger at",
+            "chinese": "指责；归咎于",
+            "ipa": "/ˌpɔɪnt ðə ˈfɪŋɡɚ æt/",
+            "originalMeaning": "To blame or accuse someone, especially of something others may also be responsible for. Literally, to point a finger at a person. Informal and common in news writing.",
+            "synonyms": [
+              "blame",
+              "accuse",
+              "single out"
+            ],
+            "antonyms": [
+              "take responsibility",
+              "own up"
+            ],
+            "examples": [
+              "Everyone pointed the finger at the new intern when the server went down.",
+              "Instead of pointing the finger at each other, let's fix the schedule."
+            ],
+            "historicalEvolution": "From the long-standing gesture of pointing at a guilty person; the idiom is recorded in English from the 1800s and became especially common in 20th-century American political reporting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɔɪnt",
-          "fastIpa": "pɔɪnt",
-          "notes": "只有一个音节；oi 读 /ɔɪ/，从『奥』滑到『衣』，是本词最容易漏掉的滑音。"
+          "slowIpa": "/ˈpɔɪnt/",
+          "fastIpa": "/pɔɪnt/",
+          "carefulSpeakerGuide": "One syllable: POYNT. Glide the vowel from 'aw' to 'ee', then finish with n and a light t.",
+          "fastSpeechFeatures": [
+            "The t is often dropped or glottalized after n: 'point at' sounds like /ˈpɔɪn‿æt/.",
+            "In 'point out' the t may flap or disappear: /ˌpɔɪn‿ˈaʊt/.",
+            "Before a consonant the t is unreleased: 'point to' /ˈpɔɪnt̚ tə/."
+          ],
+          "intonationAndChunking": "Alone it falls: POINT↘. In 'point it OUT' the particle takes the main stress; in 'point the FINGER at' the stress is on FINGER.",
+          "keyDifference": "Make the full 'oy' glide and keep the n; do not reduce the word to 'pon' or add a vowel at the end ('poin-tuh')."
         },
-        "usageNotes": "用手指人（point at someone）在美国文化里不太礼貌，指向物品用 point to/at 都可以；get to the point 是『说重点』。"
+        "grammar": {
+          "structure": "Regular verb, intransitive or transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "point",
+              "explanation": "Forms: point, pointed, pointed, pointing. Intransitive with prepositions: 'point at' (a specific target), 'point to/toward' (a direction or a piece of evidence). Transitive: 'point a gun/camera at someone'. Common error: leaving out the preposition ('He pointed me')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a city sidewalk, a smiling local woman points down the street to help a lost tourist couple holding a phone; medium shot over the tourists' shoulders, soft overcast daylight, storefronts blurred in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pɔɪnt/"
       }
     },
     {
       "id": "06",
       "word": "drop",
       "chinese": "掉落；放下",
-      "ipa": "drɑp",
+      "ipa": "/drɑp/",
       "image": "vocab/hand-gestures/06.webp",
       "analysis": {
-        "sense": "To let something fall from your hand to the ground, on purpose or by accident; also, to fall yourself.",
-        "definition": "To let go of something so it falls; to lower something down; as a noun, a small amount of liquid or a fall in level or price.",
-        "examples": [
-          "Don't drop the glass — it's heavy.",
-          "He dropped his bag by the door and sat down."
-        ],
-        "forms": [
-          "drops",
-          "dropped",
-          "dropping"
-        ],
-        "wordFamily": [
-          {
-            "word": "drop",
-            "pos": "noun",
-            "chinese": "一滴；下降"
-          },
-          {
-            "word": "droplet",
-            "pos": "noun",
-            "chinese": "小水滴"
-          }
-        ],
-        "synonyms": [
-          "let fall",
-          "release",
-          "lower"
-        ],
-        "antonyms": [
-          "catch",
-          "lift",
-          "pick up"
-        ],
-        "confusables": [
-          "drip"
-        ],
-        "history": "源自古英语 dropa（一滴）与 droppian（滴落），拟声又拟形：东西离手往下掉，和水滴落下是同一个画面。",
-        "mnemonic": "drop 里有个往下坠的 o：手一松，东西『咚』地往下掉，就是 drop。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Drop' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；drop off（放下人/东西、送达）是美国日常必备短语。"
-        },
+        "translation": "掉落；失手掉下；放下",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 drop 还可指新品/新歌『发布』（the album drops Friday）。",
+          "explanation": "Yes — 'drop' is the natural American verb for letting something fall from your hand, whether by accident or on purpose.",
           "evidence": [
-            "美国人常说 Can you drop me off at the airport?",
-            "价格下降的 a drop in prices"
+            "Everyday complaints use it: 'I dropped my phone and cracked the screen.'",
+            "Americans 'drop off' kids at school and packages at the post office, a very frequent use.",
+            "'Drop the ball' is a common American workplace idiom for failing to do something you were responsible for.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "drop",
+            "chinese": "掉落；失手掉下",
+            "ipa": "/drɑp/",
+            "originalMeaning": "To let something fall from your hand, by accident or on purpose; also, to fall or sink suddenly. Neutral and very common.",
+            "synonyms": [
+              "let fall",
+              "let go of",
+              "fumble"
+            ],
+            "antonyms": [
+              "catch",
+              "pick up",
+              "hold"
+            ],
+            "examples": [
+              "I dropped a whole carton of eggs in the parking lot.",
+              "Drop the leash and let the dog run on the beach."
+            ],
+            "historicalEvolution": "From Old English 'dropa', a drop of liquid, and the verb 'droppian', to fall in drops. The sense of letting something fall from the hand developed in Middle English from the image of liquid falling drop by drop."
+          },
+          {
+            "term": "drop off",
+            "chinese": "把人或物送到某处",
+            "ipa": "/ˌdrɑp ˈɔf/",
+            "originalMeaning": "To take someone or something to a place and leave them there, usually by car. Separable phrasal verb; also means to fall asleep or to decrease.",
+            "synonyms": [
+              "deliver",
+              "leave",
+              "take"
+            ],
+            "antonyms": [
+              "pick up",
+              "collect"
+            ],
+            "examples": [
+              "Can you drop me off at the train station on your way to work?",
+              "I dropped off the dry cleaning before lunch."
+            ],
+            "historicalEvolution": "From 'drop' plus 'off', at first meaning to fall away. The sense of setting down a passenger or package became common in 20th-century American car culture and gave the noun 'drop-off'."
+          },
+          {
+            "term": "drop the ball",
+            "chinese": "失职；把事情搞砸",
+            "ipa": "/ˌdrɑp ðə ˈbɔl/",
+            "originalMeaning": "To make a mistake by failing to do something you were responsible for. Literally, to fail to hold a ball in a game. Informal and very common in American workplaces.",
+            "synonyms": [
+              "mess up",
+              "slip up",
+              "blow it"
+            ],
+            "antonyms": [
+              "come through",
+              "deliver",
+              "step up"
+            ],
+            "examples": [
+              "Sorry I didn't send the invite, I totally dropped the ball.",
+              "The airline dropped the ball on rebooking passengers after the storm."
+            ],
+            "historicalEvolution": "From American sports, where dropping the ball loses a play. The figurative sense of failing at a responsibility is recorded in American English from the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "drɑp",
-          "fastIpa": "drɑp",
-          "notes": "只有一个音节；o 读 /ɑ/，嘴巴张大，别读成『卓普』的翘舌音。"
+          "slowIpa": "/ˈdrɑp/",
+          "fastIpa": "/drɑp/",
+          "carefulSpeakerGuide": "One syllable: DRAHP. The dr blend sounds close to 'jr'; open the mouth wide for the 'ah' vowel (not 'oh'), and close the lips for a real final p.",
+          "fastSpeechFeatures": [
+            "The d before r is slightly affricated, close to /dʒr/.",
+            "Final p is unreleased before a consonant: 'drop the' /ˈdrɑp̚ ðə/.",
+            "In 'drop off' the p links on: /ˌdrɑp‿ˈɔf/."
+          ],
+          "intonationAndChunking": "Alone it falls: DROP↘. In 'drop me OFF' the particle carries the stress; in 'drop the BALL' the stress is on BALL.",
+          "keyDifference": "Use the open American 'ah' vowel, not a rounded 'o', and close the lips for the final p."
         },
-        "usageNotes": "drop 是『让东西掉下去』，可以是手滑（accidentally）也可以是故意松手；与 fall 的区别是 fall 强调掉落本身，drop 强调是人松的手。"
+        "grammar": {
+          "structure": "Regular verb, transitive or intransitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "drop",
+              "explanation": "Forms: drop, dropped, dropped, dropping (double the p). Transitive: 'drop a glass'. Intransitive: 'The glass dropped'; 'Prices dropped.' Noun: 'a drop of water', 'a drop in sales'. Phrasal verbs: drop off, drop by (visit briefly), drop out (quit school or a race)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright kitchen, a smartphone slips from a woman's hand and falls toward the tiled floor, her face startled; medium close-up, slight motion blur on the falling phone, natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/drɑp/"
       }
     },
     {
       "id": "07",
       "word": "grab",
       "chinese": "抓取；一把抓住",
-      "ipa": "ɡræb",
+      "ipa": "/ɡræb/",
       "image": "vocab/hand-gestures/07.webp",
       "analysis": {
-        "sense": "To take hold of something suddenly and roughly with your hand; to seize it quickly before it is gone.",
-        "definition": "To snatch or grip something fast and firmly, often in a hurry or without asking; also used figuratively for seizing a chance or someone's attention.",
-        "examples": [
-          "He grabbed his coat and ran out the door.",
-          "Grab a seat — the movie's about to start."
-        ],
-        "forms": [
-          "grabs",
-          "grabbed",
-          "grabbing"
-        ],
-        "wordFamily": [
-          {
-            "word": "grab",
-            "pos": "noun",
-            "chinese": "一把抓；抢夺"
-          },
-          {
-            "word": "grabby",
-            "pos": "adjective",
-            "chinese": "爱乱抓的；贪心的"
-          }
-        ],
-        "synonyms": [
-          "snatch",
-          "seize",
-          "catch"
-        ],
-        "antonyms": [
-          "release",
-          "let go",
-          "drop"
-        ],
-        "confusables": [
-          "grip"
-        ],
-        "history": "源自中古低地德语/荷兰语 grabben（抓、攫取），动作感很强的一个词，天生带着『猛地一把』的速度感。",
-        "mnemonic": "grab 的 gr- 开头像手指猛地收拢：看准了，一把攥住，就是 grab。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Grab' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，语气随意干脆；grab lunch / grab coffee 是美国人『随便吃点/喝一杯』的招牌说法。"
-        },
+        "translation": "抓取；一把抓住",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式口语里 grab 在饮食、机会语境里出现频率极高。",
+          "status": "american",
+          "explanation": "Yes — 'grab' is an everyday American verb, both for seizing something quickly and, very commonly, for getting something casually: 'grab a coffee', 'grab lunch'.",
           "evidence": [
-            "美国人常说 Let's grab lunch",
-            "Grab your keys and let's go"
+            "The casual sense 'grab a bite', 'grab a drink', 'I'll grab you a chair' is especially frequent in American speech.",
+            "'Up for grabs' is common in American sports and business writing for something anyone can win.",
+            "In the physical sense it suggests speed and sometimes roughness, more than 'take'.",
+            "Used in British English too, but the casual 'grab lunch' sense is strongly associated with American usage."
           ]
         },
+        "terms": [
+          {
+            "term": "grab",
+            "chinese": "抓取；一把抓住",
+            "ipa": "/ɡræb/",
+            "originalMeaning": "To take hold of something suddenly and firmly with the hand, often roughly or in a hurry. Informal and very common.",
+            "synonyms": [
+              "snatch",
+              "seize",
+              "grasp",
+              "clutch"
+            ],
+            "antonyms": [
+              "let go",
+              "release",
+              "drop"
+            ],
+            "examples": [
+              "He grabbed the railing when the bus lurched forward.",
+              "Someone grabbed my bag off the café table and ran."
+            ],
+            "historicalEvolution": "Borrowed in the late 1500s from Middle Dutch or Middle Low German 'grabben', to seize. It is related to 'grip', 'grasp' and 'grope', all from a Germanic root meaning to seize."
+          },
+          {
+            "term": "grab a bite",
+            "chinese": "随便吃点东西",
+            "ipa": "/ˌɡræb ə ˈbaɪt/",
+            "originalMeaning": "To eat something quick and simple, usually a light meal or snack, when you are busy. Informal American English.",
+            "synonyms": [
+              "grab a bite to eat",
+              "get a quick bite",
+              "eat on the go"
+            ],
+            "antonyms": [
+              "sit down for a full meal"
+            ],
+            "examples": [
+              "Want to grab a bite after the movie?",
+              "I only had time to grab a bite between meetings."
+            ],
+            "historicalEvolution": "Combines the casual 'grab', meaning to get quickly, with 'bite', a small amount of food. The phrase became common in mid-20th-century American speech."
+          },
+          {
+            "term": "up for grabs",
+            "chinese": "谁都可以争取；尚无归属",
+            "ipa": "/ˌʌp fɚ ˈɡræbz/",
+            "originalMeaning": "Available for anyone to take or win; not yet decided. Informal and common in sports, politics, and the workplace.",
+            "synonyms": [
+              "available",
+              "up in the air",
+              "open"
+            ],
+            "antonyms": [
+              "taken",
+              "spoken for",
+              "settled"
+            ],
+            "examples": [
+              "With the manager retiring, her job is up for grabs.",
+              "Both Senate seats are up for grabs this November."
+            ],
+            "historicalEvolution": "American slang recorded from the mid-20th century, using 'grabs' as a noun for something to be seized; it spread from sports and politics into general use."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡræb",
-          "fastIpa": "ɡræb",
-          "notes": "只有一个音节；a 读 /æ/ 大口音；结尾 b 要浊化，别读成 p。"
+          "slowIpa": "/ˈɡræb/",
+          "fastIpa": "/ɡræb/",
+          "carefulSpeakerGuide": "One syllable: GRAB. Blend g and r without a vowel in between, open the jaw for the 'cat' vowel, and end with a voiced b.",
+          "fastSpeechFeatures": [
+            "The vowel lengthens before voiced b, so it sounds longer than in 'crap'.",
+            "Final b is unreleased before a consonant: 'grab some' /ˈɡræb̚ səm/.",
+            "In 'grab a bite' the b links into the article: /ˌɡræb‿ə ˈbaɪt/."
+          ],
+          "intonationAndChunking": "Alone it falls: GRAB↘. In 'grab a BITE' and 'up for GRABS' the last content word takes the main stress.",
+          "keyDifference": "Do not devoice the final b to p ('grap'); keep the vowel long and end with a soft voiced b."
         },
-        "usageNotes": "grab 带『突然、粗鲁』色彩，礼貌地拿是 take/pick up；grab 与 grasp 的区别：grab 快而猛，grasp 紧而稳（见 grasp 条）。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "grab",
+              "explanation": "Forms: grab, grabbed, grabbed, grabbing (double the b). Transitive: 'grab the keys', 'grab someone by the arm'. Intransitive with 'at' for a failed or desperate attempt: 'She grabbed at the rope.' Double object in casual use: 'Grab me a soda.' Noun: 'make a grab for something'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a busy coffee shop, a man in a suit grabs a to-go cup from the counter on his way out the door, mid-stride; medium shot, warm interior light with morning daylight from the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡræb/"
       }
     },
     {
       "id": "08",
       "word": "lift",
       "chinese": "举起；抬起",
-      "ipa": "lɪft",
+      "ipa": "/lɪft/",
       "image": "vocab/hand-gestures/08.webp",
       "analysis": {
-        "sense": "To raise something up from a lower position using your hands or arms; to pick it up off a surface.",
-        "definition": "To move something upward against gravity, holding its weight; figuratively, to raise someone's mood, or (as a noun in British use) an elevator.",
-        "examples": [
-          "Can you help me lift this box onto the shelf?",
-          "She lifted the lid to peek inside."
-        ],
-        "forms": [
-          "lifts",
-          "lifted",
-          "lifting"
-        ],
-        "wordFamily": [
-          {
-            "word": "lift",
-            "pos": "noun",
-            "chinese": "举起；提振（心情）"
-          },
-          {
-            "word": "lifting",
-            "pos": "noun",
-            "chinese": "举重；提拉"
-          }
-        ],
-        "synonyms": [
-          "raise",
-          "hoist",
-          "pick up"
-        ],
-        "antonyms": [
-          "drop",
-          "lower",
-          "set down"
-        ],
-        "confusables": [
-          "left"
-        ],
-        "history": "源自古诺尔斯语 lypta（举到空中），与 loft（阁楼、高处）同源；核心画面是把重物送离地面、送到高处。",
-        "mnemonic": "lift 和 loft（高处）是亲戚：把箱子举『到高处』，就是 lift。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Lift' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；健身语境里 lift 指举铁，是美国健身房的核心词。"
-        },
+        "translation": "举起；抬起",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意名词义分岔：美国『电梯』说 elevator，lift 作电梯是英式用法，本卡只取动词『举起』义。",
+          "explanation": "Yes — 'lift' is the natural American verb for raising something with your hands or arms; only the British noun 'lift' (an elevator) is not American.",
           "evidence": [
-            "美国健身房里的 lift heavy / deadlift",
-            "give someone a lift 是美式『载一程』"
+            "'Lift with your legs, not your back' is a standard American safety phrase.",
+            "In gyms Americans 'lift weights' or just 'lift', a common casual use.",
+            "Americans say 'elevator', not 'lift', and 'give someone a ride', not 'a lift', though 'a lift' for a ride is understood.",
+            "'Pick up' is often more natural for raising light objects off a surface."
           ]
         },
+        "terms": [
+          {
+            "term": "lift",
+            "chinese": "举起；抬起",
+            "ipa": "/lɪft/",
+            "originalMeaning": "To raise something from a lower position to a higher one, using your hands or arms and supporting its weight. Neutral.",
+            "synonyms": [
+              "raise",
+              "pick up",
+              "hoist",
+              "heave"
+            ],
+            "antonyms": [
+              "lower",
+              "put down",
+              "set down"
+            ],
+            "examples": [
+              "It took two of us to lift the couch up the stairs.",
+              "She lifted the baby out of the car seat without waking him."
+            ],
+            "historicalEvolution": "Borrowed around 1300 from Old Norse 'lypta', to raise, related to 'loft' and German 'Luft', air. The British noun for an elevator dates from the 1800s and never caught on in the US."
+          },
+          {
+            "term": "not lift a finger",
+            "chinese": "一点忙都不帮",
+            "ipa": "/ˌnɑt ˌlɪft ə ˈfɪŋɡɚ/",
+            "originalMeaning": "To make no effort at all to help. Usually negative: 'didn't lift a finger'. Informal and slightly critical.",
+            "synonyms": [
+              "do nothing",
+              "sit on your hands",
+              "not help at all"
+            ],
+            "antonyms": [
+              "pitch in",
+              "chip in",
+              "help out"
+            ],
+            "examples": [
+              "My roommate didn't lift a finger to clean up after the party.",
+              "He never lifts a finger around the house, but he complains about the mess."
+            ],
+            "historicalEvolution": "Based on the image of the smallest possible physical effort; the negative idiom is recorded in English from the 1800s."
+          },
+          {
+            "term": "lift someone's spirits",
+            "chinese": "使人振作；让人心情变好",
+            "ipa": "/ˌlɪft ˌsʌmwənz ˈspɪrɪts/",
+            "originalMeaning": "To make someone feel happier or more hopeful. Figurative use of raising something up. Neutral.",
+            "synonyms": [
+              "cheer up",
+              "boost morale",
+              "brighten someone's day"
+            ],
+            "antonyms": [
+              "bring down",
+              "dampen spirits",
+              "depress"
+            ],
+            "examples": [
+              "A visit from her grandkids really lifted her spirits.",
+              "The surprise pizza party lifted everyone's spirits during finals week."
+            ],
+            "historicalEvolution": "Uses the figurative sense of 'lift' as raising someone emotionally, with 'spirits' meaning mood, a use found since the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "lɪft",
-          "fastIpa": "lɪft",
-          "notes": "只有一个音节；难点在结尾 /ft/ 连缀，先 /f/ 再 /t/，别在中间加元音读成『里夫特』。"
+          "slowIpa": "/ˈlɪft/",
+          "fastIpa": "/lɪft/",
+          "carefulSpeakerGuide": "One syllable: LIFT. A clear l with the tongue tip up, a short relaxed 'ih' vowel (not 'ee'), then f and t together.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped before a consonant: 'lift weights' /ˈlɪf ˈweɪts/.",
+            "Before a vowel the t can flap: 'lift it' /ˈlɪfɾɪt/.",
+            "The vowel is short and lax, distinct from 'leaf'."
+          ],
+          "intonationAndChunking": "Alone it falls: LIFT↘. In 'LIFT WEIGHTS' both words are stressed; in 'didn't lift a FINGER' the stress lands on FINGER.",
+          "keyDifference": "Keep the short 'ih' vowel and say both f and t; Chinese speakers often lengthen the vowel to 'leeft' or drop the t."
         },
-        "usageNotes": "⚠️ 海报 IPA 印作 [uit]，f 音丢失且首音失真，已按标准美式重标 lɪft。lift 与 raise 的区别：lift 强调克服重力向上举，raise 用途更广（举手、提价、养孩子）。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "lift",
+              "explanation": "Forms: lift, lifted, lifted, lifting. Transitive: 'lift a box', 'lift something off/onto'. Intransitive for weather or mood: 'The fog lifted.' Also means to remove a rule: 'lift a ban'. Noun: 'a lift' (a ride, a boost in mood); in American English 'elevator' is the building machine."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two young men lift a heavy cardboard box together into the back of a moving truck on a residential street, knees bent and arms straining; medium-wide shot, bright afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɪft/"
       }
     },
     {
       "id": "09",
       "word": "hold",
       "chinese": "握住；拿着",
-      "ipa": "hoʊld",
+      "ipa": "/hoʊld/",
       "image": "vocab/hand-gestures/09.webp",
       "analysis": {
-        "sense": "To have something in your hand or arms and keep it there; to support its weight without letting go.",
-        "definition": "To grip or carry something in your hands; also to keep a position, contain something, or wait — as in 'hold on' on the phone.",
-        "examples": [
-          "Hold the baby with both arms.",
-          "Can you hold my bag for a second?"
-        ],
-        "forms": [
-          "holds",
-          "held",
-          "holding"
-        ],
-        "wordFamily": [
-          {
-            "word": "hold",
-            "pos": "noun",
-            "chinese": "握法；抓握处"
-          },
-          {
-            "word": "holder",
-            "pos": "noun",
-            "chinese": "持有者；支架"
-          }
-        ],
-        "synonyms": [
-          "grip",
-          "clasp"
-        ],
-        "antonyms": [
-          "release"
-        ],
-        "confusables": [
-          "cold"
-        ],
-        "history": "源自古英语 healdan（持有、守护、照管）；从『手里拿着』到『守住、坚持住』，都是同一个『不放手』的画面。",
-        "mnemonic": "hold 的画面是双手稳稳托住：东西在手里不掉、位置不变，就是 hold。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Hold' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语最高频的手部动词之一；hold on（等一下、抓紧）是电话和日常对话的必备短语。"
-        },
+        "translation": "握着；拿着；抱着",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人打电话时 Hold on a second 出现频率极高。",
+          "explanation": "Yes — 'hold' is the standard American verb for having something in your hand or arms, and one of the most versatile verbs in everyday speech.",
           "evidence": [
-            "Hold on! 是美国日常口头禅级短语",
-            "体育里的 hold the lead（守住领先）"
+            "Common in daily requests: 'Can you hold my coffee for a second?'",
+            "'Hold on' and 'Can you hold?' are standard on American phone calls.",
+            "'Hold hands', 'hold the door', and 'hold the onions' (at a restaurant) are all frequent American uses.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "hold",
+            "chinese": "握着；拿着",
+            "ipa": "/hoʊld/",
+            "originalMeaning": "To have something in your hand or arms and keep it there, supporting it without letting go. Neutral and very common.",
+            "synonyms": [
+              "carry",
+              "grip",
+              "clutch",
+              "cradle"
+            ],
+            "antonyms": [
+              "let go",
+              "drop",
+              "release"
+            ],
+            "examples": [
+              "Could you hold my phone while I tie my shoe?",
+              "He held his newborn daughter for the first time and started crying."
+            ],
+            "historicalEvolution": "From Old English 'healdan', to keep, guard, or contain, with relatives in German 'halten'. The physical sense of keeping something in the hand developed alongside the older sense of keeping or owning."
+          },
+          {
+            "term": "hold on",
+            "chinese": "稍等；抓牢",
+            "ipa": "/ˌhoʊld ˈɑn/",
+            "originalMeaning": "To wait for a short time, especially on the phone; also to keep gripping something so you do not fall. Informal and very common.",
+            "synonyms": [
+              "hang on",
+              "wait",
+              "hold tight"
+            ],
+            "antonyms": [
+              "let go",
+              "hang up"
+            ],
+            "examples": [
+              "Hold on, let me grab a pen.",
+              "Hold on tight, the roller coaster is about to drop."
+            ],
+            "historicalEvolution": "From 'hold' plus 'on' meaning continuing; the sense of keeping your grip is old, while the sense of waiting, especially on the telephone, spread in the early 20th century."
+          },
+          {
+            "term": "hold hands",
+            "chinese": "手牵手",
+            "ipa": "/ˌhoʊld ˈhændz/",
+            "originalMeaning": "Of two people, to hold each other's hand, as a sign of affection or for safety, as with a child crossing the street. Neutral.",
+            "synonyms": [
+              "walk hand in hand",
+              "link hands"
+            ],
+            "antonyms": [
+              "let go"
+            ],
+            "examples": [
+              "The old couple still holds hands on their evening walks.",
+              "Hold hands with your buddy when we cross the street, kids."
+            ],
+            "historicalEvolution": "A natural combination of 'hold' and 'hands' found in English for centuries; the plural 'hands' reflects that both people are holding."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hoʊld",
-          "fastIpa": "hoʊld",
-          "notes": "只有一个音节；o 读双元音 /oʊ/ 要滑满；结尾 ld 连读，别吞掉 d。"
+          "slowIpa": "/ˈhoʊld/",
+          "fastIpa": "/hoʊld/",
+          "carefulSpeakerGuide": "One syllable: HOHLD. Glide the vowel from o to oo, then curl into a dark l with the back of the tongue raised, and end with a light d.",
+          "fastSpeechFeatures": [
+            "The l is dark (velarized) after the vowel: /hoʊɫd/.",
+            "In 'hold on' the d links to the vowel: /ˌhoʊl‿ˈdɑn/.",
+            "Before a consonant the d is often dropped: 'hold that' /ˈhoʊl ðæt/."
+          ],
+          "intonationAndChunking": "Alone it falls: HOLD↘. In 'hold ON' the particle takes the main stress; in 'hold HANDS' and 'hold the DOOR' the noun does.",
+          "keyDifference": "Say the dark l clearly; Chinese speakers often drop it, so 'hold' sounds like 'hode' or 'hoe'."
         },
-        "usageNotes": "hold 是持续地『拿着、握着』（状态），grab 是瞬间『一把抓住』（动作）；hold on 有『等一下』和『抓紧』两个高频义，靠语境区分。"
+        "grammar": {
+          "structure": "Irregular verb, transitive; also a noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "hold",
+              "explanation": "Forms: hold, held, held, holding. Transitive: 'hold a baby', 'hold the door (open)'. Also means contain ('The jar holds a liter'), host ('hold a meeting'), and keep a position ('hold still'). Noun: 'get hold of', 'on hold'. Common error: 'holded'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a sunlit living room, a young father sits on the couch holding his sleeping newborn against his chest, both arms cradling the baby; medium close-up, soft natural window light, calm muted colors. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hoʊld/"
       }
     },
     {
       "id": "10",
       "word": "grip",
       "chinese": "紧握",
-      "ipa": "ɡrɪp",
+      "ipa": "/ɡrɪp/",
       "image": "vocab/hand-gestures/10.webp",
       "analysis": {
-        "sense": "To hold something very firmly with your hand, wrapping your fingers tightly around it.",
-        "definition": "A firm, tight hold on something, or the act of holding it that way; also the part of a tool or racket designed to be held, and figuratively a strong control over something.",
-        "examples": [
-          "Grip the handlebar tight on the way down.",
-          "He lost his grip and the rope slipped."
-        ],
-        "forms": [
-          "grips",
-          "gripped",
-          "gripping"
-        ],
-        "wordFamily": [
-          {
-            "word": "grip",
-            "pos": "noun",
-            "chinese": "紧握；把手；控制力"
-          },
-          {
-            "word": "gripping",
-            "pos": "adjective",
-            "chinese": "扣人心弦的"
-          }
-        ],
-        "synonyms": [
-          "clutch",
-          "clasp",
-          "hold tight"
-        ],
-        "antonyms": [
-          "release",
-          "loosen",
-          "slip"
-        ],
-        "confusables": [
-          "grasp"
-        ],
-        "history": "源自古英语 gripe（抓握的动作），与 grasp 是同族词；grip 强调手指收紧后的那股『咬合力』。",
-        "mnemonic": "grip 的短促 i 像手指猛地收紧：短、狠、稳，一把咬住不放，就是 grip。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Grip' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语常用；get a grip 还是美式口语『冷静点、控制一下情绪』的固定说法。"
-        },
+        "translation": "紧握；抓紧",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语 get a grip（振作点）源自本词的『抓稳』义。",
+          "explanation": "Yes — Americans 'grip' a steering wheel, a bat, or a railing; the word stresses a firm, tight hold and is very common as a noun too.",
           "evidence": [
-            "美国人劝人冷静常说 Get a grip",
-            "网球拍的 grip（握把）"
+            "Sports talk uses it constantly: 'grip the bat', 'change your grip on the club', 'grip strength'.",
+            "'Get a grip' is a common American way to tell someone to calm down and be sensible.",
+            "In everyday speech for holding something normally, Americans say 'hold'; 'grip' signals force or tension.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "grip",
+            "chinese": "紧握；抓牢",
+            "ipa": "/ɡrɪp/",
+            "originalMeaning": "To hold something very tightly with your hand, fingers closed hard around it; as a noun, a firm hold or the way you hold a tool or bat. Neutral.",
+            "synonyms": [
+              "clutch",
+              "grasp",
+              "clench",
+              "squeeze"
+            ],
+            "antonyms": [
+              "release",
+              "let go",
+              "loosen"
+            ],
+            "examples": [
+              "She gripped the steering wheel as the car slid on the ice.",
+              "Grip the racket a little higher on the handle for more control."
+            ],
+            "historicalEvolution": "From Old English 'gripe' (a grasp) and 'grippan' (to seize), from the same Germanic root as 'grab', 'grasp' and 'gripe'. The figurative sense of a firm control, as in 'in the grip of winter', developed by the 1600s."
+          },
+          {
+            "term": "get a grip",
+            "chinese": "冷静下来；控制住自己",
+            "ipa": "/ˌɡɛt ə ˈɡrɪp/",
+            "originalMeaning": "To regain control of your emotions and start behaving sensibly; often a blunt command, 'Get a grip!'. Informal; can sound rude.",
+            "synonyms": [
+              "pull yourself together",
+              "calm down",
+              "get it together"
+            ],
+            "antonyms": [
+              "lose it",
+              "fall apart",
+              "freak out"
+            ],
+            "examples": [
+              "Get a grip, it's just a spider.",
+              "I had to get a grip on my spending after the holidays."
+            ],
+            "historicalEvolution": "From the literal sense of taking a firm hold; the figurative 'get a grip on yourself' is recorded in the 20th century, and the short 'Get a grip!' became common from the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡrɪp",
-          "fastIpa": "ɡrɪp",
-          "notes": "只有一个音节；i 读短音 /ɪ/，嘴角放松；结尾 p 爆破干净。"
+          "slowIpa": "/ˈɡrɪp/",
+          "fastIpa": "/ɡrɪp/",
+          "carefulSpeakerGuide": "One syllable: GRIP. Blend g and r, keep the vowel short and relaxed like 'big' (not 'greep'), and close the lips for a real p.",
+          "fastSpeechFeatures": [
+            "Final p is unreleased before a consonant: 'grip tight' /ˈɡrɪp̚ ˈtaɪt/.",
+            "In 'get a grip' the t flaps: /ˌɡɛɾə ˈɡrɪp/.",
+            "The r is fully American, with the tongue tip curled back and not trilled."
+          ],
+          "intonationAndChunking": "Alone it falls: GRIP↘. In 'get a GRIP' and 'lose your GRIP' the noun takes the main stress.",
+          "keyDifference": "Keep the vowel short ('ih', not 'ee') and close the lips for p so it does not sound like 'greep' or 'gree'."
         },
-        "usageNotes": "⚠️ 海报 IPA 印作 [gnp]，把 r 印成了 n，已按标准美式重标 ɡrɪp。grip 强调握的『紧度和力量』，grasp 强调『抓住并理解』的动作全程，两词常可互换但侧重点不同。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "grip",
+              "explanation": "Forms: grip, gripped, gripped, gripping (double the p). Transitive: 'grip the handle'. Figurative: 'Fear gripped the town'; 'a gripping novel' means one that holds your attention. Noun: 'a firm grip', 'lose your grip', 'in the grip of'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a rock climber's chalk-covered hands gripping a small ledge on a sandstone cliff, knuckles white and tendons tense; tight shot from slightly below, bright natural sunlight, desert sky blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡrɪp/"
       }
     },
     {
       "id": "11",
       "word": "release",
       "chinese": "松开；释放",
-      "ipa": "rɪˈlis",
+      "ipa": "/rəˈlis/",
       "image": "vocab/hand-gestures/11.webp",
       "analysis": {
-        "sense": "To let go of something you were holding; to set something free from your grip or from confinement.",
-        "definition": "To stop holding something and allow it to go; also to make something available to the public, like a movie, a song, or information.",
-        "examples": [
-          "Release the handle slowly once the weight is down.",
-          "She released the balloon and watched it float away."
-        ],
-        "forms": [
-          "releases",
-          "released",
-          "releasing"
-        ],
-        "wordFamily": [
-          {
-            "word": "release",
-            "pos": "noun",
-            "chinese": "释放；发行（新片/新歌）"
-          },
-          {
-            "word": "releasable",
-            "pos": "adjective",
-            "chinese": "可释放的"
-          }
-        ],
-        "synonyms": [
-          "let go",
-          "free",
-          "set free"
-        ],
-        "antonyms": [
-          "hold",
-          "grip",
-          "capture"
-        ],
-        "confusables": [
-          "realize"
-        ],
-        "history": "源自拉丁语 relaxare（放松、松开），经古法语 relaissier 进入英语；字面就是『把绷紧的东西松开』，与 relax 同源。",
-        "mnemonic": "release 里藏着 relax 的『松』：手一松、绳一放，被握住的东西就自由了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Release' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都常用；健身、机械语境指松手放下，娱乐新闻里指新片新歌发行。"
-        },
+        "translation": "松开；放开",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国娱乐业里 release 是新片、新专辑『上映/发行』的标准词。",
+          "explanation": "Yes — but in everyday American speech 'release' for letting go of something in your hand sounds a bit technical; people usually say 'let go (of)'.",
           "evidence": [
-            "美国新闻里的 The movie releases Friday",
-            "健身教练口令 Release slowly"
+            "'Release' fits instructions, sports, and mechanics: 'release the parking brake', 'release the ball', 'press and release the button'.",
+            "Casually, Americans say 'Let go of my arm', not 'Release my arm'.",
+            "The word is far more frequent in its other senses: 'release a movie', 'a press release', 'release a prisoner'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "release",
+            "chinese": "松开；放开",
+            "ipa": "/rɪˈlis/",
+            "originalMeaning": "To stop holding something so that it is free to move or fall; more broadly, to set a person or animal free. Somewhat formal or technical for the hand sense.",
+            "synonyms": [
+              "let go of",
+              "loosen",
+              "drop",
+              "free"
+            ],
+            "antonyms": [
+              "grip",
+              "hold",
+              "grab",
+              "catch"
+            ],
+            "examples": [
+              "Press the button and release it after three seconds.",
+              "The pitcher releases the ball just in front of his ear."
+            ],
+            "historicalEvolution": "From Old French 'relaissier', to let go or relax, from Latin 'relaxare', to loosen. It entered English around 1300; the sense of publishing a film or record dates from the early 20th century."
+          },
+          {
+            "term": "release your grip",
+            "chinese": "松手",
+            "ipa": "/rɪˌlis jɚ ˈɡrɪp/",
+            "originalMeaning": "To loosen and open your hand so that you are no longer holding something tightly. Neutral; common in sports and safety instructions.",
+            "synonyms": [
+              "let go",
+              "loosen your hold",
+              "relax your grip"
+            ],
+            "antonyms": [
+              "tighten your grip",
+              "hold on"
+            ],
+            "examples": [
+              "Release your grip on the bar slowly at the end of each rep.",
+              "When the boy finally released his grip, the balloon floated away."
+            ],
+            "historicalEvolution": "A combination of 'release' in its physical sense with 'grip', the hold itself; the phrase is common in modern sports coaching and instructions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈlis",
-          "fastIpa": "rɪˈlis",
-          "notes": "两音节，重音在第二音节；开头 re 弱读 /rɪ/，别读成『瑞』；结尾 -lease 读 /lis/。"
+          "slowIpa": "/rɪ.ˈlis/",
+          "fastIpa": "/rəˈlis/",
+          "carefulSpeakerGuide": "Two syllables: ri-LEASE, stress on the second. The first vowel is short and weak; the second is a long 'ee' followed by a hissing s, not z.",
+          "fastSpeechFeatures": [
+            "The first vowel often reduces to schwa: /rəˈlis/.",
+            "In 'release it' the s links into the vowel: /rəˈlis‿ɪt/.",
+            "The l before the stressed vowel is clear, not dark."
+          ],
+          "intonationAndChunking": "Alone: ri-LEASE↘. In 'release your GRIP' and 'release the BRAKE' the main stress moves to the noun, with a secondary beat on LEASE.",
+          "keyDifference": "Stress the second syllable and end with s, not z; 'REE-lease' or 'ri-leaze' sound foreign."
         },
-        "usageNotes": "⚠️ 海报 IPA 印作 [n'li:s]，首音 r 误印成 n，已按标准美式重标 rɪˈlis。release 是 hold/grip 的反义动作：从『握着』到『松手』。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "release",
+              "explanation": "Forms: release, released, released, releasing. Transitive: 'release the handle', 'release someone from a contract', 'release a statement'. Noun, countable: 'a new release', 'a press release'; uncountable: 'his release from prison'. Common error: putting stress on the first syllable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a sunny park, a young child opens her hand and releases a red balloon, which floats upward just above her fingers while she watches; medium close-up from a low angle, clear blue sky, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈlis/"
       }
     },
     {
       "id": "12",
       "word": "grasp",
       "chinese": "抓紧；紧握",
-      "ipa": "ɡræsp",
+      "ipa": "/ɡræsp/",
       "image": "vocab/hand-gestures/12.webp",
       "analysis": {
-        "sense": "To take hold of something firmly with your hand and keep holding it; to seize it and not let it slip away.",
-        "definition": "To grip something tightly and securely; figuratively, to understand an idea fully — to get your mind around it the way a hand closes around an object.",
-        "examples": [
-          "She grasped the rope with both hands.",
-          "He couldn't grasp why the plan had failed."
-        ],
-        "forms": [
-          "grasps",
-          "grasped",
-          "grasping"
-        ],
-        "wordFamily": [
-          {
-            "word": "grasp",
-            "pos": "noun",
-            "chinese": "紧握；理解力"
-          },
-          {
-            "word": "grasping",
-            "pos": "adjective",
-            "chinese": "贪婪的；紧抓不放的"
-          }
-        ],
-        "synonyms": [
-          "grip",
-          "seize",
-          "clutch"
-        ],
-        "antonyms": [
-          "release",
-          "let go",
-          "miss"
-        ],
-        "confusables": [
-          "grab"
-        ],
-        "history": "源自中古英语 graspen（摸索着抓），与 grab、grip 同族；grasp 的画面是手指张开、合拢、把东西整个包住抓稳。",
-        "mnemonic": "grasp 是 grab 的『稳重版』：不只抓到，还要整个手掌包住、抓牢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Grasp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，语气比 grab 正式一点；grasp a concept（理解一个概念）是书面与职场高频搭配。"
-        },
+        "translation": "抓紧；握住",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场里 grasp the details（把握细节）是常见评价语。",
+          "explanation": "Yes — Americans understand 'grasp' for taking a firm hold of something, but it sounds more written than spoken; in conversation they usually say 'grab' or 'hold on to'.",
           "evidence": [
-            "grasp the opportunity（抓住机会）",
-            "within your grasp（力所能及）"
+            "Typical in writing and instructions: 'Grasp the handle firmly.'",
+            "Far more frequent in its figurative sense of understanding: 'a good grasp of math'.",
+            "'Grasping at straws' is a common American idiom for desperate, weak attempts.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "grasp",
+            "chinese": "抓紧；握住",
+            "ipa": "/ɡræsp/",
+            "originalMeaning": "To take hold of something firmly with your hand and keep holding it. Slightly formal; in speech 'grab' or 'grip' is more common. Also means to understand something fully.",
+            "synonyms": [
+              "grip",
+              "clutch",
+              "seize",
+              "take hold of"
+            ],
+            "antonyms": [
+              "release",
+              "let go"
+            ],
+            "examples": [
+              "Grasp the rope with both hands and lean back.",
+              "The toddler grasped my finger and refused to let go."
+            ],
+            "historicalEvolution": "From Middle English 'graspen', related to 'grope' and Low German 'grapsen'; recorded from the 1300s. The figurative sense of understanding developed in the 1600s, by the same metaphor as 'get hold of an idea'."
+          },
+          {
+            "term": "grasp at straws",
+            "chinese": "病急乱投医；抓救命稻草",
+            "ipa": "/ˌɡræsp æt ˈstrɔz/",
+            "originalMeaning": "To try anything, however unlikely to work, because you are desperate; usually progressive, 'grasping at straws'. Informal.",
+            "synonyms": [
+              "clutch at straws",
+              "be desperate",
+              "try anything"
+            ],
+            "antonyms": [
+              "have a solid plan"
+            ],
+            "examples": [
+              "Blaming the referee for a 30-point loss is just grasping at straws.",
+              "With no leads left, the detectives were grasping at straws."
+            ],
+            "historicalEvolution": "From the proverb that a drowning man will catch at a straw, recorded in English from the 1500s. Americans tend to say 'grasp at straws'; British speakers more often say 'clutch at straws'."
+          },
+          {
+            "term": "a firm grasp of",
+            "chinese": "对……的扎实掌握",
+            "ipa": "/ə ˌfɝm ˈɡræsp əv/",
+            "originalMeaning": "A thorough understanding of a subject or situation. Figurative use of a firm physical hold; common in job ads and evaluations.",
+            "synonyms": [
+              "a good command of",
+              "a solid understanding of",
+              "a handle on"
+            ],
+            "antonyms": [
+              "a shaky grasp of",
+              "little understanding of"
+            ],
+            "examples": [
+              "Applicants should have a firm grasp of basic statistics.",
+              "She has a firm grasp of the details of every account."
+            ],
+            "historicalEvolution": "Extends the noun 'grasp' to mental understanding, a use recorded since the 1700s; 'firm' carries over the image of a tight hand."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡræsp",
-          "fastIpa": "ɡræsp",
-          "notes": "只有一个音节；难点是结尾 /sp/ 连缀，抓紧后『sp』收尾，别加元音。"
+          "slowIpa": "/ˈɡræsp/",
+          "fastIpa": "/ɡræsp/",
+          "carefulSpeakerGuide": "One syllable: GRASP. American English uses the 'cat' vowel here, not the British 'ah'. End with s and p together, without a vowel between them.",
+          "fastSpeechFeatures": [
+            "The final sp cluster is kept together: no 'gras-puh'.",
+            "In 'grasping' the p links to the ending: /ˈɡræspɪŋ/.",
+            "Before 'at' the p links on: 'grasp at' /ˈɡræsp‿æt/."
+          ],
+          "intonationAndChunking": "Alone it falls: GRASP↘. In 'grasping at STRAWS' the stress lands on STRAWS; in 'a firm GRASP of' on GRASP.",
+          "keyDifference": "Use the American 'a' as in 'cat' (not 'grahsp') and pronounce the full sp cluster at the end."
         },
-        "usageNotes": "grasp 与 grab 的分工：grab 是瞬间猛抓（grab my keys），grasp 是抓紧抓稳（grasp the rope）；grasp 还有 grab 没有的『理解』义。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a singular noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "grasp",
+              "explanation": "Forms: grasp, grasped, grasped, grasping. Transitive: 'grasp the railing', 'grasp a concept'. 'Grasp at something' means try to seize it, often unsuccessfully. Noun, usually singular: 'within/beyond your grasp', 'a grasp of grammar'. Adjective 'grasping' means greedy."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hiker on a steep forest trail grasps a fixed rope with both hands to pull herself up a muddy slope; medium shot from above, dappled sunlight through tall pines. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡræsp/"
       }
     },
     {
       "id": "13",
       "word": "squeeze",
       "chinese": "挤压；捏",
-      "ipa": "skwiz",
+      "ipa": "/skwiz/",
       "image": "vocab/hand-gestures/13.webp",
       "analysis": {
-        "sense": "To press something firmly from opposite sides with your hand, usually to get liquid out or to make it smaller.",
-        "definition": "To apply pressure with your fingers or hand, as when squeezing a lemon, a tube, or someone's hand; also to fit into a tight space.",
-        "examples": [
-          "Squeeze the lemon over the salad.",
-          "She squeezed my hand before the plane took off."
-        ],
-        "forms": [
-          "squeezes",
-          "squeezed",
-          "squeezing"
-        ],
-        "wordFamily": [
-          {
-            "word": "squeeze",
-            "pos": "noun",
-            "chinese": "挤压；紧握（一下）"
-          },
-          {
-            "word": "squeezer",
-            "pos": "noun",
-            "chinese": "榨汁器"
-          }
-        ],
-        "synonyms": [
-          "press",
-          "compress",
-          "wring"
-        ],
-        "antonyms": [
-          "release",
-          "loosen"
-        ],
-        "confusables": [
-          "freeze"
-        ],
-        "history": "源自古英语 cwysan 的变体，本义就是『压、榨』，是个拟形词：发音时嘴唇收紧，像手正在用力挤压。",
-        "mnemonic": "squeeze 读出来嘴型就在收紧：像拧毛巾、挤柠檬一样把水『挤』出来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Squeeze' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；挤牙膏、榨果汁、握手示意都用它，squeeze in（挤出时间/塞进去）也很常用。"
-        },
+        "translation": "挤压；捏；挤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人安慰人时 squeeze your hand 是经典肢体语言。",
+          "explanation": "Yes — 'squeeze' is the everyday American verb for pressing something firmly with your hand, from lemons and toothpaste to a reassuring hand squeeze.",
           "evidence": [
-            "squeeze a lemon 是厨房日常",
-            "日程太满时 squeeze in a meeting"
+            "Kitchen and bathroom talk: 'squeeze a lemon', 'squeeze the toothpaste from the bottom'.",
+            "'Squeeze in' is a common American way to say you fit something into a busy schedule.",
+            "'Squeeze' is also casual slang for a boyfriend or girlfriend ('main squeeze'), somewhat dated and playful.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "squeeze",
+            "chinese": "挤压；捏",
+            "ipa": "/skwiz/",
+            "originalMeaning": "To press something firmly from two or more sides with your hand or fingers, often to force liquid out or to show affection. Neutral and very common.",
+            "synonyms": [
+              "press",
+              "compress",
+              "pinch",
+              "wring"
+            ],
+            "antonyms": [
+              "release",
+              "loosen"
+            ],
+            "examples": [
+              "Squeeze half a lime over the tacos before you serve them.",
+              "He squeezed my hand right before they called my name."
+            ],
+            "historicalEvolution": "Of uncertain origin; it appears in the 1500s, probably an expanded form of the older verb 'squise' or 'quease', meaning to press, from Old English 'cwysan'."
+          },
+          {
+            "term": "squeeze in",
+            "chinese": "挤出时间；勉强挤进",
+            "ipa": "/ˌskwiz ˈɪn/",
+            "originalMeaning": "To manage to fit someone or something into a crowded space or a busy schedule. Separable phrasal verb; informal.",
+            "synonyms": [
+              "fit in",
+              "make time for",
+              "work in"
+            ],
+            "antonyms": [
+              "leave out",
+              "cancel"
+            ],
+            "examples": [
+              "The dentist can squeeze you in at four if you come right over.",
+              "We squeezed in a quick hike before the rain started."
+            ],
+            "historicalEvolution": "Combines 'squeeze' with 'in'; the literal sense of pushing into a tight space is old, and the scheduling sense became common in 20th-century American usage."
+          },
+          {
+            "term": "put the squeeze on",
+            "chinese": "向……施压",
+            "ipa": "/ˌpʊt ðə ˈskwiz ɑn/",
+            "originalMeaning": "To put pressure on someone to make them do something, especially pay money; also to make finances tight. Informal American English.",
+            "synonyms": [
+              "pressure",
+              "lean on",
+              "twist someone's arm"
+            ],
+            "antonyms": [
+              "ease up on",
+              "go easy on"
+            ],
+            "examples": [
+              "Rising rents are putting the squeeze on small businesses downtown.",
+              "The landlord put the squeeze on us to sign the lease early."
+            ],
+            "historicalEvolution": "American slang from the early 20th century, using 'squeeze' as a noun for pressure or extortion, as in gangster slang; it is now ordinary informal English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skwiz",
-          "fastIpa": "skwiz",
-          "notes": "只有一个音节；开头 skr- 三连辅音要连贯，中间 ee 拉长读 /i/，别读成短音。"
+          "slowIpa": "/ˈskwiz/",
+          "fastIpa": "/skwiz/",
+          "carefulSpeakerGuide": "One syllable: SKWEEZ. Start with s-k-w as one cluster, hold a long 'ee', and end with a buzzing z, not s.",
+          "fastSpeechFeatures": [
+            "The w in skw is partly devoiced after k.",
+            "The final z is voiced and lengthens the vowel; in 'squeeze it' it links: /ˈskwiz‿ɪt/.",
+            "Before a voiceless sound the z partly devoices: 'squeeze tight' /ˈskwiz ˈtaɪt/."
+          ],
+          "intonationAndChunking": "Alone it falls: SQUEEZE↘. In 'squeeze IN' the particle takes the stress; in 'squeeze a LEMON' the noun does.",
+          "keyDifference": "Say the w clearly (not 'skeez') and end with a voiced z, not s."
         },
-        "usageNotes": "squeeze 强调『两侧对压』（挤出水、压变形），pinch 是『两指捏住』（点状），press 是『单向按压』，三词别混。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "squeeze",
+              "explanation": "Forms: squeeze, squeezed, squeezed, squeezing. Transitive: 'squeeze an orange', 'squeeze juice out of/from something'. Intransitive with into/through: 'squeeze into a parking spot'. Noun: 'a squeeze of lemon', 'a tight squeeze' (a very small space)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a home cook's hand squeezing half a lemon over a bowl of salad, juice dripping between the fingers; tight shot on a wooden kitchen counter, bright natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skwiz/"
       }
     },
     {
       "id": "14",
       "word": "pinch",
       "chinese": "捏；掐",
-      "ipa": "pɪntʃ",
+      "ipa": "/pɪntʃ/",
       "image": "vocab/hand-gestures/14.webp",
       "analysis": {
-        "sense": "To squeeze a small amount of something tightly between your thumb and finger; to nip the skin in a way that stings a little.",
-        "definition": "To press a small piece between finger and thumb — taking a pinch of salt, or pinching someone's cheek; also slang for stealing something small or being arrested.",
-        "examples": [
-          "Pinch the dough and roll it into a ball.",
-          "My little brother pinched my arm as a joke."
-        ],
-        "forms": [
-          "pinches",
-          "pinched",
-          "pinching"
-        ],
-        "wordFamily": [
-          {
-            "word": "pinch",
-            "pos": "noun",
-            "chinese": "一撮（盐）；捏、掐"
-          },
-          {
-            "word": "pinched",
-            "pos": "adjective",
-            "chinese": "（脸色）紧绷的；拮据的"
-          }
-        ],
-        "synonyms": [
-          "nip",
-          "squeeze",
-          "tweak"
-        ],
-        "antonyms": [
-          "release",
-          "stroke"
-        ],
-        "confusables": [
-          "pitch"
-        ],
-        "history": "源自古法语 pincier（捏、掐），本身带拟声味；pinch 的动作小而准——两根手指，只取一点点。",
-        "mnemonic": "pinch 的画面是两指尖对合：盐只取一撮、脸只掐一下，少而准就是 pinch。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Pinch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；a pinch of salt（少许盐）是美国菜谱里的标准量词说法。"
-        },
+        "translation": "捏；掐；拧",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式俚语里 pinch 还可指『偷』或『被警察抓』，日常以字面义为主。",
+          "explanation": "Yes — 'pinch' is the standard American verb for squeezing something between thumb and finger, and its idioms 'in a pinch' and 'pinch pennies' are common in American speech.",
           "evidence": [
-            "美国菜谱高频量词 a pinch of salt",
-            "in a pinch（应急时、实在没办法时）"
+            "Cooking: 'a pinch of salt' appears in nearly every American recipe.",
+            "On St. Patrick's Day, American kids pinch anyone not wearing green, a well-known custom.",
+            "'In a pinch' (in an emergency) is the usual American form; British English prefers 'at a pinch'.",
+            "Slang 'pinch' for steal is more British; Americans more often say 'swipe' or 'lift'."
           ]
         },
+        "terms": [
+          {
+            "term": "pinch",
+            "chinese": "捏；掐",
+            "ipa": "/pɪntʃ/",
+            "originalMeaning": "To squeeze something, often a person's skin, tightly between your thumb and a finger; as a noun, the small amount you can hold that way. Neutral.",
+            "synonyms": [
+              "nip",
+              "squeeze",
+              "tweak"
+            ],
+            "antonyms": [
+              "release"
+            ],
+            "examples": [
+              "My grandma always pinches my cheeks when I visit.",
+              "Pinch the bridge of your nose and lean forward to stop a nosebleed."
+            ],
+            "historicalEvolution": "From Anglo-Norman 'pinchier', related to Old French 'pincier', to pinch, of uncertain earlier origin; recorded in English from the 1200s. The sense of a small amount held between fingers dates from the 1700s."
+          },
+          {
+            "term": "in a pinch",
+            "chinese": "在紧急情况下；必要时",
+            "ipa": "/ˌɪn ə ˈpɪntʃ/",
+            "originalMeaning": "If necessary or in an emergency, when nothing better is available. Informal American form of British 'at a pinch'.",
+            "synonyms": [
+              "if need be",
+              "in an emergency",
+              "if push comes to shove"
+            ],
+            "antonyms": [
+              "ideally",
+              "normally"
+            ],
+            "examples": [
+              "In a pinch, you can use a credit card to scrape the ice off your windshield.",
+              "The couch folds out into a bed, so it can sleep four in a pinch."
+            ],
+            "historicalEvolution": "From 'pinch' meaning a moment of pressure or difficulty, recorded since the 1600s; American English settled on 'in a pinch', while British English kept 'at a pinch'."
+          },
+          {
+            "term": "pinch pennies",
+            "chinese": "精打细算；省吃俭用",
+            "ipa": "/ˌpɪntʃ ˈpɛniz/",
+            "originalMeaning": "To spend as little money as possible, often in a way that seems stingy. Informal American English.",
+            "synonyms": [
+              "cut corners",
+              "scrimp",
+              "save every penny"
+            ],
+            "antonyms": [
+              "splurge",
+              "spend freely"
+            ],
+            "examples": [
+              "We're pinching pennies this year so we can buy a house.",
+              "Don't pinch pennies on a good mattress."
+            ],
+            "historicalEvolution": "Built on the 'pinch' sense of being stingy and the American 'penny' for a one-cent coin; 'penny-pincher' for a miser is recorded from the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɪntʃ",
-          "fastIpa": "pɪntʃ",
-          "notes": "只有一个音节；i 读短音 /ɪ/；结尾 tch 是 /tʃ/，像打个小喷嚏收尾。"
+          "slowIpa": "/ˈpɪntʃ/",
+          "fastIpa": "/pɪntʃ/",
+          "carefulSpeakerGuide": "One syllable: PINCH. Short relaxed 'ih' vowel (not 'ee'), then n, then ch with no vowel after it.",
+          "fastSpeechFeatures": [
+            "The vowel is nasalized before n: /pɪ̃ntʃ/.",
+            "In 'in a pinch' the n links to the article: /ˌɪn‿ə ˈpɪntʃ/.",
+            "'Pinch of' links ch into the weak 'of': /ˈpɪntʃ‿əv/."
+          ],
+          "intonationAndChunking": "Alone it falls: PINCH↘. In 'a PINCH of SALT' both nouns carry stress, SALT strongest; in 'in a PINCH' the noun carries the stress.",
+          "keyDifference": "Keep the n before ch; Chinese speakers sometimes drop it ('pitch') or lengthen the vowel ('peench')."
         },
-        "usageNotes": "pinch 是『两指捏一点』，squeeze 是『整手对压』；in a pinch 是固定短语『在紧要关头顶上用』，与捏无关但极高频。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "pinch",
+              "explanation": "Forms: pinch, pinched, pinched, pinching; third person 'pinches'. Transitive: 'pinch someone's arm', 'pinch off a dead leaf'. Intransitive for tight shoes: 'These boots pinch.' Noun: 'a pinch' (the action, or a small amount of salt or spice), plural 'pinches'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a chef's fingers sprinkling a pinch of coarse salt over a steak in a cast-iron pan, grains visible in mid-air; tight shot, warm kitchen light with soft steam. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pɪntʃ/"
       }
     },
     {
       "id": "15",
       "word": "punch",
       "chinese": "拳击；用拳打",
-      "ipa": "pʌntʃ",
+      "ipa": "/pʌntʃ/",
       "image": "vocab/hand-gestures/15.webp",
       "analysis": {
-        "sense": "To hit someone or something hard with your closed fist; to strike with a knuckle-forward blow.",
-        "definition": "To deliver a blow with a fist; also to press or cut a hole with a tool, and in American workplaces, to record your time on a clock (punch in/out).",
-        "examples": [
-          "He punched the bag for twenty minutes at the gym.",
-          "Don't punch the wall — you'll hurt your hand."
-        ],
-        "forms": [
-          "punches",
-          "punched",
-          "punching"
-        ],
-        "wordFamily": [
-          {
-            "word": "punch",
-            "pos": "noun",
-            "chinese": "一拳；果汁宾治（饮料）"
-          },
-          {
-            "word": "punchy",
-            "pos": "adjective",
-            "chinese": "有冲击力的；精炼有力的"
-          }
-        ],
-        "synonyms": [
-          "hit",
-          "strike",
-          "sock"
-        ],
-        "antonyms": [
-          "caress",
-          "stroke",
-          "pat"
-        ],
-        "confusables": [
-          "pinch"
-        ],
-        "history": "源自拉丁语 pungere（刺、戳）一脉，经法语进入英语后专指『用拳头戳出去』；发音短促，本身就像一拳的节奏。",
-        "mnemonic": "punch 读起来就是一拳：p 的爆破 + 短促的 ʌ，一下打出去就收回来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Punch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；健身房打沙袋、打卡上下班（punch the clock）都是它的主场。"
-        },
+        "translation": "用拳打；揍",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式职场里 punch in / punch out（打卡上班/下班）是标志性用法。",
+          "explanation": "Yes — 'punch' is the standard American word for hitting with a closed fist, and it has distinctly American workplace uses like 'punch in' and 'punch out'.",
           "evidence": [
-            "美国人说 punch the clock 指打卡上班",
-            "健身房的 punching bag（沙袋）"
+            "Boxing and fights: 'throw a punch', 'punch someone in the face'.",
+            "Hourly workers in the US 'punch in' and 'punch out' on a time clock.",
+            "Americans also 'punch in' a code or number on a keypad.",
+            "Shared with British English, though 'punch in/out' is especially American."
           ]
         },
+        "terms": [
+          {
+            "term": "punch",
+            "chinese": "用拳打；拳击",
+            "ipa": "/pʌntʃ/",
+            "originalMeaning": "To hit someone or something hard with your closed fist. Neutral; the noun 'a punch' is the blow itself.",
+            "synonyms": [
+              "hit",
+              "sock",
+              "slug",
+              "jab"
+            ],
+            "antonyms": [
+              "block",
+              "dodge"
+            ],
+            "examples": [
+              "He got so angry he punched a hole in the drywall.",
+              "She punched her brother in the arm for spoiling the ending."
+            ],
+            "historicalEvolution": "From Old French 'poinçonner', to prick or stamp, from 'poinçon', a pointed tool, ultimately Latin 'pungere', to prick. The sense of hitting with the fist developed in English by the 1500s."
+          },
+          {
+            "term": "punch in",
+            "chinese": "上班打卡；输入",
+            "ipa": "/ˌpʌntʃ ˈɪn/",
+            "originalMeaning": "To record the time you start work on a time clock; also to type a number or code on a keypad. Informal American English; the opposite is 'punch out'.",
+            "synonyms": [
+              "clock in",
+              "check in",
+              "key in"
+            ],
+            "antonyms": [
+              "punch out",
+              "clock out"
+            ],
+            "examples": [
+              "I have to punch in by 6 a.m. or they dock my pay.",
+              "Punch in the gate code and the garage door will open."
+            ],
+            "historicalEvolution": "From early 20th-century American factories, where a time clock punched or stamped a worker's card; the phrase stayed after cards were replaced by digital systems."
+          },
+          {
+            "term": "roll with the punches",
+            "chinese": "随机应变；泰然处之",
+            "ipa": "/ˌroʊl wɪð ðə ˈpʌntʃɪz/",
+            "originalMeaning": "To adapt to difficulties and keep going instead of being defeated by them. Literally, a boxer moving with a blow to soften it. Informal American English.",
+            "synonyms": [
+              "go with the flow",
+              "adapt",
+              "take it in stride"
+            ],
+            "antonyms": [
+              "crack under pressure",
+              "fall apart"
+            ],
+            "examples": [
+              "Starting a business means learning to roll with the punches.",
+              "Our flight was canceled, but the kids rolled with the punches."
+            ],
+            "historicalEvolution": "From boxing, where a fighter turns the body with a punch to lessen its force; the figurative sense is recorded in American English from the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pʌntʃ",
-          "fastIpa": "pʌntʃ",
-          "notes": "只有一个音节；u 读短促的 /ʌ/，像『啊』的短音，别读成长音。"
+          "slowIpa": "/ˈpʌntʃ/",
+          "fastIpa": "/pʌntʃ/",
+          "carefulSpeakerGuide": "One syllable: PUNCH. The vowel is the short 'uh' of 'cup', not 'ah' or 'oo'; then n and a crisp ch.",
+          "fastSpeechFeatures": [
+            "The vowel is nasalized before n: /pʌ̃ntʃ/.",
+            "In 'punch in' the ch links into the vowel: /ˌpʌntʃ‿ˈɪn/.",
+            "'Punches' adds a syllable: /ˈpʌntʃɪz/."
+          ],
+          "intonationAndChunking": "Alone it falls: PUNCH↘. In 'punch IN' the particle takes the stress; in 'roll with the PUNCHES' the noun does.",
+          "keyDifference": "Use the 'cup' vowel; 'panch' or 'poonch' are common mistakes. Keep the n before ch."
         },
-        "usageNotes": "punch 特指『用拳头』打，用手掌拍是 slap，轻拍安抚是 pat；派对饮料 punch（宾治）是同形异源词，别混。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "punch",
+              "explanation": "Forms: punch, punched, punched, punching; third person 'punches'. Pattern: punch someone in/on a body part ('punch him in the stomach', 'on the arm'). Noun: 'throw a punch', 'land a punch'. A separate noun 'punch' is a mixed fruit drink, and a 'punch line' is the end of a joke."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a gritty boxing gym, a female boxer in red gloves throws a straight punch into a heavy bag, the bag denting under the impact; medium shot from the side, hard overhead lights, sweat visible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pʌntʃ/"
       }
     },
     {
       "id": "16",
       "word": "scratch",
       "chinese": "抓挠；挠",
-      "ipa": "skrætʃ",
+      "ipa": "/skrætʃ/",
       "image": "vocab/hand-gestures/16.webp",
       "analysis": {
-        "sense": "To rub or scrape your nails across your skin, usually to stop an itch; also to make thin marks on a surface with something sharp.",
-        "definition": "To drag fingernails over skin for relief from itching; to score or mark a surface accidentally or on purpose; as a noun, the thin mark or minor cut that results.",
-        "examples": [
-          "The cat scratched at the door all night.",
-          "Don't scratch the mosquito bite — it'll get worse."
-        ],
-        "forms": [
-          "scratches",
-          "scratched",
-          "scratching"
-        ],
-        "wordFamily": [
-          {
-            "word": "scratch",
-            "pos": "noun",
-            "chinese": "抓痕；划痕"
-          },
-          {
-            "word": "scratchy",
-            "pos": "adjective",
-            "chinese": "扎人的；发痒的"
-          }
-        ],
-        "synonyms": [
-          "scrape",
-          "claw",
-          "rub"
-        ],
-        "antonyms": [
-          "soothe",
-          "stroke"
-        ],
-        "confusables": [
-          "snatch"
-        ],
-        "history": "源自中古英语 scracchen，可能与拟声的刮擦声有关；指甲划过皮肤和桌面的声音，就是这个词的起源画面。",
-        "mnemonic": "scratch 的 scr- 开头自带刮擦感：指甲划过皮肤的『呲呲』声，就是 scratch。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Scratch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；from scratch（从零开始）是它的高频引申短语，与抓挠无关但必须认识。"
-        },
+        "translation": "挠；抓挠",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人说 from scratch 做饭指『不用半成品、从原材料做起』。",
+          "explanation": "Yes — Americans 'scratch' an itch, a mosquito bite, or a dog behind the ears; it is the everyday word, along with the idioms 'from scratch' and 'scratch the surface'.",
           "evidence": [
-            "美国人常说 made from scratch（从零做起）",
-            "痒了就 scratch an itch"
+            "Parents tell kids 'Don't scratch your bug bites' or 'stop scratching'.",
+            "'From scratch' is very common in American cooking and business: 'a cake made from scratch'.",
+            "'Scratch-off' lottery tickets are a familiar American use of the scraping sense.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "scratch",
+            "chinese": "挠；抓挠",
+            "ipa": "/skrætʃ/",
+            "originalMeaning": "To rub your fingernails against your skin, usually to relieve an itch; also to make a thin mark on a surface with something sharp. Neutral.",
+            "synonyms": [
+              "scrape",
+              "rub",
+              "claw"
+            ],
+            "antonyms": [
+              "soothe"
+            ],
+            "examples": [
+              "Try not to scratch the poison ivy or it'll spread.",
+              "The dog loves it when you scratch behind his ears."
+            ],
+            "historicalEvolution": "Of uncertain origin, appearing in the 1400s, probably a blend of the older verbs 'scrat' and 'cratch', both meaning to scratch. The noun sense of a mark or a minor cut followed in the 1500s."
+          },
+          {
+            "term": "from scratch",
+            "chinese": "从零开始；从头做起",
+            "ipa": "/frəm ˈskrætʃ/",
+            "originalMeaning": "From the very beginning, without using anything prepared in advance; in cooking, from raw ingredients instead of a mix. Informal and very common.",
+            "synonyms": [
+              "from the ground up",
+              "from square one",
+              "homemade"
+            ],
+            "antonyms": [
+              "ready-made",
+              "store-bought",
+              "premade"
+            ],
+            "examples": [
+              "My mom makes her pie crust from scratch every Thanksgiving.",
+              "We lost the file, so we had to rewrite the report from scratch."
+            ],
+            "historicalEvolution": "From sports, where 'the scratch' was a line scratched in the ground as a starting point for a race. 'Start from scratch' is recorded from the 1800s; the cooking sense became common in mid-20th-century America."
+          },
+          {
+            "term": "scratch the surface",
+            "chinese": "浅尝辄止；仅触及皮毛",
+            "ipa": "/ˌskrætʃ ðə ˈsɝfəs/",
+            "originalMeaning": "To deal with only a small, superficial part of a subject or problem. Usually in 'only scratch the surface' or 'barely scratch the surface'. Neutral.",
+            "synonyms": [
+              "skim",
+              "touch on",
+              "graze"
+            ],
+            "antonyms": [
+              "dig deep",
+              "go in depth",
+              "get to the bottom of"
+            ],
+            "examples": [
+              "This documentary barely scratches the surface of the Civil War.",
+              "We've only scratched the surface of what the new software can do."
+            ],
+            "historicalEvolution": "From the image of a scratch that marks only the outer layer of something; the figurative phrase is recorded from the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skrætʃ",
-          "fastIpa": "skrætʃ",
-          "notes": "只有一个音节；a 读 /æ/ 大口音；结尾 tch 收在 /tʃ/，干脆利落。"
+          "slowIpa": "/ˈskrætʃ/",
+          "fastIpa": "/skrætʃ/",
+          "carefulSpeakerGuide": "One syllable: SKRATCH. Say s-k-r as one tight cluster with no added vowels, open the jaw for the 'cat' vowel, and end with ch.",
+          "fastSpeechFeatures": [
+            "The k after s is unaspirated, so 'scr' sounds softer than 'cr' in 'crash'.",
+            "In 'from scratch' the 'from' reduces: /frəm ˈskrætʃ/.",
+            "'Scratching' links the ch into the ending: /ˈskrætʃɪŋ/."
+          ],
+          "intonationAndChunking": "Alone it falls: SCRATCH↘. In 'from SCRATCH' the noun takes the stress; in 'scratch the SURFACE' SURFACE takes the main stress.",
+          "keyDifference": "Do not break the cluster ('si-ku-ratch'); s, k and r run together into the vowel."
         },
-        "usageNotes": "scratch 是『用指甲挠痒/抓出痕』，stroke 是『轻柔抚摸』，方向相反的一对。 与《常见外伤》主题的 scratch（名词，抓伤/划痕）区分：本条是动词，指用指甲抓挠的动作。"
+        "grammar": {
+          "structure": "Regular verb, transitive or intransitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "scratch",
+              "explanation": "Forms: scratch, scratched, scratched, scratching; third person 'scratches'. Transitive: 'scratch your arm', 'scratch the paint'. Intransitive: 'Stop scratching.' 'Scratch your head' also means to be puzzled. Noun: 'a scratch on the car', 'just a scratch' (a minor injury)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a porch at dusk, a man in shorts scratches a mosquito bite on his calf, frowning slightly; medium close-up from the side, warm golden-hour light, a citronella candle softly blurred nearby. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skrætʃ/"
       }
     },
     {
       "id": "17",
       "word": "stroke",
       "chinese": "抚摸",
-      "ipa": "stroʊk",
+      "ipa": "/stroʊk/",
       "image": "vocab/hand-gestures/17.webp",
       "analysis": {
-        "sense": "To move your hand gently over something, usually a person or an animal, in a smooth, loving way.",
-        "definition": "To run your open hand slowly and softly across a surface — petting a cat, comforting a child; as a noun it also means a single movement in swimming or rowing, and a medical brain event.",
-        "examples": [
-          "She stroked the cat until it fell asleep.",
-          "He stroked his beard while he thought."
-        ],
-        "forms": [
-          "strokes",
-          "stroked",
-          "stroking"
-        ],
-        "wordFamily": [
-          {
-            "word": "stroke",
-            "pos": "noun",
-            "chinese": "一划；泳姿的一次划水；中风"
-          },
-          {
-            "word": "stroking",
-            "pos": "noun",
-            "chinese": "抚摸"
-          }
-        ],
-        "synonyms": [
-          "pet",
-          "caress",
-          "rub gently"
-        ],
-        "antonyms": [
-          "scratch",
-          "punch",
-          "slap"
-        ],
-        "confusables": [
-          "strike"
-        ],
-        "history": "源自古英语 stracian（轻抚），与 strike（击打）同根却走向反义：同一个『手划过』的动作，轻是 stroke，重是 strike。",
-        "mnemonic": "stroke 和 strike 是亲兄弟：手划过去，轻柔版是 stroke（抚摸），用力版是 strike（击打）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Stroke' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语常用，语气温柔；多用于抚摸宠物、安抚人，与粗暴动作词形成对照。"
-        },
+        "translation": "抚摸；轻抚",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人逗猫逗狗时最常用的就是 stroke/pet，stroke 更偏书面温柔。",
+          "explanation": "Yes — 'stroke' is natural American English for running your hand gently over something, though for animals Americans more often say 'pet' ('pet the dog').",
           "evidence": [
-            "stroke the dog/cat 是日常说法",
-            "游泳的 stroke（泳姿划水）"
+            "Writers use 'stroke' for gentle, smooth contact: 'She stroked his hair', 'He stroked his beard.'",
+            "For cats and dogs, everyday American speech prefers 'pet'; 'stroke the cat' sounds a little British or literary.",
+            "Figuratively, 'stroke someone's ego' is common in American usage.",
+            "Because 'stroke' also names a medical emergency, context makes the meaning clear."
           ]
         },
+        "terms": [
+          {
+            "term": "stroke",
+            "chinese": "抚摸；轻抚",
+            "ipa": "/stroʊk/",
+            "originalMeaning": "To move your hand gently and smoothly over a surface, a person's hair, or an animal's fur, usually in one direction and often to soothe. Neutral; slightly literary for pets.",
+            "synonyms": [
+              "pet",
+              "caress",
+              "smooth",
+              "rub"
+            ],
+            "antonyms": [
+              "swat",
+              "slap"
+            ],
+            "examples": [
+              "He stroked his beard while he thought about the offer.",
+              "She stroked her daughter's hair until she fell asleep."
+            ],
+            "historicalEvolution": "From Old English 'strācian', to stroke, related to 'strike' and German 'streichen'. The gentle sense is the original verb; the noun 'stroke' for a blow, and later a sudden medical attack, developed from the related verb 'strike'."
+          },
+          {
+            "term": "stroke someone's ego",
+            "chinese": "迎合某人的虚荣心；奉承",
+            "ipa": "/ˌstroʊk ˌsʌmwənz ˈiɡoʊ/",
+            "originalMeaning": "To flatter someone to make them feel important, often for your own advantage. Figurative use of soothing by stroking. Informal.",
+            "synonyms": [
+              "flatter",
+              "butter up",
+              "boost someone's ego"
+            ],
+            "antonyms": [
+              "put down",
+              "deflate",
+              "humble"
+            ],
+            "examples": [
+              "He only invited the CEO to speak to stroke her ego.",
+              "You don't have to stroke my ego, just tell me what's wrong with the draft."
+            ],
+            "historicalEvolution": "From the 1960s American psychology term 'strokes' for units of recognition or praise; 'stroking' someone's ego spread into general use in the 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "stroʊk",
-          "fastIpa": "stroʊk",
-          "notes": "只有一个音节；o 读双元音 /oʊ/，从『欧』滑满，别读成短音。"
+          "slowIpa": "/ˈstroʊk/",
+          "fastIpa": "/stroʊk/",
+          "carefulSpeakerGuide": "One syllable: STROHK. Say s-t-r as one cluster, glide the vowel from o to oo, and finish with a clean k.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated and the tr blend sounds close to 'chr': /stʃroʊk/.",
+            "Final k is often unreleased before a consonant: 'stroke the' /ˈstroʊk̚ ðə/.",
+            "In 'stroking' the k links into the ending: /ˈstroʊkɪŋ/."
+          ],
+          "intonationAndChunking": "Alone it falls: STROKE↘. In 'STROKE his HAIR' both words are stressed; in 'stroke his E-go' the main stress is on EGO.",
+          "keyDifference": "Keep the 'o' a full glide ('oh-oo') and do not add vowels inside 'str' ('si-tro-ke')."
         },
-        "usageNotes": "stroke 是本主题里最轻柔的动作：与 scratch（抓挠）恰好相反。名词 stroke 还有『中风』的医学义，语境完全不同，见到时别误读成抚摸。 与《常见疾病》主题的 stroke（中风）毫无关系：本条是动词，指用手轻轻抚摸。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a countable noun with other senses",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "stroke",
+              "explanation": "Forms: stroke, stroked, stroked, stroking. Transitive: 'stroke someone's hair/cheek', 'stroke a cat'. The noun has separate senses: 'a stroke' (a gentle movement of the hand), a swimming or rowing movement, a brush or pen mark, and a medical brain event ('have a stroke')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elderly woman in a cozy armchair gently strokes a gray cat curled on her lap, her hand moving along its back; medium close-up, soft lamplight and late-afternoon window light, warm muted tones. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/stroʊk/"
       }
     },
     {
       "id": "18",
       "word": "knock",
       "chinese": "敲；敲击",
-      "ipa": "nɑk",
+      "ipa": "/nɑk/",
       "image": "vocab/hand-gestures/18.webp",
       "analysis": {
-        "sense": "To hit a door or surface with your knuckles to make a sound, usually to ask to come in or get attention.",
-        "definition": "To rap sharply on something hard, especially a door; also to bump into something by accident, or (informally) to criticize something.",
-        "examples": [
-          "Someone's knocking at the door.",
-          "He knocked on the table to get everyone's attention."
-        ],
-        "forms": [
-          "knocks",
-          "knocked",
-          "knocking"
-        ],
-        "wordFamily": [
-          {
-            "word": "knock",
-            "pos": "noun",
-            "chinese": "敲击声；敲门"
-          },
-          {
-            "word": "knocker",
-            "pos": "noun",
-            "chinese": "门环；敲门者"
-          }
-        ],
-        "synonyms": [
-          "rap",
-          "tap",
-          "bang"
-        ],
-        "antonyms": [
-          "answer (the door)",
-          "ignore"
-        ],
-        "confusables": [
-          "neck"
-        ],
-        "history": "源自古英语 cnocian，就是模仿指节敲门的『咚咚』声的拟声词；k 虽然不发音，词根里一直留着那声敲击。",
-        "mnemonic": "knock 开头的 k 不发音：像敲门声来得突然——还没听见，手已经敲上了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Knock' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；knock on the door 是到访礼仪的固定说法，knock it off（住手/别闹了）是美式口头警告。"
-        },
+        "translation": "敲；敲击",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语 knock it off、knock yourself out（请便）都是高频俚语搭配。",
+          "explanation": "Yes — Americans 'knock' on a door to be let in, and the idioms 'knock on wood' and 'knock it off' are distinctly common in American speech.",
           "evidence": [
-            "美国人喊 Knock it off! 表示『别闹了』",
-            "knock on wood（敲木头祈福）"
+            "'Knock on the door', 'Someone's knocking', and 'Knock, knock' jokes are everyday American uses.",
+            "'Knock on wood' is the American form; British English says 'touch wood'.",
+            "'Knock it off!' is a very common American way to tell someone to stop.",
+            "Informally 'knock' also means criticize: 'Don't knock it till you try it.'"
           ]
         },
+        "terms": [
+          {
+            "term": "knock",
+            "chinese": "敲；敲击",
+            "ipa": "/nɑk/",
+            "originalMeaning": "To hit a door or other hard surface with your knuckles, making a sound, usually to ask to come in or to get attention. Neutral.",
+            "synonyms": [
+              "rap",
+              "tap",
+              "bang",
+              "pound"
+            ],
+            "antonyms": [
+              "barge in"
+            ],
+            "examples": [
+              "Please knock before you come into my room.",
+              "Someone knocked on the car window while I was waiting in the lot."
+            ],
+            "historicalEvolution": "From Old English 'cnocian', probably imitating the sound. The k was pronounced until about the 1600s, which is why the spelling still keeps it."
+          },
+          {
+            "term": "knock on wood",
+            "chinese": "但愿好运持续；老天保佑",
+            "ipa": "/ˌnɑk ɑn ˈwʊd/",
+            "originalMeaning": "Said, often while tapping something wooden, after mentioning good luck, to avoid jinxing it. American form of British 'touch wood'. Informal.",
+            "synonyms": [
+              "fingers crossed",
+              "touch wood"
+            ],
+            "antonyms": [
+              "jinx it",
+              "tempt fate"
+            ],
+            "examples": [
+              "I haven't been sick all winter, knock on wood.",
+              "Knock on wood, the car has never broken down on a road trip."
+            ],
+            "historicalEvolution": "Of uncertain origin; it may come from folk beliefs about spirits in trees or from a children's game. The American form is recorded from the early 1900s, the British 'touch wood' somewhat earlier."
+          },
+          {
+            "term": "knock it off",
+            "chinese": "住手；别闹了",
+            "ipa": "/ˌnɑk ɪt ˈɔf/",
+            "originalMeaning": "A command to stop doing something annoying. Informal American English; can sound sharp.",
+            "synonyms": [
+              "cut it out",
+              "stop it",
+              "quit it"
+            ],
+            "antonyms": [
+              "keep it up",
+              "carry on"
+            ],
+            "examples": [
+              "Knock it off, you two, I'm trying to drive.",
+              "The manager told them to knock it off with the pranks."
+            ],
+            "historicalEvolution": "From 'knock off' meaning to stop work, recorded since the 1600s; the imperative 'Knock it off!' became common American slang in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "nɑk",
-          "fastIpa": "nɑk",
-          "notes": "只有一个音节；开头的 k 完全不发音，直接读 /nɑk/；o 读 /ɑ/ 嘴巴张大。"
+          "slowIpa": "/ˈnɑk/",
+          "fastIpa": "/nɑk/",
+          "carefulSpeakerGuide": "One syllable: NAHK. The k at the start is silent; begin with n, open the mouth wide for the American 'ah', and end with a firm k.",
+          "fastSpeechFeatures": [
+            "In 'knock it off' the k links to 'it' and the t flaps: /ˌnɑkɪˈɾɔf/.",
+            "Final k is unreleased before a consonant: 'knock twice' /ˈnɑk̚ ˈtwaɪs/.",
+            "'Knock on' links the k into the vowel: /ˈnɑk‿ɑn/."
+          ],
+          "intonationAndChunking": "Alone it falls: KNOCK↘. In 'knock on WOOD' and 'knock it OFF' the final word carries the main stress.",
+          "keyDifference": "Never pronounce the initial k, and use the open American 'ah' vowel, not 'oh'."
         },
-        "usageNotes": "knock 是『用指节敲出声』（敲门），tap 是『轻轻拍一下』（拍肩），bang 是『砰地猛敲』，力度依次是 tap < knock < bang。"
+        "grammar": {
+          "structure": "Regular verb, intransitive or transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "knock",
+              "explanation": "Forms: knock, knocked, knocked, knocking. Intransitive with 'on' or 'at': 'knock on/at the door' (both fine; 'on' is more common in American English). Transitive: 'knock something over', 'knock someone out'. Noun: 'a knock at the door'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a delivery driver knocks on the front door of a brick townhouse with his knuckles, holding a package in his other arm; medium shot from the side, overcast daylight, potted plants by the steps. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nɑk/"
       }
     },
     {
       "id": "19",
       "word": "tap",
       "chinese": "轻拍；轻敲",
-      "ipa": "tæp",
+      "ipa": "/tæp/",
       "image": "vocab/hand-gestures/19.webp",
       "analysis": {
-        "sense": "To hit something lightly and quickly with your fingers or hand, usually once or a few times, without force.",
-        "definition": "A light, short touch or strike — tapping a shoulder to get attention, tapping a screen, or tapping your foot to music; also (as a noun) a faucet in some uses.",
-        "examples": [
-          "She tapped me on the shoulder.",
-          "Tap the card on the reader to pay."
-        ],
-        "forms": [
-          "taps",
-          "tapped",
-          "tapping"
-        ],
-        "wordFamily": [
-          {
-            "word": "tap",
-            "pos": "noun",
-            "chinese": "轻拍；水龙头（部分用法）"
-          },
-          {
-            "word": "tapping",
-            "pos": "noun",
-            "chinese": "轻敲；拍打"
-          }
-        ],
-        "synonyms": [
-          "pat",
-          "touch",
-          "knock lightly"
-        ],
-        "antonyms": [
-          "punch",
-          "bang",
-          "slam"
-        ],
-        "confusables": [
-          "tape"
-        ],
-        "history": "源自古法语 taper / 中古英语 tappen，拟声词：指尖轻触表面的『嗒』声，就是 tap 本身。",
-        "mnemonic": "tap 的声音就是它的意思：指尖『嗒』地碰一下，轻、快、短。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Tap' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，手机时代更高频：tap the screen（点屏幕）是每天都会用到的说法。"
-        },
+        "translation": "轻拍；轻敲；轻触",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国移动支付里 Tap to pay（碰一碰支付）让 tap 成为日常必备词。",
+          "explanation": "Yes — 'tap' is the everyday American verb for touching something lightly and quickly, and it is now the standard word for touching a phone screen.",
           "evidence": [
-            "美国人乘车刷卡常说 tap your card",
-            "tap someone on the shoulder"
+            "Phone and app instructions say 'tap the icon', 'tap and hold', 'double-tap'.",
+            "'Tap someone on the shoulder' is the usual way to describe getting someone's attention.",
+            "The noun 'tap' for a faucet is British; Americans say 'faucet', though 'tap water' and 'on tap' are standard American terms.",
+            "Shared with British English for the touching sense."
           ]
         },
+        "terms": [
+          {
+            "term": "tap",
+            "chinese": "轻拍；轻敲",
+            "ipa": "/tæp/",
+            "originalMeaning": "To hit or touch something lightly and quickly with your finger, hand, or foot, often once or twice. Neutral and very common.",
+            "synonyms": [
+              "pat",
+              "touch",
+              "rap",
+              "drum"
+            ],
+            "antonyms": [
+              "pound",
+              "bang"
+            ],
+            "examples": [
+              "Tap the screen twice to zoom in on the map.",
+              "He tapped his foot impatiently while the printer warmed up."
+            ],
+            "historicalEvolution": "From Old French 'taper', to strike lightly, probably imitating the sound; recorded in English from the 1200s. It is unrelated to the 'tap' meaning a faucet, which comes from Old English 'tæppa', a plug."
+          },
+          {
+            "term": "tap on the shoulder",
+            "chinese": "拍肩膀；被选中",
+            "ipa": "/ˌtæp ɑn ðə ˈʃoʊldɚ/",
+            "originalMeaning": "A light touch on someone's shoulder to get their attention; figuratively, being quietly chosen for a job or told to leave one. Neutral.",
+            "synonyms": [
+              "nudge",
+              "heads-up",
+              "nod"
+            ],
+            "antonyms": [
+              "cold shoulder"
+            ],
+            "examples": [
+              "I felt a tap on the shoulder and turned to see my old roommate.",
+              "She got a tap on the shoulder to lead the new design team."
+            ],
+            "historicalEvolution": "From the common gesture of tapping someone's shoulder; the figurative sense of being selected, as if picked out of a crowd, is a 20th-century development."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tæp",
-          "fastIpa": "tæp",
-          "notes": "只有一个音节；a 读 /æ/ 大口音；结尾 p 轻爆破，别拖长。"
+          "slowIpa": "/ˈtæp/",
+          "fastIpa": "/tæp/",
+          "carefulSpeakerGuide": "One syllable: TAP. Aspirated t with a puff of air, the open 'cat' vowel, and lips closed for the final p.",
+          "fastSpeechFeatures": [
+            "Initial t is aspirated: /tʰæp/.",
+            "Final p is unreleased before a consonant: 'tap twice' /ˈtæp̚ ˈtwaɪs/.",
+            "In 'tap it' the p links on: /ˈtæp‿ɪt/."
+          ],
+          "intonationAndChunking": "Alone it falls: TAP↘. In 'TAP the I-con' stress falls on both content words; in 'a tap on the SHOULder' the noun takes the main stress.",
+          "keyDifference": "Open the jaw for the 'cat' vowel so it is not 'tep' or 'top', and close the lips for p."
         },
-        "usageNotes": "tap 与 pat 的区别：tap 是指尖/指节的轻『敲点』，pat 是手掌的轻『拍抚』（拍背、拍头）；力度都小于 knock。"
+        "grammar": {
+          "structure": "Regular verb, transitive or intransitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "tap",
+              "explanation": "Forms: tap, tapped, tapped, tapping (double the p). Transitive: 'tap the screen', 'tap someone on the shoulder'. Intransitive with 'on': 'tap on the window'. 'Tap into' means to make use of a resource. Noun: 'a tap on the door'; separately, 'tap water' and 'beer on tap'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a busy sidewalk, a young woman reaches forward and taps a man on the shoulder to return a glove he dropped; medium shot, soft overcast daylight, pedestrians blurred around them. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tæp/"
       }
     },
     {
       "id": "20",
       "word": "touch",
       "chinese": "触摸；碰",
-      "ipa": "tʌtʃ",
+      "ipa": "/tʌtʃ/",
       "image": "vocab/hand-gestures/20.webp",
       "analysis": {
-        "sense": "To put your hand or finger on something or someone, making physical contact, even for a moment.",
-        "definition": "To come into contact with something using your hand; figuratively, to affect someone emotionally, or to deal with a topic briefly.",
-        "examples": [
-          "Don't touch the wet paint!",
-          "The story really touched everyone in the room."
-        ],
-        "forms": [
-          "touches",
-          "touched",
-          "touching"
-        ],
-        "wordFamily": [
-          {
-            "word": "touch",
-            "pos": "noun",
-            "chinese": "触感；联系；少许"
-          },
-          {
-            "word": "touching",
-            "pos": "adjective",
-            "chinese": "感人的"
-          },
-          {
-            "word": "touchy",
-            "pos": "adjective",
-            "chinese": "敏感易怒的"
-          }
-        ],
-        "synonyms": [
-          "feel"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tough"
-        ],
-        "history": "源自古法语 tochier（碰、敲），可能源于拟声的轻触声；从『指尖碰到』出发，引申出『心被碰到』的感动义。",
-        "mnemonic": "touch 的终点是『碰到』：指尖刚接触到的那一瞬，就是 touch；心被打动也是同一种『被碰到』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Touch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语最高频的接触类动词；keep in touch（保持联系）是告别时的标准说法。"
-        },
+        "translation": "触摸；碰",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人告别时 Keep in touch! 是最常见的收尾语之一。",
+          "explanation": "Yes — 'touch' is the basic American verb for making contact with your hand, and phrases like 'keep in touch' and 'touch base' are everyday American usage.",
           "evidence": [
-            "Keep in touch! 是美式告别标配",
-            "博物馆展品旁的 Do not touch"
+            "Parents and signs say 'Don't touch' and 'Please do not touch the exhibits'.",
+            "'Touch base' is a very common American business phrase from baseball.",
+            "'Touch screen' and 'touchless' payment are standard American tech terms.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "touch",
+            "chinese": "触摸；碰",
+            "ipa": "/tʌtʃ/",
+            "originalMeaning": "To put your hand, finger, or another part of your body on something or someone so that you make contact, even briefly. Neutral and very common.",
+            "synonyms": [
+              "feel",
+              "brush",
+              "handle",
+              "pat"
+            ],
+            "antonyms": [
+              "avoid"
+            ],
+            "examples": [
+              "Don't touch the stove, it's still hot.",
+              "She touched my arm to let me know she was leaving."
+            ],
+            "historicalEvolution": "From Old French 'tochier', probably imitative in origin, borrowed in the 1200s. The figurative sense of affecting someone emotionally ('I was touched') appears by the 1300s."
+          },
+          {
+            "term": "keep in touch",
+            "chinese": "保持联系",
+            "ipa": "/ˌkip ɪn ˈtʌtʃ/",
+            "originalMeaning": "To continue to communicate with someone, by calling, texting, or visiting, after you stop seeing them regularly. Neutral and very common.",
+            "synonyms": [
+              "stay in touch",
+              "stay in contact",
+              "keep up with"
+            ],
+            "antonyms": [
+              "lose touch",
+              "drift apart"
+            ],
+            "examples": [
+              "We promised to keep in touch after graduation.",
+              "It was great meeting you, let's keep in touch."
+            ],
+            "historicalEvolution": "From 'touch' meaning contact or communication, a use found since the 1800s, possibly from military drill where soldiers kept close enough to touch elbows."
+          },
+          {
+            "term": "touch base",
+            "chinese": "简短联络；碰个头",
+            "ipa": "/ˌtʌtʃ ˈbeɪs/",
+            "originalMeaning": "To contact someone briefly to share updates or check in. Informal American business English, from baseball.",
+            "synonyms": [
+              "check in",
+              "catch up",
+              "connect"
+            ],
+            "antonyms": [
+              "lose touch",
+              "go dark"
+            ],
+            "examples": [
+              "Let's touch base on Friday about the budget.",
+              "I just wanted to touch base before your interview."
+            ],
+            "historicalEvolution": "From baseball, where a runner must touch each base; the figurative business sense is recorded in American English from the mid-20th century and is now common in office talk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʌtʃ",
-          "fastIpa": "tʌtʃ",
-          "notes": "只有一个音节；ou 读短促的 /ʌ/，不是『奥』；结尾 tch 读 /tʃ/。"
+          "slowIpa": "/ˈtʌtʃ/",
+          "fastIpa": "/tʌtʃ/",
+          "carefulSpeakerGuide": "One syllable: TUCH. The vowel is the short 'uh' of 'cup', despite the spelling 'ou'. End with a crisp ch.",
+          "fastSpeechFeatures": [
+            "In 'touch it' the ch links straight into the vowel: /ˈtʌtʃ‿ɪt/.",
+            "In 'keep in touch' the p links to 'in': /ˌkip‿ɪn ˈtʌtʃ/.",
+            "Initial t is aspirated: /tʰʌtʃ/."
+          ],
+          "intonationAndChunking": "Alone it falls: TOUCH↘. In 'keep in TOUCH' and 'touch BASE' the last word carries the main stress.",
+          "keyDifference": "Do not say 'tooch' or 'tauch'; it rhymes with 'much'."
         },
-        "usageNotes": "touch 是最泛义的『碰』：只要有接触就算；tap 强调轻敲一下，stroke 强调来回抚摸。don't touch 是禁止触摸的标准告示语。"
+        "grammar": {
+          "structure": "Regular verb, transitive; also a noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "touch",
+              "explanation": "Forms: touch, touched, touched, touching; third person 'touches'. Transitive: 'touch the wall' (no preposition; not 'touch on the wall' for physical contact). 'Touch on' means mention briefly. 'Touched' (adjective) means moved emotionally; 'touching' means moving. Noun: 'a gentle touch', 'in touch'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a children's science museum, a small boy reaches out and touches a smooth glowing plasma globe with his fingertip, eyes wide; medium close-up, dim room lit by the globe's soft purple light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tʌtʃ/"
       }
     },
     {
       "id": "21",
       "word": "stretch",
       "chinese": "伸展；拉伸",
-      "ipa": "strɛtʃ",
+      "ipa": "/strɛtʃ/",
       "image": "vocab/hand-gestures/21.webp",
       "analysis": {
-        "sense": "To pull something out to its full length, or to extend your body or a limb as far as it will go.",
-        "definition": "To make something longer or wider by pulling; to extend your arms, legs, or back to loosen up, especially after sitting or before exercise.",
-        "examples": [
-          "Stretch your arms up over your head.",
-          "She stretched the rubber band until it snapped."
-        ],
-        "forms": [
-          "stretches",
-          "stretched",
-          "stretching"
-        ],
-        "wordFamily": [
-          {
-            "word": "stretch",
-            "pos": "noun",
-            "chinese": "伸展；一段（时间/路程）"
-          },
-          {
-            "word": "stretchy",
-            "pos": "adjective",
-            "chinese": "有弹性的"
-          }
-        ],
-        "synonyms": [
-          "extend"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scratch"
-        ],
-        "history": "源自古英语 streccan（拉长、铺开），与 straight（直的）同源：把弯着的东西拉直、拉长，就是 stretch。",
-        "mnemonic": "stretch 和 straight 同根：把卷着的身体『拉直拉长』，就是伸展。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Stretch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；晨起、运动前后、久坐之后，美国人说 stretch 的频率极高。"
-        },
+        "translation": "伸展；拉伸；伸出",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健身与办公健康内容里 stretch breaks（伸展休息）是常见词。",
+          "explanation": "Yes — Americans 'stretch' their arms, back, and legs before exercise or after sitting, and use 'that's a stretch' to mean an idea is hard to believe.",
           "evidence": [
-            "办公室健康建议 stretch every hour",
-            "瑜伽里的 stretch your back"
+            "Fitness talk: 'stretch before you run', 'a hamstring stretch'.",
+            "'Stretch out' on a couch or bed means lie down with your body fully extended.",
+            "'That's a stretch' is common American conversation for an unlikely claim.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "stretch",
+            "chinese": "伸展；拉伸",
+            "ipa": "/strɛtʃ/",
+            "originalMeaning": "To extend your arms, legs, or body as far as possible, often to loosen stiff muscles; also to pull something to make it longer or wider. Neutral.",
+            "synonyms": [
+              "extend",
+              "reach",
+              "elongate",
+              "limber up"
+            ],
+            "antonyms": [
+              "contract",
+              "curl up",
+              "shrink"
+            ],
+            "examples": [
+              "I always stretch my arms over my head after a long flight.",
+              "Stretch the dough gently until it covers the whole pan."
+            ],
+            "historicalEvolution": "From Old English 'streccan', to extend, related to German 'strecken'. The figurative sense of exaggerating or straining belief, as in 'stretch the truth', is recorded from the 1600s."
+          },
+          {
+            "term": "stretch out",
+            "chinese": "舒展身体躺下；伸开",
+            "ipa": "/ˌstrɛtʃ ˈaʊt/",
+            "originalMeaning": "To lie down or sit with your body and legs fully extended, usually to relax; also to make something last longer. Phrasal verb.",
+            "synonyms": [
+              "lie down",
+              "sprawl",
+              "lounge"
+            ],
+            "antonyms": [
+              "curl up",
+              "sit up"
+            ],
+            "examples": [
+              "After the hike I just wanted to stretch out on the couch.",
+              "The back seat is too small to stretch out in."
+            ],
+            "historicalEvolution": "Combines 'stretch' with 'out' for full extension; recorded since Middle English for extending the body, and later for making time or money last."
+          },
+          {
+            "term": "that's a stretch",
+            "chinese": "那有点牵强",
+            "ipa": "/ˌðæts ə ˈstrɛtʃ/",
+            "originalMeaning": "Said when a claim, comparison, or plan seems exaggerated or hard to believe. Informal and common in American conversation.",
+            "synonyms": [
+              "that's far-fetched",
+              "that's pushing it",
+              "I doubt it"
+            ],
+            "antonyms": [
+              "that makes sense",
+              "that's plausible"
+            ],
+            "examples": [
+              "Calling him the next Michael Jordan is a bit of a stretch.",
+              "You think the dog ate your homework? That's a stretch."
+            ],
+            "historicalEvolution": "From 'stretch' meaning to strain or extend beyond the normal limit, as in 'stretch the truth'; the noun use for an implausible idea became common in 20th-century American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "strɛtʃ",
-          "fastIpa": "strɛtʃ",
-          "notes": "只有一个音节；开头 str- 三连辅音连贯读出；e 读短音 /ɛ/，结尾 tch 收尾。"
+          "slowIpa": "/ˈstrɛtʃ/",
+          "fastIpa": "/strɛtʃ/",
+          "carefulSpeakerGuide": "One syllable: STRETCH. Say s-t-r as one cluster, use the short 'e' of 'bed', and end with ch.",
+          "fastSpeechFeatures": [
+            "The tr blend sounds close to 'chr': /stʃrɛtʃ/.",
+            "In 'stretch out' the ch links into the vowel: /ˌstrɛtʃ‿ˈaʊt/.",
+            "'Stretches' adds a syllable: /ˈstrɛtʃɪz/."
+          ],
+          "intonationAndChunking": "Alone it falls: STRETCH↘. In 'stretch OUT' the particle takes the main stress; in 'that's a STRETCH' the noun does.",
+          "keyDifference": "Do not insert vowels inside 'str' ('si-tre-chi'); start the word with one quick s-t-r cluster."
         },
-        "usageNotes": "stretch 既可指把身体或肢体伸展开，也可指把东西拉长；还可形容布料『有弹性』。"
+        "grammar": {
+          "structure": "Regular verb, transitive or intransitive; also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "stretch",
+              "explanation": "Forms: stretch, stretched, stretched, stretching; third person 'stretches'. Intransitive: 'The cat stretched.' Transitive: 'stretch your legs' (also meaning take a short walk), 'stretch a sweater'. Noun: 'a stretch' (an exercise, a period of time, or an unlikely claim); 'at a stretch' means continuously."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a quiet riverside path at sunrise, a woman in running clothes stretches her arms high overhead before a jog; medium-wide shot from the side, soft golden morning light, mist over the water. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/strɛtʃ/"
       }
     },
     {
       "id": "22",
       "word": "bend",
       "chinese": "弯曲",
-      "ipa": "bɛnd",
+      "ipa": "/bɛnd/",
       "image": "vocab/hand-gestures/22.webp",
       "analysis": {
-        "sense": "To curve something that was straight, or to move your body or a joint so it is no longer straight.",
-        "definition": "To force something into a curve or angle — bending a wire, your knees, or your back; also to lean over, and figuratively to bend rules or the truth.",
-        "examples": [
-          "Bend your knees when you lift something heavy.",
-          "He bent the wire into a hook."
-        ],
-        "forms": [
-          "bends",
-          "bent",
-          "bending"
-        ],
-        "wordFamily": [
-          {
-            "word": "bend",
-            "pos": "noun",
-            "chinese": "弯曲处；弯道"
-          },
-          {
-            "word": "bent",
-            "pos": "adjective",
-            "chinese": "弯的；弯曲的"
-          }
-        ],
-        "synonyms": [
-          "curve",
-          "flex",
-          "fold"
-        ],
-        "antonyms": [
-          "straighten",
-          "stretch",
-          "stiffen"
-        ],
-        "confusables": [
-          "band"
-        ],
-        "history": "源自古英语 bendan（弯弓、拉紧弓弦），本义与给弓上弦有关；把直的东西像弓一样掰弯，就是 bend。",
-        "mnemonic": "bend 的老家是弓：弓被拉弯的样子，就是一切 bend 的原型。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Bend' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；bend down（弯腰）、bend your knees（屈膝）是健身房和日常的高频指令。"
-        },
+        "translation": "弯曲；使弯",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语 bend the rules（变通规则）是职场与日常常见表达。",
+          "explanation": "Yes — 'bend' is the everyday American verb for curving something straight or moving a joint, and 'bend the rules' and 'bend over backwards' are common American idioms.",
           "evidence": [
-            "深蹲口令 Bend your knees",
-            "bend down to tie your shoes"
+            "Fitness and safety: 'bend your knees', 'bend at the waist'.",
+            "'Bend over backwards' (to try very hard to help) is a common American idiom in customer service and workplace talk.",
+            "'Fender bender' is an American term for a minor car accident.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "bend",
+            "chinese": "弯曲；使弯",
+            "ipa": "/bɛnd/",
+            "originalMeaning": "To force something straight into a curve or angle, or to move a part of your body so that it is no longer straight. Neutral.",
+            "synonyms": [
+              "curve",
+              "flex",
+              "fold",
+              "twist"
+            ],
+            "antonyms": [
+              "straighten",
+              "unbend"
+            ],
+            "examples": [
+              "Bend your knees when you pick up something heavy.",
+              "He bent the wire into a hook to fish the keys out of the drain."
+            ],
+            "historicalEvolution": "From Old English 'bendan', originally to bind or to string a bow, since stringing a bow bends it. The general sense of curving something developed from that image in Middle English."
+          },
+          {
+            "term": "bend over backwards",
+            "chinese": "竭尽全力；尽力迁就",
+            "ipa": "/ˌbɛnd ˌoʊvɚ ˈbækwɚdz/",
+            "originalMeaning": "To try extremely hard to help or please someone, often more than they deserve. Informal; the image is an acrobat arching backward.",
+            "synonyms": [
+              "go out of your way",
+              "go the extra mile",
+              "do everything possible"
+            ],
+            "antonyms": [
+              "refuse to budge",
+              "not lift a finger"
+            ],
+            "examples": [
+              "The hotel staff bent over backwards to find us a crib for the baby.",
+              "I bent over backwards for that client, and he still left a bad review."
+            ],
+            "historicalEvolution": "Recorded in American English from the early 20th century, from the image of an acrobat bending backward; it first meant leaning too far the other way to avoid seeming biased."
+          },
+          {
+            "term": "bend the rules",
+            "chinese": "变通规则；通融",
+            "ipa": "/ˌbɛnd ðə ˈrulz/",
+            "originalMeaning": "To allow or do something that is not strictly permitted, without fully breaking the rule. Informal; milder than 'break the rules'.",
+            "synonyms": [
+              "make an exception",
+              "cut someone some slack",
+              "stretch the rules"
+            ],
+            "antonyms": [
+              "go by the book",
+              "follow the rules"
+            ],
+            "examples": [
+              "The librarian bent the rules and let me renew the book a third time.",
+              "We can't bend the rules for one customer and not the others."
+            ],
+            "historicalEvolution": "Uses 'bend' figuratively for changing something rigid without breaking it, a metaphor found since the 1600s; 'bend the rules' became a fixed phrase in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bɛnd",
-          "fastIpa": "bɛnd",
-          "notes": "只有一个音节；e 读短音 /ɛ/，结尾 nd 连读，别在 d 前加元音。"
+          "slowIpa": "/ˈbɛnd/",
+          "fastIpa": "/bɛnd/",
+          "carefulSpeakerGuide": "One syllable: BEND. Short 'e' of 'bed', then n and a light d. Keep the vowel short and do not add a vowel after d.",
+          "fastSpeechFeatures": [
+            "Final d often drops before a consonant: 'bend your knees' /ˈbɛn jɚ ˈniz/, which can also merge into /ˈbɛndʒɚ/.",
+            "In 'bend over' the d links to the vowel: /ˌbɛn‿ˈdoʊvɚ/.",
+            "The vowel is nasalized before n."
+          ],
+          "intonationAndChunking": "Alone it falls: BEND↘. In 'bend your KNEES' and 'bend the RULES' the noun carries the main stress; in 'bend over BACKwards' the stress falls on BACK.",
+          "keyDifference": "Do not confuse 'bend' with 'band' or 'bent'; the vowel is the 'e' of 'bed' and the past tense is a different word, 'bent'."
         },
-        "usageNotes": "bend 是 stretch 的反义：一个拉直、一个掰弯。过去式是 bent 不是 bended；bend over 是『俯身、弯腰』的固定说法。"
+        "grammar": {
+          "structure": "Irregular verb, transitive or intransitive; also a countable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "bend",
+              "explanation": "Forms: bend, bent, bent, bending. Transitive: 'bend a spoon', 'bend your arm'. Intransitive: 'bend down', 'bend over', 'The road bends to the left.' Noun: 'a bend in the road'. Adjective 'bent' means curved; 'be bent on doing something' means determined. Common error: 'bended' (only in the old phrase 'on bended knee')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright warehouse, a worker in a safety vest bends his knees and keeps his back straight as he lifts a heavy crate from the floor; medium-wide side shot, clean industrial lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bɛnd/"
       }
     },
     {
       "id": "23",
       "word": "shake",
       "chinese": "摇晃；抖动",
-      "ipa": "ʃeɪk",
+      "ipa": "/ʃeɪk/",
       "image": "vocab/hand-gestures/23.webp",
       "analysis": {
-        "sense": "To move something back and forth or up and down quickly in short movements, with your hand holding it.",
-        "definition": "To vibrate or agitate something rapidly — shaking a bottle, shaking hands in greeting, or shaking your head to say no; also to tremble from cold or emotion.",
-        "examples": [
-          "Shake the bottle well before you open it.",
-          "They shook hands and smiled."
-        ],
-        "forms": [
-          "shakes",
-          "shook",
-          "shaken",
-          "shaking"
-        ],
-        "wordFamily": [
-          {
-            "word": "shake",
-            "pos": "noun",
-            "chinese": "摇晃；奶昔"
-          },
-          {
-            "word": "shaky",
-            "pos": "adjective",
-            "chinese": "发抖的；不稳的"
-          }
-        ],
-        "synonyms": [
-          "vibrate",
-          "jiggle",
-          "tremble"
-        ],
-        "antonyms": [
-          "hold still",
-          "settle"
-        ],
-        "confusables": [
-          "snake"
-        ],
-        "history": "源自古英语 sceacan（摇动、抖落），动作画面感极强；从摇瓶子到握手，核心都是『握着来回动』。",
-        "mnemonic": "shake 的 sh- 像摇东西时的『唰唰』声：握住瓶子上下晃，就是 shake。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about hand gestures and actions showing the English word 'Shake' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；shake hands（握手）是西方见面礼仪的核心短语，必须掌握。"
-        },
+        "translation": "摇晃；摇动；抖动",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国见面礼仪 shake hands、失望时 shake your head 都是日常必备表达。",
+          "explanation": "Yes — Americans 'shake' a bottle, shake hands, and shake their heads; it is the everyday verb for quick back-and-forth movement.",
           "evidence": [
-            "见面礼仪 shake hands",
-            "奶昔就叫 milkshake"
+            "Product labels say 'Shake well before use.'",
+            "A firm handshake is a strong American business norm: 'shake hands on the deal'.",
+            "'Shake it off' is a common American phrase for getting over a setback.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "shake",
+            "chinese": "摇晃；抖动",
+            "ipa": "/ʃeɪk/",
+            "originalMeaning": "To move something quickly back and forth or up and down with short movements while holding it; also to tremble. Neutral and very common.",
+            "synonyms": [
+              "jiggle",
+              "rattle",
+              "wiggle",
+              "agitate"
+            ],
+            "antonyms": [
+              "hold still",
+              "steady"
+            ],
+            "examples": [
+              "Shake the salad dressing before you pour it.",
+              "She shook the rug out over the porch railing."
+            ],
+            "historicalEvolution": "From Old English 'sceacan', to move quickly or flee, related to Old Norse 'skaka'. The past tense 'shook' and participle 'shaken' preserve the old strong-verb pattern."
+          },
+          {
+            "term": "shake hands",
+            "chinese": "握手",
+            "ipa": "/ˌʃeɪk ˈhændz/",
+            "originalMeaning": "To grip another person's right hand and move it up and down briefly, as a greeting or to confirm an agreement. Neutral.",
+            "synonyms": [
+              "give a handshake",
+              "shake on it"
+            ],
+            "antonyms": [
+              "refuse to shake hands"
+            ],
+            "examples": [
+              "The two coaches shook hands at midfield after the game.",
+              "We shook hands on the price and he gave me the keys."
+            ],
+            "historicalEvolution": "The handshake as a greeting is old; the phrase 'shake hands' is recorded in English from the 1500s. Plural 'hands' because both people's hands are involved."
+          },
+          {
+            "term": "shake off",
+            "chinese": "摆脱；甩掉",
+            "ipa": "/ˌʃeɪk ˈɔf/",
+            "originalMeaning": "To get rid of something unpleasant, such as a cold, a bad mood, or someone following you. Separable phrasal verb; 'shake it off' means recover from a setback.",
+            "synonyms": [
+              "get over",
+              "throw off",
+              "brush off"
+            ],
+            "antonyms": [
+              "dwell on",
+              "hold on to"
+            ],
+            "examples": [
+              "I can't seem to shake off this cold.",
+              "He missed the shot but shook it off and scored on the next play."
+            ],
+            "historicalEvolution": "From the literal act of shaking something off your body, such as dust or water; figurative uses for getting rid of feelings or illness are recorded from the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃeɪk",
-          "fastIpa": "ʃeɪk",
-          "notes": "只有一个音节；开头 sh 读 /ʃ/，嘴唇前推；a 读双元音 /eɪ/ 滑满。"
+          "slowIpa": "/ˈʃeɪk/",
+          "fastIpa": "/ʃeɪk/",
+          "carefulSpeakerGuide": "One syllable: SHAYK. Rounded lips for sh, glide from e to ee, and a clean final k.",
+          "fastSpeechFeatures": [
+            "In 'shake it' the k links into the vowel: /ˈʃeɪk‿ɪt/.",
+            "Final k is unreleased before a consonant: 'shake hands' /ˌʃeɪk̚ ˈhændz/.",
+            "The vowel is a full diphthong, not a flat 'e'."
+          ],
+          "intonationAndChunking": "Alone it falls: SHAKE↘. In 'shake HANDS' and 'shake it OFF' the final word carries the main stress; in 'SHAKE WELL' both are stressed.",
+          "keyDifference": "Use sh, not s ('sake'), and make the full 'ay' glide."
         },
-        "usageNotes": "⚠️ 海报 IPA 印作 [[eɪk]，把 /ʃ/ 印成了括号形，已按标准美式重标 ʃeɪk。shake hands 是握手（社交动作），shake your head 是摇头（表示否定），别混。"
+        "grammar": {
+          "structure": "Irregular verb, transitive or intransitive; also a countable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "shake",
+              "explanation": "Forms: shake, shook, shaken, shaking. Transitive: 'shake a bottle', 'shake your head'. Intransitive: 'My hands were shaking.' 'Be shaken (up)' means emotionally upset. Noun: 'a shake' (the movement), and in American English 'a shake' is also a milkshake. Common error: 'I have shook'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a backyard barbecue, a man shakes a bottle of salad dressing vigorously with one hand over a picnic table full of food; medium shot, bright summer afternoon light, friends softly blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃeɪk/"
       }
     }
   ]

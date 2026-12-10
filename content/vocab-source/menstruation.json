@@ -13,995 +13,1406 @@
       "id": "01",
       "word": "menstruation",
       "chinese": "月经",
-      "ipa": "ˌmenstruˈeɪʃən",
+      "ipa": "/ˌmɛnstruˈeɪʃn̩/",
       "image": "vocab/menstruation/01.webp",
       "analysis": {
-        "sense": "The monthly shedding of the lining of the uterus, when blood flows from the uterus through the vagina; commonly called a period.",
-        "definition": "The regular monthly bleeding that is part of the menstrual cycle, lasting a few days and marking the start of each new cycle.",
-        "examples": [
-          "Menstruation usually lasts three to seven days.",
-          "Her first menstruation came at age twelve."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "menstrual",
-            "pos": "adjective",
-            "chinese": "月经的"
-          },
-          {
-            "word": "period",
-            "pos": "noun",
-            "chinese": "月经（日常说法）"
-          },
-          {
-            "word": "menstrual cycle",
-            "pos": "noun",
-            "chinese": "月经周期"
-          }
-        ],
-        "synonyms": [
-          "period",
-          "monthly bleeding"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "menstrual"
-        ],
-        "history": "源自拉丁语 menstruus（每月的），来自 mensis（月），与 month、moon 同属『月』的词族；月经以月为周期，英语的命名和中文的『月经』不约而同都抓住了『月』。",
-        "mnemonic": "menstruation 里藏着 month 的亲戚 mensis（月）：中英文都用『月』给它命名。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Menstruation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式书面术语；美国人日常几乎只说 period，没人聊天时说 menstruation，但教材、病历和产品说明都用它。"
-        },
+        "translation": "月经；行经",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；日常口语两地都更常用 period 一词。",
+          "explanation": "Yes — 'menstruation' is the standard medical and textbook word in American English, but in everyday conversation Americans almost always say 'period' instead.",
           "evidence": [
-            "美国健康科普里常写 menstruation and menstrual health",
-            "日常对话里美国人说 my period, not my menstruation"
+            "Doctors, health class textbooks, and medical websites such as the Mayo Clinic use 'menstruation' as the formal term.",
+            "In casual talk, 'I'm on my period' is far more natural than any sentence with 'menstruation'.",
+            "The adjective 'menstrual' is common in everyday product and symptom names: 'menstrual cramps', 'menstrual cup'."
           ]
         },
+        "terms": [
+          {
+            "term": "menstruation",
+            "chinese": "月经；行经",
+            "ipa": "/ˌmɛnstruˈeɪʃən/",
+            "originalMeaning": "The roughly monthly discharge of blood and tissue from the uterus through the vagina in women who are not pregnant. Formal or clinical in register.",
+            "synonyms": [
+              "period",
+              "menses"
+            ],
+            "antonyms": [
+              "amenorrhea"
+            ],
+            "examples": [
+              "The school nurse handed out a pamphlet that explained menstruation in plain language.",
+              "Intense training can delay or stop menstruation in some young athletes."
+            ],
+            "historicalEvolution": "From Late Latin 'menstruare', from Latin 'menstruus' (monthly), based on 'mensis' (month). The noun appears in English medical writing in the late 1700s, replacing older terms such as 'menses' and 'courses' in formal use."
+          },
+          {
+            "term": "menstrual cycle",
+            "chinese": "月经周期",
+            "ipa": "/ˈmɛnstruəl ˈsaɪkəl/",
+            "originalMeaning": "The monthly sequence of hormonal changes that prepares the body for a possible pregnancy, counted from the first day of one period to the first day of the next.",
+            "synonyms": [
+              "cycle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A normal menstrual cycle can be anywhere from about 21 to 35 days long.",
+              "She started tracking her menstrual cycle on an app to see when her headaches hit."
+            ],
+            "historicalEvolution": "Formed from 'menstrual' (from Latin 'menstrualis', monthly) and 'cycle'. The phrase became standard in twentieth-century medicine as the hormonal phases of the cycle were described."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌmen stru ˈeɪ ʃən",
-          "fastIpa": "ˌmenstruˈeɪʃən",
-          "notes": "主重音在第三音节 -a-；开头 men- 轻读，stru 读 /stru/ 不要拆开。"
+          "slowIpa": "/ˌmɛn.stru.ˈeɪ.ʃən/",
+          "fastIpa": "/ˌmɛnstruˈeɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: men-stroo-AY-shun, main stress on AY. The first vowel is short e as in 'men', not 'man'. Keep the cluster -nstr- intact: n, then s, then t, then r, with no vowel inserted between s and t.",
+          "fastSpeechFeatures": [
+            "The final -tion shrinks to a syllabic n: -shn.",
+            "Many speakers merge the middle into three syllables: men-STRAY-shun."
+          ],
+          "intonationAndChunking": "In 'the onset of MENstruation' or 'during menstruAtion', the pitch peaks on AY; in 'menstrual CYcle' the stress falls on CY.",
+          "keyDifference": "Put the stress on AY, not on the first syllable, and do not break the -nstr- cluster with an extra vowel."
         },
-        "usageNotes": "口语规则：说 period，写 menstruation。衍生词 menstrual 更高频：menstrual cycle（周期）、menstrual cramps（痛经口语）、menstrual leave 等都用形容词形。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "menstruation",
+              "explanation": "Used without 'a' and without a plural: 'during menstruation', 'the onset of menstruation'. The verb is 'menstruate' and the adjective 'menstrual'. For a single episode, say 'a period', not 'a menstruation'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a school nurse's office, medium shot: a nurse sits beside a teenage girl and points to a simple anatomical model of the female reproductive system on the desk, a box of sanitary pads beside it, soft window daylight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌmɛnstruˈeɪʃn̩/"
       }
     },
     {
       "id": "02",
       "word": "period",
       "chinese": "经期；月经",
-      "ipa": "ˈpɪriəd",
+      "ipa": "/ˈpɪriəd/",
       "image": "vocab/menstruation/02.webp",
       "analysis": {
-        "sense": "In this theme: the time each month when a woman or girl bleeds from the uterus; also, in general English, any length of time.",
-        "definition": "The days of bleeding during the menstrual cycle — the everyday American word for menstruation; more broadly, any span of time or a punctuation mark.",
-        "examples": [
-          "My period started two days early this month.",
-          "She takes a day off when her period is really heavy."
-        ],
-        "forms": [
-          "periods"
-        ],
-        "wordFamily": [
-          {
-            "word": "periodic",
-            "pos": "adjective",
-            "chinese": "周期性的"
-          },
-          {
-            "word": "periodically",
-            "pos": "adverb",
-            "chinese": "周期性地"
-          }
-        ],
-        "synonyms": [
-          "menstruation",
-          "that time of the month"
-        ],
-        "antonyms": [
-          "break (in the general time sense)"
-        ],
-        "confusables": [
-          "cycle"
-        ],
-        "history": "源自希腊语 periodos（绕行一周、循环），由 peri-（周围）加 hodos（道路）构成；本义是『绕一圈回到起点』，故既指循环的时间段，也指月经这一周期性事件。",
-        "mnemonic": "period 的原义是『绕一圈』：月经每月绕回来一次，所以它成了月经的日常代称。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Period' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "这是美国人日常说月经的第一用词（I'm on my period）；单独说 period 还可指一段时间、句号或一节课，靠语境区分。"
-        },
+        "translation": "月经；经期",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英日常口语都用 period 指月经，是最自然的委婉说法。",
+          "status": "american",
+          "explanation": "Yes — 'period' is the everyday American word for menstruation, used by women of all ages in conversation, ads and health apps.",
           "evidence": [
-            "美国人常说 I'm on my period",
-            "问句 When is your period due? 在日常对话里很常见"
+            "Fixed everyday phrases: 'I'm on my period', 'I got my period', 'my period is late'.",
+            "Product marketing uses it directly: 'period underwear', 'period tracker', 'period pain'.",
+            "British speakers say 'period' too, but older British euphemisms such as 'time of the month' are shared and less frequent in the US than the plain word."
           ]
         },
+        "terms": [
+          {
+            "term": "period",
+            "chinese": "月经；经期",
+            "ipa": "/ˈpɪriəd/",
+            "originalMeaning": "The days each month when menstrual blood flows from the uterus. The ordinary, neutral word; in general English 'period' also means a length of time or the punctuation mark.",
+            "synonyms": [
+              "menstruation",
+              "time of the month"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I can't go swimming today because I just got my period.",
+              "If your period is more than a week late, take a pregnancy test."
+            ],
+            "historicalEvolution": "From Greek 'periodos' (a going round, a cycle) through Latin and French. In English it meant a span of time and a recurring cycle from the 1400s; the sense of a menstrual cycle, then the bleeding itself, grew from the 'recurring interval' meaning by the 1800s."
+          },
+          {
+            "term": "on one's period",
+            "chinese": "来月经；在经期",
+            "ipa": "/ɑn wʌnz ˈpɪriəd/",
+            "originalMeaning": "Currently menstruating. The standard casual way to say it, usually 'I'm on my period' or 'she's on her period'.",
+            "synonyms": [
+              "menstruating",
+              "on the rag"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm on my period, so I'm skipping the hot yoga class tonight.",
+              "My daughter asked if it's okay to swim while she's on her period."
+            ],
+            "historicalEvolution": "Built from 'period' in its menstrual sense plus the preposition 'on', which English uses for ongoing states ('on medication', 'on duty'). It became the dominant casual phrasing in twentieth-century American speech."
+          },
+          {
+            "term": "period cramps",
+            "chinese": "痛经；经期腹痛",
+            "ipa": "/ˈpɪriəd kræmps/",
+            "originalMeaning": "Aching or sharp pain in the lower belly before or during a period, caused by the uterus contracting. The everyday term; doctors say 'dysmenorrhea'.",
+            "synonyms": [
+              "menstrual cramps",
+              "cramps"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A heating pad is the only thing that helps my period cramps.",
+              "She called in sick because her period cramps were so bad she couldn't stand up."
+            ],
+            "historicalEvolution": "A modern compound of 'period' and 'cramps'. It became common in American ads and health writing in the late twentieth century as a plainer alternative to 'menstrual cramps'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɪ ri əd",
-          "fastIpa": "ˈpɪriəd",
-          "notes": "两音节，重音在第一音节；pi 读 /pɪ/ 短音，别读成长音。"
+          "slowIpa": "/ˈpɪr.i.əd/",
+          "fastIpa": "/ˈpɪriəd/",
+          "carefulSpeakerGuide": "Three syllables: PEER-ee-ud, stress on the first. The first vowel is the short i of 'pit' colored by r, not 'pee' and not 'pay'. End with a clear d.",
+          "fastSpeechFeatures": [
+            "Often squeezed to two syllables: PEER-yud.",
+            "The final d is often unreleased before another consonant: 'period cramps'."
+          ],
+          "intonationAndChunking": "In 'I'm on my PERiod' the pitch falls on PER; in 'period CRAMPS' the main stress shifts to CRAMPS.",
+          "keyDifference": "Say a short r-colored i in the first syllable, not a long 'pee' or a Chinese-style 'pi-li-er-de'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『经期』，本卡补『月经』：period 作名词谈生理时既指经期那几天，也直接代指月经本身。have/get your period 是必学搭配。 period 在《时间》主题里是『时期』（另有句号、一节课义），与本条经期义靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "period",
+              "explanation": "Plural 'periods': 'irregular periods', 'heavy periods'. Common verbs: 'get', 'have', 'miss', 'skip'. Use a possessive with 'on': 'on my period', not 'in my period' or 'in period'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman curled up on a couch in sweatpants, holding a heating pad against her lower belly, a mug of tea on the coffee table beside her, warm afternoon light through a window, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpɪriəd/"
       }
     },
     {
       "id": "03",
       "word": "cycle",
       "chinese": "周期；月经周期",
-      "ipa": "ˈsaɪkəl",
+      "ipa": "/ˈsaɪkl̩/",
       "image": "vocab/menstruation/03.webp",
       "analysis": {
-        "sense": "A series of events that repeats in the same order; here, the monthly menstrual cycle from one period to the next.",
-        "definition": "One complete round of a repeating process; for menstruation, the roughly monthly cycle of hormonal and uterine changes counted from the first day of one period to the next.",
-        "examples": [
-          "Her cycle is usually about 28 days long.",
-          "Stress can throw off your cycle for a month or two."
-        ],
-        "forms": [
-          "cycles",
-          "cycled",
-          "cycling"
-        ],
-        "wordFamily": [
-          {
-            "word": "cyclic",
-            "pos": "adjective",
-            "chinese": "循环的"
-          },
-          {
-            "word": "cyclist",
-            "pos": "noun",
-            "chinese": "骑行者"
-          }
-        ],
-        "synonyms": [
-          "menstrual cycle",
-          "rhythm",
-          "loop"
-        ],
-        "antonyms": [
-          "one-time event"
-        ],
-        "confusables": [
-          "circle"
-        ],
-        "history": "源自希腊语 kyklos（圆、轮子），经拉丁语 cyclus 进入英语；圆轮转一圈回到原点，引申为一切周而复始的过程。",
-        "mnemonic": "cycle 和 circle 同源（都是『圆』）：像轮子一样转一圈又回到起点，就是周期。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Cycle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；在本主题里 cycle 默认指 menstrual cycle（月经周期），谈天数时说 a 28-day cycle。"
-        },
+        "translation": "月经周期；周期",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国健康应用里 track your cycle 是标准说法。",
+          "status": "american",
+          "explanation": "Yes — Americans say 'cycle' all the time for the menstrual cycle, especially in health, fitness and fertility contexts.",
           "evidence": [
-            "美国女性健康 App 里高频的 cycle tracking",
-            "医生问句 How long is your cycle?"
+            "Phrases like 'my cycle is irregular' and 'cycle tracking' appear in doctor visits and app marketing.",
+            "Fertility discussions use it constantly: 'day 14 of your cycle', 'cycle length'.",
+            "In general American English 'cycle' also covers any repeating process, such as a wash cycle or the news cycle."
           ]
         },
+        "terms": [
+          {
+            "term": "cycle",
+            "chinese": "月经周期；周期",
+            "ipa": "/ˈsaɪkəl/",
+            "originalMeaning": "Here, the menstrual cycle: the repeating hormonal sequence from the first day of one period to the first day of the next. Generally, any series of events that repeats in the same order.",
+            "synonyms": [
+              "menstrual cycle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My cycle has been all over the place since I started the new job.",
+              "The app predicts the next period based on the length of your last three cycles."
+            ],
+            "historicalEvolution": "From Greek 'kyklos' (circle, wheel) through Late Latin 'cyclus'. English used it for astronomical cycles in the 1300s and for any recurring series of events later; the menstrual sense spread in the 1800s and 1900s."
+          },
+          {
+            "term": "irregular cycle",
+            "chinese": "月经不规律；周期不规则",
+            "ipa": "/ɪˈrɛɡjəlɚ ˈsaɪkəl/",
+            "originalMeaning": "A menstrual cycle whose length changes noticeably from month to month, making the next period hard to predict.",
+            "synonyms": [
+              "irregular periods"
+            ],
+            "antonyms": [
+              "regular cycle"
+            ],
+            "examples": [
+              "Her doctor ordered blood work to find out what was causing her irregular cycle.",
+              "Stress and travel can give you an irregular cycle for a few months."
+            ],
+            "historicalEvolution": "A transparent combination of 'irregular' and 'cycle' that became standard in modern gynecology and consumer health writing."
+          },
+          {
+            "term": "track one's cycle",
+            "chinese": "记录月经周期",
+            "ipa": "/træk wʌnz ˈsaɪkəl/",
+            "originalMeaning": "To keep a record of period dates and related symptoms, usually with a phone app, in order to predict periods or fertile days.",
+            "synonyms": [
+              "chart one's cycle",
+              "log one's period"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I started tracking my cycle so I wouldn't get caught off guard on vacation.",
+              "If you're trying to get pregnant, tracking your cycle helps you spot ovulation."
+            ],
+            "historicalEvolution": "'Track' in the sense of monitoring over time combined with 'cycle'. The phrase took off in the 2010s with period-tracking apps."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsaɪ kəl",
-          "fastIpa": "ˈsaɪkəl",
-          "notes": "两音节，重音在第一音节；cy 读 /saɪ/，别读成『塞』。"
+          "slowIpa": "/ˈsaɪ.kəl/",
+          "fastIpa": "/ˈsaɪkl̩/",
+          "carefulSpeakerGuide": "Two syllables: SY-kul, stress on the first. Start with s, not sh. The second syllable is a weak schwa plus a dark l with the tongue back; do not add a vowel after the l.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic dark l: -kl.",
+            "In 'my cycle is', the l links straight into the next vowel."
+          ],
+          "intonationAndChunking": "In 'my CYcle is irREGular' both CY and REG carry stress; in 'cycle TRACKing' the stress moves to TRACK.",
+          "keyDifference": "End with a dark l, not 'sai-ke-er' with an added vowel."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『周期』，本卡补明本主题义『月经周期』。cycle 还可指自行车（口语）与循环，语境决定含义。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cycle",
+              "explanation": "Plural 'cycles'. Usually with a possessive: 'my cycle', 'your cycle'. Prepositions: 'day 14 of your cycle', 'in the middle of my cycle'. Adjective 'cyclical' or 'cyclic'; verb 'cycle' means to ride a bike or to go through phases."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, over-the-shoulder close shot of a woman sitting at a kitchen table marking dates on a paper wall calendar with a pen, a mug of coffee beside her, soft morning daylight, the calendar squares blank of any writing. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsaɪkl̩/"
       }
     },
     {
       "id": "04",
       "word": "menarche",
       "chinese": "初潮",
-      "ipa": "ˈmɛnˌɑrki",
+      "ipa": "/ˈmɛnɑrki/",
       "image": "vocab/menstruation/04.webp",
       "analysis": {
-        "sense": "The first menstrual period in a girl's life, marking the start of puberty-related reproductive changes.",
-        "definition": "The first time a girl gets her period; a medical term used in puberty and adolescent health to mark the beginning of menstruation.",
-        "examples": [
-          "The average age of menarche in the US is around 12.",
-          "Menarche is one of the milestones of puberty."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "menopause",
-            "pos": "noun",
-            "chinese": "更年期（与初潮相对）"
-          }
-        ],
-        "synonyms": [
-          "first period",
-          "onset of menstruation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "menopause"
-        ],
-        "history": "由希腊语 men（月）加 arkhe（开始、起源）拼合而成的医学造词，字面就是『月经的开始』，与 menopause（月经的终止）正好首尾呼应。",
-        "mnemonic": "menarche = men（月）+ arche（开始）：月经生涯的『开始键』，就是初潮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Menarche' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "纯医学术语，见于青春期健康、儿科与教科书；日常对话里美国人只会说 her first period。"
-        },
+        "translation": "初潮；月经初潮",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用术语；读音按美式 ˈmɛnˌɑrki，词尾 -che 读 /ki/。",
+          "explanation": "Yes — 'menarche' is the standard medical term in American English, but it belongs to doctors, researchers and textbooks; in conversation Americans say 'first period'.",
           "evidence": [
-            "美国儿科资料里常写 age at menarche",
-            "教科书把 menarche 与 puberty 并列讲解"
+            "Pediatric and public-health writing uses it: 'the average age at menarche in the US is about 12'.",
+            "Parents and girls say 'She just got her first period', never 'She reached menarche'.",
+            "The same technical term is used in British and international medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "menarche",
+            "chinese": "初潮；月经初潮",
+            "ipa": "/ˈmɛnɑrki/",
+            "originalMeaning": "A girl's first menstrual period, marking the start of her reproductive years. Strictly medical or academic register.",
+            "synonyms": [
+              "first period"
+            ],
+            "antonyms": [
+              "menopause"
+            ],
+            "examples": [
+              "The study found that girls are reaching menarche earlier than they did a century ago.",
+              "The pediatrician asked her age at menarche when filling out her medical history."
+            ],
+            "historicalEvolution": "Coined in nineteenth-century German and English medical writing from Greek 'mēn' (month) and 'archē' (beginning). It has never moved into everyday speech."
+          },
+          {
+            "term": "first period",
+            "chinese": "第一次来月经；初潮",
+            "ipa": "/fɝst ˈpɪriəd/",
+            "originalMeaning": "The everyday phrase for menarche: the first time a girl menstruates.",
+            "synonyms": [
+              "menarche"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My mom packed a little kit in my backpack in case I got my first period at school.",
+              "Most girls get their first period about two years after their breasts start developing."
+            ],
+            "historicalEvolution": "A plain combination of 'first' and 'period' in its menstrual sense, standard in American family and school health talk throughout the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɛn ˌɑr ki",
-          "fastIpa": "ˈmɛnˌɑrki",
-          "notes": "⚠️ 海报标音 [mr'na:ki] 严重失真，已按美式重标 ˈmɛnˌɑrki。词尾 che 读 /ki/，不要按拼写读成『切』。"
+          "slowIpa": "/ˈmɛn.ɑr.ki/",
+          "fastIpa": "/ˈmɛnɑrki/",
+          "carefulSpeakerGuide": "Three syllables: MEN-ar-kee, stress on MEN. The ch is a hard k, not the ch of 'church'. Make the middle syllable a clear r-colored ar. Some Americans stress the second syllable (meh-NAR-kee); both are heard.",
+          "fastSpeechFeatures": [
+            "The middle vowel weakens toward ɚ in fast speech: MEN-er-kee.",
+            "The final -e is a full ee sound, not silent."
+          ],
+          "intonationAndChunking": "In 'the age at MENarche' the pitch peaks on MEN at the end of the phrase.",
+          "keyDifference": "Pronounce ch as k and sound the final -e as ee: MEN-ar-kee, not 'men-arch'."
         },
-        "usageNotes": "⚠️ 海报 IPA 失真，已重标。menarche 只指『第一次』这一个事件，不是经期本身；与 menopause 一头一尾，成对记最牢。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "menarche",
+              "explanation": "Normally used without an article: 'age at menarche', 'before menarche', 'reach menarche'. No plural in ordinary use. The adjective is 'menarcheal' ('menarcheal age'), used only in research writing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a mother and her twelve-year-old daughter sitting on the edge of a bed, the mother handing her a small zippered pouch with a pad visible inside, both smiling gently, warm bedroom lamp light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmɛnɑrki/"
       }
     },
     {
       "id": "05",
       "word": "ovulation",
       "chinese": "排卵",
-      "ipa": "ˌɑvjuˈleɪʃən",
+      "ipa": "/ˌɑvjəˈleɪʃn̩/",
       "image": "vocab/menstruation/05.webp",
       "analysis": {
-        "sense": "The release of a mature egg from an ovary, usually around the middle of the menstrual cycle, when pregnancy is most likely.",
-        "definition": "The point in the cycle when an egg leaves the ovary and enters the fallopian tube; the days around ovulation are the fertile window.",
-        "examples": [
-          "Ovulation usually happens about 14 days before the next period.",
-          "She tracks ovulation with test strips."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ovulate",
-            "pos": "verb",
-            "chinese": "排卵"
-          },
-          {
-            "word": "ovulatory",
-            "pos": "adjective",
-            "chinese": "排卵的"
-          }
-        ],
-        "synonyms": [
-          "egg release"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ovary"
-        ],
-        "history": "源自拉丁语 ovum（卵）加动词后缀，字面是『放出卵』的过程；ovulation kit / ovulation test（排卵试纸）是美国药店的常见商品名，词根 ov- 贯穿 ovary、ovum、ovulate 一整族。",
-        "mnemonic": "ov- 家族一起记：ovary（卵巢）里放出 ovum（卵），这个动作叫 ovulation（排卵）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Ovulation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与备孕日常的交叉词；备孕人群口语高频（track ovulation），医学写作也用同一词。"
-        },
+        "translation": "排卵",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国备孕产品与 App 里 ovulation test（排卵试纸）是常见说法。",
+          "explanation": "Yes — 'ovulation' is the normal word in American English for this, used both by doctors and by ordinary people discussing fertility.",
           "evidence": [
-            "药房里常见的 ovulation predictor kit",
-            "备孕社区高频句 I'm ovulating this week"
+            "Drugstores sell 'ovulation tests' or 'ovulation kits' under that name.",
+            "Fertility apps and doctors talk about the days 'around ovulation' and the 'fertile window'.",
+            "There is no casual substitute; even everyday speech uses 'ovulation' or the verb 'ovulate'."
           ]
         },
+        "terms": [
+          {
+            "term": "ovulation",
+            "chinese": "排卵",
+            "ipa": "/ˌɑvjəˈleɪʃən/",
+            "originalMeaning": "The release of a mature egg from an ovary, usually about two weeks before the next period, when pregnancy is most likely. Neutral and medical.",
+            "synonyms": [
+              "egg release"
+            ],
+            "antonyms": [
+              "anovulation"
+            ],
+            "examples": [
+              "Some women feel a twinge on one side of their belly around ovulation.",
+              "They timed things around ovulation for months before she finally got pregnant."
+            ],
+            "historicalEvolution": "From Modern Latin 'ovulum' (little egg), a diminutive of Latin 'ovum' (egg), plus the suffix '-ation'. It entered English medical writing in the mid-1800s as the process was understood."
+          },
+          {
+            "term": "ovulation test",
+            "chinese": "排卵试纸；排卵测试",
+            "ipa": "/ˌɑvjəˈleɪʃən tɛst/",
+            "originalMeaning": "A home urine test strip that detects the hormone surge shortly before ovulation, used to predict fertile days.",
+            "synonyms": [
+              "ovulation kit",
+              "ovulation predictor kit",
+              "OPK"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She keeps a box of ovulation tests under the bathroom sink.",
+              "My ovulation test turned positive on day 13, right on schedule."
+            ],
+            "historicalEvolution": "Named in the 1980s and 1990s when home kits detecting luteinizing hormone came onto the US market."
+          },
+          {
+            "term": "fertile window",
+            "chinese": "易孕期；排卵期",
+            "ipa": "/ˈfɝtəl ˈwɪndoʊ/",
+            "originalMeaning": "The roughly six days ending on the day of ovulation, when sex is most likely to lead to pregnancy.",
+            "synonyms": [
+              "fertile days"
+            ],
+            "antonyms": [
+              "safe days"
+            ],
+            "examples": [
+              "The app shades your fertile window in green so you can plan ahead.",
+              "Sperm can survive for days, so the fertile window starts before ovulation."
+            ],
+            "historicalEvolution": "A figurative use of 'window' meaning a limited period of opportunity, as in 'a window of time'. The phrase spread through fertility research and apps from the late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɑ vju ˈleɪ ʃən",
-          "fastIpa": "ˌɑvjuˈleɪʃən",
-          "notes": "主重音在 -la- 一节；首音节美式读 /ɑ/，别按英式读成圆唇 /ɒ/。"
+          "slowIpa": "/ˌɑv.jə.ˈleɪ.ʃən/",
+          "fastIpa": "/ˌɑvjəˈleɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: ahv-yuh-LAY-shun, main stress on LAY. The first vowel is the open ah of 'father' in American English, not 'oh'. Use a real v with the top teeth touching the lower lip, not w.",
+          "fastSpeechFeatures": [
+            "The final -tion becomes a syllabic n: -shn.",
+            "The second syllable reduces to a quick schwa: -vyuh-."
+          ],
+          "intonationAndChunking": "In 'around ovuLAtion' the pitch peaks on LAY; in 'ovulation TEST' the main stress moves to TEST.",
+          "keyDifference": "Open the first vowel to American ah and make a true v: AHV-yuh-LAY-shun, not 'oh-wu-LAY-shun'."
         },
-        "usageNotes": "ovulation 发生在周期中段，是受孕窗口；它与 menstruation 是同一周期的两个不同阶段，不要混淆。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ovulation",
+              "explanation": "Usually no article: 'around ovulation', 'before ovulation', 'signs of ovulation'. The verb is 'ovulate' ('I ovulate around day 14'), and the adjective 'ovulatory' is technical. Learners sometimes say 'during the ovulation'; drop 'the'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman in a bright bathroom holding a plain white home test strip and checking it against her phone, a box of strips on the counter, soft morning light, medium close shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌɑvjəˈleɪʃn̩/"
       }
     },
     {
       "id": "06",
       "word": "menopause",
       "chinese": "更年期",
-      "ipa": "ˈmɛnəˌpɔz",
+      "ipa": "/ˈmɛnəpɑz/",
       "image": "vocab/menstruation/06.webp",
       "analysis": {
-        "sense": "The stage of life when periods stop permanently, usually between ages 45 and 55, because the ovaries produce less estrogen.",
-        "definition": "The natural end of menstruation, confirmed after 12 months without a period; the life stage that closes the reproductive years.",
-        "examples": [
-          "Most women reach menopause around age 51.",
-          "Hot flashes are a common symptom of menopause."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "menopausal",
-            "pos": "adjective",
-            "chinese": "更年期的"
-          },
-          {
-            "word": "menarche",
-            "pos": "noun",
-            "chinese": "初潮（与更年期相对）"
-          }
-        ],
-        "synonyms": [
-          "the change of life",
-          "climacteric"
-        ],
-        "antonyms": [
-          "menarche (the start of periods)"
-        ],
-        "confusables": [
-          "menarche"
-        ],
-        "history": "由希腊语 men（月）加 pausis（停止、暂停）拼合，字面是『月经的停止』；与 menarche（开始）成对，一个开场、一个落幕。",
-        "mnemonic": "menopause = men（月）+ pause（暂停）：月经按下永久暂停键，就是更年期。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Menopause' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与日常健康话题都用它，美国人谈更年期直接说 menopause，没有更口语的替代词。"
-        },
+        "translation": "绝经；更年期",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读音词尾 pause 读 /pɔz/，带浊音 /z/。",
+          "explanation": "Yes — 'menopause' is the everyday and medical word in American English; Americans also use 'perimenopause' for the transition years before it.",
           "evidence": [
-            "美国健康节目里常说 going through menopause",
-            "更年期症状的常见说法 hot flashes"
+            "Common phrases: 'going through menopause', 'hit menopause', 'menopause symptoms'.",
+            "American doctors define it strictly as 12 months without a period, and call the years leading up to it 'perimenopause'.",
+            "The older euphemism 'the change' or 'the change of life' survives mainly among older speakers."
           ]
         },
+        "terms": [
+          {
+            "term": "menopause",
+            "chinese": "绝经；更年期",
+            "ipa": "/ˈmɛnəˌpɔz/",
+            "originalMeaning": "The time in a woman's life, usually between 45 and 55, when periods stop permanently; medically confirmed after 12 months without one. Neutral register.",
+            "synonyms": [
+              "the change",
+              "the change of life"
+            ],
+            "antonyms": [
+              "menarche"
+            ],
+            "examples": [
+              "My mom says the hot flashes were the worst part of menopause.",
+              "Her doctor talked to her about bone health now that she's past menopause."
+            ],
+            "historicalEvolution": "From French 'ménopause', coined in the early 1800s from Greek 'mēn' (month) and 'pausis' (a stopping). English adopted it in the later 1800s."
+          },
+          {
+            "term": "go through menopause",
+            "chinese": "经历更年期",
+            "ipa": "/ɡoʊ θru ˈmɛnəˌpɔz/",
+            "originalMeaning": "To experience the years of hormonal change around the end of menstruation. The most common way to talk about it.",
+            "synonyms": [
+              "hit menopause",
+              "be menopausal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She's going through menopause and can't sleep through the night.",
+              "Women who go through menopause early may need extra screening for osteoporosis."
+            ],
+            "historicalEvolution": "Uses 'go through' in its sense of enduring a difficult stage, as in 'go through a divorce'. It became the standard collocation in twentieth-century American speech."
+          },
+          {
+            "term": "hot flash",
+            "chinese": "潮热；阵发性潮红",
+            "ipa": "/ˈhɑt flæʃ/",
+            "originalMeaning": "A sudden wave of heat over the face and upper body, often with sweating and flushing, typical of menopause. American term; British English says 'hot flush'.",
+            "synonyms": [
+              "hot flush"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She keeps a little fan on her desk for when a hot flash hits during meetings.",
+              "Hot flashes woke him up next to his wife several times a night."
+            ],
+            "historicalEvolution": "'Flash' in its sense of a sudden brief burst combines with 'hot'. 'Hot flash' became the American form in the twentieth century, while British English kept 'hot flush'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɛ nə ˌpɔz",
-          "fastIpa": "ˈmɛnəˌpɔz",
-          "notes": "⚠️ 海报标音把词尾写成清音，已按美式重标 ˈmɛnəˌpɔz，pause 读 /pɔz/ 浊音收尾。"
+          "slowIpa": "/ˈmɛn.ə.ˌpɔz/",
+          "fastIpa": "/ˈmɛnəpɑz/",
+          "carefulSpeakerGuide": "Three syllables: MEN-uh-pawz, stress on MEN. The middle is a weak schwa. The ending is a voiced z sound, like 'pause', not s. Many Americans say the last vowel as ah: MEN-uh-pahz.",
+          "fastSpeechFeatures": [
+            "The middle o reduces fully to schwa.",
+            "With the cot-caught merger common in the US, -pause sounds like -pahz."
+          ],
+          "intonationAndChunking": "In 'going through MENopause' the phrase peaks on MEN; in 'menopause SYMPtoms' the stress shifts to SYMP.",
+          "keyDifference": "End with a buzzing z, not a hissing s, and keep the middle vowel weak."
         },
-        "usageNotes": "menopause 指永久停经这一阶段；停经前的过渡期叫 perimenopause（围绝经期）。与 menarche 成对：一个是初潮，一个是绝经。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "menopause",
+              "explanation": "Usually used without an article in American English: 'during menopause', 'after menopause', 'go through menopause' ('the menopause' is British). The adjective is 'menopausal': 'menopausal women', 'she's menopausal'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman in her early fifties at an office desk fanning her flushed face with a folder, a small desk fan and a glass of water beside her laptop, natural daylight from a window, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmɛnəpɑz/"
       }
     },
     {
       "id": "07",
       "word": "follicle",
       "chinese": "卵泡",
-      "ipa": "ˈfɑləkəl",
+      "ipa": "/ˈfɑlɪkl̩/",
       "image": "vocab/menstruation/07.webp",
       "analysis": {
-        "sense": "A small fluid-filled sac in the ovary that contains and matures an egg before ovulation.",
-        "definition": "The small sac in the ovary where an egg develops; each cycle, follicles grow and one usually releases its egg at ovulation. The word also means a hair follicle.",
-        "examples": [
-          "Each month, several follicles start to grow in the ovaries.",
-          "An ultrasound can show how the follicle is developing."
-        ],
-        "forms": [
-          "follicles"
-        ],
-        "wordFamily": [
-          {
-            "word": "follicular",
-            "pos": "adjective",
-            "chinese": "卵泡的；滤泡的"
-          }
-        ],
-        "synonyms": [
-          "ovarian follicle",
-          "sac"
-        ],
-        "antonyms": [
-          "ovary (the organ that contains follicles)"
-        ],
-        "confusables": [
-          "follicular"
-        ],
-        "history": "源自拉丁语 folliculus（小皮囊、小袋子），是 follis（风箱、皮袋）的指小形式；卵泡的形状正是一个装着卵细胞的小囊袋。",
-        "mnemonic": "follicle 的词源是『小皮袋』：卵泡就是卵巢里装着卵子的小囊袋，形状与词源完全对上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Follicle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生殖医学与备孕语境用词；它还有个日常义『毛囊』（hair follicle），护肤品广告里更常见。"
-        },
+        "translation": "卵泡；滤泡",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；美式首音节读 /fɑ/。",
+          "explanation": "Yes — 'follicle' is the normal medical word for this in American English; it is technical, heard mostly at fertility clinics, and in everyday talk more often refers to hair follicles.",
           "evidence": [
-            "美国生殖科超声报告里的 dominant follicle",
-            "护肤语境的 hair follicle（毛囊）"
+            "IVF and fertility doctors talk about 'follicle count' and 'follicle size' on ultrasound.",
+            "Hair and skin care ads use 'hair follicle' constantly, so many Americans know the word from that sense first.",
+            "The same term is standard in British medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "follicle",
+            "chinese": "卵泡；滤泡",
+            "ipa": "/ˈfɑlɪkəl/",
+            "originalMeaning": "A small fluid-filled sac in the ovary in which an egg matures before ovulation. More generally, any small anatomical sac or cavity, such as the root sheath of a hair.",
+            "synonyms": [
+              "ovarian follicle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ultrasound showed one follicle growing faster than the others.",
+              "Her fertility doctor said the follicles were almost big enough for egg retrieval."
+            ],
+            "historicalEvolution": "From Latin 'folliculus' (small bag), a diminutive of 'follis' (bellows, bag). It entered English in the 1600s for small sacs in plants and the body; the ovarian sense developed in the 1800s."
+          },
+          {
+            "term": "hair follicle",
+            "chinese": "毛囊",
+            "ipa": "/ˈhɛr ˌfɑlɪkəl/",
+            "originalMeaning": "The tiny pocket in the skin from which a hair grows.",
+            "synonyms": [
+              "follicle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Laser hair removal works by damaging the hair follicle.",
+              "The shampoo claims to unclog hair follicles, but I'm skeptical."
+            ],
+            "historicalEvolution": "Combines 'hair' with 'follicle' in its general anatomical sense; in common use since nineteenth-century anatomy."
+          },
+          {
+            "term": "follicle count",
+            "chinese": "卵泡计数",
+            "ipa": "/ˈfɑlɪkəl kaʊnt/",
+            "originalMeaning": "The number of follicles seen on an ovarian ultrasound, used as a sign of egg reserve. Fertility clinic term, often 'antral follicle count'.",
+            "synonyms": [
+              "antral follicle count",
+              "AFC"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her follicle count was lower than expected for her age.",
+              "The clinic checks your follicle count before starting IVF medication."
+            ],
+            "historicalEvolution": "A modern clinical compound that became routine with transvaginal ultrasound in fertility care from the 1980s onward."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɑ lə kəl",
-          "fastIpa": "ˈfɑləkəl",
-          "notes": "三音节，重音在第一音节；中间读弱化的 /lə/，别把每个音节都读满。"
+          "slowIpa": "/ˈfɑl.ɪ.kəl/",
+          "fastIpa": "/ˈfɑlɪkl̩/",
+          "carefulSpeakerGuide": "Three syllables: FAH-lih-kul, stress on the first. The first vowel is American ah, not oh. Use a clear light l in the middle and a dark l at the end with no extra vowel after it.",
+          "fastSpeechFeatures": [
+            "The ending is a syllabic dark l: -kl.",
+            "The middle i is short and quick, close to schwa."
+          ],
+          "intonationAndChunking": "In 'HAIR follicle' the stress falls on HAIR; in 'follicle COUNT' it moves to COUNT.",
+          "keyDifference": "Say American ah in the first syllable: FAH-lih-kul, not 'FOL-li-ko'."
         },
-        "usageNotes": "⚠️ 海报标音 [ˈfolıkel] 元音失真，已按美式 ˈfɑləkəl 重标。本主题取『卵泡』义；读到 hair follicle 时是『毛囊』，同一词两个义项。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "follicle",
+              "explanation": "Plural 'follicles'. Often modified by a noun in front: 'hair follicle', 'ovarian follicle', 'dominant follicle'. The adjective is 'follicular', as in 'follicular phase', the first half of the menstrual cycle."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a fertility clinic exam room, a doctor in a white coat pointing at a dark ultrasound monitor showing round dark circles, a woman patient watching from the exam table, dim clinical lighting with monitor glow, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfɑlɪkl̩/"
       }
     },
     {
       "id": "08",
       "word": "liner",
       "chinese": "护垫",
-      "ipa": "ˈlaɪnɚ",
+      "ipa": "/ˈlaɪnɚ/",
       "image": "vocab/menstruation/08.webp",
       "analysis": {
-        "sense": "Short for panty liner: a thin absorbent pad worn in underwear for light flow, spotting, or everyday freshness.",
-        "definition": "A thin, small pad — in full, a panty liner — worn for light menstrual flow, the first or last days of a period, or daily discharge protection.",
-        "examples": [
-          "She wears a liner on the last light day of her period.",
-          "Liners are thinner and smaller than regular pads."
-        ],
-        "forms": [
-          "liners"
-        ],
-        "wordFamily": [
-          {
-            "word": "line",
-            "pos": "verb",
-            "chinese": "给……加衬里"
-          },
-          {
-            "word": "panty liner",
-            "pos": "noun",
-            "chinese": "护垫（全称）"
-          }
-        ],
-        "synonyms": [
-          "panty liner",
-          "light pad"
-        ],
-        "antonyms": [
-          "tampon",
-          "thick pad"
-        ],
-        "confusables": [
-          "line"
-        ],
-        "history": "来自 line 的引申：liner 本指『衬里、内衬』，护垫就是贴在内裤里的一层薄衬垫，全称 panty liner 说的就是『内裤的衬垫』。",
-        "mnemonic": "liner 是内裤里的『衬层』：薄薄一层贴在内裤上，就是护垫。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Liner' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，美国超市货架与广告里 panty liner 是全称，口头常简称 liner；注意 liner 还有眼线笔、衬里等其他义项。"
-        },
+        "translation": "护垫；卫生护垫",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英都用 panty liner；美式读音词尾带儿化音 /nɚ/。",
+          "status": "american",
+          "explanation": "Yes — in this theme 'liner' is the everyday American short form of 'panty liner', printed on boxes and used in conversation, though the full 'panty liner' is clearer out of context.",
           "evidence": [
-            "美国超市货架标签 panty liners",
-            "日常句 I just use a liner on light days"
+            "US drugstore aisles stock 'pantiliners' or 'panty liners' next to pads and tampons, and brands label boxes 'liners'.",
+            "Women say 'I'll just wear a liner' for spotting or the last day of a period.",
+            "British English says 'panty liner' too, but 'pantyliner' as one word and the bare 'liner' are especially common on American packaging."
           ]
         },
+        "terms": [
+          {
+            "term": "liner",
+            "chinese": "护垫",
+            "ipa": "/ˈlaɪnɚ/",
+            "originalMeaning": "Short for panty liner: a very thin absorbent pad stuck inside underwear for light flow, spotting or daily discharge. In general English, any inner lining layer, such as a trash can liner.",
+            "synonyms": [
+              "panty liner",
+              "pantiliner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I always keep a couple of liners in my purse just in case.",
+              "On the last day of my period I just wear a liner instead of a pad."
+            ],
+            "historicalEvolution": "From the verb 'line' (to cover the inside of something), from Old English 'līn' (flax, linen) through the idea of cloth used as an inner layer. 'Liner' for an inner layer dates from the 1800s; the panty-liner sense came with the product in the 1970s and 1980s."
+          },
+          {
+            "term": "panty liner",
+            "chinese": "卫生护垫；护垫",
+            "ipa": "/ˈpænti ˌlaɪnɚ/",
+            "originalMeaning": "A thin, small disposable pad worn in underwear for light protection, as opposed to a thicker sanitary pad for heavier flow.",
+            "synonyms": [
+              "liner",
+              "pantiliner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The panty liners are on the bottom shelf, next to the maxi pads.",
+              "My doctor said spotting is normal and a panty liner should be enough."
+            ],
+            "historicalEvolution": "Formed from 'panty' (American for women's underpants) and 'liner'. The product and name were introduced by US brands in the 1970s and 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlaɪ nɚ",
-          "fastIpa": "ˈlaɪnɚ",
-          "notes": "⚠️ 海报标音 [ˈlamer] 把 /aɪ/ 误写成 /a/，已按美式重标 ˈlaɪnɚ。li- 读 /laɪ/ 大口双元音。"
+          "slowIpa": "/ˈlaɪ.nɚ/",
+          "fastIpa": "/ˈlaɪnɚ/",
+          "carefulSpeakerGuide": "Two syllables: LIE-ner, stress on the first. Start with a clear l, not n. The ending is an American r-colored vowel, not 'na'.",
+          "fastSpeechFeatures": [
+            "The final -er is a single r-colored vowel.",
+            "In 'panty liner', the t of panty is often dropped after n: PAN-ee LIE-ner."
+          ],
+          "intonationAndChunking": "In 'a PANty liner' the main stress is on PAN, as in most compound nouns.",
+          "keyDifference": "Keep l and n distinct and finish with American r: LIE-ner, not 'nai-na'."
         },
-        "usageNotes": "⚠️ 海报 IPA 误写，已订正。本主题的 liner 是 panty liner 的简称，指护垫；别与 eyeliner（眼线笔）混淆。护垫比卫生巾薄小，用于经量少的日子。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "liner",
+              "explanation": "Plural 'liners'. Used with 'wear' or 'use': 'wear a liner'. Out of context 'liner' can mean many things (ocean liner, eyeliner, trash can liner), so the full 'panty liner' is clearer when the topic is not already period products."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close shot of a woman's hand taking a small individually wrapped thin pad out of a makeup pouch in a public restroom, other toiletries visible in the pouch, soft overhead light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈlaɪnɚ/"
       }
     },
     {
       "id": "09",
       "word": "estrogen",
       "chinese": "雌激素",
-      "ipa": "ˈestrədʒən",
+      "ipa": "/ˈɛstrədʒən/",
       "image": "vocab/menstruation/09.webp",
       "analysis": {
-        "sense": "A group of female sex hormones, made mainly in the ovaries, that control the menstrual cycle, reproduction, and bone and heart health.",
-        "definition": "The primary female hormone family — including estradiol — that drives puberty, regulates periods, and supports pregnancy, bones, and the cardiovascular system.",
-        "examples": [
-          "Estrogen levels drop after menopause.",
-          "The pill contains estrogen and progestin."
-        ],
-        "forms": [
-          "estrogens"
-        ],
-        "wordFamily": [
-          {
-            "word": "estradiol",
-            "pos": "noun",
-            "chinese": "雌二醇"
-          },
-          {
-            "word": "estrogenic",
-            "pos": "adjective",
-            "chinese": "雌激素的；具雌激素活性的"
-          }
-        ],
-        "synonyms": [
-          "female hormone (informal)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "progesterone"
-        ],
-        "history": "源自希腊语 oistros（狂热、发情）加 -gen（产生者），原指让雌性动物进入发情期的物质；美式拼写 estrogen 去掉了英式 oestrogen 的 o，是美国医学出版的标准拼法。",
-        "mnemonic": "estrogen 是美式拼法（无 o）：记住美国医学写作一律 estrogen，不写 oestrogen。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Estrogen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，也是健康新闻里的日常词；美国人谈更年期、避孕药时直接说 estrogen。"
-        },
+        "translation": "雌激素",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写上是明确的美式形式：美国一律写 estrogen，英式拼写 oestrogen 在美国文本里不用。",
+          "explanation": "Yes — 'estrogen' is the American spelling and the normal word; British English writes 'oestrogen'.",
           "evidence": [
-            "美国药品与教科书统一拼写 estrogen",
-            "英式 oestrogen 与美式 estrogen 的拼写对照"
+            "US medical writing, drug labels and news use 'estrogen' without the British 'oe'.",
+            "Everyday phrases include 'estrogen levels', 'low estrogen', and 'hormone replacement therapy with estrogen'.",
+            "The pronunciation is the same in both varieties apart from the vowel of the first syllable."
           ]
         },
+        "terms": [
+          {
+            "term": "estrogen",
+            "chinese": "雌激素",
+            "ipa": "/ˈɛstrədʒən/",
+            "originalMeaning": "Any of a group of sex hormones, made mainly in the ovaries, that drive female puberty, regulate the menstrual cycle and help keep bones strong.",
+            "synonyms": [
+              "oestrogen",
+              "estradiol"
+            ],
+            "antonyms": [
+              "testosterone"
+            ],
+            "examples": [
+              "Her estrogen levels dropped sharply after the surgery.",
+              "Some birth control pills contain both estrogen and progestin."
+            ],
+            "historicalEvolution": "Coined in the 1920s from 'estrus' (the fertile period in animals, from Greek 'oistros', gadfly or frenzy) plus '-gen' (producing). American English simplified the spelling to 'estrogen'."
+          },
+          {
+            "term": "estrogen levels",
+            "chinese": "雌激素水平",
+            "ipa": "/ˈɛstrədʒən ˈlɛvəlz/",
+            "originalMeaning": "The amount of estrogen in the blood, which rises and falls across the menstrual cycle and drops at menopause.",
+            "synonyms": [
+              "estradiol levels"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Estrogen levels peak just before ovulation.",
+              "Falling estrogen levels can cause hot flashes and trouble sleeping."
+            ],
+            "historicalEvolution": "A standard collocation of 'estrogen' with 'levels', common since hormone blood tests became routine in the mid-twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈes trə dʒən",
-          "fastIpa": "ˈestrədʒən",
-          "notes": "⚠️ 海报标音 [ˈi:stradʒen] 首元音误写成长音 /i:/，已按美式重标 ˈɛstrədʒən，开头读短音 /ɛ/。"
+          "slowIpa": "/ˈɛs.trə.dʒən/",
+          "fastIpa": "/ˈɛstrədʒən/",
+          "carefulSpeakerGuide": "Three syllables: ES-truh-jun, stress on ES. The first vowel is short e as in 'bed'. The g is soft, like j in 'jam', not hard g. Both unstressed vowels are weak schwas.",
+          "fastSpeechFeatures": [
+            "The -tr- cluster sounds close to chr: ES-chruh-jun.",
+            "The last syllable may become a syllabic n: -jn."
+          ],
+          "intonationAndChunking": "In 'low ESTrogen' the stress lands on ES; in 'estrogen LEVels' the phrase peaks on LEV.",
+          "keyDifference": "Soften the g to j and stress only the first syllable: ES-truh-jun, not 'es-TRO-gen'."
         },
-        "usageNotes": "⚠️ 拼写注意：美式 estrogen 无 o，英式 oestrogen 有 o——这是本主题最典型的美式拼写词。estrogen 主导周期前半段，与 progesterone 成对出现。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "estrogen",
+              "explanation": "Usually no article and no plural: 'low estrogen', 'produce estrogen'. The plural 'estrogens' appears only in science for the group of related hormones. The adjective is 'estrogenic'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a doctor's office, a gynecologist in her fifties explaining a printed blood test result to a middle-aged woman across a desk, both leaning in, the paper's details out of focus, soft daylight, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɛstrədʒən/"
       }
     },
     {
       "id": "10",
       "word": "pad",
       "chinese": "卫生巾",
-      "ipa": "pæd",
+      "ipa": "/pæd/",
       "image": "vocab/menstruation/10.webp",
       "analysis": {
-        "sense": "In this theme: a sanitary pad — an absorbent pad worn in underwear to absorb menstrual blood.",
-        "definition": "Short for sanitary pad or menstrual pad: a disposable absorbent pad that sticks to underwear and absorbs period flow; the most common period product in the US.",
-        "examples": [
-          "She keeps a spare pad in her bag just in case.",
-          "Pads come in different lengths for day and night."
-        ],
-        "forms": [
-          "pads"
-        ],
-        "wordFamily": [
-          {
-            "word": "padded",
-            "pos": "adjective",
-            "chinese": "有衬垫的"
-          },
-          {
-            "word": "padding",
-            "pos": "noun",
-            "chinese": "衬垫；填充物"
-          }
-        ],
-        "synonyms": [
-          "sanitary pad",
-          "menstrual pad",
-          "sanitary napkin (older term)"
-        ],
-        "antonyms": [
-          "tampon",
-          "liner"
-        ],
-        "confusables": [
-          "padded (different word use)"
-        ],
-        "history": "pad 的来源不详，16 世纪起指『软垫、衬垫』；卫生巾就是一片吸水软垫，sanitary pad 的简称 pad 由此而来，形状义与词义完全吻合。",
-        "mnemonic": "pad 本义是『软垫』：卫生巾就是一片吸血的软垫，记住本义就不会忘这个简称。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Pad' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，美国人说卫生巾直接说 pad，全称 sanitary pad / menstrual pad；老一辈说法 sanitary napkin 已显过时。"
-        },
+        "translation": "卫生巾",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英日常都简称 pad；美式货架上 pads 是经期用品区的核心词。",
+          "status": "american",
+          "explanation": "Yes — in the context of periods, Americans simply say 'pad'; British English more often says 'sanitary towel'.",
           "evidence": [
-            "美国超市里常说 a pack of pads",
-            "日常句 Do you have a pad I can borrow?"
+            "US women say 'Do you have a pad?' or 'I need to change my pad'.",
+            "American stores label the shelf 'Pads' and sell 'maxi pads' and 'overnight pads'.",
+            "'Sanitary napkin' is the older, formal American term, now mostly on restroom vending machines; 'sanitary towel' is British."
           ]
         },
+        "terms": [
+          {
+            "term": "pad",
+            "chinese": "卫生巾",
+            "ipa": "/pæd/",
+            "originalMeaning": "Short for sanitary pad: a disposable absorbent strip that sticks to underwear and soaks up menstrual blood. In general English, any soft cushioning piece or a notepad.",
+            "synonyms": [
+              "sanitary pad",
+              "sanitary napkin",
+              "maxi pad"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you have a pad I could borrow? Mine just started.",
+              "I switched to pads with wings because they don't shift around."
+            ],
+            "historicalEvolution": "'Pad' meant a soft cushion or stuffing from the 1500s, of uncertain origin, possibly from Low German. The menstrual sense grew from 'sanitary pad' in the twentieth century as disposable products replaced cloth."
+          },
+          {
+            "term": "maxi pad",
+            "chinese": "加厚卫生巾；夜用卫生巾",
+            "ipa": "/ˈmæksi ˌpæd/",
+            "originalMeaning": "A thicker, longer pad for heavy flow or overnight use, as opposed to a thin 'ultra' pad or a liner. American term.",
+            "synonyms": [
+              "overnight pad"
+            ],
+            "antonyms": [
+              "panty liner"
+            ],
+            "examples": [
+              "I keep maxi pads for the first two nights of my period.",
+              "The nurse gave her a maxi pad after the procedure."
+            ],
+            "historicalEvolution": "Formed with 'maxi' (large, from 'maximum'), a prefix popular in the 1960s and 1970s, and 'pad'. The term spread with American brands in the 1970s."
+          },
+          {
+            "term": "change one's pad",
+            "chinese": "换卫生巾",
+            "ipa": "/tʃeɪndʒ wʌnz pæd/",
+            "originalMeaning": "To remove a used pad and put on a fresh one.",
+            "synonyms": [
+              "put on a fresh pad"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You should change your pad every four to six hours.",
+              "She ran to the restroom between classes to change her pad."
+            ],
+            "historicalEvolution": "Uses 'change' in its everyday sense of replacing one item with a fresh one, as in 'change a diaper'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pæd",
-          "fastIpa": "pæd",
-          "notes": "单音节，读 /pæd/，嘴巴张大发 æ，别读成『派德』。"
+          "slowIpa": "/pæd/",
+          "fastIpa": "/pæd/",
+          "carefulSpeakerGuide": "One syllable with the wide American a of 'cat', made with the jaw dropped and lips spread. End with a voiced d, and make the vowel slightly longer because the final consonant is voiced.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased at the end of a phrase.",
+            "In 'a pad I could', the d links to the next vowel."
+          ],
+          "intonationAndChunking": "In 'a MAXi pad' the compound stress falls on MAX; in 'change your PAD' the phrase ends with a fall on PAD.",
+          "keyDifference": "Use the wide American æ and a voiced d so it does not sound like 'ped' or 'pat'."
         },
-        "usageNotes": "⚠️ 海报标音中的 æ 在原图上字形易误读，本卡按标准美式 pæd 收录。pad 义项很多（本子、垫子、公寓），本主题专指 sanitary pad（卫生巾），比 liner 厚、吸收量大。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pad",
+              "explanation": "Plural 'pads'. Verbs: 'wear', 'use', 'change', 'put on'. Common modifiers: 'maxi', 'overnight', 'ultra-thin', 'with wings'. Out of context 'pad' can mean a notepad, a cushion or slang for an apartment."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a drugstore aisle, a teenage girl reaching for a plain package of sanitary pads on a well-stocked shelf, her mother beside her holding a shopping basket, bright store lighting, medium shot from the side, packaging unbranded. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/pæd/"
       }
     },
     {
       "id": "11",
       "word": "progesterone",
       "chinese": "孕激素",
-      "ipa": "proʊˈdʒestəˌroʊn",
+      "ipa": "/prəˈdʒɛstəroʊn/",
       "image": "vocab/menstruation/11.webp",
       "analysis": {
-        "sense": "A female hormone made mainly by the ovaries after ovulation that prepares the uterus for pregnancy and helps maintain it.",
-        "definition": "The hormone that thickens the uterine lining after ovulation and supports early pregnancy; low or mistimed levels can affect fertility and cycles.",
-        "examples": [
-          "Progesterone rises after ovulation.",
-          "The doctor checked her progesterone level on day 21."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "progestin",
-            "pos": "noun",
-            "chinese": "孕激素类药物；黄体酮类制剂"
-          },
-          {
-            "word": "estrogen",
-            "pos": "noun",
-            "chinese": "雌激素"
-          }
-        ],
-        "synonyms": [
-          "progestogen (class term)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "estrogen"
-        ],
-        "history": "20 世纪命名：pro-（支持）加 gestation（妊娠）加 sterone（甾体激素词尾），字面是『支持妊娠的甾体激素』；它最核心的生理任务正是为受精卵着床做准备。",
-        "mnemonic": "progesterone = pro（支持）+ gestation（怀孕）：名字本身就写着它的工作——保胎的激素。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Progesterone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与生育健康术语；备孕人群口语里也高频，常与 estrogen 成对出现。"
-        },
+        "translation": "孕酮；黄体酮",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；美式读音中两个 o 都读 /oʊ/。",
+          "explanation": "Yes — 'progesterone' is the standard word in American English, used by doctors and by patients discussing fertility, pregnancy or hormone therapy.",
           "evidence": [
-            "美国生殖科常写 progesterone levels",
-            "保胎语境的 progesterone supplement"
+            "Fertility patients talk about 'progesterone levels' and 'progesterone shots' or 'suppositories'.",
+            "American doctors distinguish natural 'progesterone' from synthetic 'progestin' in birth control.",
+            "The term is identical in British and American medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "progesterone",
+            "chinese": "孕酮；黄体酮",
+            "ipa": "/proʊˈdʒɛstəˌroʊn/",
+            "originalMeaning": "A hormone made mainly by the ovary after ovulation that thickens the lining of the uterus to prepare for and support pregnancy.",
+            "synonyms": [
+              "P4"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her doctor checked her progesterone a week after ovulation.",
+              "During IVF she had to take progesterone every night for ten weeks."
+            ],
+            "historicalEvolution": "Coined in 1935 by blending 'progestin' (a name for the hormone, from 'pro-' plus 'gestation') with 'sterone' from chemical names such as 'luteosterone'. It names the hormone that favors gestation."
+          },
+          {
+            "term": "progestin",
+            "chinese": "合成孕激素；孕激素类药物",
+            "ipa": "/proʊˈdʒɛstɪn/",
+            "originalMeaning": "A synthetic hormone that acts like progesterone, used in most birth control pills, IUDs and implants.",
+            "synonyms": [
+              "synthetic progesterone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The hormonal IUD releases a small amount of progestin.",
+              "A progestin-only pill is an option if you can't take estrogen."
+            ],
+            "historicalEvolution": "From 'pro-' plus 'gestation' plus '-in', first used in the 1930s for the hormone itself; American usage later narrowed it to synthetic versions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "proʊ ˈdʒes tə ˌroʊn",
-          "fastIpa": "proʊˈdʒestəˌroʊn",
-          "notes": "重音在第二音节 -ges-；首尾两个 o 美式都读 /oʊ/，别按英式弱读。"
+          "slowIpa": "/proʊ.ˈdʒɛs.tə.ˌroʊn/",
+          "fastIpa": "/prəˈdʒɛstəroʊn/",
+          "carefulSpeakerGuide": "Four syllables: pro-JES-tuh-rone, main stress on JES, lighter stress on rone. The g is soft, like j. The t before the weak schwa is a real t here because it follows s.",
+          "fastSpeechFeatures": [
+            "The first syllable often reduces to pruh-.",
+            "The ending -rone keeps its full oh vowel because of secondary stress."
+          ],
+          "intonationAndChunking": "In 'low proGESterone' the peak is on JES; in 'progesterone SHOTS' the phrase stress moves to SHOTS.",
+          "keyDifference": "Stress JES, not the first or last syllable, and make the g soft."
         },
-        "usageNotes": "⚠️ 海报标音音节错位，已按美式 proʊˈdʒɛstəˌroʊn 重标。progesterone 在排卵后升高，它的下降正是月经来潮的触发信号，与 estrogen 成对记。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "progesterone",
+              "explanation": "Normally used without an article: 'take progesterone', 'progesterone levels'. When it means a dose form you count the form, not the hormone: 'progesterone shots', 'progesterone suppositories'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman at a kitchen counter at night preparing a small injection, a sharps container and a vial on a clean paper towel, her partner standing beside her for support, warm overhead light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/prəˈdʒɛstəroʊn/"
       }
     },
     {
       "id": "12",
       "word": "tampon",
       "chinese": "卫生棉条",
-      "ipa": "ˈtæmˌpɑn",
+      "ipa": "/ˈtæmpɑn/",
       "image": "vocab/menstruation/12.webp",
       "analysis": {
-        "sense": "A plug of absorbent material inserted into the vagina to absorb menstrual blood before it leaves the body.",
-        "definition": "A small, dense cylinder of absorbent material placed inside the vagina during a period; it absorbs flow internally and is removed by a string.",
-        "examples": [
-          "She prefers tampons when she goes swimming.",
-          "Remember to change your tampon every four to eight hours."
-        ],
-        "forms": [
-          "tampons"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "menstrual tampon",
-          "internal period product"
-        ],
-        "antonyms": [
-          "pad",
-          "liner"
-        ],
-        "confusables": [
-          "tamper (different word)"
-        ],
-        "history": "源自法语 tampon（塞子、栓），本义就是『堵住的塞子』；卫生棉条正是内置吸收的栓状物，词义来自其形状与用法。",
-        "mnemonic": "tampon 在法语里就是『塞子』：内置式的棉条，本质是一个会吸水的塞子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Tampon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语通用词，美国女性经期用品三件套之一（pad / tampon / cup）；使用时长的安全提醒（4–8 小时更换）常与它一起出现。"
-        },
+        "translation": "卫生棉条",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用日常词；美式读音词尾 -pon 读 /pɑn/。",
+          "status": "american",
+          "explanation": "Yes — 'tampon' is the ordinary word in American English and is very common in the US, where tampons are a mainstream period product.",
           "evidence": [
-            "美国药房货架上的 tampons 区",
-            "安全提示 change your tampon regularly"
+            "Everyday phrases: 'Do you have a tampon?', 'put in a tampon', 'tampons with applicators'.",
+            "US boxes and ads describe absorbencies as 'light', 'regular', 'super' and 'super plus'.",
+            "Applicator tampons dominate the American market, so 'applicator' is part of everyday talk about them."
           ]
         },
+        "terms": [
+          {
+            "term": "tampon",
+            "chinese": "卫生棉条",
+            "ipa": "/ˈtæmpɑn/",
+            "originalMeaning": "A small plug of absorbent cotton or rayon inserted into the vagina to absorb menstrual blood, removed by pulling a string.",
+            "synonyms": [
+              "menstrual tampon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I use tampons when I swim, so I don't have to sit out at the pool.",
+              "Don't leave a tampon in for more than eight hours."
+            ],
+            "historicalEvolution": "From French 'tampon' (plug, stopper), a variant of 'tapon', of Germanic origin. English used it for surgical plugs from the 1840s; the commercial menstrual tampon appeared in the US in the 1930s."
+          },
+          {
+            "term": "toxic shock syndrome",
+            "chinese": "中毒性休克综合征",
+            "ipa": "/ˈtɑksɪk ˈʃɑk ˌsɪndroʊm/",
+            "originalMeaning": "A rare, dangerous bacterial illness linked to leaving high-absorbency tampons in too long; boxes warn about it, often as TSS.",
+            "synonyms": [
+              "TSS"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The warning on the box says to change your tampon often to avoid toxic shock syndrome.",
+              "Toxic shock syndrome made headlines in the US in 1980."
+            ],
+            "historicalEvolution": "Named in 1978 by American doctors; the name became widely known after a 1980 outbreak tied to a super-absorbent tampon brand."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtæm ˌpɑn",
-          "fastIpa": "ˈtæmˌpɑn",
-          "notes": "两音节，重音在第一音节；tam 读 /tæm/ 张口 æ，pon 读 /pɑn/ 弱化。"
+          "slowIpa": "/ˈtæm.pɑn/",
+          "fastIpa": "/ˈtæmpɑn/",
+          "carefulSpeakerGuide": "Two syllables: TAM-pahn, stress on the first. The first vowel is wide American a, as in 'cat'. The second is a full ah, not the French nasal vowel. End clearly with n.",
+          "fastSpeechFeatures": [
+            "The m and p join smoothly with lips closed: TAM-pahn.",
+            "The second vowel stays full rather than reducing to schwa."
+          ],
+          "intonationAndChunking": "In 'Do you have a TAMpon?' the question rises after the stressed TAM.",
+          "keyDifference": "Say the American TAM-pahn with a final n, not a French-style nasal ending."
         },
-        "usageNotes": "⚠️ 海报标音把词尾误写成 /pun/，已按美式 ˈtæmˌpɑn 订正。tampon 是内置式，与外置的 pad、护垫 liner 区分：游泳时常用 tampon。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tampon",
+              "explanation": "Plural 'tampons'. Verbs: 'use', 'put in', 'insert', 'take out', 'change'. 'Put in a tampon' is everyday; 'insert' is formal or used on instructions."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of two teenage girls at a school locker, one discreetly passing a small wrapped tampon to the other, both relaxed, a hallway of lockers behind them, natural indoor light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈtæmpɑn/"
       }
     },
     {
       "id": "13",
       "word": "bloating",
       "chinese": "腹胀",
-      "ipa": "ˈbloʊtɪŋ",
+      "ipa": "/ˈbloʊɾɪŋ/",
       "image": "vocab/menstruation/13.webp",
       "analysis": {
-        "sense": "A swollen, tight feeling in the belly, often from gas or water retention; a very common symptom before and during a period.",
-        "definition": "The uncomfortable fullness and swelling of the abdomen caused by gas or fluid; before a period, hormonal changes make bloating especially common.",
-        "examples": [
-          "Bloating a few days before my period is totally normal.",
-          "Cutting back on salt helps with the bloating."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "bloat",
-            "pos": "verb",
-            "chinese": "膨胀；使腹胀"
-          },
-          {
-            "word": "bloated",
-            "pos": "adjective",
-            "chinese": "腹胀的；肿胀的"
-          }
-        ],
-        "synonyms": [
-          "swollen belly",
-          "water retention (related cause)"
-        ],
-        "antonyms": [
-          "cramp (a different period symptom)"
-        ],
-        "confusables": [
-          "bleeding (look-alike in this theme)"
-        ],
-        "history": "来自古诺斯语 blautr（柔软、湿润）经中古英语 blouten 演变，原指『泡软膨胀』；肚子像泡发的面团一样鼓起来，就是 bloating 的画面。",
-        "mnemonic": "bloating 的画面是『泡胀』：肚子像吸了水的海绵鼓起来、紧绷绷的，就是腹胀。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Bloating' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，谈经前症状时美国人常说 I feel so bloated；名词 bloating 与形容词 bloated 都常用。"
-        },
+        "translation": "腹胀；胀气",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用日常词；美式读音 oa 读双元音 /oʊ/。",
+          "status": "american",
+          "explanation": "Yes — 'bloating' is the ordinary American word for this feeling, used freely in conversation, on medicine labels and in period-symptom lists.",
           "evidence": [
-            "美国健康内容里常写 period bloating",
-            "日常句 I feel bloated before my period"
+            "Over-the-counter boxes list 'bloating' as a symptom relieved.",
+            "People say 'I'm so bloated' as often as 'I have bloating'.",
+            "Period symptom lists in the US routinely name 'cramps, bloating, and mood swings' together."
           ]
         },
+        "terms": [
+          {
+            "term": "bloating",
+            "chinese": "腹胀；胀气",
+            "ipa": "/ˈbloʊtɪŋ/",
+            "originalMeaning": "An uncomfortable feeling of fullness and swelling in the belly, caused by gas or by water retention, as often happens before a period.",
+            "synonyms": [
+              "abdominal swelling",
+              "water retention"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I get really bad bloating a few days before my period.",
+              "Carbonated drinks always give me bloating on long flights."
+            ],
+            "historicalEvolution": "From the verb 'bloat' (to swell), from an older adjective 'blout' (soft, puffy), probably of Old Norse origin. The noun 'bloating' for abdominal discomfort became common in twentieth-century medical and everyday use."
+          },
+          {
+            "term": "feel bloated",
+            "chinese": "感觉肚子胀",
+            "ipa": "/fil ˈbloʊtɪd/",
+            "originalMeaning": "To feel swollen and too full in the stomach. The most common way Americans describe the symptom.",
+            "synonyms": [
+              "feel puffy",
+              "feel stuffed"
+            ],
+            "antonyms": [
+              "feel light"
+            ],
+            "examples": [
+              "I feel bloated, so I'm wearing my stretchy jeans today.",
+              "Salty takeout always makes me feel bloated the next morning."
+            ],
+            "historicalEvolution": "The adjective 'bloated' (swollen) has existed since the 1600s; 'feel bloated' became the everyday symptom phrase in modern American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbloʊ tɪŋ",
-          "fastIpa": "ˈbloʊtɪŋ",
-          "notes": "⚠️ 海报标音 [ˈbleotɪŋ] 元音错位，已按美式 ˈbloʊtɪŋ 重标，oa 读 /oʊ/ 滑动双元音。"
+          "slowIpa": "/ˈbloʊ.tɪŋ/",
+          "fastIpa": "/ˈbloʊɾɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: BLOH-ting, stress on the first. The oh glides from o to u. Keep the bl cluster tight with no vowel between b and l. End on ng, not n plus g.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: BLOH-ding.",
+            "In 'bloated' the t also flaps: BLOH-did."
+          ],
+          "intonationAndChunking": "In 'cramps and BLOATing' the list ends with a fall on BLOAT; in 'I feel so BLOATed' the stress lands on BLOAT.",
+          "keyDifference": "Flap the t and glide the vowel: BLOH-ding, not 'bu-LO-ting'."
         },
-        "usageNotes": "⚠️ 海报 IPA 已订正。bloating 是经前最常见症状之一，常与 cramp 一起出现但不是一回事：bloating 是胀，cramp 是绞痛。形容词 bloated 使用频率更高。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "bloating",
+              "explanation": "No plural and usually no article: 'I have bloating', 'relieves bloating'. The verb is 'bloat' and the adjective 'bloated'; in speech the adjective is more common: 'I'm bloated'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman standing in a bedroom in front of a mirror, one hand pressed on her slightly swollen belly over her shirt, an uncomfortable expression, soft morning light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈbloʊɾɪŋ/"
       }
     },
     {
       "id": "14",
       "word": "cervix",
       "chinese": "宫颈",
-      "ipa": "ˈsɝvɪks",
+      "ipa": "/ˈsɝvɪks/",
       "image": "vocab/menstruation/14.webp",
       "analysis": {
-        "sense": "The narrow lower part of the uterus that opens into the vagina; it is the part screened by a Pap smear.",
-        "definition": "The neck-like passage at the bottom of the uterus connecting it to the vagina, which dilates during childbirth and is checked for cancer with a Pap test.",
-        "examples": [
-          "The Pap smear takes cells from the cervix.",
-          "The cervix dilates to ten centimeters during labor."
-        ],
-        "forms": [
-          "cervixes",
-          "cervices"
-        ],
-        "wordFamily": [
-          {
-            "word": "cervical",
-            "pos": "adjective",
-            "chinese": "宫颈的；颈部的"
-          },
-          {
-            "word": "cervical cancer",
-            "pos": "noun",
-            "chinese": "宫颈癌"
-          }
-        ],
-        "synonyms": [
-          "neck of the uterus"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cervical"
-        ],
-        "history": "源自拉丁语 cervix（脖子），因为宫颈是子宫细长的『颈部』；同一个词根也用在颈椎（cervical spine）上，所以 cervical 既可指宫颈也可指脖子，靠语境区分。",
-        "mnemonic": "cervix 在拉丁语里就是『脖子』：宫颈就是子宫的脖子，细而关键。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Cervix' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，宫颈癌筛查语境里是核心词；美国女性对 Pap smear 查 cervix 这一语境非常熟悉。"
-        },
+        "translation": "子宫颈；宫颈",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；美式读音带儿化音 /sɝ/。",
+          "explanation": "Yes — 'cervix' is the standard American word for this organ, used by doctors and in everyday talk about Pap smears and childbirth.",
           "evidence": [
-            "美国妇科术语 cervical screening / Pap smear",
-            "HPV 疫苗宣传里的 cervical cancer（宫颈癌）"
+            "American women hear it at routine 'Pap smear' or 'Pap test' visits and HPV vaccine discussions.",
+            "Childbirth talk uses it constantly: 'My cervix was five centimeters dilated'.",
+            "The adjective 'cervical' appears in 'cervical cancer' and 'cervical mucus'."
           ]
         },
+        "terms": [
+          {
+            "term": "cervix",
+            "chinese": "子宫颈；宫颈",
+            "ipa": "/ˈsɝvɪks/",
+            "originalMeaning": "The narrow, neck-like lower end of the uterus that opens into the vagina and widens during childbirth. Literally 'neck' in anatomy.",
+            "synonyms": [
+              "uterine cervix"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse said my cervix hadn't started dilating yet.",
+              "During a Pap test, the doctor collects a few cells from the cervix."
+            ],
+            "historicalEvolution": "From Latin 'cervix' (neck). English anatomy borrowed it in the 1700s for neck-like parts; the sense of the uterine cervix became the dominant one."
+          },
+          {
+            "term": "Pap smear",
+            "chinese": "宫颈涂片检查；巴氏涂片",
+            "ipa": "/ˈpæp ˌsmɪr/",
+            "originalMeaning": "A routine screening test in which cells are gently scraped from the cervix and checked for early signs of cancer.",
+            "synonyms": [
+              "Pap test",
+              "cervical screening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm due for a Pap smear at my next checkup.",
+              "Her Pap smear came back abnormal, so she needed a follow-up."
+            ],
+            "historicalEvolution": "Named after Greek-American doctor George Papanicolaou, who developed the test in the 1920s to 1940s. 'Pap smear' is the American term; Britain calls it a 'smear test' or 'cervical screening'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɝ vɪks",
-          "fastIpa": "ˈsɝvɪks",
-          "notes": "⚠️ 海报标音 [ˈsstvɪks] 字符严重失真，已按美式 ˈsɝvɪks 重标，首音节带儿化音。"
+          "slowIpa": "/ˈsɝ.vɪks/",
+          "fastIpa": "/ˈsɝvɪks/",
+          "carefulSpeakerGuide": "Two syllables: SUR-viks, stress on the first. The first vowel is a strong American r-colored sound, as in 'service'. Make a true v, not w, and end with ks.",
+          "fastSpeechFeatures": [
+            "The first syllable is a single r-colored vowel: sɝ.",
+            "The final ks stays crisp even at speed."
+          ],
+          "intonationAndChunking": "In 'the CERvix' the stress is on CER; in 'cervical CANcer' the phrase stress moves to CAN.",
+          "keyDifference": "Make a strong American r in the first syllable and a real v: SUR-viks, not 'se-wei-ke-si'."
         },
-        "usageNotes": "⚠️ 海报 IPA 严重失真，已订正。cervix 是子宫的出口通道：经血经宫颈流出，分娩时宫颈扩张（医生说的『开指』就是它）。复数可写 cervices。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cervix",
+              "explanation": "Usually singular with 'the' or a possessive: 'the cervix', 'her cervix'. Plural 'cervices' in medicine, sometimes 'cervixes'. The adjective is 'cervical', which can also refer to the neck of the spine ('cervical spine')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a gynecologist's exam room, a friendly female doctor sitting on a stool talking with a patient in a gown on the exam table, a speculum tray covered on the counter, bright clean lighting, medium wide shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsɝvɪks/"
       }
     },
     {
       "id": "15",
       "word": "cramp",
       "chinese": "痉挛；绞痛",
-      "ipa": "kræmp",
+      "ipa": "/kræmp/",
       "image": "vocab/menstruation/15.webp",
       "analysis": {
-        "sense": "A sudden, painful tightening of a muscle that locks up and will not relax for a few seconds or minutes — in the leg, foot, or stomach.",
-        "definition": "A sharp pain caused by a muscle contracting involuntarily; as a verb, 'my leg cramped up' describes the same event.",
-        "examples": [
-          "I woke up with a terrible cramp in my calf.",
-          "She gets stomach cramps before her period."
-        ],
-        "forms": [
-          "cramps",
-          "cramped",
-          "cramping"
-        ],
-        "wordFamily": [
-          {
-            "word": "crampy",
-            "pos": "adjective",
-            "chinese": "绞痛的；痉挛似的"
-          }
-        ],
-        "synonyms": [
-          "spasm",
-          "charley horse"
-        ],
-        "antonyms": [
-          "relaxation",
-          "relief"
-        ],
-        "confusables": [
-          "stitch"
-        ],
-        "history": "源自古法语 crampe、再往前是日耳曼语的『弯曲、钩住』词根（与 crumb 的弯曲义同族）；肌肉像被钩子钩住一样猛地缩紧，就是 cramp 的画面。",
-        "mnemonic": "cramp 的根是『钩住』：肌肉像被钩子猛地钩紧、松不开，就是抽筋。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Cramp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；美国人腿抽筋口语里还常说 charley horse（专指大腿抽筋）。"
-        },
+        "translation": "痉挛；痛经",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；period cramps（痛经抽痛）是美国女性健康语境的固定说法。",
+          "status": "american",
+          "explanation": "Yes — Americans say 'cramps', usually plural, for period pain, and 'a cramp' for a sudden muscle spasm in the leg or foot.",
           "evidence": [
-            "美国人常说 I have a cramp in my leg",
-            "药房里的 leg cramp relief 产品"
+            "'I have cramps' or 'my cramps are killing me' is understood as period pain without saying 'menstrual'.",
+            "Pain relievers are marketed in the US for 'menstrual cramps'.",
+            "For legs, Americans say 'a leg cramp' or 'a charley horse'; British English also says 'cramp' without an article."
           ]
         },
+        "terms": [
+          {
+            "term": "cramp",
+            "chinese": "痉挛；绞痛",
+            "ipa": "/kræmp/",
+            "originalMeaning": "A sudden, painful, involuntary tightening of a muscle; in the plural, the aching pain in the lower belly that comes with a period.",
+            "synonyms": [
+              "spasm",
+              "charley horse"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I woke up at 3 a.m. with a cramp in my calf.",
+              "Her cramps were so bad she took two ibuprofen and went back to bed."
+            ],
+            "historicalEvolution": "From Middle Dutch or Middle Low German 'krampe', related to a word meaning bent or crooked, entering English through Old French 'crampe' in the 1300s. The plural for period pain is a twentieth-century everyday use."
+          },
+          {
+            "term": "menstrual cramps",
+            "chinese": "痛经",
+            "ipa": "/ˈmɛnstruəl kræmps/",
+            "originalMeaning": "Throbbing or aching pain in the lower abdomen just before and during a period, caused by contractions of the uterus.",
+            "synonyms": [
+              "period cramps",
+              "dysmenorrhea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Exercise can actually ease menstrual cramps for some people.",
+              "The box says it relieves headaches, backaches and menstrual cramps."
+            ],
+            "historicalEvolution": "A combination of 'menstrual' and 'cramps' that became the standard neutral term in American medicine and advertising in the twentieth century."
+          },
+          {
+            "term": "cramp up",
+            "chinese": "抽筋；突然痉挛",
+            "ipa": "/kræmp ˈʌp/",
+            "originalMeaning": "Of a muscle or a person, to be seized by a cramp suddenly. Informal phrasal verb.",
+            "synonyms": [
+              "seize up",
+              "tighten up"
+            ],
+            "antonyms": [
+              "loosen up"
+            ],
+            "examples": [
+              "My leg cramped up halfway through the race.",
+              "Stretch before you swim so you don't cramp up in the water."
+            ],
+            "historicalEvolution": "The verb 'cramp' (to affect with a cramp) dates from the 1500s; adding the intensifying particle 'up' is a modern American pattern, as in 'tense up'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kræmp",
-          "fastIpa": "kræmp",
-          "notes": "单音节；a 读 /æ/ 大口音，mp 收尾要闭紧，别读成『克兰普』加元音。"
+          "slowIpa": "/kræmp/",
+          "fastIpa": "/kræmp/",
+          "carefulSpeakerGuide": "One syllable. Start with a tight kr cluster with no vowel between k and r. The vowel is the wide American a of 'cat'. Close the lips for m and release a light p; for the plural, add a quick s: kramps.",
+          "fastSpeechFeatures": [
+            "In 'cramps', the p is often barely released before s.",
+            "In 'cramped up' the p and t blend and link into 'up': KRAMP-tup."
+          ],
+          "intonationAndChunking": "In 'I have CRAMPS' the sentence ends with a fall on CRAMPS; in 'my leg cramped UP' the particle UP gets stress.",
+          "keyDifference": "Keep kr and mp as tight clusters without added vowels: kræmp, not 'ke-lan-pu'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『痉挛』（那是肌肉收缩的动作本身）；本词的完整 gloss 应为『痉挛；抽筋痛』，痛感义不能漏。cramp 与 stitch 的区别：cramp 是肌肉自己缩紧，stitch 是运动时肋下岔气痛。 在《月经》主题里，cramp 主要指经期痉挛性绞痛，常说 period cramps。"
+        "grammar": {
+          "structure": "Countable noun; also a verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cramp",
+              "explanation": "Singular for one spasm ('a cramp in my foot'), plural 'cramps' for period pain ('I have cramps'). The verb 'cramp' or 'cramp up' describes the muscle seizing. The adjective 'cramped' means having too little space, a different sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman lying on her side on a bed, knees drawn up, pressing a hot water bottle against her lower belly, eyes closed in pain, a glass of water and a pill bottle on the nightstand, soft dim bedroom light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kræmp/"
       }
     },
     {
       "id": "16",
       "word": "uterus",
       "chinese": "子宫",
-      "ipa": "ˈjutərəs",
+      "ipa": "/ˈjuɾɚəs/",
       "image": "vocab/menstruation/16.webp",
       "analysis": {
-        "sense": "The hollow, muscular organ in a woman's pelvis where a baby develops during pregnancy; also called the womb in everyday language.",
-        "definition": "The pear-shaped organ whose lining is shed each month during menstruation and which holds and nourishes a fetus during pregnancy.",
-        "examples": [
-          "The ultrasound showed a healthy uterus.",
-          "A fetus grows inside the uterus for about nine months."
-        ],
-        "forms": [
-          "uteri",
-          "uteruses"
-        ],
-        "wordFamily": [
-          {
-            "word": "uterine",
-            "pos": "adjective",
-            "chinese": "子宫的"
-          },
-          {
-            "word": "womb",
-            "pos": "noun",
-            "chinese": "子宫（日常说法）"
-          }
-        ],
-        "synonyms": [
-          "womb"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "uterine"
-        ],
-        "history": "源自拉丁语 uterus（子宫、腹部），是解剖学沿用至今的正式名；它的形容词 uterine 来自同根，日常同义词 womb 则来自古英语，两个词在美国英语里分工明确：报告写 uterus，聊天说 womb。",
-        "mnemonic": "uterus 是报告用词，womb 是聊天用词：同一个器官，两种场合。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Uterus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖学正式术语；日常口语美国人多说 womb，但就诊和检查报告一律 uterus / uterine。"
-        },
+        "translation": "子宫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；美式读音首音节 /ju/ 带 y 音。",
+          "explanation": "Yes — 'uterus' is the normal word in American English for this organ in medical and neutral talk; 'womb' is used in emotional, literary or pregnancy-related contexts.",
           "evidence": [
-            "美国医学资料里常写 uterus and ovaries",
-            "日常怀孕话题里更常说 the womb"
+            "Doctors, sex-ed classes and health sites say 'uterus' and 'uterine lining'.",
+            "'Womb' appears in phrases like 'in the womb' and in religious or poetic language.",
+            "Both words are shared with British English with the same split in register."
           ]
         },
+        "terms": [
+          {
+            "term": "uterus",
+            "chinese": "子宫",
+            "ipa": "/ˈjutərəs/",
+            "originalMeaning": "The hollow, muscular, pear-shaped organ in the female pelvis where a fetus grows; its lining is shed each month during a period. Neutral and medical.",
+            "synonyms": [
+              "womb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ultrasound showed the baby's position in the uterus.",
+              "She had surgery to remove fibroids from her uterus."
+            ],
+            "historicalEvolution": "Borrowed directly from Latin 'uterus' (womb, belly) in the 1600s by English medical writers. It gradually replaced 'womb' in scientific use while 'womb' stayed in everyday and literary speech."
+          },
+          {
+            "term": "uterine lining",
+            "chinese": "子宫内膜",
+            "ipa": "/ˈjutərɪn ˈlaɪnɪŋ/",
+            "originalMeaning": "The inner layer of the uterus that thickens each cycle and is shed as menstrual blood if no pregnancy occurs. Medical name: endometrium.",
+            "synonyms": [
+              "endometrium",
+              "lining of the uterus"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Your period is your body shedding the uterine lining.",
+              "The doctor wanted the uterine lining to be thick enough before the embryo transfer."
+            ],
+            "historicalEvolution": "Combines the adjective 'uterine' (from Latin 'uterinus') with 'lining'. Common in patient education materials since the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈju tə rəs",
-          "fastIpa": "ˈjutərəs",
-          "notes": "重音在第一音节；u 读长音 /ju/，中间音节轻读带过。"
+          "slowIpa": "/ˈju.tə.rəs/",
+          "fastIpa": "/ˈjuɾɚəs/",
+          "carefulSpeakerGuide": "Three syllables: YOO-tuh-rus, stress on YOO. Begin with a y glide, as in 'you'. The two unstressed syllables are weak schwas, and the ending is a voiceless s.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: YOO-duh-rus.",
+            "The middle often merges into an r-colored vowel: YOO-der-us."
+          ],
+          "intonationAndChunking": "In 'the UTerus' the stress is on U; in 'uterine LINing' the phrase stress moves to LIN.",
+          "keyDifference": "Start with YOO and keep the other two syllables weak: YOO-der-us, not 'wu-TE-rus'."
         },
-        "usageNotes": "记搭配：uterine fibroid（子宫肌瘤）、uterine lining（子宫内膜）；uterus 的复数在医学写作里可见 uteri，日常说 uteruses 也可以。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "uterus",
+              "explanation": "Usually 'the uterus' or with a possessive. Plural 'uteri' in medicine or 'uteruses' in general use. The adjective is 'uterine': 'uterine lining', 'uterine fibroids'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a high school health classroom, a teacher holding a realistic plastic anatomical model of the female pelvis and pointing to the pear-shaped organ while students watch from their desks, bright classroom light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈjuɾɚəs/"
       }
     },
     {
       "id": "17",
       "word": "vagina",
       "chinese": "阴道",
-      "ipa": "vəˈdʒaɪnə",
+      "ipa": "/vəˈdʒaɪnə/",
       "image": "vocab/menstruation/17.webp",
       "analysis": {
-        "sense": "The muscular canal in a woman's body that leads from the cervix to the outside of the body; the birth canal.",
-        "definition": "The internal passage connecting the uterus to the outside, involved in menstruation, intercourse, and childbirth; in accurate usage it is internal, unlike the vulva.",
-        "examples": [
-          "The baby passes through the vagina during birth.",
-          "The doctor used a speculum to examine the vagina."
-        ],
-        "forms": [
-          "vaginas",
-          "vaginae"
-        ],
-        "wordFamily": [
-          {
-            "word": "vaginal",
-            "pos": "adjective",
-            "chinese": "阴道的"
-          },
-          {
-            "word": "vulva",
-            "pos": "noun",
-            "chinese": "外阴"
-          }
-        ],
-        "synonyms": [
-          "birth canal"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "vulva"
-        ],
-        "history": "源自拉丁语 vagina（剑鞘），是解剖学家借用的比喻词；形容词 vaginal 在妇科报告里出现频率比名词本身还高，如 vaginal ultrasound（阴道超声）。",
-        "mnemonic": "vagina 的形容词 vaginal 更高频：报告里的 vaginal ultrasound 先认下这个词形。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about menstruation showing the English word 'Vagina' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式解剖学术语；日常美国英语里也用它指代，但口语中常被与 vulva（外阴）混用，医学语境要分清。"
-        },
+        "translation": "阴道",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用解剖学词；美式读音重音在第二音节。",
+          "explanation": "Yes — 'vagina' is the standard anatomical word in American English; in everyday speech many Americans loosely use it for the whole external genital area, which is properly the 'vulva'.",
           "evidence": [
-            "美国性教育与健康课里的标准用词 vagina",
-            "经期产品说明里常写 inserted into the vagina"
+            "Doctors, sex-ed classes and product instructions use 'vagina' for the internal canal.",
+            "American health educators now often correct the common loose use and teach 'vulva' for the outside.",
+            "In casual speech it is direct and clinical; slang and euphemisms exist but are crude or childish."
           ]
         },
+        "terms": [
+          {
+            "term": "vagina",
+            "chinese": "阴道",
+            "ipa": "/vəˈdʒaɪnə/",
+            "originalMeaning": "The muscular canal leading from the cervix of the uterus to the outside of the body, through which menstrual blood leaves and a baby is born. Anatomical and neutral.",
+            "synonyms": [
+              "birth canal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Tampons are inserted into the vagina with or without an applicator.",
+              "The pamphlet explained the difference between the vagina and the vulva."
+            ],
+            "historicalEvolution": "From Latin 'vagina' (sheath, scabbard for a sword). Anatomists began using it for the female canal in the 1600s, and English adopted the term in that sense in the late 1600s."
+          },
+          {
+            "term": "vaginal discharge",
+            "chinese": "阴道分泌物；白带",
+            "ipa": "/ˈvædʒənəl ˈdɪstʃɑrdʒ/",
+            "originalMeaning": "Fluid released from the vagina that keeps it clean and changes in texture across the cycle; changes in color or smell can signal an infection.",
+            "synonyms": [
+              "discharge",
+              "cervical mucus"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A little clear vaginal discharge in the middle of your cycle is completely normal.",
+              "She called her doctor because her vaginal discharge had an unusual smell."
+            ],
+            "historicalEvolution": "Combines the adjective 'vaginal' with 'discharge' in its medical sense of fluid released from the body. Standard in clinical English since the nineteenth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "və ˈdʒaɪ nə",
-          "fastIpa": "vəˈdʒaɪnə",
-          "notes": "重音在第二音节 -gi-，读 /dʒaɪ/；首音节轻轻带 /və/，别读成 /ve/。"
+          "slowIpa": "/və.ˈdʒaɪ.nə/",
+          "fastIpa": "/vəˈdʒaɪnə/",
+          "carefulSpeakerGuide": "Three syllables: vuh-JY-nuh, stress on JY. Start with a true v, not w. The g is soft, like j, and the middle vowel is the long i of 'eye'. Note the adjective 'vaginal' is stressed on the first syllable: VAJ-uh-nul.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a quick vuh-.",
+            "The final -a is a weak schwa, not a full ah."
+          ],
+          "intonationAndChunking": "In 'the vaGIna' the peak is on GI; in 'VAginal DIScharge' both content words carry stress, with the stress shift to VA in the adjective.",
+          "keyDifference": "Stress the middle syllable with the long eye vowel: vuh-JY-nuh, not 'wa-JEE-na'."
         },
-        "usageNotes": "⚠️ 海报 IPA 已订正。vagina 是体内通道，常被误与 vulva（外阴）混称，健康语境里要分清：经血与棉条经过的是 vagina。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vagina",
+              "explanation": "Usually 'the vagina' or with a possessive. Plural 'vaginas' in general English, 'vaginae' in older medical writing. The adjective 'vaginal' shifts the stress to the first syllable. Do not use 'vagina' for the external genitals in careful speech; that is the 'vulva'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a women's health clinic consultation room, a female nurse practitioner holding a plastic anatomical pelvis model and talking reassuringly with a young woman patient across a desk, soft natural light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/vəˈdʒaɪnə/"
       }
     }
   ]

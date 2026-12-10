@@ -12,1123 +12,1857 @@
       "id": "01",
       "word": "darjeeling",
       "chinese": "大吉岭茶",
-      "ipa": "ˌdɑrˈdʒilɪŋ",
+      "ipa": "/dɚˈdʒilɪŋ/",
       "image": "vocab/tea/01.webp",
       "analysis": {
-        "sense": "A prized black tea grown in the Darjeeling district of India, known for its light body and floral, grape-like flavor.",
-        "definition": "A high-quality black tea from the Himalayan foothills of Darjeeling, India, often called the champagne of teas for its delicate muscatel taste.",
-        "examples": [
-          "Darjeeling is often called the champagne of teas.",
-          "She ordered a pot of Darjeeling and drank it without milk."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "assam"
-        ],
-        "history": "Darjeeling 是印度西孟加拉邦的大吉岭地名，19 世纪英国人把中国茶种引入当地高山茶园，产出的红茶以地名命名，Darjeeling tea 因此成为受原产地保护的茶名。",
-        "mnemonic": "Darjeeling 开头近 darling（亲爱的）：被茶客当宝贝宠着的高山红茶，就是大吉岭茶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Darjeeling' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "茶叶品类专名，首字母大写；茶店菜单和茶叶包装上直接写作 Darjeeling 或 Darjeeling tea。"
-        },
+        "translation": "大吉岭茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用茶名；美国茶店和超市茶叶区都按产地名 Darjeeling 标售。",
+          "explanation": "Yes — Americans who buy tea call this tea 'Darjeeling', usually capitalized and often as 'Darjeeling tea'; it is a specialty-tea word rather than everyday vocabulary.",
           "evidence": [
-            "美国茶店菜单上常见的 Darjeeling tea",
-            "超市茶叶包装上的 Darjeeling 产地标注"
+            "US grocery and specialty-tea labels print it as 'Darjeeling' or 'Darjeeling Black Tea', always with a capital D because it is a place name.",
+            "Café menus that list loose teas use it alongside 'Assam' and 'Earl Grey'; casual drinkers may not know it, but no other name competes with it.",
+            "Shared with British English; the British drink more of it, but the word and meaning are identical."
           ]
         },
+        "terms": [
+          {
+            "term": "darjeeling",
+            "chinese": "大吉岭茶",
+            "ipa": "/dɑrˈdʒilɪŋ/",
+            "originalMeaning": "A black tea grown in the Darjeeling hills of West Bengal, India, known for a light body and a floral, grape-like flavor often called muscatel. Normally capitalized.",
+            "synonyms": [
+              "Darjeeling tea",
+              "Indian black tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I ordered a pot of Darjeeling instead of coffee because I wanted something lighter.",
+              "My aunt brought back a tin of Darjeeling from her trip to India."
+            ],
+            "historicalEvolution": "Named after the town and district of Darjeeling in the eastern Himalayas, where British planters began growing tea in the mid-1800s. The place name was applied to the tea itself by the late 19th century."
+          },
+          {
+            "term": "first flush",
+            "chinese": "头春茶；春摘茶",
+            "ipa": "/ˌfɝst ˈflʌʃ/",
+            "originalMeaning": "The first harvest of tea leaves in spring, which gives the lightest, most delicate and most prized tea of the year; often used as a modifier, as in 'first-flush Darjeeling'.",
+            "synonyms": [
+              "spring picking",
+              "first harvest"
+            ],
+            "antonyms": [
+              "second flush",
+              "autumnal flush"
+            ],
+            "examples": [
+              "The shop charges almost twice as much for first-flush Darjeeling as for the summer harvest.",
+              "First flush teas are pale and bright, so don't expect a strong, dark cup."
+            ],
+            "historicalEvolution": "'Flush' here means a sudden burst of new growth, a sense of the word dating from the 1500s. Tea planters in India used 'first flush' and 'second flush' for successive harvests from the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɑr ˈdʒi lɪŋ",
-          "fastIpa": "ˌdɑrˈdʒilɪŋ",
-          "notes": "重音在第二音节；jeel 读 /dʒil/，词尾 -ling 读 /lɪŋ/，别读成『林』的平声。"
+          "slowIpa": "/dɑr.ˈdʒi.lɪŋ/",
+          "fastIpa": "/dɚˈdʒilɪŋ/",
+          "carefulSpeakerGuide": "Three syllables: dar-JEE-ling, stress on the middle. Keep the American r in 'dar', make 'jee' a long tense ee, and end with a nasal -ng without adding a hard g.",
+          "fastSpeechFeatures": [
+            "The unstressed first syllable often weakens from 'dar' toward 'der': /dɚˈdʒilɪŋ/.",
+            "The l is clear because it starts a syllable before a vowel."
+          ],
+          "intonationAndChunking": "Alone: dar-JEE↘-ling. In 'a pot of Darjeeling' the main stress stays on JEE: a POT of dar-JEE↘-ling.",
+          "keyDifference": "Put the stress on the second syllable (dar-JEE-ling), not the first, and do not pronounce a hard g at the end."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『大吉岭』，那是地名；作为茶名应作『大吉岭茶』，本卡已订正。与同为印度红茶的 Assam 对比：Darjeeling 清淡带花香，Assam 浓烈带麦芽香。"
+        "grammar": {
+          "structure": "Proper noun used as a mass noun (normally capitalized)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "darjeeling",
+              "explanation": "As the tea, it is a mass noun with no article: 'I drink Darjeeling.' It becomes countable only for servings or varieties: 'two Darjeelings, please', 'a fine Darjeeling'. It is written with a capital D because it comes from a place name; also used as a modifier: 'Darjeeling tea'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a white porcelain cup of pale amber tea beside a small pile of loose, greenish-brown twisted tea leaves on a wooden table, with misty green Himalayan tea terraces visible through a window behind; close-up, soft morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɚˈdʒilɪŋ/"
       }
     },
     {
       "id": "02",
       "word": "assam",
       "chinese": "阿萨姆茶",
-      "ipa": "əˈsæm",
+      "ipa": "/əˈsæm/",
       "image": "vocab/tea/02.webp",
       "analysis": {
-        "sense": "A strong, full-bodied black tea from the Assam region of India, known for its dark color and malty flavor.",
-        "definition": "A bold black tea grown in the lowlands of Assam in northeastern India; a common base for breakfast tea blends and chai.",
-        "examples": [
-          "Assam brews up dark and strong, so it stands up well to milk.",
-          "Most English breakfast blends are built on Assam tea."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "darjeeling"
-        ],
-        "history": "Assam 是印度东北部的阿萨姆邦地名，19 世纪 20 年代英国人在当地发现原生茶树并建立茶园，阿萨姆茶以产地命名，是印度产量最大的茶类。",
-        "mnemonic": "Assam 读起来像『阿萨姆』：记住它和大吉岭同乡（印度），但性格更浓更烈。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Assam' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "茶叶品类专名，首字母大写；常出现在早餐茶拼配和奶茶的原料说明里。"
-        },
+        "translation": "阿萨姆红茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用茶名；美国超市的 breakfast blend 多以 Assam 为基底。",
+          "explanation": "Yes — American tea labels and menus call this strong Indian black tea 'Assam', capitalized, often as 'Assam tea' or 'Assam black tea'; most Americans meet it inside breakfast blends rather than by name.",
           "evidence": [
-            "美国超市 English breakfast tea 的配料标注 Assam",
-            "美式奶茶与 chai 的常用基底茶"
+            "US tea brands sell 'Assam' and 'Irish Breakfast' teas and describe Assam as bold and malty.",
+            "Coffee shops in the US often build chai and breakfast-tea lattes on Assam, but the menu usually names the blend, not the leaf.",
+            "Shared with British English; the name comes from the Indian state and has no regional rival."
           ]
         },
+        "terms": [
+          {
+            "term": "assam",
+            "chinese": "阿萨姆红茶",
+            "ipa": "/æˈsæm/",
+            "originalMeaning": "A strong, full-bodied black tea grown in the Assam region of northeastern India, known for its dark color and malty taste. Normally capitalized.",
+            "synonyms": [
+              "Assam tea",
+              "Indian black tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Assam stands up well to milk, so it's a good choice if you like your tea creamy.",
+              "The café's chai uses Assam simmered with cinnamon, cardamom, and ginger."
+            ],
+            "historicalEvolution": "Named after the Indian state of Assam, where a native variety of the tea plant was identified by the British in the 1820s and commercial plantations followed in the 1830s. The place name came to stand for the tea itself in the 19th century."
+          },
+          {
+            "term": "breakfast tea",
+            "chinese": "早餐茶",
+            "ipa": "/ˈbrɛkfəst ˌti/",
+            "originalMeaning": "A strong blend of black teas, often based on Assam, meant to be drunk in the morning with milk; usually sold as 'English Breakfast' or 'Irish Breakfast'.",
+            "synonyms": [
+              "English Breakfast",
+              "Irish Breakfast",
+              "morning blend"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hotels in the US almost always have a box of English Breakfast next to the coffee.",
+              "She switched from coffee to breakfast tea because it gave her less of a jolt."
+            ],
+            "historicalEvolution": "The term appears in the 19th century; the name 'English Breakfast' may have first been used for blends sold in America and was later adopted in Britain, though its exact origin is uncertain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈsæm",
-          "fastIpa": "əˈsæm",
-          "notes": "重音在第二音节；首音节弱读 /ə/，别读成海报标音里的双元音。sam 读 /sæm/，嘴巴张开。"
+          "slowIpa": "/æ.ˈsæm/",
+          "fastIpa": "/əˈsæm/",
+          "carefulSpeakerGuide": "Two syllables: a-SAM, stress on the second. Use the open American a (as in 'cat') in the stressed syllable and close the lips firmly for the final m.",
+          "fastSpeechFeatures": [
+            "The unstressed first vowel often reduces to schwa: /əˈsæm/.",
+            "In 'Assam tea' the final m runs straight into the t without a vowel between them."
+          ],
+          "intonationAndChunking": "Alone: a-SAM↘. In 'Assam tea' the stress is shared, with the stronger beat usually on the noun: a-sam TEA↘.",
+          "keyDifference": "Stress the second syllable and keep the æ vowel of 'Sam'; do not say 'AH-sum'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把首音节误标为双元音，本卡按标准美式 əˈsæm 重标。Assam 是浓烈型红茶，常加奶喝；与清淡的 Darjeeling 正好成一对对照。"
+        "grammar": {
+          "structure": "Proper noun used as a mass noun (normally capitalized)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "assam",
+              "explanation": "As the tea, it takes no article: 'a cup of Assam'. It is countable only for varieties: 'a malty Assam'. Capitalized because it comes from a place name; also used as a modifier: 'Assam leaves', 'Assam black tea'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a sturdy mug of very dark red-brown tea with a splash of milk swirling into it, next to a small bowl of dark, tightly rolled tea leaves on a kitchen counter; close-up, warm morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈsæm/"
       }
     },
     {
       "id": "03",
       "word": "tea",
       "chinese": "茶",
-      "ipa": "ti",
+      "ipa": "/ti/",
       "image": "vocab/tea/03.webp",
       "analysis": {
-        "sense": "A hot drink made by pouring water over the dried leaves of the tea plant; also the leaves themselves.",
-        "definition": "The world's most common hot infusion: dried tea leaves steeped in hot water, served plain or with milk, lemon, or sugar; also used for herbal infusions in everyday speech.",
-        "examples": [
-          "Would you like a cup of tea?",
-          "She drinks green tea every morning instead of coffee."
-        ],
-        "forms": [
-          "teas"
-        ],
-        "wordFamily": [
-          {
-            "word": "teapot",
-            "pos": "noun",
-            "chinese": "茶壶"
-          },
-          {
-            "word": "teacup",
-            "pos": "noun",
-            "chinese": "茶杯"
-          },
-          {
-            "word": "teaspoon",
-            "pos": "noun",
-            "chinese": "茶匙"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tee"
-        ],
-        "history": "tea 源自闽南语『茶』的读音 tê，经荷兰商人以 thee 的形式带入欧洲，17 世纪进入英语写作 tea；走海路的地区多用 tea 系词，走陆路的地区多用 cha 系词。",
-        "mnemonic": "tea 和闽南语 tê 同音同源：福建茶从海路漂到英语里，就成了 tea。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Tea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的核心词；a cup of tea 是点单标配，herbal tea 指不含茶叶的花草茶。"
-        },
+        "translation": "茶；茶叶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国 tea 默认可冰可热，点单时常要分清 iced tea 还是 hot tea。",
+          "explanation": "Yes — 'tea' is the everyday American word for the drink and the leaves, though in much of the US, especially the South, an unspecified 'tea' may mean iced tea.",
           "evidence": [
-            "美国餐厅常见的 iced tea / sweet tea",
-            "日常问句 Would you like a cup of tea?"
+            "Americans order 'hot tea' or 'iced tea' explicitly, because 'tea' alone is ambiguous in restaurants.",
+            "In the South, 'sweet tea' is the default iced, sugared version; 'unsweet' is the plain one.",
+            "Americans use 'tea' for herbal drinks too ('chamomile tea'), where specialists would say 'tisane' or 'herbal infusion'.",
+            "Unlike in Britain, 'tea' does not mean an evening meal in American English."
           ]
         },
+        "terms": [
+          {
+            "term": "tea",
+            "chinese": "茶；茶叶",
+            "ipa": "/ti/",
+            "originalMeaning": "A drink made by soaking the dried, processed leaves of the tea plant in hot water; also the dried leaves themselves. Loosely, any similar drink made from herbs or flowers.",
+            "synonyms": [
+              "brew",
+              "cuppa",
+              "infusion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you want coffee or tea with your dessert?",
+              "I keep a box of tea in my desk drawer for long afternoons at work."
+            ],
+            "historicalEvolution": "Borrowed in the 1600s, probably via Dutch 'thee', from Southern Min (Amoy) 'te'. Languages that got the word overland, from Mandarin or Cantonese 'cha', ended up with forms like 'chai' instead."
+          },
+          {
+            "term": "iced tea",
+            "chinese": "冰茶",
+            "ipa": "/ˌaɪst ˈti/",
+            "originalMeaning": "Tea that is brewed, chilled and served cold over ice, often with lemon or sugar; a standard American restaurant drink.",
+            "synonyms": [
+              "sweet tea",
+              "cold tea"
+            ],
+            "antonyms": [
+              "hot tea"
+            ],
+            "examples": [
+              "Most diners will refill your iced tea for free.",
+              "We sat on the porch with a pitcher of iced tea and watched the storm roll in."
+            ],
+            "historicalEvolution": "Cold tea punches existed in the 1800s, and recipes for iced tea appear in American cookbooks by the 1870s and 1880s; the drink became widely popular in the early 20th century."
+          },
+          {
+            "term": "not my cup of tea",
+            "chinese": "不合我的胃口；不是我喜欢的",
+            "ipa": "/ˈnɑt maɪ ˌkʌp əv ˈti/",
+            "originalMeaning": "Not something I enjoy or am interested in; a polite, mild way to say you do not like something. Literally, not the drink you would choose.",
+            "synonyms": [
+              "not my thing",
+              "not for me",
+              "not my style"
+            ],
+            "antonyms": [
+              "right up my alley",
+              "my kind of thing"
+            ],
+            "examples": [
+              "Horror movies just aren't my cup of tea, so I'll sit this one out.",
+              "Camping was never really her cup of tea; she prefers a nice hotel."
+            ],
+            "historicalEvolution": "'My cup of tea' meaning something one likes is British slang from the early 1900s; the negative form 'not my cup of tea' became the common one from the 1930s and is now widely used in the US."
+          },
+          {
+            "term": "spill the tea",
+            "chinese": "爆料；说八卦",
+            "ipa": "/ˌspɪl ðə ˈti/",
+            "originalMeaning": "Informal slang: to share juicy gossip or private news. 'Tea' here means gossip or the truth about someone.",
+            "synonyms": [
+              "dish",
+              "spill the beans",
+              "share the gossip"
+            ],
+            "antonyms": [
+              "keep quiet",
+              "keep it under wraps"
+            ],
+            "examples": [
+              "Okay, you went on the date last night, so spill the tea.",
+              "She texted me at midnight to spill the tea about the office party."
+            ],
+            "historicalEvolution": "'Tea' as gossip or truth comes from Black drag culture in the US, possibly from 'T' for 'truth', recorded from the 1990s. 'Spill the tea' spread through social media in the 2010s and is now common, if slightly online, slang."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ti",
-          "fastIpa": "ti",
-          "notes": "单音节长音 /i/，读满即可；与字母 T 同音。"
+          "slowIpa": "/ˈti/",
+          "fastIpa": "/ti/",
+          "carefulSpeakerGuide": "One syllable: TEE. Start with an aspirated t, a puff of air, and hold a long, tense ee.",
+          "fastSpeechFeatures": [
+            "In 'iced tea' the d of 'iced' merges into the t, so it often sounds like 'ice tea': /ˌaɪs ˈti/.",
+            "In 'cup of tea', 'of' reduces to a schwa: /ˈkʌp ə ˈti/."
+          ],
+          "intonationAndChunking": "In compounds the stress usually falls on 'tea': iced TEA↘, green TEA↘, but HERB-al tea when contrasting kinds. In 'not my CUP of tea' the stress lands on CUP.",
+          "keyDifference": "Aspirate the t with a clear puff of air so it does not sound like 'dee', and keep the vowel long."
         },
-        "usageNotes": "本帖主题词。注意 herbal tea、ginger tea 这类说法里的 tea 是借名：里面未必有茶叶，是美国人对热泡饮品的统称。tee 是高尔夫球座，与 tea 同音不同词。注意英式英语里 tea 还可指下午茶餐点，美国日常一般只指茶本身。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for servings and varieties)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "tea",
+              "explanation": "Usually a mass noun: 'some tea', 'a cup of tea', 'make tea' (not 'make a tea' for the act). It is countable for servings in orders, 'Two teas, please', and for kinds, 'herbal teas'. Americans say 'make tea' or 'brew tea'; 'have tea' means drink some, not eat a meal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends at a kitchen table pour steaming tea from a glass teapot into clear cups, loose leaves visible in the pot, with a tall glass of iced tea and lemon on the side; medium shot, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ti/"
       }
     },
     {
       "id": "04",
       "word": "leaf",
       "chinese": "叶子；茶叶",
-      "ipa": "lif",
+      "ipa": "/lif/",
       "image": "vocab/tea/04.webp",
       "analysis": {
-        "sense": "The flat green part of a plant that grows from a stem; for tea, the processed leaves that are steeped to make the drink.",
-        "definition": "A plant's leaf; in the tea world, loose leaf means whole dried tea leaves rather than the crushed dust in most tea bags.",
-        "examples": [
-          "Loose leaf tea usually tastes fresher than bagged tea.",
-          "A single leaf had fallen into her cup."
-        ],
-        "forms": [
-          "leaves"
-        ],
-        "wordFamily": [
-          {
-            "word": "leafy",
-            "pos": "adjective",
-            "chinese": "多叶的；叶状的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "leave"
-        ],
-        "history": "源自古英语 leaf（叶子、书页），与德语 Laub 同源；复数 leaves 的 f 变 v 是古英语浊化规则的遗留，knife、life 等词同理。",
-        "mnemonic": "leaf 的复数 leaves 里 f 变 v：叶子一多，读音也跟着『活』过来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Leaf' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常基础词；茶语境里 loose leaf（散茶）是高频搭配，与 tea bag（茶包）相对。"
-        },
+        "translation": "叶子；茶叶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国茶店菜单常用 loose leaf 标榜整叶散茶。",
+          "explanation": "Yes — 'leaf' is the standard word everywhere; in the tea world Americans say 'loose leaf' or 'loose-leaf tea' for whole leaves as opposed to tea bags.",
           "evidence": [
-            "美国茶店的 loose leaf tea 菜单标注",
-            "超市茶叶包装上的 whole leaf 说法"
+            "US tea shops advertise 'loose leaf tea' and 'whole leaf' in contrast to 'tea bags'.",
+            "Plural 'leaves' is irregular, and the related verb 'leaf through' (a book) is unrelated to tea.",
+            "Shared with British English with no difference in meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "leaf",
+            "chinese": "叶子；茶叶",
+            "ipa": "/lif/",
+            "originalMeaning": "A flat, usually green part of a plant that grows from a stem; in tea, the picked and processed leaves of the tea plant that are steeped to make the drink.",
+            "synonyms": [
+              "tea leaves",
+              "foliage"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our yard is covered in leaves every October.",
+              "Good green tea leaves unfurl slowly when you pour hot water over them."
+            ],
+            "historicalEvolution": "From Old English 'leaf', a Germanic word related to German 'Laub'. Its use for the processed leaves of tea followed naturally once tea arrived in the 1600s."
+          },
+          {
+            "term": "loose-leaf tea",
+            "chinese": "散装茶叶",
+            "ipa": "/ˌlusˌlif ˈti/",
+            "originalMeaning": "Tea sold as whole or large pieces of dried leaf, not packed into tea bags; usually higher in quality and brewed in a pot or infuser.",
+            "synonyms": [
+              "loose tea",
+              "whole-leaf tea"
+            ],
+            "antonyms": [
+              "bagged tea",
+              "tea bags"
+            ],
+            "examples": [
+              "Loose-leaf tea needs a strainer, but it tastes much fresher than the bags.",
+              "He bought a small infuser so he could bring loose-leaf tea to the office."
+            ],
+            "historicalEvolution": "All tea was loose until tea bags spread in the early 20th century, after American merchants began shipping tea in small cloth sachets around 1908. 'Loose-leaf' was then needed to name the older form."
+          },
+          {
+            "term": "turn over a new leaf",
+            "chinese": "改过自新；重新开始",
+            "ipa": "/ˈtɝn ˌoʊvɚ ə ˌnu ˈlif/",
+            "originalMeaning": "To change your behavior for the better and make a fresh start. 'Leaf' here is a page of a book, not a plant leaf.",
+            "synonyms": [
+              "start fresh",
+              "turn your life around",
+              "mend your ways"
+            ],
+            "antonyms": [
+              "backslide",
+              "fall back into old habits"
+            ],
+            "examples": [
+              "After failing two classes, he decided to turn over a new leaf and actually study.",
+              "January is when everyone promises to turn over a new leaf at the gym."
+            ],
+            "historicalEvolution": "Recorded from the 1500s, using 'leaf' in its sense of a page of a book: turning to a fresh, unwritten page. The idiom is fully current in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "lif",
-          "fastIpa": "lif",
-          "notes": "单音节 /lif/；复数 leaves 读 /livz/，f 变 v 再加 z 音。"
+          "slowIpa": "/ˈlif/",
+          "fastIpa": "/lif/",
+          "carefulSpeakerGuide": "One syllable: LEEF. Start with a clear l with the tongue tip on the ridge behind the teeth, hold a long ee, and finish with a real f made with the top teeth on the lower lip.",
+          "fastSpeechFeatures": [
+            "In 'loose-leaf tea' the f runs straight into the t: /ˌlusˌlif ˈti/.",
+            "The plural 'leaves' changes f to a voiced v: /livz/."
+          ],
+          "intonationAndChunking": "Alone: LEAF↘. In 'loose-leaf TEA' the main stress falls on TEA; in 'turn over a new LEAF' it falls on LEAF.",
+          "keyDifference": "Keep the vowel long so 'leaf' does not sound like 'live' with a short i, and do not drop the final f."
         },
-        "usageNotes": "海报 gloss 作『叶子』；在茶主题里 leaf 更常指『茶叶』本身，loose leaf tea 就是散装茶叶茶，本卡 gloss 补为『叶子；茶叶』。leave（离开）拼写只差尾字母，别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Irregular plural",
+              "excerpt": "leaf",
+              "explanation": "The plural is 'leaves' /livz/, not 'leafs' (except in the team name Toronto Maple Leafs). 'Tea leaves' is plural; 'loose-leaf' is a compound adjective with a hyphen before a noun. The verb 'leaf through' means to turn pages quickly and has the regular forms 'leafed, leafing'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman's hands pinching fresh green tea leaves from a bush on a misty hillside plantation, a woven basket of picked leaves at her side; close-up, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lif/"
       }
     },
     {
       "id": "05",
       "word": "brew",
       "chinese": "冲泡",
-      "ipa": "bru",
+      "ipa": "/bru/",
       "image": "vocab/tea/05.webp",
       "analysis": {
-        "sense": "To make tea or coffee by pouring hot water over leaves or grounds; also to make beer, or a drink made this way.",
-        "definition": "To prepare a hot drink by steeping or boiling; as a noun, one batch or cup of tea, coffee, or beer — and figuratively, trouble that is brewing.",
-        "examples": [
-          "Let me brew a fresh pot of tea.",
-          "He brews his own beer in the garage."
-        ],
-        "forms": [
-          "brews",
-          "brewed",
-          "brewing"
-        ],
-        "wordFamily": [
-          {
-            "word": "brewer",
-            "pos": "noun",
-            "chinese": "酿造者；泡茶器"
-          },
-          {
-            "word": "brewery",
-            "pos": "noun",
-            "chinese": "啤酒厂"
-          }
-        ],
-        "synonyms": [
-          "steep",
-          "make"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "broth"
-        ],
-        "history": "源自古英语 breowan（酿造），本只用于酿酒；茶和咖啡传入英国后，brew 顺势扩展到冲泡一切热饮，美式英语里又成了咖啡的日常动词。",
-        "mnemonic": "brew 里有水在咕嘟：从酿啤酒到泡茶，都是把原料交给热水慢慢出味。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Brew' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语高频；brew a pot of tea / brew coffee 是美式厨房日常说法，名词 a brew 在美国多指啤酒或咖啡。"
-        },
+        "translation": "冲泡；沏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国精酿文化让 brew/brewery 更是高频词，cold brew（冷萃）已回流到茶饮。",
+          "explanation": "Yes — Americans 'brew' coffee and tea and say beer is brewed; in daily speech 'make tea' is more common, but 'brew' is fully natural and appears on every coffee maker and tea box.",
           "evidence": [
-            "美国咖啡店常见的 cold brew",
-            "精酿啤酒厂 craft brewery 的招牌词"
+            "US packaging says 'brew for 3–5 minutes' and coffee shops sell 'cold brew' and 'drip brew'.",
+            "'Brewery' and 'craft brew' are everyday American words for beer.",
+            "Figurative 'a storm is brewing' and 'trouble is brewing' are common in news and conversation.",
+            "Shared with British English, where 'a brew' can also mean a cup of tea; that noun sense is British."
           ]
         },
+        "terms": [
+          {
+            "term": "brew",
+            "chinese": "冲泡；沏",
+            "ipa": "/bru/",
+            "originalMeaning": "To make tea or coffee by soaking leaves or grounds in hot water; also to make beer by fermenting grain. As a noun, a drink made this way.",
+            "synonyms": [
+              "make",
+              "steep",
+              "prepare"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I brew a big pot of coffee every Sunday morning.",
+              "Let the tea brew for four minutes before you take the bag out."
+            ],
+            "historicalEvolution": "From Old English 'brēowan', to make beer or ale, a Germanic word related to German 'brauen'. It was extended to tea and coffee as those drinks spread in the 17th and 18th centuries."
+          },
+          {
+            "term": "cold brew",
+            "chinese": "冷萃",
+            "ipa": "/ˌkoʊld ˈbru/",
+            "originalMeaning": "Coffee or tea made by soaking grounds or leaves in cold water for many hours, giving a smoother, less bitter drink; also used as a modifier.",
+            "synonyms": [
+              "cold-brewed coffee",
+              "cold-steeped tea"
+            ],
+            "antonyms": [
+              "hot brew"
+            ],
+            "examples": [
+              "I switched to cold brew in the summer because hot coffee was too much.",
+              "You can make cold brew tea by leaving the leaves in the fridge overnight."
+            ],
+            "historicalEvolution": "Cold-water coffee extraction is old, but 'cold brew' as a café product name spread in the US in the 2010s, when chains put it on their menus."
+          },
+          {
+            "term": "be brewing",
+            "chinese": "（麻烦、风暴等）酝酿中",
+            "ipa": "/bi ˈbruɪŋ/",
+            "originalMeaning": "Of trouble, a storm or conflict: to be developing and likely to happen soon. Figurative, from a drink slowly forming as it brews.",
+            "synonyms": [
+              "be building",
+              "be looming",
+              "be in the works"
+            ],
+            "antonyms": [
+              "blow over",
+              "die down"
+            ],
+            "examples": [
+              "You could tell something was brewing between those two coworkers.",
+              "Forecasters say a big storm is brewing off the Gulf Coast."
+            ],
+            "historicalEvolution": "The figurative sense of plotting or developing something harmful is recorded from the 1300s; 'a storm is brewing' has been a set phrase for centuries."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bru",
-          "fastIpa": "bru",
-          "notes": "单音节 /bru/，br 连读别加元音读成『布鲁』两拍。"
+          "slowIpa": "/ˈbru/",
+          "fastIpa": "/bru/",
+          "carefulSpeakerGuide": "One syllable: BROO. Go directly from b to r with no vowel in between, then round the lips for a long oo as in 'blue'.",
+          "fastSpeechFeatures": [
+            "In 'brewing' a light w glide links the vowels: /ˈbruwɪŋ/.",
+            "In 'cold brew' the d is often unreleased before b: /ˌkoʊl(d) ˈbru/."
+          ],
+          "intonationAndChunking": "Alone: BREW↘. In 'cold BREW' the stress falls on BREW; in 'something's BREWing' it falls on the verb.",
+          "keyDifference": "Do not insert a vowel between b and r ('buh-roo'); the br cluster is one quick movement."
         },
-        "usageNotes": "brew 强调『制作整壶饮品』的过程（烧水、冲泡、出汤）；只把茶叶放进水里静置的那一步叫 steep，两者别混。broth 是肉汤高汤，拼写相近义不同。"
+        "grammar": {
+          "structure": "Verb (transitive and intransitive); also countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "brew",
+              "explanation": "Forms: brew, brewed, brewing. Transitive: 'brew coffee', 'brew a pot of tea'. Intransitive with the drink as subject: 'The tea is brewing.' As a noun: 'a strong brew', 'a fresh brew', 'cold brew'. Word family: 'brewer', 'brewery'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man pours hot water from a gooseneck kettle into a glass teapot full of loose leaves, steam rising, a timer on the counter beside it; medium close-up, bright kitchen daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bru/"
       }
     },
     {
       "id": "06",
       "word": "steep",
       "chinese": "浸泡",
-      "ipa": "stip",
+      "ipa": "/stip/",
       "image": "vocab/tea/06.webp",
       "analysis": {
-        "sense": "To soak something in liquid so it absorbs flavor or softens; for tea, to let the leaves sit in hot water before drinking.",
-        "definition": "To leave tea leaves, herbs, or fruit in hot water for a set time so the flavor moves into the water; steep too long and tea turns bitter.",
-        "examples": [
-          "Let the tea steep for three minutes before you pour it.",
-          "She steeped fresh ginger in hot water."
-        ],
-        "forms": [
-          "steeps",
-          "steeped",
-          "steeping"
-        ],
-        "wordFamily": [
-          {
-            "word": "steep",
-            "pos": "adjective",
-            "chinese": "陡峭的；昂贵的（异源同形词）"
-          }
-        ],
-        "synonyms": [
-          "soak",
-          "infuse"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "step"
-        ],
-        "history": "动词 steep（浸泡）源自古斯堪的纳维亚语 steypa（倾倒、浸泡）；形容词 steep（陡峭的；价格昂贵的）是另一个词，源自古英语 steap（高耸的），与浸泡义异源同形，不要混为一谈。",
-        "mnemonic": "steep 的画面是把茶包按进热水里泡着；同形的形容词 steep 是『陡峭』——画面都带个『陡』字方便记，但两词其实异源。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Steep' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "茶包包装上的冲泡说明几乎都写 steep for 3–5 minutes，是泡茶场景的标准动词。"
-        },
+        "translation": "浸泡；泡",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国茶包外盒的 steeping instructions 是最常见的出现场景。",
+          "explanation": "Yes — 'steep' is the standard American word on tea boxes for leaving the leaves or bag in hot water, as in 'steep for three minutes'.",
           "evidence": [
-            "美国茶包包装上的 Steep for 3 minutes",
-            "咖啡店员口中的 let it steep"
+            "US tea packaging and recipes say 'steep 3–5 minutes' and 'don't over-steep'.",
+            "In conversation people often just say 'let it sit' or 'let it brew', but 'steep' is fully natural.",
+            "The figurative adjective 'steeped in' (steeped in history, steeped in tradition) is common in writing.",
+            "Do not confuse it with the adjective 'steep' (a steep hill, steep prices), a different word."
           ]
         },
+        "terms": [
+          {
+            "term": "steep",
+            "chinese": "浸泡；泡",
+            "ipa": "/stip/",
+            "originalMeaning": "To soak something, such as tea leaves or herbs, in liquid so that its flavor passes into the liquid; intransitively, to sit soaking in this way.",
+            "synonyms": [
+              "brew",
+              "infuse",
+              "soak"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Green tea gets bitter if you steep it too long.",
+              "Steep the cinnamon sticks in warm milk for ten minutes before you strain it."
+            ],
+            "historicalEvolution": "Probably from a Scandinavian source related to Old Norse 'steypa', to pour, recorded in English from the 1300s. It is unrelated to the adjective 'steep' meaning sharply sloping."
+          },
+          {
+            "term": "steeped in",
+            "chinese": "充满（历史、传统等）；沉浸于",
+            "ipa": "/ˈstipt ɪn/",
+            "originalMeaning": "Thoroughly filled with or shaped by a quality, tradition or history, as if soaked in it. Figurative; common in writing and tourism language.",
+            "synonyms": [
+              "imbued with",
+              "saturated with",
+              "rich in"
+            ],
+            "antonyms": [
+              "devoid of",
+              "lacking in"
+            ],
+            "examples": [
+              "Charleston is a city steeped in history.",
+              "Her cooking is steeped in the traditions of her grandmother's village."
+            ],
+            "historicalEvolution": "The figurative use of 'steep' for being thoroughly absorbed in something appears from the 1500s, extending the literal sense of soaking."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "stip",
-          "fastIpa": "stip",
-          "notes": "单音节 /stip/，st 开头别加元音；与 step（台阶）只差元音长短。"
+          "slowIpa": "/ˈstip/",
+          "fastIpa": "/stip/",
+          "carefulSpeakerGuide": "One syllable: STEEP. The t after s has no puff of air, so it sounds close to 'sdeep'; hold a long ee and close the lips for a final p.",
+          "fastSpeechFeatures": [
+            "Final p is often unreleased before a consonant: 'steep for' sounds like /stip̚ fɚ/.",
+            "In 'steeped in' the -ed is a t that links to the vowel: /ˈstiptɪn/."
+          ],
+          "intonationAndChunking": "Alone: STEEP↘. In 'let it STEEP for three MINutes' the stress falls on STEEP and MIN-; in 'STEEPED in HISTory' both content words are stressed.",
+          "keyDifference": "Keep the vowel long so 'steep' does not become 'step' or 'stip', and do not add a vowel after the final p."
         },
-        "usageNotes": "泡茶的黄金搭配是 let it steep（让它泡一会儿）；泡过头叫 over-steeped，茶会发苦。形容词 steep price 是『贵得离谱』，别按浸泡义理解。"
+        "grammar": {
+          "structure": "Verb (transitive and intransitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "steep",
+              "explanation": "Forms: steep, steeped /stipt/, steeping. Transitive: 'steep the tea'. Intransitive: 'Let the tea steep.' The past participle is used as an adjective with 'in': 'steeped in tradition'. Related: 'over-steep' (too long). Not the same word as the adjective 'steep'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tea bag hanging into a clear glass mug of hot water, amber color spreading out from the bag in swirls, a small kitchen timer beside it on a wooden table; macro close-up, soft side daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/stip/"
       }
     },
     {
       "id": "07",
       "word": "infuse",
       "chinese": "浸泡；泡（茶）",
-      "ipa": "ɪnˈfjuz",
+      "ipa": "/ɪnˈfjuz/",
       "image": "vocab/tea/07.webp",
       "analysis": {
-        "sense": "To steep an ingredient in liquid so the liquid takes on its flavor; also, to fill something with a quality, as if pouring it in.",
-        "definition": "To soak herbs, fruit, or tea in hot water (or oil) until the flavor spreads through it; figuratively, to instill a feeling or idea into something.",
-        "examples": [
-          "Infuse the herbs in hot water for ten minutes.",
-          "The chef infused olive oil with garlic and chili."
-        ],
-        "forms": [
-          "infuses",
-          "infused",
-          "infusing"
-        ],
-        "wordFamily": [
-          {
-            "word": "infusion",
-            "pos": "noun",
-            "chinese": "浸泡液；冲剂"
-          }
-        ],
-        "synonyms": [
-          "steep",
-          "soak"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "refuse"
-        ],
-        "history": "源自拉丁语 infundere（倒入、灌注），由 in-（进入）加 fundere（倒）构成；先用于药剂浸泡，后扩展到茶饮、花果浸泡与抽象义『注入活力』。",
-        "mnemonic": "infuse 是 in（进）+ fuse（熔合）：让味道倒进水里、和水熔成一体，就是浸泡出味。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Infuse' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "比 steep 略正式，常见于食谱、茶饮品牌文案和 infused water（风味水）类产品说明。"
-        },
+        "translation": "浸泡；泡制；注入",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健康饮品文化里 fruit-infused water 是夏季高频说法。",
+          "explanation": "Yes — 'infuse' is natural American English for soaking herbs, fruit or tea to flavor a liquid, especially on menus and in recipes; in casual speech people say 'steep' or 'soak' more.",
           "evidence": [
-            "美国超市的 infused water / cold-infused tea",
-            "食谱里的 infuse the oil with herbs"
+            "US menus and packaging love 'infused': 'lemon-infused water', 'garlic-infused olive oil', 'CBD-infused drinks'.",
+            "Recipes use 'infuse the cream with vanilla' or 'let the herbs infuse'.",
+            "The figurative 'infuse something with energy, humor or life' is common in reviews and business writing.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "infuse",
+            "chinese": "浸泡；泡制",
+            "ipa": "/ɪnˈfjuz/",
+            "originalMeaning": "To soak tea, herbs, fruit or spices in a liquid so the liquid takes on their flavor; figuratively, to fill something with a quality or feeling.",
+            "synonyms": [
+              "steep",
+              "brew",
+              "imbue"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let the mint infuse for a few minutes before you pour.",
+              "She infuses vodka with jalapeños for her spicy margaritas."
+            ],
+            "historicalEvolution": "From Latin 'infundere', to pour in, through French. It entered English in the 1400s meaning to pour in or instill; the cooking and tea sense of soaking for flavor dates from the 1500s."
+          },
+          {
+            "term": "infused with",
+            "chinese": "充满；注入了",
+            "ipa": "/ɪnˈfjuzd wɪð/",
+            "originalMeaning": "Flavored with an ingredient soaked in it, or figuratively filled with a quality, as in 'a film infused with humor'.",
+            "synonyms": [
+              "imbued with",
+              "filled with",
+              "laced with"
+            ],
+            "antonyms": [
+              "devoid of",
+              "lacking"
+            ],
+            "examples": [
+              "The water was infused with cucumber and lime.",
+              "The new coach infused the team with confidence."
+            ],
+            "historicalEvolution": "A pattern of 'infuse' with 'with' used since the 1500s for filling someone or something with a quality; today it is common in food marketing."
+          },
+          {
+            "term": "infusion",
+            "chinese": "浸泡液；花草茶；注入",
+            "ipa": "/ɪnˈfjuʒən/",
+            "originalMeaning": "A drink or liquid made by soaking leaves, herbs or fruit in water; also the act of adding something, as in 'a cash infusion'.",
+            "synonyms": [
+              "tisane",
+              "herbal tea",
+              "injection"
+            ],
+            "antonyms": [
+              "withdrawal"
+            ],
+            "examples": [
+              "The spa served a ginger and lemongrass infusion after the massage.",
+              "The startup needed a quick infusion of cash to make payroll."
+            ],
+            "historicalEvolution": "From Latin 'infusio', a pouring in, recorded in English from the 1400s; the sense of a medicinal or herbal drink appears by the 1500s and the financial sense in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈfjuz",
-          "fastIpa": "ɪnˈfjuz",
-          "notes": "重音在第二音节；fuse 读 /fjuz/ 带 /j/ 滑音，别读成『福斯』。"
+          "slowIpa": "/ɪn.ˈfjuz/",
+          "fastIpa": "/ɪnˈfjuz/",
+          "carefulSpeakerGuide": "Two syllables: in-FYOOZ, stress on the second. Include the y glide after f (fyoo), and end with a voiced z, not s.",
+          "fastSpeechFeatures": [
+            "The past form 'infused' ends in /zd/ and links to a following vowel: 'infused it' /ɪnˈfjuzdɪt/.",
+            "In 'infusion' the z turns into the zh sound of 'vision': /ɪnˈfjuʒən/."
+          ],
+          "intonationAndChunking": "Alone: in-FUSE↘. In 'inFUSED with MINT' the stress falls on the verb and the ingredient.",
+          "keyDifference": "End with a buzzing z (/fjuz/) rather than s, so it does not sound like 'in-fuse' rhymed with 'loose'."
         },
-        "usageNotes": "⚠️ 海报 gloss『注入』是医学输液式的直译，放在茶主题里不对：泡茶语境的 infuse 指把材料泡进水里出味，本卡订正为『浸泡；泡（茶）』。与 steep 的区别：steep 强调材料静置，infuse 强调味道溶入。"
+        "grammar": {
+          "structure": "Verb (transitive and intransitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "infuse",
+              "explanation": "Forms: infuse, infused, infusing. Patterns: 'infuse X with Y' (infuse the oil with garlic), 'infuse Y into X' (infuse flavor into the oil), and intransitive 'Let it infuse.' Very common as a compound adjective: 'herb-infused', 'lemon-infused'. Noun: 'infusion'. Learners often confuse it with 'confuse' or 'refuse'; keep the stress on -fuse in all three."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a glass pitcher of water with sliced lemons, cucumber and mint leaves floating inside, beads of condensation on the glass, on a sunny café counter; medium close-up, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈfjuz/"
       }
     },
     {
       "id": "08",
       "word": "aroma",
       "chinese": "香气",
-      "ipa": "əˈroʊmə",
+      "ipa": "/əˈroʊmə/",
       "image": "vocab/tea/08.webp",
       "analysis": {
-        "sense": "A pleasant, noticeable smell — especially the inviting fragrance of food, coffee, tea, or flowers.",
-        "definition": "A distinctive, pleasant smell that spreads through the air; for tea and coffee it is the fragrance you notice before the first sip.",
-        "examples": [
-          "The aroma of fresh coffee filled the kitchen.",
-          "This tea has a delicate floral aroma."
-        ],
-        "forms": [
-          "aromas"
-        ],
-        "wordFamily": [
-          {
-            "word": "aromatic",
-            "pos": "adjective",
-            "chinese": "芳香的"
-          },
-          {
-            "word": "aromatherapy",
-            "pos": "noun",
-            "chinese": "芳香疗法"
-          }
-        ],
-        "synonyms": [
-          "fragrance",
-          "scent"
-        ],
-        "antonyms": [
-          "stench"
-        ],
-        "confusables": [
-          "flavor"
-        ],
-        "history": "源自希腊语 aroma（香料、香草），经拉丁语和法语进入英语；本指香料本身，后转为香料散发出的香气，品茶品酒时专指杯中香。",
-        "mnemonic": "aroma 里藏着 Rome 的影子：想象香料之路把香气带满屋子，闻到的就是 aroma。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Aroma' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，永远是好闻的味道；难闻用 stench，odor 是中性词（泛指气味），别用 aroma 指难闻。"
-        },
+        "translation": "香气；香味",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国咖啡与茶叶包装上 aroma 是标准卖点词。",
+          "explanation": "Yes — 'aroma' is natural American English for a pleasant smell, especially of coffee, tea, food or wine; it is a little more descriptive than plain 'smell', which is what people say in casual speech.",
           "evidence": [
-            "美国咖啡包装上的 rich aroma",
-            "品茶描述里的 floral aroma"
+            "US coffee and tea packaging and reviews describe 'a rich aroma' or 'floral aroma'.",
+            "In everyday talk Americans more often say 'It smells amazing' than mention the aroma.",
+            "'Aroma' is almost always positive; for a bad smell Americans say 'odor' or 'stench'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "aroma",
+            "chinese": "香气；香味",
+            "ipa": "/əˈroʊmə/",
+            "originalMeaning": "A distinctive, usually pleasant smell, especially of food, drink, coffee, tea or flowers. Slightly more descriptive than 'smell'.",
+            "synonyms": [
+              "fragrance",
+              "scent",
+              "smell",
+              "bouquet"
+            ],
+            "antonyms": [
+              "stench",
+              "odor",
+              "stink"
+            ],
+            "examples": [
+              "The aroma of fresh bread hit us as soon as we opened the bakery door.",
+              "This oolong has a toasty aroma that reminds me of roasted nuts."
+            ],
+            "historicalEvolution": "From Greek 'arōma', a spice or sweet herb, through Latin and Old French. In English from the 1200s for a spice, it took on its modern meaning of a pleasant smell by the early 1800s."
+          },
+          {
+            "term": "aromatic",
+            "chinese": "芳香的；香气浓郁的",
+            "ipa": "/ˌærəˈmætɪk/",
+            "originalMeaning": "Having a strong, pleasant smell, often from spices or herbs; as a noun in cooking, aromatics are vegetables and herbs such as onion, garlic and ginger used to build flavor.",
+            "synonyms": [
+              "fragrant",
+              "perfumed",
+              "spicy"
+            ],
+            "antonyms": [
+              "odorless",
+              "bland"
+            ],
+            "examples": [
+              "Jasmine rice is an aromatic variety that smells almost like popcorn.",
+              "Start the soup by sweating the aromatics in a little butter."
+            ],
+            "historicalEvolution": "From Greek 'arōmatikos' through Latin and French, recorded in English from the 1300s. The cooking noun 'aromatics' is a modern culinary use."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈroʊ mə",
-          "fastIpa": "əˈroʊmə",
-          "notes": "重音在第二音节；ro 读双元音 /roʊ/，别按海报标音读成 /ru/。"
+          "slowIpa": "/ə.ˈroʊ.mə/",
+          "fastIpa": "/əˈroʊmə/",
+          "carefulSpeakerGuide": "Three syllables: uh-ROH-muh, stress on the middle. Both the first and last vowels are weak schwas; the stressed vowel is the glide 'oh' as in 'go'.",
+          "fastSpeechFeatures": [
+            "After 'the', the schwa links with a y-like glide: 'the aroma' /ðiəˈroʊmə/.",
+            "'Aroma of' links into /əˈroʊməv/ with 'of' reduced."
+          ],
+          "intonationAndChunking": "Alone: a-RO↘-ma. In 'the aROMa of fresh COFfee' the main stress falls on COF- with a secondary beat on RO.",
+          "keyDifference": "Stress the middle syllable and keep the American r; do not say 'A-ro-ma' with stress on the first."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 /oʊ/ 误写成 oo，本卡已重标。aroma 管『鼻子闻到的香』，flavor 管『嘴里尝到的味』，品茶时两个词各管一段，别混用。"
+        "grammar": {
+          "structure": "Countable noun (often used without a plural)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "aroma",
+              "explanation": "Plural 'aromas'. Usual pattern: 'the aroma of + noun' (the aroma of coffee) or an adjective before it (a rich, nutty, floral aroma). Verbs: 'fill the room', 'waft', 'give off an aroma'. Adjective: 'aromatic'. Use 'odor' for unpleasant smells."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman with closed eyes holds a steaming cup of tea just under her nose, smiling as she breathes in, in a cozy café with blurred shelves behind her; close-up, warm window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈroʊmə/"
       }
     },
     {
       "id": "09",
       "word": "flavor",
       "chinese": "风味",
-      "ipa": "ˈfleɪvɚ",
+      "ipa": "/ˈfleɪvɚ/",
       "image": "vocab/tea/09.webp",
       "analysis": {
-        "sense": "The taste of a food or drink — the combined impression of sweet, sour, bitter, and aroma that makes it distinctive.",
-        "definition": "How something tastes; also a particular variety of a product (three flavors of ice cream), and, as a verb, to season food or drink.",
-        "examples": [
-          "This oolong has a smooth, roasted flavor.",
-          "The tea comes in four flavors, including peach and mint."
-        ],
-        "forms": [
-          "flavors",
-          "flavored",
-          "flavoring"
-        ],
-        "wordFamily": [
-          {
-            "word": "flavorful",
-            "pos": "adjective",
-            "chinese": "风味十足的"
-          },
-          {
-            "word": "flavoring",
-            "pos": "noun",
-            "chinese": "调味料；香精"
-          }
-        ],
-        "synonyms": [
-          "taste",
-          "savor"
-        ],
-        "antonyms": [
-          "blandness"
-        ],
-        "confusables": [
-          "aroma"
-        ],
-        "history": "源自古法语 flaor（气味），经中古英语演变为 flavor，词尾从 -our 定型出美式拼写 flavor；词义从气味逐渐聚焦到口中的综合滋味。",
-        "mnemonic": "flavor 的 fl- 像风（flow）把味道送进嘴里：入口的综合滋味就是 flavor。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Flavor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；超市里问 What flavors do you have? 是问有哪几种口味。"
-        },
+        "translation": "风味；味道；口味",
         "americanEnglish": {
           "status": "american",
-          "explanation": "flavor 是美式拼写，英式写作 flavour；海报用的正是美式拼写，本卡按美式收录。",
+          "explanation": "Yes — 'flavor' is the American spelling and the everyday word for how food or drink tastes and for a variety of a product; British English writes 'flavour'.",
           "evidence": [
-            "美式拼写 flavor 对比英式 flavour",
-            "美国食品标签上的 natural flavors（天然香料）"
+            "American spelling drops the u: 'flavor', 'flavored', 'flavorful'; 'flavour' is British, Canadian and Australian.",
+            "Ice cream shops, chip bags and tea boxes in the US talk about 'flavors': 'What flavor do you want?'",
+            "Food writing uses 'flavor profile' and 'flavor notes' for tea and coffee.",
+            "As a verb, 'flavor' (to season) is common in recipes."
           ]
         },
+        "terms": [
+          {
+            "term": "flavor",
+            "chinese": "风味；味道；口味",
+            "ipa": "/ˈfleɪvɚ/",
+            "originalMeaning": "The particular taste of a food or drink, combining taste and smell; also a specific variety of a product, such as one kind of ice cream or tea.",
+            "synonyms": [
+              "taste",
+              "savor",
+              "variety"
+            ],
+            "antonyms": [
+              "blandness",
+              "tastelessness"
+            ],
+            "examples": [
+              "This tea has a smoky flavor that I didn't expect.",
+              "The shop has thirty flavors of ice cream, and I always get vanilla."
+            ],
+            "historicalEvolution": "From Old French 'flaour', a smell, possibly from a blend of Latin 'flatus' (breath) and 'foetor' (stench). It meant smell in Middle English and shifted to taste by the 1600s; the v and the American -or spelling are later developments."
+          },
+          {
+            "term": "flavor of the month",
+            "chinese": "一时的热门；当红之物",
+            "ipa": "/ˈfleɪvɚ əv ðə ˈmʌnθ/",
+            "originalMeaning": "A person or thing that is very popular for a short time and then forgotten; mildly dismissive. From ice cream shops featuring one special flavor each month.",
+            "synonyms": [
+              "fad",
+              "trend",
+              "craze"
+            ],
+            "antonyms": [
+              "classic",
+              "mainstay",
+              "staple"
+            ],
+            "examples": [
+              "Kale was the flavor of the month a few years ago, and now it's something else.",
+              "He worried he was just the coach's flavor of the month."
+            ],
+            "historicalEvolution": "American ice cream parlors advertised a 'flavor of the month' in the mid-20th century; the figurative use for short-lived favorites appears by the 1970s."
+          },
+          {
+            "term": "flavor profile",
+            "chinese": "风味特征",
+            "ipa": "/ˈfleɪvɚ ˌproʊfaɪl/",
+            "originalMeaning": "The overall combination of tastes and aromas a food or drink has, as described by tasters; common in coffee, tea, wine and food writing.",
+            "synonyms": [
+              "taste profile",
+              "flavor notes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oolongs have a huge range of flavor profiles, from floral to roasted.",
+              "The chef adjusted the sauce's flavor profile by adding more lime."
+            ],
+            "historicalEvolution": "A term from food science and sensory analysis in the mid-20th century, later adopted by restaurant menus and specialty coffee and tea marketing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfleɪ vɚ",
-          "fastIpa": "ˈfleɪvɚ",
-          "notes": "重音在第一音节；词尾 -vor 读儿化弱音 /vɚ/，别读成海报标音的 /vər/ 全音。"
+          "slowIpa": "/ˈfleɪ.vɚ/",
+          "fastIpa": "/ˈfleɪvɚ/",
+          "carefulSpeakerGuide": "Two syllables: FLAY-ver, stress on the first. Make a true v with the top teeth on the lower lip, not a w, and end with an American r-colored vowel.",
+          "fastSpeechFeatures": [
+            "The second syllable is a weak r-colored vowel, /vɚ/, not 'vor'.",
+            "In 'flavor of the month', 'of' reduces and links: /ˈfleɪvɚ əv ðə ˈmʌnθ/ sounds like 'flavor-uh-the month'."
+          ],
+          "intonationAndChunking": "Alone: FLA↘-vor. In 'What FLAvor do you WANT?' the stress falls on FLA- and WANT.",
+          "keyDifference": "Use a real v (teeth on lip) so it does not sound like 'flay-wer', and keep the final syllable r-colored."
         },
-        "usageNotes": "拼写注意：美国一律写 flavor，不写 flavour。flavor 是入口的味（舌头＋嗅觉的合奏），aroma 只是闻到的香，参见 aroma 条的区分。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable); also verb",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "flavor",
+              "explanation": "Uncountable for taste in general: 'This soup has no flavor.' Countable for kinds: 'three flavors of tea'. As a verb: 'flavor the sauce with garlic'. Word family: 'flavored' (strawberry-flavored), 'flavorful', 'flavoring'. Americans write all of these without u."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tea tasting at a wooden bar, a row of small white cups with teas of different colors, a taster lifting one to sip while making notes; medium shot, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfleɪvɚ/"
       }
     },
     {
       "id": "10",
       "word": "herbal",
       "chinese": "草药的",
-      "ipa": "ˈɝbəl",
+      "ipa": "/ˈɝbəl/",
       "image": "vocab/tea/10.webp",
       "analysis": {
-        "sense": "Made from or relating to herbs and plants used for flavor or health; herbal tea is an infusion of plants other than tea leaves.",
-        "definition": "Connected with medicinal or culinary plants; an herbal tea (tisane) contains flowers, fruit, roots, or leaves — but no actual tea plant, and usually no caffeine.",
-        "examples": [
-          "She drinks herbal tea at night because it has no caffeine.",
-          "The shop sells herbal remedies and supplements."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "herb",
-            "pos": "noun",
-            "chinese": "草药；香草"
-          },
-          {
-            "word": "herbalist",
-            "pos": "noun",
-            "chinese": "草药师"
-          }
-        ],
-        "synonyms": [
-          "botanical",
-          "plant-based"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "verbal"
-        ],
-        "history": "源自拉丁语 herba（草），herbal 本义是『草药书』，后转为形容词『草药的』；美式发音里 herb 与 herbal 的 h 都不发音，是法语借词的遗留。",
-        "mnemonic": "herbal 的 h 在美式里是哑巴：草药泡水无声无息，h 也跟着不出声。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Herbal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；herbal tea 是超市茶货架的一大类，孕妇与保健语境里也常见 herbal supplement。"
-        },
+        "translation": "草本的；草药的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "词本身美英通用，但发音分家：美式读 ˈɝbəl（h 不发音），英式常读带 h 的音；本卡按美式收录。",
+          "status": "american",
+          "explanation": "Yes — Americans say 'herbal tea' all the time, and the American pronunciation drops the h, 'ER-bal', so Americans write 'an herbal tea' where the British write 'a herbal tea'.",
           "evidence": [
-            "美式发音中 herb 读 /ɝb/，h 不发音",
-            "美国超市货架分类 herbal tea"
+            "US grocery aisles label caffeine-free teas 'herbal tea'; specialists call them 'tisanes'.",
+            "Most Americans pronounce 'herb' and 'herbal' without h, a well-known US–UK difference.",
+            "American style guides and publishers therefore write 'an herbal remedy'.",
+            "'Herbal supplements' and 'herbal remedies' are common in US health marketing."
           ]
         },
+        "terms": [
+          {
+            "term": "herbal",
+            "chinese": "草本的；草药的",
+            "ipa": "/ˈɝbəl/",
+            "originalMeaning": "Made from or relating to herbs, plants used for flavor, scent or medicine; herbal tea is made from flowers, leaves, roots or fruit rather than the tea plant, and usually has no caffeine.",
+            "synonyms": [
+              "botanical",
+              "plant-based"
+            ],
+            "antonyms": [
+              "caffeinated",
+              "synthetic"
+            ],
+            "examples": [
+              "I only drink herbal tea after dinner so I can actually sleep.",
+              "Check with your doctor before taking any herbal supplements."
+            ],
+            "historicalEvolution": "From 'herb', borrowed in the 1200s from French 'erbe' (Latin 'herba', grass). The h was silent in English for centuries; British speakers restored it in the 1800s, while most Americans kept the older h-less pronunciation."
+          },
+          {
+            "term": "herbal tea",
+            "chinese": "花草茶；草本茶",
+            "ipa": "/ˌɝbəl ˈti/",
+            "originalMeaning": "A hot drink made by steeping herbs, flowers, roots or fruit, such as chamomile, peppermint or hibiscus, in water; usually caffeine-free and not made from the tea plant.",
+            "synonyms": [
+              "tisane",
+              "herbal infusion"
+            ],
+            "antonyms": [
+              "black tea",
+              "caffeinated tea"
+            ],
+            "examples": [
+              "The hotel has a little basket of herbal teas next to the coffee maker.",
+              "She brews herbal tea with lemon and honey whenever she has a sore throat."
+            ],
+            "historicalEvolution": "Plant infusions are ancient, but the phrase 'herbal tea' became common in the 20th century, especially as US health-food brands popularized caffeine-free blends in the 1970s."
+          },
+          {
+            "term": "herbal remedy",
+            "chinese": "草药疗法",
+            "ipa": "/ˌɝbəl ˈrɛmədi/",
+            "originalMeaning": "A treatment made from plants and used to prevent or relieve illness, often outside mainstream medicine.",
+            "synonyms": [
+              "natural remedy",
+              "home remedy",
+              "folk remedy"
+            ],
+            "antonyms": [
+              "prescription drug",
+              "pharmaceutical"
+            ],
+            "examples": [
+              "My grandmother swears by ginger as an herbal remedy for nausea.",
+              "Many herbal remedies have never been tested in proper clinical trials."
+            ],
+            "historicalEvolution": "Formed from 'herbal' and 'remedy' (Latin 'remedium', a cure); the combination is recorded from the 1800s and is common in health writing today."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɝ bəl",
-          "fastIpa": "ˈɝbəl",
-          "notes": "重音在第一音节，用重读儿化元音 /ɝ/；美式 h 不发音，别读成『赫伯尔』。"
+          "slowIpa": "/ˈɝ.bəl/",
+          "fastIpa": "/ˈɝbəl/",
+          "carefulSpeakerGuide": "Two syllables: ER-bul, stress on the first. In American English the h is silent. Start with an r-colored vowel as in 'her' without the h, and end with a dark l.",
+          "fastSpeechFeatures": [
+            "The final syllable is a syllabic dark l, close to /ˈɝbl̩/.",
+            "Because there is no h, 'an herbal' links: /ə ˈnɝbəl/."
+          ],
+          "intonationAndChunking": "In 'herbal TEA' the main stress falls on TEA; when contrasting kinds, 'HERBal or BLACK?', the adjective takes the stress.",
+          "keyDifference": "Drop the h for American speech (ER-bal, not HER-bal) and finish with a dark l rather than a vowel."
         },
-        "usageNotes": "⚠️ 海报 IPA 首音节标成弱读 /ə/，本卡按美式重标为重读儿化音 ˈɝbəl。herbal tea 严格说不是茶（无茶叶、无咖啡因），本帖的 chamomile、hibiscus、peppermint、rooibos 都属这一类。verbal 是『口头的』，拼写只差一字母。"
+        "grammar": {
+          "structure": "Adjective (non-gradable, used before nouns)",
+          "points": [
+            {
+              "label": "Attributive adjective",
+              "excerpt": "herbal",
+              "explanation": "Used before a noun: 'herbal tea', 'herbal remedy', 'herbal supplement'; not usually after a verb ('This tea is herbal' is possible but less common). Not gradable: not 'very herbal'. In American usage the article is 'an' because the h is silent. Noun form: 'herb'; an old noun 'herbal' also means a book about plants."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a glass teapot of pale golden herbal tea surrounded by small bowls of dried chamomile flowers, mint leaves and dried hibiscus on a light wooden table; overhead-angled close-up, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɝbəl/"
       }
     },
     {
       "id": "11",
       "word": "green",
       "chinese": "绿茶",
-      "ipa": "ɡrin",
+      "ipa": "/ɡrin/",
       "image": "vocab/tea/11.webp",
       "analysis": {
-        "sense": "The color of growing grass; on this tea poster, short for green tea — tea made from unoxidized leaves, light and fresh in flavor.",
-        "definition": "As a tea term, green stands for green tea: leaves that are heated soon after picking to stop oxidation, keeping a green color and grassy, delicate taste.",
-        "examples": [
-          "Green tea is rich in antioxidants.",
-          "He switched from coffee to green tea in the morning."
-        ],
-        "forms": [
-          "greens",
-          "greener",
-          "greenest"
-        ],
-        "wordFamily": [
-          {
-            "word": "greenish",
-            "pos": "adjective",
-            "chinese": "略带绿色的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "matcha"
-        ],
-        "history": "源自古英语 grene（绿色、未成熟），与 grow 同根，本义是『正在生长的（颜色）』；green tea 的译名则来自中国绿茶的制法——杀青保绿，不发酵。",
-        "mnemonic": "green 和 grow 是亲戚：叶子还在生长时的颜色，就是 green；保住这抹绿的茶，就是绿茶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Green' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "颜色词是日常基础词；茶语境里单说 green 是海报式简写，正式点单要说全 green tea。"
-        },
+        "translation": "绿茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国星巴克等连锁店里 green tea 是标准品类名。",
+          "explanation": "Yes, but only as a short label — Americans say 'green tea'; 'green' alone means the tea only on a menu or in a list of teas, as in 'Do you have green?'",
           "evidence": [
-            "美国咖啡连锁菜单上的 green tea / iced green tea",
-            "超市茶货架的 green tea 分类"
+            "US cafés list 'green tea', 'green tea latte' and 'iced green tea'; ordering 'a green' would be unclear outside a tea shop.",
+            "In tea shops and tea lists the short forms 'green', 'black', 'white' and 'oolong' are normal.",
+            "Americans associate green tea with Japanese and Chinese restaurants and with health marketing ('antioxidants')."
           ]
         },
+        "terms": [
+          {
+            "term": "green",
+            "chinese": "绿茶",
+            "ipa": "/ɡrin/",
+            "originalMeaning": "Short for green tea: tea made from leaves that are heated soon after picking to stop oxidation, keeping them green and giving a fresh, grassy taste. The short form is used in lists and tea shops.",
+            "synonyms": [
+              "green tea"
+            ],
+            "antonyms": [
+              "black",
+              "black tea"
+            ],
+            "examples": [
+              "They have black, green, and a couple of herbal options.",
+              "I'll take a green, no sugar, please."
+            ],
+            "historicalEvolution": "'Green' is from Old English 'grēne', related to 'grow'. 'Green tea' was named in the 1600s for the color of the unoxidized leaves, and the short form 'green' for the tea followed in trade use."
+          },
+          {
+            "term": "green tea",
+            "chinese": "绿茶",
+            "ipa": "/ˌɡrin ˈti/",
+            "originalMeaning": "Tea made from unoxidized leaves that are steamed or pan-fired soon after picking, giving a pale cup with a fresh, vegetal flavor; Chinese longjing and Japanese sencha are examples.",
+            "synonyms": [
+              "unoxidized tea"
+            ],
+            "antonyms": [
+              "black tea"
+            ],
+            "examples": [
+              "Green tea has less caffeine than coffee, but it still gives me a lift.",
+              "Use water that's hot but not boiling, or the green tea will taste bitter."
+            ],
+            "historicalEvolution": "Recorded in English in the late 1600s, distinguishing it from 'bohea', the darker tea of the time; green and black tea became the two main categories in the European tea trade."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡrin",
-          "fastIpa": "ɡrin",
-          "notes": "单音节 /ɡrin/，gr 连读；别按海报标音 [grien] 读成两拍。"
+          "slowIpa": "/ˈɡrin/",
+          "fastIpa": "/ɡrin/",
+          "carefulSpeakerGuide": "One syllable: GREEN. Go directly from g to r without a vowel between, hold a long ee, and finish with a clear n.",
+          "fastSpeechFeatures": [
+            "In 'green tea' the n stays clear before t, with no added vowel: /ˌɡrin ˈti/.",
+            "Before a b or p the n may move toward m: 'green bean' /ɡrim bin/."
+          ],
+          "intonationAndChunking": "In 'green TEA' the stress falls on TEA; in a contrast, 'GREEN, not BLACK', the color word is stressed.",
+          "keyDifference": "Keep the gr cluster tight and the vowel long so it does not sound like 'grin' or 'guh-reen'."
         },
-        "usageNotes": "海报用 green 单词代指 green tea（绿茶），这是词云的简写；green 本身是颜色词，点单和写作时请补全 green tea。matcha（抹茶）是绿茶的一种粉末形态，与普通绿茶不同，参见 matcha 条。 green 在《常见颜色》里是纯颜色『绿色』，与本条绿茶义靠语境区分。"
+        "grammar": {
+          "structure": "Adjective used as a noun (short for green tea)",
+          "points": [
+            {
+              "label": "Noun",
+              "excerpt": "green",
+              "explanation": "Here an adjective standing for the whole phrase 'green tea', so it behaves like a mass noun ('Do you have green?') or a countable serving ('two greens'). In normal sentences use the full phrase 'green tea'. As an adjective it is gradable: 'greener, greenest'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small Japanese ceramic cup of pale yellow-green tea next to a pile of bright green rolled tea leaves and a cast-iron teapot on a bamboo mat; close-up, soft diffused daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡrin/"
       }
     },
     {
       "id": "12",
       "word": "black",
       "chinese": "红茶",
-      "ipa": "blæk",
+      "ipa": "/blæk/",
       "image": "vocab/tea/12.webp",
       "analysis": {
-        "sense": "The darkest color; on this tea poster, short for black tea — fully oxidized tea that brews up red-brown, which Chinese calls red tea.",
-        "definition": "As a tea term, black stands for black tea: leaves fully oxidized until dark, producing a strong, amber-red cup — the same drink Chinese names for the color of the liquid, not the leaf.",
-        "examples": [
-          "Black tea has more caffeine than green tea.",
-          "She takes her black tea with a slice of lemon."
-        ],
-        "forms": [
-          "blacks",
-          "blacker",
-          "blackest"
-        ],
-        "wordFamily": [
-          {
-            "word": "blacken",
-            "pos": "verb",
-            "chinese": "变黑；使变黑"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "block"
-        ],
-        "history": "源自古英语 blæc（黑色）；black tea 的命名来自西方人按干茶叶色分类，而中文『红茶』按茶汤色分类，同一类茶在两套语言里各取一端，由此错位。",
-        "mnemonic": "black 看叶、红看汤：西方盯着黑色的干叶叫 black tea，中国人盯着红色的茶汤叫红茶，是同一杯。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Black' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "颜色词日常高频；茶语境里 black tea 是完整说法，咖啡语境里 black 还指不加奶的黑咖啡。"
-        },
+        "translation": "红茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人点 black tea 指的就是中国人说的红茶。",
+          "explanation": "Yes — Americans call this tea 'black tea' (or just 'black' in a tea list); it is the same drink Chinese calls red tea, while 'red tea' in American English usually means rooibos or hibiscus.",
           "evidence": [
-            "美国菜单上的 black tea / iced black tea",
-            "咖啡店说法 black coffee（不加奶糖）"
+            "Most American tea bags, such as Lipton or English Breakfast, are black tea, and the box says so.",
+            "English names the tea for the dark leaves; Chinese names it for the reddish cup, a classic false friend.",
+            "If an American hears 'red tea', they are likely to think of rooibos, so say 'black tea' for this drink.",
+            "Short 'black' works only in lists or tea shops; otherwise use the full phrase."
           ]
         },
+        "terms": [
+          {
+            "term": "black",
+            "chinese": "红茶",
+            "ipa": "/blæk/",
+            "originalMeaning": "Short for black tea: tea whose leaves are fully oxidized until dark, giving a strong, amber-red cup. The short form is used in lists and tea shops.",
+            "synonyms": [
+              "black tea"
+            ],
+            "antonyms": [
+              "green",
+              "green tea"
+            ],
+            "examples": [
+              "Do you want black or green? We also have chamomile.",
+              "I usually drink black in the morning and switch to herbal after lunch."
+            ],
+            "historicalEvolution": "'Black' is from Old English 'blæc'. European traders in the 1600s and 1700s named this tea for its dark leaves, while Chinese named it for the color of the brewed tea."
+          },
+          {
+            "term": "black tea",
+            "chinese": "红茶",
+            "ipa": "/ˌblæk ˈti/",
+            "originalMeaning": "Tea made from fully oxidized leaves, producing a dark, strong, often malty cup; the most common tea in the US and Europe, drunk plain, with milk, or iced.",
+            "synonyms": [
+              "fully oxidized tea"
+            ],
+            "antonyms": [
+              "green tea",
+              "white tea"
+            ],
+            "examples": [
+              "Most iced tea in American restaurants is made from black tea.",
+              "Black tea has more caffeine than green tea but less than a cup of coffee."
+            ],
+            "historicalEvolution": "Recorded in English from the early 1700s. Black tea kept better on long sea voyages than green tea, which helped it dominate the Western market by the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "blæk",
-          "fastIpa": "blæk",
-          "notes": "单音节 /blæk/，a 读 /æ/ 嘴巴张开；与 block 只差元音。"
+          "slowIpa": "/ˈblæk/",
+          "fastIpa": "/blæk/",
+          "carefulSpeakerGuide": "One syllable: BLAK. Go directly from b to l with no vowel between, open the mouth wide for the æ of 'cat', and end with a real k.",
+          "fastSpeechFeatures": [
+            "The final k is often unreleased before t: 'black tea' /ˌblæk̚ ˈti/.",
+            "Before the l, many Americans add a slight glide in the vowel, but it stays one syllable."
+          ],
+          "intonationAndChunking": "In 'black TEA' the main stress falls on TEA; in 'BLACK or GREEN?' the color words carry the stress.",
+          "keyDifference": "Use the wide-open æ vowel, not 'e' as in 'bleck', and do not add a vowel after the k."
         },
-        "usageNotes": "最重要的对照：英语 black tea = 中文『红茶』（按叶色命名），而中文『黑茶』（如普洱熟茶类后发酵茶）英语叫 dark tea，两者不是一回事，千万别把 black tea 译成黑茶。海报单写 black 是 black tea 的简写。 black 在《常见颜色》里是纯颜色『黑色』，与本条红茶义靠语境区分。"
+        "grammar": {
+          "structure": "Adjective used as a noun (short for black tea)",
+          "points": [
+            {
+              "label": "Noun",
+              "excerpt": "black",
+              "explanation": "Here it stands for 'black tea' and acts like a mass noun: 'I'll have black.' In normal sentences use 'black tea'. Do not confuse it with 'tea, black', meaning without milk; 'black coffee' likewise means coffee without milk or cream."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a clear glass cup of deep amber-red tea beside a spoonful of dark, twisted dry tea leaves on a white saucer, a teapot in the background on a café table; close-up, warm afternoon side light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/blæk/"
       }
     },
     {
       "id": "13",
       "word": "oolong",
       "chinese": "乌龙茶",
-      "ipa": "ˈulɔŋ",
+      "ipa": "/ˈulɔŋ/",
       "image": "vocab/tea/13.webp",
       "analysis": {
-        "sense": "A traditional Chinese tea that is partly oxidized, falling between green and black tea in color and flavor.",
-        "definition": "Semi-oxidized tea from Fujian and Taiwan, rolled or twisted, ranging from light and floral to dark and roasted; brewed repeatedly in small pots.",
-        "examples": [
-          "Oolong is served in tiny cups and re-steeped many times.",
-          "This high-mountain oolong tastes smooth and buttery."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "pu-erh"
-        ],
-        "history": "oolong 是闽南语『乌龙』的音译（乌黑＋龙），相传因茶条卷曲色黑如龙得名；18—19 世纪经福建口岸出口欧美时进入英语。",
-        "mnemonic": "oolong 就是『乌龙』的拼音化身：两个 o 像卷起的茶条，一条小黑龙盘在杯里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Oolong' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "茶类专名；美国中餐馆和茶店菜单上直接写 oolong tea，无需解释。"
-        },
+        "translation": "乌龙茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用借词；美国茶饮店里 oolong milk tea 是常见品项。",
+          "explanation": "Yes — 'oolong' is the standard English name for this partly oxidized tea, used on American tea boxes and boba-shop menus; casual drinkers know it mostly from Chinese restaurants and milk tea.",
           "evidence": [
-            "美国奶茶店菜单的 oolong milk tea",
-            "超市茶货架的 oolong tea"
+            "US bubble-tea shops list 'oolong milk tea' and 'roasted oolong'.",
+            "Specialty tea sellers describe oolongs as 'between green and black' in oxidation.",
+            "Shared with British English; there is no competing name."
           ]
         },
+        "terms": [
+          {
+            "term": "oolong",
+            "chinese": "乌龙茶",
+            "ipa": "/ˈuˌlɔŋ/",
+            "originalMeaning": "A traditional Chinese tea, mainly from Fujian and Taiwan, whose leaves are partly oxidized, placing it between green and black tea; flavors range from floral to roasted.",
+            "synonyms": [
+              "oolong tea",
+              "wulong"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The restaurant brought out a pot of oolong as soon as we sat down.",
+              "I like a roasted oolong in the winter because it tastes almost nutty."
+            ],
+            "historicalEvolution": "From Chinese 'wūlóng', literally 'black dragon', recorded in English from the mid-1800s. The spelling reflects older romanization of the Chinese name."
+          },
+          {
+            "term": "oolong milk tea",
+            "chinese": "乌龙奶茶",
+            "ipa": "/ˌuˌlɔŋ ˈmɪlk ˌti/",
+            "originalMeaning": "A sweetened drink of oolong tea with milk or creamer, often served with tapioca pearls in bubble-tea shops.",
+            "synonyms": [
+              "oolong boba"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I ordered a large oolong milk tea with half sugar and extra boba.",
+              "The new boba shop's roasted oolong milk tea has a line out the door."
+            ],
+            "historicalEvolution": "Milk tea with tapioca pearls developed in Taiwan in the 1980s and spread to the US in the 1990s and 2000s; oolong versions became standard menu items."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈu lɔŋ",
-          "fastIpa": "ˈulɔŋ",
-          "notes": "重音在第一音节；词尾 -long 读 /lɔŋ/ 鼻音收尾，别按海报标音读成 /lon/。"
+          "slowIpa": "/ˈu.ˌlɔŋ/",
+          "fastIpa": "/ˈulɔŋ/",
+          "carefulSpeakerGuide": "Two syllables: OO-long, stress on the first. The first vowel is a long oo as in 'food'; the second is 'long'. End with -ng and no hard g.",
+          "fastSpeechFeatures": [
+            "Many Americans with the cot-caught merger say the second syllable /lɑŋ/: /ˈulɑŋ/.",
+            "In 'oolong tea' the -ng runs straight into t without a g sound."
+          ],
+          "intonationAndChunking": "Alone: OO↘-long. In 'oolong TEA' the main stress shifts to TEA, with a secondary beat on OO.",
+          "keyDifference": "Stress the first syllable and use a long oo, not 'woo-LONG' with stress on the second."
         },
-        "usageNotes": "⚠️ 海报 IPA 词尾把 /ŋ/ 误写成 n，本卡已订正。乌龙是半发酵茶，介于绿茶与红茶之间；与同为中国名茶的 pu-erh（普洱）区别在于产地与工艺：乌龙主产福建、台湾，普洱产云南。"
+        "grammar": {
+          "structure": "Noun (mass noun; countable for varieties)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "oolong",
+              "explanation": "As the drink it takes no article: 'a pot of oolong'. Countable for kinds: 'Taiwanese oolongs'. It also works as a modifier: 'oolong tea', 'oolong leaves'. Not capitalized, unlike the place-name teas Darjeeling and Assam."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small clay teapot pouring golden-amber tea into tiny cups on a wooden tea tray, tightly rolled dark green tea balls in a dish beside it; close-up, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈulɔŋ/"
       }
     },
     {
       "id": "14",
       "word": "white",
       "chinese": "白茶",
-      "ipa": "waɪt",
+      "ipa": "/waɪt/",
       "image": "vocab/tea/14.webp",
       "analysis": {
-        "sense": "The color of snow or milk; on this tea poster, short for white tea — the least processed tea, made from young buds and leaves.",
-        "definition": "As a tea term, white stands for white tea: buds and young leaves that are simply withered and dried, giving a pale, sweet, very delicate cup.",
-        "examples": [
-          "White tea is the least processed of all teas.",
-          "She prefers white tea because it is light and naturally sweet."
-        ],
-        "forms": [
-          "whites",
-          "whiter",
-          "whitest"
-        ],
-        "wordFamily": [
-          {
-            "word": "whiten",
-            "pos": "verb",
-            "chinese": "使变白"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "wait"
-        ],
-        "history": "源自古英语 hwit（白色）；white tea 的译名来自福建白茶——茶芽满披白毫、制法最简，宋徽宗《大观茶论》已专列『白茶』一类（不过宋代白茶的制法与现代福建白茶并不相同）。",
-        "mnemonic": "white tea 的 white 来自芽头上的白毫：白白嫩嫩的芽，只晒一晒就成了白茶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'White' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "颜色词日常高频；茶语境里 white tea 是完整说法，如 Silver Needle（白毫银针）是最知名的白茶。"
-        },
+        "translation": "白茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健康饮品文章常推 white tea 的低咖啡因与清淡。",
+          "explanation": "Yes — American tea sellers use 'white tea' for this lightly processed Chinese tea; note that in Britain 'white tea' can also mean tea with milk, a sense Americans do not use.",
           "evidence": [
-            "美国超市茶货架的 white tea 分类",
-            "健康栏目里的 white tea benefits"
+            "US tea brands sell 'white tea' and 'white peony' and market it as delicate and low in caffeine.",
+            "In British English, 'Do you take it white?' means with milk; Americans would say 'with milk'.",
+            "The short form 'white' is used only in tea lists and tea shops."
           ]
         },
+        "terms": [
+          {
+            "term": "white",
+            "chinese": "白茶",
+            "ipa": "/waɪt/",
+            "originalMeaning": "Short for white tea: tea made from young buds and leaves that are only withered and dried, giving a pale, sweet, delicate cup. The short form is used in lists and tea shops.",
+            "synonyms": [
+              "white tea"
+            ],
+            "antonyms": [
+              "black",
+              "black tea"
+            ],
+            "examples": [
+              "Their menu has black, green, white, and oolong, plus a few herbals.",
+              "If you want something really light, try the white."
+            ],
+            "historicalEvolution": "From Old English 'hwīt'. White tea is named for the fine silvery-white hairs on the unopened buds; the English term spread with the specialty tea trade in the 20th century."
+          },
+          {
+            "term": "white tea",
+            "chinese": "白茶",
+            "ipa": "/ˌwaɪt ˈti/",
+            "originalMeaning": "The least processed type of tea, mostly from Fujian, made by withering and drying buds and young leaves; its cup is pale gold and mild.",
+            "synonyms": [
+              "silver needle",
+              "white peony"
+            ],
+            "antonyms": [
+              "black tea"
+            ],
+            "examples": [
+              "White tea tastes so mild that some people think it's just hot water.",
+              "She bought a tin of white tea because she heard it had less caffeine."
+            ],
+            "historicalEvolution": "White tea has a long history in Fujian; the English name became common in Western markets from the late 20th century, when it was marketed for its delicacy and antioxidants."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "waɪt",
-          "fastIpa": "waɪt",
-          "notes": "单音节 /waɪt/ 双元音滑到底；与 wait（等待）同音，靠语境区分。"
+          "slowIpa": "/ˈwaɪt/",
+          "fastIpa": "/waɪt/",
+          "carefulSpeakerGuide": "One syllable: WITE. Round the lips for w, not v, glide through the 'eye' vowel, and end with a t.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased or glottal before another consonant: 'white tea' /ˌwaɪt̚ ˈti/.",
+            "Before a vowel the t flaps: 'white or green' /ˈwaɪɾ ɚ ˈɡrin/."
+          ],
+          "intonationAndChunking": "In 'white TEA' the main stress falls on TEA; in contrast, 'WHITE, not GREEN', the color word is stressed.",
+          "keyDifference": "Start with a rounded w, not v ('vite'), and keep the final t."
         },
-        "usageNotes": "海报用 white 单词代指 white tea（白茶），点单时请说全。白茶的代表是 White Peony（白牡丹）和 Silver Needle（白毫银针）。 white 在《常见颜色》里是纯颜色『白色』，与本条白茶义靠语境区分。"
+        "grammar": {
+          "structure": "Adjective used as a noun (short for white tea)",
+          "points": [
+            {
+              "label": "Noun",
+              "excerpt": "white",
+              "explanation": "Here it stands for 'white tea' and acts like a mass noun: 'Do you have white?' In normal sentences use 'white tea'. As an adjective it is gradable ('whiter, whitest'), but as a tea name it is not."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a glass cup of very pale golden tea beside a small pile of silvery, fuzzy tea buds on a white ceramic plate, a bamboo tea scoop resting nearby; macro close-up, bright soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/waɪt/"
       }
     },
     {
       "id": "15",
       "word": "pu-erh",
       "chinese": "普洱茶",
-      "ipa": "ˈpuˈer",
+      "ipa": "/puˈɛr/",
       "image": "vocab/tea/15.webp",
       "analysis": {
-        "sense": "A fermented tea from Yunnan, China, aged and often pressed into cakes, with a deep, earthy flavor.",
-        "definition": "Tea from Pu'er in Yunnan that is microbially fermented and aged — sold loose or pressed into discs and bricks; the longer it ages, the smoother it tastes.",
-        "examples": [
-          "Pu-erh is often pressed into round cakes for aging.",
-          "After a heavy meal, a cup of pu-erh feels just right."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "oolong"
-        ],
-        "history": "pu-erh 是云南地名『普洱』的威妥玛式音译（旧式拼法），明清以来普洱一带成为茶马贸易的重要集散地，普洱茶因经此集散外运而得名。",
-        "mnemonic": "pu-erh 是老拼法里的『普洱』：看到 erh 就想到那块越陈越香的云南茶饼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Pu-erh' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "茶类专名，也拼作 pu'er、puer 或 pu-erh tea；美国茶店菜单上几种拼法都能见到。"
-        },
+        "translation": "普洱茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用借词；美国茶圈常用 pu-erh / pu'er 两种拼法指同一种茶。",
+          "explanation": "Yes — 'pu-erh' is the usual American spelling on tea labels for this aged Yunnan tea, also seen as 'pu'er' or 'puer'; it is a specialty term most casual drinkers have not heard.",
           "evidence": [
-            "美国茶店菜单的 pu-erh tea",
-            "茶叶电商的 pu'er cake（普洱饼）标注"
+            "US specialty tea sellers and grocery brands label it 'pu-erh' or 'Pu-erh tea'; 'pu'er' follows pinyin more closely.",
+            "Americans who know it usually describe it as earthy and associate it with tea cakes or bricks.",
+            "Pronunciation varies; 'poo-AIR' is common among American tea sellers."
           ]
         },
+        "terms": [
+          {
+            "term": "pu-erh",
+            "chinese": "普洱茶",
+            "ipa": "/ˌpuˈɛr/",
+            "originalMeaning": "A fermented and often aged tea from Yunnan, China, sold loose or pressed into cakes and bricks, with a deep, earthy, smooth flavor.",
+            "synonyms": [
+              "pu'er",
+              "aged tea",
+              "fermented tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He broke a chunk off the pu-erh cake with a little pick and rinsed it before brewing.",
+              "Pu-erh tastes earthy at first, but a lot of people get hooked on it."
+            ],
+            "historicalEvolution": "Named after Pu'er, a trading town in Yunnan through which the tea was sold. The hyphenated spelling comes from older romanization and entered Western tea retail in the late 20th century."
+          },
+          {
+            "term": "tea cake",
+            "chinese": "茶饼",
+            "ipa": "/ˈti ˌkeɪk/",
+            "originalMeaning": "A disc of tea leaves pressed into a flat, round shape for storage and aging, as with pu-erh; in American English the same phrase can also mean a small cookie or sweet bun.",
+            "synonyms": [
+              "pressed tea",
+              "tea brick",
+              "bing"
+            ],
+            "antonyms": [
+              "loose-leaf tea"
+            ],
+            "examples": [
+              "She keeps a few pu-erh tea cakes in a cabinet to age them.",
+              "The tea cake was wrapped in thin paper printed with the maker's mark."
+            ],
+            "historicalEvolution": "Compressed tea for trade and transport dates back over a thousand years in China. In English, 'tea cake' for pressed tea is a specialist use alongside the older baking sense from the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpu ˈer",
-          "fastIpa": "ˈpuˈer",
-          "notes": "两个音节都有重音感，读『普—尔』；拼写里的 h 不发音。"
+          "slowIpa": "/ˌpu.ˈɛr/",
+          "fastIpa": "/puˈɛr/",
+          "carefulSpeakerGuide": "Two syllables: poo-AIR, stress on the second. A long oo, then 'air' with the American r at the end.",
+          "fastSpeechFeatures": [
+            "A light w glide links the two vowels: /puˈwɛr/.",
+            "Some Americans say 'POO-er' or 'poo-AR'; there is no single settled pronunciation."
+          ],
+          "intonationAndChunking": "Alone: pu-ERH↘. In 'a pu-erh CAKE' the stress moves to CAKE, with a secondary beat on ERH.",
+          "keyDifference": "Say two clear syllables with the stress on the second and finish with an American r."
         },
-        "usageNotes": "普洱分生茶（raw/sheng）与熟茶（ripe/shou）：熟普洱属后发酵茶，与 black 条里说的 dark tea（黑茶类）概念相关，但日常点单说 pu-erh 即可。与 oolong 同为中国名茶，产地工艺不同，参见 oolong 条。"
+        "grammar": {
+          "structure": "Noun (mass noun; countable for kinds)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pu-erh",
+              "explanation": "As the tea it takes no article: 'a cup of pu-erh'. Countable for kinds or vintages: 'a 2010 pu-erh', 'aged pu-erhs'. Also a modifier: 'pu-erh cake'. Spellings vary (pu-erh, pu'er, puer); keep the hyphen when using this one."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a round pressed tea cake partly unwrapped from thin paper on a wooden tray, a small tea pick prying off a chunk, a cup of dark reddish-brown tea beside it; close-up, warm low side light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/puˈɛr/"
       }
     },
     {
       "id": "16",
       "word": "chamomile",
       "chinese": "洋甘菊",
-      "ipa": "ˈkæməˌmaɪl",
+      "ipa": "/ˈkæməmil/",
       "image": "vocab/tea/16.webp",
       "analysis": {
-        "sense": "A daisy-like herb whose dried flowers are brewed into a soothing, caffeine-free tea, often drunk before bed.",
-        "definition": "A mild herbal tea made from chamomile flowers, famous as a calming bedtime drink; the plant itself is a small white-and-yellow flower.",
-        "examples": [
-          "A cup of chamomile helps her unwind before bed.",
-          "Chamomile tea is naturally caffeine-free."
-        ],
-        "forms": [
-          "chamomiles"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "hibiscus"
-        ],
-        "history": "源自希腊语 chamaimelon（地上的苹果），因花香近苹果得名，经拉丁语与法语进入英语；古埃及与罗马时期已作安神草药使用。",
-        "mnemonic": "chamomile 的花闻起来像苹果（melon 是甜瓜/果）：地上的小苹果花，泡水就是安神茶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Chamomile' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；超市茶货架上 chamomile 常与 sleepytime（睡前茶）类产品绑定。"
-        },
+        "translation": "洋甘菊；洋甘菊茶",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式拼写 chamomile（英式也作 camomile），发音以 /ˈkæməˌmaɪl/ 为主。",
+          "status": "american",
+          "explanation": "Yes — 'chamomile' is the American spelling and the everyday name for the calming bedtime tea; British English also writes 'camomile'.",
           "evidence": [
-            "美国超市的 chamomile tea 睡前茶系列",
-            "美式发音词尾 -mile 读 /maɪl/"
+            "US brands sell 'chamomile tea' as a sleep aid, and it is the most familiar herbal tea in American kitchens.",
+            "'Camomile' is a British spelling; American dictionaries list 'chamomile' first.",
+            "Americans say both 'KAM-uh-meel' and 'KAM-uh-mile'; the first is more common."
           ]
         },
+        "terms": [
+          {
+            "term": "chamomile",
+            "chinese": "洋甘菊",
+            "ipa": "/ˈkæməˌmil/",
+            "originalMeaning": "A small daisy-like plant with white petals and yellow centers; its dried flowers are brewed into a mild, caffeine-free tea known for its calming effect.",
+            "synonyms": [
+              "camomile",
+              "chamomile tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I drink a cup of chamomile before bed when I can't fall asleep.",
+              "Chamomile grows like a weed along the edges of our garden."
+            ],
+            "historicalEvolution": "From Greek 'khamaimēlon', literally 'earth apple', for its apple-like scent, through Latin and French. In English from the 1300s; the ch- spelling reflects the Greek and Latin form."
+          },
+          {
+            "term": "chamomile tea",
+            "chinese": "洋甘菊茶",
+            "ipa": "/ˈkæməˌmil ˌti/",
+            "originalMeaning": "An herbal tea made from dried chamomile flowers, pale yellow with a soft, apple-like taste; commonly drunk to relax or help sleep.",
+            "synonyms": [
+              "chamomile infusion",
+              "bedtime tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My mom always made chamomile tea with honey when I was sick.",
+              "The yoga studio offers chamomile tea after the evening class."
+            ],
+            "historicalEvolution": "Chamomile infusions have been used as folk medicine in Europe since ancient times; 'chamomile tea' became a standard supermarket product in the US in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæ mə ˌmaɪl",
-          "fastIpa": "ˈkæməˌmaɪl",
-          "notes": "主重音在第一音节；ch 读 /k/ 不读 /tʃ/，词尾 -mile 读 /maɪl/，别按海报标音逐字母念。"
+          "slowIpa": "/ˈkæ.mə.ˌmil/",
+          "fastIpa": "/ˈkæməmil/",
+          "carefulSpeakerGuide": "Three syllables: KAM-uh-meel, main stress on the first, lighter stress on the last. The ch is a k sound, not 'ch'. The middle vowel is a quick schwa.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to a very short schwa: 'KAM-meel'.",
+            "The final l is dark: /mil/ with the tongue pulled back."
+          ],
+          "intonationAndChunking": "Alone: CHAM↘-o-mile. In 'chamomile TEA' the main stress shifts to TEA.",
+          "keyDifference": "Start with a k sound, not 'ch' as in 'chair'; 'KAM-uh-meel'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把各音节元音多处误写，本卡已按标准美式重标。chamomile tea 是花草茶（herbal tea），无咖啡因；与同为花草茶的 hibiscus（酸味、红色）区别：洋甘菊是淡黄色、苹果香、偏安神。"
+        "grammar": {
+          "structure": "Noun (mass noun; the plant is countable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "chamomile",
+              "explanation": "As the tea or herb it is a mass noun: 'a cup of chamomile', 'dried chamomile'. The plant can be counted ('a few chamomiles in the garden'), but that is rare. Often a modifier: 'chamomile tea', 'chamomile lotion'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mug of pale yellow tea on a nightstand next to a small dish of dried white-and-yellow chamomile flowers, a lamp casting a warm glow and an open book beside it; close-up, warm evening lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkæməmil/"
       }
     },
     {
       "id": "17",
       "word": "peppermint",
       "chinese": "薄荷",
-      "ipa": "ˈpɛpɚˌmɪnt",
+      "ipa": "/ˈpɛpɚmɪn(t)/",
       "image": "vocab/tea/17.webp",
       "analysis": {
-        "sense": "A strong, cooling mint plant; its leaves are brewed into a refreshing caffeine-free tea and used in candies and gum.",
-        "definition": "A hybrid mint with a sharp, cool flavor; peppermint tea is a classic herbal tea for digestion and freshness, and the oil flavors candy, gum, and toothpaste.",
-        "examples": [
-          "Peppermint tea settles my stomach after dinner.",
-          "She added fresh peppermint leaves to the iced tea."
-        ],
-        "forms": [
-          "peppermints"
-        ],
-        "wordFamily": [
-          {
-            "word": "mint",
-            "pos": "noun",
-            "chinese": "薄荷（总称）"
-          },
-          {
-            "word": "spearmint",
-            "pos": "noun",
-            "chinese": "留兰香；绿薄荷"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "spearmint"
-        ],
-        "history": "复合词 pepper（胡椒）＋ mint（薄荷）：因其辛辣清凉的劲道近似胡椒而得名 peppermint；薄荷属植物 18 世纪在英国被确认为独立杂交种。",
-        "mnemonic": "peppermint = pepper（辣劲）+ mint（薄荷）：带一点辣劲的薄荷，清凉感最冲。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Peppermint' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频；圣诞季的 peppermint mocha、糖果杖（candy cane）都是美国人熟悉的薄荷味场景。"
-        },
+        "translation": "薄荷；胡椒薄荷",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市里 peppermint tea 是常备花草茶，节日季更是限定风味主角。",
+          "explanation": "Yes — 'peppermint' is the everyday American word for this strong mint, used for tea, candy, gum and holiday desserts; 'mint' is the general word.",
           "evidence": [
-            "美国咖啡连锁冬季的 peppermint mocha",
-            "超市花草茶区的 peppermint tea"
+            "US stores sell 'peppermint tea', 'peppermint candy' and seasonal 'peppermint mocha' drinks.",
+            "Americans distinguish 'peppermint' (strong, cool) from 'spearmint' (milder, sweeter), especially for gum.",
+            "Peppermint is strongly associated with Christmas in the US through candy canes and peppermint bark."
           ]
         },
+        "terms": [
+          {
+            "term": "peppermint",
+            "chinese": "薄荷；胡椒薄荷",
+            "ipa": "/ˈpɛpɚˌmɪnt/",
+            "originalMeaning": "A hybrid mint plant with a strong, cooling flavor; its leaves are brewed as a caffeine-free tea, and its oil flavors candy, gum and toothpaste.",
+            "synonyms": [
+              "mint"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Peppermint tea always settles my stomach after a big meal.",
+              "She handed out peppermint candies to the kids at the bank counter."
+            ],
+            "historicalEvolution": "Formed in English in the late 1600s from 'pepper' and 'mint', for the plant's hot, sharp taste. 'Mint' itself comes from Latin 'mentha'."
+          },
+          {
+            "term": "peppermint tea",
+            "chinese": "薄荷茶",
+            "ipa": "/ˈpɛpɚˌmɪnt ˌti/",
+            "originalMeaning": "An herbal tea made from peppermint leaves, with a cool, refreshing taste; often drunk after meals for digestion.",
+            "synonyms": [
+              "mint tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I switched to peppermint tea in the afternoon to cut back on caffeine.",
+              "Iced peppermint tea is surprisingly refreshing on a hot day."
+            ],
+            "historicalEvolution": "Peppermint infusions were used as a home remedy in Europe and America from the 1700s; the phrase became a common product label in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɛ pɚ ˌmɪnt",
-          "fastIpa": "ˈpɛpɚˌmɪnt",
-          "notes": "主重音在第一音节；中间 per 读儿化弱音 /pɚ/，别按海报标音把每个元音读满。"
+          "slowIpa": "/ˈpɛ.pɚ.ˌmɪnt/",
+          "fastIpa": "/ˈpɛpɚmɪn(t)/",
+          "carefulSpeakerGuide": "Three syllables: PEP-er-mint, main stress on the first. The middle syllable is a weak r-colored vowel; 'mint' has a short i.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped or unreleased after n, especially before a consonant: 'peppermint tea' /ˈpɛpɚmɪn ˌti/.",
+            "The middle syllable is a quick /pɚ/, not 'pepper' with a full vowel."
+          ],
+          "intonationAndChunking": "Alone: PEP↘-per-mint. In 'peppermint TEA' the stress moves to TEA.",
+          "keyDifference": "Keep the r in the middle syllable and stress the first syllable: PEP-er-mint."
         },
-        "usageNotes": "⚠️ 海报 IPA 元音多处误写，本卡已重标。peppermint（胡椒薄荷，味冲）与 spearmint（留兰香，味柔）是两种薄荷，口香糖多用后者，茶饮多用前者；peppermint tea 属花草茶，无咖啡因。"
+        "grammar": {
+          "structure": "Noun (mass noun; countable for candies)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "peppermint",
+              "explanation": "Uncountable for the plant, flavor or tea: 'tea with peppermint'. Countable for a candy: 'a peppermint', 'two peppermints'. Common as a modifier: 'peppermint tea', 'peppermint oil', 'peppermint bark'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a glass mug of pale green tea with fresh peppermint sprigs inside, on a sunny kitchen counter beside a small pot of growing mint; close-up, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɛpɚmɪn(t)/"
       }
     },
     {
       "id": "18",
       "word": "ginger",
       "chinese": "姜",
-      "ipa": "ˈdʒɪndʒɚ",
+      "ipa": "/ˈdʒɪndʒɚ/",
       "image": "vocab/tea/18.webp",
       "analysis": {
-        "sense": "A hot, spicy root used in cooking and brewed into tea; ginger tea is a home remedy for colds and nausea.",
-        "definition": "The knobby root of the ginger plant, sliced or grated into food and hot drinks; as a tea it warms the body and is a classic remedy for queasy stomachs.",
-        "examples": [
-          "Hot ginger tea with honey is great for a sore throat.",
-          "She grated fresh ginger into the stir-fry."
-        ],
-        "forms": [
-          "gingers"
-        ],
-        "wordFamily": [
-          {
-            "word": "gingery",
-            "pos": "adjective",
-            "chinese": "带姜味的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自梵语 srngaveram（角状根），经希腊语、拉丁语 zingiber 一路西传进入古英语 gingifer，最终定型为 ginger；姜随香料贸易从亚洲走向全世界。",
-        "mnemonic": "ginger 两个 g 都发 /dʒ/：姜的辛辣像两个小火花，读的时候舌尖也跳两下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Ginger' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常基础词；ginger ale（姜汁汽水）、gingerbread（姜饼）都是美国日常食品词。"
-        },
+        "translation": "姜；生姜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人在感冒和晕车时喝 ginger tea / ginger ale 是国民级偏方。",
+          "explanation": "Yes — 'ginger' is the everyday American word for the spicy root used in cooking and in ginger tea; Americans also know it from 'ginger ale' and 'gingerbread'.",
           "evidence": [
-            "美国超市饮料区的 ginger ale",
-            "家庭偏方 hot ginger tea for a cold"
+            "US grocery stores sell 'fresh ginger' or 'ginger root' in the produce section and 'ground ginger' in spices.",
+            "'Ginger tea' and 'ginger ale' are common American home remedies for an upset stomach.",
+            "'Ginger' as a word for a red-haired person is mainly British; Americans more often say 'redhead'."
           ]
         },
+        "terms": [
+          {
+            "term": "ginger",
+            "chinese": "姜；生姜",
+            "ipa": "/ˈdʒɪndʒɚ/",
+            "originalMeaning": "The knobby, spicy root of a tropical plant, used fresh, dried or ground in cooking and brewed into a warming tea.",
+            "synonyms": [
+              "ginger root",
+              "gingerroot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grate some fresh ginger into the stir-fry right at the end.",
+              "I make ginger tea with honey and lemon when I feel a cold coming on."
+            ],
+            "historicalEvolution": "From Old English 'gingifer', from Latin 'zingiber' and Greek 'zingiberis', ultimately from a South Asian source, probably Sanskrit or Pali. The modern spelling settled in the late Middle Ages."
+          },
+          {
+            "term": "ginger tea",
+            "chinese": "姜茶",
+            "ipa": "/ˈdʒɪndʒɚ ˌti/",
+            "originalMeaning": "A hot drink made by steeping or simmering fresh or dried ginger in water, often with honey or lemon; used as a home remedy for colds and nausea.",
+            "synonyms": [
+              "ginger infusion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Ginger tea was the only thing that helped my morning sickness.",
+              "He simmers slices of ginger for twenty minutes to make strong ginger tea."
+            ],
+            "historicalEvolution": "Ginger infusions are traditional across Asia; the English phrase is recorded from the 19th century and became a common tea-bag product in the 20th."
+          },
+          {
+            "term": "ginger ale",
+            "chinese": "姜汁汽水",
+            "ipa": "/ˈdʒɪndʒɚ ˌeɪl/",
+            "originalMeaning": "A sweet, carbonated soft drink flavored with ginger, with no alcohol despite the word 'ale'; Americans often drink it for an upset stomach.",
+            "synonyms": [
+              "ginger soda"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The flight attendant brought me a ginger ale when I felt queasy.",
+              "We mixed ginger ale with cranberry juice for the kids' punch."
+            ],
+            "historicalEvolution": "Ginger ale was developed in the 19th century; a pale, dry version created in Canada in the early 1900s became the style common in North America."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒɪn dʒɚ",
-          "fastIpa": "ˈdʒɪndʒɚ",
-          "notes": "重音在第一音节；词尾 -ger 读儿化弱音 /dʒɚ/，别按海报标音读成 /dʒer/ 全音。"
+          "slowIpa": "/ˈdʒɪn.dʒɚ/",
+          "fastIpa": "/ˈdʒɪndʒɚ/",
+          "carefulSpeakerGuide": "Two syllables: JIN-jer, stress on the first. Both g's are soft j sounds, and the second syllable is a weak r-colored vowel.",
+          "fastSpeechFeatures": [
+            "The second syllable is a quick /dʒɚ/, not 'jur' with a full vowel.",
+            "In 'ginger ale' the r links into the vowel: /ˈdʒɪndʒɚ‿eɪl/."
+          ],
+          "intonationAndChunking": "Alone: GIN↘-ger. In compounds like 'GINger tea' and 'GINger ale' the first word usually carries the main stress.",
+          "keyDifference": "Use soft j sounds (JIN-jer), not a hard g, and keep the final r."
         },
-        "usageNotes": "ginger tea 是姜泡水，属花草茶一类、无咖啡因；超市里还有 ginger shot（浓缩姜汁）。注意 ginger 作人名或形容头发时指姜黄色（红发），与本帖食材义不同。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ginger",
+              "explanation": "Usually a mass noun: 'a piece of ginger', 'a teaspoon of ground ginger', not 'a ginger' for the root. Very common as a modifier: 'ginger tea', 'ginger ale', 'gingerbread'. Adjective forms: 'gingery'. Also an adjective for a reddish-orange color ('a ginger cat')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a knobby fresh ginger root with a few thin slices cut on a wooden board, a steaming mug of golden ginger tea with a lemon wedge and a jar of honey beside it; close-up, warm kitchen daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒɪndʒɚ/"
       }
     },
     {
       "id": "19",
       "word": "hibiscus",
       "chinese": "木槿",
-      "ipa": "hɪˈbɪskəs",
+      "ipa": "/haɪˈbɪskəs/",
       "image": "vocab/tea/19.webp",
       "analysis": {
-        "sense": "A tropical plant with large showy flowers; its deep-red calyces are dried and brewed into a tart, cranberry-colored herbal tea.",
-        "definition": "A flowering plant whose red sepals make hibiscus tea — a bright red, sour infusion rich in vitamin C, drunk hot or iced around the world.",
-        "examples": [
-          "Iced hibiscus tea is tart and refreshing on a hot day.",
-          "Hibiscus flowers turn the water a deep ruby red."
-        ],
-        "forms": [
-          "hibiscuses"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "roselle"
-        ],
-        "history": "源自希腊语 hibiskos（蜀葵类植物），经拉丁语进入英语；木槿属植物分布全球热带，花大色艳，其中的洛神花（roselle）专供泡茶。",
-        "mnemonic": "hibiscus 中间有 biscus 的脆响：想像大红花落在杯里，酸爽像蔓越莓，就是木槿花茶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Hibiscus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；星巴克等连锁的 hibiscus refresher 让这个词在美国年轻人里很常见。"
-        },
+        "translation": "木槿；洛神花",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国茶饮菜单上 hibiscus tea / hibiscus lemonade 是夏季常客。",
+          "explanation": "Yes — Americans call the tart, deep-red herbal tea 'hibiscus tea', and Mexican restaurants in the US serve the iced version as 'agua de jamaica'.",
           "evidence": [
-            "美国连锁茶饮的 hibiscus refresher 系列",
-            "超市花草茶区的 hibiscus tea"
+            "US grocery herbal blends often list 'hibiscus' as a main ingredient for color and tartness.",
+            "Gardeners use 'hibiscus' for the showy tropical shrubs; the tea is made from a specific species, roselle.",
+            "'Jamaica' (hah-MY-kah) is the familiar Spanish name in Mexican-American food culture.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "hibiscus",
+            "chinese": "木槿；洛神花",
+            "ipa": "/haɪˈbɪskəs/",
+            "originalMeaning": "A tropical plant with large, showy flowers; for tea, the dried red calyces of one species, roselle, brewed into a tart, cranberry-colored drink.",
+            "synonyms": [
+              "roselle",
+              "jamaica"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The hibiscus in front of the hotel had flowers the size of my hand.",
+              "This iced tea gets its bright red color from hibiscus."
+            ],
+            "historicalEvolution": "From Latin 'hibiscus', from Greek 'hibiskos', a name for marsh mallow. It was used in English as the genus name from the 1700s and later for the tea."
+          },
+          {
+            "term": "hibiscus tea",
+            "chinese": "洛神花茶",
+            "ipa": "/haɪˈbɪskəs ˌti/",
+            "originalMeaning": "A tart, deep-red herbal tea made from dried hibiscus calyces, drunk hot or iced and usually sweetened.",
+            "synonyms": [
+              "agua de jamaica",
+              "sorrel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I ordered iced hibiscus tea at the taco truck, and it tasted like cranberry juice.",
+              "Hibiscus tea stains everything, so be careful with your white shirt."
+            ],
+            "historicalEvolution": "Hibiscus drinks are traditional in West Africa, the Caribbean and Mexico; in the US the name 'hibiscus tea' spread with herbal tea brands and Latin American restaurants from the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hɪ ˈbɪs kəs",
-          "fastIpa": "hɪˈbɪskəs",
-          "notes": "重音在第二音节；开头 hi 读 /hɪ/ 不是海报标音的 /hr/，词尾 -cus 读 /kəs/ 弱化。"
+          "slowIpa": "/haɪ.ˈbɪs.kəs/",
+          "fastIpa": "/haɪˈbɪskəs/",
+          "carefulSpeakerGuide": "Three syllables: high-BIS-kus, stress on the middle. The first vowel is 'eye', the stressed vowel is a short i, and the last is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The first syllable may weaken to /hə/: /həˈbɪskəs/.",
+            "The final -cus is a quick /kəs/, not 'cuss' with a full vowel."
+          ],
+          "intonationAndChunking": "Alone: hi-BIS↘-cus. In 'hibiscus TEA' the main stress moves to TEA, with a secondary beat on BIS.",
+          "keyDifference": "Stress the middle syllable (hi-BIS-cus) and pronounce the h at the start."
         },
-        "usageNotes": "⚠️ 海报 IPA 首音节误标为 hr，本卡已重标。泡茶用的多是木槿属的洛神花（roselle），茶汤鲜红味酸，市售『洛神花茶』英文标签常直接写 hibiscus；与 chamomile 同为无咖啡因花草茶，一酸一柔。"
+        "grammar": {
+          "structure": "Noun (countable for the plant; uncountable for the tea ingredient)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "hibiscus",
+              "explanation": "Countable for the plant: 'a hibiscus', plural 'hibiscuses' or unchanged 'hibiscus'. Uncountable for the dried flowers or flavor: 'tea made with hibiscus'. Common as a modifier: 'hibiscus tea', 'hibiscus flowers'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tall glass of ruby-red iced tea with ice cubes beside a small bowl of dried dark-red hibiscus calyces and one fresh red hibiscus flower on a sunny patio table; close-up, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪˈbɪskəs/"
       }
     },
     {
       "id": "20",
       "word": "rooibos",
       "chinese": "路易波士茶",
-      "ipa": "ˈrɔɪˌbɔs",
+      "ipa": "/ˈrɔɪbɑs/",
       "image": "vocab/tea/20.webp",
       "analysis": {
-        "sense": "A South African herbal tea made from the leaves of the rooibos bush — naturally sweet, nutty, red-brown, and caffeine-free.",
-        "definition": "An infusion of the needle-like leaves of the South African rooibos plant, oxidized to a reddish color; often called red bush tea and drunk plain or as a latte.",
-        "examples": [
-          "Rooibos is naturally sweet, so it needs no sugar.",
-          "She ordered a rooibos latte instead of coffee at night."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [
-          "red bush tea"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "honeybush"
-        ],
-        "history": "rooibos 来自南非荷兰语，rooi（红）＋ bos（灌木），字面就是『红灌木』；南非 Cederberg 山区原住民饮用数百年，20 世纪起出口全球。",
-        "mnemonic": "rooibos 拆开是 rooi（红）+ bos（灌木）：南非红灌木的叶子，泡出来自然是红茶汤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Rooibos' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "茶饮专名；中文也译作『博士茶』『南非红茶』，超市与咖啡馆菜单上多直接用 rooibos。"
-        },
+        "translation": "路易波士茶；南非博士茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用借词；美国咖啡馆常用 rooibos 代替浓缩咖啡做无咖啡因拿铁。",
+          "explanation": "Yes — 'rooibos' is the name on American tea boxes, often with 'red tea' or 'African red tea' as an explanation; many Americans are unsure how to pronounce it.",
           "evidence": [
-            "美国咖啡馆菜单的 rooibos latte",
-            "超市花草茶区的 rooibos / red tea 标注"
+            "US brands sell 'rooibos' and 'red rooibos' as caffeine-free herbal tea, and cafés offer rooibos lattes.",
+            "Because Americans call this 'red tea', the Chinese name for black tea should be rendered 'black tea' in English, not 'red tea'.",
+            "Common American pronunciations are 'ROY-boss' and 'ROY-bohs'."
           ]
         },
+        "terms": [
+          {
+            "term": "rooibos",
+            "chinese": "路易波士茶；南非博士茶",
+            "ipa": "/ˈrɔɪˌbɑs/",
+            "originalMeaning": "A South African shrub whose needle-like leaves are oxidized and brewed into a naturally sweet, nutty, red-brown herbal tea with no caffeine.",
+            "synonyms": [
+              "red tea",
+              "red bush tea",
+              "bush tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Rooibos is a good choice at night because it has no caffeine.",
+              "The café makes a rooibos latte with vanilla and steamed oat milk."
+            ],
+            "historicalEvolution": "From Afrikaans 'rooibos', literally 'red bush'. Indigenous people of the Cederberg region used the plant long before it was commercialized in the early 20th century; it reached the US market in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɔɪ ˌbɔs",
-          "fastIpa": "ˈrɔɪˌbɔs",
-          "notes": "重音在第一音节；rooi 读 /rɔɪ/，别按字母逐个读成『鲁伊博斯』四拍。"
+          "slowIpa": "/ˈrɔɪ.ˌbɑs/",
+          "fastIpa": "/ˈrɔɪbɑs/",
+          "carefulSpeakerGuide": "Two syllables: ROY-boss, main stress on the first. The 'roo' spelling is said 'roy' in English, and the s at the end is voiceless.",
+          "fastSpeechFeatures": [
+            "Some speakers use /boʊs/ for the second syllable: 'ROY-bohs'.",
+            "In 'rooibos tea' the s runs straight into t: /ˈrɔɪbɑs ˌti/."
+          ],
+          "intonationAndChunking": "Alone: ROOI↘-bos. In 'rooibos TEA' or 'rooibos LATte' the stress moves to the second word.",
+          "keyDifference": "Say 'ROY-boss', not 'roo-ee-boss'; the spelling 'rooi' is one syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 把双元音写平，本卡已重标。rooibos 无咖啡因、单宁低，睡前可喝；它与近亲 honeybush（蜜灌木茶）同产南非，味道更甜，别混淆。虽常被叫『南非红茶』，它不是茶树茶，属花草茶。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "rooibos",
+              "explanation": "A mass noun: 'a cup of rooibos', 'rooibos with milk'. It is also a modifier: 'rooibos tea', 'rooibos latte'. The final -s is part of the word, not a plural."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a white mug of reddish-brown tea beside a small heap of fine, needle-like red-brown dried leaves on a wooden board, with dry shrubby mountains visible through a window behind; close-up, warm afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɔɪbɑs/"
       }
     },
     {
       "id": "21",
       "word": "matcha",
       "chinese": "抹茶",
-      "ipa": "ˈmɑtʃə",
+      "ipa": "/ˈmɑtʃə/",
       "image": "vocab/tea/21.webp",
       "analysis": {
-        "sense": "A finely ground powder of shade-grown green tea leaves, whisked into hot water or milk for a vivid green, umami-rich drink.",
-        "definition": "Japanese powdered green tea: whole leaves are steamed, dried, and stone-ground, so you drink the leaf itself — in tea ceremony bowls or in lattes and desserts.",
-        "examples": [
-          "She whisked the matcha until it turned frothy.",
-          "Matcha lattes are on every café menu now."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sencha"
-        ],
-        "history": "matcha 是日语『抹茶』（まっちゃ）的罗马音，抹（擦、研磨）＋茶；宋代中国磨茶法传入日本后发展为茶道，粉末茶在日本被完整保留下来。",
-        "mnemonic": "matcha 里的 mat 近『抹』：把整片茶叶抹成粉、连粉一起喝下，就是抹茶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Matcha' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "饮品专名；美国咖啡馆里 matcha latte 已是与拿铁并列的标准品项，也写作抹茶口味的甜品前缀。"
-        },
+        "translation": "抹茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用借词；美国市场抹茶热度极高，超市和咖啡馆都直接用 matcha 一词。",
+          "explanation": "Yes — 'matcha' is now a very common American word thanks to coffee chains and social media, especially in 'matcha latte'; almost every US café menu has it.",
           "evidence": [
-            "美国连锁咖啡馆的 matcha latte 菜单",
-            "超市茶货架的 ceremonial grade matcha"
+            "US coffee chains sell 'matcha lattes' and 'iced matcha', and grocery stores sell matcha powder.",
+            "Matcha flavors are common in American ice cream, cookies and boba shops.",
+            "In everyday US speech, 'matcha' is far more common than 'powdered green tea'."
           ]
         },
+        "terms": [
+          {
+            "term": "matcha",
+            "chinese": "抹茶",
+            "ipa": "/ˈmɑtʃə/",
+            "originalMeaning": "A fine powder of shade-grown Japanese green tea leaves, whisked into hot water or milk so you drink the whole leaf; vivid green with a grassy, slightly bitter taste.",
+            "synonyms": [
+              "powdered green tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She whisks a bowl of matcha every morning instead of drinking coffee.",
+              "The bakery's matcha cookies are bright green and a little bitter."
+            ],
+            "historicalEvolution": "From Japanese 'matcha', roughly 'rubbed tea'. Powdered tea came to Japan from Song-dynasty China and became central to the Japanese tea ceremony; the word spread in the US mainly in the 2010s."
+          },
+          {
+            "term": "matcha latte",
+            "chinese": "抹茶拿铁",
+            "ipa": "/ˈmɑtʃə ˌlɑteɪ/",
+            "originalMeaning": "A café drink of matcha powder whisked with steamed or cold milk, usually sweetened.",
+            "synonyms": [
+              "green tea latte"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll have an iced matcha latte with oat milk, please.",
+              "Matcha lattes cost almost seven dollars at the place near my office."
+            ],
+            "historicalEvolution": "Milk drinks with matcha were popular in Japan and East Asia first; the English phrase spread through US coffee chains in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɑ tʃə",
-          "fastIpa": "ˈmɑtʃə",
-          "notes": "重音在第一音节；ma 读 /mɑ/、tcha 读 /tʃə/，别按海报标音把 m 读成 n。"
+          "slowIpa": "/ˈmɑ.tʃə/",
+          "fastIpa": "/ˈmɑtʃə/",
+          "carefulSpeakerGuide": "Two syllables: MAH-chuh, stress on the first. Open the mouth for 'ah', then a clear ch, and end with a weak schwa.",
+          "fastSpeechFeatures": [
+            "The final vowel is a quick schwa, not a full 'ah'.",
+            "In 'matcha latte' the t in 'latte' is flapped: /ˈmɑtʃə ˈlɑɾeɪ/."
+          ],
+          "intonationAndChunking": "Alone: MAT↘-cha. In 'matcha LATte' the main stress usually goes on LAT-.",
+          "keyDifference": "Stress the first syllable and use the open 'ah' vowel: MAH-chuh."
         },
-        "usageNotes": "⚠️ 海报 IPA 首音误标为 n 开头，本卡已订正为 ˈmɑtʃə。matcha 与 sencha 同为日本绿茶：matcha 是粉末、全叶喝下、咖啡因更高；sencha 是整叶冲泡，参见 sencha 条。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "matcha",
+              "explanation": "A mass noun: 'a teaspoon of matcha', 'a bowl of matcha'. In café orders it can be countable: 'two matchas'. Very common as a modifier: 'matcha latte', 'matcha powder', 'matcha ice cream'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: hands whisking bright green frothy matcha in a ceramic bowl with a bamboo whisk, a small mound of green powder and a glass of iced matcha latte nearby on a light wooden counter; close-up, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɑtʃə/"
       }
     },
     {
       "id": "22",
       "word": "sencha",
       "chinese": "煎茶",
-      "ipa": "ˈsɛntʃə",
+      "ipa": "/ˈsɛntʃə/",
       "image": "vocab/tea/22.webp",
       "analysis": {
-        "sense": "The most common Japanese green tea: steamed, rolled leaves brewed into a bright, grassy, slightly sweet cup.",
-        "definition": "A Japanese green tea made by steaming freshly picked leaves, then rolling and drying them; brewed in a small pot for a fresh, sea-breeze flavor.",
-        "examples": [
-          "Sencha is the everyday green tea of Japan.",
-          "Brew sencha with cooler water so it does not turn bitter."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "matcha"
-        ],
-        "history": "sencha 是日语『煎茶』（せんちゃ）的罗马音，煎（煮、煎）＋茶；江户时代煎茶法在日本普及，蒸青散叶成为日本产量最大的茶类。",
-        "mnemonic": "sencha 就是『煎茶』的音译外衣：sen 近『煎』，记住它是整叶冲泡的日本绿茶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tea showing the English word 'Sencha' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "茶类专名；美国日料店和茶叶专卖店菜单上直接写作 sencha。"
-        },
+        "translation": "煎茶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用借词；美国日本餐厅餐后常附一杯 sencha。",
+          "explanation": "Yes — 'sencha' is the standard English name on American tea labels for the everyday Japanese steamed green tea; it is a specialty term that most casual drinkers would simply call 'Japanese green tea'.",
           "evidence": [
-            "美国日料店菜单的 sencha / green tea 标注",
-            "茶叶专卖店的 Japanese sencha 品类"
+            "US tea brands and Japanese grocery stores sell 'sencha' loose and in tea bags.",
+            "Japanese restaurants in the US usually serve sencha or a blend, but call it 'green tea' on the menu.",
+            "Shared with British English; there is no competing English name."
           ]
         },
+        "terms": [
+          {
+            "term": "sencha",
+            "chinese": "煎茶",
+            "ipa": "/ˈsɛntʃə/",
+            "originalMeaning": "The most common Japanese green tea, made by steaming freshly picked leaves and then rolling and drying them; it brews a bright, grassy, slightly sweet cup.",
+            "synonyms": [
+              "Japanese green tea",
+              "green tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Brew sencha with water that's just below boiling, or it turns bitter.",
+              "The Japanese grocery store has a whole wall of sencha from different regions."
+            ],
+            "historicalEvolution": "From Japanese 'sencha', literally 'simmered tea', originally referring to tea boiled in water. The steamed leaf method behind modern sencha developed in 18th-century Japan."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛn tʃə",
-          "fastIpa": "ˈsɛntʃə",
-          "notes": "重音在第一音节；词尾 -cha 读 /tʃə/ 弱化，别按海报标音读成 /tʃer/。"
+          "slowIpa": "/ˈsɛn.tʃə/",
+          "fastIpa": "/ˈsɛntʃə/",
+          "carefulSpeakerGuide": "Two syllables: SEN-chuh, stress on the first. A short e as in 'send', a clear ch, and a weak final schwa.",
+          "fastSpeechFeatures": [
+            "The final vowel is a quick schwa, not a full 'ah'.",
+            "The n and ch join smoothly: /ntʃ/ as in 'bench'."
+          ],
+          "intonationAndChunking": "Alone: SEN↘-cha. In 'a cup of SENcha' the main stress falls on SEN.",
+          "keyDifference": "Use a short e (SEN), not 'sin' or 'san', and stress the first syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 词尾误标为 er，本卡已订正。sencha 水温宜低（约 70–80°C），沸水会泡出苦涩；与 matcha 的区别是整叶冲泡、只喝茶汤，参见 matcha 条。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sencha",
+              "explanation": "A mass noun: 'a pot of sencha'. Countable for kinds or grades: 'a premium sencha', 'several senchas'. Also a modifier: 'sencha leaves'. Not capitalized."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small Japanese side-handled teapot pouring clear yellow-green tea into a white cup, a dish of glossy, needle-shaped dark green tea leaves beside it on a bamboo mat; close-up, soft diffused window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛntʃə/"
       }
     }
   ]

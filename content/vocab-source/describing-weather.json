@@ -12,1262 +12,1930 @@
       "id": "01",
       "word": "frosty",
       "chinese": "有霜的；严寒的",
-      "ipa": "ˈfrɑsti",
+      "ipa": "/ˈfrɑsti/",
       "image": "vocab/describing-weather/01.webp",
       "analysis": {
-        "sense": "Very cold, with frost forming on surfaces.",
-        "definition": "Cold enough for frost to form on the ground, grass, or windows; used for early mornings and cold weather.",
-        "examples": [
-          "It was a frosty morning, and the grass was white.",
-          "The windshield was frosty, so I scraped it before driving."
-        ],
-        "forms": [
-          "frostier",
-          "frostiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "frost",
-            "pos": "noun",
-            "chinese": "霜；严寒"
-          },
-          {
-            "word": "frostbite",
-            "pos": "noun",
-            "chinese": "冻伤"
-          }
-        ],
-        "synonyms": [
-          "freezing"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "frosting"
-        ],
-        "history": "frosty 由 frost 加后缀 -y 构成，frost 源自古英语 frost，与 freeze 同源，本义是『冻结』，后来专指地面和物体表面结的白霜。",
-        "mnemonic": "frost（霜）+ y：满地是霜的早晨，就是 frosty（有霜的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Frosty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "描述冬日清晨很自然；美国天气预报说 frosty morning、frost advisory 是固定说法。"
-        },
+        "translation": "霜冻的；严寒的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国国家气象局发布 frost advisory（霜冻提示）时用的就是这个词族。",
+          "explanation": "Yes — 'frosty' is natural American English for cold weather with frost, though in forecasts Americans more often say 'frost' or 'freezing'; it is common in conversation and descriptive writing.",
           "evidence": [
-            "美国气象局的 frost advisory 是冬季常见提示",
-            "frosty morning 是美国天气预报的固定说法"
+            "Typical uses: 'a frosty morning', 'frosty windows', 'frosty air'.",
+            "US forecasts usually say 'frost advisory' or 'patchy frost' rather than 'frosty'.",
+            "Often figurative in American speech and news: 'a frosty reception', 'frosty relations'."
           ]
         },
+        "terms": [
+          {
+            "term": "frosty",
+            "chinese": "霜冻的；严寒的",
+            "ipa": "/ˈfrɔsti/",
+            "originalMeaning": "Cold enough for frost, the thin white layer of ice crystals that forms on surfaces overnight; also covered with frost.",
+            "synonyms": [
+              "freezing",
+              "icy",
+              "frigid",
+              "wintry"
+            ],
+            "antonyms": [
+              "warm",
+              "mild",
+              "balmy"
+            ],
+            "examples": [
+              "On frosty mornings I have to scrape the windshield before work.",
+              "The kids drew faces on the frosty bus window."
+            ],
+            "historicalEvolution": "From 'frost' plus '-y', recorded from the 1300s. 'Frost' comes from Old English 'forst' or 'frost', related to 'freeze'. The figurative 'cold and unfriendly' sense dates from the 1500s."
+          },
+          {
+            "term": "frosty reception",
+            "chinese": "冷淡的接待",
+            "ipa": "/ˈfrɔsti rɪˈsɛpʃən/",
+            "originalMeaning": "An unfriendly, cold response from people who disapprove of someone or something; figurative, common in news and business writing.",
+            "synonyms": [
+              "cold reception",
+              "chilly reception",
+              "cold shoulder"
+            ],
+            "antonyms": [
+              "warm welcome",
+              "warm reception"
+            ],
+            "examples": [
+              "The new CEO got a frosty reception from employees after the layoffs.",
+              "His plan for a four-day school week met a frosty reception at the board meeting."
+            ],
+            "historicalEvolution": "Applies the figurative 'unfriendly' sense of 'frosty' to 'reception'; a well-established journalistic collocation since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfrɑs ti",
-          "fastIpa": "ˈfrɑsti",
-          "notes": "两个音节，重音在前：ˈfrɑs-ti。第一个元音是 /ɑ/，嘴张大，不要读成『弗罗斯蒂』的长音。"
+          "slowIpa": "/ˈfrɔs.ti/",
+          "fastIpa": "/ˈfrɑsti/",
+          "carefulSpeakerGuide": "Two syllables: FRAW-stee. Stress the first syllable. No vowel between f and r. The t after s has no puff of air.",
+          "fastSpeechFeatures": [
+            "Many Americans merge the vowels of 'caught' and 'cot', so it is often /ˈfrɑsti/, like 'FRAH-stee'.",
+            "The /t/ after /s/ is unaspirated."
+          ],
+          "intonationAndChunking": "In 'a FROSTy MORNing' the fall lands on MORN. In 'a FROSTy reCEPtion' the fall lands on CEP.",
+          "keyDifference": "Keep 'fr' tight and the vowel open: FRAW-stee, not 'fu-ro-su-tee' or 'froh-stee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『霜冻的』，本卡扩为『有霜的；严寒的』，因为 frosty 日常多形容结霜的清晨和严寒天气。海报标音 ['frɔ:sti] 用了 ɔ: 的长音字形，本卡按美式写 ˈfrɑsti。frosty 还可形容态度冷淡，如 a frosty welcome（冷淡的接待）。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "frosty",
+              "explanation": "Comparative 'frostier', superlative 'frostiest'. Used before a noun ('a frosty night') or after 'be/get'. Related: 'frost' (uncountable noun, also countable: 'the first frost'), 'frosted' (covered with frost or icing; 'frosted glass')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: early morning in a suburban driveway, a woman in a winter coat scraping white frost off a car windshield, frost-covered grass sparkling and her breath visible; medium shot, low golden sunrise light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfrɑsti/"
       }
     },
     {
       "id": "02",
       "word": "clear",
       "chinese": "晴朗无云的",
-      "ipa": "klɪr",
+      "ipa": "/klɪr/",
       "image": "vocab/describing-weather/02.webp",
       "analysis": {
-        "sense": "Bright and free of clouds, fog, or rain.",
-        "definition": "With no clouds or fog blocking the sky or the view; also used when roads or conditions are safe and open.",
-        "examples": [
-          "The sky is clear tonight, so we can see the stars.",
-          "It was a clear, cold morning with no clouds at all."
-        ],
-        "forms": [
-          "clearer",
-          "clearest"
-        ],
-        "wordFamily": [
-          {
-            "word": "clearly",
-            "pos": "adverb",
-            "chinese": "清楚地"
-          },
-          {
-            "word": "clarity",
-            "pos": "noun",
-            "chinese": "清晰；清澈"
-          }
-        ],
-        "synonyms": [
-          "cloudless"
-        ],
-        "antonyms": [
-          "cloudy"
-        ],
-        "confusables": [
-          "clean"
-        ],
-        "history": "clear 源自拉丁语 clarus（明亮、清楚），经古法语 cler 进入英语，先指光线明亮，后来扩展到天空无云、意思清楚等义项。",
-        "mnemonic": "clear 和 clean 只差一个字母：天空 clear 是无云，房间 clean 是干净。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Clear' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "天气预报和日常都常用；clear skies 是美国天气预报的固定说法。"
-        },
+        "translation": "晴朗的；无云的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报说 clear skies、clear and cold 是冬季固定搭配。",
+          "explanation": "Yes — 'clear' is the standard American word, used in forecasts and conversation, for a sky with no clouds, fog, or haze, especially at night.",
           "evidence": [
-            "clear skies 是美国天气预报的固定说法",
-            "all clear 是美国人说警报解除的固定短语"
+            "US forecasts use 'clear' for nights and 'sunny' for days: 'Tonight, clear with a low of 40.'",
+            "Common phrases: 'clear skies', 'a clear night', 'It cleared up'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "clear",
+            "chinese": "晴朗的；无云的",
+            "ipa": "/klɪr/",
+            "originalMeaning": "Of the sky or weather: free of clouds, fog, haze, or rain, so you can see far; in forecasts, used especially for nighttime.",
+            "synonyms": [
+              "cloudless",
+              "fair",
+              "bright"
+            ],
+            "antonyms": [
+              "cloudy",
+              "overcast",
+              "hazy",
+              "foggy"
+            ],
+            "examples": [
+              "It was a clear night, so we could see the Milky Way from the campsite.",
+              "The forecast says clear and cold through the weekend."
+            ],
+            "historicalEvolution": "From Old French 'cler', from Latin 'clarus' (bright, clear). It entered English around 1300 meaning bright, and quickly came to describe a sky free of clouds."
+          },
+          {
+            "term": "clear up",
+            "chinese": "天放晴；转晴",
+            "ipa": "/ˌklɪr ˈʌp/",
+            "originalMeaning": "Of the weather: to become better, with the rain stopping and the clouds moving away. Intransitive phrasal verb.",
+            "synonyms": [
+              "brighten up",
+              "improve",
+              "clear"
+            ],
+            "antonyms": [
+              "cloud over",
+              "cloud up"
+            ],
+            "examples": [
+              "It's supposed to clear up by the afternoon, so the game is still on.",
+              "The rain cleared up just in time for the fireworks."
+            ],
+            "historicalEvolution": "'Clear' as a weather verb is old; the phrasal 'clear up' for weather improving is recorded from the 1600s."
+          },
+          {
+            "term": "clear skies",
+            "chinese": "晴空万里",
+            "ipa": "/ˈklɪr ˈskaɪz/",
+            "originalMeaning": "A sky with no clouds; a standard forecast and conversation phrase, usually plural.",
+            "synonyms": [
+              "blue skies",
+              "cloudless skies"
+            ],
+            "antonyms": [
+              "gray skies",
+              "cloudy skies"
+            ],
+            "examples": [
+              "Expect clear skies and highs in the seventies tomorrow.",
+              "We got lucky with clear skies for the eclipse."
+            ],
+            "historicalEvolution": "A long-standing collocation; the plural 'skies' for the sky as it looks in a given weather is common in English since the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "klɪr",
-          "fastIpa": "klɪr",
-          "notes": "单音节：klɪr。元音是 /ɪ/ 加 r 音，读成 klɪr，不要读成『克利尔』的长音。"
+          "slowIpa": "/klɪr/",
+          "fastIpa": "/klɪr/",
+          "carefulSpeakerGuide": "One syllable: KLEER. No vowel between k and l. The vowel is close to 'ih' gliding into an American 'r'; finish with the tongue curled back, not 'ah'.",
+          "fastSpeechFeatures": [
+            "The /l/ after aspirated /k/ is partly devoiced.",
+            "In 'clear up' the /r/ links to the next vowel: /ˌklɪˈrʌp/."
+          ],
+          "intonationAndChunking": "In 'CLEAR SKIES' both are stressed and the fall lands on SKIES. In 'It'll clear UP' the particle UP takes the stress.",
+          "keyDifference": "Finish with a real American 'r' and no extra vowel: KLEER, not 'ku-li-ah'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『晴朗的』，与 sunny 的 gloss 完全相同，本卡订正为『晴朗无云的』以区分：clear 强调无云无雾，sunny 强调阳光充足。海报标音把元音写成了 ı 的字形，本卡按美式写 klɪr。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "clear",
+              "explanation": "Comparative 'clearer', superlative 'clearest'. Used before a noun ('a clear day') or after 'be' ('It's clear tonight'). Also a verb ('The sky cleared') and phrasal verb 'clear up'. Noun 'clarity' is rarely used for weather."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends lying on a blanket beside a tent in a desert campground at night, gazing up at a cloudless, star-filled sky with the Milky Way overhead; wide shot, long-exposure natural starlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/klɪr/"
       }
     },
     {
       "id": "03",
       "word": "sunny",
       "chinese": "阳光明媚的",
-      "ipa": "ˈsʌni",
+      "ipa": "/ˈsʌni/",
       "image": "vocab/describing-weather/03.webp",
       "analysis": {
-        "sense": "Bright with sunshine and little cloud.",
-        "definition": "Having a lot of sunlight; used for days, weather, and places that get plenty of sun.",
-        "examples": [
-          "It's sunny today — let's eat lunch outside.",
-          "We picked a sunny spot by the window."
-        ],
-        "forms": [
-          "sunnier",
-          "sunniest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sun",
-            "pos": "noun",
-            "chinese": "太阳"
-          },
-          {
-            "word": "sunshine",
-            "pos": "noun",
-            "chinese": "阳光"
-          }
-        ],
-        "synonyms": [
-          "bright"
-        ],
-        "antonyms": [
-          "cloudy"
-        ],
-        "confusables": [
-          "sonny"
-        ],
-        "history": "sunny 由 sun 加后缀 -y 构成，sun 源自古英语 sunne，是英语最古老的词之一；-y 是构成天气形容词的常用后缀，如 rainy、windy。",
-        "mnemonic": "sun（太阳）+ ny：太阳当空照，就是 sunny（阳光明媚的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Sunny' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常天气词；sunny day、sunny side up（煎蛋单面）都是美国生活的高频说法。"
-        },
+        "translation": "晴朗的；阳光充足的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人点煎蛋说 sunny side up，是早餐文化的标志说法。",
+          "explanation": "Yes — 'sunny' is the standard American word for daytime weather with lots of sunshine, used constantly in forecasts and conversation.",
           "evidence": [
-            "sunny side up 是美国早餐点煎蛋的固定说法",
-            "sunny California 是美国旅游宣传的经典搭配"
+            "US forecasts use 'sunny', 'mostly sunny', and 'partly sunny' for daytime skies.",
+            "Common descriptions: 'a sunny day', 'sunny California'.",
+            "Also describes a cheerful personality ('a sunny disposition')."
           ]
         },
+        "terms": [
+          {
+            "term": "sunny",
+            "chinese": "晴朗的；阳光充足的",
+            "ipa": "/ˈsʌni/",
+            "originalMeaning": "Bright with sunshine and with few or no clouds; used for days, weather, and places that get a lot of sun.",
+            "synonyms": [
+              "bright",
+              "sunshiny",
+              "cloudless",
+              "fair"
+            ],
+            "antonyms": [
+              "cloudy",
+              "overcast",
+              "gloomy"
+            ],
+            "examples": [
+              "It's sunny but cold, so bring sunglasses and a jacket.",
+              "We picked a sunny spot in the park for the picnic."
+            ],
+            "historicalEvolution": "From 'sun' plus '-y', recorded from the 1300s. 'Sun' comes from Old English 'sunne'. The 'cheerful' sense developed by the 1600s."
+          },
+          {
+            "term": "partly sunny",
+            "chinese": "局部晴；晴间多云",
+            "ipa": "/ˈpɑrtli ˈsʌni/",
+            "originalMeaning": "A US forecast term for a day with some sun and some clouds, used when clouds cover roughly half or more of the sky; nearly the same as 'partly cloudy'.",
+            "synonyms": [
+              "partly cloudy",
+              "sun and clouds"
+            ],
+            "antonyms": [
+              "mostly sunny",
+              "overcast"
+            ],
+            "examples": [
+              "Tomorrow will be partly sunny with a high of 68.",
+              "The app said partly sunny, but it rained all afternoon."
+            ],
+            "historicalEvolution": "A 20th-century US National Weather Service term; forecasters use it for daytime, while 'partly cloudy' can be used day or night."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsʌn i",
-          "fastIpa": "ˈsʌni",
-          "notes": "两个音节，重音在前：ˈsʌn-i。第一个元音是 /ʌ/，像 but 里的音，不要读成『萨尼』的重音后移。"
+          "slowIpa": "/ˈsʌ.ni/",
+          "fastIpa": "/ˈsʌni/",
+          "carefulSpeakerGuide": "Two syllables: SUN-ee. Stress the first syllable with the 'uh' of 'cup', not 'ah'. One short 'n' joins the syllables.",
+          "fastSpeechFeatures": [
+            "In 'partly sunny' the /t/ before /l/ is often a glottal stop: /ˈpɑrʔli ˈsʌni/.",
+            "The final /i/ is short and light."
+          ],
+          "intonationAndChunking": "In 'SUNny and WARM' the fall lands on WARM. In 'MOSTly SUNny' the fall lands on SUN.",
+          "keyDifference": "Use the 'uh' vowel: SUN-ee, not 'sah-nee' or 'soo-nee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『晴朗的』，与 clear 的 gloss 完全相同，本卡订正为『阳光明媚的』以区分：sunny 强调阳光多，clear 强调无云。海报标音 ['sʌni] 本对。sunny 还可形容性格开朗，如 a sunny personality。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sunny",
+              "explanation": "Comparative 'sunnier', superlative 'sunniest'. Used before a noun or after 'be' ('It's sunny'). With weather, the subject is usually dummy 'it'. Related: 'sun', 'sunshine' (uncountable), 'sunlight'. In the US, eggs cooked 'sunny-side up' have the yolk on top, unflipped."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family spreading a picnic blanket on green grass in a city park under bright sunshine and a deep blue sky, kids running with a frisbee; wide shot, crisp midday light with strong shadows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsʌni/"
       }
     },
     {
       "id": "04",
       "word": "cloudy",
       "chinese": "多云的",
-      "ipa": "ˈklaʊdi",
+      "ipa": "/ˈklaʊɾi/",
       "image": "vocab/describing-weather/04.webp",
       "analysis": {
-        "sense": "Covered with clouds, with little or no sun.",
-        "definition": "Having many clouds in the sky so the sun is mostly hidden; used in weather forecasts for overcast or partly covered skies.",
-        "examples": [
-          "It's cloudy today, but it shouldn't rain.",
-          "The forecast says cloudy with a chance of showers."
-        ],
-        "forms": [
-          "cloudier",
-          "cloudiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "cloud",
-            "pos": "noun",
-            "chinese": "云"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "clear"
-        ],
-        "confusables": [],
-        "history": "cloudy 由 cloud 加后缀 -y 构成，cloud 源自古英语 clud，本义是『岩石、土块』，后来因为云团像大土块悬在天上，词义转成了云。",
-        "mnemonic": "cloud（云）+ y：天上全是 cloud，就是 cloudy（多云的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Cloudy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "天气预报核心词；partly cloudy 是美国天气预报每天都用的说法。"
-        },
+        "translation": "多云的；阴的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报的 partly cloudy、mostly cloudy 是标准术语。",
+          "explanation": "Yes — 'cloudy' is the standard American word for a sky with many clouds, used in forecasts ('mostly cloudy', 'partly cloudy') and daily conversation.",
           "evidence": [
-            "partly cloudy 是美国天气预报的标准说法",
-            "mostly cloudy 是美国气象报道的固定搭配"
+            "US forecasts grade cloud cover: 'partly cloudy', 'mostly cloudy', 'cloudy'.",
+            "'Overcast' is the stronger, fully covered word; 'cloudy' is the everyday one.",
+            "Also used for liquids that are not clear ('cloudy water')."
           ]
         },
+        "terms": [
+          {
+            "term": "cloudy",
+            "chinese": "多云的；阴的",
+            "ipa": "/ˈklaʊdi/",
+            "originalMeaning": "Of the sky or weather: with many clouds, so the sun is mostly or completely hidden.",
+            "synonyms": [
+              "overcast",
+              "gray",
+              "gloomy",
+              "dull"
+            ],
+            "antonyms": [
+              "sunny",
+              "clear",
+              "cloudless"
+            ],
+            "examples": [
+              "It's been cloudy all week, and I really miss the sun.",
+              "Cloudy days are actually great for taking portrait photos."
+            ],
+            "historicalEvolution": "From 'cloud' plus '-y'. 'Cloud' comes from Old English 'clud', which meant a mass of rock or a hill; by the 1200s it was used for masses in the sky. 'Cloudy' in the weather sense is recorded from the 1200s."
+          },
+          {
+            "term": "partly cloudy",
+            "chinese": "局部多云；晴间多云",
+            "ipa": "/ˈpɑrtli ˈklaʊdi/",
+            "originalMeaning": "A forecast term for a sky with some clouds but also some sun or clear sky; used for day or night.",
+            "synonyms": [
+              "partly sunny",
+              "sun and clouds"
+            ],
+            "antonyms": [
+              "clear",
+              "overcast"
+            ],
+            "examples": [
+              "Partly cloudy skies tonight, with a low near 50.",
+              "It was partly cloudy, perfect weather for a long bike ride."
+            ],
+            "historicalEvolution": "A standard US National Weather Service term from the 20th century, widely used in TV and app forecasts."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈklaʊ di",
-          "fastIpa": "ˈklaʊdi",
-          "notes": "两个音节，重音在前：ˈklaʊ-di。第一个音节是双元音 /aʊ/，不要读成『克劳迪』的平音。"
+          "slowIpa": "/ˈklaʊ.di/",
+          "fastIpa": "/ˈklaʊɾi/",
+          "carefulSpeakerGuide": "Two syllables: KLOW-dee. Stress the first syllable with the 'ow' of 'now'. No vowel between k and l.",
+          "fastSpeechFeatures": [
+            "The /d/ between vowels becomes a quick flap: /ˈklaʊɾi/.",
+            "In 'mostly cloudy' the /t/ in 'mostly' is often dropped: /ˈmoʊsli ˈklaʊɾi/."
+          ],
+          "intonationAndChunking": "In 'MOSTly CLOUDy' the fall lands on CLOUD. In 'CLOUDy with a CHANCE of RAIN' the final fall is on RAIN.",
+          "keyDifference": "Use the full 'ow' glide and keep 'cl' tight: KLOW-dee, not 'ku-lao-dee'."
         },
-        "usageNotes": "海报标音把双元音写成了 ao 的字形，本卡按美式写 ˈklaʊdi。cloudy 和 overcast 的区别：cloudy 是多云、可能还有阳光，overcast 是阴云密布、完全不见太阳。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "cloudy",
+              "explanation": "Comparative 'cloudier', superlative 'cloudiest'. Used before a noun or after 'be/get' ('It's getting cloudy'). The verb phrase 'cloud over' means to become cloudy. Related: 'cloud' (countable noun), 'cloudless'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a quiet beach boardwalk under a sky full of thick gray-white clouds with only a faint patch of sun, a lone jogger and a few seagulls; wide shot, soft diffused daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈklaʊɾi/"
       }
     },
     {
       "id": "05",
       "word": "rainy",
       "chinese": "下雨的；多雨的",
-      "ipa": "ˈreɪni",
+      "ipa": "/ˈreɪni/",
       "image": "vocab/describing-weather/05.webp",
       "analysis": {
-        "sense": "Having a lot of rain, or with rain falling.",
-        "definition": "Wet with rain, or a period when rain falls often; used for days, seasons, and climates.",
-        "examples": [
-          "We stayed home on a rainy Sunday.",
-          "Seattle is famous for its rainy winters."
-        ],
-        "forms": [
-          "rainier",
-          "rainiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "rain",
-            "pos": "noun",
-            "chinese": "雨"
-          },
-          {
-            "word": "rainfall",
-            "pos": "noun",
-            "chinese": "降雨量"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "sunny"
-        ],
-        "confusables": [],
-        "history": "rainy 由 rain 加后缀 -y 构成，rain 源自古英语 regn，与德语 Regen 同源，是北欧语言里表示雨的古老词。",
-        "mnemonic": "rain（雨）+ y：天天下 rain 的日子，就是 rainy（下雨的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Rainy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常天气词；rainy day 还引申为『不时之需』，save for a rainy day 是美国人常说的理财习语。"
-        },
+        "translation": "下雨的；多雨的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人说 save for a rainy day 表示存钱应急，是经典习语。",
+          "explanation": "Yes — 'rainy' is natural American English for days, seasons, or places with a lot of rain; forecasts more often say 'rain' or 'showers', but people use 'rainy' all the time.",
           "evidence": [
-            "save for a rainy day 是美国理财文化的经典习语",
-            "rainy season 是美国天气预报的常用说法"
+            "Common phrases: 'a rainy day', 'rainy weather', 'the rainy season'.",
+            "Forecast language prefers nouns: 'rain likely', 'scattered showers'.",
+            "The idiom 'save for a rainy day' is very common in American speech about money."
           ]
         },
+        "terms": [
+          {
+            "term": "rainy",
+            "chinese": "下雨的；多雨的",
+            "ipa": "/ˈreɪni/",
+            "originalMeaning": "Having rain falling, or having a lot of rain over a period; used for days, weather, seasons, and climates.",
+            "synonyms": [
+              "wet",
+              "showery",
+              "drizzly"
+            ],
+            "antonyms": [
+              "dry",
+              "sunny"
+            ],
+            "examples": [
+              "Seattle has a reputation for rainy winters.",
+              "On rainy Saturdays we stay in and do puzzles."
+            ],
+            "historicalEvolution": "From Old English 'regnig', from 'regn' (rain) plus the adjective ending that became '-y'."
+          },
+          {
+            "term": "save for a rainy day",
+            "chinese": "未雨绸缪；存钱以备不时之需",
+            "ipa": "/ˈseɪv fɚ ə ˈreɪni ˌdeɪ/",
+            "originalMeaning": "To put money aside for a future time of need or emergency; 'a rainy day' here means a period of trouble.",
+            "synonyms": [
+              "put money aside",
+              "save up",
+              "build an emergency fund"
+            ],
+            "antonyms": [
+              "blow your money",
+              "live paycheck to paycheck"
+            ],
+            "examples": [
+              "My grandparents always told me to save for a rainy day.",
+              "I put part of every paycheck in savings, just to save for a rainy day."
+            ],
+            "historicalEvolution": "'A rainy day' meaning a time of hardship is recorded from the 1500s; the saving idiom became common by the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈreɪn i",
-          "fastIpa": "ˈreɪni",
-          "notes": "两个音节，重音在前：ˈreɪn-i。第一个音节是双元音 /eɪ/，不要读成『瑞尼』的短音。"
+          "slowIpa": "/ˈreɪ.ni/",
+          "fastIpa": "/ˈreɪni/",
+          "carefulSpeakerGuide": "Two syllables: RAY-nee. Stress the first syllable. Start with an American 'r' (lips rounded, tongue not touching), then the 'ay' glide of 'day'.",
+          "fastSpeechFeatures": [
+            "In 'a rainy day' the article is a weak schwa linked to 'rainy': /ə ˈreɪni ˈdeɪ/.",
+            "In 'save for a rainy day', 'for a' reduces to /fɚə/."
+          ],
+          "intonationAndChunking": "In 'a RAINy DAY' the fall lands on DAY. In 'SAVE for a RAINy DAY' stresses fall on SAVE, RAIN, and DAY.",
+          "keyDifference": "Start with a real American 'r', not 'l': RAY-nee, not 'lay-nee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『下雨的』，本卡扩为『下雨的；多雨的』，因为 rainy 还可形容多雨的季节和气候。海报标音把双元音写成了 eı 的字形，本卡按美式写 ˈreɪni。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "rainy",
+              "explanation": "Comparative 'rainier', superlative 'rainiest'. Mostly used before a noun ('a rainy morning'); with dummy 'it', Americans more often say 'It's raining' (right now) than 'It's rainy'. Related: 'rain' (uncountable noun and verb), 'rainfall'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a city sidewalk on a rainy afternoon, people with open umbrellas hurrying past a cafe window streaked with raindrops, wet pavement reflecting the lights; medium-wide shot, soft gray daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈreɪni/"
       }
     },
     {
       "id": "06",
       "word": "icy",
       "chinese": "结冰的；冰冷的",
-      "ipa": "ˈaɪsi",
+      "ipa": "/ˈaɪsi/",
       "image": "vocab/describing-weather/06.webp",
       "analysis": {
-        "sense": "Covered with ice, or extremely cold and slippery.",
-        "definition": "Covered in ice or made slippery by ice; used for roads, sidewalks, and winds that feel freezing.",
-        "examples": [
-          "Be careful — the sidewalk is icy this morning.",
-          "An icy wind cut through my jacket."
-        ],
-        "forms": [
-          "icier",
-          "iciest"
-        ],
-        "wordFamily": [
-          {
-            "word": "ice",
-            "pos": "noun",
-            "chinese": "冰"
-          }
-        ],
-        "synonyms": [
-          "frozen"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "icy 由 ice 加后缀 -y 构成，ice 源自古英语 is，与德语 Eis 同源；拼写上 ice 去掉 e 再加 y 变成 icy。",
-        "mnemonic": "ice（冰）去 e 加 y：路面结了 ice，就是 icy（结冰的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Icy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "冬季出行必用词；icy roads 是美国冬季新闻和路况报道的高频说法。"
-        },
+        "translation": "结冰的；冰冷刺骨的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国冬季路况报道说 icy conditions 是标准警告用语。",
+          "explanation": "Yes — 'icy' is standard American English for surfaces covered in ice and for very cold weather or wind; it is especially common in US driving and safety warnings.",
           "evidence": [
-            "icy roads 是美国冬季路况报道的高频说法",
-            "icy conditions 是美国气象警告的标准用语"
+            "US news and road signs warn of 'icy roads', 'icy conditions', and 'icy patches'.",
+            "Also used for bitterly cold air: 'an icy wind'.",
+            "Figurative use is common: 'an icy stare', 'an icy tone'."
           ]
         },
+        "terms": [
+          {
+            "term": "icy",
+            "chinese": "结冰的；冰冷刺骨的",
+            "ipa": "/ˈaɪsi/",
+            "originalMeaning": "Covered with ice and therefore slippery, or extremely cold, as icy roads or an icy wind are.",
+            "synonyms": [
+              "slippery",
+              "frozen",
+              "glazed",
+              "freezing"
+            ],
+            "antonyms": [
+              "thawed",
+              "warm",
+              "dry"
+            ],
+            "examples": [
+              "Drive slowly, the bridge gets icy before the rest of the road.",
+              "An icy wind blew off the lake all afternoon."
+            ],
+            "historicalEvolution": "From Old English 'isig', from 'is' (ice) plus the adjective ending that became '-y'. The figurative 'cold and unfriendly' sense dates from the 1800s."
+          },
+          {
+            "term": "icy roads",
+            "chinese": "结冰的路面",
+            "ipa": "/ˈaɪsi ˈroʊdz/",
+            "originalMeaning": "Roads covered with ice, which makes driving dangerous; a standard phrase in US weather and traffic reports.",
+            "synonyms": [
+              "slick roads",
+              "black ice",
+              "slippery roads"
+            ],
+            "antonyms": [
+              "clear roads",
+              "dry roads"
+            ],
+            "examples": [
+              "Schools are closed today because of icy roads.",
+              "Icy roads caused a twenty-car pileup on the interstate."
+            ],
+            "historicalEvolution": "A straightforward collocation that became a staple of American broadcast weather and traffic reports in the 20th century."
+          },
+          {
+            "term": "icy stare",
+            "chinese": "冷冰冰的目光",
+            "ipa": "/ˈaɪsi ˈstɛr/",
+            "originalMeaning": "A long, cold, hostile look that shows disapproval or anger without words; figurative.",
+            "synonyms": [
+              "cold stare",
+              "death stare",
+              "glare"
+            ],
+            "antonyms": [
+              "warm smile",
+              "friendly look"
+            ],
+            "examples": [
+              "She gave him an icy stare when he showed up an hour late.",
+              "The ref ignored the coach's icy stare and walked away."
+            ],
+            "historicalEvolution": "Uses the figurative 'cold, unfriendly' sense of 'icy'; common in English fiction and journalism since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ si",
-          "fastIpa": "ˈaɪsi",
-          "notes": "两个音节，重音在前：ˈaɪ-si。第一个音节是双元音 /aɪ/，不要读成『阿西』。"
+          "slowIpa": "/ˈaɪ.si/",
+          "fastIpa": "/ˈaɪsi/",
+          "carefulSpeakerGuide": "Two syllables: EYE-see. Stress the first syllable with the 'eye' glide. The middle sound is a voiceless 's', not 'z'.",
+          "fastSpeechFeatures": [
+            "In 'an icy wind' the /n/ of 'an' links to the vowel: /əˈnaɪsi ˈwɪnd/.",
+            "The /s/ stays voiceless between the vowels."
+          ],
+          "intonationAndChunking": "In 'ICy ROADS' the fall lands on ROADS. In 'It's REALly ICy OUT there' the main fall comes on IC.",
+          "keyDifference": "Use 'an', not 'a', before it, and a clean 's': an EYE-see, not 'a eye-zee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『结冰的』，本卡扩为『结冰的；冰冷的』，因为 icy 还可形容刺骨的寒风。海报标音把双元音写成了 ar 的字形，本卡按美式写 ˈaɪsi。icy 还可形容态度冰冷，如 an icy stare（冰冷的目光）。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "icy",
+              "explanation": "Comparative 'icier', superlative 'iciest'. Used before a noun or after 'be/get' ('The steps got icy overnight'). Takes 'an' because it begins with a vowel sound. Related: 'ice' (uncountable noun; verb 'ice over'), 'iced' (iced tea, iced coffee)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a parka stepping carefully on a glazed, ice-covered sidewalk outside a row of houses, holding a railing, a car behind him with icicles on its mirrors; medium shot, pale overcast winter light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaɪsi/"
       }
     },
     {
       "id": "07",
       "word": "snowy",
       "chinese": "下雪的；多雪的",
-      "ipa": "ˈsnoʊi",
+      "ipa": "/ˈsnoʊwi/",
       "image": "vocab/describing-weather/07.webp",
       "analysis": {
-        "sense": "With snow falling, or covered with snow.",
-        "definition": "Having snow falling or lying on the ground; used for days, winters, and mountain scenes.",
-        "examples": [
-          "It was a snowy evening, perfect for hot cocoa.",
-          "Denver had a snowy winter this year."
-        ],
-        "forms": [
-          "snowier",
-          "snowiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "snow",
-            "pos": "noun",
-            "chinese": "雪"
-          },
-          {
-            "word": "snowfall",
-            "pos": "noun",
-            "chinese": "降雪；降雪量"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "snowy 由 snow 加后缀 -y 构成，snow 源自古英语 snaw，与德语 Schnee、拉丁语 nix 同出印欧语表示雪的词根。",
-        "mnemonic": "snow（雪）+ y：雪花纷飞的日子，就是 snowy（下雪的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Snowy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "冬季日常词；snowy day 在美国还常和停课、居家联系在一起。"
-        },
+        "translation": "下雪的；积雪覆盖的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国学校因雪停课叫 snow day，是冬季生活的基本词。",
+          "explanation": "Yes — 'snowy' is natural American English for weather with falling snow or for places covered with snow; forecasts more often use the noun ('snow likely', 'snow showers').",
           "evidence": [
-            "snow day 是美国学校冬季停课的固定说法",
-            "snowy mountains 是美国西部旅游的经典搭配"
+            "Common phrases: 'a snowy day', 'snowy weather', 'snowy mountains'.",
+            "US forecasts favor nouns: 'heavy snow', 'snow showers', 'a winter storm'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "snowy",
+            "chinese": "下雪的；积雪覆盖的",
+            "ipa": "/ˈsnoʊi/",
+            "originalMeaning": "With snow falling, or covered with snow; used for days, winters, and landscapes.",
+            "synonyms": [
+              "snow-covered",
+              "wintry",
+              "snowbound"
+            ],
+            "antonyms": [
+              "snowless",
+              "mild",
+              "balmy"
+            ],
+            "examples": [
+              "We spent a snowy weekend in a cabin in Vermont.",
+              "The roads were snowy, so the bus ran almost an hour late."
+            ],
+            "historicalEvolution": "From Old English 'snawig', from 'snaw' (snow) plus the adjective ending. It also meant snow-white in older poetry."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsnoʊ i",
-          "fastIpa": "ˈsnoʊi",
-          "notes": "两个音节，重音在前：ˈsnoʊ-i。第一个音节是双元音 /oʊ/，嘴唇收圆，不要读成『斯诺伊』的平音。"
+          "slowIpa": "/ˈsnoʊ.i/",
+          "fastIpa": "/ˈsnoʊwi/",
+          "carefulSpeakerGuide": "Two syllables: SNOH-ee. Stress the first syllable with the American 'oh' glide that ends in a slight 'w'. No vowel between s and n.",
+          "fastSpeechFeatures": [
+            "A light /w/ glide links the two vowels: /ˈsnoʊwi/.",
+            "In 'a snowy day' the stress is SNOW and DAY, with 'a' reduced to schwa."
+          ],
+          "intonationAndChunking": "In 'a SNOWy WEEKend' the fall lands on WEEK. Alone: SNOWy↘.",
+          "keyDifference": "Do not split 'sn' with a vowel and use the 'oh-w' glide: SNOH-wee, not 'su-no-ee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『下雪的』，本卡扩为『下雪的；多雪的』。海报标音把双元音写成了 oo 的字形，本卡按美式写 ˈsnoʊi。snowy 形容天气和景色，snow 作名词是雪本身，作动词是下雪。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "snowy",
+              "explanation": "Comparative 'snowier', superlative 'snowiest'. Mostly used before a noun ('snowy streets'). For snow falling right now, Americans say 'It's snowing'. Related: 'snow' (uncountable noun and verb), 'snowfall', 'snowstorm'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small New England town street during gentle snowfall, snow piled on rooftops and parked cars, a couple in knit hats walking a dog through fresh snow; wide shot, soft blue winter daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsnoʊwi/"
       }
     },
     {
       "id": "08",
       "word": "muggy",
       "chinese": "闷热的",
-      "ipa": "ˈmʌɡi",
+      "ipa": "/ˈmʌɡi/",
       "image": "vocab/describing-weather/08.webp",
       "analysis": {
-        "sense": "Hot and humid, making the air feel heavy and uncomfortable.",
-        "definition": "Warm and damp in a way that makes you feel sticky and uncomfortable, typical of humid summer days.",
-        "examples": [
-          "It's so muggy today that my shirt sticks to me.",
-          "August in Houston is hot and muggy."
-        ],
-        "forms": [
-          "muggier",
-          "muggiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "mugginess",
-            "pos": "noun",
-            "chinese": "闷热"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "muddy"
-        ],
-        "history": "muggy 大约在 18 世纪进入英语，可能源自方言词 mug（雾、细雨），先指潮湿多雾，后来专指又热又潮、空气发闷的天气。",
-        "mnemonic": "muggy 和 muddy（泥泞的）只差一个字母：空气闷得像泥浆，就是 muggy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Muggy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国南部和东部夏天的高频词；hot and muggy 是天气预报的固定搭配。"
-        },
+        "translation": "闷热潮湿的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国天气预报夏天说 hot and muggy 是标准搭配，尤其在东南部。",
+          "status": "american",
+          "explanation": "Yes — 'muggy' is a very common, informal American word for hot, humid, heavy air, especially in summer in the East and South.",
           "evidence": [
-            "hot and muggy 是美国夏季天气预报的固定搭配",
-            "muggy 是美国南部夏天描述天气的高频词"
+            "Everyday American small talk: 'It's so muggy out today.'",
+            "TV meteorologists use it too: 'a muggy, stormy afternoon'.",
+            "More casual than 'humid'; British speakers also know it, but Americans use it more."
           ]
         },
+        "terms": [
+          {
+            "term": "muggy",
+            "chinese": "闷热潮湿的",
+            "ipa": "/ˈmʌɡi/",
+            "originalMeaning": "Of weather: warm and very humid, so the air feels heavy and sticky and you sweat easily. Informal.",
+            "synonyms": [
+              "humid",
+              "sticky",
+              "steamy",
+              "close"
+            ],
+            "antonyms": [
+              "dry",
+              "crisp",
+              "fresh"
+            ],
+            "examples": [
+              "It's so muggy that my shirt is stuck to my back.",
+              "Summers in Houston are long and muggy."
+            ],
+            "historicalEvolution": "From dialect 'mug' (drizzle, mist), probably of Scandinavian origin, compare Old Norse 'mugga' (drizzle); 'muggy' is recorded from the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmʌɡ i",
-          "fastIpa": "ˈmʌɡi",
-          "notes": "两个音节，重音在前：ˈmʌɡ-i。第一个元音是 /ʌ/，中间 /ɡ/ 要发清，不要读成『马吉』。"
+          "slowIpa": "/ˈmʌ.ɡi/",
+          "fastIpa": "/ˈmʌɡi/",
+          "carefulSpeakerGuide": "Two syllables: MUG-ee. Stress the first syllable with the 'uh' of 'cup'. The 'gg' is a single hard 'g', voiced.",
+          "fastSpeechFeatures": [
+            "In 'so muggy out' the final /i/ links into 'out' with a light /j/: /soʊ ˈmʌɡi jaʊt/.",
+            "The /ɡ/ is fully voiced, not a /k/."
+          ],
+          "intonationAndChunking": "Usually said with a complaining fall: 'It's SO MUGgy↘.' In 'HOT and MUGgy' the fall is on MUG.",
+          "keyDifference": "Use the 'uh' vowel and a voiced 'g': MUG-ee, not 'mah-kee'."
         },
-        "usageNotes": "海报标音 ['mʌgi] 本对。muggy 和 humid 的区别：humid 是客观湿度高，muggy 是主观感受又闷又黏，专用于形容让人不舒服的湿热天气。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "muggy",
+              "explanation": "Comparative 'muggier', superlative 'muggiest'. Usually after 'be' with dummy 'it' ('It's muggy') or before a noun ('a muggy afternoon'). Noun 'mugginess' is rare. Unrelated to 'mug' (cup) or 'mugging' (robbery)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man on a Southern city street in summer wiping sweat from his forehead with a handkerchief, shirt clinging to his back, hazy heavy air and steam rising from the pavement; medium shot, diffuse hazy sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmʌɡi/"
       }
     },
     {
       "id": "09",
       "word": "windy",
       "chinese": "风大的；有风的",
-      "ipa": "ˈwɪndi",
+      "ipa": "/ˈwɪndi/",
       "image": "vocab/describing-weather/09.webp",
       "analysis": {
-        "sense": "With a lot of wind blowing.",
-        "definition": "Having strong or noticeable wind; used for days, places, and conditions when the wind is a main feature.",
-        "examples": [
-          "It's too windy to fly a kite safely today.",
-          "Chicago is famous for being the Windy City."
-        ],
-        "forms": [
-          "windier",
-          "windiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "wind",
-            "pos": "noun",
-            "chinese": "风"
-          }
-        ],
-        "synonyms": [
-          "blustery"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "winding"
-        ],
-        "history": "windy 由 wind 加后缀 -y 构成，wind 源自古英语 wind，与拉丁语 ventus 同源；注意名词 wind 读 /wɪnd/，动词 wind（缠绕）读 /waɪnd/。",
-        "mnemonic": "wind（风）+ y：风呼呼吹的日子，就是 windy（风大的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Windy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常天气词；windy day、Windy City（芝加哥）都是美国生活的基本说法。"
-        },
+        "translation": "风大的；刮风的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；芝加哥的别名 the Windy City 是美国文化常识。",
+          "explanation": "Yes — 'windy' is the everyday American word for weather with a lot of wind, used in forecasts and conversation.",
           "evidence": [
-            "the Windy City 是芝加哥的经典别名",
-            "windy conditions 是美国天气预报的常用说法"
+            "US forecasts say 'windy' or give speeds: 'windy, with gusts up to 40 mph'.",
+            "Chicago's nickname, 'the Windy City', is known to every American.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "windy",
+            "chinese": "风大的；刮风的",
+            "ipa": "/ˈwɪndi/",
+            "originalMeaning": "With a lot of wind blowing, strongly or steadily; used for days, weather, and places exposed to wind.",
+            "synonyms": [
+              "breezy",
+              "gusty",
+              "blustery"
+            ],
+            "antonyms": [
+              "calm",
+              "still",
+              "windless"
+            ],
+            "examples": [
+              "It's too windy to open the umbrella, it'll just flip inside out.",
+              "The beach was windy, so we gave up on setting up the tent."
+            ],
+            "historicalEvolution": "From Old English 'windig', from 'wind' plus the adjective ending. It also meant long-winded or boastful in later use."
+          },
+          {
+            "term": "the Windy City",
+            "chinese": "风城；芝加哥",
+            "ipa": "/ðə ˈwɪndi ˈsɪti/",
+            "originalMeaning": "A nickname for Chicago, used widely in American media and conversation.",
+            "synonyms": [
+              "Chicago",
+              "Chi-Town"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She moved to the Windy City for a job right after college.",
+              "The Windy City is famous for deep-dish pizza and cold winters."
+            ],
+            "historicalEvolution": "Recorded from the 1870s. It is often said to mock Chicago's boastful politicians ('windy' meaning full of hot air) rather than its weather, but that story is disputed; the city is genuinely windy off Lake Michigan."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɪn di",
-          "fastIpa": "ˈwɪndi",
-          "notes": "两个音节，重音在前：ˈwɪn-di。第一个元音是短 /ɪ/，不要读成动词 wind 的 /waɪnd/。"
+          "slowIpa": "/ˈwɪn.di/",
+          "fastIpa": "/ˈwɪndi/",
+          "carefulSpeakerGuide": "Two syllables: WIN-dee. Round the lips for 'w' (not 'v'), then the short 'i' of 'sit'. Stress the first syllable.",
+          "fastSpeechFeatures": [
+            "In casual speech the /d/ after /n/ can weaken, sounding close to 'winnie'.",
+            "In 'the Windy City' the /t/ of 'city' is flapped: /ðə ˈwɪndi ˈsɪɾi/."
+          ],
+          "intonationAndChunking": "In 'the WINdy CIty' the fall is on CI. In 'It's REALly WINdy' the main fall comes on WIN.",
+          "keyDifference": "Start with a rounded 'w', not a 'v' with teeth on the lip: WIN-dee, not 'vin-dee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『有风的』，本卡扩为『风大的；有风的』，因为 windy 强调风明显、风力大，不只是有点风。海报标音把元音写成了 ı 的字形，本卡按美式写 ˈwɪndi。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "windy",
+              "explanation": "Comparative 'windier', superlative 'windiest'. Used before a noun or after 'be/get' with dummy 'it' ('It's windy'). Related: 'wind' (countable or uncountable noun: 'strong winds', 'a lot of wind'). Do not confuse with 'winding' /ˈwaɪndɪŋ/, as in a winding road."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman on a lakeside promenade holding onto her hat as strong wind whips her hair and scarf sideways, waves crashing and trees bending behind her; medium shot, bright cool daylight with fast-moving clouds. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɪndi/"
       }
     },
     {
       "id": "10",
       "word": "pouring",
       "chinese": "倾盆而下的（雨）",
-      "ipa": "ˈpɔrɪŋ",
+      "ipa": "/ˈpɔrɪŋ/",
       "image": "vocab/describing-weather/10.webp",
       "analysis": {
-        "sense": "Raining very heavily, as if water is being poured from the sky.",
-        "definition": "Used for rain that falls in large amounts very fast; the natural way to say it is raining hard right now.",
-        "examples": [
-          "It's pouring outside — grab an umbrella.",
-          "We waited under the awning because it was pouring rain."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pour",
-            "pos": "verb",
-            "chinese": "倾倒；浇"
-          },
-          {
-            "word": "downpour",
-            "pos": "noun",
-            "chinese": "倾盆大雨"
-          }
-        ],
-        "synonyms": [
-          "drenching"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "poring"
-        ],
-        "history": "pouring 是 pour 的现在分词，pour 大约在 14 世纪进入英语，来源不完全清楚，可能与中古英语 pouren（倾倒）有关；用倒水比喻大雨是很自然的引申。",
-        "mnemonic": "pour 是『倒水』：天像倒水一样下雨，就是 pouring（倾盆而下）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Pouring' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国人说大雨最自然的说法就是 It's pouring，比 raining heavily 口语得多。"
-        },
+        "translation": "倾盆大雨的；下大雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；It's pouring 是美国人描述大雨的第一反应说法。",
+          "explanation": "Yes — 'pouring' is the normal American way to say rain is falling very hard, mainly in 'It's pouring' and 'pouring rain'.",
           "evidence": [
-            "It's pouring 是美国口语说大雨的经典说法",
-            "pouring rain 是美国天气预报的常用搭配"
+            "Everyday American speech: 'It's pouring out there', 'It's pouring down'.",
+            "More natural and current than the cliché 'raining cats and dogs'.",
+            "Shared with British English, though Britons also say 'bucketing down' or 'chucking it down', which Americans rarely use."
           ]
         },
+        "terms": [
+          {
+            "term": "pouring",
+            "chinese": "倾盆大雨的；下大雨",
+            "ipa": "/ˈpɔrɪŋ/",
+            "originalMeaning": "Raining very heavily; the present participle of 'pour', used as a verb with dummy 'it' ('It's pouring') or as an adjective before 'rain'.",
+            "synonyms": [
+              "pouring down",
+              "coming down hard",
+              "teeming"
+            ],
+            "antonyms": [
+              "drizzling",
+              "sprinkling"
+            ],
+            "examples": [
+              "Grab an umbrella, it's pouring outside.",
+              "It started pouring the second we left the restaurant."
+            ],
+            "historicalEvolution": "'Pour' entered English around 1300, of uncertain origin, perhaps from Old French 'purer' (to pour off, strain). The weather use with 'it' is recorded from the 1700s."
+          },
+          {
+            "term": "pouring rain",
+            "chinese": "倾盆大雨",
+            "ipa": "/ˈpɔrɪŋ ˈreɪn/",
+            "originalMeaning": "Very heavy rain falling in large amounts; a common noun phrase in descriptions and stories.",
+            "synonyms": [
+              "downpour",
+              "heavy rain",
+              "torrential rain"
+            ],
+            "antonyms": [
+              "drizzle",
+              "light rain"
+            ],
+            "examples": [
+              "We waited for the bus in the pouring rain for twenty minutes.",
+              "The team kept playing through the pouring rain."
+            ],
+            "historicalEvolution": "Uses the participle 'pouring' as an adjective; the phrase is common in English writing from the 1800s."
+          },
+          {
+            "term": "when it rains, it pours",
+            "chinese": "祸不单行",
+            "ipa": "/ˈwɛn ɪt ˈreɪnz | ɪt ˈpɔrz/",
+            "originalMeaning": "A saying meaning that when one bad thing happens, others often follow at once; the American form of the British 'it never rains but it pours'.",
+            "synonyms": [
+              "bad things come in threes",
+              "trouble never comes alone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "First my car broke down, then I lost my phone, when it rains, it pours.",
+              "The restaurant lost its chef and flooded in the same week, so when it rains, it pours."
+            ],
+            "historicalEvolution": "From the older British proverb 'it never rains but it pours', recorded from the 1700s. Morton Salt's 1914 slogan 'When it rains it pours' helped make the shorter American wording standard."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɔr ɪŋ",
-          "fastIpa": "ˈpɔrɪŋ",
-          "notes": "两个音节，重音在前：ˈpɔr-ɪŋ。第一个音节带 /r/，读成 pɔr，词尾是鼻音 /ŋ/。"
+          "slowIpa": "/ˈpɔr.ɪŋ/",
+          "fastIpa": "/ˈpɔrɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: POR-ing. Stress the first syllable. The vowel is 'aw' colored by an American 'r', as in 'more'. End with 'ng', not 'n' or 'ng-g'.",
+          "fastSpeechFeatures": [
+            "In 'it's pouring' the /ts/ links directly to /p/: /ɪts ˈpɔrɪŋ/.",
+            "In very casual speech '-ing' may be /ɪn/: 'it's pourin''."
+          ],
+          "intonationAndChunking": "In 'It's POURing↘' the fall lands on POUR. In 'when it RAINS / it POURS' each thought group ends with its own stress, the final fall on POURS.",
+          "keyDifference": "Keep the 'r' in the first syllable: POR-ing, not 'poh-ring' or 'paw-ing'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『倾盆大雨的』，本卡订正为『倾盆而下的（雨）』，因为 pouring 本是动词形式，固定用法是 It's pouring 或 pouring rain。海报标音把词尾鼻音写成了 n 的字形，本卡按美式写 ˈpɔrɪŋ。"
+        "grammar": {
+          "structure": "Present participle (verb 'pour', used with dummy 'it' or as an adjective)",
+          "points": [
+            {
+              "label": "Present participle",
+              "excerpt": "pouring",
+              "explanation": "Most often in the progressive with dummy 'it': 'It's pouring (down)', 'It was pouring'. Also an adjective before 'rain'. 'Pour' is a regular verb: pour, pours, poured, pouring. Do not confuse with 'poring' (poring over a book)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: heavy rain pouring down on a city street at dusk, sheets of water bouncing off the pavement, two coworkers huddled under a shop awning watching the downpour; medium-wide shot, dim gray light with glowing streetlights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɔrɪŋ/"
       }
     },
     {
       "id": "11",
       "word": "foggy",
       "chinese": "雾大的；有雾的",
-      "ipa": "ˈfɑɡi",
+      "ipa": "/ˈfɑɡi/",
       "image": "vocab/describing-weather/11.webp",
       "analysis": {
-        "sense": "Full of fog, so it is hard to see far.",
-        "definition": "Covered with thick fog that limits visibility; used for mornings, coasts, and driving conditions.",
-        "examples": [
-          "Drive slowly — it's foggy on the highway.",
-          "San Francisco gets foggy in the summer."
-        ],
-        "forms": [
-          "foggier",
-          "foggiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "fog",
-            "pos": "noun",
-            "chinese": "雾"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "clear"
-        ],
-        "confusables": [
-          "froggy"
-        ],
-        "history": "foggy 由 fog 加后缀 -y 构成，fog 大约在 16 世纪进入英语，可能源自斯堪的纳维亚语 fog（细雨、雾），后来专指能见度低的浓雾。",
-        "mnemonic": "fog（雾）+ gy：雾大到看不清路，就是 foggy（雾大的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Foggy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "开车和天气预报常用；foggy morning、dense fog advisory 是美国路况报道的高频说法。"
-        },
+        "translation": "有雾的；雾气弥漫的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国气象局的 dense fog advisory（浓雾提示）是冬季和沿海常见警告。",
+          "explanation": "Yes — 'foggy' is the standard American word for weather with fog that limits visibility, used in forecasts and conversation.",
           "evidence": [
-            "dense fog advisory 是美国气象局的标准警告",
-            "foggy 是旧金山夏天描述天气的高频词"
+            "US forecasts use 'patchy fog' and 'dense fog advisory'; people say 'It's foggy this morning.'",
+            "San Francisco's summer fog is a well-known American reference.",
+            "Also figurative: 'My memory is a little foggy.'"
           ]
         },
+        "terms": [
+          {
+            "term": "foggy",
+            "chinese": "有雾的；雾气弥漫的",
+            "ipa": "/ˈfɔɡi/",
+            "originalMeaning": "Full of fog, the thick cloud of tiny water droplets near the ground that makes it hard to see far.",
+            "synonyms": [
+              "misty",
+              "hazy",
+              "murky",
+              "soupy"
+            ],
+            "antonyms": [
+              "clear",
+              "bright"
+            ],
+            "examples": [
+              "It's really foggy on the bridge, so turn your low beams on.",
+              "Foggy mornings in San Francisco usually burn off by noon."
+            ],
+            "historicalEvolution": "From 'fog' plus '-y'. 'Fog' may come from a Scandinavian word related to Danish 'fog' (spray, drifting snow); its origin is uncertain. 'Foggy' meant marshy or thick in the 1400s before the weather sense took over in the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɑɡ i",
-          "fastIpa": "ˈfɑɡi",
-          "notes": "两个音节，重音在前：ˈfɑɡ-i。第一个元音是 /ɑ/，嘴张大，不要读成『弗吉』。"
+          "slowIpa": "/ˈfɔ.ɡi/",
+          "fastIpa": "/ˈfɑɡi/",
+          "carefulSpeakerGuide": "Two syllables: FAW-ghee. Stress the first syllable. The 'gg' is a single hard 'g', not 'j'.",
+          "fastSpeechFeatures": [
+            "Many Americans use the 'ah' vowel: /ˈfɑɡi/; others keep /ɔ/. Both are standard.",
+            "The /ɡ/ is fully voiced."
+          ],
+          "intonationAndChunking": "In 'a FOGgy MORNing' the fall lands on MORN. In 'It's REALly FOGgy' the main fall comes on FOG.",
+          "keyDifference": "Use a hard 'g' and an open vowel: FAH-ghee, not 'foh-jee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『有雾的』，本卡扩为『雾大的；有雾的』，因为 foggy 强调雾浓、能见度低。海报标音 ['fɔ:gi] 用了 ɔ: 的长音字形，本卡按美式写 ˈfɑɡi。foggy 还可形容头脑不清醒，如 My brain feels foggy。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "foggy",
+              "explanation": "Comparative 'foggier', superlative 'foggiest'. Used before a noun or after 'be' with dummy 'it'. Related: 'fog' (uncountable noun; verb 'fog up', of glasses or windows). The British idiom 'I haven't the foggiest' (no idea) is rare in American speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a car with headlights on driving slowly across a suspension bridge whose towers disappear into thick white fog, a cyclist on the walkway barely visible; wide shot, soft diffused morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɑɡi/"
       }
     },
     {
       "id": "12",
       "word": "drizzle",
       "chinese": "毛毛雨",
-      "ipa": "ˈdrɪzəl",
+      "ipa": "/ˈdrɪzl̩/",
       "image": "vocab/describing-weather/12.webp",
       "analysis": {
-        "sense": "Very light, fine rain with tiny drops.",
-        "definition": "Fine, misty rain made of very small drops that fall slowly and barely wet the ground.",
-        "examples": [
-          "A light drizzle fell all morning.",
-          "It was only drizzling, so we kept walking."
-        ],
-        "forms": [
-          "drizzles",
-          "drizzled",
-          "drizzling"
-        ],
-        "wordFamily": [
-          {
-            "word": "drizzle",
-            "pos": "verb",
-            "chinese": "下毛毛雨；淋洒"
-          },
-          {
-            "word": "drizzly",
-            "pos": "adjective",
-            "chinese": "下着毛毛雨的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sprinkle"
-        ],
-        "history": "可能源自古英语 drēosan（落下、滴落）的指小形式，17 世纪前后以现在的形式流行开来；词源细节学界仍有争论。",
-        "mnemonic": "drizzle 的雨滴细得像雾：dri- 像滴（drip），-zzle 轻轻落下，毛毛雨就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Drizzle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常天气词，也常作动词用（It's drizzling）；比 rain 轻得多，伞可打可不打的程度。"
-        },
+        "translation": "毛毛雨；下毛毛雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报说 light drizzle、drizzle and fog 是沿海地区常见搭配。",
+          "explanation": "Yes — 'drizzle' is the standard American word for light, fine rain, both as a noun and a verb; Americans also say 'sprinkle' for a few light drops.",
           "evidence": [
-            "light drizzle 是美国天气预报的标准说法",
-            "drizzle 是美国西北部描述天气的高频词"
+            "US forecasts use 'drizzle' and 'patchy drizzle'; people say 'It's just drizzling.'",
+            "'Sprinkling' is a common American alternative for very light, scattered rain.",
+            "In cooking, 'drizzle' means to pour a thin stream of liquid, a very common American recipe verb."
           ]
         },
+        "terms": [
+          {
+            "term": "drizzle",
+            "chinese": "毛毛雨；下毛毛雨",
+            "ipa": "/ˈdrɪzəl/",
+            "originalMeaning": "Light rain made of very small, fine drops that fall steadily; as a verb, to rain in this way.",
+            "synonyms": [
+              "light rain",
+              "sprinkle",
+              "mist"
+            ],
+            "antonyms": [
+              "downpour",
+              "deluge",
+              "heavy rain"
+            ],
+            "examples": [
+              "It's only a drizzle, you don't need an umbrella.",
+              "It drizzled all morning, then cleared up in time for the game."
+            ],
+            "historicalEvolution": "Recorded from the 1540s, probably an altered form of Middle English 'drysning' (a falling, as of dew), related to Old English 'dreosan' (to fall). The cooking sense is from the late 20th century."
+          },
+          {
+            "term": "drizzle with",
+            "chinese": "淋上；浇上少许",
+            "ipa": "/ˈdrɪzəl wɪθ/",
+            "originalMeaning": "In cooking, to pour a thin stream of a liquid such as oil, honey, or sauce over food: 'drizzle something with something'.",
+            "synonyms": [
+              "sprinkle with",
+              "dress with",
+              "top with"
+            ],
+            "antonyms": [
+              "drench",
+              "soak"
+            ],
+            "examples": [
+              "Drizzle the salad with olive oil and a little balsamic.",
+              "She drizzled the pancakes with warm maple syrup."
+            ],
+            "historicalEvolution": "Extends the 'fine rain' image to pouring liquid in thin lines; common in American recipes since the 1980s and 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdrɪ zəl",
-          "fastIpa": "ˈdrɪzəl",
-          "notes": "两个音节，重音在前：ˈdrɪz-əl。第二个音节是成音节的 /zəl/，不要读成『德里泽』。"
+          "slowIpa": "/ˈdrɪz.əl/",
+          "fastIpa": "/ˈdrɪzl̩/",
+          "carefulSpeakerGuide": "Two syllables: DRIZ-ul. Stress the first syllable with the short 'i' of 'sit'. 'Dr' sounds close to 'jr'. The 'zz' is a voiced 'z', and the ending is a dark l with almost no vowel.",
+          "fastSpeechFeatures": [
+            "The final syllable is a syllabic dark l: /ˈdrɪzl̩/.",
+            "The /d/ before /r/ is affricated, sounding like the start of 'jr'."
+          ],
+          "intonationAndChunking": "In 'It's JUST DRIZzling' the fall lands on DRIZ. In 'DRIZzle with OLive oil' stresses fall on DRIZ and OL.",
+          "keyDifference": "Voice the 'z' and end on a dark l: DRIZ-ul, not 'dris-so'."
         },
-        "usageNotes": "海报标音把第二个音节写成了 zl 的字形，本卡按美式写 ˈdrɪzəl。drizzle 是最轻的雨，比 shower（阵雨）还小；作动词时表示下毛毛雨。"
+        "grammar": {
+          "structure": "Noun (uncountable, sometimes countable) and regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "drizzle",
+              "explanation": "Usually uncountable ('There was drizzle all day'), but 'a drizzle' is used for one spell of it ('just a drizzle'). In cooking, 'a drizzle of honey' means a thin stream."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "drizzle",
+              "explanation": "With dummy 'it' for weather: 'It's drizzling', 'It drizzled'. Transitive in cooking: 'drizzle the sauce over the fish' or 'drizzle the fish with sauce'. Forms: drizzles, drizzled, drizzling. Adjective 'drizzly'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman walking a dog along a park path in light drizzle, fine droplets visible in the air and beading on her jacket hood, no umbrella, damp green grass; medium shot, soft gray morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdrɪzl̩/"
       }
     },
     {
       "id": "13",
       "word": "stormy",
       "chinese": "暴风雨的",
-      "ipa": "ˈstɔrmi",
+      "ipa": "/ˈstɔrmi/",
       "image": "vocab/describing-weather/13.webp",
       "analysis": {
-        "sense": "With strong wind, heavy rain, and often thunder.",
-        "definition": "Having violent weather with wind and rain; also used for a troubled or angry mood or relationship.",
-        "examples": [
-          "The ferry was canceled because of stormy weather.",
-          "It was a stormy night with thunder and lightning."
-        ],
-        "forms": [
-          "stormier",
-          "stormiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "storm",
-            "pos": "noun",
-            "chinese": "暴风雨；风暴"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "calm"
-        ],
-        "confusables": [
-          "story"
-        ],
-        "history": "stormy 由 storm 加后缀 -y 构成，storm 源自古英语 storm，与德语 Sturm 同源，本义是『骚动、喧闹』，后来专指狂风暴雨的天气。",
-        "mnemonic": "storm（暴风雨）+ y：狂风暴雨的日子，就是 stormy（暴风雨的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Stormy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "天气预报和日常都常用；stormy weather、stormy relationship 都是自然搭配。"
-        },
+        "translation": "暴风雨的；风雨交加的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报说 stormy weather 是夏季雷暴季的标准说法。",
+          "explanation": "Yes — 'stormy' is standard American English for weather with strong wind, heavy rain, and often thunder; forecasts more often name the event ('thunderstorms').",
           "evidence": [
-            "stormy weather 是美国天气预报的常用搭配",
-            "stormy 是美国中西部雷暴季的高频词"
+            "Common phrases: 'a stormy night', 'stormy weather', 'stormy seas'.",
+            "US forecasts say 'severe thunderstorms' or 'storms likely' rather than 'stormy'.",
+            "Figurative uses are frequent: 'a stormy relationship', 'a stormy meeting'."
           ]
         },
+        "terms": [
+          {
+            "term": "stormy",
+            "chinese": "暴风雨的；风雨交加的",
+            "ipa": "/ˈstɔrmi/",
+            "originalMeaning": "With a storm or storms: strong wind and heavy rain, often with thunder and lightning, or rough seas.",
+            "synonyms": [
+              "rough",
+              "blustery",
+              "squally",
+              "tempestuous"
+            ],
+            "antonyms": [
+              "calm",
+              "fair",
+              "still"
+            ],
+            "examples": [
+              "The ferry was canceled because of stormy weather.",
+              "We stayed up watching the lightning on a stormy summer night."
+            ],
+            "historicalEvolution": "From 'storm' plus '-y', recorded from the 1200s. 'Storm' comes from Old English 'storm', related to German 'Sturm'. The figurative 'turbulent' sense dates from the 1500s."
+          },
+          {
+            "term": "stormy relationship",
+            "chinese": "动荡不安的关系",
+            "ipa": "/ˈstɔrmi rɪˈleɪʃənˌʃɪp/",
+            "originalMeaning": "A relationship full of fights, strong emotions, and breakups and reunions; figurative.",
+            "synonyms": [
+              "rocky relationship",
+              "on-and-off relationship",
+              "turbulent relationship"
+            ],
+            "antonyms": [
+              "stable relationship",
+              "harmonious relationship"
+            ],
+            "examples": [
+              "The singer wrote the album about her stormy relationship with a famous actor.",
+              "They had a stormy relationship in college but are good friends now."
+            ],
+            "historicalEvolution": "Applies the figurative 'turbulent, angry' sense of 'stormy' to relationships; common in American entertainment journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstɔr mi",
-          "fastIpa": "ˈstɔrmi",
-          "notes": "两个音节，重音在前：ˈstɔr-mi。第一个音节带 /r/，读成 stɔr，不要丢掉 r 音。"
+          "slowIpa": "/ˈstɔr.mi/",
+          "fastIpa": "/ˈstɔrmi/",
+          "carefulSpeakerGuide": "Two syllables: STOR-mee. Stress the first syllable. The 'st' cluster has no vowel inside, and the t after s has no puff of air. The vowel is 'or' as in 'more', with a full American 'r'.",
+          "fastSpeechFeatures": [
+            "The /t/ after /s/ is unaspirated.",
+            "The /r/ and /m/ join smoothly with no vowel between them."
+          ],
+          "intonationAndChunking": "In 'a STORMy NIGHT' the fall lands on NIGHT. In 'a STORMy reLAtionship' the fall comes on LA.",
+          "keyDifference": "Keep the 'r' before the 'm': STOR-mee, not 'staw-mee' or 'su-to-mee'."
         },
-        "usageNotes": "海报标音 ['stɔ:rmi] 用了 ɔ: 的长音字形，本卡按美式写 ˈstɔrmi。stormy 还可形容关系或情绪激烈动荡，如 a stormy marriage（风波不断的婚姻）。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "stormy",
+              "explanation": "Comparative 'stormier', superlative 'stormiest'. Used before a noun or after 'be/get'. Related: 'storm' (countable noun; verb 'storm out' = leave angrily), 'thunderstorm', 'snowstorm'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a lighthouse on a rocky coast as huge waves crash against it under dark churning storm clouds, rain slanting in the wind; wide shot, dramatic low light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈstɔrmi/"
       }
     },
     {
       "id": "14",
       "word": "overcast",
       "chinese": "阴天的；阴云密布的",
-      "ipa": "ˈoʊvɚˌkæst",
+      "ipa": "/ˈoʊvɚˌkæst/",
       "image": "vocab/describing-weather/14.webp",
       "analysis": {
-        "sense": "Completely covered with gray clouds, with no sun visible.",
-        "definition": "With the sky fully covered by clouds so the light is gray and dull; darker and more complete than simply cloudy.",
-        "examples": [
-          "The sky stayed overcast all day.",
-          "It was overcast and chilly at the beach."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [
-          "gray"
-        ],
-        "antonyms": [
-          "clear"
-        ],
-        "confusables": [
-          "overcoat"
-        ],
-        "history": "overcast 由 over 加 cast 构成，cast 源自古诺尔斯语 kasta（投掷、覆盖），字面是『被盖在上面』，16 世纪起专指天空被云层完全覆盖。",
-        "mnemonic": "over（在上）+ cast（盖住）：云把天全盖住，就是 overcast（阴云密布）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Overcast' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "天气预报常用词，比 cloudy 更正式一点；overcast skies 是气象报道的固定说法。"
-        },
+        "translation": "阴天的；阴云密布的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报说 overcast skies 是冬季和沿海地区的标准说法。",
+          "explanation": "Yes — 'overcast' is standard American English for a sky completely covered by clouds; it is slightly more technical than 'cloudy' and common in forecasts, aviation, and photography.",
           "evidence": [
-            "overcast skies 是美国气象报道的固定搭配",
-            "overcast 是美国西北部冬天的标志天气词"
+            "US forecasters and pilots use 'overcast' for full cloud cover.",
+            "In casual speech many Americans just say 'It's cloudy' or 'It's gray out.'",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "overcast",
+            "chinese": "阴天的；阴云密布的",
+            "ipa": "/ˌoʊvɚˈkæst/",
+            "originalMeaning": "Of the sky or weather: completely covered with gray clouds, so no sun is visible and the light is dull and even.",
+            "synonyms": [
+              "cloudy",
+              "gray",
+              "dull",
+              "leaden"
+            ],
+            "antonyms": [
+              "clear",
+              "sunny",
+              "cloudless"
+            ],
+            "examples": [
+              "It was overcast all day, but it never actually rained.",
+              "Photographers love overcast days because the light is soft."
+            ],
+            "historicalEvolution": "From the Middle English verb 'overcast' (to cover, to darken), from 'over' plus 'cast'. The adjective describing a cloud-covered sky dates from the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ vɚ ˌkæst",
-          "fastIpa": "ˈoʊvɚˌkæst",
-          "notes": "三个音节，主重音在前、次重音在后：ˈoʊ-vɚ-ˌkæst。不要把重音放到最后读成 over-ˈcast。"
+          "slowIpa": "/ˌoʊ.vɚ.ˈkæst/",
+          "fastIpa": "/ˈoʊvɚˌkæst/",
+          "carefulSpeakerGuide": "Three syllables: oh-ver-CAST. In dictionaries the main stress is on CAST; before a noun ('an OVercast sky') it often shifts to the first syllable. The middle syllable is an r-colored 'er', and 'cast' has the open 'a' of 'cat'.",
+          "fastSpeechFeatures": [
+            "Stress often moves to the first syllable before a noun: 'an overcast day' /ən ˈoʊvɚˌkæst ˈdeɪ/.",
+            "The final /t/ is often unreleased before a consonant."
+          ],
+          "intonationAndChunking": "Alone or at the end, 'It's overCAST↘'. Before a noun: 'an OVercast SKY', with the fall on SKY.",
+          "keyDifference": "Use the 'a' of 'cat', not 'ah', and an American 'er' in the middle: oh-ver-CAST, not 'oh-wa-kahst'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『阴天的』，本卡扩为『阴天的；阴云密布的』。海报标音把重音标在了最后，本卡按美式订正为 ˈoʊvɚˌkæst，重音在第一个音节。overcast 比 cloudy 更阴：cloudy 可能还有阳光，overcast 是完全不见太阳。"
+        "grammar": {
+          "structure": "Adjective",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "overcast",
+              "explanation": "Used before a noun ('overcast skies') or after 'be' ('It's overcast'). Usually not compared, since it means fully covered, though 'mostly overcast' is used. As a noun in aviation, 'an overcast' is a full cloud layer."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a rural highway through flat farmland under a uniform, heavy gray sky with no break in the clouds, a lone pickup truck on the road; wide shot, flat dull daylight with no shadows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊvɚˌkæst/"
       }
     },
     {
       "id": "15",
       "word": "thunder",
       "chinese": "雷声；打雷",
-      "ipa": "ˈθʌndɚ",
+      "ipa": "/ˈθʌndɚ/",
       "image": "vocab/describing-weather/15.webp",
       "analysis": {
-        "sense": "The loud rumbling sound that follows lightning.",
-        "definition": "The deep, rolling noise in the sky during a storm, caused by lightning; also the verb for making this sound.",
-        "examples": [
-          "We heard thunder in the distance.",
-          "It thundered all night, but it never rained."
-        ],
-        "forms": [
-          "thunders",
-          "thundered",
-          "thundering"
-        ],
-        "wordFamily": [
-          {
-            "word": "thunderstorm",
-            "pos": "noun",
-            "chinese": "雷暴"
-          },
-          {
-            "word": "thunderous",
-            "pos": "adjective",
-            "chinese": "雷鸣般的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "thunder 源自古英语 thunor，与德语 Donner、北欧雷神 Thor 的名字同源，都来自印欧语表示『轰鸣』的词根。",
-        "mnemonic": "thunder 和 Thor（雷神）同源：雷神发怒的声音就是 thunder（雷声）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Thunder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常天气词；thunder and lightning 是固定搭配，顺序不能反。"
-        },
+        "translation": "雷；雷声；打雷",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人说 thunder and lightning 是固定顺序，雷暴预警叫 thunderstorm warning。",
+          "explanation": "Yes — 'thunder' is the only standard word for the sound after lightning in American and British English, as a noun and a verb.",
           "evidence": [
-            "thunderstorm warning 是美国气象局的标准警告",
-            "thunder and lightning 是美国人固定的搭配顺序"
+            "Common phrases: 'a clap of thunder', 'a rumble of thunder', 'thunder and lightning'.",
+            "Forecasts name the event 'thunderstorms'; 'thunder' alone is the sound.",
+            "Also figurative: 'thunderous applause', 'steal someone's thunder'."
           ]
         },
+        "terms": [
+          {
+            "term": "thunder",
+            "chinese": "雷；雷声；打雷",
+            "ipa": "/ˈθʌndɚ/",
+            "originalMeaning": "The loud cracking or rumbling sound heard after lightning, caused by air expanding suddenly from the heat; as a verb, to make this sound.",
+            "synonyms": [
+              "rumble",
+              "crash",
+              "boom",
+              "thunderclap"
+            ],
+            "antonyms": [
+              "silence",
+              "quiet"
+            ],
+            "examples": [
+              "The dog hides under the bed every time it hears thunder.",
+              "It thundered all night, but we barely got any rain."
+            ],
+            "historicalEvolution": "From Old English 'thunor', related to Old Norse 'Thor', the god of thunder; Thursday is named after him. The 'd' was added in Middle English."
+          },
+          {
+            "term": "thunderstorm",
+            "chinese": "雷雨；雷暴",
+            "ipa": "/ˈθʌndɚˌstɔrm/",
+            "originalMeaning": "A storm with thunder and lightning, usually heavy rain, and sometimes hail or strong winds.",
+            "synonyms": [
+              "storm",
+              "electrical storm",
+              "t-storm"
+            ],
+            "antonyms": [
+              "clear weather",
+              "calm"
+            ],
+            "examples": [
+              "A thunderstorm knocked out the power in our neighborhood.",
+              "Afternoon thunderstorms are common in Florida every summer."
+            ],
+            "historicalEvolution": "A compound of 'thunder' and 'storm', recorded from the 1650s; 'severe thunderstorm warning' is a standard US weather alert."
+          },
+          {
+            "term": "steal someone's thunder",
+            "chinese": "抢某人的风头",
+            "ipa": "/ˈstil ˌsʌmwʌnz ˈθʌndɚ/",
+            "originalMeaning": "To take attention or credit away from someone, often by doing or announcing something first.",
+            "synonyms": [
+              "upstage",
+              "outshine",
+              "beat someone to the punch"
+            ],
+            "antonyms": [
+              "give someone the spotlight"
+            ],
+            "examples": [
+              "I didn't want to steal her thunder, so I waited to announce my engagement.",
+              "The rookie stole the veteran's thunder with a last-second goal."
+            ],
+            "historicalEvolution": "From an 18th-century story about playwright John Dennis, who invented a device for stage thunder; when another theater used his method, he complained they had stolen his thunder."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈθʌn dɚ",
-          "fastIpa": "ˈθʌndɚ",
-          "notes": "两个音节，重音在前：ˈθʌn-dɚ。开头是清齿擦音 /θ/，舌尖轻触上齿，不要读成 /s/ 或 /t/。"
+          "slowIpa": "/ˈθʌn.dɚ/",
+          "fastIpa": "/ˈθʌndɚ/",
+          "carefulSpeakerGuide": "Two syllables: THUN-der. The first sound is 'th' as in 'think': tongue tip between the teeth, blowing air, no voice. Use the 'uh' of 'cup'. End with an American 'er'.",
+          "fastSpeechFeatures": [
+            "The ending '-der' is a single r-colored vowel: /dɚ/.",
+            "In 'thunder and lightning' the /ɚ/ links to the reduced 'and': /ˈθʌndɚ ən ˈlaɪtnɪŋ/."
+          ],
+          "intonationAndChunking": "In 'THUNder and LIGHTning' the fall lands on LIGHT. In 'STEAL her THUNder' the fall lands on THUN.",
+          "keyDifference": "Put the tongue between the teeth for 'th': THUN-der, not 'sun-der' or 'tun-der'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『雷声』，本卡扩为『雷声；打雷』，因为 thunder 名词动词同形。海报标音把弱读音节写成了 der 的字形，本卡按美式写 ˈθʌndɚ。注意搭配顺序是 thunder and lightning，先雷后电。"
+        "grammar": {
+          "structure": "Uncountable noun; regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "thunder",
+              "explanation": "Usually uncountable: 'I heard thunder', not 'a thunder'. For one sound say 'a clap of thunder', 'a rumble of thunder', or 'a thunderclap'. Adjective 'thunderous'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "thunder",
+              "explanation": "With dummy 'it' for weather: 'It's thundering', 'It thundered'. Also figurative for loud movement or speech: 'Trucks thundered past.' Forms: thunders, thundered, thundering."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family on a covered porch flinching and looking up at a dark, rumbling storm sky over open fields, a small child covering her ears while a dog presses against her legs; medium-wide shot, dim stormy light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθʌndɚ/"
       }
     },
     {
       "id": "16",
       "word": "gusty",
       "chinese": "阵风大的",
-      "ipa": "ˈɡʌsti",
+      "ipa": "/ˈɡʌsti/",
       "image": "vocab/describing-weather/16.webp",
       "analysis": {
-        "sense": "With sudden, strong bursts of wind.",
-        "definition": "Having wind that blows in sudden, powerful bursts rather than steadily; used in forecasts and for outdoor conditions.",
-        "examples": [
-          "It was gusty at the airport, so flights were delayed.",
-          "Gusty winds knocked over the patio umbrella."
-        ],
-        "forms": [
-          "gustier",
-          "gustiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "gust",
-            "pos": "noun",
-            "chinese": "阵风"
-          }
-        ],
-        "synonyms": [
-          "blustery"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "gutsy"
-        ],
-        "history": "gusty 由 gust 加后缀 -y 构成，gust 大约在 16 世纪进入英语，可能源自古诺尔斯语 gustr（阵风），专指突然冲来的一阵风。",
-        "mnemonic": "gust（一阵风）+ y：一阵阵猛风扑来，就是 gusty（阵风大的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Gusty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "天气预报常用词；gusty winds 是美国气象报道的固定搭配，日常口语也常听见。"
-        },
+        "translation": "阵风大的；狂风阵阵的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报说 gusty winds up to 40 mph 是标准说法。",
+          "explanation": "Yes — 'gusty' is standard American English, especially in forecasts, for wind that blows in sudden strong bursts rather than steadily.",
           "evidence": [
-            "gusty winds 是美国气象报道的固定搭配",
-            "wind gusts 是美国天气预报报告风速的标准用语"
+            "US forecasts say 'gusty winds' and 'gusts up to 45 mph'.",
+            "In casual speech people often just say 'windy'; 'gusty' sounds more precise.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "gusty",
+            "chinese": "阵风大的；狂风阵阵的",
+            "ipa": "/ˈɡʌsti/",
+            "originalMeaning": "Of wind or weather: blowing in sudden, strong bursts (gusts) rather than at a steady speed.",
+            "synonyms": [
+              "blustery",
+              "squally",
+              "windy"
+            ],
+            "antonyms": [
+              "calm",
+              "still",
+              "steady"
+            ],
+            "examples": [
+              "Gusty winds knocked over our patio umbrella.",
+              "It's gusty on the bridge, so trucks have to slow down."
+            ],
+            "historicalEvolution": "From 'gust' plus '-y', recorded from the late 1500s. 'Gust' probably comes from Old Norse 'gustr' (a cold blast of wind)."
+          },
+          {
+            "term": "gusty winds",
+            "chinese": "阵风；强阵风",
+            "ipa": "/ˈɡʌsti ˈwɪndz/",
+            "originalMeaning": "Winds that come in sudden strong bursts; a standard US forecast phrase, often with a top speed.",
+            "synonyms": [
+              "wind gusts",
+              "strong gusts",
+              "blustery winds"
+            ],
+            "antonyms": [
+              "light winds",
+              "calm winds"
+            ],
+            "examples": [
+              "Expect gusty winds up to 50 miles per hour this afternoon.",
+              "Gusty winds spread the wildfire faster than crews expected."
+            ],
+            "historicalEvolution": "A fixed collocation of 20th-century weather forecasting; it frequently appears in National Weather Service alerts."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡʌs ti",
-          "fastIpa": "ˈɡʌsti",
-          "notes": "两个音节，重音在前：ˈɡʌs-ti。第一个元音是 /ʌ/，中间 /st/ 两个辅音都要发清。"
+          "slowIpa": "/ˈɡʌs.ti/",
+          "fastIpa": "/ˈɡʌsti/",
+          "carefulSpeakerGuide": "Two syllables: GUST-ee. Stress the first syllable with the 'uh' of 'cup'. Start with a hard 'g'; the t after s has no puff of air.",
+          "fastSpeechFeatures": [
+            "The /t/ after /s/ is unaspirated and light.",
+            "In 'gusty winds' the final /i/ moves straight into /w/: /ˈɡʌsti ˈwɪndz/."
+          ],
+          "intonationAndChunking": "In 'GUSTy WINDS' the fall lands on WINDS. In 'It's GUSTy↘' the adjective takes the fall.",
+          "keyDifference": "Use a hard 'g' and the 'uh' vowel: GUST-ee, not 'goo-stee' or 'kas-tee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『阵风强劲的』，本卡订正为『阵风大的』，说法更自然。海报标音 ['gʌsti] 本对。gusty 和 windy 的区别：windy 是持续风大，gusty 是风一阵阵突然变强。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "gusty",
+              "explanation": "Comparative 'gustier', superlative 'gustiest'. Used before a noun ('gusty winds') or after 'be' with dummy 'it'. Related: 'gust' (countable noun: 'a gust of wind'; verb: 'Winds gusted to 60 mph')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a sudden gust of wind flipping a man's umbrella inside out on a downtown sidewalk while dry leaves swirl around pedestrians bracing against it; medium shot, cool overcast light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡʌsti/"
       }
     },
     {
       "id": "17",
       "word": "lightning",
       "chinese": "闪电",
-      "ipa": "ˈlaɪtnɪŋ",
+      "ipa": "/ˈlaɪʔnɪŋ/",
       "image": "vocab/describing-weather/17.webp",
       "analysis": {
-        "sense": "A bright flash of electricity in the sky during a storm.",
-        "definition": "The sudden bright flash in the sky during a thunderstorm, followed by thunder; also used for anything extremely fast.",
-        "examples": [
-          "Lightning lit up the whole sky.",
-          "We saw lightning but heard no thunder yet."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "light",
-            "pos": "noun",
-            "chinese": "光；光线"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "lightening"
-        ],
-        "history": "lightning 由 lighten（使发亮）加后缀 -ing 构成，light 源自古英语 leoht，与拉丁语 lux 同源；闪电就是天空中突然亮起的一道光。",
-        "mnemonic": "light（光）+ ning：天空中闪过一道 light，就是 lightning（闪电）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Lightning' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常天气词；lightning fast（快如闪电）是美国人形容速度的高频说法。"
-        },
+        "translation": "闪电",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人说 lightning never strikes twice 是经典谚语。",
+          "explanation": "Yes — 'lightning' is the standard word in American and British English for the flash of electricity during a storm.",
           "evidence": [
-            "lightning fast 是美国口语形容速度的经典说法",
-            "lightning safety 是美国夏季户外安全的常见话题"
+            "Common phrases: 'a bolt of lightning', 'struck by lightning', 'thunder and lightning'.",
+            "A very common spelling mistake is 'lightening', which means making lighter.",
+            "Also used for speed: 'lightning-fast', 'with lightning speed'."
           ]
         },
+        "terms": [
+          {
+            "term": "lightning",
+            "chinese": "闪电",
+            "ipa": "/ˈlaɪtnɪŋ/",
+            "originalMeaning": "The sudden bright flash of electricity between clouds or between a cloud and the ground during a thunderstorm.",
+            "synonyms": [
+              "bolt",
+              "flash",
+              "lightning bolt"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Get out of the pool, I just saw lightning over the hills.",
+              "Lightning hit a tree in our backyard and split it in half."
+            ],
+            "historicalEvolution": "From Middle English 'lightnen' (to flash, make bright) plus '-ing', recorded from the 1300s; it is related to 'light'. The spelling without 'e' became standard to separate it from 'lightening'."
+          },
+          {
+            "term": "struck by lightning",
+            "chinese": "遭雷击",
+            "ipa": "/ˈstrʌk baɪ ˈlaɪtnɪŋ/",
+            "originalMeaning": "Hit by a lightning bolt; often used to describe something extremely unlikely.",
+            "synonyms": [
+              "hit by lightning"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A golfer was struck by lightning during the storm but survived.",
+              "You're more likely to be struck by lightning than to win the lottery."
+            ],
+            "historicalEvolution": "Uses the past participle of 'strike', the usual verb for lightning hitting something since Middle English."
+          },
+          {
+            "term": "lightning-fast",
+            "chinese": "闪电般快的",
+            "ipa": "/ˈlaɪtnɪŋ ˈfæst/",
+            "originalMeaning": "Extremely fast, as fast as a lightning flash; informal and common in ads and sports commentary.",
+            "synonyms": [
+              "blazing fast",
+              "super-fast",
+              "speedy"
+            ],
+            "antonyms": [
+              "slow",
+              "sluggish"
+            ],
+            "examples": [
+              "The new phone has lightning-fast charging.",
+              "Her lightning-fast reflexes make her a great goalie."
+            ],
+            "historicalEvolution": "Comparisons with lightning's speed are old; the hyphenated compound became common in 20th-century advertising and tech writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlaɪt nɪŋ",
-          "fastIpa": "ˈlaɪtnɪŋ",
-          "notes": "两个音节，重音在前：ˈlaɪt-nɪŋ。中间没有元音，/t/ 直接接 /n/，不要读成『莱特宁』三个音节。"
+          "slowIpa": "/ˈlaɪt.nɪŋ/",
+          "fastIpa": "/ˈlaɪʔnɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: LITE-ning. Stress the first syllable with the 'eye' glide. There is no vowel between t and n, which is the main difference from 'lightening' (three syllables).",
+          "fastSpeechFeatures": [
+            "The /t/ before /n/ becomes a glottal stop: /ˈlaɪʔnɪŋ/, a brief catch in the throat.",
+            "The final '-ing' is a velar nasal /ŋ/ with no hard g."
+          ],
+          "intonationAndChunking": "In 'THUNder and LIGHTning' the fall lands on LIGHT. In 'STRUCK by LIGHTning' the fall lands on LIGHT.",
+          "keyDifference": "Say two syllables, not three: LITE-ning, not 'lai-te-ning'."
         },
-        "usageNotes": "海报标音把双元音写成了 aı 的字形，本卡按美式写 ˈlaɪtnɪŋ。⚠️ lightning（闪电）和 lightening（变亮、减轻）只差一个 e：lightening 是 lighten 的动名词，不能用来指闪电。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "lightning",
+              "explanation": "Usually uncountable: 'There was lightning', not 'a lightning'. For one flash say 'a bolt of lightning', 'a flash of lightning', or 'a lightning bolt'. Also used as a modifier: 'lightning strike', 'lightning speed'. Do not write 'lightening'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a jagged bolt of lightning striking the prairie under a dark thunderstorm at dusk, a farmhouse and windmill silhouetted in the foreground; wide shot, the flash lighting the landscape. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlaɪʔnɪŋ/"
       }
     },
     {
       "id": "18",
       "word": "breezy",
       "chinese": "有微风的；微风轻拂的；轻松随和的",
-      "ipa": "ˈbrizi",
+      "ipa": "/ˈbrizi/",
       "image": "vocab/describing-weather/18.webp",
       "analysis": {
-        "sense": "With a light, pleasant wind blowing.",
-        "definition": "Having a gentle, refreshing breeze; also used for a relaxed, cheerful manner.",
-        "examples": [
-          "It was a breezy afternoon by the lake.",
-          "She gave a breezy wave and walked off."
-        ],
-        "forms": [
-          "breezier",
-          "breeziest"
-        ],
-        "wordFamily": [
-          {
-            "word": "breeze",
-            "pos": "noun",
-            "chinese": "微风"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "easy"
-        ],
-        "history": "breezy 由 breeze 加后缀 -y 构成，breeze 大约在 16 世纪进入英语，可能源自西班牙语 brisa（东北风），航海时代传入，后来专指轻柔的微风。",
-        "mnemonic": "breeze（微风）+ y：微风轻轻吹，就是 breezy（有微风的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Breezy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "描述宜人天气很自然；breezy 还可形容人轻松随和，是美国口语的褒义词。"
-        },
+        "translation": "有微风的；风和日丽的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人形容人 easy-breezy 表示轻松自在，是口语常见说法。",
+          "explanation": "Yes — 'breezy' is natural American English for weather with a light, pleasant wind; US forecasts also use it for moderate wind a step below 'windy'.",
           "evidence": [
-            "easy-breezy 是美国口语形容轻松的常见说法",
-            "breezy afternoon 是美国天气预报的宜人搭配"
+            "In forecasts, 'breezy' means noticeably windy but not strong: 'breezy and mild'.",
+            "In conversation it usually sounds pleasant: 'a breezy summer evening'.",
+            "Also describes a relaxed, casual manner or style ('a breezy tone')."
           ]
         },
+        "terms": [
+          {
+            "term": "breezy",
+            "chinese": "有微风的；微风轻拂的",
+            "ipa": "/ˈbrizi/",
+            "originalMeaning": "With a light to moderate wind blowing, usually pleasant and refreshing; in forecasts, windier than calm but less than windy.",
+            "synonyms": [
+              "airy",
+              "windy",
+              "fresh",
+              "blowy"
+            ],
+            "antonyms": [
+              "still",
+              "calm",
+              "stuffy"
+            ],
+            "examples": [
+              "It's breezy by the water, so bring a light sweater.",
+              "We sat on the porch on a warm, breezy evening."
+            ],
+            "historicalEvolution": "From 'breeze' plus '-y', recorded from the early 1700s. 'Breeze' came into English in the 1500s from Spanish 'briza' or Portuguese, meaning a cold northeast wind, before it meant a gentle wind."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbri zi",
-          "fastIpa": "ˈbrizi",
-          "notes": "两个音节，重音在前：ˈbri-zi。第一个音节元音是长 /i/，不要读成『布里齐』的短音。"
+          "slowIpa": "/ˈbri.zi/",
+          "fastIpa": "/ˈbrizi/",
+          "carefulSpeakerGuide": "Two syllables: BREE-zee. Stress the first syllable with a long 'ee'. No vowel between b and r. The middle sound is a voiced 'z', not 's'.",
+          "fastSpeechFeatures": [
+            "The /z/ stays voiced between the vowels: /ˈbrizi/.",
+            "In 'breezy and mild', 'and' reduces to /ən/: /ˈbrizi ən ˈmaɪld/."
+          ],
+          "intonationAndChunking": "In 'BREEzy and MILD' the fall lands on MILD. In 'a BREEzy EVEning' the fall comes on EVE.",
+          "keyDifference": "Voice the 'z': BREE-zee, not 'bree-see' or 'bu-lee-zee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『微风轻拂的』，本卡扩为『有微风的；微风轻拂的；轻松随和的』，因为 breezy 还可形容人轻松随和。海报标音把长音写成了 i: 的字形，本卡按美式去掉长音符号写 ˈbrizi。breezy 是舒服的微风，和 windy（风大）、gusty（阵风猛）程度不同。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "breezy",
+              "explanation": "Comparative 'breezier', superlative 'breeziest'. Used before a noun or after 'be' with dummy 'it'. Related: 'breeze' (countable noun: 'a cool breeze'; also informal 'a breeze' = something very easy, 'The test was a breeze')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman sitting on a beach-house porch on a warm evening, white curtains and her loose hair lifting in a gentle breeze, dune grass swaying beyond; medium shot, soft golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbrizi/"
       }
     },
     {
       "id": "19",
       "word": "hail",
       "chinese": "冰雹",
-      "ipa": "heɪl",
+      "ipa": "/heɪɫ/",
       "image": "vocab/describing-weather/19.webp",
       "analysis": {
-        "sense": "Balls of ice that fall from storm clouds.",
-        "definition": "Frozen balls or lumps of ice falling from thunderclouds, ranging from pea-size to golf-ball-size and able to damage cars and crops.",
-        "examples": [
-          "Hail the size of quarters dented cars in the storm.",
-          "The thunderstorm dropped hail for ten minutes."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "hailstorm",
-            "pos": "noun",
-            "chinese": "冰雹暴"
-          },
-          {
-            "word": "hailstone",
-            "pos": "noun",
-            "chinese": "冰雹块"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "hale",
-          "hell"
-        ],
-        "history": "源自古英语 hagol，与德语 Hagel 同源，是日耳曼语里指冰雹的老词；打招呼的 hail（欢呼）是另一个词源。",
-        "mnemonic": "hail 和 hell 只差一个音：冰雹砸下来像地狱一样疼，记住 hail 是冰雹。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Hail' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "天气预报和新闻常用，常报尺寸（pea-size hail 豌豆大小）；日常也懂。"
-        },
+        "translation": "冰雹；下冰雹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国中部冰雹多发，预报里 hail size 是固定报告项。",
+          "explanation": "Yes — 'hail' is the standard word in American and British English for balls of ice falling from thunderstorms, as a noun and a verb.",
           "evidence": [
-            "美国天气预报报告 hail 的尺寸如 quarter-size",
-            "severe thunderstorm 警报常提 damaging hail"
+            "US weather reports describe hail by comparison: 'pea-size', 'quarter-size', 'golf-ball-size hail'.",
+            "Hail damage to cars and roofs is a common American insurance claim.",
+            "A separate verb 'hail' means to call or wave down ('hail a cab')."
           ]
         },
+        "terms": [
+          {
+            "term": "hail",
+            "chinese": "冰雹；下冰雹",
+            "ipa": "/heɪl/",
+            "originalMeaning": "Small balls or lumps of ice that fall from thunderclouds, from pea-size to larger than a golf ball; as a verb, to fall as hail.",
+            "synonyms": [
+              "hailstones",
+              "ice pellets"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hail the size of golf balls dented every car in the parking lot.",
+              "It hailed for ten minutes and then the sun came out."
+            ],
+            "historicalEvolution": "From Old English 'hægl' or 'hagol', related to German 'Hagel'. It is unrelated to 'hail' meaning to greet or call, which comes from Old Norse 'heill' (healthy)."
+          },
+          {
+            "term": "hailstorm",
+            "chinese": "雹暴；冰雹天气",
+            "ipa": "/ˈheɪlˌstɔrm/",
+            "originalMeaning": "A storm in which hail falls, usually as part of a severe thunderstorm.",
+            "synonyms": [
+              "hail shower",
+              "severe thunderstorm"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A hailstorm shredded the farm's corn crop in minutes.",
+              "We pulled under an overpass to wait out the hailstorm."
+            ],
+            "historicalEvolution": "A compound of 'hail' and 'storm', recorded from the late 1600s; 'a hail of bullets' and similar figurative uses come from the same noun."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "heɪl",
-          "fastIpa": "heɪl",
-          "notes": "双元音 /eɪ/ 滑满，结尾 l 轻收；别读成 hell。"
+          "slowIpa": "/heɪl/",
+          "fastIpa": "/heɪɫ/",
+          "carefulSpeakerGuide": "One syllable: HAIL, the same as 'hale'. Start with a breathy 'h', glide through 'ay', and end with a dark l, the tongue tip touching behind the top teeth and the back of the tongue raised.",
+          "fastSpeechFeatures": [
+            "The final /l/ is dark [ɫ], and some speakers add a slight schwa glide before it: [heɪəɫ].",
+            "In 'hailstorm' the dark l runs straight into /st/: /ˈheɪlˌstɔrm/."
+          ],
+          "intonationAndChunking": "In 'GOLF-ball-size HAIL' the fall lands on HAIL. In 'It HAILED' the verb takes the stress.",
+          "keyDifference": "Finish the l clearly instead of dropping it or adding a vowel: HAIL, not 'hay' or 'hay-lu'."
         },
-        "usageNotes": "海报标音把双元音写成了 eı 的字形，本卡按美式写 heɪl。hail 还可作动词表示下冰雹，也可表示打招呼、来自，如 hail from Texas，靠语境区分。"
+        "grammar": {
+          "structure": "Uncountable noun; regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "hail",
+              "explanation": "Uncountable for the weather: 'There was hail', not 'a hail'. For one ball say 'a hailstone'. Figurative 'a hail of' + plural noun means many at once: 'a hail of bullets', 'a hail of criticism'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "hail",
+              "explanation": "With dummy 'it' for weather: 'It's hailing', 'It hailed last night'. Forms: hails, hailed, hailing. The homonym verb 'hail' means to call to someone ('hail a taxi') or to praise ('hailed as a hero')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: white hailstones bouncing off the hood of a car and piling up on a suburban lawn during a summer storm, a homeowner watching from an open garage; medium-wide shot, dark stormy light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/heɪɫ/"
       }
     },
     {
       "id": "20",
       "word": "humid",
       "chinese": "潮湿的；湿热的",
-      "ipa": "ˈhjumɪd",
+      "ipa": "/ˈhjumɪd/",
       "image": "vocab/describing-weather/20.webp",
       "analysis": {
-        "sense": "With a lot of moisture in the air, feeling damp and sticky.",
-        "definition": "Having high moisture in the air; used for climates and days when the air feels wet and heavy.",
-        "examples": [
-          "It's humid today, so the laundry won't dry.",
-          "Florida summers are hot and humid."
-        ],
-        "forms": [
-          "more humid",
-          "most humid"
-        ],
-        "wordFamily": [
-          {
-            "word": "humidity",
-            "pos": "noun",
-            "chinese": "湿度"
-          },
-          {
-            "word": "humidifier",
-            "pos": "noun",
-            "chinese": "加湿器"
-          }
-        ],
-        "synonyms": [
-          "damp"
-        ],
-        "antonyms": [
-          "dry"
-        ],
-        "confusables": [],
-        "history": "humid 源自拉丁语 humidus（潮湿的），与 humus（腐殖土）同源，经法语 humide 进入英语，17 世纪起用于描述空气湿度。",
-        "mnemonic": "humid 里有 hum（嗡嗡声）：潮湿闷热得让人发晕，就是 humid（潮湿的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Humid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "天气预报和日常都常用；humidity 是美国天气预报每天报告的指标。"
-        },
+        "translation": "潮湿的；湿热的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报报告 humidity（湿度百分比）是标准环节。",
+          "explanation": "Yes — 'humid' is the standard American word for air full of moisture, usually hot and sticky; it is used in forecasts and everyday talk.",
           "evidence": [
-            "humidity 是美国天气预报的标准指标",
-            "hot and humid 是美国夏季天气的固定搭配"
+            "Very common in US small talk: 'It's so humid today', 'hot and humid'.",
+            "Forecasts give 'humidity' as a percentage and mention 'humid conditions'.",
+            "'Muggy' is the more casual synonym; 'humid' is neutral."
           ]
         },
+        "terms": [
+          {
+            "term": "humid",
+            "chinese": "潮湿的；湿热的",
+            "ipa": "/ˈhjumɪd/",
+            "originalMeaning": "Of air or weather: containing a lot of water vapor, so it feels damp, heavy, and often sticky, especially when warm.",
+            "synonyms": [
+              "muggy",
+              "sticky",
+              "steamy",
+              "damp"
+            ],
+            "antonyms": [
+              "dry",
+              "arid",
+              "crisp"
+            ],
+            "examples": [
+              "My hair gets frizzy whenever it's humid.",
+              "Washington, D.C., is brutally humid in August."
+            ],
+            "historicalEvolution": "From French 'humide', from Latin 'umidus' (moist), from 'umere' (to be moist); the 'h' was added by association with 'humus' (earth). Recorded in English from the 1400s."
+          },
+          {
+            "term": "hot and humid",
+            "chinese": "又热又潮；湿热",
+            "ipa": "/ˈhɑt ən ˈhjumɪd/",
+            "originalMeaning": "A fixed pairing for warm, sticky weather typical of summer in the American South and East.",
+            "synonyms": [
+              "hot and sticky",
+              "muggy",
+              "sweltering"
+            ],
+            "antonyms": [
+              "cool and dry",
+              "crisp"
+            ],
+            "examples": [
+              "It's going to be hot and humid with storms in the afternoon.",
+              "I can't run outside when it's this hot and humid."
+            ],
+            "historicalEvolution": "A natural collocation that became a staple of American weather forecasts in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhju mɪd",
-          "fastIpa": "ˈhjumɪd",
-          "notes": "两个音节，重音在前：ˈhju-mɪd。开头是 /hj/ 连读，像 huge 的开头，不要读成『胡米德』。"
+          "slowIpa": "/ˈhju.mɪd/",
+          "fastIpa": "/ˈhjumɪd/",
+          "carefulSpeakerGuide": "Two syllables: HYOO-mid. Stress the first syllable, which sounds like 'hue'. The 'h' is followed by a 'y' glide. The second vowel is short and weak, ending in a clear 'd'.",
+          "fastSpeechFeatures": [
+            "Some speakers drop the /h/ and say /ˈjumɪd/; both are standard.",
+            "The final /d/ is often unreleased before a consonant: 'humid day' /ˈhjumɪd̚ ˈdeɪ/."
+          ],
+          "intonationAndChunking": "In 'HOT and HUmid' the fall lands on HU, with 'and' reduced to /ən/.",
+          "keyDifference": "Keep the 'y' glide and stress the first syllable: HYOO-mid, not 'hoo-MEED'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『潮湿的』，本卡扩为『潮湿的；湿热的』。海报标音把开头写成了 hiu 的字形，本卡按美式写 ˈhjumɪd。humid 是客观湿度高，muggy 是主观闷热难受，两词常一起出现但侧重点不同。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "humid",
+              "explanation": "Comparison with 'more/most humid' (also 'humider', which is rare). Used after 'be' with dummy 'it' ('It's humid') or before a noun ('a humid climate'). Related: 'humidity' (uncountable noun), 'humidifier', 'dehumidifier'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman stepping out of an air-conditioned building into a hazy summer street, her sunglasses fogging up as she fans herself, lush green trees heavy with moisture; medium shot, hazy bright light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhjumɪd/"
       }
     },
     {
       "id": "21",
       "word": "hot",
       "chinese": "炎热的；热的",
-      "ipa": "hɑt",
+      "ipa": "/hɑt̚/",
       "image": "vocab/describing-weather/21.webp",
       "analysis": {
-        "sense": "Having a high temperature; very warm.",
-        "definition": "With a high temperature, used for weather, food, and objects; also used for popular or spicy things.",
-        "examples": [
-          "It's hot today — let's find some shade.",
-          "Be careful, the soup is hot."
-        ],
-        "forms": [
-          "hotter",
-          "hottest"
-        ],
-        "wordFamily": [
-          {
-            "word": "heat",
-            "pos": "noun",
-            "chinese": "热；高温"
-          },
-          {
-            "word": "hotly",
-            "pos": "adverb",
-            "chinese": "激烈地；愤怒地"
-          }
-        ],
-        "synonyms": [
-          "scorching"
-        ],
-        "antonyms": [
-          "cold"
-        ],
-        "confusables": [
-          "hut"
-        ],
-        "history": "hot 源自古英语 hat，与德语 heiss 同源，是日耳曼语里表示热的古老词，几千年里意思基本没变。",
-        "mnemonic": "hot 只有三个字母却热得烫手：o 像太阳，t 像温度计。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Hot' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的温度词；hot weather、hot coffee、hot topic 都是美国人天天说的搭配。"
-        },
+        "translation": "炎热的；热的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人说 hot topic、hot deal 表示热门和划算，是日常高频说法。",
+          "explanation": "Yes — 'hot' is the basic word for high temperatures in weather, in American and British English alike.",
           "evidence": [
-            "hot topic 是美国媒体和职场的高频说法",
-            "hot and humid 是美国夏季天气的固定搭配"
+            "Everyday American phrases: 'It's hot out', 'a hot day', 'boiling hot'.",
+            "Americans measure in Fahrenheit, so 'hot' typically means the high 80s and up.",
+            "'Hot' also means spicy in food, so context matters."
           ]
         },
+        "terms": [
+          {
+            "term": "hot",
+            "chinese": "炎热的；热的",
+            "ipa": "/hɑt/",
+            "originalMeaning": "Of weather or air: having a high temperature, uncomfortably or noticeably warm.",
+            "synonyms": [
+              "scorching",
+              "sweltering",
+              "blazing",
+              "baking"
+            ],
+            "antonyms": [
+              "cold",
+              "cool",
+              "chilly"
+            ],
+            "examples": [
+              "It's way too hot to sit outside, let's eat indoors.",
+              "Phoenix gets so hot in July that people hike before sunrise."
+            ],
+            "historicalEvolution": "From Old English 'hat', related to German 'heiß'. The vowel shortened in later English, giving the modern spelling 'hot'."
+          },
+          {
+            "term": "boiling hot",
+            "chinese": "热得要命；酷热",
+            "ipa": "/ˈbɔɪlɪŋ ˈhɑt/",
+            "originalMeaning": "Extremely hot; an informal exaggeration used for weather, rooms, and drinks.",
+            "synonyms": [
+              "scorching",
+              "sweltering",
+              "blazing hot"
+            ],
+            "antonyms": [
+              "freezing cold",
+              "ice-cold"
+            ],
+            "examples": [
+              "The car was boiling hot after sitting in the sun all afternoon.",
+              "It was boiling hot at the outdoor concert, and everyone was dripping."
+            ],
+            "historicalEvolution": "Uses the present participle of 'boil' as an intensifier, like 'freezing cold'; common in English since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hɑt",
-          "fastIpa": "hɑt",
-          "notes": "单音节：hɑt。元音是 /ɑ/，嘴张大，不要读成『霍特』的圆唇音。"
+          "slowIpa": "/hɑt/",
+          "fastIpa": "/hɑt̚/",
+          "carefulSpeakerGuide": "One syllable: HAHT. Start with a breathy 'h', then the open 'ah' of 'father', with the mouth wide. End with a short, light 't'; no vowel after it.",
+          "fastSpeechFeatures": [
+            "The final /t/ is often unreleased or a glottal stop: 'hot day' /hɑʔ ˈdeɪ/.",
+            "Before a vowel it is flapped: 'hot out' /hɑˈɾaʊt/, sounding like 'ha-dout'."
+          ],
+          "intonationAndChunking": "In 'It's SO HOT↘' the fall lands on HOT. In 'It's HOT OUT' both stressed, the fall on OUT.",
+          "keyDifference": "Use the open American 'ah', not 'aw' or 'oh': HAHT, not 'hawt' or 'hot-tuh'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『炎热的』，本卡扩为『炎热的；热的』，因为 hot 还可形容食物和物体的热。海报标音 [hɔ:t] 用了 ɔ: 的长音字形，本卡按美式写 hɑt。hot 还可表示『辣的』，如 hot sauce（辣椒酱）。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "hot",
+              "explanation": "Comparative 'hotter', superlative 'hottest' (double the t). With weather use dummy 'it': 'It's hot', not 'The weather is hot' (possible but less common) and never 'I am hot weather'. 'I'm hot' describes a person's body temperature. Noun 'heat' (uncountable): 'the summer heat', 'a heat wave'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a desert city street at midday, heat shimmer rising from the asphalt, a man in a sun hat drinking from a water bottle in the thin shade of a palm tree; wide shot, harsh overhead sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɑt̚/"
       }
     },
     {
       "id": "22",
       "word": "chilly",
       "chinese": "偏冷的；凉飕飕的",
-      "ipa": "ˈtʃɪli",
+      "ipa": "/ˈtʃɪli/",
       "image": "vocab/describing-weather/22.webp",
       "analysis": {
-        "sense": "Uncomfortably cool, colder than is pleasant.",
-        "definition": "Rather cold, enough to make you want a jacket; milder than freezing or bitterly cold.",
-        "examples": [
-          "It's chilly this morning — bring a jacket.",
-          "The room felt chilly after the sun went down."
-        ],
-        "forms": [
-          "chillier",
-          "chilliest"
-        ],
-        "wordFamily": [
-          {
-            "word": "chill",
-            "pos": "noun",
-            "chinese": "寒冷；凉意"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "warm"
-        ],
-        "confusables": [
-          "chili"
-        ],
-        "history": "chilly 由 chill 加后缀 -y 构成，chill 源自古英语 ciele（寒冷），与 cold 同源；chilly 专指那种让人打哆嗦的凉意。",
-        "mnemonic": "chill（寒意）+ y：凉意上身打哆嗦，就是 chilly（凉飕飕的）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Chilly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常温度词；a chilly morning 是美国人描述初秋和春日清晨的自然说法。"
-        },
+        "translation": "凉飕飕的；冷飕飕的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人说 chilly morning、chilly evening 是春秋季节的高频搭配。",
+          "explanation": "Yes — 'chilly' is very common American English for weather that is cold enough to be unpleasant but not freezing.",
           "evidence": [
-            "chilly morning 是美国天气预报的常见说法",
-            "chilly 是美国人提醒带外套的日常词"
+            "Everyday phrases: 'It's chilly out', 'a chilly morning', 'a little chilly'.",
+            "Weaker than 'cold' or 'freezing'; often a reason to grab a jacket.",
+            "Figurative uses are common: 'a chilly reception', 'chilly relations'."
           ]
         },
+        "terms": [
+          {
+            "term": "chilly",
+            "chinese": "凉飕飕的；冷飕飕的",
+            "ipa": "/ˈtʃɪli/",
+            "originalMeaning": "Cold enough to be uncomfortable, especially compared with what you expect, but not extremely cold.",
+            "synonyms": [
+              "cool",
+              "nippy",
+              "brisk",
+              "cold"
+            ],
+            "antonyms": [
+              "warm",
+              "toasty",
+              "balmy"
+            ],
+            "examples": [
+              "It gets chilly at night in the desert, so pack a hoodie.",
+              "The office is always chilly because of the AC."
+            ],
+            "historicalEvolution": "From 'chill' plus '-y', recorded from the 1570s. 'Chill' comes from Old English 'ciele' (cold, coolness)."
+          },
+          {
+            "term": "chilly reception",
+            "chinese": "冷遇；冷淡的反应",
+            "ipa": "/ˈtʃɪli rɪˈsɛpʃən/",
+            "originalMeaning": "An unfriendly or unenthusiastic response; figurative, a little milder than 'frosty reception'.",
+            "synonyms": [
+              "cool reception",
+              "frosty reception",
+              "lukewarm response"
+            ],
+            "antonyms": [
+              "warm welcome",
+              "enthusiastic response"
+            ],
+            "examples": [
+              "The proposal got a chilly reception from the city council.",
+              "Her new boyfriend got a chilly reception from her parents."
+            ],
+            "historicalEvolution": "Applies the figurative 'unfriendly' sense of 'chilly', in use since the 1800s, to a common journalistic noun."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɪl i",
-          "fastIpa": "ˈtʃɪli",
-          "notes": "两个音节，重音在前：ˈtʃɪl-i。开头是 /tʃ/，像 cheese 的开头；第一个元音是短 /ɪ/。"
+          "slowIpa": "/ˈtʃɪ.li/",
+          "fastIpa": "/ˈtʃɪli/",
+          "carefulSpeakerGuide": "Two syllables: CHILL-ee. Stress the first syllable with the short 'i' of 'sit', not 'ee'. It sounds exactly like 'chili' (the pepper or the dish).",
+          "fastSpeechFeatures": [
+            "The /l/ before the final vowel is light.",
+            "In 'It's chilly out' the final /i/ links to 'out' with a light /j/: /ɪts ˈtʃɪli jaʊt/."
+          ],
+          "intonationAndChunking": "In 'a LITtle CHILly' the fall lands on CHIL. In 'a CHILly reCEPtion' the fall lands on CEP.",
+          "keyDifference": "Use the short 'i' in the first syllable: CHILL-ee, not 'cheer-lee' or 'chee-lee'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『寒冷的』，本卡订正为『偏冷的；凉飕飕的』，因为 chilly 是有点冷、需要外套的程度，比 freezing（冰冻的）轻得多。海报标音把元音写成了 ı 的字形，本卡按美式写 ˈtʃɪli。chilly 和 chili（辣椒）发音接近，拼写不同。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "chilly",
+              "explanation": "Comparative 'chillier', superlative 'chilliest'. Used after 'be/get' with dummy 'it' ('It's getting chilly') or before a noun. Also for people: 'I'm a little chilly.' Related: 'chill' (noun 'a chill in the air'; verb 'chill the wine'; slang 'chill' = relaxed)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple at an autumn outdoor cafe pulling their jackets tighter and wrapping their hands around steaming mugs, fallen leaves on the ground; medium shot, cool late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɪli/"
       }
     },
     {
       "id": "23",
       "word": "sleet",
       "chinese": "冰粒（冻雨粒）",
-      "ipa": "slit",
+      "ipa": "/slit̚/",
       "image": "vocab/describing-weather/23.webp",
       "analysis": {
-        "sense": "Small pellets of ice that fall like rain, formed when raindrops freeze before hitting the ground.",
-        "definition": "In American English, tiny ice pellets that bounce when they land, falling from winter clouds; different from snow and from freezing rain.",
-        "examples": [
-          "Sleet is expected before the snow arrives tonight.",
-          "The sleet stung our faces on the walk to the car."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sleety",
-            "pos": "adjective",
-            "chinese": "下冰粒的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sleep",
-          "sheet"
-        ],
-        "history": "源自中古英语 slete，可能与古挪威语 slydda（雨夹雪）有关；词义在大西洋两岸分了家，美国义专指冰粒。",
-        "mnemonic": "sleet 像 sheet（冰片）的小颗粒：美国说的 sleet 是砸在地上会弹跳的冰粒。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing the weather showing the English word 'Sleet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "美国冬季天气预报的正式降水类型词，和 snow、freezing rain 并列分报。"
-        },
+        "translation": "冰粒；冻雨粒",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "美式义项：美国 sleet 指冰粒（冻雨粒）；英式 sleet 指雨夹雪，两边意思不同，赴美看预报要按美式理解。",
+          "status": "shared",
+          "explanation": "Yes — 'sleet' is used in both countries, but the meaning differs: in American usage it means small ice pellets that bounce when they land, while in British usage it means a mix of rain and snow.",
           "evidence": [
-            "美国天气预报把 sleet 列为独立降水类型",
-            "美国气象局定义 sleet 为落到地面前已冻结的冰粒"
+            "US National Weather Service: sleet means ice pellets, distinct from freezing rain, which falls as liquid and freezes on contact.",
+            "US winter forecasts often say 'snow, sleet, and freezing rain' as three separate types.",
+            "In British English 'sleet' means wet, half-melted snow mixed with rain; Americans might call that 'wet snow' or 'a rain-snow mix'."
           ]
         },
+        "terms": [
+          {
+            "term": "sleet",
+            "chinese": "冰粒；冻雨粒",
+            "ipa": "/slit/",
+            "originalMeaning": "In American usage, small, clear pellets of ice that form when raindrops freeze before reaching the ground; they bounce and make a ticking sound when they hit.",
+            "synonyms": [
+              "ice pellets",
+              "frozen rain"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The rain turned to sleet overnight, so the roads are a mess.",
+              "You could hear sleet tapping against the windows all evening."
+            ],
+            "historicalEvolution": "From Middle English 'slete', probably related to Low German 'sloten' (hail); the exact origin is uncertain. The narrower US meteorological sense of ice pellets became standard in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "slit",
-          "fastIpa": "slit",
-          "notes": "单音节：slit。元音是长 /i/，像 sleep 里的音，词尾 /t/ 要发清。"
+          "slowIpa": "/slit/",
+          "fastIpa": "/slit̚/",
+          "carefulSpeakerGuide": "One syllable: SLEET. No vowel between s and l. Use a long, tense 'ee', and end with a light 't'.",
+          "fastSpeechFeatures": [
+            "The final /t/ is often unreleased before a consonant: 'sleet tonight' /slit̚ təˈnaɪt/.",
+            "Before a vowel it is flapped: 'sleet and snow' /ˈsliɾ ən ˈsnoʊ/."
+          ],
+          "intonationAndChunking": "In 'SNOW, SLEET, and FREEZing RAIN' each item is stressed, with the final fall on RAIN.",
+          "keyDifference": "Keep 'sl' tight and the vowel long: SLEET, not 'su-lee-tuh' and not 'slit'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『雨夹雪』，那是英式义；美式 sleet 指雨滴冻结成的冰粒，本卡按美式订正为『冰粒（冻雨粒）』，在美国看天气预报要按这个意思理解。海报标音把长音写成了 i: 的字形，本卡按美式去掉长音符号写 slit。"
+        "grammar": {
+          "structure": "Uncountable noun; regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sleet",
+              "explanation": "Uncountable: 'There was sleet', not 'a sleet'. Adjective 'sleety' is rare. Often listed with 'snow' and 'freezing rain' in American winter forecasts."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "sleet",
+              "explanation": "With dummy 'it': 'It's sleeting', 'It sleeted all morning'. Forms: sleets, sleeted, sleeting."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: tiny clear ice pellets bouncing on a dark sidewalk and collecting along the edge of a parked car's windshield, a pedestrian in a hooded coat hurrying past on a gray winter afternoon; medium close-up, dim cold light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/slit̚/"
       }
     }
   ]

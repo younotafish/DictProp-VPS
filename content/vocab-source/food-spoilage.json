@@ -12,1289 +12,1869 @@
       "id": "01",
       "word": "spoiled",
       "chinese": "变质的",
-      "ipa": "spɔɪld",
+      "ipa": "/spɔɪld/",
       "image": "vocab/food-spoilage/01.webp",
       "analysis": {
-        "sense": "Food that has gone bad and is no longer safe or pleasant to eat; also, a child who has been given too much and behaves badly.",
-        "definition": "No longer fresh or safe to eat because of decay or bacteria; the most general everyday word for food that has gone bad.",
-        "examples": [
-          "Don't drink that milk — it's spoiled.",
-          "The meat was left out overnight and spoiled."
-        ],
-        "forms": [
-          "spoils",
-          "spoiling"
-        ],
-        "wordFamily": [
-          {
-            "word": "spoil",
-            "pos": "verb",
-            "chinese": "变质；宠坏"
-          },
-          {
-            "word": "spoilage",
-            "pos": "noun",
-            "chinese": "变质；腐败"
-          }
-        ],
-        "synonyms": [
-          "gone bad",
-          "rotten",
-          "off"
-        ],
-        "antonyms": [
-          "fresh",
-          "safe",
-          "good"
-        ],
-        "confusables": [
-          "spoiler"
-        ],
-        "history": "源自古法语 espoillier 与拉丁语 spoliare（剥夺、抢掠）：东西被『夺走』了原有的好状态，先引申为损坏、毁掉，后来专指食物腐坏，也引申为把孩子宠坏。",
-        "mnemonic": "spoil 是『抢走好状态』：食物的好状态被细菌抢走，就是 spoiled 变质了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Spoiled' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语最高频的『食物坏了』说法；超市和新闻里谈食品变质也常用名词 spoilage。"
-        },
+        "translation": "变质的；坏掉的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式过去分词用 spoiled，英式还常见 spoilt，本卡用美式 spoiled。",
+          "status": "american",
+          "explanation": "Yes — 'spoiled' is the standard everyday American word for food that has gone bad, as in 'spoiled milk' or 'the meat spoiled.'",
           "evidence": [
-            "美国人说牛奶坏了最常说 The milk has spoiled",
-            "食品行业术语 food spoilage"
+            "Americans say 'the milk is spoiled' or 'the milk spoiled' where British speakers more often say 'the milk has gone off.'",
+            "American spelling is 'spoiled'; the past form 'spoilt' is chiefly British and looks foreign on a US label or menu.",
+            "USDA and FDA food-safety pages use 'spoiled' and 'spoilage' as their standard terms.",
+            "Also very common for a pampered child ('a spoiled kid'), so context decides the sense."
           ]
         },
+        "terms": [
+          {
+            "term": "spoiled",
+            "chinese": "变质的；坏了的",
+            "ipa": "/spɔɪld/",
+            "originalMeaning": "Of food, no longer fit to eat because bacteria, yeast, or mold have changed its smell, taste, or texture. Neutral, everyday word; the past participle of 'spoil' used as an adjective.",
+            "synonyms": [
+              "bad",
+              "rotten",
+              "off",
+              "gone bad"
+            ],
+            "antonyms": [
+              "fresh"
+            ],
+            "examples": [
+              "I poured the spoiled milk down the sink before anyone could put it in their coffee.",
+              "The power was out for two days, so most of the food in the freezer had spoiled."
+            ],
+            "historicalEvolution": "From Old French 'espoillier' (to strip, plunder), from Latin 'spoliare' (to strip a fallen enemy of armor). The sense moved from plundering to damaging or ruining in the 1500s, and from there to food going bad by the late 1600s."
+          },
+          {
+            "term": "spoiled milk",
+            "chinese": "变质的牛奶；馊牛奶",
+            "ipa": "/ˌspɔɪld ˈmɪlk/",
+            "originalMeaning": "Milk that has gone bad, smelling sour and often turning lumpy; the default American phrase for this, used far more than 'off milk.'",
+            "synonyms": [
+              "sour milk",
+              "bad milk"
+            ],
+            "antonyms": [
+              "fresh milk"
+            ],
+            "examples": [
+              "There's nothing worse than a mouthful of spoiled milk with your cereal.",
+              "If the carton smells like spoiled milk, just toss it, even if the date says it's fine."
+            ],
+            "historicalEvolution": "A plain combination of 'spoiled' and 'milk'; it became the everyday American label for bad milk as home refrigeration and printed carton dates spread in the 20th century."
+          },
+          {
+            "term": "spoiled rotten",
+            "chinese": "被宠坏了；娇惯得不像话",
+            "ipa": "/ˌspɔɪld ˈrɑtn̩/",
+            "originalMeaning": "Of a person or pet, pampered so much that they expect to get everything they want. Informal and often affectionate; the food sense of 'rotten' is used as an intensifier.",
+            "synonyms": [
+              "pampered",
+              "overindulged",
+              "coddled"
+            ],
+            "antonyms": [
+              "neglected",
+              "deprived"
+            ],
+            "examples": [
+              "Their dog is spoiled rotten; it sleeps on the couch and eats grilled chicken.",
+              "The grandkids get spoiled rotten every time they visit Grandma."
+            ],
+            "historicalEvolution": "The child sense of 'spoil' (to harm a child's character by overindulgence) dates from the 1600s, as in 'spare the rod and spoil the child.' Adding 'rotten' as an intensifier plays on the food meaning and is recorded from the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "spɔɪld",
-          "fastIpa": "spɔɪld",
-          "notes": "单音节；oi 读双元音 /ɔɪ/，一口气滑完，词尾 ld 收干净。"
+          "slowIpa": "/ˈspɔɪld/",
+          "fastIpa": "/spɔɪld/",
+          "carefulSpeakerGuide": "One syllable: SPOILD. Start with an unaspirated p after s (it sounds close to 'sboil'), glide from 'aw' to 'ee' in the diphthong, then a clear l followed by a voiced d. Do not split it into 'spoi-led.'",
+          "fastSpeechFeatures": [
+            "The final l is dark (velarized), pulled back in the mouth before d.",
+            "In 'spoiled milk' the final d often merges into the m, sounding like /spɔɪl ˈmɪlk/ with the d barely released."
+          ],
+          "intonationAndChunking": "Alone: SPOILED↘. In 'spoiled MILK' and 'spoiled ROTten' the second word carries the main stress.",
+          "keyDifference": "Keep the ending '-led' silent as a syllable: it is one beat, SPOILD, with both the l and the d actually pronounced."
         },
-        "usageNotes": "谈食物变质的万能词：has spoiled / is spoiled 都可以。另一个高频义是『被宠坏的』（a spoiled child），靠语境区分。"
+        "grammar": {
+          "structure": "Participial adjective (past participle of 'spoil')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "spoiled",
+              "explanation": "Used before a noun ('spoiled food') or after a linking verb ('The fish is spoiled'). The verb is regular in American English: spoil, spoiled, spoiled; 'spoilt' is British. As a verb it is intransitive for food ('The milk spoiled') or transitive ('The heat spoiled the meat'). Related nouns: 'spoilage' (technical) and 'spoiler.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright home kitchen, a woman wrinkles her nose and holds an open milk carton at arm's length over the sink, a thick lumpy stream pouring out; medium close-up, soft morning window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/spɔɪld/"
       }
     },
     {
       "id": "02",
       "word": "stale",
       "chinese": "不新鲜的",
-      "ipa": "steɪl",
+      "ipa": "/steɪɫ/",
       "image": "vocab/food-spoilage/02.webp",
       "analysis": {
-        "sense": "Food, especially bread, that is no longer fresh and has become dry, hard, or flat-tasting from sitting out.",
-        "definition": "No longer fresh — bread and baked goods that have dried out, chips that have gone soft, or drinks that have lost their fizz.",
-        "examples": [
-          "This bread is stale — let's toast it instead.",
-          "The chips went stale after the bag was left open."
-        ],
-        "forms": [
-          "staler",
-          "stalest"
-        ],
-        "wordFamily": [
-          {
-            "word": "staleness",
-            "pos": "noun",
-            "chinese": "不新鲜；陈腐"
-          }
-        ],
-        "synonyms": [
-          "old",
-          "day-old",
-          "hard"
-        ],
-        "antonyms": [
-          "fresh",
-          "crisp"
-        ],
-        "confusables": [
-          "state"
-        ],
-        "history": "源自中古英语 stale，可能来自古法语 estal（停留、静止的位置）：放着不动、放久了的东西，自然就 stale 了——词源本身就是『放陈了』。",
-        "mnemonic": "stale 和 stay 是邻居感觉：面包在柜台上 stay 太久，就 stale 了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Stale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；对象主要是面包、薯片、啤酒等『走气、变陈』的食物，不是腐烂发臭。"
-        },
+        "translation": "不新鲜的；放久变硬的；走了味的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，无拼写差异。",
+          "explanation": "Yes — Americans use 'stale' as the normal word for bread, crackers, chips, cereal, and soda that have lost their freshness from sitting out or being left open.",
           "evidence": [
-            "美国人形容隔夜面包最常说 stale bread",
-            "薯片受潮走气也说 The chips are stale"
+            "Standard in both American and British English with the same meaning.",
+            "Typical American collocations: 'stale bread,' 'stale chips,' 'the cereal went stale,' 'stale coffee,' 'stale beer.'",
+            "Stale food is past its best but usually not unsafe; Americans use 'spoiled' or 'moldy' when it is.",
+            "Common figuratively for ideas, jokes, air, and routines: 'stale air,' 'a stale routine,' 'the sitcom got stale.'"
           ]
         },
+        "terms": [
+          {
+            "term": "stale",
+            "chinese": "不新鲜的；放久变干变硬的",
+            "ipa": "/steɪl/",
+            "originalMeaning": "Of bread, snacks, or drinks, no longer fresh because of age or air exposure: bread turns dry and hard, chips go soft, soda loses its fizz.",
+            "synonyms": [
+              "old",
+              "dried-out",
+              "hard",
+              "flat"
+            ],
+            "antonyms": [
+              "fresh",
+              "crisp"
+            ],
+            "examples": [
+              "Someone left the bag of tortilla chips open, and now they're totally stale.",
+              "Don't throw out stale bread; it makes great croutons or French toast."
+            ],
+            "historicalEvolution": "Middle English 'stale,' probably from Old French 'estale' (standing, at rest), related to the idea of liquid left standing. It first described beer or wine that had stood long enough to clear, then by the 1500s anything that had lost its freshness."
+          },
+          {
+            "term": "go stale",
+            "chinese": "变得不新鲜；放久了走味",
+            "ipa": "/ɡoʊ ˈsteɪl/",
+            "originalMeaning": "To lose freshness over time, especially from being left open to the air; also used figuratively for routines, jokes, or relationships that lose their spark.",
+            "synonyms": [
+              "get stale",
+              "dry out",
+              "lose freshness"
+            ],
+            "antonyms": [
+              "stay fresh",
+              "keep"
+            ],
+            "examples": [
+              "Clip the bag shut or the cereal will go stale by Friday.",
+              "After three seasons, the show's running gags started to go stale."
+            ],
+            "historicalEvolution": "Uses 'go' in its sense of changing state, as in 'go bad' or 'go sour,' a pattern common since Middle English. 'Get stale' is an equally common American variant."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "steɪl",
-          "fastIpa": "steɪl",
-          "notes": "单音节；a 读双元音 /eɪ/，别读成平直的『斯代尔』。"
+          "slowIpa": "/ˈsteɪl/",
+          "fastIpa": "/steɪɫ/",
+          "carefulSpeakerGuide": "One syllable: STAYL. The t after s is unaspirated, the vowel is the full diphthong 'ay,' and the word ends in a real dark l with the tongue touching the ridge behind the teeth.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /steɪɫ/, with the back of the tongue raised, almost like a short 'oo' color before the tongue tip touches.",
+            "In 'go stale,' the two words link smoothly with no pause: /ɡoʊˈsteɪɫ/."
+          ],
+          "intonationAndChunking": "Alone: STALE↘. In 'stale BREAD' the noun takes the main stress; in 'go STALE' the adjective carries it.",
+          "keyDifference": "Do not drop the final l or turn it into a vowel ('stay-o'); finish the word with the tongue tip touching behind the upper teeth."
         },
-        "usageNotes": "stale 强调『不新鲜、口感变差』，还没到腐坏的程度：面包变硬、薯片变软都算 stale，但发霉发臭要用 spoiled / moldy。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "stale",
+              "explanation": "Comparative 'staler,' superlative 'stalest,' though 'a little stale' and 'totally stale' are more common in speech. Used before nouns ('stale crackers') and after linking verbs 'be,' 'go,' 'get,' 'taste,' and 'smell' ('It tastes stale'). Noun: 'staleness.' Not used for meat or milk; those are 'spoiled' or 'bad.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a wooden kitchen counter, a man tries to break a hard, dried-out half baguette that will not bend, a few crumbs scattering, an open bread bag beside it; close-up on his hands, natural afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/steɪɫ/"
       }
     },
     {
       "id": "03",
       "word": "bad",
       "chinese": "坏的；变质的",
-      "ipa": "bæd",
+      "ipa": "/bæd/",
       "image": "vocab/food-spoilage/03.webp",
       "analysis": {
-        "sense": "In food talk, gone bad means food has spoiled and should be thrown away; the plainest, most everyday way to say it.",
-        "definition": "General word for something not good; for food, 'gone bad' or 'went bad' means it has spoiled and is no longer safe to eat.",
-        "examples": [
-          "The chicken has gone bad — throw it out.",
-          "This yogurt smells bad. I wouldn't eat it."
-        ],
-        "forms": [
-          "worse",
-          "worst"
-        ],
-        "wordFamily": [
-          {
-            "word": "badly",
-            "pos": "adverb",
-            "chinese": "糟糕地；严重地"
-          }
-        ],
-        "synonyms": [
-          "spoiled",
-          "rotten",
-          "off"
-        ],
-        "antonyms": [
-          "fresh",
-          "good",
-          "safe"
-        ],
-        "confusables": [
-          "bed"
-        ],
-        "history": "bad 来自中古英语 badde，词源不完全确定，可能与古英语 bæddel 有关；它是英语里最基础的评价词之一，食物语境靠固定搭配 go bad 获得『变质』义。",
-        "mnemonic": "记搭配不记单词：go bad 连起来就是『坏掉、变质』，像食物自己走上了坏路。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Bad' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最口语、最万能的说法；单说 bad 太泛，指食物变质时要靠 go bad / gone bad 这个搭配锁定意思。"
-        },
+        "translation": "坏了的；变质的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常口语里食物变质的第一反应就是 It went bad / It's gone bad，是最地道的口头说法（英式还常说 gone off，美国人不用）。",
+          "explanation": "Yes — 'bad' is the plainest everyday way Americans say food has spoiled, mostly in 'go bad,' 'went bad,' and 'Is this still good or is it bad?'",
           "evidence": [
-            "美国人打开冰箱常说 The milk went bad",
-            "gone bad 是美式口语固定搭配"
+            "The most frequent spoken pattern is 'go bad': 'The chicken went bad,' 'Bananas go bad fast.'",
+            "Americans pair it with 'good' for freshness: 'Is the milk still good?' 'No, it's bad.'",
+            "Shared with British English, where 'gone off' is an equally common alternative; 'gone off' sounds British to Americans.",
+            "Informal and neutral; labels and food-safety writing prefer 'spoiled.'"
           ]
         },
+        "terms": [
+          {
+            "term": "bad",
+            "chinese": "坏了的；变质的",
+            "ipa": "/bæd/",
+            "originalMeaning": "Of food, spoiled and no longer safe or pleasant to eat; the everyday opposite of 'still good.' This is one special sense of the general word meaning 'not good.'",
+            "synonyms": [
+              "spoiled",
+              "rotten",
+              "off"
+            ],
+            "antonyms": [
+              "good",
+              "fresh"
+            ],
+            "examples": [
+              "Smell this yogurt and tell me if it's bad.",
+              "We threw out half the fridge because everything was bad after the vacation."
+            ],
+            "historicalEvolution": "Middle English 'badde,' of uncertain origin; it may come from Old English 'bæddel,' a contemptuous word for an effeminate man, but this is disputed. It replaced older 'evil' and 'ill' as the everyday word for 'not good,' and its food sense of 'spoiled' was in use by the 1600s."
+          },
+          {
+            "term": "go bad",
+            "chinese": "变质；坏掉",
+            "ipa": "/ɡoʊ ˈbæd/",
+            "originalMeaning": "Of food, to spoil over time; the most common spoken American way to describe food turning inedible.",
+            "synonyms": [
+              "spoil",
+              "go off",
+              "turn"
+            ],
+            "antonyms": [
+              "keep",
+              "stay fresh"
+            ],
+            "examples": [
+              "Eat the strawberries tonight; they go bad really fast.",
+              "Honey never goes bad if you keep it sealed."
+            ],
+            "historicalEvolution": "Formed with 'go' in its old sense of changing into a state, as in 'go mad' or 'go sour.' The past form 'went bad' is the usual way to report spoilage in American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bæd",
-          "fastIpa": "bæd",
-          "notes": "单音节；æ 是张大嘴的『哎』音，舌尖抵下齿，别读成 bed 的 /ɛ/。"
+          "slowIpa": "/ˈbæd/",
+          "fastIpa": "/bæd/",
+          "carefulSpeakerGuide": "One syllable: BAD. Open the jaw wide for the vowel in 'cat,' which is lower and longer before a voiced d, and end with a real d. Many American speakers glide it slightly, close to 'beh-ad.'",
+          "fastSpeechFeatures": [
+            "The vowel is noticeably longer before the voiced d than in 'bat.'",
+            "In 'went bad,' the t of 'went' is usually dropped or glottalized: /wɛn ˈbæd/."
+          ],
+          "intonationAndChunking": "Alone: BAD↘. In 'it went BAD' and 'go BAD' the adjective carries the main stress.",
+          "keyDifference": "Do not say 'bed': open the mouth much wider for the vowel, and keep the final d voiced so it does not sound like 'bat.'"
         },
-        "usageNotes": "本帖取食物义：go bad / gone bad = 变质。注意英式说法 gone off 在美国不常用，美国人就说 gone bad（见本主题 off 条的说明）。"
+        "grammar": {
+          "structure": "Adjective (gradable, irregular comparison)",
+          "points": [
+            {
+              "label": "Irregular adjective",
+              "excerpt": "bad",
+              "explanation": "Comparison is irregular: bad, worse, worst. In the food sense it is usually predicative, after 'be' or 'go' ('The milk is bad,' 'It went bad'), though 'a bad egg' also occurs. The adverb 'badly' is not used for food; say 'It smells bad,' not 'It smells badly,' because 'smell' is a linking verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man stands at an open refrigerator at night, holding a plastic container of leftovers to his nose with a grimace, the fridge light lighting his face in a dark kitchen; medium shot, natural cool refrigerator light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bæd/"
       }
     },
     {
       "id": "04",
       "word": "bitter",
       "chinese": "苦的",
-      "ipa": "ˈbɪtɚ",
+      "ipa": "/ˈbɪɾɚ/",
       "image": "vocab/food-spoilage/04.webp",
       "analysis": {
-        "sense": "A sharp, unpleasant taste like black coffee or bitter melon.",
-        "definition": "Having a sharp, unpleasant taste like black coffee or dark chocolate without sugar; the opposite of sweet.",
-        "examples": [
-          "Black coffee tastes bitter without any sugar.",
-          "The medicine left a bitter taste in my mouth."
-        ],
-        "forms": [
-          "bitterer",
-          "bitterest"
-        ],
-        "wordFamily": [
-          {
-            "word": "bitterness",
-            "pos": "noun",
-            "chinese": "苦味；怨恨"
-          },
-          {
-            "word": "bitterly",
-            "pos": "adverb",
-            "chinese": "苦涩地；激烈地"
-          }
-        ],
-        "synonyms": [
-          "acrid"
-        ],
-        "antonyms": [
-          "sweet",
-          "honeyed"
-        ],
-        "confusables": [
-          "sour"
-        ],
-        "history": "bitter 来自古英语 biter『咬人的、刺痛的』，与 bite（咬）同源，源自原始日耳曼语 *bitras——苦味像被什么东西『咬』了一下舌头，这个通感就是它的词源本义。后来它引申出『痛苦的、充满怨恨的』，如 a bitter divorce。",
-        "mnemonic": "苦味像被 bite（咬）了一口舌头：bitter 和 bite 本是一家人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Bitter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "五味基础词，口语和书面都常用；形容经历和情绪时带明显的负面色彩。"
-        },
+        "translation": "发苦的；苦的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用、无差异；美式口语里中间的 t 常弱化成闪音，听起来接近 ˈbɪdɚ，但标音仍写 t。",
+          "explanation": "Yes — 'bitter' is the normal American word for a harsh, sharp taste, and in spoilage talk Americans use it for nuts, oil, or coffee that has turned or sat too long.",
           "evidence": [
-            "英美都说 bitter coffee / a bitter taste",
-            "美式连读中 t 的闪音化是发音现象，不是拼写差异"
+            "Common descriptions: 'These walnuts taste bitter, they must be old,' 'The coffee's been sitting there and it's bitter.'",
+            "Shared with British English with no difference in meaning.",
+            "Often paired with 'aftertaste': 'a bitter aftertaste' is a frequent American food-review phrase.",
+            "Also widely used for feelings of resentment ('bitter about the divorce'), which context separates from taste."
           ]
         },
+        "terms": [
+          {
+            "term": "bitter",
+            "chinese": "苦的；发苦的",
+            "ipa": "/ˈbɪtɚ/",
+            "originalMeaning": "Having a sharp, harsh taste that is not sweet, sour, or salty; in spoilage contexts, the unpleasant taste that old nuts, rancid oil, or overheated coffee develop.",
+            "synonyms": [
+              "acrid",
+              "harsh",
+              "sharp"
+            ],
+            "antonyms": [
+              "sweet",
+              "mellow"
+            ],
+            "examples": [
+              "The pine nuts tasted bitter, so I checked the bag and they were months old.",
+              "Coffee left on the burner all afternoon gets thick and bitter."
+            ],
+            "historicalEvolution": "Old English 'biter,' from a Germanic root related to 'bite,' so the original idea was a taste that bites. The figurative sense of painful or resentful feelings is also found in Old English."
+          },
+          {
+            "term": "bitter aftertaste",
+            "chinese": "苦涩的回味；余味发苦",
+            "ipa": "/ˌbɪtɚ ˈæftɚˌteɪst/",
+            "originalMeaning": "An unpleasant bitter taste that stays in the mouth after swallowing; often a sign of stale ingredients, too much heat, or artificial sweeteners. Also figurative for a bad feeling that lingers.",
+            "synonyms": [
+              "harsh finish",
+              "lingering bitterness"
+            ],
+            "antonyms": [
+              "clean finish",
+              "smooth finish"
+            ],
+            "examples": [
+              "This diet soda has a bitter aftertaste that I can't get used to.",
+              "The way the deal ended left a bitter aftertaste for everyone on the team."
+            ],
+            "historicalEvolution": "'Aftertaste' is recorded in English from the 18th century, built from 'after' and 'taste.' Its pairing with 'bitter' became a stock phrase in food and wine writing in the 20th century."
+          },
+          {
+            "term": "a bitter pill to swallow",
+            "chinese": "难以接受的事实；苦果",
+            "ipa": "/ə ˈbɪtɚ ˈpɪl tə ˈswɑloʊ/",
+            "originalMeaning": "A painful fact or situation that someone has to accept. Literally, a nasty-tasting medicine that must be swallowed anyway.",
+            "synonyms": [
+              "hard truth",
+              "tough break"
+            ],
+            "antonyms": [
+              "welcome news"
+            ],
+            "examples": [
+              "Losing the championship in overtime was a bitter pill to swallow.",
+              "Getting passed over for the promotion was a bitter pill to swallow, but she stayed."
+            ],
+            "historicalEvolution": "From the old practice of coating pills with sugar to hide their bitterness; 'to sugar the pill' and 'a bitter pill' have been used figuratively since the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɪ tɚ",
-          "fastIpa": "ˈbɪtɚ",
-          "notes": "重音在第一音节；ɪ 是短促的『衣』音，不要读成长音 i；词尾是儿化弱读 /ɚ/，要卷舌。海报把词尾写成 er，本卡按标准美式重标为 ɚ。"
+          "slowIpa": "/ˈbɪ.tɚ/",
+          "fastIpa": "/ˈbɪɾɚ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: BIT-ter. The first vowel is short and lax as in 'sit,' not 'beat.' The second syllable is an unstressed r-colored vowel, like the end of 'butter.'",
+          "fastSpeechFeatures": [
+            "The t between vowels becomes a flap, a quick d-like tap: 'bitter' sounds close to 'bidder.'",
+            "The ending '-er' is a single r-colored vowel /ɚ/, never 'uh' as in British English."
+          ],
+          "intonationAndChunking": "Alone: BIT-ter↘. In 'a bitter AFtertaste' the main stress moves to 'aftertaste'; in 'a BITter PILL to SWALlow' the content words each get a beat with the fall on SWALlow.",
+          "keyDifference": "Flap the t and curl the tongue for the r-colored ending: 'BID-er,' not a crisp British 'bi-tuh.'"
         },
-        "usageNotes": "本义与《味道与质地》主题的 bitter 相同（苦味本身），在食物变质主题里它提示的是『不该苦的食物发苦』这种异常信号。最常被混的是 bitter 与 sour：bitter 是咖啡、药片式的苦，sour 是柠檬、醋式的酸。搭配：bitter taste、bitter melon（苦瓜）。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "bitter",
+              "explanation": "Comparative 'more bitter' is usual in American English, though 'bitterer' exists. Used before nouns ('bitter coffee') and after linking verbs ('It tastes bitter,' 'The nuts turned bitter'). Noun: 'bitterness'; adverb 'bitterly' is used for feelings and cold ('bitterly cold'), not taste. 'Bitters' (plural noun) is a cocktail ingredient."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a kitchen table takes a sip of coffee from a glass carafe that has clearly sat on a warmer for hours and pulls a pained face, the dark reduced coffee visible in the pot; medium close-up, warm late-afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɪɾɚ/"
       }
     },
     {
       "id": "05",
       "word": "curdled",
       "chinese": "凝结变质的",
-      "ipa": "ˈkɝdld",
+      "ipa": "/ˈkɝdl̩d/",
       "image": "vocab/food-spoilage/05.webp",
       "analysis": {
-        "sense": "Milk or a sauce that has gone bad and separated into solid lumps and liquid — the classic sign that dairy has spoiled.",
-        "definition": "Describes milk or cream that has formed curds and turned, separating into lumps; spoiled dairy that is no longer smooth.",
-        "examples": [
-          "The milk curdled in the heat, so I threw it out.",
-          "Don't add lemon to the cream sauce or it will curdle."
-        ],
-        "forms": [
-          "curdles",
-          "curdling"
-        ],
-        "wordFamily": [
-          {
-            "word": "curdle",
-            "pos": "verb",
-            "chinese": "凝结；使凝结"
-          },
-          {
-            "word": "curd",
-            "pos": "noun",
-            "chinese": "凝乳"
-          }
-        ],
-        "synonyms": [
-          "clotted",
-          "separated",
-          "turned"
-        ],
-        "antonyms": [
-          "fresh",
-          "smooth"
-        ],
-        "confusables": [
-          "curled"
-        ],
-        "history": "curd（凝乳）源自中古英语 crud，可能与『挤压、凝结』的动作有关；curdle 就是『变成凝乳状』——牛奶坏到结块，词本身就是画面。",
-        "mnemonic": "curd 是奶酪的原料凝乳块：牛奶里自己长出 curd，就是 curdled 结块变质了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Curdled' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与食谱里都常用，专指奶制品和酱汁结块分离；酸奶、奶酪是人为凝结，不算变质。"
-        },
+        "translation": "结块变质的；凝结分离的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音带明显的 r 化音 /ɝ/。",
+          "explanation": "Yes — Americans say milk or cream has 'curdled' when it separates into lumps and liquid, and cooks use the same word for a sauce or custard that has split.",
           "evidence": [
-            "美国食谱里常见 if the sauce curdles 的提醒",
-            "牛奶坏了常说 The milk has curdled"
+            "Common in kitchens and recipes: 'The milk curdled in my coffee,' 'Don't let the custard boil or it will curdle.'",
+            "Curdling is not always spoilage: acid or heat can curdle fresh milk, which is how cheese and paneer are made.",
+            "Shared with British English; Americans also say 'the milk turned' or 'the sauce broke.'",
+            "Figurative 'bloodcurdling' (terrifying) is frequent in American horror and news writing."
           ]
         },
+        "terms": [
+          {
+            "term": "curdled",
+            "chinese": "结块变质的；凝结的",
+            "ipa": "/ˈkɝdəld/",
+            "originalMeaning": "Of milk, cream, or a sauce, separated into solid lumps (curds) and thin liquid (whey), usually from age, acid, or too much heat; a classic sign that dairy has turned.",
+            "synonyms": [
+              "lumpy",
+              "turned",
+              "separated",
+              "clotted"
+            ],
+            "antonyms": [
+              "smooth",
+              "fresh"
+            ],
+            "examples": [
+              "The cream curdled the second it hit my hot coffee, so I knew it was old.",
+              "I boiled the sauce too hard and it curdled into a grainy mess."
+            ],
+            "historicalEvolution": "From the noun 'curd,' Middle English 'crudde,' of uncertain origin; the r and u swapped places over time. The verb 'curdle' with the frequentative ending '-le' appeared in the late 1500s, meaning to form into curds."
+          },
+          {
+            "term": "bloodcurdling",
+            "chinese": "令人毛骨悚然的",
+            "ipa": "/ˈblʌdˌkɝdlɪŋ/",
+            "originalMeaning": "So frightening or horrifying that it seems to make your blood thicken with fear; most often said of a scream. The literal image is blood curdling like milk.",
+            "synonyms": [
+              "spine-chilling",
+              "terrifying",
+              "hair-raising"
+            ],
+            "antonyms": [
+              "soothing",
+              "reassuring"
+            ],
+            "examples": [
+              "We heard a bloodcurdling scream from the basement and froze.",
+              "The movie's opening scene is so bloodcurdling that half the audience looked away."
+            ],
+            "historicalEvolution": "The idea that fear makes blood curdle goes back to the 1600s; the compound adjective 'bloodcurdling' is recorded from the mid-1800s and is now strongly associated with screams and horror films."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɝ dld",
-          "fastIpa": "ˈkɝdld",
-          "notes": "重音在第一音节；cur 读重读儿化元音 /ɝ/，一音节里带卷舌，别读成两拍的『科-德』。"
+          "slowIpa": "/ˈkɝ.dəld/",
+          "fastIpa": "/ˈkɝdl̩d/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: CUR-dld. The first vowel is the r-colored 'ur' of 'her.' The second syllable has almost no vowel: the tongue goes straight from d to l, then ends with a voiced d.",
+          "fastSpeechFeatures": [
+            "The second syllable becomes a syllabic l: /ˈkɝdl̩d/, with the tongue tip staying up from d into l.",
+            "The final d is often lightly released, but it should not be dropped."
+          ],
+          "intonationAndChunking": "Alone: CUR-dled↘. In 'the milk CURdled' the verb takes the main stress; in 'a BLOODcurdling SCREAM' the first part of the compound and the noun both carry beats.",
+          "keyDifference": "Do not say 'cur-DEL-ed' with three syllables; keep it two beats, CUR-dld, with a strong American r in the first."
         },
-        "usageNotes": "⚠️ 海报标音把重音和元音都标错了，本卡按标准美式 ˈkɝdld 重标。curdle 既可能是变质（牛奶放坏），也可能是烹饪事故（酱汁遇酸结块），靠语境判断。"
+        "grammar": {
+          "structure": "Participial adjective (past participle of 'curdle')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "curdled",
+              "explanation": "Used before a noun ('curdled milk') or as the past tense of the verb ('The milk curdled'). The verb 'curdle' is regular and works both intransitively ('Milk curdles') and transitively ('Lemon juice will curdle the milk'). Related nouns: 'curd' and 'curds,' as in 'cheese curds.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: overhead close-up of a white mug of hot coffee where poured cream has broken into small white lumps floating on the surface, a cream carton and spoon beside it on a diner counter; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɝdl̩d/"
       }
     },
     {
       "id": "06",
       "word": "decayed",
       "chinese": "腐烂的",
-      "ipa": "dɪˈkeɪd",
+      "ipa": "/dəˈkeɪd/",
       "image": "vocab/food-spoilage/06.webp",
       "analysis": {
-        "sense": "Broken down by rot over time — fruit, vegetables, or meat that bacteria and fungi have eaten away until it falls apart.",
-        "definition": "Rotted and broken down through a slow natural process; used for food, teeth, wood, and anything bacteria have destroyed.",
-        "examples": [
-          "The decayed fruit was covered in mold.",
-          "A decayed tooth can cause a lot of pain."
-        ],
-        "forms": [
-          "decays",
-          "decaying"
-        ],
-        "wordFamily": [
-          {
-            "word": "decay",
-            "pos": "verb",
-            "chinese": "腐烂；衰败"
-          },
-          {
-            "word": "decay",
-            "pos": "noun",
-            "chinese": "腐烂；衰败"
-          }
-        ],
-        "synonyms": [
-          "rotted",
-          "decomposed",
-          "spoiled"
-        ],
-        "antonyms": [
-          "fresh",
-          "sound",
-          "intact"
-        ],
-        "confusables": [
-          "decade"
-        ],
-        "history": "源自拉丁语 decadere（落下、衰落），由 de-（向下）加 cadere（落）构成，经古法语进入英语；本义是『往下垮』，食物腐烂、牙齿蛀坏、王朝衰败都是同一种『垮掉』。",
-        "mnemonic": "decay 里有『往下掉』的画面：果实从完好往下垮、烂掉，就是 decayed。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Decayed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，语气比 rotten 稍正式；牙科里 decayed tooth（蛀牙）是标准说法。"
-        },
+        "translation": "腐烂的；腐朽的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，无差异。",
+          "explanation": "Yes, but in a narrower register: Americans use 'decayed' in formal, scientific, or descriptive writing, and for teeth, wood, and leaves; for food at home they almost always say 'rotten.'",
           "evidence": [
-            "美国牙科常用 a decayed tooth",
-            "新闻里谈食物腐烂也用 decayed produce"
+            "'Decayed' is standard with teeth ('a decayed tooth'), wood, buildings, and organic matter in nature or science writing.",
+            "In everyday kitchen talk, 'The apples are rotten' is far more natural than 'The apples are decayed.'",
+            "The noun 'decay' is very common: 'tooth decay,' 'urban decay,' 'signs of decay.'",
+            "Shared with British English with the same register."
           ]
         },
+        "terms": [
+          {
+            "term": "decayed",
+            "chinese": "腐烂的；腐朽的",
+            "ipa": "/dɪˈkeɪd/",
+            "originalMeaning": "Broken down by a slow natural process of rot, as bacteria and fungi destroy organic material; more formal or descriptive than 'rotten.'",
+            "synonyms": [
+              "rotten",
+              "rotted",
+              "decomposed"
+            ],
+            "antonyms": [
+              "fresh",
+              "sound",
+              "intact"
+            ],
+            "examples": [
+              "The dentist said the tooth was too decayed to save.",
+              "Under the porch we found a pile of decayed leaves and a few old pumpkins."
+            ],
+            "historicalEvolution": "From Old North French 'decair' (to decline, fall away), from Late Latin 'decadere,' literally 'to fall down.' It entered English in the late 1400s meaning to decline; the physical sense of rotting is recorded from the 1500s."
+          },
+          {
+            "term": "tooth decay",
+            "chinese": "蛀牙；龋齿",
+            "ipa": "/ˈtuθ dɪˌkeɪ/",
+            "originalMeaning": "The gradual destruction of a tooth by acid from bacteria, leading to cavities; the everyday and dental term in American English.",
+            "synonyms": [
+              "cavities",
+              "dental caries"
+            ],
+            "antonyms": [
+              "healthy teeth"
+            ],
+            "examples": [
+              "Sipping soda all day is one of the fastest ways to get tooth decay.",
+              "Fluoride in the water has cut tooth decay in kids dramatically."
+            ],
+            "historicalEvolution": "'Decay' was applied to teeth by the 1700s, and 'tooth decay' became the standard plain-English name for dental caries in the 19th and 20th centuries, especially in public-health campaigns."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈkeɪd",
-          "fastIpa": "dɪˈkeɪd",
-          "notes": "重音在第二音节；cay 读 /keɪ/ 双元音，开头 de 弱读 /dɪ/。"
+          "slowIpa": "/dɪ.ˈkeɪd/",
+          "fastIpa": "/dəˈkeɪd/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: de-CAYED. The first syllable is short and weak, the second has the full diphthong 'ay' and an aspirated k, and the word ends in a voiced d.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces toward a schwa: /dəˈkeɪd/.",
+            "The k at the start of the stressed syllable is strongly aspirated, with a puff of air."
+          ],
+          "intonationAndChunking": "Alone: de-CAYED↘. In 'a deCAYED TOOTH' both the adjective and the noun carry beats, with the fall on TOOTH; in 'TOOTH decay' the first word takes the main stress.",
+          "keyDifference": "Put the stress on the second syllable and do not give the first one a full 'dee' vowel; it is a light 'duh.'"
         },
-        "usageNotes": "decayed 强调『慢慢烂透、结构垮掉』的过程感；日常说水果烂了更常用 rotten，decayed 多见于书面和牙科语境。"
+        "grammar": {
+          "structure": "Participial adjective (past participle of 'decay')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "decayed",
+              "explanation": "Used before a noun ('decayed wood') or after 'be' ('The beams were badly decayed'). The verb 'decay' is regular and usually intransitive ('Leaves decay over the winter'). The noun 'decay' is uncountable ('signs of decay'). The adjective is often modified by 'badly' or 'partly.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of the forest floor in late autumn, a fallen apple half broken down into brown mush among dark, decomposing leaves and a crumbling log, a few small mushrooms nearby; soft overcast daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈkeɪd/"
       }
     },
     {
       "id": "07",
       "word": "discolored",
       "chinese": "变色的",
-      "ipa": "dɪsˈkʌlɚd",
+      "ipa": "/dɪsˈkʌlɚd/",
       "image": "vocab/food-spoilage/07.webp",
       "analysis": {
-        "sense": "Food whose color has changed in a way that signals it is old or spoiling — meat turning gray or brown, fruit developing dark spots.",
-        "definition": "Having lost its original color or developed stains and patches; with food, a visible warning sign that it is past its best.",
-        "examples": [
-          "Throw out any meat that looks discolored.",
-          "The bananas were discolored and mushy."
-        ],
-        "forms": [
-          "discolors",
-          "discoloring"
-        ],
-        "wordFamily": [
-          {
-            "word": "discolor",
-            "pos": "verb",
-            "chinese": "使变色"
-          },
-          {
-            "word": "discoloration",
-            "pos": "noun",
-            "chinese": "变色；污点"
-          }
-        ],
-        "synonyms": [
-          "stained",
-          "faded",
-          "off-color"
-        ],
-        "antonyms": [
-          "fresh-looking",
-          "bright",
-          "normal-colored"
-        ],
-        "confusables": [
-          "discovered"
-        ],
-        "history": "由 dis-（否定、偏离）加 color（颜色）构成，字面是『偏离了本来的颜色』；16 世纪起用于布料褪色，后扩展到食物、牙齿、皮肤的异常变色。",
-        "mnemonic": "dis- 是『偏离』，color 是颜色：颜色偏离了正常轨道，就是 discolored 变色了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Discolored' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；食品安全指南里常用它描述肉类变灰、发暗这类肉眼信号。"
-        },
+        "translation": "变色的；褪色的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "discolored 是美式拼写（无 u），英式常写 discoloured；本卡按美式拼写收录。",
+          "explanation": "Yes — 'discolored,' spelled without a u, is the American form, used for meat, produce, teeth, and fabric whose color has changed in an unwanted way.",
           "evidence": [
-            "美国食品安全提示里常见 discolored meat",
-            "美式拼写省去英式的 u"
+            "American spelling is 'discolored' and 'discoloration'; 'discoloured' is British.",
+            "US food-safety guidance uses it routinely: 'Discard meat that is discolored or slimy.'",
+            "It is a slightly formal, descriptive word; in casual speech Americans often name the color: 'The beef turned gray,' 'The avocado went brown.'",
+            "Common with teeth and skin in health and cosmetics marketing: 'discolored teeth.'"
           ]
         },
+        "terms": [
+          {
+            "term": "discolored",
+            "chinese": "变色的；颜色发暗的",
+            "ipa": "/dɪsˈkʌlɚd/",
+            "originalMeaning": "Having changed from its normal color to a duller, darker, or blotchy one; in food, a visible warning that it is old or starting to spoil.",
+            "synonyms": [
+              "stained",
+              "faded",
+              "darkened",
+              "blotchy"
+            ],
+            "antonyms": [
+              "bright",
+              "fresh-looking"
+            ],
+            "examples": [
+              "Some of the ground beef was discolored in the middle, so I checked the date.",
+              "Years of coffee and red wine had left his teeth slightly discolored."
+            ],
+            "historicalEvolution": "From Old French 'descolorer,' from Late Latin 'discolorare,' with 'dis-' (apart, reversing) and 'color.' It appeared in English in the late 1300s; the American spelling without u follows Noah Webster's reforms of the early 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪs ˈkʌ lɚd",
-          "fastIpa": "dɪsˈkʌlɚd",
-          "notes": "重音在第二音节；col 读 /kʌ/ 短促有力，词尾 -ored 是儿化弱读 /ɚd/。海报把这两处都标错了，本卡已按美式重标。"
+          "slowIpa": "/dɪs.ˈkʌ.lɚd/",
+          "fastIpa": "/dɪsˈkʌlɚd/",
+          "carefulSpeakerGuide": "Three syllables, stress on the second: dis-COL-ored. The stressed vowel is the short 'uh' of 'cup.' The ending is one r-colored syllable followed by d, as in 'colored.'",
+          "fastSpeechFeatures": [
+            "The k after s is unaspirated, so 'discolored' sounds like 'dis-gul-erd' to many learners.",
+            "'-ored' is a single r-colored vowel plus d: /lɚd/, not 'lor-ed.'"
+          ],
+          "intonationAndChunking": "Alone: dis-COL-ored↘. In 'disCOLored MEAT' the noun takes the main fall.",
+          "keyDifference": "Stress the second syllable with the 'cup' vowel; do not say 'dis-co-LORED' with the stress at the end."
         },
-        "usageNotes": "变色只是『信号』不等于一定有毒，但对生肉来说，变灰、发绿是美国食品安全建议里明确的丢弃信号。"
+        "grammar": {
+          "structure": "Participial adjective (past participle of 'discolor')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "discolored",
+              "explanation": "Used before a noun ('discolored spots') or after 'be,' 'look,' or 'become' ('The fish looked discolored'). The verb 'discolor' is regular and can be intransitive ('Cut apples discolor quickly') or transitive ('Smoke discolored the walls'). Noun: 'discoloration' (countable for a spot, uncountable for the process)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shopper in a grocery store meat aisle holds up a plastic-wrapped tray of ground beef whose center has turned grayish-brown while the edges are still red, studying it closely; close-up, cool bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪsˈkʌlɚd/"
       }
     },
     {
       "id": "08",
       "word": "expired",
       "chinese": "过期的",
-      "ipa": "ɪkˈspaɪɚd",
+      "ipa": "/ɪkˈspaɪɚd/",
       "image": "vocab/food-spoilage/08.webp",
       "analysis": {
-        "sense": "Past the date printed on the package — the food, medicine, or document is officially no longer valid or guaranteed fresh.",
-        "definition": "Beyond its expiration date; no longer officially usable or guaranteed, whether or not it already smells or looks bad.",
-        "examples": [
-          "This milk expired two days ago.",
-          "Check the date — the coupon has already expired."
-        ],
-        "forms": [
-          "expires",
-          "expiring"
-        ],
-        "wordFamily": [
-          {
-            "word": "expire",
-            "pos": "verb",
-            "chinese": "到期；过期"
-          },
-          {
-            "word": "expiration date",
-            "pos": "noun",
-            "chinese": "有效期；保质期"
-          }
-        ],
-        "synonyms": [
-          "out of date",
-          "past its date"
-        ],
-        "antonyms": [
-          "fresh",
-          "valid",
-          "in date"
-        ],
-        "confusables": [
-          "inspired"
-        ],
-        "history": "源自拉丁语 exspirare（呼出最后一口气），由 ex-（出）加 spirare（呼吸）构成；本义是『断气』，引申为期限『走到尽头』——日期呼出了最后一口气，就是过期。",
-        "mnemonic": "expire 本是『呼出最后一口气』：保质期把最后一口气呼完，食物就 expired 了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Expired' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与包装标签上都高频；美国包装上更常见的是具体说法 expiration date / best by / use by。"
-        },
+        "translation": "过期的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人谈过期食品最常说 It expired 或 past its expiration date。",
+          "status": "american",
+          "explanation": "Yes — Americans say food or medicine is 'expired' and talk about its 'expiration date'; British English more often says 'out of date' and 'expiry date.'",
           "evidence": [
-            "美国超市包装印 expiration date",
-            "驾照、护照过期也说 expired"
+            "'Expiration date' is the American term; 'expiry date' sounds British to American ears.",
+            "Everyday American phrasing: 'This yogurt is expired,' 'Check if the milk's expired.'",
+            "US packages usually print 'Best if used by,' 'Sell by,' or 'Use by' rather than the word 'expires,' but shoppers still call these expiration dates.",
+            "Also standard for documents and cards: 'an expired passport,' 'my license expired.'"
           ]
         },
+        "terms": [
+          {
+            "term": "expired",
+            "chinese": "过期的；已失效的",
+            "ipa": "/ɪkˈspaɪɚd/",
+            "originalMeaning": "Past the date printed on the package, so it is no longer guaranteed to be at its best or safe; it may or may not actually be spoiled.",
+            "synonyms": [
+              "out of date",
+              "past its date",
+              "past its prime"
+            ],
+            "antonyms": [
+              "fresh",
+              "in date",
+              "valid"
+            ],
+            "examples": [
+              "I almost drank the orange juice before I noticed it had expired last week.",
+              "The pharmacist told me to throw out the expired cough syrup."
+            ],
+            "historicalEvolution": "From Latin 'exspirare' (to breathe out), through French 'expirer.' In the 1400s 'expire' meant to breathe one's last and die, and by the 1500s it was used for periods of time and agreements coming to an end. Its use for food dates is a 20th-century development."
+          },
+          {
+            "term": "expiration date",
+            "chinese": "保质期截止日；有效期",
+            "ipa": "/ˌɛkspəˈreɪʃən ˌdeɪt/",
+            "originalMeaning": "The date after which a product, especially food or medicine, should no longer be used or sold; the standard American term, British 'expiry date.'",
+            "synonyms": [
+              "use-by date",
+              "sell-by date",
+              "best-by date"
+            ],
+            "antonyms": [
+              "manufacture date"
+            ],
+            "examples": [
+              "Always check the expiration date on baby formula before you buy it.",
+              "My credit card's expiration date is next month, so a new one should arrive soon."
+            ],
+            "historicalEvolution": "'Expiration' (from Latin 'exspiratio,' a breathing out) has meant the end of a term since the 1500s. Printed open dating on US food spread in the 1970s, and 'expiration date' became the everyday American name for it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈspaɪ ɚd",
-          "fastIpa": "ɪkˈspaɪɚd",
-          "notes": "重音在第二音节；spire 读 /spaɪɚ/ 带卷舌收尾，别读成两段分开的『斯拜-尔德』。"
+          "slowIpa": "/ɪk.ˈspaɪ.ɚd/",
+          "fastIpa": "/ɪkˈspaɪɚd/",
+          "carefulSpeakerGuide": "Two or three syllables, stress on the second: ik-SPIRE-d. The stressed part is 'spire' with an unaspirated p after s, gliding into a strong American r, then a voiced d at the end.",
+          "fastSpeechFeatures": [
+            "'-pired' is often squeezed into one syllable: /ˈspaɪrd/.",
+            "The first syllable is light: /ɪk/ or /ək/."
+          ],
+          "intonationAndChunking": "Alone: ex-PIRED↘. In 'it exPIRED last WEEK' the main fall lands on WEEK; in 'expiRAtion date' the stress falls on '-ra-' of expiration, with 'date' weaker.",
+          "keyDifference": "Pronounce the r and the final d: 'ik-SPY-erd,' not 'ik-spy-ah' or 'ik-spy-uh.'"
         },
-        "usageNotes": "expired 只说『过了日期』，不等于已经腐坏；但过了 use-by 日期的易腐食品，美国食品安全建议是直接丢弃，别靠闻来赌。"
+        "grammar": {
+          "structure": "Participial adjective (past participle of 'expire')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "expired",
+              "explanation": "Used before a noun ('expired milk') or after 'be' ('The milk is expired'). As a verb, 'expire' is regular and intransitive: 'It expired yesterday,' 'When does it expire?' Nouns: 'expiration' (American) and 'expiry' (British). It describes a date, not the food's actual condition, so 'expired but still fine' is a normal thing to say."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man at an open refrigerator tilts a yogurt cup toward the light and squints at the printed date on its lid, other groceries on the shelves behind; close-up on his face and hand, soft evening kitchen light, the printed date too small and blurred to read. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈspaɪɚd/"
       }
     },
     {
       "id": "09",
       "word": "fermented",
       "chinese": "发酵的",
-      "ipa": "fɚˈmɛntɪd",
+      "ipa": "/fɚˈmɛnɪd/",
       "image": "vocab/food-spoilage/09.webp",
       "analysis": {
-        "sense": "Changed by bacteria or yeast breaking down sugars — sometimes on purpose, like yogurt and pickles, sometimes a sign that juice or dough has gone bad.",
-        "definition": "Food or drink that has undergone fermentation, where microbes convert sugars into acid, gas, or alcohol; intentional in yogurt and kimchi, unwanted in spoiled juice.",
-        "examples": [
-          "Fermented foods like yogurt are good for your gut.",
-          "The juice tasted fermented, so I didn't finish it."
-        ],
-        "forms": [
-          "ferments",
-          "fermenting"
-        ],
-        "wordFamily": [
-          {
-            "word": "ferment",
-            "pos": "verb",
-            "chinese": "发酵"
-          },
-          {
-            "word": "fermentation",
-            "pos": "noun",
-            "chinese": "发酵"
-          }
-        ],
-        "synonyms": [
-          "cultured"
-        ],
-        "antonyms": [
-          "fresh",
-          "unfermented"
-        ],
-        "confusables": [
-          "fervent"
-        ],
-        "history": "源自拉丁语 fermentum（酵母、发酵剂），与 fervere（沸腾、翻滚）同源；发酵时液体冒泡翻滚像在沸腾，词源记下的正是这个画面。",
-        "mnemonic": "ferment 的画面是『冒泡翻滚』：液体自己咕嘟咕嘟冒泡，就是在发酵。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Fermented' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，食品科学和健康饮食内容里是中性甚至褒义词，不是贬义。"
-        },
+        "translation": "发酵的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健康饮食圈里 fermented foods 是热门话题。",
+          "explanation": "Yes — 'fermented' is the standard American word for food changed by yeast or bacteria, both on purpose (kimchi, sauerkraut, kombucha) and by accident (juice that tastes fizzy and boozy).",
           "evidence": [
-            "美国超市有专门的 fermented foods 货架",
-            "kombucha 在美国按发酵饮品销售"
+            "Very common in American food and health media: 'fermented foods,' 'fermented hot sauce,' 'gut health.'",
+            "For spoilage, Americans say juice or fruit 'tastes fermented' or 'has started to ferment' when it fizzes or smells alcoholic.",
+            "Shared with British English with the same meaning.",
+            "Technical in brewing and baking: 'the dough fermented overnight.'"
           ]
         },
+        "terms": [
+          {
+            "term": "fermented",
+            "chinese": "发酵的",
+            "ipa": "/fɚˈmɛntɪd/",
+            "originalMeaning": "Chemically changed by yeast or bacteria that turn sugars into acid, gas, or alcohol; deliberate in yogurt or kimchi, a sign of spoilage in juice, fruit, or sauces.",
+            "synonyms": [
+              "cultured",
+              "soured",
+              "brewed"
+            ],
+            "antonyms": [
+              "fresh",
+              "unfermented"
+            ],
+            "examples": [
+              "The apple cider had been open for two weeks and tasted fizzy and fermented.",
+              "Our neighbor makes her own fermented hot sauce in big glass jars."
+            ],
+            "historicalEvolution": "From Latin 'fermentum' (yeast, leaven), related to 'fervere' (to boil), because fermenting liquids bubble as if boiling. The verb entered English in the late 1300s through French 'fermenter.'"
+          },
+          {
+            "term": "fermented foods",
+            "chinese": "发酵食品",
+            "ipa": "/fɚˌmɛntɪd ˈfudz/",
+            "originalMeaning": "Foods made by deliberate fermentation, such as yogurt, sauerkraut, kimchi, miso, and kombucha; a common phrase in American nutrition and wellness writing.",
+            "synonyms": [
+              "cultured foods",
+              "probiotic foods"
+            ],
+            "antonyms": [
+              "fresh foods"
+            ],
+            "examples": [
+              "My doctor suggested adding more fermented foods like yogurt and kimchi to my diet.",
+              "That new deli specializes in fermented foods, from pickles to kombucha."
+            ],
+            "historicalEvolution": "Fermentation is among the oldest food techniques, but the phrase 'fermented foods' as a health category became popular in the US in the 2000s and 2010s alongside interest in probiotics."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fɚ ˈmɛn tɪd",
-          "fastIpa": "fɚˈmɛntɪd",
-          "notes": "重音在第二音节；开头 fer- 是非重读儿化弱读 /fɚ/，别读成重音的 /fɝ/。"
+          "slowIpa": "/fɚ.ˈmɛn.tɪd/",
+          "fastIpa": "/fɚˈmɛnɪd/",
+          "carefulSpeakerGuide": "Three syllables, stress on the second: fer-MEN-ted. The first syllable is a weak r-colored 'fer,' the second has the short 'e' of 'men,' and the last is a light 'tid.'",
+          "fastSpeechFeatures": [
+            "After n, the t is often dropped in casual American speech: 'fermented' sounds like 'fer-MEN-id.'",
+            "The first syllable reduces to /fɚ/, with no full vowel before the r."
+          ],
+          "intonationAndChunking": "Alone: fer-MEN-ted↘. In 'ferMENted FOODS' the noun carries the main fall.",
+          "keyDifference": "Put the stress on MEN, not on the first syllable, and keep the first syllable as a quick r-colored 'fer.'"
         },
-        "usageNotes": "⚠️ 发酵不等于变质：酸奶、泡菜、康普茶都是故意发酵的健康食品；只有果汁、牛奶这类不该发酵的东西出现发酵味，才是变质信号。"
+        "grammar": {
+          "structure": "Participial adjective (past participle of 'ferment')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "fermented",
+              "explanation": "Used before a noun ('fermented black beans') or after linking verbs ('It tastes fermented'). The verb 'ferment' (stress on the second syllable) is regular and works both intransitively ('The juice fermented') and transitively ('They ferment the cabbage for a month'). The noun 'ferment' (stress on the first syllable) means turmoil; 'fermentation' is the process."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a sunny kitchen windowsill, several large glass jars of homemade kimchi and sauerkraut with tiny bubbles rising inside, a woman pressing down the cabbage in one jar with a wooden tamper; medium close-up, warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fɚˈmɛnɪd/"
       }
     },
     {
       "id": "10",
       "word": "foul",
       "chinese": "恶臭的",
-      "ipa": "faʊl",
+      "ipa": "/faʊɫ/",
       "image": "vocab/food-spoilage/10.webp",
       "analysis": {
-        "sense": "Smelling or tasting extremely bad — the strong, disgusting stink of food that has rotted badly.",
-        "definition": "Offensive to the senses, especially smell; foul food or air smells so bad it makes you step back.",
-        "examples": [
-          "A foul smell came from the trash can.",
-          "The foul taste made him spit the milk out."
-        ],
-        "forms": [
-          "fouler",
-          "foulest"
-        ],
-        "wordFamily": [
-          {
-            "word": "foul",
-            "pos": "noun",
-            "chinese": "（体育）犯规（同词另一义）"
-          }
-        ],
-        "synonyms": [
-          "stinking",
-          "putrid",
-          "disgusting"
-        ],
-        "antonyms": [
-          "fresh",
-          "pleasant",
-          "fragrant"
-        ],
-        "confusables": [
-          "fowl"
-        ],
-        "history": "源自古英语 fūl（腐烂的、肮脏的），与拉丁语 pus（脓）和希腊语同源词都指向『腐坏发臭』；体育里的 foul（犯规）是同一词『脏、越界』义的引申。",
-        "mnemonic": "foul 和 fowl（鸡）同音：想象一只坏掉的鸡散发的味道，就是 foul 的恶臭。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Foul' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，语气强烈；foul smell 是形容变质恶臭的固定搭配，比 bad smell 重得多。"
-        },
+        "translation": "恶臭的；令人作呕的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；同音词 fowl（家禽）拼写不同，别混。",
+          "explanation": "Yes — Americans use 'foul' for a strong, disgusting smell or taste, though it sounds a bit more descriptive than everyday 'gross' or 'nasty.'",
           "evidence": [
-            "美国人形容臭味常说 a foul smell / foul odor",
-            "体育解说里的 foul 是同词的犯规义"
+            "Frequent fixed phrases: 'a foul smell,' 'a foul odor,' 'foul-smelling.'",
+            "In casual speech Americans more often say 'It smells gross' or 'It reeks'; 'foul' suits writing, news, and emphatic speech.",
+            "Shared with British English with the same meaning.",
+            "Very common in other senses: 'foul language,' 'a foul mood,' and in sports, 'a foul.'"
           ]
         },
+        "terms": [
+          {
+            "term": "foul",
+            "chinese": "恶臭的；难闻的",
+            "ipa": "/faʊl/",
+            "originalMeaning": "Extremely unpleasant to smell or taste, typically because something has rotted; stronger than 'bad,' slightly descriptive or emphatic in tone.",
+            "synonyms": [
+              "rank",
+              "putrid",
+              "nasty",
+              "stinking"
+            ],
+            "antonyms": [
+              "fresh",
+              "pleasant",
+              "fragrant"
+            ],
+            "examples": [
+              "A foul smell was coming from the trash can we forgot to take out.",
+              "The water in the vase had turned green and foul."
+            ],
+            "historicalEvolution": "Old English 'ful' (rotten, dirty, unclean), from a Germanic root related to Latin 'pus' and 'putrid.' The sports sense of a breach of the rules developed in the 1700s and 1800s from the idea of 'unfair' or 'dirty.'"
+          },
+          {
+            "term": "foul-smelling",
+            "chinese": "散发恶臭的",
+            "ipa": "/ˌfaʊlˈsmɛlɪŋ/",
+            "originalMeaning": "Giving off a strong, disgusting smell; a common compound adjective in news, health, and descriptive writing.",
+            "synonyms": [
+              "stinking",
+              "smelly",
+              "rank"
+            ],
+            "antonyms": [
+              "sweet-smelling",
+              "fragrant"
+            ],
+            "examples": [
+              "Neighbors complained about a foul-smelling liquid leaking from the dumpster.",
+              "See a doctor if a cut becomes red, swollen, or foul-smelling."
+            ],
+            "historicalEvolution": "Formed from 'foul' plus the participle 'smelling,' on the pattern of 'sweet-smelling'; compounds of this kind have been used in English since the 1500s."
+          },
+          {
+            "term": "in a foul mood",
+            "chinese": "心情很差；脾气很坏",
+            "ipa": "/ɪn ə ˈfaʊl ˈmud/",
+            "originalMeaning": "In a very bad, irritable temper; the figurative use of 'foul' meaning extremely unpleasant.",
+            "synonyms": [
+              "in a bad mood",
+              "grumpy",
+              "cranky"
+            ],
+            "antonyms": [
+              "in a good mood",
+              "cheerful"
+            ],
+            "examples": [
+              "Stay away from the boss today; he's been in a foul mood since the meeting.",
+              "I was in a foul mood after sitting in traffic for two hours."
+            ],
+            "historicalEvolution": "'Foul' has meant morally or emotionally ugly since Old English; its pairing with 'mood' and 'temper' is common from the 1800s on."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "faʊl",
-          "fastIpa": "faʊl",
-          "notes": "单音节；ou 读双元音 /aʊ/，从『啊』滑到『乌』。海报写成 [faol] 是把双元音拆错了。"
+          "slowIpa": "/ˈfaʊl/",
+          "fastIpa": "/faʊɫ/",
+          "carefulSpeakerGuide": "One syllable: FOWL, exactly like the bird 'fowl.' Start with f (teeth on the lower lip), glide from 'ah' to 'oo,' and finish with a dark l.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /faʊɫ/, with the back of the tongue raised.",
+            "Many speakers add a slight schwa glide before the l, close to 'fow-uhl,' while keeping it one syllable."
+          ],
+          "intonationAndChunking": "Alone: FOUL↘. In 'a foul SMELL' the noun takes the main stress; in 'in a FOUL MOOD' both words carry beats.",
+          "keyDifference": "Pronounce a real final l; without it 'foul' sounds like 'fow' or even 'fun.'"
         },
-        "usageNotes": "foul 强调臭到令人作呕，多修饰 smell / taste / air；它也是体育『犯规』和天气『恶劣』（foul weather）的常用词。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "foul",
+              "explanation": "Comparative 'fouler,' superlative 'foulest.' Used before nouns ('a foul odor') and after 'be,' 'smell,' 'taste,' or 'turn' ('The milk turned foul'). The same spelling is also a noun and verb in sports ('He fouled the shooter'). Do not confuse it with 'fowl' (birds), which sounds the same."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man opens an overflowing outdoor garbage can on a hot summer day and recoils, turning his face away and covering his nose with his forearm; medium shot in a suburban driveway, harsh midday sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/faʊɫ/"
       }
     },
     {
       "id": "11",
       "word": "fuzzy",
       "chinese": "长毛的",
-      "ipa": "ˈfʌzi",
+      "ipa": "/ˈfʌzi/",
       "image": "vocab/food-spoilage/11.webp",
       "analysis": {
-        "sense": "Covered in a soft, fine layer that looks like tiny hairs — on spoiled food, the fuzzy patches are mold colonies growing on the surface.",
-        "definition": "Covered with soft, fine fibers or growth; for food, fuzzy spots or a fuzzy coating mean mold has taken hold.",
-        "examples": [
-          "The strawberries had fuzzy white spots, so I tossed the whole box.",
-          "Don't eat bread with fuzzy green patches."
-        ],
-        "forms": [
-          "fuzzier",
-          "fuzziest"
-        ],
-        "wordFamily": [
-          {
-            "word": "fuzz",
-            "pos": "noun",
-            "chinese": "绒毛；细毛"
-          }
-        ],
-        "synonyms": [
-          "moldy",
-          "furry",
-          "downy"
-        ],
-        "antonyms": [
-          "smooth",
-          "clear",
-          "clean"
-        ],
-        "confusables": [
-          "fizzy"
-        ],
-        "history": "fuzzy 由 fuzz（绒毛）加 -y 构成；fuzz 源自中古低地德语或荷兰语，本指松散的细纤维——食物表面那层毛茸茸的霉斑，正是 fuzz 的触感。",
-        "mnemonic": "fuzz 是绒毛：水果表面长出一层绒毛（霉毛），就是 fuzzy 长毛了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Fuzzy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；形容霉斑时是美国人很自然的说法，fuzzy mold / fuzzy spots 都常见。"
-        },
+        "translation": "长毛的；长了霉毛的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，无差异。",
+          "explanation": "Yes — Americans naturally describe moldy food as 'fuzzy,' especially in casual speech: 'The bread has fuzzy green spots.'",
           "evidence": [
-            "美国人形容发霉水果常说 fuzzy mold",
-            "桃子表面的绒毛也叫 fuzz，同源"
+            "Typical spoken phrasing: 'There's fuzzy stuff on the cheese,' 'The strawberries got fuzzy.'",
+            "'Fuzzy' is casual and visual; 'moldy' names the cause and is used more in writing and food-safety advice.",
+            "Shared with British English, though 'fuzzy' is especially frequent in American speech.",
+            "Also very common for unclear ideas or images: 'a fuzzy photo,' 'I'm fuzzy on the details.'"
           ]
         },
+        "terms": [
+          {
+            "term": "fuzzy",
+            "chinese": "长毛的；毛茸茸的",
+            "ipa": "/ˈfʌzi/",
+            "originalMeaning": "Covered with a soft layer of fine fibers; on food, describing the hair-like patches of mold growing on its surface. Casual, visual word.",
+            "synonyms": [
+              "moldy",
+              "furry",
+              "hairy"
+            ],
+            "antonyms": [
+              "smooth",
+              "clean"
+            ],
+            "examples": [
+              "I found a jar of salsa in the back of the fridge with a fuzzy white layer on top.",
+              "Those strawberries looked fine yesterday, and now half of them are fuzzy."
+            ],
+            "historicalEvolution": "Recorded from the early 1600s, probably from Low German or Dutch words meaning 'spongy' or 'loose.' The sense of 'blurred, not clear' developed in the 1700s, and 'warm and fuzzy' is a late 20th-century American coinage."
+          },
+          {
+            "term": "fuzzy on the details",
+            "chinese": "对细节记不太清",
+            "ipa": "/ˈfʌzi ɑn ðə ˈditeɪlz/",
+            "originalMeaning": "Not clearly remembering or understanding the specifics of something; informal, often used to admit uncertainty politely.",
+            "synonyms": [
+              "unclear about",
+              "hazy on",
+              "vague about"
+            ],
+            "antonyms": [
+              "clear about",
+              "sure of"
+            ],
+            "examples": [
+              "I know we met at a wedding, but I'm a little fuzzy on the details.",
+              "The manager was fuzzy on the details of the new policy, so we emailed HR."
+            ],
+            "historicalEvolution": "Uses the figurative sense of 'fuzzy' meaning blurred or indistinct, which goes back to the 1700s. The pattern 'fuzzy on' plus a topic became common in American speech in the 20th century."
+          },
+          {
+            "term": "warm and fuzzy",
+            "chinese": "温暖舒心的；暖心的",
+            "ipa": "/ˌwɔrm ən ˈfʌzi/",
+            "originalMeaning": "Giving a pleasant, comforting, affectionate feeling; often slightly ironic about something sentimental. Informal and chiefly American.",
+            "synonyms": [
+              "heartwarming",
+              "cozy",
+              "feel-good"
+            ],
+            "antonyms": [
+              "cold",
+              "harsh"
+            ],
+            "examples": [
+              "Their holiday ad is designed to give you a warm and fuzzy feeling.",
+              "Our new manager isn't exactly warm and fuzzy, but she's fair."
+            ],
+            "historicalEvolution": "An American expression from the 1970s; it was popularized in part by 'warm fuzzies,' a term from pop psychology for small kind gestures."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfʌ zi",
-          "fastIpa": "ˈfʌzi",
-          "notes": "重音在第一音节；u 读短音 /ʌ/，别读成长音；zz 发 /z/ 的嗡嗡音。"
+          "slowIpa": "/ˈfʌ.zi/",
+          "fastIpa": "/ˈfʌzi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: FUZ-zee. The first vowel is the short 'uh' of 'cup,' and the z is fully voiced and buzzing.",
+          "fastSpeechFeatures": [
+            "The z stays voiced between vowels; it should buzz, not hiss like s.",
+            "The final -y is a short, light 'ee' /i/."
+          ],
+          "intonationAndChunking": "Alone: FUZ-zy↘. In 'FUZzy on the DEtails' the stress falls on FUZ and DE; in 'warm and FUZzy' the last word takes the main fall.",
+          "keyDifference": "Voice the z: 'FUZ-zee,' not 'FUSS-ee,' which sounds like 'fussy,' a different word meaning picky."
         },
-        "usageNotes": "在本主题里 fuzzy 专指霉菌长出的『毛』：看到 fuzzy spots 就别切掉凑合，整盒浆果通常都要丢。它还有『模糊的』常用义（a fuzzy photo）。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "fuzzy",
+              "explanation": "Comparative 'fuzzier,' superlative 'fuzziest.' Used before nouns ('fuzzy green spots') and after 'be,' 'get,' or 'look' ('The bread got fuzzy'). Related noun 'fuzz' (uncountable: 'There's white fuzz on it'). The pattern 'fuzzy with mold' names what covers the surface. Noun 'fuzziness.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: extreme close-up of a slice of bread on a kitchen counter with soft, fuzzy patches of blue-green and white mold growing across it, a hand holding the slice by the corner; macro photography, soft diffused daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfʌzi/"
       }
     },
     {
       "id": "12",
       "word": "limp",
       "chinese": "蔫软的",
-      "ipa": "lɪmp",
+      "ipa": "/lɪmp/",
       "image": "vocab/food-spoilage/12.webp",
       "analysis": {
-        "sense": "Vegetables and greens that have lost their crispness and hang soft and droopy — lettuce and herbs that have wilted in the fridge.",
-        "definition": "Soft and drooping, without firmness or spring; limp lettuce or herbs have lost their water and crunch and are past their best.",
-        "examples": [
-          "The lettuce went limp after two days in the fridge.",
-          "Limp carrots can crisp up in ice water."
-        ],
-        "forms": [
-          "limper",
-          "limpest"
-        ],
-        "wordFamily": [
-          {
-            "word": "limply",
-            "pos": "adverb",
-            "chinese": "软塌塌地"
-          }
-        ],
-        "synonyms": [
-          "wilted",
-          "droopy",
-          "floppy"
-        ],
-        "antonyms": [
-          "crisp",
-          "firm",
-          "fresh"
-        ],
-        "confusables": [
-          "limb"
-        ],
-        "history": "limp 的词源不完全确定：形容词『软塌无力』义约出现于 18 世纪，可能与表示『松垂』的日耳曼语词有关；它与动词 limp（一瘸一拐）同形，但形容食物时取的是『没筋骨、垂下来』的画面。",
-        "mnemonic": "limp 的画面是『没骨头』：菜叶没了支撑，软塌塌垂下来，就是 limp 蔫软了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Limp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，形容蔬菜沙拉叶蔫掉是标准说法；语气中性，不带臭味义。"
-        },
+        "translation": "蔫了的；软塌塌的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人形容蔫生菜就说 limp lettuce。",
+          "explanation": "Yes — Americans say lettuce, celery, herbs, and fries are 'limp' when they have lost their crispness and droop; 'wilted' is the main alternative for leafy greens.",
           "evidence": [
-            "美式食谱和园艺内容里常见 limp lettuce",
-            "a limp handshake 是同义的『软弱无力的握手』"
+            "Common pairings: 'limp lettuce,' 'limp celery,' 'limp fries,' 'limp bacon.'",
+            "'Wilted' is used just as often for greens and herbs, and it is also a deliberate cooking term ('wilted spinach').",
+            "Shared with British English with the same meaning.",
+            "Also used for people and objects without firmness: 'a limp handshake,' 'limp hair.'"
           ]
         },
+        "terms": [
+          {
+            "term": "limp",
+            "chinese": "蔫的；软塌塌的",
+            "ipa": "/lɪmp/",
+            "originalMeaning": "Soft and drooping instead of firm or crisp, usually because it has lost water or sat too long; of produce, past its best but not necessarily unsafe.",
+            "synonyms": [
+              "wilted",
+              "floppy",
+              "droopy",
+              "soft"
+            ],
+            "antonyms": [
+              "crisp",
+              "firm",
+              "fresh"
+            ],
+            "examples": [
+              "The celery had gone limp, so I stood it in a glass of cold water to perk it up.",
+              "By the time the delivery arrived, the fries were cold and limp."
+            ],
+            "historicalEvolution": "Recorded from the early 1700s, of uncertain origin; it may be related to the verb 'limp' (to walk unevenly) through a shared idea of weakness or hanging loosely."
+          },
+          {
+            "term": "limp handshake",
+            "chinese": "软弱无力的握手",
+            "ipa": "/ˌlɪmp ˈhændʃeɪk/",
+            "originalMeaning": "A handshake with no grip or firmness, which Americans often read as a sign of low confidence or lack of interest.",
+            "synonyms": [
+              "weak handshake",
+              "dead-fish handshake"
+            ],
+            "antonyms": [
+              "firm handshake"
+            ],
+            "examples": [
+              "Career coaches warn that a limp handshake can make a bad first impression.",
+              "He gave me a limp handshake and barely looked up from his phone."
+            ],
+            "historicalEvolution": "A 20th-century collocation that uses the general sense of 'limp' as lacking firmness; it is a staple of American advice on interviews and business etiquette."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "lɪmp",
-          "fastIpa": "lɪmp",
-          "notes": "单音节；ɪ 是短促的『衣』音，词尾 -mp 收住。海报把 ɪ 写成了 ı，本卡按标准 IPA 重标。"
+          "slowIpa": "/ˈlɪmp/",
+          "fastIpa": "/lɪmp/",
+          "carefulSpeakerGuide": "One syllable: LIMP. Start with a clear light l (tongue tip behind the upper teeth), use the short lax vowel of 'sit,' close the lips for m, then release a light p.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final p is often unreleased: 'limp handshake' sounds like /lɪmp̚ ˈhændʃeɪk/.",
+            "The initial l is light, unlike the dark l at the end of words."
+          ],
+          "intonationAndChunking": "Alone: LIMP↘. In 'limp LETtuce' and 'a limp HANDshake' the noun takes the main stress.",
+          "keyDifference": "Keep the vowel short ('lip,' not 'leap') and pronounce both m and p; do not add a vowel at the end ('lim-puh')."
         },
-        "usageNotes": "⚠️ 与《步伐动词》主题的 limp 不同义：那条是动词『一瘸一拐地走』；本条是形容词，指蔬菜蔫软、没脆劲，两条不要互相替换。limp 蔬菜不一定有毒，但口感和营养都已大打折扣。注意别和 limb（四肢）混：limb 比 limp 多一个不发音的 b。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "limp",
+              "explanation": "Comparative 'limper' is rare; Americans say 'more limp' or 'a little limp.' Used before nouns ('limp spinach') and after 'be,' 'go,' 'get,' or 'hang' ('The basil went limp'). Adverb: 'limply.' A different word 'limp' is a verb and noun meaning to walk unevenly ('He limped off the field')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman holds up a head of romaine lettuce from her refrigerator crisper drawer, its outer leaves drooping and folding over her hand; medium close-up, soft natural kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɪmp/"
       }
     },
     {
       "id": "13",
       "word": "moldy",
       "chinese": "发霉的",
-      "ipa": "ˈmoʊldi",
+      "ipa": "/ˈmoʊɫdi/",
       "image": "vocab/food-spoilage/13.webp",
       "analysis": {
-        "sense": "Covered with mold — the green, white, or black fuzzy growth that appears on old bread, cheese, and fruit.",
-        "definition": "Having mold growing on it; moldy food shows visible fuzzy patches and usually smells musty, and most of it should be thrown away whole.",
-        "examples": [
-          "The bread is moldy — throw the whole loaf out.",
-          "Moldy cheese smells strong and sour."
-        ],
-        "forms": [
-          "moldier",
-          "moldiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "mold",
-            "pos": "noun",
-            "chinese": "霉菌；模具"
-          },
-          {
-            "word": "mold",
-            "pos": "verb",
-            "chinese": "发霉；塑造"
-          }
-        ],
-        "synonyms": [
-          "mildewed"
-        ],
-        "antonyms": [
-          "fresh",
-          "clean"
-        ],
-        "confusables": [
-          "mildly"
-        ],
-        "history": "mold（霉菌）与 mold（泥土、松土）同源，都来自古英语 molde（土）；模具义的 mold 则源自拉丁语 modulus（模子），是同形异源词——发霉义的 moldy 专指长霉这一件事。",
-        "mnemonic": "mold 是霉菌本体：食物表面被 mold 占领，就是 moldy 发霉了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Moldy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，食品安全内容里是标准说法。"
-        },
+        "translation": "发霉的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式拼写是 moldy / mold（无 u）；英式拼 mouldy / mould。本卡按美式拼写收录。",
+          "explanation": "Yes — 'moldy,' spelled without a u, is the American form and the standard word for food with mold growing on it.",
           "evidence": [
-            "美国食品包装和指南一律写 mold",
-            "英式 mouldy 在美国几乎不用"
+            "American spelling is 'mold' and 'moldy'; British is 'mould' and 'mouldy.'",
+            "Everyday American speech: 'The bread's moldy,' 'There's mold on the cheese.'",
+            "USDA guidance uses it directly: some moldy foods, like hard cheese, can be trimmed, while soft foods should be discarded.",
+            "Also used for damp-smelling places and things: 'a moldy basement,' 'moldy towels.'"
           ]
         },
+        "terms": [
+          {
+            "term": "moldy",
+            "chinese": "发霉的",
+            "ipa": "/ˈmoʊldi/",
+            "originalMeaning": "Covered with mold, the fuzzy green, white, or black fungus that grows on old, damp food; moldy food usually also smells musty.",
+            "synonyms": [
+              "fuzzy",
+              "musty",
+              "spoiled"
+            ],
+            "antonyms": [
+              "fresh"
+            ],
+            "examples": [
+              "I was halfway through my sandwich when I noticed the bread was moldy.",
+              "Don't just scrape the top off moldy jam; throw the whole jar out."
+            ],
+            "historicalEvolution": "From the noun 'mold' (fungus), Middle English 'moulde,' probably from Old Norse 'mygla' (mold) through an earlier English form; it is unrelated to 'mold' meaning a shape for casting. The adjective 'moldy' dates from the 1300s, and Noah Webster's spellings dropped the u."
+          },
+          {
+            "term": "go moldy",
+            "chinese": "发霉",
+            "ipa": "/ɡoʊ ˈmoʊldi/",
+            "originalMeaning": "To develop mold over time; Americans say 'go moldy' or 'get moldy' equally.",
+            "synonyms": [
+              "get moldy",
+              "mold",
+              "spoil"
+            ],
+            "antonyms": [
+              "keep",
+              "stay fresh"
+            ],
+            "examples": [
+              "Store-bought bread can go moldy in three days when it's this humid.",
+              "If you leave wet clothes in the washer, they'll go moldy and smell awful."
+            ],
+            "historicalEvolution": "Follows the common English pattern of 'go' plus an adjective for a change of state, as in 'go bad' and 'go stale.'"
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmoʊl di",
-          "fastIpa": "ˈmoʊldi",
-          "notes": "重音在第一音节；mo 读双元音 /oʊ/，别读成单个长音 /oː/。海报把 /oʊ/ 写成了 oo 一类符号，本卡已重标。"
+          "slowIpa": "/ˈmoʊl.di/",
+          "fastIpa": "/ˈmoʊɫdi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: MOLD-ee. The vowel is the long 'oh' diphthong of 'go,' then a dark l, a d, and a light 'ee.'",
+          "fastSpeechFeatures": [
+            "The l before d is dark: /ˈmoʊɫdi/, often making the 'oh' sound longer and rounder.",
+            "Some speakers say 'mol-dee' with a very weak l, but the d is always clear."
+          ],
+          "intonationAndChunking": "Alone: MOLD-y↘. In 'MOLDy BREAD' the noun takes the main fall; in 'go MOLDy' the adjective carries it.",
+          "keyDifference": "Keep the l: 'MOLD-ee,' not 'MO-dee' or 'mow-dee.'"
         },
-        "usageNotes": "美式拼写提示：美国一律写 moldy，不写英式的 mouldy。硬质奶酪可切掉霉斑边缘再吃，面包和软质食物发霉要整份丢弃。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "moldy",
+              "explanation": "Comparative 'moldier,' superlative 'moldiest.' Used before nouns ('moldy cheese') and after 'be,' 'go,' 'get,' 'smell,' or 'look.' Related noun 'mold' is uncountable for the fungus ('There's mold on it') and countable for kinds ('common molds'). Verb: 'mold' ('The bread molded')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a wedge of cheese on a cutting board with round blue-green mold spots on one side, a kitchen knife about to trim off the moldy corner, a hand steadying it; soft daylight from a nearby window, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmoʊɫdi/"
       }
     },
     {
       "id": "14",
       "word": "off",
       "chinese": "变质的",
-      "ipa": "ɔf",
+      "ipa": "/ɔf/",
       "image": "vocab/food-spoilage/14.webp",
       "analysis": {
-        "sense": "Food that tastes or smells slightly wrong — not completely rotten, but clearly not fresh anymore, as in 'the milk tastes off.'",
-        "definition": "Slightly spoiled or not quite right in taste or smell; Americans most often use it in 'tastes off' or 'smells off' for food that is turning.",
-        "examples": [
-          "This chicken tastes a little off — I won't eat it.",
-          "The cream smells off, so I poured it out."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "off-flavor",
-            "pos": "noun",
-            "chinese": "异味；不新鲜的味道"
-          }
-        ],
-        "synonyms": [
-          "spoiled",
-          "bad"
-        ],
-        "antonyms": [
-          "fresh",
-          "fine",
-          "normal"
-        ],
-        "confusables": [
-          "of"
-        ],
-        "history": "off 源自古英语 of（离开、脱离），本是『偏离正常位置』；食物 tastes off 就是『偏离了正常味道』——味道离了轨，就是变质的开始。",
-        "mnemonic": "off 是『偏离』：味道偏离了正常轨道一点点，就是 tastes off 不对味了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Off' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "非常口语化；美国人最自然的说法是 tastes off / smells off，单说 off 需要食物语境托住。"
-        },
+        "translation": "不太对劲的；有点变质的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "tastes off / smells off 美英口语都常用；注意整句短语 gone off 是英式说法，美国人表达同一意思用 gone bad。",
+          "explanation": "Yes — Americans say food 'tastes off' or 'smells off' when it seems slightly wrong or starting to spoil; but 'The milk has gone off' is British, and Americans say 'The milk went bad.'",
           "evidence": [
-            "美国人尝到异味常说 It tastes off",
-            "超市试吃评价里 off-flavor 是常用词"
+            "The American pattern is a sense verb plus 'off': 'This chicken smells a little off,' 'The wine tastes off.'",
+            "'Go off' for spoiling sounds British to Americans, who use 'go bad' or 'spoil' instead.",
+            "It signals suspicion rather than certainty, so it is often softened: 'a little off,' 'kind of off.'",
+            "Also used for people and situations that seem wrong: 'Something about him seemed off.'"
           ]
         },
+        "terms": [
+          {
+            "term": "off",
+            "chinese": "味道不对的；有点变质的",
+            "ipa": "/ɔf/",
+            "originalMeaning": "Of food or drink, tasting or smelling slightly wrong, as if it is starting to spoil; not clearly rotten, just not as it should be. Informal and almost always predicative.",
+            "synonyms": [
+              "funny",
+              "not right",
+              "bad",
+              "spoiled"
+            ],
+            "antonyms": [
+              "fine",
+              "fresh",
+              "good"
+            ],
+            "examples": [
+              "The shrimp smelled a little off, so we didn't risk it.",
+              "Does this orange juice taste off to you, or is it just me?"
+            ],
+            "historicalEvolution": "A sense of the very old adverb 'off' (away, not in its usual place), which developed the idea of 'not normal' or 'not right.' Its use for food that has started to spoil is recorded from the 19th century; the British phrase 'go off' came from the same idea."
+          },
+          {
+            "term": "smell off",
+            "chinese": "闻起来不对劲；有怪味",
+            "ipa": "/ˈsmɛl ˈɔf/",
+            "originalMeaning": "To have a slightly wrong or suspicious smell, suggesting food is beginning to spoil; the most common American way to voice this doubt.",
+            "synonyms": [
+              "smell funny",
+              "smell weird",
+              "smell bad"
+            ],
+            "antonyms": [
+              "smell fine",
+              "smell fresh"
+            ],
+            "examples": [
+              "If the ground turkey smells off at all, don't cook it.",
+              "The milk didn't look bad, but it definitely smelled off."
+            ],
+            "historicalEvolution": "Combines the linking verb 'smell' with the adjective 'off'; this pattern became common in 20th-century American speech alongside 'taste off.'"
+          },
+          {
+            "term": "taste off",
+            "chinese": "吃起来不对劲；味道怪",
+            "ipa": "/ˈteɪst ˈɔf/",
+            "originalMeaning": "To have a slightly wrong flavor, often a first hint of spoilage, contamination, or a mistake in cooking.",
+            "synonyms": [
+              "taste funny",
+              "taste weird",
+              "taste strange"
+            ],
+            "antonyms": [
+              "taste fine",
+              "taste right"
+            ],
+            "examples": [
+              "The coffee tasted off this morning, and then I realized I'd used salt instead of sugar.",
+              "If a bottle of wine tastes off, the restaurant should replace it."
+            ],
+            "historicalEvolution": "Formed on the same pattern as 'smell off,' with the linking verb 'taste' plus 'off'; widely used in American English from the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɔf",
-          "fastIpa": "ɔf",
-          "notes": "单音节；o 读 /ɔ/，嘴型放松，别读成介词 of 的弱读 /əv/。"
+          "slowIpa": "/ˈɔf/",
+          "fastIpa": "/ɔf/",
+          "carefulSpeakerGuide": "One syllable: OFF. The vowel is an open, slightly rounded 'aw'; many Americans, especially in the West, say it closer to 'ahf.' End with a clear f, top teeth on the lower lip.",
+          "fastSpeechFeatures": [
+            "In 'smells off' the s links directly into the vowel: /smɛlz ˈɔf/ sounds like 'smell-zoff.'",
+            "In 'tastes off' the cluster -sts often simplifies, sounding like 'tay-soff.'"
+          ],
+          "intonationAndChunking": "Alone: OFF↘. In 'it smells a little OFF' the main stress and fall go on OFF, the new information.",
+          "keyDifference": "Link 'off' to the word before it and stress it; do not say a separate, weak 'of' with a v sound."
         },
-        "usageNotes": "⚠️ 本帖的另一个短语 gone off（变质的）是英式英语说法，美国人表达同一意思用 gone bad，所以本卡只收单用 off 的 tastes off / smells off 美式用法，gone off 未收录。off 的变质义程度较轻：是『不对味』，还没到 rotten 的地步。"
+        "grammar": {
+          "structure": "Adjective (predicative only, informal)",
+          "points": [
+            {
+              "label": "Predicative adjective",
+              "excerpt": "off",
+              "explanation": "In this sense 'off' comes after a linking verb ('It smells off,' 'The milk seems off') and not before a noun; 'an off flavor' exists in technical food writing, but 'off milk' sounds British. It is usually softened with 'a little,' 'a bit,' or 'kind of.' It is not compared with '-er'; say 'more off' only jokingly."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man at a kitchen counter sniffs a bowl of raw shrimp, eyebrows drawn together in doubt, his partner watching beside him; medium close-up, warm evening kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɔf/"
       }
     },
     {
       "id": "15",
       "word": "putrid",
       "chinese": "腐臭的",
-      "ipa": "ˈpjutrɪd",
+      "ipa": "/ˈpjutʃrɪd/",
       "image": "vocab/food-spoilage/15.webp",
       "analysis": {
-        "sense": "Rotting and stinking at the worst level — meat or eggs so decayed they produce a powerful, nauseating smell.",
-        "definition": "Decomposed and giving off a terrible smell; the strongest common word for rotten food, beyond spoiled or even rotten.",
-        "examples": [
-          "A putrid smell came from the forgotten eggs.",
-          "The putrid meat had to be sealed and thrown out."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "putrefy",
-            "pos": "verb",
-            "chinese": "腐烂；化脓"
-          },
-          {
-            "word": "putrefaction",
-            "pos": "noun",
-            "chinese": "腐烂；腐败"
-          }
-        ],
-        "synonyms": [
-          "rotting",
-          "foul",
-          "stinking"
-        ],
-        "antonyms": [
-          "fresh",
-          "fragrant",
-          "clean"
-        ],
-        "confusables": [
-          "put"
-        ],
-        "history": "源自拉丁语 putridus（腐烂的），来自 putere（发臭、腐烂），与 pus（脓）同源；从词源起它就是『烂到发臭』的极端档，强度高于一般的 rotten。",
-        "mnemonic": "putrid 是 rotten 的加强版：烂透了、臭气冲天，才配叫 putrid。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Putrid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都用，语气强烈而略带书面感；日常口语里说臭鸡蛋、臭肉时很自然。"
-        },
+        "translation": "腐臭的；腐烂发臭的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，无差异。",
+          "explanation": "Yes, but in a strong, somewhat literary register: Americans use 'putrid' for the worst rotting smells, mostly in writing or for emphasis, while everyday speech says 'rotten,' 'nasty,' or 'it reeks.'",
           "evidence": [
-            "美国新闻报道食物中毒事件时常用 putrid",
-            "口语里 a putrid smell 是固定搭配"
+            "Common phrases: 'a putrid smell,' 'putrid meat,' 'the putrid stench of rotting garbage.'",
+            "More frequent in news, crime, and horror writing than in kitchen talk.",
+            "Shared with British English with the same register.",
+            "Sometimes used figuratively in casual speech for anything awful: 'That movie was putrid.'"
           ]
         },
+        "terms": [
+          {
+            "term": "putrid",
+            "chinese": "腐臭的；腐烂发臭的",
+            "ipa": "/ˈpjutrɪd/",
+            "originalMeaning": "Decomposing and giving off an extremely strong, nauseating smell, as meat, eggs, or animal bodies do when far gone; stronger than 'rotten' and somewhat formal or literary.",
+            "synonyms": [
+              "rotten",
+              "rank",
+              "fetid",
+              "foul"
+            ],
+            "antonyms": [
+              "fresh",
+              "wholesome"
+            ],
+            "examples": [
+              "When we opened the cooler after the camping trip, the smell of putrid fish hit us immediately.",
+              "Firefighters described a putrid odor coming from the abandoned apartment."
+            ],
+            "historicalEvolution": "From Latin 'putridus' (rotten), from 'putrere' (to rot), related to 'puter' (rotten) and ultimately to the root of 'foul.' It entered English in the late 1300s, largely in medical writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpju trɪd",
-          "fastIpa": "ˈpjutrɪd",
-          "notes": "重音在第一音节；pu 读 /pju/ 带滑音，别读成『帕』；tr 读 /tr/ 收紧。"
+          "slowIpa": "/ˈpju.trɪd/",
+          "fastIpa": "/ˈpjutʃrɪd/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: PYOO-trid. Start with a p followed by a y glide, like 'pew,' then 'trid' with a short 'i' as in 'sit' and a voiced d.",
+          "fastSpeechFeatures": [
+            "The t before r is usually affricated toward 'ch': 'putrid' sounds like 'PYOO-chrid.'",
+            "The p is aspirated, with a puff of air before the y glide."
+          ],
+          "intonationAndChunking": "Alone: PU-trid↘. In 'a PUtrid SMELL' both words carry beats, with the fall on SMELL.",
+          "keyDifference": "Include the y glide after p: 'PYOO-trid,' not 'POO-trid.'"
         },
-        "usageNotes": "强度排序：off（不对味）< spoiled（变质）< rotten（腐烂）< putrid（腐臭）：putrid 是本组里最重的一档，专留给烂透发臭的食物。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "putrid",
+              "explanation": "Compared with 'more' and 'most' ('the most putrid smell'). Used before nouns ('putrid water') and after 'be,' 'smell,' or 'become.' Related words: verb 'putrefy' (to rot), noun 'putrefaction' (the process of rotting, technical). It already means extremely bad, so it is rarely modified by 'very.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two campers lift the lid of a cooler at a lakeside campsite and stagger back, one gagging into his shirt collar, the cooler holding murky water and spoiled fish; medium shot, flat midday light under trees. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpjutʃrɪd/"
       }
     },
     {
       "id": "16",
       "word": "rancid",
       "chinese": "酸败的",
-      "ipa": "ˈrænsɪd",
+      "ipa": "/ˈrænsɪd/",
       "image": "vocab/food-spoilage/16.webp",
       "analysis": {
-        "sense": "Oils, butter, and nuts that have oxidized and developed a sharp, stale, unpleasant smell and taste — the specific spoilage of fats.",
-        "definition": "Describes fatty foods that have gone bad through oxidation: rancid oil, butter, or nuts smell sharp and paint-like and taste bitter and stale.",
-        "examples": [
-          "The olive oil smells rancid — don't cook with it.",
-          "Rancid nuts ruined the whole batch of cookies."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "rancidity",
-            "pos": "noun",
-            "chinese": "酸败；哈喇味"
-          }
-        ],
-        "synonyms": [
-          "oxidized",
-          "stale",
-          "spoiled"
-        ],
-        "antonyms": [
-          "fresh",
-          "clean-tasting"
-        ],
-        "confusables": [
-          "rapid"
-        ],
-        "history": "源自拉丁语 rancidus（发臭的、酸败的），来自 rancere（变臭）；它从一开始就专指油脂变坏的那种刺鼻哈喇味，是食品科学沿用至今的专词。",
-        "mnemonic": "rancid 专攻油脂：油、坚果放久了冒出的『哈喇味』，就是 rancid 的名片味道。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Rancid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语与食品专业都用；日常说食用油、坚果坏了，rancid 是最准确的词。"
-        },
+        "translation": "酸败的；油脂变质发哈的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音第一音节是 /ræ/ 大口 æ 音。",
+          "explanation": "Yes — 'rancid' is the standard American word for oils, butter, nuts, and other fatty foods that have spoiled and smell sharp, stale, or like old paint.",
           "evidence": [
-            "美国食谱常提醒 smell the oil — if it's rancid, toss it",
-            "坚果变质在美国食谱里就说 rancid nuts"
+            "Common phrases: 'rancid oil,' 'rancid butter,' 'the walnuts have gone rancid.'",
+            "Used precisely for fats; Americans do not call bread or milk 'rancid,' though casual speech sometimes stretches it to any very bad smell.",
+            "Food writers often describe the smell as like crayons, old paint, or play dough.",
+            "Shared with British English with the same meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "rancid",
+            "chinese": "酸败的；发哈的",
+            "ipa": "/ˈrænsɪd/",
+            "originalMeaning": "Of oils, butter, nuts, or whole grains, spoiled by the breakdown of fats, giving a sharp, stale, unpleasant smell and a bitter taste.",
+            "synonyms": [
+              "spoiled",
+              "stale",
+              "off"
+            ],
+            "antonyms": [
+              "fresh"
+            ],
+            "examples": [
+              "The olive oil had been sitting next to the stove for a year and smelled rancid.",
+              "Keep whole-wheat flour in the freezer so it doesn't turn rancid."
+            ],
+            "historicalEvolution": "From Latin 'rancidus' (stinking), from 'rancere' (to be rotten). It entered English in the early 1600s and kept its narrow association with spoiled fats."
+          },
+          {
+            "term": "go rancid",
+            "chinese": "变质发哈；酸败",
+            "ipa": "/ɡoʊ ˈrænsɪd/",
+            "originalMeaning": "Of a fatty food, to spoil through oxidation or bacteria over time; Americans also say 'turn rancid.'",
+            "synonyms": [
+              "turn rancid",
+              "spoil",
+              "go bad"
+            ],
+            "antonyms": [
+              "keep",
+              "stay fresh"
+            ],
+            "examples": [
+              "Nuts go rancid quickly in a warm pantry, so I keep them in the fridge.",
+              "Fish oil capsules can go rancid if you leave them in a hot car."
+            ],
+            "historicalEvolution": "Follows the common 'go' plus adjective pattern for a change of state, like 'go bad' and 'go stale'; recorded with 'rancid' from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈræn sɪd",
-          "fastIpa": "ˈrænsɪd",
-          "notes": "重音在第一音节；ran 读 /ræn/，嘴巴张大。海报把这一音节误写成 ree 一类读音，本卡已按美式 ˈrænsɪd 重标。"
+          "slowIpa": "/ˈræn.sɪd/",
+          "fastIpa": "/ˈrænsɪd/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: RAN-sid. Start with an American r (lips rounded, tongue tip not touching), open wide for the 'cat' vowel, then 'sid' with a short 'i' and a voiced d.",
+          "fastSpeechFeatures": [
+            "The vowel before n is nasalized and slightly raised in many American accents, close to 'rehn.'",
+            "Some speakers insert a small t between n and s: /ˈræntsɪd/."
+          ],
+          "intonationAndChunking": "Alone: RAN-cid↘. In 'RANcid OIL' both words carry beats with the fall on OIL; in 'go RANcid' the adjective takes the stress.",
+          "keyDifference": "Start with an American r, not l: 'RAN-sid,' never 'LAN-sid.'"
         },
-        "usageNotes": "rancid 只用于含油脂的食物（油、黄油、坚果、薯片）：判断窍门是闻到油漆样、蜡笔样的刺鼻味。它不是发霉，也不是发酸，别和 sour / moldy 混用。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "rancid",
+              "explanation": "Compared with 'more' and 'most,' though usually it is either rancid or not. Used before nouns ('rancid butter') and after 'be,' 'go,' 'turn,' 'smell,' or 'taste.' Noun: 'rancidity' (technical). It names a specific kind of spoilage of fats, so 'rancid milk' is a mistake; say 'spoiled' or 'sour milk.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home cook unscrews a dusty bottle of cooking oil taken from beside a stove, sniffs it, and pulls back with a sour expression; close-up on his face and the bottle, warm natural kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrænsɪd/"
       }
     },
     {
       "id": "17",
       "word": "rotten",
       "chinese": "腐烂的",
-      "ipa": "ˈrɑtən",
+      "ipa": "/ˈrɑʔn̩/",
       "image": "vocab/food-spoilage/17.webp",
       "analysis": {
-        "sense": "Decayed to the point of being soft, smelly, and inedible — fruit gone mushy and meat that bacteria have broken down.",
-        "definition": "Badly decayed and no longer eatable; also used figuratively for anything thoroughly bad, like a rotten day or a rotten deal.",
-        "examples": [
-          "The apples at the bottom of the bag were rotten.",
-          "A rotten egg smell filled the kitchen."
-        ],
-        "forms": [
-          "rottener",
-          "rottenest"
-        ],
-        "wordFamily": [
-          {
-            "word": "rot",
-            "pos": "verb",
-            "chinese": "腐烂"
-          },
-          {
-            "word": "rot",
-            "pos": "noun",
-            "chinese": "腐烂；腐败"
-          }
-        ],
-        "synonyms": [
-          "decayed",
-          "spoiled",
-          "putrid"
-        ],
-        "antonyms": [
-          "fresh",
-          "ripe",
-          "sound"
-        ],
-        "confusables": [
-          "written"
-        ],
-        "history": "源自古诺斯语 rotinn（腐烂的），与 rot 同根，经中古英语进入日常语汇；它是最古老、最直白的『烂』，后来引申到运气、天气、人的品行——烂到底的通用骂法。",
-        "mnemonic": "rot 是『烂』的动作，rotten 是烂完的状态：果子 rot 透了，就是 rotten。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Rotten' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，语气比 decayed 直白；rotten egg（臭鸡蛋）是标志性搭配。"
-        },
+        "translation": "腐烂的；烂掉的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音词尾是弱化的 /tən/，t 常读成闪音。",
+          "explanation": "Yes — 'rotten' is the everyday American word for food that has badly decayed, and it is also very common figuratively: 'a rotten day,' 'I feel rotten.'",
           "evidence": [
-            "美国人骂运气差说 rotten luck",
-            "儿童口语里 rotten egg 指最后一个跳进水里的人（游戏说法）"
+            "Standard phrases: 'rotten eggs,' 'rotten bananas,' 'the smell of rotten eggs' (used for sulfur and gas leaks).",
+            "Stronger than 'bad' or 'spoiled': rotten food is visibly soft, smelly, or falling apart.",
+            "Common figuratively in American speech: 'rotten luck,' 'a rotten thing to do,' 'spoiled rotten.'",
+            "Shared with British English with the same meanings."
           ]
         },
+        "terms": [
+          {
+            "term": "rotten",
+            "chinese": "腐烂的；烂了的",
+            "ipa": "/ˈrɑtn̩/",
+            "originalMeaning": "Decayed by bacteria or fungi to the point of being soft, smelly, and inedible; also, informally, very bad or unpleasant in any way.",
+            "synonyms": [
+              "decayed",
+              "spoiled",
+              "putrid",
+              "moldy"
+            ],
+            "antonyms": [
+              "fresh",
+              "sound"
+            ],
+            "examples": [
+              "There was one rotten potato at the bottom of the bag, and it stank up the whole pantry.",
+              "We've had rotten luck with the weather on every vacation this year."
+            ],
+            "historicalEvolution": "From Old Norse 'rotinn' (decayed), the past participle of a verb related to English 'rot.' It entered English in the 1200s; the figurative sense of 'morally corrupt' or 'very bad' developed by the 1500s."
+          },
+          {
+            "term": "rotten to the core",
+            "chinese": "坏透了；从根子上烂掉",
+            "ipa": "/ˈrɑtn̩ tə ðə ˈkɔr/",
+            "originalMeaning": "Completely corrupt or bad, with no good part left; literally, an apple that is rotten all the way to its center.",
+            "synonyms": [
+              "thoroughly corrupt",
+              "bad to the bone",
+              "crooked"
+            ],
+            "antonyms": [
+              "good at heart",
+              "honest"
+            ],
+            "examples": [
+              "The investigation showed the whole department was rotten to the core.",
+              "In the movie, the charming mayor turns out to be rotten to the core."
+            ],
+            "historicalEvolution": "Based on the image of fruit that looks fine outside but is decayed inside; the phrase has been used figuratively since at least the 1700s, and echoes the older proverb 'one rotten apple spoils the barrel.'"
+          },
+          {
+            "term": "feel rotten",
+            "chinese": "感觉很难受；心里很不好受",
+            "ipa": "/ˈfil ˈrɑtn̩/",
+            "originalMeaning": "To feel physically sick or emotionally guilty and miserable; informal and common in American speech.",
+            "synonyms": [
+              "feel awful",
+              "feel terrible",
+              "feel lousy"
+            ],
+            "antonyms": [
+              "feel great",
+              "feel fine"
+            ],
+            "examples": [
+              "I felt rotten all weekend with this cold.",
+              "She felt rotten about forgetting her best friend's birthday."
+            ],
+            "historicalEvolution": "Uses the informal sense of 'rotten' as 'very bad' with the linking verb 'feel'; recorded from the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɑ tən",
-          "fastIpa": "ˈrɑtən",
-          "notes": "重音在第一音节；ro 读 /rɑ/ 大口音，词尾 -ten 弱读 /tən/，别把每个音节都读满。海报用音节型鼻音标法，本卡按 /tən/ 展开标出。"
+          "slowIpa": "/ˈrɑ.tən/",
+          "fastIpa": "/ˈrɑʔn̩/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: ROT-n. The vowel is the open 'ah' of 'father.' The second syllable has no real vowel; the tongue stays up after t and the sound comes out through the nose as n.",
+          "fastSpeechFeatures": [
+            "The t before syllabic n becomes a glottal stop: 'rotten' sounds like 'RAH-n' with a catch in the throat.",
+            "The n is syllabic /n̩/, so there is no 'uh' vowel between t and n."
+          ],
+          "intonationAndChunking": "Alone: ROT-ten↘. In 'ROTten EGGS' the noun takes the fall; in 'ROTten to the CORE' the beats fall on ROT and CORE.",
+          "keyDifference": "Do not say 'raw-ten' with a full second vowel; use a glottal stop and a syllabic n, like American 'button' and 'kitten.'"
         },
-        "usageNotes": "rotten 是日常说『烂了』的主力词，水果、鸡蛋、肉都适用；它还可骂人品行差（a rotten person）和运气差（rotten luck）。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "rotten",
+              "explanation": "Comparative 'more rotten' is usual. Used before nouns ('a rotten apple') and after 'be,' 'go,' 'smell,' or 'feel.' It is the old past participle of 'rot,' but the modern verb is regular: rot, rotted, rotted ('The fruit rotted'). In informal American speech it also works as an intensifying adverb: 'spoiled rotten.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a fruit bowl on a kitchen table where one banana has turned black and leaking, a collapsed brown peach beside it attracting a few fruit flies, a hand reaching in to pull them out; natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɑʔn̩/"
       }
     },
     {
       "id": "18",
       "word": "shriveled",
       "chinese": "干瘪的",
-      "ipa": "ˈʃrɪvəld",
+      "ipa": "/ˈʃrɪvl̩d/",
       "image": "vocab/food-spoilage/18.webp",
       "analysis": {
-        "sense": "Dried out and shrunken into wrinkles — grapes, peppers, and fruit that have lost their water and plumpness with age.",
-        "definition": "Shrunk and wrinkled from losing moisture; shriveled produce is old and dried out, though not necessarily moldy or unsafe.",
-        "examples": [
-          "The shriveled grapes were still fine for baking.",
-          "Shriveled peppers mean the fridge is too dry."
-        ],
-        "forms": [
-          "shrivels",
-          "shriveling"
-        ],
-        "wordFamily": [
-          {
-            "word": "shrivel",
-            "pos": "verb",
-            "chinese": "干瘪；枯萎"
-          }
-        ],
-        "synonyms": [
-          "wrinkled",
-          "dried-out",
-          "withered"
-        ],
-        "antonyms": [
-          "plump",
-          "juicy",
-          "fresh"
-        ],
-        "confusables": [
-          "shivered"
-        ],
-        "history": "shrivel 源自斯堪的纳维亚语一带，可能与『皱缩』的拟态词有关，16 世纪进入英语；它的画面感很强：水分被抽走，表皮一层层皱起来、缩成一团。",
-        "mnemonic": "把葡萄放成葡萄干的过程就是 shrivel：水跑掉、皮皱起来、人就干瘪了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Shrivelled' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，形容蔬果干瘪是标准说法；语气中性偏描述。"
-        },
+        "translation": "干瘪的；皱缩的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "本卡用美式拼写 shriveled（单个 l）；海报上印的是英式拼写 Shrivelled（双 l），美国写作一律用单 l 的 shriveled / shriveling。",
+          "explanation": "Yes — 'shriveled,' spelled with one l, is the American form, used for fruit, vegetables, and other things that have dried out and wrinkled.",
           "evidence": [
-            "美国食谱和超市语境都写 shriveled",
-            "英式双 l 拼法 shrivelled 在美国不用"
+            "American spelling doubles no l: 'shriveled,' 'shriveling'; British writes 'shrivelled.'",
+            "Common pairings: 'shriveled grapes,' 'a shriveled pepper,' 'shriveled leaves.'",
+            "Shriveled produce is old and dried out but not necessarily moldy or unsafe.",
+            "Very common with the particle 'up': 'The apples shriveled up in the sun.'"
           ]
         },
+        "terms": [
+          {
+            "term": "shriveled",
+            "chinese": "干瘪的；皱缩的",
+            "ipa": "/ˈʃrɪvəld/",
+            "originalMeaning": "Shrunk and wrinkled because it has lost moisture, usually from age, heat, or dry air; describes produce, leaves, and skin.",
+            "synonyms": [
+              "wrinkled",
+              "withered",
+              "dried-up",
+              "shrunken"
+            ],
+            "antonyms": [
+              "plump",
+              "juicy",
+              "firm"
+            ],
+            "examples": [
+              "The grapes left in the fridge for a month were shriveled like raisins.",
+              "After the heat wave, the tomato plants had shriveled leaves and tiny fruit."
+            ],
+            "historicalEvolution": "Recorded from the mid-1500s, of uncertain origin; it may come from a Scandinavian word related to Swedish dialect 'skryvla' (to wrinkle). The American single-l spelling follows Noah Webster's rule of not doubling l in unstressed syllables."
+          },
+          {
+            "term": "shrivel up",
+            "chinese": "干缩；萎缩",
+            "ipa": "/ˌʃrɪvəl ˈʌp/",
+            "originalMeaning": "To become dry, small, and wrinkled; also figuratively, to shrink away in embarrassment ('I wanted to shrivel up and disappear').",
+            "synonyms": [
+              "wither",
+              "dry up",
+              "shrink"
+            ],
+            "antonyms": [
+              "swell",
+              "plump up"
+            ],
+            "examples": [
+              "If you leave peppers on the counter too long, they shrivel up.",
+              "When the teacher read my note out loud, I wanted to shrivel up and die."
+            ],
+            "historicalEvolution": "'Up' adds the idea of completion, as in 'dry up' and 'dry out.' The phrasal form has been common since the 1700s and is now more frequent in speech than plain 'shrivel.'"
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃrɪ vəld",
-          "fastIpa": "ˈʃrɪvəld",
-          "notes": "重音在第一音节；shr 读 /ʃr/ 一气呵成，词尾 -veled 读 /vəld/，中间有个弱读的 ə，别吞掉。海报标音把 /ʃ/ 写成了 j 一类符号且漏了元音，本卡已按美式 ˈʃrɪvəld 重标。"
+          "slowIpa": "/ˈʃrɪ.vəld/",
+          "fastIpa": "/ˈʃrɪvl̩d/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SHRIV-ld. Start with 'sh' and go straight into an American r with no vowel between them, use the short 'i' of 'sit,' then a voiced v (teeth on the lower lip), a syllabic l, and d.",
+          "fastSpeechFeatures": [
+            "The second syllable is a syllabic dark l: /ˈʃrɪvl̩d/.",
+            "In 'shriveled up' the d links into the vowel: /ˈʃrɪvl̩ˈdʌp/."
+          ],
+          "intonationAndChunking": "Alone: SHRIV-eled↘. In 'SHRIVeled GRAPES' the noun takes the fall; in 'it shriveled UP' the particle carries the main stress.",
+          "keyDifference": "Make the v with teeth on the lower lip; a w sound ('shri-wled') is the most common error, and keep 'shr' as one tight cluster."
         },
-        "usageNotes": "⚠️ 拼写注意：本卡词头用美式 shriveled（单 l），海报图面印的是英式双 l 的 Shrivelled，指的是同一个词。干瘪多半只是老了、脱水了，不等于有毒；但伴随霉斑或异味就要丢弃。"
+        "grammar": {
+          "structure": "Participial adjective (past participle of 'shrivel')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "shriveled",
+              "explanation": "Used before a noun ('a shriveled apple') or after 'be,' 'look,' or 'get.' The verb is regular: shrivel, shriveled, shriveling in American spelling (British doubles the l). It is usually intransitive ('The grapes shriveled'), but can be transitive ('The sun shriveled the leaves'). Often used with 'up.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a forgotten bunch of grapes on a white kitchen plate, the grapes wrinkled and shrunken, beside one plump fresh grape for contrast, a hand picking up the old bunch; soft natural daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃrɪvl̩d/"
       }
     },
     {
       "id": "19",
       "word": "slimy",
       "chinese": "黏滑的",
-      "ipa": "ˈslaɪmi",
+      "ipa": "/ˈslaɪmi/",
       "image": "vocab/food-spoilage/19.webp",
       "analysis": {
-        "sense": "Food, especially fish, meat, and leftovers, whose surface has turned wet, slippery, and coated — a classic bacterial spoilage sign.",
-        "definition": "Covered with a slippery, wet film; on food, a slimy surface means bacteria are growing and the food should be thrown away.",
-        "examples": [
-          "The chicken felt slimy, so I threw it out.",
-          "Slimy deli meat is a clear sign it's past its prime."
-        ],
-        "forms": [
-          "slimier",
-          "slimiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "slime",
-            "pos": "noun",
-            "chinese": "黏液"
-          }
-        ],
-        "synonyms": [
-          "slippery",
-          "gooey",
-          "slick"
-        ],
-        "antonyms": [
-          "dry",
-          "firm",
-          "fresh"
-        ],
-        "confusables": [
-          "slim"
-        ],
-        "history": "由 slime（黏液，源自古英语 slīm）加 -y 构成；食物表面那层滑腻的菌膜触感，就是 slime 这个词的本义画面，后来才引申去形容油滑的人。",
-        "mnemonic": "slime 是黏液：剩菜表面摸上去像覆了层黏液，就是 slimy 黏滑了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Slimy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；在本主题里是纯粹的食物触感词，指表面黏滑的变质信号。"
-        },
+        "translation": "黏滑的；发黏的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音 /aɪ/ 双元音饱满。",
+          "explanation": "Yes — Americans call spoiled meat, fish, deli meat, or bagged salad 'slimy' when its surface gets a slippery film, and food-safety advice uses the same word.",
           "evidence": [
-            "美国食品安全指南把 slimy texture 列为肉类变质信号",
-            "剩菜黏滑在美国口语里就说 feels slimy"
+            "Common phrasing: 'The chicken feels slimy,' 'slimy lettuce,' 'the lunch meat got slimy.'",
+            "USDA guidance names a slimy texture as a sign to throw out meat and poultry.",
+            "Not always spoilage: okra and some mushrooms are naturally slimy, and Americans use the word for those too.",
+            "Common figuratively for a dishonest, oily person: 'a slimy salesman.'"
           ]
         },
+        "terms": [
+          {
+            "term": "slimy",
+            "chinese": "黏滑的；发黏的",
+            "ipa": "/ˈslaɪmi/",
+            "originalMeaning": "Covered with a slippery, wet film; on meat, fish, or greens, a sign that bacteria are growing. Figuratively, of a person, unpleasantly dishonest or flattering.",
+            "synonyms": [
+              "slippery",
+              "slick",
+              "gooey",
+              "sticky"
+            ],
+            "antonyms": [
+              "dry",
+              "firm",
+              "crisp"
+            ],
+            "examples": [
+              "If the turkey slices feel slimy, toss them; don't just rinse them off.",
+              "The bottom of the bag of spinach had turned dark and slimy."
+            ],
+            "historicalEvolution": "From 'slime,' Old English 'slim' (soft mud, sticky substance), from a Germanic root shared with words for mud and slippery things. 'Slimy' is recorded from the 1300s; the sense of a dishonest person dates from the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslaɪ mi",
-          "fastIpa": "ˈslaɪmi",
-          "notes": "重音在第一音节；i 读双元音 /aɪ/。海报把 /aɪ/ 误写成 a，本卡按标准美式 ˈslaɪmi 重标。"
+          "slowIpa": "/ˈslaɪ.mi/",
+          "fastIpa": "/ˈslaɪmi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SLY-mee. Begin with a tight 'sl' cluster and no vowel between s and l, use the 'eye' diphthong, then a light 'mee.'",
+          "fastSpeechFeatures": [
+            "The l in 'sl' is light and quick, right after the s.",
+            "The 'eye' diphthong is long and clear because it is stressed."
+          ],
+          "intonationAndChunking": "Alone: SLI-my↘. In 'SLImy LETtuce' both words carry beats with the fall on LETtuce; in 'it feels SLImy' the adjective takes the stress.",
+          "keyDifference": "Do not insert a vowel into the 'sl' cluster ('suh-ly-mee'); start the word with s and l together."
         },
-        "usageNotes": "⚠️ 与《形容猥琐》主题的 slimy 不同义：那条取比喻义『油滑谄媚（的人）』；本条取本义，指食物表面黏滑的触感，是细菌滋生的变质信号，两条不要互相替换。鸡肉、午餐肉摸上去黏滑就直接丢，别洗洗再吃。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "slimy",
+              "explanation": "Comparative 'slimier,' superlative 'slimiest.' Used before nouns ('slimy fish') and after 'be,' 'feel,' 'get,' or 'turn.' Related noun 'slime' (uncountable). Spelling: the e of 'slime' drops before -y. Noun 'sliminess.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a gloved hand lifting a slice of deli turkey from an open plastic package, a glossy wet sheen and thin strands stretching from the slice, kitchen counter in the background; soft natural light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈslaɪmi/"
       }
     },
     {
       "id": "20",
       "word": "soggy",
       "chinese": "受潮的",
-      "ipa": "ˈsɑɡi",
+      "ipa": "/ˈsɑɡi/",
       "image": "vocab/food-spoilage/20.webp",
       "analysis": {
-        "sense": "Food that has soaked up too much water and gone soft and limp — fries that lost their crunch, cereal drowned in milk, bread gone wet.",
-        "definition": "Wet and soft in an unpleasant way because of absorbed liquid; soggy food has lost the crisp or firm texture it should have.",
-        "examples": [
-          "The fries got soggy on the way home.",
-          "Nobody likes soggy cereal."
-        ],
-        "forms": [
-          "soggier",
-          "soggiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sog",
-            "pos": "verb",
-            "chinese": "浸透"
-          }
-        ],
-        "synonyms": [
-          "mushy",
-          "waterlogged",
-          "limp"
-        ],
-        "antonyms": [
-          "crisp",
-          "crunchy",
-          "dry"
-        ],
-        "confusables": [
-          "doggy"
-        ],
-        "history": "soggy 来自 sog（浸透、湿透），可能源自斯堪的纳维亚语表示『下沉、浸水』的词；食物吸饱了水往下沉、变软塌，就是 soggy 的画面。",
-        "mnemonic": "sog 是『泡透』：薯条在汤汁里泡透、塌下来，就是 soggy 受潮了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Soggy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，形容食物受潮变软是美国人最自然的说法。"
-        },
+        "translation": "湿软的；泡软了的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，无差异。",
+          "explanation": "Yes — 'soggy' is the everyday American word for food that has soaked up liquid and lost its crispness, like fries, cereal, sandwiches, and pie crust.",
           "evidence": [
-            "美国人吐槽外卖薯条必说 soggy fries",
-            "soggy bottom 是烘焙节目里形容派底受潮的常用语"
+            "Very common pairings: 'soggy fries,' 'soggy cereal,' 'a soggy sandwich,' 'soggy pizza.'",
+            "Americans usually say 'get soggy': 'The fries got soggy in the bag.'",
+            "Shared with British English; 'soggy bottom,' a pie crust left wet underneath, became widely known in the US through 'The Great British Baking Show.'",
+            "Also used for wet ground and clothes: 'a soggy field,' 'soggy shoes.'"
           ]
         },
+        "terms": [
+          {
+            "term": "soggy",
+            "chinese": "湿软的；泡软了的",
+            "ipa": "/ˈsɑɡi/",
+            "originalMeaning": "Wet and soft in an unpleasant way because it has absorbed too much liquid; describes food that should be crisp or firm.",
+            "synonyms": [
+              "mushy",
+              "waterlogged",
+              "limp",
+              "squishy"
+            ],
+            "antonyms": [
+              "crisp",
+              "crispy",
+              "crunchy"
+            ],
+            "examples": [
+              "Pack the dressing separately or the salad will be soggy by lunchtime.",
+              "My kid won't eat cereal once it gets even a little soggy."
+            ],
+            "historicalEvolution": "From 'sog,' a dialect word for a swamp or for soaking, of uncertain origin. 'Soggy' appeared in American English in the 1700s, first for wet ground, and later for food."
+          },
+          {
+            "term": "get soggy",
+            "chinese": "变湿软；泡软",
+            "ipa": "/ˌɡɛt ˈsɑɡi/",
+            "originalMeaning": "To become wet and soft from absorbing liquid or steam; the usual spoken American way to describe this change.",
+            "synonyms": [
+              "go soggy",
+              "get mushy"
+            ],
+            "antonyms": [
+              "stay crisp",
+              "stay crunchy"
+            ],
+            "examples": [
+              "Fries get soggy if you seal them in a container while they're hot.",
+              "Toast the bread first so the sandwich doesn't get soggy."
+            ],
+            "historicalEvolution": "Uses 'get' as a change-of-state verb, which American speech prefers in many such phrases ('get sick,' 'get cold'); 'go soggy' is more common in British English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɑ ɡi",
-          "fastIpa": "ˈsɑɡi",
-          "notes": "重音在第一音节；so 读 /sɑ/ 大口音，别读成 /soʊ/；gg 发单个 /ɡ/ 音。"
+          "slowIpa": "/ˈsɑ.ɡi/",
+          "fastIpa": "/ˈsɑɡi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SAH-gee with a hard g. The vowel is the open 'ah' of 'father' in most American accents, and the g is voiced, as in 'go.'",
+          "fastSpeechFeatures": [
+            "Some Americans round the vowel toward 'saw-gee' /ˈsɔɡi/; both are standard.",
+            "The g between vowels is fully voiced, never 'k.'"
+          ],
+          "intonationAndChunking": "Alone: SOG-gy↘. In 'SOGgy FRIES' the noun takes the fall; in 'they got SOGgy' the adjective carries the stress.",
+          "keyDifference": "Use a hard, voiced g: 'SAH-gee,' not 'SAH-jee' and not 'SAH-kee.'"
         },
-        "usageNotes": "soggy 在本帖 gloss 是『受潮的』：重点是吸水变软、失去脆感，本身不一定是腐败变质；但受潮的干货（薯片、饼干）更容易接着发霉。海报标音用 o / i 的简化符号，本卡按美式 ˈsɑɡi 重标。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "soggy",
+              "explanation": "Comparative 'soggier,' superlative 'soggiest.' Used before nouns ('soggy crust') and after 'be,' 'get,' 'go,' or 'turn.' Noun: 'sogginess.' It implies the food should be crisp or firm, so 'soggy soup' makes no sense; use 'watery' for thin liquids."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a parked car, a man lifts a limp, droopy French fry from a takeout bag, the fry bending in half, the paper bag spotted with grease and steam; close-up, soft daylight through the windshield. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑɡi/"
       }
     },
     {
       "id": "21",
       "word": "sour",
       "chinese": "酸的",
-      "ipa": "ˈsaʊɚ",
+      "ipa": "/saʊɚ/",
       "image": "vocab/food-spoilage/21.webp",
       "analysis": {
-        "sense": "A sharp, acidic taste like lemon or vinegar; also, of food or milk, gone bad through fermentation.",
-        "definition": "Having a sharp, acidic taste like lemon juice or vinegar; also, of food or milk, having gone bad through fermentation.",
-        "examples": [
-          "These grapes are still sour — they are not ripe yet.",
-          "The milk smells sour, so I poured it down the sink."
-        ],
-        "forms": [
-          "sourer",
-          "sourest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sourness",
-            "pos": "noun",
-            "chinese": "酸味"
-          },
-          {
-            "word": "sour cream",
-            "pos": "noun",
-            "chinese": "酸奶油"
-          }
-        ],
-        "synonyms": [
-          "tart",
-          "acidic"
-        ],
-        "antonyms": [
-          "sweet"
-        ],
-        "confusables": [
-          "tart"
-        ],
-        "history": "sour 来自古英语 sur『尖酸的、发酵的』，源自原始日耳曼语 *sura-，印欧语根 *suro- 本义就兼含『酸的、咸的、苦的』；同根词还有立陶宛语 suras『咸的』和酸菜 sauerkraut 里的 sauer。后来它又引申出『脾气坏、脸色难看』，如 sour face。",
-        "mnemonic": "咬一口柠檬，嘴型先张大 aʊ 再收圆——sour 的双元音就是被酸到的表情。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food spoilage showing the English word 'Sour' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "五味基础词，口语里还常说食物『馊了』（gone sour）和态度『酸溜溜』；正式写作里描述味道多用 acidic 或 tart 细分。"
-        },
+        "translation": "发酸的；酸臭的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用，无拼写差异；美式发音带卷舌 r，词尾是儿化弱读 /ɚ/。",
+          "explanation": "Yes — Americans say milk, cream, or other food has 'gone sour' or 'turned sour' when fermentation has made it smell and taste sharp and spoiled; for milk, 'spoiled' is even more common.",
           "evidence": [
-            "美式读 ˈsaʊɚ，词尾 r 要卷舌",
-            "sour cream、sweet and sour 都是英美共用搭配"
+            "Common phrasing: 'The milk smells sour,' 'The cream turned sour,' 'sour-smelling.'",
+            "'Spoiled milk' is the more usual everyday American phrase; 'sour milk' can also mean milk soured on purpose for baking.",
+            "Shared with British English, where 'sour milk' is the more common phrase for spoiled milk.",
+            "Very common figuratively: 'The deal went sour,' 'Their relationship turned sour.'"
           ]
         },
+        "terms": [
+          {
+            "term": "sour",
+            "chinese": "发酸的；酸臭的",
+            "ipa": "/ˈsaʊɚ/",
+            "originalMeaning": "Of milk or other food, having a sharp, acidic, unpleasant smell or taste because bacteria have fermented it; a sign that it has spoiled.",
+            "synonyms": [
+              "spoiled",
+              "turned",
+              "off",
+              "bad"
+            ],
+            "antonyms": [
+              "fresh",
+              "sweet"
+            ],
+            "examples": [
+              "The leftover rice smelled sour, so I didn't even taste it.",
+              "Pour a little milk into a glass first and check that it isn't sour."
+            ],
+            "historicalEvolution": "Old English 'sur' (sour, acidic), from a Germanic root found in German 'sauer.' It has described both a sharp taste and milk that has fermented since Old English times; figurative senses of bad temper followed in the Middle Ages."
+          },
+          {
+            "term": "turn sour",
+            "chinese": "变酸；变质；变糟",
+            "ipa": "/ˌtɝn ˈsaʊɚ/",
+            "originalMeaning": "Of milk or food, to become sour and spoiled; figuratively, of a relationship, deal, or mood, to go wrong after a good start. Also 'go sour.'",
+            "synonyms": [
+              "go sour",
+              "go bad",
+              "sour",
+              "go wrong"
+            ],
+            "antonyms": [
+              "stay fresh",
+              "improve"
+            ],
+            "examples": [
+              "The milk turned sour after one hot afternoon in the car.",
+              "Their business partnership turned sour after an argument over money."
+            ],
+            "historicalEvolution": "'Turn' has meant to change into a different state since Middle English; 'milk turns' alone is an old way of saying it spoils. 'Turn sour' and 'go sour' are both widely used for food and for situations."
+          },
+          {
+            "term": "leave a sour taste in someone's mouth",
+            "chinese": "让人心里不舒服；留下不好的印象",
+            "ipa": "/ˈliv ə ˈsaʊɚ ˈteɪst ɪn ˈsʌmwənz ˈmaʊθ/",
+            "originalMeaning": "To leave someone with a lingering feeling of disappointment, resentment, or distaste after an experience.",
+            "synonyms": [
+              "leave a bad taste in someone's mouth",
+              "sour someone on something"
+            ],
+            "antonyms": [
+              "leave a good impression"
+            ],
+            "examples": [
+              "The way they handled my refund left a sour taste in my mouth.",
+              "Losing on a bad call left a sour taste in the team's mouth for weeks."
+            ],
+            "historicalEvolution": "Built on the literal experience of an unpleasant aftertaste; 'leave a bad taste in one's mouth' is the more frequent American form, and the 'sour' variant is a common alternative."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsaʊ ɚ",
-          "fastIpa": "ˈsaʊɚ",
-          "notes": "aʊ 是双元音，从 a 滑到 ʊ；词尾是儿化弱读 /ɚ/，美式发音不要吞掉 r。海报把双元音写成 au、词尾写成 ər，本卡按标准美式重标为 aʊ 和 ɚ。"
+          "slowIpa": "/ˈsaʊ.ɚ/",
+          "fastIpa": "/saʊɚ/",
+          "carefulSpeakerGuide": "One or two syllables, stress on the first: SOW-er, rhyming with 'power' and 'flower.' Glide from 'ah' to 'oo,' then end with a strong American r-colored vowel.",
+          "fastSpeechFeatures": [
+            "In fast speech it often becomes one syllable: /saʊr/.",
+            "In 'turned sour' the d of 'turned' links straight into s: /tɝnd ˈsaʊɚ/."
+          ],
+          "intonationAndChunking": "Alone: SOUR↘. In 'it turned SOUR' the adjective carries the main fall; in 'left a SOUR TASTE in my MOUTH' the fall lands on MOUTH.",
+          "keyDifference": "Pronounce the r at the end: 'SOW-er,' not 'sow-ah,' and keep the 'ow' as in 'cow,' not 'oh.'"
         },
-        "usageNotes": "sour 有两副面孔：天然的酸（柠檬、酸奶）是中性偏褒义，牛奶 gone sour 则是变质发馊——本主题取后一种场景。义项与《味道与质地》主题的 sour 相同，那条的例句同样包含牛奶发酸的用法。与 tart 的区别：tart 是清爽明快的酸（多为褒义，常形容水果），sour 是酸的泛称，也可指食物变质发酸。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sour",
+              "explanation": "Comparative 'sourer,' superlative 'sourest,' though 'more sour' is common in speech. Used before nouns ('sour milk') and after 'be,' 'smell,' 'taste,' 'go,' and 'turn.' 'Sour' is also a regular verb: 'The milk soured,' and figuratively 'The scandal soured voters on him.' Noun: 'sourness.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at an open refrigerator has just sniffed a half-gallon milk jug and pulls her head back, eyes squinting, holding the jug away from her face; medium close-up, cool refrigerator light mixed with warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/saʊɚ/"
       }
     }
   ]

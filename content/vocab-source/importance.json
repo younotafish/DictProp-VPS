@@ -12,1235 +12,1955 @@
       "id": "01",
       "word": "important",
       "chinese": "重要的",
-      "ipa": "ɪmˈpɔrtənt",
+      "ipa": "/ɪmˈpɔrʔn̩t/",
       "image": "vocab/importance/01.webp",
       "analysis": {
-        "sense": "Having great value, influence, or effect; the basic, all-purpose word for saying something matters.",
-        "definition": "Of great significance or value; used for people, decisions, information, and tasks that deserve attention and can affect results.",
-        "examples": [
-          "It's important to back up your files before the update.",
-          "This is the most important decision we'll make this year."
-        ],
-        "forms": [
-          "importantly"
-        ],
-        "wordFamily": [
-          {
-            "word": "importance",
-            "pos": "noun",
-            "chinese": "重要性"
-          },
-          {
-            "word": "importantly",
-            "pos": "adverb",
-            "chinese": "重要的是"
-          }
-        ],
-        "synonyms": [
-          "significant",
-          "essential",
-          "key"
-        ],
-        "antonyms": [
-          "unimportant",
-          "minor",
-          "trivial"
-        ],
-        "confusables": [
-          "import",
-          "importantly"
-        ],
-        "history": "源自拉丁语 importare（带来、意味着），由 in-（进入）加 portare（搬运）构成；字面是『带进来分量』的东西，进入英语后固定为『有分量的、重要的』，是这一组词里最基础的词。",
-        "mnemonic": "important 里有 port（搬运）：重要的东西，就是值得你亲手『搬进来、放在心上』的东西。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'important' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "最基础、最万能的『重要』：口语、邮件、报告里都能用，不会出错，也不会显得夸张。"
-        },
+        "translation": "重要的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共同的默认词；海报 IPA 把音节写成 porttirt，本卡按美式 ɪmˈpɔrtənt 重标。",
+          "explanation": "Yes — 'important' is the basic, all-purpose word for saying something matters, used constantly in American speech and writing at every register.",
           "evidence": [
-            "美国职场邮件里的高频句式，如 It is important to note that...",
-            "美式发音中 por 带 r 音"
+            "Very high-frequency: 'It's important to…', 'an important meeting', 'the most important thing'.",
+            "Because it is so common, careful writers often swap in a sharper word: 'crucial', 'key', 'significant'.",
+            "Also used of people: 'an important client', and sarcastically, 'Mr. Important'."
           ]
         },
+        "terms": [
+          {
+            "term": "important",
+            "chinese": "重要的",
+            "ipa": "/ɪmˈpɔrtənt/",
+            "originalMeaning": "Having great value, influence, or effect; deserving attention because it can affect results. Of a person: having power or high status.",
+            "synonyms": [
+              "significant",
+              "crucial",
+              "major",
+              "key"
+            ],
+            "antonyms": [
+              "unimportant",
+              "trivial",
+              "minor",
+              "insignificant"
+            ],
+            "examples": [
+              "It's important to drink water when you're hiking in this heat.",
+              "I can't talk right now; I'm in an important meeting."
+            ],
+            "historicalEvolution": "From Medieval Latin 'importantem', present participle of 'importare' (to be significant, to bring in, carry consequences), via French 'important'. It entered English in the 15th-16th centuries."
+          },
+          {
+            "term": "it's important to",
+            "chinese": "……很重要；重要的是要……",
+            "ipa": "/ɪts ɪmˈpɔrtənt tə/",
+            "originalMeaning": "Introductory pattern used to say that an action matters or is advisable.",
+            "synonyms": [
+              "it's essential to",
+              "it's key to",
+              "make sure to"
+            ],
+            "antonyms": [
+              "there's no need to"
+            ],
+            "examples": [
+              "It's important to back up your files before you update the software.",
+              "It's important to remember that everyone learns at a different pace."
+            ],
+            "historicalEvolution": "The 'it is + adjective + to-infinitive' pattern has been standard in English since Early Modern English; with 'important' it is one of the most frequent forms in modern American writing."
+          },
+          {
+            "term": "more importantly",
+            "chinese": "更重要的是",
+            "ipa": "/ˈmɔr ɪmˈpɔrtəntli/",
+            "originalMeaning": "Sentence adverb introducing a point that matters more than the one just made.",
+            "synonyms": [
+              "above all",
+              "what's more",
+              "more to the point"
+            ],
+            "antonyms": [
+              "less importantly"
+            ],
+            "examples": [
+              "The new apartment is cheaper and, more importantly, it's close to my office.",
+              "We won, but more importantly, nobody got hurt."
+            ],
+            "historicalEvolution": "Some 20th-century usage guides insisted on 'more important' instead, but 'more importantly' is now fully standard in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪm ˈpɔr tənt",
-          "fastIpa": "ɪmˈpɔrtənt",
-          "notes": "重音在第二音节；美式读法里 por 带 r 音 /pɔr/，词尾 -tant 弱读成 /tənt/。"
+          "slowIpa": "/ɪm.ˈpɔr.tənt/",
+          "fastIpa": "/ɪmˈpɔrʔn̩t/",
+          "carefulSpeakerGuide": "im-POR-tent: three syllables, stress on the second. Strong American r after 'po'. The last syllable is weak.",
+          "fastSpeechFeatures": [
+            "Many Americans replace the middle t with a glottal stop and a syllabic n: 'im-POR-ʔnt'.",
+            "The final t is often unreleased: 'importan(t) meeting'.",
+            "In 'it's important to', 'to' reduces to 'tuh'."
+          ],
+          "intonationAndChunking": "Alone: imPORtant ↘. In 'it's imPORtant to ASK ↘' the focus usually moves to the following verb; in 'the most imPORtant THING ↘' 'thing' also carries stress.",
+          "keyDifference": "Stress the second syllable with a strong r and swallow the middle t; Chinese speakers often say every syllable fully, 'IM-por-tant', with no r."
         },
-        "usageNotes": "important 是安全牌，但语气最平：真要强调『缺了它不行』时，美国人会升级到 essential 或 crucial。more importantly 是引出重点的常用过渡语。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "important",
+              "explanation": "Comparatives with 'more' and 'most': 'more important', 'the most important'. Used before nouns ('an important decision') and after linking verbs ('This is important'). Common patterns: 'important to someone' ('Family is important to me'), 'important for + noun/to-infinitive' ('important for kids to sleep'), 'It's important that + clause' (often with the base verb in formal American English: 'It's important that he be there'). Noun: importance; adverb: importantly."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a project manager in a conference room pointing to a calendar on a whiteboard while three colleagues lean in attentively, serious focused expressions, bright office daylight. No text, letters, numbers, logos, captions or watermarks on the whiteboard or anywhere; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪmˈpɔrʔn̩t/"
       }
     },
     {
       "id": "02",
       "word": "vital",
       "chinese": "至关重要的",
-      "ipa": "ˈvaɪtəl",
+      "ipa": "/ˈvaɪɾəl/",
       "image": "vocab/importance/02.webp",
       "analysis": {
-        "sense": "Absolutely necessary for life, success, or survival; so important that something fails or dies without it.",
-        "definition": "Necessary for something to live, work, or succeed; stronger than important, because it points to what keeps a person, a system, or a plan alive.",
-        "examples": [
-          "Water is vital for survival in the desert.",
-          "You play a vital role in this project — we can't ship without you."
-        ],
-        "forms": [
-          "vitally"
-        ],
-        "wordFamily": [
-          {
-            "word": "vitality",
-            "pos": "noun",
-            "chinese": "活力；生命力"
-          },
-          {
-            "word": "vital signs",
-            "pos": "noun",
-            "chinese": "生命体征"
-          }
-        ],
-        "synonyms": [
-          "essential",
-          "critical",
-          "crucial"
-        ],
-        "antonyms": [
-          "unnecessary",
-          "dispensable",
-          "minor"
-        ],
-        "confusables": [
-          "vital signs",
-          "viable"
-        ],
-        "history": "源自拉丁语 vitalis（属于生命的），来自 vita（生命）；本义就是『关乎生死存亡的』，所以 vital 的『重要』自带一层生死感，引申到工作里表示『没它就垮』。",
-        "mnemonic": "vital 和 vita（生命）同根：关乎生命的，当然至关重要——先记『生命』，再记『重要』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'vital' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气比 important 强一档，书面和口语都常用；医学语境里 vital signs 是固定说法『生命体征』。"
-        },
+        "translation": "至关重要的；必不可少的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 写成 vartl，既丢了 /aɪ/ 又带英式无 r 思路，本卡按美式 ˈvaɪtəl 重标。",
+          "explanation": "Yes — 'vital' is natural American English for something absolutely necessary for success or survival; it is slightly stronger and more formal than 'important'.",
           "evidence": [
-            "美国医院剧和日常医疗语境的固定词组 vital signs",
-            "职场常用搭配 a vital role / vital information"
+            "Common in news and business: 'vital role', 'vital information', 'vital to our success'.",
+            "Medical American English uses 'vital signs' (pulse, blood pressure), shortened to 'vitals'.",
+            "Also means full of energy ('a vital, active 80-year-old'), a less common sense."
           ]
         },
+        "terms": [
+          {
+            "term": "vital",
+            "chinese": "至关重要的；必不可少的",
+            "ipa": "/ˈvaɪtəl/",
+            "originalMeaning": "Absolutely necessary for something to live, work, or succeed; also relating to life itself, or full of energy.",
+            "synonyms": [
+              "essential",
+              "crucial",
+              "indispensable",
+              "critical"
+            ],
+            "antonyms": [
+              "unimportant",
+              "nonessential",
+              "trivial"
+            ],
+            "examples": [
+              "Clean water is vital to the health of the whole community.",
+              "Volunteers play a vital role in keeping the shelter running."
+            ],
+            "historicalEvolution": "From Latin 'vitalis' (of life), from 'vita' (life), via Old French. It first meant 'relating to life' in Middle English; the sense 'essential, as if for life' developed by the 17th century."
+          },
+          {
+            "term": "vital signs",
+            "chinese": "生命体征",
+            "ipa": "/ˈvaɪtəl ˈsaɪnz/",
+            "originalMeaning": "Basic measurements of body function, such as pulse, breathing rate, temperature, and blood pressure; informally 'vitals'.",
+            "synonyms": [
+              "vitals"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse checked his vital signs every hour after surgery.",
+              "Her vitals are stable, so the doctor says she can go home tomorrow."
+            ],
+            "historicalEvolution": "A medical term from the early 20th century; the clipped 'vitals' is common in American hospital speech and TV medical dramas."
+          },
+          {
+            "term": "of vital importance",
+            "chinese": "极其重要的",
+            "ipa": "/əv ˈvaɪtəl ɪmˈpɔrtəns/",
+            "originalMeaning": "Extremely important; a formal phrase used to stress urgency.",
+            "synonyms": [
+              "of the utmost importance",
+              "absolutely essential"
+            ],
+            "antonyms": [
+              "of little importance"
+            ],
+            "examples": [
+              "It's of vital importance that patients take the full course of antibiotics.",
+              "Accurate data is of vital importance in this kind of research."
+            ],
+            "historicalEvolution": "A formal collocation found since the 19th century, typical of official, medical, and academic prose."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvaɪ təl",
-          "fastIpa": "ˈvaɪtəl",
-          "notes": "重音在第一音节；vi 读 /vaɪ/，不要按海报的 vartl 硬拼；词尾 -tal 弱读 /təl/。"
+          "slowIpa": "/ˈvaɪ.təl/",
+          "fastIpa": "/ˈvaɪɾəl/",
+          "carefulSpeakerGuide": "VYE-tul: two syllables, stress on the first. Begin with a real v (teeth on lower lip). The t between vowels becomes a soft flap in American speech, and the word ends with a dark l.",
+          "fastSpeechFeatures": [
+            "The t is flapped: 'VY-dl'.",
+            "The final l is dark and syllabic (ɫ̩), with the tongue back and no clear vowel before it."
+          ],
+          "intonationAndChunking": "Alone: VItal ↘. In 'a VItal ROLE ↘' and 'VItal signs' the first syllable of 'vital' carries stress.",
+          "keyDifference": "Use v, not w, and flap the t; 'WAI-tal' with a hard t sounds non-native and British."
         },
-        "usageNotes": "⚠️ 海报 IPA『vartl』错误较多，本卡已订正。vital 常接 role、part、information、importance；夸张地用于小事（如 a vital snack）会带幽默感。"
+        "grammar": {
+          "structure": "Adjective (mostly ungradable in this sense)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "vital",
+              "explanation": "Used before nouns ('a vital role') and after linking verbs ('It's vital'). Patterns: 'vital to/for + noun' ('vital to the economy'), 'It's vital to + verb', 'It's vital that + clause'. Because it already means 'extremely important', 'very vital' is avoided; 'absolutely vital' is fine. Word family: vitality, vitally ('vitally important'), vitamin."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a nurse in scrubs checking a patient's pulse and a bedside monitor in a hospital room, the patient resting calmly, soft natural window light, screen display blurred. No legible text, numbers, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈvaɪɾəl/"
       }
     },
     {
       "id": "03",
       "word": "crucial",
       "chinese": "关键性的",
-      "ipa": "ˈkruʃəl",
+      "ipa": "/ˈkruʃɫ̩/",
       "image": "vocab/importance/03.webp",
       "analysis": {
-        "sense": "Decisive and make-or-break; the point, factor, or moment that determines whether something succeeds or fails.",
-        "definition": "Extremely important in a way that decides an outcome; used for moments, factors, decisions, and evidence on which success or failure turns.",
-        "examples": [
-          "The next two weeks are crucial for the launch.",
-          "Cost was a crucial factor in their decision."
-        ],
-        "forms": [
-          "crucially"
-        ],
-        "wordFamily": [
-          {
-            "word": "crux",
-            "pos": "noun",
-            "chinese": "关键；症结"
-          }
-        ],
-        "synonyms": [
-          "critical",
-          "decisive",
-          "pivotal"
-        ],
-        "antonyms": [
-          "minor",
-          "trivial",
-          "peripheral"
-        ],
-        "confusables": [
-          "crux",
-          "crush"
-        ],
-        "history": "源自拉丁语 crux（十字架、关键点），经法语 crucial 进入英语；crux 本义是『十字路口式的抉择点』，所以 crucial 强调的是『成败在此一举』的那种重要。",
-        "mnemonic": "crucial 的词根 crux 是十字路口：走到 crucial 这一步，向左向右就决定成败。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'crucial' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和新闻里都很高频，语气干脆有力；开会说 the crucial question 就是『决定成败的那个问题』。"
-        },
+        "translation": "关键性的；决定性的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国职场与新闻报道里的标准词；海报 IPA 基本可辨，本卡按标准美式 ˈkruʃəl 规范标音。",
+          "explanation": "Yes — 'crucial' is very common in American speech and writing for something make-or-break, where success or failure depends on it.",
           "evidence": [
-            "美国商务会议高频词，如 a crucial decision",
-            "新闻报道中形容关键时刻的常用词"
+            "Frequent collocations: 'crucial role', 'crucial moment', 'crucial point', 'crucial to'.",
+            "Stronger than 'important'; implies a deciding factor.",
+            "Common in sports, business, and news commentary: 'a crucial game', 'crucial evidence'."
           ]
         },
+        "terms": [
+          {
+            "term": "crucial",
+            "chinese": "关键性的；决定性的",
+            "ipa": "/ˈkruʃəl/",
+            "originalMeaning": "Extremely important because it decides whether something succeeds or fails; at a deciding point.",
+            "synonyms": [
+              "critical",
+              "decisive",
+              "pivotal",
+              "key"
+            ],
+            "antonyms": [
+              "unimportant",
+              "minor",
+              "trivial"
+            ],
+            "examples": [
+              "The first few minutes after a heart attack are crucial.",
+              "Her testimony was crucial to winning the case."
+            ],
+            "historicalEvolution": "From French 'crucial', from Latin 'crux, crucis' (cross). Francis Bacon's phrase 'instantia crucis' (crucial instance), likened to a signpost at a crossroads, gave it the sense of 'deciding between possibilities' in the 19th century."
+          },
+          {
+            "term": "crucial to",
+            "chinese": "对……至关重要",
+            "ipa": "/ˈkruʃəl tə/",
+            "originalMeaning": "Of deciding importance for a particular result, plan, or person.",
+            "synonyms": [
+              "vital to",
+              "critical to",
+              "key to",
+              "essential to"
+            ],
+            "antonyms": [
+              "irrelevant to"
+            ],
+            "examples": [
+              "Good communication is crucial to any relationship.",
+              "Timing is crucial to a successful product launch."
+            ],
+            "historicalEvolution": "The prepositional pattern 'crucial to/for' developed alongside the 'deciding' sense in the late 19th and 20th centuries."
+          },
+          {
+            "term": "crucial moment",
+            "chinese": "关键时刻",
+            "ipa": "/ˈkruʃəl ˈmoʊmənt/",
+            "originalMeaning": "The point in time when an outcome is decided.",
+            "synonyms": [
+              "turning point",
+              "critical moment",
+              "moment of truth"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He missed the free throw at the most crucial moment of the game.",
+              "The company is at a crucial moment in its history."
+            ],
+            "historicalEvolution": "A common modern collocation from the 20th century, especially in sports and political commentary."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkru ʃəl",
-          "fastIpa": "ˈkruʃəl",
-          "notes": "重音在第一音节；cru 读 /kru/ 长音，-cial 读 /ʃəl/，不要逐字读成『克鲁西尔』。"
+          "slowIpa": "/ˈkru.ʃəl/",
+          "fastIpa": "/ˈkruʃɫ̩/",
+          "carefulSpeakerGuide": "KROO-shul: two syllables, stress on the first. Start with a clear k plus American r ('kr'), then a long 'oo'; the second syllable is 'shul' with a weak vowel and a dark l.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to sh plus a syllabic dark l: 'KROO-shl'.",
+            "In 'crucial to', the l links into t: 'KROO-shl-tuh'."
+          ],
+          "intonationAndChunking": "Alone: CRUcial ↘. In 'absolutely CRUcial ↘' and 'a CRUcial MOment ↘' the first syllable of 'crucial' is stressed.",
+          "keyDifference": "Blend k and r into one cluster with no vowel in between ('kuh-roo' is wrong), and end with a dark l, not 'shoo'."
         },
-        "usageNotes": "crucial 比 important 更『决胜负』：只是一件普通要紧事用 important，成败系于它时才用 crucial。常接 factor、moment、role、decision。"
+        "grammar": {
+          "structure": "Adjective (mostly ungradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "crucial",
+              "explanation": "Before nouns ('a crucial decision') and after linking verbs ('Timing is crucial'). Patterns: 'crucial to/for + noun', 'It's crucial to + verb', 'It's crucial that + clause'. Usually not graded with 'very'; 'absolutely crucial' is common. Adverb: crucially ('Crucially, the contract was never signed')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a high school basketball player at the free-throw line in a packed gym, teammates and crowd tense and watching, bright indoor arena lighting. No text, letters, numbers, scoreboards, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkruʃɫ̩/"
       }
     },
     {
       "id": "04",
       "word": "critical",
       "chinese": "关键的",
-      "ipa": "ˈkrɪtɪkəl",
+      "ipa": "/ˈkrɪɾɪkɫ̩/",
       "image": "vocab/importance/04.webp",
       "analysis": {
-        "sense": "At a decisive point; extremely important for success — and, in another common sense, expressing disapproval or judgment.",
-        "definition": "Of decisive importance, especially at a turning point; also used for careful judgment and analysis, as in critical thinking, and in medicine for a serious condition.",
-        "examples": [
-          "Timing is critical for this treatment to work.",
-          "She gave us critical feedback that improved the design."
-        ],
-        "forms": [
-          "critically"
-        ],
-        "wordFamily": [
-          {
-            "word": "critic",
-            "pos": "noun",
-            "chinese": "批评家；评论家"
-          },
-          {
-            "word": "criticism",
-            "pos": "noun",
-            "chinese": "批评；评论"
-          },
-          {
-            "word": "critical thinking",
-            "pos": "noun",
-            "chinese": "批判性思维"
-          }
-        ],
-        "synonyms": [
-          "crucial",
-          "vital",
-          "decisive"
-        ],
-        "antonyms": [
-          "unimportant",
-          "minor",
-          "noncritical"
-        ],
-        "confusables": [
-          "crucial",
-          "critique"
-        ],
-        "history": "源自希腊语 kritikos（能判断的），来自 krinein（分辨、裁决）；本义与『判断、抉择』有关，进入英语后既有『关键的（抉择点上的）』，也有『批评的（做判断的）』两条义线。",
-        "mnemonic": "critical 的根是『判断』：站在需要下判断的关口上，就是关键的；把判断说出口，就是批评的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'critical' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "多义高频词：职场里 critical feedback 是『关键/批评性反馈』，医院里 in critical condition 是『病情危重』，都要靠语境分。"
-        },
+        "translation": "关键的；至关重要的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；本卡收『关键的』这一共有核心义，海报 IPA 已按美式 ˈkrɪtɪkəl 规范重标。",
+          "explanation": "Yes — 'critical' meaning extremely important or at a decisive point is very common in American business, tech, and news language; context separates it from its other senses (disapproving, analytical, medically serious).",
           "evidence": [
-            "美国职场固定搭配 critical thinking / critical feedback",
-            "医院新闻里的 in critical condition"
+            "Business and tech American English: 'mission-critical', 'critical infrastructure', 'critical to our success'.",
+            "Medical American English: 'in critical condition' means near death.",
+            "The disapproving sense is also everyday: 'She's very critical of her coworkers'."
           ]
         },
+        "terms": [
+          {
+            "term": "critical",
+            "chinese": "关键的；至关重要的",
+            "ipa": "/ˈkrɪtɪkəl/",
+            "originalMeaning": "Of deciding importance, especially at a turning point where things could go either way. Other senses: expressing disapproval, involving careful analysis, and dangerously ill.",
+            "synonyms": [
+              "crucial",
+              "vital",
+              "decisive",
+              "essential"
+            ],
+            "antonyms": [
+              "unimportant",
+              "minor",
+              "nonessential"
+            ],
+            "examples": [
+              "Getting enough sleep is critical when you're recovering from an illness.",
+              "The next 48 hours are critical for the negotiations."
+            ],
+            "historicalEvolution": "From Late Latin 'criticus', from Greek 'kritikos' (able to judge), from 'krinein' (to separate, decide). Medical writers used it for the decisive 'crisis' point of a disease, which gave the sense 'at a turning point' and then 'extremely important'."
+          },
+          {
+            "term": "critical to",
+            "chinese": "对……至关重要",
+            "ipa": "/ˈkrɪtɪkəl tə/",
+            "originalMeaning": "Necessary and decisive for a particular result.",
+            "synonyms": [
+              "crucial to",
+              "vital to",
+              "key to"
+            ],
+            "antonyms": [
+              "irrelevant to",
+              "peripheral to"
+            ],
+            "examples": [
+              "Customer trust is critical to our brand.",
+              "Early diagnosis is critical to successful treatment."
+            ],
+            "historicalEvolution": "Common in 20th-century American business and policy writing as an alternative to 'crucial to'."
+          },
+          {
+            "term": "in critical condition",
+            "chinese": "病情危重",
+            "ipa": "/ɪn ˈkrɪtɪkəl kənˈdɪʃən/",
+            "originalMeaning": "Seriously ill or injured, with a real risk of death; standard in American hospital and news reports.",
+            "synonyms": [
+              "in serious condition",
+              "fighting for one's life"
+            ],
+            "antonyms": [
+              "in stable condition",
+              "in good condition"
+            ],
+            "examples": [
+              "The driver was taken to the hospital in critical condition.",
+              "She was in critical condition for three days but is now stable."
+            ],
+            "historicalEvolution": "American hospitals use a standard condition scale (good, fair, serious, critical) in public reports, which made the phrase familiar in news coverage."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkrɪ tɪ kəl",
-          "fastIpa": "ˈkrɪtɪkəl",
-          "notes": "重音在第一音节，三音节都要轻快；不要读成海报简写式的两拍硬音。"
+          "slowIpa": "/ˈkrɪ.tɪ.kəl/",
+          "fastIpa": "/ˈkrɪɾɪkɫ̩/",
+          "carefulSpeakerGuide": "KRIT-ih-kul: three syllables, stress on the first. Short 'i' vowels (ɪ) in the first two syllables, not 'ee'. The t between vowels is a flap, and the ending is a weak 'kul' with a dark l.",
+          "fastSpeechFeatures": [
+            "The t is flapped: 'KRID-ih-kl'.",
+            "The last syllable reduces to k plus a syllabic dark l."
+          ],
+          "intonationAndChunking": "Alone: CRItical ↘. In 'absolutely CRItical ↘' and 'in CRItical conDItion ↘' the first syllable of 'critical' is stressed.",
+          "keyDifference": "Keep the vowels short and lax (ɪ) and flap the t; 'KREE-tee-kal' with long vowels and a hard t is the typical Chinese-speaker version."
         },
-        "usageNotes": "同词不同义提醒：critical 在本帖是『关键的』，但 a critical report 也可能是『批评性的报告』；critical thinking 是褒义的『批判性思维』，不是『爱挑刺』。"
+        "grammar": {
+          "structure": "Adjective",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "critical",
+              "explanation": "In the importance sense, used before nouns ('a critical step') and after linking verbs ('Speed is critical'), with 'to/for' ('critical to success'), 'It's critical to + verb', or 'It's critical that + clause'. In the disapproving sense it takes 'of': 'critical of the plan'. Word family: critic, criticism, criticize, critically ('critically important', 'critically ill'), critique."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: an emergency room team of doctors and nurses moving quickly around a patient on a gurney, focused urgent expressions, bright clinical lighting, motion in the scene. No text, letters, numbers, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkrɪɾɪkɫ̩/"
       }
     },
     {
       "id": "05",
       "word": "essential",
       "chinese": "必不可少的",
-      "ipa": "ɪˈsɛnʃəl",
+      "ipa": "/əˈsɛnʃɫ̩/",
       "image": "vocab/importance/05.webp",
       "analysis": {
-        "sense": "Absolutely necessary; something you cannot do without, because the result fails or is incomplete without it.",
-        "definition": "Completely necessary and basic; used for things, skills, and information that are required for something to work, exist, or be complete.",
-        "examples": [
-          "Sleep is essential for good health.",
-          "A laptop is essential for my job — I can't work without one."
-        ],
-        "forms": [
-          "essentially"
-        ],
-        "wordFamily": [
-          {
-            "word": "essence",
-            "pos": "noun",
-            "chinese": "本质；精华"
-          },
-          {
-            "word": "essentials",
-            "pos": "noun",
-            "chinese": "必需品"
-          }
-        ],
-        "synonyms": [
-          "necessary",
-          "vital",
-          "indispensable"
-        ],
-        "antonyms": [
-          "optional",
-          "extra",
-          "nonessential"
-        ],
-        "confusables": [
-          "essence",
-          "essential worker"
-        ],
-        "history": "源自拉丁语 essentia（本质、存在），来自 esse（是、存在）；字面是『构成事物本质的』——少了它，事物就不再是它本身，所以引申为『必不可少』。",
-        "mnemonic": "essential 的根是 essence（本质）：碰到本质的东西，少了就不成样子，所以必不可少。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'essential' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都常用；疫情后 essential worker（必要岗位工作者）在美国更是全民熟词。"
-        },
+        "translation": "必不可少的；至关重要的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 只写了大意，本卡按标准美式 ɪˈsɛnʃəl 重标（重音在第二音节）。",
+          "explanation": "Yes — 'essential' is natural American English for something absolutely necessary; it became even more familiar during COVID-19 through 'essential workers' and 'essential businesses'.",
           "evidence": [
-            "美国日常固定搭配 essential oils / travel essentials",
-            "职场句式 It is essential that..."
+            "Common in everyday and official American usage: 'essential oils', 'essential workers', 'travel essentials'.",
+            "As a plural noun, 'the essentials' means basic necessities: 'pack just the essentials'.",
+            "Somewhat stronger and more formal than 'necessary'."
           ]
         },
+        "terms": [
+          {
+            "term": "essential",
+            "chinese": "必不可少的；至关重要的",
+            "ipa": "/ɪˈsɛnʃəl/",
+            "originalMeaning": "Absolutely necessary; so important that something cannot work, exist, or be complete without it. Also: basic, belonging to the fundamental nature of a thing.",
+            "synonyms": [
+              "necessary",
+              "vital",
+              "indispensable",
+              "crucial"
+            ],
+            "antonyms": [
+              "nonessential",
+              "optional",
+              "unnecessary"
+            ],
+            "examples": [
+              "A good pair of boots is essential if you're hiking in the winter.",
+              "During the shutdown, only essential workers went to the office."
+            ],
+            "historicalEvolution": "From Late Latin 'essentialis', from 'essentia' (being, essence), from 'esse' (to be). It first meant 'belonging to the essence of something' in the 14th century; the sense 'absolutely necessary' followed in the 16th-17th centuries."
+          },
+          {
+            "term": "essential to",
+            "chinese": "对……必不可少",
+            "ipa": "/ɪˈsɛnʃəl tə/",
+            "originalMeaning": "Necessary for a particular purpose, process, or result.",
+            "synonyms": [
+              "vital to",
+              "crucial to",
+              "indispensable to"
+            ],
+            "antonyms": [
+              "unnecessary for",
+              "incidental to"
+            ],
+            "examples": [
+              "Trust is essential to any good team.",
+              "Regular maintenance is essential to keeping the car running."
+            ],
+            "historicalEvolution": "A standard prepositional pattern since Early Modern English; 'essential for' is also common."
+          },
+          {
+            "term": "the essentials",
+            "chinese": "必需品；要点",
+            "ipa": "/ði ɪˈsɛnʃəlz/",
+            "originalMeaning": "The most basic and necessary things, such as supplies, facts, or skills.",
+            "synonyms": [
+              "necessities",
+              "basics",
+              "must-haves",
+              "the bare minimum"
+            ],
+            "antonyms": [
+              "extras",
+              "luxuries",
+              "nonessentials"
+            ],
+            "examples": [
+              "We packed only the essentials for the weekend trip.",
+              "The workshop covers the essentials of personal finance."
+            ],
+            "historicalEvolution": "The plural noun use, from the adjective, is recorded since the 17th century; it became common in American retail ('kitchen essentials', 'travel essentials')."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈsɛn ʃəl",
-          "fastIpa": "ɪˈsɛnʃəl",
-          "notes": "重音在第二音节；-tial 读 /ʃəl/，不要读成 /tiəl/。"
+          "slowIpa": "/ɪ.ˈsɛn.ʃəl/",
+          "fastIpa": "/əˈsɛnʃɫ̩/",
+          "carefulSpeakerGuide": "ih-SEN-shul: three syllables, stress on the second. The first syllable is weak (ɪ or ə); the 'ss' sounds like s, and 'tial' sounds like 'shul'.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: 'uh-SEN-shl'.",
+            "The ending becomes sh plus a syllabic dark l.",
+            "In 'the essentials', 'the' is said 'thee' (ði) before the vowel."
+          ],
+          "intonationAndChunking": "Alone: esSENtial ↘. In 'absolutely esSENtial ↘' and 'pack the esSENtials ↘' the stress is on 'SEN'.",
+          "keyDifference": "Stress the second syllable and say 'shul' at the end; 'ES-sen-tial' with first-syllable stress and a 'tee-al' ending is a common error."
         },
-        "usageNotes": "essential 和 necessary 接近，但 essential 更强调『构成基础、缺了不行』；essentially 作副词时多表示『基本上、实质上』，不是『必不可少地』。"
+        "grammar": {
+          "structure": "Adjective (mostly ungradable); also plural noun 'essentials'",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "essential",
+              "explanation": "Before nouns ('an essential tool') and after linking verbs ('Water is essential'). Patterns: 'essential to/for + noun', 'It's essential to + verb', 'It's essential that + clause' (formal American English often uses the base verb: 'It's essential that she arrive on time'). 'Absolutely essential' is common; 'very essential' is avoided by careful writers. Adverb: essentially, which usually means 'basically', not 'necessarily'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, overhead shot: a neatly arranged flat lay of hiking essentials on a wooden floor—backpack, water bottle, first-aid kit, map case, flashlight, boots—soft morning light from a window. No text, letters, logos, labels, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈsɛnʃɫ̩/"
       }
     },
     {
       "id": "06",
       "word": "significant",
       "chinese": "有重要意义的",
-      "ipa": "sɪɡˈnɪfɪkənt",
+      "ipa": "/sɪɡˈnɪfɪkənt̚/",
       "image": "vocab/importance/06.webp",
       "analysis": {
-        "sense": "Important in amount, effect, or meaning; large or noticeable enough to matter and deserve attention.",
-        "definition": "Important or meaningful enough to be noticed; also used for a large amount or change, and in statistics for a result unlikely to be due to chance.",
-        "examples": [
-          "There has been a significant increase in sales this quarter.",
-          "Graduating was a significant moment in her life."
-        ],
-        "forms": [
-          "significantly"
-        ],
-        "wordFamily": [
-          {
-            "word": "significance",
-            "pos": "noun",
-            "chinese": "重要性；意义"
-          },
-          {
-            "word": "signify",
-            "pos": "verb",
-            "chinese": "意味着；表明"
-          }
-        ],
-        "synonyms": [
-          "important",
-          "major",
-          "notable"
-        ],
-        "antonyms": [
-          "insignificant",
-          "minor",
-          "negligible"
-        ],
-        "confusables": [
-          "signify",
-          "significant other"
-        ],
-        "history": "源自拉丁语 significare（表明、意味着），由 signum（标记）加 facere（做）构成；字面是『能说明问题的、带标记意义的』，所以 significant 的重要是『有分量、有意义』的重要。",
-        "mnemonic": "significant 里有 sign（标记）：重要的变化，是值得被『标记出来』的变化。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'significant' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "书面、报告、数据语境里尤其高频；口头夸一件小事重大时用它会显得略正式。"
-        },
+        "translation": "重大的；有重要意义的；显著的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；⚠️ 海报 IPA 中段误写成 mf，本卡订正为 sɪɡˈnɪfɪkənt，并在本词条留痕。",
+          "explanation": "Yes — 'significant' is natural American English for something important or large enough to matter; it leans slightly formal and is very common in news, business, and science.",
           "evidence": [
-            "美国财报与新闻高频词，如 a significant increase",
-            "学术与统计语境的 statistically significant"
+            "Common collocations: 'a significant amount', 'significant progress', 'significant impact'.",
+            "In research, 'statistically significant' has a technical meaning: unlikely to be due to chance.",
+            "'Significant other' is an American-origin phrase for a romantic partner."
           ]
         },
+        "terms": [
+          {
+            "term": "significant",
+            "chinese": "重大的；有重要意义的；显著的",
+            "ipa": "/sɪɡˈnɪfɪkənt/",
+            "originalMeaning": "Important or large enough to be noticed and to have an effect; also having a special meaning. In statistics, unlikely to be due to chance.",
+            "synonyms": [
+              "important",
+              "considerable",
+              "substantial",
+              "notable"
+            ],
+            "antonyms": [
+              "insignificant",
+              "minor",
+              "negligible",
+              "trivial"
+            ],
+            "examples": [
+              "There's been a significant drop in prices since the spring.",
+              "Graduating from college was a significant moment for her whole family."
+            ],
+            "historicalEvolution": "From Latin 'significantem', present participle of 'significare' (to make a sign, indicate), from 'signum' (sign) and 'facere' (to make). It first meant 'expressive, meaningful' in the 16th century, then 'important, notable'; the statistical sense dates from the early 20th century."
+          },
+          {
+            "term": "significant other",
+            "chinese": "伴侣；另一半",
+            "ipa": "/sɪɡˌnɪfɪkənt ˈʌðɚ/",
+            "originalMeaning": "A person's romantic partner, used neutrally regardless of marriage or gender.",
+            "synonyms": [
+              "partner",
+              "other half",
+              "SO"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Feel free to bring your significant other to the holiday party.",
+              "The form asks for your significant other's name as an emergency contact."
+            ],
+            "historicalEvolution": "Coined by American psychiatrist Harry Stack Sullivan in the 1940s for any person important to an individual; the romantic-partner sense became common in American English in the 1970s-80s."
+          },
+          {
+            "term": "statistically significant",
+            "chinese": "具有统计学意义的",
+            "ipa": "/stəˈtɪstɪkli sɪɡˈnɪfɪkənt/",
+            "originalMeaning": "Of a result in data: unlikely to have occurred by chance according to a statistical test, not necessarily large or important.",
+            "synonyms": [
+              "significant (technical)"
+            ],
+            "antonyms": [
+              "not statistically significant",
+              "due to chance"
+            ],
+            "examples": [
+              "The difference between the two groups wasn't statistically significant.",
+              "Researchers found a statistically significant link between sleep and test scores."
+            ],
+            "historicalEvolution": "From early 20th-century statistics, especially the work of Ronald Fisher in the 1920s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪɡ ˈnɪ fɪ kənt",
-          "fastIpa": "sɪɡˈnɪfɪkənt",
-          "notes": "重音在第二音节；海报把 nɪ 写成 mf，是明显误标，本卡已订正。"
+          "slowIpa": "/sɪɡ.ˈnɪ.fɪ.kənt/",
+          "fastIpa": "/sɪɡˈnɪfɪkənt̚/",
+          "carefulSpeakerGuide": "sig-NIF-ih-kent: four syllables, stress on the second. Short 'i' vowels throughout (ɪ). The g and n are separate sounds: 'sig-nif', not 'si-nif'.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: 'sig-NIF-ih-kn(t)'.",
+            "The last vowel reduces to schwa or a syllabic n."
+          ],
+          "intonationAndChunking": "Alone: sigNIFicant ↘. In 'a sigNIFicant DROP ↘' both words carry stress; in 'sigNIFicant OTHer' the main stress falls on 'other'.",
+          "keyDifference": "Stress 'NIF' and keep the short vowels; Chinese speakers often say 'SIG-nee-fee-cant' with long vowels and equal stress."
         },
-        "usageNotes": "⚠️ 海报 IPA『mfɪkent』为误标，已订正。significant 既可指『意义重大』也可指『数量可观』（a significant amount）；significant other 是固定说法，指『另一半』，与本义无关，勿直译。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "significant",
+              "explanation": "Can be graded: 'more significant', 'highly significant'. Used before nouns ('a significant change') and after linking verbs ('The change is significant'). Pattern: 'significant for + noun', 'It's significant that + clause' (meaning 'it is meaningful that'). Word family: significance, significantly ('significantly higher'), signify, insignificant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young woman in a graduation cap and gown hugging her emotional parents on a college lawn after the ceremony, other graduates in the background, bright late-morning sunlight. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/sɪɡˈnɪfɪkənt̚/"
       }
     },
     {
       "id": "07",
       "word": "major",
       "chinese": "主要的",
-      "ipa": "ˈmeɪdʒɚ",
+      "ipa": "/ˈmeɪdʒɚ/",
       "image": "vocab/importance/07.webp",
       "analysis": {
-        "sense": "Greater in size, importance, or seriousness than others of the same kind; one of the main ones.",
-        "definition": "More important, serious, or large than others; used for problems, changes, cities, and roles, and as a noun for a college field of study in the US.",
-        "examples": [
-          "Traffic is a major problem in Los Angeles.",
-          "She played a major role in the merger."
-        ],
-        "forms": [
-          "majorly"
-        ],
-        "wordFamily": [
-          {
-            "word": "majority",
-            "pos": "noun",
-            "chinese": "大多数"
-          },
-          {
-            "word": "major",
-            "pos": "noun",
-            "chinese": "（大学）主修专业；少校"
-          }
-        ],
-        "synonyms": [
-          "main",
-          "primary",
-          "leading"
-        ],
-        "antonyms": [
-          "minor",
-          "small",
-          "secondary"
-        ],
-        "confusables": [
-          "mayor",
-          "minor"
-        ],
-        "history": "源自拉丁语 maior（更大的），是 magnus（大）的比较级；字面就是『更大的那一个』，引申为同类中更重要、更主要的一个，与 minor（更小的）正好成对。",
-        "mnemonic": "major 和 minor 是一对：major 是『更大的、主要的』，minor 是『更小的、次要的』——记一对，省一半力。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'major' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都常用；作名词时在美国大学语境里是『主修专业』，是留学生活高频义，需与形容词义分清。"
-        },
+        "translation": "主要的；重大的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用形容词；名词『主修』义在美国大学里最典型。海报 IPA 为英式无 r 标法，本卡按美式儿化 ˈmeɪdʒɚ 重标。",
+          "status": "american",
+          "explanation": "Yes — 'major' meaning greater or more serious is standard everywhere, and American English uses it especially heavily: in speech as an intensifier ('a major headache') and, uniquely, for a college field of study ('my major is biology').",
           "evidence": [
-            "美国大学问答 What's your major?",
-            "新闻高频搭配 a major problem / a major role"
+            "'Major in' and 'my major' for a college subject are American; British students 'read' or 'study' a subject.",
+            "Informal American: 'major' as an intensifier ('a major fail', 'major traffic').",
+            "Common neutral collocations: 'a major problem', 'major changes', 'a major city'."
           ]
         },
+        "terms": [
+          {
+            "term": "major",
+            "chinese": "主要的；重大的",
+            "ipa": "/ˈmeɪdʒɚ/",
+            "originalMeaning": "Greater in size, importance, or seriousness than others of the same kind; one of the main ones. In American English also a student's main field of study.",
+            "synonyms": [
+              "main",
+              "big",
+              "significant",
+              "serious"
+            ],
+            "antonyms": [
+              "minor",
+              "small",
+              "insignificant"
+            ],
+            "examples": [
+              "The storm caused major damage along the coast.",
+              "There's a major construction project downtown, so traffic is terrible."
+            ],
+            "historicalEvolution": "From Latin 'maior' (greater), the comparative of 'magnus' (great). It entered English in the 15th century for a military rank and logic; the general sense 'greater, more important' became common from the 17th century. The college sense is American, from the late 19th century."
+          },
+          {
+            "term": "major in",
+            "chinese": "主修",
+            "ipa": "/ˈmeɪdʒɚ ɪn/",
+            "originalMeaning": "To study a subject as one's main field in college; American usage.",
+            "synonyms": [
+              "study",
+              "specialize in",
+              "concentrate in"
+            ],
+            "antonyms": [
+              "minor in"
+            ],
+            "examples": [
+              "She majored in economics at Michigan.",
+              "What are you planning to major in?"
+            ],
+            "historicalEvolution": "American university usage from the late 19th and early 20th centuries, when the elective system introduced 'major' and 'minor' subjects."
+          },
+          {
+            "term": "a major",
+            "chinese": "专业；主修科目",
+            "ipa": "/ə ˈmeɪdʒɚ/",
+            "originalMeaning": "Noun use: a student's main subject in college, or the student themselves ('a history major').",
+            "synonyms": [
+              "field of study",
+              "concentration",
+              "specialization"
+            ],
+            "antonyms": [
+              "minor",
+              "elective"
+            ],
+            "examples": [
+              "My major is computer science, and my minor is music.",
+              "He's an English major, so he reads constantly."
+            ],
+            "historicalEvolution": "Developed in American higher education alongside the verb 'major in'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmeɪ dʒɚ",
-          "fastIpa": "ˈmeɪdʒɚ",
-          "notes": "只有一个重读音节加儿化尾音 /dʒɚ/；海报的 merdzer 是英式思路加误拼，本卡按美式 ˈmeɪdʒɚ 收录。"
+          "slowIpa": "/ˈmeɪ.dʒɚ/",
+          "fastIpa": "/ˈmeɪdʒɚ/",
+          "carefulSpeakerGuide": "MAY-jer: two syllables, stress on the first. The 'j' is the voiced sound in 'judge' (dʒ), and the ending is an r-colored schwa (ɚ).",
+          "fastSpeechFeatures": [
+            "In 'major in', the r links into the vowel: 'MAY-jer-in'.",
+            "In 'a major', the article reduces to schwa: 'uh-MAY-jer'."
+          ],
+          "intonationAndChunking": "Alone: MAjor ↘. In 'a MAjor PROBlem ↘' both carry stress, the noun usually more; in 'MAjor in ecoNOMics ↘' the subject takes the focus.",
+          "keyDifference": "End with an American r-colored 'er' (ɚ), not 'ah' or 'or'; and keep the 'ay' diphthong in the first syllable."
         },
-        "usageNotes": "major 的反义搭档是 minor：a major problem 对 a minor issue。作名词问专业时答 My major is computer science，别与形容词义混淆。"
+        "grammar": {
+          "structure": "Adjective (usually before nouns); also countable noun and intransitive verb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "major",
+              "explanation": "As an adjective it almost always comes before a noun ('a major issue'); 'The issue is major' is possible but less common. It is not normally used with 'than' despite its comparative origin. Noun: 'a major' (field of study or student); verb: 'major in'. Related: majority, minor (its opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a downtown street blocked by large construction cranes and excavators, workers in hard hats, cars backed up behind orange barriers, overcast daylight. No text, letters, logos, signs, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmeɪdʒɚ/"
       }
     },
     {
       "id": "08",
       "word": "indispensable",
       "chinese": "不可或缺的",
-      "ipa": "ˌɪndɪˈspɛnsəbəl",
+      "ipa": "/ˌɪndəˈspɛnsəbɫ̩/",
       "image": "vocab/importance/08.webp",
       "analysis": {
-        "sense": "Too important to be without; absolutely necessary because no one or nothing else can replace it.",
-        "definition": "Completely necessary and impossible to replace; used for people, tools, and information that a job, team, or process simply cannot do without.",
-        "examples": [
-          "She has become indispensable to the team.",
-          "A good dictionary is indispensable for language learners."
-        ],
-        "forms": [
-          "indispensably"
-        ],
-        "wordFamily": [
-          {
-            "word": "dispense",
-            "pos": "verb",
-            "chinese": "分发；配（药）"
-          },
-          {
-            "word": "dispensable",
-            "pos": "adjective",
-            "chinese": "可有可无的；非必需的"
-          }
-        ],
-        "synonyms": [
-          "essential",
-          "vital",
-          "irreplaceable"
-        ],
-        "antonyms": [
-          "dispensable",
-          "optional",
-          "replaceable"
-        ],
-        "confusables": [
-          "dispensable",
-          "independent"
-        ],
-        "history": "源自 dispense（分发、免除，来自拉丁语 dispensare『称量分发』）加否定前缀 in- 与 -able；字面是『不能被免掉、省掉的』——省不掉的，自然就是不可或缺。",
-        "mnemonic": "indispensable = in-（不）+ dispensable（可省掉的）：怎么都省不掉的那一个，就是不可或缺。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'indispensable' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气比 essential 更强、更书面，夸人时分量很重（称同事 indispensable 是很高的评价）；日常小事用它略显隆重。"
-        },
+        "translation": "不可或缺的；必不可少的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 节奏基本对但无重音层级，本卡按美式 ˌɪndɪˈspɛnsəbəl 规范重标。",
+          "explanation": "Yes — 'indispensable' is natural American English, formal to neutral, for a person or thing that cannot be done without or replaced.",
           "evidence": [
-            "美国职场评价语，如 an indispensable member of the team",
-            "产品文案里的 an indispensable tool"
+            "Common in praise of people and tools: 'an indispensable member of the team', 'an indispensable guide'.",
+            "Stronger than 'necessary': it implies nothing else could replace it.",
+            "In casual speech Americans might say 'I couldn't live without it' or 'a must-have'."
           ]
         },
+        "terms": [
+          {
+            "term": "indispensable",
+            "chinese": "不可或缺的；必不可少的",
+            "ipa": "/ˌɪndɪˈspɛnsəbəl/",
+            "originalMeaning": "So important or useful that it cannot be done without or replaced.",
+            "synonyms": [
+              "essential",
+              "vital",
+              "irreplaceable",
+              "crucial"
+            ],
+            "antonyms": [
+              "dispensable",
+              "expendable",
+              "unnecessary"
+            ],
+            "examples": [
+              "My phone's map app has become indispensable when I travel.",
+              "She's been an indispensable part of the team since day one."
+            ],
+            "historicalEvolution": "From Medieval Latin 'indispensabilis', from 'in-' (not) and 'dispensare' (to dispense, give out). It first meant 'not able to be allowed by dispensation' in church law; the sense 'absolutely necessary' developed in the 17th century."
+          },
+          {
+            "term": "indispensable to",
+            "chinese": "对……不可或缺",
+            "ipa": "/ˌɪndɪˈspɛnsəbəl tə/",
+            "originalMeaning": "Absolutely necessary for a particular person, group, or purpose.",
+            "synonyms": [
+              "essential to",
+              "vital to",
+              "crucial to"
+            ],
+            "antonyms": [
+              "expendable to"
+            ],
+            "examples": [
+              "Good translators are indispensable to international business.",
+              "The volunteers were indispensable to the success of the festival."
+            ],
+            "historicalEvolution": "The pattern with 'to' or 'for' has been standard since the 18th century."
+          },
+          {
+            "term": "nobody is indispensable",
+            "chinese": "没有谁是不可替代的",
+            "ipa": "/ˈnoʊbədi ɪz ˌɪndɪˈspɛnsəbəl/",
+            "originalMeaning": "A saying that any worker or member of a group can be replaced, often said as a reminder or warning.",
+            "synonyms": [
+              "everyone is replaceable",
+              "no one is irreplaceable"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He thought he was safe from layoffs, but nobody is indispensable.",
+              "Take your vacation; nobody is indispensable, and the office will survive."
+            ],
+            "historicalEvolution": "A proverb-like saying common in 20th-century workplace talk; similar versions are attributed to many people, so its origin is uncertain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɪn dɪ ˈspɛn sə bəl",
-          "fastIpa": "ˌɪndɪˈspɛnsəbəl",
-          "notes": "重音在第三音节 spen；前缀 in- 轻读，词尾 -able 弱读 /bəl/；全词五音节，别吞掉中间的 dɪ。"
+          "slowIpa": "/ˌɪn.dɪ.ˈspɛn.sə.bəl/",
+          "fastIpa": "/ˌɪndəˈspɛnsəbɫ̩/",
+          "carefulSpeakerGuide": "in-dih-SPEN-suh-bul: five syllables, main stress on the third ('SPEN'), lighter stress on 'in'. The p after s has no puff of air. The last two syllables are weak.",
+          "fastSpeechFeatures": [
+            "Unstressed vowels reduce to schwa: 'in-duh-SPEN-suh-bl'.",
+            "The ending is b plus a syllabic dark l.",
+            "The p after s is unaspirated, sounding close to b."
+          ],
+          "intonationAndChunking": "Alone: indisPENsable ↘. In 'absolutely indisPENsable ↘' and 'an indisPENsable PART of the TEAM ↘' the main stress stays on 'PEN'.",
+          "keyDifference": "Put the main stress on 'SPEN' and reduce everything else; spreading equal stress over five syllables makes it hard to recognize."
         },
-        "usageNotes": "注意拼写：中间是 -pens- 不是 -pence-；反义词 dispensable 本身也是个词，说 someone is dispensable 很伤人，慎用。"
+        "grammar": {
+          "structure": "Adjective (mostly ungradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "indispensable",
+              "explanation": "Used before nouns ('an indispensable tool') and after linking verbs ('She is indispensable'). Patterns: 'indispensable to/for + noun'. Usually not graded with 'very'; 'absolutely indispensable' is common. Spelling: -able, not -ible. Opposite: dispensable (rare outside 'dispensable workers'), more often 'expendable'. Related verb: dispense with (do without)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: an experienced chef in a busy restaurant kitchen calmly directing younger cooks during dinner rush, everyone looking to her for instructions, steam and warm kitchen light. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌɪndəˈspɛnsəbɫ̩/"
       }
     },
     {
       "id": "09",
       "word": "necessary",
       "chinese": "必要的",
-      "ipa": "ˈnɛsəˌsɛri",
+      "ipa": "/ˈnɛsəˌsɛri/",
       "image": "vocab/importance/09.webp",
       "analysis": {
-        "sense": "Needed and required; something that must be done or must exist for a purpose to be achieved.",
-        "definition": "Required in order to achieve a result or meet a need; the plain, factual word for 'needed', with no extra praise or drama attached.",
-        "examples": [
-          "Is it necessary to book tickets in advance?",
-          "Please bring all the necessary documents to the appointment."
-        ],
-        "forms": [
-          "necessarily",
-          "unnecessarily"
-        ],
-        "wordFamily": [
-          {
-            "word": "necessity",
-            "pos": "noun",
-            "chinese": "必需品；必要性"
-          },
-          {
-            "word": "necessitate",
-            "pos": "verb",
-            "chinese": "使成为必要"
-          }
-        ],
-        "synonyms": [
-          "needed",
-          "required",
-          "essential"
-        ],
-        "antonyms": [
-          "unnecessary",
-          "optional",
-          "extra"
-        ],
-        "confusables": [
-          "necessarily",
-          "accessory"
-        ],
-        "history": "源自拉丁语 necessarius（不可避免的、必需的），来自 necesse（必然）；字面是『躲不开、必须面对的』，所以 necessary 的语气是事实性的『需要』，不带感情色彩。",
-        "mnemonic": "necessary 和 necessity 同根：生活必需品就叫 necessities——躲不开的开销，就是必要的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'necessary' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "最事实、最中性的『必要』：表格、说明、邮件里高频；语气弱于 essential，更像在陈述要求而非强调价值。"
-        },
+        "translation": "必要的；必需的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把音节读满，本卡按美式弱读 ˈnɛsəˌsɛri 重标。",
+          "explanation": "Yes — 'necessary' is the plain, neutral American word for 'needed' or 'required'; Americans pronounce it with a secondary stress on the third syllable (NESS-uh-sair-ee), unlike British NESS-uh-sree.",
           "evidence": [
-            "美国办事场景高频句，如 the necessary documents / if necessary",
-            "固定句式 It is necessary to..."
+            "American pronunciation keeps all four syllables: /ˈnɛsəˌsɛri/.",
+            "Very common patterns: 'if necessary', 'when necessary', 'It's not necessary to…'.",
+            "In casual speech Americans often prefer 'You don't have to' or 'There's no need' over 'It's not necessary'."
           ]
         },
+        "terms": [
+          {
+            "term": "necessary",
+            "chinese": "必要的；必需的",
+            "ipa": "/ˈnɛsəˌsɛri/",
+            "originalMeaning": "Needed in order to achieve a result or meet a requirement; something that must be done or must exist. Neutral, factual register.",
+            "synonyms": [
+              "required",
+              "needed",
+              "essential",
+              "mandatory"
+            ],
+            "antonyms": [
+              "unnecessary",
+              "optional",
+              "needless"
+            ],
+            "examples": [
+              "Is it necessary to bring a printed ticket, or is the app enough?",
+              "We'll take the necessary steps to fix the problem."
+            ],
+            "historicalEvolution": "From Latin 'necessarius' (unavoidable, needful), from 'necesse' (needful), possibly from 'ne-' (not) and 'cedere' (to yield). It entered English in the 14th century."
+          },
+          {
+            "term": "if necessary",
+            "chinese": "如有必要",
+            "ipa": "/ɪf ˈnɛsəˌsɛri/",
+            "originalMeaning": "Only in case it is needed; a reduced conditional clause.",
+            "synonyms": [
+              "if need be",
+              "if needed",
+              "when required"
+            ],
+            "antonyms": [
+              "regardless"
+            ],
+            "examples": [
+              "I can work this weekend if necessary.",
+              "Call me, or text me if necessary."
+            ],
+            "historicalEvolution": "An elliptical form of 'if it is necessary', common since Early Modern English."
+          },
+          {
+            "term": "a necessary evil",
+            "chinese": "不得不接受的坏事；必要之恶",
+            "ipa": "/ə ˈnɛsəˌsɛri ˈivəl/",
+            "originalMeaning": "Something unpleasant that must be accepted because it brings a needed result.",
+            "synonyms": [
+              "unavoidable cost",
+              "trade-off"
+            ],
+            "antonyms": [],
+            "examples": [
+              "For most people, the morning commute is a necessary evil.",
+              "Some see taxes as a necessary evil."
+            ],
+            "historicalEvolution": "Goes back to ancient Greek thought (the poet Menander called marriage a necessary evil); the English phrase is recorded from the 16th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnɛ sə ˌsɛ ri",
-          "fastIpa": "ˈnɛsəˌsɛri",
-          "notes": "重音在第一音节；美式读法是四音节、第二个音节弱读 /ə/，不要按海报把每个音节都读满。"
+          "slowIpa": "/ˈnɛ.sə.ˌsɛ.ri/",
+          "fastIpa": "/ˈnɛsəˌsɛri/",
+          "carefulSpeakerGuide": "NESS-uh-sair-ee: four syllables, primary stress on the first, secondary stress on the third. Keep all four syllables in American English. One 'c' sounds like s; the double 'ss' is also just s.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a quick schwa: 'NES-uh-ser-ee'.",
+            "In 'if necessary', the f runs straight into n: 'if-NES-uh-ser-ee'."
+          ],
+          "intonationAndChunking": "Alone: NECessary ↘. In 'if NECessary ↘' and 'a NECessary EVil ↘' the first syllable carries the main stress.",
+          "keyDifference": "Keep the secondary stress and full vowel in '-sar-' (ˌsɛ); collapsing it to 'NES-sree' sounds British."
         },
-        "usageNotes": "拼写口诀：necessary 是『一件衬衫（one c）两条袖子（two s）』——one collar and two sleeves。not necessarily 是美国人超高频的委婉否定『未必』。"
+        "grammar": {
+          "structure": "Adjective",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "necessary",
+              "explanation": "Before nouns ('the necessary documents') and after linking verbs ('That's not necessary'). Patterns: 'necessary for + noun/someone + to-infinitive' ('necessary for you to sign'), 'It's necessary to + verb', 'necessary that + clause'. Not used with a person as subject meaning 'need': say 'I need to go', not 'I am necessary to go'. Spelling: one c, double s. Word family: necessity, necessarily ('not necessarily'), necessitate."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a traveler at an airport check-in counter handing over a passport while a staff member checks documents, rolling suitcase beside her, bright terminal daylight. No legible text, letters, logos, signs, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈnɛsəˌsɛri/"
       }
     },
     {
       "id": "10",
       "word": "fundamental",
       "chinese": "基本的",
-      "ipa": "ˌfʌndəˈmɛntəl",
+      "ipa": "/ˌfʌndəˈmɛnɫ̩/",
       "image": "vocab/importance/10.webp",
       "analysis": {
-        "sense": "Basic and foundational; forming the base from which everything else develops, so changing it changes everything.",
-        "definition": "Relating to the basic structure or most central part of something; used for principles, changes, rights, and differences that sit at the foundation.",
-        "examples": [
-          "Trust is fundamental to any good relationship.",
-          "The new policy brought a fundamental change to the company."
-        ],
-        "forms": [
-          "fundamentally"
-        ],
-        "wordFamily": [
-          {
-            "word": "fundamentals",
-            "pos": "noun",
-            "chinese": "基本原理；基本功"
-          },
-          {
-            "word": "foundation",
-            "pos": "noun",
-            "chinese": "基础；地基"
-          }
-        ],
-        "synonyms": [
-          "basic",
-          "core",
-          "essential"
-        ],
-        "antonyms": [
-          "minor",
-          "superficial",
-          "secondary"
-        ],
-        "confusables": [
-          "foundation",
-          "fundamentalist"
-        ],
-        "history": "源自拉丁语 fundamentum（地基、基础），来自 fundare（打地基）；字面就是『地基级的』——地基一动，整栋楼都动，所以 fundamental 指最底层、最根本的那种重要。",
-        "mnemonic": "fundamental 里藏着 fund（根基）：像房子的地基一样，基本的东西托着上面的一切。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'fundamental' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "正式",
-          "explanation": "书面和正式讨论里高频（fundamental rights/changes）；日常口语夸基本功时会说 the fundamentals。"
-        },
+        "translation": "根本的；基本的；基础的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 首音节误标，本卡按美式 ˌfʌndəˈmɛntəl 重标。",
+          "explanation": "Yes — 'fundamental' is natural American English, slightly formal, for something at the base or core of a system, from which everything else follows.",
           "evidence": [
-            "美国职场与新闻搭配 fundamental change / fundamental rights",
-            "体育解说里的 the fundamentals（基本功）"
+            "Common collocations: 'fundamental rights', 'fundamental change', 'a fundamental difference', 'fundamental to'.",
+            "The plural noun 'fundamentals' is common in sports and business: 'work on the fundamentals'.",
+            "Stronger and more formal than 'basic'."
           ]
         },
+        "terms": [
+          {
+            "term": "fundamental",
+            "chinese": "根本的；基本的；基础的",
+            "ipa": "/ˌfʌndəˈmɛntəl/",
+            "originalMeaning": "Forming the basic structure or most central part of something, so that everything else depends on it; very serious and deep-rooted.",
+            "synonyms": [
+              "basic",
+              "core",
+              "essential",
+              "underlying"
+            ],
+            "antonyms": [
+              "superficial",
+              "secondary",
+              "minor",
+              "peripheral"
+            ],
+            "examples": [
+              "Free speech is a fundamental right in the US.",
+              "There's a fundamental difference between being alone and being lonely."
+            ],
+            "historicalEvolution": "From Late Latin 'fundamentalis', from Latin 'fundamentum' (foundation), from 'fundare' (to lay a base). In English from the 15th century; the metaphor of a building's foundation still shapes the meaning."
+          },
+          {
+            "term": "fundamental to",
+            "chinese": "对……至关重要；是……的基础",
+            "ipa": "/ˌfʌndəˈmɛntəl tə/",
+            "originalMeaning": "Forming a necessary basis for something.",
+            "synonyms": [
+              "central to",
+              "essential to",
+              "basic to"
+            ],
+            "antonyms": [
+              "incidental to",
+              "peripheral to"
+            ],
+            "examples": [
+              "Trust is fundamental to our relationship with customers.",
+              "Math skills are fundamental to most engineering courses."
+            ],
+            "historicalEvolution": "A standard prepositional pattern since the 18th century."
+          },
+          {
+            "term": "the fundamentals",
+            "chinese": "基本功；基本原理",
+            "ipa": "/ðə ˌfʌndəˈmɛntəlz/",
+            "originalMeaning": "The basic skills, rules, or facts of a subject or activity, which must be learned first.",
+            "synonyms": [
+              "basics",
+              "essentials",
+              "ABCs",
+              "nuts and bolts"
+            ],
+            "antonyms": [
+              "advanced techniques",
+              "the finer points"
+            ],
+            "examples": [
+              "The coach makes us practice the fundamentals before we scrimmage.",
+              "The company's fundamentals are strong, even though the stock dropped."
+            ],
+            "historicalEvolution": "Plural noun use from the 17th century; common in American sports coaching ('basketball fundamentals') and investing ('market fundamentals')."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌfʌn də ˈmɛn təl",
-          "fastIpa": "ˌfʌndəˈmɛntəl",
-          "notes": "重音在第三音节 men；首音节 fun 读 /fʌn/，海报的 fande 标法不准，本卡已订正。"
+          "slowIpa": "/ˌfʌn.də.ˈmɛn.təl/",
+          "fastIpa": "/ˌfʌndəˈmɛnɫ̩/",
+          "carefulSpeakerGuide": "fun-duh-MEN-tul: four syllables, main stress on the third ('MEN'), lighter stress on 'fun'. The first vowel is 'uh' (ʌ), not 'fawn'.",
+          "fastSpeechFeatures": [
+            "After n, the t often drops in American speech: 'fun-duh-MEN-l'.",
+            "The ending is a syllabic dark l."
+          ],
+          "intonationAndChunking": "Alone: fundaMENtal ↘. In 'a fundaMENtal RIGHT ↘' both carry stress; in 'the fundaMENtals ↘' the stress stays on 'MEN'.",
+          "keyDifference": "Stress 'MEN', not 'FUN'; Chinese speakers often put the stress on the first syllable or give all four equal weight."
         },
-        "usageNotes": "fundamental 强调『底层结构』，与 essential 的『缺了不行』角度不同：fundamental difference 是『根本性的差异』。副词 fundamentally 常作『从根本上说』引出判断。"
+        "grammar": {
+          "structure": "Adjective (mostly ungradable); also plural noun 'fundamentals'",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "fundamental",
+              "explanation": "Before nouns ('a fundamental principle') and after linking verbs ('This is fundamental'). Pattern: 'fundamental to + noun'. 'More fundamental' is possible when comparing levels ('a more fundamental problem'). Adverb: fundamentally ('fundamentally different'). Related: fundamentalist (religious or ideological, a different sense)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a youth basketball coach on an indoor court teaching a line of kids basic dribbling drills, kids concentrating on the ball, bright gym lighting. No text, letters, numbers, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌfʌndəˈmɛnɫ̩/"
       }
     },
     {
       "id": "11",
       "word": "core",
       "chinese": "核心的",
-      "ipa": "kɔr",
+      "ipa": "/kɔr/",
       "image": "vocab/importance/11.webp",
       "analysis": {
-        "sense": "Central and most important; the part at the heart of something, around which everything else is organized.",
-        "definition": "As an adjective, most central and important, as in core values or a core issue; as a noun, the central part of something, from an apple core to the core of a problem.",
-        "examples": [
-          "Honesty is one of our core values.",
-          "The core issue is funding, not staffing."
-        ],
-        "forms": [
-          "cores"
-        ],
-        "wordFamily": [
-          {
-            "word": "core value",
-            "pos": "noun",
-            "chinese": "核心价值观"
-          },
-          {
-            "word": "hardcore",
-            "pos": "adjective",
-            "chinese": "硬核的；铁杆的"
-          }
-        ],
-        "synonyms": [
-          "central",
-          "key",
-          "fundamental"
-        ],
-        "antonyms": [
-          "peripheral",
-          "minor",
-          "outer"
-        ],
-        "confusables": [
-          "corpse"
-        ],
-        "history": "core 14 世纪见于英语，指水果的果心、果核，来源未有定论，一说与拉丁语 cor（心脏）同源，即『像心脏一样居于中心』；由果核义引申为任何事物的中心与最关键部分。",
-        "mnemonic": "苹果正中间的果核叫 core：抓住事物的 core，就是抓住它正中间、最要紧的那部分。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'core' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "形容词用法在职场里极高频（core business、core team）；名词用法从日常（apple core）到技术（CPU core）都通用。"
-        },
+        "translation": "核心的；最重要的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音带卷舌 r 为 kɔr。海报 IPA『koir』为误标，本卡已订正。",
+          "explanation": "Yes — 'core' as an adjective meaning central and most important is very common in American business, education, and fitness language.",
           "evidence": [
-            "美国公司文化高频词 core values",
-            "技术语境 CPU core / core feature"
+            "Business and school American English: 'core values', 'core business', 'core curriculum', 'core classes'.",
+            "Fitness: 'core strength', 'work your core' (the abdominal and back muscles).",
+            "As a noun: 'the core of the problem', 'an apple core', 'to the core'."
           ]
         },
+        "terms": [
+          {
+            "term": "core",
+            "chinese": "核心的；最重要的",
+            "ipa": "/kɔr/",
+            "originalMeaning": "As an adjective, most central and important, forming the basic part around which other things are organized. As a noun, the central part of something.",
+            "synonyms": [
+              "central",
+              "fundamental",
+              "main",
+              "key"
+            ],
+            "antonyms": [
+              "peripheral",
+              "secondary",
+              "marginal"
+            ],
+            "examples": [
+              "Honesty is one of our core values as a company.",
+              "The core problem isn't money; it's communication."
+            ],
+            "historicalEvolution": "Of uncertain origin, recorded from the late 14th century for the center of a fruit; it may come from Old French 'cuer' (heart) or Latin 'cor' (heart), though this is not certain. The adjective use ('core values') became common in the 20th century."
+          },
+          {
+            "term": "core values",
+            "chinese": "核心价值观",
+            "ipa": "/ˈkɔr ˈvæljuz/",
+            "originalMeaning": "The basic principles that guide a person's or an organization's behavior and decisions.",
+            "synonyms": [
+              "guiding principles",
+              "fundamental beliefs"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The company lists respect and transparency as its core values.",
+              "We disagree on politics, but we share the same core values."
+            ],
+            "historicalEvolution": "Popular in American management writing from the 1990s, especially after the book 'Built to Last' (1994)."
+          },
+          {
+            "term": "to the core",
+            "chinese": "彻头彻尾地；从根本上",
+            "ipa": "/tə ðə ˈkɔr/",
+            "originalMeaning": "Completely, all the way through; used for strong feelings or character traits.",
+            "synonyms": [
+              "through and through",
+              "completely",
+              "deeply"
+            ],
+            "antonyms": [
+              "superficially",
+              "on the surface"
+            ],
+            "examples": [
+              "She's a New Yorker to the core.",
+              "The news shook the town to the core."
+            ],
+            "historicalEvolution": "Uses the fruit image of the center; 'rotten to the core' is recorded from the 16th century, and Shakespeare used 'core' figuratively for the heart."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kɔr",
-          "fastIpa": "kɔr",
-          "notes": "单音节，美式结尾 r 卷舌收住；海报写成 koir 是误标，本卡订正为 kɔr。"
+          "slowIpa": "/kɔr/",
+          "fastIpa": "/kɔr/",
+          "carefulSpeakerGuide": "CORE: one syllable, an aspirated k (with a puff of air), the vowel of 'more', and a strong American r. It sounds exactly like 'corps'.",
+          "fastSpeechFeatures": [
+            "In 'core values', the r links smoothly into v with no pause.",
+            "In 'to the core', 'to the' reduces to 'tuh-thuh'."
+          ],
+          "intonationAndChunking": "Alone: CORE ↘. In 'CORE VALues ↘' both words carry stress, the second slightly more; 'a New YORker to the CORE ↘'.",
+          "keyDifference": "Finish with a clear American r; a Chinese 'kou' or a British 'kaw' without r changes how it sounds."
         },
-        "usageNotes": "⚠️ 海报 IPA 误标为 koir，已订正为 kɔr。本帖收的是『核心的』形容词/中心义，与《普拉提》主题里 core『核心肌群』的名词义不同：那是躯干肌群的专指义，搭配 core workout；本帖搭配是 core values / core issue，勿混用。"
+        "grammar": {
+          "structure": "Adjective (before nouns only); also countable noun",
+          "points": [
+            {
+              "label": "Adjective (attributive only)",
+              "excerpt": "core",
+              "explanation": "As an adjective, 'core' comes only before a noun: 'core values', 'a core issue'. You cannot say 'This value is core'; say 'This value is central'. It has no comparative form. As a noun: 'the core of + noun', 'an apple core', 'work your core'. Not the same as 'corps' (a group, pronounced identically)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up: a half-eaten red apple on a wooden kitchen table showing its core and seeds clearly, a hand reaching for it, soft natural window light. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kɔr/"
       }
     },
     {
       "id": "12",
       "word": "key",
       "chinese": "关键的",
-      "ipa": "ki",
+      "ipa": "/ki/",
       "image": "vocab/importance/12.webp",
       "analysis": {
-        "sense": "Most important; the factor or element that makes something work or succeed.",
-        "definition": "As an adjective, of crucial importance, as in a key factor or key player; as a noun, both the metal object that opens a lock and the thing that unlocks a solution.",
-        "examples": [
-          "Price is a key factor for most buyers.",
-          "She is a key member of the design team."
-        ],
-        "forms": [
-          "keys",
-          "keyed"
-        ],
-        "wordFamily": [
-          {
-            "word": "keyword",
-            "pos": "noun",
-            "chinese": "关键词"
-          },
-          {
-            "word": "keynote",
-            "pos": "noun",
-            "chinese": "主旨演讲"
-          }
-        ],
-        "synonyms": [
-          "crucial",
-          "central",
-          "essential"
-        ],
-        "antonyms": [
-          "minor",
-          "peripheral",
-          "unimportant"
-        ],
-        "confusables": [
-          "keyword",
-          "quay"
-        ],
-        "history": "源自古英语 cæg（钥匙），词义从实物钥匙自然引申：钥匙是『开锁的那一把、缺了进不了门』，所以 key 作形容词就是『起决定作用的、关键的』，名词还有『解题的关键』一义。",
-        "mnemonic": "key 本来就是钥匙：关键因素，就是能打开那把锁的唯一钥匙。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'key' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语书面都极高频，语气轻快不正式；会议里说 the key point 比 crucial 更随口。"
-        },
+        "translation": "关键的；最重要的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA ki: 与美式 ki 一致，本卡按美式长音规范记为 ki。",
+          "explanation": "Yes — 'key' as an adjective meaning most important is very common in American business, news, and sports talk ('a key player', 'key issues'), and as a noun in 'the key to'.",
           "evidence": [
-            "美国会议高频句 The key is... / a key takeaway",
-            "产品语境 key features（核心功能）"
+            "Common collocations: 'a key factor', 'a key role', 'key takeaways', 'key player'.",
+            "'The key to + noun or -ing' is everyday American speech: 'The key to good pizza is the dough'.",
+            "Informal American: 'low-key' (calm, understated) and 'lowkey' as slang for 'kind of'."
           ]
         },
+        "terms": [
+          {
+            "term": "key",
+            "chinese": "关键的；最重要的",
+            "ipa": "/ki/",
+            "originalMeaning": "As an adjective, of crucial importance; the main factor that makes something work. As a noun, something that provides access to a solution, besides a metal tool for opening locks.",
+            "synonyms": [
+              "crucial",
+              "main",
+              "central",
+              "vital"
+            ],
+            "antonyms": [
+              "minor",
+              "secondary",
+              "peripheral"
+            ],
+            "examples": [
+              "Communication is a key part of any good relationship.",
+              "She was a key player in getting the deal done."
+            ],
+            "historicalEvolution": "From Old English 'cǣg', of uncertain origin and with no clear relatives in other Germanic languages. The figurative sense of something that 'unlocks' a problem appeared in Middle English; the adjective use ('key figure') became common in the early 20th century."
+          },
+          {
+            "term": "the key to",
+            "chinese": "……的关键",
+            "ipa": "/ðə ˈki tə/",
+            "originalMeaning": "The thing that makes it possible to achieve or understand something.",
+            "synonyms": [
+              "the secret to",
+              "the trick to",
+              "the answer to"
+            ],
+            "antonyms": [
+              "obstacle to",
+              "barrier to"
+            ],
+            "examples": [
+              "The key to good barbecue is cooking it low and slow.",
+              "Consistency is the key to building any habit."
+            ],
+            "historicalEvolution": "The 'unlocking' metaphor goes back to Middle English; the pattern 'the key to success' is very common in American self-help and business writing."
+          },
+          {
+            "term": "key player",
+            "chinese": "关键人物；核心成员",
+            "ipa": "/ˈki ˈpleɪɚ/",
+            "originalMeaning": "A person or organization with an especially important role in a team, project, or industry.",
+            "synonyms": [
+              "central figure",
+              "major player",
+              "mainstay"
+            ],
+            "antonyms": [
+              "bit player",
+              "minor figure"
+            ],
+            "examples": [
+              "He's a key player on the defense, so his injury really hurts the team.",
+              "China is a key player in the global solar panel market."
+            ],
+            "historicalEvolution": "From sports usage in the 20th century, extended to business and politics."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ki",
-          "fastIpa": "ki",
-          "notes": "单音节长音 /i/，读满即可；与 quay 同音是冷知识，日常不用管。"
+          "slowIpa": "/ki/",
+          "fastIpa": "/ki/",
+          "carefulSpeakerGuide": "KEE: one syllable, aspirated k (a puff of air), and a long 'ee'. It sounds the same as 'quay' (a dock).",
+          "fastSpeechFeatures": [
+            "In 'the key to', 'to' reduces to 'tuh': 'thuh-KEE-tuh'.",
+            "Before a vowel, a light y-glide links: 'key issue' sounds like 'kee-yISH-oo'."
+          ],
+          "intonationAndChunking": "Alone: KEY ↘. In 'the KEY to sucCESS ↘' 'key' and 'success' both carry stress; in 'a KEY PLAYer ↘' both words carry stress.",
+          "keyDifference": "Make the k aspirated and the 'ee' long; an unaspirated k sounds like 'gee' to Americans."
         },
-        "usageNotes": "key 作名词的引申义很好用：The key to success is...（成功的关键是……）；形容词多在名词前：key factor / key player / key decision。key 作名词『钥匙』见《租房》主题。"
+        "grammar": {
+          "structure": "Adjective (before nouns only); also countable noun",
+          "points": [
+            {
+              "label": "Adjective (attributive only)",
+              "excerpt": "key",
+              "explanation": "As an adjective, 'key' comes only before a noun ('a key factor'); 'This factor is key' is also heard in informal American speech and business talk, but before a noun is safest. No comparative forms. As a noun: 'the key to + noun or -ing' (always 'to', not 'of': 'the key to success'). Plural: keys."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a soccer team huddled on a field around their captain, who is explaining the play with intense focus while teammates listen closely, late afternoon golden light. No text, letters, numbers, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ki/"
       }
     },
     {
       "id": "13",
       "word": "primary",
       "chinese": "首要的",
-      "ipa": "ˈpraɪˌmɛri",
+      "ipa": "/ˈpraɪˌmɛri/",
       "image": "vocab/importance/13.webp",
       "analysis": {
-        "sense": "First in order or importance; the main one, before all others.",
-        "definition": "Most important or earliest; used for a main goal, cause, or source, and in the US for the first stage of school and for party elections that choose candidates.",
-        "examples": [
-          "Our primary goal is to keep customers safe.",
-          "Lack of sleep was the primary cause of the accident."
-        ],
-        "forms": [
-          "primarily"
-        ],
-        "wordFamily": [
-          {
-            "word": "prime",
-            "pos": "adjective",
-            "chinese": "首要的；最好的"
-          },
-          {
-            "word": "primary school",
-            "pos": "noun",
-            "chinese": "小学"
-          }
-        ],
-        "synonyms": [
-          "main",
-          "principal",
-          "chief"
-        ],
-        "antonyms": [
-          "secondary",
-          "minor",
-          "backup"
-        ],
-        "confusables": [
-          "prime",
-          "preliminary"
-        ],
-        "history": "源自拉丁语 primarius（第一的、首要的），来自 primus（第一）；字面就是『排第一的』，所以 primary 的重要是顺序与地位上的第一。",
-        "mnemonic": "primary 里有 prim-（第一，如 prime）：排在第一位的，就是首要的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'primary' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "书面、正式口语高频（primary goal/source/concern）；美国语境还有 primary election（初选）这一政治高频义。"
-        },
+        "translation": "首要的；主要的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；⚠️ 海报 IPA 误写 prameri，本卡订正为 ˈpraɪˌmɛri。",
+          "status": "american",
+          "explanation": "Yes — 'primary' meaning first in importance is standard, slightly formal American English, and American English adds uniquely American senses: party 'primaries' and 'primary care'; it is pronounced PRY-mair-ee with a full third syllable.",
           "evidence": [
-            "美国新闻里的 primary election（党内初选）",
-            "职场搭配 primary responsibility / primary care doctor"
+            "American pronunciation /ˈpraɪˌmɛri/ keeps a secondary stress; British often says /ˈpraɪməri/.",
+            "'The primaries' and 'primary election' are central to US politics.",
+            "'Primary care doctor' (a general doctor) is American healthcare vocabulary; British English says 'GP'.",
+            "For the first stage of school Americans say 'elementary school', not 'primary school'."
           ]
         },
+        "terms": [
+          {
+            "term": "primary",
+            "chinese": "首要的；主要的",
+            "ipa": "/ˈpraɪˌmɛri/",
+            "originalMeaning": "First in importance; main. Also first in time or order, or basic and not derived from anything else.",
+            "synonyms": [
+              "main",
+              "chief",
+              "principal",
+              "foremost"
+            ],
+            "antonyms": [
+              "secondary",
+              "minor",
+              "subsidiary"
+            ],
+            "examples": [
+              "Our primary goal this quarter is to cut costs.",
+              "Smoking is the primary cause of lung cancer."
+            ],
+            "historicalEvolution": "From Latin 'primarius' (of the first rank), from 'primus' (first). In English from the 15th century; the American political sense 'primary election' dates from the late 19th century."
+          },
+          {
+            "term": "primary care",
+            "chinese": "初级医疗；基层医疗",
+            "ipa": "/ˈpraɪˌmɛri ˈkɛr/",
+            "originalMeaning": "Basic, everyday medical care from a general doctor who is the first point of contact and refers patients to specialists.",
+            "synonyms": [
+              "general practice",
+              "family medicine"
+            ],
+            "antonyms": [
+              "specialist care",
+              "specialty care"
+            ],
+            "examples": [
+              "You'll need a referral from your primary care doctor to see a dermatologist.",
+              "The clinic is trying to hire more primary care physicians."
+            ],
+            "historicalEvolution": "A healthcare term from the 1960s-70s in the US; 'primary care physician' (PCP) is standard American insurance vocabulary."
+          },
+          {
+            "term": "primary election",
+            "chinese": "初选",
+            "ipa": "/ˈpraɪˌmɛri ɪˈlɛkʃən/",
+            "originalMeaning": "In the US, an election in which members of a party choose that party's candidate for a later general election; often just 'the primary'.",
+            "synonyms": [
+              "primary",
+              "nominating contest"
+            ],
+            "antonyms": [
+              "general election"
+            ],
+            "examples": [
+              "She won the Democratic primary by a wide margin.",
+              "Turnout in primary elections is usually much lower than in November."
+            ],
+            "historicalEvolution": "Direct primary elections spread in the US during the Progressive Era (around 1900-1915) to give voters, rather than party bosses, the choice of candidates."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpraɪ ˌmɛ ri",
-          "fastIpa": "ˈpraɪˌmɛri",
-          "notes": "重音在第一音节 prai /praɪ/；海报写成 prameri，丢了 /aɪ/ 双元音，本卡已订正。"
+          "slowIpa": "/ˈpraɪ.ˌmɛ.ri/",
+          "fastIpa": "/ˈpraɪˌmɛri/",
+          "carefulSpeakerGuide": "PRY-mair-ee: three syllables, primary stress on the first, secondary on 'mair'. The first vowel is 'eye' (aɪ). Blend p and r with no vowel between them.",
+          "fastSpeechFeatures": [
+            "In very fast speech some Americans compress it to 'PRY-mree', but the full form is standard.",
+            "In 'primary care', the final 'ee' links straight into k."
+          ],
+          "intonationAndChunking": "Alone: PRImary ↘. In 'our PRImary GOAL ↘' both carry stress; in 'PRImary care' and 'the DEMocratic PRImary ↘' 'primary' stresses its first syllable.",
+          "keyDifference": "Keep the secondary stress on '-mar-' (ˌmɛ), as Americans do; and make 'pr' a cluster, not 'puh-rai'."
         },
-        "usageNotes": "⚠️ 海报 IPA 已订正。primary 与 principal 都译『主要的』：primary 强调顺序/层级第一（首要目标、第一手来源 primary source），principal 强调地位最高（最主要的人或原因）。"
+        "grammar": {
+          "structure": "Adjective (mostly before nouns); also countable noun 'a primary'",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "primary",
+              "explanation": "Usually before a noun ('the primary reason', 'primary colors'); after a linking verb it is less common ('Safety is primary'). Not graded with 'more' or 'very'. Noun: 'a primary', 'the primaries' (elections). Adverb: primarily ('primarily used for…'). Do not confuse 'primary school' (British) with the American 'elementary school'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: voters standing in private voting booths at a school gym polling place in the US, poll workers at a table in the background, soft fluorescent and window light. No legible text, letters, logos, signs, flags with writing, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpraɪˌmɛri/"
       }
     },
     {
       "id": "14",
       "word": "principal",
       "chinese": "主要的",
-      "ipa": "ˈprɪnsəpəl",
+      "ipa": "/ˈprɪnsəpɫ̩/",
       "image": "vocab/importance/14.webp",
       "analysis": {
-        "sense": "First in rank or importance; the main one — and, as a noun, the head of a school or a sum of money lent or invested.",
-        "definition": "Most important or main, as in the principal reason or principal city; as a noun it also means a school head in the US and the original amount of a loan.",
-        "examples": [
-          "The principal reason for the delay was bad weather.",
-          "Our principal office is in Seattle."
-        ],
-        "forms": [
-          "principally"
-        ],
-        "wordFamily": [
-          {
-            "word": "principle",
-            "pos": "noun",
-            "chinese": "原则；原理"
-          },
-          {
-            "word": "principal",
-            "pos": "noun",
-            "chinese": "校长；本金"
-          }
-        ],
-        "synonyms": [
-          "main",
-          "primary",
-          "chief"
-        ],
-        "antonyms": [
-          "minor",
-          "secondary",
-          "subordinate"
-        ],
-        "confusables": [
-          "principle"
-        ],
-        "history": "源自拉丁语 principalis（第一的、首要的），来自 princeps（首领、第一人）；本义是『居首位的』，名词义『校长、本金』都是从『首要的人/首要的那笔钱』派生出来的。",
-        "mnemonic": "principal 末尾是 pal（伙伴）：学校里地位首要的那位『伙伴』就是校长 principal——顺带把拼写也记住了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'principal' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "形容词义书面较常见；名词义在美国校园（校长）和金融（本金）里是日常高频，两个场景都要认得。"
-        },
+        "translation": "主要的；首要的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；海报 IPA 简写为 prinsapl，本卡按美式 ˈprɪnsəpəl 规范重标。",
+          "status": "american",
+          "explanation": "Yes — 'principal' meaning main is standard but formal American English, and as a noun Americans use it for the head of a school ('the principal's office'), where British English says 'head teacher'.",
           "evidence": [
-            "美国学校里的 school principal（校长）",
-            "贷款语境 the principal and interest（本金与利息）"
+            "Formal adjective: 'the principal reason', 'principal investigator' (in US research grants).",
+            "American schools: 'Go to the principal's office' is a classic phrase.",
+            "Finance: 'principal' is the original sum of a loan, as opposed to the interest.",
+            "Constantly confused with 'principle' (a rule or belief), which sounds identical."
           ]
         },
+        "terms": [
+          {
+            "term": "principal",
+            "chinese": "主要的；首要的",
+            "ipa": "/ˈprɪnsəpəl/",
+            "originalMeaning": "First in rank or importance; main. Formal register. As a noun: the head of a school (American), or the original amount of a loan or investment.",
+            "synonyms": [
+              "main",
+              "chief",
+              "primary",
+              "leading"
+            ],
+            "antonyms": [
+              "secondary",
+              "minor",
+              "subordinate"
+            ],
+            "examples": [
+              "The principal reason we moved was the schools.",
+              "Tourism is the principal source of income for the island."
+            ],
+            "historicalEvolution": "From Old French 'principal', from Latin 'principalis' (first, chief), from 'princeps' (first, leader), the same root as 'prince'. In English from the 13th century; the school sense is from 19th-century American usage, shortened from 'principal teacher'."
+          },
+          {
+            "term": "the principal's office",
+            "chinese": "校长办公室",
+            "ipa": "/ðə ˈprɪnsəpəlz ˈɔfɪs/",
+            "originalMeaning": "The office of a school's head, where students are sent when they are in trouble; a strong image in American school culture.",
+            "synonyms": [
+              "the head teacher's office (British)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He got sent to the principal's office for throwing food at lunch.",
+              "Being called into my boss's office feels like going to the principal's office."
+            ],
+            "historicalEvolution": "Common in American English since the late 19th century; widely used jokingly by adults for any feeling of being in trouble."
+          },
+          {
+            "term": "principal and interest",
+            "chinese": "本金和利息",
+            "ipa": "/ˈprɪnsəpəl ən ˈɪntrəst/",
+            "originalMeaning": "The original amount borrowed and the extra charge for borrowing it, together making up a loan payment.",
+            "synonyms": [
+              "the loan amount and finance charges"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our monthly mortgage payment covers principal and interest, plus taxes.",
+              "Extra payments go straight toward the principal."
+            ],
+            "historicalEvolution": "Banking usage since the 16th century, from 'principal' as the chief or original sum."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɪn sə pəl",
-          "fastIpa": "ˈprɪnsəpəl",
-          "notes": "三音节，重音在第一音节；与 principle 完全同音 /ˈprɪnsəpəl/，只能靠拼写和语境区分。"
+          "slowIpa": "/ˈprɪn.sə.pəl/",
+          "fastIpa": "/ˈprɪnsəpɫ̩/",
+          "carefulSpeakerGuide": "PRIN-suh-pul: three syllables, stress on the first. Short 'i' (ɪ) in the first syllable, weak schwas after it, and a dark l at the end. It sounds exactly like 'principle'.",
+          "fastSpeechFeatures": [
+            "The last syllable reduces to p plus a syllabic dark l: 'PRIN-suh-pl'.",
+            "In 'principal's office', the s links into the vowel: 'PRIN-suh-pl-ZAW-fis'."
+          ],
+          "intonationAndChunking": "Alone: PRINcipal ↘. In 'the PRINcipal REAson ↘' both words carry stress; 'sent to the PRINcipal's office ↘'.",
+          "keyDifference": "Spell by meaning, not sound: 'principal' (main, school head, money) versus 'principle' (rule); in speech, stress the first syllable and reduce the rest."
         },
-        "usageNotes": "经典易混：principal（主要的；校长；本金）与 principle（原则）同音同近形——记法是 principle 只作名词讲道理，principal 可以是人（校长）。本帖收形容词『主要的』义。"
+        "grammar": {
+          "structure": "Adjective (before nouns only); also countable noun",
+          "points": [
+            {
+              "label": "Adjective (attributive only)",
+              "excerpt": "principal",
+              "explanation": "As an adjective it appears before a noun ('the principal cause') and is not used after a linking verb or with 'more/very'. As a noun: 'the principal' (school head), 'the principal' (loan sum). Adverb: principally (mainly). Memory aid used in US schools: the principal is your 'pal'; a principle is a rule."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a middle-aged school principal in a blazer greeting young students as they arrive at an American elementary school entrance in the morning, backpacks and yellow school bus in the background, bright morning light. No text, letters, logos, signs, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈprɪnsəpɫ̩/"
       }
     },
     {
       "id": "15",
       "word": "dominant",
       "chinese": "主导的",
-      "ipa": "ˈdɑmɪnənt",
+      "ipa": "/ˈdɑmənənt̚/",
       "image": "vocab/importance/15.webp",
       "analysis": {
-        "sense": "Most powerful, noticeable, or influential; controlling or prevailing over the others.",
-        "definition": "More powerful or important than all others in a group or market; used for companies, players, ideas, and features that lead and set the direction.",
-        "examples": [
-          "Google is the dominant search engine in the US.",
-          "She has a dominant personality in meetings."
-        ],
-        "forms": [
-          "dominantly"
-        ],
-        "wordFamily": [
-          {
-            "word": "dominate",
-            "pos": "verb",
-            "chinese": "主导；支配"
-          },
-          {
-            "word": "dominance",
-            "pos": "noun",
-            "chinese": "主导地位；优势"
-          }
-        ],
-        "synonyms": [
-          "leading",
-          "main",
-          "prevailing"
-        ],
-        "antonyms": [
-          "minor",
-          "subordinate",
-          "weak"
-        ],
-        "confusables": [
-          "dominate",
-          "prominent"
-        ],
-        "history": "源自拉丁语 dominari（统治、做主），来自 dominus（主人）；字面是『当家做主的』，所以 dominant 的重要来自权力与影响力上的压倒性地位。",
-        "mnemonic": "dominant 里有 domin-（主人，如 dominion）：在场上当家做主的那一个，就是主导的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'dominant' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "商业、体育、学术语境高频（dominant player/market/position）；形容人性格时语气较强，指『强势』，需注意褒贬。"
-        },
+        "translation": "主导的；占优势的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 为英式长音思路，本卡按美式 ˈdɑmɪnənt 重标（首元音 /ɑ/）。",
+          "explanation": "Yes — 'dominant' is natural American English for the most powerful or influential member of a group, used in business, sports, science, and politics.",
           "evidence": [
-            "美国商业报道 a dominant position in the market",
-            "体育解说 a dominant performance"
+            "Common collocations: 'dominant position', 'dominant player', 'market-dominant'.",
+            "Sports commentary: 'a dominant performance', 'the most dominant team in the league'.",
+            "Biology and everyday talk: 'dominant gene', 'dominant hand' (the hand you write with)."
           ]
         },
+        "terms": [
+          {
+            "term": "dominant",
+            "chinese": "主导的；占优势的",
+            "ipa": "/ˈdɑmənənt/",
+            "originalMeaning": "More powerful, influential, or noticeable than others; controlling or prevailing over the rest of a group.",
+            "synonyms": [
+              "leading",
+              "prevailing",
+              "controlling",
+              "predominant"
+            ],
+            "antonyms": [
+              "minor",
+              "subordinate",
+              "secondary",
+              "recessive"
+            ],
+            "examples": [
+              "Google is still the dominant search engine in the US.",
+              "The team was dominant all season and lost only two games."
+            ],
+            "historicalEvolution": "From Latin 'dominantem', present participle of 'dominari' (to rule), from 'dominus' (lord, master). In English from the 15th century; the genetic sense comes from Gregor Mendel's work, translated in the early 20th century."
+          },
+          {
+            "term": "dominant hand",
+            "chinese": "惯用手",
+            "ipa": "/ˈdɑmənənt ˈhænd/",
+            "originalMeaning": "The hand a person naturally uses for writing and most tasks.",
+            "synonyms": [
+              "writing hand",
+              "preferred hand"
+            ],
+            "antonyms": [
+              "non-dominant hand",
+              "off hand"
+            ],
+            "examples": [
+              "Try brushing your teeth with your non-dominant hand.",
+              "She broke her wrist on her dominant hand, so she can't write for weeks."
+            ],
+            "historicalEvolution": "A 20th-century medical and psychology term that is now common in everyday American English."
+          },
+          {
+            "term": "dominant position",
+            "chinese": "主导地位；支配地位",
+            "ipa": "/ˈdɑmənənt pəˈzɪʃən/",
+            "originalMeaning": "A situation of controlling or leading a market, competition, or group.",
+            "synonyms": [
+              "leading position",
+              "upper hand",
+              "stronghold"
+            ],
+            "antonyms": [
+              "weak position",
+              "underdog status"
+            ],
+            "examples": [
+              "Regulators say the company abused its dominant position in the app market.",
+              "A late goal gave them a dominant position in the series."
+            ],
+            "historicalEvolution": "Common in 20th-century economics and antitrust law; 'abuse of a dominant position' is a legal term, especially in EU competition law."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɑ mɪ nənt",
-          "fastIpa": "ˈdɑmɪnənt",
-          "notes": "重音在第一音节；首音节美式读 /dɑ/，海报的 da: 是英式长音标法，本卡按美式改标。"
+          "slowIpa": "/ˈdɑ.mə.nənt/",
+          "fastIpa": "/ˈdɑmənənt̚/",
+          "carefulSpeakerGuide": "DAH-muh-nent: three syllables, stress on the first. American 'ah' (ɑ) in the first syllable; both following syllables are weak.",
+          "fastSpeechFeatures": [
+            "Unstressed vowels reduce to schwa: 'DAH-muh-nnt'.",
+            "The final t is often unreleased before a consonant: 'dominan(t) position'."
+          ],
+          "intonationAndChunking": "Alone: DOMinant ↘. In 'the DOMinant PLAYer ↘' both carry stress; in 'your DOMinant HAND ↘' 'hand' gets the final stress.",
+          "keyDifference": "Stress the first syllable and reduce the rest; 'do-MI-nant' with a stressed middle syllable is a common error."
         },
-        "usageNotes": "dominant 强调『压过其他所有对手』，比 major 多一层控制感；生物学里 dominant gene 是『显性基因』，是科学课固定搭配。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "dominant",
+              "explanation": "Can be graded: 'more dominant', 'the most dominant'. Before nouns ('a dominant force') and after linking verbs ('They were dominant'). Pattern: 'dominant in + area' ('dominant in the market'), 'dominant over + rival'. Word family: dominate (verb), dominance (noun), domination (control by force), predominant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a tall basketball player confidently driving past two defenders toward the hoop in a packed arena, opponents clearly outmatched, dramatic arena lighting. No text, letters, numbers, logos, scoreboards, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈdɑmənənt̚/"
       }
     },
     {
       "id": "16",
       "word": "momentous",
       "chinese": "重大的",
-      "ipa": "moʊˈmɛntəs",
+      "ipa": "/moʊˈmɛnəs/",
       "image": "vocab/importance/16.webp",
       "analysis": {
-        "sense": "Of great importance or consequence; an event or decision whose effects will be felt for a long time.",
-        "definition": "Very important and historic in effect; used for decisions, events, and changes that mark a turning point and matter far beyond the moment itself.",
-        "examples": [
-          "It was a momentous decision for the whole country.",
-          "Graduating from college was a momentous occasion for her family."
-        ],
-        "forms": [
-          "momentously"
-        ],
-        "wordFamily": [
-          {
-            "word": "moment",
-            "pos": "noun",
-            "chinese": "时刻；瞬间"
-          },
-          {
-            "word": "momentum",
-            "pos": "noun",
-            "chinese": "势头；动量"
-          }
-        ],
-        "synonyms": [
-          "historic",
-          "significant",
-          "consequential"
-        ],
-        "antonyms": [
-          "trivial",
-          "minor",
-          "everyday"
-        ],
-        "confusables": [
-          "momentum",
-          "momentary"
-        ],
-        "history": "源自 moment（重要性、时刻，来自拉丁语 momentum『运动、推动、短暂时间』）加 -ous；moment 在早期英语里本就有『分量、重要性』一义，momentous 就是『分量十足的』。",
-        "mnemonic": "momentous 是 moment 的『分量版』：不是每个 moment 都重大，分量压得住的那个才叫 momentous。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'momentous' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气庄重，多用于历史性事件、重大决定与仪式场合；日常小事用它会显得过度隆重，带一点新闻腔。"
-        },
+        "translation": "重大的；具有历史意义的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报把首音节写成 moo，本卡按美式双元音 moʊˈmɛntəs 重标。",
+          "explanation": "Yes — 'momentous' is natural American English for events and decisions with great, lasting consequences, but it is formal or literary and mostly used in news and speeches.",
           "evidence": [
-            "美国新闻里 a momentous decision / a momentous occasion",
-            "历史叙述中的固定褒义形容词"
+            "Typical collocations: 'a momentous occasion', 'a momentous decision', 'momentous changes'.",
+            "Common in news, political speeches, and wedding or graduation toasts.",
+            "In casual speech Americans say 'huge', 'big', or 'historic' instead."
           ]
         },
+        "terms": [
+          {
+            "term": "momentous",
+            "chinese": "重大的；具有历史意义的",
+            "ipa": "/moʊˈmɛntəs/",
+            "originalMeaning": "Of great importance or consequence, especially with effects that last far into the future. Formal register.",
+            "synonyms": [
+              "historic",
+              "monumental",
+              "pivotal",
+              "epoch-making"
+            ],
+            "antonyms": [
+              "trivial",
+              "insignificant",
+              "unimportant"
+            ],
+            "examples": [
+              "The moon landing was a momentous event in human history.",
+              "Getting married is a momentous decision, so take your time."
+            ],
+            "historicalEvolution": "Formed in the mid-17th century from 'moment' in its old sense of 'importance, weight' (as in 'of great moment') plus '-ous'. That older sense of 'moment' comes from Latin 'momentum' (movement, weight, importance)."
+          },
+          {
+            "term": "momentous occasion",
+            "chinese": "重大的时刻；意义非凡的场合",
+            "ipa": "/moʊˈmɛntəs əˈkeɪʒən/",
+            "originalMeaning": "An event of great personal or public importance, such as a wedding, graduation, or historic ceremony.",
+            "synonyms": [
+              "milestone",
+              "big day",
+              "historic moment"
+            ],
+            "antonyms": [
+              "everyday event"
+            ],
+            "examples": [
+              "The opening of the new bridge was a momentous occasion for the town.",
+              "We're gathered here today to celebrate a momentous occasion."
+            ],
+            "historicalEvolution": "A formal collocation common in English speeches and journalism since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "moʊ ˈmɛn təs",
-          "fastIpa": "moʊˈmɛntəs",
-          "notes": "重音在第二音节；首音节美式读 /moʊ/，不是海报的 moo 长音拼法，词尾弱读 /təs/。"
+          "slowIpa": "/moʊ.ˈmɛn.təs/",
+          "fastIpa": "/moʊˈmɛnəs/",
+          "carefulSpeakerGuide": "moh-MEN-tus: three syllables, stress on the second ('MEN'). The first syllable is 'moh' (oʊ), the last is a weak 'tus'.",
+          "fastSpeechFeatures": [
+            "After n, American speakers often drop the t: 'moh-MEN-us'.",
+            "The first syllable may weaken toward 'muh' in fast speech."
+          ],
+          "intonationAndChunking": "Alone: moMENtous ↘. In 'a moMENtous ocCAsion ↘' the main stress falls on both 'MEN' and 'CA'.",
+          "keyDifference": "Stress 'MEN', not 'MO'; it is easy to carry over the stress from 'MOment', but 'momentous' shifts it to the second syllable."
         },
-        "usageNotes": "momentous 只用于『有长远后果的大事』：a momentous decision 可以，a momentous lunch 就不对味。与 momentary（短暂的）拼写相近，意思完全不同，勿混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "momentous",
+              "explanation": "Before nouns ('a momentous day') and after linking verbs ('The decision was momentous'). Gradable: 'more momentous', 'the most momentous'. Usually describes events, decisions, changes, and days, not people or objects. Do not confuse with 'momentary' (lasting a moment) or 'momentum' (force of movement)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a large crowd in a city square at night celebrating a historic announcement, people hugging and raising their arms, some in tears of joy, warm streetlight and soft fireworks glow overhead. No text, letters, logos, banners, signs, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/moʊˈmɛnəs/"
       }
     },
     {
       "id": "17",
       "word": "central",
       "chinese": "主要的",
-      "ipa": "ˈsɛntrəl",
+      "ipa": "/ˈsɛntrɫ̩/",
       "image": "vocab/importance/17.webp",
       "analysis": {
-        "sense": "At the center; most important because everything else relates to it or depends on it.",
-        "definition": "In or near the center, and by extension most important; used for an issue, role, or figure that everything else connects to or revolves around.",
-        "examples": [
-          "Cost is a central issue in this debate.",
-          "She played a central role in the negotiations."
-        ],
-        "forms": [
-          "centrally"
-        ],
-        "wordFamily": [
-          {
-            "word": "center",
-            "pos": "noun",
-            "chinese": "中心"
-          },
-          {
-            "word": "centralize",
-            "pos": "verb",
-            "chinese": "集中；使中央集权"
-          }
-        ],
-        "synonyms": [
-          "core",
-          "main",
-          "key"
-        ],
-        "antonyms": [
-          "peripheral",
-          "minor",
-          "side"
-        ],
-        "confusables": [
-          "center",
-          "sentimental"
-        ],
-        "history": "源自拉丁语 centralis（中心的），来自 centrum（圆心，借自希腊语 kentron『尖点、圆规的支点』）；由『位置在中心』引申为『地位最主要』，因为中心的东西牵动全局。",
-        "mnemonic": "central 就是 center 的形容词：站在圆心上的议题，自然是主要的——四周的一切都围着它转。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'central' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都常用；central role/issue/point 是职场与写作里的稳妥搭配，比 core 更正式一点。"
-        },
+        "translation": "核心的；最重要的；中心的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；本帖 gloss 按海报作『主要的』，其位置义『中心的』同样通用，本卡在 sense 中一并点明。",
+          "explanation": "Yes — 'central' meaning most important because everything else connects to it is natural American English, common in news, academic, and business writing.",
           "evidence": [
-            "美国职场搭配 a central role / the central point",
-            "地名与机构名 Central Park / central bank"
+            "Common collocations: 'central to', 'a central role', 'a central figure', 'the central question'.",
+            "The basic sense 'at the center' appears in American place names and terms: 'Central Park', 'central air' (central air conditioning).",
+            "Slightly more formal than 'main' in the importance sense."
           ]
         },
+        "terms": [
+          {
+            "term": "central",
+            "chinese": "核心的；最重要的；中心的",
+            "ipa": "/ˈsɛntrəl/",
+            "originalMeaning": "Most important, because other things relate to it or depend on it; literally, located in or near the center.",
+            "synonyms": [
+              "main",
+              "key",
+              "core",
+              "principal"
+            ],
+            "antonyms": [
+              "peripheral",
+              "marginal",
+              "minor",
+              "secondary"
+            ],
+            "examples": [
+              "Family is central to everything she does.",
+              "Housing costs became the central issue in the mayor's race."
+            ],
+            "historicalEvolution": "From Latin 'centralis', from 'centrum' (center), from Greek 'kentron' (sharp point, the fixed point of a compass). It meant 'at the center' in English from the 17th century, and the figurative 'most important' sense soon followed."
+          },
+          {
+            "term": "central to",
+            "chinese": "对……至关重要；是……的核心",
+            "ipa": "/ˈsɛntrəl tə/",
+            "originalMeaning": "Of main importance for something; at its heart.",
+            "synonyms": [
+              "key to",
+              "fundamental to",
+              "essential to",
+              "at the heart of"
+            ],
+            "antonyms": [
+              "peripheral to",
+              "irrelevant to"
+            ],
+            "examples": [
+              "Teamwork is central to how we run the kitchen.",
+              "The idea of freedom is central to the novel."
+            ],
+            "historicalEvolution": "A standard prepositional pattern in English academic and journalistic prose since the 19th century."
+          },
+          {
+            "term": "central figure",
+            "chinese": "核心人物；中心人物",
+            "ipa": "/ˈsɛntrəl ˈfɪɡjɚ/",
+            "originalMeaning": "The most important person in an event, story, movement, or organization.",
+            "synonyms": [
+              "key figure",
+              "leading figure",
+              "protagonist"
+            ],
+            "antonyms": [
+              "minor figure",
+              "bit player"
+            ],
+            "examples": [
+              "She was a central figure in the civil rights movement in Alabama.",
+              "The coach became the central figure in the scandal."
+            ],
+            "historicalEvolution": "From art criticism, where the central figure is the main person in a painting, then extended to people in events since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛn trəl",
-          "fastIpa": "ˈsɛntrəl",
-          "notes": "重音在第一音节；美式读法里 tr 连读干脆，词尾 -tral 弱读 /trəl/。"
+          "slowIpa": "/ˈsɛn.trəl/",
+          "fastIpa": "/ˈsɛntrɫ̩/",
+          "carefulSpeakerGuide": "SEN-trul: two syllables, stress on the first. The 'tr' is one cluster, often sounding like 'chr'. End with a dark l, not a clear 'l' or 'o'.",
+          "fastSpeechFeatures": [
+            "'tr' is affricated so it sounds like 'chr': 'SEN-chrl'.",
+            "The last syllable becomes r plus a syllabic dark l."
+          ],
+          "intonationAndChunking": "Alone: CENtral ↘. In 'CENtral to EVerything ↘' and 'a CENtral FIGure ↘' the first syllable of 'central' carries stress.",
+          "keyDifference": "Do not add a vowel between t and r ('sen-tuh-ral'), and end with a dark l; Chinese speakers often say 'sen-chuo' with the l turned into a vowel."
         },
-        "usageNotes": "central 与 core 都可译『核心的/主要的』：central 偏『居中而牵动全局』，core 偏『最里层、最本质』。海报 gloss 作『主要的』，与 central 的引申义一致，予以保留。"
+        "grammar": {
+          "structure": "Adjective",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "central",
+              "explanation": "Before nouns ('a central role') and after linking verbs ('Cost is central'). Pattern: 'central to + noun'. Gradable when comparing importance ('more central to the plot'). Word family: center (American spelling; British 'centre'), centralize, centrally ('centrally located')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a grandmother sitting at the head of a long family dinner table on a holiday, surrounded by children and grandchildren who are turned toward her as she tells a story, warm indoor lamplight. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsɛntrɫ̩/"
       }
     },
     {
       "id": "18",
       "word": "urgent",
       "chinese": "紧急的",
-      "ipa": "ˈɝdʒənt",
+      "ipa": "/ˈɝdʒənt̚/",
       "image": "vocab/importance/18.webp",
       "analysis": {
-        "sense": "Needing immediate action or attention; important because time is short and delay has a cost.",
-        "definition": "Requiring quick action because of time pressure; used for matters, messages, and needs where waiting would make things worse.",
-        "examples": [
-          "I have an urgent message for the manager.",
-          "This is urgent — the server is down and customers can't log in."
-        ],
-        "forms": [
-          "urgently"
-        ],
-        "wordFamily": [
-          {
-            "word": "urgency",
-            "pos": "noun",
-            "chinese": "紧迫性"
-          },
-          {
-            "word": "urge",
-            "pos": "verb",
-            "chinese": "催促；强烈欲望"
-          }
-        ],
-        "synonyms": [
-          "pressing",
-          "critical",
-          "immediate"
-        ],
-        "antonyms": [
-          "unimportant",
-          "nonurgent",
-          "minor"
-        ],
-        "confusables": [
-          "urgency",
-          "emergent"
-        ],
-        "history": "源自拉丁语 urgere（催促、逼迫、压迫）；字面是『在背后推着你、逼你马上动』的力量，所以 urgent 的重要来自时间压力：不是分量大，而是拖不得。",
-        "mnemonic": "urgent 里有 urge（催促）：事情在背后一直催你，那就是紧急的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'urgent' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与职场都高频；邮件标题写 Urgent 要慎用，美国职场里滥用 urgent 会消耗信用，真急事才标。"
-        },
+        "translation": "紧急的；急迫的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；⚠️ 海报 IPA『strdsent』为完全误标，本卡订正为美式 ˈɝdʒənt（儿化 /ɝ/）。",
+          "explanation": "Yes — 'urgent' is standard American English for something that needs immediate action; American healthcare adds 'urgent care' for walk-in clinics.",
           "evidence": [
-            "美国职场邮件与工单标记 urgent",
-            "医疗分诊语境 urgent care（紧急护理）"
+            "'Urgent care' clinics are a distinct American institution, between a doctor's office and the ER.",
+            "Common collocations: 'urgent need', 'urgent message', 'an urgent call'.",
+            "In casual speech Americans often say 'It's kind of an emergency' or 'ASAP'."
           ]
         },
+        "terms": [
+          {
+            "term": "urgent",
+            "chinese": "紧急的；急迫的",
+            "ipa": "/ˈɝdʒənt/",
+            "originalMeaning": "Needing immediate action or attention, because delay would cause harm or loss; important because time is short.",
+            "synonyms": [
+              "pressing",
+              "time-sensitive",
+              "critical",
+              "high-priority"
+            ],
+            "antonyms": [
+              "nonurgent",
+              "low-priority",
+              "unimportant"
+            ],
+            "examples": [
+              "Sorry to interrupt, but there's an urgent call for you.",
+              "The town has an urgent need for more affordable housing."
+            ],
+            "historicalEvolution": "From French 'urgent', from Latin 'urgentem', present participle of 'urgere' (to press, push, drive). In English from the late 15th century."
+          },
+          {
+            "term": "urgent care",
+            "chinese": "急诊诊所；紧急护理",
+            "ipa": "/ˈɝdʒənt ˈkɛr/",
+            "originalMeaning": "In the US, a walk-in clinic that treats injuries and illnesses that need same-day care but are not life-threatening.",
+            "synonyms": [
+              "walk-in clinic",
+              "urgent care center"
+            ],
+            "antonyms": [
+              "emergency room",
+              "ER"
+            ],
+            "examples": [
+              "I went to urgent care for my sprained ankle instead of the ER.",
+              "The urgent care near us is open until 9 p.m."
+            ],
+            "historicalEvolution": "Urgent care centers spread in the US from the 1970s and 1980s as an alternative to crowded emergency rooms."
+          },
+          {
+            "term": "urgent need",
+            "chinese": "迫切需要",
+            "ipa": "/ˈɝdʒənt ˈnid/",
+            "originalMeaning": "A requirement that must be met very soon.",
+            "synonyms": [
+              "pressing need",
+              "dire need"
+            ],
+            "antonyms": [
+              "no rush"
+            ],
+            "examples": [
+              "There's an urgent need for blood donors this summer.",
+              "The report highlights an urgent need for teacher training."
+            ],
+            "historicalEvolution": "A frequent collocation in English news and appeals since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɝ dʒənt",
-          "fastIpa": "ˈɝdʒənt",
-          "notes": "单重音在第一音节，首音节是儿化元音 /ɝ/；海报写成 strdsent 与正确发音完全对不上，是本帖最严重的 IPA 误标。"
+          "slowIpa": "/ˈɝ.dʒənt/",
+          "fastIpa": "/ˈɝdʒənt̚/",
+          "carefulSpeakerGuide": "ER-jent: two syllables, stress on the first. Begin with a strong r-colored vowel (ɝ) as in 'her', then the 'j' sound (dʒ), then a weak 'ent'.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: 'ER-jn(t)'.",
+            "In 'urgent care', the t merges into k with no release."
+          ],
+          "intonationAndChunking": "Alone: URgent ↘. In 'an URgent CALL ↘' both words carry stress; in 'URgent care' the stress falls on 'urgent'.",
+          "keyDifference": "Start with a full American 'er' (ɝ); Chinese speakers often say 'uh-jent' or 'ar-jent' without r-coloring."
         },
-        "usageNotes": "⚠️ 海报 IPA 已订正（本帖误标最严重的一条）。注意区分：urgent 是『时间上拖不得』，与 important 的『分量大』不是一回事——美国职场常说 important but not urgent（重要但不紧急）。urgent care 是美国常见医疗机构类型，介于急诊室与普通门诊之间。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "urgent",
+              "explanation": "Gradable: 'more urgent', 'very urgent', 'increasingly urgent'. Before nouns ('an urgent matter') and after linking verbs ('It's urgent'). Patterns: 'It's urgent that + clause' (often with the base verb in formal American English: 'It's urgent that she call'), 'in urgent need of + noun'. Word family: urgency ('a sense of urgency'), urgently, urge (verb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: an office worker hurrying down a hallway holding a phone to her ear with a worried expression, colleagues turning to look, bright office lighting, sense of motion. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɝdʒənt̚/"
       }
     },
     {
       "id": "19",
       "word": "pivotal",
       "chinese": "关键的",
-      "ipa": "ˈpɪvətəl",
+      "ipa": "/ˈpɪvəɾɫ̩/",
       "image": "vocab/importance/19.webp",
       "analysis": {
-        "sense": "Of crucial importance; the point on which everything else turns or depends.",
-        "definition": "Central to the success or direction of something; used for moments, roles, and decisions that act as a turning point for everything that follows.",
-        "examples": [
-          "She played a pivotal role in the company's success.",
-          "The pivotal moment came in the final quarter of the game."
-        ],
-        "forms": [
-          "pivotally"
-        ],
-        "wordFamily": [
-          {
-            "word": "pivot",
-            "pos": "verb",
-            "chinese": "转向；以……为轴旋转"
-          },
-          {
-            "word": "pivot",
-            "pos": "noun",
-            "chinese": "支点；关键人物"
-          }
-        ],
-        "synonyms": [
-          "crucial",
-          "central",
-          "decisive"
-        ],
-        "antonyms": [
-          "minor",
-          "peripheral",
-          "unimportant"
-        ],
-        "confusables": [
-          "pivot",
-          "pilot"
-        ],
-        "history": "源自 pivot（支点、轴心，来自法语 pivot，更早来源未有定论）；字面是『杠杆的支点』——支点虽小，整根杠杆都绕它转，所以 pivotal 指『一动而动全局』的那种关键。",
-        "mnemonic": "pivot 是杠杆的支点：pivotal 就是那个小小的支点，位置一变，全局都跟着转。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'pivotal' in bold black type, with its phonetic transcription and the Chinese translation beneath it, centered around the theme of importance.",
-        "register": {
-          "level": "中性",
-          "explanation": "书面与职场评价里常见，语气比 key 更正式、更有分量；体育与创业语境（pivot 作『转型』）里尤其活跃。"
-        },
+        "translation": "关键的；起决定性作用的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 用简化拼法，本卡按标准美式 ˈpɪvətəl 重标。",
+          "explanation": "Yes — 'pivotal' is natural American English for a moment, role, or decision on which later events turn; it is somewhat formal and very common in journalism and sports writing.",
           "evidence": [
-            "美国职场评价 a pivotal role / a pivotal moment",
-            "创业语境 pivot（业务转型）与 pivotal 同根"
+            "Typical collocations: 'a pivotal role', 'a pivotal moment', 'a pivotal game', 'pivotal year'.",
+            "Implies a turning point, which 'important' alone does not.",
+            "Related business jargon: to 'pivot' (change direction), common in American startup talk."
           ]
         },
+        "terms": [
+          {
+            "term": "pivotal",
+            "chinese": "关键的；起决定性作用的",
+            "ipa": "/ˈpɪvətəl/",
+            "originalMeaning": "Of crucial importance because other things turn on or depend on it, like a turning point; literally, relating to a pivot, the pin on which something turns.",
+            "synonyms": [
+              "crucial",
+              "decisive",
+              "critical",
+              "key"
+            ],
+            "antonyms": [
+              "minor",
+              "peripheral",
+              "unimportant"
+            ],
+            "examples": [
+              "Her internship turned out to be pivotal in shaping her career.",
+              "That third-quarter interception was the pivotal play of the game."
+            ],
+            "historicalEvolution": "From 'pivot', borrowed from French 'pivot' (a pin or hinge), of uncertain origin. The adjective dates from the 19th century; the figurative 'turning point' sense became dominant in the 20th."
+          },
+          {
+            "term": "pivotal role",
+            "chinese": "关键作用；举足轻重的角色",
+            "ipa": "/ˈpɪvətəl ˈroʊl/",
+            "originalMeaning": "A part in an event or process without which it would have gone differently.",
+            "synonyms": [
+              "key role",
+              "crucial role",
+              "central role",
+              "instrumental role"
+            ],
+            "antonyms": [
+              "minor role",
+              "supporting role"
+            ],
+            "examples": [
+              "Teachers played a pivotal role in getting the new law passed.",
+              "The bass player had a pivotal role in the band's early sound."
+            ],
+            "historicalEvolution": "A very common modern collocation in journalism and biographies from the 20th century."
+          },
+          {
+            "term": "pivotal moment",
+            "chinese": "关键时刻；转折点",
+            "ipa": "/ˈpɪvətəl ˈmoʊmənt/",
+            "originalMeaning": "A point in time when the direction of events changes decisively.",
+            "synonyms": [
+              "turning point",
+              "watershed",
+              "crucial moment"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Moving to New York was a pivotal moment in my life.",
+              "Historians see the election as a pivotal moment for the country."
+            ],
+            "historicalEvolution": "Common in American journalism and history writing since the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɪ və təl",
-          "fastIpa": "ˈpɪvətəl",
-          "notes": "重音在第一音节；中间 və 弱读，三音节轻快带过，不要逐字重读。"
+          "slowIpa": "/ˈpɪ.və.təl/",
+          "fastIpa": "/ˈpɪvəɾɫ̩/",
+          "carefulSpeakerGuide": "PIV-uh-tul: three syllables, stress on the first. Short 'i' (ɪ), a real v with teeth on the lip, and a weak ending.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: 'PIV-uh-dl'.",
+            "The final l is dark and syllabic."
+          ],
+          "intonationAndChunking": "Alone: PIVotal ↘. In 'a PIVotal ROLE ↘' and 'a PIVotal MOment ↘' the first syllable of 'pivotal' carries stress.",
+          "keyDifference": "Use v, not w, and flap the t; and do not stress the second syllable ('pi-VO-tal'), a common error by analogy with 'total'."
         },
-        "usageNotes": "pivotal 与 crucial 接近：crucial 强调『成败在此一举』，pivotal 强调『方向在此一转』。科技公司说的 pivot（转型）正是同一词根，理解了支点画面，两个词一起记住。"
+        "grammar": {
+          "structure": "Adjective (mostly ungradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "pivotal",
+              "explanation": "Before nouns ('a pivotal decision') and after linking verbs ('Her vote was pivotal'). Patterns: 'pivotal in + -ing/noun' ('pivotal in winning the case'), 'pivotal to + noun'. Usually not graded with 'very'. Related: pivot (noun and verb, 'to pivot' = change strategy), pivotally (rare)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young woman standing at a fork in a forest trail at sunrise, looking down one path with a thoughtful, decisive expression, backpack on, soft golden light through the trees. No text, letters, logos, signs, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpɪvəɾɫ̩/"
       }
     }
   ]

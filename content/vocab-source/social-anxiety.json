@@ -10,1319 +10,1726 @@
   "words": [
     {
       "analysis": {
+        "translation": "避免；回避；躲开",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'avoid' is a core, neutral American word for staying away from people, places or situations and for preventing something from happening.",
           "evidence": [
-            "美国职场与日常高频搭配 avoid eye contact、avoid small talk",
-            "美国心理自助内容里描述社交焦虑行为的常用词"
-          ],
-          "explanation": "美英完全通用，是两地描述社交回避的高频核心动词。",
-          "status": "shared"
+            "Everyday uses: 'avoid eye contact', 'avoid crowds', 'avoid traffic'.",
+            "In casual speech Americans often use 'stay away from' or 'dodge' for people: 'I've been dodging his calls.'",
+            "It is equally common in British English."
+          ]
         },
-        "antonyms": [
-          "face",
-          "seek",
-          "confront"
-        ],
-        "confusables": [
-          "evade",
-          "void"
-        ],
-        "definition": "To deliberately stay away from a person, place, or situation, or to prevent something from happening by acting in time.",
-        "examples": [
-          "He avoids eye contact when he has to talk to strangers.",
-          "She left the party early to avoid running into her ex."
-        ],
-        "forms": [
-          "avoids",
-          "avoided",
-          "avoiding"
-        ],
-        "history": "源自古法语 evuider（清空、离开），由 es-（出）加 vuide（空的）构成；本义是『把自己从某处清空出去』，引申为躲开、避免——避开的画面，就是让自己从那个场合里抽身而空。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Avoid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "avoid 里有 void（空无）：把日程里那一格『空出来』、坚决不去碰，就是 avoid——躲开就是给自己制造一个空位。",
-        "pronunciation": {
-          "fastIpa": "əˈvɔɪd",
-          "notes": "重音在第二音节；oi 读双元音 /ɔɪ/，要滑到位，别读成单音。",
-          "slowIpa": "ə ˈvɔɪd"
-        },
-        "register": {
-          "explanation": "日常口语和正式书面语都通用，是描述社交回避行为时最中性的动词。",
-          "level": "中性"
-        },
-        "sense": "To stay away from someone or something on purpose; to keep yourself from doing something uncomfortable.",
-        "synonyms": [
-          "evade",
-          "dodge",
-          "steer clear of"
-        ],
-        "usageNotes": "社恐语境的高频搭配：avoid eye contact（躲避眼神接触）、avoid crowds、avoid small talk。语法上 avoid 后接动名词：avoid talking to strangers，别说 avoid to talk。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "回避；躲避",
-            "pos": "noun",
-            "word": "avoidance"
+            "term": "avoid",
+            "chinese": "避免；回避",
+            "ipa": "/əˈvɔɪd/",
+            "originalMeaning": "To keep away from someone or something on purpose, or to keep yourself from doing something; also, to prevent something bad from happening. Neutral register.",
+            "synonyms": [
+              "steer clear of",
+              "dodge",
+              "shun",
+              "sidestep",
+              "evade"
+            ],
+            "antonyms": [
+              "seek out",
+              "face",
+              "confront",
+              "approach"
+            ],
+            "examples": [
+              "She takes the stairs to avoid running into her ex in the elevator.",
+              "Leave before four if you want to avoid rush-hour traffic."
+            ],
+            "historicalEvolution": "From Anglo-Norman avoider, from Old French esvuidier 'to empty out', based on vuide 'empty'. In Middle English it meant to empty or withdraw, and the sense 'keep away from' developed from 'leave a place empty'."
           },
           {
-            "chinese": "可避免的",
-            "pos": "adjective",
-            "word": "avoidable"
+            "term": "avoid eye contact",
+            "chinese": "避免眼神接触",
+            "ipa": "/əˈvɔɪd ˈaɪ ˌkɑntækt/",
+            "originalMeaning": "To deliberately not look someone in the eye, often because of shyness, guilt, discomfort or anxiety.",
+            "synonyms": [
+              "look away",
+              "look down",
+              "avert one's eyes"
+            ],
+            "antonyms": [
+              "make eye contact",
+              "look someone in the eye"
+            ],
+            "examples": [
+              "He tends to avoid eye contact when he's nervous, which people mistake for rudeness.",
+              "I avoided eye contact with the server so she wouldn't think I was ready to order."
+            ],
+            "historicalEvolution": "'Eye contact' is a twentieth-century term from psychology and communication studies, widespread from the 1960s. 'Avoid eye contact' became a standard phrase in talk about body language and social anxiety."
           },
           {
-            "chinese": "不可避免的",
-            "pos": "adjective",
-            "word": "unavoidable"
+            "term": "avoid like the plague",
+            "chinese": "像躲瘟疫一样躲避",
+            "ipa": "/əˈvɔɪd laɪk ðə ˈpleɪɡ/",
+            "originalMeaning": "To stay away from someone or something as completely as possible because you strongly dislike or fear it. Informal and emphatic.",
+            "synonyms": [
+              "steer well clear of",
+              "shun",
+              "run from"
+            ],
+            "antonyms": [
+              "seek out",
+              "embrace"
+            ],
+            "examples": [
+              "I avoid office parties like the plague.",
+              "Most locals avoid that tourist strip like the plague in July."
+            ],
+            "historicalEvolution": "The comparison with avoiding the plague, a deadly epidemic disease, is old; similar wording appears in English from at least the 1500s. Today the object usually goes between the verb and 'like': 'avoid it like the plague'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈvɔɪd/",
+          "fastIpa": "/əˈvɔɪd/",
+          "carefulSpeakerGuide": "Two syllables: uh-VOID, stress on the second. The first syllable is a weak schwa. Make a real v with the top teeth on the lower lip, not a w. The vowel is 'oy' as in 'boy'.",
+          "fastSpeechFeatures": [
+            "Before a consonant, as in 'avoid traffic', the final d is unreleased.",
+            "Before a vowel, the d links forward: 'avoid it' sounds like 'uh-VOY-dit'."
+          ],
+          "intonationAndChunking": "In 'I aVOID it like the PLAGUE', the beats fall on VOID and PLAGUE, with the main fall on PLAGUE.",
+          "keyDifference": "Keep the first syllable a quick 'uh' and make a true v: uh-VOID, not 'a-WOID'."
+        },
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Verb + -ing",
+              "excerpt": "avoid",
+              "explanation": "'Avoid' takes a noun or an -ing form, never a to-infinitive: 'avoid talking to him', not 'avoid to talk'. Forms: avoids, avoided, avoiding. Noun: avoidance. Adjectives: avoidable, unavoidable, avoidant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman at a crowded office party standing at the edge of the room, eyes on her phone and shoulders turned away as a coworker approaches, warm indoor lighting, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/əˈvɔɪd/"
       },
       "chinese": "避免；躲避",
       "id": "01",
       "image": "vocab/social-anxiety/01.webp",
-      "ipa": "əˈvɔɪd",
+      "ipa": "/əˈvɔɪd/",
       "word": "avoid"
     },
     {
       "analysis": {
+        "translation": "内向的人",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'introvert' is very common in present-day American English, both in psychology and in everyday self-description, often without any negative tone.",
           "evidence": [
-            "美国职场性格话题的高频自称 I'm an introvert",
-            "MBTI 等性格测试在美国日常对话中的常用词"
-          ],
-          "explanation": "美英完全通用；性格分类义由心理学传入日常英语，两地用法一致。",
-          "status": "shared"
+            "Americans readily say 'I'm an introvert' to explain needing quiet time after social events.",
+            "It is a staple of US workplace and personality-test talk, such as the Myers-Briggs 'I' versus 'E'.",
+            "Americans also use 'introverted' as the adjective: 'She's pretty introverted.'",
+            "Popular usage often blurs it with 'shy', but careful speakers distinguish them: introverts recharge alone, shy people fear judgment."
+          ]
         },
-        "antonyms": [
-          "extrovert",
-          "social butterfly"
-        ],
-        "confusables": [
-          "introverted",
-          "shy"
-        ],
-        "definition": "A quiet, inward-focused person who recharges by spending time alone; in psychology, the opposite of an extrovert.",
-        "examples": [
-          "As an introvert, he needs an hour alone after a big team lunch.",
-          "Introverts can be great presenters — they just need time to recharge afterward."
-        ],
-        "forms": [
-          "introverts",
-          "introverted"
-        ],
-        "history": "源自拉丁语 intro（向内）加 vertere（转向）：字面是『朝内转的人』；20 世纪经心理学家荣格推广后进入日常英语，成为描述性格取向的核心词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Introvert' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "intro- 是『向内』（introduce 把人带进来同根）：能量朝内收、靠独处充电的人，就是 introvert。",
-        "pronunciation": {
-          "fastIpa": "ˈɪntrəvɝt",
-          "notes": "重音在第一音节；美式词尾 -vert 带儿化元音 /ɝ/，海报标的英式长音读法已订正。",
-          "slowIpa": "ˈɪn trə vɝt"
-        },
-        "register": {
-          "explanation": "性格话题的标准词，日常对话、职场性格讨论和心理学语境都通用，无贬义。",
-          "level": "中性"
-        },
-        "sense": "A person who feels most comfortable alone or in small groups and gets drained by a lot of social interaction.",
-        "synonyms": [
-          "homebody"
-        ],
-        "usageNotes": "⚠️ 海报 gloss 写成『内向的』，但 introvert 主要是名词『内向的人』；作形容词要用 introverted。另注意：内向 ≠ 害羞——introvert 说的是精力模式（社交耗电快），不等于害怕社交，与 shy 要分开。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "内向（性格）",
-            "pos": "noun",
-            "word": "introversion"
-          },
-          {
-            "chinese": "内向的",
-            "pos": "adjective",
-            "word": "introverted"
-          },
-          {
-            "chinese": "外向的人",
-            "pos": "noun",
-            "word": "extrovert"
+            "term": "introvert",
+            "chinese": "内向的人",
+            "ipa": "/ˈɪntrəˌvɝt/",
+            "originalMeaning": "A person whose energy is directed inward, who tends to prefer solitude or small groups and finds a lot of social interaction draining. Neutral; from psychology, now everyday.",
+            "synonyms": [
+              "quiet type",
+              "homebody",
+              "loner"
+            ],
+            "antonyms": [
+              "extrovert",
+              "social butterfly"
+            ],
+            "examples": [
+              "As an introvert, I need a quiet evening at home after a full day of meetings.",
+              "Many introverts are great public speakers; they just need time to recharge afterward."
+            ],
+            "historicalEvolution": "From Latin intro- 'inward' and vertere 'to turn'; the verb 'introvert', meaning to turn inward, appears in English in the 1600s. The personality sense comes from the psychologist Carl Jung, whose German terms for introversion and extraversion spread in the 1910s and 1920s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɪn.trə.ˌvɝt/",
+          "fastIpa": "/ˈɪntrəvɝt/",
+          "carefulSpeakerGuide": "Three syllables: IN-truh-vurt, main stress on the first, lighter stress on the last. The middle syllable is a weak schwa. The last syllable has the r-colored vowel of 'hurt' and a real v.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased or a glottal stop: 'IN-truh-vur'.",
+            "The middle vowel reduces to a schwa: /trə/."
+          ],
+          "intonationAndChunking": "In 'I'm an INtrovert', the main stress and fall land on IN.",
+          "keyDifference": "Stress the first syllable, IN-truh-vurt, and make the last vowel r-colored, as in 'hurt'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "introvert",
+              "explanation": "Takes an article and a plural: 'an introvert', 'introverts'. It can also be used before another noun: 'introvert problems'. Adjective: introverted. Noun for the trait: introversion. Opposite: extrovert, also spelled extravert in psychology."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man curled up in an armchair by a rainy window with a book and a mug of tea, a quiet cozy apartment, warm lamp light, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈɪntrəvɝt/"
       },
       "chinese": "内向的人",
       "id": "02",
       "image": "vocab/social-anxiety/02.webp",
-      "ipa": "ˈɪntrəvɝt",
+      "ipa": "/ˈɪntrəvɝt/",
       "word": "introvert"
     },
     {
       "analysis": {
+        "translation": "害羞的；腼腆的；怕生的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'shy' is the basic everyday American word for feeling nervous and uncomfortable around other people, especially strangers.",
           "evidence": [
-            "美国人招呼新人的固定说法 Don't be shy",
-            "美国日常对话中描述孩子和同事性格的高频词"
-          ],
-          "explanation": "美英完全通用，是两地共同的默认『害羞』词。",
-          "status": "shared"
+            "Everyday uses: 'a shy kid', 'Don't be shy!', 'shy around strangers'.",
+            "The phrasal verb 'shy away from' is very common for avoiding something difficult.",
+            "Compounds like 'camera-shy' and 'gun-shy' are familiar in American speech."
+          ]
         },
-        "antonyms": [
-          "outgoing",
-          "confident",
-          "bold"
-        ],
-        "confusables": [
-          "bashful",
-          "ashamed"
-        ],
-        "definition": "Feeling tense and self-conscious when meeting or talking to people, so that you hold back instead of joining in.",
-        "examples": [
-          "She's shy around new coworkers, but she opens up once she knows people.",
-          "Don't be shy — come join us for lunch."
-        ],
-        "forms": [
-          "shyer",
-          "shyest",
-          "shyly"
-        ],
-        "history": "源自古英语 sceoh（易受惊的，最初形容马匹受惊躲闪），本义是『一惊就躲』；用到人身上，就是见人紧张、往后缩的那种害羞。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Shy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "shy 的画面是一匹受惊的小马：人一靠近就往后躲——害羞就是这种本能的躲闪反应。",
-        "pronunciation": {
-          "fastIpa": "ʃaɪ",
-          "notes": "只有一个音节；sh 读 /ʃ/，整体和 my 的尾音同韵，别和 sigh 混读。",
-          "slowIpa": "ʃaɪ"
-        },
-        "register": {
-          "explanation": "最日常的害羞说法，口语里天天用；书面正式场合可用 reserved 或 timid 替代。",
-          "level": "日常口语"
-        },
-        "sense": "Nervous and uncomfortable around other people, especially strangers; not confident in social situations.",
-        "synonyms": [
-          "timid",
-          "bashful",
-          "reserved"
-        ],
-        "usageNotes": "shy 强调面对人时的紧张退缩；和 introvert 的区别是：introvert 是精力模式，shy 是情绪反应。be shy about doing something 表示『不好意思做某事』。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "害羞；腼腆",
-            "pos": "noun",
-            "word": "shyness"
+            "term": "shy",
+            "chinese": "害羞的；腼腆的",
+            "ipa": "/ʃaɪ/",
+            "originalMeaning": "Nervous, timid and uncomfortable in the company of other people, especially strangers, so that you hold back from talking or joining in. Neutral, everyday register.",
+            "synonyms": [
+              "bashful",
+              "timid",
+              "reserved",
+              "self-conscious",
+              "retiring"
+            ],
+            "antonyms": [
+              "outgoing",
+              "confident",
+              "bold",
+              "extroverted"
+            ],
+            "examples": [
+              "Our daughter is shy at first, but give her ten minutes and she won't stop talking.",
+              "He was too shy to ask her to dance, so he just stood by the snack table."
+            ],
+            "historicalEvolution": "From Old English scēoh 'timid, easily startled', used especially of horses. The sense of being nervous around people developed in Middle English and is now the main meaning."
+          },
+          {
+            "term": "shy away from",
+            "chinese": "回避；退缩",
+            "ipa": "/ˈʃaɪ əˌweɪ frəm/",
+            "originalMeaning": "To avoid doing or dealing with something because you are nervous, afraid or unwilling. Neutral register; very common in news and conversation.",
+            "synonyms": [
+              "avoid",
+              "steer clear of",
+              "back away from",
+              "duck"
+            ],
+            "antonyms": [
+              "face",
+              "tackle",
+              "embrace",
+              "take on"
+            ],
+            "examples": [
+              "She never shies away from tough questions in interviews.",
+              "Don't shy away from asking for help when you're new."
+            ],
+            "historicalEvolution": "From the verb 'shy', used of a horse that jumps back in fright, recorded from the 1600s. 'Shy away from' extended that image to people avoiding something unpleasant."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ʃaɪ/",
+          "fastIpa": "/ʃaɪ/",
+          "carefulSpeakerGuide": "One syllable: SHY. Round the lips for 'sh', not a thin 's' or the Mandarin 'x' sound. The vowel is a full 'eye' glide.",
+          "fastSpeechFeatures": [
+            "In 'shy away from', the vowel links into 'away' with a light y glide: /ʃaɪjəˈweɪ/.",
+            "'From' weakens to /frəm/ in the phrasal verb."
+          ],
+          "intonationAndChunking": "In 'she's SHY aROUND STRANgers', the main stress lands on STRAN; in 'SHY aWAY from it', the beats fall on SHY and WAY.",
+          "keyDifference": "Use a rounded English 'sh' with pushed-out lips, distinct from 's' and from Mandarin x."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "shy",
+              "explanation": "Used before a noun (a shy smile) or after a linking verb (he's shy). Comparison: shyer, shyest (also shier, shiest). Adverb: shyly. Noun: shyness. Common patterns: 'shy around' or 'shy with' people, 'shy about' doing something. As a verb: 'shy away from'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small girl half hiding behind her mother's legs at a backyard birthday party, peeking shyly at other children playing, natural afternoon light, medium shot at child height; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ʃaɪ/"
       },
       "chinese": "害羞的",
       "id": "03",
       "image": "vocab/social-anxiety/03.webp",
-      "ipa": "ʃaɪ",
+      "ipa": "/ʃaɪ/",
       "word": "shy"
     },
     {
       "analysis": {
+        "translation": "尴尬的；别扭的；不自在的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'awkward' is used constantly in present-day American English for uncomfortable social moments; casual reactions like 'that's awkward' and 'don't make it awkward' are especially frequent in American speech, though the word itself is shared with British English.",
           "evidence": [
-            "awkward silence 是美式口语的固定搭配",
-            "美剧社交场景中形容冷场和窘境的常用词"
-          ],
-          "explanation": "美英通用；社交尴尬义在两地都是最常用义项，美式口语尤为高频。",
-          "status": "shared"
+            "Everyday phrases: 'an awkward silence', 'an awkward moment', 'so awkward'.",
+            "Young Americans use 'awkward' as a one-word reaction to an embarrassing moment.",
+            "It also means clumsy in movement or inconvenient: 'an awkward angle', 'an awkward time to call'."
+          ]
         },
-        "antonyms": [
-          "comfortable",
-          "smooth",
-          "graceful"
-        ],
-        "confusables": [
-          "backward",
-          "clumsy"
-        ],
-        "definition": "Describing a moment, silence, or interaction that feels uncomfortable and embarrassing; also used for clumsy, ungraceful movement.",
-        "examples": [
-          "There was an awkward silence after his joke fell flat.",
-          "I felt awkward standing alone at the party, not knowing anyone."
-        ],
-        "forms": [
-          "awkwardly",
-          "awkwardness"
-        ],
-        "history": "由 awk（笨拙的、反着的，源自古诺斯语 afugr『背向的』）加 -ward（朝向）构成，字面是『朝反方向去』；做事拧巴、场面拧巴，都归这个词管。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Awkward' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "awk- 是『反着来』：awkward 的场面就是一切都拧着来——话接不上、站也不是坐也不是，浑身不对劲。",
-        "pronunciation": {
-          "fastIpa": "ˈɔkwɚd",
-          "notes": "重音在第一音节；美式词尾 -ward 读儿化的 /wɚd/，海报标的英式长音 /ɔː/ 已按美式订正。",
-          "slowIpa": "ˈɔ kwɚd"
-        },
-        "register": {
-          "explanation": "美式日常口语描述社交场面的核心词，美剧和日常对话里出现频率极高。",
-          "level": "日常口语"
-        },
-        "sense": "Making you feel embarrassed and uncomfortable, especially in social situations where you don't know what to say or do.",
-        "synonyms": [
-          "uncomfortable",
-          "embarrassing",
-          "uneasy"
-        ],
-        "usageNotes": "⚠️ 海报 gloss 只写『笨拙的』；在社恐语境里 awkward 主要指『尴尬的、不自在的』（awkward silence = 尴尬的沉默），形容动作笨拙只是另一个义项，本卡按社交义收录。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "尴尬；笨拙",
-            "pos": "noun",
-            "word": "awkwardness"
+            "term": "awkward",
+            "chinese": "尴尬的；不自在的",
+            "ipa": "/ˈɔkwɚd/",
+            "originalMeaning": "Causing or feeling embarrassment and discomfort in a social situation; also clumsy and ungraceful, or inconvenient and hard to handle. Neutral, very common.",
+            "synonyms": [
+              "uncomfortable",
+              "embarrassing",
+              "uneasy",
+              "clumsy",
+              "cringey"
+            ],
+            "antonyms": [
+              "comfortable",
+              "relaxed",
+              "smooth",
+              "graceful"
+            ],
+            "examples": [
+              "There was an awkward pause when she asked who had eaten her leftovers.",
+              "I always feel awkward at parties where I don't know anyone."
+            ],
+            "historicalEvolution": "From Middle English awk, 'backhanded, turned the wrong way', from Old Norse afugr, plus -ward 'in the direction of'. It first meant 'in the wrong direction', then 'clumsy' by the 1500s, and later 'embarrassing, uncomfortable'."
+          },
+          {
+            "term": "awkward silence",
+            "chinese": "尴尬的沉默",
+            "ipa": "/ˈɔkwɚd ˈsaɪləns/",
+            "originalMeaning": "A pause in conversation that makes everyone uncomfortable because nobody knows what to say next.",
+            "synonyms": [
+              "uncomfortable silence",
+              "dead air",
+              "lull"
+            ],
+            "antonyms": [
+              "easy conversation",
+              "comfortable silence"
+            ],
+            "examples": [
+              "After his joke fell flat, there was a long awkward silence.",
+              "I asked about her job to fill the awkward silence in the elevator."
+            ],
+            "historicalEvolution": "A natural collocation of 'awkward' in its social sense with 'silence', common from the 1800s on and now a stock phrase in everyday talk."
+          },
+          {
+            "term": "make it awkward",
+            "chinese": "把气氛弄得很尴尬",
+            "ipa": "/ˈmeɪk ɪt ˈɔkwɚd/",
+            "originalMeaning": "To create discomfort in a social situation by saying or doing something inappropriate or by drawing attention to an issue. Informal and very common in American speech.",
+            "synonyms": [
+              "make things weird",
+              "kill the mood",
+              "make it uncomfortable"
+            ],
+            "antonyms": [
+              "break the ice",
+              "smooth things over"
+            ],
+            "examples": [
+              "Please don't bring up the breakup at dinner and make it awkward.",
+              "He kept staring at me, which made it really awkward."
+            ],
+            "historicalEvolution": "A recent informal pattern, popular in American speech since the 2000s, using 'make' with the social sense of 'awkward'. Variants include 'make things awkward' and 'don't make it weird'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɔ.kwɚd/",
+          "fastIpa": "/ˈɑkwɚd/",
+          "carefulSpeakerGuide": "Two syllables: AW-kwerd, stress on the first. The second syllable is weak: 'kwerd', with an r-colored schwa, not the full word 'ward'. End with a light d.",
+          "fastSpeechFeatures": [
+            "Many Americans merge 'aw' with 'ah', so the first syllable sounds like 'AH'.",
+            "The second syllable reduces to /kwɚd/, close to 'kwrd'."
+          ],
+          "intonationAndChunking": "In 'that was SO AWKward', 'so' and AWK both carry stress, with the main fall on AWK.",
+          "keyDifference": "Reduce the second syllable to a quick 'kwerd'; do not pronounce it as 'awk-WARD'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "awkward",
+              "explanation": "Used before a noun (an awkward moment) or after a linking verb (it got awkward). Comparison: more awkward or awkwarder, with 'more awkward' far more common. Adverb: awkwardly. Noun: awkwardness. Pattern: 'feel awkward about' doing something, 'it's awkward to' do something."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two coworkers standing in an office elevator, both staring straight ahead at the doors with stiff smiles and hands clasped, cool fluorescent light, medium shot from the elevator's back corner; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈɑkwɚd/"
       },
       "chinese": "尴尬的；不自在的",
       "id": "04",
       "image": "vocab/social-anxiety/04.webp",
-      "ipa": "ˈɔkwɚd",
+      "ipa": "/ˈɑkwɚd/",
       "word": "awkward"
     },
     {
       "analysis": {
+        "translation": "焦虑的；忧虑不安的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'anxious' is standard American English for worried, uneasy feelings, and it is widely used for clinical anxiety too.",
           "evidence": [
-            "美国日常高频说法 anxious about the test",
-            "心理健康语境通用词 anxiety 的形容词形式"
-          ],
-          "explanation": "美英完全通用，是两地共同的默认焦虑词。",
-          "status": "shared"
+            "Everyday uses: 'anxious about the test', 'an anxious wait', 'I get anxious in crowds'.",
+            "Americans also use 'anxious to' meaning eager, as in 'anxious to get started', though some usage guides prefer 'eager'.",
+            "In mental-health talk, 'anxious' links to 'anxiety', as in 'social anxiety' and 'anxiety disorder'."
+          ]
         },
-        "antonyms": [
-          "calm",
-          "relaxed",
-          "confident"
-        ],
-        "confusables": [
-          "eager",
-          "anxiety"
-        ],
-        "definition": "Feeling worried, nervous, or uneasy about something with an uncertain outcome; the core everyday adjective for anxiety.",
-        "examples": [
-          "I'm anxious about the interview tomorrow.",
-          "She gave me an anxious look when the phone rang."
-        ],
-        "forms": [
-          "anxiously"
-        ],
-        "history": "源自拉丁语 anxius（焦虑的），来自 angere（勒紧、使窒息）——焦虑在词源里就是『被勒住、喘不过气』的感觉，17 世纪进入英语后一直是核心情绪词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Anxious' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "anxious 里有 ang-（勒紧）：焦虑就是心里像被绳子勒住一样发紧——身体感觉就是记忆点。",
-        "pronunciation": {
-          "fastIpa": "ˈæŋkʃəs",
-          "notes": "重音在第一音节；x 在这里读 /kʃ/，连读成一个整体，别拆成两个词。",
-          "slowIpa": "ˈæŋk ʃəs"
-        },
-        "register": {
-          "explanation": "美式日常口语与书面语都高频，是表达焦虑最默认的形容词，任何场合都安全。",
-          "level": "日常口语"
-        },
-        "sense": "Worried and uneasy about something uncertain; feeling anxiety about what might happen.",
-        "synonyms": [
-          "worried",
-          "nervous",
-          "uneasy"
-        ],
-        "usageNotes": "anxious about 是『为……焦虑』；美式口语里 anxious to do 还可表示『急切想做』（偏 eager 义），读语境区分，正式写作慎用后一义。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "焦虑",
-            "pos": "noun",
-            "word": "anxiety"
-          },
-          {
-            "chinese": "焦虑感",
-            "pos": "noun",
-            "word": "anxiousness"
+            "term": "anxious",
+            "chinese": "焦虑的；不安的",
+            "ipa": "/ˈæŋkʃəs/",
+            "originalMeaning": "Feeling worried, nervous or uneasy about something whose outcome is uncertain; also, eagerly wanting something to happen. Neutral register.",
+            "synonyms": [
+              "worried",
+              "nervous",
+              "uneasy",
+              "on edge",
+              "apprehensive"
+            ],
+            "antonyms": [
+              "calm",
+              "relaxed",
+              "at ease",
+              "carefree"
+            ],
+            "examples": [
+              "I always get anxious the night before a job interview.",
+              "Waiting for the biopsy results was the most anxious week of her life."
+            ],
+            "historicalEvolution": "Borrowed in the 1620s from Latin anxius 'uneasy, troubled', from angere 'to choke, distress'. The same root gives 'anxiety' and is related to 'anger' and 'anguish'. The sense 'eager' developed in the 1700s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈæŋk.ʃəs/",
+          "fastIpa": "/ˈæŋkʃəs/",
+          "carefulSpeakerGuide": "Two syllables: ANK-shus, stress on the first. The x is pronounced 'nk-sh', not 'ks' or 'gz'. The first vowel is the flat 'a' of 'cat', and the second is a weak schwa.",
+          "fastSpeechFeatures": [
+            "Some speakers drop the k slightly, so it sounds like 'ANG-shus': /ˈæŋʃəs/.",
+            "In 'anxious about', the final s links into the vowel: /ˈæŋkʃəsəˈbaʊt/."
+          ],
+          "intonationAndChunking": "In 'I get ANXious in CROWDS', the beats fall on ANX and CROWDS, with the main fall on CROWDS.",
+          "keyDifference": "Say ANK-shus with the 'sh' sound; 'ang-zee-us' or 'ank-see-us' are common errors."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "anxious",
+              "explanation": "Used before a noun (an anxious parent) or after a linking verb (she felt anxious). Comparison: more anxious, most anxious. Patterns: 'anxious about' something (worried), 'anxious for' news (eager), 'anxious to' do something (eager). Adverb: anxiously. Noun: anxiety."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man sitting in a hallway outside a closed interview room, bouncing his knee and gripping a folder, staring at the floor, cool natural light from a window, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈæŋkʃəs/"
       },
       "chinese": "焦虑的",
       "id": "05",
       "image": "vocab/social-anxiety/05.webp",
-      "ipa": "ˈæŋkʃəs",
+      "ipa": "/ˈæŋkʃəs/",
       "word": "anxious"
     },
     {
       "analysis": {
+        "translation": "回避型的；习惯性逃避的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'avoidant' is a psychology term that has become very common in American pop-psychology and dating talk, especially in 'avoidant attachment'.",
           "evidence": [
-            "美国心理自助内容的高频词 avoidant attachment（回避型依恋）",
-            "美国播客与社交媒体心理话题的常用词"
-          ],
-          "explanation": "美英通用；心理学义项两地一致，美国心理自助内容里使用尤其频繁。",
-          "status": "shared"
+            "American therapists, podcasts and social media use 'avoidant' to describe a partner who pulls away from closeness.",
+            "Clinical uses include 'avoidant personality disorder' in the American DSM.",
+            "Outside psychology, ordinary speakers would say 'distant', 'withdrawn' or 'avoids people'."
+          ]
         },
-        "antonyms": [
-          "engaged",
-          "open",
-          "approachable"
-        ],
-        "confusables": [
-          "avoid",
-          "evasive"
-        ],
-        "definition": "Describing a person or pattern that habitually withdraws from closeness, conflict, or social contact; in psychology, linked to avoidant attachment and avoidant personality traits.",
-        "examples": [
-          "He gets avoidant whenever the team schedules a brainstorming session.",
-          "Her avoidant streak makes small talk at conferences exhausting for her."
-        ],
-        "forms": [
-          "avoidantly"
-        ],
-        "history": "由 avoid（躲避，源自古法语 evuider『清空、离开』）加形容词后缀 -ant 构成，20 世纪随心理学发展（依恋类型、回避型人格）而流行，指一种习惯性的回避模式。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Avoidant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "avoid 加 -ant（……的）：不是躲一次，而是『天生爱躲』的那种长期状态——avoidant 是性格版的 avoid。",
-        "pronunciation": {
-          "fastIpa": "əˈvɔɪdənt",
-          "notes": "重音在第二音节；oi 读 /ɔɪ/；词尾 -ant 弱读成 /ənt/。",
-          "slowIpa": "ə ˈvɔɪ dənt"
-        },
-        "register": {
-          "explanation": "源自心理学概念（回避型依恋、回避型人格），如今美国日常心理话题里也常见，但语气仍偏专业、带诊断感。",
-          "level": "医学/专业"
-        },
-        "sense": "Tending to stay away from people, feelings, or situations, as a lasting pattern rather than a one-time choice.",
-        "synonyms": [
-          "withdrawn",
-          "evasive",
-          "distant"
-        ],
-        "usageNotes": "avoidant 多描述一种模式（avoidant behavior、an avoidant personality）；直接拿它说朋友略显『诊断味』，日常聊天形容人更常用 keeps to himself 或 distant。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "回避",
-            "pos": "noun",
-            "word": "avoidance"
+            "term": "avoidant",
+            "chinese": "回避型的",
+            "ipa": "/əˈvɔɪdənt/",
+            "originalMeaning": "Tending habitually to avoid people, intimacy, conflict or uncomfortable feelings, as a lasting pattern. A psychology term now common in everyday talk about relationships.",
+            "synonyms": [
+              "withdrawn",
+              "distant",
+              "evasive",
+              "aloof"
+            ],
+            "antonyms": [
+              "engaged",
+              "open",
+              "approachable",
+              "secure"
+            ],
+            "examples": [
+              "My therapist says I get avoidant whenever a conversation turns emotional.",
+              "He's so avoidant that he left the group chat instead of answering the question."
+            ],
+            "historicalEvolution": "Formed from 'avoid' plus -ant. It was used in twentieth-century psychology, notably for an 'avoidant' attachment pattern in infants studied in the 1970s and 'avoidant personality disorder' in the 1980 edition of the DSM. Its everyday use grew in the 2010s."
           },
           {
-            "chinese": "避免；躲避",
-            "pos": "verb",
-            "word": "avoid"
+            "term": "avoidant attachment",
+            "chinese": "回避型依恋",
+            "ipa": "/əˈvɔɪdənt əˈtætʃmənt/",
+            "originalMeaning": "An attachment style in which a person keeps emotional distance and values independence over closeness, often withdrawing when a relationship gets intimate.",
+            "synonyms": [
+              "dismissive attachment",
+              "avoidant attachment style"
+            ],
+            "antonyms": [
+              "secure attachment",
+              "anxious attachment"
+            ],
+            "examples": [
+              "Reading about avoidant attachment helped her understand why he went quiet after every fight.",
+              "People with avoidant attachment often say they just need space."
+            ],
+            "historicalEvolution": "From attachment theory, developed by John Bowlby and Mary Ainsworth in the mid-1900s. Ainsworth's 1970s research named an 'avoidant' pattern in infants, and the term later spread to adult relationships and popular culture."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈvɔɪ.dənt/",
+          "fastIpa": "/əˈvɔɪdn̩t/",
+          "carefulSpeakerGuide": "Three syllables: uh-VOY-dunt, stress on the second. The first syllable is a weak schwa. Use a real v, not w. The last syllable is weak: 'dunt'.",
+          "fastSpeechFeatures": [
+            "The last syllable becomes a syllabic n: 'uh-VOY-dnt'.",
+            "The final t is often unreleased or a glottal stop."
+          ],
+          "intonationAndChunking": "In 'aVOIDant atTACHment', the beats fall on VOID and TACH, with the main fall on TACH.",
+          "keyDifference": "Stress VOID and keep the other syllables short: uh-VOY-dnt."
+        },
+        "grammar": {
+          "structure": "Adjective; also used as a countable noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "avoidant",
+              "explanation": "Used before a noun (avoidant behavior) or after a linking verb (he gets avoidant). Comparison: more avoidant. In pop psychology it is also a countable noun: 'He's an avoidant', 'avoidants'. Related: avoid, avoidance."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple on a sofa, the woman turned toward the man as she talks earnestly while he leans away and looks down at his phone, warm evening lamp light, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/əˈvɔɪdn̩t/"
       },
       "chinese": "回避的",
       "id": "06",
       "image": "vocab/social-anxiety/06.webp",
-      "ipa": "əˈvɔɪdənt",
+      "ipa": "/əˈvɔɪdn̩t/",
       "word": "avoidant"
     },
     {
       "analysis": {
+        "translation": "安静的；不爱说话的；文静的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'quiet' is the everyday American word for a person who doesn't talk much, as well as for places with little noise.",
           "evidence": [
-            "美国职场评价里的常见描述 He's quiet in meetings",
-            "美国日常对话中形容同事性格的中性词"
-          ],
-          "explanation": "美英完全通用；『不爱说话』义两地一致。",
-          "status": "shared"
+            "Common uses about people: 'a quiet kid', 'he's the quiet type', 'she's quiet at first'.",
+            "Americans sometimes ask 'Why are you so quiet?' when someone is unusually silent.",
+            "As a description of personality it is neutral to positive, unlike 'withdrawn'."
+          ]
         },
-        "antonyms": [
-          "talkative",
-          "loud",
-          "outgoing"
-        ],
-        "confusables": [
-          "quite",
-          "silent"
-        ],
-        "definition": "Describing a person who speaks little and keeps a low profile socially; also describes places or moments with little noise.",
-        "examples": [
-          "He's quiet in meetings, but his written comments are always sharp.",
-          "The quiet new guy turned out to be really funny once we got to know him."
-        ],
-        "forms": [
-          "quieter",
-          "quietest",
-          "quietly"
-        ],
-        "history": "源自拉丁语 quietus（安静的、休息中的），经古法语进入英语；本义是『没有动静』，形容人时就是话少、不张扬的那种安静。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Quiet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "quiet 和 quite 只差字母位置：把 quite 的 e 往后挪一位、整个人『安静下来』，就是 quiet。",
-        "pronunciation": {
-          "fastIpa": "ˈkwaɪət",
-          "notes": "两音节，重音在第一音节；注意和 quite /kwaɪt/ 只差一个弱读音节，海报标音的第二音节含糊，本卡已按标准重标。",
-          "slowIpa": "ˈkwaɪ ət"
-        },
-        "register": {
-          "explanation": "日常口语高频词，形容人时是中性偏褒义的『话少、沉稳』。",
-          "level": "日常口语"
-        },
-        "sense": "Not talking much; calm and low-key in social settings rather than loud or outgoing.",
-        "synonyms": [
-          "reserved",
-          "taciturn",
-          "soft-spoken"
-        ],
-        "usageNotes": "在社恐语境里 quiet 指『不爱说话』，是中性描述，不要和 rude（没礼貌）混为一谈；keep quiet 可表示『保持安静』，也可表示『保密』。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "安静；沉默",
-            "pos": "noun",
-            "word": "quietness"
+            "term": "quiet",
+            "chinese": "安静的；不爱说话的",
+            "ipa": "/ˈkwaɪət/",
+            "originalMeaning": "Of a person, tending to speak little and keep a low profile, calm rather than loud or outgoing; of a place or time, with little noise or activity. Neutral, everyday register.",
+            "synonyms": [
+              "reserved",
+              "soft-spoken",
+              "reticent",
+              "low-key",
+              "taciturn"
+            ],
+            "antonyms": [
+              "loud",
+              "talkative",
+              "outgoing",
+              "chatty"
+            ],
+            "examples": [
+              "He's quiet in big meetings but full of ideas one-on-one.",
+              "The new neighbors seem quiet; we've barely heard them since they moved in."
+            ],
+            "historicalEvolution": "Borrowed in Middle English via Old French from Latin quietus 'at rest', from quies 'rest'. It first meant calm and peaceful, and its use for people who speak little followed. 'Quit' and 'quite' come from the same Latin source."
+          },
+          {
+            "term": "the quiet type",
+            "chinese": "安静内敛的那类人",
+            "ipa": "/ðə ˈkwaɪət ˌtaɪp/",
+            "originalMeaning": "A person whose personality is reserved and who rarely draws attention to themselves. Informal; often implies there is more to them than people notice.",
+            "synonyms": [
+              "introvert",
+              "wallflower",
+              "reserved person"
+            ],
+            "antonyms": [
+              "life of the party",
+              "extrovert"
+            ],
+            "examples": [
+              "She's the quiet type, but she has the best sense of humor in the office.",
+              "Neighbors described him as the quiet type who kept to himself."
+            ],
+            "historicalEvolution": "A twentieth-century everyday phrase using 'type' for a kind of person. It appears often in conversation and news descriptions of people."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkwaɪ.ət/",
+          "fastIpa": "/ˈkwaɪət/",
+          "carefulSpeakerGuide": "Two syllables: KWY-ut, stress on the first. Do not shorten it to 'quite' (KWYT, one syllable). The second syllable is a weak schwa plus t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or a glottal stop: 'KWY-uh'.",
+            "Before a vowel, the t becomes a flap: 'quiet at first' sounds like 'KWY-uh-dat first'."
+          ],
+          "intonationAndChunking": "In 'she's QUIet at FIRST', the beats fall on QUI and FIRST, with the main fall on FIRST.",
+          "keyDifference": "Keep two syllables, KWY-ut; collapsing it to one syllable turns it into 'quite'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable); also a noun and a verb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "quiet",
+              "explanation": "Used before a noun (a quiet student) or after a linking verb (be quiet, keep quiet). Comparison: quieter, quietest. Adverb: quietly. Also an uncountable noun (peace and quiet) and a verb (quiet down). Do not confuse spelling with 'quite'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a lively group of friends laughing around a restaurant table while one young woman at the end listens with a small smile, hands around her glass, saying nothing, warm evening light, medium-wide shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈkwaɪət/"
       },
       "chinese": "安静的；不爱说话的",
       "id": "07",
       "image": "vocab/social-anxiety/07.webp",
-      "ipa": "ˈkwaɪət",
+      "ipa": "/ˈkwaɪət/",
       "word": "quiet"
     },
     {
       "analysis": {
+        "translation": "矜持的；含蓄寡言的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'reserved' is natural American English for someone slow to share feelings or talk freely, slightly more formal than 'quiet'.",
           "evidence": [
-            "美国人物描写与面试评价里的常用词 a reserved person",
-            "美国职场反馈中描述沟通风格的中性词"
-          ],
-          "explanation": "美英通用；『寡言含蓄』义两地一致。",
-          "status": "shared"
+            "Typical uses: 'a reserved person', 'reserved with strangers', 'quiet and reserved'.",
+            "It is common in descriptions written for others, such as teacher comments, profiles and reviews.",
+            "Context distinguishes it from the booking sense: 'a reserved table', 'reserved seating'."
+          ]
         },
-        "antonyms": [
-          "outgoing",
-          "expressive",
-          "chatty"
-        ],
-        "confusables": [
-          "preserved",
-          "conservative"
-        ],
-        "definition": "Describing someone who keeps thoughts and feelings to themselves and does not talk much, especially with strangers or in groups.",
-        "examples": [
-          "She's reserved with clients at first, but very warm once you know her.",
-          "He stayed reserved during the networking event and left early."
-        ],
-        "forms": [
-          "reservedly"
-        ],
-        "history": "源自拉丁语 reservare（保留、留住），由 re- 加 servare（保存）构成；字面是『把话留住不说出来』，引申为性格上的含蓄寡言。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Reserved' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "reserve 是『预订、保留』：reserved 的人把感情和话都『保留』起来，不随便往外掏。",
-        "pronunciation": {
-          "fastIpa": "rɪˈzɝvd",
-          "notes": "重音在第二音节；美式读法是儿化元音 /ɝ/，海报给的是英式 /ɜː/ 读法，已订正。",
-          "slowIpa": "rɪ ˈzɝvd"
-        },
-        "register": {
-          "explanation": "人物描写和职场评价里的标准词，语气中性稳重，口语书面都合适。",
-          "level": "中性"
-        },
-        "sense": "Slow to show feelings or speak freely with people you don't know well; quiet and self-contained.",
-        "synonyms": [
-          "quiet",
-          "withdrawn",
-          "reticent"
-        ],
-        "usageNotes": "⚠️ 海报 gloss『矜持的』偏褒义且带礼仪色彩；reserved 在英语里是中性的『寡言、含蓄、不轻易表露感情』，本卡已订正。另注意 reserved 还有『已预订的』义：a reserved seat 是被订掉的座位。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "预订；保留",
-            "pos": "verb",
-            "word": "reserve"
-          },
-          {
-            "chinese": "预订；保留意见",
-            "pos": "noun",
-            "word": "reservation"
+            "term": "reserved",
+            "chinese": "矜持的；含蓄寡言的",
+            "ipa": "/rɪˈzɝvd/",
+            "originalMeaning": "Slow to reveal feelings or opinions and not inclined to talk freely, especially with people one does not know well. Neutral, slightly formal.",
+            "synonyms": [
+              "reticent",
+              "restrained",
+              "quiet",
+              "aloof",
+              "private"
+            ],
+            "antonyms": [
+              "outgoing",
+              "open",
+              "expressive",
+              "demonstrative"
+            ],
+            "examples": [
+              "Her dad seemed reserved at first, but he warmed up once they started talking baseball.",
+              "He's a reserved person who rarely posts anything personal online."
+            ],
+            "historicalEvolution": "From the verb 'reserve', from Latin reservare 'to keep back'. 'Reserved' meant 'kept back for later' in Middle English, and by the 1600s it described a person who keeps their thoughts and feelings back."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/rɪ.ˈzɝvd/",
+          "fastIpa": "/rɪˈzɝvd/",
+          "carefulSpeakerGuide": "Two syllables: rih-ZURVD, stress on the second. The s is voiced, a z sound. The vowel is the r-colored 'ur' of 'nerve'. End with v plus d, without adding a vowel.",
+          "fastSpeechFeatures": [
+            "The final /vd/ cluster is voiced throughout; the d may be unreleased before a consonant."
+          ],
+          "intonationAndChunking": "In 'QUIet and reSERVED', the beats fall on QUI and SERVED, with the main fall on SERVED.",
+          "keyDifference": "Voice the z and keep the final 'rvd' together: rih-ZURVD, not 'ree-serv-ed'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "reserved",
+              "explanation": "In this sense it is gradable: 'very reserved', 'more reserved'. Used before a noun (a reserved manner) or after a linking verb (she seems reserved). Pattern: 'reserved with' or 'reserved around' people. Noun: reserve, as in 'she lost her reserve'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man in a sweater sitting upright at a family dinner, offering a polite, closed-lipped smile while others talk animatedly around him, warm dining room light, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/rɪˈzɝvd/"
       },
       "chinese": "寡言内向的",
       "id": "08",
       "image": "vocab/social-anxiety/08.webp",
-      "ipa": "rɪˈzɝvd",
+      "ipa": "/rɪˈzɝvd/",
       "word": "reserved"
     },
     {
       "analysis": {
+        "translation": "孤立的；与世隔绝的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'isolated' is standard American English for people cut off from others, and 'feel isolated' and 'socially isolated' are common phrases.",
           "evidence": [
-            "美国远程办公话题的高频说法 feeling isolated working from home",
-            "美国公共健康话题的固定搭配 social isolation"
-          ],
-          "explanation": "美英通用；远程办公与心理健康语境下两地都是高频词。",
-          "status": "shared"
+            "Everyday and news uses: 'feel isolated', 'socially isolated seniors', 'isolated during the pandemic'.",
+            "It also describes remote places and single events: 'an isolated cabin', 'an isolated incident'.",
+            "Public health writing in the US often pairs it with loneliness: 'isolated and lonely'."
+          ]
         },
-        "antonyms": [
-          "connected",
-          "included",
-          "integrated"
-        ],
-        "confusables": [
-          "insulated",
-          "desolate"
-        ],
-        "definition": "Separated from others and without social contact or support; can describe a person, a place, or a single event that stands alone.",
-        "examples": [
-          "Working from home full-time left her feeling isolated.",
-          "He felt isolated at the conference, surrounded by people who all knew each other."
-        ],
-        "forms": [],
-        "history": "源自拉丁语 insula（岛屿），经意大利语 isolato 派生，字面是『变成一座岛』；isolated 就是被水围住、和大陆断了联系的那种状态。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Isolated' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "isolate 和 island 是远亲（同出 insula『岛』）：一个人变成孤岛、和人群断联，就是 isolated。",
-        "pronunciation": {
-          "fastIpa": "ˈaɪsəleɪtɪd",
-          "notes": "重音在第一音节；开头的 i 读 /aɪ/ 长双元音，别读成短音。",
-          "slowIpa": "ˈaɪ sə leɪ tɪd"
-        },
-        "register": {
-          "explanation": "口语书面通用，既可指客观隔绝，也可指主观的孤独感。",
-          "level": "中性"
-        },
-        "sense": "Alone and cut off from other people, physically or socially; feeling left out of the group.",
-        "synonyms": [
-          "cut off",
-          "lonely",
-          "secluded"
-        ],
-        "usageNotes": "isolated 既可指客观隔绝（an isolated town 偏远小镇），也可指主观感受（feel isolated）；后者是社恐语境里最常用的搭配。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "使孤立；隔离",
-            "pos": "verb",
-            "word": "isolate"
+            "term": "isolated",
+            "chinese": "孤立的；隔绝的",
+            "ipa": "/ˈaɪsəˌleɪtɪd/",
+            "originalMeaning": "Cut off from contact with other people, physically or socially; of a place, far from others; of an event, happening only once. Neutral register.",
+            "synonyms": [
+              "cut off",
+              "alone",
+              "lonely",
+              "secluded",
+              "remote"
+            ],
+            "antonyms": [
+              "connected",
+              "included",
+              "integrated"
+            ],
+            "examples": [
+              "Working from home, he started to feel isolated and missed the office chatter.",
+              "They live in an isolated cabin forty miles from the nearest town."
+            ],
+            "historicalEvolution": "From French isolé and Italian isolato 'made into an island', from Latin insula 'island'. 'Isolated' appeared in English in the 1700s, and the verb 'isolate' was formed from it afterward."
           },
           {
-            "chinese": "孤立；隔离",
-            "pos": "noun",
-            "word": "isolation"
-          },
-          {
-            "chinese": "使人孤立的",
-            "pos": "adjective",
-            "word": "isolating"
+            "term": "socially isolated",
+            "chinese": "社交孤立的",
+            "ipa": "/ˈsoʊʃəli ˈaɪsəˌleɪtɪd/",
+            "originalMeaning": "Having very little contact or connection with other people, a condition linked with loneliness and poor health. Common in health and social-science contexts.",
+            "synonyms": [
+              "cut off",
+              "disconnected",
+              "lonely"
+            ],
+            "antonyms": [
+              "socially connected",
+              "well-connected"
+            ],
+            "examples": [
+              "Many older adults become socially isolated after they stop driving.",
+              "Teenagers who are socially isolated may spend more time online."
+            ],
+            "historicalEvolution": "A twentieth-century phrase from sociology and public health, which became especially common in American media during the COVID-19 pandemic."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈaɪ.sə.ˌleɪ.tɪd/",
+          "fastIpa": "/ˈaɪsəˌleɪɾɪd/",
+          "carefulSpeakerGuide": "Four syllables: EYE-suh-lay-tid, main stress on the first, lighter stress on 'lay'. The first syllable is 'eye', not 'ee' or 'ih'. The s is voiceless.",
+          "fastSpeechFeatures": [
+            "The t before -ed becomes a flap: 'EYE-suh-lay-did'.",
+            "The second syllable reduces to a schwa: /sə/."
+          ],
+          "intonationAndChunking": "In 'I feel so Isolated', the main stress and fall land on I (eye).",
+          "keyDifference": "Start with 'eye': EYE-suh-lay-did, not 'iss-o-lated' or 'ee-zo-lated'."
+        },
+        "grammar": {
+          "structure": "Participial adjective",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "isolated",
+              "explanation": "Used before a noun (an isolated village) or after a linking verb (she felt isolated). Gradable in the social sense: 'very isolated', 'more isolated'. Pattern: 'isolated from' others. Verb: isolate. Noun: isolation."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elderly man sitting alone at a kitchen table by a window, looking out at an empty snowy street, a single coffee cup in front of him, soft gray daylight, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈaɪsəˌleɪɾɪd/"
       },
       "chinese": "孤立的",
       "id": "09",
       "image": "vocab/social-anxiety/09.webp",
-      "ipa": "ˈaɪsəleɪtɪd",
+      "ipa": "/ˈaɪsəˌleɪɾɪd/",
       "word": "isolated"
     },
     {
       "analysis": {
+        "translation": "独来独往的人；不合群的人",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'loner' is a common American word for someone who prefers being alone, neutral in everyday talk but sometimes suspicious in crime reporting.",
           "evidence": [
-            "美国人自嘲式自称 I'm a bit of a loner",
-            "美国影视中形容独行角色的常用词"
-          ],
-          "explanation": "美英通用；该词在美国西部文学中流行开来，如今两地日常口语都常用。",
-          "status": "shared"
+            "Everyday uses: 'I'm kind of a loner', 'a loner at school'.",
+            "American news stories often describe suspects as 'a loner who kept to himself', which gives the word a dark edge.",
+            "The related idiom 'lone wolf' is very common in American speech and journalism."
+          ]
         },
-        "antonyms": [
-          "social butterfly",
-          "people person",
-          "extrovert"
-        ],
-        "confusables": [
-          "lonely",
-          "loaner"
-        ],
-        "definition": "Someone who enjoys spending most of their time alone and does not seek out company; in American English the word is neutral, even slightly admiring.",
-        "examples": [
-          "He's a bit of a loner — he eats lunch alone by choice.",
-          "Being a loner doesn't mean she's lonely; she genuinely likes her own company."
-        ],
-        "forms": [
-          "loners"
-        ],
-        "history": "由 lone（独自的，源自 alone 的截短形式）加 -er（人）构成，19 世纪末在美国西部文学里走红，最初用来形容独来独往的牛仔式人物。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Loner' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "lone（独自）加 -er（人）：把『独自』过成常态的人，就是 loner；注意别和 loaner（出借人）拼混。",
-        "pronunciation": {
-          "fastIpa": "ˈloʊnɚ",
-          "notes": "美式 o 读双元音 /oʊ/，词尾 -er 儿化读 /ɚ/；海报标音把 o 写成长音，已按美式订正。",
-          "slowIpa": "ˈloʊ nɚ"
-        },
-        "register": {
-          "explanation": "美式日常口语的常用自称，语气自嘲、轻松，不带悲情色彩。",
-          "level": "日常口语"
-        },
-        "sense": "A person who prefers to be alone and usually avoids social groups, by choice rather than because others reject them.",
-        "synonyms": [
-          "introvert",
-          "hermit",
-          "solitary person"
-        ],
-        "usageNotes": "loner 强调『主动选择独处』，和 lonely（被动地感到孤独）完全不同；拼写上注意 loaner 是『出借人/出借物』，别写混。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "独自的",
-            "pos": "adjective",
-            "word": "lone"
+            "term": "loner",
+            "chinese": "独来独往的人",
+            "ipa": "/ˈloʊnɚ/",
+            "originalMeaning": "A person who prefers to be alone and avoids company or groups. Neutral to slightly negative, depending on context.",
+            "synonyms": [
+              "lone wolf",
+              "solitary",
+              "recluse",
+              "introvert"
+            ],
+            "antonyms": [
+              "social butterfly",
+              "people person",
+              "joiner"
+            ],
+            "examples": [
+              "In high school I was a bit of a loner and spent lunch in the library.",
+              "He's a loner on the trail; he likes hiking without company."
+            ],
+            "historicalEvolution": "Formed from 'lone', a shortening of 'alone', plus -er. It is recorded from the mid-1900s, first in American English."
           },
           {
-            "chinese": "孤独的",
-            "pos": "adjective",
-            "word": "lonely"
-          },
-          {
-            "chinese": "独自地",
-            "pos": "adverb",
-            "word": "alone"
+            "term": "lone wolf",
+            "chinese": "独行侠；独来独往的人",
+            "ipa": "/ˈloʊn ˈwʊlf/",
+            "originalMeaning": "A person who prefers to act or work alone rather than as part of a group. In security reporting, an attacker who acts without an organization.",
+            "synonyms": [
+              "loner",
+              "maverick",
+              "independent"
+            ],
+            "antonyms": [
+              "team player",
+              "joiner"
+            ],
+            "examples": [
+              "She's a lone wolf at work but always delivers on time.",
+              "Investigators believe the attacker was a lone wolf."
+            ],
+            "historicalEvolution": "From the image of a wolf living apart from the pack. The figurative sense for a person who acts alone was in American use by the early 1900s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈloʊ.nɚ/",
+          "fastIpa": "/ˈloʊnɚ/",
+          "carefulSpeakerGuide": "Two syllables: LOH-ner, stress on the first. The vowel is the 'oh' glide of 'go'. The ending is an r-colored schwa, like the end of 'dinner'.",
+          "fastSpeechFeatures": [
+            "The ending is a single r-colored vowel, /ɚ/, with no separate 'e' before the r."
+          ],
+          "intonationAndChunking": "In 'I'm KIND of a LOner', the beats fall on KIND and LO, with the main fall on LO.",
+          "keyDifference": "Use a full 'oh' glide and an American r ending: LOH-ner, not 'lon-ah'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "loner",
+              "explanation": "Takes an article and a plural: 'a loner', 'loners'. Often softened: 'a bit of a loner', 'kind of a loner'. Related adjective: lone, used only before a noun (a lone hiker). Do not confuse with 'lonely', which is about a sad feeling."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage boy eating lunch alone at the end of a long school cafeteria table, reading a paperback, while noisy groups sit together in the background, natural daylight, medium-wide shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈloʊnɚ/"
       },
       "chinese": "独来独往的人",
       "id": "10",
       "image": "vocab/social-anxiety/10.webp",
-      "ipa": "ˈloʊnɚ",
+      "ipa": "/ˈloʊnɚ/",
       "word": "loner"
     },
     {
       "analysis": {
+        "translation": "隐居的；离群索居的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'reclusive' is standard American English, used mostly in writing and news for people who withdraw almost completely from public life.",
           "evidence": [
-            "美国媒体描写名人的固定说法 a reclusive author / billionaire",
-            "美国新闻报道中形容深居简出者的标准词"
-          ],
-          "explanation": "美英通用；媒体描写名人隐居生活时两地都用这个词。",
-          "status": "shared"
+            "Typical uses: 'a reclusive billionaire', 'the reclusive author', 'a reclusive star'.",
+            "It is much stronger than 'shy' or 'introverted'; it suggests rarely leaving home or being seen.",
+            "In casual speech Americans might say 'a hermit' or 'he never leaves the house'."
+          ]
         },
-        "antonyms": [
-          "outgoing",
-          "public",
-          "social"
-        ],
-        "confusables": [
-          "exclusive",
-          "recluse"
-        ],
-        "definition": "Describing someone who deliberately withdraws from society and keeps almost entirely to themselves — a much stronger word than introverted.",
-        "examples": [
-          "The reclusive author hasn't given an interview in twenty years.",
-          "After retiring, he became reclusive and rarely left his house."
-        ],
-        "forms": [
-          "reclusively"
-        ],
-        "history": "源自拉丁语 recludere（关起、锁住），由 re- 加 claudere（关闭）构成；字面是『把自己关起来』，词义比 introvert 重得多，指主动与世隔绝。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Reclusive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "re- 加 clude（关，exclude 同根）：把门一关、把自己锁在里面与世隔绝，就是 reclusive。",
-        "pronunciation": {
-          "fastIpa": "rɪˈklusɪv",
-          "notes": "重音在第二音节；⚠️ 海报标音误以 /n/ 开头，正确读法是 /rɪˈklusɪv/，首音节是 /rɪ/。",
-          "slowIpa": "rɪ ˈklu sɪv"
-        },
-        "register": {
-          "explanation": "多见于新闻和书面描写，形容深居简出的人；日常口语里说人会显得程度过重。",
-          "level": "中性"
-        },
-        "sense": "Avoiding other people and living in a very private, withdrawn way; rarely seen in public.",
-        "synonyms": [
-          "hermit-like",
-          "withdrawn",
-          "secluded"
-        ],
-        "usageNotes": "reclusive 的程度比 introvert、withdrawn 都强：日常形容同事朋友用 private 或 keeps to himself 更合适，reclusive 多留给新闻里『深居简出的名人』。名词形式是 recluse（隐居者）。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "隐居者",
-            "pos": "noun",
-            "word": "recluse"
+            "term": "reclusive",
+            "chinese": "隐居的；离群索居的",
+            "ipa": "/rɪˈklusɪv/",
+            "originalMeaning": "Deliberately avoiding other people and living in a very private, withdrawn way, rarely appearing in public. Neutral; common in journalism.",
+            "synonyms": [
+              "solitary",
+              "withdrawn",
+              "hermitlike",
+              "secluded",
+              "private"
+            ],
+            "antonyms": [
+              "sociable",
+              "outgoing",
+              "gregarious",
+              "public"
+            ],
+            "examples": [
+              "The reclusive novelist hasn't given an interview in thirty years.",
+              "After his wife died, he became increasingly reclusive and stopped answering the door."
+            ],
+            "historicalEvolution": "From 'recluse', via Old French reclus 'shut up', from Latin recludere, here meaning 'to shut away'. 'Recluse' first referred to a religious hermit in Middle English; 'reclusive' appeared in the late 1500s and later took on its modern, non-religious sense."
           },
           {
-            "chinese": "隐居（状态）",
-            "pos": "noun",
-            "word": "reclusion"
+            "term": "recluse",
+            "chinese": "隐士；隐居者",
+            "ipa": "/ˈrɛklus/",
+            "originalMeaning": "A person who lives alone and avoids other people as much as possible. Neutral register; the noun related to 'reclusive'.",
+            "synonyms": [
+              "hermit",
+              "loner",
+              "shut-in"
+            ],
+            "antonyms": [
+              "socialite",
+              "social butterfly"
+            ],
+            "examples": [
+              "The neighbor everyone called a recluse turned out to be a retired jazz pianist.",
+              "During the long winter I turn into a total recluse."
+            ],
+            "historicalEvolution": "From Old French reclus, Latin reclusus 'shut away'. In medieval English it meant a person who had chosen to live shut away for religious reasons; the general, secular sense became usual later."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/rɪ.ˈklu.sɪv/",
+          "fastIpa": "/rɪˈklusɪv/",
+          "carefulSpeakerGuide": "Three syllables: rih-KLOO-siv, stress on the second. The middle vowel is a long 'oo'. The s is usually voiceless, and the word ends in a real v. Note that 'recluse' stresses the first syllable: REK-loos.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a quick /rɪ/ or /rə/.",
+            "The final v stays voiced; do not turn it into f."
+          ],
+          "intonationAndChunking": "In 'the reCLUsive BILLionaire', the beats fall on CLU and BIL, with the main fall on BIL.",
+          "keyDifference": "Stress KLOO and finish with v: rih-KLOO-siv, and remember the noun shifts to REK-loos."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "reclusive",
+              "explanation": "Used before a noun (a reclusive life) or after a linking verb (he became reclusive). Comparison: more reclusive, most reclusive. Noun for the person: recluse. Noun for the state: reclusiveness or seclusion."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an isolated old house at the end of a long overgrown driveway in the woods, curtains drawn, a single face barely visible peering out from an upstairs window, overcast light, wide shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/rɪˈklusɪv/"
       },
       "chinese": "隐居的；不爱社交的",
       "id": "11",
       "image": "vocab/social-anxiety/11.webp",
-      "ipa": "rɪˈklusɪv",
+      "ipa": "/rɪˈklusɪv/",
       "word": "reclusive"
     },
     {
       "analysis": {
+        "translation": "胆小的；羞怯的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'timid' is natural American English for someone easily frightened or lacking confidence, and it is also used for cautious actions.",
           "evidence": [
-            "美国职场语境的常见说法 too timid to speak up",
-            "美国日常对话中形容孩子性格的常用词"
-          ],
-          "explanation": "美英完全通用；『胆小、怯场』义两地一致。",
-          "status": "shared"
+            "Typical uses: 'a timid child', 'a timid voice', 'a timid knock on the door'.",
+            "It also criticizes overly cautious decisions: 'a timid response', 'timid policy'.",
+            "It suggests fearfulness more than 'shy', which is mostly about people."
+          ]
         },
-        "antonyms": [
-          "bold",
-          "confident",
-          "assertive"
-        ],
-        "confusables": [
-          "intimidated",
-          "timely"
-        ],
-        "definition": "Describing a person who is hesitant and fearful in social or new situations, holding back instead of acting or speaking.",
-        "examples": [
-          "She was too timid to ask a question in the big meeting.",
-          "He gave a timid smile and looked at the floor."
-        ],
-        "forms": [
-          "timidly",
-          "timidity"
-        ],
-        "history": "源自拉丁语 timidus（害怕的），来自 timere（害怕）；和 intimidate 同根——一个是自己先怕了，一个是让别人害怕。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Timid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "timid 和 time 无关，和 timere（害怕）有关：心里先怕了三分，说话做事自然缩手缩脚。",
-        "pronunciation": {
-          "fastIpa": "ˈtɪmɪd",
-          "notes": "重音在第一音节；两个 i 都读短音 /ɪ/，别读成长音。",
-          "slowIpa": "ˈtɪ mɪd"
-        },
-        "register": {
-          "explanation": "口语书面通用，带一点『怯懦』的负面色彩，评价他人时不如 shy 温和。",
-          "level": "中性"
-        },
-        "sense": "Shy and lacking confidence; easily frightened or nervous about speaking up or trying new things.",
-        "synonyms": [
-          "shy",
-          "fearful",
-          "bashful"
-        ],
-        "usageNotes": "timid 带一点负面评价色彩，自称自嘲可以，评价同事时用 shy 或 reserved 更温和；timid 也可形容动物、笑容和声音（a timid knock 怯生生的敲门声）。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "胆怯",
-            "pos": "noun",
-            "word": "timidity"
-          },
-          {
-            "chinese": "恐吓；使害怕",
-            "pos": "verb",
-            "word": "intimidate"
+            "term": "timid",
+            "chinese": "胆小的；羞怯的",
+            "ipa": "/ˈtɪmɪd/",
+            "originalMeaning": "Lacking courage or confidence; easily frightened and hesitant to speak up, act or try new things. Neutral register.",
+            "synonyms": [
+              "fearful",
+              "shy",
+              "meek",
+              "nervous",
+              "diffident"
+            ],
+            "antonyms": [
+              "bold",
+              "brave",
+              "confident",
+              "assertive"
+            ],
+            "examples": [
+              "The new intern was too timid to ask where the bathroom was.",
+              "Our rescue cat was timid for months before she let us pet her."
+            ],
+            "historicalEvolution": "Borrowed in the 1540s from Latin timidus 'fearful', from timere 'to fear'. The noun 'timidity' and the word 'intimidate' share the same root."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈtɪ.mɪd/",
+          "fastIpa": "/ˈtɪmɪd/",
+          "carefulSpeakerGuide": "Two syllables: TIM-id, stress on the first. Both vowels are short 'i' as in 'sit', not 'ee'. The first t is aspirated, with a puff of air.",
+          "fastSpeechFeatures": [
+            "The second vowel may reduce toward a schwa: /ˈtɪməd/.",
+            "Before a consonant, the final d is unreleased, as in 'timid knock'."
+          ],
+          "intonationAndChunking": "In 'a TIMid VOICE', the main fall lands on VOICE, with TIM strongly stressed.",
+          "keyDifference": "Keep both vowels short: TIM-id, not 'tee-meed'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "timid",
+              "explanation": "Used before a noun (a timid smile) or after a linking verb (she seemed timid). Comparison: more timid, most timid (timider is rare). Adverb: timidly. Noun: timidity. Pattern: 'too timid to' do something."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young boy in a classroom raising his hand only halfway, shoulders hunched and eyes lowered, while classmates look toward him, soft daylight from windows, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈtɪmɪd/"
       },
       "chinese": "胆小的",
       "id": "12",
       "image": "vocab/social-anxiety/12.webp",
-      "ipa": "ˈtɪmɪd",
+      "ipa": "/ˈtɪmɪd/",
       "word": "timid"
     },
     {
       "analysis": {
+        "translation": "紧张的；不安的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'nervous' is the most common everyday American word for feeling worried and tense before or during something important.",
           "evidence": [
-            "美国日常高频说法 get nervous before a test",
-            "美式发音中 er 读儿化音 /ɝ/"
-          ],
-          "explanation": "美英通用；海报标音为英式无 r 读法，本卡按美式儿化 /ˈnɝvəs/ 收录。",
-          "status": "shared"
+            "Everyday uses: 'nervous about the interview', 'I get nervous speaking in public'.",
+            "'Nervous wreck' is a very common informal phrase for someone extremely anxious.",
+            "It is more everyday than 'anxious' and lighter than 'panicked'."
+          ]
         },
-        "antonyms": [
-          "calm",
-          "confident",
-          "relaxed"
-        ],
-        "confusables": [
-          "anxious",
-          "neurotic"
-        ],
-        "definition": "Anxious and tense, especially before or during something important like a test, a speech, or a first meeting.",
-        "examples": [
-          "I always get nervous before a big presentation.",
-          "He gave a nervous laugh and looked away."
-        ],
-        "forms": [
-          "nervously"
-        ],
-        "history": "源自拉丁语 nervus（肌腱、神经），nervous 本义与神经有关；18 世纪起从『神经的』引申为『神经过敏、容易紧张』，现代义就是上场前的那种发紧感。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Nervous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "nervous 的根是 nerve（神经）：一紧张，神经先绷起来——从身体的神经记到心情的紧张。",
-        "pronunciation": {
-          "fastIpa": "ˈnɝvəs",
-          "notes": "重音在第一音节；美式读法第一个音节是儿化音 /nɝ/，别读成英式的 /nɜː/ 长音。",
-          "slowIpa": "ˈnɝ vəs"
-        },
-        "register": {
-          "explanation": "日常口语高频词，尤其指临场前的紧张；医学语境里 nervous system 是『神经系统』，靠语境区分。",
-          "level": "日常口语"
-        },
-        "sense": "Feeling worried and slightly frightened about something you have to do; tense and easily alarmed.",
-        "synonyms": [
-          "anxious",
-          "tense",
-          "jittery"
-        ],
-        "usageNotes": "get nervous / feel nervous 是最自然的说法；nervous about 是为具体事紧张，nervous of 在美式里少用，别套英式搭配。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "神经；勇气",
-            "pos": "noun",
-            "word": "nerve"
+            "term": "nervous",
+            "chinese": "紧张的；不安的",
+            "ipa": "/ˈnɝvəs/",
+            "originalMeaning": "Worried and tense, often with physical signs such as shaking or a fast heartbeat, especially before something important; also, easily worried by nature. Neutral, everyday.",
+            "synonyms": [
+              "anxious",
+              "jittery",
+              "on edge",
+              "tense",
+              "uneasy"
+            ],
+            "antonyms": [
+              "calm",
+              "relaxed",
+              "confident",
+              "composed"
+            ],
+            "examples": [
+              "I was so nervous before my wedding toast that I forgot the first line.",
+              "Big dogs make me nervous, even friendly ones."
+            ],
+            "historicalEvolution": "From Latin nervosus 'sinewy, vigorous', from nervus 'sinew, nerve'. In Middle English it meant 'sinewy' or 'strong'; the sense 'affecting the nerves' came later, and 'easily agitated, anxious' developed in the 1700s."
           },
           {
-            "chinese": "紧张；神经质",
-            "pos": "noun",
-            "word": "nervousness"
+            "term": "nervous wreck",
+            "chinese": "紧张得要命的人",
+            "ipa": "/ˈnɝvəs ˈrɛk/",
+            "originalMeaning": "A person who is extremely nervous or stressed, to the point of not functioning well. Informal and usually somewhat humorous.",
+            "synonyms": [
+              "bundle of nerves",
+              "basket case",
+              "wreck"
+            ],
+            "antonyms": [
+              "cool customer",
+              "picture of calm"
+            ],
+            "examples": [
+              "I was a nervous wreck the whole time my daughter was taking her driving test.",
+              "By the end of tax season, our accountant is a nervous wreck."
+            ],
+            "historicalEvolution": "Recorded from the late 1800s, comparing a person to a ship 'wreck' destroyed by nervous strain. It remains common in informal American speech."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnɝ.vəs/",
+          "fastIpa": "/ˈnɝvəs/",
+          "carefulSpeakerGuide": "Two syllables: NUR-vus, stress on the first. The first vowel is the r-colored 'ur' of 'nurse'. Make a real v, top teeth on lower lip, not w or b. The ending is a weak 'vus'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a schwa: /vəs/.",
+            "In 'nervous about', the s links into the next vowel: /ˈnɝvəsəˈbaʊt/."
+          ],
+          "intonationAndChunking": "In 'I'm so NERVous about toMORrow', the beats fall on NERV and MOR.",
+          "keyDifference": "Make the r-colored 'ur' and a clear v: NUR-vus, not 'ner-wous' or 'nai-vous'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "nervous",
+              "explanation": "Used before a noun (a nervous laugh) or after a linking verb (I'm nervous, it makes me nervous). Comparison: more nervous, most nervous. Patterns: 'nervous about' something, 'nervous of' (less common in the US), 'nervous to' do something. Adverb: nervously. Noun: nervousness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman backstage at a school auditorium, clutching note cards, biting her lip and taking a deep breath before a speech, warm stage light spilling from the side, medium close-up; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈnɝvəs/"
       },
       "chinese": "紧张的",
       "id": "13",
       "image": "vocab/social-anxiety/13.webp",
-      "ipa": "ˈnɝvəs",
+      "ipa": "/ˈnɝvəs/",
       "word": "nervous"
     },
     {
       "analysis": {
+        "translation": "局促不安的；过分在意别人眼光的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'self-conscious' is the natural American word for feeling uncomfortably aware of how others see you.",
           "evidence": [
-            "美国人描述口音焦虑的固定说法 feel self-conscious about my accent",
-            "美剧和日常对话里形容当众窘迫的常用词"
-          ],
-          "explanation": "美英通用；『在意他人目光而局促』义两地一致，美国口语尤为高频。",
-          "status": "shared"
+            "Common uses: 'self-conscious about my weight', 'I feel self-conscious dancing', 'a self-conscious laugh'.",
+            "It differs from 'self-aware', which Americans use for positive insight into one's own behavior.",
+            "It is equally common in British English."
+          ]
         },
-        "antonyms": [
-          "confident",
-          "unselfconscious",
-          "at ease"
-        ],
-        "confusables": [
-          "self-aware",
-          "self-centered"
-        ],
-        "definition": "Feeling uncomfortable and embarrassed in social situations because you are overly aware of yourself and imagine everyone is watching and judging you.",
-        "examples": [
-          "I get self-conscious speaking English in front of native speakers.",
-          "He felt self-conscious about his accent during the presentation."
-        ],
-        "forms": [],
-        "history": "由 self（自我）加 conscious（有意识的，源自拉丁语 conscius『知情的』）构成，18 世纪起固定表示『过分意识到自己在别人眼中的样子』而局促不安。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Self-conscious' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "self 加 conscious：脑子里像装了一台摄像机全程拍自己——越意识到『正被看着』，越放不开，就是 self-conscious。",
-        "pronunciation": {
-          "fastIpa": "ˌsɛlfˈkɑnʃəs",
-          "notes": "次重音在 self、主重音在 con-；美式 con 读 /kɑn/，海报的英式长音 /ɑː/ 已订正。",
-          "slowIpa": "ˌsɛlf ˈkɑn ʃəs"
-        },
-        "register": {
-          "explanation": "美式日常口语描述社交窘迫感的核心词，语气生活化，无专业门槛。",
-          "level": "日常口语"
-        },
-        "sense": "Nervous about how other people see you; worrying that you look or sound foolish in front of others.",
-        "synonyms": [
-          "insecure",
-          "embarrassed",
-          "awkward"
-        ],
-        "usageNotes": "⚠️ 海报 gloss『自我意识的』是字面直译、意思全错：self-conscious 不是『有自我意识』，而是『在众人面前局促不安、怕被评判』，本卡已订正。它和 self-aware（有自知之明，褒义）意思正好相反，别混。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "局促；在意他人看法",
-            "pos": "noun",
-            "word": "self-consciousness"
-          },
-          {
-            "chinese": "有意识的；清醒的",
-            "pos": "adjective",
-            "word": "conscious"
+            "term": "self-conscious",
+            "chinese": "局促不安的；在意别人眼光的",
+            "ipa": "/ˌsɛlfˈkɑnʃəs/",
+            "originalMeaning": "Nervously or uncomfortably aware of yourself and of how you look or sound to others, often imagining that people are judging you. Neutral register.",
+            "synonyms": [
+              "insecure",
+              "embarrassed",
+              "awkward",
+              "uncomfortable",
+              "shy"
+            ],
+            "antonyms": [
+              "confident",
+              "self-assured",
+              "at ease",
+              "unselfconscious"
+            ],
+            "examples": [
+              "She felt self-conscious about her braces and smiled with her mouth closed.",
+              "I get self-conscious when people watch me cook."
+            ],
+            "historicalEvolution": "Formed in the late 1600s from 'self' and 'conscious', first in philosophy, meaning aware of one's own existence and thoughts. The everyday sense, embarrassed by awareness of being watched, developed in the 1800s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌsɛlf.ˈkɑn.ʃəs/",
+          "fastIpa": "/ˌsɛlfˈkɑnʃəs/",
+          "carefulSpeakerGuide": "Three syllables: self-KON-shus, main stress on KON, lighter stress on 'self'. The middle sound is 'sh', not 's' or 'si'. The l in 'self' is dark.",
+          "fastSpeechFeatures": [
+            "The dark l of 'self' leads straight into f: /sɛɫf/.",
+            "The last syllable reduces to /ʃəs/."
+          ],
+          "intonationAndChunking": "In 'I feel self-CONscious about it', the main stress and fall land on CON.",
+          "keyDifference": "Stress CON, not 'self', and say 'shus' with the sh sound: self-KON-shus."
+        },
+        "grammar": {
+          "structure": "Compound adjective (hyphenated, gradable)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "self-conscious",
+              "explanation": "Always hyphenated. Used after a linking verb (I feel self-conscious) or before a noun (a self-conscious smile). Comparison: more self-conscious. Pattern: 'self-conscious about' something. Noun: self-consciousness. Opposite: unselfconscious."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage girl at a school dance standing near the wall, tugging at the hem of her dress and glancing sideways at others dancing, colored party lights in a gym, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˌsɛlfˈkɑnʃəs/"
       },
       "chinese": "局促不安的",
       "id": "14",
       "image": "vocab/social-anxiety/14.webp",
-      "ipa": "ˌsɛlfˈkɑnʃəs",
+      "ipa": "/ˌsɛlfˈkɑnʃəs/",
       "word": "self-conscious"
     },
     {
       "analysis": {
+        "translation": "孤僻的；沉默寡言的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'withdrawn' is standard American English for someone who has pulled back from others and stopped engaging, often a sign of stress or depression.",
           "evidence": [
-            "美国职场与心理健康话题的常见说法 become withdrawn",
-            "美国学校辅导语境中描述学生状态的常用词"
-          ],
-          "explanation": "美英通用；『退缩、不参与社交』义两地一致。",
-          "status": "shared"
+            "Parents, teachers and counselors use it: 'He's been withdrawn since the move.'",
+            "It usually describes a change in behavior, not a lifelong personality like 'introverted'.",
+            "It is equally common in British English."
+          ]
         },
-        "antonyms": [
-          "outgoing",
-          "engaged",
-          "sociable"
-        ],
-        "confusables": [
-          "withdraw",
-          "withheld"
-        ],
-        "definition": "Describing someone who has stopped engaging with others and keeps to themselves, often because of shyness, low mood, or stress; also the past participle of withdraw.",
-        "examples": [
-          "After the breakup, he became quiet and withdrawn at work.",
-          "She gets withdrawn in big groups and barely says a word."
-        ],
-        "forms": [],
-        "history": "由 with（向后，古英语义）加 draw（拉）构成 withdraw『把自己往回拉』；withdrawn 是它的过去分词转成的形容词，画面就是一个人从人群里把自己抽走。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Withdrawn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "with-draw-n：把自己从场子里『抽（draw）出来、往后（with）退』——人已经不在局里了，就是 withdrawn。",
-        "pronunciation": {
-          "fastIpa": "wɪðˈdrɔn",
-          "notes": "th 读浊音 /ð/；美式 aw 读 /ɔ/，海报的英式长音 /ɔː/ 已订正。",
-          "slowIpa": "wɪð ˈdrɔn"
-        },
-        "register": {
-          "explanation": "职场与心理健康话题里常用，常暗示因状态不佳而退缩，语气比 introverted 更沉。",
-          "level": "中性"
-        },
-        "sense": "Very quiet and unwilling to talk or join in socially; pulled back into yourself.",
-        "synonyms": [
-          "reserved",
-          "introverted",
-          "aloof"
-        ],
-        "usageNotes": "withdrawn 常带『状态变差后退缩』的暗示（因为压力、情绪），单纯性格内向用 introverted 更中性；它同时也是 withdraw 的过去分词（withdrew–withdrawn）。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "退出；撤回",
-            "pos": "verb",
-            "word": "withdraw"
+            "term": "withdrawn",
+            "chinese": "孤僻的；沉默寡言的",
+            "ipa": "/wɪðˈdrɔn/",
+            "originalMeaning": "Unusually quiet and unwilling to talk or interact, having pulled back from other people, often because of sadness, stress or shyness. Neutral register.",
+            "synonyms": [
+              "reclusive",
+              "uncommunicative",
+              "introverted",
+              "detached",
+              "reserved"
+            ],
+            "antonyms": [
+              "outgoing",
+              "sociable",
+              "engaged",
+              "talkative"
+            ],
+            "examples": [
+              "After her dog died, she became withdrawn and skipped soccer practice for weeks.",
+              "The counselor noticed he was withdrawn and asked if everything was okay at home."
+            ],
+            "historicalEvolution": "The past participle of 'withdraw', Middle English withdrawen, from with- in its old sense of 'back, away' plus 'draw'. Its use as an adjective for a socially retreating person dates from the 1800s."
           },
           {
-            "chinese": "退出；戒断",
-            "pos": "noun",
-            "word": "withdrawal"
+            "term": "withdraw into oneself",
+            "chinese": "封闭自己；变得孤僻",
+            "ipa": "/wɪðˈdrɔ ˈɪntu wʌnˈsɛlf/",
+            "originalMeaning": "To stop sharing thoughts and feelings and become quiet and distant from others, usually in response to stress or grief.",
+            "synonyms": [
+              "shut down",
+              "close off",
+              "retreat into one's shell",
+              "clam up"
+            ],
+            "antonyms": [
+              "open up",
+              "reach out"
+            ],
+            "examples": [
+              "When work gets stressful, he withdraws into himself and stops texting back.",
+              "Children sometimes withdraw into themselves after a big move."
+            ],
+            "historicalEvolution": "Built on 'withdraw' in its sense of retreating, with 'into oneself' describing an inward retreat; the expression is common in psychological and everyday writing from the 1800s on."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/wɪð.ˈdrɔn/",
+          "fastIpa": "/wɪθˈdrɑn/",
+          "carefulSpeakerGuide": "Two syllables: with-DRAWN, stress on the second. Start with a rounded w, not v. The 'th' can be voiced or voiceless; both are standard. The 'dr' is a tight cluster.",
+          "fastSpeechFeatures": [
+            "Many Americans merge 'aw' with 'ah', so the stressed vowel sounds like 'drahn'.",
+            "Before d, the 'th' is often voiceless and very short."
+          ],
+          "intonationAndChunking": "In 'he's been withDRAWN LATEly', the beats fall on DRAWN and LATE.",
+          "keyDifference": "Stress DRAWN and keep 'dr' tight: with-DRAWN, not 'WITH-drawn' or 'wiz-drawn'."
+        },
+        "grammar": {
+          "structure": "Participial adjective (from the verb withdraw)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "withdrawn",
+              "explanation": "The past participle of the irregular verb 'withdraw' (withdrew, withdrawn), used as a gradable adjective: 'very withdrawn', 'more withdrawn'. Used after a linking verb (she seems withdrawn) or before a noun (a withdrawn child). Noun: withdrawal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a boy sitting alone on a staircase at home with his hood up and knees pulled to his chest while his family talks in the kitchen behind him, soft evening light, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/wɪθˈdrɑn/"
       },
       "chinese": "孤僻的；沉默寡言的",
       "id": "15",
       "image": "vocab/social-anxiety/15.webp",
-      "ipa": "wɪðˈdrɔn",
+      "ipa": "/wɪθˈdrɑn/",
       "word": "withdrawn"
     },
     {
       "analysis": {
+        "translation": "恐慌；惊慌",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'panic' is the everyday American word for sudden, overwhelming fear, as both a noun and a verb, and 'panic attack' is standard.",
           "evidence": [
-            "美国人安抚他人的固定说法 Don't panic",
-            "美国心理健康话题的常用词 panic attack"
-          ],
-          "explanation": "美英通用；日常义与医学义（panic attack）两地一致。",
-          "status": "shared"
+            "Everyday uses: 'Don't panic', 'I panicked', 'a moment of panic'.",
+            "'Panic attack' is the standard American term for a sudden episode of intense anxiety.",
+            "Americans also use it lightly: 'I'm panicking about this deadline.'"
+          ]
         },
-        "antonyms": [
-          "calm",
-          "calmness",
-          "composure"
-        ],
-        "confusables": [
-          "panicky",
-          "picnic"
-        ],
-        "definition": "Sudden overwhelming fear or anxiety that takes over your body and mind; as a verb, to suddenly feel this way and react without thinking.",
-        "examples": [
-          "I felt a wave of panic when they called my name to present.",
-          "Don't panic — we can fix the slides before the meeting."
-        ],
-        "forms": [
-          "panics",
-          "panicked",
-          "panicking"
-        ],
-        "history": "源自希腊神话的牧神 Pan（潘）：传说他在山林里发出怪声、吓得旅人四散奔逃，panic 就是『潘神式的恐惧』，17 世纪经法语进入英语。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Panic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "记住牧神 Pan 在山里突然大吼、所有人瞬间四散奔逃——那种失控的集体惊慌，就是 panic。",
-        "pronunciation": {
-          "fastIpa": "ˈpænɪk",
-          "notes": "重音在第一音节；a 读 /æ/，发音时嘴要张开。",
-          "slowIpa": "ˈpæ nɪk"
-        },
-        "register": {
-          "explanation": "日常口语里多为轻度夸张（小慌张）；医学上的 panic attack 是诊断用语，语气完全不同。",
-          "level": "日常口语"
-        },
-        "sense": "A sudden, strong feeling of fear that you cannot control, making it hard to think clearly.",
-        "synonyms": [
-          "terror",
-          "fright",
-          "alarm"
-        ],
-        "usageNotes": "社恐语境里 panic 多是口语夸张（被点名发言前的小慌张）；panic attack（惊恐发作）是明确的医学用语，别随口给人贴。动词变位注意双写 k：panicked、panicking。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "惊恐发作",
-            "pos": "noun",
-            "word": "panic attack"
+            "term": "panic",
+            "chinese": "恐慌；惊慌失措",
+            "ipa": "/ˈpænɪk/",
+            "originalMeaning": "A sudden, overwhelming feeling of fear or anxiety that makes it hard to think clearly; as a verb, to feel this and react without thinking. Neutral register.",
+            "synonyms": [
+              "alarm",
+              "terror",
+              "fright",
+              "hysteria",
+              "freak out"
+            ],
+            "antonyms": [
+              "calm",
+              "composure",
+              "keep one's head"
+            ],
+            "examples": [
+              "I panicked when I couldn't find my passport at the gate.",
+              "There was a moment of panic when the lights went out in the subway car."
+            ],
+            "historicalEvolution": "From French panique, from Greek panikos 'of Pan', the god of the wild, whose presence was believed to cause sudden, groundless fear. It appeared in English in the early 1600s, first as an adjective, as in 'panic fear'."
           },
           {
-            "chinese": "慌张的",
-            "pos": "adjective",
-            "word": "panicky"
+            "term": "panic attack",
+            "chinese": "惊恐发作",
+            "ipa": "/ˈpænɪk əˌtæk/",
+            "originalMeaning": "A sudden episode of intense fear with physical symptoms such as a racing heart, shortness of breath and trembling, often without an obvious cause.",
+            "synonyms": [
+              "anxiety attack",
+              "panic episode"
+            ],
+            "antonyms": [
+              "calm",
+              "relief"
+            ],
+            "examples": [
+              "She had her first panic attack in a crowded grocery store.",
+              "Breathing slowly helped him get through the panic attack."
+            ],
+            "historicalEvolution": "A twentieth-century medical term that spread into everyday use from the 1970s and 1980s, when 'panic disorder' became a recognized diagnosis."
+          },
+          {
+            "term": "hit the panic button",
+            "chinese": "惊慌失措；采取紧急行动",
+            "ipa": "/ˈhɪt ðə ˈpænɪk ˌbʌtn̩/",
+            "originalMeaning": "To react to a problem with alarm or drastic action, often too soon. Informal; literally, to press an emergency alarm button.",
+            "synonyms": [
+              "freak out",
+              "overreact",
+              "hit the alarm"
+            ],
+            "antonyms": [
+              "keep calm",
+              "stay cool"
+            ],
+            "examples": [
+              "It's only one bad quarter; let's not hit the panic button yet.",
+              "Fans hit the panic button after the team lost its first two games."
+            ],
+            "historicalEvolution": "From 'panic button', an emergency alarm switch, a term from mid-twentieth-century American aviation and security. The figurative phrase was in use by the 1950s and 1960s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpæ.nɪk/",
+          "fastIpa": "/ˈpænɪk/",
+          "carefulSpeakerGuide": "Two syllables: PAN-ik, stress on the first. The first vowel is the flat 'a' of 'cat'. End with a clear k.",
+          "fastSpeechFeatures": [
+            "In 'panic attack', the k links into the vowel: 'PAN-i-kuh-TACK'.",
+            "The final k is unreleased before a consonant, as in 'panic button'."
+          ],
+          "intonationAndChunking": "In 'I had a PANic attack', the main stress falls on PAN, since 'panic attack' is a compound noun.",
+          "keyDifference": "Use the 'cat' vowel and stress the first syllable: PAN-ik, not 'pah-NEEK'."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable or countable) and verb",
+          "points": [
+            {
+              "label": "Spelling change",
+              "excerpt": "panic",
+              "explanation": "As a verb, it adds k before -ed and -ing: panicked, panicking, but panics. It is mostly intransitive (don't panic), and 'panic about' or 'panic over' something is common. As a noun it is usually uncountable (in a panic, a moment of panic). Adjective: panicky."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler at an airport gate frantically digging through an open backpack with wide eyes, other passengers boarding in the background, bright terminal light, medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈpænɪk/"
       },
       "chinese": "恐慌",
       "id": "16",
       "image": "vocab/social-anxiety/16.webp",
-      "ipa": "ˈpænɪk",
+      "ipa": "/ˈpænɪk/",
       "word": "panic"
     },
     {
       "analysis": {
+        "translation": "恐惧；害怕；担心",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'fear' is the basic American word for the emotion caused by danger, though as a verb in conversation Americans more often say 'be afraid of' or 'be scared of'.",
           "evidence": [
-            "美国演讲与日常对话的高频说法 my biggest fear is public speaking",
-            "美国职场话题中描述担忧的标准词"
-          ],
-          "explanation": "美英完全通用，是两地共同的核心情感词。",
-          "status": "shared"
+            "As a noun it is everyday: 'fear of public speaking', 'fear of heights'.",
+            "As a verb it sounds somewhat formal in conversation; 'I'm scared of spiders' is more natural than 'I fear spiders'.",
+            "'Fear the worst' and 'for fear of' are common fixed phrases.",
+            "'FOMO', fear of missing out, is common informal American slang."
+          ]
         },
-        "antonyms": [
-          "courage",
-          "confidence",
-          "calm"
-        ],
-        "confusables": [
-          "afraid",
-          "scared"
-        ],
-        "definition": "An intense emotion caused by a perceived danger or threat; as a verb, to feel afraid of someone or something, or to worry that something bad will happen.",
-        "examples": [
-          "Her biggest fear is having to make small talk with strangers.",
-          "He fears saying the wrong thing in meetings."
-        ],
-        "forms": [
-          "fears",
-          "feared",
-          "fearing"
-        ],
-        "history": "源自古英语 fær（突如其来的危险、伏击），本义是『突然降临的险情』，后来引申为面对险情时人心里产生的那种情绪——恐惧。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fear' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "fear 的画面是危险『突然扑上来』的那一瞬：身体先于大脑做出反应，那种反应就是恐惧。",
-        "pronunciation": {
-          "fastIpa": "fɪr",
-          "notes": "只有一个音节；美式读法带 r 音 /fɪr/，海报标音用 i 代替 ɪ，本卡已按标准 IPA 重标。",
-          "slowIpa": "fɪr"
-        },
-        "register": {
-          "explanation": "名词用法偏正式、书面；日常口语表达害怕多用 afraid 或 scared。",
-          "level": "中性"
-        },
-        "sense": "The strong, unpleasant feeling you get when you think something bad might happen; also, to be afraid of something.",
-        "synonyms": [
-          "dread",
-          "terror",
-          "anxiety"
-        ],
-        "usageNotes": "fear 作名词比 afraid 正式：日常说 I'm afraid of speaking up，演讲里说 My biggest fear is...；fear 后接 that 从句表示『担心会……』（I fear that I offended her）。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "害怕的；可怕的",
-            "pos": "adjective",
-            "word": "fearful"
+            "term": "fear",
+            "chinese": "恐惧；害怕",
+            "ipa": "/fɪr/",
+            "originalMeaning": "An unpleasant, often strong emotion caused by the belief that someone or something is dangerous or that something bad will happen; as a verb, to be afraid of or worried about. Neutral register.",
+            "synonyms": [
+              "dread",
+              "anxiety",
+              "fright",
+              "terror",
+              "apprehension"
+            ],
+            "antonyms": [
+              "courage",
+              "confidence",
+              "calm",
+              "bravery"
+            ],
+            "examples": [
+              "His fear of public speaking kept him from applying for the manager job.",
+              "Many people fear that AI will replace their jobs."
+            ],
+            "historicalEvolution": "From Old English fǣr, meaning 'sudden danger, calamity'. By Middle English the word had shifted from the danger itself to the emotion it causes, which is now its main meaning."
           },
           {
-            "chinese": "无畏的",
-            "pos": "adjective",
-            "word": "fearless"
+            "term": "for fear of",
+            "chinese": "唯恐；生怕",
+            "ipa": "/fɚ ˈfɪr əv/",
+            "originalMeaning": "Because you are worried that something might happen; to avoid the risk of. Slightly formal; followed by a noun or -ing form.",
+            "synonyms": [
+              "in case",
+              "lest",
+              "to avoid"
+            ],
+            "antonyms": [
+              "in hopes of"
+            ],
+            "examples": [
+              "She didn't speak up in class for fear of saying something wrong.",
+              "We kept the windows shut for fear of letting the bees in."
+            ],
+            "historicalEvolution": "A fixed prepositional phrase in English since Middle English, using 'for' in its old sense of 'because of'. 'For fear that' followed by a clause is a related, more formal pattern."
           },
           {
-            "chinese": "害怕的",
-            "pos": "adjective",
-            "word": "afraid"
+            "term": "fear the worst",
+            "chinese": "做最坏的打算；担心出了大事",
+            "ipa": "/ˈfɪr ðə ˈwɝst/",
+            "originalMeaning": "To believe that the most unpleasant possible outcome has happened or will happen, usually because of a lack of news.",
+            "synonyms": [
+              "expect the worst",
+              "assume the worst",
+              "brace for bad news"
+            ],
+            "antonyms": [
+              "hope for the best",
+              "stay optimistic"
+            ],
+            "examples": [
+              "When he didn't answer for two days, his parents began to fear the worst.",
+              "Don't fear the worst; the doctor said the results look normal."
+            ],
+            "historicalEvolution": "A long-standing English expression built on the verb 'fear', often paired with its opposite, 'hope for the best'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/fɪr/",
+          "fastIpa": "/fɪɚ/",
+          "carefulSpeakerGuide": "One syllable: FEER. Start with a real f, top teeth on lower lip. The vowel glides into a clear American r; do not drop the r or say 'fee-ah'.",
+          "fastSpeechFeatures": [
+            "The vowel before r has a slight glide: /fɪɚ/.",
+            "In 'fear of', the r links into the vowel: 'FEER-uv'."
+          ],
+          "intonationAndChunking": "In 'my FEAR of HEIGHTS', the beats fall on FEAR and HEIGHTS, with the main fall on HEIGHTS.",
+          "keyDifference": "Finish with a full American r: FEER, not 'fee-uh'."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable or countable) and transitive verb",
+          "points": [
+            {
+              "label": "Noun and verb",
+              "excerpt": "fear",
+              "explanation": "As a noun it is uncountable for the emotion (shaking with fear) and countable for a specific worry (my biggest fear, fears about the economy); 'fear of' + noun or -ing. As a verb: fears, feared, fearing; 'fear that' + clause, or 'fear for' someone's safety. Adjectives: fearful, fearless."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a nervous young man standing at a podium in front of a small audience, gripping its edges with white knuckles and wide eyes, harsh conference room light, medium shot from the side; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/fɪɚ/"
       },
       "chinese": "恐惧；害怕",
       "id": "17",
       "image": "vocab/social-anxiety/17.webp",
-      "ipa": "fɪr",
+      "ipa": "/fɪɚ/",
       "word": "fear"
     },
     {
       "analysis": {
+        "translation": "颤抖；发抖",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'tremble' is standard American English for shaking from fear, nerves, cold or emotion, slightly more descriptive than 'shake'.",
           "evidence": [
-            "美国日常与文学描写紧张的高频搭配 hands tremble、voice trembled",
-            "美国演讲紧张话题的常见描述词"
-          ],
-          "explanation": "美英通用；情绪性颤抖义两地一致。",
-          "status": "shared"
+            "Common uses: 'her hands were trembling', 'his voice trembled', 'trembling with fear'.",
+            "In casual speech Americans often say 'shake' or 'shaking' instead.",
+            "It is especially common in writing and for voices and hands."
+          ]
         },
-        "antonyms": [
-          "steady",
-          "still"
-        ],
-        "confusables": [
-          "shiver",
-          "tremor"
-        ],
-        "definition": "To shake with small, rapid movements that you cannot stop, usually because of strong emotion such as nervousness or fear, or because of cold.",
-        "examples": [
-          "Her hands started to tremble before she went on stage.",
-          "His voice trembled when he introduced himself to the group."
-        ],
-        "forms": [
-          "trembles",
-          "trembled",
-          "trembling"
-        ],
-        "history": "源自拉丁语 tremere（颤抖），经古法语 trembler 进入英语；和 tremor（震颤）、tremendous 同根，词根核心都是『抖』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Tremble' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "tremble 的抖是『控制不住的小抖』：手抖、声抖、腿抖——紧张到发抖，脑子里先浮现这个画面。",
-        "pronunciation": {
-          "fastIpa": "ˈtrɛmbəl",
-          "notes": "重音在第一音节；第二音节是弱读的 /bəl/，海报标音漏掉了这个央元音，已补正。",
-          "slowIpa": "ˈtrɛm bəl"
-        },
-        "register": {
-          "explanation": "口语书面通用，描写身体反应时比 shake 更细腻、更带情绪色彩。",
-          "level": "中性"
-        },
-        "sense": "To shake slightly in an uncontrollable way, because you are nervous, afraid, cold, or weak.",
-        "synonyms": [
-          "shake",
-          "shiver",
-          "quiver"
-        ],
-        "usageNotes": "tremble 多指因情绪（紧张、恐惧、激动）或寒冷而发抖；单纯因冷发抖更常用 shiver，病理性的震颤医生会说 tremor。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "颤抖的",
-            "pos": "adjective",
-            "word": "trembling"
+            "term": "tremble",
+            "chinese": "颤抖；发抖",
+            "ipa": "/ˈtrɛmbəl/",
+            "originalMeaning": "To shake slightly and involuntarily with quick small movements, because of fear, nervousness, excitement, cold or weakness. Neutral, slightly descriptive register.",
+            "synonyms": [
+              "shake",
+              "shiver",
+              "quiver",
+              "quake",
+              "shudder"
+            ],
+            "antonyms": [
+              "hold steady",
+              "stay still"
+            ],
+            "examples": [
+              "My hands were trembling so much I could barely hold the microphone.",
+              "Her voice trembled as she thanked everyone at the funeral."
+            ],
+            "historicalEvolution": "From Old French trembler, from Medieval Latin tremulare, from Latin tremulus 'trembling', from tremere 'to shake'. 'Tremor', 'tremendous' and 'tremulous' share the root."
           },
           {
-            "chinese": "震颤；小地震",
-            "pos": "noun",
-            "word": "tremor"
+            "term": "tremble with fear",
+            "chinese": "吓得发抖",
+            "ipa": "/ˈtrɛmbəl wɪð ˈfɪr/",
+            "originalMeaning": "To shake because one is very frightened. The pattern 'tremble with' + emotion also works with anger, excitement or cold.",
+            "synonyms": [
+              "shake with fear",
+              "quake with fear",
+              "shiver with fright"
+            ],
+            "antonyms": [
+              "stand firm",
+              "stay calm"
+            ],
+            "examples": [
+              "The puppy trembled with fear during the thunderstorm.",
+              "She was trembling with excitement as she opened the acceptance letter."
+            ],
+            "historicalEvolution": "A long-established English pattern using 'with' to show the cause of the trembling, found from Middle English on."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈtrɛm.bəl/",
+          "fastIpa": "/ˈtrɛmbl̩/",
+          "carefulSpeakerGuide": "Two syllables: TREM-bul, stress on the first. Start with a tight 'tr' cluster, which sounds close to 'chr'. Close the lips for m and b. End with a dark l; do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "The ending is a syllabic dark l: /bl̩/, with no clear vowel.",
+            "The 'tr' at the start is affricated, close to 'chr': /tʃrɛm/."
+          ],
+          "intonationAndChunking": "In 'her HANDS were TREMbling', the beats fall on HANDS and TREM, with the main fall on TREM.",
+          "keyDifference": "End with a dark l made by raising the back of the tongue: TREM-bl, not 'trem-bo' or 'trem-ber'."
+        },
+        "grammar": {
+          "structure": "Intransitive verb (regular)",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "tremble",
+              "explanation": "Takes no object: 'my legs trembled', not 'trembled my legs'. Forms: trembles, trembled, trembling. Pattern: 'tremble with' + emotion or 'tremble at' a thought. The -ing form is common as an adjective: 'trembling hands'. Also a countable noun: 'a tremble in her voice'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a young woman's trembling hands holding a sheet of paper in front of a microphone on a stage, slight motion blur on the fingers, warm spotlight, shallow depth of field; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈtrɛmbl̩/"
       },
       "chinese": "颤抖",
       "id": "18",
       "image": "vocab/social-anxiety/18.webp",
-      "ipa": "ˈtrɛmbəl",
+      "ipa": "/ˈtrɛmbl̩/",
       "word": "tremble"
     },
     {
       "analysis": {
+        "translation": "结巴；结结巴巴地说",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans use 'stammer', mostly for nervous, halting speech; for the speech disorder, the usual American word is 'stutter', while 'stammer' is the more common British term.",
           "evidence": [
-            "美国日常对话中描述紧张结巴的常用词",
-            "美国影视中表现社恐角色开口困难的常用描写词"
-          ],
-          "explanation": "美英通用；紧张性结巴义两地一致，美国日常口语中与 stutter 常互换。",
-          "status": "shared"
+            "American writing uses 'stammer' for nervous moments: 'he stammered an apology'.",
+            "The American medical and everyday term for the condition is 'stutter', as in the Stuttering Foundation.",
+            "In British English, 'stammer' is the usual word for the disorder."
+          ]
         },
-        "antonyms": [
-          "articulate",
-          "speak fluently"
-        ],
-        "confusables": [
-          "stutter",
-          "stumble"
-        ],
-        "definition": "To talk in a halting way, repeating the first sounds of words or pausing unexpectedly, often worse under stress; also used as a noun for this way of speaking.",
-        "examples": [
-          "He stammered through his introduction and then went quiet.",
-          "She stammers a little whenever she has to speak in front of strangers."
-        ],
-        "forms": [
-          "stammers",
-          "stammered",
-          "stammering"
-        ],
-        "history": "源自古英语 stamerian（结巴地说），与德语 stammeln 同源，是一个拟声性质的词根，模仿的正是说话卡壳、起音重复的那种样子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Stammer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "stammer 的开头 sta- 本身就像卡住了：s-ta-ta……起音重复、出不来——词形本身就是口吃的样子。",
-        "pronunciation": {
-          "fastIpa": "ˈstæmɚ",
-          "notes": "重音在第一音节；美式词尾 -er 儿化读 /ɚ/，海报标的是英式不带 r 的读法，已订正。",
-          "slowIpa": "ˈstæ mɚ"
-        },
-        "register": {
-          "explanation": "口语书面通用；在美国，描述长期口吃时 stutter 更常见，stammer 更常指紧张时临时结巴。",
-          "level": "中性"
-        },
-        "sense": "To speak with difficulty, repeating sounds or stopping suddenly, especially when nervous; also the speech problem itself.",
-        "synonyms": [
-          "stutter",
-          "falter",
-          "stumble"
-        ],
-        "usageNotes": "stammer 和 stutter 在美国常可互换：stammer 更常指『紧张时临时结巴』，stutter 更常指长期的言语障碍。拿它形容别人要注意礼貌，别当面调侃。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "口吃（现象）",
-            "pos": "noun",
-            "word": "stammering"
+            "term": "stammer",
+            "chinese": "结巴；口吃",
+            "ipa": "/ˈstæmɚ/",
+            "originalMeaning": "To speak with sudden pauses and repeated sounds, especially from nervousness, embarrassment or surprise; also the halting way of speaking itself.",
+            "synonyms": [
+              "stutter",
+              "falter",
+              "stumble over one's words",
+              "hesitate"
+            ],
+            "antonyms": [
+              "speak fluently",
+              "speak smoothly"
+            ],
+            "examples": [
+              "When the officer asked for my license, I started to stammer.",
+              "Caught off guard by the question, the senator stammered for a moment."
+            ],
+            "historicalEvolution": "From Old English stamerian, related to Germanic words meaning 'to stop' or 'to be hindered'. It has meant speaking with involuntary pauses since Old English times."
           },
           {
-            "chinese": "口吃；结巴",
-            "pos": "verb",
-            "word": "stutter"
+            "term": "stammer out",
+            "chinese": "结结巴巴地说出",
+            "ipa": "/ˈstæmɚ ˈaʊt/",
+            "originalMeaning": "To manage to say something with great difficulty, pausing and repeating sounds because of nervousness. Usually followed by an object such as 'an apology' or 'a reply'.",
+            "synonyms": [
+              "stutter out",
+              "blurt out",
+              "mumble"
+            ],
+            "antonyms": [
+              "rattle off",
+              "say smoothly"
+            ],
+            "examples": [
+              "He stammered out an apology and hurried out of the room.",
+              "She could only stammer out a thank-you when they announced her name."
+            ],
+            "historicalEvolution": "A phrasal use of 'stammer' with 'out' meaning 'aloud, completely', a common English pattern also seen in 'blurt out' and 'spit out'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈstæ.mɚ/",
+          "fastIpa": "/ˈstæmɚ/",
+          "carefulSpeakerGuide": "Two syllables: STAM-er, stress on the first. The vowel is the flat 'a' of 'cat'. The ending is an r-colored schwa, as in 'hammer'. The t after s has no puff of air.",
+          "fastSpeechFeatures": [
+            "The ending is a single r-colored vowel /ɚ/, not 'mah'.",
+            "In 'stammered out', the d links into the vowel: 'STAM-er-dout'."
+          ],
+          "intonationAndChunking": "In 'he STAMmered out an aPOLogy', the beats fall on STAM and POL, with the main fall on POL.",
+          "keyDifference": "Use the 'cat' vowel and an American r ending: STAM-er, not 'stah-muh'."
+        },
+        "grammar": {
+          "structure": "Verb (intransitive or transitive); also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "stammer",
+              "explanation": "Intransitive (he began to stammer) or transitive with what is said as the object (she stammered a reply, or with a quote: 'I-I'm sorry,' he stammered). Forms: stammers, stammered, stammering. As a noun: 'he has a stammer'; Americans usually say 'he has a stutter'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a flustered young man in a suit, face flushed and hand raised awkwardly, trying to answer a question from a stern interviewer across a desk, office daylight, over-the-shoulder medium shot; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/ˈstæmɚ/"
       },
       "chinese": "口吃；结巴",
       "id": "19",
       "image": "vocab/social-anxiety/19.webp",
-      "ipa": "ˈstæmɚ",
+      "ipa": "/ˈstæmɚ/",
       "word": "stammer"
     },
     {
       "analysis": {
+        "translation": "脸红；涨红了脸",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'blush' is the everyday American word for turning red in the face from embarrassment or shyness, and it is also the American name for the makeup product.",
           "evidence": [
-            "美国日常对话的高频说法 She blushed",
-            "美国美妆语境中 blush 指腮红，同样高频"
-          ],
-          "explanation": "美英通用；脸红义与美妆义（腮红）两地都常用。",
-          "status": "shared"
+            "Everyday uses: 'she blushed', 'you're making me blush', 'blush easily'.",
+            "In American makeup, the cheek product is 'blush'; British English often says 'blusher'.",
+            "'Make someone blush' is a common way to react to a compliment."
+          ]
         },
-        "antonyms": [
-          "pale",
-          "blanch"
-        ],
-        "confusables": [
-          "flush",
-          "brush"
-        ],
-        "definition": "When your cheeks turn red involuntarily, usually from embarrassment, shyness, or a compliment; also used as a noun for that red color on the cheeks.",
-        "examples": [
-          "She blushed when everyone turned to look at her.",
-          "He blushes easily whenever he has to introduce himself."
-        ],
-        "forms": [
-          "blushes",
-          "blushed",
-          "blushing"
-        ],
-        "history": "源自古英语 blyscan（发红、发亮），与 blaze（火焰）同源；脸像被一簇小火苗点着一样烧红起来，就是 blush 的原始画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Blush' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "blush 和 blaze（火焰）是亲戚：脸颊像被点了一把小火，腾地一下烧红——就是脸红。",
-        "pronunciation": {
-          "fastIpa": "blʌʃ",
-          "notes": "只有一个音节；u 读 /ʌ/，sh 读 /ʃ/；注意别和 brush /brʌʃ/ 混读。",
-          "slowIpa": "blʌʃ"
-        },
-        "register": {
-          "explanation": "日常口语高频词，形容害羞尴尬时的脸红最贴切；同词还是美妆里的『腮红』。",
-          "level": "日常口语"
-        },
-        "sense": "To become red in the face because you are embarrassed, shy, or pleased; also the red color itself.",
-        "synonyms": [
-          "flush",
-          "turn red",
-          "go red"
-        ],
-        "usageNotes": "blush 多由害羞、尴尬、被夸引起，是社恐的典型身体反应；flush 更偏因热、酒或运动而脸红。《化妆品》主题里的 blush 是『腮红』，同词不同语境。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "脸红的",
-            "pos": "adjective",
-            "word": "blushing"
+            "term": "blush",
+            "chinese": "脸红",
+            "ipa": "/blʌʃ/",
+            "originalMeaning": "To become red in the face, involuntarily, because of embarrassment, shyness, shame or pleasure; as a noun, that reddening, or a cosmetic powder for the cheeks. Neutral register.",
+            "synonyms": [
+              "turn red",
+              "flush",
+              "go red",
+              "redden",
+              "color"
+            ],
+            "antonyms": [
+              "go pale",
+              "turn white"
+            ],
+            "examples": [
+              "He blushed when the whole office sang happy birthday to him.",
+              "I blush easily, so presentations are rough for me."
+            ],
+            "historicalEvolution": "From Old English blyscan 'to redden, glow', related to blysa 'flame, torch'. The sense 'turn red from embarrassment' developed in Middle English; the makeup sense is much later."
           },
           {
-            "chinese": "腮红（化妆品）",
-            "pos": "noun",
-            "word": "blusher"
+            "term": "make someone blush",
+            "chinese": "让某人脸红",
+            "ipa": "/ˈmeɪk ˌsʌmwʌn ˈblʌʃ/",
+            "originalMeaning": "To embarrass or flatter someone so that their face turns red. Often said playfully in response to a compliment: 'You're making me blush.'",
+            "synonyms": [
+              "embarrass",
+              "fluster",
+              "flatter"
+            ],
+            "antonyms": [
+              "put someone at ease"
+            ],
+            "examples": [
+              "Stop, you're making me blush!",
+              "His toast was so sweet it made the bride blush."
+            ],
+            "historicalEvolution": "A natural causative pattern with 'make' and the verb 'blush', long used in English. The playful reply 'You're making me blush' is a modern conversational formula."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/blʌʃ/",
+          "fastIpa": "/blʌʃ/",
+          "carefulSpeakerGuide": "One syllable: BLUSH. Start with a tight 'bl' cluster, with no vowel between b and l. The vowel is 'u' as in 'cup'. End with a rounded 'sh', and do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "The l in 'bl' is a clear, light l.",
+            "In 'blushed', the -ed is /t/: /blʌʃt/."
+          ],
+          "intonationAndChunking": "In 'you're MAKing me BLUSH', the beats fall on MAK and BLUSH, with a playful fall on BLUSH.",
+          "keyDifference": "Keep 'bl' together and end cleanly on 'sh': BLUSH, not 'buh-lush' or 'blushy'."
+        },
+        "grammar": {
+          "structure": "Intransitive verb; also a noun",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "blush",
+              "explanation": "Takes no object: 'she blushed', not 'blushed her face'. Forms: blushes, blushed (one syllable, ending in t), blushing. Patterns: 'blush at' a compliment, 'blush with' embarrassment. As a noun: 'a faint blush', and uncountable or countable for the makeup ('pink blush')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman at a café table covering her mouth with one hand as her cheeks turn pink and she laughs shyly at a compliment from a friend across the table, warm natural window light, medium close-up; no text, letters or captions visible anywhere; no illustration.",
+        "naturalSpeechIpa": "/blʌʃ/"
       },
       "chinese": "脸红",
       "id": "20",
       "image": "vocab/social-anxiety/20.webp",
-      "ipa": "blʌʃ",
+      "ipa": "/blʌʃ/",
       "word": "blush"
     }
   ]

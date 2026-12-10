@@ -13,957 +13,1556 @@
       "id": "01",
       "word": "kale",
       "chinese": "羽衣甘蓝",
-      "ipa": "keɪl",
+      "ipa": "/keɪɫ/",
       "image": "vocab/vegetables/01.webp",
       "analysis": {
-        "sense": "A leafy green vegetable with curly or flat dark-green leaves, eaten cooked or raw in salads and smoothies.",
-        "definition": "A hardy leafy green in the cabbage family, with tough curly leaves that are sautéed, baked into chips, or blended raw into salads and smoothies.",
-        "examples": [
-          "Kale is a popular base for green smoothies.",
-          "She baked the kale with olive oil and sea salt until it turned crisp."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "curly kale",
-            "pos": "noun",
-            "chinese": "卷叶羽衣甘蓝"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "collard greens",
-          "chard"
-        ],
-        "history": "源自古英语 cale 与拉丁语 caulis（卷心菜、茎），与 cabbage 同源；kale 本是北方欧洲最古老的叶菜之一，近二十年在北美因健康饮食走红。",
-        "mnemonic": "kale 和 cabbage 是远亲：记住 caulis 这根『菜茎』，羽衣甘蓝就是那棵只长叶子不包心的卷心菜亲戚。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Kale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与健康饮食内容里高频；超市沙拉区、果汁店菜单上随处可见。"
-        },
+        "translation": "羽衣甘蓝",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健康饮食文化让 kale 成了高频日常词。",
+          "explanation": "Yes — 'kale' is the standard name in American English, where it became a famous health-food trend in the 2010s; British English uses the same word.",
           "evidence": [
-            "美国超市沙拉货架上的 baby kale",
-            "健身食谱里常见的 kale smoothie"
+            "US grocery stores label it 'kale', with varieties like 'curly kale', 'lacinato kale' and 'baby kale'.",
+            "American menus feature 'kale salad', 'kale chips' and kale smoothies; the word became shorthand for healthy eating."
           ]
         },
+        "terms": [
+          {
+            "term": "kale",
+            "chinese": "羽衣甘蓝",
+            "ipa": "/keɪl/",
+            "originalMeaning": "A hardy leafy green in the cabbage family with tough, dark-green curly or flat leaves that do not form a head; eaten raw, sautéed or baked.",
+            "synonyms": [
+              "leaf cabbage",
+              "borecole"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Massage the kale with olive oil and lemon so it isn't so tough.",
+              "She adds a handful of kale to her smoothie every morning."
+            ],
+            "historicalEvolution": "From northern English and Scots 'cale', a form of 'cole' (cabbage), ultimately from Latin 'caulis' (stem, cabbage). Long a peasant crop, it became an American superfood trend around 2010."
+          },
+          {
+            "term": "kale chips",
+            "chinese": "烤羽衣甘蓝脆片",
+            "ipa": "/ˈkeɪl ˌtʃɪps/",
+            "originalMeaning": "Pieces of kale leaf tossed with oil and salt and baked until crisp, eaten as a snack in place of potato chips.",
+            "synonyms": [
+              "baked kale"
+            ],
+            "antonyms": [
+              "potato chips"
+            ],
+            "examples": [
+              "I tried making kale chips, but they burned in about two minutes.",
+              "The health food store sells kale chips in five flavors."
+            ],
+            "historicalEvolution": "A 2000s American health-food invention that spread with the kale craze of the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "keɪl",
-          "fastIpa": "keɪl",
-          "notes": "单音节；a 读 /eɪ/ 双元音，滑到位再收 l。"
+          "slowIpa": "/ˈkeɪl/",
+          "fastIpa": "/keɪɫ/",
+          "carefulSpeakerGuide": "One syllable: KALE, rhymes with 'mail'. The vowel glides from 'e' to 'ee', and the final l is dark.",
+          "fastSpeechFeatures": [
+            "The final l is dark and may sound like 'kayuhl': /keɪɫ/.",
+            "In 'kale salad' the l links into the s: /ˈkeɪɫ ˈsæləd/."
+          ],
+          "intonationAndChunking": "In 'KALE chips' the compound stress falls on KALE; in 'a KALE SALad' both words are stressed.",
+          "keyDifference": "Say the full glide /eɪ/ and a clear final l; 'kay' or 'kell' are the usual errors."
         },
-        "usageNotes": "kale 多作不可数名词（some kale）；叶子偏硬，做沙拉时常先用手揉软（massaged kale），煮食则可去掉粗梗。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "kale",
+              "explanation": "Uncountable: 'some kale', 'a bunch of kale', 'a kale leaf'. Not 'a kale' or 'kales' in normal use. Often a noun modifier: 'kale salad', 'kale smoothie'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bunch of dark-green curly kale on a wooden cutting board in a home kitchen, a person's hands tearing the leaves off the stems into a salad bowl; close-medium shot, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/keɪɫ/"
       }
     },
     {
       "id": "02",
       "word": "carrot",
       "chinese": "胡萝卜",
-      "ipa": "ˈkærət",
+      "ipa": "/ˈkɛrət/",
       "image": "vocab/vegetables/02.webp",
       "analysis": {
-        "sense": "A long, orange root vegetable, eaten raw, cooked, or juiced, and known for being rich in beta-carotene.",
-        "definition": "The orange taproot of the carrot plant; crunchy and sweet when raw, softer and sweeter when roasted, steamed, or added to soups and stews.",
-        "examples": [
-          "He snacks on baby carrots and hummus at his desk.",
-          "The stew needs two cups of chopped carrots."
-        ],
-        "forms": [
-          "carrots"
-        ],
-        "wordFamily": [
-          {
-            "word": "carrot",
-            "pos": "adjective",
-            "chinese": "胡萝卜色的；橙红色的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "parsnip"
-        ],
-        "history": "源自法语 carotte 与拉丁语 carota，最远可追到希腊语 karōton；橙色品种是荷兰人 17 世纪选育出来的，之前胡萝卜多为紫色或黄色。",
-        "mnemonic": "carrot 的词根里有『头』的影子（希腊语 kara 是头）：胡萝卜就是那根带头的橙色长根。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Carrot' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，买菜、做饭、儿童餐话题里天天用。"
-        },
+        "translation": "胡萝卜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；baby carrots 是美国超市的标志性零食蔬菜。",
+          "explanation": "Yes — 'carrot' is the standard word in American and British English alike.",
           "evidence": [
-            "美国超市的 baby carrots（一袋装小胡萝卜）",
-            "俗语 carrot and stick（胡萝卜加大棒）"
+            "US grocery stores sell 'carrots', 'baby carrots' and 'shredded carrots' under this name.",
+            "There is no regional alternative; 'carrot sticks' and 'carrot cake' are everyday American terms."
           ]
         },
+        "terms": [
+          {
+            "term": "carrot",
+            "chinese": "胡萝卜",
+            "ipa": "/ˈkærət/",
+            "originalMeaning": "The long, orange, tapering root of the carrot plant, eaten raw or cooked, crunchy and slightly sweet.",
+            "synonyms": [
+              "baby carrot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I packed some carrot sticks and hummus for lunch.",
+              "Roast the carrots with honey until they're soft and caramelized."
+            ],
+            "historicalEvolution": "From French 'carotte', via Latin from Greek 'karōton'. It entered English in the 1500s; the familiar orange variety was developed in Europe around the 1600s, earlier carrots being mostly purple or yellow."
+          },
+          {
+            "term": "carrot and stick",
+            "chinese": "胡萝卜加大棒；软硬兼施",
+            "ipa": "/ˌkærət ən ˈstɪk/",
+            "originalMeaning": "A mix of rewards and threats used to persuade someone; from the image of luring a donkey with a carrot and driving it with a stick.",
+            "synonyms": [
+              "reward and punishment",
+              "incentives and penalties"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The company used a carrot-and-stick approach: bonuses for hitting targets, warnings for missing them.",
+              "Diplomats are trying a mix of carrot and stick to bring both sides back to the table."
+            ],
+            "historicalEvolution": "Recorded from the late 1800s; widely used in 20th-century politics and management writing. 'Dangle a carrot' alone means to offer a reward."
+          },
+          {
+            "term": "baby carrots",
+            "chinese": "迷你胡萝卜；小胡萝卜",
+            "ipa": "/ˈbeɪbi ˌkærəts/",
+            "originalMeaning": "Small, peeled, rounded pieces of carrot sold in bags as a ready-to-eat snack; in the US usually cut from larger carrots.",
+            "synonyms": [
+              "baby-cut carrots",
+              "carrot sticks"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I keep a bag of baby carrots in the fridge for after-school snacks.",
+              "The veggie tray had baby carrots, celery and ranch dip."
+            ],
+            "historicalEvolution": "Introduced by a California farmer in the 1980s as a way to use misshapen carrots; now a fixture of American lunch boxes."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæ rət",
-          "fastIpa": "ˈkærət",
-          "notes": "重音在第一音节；美式 r 卷舌明显，第二音节弱读 /ət/。海报标音偏英式，本卡已按美式重标。"
+          "slowIpa": "/ˈkær.ət/",
+          "fastIpa": "/ˈkɛrət/",
+          "carefulSpeakerGuide": "Two syllables: KAIR-ut. Stress the first. The second vowel is a weak schwa, and the final t is light.",
+          "fastSpeechFeatures": [
+            "Most Americans merge the first vowel toward 'air': /ˈkɛrət/, so 'carrot' sounds like 'carat'.",
+            "The final t is often a glottal stop: /ˈkɛrəʔ/; before a vowel it flaps: 'carrot is' /ˈkɛrəɾɪz/."
+          ],
+          "intonationAndChunking": "In 'CARrot cake' the compound stress is on CAR; in 'carrot and STICK' the last word takes the stress.",
+          "keyDifference": "Keep the second syllable weak ('ut'), not 'ca-ROT', and use an American r."
         },
-        "usageNotes": "baby carrot 多数不是真的小胡萝卜，而是把大胡萝卜切削成小段的加工品；carrot top 指胡萝卜缨子，也俚指红头发的人。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "carrot",
+              "explanation": "Countable as a whole vegetable: 'two carrots'. When chopped or as food it can be uncountable: 'some grated carrot', 'carrot in the soup'. Common modifier: 'carrot cake', 'carrot juice'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bunch of freshly pulled orange carrots with green tops lying on dark soil in a backyard garden, a gardener's gloved hand holding one up; close-medium shot, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɛrət/"
       }
     },
     {
       "id": "03",
       "word": "tomato",
       "chinese": "番茄",
-      "ipa": "təˈmeɪtoʊ",
+      "ipa": "/təˈmeɪɾoʊ/",
       "image": "vocab/vegetables/03.webp",
       "analysis": {
-        "sense": "A round, red (or yellow) fruit eaten as a vegetable, used raw in salads and sandwiches and cooked into sauces.",
-        "definition": "A juicy fruit with seeds and smooth skin, treated as a vegetable in cooking; the base of ketchup, pasta sauce, and countless salads and sandwiches.",
-        "examples": [
-          "Slice the tomato and layer it on the sandwich.",
-          "She grows cherry tomatoes on her balcony every summer."
-        ],
-        "forms": [
-          "tomatoes"
-        ],
-        "wordFamily": [
-          {
-            "word": "tomatoey",
-            "pos": "adjective",
-            "chinese": "番茄味浓的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "potato"
-        ],
-        "history": "源自西班牙语 tomate，最远是墨西哥原住民纳瓦特尔语的 tomatl；16 世纪传入欧洲时曾被当成有毒观赏植物，晚得多才成为食材。",
-        "mnemonic": "tomato 从 tomatl 一路传进英语：记住那句老话，拼写就跟着西班牙语的 tomate 走。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Tomato' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；美式读法 təˈmeɪtoʊ 与英式 təˈmɑːtoʊ 不同，是经典的美英发音分界词。"
-        },
+        "translation": "番茄；西红柿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "词本身美英通用，但读音分美英：美式读 /eɪ/，英式读 /ɑː/，本卡收美式读法。",
+          "explanation": "Yes — 'tomato' is the word everywhere; the American difference is pronunciation, 'tuh-MAY-toe', where British English says 'tuh-MAH-toe'.",
           "evidence": [
-            "美国人唱的歌词 You say tomato, I say tomahto 就在调侃这组读音",
-            "美国超市里的 Roma tomatoes、cherry tomatoes"
+            "US produce sections sell 'Roma tomatoes', 'cherry tomatoes' and 'heirloom tomatoes'.",
+            "The famous 'you say tomato, I say tomahto' line plays on the US/UK pronunciation difference."
           ]
         },
+        "terms": [
+          {
+            "term": "tomato",
+            "chinese": "番茄；西红柿",
+            "ipa": "/təˈmeɪtoʊ/",
+            "originalMeaning": "A soft, juicy red or yellow fruit with many seeds, eaten raw or cooked and treated as a vegetable in cooking.",
+            "synonyms": [
+              "love apple"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you slice a tomato for the burgers?",
+              "Our garden produced more tomatoes than we could eat this summer."
+            ],
+            "historicalEvolution": "From Spanish 'tomate', from Nahuatl 'tomatl'. It entered English in the 1600s as 'tomate'; the '-o' ending appeared in the 1700s, probably by analogy with 'potato'."
+          },
+          {
+            "term": "cherry tomato",
+            "chinese": "圣女果；小番茄",
+            "ipa": "/ˈtʃɛri təˌmeɪtoʊ/",
+            "originalMeaning": "A small, round, bite-sized tomato, usually red and sweet, eaten whole in salads or as a snack.",
+            "synonyms": [
+              "grape tomato"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Toss halved cherry tomatoes with basil and mozzarella.",
+              "The kids ate the whole carton of cherry tomatoes before dinner."
+            ],
+            "historicalEvolution": "Named for its cherry-like size; the term was common in American seed catalogs by the early 1900s."
+          },
+          {
+            "term": "tomato sauce",
+            "chinese": "番茄酱汁；番茄沙司",
+            "ipa": "/təˈmeɪtoʊ ˌsɔs/",
+            "originalMeaning": "In American English, a cooked sauce of tomatoes used for pasta and pizza, not ketchup; British and Australian English often use it for ketchup.",
+            "synonyms": [
+              "marinara",
+              "pasta sauce",
+              "red sauce"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Simmer the meatballs in tomato sauce for twenty minutes.",
+              "This jar of tomato sauce has way too much sugar in it."
+            ],
+            "historicalEvolution": "Recorded in English from the 1700s; the American sense narrowed to pasta and pizza sauce, while 'ketchup' took over the table-condiment sense."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tə ˈmeɪ toʊ",
-          "fastIpa": "təˈmeɪtoʊ",
-          "notes": "重音在第二音节；美式 ma 读 /meɪ/，不要读成英式的 /mɑː/。海报标音写成双 t 的失真形式，本卡已订正。"
+          "slowIpa": "/tə.ˈmeɪ.toʊ/",
+          "fastIpa": "/təˈmeɪɾoʊ/",
+          "carefulSpeakerGuide": "Three syllables: tuh-MAY-toe. Stress the middle. The first syllable is a weak schwa; the middle has the 'ay' glide, not 'ah'.",
+          "fastSpeechFeatures": [
+            "The second t is flapped in American speech: /təˈmeɪɾoʊ/, like 'tuh-MAY-doe'.",
+            "The first vowel almost disappears: /tˈmeɪɾoʊ/."
+          ],
+          "intonationAndChunking": "In 'CHERry tomato' the compound stress falls on CHER; in 'tomato SAUCE' it falls on SAUCE.",
+          "keyDifference": "Say American 'MAY' with a flapped t, not British 'MAH-toe', and keep the first syllable weak."
         },
-        "usageNotes": "植物学上 tomato 是水果，烹饪和超市分类里算蔬菜；复数是 tomatoes（加 -es）。green tomato 指未熟的青番茄，南方菜里常油炸食用。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tomato",
+              "explanation": "Plural 'tomatoes' with -es, a common spelling error ('tomatos' is wrong). Countable for whole fruit, uncountable when chopped or as an ingredient: 'add some diced tomato'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: ripe red tomatoes on the vine in a farmers market crate, a shopper picking one up to check it; close-medium shot, bright morning sunlight under a canopy. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/təˈmeɪɾoʊ/"
       }
     },
     {
       "id": "04",
       "word": "okra",
       "chinese": "秋葵",
-      "ipa": "ˈoʊkrə",
+      "ipa": "/ˈoʊkrə/",
       "image": "vocab/vegetables/04.webp",
       "analysis": {
-        "sense": "A green, ridged pod vegetable with a sticky inside, used in soups, stews, and Southern cooking like gumbo.",
-        "definition": "The long green seed pods of the okra plant; sliced pods thicken soups and stews, and whole pods are often fried, grilled, or pickled.",
-        "examples": [
-          "Fried okra is a classic Southern side dish.",
-          "Add the okra to the gumbo in the last twenty minutes."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "gumbo",
-            "pos": "noun",
-            "chinese": "秋葵浓汤（路易斯安那名菜）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "orca"
-        ],
-        "history": "源自西非语言（如伊博语 ọ́kụrụ），随奴隶贸易传入美洲，成为美国南方与路易斯安那烹饪的标志食材之一。",
-        "mnemonic": "okra 是从西非一路漂洋过海到路易斯安那的词：想到 gumbo 浓汤，就想到那根黏黏的绿色荚。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Okra' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国南方饮食语境里是日常词；其他地区多在超市冷冻区和民族食品区见到。"
-        },
+        "translation": "秋葵",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英都用 okra 一词，但它在美国南方菜里的地位远高于英国，是美式饮食文化词。",
+          "explanation": "Yes — 'okra' is the standard American name, strongly associated with Southern cooking; British and Indian English also use 'ladies' fingers'.",
           "evidence": [
-            "美国南方餐馆菜单上的 fried okra",
-            "路易斯安那名菜 gumbo 靠 okra 增稠"
+            "American menus and recipes say 'fried okra', 'okra and tomatoes' and 'okra in gumbo'.",
+            "'Ladies' fingers' is British and South Asian usage and is rarely heard in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "okra",
+            "chinese": "秋葵",
+            "ipa": "/ˈoʊkrə/",
+            "originalMeaning": "The long, green, ridged seed pods of a plant in the mallow family, with a sticky inside that thickens soups and stews.",
+            "synonyms": [
+              "ladies' fingers",
+              "gumbo (regional)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandmother always put okra in her gumbo.",
+              "If you don't like slimy okra, try roasting it at high heat."
+            ],
+            "historicalEvolution": "From a West African language, probably Igbo 'ọ́kụ̀rụ̀'. The plant came to the Americas with the slave trade, and the word is recorded in English from the early 1700s."
+          },
+          {
+            "term": "fried okra",
+            "chinese": "炸秋葵",
+            "ipa": "/ˌfraɪd ˈoʊkrə/",
+            "originalMeaning": "Sliced okra coated in cornmeal and fried until crisp; a classic Southern side dish.",
+            "synonyms": [
+              "breaded okra"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The barbecue place serves fried okra as a side.",
+              "Fried okra isn't slimy at all if the oil is hot enough."
+            ],
+            "historicalEvolution": "A dish of the American South, part of soul food and Southern home cooking since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ krə",
-          "fastIpa": "ˈoʊkrə",
-          "notes": "重音在第一音节；o 读 /oʊ/ 双元音，海报把首元音误写成长音 o，本卡已订正。"
+          "slowIpa": "/ˈoʊ.krə/",
+          "fastIpa": "/ˈoʊkrə/",
+          "carefulSpeakerGuide": "Two syllables: OH-kruh. Stress the first, with the 'oh' glide. The kr cluster has no vowel between k and r.",
+          "fastSpeechFeatures": [
+            "The final vowel is a weak schwa: 'OH-kruh'.",
+            "The k is barely released before r, so 'kr' sounds like one tight cluster: /ˈoʊkrə/."
+          ],
+          "intonationAndChunking": "In 'fried OKra' the noun takes the main stress. Alone: OKra↘.",
+          "keyDifference": "Start with the full /oʊ/ glide and keep 'kr' tight: not 'oh-ker-ah'."
         },
-        "usageNotes": "okra 切开后有黏液，很多人不爱；先干煎或油炸再下锅可以减少黏感。它在 gumbo 里兼作增稠剂。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "okra",
+              "explanation": "Usually uncountable: 'some okra', 'a pound of okra'. Count pieces with 'pods': 'six okra pods'. It is also a common modifier: 'okra stew'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cast-iron skillet of golden cornmeal-fried okra on a Southern kitchen table next to a plate of fresh green okra pods; close-medium shot from a slight high angle, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊkrə/"
       }
     },
     {
       "id": "05",
       "word": "cucumber",
       "chinese": "黄瓜",
-      "ipa": "ˈkjukʌmbɚ",
+      "ipa": "/ˈkjukʌmbɚ/",
       "image": "vocab/vegetables/05.webp",
       "analysis": {
-        "sense": "A long, green-skinned vegetable with watery, crisp flesh, eaten raw in salads and sandwiches or pickled.",
-        "definition": "A cylindrical green fruit eaten as a vegetable; crisp and mild when fresh, and the usual base for American pickles when brined in vinegar.",
-        "examples": [
-          "She put cucumber slices and lemon in her water bottle.",
-          "The salad has cucumber, tomato, and red onion."
-        ],
-        "forms": [
-          "cucumbers"
-        ],
-        "wordFamily": [
-          {
-            "word": "pickle",
-            "pos": "noun",
-            "chinese": "腌黄瓜；泡菜"
-          }
-        ],
-        "synonyms": [
-          "garden cucumber"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "zucchini"
-        ],
-        "history": "源自拉丁语 cucumis（黄瓜），经古法语进入英语；黄瓜原产于南亚，三千多年前就已在印度栽培。",
-        "mnemonic": "cucumber 开头 cu- 和拉丁语 cucumis 一样圆滚滚：想想那根圆长的水灵黄瓜就记住拼写。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Cucumber' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；cool as a cucumber（镇定自若）是常用习语。"
-        },
+        "translation": "黄瓜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人说的 pickle 默认就是腌黄瓜。",
+          "explanation": "Yes — 'cucumber' is the standard word in American and British English alike.",
           "evidence": [
-            "美国三明治店里的 dill pickles",
-            "习语 cool as a cucumber"
+            "US stores sell 'cucumbers', 'English cucumbers' and 'Persian cucumbers'; pickled ones are simply 'pickles'.",
+            "Americans say 'cuke' casually, especially gardeners."
           ]
         },
+        "terms": [
+          {
+            "term": "cucumber",
+            "chinese": "黄瓜",
+            "ipa": "/ˈkjuˌkʌmbɚ/",
+            "originalMeaning": "A long, green-skinned fruit of a vine in the gourd family, with crisp, watery flesh, eaten raw or pickled as a vegetable.",
+            "synonyms": [
+              "cuke"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Slice a cucumber into the salad for some crunch.",
+              "She put cucumber slices on her eyes to reduce the puffiness."
+            ],
+            "historicalEvolution": "From Old French 'cocombre', from Latin 'cucumis'. It entered English in the 1300s; in the 1600s to 1700s it was often pronounced and spelled 'cowcumber'."
+          },
+          {
+            "term": "cool as a cucumber",
+            "chinese": "泰然自若；冷静沉着",
+            "ipa": "/ˈkul əz ə ˈkjuˌkʌmbɚ/",
+            "originalMeaning": "Informal simile: very calm and relaxed, especially under pressure; based on the cool, watery feel of cucumber flesh.",
+            "synonyms": [
+              "calm and collected",
+              "unflappable",
+              "composed"
+            ],
+            "antonyms": [
+              "nervous wreck",
+              "flustered"
+            ],
+            "examples": [
+              "Everyone else panicked, but the pilot stayed cool as a cucumber.",
+              "She walked into her final exam cool as a cucumber."
+            ],
+            "historicalEvolution": "Recorded from the early 1700s, appearing in a 1732 poem by John Gay; it remains a common, slightly folksy expression in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkju kʌm bɚ",
-          "fastIpa": "ˈkjukʌmbɚ",
-          "notes": "重音在第一音节；cu 读 /kju/ 带滑音，词尾 -ber 美式读儿化 /bɚ/（非重读用 ɚ）。"
+          "slowIpa": "/ˈkju.ˌkʌm.bɚ/",
+          "fastIpa": "/ˈkjukʌmbɚ/",
+          "carefulSpeakerGuide": "Three syllables: KYOO-kum-ber. Main stress on KYOO. It starts with 'cue', the middle has the short 'uh' of 'cup', and it ends with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The ending 'ber' is a weak /bɚ/, not 'bah'.",
+            "In 'cool as a cucumber', 'as a' reduces to /əzə/: /ˈkuləzəˈkjukʌmbɚ/."
+          ],
+          "intonationAndChunking": "In 'cool as a CUcumber' the simile ends with the main fall on CU.",
+          "keyDifference": "Begin with 'kyoo', not 'koo', and finish with a real American r."
         },
-        "usageNotes": "美国人说 pickle 时默认指腌黄瓜，而不是泛指泡菜；新鲜黄瓜分 slicing（生吃）和 pickling（腌制）两大类。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cucumber",
+              "explanation": "Countable for the whole vegetable ('two cucumbers'); uncountable when sliced as food ('some cucumber in the salad'). A pickled cucumber is a 'pickle' in American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person slicing a long green cucumber into thin rounds on a white cutting board, a bowl of salad greens beside it; close-up, bright natural kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkjukʌmbɚ/"
       }
     },
     {
       "id": "06",
       "word": "onion",
       "chinese": "洋葱",
-      "ipa": "ˈʌnjən",
+      "ipa": "/ˈʌnjən/",
       "image": "vocab/vegetables/06.webp",
       "analysis": {
-        "sense": "A round vegetable with papery skin and strong-smelling layers, used chopped in almost every kind of cooking.",
-        "definition": "The bulb of the onion plant, made of fleshy layers with a sharp raw bite that turns sweet when cooked; a base ingredient in soups, sauces, and stir-fries worldwide.",
-        "examples": [
-          "Chop the onion finely before it goes into the pan.",
-          "Caramelized onions make the burger taste sweet and rich."
-        ],
-        "forms": [
-          "onions"
-        ],
-        "wordFamily": [
-          {
-            "word": "oniony",
-            "pos": "adjective",
-            "chinese": "洋葱味重的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "shallot"
-        ],
-        "history": "源自拉丁语 unio（一体、珍珠），经法语 oignon 进入英语；名字说的是洋葱层层合一的球体，也像一颗大珍珠。",
-        "mnemonic": "unio 是『合而为一』：洋葱一层层抱成一个球，就是 unio 说的那个『一体』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Onion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，做饭场景必备。"
-        },
+        "translation": "洋葱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市按颜色分 yellow、red、white、sweet 等品种。",
+          "explanation": "Yes — 'onion' is the standard word everywhere; the American difference is in names for related plants, such as 'green onion' for what British English calls 'spring onion'.",
           "evidence": [
-            "美国超市常见的 yellow onion 和 sweet onion",
-            "洋葱圈 onion rings 是美式小吃"
+            "US stores sell 'yellow onions', 'red onions', 'sweet onions' and 'green onions' (scallions).",
+            "British 'spring onion' is rare in the US, where 'green onion' or 'scallion' is used."
           ]
         },
+        "terms": [
+          {
+            "term": "onion",
+            "chinese": "洋葱",
+            "ipa": "/ˈʌnjən/",
+            "originalMeaning": "The round bulb of a plant in the lily family, made of layers under a papery skin, with a sharp smell and taste that turns sweet when cooked.",
+            "synonyms": [
+              "yellow onion",
+              "bulb onion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Chopping onions always makes me cry.",
+              "Sauté the onion and garlic before you add the beef."
+            ],
+            "historicalEvolution": "From Anglo-French 'union', from Latin 'unio', a single large pearl or a kind of onion. It entered English in the 1300s."
+          },
+          {
+            "term": "green onion",
+            "chinese": "葱；小葱",
+            "ipa": "/ˌɡrin ˈʌnjən/",
+            "originalMeaning": "A young onion with a small white base and long green leaves, eaten raw or cooked; the usual American name for the scallion.",
+            "synonyms": [
+              "scallion",
+              "spring onion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Top the fried rice with sliced green onions.",
+              "I need a bunch of green onions for the pancakes."
+            ],
+            "historicalEvolution": "A descriptive American term; 'scallion' is older, from Latin 'Ascalonia', the onion of Ascalon."
+          },
+          {
+            "term": "onion rings",
+            "chinese": "洋葱圈",
+            "ipa": "/ˈʌnjən ˌrɪŋz/",
+            "originalMeaning": "Rings of sliced onion dipped in batter or breading and deep-fried; a classic American side dish.",
+            "synonyms": [
+              "fried onion rings"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get onion rings instead of fries with that?",
+              "The diner is famous for its huge, crunchy onion rings."
+            ],
+            "historicalEvolution": "Recipes appear in the early 1900s; onion rings became fast-food staples in mid-century America."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʌn jən",
-          "fastIpa": "ˈʌnjən",
-          "notes": "重音在第一音节；on- 读 /ʌn/，别按拼写读成『欧』。海报标音基本可用，本卡按标准美式规范化。"
+          "slowIpa": "/ˈʌn.jən/",
+          "fastIpa": "/ˈʌnjən/",
+          "carefulSpeakerGuide": "Two syllables: UN-yun. Stress the first. Start with the short 'uh' of 'cup', not 'oh', and the second syllable has a 'y' glide.",
+          "fastSpeechFeatures": [
+            "The second vowel is a weak schwa: /jən/.",
+            "In 'green onion' the n links smoothly into the vowel: /ˌɡriˈnʌnjən/."
+          ],
+          "intonationAndChunking": "In 'green ONion' the noun takes the main stress; in 'ONion rings' the compound stress is on ON.",
+          "keyDifference": "Begin with /ʌ/ ('un'), not 'oh-nee-on'; it is two syllables, not three."
         },
-        "usageNotes": "切洋葱流泪是丙硫醛类气体刺激眼睛；冷藏后切、靠近水流切都能缓解。green onion 在美国指小葱，与本词的球茎洋葱不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "onion",
+              "explanation": "Countable as a whole bulb ('two onions'); uncountable as chopped food ('a cup of diced onion', 'too much onion'). Often a modifier: 'onion soup', 'onion powder'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home cook dicing a yellow onion on a wooden board, eyes slightly squinting, onion skins and a chef's knife nearby; close-medium shot, warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʌnjən/"
       }
     },
     {
       "id": "07",
       "word": "leek",
       "chinese": "韭葱",
-      "ipa": "lik",
+      "ipa": "/lik/",
       "image": "vocab/vegetables/07.webp",
       "analysis": {
-        "sense": "A long vegetable in the onion family with a white stalk and flat green leaves, with a mild, sweet onion flavor.",
-        "definition": "A member of the onion family grown for its thick white stalk and flat leaves; milder than onion, it is sliced into soups, pies, and potato dishes.",
-        "examples": [
-          "Potato leek soup is on the menu today.",
-          "Wash the leeks well — sand hides between the layers."
-        ],
-        "forms": [
-          "leeks"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "chives",
-          "scallion"
-        ],
-        "history": "源自古英语 lēac，本义泛指洋葱蒜类植物，与 garlic 同源；韭葱还是威尔士的国家象征，戴韭葱上战场是威尔士传说里的老传统。",
-        "mnemonic": "leek 和 garlic 是同根亲戚（都带 -lic/leac 的尾巴）：一个是蒜，一个是长得像大葱的韭葱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Leek' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，汤品和农贸市场语境常见；不如 onion 高频，但超市常年有售。"
-        },
+        "translation": "韭葱；大葱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；威尔士文化里 leek 是标志性蔬菜。",
+          "explanation": "Yes — 'leek' is the only standard name in American English, although leeks are less central to American home cooking than to British or French cooking.",
           "evidence": [
-            "美国农贸市场秋冬季的 leeks",
-            "经典汤品 potato leek soup"
+            "US recipes call for 'leeks' mainly in 'potato leek soup' and braises.",
+            "American cooks often warn about the dirt hidden between the layers: 'wash the leeks well'."
           ]
         },
+        "terms": [
+          {
+            "term": "leek",
+            "chinese": "韭葱；大葱",
+            "ipa": "/lik/",
+            "originalMeaning": "A vegetable in the onion family with a long, thick white stalk and flat green leaves, milder and sweeter than an onion.",
+            "synonyms": [
+              "allium"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Slice the leeks lengthwise and rinse out the grit.",
+              "The farmers market had huge leeks this week."
+            ],
+            "historicalEvolution": "From Old English 'lēac', related to German 'Lauch'. It once meant any onion-like plant, surviving in words like 'garlic' (from 'gār' spear plus 'lēac')."
+          },
+          {
+            "term": "potato leek soup",
+            "chinese": "土豆韭葱汤",
+            "ipa": "/pəˈteɪɾoʊ ˈlik ˌsup/",
+            "originalMeaning": "A creamy soup made from potatoes and leeks, often blended smooth; the most common way Americans eat leeks.",
+            "synonyms": [
+              "leek and potato soup",
+              "vichyssoise"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Nothing beats a bowl of potato leek soup on a cold night.",
+              "I made potato leek soup with the leeks from our CSA box."
+            ],
+            "historicalEvolution": "A French and British classic; the cold version, vichyssoise, was popularized in New York around 1917."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "lik",
-          "fastIpa": "lik",
-          "notes": "单音节；ee 读长音 /i/，别读成短音的 lick。"
+          "slowIpa": "/ˈlik/",
+          "fastIpa": "/lik/",
+          "carefulSpeakerGuide": "One syllable: LEEK, a long tense 'ee' and a clear final k. Sounds the same as 'leak'.",
+          "fastSpeechFeatures": [
+            "The final k may be unreleased before a consonant: 'leek soup' /lik̚ sup/.",
+            "Plural 'leeks' ends in /ks/."
+          ],
+          "intonationAndChunking": "In 'potato LEEK soup' stress lands on LEEK and the soup word is lower.",
+          "keyDifference": "Make the vowel long /i/ so it does not sound like 'lick', and pronounce the final k."
         },
-        "usageNotes": "⚠️ 海报把 leek 译作『韭菜』不准确：韭菜是 garlic chives（细叶、韭花味浓），leek 是粗茎的韭葱，更像放大的大葱，本卡 gloss 已订正为『韭葱』。leek 主要吃白色茎部，层间易藏泥沙，要剖开冲洗。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "leek",
+              "explanation": "Countable: 'a leek', 'three leeks'. Uncountable when sliced as an ingredient: 'a cup of sliced leek'. Do not confuse with 'leak' (a hole that lets liquid escape), which sounds the same."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: three long leeks with white stalks and dark-green leaves on a kitchen counter, one sliced in half lengthwise being rinsed under a faucet; close-medium shot, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lik/"
       }
     },
     {
       "id": "08",
       "word": "broccoli",
       "chinese": "西兰花",
-      "ipa": "ˈbrɑkəli",
+      "ipa": "/ˈbrɑkli/",
       "image": "vocab/vegetables/08.webp",
       "analysis": {
-        "sense": "A green vegetable with a thick stalk and a head of small green florets, eaten steamed, roasted, or raw.",
-        "definition": "A cabbage-family vegetable whose edible part is a cluster of unopened green flower buds on a thick stalk; a staple side dish and stir-fry ingredient.",
-        "examples": [
-          "Steamed broccoli with a little garlic is her favorite side.",
-          "The kids will only eat broccoli with cheese sauce on it."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "broccolini",
-            "pos": "noun",
-            "chinese": "小松菜心（西兰花与芥蓝的杂交种）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cauliflower"
-        ],
-        "history": "源自意大利语 broccolo（小嫩芽），是 brocco（芽、尖）的指小词；西兰花在意大利栽培了上千年，20 世纪才在美国普及。",
-        "mnemonic": "broccolo 是『小芽』：西兰花那一头绿，其实是一大簇没开花的小芽。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Broccoli' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，美国儿童餐和健康餐的常客。"
-        },
+        "translation": "西兰花；西蓝花",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；broccoli 是美国销量最大的绿叶类蔬菜之一。",
+          "explanation": "Yes — 'broccoli' is the standard name in American and British English alike.",
           "evidence": [
-            "美国超市冷冻区的 broccoli florets",
-            "俗语说法 broccoli 是 kids 最常挑食的蔬菜之一"
+            "US stores sell 'broccoli crowns', 'broccoli florets' and 'Chinese broccoli'.",
+            "American kid culture famously treats broccoli as the vegetable children refuse to eat."
           ]
         },
+        "terms": [
+          {
+            "term": "broccoli",
+            "chinese": "西兰花；西蓝花",
+            "ipa": "/ˈbrɑkəli/",
+            "originalMeaning": "A cabbage-family vegetable whose edible part is a dense head of green unopened flower buds on a thick stalk.",
+            "synonyms": [
+              "broccoli crowns",
+              "broccoli florets"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Steam the broccoli for just three minutes so it stays bright green.",
+              "My son eats broccoli only if it's covered in cheese."
+            ],
+            "historicalEvolution": "From Italian 'broccoli', plural of 'broccolo' (cabbage sprout), from 'brocco' (shoot). It reached English in the 1690s, and became widely grown in the US from the 1920s."
+          },
+          {
+            "term": "head of broccoli",
+            "chinese": "一颗西兰花",
+            "ipa": "/ˈhɛd əv ˈbrɑkəli/",
+            "originalMeaning": "One whole broccoli crown with its stalk, the usual unit for counting it when shopping.",
+            "synonyms": [
+              "broccoli crown",
+              "bunch of broccoli"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grab two heads of broccoli for the stir-fry.",
+              "One head of broccoli is plenty for four people."
+            ],
+            "historicalEvolution": "'Head' for a compact cluster of leaves or flowers has been used for cabbage and lettuce since Middle English; it extended naturally to broccoli."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbrɑ kə li",
-          "fastIpa": "ˈbrɑkəli",
-          "notes": "重音在第一音节；美式 bro- 读 /brɑ/，海报标成长音 ɔ，本卡已按美式订正；中间 cco 只发一个 /k/ 音。"
+          "slowIpa": "/ˈbrɑk.ə.li/",
+          "fastIpa": "/ˈbrɑkli/",
+          "carefulSpeakerGuide": "Three syllables: BRAH-kuh-lee. Stress the first with the open American 'ah'. The middle is a weak schwa; it ends with 'ee'.",
+          "fastSpeechFeatures": [
+            "The middle schwa is often dropped: /ˈbrɑkli/, 'BRAHK-lee'.",
+            "Before 'and' the final vowel links: 'broccoli and cheese' /ˈbrɑkliən ˈtʃiz/."
+          ],
+          "intonationAndChunking": "In 'BROCcoli and CHEESE' both nouns are stressed; alone, BROCcoli↘.",
+          "keyDifference": "Stress BRAH, not 'bro-CO-li', and use the open American /ɑ/, not 'broh'."
         },
-        "usageNotes": "broccoli 基本不可数（some broccoli）；一朵叫 a head of broccoli，掰开的小朵叫 florets。它和 cauliflower 是亲戚，一个绿一个白。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "broccoli",
+              "explanation": "Uncountable in English despite its Italian plural form: 'some broccoli', 'broccoli is healthy' (singular verb). Count with 'a head of', 'a floret of' or 'a stalk of'; never 'broccolis' in normal use."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family dinner table where a young child looks doubtfully at a forkful of bright-green steamed broccoli while a parent smiles encouragingly; medium shot, warm evening kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbrɑkli/"
       }
     },
     {
       "id": "09",
       "word": "pea",
       "chinese": "豌豆",
-      "ipa": "pi",
+      "ipa": "/pi/",
       "image": "vocab/vegetables/09.webp",
       "analysis": {
-        "sense": "A small, round, green seed eaten as a vegetable, growing in pods on a climbing plant.",
-        "definition": "The round green seeds of the pea plant, shelled from their pods and eaten fresh, frozen, or dried; sweet and tender when young.",
-        "examples": [
-          "Frozen peas are an easy weeknight side dish.",
-          "She shelled the peas straight into the bowl."
-        ],
-        "forms": [
-          "peas"
-        ],
-        "wordFamily": [
-          {
-            "word": "peapod",
-            "pos": "noun",
-            "chinese": "豌豆荚"
-          }
-        ],
-        "synonyms": [
-          "green pea"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "bean"
-        ],
-        "history": "源自希腊语 pison 与拉丁语 pisum；英语旧形 pease 是单复数同形，后人误把词尾 -se 当成复数，才『倒推出』单数 pea。",
-        "mnemonic": "pea 是英语史上著名的『倒推词』：pease 本是一个词，大家听着像复数，就给它减出一个单数 pea。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Pea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；like two peas in a pod（形影不离）是常用习语。"
-        },
+        "translation": "豌豆",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；冷冻豌豆是美国家庭冰箱的常备菜。",
+          "explanation": "Yes — 'pea' is the standard word in American and British English; the differences lie in compounds, such as American 'snow peas' for British 'mangetout'.",
           "evidence": [
-            "美国超市冷冻区的 frozen peas",
-            "习语 like two peas in a pod"
+            "US freezer aisles sell 'frozen peas' and 'peas and carrots'.",
+            "American 'snow peas' and 'sugar snap peas' correspond to British 'mangetout' and 'sugar snaps'."
           ]
         },
+        "terms": [
+          {
+            "term": "pea",
+            "chinese": "豌豆",
+            "ipa": "/pi/",
+            "originalMeaning": "A small, round, green seed that grows in a pod on a climbing plant, eaten fresh, frozen or dried as a vegetable.",
+            "synonyms": [
+              "green pea",
+              "garden pea",
+              "sweet pea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add a handful of frozen peas to the pasta at the last minute.",
+              "My daughter picks every single pea out of her fried rice."
+            ],
+            "historicalEvolution": "Back-formed in the 1600s from 'pease', which was originally singular (Old English 'pise', from Latin 'pisum'). Speakers heard 'pease' as a plural and created the new singular 'pea'."
+          },
+          {
+            "term": "like two peas in a pod",
+            "chinese": "一模一样；形影不离",
+            "ipa": "/laɪk ˈtu ˈpiz ɪn ə ˈpɑd/",
+            "originalMeaning": "Informal simile: very similar in appearance or character, or very close and always together.",
+            "synonyms": [
+              "inseparable",
+              "two of a kind",
+              "spitting image"
+            ],
+            "antonyms": [
+              "polar opposites",
+              "like night and day"
+            ],
+            "examples": [
+              "The twins are like two peas in a pod; even their teachers mix them up.",
+              "Those two have been like two peas in a pod since kindergarten."
+            ],
+            "historicalEvolution": "Recorded in the 1500s as 'as like as one pease is to another'; the modern 'two peas in a pod' form is common from the 1800s."
+          },
+          {
+            "term": "snow peas",
+            "chinese": "荷兰豆",
+            "ipa": "/ˈsnoʊ ˌpiz/",
+            "originalMeaning": "Flat pea pods eaten whole, before the peas inside have grown, common in stir-fries; the American name for British 'mangetout'.",
+            "synonyms": [
+              "Chinese pea pods",
+              "mangetout"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The beef with snow peas is my usual order at that Chinese restaurant.",
+              "Trim the ends of the snow peas before you stir-fry them."
+            ],
+            "historicalEvolution": "An American name from the early 20th century, possibly because the plants tolerate late frosts; the French 'mangetout' means 'eat all'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pi",
-          "fastIpa": "pi",
-          "notes": "单音节；ea 读长音 /i/，与字母 P 同音。"
+          "slowIpa": "/ˈpi/",
+          "fastIpa": "/pi/",
+          "carefulSpeakerGuide": "One syllable: PEE, a long tense 'ee' with an aspirated p. Plural 'peas' is /piz/ with a buzzing z.",
+          "fastSpeechFeatures": [
+            "'Peas and carrots' is linked: /ˈpizən ˈkɛrəts/.",
+            "Plural ends in voiced /z/, not /s/."
+          ],
+          "intonationAndChunking": "In 'two PEAS in a POD' stresses fall on PEAS and POD, with the final fall on POD.",
+          "keyDifference": "Aspirate the p strongly so 'pea' does not sound like 'bee', and voice the plural as /z/."
         },
-        "usageNotes": "pea 与 pee 同音，口头点菜时靠语境区分。sweet pea 既可指食用甜豌豆，也是香豌豆花的名字，别混淆。豌豆苗叫 pea shoots。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pea",
+              "explanation": "Countable and usually plural as food: 'peas', 'a bag of frozen peas', 'a pea' for a single one. 'Pea pod' is the shell. The modifier stays singular: 'pea soup', 'pea shoots'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman shelling fresh green peas from their pods into a ceramic bowl at a sunny kitchen table, empty pods piled beside it; close-medium shot, warm morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pi/"
       }
     },
     {
       "id": "10",
       "word": "spinach",
       "chinese": "菠菜",
-      "ipa": "ˈspɪnɪtʃ",
+      "ipa": "/ˈspɪnɪtʃ/",
       "image": "vocab/vegetables/10.webp",
       "analysis": {
-        "sense": "A leafy green vegetable with soft, dark-green leaves, eaten raw in salads or cooked until just wilted.",
-        "definition": "A fast-growing leafy green rich in iron and folate; baby leaves go into salads, and mature leaves are sautéed, creamed, or folded into eggs and pasta.",
-        "examples": [
-          "Add a handful of spinach to the smoothie — you won't even taste it.",
-          "The spinach wilted down to almost nothing in the hot pan."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "spinachy",
-            "pos": "adjective",
-            "chinese": "菠菜味的；像菠菜的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "kale"
-        ],
-        "history": "源自波斯语 aspanākh，经阿拉伯语、拉丁语 spinachia 一路西传进入英语；菠菜原产波斯，唐朝时也沿同一条路传入中国，得名『波斯菜』。",
-        "mnemonic": "spinach 的老祖宗是波斯语：中文叫它『波斯菜』，英文词根里也藏着同一段丝路旅程。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Spinach' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；大力水手 Popeye 吃菠菜是美国流行文化名场面。"
-        },
+        "translation": "菠菜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；baby spinach 是美国沙拉吧的标配。",
+          "explanation": "Yes — 'spinach' is the standard word in American and British English alike.",
           "evidence": [
-            "美国沙拉吧里的 baby spinach",
-            "Popeye 大力水手与菠菜罐头"
+            "US stores sell 'baby spinach' in clamshells and bags, and 'frozen chopped spinach'.",
+            "Popeye the Sailor made spinach a symbol of strength in American popular culture."
           ]
         },
+        "terms": [
+          {
+            "term": "spinach",
+            "chinese": "菠菜",
+            "ipa": "/ˈspɪnɪtʃ/",
+            "originalMeaning": "A leafy green vegetable with soft, dark-green leaves, eaten raw in salads or cooked briefly until wilted.",
+            "synonyms": [
+              "leafy greens"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Stir a few handfuls of spinach into the soup right before serving.",
+              "I ordered the spinach and feta omelet."
+            ],
+            "historicalEvolution": "From Old French 'espinache', via medieval Latin and Arabic from Persian 'aspanakh'. It entered English in the 1500s."
+          },
+          {
+            "term": "baby spinach",
+            "chinese": "嫩菠菜；菠菜苗",
+            "ipa": "/ˈbeɪbi ˈspɪnɪtʃ/",
+            "originalMeaning": "Young, small, tender spinach leaves sold pre-washed for eating raw in salads or adding to dishes.",
+            "synonyms": [
+              "young spinach"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I make a quick salad with baby spinach, strawberries and goat cheese.",
+              "A whole bag of baby spinach cooks down to almost nothing."
+            ],
+            "historicalEvolution": "A marketing term that spread in the US in the 1990s with bagged pre-washed salad greens."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈspɪ nɪtʃ",
-          "fastIpa": "ˈspɪnɪtʃ",
-          "notes": "重音在第一音节；-ach 读 /ɪtʃ/，不要按字面读成『阿克』。海报把词尾音节写得含混，本卡已订正。"
+          "slowIpa": "/ˈspɪn.ɪtʃ/",
+          "fastIpa": "/ˈspɪnɪtʃ/",
+          "carefulSpeakerGuide": "Two syllables: SPIN-itch. Stress the first. The p after s has no puff of air. It ends in 'ch', not 'sh'.",
+          "fastSpeechFeatures": [
+            "The second vowel is short and weak: /ɪtʃ/, sometimes /ətʃ/.",
+            "In 'spinach and feta' the ch links into 'and': /ˈspɪnɪtʃən ˈfɛɾə/."
+          ],
+          "intonationAndChunking": "In 'baby SPINach' the noun carries the main stress; alone, SPINach↘.",
+          "keyDifference": "End with 'ch' /tʃ/, not 'sh', and keep both vowels short: not 'spee-nach'."
         },
-        "usageNotes": "spinach 多作不可数名词；生菠菜体积大、一炒就缩水塌成一小团，买的时候要按『缩水率』多备。creamed spinach 是美式牛排馆经典配菜。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "spinach",
+              "explanation": "Uncountable: 'some spinach', 'a bag of spinach', 'a spinach leaf'; never 'a spinach' or 'spinaches'. Takes a singular verb: 'Spinach is high in iron'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a large pile of fresh baby spinach wilting in a stainless-steel skillet as a cook stirs it with a wooden spoon; close-up from above, warm stovetop and window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspɪnɪtʃ/"
       }
     },
     {
       "id": "11",
       "word": "beetroot",
       "chinese": "甜菜根",
-      "ipa": "ˈbitˌrut",
+      "ipa": "/ˈbiʔrut/",
       "image": "vocab/vegetables/11.webp",
       "analysis": {
-        "sense": "The dark-red round root of the beet plant, eaten roasted, boiled, or pickled, with an earthy, sweet taste.",
-        "definition": "The deep-red taproot of the beet plant; it stains everything it touches, sweetens when roasted, and is pickled, juiced, or grated raw into salads.",
-        "examples": [
-          "Roasted beetroot turns sweet and earthy in the oven.",
-          "Her hands were stained pink from peeling the beetroots."
-        ],
-        "forms": [
-          "beetroots"
-        ],
-        "wordFamily": [
-          {
-            "word": "beet",
-            "pos": "noun",
-            "chinese": "甜菜；甜菜根（美国常用名）"
-          }
-        ],
-        "synonyms": [
-          "beet"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "turnip"
-        ],
-        "history": "由古英语 bēte（源自拉丁语 bēta，甜菜）加 root（根）复合而成；甜菜根的红色来自甜菜红素，古罗马人最早是把它当药用的。",
-        "mnemonic": "beetroot = beet + root，直白得不能再直白：甜菜的根，就叫 beetroot。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Beetroot' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语可懂，但在美国日常买菜时使用频率低于 beet。"
-        },
+        "translation": "甜菜根",
         "americanEnglish": {
-          "status": "british-leaning",
-          "explanation": "beetroot 是英式常用叫法；美国超市和菜谱里这种蔬菜通常直接叫 beet 或 beets，beetroot 在美国多出现在果汁、粉末等产品名里。本卡保留收录供识别，实际在美国买菜请用 beet。",
+          "status": "not_american",
+          "explanation": "No — 'beetroot' is British, Irish and Australian; Americans call the vegetable a 'beet' or 'beets'.",
           "evidence": [
-            "美国超市标牌写作 beets 而非 beetroot",
-            "美国产品名 beetroot powder / beetroot juice 中仍能见到 beetroot"
+            "US grocery stores and menus say 'beets', 'roasted beets' and 'beet salad'.",
+            "Americans say 'red as a beet'; the British version is 'red as a beetroot'.",
+            "An American hearing 'beetroot' understands it but identifies it as British."
           ]
         },
+        "terms": [
+          {
+            "term": "beetroot",
+            "chinese": "甜菜根",
+            "ipa": "/ˈbitˌrut/",
+            "originalMeaning": "The round, dark-red root of the beet plant, eaten roasted, boiled or pickled; the British word for what Americans call a beet.",
+            "synonyms": [
+              "beet",
+              "red beet",
+              "table beet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The London cafe served a beetroot and goat cheese salad.",
+              "In the British recipe, 'beetroot' just means the beets you buy at any American store."
+            ],
+            "historicalEvolution": "A compound of 'beet' and 'root' recorded from the 1570s. British English kept it for the root, while American English shortened it to 'beet'."
+          },
+          {
+            "term": "beet",
+            "chinese": "甜菜根；甜菜",
+            "ipa": "/bit/",
+            "originalMeaning": "The American word for the dark-red, earthy-sweet root vegetable; also the plant, including varieties grown for sugar.",
+            "synonyms": [
+              "beetroot",
+              "red beet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wrap the beets in foil and roast them for about an hour.",
+              "Beet juice stained my cutting board bright pink."
+            ],
+            "historicalEvolution": "From Old English 'bēte', from Latin 'beta'. The Latin name of the plant genus is still 'Beta'."
+          },
+          {
+            "term": "red as a beet",
+            "chinese": "满脸通红",
+            "ipa": "/ˈrɛd əz ə ˈbit/",
+            "originalMeaning": "Informal American simile: extremely red in the face, usually from embarrassment, anger or exertion.",
+            "synonyms": [
+              "bright red",
+              "flushed",
+              "beet red"
+            ],
+            "antonyms": [
+              "pale",
+              "white as a sheet"
+            ],
+            "examples": [
+              "When the teacher read his note out loud, he turned red as a beet.",
+              "She came off the tennis court red as a beet."
+            ],
+            "historicalEvolution": "American form of the simile, recorded from the 1800s; British English uses 'red as a beetroot'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbit ˌrut",
-          "fastIpa": "ˈbitˌrut",
-          "notes": "重音在第一音节；beet 与 root 都是长音 /u/ 与 /i/，别读短。海报标音用了长音符号，本卡按标准美式规范化。"
+          "slowIpa": "/ˈbit.ˌrut/",
+          "fastIpa": "/ˈbiʔrut/",
+          "carefulSpeakerGuide": "Two syllables: BEET-root. Main stress on BEET, lighter on root. Both vowels are long: 'ee' then 'oo'.",
+          "fastSpeechFeatures": [
+            "The t of 'beet' becomes a glottal stop before r: /ˈbiʔrut/.",
+            "Some speakers say the second part as /rʊt/."
+          ],
+          "intonationAndChunking": "Compound stress on the first part: BEETroot. In 'red as a BEET' the fall is on BEET.",
+          "keyDifference": "Keep the long /i/ in 'beet' so it does not sound like 'bit', and stress the first part."
         },
-        "usageNotes": "在美国点菜、买菜时说 beets 最稳妥：a bunch of beets（一把甜菜）。beetroot 与 beet 指同一种蔬菜的根，叶子部分叫 beet greens，也可食用。"
+        "grammar": {
+          "structure": "Uncountable or countable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "beetroot",
+              "explanation": "In British English often uncountable ('some beetroot', 'grated beetroot') but also countable ('two beetroots'). The American 'beet' is usually countable and plural as food: 'roasted beets'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cook's hands, stained pink, slicing a roasted dark-red beet on a white cutting board, more whole beets with leafy tops beside it; close-up, soft natural kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbiʔrut/"
       }
     },
     {
       "id": "12",
       "word": "lettuce",
       "chinese": "生菜",
-      "ipa": "ˈlɛtəs",
+      "ipa": "/ˈlɛɾəs/",
       "image": "vocab/vegetables/12.webp",
       "analysis": {
-        "sense": "A leafy salad vegetable with crisp, mild leaves, used as the base of salads and in sandwiches and wraps.",
-        "definition": "A plant grown for its large, crisp leaves; romaine, iceberg, and butter lettuce are the everyday American types for salads, burgers, and wraps.",
-        "examples": [
-          "The taco came wrapped in a big lettuce leaf instead of a tortilla.",
-          "Wash and dry the lettuce before you build the salad."
-        ],
-        "forms": [
-          "lettuces"
-        ],
-        "wordFamily": [
-          {
-            "word": "romaine",
-            "pos": "noun",
-            "chinese": "罗马生菜；直立生菜"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cabbage"
-        ],
-        "history": "源自拉丁语 lactūca，来自 lac（奶）——生菜茎叶折断时会流出乳白色汁液，名字记的就是这股『奶』。",
-        "mnemonic": "lettuce 的词根是 lac（奶）：掰开生菜梗看到的白色乳汁，就是它名字的由来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Lettuce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，沙拉、三明治、汉堡场景天天用。"
-        },
+        "translation": "生菜；莴苣",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；iceberg 与 romaine 是美国最常见的两个生菜品种名。",
+          "explanation": "Yes — 'lettuce' is the standard word everywhere; American variety names differ, such as 'romaine' for British 'cos'.",
           "evidence": [
-            "凯撒沙拉用的 romaine lettuce",
-            "汉堡里的 iceberg lettuce"
+            "US stores sell 'iceberg lettuce', 'romaine lettuce' and 'butter lettuce'; British stores say 'cos' for romaine.",
+            "Sandwich and burger orders use it constantly: 'lettuce, tomato, onion'; 'BLT' means bacon, lettuce and tomato."
           ]
         },
+        "terms": [
+          {
+            "term": "lettuce",
+            "chinese": "生菜；莴苣",
+            "ipa": "/ˈlɛtəs/",
+            "originalMeaning": "A plant grown for its large, crisp or soft green leaves, eaten raw as the base of salads and in sandwiches and burgers.",
+            "synonyms": [
+              "salad greens",
+              "greens"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get the burger with extra lettuce and no onions?",
+              "Tear the lettuce by hand instead of cutting it."
+            ],
+            "historicalEvolution": "From Old French 'laitues', plural of 'laitue', from Latin 'lactuca', from 'lac' (milk), because of the milky sap in the stems. It entered English around 1300."
+          },
+          {
+            "term": "head of lettuce",
+            "chinese": "一颗生菜",
+            "ipa": "/ˈhɛd əv ˈlɛtəs/",
+            "originalMeaning": "One whole lettuce plant with its leaves formed into a ball or cluster; the usual way to count lettuce.",
+            "synonyms": [
+              "lettuce head"
+            ],
+            "antonyms": [],
+            "examples": [
+              "One head of lettuce is enough for a big salad.",
+              "The price of a head of lettuce doubled after the drought."
+            ],
+            "historicalEvolution": "'Head' for a compact cluster of leaves has been used for cabbage and lettuce since Middle English."
+          },
+          {
+            "term": "romaine lettuce",
+            "chinese": "罗马生菜；长叶生菜",
+            "ipa": "/roʊˈmeɪn ˈlɛtəs/",
+            "originalMeaning": "A lettuce with long, sturdy, crisp leaves, used in Caesar salads; the American name for British 'cos lettuce'.",
+            "synonyms": [
+              "romaine",
+              "cos lettuce"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A Caesar salad needs crisp romaine lettuce, not iceberg.",
+              "Grill halves of romaine lettuce for a smoky side dish."
+            ],
+            "historicalEvolution": "From French 'romaine', 'Roman' lettuce, believed to have come to France from Rome; 'cos' comes from the Greek island of Kos."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɛ təs",
-          "fastIpa": "ˈlɛtəs",
-          "notes": "重音在第一音节；第二音节弱读 /ə/，海报把词尾标成 ts，本卡已订正为 /təs/。"
+          "slowIpa": "/ˈlɛt.əs/",
+          "fastIpa": "/ˈlɛɾəs/",
+          "carefulSpeakerGuide": "Two syllables: LET-us. Stress the first. The second vowel is a weak schwa, and it ends in 's', not 'tʃ' or 'k'.",
+          "fastSpeechFeatures": [
+            "The t is flapped: /ˈlɛɾəs/, like 'LED-us'.",
+            "In 'lettuce and tomato' the s links into 'and': /ˈlɛɾəsən təˈmeɪɾoʊ/."
+          ],
+          "intonationAndChunking": "In 'a HEAD of LETtuce' stresses fall on HEAD and LET; in 'lettuce, tomato, Onion' each item rises until the last falls.",
+          "keyDifference": "Say 'LED-us' with a flap and a weak second syllable; avoid stressing the end ('let-TOOS') or pronouncing it like 'let-tuce' with a full 'oo'."
         },
-        "usageNotes": "lettuce 作蔬菜名多不可数（some lettuce）；论整棵说 a head of lettuce。生菜怕冻也怕捂，洗后要甩干再冷藏才脆。"
+        "grammar": {
+          "structure": "Uncountable noun (also countable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "lettuce",
+              "explanation": "Usually uncountable as food: 'some lettuce', 'a lettuce leaf', 'a head of lettuce'. Countable for whole plants or types: 'two lettuces', 'different lettuces'. Singular verb: 'The lettuce is wilted'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a grocery store produce section, a shopper holds a crisp head of romaine lettuce under the misting sprayers, rows of green lettuce heads beside it; medium shot, bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛɾəs/"
       }
     },
     {
       "id": "13",
       "word": "cauliflower",
       "chinese": "花椰菜",
-      "ipa": "ˈkɑləˌflaʊɚ",
+      "ipa": "/ˈkɑlɪflaʊɚ/",
       "image": "vocab/vegetables/13.webp",
       "analysis": {
-        "sense": "A white vegetable made of a tight head of small white florets on a thick stem, eaten steamed, roasted, or mashed.",
-        "definition": "A cabbage-family vegetable whose head is a dense cluster of white flower buds; mild in flavor, it is roasted whole, riced, or swapped in for potatoes and grains.",
-        "examples": [
-          "Cauliflower rice is a low-carb swap for regular rice.",
-          "She roasted the cauliflower with smoked paprika."
-        ],
-        "forms": [
-          "cauliflowers"
-        ],
-        "wordFamily": [
-          {
-            "word": "broccoli",
-            "pos": "noun",
-            "chinese": "西兰花（近亲蔬菜）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "broccoli"
-        ],
-        "history": "源自意大利语 cavolfiore，拆开是拉丁语 caulis（卷心菜）加 flōs（花）：花椰菜就是『卷心菜开的花』，中文名『花椰菜』是同一个思路。",
-        "mnemonic": "cauli- 是卷心菜，-flower 是花：花椰菜 = 开着花的卷心菜，中英文名字想到一块去了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Cauliflower' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；cauliflower rice（花椰菜米）是美国低碳饮食热词。"
-        },
+        "translation": "花椰菜；菜花",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；花椰菜在美国健康饮食里热度很高。",
+          "explanation": "Yes — 'cauliflower' is the standard name in American and British English alike, and it is newly popular in the US as a low-carb substitute.",
           "evidence": [
-            "美国超市的 cauliflower rice",
-            "低碳食谱里的 cauliflower pizza crust"
+            "US stores sell 'cauliflower rice', 'cauliflower pizza crust' and 'riced cauliflower'.",
+            "American menus feature 'roasted cauliflower' and 'buffalo cauliflower' as meat-free options."
           ]
         },
+        "terms": [
+          {
+            "term": "cauliflower",
+            "chinese": "花椰菜；菜花",
+            "ipa": "/ˈkɔlɪˌflaʊɚ/",
+            "originalMeaning": "A cabbage-family vegetable with a dense, rounded head of white flower buds surrounded by green leaves, mild in flavor.",
+            "synonyms": [
+              "cauliflower florets"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Roast the cauliflower with cumin until the edges turn brown.",
+              "She mashes cauliflower as a lower-carb stand-in for potatoes."
+            ],
+            "historicalEvolution": "From Italian 'cavolfiore' or Latin 'caulis floris', 'cabbage of the flower'. It entered English around 1600 as 'cole-florie'; the spelling shifted toward 'flower' under English influence."
+          },
+          {
+            "term": "cauliflower rice",
+            "chinese": "花椰菜米",
+            "ipa": "/ˈkɔlɪflaʊɚ ˌraɪs/",
+            "originalMeaning": "Cauliflower chopped into rice-sized pieces and cooked as a low-carbohydrate substitute for rice.",
+            "synonyms": [
+              "riced cauliflower"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I swapped the white rice for cauliflower rice in my burrito bowl.",
+              "Trader Joe's sells cauliflower rice in the freezer section."
+            ],
+            "historicalEvolution": "Popularized in the US in the 2010s with low-carb and paleo diets."
+          },
+          {
+            "term": "cauliflower ear",
+            "chinese": "菜花耳",
+            "ipa": "/ˈkɔlɪflaʊɚ ˌɪr/",
+            "originalMeaning": "An ear permanently swollen and lumpy from repeated blows, common among wrestlers, boxers and martial artists.",
+            "synonyms": [
+              "wrestler's ear"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can tell he wrestled in college from his cauliflower ear.",
+              "Some fighters treat cauliflower ear as a badge of honor."
+            ],
+            "historicalEvolution": "Recorded from the early 1900s, named for its resemblance to a cauliflower head."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑ lə ˌflaʊ ɚ",
-          "fastIpa": "ˈkɑləˌflaʊɚ",
-          "notes": "主重音在第一音节，次重音在 -flow-；词尾 -er 美式读儿化 /ɚ/（非重读）。海报标音把首元音写成长音 ɔ，本卡已按美式订正。"
+          "slowIpa": "/ˈkɔ.lɪ.ˌflaʊ.ɚ/",
+          "fastIpa": "/ˈkɑlɪflaʊɚ/",
+          "carefulSpeakerGuide": "Four syllables: KAW-lih-flow-er. Main stress on KAW, secondary on FLOW (which rhymes with 'how'). The last syllable is a weak r-colored schwa.",
+          "fastSpeechFeatures": [
+            "Many Americans say the first vowel as 'ah': /ˈkɑlɪflaʊɚ/; both are standard.",
+            "'Flower' often collapses to one syllable: /ˈkɑliˌflaʊr/."
+          ],
+          "intonationAndChunking": "In 'CAULiflower rice' the compound stress stays on CAUL; alone, CAULiflower↘.",
+          "keyDifference": "Stress the first syllable and keep 'li' short; the typical error is 'kau-li-FLOW-er' with stress on flower."
         },
-        "usageNotes": "cauliflower 与 broccoli 是同科亲戚：一个白花、一个绿花。美国人还把它做成『米』和披萨饼底，是低碳饮食的明星替身食材。"
+        "grammar": {
+          "structure": "Uncountable noun (also countable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cauliflower",
+              "explanation": "Usually uncountable as food: 'some cauliflower', 'a head of cauliflower', 'cauliflower florets'. Countable for whole heads: 'two cauliflowers'. Singular verb: 'Cauliflower is versatile'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a whole head of white cauliflower with its green leaves next to a sheet pan of golden roasted cauliflower florets on a kitchen counter; close-medium shot, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑlɪflaʊɚ/"
       }
     },
     {
       "id": "14",
       "word": "asparagus",
       "chinese": "芦笋",
-      "ipa": "əˈspærəɡəs",
+      "ipa": "/əˈspɛrəɡəs/",
       "image": "vocab/vegetables/14.webp",
       "analysis": {
-        "sense": "A vegetable of long, thin green spears with small pointed tips, eaten steamed, grilled, or roasted in spring.",
-        "definition": "The young shoots of the asparagus plant, picked as slender green (or white or purple) spears; a spring vegetable that cooks in minutes and pairs with eggs, pasta, and grilled meats.",
-        "examples": [
-          "Grilled asparagus with lemon is a perfect spring side.",
-          "Snap off the woody ends before you cook the asparagus."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "asparagus fern",
-            "pos": "noun",
-            "chinese": "文竹（芦笋属观赏植物）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自希腊语 asparagos，经拉丁语进入英语；芦笋在古希腊罗马既是食材也是药材，罗马皇帝奥古斯都爱吃芦笋到留下『比芦笋熟得还快』的谚语。",
-        "mnemonic": "asparagus 是个纯希腊血统的老词：两千年前罗马人就拿它打比方说『快得像煮芦笋』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Asparagus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，春季菜单和超市时令区常见。"
-        },
+        "translation": "芦笋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国华盛顿州、加州、密歇根州是主产区。",
+          "explanation": "Yes — 'asparagus' is the standard word in American and British English alike.",
           "evidence": [
-            "美国春季菜单上的 grilled asparagus",
-            "超市按把出售的 a bunch of asparagus"
+            "US stores sell 'asparagus' by the bunch, with 'white asparagus' as a specialty item.",
+            "American recipes and restaurants say 'grilled asparagus' and 'asparagus spears'."
           ]
         },
+        "terms": [
+          {
+            "term": "asparagus",
+            "chinese": "芦笋",
+            "ipa": "/əˈspɛrəɡəs/",
+            "originalMeaning": "The young, tender shoots of the asparagus plant, harvested as slender green, white or purple spears with pointed tips.",
+            "synonyms": [
+              "asparagus spears",
+              "sparrow grass (dialect)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Snap off the woody ends of the asparagus before grilling it.",
+              "The restaurant served salmon with roasted asparagus."
+            ],
+            "historicalEvolution": "From Latin 'asparagus', from Greek 'asparagos'. Popular English turned it into 'sparrow grass' in the 1600s and 1700s; the Latin form returned as the standard in the 1800s."
+          },
+          {
+            "term": "asparagus spears",
+            "chinese": "芦笋茎",
+            "ipa": "/əˈspɛrəɡəs ˌspɪrz/",
+            "originalMeaning": "Individual stalks of asparagus; 'spear' is the usual word for counting them.",
+            "synonyms": [
+              "asparagus stalks"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wrap each asparagus spear in a thin slice of prosciutto.",
+              "Choose asparagus spears with tight, closed tips."
+            ],
+            "historicalEvolution": "'Spear' for a pointed shoot of a plant is recorded from the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈspæ rə ɡəs",
-          "fastIpa": "əˈspærəɡəs",
-          "notes": "重音在第二音节；spa- 读 /spær/ 带 r 音，开头 a 弱读 /ə/，词尾 -gus 读 /ɡəs/。海报标音与标准美式基本一致，本卡规范化标出重音。"
+          "slowIpa": "/ə.ˈspɛr.ə.ɡəs/",
+          "fastIpa": "/əˈspɛrəɡəs/",
+          "carefulSpeakerGuide": "Four syllables: uh-SPAIR-uh-gus. Main stress on the second syllable. All the other vowels are weak schwas.",
+          "fastSpeechFeatures": [
+            "The first vowel is very light: /əˈspɛr/, almost 'sper'.",
+            "The middle schwa can shorten: /əˈspɛrɡəs/."
+          ],
+          "intonationAndChunking": "In 'grilled asPARagus' the main stress lands on PAR; in 'asPARagus spears' it stays on PAR.",
+          "keyDifference": "Put the stress on the second syllable, not 'A-spa-ra-gus', and reduce the other vowels."
         },
-        "usageNotes": "asparagus 多作不可数名词，按把买（a bunch of asparagus）；根部木质化的老头要折断去掉——顺着自然断点掰最准。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "asparagus",
+              "explanation": "Uncountable: 'some asparagus', 'a bunch of asparagus', 'asparagus is in season' (singular verb). Count individual pieces with 'spears' or 'stalks'. The plural 'asparaguses' is rare."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: green asparagus spears with charred grill marks on an outdoor gas grill, tongs turning them over; close-up, golden evening sunlight on a backyard patio. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈspɛrəɡəs/"
       }
     },
     {
       "id": "15",
       "word": "cabbage",
       "chinese": "卷心菜",
-      "ipa": "ˈkæbɪdʒ",
+      "ipa": "/ˈkæbɪdʒ/",
       "image": "vocab/vegetables/15.webp",
       "analysis": {
-        "sense": "A round vegetable with thick leaves wrapped tightly into a head, eaten raw in slaw or cooked in soups and stir-fries.",
-        "definition": "A leafy brassica that forms a dense round head; shredded raw it becomes coleslaw, and cooked it fills soups, dumplings, and corned-beef dinners.",
-        "examples": [
-          "She shredded the cabbage for coleslaw.",
-          "Cabbage rolls are stuffed with rice and ground beef."
-        ],
-        "forms": [
-          "cabbages"
-        ],
-        "wordFamily": [
-          {
-            "word": "coleslaw",
-            "pos": "noun",
-            "chinese": "卷心菜沙拉"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "lettuce"
-        ],
-        "history": "源自法语 caboche（头），最远是拉丁语 caput（头）：卷心菜长得就像一颗圆脑袋，名字直接按形状取的。",
-        "mnemonic": "cabbage 的老祖宗是 caput（头）：抱成一颗头的菜，就叫『头菜』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Cabbage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；coleslaw 是美式烧烤的标配配菜。"
-        },
+        "translation": "卷心菜；包菜；洋白菜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国圣帕特里克节的 corned beef and cabbage 是经典搭配。",
+          "explanation": "Yes — 'cabbage' is the standard word in American and British English; in the US, 'Chinese cabbage' or 'napa cabbage' names the Asian varieties.",
           "evidence": [
-            "美式烧烤配菜 coleslaw",
-            "St. Patrick's Day 的 corned beef and cabbage"
+            "US stores sell 'green cabbage', 'red cabbage', 'napa cabbage' and bagged 'coleslaw mix'.",
+            "Americans associate it with coleslaw and corned beef and cabbage on St. Patrick's Day."
           ]
         },
+        "terms": [
+          {
+            "term": "cabbage",
+            "chinese": "卷心菜；包菜",
+            "ipa": "/ˈkæbɪdʒ/",
+            "originalMeaning": "A leafy vegetable whose thick green, white or purple leaves wrap tightly into a dense round head; eaten raw shredded or cooked.",
+            "synonyms": [
+              "green cabbage",
+              "head cabbage"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Shred the cabbage finely for the coleslaw.",
+              "My mom makes stuffed cabbage rolls every winter."
+            ],
+            "historicalEvolution": "From Old French dialect 'caboche' (head), probably from Latin 'caput' (head), referring to its round shape. It entered English in the 1300s."
+          },
+          {
+            "term": "head of cabbage",
+            "chinese": "一颗卷心菜",
+            "ipa": "/ˈhɛd əv ˈkæbɪdʒ/",
+            "originalMeaning": "One whole cabbage; the usual way to count it when shopping or cooking.",
+            "synonyms": [
+              "cabbage head"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Half a head of cabbage is plenty for the slaw.",
+              "A head of cabbage keeps in the fridge for weeks."
+            ],
+            "historicalEvolution": "'Head' for a compact cluster of leaves has been used for cabbage since Middle English, fitting the word's own origin in 'head'."
+          },
+          {
+            "term": "napa cabbage",
+            "chinese": "大白菜",
+            "ipa": "/ˈnæpə ˌkæbɪdʒ/",
+            "originalMeaning": "An oblong Chinese cabbage with pale, crinkly, tightly packed leaves, used for kimchi, dumplings and stir-fries; the usual US name.",
+            "synonyms": [
+              "Chinese cabbage",
+              "celery cabbage"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You need two heads of napa cabbage to make a big batch of kimchi.",
+              "Asian markets sell napa cabbage much cheaper than regular supermarkets."
+            ],
+            "historicalEvolution": "'Napa' comes from Japanese 'nappa', a word for leafy greens, not from California's Napa Valley."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæ bɪdʒ",
-          "fastIpa": "ˈkæbɪdʒ",
-          "notes": "重音在第一音节；-bage 读 /bɪdʒ/，别读成『贝奇』之外的怪音。海报把中间元音写成无点 ı，本卡已规范化。"
+          "slowIpa": "/ˈkæb.ɪdʒ/",
+          "fastIpa": "/ˈkæbɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: KAB-ij. Stress the first with the wide American 'a' of 'cat'. The ending '-age' is a short 'ij', not 'age'.",
+          "fastSpeechFeatures": [
+            "The second vowel may reduce further: /ˈkæbədʒ/.",
+            "In 'cabbage rolls' the /dʒ/ runs straight into r: /ˈkæbɪdʒ roʊlz/."
+          ],
+          "intonationAndChunking": "In 'NApa cabbage' the compound stress is on NA; in 'red CABbage' it is on CAB.",
+          "keyDifference": "Say the ending as 'ij' /ɪdʒ/, not 'age' /eɪdʒ/, and keep the /æ/ wide."
         },
-        "usageNotes": "cabbage 与 lettuce 都能做沙拉，但 cabbage 更硬更耐放、能下锅炒；lettuce 只适合生吃。中文里它也叫圆白菜、包菜、甘蓝。"
+        "grammar": {
+          "structure": "Uncountable noun (also countable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cabbage",
+              "explanation": "Uncountable as food: 'some shredded cabbage', 'a cabbage leaf'. Countable for whole heads: 'two cabbages'. Common in compounds: 'cabbage rolls', 'red cabbage'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a large green cabbage cut in half on a wooden board, showing its tightly packed layers, with a pile of finely shredded cabbage and a knife beside it; close-up, soft natural kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkæbɪdʒ/"
       }
     },
     {
       "id": "16",
       "word": "radish",
       "chinese": "萝卜",
-      "ipa": "ˈrædɪʃ",
+      "ipa": "/ˈrædɪʃ/",
       "image": "vocab/vegetables/16.webp",
       "analysis": {
-        "sense": "A small, crisp root vegetable with a peppery bite, eaten raw in salads and tacos or pickled.",
-        "definition": "A fast-growing root vegetable, usually red-skinned and white inside in the US, with a sharp, peppery crunch; daikon is its large white Asian relative.",
-        "examples": [
-          "Slice the radishes thin and toss them over the tacos.",
-          "Radishes and butter with a pinch of salt is a classic French snack, popular in US bistros too."
-        ],
-        "forms": [
-          "radishes"
-        ],
-        "wordFamily": [
-          {
-            "word": "daikon",
-            "pos": "noun",
-            "chinese": "白萝卜（日本大根）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "turnip"
-        ],
-        "history": "源自拉丁语 rādīx（根），经古英语 rædic 进入英语；萝卜是最早被驯化的根菜之一，古埃及工人就靠它当口粮。",
-        "mnemonic": "radish 的词根 rādīx 就是『根』本身（radical 也是这个根）：萝卜是最有『根』味的菜。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Radish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，沙拉和墨西哥餐场景常见。"
-        },
+        "translation": "小萝卜；樱桃萝卜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市的 radish 默认指小红萝卜，白萝卜多借日语词叫 daikon。",
+          "explanation": "Yes — 'radish' is the standard word, and in the US it normally means the small round red-skinned kind; the large white Asian radish is called 'daikon'.",
           "evidence": [
-            "美国超市成袋出售的 red radishes",
-            "taco 上的 radish 切片"
+            "US produce sections sell bunches of small red 'radishes' and, separately, 'daikon radish'.",
+            "Radishes appear sliced on American tacos and salads rather than in stews or soups."
           ]
         },
+        "terms": [
+          {
+            "term": "radish",
+            "chinese": "小萝卜；樱桃萝卜",
+            "ipa": "/ˈrædɪʃ/",
+            "originalMeaning": "A small, crisp root vegetable, in the US usually round with red skin and white flesh, with a sharp, peppery taste; eaten raw.",
+            "synonyms": [
+              "red radish",
+              "garden radish"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thinly sliced radishes add crunch to the tacos.",
+              "Radishes grow so fast that kids love planting them."
+            ],
+            "historicalEvolution": "From Old English 'rædic', from Latin 'radix' (root), the same root as 'radical'. The modern spelling with '-ish' appeared in the 1500s, probably influenced by French 'radis'."
+          },
+          {
+            "term": "daikon radish",
+            "chinese": "白萝卜",
+            "ipa": "/ˈdaɪkən ˌrædɪʃ/",
+            "originalMeaning": "A large, long, white Asian radish with a milder taste, used in stews, pickles and soups; what Chinese cooking usually means by the general word for radish.",
+            "synonyms": [
+              "daikon",
+              "white radish",
+              "Chinese radish"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add chunks of daikon radish to the beef stew.",
+              "Pickled daikon radish comes on top of most banh mi sandwiches."
+            ],
+            "historicalEvolution": "'Daikon' is from Japanese, meaning 'big root'; it became the common US name via Japanese restaurants and Asian markets in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈræ dɪʃ",
-          "fastIpa": "ˈrædɪʃ",
-          "notes": "重音在第一音节；-dish 读 /dɪʃ/ 收尾干净。海报把词尾音节写成残缺形式，本卡已订正。"
+          "slowIpa": "/ˈræd.ɪʃ/",
+          "fastIpa": "/ˈrædɪʃ/",
+          "carefulSpeakerGuide": "Two syllables: RAD-ish. Stress the first with the wide 'a' of 'cat'. Begin with an American r, lips slightly rounded.",
+          "fastSpeechFeatures": [
+            "The d joins the next vowel smoothly: 'RA-dish'.",
+            "Plural 'radishes' adds a syllable: /ˈrædɪʃɪz/."
+          ],
+          "intonationAndChunking": "In 'DAIkon radish' the compound stress falls on DAI; alone, RADish↘.",
+          "keyDifference": "Start with a real American r, not l, and use /æ/, not 'ray-dish'."
         },
-        "usageNotes": "⚠️ 海报 gloss『小萝卜』只指美国常见的小红萝卜；radish 是萝卜的统称，白萝卜在美国多叫 daikon，本卡 gloss 订正为『萝卜』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "radish",
+              "explanation": "Countable: 'a radish', 'a bunch of radishes' (plural with -es). Uncountable when sliced as an ingredient is possible: 'some shaved radish'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bunch of small round red radishes with green leaves on a farmers market table, beside a long white daikon; close-medium shot, bright morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrædɪʃ/"
       }
     },
     {
       "id": "17",
       "word": "zucchini",
       "chinese": "西葫芦",
-      "ipa": "zuˈkini",
+      "ipa": "/zuˈkini/",
       "image": "vocab/vegetables/17.webp",
       "analysis": {
-        "sense": "A long, green summer squash with soft skin and mild flesh, eaten grilled, sautéed, or baked into breads.",
-        "definition": "A summer squash picked young, with dark-green skin and pale, watery flesh; it grills and sautés fast and disappears into zucchini bread and fritters.",
-        "examples": [
-          "The garden zucchini got as big as a baseball bat.",
-          "Zucchini bread is a sweet way to use up a bumper crop."
-        ],
-        "forms": [
-          "zucchinis"
-        ],
-        "wordFamily": [
-          {
-            "word": "squash",
-            "pos": "noun",
-            "chinese": "瓜类；南瓜属蔬菜"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cucumber"
-        ],
-        "history": "源自意大利语 zucchino，是 zucca（葫芦、南瓜）的指小词；20 世纪初随意大利移民进入美国，英语直接借用了意大利名。",
-        "mnemonic": "zucchini 是意大利语的『小葫芦』：词尾 -ini 就是意大利语的『小』，和 bikini 没关系，别记串。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Zucchini' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，美国夏季菜园的明星产量王。"
-        },
+        "translation": "西葫芦；绿皮西葫芦",
         "americanEnglish": {
           "status": "american",
-          "explanation": "zucchini 是美式标准叫法；英国人把同一种瓜叫 courgette（借自法语），本卡收美式词。",
+          "explanation": "Yes — 'zucchini' is the American word; British English calls the same vegetable a 'courgette'.",
           "evidence": [
-            "美国超市与农贸市场的 zucchini",
-            "英式菜单上对应的 courgette"
+            "US stores and recipes say 'zucchini', 'zucchini bread' and 'zucchini noodles' ('zoodles').",
+            "British stores and cookbooks say 'courgette'; Americans rarely use that word.",
+            "American gardeners joke about having too much zucchini every summer."
           ]
         },
+        "terms": [
+          {
+            "term": "zucchini",
+            "chinese": "西葫芦",
+            "ipa": "/zuˈkini/",
+            "originalMeaning": "A long, green summer squash picked young, with soft edible skin and pale, mild, watery flesh; eaten grilled, sautéed or baked.",
+            "synonyms": [
+              "courgette",
+              "summer squash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Slice the zucchini lengthwise and grill it with olive oil.",
+              "Our neighbor left a bag of zucchini on our porch again."
+            ],
+            "historicalEvolution": "From Italian 'zucchini', plural of 'zucchino', a little squash (from 'zucca'). Italian immigrants brought the word to the US in the early 1900s; Britain borrowed French 'courgette' instead."
+          },
+          {
+            "term": "zucchini bread",
+            "chinese": "西葫芦蛋糕面包",
+            "ipa": "/zuˈkini ˌbrɛd/",
+            "originalMeaning": "A sweet, moist quick bread made with grated zucchini, often with cinnamon and nuts; an American home-baking classic.",
+            "synonyms": [
+              "zucchini loaf"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I baked three loaves of zucchini bread to use up the garden harvest.",
+              "The coffee shop sells slices of zucchini bread by the register."
+            ],
+            "historicalEvolution": "Recipes became popular in American cookbooks in the 1960s and 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "zu ˈki ni",
-          "fastIpa": "zuˈkini",
-          "notes": "重音在第二音节；zu- 读 /zu/ 不要拖长成海报标的长音，cch 只发一个 /k/ 音。"
+          "slowIpa": "/zu.ˈki.ni/",
+          "fastIpa": "/zuˈkini/",
+          "carefulSpeakerGuide": "Three syllables: zoo-KEE-nee. Main stress on KEE. It starts with a buzzing z, not 'j' or 's', and the 'cch' is a plain k sound.",
+          "fastSpeechFeatures": [
+            "The first vowel often shortens to /zə/: /zəˈkini/.",
+            "The k is aspirated before the stressed vowel: /zuˈkʰini/."
+          ],
+          "intonationAndChunking": "In 'zucCHIni bread' the main stress stays on KEE; 'bread' is lower.",
+          "keyDifference": "Read 'cch' as /k/, not 'ch', and stress the middle syllable."
         },
-        "usageNotes": "在英国菜单上看到 courgette，别慌，就是 zucchini。zucchini 属于 summer squash，个头越大籽越多，买中等大小的最好吃。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "zucchini",
+              "explanation": "Countable for whole vegetables; the American plural is 'zucchini' or 'zucchinis' (both used): 'two zucchini(s)'. Uncountable as food: 'some grated zucchini'. Although Italian 'zucchini' is plural, English treats it as singular: 'This zucchini is huge'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a gardener in a backyard vegetable patch holding an oversized green zucchini among broad squash leaves, a basket of smaller zucchini at her feet; medium shot, bright summer sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/zuˈkini/"
       }
     },
     {
       "id": "18",
       "word": "celery",
       "chinese": "芹菜",
-      "ipa": "ˈsɛlɚi",
+      "ipa": "/ˈsɛlri/",
       "image": "vocab/vegetables/18.webp",
       "analysis": {
-        "sense": "A vegetable of long, pale-green crunchy stalks, eaten raw with dips or chopped into soups and salads.",
-        "definition": "A marsh plant grown for its crisp, stringy stalks; raw sticks go with dips and wings, and chopped celery forms the base of soups with onion and carrot.",
-        "examples": [
-          "Celery sticks and ranch dip are a game-day staple.",
-          "The soup starts with onion, carrot, and celery, all diced small."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "celeriac",
-            "pos": "noun",
-            "chinese": "根芹"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "parsley"
-        ],
-        "history": "源自法语 céleri 与意大利语 seleri，最远是希腊语 selinon（芹菜/欧芹）；古希腊人把芹菜叶编成花环，戴在运动会冠军头上。",
-        "mnemonic": "celery 的希腊祖先 selinon 曾是冠军花环的材料：芹菜在古希腊是戴在头上的荣誉，不只是盘里的菜。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Celery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；ants on a log（芹菜船）是美国经典儿童零食。"
-        },
+        "translation": "芹菜；西芹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；celery 是美式 mirepoix 蔬菜底料三件套之一。",
+          "explanation": "Yes — 'celery' is the standard word in American and British English alike; in the US it means the thick-stalked Western celery, not thin Chinese celery.",
           "evidence": [
-            "美式汤底 mirepoix 里的 celery",
-            "儿童零食 ants on a log（芹菜配花生酱和葡萄干）"
+            "US stores sell 'celery' by the bunch or as 'celery hearts' and 'celery sticks'.",
+            "Americans serve celery sticks with buffalo wings and peanut butter ('ants on a log')."
           ]
         },
+        "terms": [
+          {
+            "term": "celery",
+            "chinese": "芹菜；西芹",
+            "ipa": "/ˈsɛləri/",
+            "originalMeaning": "A plant grown for its long, pale-green, crisp, stringy stalks, eaten raw with dips or chopped as a flavor base in soups and stews.",
+            "synonyms": [
+              "celery stalks"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The wings come with celery sticks and blue cheese dressing.",
+              "Start the soup by sautéing onion, carrot and celery."
+            ],
+            "historicalEvolution": "From French 'céleri', from Italian dialect 'selleri', ultimately from Greek 'selinon' (parsley). It entered English in the 1660s."
+          },
+          {
+            "term": "stalk of celery",
+            "chinese": "一根芹菜",
+            "ipa": "/ˈstɔk əv ˈsɛləri/",
+            "originalMeaning": "One long rib of celery; in American usage, the whole bunch is sometimes also called a stalk, which causes recipe confusion.",
+            "synonyms": [
+              "celery rib",
+              "celery stick"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Chop two stalks of celery for the chicken salad.",
+              "He snacked on a stalk of celery with peanut butter."
+            ],
+            "historicalEvolution": "'Stalk' (the stem of a plant) dates from the 1300s; 'rib' is the more precise culinary term used by some recipe writers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛ lɚ i",
-          "fastIpa": "ˈsɛlɚi",
-          "notes": "重音在第一音节；中间音节美式读儿化弱音 /lɚ/（非重读用 ɚ）。海报标音省去了儿化，本卡已订正。"
+          "slowIpa": "/ˈsɛl.ə.ri/",
+          "fastIpa": "/ˈsɛlri/",
+          "carefulSpeakerGuide": "Three syllables: SEL-uh-ree. Stress the first. The l and r are different sounds: tongue tip up for l, curled back for r.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: /ˈsɛlri/, 'SELL-ree'.",
+            "The l before r is clear, not dark, because it starts the next syllable in careful speech: /ˈsɛ.lə.ri/."
+          ],
+          "intonationAndChunking": "In 'CELery sticks' the compound stress falls on CEL. In 'onion, carrot and CELery' the list ends with the fall on CEL.",
+          "keyDifference": "Keep l and r distinct; 'sel-uh-lee' or 'se-le-ri' with Chinese-style l/r is the main error."
         },
-        "usageNotes": "一根芹菜的单根茎叫 a stalk（超市论把卖时 a bunch of celery）；芹菜、洋葱、胡萝卜同炒是西式汤底 mirepoix 的固定组合。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "celery",
+              "explanation": "Uncountable: 'some celery', 'a bunch of celery', 'two stalks of celery'; not 'a celery' or 'celeries'. Takes a singular verb: 'The celery is limp'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a platter of buffalo wings with crisp pale-green celery sticks and a bowl of blue cheese dip on a sports-bar table, a hand reaching for a celery stick; close-medium shot, warm bar lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛlri/"
       }
     },
     {
       "id": "19",
       "word": "eggplant",
       "chinese": "茄子",
-      "ipa": "ˈɛɡˌplænt",
+      "ipa": "/ˈɛɡplænt/",
       "image": "vocab/vegetables/19.webp",
       "analysis": {
-        "sense": "A large vegetable with glossy purple skin and soft, spongy flesh, eaten grilled, roasted, or in dishes like eggplant parmesan.",
-        "definition": "A nightshade fruit eaten as a vegetable, with shiny purple-black skin and creamy flesh that soaks up oil and sauces; the star of eggplant parmesan and baba ghanoush.",
-        "examples": [
-          "Eggplant parmesan is his favorite vegetarian main.",
-          "Salt the eggplant slices and let them drain for twenty minutes."
-        ],
-        "forms": [
-          "eggplants"
-        ],
-        "wordFamily": [
-          {
-            "word": "aubergine",
-            "pos": "noun",
-            "chinese": "茄子（英式叫法）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "aubergine"
-        ],
-        "history": "eggplant 直译是『鸡蛋植物』：早期传入欧美的白色品种长得像挂在藤上的鸡蛋，名字由此而来；茄子本身经印度、波斯、阿拉伯一路西传，词路与 aubergine 相同。",
-        "mnemonic": "白色茄子像鸡蛋挂在枝上，eggplant 的名字就是这么看图取的——记住那颗『蛋』就记住这个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Eggplant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；美式菜单上 eggplant parmesan 是国民级素食主菜。"
-        },
+        "translation": "茄子",
         "americanEnglish": {
           "status": "american",
-          "explanation": "eggplant 是美式标准叫法；英国人叫 aubergine，本卡收美式词，这正是美英蔬菜词最经典的一组分界。",
+          "explanation": "Yes — 'eggplant' is the American word; British English uses 'aubergine'.",
           "evidence": [
-            "美国意式餐馆的 eggplant parmesan",
-            "英式菜单上对应的 aubergine"
+            "US menus and stores say 'eggplant', 'eggplant parmesan' and 'Chinese eggplant'.",
+            "British supermarkets and recipes say 'aubergine', which Americans rarely use.",
+            "Australian and Canadian English also say 'eggplant'."
           ]
         },
+        "terms": [
+          {
+            "term": "eggplant",
+            "chinese": "茄子",
+            "ipa": "/ˈɛɡˌplænt/",
+            "originalMeaning": "A large fruit of a nightshade plant, eaten as a vegetable, with glossy dark-purple skin and spongy flesh that softens and absorbs oil when cooked.",
+            "synonyms": [
+              "aubergine",
+              "brinjal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Salt the eggplant slices for twenty minutes to draw out the moisture.",
+              "The Chinese restaurant's garlic eggplant is my favorite dish."
+            ],
+            "historicalEvolution": "Recorded from the 1760s, named after early white, egg-shaped varieties grown in Europe. American English kept 'eggplant', while British English adopted French 'aubergine' in the 1790s."
+          },
+          {
+            "term": "eggplant parmesan",
+            "chinese": "芝士焗茄子",
+            "ipa": "/ˈɛɡplænt ˈpɑrməˌʒɑn/",
+            "originalMeaning": "An Italian-American dish of breaded, fried eggplant slices baked with tomato sauce and melted cheese; often shortened to 'eggplant parm'.",
+            "synonyms": [
+              "eggplant parm",
+              "melanzane alla parmigiana"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll have the eggplant parmesan with a side salad.",
+              "My grandmother's eggplant parm takes all afternoon to make."
+            ],
+            "historicalEvolution": "Based on the southern Italian 'parmigiana di melanzane'; the Italian-American version with breaded slices became a restaurant staple in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛɡ ˌplænt",
-          "fastIpa": "ˈɛɡˌplænt",
-          "notes": "主重音在第一音节；egg 读 /ɛɡ/ 短音，海报把首元音写成 e，本卡已规范化；plant 美式读 /plænt/。"
+          "slowIpa": "/ˈɛɡ.ˌplænt/",
+          "fastIpa": "/ˈɛɡplænt/",
+          "carefulSpeakerGuide": "Two syllables: EGG-plant. Main stress on EGG. 'Plant' has the wide American 'a' of 'cat'.",
+          "fastSpeechFeatures": [
+            "The g is often unreleased before p: /ˈɛɡ̚plænt/.",
+            "The final t may be a glottal stop: /ˈɛɡplænʔ/."
+          ],
+          "intonationAndChunking": "Compound stress on the first part: EGGplant. In 'eggplant PARM' the dish name takes stress on PARM.",
+          "keyDifference": "Say 'plant' with American /æ/ (not British 'plahnt'), and keep the stress on EGG."
         },
-        "usageNotes": "在英国菜单上看到 aubergine 就是 eggplant。茄子吸油，先盐渍脱水再下锅能少吸油、口感更紧实。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "eggplant",
+              "explanation": "Countable for whole vegetables ('two eggplants'), uncountable as food ('some roasted eggplant', 'too much eggplant'). Written as one word in American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: glossy dark-purple eggplants piled at a farmers market stall, one sliced open on a cutting board showing its pale flesh; close-medium shot, bright morning sunlight under a canopy. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛɡplænt/"
       }
     }
   ]

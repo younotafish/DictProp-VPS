@@ -13,1111 +13,1561 @@
       "id": "01",
       "word": "recovery",
       "chinese": "康复；恢复",
-      "ipa": "rɪˈkʌvəri",
+      "ipa": "/rɪˈkʌvri/",
       "image": "vocab/surgery/01.webp",
       "analysis": {
+        "translation": "康复；恢复",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'recovery' is the everyday American word for getting well after an operation, used by surgeons, nurses and patients alike.",
           "evidence": [
-            "美国慰问卡固定句 Wishing you a speedy recovery",
-            "医院里的 recovery room（术后恢复室）"
-          ],
-          "explanation": "美英通用；美国医疗与保险语境里 recovery 是标准词（recovery room 恢复室）。",
-          "status": "shared"
+            "US hospitals name the post-op unit the 'recovery room' or PACU (post-anesthesia care unit).",
+            "Discharge paperwork and get-well cards both use the phrase 'a speedy recovery'.",
+            "Americans say 'recovery time' for how long healing takes, as in 'recovery time is about six weeks.'",
+            "The same word and sense are used in British English."
+          ]
         },
-        "antonyms": [
-          "relapse",
-          "decline",
-          "worsening"
-        ],
-        "confusables": [
-          "discovery"
-        ],
-        "definition": "The return to normal health after being sick or hurt, or the return of something to a normal or stronger state, such as an economy or a lost item.",
-        "examples": [
-          "She made a full recovery from the flu in about a week.",
-          "Rest and fluids are the best path to a quick recovery."
-        ],
-        "forms": [
-          "recoveries"
-        ],
-        "history": "源自拉丁语 recuperare（重新得到、收复），由 re-（重新）加 capere（拿、取）构成；本义是『把失去的东西拿回来』，健康义就是把丢掉的健康拿回来，经济复苏义也出自这里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Recovery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "recovery = re-（重新）+ cover 的亲戚『拿回』：把健康重新拿回来，就是康复。",
-        "pronunciation": {
-          "fastIpa": "rɪˈkʌvəri",
-          "notes": "重音在第二音节；开头 re- 读 /rɪ/，不要读成两个 r。",
-          "slowIpa": "rɪ ˈkʌ və ri"
-        },
-        "register": {
-          "explanation": "口语书面通用；祝福病人时美国人常说 Wishing you a speedy recovery，是慰问卡上的标准句。",
-          "level": "中性"
-        },
-        "sense": "The process of getting back to normal health after an illness or injury; also, getting something back or returning to a normal state.",
-        "synonyms": [
-          "healing",
-          "convalescence",
-          "comeback"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [rr'kʌveri] 首音节失真（rr 不是合法拼读），已按标准美式 rɪˈkʌvəri 重标。make a (full/speedy) recovery 是最常用搭配。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "康复；恢复；找回",
-            "pos": "verb",
-            "word": "recover"
+            "term": "recovery",
+            "chinese": "康复；恢复",
+            "ipa": "/rɪˈkʌvəri/",
+            "originalMeaning": "The process of returning to normal health and strength after surgery, illness or injury; also the period this takes. Neutral, used in medical and everyday speech.",
+            "synonyms": [
+              "recuperation",
+              "healing",
+              "convalescence",
+              "rehabilitation"
+            ],
+            "antonyms": [
+              "relapse",
+              "deterioration",
+              "decline"
+            ],
+            "examples": [
+              "After her knee replacement, the surgeon warned that full recovery could take three months.",
+              "My dad is home now and his recovery is going better than anyone expected."
+            ],
+            "historicalEvolution": "From Anglo-French recoverie, based on recover, which goes back through Old French recovrer to Latin recuperare 'to get back'. It first meant regaining something lost (14th–15th century) and by the 1500s also meant regaining health."
           },
           {
-            "chinese": "可恢复的；可找回的",
-            "pos": "adjective",
-            "word": "recoverable"
+            "term": "make a full recovery",
+            "chinese": "完全康复",
+            "ipa": "/meɪk ə ˈfʊl rɪˈkʌvəri/",
+            "originalMeaning": "To get completely well again after an illness, injury or operation, with no lasting harm. A fixed phrase common in news reports and doctors' updates.",
+            "synonyms": [
+              "recover fully",
+              "bounce back",
+              "get back on one's feet"
+            ],
+            "antonyms": [
+              "have lasting damage",
+              "never fully recover"
+            ],
+            "examples": [
+              "Doctors expect the quarterback to make a full recovery before next season.",
+              "It was a scary accident, but the hospital says she should make a full recovery."
+            ],
+            "historicalEvolution": "Built from the ordinary verb 'make' plus 'recovery' in its health sense; the set phrase became standard in 20th-century medical bulletins and journalism."
+          },
+          {
+            "term": "recovery room",
+            "chinese": "术后恢复室；麻醉复苏室",
+            "ipa": "/rɪˈkʌvəri ˌrum/",
+            "originalMeaning": "The hospital area where patients are watched closely as they wake up from anesthesia right after an operation. Clinicians often call it the PACU.",
+            "synonyms": [
+              "PACU",
+              "post-anesthesia care unit",
+              "post-op"
+            ],
+            "antonyms": [
+              "operating room",
+              "pre-op"
+            ],
+            "examples": [
+              "The nurse said I could see my wife once she was moved to the recovery room.",
+              "He was groggy and kept asking for ice chips in the recovery room."
+            ],
+            "historicalEvolution": "A compound of 'recovery' and 'room'. Dedicated recovery rooms spread through American hospitals in the 1940s and 1950s, and the name stuck even after the clinical label PACU appeared."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/rɪ.ˈkʌv.ə.ri/",
+          "fastIpa": "/rɪˈkʌvri/",
+          "carefulSpeakerGuide": "Four syllables: rih-KUV-uh-ree, stress on KUV. The stressed vowel is the short u of 'cup', not 'o'. Make a true v with the top teeth on the lower lip, never w. The r sounds are American r with the tongue pulled back, not l.",
+          "fastSpeechFeatures": [
+            "The unstressed third syllable usually drops in quick speech, giving rih-KUV-ree.",
+            "The first syllable weakens to a short rih or even ruh."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on KUV: make a FULL re-COV-ery↘ / a SPEE-dy re-COV-ery↘. In 'recovery room' the main stress moves to re-COV-ery, with ROOM lighter.",
+          "keyDifference": "Say the stressed vowel as the u in 'cup' and use a clear v: rih-KUV-ree, not ree-ko-wuh-ree."
+        },
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "recovery",
+              "explanation": "Uncountable for the process ('Recovery takes time'), countable with an adjective ('a quick recovery', 'a full recovery'). Plural 'recoveries' is rare in the health sense. Takes 'from': 'recovery from surgery'. Word family: recover (verb), recovered (adjective). Common error: 'recovery of the surgery' instead of 'recovery from surgery'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man in a hospital gown sits up in a bed by a sunny window, smiling as a nurse helps him take his first slow steps with a walker after an operation; medium shot, soft natural daylight, calm clean room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪˈkʌvri/"
       }
     },
     {
       "id": "02",
       "word": "surgery",
       "chinese": "手术",
-      "ipa": "ˈsɝdʒəri",
+      "ipa": "/ˈsɝdʒri/",
       "image": "vocab/surgery/02.webp",
       "analysis": {
-        "sense": "Medical treatment in which a doctor cuts into the body to repair, remove, or examine something inside.",
-        "definition": "An operation performed by a surgeon to treat injury or disease; also the branch of medicine that does this, and the place or department where operations are performed.",
-        "examples": [
-          "She is scheduled for surgery on Thursday morning.",
-          "The surgery lasted three hours, and everything went well."
-        ],
-        "forms": [
-          "surgeries"
-        ],
-        "wordFamily": [
-          {
-            "word": "surgeon",
-            "pos": "noun",
-            "chinese": "外科医生"
-          },
-          {
-            "word": "surgical",
-            "pos": "adjective",
-            "chinese": "外科的；手术的"
-          }
-        ],
-        "synonyms": [
-          "operation",
-          "procedure",
-          "intervention"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "surgeon"
-        ],
-        "history": "源自希腊语 kheirourgia（手的工作），由 kheir（手）加 ergon（工作）构成，经拉丁语和古法语进入英语；本义是『用手进行的治疗』，与内科用药相对。",
-        "mnemonic": "surgery 的老本行是『手艺活』：外科医生靠一双手在身体上做治疗，这就是手术。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Surgery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，是表示『手术』最日常的词；正式病历里也常用 procedure 指具体术式。"
-        },
+        "translation": "手术；外科",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "手术义美英通用；要注意英式英语里 surgery 还可指诊所或门诊时间，那个义项美式基本不用，本卡只收手术义。",
+          "status": "american",
+          "explanation": "Yes — Americans use 'surgery' both for an operation and for the medical field, and very often say 'have surgery' without an article where British speakers say 'have an operation'.",
           "evidence": [
-            "美国人说 have surgery / undergo surgery 指做手术",
-            "美式里『诊所』说 clinic 或 doctor's office，不说 surgery"
+            "American usage treats it as uncountable in 'have surgery', 'need surgery', 'he's in surgery'; British English prefers 'have an operation'.",
+            "In Britain 'surgery' also means a doctor's office or office hours; Americans never use it that way and say 'doctor's office'.",
+            "American TV and news commonly say 'out of surgery' and 'surgery went well'.",
+            "Countable use ('two surgeries') is normal in the US for separate operations."
           ]
         },
+        "terms": [
+          {
+            "term": "surgery",
+            "chinese": "手术；外科",
+            "ipa": "/ˈsɝdʒəri/",
+            "originalMeaning": "Medical treatment in which a doctor cuts into the body to repair, remove or replace something; also an individual operation, and the branch of medicine that does this.",
+            "synonyms": [
+              "operation",
+              "procedure",
+              "surgical procedure"
+            ],
+            "antonyms": [
+              "nonsurgical treatment",
+              "conservative treatment"
+            ],
+            "examples": [
+              "My mom is having surgery on her shoulder next Tuesday.",
+              "She went to med school planning to be a pediatrician but fell in love with surgery."
+            ],
+            "historicalEvolution": "From Old French surgerie, a contraction of cirurgie, from Latin chirurgia and Greek kheirourgia 'work done by hand' (kheir 'hand' + ergon 'work'). It entered English in the 1300s for the craft of the surgeon; the sense of a single operation is later."
+          },
+          {
+            "term": "undergo surgery",
+            "chinese": "接受手术",
+            "ipa": "/ˌʌndɚˈɡoʊ ˈsɝdʒəri/",
+            "originalMeaning": "To have an operation performed on you. Slightly formal; typical of news reports and medical writing, while everyday speech says 'have surgery'.",
+            "synonyms": [
+              "have surgery",
+              "have an operation",
+              "go under the knife"
+            ],
+            "antonyms": [
+              "avoid surgery",
+              "forgo surgery"
+            ],
+            "examples": [
+              "The senator will undergo surgery to remove a small tumor, his office said Monday.",
+              "Patients who undergo surgery on a Friday sometimes stay in the hospital through the weekend."
+            ],
+            "historicalEvolution": "'Undergo' meant 'to endure, be subjected to' in Middle English; pairing it with 'surgery' or 'an operation' became a standard formal collocation in the 19th and 20th centuries."
+          },
+          {
+            "term": "out of surgery",
+            "chinese": "手术结束；已出手术室",
+            "ipa": "/ˌaʊt əv ˈsɝdʒəri/",
+            "originalMeaning": "Finished with an operation and out of the operating room. Common in hospital updates to family; its opposite is 'in surgery', meaning the operation is still going on.",
+            "synonyms": [
+              "done with surgery",
+              "out of the OR"
+            ],
+            "antonyms": [
+              "in surgery",
+              "on the table"
+            ],
+            "examples": [
+              "She texted the family group chat as soon as Grandpa was out of surgery.",
+              "The coach told reporters the player was out of surgery and resting comfortably."
+            ],
+            "historicalEvolution": "Based on the American use of 'surgery' for the operating room or the operation in progress, as in 'he's in surgery'; the phrase is common in 20th-century American speech and TV medical dramas."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɝ dʒə ri",
-          "fastIpa": "ˈsɝdʒəri",
-          "notes": "重音在第一音节；sur- 美式读儿化的 /sɝ/，别读成『瑟』的平音。"
+          "slowIpa": "/ˈsɝ.dʒə.ri/",
+          "fastIpa": "/ˈsɝdʒri/",
+          "carefulSpeakerGuide": "Three syllables: SER-juh-ree, stress on SER. The first vowel is the r-colored er of 'her', with the tongue curled back; do not say 'sah' or 'see'. The middle consonant is j as in 'judge', not zh.",
+          "fastSpeechFeatures": [
+            "The unstressed middle vowel often disappears, giving SERJ-ree.",
+            "In 'out of surgery', 'out of' links and flaps: OW-duh SER-juh-ree."
+          ],
+          "intonationAndChunking": "Alone: SUR-ger-y↘. In phrases: she's HAV-ing SUR-ger-y / on her SHOUL-der↘; he's OUT of SUR-ger-y↘ with the main stress on SUR.",
+          "keyDifference": "Hold a full American r-colored 'er' in the first syllable: SER-juh-ree, not 'sah-jer-ry'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把首音节写成带长音的非标准形式，本卡按美式 ˈsɝdʒəri 重标。计数搭配：have/undergo surgery；做一台具体手术时美式口语也常说 an operation。"
+        "grammar": {
+          "structure": "Noun (uncountable and countable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "surgery",
+              "explanation": "American English uses it without an article for treatment in general: 'have surgery', 'need surgery', 'recover from surgery'. Countable for separate operations: 'She's had three surgeries.' Prepositions: 'surgery on her knee', 'surgery for cancer'. Word family: surgeon, surgical, surgically. Common error: 'make a surgery'; say 'have surgery' or, for the doctor, 'perform surgery'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a surgical team in blue scrubs, caps and masks bends over a patient under bright overhead operating lights in a modern operating room, one surgeon's gloved hands holding instruments; medium-wide shot from the foot of the table, cool clinical lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɝdʒri/"
       }
     },
     {
       "id": "03",
       "word": "anesthesia",
       "chinese": "麻醉",
-      "ipa": "ˌænəsˈθiʒə",
+      "ipa": "/ˌænəsˈθiʒə/",
       "image": "vocab/surgery/03.webp",
       "analysis": {
-        "sense": "Loss of feeling or consciousness produced by drugs so that surgery can be done without pain.",
-        "definition": "The medical use of drugs to block pain and sensation, either in one area (local) or over the whole body with unconsciousness (general), so an operation can be performed safely.",
-        "examples": [
-          "The patient was under general anesthesia for two hours.",
-          "Local anesthesia numbs only the area around the wound."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "anesthesiologist",
-            "pos": "noun",
-            "chinese": "麻醉医生"
-          },
-          {
-            "word": "anesthetic",
-            "pos": "noun",
-            "chinese": "麻醉剂"
-          },
-          {
-            "word": "anesthetize",
-            "pos": "verb",
-            "chinese": "使麻醉"
-          }
-        ],
-        "synonyms": [
-          "sedation",
-          "numbing"
-        ],
-        "antonyms": [
-          "consciousness",
-          "wakefulness"
-        ],
-        "confusables": [
-          "amnesia"
-        ],
-        "history": "源自希腊语 anaisthesia（没有感觉），由 an-（无）加 aisthesis（感觉）构成；1846 年在美国波士顿首次公开演示乙醚麻醉后，这个词由美国医生兼诗人 Holmes 提议并迅速定型。",
-        "mnemonic": "anesthesia = an-（没有）+ esthesia（感觉）：没有感觉，就是麻醉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Anesthesia' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学标准词；患者口语里美国人也常直接说 I was put under（我被麻翻了）。"
-        },
+        "translation": "麻醉",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写 anesthesia 是美式（英式作 anaesthesia，多一个 a）；这个词本身也是 1846 年在美国被提议并推广定型的。",
+          "explanation": "Yes — 'anesthesia' is the American spelling and the standard American word; British English spells it 'anaesthesia' and more often says 'anaesthetic' for the drug or the state.",
           "evidence": [
-            "美式拼写 anesthesia 对比英式 anaesthesia",
-            "美国医疗剧与病历中 anesthesia 是统一拼写"
+            "American hospitals have 'anesthesia' departments and 'anesthesiologists'; British hospitals have 'anaesthetists'.",
+            "Americans say 'under anesthesia', while British speakers more often say 'under anaesthetic' or 'under a general anaesthetic'.",
+            "Patients routinely hear 'general anesthesia' and 'local anesthesia' in US consent forms."
           ]
         },
+        "terms": [
+          {
+            "term": "anesthesia",
+            "chinese": "麻醉",
+            "ipa": "/ˌænəsˈθiʒə/",
+            "originalMeaning": "Loss of feeling or consciousness produced by drugs so that a medical procedure can be done without pain; also the medical specialty that provides it.",
+            "synonyms": [
+              "sedation",
+              "numbing",
+              "anesthetic"
+            ],
+            "antonyms": [
+              "consciousness",
+              "sensation",
+              "awareness"
+            ],
+            "examples": [
+              "The worst part of the whole operation was waking up from anesthesia feeling nauseous.",
+              "My dentist uses a numbing gel before the shot, so the anesthesia barely hurts."
+            ],
+            "historicalEvolution": "From Greek anaisthēsia 'lack of sensation' (an- 'without' + aisthēsis 'feeling'). It appeared in English in the early 1700s for numbness from disease; in 1846 the Boston physician Oliver Wendell Holmes Sr. proposed it for the new ether-induced state, and that sense took over."
+          },
+          {
+            "term": "general anesthesia",
+            "chinese": "全身麻醉；全麻",
+            "ipa": "/ˈdʒɛnərəl ˌænəsˈθiʒə/",
+            "originalMeaning": "Drug-induced unconsciousness over the whole body, so the patient feels and remembers nothing of the operation; contrasted with local anesthesia, which numbs only one area.",
+            "synonyms": [
+              "being put under",
+              "general"
+            ],
+            "antonyms": [
+              "local anesthesia",
+              "regional anesthesia"
+            ],
+            "examples": [
+              "Because the surgery takes four hours, you'll be under general anesthesia the whole time.",
+              "Kids usually get general anesthesia for having their tonsils out."
+            ],
+            "historicalEvolution": "'General' here means 'affecting the whole body'. The pairing general versus local anesthesia became standard in the late 1800s, once cocaine and later novocaine made local numbing possible."
+          },
+          {
+            "term": "under anesthesia",
+            "chinese": "在麻醉状态下",
+            "ipa": "/ˌʌndɚ ˌænəsˈθiʒə/",
+            "originalMeaning": "In the drugged, pain-free state produced by anesthetic drugs, especially unconscious during an operation. Everyday speech also says 'be put under'.",
+            "synonyms": [
+              "put under",
+              "sedated",
+              "anesthetized"
+            ],
+            "antonyms": [
+              "awake",
+              "conscious"
+            ],
+            "examples": [
+              "He talked nonsense for an hour after being under anesthesia.",
+              "The vet cleaned the dog's teeth while she was under anesthesia."
+            ],
+            "historicalEvolution": "Uses 'under' in its sense 'subject to the influence of', as in 'under the influence'; the phrase spread with routine surgical anesthesia in the late 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæ nəs ˈθi ʒə",
-          "fastIpa": "ˌænəsˈθiʒə",
-          "notes": "主重音在第三音节；th 读 /θ/，舌尖轻触上齿；结尾读 /ʒə/。"
+          "slowIpa": "/ˌæ.nəs.ˈθi.ʒə/",
+          "fastIpa": "/ˌænəsˈθiʒə/",
+          "carefulSpeakerGuide": "Four syllables: an-us-THEE-zhuh, main stress on THEE, lighter stress on AN. The first vowel is the open a of 'cat'. Put the tongue between the teeth for th /θ/ — not s or f. The ending is zh as in 'measure', then a schwa.",
+          "fastSpeechFeatures": [
+            "The s and th meet across the syllable break; keep both, letting s slide into th: -us-THEE-.",
+            "Some Americans say -THEE-zee-uh, but -THEE-zhuh is the common GA form."
+          ],
+          "intonationAndChunking": "In 'general anesthesia', both words carry stress with the peak on THEE: GEN-er-al / an-es-THE-sia↘. In 'under anesthesia', UN is light and THEE is the focus.",
+          "keyDifference": "The cluster s + th is the hard part: say an-us-THEE, not an-ah-SEE."
         },
-        "usageNotes": "固定搭配：under (general/local) anesthesia（在全麻/局麻下）；负责麻醉的医生是 anesthesiologist，日常也可称 anesthesia doctor。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "anesthesia",
+              "explanation": "Normally without an article: 'under anesthesia', 'general anesthesia'. Word family: anesthetic (the drug, countable: 'a local anesthetic'), anesthesiologist (the doctor, US), anesthetize (verb). Common errors: 'an anesthesia', and confusing 'anesthesia' (the state) with 'anesthetic' (the drug)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an operating room, an anesthesiologist in scrubs and cap gently holds a clear oxygen mask over a calm patient's nose and mouth while monitors glow beside the bed; close-medium shot, soft overhead clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌænəsˈθiʒə/"
       }
     },
     {
       "id": "04",
       "word": "incision",
       "chinese": "切口",
-      "ipa": "ɪnˈsɪʒən",
+      "ipa": "/ɪnˈsɪʒn̩/",
       "image": "vocab/surgery/04.webp",
       "analysis": {
-        "sense": "A cut made on purpose in the skin or body during an operation.",
-        "definition": "A deliberate, controlled cut made by a surgeon through skin or tissue to reach the area being operated on; also the wound that results from that cut.",
-        "examples": [
-          "The surgeon made a small incision just below the rib cage.",
-          "Keep the incision clean and dry for the first week."
-        ],
-        "forms": [
-          "incisions"
-        ],
-        "wordFamily": [
-          {
-            "word": "incise",
-            "pos": "verb",
-            "chinese": "切开"
-          },
-          {
-            "word": "incisional",
-            "pos": "adjective",
-            "chinese": "切口的"
-          }
-        ],
-        "synonyms": [
-          "cut",
-          "opening",
-          "slit"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "decision"
-        ],
-        "history": "源自拉丁语 incisio（切入），由 in-（进入）加 caedere（切）构成，与 scissors（剪刀）同根；核心画面是『往里切进去』的一刀。",
-        "mnemonic": "incision 里有 cis（切）：往身体里切进去的那一刀口，就是切口。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Incision' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与术后护理的标准词；日常小伤口美国人只说 cut，不说 incision。"
-        },
+        "translation": "切口",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国术后出院指导里 incision care（切口护理）是固定说法。",
+          "explanation": "Yes — 'incision' is the standard word in American surgery and patient instructions; in casual talk people also just say 'cut' or 'scar'.",
           "evidence": [
-            "美国医院出院单常写 keep the incision dry",
-            "incision site 是术后护理的高频搭配"
+            "US discharge sheets say 'keep your incision clean and dry' and 'watch the incision site for redness'.",
+            "Surgeons tell patients they will 'make a small incision'.",
+            "Laypeople may say 'the cut' or, after healing, 'the scar'.",
+            "Identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "incision",
+            "chinese": "切口",
+            "ipa": "/ɪnˈsɪʒən/",
+            "originalMeaning": "A deliberate cut made by a surgeon through skin or tissue to reach the area being operated on; also the wound that results. Medical in register.",
+            "synonyms": [
+              "cut",
+              "opening",
+              "surgical cut"
+            ],
+            "antonyms": [
+              "closure",
+              "suture"
+            ],
+            "examples": [
+              "The nurse showed me how to change the bandage over my incision.",
+              "With the new technique, the surgeon only needs a two-inch incision instead of a long one."
+            ],
+            "historicalEvolution": "From Latin incisio, from incidere 'to cut into' (in- 'into' + caedere 'to cut'). It entered English in the 15th century, and the surgical sense has been central from the start."
+          },
+          {
+            "term": "make an incision",
+            "chinese": "切开；做切口",
+            "ipa": "/meɪk ən ɪnˈsɪʒən/",
+            "originalMeaning": "To cut into the body in a controlled way at the start of an operation. The standard verb is 'make', not 'cut' or 'do'.",
+            "synonyms": [
+              "cut",
+              "open up",
+              "incise"
+            ],
+            "antonyms": [
+              "close",
+              "sew up"
+            ],
+            "examples": [
+              "The surgeon will make an incision just below your belly button.",
+              "Before making an incision, the team pauses to confirm the patient's name and procedure."
+            ],
+            "historicalEvolution": "A regular verb-noun collocation in which 'make' carries little meaning, like 'make a decision'; it has been standard in English surgical writing since at least the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈsɪ ʒən",
-          "fastIpa": "ɪnˈsɪʒən",
-          "notes": "重音在第二音节；-sion 读 /ʒən/，别读成『身』。"
+          "slowIpa": "/ɪn.ˈsɪ.ʒən/",
+          "fastIpa": "/ɪnˈsɪʒn̩/",
+          "carefulSpeakerGuide": "Three syllables: in-SIZH-un, stress on SIZH. Both vowels in in- and -si- are short i as in 'sit', not ee. The middle sound is zh as in 'vision', not sh.",
+          "fastSpeechFeatures": [
+            "The last syllable often becomes a syllabic n: in-SIZH-n.",
+            "In 'make an incision', 'an' links and weakens: MAY-kuh-nin-SIZH-un."
+          ],
+          "intonationAndChunking": "In 'make an incision' the stress peak is SIZH: make an in-CI-sion↘. In 'incision site', both are stressed: in-CI-sion SITE↘.",
+          "keyDifference": "Voice the middle consonant as zh: in-SIZH-un, not in-SISH-un or in-SEE-shun."
         },
-        "usageNotes": "⚠️ 海报 IPA 漏了词尾弱读 /ə/，正确读法是 ɪnˈsɪʒən。与 excision 对比：incision 是切入的口子，excision 是把病灶整个切除。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "incision",
+              "explanation": "Plural 'incisions'; used with 'a/an': 'a small incision'. Collocates with 'make', 'close', 'heal', 'site'. Word family: incise (verb, formal), incisive (figurative: sharp, clear-thinking), incisor (front tooth). Common error: 'do an incision'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a nurse's gloved hands placing a fresh adhesive dressing over a neat, stitched surgical incision on a patient's lower abdomen in a bright hospital room; shallow depth of field, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈsɪʒn̩/"
       }
     },
     {
       "id": "05",
       "word": "suture",
       "chinese": "缝合；缝线",
-      "ipa": "ˈsutʃɚ",
+      "ipa": "/ˈsutʃɚ/",
       "image": "vocab/surgery/05.webp",
       "analysis": {
-        "sense": "A stitch or series of stitches used to close a wound; also the thread used, and the act of stitching a wound closed.",
-        "definition": "In surgery, the stitches that hold the edges of a wound or incision together while it heals, the medical thread used to make them, and the act of sewing tissue closed.",
-        "examples": [
-          "The cut was closed with six sutures.",
-          "The surgeon sutured the wound layer by layer."
-        ],
-        "forms": [
-          "sutures",
-          "sutured",
-          "suturing"
-        ],
-        "wordFamily": [
-          {
-            "word": "suture",
-            "pos": "verb",
-            "chinese": "缝合"
-          }
-        ],
-        "synonyms": [
-          "stitch",
-          "stitches",
-          "closure"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "future"
-        ],
-        "history": "源自拉丁语 sutura（缝合处、缝线），来自 suere（缝），与 sew（缝纫）同源；字面就是『缝东西留下的那道线』。",
-        "mnemonic": "suture 和 sew 是亲戚：像缝衣服一样把伤口缝起来，用的线和这个动作都叫 suture。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Suture' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学标准词；日常口语里美国人说缝针更常用 stitches，如 I got six stitches。"
-        },
+        "translation": "缝合；缝线",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国急诊口语里 stitches 比 suture 更日常，病历里则写 suture。",
+          "explanation": "Yes — 'suture' is the standard clinical word in American medicine, but patients and laypeople nearly always say 'stitches'.",
           "evidence": [
-            "美国急诊常说 get stitches（缝针）",
-            "病历术语 suture removal（拆线）"
+            "A US doctor might write 'laceration closed with sutures', while the patient says 'I got six stitches.'",
+            "Americans use it as a verb in clinical speech: 'the ER doctor sutured the cut'.",
+            "Product names like 'absorbable sutures' appear on clinic instructions; the everyday version is 'dissolvable stitches'.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "suture",
+            "chinese": "缝合；缝线",
+            "ipa": "/ˈsutʃɚ/",
+            "originalMeaning": "A stitch or row of stitches holding the edges of a wound or incision together; also the thread used, and (as a verb) to sew a wound closed. Clinical in register.",
+            "synonyms": [
+              "stitch",
+              "stitches"
+            ],
+            "antonyms": [
+              "incision",
+              "open wound"
+            ],
+            "examples": [
+              "The ER doctor numbed my thumb and put in four sutures.",
+              "Interns practice suturing on pig skin before they ever touch a patient."
+            ],
+            "historicalEvolution": "From Latin sutura 'a seam', from suere 'to sew'. It entered English in the 1500s, both for surgical stitching and, in anatomy, for the seam-like joints between skull bones."
+          },
+          {
+            "term": "dissolvable sutures",
+            "chinese": "可吸收缝线",
+            "ipa": "/dɪˈzɑlvəbəl ˈsutʃɚz/",
+            "originalMeaning": "Stitches made of material the body slowly breaks down, so they do not have to be removed. Clinicians say 'absorbable sutures'; patients usually say 'dissolvable stitches'.",
+            "synonyms": [
+              "absorbable sutures",
+              "dissolvable stitches"
+            ],
+            "antonyms": [
+              "nonabsorbable sutures",
+              "permanent sutures"
+            ],
+            "examples": [
+              "They used dissolvable sutures, so I don't have to go back to get them taken out.",
+              "After wisdom tooth surgery, dissolvable sutures usually disappear within a couple of weeks."
+            ],
+            "historicalEvolution": "Absorbable suture material, first catgut made from animal intestine, was used from the 19th century; synthetic absorbable sutures arrived in the 1970s, and the plain-English label 'dissolvable' spread with patient instructions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsu tʃɚ",
-          "fastIpa": "ˈsutʃɚ",
-          "notes": "两音节，重音在第一音节；tu 美式读 /tʃ/，别按字面读成『图』。"
+          "slowIpa": "/ˈsu.tʃɚ/",
+          "fastIpa": "/ˈsutʃɚ/",
+          "carefulSpeakerGuide": "Two syllables: SOO-cher, stress on SOO. The vowel is a long oo, not 'syoo' (that is British). The t becomes ch, like 'future' and 'nature', and the ending is an American r-colored er.",
+          "fastSpeechFeatures": [
+            "The -ture ending is ch + r-colored schwa: -cher, never -tyoor.",
+            "In the plural, the final r links straight into z: SOO-cherz."
+          ],
+          "intonationAndChunking": "As a noun: four SU-tures↘. As a verb, same stress: she SU-tured the CUT↘, with sentence focus on the object.",
+          "keyDifference": "Say SOO-cher with ch and a curled r at the end, not 'su-tu-re' with three syllables."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 /tʃɚ/ 写成了字母式的 tier，本卡按美式 ˈsutʃɚ 重标。名词作『缝线』时可数：remove the sutures 是『拆线』。"
+        "grammar": {
+          "structure": "Countable noun; also regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "suture",
+              "explanation": "Plural 'sutures'; 'put in sutures', 'take out sutures', 'remove the sutures'. Also a regular verb: suture, sutured, suturing, with the wound as object ('suture the incision'). Common error: using it as an everyday word; with friends say 'stitches'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a doctor's gloved hands using a needle holder and forceps to place neat stitches in a small cut on a patient's forearm in an emergency room; tight framing, bright clinical light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsutʃɚ/"
       }
     },
     {
       "id": "06",
       "word": "scalpel",
       "chinese": "手术刀",
-      "ipa": "ˈskælpəl",
+      "ipa": "/ˈskælpɫ̩/",
       "image": "vocab/surgery/06.webp",
       "analysis": {
-        "sense": "A small, very sharp knife used by surgeons to make incisions.",
-        "definition": "The surgeon's precision cutting knife, with a short handle and an extremely sharp replaceable blade, used to make clean incisions in skin and tissue.",
-        "examples": [
-          "The surgeon picked up the scalpel and made the first incision.",
-          "Handle the scalpel carefully — the blade is razor sharp."
-        ],
-        "forms": [
-          "scalpels"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "surgical knife",
-          "lancet",
-          "blade"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scalp"
-        ],
-        "history": "源自拉丁语 scalpellum（小刀），是 scalpere（刻、刮）的指小形式；本义就是『一把精细的小刻刀』，专为外科的精细切割而生。",
-        "mnemonic": "scalpel 是一把『小刻刀』：刻字讲究一刀到位，手术刀切口讲究干净利落，是同一种利落。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Scalpel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学标准词，日常生活中很少出现；新闻报道手术时也会用这个词。"
-        },
+        "translation": "手术刀",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 /æ/ 写成了 ai，本卡按美式 ˈskælpəl 收录。",
+          "explanation": "Yes — 'scalpel' is the normal American word for a surgeon's knife, understood by everyone, not just medical staff.",
           "evidence": [
-            "美式读法首音节是 /skæl/ 的大口 /æ/ 音",
-            "手术室器械清单里 scalpel 是标准名"
+            "TV medical dramas use the line 'Scalpel, please' as a stock moment.",
+            "Craft stores sell 'hobby knives' or 'X-Acto knives', but a medical blade is always a 'scalpel'.",
+            "Figurative use is common in news: cutting a budget 'with a scalpel, not a meat cleaver'.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "scalpel",
+            "chinese": "手术刀",
+            "ipa": "/ˈskælpəl/",
+            "originalMeaning": "A small knife with a very sharp, usually replaceable blade, used by surgeons to make precise cuts; figuratively, a tool for precise, careful cuts as opposed to crude ones.",
+            "synonyms": [
+              "surgical knife",
+              "lancet",
+              "blade"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The surgeon picked up the scalpel and made one clean cut.",
+              "The new mayor promised to trim the budget with a scalpel instead of slashing every program."
+            ],
+            "historicalEvolution": "From Latin scalpellum, a diminutive of scalprum 'knife, chisel', from scalpere 'to carve, scratch'. It entered English in the mid-1700s as a surgical term; the figurative 'precise cutting' sense is modern."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskæl pəl",
-          "fastIpa": "ˈskælpəl",
-          "notes": "重音在第一音节；scal- 读 /skæl/，嘴巴张开；词尾 -pel 弱读 /pəl/。"
+          "slowIpa": "/ˈskæl.pəl/",
+          "fastIpa": "/ˈskælpɫ̩/",
+          "carefulSpeakerGuide": "Two syllables: SKAL-pul, stress on SKAL. The vowel is the open a of 'cat', not 'ah'. Do not add a vowel between s and k. End with a dark l, the tongue tip touching behind the teeth; do not drop it or turn it into o.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a syllabic dark l: SKAL-pl.",
+            "The k after s is unaspirated, with no puff of air."
+          ],
+          "intonationAndChunking": "Alone: SCAL-pel↘. In 'with a scalpel', the stress peak is SCAL: with a SCAL-pel↘.",
+          "keyDifference": "Finish with a real dark l: SKAL-pl, not 'skel-po' or 'sca-pe'."
         },
-        "usageNotes": "scalpel 指整把手术刀，刀刃部分叫 blade；它和普通 knife 的区别是专为手术切口设计、刀片可更换。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scalpel",
+              "explanation": "Plural 'scalpels'; 'a scalpel', 'a scalpel blade', 'with a scalpel'. Often used attributively in metaphors: 'a scalpel approach'. Common error: confusing it with 'scalp' (the skin of the head), which is unrelated in meaning."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a sterile instrument tray in an operating room, a surgeon's gloved hand lifting a slim steel scalpel from among neatly lined forceps and clamps; shallow depth of field, cool bright surgical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskælpɫ̩/"
       }
     },
     {
       "id": "07",
       "word": "hemostasis",
       "chinese": "止血",
-      "ipa": "ˌhiməˈsteɪsɪs",
+      "ipa": "/ˌhiməˈsteɪsəs/",
       "image": "vocab/surgery/07.webp",
       "analysis": {
-        "sense": "The stopping of bleeding, either by the body's own clotting or by surgical techniques.",
-        "definition": "The process of stopping blood flow from a wound or vessel — naturally through clotting, or achieved by the surgeon with pressure, clamps, cautery, or stitches.",
-        "examples": [
-          "The team achieved hemostasis before closing the incision.",
-          "Good hemostasis reduces the risk of bleeding after surgery."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "hemostat",
-            "pos": "noun",
-            "chinese": "止血钳"
-          },
-          {
-            "word": "hemostatic",
-            "pos": "adjective",
-            "chinese": "止血的"
-          }
-        ],
-        "synonyms": [
-          "bleeding control",
-          "blood clotting"
-        ],
-        "antonyms": [
-          "hemorrhage",
-          "bleeding"
-        ],
-        "confusables": [
-          "homeostasis"
-        ],
-        "history": "源自希腊语 haima（血）加 stasis（静止、站住）：让血『站住、不再流』，就是止血；与表示体内平衡的 homeostasis 只差一个词根，极易混淆。",
-        "mnemonic": "hemo-（血）+ stasis（站住）：血站住不流了，就是 hemostasis。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Hemostasis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "纯医学术语，日常说止血美国人用 stop the bleeding。"
-        },
+        "translation": "止血",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写 hemostasis 是美式（英式作 haemostasis，多一个 a）；hemo- 开头的医学词在美式里一律省去 a。",
+          "explanation": "Yes — 'hemostasis' is the American spelling and the standard clinical term; British English writes 'haemostasis'. It is technical: laypeople say 'stop the bleeding'.",
           "evidence": [
-            "美式 hemostasis 对比英式 haemostasis",
-            "同类美式拼写还有 hemoglobin、hemorrhage"
+            "American operative notes routinely state 'hemostasis was achieved'.",
+            "The US spelling drops the 'a' as in hemoglobin and hemorrhage; British keeps 'haem-'.",
+            "Outside medicine, almost nobody says it; patients hear 'we stopped the bleeding'."
           ]
         },
+        "terms": [
+          {
+            "term": "hemostasis",
+            "chinese": "止血",
+            "ipa": "/ˌhiməˈsteɪsəs/",
+            "originalMeaning": "The stopping of bleeding, either by the body's own clotting or by surgical means such as pressure, clamps, cautery or stitches. Strictly technical.",
+            "synonyms": [
+              "bleeding control",
+              "clotting"
+            ],
+            "antonyms": [
+              "hemorrhage",
+              "bleeding"
+            ],
+            "examples": [
+              "The surgeon checked for hemostasis one last time before closing the incision.",
+              "Patients on blood thinners may need extra time to reach hemostasis after a biopsy."
+            ],
+            "historicalEvolution": "Modern Latin, from Greek haima 'blood' + stasis 'standing, stopping'. It appears in English medical writing in the 18th–19th centuries; the related instrument word 'hemostat' (a clamp) came later."
+          },
+          {
+            "term": "achieve hemostasis",
+            "chinese": "达到止血；完成止血",
+            "ipa": "/əˈtʃiv ˌhiməˈsteɪsəs/",
+            "originalMeaning": "To succeed in stopping all bleeding at a surgical site; the fixed verb in operative notes and surgical teaching.",
+            "synonyms": [
+              "control the bleeding",
+              "obtain hemostasis"
+            ],
+            "antonyms": [
+              "lose control of the bleeding"
+            ],
+            "examples": [
+              "It took twenty minutes of pressure to achieve hemostasis at the IV site.",
+              "Once they achieved hemostasis, they could see the damaged vessel clearly."
+            ],
+            "historicalEvolution": "A standard collocation of 20th-century American surgical writing, where 'achieve' and 'obtain' became the conventional verbs for the result."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌhi mə ˈsteɪ sɪs",
-          "fastIpa": "ˌhiməˈsteɪsɪs",
-          "notes": "主重音在第三音节；hemo- 美式弱读成 /himə/，别读成『嘿摸』。"
+          "slowIpa": "/ˌhi.mə.ˈsteɪ.səs/",
+          "fastIpa": "/ˌhiməˈsteɪsəs/",
+          "carefulSpeakerGuide": "Five syllables: hee-muh-STAY-sis, main stress on STAY, light stress on HEE. Start with a clear h. The stressed vowel is the 'ay' of 'day', a glide. The last syllable is a short weak -sis.",
+          "fastSpeechFeatures": [
+            "The second syllable weakens to schwa: hee-muh-, not hee-mo-.",
+            "The final -sis has a reduced vowel, close to -sus."
+          ],
+          "intonationAndChunking": "In 'achieve hemostasis', the main focus is STAY: a-CHIEVE / he-mo-STA-sis↘.",
+          "keyDifference": "Put the main stress on STAY, not on HEE or MO: hee-muh-STAY-sis."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 hemo- 写成 hi:moo 一类，本卡按美式 ˌhiməˈsteɪsɪs 重标。最易混词：homeostasis 是『体内平衡』，hemostasis 才是『止血』。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "hemostasis",
+              "explanation": "No article in normal use: 'achieve hemostasis', 'good hemostasis'. Word family: hemostatic (adjective, 'a hemostatic agent'), hemostat (a locking clamp). Common error: using it in casual speech, where 'stop the bleeding' is natural."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up in an operating room of a surgeon's gloved hands pressing a folded gauze pad against a small bleeding wound while an assistant holds a steel clamp nearby; shallow depth of field, bright focused surgical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌhiməˈsteɪsəs/"
       }
     },
     {
       "id": "08",
       "word": "biopsy",
       "chinese": "活检",
-      "ipa": "ˈbaɪɑpsi",
+      "ipa": "/ˈbaɪɑpsi/",
       "image": "vocab/surgery/08.webp",
       "analysis": {
-        "sense": "A test in which a small piece of tissue is removed from the body and examined to diagnose disease.",
-        "definition": "The removal of a small sample of tissue or cells for examination under a microscope, used especially to check whether a lump or growth is cancerous.",
-        "examples": [
-          "The biopsy confirmed that the lump was benign.",
-          "She had a needle biopsy done at the clinic."
-        ],
-        "forms": [
-          "biopsies",
-          "biopsied"
-        ],
-        "wordFamily": [
-          {
-            "word": "biopsy",
-            "pos": "verb",
-            "chinese": "做活检"
-          }
-        ],
-        "synonyms": [
-          "tissue sampling",
-          "diagnostic test"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "autopsy"
-        ],
-        "history": "由希腊语 bios（生命）加 opsis（看、观察）构成，20 世纪初造词：从活人身上取一点组织『来看』到底出了什么问题，与验尸（autopsy）相对。",
-        "mnemonic": "bio-（活的）+ -opsy（看）：从活体取样来看，就是活检。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Biopsy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学标准词；患者之间也常用，如 a skin biopsy（皮肤活检）。"
-        },
+        "translation": "活检；活组织检查",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国体检与肿瘤筛查语境里 biopsy 是高频词。",
+          "explanation": "Yes — 'biopsy' is the everyday word Americans use for this test, familiar to patients and used freely in conversation and news.",
           "evidence": [
-            "美国人常说 The biopsy came back negative（活检结果阴性）",
-            "needle biopsy（针吸活检）是常见检查名"
+            "Americans say 'get a biopsy', 'the biopsy came back negative' and 'waiting on biopsy results'.",
+            "It is also used as a verb by doctors: 'we biopsied the mole'.",
+            "Common in health news about skin, breast and prostate cancer screening.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "biopsy",
+            "chinese": "活检；活组织检查",
+            "ipa": "/ˈbaɪˌɑpsi/",
+            "originalMeaning": "The removal of a small sample of tissue or cells from the body for examination under a microscope, especially to find out whether a growth is cancerous; also the sample itself.",
+            "synonyms": [
+              "tissue sample",
+              "tissue test"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The dermatologist wants to do a biopsy on the mole on my back just to be safe.",
+              "We spent a nervous week waiting for the biopsy results."
+            ],
+            "historicalEvolution": "Coined in French as biopsie in 1879 by the dermatologist Ernest Besnier, from Greek bios 'life' + opsis 'sight', meaning examination of living tissue. English took it over by the 1890s."
+          },
+          {
+            "term": "come back negative",
+            "chinese": "结果呈阴性",
+            "ipa": "/ˌkʌm ˈbæk ˈnɛɡətɪv/",
+            "originalMeaning": "Of a test or biopsy: to produce a result showing that the disease or condition was not found. Its counterpart is 'come back positive'.",
+            "synonyms": [
+              "be clear",
+              "be benign",
+              "show nothing"
+            ],
+            "antonyms": [
+              "come back positive"
+            ],
+            "examples": [
+              "Thank God, the biopsy came back negative.",
+              "Her COVID test came back negative, so she flew out the next morning."
+            ],
+            "historicalEvolution": "Uses 'come back' in the sense of results being returned from a lab, an American usage common since the mid-20th century; it spread to all tests during the COVID-19 pandemic."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbaɪ ɑp si",
-          "fastIpa": "ˈbaɪɑpsi",
-          "notes": "重音在第一音节；bi- 读 /baɪ/ 双元音，结尾 -psy 读 /psi/。"
+          "slowIpa": "/ˈbaɪ.ˌɑp.si/",
+          "fastIpa": "/ˈbaɪɑpsi/",
+          "carefulSpeakerGuide": "Three syllables: BYE-ahp-see, main stress on BYE. The second vowel is the American 'ah' of 'top', not 'o'. Keep the p in the middle; do not swallow it.",
+          "fastSpeechFeatures": [
+            "BYE and ahp run together with a glide: BYE-yahp-see.",
+            "The p is unreleased before s in fast speech but still closes the lips briefly."
+          ],
+          "intonationAndChunking": "In 'biopsy results', BI carries the peak: BI-op-sy re-SULTS↘, with a second stress on SULTS. In 'the biopsy came back negative', focus falls on NEG-a-tive.",
+          "keyDifference": "Stress the first syllable and use 'ah': BYE-ahp-see, not bi-OP-sy."
         },
-        "usageNotes": "结果表达：The biopsy came back benign/malignant（结果为良性/恶性）。与 autopsy 区分：biopsy 取活人的组织，autopsy 是尸检。"
+        "grammar": {
+          "structure": "Countable noun; also regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "biopsy",
+              "explanation": "Plural 'biopsies'; 'do a biopsy', 'have a biopsy', 'a biopsy of the liver', 'biopsy results'. Doctors also use it as a verb: biopsy, biopsied, biopsying ('They biopsied the lump'). Common error: 'make a biopsy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital lab, a pathologist in a white coat looks into a microscope while a small tissue sample on a glass slide sits under the lens; medium close shot, soft bright daylight from a window, clean clinical setting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbaɪɑpsi/"
       }
     },
     {
       "id": "09",
       "word": "transplant",
       "chinese": "移植",
-      "ipa": "ˈtrænsˌplænt",
+      "ipa": "/ˈtrænsplænt/",
       "image": "vocab/surgery/09.webp",
       "analysis": {
-        "sense": "An operation in which an organ or tissue from one person is put into another person's body; also the organ itself.",
-        "definition": "Surgical transfer of an organ or tissue from a donor into a patient whose own organ has failed — as in a kidney or heart transplant — and the transplanted organ itself.",
-        "examples": [
-          "He received a kidney transplant last year.",
-          "The heart transplant took nearly six hours."
-        ],
-        "forms": [
-          "transplants",
-          "transplanted",
-          "transplanting"
-        ],
-        "wordFamily": [
-          {
-            "word": "transplant",
-            "pos": "verb",
-            "chinese": "移植"
-          },
-          {
-            "word": "transplantation",
-            "pos": "noun",
-            "chinese": "移植（术）"
-          }
-        ],
-        "synonyms": [
-          "graft",
-          "implant"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "transport"
-        ],
-        "history": "源自拉丁语 transplantare，由 trans-（跨越、转移）加 plantare（种植）构成，本义是把植物『移栽』到别处；20 世纪器官移植兴起后，这个园艺词成了大手术的代名词。",
-        "mnemonic": "transplant 原是『移栽』：把器官像移栽树苗一样，从一个人身上移到另一个人身上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Transplant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与新闻通用词；美国器官捐献语境里 organ transplant 是固定说法。"
-        },
+        "translation": "移植；器官移植",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 plant 部分写成双 a 的 plaant，本卡按美式 ˈtrænsˌplænt 收录。",
+          "explanation": "Yes — 'transplant' is the everyday American word for moving an organ from a donor to a patient, and for the organ itself.",
           "evidence": [
-            "美国新闻高频搭配 organ transplant / transplant list（移植等待名单）",
-            "名词重音在第一音节，动词可后移"
+            "Americans say 'kidney transplant', 'heart transplant' and 'on the transplant list'.",
+            "As a noun it is stressed on the first syllable; as a verb, many Americans stress the second.",
+            "It is also used for people who moved: 'a New York transplant living in LA'.",
+            "Same medical use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "transplant",
+            "chinese": "移植；移植器官",
+            "ipa": "/ˈtrænsˌplænt/",
+            "originalMeaning": "An operation in which an organ or tissue from a donor is placed in a patient whose own has failed; also the organ itself. As a verb, to move it this way.",
+            "synonyms": [
+              "organ transplant",
+              "transplantation",
+              "graft"
+            ],
+            "antonyms": [
+              "removal",
+              "rejection"
+            ],
+            "examples": [
+              "My uncle has been waiting two years for a kidney transplant.",
+              "She's originally from Ohio, so she's a transplant like most people in Denver."
+            ],
+            "historicalEvolution": "From Late Latin transplantare 'to plant in another place' (trans- 'across' + plantare 'to plant'). It was used for plants from the 1400s and for people moving from the 1500s; the organ sense grew after the first successful kidney transplant in Boston in 1954."
+          },
+          {
+            "term": "kidney transplant",
+            "chinese": "肾移植",
+            "ipa": "/ˈkɪdni ˈtrænsˌplænt/",
+            "originalMeaning": "Surgery that gives a patient with failed kidneys a healthy kidney from a living or deceased donor; the most common organ transplant in the US.",
+            "synonyms": [
+              "renal transplant"
+            ],
+            "antonyms": [
+              "dialysis"
+            ],
+            "examples": [
+              "Her brother turned out to be a match and donated a kidney for her transplant.",
+              "Since his kidney transplant, he no longer has to do dialysis three times a week."
+            ],
+            "historicalEvolution": "The first successful kidney transplant was performed between identical twins in Boston in 1954 by Joseph Murray's team, and the phrase became common as the procedure spread in the 1960s and 1970s."
+          },
+          {
+            "term": "transplant list",
+            "chinese": "器官移植等候名单",
+            "ipa": "/ˈtrænsˌplænt ˌlɪst/",
+            "originalMeaning": "The national waiting list of patients who need a donated organ; in the US it is run by UNOS. Usually 'on the transplant list'.",
+            "synonyms": [
+              "waiting list",
+              "organ waiting list",
+              "the list"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She was put on the transplant list after her liver started failing.",
+              "Signing up as an organ donor at the DMV helps shorten the transplant list."
+            ],
+            "historicalEvolution": "A compound of 'transplant' and 'list'; it became common after the US created a national organ-matching system under the 1984 National Organ Transplant Act."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtræns ˌplænt",
-          "fastIpa": "ˈtrænsˌplænt",
-          "notes": "名词读法重音在第一音节；plant 的 a 美式读 /æ/，别学英式读成长音。"
+          "slowIpa": "/ˈtræns.ˌplænt/",
+          "fastIpa": "/ˈtrænsplænt/",
+          "carefulSpeakerGuide": "Two syllables: TRANS-plant, stress on TRANS for the noun. Both vowels are the open a of 'cat', the American vowel, not British 'ah'. Close the final nt fully. The verb is often trans-PLANT.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottal before a consonant: TRANS-plan(t) list.",
+            "The n before s is short and nasalizes the vowel."
+          ],
+          "intonationAndChunking": "In 'kidney transplant', the first word carries the main stress: KID-ney trans-plant↘. In 'on the transplant list', TRANS is the focus.",
+          "keyDifference": "Use the American 'cat' vowel in both syllables and keep the final t: TRANS-plant, not trans-plahn."
         },
-        "usageNotes": "与同主题 graft 区分：transplant 指把整个器官（如肾、心脏）移植到受者体内；graft 多指皮肤、血管等组织块的移植（植皮 skin graft）。"
+        "grammar": {
+          "structure": "Countable noun; also regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "transplant",
+              "explanation": "Plural 'transplants'; 'have a transplant', 'need a transplant', 'a heart transplant'. As a verb (transplant, transplanted, transplanting) it takes the organ as object: 'They transplanted a kidney into her.' Noun stress TRANS-plant; verb often trans-PLANT. Word family: transplantation (formal noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a medical courier in scrubs carries a blue-and-white insulated organ transport cooler briskly down a bright hospital corridor toward the operating rooms; medium tracking shot, cool fluorescent light, sense of urgency. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtrænsplænt/"
       }
     },
     {
       "id": "10",
       "word": "resection",
       "chinese": "切除术",
-      "ipa": "rɪˈsekʃən",
+      "ipa": "/rəˈsɛkʃn̩/",
       "image": "vocab/surgery/10.webp",
       "analysis": {
-        "sense": "Surgical removal of part of an organ or tissue, such as a section of bowel or lung.",
-        "definition": "An operation that cuts out a diseased part of an organ or structure — for example a segment of intestine or a lobe of lung — rather than removing the whole organ.",
-        "examples": [
-          "The patient underwent a bowel resection.",
-          "Resection of the tumor required two hours of careful work."
-        ],
-        "forms": [
-          "resections"
-        ],
-        "wordFamily": [
-          {
-            "word": "resect",
-            "pos": "verb",
-            "chinese": "切除（器官的一部分）"
-          }
-        ],
-        "synonyms": [
-          "surgical removal",
-          "excision"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "recession"
-        ],
-        "history": "源自拉丁语 resectio，由 re- 加 secare（切）构成，与 section（切片、部分）同根；字面是『把有病的那一段切下来』。",
-        "mnemonic": "resection 里有 section（一段）：切掉器官的一段，就是切除术。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Resection' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "纯医学术语，病历与手术名称里高频，如 bowel resection（肠切除术）。"
-        },
+        "translation": "切除术；部分切除",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 首音节失真，本卡按美式 rɪˈsekʃən 重标。",
+          "explanation": "Yes — 'resection' is the standard surgical term in American medicine for removing part of an organ, but it is purely technical; patients usually say 'they removed part of my…'.",
           "evidence": [
-            "美国病历里 bowel/lung resection 是标准术式名",
-            "动词形式 resect 在手术记录里常用"
+            "US surgeons say 'bowel resection', 'liver resection' and 'tumor resection'.",
+            "It is used as a verb in clinical speech: 'we resected the tumor'.",
+            "Rare in everyday conversation outside patients who have had the operation.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "resection",
+            "chinese": "切除术；部分切除",
+            "ipa": "/riˈsɛkʃən/",
+            "originalMeaning": "Surgical removal of part of an organ or structure, such as a segment of intestine or a lobe of lung, rather than the whole organ. Technical in register.",
+            "synonyms": [
+              "removal",
+              "excision",
+              "surgical removal"
+            ],
+            "antonyms": [
+              "reconstruction",
+              "repair"
+            ],
+            "examples": [
+              "After the colon resection, he had to stay on a soft diet for weeks.",
+              "The scans showed the tumor was small enough for resection."
+            ],
+            "historicalEvolution": "From Latin resectio, from resecare 'to cut off, cut back' (re- 'back' + secare 'to cut'). It was used for pruning in the 1600s and became a surgical term in the 19th century."
+          },
+          {
+            "term": "bowel resection",
+            "chinese": "肠切除术",
+            "ipa": "/ˈbaʊəl riˈsɛkʃən/",
+            "originalMeaning": "An operation that removes a diseased section of the small or large intestine and joins the healthy ends; common for cancer, Crohn's disease and blockages.",
+            "synonyms": [
+              "colectomy",
+              "intestinal resection"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her Crohn's got so bad that she needed a bowel resection last spring.",
+              "Most people go home about a week after a bowel resection."
+            ],
+            "historicalEvolution": "'Bowel', from Old French boel and Latin botellus 'small sausage', has meant intestine since the 1300s; the compound with 'resection' is 20th-century surgical vocabulary."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈsek ʃən",
-          "fastIpa": "rɪˈsekʃən",
-          "notes": "重音在第二音节；-tion 读 /ʃən/，开头 re- 弱读 /rɪ/。"
+          "slowIpa": "/ri.ˈsɛk.ʃən/",
+          "fastIpa": "/rəˈsɛkʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: ree-SEK-shun, stress on SEK. The stressed vowel is short e as in 'bed'. The k must be heard before the sh. The ending -tion is a weak 'shun'.",
+          "fastSpeechFeatures": [
+            "The first syllable often reduces to ruh-: ruh-SEK-shun.",
+            "The last syllable becomes a syllabic n: -SEK-shn."
+          ],
+          "intonationAndChunking": "In 'bowel resection', both words are stressed with the peak on SEK: BOW-el / re-SEC-tion↘.",
+          "keyDifference": "Keep the k before sh: ree-SEK-shun, not ree-SEH-shun."
         },
-        "usageNotes": "与同主题 excision 区分：resection 切除的是器官的一『段』（肠段、肺叶），excision 多指把病灶或小肿块完整切除；两者不要互相替换。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "resection",
+              "explanation": "Plural 'resections'; usually after the organ name: 'a liver resection', 'a resection of the colon'. Verb: resect, resected, resecting. Word family: resectable ('the tumor is resectable'). Contrast 'excision' (cutting out a lump entirely) and '-ectomy' words (removing a whole organ)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a modern operating room, two surgeons in gowns and loupes look up at a screen showing a laparoscopic view while operating on a draped patient's abdomen; medium-wide shot, cool clinical light, focused atmosphere. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈsɛkʃn̩/"
       }
     },
     {
       "id": "11",
       "word": "sterilization",
       "chinese": "灭菌",
-      "ipa": "ˌsterələˈzeɪʃən",
+      "ipa": "/ˌstɛrələˈzeɪʃn̩/",
       "image": "vocab/surgery/11.webp",
       "analysis": {
-        "sense": "The complete destruction of all microorganisms on instruments or surfaces, making them safe for surgery.",
-        "definition": "A process that kills every microbe — bacteria, viruses, and spores — on surgical instruments and equipment, usually with high-pressure steam, so nothing contaminated touches the patient.",
-        "examples": [
-          "All instruments go through sterilization before the operation.",
-          "Proper sterilization prevents surgical infections."
-        ],
-        "forms": [
-          "sterilizations"
-        ],
-        "wordFamily": [
-          {
-            "word": "sterilize",
-            "pos": "verb",
-            "chinese": "灭菌；消毒"
-          },
-          {
-            "word": "sterile",
-            "pos": "adjective",
-            "chinese": "无菌的"
-          }
-        ],
-        "synonyms": [
-          "disinfection",
-          "decontamination"
-        ],
-        "antonyms": [
-          "contamination"
-        ],
-        "confusables": [
-          "fertilization"
-        ],
-        "history": "源自拉丁语 sterilis（不育的、贫瘠的），本义是『使失去生命力』：用在器械上就是杀灭全部微生物，用在人身上则引申出『绝育』义，两义同源。",
-        "mnemonic": "sterilization 的核心是『让微生物活不成』：器械上一个活菌都不留，就是灭菌。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Sterilization' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与感控标准词；本帖语境取器械灭菌义。"
-        },
+        "translation": "灭菌；消毒",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写 sterilization 用 z 是美式（英式常作 sterilisation）；海报 IPA 后半段严重失真，本卡按美式重标。",
+          "explanation": "Yes — 'sterilization' with -ize spelling is the standard American form; British English often writes 'sterilisation'. Note that it also commonly means a surgery that makes a person unable to have children, so context matters.",
           "evidence": [
-            "美式 sterilization 对比英式 sterilisation",
-            "美国医院感控术语 central sterilization（消毒供应中心）"
+            "US hospitals have a 'sterile processing' or 'central sterilization' department that runs the autoclaves.",
+            "American spelling uses -ization; British publications often use -isation.",
+            "Americans distinguish 'sterilization' (kills all microbes) from 'disinfection' (kills most) in health and food-safety guidance.",
+            "In everyday news the word just as often means tubal ligation or vasectomy, so a surgical setting is needed to make the instrument sense clear."
           ]
         },
+        "terms": [
+          {
+            "term": "sterilization",
+            "chinese": "灭菌；消毒",
+            "ipa": "/ˌstɛrələˈzeɪʃən/",
+            "originalMeaning": "The complete killing of all microorganisms, including spores, on instruments or surfaces, usually by pressurized steam, heat or chemicals. Separately, a procedure that makes a person or animal unable to reproduce.",
+            "synonyms": [
+              "disinfection",
+              "decontamination",
+              "autoclaving"
+            ],
+            "antonyms": [
+              "contamination",
+              "infection"
+            ],
+            "examples": [
+              "Every instrument goes through steam sterilization before it comes back to the operating room.",
+              "Home canners boil their jars first for sterilization."
+            ],
+            "historicalEvolution": "From 'sterilize', based on French stériliser and Latin sterilis 'barren, unproductive'. The 'make infertile' sense came first; with germ theory in the 1870s–1880s the word gained its sense of 'free of living germs'."
+          },
+          {
+            "term": "steam sterilization",
+            "chinese": "高压蒸汽灭菌",
+            "ipa": "/ˈstim ˌstɛrələˈzeɪʃən/",
+            "originalMeaning": "Sterilizing instruments with pressurized steam in an autoclave, the most common hospital method because it is fast, cheap and reliable.",
+            "synonyms": [
+              "autoclaving",
+              "heat sterilization"
+            ],
+            "antonyms": [
+              "chemical sterilization"
+            ],
+            "examples": [
+              "Plastic tools that can't survive steam sterilization are cleaned with gas instead.",
+              "Tattoo shops in most states must use steam sterilization for any reusable equipment."
+            ],
+            "historicalEvolution": "Steam sterilizers were introduced in German surgical practice in the 1880s; the autoclave, patented in France in 1879 by Charles Chamberland, became the standard tool, and the term followed."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌste rə lə ˈzeɪ ʃən",
-          "fastIpa": "ˌsterələˈzeɪʃən",
-          "notes": "主重音在第四音节 -za-；开头 ster- 弱读，别读满。"
+          "slowIpa": "/ˌstɛ.rə.lə.ˈzeɪ.ʃən/",
+          "fastIpa": "/ˌstɛrələˈzeɪʃn̩/",
+          "carefulSpeakerGuide": "Five syllables: stair-uh-luh-ZAY-shun, main stress on ZAY, lighter stress on STER. Start with s + t, no vowel between. Keep r and l apart: r in the second syllable, l in the third. Voice the z in ZAY.",
+          "fastSpeechFeatures": [
+            "The second and third syllables reduce to schwa: ster-uh-luh-, not ste-ri-li-.",
+            "Some speakers say -lie-ZAY-; GA usually has a schwa, -luh-ZAY-."
+          ],
+          "intonationAndChunking": "In 'steam sterilization', STEAM carries a strong stress and ZAY the main peak: STEAM / ster-i-li-ZA-tion↘.",
+          "keyDifference": "Separate r and l clearly and voice the z: ster-uh-luh-ZAY-shun, not ste-li-li-SAY-shun."
         },
-        "usageNotes": "本帖取『灭菌』义（器械与无菌处理）；sterilization 另有『绝育（术）』义（如输卵管结扎绝育），读到时要按语境区分。手术室里 sterile field 指无菌区域。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for individual procedures)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sterilization",
+              "explanation": "Uncountable for the process: 'sterilization of instruments'. Countable only for individual surgical procedures on people ('a sterilization'). Word family: sterilize (verb), sterile (adjective), sterilizer (machine). Common error: using it for routine wiping, which is 'disinfecting' or 'sanitizing'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hospital technician in scrubs and gloves loads wrapped surgical instrument trays into a large stainless-steel autoclave in a bright sterile processing room; medium shot, cool even lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌstɛrələˈzeɪʃn̩/"
       }
     },
     {
       "id": "12",
       "word": "graft",
       "chinese": "移植；移植物",
-      "ipa": "ɡræft",
+      "ipa": "/ɡræf(t)/",
       "image": "vocab/surgery/12.webp",
       "analysis": {
-        "sense": "A piece of living tissue, such as skin, taken from one place and attached to another place where it continues to grow.",
-        "definition": "In surgery, tissue — most often skin, but also bone, blood vessels, or nerves — that is moved to repair a damaged area, and the operation that places it there.",
-        "examples": [
-          "The burn patient needed a skin graft on his arm.",
-          "The graft took well and the wound healed quickly."
-        ],
-        "forms": [
-          "grafts",
-          "grafted",
-          "grafting"
-        ],
-        "wordFamily": [
-          {
-            "word": "graft",
-            "pos": "verb",
-            "chinese": "移植；嫁接"
-          },
-          {
-            "word": "skin graft",
-            "pos": "noun",
-            "chinese": "植皮；植皮片"
-          }
-        ],
-        "synonyms": [
-          "transplant",
-          "implant"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "craft"
-        ],
-        "history": "源自古法语 grafe（嫁接的枝条），更早可追溯到拉丁语 graphium（写字笔），因嫁接枝条形似笔而得名；外科把『嫁接枝条』的画面借来，指把组织『接』到受损部位上。",
-        "mnemonic": "graft 本是果树嫁接：把一截活枝接到另一棵树上；植皮就是把皮肤这样『接』到伤口上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Graft' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "本条是外科义；graft 在美国新闻里另有著名的『贪污』义，见 usageNotes 的区分。"
-        },
+        "translation": "移植；移植物",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "词本身美英通用，但读音分家：美式读 /ɡræft/（短 æ 音），英式读 /ɡrɑːft/（长音）；本卡收美式读法。",
+          "explanation": "Yes — 'graft' is the standard word in American medicine for tissue moved from one place to another, especially in 'skin graft' and 'bone graft'.",
           "evidence": [
-            "美式 /æ/ 对比英式 /ɑː/ 是经典的美英发音分界",
-            "美国烧伤科说法 skin graft（植皮）"
+            "Burn units and dental offices in the US talk about 'skin grafts' and 'bone grafts'.",
+            "In heart surgery Americans say 'bypass graft', shortened to CABG, which surgeons pronounce like 'cabbage'.",
+            "American English also uses 'graft' for political corruption ('graft and bribery'), so context decides the meaning.",
+            "The medical sense is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "graft",
+            "chinese": "移植；移植物",
+            "ipa": "/ɡræft/",
+            "originalMeaning": "Living tissue such as skin, bone or a blood vessel taken from one place and attached to another to repair damage; also the operation itself. As a verb, to transplant tissue this way.",
+            "synonyms": [
+              "transplant",
+              "implant"
+            ],
+            "antonyms": [
+              "rejection"
+            ],
+            "examples": [
+              "The firefighter needed a graft on his arm after the burn.",
+              "Before the implant, the dentist had to graft bone onto my jaw."
+            ],
+            "historicalEvolution": "From earlier 'graff', from Old French grafe 'stylus', via Latin graphium from Greek graphion 'writing tool', because a gardener's slip of shoot looked like a pencil. The final t appeared in the 1400s. The surgical sense dates from the 19th century; American 'graft' for corruption appeared in the 1860s and is of uncertain origin."
+          },
+          {
+            "term": "skin graft",
+            "chinese": "植皮",
+            "ipa": "/ˈskɪn ˌɡræft/",
+            "originalMeaning": "A piece of healthy skin removed from one part of the body and attached over a burn, wound or removed area to help it heal; also the operation.",
+            "synonyms": [
+              "skin transplant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She had a skin graft taken from her thigh to cover the burn on her hand.",
+              "The doctor said the skin graft would look shiny for a few months."
+            ],
+            "historicalEvolution": "Skin grafting developed in European surgery in the 1860s–1870s, notably by Jacques-Louis Reverdin in Geneva in 1869, and the compound became standard in English medical writing soon after."
+          },
+          {
+            "term": "bone graft",
+            "chinese": "植骨",
+            "ipa": "/ˈboʊn ˌɡræft/",
+            "originalMeaning": "Bone or bone-like material placed where bone is missing or weak, so new bone grows into it; common in spinal fusion and before dental implants.",
+            "synonyms": [
+              "bone grafting"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I need a bone graft before I can get a dental implant.",
+              "The surgeon used a bone graft from the patient's hip to fuse the vertebrae."
+            ],
+            "historicalEvolution": "A compound of 'bone' and 'graft'; bone grafting has been practiced since the late 19th century and became routine in orthopedic and dental surgery in the 20th."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡræft",
-          "fastIpa": "ɡræft",
-          "notes": "只有一个音节；元音是张大嘴的 /æ/，词尾 -ft 连读干净利落。"
+          "slowIpa": "/ɡræft/",
+          "fastIpa": "/ɡræf(t)/",
+          "carefulSpeakerGuide": "One syllable: GRAFT, with the American 'cat' vowel, not British 'ah'. Start with gr, no vowel between g and r. End with f + t, both audible when careful.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final t often drops: 'skin graf(t) surgery'.",
+            "The g + r cluster has no inserted vowel: one syllable, not 'guh-raft'."
+          ],
+          "intonationAndChunking": "In compounds the first word takes the main stress: SKIN graft↘, BONE graft↘.",
+          "keyDifference": "Keep it one syllable with the 'cat' vowel and a final ft: GRAFT, not 'gu-ra-fu'."
         },
-        "usageNotes": "⚠️ 本条与《贪污贿赂》主题的 graft 不同义：那条是美式政治义『贪污』；本条是外科义『移植；移植物』，如 skin graft（植皮）。与同主题 transplant 区分：graft 多指皮肤、血管等组织块，transplant 多指整个器官。海报 IPA 的 /æ/ 恰与美式一致，本卡照此收录。"
+        "grammar": {
+          "structure": "Countable noun; also regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "graft",
+              "explanation": "Plural 'grafts'; 'have a graft', 'a skin graft', 'the graft took' (healed and survived). Verb: graft, grafted, grafting, usually 'graft X onto Y'. Word family: grafting (the procedure). The corruption sense is uncountable: 'accused of graft'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital burn unit, a doctor in gloves gently examines a healing patch of grafted skin on a young man's forearm resting on a padded table; close-medium shot, soft bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡræf(t)/"
       }
     },
     {
       "id": "13",
       "word": "dissection",
       "chinese": "解剖",
-      "ipa": "dɪˈsekʃən",
+      "ipa": "/dɪˈsɛkʃn̩/",
       "image": "vocab/surgery/13.webp",
       "analysis": {
-        "sense": "The careful cutting apart of a body or tissue to study or expose its internal structures.",
-        "definition": "Methodically separating and cutting tissue layer by layer — in anatomy study, to learn the body's structures; during surgery, to expose the area being operated on along natural tissue planes.",
-        "examples": [
-          "Medical students learn anatomy through cadaver dissection.",
-          "The dissection revealed the path of the nerve."
-        ],
-        "forms": [
-          "dissections"
-        ],
-        "wordFamily": [
-          {
-            "word": "dissect",
-            "pos": "verb",
-            "chinese": "解剖；仔细剖析"
-          }
-        ],
-        "synonyms": [
-          "anatomical examination",
-          "analysis"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "intersection"
-        ],
-        "history": "源自拉丁语 dissecare，由 dis-（分开）加 secare（切）构成，与 resection、section 同根；字面是『一层层切开来看清楚』。",
-        "mnemonic": "dis-（分开）+ section（切段）：把组织一层层分开切看，就是解剖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Dissection' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学标准词；引申义『细致剖析』在评论写作里也常见。"
-        },
+        "translation": "解剖；分离",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把首音节写成 dr，本卡按美式 dɪˈsekʃən 重标。",
+          "explanation": "Yes — 'dissection' is the standard American word both for cutting apart a body to study it and for separating tissue during surgery; most Americans know it from high-school frog dissection.",
           "evidence": [
-            "美国医学院的 anatomy dissection 是解剖课标准说法",
-            "术中说法 blunt/sharp dissection（钝性/锐性分离）"
+            "American biology classes still do 'frog dissection' or 'fetal pig dissection'.",
+            "Medical students take 'gross anatomy' with cadaver dissection.",
+            "Used figuratively in US media: 'a dissection of the election results'.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "dissection",
+            "chinese": "解剖；分离",
+            "ipa": "/dɪˈsɛkʃən/",
+            "originalMeaning": "The careful cutting apart of a body or tissue to study its structure, or, in surgery, separating tissue layers to expose the area being operated on. Figuratively, a detailed critical analysis.",
+            "synonyms": [
+              "anatomizing",
+              "cutting up",
+              "analysis"
+            ],
+            "antonyms": [
+              "reconstruction",
+              "assembly"
+            ],
+            "examples": [
+              "I almost fainted during the frog dissection in tenth-grade biology.",
+              "The podcast did a two-hour dissection of the season finale."
+            ],
+            "historicalEvolution": "From Latin dissectio, from dissecare 'to cut apart' (dis- 'apart' + secare 'to cut'). It entered English in the late 1500s for anatomical study; the figurative sense of detailed analysis followed in the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈsek ʃən",
-          "fastIpa": "dɪˈsekʃən",
-          "notes": "重音在第二音节；dis- 读 /dɪ/ 弱音，别读成『迪斯』的重读。"
+          "slowIpa": "/dɪ.ˈsɛk.ʃən/",
+          "fastIpa": "/dɪˈsɛkʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: dih-SEK-shun, stress on SEK. Many Americans also say die-SEK-shun; both are standard. The k must be heard before sh. Stressed vowel is short e as in 'bed'.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic n: -SEK-shn.",
+            "The first syllable weakens to duh- or dih- in quick speech."
+          ],
+          "intonationAndChunking": "In 'frog dissection', both words are stressed with the peak on SEK: FROG / dis-SEC-tion↘.",
+          "keyDifference": "Keep the k before sh: dih-SEK-shun, not dih-SEH-shun."
         },
-        "usageNotes": "手术语境里 dissection 常指术中沿组织间隙分离组织（分离出血管、神经），不只是解剖课的尸体解剖；名词动词都高频。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "dissection",
+              "explanation": "Countable for one session ('a frog dissection'), uncountable for the technique ('careful dissection along tissue planes'). Takes 'of': 'a dissection of the heart'. Verb: dissect, dissected, dissecting. Do not confuse 'aortic dissection', a medical emergency in which the artery wall tears."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a high-school biology lab, two teenagers in goggles and gloves lean over a dissection tray, one holding a small probe while the other watches closely; medium close shot, bright classroom daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪˈsɛkʃn̩/"
       }
     },
     {
       "id": "14",
       "word": "drainage",
       "chinese": "引流",
-      "ipa": "ˈdreɪnɪdʒ",
+      "ipa": "/ˈdreɪnɪdʒ/",
       "image": "vocab/surgery/14.webp",
       "analysis": {
-        "sense": "The removal of fluids such as blood or pus from a wound or body cavity, often through a tube.",
-        "definition": "The process of letting excess fluid — blood, pus, or other fluids — flow out of a wound or body space, often through a surgical drain tube left in place after an operation.",
-        "examples": [
-          "A small tube was left in place for drainage after the surgery.",
-          "Proper drainage helps the wound heal faster."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "drain",
-            "pos": "verb",
-            "chinese": "引流；排干"
-          },
-          {
-            "word": "drain",
-            "pos": "noun",
-            "chinese": "引流管；排水管"
-          }
-        ],
-        "synonyms": [
-          "fluid removal",
-          "draining",
-          "suction"
-        ],
-        "antonyms": [
-          "accumulation",
-          "blockage"
-        ],
-        "confusables": [
-          "drain"
-        ],
-        "history": "drain 源自古英语 dreahnian（滤干、沥干），drainage 是它的名词形式；核心画面始终是『让液体顺着通道流走』，从农田排水到术后引流一脉相承。",
-        "mnemonic": "drainage 就是给液体修一条出路：术后多余的血和脓顺着管子流走，伤口才好得快。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Drainage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "术后护理标准词；日常生活中 drainage 也指排水（系统）。"
-        },
+        "translation": "引流",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 词尾把 /dʒ/ 写成 dɡ，本卡按美式 ˈdreɪnɪdʒ 重标。",
+          "explanation": "Yes — 'drainage' is standard in American medicine for fluid let out of a wound or body space; nurses and patients also say 'the drain' for the tube itself.",
           "evidence": [
-            "美国术后护理说法 surgical drain / drainage tube（引流管）",
-            "wound drainage 是护理记录高频词"
+            "US discharge instructions say 'empty the drain and record the amount of drainage'.",
+            "Clinicians describe 'wound drainage' as clear, bloody or cloudy.",
+            "Everyday Americans also use it for water: 'poor drainage' in a yard or sink.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "drainage",
+            "chinese": "引流；引流液",
+            "ipa": "/ˈdreɪnɪdʒ/",
+            "originalMeaning": "The removal of excess fluid such as blood or pus from a wound or body cavity, often through a tube; also the fluid that comes out.",
+            "synonyms": [
+              "draining",
+              "discharge",
+              "outflow"
+            ],
+            "antonyms": [
+              "accumulation",
+              "buildup"
+            ],
+            "examples": [
+              "The nurse said a little pink drainage from the incision is normal for the first day or two.",
+              "The doctor recommended drainage of the abscess instead of more antibiotics."
+            ],
+            "historicalEvolution": "Formed in the 1600s from 'drain' + '-age'. 'Drain' comes from Old English dreahnian 'to strain, filter'. The word was used for land and water before medicine adopted it in the 19th century."
+          },
+          {
+            "term": "surgical drain",
+            "chinese": "外科引流管",
+            "ipa": "/ˈsɝdʒɪkəl ˈdreɪn/",
+            "originalMeaning": "A thin tube left in a wound after surgery to carry away fluid, often into a small squeeze bulb that the patient empties at home.",
+            "synonyms": [
+              "drain",
+              "drainage tube",
+              "JP drain"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I went home with a surgical drain and had to empty the bulb twice a day.",
+              "The surgeon pulled the surgical drain out at my one-week follow-up."
+            ],
+            "historicalEvolution": "Rubber drainage tubes came into surgery in the mid-1800s; the bulb-suction drain many Americans know by the name Jackson-Pratt was introduced in the early 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdreɪ nɪdʒ",
-          "fastIpa": "ˈdreɪnɪdʒ",
-          "notes": "重音在第一音节；drain- 读 /dreɪn/ 双元音滑到位，词尾读 /ɪdʒ/。"
+          "slowIpa": "/ˈdreɪ.nɪdʒ/",
+          "fastIpa": "/ˈdreɪnɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: DRAY-nij, stress on DRAY. The first vowel is the glide 'ay' of 'day'. The second syllable is short and weak, -nij, not -nage rhyming with 'age'. End with a voiced j sound.",
+          "fastSpeechFeatures": [
+            "The second vowel reduces toward schwa: DRAY-nuj.",
+            "The dr cluster sounds close to 'jr': JRAY-nij."
+          ],
+          "intonationAndChunking": "In 'wound drainage', WOUND carries the main stress: WOUND drain-age↘. In 'poor drainage', the stress goes on DRAIN: poor DRAIN-age↘.",
+          "keyDifference": "Keep the ending short and voiced: DRAY-nij, not drain-AYJ."
         },
-        "usageNotes": "留置的那根管子本身叫 a drain（如 JP drain）；drainage 指引流这个过程和引出的液体本身。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "drainage",
+              "explanation": "Uncountable: 'some drainage', 'a lot of drainage', not 'drainages'. Takes 'from' or 'of': 'drainage from the wound', 'drainage of an abscess'. Word family: drain (verb and countable noun for the tube). Common error: saying 'a drainage' for the tube; say 'a drain'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at home on a couch, a nurse in scrubs shows a recovering woman how to empty a small clear bulb attached to a thin surgical drain tube taped at her side; medium close shot, warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdreɪnɪdʒ/"
       }
     },
     {
       "id": "15",
       "word": "retraction",
       "chinese": "牵开",
-      "ipa": "rɪˈtrækʃən",
+      "ipa": "/rəˈtrækʃn̩/",
       "image": "vocab/surgery/15.webp",
       "analysis": {
-        "sense": "Holding tissue or an organ aside with an instrument to keep the operating area open and visible.",
-        "definition": "In surgery, drawing back and holding tissue away from the operating field — usually with a handheld or self-retaining retractor — so the surgeon can see and work safely.",
-        "examples": [
-          "Gentle retraction gave the surgeon a clear view of the vessel.",
-          "The assistant maintained retraction throughout the procedure."
-        ],
-        "forms": [
-          "retractions"
-        ],
-        "wordFamily": [
-          {
-            "word": "retract",
-            "pos": "verb",
-            "chinese": "牵开；收回"
-          },
-          {
-            "word": "retractor",
-            "pos": "noun",
-            "chinese": "牵开器；拉钩"
-          }
-        ],
-        "synonyms": [
-          "pulling back",
-          "holding back"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "contraction"
-        ],
-        "history": "源自拉丁语 retractio，由 re-（向后）加 trahere（拉）构成，与 tractor（拖拉机）同根；字面是『往后拉开』，手术里拉开的是挡住视线的组织。",
-        "mnemonic": "re-（往后）+ tract（拉）：把组织往后拉开露出术野，就是牵开。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Retraction' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "手术室标准词；通用语境里 retraction 还指撤回（言论）。"
-        },
+        "translation": "牵开；牵拉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 /ʃ/ 写成 s 且字符混乱，本卡按美式 rɪˈtrækʃən 重标。",
+          "explanation": "Yes — in American surgery 'retraction' is the standard term for holding tissue aside, but it is technical; in everyday American English the word usually means taking back a statement.",
           "evidence": [
-            "手术记录里 retraction 是暴露术野的标准表述",
-            "器械名 retractor（拉钩）与它同根"
+            "US operating teams talk about 'retraction' and the instrument, a 'retractor', often held by a resident or student.",
+            "In news, 'retraction' far more often means a published correction or withdrawn claim.",
+            "Medicine also uses it for tissue pulling inward, as in 'nipple retraction' or chest 'retractions' in a breathing child.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "retraction",
+            "chinese": "牵开；牵拉",
+            "ipa": "/rɪˈtrækʃən/",
+            "originalMeaning": "In surgery, drawing back and holding tissue or an organ aside, usually with a retractor, so the surgeon can see and work. In general use, the withdrawal of a statement or claim.",
+            "synonyms": [
+              "holding back",
+              "pulling back",
+              "exposure"
+            ],
+            "antonyms": [
+              "release",
+              "relaxation"
+            ],
+            "examples": [
+              "As a med student, my main job in the OR was retraction for four hours straight.",
+              "Better retraction gave the surgeon a clear view of the gallbladder."
+            ],
+            "historicalEvolution": "From Latin retractio, from retrahere 'to draw back' (re- 'back' + trahere 'to pull'). It meant pulling back physically in late Middle English; the 'taking back a statement' sense and the surgical sense both developed later on that base."
+          },
+          {
+            "term": "retractor",
+            "chinese": "牵开器；拉钩",
+            "ipa": "/rɪˈtræktɚ/",
+            "originalMeaning": "A surgical instrument that holds the edges of an incision or an organ apart; handheld or self-retaining with a ratchet.",
+            "synonyms": [
+              "spreader",
+              "hook"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The resident's arm ached from holding the retractor through the whole case.",
+              "A self-retaining retractor frees up the assistant's hands."
+            ],
+            "historicalEvolution": "Formed from 'retract' + '-or'; the surgical instrument name appears in the 1800s as operations grew longer and deeper."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈtræk ʃən",
-          "fastIpa": "rɪˈtrækʃən",
-          "notes": "重音在第二音节；tract 读 /træk/，a 是大口 /æ/ 音。"
+          "slowIpa": "/rɪ.ˈtræk.ʃən/",
+          "fastIpa": "/rəˈtrækʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: rih-TRAK-shun, stress on TRAK. The stressed vowel is the 'cat' vowel. Keep the k before sh. The tr cluster sounds close to 'chr'.",
+          "fastSpeechFeatures": [
+            "The first syllable weakens to ruh-.",
+            "The ending becomes a syllabic n: -TRAK-shn."
+          ],
+          "intonationAndChunking": "In 'good retraction', TRAK carries the peak: good re-TRAC-tion↘. In 'issue a retraction', ISS and TRAK are both stressed.",
+          "keyDifference": "Say the 'cat' vowel and the k: rih-TRAK-shun, not ree-TRAH-shun."
         },
-        "usageNotes": "动手牵开的器械叫 retractor（拉钩）；retraction 在新闻语境里另有『撤回报道/声明』义，与手术义靠语境区分。"
+        "grammar": {
+          "structure": "Noun (uncountable in surgery; countable for statements)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "retraction",
+              "explanation": "In the surgical sense it is uncountable: 'provide retraction', 'good retraction'. In the statement sense it is countable: 'The paper printed a retraction.' Verb: retract, retracted, retracting ('retract the liver'). Word family: retractor (instrument), retractable (adjective, 'a retractable pen')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up in an operating room of an assistant's gloved hands holding a curved steel retractor to pull back the edge of a draped incision while the surgeon's hands work in the opening; shallow depth of field, bright focused surgical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈtrækʃn̩/"
       }
     },
     {
       "id": "16",
       "word": "debridement",
       "chinese": "清创术",
-      "ipa": "dɪˈbridmənt",
+      "ipa": "/dɪˈbrid̚mənt/",
       "image": "vocab/surgery/16.webp",
       "analysis": {
-        "sense": "Surgical removal of dead, damaged, or infected tissue from a wound to help it heal.",
-        "definition": "Cleaning a wound by cutting away dead or contaminated tissue and foreign material, so healthy tissue can heal; a standard step in treating severe wounds, burns, and ulcers.",
-        "examples": [
-          "The wound required surgical debridement to remove dead tissue.",
-          "After debridement, the ulcer began to heal."
-        ],
-        "forms": [
-          "debridements"
-        ],
-        "wordFamily": [
-          {
-            "word": "debride",
-            "pos": "verb",
-            "chinese": "清创"
-          }
-        ],
-        "synonyms": [
-          "wound cleaning",
-          "necrotic tissue removal"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "debris"
-        ],
-        "history": "来自法语 débridement（松开束缚、切开减压），19 世纪进入英语医学词汇；词源画面是『解开伤口的束缚、清掉坏死组织』，英语化后词尾按英语读法收尾，不读法语鼻音。",
-        "mnemonic": "debridement 是给伤口『大扫除』：把死肉和脏东西清走，好肉才能长出来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Debridement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "纯医学术语，伤口与烧伤治疗的标准词；患者口语只说 cleaning the wound。"
-        },
+        "translation": "清创术；清创",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；它是法语借词，但在美国医学里已完全英语化，美式读 dɪˈbridmənt。",
+          "explanation": "Yes — 'debridement' is the standard American medical term, usually written without the French accent; it is technical, and patients often say 'they cleaned out the wound'.",
           "evidence": [
-            "美国伤口护理指南里 surgical debridement 是标准术式名",
-            "海报标音把首音节写成 dr，本卡按英语化读法重标"
+            "US wound-care clinics and burn units list 'debridement' as a routine procedure.",
+            "Doctors use the verb: 'we debrided the wound'.",
+            "American medical writing drops the accent of the French original.",
+            "Used in the same way in British medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "debridement",
+            "chinese": "清创术；清创",
+            "ipa": "/dɪˈbridmənt/",
+            "originalMeaning": "Surgical removal of dead, damaged or infected tissue and foreign material from a wound so healthy tissue can heal; standard in treating burns, ulcers and severe wounds.",
+            "synonyms": [
+              "wound cleaning",
+              "wound excision"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His diabetic foot ulcer needed debridement every week at the wound clinic.",
+              "After the motorcycle crash, she went to the OR twice for debridement of the road rash."
+            ],
+            "historicalEvolution": "Borrowed from French débridement, from débrider 'to unbridle', originally the cutting of constricting bands of tissue around a wound. Military surgeons used it in the early 1800s, and by the 20th century it meant removing dead tissue."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈbrid mənt",
-          "fastIpa": "dɪˈbridmənt",
-          "notes": "重音在第二音节；-ment 读 /mənt/ 弱读，千万别按法语读成鼻音结尾。"
+          "slowIpa": "/dɪ.ˈbrid.mənt/",
+          "fastIpa": "/dɪˈbrid̚mənt/",
+          "carefulSpeakerGuide": "Three syllables: dih-BREED-ment, stress on BREED. The middle vowel is a long ee. Some doctors use a French-style day-breed-MAHN, but dih-BREED-ment is the common American form. End with nt.",
+          "fastSpeechFeatures": [
+            "The d before m is unreleased: dih-BREE(d)-ment.",
+            "The last syllable reduces to -m'nt."
+          ],
+          "intonationAndChunking": "In 'wound debridement', both words are stressed with the peak on BREED: WOUND / de-BRIDE-ment↘.",
+          "keyDifference": "Stress BREED and keep a long ee: dih-BREED-ment, not DEB-rid-ment."
         },
-        "usageNotes": "清创的对象是 necrotic tissue（坏死组织）；动词是 debride。注意与 debris（碎片、残骸）拼写相近但不是同一个词。"
+        "grammar": {
+          "structure": "Noun (uncountable and countable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "debridement",
+              "explanation": "Uncountable for the technique ('wound debridement'), countable for a single session ('she needed two debridements'). Takes 'of': 'debridement of the wound'. Verb: debride, debrided, debriding."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital wound-care room, a doctor in gloves and mask carefully cleans a wound on a patient's lower leg with sterile instruments while a nurse holds a tray of gauze; medium close shot, bright clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪˈbrid̚mənt/"
       }
     },
     {
       "id": "17",
       "word": "excision",
       "chinese": "切除",
-      "ipa": "ɪkˈsɪʒən",
+      "ipa": "/ɪkˈsɪʒn̩/",
       "image": "vocab/surgery/17.webp",
       "analysis": {
-        "sense": "Complete surgical removal of a lump, lesion, or piece of tissue by cutting it out.",
-        "definition": "Cutting out and removing tissue entirely — a cyst, a mole, or a small tumor — usually sending the removed specimen to the laboratory for examination.",
-        "examples": [
-          "Excision of the cyst took only twenty minutes.",
-          "The mole was sent to the lab after excision."
-        ],
-        "forms": [
-          "excisions"
-        ],
-        "wordFamily": [
-          {
-            "word": "excise",
-            "pos": "verb",
-            "chinese": "切除"
-          }
-        ],
-        "synonyms": [
-          "removal",
-          "cutting out",
-          "resection"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "incision"
-        ],
-        "history": "源自拉丁语 excisio，由 ex-（向外）加 caedere（切）构成；与 incision（切进去）正好是一对方向词：一个切入，一个切出。",
-        "mnemonic": "ex-（出来）+ cis（切）：把病灶从身体里『切出来』，就是 excision。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Excision' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学标准词；日常说切除小肿物美国人也常说 removal。"
-        },
+        "translation": "切除；切除术",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；⚠️ 海报 IPA 严重失真，丢了首音节元音，本卡按美式 ɪkˈsɪʒən 重标。",
+          "explanation": "Yes — 'excision' is the standard American term for cutting out a lump or lesion completely; it is clinical, and patients usually say 'they cut it out' or 'had it removed'.",
           "evidence": [
-            "美国病历里 lesion excision 是标准表述",
-            "切除标本送检说法 excised tissue"
+            "American dermatologists offer 'excision' of moles and cysts, often with the tissue sent for biopsy.",
+            "US pathology reports use 'excisional biopsy' when the whole lump is removed.",
+            "Patients say 'I had a mole removed' rather than 'I had an excision'.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "excision",
+            "chinese": "切除；切除术",
+            "ipa": "/ɪkˈsɪʒən/",
+            "originalMeaning": "The complete surgical removal of a piece of tissue, such as a mole, cyst or small tumor, by cutting it out, usually with some normal tissue around it. Clinical in register.",
+            "synonyms": [
+              "removal",
+              "resection",
+              "cutting out"
+            ],
+            "antonyms": [
+              "insertion",
+              "implantation"
+            ],
+            "examples": [
+              "The dermatologist recommended excision of the mole since it had changed shape.",
+              "After the excision, they sent the cyst to the lab to make sure it was benign."
+            ],
+            "historicalEvolution": "From Latin excisio, from excidere 'to cut out' (ex- 'out' + caedere 'to cut'). It appeared in English in the 1400s, first for cutting off or destroying in general; the precise surgical sense became standard by the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈsɪ ʒən",
-          "fastIpa": "ɪkˈsɪʒən",
-          "notes": "重音在第二音节；开头 ex- 读 /ɪk/ 短促，别读成『埃克斯』。"
+          "slowIpa": "/ɪk.ˈsɪ.ʒən/",
+          "fastIpa": "/ɪkˈsɪʒn̩/",
+          "carefulSpeakerGuide": "Three syllables: ik-SIZH-un, stress on SIZH. Both i vowels are short as in 'sit'. Pronounce the k + s clearly, like x in 'fix'. The middle consonant is zh as in 'vision'.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic n: ik-SIZH-n.",
+            "The first vowel can reduce toward schwa: uk-SIZH-un."
+          ],
+          "intonationAndChunking": "In 'surgical excision', both words are stressed with the peak on SIZH: SUR-gi-cal / ex-CI-sion↘.",
+          "keyDifference": "Voice the zh and keep the k: ik-SIZH-un, not ek-SEE-shun."
         },
-        "usageNotes": "与同主题两词区分：incision 是切开的口子，excision 是把病灶完整切除，resection 是切除器官的一段；excision 的标本通常送病理检查。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "excision",
+              "explanation": "Plural 'excisions'; 'an excision of the lesion', 'a wide excision'. Verb: excise, excised, excising (formal). Word family: excisional ('excisional biopsy'). Do not confuse with 'incision', which only cuts into tissue."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright dermatology procedure room, a doctor in gloves and loupes works on a small numbed area of a patient's shoulder with a scalpel, a sterile drape and gauze around it; close-medium shot, soft clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈsɪʒn̩/"
       }
     },
     {
       "id": "18",
       "word": "intubation",
       "chinese": "插管",
-      "ipa": "ˌɪntuˈbeɪʃən",
+      "ipa": "/ˌɪntuˈbeɪʃn̩/",
       "image": "vocab/surgery/18.webp",
       "analysis": {
-        "sense": "Placing a flexible tube through the mouth into the windpipe so a machine can help a patient breathe during surgery.",
-        "definition": "Inserting an endotracheal tube into the trachea to keep the airway open and connect the patient to a ventilator, a routine step in general anesthesia.",
-        "examples": [
-          "The team performed intubation to secure the patient's airway.",
-          "Intubation allows the ventilator to breathe for the patient during surgery."
-        ],
-        "forms": [
-          "intubations"
-        ],
-        "wordFamily": [
-          {
-            "word": "intubate",
-            "pos": "verb",
-            "chinese": "插管"
-          },
-          {
-            "word": "endotracheal tube",
-            "pos": "noun",
-            "chinese": "气管导管"
-          }
-        ],
-        "synonyms": [
-          "endotracheal tube placement",
-          "tube insertion"
-        ],
-        "antonyms": [
-          "extubation"
-        ],
-        "confusables": [
-          "incubation"
-        ],
-        "history": "由拉丁语 in-（进入）加 tuba（管子）构成，字面是『把管子送进去』；现代麻醉学里特指把气管导管送入气管这一保命动作。",
-        "mnemonic": "in-（进）+ tube（管子）：把管子送进气道，就是插管。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Intubation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "麻醉与急救的标准术语；新闻报道重症救治时也常用。"
-        },
+        "translation": "插管；气管插管",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 词尾把 /ʃ/ 写成 j 一类，本卡按美式 ˌɪntuˈbeɪʃən 重标。",
+          "explanation": "Yes — 'intubation' is the standard American term for placing a breathing tube in the windpipe, widely known from ER shows and the COVID-19 pandemic.",
           "evidence": [
-            "美国急救术语 secure the airway 常与 intubation 连用",
-            "反义动作 extubation（拔管）是 ICU 日常词"
+            "American news during COVID-19 constantly reported patients being 'intubated' and 'put on a ventilator'.",
+            "Laypeople say 'put on a breathing tube' or 'put on a vent'.",
+            "Its opposite, 'extubation', is used when the tube comes out.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "intubation",
+            "chinese": "插管；气管插管",
+            "ipa": "/ˌɪntuˈbeɪʃən/",
+            "originalMeaning": "Placing a flexible tube through the mouth or nose into the windpipe to keep the airway open, so a machine can breathe for the patient during surgery or critical illness.",
+            "synonyms": [
+              "endotracheal intubation",
+              "putting in a breathing tube"
+            ],
+            "antonyms": [
+              "extubation"
+            ],
+            "examples": [
+              "The anesthesiologist explained that intubation happens after you're already asleep.",
+              "Her oxygen levels dropped so fast that the ER team prepared for intubation."
+            ],
+            "historicalEvolution": "Formed in the late 1800s from 'in-' + Latin tubus 'tube' + '-ation'. Routine tracheal intubation for anesthesia developed in the early 20th century, and the term spread with it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɪn tu ˈbeɪ ʃən",
-          "fastIpa": "ˌɪntuˈbeɪʃən",
-          "notes": "主重音在第三音节 -ba-；tu 读 /tu/ 长音，别弱读掉。"
+          "slowIpa": "/ˌɪn.tu.ˈbeɪ.ʃən/",
+          "fastIpa": "/ˌɪntuˈbeɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: in-too-BAY-shun, main stress on BAY. American English usually says -too-, not British -tyoo-. The stressed vowel is the glide 'ay'.",
+          "fastSpeechFeatures": [
+            "The t after n can weaken or nearly drop: in-noo-BAY-shun.",
+            "The ending becomes a syllabic n: -BAY-shn."
+          ],
+          "intonationAndChunking": "In 'prepare for intubation', the peak is BAY: pre-PARE for / in-tu-BA-tion↘.",
+          "keyDifference": "Put the main stress on BAY and use American -too-: in-too-BAY-shun."
         },
-        "usageNotes": "插管的反义动作是 extubation（拔管）；插的管子叫 endotracheal tube（气管导管，常缩写 ET tube）。与 incubation（孵化；潜伏期）只差一个字母，别混。"
+        "grammar": {
+          "structure": "Noun (uncountable and countable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "intubation",
+              "explanation": "Uncountable for the procedure in general, countable for one instance ('a difficult intubation'). Verb: intubate, intubated, intubating, usually passive for patients: 'He was intubated in the ICU.' Antonym family: extubate, extubation."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an operating room, an anesthesiologist in scrubs leans over the head of an unconscious patient, holding a laryngoscope while a nurse hands over a curved clear breathing tube; medium close shot, bright clinical overhead light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɪntuˈbeɪʃn̩/"
       }
     },
     {
       "id": "19",
       "word": "monitoring",
       "chinese": "监测",
-      "ipa": "ˈmɑnətɚɪŋ",
+      "ipa": "/ˈmɑnəɾɚɪŋ/",
       "image": "vocab/surgery/19.webp",
       "analysis": {
-        "sense": "Continuously watching and recording a patient's vital signs during and after an operation.",
-        "definition": "Keeping track of measurements such as heart rate, blood pressure, and oxygen levels — during surgery by the anesthesia team, and afterward in recovery — to catch problems early.",
-        "examples": [
-          "The patient needs close monitoring for the first 24 hours after surgery.",
-          "Continuous monitoring of heart rate and oxygen is standard during anesthesia."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "monitor",
-            "pos": "verb",
-            "chinese": "监测；监视"
-          },
-          {
-            "word": "monitor",
-            "pos": "noun",
-            "chinese": "监护仪；显示器"
-          }
-        ],
-        "synonyms": [
-          "tracking",
-          "observation",
-          "surveillance"
-        ],
-        "antonyms": [
-          "neglect"
-        ],
-        "confusables": [
-          "mentoring"
-        ],
-        "history": "源自拉丁语 monitor（提醒者、监督者），来自 monere（提醒、警告）；本义是『守在旁边、一有异常就提醒』的人，后来变成盯着数据不放的监测本身。",
-        "mnemonic": "monitor 的老本行是『守夜提醒的人』：监护仪就是那个 24 小时守在床边、一有异常就报警的提醒者。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about surgery showing the English word 'Monitoring' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；医疗语境里指生命体征监测，日常也指监控、追踪进展。"
-        },
+        "translation": "监测；监护",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把词尾 /ŋ/ 写成 g 且漏弱读，本卡按美式 ˈmɑnətɚɪŋ 重标。",
+          "explanation": "Yes — 'monitoring' is the everyday American word for keeping watch on a patient's vital signs, and it is used just as widely outside medicine.",
           "evidence": [
-            "美国医院说法 continuous monitoring（持续监测）",
-            "vital signs monitoring 是护理标准表述"
+            "US hospitals say patients are 'on monitors' or 'under close monitoring'.",
+            "Americans say 'heart monitoring', 'blood sugar monitoring' and 'remote patient monitoring'.",
+            "It is common outside medicine: 'credit monitoring', 'baby monitor'.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "monitoring",
+            "chinese": "监测；监护",
+            "ipa": "/ˈmɑnətərɪŋ/",
+            "originalMeaning": "Continuously watching and recording measurements such as heart rate, blood pressure and oxygen level during and after a procedure, to catch problems early.",
+            "synonyms": [
+              "observation",
+              "surveillance",
+              "tracking"
+            ],
+            "antonyms": [
+              "neglect"
+            ],
+            "examples": [
+              "After surgery, she stayed overnight for monitoring because of her heart condition.",
+              "My bank offers free credit monitoring if someone tries to open an account in my name."
+            ],
+            "historicalEvolution": "From 'monitor', from Latin monitor 'one who warns', from monere 'to warn'. 'Monitor' meant an adviser or student helper from the 1500s; electronic monitors and the sense of continuous tracking came in the 20th century."
+          },
+          {
+            "term": "close monitoring",
+            "chinese": "密切监测",
+            "ipa": "/ˈkloʊs ˈmɑnətərɪŋ/",
+            "originalMeaning": "Very careful, frequent observation of a patient or situation, because problems are likely or would be serious. 'Close' here means attentive and detailed.",
+            "synonyms": [
+              "careful observation",
+              "constant supervision"
+            ],
+            "antonyms": [
+              "minimal supervision"
+            ],
+            "examples": [
+              "Newborns with jaundice need close monitoring for the first few days.",
+              "The new medication requires close monitoring of liver function."
+            ],
+            "historicalEvolution": "Uses 'close' in its sense 'strict, attentive', as in 'pay close attention'; the collocation is standard in 20th-century medical and administrative English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɑ nə tɚ ɪŋ",
-          "fastIpa": "ˈmɑnətɚɪŋ",
-          "notes": "重音在第一音节；中间 -tor- 美式读儿化弱音 /tɚ/，词尾 -ing 读 /ɪŋ/ 鼻音收尾。"
+          "slowIpa": "/ˈmɑ.nə.tə.rɪŋ/",
+          "fastIpa": "/ˈmɑnəɾɚɪŋ/",
+          "carefulSpeakerGuide": "Four syllables: MAH-nuh-ter-ing, stress on MAH. The first vowel is American 'ah', not 'o'. End with a soft ng, no hard g.",
+          "fastSpeechFeatures": [
+            "The t is flapped between vowels and sounds like a quick d: MAH-nuh-der-ing.",
+            "The syllables -tor-ing often merge: MAH-nuh-dring."
+          ],
+          "intonationAndChunking": "In 'close monitoring', both words are stressed, with the peak on MON: CLOSE / MON-i-tor-ing↘. In 'for monitoring', 'for' is weak: fer MON-i-tor-ing.",
+          "keyDifference": "Stress the first syllable and flap the t: MAH-nuh-der-ing, not mo-ni-TOR-ing."
         },
-        "usageNotes": "床边那台监护仪本身也叫 monitor；close monitoring（严密监测）是术后医嘱的高频说法。"
+        "grammar": {
+          "structure": "Uncountable noun (gerund)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "monitoring",
+              "explanation": "A gerund used as an uncountable noun: 'for monitoring', 'continuous monitoring', 'monitoring of blood pressure'. Verb: monitor, monitored, monitoring. 'Monitor' is also a countable noun for the device ('a heart monitor'). Common error: 'a monitoring'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital recovery bay, a nurse in scrubs checks a bedside screen showing heart-rate waveforms while a resting patient lies connected to sensors and a fingertip clip; medium shot, soft dim lighting with the monitor's glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɑnəɾɚɪŋ/"
       }
     }
   ]

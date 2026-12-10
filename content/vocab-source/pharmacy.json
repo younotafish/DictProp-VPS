@@ -12,1139 +12,1553 @@
       "id": "01",
       "word": "stethoscope",
       "chinese": "听诊器",
-      "ipa": "ˈstɛθəˌskoʊp",
+      "ipa": "/ˈstɛθəskoʊp/",
       "image": "vocab/pharmacy/01.webp",
       "analysis": {
-        "sense": "A medical instrument with earpieces and a chest piece, used to listen to sounds inside the body such as the heartbeat and breathing.",
-        "definition": "A medical instrument used by doctors and nurses to listen to a patient's heart, lungs, and other internal sounds.",
-        "examples": [
-          "The doctor placed the stethoscope on my chest and listened to my heartbeat.",
-          "Every medical student learns how to use a stethoscope in the first year."
-        ],
-        "forms": [
-          "stethoscopes"
-        ],
-        "wordFamily": [
-          {
-            "word": "stethoscopic",
-            "pos": "adjective",
-            "chinese": "听诊的"
-          }
-        ],
-        "synonyms": [
-          "listening device (for the body)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "microscope"
-        ],
-        "history": "源自希腊语 stethos（胸膛）加 skopein（看、察看），字面是『察看胸膛的工具』；19 世纪初发明时先是纸筒，后演变成今天双耳听筒加胸件的样子。",
-        "mnemonic": "stetho- 是『胸膛』，-scope 是『看』（telescope 望远镜同根）：贴在胸口『看』身体内部动静的，就是听诊器。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Stethoscope' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗专业词，日常生活中在诊所、体检和看病场景里也常见；普通人一般只在就医时听到它。"
-        },
+        "translation": "听诊器",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医疗词；美国诊所里医生进门脖子上挂的通常就是 stethoscope。",
+          "explanation": "Yes — 'stethoscope' is the only everyday word Americans use for this instrument, in clinics, on TV medical dramas and in casual talk.",
           "evidence": [
-            "美国儿科体检时常说 Let me listen with my stethoscope",
-            "美式读法带 r 音之外的标准读法为 ˈstɛθəˌskoʊp"
+            "There is no informal American alternative; even children's toy doctor kits call it a stethoscope.",
+            "Doctors and nurses use the same word, sometimes shortened in hospital slang to 'steth' (rare outside medicine).",
+            "British and American English use the identical term."
           ]
         },
+        "terms": [
+          {
+            "term": "stethoscope",
+            "chinese": "听诊器",
+            "ipa": "/ˈstɛθəˌskoʊp/",
+            "originalMeaning": "A medical instrument with two earpieces connected by tubing to a chest piece, used to listen to the heart, lungs and bowel sounds. Neutral, general register.",
+            "synonyms": [
+              "steth"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pediatrician warmed the stethoscope in her hand before pressing it to my son's back.",
+              "He wore a stethoscope around his neck as part of his Halloween doctor costume."
+            ],
+            "historicalEvolution": "Coined in French as 'stéthoscope' by René Laennec, who invented the instrument in 1816, from Greek 'stēthos' (chest) and '-skopos' (examining). It entered English in 1820."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstɛ θə ˌskoʊp",
-          "fastIpa": "ˈstɛθəˌskoʊp",
-          "notes": "重音在第一音节；th 读 /θ/，舌尖轻触上齿；scope 读 /skoʊp/，不要读成『斯考普』的重读双音。"
+          "slowIpa": "/ˈstɛθ.ə.ˌskoʊp/",
+          "fastIpa": "/ˈstɛθəskoʊp/",
+          "carefulSpeakerGuide": "Three syllables: STETH-uh-scope, main stress on STETH. The first syllable ends in a voiceless th /θ/ (tongue between the teeth), not s or f. The middle vowel is a weak schwa, and the word ends with a fully released p.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to a short schwa, so it sounds like STETH-uh-scope.",
+            "Final p is lightly released or unreleased before a following consonant, as in 'stethoscope bag'."
+          ],
+          "intonationAndChunking": "Alone: STETH-uh-scope↘. In a phrase the noun keeps its stress: listen with a STETH-uh-scope↘.",
+          "keyDifference": "Say a true /θ/ at the end of STETH; 'stes-o-scope' or 'stef-o-scope' is the typical error."
         },
-        "usageNotes": "⚠️ 海报 IPA 写成近似 [ˈsteheskeop] 的自创简标，th 音和弱化音都丢了，本卡按标准美式 ˈstɛθəˌskoʊp 重标。在药店主题里它属于店里和诊所常见的医疗器械，不是药品。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "stethoscope",
+              "explanation": "Plural 'stethoscopes'. Takes 'a' or 'the': 'listen with a stethoscope', 'put the stethoscope to her chest'. Related words: 'stethoscopic' (technical). Common error: dropping the article ('use stethoscope')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium close-up in a bright family clinic, a doctor in a white coat presses the chest piece of a stethoscope to the back of a seated boy while listening through the earpieces; soft window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈstɛθəskoʊp/"
       }
     },
     {
       "id": "02",
       "word": "pharmacy",
       "chinese": "药房；药店",
-      "ipa": "ˈfɑrməsi",
+      "ipa": "/ˈfɑrməsi/",
       "image": "vocab/pharmacy/02.webp",
       "analysis": {
-        "sense": "A store or part of a store where prescription medicines are prepared and sold; also the practice of preparing and dispensing medicines.",
-        "definition": "A place where medicines are sold and prescriptions are filled, often inside a larger drugstore in the United States; also the profession of preparing medicines.",
-        "examples": [
-          "You can pick up your prescription at the pharmacy counter.",
-          "The pharmacy closes at nine, but the rest of the store stays open."
-        ],
-        "forms": [
-          "pharmacies"
-        ],
-        "wordFamily": [
-          {
-            "word": "pharmacist",
-            "pos": "noun",
-            "chinese": "药剂师"
-          },
-          {
-            "word": "pharmaceutical",
-            "pos": "adjective",
-            "chinese": "制药的；药物的"
-          }
-        ],
-        "synonyms": [
-          "drugstore"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pharmacist"
-        ],
-        "history": "源自希腊语 pharmakon（药物；也可指毒药），经拉丁语和法语进入英语；同一个词根既出 pharmacy（药房），也出 pharmacology（药理学），核心始终是『药』。",
-        "mnemonic": "pharmacy 里藏着 pharm-（药）：凡带 pharm- 的词都和药有关，pharmacy 就是卖药、配药的地方。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Pharmacy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；在美国，pharmacy 常指大型 drugstore 里的处方柜台，单独成店的也叫 pharmacy。"
-        },
+        "translation": "药房；药店",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国特有的一点是 pharmacy 多在 CVS、Walgreens 这类 drugstore 内部，英国对应说法是 chemist's。",
+          "status": "american",
+          "explanation": "Yes — 'pharmacy' is the standard American word for the place where prescriptions are filled, whether a counter inside a store or a standalone shop; for the whole store Americans also say 'drugstore'.",
           "evidence": [
-            "美国人常说 pick up a prescription at the pharmacy",
-            "CVS Pharmacy、Walgreens Pharmacy 是美国连锁药房的招牌名"
+            "US chains brand themselves this way (CVS Pharmacy, Walgreens Pharmacy) and supermarkets post signs to 'the pharmacy' counter.",
+            "Americans say 'call it in to the pharmacy' and 'pick it up at the pharmacy'; British English prefers 'chemist's' for the shop.",
+            "'Drugstore' names the whole retail store; 'pharmacy' is the part with the pharmacist, though people use them loosely.",
+            "It also names the profession and field of study: 'pharmacy school', 'a degree in pharmacy'."
           ]
         },
+        "terms": [
+          {
+            "term": "pharmacy",
+            "chinese": "药房；药店",
+            "ipa": "/ˈfɑrməsi/",
+            "originalMeaning": "A store, or a counter within a store or hospital, where prescription medicines are prepared and dispensed by a licensed pharmacist; also the profession of preparing medicines.",
+            "synonyms": [
+              "drugstore",
+              "pharmacy counter",
+              "dispensary"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you swing by the pharmacy on your way home and pick up my refill?",
+              "The pharmacy inside the grocery store closes at nine, even though the store stays open later."
+            ],
+            "historicalEvolution": "From Greek 'pharmakeia' (use of drugs or spells), from 'pharmakon' (drug, poison, charm), via Medieval Latin and Old French. In English from the late 14th century meaning the use of medicines; the sense of a shop selling medicines dates from the 1830s."
+          },
+          {
+            "term": "pharmacy technician",
+            "chinese": "药房技术员；药剂师助理",
+            "ipa": "/ˈfɑrməsi tɛkˈnɪʃən/",
+            "originalMeaning": "A trained worker who helps a pharmacist count pills, label bottles, enter prescriptions and serve customers, but cannot give final approval or counsel patients on medicines.",
+            "synonyms": [
+              "pharmacy tech",
+              "pharmacist's assistant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pharmacy technician said my insurance hadn't approved the brand-name version yet.",
+              "She worked as a pharmacy technician at Walgreens while she was in college."
+            ],
+            "historicalEvolution": "A 20th-century American job title combining 'pharmacy' with 'technician'; the role became formally certified in the US in the 1990s, and everyday speech shortens it to 'pharmacy tech'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɑr mə si",
-          "fastIpa": "ˈfɑrməsi",
-          "notes": "重音在第一音节；phar- 美式带 r 音读 /fɑr/，后两音节都弱化，别逐字读满。"
+          "slowIpa": "/ˈfɑr.mə.si/",
+          "fastIpa": "/ˈfɑrməsi/",
+          "carefulSpeakerGuide": "Three syllables: FAR-muh-see, stress on FAR. Start with f (top teeth on lower lip), and keep the r in the first syllable. The middle syllable is a weak schwa; the c is an s sound, never k.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to schwa: FAR-muh-see.",
+            "The r colors the first vowel fully, giving /fɑr/, not a long 'fah'."
+          ],
+          "intonationAndChunking": "Alone: FAR-muh-see↘. In 'the pharmacy counter' the stress stays on FAR and on COUN: the FAR-muh-see / COUN-ter↘.",
+          "keyDifference": "Keep the r in FAR and the s sound for c; 'fah-ma-ky' or even syllables sound foreign."
         },
-        "usageNotes": "⚠️ 图上 gloss『药店』，本卡 chinese 扩为『药房；药店』。英国人说的 chemist's 在美国不用，美国就说 pharmacy；整家店常叫 drugstore，pharmacy 多指店里的处方柜台。柜台后的专业人员叫 pharmacist（药剂师），不要和 pharmacy 混淆。"
+        "grammar": {
+          "structure": "Countable noun (also uncountable for the profession)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pharmacy",
+              "explanation": "Plural 'pharmacies'. Usually with 'the' for the one you use: 'go to the pharmacy', 'at the pharmacy'. As the profession it is uncountable: 'study pharmacy'. Word family: 'pharmacist' (the person), 'pharmaceutical' (adjective), 'pharmacology' (the science). Common error: calling the person 'a pharmacy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of the pharmacy counter at the back of an American drugstore, a pharmacist in a white coat hands a white paper bag to a woman customer, shelves of medicine bottles behind them; even overhead fluorescent light mixed with daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɑrməsi/"
       }
     },
     {
       "id": "03",
       "word": "medicine",
       "chinese": "药物",
-      "ipa": "ˈmɛdəsən",
+      "ipa": "/ˈmɛdəsən/",
       "image": "vocab/pharmacy/03.webp",
       "analysis": {
-        "sense": "A substance used to treat illness or pain, taken by mouth or applied to the body; also the science and practice of treating disease.",
-        "definition": "Any substance used for treating illness — pills, liquids, and other remedies — and, in its broader sense, the field of medical treatment itself.",
-        "examples": [
-          "Take this medicine twice a day after meals.",
-          "The medicine started working within an hour."
-        ],
-        "forms": [
-          "medicines"
-        ],
-        "wordFamily": [
-          {
-            "word": "medical",
-            "pos": "adjective",
-            "chinese": "医疗的；医学的"
-          },
-          {
-            "word": "medicate",
-            "pos": "verb",
-            "chinese": "用药治疗"
-          },
-          {
-            "word": "medicinal",
-            "pos": "adjective",
-            "chinese": "药用的"
-          }
-        ],
-        "synonyms": [
-          "medication",
-          "drug",
-          "remedy"
-        ],
-        "antonyms": [
-          "poison"
-        ],
-        "confusables": [
-          "medication"
-        ],
-        "history": "源自拉丁语 medicina（医术、药物），来自 medicus（医生）；本义是『医生用的东西』，后同时指药物本身和医学这门学问，两义今天都常用。",
-        "mnemonic": "medicine 和 medical、medic 同根：都围着『医生治病』转——治病用的东西就是 medicine。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Medicine' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；日常说『吃药』时 medicine 和 medication 都可以，medicine 更口语、更泛。"
-        },
+        "translation": "药；药物",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人日常说 take your medicine，正式医疗文件里更常用 medication。",
+          "explanation": "Yes — 'medicine' is the everyday American word for something you take to get better; in formal or clinical talk Americans often say 'medication', and on labels 'drug'.",
           "evidence": [
-            "美国日常高频句 Don't forget to take your medicine",
-            "美国非处方药常标 OTC medicine"
+            "Parents say 'take your medicine' and 'cough medicine'; the 'medicine cabinet' is the bathroom cupboard in American homes.",
+            "Doctors and pharmacists tend to say 'medication' or 'meds': 'Are you on any medications?'",
+            "It also names the field: 'study medicine', 'practice medicine'.",
+            "Shared with British English, though Americans use 'medication' more."
           ]
         },
+        "terms": [
+          {
+            "term": "medicine",
+            "chinese": "药；药物",
+            "ipa": "/ˈmɛdəsən/",
+            "originalMeaning": "A substance, such as a pill or liquid, taken or applied to treat or prevent illness or relieve symptoms; also the science and profession of treating disease.",
+            "synonyms": [
+              "medication",
+              "meds",
+              "drug",
+              "remedy"
+            ],
+            "antonyms": [
+              "poison"
+            ],
+            "examples": [
+              "Did you remember to take your medicine after breakfast?",
+              "The cold medicine made me so drowsy that I slept through my alarm."
+            ],
+            "historicalEvolution": "From Latin 'medicina' (the healing art, a remedy), from 'medicus' (physician), via Old French. It entered English around 1200, with both the remedy sense and the profession sense present early."
+          },
+          {
+            "term": "take medicine",
+            "chinese": "吃药；服药",
+            "ipa": "/ˌteɪk ˈmɛdəsən/",
+            "originalMeaning": "To swallow or use a medicine as treatment. English uses 'take' for all forms, never 'eat' or 'drink'.",
+            "synonyms": [
+              "take medication",
+              "take your meds"
+            ],
+            "antonyms": [
+              "skip a dose"
+            ],
+            "examples": [
+              "I have to take this medicine twice a day for ten days.",
+              "My dad hates taking medicine, so he waits until the headache is really bad."
+            ],
+            "historicalEvolution": "'Take' has been used for swallowing food or drugs since Middle English; 'take medicine' is the long-established fixed pairing."
+          },
+          {
+            "term": "a taste of your own medicine",
+            "chinese": "以其人之道还治其人之身",
+            "ipa": "/ə ˈteɪst əv jɚ ˌoʊn ˈmɛdəsən/",
+            "originalMeaning": "The same unpleasant treatment you have given others, now done to you. Literally, being made to swallow the bitter medicine you give others. Informal, common with 'give someone' or 'get'.",
+            "synonyms": [
+              "payback",
+              "what goes around comes around"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He's always late, so we showed up an hour late to give him a taste of his own medicine.",
+              "After years of pranking her brothers, she finally got a taste of her own medicine."
+            ],
+            "historicalEvolution": "Rooted in the image of a quack forced to take his own remedies, a motif found in Aesop's fable of the frog doctor. The English idiom is recorded from the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɛ də sən",
-          "fastIpa": "ˈmɛdəsən",
-          "notes": "美式口语常读两到三个音节 /ˈmɛdəsən/，中间的 i 几乎不发音，别读成清晰的『梅迪辛』四拍。"
+          "slowIpa": "/ˈmɛd.ə.sən/",
+          "fastIpa": "/ˈmɛdəsən/",
+          "carefulSpeakerGuide": "Three syllables in American English: MED-uh-sun, stress on MED. The d stays a d. The last two vowels are weak, so the ending sounds like 'sun' said quickly. Some speakers drop to two syllables, MED-sun.",
+          "fastSpeechFeatures": [
+            "The second and third vowels reduce to schwa, and casual speech can compress the word to MED-sn.",
+            "In 'take your medicine', 'your' weakens to /jɚ/: TAKE-yer-MED-uh-sun."
+          ],
+          "intonationAndChunking": "Alone: MED-uh-sun↘. In 'take your medicine' the main stress falls on MED: take your MED-uh-sun↘.",
+          "keyDifference": "Reduce the last two syllables; saying 'me-DI-sin' with stress on the second syllable is the most common error."
         },
-        "usageNotes": "medicine 是最泛的『药』：口服的、涂抹的都算。正式语境（病历、说明书）里美国人更爱用 medication；medicine 还可指『医学』（study medicine 读医学）。"
+        "grammar": {
+          "structure": "Uncountable or countable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "medicine",
+              "explanation": "Usually uncountable: 'some medicine', 'take your medicine', 'cough medicine'. Countable for different kinds: 'two medicines that interact'. As the field it is always uncountable: 'go into medicine'. Word family: 'medical' (adjective), 'medication', 'medicinal' (having healing properties). Common error: 'eat medicine' (use 'take')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium close-up in a sunny kitchen, a mother holds a small measuring cup of pink liquid medicine toward her young daughter sitting at the table with a tissue box beside her; warm natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɛdəsən/"
       }
     },
     {
       "id": "04",
       "word": "thermometer",
       "chinese": "体温计",
-      "ipa": "θɚˈmɑmətɚ",
+      "ipa": "/θɚˈmɑməɾɚ/",
       "image": "vocab/pharmacy/04.webp",
       "analysis": {
-        "sense": "An instrument used to measure temperature, especially body temperature when someone may have a fever.",
-        "definition": "A device that measures temperature; at a pharmacy it most often means the kind used to check body temperature for a fever.",
-        "examples": [
-          "The thermometer showed 101 degrees, so she definitely had a fever.",
-          "We keep a digital thermometer in the medicine cabinet."
-        ],
-        "forms": [
-          "thermometers"
-        ],
-        "wordFamily": [
-          {
-            "word": "thermal",
-            "pos": "adjective",
-            "chinese": "热的；温度的"
-          }
-        ],
-        "synonyms": [
-          "temperature gauge"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "thermostat"
-        ],
-        "history": "由希腊语 therme（热）加 metron（测量）构成，字面是『量热的工具』，与 thermal（热的）、thermos（保温瓶）同根；量体温的用途是它最贴近日常的一面。",
-        "mnemonic": "thermo- 是『热』，-meter 是『表』（speedometer 车速表同根）：量热的表，量体温时就是体温计。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Thermometer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；美国家庭药箱里 digital thermometer（电子体温计）是最常见的居家医疗用品之一。"
-        },
+        "translation": "体温计；温度计",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国量体温用华氏度，thermometer 读数常说 one-oh-one（101°F）。",
+          "explanation": "Yes — 'thermometer' is the standard American word for both the fever device and any temperature gauge.",
           "evidence": [
-            "美国人发烧时常说 The thermometer says 101",
-            "美式读法两个 r 音都保留：θɚˈmɑmətɚ"
+            "Drugstores sell 'digital thermometers', 'ear thermometers' and 'forehead thermometers' under that name.",
+            "Americans read body temperature in Fahrenheit, so a thermometer showing 100.4°F counts as a fever.",
+            "Kitchens use a 'meat thermometer'; the word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "thermometer",
+            "chinese": "体温计；温度计",
+            "ipa": "/θɚˈmɑmətɚ/",
+            "originalMeaning": "An instrument that measures temperature; in a pharmacy, the small device used under the tongue, in the ear or on the forehead to check for a fever.",
+            "synonyms": [
+              "fever thermometer",
+              "temperature gauge"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The thermometer beeped and showed 101, so I called in sick.",
+              "Use a meat thermometer to make sure the chicken reaches 165 degrees."
+            ],
+            "historicalEvolution": "From French 'thermomètre' (1620s), from Greek 'thermos' (hot) and '-metron' (measure). Early instruments measured air temperature; clinical thermometers for body temperature became common in the late 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "θɚ ˈmɑ mə tɚ",
-          "fastIpa": "θɚˈmɑmətɚ",
-          "notes": "重音在第二音节；开头和结尾都是儿化音，美式读 /θɚ/ 和 /tɚ/，别按英式读成无 r 音。"
+          "slowIpa": "/θɚ.ˈmɑ.mə.tɚ/",
+          "fastIpa": "/θɚˈmɑməɾɚ/",
+          "carefulSpeakerGuide": "Four syllables: ther-MOM-uh-ter, main stress on MOM, not on THER. Start with a voiceless th /θ/, tongue between the teeth, followed by an r-colored vowel. MOM has an open 'ah' vowel.",
+          "fastSpeechFeatures": [
+            "The t between vowels becomes a flap: ther-MOM-uh-der.",
+            "The first syllable reduces to /θɚ/, a quick 'thr'."
+          ],
+          "intonationAndChunking": "Alone: ther-MOM-uh-ter↘. In 'a digital thermometer' both DIG and MOM are stressed, MOM strongest: a DIG-it-al / ther-MOM-uh-ter↘.",
+          "keyDifference": "Put the stress on MOM; Chinese speakers often say THER-mo-mee-ter, stressing the first syllable as in 'meter'."
         },
-        "usageNotes": "⚠️ 海报 IPA 是自创简标且重音含混，本卡按美式 θɚˈmɑmətɚ 重标。注意美国体温用华氏：正常体温约 98.6°F，超过 100.4°F 算发烧。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "thermometer",
+              "explanation": "Plural 'thermometers'. Common patterns: 'take someone's temperature with a thermometer', 'the thermometer reads 99', 'put the thermometer under your tongue'. Note: Americans 'take a temperature', not 'measure a fever'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a father sitting on the edge of a bed reading a digital thermometer just taken from his feverish son's mouth, the boy tucked under a blanket; soft lamp light in a dim bedroom. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/θɚˈmɑməɾɚ/"
       }
     },
     {
       "id": "05",
       "word": "prescription",
       "chinese": "处方",
-      "ipa": "prɪˈskrɪpʃən",
+      "ipa": "/prəˈskrɪpʃən/",
       "image": "vocab/pharmacy/05.webp",
       "analysis": {
-        "sense": "A written or electronic order from a doctor that allows a patient to receive a specific medicine from a pharmacy.",
-        "definition": "An official instruction from a doctor or other licensed provider telling a pharmacy which medicine, dose, and schedule a patient should receive.",
-        "examples": [
-          "The doctor sent the prescription straight to the pharmacy.",
-          "You need a prescription to buy this antibiotic in the US."
-        ],
-        "forms": [
-          "prescriptions"
-        ],
-        "wordFamily": [
-          {
-            "word": "prescribe",
-            "pos": "verb",
-            "chinese": "开处方"
-          },
-          {
-            "word": "prescribed",
-            "pos": "adjective",
-            "chinese": "凭处方开的"
-          }
-        ],
-        "synonyms": [
-          "doctor's order",
-          "script (informal US)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "description"
-        ],
-        "history": "源自拉丁语 praescribere（预先写下），由 prae-（预先）加 scribere（写）构成，与 prescribe 同源；处方的本质就是医生『预先写下』的用药指令。",
-        "mnemonic": "pre- 是『预先』，script 是『写』：医生预先写好的单子，就是 prescription。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Prescription' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗与药房场景的标准词；日常口语里美国人也常简称 script，但正式场合要用 prescription。"
-        },
+        "translation": "处方；处方药",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国语境里 prescription drugs 与 OTC（非处方药）的区分是药房购药的基本框架。",
+          "status": "american",
+          "explanation": "Yes — 'prescription' is the everyday American word for the doctor's order and, loosely, for the medicine itself, as in 'pick up my prescription'.",
           "evidence": [
-            "美国人常说 fill a prescription（按处方配药）",
-            "refill a prescription 是美国药房的高频说法"
+            "Americans 'fill' a prescription and 'pick it up'; the British more often 'collect' one.",
+            "Most US prescriptions are sent electronically, but people still say the doctor 'called in' or 'sent' a prescription.",
+            "'Rx' is the common written abbreviation on signs and forms.",
+            "It also names corrective lenses: 'prescription glasses'."
           ]
         },
+        "terms": [
+          {
+            "term": "prescription",
+            "chinese": "处方；处方药",
+            "ipa": "/prəˈskrɪpʃən/",
+            "originalMeaning": "A written or electronic order from a doctor or other licensed provider authorizing a pharmacy to give a patient a specific medicine and dose; also the medicine obtained this way.",
+            "synonyms": [
+              "Rx",
+              "script",
+              "doctor's order"
+            ],
+            "antonyms": [
+              "over-the-counter medicine"
+            ],
+            "examples": [
+              "The doctor sent the prescription straight to my pharmacy, so I just had to show my ID.",
+              "My prescription ran out, and I need a new appointment before they'll renew it."
+            ],
+            "historicalEvolution": "From Latin 'praescriptio' (a written order, preface), from 'praescribere' (to write before). It entered English in the 14th century as a legal term; the sense of a doctor's written directions for a remedy dates from the late 16th century."
+          },
+          {
+            "term": "fill a prescription",
+            "chinese": "按处方配药；取处方药",
+            "ipa": "/ˌfɪl ə prəˈskrɪpʃən/",
+            "originalMeaning": "Of a pharmacy, to prepare and hand over the medicine a prescription calls for; of a patient, to have this done. Standard American phrasing.",
+            "synonyms": [
+              "get a prescription filled",
+              "pick up a prescription"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It usually takes them about twenty minutes to fill a prescription.",
+              "I forgot to get my prescription filled before the long weekend."
+            ],
+            "historicalEvolution": "An American idiom from the 19th century, using 'fill' in the sense of supplying what an order asks for, as in 'fill an order'."
+          },
+          {
+            "term": "prescription drug",
+            "chinese": "处方药",
+            "ipa": "/prəˈskrɪpʃən ˌdrʌg/",
+            "originalMeaning": "A medicine that can legally be sold only with a provider's prescription, as opposed to over-the-counter medicine.",
+            "synonyms": [
+              "prescription medication",
+              "Rx drug"
+            ],
+            "antonyms": [
+              "over-the-counter drug",
+              "OTC medicine"
+            ],
+            "examples": [
+              "Ask your pharmacist before mixing alcohol with any prescription drug.",
+              "Prescription drug prices are a big issue in American politics."
+            ],
+            "historicalEvolution": "The category was fixed in US law by the 1951 Durham-Humphrey Amendment, which separated prescription-only drugs from over-the-counter ones."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prɪ ˈskrɪp ʃən",
-          "fastIpa": "prɪˈskrɪpʃən",
-          "notes": "重音在第二音节；-tion 读 /ʃən/，不要读成『申』的清晰音节加尾音。"
+          "slowIpa": "/prə.ˈskrɪp.ʃən/",
+          "fastIpa": "/prəˈskrɪpʃən/",
+          "carefulSpeakerGuide": "Three syllables: pruh-SCRIP-shun, stress on SCRIP. The first syllable is a weak 'pruh', not 'pree' or 'pro'. The cluster scr has no vowel inside it, and the p closes the stressed syllable before 'shun'.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa, and some speakers nearly drop it: p'SCRIP-shun.",
+            "The p before 'shun' is unreleased, flowing straight into /ʃ/."
+          ],
+          "intonationAndChunking": "Alone: pruh-SCRIP-shun↘. In 'pick up my prescription': pick UP / my pruh-SCRIP-shun↘, with SCRIP as the focus.",
+          "keyDifference": "Don't insert vowels into 'scr' (su-ku-rip); keep it a tight cluster and keep the first syllable weak."
         },
-        "usageNotes": "药房核心词：fill a prescription 是『按方配药』，refill 是『续配』。与之相对的是 OTC（over-the-counter，非处方药），不用处方就能买。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "prescription",
+              "explanation": "Plural 'prescriptions'. Collocations: 'write a prescription' (doctor), 'fill a prescription' (pharmacy), 'pick up a prescription' (patient), 'a prescription for antibiotics'. As a noun modifier: 'prescription glasses', 'prescription drug'. The verb is 'prescribe' (prescribe something for someone). Common error: confusing it with 'description' or using 'prescript'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot in a doctor's exam room, a doctor at a desk taps a tablet to send a prescription while a middle-aged patient sits nearby nodding; natural daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prəˈskrɪpʃən/"
       }
     },
     {
       "id": "06",
       "word": "bandage",
       "chinese": "绷带",
-      "ipa": "ˈbændɪdʒ",
+      "ipa": "/ˈbændɪdʒ/",
       "image": "vocab/pharmacy/06.webp",
       "analysis": {
-        "sense": "A strip of cloth or other material used to cover and protect a wound; also, to cover a wound with such a strip.",
-        "definition": "A length of soft material wrapped around an injury to protect it, stop bleeding, or hold a dressing in place; the word is also a verb meaning to wrap a wound this way.",
-        "examples": [
-          "She put a bandage on the cut to stop the bleeding.",
-          "He bandaged his ankle after the fall."
-        ],
-        "forms": [
-          "bandages",
-          "bandaged",
-          "bandaging"
-        ],
-        "wordFamily": [
-          {
-            "word": "bandaged",
-            "pos": "adjective",
-            "chinese": "包着绷带的"
-          }
-        ],
-        "synonyms": [
-          "dressing",
-          "wrap"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "bandana"
-        ],
-        "history": "源自法语 bande（条、带），本义就是『一条布带』；英语里它既指绷带本身，也可作动词表示包扎，两个用法都来自『缠上一条带子』的画面。",
-        "mnemonic": "bandage 里有 band（带子）：缠在伤口上的一条带子，就是绷带。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Bandage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；不过日常小伤口美国人更常说 Band-Aid（创可贴的品牌名，已泛化）。"
-        },
+        "translation": "绷带；创可贴",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国语境里 Band-Aid 是 adhesive bandage 的代名词，这一点最具美式特色。",
+          "status": "american",
+          "explanation": "Yes — Americans use 'bandage' for both wrapped strips and small adhesive strips, though for the small strip they usually say 'Band-Aid'; the British say 'plaster'.",
           "evidence": [
-            "美国人处理小割伤常说 Put a Band-Aid on it",
-            "药店货架上 bandages 与 first aid（急救用品）放在一起"
+            "American stores label the aisle 'bandages' and sell 'adhesive bandages', which everyone calls Band-Aids.",
+            "British 'plaster' for a small adhesive strip is not used in this sense in the US.",
+            "A stretchy wrap for a sprain is an 'elastic bandage' or, by brand, an 'Ace bandage'.",
+            "It is also a verb: 'bandage (up) a wound'."
           ]
         },
+        "terms": [
+          {
+            "term": "bandage",
+            "chinese": "绷带；创可贴",
+            "ipa": "/ˈbændɪdʒ/",
+            "originalMeaning": "A strip of cloth, gauze or adhesive material used to cover a wound or support an injured body part; as a verb, to cover or wrap with such a strip.",
+            "synonyms": [
+              "dressing",
+              "gauze",
+              "Band-Aid"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse cleaned the cut and covered it with a bandage.",
+              "Change the bandage every day and keep the area dry."
+            ],
+            "historicalEvolution": "From French 'bandage', from 'bande' (strip, band), of Germanic origin. It entered English in the late 16th century; the verb sense followed in the 18th century."
+          },
+          {
+            "term": "Band-Aid",
+            "chinese": "邦迪创可贴；权宜之计",
+            "ipa": "/ˈbændˌeɪd/",
+            "originalMeaning": "A brand of small adhesive bandage, used generically in the US for any such strip; figuratively, a quick fix that hides a problem without solving it ('a Band-Aid solution').",
+            "synonyms": [
+              "adhesive bandage",
+              "quick fix",
+              "stopgap"
+            ],
+            "antonyms": [
+              "permanent solution"
+            ],
+            "examples": [
+              "Do we have any Band-Aids? I just cut my finger on the can.",
+              "Raising fees is just a Band-Aid; the budget problem is structural."
+            ],
+            "historicalEvolution": "Johnson & Johnson introduced Band-Aid adhesive bandages in 1920, after employee Earle Dickson made them for his wife. The figurative sense of a superficial fix appeared by the 1960s."
+          },
+          {
+            "term": "Ace bandage",
+            "chinese": "弹性绷带",
+            "ipa": "/ˈeɪs ˌbændɪdʒ/",
+            "originalMeaning": "A stretchy woven bandage wrapped around a sprained ankle, wrist or knee for compression and support; originally a brand name, now generic in American speech.",
+            "synonyms": [
+              "elastic bandage",
+              "compression wrap"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The trainer wrapped her ankle in an Ace bandage and told her to ice it.",
+              "Don't wrap the Ace bandage too tight, or your toes will go numb."
+            ],
+            "historicalEvolution": "From the ACE brand of elastic bandages sold by Becton Dickinson from the early 20th century; the brand became the everyday American name for the product."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbæn dɪdʒ",
-          "fastIpa": "ˈbændɪdʒ",
-          "notes": "重音在第一音节；dage 读 /dɪdʒ/ 一个音节收尾，不要读成『带治』两拍。"
+          "slowIpa": "/ˈbæn.dɪdʒ/",
+          "fastIpa": "/ˈbændɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: BAN-dij, stress on BAN. The first vowel is the open American a in 'cat', often slightly raised before n. The ending is a short i plus the j sound /dʒ/, not 'age' as in 'page'.",
+          "fastSpeechFeatures": [
+            "The final -age reduces to /ɪdʒ/ or /ədʒ/, rhyming with 'fridge', not 'cage'.",
+            "Before n the vowel in BAN is nasalized and raised, closer to 'beh-an'."
+          ],
+          "intonationAndChunking": "Alone: BAN-dij↘. In 'put a bandage on it': put a BAN-dij / on it↘.",
+          "keyDifference": "End with a short 'ij' plus voiced /dʒ/; 'ban-DAGE' with a long a or a final 'ch' sounds wrong."
         },
-        "usageNotes": "区分大小：大面积包扎用 bandage（绷带）；小伤口贴的创可贴，美国人直接说 Band-Aid。海报 gloss『绷带』准确，本卡保留。"
+        "grammar": {
+          "structure": "Countable noun; also transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bandage",
+              "explanation": "Plural 'bandages'. Collocations: 'put on / apply a bandage', 'change a bandage', 'take off a bandage', 'wrapped in bandages'. As a verb it is regular: 'bandage, bandaged, bandaging', often with 'up': 'She bandaged up his knee'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a mother kneeling on a backyard patio wrapping a white gauze bandage around her young son's scraped knee, a small first-aid kit open beside them; soft late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbændɪdʒ/"
       }
     },
     {
       "id": "07",
       "word": "drug",
       "chinese": "药品",
-      "ipa": "drʌɡ",
+      "ipa": "/drʌɡ/",
       "image": "vocab/pharmacy/07.webp",
       "analysis": {
-        "sense": "A substance used as a medicine to treat illness; also, an illegal substance taken for its effect on the mind or body.",
-        "definition": "Any chemical substance used in medicine to diagnose, treat, or prevent disease — and, in a separate common sense, an illegal substance used recreationally.",
-        "examples": [
-          "This drug is used to lower blood pressure.",
-          "The new drug was approved by the FDA last year."
-        ],
-        "forms": [
-          "drugs",
-          "drugged",
-          "drugging"
-        ],
-        "wordFamily": [
-          {
-            "word": "drugstore",
-            "pos": "noun",
-            "chinese": "药房；便利药店（美式）"
-          },
-          {
-            "word": "druggist",
-            "pos": "noun",
-            "chinese": "药剂师（较旧说法）"
-          }
-        ],
-        "synonyms": [
-          "medicine",
-          "medication"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "drag"
-        ],
-        "history": "来源有争议，一般认为经古法语 drogue（药物、干货原料）进入英语，最初泛指配药用的干制原料；后既指药品，也引申出毒品义，两义并存至今。",
-        "mnemonic": "drug 的画面从『药房里的干药材』开始：正经用途是药品，滥用时就成了毒品——一个词，两面性。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Drug' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，但语境决定褒贬：医疗语境是『药品』，新闻语境单独说 drugs 常指毒品，要靠搭配区分。"
-        },
+        "translation": "药；药品",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；最具美式色彩的是 drugstore——美国的『药店』常兼卖日用品和零食。",
+          "status": "american",
+          "explanation": "Yes — Americans use 'drug' for medicine far more freely than the British do (drugstore, prescription drugs, the FDA), though in casual talk about one's own pills 'medicine' or 'medication' avoids the illegal-drug sense.",
           "evidence": [
-            "美国机构名 FDA（Food and Drug Administration）里的 Drug 就是药品义",
-            "drugstore 是美国街角最常见的店型之一"
+            "American institutions and stores use it neutrally: 'drugstore', 'Food and Drug Administration', 'generic drugs'.",
+            "News and politics speak of 'drug prices' and 'prescription drug coverage'.",
+            "Without context, 'on drugs' or 'doing drugs' means illegal drugs, so patients say 'my medication' instead.",
+            "British English prefers 'medicine' and 'chemist's' where Americans say 'drug' and 'drugstore'."
           ]
         },
+        "terms": [
+          {
+            "term": "drug",
+            "chinese": "药；药品",
+            "ipa": "/drʌg/",
+            "originalMeaning": "A chemical substance used to diagnose, treat or prevent disease. Neutral in medical, business and news contexts; in casual speech it can suggest an illegal substance taken for its effects.",
+            "synonyms": [
+              "medicine",
+              "medication",
+              "pharmaceutical"
+            ],
+            "antonyms": [
+              "placebo"
+            ],
+            "examples": [
+              "The new drug was approved by the FDA last spring.",
+              "Tell your doctor about every drug you take, including supplements."
+            ],
+            "historicalEvolution": "From Old French 'drogue' (supply, stock, drug), of uncertain origin, perhaps from Dutch 'droge' (dry) as in dried goods. In English since the 14th century for medicinal substances; the narcotic sense became prominent in the late 19th century."
+          },
+          {
+            "term": "drugstore",
+            "chinese": "药妆店；杂货药店",
+            "ipa": "/ˈdrʌɡˌstɔr/",
+            "originalMeaning": "An American store that has a pharmacy counter and also sells toiletries, cosmetics, snacks and household items, such as CVS, Walgreens or Rite Aid.",
+            "synonyms": [
+              "pharmacy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll grab some shampoo and a birthday card at the drugstore.",
+              "There's a 24-hour drugstore on the corner if you need cold medicine tonight."
+            ],
+            "historicalEvolution": "An American compound from the early 19th century; the 20th-century American drugstore added soda fountains and lunch counters, and today's chains carry on its mix of medicine and general goods."
+          },
+          {
+            "term": "over-the-counter",
+            "chinese": "非处方的",
+            "ipa": "/ˌoʊvɚ ðə ˈkaʊntɚ/",
+            "originalMeaning": "Of a medicine, sold without a prescription; abbreviated OTC. Often used as an adjective before 'drug' or 'medicine', or as an adverb: 'You can buy it over the counter.'",
+            "synonyms": [
+              "OTC",
+              "nonprescription"
+            ],
+            "antonyms": [
+              "prescription",
+              "prescription-only"
+            ],
+            "examples": [
+              "Try an over-the-counter allergy pill before you see a doctor.",
+              "In the US you can buy ibuprofen over the counter at any gas station."
+            ],
+            "historicalEvolution": "Originally used of trade done across a shop counter rather than through formal channels; applied to nonprescription medicines in the US from the mid-20th century, after the 1951 law split the two categories."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "drʌɡ",
-          "fastIpa": "drʌɡ",
-          "notes": "单音节；u 读短音 /ʌ/，g 收尾干净，不要拖长成『德拉格』。"
+          "slowIpa": "/drʌg/",
+          "fastIpa": "/drʌɡ/",
+          "carefulSpeakerGuide": "One syllable: DRUG. Start with a tight dr cluster that sounds almost like 'jr'. The vowel is the short 'uh' in 'cup'. End with a real voiced g, slightly held, not a k and not an added vowel.",
+          "fastSpeechFeatures": [
+            "The dr cluster affricates: the d sounds close to 'j', so 'drug' sounds like 'jrug'.",
+            "Final g is often unreleased before another consonant, as in 'drug store'."
+          ],
+          "intonationAndChunking": "Alone: DRUG↘. In the compound 'drugstore' the stress is on the first part: DRUG-store↘; in 'prescription drug' the stress is on SCRIP: pruh-SCRIP-shun drug↘.",
+          "keyDifference": "End with a voiced g and no extra vowel; 'drugu' or 'druck' are the usual errors."
         },
-        "usageNotes": "⚠️ drug 一词两面：prescription drugs 是处方药，illegal drugs 则是毒品。海报 gloss 只给『药品』，在药店语境里没错，但读新闻时看到 drug 要先看语境。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "drug",
+              "explanation": "Plural 'drugs'. Neutral medical uses: 'a drug for high blood pressure', 'drug interactions', 'generic drugs'. Without a medical frame, 'take drugs', 'do drugs' and 'on drugs' mean illegal drugs, so say 'take medication' about your own treatment. As a verb ('drug someone') it means to give a sedative secretly."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a pharmacist in a white coat standing between tall pharmacy shelves of medicine bottles and boxes, pulling one box down while checking a computer screen turned away from the camera; bright even indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/drʌɡ/"
       }
     },
     {
       "id": "08",
       "word": "antacid",
       "chinese": "抗酸药",
-      "ipa": "ænˈtæsɪd",
+      "ipa": "/ænˈtæsəd/",
       "image": "vocab/pharmacy/08.webp",
       "analysis": {
-        "sense": "A medicine that neutralizes stomach acid, used to relieve heartburn and indigestion.",
-        "definition": "A drug that counteracts excess acid in the stomach, commonly taken for heartburn, acid reflux, or an upset stomach.",
-        "examples": [
-          "He took an antacid after the spicy meal gave him heartburn.",
-          "Antacids are sold over the counter at any pharmacy."
-        ],
-        "forms": [
-          "antacids"
-        ],
-        "wordFamily": [
-          {
-            "word": "acid",
-            "pos": "noun",
-            "chinese": "酸"
-          },
-          {
-            "word": "antacid (adj.)",
-            "pos": "adjective",
-            "chinese": "抗酸的"
-          }
-        ],
-        "synonyms": [
-          "heartburn medicine",
-          "acid reducer"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "antibiotic"
-        ],
-        "history": "由 anti-（对抗）加 acid（酸）拼成，字面就是『对抗酸的东西』；它是构词最透明的一类药名，作用直接写在脸上。",
-        "mnemonic": "anti-（抗）+ acid（酸）= antacid：胃酸多了烧心，就用『抗酸』的药压下去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Antacid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "药房非处方药区的标准品类名；日常口语里美国人更常直接说品牌名 Tums 或说 heartburn medicine。"
-        },
+        "translation": "抗酸药；制酸剂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国药房里 antacid 是 OTC 货架的固定分区，Tums、Rolaids 是常见品牌。",
+          "explanation": "Yes — 'antacid' is the standard American word, used on packaging and by pharmacists, though people often just name the brand, such as Tums or Rolaids.",
           "evidence": [
-            "美国人常说 pop an antacid（随手吃一片抗酸药）",
-            "heartburn（烧心）是 antacid 最常见的用药场景"
+            "Drugstore shelves group products under 'antacids' or 'heartburn relief'.",
+            "In speech Americans say 'Do you have any Tums?' more often than 'an antacid'.",
+            "The term is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "antacid",
+            "chinese": "抗酸药；制酸剂",
+            "ipa": "/æntˈæsəd/",
+            "originalMeaning": "A medicine, usually a chewable tablet or liquid, that neutralizes stomach acid to relieve heartburn, acid indigestion or an upset stomach.",
+            "synonyms": [
+              "Tums",
+              "heartburn medicine",
+              "acid reducer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the spicy wings, he chewed two antacids and lay down on the couch.",
+              "Keep an antacid in your bag if you get heartburn on long flights."
+            ],
+            "historicalEvolution": "Formed in English in the 18th century from the prefix 'anti-' (against) and 'acid'. It was first a chemistry term for any alkali, then narrowed to stomach remedies."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "æn ˈtæ sɪd",
-          "fastIpa": "ænˈtæsɪd",
-          "notes": "重音在第二音节；ant- 读 /æn/ 不要读成『安特』，-acid 的 a 读 /æ/。"
+          "slowIpa": "/ænt.ˈæs.əd/",
+          "fastIpa": "/ænˈtæsəd/",
+          "carefulSpeakerGuide": "Three syllables: ant-AS-id, stress on AS. Both a's are the open 'cat' vowel. The final syllable is weak, 'id' or 'ud', ending in a clear d.",
+          "fastSpeechFeatures": [
+            "The t links forward into the stressed syllable, so it sounds like an-TAS-id.",
+            "The last vowel reduces to schwa: an-TAS-ud."
+          ],
+          "intonationAndChunking": "Alone: an-TAS-id↘. In 'take an antacid', the n of 'an' links: take-a-nan-TAS-id↘.",
+          "keyDifference": "Stress the second syllable AS; saying AN-ti-a-cid with an extra vowel or stress on the first syllable is the common error."
         },
-        "usageNotes": "antacid 专治胃酸过多引起的烧心、反酸，属非处方药。注意别和 antibiotic（抗生素）混淆：一个抗酸，一个抗菌，完全两回事。"
+        "grammar": {
+          "structure": "Countable noun; also adjective",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "antacid",
+              "explanation": "Plural 'antacids'. Patterns: 'take an antacid', 'chew a couple of antacids', 'antacids for heartburn'. As an adjective: 'antacid tablets'. Note the single i: there is no 'anti-acid' in standard spelling."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium close-up of a man at a restaurant table after a large meal, grimacing slightly with one hand on his chest while shaking a chalky chewable tablet from a small plastic bottle into his palm; warm indoor evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ænˈtæsəd/"
       }
     },
     {
       "id": "09",
       "word": "tablet",
       "chinese": "药片",
-      "ipa": "ˈtæblət",
+      "ipa": "/ˈtæblət/",
       "image": "vocab/pharmacy/09.webp",
       "analysis": {
-        "sense": "A small, solid, flat piece of medicine that is swallowed; also a flat electronic device with a touchscreen, such as an iPad.",
-        "definition": "A small solid dose of medicine, usually round and flat, made to be swallowed whole or chewed; in a pharmacy it is one of the most basic forms of medicine.",
-        "examples": [
-          "Take one tablet by mouth three times a day.",
-          "The tablets come in a bottle of thirty."
-        ],
-        "forms": [
-          "tablets"
-        ],
-        "wordFamily": [
-          {
-            "word": "tablet (computing)",
-            "pos": "noun",
-            "chinese": "平板电脑（同词另一义）"
-          }
-        ],
-        "synonyms": [
-          "pill",
-          "caplet"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "table"
-        ],
-        "history": "源自拉丁语 tabula（平板、小牌）经法语进入英语，本义是『小平板』；药片是压成小平板的药，平板电脑 tablet 是同一个『平板』画面的现代延伸。",
-        "mnemonic": "tablet 的核心画面是『小平板』：压扁的药片是小平板，能触屏的平板电脑也是小平板。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Tablet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；药房语境里指药片，科技语境里指平板电脑，靠场景区分。"
-        },
+        "translation": "药片；片剂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国处方标签上最常见的写法就是 Take one tablet by mouth。",
+          "explanation": "Yes — 'tablet' is standard on American labels and in pharmacy talk, but in everyday speech Americans usually say 'pill'.",
           "evidence": [
-            "美国处方瓶标签高频句 Take one tablet by mouth twice daily",
-            "chewable tablet（咀嚼片）是美国儿童药的常见剂型"
+            "Labels read 'Take 1 tablet every 4 to 6 hours'; people say 'take a pill' or 'two Advil'.",
+            "Pharmacists distinguish 'tablets' from 'capsules'; most consumers do not.",
+            "In general American speech 'tablet' now most often means a touchscreen device like an iPad, so context matters.",
+            "British English uses 'tablet' more in everyday speech for medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "tablet",
+            "chinese": "药片；片剂",
+            "ipa": "/ˈtæblət/",
+            "originalMeaning": "A small, solid, usually flat or oval dose of compressed medicine, meant to be swallowed, chewed or dissolved. Formal or label register; casual speech says 'pill'.",
+            "synonyms": [
+              "pill",
+              "caplet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The label says to take one tablet with food twice a day.",
+              "These tablets are huge; can I cut them in half?"
+            ],
+            "historicalEvolution": "From Old French 'tablete' (small slab), from Latin 'tabula' (board, plank). In English from the 14th century for a flat slab for writing; the sense of a compressed piece of medicine dates from the late 16th century."
+          },
+          {
+            "term": "chewable tablet",
+            "chinese": "咀嚼片",
+            "ipa": "/ˈtʃuəbəl ˈtæblət/",
+            "originalMeaning": "A tablet designed to be chewed rather than swallowed whole, common for children's medicine, vitamins and antacids.",
+            "synonyms": [
+              "chewable"
+            ],
+            "antonyms": [
+              "swallowable tablet"
+            ],
+            "examples": [
+              "My kids will only take vitamins if they come as chewable tablets.",
+              "The pharmacy didn't have the liquid, so they gave us chewable tablets."
+            ],
+            "historicalEvolution": "Modern pharmaceutical phrasing from the 20th century; Americans often shorten it to 'chewables'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtæ blət",
-          "fastIpa": "ˈtæblət",
-          "notes": "重音在第一音节；-let 读 /lət/ 弱化，不要读成海报标的那种『布鲁特』。"
+          "slowIpa": "/ˈtæb.lət/",
+          "fastIpa": "/ˈtæblət/",
+          "carefulSpeakerGuide": "Two syllables: TAB-lit, stress on TAB. TAB has the open 'cat' vowel. The second syllable is weak, 'lit' or 'lut', not 'let' with a full e. Finish with a quiet t.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased or glottalized: TAB-li'.",
+            "The weak vowel in the second syllable shrinks to schwa."
+          ],
+          "intonationAndChunking": "Alone: TAB-lit↘. In 'take one tablet': take ONE / TAB-lit↘, with the number often carrying the focus.",
+          "keyDifference": "Keep the second syllable weak; 'ta-BLET' with stress or a full 'let' sounds foreign."
         },
-        "usageNotes": "⚠️ 海报 IPA [ˈteeblut] 失真严重，本卡按美式 ˈtæblət 重标。tablet 与 pill 的区别：pill 是泛称，tablet 特指压制成片的片剂；capsule 则是胶囊。同词在《电子设备》主题里指『平板电脑』，靠场景区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tablet",
+              "explanation": "Plural 'tablets'. Patterns: 'take two tablets', 'a 200 mg tablet', 'dissolve a tablet in water', 'crush / split a tablet'. Can modify other nouns: 'tablet form'. Common error: 'two tablet' without the plural s."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: extreme close-up of a woman's open palm holding two small round white tablets, with a glass of water held in her other hand in soft focus; bright morning kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtæblət/"
       }
     },
     {
       "id": "10",
       "word": "laxative",
       "chinese": "泻药",
-      "ipa": "ˈlæksətɪv",
+      "ipa": "/ˈlæksəɾɪv/",
       "image": "vocab/pharmacy/10.webp",
       "analysis": {
-        "sense": "A medicine that helps empty the bowels, used to relieve constipation.",
-        "definition": "A drug that loosens the bowels and makes it easier to pass stool, taken when someone is constipated.",
-        "examples": [
-          "The doctor suggested a mild laxative for her constipation.",
-          "Don't take a laxative right before a long flight."
-        ],
-        "forms": [
-          "laxatives"
-        ],
-        "wordFamily": [
-          {
-            "word": "lax",
-            "pos": "adjective",
-            "chinese": "松懈的；不严格的"
-          }
-        ],
-        "synonyms": [
-          "stool softener (milder)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "relaxative (not a word)"
-        ],
-        "history": "源自拉丁语 laxare（放松、松开），来自 laxus（松的）；泻药的作用就是让肠道『松开、通畅』，词源和 relax（放松）是同一个『松』的根。",
-        "mnemonic": "laxative 和 relax 同根（lax- 是『松』）：让堵住的肠道松开、通下去，就是泻药。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Laxative' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "药房与医疗场景用词；日常聊天里美国人更委婉地说 something for constipation。"
-        },
+        "translation": "泻药；通便剂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国药房里 laxative 是 OTC 区品类名，Miralax 等品牌就摆在这个区。",
+          "explanation": "Yes — 'laxative' is the standard American word on packaging and in conversation, though people discussing it politely may say 'something for constipation' or a 'stool softener'.",
           "evidence": [
-            "美国药店货架分区标识 laxatives",
-            "constipation（便秘）是 laxative 对应的症状词"
+            "Drugstores shelve products under 'laxatives' and 'digestive health'.",
+            "'Stool softener' is a related but distinct American product category, often confused with laxatives.",
+            "The topic is mildly embarrassing, so it often comes up in lowered voices or euphemism.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "laxative",
+            "chinese": "泻药；通便剂",
+            "ipa": "/ˈlæksətɪv/",
+            "originalMeaning": "A medicine or food that loosens the bowels and makes it easier to pass stool, taken to relieve constipation.",
+            "synonyms": [
+              "stool softener",
+              "purgative"
+            ],
+            "antonyms": [
+              "antidiarrheal"
+            ],
+            "examples": [
+              "The doctor said to try more fiber and water before taking a laxative.",
+              "Prunes work as a natural laxative for a lot of people."
+            ],
+            "historicalEvolution": "From Old French 'laxatif', from Medieval Latin 'laxativus' (loosening), from Latin 'laxare' (to loosen). In English since the late 14th century, when it already described medicines that loosen the bowels."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlæk sə tɪv",
-          "fastIpa": "ˈlæksətɪv",
-          "notes": "重音在第一音节；x 读 /ks/，中间音节弱化成 /sə/，不要逐字读成『拉克萨提夫』四重拍。"
+          "slowIpa": "/ˈlæk.sə.tɪv/",
+          "fastIpa": "/ˈlæksəɾɪv/",
+          "carefulSpeakerGuide": "Three syllables: LAK-suh-tiv, stress on LAK. The x is 'ks'. The middle vowel is a weak schwa, and the word ends in a voiced v, touching the top teeth to the lower lip.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: LAK-suh-div.",
+            "Final v is short but still voiced; it should not turn into f or w."
+          ],
+          "intonationAndChunking": "Alone: LAK-suh-tiv↘. In 'a natural laxative' both NAT and LAK are stressed: a NAT-chur-al / LAK-suh-tiv↘.",
+          "keyDifference": "Finish with a real /v/; Chinese speakers often drop it or say 'laxatif'."
         },
-        "usageNotes": "⚠️ 海报 IPA 写成近似 [ˈleeksetry] 的乱码，与真实读音无关，本卡按美式 ˈlæksətɪv 重标。laxative 对应症状是 constipation（便秘）。"
+        "grammar": {
+          "structure": "Countable noun; also adjective",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "laxative",
+              "explanation": "Plural 'laxatives'. Patterns: 'take a laxative', 'a mild laxative', 'work as a laxative'. As an adjective: 'a laxative effect'. Related: 'lax' (loose, careless). Common error: using it for diarrhea medicine, which is the opposite."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a middle-aged man in a drugstore aisle reading the back of a small medicine box from the digestive-health shelf, the label turned away from the camera; bright fluorescent store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlæksəɾɪv/"
       }
     },
     {
       "id": "11",
       "word": "capsule",
       "chinese": "胶囊",
-      "ipa": "ˈkæpsəl",
+      "ipa": "/ˈkæpsəl/",
       "image": "vocab/pharmacy/11.webp",
       "analysis": {
-        "sense": "A small case made of gelatin or a similar material, filled with medicine and swallowed whole; it dissolves in the stomach.",
-        "definition": "A small soluble container filled with a measured dose of medicine, designed to be swallowed whole and release its contents after dissolving.",
-        "examples": [
-          "This capsule is easier to swallow than a big tablet.",
-          "Take two capsules with a full glass of water."
-        ],
-        "forms": [
-          "capsules"
-        ],
-        "wordFamily": [
-          {
-            "word": "capsular",
-            "pos": "adjective",
-            "chinese": "胶囊状的；囊状的"
-          }
-        ],
-        "synonyms": [
-          "pill (general)"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 capsula（小盒子），是 capsa（盒子）的指小形式；药用胶囊就是装药粉的『小盒子』，太空舱 capsule 也是同一个『小舱盒』的比喻。",
-        "mnemonic": "capsule 是个『小盒子』：药粉装进小盒子里吞下去，宇航员坐进小舱里升空——同一个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Capsule' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "药房剂型标准词；日常口语里美国人也常把胶囊笼统叫 pill，严格区分时才用 capsule。"
-        },
+        "translation": "胶囊",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国处方标签上 capsule 与 tablet 并列是最常见的两种口服剂型。",
+          "explanation": "Yes — 'capsule' is the standard American word on labels and with pharmacists; in casual talk people just say 'pill', and soft gel versions are 'softgels' or 'gelcaps'.",
           "evidence": [
-            "美国处方标签高频句 Take one capsule by mouth",
-            "time-release capsule（缓释胶囊）是美国常见剂型说法"
+            "Labels read 'Take 1 capsule daily'; consumers say 'take a pill'.",
+            "Store packaging uses the American terms 'softgels', 'liquid gels' and 'gelcaps' for gelatin capsules.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "capsule",
+            "chinese": "胶囊",
+            "ipa": "/ˈkæpsəl/",
+            "originalMeaning": "A small soluble shell, usually gelatin, containing a measured dose of medicine in powder or liquid form, swallowed whole so it dissolves in the stomach.",
+            "synonyms": [
+              "pill",
+              "gelcap",
+              "softgel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Swallow the capsule whole; don't open it or chew it.",
+              "Fish oil capsules are so big that I take them with a full glass of water."
+            ],
+            "historicalEvolution": "From French 'capsule', from Latin 'capsula' (small box), a diminutive of 'capsa' (box, case). In English from the 1650s for a botanical seed case; the medicinal gelatin capsule dates from the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæp səl",
-          "fastIpa": "ˈkæpsəl",
-          "notes": "重音在第一音节；-sule 美式常弱化读 /səl/，不要读成『苏尔』的饱满音。"
+          "slowIpa": "/ˈkæp.səl/",
+          "fastIpa": "/ˈkæpsəl/",
+          "carefulSpeakerGuide": "Two syllables: CAP-sul, stress on CAP. Use the open 'cat' vowel. The second syllable is weak, and the final l is a dark l with the tongue pulled back. Some Americans say CAP-sool; both are fine.",
+          "fastSpeechFeatures": [
+            "The final -sule reduces to a syllabic dark l: CAP-sl.",
+            "The p is unreleased before s, merging into 'caps'."
+          ],
+          "intonationAndChunking": "Alone: CAP-sul↘. In 'one capsule a day': one CAP-sul / a DAY↘.",
+          "keyDifference": "Use a dark, pulled-back l at the end and don't add a vowel after it; 'cap-su-ler' or 'cap-sow' are typical errors."
         },
-        "usageNotes": "⚠️ 海报 IPA 把尾音标成饱满的长音 [uː]，美式实际弱化为 /səl/，本卡按 ˈkæpsəl 重标。胶囊要整粒吞服，不要掰开——这是 capsule 与 tablet 的关键使用区别。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "capsule",
+              "explanation": "Plural 'capsules'. Patterns: 'take a capsule', 'swallow a capsule whole', 'in capsule form'. Other senses include a space capsule and a 'time capsule'. Adjective: 'encapsulated'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a weekly pill organizer on a bathroom counter, a hand dropping a red-and-white capsule into one compartment beside small white tablets; soft natural light from a frosted window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkæpsəl/"
       }
     },
     {
       "id": "12",
       "word": "antihistamine",
       "chinese": "抗组胺药",
-      "ipa": "ˌæntiˈhɪstəmin",
+      "ipa": "/ˌæɾ̃iˈhɪstəmin/",
       "image": "vocab/pharmacy/12.webp",
       "analysis": {
-        "sense": "A medicine used to treat allergies by blocking histamine, relieving sneezing, itching, and a runny nose.",
-        "definition": "A drug that blocks the effects of histamine in the body, used for hay fever, hives, and other allergic reactions.",
-        "examples": [
-          "She takes an antihistamine every spring for her pollen allergy.",
-          "Some antihistamines make you drowsy, so check the label."
-        ],
-        "forms": [
-          "antihistamines"
-        ],
-        "wordFamily": [
-          {
-            "word": "histamine",
-            "pos": "noun",
-            "chinese": "组胺"
-          },
-          {
-            "word": "antihistamine (adj.)",
-            "pos": "adjective",
-            "chinese": "抗组胺的"
-          }
-        ],
-        "synonyms": [
-          "allergy medicine"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "antibiotic"
-        ],
-        "history": "由 anti-（对抗）加 histamine（组胺）构成；组胺是身体过敏时释放的物质，antihistamine 就是专门『对抗组胺』的药，名字直接写明了作用机制。",
-        "mnemonic": "anti- + histamine：过敏是组胺在捣乱，antihistamine 就是冲着组胺去的『对抗者』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Antihistamine' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗与药房用词；日常口语里美国人更常说 allergy medicine 或直接说品牌名 Benadryl、Zyrtec。"
-        },
+        "translation": "抗组胺药；抗过敏药",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国过敏季（尤其春季花粉）里 antihistamine 是药房销量最高的品类之一。",
+          "explanation": "Yes — 'antihistamine' is standard American usage, though in daily talk people usually say 'allergy medicine' or name a brand such as Benadryl, Claritin or Zyrtec.",
           "evidence": [
-            "美国人春季常说 My allergies are acting up, I need an antihistamine",
-            "non-drowsy antihistamine（不嗜睡型）是美国货架上的常见标注"
+            "Drugstore aisles are labeled 'allergy', and boxes say 'antihistamine' in smaller print.",
+            "Pharmacists recommend 'a non-drowsy antihistamine' for daytime use.",
+            "Americans have two common pronunciations of the prefix: 'an-tee' and 'an-tie'.",
+            "The term is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "antihistamine",
+            "chinese": "抗组胺药；抗过敏药",
+            "ipa": "/ˌæntiˈhɪstəˌmin/",
+            "originalMeaning": "A drug that blocks the action of histamine in the body, used to relieve allergy symptoms such as sneezing, itching, a runny nose and hives.",
+            "synonyms": [
+              "allergy medicine",
+              "allergy pill"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I take an antihistamine every morning during pollen season.",
+              "The older antihistamines can make you too sleepy to drive."
+            ],
+            "historicalEvolution": "Formed in the 1930s from 'anti-' (against) and 'histamine', a chemical named in the 1910s from 'histo-' (tissue) and 'amine'. The first antihistamines for human use appeared in the 1940s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæn ti ˈhɪs tə min",
-          "fastIpa": "ˌæntiˈhɪstəmin",
-          "notes": "主重音在第三音节 his-；词虽长，但节奏是弱-弱-强-弱-弱，结尾 -mine 读 /min/ 不要拖长。"
+          "slowIpa": "/ˌæn.ti.ˈhɪs.tə.ˌmin/",
+          "fastIpa": "/ˌæɾ̃iˈhɪstəmin/",
+          "carefulSpeakerGuide": "Five syllables: an-tee-HIS-tuh-meen, main stress on HIS, secondary on AN. The h must be heard. The last syllable is a long 'meen', not 'min'. 'An-tie' for the prefix is also standard American.",
+          "fastSpeechFeatures": [
+            "The nt in 'anti' often loses its t, sounding like 'anee' (an-ee-HIS-tuh-meen).",
+            "The vowel after HIS reduces to schwa: HIS-tuh."
+          ],
+          "intonationAndChunking": "Alone: an-tee-HIS-tuh-meen↘. In 'a non-drowsy antihistamine': a non-DROW-sy / an-tee-HIS-tuh-meen↘.",
+          "keyDifference": "Put the main stress on HIS and keep the h; even stress on every syllable makes this long word hard to understand."
         },
-        "usageNotes": "抗组胺药治过敏：打喷嚏、流鼻涕、荨麻疹都用它。注意有些会让人犯困（drowsy），开车前看标签。海报 gloss『抗组胺药』准确，本卡保留。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "antihistamine",
+              "explanation": "Plural 'antihistamines'. Patterns: 'take an antihistamine', 'a non-drowsy antihistamine', 'antihistamines for hay fever'. Can modify nouns: 'antihistamine cream'. Common error: spelling it 'antihistamin' or 'anti-histamine' (normally one word)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a young woman outdoors in a park blooming with spring flowers, sneezing into a tissue while holding a small blister pack of allergy pills in her other hand; bright hazy sunlight with visible pollen in the air. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæɾ̃iˈhɪstəmin/"
       }
     },
     {
       "id": "13",
       "word": "syrup",
       "chinese": "糖浆",
-      "ipa": "ˈsɪrəp",
+      "ipa": "/ˈsɪrəp/",
       "image": "vocab/pharmacy/13.webp",
       "analysis": {
+        "translation": "糖浆；糖浆剂",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — in a pharmacy context Americans use 'syrup' mainly in 'cough syrup'; other liquid medicines are usually just 'liquid' or 'liquid medicine'.",
           "evidence": [
-            "美国早餐的 maple syrup",
-            "药店货架上的 cough syrup"
-          ],
-          "explanation": "美英同词；美式发音以 /ˈsɪrəp/ 为主（也有人读 /ˈsɝəp/），拼写 syrup 两地相同。",
-          "status": "shared"
+            "'Cough syrup' is the everyday American term; children's products are labeled 'liquid' or 'oral suspension'.",
+            "At home, 'syrup' alone most often means pancake or maple syrup.",
+            "Americans pronounce it either 'SEER-up' or 'SUR-up', a known regional split."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "molasses"
-        ],
-        "definition": "A thick sweet liquid made from sugar — poured on pancakes as maple syrup, or used as the base of liquid medicines like cough syrup.",
-        "examples": [
-          "Take two teaspoons of cough syrup before bed.",
-          "He poured maple syrup all over his pancakes."
-        ],
-        "forms": [
-          "syrups"
-        ],
-        "history": "源自阿拉伯语 sharab（饮料、糖浆），经拉丁语 sirupus 和古法语进入英语；词源本身就是『甜饮料』——从中东的甜饮到美式煎饼的枫糖浆，再到药水基底，一条甜味线串下来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Syrup' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "syrup 的祖先是阿拉伯语的『甜饮料』：凡是黏稠香甜的液体，都归它管。",
-        "pronunciation": {
-          "fastIpa": "ˈsɪrəp",
-          "notes": "重音在第一音节；syr- 读 /sɪr/，别按海报的 ['sirep] 读成『赛雷普』。",
-          "slowIpa": "ˈsɪ rəp"
-        },
-        "register": {
-          "explanation": "日常口语词；在本帖感冒语境里默认指 cough syrup（止咳糖浆），餐桌上则指 maple syrup（枫糖浆）。",
-          "level": "日常口语"
-        },
-        "sense": "A thick, sweet liquid; in the medicine context, a sweet liquid medicine such as cough syrup that is easy to swallow.",
-        "synonyms": [
-          "cough medicine (liquid form)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA ['sirep] 元音全错，已按美式 ˈsɪrəp 重标。感冒语境看到单独的 syrup，先想到 cough syrup。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "糖浆般黏稠的；过分煽情的",
-            "pos": "adjective",
-            "word": "syrupy"
+            "term": "syrup",
+            "chinese": "糖浆；糖浆剂",
+            "ipa": "/ˈsɪrəp/",
+            "originalMeaning": "A thick, sweet liquid; in a pharmacy, a sweetened liquid that carries a medicine and makes it easier to swallow, as in cough syrup.",
+            "synonyms": [
+              "liquid medicine",
+              "elixir"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pharmacist suggested a syrup instead of pills because my son can't swallow tablets.",
+              "We poured warm maple syrup over the pancakes."
+            ],
+            "historicalEvolution": "From Old French 'sirop', from Medieval Latin 'siropus', from Arabic 'sharāb' (a drink). It entered English in the late 14th century, when it already meant a sweet medicinal drink; the general food sense developed alongside it."
           },
           {
+            "term": "cough syrup",
             "chinese": "止咳糖浆",
-            "pos": "noun",
-            "word": "cough syrup"
+            "ipa": "/ˈkɔf ˌsɪrəp/",
+            "originalMeaning": "A sweet liquid medicine taken to calm a cough or loosen congestion, sold over the counter or by prescription.",
+            "synonyms": [
+              "cough medicine",
+              "cough suppressant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Take a spoonful of cough syrup before bed so you can sleep.",
+              "Some cough syrups make you drowsy, so check the label before you drive."
+            ],
+            "historicalEvolution": "A compound in use since the 19th century, when sweetened patent medicines for coughs were widely sold in the US."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɪr.əp/",
+          "fastIpa": "/ˈsɪrəp/",
+          "carefulSpeakerGuide": "Two syllables: SEER-up (or SUR-up), stress on the first. The r must be pronounced. The second syllable is a weak 'up' with a schwa, ending in a closed p.",
+          "fastSpeechFeatures": [
+            "The weak second vowel can almost disappear: SEER-p or SUR-p.",
+            "Many speakers merge it to /ˈsɝp/ in casual speech."
+          ],
+          "intonationAndChunking": "Alone: SEER-up↘. In the compound 'cough syrup' the first word takes the stress: COUGH syrup↘.",
+          "keyDifference": "Pronounce the r clearly; 'see-rup' with no r or 'sai-rup' sounds foreign. Either SEER-up or SUR-up is correct."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (countable for kinds)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "syrup",
+              "explanation": "Usually uncountable: 'a teaspoon of syrup', 'some cough syrup'. Countable for types or products: 'several syrups on the shelf'. Adjective: 'syrupy' (thick and sweet, also overly sentimental). Common error: 'a syrup' for one dose (say 'a dose' or 'a spoonful')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a father at a kitchen counter at night carefully pouring dark red cough syrup into a small plastic dosing cup, his daughter in pajamas watching with a blanket around her shoulders; warm under-cabinet lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪrəp/"
       }
     },
     {
       "id": "14",
       "word": "painkiller",
       "chinese": "止痛药",
-      "ipa": "ˈpeɪnˌkɪlɚ",
+      "ipa": "/ˈpeɪŋkɪlɚ/",
       "image": "vocab/pharmacy/14.webp",
       "analysis": {
+        "translation": "止痛药",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans say 'painkiller' in conversation, though labels say 'pain reliever' and the word often suggests stronger prescription drugs such as opioids.",
           "evidence": [
-            "美国药店的 pain relief 货架",
-            "新闻里关于 prescription painkillers（处方止痛药）的报道"
-          ],
-          "explanation": "美英通用；美国人也常说 pain reliever，两词可互换，painkiller 略更口语。",
-          "status": "shared"
+            "Store packaging uses 'pain reliever' (Tylenol, Advil, Aleve); people say 'take something for the pain'.",
+            "In US news, 'painkillers' frequently refers to prescription opioids and the opioid crisis.",
+            "Doctors and patients also say 'pain meds' or 'pain medication'.",
+            "Shared with British English."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "pain reliever"
-        ],
-        "definition": "Any drug taken to relieve pain — from over-the-counter tablets for a headache to stronger prescription medicines after surgery.",
-        "examples": [
-          "Take a painkiller if your head still hurts.",
-          "The dentist prescribed a stronger painkiller after the surgery."
-        ],
-        "forms": [
-          "painkillers"
-        ],
-        "history": "复合词：pain（疼痛，源自拉丁语 poena，惩罚）加 killer（杀手）；19 世纪麻醉与镇痛药普及后出现，字面就是『疼痛杀手』——只管杀痛，不管病因。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Painkiller' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "painkiller = pain（痛）+ killer（杀手）：专杀疼痛的药，就是止痛药。",
-        "pronunciation": {
-          "fastIpa": "ˈpeɪnˌkɪlɚ",
-          "notes": "主重音在 pain 上；pain 读 /peɪn/，别按海报误标的 [pern] 读。",
-          "slowIpa": "ˈpeɪn ˌkɪ lɚ"
-        },
-        "register": {
-          "explanation": "日常口语词；医学正式名是 analgesic。美国药店货架与处方语境里 painkiller 都通用。",
-          "level": "日常口语"
-        },
-        "sense": "A medicine that reduces or stops pain, such as ibuprofen or acetaminophen, without necessarily treating the cause.",
-        "synonyms": [
-          "pain reliever",
-          "analgesic (medical)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA 把 pain 误标成近似 [pern]，本卡按美式 ˈpeɪnˌkɪlɚ 重标。painkiller 是口语总称，正式药物分类名叫 analgesic。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "疼痛",
-            "pos": "noun",
-            "word": "pain"
-          },
-          {
-            "chinese": "疼痛的",
-            "pos": "adjective",
-            "word": "painful"
-          },
-          {
-            "chinese": "无痛的",
-            "pos": "adjective",
-            "word": "painless"
+            "term": "painkiller",
+            "chinese": "止痛药",
+            "ipa": "/ˈpeɪnˌkɪlɚ/",
+            "originalMeaning": "A drug that relieves pain without curing its cause, ranging from over-the-counter pills such as ibuprofen to prescription opioids. Informal to neutral register.",
+            "synonyms": [
+              "pain reliever",
+              "pain medication",
+              "analgesic"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I took a painkiller for my headache, and it finally kicked in after half an hour.",
+              "After the surgery, she was careful to stop the prescription painkillers as soon as she could."
+            ],
+            "historicalEvolution": "A transparent English compound of 'pain' and 'killer', recorded from the mid-19th century, when it named patent medicines sold as 'pain killers'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpeɪn.ˌkɪl.ɚ/",
+          "fastIpa": "/ˈpeɪŋkɪlɚ/",
+          "carefulSpeakerGuide": "Three syllables: PAIN-kill-er, main stress on PAIN. PAIN has the long a diphthong 'ay'. The l in 'kill' is dark, and the ending is an r-colored schwa, not 'ah'.",
+          "fastSpeechFeatures": [
+            "The n of 'pain' assimilates to ng before k: PAING-kill-er.",
+            "The final -er is a single r-colored vowel /ɚ/."
+          ],
+          "intonationAndChunking": "Alone: PAIN-kill-er↘. As a compound it is stressed on the first part; in 'prescription painkillers': pruh-SCRIP-shun / PAIN-kill-ers↘.",
+          "keyDifference": "Stress PAIN, not KILL, and finish with /ɚ/; 'pain-KEE-lah' is a typical error."
+        },
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "painkiller",
+              "explanation": "Plural 'painkillers'. Written as one word. Patterns: 'take a painkiller', 'be on painkillers', 'over-the-counter painkillers'. Verb phrases with it: 'the painkiller kicked in' (started working), 'wore off' (stopped working)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a tired office worker at her desk rubbing her temple with one hand while shaking two pills from a small bottle into her palm, a glass of water beside her laptop; cool late-afternoon office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpeɪŋkɪlɚ/"
       }
     },
     {
       "id": "15",
       "word": "ointment",
       "chinese": "软膏",
-      "ipa": "ˈɔɪntmənt",
+      "ipa": "/ˈɔɪnmənt/",
       "image": "vocab/pharmacy/15.webp",
       "analysis": {
-        "sense": "A smooth, thick, oily substance rubbed on the skin to heal it or relieve pain and itching.",
-        "definition": "A semi-solid preparation applied to the skin — for rashes, burns, insect bites, or sore muscles — that stays on the surface and protects or treats it.",
-        "examples": [
-          "Apply a thin layer of ointment to the rash twice a day.",
-          "This ointment helps with itching from bug bites."
-        ],
-        "forms": [
-          "ointments"
-        ],
-        "wordFamily": [
-          {
-            "word": "anoint",
-            "pos": "verb",
-            "chinese": "涂油（宗教仪式）"
-          }
-        ],
-        "synonyms": [
-          "cream (lighter)",
-          "salve"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ointment vs. cream（剂型勿混）"
-        ],
-        "history": "源自拉丁语 unguentum（涂抹的油膏），经法语进入英语，与 anoint（涂油礼）同根；本义就是『抹在身上的油膏』，从宗教涂油到药房软膏一脉相承。",
-        "mnemonic": "ointment 的根是『油膏』：凡是抹在皮肤上、油乎乎的一层，都是 ointment 这一家。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Ointment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；说明书里是标准剂型名，日常美国人也会说 cream，但严格说 ointment 更油、更厚。"
-        },
+        "translation": "软膏；药膏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国药房里 antibiotic ointment（如 Neosporin）是处理小伤口的国民常备药。",
+          "explanation": "Yes — 'ointment' is standard American usage on labels and in speech, especially in 'antibiotic ointment', though many people loosely call any skin medicine 'cream'.",
           "evidence": [
-            "美国急救常备说法 antibiotic ointment",
-            "first aid ointment 是美国药店货架的固定品类"
+            "Americans often name the brand, as in 'put some Neosporin on it', for antibiotic ointment.",
+            "Pharmacists distinguish greasy 'ointments' from lighter 'creams'; consumers often don't.",
+            "The idiom 'a fly in the ointment' is well known and used in educated speech.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "ointment",
+            "chinese": "软膏；药膏",
+            "ipa": "/ˈɔɪntmənt/",
+            "originalMeaning": "A thick, greasy preparation, usually petroleum-based, rubbed on the skin to heal, protect or soothe it; heavier and less absorbed than a cream.",
+            "synonyms": [
+              "salve",
+              "balm",
+              "cream"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put a little antibiotic ointment on the cut before you cover it.",
+              "The doctor gave me an ointment for the rash and said to apply it twice a day."
+            ],
+            "historicalEvolution": "From Old French 'oignement', from Latin 'unguentum' (ointment), from 'unguere' (to smear, anoint); the spelling was later reshaped by association with 'anoint'. In English since about 1300."
+          },
+          {
+            "term": "a fly in the ointment",
+            "chinese": "美中不足之处",
+            "ipa": "/ə ˈflaɪ ɪn ði ˈɔɪntmənt/",
+            "originalMeaning": "A small flaw or problem that spoils something otherwise good. Literally, a dead fly that ruins a jar of perfumed ointment.",
+            "synonyms": [
+              "drawback",
+              "catch",
+              "snag"
+            ],
+            "antonyms": [
+              "silver lining"
+            ],
+            "examples": [
+              "The apartment is perfect; the only fly in the ointment is the noisy bar downstairs.",
+              "The plan looked great, but the fly in the ointment was the budget."
+            ],
+            "historicalEvolution": "From Ecclesiastes 10:1 in the King James Bible: 'Dead flies cause the ointment of the apothecary to send forth a stinking savour.' The short form became an idiom in the 18th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔɪnt mənt",
-          "fastIpa": "ˈɔɪntmənt",
-          "notes": "两音节；oint- 读 /ɔɪnt/ 一个音节到位，-ment 弱化，不要读成三音节。"
+          "slowIpa": "/ˈɔɪnt.mənt/",
+          "fastIpa": "/ˈɔɪnmənt/",
+          "carefulSpeakerGuide": "Two syllables: OINT-ment, stress on OINT. OINT has the diphthong 'oy' as in 'boy'. The second syllable is weak, 'ment' with a schwa.",
+          "fastSpeechFeatures": [
+            "The t in 'oint' drops before m: OIN-ment.",
+            "Final t is unreleased or glottalized: OIN-men'."
+          ],
+          "intonationAndChunking": "Alone: OINT-ment↘. In 'antibiotic ointment' both words keep stress, the last strongest: an-tee-bye-OT-ic / OINT-ment↘.",
+          "keyDifference": "Use the 'oy' diphthong; 'ain-ment' or 'o-in-ment' in three syllables are typical errors."
         },
-        "usageNotes": "⚠️ 海报 IPA [ˈomtment] 漏掉了 /ɪn/ 音，本卡按美式 ˈɔɪntmənt 重标。ointment 与 cream 的区别：ointment 油性重、封闭性强；cream 水润易推开。"
+        "grammar": {
+          "structure": "Uncountable or countable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ointment",
+              "explanation": "Often uncountable: 'put on some ointment', 'a tube of ointment', 'a thin layer of ointment'. Countable for kinds or products: 'This ointment works better than that one.' Verbs: 'apply', 'rub on', 'put on'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's fingertip dabbing clear ointment from a small squeezed tube onto a fresh scrape on her forearm, a box of adhesive bandages nearby on a bathroom counter; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔɪnmənt/"
       }
     },
     {
       "id": "16",
       "word": "antibiotic",
       "chinese": "抗生素",
-      "ipa": "ˌæntaɪbaɪˈɑtɪk",
+      "ipa": "/ˌæɾ̃ibaɪˈɑɾɪk/",
       "image": "vocab/pharmacy/16.webp",
       "analysis": {
-        "sense": "A medicine that kills bacteria or stops them from growing, used to treat bacterial infections; it does not work on viruses.",
-        "definition": "A drug made to fight bacteria — it can kill them or stop them multiplying — prescribed for infections like strep throat or pneumonia, but useless against colds and flu.",
-        "examples": [
-          "The doctor prescribed an antibiotic for her ear infection.",
-          "Don't stop taking the antibiotic early, even if you feel better."
-        ],
-        "forms": [
-          "antibiotics"
-        ],
-        "wordFamily": [
-          {
-            "word": "antibacterial",
-            "pos": "adjective",
-            "chinese": "抗菌的"
-          },
-          {
-            "word": "antibiotic resistance",
-            "pos": "noun",
-            "chinese": "抗生素耐药性"
-          }
-        ],
-        "synonyms": [
-          "antibacterial drug"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "antiviral"
-        ],
-        "history": "由 anti-（对抗）加希腊语 bios（生命）构成，字面是『对抗（细菌）生命的』；20 世纪青霉素问世后，antibiotic 成为现代医学最具代表性的词之一。",
-        "mnemonic": "anti（对抗）+ biotic（生命）：专门对抗细菌生命的药，就是抗生素。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Antibiotic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗语境标准词，日常就医时也天天用；既是名词（药）也是形容词（如 antibiotic cream）。"
-        },
+        "translation": "抗生素",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国就医场景里 antibiotic 是必备词。",
+          "explanation": "Yes — 'antibiotic' is the standard American word, used by doctors and patients alike, usually in the plural ('on antibiotics').",
           "evidence": [
-            "美国医生常说 You need an antibiotic for that",
-            "美国药房标识里的 antibiotic ointment（抗生素软膏）"
+            "Americans say 'The doctor put me on antibiotics' and 'a round of antibiotics'.",
+            "Public-health messaging stresses that antibiotics don't work on viruses like colds or flu.",
+            "The prefix is said 'an-tee' or 'an-tie'; both are common in the US.",
+            "Shared with British English, where 'a course of antibiotics' is the more usual phrase."
           ]
         },
+        "terms": [
+          {
+            "term": "antibiotic",
+            "chinese": "抗生素",
+            "ipa": "/ˌæntibaɪˈɑtɪk/",
+            "originalMeaning": "A drug that kills bacteria or stops them from multiplying, used to treat bacterial infections such as strep throat or a UTI; it has no effect on viruses.",
+            "synonyms": [
+              "antibacterial",
+              "antimicrobial"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor said it's a virus, so antibiotics won't help.",
+              "Finish the whole bottle of antibiotics even if you feel better after two days."
+            ],
+            "historicalEvolution": "From 'anti-' (against) and Greek 'biōtikos' (pertaining to life). The noun was popularized by microbiologist Selman Waksman in the early 1940s, soon after penicillin came into medical use."
+          },
+          {
+            "term": "on antibiotics",
+            "chinese": "在服用抗生素",
+            "ipa": "/ɑn ˌæntibaɪˈɑtɪks/",
+            "originalMeaning": "Currently taking a prescribed series of antibiotics. Everyday American phrasing, usually with 'be', 'go' or 'put someone'.",
+            "synonyms": [
+              "taking antibiotics"
+            ],
+            "antonyms": [
+              "off antibiotics"
+            ],
+            "examples": [
+              "I'm on antibiotics for a sinus infection, so I'm skipping the wine tonight.",
+              "They put the dog on antibiotics after the surgery."
+            ],
+            "historicalEvolution": "Follows the general English pattern 'on + medicine' (on medication, on steroids), established in the 20th century."
+          },
+          {
+            "term": "a round of antibiotics",
+            "chinese": "一个疗程的抗生素",
+            "ipa": "/ə ˈraʊnd əv ˌæntibaɪˈɑtɪks/",
+            "originalMeaning": "One full prescribed series of antibiotic doses, usually five to fourteen days. 'Round' is the more American word; 'course' is common in both varieties.",
+            "synonyms": [
+              "a course of antibiotics"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It took two rounds of antibiotics to clear up the ear infection.",
+              "After a round of antibiotics, eat yogurt to help your stomach recover."
+            ],
+            "historicalEvolution": "'Round' in the sense of a set series of actions or treatments goes back centuries; applied to antibiotic treatment in the later 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæn taɪ baɪ ˈɑ tɪk",
-          "fastIpa": "ˌæntaɪbaɪˈɑtɪk",
-          "notes": "主重音在第四音节 -ot-；anti- 美式常读 /æntaɪ/，bi 读 /baɪ/。"
+          "slowIpa": "/ˌæn.ti.baɪ.ˈɑ.tɪk/",
+          "fastIpa": "/ˌæɾ̃ibaɪˈɑɾɪk/",
+          "carefulSpeakerGuide": "Five syllables: an-tee-bye-OT-ick, main stress on OT, which has the open 'ah' vowel. 'An-tie-bye-OT-ick' is also American. BYE is a full 'eye' diphthong.",
+          "fastSpeechFeatures": [
+            "The t in OT-ick is flapped: an-tee-bye-AH-dick.",
+            "The t in 'anti' often drops after n: an-ee-bye-AH-dick."
+          ],
+          "intonationAndChunking": "Alone: an-tee-bye-OT-ick↘. In 'I'm on antibiotics' the focus falls on OT: I'm on / an-tee-bye-OT-icks↘.",
+          "keyDifference": "Stress the fourth syllable OT; stressing BI or giving every syllable equal weight is the common error."
         },
-        "usageNotes": "铁律：antibiotic 只杀 bacteria（细菌），对 virus（病毒）无效——普通感冒是病毒引起的，美国医生不给开抗生素正是这个原因。整个疗程要吃完，半途停药会养出抗药性。"
+        "grammar": {
+          "structure": "Countable noun (usually plural); also adjective",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "antibiotic",
+              "explanation": "Mostly used in the plural: 'take antibiotics', 'on antibiotics', 'prescribe antibiotics'. Singular for one drug: 'a broad-spectrum antibiotic'. Adjective use: 'antibiotic ointment', 'antibiotic resistance'. Common error: 'antibiotic for a cold' (they treat bacteria, not viruses)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot at a pharmacy counter, a pharmacist explains an orange prescription bottle to a young man with a scarf and a red nose, pointing at the bottle as he listens; bright clean store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæɾ̃ibaɪˈɑɾɪk/"
       }
     },
     {
       "id": "17",
       "word": "cream",
       "chinese": "乳膏",
-      "ipa": "krim",
+      "ipa": "/krim/",
       "image": "vocab/pharmacy/17.webp",
       "analysis": {
-        "sense": "A thick, smooth substance put on the skin to soothe, protect, or treat it; also the fatty part of milk used in food and drinks.",
-        "definition": "In a pharmacy, a smooth white preparation spread on the skin to treat rashes, dryness, or irritation — lighter and less greasy than an ointment.",
-        "examples": [
-          "Apply the cream to the dry skin on your hands.",
-          "The doctor recommended a steroid cream for the rash."
-        ],
-        "forms": [
-          "creams",
-          "creamed",
-          "creaming"
-        ],
-        "wordFamily": [
-          {
-            "word": "creamy",
-            "pos": "adjective",
-            "chinese": "乳脂般的；顺滑的"
-          }
-        ],
-        "synonyms": [
-          "lotion (thinner)",
-          "ointment (greasier)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cream vs. ointment（剂型勿混）"
-        ],
-        "history": "源自古法语 cresme（乳脂），可能与拉丁语 chrisma（圣油）有关；本指牛奶上层的乳脂，后引申为一切乳脂状的东西，药膏 cream 就是『像乳脂一样抹开』的剂型。",
-        "mnemonic": "cream 本是牛奶上的乳脂层：药膏做成乳脂的质地、抹开顺滑，就叫 cream。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Cream' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；药房语境指外用乳膏，食品语境指奶油，靠场景区分毫不费力。"
-        },
+        "translation": "乳膏；药膏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国药房里 hydrocortisone cream（氢化可的松乳膏）是最常见的止痒常备药。",
+          "explanation": "Yes — Americans call a soft, non-greasy skin medicine a 'cream', usually naming its purpose: 'anti-itch cream', 'hydrocortisone cream', 'diaper rash cream'.",
           "evidence": [
-            "美国货架常见标注 anti-itch cream（止痒乳膏）",
-            "moisturizing cream 是美国护肤区的标准品类名"
+            "Drugstore shelves sort products as 'creams', 'ointments' and 'lotions'.",
+            "In speech many Americans call any medicated skin product 'cream'.",
+            "In food contexts 'cream' means the dairy product, so the medical sense needs context or a qualifier.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "cream",
+            "chinese": "乳膏；药膏",
+            "ipa": "/krim/",
+            "originalMeaning": "A smooth, soft mixture of oil and water spread on the skin to treat, moisturize or protect it; lighter and more easily absorbed than an ointment.",
+            "synonyms": [
+              "lotion",
+              "ointment",
+              "salve"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Rub a little cream on the rash and try not to scratch it.",
+              "She keeps a tube of hand cream in her purse during the winter."
+            ],
+            "historicalEvolution": "From Old French 'cresme', a blend of Late Latin 'chrisma' (anointing oil) and Gaulish-derived 'crama' (cream of milk). In English from the 14th century for the dairy sense; the cosmetic and medicinal sense developed by the 19th century."
+          },
+          {
+            "term": "hydrocortisone cream",
+            "chinese": "氢化可的松乳膏",
+            "ipa": "/ˌhaɪdroʊˈkɔrtəˌsoʊn ˌkrim/",
+            "originalMeaning": "A mild steroid cream, sold over the counter in the US at 1 percent strength, used to calm itching, redness and swelling from rashes, bug bites and eczema.",
+            "synonyms": [
+              "anti-itch cream",
+              "steroid cream"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Try some hydrocortisone cream on those mosquito bites.",
+              "The dermatologist said hydrocortisone cream is fine for a week, but not for months."
+            ],
+            "historicalEvolution": "'Hydrocortisone' was coined in the early 1950s for a hormone of the adrenal cortex, from 'hydro-' and 'cortisone'; low-strength creams became available over the counter in the US in 1979."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "krim",
-          "fastIpa": "krim",
-          "notes": "单音节；ea 读长音 /i/，m 收尾，不要读成『克瑞姆』两拍。"
+          "slowIpa": "/krim/",
+          "fastIpa": "/krim/",
+          "carefulSpeakerGuide": "One syllable: CREAM. Start with a tight kr cluster, no vowel between k and r. The vowel is the long 'ee', held a little before the final m, and the lips close fully for m.",
+          "fastSpeechFeatures": [
+            "The k is aspirated, a small puff of air before r.",
+            "In compounds like 'hand cream' and 'anti-itch cream' the word is unstressed relative to the first part."
+          ],
+          "intonationAndChunking": "Alone: CREAM↘. In 'anti-itch cream' the main stress falls on ITCH: an-tee-ITCH cream↘.",
+          "keyDifference": "Keep 'kr' as one cluster and close the lips for m; 'ku-reem' or ending with n are typical errors."
         },
-        "usageNotes": "在药店里 cream 是外用乳膏，比 ointment 清爽、比 lotion 浓稠。海报 gloss『乳膏』是药房语境的准确译法；食品语境里它才是『奶油』。 cream 在《常见颜色》里是『奶油色』，与本条乳膏义靠语境区分。"
+        "grammar": {
+          "structure": "Uncountable or countable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cream",
+              "explanation": "Uncountable for the substance: 'some cream', 'a tube of cream', 'a thin layer of cream'. Countable for products or kinds: 'This cream works better.' Verbs: 'apply', 'rub on', 'put on'. Adjective: 'creamy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a mother gently rubbing white cream onto a red itchy patch on her toddler's arm, a small tube in her other hand, the child sitting on a bathroom counter; soft diffused morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/krim/"
       }
     },
     {
       "id": "18",
       "word": "vitamin",
       "chinese": "维生素",
-      "ipa": "ˈvaɪtəmɪn",
+      "ipa": "/ˈvaɪɾəmɪn/",
       "image": "vocab/pharmacy/18.webp",
       "analysis": {
-        "sense": "An organic substance found in food that the body needs in small amounts to stay healthy; also a pill or supplement containing such a substance.",
-        "definition": "Any of a group of essential nutrients — such as vitamin C or vitamin D — that the body cannot make enough of on its own, also sold as daily supplements at a pharmacy.",
-        "examples": [
-          "Oranges are a good source of vitamin C.",
-          "She takes a vitamin D supplement in the winter."
-        ],
-        "forms": [
-          "vitamins"
-        ],
-        "wordFamily": [
-          {
-            "word": "multivitamin",
-            "pos": "noun",
-            "chinese": "复合维生素"
-          }
-        ],
-        "synonyms": [
-          "supplement (broader)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "vital (同根 vita 生命)"
-        ],
-        "history": "20 世纪初由波兰科学家冯克拼造：拉丁语 vita（生命）加 amine（胺），原以为这类物质都是『生命所需的胺』；后虽发现并非全是胺，vitamin 这个名字保留了下来（末尾的 e 也随之去掉）。",
-        "mnemonic": "vita 是『生命』：身体离不了、少了就生病的『保命』营养素，就是 vitamin。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Vitamin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；药房里 vitamin 在 supplement（膳食补充剂）区，是美国人日常保健消费的大品类。"
-        },
+        "translation": "维生素",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英共用同一个词，但读音分家：美式读 ˈvaɪtəmɪn（VY-），英式读 ˈvɪtəmɪn——听读音就能分出说话人来自哪边。",
+          "status": "american",
+          "explanation": "Yes — 'vitamin' is the everyday American word, pronounced VYE-tuh-min; the British VIT-uh-min instantly sounds non-American.",
           "evidence": [
-            "美国人常说 take my vitamins 指吃每日补充剂",
-            "gummy vitamins（软糖维生素）是美国药房的热门品类"
+            "The US pronunciation has the 'eye' vowel, the UK one the short 'i' of 'sit'.",
+            "Americans say 'take your vitamins' and buy 'a multivitamin' or 'gummy vitamins' in the supplement aisle.",
+            "Supplements are huge in the US, and vitamins have their own aisle in drugstores.",
+            "Doctors recommend 'prenatal vitamins' to pregnant women; the phrase is standard."
           ]
         },
+        "terms": [
+          {
+            "term": "vitamin",
+            "chinese": "维生素",
+            "ipa": "/ˈvaɪtəmɪn/",
+            "originalMeaning": "Any of a group of organic compounds, such as vitamin C or D, that the body needs in small amounts and mostly gets from food; also a pill or supplement containing them.",
+            "synonyms": [
+              "supplement",
+              "nutrient"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I started taking vitamin D because I barely see the sun in winter.",
+              "The kids' vitamins come in gummy bear shapes, so they actually ask for them."
+            ],
+            "historicalEvolution": "Coined in 1912 by Polish biochemist Casimir Funk as 'vitamine', from Latin 'vita' (life) and 'amine', since he believed these compounds were amines. The final e was dropped around 1920 when that proved untrue."
+          },
+          {
+            "term": "multivitamin",
+            "chinese": "复合维生素",
+            "ipa": "/ˌmʌltiˈvaɪtəmɪn/",
+            "originalMeaning": "A single pill or gummy containing a combination of several vitamins and often minerals, taken daily as a general supplement.",
+            "synonyms": [
+              "daily vitamin",
+              "one-a-day"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My doctor said a basic multivitamin is fine, but I don't need anything fancy.",
+              "She keeps her multivitamins next to the coffee maker so she won't forget."
+            ],
+            "historicalEvolution": "Formed in the 1930s and 1940s from 'multi-' (many) and 'vitamin', as combination vitamin pills such as One-A-Day appeared in the US."
+          },
+          {
+            "term": "prenatal vitamins",
+            "chinese": "孕期维生素",
+            "ipa": "/priˈneɪtəl ˈvaɪtəmɪnz/",
+            "originalMeaning": "Multivitamins formulated for pregnancy or before conception, with extra folic acid and iron. Standard American medical and everyday term.",
+            "synonyms": [
+              "prenatals"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her OB told her to start prenatal vitamins as soon as they began trying.",
+              "Prenatal vitamins can be hard on your stomach, so take them with food."
+            ],
+            "historicalEvolution": "'Prenatal' (before birth) dates from the early 19th century; the phrase 'prenatal vitamins' became standard in the later 20th century as folic acid supplementation was recommended."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvaɪ tə mɪn",
-          "fastIpa": "ˈvaɪtəmɪn",
-          "notes": "美式第一音节读 /vaɪ/（VY-），这是和英式 /vɪ/ 最醒目的区别；重音在第一音节。"
+          "slowIpa": "/ˈvaɪ.tə.mɪn/",
+          "fastIpa": "/ˈvaɪɾəmɪn/",
+          "carefulSpeakerGuide": "Three syllables: VYE-tuh-min, stress on VYE. Start with a voiced v (top teeth on lower lip), not w. The first vowel is the 'eye' diphthong. The middle syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: VYE-duh-min.",
+            "Before a letter name, the word links: 'vitamin D' becomes VYE-duh-min-DEE with stress on DEE."
+          ],
+          "intonationAndChunking": "Alone: VYE-tuh-min↘. With a letter, the letter takes the main stress: vitamin C↘ (VYE-duh-min SEE).",
+          "keyDifference": "Use the American 'eye' vowel and a flapped t: VYE-duh-min, not British VIT-uh-min and not 'wei-ta-ming'."
         },
-        "usageNotes": "⚠️ 读音是本词的美式身份证：美国人读 VY-tuh-min，海报标的 [ˈvaɪtamin] 首音节方向恰好是美式，但尾音失真，本卡按 ˈvaɪtəmɪn 重标。药房里它属于 supplement 区，不是药品。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vitamin",
+              "explanation": "Plural 'vitamins'. Patterns: 'take your vitamins', 'rich in vitamin C', 'a vitamin deficiency'. Letter names follow without an article: 'vitamin B12', 'vitamin D'. Common error: 'a vitamin C' for the nutrient (no article unless you mean one tablet)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a woman at a sunny kitchen table shaking colorful vitamin gummies into her two children's hands beside bowls of cereal and orange juice; bright natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvaɪɾəmɪn/"
       }
     },
     {
       "id": "19",
       "word": "injection",
       "chinese": "注射",
-      "ipa": "ɪnˈdʒɛkʃən",
+      "ipa": "/ɪnˈdʒɛkʃən/",
       "image": "vocab/pharmacy/19.webp",
       "analysis": {
-        "sense": "The act of putting a liquid, such as a vaccine or medicine, into the body with a needle and syringe; also the dose given this way.",
-        "definition": "Introducing a liquid substance into the body using a syringe — the way vaccines and some medicines are given — or a single dose delivered this way.",
-        "examples": [
-          "The flu injection is available at the pharmacy every fall.",
-          "She gets a vitamin B12 injection once a month."
-        ],
-        "forms": [
-          "injections"
-        ],
-        "wordFamily": [
-          {
-            "word": "inject",
-            "pos": "verb",
-            "chinese": "注射"
-          },
-          {
-            "word": "injectable",
-            "pos": "adjective",
-            "chinese": "可注射的"
-          }
-        ],
-        "synonyms": [
-          "shot (informal US)",
-          "jab (informal UK)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "infection"
-        ],
-        "history": "源自拉丁语 inicere（投入、射入），由 in-（进入）加 iacere（投掷）构成；注射的本质就是把药液『投进』身体，针头只是现代投掷工具。",
-        "mnemonic": "in-（进）+ ject（投）：把药液投进身体里，就是 injection；project、reject 里的 ject 都是同一个『投』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Injection' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗正式词；日常口语里美国人几乎都说 shot（如 flu shot 流感针），injection 多见于书面和医护场合。"
-        },
+        "translation": "注射；针剂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，但日常口头词不同：美国人说 shot，英国人更常说 jab——正式文件里两边都写 injection。",
+          "explanation": "Yes — 'injection' is correct and used by doctors, on labels and in writing, but in everyday American speech people say 'shot': 'get a flu shot'.",
           "evidence": [
-            "美国药房每年秋季的标语是 Get your flu shot here",
-            "书面病历与说明书里统一用 injection"
+            "Americans say 'I got my flu shot at CVS'; 'injection' sounds clinical in casual talk.",
+            "Clinics and drug inserts use 'injection': 'injection site', 'for intramuscular injection'.",
+            "US pharmacies give many vaccines, so 'shots' and 'vaccines' are advertised at the pharmacy counter.",
+            "British English uses 'jab' informally where Americans say 'shot'."
           ]
         },
+        "terms": [
+          {
+            "term": "injection",
+            "chinese": "注射；针剂",
+            "ipa": "/ɪnˈdʒɛkʃən/",
+            "originalMeaning": "The act of putting a liquid medicine or vaccine into the body with a needle and syringe; also a single dose given this way. Formal or clinical; everyday American speech prefers 'shot'.",
+            "synonyms": [
+              "shot",
+              "jab",
+              "vaccination"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse said the injection might sting for a second.",
+              "Some insulin users switch from daily injections to a pump."
+            ],
+            "historicalEvolution": "From Latin 'iniectio' (a throwing in), from 'inicere' (to throw in). It entered English in the late 14th century; the medical sense of forcing liquid into the body developed in the 17th century, and needle injections became common after the hypodermic syringe of the 1850s."
+          },
+          {
+            "term": "injection site",
+            "chinese": "注射部位",
+            "ipa": "/ɪnˈdʒɛkʃən ˌsaɪt/",
+            "originalMeaning": "The spot on the body where a needle went in, often mentioned for soreness, redness or swelling after a vaccine.",
+            "synonyms": [
+              "shot site"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some redness at the injection site is normal for a day or two.",
+              "Put an ice pack on the injection site if your arm gets sore."
+            ],
+            "historicalEvolution": "Modern clinical phrasing from the 20th century, now familiar to the public from vaccine information sheets."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈdʒɛk ʃən",
-          "fastIpa": "ɪnˈdʒɛkʃən",
-          "notes": "重音在第二音节；jec- 读 /dʒɛk/，-tion 读 /ʃən/，不要读成『因杰克申』的逐字三拍。"
+          "slowIpa": "/ɪn.ˈdʒɛk.ʃən/",
+          "fastIpa": "/ɪnˈdʒɛkʃən/",
+          "carefulSpeakerGuide": "Three syllables: in-JEK-shun, stress on JEK. The j is /dʒ/ as in 'jet', with lip rounding. The k closes the stressed syllable before a weak 'shun'.",
+          "fastSpeechFeatures": [
+            "The first syllable weakens to a short 'in' or even 'n'.",
+            "The k is unreleased before /ʃ/, so -kshun flows as one movement."
+          ],
+          "intonationAndChunking": "Alone: in-JEK-shun↘. In 'get an injection': get-a-nin-JEK-shun↘, with the n of 'an' linking.",
+          "keyDifference": "Keep the k sound before 'shun'; 'in-JE-shun' without k is the common error."
         },
-        "usageNotes": "正式说法是 injection，美国人日常说 shot：get a flu shot 就是『打流感针』。药房现在也能打疫苗，所以 injection 是药店的真实服务项目，不只是医院的事。"
+        "grammar": {
+          "structure": "Countable or uncountable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "injection",
+              "explanation": "Countable for a single dose: 'get an injection', 'give someone an injection', 'weekly injections'. Uncountable for the method: 'given by injection'. Verb: 'inject' (inject a drug into a muscle). Note: Americans 'get a shot' in casual speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up in a pharmacy's private vaccination booth, a pharmacist in gloves gives an injection into the upper arm of a seated man who looks away calmly; bright clean overhead light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈdʒɛkʃən/"
       }
     },
     {
       "id": "20",
       "word": "powder",
       "chinese": "粉末",
-      "ipa": "ˈpaʊdɚ",
+      "ipa": "/ˈpaʊdɚ/",
       "image": "vocab/pharmacy/20.webp",
       "analysis": {
-        "sense": "A dry substance made of very fine particles, produced by crushing or grinding something solid; in a pharmacy, medicine in this dry form.",
-        "definition": "Fine, dry particles like dust made from a ground solid — at a pharmacy this includes medicated powders for skin and powder-form medicines mixed with water.",
-        "examples": [
-          "Sprinkle some powder on the baby's skin to keep it dry.",
-          "The medicine comes as a powder you mix with water."
-        ],
-        "forms": [
-          "powders",
-          "powdered",
-          "powdering"
-        ],
-        "wordFamily": [
-          {
-            "word": "powdery",
-            "pos": "adjective",
-            "chinese": "粉状的；满是粉的"
-          }
-        ],
-        "synonyms": [
-          "dust (fine particles)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "power"
-        ],
-        "history": "源自拉丁语 pulvis（灰尘、粉末），经古法语 poudre 进入英语，与 pulp、pulverize 沾亲；本义就是『细到像灰』的干颗粒，药粉、爽身粉都是这一类。",
-        "mnemonic": "powder 的画面是『细得像灰尘』：固体磨到飞得起来，就是 powder。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Powder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；药房语境里既指药粉，也指爽身粉、足粉等外用粉剂。"
-        },
+        "translation": "粉末；散剂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国药房里 baby powder、foot powder 是护理货架的常客。",
+          "explanation": "Yes — 'powder' is the normal American word for both medicated skin powders and drink-mix medicines, as in 'baby powder' and 'electrolyte powder'.",
           "evidence": [
-            "美国药店护理区常见品类 baby powder（婴儿爽身粉）",
-            "美式读法词尾带儿化音 ˈpaʊdɚ"
+            "Drugstores sell 'baby powder', 'foot powder' and 'medicated body powder' under those names.",
+            "Medicines in this form are usually described as 'powder packets' or 'a powder you mix with water'.",
+            "Fiber supplements such as Metamucil are commonly called powders.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "powder",
+            "chinese": "粉末；散剂",
+            "ipa": "/ˈpaʊdɚ/",
+            "originalMeaning": "A dry substance made of very fine particles; in a pharmacy, a medicine or skin product in this form, either dissolved in liquid or dusted onto the skin.",
+            "synonyms": [
+              "dust",
+              "granules"
+            ],
+            "antonyms": [
+              "liquid",
+              "tablet"
+            ],
+            "examples": [
+              "Stir the powder into a full glass of water and drink it right away.",
+              "He sprinkles foot powder in his sneakers after every run."
+            ],
+            "historicalEvolution": "From Old French 'poudre', from Latin 'pulvis, pulveris' (dust). In English from around 1300; the sense of a medicine in powdered form appears by the 14th century, and the cosmetic sense later."
+          },
+          {
+            "term": "baby powder",
+            "chinese": "爽身粉",
+            "ipa": "/ˈbeɪbi ˌpaʊdɚ/",
+            "originalMeaning": "A soft, scented powder, traditionally talc and now often cornstarch, used to keep skin dry and prevent chafing or diaper rash.",
+            "synonyms": [
+              "talcum powder",
+              "body powder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She dusted a little baby powder on the sand stuck to the kids' legs.",
+              "Many brands switched their baby powder from talc to cornstarch."
+            ],
+            "historicalEvolution": "Talc-based powder for infants was marketed by Johnson & Johnson from 1893; 'baby powder' became the general American name for it in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpaʊ dɚ",
-          "fastIpa": "ˈpaʊdɚ",
-          "notes": "重音在第一音节；pow- 读 /paʊ/ 双元音滑到位，词尾 -er 是儿化音 /dɚ/。"
+          "slowIpa": "/ˈpaʊ.dɚ/",
+          "fastIpa": "/ˈpaʊdɚ/",
+          "carefulSpeakerGuide": "Two syllables: POW-der, stress on POW. POW has the 'ow' diphthong as in 'cow'. The second syllable is an r-colored schwa, not 'dah'.",
+          "fastSpeechFeatures": [
+            "The ending is a single r-colored vowel /ɚ/: POW-dr.",
+            "In the compound 'baby powder' the stress shifts to BA: BAY-bee powder."
+          ],
+          "intonationAndChunking": "Alone: POW-der↘. In 'protein powder' or 'baby powder' the first word takes the stress: PRO-teen powder↘.",
+          "keyDifference": "Finish with American /ɚ/; 'pao-dah' with no r sounds British or foreign."
         },
-        "usageNotes": "⚠️ 海报 IPA 把词尾标成近似 [der] 的全音节，本卡按美式 ˈpaʊdɚ（儿化收尾）重标。在药店语境里 powder 常指药粉或爽身粉，本卡 gloss 在『粉末』之外，词义以药房场景为准理解即可。同词在《化妆品》主题里专指扑脸定妆的『散粉』。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for kinds); also verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "powder",
+              "explanation": "Usually uncountable: 'a scoop of powder', 'some powder', 'in powder form'. Countable for types: 'protein powders'. Adjectives: 'powdered' (powdered milk) and 'powdery'. As a verb: 'powder your face'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a man at a kitchen counter tearing open a small packet and pouring white powder into a glass of water, a spoon ready beside it; bright morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpaʊdɚ/"
       }
     }
   ]

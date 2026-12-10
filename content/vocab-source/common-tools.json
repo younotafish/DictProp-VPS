@@ -13,1148 +13,2118 @@
       "id": "01",
       "word": "bucket",
       "chinese": "水桶",
-      "ipa": "ˈbʌkɪt",
+      "ipa": "/ˈbʌkɪʔ/",
       "image": "vocab/common-tools/01.webp",
       "analysis": {
-        "sense": "An open container with a handle, used for carrying water, paint, or other things.",
-        "definition": "A round open container, usually with a handle over the top, for carrying liquids or loose material such as water, sand, or paint.",
-        "examples": [
-          "Fill the bucket with soapy water.",
-          "He carried a bucket of paint up the ladder."
-        ],
-        "forms": [
-          "buckets"
-        ],
-        "wordFamily": [
-          {
-            "word": "bucketful",
-            "pos": "noun",
-            "chinese": "一桶的量"
-          }
-        ],
-        "synonyms": [
-          "pail"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语一类表示『小桶』的词，英语里 13 世纪左右已在用；从木桶到塑料桶，形状一直是敞口加提梁。",
-        "mnemonic": "bucket 提水：记住 bu- 的短促 /ʌ/，一桶水拎起来就走。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'bucket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家里、工地、清洁都用的日常词；a bucket of water 是固定搭配。"
-        },
+        "translation": "水桶；桶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 pail 也常见，尤其指小一点的提桶，bucket 更通用。",
+          "explanation": "Yes — 'bucket' is the everyday American word for an open container with a handle; 'pail' exists but sounds old-fashioned or rural except in 'lunch pail' and children's beach toys.",
           "evidence": [
-            "美国五金店货架标 5-gallon bucket",
-            "mop bucket 是拖把桶的固定说法"
+            "Hardware stores sell '5-gallon buckets'; the word appears on store aisle signs and product listings.",
+            "'Pail' survives mainly in nursery rhymes, 'lunch pail', and 'sand pail'; 'bucket' is the default in conversation.",
+            "Used the same way in British English, so it is shared rather than uniquely American."
           ]
         },
+        "terms": [
+          {
+            "term": "bucket",
+            "chinese": "水桶；桶",
+            "ipa": "/ˈbʌkɪt/",
+            "originalMeaning": "An open, usually round container with a curved handle over the top, used to carry or hold water, paint, ice, sand, or other loose material.",
+            "synonyms": [
+              "pail"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grab a bucket of soapy water and we'll wash the car before it gets dark.",
+              "The roof started leaking, so we set a bucket under the drip in the hallway."
+            ],
+            "historicalEvolution": "From Middle English 'buket', borrowed from Anglo-French 'buket' or 'buquet' (a tub or pail); a link to Old English 'buc' (belly, pitcher) has been suggested but is uncertain. The container sense has been stable since the 1200s."
+          },
+          {
+            "term": "a drop in the bucket",
+            "chinese": "沧海一粟；杯水车薪",
+            "ipa": "/ə ˈdrɑp ɪn ðə ˈbʌkɪt/",
+            "originalMeaning": "An amount so small that it makes almost no difference compared with what is needed. Literally a single drop of water in a full bucket. The standard American form; British English prefers 'a drop in the ocean'.",
+            "synonyms": [
+              "a tiny fraction",
+              "a pittance",
+              "a mere fraction"
+            ],
+            "antonyms": [
+              "a game changer",
+              "the lion's share"
+            ],
+            "examples": [
+              "A ten-dollar donation feels like a drop in the bucket, but it adds up when thousands of people give.",
+              "The city's new funding is a drop in the bucket compared with what the subway repairs will cost."
+            ],
+            "historicalEvolution": "The image goes back to the King James Bible (Isaiah 40:15), where nations are 'as a drop of a bucket'. The fixed phrase 'a drop in the bucket' became the usual American form in the 1800s."
+          },
+          {
+            "term": "bucket list",
+            "chinese": "人生愿望清单",
+            "ipa": "/ˈbʌkɪt ˌlɪst/",
+            "originalMeaning": "A list of things a person wants to do or experience before they die, such as travel goals or adventures; informal, very common in modern American speech and travel marketing.",
+            "synonyms": [
+              "wish list",
+              "life goals"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Seeing the northern lights has been on my bucket list since college.",
+              "She finally crossed skydiving off her bucket list on her fortieth birthday."
+            ],
+            "historicalEvolution": "Built on the idiom 'kick the bucket' (to die). It was rare before the 2007 American film 'The Bucket List', which made it an everyday expression."
+          },
+          {
+            "term": "kick the bucket",
+            "chinese": "翘辫子；一命呜呼",
+            "ipa": "/ˈkɪk ðə ˈbʌkɪt/",
+            "originalMeaning": "To die; informal and jokey, used for people only when the tone is light, and often for machines that stop working for good.",
+            "synonyms": [
+              "die",
+              "pass away",
+              "bite the dust"
+            ],
+            "antonyms": [
+              "survive",
+              "pull through"
+            ],
+            "examples": [
+              "My old laptop finally kicked the bucket in the middle of finals week.",
+              "Grandpa always joked that he'd see the Cubs win the World Series before he kicked the bucket."
+            ],
+            "historicalEvolution": "Recorded since the 1700s; its origin is uncertain. One theory links 'bucket' to an old word for a beam from which slaughtered animals were hung, but no explanation is proven."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌ kɪt",
-          "fastIpa": "ˈbʌkɪt",
-          "notes": "重音在第一音节；bu 读 /bʌ/，不要读成 /bu/；词尾 -et 弱读 /ɪt/。"
+          "slowIpa": "/ˈbʌk.ɪt/",
+          "fastIpa": "/ˈbʌkɪʔ/",
+          "carefulSpeakerGuide": "Two syllables: BUCK-it. Stress the first syllable, with the short American 'uh' vowel, not 'boo' or 'bah'. The second vowel is a short, relaxed 'ih'.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or a glottal stop before a pause: /ˈbʌkɪʔ/.",
+            "In 'bucket of', the t becomes a flap and links to the next word: /ˈbʌkɪɾəv/."
+          ],
+          "intonationAndChunking": "In 'a BUCKet of WAter' the stresses fall on BUCK and WA. In 'BUCKet list' the main stress stays on BUCK.",
+          "keyDifference": "Use the short 'uh' of 'cup' in the first syllable, not the 'oo' of 'book'."
         },
-        "usageNotes": "⚠️ 海报标音 ['bukit] 把第一音节元音标成了 /u/，本卡按美式订正为 ˈbʌkɪt。pail 是近义词，美国人说 mop bucket（拖把桶）、paint bucket 都用 bucket。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bucket",
+              "explanation": "Plural 'buckets'. Takes 'of' for contents: 'a bucket of water', 'a bucket of ice'. Also a unit of quantity: 'a bucket of fried chicken'. Informal plural 'buckets' means a lot: 'It's raining buckets.' Derived noun: 'bucketful'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a driveway dips a sponge into a bright plastic bucket full of soapy water beside a car; medium shot at waist height, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌkɪʔ/"
       }
     },
     {
       "id": "02",
       "word": "hammer",
       "chinese": "锤子",
-      "ipa": "ˈhæmɚ",
+      "ipa": "/ˈhæmɚ/",
       "image": "vocab/common-tools/02.webp",
       "analysis": {
-        "sense": "A tool with a heavy metal head on a handle, used for hitting nails into wood.",
-        "definition": "A hand tool with a heavy head fixed to a handle, used for driving nails, breaking things, or shaping metal; the claw end of a claw hammer pulls nails out.",
-        "examples": [
-          "Tap the nail in gently with the hammer.",
-          "He hit his thumb with the hammer."
-        ],
-        "forms": [
-          "hammers"
-        ],
-        "wordFamily": [
-          {
-            "word": "hammer",
-            "pos": "verb",
-            "chinese": "用锤子敲；反复敲打"
-          },
-          {
-            "word": "claw hammer",
-            "pos": "noun",
-            "chinese": "羊角锤"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 hamor，日耳曼语族的同源词遍布北欧；石器时代的石锤一路演变成今天的钢头木柄。",
-        "mnemonic": "hammer 敲钉子：ham- 张大嘴 /hæm/，一锤一下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'hammer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；动词义『反复敲打、猛击』也很常用，如 hammer on the door。"
-        },
+        "translation": "锤子；榔头",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国五金店 claw hammer（羊角锤）是最常见的家用款。",
+          "explanation": "Yes — 'hammer' is the standard word in American English for this tool, used by everyone from homeowners to contractors.",
           "evidence": [
-            "美国工具区 claw hammer 是标配款式",
-            "hammer and nails 是固定搭配"
+            "American hardware stores label the common type a 'claw hammer'; larger ones are 'sledgehammers'.",
+            "The verb 'hammer' is common in news and sports writing: 'hammered by the storm', 'hammered out a deal'.",
+            "Identical in British English; informal American 'hammered' also means very drunk."
           ]
         },
+        "terms": [
+          {
+            "term": "hammer",
+            "chinese": "锤子；榔头",
+            "ipa": "/ˈhæmɚ/",
+            "originalMeaning": "A hand tool with a heavy metal head fixed across a handle, used to drive nails, break things, or shape metal; the common household claw hammer has a forked back for pulling nails.",
+            "synonyms": [
+              "claw hammer",
+              "mallet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hand me the hammer and a couple of nails so I can hang this picture.",
+              "He tapped the stuck lid with the handle of a hammer until it popped loose."
+            ],
+            "historicalEvolution": "From Old English 'hamor', a word shared across the Germanic languages; Old Norse 'hamarr' also meant a crag or stone, which suggests the earliest hammers were stone. The tool sense has been continuous since Old English."
+          },
+          {
+            "term": "hammer out",
+            "chinese": "敲定；（经反复商讨）达成",
+            "ipa": "/ˌhæmɚ ˈaʊt/",
+            "originalMeaning": "To reach an agreement, plan, or solution through long, hard discussion. Literally to shape metal by beating it. Common in news and business English.",
+            "synonyms": [
+              "work out",
+              "negotiate",
+              "thrash out"
+            ],
+            "antonyms": [
+              "break down",
+              "fall through"
+            ],
+            "examples": [
+              "The two sides spent all weekend hammering out the details of the contract.",
+              "We still need to hammer out who's driving and who's bringing food for the trip."
+            ],
+            "historicalEvolution": "From the blacksmith's work of beating hot metal into a finished shape. The figurative sense of producing something by steady effort developed in early modern English and is now mostly used of deals and agreements."
+          },
+          {
+            "term": "hammer home",
+            "chinese": "反复强调；使深入人心",
+            "ipa": "/ˌhæmɚ ˈhoʊm/",
+            "originalMeaning": "To make a point or message clearly understood by repeating or stressing it forcefully. Literally to drive a nail all the way in.",
+            "synonyms": [
+              "drive home",
+              "emphasize",
+              "stress"
+            ],
+            "antonyms": [
+              "play down",
+              "gloss over"
+            ],
+            "examples": [
+              "The coach kept hammering home the same message: protect the ball.",
+              "The ad campaign hammers home how much money you lose by not refinancing."
+            ],
+            "historicalEvolution": "From carpentry, where 'home' means fully into place, as in 'drive a nail home'. Applied to arguments and lessons since at least the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhæ mɚ",
-          "fastIpa": "ˈhæmɚ",
-          "notes": "重音在第一音节；ha 读 /hæ/ 张大嘴，词尾 -er 弱读成儿化的 /ɚ/。"
+          "slowIpa": "/ˈhæm.ɚ/",
+          "fastIpa": "/ˈhæmɚ/",
+          "carefulSpeakerGuide": "Two syllables: HAM-er. Stress the first syllable with the wide American 'a' of 'cat', and end with an r-colored vowel, not 'ah'.",
+          "fastSpeechFeatures": [
+            "The ending is a single r-colored schwa: /ɚ/, not /ə/ or /ɑ/.",
+            "In 'hammer out' the r links into the next vowel: /ˌhæmɚˈraʊt/."
+          ],
+          "intonationAndChunking": "In 'HAMmer out a DEAL' the main stresses fall on HAM and DEAL. Alone: HAMmer↘.",
+          "keyDifference": "Open the mouth wide for /æ/ and finish with a real American r, not 'HA-mah'."
         },
-        "usageNotes": "海报标音 ['hæmər] 方向对，本卡按美式把词尾写成儿化音 ˈhæmɚ。mallet 是木槌/橡皮槌（头大而软），和铁头的 hammer 不是一回事。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hammer",
+              "explanation": "Plural 'hammers'. Common compounds: 'claw hammer', 'sledgehammer', 'rubber mallet' (not 'rubber hammer' in shops). As a regular verb: hammer, hammered, hammering; 'hammer a nail into the wall', 'hammer on the door'. Informal adjective 'hammered' means very drunk."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's hands driving a nail into a wooden board with a steel claw hammer on a workbench, sawdust nearby; shallow depth of field, soft window light from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhæmɚ/"
       }
     },
     {
       "id": "03",
       "word": "screwdriver",
       "chinese": "螺丝刀",
-      "ipa": "ˈskruˌdraɪvɚ",
+      "ipa": "/ˈskruˌdraɪvɚ/",
       "image": "vocab/common-tools/03.webp",
       "analysis": {
-        "sense": "A tool with a flat or cross-shaped tip, used for turning screws.",
-        "definition": "A hand tool with a handle and a shaped tip that fits into the head of a screw so you can turn it in or out; flathead and Phillips are the two common tip types.",
-        "examples": [
-          "Use a Phillips screwdriver for these screws.",
-          "The screwdriver slipped and scratched the wood."
-        ],
-        "forms": [
-          "screwdrivers"
-        ],
-        "wordFamily": [
-          {
-            "word": "screw",
-            "pos": "noun",
-            "chinese": "螺丝"
-          },
-          {
-            "word": "drive",
-            "pos": "verb",
-            "chinese": "驱动；拧入"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "screw（螺丝）加 driver（驱动者）：字面就是『拧螺丝的家伙』；screw 本身经古法语而来，螺纹紧固件普及后这个复合词才流行。",
-        "mnemonic": "screw + driver：开车一样把螺丝『开』进去，就是螺丝刀。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'screwdriver' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；买的时候要分 flathead（平头/一字）和 Phillips（十字）。"
-        },
+        "translation": "螺丝刀；改锥",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；Phillips 是美国人发明的十字槽，Phillips screwdriver 在美国是固定说法。",
+          "explanation": "Yes — 'screwdriver' is the only everyday American word for this tool; the two common types are called 'Phillips' and 'flathead'.",
           "evidence": [
-            "美国工具套装标 flathead and Phillips screwdrivers",
-            "cordless screwdriver 指充电式电动螺丝刀"
+            "American toolkits and stores sell 'Phillips' and 'flathead' screwdrivers by those names.",
+            "British English uses the same word but tends to say 'cross-head' and 'flat-head' or 'slotted' for the tips.",
+            "'Screwdriver' is also an American cocktail of vodka and orange juice, so context decides."
           ]
         },
+        "terms": [
+          {
+            "term": "screwdriver",
+            "chinese": "螺丝刀；改锥",
+            "ipa": "/ˈskruˌdraɪvɚ/",
+            "originalMeaning": "A hand tool with a handle and a shaped metal tip that fits into the head of a screw so the screw can be turned in or out.",
+            "synonyms": [
+              "driver"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I need a small screwdriver to open the battery cover on this toy.",
+              "The cabinet door was loose, so she tightened the hinges with a screwdriver."
+            ],
+            "historicalEvolution": "A compound of 'screw' and 'driver', recorded from the late 1700s as screws became common fasteners. The cocktail sense appeared in the mid-1900s."
+          },
+          {
+            "term": "Phillips screwdriver",
+            "chinese": "十字螺丝刀",
+            "ipa": "/ˈfɪlɪps ˈskruˌdraɪvɚ/",
+            "originalMeaning": "A screwdriver with a cross-shaped tip that fits screws with a cross-shaped slot; the most common type in American homes.",
+            "synonyms": [
+              "cross-head screwdriver"
+            ],
+            "antonyms": [
+              "flathead screwdriver"
+            ],
+            "examples": [
+              "Most furniture kits only need a Phillips screwdriver and some patience.",
+              "Do you have a Phillips screwdriver? These screws have the little cross on top."
+            ],
+            "historicalEvolution": "Named after Henry F. Phillips, an American businessman who promoted the cross-recess screw design in the 1930s; it spread quickly through car manufacturing."
+          },
+          {
+            "term": "flathead screwdriver",
+            "chinese": "一字螺丝刀",
+            "ipa": "/ˈflætˌhɛd ˈskruˌdraɪvɚ/",
+            "originalMeaning": "A screwdriver with a single flat blade that fits screws with one straight slot; Americans also use it to pry open paint cans.",
+            "synonyms": [
+              "slotted screwdriver",
+              "flat-blade screwdriver"
+            ],
+            "antonyms": [
+              "Phillips screwdriver"
+            ],
+            "examples": [
+              "He used a flathead screwdriver to pop the lid off the paint can.",
+              "Old light-switch plates usually have slotted screws, so grab a flathead screwdriver."
+            ],
+            "historicalEvolution": "A descriptive American compound from 'flat' and 'head', used to distinguish the older single-slot type once Phillips screws became common in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskru ˌdraɪ vɚ",
-          "fastIpa": "ˈskruˌdraɪvɚ",
-          "notes": "主重音在 screw，driver 带次重音；screw 读 /skru/，dri 读 /draɪ/，词尾弱读 /vɚ/。"
+          "slowIpa": "/ˈskru.ˌdraɪ.vɚ/",
+          "fastIpa": "/ˈskruˌdraɪvɚ/",
+          "carefulSpeakerGuide": "Three syllables: SCREW-dry-ver. Main stress on SCREW, lighter stress on 'dry'. Start with a tight 'skr' cluster and no vowel between s and k; the middle consonant is a real v, not w.",
+          "fastSpeechFeatures": [
+            "The 'dr' cluster sounds close to 'jr': /dɹ/ with lip rounding.",
+            "The last syllable is an r-colored schwa: /vɚ/."
+          ],
+          "intonationAndChunking": "In 'a PHILlips SCREWdriver' both PHIL and SCREW are stressed, with the stronger fall on SCREW.",
+          "keyDifference": "Keep 'scr' as one cluster (not 'si-kru') and bite the lower lip for v in 'driver'."
         },
-        "usageNotes": "海报标音 ['skru:draiver] 用长音冒号和字母拼写，本卡按美式重标 ˈskruˌdraɪvɚ。⚠️ 同名鸡尾酒 screwdriver 是伏特加加橙汁，靠语境区分。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "screwdriver",
+              "explanation": "Written as one word. Plural 'screwdrivers'. Types go before it as modifiers: 'a Phillips screwdriver', 'a flathead screwdriver', 'a precision screwdriver set'. Do not say 'screw knife' or 'screw cutter'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man kneels beside a half-assembled bookshelf, turning a screw with a red-handled screwdriver; medium close-up, bright natural light in a modern apartment. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskruˌdraɪvɚ/"
       }
     },
     {
       "id": "04",
       "word": "mop",
       "chinese": "拖把",
-      "ipa": "mɑp",
+      "ipa": "/mɑp̚/",
       "image": "vocab/common-tools/04.webp",
       "analysis": {
-        "sense": "A tool with a long handle and a head of cloth or strings, used for washing floors.",
-        "definition": "A cleaning tool with a long handle and a head made of cloth strips, sponge, or microfiber, used wet to wash floors.",
-        "examples": [
-          "Wring out the mop before you start.",
-          "She mopped the kitchen floor after dinner."
-        ],
-        "forms": [
-          "mops"
-        ],
-        "wordFamily": [
-          {
-            "word": "mop",
-            "pos": "verb",
-            "chinese": "用拖把拖（地）"
-          },
-          {
-            "word": "mop bucket",
-            "pos": "noun",
-            "chinese": "拖把桶"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "可能源自拉丁语 mappa（布巾）：最早的拖把就是绑在长杆上的一块布，吸水擦地，原理几百年没变。",
-        "mnemonic": "mop 拖地：短短一个音节 /mɑp/，像拖把往地上一按。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'mop' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常词；动词 mop the floor 是固定搭配。"
-        },
+        "translation": "拖把",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市 spin mop（旋转拖把）、flat mop（平板拖把）都是货架上的常见说法。",
+          "explanation": "Yes — 'mop' is the everyday American word for the floor-washing tool and for the act of using it.",
           "evidence": [
-            "美国超市清洁区 spin mop 占一整排",
-            "mop and bucket 常成对出现"
+            "American stores sell 'string mops', 'sponge mops', and 'spray mops' by those names.",
+            "The verb is just as common: 'mop the floor', 'mop up the spill'.",
+            "Same word in British English; 'a mop of hair' (a thick messy head of hair) is shared too."
           ]
         },
+        "terms": [
+          {
+            "term": "mop",
+            "chinese": "拖把",
+            "ipa": "/mɑp/",
+            "originalMeaning": "A cleaning tool with a long handle and a head of cloth strips, sponge, or microfiber, dipped in water to wash floors.",
+            "synonyms": [
+              "floor mop",
+              "swab"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Someone spilled juice in the kitchen, so I grabbed the mop and a bucket.",
+              "The janitor pushed a wet mop down the hallway after the last class left."
+            ],
+            "historicalEvolution": "Recorded from the late 1400s as 'mappe', perhaps from Latin 'mappa' (napkin, cloth), though the link is uncertain. The verb 'to mop' followed in the 1700s."
+          },
+          {
+            "term": "mop up",
+            "chinese": "擦干净；收拾残局",
+            "ipa": "/ˌmɑp ˈʌp/",
+            "originalMeaning": "To wipe up liquid with a mop or cloth; figuratively, to deal with the last remaining parts of a problem or task.",
+            "synonyms": [
+              "wipe up",
+              "soak up",
+              "clean up"
+            ],
+            "antonyms": [
+              "spill"
+            ],
+            "examples": [
+              "Use paper towels to mop up the water before someone slips.",
+              "Firefighters stayed overnight to mop up the last hot spots."
+            ],
+            "historicalEvolution": "The literal sense of absorbing liquid came first; the figurative military and general sense of finishing off what remains appeared in the 20th century."
+          },
+          {
+            "term": "mop the floor with",
+            "chinese": "把……打得落花流水",
+            "ipa": "/ˈmɑp ðə ˈflɔr wɪð/",
+            "originalMeaning": "To defeat someone easily and completely in a game, contest, or argument; informal and mostly American.",
+            "synonyms": [
+              "crush",
+              "wipe the floor with",
+              "trounce"
+            ],
+            "antonyms": [
+              "lose to",
+              "be beaten by"
+            ],
+            "examples": [
+              "My little sister mopped the floor with me at Mario Kart last night.",
+              "The defending champions mopped the floor with their opponents in the first round."
+            ],
+            "historicalEvolution": "An informal American idiom recorded since the late 1800s, picturing the loser's body used to clean the floor. British English more often says 'wipe the floor with'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mɑp",
-          "fastIpa": "mɑp",
-          "notes": "单音节，元音是开口的 /ɑ/，嘴巴张大，不要读成 /moʊp/。"
+          "slowIpa": "/mɑp/",
+          "fastIpa": "/mɑp̚/",
+          "carefulSpeakerGuide": "One syllable: MAHP. Use the open American 'ah' of 'father', not the rounded 'aw' or 'oh'. Close the lips fully for the final p.",
+          "fastSpeechFeatures": [
+            "The final p is often unreleased before another consonant: /mɑp̚ ðə/.",
+            "In 'mop up' the p links into the vowel: /ˌmɑˈpʌp/."
+          ],
+          "intonationAndChunking": "In 'MOP it UP' the stresses fall on MOP and UP, with the fall on UP.",
+          "keyDifference": "Say American /ɑ/ (mouth open, lips unrounded) and actually close the lips for p."
         },
-        "usageNotes": "海报标音 [māp] 用长音符号标元音，本卡按美式写 mɑp。⚠️ 和 map（地图 /mæp/）只差元音：mop 是 /ɑ/，map 是 /æ/。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mop",
+              "explanation": "Plural 'mops'. As a verb, the p doubles: mop, mopped, mopping. Transitive: 'mop the floor', 'mop your brow'. 'A mop of hair' describes thick, untidy hair."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a bright kitchen mops a shiny tile floor with a cotton string mop beside a yellow bucket; wide shot from the doorway, morning sunlight through the window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mɑp̚/"
       }
     },
     {
       "id": "05",
       "word": "wrench",
       "chinese": "扳手",
-      "ipa": "rɛntʃ",
+      "ipa": "/rɛntʃ/",
       "image": "vocab/common-tools/05.webp",
       "analysis": {
-        "sense": "A metal tool used for gripping and turning nuts and bolts.",
-        "definition": "A hand tool with jaws that grip a nut or bolt so you can turn it tight or loose; an adjustable wrench fits many sizes.",
-        "examples": [
-          "Tighten the bolt with a wrench.",
-          "Hand me the adjustable wrench, please."
-        ],
-        "forms": [
-          "wrenches"
-        ],
-        "wordFamily": [
-          {
-            "word": "wrench",
-            "pos": "verb",
-            "chinese": "猛拧；扭伤"
-          },
-          {
-            "word": "adjustable wrench",
-            "pos": "noun",
-            "chinese": "活扳手"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 wrencan（扭转）：扳手的核心动作就是『拧』，词义从扭转动作落到扭转用的工具上。",
-        "mnemonic": "wrench 拧螺母：w 不发音，开口就是 /rɛntʃ/，像把螺母猛地一拧。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'wrench' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；adjustable wrench（活扳手）、socket wrench（套筒扳手）是美国五金店的常见分类。"
-        },
+        "translation": "扳手",
         "americanEnglish": {
           "status": "american",
-          "explanation": "wrench 是美式说法；英式英语里同一件工具叫 spanner，美国人基本不用 spanner。",
+          "explanation": "Yes — 'wrench' is the American word; British English calls most of these tools a 'spanner' and uses 'wrench' mainly for adjustable or pipe types.",
           "evidence": [
-            "美国五金店货架分类写 wrenches",
-            "英式 spanner 在美国工具区几乎见不到"
+            "American stores sell 'wrench sets', 'adjustable wrenches', and 'pipe wrenches'; 'spanner' sounds British to Americans.",
+            "The American idiom is 'throw a wrench in the works', where British English says 'spanner'.",
+            "The verb 'wrench' (to twist or pull violently) is shared by both varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "wrench",
+            "chinese": "扳手",
+            "ipa": "/rɛntʃ/",
+            "originalMeaning": "A hand tool with jaws or a shaped end that grips a nut or bolt so it can be turned tight or loose.",
+            "synonyms": [
+              "spanner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You'll need a wrench to loosen the bolts on that bike wheel.",
+              "The plumber tightened the pipe under the sink with a big red wrench."
+            ],
+            "historicalEvolution": "From Old English 'wrenc' (a twist, a trick) and 'wrencan' (to twist). The tool sense, a device for twisting nuts, appeared in the late 1700s."
+          },
+          {
+            "term": "throw a wrench in the works",
+            "chinese": "从中作梗；打乱计划",
+            "ipa": "/ˈθroʊ ə ˈrɛntʃ ɪn ðə ˈwɝks/",
+            "originalMeaning": "To cause a problem that disrupts a plan or process; informal American idiom, also 'throw a (monkey) wrench into' something.",
+            "synonyms": [
+              "derail",
+              "upset the apple cart",
+              "mess up"
+            ],
+            "antonyms": [
+              "smooth the way",
+              "facilitate"
+            ],
+            "examples": [
+              "The snowstorm threw a wrench in the works, and half the wedding guests couldn't fly in.",
+              "We were ready to launch until legal threw a wrench in the works."
+            ],
+            "historicalEvolution": "Pictures a tool dropped into running machinery. The American 'monkey wrench' version dates from the early 1900s; the British equivalent uses 'spanner'."
+          },
+          {
+            "term": "adjustable wrench",
+            "chinese": "活动扳手",
+            "ipa": "/əˈdʒʌstəbəl ˈrɛntʃ/",
+            "originalMeaning": "A wrench with a movable jaw, set by a small screw, so one tool fits nuts and bolts of many sizes.",
+            "synonyms": [
+              "crescent wrench",
+              "monkey wrench"
+            ],
+            "antonyms": [
+              "fixed wrench"
+            ],
+            "examples": [
+              "An adjustable wrench is the one tool every apartment toolkit should have.",
+              "He opened the adjustable wrench a little wider to fit the faucet nut."
+            ],
+            "historicalEvolution": "Adjustable wrenches were patented in the 1800s in Britain and the US. Americans often call one a 'Crescent wrench' after a well-known brand."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɛntʃ",
-          "fastIpa": "rɛntʃ",
-          "notes": "w 不发音；元音是 /ɛ/，结尾 /ntʃ/ 三个辅音连读，不要吞掉 t。"
+          "slowIpa": "/rɛntʃ/",
+          "fastIpa": "/rɛntʃ/",
+          "carefulSpeakerGuide": "One syllable: RENCH. The w is silent. Start with an American r (lips slightly rounded, tongue not touching), then short 'eh', and end with a clear 'nch'.",
+          "fastSpeechFeatures": [
+            "The written w is never pronounced: /rɛntʃ/, not /wrɛntʃ/.",
+            "A short t-like closure appears between n and sh: /ntʃ/."
+          ],
+          "intonationAndChunking": "In 'an adJUSTable WRENCH' the main stress falls on WRENCH. In 'throw a WRENCH in the WORKS' the stresses fall on WRENCH and WORKS.",
+          "keyDifference": "Do not pronounce the w, and use an American r rather than an l-like sound."
         },
-        "usageNotes": "海报标音 [rentʃ] 方向对，本卡按美式把元音写成 /ɛ/：rɛntʃ。⚠️ 英式说法 spanner 在美国不通用，去五金店要说 wrench。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "wrench",
+              "explanation": "Plural 'wrenches' (add -es after ch). Types go before it: 'adjustable wrench', 'pipe wrench', 'socket wrench', 'Allen wrench'. As a regular verb (wrenched, wrenching) it means to twist or pull hard: 'wrench a door open', 'wrench your knee'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a plumber lying under a kitchen sink turns a pipe fitting with a heavy steel wrench, a flashlight lighting the cabinet interior; close medium shot, warm practical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɛntʃ/"
       }
     },
     {
       "id": "06",
       "word": "broom",
       "chinese": "扫帚",
-      "ipa": "brum",
+      "ipa": "/brum/",
       "image": "vocab/common-tools/06.webp",
       "analysis": {
-        "sense": "A brush with a long handle, used for sweeping floors.",
-        "definition": "A long-handled brush with stiff bristles, used for sweeping dust and dirt off floors; a dustpan collects what it sweeps up.",
-        "examples": [
-          "Sweep the porch with the broom.",
-          "She grabbed a broom and dustpan to clean up the glass."
-        ],
-        "forms": [
-          "brooms"
-        ],
-        "wordFamily": [
-          {
-            "word": "broomstick",
-            "pos": "noun",
-            "chinese": "扫帚柄"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 brōm，本指金雀花这种灌木——早期的扫帚就是捆一把金雀花的枝条，植物名慢慢变成了工具名。",
-        "mnemonic": "broom 扫地：oo 读长音 /u/，扫帚一挥，灰尘全走。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'broom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常词；broom and dustpan（扫帚和簸箕）是固定搭配。"
-        },
+        "translation": "扫帚",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市 push broom 指推式大扫帚，angle broom 指斜角扫帚。",
+          "explanation": "Yes — 'broom' is the everyday American word for a long-handled sweeping brush, usually paired with a 'dustpan'.",
           "evidence": [
-            "美国超市清洁区 broom and dustpan 成套卖",
-            "push broom 是车库清扫的常见款"
+            "American stores sell 'brooms and dustpans' as a set; 'push brooms' are the wide garage and shop type.",
+            "A short hand brush is called a 'whisk broom' or 'hand broom' in American English.",
+            "Same word in British English; witches in American Halloween imagery ride a 'broomstick'."
           ]
         },
+        "terms": [
+          {
+            "term": "broom",
+            "chinese": "扫帚",
+            "ipa": "/brum/",
+            "originalMeaning": "A cleaning tool with a long handle and a head of stiff bristles or straw, used to sweep dust and dirt off a floor.",
+            "synonyms": [
+              "sweeper",
+              "besom"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you grab the broom and sweep up the broken glass?",
+              "She keeps a broom by the back door to clear leaves off the porch."
+            ],
+            "historicalEvolution": "From Old English 'brom', the name of a shrub with long, flexible twigs that were tied together to make sweepers. By Middle English the word named the sweeping tool itself."
+          },
+          {
+            "term": "push broom",
+            "chinese": "推式长扫帚",
+            "ipa": "/ˈpʊʃ ˌbrum/",
+            "originalMeaning": "A broom with a wide, flat head of bristles set at right angles to the handle, pushed forward to sweep garages, sidewalks, and shop floors; an American term.",
+            "synonyms": [
+              "shop broom",
+              "floor brush"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the party we used a push broom to clear confetti off the patio.",
+              "Workers ran push brooms across the gym floor between games."
+            ],
+            "historicalEvolution": "A 20th-century American compound describing how the tool is used: pushed rather than swept from side to side."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "brum",
-          "fastIpa": "brum",
-          "notes": "单音节，oo 读 /u/；也有人读 /brʊm/，两种都可接受。"
+          "slowIpa": "/brum/",
+          "fastIpa": "/brum/",
+          "carefulSpeakerGuide": "One syllable: BROOM, rhyming with 'room'. Start with a voiced b, then an American r with rounded lips, a long 'oo', and close the lips for m.",
+          "fastSpeechFeatures": [
+            "The b and r blend into one cluster with no vowel between them: /br/.",
+            "Before 'and dustpan', the m links forward: /ˈbrumən ˈdʌstpæn/."
+          ],
+          "intonationAndChunking": "In 'a BROOM and DUSTpan' the stresses fall on BROOM and DUST. In 'PUSH broom' the stress falls on PUSH.",
+          "keyDifference": "Don't insert a vowel between b and r ('buh-room'); say the cluster in one go."
         },
-        "usageNotes": "海报标音 [brum] 与美式一致，本卡保留 brum。扫的动作是 sweep，簸箕是 dustpan，三件套一起记。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "broom",
+              "explanation": "Plural 'brooms'. The handle is a 'broomstick' or 'broom handle'. The verb for using it is 'sweep', not 'broom': 'sweep the floor with a broom'. Common pairing: 'broom and dustpan'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage boy sweeps dirt from a wooden porch into a dustpan with a straw broom; medium shot, autumn leaves on the steps, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/brum/"
       }
     },
     {
       "id": "07",
       "word": "pliers",
       "chinese": "钳子",
-      "ipa": "ˈplaɪɚz",
+      "ipa": "/ˈplaɪɚz/",
       "image": "vocab/common-tools/07.webp",
       "analysis": {
-        "sense": "A tool with two handles and jaws, used for gripping, bending, or cutting wire.",
-        "definition": "A hand tool with two handles joined at a pivot and jaws at the end, used for gripping small objects, bending wire, or pulling nails; needle-nose pliers have long thin jaws.",
-        "examples": [
-          "Pull the nail out with pliers.",
-          "He bent the wire with a pair of pliers."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "needle-nose pliers",
-            "pos": "noun",
-            "chinese": "尖嘴钳"
-          },
-          {
-            "word": "ply",
-            "pos": "verb",
-            "chinese": "弯曲；使用（工具）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "来自 ply（弯曲）加 -er：字面是『用来弯东西的工具』，16 世纪起指这种双柄夹钳，法语 plier（弯曲）是同源词。",
-        "mnemonic": "pliers 夹东西：ply 是弯，钳子一夹一弯，词尾永远带 s。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'pliers' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；needle-nose pliers（尖嘴钳）、locking pliers（大力钳）是美国五金店常见分类。"
-        },
+        "translation": "钳子；老虎钳",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国工具套装里 pliers 是标配件，a pair of pliers 是固定说法。",
+          "explanation": "Yes — 'pliers' is the standard American word; specific types are named by their jaws, such as 'needle-nose pliers'.",
           "evidence": [
-            "美国工具套装清单里 pliers 与 wrench 并列",
-            "needle-nose pliers 是电工常用款"
+            "American stores sell 'slip-joint', 'needle-nose', and 'locking' pliers; Americans often call locking pliers by the brand name 'Vise-Grips'.",
+            "Americans say 'needle-nose pliers' where British English often says 'long-nose' or 'needle-nosed' pliers.",
+            "Used only in the plural form, as in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "pliers",
+            "chinese": "钳子；老虎钳",
+            "ipa": "/ˈplaɪɚz/",
+            "originalMeaning": "A hand tool with two handles joined at a pivot and jaws at the front, used to grip small objects, bend or cut wire, or pull things out.",
+            "synonyms": [
+              "pincers",
+              "grips"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use pliers to bend the end of the wire into a small hook.",
+              "He grabbed the pliers to pull the old nail out of the fence post."
+            ],
+            "historicalEvolution": "From the verb 'ply' in its old sense 'to bend', from French 'plier' and Latin 'plicare' (to fold). 'Pliers', tools for bending, is recorded from the 1500s."
+          },
+          {
+            "term": "a pair of pliers",
+            "chinese": "一把钳子",
+            "ipa": "/ə ˈpɛr əv ˈplaɪɚz/",
+            "originalMeaning": "One pliers tool; English counts tools with two joined parts using 'a pair of', so 'a plier' is non-standard.",
+            "synonyms": [
+              "some pliers"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you have a pair of pliers I could borrow for a minute?",
+              "I keep a pair of pliers in the glove compartment for emergencies."
+            ],
+            "historicalEvolution": "'A pair of' has counted two-part objects such as scissors, tongs, and trousers since Middle English, and pliers followed the same pattern."
+          },
+          {
+            "term": "needle-nose pliers",
+            "chinese": "尖嘴钳",
+            "ipa": "/ˈnidəlˌnoʊz ˈplaɪɚz/",
+            "originalMeaning": "Pliers with long, thin, pointed jaws for gripping in tight spaces and bending small wires; the usual American name.",
+            "synonyms": [
+              "long-nose pliers",
+              "needle-nosed pliers"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She uses needle-nose pliers to make her own earrings.",
+              "Reach in with needle-nose pliers and pull out the wire that fell behind the outlet."
+            ],
+            "historicalEvolution": "A descriptive 20th-century compound comparing the tool's long jaws to a needle."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈplaɪ ɚz",
-          "fastIpa": "ˈplaɪɚz",
-          "notes": "重音在第一音节；ply 读 /plaɪ/，词尾 -ers 弱读成儿化的 /ɚz/。"
+          "slowIpa": "/ˈplaɪ.ɚz/",
+          "fastIpa": "/ˈplaɪɚz/",
+          "carefulSpeakerGuide": "Two syllables: PLY-erz. Stress the first syllable; start with a tight 'pl' cluster, then the 'eye' diphthong, an r-colored vowel, and a voiced z at the end.",
+          "fastSpeechFeatures": [
+            "The two syllables run together, often sounding like one and a half: /ˈplaɪɚz/.",
+            "The final s is voiced: /z/, not /s/."
+          ],
+          "intonationAndChunking": "In 'a PAIR of PLIers' the stresses fall on PAIR and PLI; 'of' reduces to /əv/.",
+          "keyDifference": "Keep the l clear in 'pl' (not 'pr' or 'pu-l') and end with a buzzing z."
         },
-        "usageNotes": "海报标音 ['plaɪərz] 方向对，本卡按美式把词尾写成儿化音 ˈplaɪɚz。⚠️ pliers 永远带 s，按复数处理：一把钳子说 a pair of pliers，动词用 are。"
+        "grammar": {
+          "structure": "Plural-only noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "pliers",
+              "explanation": "Takes a plural verb: 'The pliers are in the drawer.' Count it with 'a pair of': 'a pair of pliers', 'two pairs of pliers'. 'A plier' is non-standard, but the singular form appears in compounds and modifiers: 'plier handles'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a jeweler's hands bending thin silver wire with needle-nose pliers over a wooden workbench; macro lens, shallow depth of field, warm desk-lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈplaɪɚz/"
       }
     },
     {
       "id": "08",
       "word": "rake",
       "chinese": "耙子",
-      "ipa": "reɪk",
+      "ipa": "/reɪk/",
       "image": "vocab/common-tools/08.webp",
       "analysis": {
-        "sense": "A garden tool with a long handle and teeth, used for gathering leaves or leveling soil.",
-        "definition": "A long-handled garden tool with a row of teeth at the end, used for gathering leaves and grass or smoothing soil.",
-        "examples": [
-          "Rake the leaves into a pile.",
-          "He leveled the soil with a rake."
-        ],
-        "forms": [
-          "rakes"
-        ],
-        "wordFamily": [
-          {
-            "word": "rake",
-            "pos": "verb",
-            "chinese": "耙；搂集"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 raca，与德语 Rechen 同源；几千年里形制没大变，就是长柄加一排齿。",
-        "mnemonic": "rake 耙落叶：/reɪk/ 一耙一搂，叶子成堆。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'rake' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "园艺日常词；秋天 rake leaves（耙落叶）是美国郊区家庭的固定活计。"
-        },
+        "translation": "耙子；草耙",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国园艺区 leaf rake（落叶耙）、garden rake（园艺耙）是常见分类。",
+          "explanation": "Yes — 'rake' is the everyday American word for the garden tool and for using it, especially in the fall chore of raking leaves.",
           "evidence": [
-            "美国秋季 leaf rake 摆在园艺区入口",
-            "rake the leaves 是秋天的高频搭配"
+            "'Raking leaves' is a standard American autumn chore and a common first job for teenagers.",
+            "Stores distinguish 'leaf rakes' (fan-shaped) from 'garden rakes' (short, stiff teeth).",
+            "The figurative 'rake in money' and 'rake someone over the coals' are common in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "rake",
+            "chinese": "耙子；草耙",
+            "ipa": "/reɪk/",
+            "originalMeaning": "A garden tool with a long handle and a row of teeth or tines at the end, used to gather leaves and grass or to smooth soil.",
+            "synonyms": [
+              "leaf rake",
+              "garden rake"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Every November we rake the leaves into a huge pile and the kids jump in it.",
+              "Use a garden rake to level the soil before you plant the seeds."
+            ],
+            "historicalEvolution": "From Old English 'raca', related to words in other Germanic languages for a tool that scrapes or gathers. The verb developed from the noun in Middle English."
+          },
+          {
+            "term": "rake in",
+            "chinese": "大把赚钱；捞进",
+            "ipa": "/ˌreɪk ˈɪn/",
+            "originalMeaning": "To earn or collect a large amount of money quickly and easily; informal.",
+            "synonyms": [
+              "bring in",
+              "make a killing",
+              "haul in"
+            ],
+            "antonyms": [
+              "lose",
+              "hemorrhage money"
+            ],
+            "examples": [
+              "That food truck rakes in thousands of dollars on game days.",
+              "The movie raked in over a hundred million dollars in its first weekend."
+            ],
+            "historicalEvolution": "From the image of pulling in a pile with a rake, as a casino dealer gathers chips. The money sense has been common since the 1800s."
+          },
+          {
+            "term": "rake someone over the coals",
+            "chinese": "严厉斥责某人",
+            "ipa": "/ˈreɪk ˌsʌmwʌn ˌoʊvɚ ðə ˈkoʊlz/",
+            "originalMeaning": "To criticize or scold someone severely; the usual American form of the British 'haul someone over the coals'.",
+            "synonyms": [
+              "chew out",
+              "tear into",
+              "reprimand"
+            ],
+            "antonyms": [
+              "praise",
+              "commend"
+            ],
+            "examples": [
+              "The senators raked the CEO over the coals during the hearing.",
+              "My boss raked me over the coals for missing the client call."
+            ],
+            "historicalEvolution": "From the older 'haul over the coals', which pictures someone dragged across burning coals as a punishment. American English shifted the verb to 'rake'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "reɪk",
-          "fastIpa": "reɪk",
-          "notes": "单音节，双元音 /eɪ/ 从 /e/ 滑向 /ɪ/，不要读成 /ræk/。"
+          "slowIpa": "/reɪk/",
+          "fastIpa": "/reɪk/",
+          "carefulSpeakerGuide": "One syllable: RAKE, rhyming with 'make'. Start with an American r, use the full 'ay' glide, and release a clear k at the end.",
+          "fastSpeechFeatures": [
+            "In 'rake in', the k links into the vowel: /ˌreɪˈkɪn/.",
+            "In 'raked', the ending is /kt/: /reɪkt/."
+          ],
+          "intonationAndChunking": "In 'RAKE the LEAVES' the stresses fall on RAKE and LEAVES. In 'RAKE it IN' the fall lands on IN.",
+          "keyDifference": "Start with r, not l ('lake'), and keep the 'ay' glide long."
         },
-        "usageNotes": "海报标音 [reik] 用 ei 拼双元音，本卡按标准 IPA 写 reɪk。动词 rake leaves 就是耙落叶，名词动词同形。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "rake",
+              "explanation": "Plural 'rakes'. As a regular verb: rake, raked, raking. Transitive: 'rake the leaves', 'rake the lawn'. Phrasal: 'rake up' (gather leaves; also bring up an unpleasant past matter), 'rake in' (earn a lot)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a father and young daughter rake orange and red autumn leaves into a big pile on a suburban lawn; wide shot, golden low sunlight through bare trees. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/reɪk/"
       }
     },
     {
       "id": "09",
       "word": "saw",
       "chinese": "锯子",
-      "ipa": "sɔ",
+      "ipa": "/sɑ/",
       "image": "vocab/common-tools/09.webp",
       "analysis": {
-        "sense": "A tool with a toothed blade, used for cutting wood or metal.",
-        "definition": "A cutting tool with a blade edged with sharp teeth; you move it back and forth, or a motor drives it, to cut wood, metal, or plastic.",
-        "examples": [
-          "Cut the board with a saw.",
-          "The saw blade is dull and needs replacing."
-        ],
-        "forms": [
-          "saws"
-        ],
-        "wordFamily": [
-          {
-            "word": "saw",
-            "pos": "verb",
-            "chinese": "锯"
-          },
-          {
-            "word": "chainsaw",
-            "pos": "noun",
-            "chinese": "电锯（链锯）"
-          },
-          {
-            "word": "sawdust",
-            "pos": "noun",
-            "chinese": "锯末"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 saga，与拉丁语 secare（切）同源；齿刃来回拉切的原理从青铜时代一直用到电锯。",
-        "mnemonic": "saw 锯木头：/sɔ/ 张口长音，像锯子来回拉的声响。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'saw' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；hand saw（手锯）、circular saw（圆锯）、chainsaw（链锯）按动力和形状分。"
-        },
+        "translation": "锯；锯子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国五金店 circular saw、table saw 是电动工具区的常见分类。",
+          "explanation": "Yes — 'saw' is the standard American word for the toothed cutting tool, both hand and power types.",
           "evidence": [
-            "美国工具区 saws 占一整面墙",
-            "sawdust 是木工车间的日常词"
+            "Hardware stores sell 'hand saws', 'hacksaws', 'circular saws', 'miter saws', and 'chainsaws'.",
+            "American past participle of the verb is usually 'sawed' ('sawed off'), while British English also uses 'sawn'.",
+            "Same noun in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "saw",
+            "chinese": "锯；锯子",
+            "ipa": "/sɔ/",
+            "originalMeaning": "A cutting tool with a thin blade edged with sharp teeth, moved back and forth by hand or driven by a motor to cut wood, metal, or plastic.",
+            "synonyms": [
+              "handsaw",
+              "hacksaw"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He used a saw to cut the boards for the new shelves.",
+              "The tree branch was too thick for the pruning saw, so we borrowed a chainsaw."
+            ],
+            "historicalEvolution": "From Old English 'sagu', from a Germanic root meaning 'to cut' that is related to Latin 'secare' (to cut). It is unrelated to 'saw', the past tense of 'see'."
+          },
+          {
+            "term": "saw off",
+            "chinese": "锯掉；锯下",
+            "ipa": "/ˌsɔ ˈɔf/",
+            "originalMeaning": "To remove a part from something by cutting it with a saw.",
+            "synonyms": [
+              "cut off",
+              "lop off"
+            ],
+            "antonyms": [
+              "attach"
+            ],
+            "examples": [
+              "We sawed off the dead branches before the storm.",
+              "The table was wobbly, so he sawed off half an inch from one leg."
+            ],
+            "historicalEvolution": "A regular combination of 'saw' with 'off' (removal); the adjective 'sawed-off', as in 'sawed-off shotgun', is an Americanism from the late 1800s."
+          },
+          {
+            "term": "saw through",
+            "chinese": "锯断；锯穿",
+            "ipa": "/ˌsɔ ˈθru/",
+            "originalMeaning": "To cut completely through something with a saw or a sawing motion.",
+            "synonyms": [
+              "cut through",
+              "sever"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It took twenty minutes to saw through the old metal lock.",
+              "The bread knife can saw through a crusty baguette without crushing it."
+            ],
+            "historicalEvolution": "A transparent verb-plus-particle combination, with 'through' marking cutting from one side to the other."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɔ",
-          "fastIpa": "sɔ",
-          "notes": "单音节，元音是开口的 /ɔ/，不要读成 /soʊ/；美国部分地区读 /sɑ/ 也可接受。"
+          "slowIpa": "/sɔ/",
+          "fastIpa": "/sɑ/",
+          "carefulSpeakerGuide": "One syllable: SAW. Many Americans say an open 'aw' with slightly rounded lips; many others say 'sah'. Both are fine. Do not add an r or a glide at the end.",
+          "fastSpeechFeatures": [
+            "Speakers with the cot-caught merger say /sɑ/, like 'sah'.",
+            "In 'saw off', a light glide can link the vowels: /ˌsɔ ˈwɔf/."
+          ],
+          "intonationAndChunking": "In 'SAW it OFF' the stresses fall on SAW and OFF, with the fall on OFF. In 'a CIRcular SAW' the main stress is on SAW.",
+          "keyDifference": "Keep it one pure vowel; don't say 'sow' or 'sore'."
         },
-        "usageNotes": "⚠️ 海报标音 [so:] 把元音标成了长 o，本卡按美式订正为 sɔ。注意 saw 也是 see 的过去式（看见了），靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun (also a verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "saw",
+              "explanation": "Plural 'saws'. As a verb: saw, sawed, sawed (American; British also 'sawn'), sawing. Do not confuse with 'saw', the past tense of 'see'. Common compounds: 'handsaw', 'hacksaw', 'chainsaw', 'circular saw', 'sawdust'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a carpenter in a garage workshop cuts a pine board clamped to sawhorses with a hand saw, sawdust falling; medium shot, natural light from an open garage door. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɑ/"
       }
     },
     {
       "id": "10",
       "word": "shovel",
       "chinese": "铲子",
-      "ipa": "ˈʃʌvəl",
+      "ipa": "/ˈʃʌvɫ̩/",
       "image": "vocab/common-tools/10.webp",
       "analysis": {
-        "sense": "A tool with a broad blade and a handle, used for digging and moving dirt or snow.",
-        "definition": "A tool with a broad, often curved blade on a long handle, used for digging holes and lifting or moving dirt, sand, or snow.",
-        "examples": [
-          "Dig a hole with the shovel.",
-          "He shoveled snow off the driveway."
-        ],
-        "forms": [
-          "shovels"
-        ],
-        "wordFamily": [
-          {
-            "word": "shovel",
-            "pos": "verb",
-            "chinese": "铲；用铲子挖"
-          },
-          {
-            "word": "snow shovel",
-            "pos": "noun",
-            "chinese": "雪铲"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 scofl，与 shove（推）同源：铲的动作就是把刃口推进土里再抬起来，词根里藏着这个动作。",
-        "mnemonic": "shovel 铲土：shove 是推，把铲子推进土里就是 shovel。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'shovel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；冬天 snow shovel（雪铲）、shovel snow（铲雪）是美国北方的高频说法。"
-        },
+        "translation": "铁锹；铲子",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国冬季 snow shovel 是超市门口的季节性标配。",
+          "status": "american",
+          "explanation": "Yes — Americans use 'shovel' for nearly every long-handled digging or scooping tool, including the flat-bladed 'spade' that British gardeners keep separate.",
           "evidence": [
-            "美国北方冬天家家备 snow shovel",
-            "shovel the driveway 是雪后固定搭配"
+            "American stores sell 'snow shovels', 'garden shovels', and 'round-point shovels'; 'spade' is used mainly for the flat, square type.",
+            "British English uses 'spade' for the everyday digging tool and 'shovel' for scooping loose material.",
+            "'Shovel snow' is an everyday American winter chore."
           ]
         },
+        "terms": [
+          {
+            "term": "shovel",
+            "chinese": "铁锹；铲子",
+            "ipa": "/ˈʃʌvəl/",
+            "originalMeaning": "A tool with a broad, usually curved blade on a long handle, used to dig holes or to lift and move dirt, sand, gravel, or snow.",
+            "synonyms": [
+              "spade",
+              "scoop"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We need a shovel to dig a hole for the new tree.",
+              "Keep a small shovel in your trunk in case you get stuck in the snow."
+            ],
+            "historicalEvolution": "From Old English 'scofl', related to 'scufan' (to shove, push). The tool is literally something that pushes material along."
+          },
+          {
+            "term": "shovel snow",
+            "chinese": "铲雪",
+            "ipa": "/ˌʃʌvəl ˈsnoʊ/",
+            "originalMeaning": "To clear snow from a driveway, sidewalk, or path with a shovel; a routine winter task in much of the northern US.",
+            "synonyms": [
+              "clear snow",
+              "dig out"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I spent an hour shoveling snow before I could even get the car out.",
+              "Neighbors pay the kid down the street twenty dollars to shovel snow off their sidewalk."
+            ],
+            "historicalEvolution": "A straightforward verb-object collocation; 'snow shovel' as a named tool is recorded in American English since the 1800s."
+          },
+          {
+            "term": "shovel-ready",
+            "chinese": "可立即动工的",
+            "ipa": "/ˈʃʌvəl ˌrɛdi/",
+            "originalMeaning": "Of a construction or infrastructure project: fully planned and approved, so work can start immediately once money is available; American political and business jargon.",
+            "synonyms": [
+              "ready to go",
+              "shovel-worthy"
+            ],
+            "antonyms": [
+              "on the drawing board",
+              "in the planning stage"
+            ],
+            "examples": [
+              "The governor says the state has dozens of shovel-ready road projects.",
+              "Investors want a shovel-ready site, not a field that still needs permits."
+            ],
+            "historicalEvolution": "Used in American planning and real-estate jargon from the late 20th century, and widely popularized in news coverage of the 2009 federal stimulus package."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃʌ vəl",
-          "fastIpa": "ˈʃʌvəl",
-          "notes": "重音在第一音节；sho 读 /ʃʌ/，词尾 -vel 弱读 /vəl/，不要读成 /ʃoʊvəl/。"
+          "slowIpa": "/ˈʃʌv.əl/",
+          "fastIpa": "/ˈʃʌvɫ̩/",
+          "carefulSpeakerGuide": "Two syllables: SHUV-ul. Stress the first syllable with the 'uh' of 'cup'. The middle consonant is a voiced v (top teeth on lower lip), and the ending is a dark l.",
+          "fastSpeechFeatures": [
+            "The final syllable is often a syllabic dark l: /vɫ̩/.",
+            "In 'shoveling', it can shrink to two syllables: /ˈʃʌvlɪŋ/."
+          ],
+          "intonationAndChunking": "In 'SHOVel the SNOW' the stresses fall on SHOV and SNOW, with the fall on SNOW.",
+          "keyDifference": "Use a real v, not w or f, and end with a dark l, not 'shovo'."
         },
-        "usageNotes": "⚠️ 海报标音字形失真（ʃ 和 ə 都写成了别的样子），本卡按美式重标 ˈʃʌvəl。spade 是尖头铁锹（挖土用），shovel 刃更宽、更适合铲雪铲沙。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "shovel",
+              "explanation": "Plural 'shovels'. As a regular verb: shovel, shoveled, shoveling in American spelling (British doubles the l: 'shovelled'). 'Shovel food into your mouth' means eat fast and greedily. Amount: 'a shovelful of dirt'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a winter coat and knit hat clears fresh snow from a suburban driveway with a wide snow shovel; wide shot, gray morning light, snow-covered houses behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃʌvɫ̩/"
       }
     },
     {
       "id": "11",
       "word": "drill",
       "chinese": "电钻",
-      "ipa": "drɪl",
+      "ipa": "/dɹɪɫ/",
       "image": "vocab/common-tools/11.webp",
       "analysis": {
-        "sense": "A power tool that spins a bit to make holes in wood, metal, or walls.",
-        "definition": "A tool, usually electric and cordless today, that spins a drill bit at high speed to bore holes or drive screws.",
-        "examples": [
-          "Drill a hole in the wall for the shelf.",
-          "The cordless drill ran out of battery."
-        ],
-        "forms": [
-          "drills"
-        ],
-        "wordFamily": [
-          {
-            "word": "drill",
-            "pos": "verb",
-            "chinese": "钻（孔）；训练"
-          },
-          {
-            "word": "drill bit",
-            "pos": "noun",
-            "chinese": "钻头"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "经荷兰语 drillen（钻孔）进入英语，本指旋转钻孔的动作；电钻普及后，drill 默认指电动款，手动款要加 hand 说明。",
-        "mnemonic": "drill 钻孔：/drɪl/ 短促有力，像钻头一下扎进去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'drill' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；cordless drill（充电电钻）是美国家庭工具箱的标配，drill bit 是钻头。"
-        },
+        "translation": "电钻；钻",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国五金店 cordless drill 是销量最大的电动工具之一。",
+          "explanation": "Yes — 'drill' is the everyday American word; most people mean a cordless power drill, which also drives screws.",
           "evidence": [
-            "美国工具区 cordless drill 成排陈列",
-            "drill bit 按材质分 wood/metal/masonry"
+            "American stores sell 'cordless drills' and 'drill/driver kits'; 'power drill' is the general term.",
+            "The bit that cuts the hole is a 'drill bit', a fixed American collocation.",
+            "The same word also means a practice routine ('fire drill'), so context sets the sense."
           ]
         },
+        "terms": [
+          {
+            "term": "drill",
+            "chinese": "电钻；钻",
+            "ipa": "/drɪl/",
+            "originalMeaning": "A tool, usually electric and often cordless today, that spins a sharp bit at high speed to bore holes in wood, metal, or walls, or to drive screws.",
+            "synonyms": [
+              "power drill",
+              "driver"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I borrowed my neighbor's drill to put up the curtain rods.",
+              "The dentist's drill is the sound every kid dreads."
+            ],
+            "historicalEvolution": "From Dutch 'drillen' (to bore, turn round), borrowed in the 1600s. The sense of military practice comes from the same verb, through the idea of turning soldiers round in formation."
+          },
+          {
+            "term": "drill bit",
+            "chinese": "钻头",
+            "ipa": "/ˈdrɪl ˌbɪt/",
+            "originalMeaning": "The removable spiral cutting piece that fits into a drill and actually cuts the hole.",
+            "synonyms": [
+              "bit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You'll need a masonry drill bit to get through the brick.",
+              "The drill bit snapped halfway through the metal plate."
+            ],
+            "historicalEvolution": "'Bit' meant the biting or cutting part of a tool from the 1500s; 'drill bit' became the standard term with power tools in the 20th century."
+          },
+          {
+            "term": "drill down",
+            "chinese": "深入研究；逐层细查",
+            "ipa": "/ˌdrɪl ˈdaʊn/",
+            "originalMeaning": "To examine something in more and more detail, moving from a general view to specific data; common in business and tech speech.",
+            "synonyms": [
+              "dig deeper",
+              "zero in",
+              "delve into"
+            ],
+            "antonyms": [
+              "skim",
+              "zoom out"
+            ],
+            "examples": [
+              "Let's drill down into the sales numbers for the West Coast stores.",
+              "The dashboard lets you drill down from yearly totals to individual orders."
+            ],
+            "historicalEvolution": "From computing and data analysis in the late 20th century, picturing a drill going deeper into layers of information."
+          },
+          {
+            "term": "drill into",
+            "chinese": "反复灌输",
+            "ipa": "/ˌdrɪl ˈɪntu/",
+            "originalMeaning": "To teach something to someone by constant repetition until they remember it automatically; usually 'drill something into someone'.",
+            "synonyms": [
+              "instill",
+              "drum into",
+              "hammer home"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My parents drilled it into me to always say thank you.",
+              "Safety rules are drilled into every new employee during training."
+            ],
+            "historicalEvolution": "From the 'practice' sense of drill, as soldiers are trained by repetition, combined with the image of boring into something."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "drɪl",
-          "fastIpa": "drɪl",
-          "notes": "单音节，元音是短促的 /ɪ/，不要读成 /draɪl/。"
+          "slowIpa": "/drɪl/",
+          "fastIpa": "/dɹɪɫ/",
+          "carefulSpeakerGuide": "One syllable: DRILL. Short 'ih' as in 'sit', not 'ee'. The 'dr' blend often sounds close to 'jr', and the final l is dark, with the back of the tongue raised.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /ɫ/.",
+            "In 'drill it', the l links into the next vowel: /ˈdrɪlɪt/."
+          ],
+          "intonationAndChunking": "In 'DRILL a HOLE' the stresses fall on DRILL and HOLE. In 'DRILL bit' the stress falls on DRILL.",
+          "keyDifference": "Keep the vowel short ('drill', not 'dreel') and finish the dark l instead of dropping it."
         },
-        "usageNotes": "⚠️ 海报标音 [drrl] 缺了元音，本卡按美式订正为 drɪl。drill 还有『演习、训练』义（fire drill 消防演习），靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "drill",
+              "explanation": "Plural 'drills'. As a regular verb: drill, drilled, drilling; 'drill a hole in the wall', 'drill through the concrete', 'drill for oil'. Also means practice: 'fire drill', 'run drills'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman on a step ladder drills a hole in a white living-room wall with a cordless power drill, a curtain rod resting on the sofa below; medium shot, bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɹɪɫ/"
       }
     },
     {
       "id": "12",
       "word": "axe",
       "chinese": "斧头",
-      "ipa": "æks",
+      "ipa": "/æks/",
       "image": "vocab/common-tools/12.webp",
       "analysis": {
-        "sense": "A tool with a heavy blade on a handle, used for chopping wood.",
-        "definition": "A tool with a sharp, heavy blade fixed to a handle, used for chopping wood and splitting logs; a smaller one-handed version is a hatchet.",
-        "examples": [
-          "Chop firewood with an axe.",
-          "The axe split the log in one swing."
-        ],
-        "forms": [
-          "axes"
-        ],
-        "wordFamily": [
-          {
-            "word": "ax",
-            "pos": "noun",
-            "chinese": "斧头（美式常见拼法）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 æx，日耳曼语族同源词遍布欧洲；石斧是人类最古老的工具之一，形制几千年基本没变。",
-        "mnemonic": "axe 劈柴：/æks/ 张大嘴，一斧下去木头裂开。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'axe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；露营劈柴、壁炉备柴都用它，小号的叫 hatchet。"
-        },
+        "translation": "斧头；斧子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国更常见的拼写是 ax，axe 也完全可接受，两者读音相同。",
+          "explanation": "Yes — the word is standard in American English; both spellings occur, with 'ax' the traditional American spelling and 'axe' now common in American stores and media.",
           "evidence": [
-            "美国户外店货架多标 ax 或 axe",
-            "axe throwing（掷斧）是美国流行的娱乐项目"
+            "Merriam-Webster lists 'ax' first, but product listings, games, and news often use 'axe'.",
+            "A small one-handed version is a 'hatchet' in American English.",
+            "Figurative uses are common in American news: 'get the axe' (be fired), 'axe a program'."
           ]
         },
+        "terms": [
+          {
+            "term": "axe",
+            "chinese": "斧头；斧子",
+            "ipa": "/æks/",
+            "originalMeaning": "A tool with a heavy, sharp blade fixed to a long handle, used to chop wood and split logs.",
+            "synonyms": [
+              "ax",
+              "hatchet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He split enough firewood with his axe to last the whole weekend.",
+              "Firefighters used an axe to break through the locked door."
+            ],
+            "historicalEvolution": "From Old English 'æx', a Germanic word with relatives in Greek and Latin. Both spellings have existed for centuries; American usage long favored 'ax' while British settled on 'axe'."
+          },
+          {
+            "term": "get the axe",
+            "chinese": "被解雇；被砍掉",
+            "ipa": "/ˌɡɛt ði ˈæks/",
+            "originalMeaning": "To be fired from a job, or of a program or show, to be cancelled; informal.",
+            "synonyms": [
+              "get fired",
+              "get the boot",
+              "be let go"
+            ],
+            "antonyms": [
+              "get hired",
+              "be renewed"
+            ],
+            "examples": [
+              "Three managers got the axe after the merger.",
+              "Our favorite sitcom got the axe after just one season."
+            ],
+            "historicalEvolution": "A 20th-century figurative use picturing a job or project cut off as if by an axe; the verb 'axe' (to cut, cancel) developed alongside it."
+          },
+          {
+            "term": "have an axe to grind",
+            "chinese": "别有用心；另有私心",
+            "ipa": "/ˈhæv ən ˈæks tə ˈɡraɪnd/",
+            "originalMeaning": "To have a private reason, often a grievance or selfish motive, for taking a position or criticizing someone.",
+            "synonyms": [
+              "have an agenda",
+              "have an ulterior motive",
+              "hold a grudge"
+            ],
+            "antonyms": [
+              "be impartial",
+              "be neutral"
+            ],
+            "examples": [
+              "Take his review with a grain of salt; he has an axe to grind with that restaurant.",
+              "The reporter insisted she had no axe to grind and was just following the facts."
+            ],
+            "historicalEvolution": "American in origin, from the early 1800s; it is usually traced to a story about a man who flatters a boy into turning the grindstone to sharpen his axe. The tale's exact author is debated."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "æks",
-          "fastIpa": "æks",
-          "notes": "单音节，元音是 /æ/ 张大嘴，结尾 /ks/ 两个辅音都要读出来。"
+          "slowIpa": "/æks/",
+          "fastIpa": "/æks/",
+          "carefulSpeakerGuide": "One syllable: AKS, same sound as 'acts' without the t. Use the wide 'a' of 'cat', then a crisp 'ks'. The final e in 'axe' is silent.",
+          "fastSpeechFeatures": [
+            "Before a vowel, 'the' becomes /ði/: 'the axe' /ði ˈæks/.",
+            "In 'axe to grind', the s links into a reduced 'to': /ˈæks tə ˈɡraɪnd/."
+          ],
+          "intonationAndChunking": "In 'an AXE to GRIND' the stresses fall on AXE and GRIND, with the fall on GRIND.",
+          "keyDifference": "Use /æ/ (wide mouth), not 'eks', and pronounce both k and s."
         },
-        "usageNotes": "⚠️ 海报标音 [æaks] 把元音写重了，本卡按美式订正为 æks。美国拼写 ax 更常见，海报的 axe 拼法同样正确。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "axe",
+              "explanation": "Plural 'axes' /ˈæksɪz/, the same spelling as the plural of 'axis' but pronounced differently. As a regular verb (axed, axing) it means to cut or cancel suddenly: 'The company axed 200 jobs.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a flannel shirt splits a log on a tree stump with a raised axe outside a cabin, wood chips in the air; medium-wide shot, crisp autumn morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/æks/"
       }
     },
     {
       "id": "13",
       "word": "level",
       "chinese": "水平仪",
-      "ipa": "ˈlɛvəl",
+      "ipa": "/ˈlɛvɫ̩/",
       "image": "vocab/common-tools/13.webp",
       "analysis": {
-        "sense": "A tool with a bubble in liquid, used to check whether a surface is flat and horizontal.",
-        "definition": "A straight bar with a sealed vial of liquid and an air bubble; when the bubble sits between the lines, the surface is perfectly horizontal or vertical.",
-        "examples": [
-          "Check the shelf with a level before you drill.",
-          "The picture frame isn't level."
-        ],
-        "forms": [
-          "levels"
-        ],
-        "wordFamily": [
-          {
-            "word": "level",
-            "pos": "adjective",
-            "chinese": "水平的；平的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "经古法语 livel 源自拉丁语 libella（小天平）：水平仪的祖先是水准器，核心都是『找平』，词义从平引申到级别。",
-        "mnemonic": "level 找平：气泡居中就是 level，画面歪了也说 not level。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'level' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "装修日常词；形容词义『水平的』同样高频，如 Is the shelf level?"
-        },
+        "translation": "水平仪",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；英式也说 spirit level，美国货架和口语里 level 就够了。",
+          "status": "american",
+          "explanation": "Yes — Americans call this tool simply a 'level' (or 'bubble level'); British English usually says 'spirit level'.",
           "evidence": [
-            "美国工具区 torpedo level 是常见小款",
-            "Is it level? 是挂画时的固定问句"
+            "American hardware stores sell 'levels', 'torpedo levels', and 'laser levels'.",
+            "'Spirit level' is understood in the US but sounds British or technical.",
+            "Common DIY phrasing: 'Check it with a level before you drill.'"
           ]
         },
+        "terms": [
+          {
+            "term": "level",
+            "chinese": "水平仪",
+            "ipa": "/ˈlɛvəl/",
+            "originalMeaning": "A straight tool holding a sealed vial of liquid with an air bubble; when the bubble rests between the marks, the surface is exactly horizontal or vertical.",
+            "synonyms": [
+              "spirit level",
+              "bubble level"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put a level on top of the shelf before you tighten the screws.",
+              "The picture looked crooked, so she checked it with a level."
+            ],
+            "historicalEvolution": "From Old French 'livel', from Latin 'libella' (a balance, a mason's level), a diminutive of 'libra' (scales). The tool sense is the original one; 'level' meaning flat or a rank developed from it."
+          },
+          {
+            "term": "bubble level",
+            "chinese": "气泡水平仪",
+            "ipa": "/ˈbʌbəl ˌlɛvəl/",
+            "originalMeaning": "A level that uses an air bubble in liquid to show whether a surface is flat; used to distinguish it from laser or digital levels.",
+            "synonyms": [
+              "spirit level",
+              "carpenter's level"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a free bubble level app on your phone if you don't have the real thing.",
+              "He set a bubble level on the washing machine to see why it shook."
+            ],
+            "historicalEvolution": "A descriptive compound naming the air bubble that does the measuring; the instrument itself dates from the 1600s."
+          },
+          {
+            "term": "on the level",
+            "chinese": "诚实的；正当的",
+            "ipa": "/ɑn ðə ˈlɛvəl/",
+            "originalMeaning": "Honest and sincere, not a trick or scam; informal and slightly old-fashioned, often in questions.",
+            "synonyms": [
+              "legit",
+              "aboveboard",
+              "honest"
+            ],
+            "antonyms": [
+              "shady",
+              "crooked",
+              "a scam"
+            ],
+            "examples": [
+              "Is this job offer on the level, or is it one of those scams?",
+              "I promise I'm on the level; I really did find your wallet on the bus."
+            ],
+            "historicalEvolution": "American slang from the late 1800s; the origin is uncertain, but it likely draws on the level as a symbol of fairness and straightness, as in Freemasonry."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɛ vəl",
-          "fastIpa": "ˈlɛvəl",
-          "notes": "重音在第一音节；le 读 /lɛ/，词尾 -vel 弱读 /vəl/，两个音节不要读成一个。"
+          "slowIpa": "/ˈlɛv.əl/",
+          "fastIpa": "/ˈlɛvɫ̩/",
+          "carefulSpeakerGuide": "Two syllables: LEV-ul. Stress the first syllable with a short 'eh'. Use a clear l at the start, a real v, and a dark l at the end.",
+          "fastSpeechFeatures": [
+            "The second syllable is often a syllabic dark l: /vɫ̩/.",
+            "The two l sounds differ: light at the start, dark at the end."
+          ],
+          "intonationAndChunking": "In 'CHECK it with a LEVel' the stresses fall on CHECK and LEV. In 'on the LEVel' only LEV is stressed.",
+          "keyDifference": "Make v with the teeth on the lip, and don't end with an 'o' sound ('levo')."
         },
-        "usageNotes": "海报标音 ['level] 用字母拼写，本卡按美式重标 ˈlɛvəl。level 还有『水平、级别』义（sea level 海平面），靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "level",
+              "explanation": "Plural 'levels'. Types: 'torpedo level', 'laser level', 'bubble level'. The same word is an adjective ('a level surface') and a verb ('level the ground'; American spelling 'leveled', British 'levelled')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a yellow bubble level resting on a wooden shelf being mounted on a wall, the air bubble centered between the marks; a hand steadies the shelf, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛvɫ̩/"
       }
     },
     {
       "id": "14",
       "word": "knife",
       "chinese": "刀",
-      "ipa": "naɪf",
+      "ipa": "/naɪf/",
       "image": "vocab/common-tools/14.webp",
       "analysis": {
-        "sense": "A tool with a sharp blade, used for cutting food in the kitchen or materials as a utility tool.",
-        "definition": "A tool with a sharp metal blade fixed to a handle, used for cutting; in the kitchen larger versions chop and slice, and as a tool a utility knife or pocket knife cuts boxes, rope, and other materials.",
-        "examples": [
-          "Use a sharp knife to slice the bread.",
-          "Keep a utility knife in the toolbox for opening boxes."
-        ],
-        "forms": [
-          "knives"
-        ],
-        "wordFamily": [
-          {
-            "word": "knife",
-            "pos": "verb",
-            "chinese": "用刀刺；用刀切"
-          },
-          {
-            "word": "penknife",
-            "pos": "noun",
-            "chinese": "小折刀"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "knight"
-        ],
-        "history": "源自古英语 cnīf，k 在中古英语里还发音，后来在词首辅音丛里脱落，只剩拼写。复数 knives 的 f 变 v 是古英语浊化的遗留，和 wife→wives 同一规律。",
-        "mnemonic": "knife 的 k 是哑巴：只写不读，开口就是 /naɪf/；复数 f 变 v 成 knives。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'knife' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "厨房与工具日常词；chef's knife、steak knife 是厨房分类，utility knife（美工刀）、pocket knife（折叠小刀）是工具分类。"
-        },
+        "translation": "刀；小刀",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；knife and fork 是固定搭配。",
+          "explanation": "Yes — 'knife' is the general American word; Americans name the tool kind by type, especially 'utility knife' and 'pocketknife'.",
           "evidence": [
-            "美国餐桌 knife and fork 是固定搭配",
-            "steak knife 是美国牛排馆标配说法"
+            "The retractable box cutter is a 'utility knife' or 'box cutter' in the US; British English often says 'Stanley knife'.",
+            "Kitchen types are named in American stores as 'chef's knife', 'paring knife', 'bread knife'.",
+            "Same basic word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "knife",
+            "chinese": "刀；小刀",
+            "ipa": "/naɪf/",
+            "originalMeaning": "A tool with a sharp metal blade fixed to a handle, used for cutting; as a workshop tool, it cuts boxes, rope, tape, and similar materials.",
+            "synonyms": [
+              "blade",
+              "cutter"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use a knife to open the box, but be careful not to cut what's inside.",
+              "He always carries a small knife on camping trips."
+            ],
+            "historicalEvolution": "From late Old English 'cnif', borrowed from Old Norse 'knifr'. The k was pronounced until the 1600s and remains in the spelling."
+          },
+          {
+            "term": "utility knife",
+            "chinese": "美工刀",
+            "ipa": "/juˈtɪləti ˌnaɪf/",
+            "originalMeaning": "A small knife with a short, replaceable, often retractable blade, used to cut cardboard, carpet, drywall, and similar materials; the usual American name.",
+            "synonyms": [
+              "box cutter",
+              "Stanley knife"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Score the drywall with a utility knife and it snaps cleanly.",
+              "Keep the utility knife in the drawer so the kids can't reach it."
+            ],
+            "historicalEvolution": "'Utility' meaning usefulness for everyday tasks gave the name in the 20th century; the British 'Stanley knife' comes from a tool company's brand name."
+          },
+          {
+            "term": "pocketknife",
+            "chinese": "折叠刀；小折刀",
+            "ipa": "/ˈpɑkɪtˌnaɪf/",
+            "originalMeaning": "A small knife with one or more blades that fold into the handle so it can be carried in a pocket.",
+            "synonyms": [
+              "folding knife",
+              "penknife",
+              "jackknife"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandfather gave me my first pocketknife when I joined the Scouts.",
+              "You can't bring a pocketknife through airport security."
+            ],
+            "historicalEvolution": "A compound of 'pocket' and 'knife' recorded since the 1700s; often written as two words or with a hyphen."
+          },
+          {
+            "term": "go under the knife",
+            "chinese": "接受手术；动手术",
+            "ipa": "/ˈɡoʊ ˌʌndɚ ðə ˈnaɪf/",
+            "originalMeaning": "To have a surgical operation, especially a serious one or cosmetic surgery; informal.",
+            "synonyms": [
+              "have surgery",
+              "be operated on"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The quarterback will go under the knife next week to repair his knee.",
+              "She swore she'd never go under the knife just to look younger."
+            ],
+            "historicalEvolution": "From the surgeon's scalpel; the phrase has been used for undergoing surgery since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "naɪf",
-          "fastIpa": "naɪf",
-          "notes": "k 不发音；ai 是双元音 /aɪ/，从 /ɑ/ 滑向 /ɪ/。"
+          "slowIpa": "/naɪf/",
+          "fastIpa": "/naɪf/",
+          "carefulSpeakerGuide": "One syllable: NIFE, rhyming with 'life'. The k is silent. Use the 'eye' diphthong and end with a clear f, not a vowel.",
+          "fastSpeechFeatures": [
+            "The k is never pronounced: /naɪf/.",
+            "The plural changes f to v: 'knives' /naɪvz/."
+          ],
+          "intonationAndChunking": "In 'a uTILity knife' the main stress falls on TIL, with 'knife' lighter. In 'go under the KNIFE' the fall lands on KNIFE.",
+          "keyDifference": "Drop the k completely and say 'knives' with a v."
         },
-        "usageNotes": "海报标音 [naif] 用 ai 拼双元音，本卡按标准 IPA 重标 naɪf。⚠️ 复数是 knives 不是 knifes。knight（骑士）与 knife 近音，两个词的 k 都不发音。工具语境里 utility knife 是美工刀/工具刀，pocket knife 是折叠小刀。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Irregular plural",
+              "excerpt": "knife",
+              "explanation": "Plural 'knives' (f becomes v, like 'life/lives', 'wife/wives'). As a verb, 'knife' means to stab: knifed, knifing. Kitchen types: 'chef's knife', 'paring knife', 'bread knife', 'steak knife'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man slices open the tape on a cardboard moving box with a retractable utility knife on a hardwood floor; close medium shot from above, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/naɪf/"
       }
     },
     {
       "id": "15",
       "word": "tape measure",
       "chinese": "卷尺",
-      "ipa": "ˈteɪp ˌmɛʒɚ",
+      "ipa": "/ˈteɪp̚ mɛʒɚ/",
       "image": "vocab/common-tools/15.webp",
       "analysis": {
-        "sense": "A flexible ruler that rolls up into a case, used for measuring length.",
-        "definition": "A long flexible strip marked with measurements that winds back into a small case; you pull it out to measure rooms, boards, or furniture.",
-        "examples": [
-          "Measure the wall with a tape measure.",
-          "The tape measure snapped back into its case."
-        ],
-        "forms": [
-          "tape measures"
-        ],
-        "wordFamily": [
-          {
-            "word": "tape",
-            "pos": "noun",
-            "chinese": "胶带；带子"
-          },
-          {
-            "word": "measure",
-            "pos": "verb",
-            "chinese": "测量"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "tape（带子）加 measure（测量）：字面是『测量的带子』；19 世纪钢卷尺出现后，这种可伸缩的尺子成了木工标配。",
-        "mnemonic": "tape measure 量尺寸：带子拉出来量，松手自己卷回去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'tape measure' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "装修、搬家日常词；美国卷尺多同时标英寸和厘米，读数以英寸为主。"
-        },
+        "translation": "卷尺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语也简称 tape，如 Hand me the tape。",
+          "explanation": "Yes — 'tape measure' is the most common American name; 'measuring tape' is also widely used, especially for the soft sewing kind.",
           "evidence": [
-            "美国五金店 tape measure 按长度分 12ft/25ft",
-            "量家具尺寸是搬家季的高频场景"
+            "American hardware stores list '25-foot tape measures'; contractors often just say 'tape'.",
+            "Soft cloth versions for sewing and body measurements are usually called 'measuring tapes'.",
+            "Both forms are used in British English as well."
           ]
         },
+        "terms": [
+          {
+            "term": "tape measure",
+            "chinese": "卷尺",
+            "ipa": "/ˈteɪp ˌmɛʒɚ/",
+            "originalMeaning": "A long, flexible strip of metal or cloth marked in inches and feet (or centimeters) that winds back into a case, used to measure length or distance.",
+            "synonyms": [
+              "measuring tape",
+              "tape"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bring a tape measure to the furniture store so we know the couch will fit.",
+              "He hooked the tape measure on the edge of the board and marked six feet."
+            ],
+            "historicalEvolution": "A compound of 'tape' and 'measure' from the 1800s, when marked cloth tapes were used by tailors; spring-loaded steel tape measures became common in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈteɪp ˌmɛ ʒɚ",
-          "fastIpa": "ˈteɪp ˌmɛʒɚ",
-          "notes": "主重音在 tape，measure 带次重音；mea 读 /mɛ/，sure 读 /ʒɚ/，中间是浊音 /ʒ/ 不是 /ʃ/。"
+          "slowIpa": "/ˈteɪp ˌmɛʒ.ɚ/",
+          "fastIpa": "/ˈteɪp̚ mɛʒɚ/",
+          "carefulSpeakerGuide": "Three syllables: TAPE-mezh-er. Main stress on TAPE. 'Measure' has the 'zh' sound of 'vision' and a short 'eh', not 'mee-zhur'.",
+          "fastSpeechFeatures": [
+            "The p of 'tape' is unreleased before m: /teɪp̚ m/.",
+            "'Measure' ends in an r-colored schwa: /ˈmɛʒɚ/."
+          ],
+          "intonationAndChunking": "Compound stress: TAPE measure, with the fall on TAPE. In 'grab the TAPE measure' the focus is on TAPE.",
+          "keyDifference": "Say 'measure' with /ʒ/ (as in 'vision'), not /ʃ/ or /dʒ/."
         },
-        "usageNotes": "⚠️ 海报标音 [teip 'meʃər] 把 /ʒ/ 标成了 /ʃ/、重音也标反了，本卡按美式订正为 ˈteɪp ˌmɛʒɚ。tape 单独说多指胶带，卷尺要说全 tape measure。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "tape measure",
+              "explanation": "Two words, stress on the first. Plural 'tape measures'. The verb is 'measure' with it: 'measure the window with a tape measure'. Do not say 'a ruler tape' or 'a roll ruler'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young couple in an empty apartment stretch a yellow steel tape measure across a wall beside a window; medium shot, bright natural daylight, bare wooden floor. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈteɪp̚ mɛʒɚ/"
       }
     },
     {
       "id": "16",
       "word": "scissors",
       "chinese": "剪刀",
-      "ipa": "ˈsɪzɚz",
+      "ipa": "/ˈsɪzɚz/",
       "image": "vocab/common-tools/16.webp",
       "analysis": {
-        "sense": "A cutting tool with two crossed blades that you open and close with your fingers.",
-        "definition": "A tool with two sharp blades joined in the middle; you put your fingers through the handles and squeeze to cut paper, cloth, or thread.",
-        "examples": [
-          "Cut the paper with scissors.",
-          "These scissors are too dull for fabric."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "scissor",
-            "pos": "verb",
-            "chinese": "剪（较少用）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "经古法语 cisoires 源自拉丁语 caedere（切）；拼写里的 sc 是后来学者按拉丁语硬加的，读音里根本没有 /sk/。",
-        "mnemonic": "scissors 剪纸：sc 不读 /sk/，开口就是 /sɪ/，词尾永远带 s。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'scissors' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；kitchen scissors（厨房剪）、fabric scissors（裁布剪）按用途分。"
-        },
+        "translation": "剪刀",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国文具区 scissors 是开学清单的标配项。",
+          "explanation": "Yes — 'scissors' is the everyday American word; larger heavy-duty or kitchen versions are often called 'shears'.",
           "evidence": [
-            "美国学校用品清单常列 scissors",
-            "a pair of scissors 是固定说法"
+            "American stores sell 'kitchen shears' and 'pruning shears' but 'scissors' for school and office use.",
+            "Children use 'safety scissors' in American classrooms.",
+            "Plural-only in both American and British English."
           ]
         },
+        "terms": [
+          {
+            "term": "scissors",
+            "chinese": "剪刀",
+            "ipa": "/ˈsɪzɚz/",
+            "originalMeaning": "A cutting tool with two sharp blades joined at a pivot, opened and closed by finger loops to cut paper, cloth, hair, or thread.",
+            "synonyms": [
+              "shears",
+              "clippers"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you pass me the scissors so I can cut this tag off?",
+              "Kindergarteners practice cutting shapes out of paper with safety scissors."
+            ],
+            "historicalEvolution": "From Middle English 'sisoures', via Old French 'cisoires' and Late Latin 'cisoria' (cutting tools), from Latin 'caedere' (to cut). The 'sc-' spelling arose in the 1500s through a mistaken link with Latin 'scissor' (one who cuts)."
+          },
+          {
+            "term": "a pair of scissors",
+            "chinese": "一把剪刀",
+            "ipa": "/ə ˈpɛr əv ˈsɪzɚz/",
+            "originalMeaning": "One scissors tool; English counts two-bladed tools with 'a pair of', so 'a scissor' is non-standard.",
+            "synonyms": [
+              "some scissors"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I keep a pair of scissors in every room because I can never find one.",
+              "She bought a good pair of scissors just for cutting fabric."
+            ],
+            "historicalEvolution": "'A pair of' has counted two-part objects since Middle English, and scissors have taken it from the start."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɪ zɚz",
-          "fastIpa": "ˈsɪzɚz",
-          "notes": "重音在第一音节；sci 读 /sɪ/，不要读成 /skɪ/；词尾弱读成儿化的 /zɚz/。"
+          "slowIpa": "/ˈsɪz.ɚz/",
+          "fastIpa": "/ˈsɪzɚz/",
+          "carefulSpeakerGuide": "Two syllables: SIZ-erz. Stress the first syllable with a short 'ih'. Both middle and final s letters are a voiced z; only the first sound is s.",
+          "fastSpeechFeatures": [
+            "The double s in the middle is /z/, not /s/: /ˈsɪzɚz/.",
+            "In 'a pair of scissors', 'of' reduces to /əv/ or /ə/."
+          ],
+          "intonationAndChunking": "In 'a PAIR of SCISsors' the stresses fall on PAIR and SCIS, with the fall on SCIS.",
+          "keyDifference": "Voice the middle and final sounds as z: 'SIZ-erz', not 'SEE-sers'."
         },
-        "usageNotes": "海报标音 ['sizərz] 方向对，本卡按美式把词尾写成儿化音 ˈsɪzɚz。⚠️ scissors 永远带 s，按复数处理：一把剪刀说 a pair of scissors。"
+        "grammar": {
+          "structure": "Plural-only noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "scissors",
+              "explanation": "Takes a plural verb: 'The scissors are sharp.' Count with 'a pair of': 'two pairs of scissors'. As a modifier the form drops the s: 'scissor blades', 'scissor kick', 'scissor lift'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a girl at a kitchen table carefully cuts a paper heart with a pair of blue-handled scissors, colored paper scraps around her; close medium shot, warm afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪzɚz/"
       }
     },
     {
       "id": "17",
       "word": "nail",
       "chinese": "钉子",
-      "ipa": "neɪl",
+      "ipa": "/neɪɫ/",
       "image": "vocab/common-tools/17.webp",
       "analysis": {
-        "sense": "A thin pointed piece of metal that you hammer into wood to hold things together.",
-        "definition": "A slim metal pin with a point at one end and a flat head at the other, driven into wood or walls with a hammer to fasten things.",
-        "examples": [
-          "Hammer a nail into the wall for the picture.",
-          "The board is held by two nails."
-        ],
-        "forms": [
-          "nails"
-        ],
-        "wordFamily": [
-          {
-            "word": "nail",
-            "pos": "verb",
-            "chinese": "钉；钉住"
-          },
-          {
-            "word": "fingernail",
-            "pos": "noun",
-            "chinese": "指甲"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 nægl——指甲和钉子从古英语起就是同一个词，因为形状都是一片尖而硬的东西，靠语境区分。",
-        "mnemonic": "nail 钉钉子：和指甲 fingernail 同一个 nail，形状都尖尖的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'nail' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常工具词；动词 nail it 引申为『搞定了、做得漂亮』，口语里非常高频。"
-        },
+        "translation": "钉子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国五金店 nails 按长度和用途分装成盒卖。",
+          "explanation": "Yes — 'nail' is the standard American word for the metal fastener, and it also yields very common idioms like 'hit the nail on the head' and 'nail it'.",
           "evidence": [
-            "hammer and nails 是固定搭配",
-            "You nailed it! 是美国口语的夸奖句"
+            "American hardware stores sell nails by size and type: 'finishing nails', 'roofing nails', 'framing nails'.",
+            "Informal American 'nail it' (do something perfectly) is everyday speech.",
+            "The same word means a fingernail; context makes the sense clear."
           ]
         },
+        "terms": [
+          {
+            "term": "nail",
+            "chinese": "钉子",
+            "ipa": "/neɪl/",
+            "originalMeaning": "A slim metal pin with a point at one end and a flat head at the other, hammered into wood or a wall to fasten things or hang them.",
+            "synonyms": [
+              "tack",
+              "brad",
+              "spike"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Watch out for that board; there's a rusty nail sticking out of it.",
+              "Hammer a small nail into the wall and hang the mirror from it."
+            ],
+            "historicalEvolution": "From Old English 'nægl', which meant both a fingernail and a metal spike, a double meaning shared across Germanic languages."
+          },
+          {
+            "term": "hit the nail on the head",
+            "chinese": "一针见血；说到点子上",
+            "ipa": "/ˈhɪt ðə ˈneɪl ɑn ðə ˈhɛd/",
+            "originalMeaning": "To describe a situation or problem exactly right; literally to strike a nail squarely with a hammer.",
+            "synonyms": [
+              "be spot on",
+              "be right on the money",
+              "nail it"
+            ],
+            "antonyms": [
+              "miss the point",
+              "be way off"
+            ],
+            "examples": [
+              "You hit the nail on the head; the real problem is that nobody owns the project.",
+              "When she said the movie was too long, she hit the nail on the head."
+            ],
+            "historicalEvolution": "Recorded in English since the 1500s and paralleled in other European languages; it comes straight from carpentry, where a clean hit drives the nail true."
+          },
+          {
+            "term": "nail down",
+            "chinese": "确定；敲定",
+            "ipa": "/ˌneɪl ˈdaʊn/",
+            "originalMeaning": "To settle something definitely, such as a date, price, or detail; literally to fasten something down with nails.",
+            "synonyms": [
+              "pin down",
+              "finalize",
+              "lock in"
+            ],
+            "antonyms": [
+              "leave open",
+              "keep vague"
+            ],
+            "examples": [
+              "We still need to nail down a date for the reunion.",
+              "Before you sign, nail down exactly what the price includes."
+            ],
+            "historicalEvolution": "The figurative sense, making something fixed and certain, developed in 19th-century American English from the literal carpentry meaning."
+          },
+          {
+            "term": "nail it",
+            "chinese": "做得完美；搞定",
+            "ipa": "/ˈneɪl ɪt/",
+            "originalMeaning": "To do something perfectly or succeed completely, such as a performance, test, or interview; informal, very current in American speech.",
+            "synonyms": [
+              "ace it",
+              "crush it",
+              "knock it out of the park"
+            ],
+            "antonyms": [
+              "blow it",
+              "bomb"
+            ],
+            "examples": [
+              "You totally nailed it in that presentation; the client loved it.",
+              "She practiced the dance all week and nailed it on the first try."
+            ],
+            "historicalEvolution": "From the sense of 'nail' meaning to hit or catch something precisely, which developed in American slang in the 1900s; 'nailed it' spread widely in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "neɪl",
-          "fastIpa": "neɪl",
-          "notes": "单音节，双元音 /eɪ/ 从 /e/ 滑向 /ɪ/，词尾 l 要读出来。"
+          "slowIpa": "/neɪl/",
+          "fastIpa": "/neɪɫ/",
+          "carefulSpeakerGuide": "One syllable: NAIL, rhyming with 'mail'. Use the full 'ay' glide and finish with a dark l (back of the tongue raised); don't drop the l or add 'o'.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /ɫ/, which can make the word sound like 'nay-ul'.",
+            "In 'nail it', the l links into the vowel: /ˈneɪlɪt/, and the t is often unreleased."
+          ],
+          "intonationAndChunking": "In 'hit the NAIL on the HEAD' the stresses fall on NAIL and HEAD, with the final fall on HEAD. In 'you NAILED it' the focus is on NAILED.",
+          "keyDifference": "Finish the dark l clearly; 'nay' without it sounds like a different word."
         },
-        "usageNotes": "海报标音 [neil] 用 ei 拼双元音，本卡按标准 IPA 写 neɪl。⚠️ nail 也是『指甲』，fingernail 说全了才不会混。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "nail",
+              "explanation": "Plural 'nails'. As a regular verb: nail, nailed, nailing; 'nail a board to the wall', 'nail the sign up'. Informal verb senses: 'nail it' (succeed), 'nail someone' (catch or prove guilty)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a hammer striking a steel nail into a pine board, a few spare nails scattered on the wood; macro lens, shallow depth of field, warm workshop light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/neɪɫ/"
       }
     },
     {
       "id": "18",
       "word": "file",
       "chinese": "锉刀",
-      "ipa": "faɪl",
+      "ipa": "/faɪɫ/",
       "image": "vocab/common-tools/18.webp",
       "analysis": {
-        "sense": "A metal tool with a rough surface, used for smoothing or shaping wood and metal.",
-        "definition": "A steel tool covered with fine teeth or a rough surface; you rub it back and forth to smooth edges or shape wood, metal, or nails.",
-        "examples": [
-          "Smooth the edge with a file.",
-          "She filed her nails after trimming them."
-        ],
-        "forms": [
-          "files"
-        ],
-        "wordFamily": [
-          {
-            "word": "file",
-            "pos": "verb",
-            "chinese": "锉；归档"
-          },
-          {
-            "word": "nail file",
-            "pos": "noun",
-            "chinese": "指甲锉"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 fēol，日耳曼语族同源词指锉磨的工具；『文件』义来自另一条线（把文件串在绳上归档），两个 file 是同形异源。",
-        "mnemonic": "file 锉平：和指甲锉 nail file 同一个 file，来回磨就平了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'file' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "工具义日常可用；nail file（指甲锉）是美甲用品里的高频词。"
-        },
+        "translation": "锉刀；锉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国五金店 metal file、wood file 按材质分类。",
+          "explanation": "Yes — 'file' is the standard American word for this tool, though in everyday talk Americans mostly meet it as a 'nail file'.",
           "evidence": [
-            "nail file 是美国药妆店美甲区的标配",
-            "file down the rough edge 是常见搭配"
+            "American hardware stores sell 'flat files', 'round files', and 'rasps' for coarse woodwork.",
+            "'Nail file' is the most familiar use in everyday American speech.",
+            "Shared with British English; context separates it from a computer or paper 'file'."
           ]
         },
+        "terms": [
+          {
+            "term": "file",
+            "chinese": "锉刀；锉",
+            "ipa": "/faɪl/",
+            "originalMeaning": "A steel hand tool with a surface covered in fine ridges or teeth, rubbed back and forth to smooth edges or shape wood, metal, or plastic.",
+            "synonyms": [
+              "rasp"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Run a metal file along the cut pipe to take off the sharp edge.",
+              "He used a small round file to sharpen the chain on his chainsaw."
+            ],
+            "historicalEvolution": "From Old English 'feol', a Germanic word. It is unrelated to 'file' meaning a set of documents, which comes from French 'fil' (thread), after the wire on which papers were once strung."
+          },
+          {
+            "term": "nail file",
+            "chinese": "指甲锉",
+            "ipa": "/ˈneɪl ˌfaɪl/",
+            "originalMeaning": "A small, flat file or emery board used to shape and smooth fingernails.",
+            "synonyms": [
+              "emery board"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I always keep a nail file in my purse in case I chip a nail.",
+              "Airport security used to confiscate metal nail files."
+            ],
+            "historicalEvolution": "A compound of 'nail' and 'file' from the 1800s; cardboard 'emery boards' later became the common disposable kind."
+          },
+          {
+            "term": "file down",
+            "chinese": "锉平；锉掉",
+            "ipa": "/ˌfaɪl ˈdaʊn/",
+            "originalMeaning": "To make something smaller, smoother, or less sharp by rubbing it with a file.",
+            "synonyms": [
+              "grind down",
+              "smooth down",
+              "sand down"
+            ],
+            "antonyms": [
+              "sharpen"
+            ],
+            "examples": [
+              "The key stuck in the lock, so the locksmith filed down the edges.",
+              "Vets sometimes file down a horse's teeth so it can eat comfortably."
+            ],
+            "historicalEvolution": "A regular combination of the verb 'file' with 'down' (reduction), used since the tool became common in metalworking."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "faɪl",
-          "fastIpa": "faɪl",
-          "notes": "单音节，双元音 /aɪ/ 从 /ɑ/ 滑向 /ɪ/，词尾 l 要读出来。"
+          "slowIpa": "/faɪl/",
+          "fastIpa": "/faɪɫ/",
+          "carefulSpeakerGuide": "One syllable: FILE, rhyming with 'mile'. Upper teeth on the lower lip for f, the 'eye' diphthong, and a dark l at the end that can sound like 'fy-ul'.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /ɫ/.",
+            "In 'file it down', the l links forward: /ˈfaɪlɪt ˈdaʊn/."
+          ],
+          "intonationAndChunking": "In 'NAIL file' the stress falls on NAIL. In 'FILE it DOWN' the stresses fall on FILE and DOWN.",
+          "keyDifference": "Use f (lip and teeth), not h or p, and keep the dark l at the end."
         },
-        "usageNotes": "海报标音 [fail] 用 ai 拼双元音，本卡按标准 IPA 写 faɪl。⚠️ file 还有『文件、档案』义，工具语境靠搭配区分，如 metal file。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "file",
+              "explanation": "Plural 'files'. As a regular verb: file, filed, filing; 'file your nails', 'file the edge smooth'. The tool and verb share spelling with the unrelated 'file' (documents; to file a report)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a metalworker's hands smooth the edge of a steel bar clamped in a vise with a long flat file, fine metal dust on the bench; close shot, cool workshop light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/faɪɫ/"
       }
     },
     {
       "id": "19",
       "word": "chisel",
       "chinese": "凿子",
-      "ipa": "ˈtʃɪzəl",
+      "ipa": "/ˈtʃɪzɫ̩/",
       "image": "vocab/common-tools/19.webp",
       "analysis": {
-        "sense": "A tool with a sharp flat edge, used for carving or cutting wood and stone.",
-        "definition": "A tool with a sharp, flat blade on a handle; you push it or strike it with a mallet to carve, cut, or shape wood, stone, or metal.",
-        "examples": [
-          "Carve the groove with a chisel.",
-          "He sharpened the chisel before starting."
-        ],
-        "forms": [
-          "chisels"
-        ],
-        "wordFamily": [
-          {
-            "word": "chisel",
-            "pos": "verb",
-            "chinese": "凿；雕刻"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "经古法语 cisel 源自拉丁语 caesellum（小切割工具），与 scissors 的词根 caedere（切）同源，核心都是『切削』。",
-        "mnemonic": "chisel 凿木头：chi 读 /tʃɪ/，一凿一削出形状。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'chisel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "木工日常词；wood chisel（木工凿）是美国五金店的常见分类。"
-        },
+        "translation": "凿子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国木工区 wood chisels 常成套出售。",
+          "explanation": "Yes — 'chisel' is the standard American word for this tool, and 'chiseled' is a common American description of sharp facial features and muscles.",
           "evidence": [
-            "美国五金店 wood chisel set 是常见套装",
-            "chisel and mallet 常成对使用"
+            "American woodworking stores sell 'wood chisels' and 'cold chisels' for metal.",
+            "'A chiseled jaw' and 'chiseled abs' are common in American magazines and casual talk.",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "chisel",
+            "chinese": "凿子",
+            "ipa": "/ˈtʃɪzəl/",
+            "originalMeaning": "A tool with a sharp, flat-edged steel blade on a handle, pushed by hand or struck with a mallet to cut, carve, or shape wood, stone, or metal.",
+            "synonyms": [
+              "gouge",
+              "cold chisel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She used a chisel to clean out the notch for the door hinge.",
+              "The sculptor tapped the chisel lightly to shape the marble's curves."
+            ],
+            "historicalEvolution": "From Old North French 'chisel', from Vulgar Latin 'cisellum', ultimately from Latin 'caedere' (to cut), the same root behind 'scissors'."
+          },
+          {
+            "term": "chisel away at",
+            "chinese": "一点点削减；逐步攻克",
+            "ipa": "/ˌtʃɪzəl əˈweɪ æt/",
+            "originalMeaning": "To reduce or work on something gradually through steady effort; literally to cut away material bit by bit with a chisel.",
+            "synonyms": [
+              "chip away at",
+              "whittle down",
+              "erode"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She's been chiseling away at her student loans for six years.",
+              "The workers chiseled away at the old tile until the floor was bare."
+            ],
+            "historicalEvolution": "From the sculptor's and carpenter's gradual removal of material; 'chip away at' is the more common modern variant."
+          },
+          {
+            "term": "chiseled jaw",
+            "chinese": "轮廓分明的下颌",
+            "ipa": "/ˌtʃɪzəld ˈdʒɔ/",
+            "originalMeaning": "A jaw with strong, sharply defined lines, as if carved from stone; a compliment, especially for men.",
+            "synonyms": [
+              "strong jawline",
+              "sculpted jaw"
+            ],
+            "antonyms": [
+              "weak chin",
+              "soft jawline"
+            ],
+            "examples": [
+              "The new actor has a chiseled jaw and a great smile.",
+              "His chiseled jaw made him look older than seventeen."
+            ],
+            "historicalEvolution": "'Chiseled' meaning finely shaped, as if by a sculptor, has described faces since the 1800s; American spelling has one l, British two ('chiselled')."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɪ zəl",
-          "fastIpa": "ˈtʃɪzəl",
-          "notes": "重音在第一音节；chi 读 /tʃɪ/，词尾 -sel 弱读 /zəl/，中间是浊音 /z/。"
+          "slowIpa": "/ˈtʃɪz.əl/",
+          "fastIpa": "/ˈtʃɪzɫ̩/",
+          "carefulSpeakerGuide": "Two syllables: CHIZ-ul. Stress the first syllable with a short 'ih'. The s is a voiced z, and the ending is a dark l, often with no clear vowel.",
+          "fastSpeechFeatures": [
+            "The second syllable is usually a syllabic dark l: /zɫ̩/.",
+            "'Chiseled' becomes two syllables: /ˈtʃɪzəld/."
+          ],
+          "intonationAndChunking": "In 'a CHISeled JAW' both CHIS and JAW are stressed, with the fall on JAW. In 'CHISel aWAY at it' the stresses fall on CHIS and WAY.",
+          "keyDifference": "Voice the middle sound as z, not s: 'CHIZ-ul', not 'CHIS-ul'."
         },
-        "usageNotes": "⚠️ 海报中文误印成『错子』，正确说法是『凿子』，本卡已订正。海报标音 ['tlizel] 字形失真，本卡按美式重标 ˈtʃɪzəl。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "chisel",
+              "explanation": "Plural 'chisels'. As a regular verb: chisel, chiseled, chiseling in American spelling (British 'chiselled'). Transitive: 'chisel a groove', 'chisel the name into stone'. Old informal verb sense: to cheat."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woodworker taps a wood chisel with a wooden mallet to cut a joint in an oak board on a workbench, curled wood shavings around; close medium shot, warm side light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɪzɫ̩/"
       }
     },
     {
       "id": "20",
       "word": "nut",
       "chinese": "螺母",
-      "ipa": "nʌt",
+      "ipa": "/nʌʔ/",
       "image": "vocab/common-tools/20.webp",
       "analysis": {
-        "sense": "A small metal block with a threaded hole that screws onto a bolt to hold things together.",
-        "definition": "A small piece of metal, usually six-sided, with a threaded hole through it; it screws onto a bolt so the pair clamps parts together.",
-        "examples": [
-          "Tighten the nut with a wrench.",
-          "The bolt and nut hold the bracket in place."
-        ],
-        "forms": [
-          "nuts"
-        ],
-        "wordFamily": [
-          {
-            "word": "hex nut",
-            "pos": "noun",
-            "chinese": "六角螺母"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 hnutu，本指坚果；螺母义据说来自形状联想——六角的小金属块像一颗坚果，名字就这么借过去了。",
-        "mnemonic": "nut 螺母：和坚果同一个 nut，小小一颗拧在螺栓上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'nut' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "五金日常词；nuts and bolts 引申为『具体细节、基本构成』，职场口语高频。"
-        },
+        "translation": "螺母；螺帽",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国五金店 hex nut、wing nut（蝶形螺母）是常见分类。",
+          "explanation": "Yes — 'nut' is the standard American hardware word for the threaded piece that screws onto a bolt.",
           "evidence": [
-            "nuts and bolts 是美国职场的高频习语",
-            "wing nut 可以用手拧紧"
+            "American hardware stores sell 'nuts and bolts' together; specific types include 'hex nuts', 'wing nuts', and 'lug nuts'.",
+            "'Lug nut', the nut that holds a car wheel on, is an everyday American car term.",
+            "Same word as the food 'nut'; context separates the senses."
           ]
         },
+        "terms": [
+          {
+            "term": "nut",
+            "chinese": "螺母；螺帽",
+            "ipa": "/nʌt/",
+            "originalMeaning": "A small piece of metal, usually six-sided, with a threaded hole through the center; it screws onto a bolt so the two clamp parts together.",
+            "synonyms": [
+              "hex nut",
+              "fastener"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Tighten the nut with a wrench so the shelf doesn't wobble.",
+              "I lost one nut while assembling the chair and had to buy a whole bag at the hardware store."
+            ],
+            "historicalEvolution": "From Old English 'hnutu' (a nut, the fruit). The hardware sense appeared in the 1600s, from the small hard shape compared with a nut."
+          },
+          {
+            "term": "nuts and bolts",
+            "chinese": "具体细节；基本要素",
+            "ipa": "/ˌnʌts ən ˈboʊlts/",
+            "originalMeaning": "The basic practical details of how something works; literally the hardware that holds a structure together.",
+            "synonyms": [
+              "basics",
+              "nitty-gritty",
+              "practicalities"
+            ],
+            "antonyms": [
+              "big picture",
+              "overview"
+            ],
+            "examples": [
+              "The first week of training covers the nuts and bolts of the job.",
+              "I get the big idea, but walk me through the nuts and bolts of how it would work."
+            ],
+            "historicalEvolution": "From the literal pair of fasteners; the figurative sense of practical fundamentals became common in the mid-1900s."
+          },
+          {
+            "term": "lug nut",
+            "chinese": "车轮螺母",
+            "ipa": "/ˈlʌɡ ˌnʌt/",
+            "originalMeaning": "One of the large nuts that fasten a wheel to a car or truck; an everyday American automotive term.",
+            "synonyms": [
+              "wheel nut"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Loosen the lug nuts before you jack up the car.",
+              "The mechanic tightened each lug nut in a star pattern."
+            ],
+            "historicalEvolution": "'Lug' meaning a projecting part that something is attached to gave the compound in the 20th century; British English usually says 'wheel nut'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "nʌt",
-          "fastIpa": "nʌt",
-          "notes": "单音节，元音是短促的 /ʌ/，不要读成 /nut/。"
+          "slowIpa": "/nʌt/",
+          "fastIpa": "/nʌʔ/",
+          "carefulSpeakerGuide": "One syllable: NUT. Short 'uh' as in 'cup', not 'nat' or 'noot'. End with a t that is at least lightly closed.",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop before a pause or consonant: /nʌʔ/.",
+            "Before a vowel it becomes a flap: 'nut on' /ˈnʌɾɑn/."
+          ],
+          "intonationAndChunking": "In 'NUTS and BOLTS' the stresses fall on NUTS and BOLTS, with 'and' reduced to /ən/. In 'LUG nut' the stress falls on LUG.",
+          "keyDifference": "Use the short /ʌ/ vowel and don't add a vowel after the t ('nut-uh')."
         },
-        "usageNotes": "⚠️ 海报标音 [nut] 把元音标成了 /u/，本卡按美式订正为 nʌt。nut 也是『坚果』，五金语境靠 bolt、wrench 等搭配区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "nut",
+              "explanation": "Plural 'nuts'. Usually paired: 'a nut and bolt', 'nuts and bolts'. Types go before it: 'hex nut', 'wing nut', 'lock nut', 'lug nut'. You 'tighten' or 'loosen' a nut, and 'screw it on' or 'thread it onto' a bolt."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mechanic kneeling by a car wheel loosens a lug nut with a cross-shaped lug wrench on a garage floor; close medium shot, cool fluorescent garage light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nʌʔ/"
       }
     },
     {
       "id": "21",
       "word": "bolt",
       "chinese": "螺栓",
-      "ipa": "boʊlt",
+      "ipa": "/boʊɫt/",
       "image": "vocab/common-tools/21.webp",
       "analysis": {
-        "sense": "A metal pin with threads and a head, used with a nut to fasten things together.",
-        "definition": "A thick metal pin with a head at one end and screw threads at the other; it passes through parts and a nut screws on to clamp them.",
-        "examples": [
-          "The bolt goes through both boards.",
-          "He tightened each bolt with a socket wrench."
-        ],
-        "forms": [
-          "bolts"
-        ],
-        "wordFamily": [
-          {
-            "word": "bolt",
-            "pos": "verb",
-            "chinese": "用螺栓固定；冲出"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 bolt，本指弩箭、门闩一类粗短的杆状物；螺纹紧固件普及后，bolt 落到这种带头带螺纹的杆上。",
-        "mnemonic": "bolt 螺栓：和 nut 成对，bolt 穿过去、nut 拧上来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'bolt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "五金日常词；bolt 还有『门闩』和动词『冲出』义，靠语境区分。"
-        },
+        "translation": "螺栓",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国五金店 bolts 按直径和长度整墙陈列。",
+          "explanation": "Yes — 'bolt' is the standard American hardware word for a threaded pin used with a nut; the same word also means a door lock and a sudden dash.",
           "evidence": [
-            "nuts and bolts 常成对出现",
-            "door bolt 指门上的插销"
+            "American hardware stores sell 'hex bolts', 'carriage bolts', and 'lag bolts' by those names.",
+            "'Nuts and bolts' is a fixed pair in American speech for basic practical details.",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "bolt",
+            "chinese": "螺栓",
+            "ipa": "/boʊlt/",
+            "originalMeaning": "A thick metal pin with a head at one end and a screw thread at the other; it passes through holes in parts, and a nut screws onto it to clamp them together.",
+            "synonyms": [
+              "fastener",
+              "machine screw"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The swing set came with forty bolts and no instructions.",
+              "A loose bolt was rattling somewhere under the car."
+            ],
+            "historicalEvolution": "From Old English 'bolt', a short, heavy arrow. The word later named a bar that slides to fasten a door, and then the threaded metal fastener."
+          },
+          {
+            "term": "bolt down",
+            "chinese": "用螺栓固定",
+            "ipa": "/ˌboʊlt ˈdaʊn/",
+            "originalMeaning": "To fasten something firmly to a floor or surface with bolts so it cannot move; informally, also to eat food very fast.",
+            "synonyms": [
+              "fasten down",
+              "secure",
+              "anchor"
+            ],
+            "antonyms": [
+              "unbolt",
+              "detach"
+            ],
+            "examples": [
+              "The tables on the ferry are bolted down so they don't slide in rough water.",
+              "We bolted the bookcase down to the wall because of earthquakes."
+            ],
+            "historicalEvolution": "Combines the verb 'bolt' (to fasten with a bolt) with 'down'; the eating sense comes from the separate 'bolt' meaning to move suddenly, like an arrow."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "boʊlt",
-          "fastIpa": "boʊlt",
-          "notes": "单音节，双元音 /oʊ/ 从 /o/ 滑向 /ʊ/，结尾 /lt/ 两个辅音都要读。"
+          "slowIpa": "/boʊlt/",
+          "fastIpa": "/boʊɫt/",
+          "carefulSpeakerGuide": "One syllable: BOHLT. Use the 'oh' glide, then a dark l with the back of the tongue raised, then a clear t. Don't drop the l ('boat').",
+          "fastSpeechFeatures": [
+            "The l is dark and can color the vowel: /boʊɫt/.",
+            "Before 'down', the t is unreleased: /ˈboʊɫt̚ ˈdaʊn/."
+          ],
+          "intonationAndChunking": "In 'BOLT it DOWN' the stresses fall on BOLT and DOWN. In 'NUTS and BOLTS' the stresses fall on NUTS and BOLTS.",
+          "keyDifference": "Keep the dark l before t, so 'bolt' doesn't sound like 'boat'."
         },
-        "usageNotes": "⚠️ 海报标音 [boolt] 把双元音标成了长音，本卡按美式订正为 boʊlt。screw（螺丝）直接拧进材料，bolt（螺栓）要穿过去配 nut。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bolt",
+              "explanation": "Plural 'bolts'. As a regular verb: bolt, bolted, bolting; 'bolt the frame together', 'bolt the door'. Other senses: 'bolt of lightning', 'bolt' (run off suddenly), 'bolt upright' (sitting very straight)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a hand threading a steel nut onto a bolt that passes through two metal brackets on a workbench, a socket wrench beside them; macro lens, shallow depth of field, neutral workshop light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/boʊɫt/"
       }
     },
     {
       "id": "22",
       "word": "screw",
       "chinese": "螺丝",
-      "ipa": "skru",
+      "ipa": "/skɹu/",
       "image": "vocab/common-tools/22.webp",
       "analysis": {
-        "sense": "A metal pin with a spiral thread that you turn into wood or metal to hold things together.",
-        "definition": "A pointed metal fastener with a spiral thread around it; turning it with a screwdriver drives it into wood or metal and holds parts together.",
-        "examples": [
-          "Drive the screw into the board.",
-          "One screw is loose on the hinge."
-        ],
-        "forms": [
-          "screws"
-        ],
-        "wordFamily": [
-          {
-            "word": "screwdriver",
-            "pos": "noun",
-            "chinese": "螺丝刀"
-          },
-          {
-            "word": "screw",
-            "pos": "verb",
-            "chinese": "拧（螺丝）；搞砸（口语）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "经古法语 escroue 进入英语，更早的来源不完全确定；螺旋纹的发明让 screw 从木制压榨螺杆一路变成今天的金属螺丝。",
-        "mnemonic": "screw 螺丝：scr- 开头连读，配 screwdriver 一起记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'screw' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "五金日常词；wood screw（木螺丝）、drywall screw（石膏板螺丝）按用途分。"
-        },
+        "translation": "螺丝；螺钉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国五金店 screws 按用途和长度分装成盒。",
+          "explanation": "Yes — 'screw' is the standard American word for the threaded fastener; note that the verb also has informal and vulgar senses, so phrases matter.",
           "evidence": [
-            "drywall screws 是美国装修的消耗品",
-            "loose screw 是日常维修的高频说法"
+            "American hardware stores sell 'wood screws', 'drywall screws', and 'sheet-metal screws'.",
+            "'Screw up' (make a mistake) is informal but very common; bare 'screw you' is rude.",
+            "Same hardware word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "screw",
+            "chinese": "螺丝；螺钉",
+            "ipa": "/skru/",
+            "originalMeaning": "A pointed metal fastener with a spiral ridge (thread) around it; turning it with a screwdriver drives it into wood or metal to hold parts together.",
+            "synonyms": [
+              "fastener",
+              "wood screw"
+            ],
+            "antonyms": [],
+            "examples": [
+              "One screw is missing from my glasses, so the lens keeps falling out.",
+              "Use longer screws if you're mounting the TV on drywall."
+            ],
+            "historicalEvolution": "From Middle English, from Old French 'escroue' (a nut, a threaded hole), whose further origin is uncertain. The verb 'to screw' followed in the 1500s."
+          },
+          {
+            "term": "screw in",
+            "chinese": "拧进；拧上",
+            "ipa": "/ˌskru ˈɪn/",
+            "originalMeaning": "To fix something in place by turning it, such as a screw, a light bulb, or a cap.",
+            "synonyms": [
+              "twist in",
+              "tighten"
+            ],
+            "antonyms": [
+              "unscrew",
+              "screw out"
+            ],
+            "examples": [
+              "Can you screw in the new light bulb while I hold the ladder?",
+              "Screw in all four legs before you flip the table over."
+            ],
+            "historicalEvolution": "A regular combination of 'screw' with 'in'; extended to anything attached by turning, such as bulbs and lids."
+          },
+          {
+            "term": "screw up",
+            "chinese": "搞砸；弄糟",
+            "ipa": "/ˌskru ˈʌp/",
+            "originalMeaning": "To make a bad mistake or ruin something; informal but very common, though it may sound too casual in formal settings.",
+            "synonyms": [
+              "mess up",
+              "blow it",
+              "botch"
+            ],
+            "antonyms": [
+              "get it right",
+              "nail it"
+            ],
+            "examples": [
+              "I screwed up the date and showed up a day early.",
+              "Don't worry, everyone screws up their first week on the job."
+            ],
+            "historicalEvolution": "Originally meant to tighten something with a screw; the sense of bungling appeared in American slang in the mid-1900s, partly influenced by vulgar senses of 'screw'."
+          },
+          {
+            "term": "have a screw loose",
+            "chinese": "脑子有点毛病",
+            "ipa": "/ˈhæv ə ˈskru ˈlus/",
+            "originalMeaning": "To be slightly crazy or act strangely; informal and joking, though it can be unkind.",
+            "synonyms": [
+              "be a little off",
+              "be nuts",
+              "be off one's rocker"
+            ],
+            "antonyms": [
+              "be level-headed",
+              "be sane"
+            ],
+            "examples": [
+              "Anyone who swims in that lake in January must have a screw loose.",
+              "My uncle jokes that he has a screw loose because he collects old parking meters."
+            ],
+            "historicalEvolution": "Recorded since the early 1800s, comparing the mind to a machine that runs badly when a screw works loose."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skru",
-          "fastIpa": "skru",
-          "notes": "单音节，scr 三个辅音连读，元音是长音 /u/，不要读成 /skrʌ/。"
+          "slowIpa": "/skru/",
+          "fastIpa": "/skɹu/",
+          "carefulSpeakerGuide": "One syllable: SKROO. Start with a tight three-consonant cluster 's-k-r' with no vowel between, then a long 'oo' with rounded lips.",
+          "fastSpeechFeatures": [
+            "No vowel is inserted in the cluster: /skr/, not /sɨkru/.",
+            "In 'screw up', a light w-glide links the words: /ˌskru ˈwʌp/."
+          ],
+          "intonationAndChunking": "In 'SCREW it IN' the stresses fall on SCREW and IN. In 'I SCREWED UP' both words of the phrasal verb are stressed, with the fall on UP.",
+          "keyDifference": "Say the 'skr' cluster in one breath, with an American r, not l."
         },
-        "usageNotes": "海报标音 [skru:] 方向对，本卡按美式去掉长音符号写 skru。⚠️ screw 作动词口语里有『搞砸』义（screw up），正式场合慎用。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "screw",
+              "explanation": "Plural 'screws'. As a regular verb: screw, screwed, screwing; 'screw the shelf to the wall', 'screw the lid on'. Phrasal verbs: 'screw in', 'unscrew', 'screw up'. Some verb uses are vulgar, so the noun and 'screw in/on' are safest."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a cordless drill driving a silver wood screw into a pine board, a small pile of screws beside it; macro lens, shallow depth of field, warm workshop light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skɹu/"
       }
     }
   ]

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import type { StoredItem, WordAnalysis } from '../../types.ts';
+import type { StoredItem } from '../../types.ts';
+import { EYE_GUNK_ANALYSIS } from '../support/word-analysis-fixture.ts';
 import { REDNOTE_COLLECTIONS, type RedNoteCollection, type RedNoteSentence } from '../../services/rednoteCatalog.ts';
 import type { VocabTheme } from '../../services/vocabCatalog.ts';
 import { planRedNoteCollectionDeletion, planRedNoteSentenceDeletion } from '../../services/rednoteDeletions.ts';
@@ -20,8 +21,9 @@ const episode: RedNoteCollection = REDNOTE_COLLECTIONS[0];
 const line: RedNoteSentence = episode.sentences[0];
 const theme = {
   id: 'body', title: 'Body', words: [{
-    id: 'body:01', themeId: 'body', themeTitle: 'Body', word: 'sweat', ipa: '/swɛt/', chinese: '汗', image: 'vocab/body/01.webp',
-    analysis: { examples: [] } as unknown as WordAnalysis, position: 1,
+    id: 'body:01', themeId: 'body', themeTitle: 'Body', themeName: '身体', word: 'eye gunk',
+    ipa: EYE_GUNK_ANALYSIS.pronunciation!.fastIpa, chinese: '眼屎', image: 'vocab/body/01.webp',
+    analysis: EYE_GUNK_ANALYSIS, analysisRev: 'rev-1', position: 1,
   }],
 } as unknown as VocabTheme;
 

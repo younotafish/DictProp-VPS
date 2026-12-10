@@ -13,1063 +13,1298 @@
       "id": "01",
       "word": "milk",
       "chinese": "牛奶",
-      "ipa": "mɪlk",
+      "ipa": "/mɪɫk/",
       "image": "vocab/milk-types/01.webp",
       "analysis": {
-        "sense": "The white liquid produced by cows (and other mammals) that people drink and use in cooking; the general word for all the specific kinds in this theme.",
-        "definition": "A white, nutrient-rich liquid from cows, goats, or other mammals, sold as a drink and used in cooking; by extension, also the white plant-based drinks named after it.",
-        "examples": [
-          "Could you pick up a gallon of milk on your way home?",
-          "I take my coffee with a little milk."
-        ],
-        "forms": [
-          "milks",
-          "milked",
-          "milking"
-        ],
-        "wordFamily": [
-          {
-            "word": "milk",
-            "pos": "verb",
-            "chinese": "挤奶；榨取"
-          },
-          {
-            "word": "milky",
-            "pos": "adjective",
-            "chinese": "乳白色的；多奶的"
-          },
-          {
-            "word": "milkman",
-            "pos": "noun",
-            "chinese": "送奶工"
-          }
-        ],
-        "synonyms": [
-          "dairy milk",
-          "cow's milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cream",
-          "yogurt"
-        ],
-        "history": "源自古英语 meolc，与德语 Milch、荷兰语 melk 同源，都是日耳曼语里最古老的日常词之一；几千年来 milk 就是哺乳动物乳汁的通称，后来才派生出各种按脂肪和来源细分的名称。",
-        "mnemonic": "milk 是这一整组词的根：whole、skim、oat 都只是给 milk 加的定语，先记住这个最短的词，其余全是它的变体。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词，买菜、点咖啡、做饭都会用到；作动词 milk 还可表示挤奶或『榨取』。"
-        },
+        "translation": "牛奶；奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国超市里 milk 默认指牛奶，按加仑（gallon）或半加仑装出售。",
+          "explanation": "Yes — 'milk' is the everyday American word for cow's milk and the umbrella term for every kind on a store's dairy shelf; with no modifier, Americans mean cow's milk.",
           "evidence": [
-            "美国人买牛奶常说 a gallon of milk",
-            "咖啡语境的 with milk / no milk 是日常固定问法"
+            "American grocery lists and store aisles simply say 'milk', sold by the gallon or half gallon rather than by the liter.",
+            "The US dairy industry and FDA labeling treat plain 'milk' as cow's milk; plant drinks carry a qualifier such as 'oat milk' or 'almond milk'.",
+            "Same word and meaning in British English; only packaging units and spelling of idioms ('spilled' vs 'spilt') differ."
           ]
         },
+        "terms": [
+          {
+            "term": "milk",
+            "chinese": "牛奶；奶",
+            "ipa": "/mɪlk/",
+            "originalMeaning": "The white liquid produced by female mammals to feed their young, especially cow's milk drunk by people and used in cooking. Uncountable in normal use.",
+            "synonyms": [
+              "cow's milk",
+              "dairy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you grab a gallon of milk on your way home? We're completely out.",
+              "She likes a splash of milk in her coffee but no sugar."
+            ],
+            "historicalEvolution": "From Old English 'meolc', 'milc', from a Proto-Germanic root shared by German 'Milch' and Dutch 'melk'. The word has meant the drink since the earliest English records, and was extended to white plant liquids such as coconut milk by the 1600s."
+          },
+          {
+            "term": "cry over spilled milk",
+            "chinese": "为无法挽回的事懊悔；覆水难收还难过",
+            "ipa": "/ˈkraɪ ˌoʊvɚ ˈspɪld ˈmɪlk/",
+            "originalMeaning": "To be upset about a small mistake or loss that cannot be undone; almost always used in the negative: 'There's no use crying over spilled milk.' Literally, crying because milk was spilled.",
+            "synonyms": [
+              "dwell on the past",
+              "lament what can't be changed"
+            ],
+            "antonyms": [
+              "move on",
+              "let it go"
+            ],
+            "examples": [
+              "We missed the flight, but there's no use crying over spilled milk; let's find the next one.",
+              "The deal fell through last year, and he's still crying over spilled milk about it."
+            ],
+            "historicalEvolution": "The proverb is recorded in English from the mid-1600s, in James Howell's proverb collection ('No weeping for shed milk'). Americans use 'spilled'; British English often writes 'spilt milk'."
+          },
+          {
+            "term": "a gallon of milk",
+            "chinese": "一加仑牛奶",
+            "ipa": "/ə ˈɡælən əv ˈmɪlk/",
+            "originalMeaning": "The standard large container of milk in American stores, about 3.8 liters; Americans also buy a half gallon or a quart.",
+            "synonyms": [
+              "a jug of milk"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A gallon of milk barely lasts our family of five three days.",
+              "The price of a gallon of milk is a number politicians love to quote."
+            ],
+            "historicalEvolution": "'Gallon' came into English from Old Northern French 'galon' in the 1200s. The US kept the old wine gallon of 231 cubic inches, which is why an American gallon is smaller than the British imperial gallon."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "m ɪ l k",
-          "fastIpa": "mɪlk",
-          "notes": "单音节词；中间的 ɪ 是短促的『伊』，l 后紧跟 k 收尾，别拖长成『米尔克』。"
+          "slowIpa": "/ˈmɪlk/",
+          "fastIpa": "/mɪɫk/",
+          "carefulSpeakerGuide": "One syllable: MILK. Short lax 'ih' vowel, not 'ee'. The l is a dark l made with the back of the tongue raised, and the final k must be clearly released or at least stopped; do not add a vowel after it ('mil-kuh').",
+          "fastSpeechFeatures": [
+            "The l before k is dark: /ɫ/, which can sound almost like a short 'oo' glide to Chinese ears.",
+            "Before a consonant, as in 'milk carton', the k is often unreleased: /ˈmɪɫk̚ ˌkɑrʔn̩/."
+          ],
+          "intonationAndChunking": "In 'a GLASS of milk' the stress falls on 'glass' and 'milk' is lower; in 'whole MILK or SKIM?' contrastive stress can move onto the type word: 'WHOLE milk or SKIM?'",
+          "keyDifference": "Keep the dark l; many Chinese speakers drop it or turn it into a vowel, saying 'mi-o-k' or 'mik'."
         },
-        "usageNotes": "美国超市里单说 milk 默认是牛奶（cow's milk）；植物类饮品必须带前缀，如 oat milk、soy milk，不能单说 milk。作动词时 milk the cow 是挤奶，milk a situation 是借机榨取。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "milk",
+              "explanation": "No plural in normal use: say 'some milk', 'a glass of milk', 'a carton of milk', not 'a milk' or 'milks'. 'Milks' appears only for kinds ('plant-based milks'). It is also a regular verb: 'milk a cow'; figuratively 'milk it' means to exploit a situation for all it is worth."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a parent pouring cold milk from a plastic gallon jug into a child's glass at a sunny American kitchen table at breakfast, medium shot, natural morning window light, cereal bowls nearby; no text, labels, logos or captions; not an illustration or 3D render.",
+        "naturalSpeechIpa": "/mɪɫk/"
       }
     },
     {
       "id": "02",
       "word": "whole milk",
       "chinese": "全脂奶",
-      "ipa": "hoʊl mɪlk",
+      "ipa": "/ˈhoʊɫ mɪɫk/",
       "image": "vocab/milk-types/02.webp",
       "analysis": {
-        "sense": "Regular cow's milk with its full natural fat content left in — in the US, standardized at about 3.25% milkfat.",
-        "definition": "Cow's milk that has not had any fat removed, standardized in the US at around 3.25% milkfat; the richest and creamiest of the everyday drinking milks.",
-        "examples": [
-          "Toddlers usually drink whole milk for the extra fat and calories.",
-          "The recipe calls for whole milk, not skim."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "whole",
-            "pos": "adjective",
-            "chinese": "完整的；全体的"
-          },
-          {
-            "word": "milkfat",
-            "pos": "noun",
-            "chinese": "乳脂肪"
-          }
-        ],
-        "synonyms": [
-          "full-fat milk",
-          "regular milk"
-        ],
-        "antonyms": [
-          "skim milk",
-          "fat-free milk"
-        ],
-        "confusables": [
-          "skim milk",
-          "half-and-half"
-        ],
-        "history": "whole milk 的命名来自『完整的奶』：工业化分脂技术出现后，厂商把脱脂后的奶叫 skim，把什么都没拿走的原样奶强调为 whole（完整的）；美国法规把它的乳脂含量定在约 3.25%。",
-        "mnemonic": "whole 是『完整的、没动过的』：whole milk 就是一点脂肪都没被拿走的『完整版』牛奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Whole Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市乳品区的标准品类名；给幼儿和烘焙用时美国人默认选 whole milk。"
-        },
+        "translation": "全脂牛奶；全脂奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；英国多说 full-fat milk 或 whole milk，美国货架上 whole milk 是标准标签，红色瓶盖常代表全脂（各品牌不一）。",
+          "explanation": "Yes — 'whole milk' is the standard American name for milk with none of its fat removed, printed on cartons and used in coffee-shop orders.",
           "evidence": [
-            "美国儿科建议一到两岁幼儿喝 whole milk",
-            "超市标签 whole milk 旁常标注 vitamin D added"
+            "US cartons are labeled 'Whole Milk', standardized at about 3.25% milkfat; some regions also call it 'vitamin D milk' because it is fortified.",
+            "Coffee-shop customers say 'a latte with whole milk'; the shop default is often 2%.",
+            "British English also says 'whole milk', though Britons often say 'full-fat milk', which sounds British to Americans."
           ]
         },
+        "terms": [
+          {
+            "term": "whole milk",
+            "chinese": "全脂牛奶",
+            "ipa": "/ˈhoʊl ˌmɪlk/",
+            "originalMeaning": "Cow's milk from which no fat has been removed; in the US it contains about 3.25% milkfat. Neutral, everyday term used on labels and menus.",
+            "synonyms": [
+              "full-fat milk",
+              "vitamin D milk"
+            ],
+            "antonyms": [
+              "skim milk",
+              "nonfat milk"
+            ],
+            "examples": [
+              "The recipe works with skim, but whole milk gives the custard a richer texture.",
+              "My pediatrician told us to switch our toddler to whole milk after his first birthday."
+            ],
+            "historicalEvolution": "'Whole' here keeps its old sense of 'complete, with nothing taken away', from Old English 'hal'. 'Whole milk' has been used since the 1700s to contrast milk with its cream intact against skimmed milk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hoʊl mɪlk",
-          "fastIpa": "hoʊl mɪlk",
-          "notes": "whole 的 oʊ 是双元音，从『欧』滑到『乌』；别把 whole 读成『霍』。"
+          "slowIpa": "/ˈhoʊl ˌmɪlk/",
+          "fastIpa": "/ˈhoʊɫ mɪɫk/",
+          "carefulSpeakerGuide": "Two words, stress on the first: WHOLE milk. 'Whole' sounds exactly like 'hole': an 'oh' glide followed by a dark l. The w in the spelling is silent.",
+          "fastSpeechFeatures": [
+            "'Whole' ends in a dark l that links straight into the m of 'milk': /ˈhoʊɫmɪɫk/.",
+            "The diphthong in 'whole' may sound shorter before the dark l."
+          ],
+          "intonationAndChunking": "In an order, 'a LATte with WHOLE milk', the type word 'whole' carries the stress because it is the information that matters.",
+          "keyDifference": "Do not pronounce the w: 'whole' is /hoʊl/, not 'wh-ole' or 'hu-ole'."
         },
-        "usageNotes": "美国语境里 whole milk 乳脂约 3.25%，常和 vitamin D milk 指同一种产品。做拿铁、喂幼儿、做浓汤时优先用它；减脂期的人才会换 low-fat 或 skim。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "whole milk",
+              "explanation": "Adjective plus noun functioning as one name; uncountable like 'milk', so 'a carton of whole milk', not 'a whole milk'. Before another noun it is hyphenated: 'whole-milk yogurt', 'whole-milk mozzarella'. In orders 'whole' alone can stand for it: 'Whole or skim?'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a shopper in an American supermarket reaching into the refrigerated dairy case for a plastic jug of milk among rows of milk jugs with different colored caps, medium shot, cool store lighting; no readable text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈhoʊɫ mɪɫk/"
       }
     },
     {
       "id": "03",
       "word": "skim milk",
       "chinese": "脱脂奶",
-      "ipa": "skɪm mɪlk",
+      "ipa": "/ˈskɪm mɪɫk/",
       "image": "vocab/milk-types/03.webp",
       "analysis": {
-        "sense": "Cow's milk with nearly all the fat removed — in the US, less than 0.5% milkfat, also labeled fat-free milk.",
-        "definition": "Milk from which the cream has been skimmed off, leaving almost no fat (under 0.5% in the US); thinner and bluer-white than whole milk, also sold as fat-free milk.",
-        "examples": [
-          "She drinks skim milk to cut calories.",
-          "Skim milk tastes watery compared to whole milk."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "skim",
-            "pos": "verb",
-            "chinese": "撇去（浮油/浮沫）；略读"
-          },
-          {
-            "word": "fat-free",
-            "pos": "adjective",
-            "chinese": "脱脂的；无脂肪的"
-          }
-        ],
-        "synonyms": [
-          "fat-free milk",
-          "nonfat milk"
-        ],
-        "antonyms": [
-          "whole milk",
-          "full-fat milk"
-        ],
-        "confusables": [
-          "whole milk",
-          "low-fat milk"
-        ],
-        "history": "skim 本义是『撇去表面那一层』：传统做法是等牛奶静置后把浮在上面的奶油撇走，剩下的就是 skim milk；现代离心分脂后，美国标签也常写 nonfat / fat-free milk。",
-        "mnemonic": "skim 是用勺子『撇』走浮层：把奶油那一层撇掉，剩下的就是脱脂奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Skim Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市标准品类名；美国标签上 skim milk 与 nonfat milk、fat-free milk 基本同义。"
-        },
+        "translation": "脱脂牛奶；脱脂奶",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美式英语固定说 skim milk；英式更常说 skimmed milk——这是本主题里少见的美英说法差异点，美国人几乎不说 skimmed。",
+          "status": "american",
+          "explanation": "Yes — 'skim milk' is the American term; British English says 'skimmed milk', which sounds British in the US.",
           "evidence": [
-            "美国超市标签以 skim milk / fat-free milk 为主",
-            "点咖啡时说 skim milk 是地道的美式点单法"
+            "US cartons read 'Fat Free Milk' or 'Skim Milk', often both, and stores and diners say 'skim'.",
+            "In coffee shops Americans order 'a skim latte' or 'nonfat'; 'skinny' means a latte with skim milk and sugar-free syrup.",
+            "British supermarkets label it 'skimmed milk', with a past-participle -ed that Americans drop."
           ]
         },
+        "terms": [
+          {
+            "term": "skim milk",
+            "chinese": "脱脂牛奶",
+            "ipa": "/ˈskɪm ˌmɪlk/",
+            "originalMeaning": "Milk with almost all of its fat removed, under 0.5% milkfat in the US; also labeled fat-free or nonfat milk. Thinner and slightly bluish compared with whole milk.",
+            "synonyms": [
+              "nonfat milk",
+              "fat-free milk"
+            ],
+            "antonyms": [
+              "whole milk",
+              "full-fat milk"
+            ],
+            "examples": [
+              "I switched to skim milk in my cereal, and now whole milk tastes like cream to me.",
+              "Can I get a tall latte with skim milk, please?"
+            ],
+            "historicalEvolution": "From the verb 'skim' (to remove from the surface), Middle English 'skimen', related to 'scum'. Cream was once skimmed off milk left to stand; 'skimmed milk' dates from the 1500s, and the clipped American 'skim milk' became standard in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skɪm mɪlk",
-          "fastIpa": "skɪm mɪlk",
-          "notes": "skim 的 ɪ 短促，别读成『斯基姆』的长音 iː；sk- 开头干脆利落。"
+          "slowIpa": "/ˈskɪm ˌmɪlk/",
+          "fastIpa": "/ˈskɪm mɪɫk/",
+          "carefulSpeakerGuide": "Stress the first word: SKIM milk. Both words have the short 'ih' vowel. Start 'skim' with s plus an unaspirated k, no vowel between them ('suh-kim' is wrong).",
+          "fastSpeechFeatures": [
+            "The two m sounds merge into one long m: /ˈskɪmːɪɫk/ in quick speech.",
+            "After s, the k has no puff of air, so it sounds close to a g: 'sgim'."
+          ],
+          "intonationAndChunking": "Said as one unit: 'with SKIM milk'. In a contrast, 'not WHOLE, SKIM', the type word alone carries the stress.",
+          "keyDifference": "Keep the s-k cluster tight with no inserted vowel, and do not lengthen the vowel into 'skeem'."
         },
-        "usageNotes": "注意美英差异：美国写 skim milk，英国写 skimmed milk。脱脂奶脂肪低于 0.5%，口感明显比全脂奶稀薄，冲咖啡容易显得水感。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "skim milk",
+              "explanation": "Here 'skim' acts as a noun modifier (American) where British English uses the participle 'skimmed'. Uncountable: 'a glass of skim milk'. 'Skim' alone works as a noun in orders: 'I'll take skim.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a barista at a coffee shop counter pouring steamed milk from a stainless pitcher into a latte cup while a customer watches, close-medium shot, warm natural light from the front window; no text, menus, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈskɪm mɪɫk/"
       }
     },
     {
       "id": "04",
       "word": "low-fat milk",
       "chinese": "低脂奶",
-      "ipa": "loʊ fæt mɪlk",
+      "ipa": "/ˌloʊˈfæʔ ˈmɪɫk/",
       "image": "vocab/milk-types/04.webp",
       "analysis": {
-        "sense": "Cow's milk with part of the fat removed — in US stores, usually labeled 1% or 2% by milkfat.",
-        "definition": "Milk with reduced fat content, sold in the US mainly as 2% reduced-fat milk and 1% low-fat milk; a middle ground between whole milk and skim milk.",
-        "examples": [
-          "We usually buy low-fat milk for everyday drinking.",
-          "The school cafeteria serves low-fat milk with lunch."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "low-fat",
-            "pos": "adjective",
-            "chinese": "低脂的"
-          },
-          {
-            "word": "reduced-fat",
-            "pos": "adjective",
-            "chinese": "减脂的"
-          }
-        ],
-        "synonyms": [
-          "reduced-fat milk",
-          "1% milk",
-          "2% milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "skim milk",
-          "whole milk"
-        ],
-        "history": "low-fat 是美国食品标签时代的产物：20 世纪后半叶低脂饮食风潮兴起，乳品厂把 2% 和 1% 这类『减了一部分脂肪』的奶统一归入 low-fat / reduced-fat 品类推向市场。",
-        "mnemonic": "low（低）+ fat（脂肪）直译就是低脂奶：脂肪被拿走一部分，但还没拿光——拿光的是 skim。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Low-Fat Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市与营养标签用语；美国人日常更常直接说百分号：two percent、one percent。"
-        },
+        "translation": "低脂牛奶；低脂奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国货架的实际叫法是 2% reduced-fat 和 1% low-fat，报百分比是最地道的买法。",
+          "explanation": "Yes — 'low-fat milk' is understood and appears on US labels, but in everyday speech Americans usually name the percentage: 'one percent' or 'two percent'.",
           "evidence": [
-            "美国人买奶常直接说 a gallon of 2%",
-            "学校午餐菜单上常见 low-fat milk"
+            "Under US labeling rules 'low-fat milk' is the official name for 1% milk; 2% milk is labeled 'reduced-fat milk'.",
+            "People ask 'Do we have two percent?' or say 'I drink one percent' far more often than 'low-fat milk'.",
+            "School lunch and nutrition guidelines use 'low-fat milk' in their formal wording."
           ]
         },
+        "terms": [
+          {
+            "term": "low-fat milk",
+            "chinese": "低脂牛奶",
+            "ipa": "/ˌloʊˈfæt ˈmɪlk/",
+            "originalMeaning": "Milk with part of its fat removed; in strict US labeling, milk with 1% milkfat, though people use it loosely for 1% and 2% milk alike.",
+            "synonyms": [
+              "reduced-fat milk",
+              "one percent milk",
+              "two percent milk"
+            ],
+            "antonyms": [
+              "whole milk",
+              "full-fat milk"
+            ],
+            "examples": [
+              "The school cafeteria only serves low-fat milk and water now.",
+              "Her doctor suggested switching to low-fat milk to cut back on saturated fat."
+            ],
+            "historicalEvolution": "'Low-fat' as a compound adjective spread in the mid-20th century with diet and nutrition advice; US federal standards in the 1990s fixed 'low-fat milk' as the name for 1% milk."
+          },
+          {
+            "term": "two percent milk",
+            "chinese": "百分之二脂肪牛奶；2%低脂奶",
+            "ipa": "/ˈtu pɚˈsɛnt ˈmɪlk/",
+            "originalMeaning": "Milk with 2% milkfat, the most commonly bought milk in many US households; usually shortened to 'two percent'. Written '2% milk' on labels.",
+            "synonyms": [
+              "reduced-fat milk",
+              "2%"
+            ],
+            "antonyms": [
+              "whole milk",
+              "skim milk"
+            ],
+            "examples": [
+              "We're out of whole, so I got two percent instead.",
+              "Most coffee shops use two percent milk unless you ask for something else."
+            ],
+            "historicalEvolution": "An American label-based name that appeared in the 1960s and 1970s as dairies sold milk by its fat percentage; the clipped 'two percent' became the everyday spoken form."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "loʊ fæt mɪlk",
-          "fastIpa": "loʊ fæt mɪlk",
-          "notes": "fat 的 æ 要张大嘴读『法特』的 æ 音，别读成『费特』；low 的 oʊ 是双元音。"
+          "slowIpa": "/ˌloʊ.ˈfæt ˈmɪlk/",
+          "fastIpa": "/ˌloʊˈfæʔ ˈmɪɫk/",
+          "carefulSpeakerGuide": "Low-FAT MILK: secondary stress on 'low', strong stress on 'fat' and 'milk'. 'Fat' has the wide American 'a' in 'cat', with the jaw open; do not make it 'fet' or 'fut'.",
+          "fastSpeechFeatures": [
+            "The t of 'fat' before m becomes a glottal stop or is unreleased: 'fa' milk'.",
+            "'Low' keeps a clear 'oh' glide; it is not reduced."
+          ],
+          "intonationAndChunking": "Spoken as one chunk with stress building to 'fat': 'a carton of low-FAT milk'. In contrast with whole milk, 'LOW-fat' gets the stress.",
+          "keyDifference": "Make the vowel in 'fat' /æ/, clearly different from 'fet'; it is the vowel that distinguishes the word."
         },
-        "usageNotes": "⚠️ 海报把 fat 的标音写成了 fiet 一类形状，正确读法是 fæt。本词在美国实际购买时多用百分比表达：2% 严格说是 reduced-fat，1% 才是标签上的 low-fat，但口语里常混称 low-fat。"
+        "grammar": {
+          "structure": "Compound adjective + noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "low-fat",
+              "explanation": "A hyphenated compound adjective before a noun: 'low-fat milk', 'low-fat yogurt'. After a verb the hyphen is usually kept as a fixed term: 'This yogurt is low-fat.' Comparative forms are rare; say 'lower in fat'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a school cafeteria line where a child picks up a small carton of milk from a tray of cold milk cartons, medium shot, bright fluorescent and window light; no readable text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˌloʊˈfæʔ ˈmɪɫk/"
       }
     },
     {
       "id": "05",
       "word": "lactose-free milk",
       "chinese": "无乳糖奶",
-      "ipa": "ˈlæktoʊs fri mɪlk",
+      "ipa": "/ˈlæktoʊsfri ˈmɪɫk/",
       "image": "vocab/milk-types/05.webp",
       "analysis": {
-        "sense": "Real cow's milk treated with the enzyme lactase so the milk sugar (lactose) is broken down, making it drinkable for lactose-intolerant people.",
-        "definition": "Regular dairy milk with added lactase enzyme that pre-digests the lactose; tastes slightly sweeter than normal milk and is made for people with lactose intolerance.",
-        "examples": [
-          "Lactose-free milk lets my dad enjoy cereal again.",
-          "This lactose-free milk tastes a bit sweeter than regular milk."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "lactose",
-            "pos": "noun",
-            "chinese": "乳糖"
-          },
-          {
-            "word": "lactase",
-            "pos": "noun",
-            "chinese": "乳糖酶"
-          },
-          {
-            "word": "lactose intolerance",
-            "pos": "noun",
-            "chinese": "乳糖不耐受"
-          }
-        ],
-        "synonyms": [
-          "lactose-free dairy milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "dairy-free milk",
-          "lactose"
-        ],
-        "history": "lactose 由拉丁语 lac（奶）加 -ose（糖类后缀）构成，就是『奶里的糖』；20 世纪 80 年代起，美国品牌（如 Lactaid）把乳糖酶加入牛奶提前分解乳糖，lactose-free milk 随之成为超市固定品类。",
-        "mnemonic": "lactose 是『奶糖』，free 是『免除』：lactose-free 就是把奶糖免除掉的奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Lactose-Free Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "超市标签与健康语境用词；家里有人乳糖不耐时是日常口头词。"
-        },
+        "translation": "无乳糖牛奶；无乳糖奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国市场由 Lactaid 等品牌普及，lactose-free 是货架标准标签。",
+          "explanation": "Yes — 'lactose-free milk' is the standard American name, printed on cartons such as those from Lactaid and on store-brand labels.",
           "evidence": [
-            "美国超市有整排 lactose-free milk 专区",
-            "乳糖不耐在美国是极常见的饮食话题"
+            "US supermarkets shelve 'lactose-free milk' next to regular milk, and Lactaid is so familiar that Americans may use the brand name for the product.",
+            "The related phrase 'lactose intolerant' is common everyday vocabulary in the US.",
+            "The term is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "lactose-free milk",
+            "chinese": "无乳糖牛奶",
+            "ipa": "/ˈlæktoʊsˌfri ˈmɪlk/",
+            "originalMeaning": "Real cow's milk treated with the enzyme lactase so that its milk sugar is already broken down, making it suitable for people who cannot digest lactose; it tastes slightly sweeter.",
+            "synonyms": [
+              "lactase-treated milk"
+            ],
+            "antonyms": [
+              "regular milk"
+            ],
+            "examples": [
+              "I buy lactose-free milk for my husband because regular milk upsets his stomach.",
+              "Lactose-free milk is still dairy, so it isn't an option for vegans."
+            ],
+            "historicalEvolution": "'Lactose' comes from French, built on Latin 'lac, lactis' (milk) plus the chemical suffix '-ose', and is recorded in English from the mid-1800s. Lactase-treated milk reached US stores in the 1980s, and 'lactose-free' followed the pattern of 'sugar-free' and 'fat-free'."
+          },
+          {
+            "term": "lactose intolerant",
+            "chinese": "乳糖不耐受的",
+            "ipa": "/ˈlæktoʊs ɪnˈtɑlɚənt/",
+            "originalMeaning": "Unable to digest lactose properly, so that dairy causes bloating, cramps or other digestive trouble. Everyday and medical.",
+            "synonyms": [
+              "lactose-sensitive"
+            ],
+            "antonyms": [
+              "lactose tolerant"
+            ],
+            "examples": [
+              "I'm lactose intolerant, so I'll skip the cheese plate.",
+              "Many adults don't realize they're mildly lactose intolerant until they cut out dairy."
+            ],
+            "historicalEvolution": "A 20th-century medical phrase combining 'lactose' with 'intolerant' in its medical sense of being unable to take a substance; 'lactose intolerance' became common public vocabulary in the US from the 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlæk toʊs fri mɪlk",
-          "fastIpa": "ˈlæktoʊs fri mɪlk",
-          "notes": "重音在 lactose 的第一音节 ˈlæk；free 的 iː 要读足，别读成短音。"
+          "slowIpa": "/ˈlæk.toʊs.ˌfri ˈmɪlk/",
+          "fastIpa": "/ˈlæktoʊsfri ˈmɪɫk/",
+          "carefulSpeakerGuide": "LAC-tose-free MILK. 'Lac' has the open 'a' of 'cat'. The second syllable is 'tohs' with an s sound, not z, in most American speech. Then 'free' with a clear f and r.",
+          "fastSpeechFeatures": [
+            "The s of 'lactose' runs straight into the f of 'free' with no vowel between them: /ˈlæktoʊsfri/.",
+            "The k in 'lac-' is unreleased before t: /ˈlæk̚toʊs/."
+          ],
+          "intonationAndChunking": "'Do you have LACtose-free MILK?' Stress on 'lac' and on 'milk'; '-tose-free' stays light in between.",
+          "keyDifference": "Do not add a vowel between consonants in 'lac-tose-free'; keep 'ks', 'sf' and 'fr' as tight clusters."
         },
-        "usageNotes": "⚠️ 海报把 lactose 的首音节标成了 kektoʊs 一类，正确读法是 ˈlæktoʊs fri。注意区分：lactose-free milk 仍是真牛奶（dairy），只是去了乳糖；dairy-free 则指完全不含奶的植物饮品，两者不是一回事。"
+        "grammar": {
+          "structure": "Compound adjective + noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "lactose-free",
+              "explanation": "Noun plus '-free' forms an adjective meaning 'without': 'lactose-free', 'gluten-free', 'sugar-free'. Hyphenated before a noun and usually after a verb too: 'This ice cream is lactose-free.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in a supermarket dairy aisle comparing two milk cartons, one in each hand, reading the side panels, medium close-up, cool refrigerated-case lighting; no readable text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈlæktoʊsfri ˈmɪɫk/"
       }
     },
     {
       "id": "06",
       "word": "chocolate milk",
       "chinese": "巧克力奶",
-      "ipa": "ˈtʃɔklət mɪlk",
+      "ipa": "/ˈtʃɑklət̚ mɪɫk/",
       "image": "vocab/milk-types/06.webp",
       "analysis": {
-        "sense": "Milk flavored with chocolate or cocoa and sweetened — a sweet brown drink sold ready-made in cartons and bottles.",
-        "definition": "Sweetened milk flavored with cocoa or chocolate syrup, sold ready to drink; popular with kids and widely used as a post-workout recovery drink in the US.",
-        "examples": [
-          "The kids get chocolate milk with their school lunch.",
-          "After the race, he drank a bottle of chocolate milk."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "chocolate",
-            "pos": "noun",
-            "chinese": "巧克力"
-          },
-          {
-            "word": "cocoa",
-            "pos": "noun",
-            "chinese": "可可（粉）"
-          }
-        ],
-        "synonyms": [
-          "cocoa milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cocoa",
-          "hot chocolate"
-        ],
-        "history": "chocolate 源自纳瓦特尔语 xocolatl（可可饮料），经西班牙语进入英语；把可可和糖调进牛奶的做法 19 世纪起在欧美普及，20 世纪成为美国学校午餐和超市的固定饮品。",
-        "mnemonic": "chocolate + milk 直译：棕色、甜甜、装在小纸盒里的那杯，就是巧克力奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Chocolate Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "儿童与日常饮品词；美国学校食堂里 chocolate milk 是标志性饮品。"
-        },
+        "translation": "巧克力牛奶；巧克力奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国学校午餐和运动后恢复饮品的语境让这个词在美式日常里出现频率极高。",
+          "explanation": "Yes — 'chocolate milk' is the everyday American name, sold in school cafeterias, gas stations and supermarkets.",
           "evidence": [
-            "美国学校食堂的 chocolate milk 是经典搭配",
-            "运动营养科普常推荐 chocolate milk 作为恢复饮品"
+            "US school lunches traditionally offer white milk and chocolate milk, and the choice is a familiar childhood memory.",
+            "American athletes and ads promote chocolate milk as a post-workout recovery drink.",
+            "British English says 'chocolate milk' too, but also 'chocolate milkshake' or 'flavoured milk' for bottled versions."
           ]
         },
+        "terms": [
+          {
+            "term": "chocolate milk",
+            "chinese": "巧克力牛奶",
+            "ipa": "/ˈtʃɑklət ˌmɪlk/",
+            "originalMeaning": "Milk sweetened and flavored with cocoa or chocolate syrup, sold ready to drink or stirred together at home. Associated with kids, school lunches and post-workout drinks.",
+            "synonyms": [
+              "chocolate-flavored milk",
+              "chocolate drink"
+            ],
+            "antonyms": [
+              "plain milk",
+              "white milk"
+            ],
+            "examples": [
+              "The kids are allowed chocolate milk only on Fridays.",
+              "After a long run, he grabs a bottle of chocolate milk from the gas station."
+            ],
+            "historicalEvolution": "'Chocolate' came into English in the early 1600s through Spanish from Nahuatl; early European chocolate was itself a drink often mixed with milk. Ready-made chocolate milk became an American dairy staple in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɔk lət mɪlk",
-          "fastIpa": "ˈtʃɔklət mɪlk",
-          "notes": "chocolate 实际只读两个音节 ˈtʃɔk-lət，中间的 -co- 不发音，别读成三音节『巧克力特』。"
+          "slowIpa": "/ˈtʃɑk.lət ˌmɪlk/",
+          "fastIpa": "/ˈtʃɑklət̚ mɪɫk/",
+          "carefulSpeakerGuide": "CHOC-lit milk: Americans say 'chocolate' with two syllables, not three. The first vowel is the open 'ah', the second is a weak 'luh' or 'lit'.",
+          "fastSpeechFeatures": [
+            "The middle o is dropped: 'choc-lit', /ˈtʃɑklət/.",
+            "The final t of 'chocolate' is unreleased or glottal before m: 'choc-li' milk'."
+          ],
+          "intonationAndChunking": "'Can I have CHOClate milk?' The main stress is on 'choc'; 'milk' is lower and quick.",
+          "keyDifference": "Say two syllables, 'CHOC-lit', instead of the spelling-based 'cho-co-late'."
         },
-        "usageNotes": "chocolate milk 是冷藏即饮的甜奶；hot chocolate 是热饮的可可，两者别混。美国学校里把普通白牛奶叫 white milk，正是为了和 chocolate milk 对照。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "chocolate milk",
+              "explanation": "The first noun names the flavor; the whole is uncountable: 'a carton of chocolate milk'. In orders, counted servings are common: 'Two chocolate milks, please.' 'Chocolate' as a modifier never takes '-y' here: not 'chocolatey milk'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an elementary school student in a cafeteria opening a small carton and drinking brown chocolate milk through a straw, with a lunch tray in front, medium shot, bright natural light from high windows; no readable text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈtʃɑklət̚ mɪɫk/"
       }
     },
     {
       "id": "07",
       "word": "goat milk",
       "chinese": "羊奶",
-      "ipa": "ɡoʊt mɪlk",
+      "ipa": "/ˈɡoʊʔ mɪɫk/",
       "image": "vocab/milk-types/07.webp",
       "analysis": {
-        "sense": "Milk from goats — slightly tangy, with smaller fat globules than cow's milk, and the base of many fresh cheeses.",
-        "definition": "Milk produced by goats, with a mildly tangy flavor and smaller fat globules than cow's milk; drunk on its own and widely used for goat cheese and yogurt.",
-        "examples": [
-          "Some people who can't handle cow's milk do fine with goat milk.",
-          "This salad is topped with cheese made from goat milk."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "goat",
-            "pos": "noun",
-            "chinese": "山羊"
-          },
-          {
-            "word": "goat cheese",
-            "pos": "noun",
-            "chinese": "羊奶酪"
-          }
-        ],
-        "synonyms": [
-          "goat's milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cow's milk",
-          "sheep's milk"
-        ],
-        "history": "goat 是古英语 gāt 来的古老农家词；山羊是人类最早驯化的奶畜之一，goat milk 在地中海和中东饮食里的历史比牛奶更久，近代又因『相对易消化』在美国健康食品货架走红。",
-        "mnemonic": "goat（山羊）+ milk：闻起来带一点膻香、做奶酪特别香的，就是羊奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Goat Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市与农贸市场常见品类；也可写 goat's milk，两者在美国都通用。"
-        },
+        "translation": "山羊奶；羊奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健康食品店和农贸市场里 goat milk 及羊奶酪都很常见。",
+          "explanation": "Yes — Americans say both 'goat milk' and 'goat's milk'; US product labels lean toward 'goat milk', and both sound natural.",
           "evidence": [
-            "美国超市冷藏区常见小瓶装 goat milk",
-            "goat cheese 是美式沙拉菜单的常客"
+            "US brands sell 'goat milk' in cartons and cans, and also goat milk soap and lotion.",
+            "Cookbooks and conversation often use the possessive 'goat's milk', which is equally correct.",
+            "The Chinese poster gloss can also cover sheep's milk; in English 'goat milk' comes only from goats, and 'sheep's milk' is a separate product."
           ]
         },
+        "terms": [
+          {
+            "term": "goat milk",
+            "chinese": "山羊奶",
+            "ipa": "/ˈɡoʊt ˌmɪlk/",
+            "originalMeaning": "Milk produced by goats, slightly tangy and with smaller fat globules than cow's milk; drunk plain and made into cheese, yogurt and soap.",
+            "synonyms": [
+              "goat's milk"
+            ],
+            "antonyms": [
+              "cow's milk"
+            ],
+            "examples": [
+              "Some parents try goat milk when cow's milk doesn't agree with their kids.",
+              "The farm stand sells goat milk soap made from their own herd."
+            ],
+            "historicalEvolution": "'Goat' comes from Old English 'gat'. Goats were among the first domesticated dairy animals, and 'goat's milk' is attested in English for centuries; the attributive 'goat milk' became common in American labeling in the 20th century."
+          },
+          {
+            "term": "goat cheese",
+            "chinese": "山羊奶酪",
+            "ipa": "/ˈɡoʊt ˌtʃiz/",
+            "originalMeaning": "Cheese made from goat milk, in American usage usually the soft, tangy fresh kind also called chèvre. British English more often says 'goat's cheese'.",
+            "synonyms": [
+              "chèvre"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The salad comes with beets, walnuts and crumbled goat cheese.",
+              "I spread some goat cheese on a cracker and topped it with honey."
+            ],
+            "historicalEvolution": "Goat cheese has been made since antiquity around the Mediterranean; the American restaurant term 'goat cheese' and the borrowed French 'chèvre' (goat) spread with the farm-to-table movement of the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡoʊt mɪlk",
-          "fastIpa": "ɡoʊt mɪlk",
-          "notes": "goat 的 oʊ 是双元音『欧乌』滑音；t 收尾要轻，别加元音读成『勾特』。"
+          "slowIpa": "/ˈɡoʊt ˌmɪlk/",
+          "fastIpa": "/ˈɡoʊʔ mɪɫk/",
+          "carefulSpeakerGuide": "GOAT milk, stress on 'goat'. 'Goat' has the 'oh' glide, ending in a short stop t. Keep it distinct from 'got' /ɡɑt/.",
+          "fastSpeechFeatures": [
+            "The t of 'goat' before m is a glottal stop: 'goa' milk'.",
+            "In 'goat's milk' the ts cluster stays: /ˈɡoʊts ˌmɪlk/."
+          ],
+          "intonationAndChunking": "'Is that GOAT milk?' Stress on 'goat', since it tells you the animal.",
+          "keyDifference": "Make 'goat' a full 'oh' diphthong so it does not sound like 'got' or 'gut'."
         },
-        "usageNotes": "写法 goat milk 与 goat's milk 都对。羊奶的膻味来自短链脂肪酸，怕膻的人做奶酪、酸奶吃往往比直接喝更容易接受。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "goat milk",
+              "explanation": "Noun plus noun; the first names the source animal. The possessive 'goat's milk' means the same; both are uncountable. Parallel forms: 'cow's milk', 'sheep's milk', 'goat cheese'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a farmer milking a white dairy goat by hand into a steel pail in a small wooden barn, medium shot, soft daylight through the barn door; no text, signs, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈɡoʊʔ mɪɫk/"
       }
     },
     {
       "id": "08",
       "word": "strawberry milk",
       "chinese": "草莓奶",
-      "ipa": "ˈstrɔˌbɛri mɪlk",
+      "ipa": "/ˈstrɑbɚi mɪɫk/",
       "image": "vocab/milk-types/08.webp",
       "analysis": {
-        "sense": "Milk flavored with strawberry, usually sweetened and pink — sold bottled or made by stirring strawberry syrup or powder into milk.",
-        "definition": "Sweetened milk with strawberry flavoring, typically pink in color; sold ready-made in bottles and cartons, or made at home with strawberry syrup or drink mix.",
-        "examples": [
-          "She ordered a tall glass of strawberry milk at the diner.",
-          "Strawberry milk is his favorite after-school treat."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "strawberry",
-            "pos": "noun",
-            "chinese": "草莓"
-          },
-          {
-            "word": "milkshake",
-            "pos": "noun",
-            "chinese": "奶昔"
-          }
-        ],
-        "synonyms": [
-          "strawberry-flavored milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "strawberry smoothie",
-          "milkshake"
-        ],
-        "history": "strawberry 由古英语 strēaw（稻草）加 berige（浆果）构成；草莓味调味奶是 20 世纪调味奶品类的一员，在美国多以粉色瓶装奶和冲调粉（如 Nesquik 草莓粉）的形式流行。",
-        "mnemonic": "strawberry + milk：粉红色、草莓香、甜甜的那杯，就是草莓奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Strawberry Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "儿童饮品与超市即饮品类词，语气轻松日常。"
-        },
+        "translation": "草莓牛奶；草莓奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市有瓶装 strawberry milk，家庭也常用草莓冲调粉自制。",
+          "explanation": "Yes — 'strawberry milk' is the normal American name for pink strawberry-flavored milk, bottled or made with syrup or powder.",
           "evidence": [
-            "美国超市冷藏柜常见粉色瓶装 strawberry milk",
-            "草莓味冲调粉加牛奶是美国家庭常见做法"
+            "Americans know it from school cafeterias, convenience stores and powdered drink mixes such as Nesquik.",
+            "It is less common than chocolate milk in the US, and Korean-style banana and strawberry milk has a following in Asian markets.",
+            "The same term is used in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "strawberry milk",
+            "chinese": "草莓牛奶",
+            "ipa": "/ˈstrɔˌbɛri ˌmɪlk/",
+            "originalMeaning": "Milk sweetened and flavored with strawberry, typically pink; sold ready-made or mixed at home from syrup or powder. Mostly associated with children.",
+            "synonyms": [
+              "strawberry-flavored milk",
+              "pink milk"
+            ],
+            "antonyms": [
+              "plain milk",
+              "white milk"
+            ],
+            "examples": [
+              "My daughter always picks strawberry milk over chocolate at the store.",
+              "He stirred two spoonfuls of pink powder into a glass to make strawberry milk."
+            ],
+            "historicalEvolution": "'Strawberry' goes back to Old English 'streawberige', of uncertain reason for the 'straw'. Strawberry-flavored milk spread with flavored syrups and powders in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstrɔ ˌbɛ ri mɪlk",
-          "fastIpa": "ˈstrɔˌbɛri mɪlk",
-          "notes": "strawberry 读三音节 ˈstrɔ-bɛ-ri，中间的 -w- 不单独发音，别读成『草莓』式的四音节。"
+          "slowIpa": "/ˈstrɔ.ˌbɛ.ri ˌmɪlk/",
+          "fastIpa": "/ˈstrɑbɚi mɪɫk/",
+          "carefulSpeakerGuide": "STRAW-ber-ry milk. Stress on 'straw'. Start with the tight cluster s-t-r, no vowel inserted. Many Americans pronounce 'straw' with the 'ah' vowel.",
+          "fastSpeechFeatures": [
+            "'-berry' often reduces to 'b'ry' or 'ber-ee' with an r-colored schwa: /ˈstrɑbɚi/.",
+            "The 'tr' cluster is often pronounced close to 'chr': 'schraw-berry'."
+          ],
+          "intonationAndChunking": "'Can I get a STRAWberry milk?' Main stress on 'straw', with 'milk' lower.",
+          "keyDifference": "Pronounce 'str' as one cluster, not 'su-tu-raw'; the American r must be strong."
         },
-        "usageNotes": "strawberry milk 是调味奶（液体、能直接喝），和更浓稠、加冰淇淋打的 strawberry milkshake（奶昔）不是一回事。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "strawberry milk",
+              "explanation": "Flavor noun plus 'milk'; uncountable in general ('a glass of strawberry milk'), but countable for servings or bottles ('two strawberry milks'). Plural of 'strawberry' is 'strawberries', but the modifier stays singular."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young girl at a kitchen counter sipping pink strawberry milk from a clear glass with a straw, a bowl of fresh strawberries beside her, medium close-up, soft afternoon window light; no text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈstrɑbɚi mɪɫk/"
       }
     },
     {
       "id": "09",
       "word": "organic milk",
       "chinese": "有机奶",
-      "ipa": "ɔrˈɡænɪk mɪlk",
+      "ipa": "/ɔrˈɡænɪk ˈmɪɫk/",
       "image": "vocab/milk-types/09.webp",
       "analysis": {
-        "sense": "Milk from cows raised under certified organic standards — fed organic feed, given no antibiotics or growth hormones, with access to pasture.",
-        "definition": "Milk produced under USDA organic rules in the US: cows eat organic feed, receive no antibiotics or added growth hormones, and must have pasture access; it sells at a premium price.",
-        "examples": [
-          "Organic milk costs more, but they buy it for the kids.",
-          "We switched to organic milk for the kids."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "organic",
-            "pos": "adjective",
-            "chinese": "有机的"
-          },
-          {
-            "word": "hormone-free",
-            "pos": "adjective",
-            "chinese": "无激素的"
-          }
-        ],
-        "synonyms": [
-          "certified organic milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "whole milk",
-          "raw milk"
-        ],
-        "history": "organic 源自希腊语 organikos（器官的、成体系的）；现代『有机食品』义在 20 世纪中期兴起，美国 1990 年通过有机食品生产法、2002 年启用 USDA Organic 认证，organic milk 从此成为有官方标准的品类名。",
-        "mnemonic": "organic 在这里不是『器官』，是『有机种植养殖』：牛吃有机草料、不打激素抗生素，产的奶才叫有机奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Organic Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "超市标签与健康消费用词；USDA Organic 认证标志是美国货架上的正式背书。"
-        },
+        "translation": "有机牛奶；有机奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国以 USDA Organic 为认证标准，organic milk 是超市溢价品类。",
+          "explanation": "Yes — 'organic milk' is standard in the US, where 'organic' is a regulated label backed by the USDA Organic seal.",
           "evidence": [
-            "美国超市的 organic milk 普遍比普通奶贵一截",
-            "USDA Organic 绿标是美国消费者认有机的主要依据"
+            "In the US, milk can be sold as organic only if it meets USDA National Organic Program rules: organic feed, no antibiotics or added hormones, pasture access.",
+            "Americans often contrast organic milk with 'conventional milk' and associate it with a higher price.",
+            "Shoppers also see related claims such as 'grass-fed' and 'rBST-free' on milk cartons."
           ]
         },
+        "terms": [
+          {
+            "term": "organic milk",
+            "chinese": "有机牛奶",
+            "ipa": "/ɔrˈɡænɪk ˈmɪlk/",
+            "originalMeaning": "Milk from cows raised under certified organic standards, fed organic feed without antibiotics or synthetic growth hormones and given pasture access. Sold at a premium.",
+            "synonyms": [
+              "certified organic milk"
+            ],
+            "antonyms": [
+              "conventional milk"
+            ],
+            "examples": [
+              "Organic milk costs almost twice as much, but it lasts longer in our fridge.",
+              "She only buys organic milk for the baby."
+            ],
+            "historicalEvolution": "'Organic' goes back through Latin to Greek 'organikos' (of an instrument or organ). The farming sense, 'produced without synthetic chemicals', arose in the 1940s, and the US set national organic standards in 2002."
+          },
+          {
+            "term": "grass-fed",
+            "chinese": "草饲的",
+            "ipa": "/ˈɡræsˌfɛd/",
+            "originalMeaning": "Raised mainly on grass and pasture rather than grain; used of cattle and their milk, butter and beef, often as a premium label claim.",
+            "synonyms": [
+              "pasture-raised"
+            ],
+            "antonyms": [
+              "grain-fed"
+            ],
+            "examples": [
+              "The grass-fed butter has a deeper yellow color.",
+              "This brand says its milk comes from grass-fed cows in Vermont."
+            ],
+            "historicalEvolution": "A compound of 'grass' and the past participle 'fed', used in farming since the 1800s; it became a common American marketing label in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɔr ˈɡæ nɪk mɪlk",
-          "fastIpa": "ɔrˈɡænɪk mɪlk",
-          "notes": "重音在第二音节 ˈɡæ；开头 or 美式带 r 音读 ɔr，别按英式弱化掉。"
+          "slowIpa": "/ɔr.ˈɡæ.nɪk ˈmɪlk/",
+          "fastIpa": "/ɔrˈɡænɪk ˈmɪɫk/",
+          "carefulSpeakerGuide": "or-GAN-ic MILK. Stress on the second syllable, which has the open 'a' of 'cat'. The first syllable is a strong American r: 'or'.",
+          "fastSpeechFeatures": [
+            "The first syllable may reduce to /ɚ/: 'er-GAN-ic'.",
+            "The k of 'organic' is unreleased before m."
+          ],
+          "intonationAndChunking": "'Is this orGANic MILK?' Stress on '-gan-' and on 'milk'; both words are content words.",
+          "keyDifference": "Put the stress on '-GAN-', not on the first syllable ('OR-ga-nic' is wrong)."
         },
-        "usageNotes": "⚠️ 海报把 organic 的标音写成了 ɡrentk 一类乱码形状，正确读法是 ɔrˈɡænɪk。organic milk 强调生产方式（饲料、用药、放牧），与脂肪高低无关：有机奶同样分 whole、2%、skim 等版本。"
+        "grammar": {
+          "structure": "Adjective + noun (uncountable)",
+          "points": [
+            {
+              "label": "Adjective + noun",
+              "excerpt": "organic milk",
+              "explanation": "'Organic' is an ordinary adjective here, so both words carry stress. It is non-gradable in the labeling sense: food is organic or not, though people say 'more organic options'. Noun form: 'organics' for organic products."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of dairy cows grazing on a green pasture at an American family farm, a red barn in the background, wide shot, golden early-morning light; no text, signs, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ɔrˈɡænɪk ˈmɪɫk/"
       }
     },
     {
       "id": "10",
       "word": "buttermilk",
       "chinese": "酪乳",
-      "ipa": "ˈbʌtɚˌmɪlk",
+      "ipa": "/ˈbʌɾɚmɪɫk/",
       "image": "vocab/milk-types/10.webp",
       "analysis": {
-        "sense": "A tangy, slightly thick fermented milk drink — traditionally the liquid left after churning butter, today usually cultured low-fat milk; a staple of Southern US cooking.",
-        "definition": "A mildly sour, cultured milk product used in drinking and especially in baking and frying; modern US buttermilk is milk fermented with lactic-acid cultures, thicker and tangier than regular milk.",
-        "examples": [
-          "Buttermilk makes pancakes extra fluffy.",
-          "The fried chicken marinates in buttermilk overnight."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "butter",
-            "pos": "noun",
-            "chinese": "黄油"
-          },
-          {
-            "word": "cultured buttermilk",
-            "pos": "noun",
-            "chinese": "发酵酪乳"
-          }
-        ],
-        "synonyms": [
-          "cultured buttermilk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "butter",
-          "kefir"
-        ],
-        "history": "buttermilk 字面是『做黄油剩下的奶』：传统搅打奶油做 butter 时，剩下的微酸液体就是 buttermilk；现代美国超市卖的则是加乳酸菌发酵的 cultured buttermilk，做法变了，名字留了下来。",
-        "mnemonic": "记住画面：黄油被打出来之后，桶里剩下的那层酸酸的奶，就是 buttermilk——名字里带 butter，却几乎不含黄油。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Buttermilk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国南方烹饪的核心食材词；超市乳品区固定品类，做饼干、炸鸡、煎饼时高频出现。"
-        },
+        "translation": "酪乳；白脱牛奶",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；但在美国南方饮食（buttermilk biscuits、炸鸡腌料）里它的地位尤其突出，是地道的美式厨房词。",
+          "status": "american",
+          "explanation": "Yes — 'buttermilk' is common American kitchen vocabulary, especially in Southern cooking: buttermilk biscuits, buttermilk pancakes and fried chicken soaked in buttermilk.",
           "evidence": [
-            "美式 buttermilk biscuits 是南方经典早餐",
-            "炸鸡用 buttermilk 腌制是美国南方标准做法"
+            "US supermarkets sell cultured buttermilk in quart cartons, mostly for baking and marinating rather than drinking.",
+            "Diner menus advertise 'buttermilk pancakes' and Southern restaurants 'buttermilk biscuits'.",
+            "'Buttermilk ranch' dressing is a common American flavor.",
+            "The word exists in British English, but it is far more central to American home cooking."
           ]
         },
+        "terms": [
+          {
+            "term": "buttermilk",
+            "chinese": "酪乳；白脱牛奶",
+            "ipa": "/ˈbʌtɚˌmɪlk/",
+            "originalMeaning": "Originally the liquid left after churning butter; today usually low-fat milk fermented with lactic-acid cultures, thick and tangy, used mainly in baking, pancakes and marinades.",
+            "synonyms": [
+              "cultured buttermilk"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you don't have buttermilk, stir a spoonful of lemon juice into regular milk.",
+              "My grandmother soaked the chicken in buttermilk overnight before frying it."
+            ],
+            "historicalEvolution": "Recorded in English from the 1500s as 'butter' plus 'milk', meaning the liquid left over from butter-making. Commercial cultured buttermilk replaced the churned kind in American stores during the 20th century."
+          },
+          {
+            "term": "buttermilk biscuits",
+            "chinese": "酪乳司康；酪乳小面包",
+            "ipa": "/ˈbʌtɚˌmɪlk ˈbɪskɪts/",
+            "originalMeaning": "Soft, flaky, quick-bread rolls made with buttermilk and baking soda, a Southern US staple served with gravy, butter or fried chicken. American 'biscuits' are not British biscuits, which are cookies.",
+            "synonyms": [
+              "Southern biscuits"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sunday breakfast at their house means buttermilk biscuits and sausage gravy.",
+              "The fried chicken comes with a side of buttermilk biscuits and honey."
+            ],
+            "historicalEvolution": "American quick biscuits developed in the 1800s once baking soda became available, which reacts with the acid in buttermilk to make the dough rise."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌ tɚ ˌmɪlk",
-          "fastIpa": "ˈbʌtɚˌmɪlk",
-          "notes": "重音在第一音节；中间 ter 美式读儿化弱音 tɚ，别把每个音节都读满；butter 里的 tt 在美式口语里常读成闪音。"
+          "slowIpa": "/ˈbʌ.tɚ.ˌmɪlk/",
+          "fastIpa": "/ˈbʌɾɚmɪɫk/",
+          "carefulSpeakerGuide": "BUT-ter-milk: three syllables, stress on the first. 'But' has the short 'uh' vowel. '-ter' is an r-colored schwa, not 'ta'.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: 'budder-milk', /ˈbʌɾɚmɪɫk/.",
+            "'-milk' keeps its dark l but loses some stress."
+          ],
+          "intonationAndChunking": "'BUTtermilk PANcakes' and 'BUTtermilk BIScuits': stress on 'but' and on the head noun.",
+          "keyDifference": "Flap the t in 'butter' so it sounds like a quick d, and keep the American r in '-ter'."
         },
-        "usageNotes": "buttermilk 几乎不含黄油，别被名字误导；它是微酸的发酵奶。家里临时缺它时，美国食谱常用替代法：一杯牛奶加一汤匙柠檬汁或白醋静置十分钟。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "buttermilk",
+              "explanation": "Closed compound written as one word, uncountable: 'a cup of buttermilk'. Often used as a modifier before another noun: 'buttermilk pancakes', 'buttermilk ranch'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a home cook in a Southern kitchen pouring thick white buttermilk from a carton into a bowl of flour and biscuit dough, close-medium shot, warm natural light, a tray of golden biscuits nearby; no readable text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈbʌɾɚmɪɫk/"
       }
     },
     {
       "id": "11",
       "word": "rice milk",
       "chinese": "米乳",
-      "ipa": "raɪs mɪlk",
+      "ipa": "/ˈraɪs mɪɫk/",
       "image": "vocab/milk-types/11.webp",
       "analysis": {
-        "sense": "A plant-based drink made from milled rice and water — thin, mildly sweet, and naturally free of dairy, soy, and nuts.",
-        "definition": "A non-dairy beverage made by blending cooked or milled rice with water; light and slightly sweet, often fortified with calcium and vitamins, and popular with people avoiding dairy, soy, or nuts.",
-        "examples": [
-          "Rice milk is a safe option for her nut allergy.",
-          "He pours rice milk over his cereal."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "rice",
-            "pos": "noun",
-            "chinese": "大米；米饭"
-          },
-          {
-            "word": "plant-based milk",
-            "pos": "noun",
-            "chinese": "植物奶"
-          }
-        ],
-        "synonyms": [
-          "rice drink"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "horchata",
-          "oat milk"
-        ],
-        "history": "rice 源自拉丁语 oryza 一路辗转进入英语；用米浆做饮品在亚洲有米浆传统，现代盒装 rice milk 则是 20 世纪 90 年代随植物奶品类在美国健康食品市场成形的商品名。",
-        "mnemonic": "rice（米）+ milk：米浆做的、淡淡甜味的白色饮品，就是米乳。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Rice Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "植物奶品类与过敏饮食语境用词；超市非乳制品货架常见。"
-        },
+        "translation": "大米奶；米浆",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；因含坚果、大豆过敏原都避开，rice milk 在美国过敏友好食品里很常见，部分品牌在欧洲标签上写 rice drink。",
+          "explanation": "Yes — 'rice milk' is the normal American name for the plant-based drink made from rice, sold in cartons beside other non-dairy milks.",
           "evidence": [
-            "美国超市植物奶货架上 rice milk 常与 oat、almond 并列",
-            "对坚果和大豆都过敏的人常选 rice milk"
+            "US stores shelve it with almond, oat and soy milk in the 'non-dairy' or 'plant-based' section.",
+            "It is marketed to people avoiding dairy, soy and nuts, and is less popular than oat or almond milk.",
+            "Federal labeling debates have questioned calling plant drinks 'milk', but the names remain standard in everyday speech."
           ]
         },
+        "terms": [
+          {
+            "term": "rice milk",
+            "chinese": "大米奶；米浆",
+            "ipa": "/ˈraɪs ˌmɪlk/",
+            "originalMeaning": "A thin, mildly sweet non-dairy drink made by blending milled rice with water and straining it; often fortified with calcium and vitamins.",
+            "synonyms": [
+              "rice drink",
+              "rice beverage"
+            ],
+            "antonyms": [
+              "dairy milk"
+            ],
+            "examples": [
+              "Rice milk is the only plant milk my son can have, because of his nut and soy allergies.",
+              "It's watery in coffee, but rice milk works fine on cereal."
+            ],
+            "historicalEvolution": "Rice-based drinks such as horchata and Asian rice drinks are old, but the packaged product sold as 'rice milk' appeared in US health-food stores in the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "raɪs mɪlk",
-          "fastIpa": "raɪs mɪlk",
-          "notes": "rice 的 aɪ 是双元音『阿伊』连读，别读成单音的『拉斯』。"
+          "slowIpa": "/ˈraɪs ˌmɪlk/",
+          "fastIpa": "/ˈraɪs mɪɫk/",
+          "carefulSpeakerGuide": "RICE milk. Start with a strong American r, lips slightly rounded, tongue not touching the roof of the mouth, so it is not 'lice'. End 'rice' with a clean s.",
+          "fastSpeechFeatures": [
+            "The s of 'rice' links directly to m: /ˈraɪsmɪɫk/.",
+            "The diphthong in 'rice' is shortened before the voiceless s."
+          ],
+          "intonationAndChunking": "'Do you have RICE milk?' Stress on 'rice', the word that identifies the kind.",
+          "keyDifference": "Keep r and l distinct: 'rice' must not sound like 'lice'."
         },
-        "usageNotes": "⚠️ 海报把 rice 的标音写成了 rats，正确读法是 raɪs。rice milk 口感是植物奶里最稀薄的，营养（尤其蛋白质）远低于牛奶，选它多是出于过敏而非营养。欧洲标签上常写 rice drink（欧盟不许植物饮品叫 milk），美国货架上就是 rice milk。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "rice milk",
+              "explanation": "Source noun plus 'milk', uncountable: 'a carton of rice milk'. The same pattern gives 'oat milk', 'soy milk', 'almond milk'; the group is called 'plant milks' or 'plant-based milks'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman pouring thin white rice milk from a carton into a bowl of cereal at a bright apartment kitchen counter, a small bowl of uncooked rice beside it, close-medium shot, soft morning light; no readable text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈraɪs mɪɫk/"
       }
     },
     {
       "id": "12",
       "word": "evaporated milk",
       "chinese": "淡奶",
-      "ipa": "ɪˈvæpəˌreɪtɪd mɪlk",
+      "ipa": "/ɪˈvæpəreɪɾɪd ˈmɪɫk/",
       "image": "vocab/milk-types/12.webp",
       "analysis": {
-        "sense": "Unsweetened milk concentrated by removing about 60% of its water, sold in cans — rich and slightly caramelized, used in cooking, baking, and coffee.",
-        "definition": "Canned, unsweetened concentrated milk made by evaporating most of the water; shelf-stable, creamy, and slightly cooked-tasting, used in sauces, desserts, and Southeast Asian-style milk tea and coffee.",
-        "examples": [
-          "Evaporated milk makes the pumpkin pie filling rich and smooth.",
-          "She stirs evaporated milk into her tea."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "evaporate",
-            "pos": "verb",
-            "chinese": "蒸发"
-          },
-          {
-            "word": "evaporated",
-            "pos": "adjective",
-            "chinese": "蒸发浓缩的"
-          }
-        ],
-        "synonyms": [
-          "canned milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "condensed milk",
-          "powdered milk"
-        ],
-        "history": "evaporate 源自拉丁语 evaporare（变成蒸汽散去）；19 世纪 80 年代罐装炼奶技术成熟后，evaporated milk 成为无冷藏时代的常备奶品，美国品牌 Pet 和 Carnation 的淡奶罐头至今仍在货架上。",
-        "mnemonic": "evaporate 是『蒸发』：把牛奶的水分蒸掉六成、装进罐头，就是 evaporated milk——关键记忆点是它不加糖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Evaporated Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "烘焙与烹饪用词；超市罐头区固定品类，港式奶茶语境里也极常见。"
-        },
+        "translation": "淡奶；无糖炼乳",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国烘焙食谱（南瓜派等）里 evaporated milk 是标准配料，Carnation 是代表品牌。",
+          "explanation": "Yes — 'evaporated milk' is the standard American name for canned, unsweetened concentrated milk, found in the baking aisle.",
           "evidence": [
-            "美国感恩节南瓜派食谱普遍用 evaporated milk",
-            "超市罐头区的 Carnation evaporated milk 是百年老品牌"
+            "US recipes for pumpkin pie, fudge and mac and cheese often call for 'a can of evaporated milk'.",
+            "Americans confuse it with sweetened condensed milk, so recipes often warn not to substitute one for the other.",
+            "The same term is used in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "evaporated milk",
+            "chinese": "淡奶；无糖炼乳",
+            "ipa": "/ɪˈvæpəˌreɪɾɪd ˈmɪlk/",
+            "originalMeaning": "Unsweetened milk with about 60% of its water removed by heating, sealed in cans; shelf-stable, creamy and slightly caramelized in taste. Used in cooking, baking and coffee.",
+            "synonyms": [
+              "unsweetened condensed milk",
+              "canned milk"
+            ],
+            "antonyms": [
+              "fresh milk"
+            ],
+            "examples": [
+              "The pumpkin pie recipe calls for one can of evaporated milk.",
+              "In Hong Kong-style milk tea, evaporated milk gives the tea its smooth body."
+            ],
+            "historicalEvolution": "'Evaporate' comes from Latin 'evaporare' (to disperse in vapor). Canned evaporated milk was developed in the late 1800s in the US, and it became a pantry staple because it kept without refrigeration."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈvæ pə ˌreɪ tɪd mɪlk",
-          "fastIpa": "ɪˈvæpəˌreɪtɪd mɪlk",
-          "notes": "重音在第二音节 ˈvæ；-porated 部分弱化成 pə-reɪ，别逐字硬读。"
+          "slowIpa": "/ɪ.ˈvæ.pə.ˌreɪ.ɾɪd ˈmɪlk/",
+          "fastIpa": "/ɪˈvæpəreɪɾɪd ˈmɪɫk/",
+          "carefulSpeakerGuide": "e-VAP-o-rat-ed MILK. Main stress on 'VAP', with the open 'a' of 'cat'; secondary stress on 'rate'. The v is voiced with teeth on the lower lip, not w.",
+          "fastSpeechFeatures": [
+            "The t in '-rated' is flapped: 'e-VAP-uh-ray-did'.",
+            "The third syllable reduces to a schwa: /pə/."
+          ],
+          "intonationAndChunking": "'a CAN of eVAPorated MILK': stress on 'can', 'vap' and 'milk'.",
+          "keyDifference": "Use a real v with the lower lip touching the upper teeth; 'e-wap-orated' is a common Chinese-speaker error."
         },
-        "usageNotes": "⚠️ 海报把 evaporated 的标音写成了 vepərettɪd 一类，正确读法是 ɪˈvæpəˌreɪtɪd mɪlk。本词与 condensed milk 是最容易混的一对：evaporated 不加糖（淡奶），condensed 加了大量糖（炼乳），买错会毁掉整道菜。"
+        "grammar": {
+          "structure": "Participial adjective + noun (uncountable)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "evaporated",
+              "explanation": "The past participle of 'evaporate' used as an adjective: milk that has been evaporated. Compare 'condensed milk' and 'powdered milk'. The phrase is uncountable: 'a can of evaporated milk'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a baker pouring creamy evaporated milk from an opened metal can into a mixing bowl of pumpkin pie filling on a kitchen counter, close-up, warm autumn window light; no readable text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ɪˈvæpəreɪɾɪd ˈmɪɫk/"
       }
     },
     {
       "id": "13",
       "word": "coconut milk",
       "chinese": "椰奶",
-      "ipa": "ˈkoʊkəˌnʌt mɪlk",
+      "ipa": "/ˈkoʊkənʌʔ mɪɫk/",
       "image": "vocab/milk-types/13.webp",
       "analysis": {
-        "sense": "The rich, creamy white liquid pressed from grated coconut flesh — a cooking staple in Thai, Indian, and Caribbean cuisines, not the clear water inside the coconut.",
-        "definition": "A thick, creamy liquid made by pressing grated coconut meat with water; essential in curries, soups, and desserts across Southeast Asian cooking, and also sold in cartons as a drink.",
-        "examples": [
-          "Thai green curry needs a can of coconut milk.",
-          "Coconut milk gives the soup its creamy body."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "coconut",
-            "pos": "noun",
-            "chinese": "椰子"
-          },
-          {
-            "word": "coconut cream",
-            "pos": "noun",
-            "chinese": "椰浆；椰奶油"
-          }
-        ],
-        "synonyms": [
-          "canned coconut milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "coconut water",
-          "coconut cream"
-        ],
-        "history": "coconut 由葡萄牙语 coco（鬼脸，指椰壳上的三个孔像一张脸）加 nut 构成；椰奶是东南亚与加勒比烹饪的古老食材，20 世纪随泰国菜在美国流行而进入主流超市。",
-        "mnemonic": "coconut（椰子）+ milk：记住它是从白色椰肉里『压』出来的浓白浆，不是椰子里那汪清水。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Coconut Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "烹饪高频词；泰式咖喱语境里几乎必出现，超市亚洲食品区常备罐装。"
-        },
+        "translation": "椰奶；椰浆",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；泰国菜在美国的普及让 canned coconut milk 成为主流超市标配。",
+          "explanation": "Yes — 'coconut milk' is the standard American term, both for the canned cooking ingredient and for the thinner carton drink.",
           "evidence": [
-            "美国超市亚洲区货架必有罐装 coconut milk",
-            "泰式咖喱食谱第一行常写 coconut milk"
+            "US stores sell canned coconut milk in the international aisle for curries and cartons of coconut milk beverage in the dairy case.",
+            "Americans distinguish it from 'coconut water', the clear liquid inside a young coconut, and from thicker 'coconut cream'.",
+            "The term is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "coconut milk",
+            "chinese": "椰奶；椰浆",
+            "ipa": "/ˈkoʊkəˌnʌt ˌmɪlk/",
+            "originalMeaning": "The rich, white liquid made by pressing grated coconut flesh with water; a staple in Thai, Indian and Caribbean cooking, and, thinned, a carton drink.",
+            "synonyms": [
+              "coconut cream"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Stir a can of coconut milk into the curry and let it simmer.",
+              "I use coconut milk in my smoothies instead of yogurt."
+            ],
+            "historicalEvolution": "'Coconut' comes from Portuguese 'coco' (a grinning face, from the three marks on the shell) plus 'nut'. 'Coconut milk' has been used in English since the 1600s, sometimes for the inner water too, before the modern distinction settled."
+          },
+          {
+            "term": "coconut water",
+            "chinese": "椰子水",
+            "ipa": "/ˈkoʊkəˌnʌt ˌwɔɾɚ/",
+            "originalMeaning": "The clear, slightly sweet liquid inside a young green coconut, drunk as a refreshing or hydrating beverage; not the same as coconut milk.",
+            "synonyms": [
+              "coconut juice"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She drinks coconut water after hot yoga.",
+              "On the beach, a vendor chopped open a green coconut so we could drink the coconut water."
+            ],
+            "historicalEvolution": "Long drunk in the tropics, coconut water became a popular packaged drink in the US in the late 2000s, marketed for hydration."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkoʊ kə ˌnʌt mɪlk",
-          "fastIpa": "ˈkoʊkəˌnʌt mɪlk",
-          "notes": "重音在第一音节；中间 co 弱读成 kə，别读成『可可纳特』的三个满音节。"
+          "slowIpa": "/ˈkoʊ.kə.ˌnʌt ˌmɪlk/",
+          "fastIpa": "/ˈkoʊkənʌʔ mɪɫk/",
+          "carefulSpeakerGuide": "CO-co-nut milk. Stress on the first syllable, 'koh'. The middle syllable is a weak schwa, 'kuh', and 'nut' has the 'uh' vowel.",
+          "fastSpeechFeatures": [
+            "The t of 'nut' before m becomes a glottal stop: 'coconu' milk'.",
+            "The middle syllable is very short: 'KOH-kuh-nut'."
+          ],
+          "intonationAndChunking": "'a CAN of COconut milk': stress on 'can' and on 'co-'; 'milk' is lower.",
+          "keyDifference": "Reduce the middle vowel to a quick schwa instead of giving all three syllables equal weight."
         },
-        "usageNotes": "最关键的区分：coconut milk 是椰肉压的浓白浆（做咖喱），coconut water 是椰子里的透明汁（直接喝），coconut cream 又比 coconut milk 更浓稠——三者买错，菜的质地全变。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "coconut milk",
+              "explanation": "Uncountable: 'a can of coconut milk', 'a splash of coconut milk'. 'Full-fat coconut milk' and 'light coconut milk' are the common product types."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a cook pouring thick white coconut milk from an opened can into a pot of simmering yellow curry on a stove, close-up, warm kitchen light with visible steam; no readable text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈkoʊkənʌʔ mɪɫk/"
       }
     },
     {
       "id": "14",
       "word": "condensed milk",
       "chinese": "炼乳",
-      "ipa": "kənˈdɛnst mɪlk",
+      "ipa": "/kənˈdɛns ˈmɪɫk/",
       "image": "vocab/milk-types/14.webp",
       "analysis": {
-        "sense": "Milk concentrated with a large amount of added sugar into a thick, sweet syrup — in US stores, almost always sold as sweetened condensed milk in cans or squeeze tubes.",
-        "definition": "Thick, very sweet canned milk made by removing water and adding sugar; used in desserts, Vietnamese coffee, key lime pie, and dulce de leche, and keeps for months unopened.",
-        "examples": [
-          "Vietnamese iced coffee is sweetened with condensed milk.",
-          "A can of condensed milk goes into the key lime pie."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "condense",
-            "pos": "verb",
-            "chinese": "浓缩；凝结"
-          },
-          {
-            "word": "sweetened condensed milk",
-            "pos": "noun",
-            "chinese": "甜炼乳"
-          }
-        ],
-        "synonyms": [
-          "sweetened condensed milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "evaporated milk",
-          "dulce de leche"
-        ],
-        "history": "condense 源自拉丁语 condensare（使密集）；1856 年美国人 Gail Borden 取得浓缩奶专利并创办炼乳公司，让加糖炼乳成为南北战争时期美军的耐储给养，sweetened condensed milk 从此是美国本土发明的经典罐头食品。",
-        "mnemonic": "condense 是『浓缩』：牛奶浓缩到稠稠的、再加上很多糖，就是炼乳——记住『甜』字诀，和淡奶正好相反。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Condensed Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "烘焙与饮品用词；美国超市标签全称是 sweetened condensed milk。"
-        },
+        "translation": "炼乳；炼奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，且带美国发明背景；越南咖啡、青柠派在美国的流行让它保持高频。",
+          "explanation": "Yes — Americans understand 'condensed milk', but the product is almost always called and labeled 'sweetened condensed milk'.",
           "evidence": [
-            "美国超市的 Eagle Brand sweetened condensed milk 是经典品牌",
-            "越南冰咖啡在美国咖啡馆菜单上普遍用 condensed milk"
+            "US cans read 'Sweetened Condensed Milk', and recipes for key lime pie, fudge and magic bars use the full name.",
+            "Recipes stress the difference between sweetened condensed milk and evaporated milk, which Americans often mix up.",
+            "Vietnamese iced coffee and Thai iced tea, both popular in the US, are made with it."
           ]
         },
+        "terms": [
+          {
+            "term": "condensed milk",
+            "chinese": "炼乳",
+            "ipa": "/kənˈdɛnst ˈmɪlk/",
+            "originalMeaning": "Milk with most of its water removed and a large amount of sugar added, forming a thick, very sweet syrup sold in cans or tubes; used in desserts and sweet coffee.",
+            "synonyms": [
+              "sweetened condensed milk"
+            ],
+            "antonyms": [
+              "evaporated milk"
+            ],
+            "examples": [
+              "Vietnamese iced coffee gets its sweetness from a layer of condensed milk at the bottom of the glass.",
+              "Don't swap in evaporated milk; the fudge needs condensed milk to set."
+            ],
+            "historicalEvolution": "'Condense' is from Latin 'condensare' (to make dense). Gail Borden patented sweetened condensed milk in the US in 1856, and it supplied soldiers in the Civil War."
+          },
+          {
+            "term": "sweetened condensed milk",
+            "chinese": "加糖炼乳",
+            "ipa": "/ˈswitn̩d kənˈdɛnst ˈmɪlk/",
+            "originalMeaning": "The full American name for condensed milk, as printed on cans and in recipes; it emphasizes the added sugar that separates it from evaporated milk.",
+            "synonyms": [
+              "condensed milk"
+            ],
+            "antonyms": [
+              "evaporated milk"
+            ],
+            "examples": [
+              "The key lime pie filling is just egg yolks, lime juice and sweetened condensed milk.",
+              "I keep a can of sweetened condensed milk in the pantry for holiday baking."
+            ],
+            "historicalEvolution": "The fuller name became standard on American labels in the 20th century, when unsweetened evaporated milk was also on store shelves and buyers needed a clear distinction."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈdɛnst mɪlk",
-          "fastIpa": "kənˈdɛnst mɪlk",
-          "notes": "重音在第二音节 ˈdɛnst；开头 con- 弱读 kən，别读成『肯』。"
+          "slowIpa": "/kən.ˈdɛnst ˈmɪlk/",
+          "fastIpa": "/kənˈdɛns ˈmɪɫk/",
+          "carefulSpeakerGuide": "con-DENSED MILK. The first syllable is a weak 'kun', the stress falls on 'DENSED', and the ending is -nst: the -ed is a t sound, not a separate syllable.",
+          "fastSpeechFeatures": [
+            "In the cluster -nst before m, the t is often dropped: 'con-DENS milk'.",
+            "The first syllable reduces to /kən/."
+          ],
+          "intonationAndChunking": "'a CAN of SWEETened conDENSED MILK': stress on 'can', 'sweet', 'dens' and 'milk'.",
+          "keyDifference": "Do not pronounce '-ed' as an extra syllable: say 'con-DENST', not 'con-DEN-sed'."
         },
-        "usageNotes": "与 evaporated milk 的区分是本主题最重要的一条：condensed milk = 加糖的炼乳（甜、稠），evaporated milk = 不加糖的淡奶。美国货架上它的全名是 sweetened condensed milk，Eagle Brand 最常见。"
+        "grammar": {
+          "structure": "Participial adjective + noun (uncountable)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "condensed",
+              "explanation": "The past participle of 'condense' used as an adjective. Its -ed ending sounds like t after s. Uncountable phrase: 'a can of condensed milk', 'a drizzle of condensed milk'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a café worker pouring dark coffee from a small metal drip filter over a thick layer of white condensed milk in a glass, close-up, warm natural light in a Vietnamese-style café; no text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/kənˈdɛns ˈmɪɫk/"
       }
     },
     {
       "id": "15",
       "word": "soy milk",
       "chinese": "豆奶",
-      "ipa": "sɔɪ mɪlk",
+      "ipa": "/ˈsɔɪ mɪɫk/",
       "image": "vocab/milk-types/15.webp",
       "analysis": {
-        "sense": "A plant-based drink made from soybeans and water — the original Asian soy drink, protein-rich and the oldest of the modern plant milks in US stores.",
-        "definition": "A non-dairy beverage made by grinding soybeans with water; mildly beany, with protein levels close to cow's milk, used in drinks, cereal, and cooking, and the base drink behind tofu production.",
-        "examples": [
-          "She orders her latte with soy milk.",
-          "Soy milk has more protein than other plant milks."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "soy",
-            "pos": "noun",
-            "chinese": "大豆；酱油（语境义）"
-          },
-          {
-            "word": "soybean",
-            "pos": "noun",
-            "chinese": "大豆"
-          },
-          {
-            "word": "tofu",
-            "pos": "noun",
-            "chinese": "豆腐"
-          }
-        ],
-        "synonyms": [
-          "soymilk",
-          "soy drink"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "almond milk",
-          "soybean"
-        ],
-        "history": "soy 经日语 shōyu（酱油）进入英语，本指大豆；豆浆在中国有上千年历史，20 世纪初随移民与健康饮食进入美国，soy milk 是美国植物奶品类里最早站稳脚跟的一个，Silk 等品牌 90 年代把它推向主流。",
-        "mnemonic": "soy 是大豆：豆子磨成浆，就是豆奶——它也是这一排植物奶里资历最老、蛋白质最高的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Soy Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "咖啡店与超市高频词；点拿铁换奶时 soy 是最经典的选项之一。"
-        },
+        "translation": "豆奶；豆浆",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国咖啡馆文化里 soy milk 是最早普及的换奶选项，Silk 是代表品牌。",
+          "status": "american",
+          "explanation": "Yes — 'soy milk' is the American form; British English often says 'soya milk', which sounds British in the US.",
           "evidence": [
-            "美国咖啡馆点单常问 Soy milk okay?",
-            "超市植物奶区 Silk soy milk 是常驻品牌"
+            "US cartons say 'soymilk' or 'soy milk', and coffee shops offer a 'soy latte'.",
+            "Americans say 'soy' for the bean too ('soy sauce', 'soybeans'), while British English uses 'soya'.",
+            "The traditional Chinese breakfast soy drink is usually called 'soy milk' on American restaurant menus."
           ]
         },
+        "terms": [
+          {
+            "term": "soy milk",
+            "chinese": "豆奶；豆浆",
+            "ipa": "/ˈsɔɪ ˌmɪlk/",
+            "originalMeaning": "A plant-based drink made by soaking and grinding soybeans with water and straining the liquid; high in protein, mildly beany, and the oldest of the modern plant milks in US stores.",
+            "synonyms": [
+              "soymilk",
+              "soy beverage"
+            ],
+            "antonyms": [
+              "dairy milk"
+            ],
+            "examples": [
+              "I'll have a soy latte, please; I don't do dairy.",
+              "The Chinese breakfast place serves hot soy milk with fried dough sticks."
+            ],
+            "historicalEvolution": "'Soy' comes through Dutch from Japanese 'shōyu' (soy sauce), originally from Chinese. Soy milk was made in China for centuries; it spread in American health-food stores from the 1970s."
+          },
+          {
+            "term": "plant-based milk",
+            "chinese": "植物奶",
+            "ipa": "/ˈplæntˌbeɪst ˈmɪlk/",
+            "originalMeaning": "Any milk-like drink made from plants, such as soy, oats, almonds or rice, used as a dairy substitute. Also 'plant milk' or 'non-dairy milk'.",
+            "synonyms": [
+              "plant milk",
+              "non-dairy milk",
+              "alt milk"
+            ],
+            "antonyms": [
+              "dairy milk"
+            ],
+            "examples": [
+              "Most coffee chains now charge extra for plant-based milk.",
+              "Sales of plant-based milk keep growing while cow's milk sales drop."
+            ],
+            "historicalEvolution": "'Plant-based' was used for diets from the late 20th century and became a mainstream American marketing term in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɔɪ mɪlk",
-          "fastIpa": "sɔɪ mɪlk",
-          "notes": "soy 的 ɔɪ 是双元音『奥伊』连读，一滑而过，别读成『索伊』两个字。"
+          "slowIpa": "/ˈsɔɪ ˌmɪlk/",
+          "fastIpa": "/ˈsɔɪ mɪɫk/",
+          "carefulSpeakerGuide": "SOY milk, stress on 'soy'. 'Soy' is one syllable with the 'oy' glide of 'boy', starting from a rounded 'aw'.",
+          "fastSpeechFeatures": [
+            "The glide in 'soy' runs smoothly into 'milk': /ˈsɔɪmɪɫk/.",
+            "'Milk' keeps its dark l even when unstressed."
+          ],
+          "intonationAndChunking": "'Can I get that with SOY milk?' Stress on 'soy'.",
+          "keyDifference": "Say 'soy', the American form, not 'soya'; and keep 'oy' as one gliding syllable."
         },
-        "usageNotes": "⚠️ 海报把 soy 的标音写成了 sɔt，正确读法是 sɔɪ。注意 soy 在 soy sauce 里指酱油，在 soy milk 里指大豆本身；中文『豆奶』在国内有时指含奶粉的调制豆饮，美国 soy milk 是纯豆浆、无奶成分。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "soy milk",
+              "explanation": "Written as two words or as one word, 'soymilk', on some labels; uncountable: 'a carton of soy milk'. 'Soy' works as a modifier alone: 'a soy latte', 'with soy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a breakfast stall where a vendor ladles steaming soy milk into a bowl next to golden fried dough sticks, medium close-up, morning daylight; no text, signs, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈsɔɪ mɪɫk/"
       }
     },
     {
       "id": "16",
       "word": "almond milk",
       "chinese": "杏仁奶",
-      "ipa": "ˈɑmənd mɪlk",
+      "ipa": "/ˈɑmən mɪɫk/",
       "image": "vocab/milk-types/16.webp",
       "analysis": {
-        "sense": "A plant-based drink made from ground almonds and water — light, faintly nutty, and one of the best-selling plant milks in the US.",
-        "definition": "A non-dairy beverage blended from almonds and water, usually fortified with calcium and vitamins; thin and mildly nutty, used in coffee, smoothies, and cereal.",
-        "examples": [
-          "I make my smoothies with almond milk.",
-          "Almond milk foams surprisingly well for lattes."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "almond",
-            "pos": "noun",
-            "chinese": "杏仁；扁桃仁"
-          },
-          {
-            "word": "nut milk",
-            "pos": "noun",
-            "chinese": "坚果奶"
-          }
-        ],
-        "synonyms": [
-          "almond drink"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "soy milk",
-          "oat milk"
-        ],
-        "history": "almond 源自古法语 almande 再上溯到拉丁语 amygdala；杏仁浆在中世纪欧洲厨房就是常见配料（斋戒期替代牛奶），现代盒装 almond milk 则在 2010 年代靠 Blue Diamond 的 Almond Breeze 等品牌登上美国植物奶销量榜首多年。",
-        "mnemonic": "almond（杏仁）+ milk：带一点坚果香、质地清爽的植物奶，就是杏仁奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Almond Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市与咖啡馆高频词；美国植物奶货架的主力品类之一。"
-        },
+        "translation": "杏仁奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；加州是美国杏仁主产区，almond milk 在美国市场的普及度尤其高。",
+          "explanation": "Yes — 'almond milk' is the standard American name and one of the best-selling plant milks in US stores and coffee shops.",
           "evidence": [
-            "美国超市的 Almond Breeze 是家喻户晓的杏仁奶品牌",
-            "咖啡馆换奶选项里 almond milk 几乎必备"
+            "US stores sell almond milk in refrigerated and shelf-stable cartons, sweetened, unsweetened and vanilla.",
+            "Coffee shops offer almond milk as a dairy-free option, usually for an upcharge.",
+            "Americans pronounce 'almond' several ways: 'AH-mund', 'AL-mund' and 'AM-und' are all heard."
           ]
         },
+        "terms": [
+          {
+            "term": "almond milk",
+            "chinese": "杏仁奶",
+            "ipa": "/ˈɑmənd ˌmɪlk/",
+            "originalMeaning": "A non-dairy drink made by blending almonds with water and straining; thin and mildly nutty, usually fortified, and used in coffee, smoothies and cereal.",
+            "synonyms": [
+              "almond beverage",
+              "nut milk"
+            ],
+            "antonyms": [
+              "dairy milk"
+            ],
+            "examples": [
+              "I use unsweetened almond milk in my protein shakes.",
+              "She asked if the smoothie could be made with almond milk instead of regular milk."
+            ],
+            "historicalEvolution": "'Almond' comes through Old French from Latin 'amygdala', borrowed from Greek. Almond milk was common in medieval European cooking during fasts when dairy was forbidden; the modern carton drink took off in the US in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɑ mənd mɪlk",
-          "fastIpa": "ˈɑmənd mɪlk",
-          "notes": "almond 的 l 读不读两种都常见：不带 l 的 ˈɑmənd 与带 l 的 ˈɑlmənd 都是标准读法，本卡按 ˈɑmənd 收录；重音在第一音节。"
+          "slowIpa": "/ˈɑ.mənd ˌmɪlk/",
+          "fastIpa": "/ˈɑmən mɪɫk/",
+          "carefulSpeakerGuide": "AH-mund milk. Stress on the first syllable. Many Americans do not pronounce the l in 'almond'; 'AL-mund' is also common. The second syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The final d of 'almond' often drops before m: 'AH-mun milk'.",
+            "The l in 'almond' is silent in the most common American pronunciation."
+          ],
+          "intonationAndChunking": "'with ALmond milk': stress on 'al-', 'milk' lower.",
+          "keyDifference": "Do not say 'al-MOND' with stress on the second syllable; stress the first and reduce the second to 'mund'."
         },
-        "usageNotes": "almond 读 ˈɑmənd（不发 l）或 ˈɑlmənd（发 l）都常见，两种都是标准读法。杏仁奶本身蛋白质很低，买 fortified（强化钙和维生素 D）的版本更划算。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "almond milk",
+              "explanation": "Uncountable: 'a carton of almond milk'. 'Almond' alone can stand for it in orders: 'a latte with almond'. Plural 'almonds' is for the nuts only."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman blending almonds and water in a countertop blender, a glass of white almond milk and a bowl of raw almonds beside it, medium close-up, bright natural kitchen light; no text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈɑmən mɪɫk/"
       }
     },
     {
       "id": "17",
       "word": "oat milk",
       "chinese": "燕麦奶",
-      "ipa": "oʊt mɪlk",
+      "ipa": "/ˈoʊʔ mɪɫk/",
       "image": "vocab/milk-types/17.webp",
       "analysis": {
-        "sense": "A plant-based drink made from oats and water — naturally slightly sweet, creamy, and famous for steaming and foaming well in coffee.",
-        "definition": "A non-dairy beverage made by blending oats with water and straining; mild, oaty, and creamy, it became the default coffee-shop milk alternative in the US in the late 2010s.",
-        "examples": [
-          "Oat milk is my go-to for lattes now.",
-          "The barista asked if oat milk was okay."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "oat",
-            "pos": "noun",
-            "chinese": "燕麦"
-          },
-          {
-            "word": "oatmeal",
-            "pos": "noun",
-            "chinese": "燕麦粥"
-          }
-        ],
-        "synonyms": [
-          "oat drink"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "almond milk",
-          "oatmeal"
-        ],
-        "history": "oat 是古英语 āte 来的北方粮食词；oat milk 1990 年代由瑞典 Oatly 公司开发，2016 年后打入美国咖啡馆，凭『能拉花、口感最接近牛奶』几年内成为美国植物奶的头号新星。",
-        "mnemonic": "oat（燕麦）+ milk：记住它是咖啡馆的新宠——燕麦自带微甜，打奶泡最像真牛奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Oat Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "当代咖啡馆最高频的换奶词；年轻人日常口语里出现率极高。"
-        },
+        "translation": "燕麦奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；它在美国走红靠的正是咖啡馆渠道，Oatly 是代名词式的品牌。",
+          "explanation": "Yes — 'oat milk' is the normal American name and has become the default dairy-free option in many US coffee shops since the late 2010s.",
           "evidence": [
-            "美国连锁咖啡馆普遍提供 oat milk 换奶选项",
-            "barista edition oat milk 是专为拉花推出的版本"
+            "US coffee chains offer an 'oat milk latte' or 'oatmilk' option, popularized by brands such as Oatly.",
+            "Baristas favor it because it steams and foams more like dairy than almond milk does.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "oat milk",
+            "chinese": "燕麦奶",
+            "ipa": "/ˈoʊt ˌmɪlk/",
+            "originalMeaning": "A non-dairy drink made by blending oats with water and straining it; creamy and slightly sweet, and known for steaming and foaming well in coffee.",
+            "synonyms": [
+              "oatmilk",
+              "oat beverage"
+            ],
+            "antonyms": [
+              "dairy milk"
+            ],
+            "examples": [
+              "Can I get an iced latte with oat milk?",
+              "Oat milk froths almost as well as whole milk, so baristas love it."
+            ],
+            "historicalEvolution": "'Oat' is from Old English 'ate'. Oat milk was developed in Sweden in the 1990s and became widely available in American coffee shops around 2018."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "oʊt mɪlk",
-          "fastIpa": "oʊt mɪlk",
-          "notes": "oat 的 oʊ 是双元音，t 收尾干净；别读成『奥特』的两个音节。"
+          "slowIpa": "/ˈoʊt ˌmɪlk/",
+          "fastIpa": "/ˈoʊʔ mɪɫk/",
+          "carefulSpeakerGuide": "OAT milk, stress on 'oat'. 'Oat' has the 'oh' diphthong and ends in a short t; it is not 'ought' or 'ot'.",
+          "fastSpeechFeatures": [
+            "The t of 'oat' before m becomes a glottal stop: 'oa' milk'.",
+            "In 'oat milk latte', 'latte' has a flapped t: /ˈlɑɾeɪ/."
+          ],
+          "intonationAndChunking": "'an OAT milk LATte': stress on 'oat' and 'lat-'.",
+          "keyDifference": "Make 'oat' a clear 'oh' glide; a flat 'ot' sounds like 'ought' or 'at'."
         },
-        "usageNotes": "oat milk 与 oatmeal（燕麦粥）同源不同物：前者是过滤后的饮品，后者是煮稠的粥。点咖啡时换 oat milk 在美国常要加价约一美元，菜单上会标注。"
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "oat milk",
+              "explanation": "Uncountable: 'a carton of oat milk'. Written as two words in most writing and as 'oatmilk' by some brands. Often used as a modifier: 'oat milk latte'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a barista steaming oat milk in a stainless pitcher at an espresso machine in a busy café, medium close-up, warm window light and visible steam; no text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈoʊʔ mɪɫk/"
       }
     },
     {
       "id": "18",
       "word": "powdered milk",
       "chinese": "奶粉",
-      "ipa": "ˈpaʊdɚd mɪlk",
+      "ipa": "/ˈpaʊdɚd ˈmɪɫk/",
       "image": "vocab/milk-types/18.webp",
       "analysis": {
-        "sense": "Milk dried into a powder that keeps for months without refrigeration and turns back into milk when mixed with water — also called dry milk.",
-        "definition": "Dehydrated milk sold as a fine powder; shelf-stable for long periods, reconstituted with water for drinking or used dry in baking, and common in emergency supplies and camping food.",
-        "examples": [
-          "They keep powdered milk in the emergency kit.",
-          "Powdered milk works fine in this bread recipe."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "powder",
-            "pos": "noun",
-            "chinese": "粉末"
-          },
-          {
-            "word": "dry milk",
-            "pos": "noun",
-            "chinese": "奶粉（同义说法）"
-          },
-          {
-            "word": "powdered",
-            "pos": "adjective",
-            "chinese": "粉状的；成粉的"
-          }
-        ],
-        "synonyms": [
-          "dry milk",
-          "milk powder"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "baby formula",
-          "condensed milk"
-        ],
-        "history": "powder 源自拉丁语 pulvis（尘土）经法语 poudre 进入英语；干燥奶粉的雏形可追溯到蒙古军队的晒干奶，现代喷雾干燥奶粉 19 世纪末工业化，二战后成为美国救济食品和家庭常备品，超市里也叫 dry milk。",
-        "mnemonic": "powder 是『粉』：把牛奶变成粉、加水能还原的那种，就是 powdered milk。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of milk showing the English word 'Powdered Milk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "超市烘焙区与应急储备语境用词；美国标签上 dry milk 与 powdered milk 并用。"
-        },
+        "translation": "奶粉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国官方与货架更常见 dry milk / nonfat dry milk 的写法，口语里 powdered milk 也完全通用。",
+          "explanation": "Yes — 'powdered milk' is the normal American term, and labels often say 'nonfat dry milk'; but for babies Americans say 'formula', not 'powdered milk'.",
           "evidence": [
-            "美国超市常见 nonfat dry milk 的纸盒装",
-            "应急食品清单里 powdered milk 是标准项"
+            "US boxes in the baking aisle read 'nonfat dry milk', while people call it 'powdered milk'.",
+            "Americans associate powdered milk with camping, emergency supplies and baking rather than daily drinking.",
+            "The Chinese word for powdered milk often means infant formula; in the US that is 'baby formula' or just 'formula', and calling it 'powdered milk' sounds odd."
           ]
         },
+        "terms": [
+          {
+            "term": "powdered milk",
+            "chinese": "奶粉",
+            "ipa": "/ˈpaʊdɚd ˈmɪlk/",
+            "originalMeaning": "Milk that has been dried into a fine powder; it keeps for months without refrigeration and becomes liquid milk again when mixed with water. Also called dry milk.",
+            "synonyms": [
+              "dry milk",
+              "milk powder"
+            ],
+            "antonyms": [
+              "fresh milk",
+              "liquid milk"
+            ],
+            "examples": [
+              "We packed powdered milk for the camping trip since there's no fridge.",
+              "The bread recipe calls for two tablespoons of powdered milk."
+            ],
+            "historicalEvolution": "'Powder' comes from Old French 'poudre', from Latin 'pulvis' (dust). Industrial milk-drying methods were developed in the early 1900s, and powdered milk was used widely during the World Wars."
+          },
+          {
+            "term": "baby formula",
+            "chinese": "婴儿配方奶粉",
+            "ipa": "/ˈbeɪbi ˈfɔrmjələ/",
+            "originalMeaning": "A manufactured food for babies, usually a powder mixed with water, used instead of or alongside breast milk. Americans usually just say 'formula'.",
+            "synonyms": [
+              "formula",
+              "infant formula"
+            ],
+            "antonyms": [
+              "breast milk"
+            ],
+            "examples": [
+              "The baby formula shortage in 2022 left parents searching store after store.",
+              "She mixed the formula with warm water and tested it on her wrist."
+            ],
+            "historicalEvolution": "'Formula' is Latin for 'small form, rule'; the sense 'prescribed recipe' led to 'infant formula' for prepared baby food in the early 1900s, and the short 'formula' became standard in American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpaʊ dɚd mɪlk",
-          "fastIpa": "ˈpaʊdɚd mɪlk",
-          "notes": "重音在第一音节；powdered 的尾音 dɚd 是儿化弱读，别读成『跑得』式的满音节。"
+          "slowIpa": "/ˈpaʊ.dɚd ˈmɪlk/",
+          "fastIpa": "/ˈpaʊdɚd ˈmɪɫk/",
+          "carefulSpeakerGuide": "POW-dered MILK. 'Pow' has the 'ow' of 'cow'. '-dered' is one syllable with an r-colored vowel and a final d: two syllables in all.",
+          "fastSpeechFeatures": [
+            "The final d of 'powdered' is unreleased before m: /ˈpaʊdɚd̚ mɪɫk/.",
+            "'-dered' contracts to /dɚd/."
+          ],
+          "intonationAndChunking": "'a BOX of POWdered MILK': stress on 'box', 'pow' and 'milk'.",
+          "keyDifference": "Keep the American r in '-dered' and do not add a syllable: 'POW-derd', not 'pow-de-red'."
         },
-        "usageNotes": "powdered milk 与 baby formula（婴儿配方奶）不是一回事：前者是纯奶粉，后者是按婴儿营养配比调制的配方粉，不能互相替代喂婴儿。烘焙里奶粉常直接干拌进面团增香。"
+        "grammar": {
+          "structure": "Participial adjective + noun (uncountable)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "powdered",
+              "explanation": "The past participle of the verb 'powder' used as an adjective: milk that has been made into powder. Compare 'powdered sugar' (American for icing sugar). Uncountable phrase: 'a scoop of powdered milk'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a camper at a campsite picnic table stirring white powdered milk into a cup of water, a camping stove and backpack beside him, medium shot, soft morning forest light; no text, labels, logos or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈpaʊdɚd ˈmɪɫk/"
       }
     }
   ]

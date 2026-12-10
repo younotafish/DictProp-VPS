@@ -12,1097 +12,1660 @@
       "id": "01",
       "word": "sepsis",
       "chinese": "脓毒症（败血症）",
-      "ipa": "ˈsɛpsɪs",
+      "ipa": "/ˈsɛpsɪs/",
       "image": "vocab/common-diseases/01.webp",
       "analysis": {
-        "sense": "A life-threatening condition in which the body's response to an infection damages its own tissues and organs.",
-        "definition": "A severe, body-wide reaction to infection that can lead to organ failure and death if not treated quickly; doctors treat it as a medical emergency.",
-        "examples": [
-          "The infection spread and the patient developed sepsis overnight.",
-          "Doctors treated her sepsis with IV antibiotics right away."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "septic",
-            "pos": "adjective",
-            "chinese": "感染性的；脓毒性的"
-          },
-          {
-            "word": "septicemia",
-            "pos": "noun",
-            "chinese": "败血症；菌血症"
-          }
-        ],
-        "synonyms": [
-          "blood poisoning",
-          "septicemia"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "septic"
-        ],
-        "history": "源自希腊语 sēpsis（腐烂、腐败），本义是『腐败』；19 世纪医学用它指感染引发的全身性反应，现代医学定义为感染导致器官功能障碍的危重状态。",
-        "mnemonic": "sepsis 的词源就是『腐烂』：感染烂到全身失控、器官告急，就是脓毒症。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'sepsis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "标准医学术语，医院与新闻报道都用；它指的不是普通感染，而是会危及生命的急症，语气严肃。"
-        },
+        "translation": "脓毒症；败血症",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用术语，美国 CDC 与各医院都用 sepsis 这一名称。",
+          "explanation": "Yes — 'sepsis' is the standard American medical term, used by doctors, hospitals, the CDC, and news reports alike; it is technical but widely understood.",
           "evidence": [
-            "美国 CDC 的健康宣传语 Sepsis is a medical emergency",
-            "美式发音首音节读 /ɛ/，词尾带清晰的 /sɪs/"
+            "US hospitals run 'sepsis protocols' and the CDC runs public 'Get Ahead of Sepsis' campaigns, so the word appears in everyday health news.",
+            "Older lay terms like 'blood poisoning' survive in casual speech but sound dated; 'septicemia' is now a narrower, more technical word.",
+            "Same word and meaning in British English; no regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "sepsis",
+            "chinese": "脓毒症；败血症",
+            "ipa": "/ˈsɛpsɪs/",
+            "originalMeaning": "A life-threatening condition in which the body's overwhelming response to an infection injures its own tissues and organs. A clinical term, but common in American news and hospital talk.",
+            "synonyms": [
+              "blood poisoning",
+              "septicemia"
+            ],
+            "antonyms": [],
+            "examples": [
+              "What started as a small cut on his foot turned into sepsis, and he spent a week in the ICU.",
+              "Nurses are trained to spot the early signs of sepsis, like a racing heart and a sudden fever."
+            ],
+            "historicalEvolution": "From Greek 'sēpsis' (putrefaction, decay), from 'sēpein' (to make rotten). It entered English medical writing in the 1800s for infection-driven decay of tissue; its modern definition as a harmful body-wide response to infection was formalized by doctors in the 1990s and 2010s."
+          },
+          {
+            "term": "septic shock",
+            "chinese": "感染性休克；脓毒性休克",
+            "ipa": "/ˌsɛptɪk ˈʃɑk/",
+            "originalMeaning": "The most severe stage of sepsis, in which blood pressure drops dangerously low despite fluids and organs begin to fail.",
+            "synonyms": [
+              "severe sepsis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "By the time the ambulance arrived, she had gone into septic shock.",
+              "Doctors said catching the infection a day earlier could have prevented septic shock."
+            ],
+            "historicalEvolution": "Built from 'septic' (from Greek 'sēptikos', putrefying) and 'shock' in its medical sense of circulatory collapse. The phrase became standard in 20th-century medicine as doctors linked infection to sudden low blood pressure."
+          },
+          {
+            "term": "go septic",
+            "chinese": "（伤口等）感染化脓；发展成脓毒症",
+            "ipa": "/ˌɡoʊ ˈsɛptɪk/",
+            "originalMeaning": "Informal: for a wound or a patient to become seriously infected, with the infection spreading toward sepsis.",
+            "synonyms": [
+              "get infected",
+              "become septic"
+            ],
+            "antonyms": [
+              "heal",
+              "recover"
+            ],
+            "examples": [
+              "Keep that blister clean, or it could go septic.",
+              "Her appendix burst and she went septic before they could operate."
+            ],
+            "historicalEvolution": "Uses 'go' in its 'become' sense, as in 'go bad' or 'go sour', with the adjective 'septic'. It is a casual spoken phrase rather than a clinical one."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛp sɪs",
-          "fastIpa": "ˈsɛpsɪs",
-          "notes": "重音在第一音节；首音节读 /ɛ/，词尾 -sis 读 /sɪs/，两音节干脆收尾。"
+          "slowIpa": "/ˈsɛp.sɪs/",
+          "fastIpa": "/ˈsɛpsɪs/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SEP-sis. Keep the first vowel short and open as in 'set', close the p firmly without adding a vowel after it, and end with a crisp s.",
+          "fastSpeechFeatures": [
+            "The p is unreleased before s, so it sounds like a quick closure rather than a puff: /ˈsɛp̚sɪs/.",
+            "The second vowel is a short, relaxed /ɪ/, never a long 'ee'."
+          ],
+          "intonationAndChunking": "Alone it falls: SEP-sis↘. In phrases the stress shifts to the main noun or verb: 'He went into SEPtic SHOCK', 'signs of SEPsis'.",
+          "keyDifference": "Do not insert a vowel between p and s ('sep-uh-sis'); the p and s sit together in one tight cluster."
         },
-        "usageNotes": "⚠️ 海报 IPA 用字母 e 代替 /ɛ/ 的简化标法，本卡已按标准美式 ˈsɛpsɪs 重标。sepsis 是急症词，语境里出现时按『马上就医』理解。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sepsis",
+              "explanation": "Used without 'a' and with no plural in everyday use: 'develop sepsis', 'die of sepsis', 'treated for sepsis'. Adjective: 'septic' ('septic shock', 'the wound went septic'). Avoid 'a sepsis'; say 'a case of sepsis' if you need to count it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital ICU, a doctor and a nurse urgently adjust an IV drip and check a monitor beside a pale, feverish middle-aged man lying in bed with an oxygen mask; medium shot, cool fluorescent light mixed with soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛpsɪs/"
       }
     },
     {
       "id": "02",
       "word": "stroke",
       "chinese": "中风",
-      "ipa": "ˈstroʊk",
+      "ipa": "/stroʊk/",
       "image": "vocab/common-diseases/02.webp",
       "analysis": {
-        "sense": "A sudden loss of blood flow to part of the brain, or bleeding in the brain, that damages brain cells; often called a brain attack.",
-        "definition": "A medical emergency in which a blocked or burst blood vessel in the brain causes brain damage, weakness, or speech problems.",
-        "examples": [
-          "He had a stroke and lost movement on his left side.",
-          "Calling 911 fast can limit the damage from a stroke."
-        ],
-        "forms": [
-          "strokes"
-        ],
-        "wordFamily": [
-          {
-            "word": "heatstroke",
-            "pos": "noun",
-            "chinese": "中暑"
-          }
-        ],
-        "synonyms": [
-          "brain attack",
-          "cerebrovascular accident"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "heart attack"
-        ],
-        "history": "源自古英语 strāc（打击），医学义取自『突然被击中』的古老画面——像挨了一击一样突然倒下；现代美国用 F.A.S.T. 口诀向大众普及中风识别。",
-        "mnemonic": "stroke 本义是『一击』：脑血管突然被『击中』，堵住或破裂，就是中风。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'stroke' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语与医学都通用，是中风的标准说法；医生还会细分 ischemic stroke（缺血性）与 hemorrhagic stroke（出血性）。"
-        },
+        "translation": "中风；脑卒中",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国心脏协会推广的 F.A.S.T. 口诀让 stroke 成为大众健康高频词。",
+          "explanation": "Yes — 'stroke' is the everyday American word for this medical emergency, used by doctors, patients, and news reports alike.",
           "evidence": [
-            "美国心脏协会的 F.A.S.T. 中风识别宣传",
-            "美式读法 o 读双元音 /oʊ/"
+            "American public-health campaigns teach the 'BE FAST' or 'FAST' warning signs of a stroke, so the word is household vocabulary.",
+            "'Cerebrovascular accident' (CVA) exists in medical charts, but no one says it in conversation.",
+            "The verb phrase is 'have a stroke' or 'suffer a stroke', not 'get stroke'."
           ]
         },
+        "terms": [
+          {
+            "term": "stroke",
+            "chinese": "中风；脑卒中",
+            "ipa": "/stroʊk/",
+            "originalMeaning": "A sudden medical emergency in which a blocked or burst blood vessel cuts off blood to part of the brain, causing damage such as weakness, numbness, or loss of speech.",
+            "synonyms": [
+              "brain attack",
+              "cerebrovascular accident"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandfather's speech was slurred for months after his stroke.",
+              "If someone's face suddenly droops on one side, call 911; it could be a stroke."
+            ],
+            "historicalEvolution": "From Old English roots related to 'strike'. From the late 1500s 'stroke' was used for a sudden attack of illness, as if the patient had been struck by God's hand ('stroke of God'); this narrowed to the brain-attack sense by the 1700s."
+          },
+          {
+            "term": "have a stroke",
+            "chinese": "中风",
+            "ipa": "/ˌhæv ə ˈstroʊk/",
+            "originalMeaning": "To suffer a stroke. Also used jokingly in casual American speech to mean 'be shocked or furious', as in 'Mom would have a stroke'.",
+            "synonyms": [
+              "suffer a stroke"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She had a minor stroke last year but has recovered almost completely.",
+              "If Dad sees this credit card bill, he's going to have a stroke."
+            ],
+            "historicalEvolution": "The ordinary 'have + illness' pattern ('have a cold', 'have a heart attack') applied to 'stroke'. The joking 'be shocked' use grew in 20th-century casual speech, alongside 'have a heart attack' in the same sense."
+          },
+          {
+            "term": "mini-stroke",
+            "chinese": "小中风；短暂性脑缺血发作",
+            "ipa": "/ˈmɪniˌstroʊk/",
+            "originalMeaning": "Everyday name for a transient ischemic attack (TIA): brief stroke-like symptoms that pass within minutes or hours but warn of a possible full stroke.",
+            "synonyms": [
+              "TIA",
+              "transient ischemic attack",
+              "warning stroke"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor said the dizzy spell was probably a mini-stroke and ordered a brain scan.",
+              "After his mini-stroke, he finally quit smoking."
+            ],
+            "historicalEvolution": "Formed with the prefix 'mini-', which became productive in English in the 1960s ('miniskirt', 'minivan'). Doctors and journalists adopted 'mini-stroke' as the lay term for TIA."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstroʊk",
-          "fastIpa": "ˈstroʊk",
-          "notes": "单音节；o 读双元音 /oʊ/ 从 /o/ 滑到 /ʊ/，不要读成长音 /uː/。"
+          "slowIpa": "/ˈstroʊk/",
+          "fastIpa": "/stroʊk/",
+          "carefulSpeakerGuide": "One syllable: STROKE. Blend s-t-r into one tight cluster with no vowel slipped in, glide the vowel from 'o' to 'oo' as in 'go', and finish with a real k.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated and the tr cluster often sounds close to 'chr': /stʃroʊk/.",
+            "In 'had a stroke', 'had a' links and reduces: /ˈhæɾə ˈstroʊk/."
+          ],
+          "intonationAndChunking": "In 'He HAD a STROKE' or 'She had a STROKE↘', the main stress and fall land on 'stroke'; in 'MINI-stroke' the first part is stressed.",
+          "keyDifference": "Keep it one syllable: no vowels between s, t, and r ('suh-tuh-roke') and none after the final k."
         },
-        "usageNotes": "⚠️ 海报 IPA [/strook/] 把 /oʊ/ 写成 oo，已重标。stroke 还有『轻抚、一击、划船动作』等义，医学语境才是中风；急救口诀 F.A.S.T. 指脸垂、手弱、语难、抢时间。 与《手部动作》主题的 stroke（动词，抚摸）毫无关系：本条指中风，脑部供血突然中断或出血。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "stroke",
+              "explanation": "Takes 'a' and has a plural: 'a stroke', 'two strokes'. Typical verbs: 'have / suffer a stroke', 'recover from a stroke', 'prevent strokes'. Common modifiers: 'a mild / minor / major / massive stroke', 'stroke patient', 'stroke risk'. Avoid 'He got stroke'; say 'He had a stroke'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a rehabilitation clinic, a physical therapist supports an elderly man whose one arm hangs weakly as he practices walking between parallel bars; medium-wide shot, bright natural daylight from large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/stroʊk/"
       }
     },
     {
       "id": "03",
       "word": "paralysis",
       "chinese": "瘫痪",
-      "ipa": "pəˈræləsɪs",
+      "ipa": "/pəˈræləsɪs/",
       "image": "vocab/common-diseases/03.webp",
       "analysis": {
-        "sense": "The loss of the ability to move part or all of the body, usually because of damage to the nerves, brain, or spinal cord.",
-        "definition": "Complete or partial loss of muscle function in part of the body, caused by injury or disease affecting the nervous system.",
-        "examples": [
-          "The accident left him with paralysis in both legs.",
-          "The disease causes gradual paralysis of the muscles."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "paralyze",
-            "pos": "verb",
-            "chinese": "使瘫痪"
-          },
-          {
-            "word": "paralyzed",
-            "pos": "adjective",
-            "chinese": "瘫痪的"
-          },
-          {
-            "word": "paralytic",
-            "pos": "adjective",
-            "chinese": "瘫痪的"
-          }
-        ],
-        "synonyms": [
-          "immobility",
-          "palsy"
-        ],
-        "antonyms": [
-          "mobility"
-        ],
-        "confusables": [
-          "paralyze（动词）"
-        ],
-        "history": "源自希腊语 paralysis（松开、瘫软），由 para-（旁边）加 lysis（松开）构成，字面是『神经松脱失灵』；经拉丁语进入英语后成为神经医学的标准词。",
-        "mnemonic": "paralysis 里的 lysis 是『松开』：控制肌肉的开关松脱、身体动不了，就是瘫痪。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'paralysis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与新闻语境的标准词；日常描述时美国人也会说 can't move his legs，但诊断名是 paralysis。"
-        },
+        "translation": "瘫痪；麻痹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；动词美式拼写是 paralyze（英式 paralyse），发音首音节弱读是英美共同特点。",
+          "explanation": "Yes — 'paralysis' is the normal American word for loss of the ability to move, used medically and, figuratively, for being unable to act or decide.",
           "evidence": [
-            "美式动词拼写 paralyze 对比英式 paralyse",
-            "美式读法首音节弱读 /pə/，重音在第二音节"
+            "Used in American medicine and news for spinal-cord injuries and strokes ('paralysis below the waist').",
+            "In conversation people often use the adjective instead: 'He's paralyzed from the waist down'.",
+            "American spelling of the verb is 'paralyze'; British English writes 'paralyse'."
           ]
         },
+        "terms": [
+          {
+            "term": "paralysis",
+            "chinese": "瘫痪；麻痹",
+            "ipa": "/pəˈræləsɪs/",
+            "originalMeaning": "Complete or partial loss of the ability to move, and often to feel, part or all of the body, caused by damage to nerves, the brain, or the spinal cord. Figuratively, a total inability to act.",
+            "synonyms": [
+              "loss of movement",
+              "immobility",
+              "palsy"
+            ],
+            "antonyms": [
+              "mobility",
+              "movement"
+            ],
+            "examples": [
+              "The car accident left him with paralysis in both legs.",
+              "The budget fight caused months of political paralysis in Congress."
+            ],
+            "historicalEvolution": "From Greek 'paralysis' (disabling of the nerves, literally 'loosening at the side'), from 'para-' (beside) and 'lyein' (to loosen), via Latin. It entered English in the 1500s as a medical word; the figurative sense of inability to act followed by the 1800s."
+          },
+          {
+            "term": "analysis paralysis",
+            "chinese": "分析瘫痪；过度分析导致无法决策",
+            "ipa": "/əˌnæləsɪs pəˈræləsɪs/",
+            "originalMeaning": "Informal: overthinking a decision so much that you never actually decide or act.",
+            "synonyms": [
+              "overthinking",
+              "indecision"
+            ],
+            "antonyms": [
+              "decisiveness"
+            ],
+            "examples": [
+              "I've compared forty laptops online; I've got total analysis paralysis.",
+              "The team spent so long debating options that analysis paralysis set in and the deadline passed."
+            ],
+            "historicalEvolution": "A rhyming phrase popular in American business and management writing from the late 20th century; its exact origin is uncertain."
+          },
+          {
+            "term": "sleep paralysis",
+            "chinese": "睡眠瘫痪；鬼压床",
+            "ipa": "/ˈslip pəˌræləsɪs/",
+            "originalMeaning": "A brief state while falling asleep or waking up in which you are conscious but cannot move or speak, sometimes with frightening hallucinations.",
+            "synonyms": [
+              "night paralysis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "During sleep paralysis, she felt like someone was sitting on her chest.",
+              "Sleep paralysis is scary, but doctors say it's usually harmless."
+            ],
+            "historicalEvolution": "A descriptive medical compound used in English since the early 20th century; the experience itself was long explained by folklore about night demons pressing on sleepers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pə ˈræ lə sɪs",
-          "fastIpa": "pəˈræləsɪs",
-          "notes": "重音在第二音节；首音节弱读 /pə/，别读成清晰的『佩』。"
+          "slowIpa": "/pə.ˈræl.ə.sɪs/",
+          "fastIpa": "/pəˈræləsɪs/",
+          "carefulSpeakerGuide": "Four syllables, stress on the second: puh-RAL-uh-sis. The first and third vowels are weak schwas; the stressed vowel is the wide 'a' of 'cat'. Make a clear r, then a clear l.",
+          "fastSpeechFeatures": [
+            "The first syllable shrinks to a quick /pə/, so the word can sound like 'pralysis' in fast speech.",
+            "The l before the schwa is light and quick, and the final -sis has a short /ɪ/."
+          ],
+          "intonationAndChunking": "Stress stays on RAL in phrases: 'total paRALysis', 'sleep paRALysis'. In 'ANalysis paRALysis' both words carry a beat and the phrase falls on the second.",
+          "keyDifference": "Put the stress on the second syllable (puh-RAL), not the first (PA-ra-ly-sis), and keep r and l distinct."
         },
-        "usageNotes": "⚠️ 海报 IPA 首音节标成 pe，本卡按美式弱读 pəˈræləsɪs 重标。注意词形：名词 paralysis，动词 paralyze，形容词 paralyzed。"
+        "grammar": {
+          "structure": "Uncountable noun (rarely countable in the plural 'paralyses')",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "paralysis",
+              "explanation": "Usually no article: 'suffer from paralysis', 'paralysis of the legs'. A rare plural is 'paralyses' /pəˈræləˌsiz/. Word family: verb 'paralyze' (US spelling), adjective 'paralyzed', 'paralytic'. Common error: saying 'He is paralysis'; use the adjective: 'He is paralyzed'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in a wheelchair with a blanket over his motionless legs sits by a sunny window while his sister adjusts his feet on the footrest; medium shot, warm natural afternoon light, home interior. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pəˈræləsɪs/"
       }
     },
     {
       "id": "04",
       "word": "hives",
       "chinese": "荨麻疹",
-      "ipa": "haɪvz",
+      "ipa": "/haɪvz/",
       "image": "vocab/common-diseases/04.webp",
       "analysis": {
-        "sense": "Raised, itchy, red welts on the skin that appear suddenly, usually as an allergic reaction, and can move around the body.",
-        "definition": "An outbreak of swollen, itchy welts (urticaria) triggered by allergies, stress, heat, or infection; individual welts often fade within a day but new ones may appear.",
-        "examples": [
-          "She broke out in hives after eating shrimp.",
-          "Stress can trigger hives in some people."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "urticaria",
-            "pos": "noun",
-            "chinese": "荨麻疹（医学名）"
-          }
-        ],
-        "synonyms": [
-          "welts",
-          "rash",
-          "urticaria"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "hive 本是蜂巢的古词，荨麻疹的风团又肿又痒、成片隆起，形似蜂巢表面的鼓包，故借此名；医学名 urticaria 来自拉丁语 urtica（荨麻），指被荨麻刺到的灼痒感。",
-        "mnemonic": "hives 的风团像蜂巢鼓包：一片片肿起、痒到不行，就是荨麻疹。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'hives' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语用 hives，医学名是 urticaria；break out in hives 是标准搭配。"
-        },
+        "translation": "荨麻疹；风疹块",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；break out in hives 是英美共同的固定搭配。",
+          "status": "american",
+          "explanation": "Yes — 'hives' is the everyday American word for itchy raised welts; doctors write 'urticaria' but say 'hives' to patients.",
           "evidence": [
-            "美国人常说 break out in hives after eating shellfish",
-            "美式读法单音节 /haɪvz/，词尾浊音 /vz/"
+            "American allergy labels and pharmacy aisles (antihistamines like Benadryl) list 'hives' as a symptom.",
+            "The idiom 'break out in hives' is common American speech, including jokingly for anxiety.",
+            "'Urticaria' is medical jargon; 'nettle rash' is chiefly British and rarely heard in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "hives",
+            "chinese": "荨麻疹；风疹块",
+            "ipa": "/haɪvz/",
+            "originalMeaning": "Raised, itchy, red or pale welts on the skin that appear suddenly, usually from an allergic reaction, and often fade within hours. Everyday word; doctors call it urticaria.",
+            "synonyms": [
+              "urticaria",
+              "welts",
+              "nettle rash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Every time I eat shellfish, I get hives all over my arms.",
+              "The baby broke out in hives after trying the new laundry detergent."
+            ],
+            "historicalEvolution": "Of uncertain origin; it is first recorded in Scottish English in the early 1500s for a skin eruption. It is not known to be connected with 'hive' (a beehive)."
+          },
+          {
+            "term": "break out in hives",
+            "chinese": "起荨麻疹；出风疹块",
+            "ipa": "/ˌbreɪk ˈaʊt ɪn ˈhaɪvz/",
+            "originalMeaning": "To suddenly develop hives on the skin; jokingly, to react very badly to something stressful or disliked.",
+            "synonyms": [
+              "get hives",
+              "break out in a rash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She broke out in hives about ten minutes after the bee sting.",
+              "Just thinking about public speaking makes me break out in hives."
+            ],
+            "historicalEvolution": "Uses 'break out' in its sense of a rash or sweat suddenly appearing on the skin, recorded since the 1600s; the joking emotional use is modern casual American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "haɪvz",
-          "fastIpa": "haɪvz",
-          "notes": "只有一个音节；hi- 读双元音 /haɪ/，词尾 -ves 读 /vz/ 浊音收尾。"
+          "slowIpa": "/ˈhaɪvz/",
+          "fastIpa": "/haɪvz/",
+          "carefulSpeakerGuide": "One syllable: HIVES. A breathy h, the 'eye' diphthong, then a real v with the top teeth on the lower lip, ending in a buzzing z.",
+          "fastSpeechFeatures": [
+            "The final /vz/ is voiced and often partly devoiced at the end of a sentence, but it never becomes /fs/.",
+            "In 'broke out in hives', 'out in' links with a flap: /ˈaʊɾɪn ˈhaɪvz/."
+          ],
+          "intonationAndChunking": "'She broke OUT in HIVES↘': the strongest stress and fall land on 'hives'.",
+          "keyDifference": "Make the v with teeth on lip (not a w) and end with a buzzing z, not s: 'hives', not 'hice' or 'hiwes'."
         },
-        "usageNotes": "hives 形式上是复数，整体作一个病名使用；break out in hives（突然起荨麻疹）是最常用的搭配，正式医学名是 urticaria。"
+        "grammar": {
+          "structure": "Plural-only noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "hives",
+              "explanation": "Plural in form and usually used without 'a': 'I have hives', 'get hives', 'break out in hives'. It may take a plural or singular verb: 'Hives are / is usually harmless.' For one welt, say 'a hive' only in medical talk; normally say 'a welt'. Do not confuse with 'beehives'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's forearm covered in raised pinkish welts as she scratches with her other hand, an open antihistamine blister pack on the bathroom counter behind her; shallow depth of field, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪvz/"
       }
     },
     {
       "id": "05",
       "word": "dementia",
       "chinese": "痴呆症",
-      "ipa": "dɪˈmɛnʃə",
+      "ipa": "/dəˈmɛnʃə/",
       "image": "vocab/common-diseases/05.webp",
       "analysis": {
-        "sense": "A general decline in memory, thinking, and reasoning that is severe enough to interfere with daily life; Alzheimer's is its most common cause.",
-        "definition": "An umbrella term for symptoms of cognitive decline — memory loss, confusion, and difficulty thinking — caused by various brain diseases.",
-        "examples": [
-          "His grandmother's dementia made it unsafe for her to live alone.",
-          "Dementia is not a normal part of aging."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "demented",
-            "pos": "adjective",
-            "chinese": "精神错乱的（旧称，慎用）"
-          }
-        ],
-        "synonyms": [
-          "cognitive decline"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "delirium（急性意识混乱）"
-        ],
-        "history": "源自拉丁语 dementia（失去理智），由 de-（离开）加 mens/mentis（心智）构成，字面是『心智离身』；现代医学把它用作一组认知衰退综合征的总称。",
-        "mnemonic": "dementia 里有 ment（心智，如 mental）：心智慢慢退场、记性与判断一起衰退，就是痴呆症。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'dementia' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与公共卫生语境的标准总称；日常谈话里美国人也直接用 dementia 指老人认知衰退。"
-        },
+        "translation": "痴呆症；失智症",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国阿尔茨海默协会把 dementia 定义为症状总称而非单一疾病。",
+          "explanation": "Yes — 'dementia' is the standard American term for serious cognitive decline, used by doctors, families, and the media.",
           "evidence": [
-            "美国阿尔茨海默协会对 dementia 的定义是症状总称",
-            "美式读法词尾 -tia 读 /ʃə/"
+            "American senior-care facilities advertise 'memory care' for people with dementia, and news coverage uses the word constantly.",
+            "Older lay terms like 'senility' or 'going senile' now sound dated and sometimes insensitive.",
+            "People say 'has dementia' or 'is living with dementia'; 'demented' is now mainly an insult meaning 'crazy'."
           ]
         },
+        "terms": [
+          {
+            "term": "dementia",
+            "chinese": "痴呆症；失智症",
+            "ipa": "/dɪˈmɛnʃə/",
+            "originalMeaning": "A decline in memory, thinking, and reasoning severe enough to interfere with daily life, caused by brain diseases such as Alzheimer's; an umbrella term, not one disease.",
+            "synonyms": [
+              "cognitive decline",
+              "senility",
+              "neurocognitive disorder"
+            ],
+            "antonyms": [
+              "mental clarity",
+              "lucidity"
+            ],
+            "examples": [
+              "My grandmother has dementia, so she sometimes forgets who I am.",
+              "The facility has a separate wing for residents with dementia."
+            ],
+            "historicalEvolution": "From Latin 'dementia' (madness), from 'de-' (out of) and 'mens, ment-' (mind). It entered English around 1800 for insanity in general and narrowed during the 1800s and 1900s to the progressive loss of mental abilities in later life."
+          },
+          {
+            "term": "develop dementia",
+            "chinese": "患上痴呆症",
+            "ipa": "/dɪˌvɛləp dɪˈmɛnʃə/",
+            "originalMeaning": "To begin to have dementia; the standard American verb for the onset of the condition.",
+            "synonyms": [
+              "get dementia",
+              "show signs of dementia"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Regular exercise may lower your risk of developing dementia.",
+              "He developed dementia in his seventies, and his wife became his full-time caregiver."
+            ],
+            "historicalEvolution": "Uses 'develop' in its sense of a condition gradually appearing ('develop diabetes', 'develop a cough'), common in English medical writing since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈmɛn ʃə",
-          "fastIpa": "dɪˈmɛnʃə",
-          "notes": "重音在第二音节；-tia 读 /ʃə/，词尾弱读成 /ə/，不是 /a/。"
+          "slowIpa": "/dɪ.ˈmɛn.ʃə/",
+          "fastIpa": "/dəˈmɛnʃə/",
+          "carefulSpeakerGuide": "Three syllables, stress on the second: dih-MEN-shuh. The 't' in the spelling is pronounced 'sh', the stressed vowel is the short 'e' of 'men', and the ending is a weak 'uh'.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to a schwa: /də/.",
+            "Some speakers insert a light t: /dəˈmɛntʃə/; both are standard."
+          ],
+          "intonationAndChunking": "'She has deMENtia↘': the stress and fall land on MEN. In 'early-onset deMENtia' the main stress still lands on the noun.",
+          "keyDifference": "Say 'sh' for the -tia ending (MEN-shuh), not 'tee-uh', and stress the middle syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 词尾标成 a，本卡按美式 dɪˈmɛnʃə 重标。关键区分：dementia 是总称（综合征），Alzheimer's 是它最常见的一种病因，两者不能互相替换。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dementia",
+              "explanation": "Normally no article: 'He has dementia', 'living with dementia', 'early signs of dementia'. Types are countable in medical writing: 'other dementias'. Adjective: 'demented' (avoid for patients; it now means 'crazy'). Prefer 'a person with dementia' over 'a dementia sufferer'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright living room, a middle-aged woman gently helps her elderly father, who looks confused, sort through old family photographs on a coffee table; medium close-up, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈmɛnʃə/"
       }
     },
     {
       "id": "06",
       "word": "acne",
       "chinese": "痤疮（青春痘）",
-      "ipa": "ˈækni",
+      "ipa": "/ˈækni/",
       "image": "vocab/common-diseases/06.webp",
       "analysis": {
-        "sense": "A skin condition where pores get clogged and inflamed, causing pimples, most common on the face during the teenage years.",
-        "definition": "Inflamed, clogged pores that produce pimples, blackheads, and sometimes painful bumps, mainly on the face, back, and shoulders.",
-        "examples": [
-          "Teenagers often get acne on their foreheads and chins.",
-          "She tried a new cleanser to clear up her acne."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "acneic",
-            "pos": "adjective",
-            "chinese": "易生痤疮的"
-          }
-        ],
-        "synonyms": [
-          "breakouts",
-          "pimples"
-        ],
-        "antonyms": [
-          "clear skin"
-        ],
-        "confusables": [
-          "eczema"
-        ],
-        "history": "源自希腊语 akme（尖点、顶峰）的误拼，经新拉丁语进入英语；本指皮肤上冒出的『尖点』，19 世纪起固定指痤疮这种毛孔堵塞发炎的皮肤问题。",
-        "mnemonic": "acne 里的 ac- 像『冒尖』：毛孔堵住后一个个尖尖的小包冒出来，就是痤疮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'acne' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "日常与皮肤科都通用；美国人日常也常说 breakouts（爆痘），acne 是更准确的统称。"
-        },
+        "translation": "痤疮；粉刺；青春痘",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国皮肤科与护肤品说明里 acne 是标准词。",
+          "explanation": "Yes — 'acne' is the everyday American word for the skin condition; for a single spot Americans say 'pimple' or, casually, 'zit'.",
           "evidence": [
-            "美国护肤品标签常见 acne treatment / acne-prone skin",
-            "美国人口语常说 adult acne（成人痘）"
+            "American drugstores sell 'acne treatment' and 'acne face wash', and dermatologists use the same word.",
+            "A single blemish is 'a pimple' or 'a zit' in US speech; 'spot' for a pimple is British.",
+            "'Breakout' is the common American word for a sudden round of acne."
           ]
         },
+        "terms": [
+          {
+            "term": "acne",
+            "chinese": "痤疮；粉刺；青春痘",
+            "ipa": "/ˈækni/",
+            "originalMeaning": "A skin condition in which clogged, inflamed pores produce pimples, blackheads, and sometimes painful cysts, mainly on the face, chest, and back; most common in teenagers.",
+            "synonyms": [
+              "pimples",
+              "zits",
+              "breakouts",
+              "blemishes"
+            ],
+            "antonyms": [
+              "clear skin"
+            ],
+            "examples": [
+              "I had terrible acne in high school, but it cleared up in college.",
+              "Her dermatologist prescribed a cream for the acne on her back."
+            ],
+            "historicalEvolution": "Probably from a misreading of Greek 'akmē' (point, peak), written 'aknē' in a medieval copy of an ancient medical text. It entered English medical writing in the 1800s."
+          },
+          {
+            "term": "acne-prone skin",
+            "chinese": "易长痘的皮肤",
+            "ipa": "/ˌækniˌproʊn ˈskɪn/",
+            "originalMeaning": "Skin that tends to break out in acne easily; a fixed phrase on American skincare labels and in beauty talk.",
+            "synonyms": [
+              "breakout-prone skin",
+              "oily skin"
+            ],
+            "antonyms": [
+              "clear skin"
+            ],
+            "examples": [
+              "This moisturizer is oil-free, so it's good for acne-prone skin.",
+              "If you have acne-prone skin, don't sleep in your makeup."
+            ],
+            "historicalEvolution": "Built with '-prone' (likely to suffer from), as in 'accident-prone'; the compound spread through American cosmetics marketing in the late 20th century."
+          },
+          {
+            "term": "acne scars",
+            "chinese": "痘疤；痘印",
+            "ipa": "/ˈækni ˌskɑrz/",
+            "originalMeaning": "Permanent marks or small pits left in the skin after acne heals.",
+            "synonyms": [
+              "pockmarks",
+              "pitting"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Laser treatments can make acne scars much less noticeable.",
+              "He grew a beard partly to cover his acne scars."
+            ],
+            "historicalEvolution": "A plain noun-noun compound; it became a common search and marketing phrase with the rise of cosmetic dermatology in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæk ni",
-          "fastIpa": "ˈækni",
-          "notes": "重音在第一音节；结尾 -ne 读 /ni/，别读成『尼』的拖长音。"
+          "slowIpa": "/ˈæk.ni/",
+          "fastIpa": "/ˈækni/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: AK-nee. Open the first vowel wide as in 'cat', close the k sharply, and end on a clear 'ee'. The final e is pronounced.",
+          "fastSpeechFeatures": [
+            "The k is unreleased before n, so it sounds like a quick catch: /ˈæk̚ni/.",
+            "In 'acne scars' the two words keep separate stresses with the stronger beat on 'acne'."
+          ],
+          "intonationAndChunking": "'She has bad ACne↘': stress and fall on AC. In compounds the stress stays on 'acne': 'ACne scars', 'ACne cream'.",
+          "keyDifference": "Pronounce the final e as 'ee' (AK-nee); do not say 'ack' or 'ack-nuh', and open the first vowel wider than Chinese 'ai'."
         },
-        "usageNotes": "acne 是统称（痤疮），单个痘更常说 a pimple 或 a zit（俚语）；护肤语境的 breakout 指突然爆痘。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "acne",
+              "explanation": "No plural and no 'a': 'He has acne', 'treat acne', 'severe acne'. To count spots, use 'pimples' or 'zits': 'I have three pimples', not 'three acnes'. Often used as a noun modifier: 'acne cream', 'acne scars', 'acne medication'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage boy leans toward a bathroom mirror, frowning as he dabs spot treatment onto a few red pimples on his cheek; medium close-up from beside the mirror, soft morning light from a small window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈækni/"
       }
     },
     {
       "id": "07",
       "word": "Alzheimer",
       "chinese": "阿尔茨海默病",
-      "ipa": "ˈɑltsˌhaɪmɚ",
+      "ipa": "/ˈɑltsˌhaɪmɚ/",
       "image": "vocab/common-diseases/07.webp",
       "analysis": {
-        "sense": "Alzheimer's disease: a progressive brain disease that slowly destroys memory and thinking skills, most common in older adults.",
-        "definition": "A progressive brain disorder and the most common cause of dementia, in which memory, thinking, and eventually daily functioning steadily decline.",
-        "examples": [
-          "Her father was diagnosed with Alzheimer's last year.",
-          "Alzheimer's disease is the most common cause of dementia."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "Alzheimer's disease",
-            "pos": "noun",
-            "chinese": "阿尔茨海默病（全称）"
-          }
-        ],
-        "synonyms": [
-          "Alzheimer's disease"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "dementia（痴呆症总称）"
-        ],
-        "history": "以德国精神病学家 Alois Alzheimer（阿洛伊斯·阿尔茨海默）的姓氏命名：他在 1906 年报告了首例病例，并发现患者脑内的淀粉样斑块，病名由此而来。",
-        "mnemonic": "记住人名就是病名：Alzheimer 医生第一个系统描述这种病，病就跟了他的姓。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'Alzheimer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学、新闻与日常谈话都用；正式场合写全称 Alzheimer's disease，口语常简称 Alzheimer's。"
-        },
+        "translation": "阿尔茨海默病",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国官方机构与媒体的标准写法是 Alzheimer's disease（带 's）。",
+          "status": "not_american",
+          "explanation": "No — Americans almost never say bare 'Alzheimer' for the disease; they say 'Alzheimer's' or 'Alzheimer's disease'. Bare 'Alzheimer' is the surname of the German doctor, or a modifier in some medical writing.",
           "evidence": [
-            "美国 CDC 与阿尔茨海默协会均使用 Alzheimer's disease 写法",
-            "美式读法首音节读 /ɑ/，词尾带儿化音 /ɚ/"
+            "Everyday American speech: 'She has Alzheimer's', never 'She has Alzheimer'.",
+            "The leading US charity is the 'Alzheimer's Association', and news always writes 'Alzheimer's'.",
+            "Some medical style guides prefer 'Alzheimer disease' without the possessive, but that form is rare outside journals."
           ]
         },
+        "terms": [
+          {
+            "term": "Alzheimer",
+            "chinese": "阿尔茨海默（病名中的人名）",
+            "ipa": "/ˈɑltsˌhaɪmɚ/",
+            "originalMeaning": "The surname of Alois Alzheimer, the German doctor who described the disease; in English it names the disease only in the forms 'Alzheimer's' or 'Alzheimer's disease'.",
+            "synonyms": [
+              "Alzheimer's",
+              "Alzheimer's disease"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Dr. Alois Alzheimer first described the disease in 1906.",
+              "Some medical journals write 'Alzheimer disease' without the apostrophe."
+            ],
+            "historicalEvolution": "A German surname. Alois Alzheimer presented the case of a patient with severe memory loss in 1906, and his colleague Emil Kraepelin named the condition after him in 1910."
+          },
+          {
+            "term": "Alzheimer's disease",
+            "chinese": "阿尔茨海默病；老年痴呆症",
+            "ipa": "/ˈɑltsˌhaɪmɚz dɪˌziz/",
+            "originalMeaning": "A progressive brain disease that slowly destroys memory, thinking, and eventually the ability to carry out daily tasks; the most common cause of dementia. Usually shortened to 'Alzheimer's'.",
+            "synonyms": [
+              "Alzheimer's",
+              "AD"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My uncle was diagnosed with Alzheimer's disease at seventy-two.",
+              "There is still no cure for Alzheimer's, but some drugs can slow it down."
+            ],
+            "historicalEvolution": "Named in 1910 after Alois Alzheimer. At first it referred to rare cases in middle age; from the 1970s doctors recognized it as the main cause of dementia in older people too, and the name became a household term."
+          },
+          {
+            "term": "early-onset Alzheimer's",
+            "chinese": "早发性阿尔茨海默病",
+            "ipa": "/ˌɝliˌɑnsɛt ˈɑltsˌhaɪmɚz/",
+            "originalMeaning": "Alzheimer's disease that begins before age 65, sometimes in a person's forties or fifties.",
+            "synonyms": [
+              "younger-onset Alzheimer's"
+            ],
+            "antonyms": [
+              "late-onset Alzheimer's"
+            ],
+            "examples": [
+              "She was diagnosed with early-onset Alzheimer's at just fifty-one.",
+              "The movie follows a professor living with early-onset Alzheimer's."
+            ],
+            "historicalEvolution": "Uses the medical compound 'early-onset' (beginning early in life), common in English medical writing since the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɑlts ˌhaɪ mɚ",
-          "fastIpa": "ˈɑltsˌhaɪmɚ",
-          "notes": "首音节读 /ɑlts/ 不是 /ælts/；-heimer 读 /haɪmɚ/，带儿化音收尾。"
+          "slowIpa": "/ˈɑlts.ˌhaɪ.mɚ/",
+          "fastIpa": "/ˈɑltsˌhaɪmɚ/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: AHLTS-high-mer. The 'z' in the spelling is pronounced 'ts', the 'ei' is the 'eye' sound, and the ending is an r-colored 'er'. Many Americans also say ALTS- with the 'a' of 'cat'.",
+          "fastSpeechFeatures": [
+            "The dark l before ts is pulled back and may sound almost like a vowel: /ˈɑɫtsˌhaɪmɚz/.",
+            "In 'Alzheimer's disease' the final -er's runs straight into 'disease': /ˈɑltsˌhaɪmɚz dəˈziz/."
+          ],
+          "intonationAndChunking": "'She has ALZheimer's↘': the main stress and fall land on the first syllable. In 'ALZheimer's disEASE' both words carry stress, with the fall on 'disease'.",
+          "keyDifference": "Say 'ts', not 'z', for the z (ALTS-, not ALZ-), and add the 's when you mean the disease."
         },
-        "usageNotes": "⚠️ 海报 IPA 首音节误标 æ、词尾无儿化音，已按美式 ˈɑltsˌhaɪmɚ 重标。完整病名是 Alzheimer's disease（带 's）：海报名词只写 Alzheimer 是简写，正式表达别漏掉 's。"
+        "grammar": {
+          "structure": "Proper noun (surname); the disease is named with the possessive 'Alzheimer's'",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Alzheimer",
+              "explanation": "Always capitalized. For the disease use the possessive: 'Alzheimer's disease' or simply 'Alzheimer's', used without an article like an uncountable noun: 'He has Alzheimer's', 'research on Alzheimer's'. As a modifier: 'Alzheimer's patients', 'an Alzheimer's diagnosis'. Common error: 'She has Alzheimer' or 'an Alzheimer'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elderly woman sits at a kitchen table looking puzzled at a set of keys in her hand while her adult son kneels beside her, gently pointing to a labeled weekly pill organizer; medium shot, warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɑltsˌhaɪmɚ/"
       }
     },
     {
       "id": "08",
       "word": "psoriasis",
       "chinese": "银屑病（牛皮癣）",
-      "ipa": "səˈraɪəsɪs",
+      "ipa": "/səˈraɪəsɪs/",
       "image": "vocab/common-diseases/08.webp",
       "analysis": {
-        "sense": "A chronic skin disease that causes thick, red patches covered with silvery-white scales, often on elbows, knees, and the scalp.",
-        "definition": "A long-term autoimmune skin condition where skin cells build up too fast, forming itchy, scaly patches; it flares and calms in cycles and is not contagious.",
-        "examples": [
-          "His psoriasis is worst on his elbows and knees.",
-          "Psoriasis isn't contagious, but it can be very itchy."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "psoriatic",
-            "pos": "adjective",
-            "chinese": "银屑病的"
-          }
-        ],
-        "synonyms": [
-          "scaly patches",
-          "eczema（易混）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cirrhosis"
-        ],
-        "history": "源自希腊语 psora（痒、疥癣）加 -iasis（病症后缀）；字面就是『以痒和鳞屑为特征的病』，中文名银屑病抓的也是它银白色鳞屑的外观。",
-        "mnemonic": "psoriasis 开头的 p 不发音；记『银屑』：红斑上盖着银白色的屑，就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'psoriasis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，诊断与药品广告里常见；患者日常也直接用这个词。"
-        },
+        "translation": "银屑病；牛皮癣",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；开头 ps- 中 p 不发音是英美共同的拼读规则。",
+          "explanation": "Yes — 'psoriasis' is the only common American word for this skin disease, familiar from dermatology and from frequent TV drug ads.",
           "evidence": [
-            "美国国家银屑病基金会（National Psoriasis Foundation）使用此名",
-            "美式读法重音在第二音节 /raɪ/"
+            "Prescription-drug commercials on American TV mention 'moderate to severe plaque psoriasis' constantly, so the word is widely known.",
+            "There is no common lay synonym; people say 'psoriasis' or describe it as 'scaly patches'.",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "psoriasis",
+            "chinese": "银屑病；牛皮癣",
+            "ipa": "/səˈraɪəsɪs/",
+            "originalMeaning": "A chronic, non-contagious autoimmune skin disease in which skin cells build up too fast, forming thick, red, itchy patches with silvery scales, often on the elbows, knees, and scalp.",
+            "synonyms": [
+              "plaque psoriasis",
+              "scaly skin condition"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His psoriasis flares up every winter when the air gets dry.",
+              "She wears long sleeves because people sometimes stare at her psoriasis."
+            ],
+            "historicalEvolution": "From Greek 'psōriasis' (itching condition), from 'psōra' (itch, mange). It entered English medical writing in the late 1600s; doctors in the 1800s distinguished it clearly from leprosy and other scaly skin diseases."
+          },
+          {
+            "term": "scalp psoriasis",
+            "chinese": "头皮银屑病",
+            "ipa": "/ˈskælp səˌraɪəsɪs/",
+            "originalMeaning": "Psoriasis on the scalp, causing thick flakes that are often mistaken for dandruff.",
+            "synonyms": [
+              "psoriasis of the scalp"
+            ],
+            "antonyms": [],
+            "examples": [
+              "What she thought was dandruff turned out to be scalp psoriasis.",
+              "A medicated shampoo can help control scalp psoriasis."
+            ],
+            "historicalEvolution": "A descriptive medical compound naming psoriasis by body site, like 'nail psoriasis'; common in modern dermatology and product labeling."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sə ˈraɪ ə sɪs",
-          "fastIpa": "səˈraɪəsɪs",
-          "notes": "开头 ps- 只读 /s/，p 不发音；重音在第二音节。"
+          "slowIpa": "/sə.ˈraɪ.ə.sɪs/",
+          "fastIpa": "/səˈraɪəsɪs/",
+          "carefulSpeakerGuide": "Four syllables, stress on the second: suh-RYE-uh-sis. The p is silent. The stressed vowel is 'eye', followed by a weak schwa, then a short 'sis'.",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick /sə/; the silent p is never pronounced.",
+            "The /aɪə/ sequence may compress toward /aɪ.ə/ said quickly, so it can sound like 'suh-RYE-sis' in rapid speech."
+          ],
+          "intonationAndChunking": "'She has psoRIasis↘': the stress and fall land on RI. In 'SCALP psoriasis' or 'PLAQUE psoriasis', the modifier gets the stronger beat.",
+          "keyDifference": "Do not pronounce the p (it is suh-RYE-uh-sis, not puh-so-), and stress the second syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 第二音节失真（写成 rarə 一类），本卡按美式 səˈraɪəsɪs 重标。psoriasis 是慢性病、会反复发作，英文里常说 flare up（发作、加重）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "psoriasis",
+              "explanation": "No article or plural: 'She has psoriasis', 'treatment for psoriasis', 'a psoriasis flare-up'. Adjective: 'psoriatic' ('psoriatic arthritis'). Common verbs: 'have', 'treat', 'manage', 'flare up'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a man's elbow showing a thick, red patch with silvery scales as a dermatologist in gloves examines it with a magnifying lamp in a clinic; shallow depth of field, clean bright clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈraɪəsɪs/"
       }
     },
     {
       "id": "09",
       "word": "Parkinson",
       "chinese": "帕金森病",
-      "ipa": "ˈpɑrkɪnsən",
+      "ipa": "/ˈpɑrkɪnsən/",
       "image": "vocab/common-diseases/09.webp",
       "analysis": {
-        "sense": "Parkinson's disease: a progressive nervous-system disorder that affects movement, causing tremors, stiffness, and slow movement.",
-        "definition": "A progressive brain disorder that mainly affects movement, with symptoms such as shaking hands, stiff muscles, and slow or unsteady steps.",
-        "examples": [
-          "Parkinson's disease often starts with a slight hand tremor.",
-          "Exercise can help people with Parkinson's stay mobile longer."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "Parkinson's disease",
-            "pos": "noun",
-            "chinese": "帕金森病（全称）"
-          },
-          {
-            "word": "parkinsonism",
-            "pos": "noun",
-            "chinese": "帕金森综合征"
-          }
-        ],
-        "synonyms": [
-          "Parkinson's disease"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "parkinsonism（帕金森综合征）"
-        ],
-        "history": "以英国医生 James Parkinson（詹姆斯·帕金森）的姓氏命名：他在 1817 年发表《论震颤麻痹》，首次系统描述这种以手抖、僵硬、动作迟缓为特征的疾病。",
-        "mnemonic": "人名即病名：Parkinson 医生 1817 年写下震颤麻痹，病名就跟了他的姓。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'Parkinson' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与新闻标准说法；正式表达用全称 Parkinson's disease，口语简称 Parkinson's。"
-        },
+        "translation": "帕金森病",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国帕金森基金会与医院均用 Parkinson's disease 这一名称。",
+          "status": "not_american",
+          "explanation": "No — for the disease Americans say 'Parkinson's' or 'Parkinson's disease', not bare 'Parkinson', which is just the surname of the English doctor who described it.",
           "evidence": [
-            "美国 Parkinson's Foundation 使用 Parkinson's disease 写法",
-            "美式读法 Par- 带 r 音 /pɑr/"
+            "Everyday American speech: 'He has Parkinson's', as in coverage of Michael J. Fox and Muhammad Ali.",
+            "US organizations are named the 'Parkinson's Foundation' and 'Michael J. Fox Foundation for Parkinson's Research'.",
+            "Some medical journals write 'Parkinson disease' without the possessive, but that form is rare in general use."
           ]
         },
+        "terms": [
+          {
+            "term": "Parkinson",
+            "chinese": "帕金森（病名中的人名）",
+            "ipa": "/ˈpɑrkɪnsən/",
+            "originalMeaning": "The surname of James Parkinson, the English surgeon who first described the disease; in English it names the disease in the forms 'Parkinson's' or 'Parkinson's disease'.",
+            "synonyms": [
+              "Parkinson's",
+              "Parkinson's disease"
+            ],
+            "antonyms": [],
+            "examples": [
+              "James Parkinson described the 'shaking palsy' in an essay published in 1817.",
+              "Neurology journals often write 'Parkinson disease' without the possessive."
+            ],
+            "historicalEvolution": "An English surname meaning 'son of Parkin' (a pet form of Peter). James Parkinson published 'An Essay on the Shaking Palsy' in 1817, and the French neurologist Jean-Martin Charcot later named the disease after him."
+          },
+          {
+            "term": "Parkinson's disease",
+            "chinese": "帕金森病",
+            "ipa": "/ˈpɑrkɪnsənz dɪˌziz/",
+            "originalMeaning": "A progressive nervous-system disorder that mainly affects movement, causing tremors, stiff muscles, slowness, and balance problems. Usually shortened to 'Parkinson's'.",
+            "synonyms": [
+              "Parkinson's",
+              "PD",
+              "shaking palsy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her father's hands started shaking, and a year later he was diagnosed with Parkinson's disease.",
+              "Boxing classes have become popular for people with Parkinson's."
+            ],
+            "historicalEvolution": "Named in the late 1800s after James Parkinson, who had called it 'paralysis agitans' or the 'shaking palsy'. The name became widely known in the US through public figures such as Muhammad Ali and Michael J. Fox."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɑr kɪn sən",
-          "fastIpa": "ˈpɑrkɪnsən",
-          "notes": "重音在第一音节；Par- 带儿化 r 音，词尾 -son 弱读 /sən/。"
+          "slowIpa": "/ˈpɑr.kɪn.sən/",
+          "fastIpa": "/ˈpɑrkɪnsən/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: PAR-kin-sun. Make a full American r after the 'ah' vowel, keep 'kin' short, and reduce the last syllable to a weak 'sun'.",
+          "fastSpeechFeatures": [
+            "The last syllable can become a syllabic n: /ˈpɑrkɪnsn̩/.",
+            "In 'Parkinson's disease', the -son's links straight into 'disease': /ˈpɑrkɪnsənz dəˈziz/."
+          ],
+          "intonationAndChunking": "'He has PARkinson's↘': stress and fall on PAR. In 'PARkinson's disEASE', both words carry stress with the final fall on 'disease'.",
+          "keyDifference": "Keep the stress on PAR and pronounce the r; add the 's whenever you mean the disease."
         },
-        "usageNotes": "⚠️ 海报 IPA 用了带长音符号的 ɑː 且词尾标成 a，已按美式 ˈpɑrkɪnsən 重标。完整病名是 Parkinson's disease（带 's），海报只写姓氏 Parkinson 是简写。"
+        "grammar": {
+          "structure": "Proper noun (surname); the disease is named with the possessive 'Parkinson's'",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Parkinson",
+              "explanation": "Always capitalized. For the disease use 'Parkinson's disease' or 'Parkinson's', with no article, like an uncountable noun: 'She has Parkinson's', 'living with Parkinson's'. As a modifier: 'Parkinson's patients', 'Parkinson's research'. Adjective in medicine: 'parkinsonian'. Common error: 'He has Parkinson' or 'a Parkinson'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an older man with a slight tremor carefully holds a coffee cup with both hands at a kitchen table while his wife sits beside him reading the newspaper; medium close-up, warm morning light through a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑrkɪnsən/"
       }
     },
     {
       "id": "10",
       "word": "eczema",
       "chinese": "湿疹",
-      "ipa": "ˈɛɡzəmə",
+      "ipa": "/ˈɛksəmə/",
       "image": "vocab/common-diseases/10.webp",
       "analysis": {
-        "sense": "A skin condition that makes patches of skin red, dry, itchy, and sometimes cracked or weepy.",
-        "definition": "A chronic inflammatory skin condition causing itchy, red, dry patches; common in children and often linked to allergies and sensitive skin.",
-        "examples": [
-          "The baby has eczema on her cheeks.",
-          "His eczema flares up whenever the weather turns dry."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "eczematous",
-            "pos": "adjective",
-            "chinese": "湿疹的"
-          }
-        ],
-        "synonyms": [
-          "dermatitis",
-          "rash"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "enigma"
-        ],
-        "history": "源自希腊语 ekzema（沸腾冒出的东西），来自 ek-（出）加 zein（沸腾）；古希腊人把湿疹看作皮肤里『沸出来』的疹子，形象地抓住了它红肿渗出的样子。",
-        "mnemonic": "eczema 的希腊词源是『沸出来』：皮肤像冒泡一样红痒起疹，就是湿疹。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'eczema' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与日常兼用；美国家长与皮肤科语境里 eczema 是最高频的儿童皮肤词之一。"
-        },
+        "translation": "湿疹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国皮肤科协会（AAD）用 eczema 统称这一类炎症性皮肤病。",
+          "explanation": "Yes — 'eczema' is the everyday American word for this itchy skin condition; doctors also say 'atopic dermatitis' for its most common form.",
           "evidence": [
-            "美国皮肤科协会（AAD）的 eczema 科普页",
-            "美式标准读法 ˈɛɡzəmə，中间是浊音 /ɡz/"
+            "American lotions and baby products are labeled 'for eczema-prone skin', and the National Eczema Association uses the word.",
+            "In the US the most common pronunciations are 'EK-zuh-muh' and 'ig-ZEE-muh'; both are standard.",
+            "Same word in British English, though pronunciation preferences differ."
           ]
         },
+        "terms": [
+          {
+            "term": "eczema",
+            "chinese": "湿疹",
+            "ipa": "/ˈɛksəmə/",
+            "originalMeaning": "A chronic inflammatory skin condition that makes patches of skin red, dry, very itchy, and sometimes cracked or oozing; common in children and often linked to allergies.",
+            "synonyms": [
+              "atopic dermatitis",
+              "dermatitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My son's eczema gets worse in winter, so we put thick cream on him every night.",
+              "She switched to fragrance-free soap because it was irritating her eczema."
+            ],
+            "historicalEvolution": "From Greek 'ekzema' (something boiled out, an eruption), from 'ek-' (out) and 'zein' (to boil). It entered English medical writing in the mid-1700s for skin eruptions in general and later narrowed to this itchy inflammatory condition."
+          },
+          {
+            "term": "eczema flare-up",
+            "chinese": "湿疹发作",
+            "ipa": "/ˈɛksəmə ˈflɛrˌʌp/",
+            "originalMeaning": "A period when eczema suddenly gets worse, with more redness, itching, and rash.",
+            "synonyms": [
+              "eczema flare",
+              "outbreak"
+            ],
+            "antonyms": [
+              "remission"
+            ],
+            "examples": [
+              "Stress before exams always triggers an eczema flare-up.",
+              "Wool sweaters gave her an eczema flare-up on her neck."
+            ],
+            "historicalEvolution": "Uses 'flare-up' (a sudden worsening, from 'flare' meaning to blaze up), applied to illnesses since the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛɡ zə mə",
-          "fastIpa": "ˈɛɡzəmə",
-          "notes": "重音在第一音节；cz 读 /ɡz/，别逐字母硬读。"
+          "slowIpa": "/ˈɛk.sə.mə/",
+          "fastIpa": "/ˈɛksəmə/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: EK-suh-muh. Both later vowels are weak schwas. Americans also say EG-zuh-muh or ig-ZEE-muh; pick one and keep the stress consistent.",
+          "fastSpeechFeatures": [
+            "The two final schwas are very short, so the word sounds like 'EKS-muh' in fast speech.",
+            "In the ig-ZEE-muh variant, the stress shifts to the second syllable and the first vowel reduces to /ɪ/ or /ə/."
+          ],
+          "intonationAndChunking": "'He has ECzema↘': stress and fall on the first syllable (or ZEE in the other variant). In 'ECzema flare-up' the main beat stays on the first word.",
+          "keyDifference": "Do not pronounce the z as Chinese 'z' (ts); it is 'ks' or 'gz', and the vowels after the stress are weak."
         },
-        "usageNotes": "⚠️ 海报 IPA [ˈeksɪmə] 把 /ɡzə/ 误写成 ksɪ，已按美式 ˈɛɡzəmə 重标。eczema 与 dermatitis 高度重叠：eczema 指湿疹这一类，dermatitis 是皮炎的统称。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "eczema",
+              "explanation": "No article or plural in normal use: 'She has eczema', 'treat eczema', 'eczema on his hands'. As a modifier: 'eczema cream', 'eczema-prone skin'. Adjective: 'eczematous' (medical only). Common verbs: 'flare up', 'clear up', 'soothe'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mother gently rubs thick white moisturizing cream onto red, dry patches on the inside of her toddler's elbow in a softly lit nursery; close-up, warm natural light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛksəmə/"
       }
     },
     {
       "id": "11",
       "word": "depression",
       "chinese": "抑郁症",
-      "ipa": "dɪˈprɛʃən",
+      "ipa": "/dəˈprɛʃən/",
       "image": "vocab/common-diseases/11.webp",
       "analysis": {
-        "sense": "A mood disorder that causes a persistent feeling of sadness and loss of interest; in everyday use, also a long period of feeling very low.",
-        "definition": "A common but serious mood disorder marked by lasting sadness, emptiness, and loss of interest, affecting how a person feels, thinks, sleeps, and works.",
-        "examples": [
-          "She was treated for depression after months of feeling hopeless.",
-          "Depression can affect sleep, appetite, and energy."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "depress",
-            "pos": "verb",
-            "chinese": "使沮丧；压低"
-          },
-          {
-            "word": "depressed",
-            "pos": "adjective",
-            "chinese": "沮丧的；抑郁的"
-          },
-          {
-            "word": "depressive",
-            "pos": "adjective",
-            "chinese": "抑郁的"
-          }
-        ],
-        "synonyms": [
-          "major depressive disorder",
-          "low mood"
-        ],
-        "antonyms": [
-          "elation",
-          "high spirits"
-        ],
-        "confusables": [
-          "recession（经济衰退）"
-        ],
-        "history": "源自拉丁语 depressio（压下），来自 deprimere（向下压）；心情像被重物压住一样沉下去，先用于情绪低落，20 世纪起成为精神医学的正式病名。",
-        "mnemonic": "depression 里有 press（压）：像有块石头一直压在心口，就是抑郁。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'depression' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与临床都用；临床全称是 major depressive disorder，日常说 I'm depressed 多指情绪低落，未必达到诊断标准。"
-        },
+        "translation": "抑郁症；抑郁",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国心理健康机构（NAMI 等）用 depression 指抑郁症。",
+          "explanation": "Yes — 'depression' is the standard American word for the mood disorder, used clinically and in everyday conversation about mental health.",
           "evidence": [
-            "美国 NIMH 用 depression 作为抑郁症的标准词",
-            "美式读法重音在第二音节，-ssion 读 /ʃən/"
+            "Americans talk openly about 'dealing with depression' or 'being on meds for depression', and therapists and ads use the same word.",
+            "In casual speech 'I'm so depressed' can just mean 'very disappointed', which clinicians and many speakers now consider a loose use.",
+            "The word also means an economic slump ('the Great Depression'), so context matters."
           ]
         },
+        "terms": [
+          {
+            "term": "depression",
+            "chinese": "抑郁症；抑郁",
+            "ipa": "/dɪˈprɛʃən/",
+            "originalMeaning": "A common but serious mood disorder marked by persistent sadness, emptiness, or loss of interest that affects sleep, appetite, energy, and daily functioning; more loosely, a period of feeling very low.",
+            "synonyms": [
+              "major depressive disorder",
+              "clinical depression",
+              "melancholy"
+            ],
+            "antonyms": [
+              "happiness",
+              "contentment",
+              "elation"
+            ],
+            "examples": [
+              "After losing his job, he fell into a deep depression and stopped seeing his friends.",
+              "Her therapist helped her recognize that the constant exhaustion was a symptom of depression."
+            ],
+            "historicalEvolution": "From Latin 'depressio' (a pressing down), from 'deprimere' (to press down). In English since the 1300s for a physical lowering; the sense of low spirits appeared in the 1600s, and the psychiatric sense became standard in the late 1800s and 1900s, largely replacing 'melancholia'."
+          },
+          {
+            "term": "clinical depression",
+            "chinese": "临床抑郁症；重度抑郁症",
+            "ipa": "/ˌklɪnɪkəl dɪˈprɛʃən/",
+            "originalMeaning": "Depression serious enough to be diagnosed and treated as a medical condition, as opposed to ordinary sadness.",
+            "synonyms": [
+              "major depression",
+              "major depressive disorder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Feeling sad after a breakup is normal, but clinical depression lasts for weeks and gets in the way of daily life.",
+              "He was diagnosed with clinical depression in college and has been in therapy ever since."
+            ],
+            "historicalEvolution": "Uses 'clinical' (relating to the observation and treatment of patients) to mark the medical sense; the phrase became common in American English in the later 20th century."
+          },
+          {
+            "term": "postpartum depression",
+            "chinese": "产后抑郁症",
+            "ipa": "/poʊstˌpɑrtəm dɪˈprɛʃən/",
+            "originalMeaning": "Depression that develops in a parent, usually the mother, in the weeks or months after giving birth. 'Postpartum' is the usual American term; British English often says 'postnatal'.",
+            "synonyms": [
+              "postnatal depression",
+              "PPD"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She didn't realize she had postpartum depression until her doctor asked about her mood at the six-week checkup.",
+              "Dads can experience postpartum depression too."
+            ],
+            "historicalEvolution": "From Latin 'post partum' (after birth). The phrase spread in American medicine in the mid-20th century; 'postnatal depression' remains more common in Britain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈprɛ ʃən",
-          "fastIpa": "dɪˈprɛʃən",
-          "notes": "重音在第二音节；-pre- 读 /prɛ/，-ssion 读 /ʃən/ 一带而过。"
+          "slowIpa": "/dɪ.ˈprɛ.ʃən/",
+          "fastIpa": "/dəˈprɛʃən/",
+          "carefulSpeakerGuide": "Three syllables, stress on the second: dih-PRESH-un. The stressed vowel is the short 'e' of 'press', the -ssion is 'shun', and the first vowel is weak.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to a schwa: /də/.",
+            "The ending can become a syllabic n: /dəˈprɛʃn̩/."
+          ],
+          "intonationAndChunking": "'She's struggling with dePRESsion↘': stress and fall on PRESS. In 'CLINical dePRESsion' and 'postPARtum dePRESsion' both words are stressed, with the fall on PRESS.",
+          "keyDifference": "Keep the pr cluster tight with no vowel between p and r, and stress the middle syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 -pression 写成 preʃn、丢了弱读音节，已按美式 dɪˈprɛʃən 重标。depression 还有『萧条』义（the Great Depression 大萧条），医学语境才是抑郁症。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for an episode or an economic slump)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "depression",
+              "explanation": "For the illness, no article: 'He has depression', 'suffer from / struggle with / be treated for depression'. Countable for an episode: 'a deep depression', 'fall into a depression'. Adjectives: 'depressed' (how a person feels) vs. 'depressing' (what causes it): 'I'm depressed', 'The news is depressing'. Common error: 'I am depressing' when you mean 'depressed'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a hoodie sits on the edge of an unmade bed in a dim bedroom, staring at the floor with her phone untouched beside her, curtains half-closed against gray daylight; medium-wide shot, muted natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈprɛʃən/"
       }
     },
     {
       "id": "12",
       "word": "dermatitis",
       "chinese": "皮炎",
-      "ipa": "ˌdɝməˈtaɪtɪs",
+      "ipa": "/ˌdɝməˈtaɪɾɪs/",
       "image": "vocab/common-diseases/12.webp",
       "analysis": {
-        "sense": "Inflammation of the skin that makes it red, itchy, and sometimes swollen or sore, from irritation, allergy, or disease.",
-        "definition": "A general medical term for inflamed skin — red, itchy, irritated patches caused by contact with irritants, allergens, or internal conditions.",
-        "examples": [
-          "The new soap gave him dermatitis on his hands.",
-          "The doctor said the rash was contact dermatitis."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "dermatologist",
-            "pos": "noun",
-            "chinese": "皮肤科医生"
-          },
-          {
-            "word": "dermal",
-            "pos": "adjective",
-            "chinese": "皮肤的"
-          }
-        ],
-        "synonyms": [
-          "eczema",
-          "skin inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "diabetes"
-        ],
-        "history": "由希腊语 derma（皮肤）加 -itis（炎症后缀）构成，是典型的医学构词：dermat-（皮肤）+ -itis（发炎）= 皮炎，与 hepatitis（肝炎）同一种造法。",
-        "mnemonic": "拆开记：derma 是皮肤，-itis 是发炎，拼起来就是皮肤发炎——皮炎。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'dermatitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，医生诊断与药品说明里使用；日常口语里美国人更常说 a rash 或 eczema 描述具体情形。"
-        },
+        "translation": "皮炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国病历里 contact dermatitis 是标准诊断名。",
+          "explanation": "Yes — 'dermatitis' is the standard American medical term for inflamed skin; in casual speech people more often say 'a rash' or 'eczema'.",
           "evidence": [
-            "美国医生诊断书上的 contact dermatitis",
-            "美式读法 der- 带儿化音 /dɝ/"
+            "American dermatologists and product labels use 'contact dermatitis' and 'atopic dermatitis'.",
+            "In everyday conversation people say 'I got a rash from that necklace' rather than 'dermatitis'.",
+            "Same term in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "dermatitis",
+            "chinese": "皮炎",
+            "ipa": "/ˌdɝməˈtaɪtɪs/",
+            "originalMeaning": "Inflammation of the skin, making it red, itchy, swollen, or sore, caused by irritants, allergens, or internal conditions; a general medical term covering several types.",
+            "synonyms": [
+              "skin inflammation",
+              "rash",
+              "eczema"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The cleaning chemicals gave her dermatitis on both hands.",
+              "The doctor said the itchy patches were a mild form of dermatitis and prescribed a cream."
+            ],
+            "historicalEvolution": "Modern medical Latin, from Greek 'derma, dermat-' (skin) plus '-itis' (inflammation). It came into English medical use in the 1870s."
+          },
+          {
+            "term": "contact dermatitis",
+            "chinese": "接触性皮炎",
+            "ipa": "/ˈkɑntækt ˌdɝməˈtaɪtɪs/",
+            "originalMeaning": "Dermatitis caused by direct contact with an irritating or allergy-triggering substance, such as nickel, latex, or poison ivy.",
+            "synonyms": [
+              "allergic skin reaction",
+              "irritant rash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Cheap earrings give me contact dermatitis because of the nickel.",
+              "Poison ivy is one of the most common causes of contact dermatitis in the US."
+            ],
+            "historicalEvolution": "A descriptive medical compound used since the early 20th century, as patch testing helped doctors identify substances that triggered skin reactions."
+          },
+          {
+            "term": "atopic dermatitis",
+            "chinese": "特应性皮炎",
+            "ipa": "/eɪˌtɑpɪk ˌdɝməˈtaɪtɪs/",
+            "originalMeaning": "The most common type of eczema: a chronic, itchy skin inflammation linked to allergies, asthma, and an inherited tendency toward sensitivity.",
+            "synonyms": [
+              "eczema",
+              "atopic eczema"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her daughter's atopic dermatitis improved after they switched to a fragrance-free detergent.",
+              "TV ads for new biologic drugs often mention moderate-to-severe atopic dermatitis."
+            ],
+            "historicalEvolution": "From 'atopy', coined in the 1920s from Greek 'atopia' (out of place, unusualness), for an inherited tendency to allergies; the phrase 'atopic dermatitis' was established in the 1930s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɝ mə ˈtaɪ tɪs",
-          "fastIpa": "ˌdɝməˈtaɪtɪs",
-          "notes": "主重音在第三音节 -ti-；开头 derma 美式读 /dɝmə/ 带儿化。"
+          "slowIpa": "/ˌdɝ.mə.ˈtaɪ.tɪs/",
+          "fastIpa": "/ˌdɝməˈtaɪɾɪs/",
+          "carefulSpeakerGuide": "Four syllables, main stress on the third: der-muh-TIE-tis. Start with the r-colored 'er' of 'her', reduce the second vowel to a schwa, and stress the 'eye' sound in TIE.",
+          "fastSpeechFeatures": [
+            "The second t, between vowels after the stress, flaps to a quick d-like sound: /ˌdɝməˈtaɪɾɪs/.",
+            "The first syllable keeps a full r-colored vowel /ɝ/ with secondary stress."
+          ],
+          "intonationAndChunking": "'She has dermaTItis↘': stress and fall on TI. In 'CONtact dermaTItis', 'contact' gets a beat and the fall is on TI.",
+          "keyDifference": "Make the first vowel a real American 'er' (DER-, not DAI- or DA-), and put the main stress on TI."
         },
-        "usageNotes": "⚠️ 海报 IPA 开头字符严重失真（写成 ds:rmə 一类），本卡按美式 ˌdɝməˈtaɪtɪs 重标。dermatitis 是皮炎统称，具体类型常加前缀，如 contact dermatitis（接触性皮炎）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dermatitis",
+              "explanation": "No article in general use: 'He has dermatitis', 'cause dermatitis'. With a type name it can take 'a': 'a form of dermatitis', 'a contact dermatitis' (medical). The suffix '-itis' means inflammation, as in 'arthritis', 'tonsillitis', 'conjunctivitis'. Related: 'dermatologist' (skin doctor)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's hands with red, dry, irritated skin across the knuckles, holding a pair of rubber gloves beside a sink full of cleaning bottles; shallow depth of field, soft daylight from a kitchen window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdɝməˈtaɪɾɪs/"
       }
     },
     {
       "id": "13",
       "word": "anxiety",
       "chinese": "焦虑；焦虑症",
-      "ipa": "æŋˈzaɪəti",
+      "ipa": "/æŋˈzaɪəɾi/",
       "image": "vocab/common-diseases/13.webp",
       "analysis": {
-        "sense": "A feeling of worry, nervousness, or unease about something with an uncertain outcome; as a disorder, anxiety that is intense, lasting, and hard to control.",
-        "definition": "An emotion of worry and tension about what might happen; when it becomes constant and overwhelming, it is an anxiety disorder that needs treatment.",
-        "examples": [
-          "He felt a wave of anxiety before the exam results came out.",
-          "Her anxiety made it hard for her to sleep at night."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "anxious",
-            "pos": "adjective",
-            "chinese": "焦虑的"
-          },
-          {
-            "word": "anxiously",
-            "pos": "adverb",
-            "chinese": "焦虑地"
-          }
-        ],
-        "synonyms": [
-          "worry",
-          "nervousness",
-          "apprehension"
-        ],
-        "antonyms": [
-          "calm",
-          "peace of mind"
-        ],
-        "confusables": [
-          "anxious（形容词）"
-        ],
-        "history": "源自拉丁语 anxietas（焦虑、忧虑），来自 angere（勒紧、使窒息），与 anguish 同根；焦虑的词源画面就是『胸口被勒紧』的窒息感。",
-        "mnemonic": "anxiety 的词根是『勒紧』：心像被绳子勒住一样发紧、喘不上气，就是焦虑。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'anxiety' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常口语高频，既指普通担心，也指需要治疗的焦虑症；正式诊断说法是 anxiety disorder。"
-        },
+        "translation": "焦虑；焦虑症",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国心理学会（APA）用 anxiety 统称焦虑情绪与焦虑障碍。",
+          "explanation": "Yes — 'anxiety' is the everyday American word both for worry and nervousness and, informally, for an anxiety disorder ('I have anxiety').",
           "evidence": [
-            "美国心理学会（APA）对 anxiety 的定义页",
-            "美式读法 æŋˈzaɪəti，x 读 /ŋz/ 连读"
+            "'I have anxiety' is now an ordinary American way to say you have an anxiety disorder, especially among younger people.",
+            "Clinicians use 'generalized anxiety disorder' (GAD), 'social anxiety', and 'panic disorder' for specific diagnoses.",
+            "'Anxious' is the matching adjective; 'nervous' is more casual for short-term worry."
           ]
         },
+        "terms": [
+          {
+            "term": "anxiety",
+            "chinese": "焦虑；焦虑症",
+            "ipa": "/æŋˈzaɪəti/",
+            "originalMeaning": "A feeling of worry, nervousness, or unease about something uncertain; as a disorder, anxiety that is intense, persistent, and hard to control, often with physical symptoms like a racing heart.",
+            "synonyms": [
+              "worry",
+              "nervousness",
+              "unease",
+              "apprehension"
+            ],
+            "antonyms": [
+              "calm",
+              "peace of mind",
+              "serenity"
+            ],
+            "examples": [
+              "I get anxiety before every job interview, even when I'm well prepared.",
+              "She's been seeing a therapist for her anxiety and is sleeping much better."
+            ],
+            "historicalEvolution": "From Latin 'anxietas', from 'anxius' (troubled, uneasy), related to 'angere' (to choke, squeeze). In English since the early 1500s for uneasiness of mind; the psychiatric sense developed in the late 1800s and 1900s."
+          },
+          {
+            "term": "anxiety disorder",
+            "chinese": "焦虑症；焦虑障碍",
+            "ipa": "/æŋˈzaɪəti dɪsˌɔrdɚ/",
+            "originalMeaning": "A mental health condition in which anxiety is excessive, long-lasting, and interferes with daily life, such as generalized anxiety disorder or panic disorder.",
+            "synonyms": [
+              "GAD",
+              "anxiety condition"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Anxiety disorders are the most common mental health conditions in the US.",
+              "He was diagnosed with an anxiety disorder after months of panic attacks."
+            ],
+            "historicalEvolution": "Formalized as a diagnostic category in the American Psychiatric Association's DSM-III in 1980, replacing older labels such as 'anxiety neurosis'."
+          },
+          {
+            "term": "social anxiety",
+            "chinese": "社交焦虑；社恐",
+            "ipa": "/ˌsoʊʃəl æŋˈzaɪəti/",
+            "originalMeaning": "Intense fear of being judged or embarrassed in social situations; casually used for strong shyness.",
+            "synonyms": [
+              "social phobia",
+              "shyness"
+            ],
+            "antonyms": [
+              "social ease",
+              "confidence"
+            ],
+            "examples": [
+              "My social anxiety makes it hard to call strangers, so I always text when I can.",
+              "Remote work has been a relief for people with social anxiety."
+            ],
+            "historicalEvolution": "'Social phobia' entered psychiatry in the 1960s; 'social anxiety disorder' became the preferred term in the 1990s, and 'social anxiety' then spread into everyday American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "æŋ ˈzaɪ ə ti",
-          "fastIpa": "æŋˈzaɪəti",
-          "notes": "重音在第二音节；x 读 /ŋz/ 连读，-iety 收尾轻读 /əti/。"
+          "slowIpa": "/æŋ.ˈzaɪ.ə.ti/",
+          "fastIpa": "/æŋˈzaɪəɾi/",
+          "carefulSpeakerGuide": "Four syllables, stress on the second: ang-ZY-uh-tee. The x is pronounced 'ng-z', not 'ks'. The stressed vowel is 'eye', followed by a weak schwa.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps to a soft d-like sound: /æŋˈzaɪəɾi/.",
+            "The first syllable uses 'ng' before the z, like the end of 'sing'."
+          ],
+          "intonationAndChunking": "'I have anXIety↘': stress and fall on XI. In 'SOcial anXIety' and 'anXIety disorder', the stress on XI stays strong.",
+          "keyDifference": "Say ang-ZY-uh-tee with 'ngz', not 'ank-si' as the spelling suggests, and flap the t."
         },
-        "usageNotes": "海报 gloss 只写『焦虑症』：anxiety 本义是焦虑情绪，程度重、持续久并影响生活时才是焦虑症（anxiety disorder），本卡 gloss 已订正为『焦虑；焦虑症』。形容词是 anxious。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for specific worries)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "anxiety",
+              "explanation": "Usually uncountable: 'I have anxiety', 'feel anxiety about the test', 'anxiety over money'. Countable for particular worries: 'my anxieties about the move'. Adjective: 'anxious' ('anxious about', or 'anxious to' meaning eager). Common error: 'I'm anxiety'; say 'I have anxiety' or 'I'm anxious'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in a dress shirt sits on a bench in an office hallway, gripping a folder, jaw tense and leg bouncing as he waits for a job interview; medium shot, cool overhead office light with soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/æŋˈzaɪəɾi/"
       }
     },
     {
       "id": "14",
       "word": "cataract",
       "chinese": "白内障",
-      "ipa": "ˈkætəˌrækt",
+      "ipa": "/ˈkæɾəˌrækt/",
       "image": "vocab/common-diseases/14.webp",
       "analysis": {
-        "sense": "A clouding of the eye's natural lens that causes blurry vision, most common with aging and usually treated with surgery.",
-        "definition": "A condition in which the lens of the eye becomes cloudy, making vision blurry or dim, as if looking through a fogged window.",
-        "examples": [
-          "His cataracts made night driving difficult.",
-          "Cataract surgery is one of the most common operations in the US."
-        ],
-        "forms": [
-          "cataracts"
-        ],
-        "wordFamily": [
-          {
-            "word": "cataract surgery",
-            "pos": "noun",
-            "chinese": "白内障手术"
-          }
-        ],
-        "synonyms": [
-          "cloudy lens"
-        ],
-        "antonyms": [
-          "clear vision"
-        ],
-        "confusables": [
-          "glaucoma（青光眼）"
-        ],
-        "history": "源自希腊语 katarrhaktēs（瀑布、急流），经拉丁语 cataracta 进入英语；古人以为眼内像有白色水流挡住视线——cataract 本身还有『瀑布』义。",
-        "mnemonic": "cataract 本是『瀑布』：眼前像挂了一道白色水帘，看东西发雾，就是白内障。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'cataract' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "眼科标准诊断名；日常谈话里老人与家属也直接说 cataracts，手术叫 cataract surgery。"
-        },
+        "translation": "白内障",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国眼科学会（AAO）用 cataract 作为标准病名。",
+          "explanation": "Yes — 'cataract' is the only everyday American word for a clouded eye lens; 'cataract surgery' is one of the most common operations in the US.",
           "evidence": [
-            "美国眼科学会（AAO）的 cataract 科普页",
-            "美式读法中间弱读 /tə/，无 s 音"
+            "Americans say 'She's getting her cataracts done' or 'cataract surgery' in ordinary conversation.",
+            "The word also means a large, steep waterfall, but that sense is literary and rare in speech.",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "cataract",
+            "chinese": "白内障",
+            "ipa": "/ˈkætəˌrækt/",
+            "originalMeaning": "A clouding of the eye's natural lens that makes vision blurry, dim, or glary, most common with aging and usually treated by replacing the lens surgically. Also, literary: a large waterfall.",
+            "synonyms": [
+              "clouded lens",
+              "lens opacity"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My dad couldn't drive at night because of his cataracts.",
+              "The eye doctor said the cataract in her left eye was ready to be removed."
+            ],
+            "historicalEvolution": "From Latin 'cataracta' (waterfall; floodgate, portcullis), from Greek 'katarrhaktēs' (downrushing). The eye sense appeared in English in the 1500s, probably from the idea of a portcullis or curtain falling over the sight."
+          },
+          {
+            "term": "cataract surgery",
+            "chinese": "白内障手术",
+            "ipa": "/ˈkætəˌrækt ˌsɝdʒəri/",
+            "originalMeaning": "An operation that removes the clouded lens of the eye and usually replaces it with a clear artificial one.",
+            "synonyms": [
+              "lens replacement",
+              "cataract removal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Cataract surgery takes about fifteen minutes, and most people go home the same day.",
+              "After cataract surgery, Grandma said colors looked brighter than they had in years."
+            ],
+            "historicalEvolution": "Cataract operations are ancient; the modern phrase became common with lens implants, developed in Britain in 1949 and routine in the US by the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæ tə ˌrækt",
-          "fastIpa": "ˈkætəˌrækt",
-          "notes": "重音在第一音节；中间是弱读 /tə/，没有 s 音，别读成『卡斯特』。"
+          "slowIpa": "/ˈkæ.tə.ˌrækt/",
+          "fastIpa": "/ˈkæɾəˌrækt/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: CAT-uh-ract. Both a's in CAT and RACT are the wide 'a' of 'cat'; the middle vowel is a weak schwa. End with clear k-t.",
+          "fastSpeechFeatures": [
+            "The first t flaps between vowels: /ˈkæɾəˌrækt/, sounding like 'CAD-uh-ract'.",
+            "The final t is often unreleased, especially before a consonant: 'cataract surgery' /ˈkæɾəˌræk̚t̚ ˈsɝdʒəri/."
+          ],
+          "intonationAndChunking": "'He has a CATaract↘': stress and fall on CAT. In 'CATaract surgery' the main beat stays on CAT.",
+          "keyDifference": "Keep the final -ct (k then t) instead of dropping it, and flap the first t for a natural American sound."
         },
-        "usageNotes": "⚠️ 海报 IPA [ˈkæstərækt] 多出 s 且音节误写，已按美式 ˈkætəˌrækt 重标。cataract 的另一义是『大瀑布』，医学语境才是白内障。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cataract",
+              "explanation": "Takes 'a' and a plural: 'a cataract in one eye', 'have cataracts'. Typical verbs: 'develop / get / remove a cataract', informally 'get your cataracts done'. Used as a modifier: 'cataract surgery', 'cataract patients'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an ophthalmologist examines an elderly man's eye with a slit lamp in a dim exam room, the patient's chin on the rest and one eye visibly milky gray; medium close-up, focused cool light from the lamp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkæɾəˌrækt/"
       }
     },
     {
       "id": "15",
       "word": "schizophrenia",
       "chinese": "精神分裂症",
-      "ipa": "ˌskɪtsəˈfriniə",
+      "ipa": "/ˌskɪtsəˈfrinijə/",
       "image": "vocab/common-diseases/15.webp",
       "analysis": {
-        "sense": "A serious mental disorder that affects how a person thinks, feels, and behaves, and can involve hallucinations and delusions.",
-        "definition": "A chronic brain disorder in which people may hear voices, hold false beliefs, and have trouble thinking clearly or telling what is real.",
-        "examples": [
-          "He was diagnosed with schizophrenia in his early twenties.",
-          "With steady treatment, many people with schizophrenia manage their symptoms well."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "schizophrenic",
-            "pos": "adjective",
-            "chinese": "精神分裂症的；患精神分裂症的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "psychosis（精神病性症状）"
-        ],
-        "history": "由希腊语 schizein（分裂）加 phrēn（心智）构成，1911 年由瑞士精神病学家 Bleuler 造词，字面是『心智的分裂』，指思维与现实脱节，而非人格分裂。",
-        "mnemonic": "schizo（分裂）+ phrenia（心智）：思维与现实『分了家』，就是精神分裂症——不是双重人格。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'schizophrenia' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "精神医学标准病名；新闻与日常谈话也用此名，但应避免拿它开玩笑或作侮辱词。"
-        },
+        "translation": "精神分裂症",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国国家精神卫生研究院（NIMH）用 schizophrenia 作为标准病名。",
+          "explanation": "Yes — 'schizophrenia' is the standard American term for this serious mental illness, used by clinicians and the general public.",
           "evidence": [
-            "美国 NIMH 的 schizophrenia 科普页",
-            "美式读法 sch- 读 /sk/，不读 /ʃ/"
+            "American clinicians use the DSM diagnosis 'schizophrenia' and the broader 'schizophrenia spectrum disorders'.",
+            "Popular usage often wrongly equates it with 'split personality'; that is a different condition, dissociative identity disorder.",
+            "Calling someone 'a schizophrenic' or 'schizo' is now considered stigmatizing; 'a person with schizophrenia' is preferred."
           ]
         },
+        "terms": [
+          {
+            "term": "schizophrenia",
+            "chinese": "精神分裂症",
+            "ipa": "/ˌskɪtsəˈfriniə/",
+            "originalMeaning": "A serious, long-term mental disorder that disrupts thinking, perception, emotions, and behavior, often involving hallucinations, delusions, and disorganized speech; not the same as 'split personality'.",
+            "synonyms": [
+              "psychotic disorder",
+              "psychosis"
+            ],
+            "antonyms": [
+              "sanity",
+              "mental health"
+            ],
+            "examples": [
+              "Her brother was diagnosed with schizophrenia at nineteen after he started hearing voices.",
+              "With medication and support, many people with schizophrenia hold jobs and live on their own."
+            ],
+            "historicalEvolution": "Coined in 1908 by the Swiss psychiatrist Eugen Bleuler from Greek 'skhizein' (to split) and 'phrēn' (mind), referring to a split between thought, emotion, and behavior, not to multiple personalities. It replaced the older term 'dementia praecox'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌskɪt sə ˈfri ni ə",
-          "fastIpa": "ˌskɪtsəˈfriniə",
-          "notes": "sch 读 /sk/；主重音在 -fri-，词尾弱读 /iə/，五音节一气读完。"
+          "slowIpa": "/ˌskɪt.sə.ˈfri.ni.ə/",
+          "fastIpa": "/ˌskɪtsəˈfrinijə/",
+          "carefulSpeakerGuide": "Five syllables, main stress on the third: skit-suh-FREE-nee-uh. The 'schiz' is 'skits' (sk, then ts), not 'shiz'. The stressed vowel is a long 'ee'.",
+          "fastSpeechFeatures": [
+            "A light y-glide links the two final vowels: /ˈfrinijə/.",
+            "The second syllable is a quick schwa, so the start sounds like 'skits-uh'."
+          ],
+          "intonationAndChunking": "'He was diagnosed with schizoPHREnia↘': stress and fall on PHRE.",
+          "keyDifference": "Start with 'skits', not 'shi-zo' or 'ski-zo', and put the main stress on FREE."
         },
-        "usageNotes": "⚠️ 海报 IPA 词尾写成 nie 一类，已按美式 ˌskɪtsəˈfriniə 重标。常见误解澄清：schizophrenia 不是『多重人格』，那是另一种障碍（DID）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "schizophrenia",
+              "explanation": "No article: 'He has schizophrenia', 'be diagnosed with schizophrenia', 'treatment for schizophrenia'. Adjective: 'schizophrenic'; using it as a noun for a person or to mean 'self-contradictory' is common but considered insensitive. Prefer 'a person with schizophrenia'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a calm outpatient clinic office, a young man sits across from a psychiatrist, listening carefully as she explains a medication plan, a pill bottle and a notebook on the desk between them; medium shot, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌskɪtsəˈfrinijə/"
       }
     },
     {
       "id": "16",
       "word": "glaucoma",
       "chinese": "青光眼",
-      "ipa": "ɡlɔˈkoʊmə",
+      "ipa": "/ɡlaʊˈkoʊmə/",
       "image": "vocab/common-diseases/16.webp",
       "analysis": {
-        "sense": "A group of eye diseases that damage the optic nerve, often because pressure inside the eye is too high, and can lead to vision loss.",
-        "definition": "An eye condition in which fluid pressure builds up inside the eye and damages the optic nerve, slowly stealing side vision if untreated.",
-        "examples": [
-          "Glaucoma often has no symptoms until vision is already damaged.",
-          "Eye drops help control his glaucoma."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "glaucomatous",
-            "pos": "adjective",
-            "chinese": "青光眼的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cataract（白内障）"
-        ],
-        "history": "源自希腊语 glaukos（蓝灰色的），因患者眼球外观可呈灰蓝色泽而得名；中文『青光眼』里的『青』与希腊语原义的色泽正好呼应。",
-        "mnemonic": "glaucoma 的『青』来自眼睛发青灰：眼压升高、损伤视神经，就是青光眼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'glaucoma' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "眼科标准诊断名；因早期无症状，美国眼科宣传常提醒中老年人定期查眼压时用此词。"
-        },
+        "translation": "青光眼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国眼科学会（AAO）用 glaucoma 作为标准病名。",
+          "explanation": "Yes — 'glaucoma' is the only common American word for this eye disease; Americans hear it at routine eye exams and in news about medical marijuana.",
           "evidence": [
-            "美国眼科学会（AAO）的 glaucoma 科普页",
-            "美式读法 -co- 读双元音 /koʊ/"
+            "American eye doctors check eye pressure 'for glaucoma' at regular exams, so the word is widely known.",
+            "Glaucoma was often cited in US debates over medical marijuana, which raised public familiarity with the word.",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "glaucoma",
+            "chinese": "青光眼",
+            "ipa": "/ɡlaʊˈkoʊmə/",
+            "originalMeaning": "A group of eye diseases that damage the optic nerve, usually linked to high pressure inside the eye, gradually destroying side vision and possibly causing blindness if untreated.",
+            "synonyms": [
+              "optic nerve disease"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Glaucoma often has no early symptoms, so regular eye exams are important.",
+              "He uses eye drops every night to keep his glaucoma under control."
+            ],
+            "historicalEvolution": "From Greek 'glaukōma', from 'glaukos' (bluish-green or gray), describing the grayish look of an affected eye. In English since the 1600s; ancient writers did not clearly separate it from cataract, and its link to eye pressure was established in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡlɔ ˈkoʊ mə",
-          "fastIpa": "ɡlɔˈkoʊmə",
-          "notes": "重音在第二音节；co 读 /koʊ/ 双元音，不要读成长音 /uː/。"
+          "slowIpa": "/ɡlaʊ.ˈkoʊ.mə/",
+          "fastIpa": "/ɡlaʊˈkoʊmə/",
+          "carefulSpeakerGuide": "Three syllables, stress on the second: glaw-KOH-muh or glau-KOH-muh. Both first vowels are heard in America. The stressed vowel glides like 'go', and the ending is a weak 'muh'.",
+          "fastSpeechFeatures": [
+            "Many Americans say /ɡlɔˈkoʊmə/ with the vowel of 'law' in the first syllable.",
+            "The gl cluster stays tight, with no vowel between g and l."
+          ],
+          "intonationAndChunking": "'She has glauCOma↘': stress and fall on CO.",
+          "keyDifference": "Keep 'gl' together (not 'guh-lau') and stress the middle syllable KOH."
         },
-        "usageNotes": "⚠️ 海报 IPA 用了英式长音 ɔː 与 oo，已按美式 ɡlɔˈkoʊmə 重标。glaucoma 早期常无症状、靠眼科检查发现；它伤的是视神经，与白内障（晶状体混浊）不是一回事。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "glaucoma",
+              "explanation": "No article in general use: 'He has glaucoma', 'screen for glaucoma', 'treat glaucoma'. Types use modifiers: 'open-angle glaucoma', 'acute glaucoma'. Adjective: 'glaucomatous' (medical only)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an older woman tilts her head back at a bathroom sink and carefully squeezes a drop from a small eye-drop bottle into her eye, a pair of glasses resting on the counter; medium close-up, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡlaʊˈkoʊmə/"
       }
     },
     {
       "id": "17",
       "word": "autism",
       "chinese": "自闭症",
-      "ipa": "ˈɔtɪzəm",
+      "ipa": "/ˈɔɾɪzəm/",
       "image": "vocab/common-diseases/17.webp",
       "analysis": {
-        "sense": "A developmental condition that affects communication, social interaction, and behavior; its full name is autism spectrum disorder (ASD).",
-        "definition": "A neurodevelopmental condition on a spectrum: people with autism may communicate, learn, and experience the world in different ways and need different levels of support.",
-        "examples": [
-          "Their son was diagnosed with autism at age three.",
-          "Autism looks different in every person, which is why it is called a spectrum."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "autistic",
-            "pos": "adjective",
-            "chinese": "自闭症的"
-          },
-          {
-            "word": "autism spectrum disorder",
-            "pos": "noun",
-            "chinese": "自闭症谱系障碍（全称）"
-          }
-        ],
-        "synonyms": [
-          "autism spectrum disorder",
-          "ASD（缩写）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "autistic（形容词）"
-        ],
-        "history": "源自希腊语 autos（自己），20 世纪初由 Bleuler 造词、1940 年代由 Kanner 用于儿童发育障碍，字面强调『沉浸在自己的世界里』这一早期观察。",
-        "mnemonic": "autism 里有 auto（自己）：像活在自己的频道里，就是自闭症谱系的核心画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'autism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与教育语境的标准词，日常讨论也直接用 autism；正式全称是 autism spectrum disorder，缩写 ASD。"
-        },
+        "translation": "自闭症；孤独症",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 CDC 的标准术语是 autism spectrum disorder (ASD)。",
+          "explanation": "Yes — 'autism' is the standard American word, used by doctors, schools, families, and autistic people themselves; the formal diagnosis is 'autism spectrum disorder' (ASD).",
           "evidence": [
-            "美国 CDC 使用 autism spectrum disorder (ASD) 术语",
-            "美式读法首音节 /ɔ/ 短音，不带长音符号"
+            "American schools and doctors use 'autism' and 'ASD', and 'on the spectrum' is the common informal phrase.",
+            "Many autistic adults prefer identity-first language ('an autistic person'), while many organizations use person-first language ('a person with autism'); both are heard.",
+            "'Asperger's' has been folded into ASD in the DSM-5 (2013) and is now used less."
           ]
         },
+        "terms": [
+          {
+            "term": "autism",
+            "chinese": "自闭症；孤独症",
+            "ipa": "/ˈɔtɪzəm/",
+            "originalMeaning": "A lifelong neurodevelopmental condition affecting social communication and interaction, often with repetitive behaviors, focused interests, and sensory differences; it varies widely in how it shows up.",
+            "synonyms": [
+              "autism spectrum disorder",
+              "ASD"
+            ],
+            "antonyms": [
+              "neurotypicality"
+            ],
+            "examples": [
+              "Their son was diagnosed with autism at three and started speech therapy right away.",
+              "She didn't learn she had autism until her thirties, and it explained a lot about her childhood."
+            ],
+            "historicalEvolution": "From Greek 'autos' (self) plus '-ism'. Eugen Bleuler coined it around 1911 for withdrawal into oneself in schizophrenia; in the 1940s Leo Kanner and Hans Asperger used it for a childhood developmental condition, its modern sense."
+          },
+          {
+            "term": "autism spectrum disorder",
+            "chinese": "自闭症谱系障碍",
+            "ipa": "/ˈɔtɪzəm ˈspɛktrəm dɪsˌɔrdɚ/",
+            "originalMeaning": "The formal diagnostic name, abbreviated ASD, covering the full range of autistic traits and support needs, including what used to be called Asperger's syndrome.",
+            "synonyms": [
+              "ASD",
+              "autism"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pediatrician referred us to a specialist to be evaluated for autism spectrum disorder.",
+              "Autism spectrum disorder is usually diagnosed in early childhood, but many adults are diagnosed later."
+            ],
+            "historicalEvolution": "Adopted as a single diagnosis in the American Psychiatric Association's DSM-5 in 2013, merging autistic disorder, Asperger's syndrome, and related categories."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔ tɪ zəm",
-          "fastIpa": "ˈɔtɪzəm",
-          "notes": "重音在第一音节；au 读短 /ɔ/，-tism 读 /tɪzəm/。"
+          "slowIpa": "/ˈɔ.tɪ.zəm/",
+          "fastIpa": "/ˈɔɾɪzəm/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: AW-tiz-um. The first vowel is the open 'aw' of 'law' (many Americans say 'ah'), the t flaps, and -ism is 'iz-um' with a buzzing z.",
+          "fastSpeechFeatures": [
+            "The t flaps between vowels: /ˈɔɾɪzəm/, sounding like 'AW-diz-um'.",
+            "With the cot-caught merger, many Americans say /ˈɑɾɪzəm/."
+          ],
+          "intonationAndChunking": "'He has AUtism↘': stress and fall on AU. In 'AUtism SPECtrum disORder', each word gets a beat and the fall comes on 'disorder'.",
+          "keyDifference": "Use z, not s, in -ism (AW-tiz-um), and keep the first vowel open."
         },
-        "usageNotes": "⚠️ 海报 IPA 用了英式长音 ɔː，已按美式 ˈɔtɪzəm 重标。完整名称是 autism spectrum disorder，常缩写 ASD；形容词是 autistic。中文也译『孤独症』。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "autism",
+              "explanation": "No article or plural: 'He has autism', 'diagnosed with autism', 'autism awareness'. Adjective: 'autistic' ('an autistic child', 'She is autistic'). Informal: 'on the spectrum'. Avoid 'suffers from autism'; neutral 'has autism' or 'is autistic' is preferred."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright classroom, a young boy wearing noise-reducing headphones lines up colored blocks in a careful row while a smiling teacher kneels beside him; medium shot at child height, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔɾɪzəm/"
       }
     },
     {
       "id": "18",
       "word": "conjunctivitis",
       "chinese": "结膜炎",
-      "ipa": "kənˌdʒʌŋktɪˈvaɪtɪs",
+      "ipa": "/kənˌdʒʌŋktəˈvaɪɾɪs/",
       "image": "vocab/common-diseases/18.webp",
       "analysis": {
-        "sense": "Inflammation of the thin tissue covering the white of the eye, causing redness, itching, and discharge; commonly called pink eye.",
-        "definition": "An inflammation or infection of the conjunctiva, the clear tissue over the white of the eye, making the eye look pink or red — hence 'pink eye.'",
-        "examples": [
-          "Her conjunctivitis turned both eyes red and itchy.",
-          "Pink eye — conjunctivitis — spreads easily among kids at school."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "conjunctiva",
-            "pos": "noun",
-            "chinese": "结膜"
-          },
-          {
-            "word": "conjunctival",
-            "pos": "adjective",
-            "chinese": "结膜的"
-          }
-        ],
-        "synonyms": [
-          "pink eye"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "stye（麦粒肿）"
-        ],
-        "history": "由拉丁语 conjunctiva（结膜，意为『连接者』，因其连接眼球与眼睑）加希腊语后缀 -itis（炎症）构成，字面就是『结膜的炎症』。",
-        "mnemonic": "conjunctiv（结膜）+ itis（炎症）：又是 -itis！结膜发炎就是结膜炎，美国口语叫 pink eye。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'conjunctivitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "病历与诊断用 conjunctivitis；日常生活中美国人几乎都说口语名 pink eye，学校请假条上也常见。"
-        },
+        "translation": "结膜炎；红眼病",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常说法 pink eye 指的就是 conjunctivitis。",
+          "explanation": "Yes — 'conjunctivitis' is the correct American medical term, but in everyday speech Americans almost always say 'pink eye'.",
           "evidence": [
-            "美国学校与儿科诊所通知里高频的 pink eye",
-            "美式读法主重音在 -vi- 读 /vaɪ/"
+            "Parents and schools say 'He has pink eye' and send kids home for it; 'conjunctivitis' is used by doctors and on medicine labels.",
+            "'Pink eye' is especially used for the contagious infectious form; allergy-related cases may be called 'allergic conjunctivitis' or just 'eye allergies'.",
+            "Same medical term in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "conjunctivitis",
+            "chinese": "结膜炎；红眼病",
+            "ipa": "/kənˌdʒʌŋktɪˈvaɪtɪs/",
+            "originalMeaning": "Inflammation of the conjunctiva, the thin clear tissue covering the white of the eye and inner eyelid, causing redness, itching, and discharge; caused by viruses, bacteria, or allergies. Medical; everyday word is 'pink eye'.",
+            "synonyms": [
+              "pink eye",
+              "eye infection"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pediatrician said it was viral conjunctivitis and that it would clear up in about a week.",
+              "Conjunctivitis spreads quickly in daycares, so wash your hands often."
+            ],
+            "historicalEvolution": "Modern medical Latin, from 'conjunctiva' (short for 'membrana conjunctiva', the connecting membrane) plus '-itis' (inflammation). It came into English medical use in the early 1800s."
+          },
+          {
+            "term": "allergic conjunctivitis",
+            "chinese": "过敏性结膜炎",
+            "ipa": "/əˌlɝdʒɪk kənˌdʒʌŋktɪˈvaɪtɪs/",
+            "originalMeaning": "Conjunctivitis caused by allergens such as pollen, dust, or pet dander; itchy and watery but not contagious.",
+            "synonyms": [
+              "eye allergies",
+              "hay fever eyes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Every April my allergic conjunctivitis makes my eyes itch and water.",
+              "Allergic conjunctivitis isn't contagious, so she can go to school."
+            ],
+            "historicalEvolution": "Built on 'allergic', from 'allergy', coined in German in 1906 from Greek 'allos' (other) and 'ergon' (work, reaction)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˌdʒʌŋk tɪ ˈvaɪ tɪs",
-          "fastIpa": "kənˌdʒʌŋktɪˈvaɪtɪs",
-          "notes": "六音节，主重音在 -vi-；开头 con- 弱读，-junc- 连读成 /dʒʌŋk/。"
+          "slowIpa": "/kən.ˌdʒʌŋk.tɪ.ˈvaɪ.tɪs/",
+          "fastIpa": "/kənˌdʒʌŋktəˈvaɪɾɪs/",
+          "carefulSpeakerGuide": "Five syllables, main stress on the fourth: kun-junk-tih-VY-tis, with a lighter secondary beat on JUNK. Use a real v (teeth on lip), and the first syllable is a weak 'kun'.",
+          "fastSpeechFeatures": [
+            "The t of -itis flaps after the stressed syllable: /ˈvaɪɾɪs/.",
+            "The middle vowel reduces to a schwa: /ˌdʒʌŋktəˈvaɪ-/, and the k-t cluster stays but is quick."
+          ],
+          "intonationAndChunking": "'She has conjuncti-VI-tis↘': the main stress and fall land on VI, with a lighter beat on JUNC.",
+          "keyDifference": "Put the main stress on VY, not on JUNC, and make v with teeth on lip, not w."
         },
-        "usageNotes": "记住美国口语名 pink eye：医生写 conjunctivitis，家长和学校通知里写 pink eye，指同一个病；词虽长，拆成 con-junc-ti-VI-tis 就顺了。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "conjunctivitis",
+              "explanation": "Usually no article: 'He has conjunctivitis', 'treat conjunctivitis'. Types use modifiers: 'viral / bacterial / allergic conjunctivitis'. In speech, replace it with 'pink eye', also used without an article: 'She has pink eye'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a young child with one red, watery, slightly swollen eye sitting on a pediatrician's exam table as the doctor gently examines it with a penlight; shallow depth of field, soft clinic light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənˌdʒʌŋktəˈvaɪɾɪs/"
       }
     },
     {
       "id": "19",
       "word": "tinnitus",
       "chinese": "耳鸣",
-      "ipa": "ˈtɪnɪtəs",
+      "ipa": "/ˈtɪnəɾəs/",
       "image": "vocab/common-diseases/19.webp",
       "analysis": {
-        "sense": "Hearing ringing, buzzing, or hissing sounds in the ears when no outside sound is present.",
-        "definition": "A symptom in which a person hears ringing or buzzing in one or both ears that others cannot hear, often linked to hearing loss or noise exposure.",
-        "examples": [
-          "Years of loud concerts left him with tinnitus.",
-          "Her tinnitus is worse when the room is quiet."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ringing in the ears",
-            "pos": "noun",
-            "chinese": "耳鸣（日常说法）"
-          }
-        ],
-        "synonyms": [
-          "ringing in the ears"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "vertigo（眩晕）"
-        ],
-        "history": "源自拉丁语 tinnitus（叮当声、铃声），来自 tinnire（发出铃声）；耳朵里凭空响起铃声，就是这个词的字面画面，18 世纪起用作医学术语。",
-        "mnemonic": "tinnitus 像有个小铃铛藏在耳朵里一直响：别人听不见、自己甩不掉，就是耳鸣。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'tinnitus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "耳科门诊与听力检查的标准词；日常描述时美国人多说 ringing in my ears。"
-        },
+        "translation": "耳鸣",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国退伍军人事务部（VA）把 tinnitus 列为最常见的服役相关伤残之一。",
+          "explanation": "Yes — 'tinnitus' is the standard American term for hearing ringing in the ears; in casual talk people also just say 'my ears are ringing'.",
           "evidence": [
-            "美国 VA 的 tinnitus 伤残统计与科普",
-            "美式常见读法 ˈtɪnɪtəs，重音在第一音节"
+            "American audiologists, the VA, and hearing-aid ads use 'tinnitus'; it is the most common service-connected disability among US veterans.",
+            "After a loud concert, Americans normally say 'My ears are ringing' rather than 'I have tinnitus'.",
+            "Both 'TIN-uh-tus' and 'tih-NY-tus' are standard American pronunciations."
           ]
         },
+        "terms": [
+          {
+            "term": "tinnitus",
+            "chinese": "耳鸣",
+            "ipa": "/ˈtɪnətəs/",
+            "originalMeaning": "Hearing ringing, buzzing, hissing, or humming in one or both ears when no outside sound is present; a symptom often linked to hearing loss or loud-noise exposure.",
+            "synonyms": [
+              "ringing in the ears",
+              "ear ringing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Years of playing drums without earplugs left him with tinnitus.",
+              "Her tinnitus is worst at night, so she sleeps with a fan on."
+            ],
+            "historicalEvolution": "From Latin 'tinnitus' (a ringing), from 'tinnire' (to ring, jingle), an imitative word. It entered English medical writing in the 1600s."
+          },
+          {
+            "term": "ringing in the ears",
+            "chinese": "耳鸣",
+            "ipa": "/ˌrɪŋɪŋ ɪn ði ˈɪrz/",
+            "originalMeaning": "The everyday phrase for tinnitus, used for both a passing ring after loud noise and a long-term condition.",
+            "synonyms": [
+              "tinnitus",
+              "buzzing in the ears"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've had ringing in the ears since the fireworks last night.",
+              "Some medications can cause ringing in the ears as a side effect."
+            ],
+            "historicalEvolution": "A plain descriptive phrase used in English for centuries; it remains the usual lay way to describe the symptom."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɪ nɪ təs",
-          "fastIpa": "ˈtɪnɪtəs",
-          "notes": "重音在第一音节（最常见的美式读法）；词尾 -tus 读 /təs/，不要读成 /tes/。"
+          "slowIpa": "/ˈtɪ.nə.təs/",
+          "fastIpa": "/ˈtɪnəɾəs/",
+          "carefulSpeakerGuide": "Three syllables. Most commonly stress on the first: TIN-uh-tus; also heard: tih-NY-tus. Keep the first vowel short as in 'tin' and the endings weak.",
+          "fastSpeechFeatures": [
+            "In TIN-uh-tus, the t after the stress flaps: /ˈtɪnəɾəs/, sounding like 'TIN-uh-dus'.",
+            "In the tih-NY-tus variant, the t also flaps: /tɪˈnaɪɾəs/."
+          ],
+          "intonationAndChunking": "'I have TINnitus↘': stress and fall on TIN (or NY in the other variant).",
+          "keyDifference": "Choose one stress pattern and keep it; do not give all three syllables equal weight."
         },
-        "usageNotes": "⚠️ 海报 IPA 词尾标成 tes，已按美式 ˈtɪnɪtəs 重标。tinnitus 是症状而非独立疾病，常由噪声性听力损伤引起；词典另载读法 tɪˈnaɪtəs，亦可接受。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "tinnitus",
+              "explanation": "No article or plural: 'He has tinnitus', 'suffer from tinnitus', 'tinnitus in my left ear'. It is a symptom, so it pairs with 'cause', 'trigger', 'worsen', and 'manage'. Avoid 'a tinnitus'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in his forties sits on the edge of his bed at night in a dim bedroom, pressing one hand to his ear with a pained expression, a small fan running on the nightstand; medium shot, soft lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɪnəɾəs/"
       }
     },
     {
       "id": "20",
       "word": "vertigo",
       "chinese": "眩晕",
-      "ipa": "ˈvɝtɪˌɡoʊ",
+      "ipa": "/ˈvɝɾɪɡoʊ/",
       "image": "vocab/common-diseases/20.webp",
       "analysis": {
-        "sense": "A feeling that you or the things around you are spinning or moving, when there is no actual movement; a specific type of dizziness.",
-        "definition": "A spinning, whirling sensation — as if the room were turning — usually caused by inner-ear problems; different from simply feeling lightheaded.",
-        "examples": [
-          "The vertigo hit her every time she rolled over in bed.",
-          "His vertigo turned out to be an inner-ear problem."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "vertiginous",
-            "pos": "adjective",
-            "chinese": "眩晕的；令人眩晕的"
-          }
-        ],
-        "synonyms": [
-          "spinning sensation",
-          "dizziness（近义）"
-        ],
-        "antonyms": [
-          "steadiness",
-          "balance"
-        ],
-        "confusables": [
-          "dizziness（头晕，泛称）"
-        ],
-        "history": "源自拉丁语 vertigo（旋转、眩晕），来自 vertere（转动）；希区柯克 1958 年的经典电影《Vertigo》（《迷魂记》）让这个词在美国大众文化里家喻户晓。",
-        "mnemonic": "vertigo 的词根是『转』：世界在眼前打转、人站不稳，就是眩晕。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common diseases showing the English word 'vertigo' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与医学都用；它特指天旋地转的晕，与泛指头晕的 dizzy、lightheaded 区分使用。"
-        },
+        "translation": "眩晕",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；1958 年希区柯克电影《Vertigo》是美国文化中的高频参照。",
+          "explanation": "Yes — 'vertigo' is the normal American word for a spinning sensation, though many Americans use it loosely for dizziness or a fear of heights.",
           "evidence": [
-            "希区柯克电影《Vertigo》（1958）在美国的知名度",
-            "美式读法 ver- 带儿化音 /vɝ/"
+            "Doctors distinguish 'vertigo' (spinning) from 'lightheadedness'; patients often just say 'I'm dizzy' or 'the room is spinning'.",
+            "Because of Hitchcock's film 'Vertigo' (1958), many Americans wrongly use the word to mean fear of heights, which is 'acrophobia'.",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "vertigo",
+            "chinese": "眩晕",
+            "ipa": "/ˈvɝtɪˌɡoʊ/",
+            "originalMeaning": "A false sensation that you or your surroundings are spinning or moving, usually caused by an inner-ear or brain problem; a specific kind of dizziness, not fear of heights.",
+            "synonyms": [
+              "dizziness",
+              "spinning sensation",
+              "giddiness"
+            ],
+            "antonyms": [
+              "balance",
+              "steadiness"
+            ],
+            "examples": [
+              "When I rolled over in bed this morning, I got such bad vertigo that I had to hold onto the wall.",
+              "Her vertigo was caused by an inner-ear problem and went away after a few exercises."
+            ],
+            "historicalEvolution": "From Latin 'vertigo' (a whirling, dizziness), from 'vertere' (to turn). It entered English in the 1500s for giddiness; the loose 'fear of heights' sense comes from the 1958 film."
+          },
+          {
+            "term": "a bout of vertigo",
+            "chinese": "一阵眩晕",
+            "ipa": "/ə ˌbaʊt əv ˈvɝtɪˌɡoʊ/",
+            "originalMeaning": "A single episode or attack of vertigo; 'bout' is the usual word for a short period of illness or symptoms.",
+            "synonyms": [
+              "a dizzy spell",
+              "an attack of vertigo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A bout of vertigo kept him home from work for two days.",
+              "She had a bout of vertigo on the plane and had to lie down when she landed."
+            ],
+            "historicalEvolution": "Uses 'bout' (originally a turn or round, from the 1500s) in its sense of a period of illness, as in 'a bout of flu'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɝ tɪ ˌɡoʊ",
-          "fastIpa": "ˈvɝtɪˌɡoʊ",
-          "notes": "重音在第一音节且带儿化音；词尾 -go 读 /ɡoʊ/ 双元音。"
+          "slowIpa": "/ˈvɝ.tɪ.ˌɡoʊ/",
+          "fastIpa": "/ˈvɝɾɪɡoʊ/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: VER-tih-go. Start with a real v (teeth on lip) and the r-colored 'er' of 'her', keep the middle vowel short, and end with the 'o' of 'go'.",
+          "fastSpeechFeatures": [
+            "The t flaps after the stressed r-vowel: /ˈvɝɾɪɡoʊ/, sounding like 'VER-dih-go'.",
+            "The final 'go' keeps its diphthong /oʊ/ even in fast speech."
+          ],
+          "intonationAndChunking": "'I had VERtigo↘': stress and fall on VER. In 'a BOUT of VERtigo', 'bout' gets a beat and the fall is on VER.",
+          "keyDifference": "Make v with teeth on lip (not w or f) and give the first syllable a full American 'er'."
         },
-        "usageNotes": "⚠️ 海报 IPA 用了英式 əːr 与 oo，已按美式 ˈvɝtɪˌɡoʊ 重标。vertigo 是症状词，常与内耳问题（如 BPPV 耳石症）相关；觉得『头轻飘飘』要用 lightheaded，不是 vertigo。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "vertigo",
+              "explanation": "No article in general use: 'I have vertigo', 'suffer from vertigo', 'cause vertigo'. To count episodes, use 'a bout / an attack / an episode of vertigo'. Adjective: 'vertiginous' (formal, usually meaning 'dizzyingly high')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman sitting on the edge of her bed in the morning grips the mattress and steadies herself against the headboard, eyes half-closed and face strained as if the room were spinning; medium shot, soft gray morning light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɝɾɪɡoʊ/"
       }
     }
   ]

@@ -13,1078 +13,1841 @@
       "id": "01",
       "word": "supervisor",
       "chinese": "主管",
-      "ipa": "ˈsupɚˌvaɪzɚ",
+      "ipa": "/ˈsupɚvaɪzɚ/",
       "image": "vocab/job-onboarding/01.webp",
       "analysis": {
-        "sense": "A person who oversees the work of others and is in charge of a team.",
-        "definition": "A person whose job is to watch over and direct the work of employees, making sure tasks are done correctly and on time.",
-        "examples": [
-          "Ask your supervisor if you need a day off.",
-          "Her supervisor approved the schedule change."
-        ],
-        "forms": [
-          "supervisors"
-        ],
-        "wordFamily": [
-          {
-            "word": "supervise",
-            "pos": "verb",
-            "chinese": "监督；管理"
-          },
-          {
-            "word": "supervision",
-            "pos": "noun",
-            "chinese": "监督；管理"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 supervidere（从上面看），super- 在上 + videre 看；站在上面看着大家干活的人，就是主管。",
-        "mnemonic": "super（在上）+ vis（看）：在上面看着你干活的人，就是 supervisor 主管。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'supervisor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；direct supervisor、shift supervisor 是美国常见说法，manager 更偏管理层级。"
-        },
+        "translation": "主管；上司",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国零售、仓库、办公室都用 supervisor 指直属主管。",
+          "status": "american",
+          "explanation": "Yes — 'supervisor' is the everyday American workplace word for the person directly above you, especially in retail, warehouses, hospitals, call centers and government jobs; in office jobs people more often say 'manager' or 'boss'.",
           "evidence": [
-            "美国排班表标注 shift supervisor",
-            "direct supervisor 是美国表格固定栏位"
+            "American onboarding paperwork and handbooks routinely say 'your supervisor' or 'your immediate supervisor'.",
+            "In corporate office settings 'manager' is more common for the same role, and 'boss' is the casual word.",
+            "Customer-facing jobs use it constantly: an unhappy customer asks to 'speak to a supervisor'.",
+            "Used in both American and British English; British workplaces lean a little more on 'line manager'."
           ]
         },
+        "terms": [
+          {
+            "term": "supervisor",
+            "chinese": "主管；监督人",
+            "ipa": "/ˈsupɚˌvaɪzɚ/",
+            "originalMeaning": "A person whose job is to oversee a group of workers, assign and check their work, and handle problems; usually a first-level boss. Neutral, standard workplace word.",
+            "synonyms": [
+              "manager",
+              "boss",
+              "team lead",
+              "foreman"
+            ],
+            "antonyms": [
+              "subordinate",
+              "employee"
+            ],
+            "examples": [
+              "If you need to switch shifts, check with your supervisor first.",
+              "The cashier called a supervisor over to approve the refund."
+            ],
+            "historicalEvolution": "From Medieval Latin 'supervisor', from 'supervidere' (to oversee), from 'super-' (over) and 'videre' (to see). It entered English in the 1400s for someone who watches over others' work, and the modern workplace sense became standard with industrial employment."
+          },
+          {
+            "term": "direct supervisor",
+            "chinese": "直属上司",
+            "ipa": "/dəˈrɛkt ˈsupɚˌvaɪzɚ/",
+            "originalMeaning": "The one person you report to directly, as opposed to managers higher up; also 'immediate supervisor'. Common in HR forms and job applications.",
+            "synonyms": [
+              "immediate supervisor",
+              "direct manager",
+              "line manager"
+            ],
+            "antonyms": [
+              "senior management"
+            ],
+            "examples": [
+              "The form asks for your direct supervisor's name and phone number.",
+              "Talk to your direct supervisor before you go to HR."
+            ],
+            "historicalEvolution": "A modern compound built from 'direct' (immediate, without intermediaries) and 'supervisor'; it spread with formal HR paperwork in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsu pɚ ˌvaɪ zɚ",
-          "fastIpa": "ˈsupɚˌvaɪzɚ",
-          "notes": "四音节，主重音在第一音节 ˈsu，第三音节有次重音；两个 r 都儿化成 ɚ，别读成卷舌长音。"
+          "slowIpa": "/ˈsu.pɚ.ˌvaɪ.zɚ/",
+          "fastIpa": "/ˈsupɚvaɪzɚ/",
+          "carefulSpeakerGuide": "Four syllables: SOO-per-vy-zer. Main stress on SOO, a lighter secondary stress on 'vy'. The 'v' needs the top teeth on the lower lip, not a 'w'; the 's' at the start is a clean 's', not 'sh'; and both 'er' syllables are r-colored.",
+          "fastSpeechFeatures": [
+            "The 'per' syllable is a short r-colored schwa /pɚ/, with no separate vowel before the r.",
+            "The ending '-sor' reduces to /zɚ/; the s is voiced to a z."
+          ],
+          "intonationAndChunking": "Alone: SUpervisor↘. In 'my diRECT SUpervisor' and 'ask a SUpervisor', the stress falls on SU, not on 'vi'.",
+          "keyDifference": "Voice the 's' in the last syllable as /z/ and keep the 'v' a real v: SOO-per-vy-zer, not 'soo-per-wai-ser'."
         },
-        "usageNotes": "⚠️ 海报标音 ['su:pervarzar] 把 /aɪ/ 写成了 r，本卡订正为 ˈsupɚˌvaɪzɚ。supervisor 是直接管你日常工作的主管；manager 层级通常更高、管预算和团队方向。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "supervisor",
+              "explanation": "Plural 'supervisors'. Usually with a possessive or article: 'my supervisor', 'a shift supervisor'. Pattern: 'report to a supervisor', 'supervisor of a team'. Word family: verb 'supervise', noun 'supervision', adjective 'supervisory' ('a supervisory role'). Spelled with -or, not -er."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright warehouse, a supervisor with a tablet shows a newly hired worker in a safety vest how to read the picking schedule, pointing at the screen while the new worker listens; medium shot, natural daylight from high windows, shelving softly blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsupɚvaɪzɚ/"
       }
     },
     {
       "id": "02",
       "word": "hire",
       "chinese": "雇佣",
-      "ipa": "haɪɚ",
+      "ipa": "/haɪɚ/",
       "image": "vocab/job-onboarding/02.webp",
       "analysis": {
-        "sense": "To employ someone and pay them to do a job.",
-        "definition": "To give someone a job and pay them for their work, after they have been selected through an application or interview process.",
-        "examples": [
-          "The company plans to hire fifty engineers.",
-          "She was hired right after graduation."
-        ],
-        "forms": [
-          "hires",
-          "hired",
-          "hiring"
-        ],
-        "wordFamily": [
-          {
-            "word": "hiring",
-            "pos": "noun",
-            "chinese": "招聘；雇佣"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "fire"
-        ],
-        "confusables": [
-          "higher"
-        ],
-        "history": "源自古英语 hyrian（雇佣、租用），本义和『租』同源：把人的劳动『租』过来，就是雇佣。",
-        "mnemonic": "hire 和『租』同源：把人的时间租过来干活，就是雇佣。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'hire' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；hire date、new hire（新员工）、hiring manager 都是美国高频说法。"
-        },
+        "translation": "雇用；聘用",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国新员工入职日叫 hire date，新员工叫 new hire。",
+          "status": "american",
+          "explanation": "Yes — 'hire' is the standard American verb for giving someone a job; it is used in everyday talk, HR and the news far more than 'employ'. Note that British 'hire a car' is 'rent a car' in the US.",
           "evidence": [
-            "美国公司 onboarding 面向 new hires",
-            "hiring manager 是美国招聘固定角色名"
+            "American job ads and news say 'now hiring', 'hiring freeze' and 'the company hired 200 workers'.",
+            "'A new hire' (a newly hired employee) is everyday American workplace usage.",
+            "Americans hire people but rent things; British English also uses 'hire' for renting cars or equipment."
           ]
         },
+        "terms": [
+          {
+            "term": "hire",
+            "chinese": "雇用；聘用",
+            "ipa": "/ˈhaɪɚ/",
+            "originalMeaning": "To give someone a job and pay them to work for you or your organization. Neutral; the usual word in speech and writing.",
+            "synonyms": [
+              "employ",
+              "take on",
+              "bring on",
+              "recruit"
+            ],
+            "antonyms": [
+              "fire",
+              "lay off",
+              "let go"
+            ],
+            "examples": [
+              "The bakery is hiring two part-time workers for the holidays.",
+              "We hired a contractor to redo the bathroom."
+            ],
+            "historicalEvolution": "From Old English 'hyrian' (to pay for someone's work or the use of something), related to Dutch 'huren'. It long covered both renting things and engaging people; American English kept the people sense and moved renting things to 'rent'."
+          },
+          {
+            "term": "new hire",
+            "chinese": "新员工",
+            "ipa": "/ˌnu ˈhaɪɚ/",
+            "originalMeaning": "A person who has just been hired and recently started at a company; standard in American HR and office talk.",
+            "synonyms": [
+              "new employee",
+              "newcomer",
+              "recent hire"
+            ],
+            "antonyms": [
+              "veteran employee",
+              "longtime employee"
+            ],
+            "examples": [
+              "All new hires attend orientation on their first Monday.",
+              "She's a new hire, so give her a little time to learn the system."
+            ],
+            "historicalEvolution": "A 20th-century American use of 'hire' as a noun for the person hired, rather than for the wage or the act; it is now standard in business English."
+          },
+          {
+            "term": "get hired",
+            "chinese": "被录用",
+            "ipa": "/ˌɡɛt ˈhaɪɚd/",
+            "originalMeaning": "To be given a job; the usual conversational passive, more natural than 'be employed'.",
+            "synonyms": [
+              "land a job",
+              "be hired",
+              "get the job"
+            ],
+            "antonyms": [
+              "get fired",
+              "get rejected"
+            ],
+            "examples": [
+              "He got hired right after graduation.",
+              "What do you need to do to get hired at a big tech company?"
+            ],
+            "historicalEvolution": "Uses the informal 'get' passive, which became common in 19th- and 20th-century English, with 'hire' in its employment sense."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "haɪɚ",
-          "fastIpa": "haɪɚ",
-          "notes": "单音节 haɪɚ，双元音 /aɪ/ 后带儿化收尾；和 higher 读音接近，靠语境区分。"
+          "slowIpa": "/ˈhaɪ.ɚ/",
+          "fastIpa": "/haɪɚ/",
+          "carefulSpeakerGuide": "Often heard as one syllable that stretches into two: HIGH-er, sounding the same as 'higher'. Start with a clear 'h', glide through 'eye', then curl into an American r. Do not drop the r or end with a flat 'ah'.",
+          "fastSpeechFeatures": [
+            "'hire' and 'higher' sound the same: /ˈhaɪɚ/.",
+            "In 'hired' the ending adds only a /d/: /haɪɚd/, with no extra syllable."
+          ],
+          "intonationAndChunking": "In 'we're HIRing' and 'a new HIRE', stress HIRE; in 'NOW HIRing' both words carry weight.",
+          "keyDifference": "Finish with an r-colored vowel: 'hire' rhymes with 'fire', not with 'high-ah'."
         },
-        "usageNotes": "海报标音 [haɪər] 方向对，本卡按美式写 haɪɚ。hire 强调『录用、雇进门』这个结果；招聘寻找候选人的过程是 recruit。名词 new hire 指新入职的员工。"
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "hire",
+              "explanation": "Forms: hire, hires, hired, hiring. Transitive: 'hire someone', 'hire someone as a designer', 'hire someone to do something'. Can be used without an object: 'They're hiring.' Noun uses: 'a new hire', 'a good hire'. For objects and services Americans use 'rent', not 'hire'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a small modern office, a smiling manager shakes hands across a desk with a young job candidate who has just been offered the job, a folder of paperwork between them; medium shot, warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪɚ/"
       }
     },
     {
       "id": "03",
       "word": "recruit",
       "chinese": "招聘",
-      "ipa": "rɪˈkrut",
+      "ipa": "/rəˈkrut/",
       "image": "vocab/job-onboarding/03.webp",
       "analysis": {
-        "sense": "To find and persuade people to join a company or organization.",
-        "definition": "To search for and attract suitable people to join a company, team, or organization, usually through job postings and interviews.",
-        "examples": [
-          "We recruit engineers from top universities.",
-          "The army recruits thousands of soldiers each year."
-        ],
-        "forms": [
-          "recruits",
-          "recruited",
-          "recruiting"
-        ],
-        "wordFamily": [
-          {
-            "word": "recruiter",
-            "pos": "noun",
-            "chinese": "招聘专员；猎头"
-          },
-          {
-            "word": "recruitment",
-            "pos": "noun",
-            "chinese": "招聘；招募"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 recruter，来自 recroistre（重新生长），最初指给军队补充新兵、让队伍『重新长满』，后来泛指招聘招募。",
-        "mnemonic": "让队伍『重新长满』人，就是 recruit 招聘招募。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'recruit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；recruiting team、recruiter 是美国科技公司标配角色。"
-        },
+        "translation": "招聘；招募",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国公司招聘部门就叫 recruiting。",
+          "status": "american",
+          "explanation": "Yes — 'recruit' is standard American English for actively finding and attracting people to join a company, school team, club or the military; it means seeking people out, not the final decision to hire them.",
           "evidence": [
-            "美国科技公司 recruiter 主动联系候选人",
-            "college recruiting 是美国校招说法"
+            "American companies have 'recruiters' and 'recruiting teams' that 'recruit on campus'.",
+            "College sports coverage constantly talks about coaches 'recruiting' high school players.",
+            "Also a noun: 'a new recruit' (someone who has just joined, especially the military)."
           ]
         },
+        "terms": [
+          {
+            "term": "recruit",
+            "chinese": "招聘；招募",
+            "ipa": "/rɪˈkrut/",
+            "originalMeaning": "To look for suitable people and persuade them to join an organization, team or cause. As a noun, a person who has recently joined. Neutral.",
+            "synonyms": [
+              "attract",
+              "enlist",
+              "hire",
+              "sign up"
+            ],
+            "antonyms": [
+              "dismiss",
+              "let go"
+            ],
+            "examples": [
+              "The startup is trying to recruit engineers from bigger companies.",
+              "My roommate recruited me to help paint her apartment this weekend."
+            ],
+            "historicalEvolution": "From French 'recruter', from 'recrue' (a new growth, a fresh supply of soldiers), from 'recroître' (to grow again). It entered English in the 1600s for raising soldiers, then widened to members, students and employees."
+          },
+          {
+            "term": "recruiter",
+            "chinese": "招聘专员；猎头",
+            "ipa": "/rɪˈkrutɚ/",
+            "originalMeaning": "A person whose job is finding and screening candidates for jobs, either inside a company or at an outside agency.",
+            "synonyms": [
+              "talent acquisition specialist",
+              "headhunter",
+              "hiring agent"
+            ],
+            "antonyms": [
+              "job seeker",
+              "candidate"
+            ],
+            "examples": [
+              "A recruiter reached out to me on LinkedIn about a marketing role.",
+              "The recruiter said they'd schedule the next round by Friday."
+            ],
+            "historicalEvolution": "Formed from 'recruit' plus the agent suffix '-er'; first used for military recruiting officers, it became a common corporate job title in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈkrut",
-          "fastIpa": "rɪˈkrut",
-          "notes": "两音节，重音在第二音节 rɪˈkrut；首音节弱读 /rɪ/，不是 r 音节。"
+          "slowIpa": "/rɪ.ˈkrut/",
+          "fastIpa": "/rəˈkrut/",
+          "carefulSpeakerGuide": "Two syllables: ri-CROOT. Stress the second syllable. Both r's are American r's, with the tongue pulled back and not touching the roof of the mouth; 'cr' is a tight cluster with no vowel between c and r. End with a light, released or held 't'.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces toward schwa: /rəˈkrut/.",
+            "In 'recruiting' and 'recruiter' the t flaps: /rəˈkruɾɪŋ/, /rəˈkruɾɚ/."
+          ],
+          "intonationAndChunking": "In 'reCRUIT TALent' and 'a NEW reCRUIT', stress CRUIT; the noun keeps the same stress as the verb.",
+          "keyDifference": "Keep the 'cr' cluster tight and stress the second syllable: ri-CROOT, not 'REE-ke-root'."
         },
-        "usageNotes": "⚠️ 海报把 recruit 和 hire 都译成『雇佣』，本卡订正为『招聘』：recruit 是寻找、吸引候选人的过程，hire 是最终录用。海报标音 [rr'kru:t] 首音节字形失真，本卡按美式写 rɪˈkrut。"
+        "grammar": {
+          "structure": "Transitive verb; also countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "recruit",
+              "explanation": "Forms: recruit, recruits, recruited, recruiting. Patterns: 'recruit someone (to/for something)', 'recruit someone to do something', 'recruit from a pool'. Without an object: 'We're recruiting.' Word family: 'recruiter', 'recruitment' (more formal), noun 'a recruit'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a busy university career fair, a company recruiter behind a table talks enthusiastically with a student holding a printed resume, other students waiting nearby; medium shot, bright indoor gym lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈkrut/"
       }
     },
     {
       "id": "04",
       "word": "interview",
       "chinese": "面试",
-      "ipa": "ˈɪntɚˌvju",
+      "ipa": "/ˈɪnɚˌvju/",
       "image": "vocab/job-onboarding/04.webp",
       "analysis": {
-        "sense": "A formal meeting where a candidate answers questions for a job.",
-        "definition": "A formal meeting in which an employer asks a candidate questions to decide whether to hire them; also a meeting where a journalist asks questions.",
-        "examples": [
-          "She has a job interview tomorrow morning.",
-          "The interview lasted forty-five minutes."
-        ],
-        "forms": [
-          "interviews"
-        ],
-        "wordFamily": [
-          {
-            "word": "interviewer",
-            "pos": "noun",
-            "chinese": "面试官"
-          },
-          {
-            "word": "interviewee",
-            "pos": "noun",
-            "chinese": "受访者；应聘者"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 entrevue（会面），来自 s'entrevoir（互相看见），entre- 之间 + voir 看；两个人面对面『互看』，就是面试、采访。",
-        "mnemonic": "inter（之间）+ view（看）：面对面互看，就是 interview 面试。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'interview' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "求职通用词；job interview、phone interview、interview questions 都是固定搭配。"
-        },
+        "translation": "面试",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国求职流程 phone screen 后就是 interview。",
+          "status": "american",
+          "explanation": "Yes — 'interview' is the standard American word for a meeting where an employer questions a candidate; it is also a verb, and it covers media interviews too.",
           "evidence": [
-            "美国公司 onsite interview 指现场面试",
-            "mock interview 是美国求职练习说法"
+            "Everyday collocations: 'job interview', 'phone interview', 'video interview', 'second-round interview'.",
+            "Used as a verb both ways: the company 'interviews' candidates, and candidates 'interview with' or 'interview at' a company.",
+            "Tech hiring adds terms like 'phone screen' for the first short call and 'onsite' for the final round."
           ]
         },
+        "terms": [
+          {
+            "term": "interview",
+            "chinese": "面试；采访",
+            "ipa": "/ˈɪntɚˌvju/",
+            "originalMeaning": "A formal meeting in which someone, especially a job candidate, is asked questions to judge whether they are suitable; as a verb, to question someone this way. Neutral.",
+            "synonyms": [
+              "meeting",
+              "screening",
+              "consultation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I have an interview at ten tomorrow, so I'm going to bed early.",
+              "They interviewed five people for the position and picked the last one."
+            ],
+            "historicalEvolution": "From Middle French 'entrevue', from 'entrevoir' (to see each other briefly), from 'entre-' (between) and 'voir' (to see). In the 1500s it meant a face-to-face meeting; the journalistic sense came in the 1800s and the job-candidate sense followed."
+          },
+          {
+            "term": "job interview",
+            "chinese": "求职面试",
+            "ipa": "/ˈdʒɑb ˌɪntɚˌvju/",
+            "originalMeaning": "An interview held to decide whether to hire a candidate for a job.",
+            "synonyms": [
+              "interview",
+              "hiring interview"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wear something comfortable but professional to the job interview.",
+              "He was so nervous at his first job interview that his hands were shaking."
+            ],
+            "historicalEvolution": "A 20th-century compound noun, from 'job' (paid work) and 'interview' in its hiring sense."
+          },
+          {
+            "term": "land an interview",
+            "chinese": "获得面试机会",
+            "ipa": "/ˈlænd ən ˈɪntɚˌvju/",
+            "originalMeaning": "To succeed in getting invited to an interview, usually after applying; informal but very common.",
+            "synonyms": [
+              "get an interview",
+              "score an interview",
+              "secure an interview"
+            ],
+            "antonyms": [
+              "get rejected",
+              "be screened out"
+            ],
+            "examples": [
+              "She sent out forty applications before she landed an interview.",
+              "A referral from a current employee can help you land an interview."
+            ],
+            "historicalEvolution": "Uses 'land' in its informal figurative sense of 'to catch or win something', from landing a fish, a sense common in American English since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪn tɚ ˌvju",
-          "fastIpa": "ˈɪntɚˌvju",
-          "notes": "三音节，主重音在第一音节 ˈɪn，view 有次重音；ter 儿化成 tɚ，别读成 /ter/。"
+          "slowIpa": "/ˈɪn.tɚ.ˌvju/",
+          "fastIpa": "/ˈɪnɚˌvju/",
+          "carefulSpeakerGuide": "Three syllables: IN-ter-view. Main stress on IN, secondary on 'view'. 'view' is /vju/, a real v followed by a 'yoo' glide. The middle syllable is a short r-colored schwa.",
+          "fastSpeechFeatures": [
+            "In casual American speech the 't' after 'n' often drops: 'inter-' sounds like 'inner': /ˈɪnɚˌvju/.",
+            "In 'an interview' the n links straight into the vowel: /əˈnɪnɚˌvju/."
+          ],
+          "intonationAndChunking": "In 'a JOB interview' the main stress moves to JOB; in 'I have an INterview toMORrow' it falls on IN and MOR.",
+          "keyDifference": "Stress the first syllable and keep the 'v' in 'view': IN-ter-vyoo, not 'in-ter-WIU'."
         },
-        "usageNotes": "海报标音 ['ɪntərvju:] 方向对，本卡按美式写 ˈɪntɚˌvju。interview 既是求职『面试』也是媒体『采访』；面试官是 interviewer，应聘者是 candidate 或 interviewee。"
+        "grammar": {
+          "structure": "Countable noun; also verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "interview",
+              "explanation": "Plural 'interviews'. Prepositions: 'an interview for a job', 'an interview with a company or person', 'at an interview'. Verb (regular): 'interview someone', 'interview for a position', 'interview with Google'. Related nouns: 'interviewer' (asks), 'interviewee' (answers)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a glass-walled meeting room, two interviewers sit across a table from a job candidate in a blazer who is answering a question and gesturing confidently, a printed resume on the table; medium shot, soft natural office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪnɚˌvju/"
       }
     },
     {
       "id": "05",
       "word": "department",
       "chinese": "部门",
-      "ipa": "dɪˈpɑrtmənt",
+      "ipa": "/dɪˈpɑrʔmənt/",
       "image": "vocab/job-onboarding/05.webp",
       "analysis": {
-        "sense": "A division of a company or organization responsible for one area of work.",
-        "definition": "A part of a large organization, such as a company, university, or government, that is responsible for a particular area of work.",
-        "examples": [
-          "She works in the marketing department.",
-          "The HR department sent the forms."
-        ],
-        "forms": [
-          "departments"
-        ],
-        "wordFamily": [
-          {
-            "word": "departmental",
-            "pos": "adjective",
-            "chinese": "部门的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 département，来自 départir（分开、分配）；把组织『分开』成一块块，就是部门。",
-        "mnemonic": "把大组织切分开的一块，就是 department 部门。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'department' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；HR department、sales department 是固定搭配，缩写 dept. 常见于表格。"
-        },
+        "translation": "部门",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司和政府机构都按 department 划分。",
+          "explanation": "Yes — 'department' is the normal American word for a division of a company, school or government; it is shared with British English. Americans also use 'team', 'group' or 'division' depending on the company.",
           "evidence": [
-            "美国大学按 department 分系",
-            "State Department 是美国国务院"
+            "Common workplace phrases: 'HR department', 'the marketing department', 'which department are you in?'.",
+            "It also names government bodies and city services: 'the Department of Labor', 'the fire department'.",
+            "In tech companies people more often say 'team' or 'org' for the same idea."
           ]
         },
+        "terms": [
+          {
+            "term": "department",
+            "chinese": "部门；系",
+            "ipa": "/dɪˈpɑrtmənt/",
+            "originalMeaning": "One of the sections of a large organization, such as a company, university, store or government, that handles a particular area of work.",
+            "synonyms": [
+              "division",
+              "section",
+              "unit",
+              "team"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She moved from sales to the finance department last year.",
+              "The English department is hosting a poetry reading on Thursday."
+            ],
+            "historicalEvolution": "From French 'département', from 'départir' (to divide, distribute). In English from the 1400s it meant a division or separation; the sense 'a separate part of an organization' became common in the 1700s."
+          },
+          {
+            "term": "HR department",
+            "chinese": "人力资源部",
+            "ipa": "/ˌeɪtʃˈɑr dɪˌpɑrtmənt/",
+            "originalMeaning": "The human resources department, which handles hiring, payroll paperwork, benefits and employee issues; often just called 'HR'.",
+            "synonyms": [
+              "HR",
+              "human resources",
+              "people team",
+              "personnel department"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bring your ID to the HR department on your first day.",
+              "If your manager won't help, take the problem to HR."
+            ],
+            "historicalEvolution": "'Human resources' replaced older 'personnel' in American business from the 1970s and 1980s; 'HR' is now the everyday short form."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈpɑrt mənt",
-          "fastIpa": "dɪˈpɑrtmənt",
-          "notes": "三音节，重音在第二音节 ˈpɑrt；首音节读 /dɪ/ 不是 r，词尾 -ment 弱读 /mənt/。"
+          "slowIpa": "/dɪ.ˈpɑrt.mənt/",
+          "fastIpa": "/dɪˈpɑrʔmənt/",
+          "carefulSpeakerGuide": "Three syllables: di-PART-ment. Stress PART, with an open American 'ah' and a full r. The last syllable is a weak 'ment' with a schwa; finish the final 't' lightly instead of adding a vowel.",
+          "fastSpeechFeatures": [
+            "The 't' before 'm' becomes a glottal stop: 'depar-ment' /dɪˈpɑrʔmənt/.",
+            "The final 't' is often unreleased, especially before another consonant."
+          ],
+          "intonationAndChunking": "In 'the H R dePARTment' and 'the FIRE department', the noun before it takes the main stress; alone, stress PART.",
+          "keyDifference": "Put the stress on PART and keep the American r: di-PART-ment, not 'DE-pa-ment'."
         },
-        "usageNotes": "⚠️ 海报标音 [dr'pa:rtment] 把首音节 /dɪ/ 写成了 r，本卡订正为 dɪˈpɑrtmənt。大学里的 department 是『系』，如 computer science department；公司里是『部门』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "department",
+              "explanation": "Plural 'departments'. Patterns: 'in the sales department' (preposition 'in'), 'head of the department', 'department head', 'department store'. Often capitalized as part of a name: 'the Department of Education'. Adjective: 'departmental' ('a departmental meeting')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an HR coordinator walks a new employee with a laptop bag through an open-plan office, gesturing toward a cluster of desks where a team works; wide shot, bright natural daylight from large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪˈpɑrʔmənt/"
       }
     },
     {
       "id": "06",
       "word": "offer",
       "chinese": "录用通知",
-      "ipa": "ˈɔfɚ",
+      "ipa": "/ˈɔfɚ/",
       "image": "vocab/job-onboarding/06.webp",
       "analysis": {
-        "sense": "A formal proposal of a job, including salary and terms, given to a candidate.",
-        "definition": "A formal statement from an employer offering someone a job, usually including the title, salary, start date, and benefits, which the candidate can accept or decline.",
-        "examples": [
-          "She accepted the offer and starts in June.",
-          "The offer letter arrived by email."
-        ],
-        "forms": [
-          "offers"
-        ],
-        "wordFamily": [
-          {
-            "word": "offering",
-            "pos": "noun",
-            "chinese": "提供之物；捐献"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 offerre（带到面前、呈上），ob- 向 + ferre 带；把工作机会『呈到你面前』，就是录用通知。",
-        "mnemonic": "把机会呈到你面前，就是 offer 录用通知。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'offer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "求职通用词；offer letter、accept/decline an offer、verbal offer 都是美国固定说法。"
-        },
+        "translation": "工作邀约；录用通知",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国求职拿到 offer 是标志性说法。",
+          "status": "american",
+          "explanation": "Yes — Americans do say 'I got an offer' when the job context is clear, but the full phrase is 'job offer'; the bare English noun 'offer' does not mean 'admission' as Chinese 'offer' often does (that is 'acceptance' or 'admission').",
           "evidence": [
-            "美国求职者说 I got an offer",
-            "offer letter 是美国入职正式文件"
+            "Typical American speech: 'I got the offer!', 'They made me an offer', 'I'm weighing two offers'.",
+            "The written document is an 'offer letter', which states salary, start date and benefits.",
+            "A university admission is 'an acceptance' or 'getting in', not 'an offer' in American English."
           ]
         },
+        "terms": [
+          {
+            "term": "offer",
+            "chinese": "工作邀约；录用通知",
+            "ipa": "/ˈɔfɚ/",
+            "originalMeaning": "In hiring, a formal proposal from an employer giving someone a job on stated terms such as pay, title and start date, which the person can accept or decline.",
+            "synonyms": [
+              "job offer",
+              "proposal",
+              "offer of employment"
+            ],
+            "antonyms": [
+              "rejection",
+              "turndown"
+            ],
+            "examples": [
+              "They called this morning and made me an offer.",
+              "She's waiting to hear about one more offer before she decides."
+            ],
+            "historicalEvolution": "The verb comes from Old English 'offrian' (to present as a sacrifice), from Latin 'offerre' (to bring before), from 'ob-' (toward) and 'ferre' (to carry). The noun 'offer', a proposal to give or do something, appears in the 1400s; the job sense is modern."
+          },
+          {
+            "term": "accept an offer",
+            "chinese": "接受录用",
+            "ipa": "/əkˈsɛpt ən ˈɔfɚ/",
+            "originalMeaning": "To formally say yes to a job offer; the opposite is to decline or turn it down.",
+            "synonyms": [
+              "take the job",
+              "sign the offer",
+              "say yes"
+            ],
+            "antonyms": [
+              "decline an offer",
+              "turn down an offer"
+            ],
+            "examples": [
+              "I accepted the offer and start on the fifteenth.",
+              "Don't accept an offer until you've read the benefits section."
+            ],
+            "historicalEvolution": "A standard pairing of 'accept' (from Latin 'acceptare', to take willingly) with 'offer'; it is the normal phrasing in both contract law and everyday job talk."
+          },
+          {
+            "term": "offer letter",
+            "chinese": "录用信",
+            "ipa": "/ˈɔfɚ ˌlɛtɚ/",
+            "originalMeaning": "The written document from an employer that confirms a job offer and lists its terms; in the US it usually replaces a full employment contract.",
+            "synonyms": [
+              "employment letter",
+              "letter of offer"
+            ],
+            "antonyms": [
+              "rejection letter"
+            ],
+            "examples": [
+              "HR emailed my offer letter, and I signed it electronically.",
+              "Make sure the salary in the offer letter matches what they told you."
+            ],
+            "historicalEvolution": "A 20th-century compound noun used in American hiring; because most US jobs are at-will, the offer letter became the main written record of a job's terms."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔ fɚ",
-          "fastIpa": "ˈɔfɚ",
-          "notes": "两音节，重音在第一音节 ˈɔfɚ；美国也有人读 ˈɑfɚ，两种都可接受。"
+          "slowIpa": "/ˈɔ.fɚ/",
+          "fastIpa": "/ˈɔfɚ/",
+          "carefulSpeakerGuide": "Two syllables: AW-fer. Stress the first. Many Americans say the first vowel as 'ah' (/ˈɑfɚ/); both are fine. The second syllable is an r-colored schwa, so do not finish with 'fah'.",
+          "fastSpeechFeatures": [
+            "In 'an offer' the n links to the vowel: /əˈnɔfɚ/.",
+            "In 'offer letter' the t in 'letter' flaps: /ˈɔfɚ ˌlɛɾɚ/."
+          ],
+          "intonationAndChunking": "In 'I GOT the OFfer!' the stress falls on GOT and OF; in 'a JOB offer' and 'OFfer letter' the first word takes the main stress.",
+          "keyDifference": "End with an American r: AW-fer, not the Chinese-loanword pronunciation 'ao-fu'."
         },
-        "usageNotes": "海报标音 ['o:fər] 元音误标长 o，本卡按美式写 ˈɔfɚ。offer 本义是『提供、报价』，求职语境里专指录用通知；书面版叫 offer letter，口头版叫 verbal offer。"
+        "grammar": {
+          "structure": "Countable noun; also verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "offer",
+              "explanation": "Plural 'offers'. Collocations: 'make someone an offer', 'get/receive an offer', 'accept/decline/turn down an offer', 'an offer from a company', 'an offer for a job'. Verb (regular): 'offer someone a job', 'offer to help' (with to-infinitive). Not used for school admission in American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in her apartment kitchen reads an email on her laptop, one hand over her mouth in happy disbelief, a phone and coffee mug beside her; medium close shot, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔfɚ/"
       }
     },
     {
       "id": "07",
       "word": "position",
       "chinese": "职位",
-      "ipa": "pəˈzɪʃən",
+      "ipa": "/pəˈzɪʃn̩/",
       "image": "vocab/job-onboarding/07.webp",
       "analysis": {
-        "sense": "A job or role in a company or organization.",
-        "definition": "A particular job or role within an organization, with defined duties and a title, such as a manager position or an open position to be filled.",
-        "examples": [
-          "We're hiring for a designer position.",
-          "She applied for the position online."
-        ],
-        "forms": [
-          "positions"
-        ],
-        "wordFamily": [
-          {
-            "word": "positional",
-            "pos": "adjective",
-            "chinese": "位置的；职位的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "possession"
-        ],
-        "history": "源自拉丁语 positio（放置），来自 ponere（放）；被『放在』组织架构某个位置上，就是职位。",
-        "mnemonic": "被放在组织架构图上的一个位置，就是 position 职位。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'position' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "求职通用词；open position、position title、apply for a position 是固定搭配。"
-        },
+        "translation": "职位；岗位",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国招聘广告称空缺岗位为 open position。",
+          "explanation": "Yes — 'position' is standard American English for a job, but it is the formal word used in job ads, HR emails and interviews; in conversation Americans just say 'job' or 'role'.",
           "evidence": [
-            "美国公司官网列 open positions",
-            "position description 是美国岗位说明书"
+            "Job ads and HR writing use 'open position', 'apply for the position' and 'fill a position'.",
+            "In casual talk 'What's your job?' or 'What's your role?' is more natural than 'What's your position?'.",
+            "'Role' has become very common in tech and corporate hiring as a near-synonym."
           ]
         },
+        "terms": [
+          {
+            "term": "position",
+            "chinese": "职位；岗位",
+            "ipa": "/pəˈzɪʃən/",
+            "originalMeaning": "A paid job within an organization, with a particular title and duties. Formal or businesslike; 'job' is the everyday equivalent.",
+            "synonyms": [
+              "job",
+              "role",
+              "post",
+              "opening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thank you for your interest in the position.",
+              "He left a management position to start his own business."
+            ],
+            "historicalEvolution": "From Latin 'positio' (a placing), from 'ponere' (to put, place). It entered English in the 1300s for a placement or a stated claim; the sense 'a job, an official post' developed by the 1800s."
+          },
+          {
+            "term": "fill a position",
+            "chinese": "填补职位空缺",
+            "ipa": "/ˈfɪl ə pəˈzɪʃən/",
+            "originalMeaning": "To find and hire someone for an open job; usually said from the employer's side.",
+            "synonyms": [
+              "fill a role",
+              "fill an opening",
+              "staff a position"
+            ],
+            "antonyms": [
+              "leave a position open",
+              "eliminate a position"
+            ],
+            "examples": [
+              "We're hoping to fill the position by the end of the month.",
+              "The position has been filled, but we'll keep your resume on file."
+            ],
+            "historicalEvolution": "Extends 'fill' in its sense 'to occupy a place or office', used for official posts since the 1500s."
+          },
+          {
+            "term": "apply for a position",
+            "chinese": "申请职位",
+            "ipa": "/əˈplaɪ fɚ ə pəˈzɪʃən/",
+            "originalMeaning": "To formally ask to be considered for a job, usually by sending a resume or completing an application.",
+            "synonyms": [
+              "apply for a job",
+              "put in for a job",
+              "submit an application"
+            ],
+            "antonyms": [
+              "withdraw an application"
+            ],
+            "examples": [
+              "I applied for a position at the city library.",
+              "To apply for the position, submit your resume through our website."
+            ],
+            "historicalEvolution": "Uses 'apply' in its sense 'to make a formal request', common since the 1700s, with 'position' as the job sought."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pə ˈzɪ ʃən",
-          "fastIpa": "pəˈzɪʃən",
-          "notes": "三音节，重音在第二音节 ˈzɪ；s 读浊音 /z/，首音节弱读 /pə/。"
+          "slowIpa": "/pə.ˈzɪ.ʃən/",
+          "fastIpa": "/pəˈzɪʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: puh-ZIH-shun. Stress the middle. The 's' is voiced as /z/, and the ending '-tion' is 'shun', not 'see-on'. The first vowel is a weak schwa, not 'po'.",
+          "fastSpeechFeatures": [
+            "The ending reduces to a syllabic n: /ʃn̩/.",
+            "In 'a position' the article and the first syllable both reduce: /əpəˈzɪʃn̩/."
+          ],
+          "intonationAndChunking": "In 'an OPen poSItion' and 'apPLY for the poSItion', stress SI.",
+          "keyDifference": "Voice the s as /z/ and reduce the first vowel: puh-ZIH-shun, not 'po-SI-shen'."
         },
-        "usageNotes": "海报标音 [pe'zɪʃn] 首音节应弱读，本卡按美式写 pəˈzɪʃən。position 本义是『位置』，求职语境指职位；比 job 更正式，招聘广告里更常用。别和 possession（财产）听混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "position",
+              "explanation": "Plural 'positions'. Patterns: 'a position as a nurse', 'a position at/with a company', 'the position of manager', 'apply for a position'. Common adjectives: 'open', 'full-time', 'entry-level', 'senior'. Other senses (physical location, opinion, situation) depend on context."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a job seeker at a café table scrolls through job listings on a laptop, circling openings in a notebook beside the computer; over-the-shoulder medium shot with the screen blurred and unreadable, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pəˈzɪʃn̩/"
       }
     },
     {
       "id": "08",
       "word": "register",
       "chinese": "登记",
-      "ipa": "ˈrɛdʒɪstɚ",
+      "ipa": "/ˈrɛdʒəstɚ/",
       "image": "vocab/job-onboarding/08.webp",
       "analysis": {
-        "sense": "To put your name on an official list, or to record something officially.",
-        "definition": "To enter your name or information on an official list or system, such as registering for a course, an event, or a new job's paperwork.",
-        "examples": [
-          "Register at the front desk when you arrive.",
-          "You must register for benefits within 30 days."
-        ],
-        "forms": [
-          "registers",
-          "registered",
-          "registering"
-        ],
-        "wordFamily": [
-          {
-            "word": "registration",
-            "pos": "noun",
-            "chinese": "登记；注册"
-          },
-          {
-            "word": "registrar",
-            "pos": "noun",
-            "chinese": "登记员；注册主任"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 regesta（记录簿），来自 regerere（记下来、录入）；把名字『记进册子』，就是登记。",
-        "mnemonic": "把名字记进官方册子，就是 register 登记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'register' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "行政通用词；register for、registered nurse（注册护士）是美国常见用法。"
-        },
+        "translation": "登记；注册",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国选课、活动报名、选民登记都用 register。",
+          "explanation": "Yes — 'register' is natural American English for putting your name on an official list or system, but for new-job paperwork Americans more often say 'sign up', 'enroll' (in benefits) or 'fill out paperwork'.",
           "evidence": [
-            "美国大选要 register to vote",
-            "register for classes 是美国大学说法"
+            "Natural uses: 'register for orientation', 'register for an account', 'register to vote', 'register a car'.",
+            "For benefits, American HR says 'enroll in health insurance', not 'register'.",
+            "'Sign up' is the casual equivalent in most contexts."
           ]
         },
+        "terms": [
+          {
+            "term": "register",
+            "chinese": "登记；注册",
+            "ipa": "/ˈrɛdʒəstɚ/",
+            "originalMeaning": "To put your name or details on an official list or into a system, or to record something officially, so that you are allowed to take part or it is legally recognized.",
+            "synonyms": [
+              "sign up",
+              "enroll",
+              "check in",
+              "record"
+            ],
+            "antonyms": [
+              "withdraw",
+              "deregister",
+              "unsubscribe"
+            ],
+            "examples": [
+              "You have to register online before you can use the employee portal.",
+              "When you move, you need to register your car in the new state."
+            ],
+            "historicalEvolution": "From Old French 'registre', from Medieval Latin 'registrum', from Late Latin 'regesta' (things recorded). The noun meaning an official record came first, in the 1300s; the verb 'to enter in a record' followed in the 1400s."
+          },
+          {
+            "term": "register for",
+            "chinese": "报名参加；注册",
+            "ipa": "/ˈrɛdʒəstɚ fɚ/",
+            "originalMeaning": "To officially sign up to take part in a course, event or service.",
+            "synonyms": [
+              "sign up for",
+              "enroll in"
+            ],
+            "antonyms": [
+              "drop out of",
+              "cancel"
+            ],
+            "examples": [
+              "Don't forget to register for the safety training by Friday.",
+              "Over a thousand people registered for the half marathon."
+            ],
+            "historicalEvolution": "The verb 'register' combined with 'for' (indicating purpose) in the sense of formally enrolling, common since the 1800s for schools and events."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛ dʒɪ stɚ",
-          "fastIpa": "ˈrɛdʒɪstɚ",
-          "notes": "三音节，重音在第一音节 ˈrɛdʒɪstɚ；g 读 /dʒ/，词尾儿化 ɚ。"
+          "slowIpa": "/ˈrɛ.dʒə.stɚ/",
+          "fastIpa": "/ˈrɛdʒəstɚ/",
+          "carefulSpeakerGuide": "Three syllables: REJ-uh-ster. Stress the first syllable. Begin with a true American r, not an l; 'g' here is the soft /dʒ/ sound as in 'judge'. The middle vowel is a quick schwa, and the end is an r-colored 'ster'.",
+          "fastSpeechFeatures": [
+            "The middle vowel is very weak, so it can sound like two syllables: /ˈrɛdʒstɚ/.",
+            "In 'registered' the ending is just /d/: /ˈrɛdʒəstɚd/."
+          ],
+          "intonationAndChunking": "In 'REGister for the CLASS' stress REG and CLASS; in 'REGister to VOTE' stress REG and VOTE.",
+          "keyDifference": "Stress the first syllable and start with r, not l: REJ-uh-ster, not 'le-JIS-ter'."
         },
-        "usageNotes": "⚠️ 海报标音 ['redsɪstar] 把 /dʒ/ 写成了 s，本卡订正为 ˈrɛdʒɪstɚ。register for 后接课程/活动；名词 registration 是登记手续本身。收银机在美国也叫 cash register。"
+        "grammar": {
+          "structure": "Verb (intransitive and transitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "register",
+              "explanation": "Forms: register, registers, registered, registering. Intransitive: 'register for a class', 'register to vote', 'register with an agency'. Transitive: 'register a car, a business, a domain'. Nouns: 'registration' (the act), 'register' (a list, or a cash register). Adjective: 'registered' ('a registered nurse')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a new employee at a reception desk signs in on a tablet while a friendly front-desk worker hands over a visitor badge on a lanyard, a modern lobby behind them; medium shot, bright natural lobby light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛdʒəstɚ/"
       }
     },
     {
       "id": "09",
       "word": "reference",
       "chinese": "推荐信；推荐人",
-      "ipa": "ˈrɛfərəns",
+      "ipa": "/ˈrɛfrəns/",
       "image": "vocab/job-onboarding/09.webp",
       "analysis": {
-        "sense": "A letter or person that can vouch for your work and character.",
-        "definition": "A statement, letter, or person that an employer can contact to verify a candidate's work history, skills, and character.",
-        "examples": [
-          "She listed her former manager as a reference.",
-          "The company asked for two references."
-        ],
-        "forms": [
-          "references"
-        ],
-        "wordFamily": [
-          {
-            "word": "refer",
-            "pos": "verb",
-            "chinese": "提及；推荐"
-          },
-          {
-            "word": "referee",
-            "pos": "noun",
-            "chinese": "裁判；推荐人"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 refer，来自拉丁语 referre（带回去、转交），re- 回 + ferre 带；把雇主『转交』给了解你的人去核实，就是推荐信、证明人。",
-        "mnemonic": "把核实你的事转交给了解你的人，就是 reference 推荐信。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'reference' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "求职通用词；reference letter、list as a reference、reference check 是美国固定说法。"
-        },
+        "translation": "推荐人；推荐信",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国求职背调包含 reference check。",
+          "status": "american",
+          "explanation": "Yes — 'reference' is the standard American word for a former boss or coworker an employer can contact about you, and also for what that person says; in the US, references are usually phone calls, while a written one is a 'letter of recommendation'.",
           "evidence": [
-            "美国公司入职前做 reference check",
-            "professor reference letter 是美国申请材料"
+            "Applications ask you to 'list three professional references' with phone numbers.",
+            "Employers 'check references' or run a 'reference check' near the end of hiring.",
+            "A written letter is usually called a 'recommendation letter' or 'reference letter'."
           ]
         },
+        "terms": [
+          {
+            "term": "reference",
+            "chinese": "推荐人；推荐信",
+            "ipa": "/ˈrɛfrəns/",
+            "originalMeaning": "In hiring, a person who can tell an employer about your work and character, or the statement they give; the general sense is the act of mentioning or consulting something.",
+            "synonyms": [
+              "referee",
+              "recommendation",
+              "endorsement",
+              "testimonial"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I list you as a reference on my application?",
+              "My old manager gave me a glowing reference."
+            ],
+            "historicalEvolution": "From the verb 'refer', from Latin 'referre' (to carry back, to report), with the noun suffix '-ence'. 'Reference' meant referring a matter to someone from the 1500s; the sense 'a statement about someone's character or ability' developed in the 1800s."
+          },
+          {
+            "term": "reference check",
+            "chinese": "背景调查；核查推荐人",
+            "ipa": "/ˈrɛfrəns ˌtʃɛk/",
+            "originalMeaning": "The step in hiring when an employer contacts a candidate's references to confirm their work history and ask about their performance.",
+            "synonyms": [
+              "background check",
+              "checking references"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The offer depends on a successful reference check.",
+              "They did my reference check on Monday and called with an offer on Tuesday."
+            ],
+            "historicalEvolution": "A 20th-century compound noun from American hiring practice, built from 'reference' and 'check' (an examination to confirm something)."
+          },
+          {
+            "term": "references available upon request",
+            "chinese": "如有需要可提供推荐人",
+            "ipa": "/ˈrɛfrənsəz əˈveɪləbəl əˈpɑn rɪˈkwɛst/",
+            "originalMeaning": "A traditional closing line on a resume saying you will give the names of references if asked; now considered unnecessary and old-fashioned by most American recruiters.",
+            "synonyms": [
+              "references on request"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Career coaches say to drop 'references available upon request' to save space.",
+              "My dad's old resume ended with references available upon request."
+            ],
+            "historicalEvolution": "A set formula of mid-20th-century resume writing; it has faded since employers now simply ask for references when they need them."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛ fə rəns",
-          "fastIpa": "ˈrɛfərəns",
-          "notes": "三音节，重音在第一音节 ˈrɛfərəns；后两个音节弱读 /fə/、/rəns/，日常口语常压缩成两音节 ˈrɛfrəns，两种都对。"
+          "slowIpa": "/ˈrɛ.fə.rəns/",
+          "fastIpa": "/ˈrɛfrəns/",
+          "carefulSpeakerGuide": "Usually two syllables: REF-rence (careful speech: REF-er-ence). Stress the first syllable. Start with an American r, not an l. The 'f' is the lower lip on the top teeth. End with 'ns', not 'n-si'.",
+          "fastSpeechFeatures": [
+            "The middle vowel drops, leaving two syllables: /ˈrɛfrəns/.",
+            "In 'references' the plural adds a syllable: /ˈrɛfrənsəz/."
+          ],
+          "intonationAndChunking": "In 'a GOOD REFerence' and 'REFerence check', stress REF; in 'Can I USE you as a REFerence?' the focus is on REF.",
+          "keyDifference": "Stress the first syllable and say it in two syllables: REF-rence, not 're-FE-ren-si'."
         },
-        "usageNotes": "海报标音 ['refrans] 后两个音节应弱读，本卡按美式写 ˈrɛfərəns。⚠️ 海报 gloss 只写『推荐信』，本卡 chinese 扩为『推荐信；推荐人』：reference 既可指推荐信，也可指推荐人本人，如 list her as a reference（把她列为推荐人）；学术里还指参考文献。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "reference",
+              "explanation": "Plural 'references'. In hiring: 'list/give someone as a reference', 'a reference from a former employer', 'check references', 'a reference letter'. In other senses it can be uncountable: 'for future reference', 'with reference to'. Related verb: 'refer' (stress on the second syllable: re-FER)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hiring manager at her desk speaks on the phone with a notepad in front of her, nodding and taking notes as she calls a candidate's former boss; medium shot, warm office lighting with a window behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛfrəns/"
       }
     },
     {
       "id": "10",
       "word": "orient",
       "chinese": "使熟悉新环境",
-      "ipa": "ˈɔriˌɛnt",
+      "ipa": "/ˈɔriˌɛnt/",
       "image": "vocab/job-onboarding/10.webp",
       "analysis": {
-        "sense": "To help someone become familiar with a new place, job, or system.",
-        "definition": "To familiarize a new employee or student with a place, organization, or system, showing them how things work and where things are.",
-        "examples": [
-          "HR will orient new hires on their first day.",
-          "It took a week to orient herself to the new office."
-        ],
-        "forms": [
-          "orients",
-          "oriented",
-          "orienting"
-        ],
-        "wordFamily": [
-          {
-            "word": "orientation",
-            "pos": "noun",
-            "chinese": "入职培训；迎新会"
-          },
-          {
-            "word": "oriented",
-            "pos": "adjective",
-            "chinese": "以……为导向的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 oriens（升起的太阳、东方），古代地图以东方为上，orient 本义是『找准方向』，后来引申为使人熟悉新环境。",
-        "mnemonic": "先找准『方向』，再熟悉新环境，就是 orient。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'orient' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和校园用语；orient new employees、orientation day 是美国固定说法。"
-        },
+        "translation": "使适应；使熟悉",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；英式也常说 orientate，美国正式写作更常用较短的 orient。",
+          "status": "american",
+          "explanation": "Yes — American English uses 'orient' (not British 'orientate') for helping new people find their way, though in onboarding the noun 'orientation' and the phrase 'get oriented' are far more common than the bare verb.",
           "evidence": [
-            "美国大学迎新叫 orientation",
-            "美国公司 orient new hires 是 HR 固定说法"
+            "American companies and colleges run 'new-hire orientation' and 'freshman orientation'.",
+            "'Orientate' is mainly British; most Americans hear it as an error or as unnatural.",
+            "Natural verb uses: 'It took me a week to get oriented', 'orient new employees to the system'."
           ]
         },
+        "terms": [
+          {
+            "term": "orient",
+            "chinese": "使适应；使熟悉",
+            "ipa": "/ˈɔriˌɛnt/",
+            "originalMeaning": "To help someone become familiar with a new place, job or situation so they know where things are and how things work; literally, to face or position something toward a direction.",
+            "synonyms": [
+              "familiarize",
+              "acclimate",
+              "introduce",
+              "show the ropes"
+            ],
+            "antonyms": [
+              "disorient",
+              "confuse"
+            ],
+            "examples": [
+              "Our team lead spent the morning orienting the new interns.",
+              "Use the map at the entrance to orient yourself."
+            ],
+            "historicalEvolution": "From French 'orienter', from 'orient' (the east), from Latin 'oriens' (rising, as the sun). It first meant to face east, as churches were built; it widened to finding one's position in general and then to adjusting to new surroundings."
+          },
+          {
+            "term": "orientation",
+            "chinese": "入职培训；新生介绍会",
+            "ipa": "/ˌɔriənˈteɪʃən/",
+            "originalMeaning": "A session or program that introduces new employees or students to an organization, its rules and its people.",
+            "synonyms": [
+              "onboarding",
+              "induction",
+              "introduction"
+            ],
+            "antonyms": [],
+            "examples": [
+              "New-hire orientation starts at nine in the main conference room.",
+              "We got campus maps and free T-shirts at freshman orientation."
+            ],
+            "historicalEvolution": "Formed from 'orient' plus '-ation' in the 1800s, first for direction or position; the sense 'an introductory program for newcomers' became common in American schools and companies in the 20th century."
+          },
+          {
+            "term": "get oriented",
+            "chinese": "熟悉情况；找到方向",
+            "ipa": "/ˌɡɛt ˈɔriˌɛntəd/",
+            "originalMeaning": "To become familiar with a new place or situation so you know your way around; informal and common.",
+            "synonyms": [
+              "get your bearings",
+              "find your feet",
+              "settle in"
+            ],
+            "antonyms": [
+              "get lost",
+              "feel lost"
+            ],
+            "examples": [
+              "Take the first few days to get oriented before you start on real projects.",
+              "I always walk around a new neighborhood to get oriented."
+            ],
+            "historicalEvolution": "Uses the informal 'get' plus past participle pattern with 'orient' in its figurative sense of finding one's position."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔ ri ˌɛnt",
-          "fastIpa": "ˈɔriˌɛnt",
-          "notes": "三音节，主重音在第一音节 ˈɔ，词尾有次重音；别把重音放到第二音节。"
+          "slowIpa": "/ˈɔ.ri.ˌɛnt/",
+          "fastIpa": "/ˈɔriˌɛnt/",
+          "carefulSpeakerGuide": "Three syllables: OR-ee-ent. Main stress on OR, light secondary stress on 'ent'. Start with 'or' as in 'more', with a full American r, then 'ee', then 'ent'. Release the final t lightly.",
+          "fastSpeechFeatures": [
+            "In 'oriented' the t after n often drops: /ˈɔriˌɛnəd/.",
+            "The r links smoothly into the next vowel: 'or-ee' without a break."
+          ],
+          "intonationAndChunking": "In 'get ORiented' stress OR; in 'orienTAtion' the stress moves to TA.",
+          "keyDifference": "Use 'orient', not 'orientate', and stress the first syllable: OR-ee-ent."
         },
-        "usageNotes": "⚠️ 海报把 orient 译成『入职培训』，但 orient 是动词『使熟悉新环境』，入职培训这个名词是 orientation，本卡已订正。海报标音 ['orrient] 多了 r，本卡按美式写 ˈɔriˌɛnt。"
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "orient",
+              "explanation": "Forms: orient, orients, oriented, orienting. Patterns: 'orient someone (to a place or system)', 'orient yourself'. The past participle works as an adjective in compounds: 'customer-oriented', 'detail-oriented'. Opposite: 'disoriented' (confused about where you are). Noun: 'orientation'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a friendly team lead gives two new employees a walking tour of a bright office, pointing toward the break room as they follow with welcome folders under their arms; wide shot, natural daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔriˌɛnt/"
       }
     },
     {
       "id": "11",
       "word": "application",
       "chinese": "申请",
-      "ipa": "ˌæplɪˈkeɪʃən",
+      "ipa": "/ˌæpləˈkeɪʃn̩/",
       "image": "vocab/job-onboarding/11.webp",
       "analysis": {
-        "sense": "A formal request for a job, admission, or permission, often on a form.",
-        "definition": "A formal written request for something such as a job, school admission, or a loan, usually submitted on a form or online portal.",
-        "examples": [
-          "Submit your application by Friday.",
-          "The application asks for your work history."
-        ],
-        "forms": [
-          "applications"
-        ],
-        "wordFamily": [
-          {
-            "word": "apply",
-            "pos": "verb",
-            "chinese": "申请；应用"
-          },
-          {
-            "word": "applicant",
-            "pos": "noun",
-            "chinese": "申请人"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 apply，来自拉丁语 applicare（贴上去、附上），ad- 向 + plicare 折叠；把请求『贴』到机构面前，就是申请。",
-        "mnemonic": "把请求贴到机构面前，就是 application 申请。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'application' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "求职和行政通用词；job application、application deadline、application form 是固定搭配。"
-        },
+        "translation": "申请；申请表",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国求职、大学申请都交 application。",
+          "status": "american",
+          "explanation": "Yes — 'application' is the standard American word for a formal request for a job, school place or loan, and for the form you fill out; Americans 'fill out' an application where British speakers 'fill in' one.",
           "evidence": [
-            "美国大学申请系统叫 Common Application",
-            "job application 是美国求职标准说法"
+            "Everyday phrases: 'job application', 'fill out an application', 'submit your application online'.",
+            "'Fill out' is the American particle; 'fill in' a form sounds British to many Americans.",
+            "In tech contexts 'application' also means software, though 'app' is the everyday word there."
           ]
         },
+        "terms": [
+          {
+            "term": "application",
+            "chinese": "申请；申请表",
+            "ipa": "/ˌæpləˈkeɪʃən/",
+            "originalMeaning": "A formal written request to be considered for something such as a job, admission or a loan, or the form used to make it.",
+            "synonyms": [
+              "request",
+              "form",
+              "submission",
+              "candidacy"
+            ],
+            "antonyms": [
+              "withdrawal"
+            ],
+            "examples": [
+              "The application asks for your last three employers.",
+              "Her application for a small business loan was approved in a week."
+            ],
+            "historicalEvolution": "From Latin 'applicatio' (a joining to), from 'applicare' (to attach, apply). It entered English in the 1400s for putting something to use; the sense 'a formal request' developed from 'apply' meaning to address oneself to someone, by the 1700s."
+          },
+          {
+            "term": "fill out an application",
+            "chinese": "填写申请表",
+            "ipa": "/ˈfɪl ˈaʊt ən ˌæpləˈkeɪʃən/",
+            "originalMeaning": "To complete every required part of an application form; the usual American phrasing.",
+            "synonyms": [
+              "complete an application",
+              "fill in an application"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can fill out an application online or at the front counter.",
+              "It took me an hour to fill out the application because it kept timing out."
+            ],
+            "historicalEvolution": "'Fill out' for completing a form is a 19th- and 20th-century American usage; British English prefers 'fill in'."
+          },
+          {
+            "term": "job application",
+            "chinese": "求职申请",
+            "ipa": "/ˈdʒɑb ˌæpləˌkeɪʃən/",
+            "originalMeaning": "A request to be hired for a particular job, including the form and any resume or cover letter sent with it.",
+            "synonyms": [
+              "application",
+              "job submission"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most job applications now go through an online portal.",
+              "He sent out a dozen job applications the week after he moved."
+            ],
+            "historicalEvolution": "A 20th-century compound noun pairing 'job' with 'application' in its formal-request sense."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæ plɪ ˈkeɪ ʃən",
-          "fastIpa": "ˌæplɪˈkeɪʃən",
-          "notes": "四音节，主重音在第三音节 ˈkeɪ，词首有次重音；第二音节读 /plɪ/ 不是 r。"
+          "slowIpa": "/ˌæ.plə.ˈkeɪ.ʃən/",
+          "fastIpa": "/ˌæpləˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: ap-luh-KAY-shun. Main stress on KAY, secondary on the first syllable. The first vowel is the American 'a' of 'cat', the second is a weak schwa, and the ending is 'shun'.",
+          "fastSpeechFeatures": [
+            "The ending '-tion' becomes a syllabic n: /ʃn̩/.",
+            "In 'an application' the n links into the first vowel: /əˌnæpləˈkeɪʃn̩/."
+          ],
+          "intonationAndChunking": "In 'a JOB application' the main stress shifts to JOB; in 'fill OUT the appliCAtion' the stresses are OUT and CA.",
+          "keyDifference": "Put the main stress on the third syllable, KAY, not on the first: ap-luh-KAY-shun."
         },
-        "usageNotes": "⚠️ 海报标音 [,æplr'keɪʃn] 把 /ɪ/ 写成了 r，本卡订正为 ˌæplɪˈkeɪʃən。application 既是申请表/申请材料，也指手机应用（常缩写 app）；申请人是 applicant。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "application",
+              "explanation": "Plural 'applications'. Patterns: 'an application for a job/loan/visa', 'an application to a school', 'submit/send in an application', 'fill out an application', 'approve/reject an application'. Related: verb 'apply (for)', person 'applicant'. In the sense 'putting into use' it can be uncountable: 'the application of the rules'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man sits at the counter of a neighborhood coffee shop filling out a paper job application with a pen, a barista wiping the counter in the background; medium shot, warm natural daylight through the front windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæpləˈkeɪʃn̩/"
       }
     },
     {
       "id": "12",
       "word": "report",
       "chinese": "报到",
-      "ipa": "rɪˈpɔrt",
+      "ipa": "/rəˈpɔrt/",
       "image": "vocab/job-onboarding/12.webp",
       "analysis": {
-        "sense": "To arrive and present yourself at a place, such as a new job, as expected.",
-        "definition": "To show up at a specified place and time and make your presence known, such as reporting to a new job, a supervisor, or a duty station.",
-        "examples": [
-          "New hires report to HR at 9 a.m. on Monday.",
-          "Please report to the front desk when you arrive."
-        ],
-        "forms": [
-          "reports",
-          "reported",
-          "reporting"
-        ],
-        "wordFamily": [
-          {
-            "word": "reporter",
-            "pos": "noun",
-            "chinese": "记者"
-          },
-          {
-            "word": "reporting",
-            "pos": "noun",
-            "chinese": "汇报；报道"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 reportare（带回来、回报），re- 回 + portare 携带；把自己『带回来』到上级面前，就是报到。",
-        "mnemonic": "把自己带到上级面前，就是 report 报到。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'report' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和军旅用语；report to work、report for duty、report to your manager 是固定搭配。"
-        },
+        "translation": "报到；向……汇报",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国入职通知写 report to HR at 9 a.m.。",
+          "status": "american",
+          "explanation": "Yes — American English uses 'report' for arriving at a workplace as instructed ('report to work', 'report to the front desk') and for having someone as your boss ('I report to the director'); both are standard workplace usage.",
           "evidence": [
-            "美国新员工第一天 report to the office",
-            "report for duty 是美国军旅说法"
+            "Onboarding emails say 'Please report to the main lobby at 8:30 a.m. on Monday'.",
+            "'Who do you report to?' is the normal American way to ask who someone's boss is.",
+            "'A direct report' (someone who reports to you) is common in American corporate speech."
           ]
         },
+        "terms": [
+          {
+            "term": "report",
+            "chinese": "报到",
+            "ipa": "/rɪˈpɔrt/",
+            "originalMeaning": "To go to a place at an arranged time and announce that you have arrived, especially for work or duty; somewhat formal, typical of instructions and official messages.",
+            "synonyms": [
+              "check in",
+              "show up",
+              "present yourself",
+              "arrive"
+            ],
+            "antonyms": [
+              "leave",
+              "skip",
+              "fail to appear"
+            ],
+            "examples": [
+              "Please report to the security office to pick up your badge.",
+              "Jurors must report to the courthouse by eight thirty."
+            ],
+            "historicalEvolution": "From Old French 'reporter' (to carry back, relate), from Latin 'reportare', from 're-' (back) and 'portare' (to carry). The idea of carrying back an account led to 'present yourself to give an account', used in military contexts and then in civilian work."
+          },
+          {
+            "term": "report to",
+            "chinese": "向……汇报；隶属于",
+            "ipa": "/rɪˈpɔrt tu/",
+            "originalMeaning": "To have someone as your direct boss, who gives you work and evaluates it; standard corporate usage.",
+            "synonyms": [
+              "work under",
+              "answer to",
+              "work for"
+            ],
+            "antonyms": [
+              "manage",
+              "supervise",
+              "oversee"
+            ],
+            "examples": [
+              "In this role, you'll report to the head of operations.",
+              "Who does she report to now that her manager quit?"
+            ],
+            "historicalEvolution": "From the sense 'to give an account to', used in organizations since the 1800s; the reporting-line sense spread with modern corporate hierarchies."
+          },
+          {
+            "term": "direct report",
+            "chinese": "直接下属",
+            "ipa": "/dəˌrɛkt ˈripɔrt/",
+            "originalMeaning": "An employee who reports directly to a particular manager; corporate jargon, common in American offices.",
+            "synonyms": [
+              "subordinate",
+              "team member"
+            ],
+            "antonyms": [
+              "manager",
+              "boss"
+            ],
+            "examples": [
+              "She has six direct reports and meets with each of them weekly.",
+              "As a new manager, I had to learn how to give my direct reports feedback."
+            ],
+            "historicalEvolution": "A late 20th-century American business term that turns 'report' into a noun for the person who reports; the noun often shifts stress to the first syllable in this phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈpɔrt",
-          "fastIpa": "rɪˈpɔrt",
-          "notes": "两音节，重音在第二音节 rɪˈpɔrt；or 读 /ɔr/ 带儿化，别读成长 o 加 r 两段。"
+          "slowIpa": "/rɪ.ˈpɔrt/",
+          "fastIpa": "/rəˈpɔrt/",
+          "carefulSpeakerGuide": "Two syllables: ri-PORT. Stress PORT, with 'or' as in 'more' and a full American r. Start with r, not l, and finish the final t lightly without adding a vowel.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /rəˈpɔrt/.",
+            "In 'report to' the two t's merge into one: /rəˈpɔrtə/.",
+            "In 'reported' and 'reporting' the t after r flaps: /rəˈpɔrɾəd/."
+          ],
+          "intonationAndChunking": "In 'rePORT to the LOBby' stress PORT and LOB; in 'Who do you rePORT to?' the focus is on WHO and PORT.",
+          "keyDifference": "Keep the r in PORT and do not add a vowel at the end: ri-PORT, not 'li-POH-te'."
         },
-        "usageNotes": "⚠️ 海报标音 [rr'po:rt] 首音节字形失真，本卡按美式写 rɪˈpɔrt。⚠️ 与《职场》主题里的 report 分清：那是名词『报告』，本词是动词『报到』，读音相同。report to someone 还可指『向某人汇报/是某人的下属』。"
+        "grammar": {
+          "structure": "Intransitive verb (here); also transitive verb and countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "report",
+              "explanation": "Forms: report, reports, reported, reporting. In this sense it is intransitive and takes a place or person: 'report to the office', 'report for work/duty', 'report to a manager'. Transitive sense: 'report a problem', 'report someone to the police'. Noun: 'a report' (a document or account)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on her first morning, a new employee with a tote bag arrives at a corporate reception desk and introduces herself to the receptionist, who checks a list on a monitor; medium shot, bright natural lobby light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈpɔrt/"
       }
     },
     {
       "id": "13",
       "word": "form",
       "chinese": "表格",
-      "ipa": "fɔrm",
+      "ipa": "/fɔrm/",
       "image": "vocab/job-onboarding/13.webp",
       "analysis": {
-        "sense": "A document with blank spaces to fill in with information.",
-        "definition": "A printed or online document with labeled blank fields that you fill in with information, such as a tax form or an application form.",
-        "examples": [
-          "Fill out the form and sign at the bottom.",
-          "The W-4 form is for tax withholding."
-        ],
-        "forms": [
-          "forms"
-        ],
-        "wordFamily": [
-          {
-            "word": "format",
-            "pos": "noun",
-            "chinese": "格式；版式"
-          },
-          {
-            "word": "formality",
-            "pos": "noun",
-            "chinese": "手续；形式"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "from"
-        ],
-        "history": "源自拉丁语 forma（形状、模子）；表格就是一个预先定好『模子』、等你往里填内容的文档。",
-        "mnemonic": "预先定好模子等你填，就是 form 表格。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'form' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "行政通用词；fill out a form、tax form、online form 是美国高频搭配。"
-        },
+        "translation": "表格",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国入职要填 W-4、I-9 等 forms。",
+          "status": "american",
+          "explanation": "Yes — 'form' is the everyday American word for a document with blanks to fill in; Americans 'fill out' forms, and onboarding involves tax and eligibility forms like the W-4 and I-9.",
           "evidence": [
-            "美国入职第一天填 tax forms",
-            "fill out the form 是美国办事常句"
+            "Typical American phrases: 'fill out this form', 'sign the form', 'tax form', 'consent form'.",
+            "US onboarding uses named federal forms: 'a W-4' for tax withholding, 'an I-9' for work eligibility.",
+            "'Paperwork' is the casual mass noun for all the forms together."
           ]
         },
+        "terms": [
+          {
+            "term": "form",
+            "chinese": "表格",
+            "ipa": "/fɔrm/",
+            "originalMeaning": "A printed or online document with labeled spaces where you write or enter required information.",
+            "synonyms": [
+              "paperwork",
+              "document",
+              "questionnaire",
+              "application"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor's office had me fill out three forms before my appointment.",
+              "You can download the form and email it back to us."
+            ],
+            "historicalEvolution": "From Old French 'forme', from Latin 'forma' (shape, mold). In English from the 1200s it meant shape or appearance, then a set pattern or procedure; the sense 'a document with blanks' arose in the 1800s from 'a fixed formula of words'."
+          },
+          {
+            "term": "fill out a form",
+            "chinese": "填表",
+            "ipa": "/ˈfɪl ˈaʊt ə ˈfɔrm/",
+            "originalMeaning": "To write or enter all the information a form asks for; the standard American phrasing.",
+            "synonyms": [
+              "complete a form",
+              "fill in a form"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Please fill out this form and bring it back to the front desk.",
+              "I filled out the change-of-address form online in two minutes."
+            ],
+            "historicalEvolution": "'Fill out' in the sense of completing a document is an American development of the 19th and 20th centuries; British English uses 'fill in'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fɔrm",
-          "fastIpa": "fɔrm",
-          "notes": "单音节 fɔrm，or 读 /ɔr/ 带儿化；和 from 只差元音和词序，听时注意。"
+          "slowIpa": "/fɔrm/",
+          "fastIpa": "/fɔrm/",
+          "carefulSpeakerGuide": "One syllable: FORM. 'or' as in 'more', with a full American r, then close the lips firmly for the final m. Do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "In 'a form' the article is a weak schwa: /əˈfɔrm/.",
+            "In 'forms' the plural ending is a voiced /z/: /fɔrmz/."
+          ],
+          "intonationAndChunking": "In 'fill OUT this FORM' the stresses are OUT and FORM; in 'TAX form' the first word takes the main stress.",
+          "keyDifference": "Keep the American r and close the lips at the end: FORM, not 'faw-m' or 'for-mu'."
         },
-        "usageNotes": "海报标音 [fo:rm] 把元音写成长 o，本卡按美式写 fɔrm。填表格在美国说 fill out a form；form 作动词是『形成』。别和 from（来自）看混，两词字母顺序不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "form",
+              "explanation": "Plural 'forms'. Patterns: 'fill out/complete/sign a form', 'a form for something', 'on the form' (preposition 'on': 'Write your address on the form'). Compounds: 'application form', 'tax form', 'consent form'. Other senses (shape, type, fitness) depend on context; as a verb, 'form' means to create or take shape."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close view of a new employee's hand filling out a paper form on a clipboard with a blue pen at an office table, a laptop and ID card nearby; shallow depth of field so the form's printed details are blurred and unreadable, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fɔrm/"
       }
     },
     {
       "id": "14",
       "word": "complete",
       "chinese": "完成",
-      "ipa": "kəmˈplit",
+      "ipa": "/kəmˈplit/",
       "image": "vocab/job-onboarding/14.webp",
       "analysis": {
-        "sense": "To finish doing or making something, or to fill in all parts of a form.",
-        "definition": "To finish something entirely, or to fill in every required part of a form or application so nothing is missing.",
-        "examples": [
-          "Complete the paperwork before your first day.",
-          "She completed the training in two hours."
-        ],
-        "forms": [
-          "completes",
-          "completed",
-          "completing"
-        ],
-        "wordFamily": [
-          {
-            "word": "completion",
-            "pos": "noun",
-            "chinese": "完成；竣工"
-          },
-          {
-            "word": "completely",
-            "pos": "adverb",
-            "chinese": "完全地"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "compete"
-        ],
-        "history": "源自拉丁语 complere（填满），com- 完全 + plere 填；把缺口『填满』，就是完成。",
-        "mnemonic": "把所有空格填满，就是 complete 完成。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'complete' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和行政通用词；complete a form、complete the training 是固定搭配。"
-        },
+        "translation": "填写完整；完成",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国表格说明常用 complete all sections。",
+          "explanation": "Yes — 'complete a form' is correct American English, but it is the formal phrasing used in instructions and HR emails; in conversation Americans say 'fill out the form' or 'finish'.",
           "evidence": [
-            "美国政府表格写 complete in ink",
-            "complete the application 是申请说明常句"
+            "HR instructions read 'Please complete all onboarding forms before your start date'.",
+            "In speech, 'Did you fill out the paperwork?' is far more natural than 'Did you complete the paperwork?'.",
+            "'Complete' is also the standard verb for training: 'complete the online safety training'."
           ]
         },
+        "terms": [
+          {
+            "term": "complete",
+            "chinese": "填写完整；完成",
+            "ipa": "/kəmˈplit/",
+            "originalMeaning": "To finish something entirely, or to fill in every required part of a form so nothing is missing. Somewhat formal; 'finish' and 'fill out' are the casual equivalents.",
+            "synonyms": [
+              "finish",
+              "fill out",
+              "wrap up",
+              "finalize"
+            ],
+            "antonyms": [
+              "start",
+              "begin",
+              "leave unfinished"
+            ],
+            "examples": [
+              "Please complete the survey by Friday.",
+              "He completed his degree while working full-time."
+            ],
+            "historicalEvolution": "From Latin 'completus', past participle of 'complere' (to fill up), from 'com-' (thoroughly) and 'plere' (to fill). The adjective came into English in the 1300s; the verb 'to make whole, finish' followed in the 1500s."
+          },
+          {
+            "term": "complete training",
+            "chinese": "完成培训",
+            "ipa": "/kəmˈplit ˈtreɪnɪŋ/",
+            "originalMeaning": "To finish a required course or training program, often online, as part of starting a job.",
+            "synonyms": [
+              "finish training",
+              "pass training"
+            ],
+            "antonyms": [
+              "skip training"
+            ],
+            "examples": [
+              "All new hires must complete training before they can access customer data.",
+              "I completed the harassment-prevention training during my first week."
+            ],
+            "historicalEvolution": "A modern workplace collocation; corporate compliance programs made it a fixed phrase in late 20th- and 21st-century American offices."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kəm ˈplit",
-          "fastIpa": "kəmˈplit",
-          "notes": "两音节，重音在第二音节 kəmˈplit；首音节弱读 /kəm/，不是 /kem/。"
+          "slowIpa": "/kəm.ˈplit/",
+          "fastIpa": "/kəmˈplit/",
+          "carefulSpeakerGuide": "Two syllables: kum-PLEET. Stress the second syllable. The first is a weak 'kum' with a schwa. 'pl' is a tight cluster, the vowel is a long 'ee', and the final t is light and unaspirated in speech.",
+          "fastSpeechFeatures": [
+            "In 'completed' the t flaps: /kəmˈpliɾəd/.",
+            "The first syllable is a schwa, never a full 'kom': /kəm/."
+          ],
+          "intonationAndChunking": "In 'comPLETE the FORM' the stresses are PLETE and FORM; in 'Is it comPLETE?' the rise lands on PLETE.",
+          "keyDifference": "Reduce the first syllable and stress the second: kum-PLEET, not 'KOM-pli-te'."
         },
-        "usageNotes": "海报标音 [kem'pli:t] 首音节应弱读，本卡按美式写 kəmˈplit。complete 作形容词是『完整的』；填表语境 complete the form 和 fill out the form 同义。别和 compete（竞争）听混。"
+        "grammar": {
+          "structure": "Transitive verb; also adjective",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "complete",
+              "explanation": "Forms: complete, completes, completed, completing. Transitive: 'complete a form/task/course'. Adjective with the same spelling: 'The form is complete', 'a complete list'. Noun: 'completion' ('upon completion of training'). Common error: 'complete' needs an object here; say 'complete the form', not just 'complete' as in Chinese."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a new employee at a desk clicks to finish an online onboarding module on a laptop, leaning back with a satisfied smile, a coffee cup and welcome kit beside the laptop; medium shot with the screen blurred, soft natural office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəmˈplit/"
       }
     },
     {
       "id": "15",
       "word": "document",
       "chinese": "文件",
-      "ipa": "ˈdɑkjəmənt",
+      "ipa": "/ˈdɑkjəmənt/",
       "image": "vocab/job-onboarding/15.webp",
       "analysis": {
-        "sense": "A written or electronic record that contains information.",
-        "definition": "A piece of writing or an electronic file that records information, such as a contract, a report, or an official form.",
-        "examples": [
-          "Please sign the document and send it back.",
-          "I saved the document to the shared drive."
-        ],
-        "forms": [
-          "documents"
-        ],
-        "wordFamily": [
-          {
-            "word": "documentation",
-            "pos": "noun",
-            "chinese": "文档；证明文件"
-          },
-          {
-            "word": "documentary",
-            "pos": "noun",
-            "chinese": "纪录片"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 documentum（教训、证据），来自 docere（教）；最初是『用来证明、教导的东西』，后来专指文件、文书。",
-        "mnemonic": "doc- 是『教、证明』：能拿来作证的纸面记录，就是 document 文件。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'document' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和行政通用词；sign a document、official document、document file 都是常见搭配。"
-        },
+        "translation": "文件；证件",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国办公室和政府机构都用 document 指文件。",
+          "explanation": "Yes — 'document' is standard American English for an official paper or electronic file; in onboarding Americans speak of 'documents' to prove identity and work eligibility, and use 'paperwork' casually for all of it.",
           "evidence": [
-            "美国入职要签一堆 documents",
-            "Google Docs 在美国日常就叫 document"
+            "US employers ask new hires to bring 'documents' for the I-9 form, such as a passport or driver's license.",
+            "Common office phrases: 'sign the document', 'share the document', 'a Google Doc' ('doc' is the casual short form).",
+            "In conversation 'paperwork' often replaces 'documents': 'I still have paperwork to do'."
           ]
         },
+        "terms": [
+          {
+            "term": "document",
+            "chinese": "文件；证件",
+            "ipa": "/ˈdɑkjəmənt/",
+            "originalMeaning": "A paper or electronic file that gives information or official proof of something, such as an ID, a contract or a certificate.",
+            "synonyms": [
+              "paper",
+              "file",
+              "record",
+              "doc"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bring two forms of ID and any other documents listed in the email.",
+              "I'll put the meeting notes in a shared document."
+            ],
+            "historicalEvolution": "From Latin 'documentum' (a lesson, proof), from 'docere' (to teach). In the 1400s it meant teaching or instruction; by the 1700s it meant a written paper that provides evidence or information."
+          },
+          {
+            "term": "supporting documents",
+            "chinese": "证明材料",
+            "ipa": "/səˈpɔrtɪŋ ˈdɑkjəmənts/",
+            "originalMeaning": "Additional papers that prove what an application or form claims, such as pay stubs, ID or certificates.",
+            "synonyms": [
+              "supporting documentation",
+              "proof",
+              "paperwork"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Upload your supporting documents with the application.",
+              "The bank asked for supporting documents before approving the mortgage."
+            ],
+            "historicalEvolution": "A 20th-century administrative phrase using 'supporting' in its sense 'providing evidence for'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɑ kjə mənt",
-          "fastIpa": "ˈdɑkjəmənt",
-          "notes": "三音节，重音在第一音节 ˈdɑkjəmənt；cu 读 /kjə/，后两个音节弱读，别读成 /kjuːment/。"
+          "slowIpa": "/ˈdɑ.kjə.mənt/",
+          "fastIpa": "/ˈdɑkjəmənt/",
+          "carefulSpeakerGuide": "Three syllables: DAHK-yuh-ment. Stress the first syllable, with the open American 'ah' (not 'doh'). The middle is 'kyuh' with a 'y' glide, and the last syllable is a weak 'ment'.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased or a glottal stop: /ˈdɑkjəmənʔ/.",
+            "In 'documents' the cluster is /nts/, often simplified to /ns/: /ˈdɑkjəməns/."
+          ],
+          "intonationAndChunking": "In 'supPORTing DOCuments' and 'SIGN the DOCument', stress DOC.",
+          "keyDifference": "Use the American open 'ah' and keep the 'y' glide: DAHK-yuh-ment, not 'DOH-ku-ment'."
         },
-        "usageNotes": "⚠️ 海报标音 ['dpkjument] 第二个字母字形失真，本卡按美式写 ˈdɑkjəmənt。document 既可指纸质文件也可指电子文档；动词 document 是『记录、留档』，如 document the process。"
+        "grammar": {
+          "structure": "Countable noun; also verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "document",
+              "explanation": "Plural 'documents'. Patterns: 'sign/upload/submit a document', 'a document about/on something'. The uncountable collective is 'documentation' or casual 'paperwork'. Verb (regular, last syllable /-mɛnt/): 'document your hours' (to record). Adjective: 'documented'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an HR specialist at a desk examines a new hire's passport and driver's license next to a printed form while the new employee waits across the desk; medium shot, soft overhead office lighting, all printed details blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɑkjəmənt/"
       }
     },
     {
       "id": "16",
       "word": "submit",
       "chinese": "提交",
-      "ipa": "səbˈmɪt",
+      "ipa": "/səbˈmɪt/",
       "image": "vocab/job-onboarding/16.webp",
       "analysis": {
-        "sense": "To hand in a document, application, or form for consideration.",
-        "definition": "To formally present or hand in something such as an application, report, or form to a person or system for review or processing.",
-        "examples": [
-          "Submit your timesheet by Friday.",
-          "He submitted the application online."
-        ],
-        "forms": [
-          "submits",
-          "submitted",
-          "submitting"
-        ],
-        "wordFamily": [
-          {
-            "word": "submission",
-            "pos": "noun",
-            "chinese": "提交；投稿"
-          },
-          {
-            "word": "submissive",
-            "pos": "adjective",
-            "chinese": "顺从的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "admit",
-          "permit"
-        ],
-        "history": "源自拉丁语 submittere（放到下面、呈上），sub- 下 + mittere 送；把文件『送到』上级案头，就是提交。",
-        "mnemonic": "sub（下）+ mit（送）：把文件送到上级案头，就是 submit 提交。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'submit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和行政通用词；submit an application、submit button 是固定搭配。"
-        },
+        "translation": "提交；递交",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国网申最后一步就是点 Submit。",
+          "explanation": "Yes — 'submit' is standard American English for handing in an application, form or report; it is slightly formal, and in casual talk Americans also say 'turn in', 'send in' or 'hand in'.",
           "evidence": [
-            "美国申请网站按钮写 Submit",
-            "submit your resume 是招聘页常句"
+            "Websites and HR portals use a 'Submit' button and phrases like 'submit your application'.",
+            "Students and workers casually say 'turn in' a paper or timesheet.",
+            "The same in American and British English."
           ]
         },
+        "terms": [
+          {
+            "term": "submit",
+            "chinese": "提交；递交",
+            "ipa": "/səbˈmɪt/",
+            "originalMeaning": "To formally give a document, application or piece of work to a person or system so it can be considered or processed. Slightly formal.",
+            "synonyms": [
+              "hand in",
+              "turn in",
+              "send in",
+              "file"
+            ],
+            "antonyms": [
+              "withdraw",
+              "retract"
+            ],
+            "examples": [
+              "Submit your timesheet by noon every Friday.",
+              "She submitted her short story to three magazines."
+            ],
+            "historicalEvolution": "From Latin 'submittere' (to lower, put under), from 'sub-' (under) and 'mittere' (to send). In the 1300s it meant to yield to authority; the sense 'to present something for judgment' grew from the idea of placing it under someone's consideration."
+          },
+          {
+            "term": "turn in",
+            "chinese": "上交；交上",
+            "ipa": "/ˌtɝn ˈɪn/",
+            "originalMeaning": "To hand in work or a document to the person in charge; the everyday American equivalent of 'submit'. Also informally means 'go to bed'.",
+            "synonyms": [
+              "hand in",
+              "submit",
+              "send in"
+            ],
+            "antonyms": [
+              "hold on to",
+              "keep"
+            ],
+            "examples": [
+              "Don't forget to turn in your laptop on your last day.",
+              "I turned in the report an hour before the deadline."
+            ],
+            "historicalEvolution": "'Turn' plus 'in' in the sense of handing over; American usage for giving in schoolwork and papers was established by the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "səb ˈmɪt",
-          "fastIpa": "səbˈmɪt",
-          "notes": "两音节，重音在第二音节 səbˈmɪt；首音节弱读 /səb/，双写 t 在过去式 submitted 里。"
+          "slowIpa": "/səb.ˈmɪt/",
+          "fastIpa": "/səbˈmɪt/",
+          "carefulSpeakerGuide": "Two syllables: sub-MIT. Stress the second syllable. The first syllable is weak 'sub' with a schwa; hold the b briefly before the m. 'mit' has a short 'i' as in 'sit', not 'meet'.",
+          "fastSpeechFeatures": [
+            "In 'submitted' the t flaps: /səbˈmɪɾəd/.",
+            "The b before m is unreleased: the lips close for b and open straight into m."
+          ],
+          "intonationAndChunking": "In 'subMIT your apPLIcation' the stresses are MIT and PLI; in 'hit SUBmit' as a button name, many speakers stress SUB.",
+          "keyDifference": "Stress the second syllable and keep the short 'i': sub-MIT, not 'SUB-meet'."
         },
-        "usageNotes": "海报标音 [sab'mɪt] 首音节应弱读，本卡按美式写 səbˈmɪt。submit 强调正式递交待审；随手交个东西用 hand in 或 turn in 更口语。"
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "submit",
+              "explanation": "Forms: submit, submits, submitted, submitting (double the t). Transitive: 'submit something (to someone)', 'submit an application for a job'. Intransitive sense 'yield': 'submit to authority'. Noun: 'submission'. Avoid 'submit up'; just 'submit'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a kitchen table at night clicks a button on her laptop to send off an online job application, a stack of printed papers beside her and a desk lamp on; medium shot with the screen blurred, warm lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səbˈmɪt/"
       }
     },
     {
       "id": "17",
       "word": "certificate",
       "chinese": "证书",
-      "ipa": "sɚˈtɪfɪkət",
+      "ipa": "/sɚˈtɪfɪkət/",
       "image": "vocab/job-onboarding/17.webp",
       "analysis": {
-        "sense": "An official document proving you completed a course or passed an exam.",
-        "definition": "An official document that proves a fact or achievement, such as completing training, passing an exam, or being born or married.",
-        "examples": [
-          "She earned a certificate in data analysis.",
-          "Bring your birth certificate to the appointment."
-        ],
-        "forms": [
-          "certificates"
-        ],
-        "wordFamily": [
-          {
-            "word": "certify",
-            "pos": "verb",
-            "chinese": "证明；认证"
-          },
-          {
-            "word": "certification",
-            "pos": "noun",
-            "chinese": "认证；资格证"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 certus（确定的）+ facere（做），本义是『使之确定』的文书，后来专指证明资格或事实的证书。",
-        "mnemonic": "cert（确定）+ ificate：把事情定准的文书，就是 certificate 证书。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'certificate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "行政和教育用语；birth certificate、certificate program 是美国固定说法。"
-        },
+        "translation": "证书；证明",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国出生证明叫 birth certificate，职业证书叫 certificate。",
+          "explanation": "Yes — 'certificate' is standard American English for an official document proving a fact or achievement; for professional credentials Americans often say 'certification' instead.",
           "evidence": [
-            "美国办护照要 birth certificate",
-            "certificate program 是美国社区大学项目"
+            "Common phrases: 'birth certificate', 'certificate of completion', 'gift certificate'.",
+            "For a professional qualification, Americans usually say 'certification' ('a PMP certification', 'CPR certification').",
+            "A 'certificate program' is a short course of study, below a degree."
           ]
         },
+        "terms": [
+          {
+            "term": "certificate",
+            "chinese": "证书；证明",
+            "ipa": "/sɚˈtɪfɪkət/",
+            "originalMeaning": "An official document stating that something is true, such as a birth, a completed course or a passed exam.",
+            "synonyms": [
+              "credential",
+              "diploma",
+              "certification",
+              "license"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You'll get a certificate when you finish the food safety course.",
+              "We needed her birth certificate to apply for her passport."
+            ],
+            "historicalEvolution": "From Medieval Latin 'certificatum' (something certified), from 'certificare' (to make certain), from 'certus' (sure) and 'facere' (to make). It entered English in the 1400s for a written attestation."
+          },
+          {
+            "term": "certificate of completion",
+            "chinese": "结业证书",
+            "ipa": "/sɚˈtɪfɪkət əv kəmˈpliʃən/",
+            "originalMeaning": "A document stating that someone has finished a course or training program, without implying a degree or license.",
+            "synonyms": [
+              "completion certificate",
+              "course certificate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Upload your certificate of completion to the HR portal.",
+              "The workshop gives you a certificate of completion, not a license."
+            ],
+            "historicalEvolution": "A modern administrative phrase that grew with continuing education and online training in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɚ ˈtɪ fɪ kət",
-          "fastIpa": "sɚˈtɪfɪkət",
-          "notes": "四音节，重音在第二音节 ˈtɪ；名词词尾读 /kət/，动词 certify 词尾读 /faɪ/，别混。"
+          "slowIpa": "/sɚ.ˈtɪ.fɪ.kət/",
+          "fastIpa": "/sɚˈtɪfɪkət/",
+          "carefulSpeakerGuide": "Four syllables: ser-TIF-i-kit. Stress TIF. The first syllable is an r-colored 'ser'. The ending is a weak 'kit' with a schwa, not 'kate'; 'kate' is the verb 'to certificate', rarely used.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: /sɚˈtɪfɪkəʔ/.",
+            "The third syllable is very short, close to /sɚˈtɪfkət/ in quick speech."
+          ],
+          "intonationAndChunking": "In 'BIRTH certificate' and 'GIFT certificate' the first word takes the main stress; alone, stress TIF.",
+          "keyDifference": "Stress the second syllable and end with a weak 'kit': ser-TIF-i-kit, not 'SER-ti-fi-kate'."
         },
-        "usageNotes": "⚠️ 海报标音 [ser'trfɪkət] 把 /tɪ/ 写成了 tr，本卡订正为 sɚˈtɪfɪkət。certificate 是证书文件本身；certification 偏指认证过程或资格体系，如 PMP certification。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "certificate",
+              "explanation": "Plural 'certificates'. Patterns: 'a certificate in something' (a field of study), 'a certificate of something' (completion, authenticity), 'earn/receive/issue a certificate'. Related: 'certify' (verb), 'certified' (adjective: 'a certified electrician'), 'certification' (the process or professional credential)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling employee holds up a framed certificate at her desk while a coworker claps beside her in a bright office; medium shot, the certificate's printing blurred and unreadable, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɚˈtɪfɪkət/"
       }
     },
     {
       "id": "18",
       "word": "resume",
       "chinese": "简历",
-      "ipa": "ˈrɛzəˌmeɪ",
+      "ipa": "/ˈrɛzəmeɪ/",
       "image": "vocab/job-onboarding/18.webp",
       "analysis": {
-        "sense": "A one- or two-page document summarizing your work history and skills for a job.",
-        "definition": "A brief document that summarizes a job candidate's education, work experience, and skills, sent to employers when applying for a job.",
-        "examples": [
-          "Tailor your resume for each job.",
-          "She sent her resume to three companies."
-        ],
-        "forms": [
-          "resumes"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 résumé（摘要），来自 résumer（概括）；把职业经历『概括』成一页纸，就是简历。美式拼写常去掉法语重音符号。",
-        "mnemonic": "把经历概括成一页，就是 resume 简历。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'resume' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "求职通用词；resume builder、tailor your resume 是美国固定说法。"
-        },
+        "translation": "简历",
         "americanEnglish": {
           "status": "american",
-          "explanation": "求职简历义是美式标志词；英式求职文件叫 CV，而 CV 在美国学术界指更长的学术履历。",
+          "explanation": "Yes — 'resume' (also spelled 'résumé') is the American word for the short document listing your work history and skills; British English calls it a 'CV', which in the US means a long academic or medical career record.",
           "evidence": [
-            "美国招聘页写 upload your resume",
-            "resume writing 是美国求职服务行业"
+            "American job ads say 'send your resume and cover letter'.",
+            "In the US a 'CV' is for academia, research and medicine; ordinary job seekers use a resume.",
+            "Spelled 'resume', 'résumé' or 'resumé' in American writing; all are accepted, and the plain spelling is most common online."
           ]
         },
+        "terms": [
+          {
+            "term": "resume",
+            "chinese": "简历",
+            "ipa": "/ˈrɛzəˌmeɪ/",
+            "originalMeaning": "A brief document, usually one or two pages, summarizing a job seeker's work experience, education and skills.",
+            "synonyms": [
+              "CV",
+              "curriculum vitae",
+              "work history"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Keep your resume to one page if you have less than ten years of experience.",
+              "Two people at the career fair asked for a copy of my resume."
+            ],
+            "historicalEvolution": "From French 'résumé' (summary), past participle of 'résumer' (to sum up), from Latin 'resumere' (to take up again). English borrowed it in the 1800s for a summary; the sense 'a summary of one's career' became established in American English by the mid-20th century."
+          },
+          {
+            "term": "update your resume",
+            "chinese": "更新简历",
+            "ipa": "/ˌʌpˈdeɪt jɚ ˈrɛzəˌmeɪ/",
+            "originalMeaning": "To add recent jobs, skills and accomplishments to your resume, often as a first step in a job search.",
+            "synonyms": [
+              "refresh your resume",
+              "revise your resume"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Rumors of layoffs had everyone quietly updating their resumes.",
+              "Update your resume after every big project while the details are fresh."
+            ],
+            "historicalEvolution": "A modern collocation pairing 'update' (a 20th-century American verb, to bring up to date) with 'resume'."
+          },
+          {
+            "term": "tailor your resume",
+            "chinese": "针对性修改简历",
+            "ipa": "/ˈteɪlɚ jɚ ˈrɛzəˌmeɪ/",
+            "originalMeaning": "To adjust your resume to match a specific job's requirements, emphasizing the most relevant experience.",
+            "synonyms": [
+              "customize your resume",
+              "target your resume"
+            ],
+            "antonyms": [
+              "send a generic resume"
+            ],
+            "examples": [
+              "Tailor your resume to each job instead of sending the same version everywhere.",
+              "She tailored her resume to highlight her data skills for the analyst role."
+            ],
+            "historicalEvolution": "Uses 'tailor' in its figurative sense 'to adapt for a purpose', from a tailor fitting clothes to a person, a figurative use common since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛ zə ˌmeɪ",
-          "fastIpa": "ˈrɛzəˌmeɪ",
-          "notes": "名词三音节，主重音在第一音节 ˈrɛ，词尾有次重音 ˌmeɪ；和动词 resume（继续）读音完全不同。"
+          "slowIpa": "/ˈrɛ.zə.ˌmeɪ/",
+          "fastIpa": "/ˈrɛzəmeɪ/",
+          "carefulSpeakerGuide": "Three syllables: REZ-uh-may. Main stress on REZ, light secondary on 'may'. The s is voiced as /z/. This noun is different from the verb 'resume' (ri-ZOOM, to start again), so the 'may' ending is what tells them apart.",
+          "fastSpeechFeatures": [
+            "The middle vowel is a quick schwa: /ˈrɛzəmeɪ/.",
+            "In 'my resume' the r of the word follows the vowel smoothly: /maɪ ˈrɛzəmeɪ/."
+          ],
+          "intonationAndChunking": "In 'SEND me your REZumé' the stresses are SEND and REZ; in 'upDATE your REZumé', DATE and REZ.",
+          "keyDifference": "Say REZ-uh-may for the document; ri-ZOOM is the verb 'to continue'."
         },
-        "usageNotes": "⚠️ 海报标音 ['rezemet] 词尾失真，本卡订正为 ˈrɛzəˌmeɪ。在美国求职投的是 resume（1–2 页）；⚠️ 动词 resume 读 rɪˈzum，意思是『继续、恢复』，和简历同形不同音。概括性的摘要本身是 summary，resume 专指求职用的那份文件。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "resume",
+              "explanation": "Plural 'resumes'. Patterns: 'send/submit a resume', 'on your resume' (preposition 'on': 'List the course on your resume'), 'a resume for a job'. Homograph: the verb 'resume' /rɪˈzum/ means to continue ('The meeting will resume at two'). Context or the spelling 'résumé' shows which is meant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a career fair table, a recruiter scans a one-page printed resume while a nervous graduate in a navy blazer waits across the table; medium shot, the page's text blurred and unreadable, bright indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛzəmeɪ/"
       }
     },
     {
       "id": "19",
       "word": "agreement",
       "chinese": "协议",
-      "ipa": "əˈɡrimənt",
+      "ipa": "/əˈɡrimənt/",
       "image": "vocab/job-onboarding/19.webp",
       "analysis": {
-        "sense": "An arrangement or understanding between two or more parties.",
-        "definition": "A formal or informal understanding between parties about what each will do, sometimes written and signed, such as a rental or confidentiality agreement.",
-        "examples": [
-          "Both sides signed the agreement.",
-          "We reached an agreement on the salary."
-        ],
-        "forms": [
-          "agreements"
-        ],
-        "wordFamily": [
-          {
-            "word": "agree",
-            "pos": "verb",
-            "chinese": "同意"
-          },
-          {
-            "word": "agreeable",
-            "pos": "adjective",
-            "chinese": "令人愉快的；可接受的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 agree（同意，来自拉丁语 ad- 向 + gratus 令人愉快的，经法语进入英语）+ -ment 名词后缀；双方都『乐意接受』的安排，就是协议。",
-        "mnemonic": "agree（同意）+ -ment：双方同意下来的安排，就是 agreement 协议。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'agreement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和法律通用词；sign an agreement、reach an agreement、NDA 保密协议是固定说法。"
-        },
+        "translation": "协议；协定",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国租房、入职保密文件都叫 agreement。",
+          "explanation": "Yes — 'agreement' is standard American English for an arrangement between parties, written or not; in onboarding Americans sign agreements such as an NDA or an arbitration agreement.",
           "evidence": [
-            "美国入职常签 confidentiality agreement",
-            "rental agreement 是美国租房文件"
+            "US new hires commonly sign a 'confidentiality agreement' or 'non-disclosure agreement (NDA)'.",
+            "Common phrases: 'reach an agreement', 'sign an agreement', 'in agreement'.",
+            "'Agreement' is often less formal than 'contract', though many legal agreements are contracts."
           ]
         },
+        "terms": [
+          {
+            "term": "agreement",
+            "chinese": "协议；协定",
+            "ipa": "/əˈɡrimənt/",
+            "originalMeaning": "An arrangement between two or more parties about what each will do, often written and signed; also the state of sharing the same opinion.",
+            "synonyms": [
+              "deal",
+              "arrangement",
+              "contract",
+              "understanding"
+            ],
+            "antonyms": [
+              "disagreement",
+              "dispute"
+            ],
+            "examples": [
+              "Read the agreement carefully before you sign it.",
+              "After hours of talks, the two sides finally reached an agreement."
+            ],
+            "historicalEvolution": "From Old French 'agrément', from 'agréer' (to please, consent), from 'à gré' (to one's liking), from Latin 'gratum' (pleasing). It appeared in English in the 1400s for the act of agreeing and soon for a mutual arrangement."
+          },
+          {
+            "term": "non-disclosure agreement",
+            "chinese": "保密协议",
+            "ipa": "/ˌnɑndɪsˈkloʊʒɚ əˌɡrimənt/",
+            "originalMeaning": "A legal agreement in which someone promises not to share an organization's confidential information; usually called an 'NDA'.",
+            "synonyms": [
+              "NDA",
+              "confidentiality agreement"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We had to sign a non-disclosure agreement before seeing the new product.",
+              "Her NDA means she can't talk about the project until it launches."
+            ],
+            "historicalEvolution": "A late 20th-century American legal term, from 'non-' (not) and 'disclosure' (revealing information); the abbreviation NDA is now common in everyday business talk."
+          },
+          {
+            "term": "reach an agreement",
+            "chinese": "达成协议",
+            "ipa": "/ˈritʃ ən əˈɡrimənt/",
+            "originalMeaning": "To come to a decision that all sides accept after discussion or negotiation; common in news and business.",
+            "synonyms": [
+              "come to an agreement",
+              "strike a deal",
+              "settle"
+            ],
+            "antonyms": [
+              "reach a stalemate",
+              "break off talks"
+            ],
+            "examples": [
+              "The union and the hospital reached an agreement late Sunday night.",
+              "We couldn't reach an agreement on the price, so I walked away."
+            ],
+            "historicalEvolution": "A standard collocation using 'reach' in its figurative sense of arriving at a goal, common in English since the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈɡri mənt",
-          "fastIpa": "əˈɡrimənt",
-          "notes": "三音节，重音在第二音节 ˈɡri；首尾音节弱读，别把 a 读成 /æ/。"
+          "slowIpa": "/ə.ˈɡri.mənt/",
+          "fastIpa": "/əˈɡrimənt/",
+          "carefulSpeakerGuide": "Three syllables: uh-GREE-ment. Stress GREE. The first syllable is a weak schwa. 'gr' is a tight cluster with an American r, the vowel is a long 'ee', and the end is a weak 'ment'.",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop or unreleased: /əˈɡrimənʔ/.",
+            "In 'an agreement' the n links: /ənəˈɡrimənt/."
+          ],
+          "intonationAndChunking": "In 'SIGN the aGREEment' and 'reach an aGREEment', stress GREE.",
+          "keyDifference": "Reduce the first syllable to a quick 'uh' and stress GREE: uh-GREE-ment, not 'A-gree-ment'."
         },
-        "usageNotes": "海报标音 [ə'ɡri:ment] 方向对，本卡按美式写 əˈɡrimənt。agreement 比 contract 宽泛，可以是口头约定；contract 强调法律约束力。保密协议在美国常缩写为 NDA。"
+        "grammar": {
+          "structure": "Countable noun (an arrangement); uncountable noun (shared opinion)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "agreement",
+              "explanation": "Plural 'agreements'. Patterns: 'an agreement with someone', 'an agreement on/about something', 'an agreement to do something', 'sign/reach/break an agreement'. Uncountable in 'be in agreement' (to agree). Verb: 'agree (with someone, on something, to do something)'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a new employee signs a printed agreement with a pen at a conference table while an HR representative points to the signature line; close-medium shot, document text blurred and unreadable, soft natural office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈɡrimənt/"
       }
     },
     {
       "id": "20",
       "word": "contract",
       "chinese": "合同",
-      "ipa": "ˈkɑnˌtrækt",
+      "ipa": "/ˈkɑntrækt/",
       "image": "vocab/job-onboarding/20.webp",
       "analysis": {
-        "sense": "A formal written agreement that is legally binding.",
-        "definition": "A formal agreement between two or more parties, usually written and signed, that creates legal obligations for each side.",
-        "examples": [
-          "Read the contract carefully before you sign it.",
-          "Her contract runs through next June."
-        ],
-        "forms": [
-          "contracts"
-        ],
-        "wordFamily": [
-          {
-            "word": "contractor",
-            "pos": "noun",
-            "chinese": "承包商；合同工"
-          },
-          {
-            "word": "contractual",
-            "pos": "adjective",
-            "chinese": "合同的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "contrast"
-        ],
-        "history": "源自拉丁语 contrahere（拉到一起、订约），con- 一起 + trahere 拉；把双方『拉到一起』绑定的，就是合同。",
-        "mnemonic": "con（一起）+ tract（拉）：把双方拉到一起绑住，就是 contract 合同。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about starting a new job showing the English word 'contract' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "法律和职场正式用语；sign a contract、contract terms、under contract 都是固定搭配。"
-        },
+        "translation": "合同",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国租房、入职、签约都用 contract。",
+          "explanation": "Yes — 'contract' is standard American English for a legally binding written agreement; note that most US jobs are 'at-will' with an offer letter rather than a formal employment contract, and 'contract work' means temporary, non-employee work.",
           "evidence": [
-            "美国租房要签 lease contract",
-            "independent contractor 是美国税务身份说法"
+            "Common phrases: 'sign a contract', 'under contract', 'break a contract', 'renew a contract'.",
+            "In US hiring, a 'contract position' or 'contractor' is temporary and paid without regular benefits.",
+            "Executives, athletes, teachers and union members are the typical Americans with employment contracts."
           ]
         },
+        "terms": [
+          {
+            "term": "contract",
+            "chinese": "合同；契约",
+            "ipa": "/ˈkɑnˌtrækt/",
+            "originalMeaning": "A formal agreement, usually written and signed, that creates obligations enforceable by law, such as for employment, a sale or a lease.",
+            "synonyms": [
+              "agreement",
+              "deal",
+              "pact",
+              "lease"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The landlord wants a two-year contract this time.",
+              "She signed a three-year contract with a publisher."
+            ],
+            "historicalEvolution": "From Old French 'contract', from Latin 'contractus' (an agreement), from 'contrahere' (to draw together, to make a bargain), from 'com-' (together) and 'trahere' (to draw). It entered English in the 1300s as a legal term."
+          },
+          {
+            "term": "sign a contract",
+            "chinese": "签合同",
+            "ipa": "/ˈsaɪn ə ˈkɑnˌtrækt/",
+            "originalMeaning": "To put your signature on a contract and so legally accept its terms.",
+            "synonyms": [
+              "sign on",
+              "enter into a contract",
+              "put pen to paper"
+            ],
+            "antonyms": [
+              "break a contract",
+              "terminate a contract"
+            ],
+            "examples": [
+              "Don't sign a contract you haven't read all the way through.",
+              "The team signed the pitcher to a four-year contract."
+            ],
+            "historicalEvolution": "A standard pairing of 'sign' (from Latin 'signare', to mark) with 'contract'."
+          },
+          {
+            "term": "under contract",
+            "chinese": "签约中；受合同约束",
+            "ipa": "/ˈʌndɚ ˈkɑnˌtrækt/",
+            "originalMeaning": "Bound by a contract that is currently in effect; used for workers, athletes, and houses with an accepted offer.",
+            "synonyms": [
+              "signed",
+              "bound by contract",
+              "pending sale"
+            ],
+            "antonyms": [
+              "free agent",
+              "on the market"
+            ],
+            "examples": [
+              "He's under contract with his current employer until June.",
+              "The house went under contract two days after it was listed."
+            ],
+            "historicalEvolution": "Uses 'under' in its sense 'subject to, bound by', as in 'under oath'; the real-estate use is especially American."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑn ˌtrækt",
-          "fastIpa": "ˈkɑnˌtrækt",
-          "notes": "名词主重音在第一音节、第二音节次重音 ˈkɑnˌtrækt；动词 contract（收缩、订约）重音移到第二音节 kənˈtrækt。"
+          "slowIpa": "/ˈkɑn.ˌtrækt/",
+          "fastIpa": "/ˈkɑntrækt/",
+          "carefulSpeakerGuide": "Two syllables: KAHN-trakt. The noun is stressed on the first syllable, with an open American 'ah'. The verb 'contract' (to shrink, to catch an illness) is stressed on the second: kun-TRAKT. End with 'kt' and do not add a vowel.",
+          "fastSpeechFeatures": [
+            "The final 'ct' is often reduced: the k is unreleased and the t is light or dropped before a consonant.",
+            "'tr' sounds close to 'chr' in natural speech: /ˈkɑnˌtʃrækt/."
+          ],
+          "intonationAndChunking": "In 'SIGN a CONtract' the stresses are SIGN and CON; in 'UNder CONtract', UN and CON.",
+          "keyDifference": "Stress the noun on the first syllable, KAHN-trakt, and finish the final consonants without a vowel."
         },
-        "usageNotes": "⚠️ 海报标音 ['kuntreekt] 元音多处失真，本卡按美式写 ˈkɑnˌtrækt。⚠️ 名词『合同』重音在前，动词『收缩』重音在后；别和 contrast（对比）听混，两词只差中间一个音。"
+        "grammar": {
+          "structure": "Countable noun; also verb (different stress)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "contract",
+              "explanation": "Plural 'contracts'. Patterns: 'a contract with someone', 'a contract for services', 'sign/break/renew a contract', 'under contract', 'on contract' (working as a contractor). Person: 'contractor'. The verb (stressed on the second syllable) means to shrink or to catch a disease; 'contract with' (to hire under contract) is formal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two businesspeople at a polished table, one signing the last page of a thick printed contract while the other waits with a pen, glasses of water nearby; close-medium shot, text blurred and unreadable, soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑntrækt/"
       }
     }
   ]

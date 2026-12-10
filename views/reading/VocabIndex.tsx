@@ -134,8 +134,8 @@ export function VocabIndex({
             一个主题，一组词。
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-500 sm:text-base">
-            Words that belong together, learned together — each with its picture, its register, and the full
-            analysis on the back of its card.
+            Words that belong together, learned together — each opens in the same lesson as a RedNote line, with
+            its picture, its sound and its full analysis.
           </p>
         </header>
 

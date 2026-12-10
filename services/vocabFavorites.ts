@@ -1,60 +1,93 @@
-import type { SentenceData, StoredItem, VocabCard } from '../types';
+import type { SentenceAnalysis, SentenceData, StoredItem, VocabCard } from '../types';
 import { SRSAlgorithm } from './srsAlgorithm';
-import type { VocabTheme, VocabWord } from './vocabCatalog';
+import type { VocabWord } from './vocabCatalog';
 
 /**
  * A themed-vocabulary word favorited into the learner's Notebook. A favorite is an ordinary notebook card —
- * a vocab item, as every saved word is — born with the catalog word's picture and its detailed analysis
- * (data.wordAnalysis), so the card opens on the same sections the word card's back shows. It enters the
- * Notebook and Today's word queue by the one rule both already use (a live word or phrase item), under its
- * own FSRS schedule: no queue of its own was built for it. What ties it back to its catalog word is
+ * a vocab item, as every saved word is — born with the catalog word's picture and the word card fields its
+ * detailed analysis gives (the word's own term in the sentence-lesson contract: its definition, synonyms,
+ * antonyms, examples and history). It enters the Notebook and Today's word queue by the one rule both already
+ * use (a live word or phrase item), under its own FSRS schedule. What ties it back to its catalog word is
  * data.vocabFavoriteOf, the word's catalog id; the card's own id is that id behind a 'vocab-favorite:'
  * prefix — never a catalog prefix, so the word's theme progress record (vocab-word:<id>, a sentence item)
  * never claims it, and reviewing the card never touches that record. Being derived from the word, two
  * devices favoriting the same word offline save the one card, not two. Taking the favorite away deletes
- * only the card (with the delete's undo).
- *
- * The word's first example can be favorited too, into the Sentences tab: see the example favorites at
- * the foot of this file, a saved sentence under the same discipline (a deterministic id, one marker
- * field, no catalog fields).
+ * only the card (with the delete's undo). The theme's list favorites from the catalog word; the lesson, from
+ * the word's progress record, which carries the same analysis, picture and source.
  */
+
+/** Where a themed word comes from, as its lesson and its favorite say it ('主题词汇 · 衣服部件'). */
+export const vocabWordSource = (themeName: string): string => `主题词汇 · ${themeName}`;
 
 /** A favorite's item id: its catalog word's id behind a prefix no catalog progress record uses. */
 export const vocabFavoriteItemId = (catalogWordId: string): string => `vocab-favorite:${catalogWordId}`;
 
-/** Where a favorite came from, as the card's sense label and source marker say it ('主题词汇 · 衣服部件'). */
-export const vocabFavoriteSource = (theme: VocabTheme): string => `主题词汇 · ${theme.theme}`;
+/** What a vocab favorite is made from. */
+export interface VocabFavoriteDraft {
+  catalogWordId: string;
+  word: string;
+  chinese: string;
+  ipa: string;
+  /** Where it came from ('主题词汇 · 衣服部件'), as the card's sense label and source marker. */
+  source: string;
+  analysis: SentenceAnalysis;
+  imageUrl: string;
+}
+
+/** The draft of a catalog word, for the bookmark on its theme's list. */
+export function vocabFavoriteDraft(word: VocabWord): VocabFavoriteDraft {
+  return {
+    catalogWordId: word.id,
+    word: word.word,
+    // The analysis's gloss of the word's own term, as the lesson's draft takes it, so either surface saves the same card.
+    chinese: word.analysis.terms[0]?.chinese || word.chinese,
+    ipa: word.ipa,
+    source: vocabWordSource(word.themeName),
+    analysis: word.analysis,
+    imageUrl: `/${word.image}`,
+  };
+}
+
+/** The draft of the word a lesson shows, from its progress record's data; null for anything else. */
+export function vocabFavoriteDraftFromRecord(data: SentenceData): VocabFavoriteDraft | null {
+  if (data.catalogKind !== 'vocab' || !data.catalogSentenceId || !data.analysis?.pronunciation || !data.imageUrl) return null;
+  return {
+    catalogWordId: data.catalogSentenceId,
+    word: data.text,
+    chinese: data.analysis.terms[0]?.chinese || data.analysis.translation,
+    ipa: data.analysis.pronunciation.fastIpa,
+    source: data.sourceSense ?? '',
+    analysis: data.analysis,
+    imageUrl: data.imageUrl,
+  };
+}
 
 /** A new favorite of a themed-vocabulary word, before its first review. */
 export function createVocabFavoriteItem(
-  theme: VocabTheme,
-  word: VocabWord,
+  draft: VocabFavoriteDraft,
   savedAt: number = Date.now(),
 ): StoredItem {
-  const id = vocabFavoriteItemId(word.id);
-  const source = vocabFavoriteSource(theme);
-  const { analysis } = word;
+  const id = vocabFavoriteItemId(draft.catalogWordId);
+  const { analysis } = draft;
+  const term = analysis.terms.find(entry => entry.term.toLowerCase() === draft.word.toLowerCase()) ?? analysis.terms[0];
   const data: VocabCard = {
     id,
-    word: word.word,
-    sense: source,
-    chinese: word.chinese,
-    ipa: word.ipa,
-    definition: analysis.definition,
-    forms: analysis.forms,
-    wordFamily: analysis.wordFamily,
-    synonyms: analysis.synonyms,
-    antonyms: analysis.antonyms,
-    confusables: analysis.confusables,
-    examples: analysis.examples,
-    history: analysis.history,
-    register: `${analysis.register.level} — ${analysis.register.explanation}`,
-    mnemonic: analysis.mnemonic,
+    word: draft.word,
+    sense: draft.source,
+    chinese: draft.chinese,
+    ipa: draft.ipa,
+    definition: term?.originalMeaning ?? '',
+    synonyms: term?.synonyms ?? [],
+    antonyms: term?.antonyms ?? [],
+    confusables: [],
+    examples: term?.examples ?? [],
+    history: term?.historicalEvolution ?? '',
+    register: '',
+    mnemonic: '',
     imagePrompt: analysis.imagePrompt,
-    imageUrl: `/${word.image}`,
-    vocabFavoriteOf: word.id,
-    vocabFavoriteSource: source,
-    wordAnalysis: analysis,
+    imageUrl: draft.imageUrl,
+    vocabFavoriteOf: draft.catalogWordId,
+    vocabFavoriteSource: draft.source,
   };
   return {
     type: 'vocab',
@@ -77,67 +110,6 @@ export function indexVocabFavorites(items: readonly StoredItem[]): ReadonlyMap<s
   for (const item of items) {
     if (!isVocabFavoriteItem(item)) continue;
     const catalogWordId = (item.data as VocabCard).vocabFavoriteOf as string;
-    if (!index.has(catalogWordId)) index.set(catalogWordId, item);
-  }
-  return index;
-}
-
-/**
- * A themed word's first example, favorited into the Sentences tab from the word card's back — the
- * sentence counterpart of the word favorite above. A native word card's example is saved through
- * makeSentenceStoredItem under a fresh random id, with the card's saved check done by text; a catalog
- * word needs its favorite to be findable again by the word, so this one takes the catalog favorites'
- * shape instead (services/catalogFavorites.ts): a user-owned sentence under a deterministic id, its
- * source the word and the theme's label, and one marker field, data.vocabExampleFavoriteOf, tying it
- * back to its catalog word. It carries none of the catalog fields, so the Sentences tab's saved queue
- * and Today's loop take it as any saved sentence (isOwnSentence), under its own FSRS schedule, and the
- * word's theme progress record (vocab-word:<id>) never claims it. Born with no analysis, it is one of
- * the saved sentences the Mac's enrichment cycle picks out of the corpus export (every live,
- * unarchived sentence item whose analysis is incomplete), so the cycle writes its analysis and image
- * as it does any saved sentence's. Only the first example is favorited: the word's other example stays
- * on the card, as the learner's one-sentence-per-word rule has it. Taking the favorite away deletes
- * only this item (with the delete's undo); the word favorite and the progress record are untouched.
- */
-
-/** An example favorite's item id: its catalog word's id behind a prefix of its own. */
-export const vocabExampleFavoriteItemId = (catalogWordId: string): string =>
-  `vocab-example-favorite:${catalogWordId}`;
-
-/** A new favorite of a themed word's first example, before its first review. */
-export function createVocabExampleFavoriteItem(
-  theme: VocabTheme,
-  word: VocabWord,
-  savedAt: number = Date.now(),
-): StoredItem {
-  const id = vocabExampleFavoriteItemId(word.id);
-  const data: SentenceData = {
-    id,
-    text: word.analysis.examples[0],
-    sourceWord: word.word,
-    sourceSense: vocabFavoriteSource(theme),
-    vocabExampleFavoriteOf: word.id,
-  };
-  return {
-    type: 'sentence',
-    data,
-    savedAt,
-    srs: SRSAlgorithm.createNew(id, 'sentence'),
-  };
-}
-
-/** Whether an item is a live vocab example favorite: a saved sentence the marker field ties to a catalog word, not deleted. */
-export function isVocabExampleFavoriteItem(item: StoredItem): boolean {
-  if (item.type !== 'sentence' || item.isDeleted) return false;
-  const favoriteOf = (item.data as SentenceData).vocabExampleFavoriteOf;
-  return typeof favoriteOf === 'string' && favoriteOf.length > 0;
-}
-
-/** The learner's vocab example favorites, by the catalog id of the word each was favorited from. */
-export function indexVocabExampleFavorites(items: readonly StoredItem[]): ReadonlyMap<string, StoredItem> {
-  const index = new Map<string, StoredItem>();
-  for (const item of items) {
-    if (!isVocabExampleFavoriteItem(item)) continue;
-    const catalogWordId = (item.data as SentenceData).vocabExampleFavoriteOf as string;
     if (!index.has(catalogWordId)) index.set(catalogWordId, item);
   }
   return index;

@@ -10,1145 +10,1601 @@
   "words": [
     {
       "analysis": {
+        "translation": "精明的；精于算计的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'shrewd' is natural educated American English for sharp, practical judgment, often with a hint of self-interest; it is more often admiring than insulting.",
           "evidence": [
-            "美国职场与商业报道的高频词，如 a shrewd investor、a shrewd negotiator",
-            "美式发音词头是 /ʃr/ 连读，美式词典标 ʃrud"
-          ],
-          "explanation": "美英通用；本卡按美式读法 ʃrud 收录，海报 IPA 漏掉了词头的 ʃ 音。",
-          "status": "shared"
+            "Business news praises 'a shrewd investor', 'a shrewd negotiator' or 'a shrewd move'.",
+            "It is mildly formal; in casual speech Americans might say 'sharp', 'savvy' or 'smart'.",
+            "Unlike 'cunning' or 'devious', it does not by itself accuse someone of dishonesty."
+          ]
         },
-        "antonyms": [
-          "naive",
-          "gullible",
-          "dull"
-        ],
-        "confusables": [
-          "screwed"
-        ],
-        "definition": "Having sharp judgment about people and situations, and using that judgment skillfully — often to gain an advantage over others.",
-        "examples": [
-          "He's a shrewd negotiator who never shows his hand too early.",
-          "That was a shrewd move — she sold the stock right before it dropped."
-        ],
-        "forms": [
-          "shrewder",
-          "shrewdest"
-        ],
-        "history": "来自中古英语 shrew（鼩鼱，也指泼妇、危险人物），shrewd 最早是『危险的、恶毒的』，后来语义软化为『精明的』——从『不好惹』变成『脑子快、会算计』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Shrewd' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "shrewd 里有个 shrew（鼩鼱）：小动物看着不起眼，却机灵又不好惹——精明的人就是这种『不好惹的机灵』。",
-        "pronunciation": {
-          "fastIpa": "ʃrud",
-          "notes": "只有一个音节；词头 ʃr 连读，别读成『什鲁德』两个音节；海报 IPA 漏了开头的 ʃ。",
-          "slowIpa": "ʃ rud"
-        },
-        "register": {
-          "explanation": "中性偏褒的常用词，职场和商业语境里夸人精明能干时很常见；是否带贬义看上下文。",
-          "level": "中性"
-        },
-        "sense": "Sharp, clever, and good at judging situations — with a hint of calculating self-interest underneath.",
-        "synonyms": [
-          "astute",
-          "savvy"
-        ],
-        "usageNotes": "注意：在『腹黑』语境里 shrewd 指心机深、会算计，但日常美语里它多为褒义（精明干练，如 a shrewd businessman），单独用它骂人腹黑并不成立，要靠上下文带出贬义。",
-        "wordFamily": [
+        "terms": [
           {
-            "word": "shrewdness",
-            "pos": "noun",
-            "chinese": "精明"
+            "term": "shrewd",
+            "chinese": "精明的；敏锐的",
+            "ipa": "/ʃrud/",
+            "originalMeaning": "Having sharp, practical judgment about people and situations, and using it to one's own advantage; usually admiring, sometimes implying calculation.",
+            "synonyms": [
+              "astute",
+              "savvy",
+              "sharp",
+              "canny"
+            ],
+            "antonyms": [
+              "naive",
+              "gullible",
+              "foolish"
+            ],
+            "examples": [
+              "Buying that building before the neighborhood took off was a shrewd move.",
+              "She's a shrewd judge of character and can tell within minutes when someone is bluffing."
+            ],
+            "historicalEvolution": "From Middle English 'shrewed', 'wicked, malicious', from 'shrew' (an evil person, also the small animal once thought venomous). Over the 16th and 17th centuries the sense softened through 'cunning' to 'clever and astute'."
           },
           {
-            "word": "shrewdly",
-            "pos": "adverb",
-            "chinese": "精明地"
+            "term": "shrewd negotiator",
+            "chinese": "精明的谈判者",
+            "ipa": "/ˈʃrud nəˈɡoʊʃiˌeɪtɚ/",
+            "originalMeaning": "Someone skilled at getting good terms in a deal by reading the other side and knowing when to push or wait.",
+            "synonyms": [
+              "tough negotiator",
+              "hard bargainer"
+            ],
+            "antonyms": [
+              "pushover"
+            ],
+            "examples": [
+              "My grandmother was a shrewd negotiator who never paid sticker price for anything.",
+              "The new agent is a shrewd negotiator, and she got the team a much better contract."
+            ],
+            "historicalEvolution": "A common modern collocation in business writing, pairing 'shrewd' in its admiring sense with 'negotiator' (from Latin 'negotiari', to do business)."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ʃrud/",
+          "fastIpa": "/ʃrud/",
+          "carefulSpeakerGuide": "SHROOD: one syllable. Go straight from 'sh' into a rounded r, then the long 'oo' of 'food', and end with a voiced d.",
+          "fastSpeechFeatures": [
+            "Lips stay rounded from 'sh' through r, so the cluster sounds smooth: /ʃɹu/.",
+            "Before a consonant, the final d is unreleased: 'shrewd move'."
+          ],
+          "intonationAndChunking": "a SHREWD MOVE ↘ / a SHREWD BUSinesswoman: adjective and noun both stressed, the noun slightly stronger.",
+          "keyDifference": "Don't insert a vowel between sh and r ('shu-rood'); blend them into one cluster."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "shrewd",
+              "explanation": "Gradable: 'shrewder', 'shrewdest' or 'more shrewd'. Used before nouns ('a shrewd decision') and after linking verbs ('She was shrewd about money'). Adverb: shrewdly; noun: shrewdness. Common pattern: 'shrewd about / in something'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a confident older businesswoman across a conference table, leaning back slightly with a small knowing smile as a younger man slides a contract toward her, city view through windows, soft daylight; the paper shows no readable text; no letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ʃrud/"
       },
       "chinese": "精明的",
       "id": "01",
       "image": "vocab/scheming-people/01.webp",
-      "ipa": "ʃrud",
+      "ipa": "/ʃrud/",
       "word": "shrewd"
     },
     {
       "analysis": {
+        "translation": "诡计多端的；耍心机的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'scheming' is natural American English for someone who secretly plots to get what they want; it is clearly negative and common in reviews of TV villains and in gossip.",
           "evidence": [
-            "美国新闻与日常对话里形容暗中搞阴谋的常用词，如 a scheming coworker",
-            "美剧职场与家庭剧里高频出现的贬义形容词"
-          ],
-          "explanation": "美英通用，形容人暗中谋划时两地都用 scheming。",
-          "status": "shared"
+            "TV and book reviews describe 'a scheming stepmother' or 'scheming politicians'.",
+            "Note that 'scheme' alone is negative in American English ('a scheme to defraud'), while in British English it can be a neutral plan ('a pension scheme').",
+            "Casual alternatives include 'sneaky' and 'conniving'."
+          ]
         },
-        "antonyms": [
-          "honest",
-          "straightforward",
-          "open"
-        ],
-        "confusables": [
-          "skimming",
-          "scheme"
-        ],
-        "definition": "Making secret and dishonest plans to get what you want, especially plans that harm or outsmart other people.",
-        "examples": [
-          "I don't trust his scheming — he's always plotting something behind our backs.",
-          "The scheming advisor quietly turned the two partners against each other."
-        ],
-        "forms": [
-          "schemingly"
-        ],
-        "history": "scheme 源自希腊语 schema（形状、方案），经拉丁语进入英语，本义是中性的『计划、方案』；但派生出的形容词 scheming 几乎只用于暗中算计的坏计划，褒贬就此分家。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scheming' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "scheme 是『方案』，scheming 就是整天在脑子里排『对付你的方案』——满脑子小算盘的人。",
-        "pronunciation": {
-          "fastIpa": "ˈskimɪŋ",
-          "notes": "重音在第一音节；sch- 读 /sk/ 不读 /ʃ/；海报把词尾写成 miñ，本卡按标准美式 IPA 重标为 mɪŋ。",
-          "slowIpa": "ˈski mɪŋ"
-        },
-        "register": {
-          "explanation": "口语书面都可用，贬义明确；是本组词里形容『腹黑』最直接的一个。",
-          "level": "中性"
-        },
-        "sense": "Always secretly planning and plotting to gain an advantage, usually at someone else's expense.",
-        "synonyms": [
-          "plotting",
-          "conniving",
-          "calculating"
-        ],
-        "usageNotes": "区分：scheme 单独作名词可以是中性的『计划』（a marketing scheme），但 scheming 作形容词几乎总是贬义；说某人 scheming 就是指控他在背后搞小动作。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "阴谋；计划",
-            "pos": "noun",
-            "word": "scheme"
+            "term": "scheming",
+            "chinese": "诡计多端的；耍心机的",
+            "ipa": "/ˈskimɪŋ/",
+            "originalMeaning": "Habitually making secret, dishonest plans to gain an advantage, usually at other people's expense.",
+            "synonyms": [
+              "conniving",
+              "plotting",
+              "calculating",
+              "devious"
+            ],
+            "antonyms": [
+              "straightforward",
+              "guileless",
+              "candid"
+            ],
+            "examples": [
+              "In the show, the scheming younger brother turns the whole family against the heir.",
+              "Everyone at the office knew she was scheming to get her manager fired."
+            ],
+            "historicalEvolution": "From 'scheme', borrowed from Latin 'schema', from Greek 'skhēma' (form, figure). 'Scheme' meant a diagram or plan by the 17th century and took on the sense of a secret plot in the 18th; the adjective 'scheming' appears in the early 19th century."
           },
           {
-            "chinese": "搞阴谋的人",
-            "pos": "noun",
-            "word": "schemer"
-          },
-          {
-            "chinese": "谋划；搞阴谋",
-            "pos": "verb",
-            "word": "scheme"
+            "term": "scheme against",
+            "chinese": "密谋对付；算计",
+            "ipa": "/ˈskim əˌɡɛnst/",
+            "originalMeaning": "To make secret plans to harm, defeat or remove someone.",
+            "synonyms": [
+              "plot against",
+              "conspire against",
+              "work against"
+            ],
+            "antonyms": [
+              "stand by",
+              "support"
+            ],
+            "examples": [
+              "He was convinced his cousins were scheming against him to take over the restaurant.",
+              "The advisers who schemed against the king ended up turning on each other."
+            ],
+            "historicalEvolution": "The verb 'scheme' meaning 'to plot' developed in the 18th century, and 'against' marks the target, as with 'plot against'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈski.mɪŋ/",
+          "fastIpa": "/ˈskimɪŋ/",
+          "carefulSpeakerGuide": "SKEE-ming: two syllables, stress on the first. 'Sch' here is /sk/, as in 'school', never 'sh'. Long 'ee', then short -ing.",
+          "fastSpeechFeatures": [
+            "The k after s is unaspirated.",
+            "Casual speech may reduce -ing to /ɪn/: SKEE-min."
+          ],
+          "intonationAndChunking": "a SCHEMing EX ↘: adjective and noun both stressed; in 'scheming against him' the stress stays on SCHEM.",
+          "keyDifference": "Say /sk/ like 'school', not 'sh' as in German or 'schedule' in British English."
+        },
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "scheming",
+              "explanation": "The -ing form of the verb 'scheme' used as an adjective: 'a scheming relative', 'She's so scheming'. As a verb: scheme, schemed, scheming; 'scheme to do something', 'scheme against someone'. Person noun: schemer."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a lavish dinner party: a well-dressed woman in the foreground whispers into a man's ear while both glance sideways at an oblivious host across the room, warm candlelit interior, shallow depth of field; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈskimɪŋ/"
       },
       "chinese": "诡计多端的",
       "id": "02",
       "image": "vocab/scheming-people/02.webp",
-      "ipa": "ˈskimɪŋ",
+      "ipa": "/ˈskimɪŋ/",
       "word": "scheming"
     },
     {
       "analysis": {
+        "translation": "善于操纵人的；控制欲强的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'manipulative' is very common in American English for someone who controls others through guilt, flattery or deception; it is a staple of relationship and therapy talk.",
           "evidence": [
-            "美国心理与职场语境的高频词，如 a manipulative boss、manipulative behavior",
-            "美式发音第二音节弱读为 /pjə/，词尾 -tive 读 /tɪv/"
-          ],
-          "explanation": "美英通用；本卡按美式读法 məˈnɪpjəˌleɪtɪv 收录，海报 IPA 拼写混乱已全部重标。",
-          "status": "shared"
+            "American self-help and therapy language uses it constantly: 'a manipulative partner', 'manipulative behavior'.",
+            "It often appears with 'gaslighting', 'guilt-tripping' and 'toxic' in online discussions.",
+            "It describes a pattern of behavior, not just one act."
+          ]
         },
-        "antonyms": [
-          "honest",
-          "straightforward",
-          "direct"
-        ],
-        "confusables": [
-          "manipulation"
-        ],
-        "definition": "Skilled at controlling or influencing people or situations, usually in an unfair or dishonest way for your own benefit.",
-        "examples": [
-          "His manipulative emails made it look like the mistake was all mine.",
-          "A manipulative manager takes credit for the team's work and blames others when things go wrong."
-        ],
-        "forms": [
-          "manipulatively"
-        ],
-        "history": "源自拉丁语 manipulus（一把、一束），由 manus（手）派生；manipulate 字面是『用手摆弄』，引申为像摆弄物件一样摆弄人——操纵感正来自这只看不见的手。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Manipulative' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "manipulative 里藏着拉丁语的『手』（manus）：像提线木偶一样用手摆弄别人的人，就是善于操纵的人。",
-        "pronunciation": {
-          "fastIpa": "məˈnɪpjəˌleɪtɪv",
-          "notes": "重音在第二音节，次重音在 -late 上；中间 pjə 连读成一个音节；海报 IPA 写成 mpisletiv，完全不可靠，已重标。",
-          "slowIpa": "mə ˈnɪ pjə ˌleɪ tɪv"
-        },
-        "register": {
-          "explanation": "中性语域，心理、职场、亲密关系讨论里都很常见；形容人时是明确的负面评价。",
-          "level": "中性"
-        },
-        "sense": "Controlling people skillfully and unfairly, getting them to do what you want without their noticing.",
-        "synonyms": [
-          "controlling",
-          "scheming",
-          "crafty"
-        ],
-        "usageNotes": "manipulative 还有一个中性义：康复/医学语境里指『动手操作的』（manipulative therapy 推拿疗法）；形容人时才是贬义的『善于操纵』，本卡收的是形容人的义项。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "操纵；摆布",
-            "pos": "verb",
-            "word": "manipulate"
+            "term": "manipulative",
+            "chinese": "善于操纵人的；耍手段的",
+            "ipa": "/məˈnɪpjəˌleɪtɪv/",
+            "originalMeaning": "Tending to control or influence people indirectly and unfairly, through guilt, flattery, lies or emotional pressure, for one's own benefit.",
+            "synonyms": [
+              "controlling",
+              "scheming",
+              "exploitative",
+              "calculating"
+            ],
+            "antonyms": [
+              "straightforward",
+              "sincere",
+              "honest"
+            ],
+            "examples": [
+              "Her ex was so manipulative that she started doubting her own memory of their fights.",
+              "That ad is manipulative; it uses sad puppies to guilt you into donating."
+            ],
+            "historicalEvolution": "From 'manipulate', a back-formation from 'manipulation' (French, from Latin 'manipulus', handful). 'Manipulate' first meant to handle with the hands in the 19th century; the sense of controlling people unfairly followed, and 'manipulative' in the psychological sense became common in the mid-20th century."
           },
           {
-            "chinese": "操纵；操控",
-            "pos": "noun",
-            "word": "manipulation"
+            "term": "guilt-trip",
+            "chinese": "用内疚感绑架；道德绑架",
+            "ipa": "/ˈɡɪltˌtrɪp/",
+            "originalMeaning": "To make someone feel guilty so they will do what you want; a common manipulative tactic. Also a noun: 'a guilt trip'.",
+            "synonyms": [
+              "make someone feel guilty",
+              "emotionally blackmail"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My mom guilt-trips me every time I don't call on Sunday.",
+              "Don't let him guilt-trip you into covering his shift again."
+            ],
+            "historicalEvolution": "American slang from the early 1970s, modeled on 'trip' in the sense of a drug experience or an all-consuming mood ('ego trip', 'power trip')."
           },
           {
-            "chinese": "操纵者",
-            "pos": "noun",
-            "word": "manipulator"
+            "term": "gaslight",
+            "chinese": "煤气灯操纵；精神操控",
+            "ipa": "/ˈɡæsˌlaɪt/",
+            "originalMeaning": "To manipulate someone into doubting their own memory, perception or sanity, usually by repeatedly denying what happened.",
+            "synonyms": [
+              "mind-game",
+              "psychologically manipulate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He kept insisting he'd never said it, even though I had the texts; he was gaslighting me.",
+              "The documentary showed how the cult leader gaslit members who raised concerns."
+            ],
+            "historicalEvolution": "From the 1938 play 'Gas Light' and the 1944 film 'Gaslight', in which a husband dims the gas lamps and tells his wife she is imagining it. The verb was used occasionally from the 1960s and became widespread in the 2010s; Merriam-Webster named it word of the year for 2022."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/mə.ˈnɪ.pjə.ˌleɪ.tɪv/",
+          "fastIpa": "/məˈnɪpjəˌleɪɾɪv/",
+          "carefulSpeakerGuide": "muh-NIP-yuh-lay-tiv: five syllables, main stress on NIP. The 'u' hides a 'y' sound: NIP-yuh. Some Americans say muh-NIP-yuh-luh-tiv.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: '-lating' sounds like '-lay-div' /leɪɾɪv/.",
+            "The first syllable reduces to a quick schwa: /mə/."
+          ],
+          "intonationAndChunking": "he's so maNIPulative ↘: put the main stress on NIP and let the rest fall.",
+          "keyDifference": "Stress the second syllable (ma-NIP-) and include the /j/ glide; 'ma-ni-PU-la-tive' sounds foreign."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "manipulative",
+              "explanation": "Gradable: 'very manipulative', 'more manipulative'. Before nouns ('manipulative tactics') or after 'be' ('He can be manipulative'). Word family: manipulate (verb), manipulation (noun), manipulator (person). Learners sometimes say 'manipulating' as the adjective; 'manipulative' is the correct form for a trait."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a couple on a sofa: a man speaks with a gentle smile while firmly holding his partner's hand, and she looks down, uncertain and small, soft dim evening light in a modern apartment; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/məˈnɪpjəˌleɪɾɪv/"
       },
       "chinese": "善于操纵的",
       "id": "03",
       "image": "vocab/scheming-people/03.webp",
-      "ipa": "məˈnɪpjəˌleɪtɪv",
+      "ipa": "/məˈnɪpjəˌleɪɾɪv/",
       "word": "manipulative"
     },
     {
       "analysis": {
+        "translation": "不坦诚的；狡诈的；阴险的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'devious' is common educated American English for someone who uses sneaky, indirect methods; it can be said half-admiringly, as in 'a devious plan'.",
           "evidence": [
-            "美国日常与新闻语境形容不诚实手段的常用词，如 devious tactics",
-            "美式词典标 ˈdiviəs，无英式专有义项"
-          ],
-          "explanation": "美英通用，按美式读法 ˈdiviəs 收录。",
-          "status": "shared"
+            "Reviews and news use 'a devious plot', 'devious mind' or 'devious scheme'.",
+            "TikTok popularized 'devious lick' in 2021 for stealing school property, showing the word is current among teenagers.",
+            "It sits between playful 'sneaky' and strongly negative 'treacherous'."
+          ]
         },
-        "antonyms": [
-          "honest",
-          "straightforward",
-          "frank"
-        ],
-        "confusables": [
-          "deviate",
-          "device"
-        ],
-        "definition": "Dishonest and underhanded; achieving your aims by indirect, tricky, or misleading methods instead of being open and direct.",
-        "examples": [
-          "He took a devious route to the top, spreading rumors about his rivals.",
-          "Don't be devious — just tell me what you really want."
-        ],
-        "forms": [
-          "deviously"
-        ],
-        "history": "源自拉丁语 devius（偏离大路的），由 de-（离开）加 via（路）构成；字面就是『不走正道、抄小路』，词义从绕路引申为做事不光明正大。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Devious' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "devious = de（离开）+ via（路）：不走大路、专绕小道接近目标的人，做事自然不光明——记住『离路』就记住它。",
-        "pronunciation": {
-          "fastIpa": "ˈdiviəs",
-          "notes": "重音在第一音节，三音节；-vious 读 /viəs/ 连读，别逐字读成四个音节。",
-          "slowIpa": "ˈdi vi əs"
-        },
-        "register": {
-          "explanation": "口语书面通用，贬义；语气比 sneaky 正式一档，评论手段、策略时常用 devious tactics/methods。",
-          "level": "中性"
-        },
-        "sense": "Not straightforward or honest; using indirect, sneaky methods to get what you want.",
-        "synonyms": [
-          "underhanded",
-          "deceitful",
-          "sneaky"
-        ],
-        "usageNotes": "海报 gloss『阴险的』语气略重于 devious 本身：它的核心是『不诚实、绕弯子耍手段』，更贴切的中文是『狡猾不诚实的』；本卡保留海报 gloss，实际使用时按『不走正道』理解。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "狡猾；不诚实",
-            "pos": "noun",
-            "word": "deviousness"
+            "term": "devious",
+            "chinese": "狡诈的；不走正道的",
+            "ipa": "/ˈdiviəs/",
+            "originalMeaning": "Using indirect, sneaky or dishonest methods to get what one wants; literally, departing from the direct route.",
+            "synonyms": [
+              "sneaky",
+              "underhanded",
+              "crafty",
+              "deceitful"
+            ],
+            "antonyms": [
+              "straightforward",
+              "honest",
+              "aboveboard"
+            ],
+            "examples": [
+              "My sister came up with a devious plan to get our parents to let us have a dog.",
+              "The CEO used devious accounting tricks to hide the losses from investors."
+            ],
+            "historicalEvolution": "From Latin 'devius', 'out of the way' (de- 'off' + via 'road'). In the late 16th century it meant remote or winding; the moral sense of straying from the right course followed, and the sense 'underhanded' became the main one in modern English."
+          },
+          {
+            "term": "devious mind",
+            "chinese": "鬼点子多的头脑",
+            "ipa": "/ˈdiviəs ˈmaɪnd/",
+            "originalMeaning": "A way of thinking that naturally comes up with tricky, sneaky plans; often said half-jokingly about someone clever.",
+            "synonyms": [
+              "scheming mind",
+              "crafty mind"
+            ],
+            "antonyms": [
+              "innocent mind"
+            ],
+            "examples": [
+              "You'd need a devious mind to write a mystery novel with that many twists.",
+              "Only my brother's devious mind could think of hiding my keys in the freezer."
+            ],
+            "historicalEvolution": "A natural collocation in modern English, especially common in reviews of crime fiction and puzzle games."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdi.vi.əs/",
+          "fastIpa": "/ˈdivjəs/",
+          "carefulSpeakerGuide": "DEE-vee-us: three syllables, stress on the first. Use a voiced /v/ and the long 'ee' twice.",
+          "fastSpeechFeatures": [
+            "The middle syllable glides into the last: /ˈdivjəs/ (DEEV-yus).",
+            "The final s stays voiceless: /s/, not /z/."
+          ],
+          "intonationAndChunking": "a DEvious PLAN ↘: both words stressed, the noun slightly higher.",
+          "keyDifference": "Stress the first syllable (DEE-), not the second, and say /v/, not /w/."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "devious",
+              "explanation": "Gradable: 'more devious', 'most devious'. Used for people ('a devious opponent') and plans or methods ('devious tactics'). Adverb: deviously; noun: deviousness. Not related in meaning to 'deviant', which means abnormal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a teenage girl peeking around a kitchen doorway with a mischievous half-smile, holding a cookie jar lid behind her back while her parents chat obliviously in the background, warm evening light; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈdivjəs/"
       },
       "chinese": "阴险的",
       "id": "04",
       "image": "vocab/scheming-people/04.webp",
-      "ipa": "ˈdiviəs",
+      "ipa": "/ˈdivjəs/",
       "word": "devious"
     },
     {
       "analysis": {
+        "translation": "背信弃义的；靠不住的；暗藏危险的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'treacherous' is standard American English in both senses: betraying trust, and dangerous in a hidden way; the second sense is actually more frequent in news.",
           "evidence": [
-            "美国天气与路况报道的常用词，如 treacherous roads",
-            "美式发音词尾 -erous 读儿化的 /ərəs/"
-          ],
-          "explanation": "美英通用；海报 IPA 是无 r 音的英式式拼写，本卡按美式读法 ˈtrɛtʃərəs 收录。",
-          "status": "shared"
+            "Weather reports warn of 'treacherous driving conditions' and 'treacherous roads' after ice storms.",
+            "For people it is a strong, somewhat literary word; everyday speech prefers 'two-faced' or 'backstabbing'.",
+            "It is common in history and political writing: 'a treacherous ally'."
+          ]
         },
-        "antonyms": [
-          "loyal",
-          "faithful",
-          "trustworthy"
-        ],
-        "confusables": [
-          "treason",
-          "treachery"
-        ],
-        "definition": "Guilty of betraying someone who trusts you; also used for conditions, like icy roads, that are dangerous because they look safer than they are.",
-        "examples": [
-          "A treacherous coworker shared our strategy with a competitor.",
-          "The roads are treacherous after the ice storm, so drive carefully."
-        ],
-        "forms": [
-          "treacherously"
-        ],
-        "history": "源自古法语 trecheor（骗子），来自 trechier（欺骗）；14 世纪进入英语，核心始终是『欺骗信任你的人』，后又引申出『暗藏危险的』一路（路面、水流）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Treacherous' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "treacherous 和 treachery（背叛）是一家：表面对你笑、背后捅刀子——背叛感就是这个词的记忆点。",
-        "pronunciation": {
-          "fastIpa": "ˈtrɛtʃərəs",
-          "notes": "重音在第一音节；tr- 读 /tr/ 带一点 tʃ 化；词尾美式读 /ərəs/，有 r 音，别按海报的英式标音读。",
-          "slowIpa": "ˈtrɛ tʃə rəs"
-        },
-        "register": {
-          "explanation": "口语书面通用；形容人时是很重的指控，形容路况天气时是中性的危险提示。",
-          "level": "中性"
-        },
-        "sense": "Betraying trust; disloyal and deceitful — or, of roads and weather, deceptively dangerous.",
-        "synonyms": [
-          "traitorous",
-          "disloyal",
-          "deceitful"
-        ],
-        "usageNotes": "两个义项要分清：形容人是『背信弃义』，形容道路、冰面、水域是『暗藏危险的』（treacherous conditions）；本帖收的是形容人的义项，第二个例句展示路况义以免误用。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "背叛；背信弃义",
-            "pos": "noun",
-            "word": "treachery"
+            "term": "treacherous",
+            "chinese": "背信弃义的；暗藏危险的",
+            "ipa": "/ˈtrɛtʃərəs/",
+            "originalMeaning": "Guilty of betraying people who trust you; disloyal and deceptive. Of roads, water or weather: dangerous in a way that is not obvious.",
+            "synonyms": [
+              "disloyal",
+              "traitorous",
+              "backstabbing",
+              "perilous"
+            ],
+            "antonyms": [
+              "loyal",
+              "faithful",
+              "safe"
+            ],
+            "examples": [
+              "In the novel, the king's most trusted adviser turns out to be his most treacherous enemy.",
+              "Black ice made the mountain pass treacherous, so we turned back."
+            ],
+            "historicalEvolution": "From Old French 'trecheros', from 'trichier', 'to cheat', the same root as 'trick'. It entered Middle English around 1300 for betrayers; the sense of hidden physical danger developed by the 17th century."
+          },
+          {
+            "term": "stab someone in the back",
+            "chinese": "背后捅刀；背叛",
+            "ipa": "/ˈstæb ˌsʌmwən ɪn ðə ˈbæk/",
+            "originalMeaning": "To betray someone who trusts you, especially a friend or colleague, usually secretly.",
+            "synonyms": [
+              "betray",
+              "double-cross",
+              "sell out"
+            ],
+            "antonyms": [
+              "have someone's back",
+              "stand by someone"
+            ],
+            "examples": [
+              "I can't believe my best friend stabbed me in the back by telling my boss I was job hunting.",
+              "He stabbed his partners in the back and sold the company out from under them."
+            ],
+            "historicalEvolution": "The image of a cowardly attack from behind is old; the figurative phrase and the noun 'backstabbing' are well established in 20th-century English."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈtrɛ.tʃə.rəs/",
+          "fastIpa": "/ˈtrɛtʃrəs/",
+          "carefulSpeakerGuide": "TRETCH-er-us: stress on the first syllable. The 'ea' is short /ɛ/ as in 'bed', then 'ch'. The tr- cluster sounds almost like 'chr'.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: /ˈtrɛtʃrəs/ (TRETCH-rus).",
+            "American tr- is affricated: the t sounds close to 'ch' before r."
+          ],
+          "intonationAndChunking": "TREACHerous ROADS ↘: stress the first syllable, then the noun.",
+          "keyDifference": "Use the short /ɛ/ of 'bed', not the long 'ee' the spelling suggests: TRETCH-, not TREECH-."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "treacherous",
+              "explanation": "Gradable: 'more treacherous'. Used for people ('a treacherous friend') and conditions ('treacherous currents'). Word family: treachery (uncountable noun: 'an act of treachery'), treacherously (adverb). The related noun for the person is 'traitor', not 'treacher'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of a car creeping along a narrow winding mountain road glazed with ice, steep drop on one side, headlights glowing in a gray winter dusk, light snow falling; no visible text, signs, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈtrɛtʃrəs/"
       },
       "chinese": "背信弃义的",
       "id": "05",
       "image": "vocab/scheming-people/05.webp",
-      "ipa": "ˈtrɛtʃərəs",
+      "ipa": "/ˈtrɛtʃrəs/",
       "word": "treacherous"
     },
     {
       "analysis": {
+        "translation": "狡猾的；狡诈的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'cunning' is natural American English for clever trickery; it is somewhat literary and often describes villains, foxes or clever plans.",
           "evidence": [
-            "美国日常对话与故事叙述里形容狡猾的高频词，如 a cunning plan",
-            "美式词典标 ˈkʌnɪŋ，美英读音一致"
-          ],
-          "explanation": "美英通用，海报 IPA 除把 ɪ 写成 ı 外基本正确，本卡按标准 IPA 重标。",
-          "status": "shared"
+            "It is common in book and film descriptions: 'a cunning villain', 'a cunning plan'.",
+            "An older American sense, 'cute and charming' ('a cunning little baby'), is now dated and rarely heard.",
+            "As a noun it means skill in deceit: 'She used all her cunning'."
+          ]
         },
-        "antonyms": [
-          "naive",
-          "honest",
-          "artless"
-        ],
-        "confusables": [
-          "canning",
-          "running"
-        ],
-        "definition": "Clever at getting what you want by deceiving people; skilled in trickery rather than in open, honest dealing.",
-        "examples": [
-          "The cunning fox in the story outsmarts the hunters every time.",
-          "He came up with a cunning plan to get out of doing the extra work."
-        ],
-        "forms": [
-          "cunningly"
-        ],
-        "history": "源自古英语 cunnan（知道、懂得），cunning 最早是褒义的『有本事、懂行』；后来『懂太多』滑向负面，固定为『狡猾』——是知识词变贬义的典型。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cunning' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "cunning 的祖先是『知道』（can/cunnan 同源）：什么都知道、什么都算到了，所以才狡猾得让人防不住。",
-        "pronunciation": {
-          "fastIpa": "ˈkʌnɪŋ",
-          "notes": "重音在第一音节；u 读短音 /ʌ/；词尾 -ning 读 /nɪŋ/，别读成拼音的 ning。",
-          "slowIpa": "ˈkʌ nɪŋ"
-        },
-        "register": {
-          "explanation": "日常口语常用；a cunning plan 可以是带佩服的『妙计』，形容人时多为贬义的狡猾。",
-          "level": "日常口语"
-        },
-        "sense": "Skilled at deceiving others; clever in a tricky, underhanded way.",
-        "synonyms": [
-          "sly",
-          "crafty",
-          "wily"
-        ],
-        "usageNotes": "cunning 和 shrewd 的区别：shrewd 夸的是判断力（多为褒义），cunning 强调靠骗术取巧（多为贬义）；夸人点子妙可以说 a cunning plan，但别拿 cunning 直接夸同事。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "狡猾；诡计多端",
-            "pos": "noun",
-            "word": "cunning"
+            "term": "cunning",
+            "chinese": "狡猾的；狡诈的",
+            "ipa": "/ˈkʌnɪŋ/",
+            "originalMeaning": "Clever at getting what you want by deceiving or outwitting people; skilled in trickery. Also a noun for that quality.",
+            "synonyms": [
+              "crafty",
+              "wily",
+              "sly",
+              "shrewd"
+            ],
+            "antonyms": [
+              "naive",
+              "ingenuous",
+              "artless"
+            ],
+            "examples": [
+              "The detective realized the killer was far more cunning than anyone had assumed.",
+              "Raccoons are cunning enough to open our 'raccoon-proof' trash cans."
+            ],
+            "historicalEvolution": "From Middle English 'cunning', present participle of 'cunnen', 'to know', related to modern 'can'. It first meant learned or skillful; the negative sense 'crafty, deceitful' was established by the late 16th century."
+          },
+          {
+            "term": "cunning plan",
+            "chinese": "妙计；诡计",
+            "ipa": "/ˈkʌnɪŋ ˈplæn/",
+            "originalMeaning": "A clever, tricky scheme to get around a problem; often used humorously for a plan that is more elaborate than wise.",
+            "synonyms": [
+              "clever scheme",
+              "ruse",
+              "ploy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I have a cunning plan to get out of jury duty, but it probably won't work.",
+              "The heist movie revolves around a cunning plan to swap the diamond during a fire drill."
+            ],
+            "historicalEvolution": "An ordinary collocation that became a catchphrase through the British sitcom 'Blackadder' in the 1980s; Americans know it too and use it jokingly."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkʌ.nɪŋ/",
+          "fastIpa": "/ˈkʌnɪŋ/",
+          "carefulSpeakerGuide": "KUN-ing: two syllables, stress on the first. The 'u' is the short /ʌ/ of 'cup'. End with -ng and no hard g.",
+          "fastSpeechFeatures": [
+            "The k is aspirated: a puff of air before /ʌ/.",
+            "In 'cunning plan', the -ng links directly to p with no pause."
+          ],
+          "intonationAndChunking": "a CUNNing PLAN ↘: both words stressed, with the noun carrying the final fall.",
+          "keyDifference": "Use /ʌ/ as in 'cup', not 'coo-ning' or 'cah-ning'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable); also an uncountable noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "cunning",
+              "explanation": "Adjective: 'a cunning fox', 'more cunning'. Uncountable noun: 'He relied on cunning rather than strength'. Adverb: cunningly. Although it looks like an -ing form, there is no current verb 'to cun' in this sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wildlife photograph of a red fox crouched at the edge of a snowy farmyard at dawn, eyes fixed on a henhouse door left slightly ajar, soft golden low-angle light, telephoto shot with shallow depth of field; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkʌnɪŋ/"
       },
       "chinese": "狡猾的",
       "id": "06",
       "image": "vocab/scheming-people/06.webp",
-      "ipa": "ˈkʌnɪŋ",
+      "ipa": "/ˈkʌnɪŋ/",
       "word": "cunning"
     },
     {
       "analysis": {
+        "translation": "狡猾的；狡黠的；不动声色的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'sly' is natural American English for quiet, secretive cleverness; it is often mild or playful, as in 'a sly smile' or 'a sly joke'.",
           "evidence": [
-            "美国口语固定短语 on the sly（偷偷地）是地道的美式日常说法",
-            "影视与日常对话里形容小狡猾的高频词，如 a sly smile"
-          ],
-          "explanation": "美英通用；固定短语 on the sly 在美国口语里尤其常见。",
-          "status": "shared"
+            "It is very common in fixed phrases like 'a sly grin', 'a sly wink' and 'on the sly'.",
+            "Reviewers praise 'sly humor' in shows and movies, meaning understated and clever.",
+            "It is less harsh than 'devious' or 'treacherous'."
+          ]
         },
-        "antonyms": [
-          "open",
-          "honest",
-          "straightforward"
-        ],
-        "confusables": [
-          "shy",
-          "sky"
-        ],
-        "definition": "Good at deceiving people in a clever, secretive way; also used playfully for someone quietly getting away with something.",
-        "examples": [
-          "He gave a sly smile and slipped the last cookie into his pocket.",
-          "On the sly, she checked her phone under the table during the meeting."
-        ],
-        "forms": [
-          "slyly",
-          "slyer",
-          "slyest"
-        ],
-        "history": "源自古诺尔斯语 slœgr（狡猾的、灵巧的），可能与 slá（击打）同源，本义或许是『出手又快又准』；进入英语后保留了『动作隐蔽、出手精明』的画面感。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sly' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "sly 和 shy 只差一个字母：害羞的人躲起来，sly 的人躲起来是为了偷偷算计你——躲的目的不同。",
-        "pronunciation": {
-          "fastIpa": "slaɪ",
-          "notes": "只有一个音节；sl- 连读后接双元音 /aɪ/，一口气读完，别加元音读成『斯莱伊』。",
-          "slowIpa": "slaɪ"
-        },
-        "register": {
-          "explanation": "日常口语高频词；语气可轻可重，既能开玩笑说小狡猾，也能认真指控人不诚实。",
-          "level": "日常口语"
-        },
-        "sense": "Clever and secretive in a way that hides your real intentions; sneakily smart.",
-        "synonyms": [
-          "cunning",
-          "crafty",
-          "sneaky"
-        ],
-        "usageNotes": "固定短语 on the sly = 偷偷地、背地里（He eats dessert on the sly）；sly 形容表情（a sly grin）时常带一点俏皮，不一定是恶意，这点和 malicious 的纯恶意不同。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "狡猾；偷偷摸摸",
-            "pos": "noun",
-            "word": "slyness"
+            "term": "sly",
+            "chinese": "狡猾的；狡黠的",
+            "ipa": "/slaɪ/",
+            "originalMeaning": "Clever in a secretive way that hides one's real intentions; also, of a smile or remark, suggesting private knowledge or mischief.",
+            "synonyms": [
+              "sneaky",
+              "crafty",
+              "wily",
+              "knowing"
+            ],
+            "antonyms": [
+              "open",
+              "frank",
+              "artless"
+            ],
+            "examples": [
+              "He gave me a sly smile, and I knew he had already found my hiding spot.",
+              "The show is full of sly references that only longtime fans will catch."
+            ],
+            "historicalEvolution": "From Old Norse 'slœgr', 'clever, cunning', borrowed into Middle English around 1200. It first meant skillful or wise and soon took on the sense of deceitful cleverness."
+          },
+          {
+            "term": "on the sly",
+            "chinese": "偷偷地；暗地里",
+            "ipa": "/ɑn ðə ˈslaɪ/",
+            "originalMeaning": "Secretly, so that others do not notice, especially when doing something not allowed.",
+            "synonyms": [
+              "secretly",
+              "on the quiet",
+              "behind someone's back",
+              "on the down-low"
+            ],
+            "antonyms": [
+              "openly",
+              "in the open"
+            ],
+            "examples": [
+              "He'd been smoking on the sly for months before his wife found the lighter.",
+              "She's been interviewing for other jobs on the sly."
+            ],
+            "historicalEvolution": "Recorded from the early 19th century as an informal phrase; it remains common in American conversation."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/slaɪ/",
+          "fastIpa": "/slaɪ/",
+          "carefulSpeakerGuide": "SLY: one syllable, s blended straight into a clear l, then the gliding vowel of 'my'. No vowel between s and l.",
+          "fastSpeechFeatures": [
+            "In 'on the sly', 'the' is weak /ðə/ and 'on the' links: /ɑnðə ˈslaɪ/.",
+            "Comparative 'slyer' or 'slier' keeps the glide: /ˈslaɪɚ/."
+          ],
+          "intonationAndChunking": "a SLY SMILE ↘ / on the SLY ↘: the adjective and the idiom's last word carry the stress.",
+          "keyDifference": "Blend s and l with no inserted vowel ('sly', not 'suh-ly'), and use a light, clear l."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sly",
+              "explanation": "Comparative and superlative: 'slyer, slyest' (also spelled 'slier, sliest'). Adverb: 'slyly' (sometimes 'slily'). Commonly before nouns for expressions and humor: 'a sly look', 'sly wit'. Fixed phrase: 'on the sly'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a man at a poker table giving a subtle, sly sideways smile while holding his cards close to his chest, other players blurred in the background, warm low overhead light; cards show no readable markings; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/slaɪ/"
       },
       "chinese": "狡猾的",
       "id": "07",
       "image": "vocab/scheming-people/07.webp",
-      "ipa": "slaɪ",
+      "ipa": "/slaɪ/",
       "word": "sly"
     },
     {
       "analysis": {
+        "translation": "狡猾的；诡计多端的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'crafty' is natural American English for someone clever at tricks and getting around rules; it is mild and often half-admiring. Americans also use 'crafty' for someone who loves arts and crafts.",
           "evidence": [
-            "美国日常口语形容钻空子的人常用 crafty，如 a crafty salesman",
-            "美式发音 æ 清晰读作 /æ/，词典标 ˈkræfti"
-          ],
-          "explanation": "美英通用；海报 IPA 把 æ 误写成 e 类符号，本卡按美式 ˈkræfti 重标。",
-          "status": "shared"
+            "Sports commentators praise 'a crafty veteran' or 'a crafty left-hander' for clever, tricky play.",
+            "In casual American speech, 'I'm not very crafty' usually means 'I'm bad at DIY crafts', so context matters.",
+            "It is milder than 'cunning' or 'devious'."
+          ]
         },
-        "antonyms": [
-          "honest",
-          "naive",
-          "straightforward"
-        ],
-        "confusables": [
-          "craft"
-        ],
-        "definition": "Skilled at getting what you want by clever, often slightly dishonest tricks; good at finding loopholes and working around rules.",
-        "examples": [
-          "The crafty salesman talked them into the most expensive plan.",
-          "She's crafty — she always finds a loophole in the rules."
-        ],
-        "forms": [
-          "craftily"
-        ],
-        "history": "源自古英语 cræftig（有力量的、熟练的），craft 本义是『手艺、本事』；本事用在正道上是手艺，用在钻空子上就成了 crafty 的『狡猾』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Crafty' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "craft 是手艺：crafty 的人把『手艺』全用在耍心眼上——手上功夫变成了心里的功夫。",
-        "pronunciation": {
-          "fastIpa": "ˈkræfti",
-          "notes": "重音在第一音节；a 读大口的 /æ/，别读成 /e/；词尾 -ty 读 /ti/。",
-          "slowIpa": "ˈkræf ti"
-        },
-        "register": {
-          "explanation": "日常口语常用，语气比 scheming 轻，有时带一点『这家伙真有办法』的佩服。",
-          "level": "日常口语"
-        },
-        "sense": "Clever in a tricky way; good at outsmarting people and bending rules to your advantage.",
-        "synonyms": [
-          "cunning",
-          "sly",
-          "wily"
-        ],
-        "usageNotes": "craft 本身是褒义的『手艺、工艺』（arts and crafts），crafty 才是贬义；夸人手巧要用 crafty 会闹误会，夸手艺请用 skilled 或 good with her hands。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "手艺；工艺",
-            "pos": "noun",
-            "word": "craft"
+            "term": "crafty",
+            "chinese": "狡猾的；鬼点子多的",
+            "ipa": "/ˈkræfti/",
+            "originalMeaning": "Clever at getting what you want through tricks, often slightly dishonest ones; also, informally, good at or fond of handmade crafts.",
+            "synonyms": [
+              "cunning",
+              "wily",
+              "sly",
+              "artful"
+            ],
+            "antonyms": [
+              "naive",
+              "guileless",
+              "straightforward"
+            ],
+            "examples": [
+              "The crafty old pitcher doesn't throw hard, but he keeps hitters guessing.",
+              "My crafty little cousin convinced the babysitter that bedtime was ten on weekends."
+            ],
+            "historicalEvolution": "From Old English 'cræftig', 'strong, skillful', from 'cræft' (strength, skill, art). The sense 'cunning, deceitful' developed in Middle English; the friendly 'good at arts and crafts' sense is a modern American usage."
           },
           {
-            "chinese": "制作；精心制作",
-            "pos": "verb",
-            "word": "craft"
+            "term": "work the system",
+            "chinese": "钻空子；玩转规则",
+            "ipa": "/ˈwɝk ðə ˈsɪstəm/",
+            "originalMeaning": "To use rules and procedures cleverly, sometimes unfairly, to get an advantage.",
+            "synonyms": [
+              "game the system",
+              "find a loophole",
+              "beat the system"
+            ],
+            "antonyms": [
+              "play by the rules"
+            ],
+            "examples": [
+              "He knows how to work the system and always gets the best seats with points.",
+              "Some landlords work the system to avoid making repairs."
+            ],
+            "historicalEvolution": "An American colloquialism from the 20th century, using 'work' in the sense of manipulating something to one's advantage, as in 'work the crowd'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkræf.ti/",
+          "fastIpa": "/ˈkræfti/",
+          "carefulSpeakerGuide": "KRAF-tee: two syllables, stress on the first. Open /æ/ as in 'cat'; keep both f and t; the t is a real t here (after f, it does not flap).",
+          "fastSpeechFeatures": [
+            "The k is strongly aspirated before r.",
+            "The t after f stays a clear /t/; it does not flap."
+          ],
+          "intonationAndChunking": "a CRAFty VETeran ↘: both words stressed, the noun gets the fall.",
+          "keyDifference": "Keep the /f/ before t: 'craf-tee', not 'cra-tee' or 'crap-tee'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "crafty",
+              "explanation": "Gradable: 'craftier, craftiest'. Adverb: craftily; noun: craftiness. Used for people, animals and moves ('a crafty move'). Do not confuse with 'crafted' ('a carefully crafted speech'), which means skillfully made."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a grinning young boy at a kitchen counter quietly reaching to move the clock's hands back while his babysitter looks at her phone in the background, warm evening interior light; the clock has no numerals or readable marks; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkræfti/"
       },
       "chinese": "诡计多端的",
       "id": "08",
       "image": "vocab/scheming-people/08.webp",
-      "ipa": "ˈkræfti",
+      "ipa": "/ˈkræfti/",
       "word": "crafty"
     },
     {
       "analysis": {
+        "translation": "潜移默化地有害的；暗中为害的；阴险的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'insidious' is educated American English for harm that spreads quietly and gradually; it describes diseases, ideas and influences more often than people.",
           "evidence": [
-            "美国新闻与健康报道里形容隐性危害的常用词，如 insidious effects",
-            "美式词典标 ɪnˈsɪdiəs，无英式专有义项"
-          ],
-          "explanation": "美英通用，是两地书面语里形容『暗中起坏作用』的标准词。",
-          "status": "shared"
+            "Medical writing uses it for slow, hidden conditions: 'an insidious onset', 'high blood pressure is insidious'.",
+            "Opinion writing uses it for creeping social harms: 'the insidious influence of misinformation'.",
+            "It is formal; casual speech might say 'sneaky' or 'creeping'."
+          ]
         },
-        "antonyms": [
-          "obvious",
-          "open",
-          "harmless"
-        ],
-        "confusables": [
-          "invidious"
-        ],
-        "definition": "Harmful in a gradual, subtle way that is hard to notice at first; spreading quietly before the damage becomes clear.",
-        "examples": [
-          "Insidious office politics slowly destroyed the team's trust.",
-          "The most insidious part of the scam is that it looks completely normal at first."
-        ],
-        "forms": [
-          "insidiously"
-        ],
-        "history": "源自拉丁语 insidiae（埋伏、伏击），由 insidere（坐等、潜伏）派生；字面就是『埋伏着等你』——危害潜伏不动，等你发现时已经中招。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Insidious' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "insidious 里藏着 inside：坏东西已经潜伏在『里面』了，你却还没察觉——暗中为害正是这种画面。",
-        "pronunciation": {
-          "fastIpa": "ɪnˈsɪdiəs",
-          "notes": "重音在第二音节；-sidious 读 /sɪdiəs/ 连读，别逐字硬读；海报标音把 ə 写成 e 类符号，已重标。",
-          "slowIpa": "ɪn ˈsɪ di əs"
-        },
-        "register": {
-          "explanation": "语气偏正式，多用于新闻、评论和书面分析；日常口语里形容人时也能用，但分量较重。",
-          "level": "正式"
-        },
-        "sense": "Stealthily harmful; working in a hidden, gradual way that escapes notice until the damage is done.",
-        "synonyms": [
-          "stealthy",
-          "treacherous",
-          "underhanded"
-        ],
-        "usageNotes": "insidious 最常修饰抽象危害（疾病、影响、宣传、办公室政治），直接形容具体某个人较少；它的关键词是『不易察觉』，和 malicious 的『明着恶意』正好相对。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "阴险；暗中为害",
-            "pos": "noun",
-            "word": "insidiousness"
+            "term": "insidious",
+            "chinese": "暗中为害的；潜伏的",
+            "ipa": "/ɪnˈsɪdiəs/",
+            "originalMeaning": "Causing harm gradually and subtly, so that it goes unnoticed until the damage is serious; of a person or plan, secretly treacherous. Formal.",
+            "synonyms": [
+              "stealthy",
+              "creeping",
+              "subtle",
+              "pernicious"
+            ],
+            "antonyms": [
+              "obvious",
+              "overt",
+              "harmless"
+            ],
+            "examples": [
+              "Carbon monoxide is insidious because you can't see or smell it.",
+              "The most insidious part of burnout is that you don't notice it until you can't get out of bed."
+            ],
+            "historicalEvolution": "From Latin 'insidiosus', 'cunning, deceitful', from 'insidiae', 'an ambush' (from 'insidere', to sit in or on). It entered English in the mid-16th century; the medical sense of a disease developing unnoticed is recorded from the 19th century."
+          },
+          {
+            "term": "insidious onset",
+            "chinese": "隐匿性发病；起病隐匿",
+            "ipa": "/ɪnˈsɪdiəs ˈɑnˌsɛt/",
+            "originalMeaning": "Medical term for a condition that begins so gradually that its start cannot be pinpointed.",
+            "synonyms": [
+              "gradual onset",
+              "slow onset"
+            ],
+            "antonyms": [
+              "sudden onset",
+              "acute onset"
+            ],
+            "examples": [
+              "Alzheimer's disease usually has an insidious onset, with small memory lapses that families dismiss.",
+              "The doctor noted an insidious onset of joint pain over several months."
+            ],
+            "historicalEvolution": "A standard phrase in clinical English since the 19th century, contrasting with 'acute onset'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪn.ˈsɪ.di.əs/",
+          "fastIpa": "/ɪnˈsɪdiəs/",
+          "carefulSpeakerGuide": "in-SID-ee-us: four syllables, stress on SID. Short /ɪ/ in the first two syllables; the d is a clear d.",
+          "fastSpeechFeatures": [
+            "The last two syllables may glide together: /ɪnˈsɪdjəs/.",
+            "The first syllable is light and quick."
+          ],
+          "intonationAndChunking": "an inSIDious THREAT ↘: stress SID, then the noun.",
+          "keyDifference": "Stress the second syllable (in-SID-), not the first, and keep /ɪ/ short."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "insidious",
+              "explanation": "Gradable: 'more insidious', 'most insidious'. Usually describes things (diseases, effects, influences) rather than people. Adverb: insidiously ('spread insidiously'); noun: insidiousness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of black mold quietly spreading from behind a peeling strip of wallpaper in a tidy family living room corner, a child's toy on the floor nearby, soft natural daylight; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪnˈsɪdiəs/"
       },
       "chinese": "暗中为害的",
       "id": "09",
       "image": "vocab/scheming-people/09.webp",
-      "ipa": "ɪnˈsɪdiəs",
+      "ipa": "/ɪnˈsɪdiəs/",
       "word": "insidious"
     },
     {
       "analysis": {
+        "translation": "恶意的；存心伤人的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'malicious' is standard American English for deliberate intent to harm, in everyday speech, law ('malicious prosecution') and tech ('malicious code').",
           "evidence": [
-            "美国法律与网络安全语境的标准词，如 malicious code、malicious prosecution",
-            "美国日常对话里形容恶意流言的常用词，如 a malicious rumor"
-          ],
-          "explanation": "美英通用；海报 IPA 首音节误写 me，本卡按美式读法 məˈlɪʃəs 重标。",
-          "status": "shared"
+            "Cybersecurity warnings say 'malicious links', 'malicious software' and 'malicious actors'.",
+            "US law uses terms like 'malicious mischief' and 'actual malice' in libel cases.",
+            "In conversation it is strong: 'malicious gossip' implies deliberate cruelty."
+          ]
         },
-        "antonyms": [
-          "kind",
-          "benevolent",
-          "well-meaning"
-        ],
-        "confusables": [
-          "malice"
-        ],
-        "definition": "Intending to harm or upset someone; done out of a deliberate wish to hurt, damage, or cause trouble.",
-        "examples": [
-          "Someone started a malicious rumor about her at work.",
-          "That email attachment wasn't a bug — it was a malicious attack on the system."
-        ],
-        "forms": [
-          "maliciously"
-        ],
-        "history": "源自拉丁语 malitia（恶意），来自 malus（坏的）；13 世纪经古法语进入英语，词义始终锁定在『故意作恶』上，是 mal-（坏）词族的代表成员。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Malicious' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "mal- 是『坏』的词根（malfunction 故障、malnutrition 营养不良）：malicious 就是心里装着 mal、专门想使坏。",
-        "pronunciation": {
-          "fastIpa": "məˈlɪʃəs",
-          "notes": "重音在第二音节；首音节弱读 /mə/ 不是 /me/；-cious 读 /ʃəs/，别逐字读。",
-          "slowIpa": "mə ˈlɪ ʃəs"
-        },
-        "register": {
-          "explanation": "口语书面通用；日常指流言、人身攻击，技术与法律语境指恶意代码、恶意起诉。",
-          "level": "中性"
-        },
-        "sense": "Full of malice; deliberately intended to harm someone or something.",
-        "synonyms": [
-          "spiteful",
-          "vicious",
-          "nasty"
-        ],
-        "usageNotes": "malicious 强调『主观恶意』，是本组词里恶意最直白的一个；注意名词是 malice（恶意），法律短语 actual malice 指『实际恶意』，是诽谤法里的专门概念。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "恶意；怨恨",
-            "pos": "noun",
-            "word": "malice"
+            "term": "malicious",
+            "chinese": "恶意的",
+            "ipa": "/məˈlɪʃəs/",
+            "originalMeaning": "Intended to harm, upset or damage, out of a deliberate wish to cause trouble; in tech, designed to attack or compromise systems.",
+            "synonyms": [
+              "spiteful",
+              "vicious",
+              "hostile",
+              "ill-intentioned"
+            ],
+            "antonyms": [
+              "benevolent",
+              "kind",
+              "well-meaning"
+            ],
+            "examples": [
+              "Someone spread a malicious rumor that the coach was getting fired.",
+              "Don't click that link; it leads to a malicious site that installs spyware."
+            ],
+            "historicalEvolution": "From Old French 'malicius', from Latin 'malitiosus', from 'malitia', 'badness, spite' (from 'malus', bad). It entered English around 1200; the computing sense ('malicious code') dates from the late 20th century."
           },
           {
-            "chinese": "恶意；阴险",
-            "pos": "noun",
-            "word": "maliciousness"
+            "term": "malicious intent",
+            "chinese": "恶意；蓄意加害",
+            "ipa": "/məˈlɪʃəs ɪnˈtɛnt/",
+            "originalMeaning": "The deliberate aim to cause harm; a key idea in law for deciding whether an act was a crime or an accident.",
+            "synonyms": [
+              "ill will",
+              "malice",
+              "bad faith"
+            ],
+            "antonyms": [
+              "good faith",
+              "innocent intent"
+            ],
+            "examples": [
+              "Prosecutors had to prove malicious intent, not just carelessness.",
+              "I don't think there was any malicious intent; he just forgot to invite you."
+            ],
+            "historicalEvolution": "A legal collocation drawing on the long-standing concept of 'malice' in English law, and now common in everyday speech."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/mə.ˈlɪ.ʃəs/",
+          "fastIpa": "/məˈlɪʃəs/",
+          "carefulSpeakerGuide": "muh-LISH-us: three syllables, stress on LISH. The 'ci' spells the 'sh' sound /ʃ/. The l is clear and light.",
+          "fastSpeechFeatures": [
+            "The first syllable is a very quick schwa: /mə/.",
+            "In 'malicious intent', the final s links into the vowel: /məˈlɪʃə sɪnˈtɛnt/."
+          ],
+          "intonationAndChunking": "a maLIcious RUmor ↘: stress LI, then the noun.",
+          "keyDifference": "Say 'sh' in the middle (ma-LISH-us), not 'ma-li-see-us'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "malicious",
+              "explanation": "Gradable: 'more malicious'. Before nouns ('malicious gossip') or after 'be' ('The comment was malicious'). Word family: malice (uncountable noun: 'without malice'), maliciously (adverb). Learners sometimes confuse it with 'malignant', which is used for tumors."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a school hallway: two teenagers whisper and smirk while looking at a phone and glancing at a classmate who stands alone by the lockers looking hurt, cool fluorescent light with shallow depth of field; the phone screen is unreadable; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/məˈlɪʃəs/"
       },
       "chinese": "恶意的",
       "id": "10",
       "image": "vocab/scheming-people/10.webp",
-      "ipa": "məˈlɪʃəs",
+      "ipa": "/məˈlɪʃəs/",
       "word": "malicious"
     },
     {
       "analysis": {
+        "translation": "恶毒的；尖刻的；有毒的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'venomous' is natural American English, literally for animals that inject venom and figuratively for bitter, hateful words; the figurative use is somewhat literary.",
           "evidence": [
-            "美国日常与新闻里形容恶毒言论的常用词，如 venomous attacks",
-            "美式科普语境严格区分 venomous（注射毒液）与 poisonous（摄入有毒）"
-          ],
-          "explanation": "美英通用；海报 IPA 把弱读 ə 写成 e，本卡按美式 ˈvɛnəməs 重标。",
-          "status": "shared"
+            "Zoos and nature shows distinguish 'venomous' snakes (they bite or sting) from 'poisonous' ones (harmful to eat or touch).",
+            "Figuratively it appears in writing about speech: 'a venomous review', 'venomous attacks on social media'.",
+            "In conversation Americans might say 'vicious' or 'nasty' instead."
+          ]
         },
-        "antonyms": [
-          "kind",
-          "gentle",
-          "harmless"
-        ],
-        "confusables": [
-          "poisonous"
-        ],
-        "definition": "Full of hatred and bitterness, especially in speech or writing; literally, able to inject venom, as some snakes and spiders do.",
-        "examples": [
-          "She wrote a venomous email attacking her coworker's character.",
-          "Watch out — that's a venomous snake, so keep your distance."
-        ],
-        "forms": [
-          "venomously"
-        ],
-        "history": "源自拉丁语 venenum（毒药），venom 经古法语进入英语；本义指毒液，后来把『话像毒液一样伤人』固定成比喻义，恶毒的言论就是语言里的毒液。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Venomous' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "venom 是毒液：venomous 的话就像从毒牙里喷出来的——句句带毒，专门伤人。",
-        "pronunciation": {
-          "fastIpa": "ˈvɛnəməs",
-          "notes": "重音在第一音节，三音节；中间和词尾都是弱读 /ə/，别读成三个饱满的元音。",
-          "slowIpa": "ˈvɛ nə məs"
-        },
-        "register": {
-          "explanation": "口语书面通用；形容言论时语气很重，形容动物时是中性的生物学描述。",
-          "level": "中性"
-        },
-        "sense": "Expressing bitter hatred; spiteful and poisonous in words or attitude — or, literally, producing venom.",
-        "synonyms": [
-          "spiteful",
-          "vicious",
-          "poisonous"
-        ],
-        "usageNotes": "美式科普常识：venomous 指靠咬/刺注入毒液，poisonous 指被吃下或触碰才中毒，两者别混用。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "毒液；恶意",
-            "pos": "noun",
-            "word": "venom"
+            "term": "venomous",
+            "chinese": "恶毒的；有毒的",
+            "ipa": "/ˈvɛnəməs/",
+            "originalMeaning": "Full of bitter hatred and spite, especially in words; literally, of an animal, able to inject venom by biting or stinging.",
+            "synonyms": [
+              "vicious",
+              "spiteful",
+              "vitriolic",
+              "poisonous"
+            ],
+            "antonyms": [
+              "kind",
+              "gentle",
+              "affectionate"
+            ],
+            "examples": [
+              "Her ex posted a venomous message about her for all their friends to see.",
+              "Most spiders in North America aren't venomous enough to seriously hurt people."
+            ],
+            "historicalEvolution": "From Anglo-French 'venimous', from 'venim', 'venom', which goes back to Latin 'venenum', 'poison, drug'. It entered English around 1300 for poisonous creatures and was used figuratively for spiteful people soon after."
+          },
+          {
+            "term": "spew venom",
+            "chinese": "恶语伤人；口吐恶言",
+            "ipa": "/ˈspju ˈvɛnəm/",
+            "originalMeaning": "To pour out hateful, bitter words, usually in an angry rant or online attack.",
+            "synonyms": [
+              "spew hate",
+              "lash out",
+              "rant"
+            ],
+            "antonyms": [
+              "speak kindly"
+            ],
+            "examples": [
+              "Anonymous accounts spewed venom at the referee after the game.",
+              "He spent the whole podcast spewing venom about his former bandmates."
+            ],
+            "historicalEvolution": "Combines 'spew' (Old English 'spīwan', to vomit) with 'venom' in its figurative sense; a common collocation in modern journalism."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈvɛ.nə.məs/",
+          "fastIpa": "/ˈvɛnəməs/",
+          "carefulSpeakerGuide": "VEN-uh-mus: three syllables, stress on the first. Start with a voiced /v/; the second and third vowels are weak schwas.",
+          "fastSpeechFeatures": [
+            "Both unstressed vowels reduce to schwa: /ˈvɛnəməs/.",
+            "The final s is voiceless."
+          ],
+          "intonationAndChunking": "a VENomous SNAKE ↘ / a VENomous REview: stress the first syllable, then the noun.",
+          "keyDifference": "Use /v/ (lower lip to teeth), not /w/ or /b/: 'venomous', not 'wenomous'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "venomous",
+              "explanation": "Literal use is usually not gradable ('a venomous snake'); figurative use is ('a more venomous attack'). Noun: venom ('words full of venom'). Learners often say 'poisonous snake'; biologists prefer 'venomous' for animals that bite or sting."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a rattlesnake coiled on a sun-baked desert rock, head raised and fangs slightly visible, warm late-afternoon side light, telephoto with shallow depth of field; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈvɛnəməs/"
       },
       "chinese": "恶毒的",
       "id": "11",
       "image": "vocab/scheming-people/11.webp",
-      "ipa": "ˈvɛnəməs",
+      "ipa": "/ˈvɛnəməs/",
       "word": "venomous"
     },
     {
       "analysis": {
+        "translation": "诡计多端的；暗中勾结的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'conniving' is common in American English for a sneaky, manipulative schemer, often in gossip and TV; the older sense 'secretly allowing wrongdoing' survives mainly in the verb 'connive at'.",
           "evidence": [
-            "美国新闻里形容串通官员与员工的常用词，如 conniving officials",
-            "美式发音 nai 读 /naɪ/，词尾 -ving 读 /vɪŋ/"
-          ],
-          "explanation": "美英通用；海报 IPA 把词尾写成 vin，本卡按标准美式 IPA 重标。",
-          "status": "shared"
+            "It is frequent in American casual and reality-TV talk: 'a conniving ex', 'conniving coworker'.",
+            "Today it rarely means 'covering for someone's wrongdoing'; that sense is formal and mostly British in 'connive at'.",
+            "It is strongly negative and personal; it describes someone's character."
+          ]
         },
-        "antonyms": [
-          "honest",
-          "open",
-          "aboveboard"
-        ],
-        "confusables": [
-          "convincing",
-          "conspiring"
-        ],
-        "definition": "Working together secretly and dishonestly to do something harmful or illegal; scheming with others while pretending to cooperate openly.",
-        "examples": [
-          "The conniving assistant leaked the boss's schedule to a rival team.",
-          "Two conniving officials covered up the missing funds together."
-        ],
-        "forms": [
-          "connivingly"
-        ],
-        "history": "源自拉丁语 connivere（眨眼、闭一只眼），由 con- 加 nivere（眨眼）构成；字面是『对坏事眨眨眼装看不见』，后引申为暗中串通、包庇同谋。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Conniving' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "connive 的词源是『眨眼装看不见』：同伙干坏事时他眨眨眼放行，转头还一起分赃——包庇加串通就是 conniving。",
-        "pronunciation": {
-          "fastIpa": "kəˈnaɪvɪŋ",
-          "notes": "重音在第二音节；首音节弱读 /kə/；-niving 读 /naɪvɪŋ/，海报标音漏了词尾的 ŋ。",
-          "slowIpa": "kə ˈnaɪ vɪŋ"
-        },
-        "register": {
-          "explanation": "口语书面通用，贬义；常与 officials、assistant 这类『内部人』搭配，强调里应外合。",
-          "level": "中性"
-        },
-        "sense": "Secretly cooperating with others in wrongdoing; scheming and covering for each other.",
-        "synonyms": [
-          "scheming",
-          "conspiring",
-          "colluding"
-        ],
-        "usageNotes": "⚠️ 海报 gloss『纵容的』只对应动词短语 connive at（对坏事默许纵容）的一面；形容人时 conniving 指暗中串通、包庇同伙搞阴谋，本卡 gloss 已订正为『密谋包庇的』。它与 conspiring 的区别：conniving 多一层『互相包庇、装看不见』。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "密谋；默许",
-            "pos": "verb",
-            "word": "connive"
+            "term": "conniving",
+            "chinese": "诡计多端的；暗中勾结的",
+            "ipa": "/kəˈnaɪvɪŋ/",
+            "originalMeaning": "Secretly scheming and manipulating others to get what one wants; older sense: secretly cooperating in or turning a blind eye to wrongdoing.",
+            "synonyms": [
+              "scheming",
+              "manipulative",
+              "underhanded",
+              "calculating"
+            ],
+            "antonyms": [
+              "honest",
+              "aboveboard",
+              "guileless"
+            ],
+            "examples": [
+              "His conniving business partner quietly moved the company's accounts into his own name.",
+              "On the reality show, she played the conniving villain who turned the others against each other."
+            ],
+            "historicalEvolution": "From Latin 'connivere' (also 'conivere'), 'to close the eyes, wink'. In the early 17th century 'connive' meant to pretend not to see wrongdoing, then to cooperate secretly in it; the adjective 'conniving' for a scheming person is chiefly 20th-century and especially American."
           },
           {
-            "chinese": "纵容；默许；串通",
-            "pos": "noun",
-            "word": "connivance"
+            "term": "connive with",
+            "chinese": "与……勾结；串通",
+            "ipa": "/kəˈnaɪv wɪð/",
+            "originalMeaning": "To cooperate secretly with someone to do something wrong or illegal.",
+            "synonyms": [
+              "collude with",
+              "conspire with",
+              "be in cahoots with"
+            ],
+            "antonyms": [
+              "expose",
+              "report"
+            ],
+            "examples": [
+              "Investigators believe the inspector connived with the builder to skip safety checks.",
+              "She connived with her brother to sell their parents' house without telling the rest of the family."
+            ],
+            "historicalEvolution": "The sense 'cooperate secretly' grew from 'connive' as winking at wrongdoing during the 17th and 18th centuries."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/kə.ˈnaɪ.vɪŋ/",
+          "fastIpa": "/kəˈnaɪvɪŋ/",
+          "carefulSpeakerGuide": "kuh-NYE-ving: three syllables, stress on NYE (rhymes with 'five'). The first syllable is a weak schwa; use a voiced /v/.",
+          "fastSpeechFeatures": [
+            "The first syllable is very short: /kə/.",
+            "Casual -ing may become /ɪn/: kuh-NYE-vin."
+          ],
+          "intonationAndChunking": "a conNIVing LITtle SNAKE ↘: stress NIV and the final noun.",
+          "keyDifference": "Use the gliding /aɪ/ ('nye'), not short /ɪ/ ('nivving'), and a real /v/."
+        },
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "conniving",
+              "explanation": "The -ing form of 'connive' used as an adjective: 'a conniving boss', 'He's so conniving'. Verb patterns: 'connive with someone', 'connive to do something', formal 'connive at something' (to turn a blind eye). Noun: connivance ('with the connivance of officials')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of two well-dressed men leaning close in a dim corner of a busy office party, one sliding a folded document to the other while both glance around to make sure no one is watching, warm low ambient light; the paper shows no readable text; no letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kəˈnaɪvɪŋ/"
       },
       "chinese": "密谋包庇的",
       "id": "12",
       "image": "vocab/scheming-people/12.webp",
-      "ipa": "kəˈnaɪvɪŋ",
+      "ipa": "/kəˈnaɪvɪŋ/",
       "word": "conniving"
     },
     {
       "analysis": {
+        "translation": "表里不一的；口是心非的；两面三刀的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'duplicitous' is educated, fairly formal American English for deliberately two-faced deceit; in conversation Americans more often say 'two-faced' or 'shady'.",
           "evidence": [
-            "美国政治新闻里批评政客表里不一的常用词，如 a duplicitous official",
-            "美式发音词头读 /du/ 不读 /dju/，词典标 duˈplɪsətəs"
-          ],
-          "explanation": "美英通用；海报 IPA 带英式 dju: 读法，本卡按美式 duˈplɪsətəs 收录。",
-          "status": "shared"
+            "It is common in political commentary, reviews and legal writing: 'a duplicitous campaign'.",
+            "Everyday speech prefers 'two-faced', 'fake' or 'shady'.",
+            "The noun 'duplicity' is about as frequent as the adjective in edited writing."
+          ]
         },
-        "antonyms": [
-          "honest",
-          "sincere",
-          "straightforward"
-        ],
-        "confusables": [
-          "duplicate",
-          "duplicity"
-        ],
-        "definition": "Deceitful in a deliberate, two-faced way: saying one thing while doing or intending the opposite.",
-        "examples": [
-          "He's duplicitous — he praises you in person and mocks you in the group chat.",
-          "Voters punished the duplicitous official who promised tax cuts while planning fee hikes."
-        ],
-        "forms": [
-          "duplicitously"
-        ],
-        "history": "源自拉丁语 duplicitas（双重、两面），来自 duplex（双层的，duo 二 + plicare 折叠）；字面就是『一张脸折成两层』，表里不一的画面感与词源完全吻合。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Duplicitous' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "du- 是『二』（dual 双的）：duplicitous 的人有两张脸、两套话——当面一套背后一套，就是两面派。",
-        "pronunciation": {
-          "fastIpa": "duˈplɪsətəs",
-          "notes": "重音在第二音节；美式词头读 /du/（不是英式的 /dju/）；-citous 读 /sətəs/ 弱读，别逐字硬读。",
-          "slowIpa": "du ˈplɪ sə təs"
-        },
-        "register": {
-          "explanation": "语气偏正式，多见于新闻评论和正式批评；日常口语里美国人更常说 two-faced。",
-          "level": "正式"
-        },
-        "sense": "Two-faced and deceitful; deliberately saying one thing and doing another.",
-        "synonyms": [
-          "two-faced",
-          "deceitful",
-          "hypocritical"
-        ],
-        "usageNotes": "日常口语版的同义词是 two-faced（两面派），duplicitous 更书面；它的名词 duplicity 本身就是常用词（表里不一、口是心非），写作里 duplicity 比形容词还常见。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "表里不一；口是心非",
-            "pos": "noun",
-            "word": "duplicity"
+            "term": "duplicitous",
+            "chinese": "表里不一的；口是心非的",
+            "ipa": "/duˈplɪsətəs/",
+            "originalMeaning": "Deliberately deceitful in a two-faced way: saying or appearing to do one thing while intending another. Formal.",
+            "synonyms": [
+              "two-faced",
+              "deceitful",
+              "double-dealing",
+              "dishonest"
+            ],
+            "antonyms": [
+              "honest",
+              "sincere",
+              "straightforward"
+            ],
+            "examples": [
+              "The senator's duplicitous voting record angered supporters on both sides.",
+              "In the thriller, the friendly neighbor turns out to be the most duplicitous character of all."
+            ],
+            "historicalEvolution": "From 'duplicity', which came through Old French from Late Latin 'duplicitas', 'doubleness' (from 'duplex', double), recorded in English from the 15th century. The adjective 'duplicitous' is a 20th-century formation."
+          },
+          {
+            "term": "two-faced",
+            "chinese": "两面三刀的；两面派的",
+            "ipa": "/ˈtuˌfeɪst/",
+            "originalMeaning": "Informal: acting friendly to someone's face while saying or doing bad things behind their back.",
+            "synonyms": [
+              "fake",
+              "duplicitous",
+              "backstabbing"
+            ],
+            "antonyms": [
+              "genuine",
+              "sincere",
+              "loyal"
+            ],
+            "examples": [
+              "She was sweet to me at the party and then trashed me in the group chat; she's so two-faced.",
+              "I can't stand two-faced people who flatter the boss and complain about him later."
+            ],
+            "historicalEvolution": "From the image of a person with two faces, as in the Roman god Janus; the figurative sense 'deceitful' is recorded from the early 17th century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/du.ˈplɪ.sə.təs/",
+          "fastIpa": "/duˈplɪsəɾəs/",
+          "carefulSpeakerGuide": "doo-PLISS-uh-tus: four syllables, stress on PLISS. The 'c' is /s/. Americans usually start with 'doo', not 'dyoo'.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: '-citous' sounds like 'suh-dus' /səɾəs/.",
+            "The p after the unstressed first syllable is aspirated because it begins the stressed syllable."
+          ],
+          "intonationAndChunking": "a duPLIcitous POLitician ↘: stress PLI, then the noun.",
+          "keyDifference": "Put the stress on the second syllable (doo-PLISS-) and flap the t in fast speech."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "duplicitous",
+              "explanation": "Gradable: 'more duplicitous'. Used for people and their behavior ('duplicitous tactics'). Noun: duplicity (uncountable: 'an act of duplicity'); adverb: duplicitously. Don't confuse with 'duplicate' (a copy)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling man warmly shaking hands with a colleague in an office, while his other hand behind his back is crossing his fingers, natural daylight from tall windows, slightly low camera angle; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/duˈplɪsəɾəs/"
       },
       "chinese": "表里不一的",
       "id": "13",
       "image": "vocab/scheming-people/13.webp",
-      "ipa": "duˈplɪsətəs",
+      "ipa": "/duˈplɪsəɾəs/",
       "word": "duplicitous"
     },
     {
       "analysis": {
+        "translation": "精于算计的；工于心计的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'calculating' as an adjective is natural American English for someone who coldly plans everything for personal gain; it is clearly critical.",
           "evidence": [
-            "美国日常与影视里固定搭配 cold and calculating 形容冷酷算计的人",
-            "美式发音词尾 -lating 带次重音，读 /ˌleɪtɪŋ/"
-          ],
-          "explanation": "美英通用；海报 IPA 拼写严重混乱，本卡按美式 ˈkælkjəˌleɪtɪŋ 全部重标。",
-          "status": "shared"
+            "Common in character descriptions: 'cold and calculating', 'a calculating politician'.",
+            "It differs from 'calculated' ('a calculated risk'), which describes a decision, often neutrally.",
+            "It is less sneaky than 'devious' and focuses on cold self-interest."
+          ]
         },
-        "antonyms": [
-          "spontaneous",
-          "naive",
-          "warm-hearted"
-        ],
-        "confusables": [
-          "calculation"
-        ],
-        "definition": "Carefully planning everything in advance for your own advantage, without letting emotions or kindness affect your decisions.",
-        "examples": [
-          "She's cold and calculating — every favor she does comes with a price tag.",
-          "The calculating CEO waited three months before making his move."
-        ],
-        "forms": [
-          "calculatingly"
-        ],
-        "history": "源自拉丁语 calculus（小石子），古罗马人用小石子计数，calculate 由此而来；calculating 把『算账』的画面搬到人际上：连人情都一笔一笔算清的人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Calculating' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "calculate 是算账：calculating 的人心里有台计算器，连帮你一把都要先算回报——精于算计就是这么来的。",
-        "pronunciation": {
-          "fastIpa": "ˈkælkjəˌleɪtɪŋ",
-          "notes": "重音在第一音节，-late 带次重音；kjə 连读成一个音节；海报标音 kealkjolertɪŋ 完全不可靠，已重标。",
-          "slowIpa": "ˈkæl kjə ˌleɪ tɪŋ"
-        },
-        "register": {
-          "explanation": "口语书面通用，贬义；常与 cold 搭配（cold and calculating），是形容『腹黑』的核心词之一。",
-          "level": "中性"
-        },
-        "sense": "Coldly planning your moves for personal gain; never acting on impulse or kindness.",
-        "synonyms": [
-          "scheming",
-          "shrewd",
-          "manipulative"
-        ],
-        "usageNotes": "calculate/calculation 本身是中性的『计算』，但 calculating 形容人几乎总是贬义；它和 shrewd 的区别在温度：shrewd 是精明（可褒），calculating 是冷冰冰地算计（贬）。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "计算；算计",
-            "pos": "verb",
-            "word": "calculate"
+            "term": "calculating",
+            "chinese": "精于算计的",
+            "ipa": "/ˈkælkjəˌleɪtɪŋ/",
+            "originalMeaning": "Coldly planning one's actions in advance for personal advantage, without letting emotion, loyalty or kindness interfere.",
+            "synonyms": [
+              "scheming",
+              "shrewd",
+              "manipulative",
+              "cold-blooded"
+            ],
+            "antonyms": [
+              "impulsive",
+              "spontaneous",
+              "warmhearted",
+              "naive"
+            ],
+            "examples": [
+              "Behind his easygoing smile was a calculating mind that tracked every favor owed.",
+              "Fans loved the character because she was so calm and calculating under pressure."
+            ],
+            "historicalEvolution": "From 'calculate', from Late Latin 'calculare', from 'calculus', a small pebble used for counting. The adjective sense 'shrewdly scheming' developed from the idea of counting up advantages, and is recorded from the late 18th century."
           },
           {
-            "chinese": "计算；盘算",
-            "pos": "noun",
-            "word": "calculation"
+            "term": "cold and calculating",
+            "chinese": "冷酷且工于心计",
+            "ipa": "/ˈkoʊld ən ˈkælkjəˌleɪtɪŋ/",
+            "originalMeaning": "Unemotional and strategic in a way that seems heartless; a fixed pairing used to criticize someone's character.",
+            "synonyms": [
+              "cold-blooded",
+              "ruthless",
+              "unfeeling"
+            ],
+            "antonyms": [
+              "warm and caring",
+              "impulsive"
+            ],
+            "examples": [
+              "The jury saw him as cold and calculating, not as a man who snapped in the heat of the moment.",
+              "People call her cold and calculating, but she's just careful."
+            ],
+            "historicalEvolution": "A common binomial pairing in modern English, frequent in crime reporting and character descriptions."
+          },
+          {
+            "term": "calculated risk",
+            "chinese": "经过权衡的风险",
+            "ipa": "/ˈkælkjəˌleɪtɪd ˈrɪsk/",
+            "originalMeaning": "A risk taken after carefully weighing the possible gains and losses; neutral or positive, unlike 'calculating'.",
+            "synonyms": [
+              "gamble",
+              "educated risk"
+            ],
+            "antonyms": [
+              "reckless gamble",
+              "blind risk"
+            ],
+            "examples": [
+              "Quitting my job to start the bakery was a calculated risk.",
+              "The coach took a calculated risk by going for it on fourth down."
+            ],
+            "historicalEvolution": "Recorded from the 1940s, notably in American military and business writing."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkæl.kjə.ˌleɪ.tɪŋ/",
+          "fastIpa": "/ˈkælkjəˌleɪɾɪŋ/",
+          "carefulSpeakerGuide": "KAL-kyuh-lay-ting: four syllables, main stress on KAL, a lighter beat on LAY. The 'cu' hides a 'y': KAL-kyuh.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: '-lating' sounds like 'lay-ding' /leɪɾɪŋ/.",
+            "The l in 'cal-' is dark before k."
+          ],
+          "intonationAndChunking": "COLD and CALculating ↘: stress COLD and KAL; 'and' reduces to /ən/.",
+          "keyDifference": "Stress the first syllable (KAL-), include the /j/ glide, and flap the t."
+        },
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "calculating",
+              "explanation": "The -ing form of 'calculate' used as an adjective for a person's character: 'a calculating woman', 'He's very calculating'. Contrast the -ed form 'calculated' for a planned act: 'a calculated move', 'a calculated risk'. As a verb, 'calculate' simply means to work out numbers."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a composed businessman studying a chessboard in a quiet club, chin resting on his hand, eyes cold and focused as his opponent hesitates, soft directional window light; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkælkjəˌleɪɾɪŋ/"
       },
       "chinese": "精于算计的",
       "id": "14",
       "image": "vocab/scheming-people/14.webp",
-      "ipa": "ˈkælkjəˌleɪtɪŋ",
+      "ipa": "/ˈkælkjəˌleɪɾɪŋ/",
       "word": "calculating"
     },
     {
       "analysis": {
+        "translation": "鬼鬼祟祟的；偷偷摸摸的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'sneaky' is everyday American English for doing things secretly or slightly dishonestly; it can be negative or playful.",
           "evidence": [
-            "美国口语里形容偷偷摸摸行为的高频词，如 a sneaky trick",
-            "动词 sneak 的美式口语过去式 snuck 是典型的美式用法"
-          ],
-          "explanation": "美英通用；其动词 sneak 在美国口语里常用不规则过去式 snuck，这是很美式的说法。",
-          "status": "shared"
+            "It is extremely common in casual speech: 'That was sneaky', 'sneaky fees'.",
+            "Playful uses are frequent too: 'a sneaky snack', 'a sneaky good restaurant' (surprisingly good).",
+            "It is milder and more informal than 'devious' or 'underhanded'."
+          ]
         },
-        "antonyms": [
-          "open",
-          "honest",
-          "aboveboard"
-        ],
-        "confusables": [
-          "snaky",
-          "sneaker"
-        ],
-        "definition": "Doing things secretly or in a dishonest way, hoping not to be noticed; behaving in an underhanded, furtive manner.",
-        "examples": [
-          "That was a sneaky way to read my messages without asking.",
-          "He took a sneaky photo of the whiteboard before the meeting ended."
-        ],
-        "forms": [
-          "sneakily",
-          "sneakier",
-          "sneakiest"
-        ],
-        "history": "sneak 源自古英语 snican（爬行、潜行），本义是像蛇一样贴地爬行接近目标；sneaky 保留了这份『贴着墙根、怕被看见』的动作画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sneaky' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "sneak 是踮着脚偷偷走：sneaky 的人做事永远踮着脚，生怕发出一点声音被你发现。",
-        "pronunciation": {
-          "fastIpa": "ˈsniki",
-          "notes": "重音在第一音节；ea 读长音 /i/；sn- 连读，别在中间加元音。",
-          "slowIpa": "ˈsni ki"
-        },
-        "register": {
-          "explanation": "日常口语高频词，语气可轻（小调皮）可重（不光彩），是美国人形容鬼鬼祟祟的第一反应词。",
-          "level": "日常口语"
-        },
-        "sense": "Secretive and underhanded; doing things quietly so nobody notices.",
-        "synonyms": [
-          "furtive",
-          "sly",
-          "underhanded"
-        ],
-        "usageNotes": "美式口语特色：sneak 的过去式除了 sneaked，美国人日常更爱说 snuck（He snuck out）；sneaky 夸小孩可以是『小机灵鬼』式的玩笑，形容同事则是不光彩的指控，看对象定轻重。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "偷偷地做；潜行",
-            "pos": "verb",
-            "word": "sneak"
+            "term": "sneaky",
+            "chinese": "鬼鬼祟祟的；偷偷摸摸的",
+            "ipa": "/ˈsniki/",
+            "originalMeaning": "Doing things secretly or in a slightly dishonest way to avoid being noticed; also used playfully for small, clever secret acts.",
+            "synonyms": [
+              "sly",
+              "underhanded",
+              "furtive",
+              "shifty"
+            ],
+            "antonyms": [
+              "open",
+              "honest",
+              "upfront"
+            ],
+            "examples": [
+              "The airline added sneaky fees that only showed up on the last page of checkout.",
+              "My dog has a sneaky habit of stealing socks when no one's looking."
+            ],
+            "historicalEvolution": "From 'sneak', recorded from the late 16th century and of uncertain origin, possibly related to Old English 'snīcan', to creep. 'Sneaky' with the suffix '-y' appears in the 19th century."
+          },
+          {
+            "term": "sneak around",
+            "chinese": "偷偷摸摸地行事；背着人干事",
+            "ipa": "/ˈsnik əˈraʊnd/",
+            "originalMeaning": "To do things secretly, often hiding where you go or whom you see, especially from a partner or parents.",
+            "synonyms": [
+              "go behind someone's back",
+              "skulk",
+              "creep around"
+            ],
+            "antonyms": [
+              "be upfront",
+              "be open"
+            ],
+            "examples": [
+              "She found out he'd been sneaking around with someone from work.",
+              "We used to sneak around the house at night to raid the freezer."
+            ],
+            "historicalEvolution": "Combines 'sneak' with 'around' in the sense 'here and there'; a common American phrasal verb in the 20th century."
+          },
+          {
+            "term": "sneak a peek",
+            "chinese": "偷看一眼",
+            "ipa": "/ˈsnik ə ˈpik/",
+            "originalMeaning": "To take a quick secret look at something you aren't supposed to see yet.",
+            "synonyms": [
+              "peek",
+              "take a quick look",
+              "steal a glance"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I snuck a peek at my birthday present in my mom's closet.",
+              "Fans got to sneak a peek at the new trailer before it officially dropped."
+            ],
+            "historicalEvolution": "A rhyming colloquial phrase; 'sneak peek' as a noun for a preview became common in American media in the late 20th century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsni.ki/",
+          "fastIpa": "/ˈsniki/",
+          "carefulSpeakerGuide": "SNEE-kee: two syllables, stress on the first. Long 'ee' in both syllables; the k is clear.",
+          "fastSpeechFeatures": [
+            "In 'sneak around', the k links into the vowel: /ˈsni kəˈraʊnd/.",
+            "American past tense 'snuck' /snʌk/ is very common in speech alongside 'sneaked'."
+          ],
+          "intonationAndChunking": "that was SNEAky ↘ / SNEAky FEES: stress the first syllable.",
+          "keyDifference": "Keep the long /i/ ('snee-'), not short /ɪ/ ('snick-ee')."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sneaky",
+              "explanation": "Gradable: 'sneakier, sneakiest'. Adverb: sneakily. The base verb 'sneak' has two past forms: 'sneaked' (standard in edited writing) and 'snuck' (very common in American speech and now widely accepted)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young boy in pajamas tiptoeing across a dark kitchen toward an open cookie jar, glancing over his shoulder, lit by the cool glow of an open refrigerator; no visible text, labels, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsniki/"
       },
       "chinese": "偷偷摸摸的",
       "id": "15",
       "image": "vocab/scheming-people/15.webp",
-      "ipa": "ˈsniki",
+      "ipa": "/ˈsniki/",
       "word": "sneaky"
     },
     {
       "analysis": {
+        "translation": "阴险的；邪恶的；不祥的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'sinister' is natural American English for something that seems evil or threatening; it is common in news, film reviews and conversation.",
           "evidence": [
-            "美国影视与新闻里形容阴森氛围的常用词，如 a sinister figure",
-            "美式发音词尾 -ster 读儿化的 /stɚ/"
-          ],
-          "explanation": "美英通用；海报 IPA 是无 r 音的英式读法，本卡按美式 ˈsɪnɪstɚ 收录。",
-          "status": "shared"
+            "Reviews describe 'a sinister villain', 'a sinister soundtrack'.",
+            "News uses 'something more sinister' to suggest crime behind an innocent-looking event.",
+            "It describes appearance or intent, often hinting at evil rather than proving it."
+          ]
         },
-        "antonyms": [
-          "benign",
-          "reassuring",
-          "harmless"
-        ],
-        "confusables": [
-          "minister"
-        ],
-        "definition": "Seeming evil or dangerous; suggesting that something bad, harmful, or criminal is planned or about to happen.",
-        "examples": [
-          "The empty house at the end of the street had a sinister feel to it.",
-          "There's something sinister about how he smiles whenever a coworker fails."
-        ],
-        "forms": [
-          "sinisterly"
-        ],
-        "history": "源自拉丁语 sinister（左边的、在左侧的）；古罗马占卜把左侧视为不祥之兆，这个词由此染上『不祥、邪恶』的色彩，是英语里最有名的词源偏见故事之一。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sinister' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "sinister 的词源是『左边』：古罗马人觉得左边不吉利——记住这个老偏见，就记住它为什么表示邪恶不祥。",
-        "pronunciation": {
-          "fastIpa": "ˈsɪnɪstɚ",
-          "notes": "重音在第一音节，三音节；词尾美式读 /stɚ/ 带 r 音，海报的英式标音没有 r，本卡已补上。",
-          "slowIpa": "ˈsɪ nɪ stɚ"
-        },
-        "register": {
-          "explanation": "口语书面通用，多用于形容氛围、人物气场和征兆；语气阴森，影视评论里尤其常见。",
-          "level": "中性"
-        },
-        "sense": "Giving the impression that something evil or harmful is intended or about to happen.",
-        "synonyms": [
-          "ominous",
-          "menacing",
-          "evil"
-        ],
-        "usageNotes": "sinister 更多形容『透着恶意的氛围或苗头』（a sinister plot/figure/feel），不直接等同于『坏人』本身；形容人时指其气场阴森可疑，这点与 malicious 的明确恶意不同。",
-        "wordFamily": [
+        "terms": [
           {
-            "word": "sinisterly",
-            "pos": "adverb",
-            "chinese": "阴险地；不祥地"
+            "term": "sinister",
+            "chinese": "阴险的；不祥的",
+            "ipa": "/ˈsɪnəstɚ/",
+            "originalMeaning": "Giving the impression that something evil, harmful or criminal is intended or about to happen.",
+            "synonyms": [
+              "menacing",
+              "ominous",
+              "evil",
+              "threatening"
+            ],
+            "antonyms": [
+              "benign",
+              "innocent",
+              "harmless"
+            ],
+            "examples": [
+              "The abandoned amusement park looked even more sinister after dark.",
+              "Police first thought the man had simply wandered off, but they now suspect something sinister."
+            ],
+            "historicalEvolution": "From Latin 'sinister', 'left, on the left side'. Because Roman and later European tradition linked the left with bad omens, the word meant 'unlucky' and 'dishonest' in Middle English; the sense 'suggesting evil' was established by the 16th century. Heraldry still uses it for 'left'."
           },
           {
-            "word": "sinisterness",
-            "pos": "noun",
-            "chinese": "阴险；不祥"
+            "term": "something more sinister",
+            "chinese": "更阴险的隐情；背后的阴谋",
+            "ipa": "/ˈsʌmθɪŋ ˈmɔr ˈsɪnəstɚ/",
+            "originalMeaning": "A hidden, worse explanation, usually crime or evil intent, behind something that looked innocent.",
+            "synonyms": [
+              "foul play",
+              "a darker motive"
+            ],
+            "antonyms": [
+              "an innocent explanation"
+            ],
+            "examples": [
+              "At first it looked like a glitch, but the outage turned out to be something more sinister.",
+              "His sudden interest in my finances made me wonder if there was something more sinister going on."
+            ],
+            "historicalEvolution": "A stock phrase in modern journalism and crime fiction."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɪ.nə.stɚ/",
+          "fastIpa": "/ˈsɪnəstɚ/",
+          "carefulSpeakerGuide": "SIN-uh-ster: three syllables, stress on the first. Short /ɪ/ as in 'sit'; the second vowel is a schwa; end with an r-colored vowel.",
+          "fastSpeechFeatures": [
+            "The middle syllable is a light schwa: /ˈsɪnəstɚ/.",
+            "The final -er is one r-colored vowel /ɚ/."
+          ],
+          "intonationAndChunking": "something more SINister ↘: stress the first syllable of 'sinister' as the focus.",
+          "keyDifference": "Stress the first syllable (SIN-), not the second, and end with American r."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sinister",
+              "explanation": "Gradable: 'more sinister', 'most sinister' (not 'sinisterer'). Used before nouns ('a sinister plot') and after linking verbs ('It looked sinister'). Common pattern: 'something sinister about him'. Adverb: sinisterly (rare)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of a lone figure in a long dark coat standing motionless under a flickering streetlight on an empty foggy street at night, face in shadow, watching a house with one lit window; no visible text, signs, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsɪnəstɚ/"
       },
       "chinese": "邪恶的",
       "id": "16",
       "image": "vocab/scheming-people/16.webp",
-      "ipa": "ˈsɪnɪstɚ",
+      "ipa": "/ˈsɪnəstɚ/",
       "word": "sinister"
     },
     {
       "analysis": {
+        "translation": "狡猾的；老谋深算的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'wily' is natural American English, though a bit old-fashioned and often affectionate, especially in 'wily old fox' or 'wily veteran'.",
           "evidence": [
-            "美国故事与谈判报道里形容老练对手的常用词，如 a wily veteran",
-            "名词复数 wiles（花招）在美式书面语里常见"
-          ],
-          "explanation": "美英通用，按美式读法 ˈwaɪli 收录。",
-          "status": "shared"
+            "Sports and politics writing uses 'a wily veteran' or 'a wily old campaigner' admiringly.",
+            "Americans know it from the cartoon character Wile E. Coyote, whose name puns on 'wily'.",
+            "It is less negative than 'cunning'; it often suggests experience."
+          ]
         },
-        "antonyms": [
-          "naive",
-          "straightforward",
-          "guileless"
-        ],
-        "confusables": [
-          "Wiley"
-        ],
-        "definition": "Skilled at getting what you want by using clever tricks and deception, often developed through long experience.",
-        "examples": [
-          "The wily veteran negotiator outplayed the younger team at every turn.",
-          "A wily cat always finds a way into the treat cabinet."
-        ],
-        "forms": [
-          "wilier",
-          "wiliest",
-          "wilily"
-        ],
-        "history": "来自名词 wile（诡计、花招），可能源自古诺尔斯语 vél（机关、计谋）；wily 就是『浑身都是花招』，和狡猾的老狐狸形象天然绑定。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Wily' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "wily 的名词 wiles 就是『花招』：一个人浑身上下都是 wiles，花招多到数不清，就是 wily。",
-        "pronunciation": {
-          "fastIpa": "ˈwaɪli",
-          "notes": "重音在第一音节；w- 后接双元音 /aɪ/，读『外-里』的连读感，别读成 /wɪli/。",
-          "slowIpa": "ˈwaɪ li"
-        },
-        "register": {
-          "explanation": "口语书面通用；语气常带一点对老练的佩服，贬义比 cunning 稍轻。",
-          "level": "中性"
-        },
-        "sense": "Full of clever tricks; experienced at deceiving and outsmarting others.",
-        "synonyms": [
-          "cunning",
-          "crafty",
-          "sly"
-        ],
-        "usageNotes": "wily 常暗示『经验老到』（a wily old fox / a wily veteran），有时是半开玩笑的佩服；名词 wiles（花招、手段）多以复数出现，如 use all her wiles。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "诡计；花招",
-            "pos": "noun",
-            "word": "wiles"
+            "term": "wily",
+            "chinese": "狡猾的；老谋深算的",
+            "ipa": "/ˈwaɪli/",
+            "originalMeaning": "Skilled at outwitting others through clever tricks, often thanks to long experience; can be admiring rather than harsh.",
+            "synonyms": [
+              "crafty",
+              "cunning",
+              "shrewd",
+              "artful"
+            ],
+            "antonyms": [
+              "naive",
+              "ingenuous",
+              "artless"
+            ],
+            "examples": [
+              "The wily old senator always seemed to know exactly how many votes he had.",
+              "That wily raccoon figured out how to unlatch the cooler on our campsite."
+            ],
+            "historicalEvolution": "From 'wile', a trick, plus '-y'. 'Wile' appears in late Old English and early Middle English and may come from Old Norse 'vél', 'trick, craft', though its origin is not certain. 'Wily' is recorded from around 1300."
           },
           {
-            "chinese": "狡猾",
-            "pos": "noun",
-            "word": "wiliness"
+            "term": "wily old fox",
+            "chinese": "老狐狸",
+            "ipa": "/ˈwaɪli ˌoʊld ˈfɑks/",
+            "originalMeaning": "An experienced, clever person who is hard to outwit; usually said with grudging admiration.",
+            "synonyms": [
+              "sly old fox",
+              "old pro",
+              "shrewd operator"
+            ],
+            "antonyms": [
+              "greenhorn",
+              "rookie"
+            ],
+            "examples": [
+              "Our landlord is a wily old fox; he knows every loophole in the lease.",
+              "Everyone underestimated the coach, but the wily old fox outmaneuvered them all."
+            ],
+            "historicalEvolution": "Builds on the long European tradition of the fox as a trickster in fables; the phrase is a common idiom in modern English."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwaɪ.li/",
+          "fastIpa": "/ˈwaɪli/",
+          "carefulSpeakerGuide": "WY-lee: two syllables, stress on the first. Round the lips for /w/ (not /v/), then the gliding vowel of 'why', and a clear l.",
+          "fastSpeechFeatures": [
+            "The l between vowels is light and clear: /ˈwaɪli/.",
+            "In 'wily old fox', the final vowel links smoothly into 'old'."
+          ],
+          "intonationAndChunking": "a WIly old FOX ↘: stress WI and FOX; 'old' is lighter.",
+          "keyDifference": "Use a rounded /w/ ('why-lee'), not /v/ ('vy-lee'), and the long /aɪ/, not short /ɪ/ as in 'willy'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "wily",
+              "explanation": "Gradable: 'wilier, wiliest'. Noun: wiliness. Mostly used before nouns ('a wily opponent'). The related plural noun 'wiles' means tricks or charms ('used all her wiles')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a gray-haired man at a farmers market haggling with a young vendor, eyes twinkling as he points at a crate of apples with a knowing smile while the vendor scratches his head, bright morning light; no visible text, signs, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈwaɪli/"
       },
       "chinese": "狡猾的",
       "id": "17",
       "image": "vocab/scheming-people/17.webp",
-      "ipa": "ˈwaɪli",
+      "ipa": "/ˈwaɪli/",
       "word": "wily"
     },
     {
       "analysis": {
+        "translation": "密谋的；共谋的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'conspiring' is natural American English as the -ing form of 'conspire'; as a standalone adjective it is less common than 'scheming' or 'conspiratorial'.",
           "evidence": [
-            "美国新闻里描述密谋行为的常用动词分词形式，如 conspiring to fix prices",
-            "美式发音 -spiring 带 r 音，读 /spaɪrɪŋ/"
-          ],
-          "explanation": "美英通用；海报 IPA 把 spaɪr 误写成 spare，本卡按美式 kənˈspaɪrɪŋ 重标。",
-          "status": "shared"
+            "News uses the verb constantly: 'charged with conspiring to commit fraud'.",
+            "As an adjective it appears in phrases like 'a conspiring group of aides', but 'conspiratorial' is more common for looks and tones ('a conspiratorial whisper').",
+            "Figurative 'circumstances conspired to…' is common in educated writing."
+          ]
         },
-        "antonyms": [
-          "loyal",
-          "aboveboard",
-          "transparent"
-        ],
-        "confusables": [
-          "inspiring",
-          "conspiracy"
-        ],
-        "definition": "Secretly planning together with others to do something unlawful or harmful; plotting behind closed doors.",
-        "examples": [
-          "The conspiring managers met after hours to plan the takeover.",
-          "It felt like the whole team was conspiring to keep me out of the loop."
-        ],
-        "forms": [
-          "conspires",
-          "conspired"
-        ],
-        "history": "源自拉丁语 conspirare（一起呼吸），由 con-（一起）加 spirare（呼吸）构成；字面是『凑在一起呼吸』——密谋者正是这样头碰头、压低声音商量坏事的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Conspiring' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "conspirare 是『一起呼吸』：几个人头凑在一起、压低呼吸商量见不得光的事——密谋的画面就是这么来的。",
-        "pronunciation": {
-          "fastIpa": "kənˈspaɪrɪŋ",
-          "notes": "重音在第二音节；spir 读 /spaɪr/ 带 r 音，不是海报写的 spare /spɛr/；首音节弱读 /kən/。",
-          "slowIpa": "kən ˈspaɪ rɪŋ"
-        },
-        "register": {
-          "explanation": "口语书面通用；法律与新闻语境指真正的共谋，日常也可开玩笑地夸张使用。",
-          "level": "中性"
-        },
-        "sense": "Plotting secretly with others to do something dishonest or illegal.",
-        "synonyms": [
-          "scheming",
-          "plotting",
-          "conniving"
-        ],
-        "usageNotes": "conspiring 是动词 conspire 的现在分词，海报把它当形容词摆在词云里；更常见的说法是名词 conspiracy（阴谋）和形容词 conspiratorial（密谋的；阴谋论式的）。它与 conniving 的区别：conspiring 强调『共同谋划』，conniving 还多一层互相包庇。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "密谋；共谋",
-            "pos": "verb",
-            "word": "conspire"
+            "term": "conspiring",
+            "chinese": "密谋的；共谋的",
+            "ipa": "/kənˈspaɪrɪŋ/",
+            "originalMeaning": "Secretly planning together with others to do something harmful or illegal; the -ing form of 'conspire'.",
+            "synonyms": [
+              "plotting",
+              "scheming",
+              "colluding"
+            ],
+            "antonyms": [
+              "acting openly"
+            ],
+            "examples": [
+              "The two executives were caught conspiring to fix prices.",
+              "I came home to find my kids conspiring in whispers about a surprise party."
+            ],
+            "historicalEvolution": "From Old French 'conspirer', from Latin 'conspirare', literally 'to breathe together', hence 'to agree, to plot' (con- 'together' + spirare 'to breathe'). It entered English in the late 14th century."
           },
           {
-            "chinese": "阴谋；共谋",
-            "pos": "noun",
-            "word": "conspiracy"
+            "term": "conspire to",
+            "chinese": "密谋做……；共同导致",
+            "ipa": "/kənˈspaɪɚ tu/",
+            "originalMeaning": "To plan secretly with others to do something wrong; figuratively, of events or circumstances, to combine to produce a bad result.",
+            "synonyms": [
+              "plot to",
+              "scheme to",
+              "combine to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Three men were convicted of conspiring to rob an armored truck.",
+              "Rain, traffic and a dead phone conspired to make me an hour late for the interview."
+            ],
+            "historicalEvolution": "The pattern 'conspire to do something' has been used since Middle English; the figurative sense with events as subject is recorded from the 16th century."
           },
           {
-            "chinese": "共谋者；阴谋家",
-            "pos": "noun",
-            "word": "conspirator"
+            "term": "conspiracy theory",
+            "chinese": "阴谋论",
+            "ipa": "/kənˈspɪrəsi ˌθiəri/",
+            "originalMeaning": "A belief that a secret group is behind an event or situation, usually held without good evidence.",
+            "synonyms": [
+              "conspiracy",
+              "cover-up theory"
+            ],
+            "antonyms": [
+              "official explanation"
+            ],
+            "examples": [
+              "My uncle believes every conspiracy theory he sees on social media.",
+              "The film plays with conspiracy theories about the moon landing."
+            ],
+            "historicalEvolution": "Recorded from the late 19th century, and widely used in the US after the 1960s, especially in discussions of the Kennedy assassination."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/kən.ˈspaɪ.rɪŋ/",
+          "fastIpa": "/kənˈspaɪɚɪŋ/",
+          "carefulSpeakerGuide": "kun-SPY-ring: three syllables, stress on SPY. The p after s is unaspirated; the vowel glides 'eye' into an American r.",
+          "fastSpeechFeatures": [
+            "The first syllable is a weak /kən/.",
+            "Many speakers say '-spire-' as two quick beats, 'spy-er', before -ing: /ˈspaɪɚɪŋ/."
+          ],
+          "intonationAndChunking": "caught conSPIRing to fix PRICes ↘: stress SPI and the final content word.",
+          "keyDifference": "Put the stress on SPI and make the r clear; don't stress the first syllable ('CON-spiring')."
+        },
+        "grammar": {
+          "structure": "Present participle used as an adjective",
+          "points": [
+            {
+              "label": "Present participle",
+              "excerpt": "conspiring",
+              "explanation": "The -ing form of the regular intransitive verb 'conspire' (conspired, conspiring). Patterns: 'conspire with someone', 'conspire against someone', 'conspire to do something'. Related nouns: conspiracy, conspirator; adjective: conspiratorial ('a conspiratorial wink')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of three people huddled around a small table in a dim back room, heads close together over a hand-drawn map, one glancing toward the door, a single hanging bulb casting hard light and deep shadows; the map has no readable text; no letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kənˈspaɪɚɪŋ/"
       },
       "chinese": "密谋的",
       "id": "18",
       "image": "vocab/scheming-people/18.webp",
-      "ipa": "kənˈspaɪrɪŋ",
+      "ipa": "/kənˈspaɪɚɪŋ/",
       "word": "conspiring"
     }
   ]

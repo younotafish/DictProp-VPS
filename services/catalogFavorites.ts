@@ -49,8 +49,11 @@ export interface CatalogFavoriteDraft {
   analysisRev?: string;
 }
 
-/** A favorite's key in the favorites index: its catalog and line together, so no two catalogs ever share one. */
-export const catalogFavoriteKey = (kind: CatalogFavoriteKind, catalogSentenceId: string): string =>
+/**
+ * A favorite's key in the favorites index: its catalog and line together, so no two catalogs ever share one. A
+ * themed word's key ('vocab:<word id>') names its notebook favorite (services/vocabFavorites.ts).
+ */
+export const catalogFavoriteKey = (kind: CatalogKind, catalogSentenceId: string): string =>
   `${kind}:${catalogSentenceId}`;
 
 /** A favorite's item id: RedNote's shipped one for its lines, the general one behind a prefix of its own for the rest. */

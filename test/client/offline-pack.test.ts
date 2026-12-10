@@ -129,11 +129,12 @@ test('the build’s manifest lists the catalog folders’ files with their size,
   writeFileSync(join(out, 'assets/index-a.js'), 'x');
   const manifest = buildCatalogOfflineManifest(out, {
     rednote: { collections: [{ sentences: [{ text: '{{Hi}} there.', audio: 'rednote-audio/ep1/01.mp3' }, { text: 'No [[recording]].' }] }] },
-    vocab: { themes: [{ words: [{ analysis: { examples: ['One.', 'Two.', 'Three.'] } }] }] },
+    vocab: { themes: [{ words: [{ word: 'eye gunk' }, { word: 'snot' }] }] },
   });
   assert.deepEqual(manifest.files, ['/rednote/ep1/01.webp', '/vocab/body/01.webp']);
   assert.equal(manifest.bytes, 8);
-  assert.deepEqual(manifest.speech, ['No recording.', 'One.', 'Two.']);
+  // A line with its own recording isn't read by TTS; a themed word's lesson reads the word.
+  assert.deepEqual(manifest.speech, ['No recording.', 'eye gunk', 'snot']);
 });
 
 test('the page and the worker name the one catalog cache', () => {

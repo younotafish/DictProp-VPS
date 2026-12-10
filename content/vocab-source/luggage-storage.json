@@ -13,1056 +13,1745 @@
       "id": "01",
       "word": "valuable",
       "chinese": "贵重的",
-      "ipa": "ˈvæljuəbəl",
+      "ipa": "/ˈvæljəbl̩/",
       "image": "vocab/luggage-storage/01.webp",
       "analysis": {
-        "sense": "Worth a lot of money or very important, so it should not be left in stored luggage.",
-        "definition": "Valuable means worth a great deal of money or highly important; valuables such as cash, jewelry, and electronics should be kept with you rather than stored in a locker or checked bag.",
-        "examples": [
-          "Keep valuables with you, not in stored luggage.",
-          "Is there anything valuable in the bag?"
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "value",
-            "pos": "noun",
-            "chinese": "价值"
-          },
-          {
-            "word": "valuables",
-            "pos": "noun",
-            "chinese": "贵重物品"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "worthless"
-        ],
-        "confusables": [],
-        "history": "由 value（价值，源自拉丁语 valere『值、强壮』）加 -able 构成：值得很多的，就是贵重的。",
-        "mnemonic": "valuable 是 value（价值）拉满：值钱到要随身带。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'valuable' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "寄存和托运提醒高频词；名词复数 valuables 专指贵重物品。"
-        },
+        "translation": "贵重的；值钱的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国寄存柜和航司都提醒 valuables 随身携带。",
+          "explanation": "Yes — 'valuable' is the everyday American word for things worth a lot of money, and the plural noun 'valuables' is standard on travel signs and hotel notices.",
           "evidence": [
-            "美国寄存服务条款提醒 remove valuables",
-            "航司建议 valuables 放随身行李"
+            "Storage desks, airlines, and hotels in the US warn 'Do not leave valuables unattended' or 'Keep valuables with you.'",
+            "Americans also say 'pricey' or 'worth a lot' in casual talk, but 'valuable' is neutral and works in every register.",
+            "Shared with British English; the spelling and meaning are the same."
           ]
         },
+        "terms": [
+          {
+            "term": "valuable",
+            "chinese": "贵重的；值钱的",
+            "ipa": "/ˈvæljəbəl/",
+            "originalMeaning": "Worth a lot of money, or very useful and important; in travel contexts, describing items such as cash, jewelry, or laptops that you should not leave in storage.",
+            "synonyms": [
+              "precious",
+              "expensive",
+              "costly",
+              "pricey"
+            ],
+            "antonyms": [
+              "worthless",
+              "cheap"
+            ],
+            "examples": [
+              "Don't put anything valuable in your checked bag; keep your laptop and passport with you.",
+              "Her mentor gave her some really valuable advice before the interview."
+            ],
+            "historicalEvolution": "Formed in English in the late 1500s from the verb 'value' plus '-able', on the model of French 'valable'. The plural noun 'valuables', meaning valuable possessions, appears in the 1700s."
+          },
+          {
+            "term": "valuables",
+            "chinese": "贵重物品",
+            "ipa": "/ˈvæljəbəlz/",
+            "originalMeaning": "Small personal possessions worth a lot of money, such as jewelry, cash, watches, and electronics; always plural in this sense.",
+            "synonyms": [
+              "valuable items",
+              "belongings",
+              "possessions"
+            ],
+            "antonyms": [
+              "junk"
+            ],
+            "examples": [
+              "The hotel has a safe in every room for guests' valuables.",
+              "Please remove all valuables from your bag before you hand it to the storage attendant."
+            ],
+            "historicalEvolution": "The adjective was turned into a noun in the 1700s, first in phrases like 'valuables and papers'. It has stayed a plural-only noun ever since."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvæl ju ə bəl",
-          "fastIpa": "ˈvæljuəbəl",
-          "notes": "四音节，重音在第一音节 /ˈvæl/；中间 /juə/ 弱读滑过，别逐字读成『哇柳阿伯』。"
+          "slowIpa": "/ˈvæl.jə.bəl/",
+          "fastIpa": "/ˈvæljəbl̩/",
+          "carefulSpeakerGuide": "Three syllables: VAL-yuh-bul, stress on the first. Start with a real v (top teeth on the lower lip), not w. The first vowel is the open 'a' of 'cat', not 'eh'. The middle and last syllables are weak schwas, and the word ends in a dark l.",
+          "fastSpeechFeatures": [
+            "The last syllable becomes a syllabic l: /ˈvæljəbl̩/.",
+            "In 'valuables' the final cluster is /blz/, with all three consonants voiced."
+          ],
+          "intonationAndChunking": "In 'keep your VALuables with you', the stress lands on VAL; in 'a really VALuable lesson' it stays on VAL, and 'lesson' takes the final fall.",
+          "keyDifference": "Stress only the first syllable and reduce the rest: VAL-yuh-bul, not va-LU-a-ble with four full vowels."
         },
-        "usageNotes": "图上标音把 /æ/ 写成 ee 且漏了弱读元音，美式读作 ˈvæljuəbəl。⚠️ 寄存柜和托运行李都不赔贵重物品：现金、首饰、电脑、护照一律随身。"
+        "grammar": {
+          "structure": "Adjective (gradable); related plural-only noun 'valuables'",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "valuable",
+              "explanation": "Comparative 'more valuable', superlative 'most valuable'. Used before a noun ('valuable items') or after a linking verb ('This watch is valuable'). Pattern 'valuable to someone' or 'valuable for doing something'. Do not confuse with 'invaluable', which means extremely valuable, not 'not valuable'. The noun 'valuables' is plural only: 'my valuables are', never 'a valuable'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a luggage storage counter, a traveler slips her passport, a gold watch, and a laptop into a crossbody bag before handing her suitcase to an attendant; medium close shot focused on her hands and the items, soft daylight from a station window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvæljəbl̩/"
       }
     },
     {
       "id": "02",
       "word": "luggage",
       "chinese": "行李",
-      "ipa": "ˈlʌɡɪdʒ",
+      "ipa": "/ˈlʌɡɪdʒ/",
       "image": "vocab/luggage-storage/02.webp",
       "analysis": {
-        "sense": "Bags and suitcases you take when you travel, treated as a whole rather than counted one by one.",
-        "definition": "Luggage is the bags, suitcases, and belongings a traveler takes on a trip; it is uncountable, so one item is a piece of luggage and it is divided into carry-on and checked luggage.",
-        "examples": [
-          "How many pieces of luggage are you checking?",
-          "Keep your luggage with you at all times."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "carry-on luggage",
-            "pos": "noun",
-            "chinese": "随身行李"
-          },
-          {
-            "word": "checked luggage",
-            "pos": "noun",
-            "chinese": "托运行李"
-          },
-          {
-            "word": "luggage storage",
-            "pos": "noun",
-            "chinese": "行李寄存"
-          }
-        ],
-        "synonyms": [
-          "baggage"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 lug（拖、拽）加 -age 构成，字面是『拖着走的东西』；早期行李靠人拖拽搬运，词义由此固定。",
-        "mnemonic": "luggage 是 lug（拖）着走的东西：行李箱拖着走，画面就是词义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'luggage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "旅行通用词，不可数；美国机场寄存和提取处 luggage 与 baggage 都能见到。"
-        },
+        "translation": "行李",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场寄存服务叫 luggage storage，提取行李处叫 baggage claim，两词分工见搭配。",
+          "explanation": "Yes — Americans say 'luggage' for suitcases and travel bags, alongside 'baggage' (the airline's word) and the casual 'bags'.",
           "evidence": [
-            "美国车站寄存柜标 luggage storage",
-            "机场广播提醒旅客看管 luggage"
+            "US department stores have a 'luggage' section, and travel retailers sell 'luggage sets'.",
+            "US airports use 'baggage claim' and 'checked baggage', so 'baggage' is the official airline term while 'luggage' is the product and everyday word.",
+            "In speech Americans most often just say 'my bags': 'Let me grab my bags.'",
+            "Both 'luggage' and 'baggage' are uncountable in American and British English."
           ]
         },
+        "terms": [
+          {
+            "term": "luggage",
+            "chinese": "行李",
+            "ipa": "/ˈlʌɡɪdʒ/",
+            "originalMeaning": "The suitcases and bags a person takes on a trip, considered as a whole; an uncountable noun.",
+            "synonyms": [
+              "baggage",
+              "bags",
+              "suitcases"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We left our luggage at the hotel and spent the afternoon walking around the city.",
+              "My sister bought a new set of luggage before her semester abroad."
+            ],
+            "historicalEvolution": "Recorded from the late 1500s, formed from the verb 'lug', to drag or carry with effort, plus '-age', the ending of 'baggage'. It first meant inconveniently heavy belongings before settling into the neutral sense of travel bags."
+          },
+          {
+            "term": "piece of luggage",
+            "chinese": "一件行李",
+            "ipa": "/ˌpis əv ˈlʌɡɪdʒ/",
+            "originalMeaning": "One bag or suitcase; the standard way to count luggage, since 'luggage' itself has no plural.",
+            "synonyms": [
+              "bag",
+              "suitcase"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Each passenger can bring one piece of luggage and one personal item.",
+              "The storage desk charges eight dollars per piece of luggage per day."
+            ],
+            "historicalEvolution": "The 'piece of' pattern for counting mass nouns is old in English ('a piece of bread', 'a piece of news'). It became the usual airline and hotel phrasing for counting bags in the 20th century."
+          },
+          {
+            "term": "carry-on luggage",
+            "chinese": "随身行李",
+            "ipa": "/ˈkæriˌɔn ˈlʌɡɪdʒ/",
+            "originalMeaning": "Bags small enough to take into the cabin of a plane instead of checking them; Americans often shorten it to 'a carry-on'.",
+            "synonyms": [
+              "carry-on",
+              "hand luggage",
+              "cabin bag"
+            ],
+            "antonyms": [
+              "checked luggage",
+              "checked bags"
+            ],
+            "examples": [
+              "I only travel with carry-on luggage so I never have to wait at baggage claim.",
+              "Liquids in your carry-on luggage have to fit in one quart-size bag."
+            ],
+            "historicalEvolution": "'Carry-on' as an adjective for cabin bags is American and dates from the mid-20th century jet age; British English prefers 'hand luggage'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlʌ ɡɪdʒ",
-          "fastIpa": "ˈlʌɡɪdʒ",
-          "notes": "两音节，重音在第一音节 /ˈlʌ/；结尾 /dʒ/ 要读出，别吞成『拉给』。"
+          "slowIpa": "/ˈlʌɡ.ɪdʒ/",
+          "fastIpa": "/ˈlʌɡɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: LUG-ij, stress on the first. The first vowel is the short 'uh' of 'cup', not 'oo'. The ending is a light 'ij', not 'age' as in 'page'. Finish with a voiced j sound, without adding a vowel after it.",
+          "fastSpeechFeatures": [
+            "The final /dʒ/ links smoothly into a following vowel: 'luggage area' /ˈlʌɡɪˈdʒɛriə/.",
+            "The second vowel is often a schwa-like /ə/: /ˈlʌɡədʒ/."
+          ],
+          "intonationAndChunking": "In compounds the stress stays on the first word: 'LUGgage storage', 'LUGgage tag'. In 'carry-ON luggage', 'carry-on' carries the main stress.",
+          "keyDifference": "Say LUG-ij with a short unstressed second syllable; never pronounce '-gage' like 'gauge' or 'age'."
         },
-        "usageNotes": "图上标音把结尾 /dʒ/ 写成 ds，美式读作 ˈlʌɡɪdʒ。⚠️ luggage 不可数：一件说 a piece of luggage，不能说 a luggage 或 luggages。英国车站的寄存处常叫 left luggage，美国说 luggage storage。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "luggage",
+              "explanation": "No plural: say 'a lot of luggage', 'much luggage', 'two pieces of luggage', never 'luggages' or 'a luggage'. It takes a singular verb: 'My luggage is heavy.' For one item, use 'a bag', 'a suitcase', or 'a piece of luggage'. It often modifies other nouns: 'luggage storage', 'luggage tag', 'luggage rack'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple stands in a hotel lobby beside a pile of travel bags — two rolling suitcases, a duffel, and a backpack — while a bellhop loads them onto a brass cart; wide shot, warm afternoon light through tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlʌɡɪdʒ/"
       }
     },
     {
       "id": "03",
       "word": "suitcase",
       "chinese": "行李箱",
-      "ipa": "ˈsutˌkeɪs",
+      "ipa": "/ˈsuˌkeɪs/",
       "image": "vocab/luggage-storage/03.webp",
       "analysis": {
-        "sense": "A rectangular case with a handle, used for carrying clothes when traveling.",
-        "definition": "A suitcase is a sturdy rectangular case for packing clothes and belongings; modern ones usually have wheels and a telescoping handle and come in carry-on and checked sizes.",
-        "examples": [
-          "She packed a week's clothes in one suitcase.",
-          "My suitcase was the last one on the belt."
-        ],
-        "forms": [
-          "suitcases"
-        ],
-        "wordFamily": [
-          {
-            "word": "suit",
-            "pos": "noun",
-            "chinese": "西装；套装"
-          },
-          {
-            "word": "case",
-            "pos": "noun",
-            "chinese": "箱子；盒子"
-          },
-          {
-            "word": "rolling suitcase",
-            "pos": "noun",
-            "chinese": "拉杆行李箱"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 suit（套装）+ case（箱子）构成：最早是专门装一套西装、避免压皱的箱子，后来泛指一切旅行行李箱。",
-        "mnemonic": "suit（西装）+ case（箱）：最初装西装的箱子，现在装什么都叫 suitcase。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'suitcase' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "旅行日常词；『手提箱』的译法偏旧，现在带轮拉杆的也统称 suitcase。"
-        },
+        "translation": "行李箱；手提箱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商店按 carry-on / checked 尺寸卖 suitcase。",
+          "explanation": "Yes — 'suitcase' is the standard American word for a rectangular travel case, hard or soft, with or without wheels.",
           "evidence": [
-            "美国行李店把拉杆箱标为 rolling suitcase",
-            "航司尺寸页用 suitcase 指托运箱"
+            "Americans say 'pack a suitcase' and 'unpack my suitcase' in everyday speech.",
+            "Retailers often use the broader 'luggage' or specific terms such as 'carry-on' and 'checked bag', but people still call the object a suitcase.",
+            "A wheeled one is sometimes called a 'roller bag' or 'rolling suitcase'; 'trolley case' is not used in American English."
           ]
         },
+        "terms": [
+          {
+            "term": "suitcase",
+            "chinese": "行李箱；手提箱",
+            "ipa": "/ˈsutˌkeɪs/",
+            "originalMeaning": "A rectangular case with a handle, and usually wheels, used for carrying clothes and belongings when traveling.",
+            "synonyms": [
+              "bag",
+              "roller bag",
+              "rolling suitcase",
+              "luggage"
+            ],
+            "antonyms": [
+              "backpack"
+            ],
+            "examples": [
+              "I sat on my suitcase to get it to zip shut.",
+              "The airline lost my suitcase, so I had to buy a toothbrush and a change of clothes."
+            ],
+            "historicalEvolution": "Recorded from the early 1900s, from 'suit' (a set of clothes) plus 'case'. It first named a flat case for carrying a suit and then became the general word for travel cases."
+          },
+          {
+            "term": "pack a suitcase",
+            "chinese": "收拾行李箱",
+            "ipa": "/ˌpæk ə ˈsutˌkeɪs/",
+            "originalMeaning": "To put clothes and belongings into a suitcase in preparation for a trip.",
+            "synonyms": [
+              "pack",
+              "pack your bags"
+            ],
+            "antonyms": [
+              "unpack"
+            ],
+            "examples": [
+              "I always wait until the night before to pack my suitcase.",
+              "She packed a suitcase and drove to her parents' place for the weekend."
+            ],
+            "historicalEvolution": "'Pack' in the sense of filling a container for travel goes back to Middle English; the combination with 'suitcase' became common as soon as the word did in the 20th century."
+          },
+          {
+            "term": "live out of a suitcase",
+            "chinese": "四处奔波，居无定所",
+            "ipa": "/ˌlɪv ˌaʊt əv ə ˈsutˌkeɪs/",
+            "originalMeaning": "To travel or move so often that you never fully unpack; literally, to take clothes from your suitcase each day instead of a closet.",
+            "synonyms": [
+              "be on the road",
+              "be constantly on the move"
+            ],
+            "antonyms": [
+              "settle down",
+              "stay put"
+            ],
+            "examples": [
+              "After three months of living out of a suitcase for work, he just wanted his own bed.",
+              "Touring musicians get used to living out of a suitcase."
+            ],
+            "historicalEvolution": "An informal idiom from the mid-20th century, when frequent business travel and touring made the image familiar."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsut ˌkeɪs",
-          "fastIpa": "ˈsutˌkeɪs",
-          "notes": "主重音在 suit、次重音在 case：ˈsutˌkeɪs；case 元音是双元音 /eɪ/，别读成『开死』。"
+          "slowIpa": "/ˈsut.keɪs/",
+          "fastIpa": "/ˈsuˌkeɪs/",
+          "carefulSpeakerGuide": "Two syllables: SOOT-kayss, main stress on the first. The first syllable rhymes with 'boot', not 'sweet'. The second has the diphthong 'ay' and ends in a clear s, not z.",
+          "fastSpeechFeatures": [
+            "The t before k is unreleased or a glottal stop: /ˈsuʔˌkeɪs/.",
+            "Plural 'suitcases' adds a full syllable: /ˈsutˌkeɪsɪz/."
+          ],
+          "intonationAndChunking": "In 'PACK a SUITcase', both 'pack' and 'suit' are stressed and 'a' reduces to a schwa. In 'my suitcase is HEAvy', the fall goes on the new information.",
+          "keyDifference": "Pronounce 'suit' as 'soot' with a long oo; do not say 'sweet-case'."
         },
-        "usageNotes": "图上标音把 /eɪ/ 写成 er，美式读作 ˈsutˌkeɪs；⚠️ 图上译『手提箱』偏旧；现代带轮拉杆箱也统称 suitcase，这里作『行李箱』。尺寸说法：carry-on suitcase 登机箱、checked suitcase 托运箱。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "suitcase",
+              "explanation": "Plural 'suitcases'. Written as one word. Unlike 'luggage', it is countable: 'two suitcases', 'a suitcase'. Common verbs: pack, unpack, zip, wheel, check (at the airport), lift. Prepositions: 'in my suitcase', 'out of a suitcase'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man kneels on a bedroom floor packing folded shirts into an open hard-shell suitcase, a second closed suitcase standing upright beside the bed; overhead three-quarter angle, soft morning light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsuˌkeɪs/"
       }
     },
     {
       "id": "04",
       "word": "backpack",
       "chinese": "背包",
-      "ipa": "ˈbækˌpæk",
+      "ipa": "/ˈbækpæk/",
       "image": "vocab/luggage-storage/04.webp",
       "analysis": {
-        "sense": "A bag worn on the back with two shoulder straps, often used as a personal item when traveling.",
-        "definition": "A backpack is a bag carried on the back by two straps; travelers use it as a personal item that fits under the seat, and students and hikers use larger versions daily.",
-        "examples": [
-          "My backpack fits under the seat.",
-          "She stored her suitcase and kept the backpack."
-        ],
-        "forms": [
-          "backpacks"
-        ],
-        "wordFamily": [
-          {
-            "word": "back",
-            "pos": "noun",
-            "chinese": "背部"
-          },
-          {
-            "word": "pack",
-            "pos": "noun",
-            "chinese": "包；一包"
-          },
-          {
-            "word": "daypack",
-            "pos": "noun",
-            "chinese": "小背包；一日包"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 back（背）+ pack（包）构成，是 20 世纪在美国普及的说法；英国传统说法是 rucksack，如今 backpack 在英国也常见。",
-        "mnemonic": "back（背）+ pack（包）：背在背上的包，就是 backpack。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'backpack' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国学生和旅行者标配；航司把小背包算 personal item，通常免费带上机。"
-        },
+        "translation": "双肩包；背包",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式说法；英国传统词是 rucksack，美国商店和学校统一说 backpack。",
+          "explanation": "Yes — 'backpack' is the everyday American word; British English traditionally says 'rucksack' for the hiking kind.",
           "evidence": [
-            "美国学校用品区标 backpacks",
-            "航司把 backpack 算 personal item"
+            "American students carry backpacks to school, and US stores sell 'backpacks' for school, hiking, and travel.",
+            "'Rucksack' sounds British or old-fashioned to most Americans; 'knapsack' is dated.",
+            "Airlines in the US list a backpack as a typical 'personal item' that fits under the seat.",
+            "'Backpack' has spread to British English too, but it began and is strongest in American usage."
           ]
         },
+        "terms": [
+          {
+            "term": "backpack",
+            "chinese": "双肩包；背包",
+            "ipa": "/ˈbækˌpæk/",
+            "originalMeaning": "A bag with two shoulder straps that is carried on the back, used by students, hikers, and travelers.",
+            "synonyms": [
+              "pack",
+              "bookbag",
+              "daypack",
+              "rucksack"
+            ],
+            "antonyms": [
+              "handbag",
+              "suitcase"
+            ],
+            "examples": [
+              "My backpack counts as my personal item, so I don't pay extra on budget airlines.",
+              "Grab your backpack; the school bus is already at the corner."
+            ],
+            "historicalEvolution": "An American coinage from about 1910, from 'back' plus 'pack' (a bundle carried on the body). It largely replaced 'knapsack' in the US after World War II."
+          },
+          {
+            "term": "backpack through",
+            "chinese": "背包游遍",
+            "ipa": "/ˈbækˌpæk θru/",
+            "originalMeaning": "To travel cheaply around a region carrying your belongings in a backpack, staying in hostels or camping; used as a verb.",
+            "synonyms": [
+              "travel on a budget",
+              "go backpacking"
+            ],
+            "antonyms": [
+              "take a package tour"
+            ],
+            "examples": [
+              "She backpacked through Southeast Asia for six months after college.",
+              "We're planning to backpack through Europe next summer and take trains everywhere."
+            ],
+            "historicalEvolution": "The verb 'to backpack' appears in American English in the 1910s for hiking with a pack; the budget-travel sense grew with youth travel in the 1960s and 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbæk ˌpæk",
-          "fastIpa": "ˈbækˌpæk",
-          "notes": "主重音在 back、次重音在 pack：ˈbækˌpæk；两个元音都是 /æ/，别读成『拜克派克』。"
+          "slowIpa": "/ˈbæk.pæk/",
+          "fastIpa": "/ˈbækpæk/",
+          "carefulSpeakerGuide": "Two syllables: BACK-pack, main stress on the first, lighter secondary stress on the second. Both vowels are the open 'a' of 'cat', not 'eh'. Each k is a crisp stop; do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "The first k is unreleased before p: /ˈbæk̚pæk/.",
+            "The final k links into a following vowel: 'backpack on' /ˈbækpæˈkɑn/."
+          ],
+          "intonationAndChunking": "As a compound it keeps first-syllable stress: 'my BACKpack'. In 'BACKpack through EUrope', the phrase ends with a fall on 'Europe'.",
+          "keyDifference": "Open the mouth wide for /æ/ in both syllables; 'beck-peck' sounds wrong."
         },
-        "usageNotes": "图上标音把两处 /æ/ 都写成 ee，美式读作 ˈbækˌpæk。⚠️ 美式说 backpack，英式老说法 rucksack；寄存时背包常可当 personal item 随身，不必一起存。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "backpack",
+              "explanation": "Plural 'backpacks'. Written as one word. Verbs: wear, carry, put on, take off, sling over one shoulder. Prepositions: 'in my backpack', 'on my back'. As a verb it is regular (backpacked, backpacking) and intransitive, usually followed by 'through', 'across', or 'around' a place; 'a backpacker' is the person."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young traveler with a large hiking backpack walks along a cobblestone street lined with old buildings, seen from behind and slightly to the side at medium distance, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbækpæk/"
       }
     },
     {
       "id": "05",
       "word": "duffel",
       "chinese": "旅行袋",
-      "ipa": "ˈdʌfəl",
+      "ipa": "/ˈdʌfl̩/",
       "image": "vocab/luggage-storage/05.webp",
       "analysis": {
-        "sense": "A large soft cylindrical bag with handles, used for clothes and gear; usually called a duffel bag.",
-        "definition": "A duffel is a large soft bag, typically cylindrical with a top zipper and handles, used for travel, gym, and sports gear; the full name is duffel bag and it squeezes into lockers better than a hard suitcase.",
-        "examples": [
-          "He stuffed his gear into a duffel.",
-          "A duffel fits in the locker better than a suitcase."
-        ],
-        "forms": [
-          "duffels"
-        ],
-        "wordFamily": [
-          {
-            "word": "duffel bag",
-            "pos": "noun",
-            "chinese": "旅行袋；行李袋"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "得名于比利时小镇 Duffel，当地出产的粗毛呢布料用来做水手的大袋子，布名后来变成袋名；美式拼写 duffel，英式常见 duffle。",
-        "mnemonic": "duffel 来自比利时小镇名：那里的布做的软大袋，就叫 duffel。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'duffel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国健身、旅行、球队装备常用；单独说 duffel 是 duffel bag 的省略。"
-        },
+        "translation": "圆筒形旅行袋",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式拼写 duffel；英国常拼 duffle，美国商店和品牌统一用 duffel。",
+          "explanation": "Yes — but Americans usually say the full 'duffel bag'; 'a duffel' alone is common among travelers and athletes.",
           "evidence": [
-            "美国运动品牌产品页写 duffel bag",
-            "健身房寄存区常见 duffel"
+            "US retailers list the product as a 'duffel bag' or 'duffel', usually with this American spelling.",
+            "'Duffle' is a common variant spelling in both countries; 'duffel' is the more frequent American form.",
+            "In British English 'holdall' or 'kit bag' is often used for the same bag.",
+            "Gym-goers and soldiers carry duffels; the word suggests a soft bag, not a hard case."
           ]
         },
+        "terms": [
+          {
+            "term": "duffel",
+            "chinese": "圆筒形旅行袋",
+            "ipa": "/ˈdʌfəl/",
+            "originalMeaning": "A large soft bag, often cylindrical, with carrying handles and sometimes a shoulder strap, used for clothes, gym, or sports gear; short for 'duffel bag'.",
+            "synonyms": [
+              "duffel bag",
+              "gym bag",
+              "holdall",
+              "kit bag"
+            ],
+            "antonyms": [
+              "hard-shell suitcase"
+            ],
+            "examples": [
+              "I threw a change of clothes into a duffel and headed to the airport.",
+              "His hockey duffel was so full he could barely zip it."
+            ],
+            "historicalEvolution": "Named after Duffel, a town near Antwerp in Belgium, known for a coarse woolen cloth. Bags made of that cloth became 'duffel bags' in the early 1900s, especially in the US military."
+          },
+          {
+            "term": "duffel bag",
+            "chinese": "圆筒形旅行袋；行李袋",
+            "ipa": "/ˈdʌfəl ˌbæɡ/",
+            "originalMeaning": "The full name for a large soft travel or sports bag closed by a zipper or drawstring; compound stress on 'duffel'.",
+            "synonyms": [
+              "duffel",
+              "gym bag",
+              "sports bag"
+            ],
+            "antonyms": [
+              "suitcase"
+            ],
+            "examples": [
+              "A duffel bag squeezes into a small locker more easily than a rolling suitcase.",
+              "The recruits lined up with their duffel bags on their shoulders."
+            ],
+            "historicalEvolution": "Recorded from the early 20th century; sailors and soldiers carried their kit in cylindrical canvas duffel bags, and the term spread to civilian sports and travel bags."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʌ fəl",
-          "fastIpa": "ˈdʌfəl",
-          "notes": "两音节，重音在第一音节 /ˈdʌ/；第二音节弱读 /fəl/，别读成『达菲尔』。"
+          "slowIpa": "/ˈdʌf.əl/",
+          "fastIpa": "/ˈdʌfl̩/",
+          "carefulSpeakerGuide": "Two syllables: DUFF-ul, stress on the first. The first vowel is the 'uh' of 'cup'. The second syllable is a weak schwa plus a dark l; do not say 'du-FELL'.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic dark l: /ˈdʌfl̩/.",
+            "In 'duffel bag' the l runs straight into b: /ˈdʌfl̩ˌbæɡ/."
+          ],
+          "intonationAndChunking": "Compound stress: 'a DUFfel bag', not 'a duffel BAG'. In 'grab my DUFfel', the fall is on DUF.",
+          "keyDifference": "Put all the stress on the first syllable and finish with a dark l, not a clear 'lo'."
         },
-        "usageNotes": "图上标音完全失真、漏了第二音节，美式读作 ˈdʌfəl；⚠️ 图上译『帆布旅行袋』；现代 duffel 多为尼龙，这里作『旅行袋』。完整说法 duffel bag，美式拼 duffel，英式 duffle。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "duffel",
+              "explanation": "Plural 'duffels'. Can stand alone or modify 'bag' ('duffel bag'). Spelled 'duffel' or 'duffle'. Verbs: pack, zip, sling over a shoulder, throw in the trunk. Do not confuse with 'duffel coat', a heavy toggle-fastened coat made of the same cloth."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman lifts a large navy canvas duffel bag into the trunk of a car in a driveway, the bag's handles and shoulder strap clearly visible; medium shot from the side, golden-hour natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʌfl̩/"
       }
     },
     {
       "id": "06",
       "word": "storage",
       "chinese": "寄存",
-      "ipa": "ˈstɔrɪdʒ",
+      "ipa": "/ˈstɔrɪdʒ/",
       "image": "vocab/luggage-storage/06.webp",
       "analysis": {
-        "sense": "Keeping bags in a safe place for a fee while you sightsee or wait for a flight.",
-        "definition": "Storage is the act or service of keeping things in a safe place; luggage storage at stations and airports lets travelers leave bags for hours or days for a fee.",
-        "examples": [
-          "Luggage storage is next to the ticket office.",
-          "Storage costs eight dollars a day."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "store",
-            "pos": "verb",
-            "chinese": "存放；储存"
-          },
-          {
-            "word": "luggage storage",
-            "pos": "noun",
-            "chinese": "行李寄存"
-          },
-          {
-            "word": "storage locker",
-            "pos": "noun",
-            "chinese": "寄存柜"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 store（存放，源自古法语『储备物资』）加 -age 构成：把东西存起来的服务或空间，就是 storage。",
-        "mnemonic": "storage 是 store（存）的名词：行李存起来，就是 luggage storage。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'storage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "车站、机场、城市寄存服务通用词；也指手机和云存储，靠搭配区分。"
-        },
+        "translation": "寄存；储存",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国寄存服务叫 luggage storage，英国车站常叫 left luggage。",
+          "explanation": "Yes — Americans say 'luggage storage' or 'bag storage' for this service; the noun 'storage' is neutral and standard.",
           "evidence": [
-            "美国车站指示牌写 luggage storage",
-            "寄存 App 用 storage 计费"
+            "US hotels say 'We can store your bags' or offer 'luggage storage' after checkout.",
+            "Apps and airports advertise 'luggage storage' or 'baggage storage'; US train stations may call it 'baggage check'.",
+            "The verb is 'store', and the colloquial verb for this service is 'check' or 'leave': 'Can I leave my bags here?'",
+            "Shared with British English, where 'left luggage' is the traditional name for the station counter."
           ]
         },
+        "terms": [
+          {
+            "term": "storage",
+            "chinese": "寄存；储存",
+            "ipa": "/ˈstɔrɪdʒ/",
+            "originalMeaning": "The act of keeping things in a particular place until they are needed, or the space or service used for that.",
+            "synonyms": [
+              "safekeeping",
+              "keeping",
+              "bag check"
+            ],
+            "antonyms": [
+              "retrieval",
+              "pickup"
+            ],
+            "examples": [
+              "The hotel offers free storage for guests who check out before their evening flight.",
+              "We need more storage in this apartment; the closets are tiny."
+            ],
+            "historicalEvolution": "Formed in the early 1600s from 'store' plus '-age'. It first meant storing goods or the fee for storing them; the sense of computer data storage was added in the 20th century."
+          },
+          {
+            "term": "luggage storage",
+            "chinese": "行李寄存",
+            "ipa": "/ˈlʌɡɪdʒ ˌstɔrɪdʒ/",
+            "originalMeaning": "A service or place where travelers can leave their bags for a few hours or days, usually for a fee.",
+            "synonyms": [
+              "bag storage",
+              "baggage storage",
+              "bag check",
+              "left luggage"
+            ],
+            "antonyms": [
+              "baggage pickup"
+            ],
+            "examples": [
+              "There's luggage storage near the train station, so we can explore before our ride.",
+              "I booked luggage storage on an app for six dollars a bag."
+            ],
+            "historicalEvolution": "A 20th-century compound. Station counters were long called 'left luggage' in Britain and 'baggage rooms' in the US; app-based services made 'luggage storage' the common label in the 2010s."
+          },
+          {
+            "term": "in storage",
+            "chinese": "存放着",
+            "ipa": "/ɪn ˈstɔrɪdʒ/",
+            "originalMeaning": "Kept somewhere, usually for a long time, because the item is not currently needed or there is no room for it.",
+            "synonyms": [
+              "stored away",
+              "put away"
+            ],
+            "antonyms": [
+              "in use",
+              "on hand"
+            ],
+            "examples": [
+              "Most of our furniture is in storage until we find a bigger place.",
+              "My winter coats are in storage in the basement."
+            ],
+            "historicalEvolution": "The fixed prepositional phrase has been common since the 19th century, when warehouses offered storage for goods and household belongings."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstɔ rɪdʒ",
-          "fastIpa": "ˈstɔrɪdʒ",
-          "notes": "两音节，重音在第一音节 /ˈstɔr/；结尾 /ɪdʒ/ 读完整，别读成『斯道瑞吉』。"
+          "slowIpa": "/ˈstɔr.ɪdʒ/",
+          "fastIpa": "/ˈstɔrɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: STOR-ij, stress on the first. Begin with st, no vowel before s. The first syllable has a rounded 'or' with a clear American r. The ending is a light 'ij', not 'age'.",
+          "fastSpeechFeatures": [
+            "The r colors the vowel strongly: /ˈstɔɚɪdʒ/.",
+            "The final /dʒ/ links into a vowel: 'storage area' /ˈstɔrɪˈdʒɛriə/."
+          ],
+          "intonationAndChunking": "In 'LUGgage storage' the first word carries the main stress. In 'it's in STORage', the fall is on STOR.",
+          "keyDifference": "Say STOR-ij with a short weak ending; do not pronounce the last syllable as 'age' or add 'uh' after the j."
         },
-        "usageNotes": "图上标音把 /ɪdʒ/ 写成 nds，美式读作 ˈstɔrɪdʒ。⚠️ 美国说 luggage storage；英国火车站的寄存处常叫 left luggage，在美国这样说对方可能听不懂。"
+        "grammar": {
+          "structure": "Uncountable noun; often a noun modifier",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "storage",
+              "explanation": "Usually no plural: 'free storage', 'more storage'. It often modifies another noun: 'storage fee', 'storage unit', 'storage locker'. Related forms: the verb 'store' and the adjective 'stored'. Say 'put something in storage', not 'put it into a storage'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hotel staff member places a tagged suitcase on a shelf in a small back room filled with neatly stored travelers' bags, a guest watching from the doorway; medium-wide shot, warm indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈstɔrɪdʒ/"
       }
     },
     {
       "id": "07",
       "word": "locker",
       "chinese": "储物柜",
-      "ipa": "ˈlɑkɚ",
+      "ipa": "/ˈlɑkɚ/",
       "image": "vocab/luggage-storage/07.webp",
       "analysis": {
-        "sense": "A small lockable compartment where you store bags, opened with a code, key, or app.",
-        "definition": "A locker is a small lockable storage compartment in a station, gym, or school; luggage lockers come in sizes for backpacks and suitcases and are paid by the hour or day.",
-        "examples": [
-          "The large locker fits two suitcases.",
-          "Remember your locker number and code."
-        ],
-        "forms": [
-          "lockers"
-        ],
-        "wordFamily": [
-          {
-            "word": "lock",
-            "pos": "noun",
-            "chinese": "锁"
-          },
-          {
-            "word": "locker room",
-            "pos": "noun",
-            "chinese": "更衣室"
-          },
-          {
-            "word": "storage locker",
-            "pos": "noun",
-            "chinese": "寄存柜"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 lock（锁）加 -er 构成：带锁的小柜子就是 locker；美国学校走廊一排排储物柜是典型画面。",
-        "mnemonic": "locker 是 lock（锁）加柜子：能锁上的小格子，就是储物柜。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'locker' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "车站、健身房、学校通用；美国大城市车站寄存柜多为自助扫码开柜。"
-        },
+        "translation": "储物柜；寄存柜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国车站和健身房都叫 locker。",
+          "explanation": "Yes — 'locker' is the standard American word for a small lockable compartment at a station, gym, or school.",
           "evidence": [
-            "美国车站寄存区标 lockers",
-            "健身房 locker room 是更衣室"
+            "Every American high school hallway has lockers, so the word is deeply familiar.",
+            "Gyms have a 'locker room'; airports, stadiums, and amusement parks rent 'lockers' by the hour.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "locker",
+            "chinese": "储物柜；寄存柜",
+            "ipa": "/ˈlɑkɚ/",
+            "originalMeaning": "A small metal or wooden cupboard that can be locked, used to store personal belongings in a public place such as a station, gym, or school.",
+            "synonyms": [
+              "storage locker",
+              "compartment",
+              "cubby"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bigger lockers at the station fit a carry-on suitcase, but they cost twice as much.",
+              "I forgot my combination and couldn't open my gym locker."
+            ],
+            "historicalEvolution": "From the verb 'lock' plus '-er', recorded since the 1400s for a box or chest that could be locked. The school and gym sense became common in the late 1800s and early 1900s."
+          },
+          {
+            "term": "locker room",
+            "chinese": "更衣室",
+            "ipa": "/ˈlɑkɚ ˌrum/",
+            "originalMeaning": "A room at a gym, school, or stadium with lockers where people change clothes; figuratively, the private world of a sports team.",
+            "synonyms": [
+              "changing room",
+              "dressing room"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll meet you in the locker room after practice.",
+              "The coach gave a speech in the locker room at halftime."
+            ],
+            "historicalEvolution": "An American compound from the late 1800s, first at athletic clubs. 'Locker-room talk', meaning crude private talk among men, is a later 20th-century extension."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɑ kɚ",
-          "fastIpa": "ˈlɑkɚ",
-          "notes": "两音节，重音在第一音节 /ˈlɑ/；词尾弱读儿化 /kɚ/，别读成『劳克尔』。"
+          "slowIpa": "/ˈlɑk.ɚ/",
+          "fastIpa": "/ˈlɑkɚ/",
+          "carefulSpeakerGuide": "Two syllables: LAH-kr, stress on the first. The first vowel is the open American 'ah' of 'lot', not 'oh'. The second syllable is an r-colored schwa with the tongue curled back, not 'ker' with a full vowel and not 'kah'.",
+          "fastSpeechFeatures": [
+            "The ending is a single r-colored vowel /ɚ/, never 'er' plus r.",
+            "Before a vowel the r links: 'locker over there' /ˈlɑkɚ ˈoʊvɚ/."
+          ],
+          "intonationAndChunking": "Compound stress: 'LOCKer room', 'LOCKer code'. In 'I rented a LOCKer', the fall comes on LOCK.",
+          "keyDifference": "Use American 'ah' in the first syllable and finish with a curled r, not British 'LOK-uh'."
         },
-        "usageNotes": "图上标音元音偏长，美式读作 ˈlɑkɚ。寄存前确认柜子尺寸（small / large）和计费方式（by the hour 按小时、by the day 按天），超时常按整天补费。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "locker",
+              "explanation": "Plural 'lockers'. Prepositions: 'in a locker', 'put my bag in the locker'. Verbs: rent, open, unlock, lock, empty. Often a noun modifier: 'locker room', 'locker code', 'locker key'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler pushes a small rolling suitcase into an open steel locker in a row of luggage lockers at a train station, her hand on the door; medium shot from the side, cool fluorescent light mixed with daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɑkɚ/"
       }
     },
     {
       "id": "08",
       "word": "receipt",
       "chinese": "收据",
-      "ipa": "rɪˈsit",
+      "ipa": "/rəˈsit/",
       "image": "vocab/luggage-storage/08.webp",
       "analysis": {
-        "sense": "The paper or digital proof that you paid and stored your bag, needed to get it back.",
-        "definition": "A receipt is written proof of payment or of handing something over; at luggage storage it carries your claim number, and staff may require it to release your bag.",
-        "examples": [
-          "Keep the receipt; you'll need it to pick up your bag.",
-          "I got the receipt by email."
-        ],
-        "forms": [
-          "receipts"
-        ],
-        "wordFamily": [
-          {
-            "word": "receive",
-            "pos": "verb",
-            "chinese": "收到"
-          },
-          {
-            "word": "email receipt",
-            "pos": "noun",
-            "chinese": "电子收据"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "recipe"
-        ],
-        "history": "源自拉丁语 receptum（收到的东西），与 receive 同根；拼写里的 p 是拉丁词源留下的，不发音。",
-        "mnemonic": "receipt 里 p 是哑巴：收到东西的凭证，就是收据。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'receipt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "付款和寄存凭证通用；电子收据 email receipt 在美国已是默认选项。"
-        },
+        "translation": "收据；凭条",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商家结账常问 Paper or email receipt?",
+          "explanation": "Yes — 'receipt' is the everyday American word for proof of payment, printed or digital; for stored bags Americans may also say 'claim ticket'.",
           "evidence": [
-            "美国商家结账问 email receipt",
-            "寄存柜出票机打印 receipt"
+            "Cashiers in the US ask 'Do you want your receipt?' or 'Receipt in the bag?'",
+            "At a hotel bell desk or coat check, the stub you get is usually called a 'claim ticket' or 'claim check'.",
+            "Shared with British English, with the same silent p."
           ]
         },
+        "terms": [
+          {
+            "term": "receipt",
+            "chinese": "收据；凭条",
+            "ipa": "/rɪˈsit/",
+            "originalMeaning": "A paper or electronic record showing that money was paid or that something was received; at storage, the proof you need to collect your bag.",
+            "synonyms": [
+              "proof of payment",
+              "claim ticket",
+              "stub",
+              "slip"
+            ],
+            "antonyms": [
+              "invoice",
+              "bill"
+            ],
+            "examples": [
+              "Don't lose the receipt; they won't give you your bag back without it.",
+              "Can you email me the receipt? I need it for my expense report."
+            ],
+            "historicalEvolution": "From Old French 'receite', from Latin 'recepta', something received. Medieval scribes added the p to match the Latin spelling, but it was never pronounced."
+          },
+          {
+            "term": "keep the receipt",
+            "chinese": "保留收据",
+            "ipa": "/ˌkip ðə rɪˈsit/",
+            "originalMeaning": "To hold on to proof of payment so you can return an item, claim something, or get reimbursed.",
+            "synonyms": [
+              "hang on to the receipt",
+              "save the receipt"
+            ],
+            "antonyms": [
+              "throw away the receipt"
+            ],
+            "examples": [
+              "Keep the receipt in case the jacket doesn't fit.",
+              "Always keep the receipt when you leave your bag at a storage desk."
+            ],
+            "historicalEvolution": "An everyday collocation from modern retail; returns and refund policies in the 20th century made 'keep the receipt' a standard piece of advice."
+          },
+          {
+            "term": "upon receipt",
+            "chinese": "收到后",
+            "ipa": "/əˌpɑn rɪˈsit/",
+            "originalMeaning": "Formal: when something is received; here 'receipt' means the act of receiving, not the paper.",
+            "synonyms": [
+              "on receipt",
+              "when received",
+              "on arrival"
+            ],
+            "antonyms": [
+              "in advance"
+            ],
+            "examples": [
+              "Payment is due upon receipt of the invoice.",
+              "Your bag will be released upon receipt of your claim number."
+            ],
+            "historicalEvolution": "The older sense of 'receipt', the act of receiving, goes back to Middle English; it survives today mainly in business and legal phrases like this one."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈsit",
-          "fastIpa": "rɪˈsit",
-          "notes": "两音节，重音在第二音节 /ˈsit/；p 不发音，别读成『瑞西普特』。"
+          "slowIpa": "/rɪ.ˈsit/",
+          "fastIpa": "/rəˈsit/",
+          "carefulSpeakerGuide": "Two syllables: ri-SEET, stress on the second. The p is silent; never say 're-SEPT'. The first syllable is short and weak; the second has a long 'ee' and a final t.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces toward schwa: /rəˈsit/.",
+            "The final t is often unreleased or a glottal stop: /rəˈsiʔ/; before a vowel it becomes a flap: 'receipt is' /rəˈsiɾɪz/."
+          ],
+          "intonationAndChunking": "In 'Do you want your reCEIPT?', the rise goes on CEIPT. In 'KEEP the reCEIPT', both stressed syllables are strong and 'the' is reduced.",
+          "keyDifference": "Drop the p entirely and stress the second syllable: ri-SEET."
         },
-        "usageNotes": "图上标音首音和元音都失真，美式读作 rɪˈsit。⚠️ p 不发音是 receipt 的拼写陷阱。寄存收据上有取包编号，拍照备份，丢了可能要出示 ID 并等工作人员核对。购物退换货时凭的收据义见《退换货》，这里是寄存取包凭证，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun (the document); uncountable noun (the act of receiving)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "receipt",
+              "explanation": "Plural 'receipts'. Prepositions: 'a receipt for the bag', 'on the receipt' (printed on it). Verbs: get, ask for, keep, show, print. Related verb 'receive' and noun 'recipient'. In formal English it is uncountable for the act of receiving: 'upon receipt', 'acknowledge receipt of'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a luggage storage counter, an attendant hands a small paper slip to a traveler while a tagged suitcase sits on the counter between them; close-medium shot focused on the hands and the slip, warm indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈsit/"
       }
     },
     {
       "id": "09",
       "word": "tag",
       "chinese": "标签；行李牌",
-      "ipa": "tæɡ",
+      "ipa": "/tæɡ/",
       "image": "vocab/luggage-storage/09.webp",
       "analysis": {
-        "sense": "A label attached to a bag showing whose it is or where it is going.",
-        "definition": "A tag is a label attached to an object for identification; a luggage tag shows your name and contact info, and a claim tag from the airline or storage desk matches your bag to your receipt.",
-        "examples": [
-          "Put a tag with your phone number on the suitcase.",
-          "The storage tag matches the number on my receipt."
-        ],
-        "forms": [
-          "tags",
-          "tagged",
-          "tagging"
-        ],
-        "wordFamily": [
-          {
-            "word": "luggage tag",
-            "pos": "noun",
-            "chinese": "行李牌"
-          },
-          {
-            "word": "claim tag",
-            "pos": "noun",
-            "chinese": "取行李凭证牌"
-          },
-          {
-            "word": "price tag",
-            "pos": "noun",
-            "chinese": "价签"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "来源不完全确定，一般认为与斯堪的纳维亚语中『小片、尖端』一类词有关，16 世纪起指挂在物品上的小标签。",
-        "mnemonic": "tag 是挂在包上的小牌：写上名字电话，丢了能找回。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'tag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "行李牌、价签、社交媒体话题标签都用 tag，靠搭配区分。"
-        },
+        "translation": "标签；行李牌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场行李牌叫 luggage tag。",
+          "explanation": "Yes — Americans say 'tag' for a label attached to a bag, as in 'luggage tag', 'bag tag', and 'claim tag'.",
           "evidence": [
-            "美国机场柜台提供 luggage tags",
-            "寄存处给包系 claim tag"
+            "US airlines print a 'bag tag' at check-in; travelers buy decorative 'luggage tags' with their name and phone number.",
+            "Coat checks and bell desks give a numbered 'claim tag' or 'claim check' that matches the one on your bag.",
+            "'Label' is used for stickers printed on products, while a 'tag' usually hangs from a string or strap.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "tag",
+            "chinese": "标签；行李牌",
+            "ipa": "/tæɡ/",
+            "originalMeaning": "A small piece of paper, plastic, or leather attached to an object, usually with a string or loop, that identifies it or gives information about it.",
+            "synonyms": [
+              "label",
+              "ticket",
+              "tab"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put a bright tag on your suitcase so you can spot it on the carousel.",
+              "She cut the tag off her new sweater and wore it right away."
+            ],
+            "historicalEvolution": "Probably of Scandinavian origin, first recorded in Middle English for a hanging flap or tatter of cloth. By the 1800s it meant a label tied to something, and later a name label, price label, and digital label."
+          },
+          {
+            "term": "luggage tag",
+            "chinese": "行李牌",
+            "ipa": "/ˈlʌɡɪdʒ ˌtæɡ/",
+            "originalMeaning": "A tag attached to a bag showing the owner's name and contact information, so it can be returned if lost.",
+            "synonyms": [
+              "bag tag",
+              "name tag"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My luggage tag has my email address instead of my home address for privacy.",
+              "He bought matching leather luggage tags for the whole family."
+            ],
+            "historicalEvolution": "Paper and brass address tags for trunks date from 19th-century rail travel; the compound 'luggage tag' became standard in the 20th century."
+          },
+          {
+            "term": "claim tag",
+            "chinese": "取件牌；行李凭证",
+            "ipa": "/ˈkleɪm ˌtæɡ/",
+            "originalMeaning": "A numbered tag or stub given when you leave a bag or coat, matching a tag on the item, which you show to get it back.",
+            "synonyms": [
+              "claim check",
+              "claim ticket",
+              "stub"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bellhop handed me a claim tag with the number 47.",
+              "Hold on to your claim tag; you'll need it at the coat check."
+            ],
+            "historicalEvolution": "From 'claim', to demand what is yours, plus 'tag'. The pairing of numbered tags and stubs became standard in 20th-century railway baggage rooms, airlines, and coat checks."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tæɡ",
-          "fastIpa": "tæɡ",
-          "notes": "单音节 /tæɡ/；元音 /æ/ 张口读，别读成『泰格』。"
+          "slowIpa": "/tæɡ/",
+          "fastIpa": "/tæɡ/",
+          "carefulSpeakerGuide": "One syllable: TAG. Open the mouth wide for the 'a' of 'cat', and make it slightly long because a voiced g follows. End with a real g; do not add 'uh' or turn it into k.",
+          "fastSpeechFeatures": [
+            "The vowel before voiced /ɡ/ is lengthened and may glide slightly: /tæəɡ/.",
+            "The g links into a following vowel: 'tag on it' /ˈtæɡ ɑn ɪt/."
+          ],
+          "intonationAndChunking": "In compounds the first word is stressed: 'LUGgage tag', 'CLAIM tag', 'PRICE tag'.",
+          "keyDifference": "Keep the final g voiced and the vowel a little long, so 'tag' is not heard as 'tack'."
         },
-        "usageNotes": "图上标音把 /æ/ 写成 ee，美式读作 tæɡ；⚠️ 图上译『标签』；行李场景里专指『行李牌』。购物价签与退换货标签义见《退换货》，靠语境区分。行李牌写手机号和邮箱，别写家庭住址，防隐私泄露。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tag",
+              "explanation": "Plural 'tags'. Prepositions: 'a tag on the bag', 'attach a tag to the handle'. As a verb it is regular with a doubled g: 'tagged', 'tagging' ('The staff tagged my bag'). Many compounds: 'name tag', 'price tag', 'luggage tag', 'claim tag'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of hands fastening a leather luggage tag with a blank address card to the handle of a blue rolling suitcase on a hotel bed; shallow depth of field, soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tæɡ/"
       }
     },
     {
       "id": "10",
       "word": "deposit",
       "chinese": "押金",
-      "ipa": "dɪˈpɑzɪt",
+      "ipa": "/dəˈpɑzət/",
       "image": "vocab/luggage-storage/10.webp",
       "analysis": {
-        "sense": "Money you leave as security when storing luggage, refunded when you return the key or code card.",
-        "definition": "A deposit is money paid in advance as security; some luggage services take a refundable deposit for the key or locker, returned in full when you collect your bag on time.",
-        "examples": [
-          "There's a ten-dollar deposit for the key.",
-          "You'll get the deposit back when you return."
-        ],
-        "forms": [
-          "deposits",
-          "deposited",
-          "depositing"
-        ],
-        "wordFamily": [
-          {
-            "word": "security deposit",
-            "pos": "noun",
-            "chinese": "押金；保证金"
-          },
-          {
-            "word": "refundable deposit",
-            "pos": "noun",
-            "chinese": "可退押金"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 depositum（放下的东西），de-（放下）+ ponere（放置）：先放下一笔钱作担保，就是押金。",
-        "mnemonic": "deposit 是先『放下』一笔钱：取包时原样拿回，就是押金。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'deposit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "寄存、租房、租车通用；refundable deposit 强调可退，结账时确认退还方式。"
-        },
+        "translation": "押金；保证金",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国租房押金叫 security deposit，寄存押金说法相同。",
+          "explanation": "Yes — 'deposit' is the standard American word for refundable money held as security, as in a rental's 'security deposit'.",
           "evidence": [
-            "美国寄存服务写 refundable deposit",
-            "租车押金也叫 deposit"
+            "American landlords take a 'security deposit', and rental counters 'put a hold' on a credit card as a deposit.",
+            "Americans also use 'deposit' for a down payment ('put down a deposit') and for money put into a bank account.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "deposit",
+            "chinese": "押金；保证金",
+            "ipa": "/dɪˈpɑzɪt/",
+            "originalMeaning": "A sum of money paid as security for something borrowed or rented, returned when the item is given back in good condition.",
+            "synonyms": [
+              "security deposit",
+              "down payment",
+              "guarantee"
+            ],
+            "antonyms": [
+              "refund",
+              "balance"
+            ],
+            "examples": [
+              "The locker takes a five-dollar deposit, which you get back when you return the key.",
+              "We lost part of our deposit because the carpet was stained."
+            ],
+            "historicalEvolution": "From Latin 'depositum', something laid down or entrusted, from 'deponere', to put down. It entered English in the 1600s; the sense of money given as a pledge followed in the 1700s."
+          },
+          {
+            "term": "security deposit",
+            "chinese": "押金；保证金",
+            "ipa": "/sɪˈkjʊrəɾi dɪˌpɑzɪt/",
+            "originalMeaning": "A refundable payment held by a landlord or rental company to cover possible damage or unpaid charges.",
+            "synonyms": [
+              "damage deposit",
+              "deposit"
+            ],
+            "antonyms": [
+              "nonrefundable fee"
+            ],
+            "examples": [
+              "The apartment requires first month's rent plus a security deposit.",
+              "The bike rental shop took a hundred-dollar security deposit on my card."
+            ],
+            "historicalEvolution": "A 20th-century American legal and rental term; state laws now regulate how quickly landlords must return it."
+          },
+          {
+            "term": "put down a deposit",
+            "chinese": "付定金",
+            "ipa": "/ˌpʊt ˌdaʊn ə dɪˈpɑzɪt/",
+            "originalMeaning": "To pay part of the price in advance to reserve something.",
+            "synonyms": [
+              "pay a deposit",
+              "make a down payment",
+              "reserve"
+            ],
+            "antonyms": [
+              "pay in full"
+            ],
+            "examples": [
+              "We put down a deposit on the wedding venue last week.",
+              "You can put down a deposit now and pay the rest when you pick up the car."
+            ],
+            "historicalEvolution": "'Put down' in the sense of laying money on the table dates from at least the 1700s; the fixed phrase with 'deposit' is a modern commercial collocation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈpɑ zɪt",
-          "fastIpa": "dɪˈpɑzɪt",
-          "notes": "三音节，重音在第二音节 /ˈpɑ/；s 读 /z/，别读成『迪剖西特』。"
+          "slowIpa": "/dɪ.ˈpɑ.zɪt/",
+          "fastIpa": "/dəˈpɑzət/",
+          "carefulSpeakerGuide": "Three syllables: di-PAH-zit, stress on the second. The stressed vowel is the American 'ah' of 'lot', not 'oh'. The s is pronounced z. The first and last syllables are short and weak.",
+          "fastSpeechFeatures": [
+            "Unstressed vowels reduce to schwa: /dəˈpɑzət/.",
+            "The final t is unreleased or glottal: /dəˈpɑzəʔ/; before a vowel it flaps: 'deposit on it' /dəˈpɑzəɾ ɑn ɪt/."
+          ],
+          "intonationAndChunking": "In 'put DOWN a dePOSit', the phrase peaks on POS. In 'seCURity dePOSit', both words keep their own stress, with the final fall on POS.",
+          "keyDifference": "Stress the middle syllable and voice the s as z: di-PAH-zit, not DE-po-sit."
         },
-        "usageNotes": "图上标音方向对，美式读作 dɪˈpɑzɪt。⚠️ 押金退还常原路返回信用卡，可能几天到账；现金押金记得当场点清并留收据。存款义见《各种钱》，租房押金义见《租房》；这里是寄存押金，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun; also a regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "deposit",
+              "explanation": "Plural 'deposits'. Prepositions: 'a deposit on the locker', 'a deposit of twenty dollars', 'get your deposit back'. As a verb it is regular and transitive: 'deposit a check', 'deposit your bag at the desk' (formal). Noun and verb are stressed the same: di-PAH-zit."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a rental counter, a clerk returns folded cash to a smiling traveler who has just handed back a locker key on a plastic fob; medium close shot over the counter, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈpɑzət/"
       }
     },
     {
       "id": "11",
       "word": "retrieve",
       "chinese": "取回",
-      "ipa": "rɪˈtriv",
+      "ipa": "/rəˈtriv/",
       "image": "vocab/luggage-storage/11.webp",
       "analysis": {
-        "sense": "To get your stored bag back by showing the receipt or entering your code.",
-        "definition": "Retrieve means to get something back from where it was stored or left; at luggage storage you retrieve your bag before closing time, after which extra fees may apply.",
-        "examples": [
-          "Retrieve your luggage before 10 p.m.",
-          "Enter the code to retrieve your bag."
-        ],
-        "forms": [
-          "retrieved",
-          "retrieving",
-          "retrieves"
-        ],
-        "wordFamily": [
-          {
-            "word": "retrieval",
-            "pos": "noun",
-            "chinese": "取回；检索"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 retrover（重新找到），re-（再）+ trouver（找到）：把存的东西再找回来，就是取回。",
-        "mnemonic": "retrieve 是『再找到』：存进去的包，凭码再找回来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'retrieve' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "寄存柜屏幕和条款用语；口语更常说 pick up，屏幕按钮写 retrieve。"
-        },
+        "translation": "取回；找回",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国自助寄存柜屏幕按钮写 Retrieve。",
+          "explanation": "Yes — but 'retrieve' is fairly formal; it appears on signs, apps, and instructions, while Americans speaking casually say 'pick up' or 'get back' their bags.",
           "evidence": [
-            "自助寄存柜界面有 retrieve 按钮",
-            "条款写 retrieve before closing"
+            "Storage apps and airport signs say 'retrieve your bags' or 'bag retrieval'.",
+            "In conversation: 'I need to pick up my bags by six', not usually 'retrieve my bags'.",
+            "It is also common in computing ('retrieve data', 'retrieve a password').",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "retrieve",
+            "chinese": "取回；找回",
+            "ipa": "/rɪˈtriv/",
+            "originalMeaning": "To get something back from the place where it was left, stored, or lost; somewhat formal, typical of instructions and written notices.",
+            "synonyms": [
+              "pick up",
+              "collect",
+              "get back",
+              "recover"
+            ],
+            "antonyms": [
+              "drop off",
+              "leave",
+              "store"
+            ],
+            "examples": [
+              "You can retrieve your bag any time before 10 p.m. by scanning the code.",
+              "The dog ran into the lake to retrieve the stick."
+            ],
+            "historicalEvolution": "From Old French 'retrouver', to find again, entering English in the 1400s. It was first used of hunting dogs finding game, which is why such dogs are called retrievers; the general sense of getting something back followed."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈtriv",
-          "fastIpa": "rɪˈtriv",
-          "notes": "两音节，重音在第二音节 /ˈtriv/；首音节弱读 /rɪ/，别读成『瑞吹伍』。"
+          "slowIpa": "/rɪ.ˈtriv/",
+          "fastIpa": "/rəˈtriv/",
+          "carefulSpeakerGuide": "Two syllables: ri-TREEV, stress on the second. The 'tr' cluster sounds close to 'chr' in American speech. The vowel is a long 'ee', and the word ends in a voiced v, with the teeth touching the lower lip; not f, not w.",
+          "fastSpeechFeatures": [
+            "The /tr/ is affricated, close to /tʃr/: /rəˈtʃriv/.",
+            "The first vowel reduces to schwa; the final v links into a vowel: 'retrieve it' /rəˈtrivɪt/."
+          ],
+          "intonationAndChunking": "In 'reTRIEVE your BAGS', the main fall usually goes on BAGS, with a secondary peak on TRIEVE.",
+          "keyDifference": "End with a voiced v and keep the long 'ee' before it; 'retrief' or 'retree' is a common error."
         },
-        "usageNotes": "图上标音首音失真，美式读作 rɪˈtriv。口语取包说 pick up my luggage，屏幕和条款里写 retrieve，两者同义。注意寄存处关门时间，超时可能次日才能取。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "retrieve",
+              "explanation": "Forms: retrieves, retrieved, retrieving. Transitive: it needs an object ('retrieve your luggage'). Common pattern 'retrieve something from somewhere' ('retrieve the bag from the locker'). Noun: 'retrieval' ('bag retrieval'). In speech, 'pick up' or 'get back' sound more natural."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man pulls his backpack out of an open station luggage locker, holding his phone in the other hand, a row of closed lockers beside him; medium shot from a slight angle, evening light through the station's glass roof. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈtriv/"
       }
     },
     {
       "id": "12",
       "word": "drop off",
       "chinese": "放下；寄存",
-      "ipa": "ˌdrɑp ˈɔf",
+      "ipa": "/drɑˈpɔf/",
       "image": "vocab/luggage-storage/12.webp",
       "analysis": {
-        "sense": "To leave your luggage at the storage desk or locker and go sightseeing without it.",
-        "definition": "Drop off means to leave someone or something at a place; travelers drop off bags at luggage storage in the morning and pick them up before their train or flight.",
-        "examples": [
-          "We dropped off our bags and explored the city.",
-          "Drop-off is at the front desk."
-        ],
-        "forms": [
-          "dropped off",
-          "dropping off",
-          "drops off"
-        ],
-        "wordFamily": [
-          {
-            "word": "drop-off",
-            "pos": "noun",
-            "chinese": "寄存处；落客区"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 drop（放下）+ off（离开）构成的短语动词：把东西放下然后离开，就是寄存、送达的画面。",
-        "mnemonic": "drop（放下）+ off（走开）：包放下，人走开，就是 drop off。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'drop off' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "寄存、送人、送货都用；名词 drop-off 指寄存点或落客区。"
-        },
+        "translation": "寄放；放下",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场落客区标 Drop-off，寄存服务也用 drop off。",
+          "explanation": "Yes — 'drop off' is the everyday American phrasal verb for leaving something or someone at a place, as in 'drop off my bags' or 'drop the kids off at school'.",
           "evidence": [
-            "美国机场出发层标 passenger drop-off",
-            "寄存服务写 drop off your bags"
+            "American hotels and storage apps say 'drop off your bags' and 'pick them up later'.",
+            "Parents 'drop off' and 'pick up' kids; dry cleaners have a 'drop-off' counter; airports have 'departures drop-off' lanes.",
+            "Very common in casual and neutral speech; more formal writing might use 'leave' or 'deposit'.",
+            "Shared with British English, though especially frequent in American usage."
           ]
         },
+        "terms": [
+          {
+            "term": "drop off",
+            "chinese": "寄放；放下",
+            "ipa": "/ˌdrɑp ˈɔf/",
+            "originalMeaning": "To take something or someone to a place and leave them there, usually briefly or on the way somewhere else.",
+            "synonyms": [
+              "leave",
+              "deposit",
+              "drop"
+            ],
+            "antonyms": [
+              "pick up",
+              "collect",
+              "retrieve"
+            ],
+            "examples": [
+              "Let's drop off our bags at the hostel and then go find lunch.",
+              "Can you drop me off at the corner? I'll walk from there."
+            ],
+            "historicalEvolution": "'Drop' meant to let fall in Old English; by the 1800s it also meant to set down a passenger or item from a vehicle. The phrasal verb 'drop off' in this sense became common in the 20th century with cars and buses."
+          },
+          {
+            "term": "drop-off",
+            "chinese": "寄放处；送达点",
+            "ipa": "/ˈdrɑpˌɔf/",
+            "originalMeaning": "The act of leaving something or someone somewhere, or the place for doing it; a noun stressed on the first syllable.",
+            "synonyms": [
+              "drop-off point",
+              "drop-off area"
+            ],
+            "antonyms": [
+              "pickup"
+            ],
+            "examples": [
+              "Bag drop-off opens at 7 a.m., and pickup ends at 11 p.m.",
+              "The school's morning drop-off is chaos."
+            ],
+            "historicalEvolution": "The noun was formed from the phrasal verb in mid-20th-century American English, with the usual shift of stress to the first part."
+          },
+          {
+            "term": "pick up",
+            "chinese": "取回；接",
+            "ipa": "/ˌpɪk ˈʌp/",
+            "originalMeaning": "The natural opposite of 'drop off': to go to a place and collect something or someone you left there.",
+            "synonyms": [
+              "collect",
+              "retrieve",
+              "get"
+            ],
+            "antonyms": [
+              "drop off"
+            ],
+            "examples": [
+              "We have to pick up our luggage before the storage place closes at eight.",
+              "I'll pick you up at the airport."
+            ],
+            "historicalEvolution": "'Pick up' meant to lift from the ground in Middle English; the sense of collecting a person or item by going to get it developed in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdrɑp ˈɔf",
-          "fastIpa": "ˌdrɑp ˈɔf",
-          "notes": "重音落在 off：ˌdrɑp ˈɔf；drop 元音 /ɑ/，off 读 /ɔf/，别连读成『抓破夫』。"
+          "slowIpa": "/ˌdrɑp ˈɔf/",
+          "fastIpa": "/drɑˈpɔf/",
+          "carefulSpeakerGuide": "Two words: drop OFF, stress on 'off', as with most phrasal verbs. 'Drop' has the American 'ah' vowel. Start with a tight 'dr' cluster with no vowel between d and r. Many Americans say 'off' with the same 'ah' as 'drop'.",
+          "fastSpeechFeatures": [
+            "The p links straight into 'off': 'drop off' sounds like 'dra-poff'.",
+            "With a pronoun object, the pronoun is weak: 'drop it off' /ˈdrɑpɪˈdɔf/ with a flapped t."
+          ],
+          "intonationAndChunking": "Verb: 'drop OFF the bags', 'drop them OFF' — stress on the particle. Noun: 'the DROP-off area' — stress shifts to 'drop'.",
+          "keyDifference": "Link the p into 'off' and stress 'off' in the verb, but 'drop' in the noun."
         },
-        "usageNotes": "图上标音词尾失真，美式读作 ˌdrɑp ˈɔf；⚠️ 图上译『寄存』；drop off 的本义是『放下』，寄存是把包放下存起来的场景义。与 pick up 成对：drop off 存、pick up 取。"
+        "grammar": {
+          "structure": "Phrasal verb (separable)",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "drop off",
+              "explanation": "Separable: 'drop off the bags' or 'drop the bags off'; with a pronoun the object must go in the middle: 'drop them off', never 'drop off them'. Forms: dropped off, dropping off (double p). Pattern 'drop something off at a place'. Intransitively, 'drop off' also means to fall asleep or to decrease, so context matters."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler slides a duffel bag across the counter of a small café that doubles as a luggage storage point, the barista reaching to take it, a shelf of stored bags behind; medium shot, warm morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/drɑˈpɔf/"
       }
     },
     {
       "id": "13",
       "word": "secure",
       "chinese": "安全的",
-      "ipa": "sɪˈkjʊr",
+      "ipa": "/səˈkjʊɚ/",
       "image": "vocab/luggage-storage/13.webp",
       "analysis": {
-        "sense": "Safe and protected, as a locked storage area with cameras should be.",
-        "definition": "Secure means safe from theft or harm; a secure luggage facility has locks, cameras, and staff or coded access so bags cannot be taken by anyone else.",
-        "examples": [
-          "Is the storage area secure?",
-          "Your bags are secure in the locker."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "security",
-            "pos": "noun",
-            "chinese": "安保；安全"
-          },
-          {
-            "word": "securely",
-            "pos": "adverb",
-            "chinese": "安全地"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "insecure"
-        ],
-        "confusables": [],
-        "history": "源自拉丁语 securus，se-（离开）+ cura（忧虑）：没有忧虑的状态就是安全；作动词还有『固定好、确保』义。",
-        "mnemonic": "secure 是『无忧』：锁好、有监控，就不用担心包了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'secure' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "寄存服务宣传和条款高频词；问安全性就说 Is it secure?"
-        },
+        "translation": "安全的；牢靠的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国寄存服务以 secure storage 为卖点。",
+          "explanation": "Yes — 'secure' is standard American English for a place or system protected against theft or entry, as in 'secure storage' or 'a secure facility'.",
           "evidence": [
-            "美国寄存网站标题写 secure luggage storage",
-            "机场安检叫 security"
+            "US businesses advertise 'safe and secure' storage, 'secure parking', and a 'secure checkout' online.",
+            "'Safe' describes freedom from harm generally; 'secure' stresses locks, guards, and controlled access.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "secure",
+            "chinese": "安全的；牢靠的",
+            "ipa": "/sɪˈkjʊr/",
+            "originalMeaning": "Protected so that it cannot be entered, taken, or damaged by others; also firmly fixed, or feeling free from worry.",
+            "synonyms": [
+              "safe",
+              "protected",
+              "locked",
+              "guarded"
+            ],
+            "antonyms": [
+              "insecure",
+              "unsafe",
+              "vulnerable"
+            ],
+            "examples": [
+              "The storage room is secure: there are cameras and only staff have the key.",
+              "Make sure the straps are secure before you lift the box."
+            ],
+            "historicalEvolution": "From Latin 'securus', free from care, from 'se-' (without) and 'cura' (care). It entered English in the 1500s meaning carefree or overconfident; the sense of safe from attack became dominant in the 1600s."
+          },
+          {
+            "term": "safe and secure",
+            "chinese": "安全可靠",
+            "ipa": "/ˌseɪf ən sɪˈkjʊr/",
+            "originalMeaning": "A fixed pair meaning completely protected; common in advertising and reassurance.",
+            "synonyms": [
+              "perfectly safe",
+              "well protected"
+            ],
+            "antonyms": [
+              "at risk",
+              "exposed"
+            ],
+            "examples": [
+              "Your bags will be safe and secure in our monitored storage room.",
+              "The kids are safe and secure at their grandparents' house."
+            ],
+            "historicalEvolution": "One of many English doublets that pair near-synonyms for emphasis, like 'null and void'; it became a stock phrase in the 20th century, especially in marketing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪ ˈkjʊr",
-          "fastIpa": "sɪˈkjʊr",
-          "notes": "两音节，重音在第二音节 /ˈkjʊr/；cu 读 /kjʊ/，别读成『西丘尔』拖长。"
+          "slowIpa": "/sɪ.ˈkjʊr/",
+          "fastIpa": "/səˈkjʊɚ/",
+          "carefulSpeakerGuide": "Two syllables: si-KYOOR, stress on the second. The second syllable has a hidden y sound after k: 'kyoor', not 'koor'. End with a clear American r.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /səˈkjʊɚ/.",
+            "Some speakers lower the stressed vowel toward /ɝ/: /səˈkjɝ/."
+          ],
+          "intonationAndChunking": "In 'SAFE and seCURE', the two stressed syllables carry the rhythm and 'and' reduces to 'n'. In 'a seCURE FAcility', the fall goes on FA.",
+          "keyDifference": "Keep the y glide in 'kyoor' and stress the second syllable."
         },
-        "usageNotes": "⚠️ 图上译『安全』；这里作形容词『安全的』。图上标音元音偏差，美式读作 sɪˈkjʊr。secure 作动词是『固定、确保』：Secure your bag with a lock（用锁把包锁好）。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a regular transitive verb",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "secure",
+              "explanation": "Comparative 'more secure', superlative 'most secure'. Used before a noun ('a secure locker') or after a linking verb ('The room is secure'). Pattern 'secure from/against theft'. Noun 'security', opposite 'insecure'. As a verb it means to fasten or to obtain: 'secure the bag', 'secure a spot'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an attendant locks a heavy steel cage door in a luggage storage room full of tagged suitcases, a security camera mounted on the wall above; medium-wide shot, cool overhead light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈkjʊɚ/"
       }
     },
     {
       "id": "14",
       "word": "code",
       "chinese": "密码；代码",
-      "ipa": "koʊd",
+      "ipa": "/koʊd/",
       "image": "vocab/luggage-storage/14.webp",
       "analysis": {
-        "sense": "The number combination you enter to open your storage locker.",
-        "definition": "A code is a set of numbers or letters used for access or identification; self-service lockers give you a code on the receipt or by text, and entering it opens your compartment.",
-        "examples": [
-          "Enter your code to open the locker.",
-          "Don't share your code with anyone."
-        ],
-        "forms": [
-          "codes"
-        ],
-        "wordFamily": [
-          {
-            "word": "access code",
-            "pos": "noun",
-            "chinese": "取物码；门禁码"
-          },
-          {
-            "word": "QR code",
-            "pos": "noun",
-            "chinese": "二维码"
-          },
-          {
-            "word": "confirmation code",
-            "pos": "noun",
-            "chinese": "确认码"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 codex（书、法典），从『成文规则』引申为『编码、代码』；密码义是现代门禁和寄存柜的用法。",
-        "mnemonic": "code 是开柜的数字钥匙：输对了，柜门就开。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'code' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "寄存柜、门禁、验证码通用；access code 专指取物或进门的那串码。"
-        },
+        "translation": "密码；取件码",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国自助寄存柜以 code 或 QR code 开柜。",
+          "explanation": "Yes — Americans say 'code' or 'PIN' for the number you enter to open a locker, door, or keypad; 'password' is used for typed computer logins, not keypads.",
           "evidence": [
-            "美国寄存柜发 access code 到手机",
-            "扫码开柜用 QR code"
+            "Self-service lockers and apps say 'enter your code' or 'your access code will be texted to you'.",
+            "A padlock's numbers are its 'combination', and a bank card's number is a 'PIN'.",
+            "Saying 'locker password' sounds off to Americans; 'locker code' or 'locker combination' is natural.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "code",
+            "chinese": "密码；取件码",
+            "ipa": "/koʊd/",
+            "originalMeaning": "A series of numbers or letters that you enter to open something or gain access; more broadly, a system of symbols, rules, or computer instructions.",
+            "synonyms": [
+              "PIN",
+              "combination",
+              "passcode",
+              "access code"
+            ],
+            "antonyms": [
+              "key"
+            ],
+            "examples": [
+              "The locker code is printed on your receipt, so take a photo of it.",
+              "What's the code for the building? I'm standing outside the door."
+            ],
+            "historicalEvolution": "From Latin 'codex', a block of wood or book, through Old French. It first meant a body of laws (a legal code), then a system of secret signals in the 1800s, and later numeric access codes and computer code."
+          },
+          {
+            "term": "access code",
+            "chinese": "访问码；取件码",
+            "ipa": "/ˈæksɛs ˌkoʊd/",
+            "originalMeaning": "A code that lets you open a door, locker, or system; common wording on apps and self-service machines.",
+            "synonyms": [
+              "passcode",
+              "PIN",
+              "entry code"
+            ],
+            "antonyms": [
+              "physical key"
+            ],
+            "examples": [
+              "The app sent me a six-digit access code for my locker.",
+              "Guests get a new access code for the front door every week."
+            ],
+            "historicalEvolution": "A 20th-century compound from telephone and computing systems; it spread to keypads and smart lockers as they became common in the 2000s."
+          },
+          {
+            "term": "enter the code",
+            "chinese": "输入密码",
+            "ipa": "/ˌɛntɚ ðə ˈkoʊd/",
+            "originalMeaning": "To type or press the digits of a code on a keypad or screen; Americans also say 'punch in the code'.",
+            "synonyms": [
+              "punch in the code",
+              "type in the code",
+              "key in the code"
+            ],
+            "antonyms": [
+              "use a key"
+            ],
+            "examples": [
+              "Enter the code and the door will click open.",
+              "I entered the code three times before I realized I had the wrong locker."
+            ],
+            "historicalEvolution": "'Enter' in the sense of recording or inputting data dates from 18th-century bookkeeping and was extended to keypads and computers in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "koʊd",
-          "fastIpa": "koʊd",
-          "notes": "单音节 /koʊd/，元音双元音 /oʊ/；别读成『靠德』拖长。"
+          "slowIpa": "/koʊd/",
+          "fastIpa": "/koʊd/",
+          "carefulSpeakerGuide": "One syllable: KOHD. The vowel is the gliding 'oh' of 'go', with the lips rounding at the end. End with a voiced d; do not drop it and do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased: /koʊd̚/.",
+            "Before a vowel the d links: 'code is' /koʊˈdɪz/."
+          ],
+          "intonationAndChunking": "In 'ENter the CODE', both stressed words carry weight, with the fall on CODE. In 'ACcess code', the compound stress is on AC.",
+          "keyDifference": "Make the diphthong /oʊ/ and keep the final d audible, so 'code' is not heard as 'coat' or 'cold'."
         },
-        "usageNotes": "图上标音字形略变，美式读作 koʊd；⚠️ 图上译『密码』；code 还指『代码』，寄存柜的取物码是其中一种。⚠️ 取物码别截图发群里，任何人输码都能开柜取包。"
+        "grammar": {
+          "structure": "Countable noun (an access number); uncountable for computer code",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "code",
+              "explanation": "Plural 'codes' in the access sense: 'a six-digit code', 'the code for the locker', 'the code to the door'. Verbs: enter, type in, punch in, get, reset. As 'computer code' it is uncountable: 'write code', not 'write a code'. The verb 'code' means to program or to classify."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a traveler's finger pressing a button on a metal keypad of a self-service luggage locker, the locker door slightly ajar beside it with a suitcase inside; shallow depth of field, cool station lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/koʊd/"
       }
     },
     {
       "id": "15",
       "word": "fee",
       "chinese": "费用",
-      "ipa": "fi",
+      "ipa": "/fi/",
       "image": "vocab/luggage-storage/15.webp",
       "analysis": {
-        "sense": "Money you pay to store your luggage, usually charged by the hour or by the day.",
-        "definition": "A fee is money charged for a service; a storage fee is what you pay a station, airport, or city luggage-storage service to keep your bags for a set time.",
-        "examples": [
-          "The storage fee is eight dollars a day.",
-          "Is there an extra fee if I pick up my bag late?"
-        ],
-        "forms": [
-          "fees"
-        ],
-        "wordFamily": [
-          {
-            "word": "storage fee",
-            "pos": "noun",
-            "chinese": "寄存费"
-          },
-          {
-            "word": "late fee",
-            "pos": "noun",
-            "chinese": "超时费；逾期费"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 feoh（牲畜、财产）。古代牲畜就是财产和报酬，fee 从『财产』一路演变成『为服务付的钱』。",
-        "mnemonic": "fee 的祖先是『牲畜财产』：古人拿牛付账，今天拿 fee 付服务费。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'fee' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "寄存价目和条款用语；storage fee（寄存费）、late fee（超时费）是固定搭配。"
-        },
+        "translation": "费用；服务费",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国寄存价目表写 storage fee。",
+          "explanation": "Yes — 'fee' is the standard American word for a charge for a service, as in 'storage fee', 'baggage fee', or 'late fee'.",
           "evidence": [
-            "美国寄存柜价目写 fee per day",
-            "航司行李费叫 baggage fee"
+            "US airlines charge 'checked bag fees', and hotels add 'resort fees'.",
+            "'Fee' is for a service or permission; 'fare' is for transportation and 'price' is for goods.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "fee",
+            "chinese": "费用；服务费",
+            "ipa": "/fi/",
+            "originalMeaning": "An amount of money charged for a service, for permission to do something, or for professional work.",
+            "synonyms": [
+              "charge",
+              "rate",
+              "cost"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The storage fee is five dollars per bag for up to four hours.",
+              "My bank charges a fee every time I use another bank's ATM."
+            ],
+            "historicalEvolution": "From Anglo-French 'fee', a feudal estate held in return for service, of Germanic origin. Over centuries it shifted from land given for service to money paid for a service."
+          },
+          {
+            "term": "late fee",
+            "chinese": "滞纳金；逾期费",
+            "ipa": "/ˈleɪt ˌfi/",
+            "originalMeaning": "An extra charge for paying, returning, or collecting something after the deadline.",
+            "synonyms": [
+              "late charge",
+              "penalty",
+              "overdue fine"
+            ],
+            "antonyms": [
+              "early discount"
+            ],
+            "examples": [
+              "If you pick up your bag after closing, there's a twenty-dollar late fee.",
+              "I paid my credit card bill a day late and got hit with a late fee."
+            ],
+            "historicalEvolution": "A 20th-century American compound, familiar from libraries, video rental stores, and credit cards."
+          },
+          {
+            "term": "flat fee",
+            "chinese": "固定费用",
+            "ipa": "/ˌflæt ˈfi/",
+            "originalMeaning": "A single fixed charge that does not change with the time, amount, or size involved.",
+            "synonyms": [
+              "fixed fee",
+              "flat rate"
+            ],
+            "antonyms": [
+              "hourly rate",
+              "variable fee"
+            ],
+            "examples": [
+              "They charge a flat fee of ten dollars a day, no matter how big the bag is.",
+              "The lawyer worked for a flat fee instead of billing by the hour."
+            ],
+            "historicalEvolution": "'Flat' meaning uniform or unvarying, as in 'flat rate', dates from the late 1800s in American business English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fi",
-          "fastIpa": "fi",
-          "notes": "单音节 /fi/，元音长 /i/；与 free 只差 r，别听混。"
+          "slowIpa": "/fi/",
+          "fastIpa": "/fi/",
+          "carefulSpeakerGuide": "One syllable: FEE. Upper teeth lightly on the lower lip for f, then a long, tense 'ee' with spread lips. Do not shorten it to the vowel of 'fit'.",
+          "fastSpeechFeatures": [
+            "In compounds like \"LATE fee\" and \"STORage fee\", \"fee\" is unstressed and shorter.",
+            "Before a vowel a y glide links: \"fee is\" /fi jɪz/."
+          ],
+          "intonationAndChunking": "'There's a STORage fee' puts the stress on STOR; 'a flat FEE of ten DOLLars' gives FEE a beat and the fall on DOLL.",
+          "keyDifference": "Use a real f and a long 'ee'; 'fi' with a short vowel can sound like 'fill' or 'fit'."
         },
-        "usageNotes": "图上标音方向对，美式读作 fi，去掉长音符号。⚠️ fee 与 free 读音相近意思相反：fee 是收费，free 是免费，听价钱时务必分清。《钱的说法》里的 fee 是银行、申请等一般服务费，这里专指寄存费，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fee",
+              "explanation": "Plural 'fees'. Prepositions: 'a fee for storage', 'a fee of $10', 'for a small fee'. Verbs: charge, pay, waive, add. Often a noun-modifier compound: 'storage fee', 'baggage fee', 'entrance fee'. Do not say 'storage fare'; 'fare' is only for rides."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler taps a credit card on a payment terminal at a luggage storage desk while an attendant holds her suitcase; close-medium shot focused on the card and terminal, bright indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fi/"
       }
     },
     {
       "id": "16",
       "word": "free",
       "chinese": "免费的",
-      "ipa": "fri",
+      "ipa": "/fri/",
       "image": "vocab/luggage-storage/16.webp",
       "analysis": {
-        "sense": "Costing nothing, as some hotels offer free luggage storage for guests.",
-        "definition": "Free means costing no money; many hotels store guests' luggage for free on check-in and check-out days, while stations and airports usually charge a fee.",
-        "examples": [
-          "The hotel offers free luggage storage for guests.",
-          "Is storage free for the first hour?"
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "for free",
-            "pos": "adverb",
-            "chinese": "免费地"
-          },
-          {
-            "word": "free of charge",
-            "pos": "adjective",
-            "chinese": "免费的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "paid"
-        ],
-        "confusables": [],
-        "history": "源自古英语 freo（自由的），本义是『不受束缚』；『免费』义来自『无需付出代价』，与自由同源。",
-        "mnemonic": "free 是『自由』也是『免费』：不用付钱，包自由寄存。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'free' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "酒店寄存常对住客免费；free 还表示『有空』，靠语境区分。"
-        },
+        "translation": "免费的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国酒店常写 free luggage storage。",
+          "explanation": "Yes — 'free' is the everyday American word for costing nothing; in hotel and business language 'complimentary' is the polite equivalent.",
           "evidence": [
-            "美国酒店服务页写 free bag storage",
-            "寄存柜促销写 first hour free"
+            "US hotels say 'We store luggage for free' or 'complimentary luggage storage'.",
+            "'For free' is fully standard in American English, though some style guides prefer plain 'free'.",
+            "'Free' also means available or not busy ('Are you free tonight?'), so context decides.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "free",
+            "chinese": "免费的",
+            "ipa": "/fri/",
+            "originalMeaning": "Costing no money; given or provided without charge.",
+            "synonyms": [
+              "complimentary",
+              "free of charge",
+              "no-cost",
+              "on the house"
+            ],
+            "antonyms": [
+              "paid",
+              "for a fee",
+              "chargeable"
+            ],
+            "examples": [
+              "Most hotels will hold your bags for free on the day you check out.",
+              "There's free Wi-Fi in the waiting area."
+            ],
+            "historicalEvolution": "From Old English 'frēo', not in bondage, related to 'friend'. The sense of costing nothing developed in the 1500s from the idea of being free of obligation or charge."
+          },
+          {
+            "term": "for free",
+            "chinese": "免费地",
+            "ipa": "/fɚ ˈfri/",
+            "originalMeaning": "Without paying; an adverbial phrase used after a verb.",
+            "synonyms": [
+              "free",
+              "free of charge",
+              "at no cost"
+            ],
+            "antonyms": [
+              "for a fee",
+              "for money"
+            ],
+            "examples": [
+              "Kids under five ride the train for free.",
+              "He fixed my bike for free because we're old friends."
+            ],
+            "historicalEvolution": "Recorded from the late 1800s in American English; once criticized as redundant, it is now standard in speech and most writing."
+          },
+          {
+            "term": "free of charge",
+            "chinese": "免费",
+            "ipa": "/ˌfri əv ˈtʃɑrdʒ/",
+            "originalMeaning": "Without any payment required; a slightly more formal phrase used on signs and in business writing.",
+            "synonyms": [
+              "complimentary",
+              "at no cost",
+              "for free"
+            ],
+            "antonyms": [
+              "at a cost",
+              "for a fee"
+            ],
+            "examples": [
+              "Luggage storage is free of charge for hotel guests.",
+              "Replacement parts are sent free of charge during the warranty period."
+            ],
+            "historicalEvolution": "A fixed phrase from 18th- and 19th-century commerce, where 'charge' meant a price demanded."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fri",
-          "fastIpa": "fri",
-          "notes": "单音节 /fri/，元音长 /i/；fr 连读别加元音读成『福瑞』。"
+          "slowIpa": "/fri/",
+          "fastIpa": "/fri/",
+          "carefulSpeakerGuide": "One syllable: FREE. Start with f, move straight into an American r with the tongue pulled back and not touching the roof of the mouth, then a long 'ee'. Avoid a vowel between f and r, and do not use l.",
+          "fastSpeechFeatures": [
+            "The r devoices slightly after f: /fɹ̥i/.",
+            "In 'for free', 'for' reduces to /fɚ/: /fɚˈfri/."
+          ],
+          "intonationAndChunking": "In 'You can store it for FREE', the fall lands on FREE. In 'FREE of CHARGE', both content words are stressed and 'of' reduces to 'uv'.",
+          "keyDifference": "Make a true American r after f, with no l and no inserted vowel: 'free', not 'flee' or 'fuh-ree'."
         },
-        "usageNotes": "⚠️ 图上译『免费』；这里作形容词『免费的』。图上标音方向对，美式读作 fri。酒店退房后寄存通常 free，车站寄存多收费；free 还可指『有空』：Are you free tonight? 与免费无关。"
+        "grammar": {
+          "structure": "Adjective; also used in the adverbial phrase 'for free'",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "free",
+              "explanation": "Used before a noun ('free storage') or after a linking verb ('Storage is free'). As an adverb, 'free' or 'for free' follows the verb: 'They store bags free' or 'for free'. Do not say 'freely' for no cost; 'freely' means without restriction. Comparison is rare in this sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling hotel front-desk clerk waves away a guest's offered credit card as a bellhop rolls the guest's suitcases into a back storage room; medium-wide shot of the lobby, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fri/"
       }
     },
     {
       "id": "17",
       "word": "duration",
       "chinese": "时长",
-      "ipa": "dʊˈreɪʃən",
+      "ipa": "/dəˈreɪʃn̩/",
       "image": "vocab/luggage-storage/17.webp",
       "analysis": {
-        "sense": "How long you store your luggage, which decides the total fee.",
-        "definition": "Duration is the length of time something lasts; storage pricing depends on duration, with hourly rates for short stays and daily rates for longer ones.",
-        "examples": [
-          "What's the maximum storage duration?",
-          "Fees depend on the duration of storage."
-        ],
-        "forms": [
-          "durations"
-        ],
-        "wordFamily": [
-          {
-            "word": "durable",
-            "pos": "adjective",
-            "chinese": "耐用的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 durare（持续、变硬），与 durable（耐用）同根：持续多久，就是 duration。",
-        "mnemonic": "duration 是『持续多久』：存多久，付多久的钱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'duration' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "条款和计费说明用语；口语问多久常说 How long?"
-        },
+        "translation": "时长；持续时间",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国寄存条款写 maximum duration。",
+          "explanation": "Yes — but 'duration' is formal; it appears on price lists, apps, and forms, while Americans in conversation ask 'How long?' or say 'for how many hours'.",
           "evidence": [
-            "寄存条款列 storage duration 上限",
-            "计费页按 duration 收费"
+            "Booking apps show 'Storage duration: 6 hours' and price by duration.",
+            "In speech, 'How long do you need to leave them?' is far more common than 'What duration?'",
+            "The fixed phrase 'for the duration' is natural in all registers.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "duration",
+            "chinese": "时长；持续时间",
+            "ipa": "/dʊˈreɪʃən/",
+            "originalMeaning": "The length of time that something lasts or continues; a somewhat formal word typical of written information and forms.",
+            "synonyms": [
+              "length",
+              "length of time",
+              "time period",
+              "span"
+            ],
+            "antonyms": [
+              "moment",
+              "instant"
+            ],
+            "examples": [
+              "The price depends on the duration, so pick your drop-off and pickup times carefully.",
+              "The average duration of a commercial flight from New York to LA is about six hours."
+            ],
+            "historicalEvolution": "From Medieval Latin 'duratio', from 'durare', to last, related to 'durable'. It entered English in the late 1300s, at first meaning endurance, and soon the length of time something lasts."
+          },
+          {
+            "term": "for the duration",
+            "chinese": "在整个期间",
+            "ipa": "/fɚ ðə dʊˈreɪʃən/",
+            "originalMeaning": "For the whole time that something lasts, often with 'of'; the bare phrase can mean until a long situation ends.",
+            "synonyms": [
+              "throughout",
+              "the whole time",
+              "for as long as it lasts"
+            ],
+            "antonyms": [
+              "briefly",
+              "for a moment"
+            ],
+            "examples": [
+              "Phones must be switched off for the duration of the exam.",
+              "My brother is staying with us for the duration of his internship."
+            ],
+            "historicalEvolution": "Popularized during World War I in British army slang, 'for the duration' meaning until the war ends; it spread into everyday American and British usage."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dʊ ˈreɪ ʃən",
-          "fastIpa": "dʊˈreɪʃən",
-          "notes": "三音节，重音在第二音节 /ˈreɪ/；首音节弱读 /dʊ/，别读成『丢瑞深』。"
+          "slowIpa": "/dʊ.ˈreɪ.ʃən/",
+          "fastIpa": "/dəˈreɪʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: du-RAY-shun, stress on the second. Most Americans say 'du', not 'dyoo'. The stressed vowel is 'ay', and the ending '-tion' is 'shun', with a weak schwa.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /dəˈreɪʃən/.",
+            "The ending becomes a syllabic n: /dəˈreɪʃn̩/."
+          ],
+          "intonationAndChunking": "Inside phrases the peak stays on RA: \"for the duRAtion\", \"the duRAtion of your STAY\", with the final fall on STAY.",
+          "keyDifference": "Stress RA, not DU, and use American 'du' without a y glide."
         },
-        "usageNotes": "图上标音方向接近，美式读作 dʊˈreɪʃən；⚠️ 图上译『寄存时长』；duration 的通用义是『时长』，寄存只是其中一个场景。寄存前问清 maximum duration，超期行李可能被移走甚至处置。"
+        "grammar": {
+          "structure": "Uncountable or countable noun",
+          "points": [
+            {
+              "label": "Noun",
+              "excerpt": "duration",
+              "explanation": "Often uncountable ('of short duration'); countable when comparing periods ('different durations'). Pattern 'the duration of something'. Common modifiers: 'short', 'long', 'total', 'average'. Verb relatives: 'last', 'endure'; adjective 'durable'. Avoid 'during the duration', which is redundant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler checks the time on her wristwatch while standing in front of a row of luggage lockers, her backpack at her feet and a station clock blurred in the background; medium shot, late afternoon light through high windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈreɪʃn̩/"
       }
     },
     {
       "id": "18",
       "word": "limit",
       "chinese": "限制；上限",
-      "ipa": "ˈlɪmɪt",
+      "ipa": "/ˈlɪmət/",
       "image": "vocab/luggage-storage/18.webp",
       "analysis": {
-        "sense": "The maximum allowed, such as locker size, weight, or how long bags may stay.",
-        "definition": "A limit is the greatest amount or boundary allowed; luggage storage sets limits on bag size, weight, and storage time, and items beyond the limit are refused or charged extra.",
-        "examples": [
-          "There's a weight limit of 50 pounds per locker.",
-          "The time limit is 72 hours."
-        ],
-        "forms": [
-          "limits",
-          "limited",
-          "limiting"
-        ],
-        "wordFamily": [
-          {
-            "word": "weight limit",
-            "pos": "noun",
-            "chinese": "重量上限"
-          },
-          {
-            "word": "time limit",
-            "pos": "noun",
-            "chinese": "时限"
-          },
-          {
-            "word": "limited",
-            "pos": "adjective",
-            "chinese": "有限的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 limes（边界、田界），本义是划定的界线；引申为一切上限和限制。",
-        "mnemonic": "limit 是『界线』：超过这条线，就不收或加钱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'limit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "寄存和行李规则高频词；weight limit、time limit 是固定搭配。"
-        },
+        "translation": "限制；上限",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国寄存规则写 size and weight limits。",
+          "explanation": "Yes — 'limit' is the standard American word for a maximum allowed, as in 'weight limit', 'size limit', and 'time limit'.",
           "evidence": [
-            "美国寄存柜标 weight limit",
-            "航司行李页写 size limit"
+            "US airlines post a 50-pound 'weight limit' for checked bags; roads post 'speed limits'.",
+            "Storage services list a 'size limit' and a 'maximum storage time'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "limit",
+            "chinese": "限制；上限",
+            "ipa": "/ˈlɪmɪt/",
+            "originalMeaning": "The greatest amount, size, or time that is allowed or possible; a point that must not be passed.",
+            "synonyms": [
+              "maximum",
+              "cap",
+              "ceiling",
+              "restriction"
+            ],
+            "antonyms": [
+              "minimum"
+            ],
+            "examples": [
+              "There's a 30-day limit on storage; after that, unclaimed bags are donated.",
+              "I've hit my limit for the day; I'm going to bed."
+            ],
+            "historicalEvolution": "From Latin 'limes, limitis', a boundary or border path, through Old French. It entered English in the 1300s meaning a boundary and soon a maximum allowed."
+          },
+          {
+            "term": "weight limit",
+            "chinese": "重量上限",
+            "ipa": "/ˈweɪt ˌlɪmɪt/",
+            "originalMeaning": "The maximum weight that is allowed, for example for a checked bag, a locker, or a bridge.",
+            "synonyms": [
+              "maximum weight",
+              "weight allowance"
+            ],
+            "antonyms": [
+              "minimum weight"
+            ],
+            "examples": [
+              "My suitcase was two pounds over the weight limit, so I moved my shoes to my backpack.",
+              "The elevator has a weight limit of 2,000 pounds."
+            ],
+            "historicalEvolution": "A 20th-century compound, common with road signs for bridges and later airline baggage rules."
+          },
+          {
+            "term": "time limit",
+            "chinese": "时限",
+            "ipa": "/ˈtaɪm ˌlɪmɪt/",
+            "originalMeaning": "The maximum amount of time allowed for something, after which a penalty or extra fee applies.",
+            "synonyms": [
+              "deadline",
+              "maximum duration"
+            ],
+            "antonyms": [
+              "open-ended period"
+            ],
+            "examples": [
+              "The lockers have a 72-hour time limit.",
+              "There's no time limit on the test, so take as long as you need."
+            ],
+            "historicalEvolution": "Recorded from the late 1800s in sports, law, and business, where fixed periods for actions or contests became common."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɪ mɪt",
-          "fastIpa": "ˈlɪmɪt",
-          "notes": "两音节，重音在第一音节；两个元音都是短 /ɪ/，别读成『里米特』拖长。"
+          "slowIpa": "/ˈlɪm.ɪt/",
+          "fastIpa": "/ˈlɪmət/",
+          "carefulSpeakerGuide": "Two syllables: LIM-it, stress on the first. Both vowels are short 'i' as in 'sit', not 'ee'. Start with a clear l, and end with a light t.",
+          "fastSpeechFeatures": [
+            "The final t is usually a glottal stop or unreleased: /ˈlɪməʔ/.",
+            "Before a vowel the t flaps: 'limit is' /ˈlɪməɾɪz/."
+          ],
+          "intonationAndChunking": "Compounds put the stress on the first word: 'WEIGHT limit', 'TIME limit', 'SPEED limit'. In 'there's a LIMit', the fall is on LIM.",
+          "keyDifference": "Use short 'i' twice and don't add a vowel after t: LIM-it, not 'lee-mee-tuh'."
         },
-        "usageNotes": "图上标音字形略变，美式读作 ˈlɪmɪt；⚠️ 图上译『限制』；limit 还指具体的『上限』数值，如重量上限、时长上限。寄存三限：size limit 尺寸、weight limit 重量、time limit 时长，存前逐项核对。"
+        "grammar": {
+          "structure": "Countable noun; also a regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "limit",
+              "explanation": "Plural 'limits'. Prepositions: 'a limit on/to the time', 'over the limit', 'within the limit', 'a limit of 23 kilograms'. Verbs: set, exceed, go over, reach, hit. As a verb it is regular and transitive: 'They limit storage to three days' (past 'limited', no doubled t)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airport check-in counter, a worried traveler watches as her suitcase sits on a baggage scale while the agent points at the scale's display; medium shot from the side, bright terminal lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɪmət/"
       }
     },
     {
       "id": "19",
       "word": "fragile",
       "chinese": "易碎的",
-      "ipa": "ˈfrædʒəl",
+      "ipa": "/ˈfrædʒl̩/",
       "image": "vocab/luggage-storage/19.webp",
       "analysis": {
-        "sense": "Easily broken, so the bag needs careful handling and a fragile sticker.",
-        "definition": "Fragile means easily broken or damaged; glass, ceramics, and electronics in stored or checked luggage should be marked fragile and packed with padding.",
-        "examples": [
-          "This bag is fragile; please handle with care.",
-          "Mark the box fragile before you store it."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "fragility",
-            "pos": "noun",
-            "chinese": "脆弱；易碎性"
-          },
-          {
-            "word": "fragment",
-            "pos": "noun",
-            "chinese": "碎片"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "sturdy"
-        ],
-        "confusables": [],
-        "history": "源自拉丁语 fragilis（易碎的），与 frangere（打碎）同根，fragment（碎片）也是同一家族。",
-        "mnemonic": "fragile 和 fragment 同根：容易变成碎片的，就是易碎的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luggage storage showing the English word 'fragile' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "寄存和托运提醒词；fragile sticker 是贴在包上的易碎标签。"
-        },
+        "translation": "易碎的；脆弱的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，读音有别：美国读 ˈfrædʒəl，英国常读 ˈfrædʒaɪl。",
+          "explanation": "Yes — Americans use 'fragile' for easily broken items, and 'Fragile — handle with care' is the standard warning on packages and bags; the American pronunciation is FRAJ-ul, not the British FRAJ-ile.",
           "evidence": [
-            "美国柜台提供 fragile stickers",
-            "寄存条款提醒 fragile items 自行包装"
+            "US shipping stores sell 'fragile' stickers, and airline staff attach fragile tags to bags.",
+            "The meaning is shared with British English, but American speakers rhyme the ending with 'agile' as /ədʒəl/, while British speakers say /aɪl/.",
+            "Figurative uses are common too: 'a fragile economy', 'a fragile peace'."
           ]
         },
+        "terms": [
+          {
+            "term": "fragile",
+            "chinese": "易碎的；脆弱的",
+            "ipa": "/ˈfrædʒəl/",
+            "originalMeaning": "Easily broken or damaged and needing careful handling; figuratively, weak or easily harmed.",
+            "synonyms": [
+              "breakable",
+              "delicate",
+              "brittle"
+            ],
+            "antonyms": [
+              "sturdy",
+              "durable",
+              "unbreakable"
+            ],
+            "examples": [
+              "I packed the wine glasses in towels and marked the box fragile.",
+              "She was still emotionally fragile after the breakup."
+            ],
+            "historicalEvolution": "From Latin 'fragilis', breakable, from 'frangere', to break, the same root as 'fragment' and 'fraction'. It entered English in the 1400s; 'frail' is an older doublet of the same Latin word that came through French."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfræ dʒəl",
-          "fastIpa": "ˈfrædʒəl",
-          "notes": "两音节，重音在第一音节 /ˈfræ/；美式词尾弱读 /dʒəl/，别读成英式『弗拉贾尔』。"
+          "slowIpa": "/ˈfrædʒ.əl/",
+          "fastIpa": "/ˈfrædʒl̩/",
+          "carefulSpeakerGuide": "Two syllables: FRAJ-ul, stress on the first. The first vowel is the open 'a' of 'cat'. The second syllable is a weak schwa plus dark l; in American English it does not rhyme with 'mile'.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic dark l: /ˈfrædʒl̩/.",
+            "The r after f is pronounced with the tongue pulled back, never as l."
+          ],
+          "intonationAndChunking": "On a label: 'FRAGile / HANdle with CARE', two chunks with a fall on CARE. In 'a FRAGile ecONomy', the main fall is on CON.",
+          "keyDifference": "Say American FRAJ-ul with a weak second syllable, not British FRAJ-ile."
         },
-        "usageNotes": "图上标音把 /æ/ 写成 ee，美式读作 ˈfrædʒəl。⚠️ 英式读音词尾是 /aɪl/，美式是弱读 /əl/，在美国这样读。易碎品寄存前自己垫好缓冲，标签不能代替包装。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "fragile",
+              "explanation": "Comparative 'more fragile', superlative 'most fragile'. Used before a noun ('fragile items') or after a linking verb ('The vase is fragile'). Often used alone as a label ('marked fragile'). Noun: 'fragility'. Use 'fragile' for objects that break and 'frail' mainly for people weakened by age or illness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a baggage handler gently lifts a padded suitcase with a red fragile tag tied to its handle, cradling it with both hands, other bags stacked behind; medium close shot, soft natural light from a loading-bay door. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfrædʒl̩/"
       }
     }
   ]

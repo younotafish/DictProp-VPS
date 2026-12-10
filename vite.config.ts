@@ -99,11 +99,10 @@ export function buildCatalogOfflineManifest(
       if (!sentence.audio && sentence.text) speech.add(plain(sentence.text));
     }
   }
-  const vocab = catalogs.vocab as { themes?: { words?: { analysis?: { examples?: string[] } }[] }[] };
+  // A themed word's lesson reads the word itself, as a line's lesson reads its text.
+  const vocab = catalogs.vocab as { themes?: { words?: { word?: string }[] }[] };
   for (const theme of vocab.themes ?? []) {
-    for (const word of theme.words ?? []) {
-      for (const example of (word.analysis?.examples ?? []).slice(0, 2)) if (example) speech.add(plain(example));
-    }
+    for (const word of theme.words ?? []) if (word.word) speech.add(plain(word.word));
   }
   speech.delete('');
   return { version: 1, files: files.map(path => `/${path}`), bytes, speech: [...speech] };

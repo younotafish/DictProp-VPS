@@ -13,974 +13,1784 @@
       "id": "01",
       "word": "oversize",
       "chinese": "过大；特大号",
-      "ipa": "ˈoʊvɚˌsaɪz",
+      "ipa": "/ˈoʊvɚsaɪz/",
       "image": "vocab/returns-and-exchanges/01.webp",
       "analysis": {
-        "sense": "Larger than the usual size; in clothing, a deliberately loose, extra-large fit, and in shipping, a package bigger than standard limits.",
-        "definition": "Bigger than normal: an oversize shirt is cut loose on purpose, while an oversize package may cost extra to ship or be refused for return pickup.",
-        "examples": [
-          "This hoodie has an oversize fit.",
-          "Oversize items may not qualify for free return shipping."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "size",
-            "pos": "noun",
-            "chinese": "尺码"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "oversize 是 over-（超过）加 size（尺寸，源自古法语 assise『定额、规格』）：超过常规规格，就是特大号。",
-        "mnemonic": "over（超过）+ size（尺码）= 尺码超标，就是过大、特大号。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'oversize' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "服装版型和物流规格都用；日常说衣服太大了美国人更常说 too big。"
-        },
+        "translation": "超大号的；尺寸过大的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国服装的 oversize fit 和快递的 oversize package 都是固定说法。",
+          "explanation": "Yes — 'oversize' is standard American English, especially in shipping and logistics ('oversize package', 'oversize load'); for clothing Americans more often say 'oversized' ('an oversized sweater').",
           "evidence": [
-            "美国服装商品页的 oversize fit 说明",
-            "快递公司的 oversize package 附加费"
+            "UPS, FedEx and airline baggage rules use 'oversize' as a fixed term for items beyond standard dimensions, often with a surcharge.",
+            "'Oversize Load' is the standard sign on trucks carrying wide cargo on US highways.",
+            "Fashion retailers and shoppers favor the -ed form: 'oversized fit', 'oversized hoodie'; 'oversize' also appears but less often.",
+            "Both forms are used in British English as well, so the word is not distinctively American."
           ]
         },
+        "terms": [
+          {
+            "term": "oversize",
+            "chinese": "超大号的；超出标准尺寸的",
+            "ipa": "/ˈoʊvɚˌsaɪz/",
+            "originalMeaning": "Larger than the normal or standard size, especially beyond a carrier's or store's size limits; mostly used before a noun.",
+            "synonyms": [
+              "oversized",
+              "extra-large",
+              "outsize",
+              "bulky"
+            ],
+            "antonyms": [
+              "undersize",
+              "standard-size",
+              "compact"
+            ],
+            "examples": [
+              "The airline charged me seventy-five dollars because my ski bag counted as oversize luggage.",
+              "Big-box stores usually won't take oversize furniture back at the counter; you have to schedule a pickup."
+            ],
+            "historicalEvolution": "Formed in English from the prefix 'over-' (beyond, too much) and 'size'; recorded as an adjective from the early 1800s. Its use as a technical label in freight and baggage rules grew with 20th-century trucking and air travel."
+          },
+          {
+            "term": "oversized",
+            "chinese": "宽松版的；超大的",
+            "ipa": "/ˌoʊvɚˈsaɪzd/",
+            "originalMeaning": "Bigger than usual; in clothing, deliberately cut large and loose for a relaxed look rather than wrongly sized.",
+            "synonyms": [
+              "baggy",
+              "loose-fitting",
+              "roomy",
+              "boxy"
+            ],
+            "antonyms": [
+              "fitted",
+              "slim-fit",
+              "tight"
+            ],
+            "examples": [
+              "She bought the oversized blazer on purpose, so she can't return it for being too big.",
+              "The hotel room had an oversized window looking straight out at the bay."
+            ],
+            "historicalEvolution": "The past-participle form of 'oversize', used from the 1800s. In fashion writing since the 1980s, 'oversized' became the usual label for an intentionally loose silhouette."
+          },
+          {
+            "term": "oversize load",
+            "chinese": "超限货物；超宽货物",
+            "ipa": "/ˈoʊvɚˌsaɪz ˈloʊd/",
+            "originalMeaning": "A truck shipment that exceeds legal width, height or length limits and needs a special permit, warning signs and often escort vehicles.",
+            "synonyms": [
+              "wide load",
+              "oversized load"
+            ],
+            "antonyms": [
+              "standard load"
+            ],
+            "examples": [
+              "Traffic slowed to a crawl behind an oversize load carrying half of a prefab house.",
+              "The company needed a state permit to move the oversize load across the bridge."
+            ],
+            "historicalEvolution": "A regulatory phrase from 20th-century American highway law; the yellow 'Oversize Load' banner became the standard warning sign as state permit systems spread after the Interstate era began in the 1950s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ vɚ ˌsaɪz",
-          "fastIpa": "ˈoʊvɚˌsaɪz",
-          "notes": "主重音在第一音节，size 带次重音；中间音节弱读儿化音 /vɚ/，size 是双元音 /aɪ/。"
+          "slowIpa": "/ˈoʊ.vɚ.ˌsaɪz/",
+          "fastIpa": "/ˈoʊvɚsaɪz/",
+          "carefulSpeakerGuide": "Three syllables: OH-ver-size. Main stress on OH, a light r-colored 'ver', and a strong secondary beat on 'size'. 'Over' has a real /v/ with the top teeth on the lower lip, not /w/, and 'size' ends in a buzzing /z/, not /s/.",
+          "fastSpeechFeatures": [
+            "The middle syllable is a short r-colored schwa: 'over' sounds like /ˈoʊvɚ/, not /ˈoʊvə/.",
+            "Final /z/ partly devoices before a pause but keeps the long vowel /aɪ/ before it, which signals the /z/.",
+            "In 'oversize load' the /z/ links straight into /l/: /ˈoʊvɚsaɪz‿ˈloʊd/."
+          ],
+          "intonationAndChunking": "Alone: OVersize↘. In phrases the noun takes the main stress: an oversize PACKage↘ / an oversize LOAD↘.",
+          "keyDifference": "End with a voiced /z/ and a full diphthong /aɪ/; 'over-sice' with /s/ sounds wrong and blurs it with 'slice' or 'vice'."
         },
-        "usageNotes": "海报标音 ['ooversarz] 多处误标，本卡订正为 ˈoʊvɚˌsaɪz。⚠️ 海报把 oversize 译成『过大』不完全准确：oversize 指特大号或宽松版型（多为设计如此），衣服不合身想退货时口语说 It's too big 更自然；oversized 是同义变体。"
+        "grammar": {
+          "structure": "Adjective (mainly attributive)",
+          "points": [
+            {
+              "label": "Attributive adjective",
+              "excerpt": "oversize",
+              "explanation": "Usually placed before a noun: 'an oversize box', 'oversize baggage'. It is normally not compared ('more oversize' is rare). After a linking verb Americans prefer 'oversized': 'The package is oversized.' Related forms: 'oversized' (adjective), 'outsize' (formal), 'undersize/undersized' (opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airport check-in counter, a traveler lifts a long, bulky ski bag onto a special large-item belt while an agent measures it; medium-wide shot, bright terminal daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊvɚsaɪz/"
       }
     },
     {
       "id": "02",
       "word": "return",
       "chinese": "退货",
-      "ipa": "rɪˈtɝn",
+      "ipa": "/rəˈtɝn/",
       "image": "vocab/returns-and-exchanges/02.webp",
       "analysis": {
-        "sense": "Sending an item back to the store, usually to get your money back or exchange it.",
-        "definition": "The act of giving back a purchased product within the store's return window, often with a return label and the original receipt.",
-        "examples": [
-          "I need to return these shoes; they're too small.",
-          "Free returns within 30 days."
-        ],
-        "forms": [
-          "returns"
-        ],
-        "wordFamily": [
-          {
-            "word": "return policy",
-            "pos": "noun",
-            "chinese": "退货政策"
-          },
-          {
-            "word": "return label",
-            "pos": "noun",
-            "chinese": "退货标签"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "return 经古法语 retourner 来自拉丁语 re-（回）加 tornare（转动），本义是『转回来』，商品转回商家手里就是退货。",
-        "mnemonic": "re-（回）+ turn（转）：把商品转回去，就是 return 退货。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'return' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物核心词；名词和动词同形，free returns（免费退货）是美国电商常见卖点。"
-        },
+        "translation": "退货",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国商家普遍提供 30 天左右的 return window（退货期限）。",
+          "status": "american",
+          "explanation": "Yes — 'return' is the everyday American word for taking or sending a purchase back to the seller, used as both a noun ('make a return') and a verb ('return the shoes').",
           "evidence": [
-            "美国电商的 free returns 卖点",
-            "包裹里的 return label 退货标签"
+            "US stores label their counters 'Returns' or 'Returns & Exchanges', and websites have a 'Start a return' button.",
+            "'Return policy' is the standard American phrase; British shops also say 'refund policy' or 'returns policy'.",
+            "Americans often use the singular in compounds: 'return label', 'return window', where British usage leans toward 'returns label'."
           ]
         },
+        "terms": [
+          {
+            "term": "return",
+            "chinese": "退货",
+            "ipa": "/rɪˈtɝn/",
+            "originalMeaning": "The act of taking or sending a purchased item back to the seller for a refund, exchange or store credit; also the item sent back.",
+            "synonyms": [
+              "send back",
+              "take back",
+              "bring back"
+            ],
+            "antonyms": [
+              "keep",
+              "purchase"
+            ],
+            "examples": [
+              "I printed the label, dropped the box at UPS, and my return was processed in three days.",
+              "The line for returns at Target the day after Christmas wrapped around the store."
+            ],
+            "historicalEvolution": "From Old French 'retorner' (to turn back), from 're-' (back) and 'torner' (to turn), entering English around 1300 as a verb meaning to come or go back. The retail sense of sending goods back to a seller developed in modern commerce, and the noun 'returns' for such goods dates from the 19th century."
+          },
+          {
+            "term": "return policy",
+            "chinese": "退货政策",
+            "ipa": "/rɪˈtɝn ˌpɑləsi/",
+            "originalMeaning": "A store's stated rules on what can be returned, within how many days, in what condition, and whether you get cash, a card refund or store credit.",
+            "synonyms": [
+              "returns policy",
+              "refund policy"
+            ],
+            "antonyms": [
+              "all sales final"
+            ],
+            "examples": [
+              "Check the return policy before you buy a mattress online; some give you a hundred nights.",
+              "Costco is famous for its generous return policy."
+            ],
+            "historicalEvolution": "A 20th-century American retail phrase that spread as department stores competed on liberal 'satisfaction guaranteed' returns; it is now printed on receipts and posted on every retail website."
+          },
+          {
+            "term": "return window",
+            "chinese": "退货期限",
+            "ipa": "/rɪˈtɝn ˌwɪndoʊ/",
+            "originalMeaning": "The period after purchase, such as 30 days, during which a store will accept a return.",
+            "synonyms": [
+              "return period",
+              "return deadline"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The headphones broke on day thirty-two, just outside the return window.",
+              "Many retailers extend the return window for holiday purchases into January."
+            ],
+            "historicalEvolution": "Built on the figurative 'window' meaning a limited span of time, as in 'launch window' from 1960s spaceflight; 'return window' became common with online shopping in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈtɝn",
-          "fastIpa": "rɪˈtɝn",
-          "notes": "重音在第二音节；turn 的元音是重读儿化音 /ɝ/，第一音节弱读 /rɪ/。"
+          "slowIpa": "/rɪ.ˈtɝn/",
+          "fastIpa": "/rəˈtɝn/",
+          "carefulSpeakerGuide": "Two syllables: ri-TURN. Stress the second syllable. The first vowel is short and weak; the second is the r-colored vowel /ɝ/ as in 'bird', with the tongue bunched and the lips slightly rounded. End with a clear /n/.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a schwa: /rə/.",
+            "The /t/ is aspirated because it begins a stressed syllable: [tʰɝn]."
+          ],
+          "intonationAndChunking": "In compounds the noun 'return' takes the main stress, on its second syllable: reTURN policy↘, reTURN label↘. In a sentence: I need to make a reTURN↘.",
+          "keyDifference": "Make /ɝ/ one r-colored vowel; do not say 'ri-ten' or 'ri-tuhn', and do not stress the first syllable."
         },
-        "usageNotes": "海报标音 [n 'tə:rn] 与实际读音相去甚远，本卡订正为 rɪˈtɝn。⚠️ return 是退货动作，refund 是退回的钱：先 return 商品，商家收到后才 refund。"
+        "grammar": {
+          "structure": "Countable noun (also a regular transitive verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "return",
+              "explanation": "Countable: 'make a return', 'process returns'. Used as a noun modifier: 'return label', 'return shipping', 'return policy'. As a verb it is regular and transitive: 'return something (to the store)'; avoid 'return back', which is redundant in careful English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a department store service desk, a customer slides a shoebox and a paper bag across the counter to a smiling clerk who is scanning the box; medium shot, warm indoor retail lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈtɝn/"
       }
     },
     {
       "id": "03",
       "word": "exchange",
       "chinese": "换货",
-      "ipa": "ɪksˈtʃeɪndʒ",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
       "image": "vocab/returns-and-exchanges/03.webp",
       "analysis": {
-        "sense": "Returning an item and getting a different size, color or product instead of your money back.",
-        "definition": "Swapping a purchased item for another one, typically because the size or color was wrong.",
-        "examples": [
-          "Can I exchange this shirt for a medium?",
-          "Exchanges are free within 30 days."
-        ],
-        "forms": [
-          "exchanges"
-        ],
-        "wordFamily": [
-          {
-            "word": "exchange rate",
-            "pos": "noun",
-            "chinese": "汇率"
-          }
-        ],
-        "synonyms": [
-          "swap"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "exchange 经古法语 eschangier 来自拉丁语 ex-（出）加 cambiare（交换、易货），本义就是以物换物，退换货场景里指换一件新的。",
-        "mnemonic": "ex-（换出）+ change（改变）：把手里的换成另一件，就是 exchange。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'exchange' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物场景常用；和 return、refund 组成退换货三件套。"
-        },
+        "translation": "换货",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国服装店柜台常设 returns and exchanges 区域。",
+          "explanation": "Yes — 'exchange' is the normal American word for trading a purchase back for another item, such as a different size or color, instead of getting money back.",
           "evidence": [
-            "美国服装店的 returns & exchanges 柜台",
-            "订单页的 exchange for a different size 选项"
+            "US store signs and receipts read 'Returns & Exchanges' and 'Exchange only' or 'Exchanges within 30 days'.",
+            "Clerks ask 'Is this a return or an exchange?' at the counter.",
+            "In casual speech Americans also say 'swap it for a medium' or 'trade it in'; the term is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "exchange",
+            "chinese": "换货；调换",
+            "ipa": "/ɪksˈtʃeɪndʒ/",
+            "originalMeaning": "Returning a purchased item and receiving a different item, usually another size, color or model, instead of a refund.",
+            "synonyms": [
+              "swap",
+              "trade"
+            ],
+            "antonyms": [
+              "refund",
+              "keep"
+            ],
+            "examples": [
+              "The jeans were too tight, so I did an exchange for the next size up.",
+              "Sale items are exchange only, so you won't get your money back."
+            ],
+            "historicalEvolution": "From Anglo-French 'eschaunge', from Vulgar Latin 'excambiare' (ex- 'out' + 'cambiare' 'to change'), recorded in English from the 1300s for trading one thing for another. The retail sense of swapping a purchase is a modern specialization of that general meaning."
+          },
+          {
+            "term": "exchange something for something",
+            "chinese": "把……换成……",
+            "ipa": "/ɪksˈtʃeɪndʒ ˈsʌmθɪŋ fɚ ˈsʌmθɪŋ/",
+            "originalMeaning": "To give back one item and receive another in its place; the verb pattern with 'for' naming what you get.",
+            "synonyms": [
+              "swap for",
+              "trade for"
+            ],
+            "antonyms": [
+              "return for a refund"
+            ],
+            "examples": [
+              "Can I exchange this blue one for the gray?",
+              "He exchanged the blender for a model with a glass jar."
+            ],
+            "historicalEvolution": "The 'exchange X for Y' pattern follows the same Old French source and has been standard English since late Middle English; 'for' marks what is received in trade, as in 'trade' and 'swap'."
+          },
+          {
+            "term": "even exchange",
+            "chinese": "等价换货",
+            "ipa": "/ˈivən ɪksˈtʃeɪndʒ/",
+            "originalMeaning": "A swap for an item of the same price, so no money changes hands.",
+            "synonyms": [
+              "straight swap",
+              "like-for-like exchange"
+            ],
+            "antonyms": [
+              "exchange with a price difference"
+            ],
+            "examples": [
+              "Since both lamps cost forty dollars, it was an even exchange.",
+              "The store only allows even exchanges on clearance items."
+            ],
+            "historicalEvolution": "Uses 'even' in its sense of equal or balanced, as in 'break even'; the phrase is common in American retail and in trading talk generally."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪks ˈtʃeɪndʒ",
-          "fastIpa": "ɪksˈtʃeɪndʒ",
-          "notes": "重音在第二音节；中间是 /tʃ/ 的音，词尾 -ge 读 /dʒ/。"
+          "slowIpa": "/ɪks.ˈtʃeɪndʒ/",
+          "fastIpa": "/ɪksˈtʃeɪndʒ/",
+          "carefulSpeakerGuide": "Two syllables: iks-CHAINJ. Stress the second syllable. The first syllable is a short 'iks', not 'eks' with a full vowel. 'Change' has the long 'ay' diphthong, a nasal /n/, and ends in /dʒ/ as in 'judge', with voicing.",
+          "fastSpeechFeatures": [
+            "The /ks/ blends straight into /tʃ/, so the cluster sounds like 'iks-ch' with no vowel between.",
+            "Before a vowel, final /dʒ/ links forward: 'exchange it' /ɪksˈtʃeɪndʒɪt/."
+          ],
+          "intonationAndChunking": "Is this a reTURN↗ / or an exCHANGE↘? — the contrast puts focus on each noun's stressed syllable.",
+          "keyDifference": "Keep the final /dʒ/ voiced and audible; dropping it or turning it into /tʃ/ or /z/ is the most common Chinese-speaker error."
         },
-        "usageNotes": "海报标音 [ɪks 'tʃeɪndʒ] 方向接近，本卡规范为 ɪksˈtʃeɪndʒ。⚠️ exchange 是换货不退钱，refund 是退钱不要货；另外 exchange rate 是汇率，和换货无关。"
+        "grammar": {
+          "structure": "Countable noun (also a regular transitive verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "exchange",
+              "explanation": "Countable: 'make an exchange', 'two exchanges'. As a verb: 'exchange X for Y'. Note 'in exchange for' (= as payment for) is a separate fixed phrase: 'free coffee in exchange for a review'. Do not say 'exchange to a medium'; say 'exchange it for a medium'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a clothing store counter, a young woman hands back a folded sweater while the clerk passes her the same sweater in a different color; close-medium shot, soft daylight from the shop window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪksˈtʃeɪndʒ/"
       }
     },
     {
       "id": "04",
       "word": "refund",
       "chinese": "退款",
-      "ipa": "ˈriˌfʌnd",
+      "ipa": "/ˈrifʌn/",
       "image": "vocab/returns-and-exchanges/04.webp",
       "analysis": {
-        "sense": "Money given back to a buyer who returns an item or cancels an order.",
-        "definition": "The amount a store returns to your original payment method when you send something back or a purchase is canceled.",
-        "examples": [
-          "I got a full refund for the damaged shoes.",
-          "Refunds take five to seven business days to appear."
-        ],
-        "forms": [
-          "refunds"
-        ],
-        "wordFamily": [
-          {
-            "word": "refundable",
-            "pos": "adjective",
-            "chinese": "可退款的"
-          },
-          {
-            "word": "non-refundable",
-            "pos": "adjective",
-            "chinese": "不可退款的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "refund 来自拉丁语 refundere，由 re-（回）加 fundere（倾倒）构成，本义是『把倒出去的再倒回来』，钱退回买家手里就是 refund。",
-        "mnemonic": "re-（回来）+ fund（资金）：钱流回你手里，就是退款。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'refund' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物与客服场景的核心词；名词指退回的钱，动词指退款这个动作。"
-        },
+        "translation": "退款",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商家退货政策里 full refund、refund to original payment method 是固定说法。",
+          "explanation": "Yes — 'refund' is the standard American word for money given back after a return or cancellation, used in stores, online and in everyday speech.",
           "evidence": [
-            "美国商家退货页的 refund policy",
-            "银行账单上的 refund 入账记录"
+            "US retailers say 'refund to your original form of payment' and offer 'a full refund within 30 days'.",
+            "Americans also use it for taxes: 'a tax refund' from the IRS is a very common phrase.",
+            "Common verb use: 'They refunded me', 'Can you refund this?'; the word is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "refund",
+            "chinese": "退款",
+            "ipa": "/ˈriˌfʌnd/",
+            "originalMeaning": "Money paid back to a buyer, for example after returning an item, a canceled order, or an overpayment.",
+            "synonyms": [
+              "reimbursement",
+              "repayment",
+              "money back"
+            ],
+            "antonyms": [
+              "charge",
+              "payment"
+            ],
+            "examples": [
+              "The refund showed up on my credit card about a week after they received the package.",
+              "The concert was canceled, so everyone got a refund."
+            ],
+            "historicalEvolution": "From Latin 'refundere' (to pour back), via Old French 'refunder'; in English from the late 1300s as a verb meaning to pour back or restore. The money sense became standard by the 1500s, and the noun 'refund' is recorded from the mid-1800s."
+          },
+          {
+            "term": "full refund",
+            "chinese": "全额退款",
+            "ipa": "/ˈfʊl ˈriˌfʌnd/",
+            "originalMeaning": "A refund of the entire purchase price, with no restocking fee or deduction.",
+            "synonyms": [
+              "complete refund",
+              "your money back"
+            ],
+            "antonyms": [
+              "partial refund",
+              "store credit"
+            ],
+            "examples": [
+              "As long as it's unopened, you'll get a full refund.",
+              "The hotel gave us a full refund after the heat went out."
+            ],
+            "historicalEvolution": "A transparent modern compound; 'full refund' became a standard promise in 20th-century American advertising, as in 'satisfaction guaranteed or a full refund'."
+          },
+          {
+            "term": "issue a refund",
+            "chinese": "办理退款",
+            "ipa": "/ˈɪʃu ə ˈriˌfʌnd/",
+            "originalMeaning": "Of a business: to formally process and send money back to a customer; the usual customer-service phrasing.",
+            "synonyms": [
+              "process a refund",
+              "give a refund"
+            ],
+            "antonyms": [
+              "deny a refund"
+            ],
+            "examples": [
+              "Once the warehouse inspects the item, we'll issue a refund within five business days.",
+              "The airline refused to issue a refund because the ticket was nonrefundable."
+            ],
+            "historicalEvolution": "Uses 'issue' in its official sense of putting out or distributing, as with passports or statements; the collocation is typical of corporate and customer-service English."
+          },
+          {
+            "term": "ask for a refund",
+            "chinese": "要求退款",
+            "ipa": "/ˈæsk fɚ ə ˈriˌfʌnd/",
+            "originalMeaning": "Of a customer: to request your money back.",
+            "synonyms": [
+              "request a refund",
+              "demand your money back"
+            ],
+            "antonyms": [
+              "accept store credit"
+            ],
+            "examples": [
+              "If the food arrives cold, you can ask for a refund in the app.",
+              "She asked for a refund instead of a replacement."
+            ],
+            "historicalEvolution": "A plain verb-plus-object collocation; 'ask for' has meant to request since Old English 'ascian', and the phrase is the neutral everyday way to say it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈri ˌfʌnd",
-          "fastIpa": "ˈriˌfʌnd",
-          "notes": "名词重音在第一音节，第二音节带次重音；作动词时重音也可落在第二音节。"
+          "slowIpa": "/ˈri.ˌfʌnd/",
+          "fastIpa": "/ˈrifʌn/",
+          "carefulSpeakerGuide": "Noun: REE-fund, stress on the first syllable. The verb is often stressed on the second: ri-FUND ('They'll ri-FUND you'), though many Americans stress the first for both. 'Fund' has the short 'uh' vowel /ʌ/, not 'ah', and ends with /nd/.",
+          "fastSpeechFeatures": [
+            "Final /d/ after /n/ is often barely released before a consonant: 'refund policy' [ˈrifʌn ˈpɑləsi].",
+            "Before a vowel the /d/ is clear and links: 'refund it' /rɪˈfʌndɪt/."
+          ],
+          "intonationAndChunking": "I'd like a REfund↘. / We can reFUND the difference↘ (verb, stress shifts in careful speech). In 'full refund', both words carry weight: FULL REfund.",
+          "keyDifference": "Use /ʌ/ ('fun' + d), not 'fahnd' or 'fen'; and keep the noun stressed on the first syllable."
         },
-        "usageNotes": "海报标音 ['ri:fʌnd] 方向接近，本卡规范为 ˈriˌfʌnd。⚠️ refund 是把钱退回原支付方式；换成店内余额叫 store credit，不算真正的 refund，下单前看清退货政策。"
+        "grammar": {
+          "structure": "Countable noun (also a regular transitive verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "refund",
+              "explanation": "Countable: 'get a refund', 'two refunds'. Verb: 'refund the money' or 'refund the customer'; both objects are fine. Adjectives: 'refundable', 'nonrefundable' ('a nonrefundable deposit'). Say 'get a refund', not 'get refund'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a store checkout, a cashier taps a card reader while a customer holds a returned pair of headphones and her credit card, looking relieved; close-medium shot, bright overhead store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrifʌn/"
       }
     },
     {
       "id": "05",
       "word": "defective",
       "chinese": "有缺陷的",
-      "ipa": "dɪˈfɛktɪv",
+      "ipa": "/dəˈfɛktɪv/",
       "image": "vocab/returns-and-exchanges/05.webp",
       "analysis": {
-        "sense": "Having a fault or flaw that stops a product from working properly.",
-        "definition": "Made with a defect, so the item does not work as it should and can usually be returned, replaced or repaired under warranty.",
-        "examples": [
-          "The blender was defective, so they sent a replacement.",
-          "Defective items can be returned within 90 days."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "defect",
-            "pos": "noun",
-            "chinese": "缺陷"
-          }
-        ],
-        "synonyms": [
-          "faulty"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "defective 来自拉丁语 defectivus，源自动词 deficere（缺失、失效）：天生缺了一块、带毛病的，就是 defective。",
-        "mnemonic": "defect（缺陷）+ -ive：带着缺陷出厂的，就是有缺陷的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'defective' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "售后与产品质量场景的标准词；退货理由里选 defective 通常免退货运费。"
-        },
+        "translation": "有缺陷的；有质量问题的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商家退货理由选项里 defective 是固定一项。",
+          "explanation": "Yes — 'defective' is the standard American word for a product that doesn't work properly because of how it was made; it is the word on warranties, recall notices and return forms.",
           "evidence": [
-            "美国电商退货理由里的 defective 选项",
-            "召回通知里的 defective product"
+            "Return forms on US retail sites list reasons such as 'Item defective or doesn't work'.",
+            "US law and news use 'defective product' and 'defective airbags' in recall and liability stories.",
+            "In conversation Americans often say 'it's broken' or 'it doesn't work', reserving 'defective' for a fault from the factory.",
+            "Applying 'defective' to people is dated and offensive; use it only for things."
           ]
         },
+        "terms": [
+          {
+            "term": "defective",
+            "chinese": "有缺陷的；次品的",
+            "ipa": "/dɪˈfɛktɪv/",
+            "originalMeaning": "Having a flaw from manufacture or design that keeps a product from working correctly or safely.",
+            "synonyms": [
+              "faulty",
+              "flawed",
+              "malfunctioning"
+            ],
+            "antonyms": [
+              "working",
+              "functional",
+              "flawless"
+            ],
+            "examples": [
+              "The first charger they sent was defective, so they shipped a new one overnight.",
+              "The automaker recalled two million cars with defective brake sensors."
+            ],
+            "historicalEvolution": "From Late Latin 'defectivus', from 'deficere' (to fail, be lacking); in English since the 1400s meaning lacking or incomplete. The sense of a manufactured item with a flaw became central with industrial production and consumer law."
+          },
+          {
+            "term": "defective unit",
+            "chinese": "故障机；残次品",
+            "ipa": "/dɪˈfɛktɪv ˈjunɪt/",
+            "originalMeaning": "One specific product, especially an appliance or electronic device, that is faulty even though the model itself is fine; common customer-support phrasing.",
+            "synonyms": [
+              "lemon",
+              "bad unit",
+              "dud"
+            ],
+            "antonyms": [
+              "working unit"
+            ],
+            "examples": [
+              "Support said I probably just got a defective unit and offered a replacement.",
+              "Ship the defective unit back in the prepaid box within fourteen days."
+            ],
+            "historicalEvolution": "'Unit' for a single manufactured item comes from 20th-century manufacturing and retail jargon; the full phrase is standard in warranty and tech-support language."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈfɛk tɪv",
-          "fastIpa": "dɪˈfɛktɪv",
-          "notes": "重音在第二音节；第一音节弱读 /dɪ/，词尾 -tive 读 /tɪv/。"
+          "slowIpa": "/dɪ.ˈfɛk.tɪv/",
+          "fastIpa": "/dəˈfɛktɪv/",
+          "carefulSpeakerGuide": "Three syllables: di-FEC-tiv. Stress the second syllable. The first vowel is weak. Pronounce the /k/ and /t/ both: 'fek-tiv'. End with a voiced /v/, with the top teeth on the lower lip; do not turn it into /f/ or drop it.",
+          "fastSpeechFeatures": [
+            "The /k/ before /t/ is unreleased: [dəˈfɛk̚tɪv].",
+            "The first syllable reduces to /də/."
+          ],
+          "intonationAndChunking": "It's deFECtive↘. In 'defective unit', main stress moves to the noun: a defective UNit↘.",
+          "keyDifference": "Keep the /k/ before the /t/ and finish with a real /v/; 'de-fec-tiff' or 'de-fe-tive' both sound off."
         },
-        "usageNotes": "海报标音 [dr'fektrv] 多处误标，本卡订正为 dɪˈfɛktɪv。⚠️ defective 指产品本身有缺陷，和 damaged（运输或使用中损坏）不同：选对退货理由，商家才免运费并全额退款。"
+        "grammar": {
+          "structure": "Adjective (usually non-gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "defective",
+              "explanation": "Used before a noun ('a defective battery') or after a linking verb ('The battery was defective'). Usually not graded, though 'slightly defective' occurs. Noun: 'defect' /ˈdiˌfɛkt/ ('a manufacturing defect'); do not confuse it with the verb 'defect' /dɪˈfɛkt/ (to leave a country or party)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a kitchen counter, a man frowns at a brand-new coffee maker that won't power on, the open shipping box and foam packing beside it; medium shot, morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈfɛktɪv/"
       }
     },
     {
       "id": "06",
       "word": "damaged",
       "chinese": "损坏的",
-      "ipa": "ˈdæmɪdʒd",
+      "ipa": "/ˈdæmɪdʒd/",
       "image": "vocab/returns-and-exchanges/06.webp",
       "analysis": {
-        "sense": "Harmed or broken, often during shipping or handling, so the item is no longer in good condition.",
-        "definition": "Physically hurt or spoiled, for example a box crushed in transit or a screen cracked before you opened the package.",
-        "examples": [
-          "The box arrived damaged, but the laptop was fine.",
-          "Take photos if the item is damaged."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "damage",
-            "pos": "noun",
-            "chinese": "损坏；损害"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "damaged 来自 damage，源自古法语 damage，再往上是拉丁语 damnum（损失）：造成损失的破损，就是 damaged。",
-        "mnemonic": "damage（损害）+ -ed：已经受过损害的，就是损坏的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'damaged' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "收货与退货场景常用；和 defective 一起是退货理由的两大项。"
-        },
+        "translation": "损坏的；受损的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国快递索赔和退货流程里 damaged in transit 是固定说法。",
+          "explanation": "Yes — 'damaged' is the standard American word for something physically harmed, especially goods hurt in shipping or handling.",
           "evidence": [
-            "美国快递的 damaged package 索赔流程",
-            "退货理由里的 item arrived damaged"
+            "US return forms and carriers use 'Item arrived damaged' and 'damaged in transit'.",
+            "Outlet and clearance stores sell 'damaged-box' or 'open-box' items at a discount.",
+            "It describes physical harm; for a product that never worked because of manufacturing, Americans say 'defective'."
           ]
         },
+        "terms": [
+          {
+            "term": "damaged",
+            "chinese": "损坏的；受损的",
+            "ipa": "/ˈdæmɪdʒd/",
+            "originalMeaning": "Physically harmed so that something is weaker, less valuable or not in good condition, often by an outside force like a fall or crushing.",
+            "synonyms": [
+              "broken",
+              "dented",
+              "cracked",
+              "busted"
+            ],
+            "antonyms": [
+              "intact",
+              "undamaged",
+              "in mint condition"
+            ],
+            "examples": [
+              "Two of the wine glasses arrived damaged, so I sent the delivery company photos.",
+              "The roof was badly damaged in last night's storm."
+            ],
+            "historicalEvolution": "From the verb 'damage', from Old French 'damage' (loss, harm), from Latin 'damnum' (loss, hurt), the same root as 'damn'. In English from about 1300 as a noun; the participle 'damaged' has described harmed goods since the 1600s."
+          },
+          {
+            "term": "damaged in transit",
+            "chinese": "运输途中损坏",
+            "ipa": "/ˈdæmɪdʒd ɪn ˈtrænzɪt/",
+            "originalMeaning": "Harmed while being shipped from the seller to the buyer; the standard phrase on claims and return reasons.",
+            "synonyms": [
+              "damaged in shipping",
+              "damaged during delivery"
+            ],
+            "antonyms": [
+              "arrived intact",
+              "arrived in perfect condition"
+            ],
+            "examples": [
+              "If your order is damaged in transit, we'll send a replacement at no charge.",
+              "The TV was damaged in transit, so the carrier had to open a claim."
+            ],
+            "historicalEvolution": "'In transit' comes from Latin 'transitus' (a passing over) and has meant 'while being transported' since the 1600s; the collocation is fixed in shipping and insurance English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdæ mɪdʒd",
-          "fastIpa": "ˈdæmɪdʒd",
-          "notes": "重音在第一音节；da 的元音是 /æ/，词尾 -ged 读 /dʒd/，不要多加元音。"
+          "slowIpa": "/ˈdæm.ɪdʒd/",
+          "fastIpa": "/ˈdæmɪdʒd/",
+          "carefulSpeakerGuide": "Two syllables: DAM-ijd. Stress the first. The first vowel is the American 'a' in 'cat' /æ/, wide and front. The second is a short 'ij'. The ending is /dʒd/: the 'j' sound plus a soft /d/; there is no extra syllable, so not 'dam-a-ged' or 'dam-ij-ed'.",
+          "fastSpeechFeatures": [
+            "Final /d/ is often barely released before a consonant: 'damaged box' [ˈdæmɪdʒ ˈbɑks].",
+            "Before a vowel it links: 'damaged in transit' /ˈdæmɪdʒdɪn ˈtrænzɪt/."
+          ],
+          "intonationAndChunking": "It arrived DAMaged↘. / DAMaged in TRANsit↘ — stress on DAM and TRAN.",
+          "keyDifference": "Say two syllables only and use /æ/: DAM-ijd. Chinese speakers often say 'da-mei-ji' with three full vowels."
         },
-        "usageNotes": "海报标音 ['deemɪdsd] 把 /æ/ 误标成 ee、词尾误标，本卡订正为 ˈdæmɪdʒd。⚠️ damaged 是后天损坏（多为运输造成），defective 是出厂缺陷；收货发现 damaged 先拍照留证再联系商家。"
+        "grammar": {
+          "structure": "Adjective (past participle of 'damage')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "damaged",
+              "explanation": "Past participle of the regular verb 'damage', used as an adjective before a noun ('a damaged package') or after a verb ('It arrived damaged'). Gradable: 'slightly / badly / severely damaged'. The noun 'damage' is uncountable: 'water damage', not 'a damage'; 'damages' (plural) means money awarded by a court."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a front porch, a woman crouches beside a crushed, torn cardboard box and photographs the dented corner with her phone; medium shot, overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdæmɪdʒd/"
       }
     },
     {
       "id": "07",
       "word": "faulty",
       "chinese": "有故障的",
-      "ipa": "ˈfɔlti",
+      "ipa": "/ˈfɔlti/",
       "image": "vocab/returns-and-exchanges/07.webp",
       "analysis": {
-        "sense": "Not working correctly because of a fault, especially in a machine, device or system.",
-        "definition": "Having a fault that makes something unreliable or unsafe, such as faulty wiring or a faulty battery.",
-        "examples": [
-          "The faulty charger stopped working after a week.",
-          "Faulty wiring can be a fire hazard."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "fault",
-            "pos": "noun",
-            "chinese": "故障；过错"
-          }
-        ],
-        "synonyms": [
-          "defective"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "faulty 是 fault 加 -y：fault 经古法语 faute 来自拉丁语 fallita（失误），源自动词 fallere（欺骗、出错）；带毛病的就是 faulty。",
-        "mnemonic": "fault（故障）+ -y（带……的）= 带故障的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'faulty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "电器、线路、产品质量场景都用；退货时和 defective 意思接近。"
-        },
+        "translation": "有故障的；有毛病的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人说 faulty wiring、faulty equipment 非常自然，退货理由里更常见 defective。",
+          "explanation": "Yes — 'faulty' is natural American English, most typical in set phrases like 'faulty wiring', 'faulty brakes' and 'faulty logic'; for a product you're returning, Americans more often say 'defective' or simply 'it doesn't work'.",
           "evidence": [
-            "美国房屋检查报告里的 faulty wiring",
-            "产品召回里的 faulty battery"
+            "'Faulty wiring' is the standard phrase in US home inspections and fire reports.",
+            "Return menus on US sites tend to say 'defective' rather than 'faulty'.",
+            "British English uses 'faulty' more broadly for consumer goods ('faulty goods' under UK consumer law)."
           ]
         },
+        "terms": [
+          {
+            "term": "faulty",
+            "chinese": "有故障的；有缺陷的",
+            "ipa": "/ˈfɔlti/",
+            "originalMeaning": "Not working correctly because of a fault in its parts or design, especially of machines, electrical systems or reasoning.",
+            "synonyms": [
+              "defective",
+              "malfunctioning",
+              "flawed"
+            ],
+            "antonyms": [
+              "sound",
+              "reliable",
+              "working"
+            ],
+            "examples": [
+              "A faulty thermostat kept the heat running all night.",
+              "Her conclusion rests on faulty data from a tiny survey."
+            ],
+            "historicalEvolution": "From 'fault' plus '-y'; 'fault' came from Old French 'faute' (lack, failing), from Latin 'fallere' (to deceive, fail). 'Faulty' appeared in the 1400s meaning guilty or blameworthy; the sense 'not working properly' became dominant later."
+          },
+          {
+            "term": "faulty wiring",
+            "chinese": "线路故障",
+            "ipa": "/ˈfɔlti ˈwaɪɚɪŋ/",
+            "originalMeaning": "Electrical wiring that is damaged, badly installed or outdated, so it may cause outages, shocks or fires.",
+            "synonyms": [
+              "bad wiring",
+              "defective wiring"
+            ],
+            "antonyms": [
+              "safe wiring",
+              "up-to-code wiring"
+            ],
+            "examples": [
+              "Investigators said the fire was caused by faulty wiring in the garage.",
+              "The flickering lights turned out to be faulty wiring behind the switch."
+            ],
+            "historicalEvolution": "A 20th-century collocation that spread with household electricity; it is now a stock phrase in US fire-department reports and real-estate inspections."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɔl ti",
-          "fastIpa": "ˈfɔlti",
-          "notes": "重音在第一音节；fau 的元音是 /ɔ/，词尾 -ty 读 /ti/。"
+          "slowIpa": "/ˈfɔl.ti/",
+          "fastIpa": "/ˈfɔlti/",
+          "carefulSpeakerGuide": "Two syllables: FAWL-tee. Stress the first. Many Americans say 'fahl-tee' /ˈfɑlti/; both are fine. Use a dark 'l' with the back of the tongue raised, then a real /t/; it is not flapped after /l/.",
+          "fastSpeechFeatures": [
+            "Dark l before /t/: [ˈfɔɫti].",
+            "The /t/ after /l/ stays a /t/ and does not become a flap, unlike 'water'."
+          ],
+          "intonationAndChunking": "In 'faulty WIRing↘' the noun takes the main stress; FAULty is secondary.",
+          "keyDifference": "Keep the /l/ before the /t/; dropping it makes 'fawty', which sounds like 'forty' to American ears."
         },
-        "usageNotes": "海报标音 ['foulti] 把 /ɔ/ 误标成 ou，本卡订正为 ˈfɔlti。⚠️ faulty 和 defective 都能指有毛病：faulty 偏『运转出故障』，defective 偏『出厂有缺陷』，退货选理由时以后者更常见。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "faulty",
+              "explanation": "Used before a noun ('a faulty switch') or after a linking verb ('The switch was faulty'). Comparative 'more faulty' is rare. Adverb: 'faultily' (rare). Related: 'fault' ('a fault in the system'), 'at fault' (to blame). Do not use 'faulty' to mean 'wrong answer' in speech; say 'wrong'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an electrician kneels at an open wall outlet, pointing a voltage tester at scorched, frayed wires while the homeowner looks on; close-medium shot, flashlight and window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɔlti/"
       }
     },
     {
       "id": "08",
       "word": "receipt",
       "chinese": "收据；购物小票",
-      "ipa": "rɪˈsit",
+      "ipa": "/rəˈsit/",
       "image": "vocab/returns-and-exchanges/08.webp",
       "analysis": {
-        "sense": "The paper or digital record a store gives you as proof that you paid for something.",
-        "definition": "A receipt is the printed or emailed record of a purchase, listing what you bought and what you paid; stores usually ask for it when you return or exchange an item.",
-        "examples": [
-          "Keep your receipt in case you need to return the shoes.",
-          "The store emailed me a digital receipt."
-        ],
-        "forms": [
-          "receipts"
-        ],
-        "wordFamily": [
-          {
-            "word": "receive",
-            "pos": "verb",
-            "chinese": "收到；接收"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "recipe"
-        ],
-        "history": "源自拉丁语 receptum（收到的东西），与 receive 同根；拼写里的 p 是拉丁词源留下的，不发音。",
-        "mnemonic": "receipt 里 p 是哑巴：付过钱的凭证，就是购物小票。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'receipt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物日常词；纸质小票和 email receipt（电子小票）在美国都常见，退货保修都要留。"
-        },
+        "translation": "收据；购物小票",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商店退货时常问 Do you have your receipt?",
+          "explanation": "Yes — 'receipt' is the everyday American word for the slip or email showing what you bought and paid; it is what a store asks for when you return something.",
           "evidence": [
-            "美国商店柜台的 receipt 小票",
-            "邮箱里的 e-receipt 电子收据"
+            "US cashiers ask 'Do you want your receipt?' or 'Receipt in the bag or emailed?'.",
+            "Return policies say 'with original receipt'; without one, stores often give only store credit.",
+            "Americans use 'receipt' for retail purchases, not 'invoice', which is a bill for payment."
           ]
         },
+        "terms": [
+          {
+            "term": "receipt",
+            "chinese": "收据；购物小票",
+            "ipa": "/rɪˈsit/",
+            "originalMeaning": "A printed slip or electronic record from a seller listing what you bought and what you paid, used as proof of purchase.",
+            "synonyms": [
+              "proof of purchase",
+              "sales slip"
+            ],
+            "antonyms": [
+              "bill",
+              "invoice"
+            ],
+            "examples": [
+              "Keep the receipt in case the shoes don't fit.",
+              "My boss won't reimburse the dinner without an itemized receipt."
+            ],
+            "historicalEvolution": "From Anglo-French 'receite', from Latin 'recepta' (something received). Scholars added the silent 'p' in the 1600s to match the Latin spelling, but the pronunciation never changed. The meaning 'written acknowledgment of payment' dates from the 1600s."
+          },
+          {
+            "term": "gift receipt",
+            "chinese": "礼品收据；不显示价格的小票",
+            "ipa": "/ˈɡɪft rɪˌsit/",
+            "originalMeaning": "A receipt that leaves out the price, so the person who receives a gift can return or exchange it without knowing what it cost.",
+            "synonyms": [
+              "gift slip"
+            ],
+            "antonyms": [
+              "regular receipt"
+            ],
+            "examples": [
+              "Could I get a gift receipt for the sweater?",
+              "Grandma always tucks a gift receipt into the box, just in case."
+            ],
+            "historicalEvolution": "A late-20th-century American retail innovation; gift receipts became standard at checkout in the 1990s as holiday returns grew."
+          },
+          {
+            "term": "without a receipt",
+            "chinese": "没有收据（的情况下）",
+            "ipa": "/wɪˈθaʊt ə rɪˈsit/",
+            "originalMeaning": "Lacking proof of purchase; in returns, usually meaning you get store credit at the lowest recent price, or nothing.",
+            "synonyms": [
+              "with no proof of purchase"
+            ],
+            "antonyms": [
+              "with a receipt",
+              "with proof of purchase"
+            ],
+            "examples": [
+              "Returns without a receipt get store credit only.",
+              "I tried to return the toaster without a receipt, but they looked it up with my card."
+            ],
+            "historicalEvolution": "A plain prepositional phrase that became a fixed condition in American store policies as retailers tightened returns to fight fraud."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈsit",
-          "fastIpa": "rɪˈsit",
-          "notes": "重音在第二音节；p 不发音，第一音节弱读 /rɪ/。"
+          "slowIpa": "/rɪ.ˈsit/",
+          "fastIpa": "/rəˈsit/",
+          "carefulSpeakerGuide": "Two syllables: ri-SEET. Stress the second. The 'p' is silent, so never say 'ri-sept'. The vowel is long 'ee' /i/, and the final /t/ is short and often unreleased.",
+          "fastSpeechFeatures": [
+            "Final /t/ is often unreleased or glottalized: [rəˈsiʔt].",
+            "First syllable reduces to /rə/."
+          ],
+          "intonationAndChunking": "Do you have the reCEIPT↗? / a GIFT receipt↘ — in the compound, GIFT takes the main stress.",
+          "keyDifference": "Leave the 'p' silent and stress SEET; 'RE-ceipt' or 'ri-SEPT' both mark you as a learner."
         },
-        "usageNotes": "海报标音 [n'sitt] 把首音节误标成 n，本卡订正为 rɪˈsit。⚠️ 图上 gloss 只写『收据』，本卡扩为『收据；购物小票』：日常购物的小票就叫 receipt，退货和保修都要用；没有 receipt 时商家可能只给 store credit 而不退现金。与《行李寄存》主题里的 receipt（寄存凭证）同词不同义，靠场景区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "receipt",
+              "explanation": "Countable: 'a receipt', 'keep your receipts'. Prepositions: 'the receipt for the TV', 'on the receipt' (printed there). Formal uncountable use means 'receiving': 'upon receipt of payment'. Verb family: 'receive', not 'receipt' as a verb in everyday English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a store checkout, a cashier tears a long paper receipt from the register and hands it to a customer holding a shopping bag; close-medium shot, bright overhead store lighting, the receipt blank-looking from this angle. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈsit/"
       }
     },
     {
       "id": "09",
       "word": "invoice",
       "chinese": "账单；发票",
-      "ipa": "ˈɪnvɔɪs",
+      "ipa": "/ˈɪnvɔɪs/",
       "image": "vocab/returns-and-exchanges/09.webp",
       "analysis": {
-        "sense": "A bill sent to a customer listing goods or services and the amount owed.",
-        "definition": "A document a seller sends to a buyer requesting payment, listing what was delivered, quantities, prices, and the total due.",
-        "examples": [
-          "Please send the invoice to our accounting team.",
-          "The invoice is due within thirty days."
-        ],
-        "forms": [
-          "invoices",
-          "invoiced",
-          "invoicing"
-        ],
-        "wordFamily": [
-          {
-            "word": "invoice",
-            "pos": "verb",
-            "chinese": "开账单；开票"
-          }
-        ],
-        "synonyms": [
-          "bill"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 envois『寄出的东西』，来自 envoyer『寄送』：随货寄出的清单，后来专指请款的发票。",
-        "mnemonic": "invoice 本义是『寄出的清单』：寄给客户请款的，就是账单。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'invoice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "商务财务核心词；日常小额消费美国人说 receipt（收据），不说 invoice。"
-        },
+        "translation": "发票；账单",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国企业采购和自由职业者收款都用 invoice。",
+          "explanation": "Yes — 'invoice' is standard American English, but it means a bill sent to request payment, mostly between businesses or from contractors and freelancers. After buying something in a store, Americans say 'receipt', not 'invoice'.",
           "evidence": [
-            "美国企业采购的 invoice 付款流程",
-            "自由职业者开出的 invoice 账单"
+            "Freelancers and contractors 'send an invoice' and get paid 'net 30'; consumers rarely see the word at retail.",
+            "There is no US government-issued sales invoice like China's fapiao; for expense reports Americans submit receipts.",
+            "Car buyers do see 'invoice price' (what the dealer paid the maker)."
           ]
         },
+        "terms": [
+          {
+            "term": "invoice",
+            "chinese": "发票；账单",
+            "ipa": "/ˈɪnˌvɔɪs/",
+            "originalMeaning": "A document from a seller to a buyer listing goods or services provided, their prices, the total owed and the payment terms.",
+            "synonyms": [
+              "bill",
+              "statement"
+            ],
+            "antonyms": [
+              "receipt",
+              "payment"
+            ],
+            "examples": [
+              "I'll send you an invoice once the website is finished.",
+              "The invoice is due within thirty days of delivery."
+            ],
+            "historicalEvolution": "From the plural of the obsolete 'invoy', from French 'envoi' (a sending), from 'envoyer' (to send). Recorded from the 1500s for a list of goods shipped, sent along with the goods; the 's' sound comes from the old plural ending."
+          },
+          {
+            "term": "send an invoice",
+            "chinese": "开具账单；发送发票",
+            "ipa": "/ˈsɛnd ən ˈɪnˌvɔɪs/",
+            "originalMeaning": "To bill a client formally for work done or goods delivered; also said as the verb 'invoice someone'.",
+            "synonyms": [
+              "bill",
+              "invoice"
+            ],
+            "antonyms": [
+              "pay an invoice"
+            ],
+            "examples": [
+              "Just send an invoice to accounting and they'll pay it Friday.",
+              "The plumber sent an invoice by email the same afternoon."
+            ],
+            "historicalEvolution": "A natural verb-object collocation in business English; the verb 'to invoice' (to bill) is recorded from the 1600s and is common in modern office language."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪn vɔɪs",
-          "fastIpa": "ˈɪnvɔɪs",
-          "notes": "重音在第一音节；第二音节 voice 的元音是双元音 /ɔɪ/，但词尾读清辅音 /s/。"
+          "slowIpa": "/ˈɪn.ˌvɔɪs/",
+          "fastIpa": "/ˈɪnvɔɪs/",
+          "carefulSpeakerGuide": "Two syllables: IN-voyss. Stress the first. Use a real /v/ with teeth on the lower lip, and the 'oy' vowel as in 'boy'. End with a voiceless /s/, not /z/.",
+          "fastSpeechFeatures": [
+            "Before a vowel the /s/ links: 'invoice it' /ˈɪnvɔɪsɪt/.",
+            "The /n/ may move toward /m/ before /v/ in quick speech: [ˈɪɱvɔɪs]."
+          ],
+          "intonationAndChunking": "I'll SEND you an INvoice↘ — stress on SEND and IN.",
+          "keyDifference": "Stress the first syllable and use /v/, not /w/: IN-voice, not in-WOICE."
         },
-        "usageNotes": "海报标音 ['mvors] 多处误标，本卡订正为 ˈɪnvɔɪs。⚠️ 图上 gloss『发票』在前，本卡 chinese 改为『账单；发票』：美国 invoice 是企业采购的应付账单，不等于中国税务发票；日常购物退货要的是 receipt（购物小票），两者不要混。"
+        "grammar": {
+          "structure": "Countable noun (also a regular transitive verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "invoice",
+              "explanation": "Countable: 'an invoice', 'unpaid invoices'. Prepositions: 'an invoice for $500', 'the invoice for the repairs'. Verb: 'invoice the client', 'invoice for the work'. Do not use it for a shop receipt; that is a 'receipt'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a freelance designer at a home-office desk reviews a printed billing document beside a laptop and a mug, pen in hand; close-medium shot, soft window daylight, the paper turned so no writing is readable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪnvɔɪs/"
       }
     },
     {
       "id": "10",
       "word": "warranty",
       "chinese": "保修",
-      "ipa": "ˈwɔrənti",
+      "ipa": "/ˈwɔrəni/",
       "image": "vocab/returns-and-exchanges/10.webp",
       "analysis": {
-        "sense": "A written promise from the maker or seller to repair or replace a product free of charge if it breaks within a set period.",
-        "definition": "Coverage that comes with a product, usually for one or more years, under which defects are fixed or the item is replaced at no cost.",
-        "examples": [
-          "The laptop comes with a one-year warranty.",
-          "Is the screen still under warranty?"
-        ],
-        "forms": [
-          "warranties"
-        ],
-        "wordFamily": [
-          {
-            "word": "extended warranty",
-            "pos": "noun",
-            "chinese": "延保"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "warranty 经古法语 warantie 来自日耳曼语的『担保、保证』，和 guarantee 是亲戚；现代指厂家对产品质量的书面承诺。",
-        "mnemonic": "warranty 是厂家拍胸脯的『保证书』：保修期内坏了它负责修或换。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'warranty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "购物与售后场景通用；电子产品、家电、汽车都带 warranty。"
-        },
+        "translation": "保修；保修单",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商品说明里 limited warranty、under warranty 是固定说法。",
+          "explanation": "Yes — 'warranty' is the everyday American word for a maker's or seller's promise to repair or replace a product that fails within a set time.",
           "evidence": [
-            "美国电子产品的一年 limited warranty",
-            "客服问的 Is it under warranty?"
+            "US electronics and car buyers ask 'Is it still under warranty?' and are offered an 'extended warranty' at checkout.",
+            "'Guarantee' is also used, but more for satisfaction or money-back promises; 'warranty' is the formal, legal term.",
+            "'Limited warranty' is printed in nearly every US product manual."
           ]
         },
+        "terms": [
+          {
+            "term": "warranty",
+            "chinese": "保修；保修单",
+            "ipa": "/ˈwɔrənti/",
+            "originalMeaning": "A written promise from a manufacturer or seller to repair or replace a product free of charge if it fails within a stated period.",
+            "synonyms": [
+              "guarantee",
+              "coverage"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The laptop comes with a one-year warranty that covers the battery.",
+              "Read the warranty before you open the case; it might not cover that."
+            ],
+            "historicalEvolution": "From Old North French 'warantie', related to 'warrant' and 'guarantee'; English took it in the 1300s for a legal promise or assurance. The consumer-product sense developed with mass manufacturing, and the 1975 US Magnuson-Moss Warranty Act set rules for written warranties."
+          },
+          {
+            "term": "under warranty",
+            "chinese": "在保修期内",
+            "ipa": "/ˈʌndɚ ˈwɔrənti/",
+            "originalMeaning": "Still covered by a warranty, so repairs or replacement are free.",
+            "synonyms": [
+              "covered",
+              "within the warranty period"
+            ],
+            "antonyms": [
+              "out of warranty"
+            ],
+            "examples": [
+              "The fridge is still under warranty, so the repair won't cost us anything.",
+              "Is your phone under warranty, or did it expire?"
+            ],
+            "historicalEvolution": "'Under' here means 'subject to' or 'protected by', as in 'under contract'; the phrase is a fixed part of American consumer talk."
+          },
+          {
+            "term": "extended warranty",
+            "chinese": "延长保修",
+            "ipa": "/ɪkˈstɛndɪd ˈwɔrənti/",
+            "originalMeaning": "Extra coverage you buy beyond the manufacturer's standard warranty, often offered at checkout; technically a service contract.",
+            "synonyms": [
+              "protection plan",
+              "service contract"
+            ],
+            "antonyms": [
+              "standard warranty"
+            ],
+            "examples": [
+              "The cashier tried to sell me a three-year extended warranty on a forty-dollar blender.",
+              "Consumer advocates say most extended warranties aren't worth the money."
+            ],
+            "historicalEvolution": "Became widespread in US electronics and car sales from the 1980s, when retailers found the plans highly profitable."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɔ rən ti",
-          "fastIpa": "ˈwɔrənti",
-          "notes": "重音在第一音节；第一音节元音是 /ɔ/，中间音节弱读 /rən/。"
+          "slowIpa": "/ˈwɔr.ən.ti/",
+          "fastIpa": "/ˈwɔrəni/",
+          "carefulSpeakerGuide": "Three syllables: WOR-un-tee. Stress the first. Start with /w/, rounded lips, not /v/. The middle is a weak schwa. Some Americans say 'WAHR-un-tee' /ˈwɑrənti/.",
+          "fastSpeechFeatures": [
+            "In fast speech the /t/ after /n/ often disappears: 'warranty' sounds like 'WOR-uh-nee' [ˈwɔɹəni], as in 'twenty' → 'twenny'.",
+            "The middle vowel is a short schwa."
+          ],
+          "intonationAndChunking": "It's still under WARranty↘. / an exTENDed WARranty↘.",
+          "keyDifference": "Stress WOR, not 'war-RAN-ty', and keep the middle syllable weak."
         },
-        "usageNotes": "海报标音 ['wo:renti] 元音标错，本卡订正为 ˈwɔrənti。⚠️ warranty 是厂家保修承诺，人为损坏通常不在保修内；结账时推销的 extended warranty（延保）要另外付费，看清再买。guarantee 更泛指保证、担保，厂家保修承诺说 warranty。"
+        "grammar": {
+          "structure": "Countable noun (often used without an article in 'under warranty')",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "warranty",
+              "explanation": "Countable: 'a two-year warranty', 'warranties'. Used without an article in the fixed phrases 'under warranty' and 'out of warranty'. Typical verbs: 'come with', 'cover', 'void', 'expire'. Plural: 'warranties'. The verb 'warrant' means 'to justify' in modern use, not 'to give a warranty'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an electronics repair counter, a technician examines a laptop with a cracked hinge while the customer holds up the product's paperwork; medium shot, clean white store lighting, no readable text on the paper. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɔrəni/"
       }
     },
     {
       "id": "11",
       "word": "deadline",
       "chinese": "截止日期",
-      "ipa": "ˈdɛdˌlaɪn",
+      "ipa": "/ˈdɛlaɪn/",
       "image": "vocab/returns-and-exchanges/11.webp",
       "analysis": {
-        "sense": "The last time by which something must be finished or submitted.",
-        "definition": "A fixed time or date by which a task, application, or payment must be completed, after which it is late or no longer accepted.",
-        "examples": [
-          "The deadline for the report is Friday at 5 p.m.",
-          "We moved the deadline up by two days."
-        ],
-        "forms": [
-          "deadlines"
-        ],
-        "wordFamily": [
-          {
-            "word": "dead",
-            "pos": "adjective",
-            "chinese": "死的；无生气的"
-          },
-          {
-            "word": "line",
-            "pos": "noun",
-            "chinese": "线；界线"
-          }
-        ],
-        "synonyms": [
-          "due date"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "headline"
-        ],
-        "history": "据传源自美国南北战争时期战俘营里的一条『死线』，越线者会被射杀，后来引申为不可逾越的最后期限；这一说法流传很广，但细节未必完全确凿。",
-        "mnemonic": "dead（死）+ line（线）：过了这条线就『死』了，就是最后期限。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'deadline' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "职场高频词；meet/miss/extend a deadline 是最常用的三个动词搭配。"
-        },
+        "translation": "截止日期；最后期限",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商家政策里 return deadline、claim deadline 都是固定说法。",
+          "explanation": "Yes — 'deadline' is the everyday American word for the last date or time by which something must be done, from work and school to tax filing and store returns.",
           "evidence": [
-            "美国商家退货政策的 return deadline",
-            "索赔通知里的 filing deadline"
+            "Common American workplace talk: 'We're on a tight deadline', 'the deadline is end of day Friday'.",
+            "The IRS filing deadline in mid-April is a yearly news topic in the US.",
+            "For store returns Americans tend to say 'return window' or 'within 30 days', but 'the deadline to return it' is also natural."
           ]
         },
+        "terms": [
+          {
+            "term": "deadline",
+            "chinese": "截止日期；最后期限",
+            "ipa": "/ˈdɛdˌlaɪn/",
+            "originalMeaning": "The latest time or date by which something must be completed, submitted or paid.",
+            "synonyms": [
+              "due date",
+              "cutoff",
+              "time limit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The deadline to return holiday gifts is January 31.",
+              "I stayed up until two finishing the report because the deadline was nine a.m."
+            ],
+            "historicalEvolution": "An American coinage. It first referred to a line drawn around a Civil War prison camp that prisoners would be shot for crossing; by the early 1900s newspaper editors used it for the time copy was due, and the general sense of a time limit followed."
+          },
+          {
+            "term": "meet a deadline",
+            "chinese": "按时完成",
+            "ipa": "/ˈmit ə ˈdɛdˌlaɪn/",
+            "originalMeaning": "To finish or submit something by the required time.",
+            "synonyms": [
+              "make the deadline",
+              "finish on time"
+            ],
+            "antonyms": [
+              "miss a deadline"
+            ],
+            "examples": [
+              "The team worked all weekend to meet the deadline.",
+              "If you can't meet the deadline, tell your editor early."
+            ],
+            "historicalEvolution": "Uses 'meet' in its sense of satisfying a requirement, as in 'meet a demand'; the collocation is standard in 20th-century business and newsroom English."
+          },
+          {
+            "term": "miss a deadline",
+            "chinese": "错过截止日期",
+            "ipa": "/ˈmɪs ə ˈdɛdˌlaɪn/",
+            "originalMeaning": "To fail to finish or submit something by the required time.",
+            "synonyms": [
+              "blow a deadline",
+              "be late"
+            ],
+            "antonyms": [
+              "meet a deadline",
+              "beat a deadline"
+            ],
+            "examples": [
+              "I missed the deadline to return the jacket by one day.",
+              "Contractors who miss deadlines often pay a penalty."
+            ],
+            "historicalEvolution": "Pairs 'miss' (to fail to reach, from Old English 'missan') with 'deadline'; it became the usual opposite of 'meet a deadline' in modern American usage."
+          },
+          {
+            "term": "tight deadline",
+            "chinese": "紧迫的期限",
+            "ipa": "/ˈtaɪt ˈdɛdˌlaɪn/",
+            "originalMeaning": "A deadline that leaves very little time to do the work.",
+            "synonyms": [
+              "short turnaround",
+              "time crunch"
+            ],
+            "antonyms": [
+              "generous deadline",
+              "flexible deadline"
+            ],
+            "examples": [
+              "We're on a tight deadline, so let's skip the long intro.",
+              "The designers pulled it off despite a tight deadline."
+            ],
+            "historicalEvolution": "'Tight' in the sense of scarce or restricted, as in 'money is tight', combined with 'deadline' in 20th-century office English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɛd ˌlaɪn",
-          "fastIpa": "ˈdɛdˌlaɪn",
-          "notes": "主重音在第一音节，line 带次重音；line 是双元音 /aɪ/，不要读成 lam。"
+          "slowIpa": "/ˈdɛd.ˌlaɪn/",
+          "fastIpa": "/ˈdɛlaɪn/",
+          "carefulSpeakerGuide": "Two syllables: DED-line. Main stress on DED, secondary on line. 'Dead' has the short /ɛ/ as in 'bed', not 'deed' or 'dad'. 'Line' has a clear, light /l/ and the diphthong /aɪ/.",
+          "fastSpeechFeatures": [
+            "The /d/ before /l/ is unreleased and can almost disappear: [ˈdɛd̚laɪn].",
+            "In 'meet a deadline', 'meet a' becomes a flap: /ˈmiɾə ˈdɛdlaɪn/."
+          ],
+          "intonationAndChunking": "The DEADline is FRIday↘. / We're on a TIGHT DEADline↘.",
+          "keyDifference": "Use the short /ɛ/ of 'bed' in the first syllable; a long 'ee' makes it sound like 'deed-line'."
         },
-        "usageNotes": "海报标音 ['dedlam] 把 line 误标成 lam，本卡订正为 ˈdɛdˌlaɪn。⚠️ 退货看的是 return deadline：多从签收日算起，过期商家有权拒绝退货或只给 store credit。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "deadline",
+              "explanation": "Countable: 'a deadline', 'several deadlines'. Written as one word. Prepositions: 'the deadline for applications', 'the deadline to apply', 'by the deadline', 'past the deadline'. Not 'the deadline of applying'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young professional at a cluttered desk late at night types fast on a laptop, a wall clock behind her near midnight and empty coffee cups beside her; medium shot, lamp light against a dark window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɛlaɪn/"
       }
     },
     {
       "id": "12",
       "word": "unopened",
       "chinese": "未开封的",
-      "ipa": "ʌnˈoʊpənd",
+      "ipa": "/ʌnˈoʊpm̩d/",
       "image": "vocab/returns-and-exchanges/12.webp",
       "analysis": {
-        "sense": "Still sealed in its original packaging, never opened.",
-        "definition": "Describing a product whose box or seal has not been broken, which many stores require for a full refund.",
-        "examples": [
-          "Unopened items can be returned for a full refund.",
-          "The headphones are still unopened."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "open",
-            "pos": "verb",
-            "chinese": "打开"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "opened"
-        ],
-        "confusables": [],
-        "history": "unopened 是 un-（不、未）加 open（打开，源自古英语 openian）加 -ed：没有被打开过的，就是未开封的。",
-        "mnemonic": "un-（未）+ opened（打开过的）= 没打开过，未开封。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'unopened' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "退货政策里的关键条件词；食品、化妆品、电子产品常要求 unopened 才全额退。"
-        },
+        "translation": "未开封的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商家退货政策固定写法 unopened items。",
+          "explanation": "Yes — 'unopened' is natural American English for something still sealed in its packaging; it appears constantly in US return policies.",
           "evidence": [
-            "美国商家政策里的 unopened and unused",
-            "二手平台标注的 brand new, unopened"
+            "US policies say 'unopened items in original packaging' for electronics, cosmetics and software.",
+            "In conversation Americans also say 'still sealed' or 'never opened'.",
+            "Also used for mail: 'a stack of unopened bills'."
           ]
         },
+        "terms": [
+          {
+            "term": "unopened",
+            "chinese": "未开封的；未拆的",
+            "ipa": "/ʌnˈoʊpənd/",
+            "originalMeaning": "Not yet opened; still sealed in its original box, wrapper or envelope.",
+            "synonyms": [
+              "sealed",
+              "still in the box",
+              "factory-sealed"
+            ],
+            "antonyms": [
+              "opened",
+              "open-box"
+            ],
+            "examples": [
+              "Unopened video games can be returned within thirty days for a full refund.",
+              "There's a pile of unopened mail on the kitchen table."
+            ],
+            "historicalEvolution": "Formed in English from 'un-' (not) and 'opened', the past participle of 'open' (Old English 'openian'); recorded from Middle English. The retail use for sealed merchandise is modern."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌn ˈoʊ pənd",
-          "fastIpa": "ʌnˈoʊpənd",
-          "notes": "重音在第二音节 open 上；un- 读 /ʌn/，open 的元音是双元音 /oʊ/，词尾 -ed 读 /ənd/。"
+          "slowIpa": "/ʌn.ˈoʊ.pənd/",
+          "fastIpa": "/ʌnˈoʊpm̩d/",
+          "carefulSpeakerGuide": "Three syllables: un-OH-pend. Main stress on OH. The /n/ of 'un' links straight into the vowel: 'uh-NOH-pund'. The last syllable is weak: /pənd/, and the /d/ is soft but present.",
+          "fastSpeechFeatures": [
+            "The /n/ links into the vowel: [ʌˈnoʊpənd].",
+            "The final syllable can become a syllabic nasal after /p/: [ˈoʊpm̩d]."
+          ],
+          "intonationAndChunking": "It has to be unOPENED↘ / and in the original BOX↘.",
+          "keyDifference": "Say three syllables, not four: un-O-pend, not 'un-o-pen-ed'."
         },
-        "usageNotes": "海报标音 [ʌn'oppand] 中 open 部分误标，本卡订正为 ʌnˈoʊpənd。⚠️ unopened 是没拆封，unused 是没使用过：退货政策常把两者并列，拆了封即使没用也可能被收 restocking fee（退货手续费）。"
+        "grammar": {
+          "structure": "Adjective (participial, non-gradable)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "unopened",
+              "explanation": "Formed from 'un-' plus the past participle 'opened'. Used before a noun ('unopened boxes') or after a verb ('The box was still unopened'). Non-gradable. There is no verb 'unopen'; the opposite adjective is 'opened' or, in retail, 'open-box'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shopper places a shrink-wrapped, sealed product box on a returns counter, the plastic wrap catching the light, while a clerk reaches for it; close-up, bright store lighting, plain packaging with no visible markings. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌnˈoʊpm̩d/"
       }
     },
     {
       "id": "13",
       "word": "unused",
       "chinese": "未使用的",
-      "ipa": "ʌnˈjuzd",
+      "ipa": "/ʌnˈjuzd/",
       "image": "vocab/returns-and-exchanges/13.webp",
       "analysis": {
-        "sense": "Not used at all; in the same condition as when it was bought.",
-        "definition": "Describing an item that has never been worn or used, often required along with original tags for a return.",
-        "examples": [
-          "The shoes are unused and still have the tags on.",
-          "Unused items may be returned within 60 days."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "use",
-            "pos": "verb",
-            "chinese": "使用"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "used"
-        ],
-        "confusables": [],
-        "history": "unused 是 un-（未）加 used（用过的，源自拉丁语 usus『使用』）：从未被用过的，就是未使用的。",
-        "mnemonic": "un-（未）+ used（用过的）= 没用过，未使用。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'unused' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "退货与二手交易常用；和 unopened、with tags 一起构成全额退货条件。"
-        },
+        "translation": "未使用过的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国退货政策固定搭配 unused, with original tags。",
+          "explanation": "Yes — 'unused' is natural American English for something never used; in returns of clothing, Americans more often say 'unworn' and 'with tags attached'.",
           "evidence": [
-            "美国服装退货政策的 unused with tags",
-            "二手平台的 unused 品相标注"
+            "US return policies combine it with condition words: 'unused, unwashed, with original tags'.",
+            "Common outside retail too: 'unused vacation days', 'unused gift cards'.",
+            "The phrase 'unused to' (= not accustomed to) is a different, formal sense with a /s/ sound."
           ]
         },
+        "terms": [
+          {
+            "term": "unused",
+            "chinese": "未使用过的；闲置的",
+            "ipa": "/ʌnˈjuzd/",
+            "originalMeaning": "Never used, or not being used now; in returns, in the same condition as when bought.",
+            "synonyms": [
+              "brand-new",
+              "unworn",
+              "untouched",
+              "mint"
+            ],
+            "antonyms": [
+              "used",
+              "worn",
+              "secondhand"
+            ],
+            "examples": [
+              "You can return the stroller if it's unused and still in the box.",
+              "My company lets me roll over five unused vacation days into next year."
+            ],
+            "historicalEvolution": "From 'un-' plus 'used', the participle of 'use', which came from Old French 'user', from Latin 'uti' (to use). Recorded in English since the 1300s; the separate sense 'unaccustomed' ('unused to hard work') is pronounced with /s/."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌn ˈjuzd",
-          "fastIpa": "ʌnˈjuzd",
-          "notes": "重音在第二音节；use 作形容词 unused 时读 /juzd/，s 发浊音 /z/，不要读成 /s/。"
+          "slowIpa": "/ʌn.ˈjuzd/",
+          "fastIpa": "/ʌnˈjuzd/",
+          "carefulSpeakerGuide": "Two syllables: un-YOOZD. Stress the second. The 'u' in 'used' starts with a /j/ glide: 'yooz'. For this meaning the middle sound is a buzzing /z/, followed by a soft /d/; 'unused to' (unaccustomed) uses /s/ and /t/: un-YOOST.",
+          "fastSpeechFeatures": [
+            "The /n/ links into the /j/: [ʌˈnjuzd].",
+            "Final /zd/ is short; before a consonant the /d/ may be unreleased: 'unused tags' [ʌnˈjuzd̚ ˈtæɡz]."
+          ],
+          "intonationAndChunking": "It's unUSED↘ / with the TAGS still ON↘.",
+          "keyDifference": "Use /z/ for 'not used' (un-YOOZD); /s/ (un-YOOST) means 'not accustomed'."
         },
-        "usageNotes": "海报标音 [ʌn'ju:zd] 方向接近，本卡规范为 ʌnˈjuzd。⚠️ unused 的 s 读 /z/；和 unopened 分清：拆封但没用是 unused but opened，可能影响退款金额。"
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "unused",
+              "explanation": "Used before a noun ('an unused coupon') or after a verb ('The room sat unused'). Usually non-gradable. Contrast 'unused to + noun or -ing' (not accustomed): 'She was unused to the cold'; this is formal, and everyday speech says 'not used to'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pair of spotless white sneakers with paper stuffing still inside sits in its open shoebox on a bed, a woman folding tissue paper back over them to send them back; overhead three-quarter shot, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌnˈjuzd/"
       }
     },
     {
       "id": "14",
       "word": "tag",
       "chinese": "标签；吊牌",
-      "ipa": "tæɡ",
+      "ipa": "/tæɡ/",
       "image": "vocab/returns-and-exchanges/14.webp",
       "analysis": {
-        "sense": "A small label attached to clothing or a product, showing its price, size, or brand.",
-        "definition": "A tag is a small label attached to an item for sale; on clothing it shows the price and size, and stores often require the tags to still be attached for a return.",
-        "examples": [
-          "The price tag says forty dollars.",
-          "Keep the tags on until you're sure the size fits."
-        ],
-        "forms": [
-          "tags",
-          "tagged",
-          "tagging"
-        ],
-        "wordFamily": [
-          {
-            "word": "price tag",
-            "pos": "noun",
-            "chinese": "价签"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "来源不完全确定，一般认为与斯堪的纳维亚语中『小片、尖端』一类词有关，16 世纪起指挂在物品上的小标签。",
-        "mnemonic": "tag 是挂在衣服上的小牌：价钱尺码都写在上面，退货前别摘。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'tag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物日常词；price tag（价签）、tags still attached（吊牌未摘）是退货政策里的固定说法。"
-        },
+        "translation": "吊牌；标签",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国服装退货常要求 tags still attached（吊牌未摘）。",
+          "explanation": "Yes — 'tag' is the normal American word for the small label attached to clothing or merchandise showing the price, size or brand.",
           "evidence": [
-            "美国服装吊牌上的 price tag",
-            "退货政策里的 with original tags"
+            "US return policies say 'with original tags attached' or 'tags still on'.",
+            "'Price tag' is the everyday word in the US; British English also says 'price ticket' or 'label'.",
+            "Americans also call the sewn-in care label inside a shirt 'the tag' ('the tag is itchy')."
           ]
         },
+        "terms": [
+          {
+            "term": "tag",
+            "chinese": "吊牌；标签",
+            "ipa": "/tæɡ/",
+            "originalMeaning": "A small piece of paper, cardboard, plastic or fabric attached to an item to show its price, size, brand or care instructions.",
+            "synonyms": [
+              "label",
+              "ticket",
+              "price tag"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't cut the tags off until you're sure the dress fits.",
+              "The tag on the back of this shirt scratches my neck."
+            ],
+            "historicalEvolution": "Of uncertain origin, possibly Scandinavian; it appeared in late Middle English for a hanging loose end or strip. The sense of an attached identifying label developed by the 1800s."
+          },
+          {
+            "term": "price tag",
+            "chinese": "价签；价格",
+            "ipa": "/ˈpraɪs ˌtæɡ/",
+            "originalMeaning": "The tag showing what an item costs; figuratively, the cost of anything ('a hefty price tag').",
+            "synonyms": [
+              "price",
+              "cost",
+              "sticker"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I peeled off the price tag before I wrapped the gift.",
+              "The new stadium comes with a two-billion-dollar price tag."
+            ],
+            "historicalEvolution": "A compound from late-19th-century American retailing; the figurative use for the cost of projects and policies is common in US news."
+          },
+          {
+            "term": "with the tags on",
+            "chinese": "吊牌未摘",
+            "ipa": "/wɪð ðə ˈtæɡz ˈɑn/",
+            "originalMeaning": "With the store's original tags still attached, proving an item hasn't been worn; a standard return condition.",
+            "synonyms": [
+              "tags attached",
+              "new with tags"
+            ],
+            "antonyms": [
+              "tags removed",
+              "worn"
+            ],
+            "examples": [
+              "The coat still had the tags on, so the store took it back.",
+              "Resale sites charge more for anything listed new with the tags on."
+            ],
+            "historicalEvolution": "A plain phrase that became fixed in American return policies and resale listings, where 'NWT' (new with tags) is a common abbreviation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tæɡ",
-          "fastIpa": "tæɡ",
-          "notes": "单音节词；元音是 /æ/，要张大嘴，词尾 g 读清。"
+          "slowIpa": "/tæɡ/",
+          "fastIpa": "/tæɡ/",
+          "carefulSpeakerGuide": "One syllable: TAG. The vowel is the wide American /æ/ of 'cat', which before /ɡ/ is often lengthened and sounds a little like 'tayg'. End with a voiced /ɡ/, not /k/.",
+          "fastSpeechFeatures": [
+            "Final /ɡ/ is often unreleased before a consonant: 'tag sale' [ˈtæɡ̚ seɪl].",
+            "Plural 'tags' ends in /z/: /tæɡz/."
+          ],
+          "intonationAndChunking": "Is the TAG still ON↗? / PRICE tag↘ — in the compound, PRICE carries the main stress.",
+          "keyDifference": "Keep the final /ɡ/ voiced; 'tack' with /k/ is a different word."
         },
-        "usageNotes": "海报标音实印 [tæeg]，多出一个 e，本卡订正为 tæɡ。⚠️ 图上 gloss 只写『标签』，本卡扩为『标签；吊牌』：退货前别摘 tag，很多商家规定吊牌摘掉只能换不能退；tag 还可指社交媒体的话题标签，靠语境区分。与《行李寄存》主题里的 tag（行李牌）同词不同义，靠场景区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tag",
+              "explanation": "Countable: 'a tag', 'tags'. Prepositions: 'the tag on the shirt', 'with tags attached'. Common compounds: 'price tag', 'name tag', 'gift tag'. As a verb, 'tag' means to label or, online, to mention someone: 'tag me in the photo'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of hands holding a new denim jacket's cardboard hang tag on its plastic loop, scissors resting nearby on a bed, the tag blank on the visible side; shallow depth of field, soft bedroom daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tæɡ/"
       }
     },
     {
       "id": "15",
       "word": "claim",
       "chinese": "索赔",
-      "ipa": "kleɪm",
+      "ipa": "/kleɪm/",
       "image": "vocab/returns-and-exchanges/15.webp",
       "analysis": {
-        "sense": "A formal request for money or a replacement because a product was damaged, lost or defective.",
-        "definition": "A demand made to a seller, carrier or insurer for compensation, usually by filling out a claim form with proof of purchase.",
-        "examples": [
-          "I filed a claim for the package that never arrived.",
-          "The claim was approved within a week."
-        ],
-        "forms": [
-          "claims"
-        ],
-        "wordFamily": [
-          {
-            "word": "claim form",
-            "pos": "noun",
-            "chinese": "索赔表"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "claim 经古法语 clamer 来自拉丁语 clamare（呼喊、宣称）：大声宣称『这是我应得的』，后来固定指正式提出索赔或权利主张。",
-        "mnemonic": "claim 是站出来『宣称应得』：包裹丢了、货坏了，就 file a claim 索赔。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'claim' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "售后、保险、快递索赔场景的标准词；动词和名词同形。"
-        },
+        "translation": "索赔；索赔申请",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国快递和保险流程里 file a claim 是固定搭配。",
+          "explanation": "Yes — 'claim' is the standard American word for a formal request for payment or replacement from an insurer, carrier or manufacturer.",
           "evidence": [
-            "美国快递公司的 file a claim 页面",
-            "保险公司的 claim form 索赔表"
+            "US carriers and insurers have 'claims departments'; customers 'file a claim' for lost or damaged packages.",
+            "'Warranty claim' and 'insurance claim' are everyday adult vocabulary in the US.",
+            "For an ordinary store return Americans don't say 'claim'; they 'return' the item or 'ask for a refund'."
           ]
         },
+        "terms": [
+          {
+            "term": "claim",
+            "chinese": "索赔；索赔申请",
+            "ipa": "/kleɪm/",
+            "originalMeaning": "A formal request to an insurer, carrier, seller or manufacturer for money, repair or replacement because of loss or damage.",
+            "synonyms": [
+              "demand",
+              "application",
+              "request for compensation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My claim for the lost suitcase took the airline six weeks to process.",
+              "If the package shows up crushed, take photos before you start a claim."
+            ],
+            "historicalEvolution": "From Old French 'claime', from Latin 'clamare' (to cry out, call). In English from about 1300 for a demand for something as one's right; the insurance sense developed in the 18th and 19th centuries."
+          },
+          {
+            "term": "file a claim",
+            "chinese": "提出索赔",
+            "ipa": "/ˈfaɪl ə ˈkleɪm/",
+            "originalMeaning": "To submit a formal claim, usually with forms, photos and proof of purchase.",
+            "synonyms": [
+              "submit a claim",
+              "put in a claim",
+              "open a claim"
+            ],
+            "antonyms": [
+              "withdraw a claim"
+            ],
+            "examples": [
+              "You have sixty days to file a claim with the shipping company.",
+              "After the hailstorm, half the street filed a claim for roof damage."
+            ],
+            "historicalEvolution": "'File' meant placing a document in an official record, from the string on which papers were once threaded (French 'fil'). 'File a claim' is the standard American formulation."
+          },
+          {
+            "term": "warranty claim",
+            "chinese": "保修索赔",
+            "ipa": "/ˈwɔrənti ˌkleɪm/",
+            "originalMeaning": "A request to a manufacturer to repair or replace a product under its warranty.",
+            "synonyms": [
+              "warranty request",
+              "warranty service request"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I submitted a warranty claim online, and they sent a new compressor.",
+              "The company denied my warranty claim because I'd opened the case."
+            ],
+            "historicalEvolution": "A modern compound of 'warranty' and 'claim', standard in manufacturer support pages and auto-dealer service departments."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kleɪm",
-          "fastIpa": "kleɪm",
-          "notes": "单音节词；ai 是双元音 /eɪ/，词尾 m 要闭口读清。"
+          "slowIpa": "/kleɪm/",
+          "fastIpa": "/kleɪm/",
+          "carefulSpeakerGuide": "One syllable: CLAIM. Start with /k/ released straight into a clear /l/, with no vowel between ('kuh-laim' is wrong). The vowel is the 'ay' diphthong. Close the lips for the final /m/.",
+          "fastSpeechFeatures": [
+            "The /l/ after /k/ is partly devoiced: [kl̥eɪm].",
+            "In 'file a claim', 'file a' links: /ˈfaɪlə ˈkleɪm/."
+          ],
+          "intonationAndChunking": "I need to FILE a CLAIM↘. / a WARranty claim↘ — in the compound, WARranty carries the main stress.",
+          "keyDifference": "Don't insert a vowel between /k/ and /l/, and close fully on /m/; 'clain' with /n/ is a common slip."
         },
-        "usageNotes": "海报标音 [klerm] 把双元音误标成 er，本卡订正为 kleɪm。⚠️ claim 是正式索赔（要填表、交证据），和随口抱怨 complaint 不同；索赔有 deadline，过期不候。"
+        "grammar": {
+          "structure": "Countable noun (also a regular transitive verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "claim",
+              "explanation": "Countable: 'a claim', 'claims'. Prepositions: 'a claim for damages', 'a claim against the carrier', 'a claim with the insurer'. As a verb: 'claim a refund', 'claim your bag at carousel 4'. Another common sense is 'assert': 'He claims he never got it'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man sits on his apartment floor beside a crushed delivery box and a cracked monitor, filling out a form on his laptop with his phone photos open beside it; medium shot, warm indoor lamp light, screens angled away so no text is visible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kleɪm/"
       }
     },
     {
       "id": "16",
       "word": "compensate",
       "chinese": "赔偿",
-      "ipa": "ˈkɑmpənseɪt",
+      "ipa": "/ˈkɑmpənseɪt/",
       "image": "vocab/returns-and-exchanges/16.webp",
       "analysis": {
-        "sense": "To give someone money or something else to make up for loss, damage, or suffering; also, to counterbalance a weakness.",
-        "definition": "To pay or give something of value to make up for loss or injury; in American workplaces it also connects to pay and benefits (compensation).",
-        "examples": [
-          "The airline compensated us for the lost luggage.",
-          "Nothing can compensate for the time we lost."
-        ],
-        "forms": [
-          "compensated",
-          "compensating",
-          "compensates"
-        ],
-        "wordFamily": [
-          {
-            "word": "compensation",
-            "pos": "noun",
-            "chinese": "补偿；赔偿；（美）薪酬"
-          }
-        ],
-        "synonyms": [
-          "make up for"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 compensare（称量抵平），由 com-（一起）加 pensare（称重）构成；本义是把天平两端称到一样平——补偿的本质就是『把亏掉的那一边补到平衡』。",
-        "mnemonic": "compensate 的画面是一杆天平：亏多少，就往另一边添多少，直到两边一样平——补平就是补偿。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'compensate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用；美国职场里 compensation 更是『薪酬总包』的固定说法，与本词同根。"
-        },
+        "translation": "赔偿；补偿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用动词；注意名词 compensation 在美国职场专指薪酬福利，这是美式语境的高频义，本卡读音按美式 ˈkɑmpənseɪt。海报标音词尾多出一个 r 音，已订正。",
+          "explanation": "Yes — 'compensate' is standard American English for paying someone to make up for loss or damage, but it is formal; in everyday speech Americans more often say 'pay you back', 'make it up to you' or 'reimburse'.",
           "evidence": [
-            "美国航空、酒店理赔场景的常用动词，如 compensated for the delay",
-            "职场词 workers' compensation（工伤赔偿）在美国通用"
+            "Typical of company statements and news: 'The airline will compensate passengers for delays'.",
+            "In US workplaces 'compensation' also means pay and benefits ('total compensation package').",
+            "'Compensate for' (offset a weakness) is common in sports and health talk: 'He compensates for his height with speed'."
           ]
         },
+        "terms": [
+          {
+            "term": "compensate",
+            "chinese": "赔偿；补偿",
+            "ipa": "/ˈkɑmpənˌseɪt/",
+            "originalMeaning": "To pay someone money or give something of value to make up for a loss, injury, inconvenience or work done. Formal.",
+            "synonyms": [
+              "reimburse",
+              "pay back",
+              "indemnify",
+              "make amends"
+            ],
+            "antonyms": [
+              "penalize",
+              "charge"
+            ],
+            "examples": [
+              "The moving company agreed to compensate us for the scratched table.",
+              "Volunteers in the study were compensated with a hundred-dollar gift card."
+            ],
+            "historicalEvolution": "From Latin 'compensare' (to weigh one thing against another), from 'com-' (together) and 'pensare' (to weigh). Recorded in English from the 1640s; the sense of paying for loss followed the image of balancing scales."
+          },
+          {
+            "term": "compensate for",
+            "chinese": "弥补；抵消",
+            "ipa": "/ˈkɑmpənˌseɪt fɚ/",
+            "originalMeaning": "To make up for a weakness, loss or problem by providing something that balances it.",
+            "synonyms": [
+              "make up for",
+              "offset",
+              "counterbalance"
+            ],
+            "antonyms": [
+              "worsen",
+              "compound"
+            ],
+            "examples": [
+              "The restaurant gave us free dessert to compensate for the long wait.",
+              "Her knee is weak, so she compensates for it by leaning on her left leg."
+            ],
+            "historicalEvolution": "The intransitive 'compensate for' keeps the original balancing image; psychology made 'compensate' and 'overcompensate' popular in the early 20th century."
+          },
+          {
+            "term": "compensation",
+            "chinese": "赔偿金；报酬",
+            "ipa": "/ˌkɑmpənˈseɪʃən/",
+            "originalMeaning": "Money or something else given to make up for loss or damage; in US workplaces, also salary plus benefits.",
+            "synonyms": [
+              "damages",
+              "reimbursement",
+              "pay"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Passengers on the canceled flight received compensation in airline miles.",
+              "The job's total compensation includes stock and a bonus."
+            ],
+            "historicalEvolution": "From Latin 'compensatio', in English since the late 1300s; 'workers' compensation' (insurance for workplace injury) entered American law in the 1910s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑm pən seɪt",
-          "fastIpa": "ˈkɑmpənseɪt",
-          "notes": "重音在第一音节；-sate 读 /seɪt/，别按海报标音读出词尾的 r。"
+          "slowIpa": "/ˈkɑm.pən.ˌseɪt/",
+          "fastIpa": "/ˈkɑmpənseɪt/",
+          "carefulSpeakerGuide": "Three syllables: KAHM-pen-sayt. Main stress on the first syllable, secondary on the last. Use American 'ah' in the first syllable, a weak schwa in the middle, and the 'ay' diphthong at the end. The noun shifts stress: com-pen-SAY-shun.",
+          "fastSpeechFeatures": [
+            "The middle vowel is a short schwa: /pən/.",
+            "Final /t/ is often unreleased or glottalized: [ˈkɑmpənseɪʔ].",
+            "Before a vowel the /t/ becomes a flap: 'compensated' [ˈkɑmpənseɪɾɪd]."
+          ],
+          "intonationAndChunking": "They'll COMpensate you for the DAMage↘ — stress on COM and DAM.",
+          "keyDifference": "Stress the first syllable of the verb (KAHM-pen-sate), not the middle; move the stress to SAY only in 'compensation'."
         },
-        "usageNotes": "搭配 compensate someone for something；退换货场景里它管的是『用钱或行动补亏』，如商家为损坏的商品赔偿运费。和 refund 分清：refund 是退回货款，compensate 是额外补偿损失。reimburse 是报销已垫付的钱，repay 是偿还借款，都不等于赔偿损失。"
+        "grammar": {
+          "structure": "Regular verb (transitive or with 'for')",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "compensate",
+              "explanation": "Forms: compensate, compensates, compensated, compensating. Patterns: 'compensate someone (for something)' and intransitive 'compensate for something'. Do not say 'compensate the loss'; say 'compensate for the loss' or 'compensate someone for the loss'. Noun: 'compensation' (uncountable in the money sense)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a living room, a mover in a work uniform apologetically hands an envelope to a homeowner, who points at a scratched wooden dining table between them; medium shot, natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑmpənseɪt/"
       }
     },
     {
       "id": "17",
       "word": "replacement",
       "chinese": "替换品",
-      "ipa": "rɪˈpleɪsmənt",
+      "ipa": "/rəˈpleɪsmən(t)/",
       "image": "vocab/returns-and-exchanges/17.webp",
       "analysis": {
-        "sense": "A new item sent to take the place of one that was defective, damaged or wrong.",
-        "definition": "Something provided instead of the original, for example a working unit shipped after you return a faulty one.",
-        "examples": [
-          "They shipped a replacement the same day.",
-          "The replacement arrived in a plain box."
-        ],
-        "forms": [
-          "replacements"
-        ],
-        "wordFamily": [
-          {
-            "word": "replace",
-            "pos": "verb",
-            "chinese": "替换"
-          },
-          {
-            "word": "replacement part",
-            "pos": "noun",
-            "chinese": "替换零件"
-          }
-        ],
-        "synonyms": [
-          "substitute"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "replacement 是 re-（重新）加 place（放置，源自拉丁语 platea『开阔地』经法语进入英语）加 -ment：重新放一个顶替原来的，就是替换品。",
-        "mnemonic": "re-（重新）+ place（放）= 重新放一个，就是替换品。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'replacement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "售后场景常用；商家寄 replacement 往往不要求先退回坏的那件。"
-        },
+        "translation": "替换品；更换的物品",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国客服常用 send a replacement 表示补发新品。",
+          "explanation": "Yes — 'replacement' is the standard American word for a new item sent or given in place of a faulty, damaged or wrong one.",
           "evidence": [
-            "美国客服邮件里的 replacement order",
-            "保修流程里的 replacement unit"
+            "US retail sites offer 'Replacement or refund?' as the two choices when an item arrives broken.",
+            "Common compounds: 'replacement part', 'replacement card' (for a lost credit card), 'replacement cost'.",
+            "Also used for people: 'They're hiring my replacement'."
           ]
         },
+        "terms": [
+          {
+            "term": "replacement",
+            "chinese": "替换品；更换",
+            "ipa": "/rɪˈpleɪsmənt/",
+            "originalMeaning": "Something new that takes the place of an item that was broken, lost or wrong; also the act of replacing it.",
+            "synonyms": [
+              "substitute",
+              "new one",
+              "swap"
+            ],
+            "antonyms": [
+              "original"
+            ],
+            "examples": [
+              "They sent a replacement before I'd even mailed the broken one back.",
+              "My bank card expired, and the replacement came in the mail yesterday."
+            ],
+            "historicalEvolution": "From the verb 'replace' ('re-' again + 'place') plus the noun suffix '-ment'. 'Replace' meant to put back in place in the 1500s; the sense of providing a substitute became dominant, and 'replacement' is recorded from the late 1700s."
+          },
+          {
+            "term": "send a replacement",
+            "chinese": "寄送替换品",
+            "ipa": "/ˈsɛnd ə rɪˈpleɪsmənt/",
+            "originalMeaning": "Of a seller: to ship a new item to replace a faulty or damaged one.",
+            "synonyms": [
+              "ship a replacement",
+              "swap out"
+            ],
+            "antonyms": [
+              "issue a refund"
+            ],
+            "examples": [
+              "The company sent a replacement and told me to recycle the broken one.",
+              "We'll send a replacement as soon as the return is scanned."
+            ],
+            "historicalEvolution": "A plain verb-object collocation that became a fixed customer-service phrase with mail-order and online retail."
+          },
+          {
+            "term": "replacement part",
+            "chinese": "替换零件；备件",
+            "ipa": "/rɪˈpleɪsmənt ˌpɑrt/",
+            "originalMeaning": "A component made to replace a worn or broken part of a machine, appliance or vehicle.",
+            "synonyms": [
+              "spare part",
+              "spare"
+            ],
+            "antonyms": [
+              "original part"
+            ],
+            "examples": [
+              "The dishwasher needs a replacement part that's back-ordered for a month.",
+              "You can order replacement parts for the vacuum online."
+            ],
+            "historicalEvolution": "A 20th-century compound from mass manufacturing, when interchangeable parts made repair by swapping components normal."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈpleɪs mənt",
-          "fastIpa": "rɪˈpleɪsmənt",
-          "notes": "重音在第二音节；第一音节弱读 /rɪ/，place 是双元音 /eɪ/，词尾 -ment 弱读 /mənt/。"
+          "slowIpa": "/rɪ.ˈpleɪs.mənt/",
+          "fastIpa": "/rəˈpleɪsmən(t)/",
+          "carefulSpeakerGuide": "Three syllables: ri-PLACE-ment. Stress the second. 'Place' has /pl/ with no vowel between, and the 'ay' diphthong. The last syllable is weak: /mənt/.",
+          "fastSpeechFeatures": [
+            "Final /t/ after /n/ is often dropped or glottalized: [rəˈpleɪsmənʔ].",
+            "The first syllable reduces to /rə/."
+          ],
+          "intonationAndChunking": "Would you like a rePLACEment↗ / or a REfund↘?",
+          "keyDifference": "Keep the /s/ before /m/ and don't add a vowel: ri-PLACE-ment, not 'ri-play-se-ment'."
         },
-        "usageNotes": "海报标音 [n'plersment] 把首音节误标成 n、双元音误标，本卡订正为 rɪˈpleɪsmənt。⚠️ replacement 是补发的替换品，exchange 是你主动换货：前者多因质量问题由商家提出，后者多因尺码颜色由买家提出。"
+        "grammar": {
+          "structure": "Countable noun (also uncountable for the act)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "replacement",
+              "explanation": "Countable for the thing: 'a replacement', 'two replacements'. Uncountable for the process: 'free replacement within a year'. Prepositions: 'a replacement for the broken one'. Verb: 'replace A with B'. Do not say 'replacement of a new one'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a front door, a delivery driver hands a new boxed appliance to a woman who holds the same model with a cracked casing under her other arm; medium shot, bright daylight on a suburban porch. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈpleɪsmən(t)/"
       }
     },
     {
       "id": "18",
       "word": "mismatch",
       "chinese": "不匹配",
-      "ipa": "ˈmɪsˌmætʃ",
+      "ipa": "/ˈmɪsmætʃ/",
       "image": "vocab/returns-and-exchanges/18.webp",
       "analysis": {
-        "sense": "A failure to match: the item received is different from what was ordered or described.",
-        "definition": "A situation where two things do not correspond, such as receiving the wrong color or a product that does not match its listing photos.",
-        "examples": [
-          "There was a mismatch between the photo and the actual color.",
-          "The size chart mismatch caused a lot of returns."
-        ],
-        "forms": [
-          "mismatches"
-        ],
-        "wordFamily": [
-          {
-            "word": "match",
-            "pos": "verb",
-            "chinese": "匹配；相符"
-          },
-          {
-            "word": "mismatched",
-            "pos": "adjective",
-            "chinese": "不匹配的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "match"
-        ],
-        "confusables": [],
-        "history": "mismatch 是 mis-（错）加 match（匹配，源自古英语 gemæcca『配偶、配对者』）：配错了对，就是不匹配。",
-        "mnemonic": "mis-（错）+ match（配对）= 配错了，不匹配。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'mismatch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "购物与日常都可用；退货理由里指实物与描述不符。"
-        },
+        "translation": "不匹配；不符",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国电商退货理由里 item doesn't match description 是常见说法。",
+          "explanation": "Yes — 'mismatch' is natural American English for a failure of two things to correspond, but in a returns context Americans usually say 'wrong item', 'not as described' or 'doesn't match the picture'.",
           "evidence": [
-            "美国电商退货理由的 doesn't match description",
-            "订单核对时的 mismatch 提示"
+            "US return reasons read 'Item not as described' or 'Wrong item sent' rather than 'mismatch'.",
+            "'Mismatch' is common in tech, data and sports talk: 'a password mismatch', 'a size mismatch', 'a matchup mismatch'.",
+            "The adjective 'mismatched' is everyday: 'mismatched socks'."
           ]
         },
+        "terms": [
+          {
+            "term": "mismatch",
+            "chinese": "不匹配；不符",
+            "ipa": "/ˈmɪsˌmætʃ/",
+            "originalMeaning": "A situation in which two things that should match or correspond do not, such as an item that differs from its description.",
+            "synonyms": [
+              "discrepancy",
+              "inconsistency",
+              "difference"
+            ],
+            "antonyms": [
+              "match",
+              "correspondence"
+            ],
+            "examples": [
+              "There was a mismatch between the color in the photos and the couch that showed up.",
+              "The login failed because of a password mismatch."
+            ],
+            "historicalEvolution": "Formed in English from 'mis-' (wrongly) and 'match'; the verb is recorded from the late 1500s, and the noun from the early 1800s. Its use for data and technical inconsistencies grew in the computer era."
+          },
+          {
+            "term": "mismatch between",
+            "chinese": "……之间的不符",
+            "ipa": "/ˈmɪsˌmætʃ bɪˈtwin/",
+            "originalMeaning": "The usual pattern naming the two things that fail to correspond: 'a mismatch between A and B'.",
+            "synonyms": [
+              "gap between",
+              "discrepancy between"
+            ],
+            "antonyms": [
+              "match between",
+              "fit between"
+            ],
+            "examples": [
+              "Economists point to a mismatch between job openings and workers' skills.",
+              "The mismatch between the invoice and the delivery took a week to sort out."
+            ],
+            "historicalEvolution": "Follows the regular English pattern for relational nouns like 'difference between'; it is especially common in economics and business reporting."
+          },
+          {
+            "term": "mismatched",
+            "chinese": "不配套的；不相配的",
+            "ipa": "/ˌmɪsˈmætʃt/",
+            "originalMeaning": "Not belonging together or not forming a matching pair or set.",
+            "synonyms": [
+              "odd",
+              "unmatched",
+              "ill-matched"
+            ],
+            "antonyms": [
+              "matching",
+              "matched"
+            ],
+            "examples": [
+              "The order came with mismatched chairs, one oak and one walnut.",
+              "He showed up wearing mismatched socks."
+            ],
+            "historicalEvolution": "The past-participle adjective from the verb 'mismatch', in use since the 1600s for ill-suited pairs, including couples."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɪs ˌmætʃ",
-          "fastIpa": "ˈmɪsˌmætʃ",
-          "notes": "名词主重音在第一音节，第二音节带次重音；match 的元音是 /æ/，词尾是 /tʃ/。"
+          "slowIpa": "/ˈmɪs.ˌmætʃ/",
+          "fastIpa": "/ˈmɪsmætʃ/",
+          "carefulSpeakerGuide": "Two syllables: MIS-match. The noun stresses the first syllable; the verb is often mis-MATCH. 'Match' has the wide /æ/ of 'cat' and ends in /tʃ/ as in 'church'.",
+          "fastSpeechFeatures": [
+            "The /s/ runs straight into /m/ without a vowel: [ˈmɪsmætʃ].",
+            "Before a vowel, final /tʃ/ links: 'mismatch in color' /ˈmɪsmætʃɪn ˈkʌlɚ/."
+          ],
+          "intonationAndChunking": "There's a MISmatch / between the PICture↗ / and the PRODuct↘.",
+          "keyDifference": "Use /æ/ in 'match' and a clean /tʃ/; 'mis-mech' or 'mis-mash' blur it."
         },
-        "usageNotes": "海报标音 ['mismeetʃ] 把 /æ/ 误标成 ee，本卡订正为 ˈmɪsˌmætʃ。⚠️ 退货时说实物与描述不符，美国人更常说 It doesn't match the description；mismatch 作名词指这种不匹配本身。"
+        "grammar": {
+          "structure": "Countable noun (also a regular transitive verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mismatch",
+              "explanation": "Countable: 'a mismatch', 'mismatches' (plural adds -es). Prepositions: 'a mismatch between A and B', 'a mismatch in size'. As a verb it is usually passive: 'The pieces were mismatched'. Adjective: 'mismatched'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman stands in her living room holding a tablet showing a grey sofa photo beside the newly delivered sofa in bright mustard yellow, her expression puzzled; medium-wide shot, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɪsmætʃ/"
       }
     },
     {
       "id": "19",
       "word": "broken",
       "chinese": "破碎的；坏了的",
-      "ipa": "ˈbroʊkən",
+      "ipa": "/ˈbroʊkn̩/",
       "image": "vocab/returns-and-exchanges/19.webp",
       "analysis": {
-        "sense": "Damaged and no longer in one piece, or not working at all.",
-        "definition": "Physically cracked or shattered, or a device that has stopped functioning and needs repair or replacement.",
-        "examples": [
-          "The mug arrived broken.",
-          "My phone screen is broken."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "break",
-            "pos": "verb",
-            "chinese": "打破；弄坏"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "intact"
-        ],
-        "confusables": [],
-        "history": "broken 是 break 的过去分词，源自古英语 brocen：被打破、弄坏之后的状态，就是 broken。",
-        "mnemonic": "break（打破）的完成状态就是 broken：碎了，或者彻底坏了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'broken' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；东西碎了、电器坏了都可以用 broken。"
-        },
+        "translation": "坏了的；破碎的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人说 broken screen、arrived broken 非常自然。",
+          "status": "american",
+          "explanation": "Yes — 'broken' is the most common everyday American word both for something physically cracked or in pieces and for a device that has stopped working.",
           "evidence": [
-            "美国收货评价里的 arrived broken",
-            "维修店的 broken screen 更换服务"
+            "Americans say 'My phone is broken' for any failure, where formal writing might say 'malfunctioning' or 'defective'.",
+            "Casual US synonyms include 'busted' and 'it's dead' for electronics.",
+            "Return menus include 'Arrived broken or damaged'."
           ]
         },
+        "terms": [
+          {
+            "term": "broken",
+            "chinese": "坏了的；破碎的",
+            "ipa": "/ˈbroʊkən/",
+            "originalMeaning": "Cracked, snapped or in pieces; or, of a machine or device, no longer working.",
+            "synonyms": [
+              "busted",
+              "cracked",
+              "shattered",
+              "out of order"
+            ],
+            "antonyms": [
+              "working",
+              "intact",
+              "fixed"
+            ],
+            "examples": [
+              "Half the plates in the box were broken when it arrived.",
+              "The ice maker's been broken for a week, and the landlord still hasn't called anyone."
+            ],
+            "historicalEvolution": "The past participle of 'break', from Old English 'brecan' (to break, shatter), Old English 'brocen'. Used as an adjective since Middle English; the sense 'not working' for machines grew with mechanical devices in the 1800s."
+          },
+          {
+            "term": "arrive broken",
+            "chinese": "到货时已损坏",
+            "ipa": "/əˈraɪv ˈbroʊkən/",
+            "originalMeaning": "Of a delivered item: to be already cracked, in pieces or non-working when it reaches the buyer.",
+            "synonyms": [
+              "arrive damaged",
+              "come broken",
+              "be dead on arrival"
+            ],
+            "antonyms": [
+              "arrive intact",
+              "arrive in one piece"
+            ],
+            "examples": [
+              "The lamp arrived broken, so I uploaded photos and asked for a refund.",
+              "If anything arrives broken, contact us within forty-eight hours."
+            ],
+            "historicalEvolution": "Verb plus adjective complement, as in 'arrive late' or 'come loose'; it became a stock phrase with mail-order and online shopping."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbroʊ kən",
-          "fastIpa": "ˈbroʊkən",
-          "notes": "重音在第一音节；bro 的元音是双元音 /oʊ/，词尾 -ken 弱读 /kən/。"
+          "slowIpa": "/ˈbroʊ.kən/",
+          "fastIpa": "/ˈbroʊkn̩/",
+          "carefulSpeakerGuide": "Two syllables: BRO-kun. Stress the first. The vowel is the 'oh' diphthong /oʊ/, rounded and gliding. The second syllable is weak, often just /kn/ with no clear vowel.",
+          "fastSpeechFeatures": [
+            "Syllabic n: the second syllable is [kn̩], with the tongue going straight from /k/ to /n/.",
+            "In 'it's broken', the /ts/ runs into /b/ with no pause: [ɪtsˈbroʊkn̩]."
+          ],
+          "intonationAndChunking": "It came BROken↘. / My PHONE is BROken↘ — focus on the noun or on 'broken' depending on what is new.",
+          "keyDifference": "Don't give the second syllable a full 'ken' vowel; say BRO-kn, and make /r/ without rolling or turning it into /l/."
         },
-        "usageNotes": "海报标音 ['brookən] 把双元音误标成长音，本卡订正为 ˈbroʊkən。⚠️ 海报只译『破碎的』：broken 还指电器『坏了、不工作』，如 broken charger；出厂缺陷用 defective，运输损坏用 damaged。"
+        "grammar": {
+          "structure": "Adjective (past participle of 'break')",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "broken",
+              "explanation": "Past participle of the irregular verb 'break' (break, broke, broken). Used as an adjective before a noun ('a broken screen') or after a verb ('It's broken'). Casual American speech also uses 'broke' for 'out of money' ('I'm broke'), never for a broken object: say 'My phone is broken', not 'My phone is broke'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man kneels by an opened shipping box on his kitchen floor, lifting out a ceramic table lamp snapped into two pieces, packing paper scattered around; medium shot, warm evening kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbroʊkn̩/"
       }
     }
   ]

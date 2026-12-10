@@ -12,1025 +12,1450 @@
       "id": "01",
       "word": "seal carving",
       "chinese": "篆刻",
-      "ipa": "ˈsil ˌkɑrvɪŋ",
+      "ipa": "/ˈsilˌkɑrvɪŋ/",
       "image": "vocab/chinese-cultural-treasures/01.webp",
       "analysis": {
-        "sense": "The Chinese art of carving characters into a stone seal used to stamp one's name or studio mark.",
-        "definition": "A traditional Chinese art in which characters, often in ancient seal script, are carved into stone, jade, or other materials to make a personal seal for stamping paintings and calligraphy.",
-        "examples": [
-          "The painter pressed his seal into red paste and stamped the corner of the painting.",
-          "Seal carving combines calligraphy, composition, and knife skill."
-        ],
-        "forms": [
-          "seal carvings"
-        ],
-        "wordFamily": [
-          {
-            "word": "seal",
-            "pos": "noun",
-            "chinese": "印章；海豹"
-          },
-          {
-            "word": "carve",
-            "pos": "verb",
-            "chinese": "雕刻"
-          },
-          {
-            "word": "carving",
-            "pos": "noun",
-            "chinese": "雕刻品"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "seal 源自拉丁语 sigillum（小标记），carving 来自古英语 ceorfan（切刻）；篆刻把『印章』和『雕刻』两个普通词拼起来，正对应它刻印的工艺。",
-        "mnemonic": "seal（印章）+ carving（雕刻）：刻印章的艺术，就是篆刻。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'seal carving' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "书画与收藏圈的正式用词；日常口语不常用，博物馆和拍卖行说明里常见。"
-        },
+        "translation": "篆刻",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国博物馆的中国书画展签上 seal carving 是标准译法。",
+          "explanation": "Yes — 'seal carving' is the standard English name for this art in museums, auction catalogs and Asian-art writing; in casual American speech people often just say 'carving a Chinese seal' or call the seal a 'chop'.",
           "evidence": [
-            "美国博物馆展签常用 seal carving 译篆刻",
-            "拍卖行图录里 seal carving 是固定类目"
+            "Museum labels at places like the Met and the Smithsonian use 'seal carving' and 'seal carver' for the art and the artist.",
+            "In everyday talk the object is a 'Chinese seal', 'name stamp' or 'chop'; 'seal carving' itself stays a specialist, art-world term.",
+            "Used the same way in American and British English."
           ]
         },
+        "terms": [
+          {
+            "term": "seal carving",
+            "chinese": "篆刻",
+            "ipa": "/ˈsil ˌkɑrvɪŋ/",
+            "originalMeaning": "The art of cutting characters or designs, usually in reverse, into the end of a stone or other block so it can be inked and stamped as a personal or studio seal.",
+            "synonyms": [
+              "seal engraving",
+              "seal cutting"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She took a seal carving class and now stamps her own name on every watercolor she paints.",
+              "The exhibit pairs ink paintings with the seal carvings that the artists used to sign them."
+            ],
+            "historicalEvolution": "'Seal' comes through Old French 'seel' from Latin 'sigillum' (small sign), and 'carve' from Old English 'ceorfan' (to cut). The compound became the usual English rendering of the Chinese art in the twentieth century as Western collectors and museums began documenting it."
+          },
+          {
+            "term": "seal script",
+            "chinese": "篆书",
+            "ipa": "/ˈsil ˌskrɪpt/",
+            "originalMeaning": "An ancient, rounded style of Chinese characters, standardized in the Qin dynasty, still used mainly on carved seals and in calligraphy.",
+            "synonyms": [
+              "zhuanshu"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most visitors can't read the seal script on the stamp, so the guide translates it for them.",
+              "He practices seal script because its even, curving lines teach brush control."
+            ],
+            "historicalEvolution": "An English translation of Chinese 'zhuanshu', named in English for its survival on seals; the term is standard in sinology and calligraphy teaching."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsil ˌkɑr vɪŋ",
-          "fastIpa": "ˈsil ˌkɑrvɪŋ",
-          "notes": "两个词，重音在 seal，carving 带次重音；car- 的元音是 /ɑr/，带 r 音。"
+          "slowIpa": "/ˈsil | ˌkɑr.vɪŋ/",
+          "fastIpa": "/ˈsilˌkɑrvɪŋ/",
+          "carefulSpeakerGuide": "Two words, SEAL car-ving, with the main stress on SEAL as in most noun compounds. 'Seal' has a long 'ee' and a dark l at the end; 'car' has a full American r; 'ving' needs a real v, not w.",
+          "fastSpeechFeatures": [
+            "The dark l of 'seal' links straight into the k of 'carving': /ˈsilˌkɑrvɪŋ/.",
+            "The final -ing is a clean /ɪŋ/ without an added g release."
+          ],
+          "intonationAndChunking": "As a compound noun: SEAL carving↘. In 'a SEAL carving class' the main stress still falls on SEAL.",
+          "keyDifference": "Keep the dark l at the end of 'seal' and the v in 'carving'; Chinese speakers often drop the l ('see carving') and turn v into w."
         },
-        "usageNotes": "海报中间一行 [zhuàn kè] 是中文拼音，不是英文发音；英文读作 ˈsil ˌkɑrvɪŋ。⚠️ seal 还指海豹，靠语境区分；印章本身也叫 seal，篆刻这门艺术是 seal carving。"
+        "grammar": {
+          "structure": "Compound noun (uncountable for the art; countable for a carved piece)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "seal carving",
+              "explanation": "Uncountable for the art ('She studies seal carving'); countable for a single carved seal ('two seal carvings'). The person is a 'seal carver'. The verb phrase is 'carve a seal'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photo: an older artisan's hands grip a small square stone seal in a wooden clamp and cut reversed characters into its end with a steel chisel, stone dust on the desk, a red ink pad nearby; soft window light from the side, shallow depth of field. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsilˌkɑrvɪŋ/"
       }
     },
     {
       "id": "02",
       "word": "Kunqu Opera",
       "chinese": "昆曲",
-      "ipa": "ˈkʊnˌtʃu ˌɑpɚə",
+      "ipa": "/ˈkunˌtʃu ˈɑprə/",
       "image": "vocab/chinese-cultural-treasures/02.webp",
       "analysis": {
-        "sense": "One of the oldest forms of Chinese opera, known for its refined singing, poetry, and graceful movement.",
-        "definition": "A classical Chinese opera form from the Kunshan region, celebrated for lyrical singing, poetic libretti, and elegant stylized movement; it influenced later forms including Peking opera.",
-        "examples": [
-          "We watched a Kunqu Opera performance with subtitles.",
-          "Kunqu Opera is often called the mother of Chinese opera."
-        ],
-        "forms": [
-          "Kunqu operas"
-        ],
-        "wordFamily": [
-          {
-            "word": "opera",
-            "pos": "noun",
-            "chinese": "歌剧；戏曲"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "Kunqu 是『昆曲』的汉语拼音转写，opera 源自意大利语『作品』；英文介绍中国戏曲时，昆曲保留拼音名加 opera 说明体裁，是通行做法。",
-        "mnemonic": "Kunqu 是拼音原名，opera 说明它是戏：昆曲就是 Kunqu Opera。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'Kunqu Opera' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "文化与表演艺术的正式用词；美国大学和剧场节目单里用拼音名加 Opera。"
-        },
+        "translation": "昆曲",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国演出节目单和学术写作都用 Kunqu Opera。",
+          "explanation": "Yes — 'Kunqu Opera' (also 'Kunqu' or 'Kun opera') is the standard English name used by UNESCO, universities and performing-arts presenters; most Americans have never heard of it and would say 'Chinese opera'.",
           "evidence": [
-            "美国大学戏剧课程讲 Kunqu Opera",
-            "联合国教科文组织英文名录用 Kunqu opera"
+            "UNESCO lists it as 'Kun Qu Opera', and American presenters such as Lincoln Center have billed productions as 'Kunqu opera'.",
+            "Ordinary Americans lump all forms together as 'Chinese opera'; the specific name is a cultural or academic term.",
+            "Style guides vary on capitalization; 'Kunqu opera' with a lowercase 'opera' is common in American journalism."
           ]
         },
+        "terms": [
+          {
+            "term": "Kunqu Opera",
+            "chinese": "昆曲",
+            "ipa": "/ˈkunˌtʃu ˈɑpɚə/",
+            "originalMeaning": "A classical form of Chinese opera that originated around Kunshan in the 14th–16th centuries, known for refined singing, poetic texts, flute accompaniment and graceful stylized movement.",
+            "synonyms": [
+              "Kunqu",
+              "Kun opera",
+              "Kunju"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The university brought in a Kunqu Opera troupe, and the subtitles helped the audience follow the poetry.",
+              "Her grandmother loved Kunqu Opera more than Peking opera because the singing felt gentler."
+            ],
+            "historicalEvolution": "Borrowed from Chinese 'Kunqu' (tunes of Kun, after Kunshan near Suzhou) plus English 'opera', from Italian 'opera' (work). The English name spread after UNESCO proclaimed it a Masterpiece of the Oral and Intangible Heritage of Humanity in 2001."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʊn ˌtʃu ˌɑ pɚ ə",
-          "fastIpa": "ˈkʊnˌtʃu ˌɑpɚə",
-          "notes": "Kunqu 按拼音近似读 /kʊn tʃu/，qu 读 /tʃu/ 不是 /kju/；opera 重音在第一音节，整体重音落在 Kunqu 上。"
+          "slowIpa": "/ˈkun.ˌtʃu | ˈɑ.pɚ.ə/",
+          "fastIpa": "/ˈkunˌtʃu ˈɑprə/",
+          "carefulSpeakerGuide": "Americans say KOON-choo OP-ruh: the Chinese name is anglicized, so 'qu' becomes a plain English 'choo'. 'Opera' starts with the open 'ah' vowel and has stress on the first syllable.",
+          "fastSpeechFeatures": [
+            "'Opera' often drops its middle vowel in fluent speech: /ˈɑprə/.",
+            "The final schwa of 'opera' is short and unstressed."
+          ],
+          "intonationAndChunking": "KUNqu OPera↘, with a slightly stronger stress on OP; in 'a Kunqu opera performance' the main stress moves to perFORmance.",
+          "keyDifference": "In English, say 'opera' with the open American 'ah' (OP-ruh), not 'oh-pe-ra'."
         },
-        "usageNotes": "海报中间一行 [kūn qǔ] 是中文拼音，不是英文发音；英文读作 ˈkʊnˌtʃu ˌɑpɚə。昆曲没有意译名，英文直接用拼音 Kunqu。"
+        "grammar": {
+          "structure": "Proper noun (name of an art form)",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Kunqu Opera",
+              "explanation": "Used without an article for the art form ('She studies Kunqu Opera'); with an article for a single work or troupe ('a Kunqu opera', 'the Kunqu Opera troupe'). Can modify another noun: 'a Kunqu Opera singer'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo from the audience: on a small traditional theater stage, a Kunqu performer in an embroidered silk robe with long white water sleeves holds a graceful pose beside a flute player; medium-wide shot, warm stage lighting against a dark background. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkunˌtʃu ˈɑprə/"
       }
     },
     {
       "id": "03",
       "word": "Peking Duck",
       "chinese": "北京烤鸭",
-      "ipa": "ˈpiˌkɪŋ ˌdʌk",
+      "ipa": "/ˌpikɪŋ ˈdʌk/",
       "image": "vocab/chinese-cultural-treasures/03.webp",
       "analysis": {
-        "sense": "A famous Beijing dish of roast duck with crisp skin, sliced and wrapped in thin pancakes with scallion and sweet bean sauce.",
-        "definition": "A celebrated dish from Beijing in which a whole duck is roasted until the skin is crisp and mahogany-colored, then carved tableside and eaten wrapped in thin pancakes with scallion, cucumber, and sweet sauce.",
-        "examples": [
-          "We ordered Peking Duck for the whole table.",
-          "The chef carved the Peking Duck right beside us."
-        ],
-        "forms": [
-          "Peking ducks"
-        ],
-        "wordFamily": [
-          {
-            "word": "duck",
-            "pos": "noun",
-            "chinese": "鸭子；鸭肉"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "Peking 是『北京』的旧式罗马拼写（邮政式拼音），19 世纪经西方人传入英语；城市名如今拼 Beijing，但这道菜的英文名保留了 Peking 的老拼法。",
-        "mnemonic": "Peking 是北京的老拼法：老北京的烤鸭，就是 Peking Duck。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'Peking Duck' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐饮日常词；美国中餐馆菜单和美食节目里高频出现。"
-        },
+        "translation": "北京烤鸭",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国中餐馆菜单上 Peking Duck 是固定菜名拼法。",
+          "status": "american",
+          "explanation": "Yes — 'Peking duck' is the name on essentially every American Chinese restaurant menu; Americans almost never say 'Beijing duck' even though the city is now called Beijing.",
           "evidence": [
-            "美国中餐馆菜单保留 Peking Duck 拼法",
-            "美食节目介绍北京菜必提 Peking Duck"
+            "Chinese restaurants across the US list it as 'Peking duck', often 'served with pancakes, scallions and hoisin sauce'.",
+            "The old spelling 'Peking' survives in fixed names like this one, while news uses 'Beijing' for the city.",
+            "Usually written 'Peking duck' with a lowercase 'duck' in American style."
           ]
         },
+        "terms": [
+          {
+            "term": "Peking Duck",
+            "chinese": "北京烤鸭",
+            "ipa": "/ˌpikɪŋ ˈdʌk/",
+            "originalMeaning": "A Beijing dish of whole duck roasted until the skin is thin and crisp, carved into slices and eaten wrapped in thin pancakes with scallions, cucumber and sweet bean or hoisin sauce.",
+            "synonyms": [
+              "Beijing roast duck"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You have to order the Peking duck a day ahead at that place in Flushing.",
+              "The chef carved the Peking duck at our table and showed us how to roll the pancakes."
+            ],
+            "historicalEvolution": "'Peking' is an older Western spelling of Beijing, based on earlier romanizations; the dish name entered English in the early twentieth century. When pinyin 'Beijing' replaced 'Peking' in the 1970s and 80s, the dish kept its old name."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpi ˌkɪŋ ˌdʌk",
-          "fastIpa": "ˈpiˌkɪŋ ˌdʌk",
-          "notes": "Peking 读 /ˈpi kɪŋ/，重音在第一音节；duck 是短促的 /dʌk/。"
+          "slowIpa": "/ˌpi.kɪŋ | ˈdʌk/",
+          "fastIpa": "/ˌpikɪŋ ˈdʌk/",
+          "carefulSpeakerGuide": "PEE-king DUCK, with the strongest stress on DUCK. 'Peking' is pronounced like English 'peeking', not like 'Beijing'. 'Duck' has the short 'uh' vowel and a released k.",
+          "fastSpeechFeatures": [
+            "The -ng of 'Peking' runs straight into the d of 'duck' with no pause.",
+            "The final k of 'duck' is often unreleased before a following word: 'Peking duck pancakes'."
+          ],
+          "intonationAndChunking": "Peking DUCK↘, falling on DUCK. In 'the Peking duck special' the main stress shifts to SPEcial.",
+          "keyDifference": "Say 'duck' with the short 'uh' vowel /ʌ/, not 'dark' or 'dock', and stress DUCK rather than 'Peking'."
         },
-        "usageNotes": "海报中间一行 [běi jīng kǎo yā] 是中文拼音，不是英文发音；英文读作 ˈpiˌkɪŋ ˌdʌk。⚠️ 城市名现在拼 Beijing，但菜名仍用老拼法 Peking Duck，别改成 Beijing Duck（虽能懂，但不地道）。"
+        "grammar": {
+          "structure": "Noun phrase used as a dish name (uncountable or countable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "Peking Duck",
+              "explanation": "Uncountable when it means the food ('We had Peking duck'); countable for a whole bird ordered ('We ordered a Peking duck' / 'two Peking ducks'). Plural is 'ducks'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a busy Chinese restaurant, a chef in a white jacket slices a glossy mahogany roast duck on a cart beside a table of diners holding thin pancakes, with plates of scallions and dark sauce; medium shot, warm overhead restaurant lighting. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌpikɪŋ ˈdʌk/"
       }
     },
     {
       "id": "04",
       "word": "martial arts",
       "chinese": "武术",
-      "ipa": "ˈmɑrʃəl ˌɑrts",
+      "ipa": "/ˌmɑrʃəˈlɑrts/",
       "image": "vocab/chinese-cultural-treasures/04.webp",
       "analysis": {
-        "sense": "Fighting systems and disciplines, such as kung fu, karate, and judo, practiced for self-defense, sport, and self-cultivation.",
-        "definition": "Traditional systems of combat and physical discipline, including kung fu, karate, judo, and taekwondo, practiced for self-defense, competition, fitness, and character training.",
-        "examples": [
-          "The kids take martial arts classes twice a week.",
-          "Martial arts taught him patience as much as strength."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "martial",
-            "pos": "adjective",
-            "chinese": "军事的；尚武的"
-          },
-          {
-            "word": "art",
-            "pos": "noun",
-            "chinese": "艺术；技艺"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "martial 源自拉丁语 Mars（战神马尔斯），字面『战神的技艺』；这个词组在英语里泛指各国武术，不专指中国武术。",
-        "mnemonic": "martial 来自战神 Mars：战神的技艺，就是武术。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'martial arts' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性通用词；学校、健身房、影视话题里都自然，单复数同形。"
-        },
+        "translation": "武术",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国社区中心 martial arts classes 是固定课程名。",
+          "status": "american",
+          "explanation": "Yes — 'martial arts' is the everyday American term for kung fu, karate, taekwondo, judo and similar systems; strip-mall 'martial arts studios' and 'martial arts movies' are common phrases.",
           "evidence": [
-            "美国健身房和社区中心开 martial arts 课",
-            "影视分类里 martial arts movies 是固定类目"
+            "Storefronts across the US say 'Martial Arts' or 'Karate & Martial Arts' for kids' and adults' classes.",
+            "'Mixed martial arts' (MMA) is a major American spectator sport.",
+            "Usually plural in general use; 'a martial art' refers to one system."
           ]
         },
+        "terms": [
+          {
+            "term": "martial arts",
+            "chinese": "武术",
+            "ipa": "/ˌmɑrʃəl ˈɑrts/",
+            "originalMeaning": "Traditional systems of combat and physical training, such as kung fu, karate and judo, practiced for self-defense, sport, fitness and discipline.",
+            "synonyms": [
+              "fighting arts",
+              "combat sports",
+              "self-defense"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We signed our son up for martial arts to help him build focus and confidence.",
+              "She grew up watching Jackie Chan's martial arts movies with her dad."
+            ],
+            "historicalEvolution": "'Martial' comes from Latin 'martialis' (of Mars, the god of war). 'Martial arts' once meant the arts of war generally; from the 1930s it came to refer mainly to East Asian fighting systems, a sense boosted by kung fu films in the 1970s."
+          },
+          {
+            "term": "martial artist",
+            "chinese": "武术家；习武者",
+            "ipa": "/ˌmɑrʃəl ˈɑrtɪst/",
+            "originalMeaning": "A person trained in or practicing one or more martial arts, from hobbyist to master.",
+            "synonyms": [
+              "fighter",
+              "practitioner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bruce Lee is still the most famous martial artist in American pop culture.",
+              "My neighbor is a martial artist who teaches self-defense on weekends."
+            ],
+            "historicalEvolution": "Formed in the mid-twentieth century on the pattern of 'artist', once 'martial arts' had come to mean East Asian fighting systems."
+          },
+          {
+            "term": "mixed martial arts",
+            "chinese": "综合格斗",
+            "ipa": "/ˌmɪkst ˌmɑrʃəl ˈɑrts/",
+            "originalMeaning": "A full-contact combat sport that combines striking and grappling techniques from boxing, wrestling, jiu-jitsu and other styles; abbreviated MMA.",
+            "synonyms": [
+              "MMA",
+              "cage fighting"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He trains in mixed martial arts and hopes to fight professionally someday.",
+              "Mixed martial arts has gone from a fringe sport to prime-time television."
+            ],
+            "historicalEvolution": "The name took hold in the 1990s, as the sport grew out of early UFC events in the US, and became standard as the sport was regulated in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɑr ʃəl ˌɑrts",
-          "fastIpa": "ˈmɑrʃəl ˌɑrts",
-          "notes": "martial 读 /ˈmɑrʃəl/，-tial 读 /ʃəl/；arts 词尾 ts 连读收尾。"
+          "slowIpa": "/ˌmɑr.ʃəl | ˈɑrts/",
+          "fastIpa": "/ˌmɑrʃəˈlɑrts/",
+          "carefulSpeakerGuide": "MAR-shul ARTS, with the main stress on ARTS. 'Martial' sounds exactly like 'marshal': two syllables, the second a weak 'shul'. Both words have a strong American r.",
+          "fastSpeechFeatures": [
+            "The l of 'martial' links into the vowel of 'arts': 'mar-shuh-LARTS'.",
+            "The cluster /rts/ at the end is kept; don't drop the t."
+          ],
+          "intonationAndChunking": "martial ARTS↘. In 'a martial arts STUdio' or 'martial arts MOVies' the main stress moves to the following noun.",
+          "keyDifference": "Say 'martial' as two syllables, MAR-shul, not 'mar-tee-al', and keep the r-colored vowels in both words."
         },
-        "usageNotes": "海报中间一行 [wǔ shù] 是中文拼音，不是英文发音；英文读作 ˈmɑrʃəl ˌɑrts。martial arts 泛指各国武术，中国武术常具体说 kung fu 或 Chinese martial arts。"
+        "grammar": {
+          "structure": "Plural compound noun",
+          "points": [
+            {
+              "label": "Plural noun",
+              "excerpt": "martial arts",
+              "explanation": "Plural for the field ('She does martial arts'), takes a plural verb when it means the systems ('Martial arts are popular'); singular 'a martial art' for one system. Works as a modifier without -s change: 'a martial arts school'. Adjective 'martial' alone means military: 'martial law'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright suburban martial arts studio with padded mats, a row of children in white uniforms and colored belts throw a front punch in unison while an instructor watches; wide shot, even overhead daylight from tall windows. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌmɑrʃəˈlɑrts/"
       }
     },
     {
       "id": "05",
       "word": "Kung Fu",
       "chinese": "功夫",
-      "ipa": "ˈkʌŋ ˌfu",
+      "ipa": "/ˌkʌŋˈfu/",
       "image": "vocab/chinese-cultural-treasures/05.webp",
       "analysis": {
-        "sense": "Chinese martial arts, and by extension any skill achieved through long, disciplined practice.",
-        "definition": "Chinese martial arts in their many styles, from Shaolin forms to Wing Chun; in Chinese the word also means skill earned through sustained effort, a sense English sometimes borrows.",
-        "examples": [
-          "He has practiced Kung Fu since he was six.",
-          "The movie's Kung Fu scenes were choreographed by a master."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "kung fu movie",
-            "pos": "noun",
-            "chinese": "功夫电影"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "Kung Fu 源自粤语 gung fu（功夫），经港台功夫电影传入英语并风靡全球；汉语里『功夫』本指造诣与本领，英文主要取武术义。",
-        "mnemonic": "Kung Fu 来自粤语 gung fu：功夫电影把它带向了全世界。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'Kung Fu' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；电影、健身、儿童兴趣班话题里都常见，美国人几乎人人会说。"
-        },
+        "translation": "功夫；中国武术",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国影视和健身行业 Kung Fu 是固定词。",
+          "status": "american",
+          "explanation": "Yes — 'kung fu' is the common American word for Chinese martial arts, familiar from movies and TV; it is normally written lowercase, and it rarely carries the Chinese sense of 'skill from long practice'.",
           "evidence": [
-            "美国影院分类 Kung Fu movies",
-            "儿童兴趣班常开 Kung Fu classes"
+            "Familiar through 'kung fu movies', the 1970s TV series 'Kung Fu' and 'Kung Fu Panda'.",
+            "Dictionaries list it lowercase ('kung fu'); capitals appear mainly in titles and branding.",
+            "The broader Chinese sense of hard-won skill is rare in English; Americans would say 'skill' or 'mastery'."
           ]
         },
+        "terms": [
+          {
+            "term": "Kung Fu",
+            "chinese": "功夫",
+            "ipa": "/ˌkʌŋ ˈfu/",
+            "originalMeaning": "Any of the many styles of Chinese martial arts, such as Shaolin or Wing Chun, combining strikes, kicks, stances and forms.",
+            "synonyms": [
+              "Chinese martial arts",
+              "wushu"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He's been studying kung fu since high school and still practices forms every morning.",
+              "Our kids watched an old kung fu movie and spent the afternoon kicking the couch cushions."
+            ],
+            "historicalEvolution": "Borrowed from Cantonese 'gung fu', which in Chinese means effort, skill or work done over time. It entered English in the 1960s and spread widely through Bruce Lee's films and the 1970s 'kung fu craze'."
+          },
+          {
+            "term": "kung fu movie",
+            "chinese": "功夫片",
+            "ipa": "/ˌkʌŋ ˈfu ˌmuvi/",
+            "originalMeaning": "A film, especially from Hong Kong, built around kung fu fighting and choreographed action scenes.",
+            "synonyms": [
+              "martial arts movie",
+              "kung fu flick"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Friday night is kung fu movie night at the old theater downtown.",
+              "Quentin Tarantino has said that kung fu movies shaped his love of action scenes."
+            ],
+            "historicalEvolution": "Used in American English since the early 1970s, when Hong Kong martial arts films were imported and dubbed for US theaters."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʌŋ ˌfu",
-          "fastIpa": "ˈkʌŋ ˌfu",
-          "notes": "两个音节，kung 读 /kʌŋ/，fu 读 /fu/；别按拼音读成『工夫』的声调版。"
+          "slowIpa": "/ˌkʌŋ | ˈfu/",
+          "fastIpa": "/ˌkʌŋˈfu/",
+          "carefulSpeakerGuide": "kung FOO, with the stress on the second word. Most Americans say 'kung' with the short 'uh' of 'sung'; some say it with the 'oo' of 'book'. 'Fu' is a long 'oo'.",
+          "fastSpeechFeatures": [
+            "The -ng of 'kung' runs directly into the f with no vowel in between.",
+            "In 'kung fu movie' the stress on 'fu' weakens slightly and MOVie takes the main stress."
+          ],
+          "intonationAndChunking": "kung FU↘ on its own; 'a kung fu MOVie', 'kung fu CLASSes'.",
+          "keyDifference": "Use the English 'uh' sound for 'kung' (rhymes with 'sung') and stress FU, rather than the Mandarin 'gōngfu' with first-syllable prominence."
         },
-        "usageNotes": "海报中间一行 [gōng fu] 是中文拼音，不是英文发音；英文读作 ˈkʌŋ ˌfu。⚠️ 汉语『功夫』还指本领造诣，英文 Kung Fu 主要指中国武术。"
+        "grammar": {
+          "structure": "Uncountable noun (also used as a modifier)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "Kung Fu",
+              "explanation": "No plural and no article: 'He does kung fu', not 'a kung fu'. Usually written lowercase in running text. Works as a modifier: 'kung fu master', 'kung fu class'. The verb is 'do', 'study' or 'practice' kung fu."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a city park at dawn, a man in loose black training clothes holds a low horse stance with one palm thrust forward while two students copy him; medium-wide shot, soft golden morning light through trees. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌkʌŋˈfu/"
       }
     },
     {
       "id": "06",
       "word": "acupuncture",
       "chinese": "针灸",
-      "ipa": "ˈækjəˌpʌŋktʃɚ",
+      "ipa": "/ˈækjəpʌŋktʃɚ/",
       "image": "vocab/chinese-cultural-treasures/06.webp",
       "analysis": {
-        "sense": "A traditional Chinese medical practice of inserting fine needles into specific points on the body to relieve pain and treat illness.",
-        "definition": "A practice from traditional Chinese medicine in which very thin needles are inserted at specific points on the body, used especially for pain relief and widely offered in clinics alongside conventional care.",
-        "examples": [
-          "She tried acupuncture for her back pain.",
-          "The clinic offers acupuncture and physical therapy."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "acupuncturist",
-            "pos": "noun",
-            "chinese": "针灸师"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 acus（针）+ punctura（刺），17 世纪荷兰医生把针灸介绍到欧洲时造的词，字面就是『针刺』；灸法在英文里另说 moxibustion。",
-        "mnemonic": "acu- 是针，puncture 是刺：针刺疗法，就是针灸。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'acupuncture' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗专业词但大众熟悉；美国保险、诊所、疼痛管理话题里常见。"
-        },
+        "translation": "针灸",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国多州有 licensed acupuncturist 执照制度。",
+          "status": "american",
+          "explanation": "Yes — 'acupuncture' is the normal American word, used by clinics, insurers and doctors; note that it covers only the needling, while the Chinese term also includes moxibustion (burning herbs near the skin).",
           "evidence": [
-            "美国诊所招牌常写 Acupuncture & Wellness",
-            "保险计划常覆盖 acupuncture visits"
+            "Many US health plans and the VA list 'acupuncture' as a covered treatment, often for back pain.",
+            "Practitioners are 'licensed acupuncturists' (L.Ac.) in most states.",
+            "Americans say 'get acupuncture' or 'go for acupuncture'; 'moxibustion' is a separate, little-known term."
           ]
         },
+        "terms": [
+          {
+            "term": "acupuncture",
+            "chinese": "针灸；针刺疗法",
+            "ipa": "/ˈækjəˌpʌŋktʃɚ/",
+            "originalMeaning": "A treatment from traditional Chinese medicine in which very thin needles are inserted into specific points on the body, used especially to relieve pain.",
+            "synonyms": [
+              "needle therapy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My physical therapist suggested acupuncture for my lower back pain.",
+              "She was nervous about the needles, but she said the acupuncture didn't hurt at all."
+            ],
+            "historicalEvolution": "Coined in Latin as 'acupunctura' by European physicians in the late 1600s, from Latin 'acus' (needle) and 'punctura' (pricking). It became widely known in the US after reports from President Nixon's 1972 trip to China."
+          },
+          {
+            "term": "acupuncturist",
+            "chinese": "针灸师",
+            "ipa": "/ˈækjəˌpʌŋktʃɚɪst/",
+            "originalMeaning": "A person trained and usually licensed to perform acupuncture.",
+            "synonyms": [
+              "licensed acupuncturist",
+              "L.Ac."
+            ],
+            "antonyms": [],
+            "examples": [
+              "The acupuncturist asked about my sleep and diet before she started.",
+              "Check that your acupuncturist is licensed in your state."
+            ],
+            "historicalEvolution": "Formed in English from 'acupuncture' plus the agent suffix '-ist', recorded from the nineteenth century and common since the 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæ kjə ˌpʌŋk tʃɚ",
-          "fastIpa": "ˈækjəˌpʌŋktʃɚ",
-          "notes": "四个音节，重音在第一音节，puncture 部分带次重音；-ture 读 /tʃɚ/。"
+          "slowIpa": "/ˈæk.jə.ˌpʌŋk.tʃɚ/",
+          "fastIpa": "/ˈækjəpʌŋktʃɚ/",
+          "carefulSpeakerGuide": "AK-yuh-punk-cher: main stress on the first syllable with the flat American 'a' of 'cat', secondary stress on PUNK. The ending '-ture' is 'cher' with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The k in the middle cluster /ŋktʃ/ is often barely released: 'AK-yuh-pung-cher'.",
+            "The '-ture' ending is a single r-colored syllable /tʃɚ/."
+          ],
+          "intonationAndChunking": "ACupuncture↘, falling from the first syllable. In 'get acuPUNCture' some speakers lift the secondary stress, but the main stress stays on AC.",
+          "keyDifference": "Put the main stress on the first syllable with /æ/, and end in a short r-colored 'cher', not 'chu-ruh'."
         },
-        "usageNotes": "海报中间一行 [zhēn jiǔ] 是中文拼音，不是英文发音；英文读作 ˈækjəˌpʌŋktʃɚ。⚠️ acupuncture 严格说只指针刺，艾灸是 moxibustion，合称针灸时英文常仍用 acupuncture 概括。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "acupuncture",
+              "explanation": "No plural: 'She gets acupuncture', 'an acupuncture session' (for one visit), not 'an acupuncture'. Common verbs: get, have, try, go for. Word family: acupuncturist (person), acupoint or acupuncture point."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman lies face down on a treatment table in a calm clinic while an acupuncturist in a white coat places fine needles along her upper back; medium shot, soft diffuse light from a window, plants in the background. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈækjəpʌŋktʃɚ/"
       }
     },
     {
       "id": "07",
       "word": "Tai Chi",
       "chinese": "太极",
-      "ipa": "ˈtaɪ ˌtʃi",
+      "ipa": "/ˌtaɪˈtʃi/",
       "image": "vocab/chinese-cultural-treasures/07.webp",
       "analysis": {
-        "sense": "A Chinese martial art practiced as slow, flowing movements for health, balance, and meditation.",
-        "definition": "A Chinese internal martial art consisting of slow, continuous, flowing movements, widely practiced in parks and studios for balance, flexibility, stress relief, and fall prevention.",
-        "examples": [
-          "Seniors practice Tai Chi in the park every morning.",
-          "Tai Chi improved her balance and posture."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "tai chi chuan",
-            "pos": "noun",
-            "chinese": "太极拳（全称转写）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "Tai Chi 是『太极』的旧式转写（威妥玛式），经 20 世纪健康与武术传播进入英语；全称太极拳转写为 tai chi chuan，日常只说 Tai Chi。",
-        "mnemonic": "Tai Chi 是拼音老转写：公园里慢慢推手的就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'Tai Chi' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "健康与健身语境词；美国社区中心、医院康复课程里常见。"
-        },
+        "translation": "太极拳",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国医院和社区中心 Tai Chi classes 是固定课程。",
+          "status": "american",
+          "explanation": "Yes — 'tai chi' is the usual American name, offered at gyms, senior centers and parks; it is normally written lowercase and treated as exercise as much as a martial art.",
           "evidence": [
-            "美国社区中心开 Tai Chi for seniors",
-            "健康杂志常推荐 Tai Chi 改善平衡"
+            "US senior centers and hospitals run 'tai chi for balance' or 'tai chi for arthritis' classes.",
+            "Dictionaries spell it 'tai chi'; the longer 'tai chi chuan' appears mainly among practitioners.",
+            "Americans say 'do tai chi' or 'practice tai chi'."
           ]
         },
+        "terms": [
+          {
+            "term": "Tai Chi",
+            "chinese": "太极拳",
+            "ipa": "/ˌtaɪ ˈtʃi/",
+            "originalMeaning": "A Chinese martial art practiced as a sequence of slow, continuous, flowing movements, mainly for balance, relaxation and health.",
+            "synonyms": [
+              "tai chi chuan",
+              "taiji"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My parents do tai chi in the park every morning before breakfast.",
+              "The hospital offers a free tai chi class to help older patients prevent falls."
+            ],
+            "historicalEvolution": "Shortened from 'tai chi chuan', an older Wade-Giles romanization of Chinese 'taijiquan' (supreme ultimate fist). The term appeared in English in the mid-twentieth century and became common as the practice spread in the US from the 1960s."
+          },
+          {
+            "term": "do tai chi",
+            "chinese": "打太极拳",
+            "ipa": "/ˌdu ˌtaɪ ˈtʃi/",
+            "originalMeaning": "To practice tai chi; the everyday American verb phrase for it.",
+            "synonyms": [
+              "practice tai chi"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A group of retirees does tai chi by the lake on Saturday mornings.",
+              "I started doing tai chi after my knee surgery because it was gentle on my joints."
+            ],
+            "historicalEvolution": "Follows the general English pattern 'do yoga', 'do karate', which uses 'do' for exercise disciplines."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtaɪ ˌtʃi",
-          "fastIpa": "ˈtaɪ ˌtʃi",
-          "notes": "Tai 读 /taɪ/，Chi 读 /tʃi/；别按拼音声调读，也别读成『太鸡』。"
+          "slowIpa": "/ˌtaɪ | ˈtʃi/",
+          "fastIpa": "/ˌtaɪˈtʃi/",
+          "carefulSpeakerGuide": "tie CHEE, with the stress on CHEE. 'Tai' rhymes with 'tie', and 'chi' is 'chee' with the English ch sound, not 'chai'.",
+          "fastSpeechFeatures": [
+            "The two syllables run together as one word: /ˌtaɪˈtʃi/.",
+            "In 'tai chi class' the stress on 'chi' weakens and CLASS gets the main stress."
+          ],
+          "intonationAndChunking": "tai CHI↘ alone; 'a tai chi CLASS', 'do tai CHI in the PARK'.",
+          "keyDifference": "Say 'chi' as English 'chee' /tʃi/ with stress on it, not with the Mandarin 'j' sound of 'taiji'."
         },
-        "usageNotes": "海报中间一行 [tài jí] 是中文拼音，不是英文发音；英文读作 ˈtaɪ ˌtʃi。指太极拳这项运动时英文就说 Tai Chi。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "Tai Chi",
+              "explanation": "No article or plural: 'She does tai chi', not 'a tai chi'. Usually lowercase in running text. Modifier use: 'tai chi class', 'tai chi master'. Verbs: do, practice, take up, learn."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a group of older adults in loose clothing move in unison through a slow tai chi form on a grassy park lawn, arms raised gently; wide shot, soft early-morning light and light mist. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌtaɪˈtʃi/"
       }
     },
     {
       "id": "08",
       "word": "mooncake",
       "chinese": "月饼",
-      "ipa": "ˈmunˌkeɪk",
+      "ipa": "/ˈmuŋkeɪk/",
       "image": "vocab/chinese-cultural-treasures/08.webp",
       "analysis": {
-        "sense": "A round pastry eaten during the Mid-Autumn Festival, filled with lotus seed paste, red bean, or salted egg yolk.",
-        "definition": "A dense, round pastry with a patterned crust and rich filling such as lotus seed paste or red bean, traditionally shared during the Mid-Autumn Festival, often with a salted egg yolk center symbolizing the full moon.",
-        "examples": [
-          "We shared a mooncake with salted egg yolk.",
-          "Mooncakes filled the bakery shelves before the festival."
-        ],
-        "forms": [
-          "mooncakes"
-        ],
-        "wordFamily": [
-          {
-            "word": "moon",
-            "pos": "noun",
-            "chinese": "月亮"
-          },
-          {
-            "word": "cake",
-            "pos": "noun",
-            "chinese": "蛋糕；饼"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "moon（月亮）+ cake（饼）的直译复合词，随华人移民和中秋文化进入英语；圆形象征满月与团圆，是词义的核心画面。",
-        "mnemonic": "moon（月亮）+ cake（饼）：圆圆的月亮饼，就是月饼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'mooncake' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "节日餐饮词；美国亚裔超市和中秋话题里高频，英文媒体介绍中秋必提。"
-        },
+        "translation": "月饼",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国亚裔超市中秋季 mooncakes 整排上架。",
+          "status": "american",
+          "explanation": "Yes — 'mooncake' (also spelled 'moon cake') is what Americans call this pastry, in Asian bakeries, supermarkets and food writing around the Mid-Autumn Festival.",
           "evidence": [
-            "美国亚裔超市中秋卖 mooncakes 礼盒",
-            "英文媒体中秋报道必提 mooncakes"
+            "Asian supermarket chains in the US advertise 'mooncakes' every September.",
+            "Both 'mooncake' and 'moon cake' appear in American publications; the closed form is increasingly common.",
+            "The holiday is usually named 'Mid-Autumn Festival' or 'Moon Festival' in American English."
           ]
         },
+        "terms": [
+          {
+            "term": "mooncake",
+            "chinese": "月饼",
+            "ipa": "/ˈmunˌkeɪk/",
+            "originalMeaning": "A round or square Chinese pastry with a thin, patterned crust and a dense filling such as lotus seed paste or red bean, often with salted egg yolk, eaten and given at the Mid-Autumn Festival.",
+            "synonyms": [
+              "moon cake"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My coworker brought a tin of mooncakes to the office and cut them into small wedges for everyone.",
+              "The bakery sells out of lotus-paste mooncakes the week before the festival."
+            ],
+            "historicalEvolution": "A direct English translation of Chinese 'yuebing' (moon cake), named for the full moon of the Mid-Autumn Festival. Recorded in English from the nineteenth century, with the one-word spelling becoming common recently."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmun ˌkeɪk",
-          "fastIpa": "ˈmunˌkeɪk",
-          "notes": "两个音节，重音在 moon，cake 带次重音；moon 的 oo 读长音 /u/。"
+          "slowIpa": "/ˈmun.ˌkeɪk/",
+          "fastIpa": "/ˈmuŋkeɪk/",
+          "carefulSpeakerGuide": "MOON-cake, main stress on MOON, like 'cupcake'. 'Moon' has a long 'oo'; 'cake' has the 'ay' glide and a final k that must be heard.",
+          "fastSpeechFeatures": [
+            "The n of 'moon' often assimilates to /ŋ/ before the k: /ˈmuŋkeɪk/.",
+            "In the plural, 'mooncakes' ends in a clear /ks/."
+          ],
+          "intonationAndChunking": "MOONcake↘ as one compound; in 'a box of MOONcakes' the main stress stays on MOON.",
+          "keyDifference": "Stress MOON, not 'cake', and pronounce the final k clearly."
         },
-        "usageNotes": "海报中间一行 [yuè bǐng] 是中文拼音，不是英文发音；英文读作 ˈmunˌkeɪk。月饼常切成小块分食，英文说 share a mooncake。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mooncake",
+              "explanation": "Countable: 'a mooncake', 'a box of mooncakes'. Also written as two words, 'moon cake'. Fillings are described with a modifier: 'a red bean mooncake', 'lotus seed mooncakes with egg yolk'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photo: a golden mooncake with a molded floral crust sits on a small plate, one wedge cut away to show dark lotus paste around a bright salted egg yolk, a cup of tea beside it; warm evening lamplight, shallow depth of field. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmuŋkeɪk/"
       }
     },
     {
       "id": "09",
       "word": "calligraphy",
       "chinese": "书法",
-      "ipa": "kəˈlɪɡrəfi",
+      "ipa": "/kəˈlɪɡrəfi/",
       "image": "vocab/chinese-cultural-treasures/09.webp",
       "analysis": {
-        "sense": "The art of beautiful handwriting, in Chinese tradition done with a brush and ink.",
-        "definition": "The art of decorative handwriting; in the Chinese tradition it is practiced with a brush and ink on paper or silk and is regarded as a major art form alongside painting.",
-        "examples": [
-          "She studied calligraphy with a brush and inkstone.",
-          "His calligraphy hangs in the hallway."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "calligrapher",
-            "pos": "noun",
-            "chinese": "书法家"
-          },
-          {
-            "word": "calligraphic",
-            "pos": "adjective",
-            "chinese": "书法的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自希腊语 kallos（美）+ graphein（写），字面『美的书写』；英语里泛指各国书法艺术，中国书法常具体说 Chinese calligraphy。",
-        "mnemonic": "calli- 是美，-graphy 是书写：美的书写，就是书法。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'calligraphy' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "文化艺术语境词；博物馆、课程、婚礼请柬话题里都自然。"
-        },
+        "translation": "书法",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国博物馆和大学课程 Chinese calligraphy 是固定说法。",
+          "explanation": "Yes — 'calligraphy' is the standard word in American and British English for artistic handwriting, whether with a brush (Chinese, Japanese) or a pen (Western lettering).",
           "evidence": [
-            "美国博物馆开 Chinese calligraphy 展",
-            "婚礼行业 calligraphy 是请柬手写服务名"
+            "Used in American museums ('Chinese calligraphy') and in craft stores' 'calligraphy pens' and 'calligraphy kits'.",
+            "Americans also use 'hand lettering' for modern decorative writing, but 'calligraphy' covers the traditional art.",
+            "No difference between American and British usage."
           ]
         },
+        "terms": [
+          {
+            "term": "calligraphy",
+            "chinese": "书法",
+            "ipa": "/kəˈlɪɡrəfi/",
+            "originalMeaning": "The art of producing beautiful, expressive handwriting; in the Chinese tradition, writing characters with a brush and ink as a major art form.",
+            "synonyms": [
+              "penmanship",
+              "lettering"
+            ],
+            "antonyms": [
+              "scrawl",
+              "chicken scratch"
+            ],
+            "examples": [
+              "Her wedding invitations were addressed by hand in elegant calligraphy.",
+              "He practices Chinese calligraphy every evening to relax after work."
+            ],
+            "historicalEvolution": "From Greek 'kalligraphia', from 'kallos' (beauty) and 'graphein' (to write), through French. Recorded in English from the early 1600s."
+          },
+          {
+            "term": "calligrapher",
+            "chinese": "书法家",
+            "ipa": "/kəˈlɪɡrəfɚ/",
+            "originalMeaning": "A person skilled in calligraphy, either as an artist or as a professional who hand-letters documents and invitations.",
+            "synonyms": [
+              "lettering artist",
+              "scribe"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We hired a calligrapher to write the guests' names on the place cards.",
+              "Wang Xizhi is often called the greatest calligrapher in Chinese history."
+            ],
+            "historicalEvolution": "Formed in English from 'calligraphy' with the agent suffix '-er', recorded from the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kə ˈlɪ ɡrə fi",
-          "fastIpa": "kəˈlɪɡrəfi",
-          "notes": "四个音节，重音在第二音节 /lɪ/；首音节弱读 /kə/，别读成『卡利格拉菲』。"
+          "slowIpa": "/kə.ˈlɪ.ɡrə.fi/",
+          "fastIpa": "/kəˈlɪɡrəfi/",
+          "carefulSpeakerGuide": "kuh-LIG-ruh-fee: four syllables with the stress on the second. The first and third vowels are weak schwas; the g and r form a cluster 'gr'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a quick /kə/.",
+            "Stress stays on LIG in 'calligrapher' too: /kəˈlɪɡrəfɚ/."
+          ],
+          "intonationAndChunking": "caLLIGraphy↘; in 'Chinese caLLIGraphy' the main stress stays on LIG.",
+          "keyDifference": "Stress the second syllable, LIG, and reduce the others; don't say 'CA-li-gra-phy' with even weight."
         },
-        "usageNotes": "海报中间一行 [shū fǎ] 是中文拼音，不是英文发音；英文读作 kəˈlɪɡrəfi。特指中国书法时说 Chinese calligraphy。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "calligraphy",
+              "explanation": "Used without 'a' or plural for the art: 'She studies calligraphy'. For a single piece, say 'a piece of calligraphy' or 'a calligraphy scroll'. Word family: calligrapher (person), calligraphic (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: from above at an angle, a calligrapher's hand holds an upright brush over a sheet of rice paper weighted with a wooden bar, a stone inkstone and brushes beside it; medium close-up, soft natural window light. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəˈlɪɡrəfi/"
       }
     },
     {
       "id": "10",
       "word": "dumpling",
       "chinese": "饺子",
-      "ipa": "ˈdʌmplɪŋ",
+      "ipa": "/ˈdʌmplɪŋ/",
       "image": "vocab/chinese-cultural-treasures/10.webp",
       "analysis": {
-        "sense": "A small piece of dough wrapped around a filling of meat or vegetables, boiled, steamed, or fried.",
-        "definition": "A small dough parcel filled with meat, vegetables, or both, then boiled, steamed, or pan-fried; a staple of Chinese home cooking.",
-        "examples": [
-          "We made pork dumplings from scratch on Sunday.",
-          "The dumplings at that little shop sell out by noon."
-        ],
-        "forms": [
-          "dumplings"
-        ],
-        "wordFamily": [
-          {
-            "word": "dumpling wrapper",
-            "pos": "noun",
-            "chinese": "饺子皮"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "dumpling 约在 1600 年前后出现，可能由方言词 dump（矮墩墩的一块）加指小后缀 -ling 构成——字面就是『小墩子』，正合饺子圆滚滚的样子。",
-        "mnemonic": "dumpling 是个『小墩子』（dump + ling）：圆滚滚一小只，就是饺子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'dumpling' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；饺子论盘吃，菜单和口语里复数 dumplings 更常见，单个是 a dumpling。"
-        },
+        "translation": "饺子",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；在美国，dumplings 默认常被理解为中式饺子或鸡肉面团汤里的面疙瘩，靠语境区分。",
+          "status": "american",
+          "explanation": "Yes — Americans call jiaozi 'dumplings'; menus also say 'potstickers' for the pan-fried kind. Note that 'dumpling' is broader in English and can also mean a soft dough ball in stew, as in 'chicken and dumplings'.",
           "evidence": [
-            "美国中餐馆菜单上的 pork dumplings",
-            "南方菜 chicken and dumplings 是面疙瘩版"
+            "American Chinese menus list 'pork dumplings', 'steamed dumplings' and 'potstickers'; 'jiaozi' itself is rarely used.",
+            "'Chicken and dumplings', a Southern comfort food, uses 'dumpling' for unfilled dough.",
+            "'Soup dumplings' is the usual American name for xiaolongbao."
           ]
         },
+        "terms": [
+          {
+            "term": "dumpling",
+            "chinese": "饺子",
+            "ipa": "/ˈdʌmplɪŋ/",
+            "originalMeaning": "A small piece of dough wrapped around a filling of meat, vegetables or both and then boiled, steamed or pan-fried; also, in Western cooking, a ball of dough cooked in broth.",
+            "synonyms": [
+              "jiaozi",
+              "potsticker"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We spent New Year's Eve folding dumplings at my aunt's kitchen table.",
+              "The food court stall sells a dozen frozen pork dumplings for eight dollars."
+            ],
+            "historicalEvolution": "Of uncertain origin; first recorded in English in the early 1600s for small boiled balls of dough, possibly related to 'dump' (lump). It was later extended to filled dumplings from many cuisines, including Chinese jiaozi."
+          },
+          {
+            "term": "soup dumpling",
+            "chinese": "小笼包",
+            "ipa": "/ˈsup ˌdʌmplɪŋ/",
+            "originalMeaning": "A small steamed dumpling filled with meat and hot broth, eaten carefully from a spoon; the American name for xiaolongbao.",
+            "synonyms": [
+              "xiaolongbao"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bite a little hole in the soup dumpling first, or you'll burn your mouth.",
+              "There's always a line for soup dumplings at that place on Saturday mornings."
+            ],
+            "historicalEvolution": "A descriptive English name that became common in US food writing from the 1990s as Shanghai-style restaurants spread."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʌm plɪŋ",
-          "fastIpa": "ˈdʌmplɪŋ",
-          "notes": "重音在第一音节；pl 读 /pl/ 连贯带出，别在中间加元音读成『达姆普林』。"
+          "slowIpa": "/ˈdʌm.plɪŋ/",
+          "fastIpa": "/ˈdʌmplɪŋ/",
+          "carefulSpeakerGuide": "DUMP-ling, two syllables, stress on the first. The vowel is the short 'uh'; keep the m, p and l together in 'mpl' without adding a vowel ('dum-pu-ling').",
+          "fastSpeechFeatures": [
+            "The p is released straight into the l: /mpl/.",
+            "In the plural the final sound is /ŋz/: 'dumplings'."
+          ],
+          "intonationAndChunking": "DUMPling↘; in 'pork DUMPlings' and 'steamed DUMPlings' the main stress stays on DUMP.",
+          "keyDifference": "Don't insert a vowel between p and l: say DUMP-ling, two syllables, not three."
         },
-        "usageNotes": "海报中间一行 [jiǎo zi] 是中文拼音，不是英文发音；英文读作 ˈdʌmplɪŋ。注意美国南方菜 chicken and dumplings 里的 dumplings 是汤面疙瘩，不是中式饺子。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dumpling",
+              "explanation": "Countable and usually plural when talking about food: 'a plate of dumplings', 'I made 50 dumplings'. Common modifiers: steamed, boiled, pan-fried, pork, shrimp, vegetable. Verbs: make, wrap, fold, boil, steam."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family stands around a floured kitchen table folding dumplings by hand, rows of finished pleated dumplings on a tray and a bowl of filling in the middle; medium shot, warm indoor evening light. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʌmplɪŋ/"
       }
     },
     {
       "id": "11",
       "word": "porcelain",
       "chinese": "瓷器",
-      "ipa": "ˈpɔrsəlɪn",
+      "ipa": "/ˈpɔrslən/",
       "image": "vocab/chinese-cultural-treasures/11.webp",
       "analysis": {
-        "sense": "A fine, hard, white ceramic material, and objects made from it, first developed in China.",
-        "definition": "A high-fired, translucent white ceramic ware developed in China and long prized worldwide; the word covers both the material and finished pieces such as vases and tableware.",
-        "examples": [
-          "The vase is made of fine porcelain.",
-          "Porcelain from Jingdezhen is famous worldwide."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [
-          "china"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自意大利语 porcellana，本义是『小母猪』，也指宝贝螺——早期欧洲人觉得瓷器光泽像贝壳内壁；中国瓷器经贸易进入欧洲，china 也成了瓷器的代称。",
-        "mnemonic": "porcelain 名字来自贝壳光泽：中国瓷的温润光，就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'porcelain' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性通用词；餐具、收藏、博物馆语境常见，也可作形容词。"
-        },
+        "translation": "瓷器；瓷",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐具和卫浴行业 porcelain 是标准材料名。",
+          "explanation": "Yes — 'porcelain' is standard for the material and objects; in everyday American speech dishes are often called 'china' ('the good china'), and 'porcelain' is used for vases, collectibles, tiles and bathroom fixtures.",
           "evidence": [
-            "美国卫浴品牌标 porcelain sink",
-            "博物馆展签 porcelain vase 是固定说法"
+            "Museums and auction houses use 'Chinese porcelain' and 'Ming porcelain'.",
+            "At home Americans say 'china' for plates and cups and 'porcelain' for sinks, tubs and floor tile.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "porcelain",
+            "chinese": "瓷器；瓷",
+            "ipa": "/ˈpɔrsələn/",
+            "originalMeaning": "A hard, white, often translucent ceramic made by firing fine clay at very high temperature, and objects such as vases and dishes made from it.",
+            "synonyms": [
+              "china",
+              "fine china",
+              "chinaware"
+            ],
+            "antonyms": [
+              "earthenware",
+              "stoneware"
+            ],
+            "examples": [
+              "The museum's new gallery displays blue-and-white porcelain from the Ming dynasty.",
+              "We replaced the cracked porcelain sink with a new one."
+            ],
+            "historicalEvolution": "From French 'porcelaine', from Italian 'porcellana', the name of a cowrie shell whose glossy surface the ceramic resembled. Europeans used it for Chinese ware from the 1500s; English 'china' for the same goods comes from the country's name."
+          },
+          {
+            "term": "porcelain skin",
+            "chinese": "白瓷般的肌肤",
+            "ipa": "/ˌpɔrsələn ˈskɪn/",
+            "originalMeaning": "Very pale, smooth, flawless skin; a figurative compliment common in beauty writing, from the look of fine white porcelain.",
+            "synonyms": [
+              "flawless skin",
+              "alabaster skin"
+            ],
+            "antonyms": [
+              "ruddy complexion"
+            ],
+            "examples": [
+              "The makeup ad promised porcelain skin in two weeks.",
+              "With her porcelain skin, she has to wear sunscreen even on cloudy days."
+            ],
+            "historicalEvolution": "A figurative use of 'porcelain' as an adjective meaning delicate and pale, found from the nineteenth century and now common in cosmetics marketing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɔr sə lɪn",
-          "fastIpa": "ˈpɔrsəlɪn",
-          "notes": "三个音节，重音在第一音节；中间 -ce- 读 /sə/，别读成『波斯林』。"
+          "slowIpa": "/ˈpɔr.sə.lən/",
+          "fastIpa": "/ˈpɔrslən/",
+          "carefulSpeakerGuide": "PORE-suh-lin, stress on the first syllable, which has a strong American r. The second and third vowels are weak; the ending sounds like 'lin', not 'lain'.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: /ˈpɔrslən/, two syllables.",
+            "The final syllable is a weak /lən/, never a full 'lane'."
+          ],
+          "intonationAndChunking": "PORcelain↘; in 'a PORcelain VASE' the noun takes the final stress.",
+          "keyDifference": "Don't pronounce the spelling 'lain': the last syllable is a weak 'lin' /lən/."
         },
-        "usageNotes": "海报中间一行 [cí qì] 是中文拼音，不是英文发音；英文读作 ˈpɔrsəlɪn。同义词 china 小写时指瓷器，大写 China 是中国。"
+        "grammar": {
+          "structure": "Uncountable noun (also used as a modifier)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "porcelain",
+              "explanation": "Uncountable for the material and for porcelain ware in general: 'a collection of porcelain'. For items, say 'a porcelain vase', 'pieces of porcelain'; 'porcelains' appears only in collectors' writing for kinds or pieces. Used as an adjective: 'porcelain tile', 'porcelain doll'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a museum curator in white cotton gloves lifts a blue-and-white Chinese porcelain vase from a padded table, light glowing through its thin rim; medium close-up, soft gallery spotlights against a dark background. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɔrslən/"
       }
     },
     {
       "id": "12",
       "word": "Spring Festival",
       "chinese": "春节",
-      "ipa": "ˈsprɪŋ ˌfɛstəvəl",
+      "ipa": "/ˌsprɪŋ ˈfɛstəvəl/",
       "image": "vocab/chinese-cultural-treasures/12.webp",
       "analysis": {
-        "sense": "The Chinese New Year holiday marking the start of the lunar new year, celebrated with family reunions, red decorations, and festive food.",
-        "definition": "China's most important traditional holiday, marking the beginning of the lunar new year; families reunite for a reunion dinner, give red envelopes, and celebrate with fireworks and decorations over about two weeks.",
-        "examples": [
-          "She flew home for Spring Festival.",
-          "Spring Festival travel is the largest annual migration in China."
-        ],
-        "forms": [
-          "Spring Festivals"
-        ],
-        "wordFamily": [
-          {
-            "word": "festival",
-            "pos": "noun",
-            "chinese": "节日；庆典"
-          }
-        ],
-        "synonyms": [
-          "Chinese New Year"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "Spring Festival 是『春节』的直译，近几十年在英文报道中越来越常见；英语世界更早、更口语的说法是 Chinese New Year，两者指同一个节日。",
-        "mnemonic": "Spring（春）+ Festival（节日）：春天的节日，就是春节。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'Spring Festival' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性通用词；美国华人社区、学校假期通知、新闻报道里都常见，日常口语也常说 Chinese New Year。"
-        },
+        "translation": "春节",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国英文媒体春节报道 Spring Festival 与 Chinese New Year 并用。",
+          "status": "not_american",
+          "explanation": "No — Americans understand 'Spring Festival', but they almost always call this holiday 'Lunar New Year' or 'Chinese New Year'; 'Spring Festival' is mainly a translation used in China-related news and official contexts.",
           "evidence": [
-            "美国学校假期通知提 Lunar New Year / Spring Festival",
-            "英文新闻春节报道用 Spring Festival"
+            "US schools, cities and retailers announce 'Lunar New Year' celebrations; several states now list Lunar New Year as a school holiday.",
+            "'Chinese New Year' remains very common in conversation, while 'Lunar New Year' is preferred as more inclusive of Korean and Vietnamese traditions.",
+            "'Spring Festival' shows up mostly in reporting on China, such as the 'Spring Festival travel rush'."
           ]
         },
+        "terms": [
+          {
+            "term": "Spring Festival",
+            "chinese": "春节",
+            "ipa": "/ˌsprɪŋ ˈfɛstəvəl/",
+            "originalMeaning": "The Chinese name for Lunar New Year, the start of the traditional lunar calendar, celebrated with family reunion dinners, red envelopes, firecrackers and decorations.",
+            "synonyms": [
+              "Lunar New Year",
+              "Chinese New Year"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Train tickets in China sell out weeks before the Spring Festival.",
+              "She flies home to Chengdu every Spring Festival to see her grandparents."
+            ],
+            "historicalEvolution": "A translation of Chinese 'Chunjie'. The name was officially applied to the lunar new year in the early Republic of China, after the Gregorian New Year was adopted, and English-language Chinese media popularized the translation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsprɪŋ ˌfɛs tə vəl",
-          "fastIpa": "ˈsprɪŋ ˌfɛstəvəl",
-          "notes": "spring 读 /sprɪŋ/，festival 重音在第一音节；整体重音落在 Spring 上。"
+          "slowIpa": "/ˌsprɪŋ | ˈfɛs.tə.vəl/",
+          "fastIpa": "/ˌsprɪŋ ˈfɛstəvəl/",
+          "carefulSpeakerGuide": "spring FES-tuh-vul, main stress on FES. Keep the 'spr' cluster tight with no vowel before or inside it, and end 'festival' with a dark l.",
+          "fastSpeechFeatures": [
+            "'Festival' reduces to three quick syllables, with weak schwas in the last two: /ˈfɛstəvəl/.",
+            "The final l is dark and may sound almost like a vowel: 'FES-tuh-vuhl'."
+          ],
+          "intonationAndChunking": "spring FEStival↘; in 'during the Spring FEStival' the fall comes on FES.",
+          "keyDifference": "Say 'spring' as one syllable with no vowel inserted ('su-pring'), and finish 'festival' with a dark l."
         },
-        "usageNotes": "海报中间一行 [chūn jié] 是中文拼音，不是英文发音；英文读作 ˈsprɪŋ ˌfɛstəvəl。⚠️ 美国口语更常说 Chinese New Year，Spring Festival 是更正式的直译说法，两者同指春节。"
+        "grammar": {
+          "structure": "Proper noun (holiday name)",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Spring Festival",
+              "explanation": "Capitalized and usually used with 'the' ('during the Spring Festival'), though 'over Spring Festival' without the article also occurs. Prepositions: during, over, at; 'for Spring Festival' means for the holiday."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: three generations of a family sit around a crowded round table for a reunion dinner, red lanterns hanging overhead and a child receiving a red envelope from a grandparent; medium-wide shot, warm indoor evening light. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌsprɪŋ ˈfɛstəvəl/"
       }
     },
     {
       "id": "13",
       "word": "jade carving",
       "chinese": "玉雕",
-      "ipa": "ˈdʒeɪd ˌkɑrvɪŋ",
+      "ipa": "/ˈdʒeɪˌkɑrvɪŋ/",
       "image": "vocab/chinese-cultural-treasures/13.webp",
       "analysis": {
-        "sense": "The art of carving jade stone into ornaments, figures, and vessels, a craft with thousands of years of history in China.",
-        "definition": "The traditional craft of shaping hard jade stone into pendants, figures, seals, and vessels; in China jade carving has a history of several thousand years and jade symbolizes virtue and purity.",
-        "examples": [
-          "The museum displayed a jade carving of a dragon.",
-          "Jade carving requires diamond tools and great patience."
-        ],
-        "forms": [
-          "jade carvings"
-        ],
-        "wordFamily": [
-          {
-            "word": "jade",
-            "pos": "noun",
-            "chinese": "玉；翡翠"
-          },
-          {
-            "word": "carve",
-            "pos": "verb",
-            "chinese": "雕刻"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "jade 经法语、西班牙语传入英语，源头是西班牙语 piedra de ijada（腰石），因美洲原住民相信玉能治腰痛；carving 是雕刻，合起来就是玉雕。",
-        "mnemonic": "jade（玉）+ carving（雕刻）：在玉上雕刻，就是玉雕。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'jade carving' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "收藏与博物馆语境的正式用词；日常口语不常用，拍卖和展览说明里常见。"
-        },
+        "translation": "玉雕",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国博物馆亚洲艺术展签 jade carving 是标准译法。",
+          "explanation": "Yes — 'jade carving' is the normal English term for both the craft and a carved jade object, used in museums, auction houses and jewelry stores.",
           "evidence": [
-            "美国博物馆展签常用 jade carving",
-            "拍卖图录 jade carvings 是固定类目"
+            "Museum and auction catalogs list items as 'a jade carving of a horse' or 'carved jade'.",
+            "Jewelry shops more often say 'jade pendant' or 'carved jade' for individual pieces.",
+            "Same in American and British English."
           ]
         },
+        "terms": [
+          {
+            "term": "jade carving",
+            "chinese": "玉雕",
+            "ipa": "/ˈdʒeɪd ˌkɑrvɪŋ/",
+            "originalMeaning": "The craft of grinding and polishing hard jade into ornaments, figures and vessels, or a single object made this way.",
+            "synonyms": [
+              "carved jade",
+              "jade sculpture"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The gift shop sells small jade carvings of the zodiac animals.",
+              "Jade carving takes enormous patience because the stone is too hard to cut with a knife."
+            ],
+            "historicalEvolution": "'Jade' comes from French 'l'ejade', from Spanish 'piedra de ijada' (stone of the flank), because the stone was thought to cure kidney pain; 'carving' is from Old English 'ceorfan'. The compound is the standard name for the Chinese art in Western collecting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒeɪd ˌkɑr vɪŋ",
-          "fastIpa": "ˈdʒeɪd ˌkɑrvɪŋ",
-          "notes": "两个词，重音在 jade，carving 带次重音；jade 的 a 读 /eɪ/。"
+          "slowIpa": "/ˈdʒeɪd | ˌkɑr.vɪŋ/",
+          "fastIpa": "/ˈdʒeɪˌkɑrvɪŋ/",
+          "carefulSpeakerGuide": "JADE car-ving, main stress on JADE. 'Jade' has the 'ay' glide and ends in a d; 'carving' has a strong r and a real v.",
+          "fastSpeechFeatures": [
+            "The d of 'jade' is often unreleased before k: /ˈdʒeɪd̚ˌkɑrvɪŋ/ sounds like 'jay carving' with a brief stop.",
+            "The -ing ending is a clean /ɪŋ/."
+          ],
+          "intonationAndChunking": "JADE carving↘; 'a JADE carving of a HORSE' puts the final stress on HORSE.",
+          "keyDifference": "Don't let 'jade' become 'jay': hold a brief d closure before 'carving', and use v, not w."
         },
-        "usageNotes": "海报中间一行 [yù diāo] 是中文拼音，不是英文发音；英文读作 ˈdʒeɪd ˌkɑrvɪŋ。jade 泛指玉石，翡翠具体说 jadeite。"
+        "grammar": {
+          "structure": "Compound noun (uncountable for the craft; countable for an object)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "jade carving",
+              "explanation": "Uncountable for the craft ('a master of jade carving'); countable for an object ('a jade carving', 'several jade carvings'). The person is a 'jade carver'; the verb phrase is 'carve jade'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photo: a craftsman's hands guide a pale green jade figure against a small spinning grinding wheel, water dripping on the stone, finished carvings on a shelf behind; warm workshop lamp light, shallow depth of field. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒeɪˌkɑrvɪŋ/"
       }
     },
     {
       "id": "14",
       "word": "lion dance",
       "chinese": "舞狮",
-      "ipa": "ˈlaɪən ˌdæns",
+      "ipa": "/ˈlaɪənˌdæns/",
       "image": "vocab/chinese-cultural-treasures/14.webp",
       "analysis": {
-        "sense": "A traditional Chinese performance in which dancers in a lion costume mimic a lion's movements to drum and cymbal music, believed to bring luck.",
-        "definition": "A festive performance, especially at Lunar New Year, in which two dancers operate an elaborate lion costume, leaping and bobbing to drums and cymbals to drive away evil and bring good fortune.",
-        "examples": [
-          "The lion dance opened the Lunar New Year parade.",
-          "Drums announced the lion dance outside the restaurant."
-        ],
-        "forms": [
-          "lion dances"
-        ],
-        "wordFamily": [
-          {
-            "word": "lion",
-            "pos": "noun",
-            "chinese": "狮子"
-          },
-          {
-            "word": "dance",
-            "pos": "noun",
-            "chinese": "舞蹈"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "lion（狮）+ dance（舞）的直译复合词，随华人移民的节庆表演进入英语；舞狮分南狮北狮，英文统一叫 lion dance。",
-        "mnemonic": "lion（狮）+ dance（舞）：狮子跳舞，就是舞狮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'lion dance' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "节庆文化词；美国唐人街新年游行报道里高频出现。"
-        },
+        "translation": "舞狮",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国城市新年游行报道 lion dance 是固定词。",
+          "status": "american",
+          "explanation": "Yes — 'lion dance' is the usual American term, seen in Lunar New Year parades in San Francisco, New York and other Chinatowns and at restaurant and store openings.",
           "evidence": [
-            "美国唐人街游行报道必提 lion dance",
-            "学校文化日表演 lion dance 常见"
+            "News coverage of Lunar New Year events in US Chinatowns uses 'lion dance' and 'lion dancers'.",
+            "Americans sometimes confuse it with the 'dragon dance'; the lion is worked by two dancers, the dragon by a team on poles.",
+            "Same term in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "lion dance",
+            "chinese": "舞狮",
+            "ipa": "/ˈlaɪən ˌdæns/",
+            "originalMeaning": "A traditional Chinese performance in which two dancers inside a lion costume mimic a lion's movements to drums, gongs and cymbals, believed to bring good luck.",
+            "synonyms": [
+              "lion dancing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new restaurant hired a lion dance troupe for its grand opening.",
+              "The kids screamed with excitement when the lion dance came down the street during the parade."
+            ],
+            "historicalEvolution": "A translation of Chinese 'wushi' (dancing lion). The performance came to the US with Cantonese immigrants in the nineteenth century, and the English name is standard in American Chinatowns."
+          },
+          {
+            "term": "lion dancer",
+            "chinese": "舞狮者",
+            "ipa": "/ˈlaɪən ˌdænsɚ/",
+            "originalMeaning": "One of the performers, usually a pair, who operate the lion costume, one working the head and one the tail.",
+            "synonyms": [
+              "lion dance performer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The lion dancers stood on each other's shoulders to reach the lettuce hung over the door.",
+              "He trained as a lion dancer at a kung fu school in Oakland."
+            ],
+            "historicalEvolution": "Formed in English from 'lion dance' with the agent suffix '-er'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlaɪ ən ˌdæns",
-          "fastIpa": "ˈlaɪən ˌdæns",
-          "notes": "lion 两个音节 /ˈlaɪ ən/，重音在第一音节；dance 的 a 读 /æ/。"
+          "slowIpa": "/ˈlaɪ.ən | ˌdæns/",
+          "fastIpa": "/ˈlaɪənˌdæns/",
+          "carefulSpeakerGuide": "LIE-un dance, main stress on LIE. 'Lion' is two syllables with a weak 'un'; 'dance' has the flat American 'a' of 'cat', not 'dahns'.",
+          "fastSpeechFeatures": [
+            "The n of 'lion' links straight into the d of 'dance'.",
+            "American 'dance' uses /æ/; the British /ɑ/ ('dahns') sounds foreign in the US."
+          ],
+          "intonationAndChunking": "LION dance↘; in 'a LION dance TROUPE' the final noun takes the main stress.",
+          "keyDifference": "Use the American /æ/ in 'dance', and say 'lion' with a clear initial l, not an n."
         },
-        "usageNotes": "海报中间一行 [wǔ shī] 是中文拼音，不是英文发音；英文读作 ˈlaɪən ˌdæns。⚠️ 与 dragon dance（舞龙）区分：舞狮是两人一狮，舞龙是多人举龙。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "lion dance",
+              "explanation": "Countable for a performance ('a lion dance', 'two lion dances'); 'lion dancing' is the uncountable activity. Verbs: perform, do, watch a lion dance."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a crowded city street, a red and gold lion costume operated by two dancers rears up on its hind legs in front of a storefront while a drummer pounds a large drum and onlookers film on phones; medium-wide shot, bright winter daylight. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlaɪənˌdæns/"
       }
     },
     {
       "id": "15",
       "word": "silk",
       "chinese": "丝绸",
-      "ipa": "sɪlk",
+      "ipa": "/sɪɫk/",
       "image": "vocab/chinese-cultural-treasures/15.webp",
       "analysis": {
-        "sense": "A fine, soft, shiny fiber produced by silkworms, and the cloth woven from it.",
-        "definition": "A lustrous natural fiber spun by silkworms and the luxurious fabric woven from it; silk production began in ancient China and gave its name to the Silk Road.",
-        "examples": [
-          "She wore a silk scarf.",
-          "The robe is made of pure silk."
-        ],
-        "forms": [
-          "silks"
-        ],
-        "wordFamily": [
-          {
-            "word": "silky",
-            "pos": "adjective",
-            "chinese": "丝滑的"
-          },
-          {
-            "word": "silkworm",
-            "pos": "noun",
-            "chinese": "蚕"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 seolc，经拉丁语、希腊语远道而来，源头可能与古代中国产丝地区的名称有关；丝绸之路 Silk Road 的名字就来自它。",
-        "mnemonic": "silk 一词走过丝绸之路：从中国传到全世界的，就是丝绸。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'silk' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；服装、床品、护肤话题里都常见，silky 是常用形容词。"
-        },
+        "translation": "丝绸；丝",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国服装标签 silk 是标准面料名。",
+          "explanation": "Yes — 'silk' is the standard word everywhere in English, for the fiber, the fabric and things made from it.",
           "evidence": [
-            "美国服装标签标 100% silk",
-            "Silk Road 是历史课固定词组"
+            "Clothing labels and stores say '100% silk', 'silk blouse', 'silk tie'.",
+            "Common in fixed comparisons like 'smooth as silk' and 'silky'.",
+            "No American–British difference."
           ]
         },
+        "terms": [
+          {
+            "term": "silk",
+            "chinese": "丝绸；丝",
+            "ipa": "/sɪlk/",
+            "originalMeaning": "A fine, strong, lustrous fiber produced by silkworms to make cocoons, and the soft, shiny fabric woven from it.",
+            "synonyms": [
+              "silk fabric",
+              "satin"
+            ],
+            "antonyms": [
+              "burlap",
+              "polyester"
+            ],
+            "examples": [
+              "She wore a green silk dress to her cousin's wedding.",
+              "These silk pillowcases are supposed to be better for your hair."
+            ],
+            "historicalEvolution": "From Old English 'sioloc', probably borrowed through Slavic or Baltic languages from Latin 'sericum' (silk), ultimately linked to the Greek name 'Seres' for the people of China. Silk production began in ancient China several thousand years ago."
+          },
+          {
+            "term": "Silk Road",
+            "chinese": "丝绸之路",
+            "ipa": "/ˈsɪlk ˌroʊd/",
+            "originalMeaning": "The network of ancient trade routes linking China with Central Asia, the Middle East and Europe, named for the silk carried along it.",
+            "synonyms": [
+              "Silk Route"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The documentary follows the Silk Road from Xi'an to Samarkand.",
+              "Many spices and religions spread along the Silk Road."
+            ],
+            "historicalEvolution": "Coined in German as 'Seidenstrasse' by the geographer Ferdinand von Richthofen in 1877 and translated into English in the twentieth century."
+          },
+          {
+            "term": "smooth as silk",
+            "chinese": "像丝绸一样顺滑",
+            "ipa": "/ˌsmuð əz ˈsɪlk/",
+            "originalMeaning": "Extremely smooth to the touch, or figuratively going without any problems; used of fabric, skin, engines, handovers and performances.",
+            "synonyms": [
+              "silky smooth",
+              "seamless"
+            ],
+            "antonyms": [
+              "rough",
+              "bumpy"
+            ],
+            "examples": [
+              "After the update, the app runs smooth as silk.",
+              "The hand-off between the two teams went smooth as silk."
+            ],
+            "historicalEvolution": "A traditional English simile of comparison, recorded since at least the 1600s; the figurative sense of an effortless process is more recent."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪlk",
-          "fastIpa": "sɪlk",
-          "notes": "单音节；元音是短促的 /ɪ/，词尾 lk 连读，别读成『西尔克』。"
+          "slowIpa": "/sɪlk/",
+          "fastIpa": "/sɪɫk/",
+          "carefulSpeakerGuide": "One syllable: SILK. Short 'i' as in 'sit', then a dark l and a clear k. Don't add a vowel after the k or between l and k.",
+          "fastSpeechFeatures": [
+            "The l before k is dark /ɫ/, pulled back in the mouth so it can sound almost like a 'w'.",
+            "In 'silk tie' the k is often unreleased before the t."
+          ],
+          "intonationAndChunking": "SILK↘ alone; in 'a silk DRESS' and 'the SILK Road' the stress pattern follows the phrase.",
+          "keyDifference": "Keep the dark l before the k, and don't add a final vowel: 'silk', not 'see-ku' or 'sil-ke'."
         },
-        "usageNotes": "海报中间一行 [sī chóu] 是中文拼音，不是英文发音；英文读作 sɪlk。silk 既指蚕丝纤维，也指丝绸面料。"
+        "grammar": {
+          "structure": "Uncountable noun (also used as a modifier)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "silk",
+              "explanation": "Uncountable for the material: 'made of silk', 'a yard of silk'; not 'a silk'. As a modifier it acts like an adjective: 'a silk scarf'. Related: silky (adjective, silk-like), silken (literary), silkworm."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a fabric shop, a customer runs her hand across a bolt of shimmering emerald silk unrolled on a cutting table, other colorful silk bolts on shelves behind; medium close-up, soft window light catching the sheen. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɪɫk/"
       }
     },
     {
       "id": "16",
       "word": "dragon dance",
       "chinese": "舞龙",
-      "ipa": "ˈdræɡən ˌdæns",
+      "ipa": "/ˈdræɡənˌdæns/",
       "image": "vocab/chinese-cultural-treasures/16.webp",
       "analysis": {
-        "sense": "A traditional Chinese performance in which a team of dancers carries a long dragon figure on poles, weaving it through the air to music.",
-        "definition": "A festive performance in which many dancers hold a long, flexible dragon on poles and make it undulate and chase a pearl, traditionally performed at Lunar New Year for luck and prosperity.",
-        "examples": [
-          "The dragon dance wound through the street.",
-          "Children cheered as the dragon dance passed."
-        ],
-        "forms": [
-          "dragon dances"
-        ],
-        "wordFamily": [
-          {
-            "word": "dragon",
-            "pos": "noun",
-            "chinese": "龙"
-          },
-          {
-            "word": "dance",
-            "pos": "noun",
-            "chinese": "舞蹈"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "dragon（龙）+ dance（舞）的直译复合词，随华人节庆进入英语；中国龙在英文里借用 dragon 一词，形象与西方喷火龙不同，介绍时常需说明。",
-        "mnemonic": "dragon（龙）+ dance（舞）：长龙起舞，就是舞龙。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'dragon dance' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "节庆文化词；美国新年游行和学校文化活动报道里常见。"
-        },
+        "translation": "舞龙",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国唐人街游行 dragon dance 是固定报道词。",
+          "status": "american",
+          "explanation": "Yes — 'dragon dance' is the usual American term for this Lunar New Year performance; reporters sometimes mislabel lion dances as dragon dances.",
           "evidence": [
-            "美国新年游行报道 dragon dance 与 lion dance 并提",
-            "学校文化日 dragon dance 表演常见"
+            "Coverage of Chinatown parades in New York and San Francisco uses 'dragon dance' for the long dragon carried on poles.",
+            "San Francisco's parade is famous for its very long 'Golden Dragon' finale.",
+            "Same term in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "dragon dance",
+            "chinese": "舞龙",
+            "ipa": "/ˈdræɡən ˌdæns/",
+            "originalMeaning": "A traditional Chinese performance in which a team of dancers holds a long, flexible dragon figure aloft on poles and makes it undulate, often chasing a pearl, for luck at festivals.",
+            "synonyms": [
+              "dragon dancing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The parade ends with a dragon dance that stretches almost a full block.",
+              "Our school performed a dragon dance for the Lunar New Year assembly."
+            ],
+            "historicalEvolution": "A translation of Chinese 'wulong' (dancing dragon). The performance has roots in ancient rain and harvest rituals and came to the US with Chinese immigrants in the nineteenth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdræ ɡən ˌdæns",
-          "fastIpa": "ˈdræɡən ˌdæns",
-          "notes": "dragon 两个音节，重音在第一音节，-gon 弱读 /ɡən/；dance 读 /dæns/。"
+          "slowIpa": "/ˈdræ.ɡən | ˌdæns/",
+          "fastIpa": "/ˈdræɡənˌdæns/",
+          "carefulSpeakerGuide": "DRAG-un dance, main stress on DRAG. Both words use the flat American 'a' of 'cat'. Start 'dragon' with a tight 'dr' cluster, which sounds close to 'jr'.",
+          "fastSpeechFeatures": [
+            "The 'dr' cluster is affricated in American speech, sounding like /dʒr/: 'jragon'.",
+            "The n of 'dragon' links into the d of 'dance'."
+          ],
+          "intonationAndChunking": "DRAGon dance↘; in 'the DRAGon dance at the PARade' the fall comes on PAR.",
+          "keyDifference": "Use /æ/ in both 'dragon' and 'dance', and keep the second syllable of 'dragon' weak (-gun), not 'dra-gone'."
         },
-        "usageNotes": "海报中间一行 [wǔ lóng] 是中文拼音，不是英文发音；英文读作 ˈdræɡən ˌdæns。⚠️ 与 lion dance（舞狮）区分：舞龙是多人举一条长龙。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "dragon dance",
+              "explanation": "Countable for a performance ('a dragon dance'); 'dragon dancing' is the activity. The performers are 'dragon dancers'. Verbs: perform, do, watch."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a long golden and red dragon held up on poles by a line of dancers in matching outfits weaves through a crowded street parade, a lead dancer holding a glowing ball in front; wide shot from a slightly raised angle, bright daylight. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdræɡənˌdæns/"
       }
     },
     {
       "id": "17",
       "word": "tea ceremony",
       "chinese": "茶道",
-      "ipa": "ˈti ˌsɛrəˌmoʊni",
+      "ipa": "/ˈtiˌsɛrəmoʊni/",
       "image": "vocab/chinese-cultural-treasures/17.webp",
       "analysis": {
-        "sense": "The ritualized preparation and serving of tea, practiced in China as an art of hospitality, mindfulness, and appreciation of tea.",
-        "definition": "The formal, ritual preparation and presentation of tea; in the Chinese tradition it emphasizes the quality of tea, water, and utensils, and the calm hospitality of serving guests.",
-        "examples": [
-          "She learned the tea ceremony from her grandfather.",
-          "The tea ceremony slowed everyone down."
-        ],
-        "forms": [
-          "tea ceremonies"
-        ],
-        "wordFamily": [
-          {
-            "word": "tea",
-            "pos": "noun",
-            "chinese": "茶"
-          },
-          {
-            "word": "ceremony",
-            "pos": "noun",
-            "chinese": "仪式"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "tea 源自闽南语『茶』的读音，经荷兰贸易传入英语；ceremony 源自拉丁语。tea ceremony 是对东亚茶道文化的概括译法，中日茶道各有传统。",
-        "mnemonic": "tea（茶）+ ceremony（仪式）：把喝茶做成仪式，就是茶道。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'tea ceremony' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "文化生活词；茶馆、文化体验、旅行话题里自然。"
-        },
+        "translation": "茶道；茶艺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国茶馆和文化中心 tea ceremony 体验课常见。",
+          "explanation": "Yes — 'tea ceremony' is the standard English term, but to most Americans it suggests the Japanese tea ceremony; for the Chinese practice, say 'Chinese tea ceremony' or, among tea enthusiasts, 'gongfu tea'.",
           "evidence": [
-            "美国茶馆开 Chinese tea ceremony 体验",
-            "旅行指南介绍茶道用 tea ceremony"
+            "American references to 'the tea ceremony' usually mean Japanese chanoyu, as in museum demonstrations and Japanese gardens.",
+            "Tea shops in the US advertise 'gongfu tea service' or a 'Chinese tea ceremony' for the Chinese style.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "tea ceremony",
+            "chinese": "茶道；茶艺",
+            "ipa": "/ˈti ˌsɛrəˌmoʊni/",
+            "originalMeaning": "A ritualized way of preparing, serving and drinking tea, focused on the tea, water and utensils and on calm hospitality toward guests.",
+            "synonyms": [
+              "tea ritual",
+              "gongfu tea"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The teahouse offers a Chinese tea ceremony where the server brews oolong in tiny clay pots.",
+              "At her wedding they held a tea ceremony to honor both sets of parents."
+            ],
+            "historicalEvolution": "'Ceremony' comes through Old French from Latin 'caerimonia' (sacred rite). 'Tea ceremony' was first used in English in the late 1800s for the Japanese chanoyu and later extended to Chinese and other tea rituals."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈti ˌsɛ rə ˌmoʊ ni",
-          "fastIpa": "ˈti ˌsɛrəˌmoʊni",
-          "notes": "tea 读 /ti/；ceremony 四个音节，重音在第一音节 /sɛ/，词尾 -ny 读 /ni/。"
+          "slowIpa": "/ˈti | ˌsɛ.rə.ˌmoʊ.ni/",
+          "fastIpa": "/ˈtiˌsɛrəmoʊni/",
+          "carefulSpeakerGuide": "TEA ser-uh-moh-nee, main stress on TEA. American 'ceremony' is SAIR-uh-moh-nee, with a secondary stress on MOH and a full 'oh' vowel, unlike British 'SER-uh-muh-nee'.",
+          "fastSpeechFeatures": [
+            "'Ceremony' keeps its full /oʊ/ in American speech: /ˈsɛrəˌmoʊni/.",
+            "'Tea' and 'ceremony' link smoothly with no glottal break."
+          ],
+          "intonationAndChunking": "TEA ceremony↘; in 'a Chinese TEA ceremony' the stress falls on TEA.",
+          "keyDifference": "Stress the first syllable of 'ceremony' and keep the American 'oh' in the third: SAIR-uh-moh-nee."
         },
-        "usageNotes": "海报中间一行 [chá dào] 是中文拼音，不是英文发音；英文读作 ˈti ˌsɛrəˌmoʊni。⚠️ 英文 tea ceremony 也常指日本茶道，特指中国茶道时说 Chinese tea ceremony。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "tea ceremony",
+              "explanation": "Countable: 'a tea ceremony', 'the Japanese tea ceremony' (the tradition). Verbs: hold, perform, attend a tea ceremony. 'Ceremonial' is the adjective, as in 'ceremonial tea'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a low wooden tea table, a tea master pours amber tea from a small clay teapot into tiny cups for two guests, steam rising and a bamboo tray beneath; medium shot, soft natural light in a quiet teahouse. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtiˌsɛrəmoʊni/"
       }
     },
     {
       "id": "18",
       "word": "kite",
       "chinese": "风筝",
-      "ipa": "kaɪt",
+      "ipa": "/kaɪt̚/",
       "image": "vocab/chinese-cultural-treasures/18.webp",
       "analysis": {
-        "sense": "A light frame covered with paper or cloth, flown in the wind on a string; invented in ancient China.",
-        "definition": "A toy or craft of a light frame covered with paper or fabric, flown at the end of a string; kites were invented in ancient China and later used for signaling, measurement, and recreation.",
-        "examples": [
-          "The kids flew a kite at the beach.",
-          "His kite caught the wind and soared."
-        ],
-        "forms": [
-          "kites"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "kite 本义是鸢（一种猛禽），源自古英语 cȳta；风筝传入欧洲后因在空中盘旋如鸢而得名，词义从鸟转移到玩具。",
-        "mnemonic": "kite 原是老鹰的名字：像鹰一样在天上盘旋的，就是风筝。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'kite' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；公园、海滩、儿童活动话题里常见，放风筝说 fly a kite。"
-        },
+        "translation": "风筝",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公园和海滩 fly a kite 是日常说法。",
+          "explanation": "Yes — 'kite' is the only everyday word for this toy in American and British English; Americans 'fly a kite' at the beach or in the park.",
           "evidence": [
-            "美国儿童活动 fly a kite 是固定搭配",
-            "风筝节 kite festival 在美国多地举办"
+            "Toy stores and beach shops sell 'kites'; events like the Blossom Kite Festival on the National Mall use the word.",
+            "Also the name of a bird of prey, which is unrelated to the toy sense here.",
+            "No American–British difference."
           ]
         },
+        "terms": [
+          {
+            "term": "kite",
+            "chinese": "风筝",
+            "ipa": "/kaɪt/",
+            "originalMeaning": "A light frame covered with paper, cloth or plastic, flown in the wind at the end of a long string; box kites and stunt kites are common types.",
+            "synonyms": [
+              "box kite",
+              "stunt kite"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids spent the whole afternoon at the beach trying to get their kite off the ground.",
+              "Our kite got tangled in a tree on the first windy day of spring."
+            ],
+            "historicalEvolution": "From Old English 'cyta', the name of a bird of prey; the toy was named in the 1600s for the way it hovers like the bird. Kites themselves were invented in ancient China."
+          },
+          {
+            "term": "fly a kite",
+            "chinese": "放风筝",
+            "ipa": "/ˌflaɪ ə ˈkaɪt/",
+            "originalMeaning": "To keep a kite up in the air by holding its string in the wind; the standard verb for the activity.",
+            "synonyms": [
+              "fly kites",
+              "get a kite up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It's too windy to fly a kite today; it'll snap the string.",
+              "My dad taught me to fly a kite in the field behind our school."
+            ],
+            "historicalEvolution": "The verb 'fly' has been used with 'kite' since the 1600s. The rude 'Go fly a kite!' (go away) is an American expression, now dated."
+          },
+          {
+            "term": "high as a kite",
+            "chinese": "非常兴奋；嗑嗨了",
+            "ipa": "/ˌhaɪ əz ə ˈkaɪt/",
+            "originalMeaning": "Very drunk or high on drugs, or, more loosely, extremely excited; informal.",
+            "synonyms": [
+              "stoned",
+              "wasted",
+              "on cloud nine"
+            ],
+            "antonyms": [
+              "sober",
+              "stone-cold sober"
+            ],
+            "examples": [
+              "After the surgery he was high as a kite on painkillers and kept telling the nurses he loved them.",
+              "She was high as a kite after getting the job offer."
+            ],
+            "historicalEvolution": "Recorded in American English from the 1930s, from the image of a kite flying high; the drug sense remains the main one."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kaɪt",
-          "fastIpa": "kaɪt",
-          "notes": "单音节；元音是双元音 /aɪ/，词尾 t 轻收。"
+          "slowIpa": "/kaɪt/",
+          "fastIpa": "/kaɪt̚/",
+          "carefulSpeakerGuide": "One syllable: KITE, rhymes with 'night'. Aspirated k, the 'eye' glide, and a final t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or replaced by a glottal stop at the end of a phrase: /kaɪt̚/.",
+            "Between vowels, as in 'kite up', the t flaps: 'kai-dup'."
+          ],
+          "intonationAndChunking": "In 'fly a KITE↘' the main stress is on KITE and 'a' is a weak schwa: 'fly-uh-KITE'.",
+          "keyDifference": "End with a t: 'kite', not 'kai'. Even when it's unreleased, the vowel stops abruptly."
         },
-        "usageNotes": "海报中间一行 [fēng zhēng] 是中文拼音，不是英文发音；英文读作 kaɪt。⚠️ kite 还指鸢这种猛禽，靠语境区分；放风筝的动词搭配是 fly a kite。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "kite",
+              "explanation": "Countable: 'a kite', 'two kites'. Typical verbs: fly, launch, build, make; the kite 'takes off', 'soars' or 'crashes'. The person is a 'kite flyer'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a grassy hill on a breezy day, a father and young daughter hold the string of a bright red diamond kite flying high against a blue sky with scattered clouds; wide shot from a low angle, late-afternoon sunlight. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kaɪt̚/"
       }
     },
     {
       "id": "19",
       "word": "paper cutting",
       "chinese": "剪纸",
-      "ipa": "ˈpeɪpɚ ˌkʌtɪŋ",
+      "ipa": "/ˈpeɪpɚˌkʌɾɪŋ/",
       "image": "vocab/chinese-cultural-treasures/19.webp",
       "analysis": {
-        "sense": "The Chinese folk art of cutting intricate designs from paper with scissors or a knife, often for festivals and decoration.",
-        "definition": "A traditional folk art, especially developed in China, in which red paper is cut with scissors or knives into intricate patterns of animals, flowers, and characters for windows, doors, and celebrations.",
-        "examples": [
-          "Red paper cutting decorated the windows for the New Year.",
-          "She learned paper cutting from her grandmother."
-        ],
-        "forms": [
-          "paper cuttings"
-        ],
-        "wordFamily": [
-          {
-            "word": "paper",
-            "pos": "noun",
-            "chinese": "纸"
-          },
-          {
-            "word": "cut",
-            "pos": "verb",
-            "chinese": "剪；切"
-          },
-          {
-            "word": "cutting",
-            "pos": "noun",
-            "chinese": "剪纸作品"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "paper（纸）+ cutting（剪）的直译复合词；剪纸随造纸术在中国发展，英文介绍时常写 Chinese paper cutting 或保留拼音 jianzhi。",
-        "mnemonic": "paper（纸）+ cutting（剪）：在纸上剪出花样，就是剪纸。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'paper cutting' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "文化手工词；博物馆教育活动、学校手工课、节日装饰话题里常见。"
-        },
+        "translation": "剪纸",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国博物馆和学校 Chinese paper cutting 活动常见。",
+          "explanation": "Yes — 'paper cutting' (also 'papercutting' or 'papercut art') is the usual English name for the craft; Americans often add 'Chinese' to specify the tradition.",
           "evidence": [
-            "美国学校文化课做 paper cutting",
-            "博物馆工作坊教 Chinese paper cutting"
+            "Libraries and museums run 'Chinese paper cutting' workshops at Lunar New Year.",
+            "A single work is 'a paper cut' or 'a papercut'; spellings vary between one word, two words and hyphenated.",
+            "'Papel picado' is the name used in the US for the related Mexican tradition."
           ]
         },
+        "terms": [
+          {
+            "term": "paper cutting",
+            "chinese": "剪纸",
+            "ipa": "/ˈpeɪpɚ ˌkʌtɪŋ/",
+            "originalMeaning": "The folk art of cutting intricate designs out of paper with scissors or a knife, in China traditionally from red paper for windows and festivals.",
+            "synonyms": [
+              "papercutting",
+              "papercut art"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The library's paper cutting workshop showed kids how to fold red paper and cut out a symmetrical flower.",
+              "Her grandmother's paper cuttings of the zodiac animals are framed in the hallway."
+            ],
+            "historicalEvolution": "An English descriptive compound for Chinese 'jianzhi' (cut paper). Chinese paper cutting dates back at least to the sixth century, soon after paper became widely available, and it was inscribed on UNESCO's intangible heritage list in 2009."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpeɪ pɚ ˌkʌ tɪŋ",
-          "fastIpa": "ˈpeɪpɚ ˌkʌtɪŋ",
-          "notes": "paper 两个音节，重音在第一音节，-per 弱化成 /pɚ/；cutting 重音在 cut。"
+          "slowIpa": "/ˈpeɪ.pɚ | ˌkʌ.tɪŋ/",
+          "fastIpa": "/ˈpeɪpɚˌkʌɾɪŋ/",
+          "carefulSpeakerGuide": "PAY-per cut-ting, main stress on PAY. 'Paper' ends with an r-colored schwa; in 'cutting' the double t is flapped in American speech, so it sounds like 'cudding'.",
+          "fastSpeechFeatures": [
+            "The t of 'cutting' flaps to /ɾ/ between vowels: /ˈkʌɾɪŋ/.",
+            "The r of 'paper' links directly into 'cutting'."
+          ],
+          "intonationAndChunking": "PAPer cutting↘; in 'Chinese PAPer cutting' the main stress stays on PAP.",
+          "keyDifference": "Flap the t in 'cutting' (a quick d-like tap), and end 'paper' with an American r, not 'pay-pa'."
         },
-        "usageNotes": "海报中间一行 [jiǎn zhǐ] 是中文拼音，不是英文发音；英文读作 ˈpeɪpɚ ˌkʌtɪŋ。特指中国剪纸时说 Chinese paper cutting。"
+        "grammar": {
+          "structure": "Compound noun (uncountable for the art; countable for a work)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "paper cutting",
+              "explanation": "Uncountable for the art ('She teaches paper cutting'); countable for a finished piece ('a paper cutting', more often 'a paper cut' or 'a papercut'). Note that 'a paper cut' also means a small cut on your finger from paper."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photo: an elderly woman's hands unfold a freshly cut piece of red paper revealing a lacy symmetrical design of flowers and birds, small scissors and paper scraps on a wooden table; warm natural light from a nearby window. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpeɪpɚˌkʌɾɪŋ/"
       }
     },
     {
       "id": "20",
       "word": "Go",
       "chinese": "围棋",
-      "ipa": "ɡoʊ",
+      "ipa": "/ɡoʊ/",
       "image": "vocab/chinese-cultural-treasures/20.webp",
       "analysis": {
-        "sense": "A board game for two players, invented in ancient China, in which black and white stones are placed to surround territory.",
-        "definition": "An ancient strategy board game from China played with black and white stones on a grid; players surround territory and capture stones, and the game is known for its simple rules and immense depth.",
-        "examples": [
-          "He learned Go from his father and plays online every week.",
-          "The Go match lasted four hours."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "Go board",
-            "pos": "noun",
-            "chinese": "围棋棋盘"
-          },
-          {
-            "word": "Go stone",
-            "pos": "noun",
-            "chinese": "围棋棋子"
-          }
-        ],
-        "synonyms": [
-          "weiqi"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "Go 来自日语『碁』（go）的读音，19 世纪末经日本传入西方；围棋源于中国，中文名 weiqi、韩文名 baduk 也都是它的英文别名。",
-        "mnemonic": "Go 名字经日本传到西方：黑白围地盘的，就是围棋。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Chinese cultural treasures showing the English words 'Go' in bold black type, with the Chinese pinyin and characters beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "棋类文化词；美国围棋协会、大学社团、AI 新闻里常见，首字母大写与动词 go 区分。"
-        },
+        "translation": "围棋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国围棋组织和新闻都用大写 Go 指围棋。",
+          "explanation": "Yes — 'Go' is the standard English name for the game, taken from Japanese; it is capitalized to tell it apart from the verb, and many Americans know it from AlphaGo's 2016 matches.",
           "evidence": [
-            "美国围棋协会英文名 American Go Association",
-            "AI 新闻 AlphaGo 让 Go 家喻户晓"
+            "The American Go Association and US clubs use 'Go'; Chinese 'weiqi' and Korean 'baduk' appear mainly among players.",
+            "Writers capitalize it, or say 'the game of Go', to avoid confusion with the verb 'go'.",
+            "Less widely played in the US than chess; many Americans have heard of it only through AI news."
           ]
         },
+        "terms": [
+          {
+            "term": "Go",
+            "chinese": "围棋",
+            "ipa": "/ɡoʊ/",
+            "originalMeaning": "A two-player strategy board game, invented in ancient China, in which black and white stones are placed on the intersections of a grid to surround territory and capture the opponent's stones.",
+            "synonyms": [
+              "weiqi",
+              "baduk"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He plays Go online every night and is trying to reach a higher ranking.",
+              "Go was considered too complex for computers until AlphaGo beat a top professional in 2016."
+            ],
+            "historicalEvolution": "English 'Go' comes from Japanese 'go', short for 'igo', itself from Chinese 'weiqi' (surrounding game). The game reached the West mainly through Japan in the late 1800s, so the Japanese name became the English one."
+          },
+          {
+            "term": "Go board",
+            "chinese": "围棋棋盘",
+            "ipa": "/ˈɡoʊ ˌbɔrd/",
+            "originalMeaning": "The square wooden or printed board for Go, normally a grid of 19 by 19 lines; beginners often use smaller 9 by 9 boards.",
+            "synonyms": [
+              "goban"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He keeps an old Go board on the coffee table for anyone who wants a game.",
+              "Beginners start on a small Go board so each game takes only a few minutes."
+            ],
+            "historicalEvolution": "An English compound on the model of 'chessboard'; players also use the Japanese loanword 'goban'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡoʊ",
-          "fastIpa": "ɡoʊ",
-          "notes": "单音节，读 /ɡoʊ/，与动词 go 同音；书写时首字母大写。"
+          "slowIpa": "/ɡoʊ/",
+          "fastIpa": "/ɡoʊ/",
+          "carefulSpeakerGuide": "One syllable: GO, exactly like the verb. Use the American 'oh' glide that moves from o toward oo; don't flatten it into a pure 'o'.",
+          "fastSpeechFeatures": [
+            "In 'play Go' the word carries the main stress: 'play GO'.",
+            "In 'a game of Go' the 'of' reduces to /əv/: 'game-uh-GO'."
+          ],
+          "intonationAndChunking": "In 'Do you play GO↗?' or 'a game of GO↘' the name of the game takes the phrase stress.",
+          "keyDifference": "Give 'Go' the American /oʊ/ glide, and stress it in phrases like 'play Go' so it isn't heard as the verb."
         },
-        "usageNotes": "海报中间一行 [wéi qí] 是中文拼音，不是英文发音；英文读作 ɡoʊ。⚠️ 围棋英文写作大写 Go，与动词 go 区分；拼音名 weiqi 也能用。"
+        "grammar": {
+          "structure": "Proper noun used as an uncountable noun (name of a game)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "Go",
+              "explanation": "Like 'chess', it takes no article: 'play Go', 'a game of Go', not 'play the Go'. Capitalized to separate it from the verb 'go'. Related terms: Go stones, Go board, Go player."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two players lean over a wooden Go board covered with black and white stones in a quiet club room, one placing a white stone between two fingers; medium close-up from a low side angle, soft overhead lamp light. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡoʊ/"
       }
     }
   ]

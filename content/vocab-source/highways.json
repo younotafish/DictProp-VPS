@@ -13,1039 +13,1644 @@
       "id": "01",
       "word": "shoulder",
       "chinese": "路肩",
-      "ipa": "ˈʃoʊldɚ",
+      "ipa": "/ˈʃoʊldɚ/",
       "image": "vocab/highways/01.webp",
       "analysis": {
-        "sense": "The paved strip along the edge of a highway, outside the traffic lanes, where vehicles can pull over in an emergency.",
-        "definition": "The area at the side of a road, next to the traffic lanes, that is not meant for regular driving and is used for emergency stops.",
-        "examples": [
-          "He pulled onto the shoulder to change the flat tire.",
-          "Don't drive on the shoulder unless it's an emergency."
-        ],
-        "forms": [
-          "shoulders"
-        ],
-        "wordFamily": [
-          {
-            "word": "paved shoulder",
-            "pos": "noun",
-            "chinese": "铺装路肩"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "shoulder 源自古英语 sculdor，本指人的肩膀；路肩义是比喻——像肩膀在身体两侧一样，路肩在车道两侧。美国公路标志和交规里都用 shoulder 指这一条边带。",
-        "mnemonic": "路像身体，车道两侧的边带就是它的『肩膀』shoulder，紧急时靠边停。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'shoulder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "开车日常词；pull onto the shoulder 是固定搭配。"
-        },
+        "translation": "路肩",
         "americanEnglish": {
           "status": "american",
-          "explanation": "道路义在美国就叫 shoulder；英国对应说法是 hard shoulder，美国日常不用 hard shoulder。",
+          "explanation": "Yes — 'shoulder' is the everyday American word for the strip beside the traffic lanes where you pull over; British English calls it the 'hard shoulder' on motorways.",
           "evidence": [
-            "美国交规：pull over onto the shoulder",
-            "高速路牌：no driving on shoulder"
+            "American drivers say 'pull over onto the shoulder' and traffic reports mention 'a disabled vehicle on the right shoulder'.",
+            "US road signs read 'Soft Shoulder' or 'No Shoulder' to warn drivers.",
+            "The British term 'hard shoulder' is understood in the US but sounds foreign.",
+            "Americans rarely say 'emergency lane' in conversation; 'shoulder' is the default."
           ]
         },
+        "terms": [
+          {
+            "term": "shoulder",
+            "chinese": "路肩",
+            "ipa": "/ˈʃoʊldɚ/",
+            "originalMeaning": "The paved or gravel strip along the edge of a road, outside the travel lanes, used for emergency stops and not for normal driving. Standard American term.",
+            "synonyms": [
+              "breakdown lane",
+              "emergency lane",
+              "hard shoulder"
+            ],
+            "antonyms": [
+              "travel lane",
+              "traffic lane"
+            ],
+            "examples": [
+              "We got a flat tire and pulled onto the shoulder to change it.",
+              "A state trooper had a car stopped on the shoulder, so traffic slowed down."
+            ],
+            "historicalEvolution": "From Old English 'sculdor', the body part. By the 1800s it was used for the sloping edge of a road, by analogy with the way a shoulder slopes down from the neck; the American highway sense spread in the 20th century."
+          },
+          {
+            "term": "soft shoulder",
+            "chinese": "软路肩",
+            "ipa": "/ˌsɔft ˈʃoʊldɚ/",
+            "originalMeaning": "A road shoulder made of dirt or loose gravel that may not support a vehicle's weight; a common US warning sign. Standard road term.",
+            "synonyms": [
+              "unpaved shoulder",
+              "gravel shoulder"
+            ],
+            "antonyms": [
+              "paved shoulder"
+            ],
+            "examples": [
+              "The sign warned of a soft shoulder, so I stayed well inside the lane.",
+              "His truck slid off the soft shoulder into the ditch after the rain."
+            ],
+            "historicalEvolution": "Formed in 20th-century American road engineering from 'soft' (yielding) and 'shoulder'; it became familiar through yellow 'Soft Shoulder' warning signs on rural roads."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃoʊl dɚ",
-          "fastIpa": "ˈʃoʊldɚ",
-          "notes": "重音在第一音节；shou 读 /ʃoʊ/，词尾 -der 弱读 /dɚ/，带儿化音。"
+          "slowIpa": "/ˈʃoʊl.dɚ/",
+          "fastIpa": "/ˈʃoʊldɚ/",
+          "carefulSpeakerGuide": "Two syllables: SHOHL-der, stress on the first. Round the lips for sh, glide o to oo, say a dark l, then an r-colored 'er' with no British 'uh'.",
+          "fastSpeechFeatures": [
+            "The l is dark: /ˈʃoʊɫdɚ/.",
+            "The second syllable is a single r-colored vowel, /dɚ/, not 'da'.",
+            "In 'on the shoulder' the article reduces: /ɑn ðə ˈʃoʊldɚ/."
+          ],
+          "intonationAndChunking": "Alone: SHOUL-der↘. In 'pull onto the SHOUL-der' and 'the right SHOUL-der' the noun takes the main stress.",
+          "keyDifference": "Keep the dark l and finish with an American 'er'; Chinese speakers often drop the l ('show-der') or end with 'duh'."
         },
-        "usageNotes": "图上标音把双元音写成 oo，美式读作 ˈʃoʊldɚ。⚠️ 与《身体部位》里的 shoulder（肩膀）同词不同义：这里指路肩，靠语境区分；英国说法 hard shoulder 不要搬到美国用。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "shoulder",
+              "explanation": "Plural 'shoulders'. Used with 'the' and 'on': 'on the shoulder', 'pull onto the shoulder', 'the right/left shoulder', 'the inside shoulder'. As a verb, 'shoulder' means to carry a burden ('shoulder the cost'), unrelated to roads."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a sedan with its hazard lights on is stopped on the paved right shoulder of a rural interstate while a driver crouches to change a tire, trucks passing in the lane beside; wide shot from behind the car, late-afternoon natural light, open fields on either side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, readable license plates, or visible text.",
+        "naturalSpeechIpa": "/ˈʃoʊldɚ/"
       }
     },
     {
       "id": "02",
       "word": "highway",
       "chinese": "公路（干线公路）",
-      "ipa": "ˈhaɪˌweɪ",
+      "ipa": "/ˈhaɪweɪ/",
       "image": "vocab/highways/02.webp",
       "analysis": {
-        "sense": "A main public road connecting towns and cities; in the U.S. it may or may not be a controlled-access expressway.",
-        "definition": "A major road for travel between places, especially one maintained by a state or the federal government, such as a state highway or an interstate highway.",
-        "examples": [
-          "We drove down the highway for three hours.",
-          "Take Highway 101 south toward San Jose."
-        ],
-        "forms": [
-          "highways"
-        ],
-        "wordFamily": [
-          {
-            "word": "highway patrol",
-            "pos": "noun",
-            "chinese": "高速公路巡警"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "highway 源自古英语 hēahweg，字面是『大路、主干道』，中世纪就指连接城镇的主要道路。美国的 Interstate Highway System 是 1956 年后建成的州际公路网。",
-        "mnemonic": "high（主要的）+ way（路）= 主干道 highway，不一定是全封闭高速。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'highway' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词；美国人说 the highway 常泛指高速干线，带编号时说 Highway 101。"
-        },
+        "translation": "公路；干线公路",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英都用，但美国用法最宽：state highway 可以是有红绿灯的普通干线公路，不等于全封闭高速公路。",
+          "status": "american",
+          "explanation": "Yes — 'highway' is the general American word for a main road between cities, covering everything from a two-lane state highway to an interstate.",
           "evidence": [
-            "美国路牌：State Highway、U.S. Highway",
-            "日常说法：get on the highway"
+            "Americans say 'get on the highway' for any major fast road, whether or not it is technically an interstate.",
+            "Official names use it: 'State Highway 1', 'U.S. Highway 66', 'the Interstate Highway System'.",
+            "In British English the motorway is a separate category; 'highway' there is more legal or formal ('the Highway Code').",
+            "In casual speech, Californians may say 'freeway' and Northeasterners 'expressway' or 'parkway' for particular roads."
           ]
         },
+        "terms": [
+          {
+            "term": "highway",
+            "chinese": "公路；干线公路",
+            "ipa": "/ˈhaɪˌweɪ/",
+            "originalMeaning": "A main public road for travel between towns and cities, often maintained by a state or the federal government; in casual American speech, any major high-speed road. Neutral.",
+            "synonyms": [
+              "interstate",
+              "freeway",
+              "expressway",
+              "main road"
+            ],
+            "antonyms": [
+              "side street",
+              "back road",
+              "local road"
+            ],
+            "examples": [
+              "Take the highway north for about forty miles and get off at the second exit.",
+              "There's always a traffic jam on the highway around 5 p.m."
+            ],
+            "historicalEvolution": "From Old English 'heahweg', a main road, where 'high' meant chief or important, not raised. The modern American sense grew with state and federal road systems in the early 20th century."
+          },
+          {
+            "term": "highway patrol",
+            "chinese": "公路巡警",
+            "ipa": "/ˈhaɪweɪ pəˌtroʊl/",
+            "originalMeaning": "A state police force in the US that enforces traffic laws on highways, as in the California Highway Patrol. Standard American term.",
+            "synonyms": [
+              "state police",
+              "state troopers"
+            ],
+            "antonyms": [
+              "local police",
+              "city police"
+            ],
+            "examples": [
+              "The highway patrol closed two lanes after the accident.",
+              "I got pulled over by the highway patrol for doing 85."
+            ],
+            "historicalEvolution": "Created in the US in the 1920s and 1930s as states set up police units to enforce speed and safety laws on the new state highway systems."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhaɪ ˌweɪ",
-          "fastIpa": "ˈhaɪˌweɪ",
-          "notes": "重音在 high，way 次重音；high 读 /haɪ/，不要读成『海』的平调长音。"
+          "slowIpa": "/ˈhaɪ.weɪ/",
+          "fastIpa": "/ˈhaɪweɪ/",
+          "carefulSpeakerGuide": "Two syllables: HIGH-way, strong stress on HIGH and a lighter but full second syllable. The gh is silent.",
+          "fastSpeechFeatures": [
+            "The two vowels link with a w-glide: /ˈhaɪ‿weɪ/.",
+            "The second syllable keeps its full 'ay' vowel; it does not reduce to schwa.",
+            "In 'the highway' the article is weak: /ðə ˈhaɪweɪ/."
+          ],
+          "intonationAndChunking": "Alone: HIGH-way↘. In 'get ON the highway' the noun keeps its first-syllable stress: 'on the HIGH-way'; in 'HIGHway paTROL' both words carry stress.",
+          "keyDifference": "Put the stress on HIGH and do not stress both syllables equally."
         },
-        "usageNotes": "图上标音方向对，美式读作 ˈhaɪˌweɪ。⚠️ 图上把 highway 译成『高速公路』不准确：美国 highway 是干线公路的统称，可能有路口和红绿灯；全封闭、只能从匝道进出的才是 freeway。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "highway",
+              "explanation": "Plural 'highways'. Prepositions: 'on the highway', 'get on/off the highway', 'drive down the highway'. As a modifier: 'highway exit', 'highway traffic'. With a number it often drops the article: 'Take Highway 1.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a long two-lane American highway stretches straight across a desert valley toward distant mountains, a single pickup truck driving on it; wide aerial shot, warm golden-hour light, long shadows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaɪweɪ/"
       }
     },
     {
       "id": "03",
       "word": "freeway",
       "chinese": "高速公路（全封闭）",
-      "ipa": "ˈfriˌweɪ",
+      "ipa": "/ˈfriweɪ/",
       "image": "vocab/highways/03.webp",
       "analysis": {
-        "sense": "A wide, controlled-access highway with no traffic lights or intersections, entered and left only by ramps.",
-        "definition": "A multi-lane highway designed for fast traffic, with divided directions, no at-grade crossings, and access only through entrance and exit ramps.",
-        "examples": [
-          "Traffic on the freeway is moving slowly this morning.",
-          "Take the freeway north and get off at exit 12."
-        ],
-        "forms": [
-          "freeways"
-        ],
-        "wordFamily": [
-          {
-            "word": "freeway entrance",
-            "pos": "noun",
-            "chinese": "高速入口匝道"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "freeway 是 20 世纪上半叶美国造的词：free 指车辆可以不受路口和红绿灯阻碍地自由通行，后来在加州等地普及，成为全封闭高速的常用名。free 指畅通无阻、不是免费；美国多数 freeway 不收费，个别路段或快车道可能收费。",
-        "mnemonic": "free（畅通无阻）+ way（路）= 没有红绿灯、全封闭的 freeway。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'freeway' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国开车日常词，尤其西海岸；get on/off the freeway 是固定说法。"
-        },
+        "translation": "高速公路",
         "americanEnglish": {
           "status": "american",
-          "explanation": "freeway 是典型的美式说法；英国全封闭高速叫 motorway，美国不用这个词指本国公路。",
+          "explanation": "Yes — 'freeway' is the standard American word, especially in California and the West, for a controlled-access highway with no traffic lights; British English says 'motorway'.",
           "evidence": [
-            "加州人日常说 the 101 freeway",
-            "路牌：freeway entrance / exit only"
+            "Southern Californians say 'the freeway' constantly and name routes with 'the': 'the 405', 'the 101'.",
+            "In the East and Midwest people more often say 'highway', 'interstate', or 'expressway' for the same kind of road.",
+            "'Free' means free-flowing, with no stops, not free of tolls, though most freeways are toll-free.",
+            "It is a US term; British 'motorway' and Australian 'freeway' are the regional equivalents."
           ]
         },
+        "terms": [
+          {
+            "term": "freeway",
+            "chinese": "高速公路",
+            "ipa": "/ˈfriˌweɪ/",
+            "originalMeaning": "A divided, multi-lane highway with full access control: no traffic lights or cross streets, entered and left only by ramps. Standard American term, strongest in the West.",
+            "synonyms": [
+              "interstate",
+              "expressway",
+              "highway",
+              "motorway"
+            ],
+            "antonyms": [
+              "surface street",
+              "city street"
+            ],
+            "examples": [
+              "It's faster to take surface streets when the freeway is backed up.",
+              "Our apartment is right next to the freeway, so we hear traffic all night."
+            ],
+            "historicalEvolution": "Coined in the US in the 1930s by planner Edward Bassett for a road free of cross traffic and access from adjoining property. Los Angeles's early freeways in the 1940s made the word part of everyday California speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfri ˌweɪ",
-          "fastIpa": "ˈfriˌweɪ",
-          "notes": "重音在 free，way 次重音；free 读长音 /fri/，词尾不要加多余的元音。"
+          "slowIpa": "/ˈfri.weɪ/",
+          "fastIpa": "/ˈfriweɪ/",
+          "carefulSpeakerGuide": "Two syllables: FREE-way, stress on FREE. Blend f and r without a vowel, hold a long 'ee', then a full 'way'.",
+          "fastSpeechFeatures": [
+            "The two vowels link through the w: /ˈfri‿weɪ/.",
+            "The second syllable keeps a full 'ay' vowel.",
+            "In 'the freeway' the article reduces: /ðə ˈfriweɪ/."
+          ],
+          "intonationAndChunking": "Alone: FREE-way↘. In 'get on the FREE-way' the noun carries the main stress.",
+          "keyDifference": "Say f, not h or a w-like sound, at the start, and blend it straight into r: 'free', not 'fu-ree'."
         },
-        "usageNotes": "⚠️ 图上译『高速公路』；这里强调『全封闭』，只能从匝道进出。图上标音多了一个长音符号，美式读作 ˈfriˌweɪ。⚠️ freeway 的 free 指畅通无阻、不是免费；美国多数 freeway 不收费，个别路段或快车道可能收费。英国说法 motorway 不要在美国使用。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "freeway",
+              "explanation": "Plural 'freeways'. Prepositions: 'on the freeway', 'get on/off the freeway'. Used as a modifier: 'freeway exit', 'freeway traffic', 'freeway on-ramp'. In Southern California, route numbers take 'the': 'Take the 10 to the 5.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a wide Los Angeles freeway at dusk with eight lanes of traffic, white headlights on one side and red taillights on the other, palm trees and the downtown skyline in the background; elevated wide shot, blue-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfriweɪ/"
       }
     },
     {
       "id": "04",
       "word": "expressway",
       "chinese": "快速公路",
-      "ipa": "ɪkˈsprɛsˌweɪ",
+      "ipa": "/ɪkˈsprɛsweɪ/",
       "image": "vocab/highways/04.webp",
       "analysis": {
-        "sense": "A divided highway for fast traffic with limited access; in some U.S. cities it may have tolls or a few intersections, unlike a freeway.",
-        "definition": "A high-speed divided road with limited entry points, built to move traffic quickly through or around a city.",
-        "examples": [
-          "The expressway into downtown is backed up.",
-          "We took the expressway to avoid the local streets."
-        ],
-        "forms": [
-          "expressways"
-        ],
-        "wordFamily": [
-          {
-            "word": "express",
-            "pos": "adjective",
-            "chinese": "快速的；特快的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "expressway 由 express（快速的，源自拉丁语 exprimere『挤出、明确表达』，后引申为直达快运）加 way 组成，20 世纪初在美国用来命名城市快速路。",
-        "mnemonic": "express（特快）+ way（路）= 快速公路 expressway。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'expressway' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国城市交通日常词；芝加哥、纽约等地多用 expressway 称呼城市快速路。"
-        },
+        "translation": "快速路；高速公路",
         "americanEnglish": {
           "status": "american",
-          "explanation": "expressway 是美式说法；英国全封闭高速叫 motorway，双向分隔公路叫 dual carriageway，不用 expressway 指本国道路。",
+          "explanation": "Yes — 'expressway' is an American term, used especially around Chicago, New York, and other Eastern and Midwestern cities for a divided, limited-access highway.",
           "evidence": [
-            "芝加哥 Kennedy Expressway",
-            "美国路牌：expressway entrance"
+            "Many roads carry it in their names: the Dan Ryan Expressway and Kennedy Expressway in Chicago, the Long Island Expressway in New York.",
+            "In some states an expressway may have a few at-grade intersections, unlike a true freeway, though most speakers use the words loosely.",
+            "Californians rarely use it, preferring 'freeway'; elsewhere 'highway' or 'interstate' is the generic word.",
+            "British English uses 'motorway' or 'dual carriageway' instead."
           ]
         },
+        "terms": [
+          {
+            "term": "expressway",
+            "chinese": "快速路；高速公路",
+            "ipa": "/ɪkˈsprɛsˌweɪ/",
+            "originalMeaning": "A divided highway for fast traffic with limited points of access, built to move vehicles quickly through or around a city. American term, regional in everyday use.",
+            "synonyms": [
+              "freeway",
+              "highway",
+              "interstate",
+              "parkway"
+            ],
+            "antonyms": [
+              "side street",
+              "local road"
+            ],
+            "examples": [
+              "The expressway into the city was bumper-to-bumper this morning.",
+              "They're widening the expressway near the airport, so expect delays."
+            ],
+            "historicalEvolution": "Formed in the US in the 1940s from 'express' in the sense of fast and direct, as in an express train, plus 'way'. It spread with postwar urban highway building in Eastern and Midwestern cities."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈsprɛs ˌweɪ",
-          "fastIpa": "ɪkˈsprɛsˌweɪ",
-          "notes": "重音在第二音节 press；首音节弱读 /ɪk/，way 次重音，不要读成三个等重音节。"
+          "slowIpa": "/ɪk.ˈsprɛs.weɪ/",
+          "fastIpa": "/ɪkˈsprɛsweɪ/",
+          "carefulSpeakerGuide": "Three syllables: ik-SPRESS-way, main stress on SPRESS, lighter stress on way. The x is 'ks', and the k joins the next syllable's 'spr' cluster.",
+          "fastSpeechFeatures": [
+            "The first vowel is weak, often /ɪ/ or schwa: /əkˈsprɛsweɪ/.",
+            "The s at the end of 'press' runs into 'way' without a pause.",
+            "The p in 'spr' is unaspirated after s."
+          ],
+          "intonationAndChunking": "Alone: ex-PRESS-way↘. In 'the Long Island ex-PRESS-way' the main stress stays on PRESS.",
+          "keyDifference": "Stress the second syllable, not the first ('EX-press-way' is a common error), and keep the 'ks' plus 'spr' without inserted vowels."
         },
-        "usageNotes": "图上标音重音位置对，美式读作 ɪkˈsprɛsˌweɪ。⚠️ expressway 不完全等于 freeway：有些城市的 expressway 收费甚至有路口，freeway 则全封闭无路口。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "expressway",
+              "explanation": "Plural 'expressways'. Prepositions: 'on the expressway', 'take the expressway'. Often capitalized as part of a road name: 'the Kennedy Expressway'. Not used as a verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a busy multi-lane urban expressway curving between high-rise buildings in a Midwestern city at morning rush hour, cars packed in both directions; elevated wide shot from a pedestrian bridge, soft early sunlight and light haze. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈsprɛsweɪ/"
       }
     },
     {
       "id": "05",
       "word": "overpass",
       "chinese": "立交桥（跨线桥）",
-      "ipa": "ˈoʊvɚˌpæs",
+      "ipa": "/ˈoʊvɚpæs/",
       "image": "vocab/highways/05.webp",
       "analysis": {
-        "sense": "A bridge that carries one road over another road or a railroad, so traffic passes above instead of crossing at the same level.",
-        "definition": "A structure that lets a road or path pass over another road, railway, or obstacle without intersecting it at ground level.",
-        "examples": [
-          "The truck got stuck under the overpass.",
-          "Turn left just after the overpass."
-        ],
-        "forms": [
-          "overpasses"
-        ],
-        "wordFamily": [
-          {
-            "word": "pedestrian overpass",
-            "pos": "noun",
-            "chinese": "行人跨线桥"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "overpass 由 over（在上方）加 pass（通过）组成，20 世纪初随美国铁路和公路立交建设普及，字面就是『从上面通过』。",
-        "mnemonic": "over（上方）+ pass（通过）= 从另一条路上方跨过去的 overpass。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'overpass' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国开车指路日常词；underpass 是它对应的下穿通道。"
-        },
+        "translation": "跨线桥；高架桥",
         "americanEnglish": {
           "status": "american",
-          "explanation": "overpass 是美式说法；英国对应词是 flyover，美国日常不用 flyover 指立交桥。",
+          "explanation": "Yes — 'overpass' is the American word for a bridge carrying one road over another; British English says 'flyover' (for roads) or 'footbridge' (for pedestrians).",
           "evidence": [
-            "美国导航提示：stay left at the overpass",
-            "限高标志常贴在 overpass 下方"
+            "Traffic reports: 'a stalled car just past the Main Street overpass'.",
+            "Americans also say 'pedestrian overpass' for a footbridge over a highway.",
+            "The opposite structure, where your road goes under, is an 'underpass'.",
+            "British 'flyover' is understood but not used for this in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "overpass",
+            "chinese": "跨线桥；高架桥",
+            "ipa": "/ˈoʊvɚˌpæs/",
+            "originalMeaning": "A bridge that carries a road, railroad, or walkway over another road, so the two cross at different levels without meeting. Standard American term.",
+            "synonyms": [
+              "flyover",
+              "bridge",
+              "viaduct"
+            ],
+            "antonyms": [
+              "underpass",
+              "tunnel"
+            ],
+            "examples": [
+              "We pulled under an overpass to wait out the hailstorm.",
+              "Kids were waving at the trucks from the overpass."
+            ],
+            "historicalEvolution": "Formed in the US in the late 1920s from 'over' plus 'pass', a way through. It came into wide use with highway construction in the 1930s, alongside 'underpass'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ vɚ ˌpæs",
-          "fastIpa": "ˈoʊvɚˌpæs",
-          "notes": "重音在第一音节 o-；ver 弱读 /vɚ/ 带儿化音，pass 次重音读 /pæs/。"
+          "slowIpa": "/ˈoʊ.vɚ.pæs/",
+          "fastIpa": "/ˈoʊvɚpæs/",
+          "carefulSpeakerGuide": "Three syllables: OH-ver-pass, main stress on OH, a light secondary beat on pass. American 'pass' uses the 'cat' vowel, not British 'ah'.",
+          "fastSpeechFeatures": [
+            "The middle syllable is an r-colored schwa: /vɚ/.",
+            "The final vowel is /æ/, as in 'cat': /pæs/.",
+            "In 'under the overpass' the vowels link: /ðiˈoʊvɚpæs/ with 'the' as /ði/ before the vowel."
+          ],
+          "intonationAndChunking": "Alone: O-ver-pass↘. In 'the Main Street O-verpass' the main stress usually stays on the name, with OVER as a second peak.",
+          "keyDifference": "Use v (teeth on lip), not w, in 'over', and the American 'a' in 'pass'."
         },
-        "usageNotes": "图上标音把双元音写错，美式读作 ˈoʊvɚˌpæs。⚠️ 图上译『天桥』不准确：overpass 主要是车行跨线桥；行人过街天桥美国多说 pedestrian bridge。英国说法 flyover 不要搬到美国。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "overpass",
+              "explanation": "Plural 'overpasses'. Prepositions: 'under the overpass' (driving beneath it), 'on the overpass' (on top of it), 'cross the overpass'. Often modified by a street name: 'the Fifth Avenue overpass'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a concrete highway overpass spans a busy multi-lane road, cars streaming beneath and a pickup truck crossing on top; low-angle wide shot from the roadside, clear afternoon sunlight casting a sharp shadow under the bridge. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊvɚpæs/"
       }
     },
     {
       "id": "06",
       "word": "interchange",
       "chinese": "互通式立交桥",
-      "ipa": "ˈɪntɚˌtʃeɪndʒ",
+      "ipa": "/ˈɪnɚtʃeɪndʒ/",
       "image": "vocab/highways/06.webp",
       "analysis": {
-        "sense": "A junction where two highways cross at different levels and ramps let drivers switch from one highway to the other without stopping.",
-        "definition": "A system of ramps and bridges connecting two or more highways so vehicles can change direction or road without traffic lights.",
-        "examples": [
-          "Take the interchange to switch from I-5 to I-90.",
-          "The new interchange eased traffic near the airport."
-        ],
-        "forms": [
-          "interchanges"
-        ],
-        "wordFamily": [
-          {
-            "word": "interchangeable",
-            "pos": "adjective",
-            "chinese": "可互换的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "interchange 源自古法语 entrechangier，inter- 是『相互之间』，change 是『交换』，本义是互换；用在公路上指两条高速之间靠匝道『互换』车流的立交枢纽。",
-        "mnemonic": "inter（相互）+ change（换）= 两条高速互换车流的 interchange。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'interchange' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "交通工程与导航用语，日常指路也常用。"
-        },
+        "translation": "互通式立交；立交枢纽",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英都用；英国日常口语更常说 junction，美国高速枢纽多说 interchange。",
+          "explanation": "Yes — 'interchange' is the standard American term for a junction where highways cross at different levels and ramps connect them.",
           "evidence": [
-            "美国导航：use the interchange to merge onto I-90",
-            "工程报道：a new highway interchange"
+            "Traffic reports name them: 'the 405-101 interchange', 'the Turnpike interchange'.",
+            "Specific designs have American names: 'cloverleaf', 'stack', 'diamond interchange'.",
+            "In casual speech drivers often say 'where the 10 meets the 405' or 'the junction'.",
+            "Shared with British English, where motorway junctions are also called interchanges."
           ]
         },
+        "terms": [
+          {
+            "term": "interchange",
+            "chinese": "互通式立交；立交枢纽",
+            "ipa": "/ˈɪntɚˌtʃeɪndʒ/",
+            "originalMeaning": "A road junction where highways cross at different levels, with ramps and bridges letting drivers move from one to another without stopping at signals. Neutral, standard.",
+            "synonyms": [
+              "junction",
+              "cloverleaf",
+              "highway intersection"
+            ],
+            "antonyms": [
+              "at-grade intersection"
+            ],
+            "examples": [
+              "The accident happened right at the interchange, so both highways are backed up.",
+              "They're rebuilding the interchange to add a direct ramp to the airport."
+            ],
+            "historicalEvolution": "From 'interchange', meaning an exchange, from Old French 'entrechangier'. The road-engineering sense of a multi-level highway junction dates from the 1940s in the US."
+          },
+          {
+            "term": "cloverleaf interchange",
+            "chinese": "苜蓿叶式立交",
+            "ipa": "/ˈkloʊvɚˌlif ˈɪntɚˌtʃeɪndʒ/",
+            "originalMeaning": "An interchange with four looping ramps that, seen from above, look like a four-leaf clover, letting drivers turn left by looping right. Standard road term; often just 'a cloverleaf'.",
+            "synonyms": [
+              "cloverleaf"
+            ],
+            "antonyms": [
+              "stack interchange",
+              "diamond interchange"
+            ],
+            "examples": [
+              "Merging in a cloverleaf interchange is stressful because traffic enters and exits in the same short lane.",
+              "Older cloverleaf interchanges are being replaced with safer designs."
+            ],
+            "historicalEvolution": "The design was patented in the US in 1916 and first built in New Jersey in 1929; its shape gave the name, which became common in mid-20th-century American highway building."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪn tɚ ˌtʃeɪndʒ",
-          "fastIpa": "ˈɪntɚˌtʃeɪndʒ",
-          "notes": "重音在第一音节 in-；ter 弱读 /tɚ/，change 次重音，ch 读 /tʃ/ 不是 /k/。"
+          "slowIpa": "/ˈɪn.tɚ.tʃeɪndʒ/",
+          "fastIpa": "/ˈɪnɚtʃeɪndʒ/",
+          "carefulSpeakerGuide": "Three syllables: IN-ter-change, main stress on IN for the noun. The verb 'to interchange' is stressed at the end, so do not mix them up.",
+          "fastSpeechFeatures": [
+            "The t after n is often dropped in fast American speech: /ˈɪnɚtʃeɪndʒ/.",
+            "The middle syllable is a single r-colored schwa.",
+            "The ending 'ange' is /eɪndʒ/, with n and dʒ together."
+          ],
+          "intonationAndChunking": "Alone: IN-ter-change↘. In 'the four-oh-five INterchange' the stress can shift onto the route number, with IN as a second peak.",
+          "keyDifference": "For the noun, stress IN; say the final 'nj' sound fully instead of ending on 'n' or 'ch'."
         },
-        "usageNotes": "图上标音拼写失真严重，美式读作 ˈɪntɚˌtʃeɪndʒ。interchange 强调能换路的枢纽，只是跨过去不换路的桥是 overpass。"
+        "grammar": {
+          "structure": "Countable noun (verb stress differs)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "interchange",
+              "explanation": "Plural 'interchanges'. Prepositions: 'at the interchange', 'through the interchange'. Usually modified by the roads it joins: 'the I-95/I-495 interchange'. As a noun it can also mean an exchange of ideas; the verb 'interchange' and adjective 'interchangeable' mean swap or swappable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: aerial view of a large multi-level highway interchange with curving ramps and stacked bridges, cars flowing through the loops; high drone shot looking straight down at an angle, bright midday light, green landscaping between the ramps. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪnɚtʃeɪndʒ/"
       }
     },
     {
       "id": "07",
       "word": "toll",
       "chinese": "通行费",
-      "ipa": "toʊl",
+      "ipa": "/toʊl/",
       "image": "vocab/highways/07.webp",
       "analysis": {
-        "sense": "Money paid to use a particular road, bridge, or tunnel.",
-        "definition": "A charge paid by drivers for using a toll road, bridge, or tunnel, usually collected at a tollbooth or electronically.",
-        "examples": [
-          "The toll for this bridge is eight dollars.",
-          "We paid the toll with our FasTrak account."
-        ],
-        "forms": [
-          "tolls"
-        ],
-        "wordFamily": [
-          {
-            "word": "toll road",
-            "pos": "noun",
-            "chinese": "收费公路"
-          },
-          {
-            "word": "toll-free",
-            "pos": "adjective",
-            "chinese": "免费通行的；免费电话的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "toll 源自古英语 toll（税、费），更早经拉丁语 teloneum 追溯到希腊语 telōnion（税关）。收费过路的制度在中世纪欧洲就已存在，美国的收费公路和收费桥沿用这个词。",
-        "mnemonic": "toll 像『投』币过关：过桥过路先交 toll。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'toll' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "开车日常词；pay the toll 是固定搭配。"
-        },
+        "translation": "通行费",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国收费站多已电子收费，toll 仍是账单和路牌上的标准词。",
+          "explanation": "Yes — 'toll' is the standard American word for the fee to use a road, bridge, or tunnel, and toll roads are common in the Northeast, Florida, and Texas.",
           "evidence": [
-            "路牌：toll road、toll ahead",
-            "账单：bridge toll"
+            "Americans say 'pay the toll', 'toll road', 'toll bridge', and 'the tolls on the Jersey Turnpike'.",
+            "Electronic systems like E-ZPass and FasTrak collect tolls without stopping.",
+            "Navigation apps offer an 'Avoid tolls' setting, a familiar American phrase.",
+            "Shared with British English, though toll roads are rarer in Britain."
           ]
         },
+        "terms": [
+          {
+            "term": "toll",
+            "chinese": "通行费",
+            "ipa": "/toʊl/",
+            "originalMeaning": "A fee that drivers must pay to use a particular road, bridge, or tunnel, collected at a booth or electronically. Neutral.",
+            "synonyms": [
+              "fee",
+              "charge",
+              "fare"
+            ],
+            "antonyms": [
+              "free access"
+            ],
+            "examples": [
+              "The toll to cross the bridge into Manhattan is over fifteen dollars.",
+              "I took the long way to avoid the tolls."
+            ],
+            "historicalEvolution": "From Old English 'toll', a tax or duty, borrowed early from Latin 'telonium', a tollhouse, from Greek. Road and bridge tolls have been charged in England since the Middle Ages."
+          },
+          {
+            "term": "toll road",
+            "chinese": "收费公路",
+            "ipa": "/ˈtoʊl ˌroʊd/",
+            "originalMeaning": "A road on which drivers must pay a toll, often called a turnpike in the eastern US. Standard term.",
+            "synonyms": [
+              "turnpike",
+              "tollway",
+              "pike"
+            ],
+            "antonyms": [
+              "freeway",
+              "free road"
+            ],
+            "examples": [
+              "The toll road is faster, but it costs about eight dollars each way.",
+              "Most of the toll roads in Florida use electronic tolling now."
+            ],
+            "historicalEvolution": "A compound of 'toll' and 'road' recorded from the 1800s, when private turnpike companies charged tolls; modern US toll roads expanded after World War II."
+          },
+          {
+            "term": "take a toll",
+            "chinese": "造成损害；带来损失",
+            "ipa": "/ˌteɪk ə ˈtoʊl/",
+            "originalMeaning": "To cause damage, harm, or loss over time, often in 'take a toll on' someone or something. Figurative use of a payment exacted. Neutral.",
+            "synonyms": [
+              "wear down",
+              "harm",
+              "take its toll"
+            ],
+            "antonyms": [
+              "benefit",
+              "strengthen"
+            ],
+            "examples": [
+              "Two hours of commuting a day really takes a toll on you.",
+              "The drought has taken a heavy toll on local farms."
+            ],
+            "historicalEvolution": "From 'toll' meaning a price or payment exacted; the figurative sense of a cost in damage or lives, as in 'death toll', is recorded from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "toʊl",
-          "fastIpa": "toʊl",
-          "notes": "单音节，读 /toʊl/；元音是双元音 /oʊ/，词尾 l 要发音，不要读成『偷』。"
+          "slowIpa": "/ˈtoʊl/",
+          "fastIpa": "/toʊl/",
+          "carefulSpeakerGuide": "One syllable: TOHL. Aspirated t, glide o to oo, and finish with a dark l, back of the tongue raised.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /toʊɫ/.",
+            "In 'toll road' the l runs into r without a vowel: /ˈtoʊl‿roʊd/.",
+            "The vowel can sound slightly lengthened before the dark l."
+          ],
+          "intonationAndChunking": "Alone it falls: TOLL↘. In the compound 'TOLL road' the stress falls on TOLL; in 'take a TOLL on' the noun is stressed.",
+          "keyDifference": "Say the final dark l; without it 'toll' sounds like 'toe'. Do not confuse it with 'tall' /tɔl/."
         },
-        "usageNotes": "图上标音方向接近，美式读作 toʊl。toll-free 除了『免通行费』，在美国更常见的意思是 1-800 免费电话。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toll",
+              "explanation": "Plural 'tolls'. Verbs: 'pay a toll', 'charge a toll', 'collect tolls'. As a modifier in compounds: 'toll road', 'toll bridge', 'toll plaza', 'toll-free number' (a phone number with no charge to the caller). A separate verb 'toll' means a bell ringing slowly."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a driver's arm reaches out of a car window to hand cash to a toll collector inside a booth at a highway toll plaza; medium close-up from beside the car, morning sunlight, a line of cars behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/toʊl/"
       }
     },
     {
       "id": "08",
       "word": "tollbooth",
       "chinese": "收费亭",
-      "ipa": "ˈtoʊlˌbuθ",
+      "ipa": "/ˈtoʊlbuθ/",
       "image": "vocab/highways/08.webp",
       "analysis": {
-        "sense": "A small booth beside a toll road or bridge where drivers stop to pay the toll.",
-        "definition": "A small structure at a toll plaza where an attendant or machine collects payment from passing drivers.",
-        "examples": [
-          "Slow down as you approach the tollbooth.",
-          "The tollbooth only accepts exact change."
-        ],
-        "forms": [
-          "tollbooths"
-        ],
-        "wordFamily": [
-          {
-            "word": "booth",
-            "pos": "noun",
-            "chinese": "小亭子；隔间"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "tollbooth 由 toll（通行费）加 booth（小亭子，源自古诺尔斯语 búð『小屋、摊位』）组成，字面就是『收通行费的小亭子』。",
-        "mnemonic": "toll（费）+ booth（亭子）= 收费亭 tollbooth。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'tollbooth' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "开车日常词；电子收费普及后实体 tollbooth 在美国越来越少。"
-        },
+        "translation": "收费亭",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英都用；美国大型收费站整体常叫 toll plaza，单个亭子是 tollbooth。",
+          "status": "american",
+          "explanation": "Yes — 'tollbooth' (also spelled 'toll booth') is the usual American word for the small booth where drivers stop to pay a toll.",
           "evidence": [
-            "路牌：tollbooth ahead",
-            "日常说法：stop at the tollbooth"
+            "Common in speech and news: 'the line at the tollbooth', 'the tollbooth attendant'.",
+            "The row of booths is the 'toll plaza'; many states are replacing tollbooths with cashless electronic tolling.",
+            "Both one-word and two-word spellings appear; 'tollbooth' is common in American dictionaries.",
+            "Understood in British English, where 'toll booth' is also used."
           ]
         },
+        "terms": [
+          {
+            "term": "tollbooth",
+            "chinese": "收费亭",
+            "ipa": "/ˈtoʊlˌbuθ/",
+            "originalMeaning": "A small booth at the side of a lane on a toll road, bridge, or tunnel where an attendant or machine collects payment from drivers. Standard American term.",
+            "synonyms": [
+              "toll booth",
+              "toll plaza",
+              "toll gate"
+            ],
+            "antonyms": [
+              "open-road tolling"
+            ],
+            "examples": [
+              "Have your cash ready before we get to the tollbooth.",
+              "The old tollbooths were torn down when the state went cashless."
+            ],
+            "historicalEvolution": "A compound of 'toll' and 'booth', a small shelter, recorded from the 1800s. It became an iconic part of American highway travel with the turnpikes of the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtoʊl ˌbuθ",
-          "fastIpa": "ˈtoʊlˌbuθ",
-          "notes": "重音在 toll，booth 次重音；booth 词尾 th 读清音 /θ/，不要读成 /s/ 或 /f/。"
+          "slowIpa": "/ˈtoʊl.buθ/",
+          "fastIpa": "/ˈtoʊlbuθ/",
+          "carefulSpeakerGuide": "Two syllables: TOHL-booth, stress on TOLL. 'Booth' ends in a soft voiceless th, tongue between the teeth, not s or f.",
+          "fastSpeechFeatures": [
+            "The dark l runs straight into b: /ˈtoʊɫbuθ/.",
+            "Some Americans say 'booth' with a voiced /ð/; /θ/ is more common.",
+            "In 'at the tollbooth' the article reduces: /æt ðə ˈtoʊlbuθ/."
+          ],
+          "intonationAndChunking": "Alone: TOLL-booth↘. In 'pay at the TOLL-booth' the compound keeps its first-syllable stress.",
+          "keyDifference": "End with th, not s ('toll-boos') or f ('toll-boof'), and keep the l before b."
         },
-        "usageNotes": "图上标音把双元音和 th 都写错，美式读作 ˈtoʊlˌbuθ。⚠️ 一排收费亭组成的收费站整体美国多说 toll plaza，不要只说 tollbooth。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tollbooth",
+              "explanation": "Plural 'tollbooths'. Prepositions: 'at the tollbooth', 'through the tollbooth', 'stop at a tollbooth'. Spelled as one word or two ('toll booth'); be consistent in one text."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a row of lit tollbooths across a multi-lane highway at night, cars slowing as they pull up to each window, a collector visible in one booth; wide shot from slightly above, cool overhead lights and red taillights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtoʊlbuθ/"
       }
     },
     {
       "id": "09",
       "word": "tollgate",
       "chinese": "收费站（收费关卡）",
-      "ipa": "ˈtoʊlˌɡeɪt",
+      "ipa": "/ˈtoʊlɡeɪt/",
       "image": "vocab/highways/09.webp",
       "analysis": {
-        "sense": "A gate or barrier across a road where drivers must stop and pay a toll before going through.",
-        "definition": "A checkpoint on a toll road with a gate or barrier that opens after the toll is paid.",
-        "examples": [
-          "The tollgate lifted after we paid.",
-          "Traffic backed up at the tollgate during rush hour."
-        ],
-        "forms": [
-          "tollgates"
-        ],
-        "wordFamily": [
-          {
-            "word": "gate",
-            "pos": "noun",
-            "chinese": "大门；关卡"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "tollgate 由 toll（通行费）加 gate（门、关卡）组成。历史上收费公路在关卡处设横杆收钱，tollgate 就是那道『交钱才开的门』，后来也泛指收费站。",
-        "mnemonic": "toll（费）+ gate（门）= 交钱才开门的 tollgate。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'tollgate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "美国能懂但日常更常说 toll plaza 或 tollbooth；tollgate 偏书面或指带横杆的关卡。"
-        },
+        "translation": "收费站；收费关卡",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英都用；美国日常首选 toll plaza，tollgate 不是英式专有词，可以保留使用。",
+          "status": "not_american",
+          "explanation": "No — on modern American highways people say 'toll plaza' or 'tollbooth'; 'tollgate' sounds historical, like a gate on an old turnpike, and survives mainly in place names.",
           "evidence": [
-            "美国收费公路的历史资料用 tollgate 指设横杆的收费关卡",
-            "日常指整排收费站时说 toll plaza"
+            "US traffic reports and road signs use 'toll plaza' ('Toll Plaza 1 Mile') for a modern toll collection point.",
+            "'Tollgate' appears in American place and street names, such as Tollgate Road, from old turnpikes.",
+            "Americans understand it, but saying 'We stopped at the tollgate' sounds old-fashioned or translated.",
+            "It is used in other Englishes, for example in parts of Asia and Africa, for highway toll stations."
           ]
         },
+        "terms": [
+          {
+            "term": "tollgate",
+            "chinese": "收费站；收费关卡",
+            "ipa": "/ˈtoʊlˌɡeɪt/",
+            "originalMeaning": "A gate or barrier across a road that opens once the toll is paid; in American English mostly historical, with 'toll plaza' used for modern highways.",
+            "synonyms": [
+              "toll plaza",
+              "tollbooth",
+              "toll barrier"
+            ],
+            "antonyms": [
+              "open road"
+            ],
+            "examples": [
+              "The museum has a replica of the tollgate that once stood on the old turnpike.",
+              "The arm of the tollgate lifted as soon as the card reader beeped."
+            ],
+            "historicalEvolution": "A compound of 'toll' and 'gate' recorded from the 1700s, when turnpike trusts in Britain and America blocked roads with gates until travelers paid. As gates gave way to booths and electronic tolling, 'toll plaza' replaced it in American use."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtoʊl ˌɡeɪt",
-          "fastIpa": "ˈtoʊlˌɡeɪt",
-          "notes": "重音在 toll，gate 次重音读 /ɡeɪt/；不要把 gate 读成『盖特』的平调。"
+          "slowIpa": "/ˈtoʊl.ɡeɪt/",
+          "fastIpa": "/ˈtoʊlɡeɪt/",
+          "carefulSpeakerGuide": "Two syllables: TOHL-gate, stress on TOLL. Dark l, then a hard g, the 'ay' glide, and a light t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottalized: /ˈtoʊlɡeɪʔ/.",
+            "The dark l runs straight into g without a vowel.",
+            "Before a vowel the t can flap: 'tollgate on' /ˈtoʊlɡeɪɾ‿ɑn/."
+          ],
+          "intonationAndChunking": "Alone: TOLL-gate↘. In 'the old TOLL-gate' the compound keeps its first-syllable stress.",
+          "keyDifference": "Keep the l before g; dropping it makes 'toe-gate'. Stress TOLL, not gate."
         },
-        "usageNotes": "⚠️ 图上译『收费站』；这里强调带横杆的『收费关卡』，整排收费站美国更常说 toll plaza。图上标音方向接近，美式读作 ˈtoʊlˌɡeɪt。⚠️ 在美国指一整排收费站时 toll plaza 更地道，tollgate 更像单个带横杆的关卡。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tollgate",
+              "explanation": "Plural 'tollgates'. Prepositions: 'at the tollgate', 'through the tollgate'. In American English prefer 'toll plaza' for the station and 'tollbooth' for the individual booth."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a toll barrier arm rises in front of a small car at a quiet highway toll lane, a booth beside it, green hills behind; medium shot from behind the car, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtoʊlɡeɪt/"
       }
     },
     {
       "id": "10",
       "word": "ramp",
       "chinese": "匝道",
-      "ipa": "ræmp",
+      "ipa": "/ræmp/",
       "image": "vocab/highways/10.webp",
       "analysis": {
-        "sense": "A short sloping road that connects a highway with another road, used for entering or leaving the highway.",
-        "definition": "An inclined roadway joining two levels of traffic, especially an on-ramp or off-ramp at a highway interchange.",
-        "examples": [
-          "Take the on-ramp and merge carefully.",
-          "The exit ramp was icy this morning."
-        ],
-        "forms": [
-          "ramps"
-        ],
-        "wordFamily": [
-          {
-            "word": "on-ramp",
-            "pos": "noun",
-            "chinese": "入口匝道"
-          },
-          {
-            "word": "off-ramp",
-            "pos": "noun",
-            "chinese": "出口匝道"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "ramp 源自法语 rampe（斜坡），来自动词 ramper（攀爬）。本义是斜坡，用在公路上指连接不同高度车道的斜坡匝道；美国高速标志固定用 on-ramp 和 off-ramp。",
-        "mnemonic": "ramp 是『斜坡』：上下高速靠这段斜坡匝道 ramp。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'ramp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国开车日常词；on-ramp / off-ramp 是路牌固定说法。"
-        },
+        "translation": "匝道",
         "americanEnglish": {
           "status": "american",
-          "explanation": "高速匝道义是美式用法；英国对应说法是 slip road，美国不用 slip road。",
+          "explanation": "Yes — 'ramp' is the American word for the short road that leads onto or off a highway; British English says 'slip road'.",
           "evidence": [
-            "路牌：on-ramp、off-ramp",
-            "导航：take the ramp onto I-280"
+            "Americans say 'on-ramp' and 'off-ramp' or 'entrance ramp' and 'exit ramp'.",
+            "Traffic reports: 'the ramp to the northbound 5 is closed'.",
+            "Some US highways have 'ramp meters', traffic lights that control cars entering from the ramp.",
+            "British 'slip road' is not used in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "ramp",
+            "chinese": "匝道",
+            "ipa": "/ræmp/",
+            "originalMeaning": "A short, usually sloping road that connects a highway with another road, used to enter or leave the highway. Standard American term.",
+            "synonyms": [
+              "slip road",
+              "access road",
+              "on-ramp",
+              "off-ramp"
+            ],
+            "antonyms": [
+              "main lanes",
+              "mainline"
+            ],
+            "examples": [
+              "Speed up on the ramp so you can merge smoothly.",
+              "The ramp to the airport is closed, so take the next exit."
+            ],
+            "historicalEvolution": "From French 'rampe', a slope, from 'ramper', to climb. In English it meant a sloping surface from the 1700s; the highway sense arose in the US with limited-access roads in the 1930s and 1940s."
+          },
+          {
+            "term": "on-ramp",
+            "chinese": "入口匝道",
+            "ipa": "/ˈɑnˌræmp/",
+            "originalMeaning": "A ramp for entering a highway; figuratively, a first step or easy way into something. Standard American term.",
+            "synonyms": [
+              "entrance ramp",
+              "slip road",
+              "gateway"
+            ],
+            "antonyms": [
+              "off-ramp",
+              "exit ramp"
+            ],
+            "examples": [
+              "There's a long line of cars backed up on the on-ramp.",
+              "The free course is an on-ramp for people new to coding."
+            ],
+            "historicalEvolution": "Formed in American English in the mid-20th century with 'off-ramp'; the figurative sense of an entry point spread in business and tech writing from the 1990s."
+          },
+          {
+            "term": "ramp up",
+            "chinese": "加大；逐步提高",
+            "ipa": "/ˌræmp ˈʌp/",
+            "originalMeaning": "To increase the amount, speed, or intensity of something, especially gradually. Phrasal verb; common in business.",
+            "synonyms": [
+              "step up",
+              "scale up",
+              "increase"
+            ],
+            "antonyms": [
+              "ramp down",
+              "wind down",
+              "scale back"
+            ],
+            "examples": [
+              "The factory is ramping up production for the holiday season.",
+              "Police ramped up patrols on the freeway over the long weekend."
+            ],
+            "historicalEvolution": "From the image of moving up a slope, the phrasal verb is recorded in American business and engineering use from the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ræmp",
-          "fastIpa": "ræmp",
-          "notes": "单音节读 /ræmp/；a 是 /æ/ 张大嘴，不要读成『让普』。"
+          "slowIpa": "/ˈræmp/",
+          "fastIpa": "/ræmp/",
+          "carefulSpeakerGuide": "One syllable: RAMP. American r with the tongue curled back, the open 'cat' vowel, then m and p together, lips closed.",
+          "fastSpeechFeatures": [
+            "The vowel is nasalized before m: /ræ̃mp/.",
+            "In 'ramp up' the p links into the vowel: /ˌræmp‿ˈʌp/.",
+            "Before a consonant the p may be unreleased: 'ramp to' /ˈræmp̚ tə/."
+          ],
+          "intonationAndChunking": "Alone it falls: RAMP↘. In 'ON-ramp' and 'OFF-ramp' the first part carries the stress; in 'ramp UP' the particle does.",
+          "keyDifference": "Start with an American r, not l or w ('lamp', 'wamp'), and close the lips for both m and p."
         },
-        "usageNotes": "图上标音把元音写成 a，美式读作 ræmp。⚠️ 图上还译『斜坡』，那是 ramp 的本义；高速语境里 ramp 就是匝道，入口 on-ramp、出口 off-ramp。英国说法 slip road 不要搬到美国。"
+        "grammar": {
+          "structure": "Countable noun; also a phrasal verb in 'ramp up'",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ramp",
+              "explanation": "Plural 'ramps'. Prepositions: 'on the ramp', 'take the ramp to', 'the ramp onto/off the highway'. Compounds: 'on-ramp', 'off-ramp', 'exit ramp', 'wheelchair ramp' (a slope for a wheelchair)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a curving highway on-ramp rising to join a busy multi-lane freeway, a few cars accelerating along it; elevated wide shot, late-afternoon golden light, landscaped embankments. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ræmp/"
       }
     },
     {
       "id": "11",
       "word": "exit",
       "chinese": "出口",
-      "ipa": "ˈɛɡzɪt",
+      "ipa": "/ˈɛɡzɪt/",
       "image": "vocab/highways/11.webp",
       "analysis": {
-        "sense": "A place where vehicles leave a highway, or a door or passage for leaving a building.",
-        "definition": "A way out, especially a ramp or opening where traffic leaves a highway, marked with an exit number and destination signs.",
-        "examples": [
-          "Take exit 12 for downtown.",
-          "We missed our exit and had to turn around."
-        ],
-        "forms": [
-          "exits",
-          "exited",
-          "exiting"
-        ],
-        "wordFamily": [
-          {
-            "word": "exit ramp",
-            "pos": "noun",
-            "chinese": "出口匝道"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "entrance"
-        ],
-        "confusables": [],
-        "history": "exit 源自拉丁语 exitus（出去），来自动词 exire（ex- 向外 + ire 走）。舞台剧本里 exit 本是『演员下场』的提示，后来成为一切『出口』的通用词。",
-        "mnemonic": "ex-（向外）+ it（走）= 往外走的 exit 出口。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'exit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词；美国高速出口带编号，take exit 12 是固定说法。"
-        },
+        "translation": "出口",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国高速 exit 编号与里程对应，是导航和路牌的标准词。",
+          "status": "american",
+          "explanation": "Yes — Americans call the place where you leave a highway an 'exit', usually with a number ('Exit 42'); British English calls it a 'junction' on motorways.",
           "evidence": [
-            "路牌：EXIT 12、exit only",
-            "导航：take the next exit"
+            "Directions use it constantly: 'Take Exit 12', 'Get off at the next exit', 'I missed my exit.'",
+            "US exits are numbered, and many states number them by mile marker.",
+            "New Jersey is famous for identifying where people live by Turnpike exit.",
+            "In British English 'exit' exists, but motorway directions use 'junction'."
           ]
         },
+        "terms": [
+          {
+            "term": "exit",
+            "chinese": "出口",
+            "ipa": "/ˈɛɡzɪt/",
+            "originalMeaning": "A ramp or point where vehicles leave a highway, usually marked with a number and destination signs; more generally, a way out. Standard American term.",
+            "synonyms": [
+              "off-ramp",
+              "exit ramp",
+              "turnoff",
+              "junction"
+            ],
+            "antonyms": [
+              "entrance",
+              "on-ramp"
+            ],
+            "examples": [
+              "The outlet mall is right off Exit 27.",
+              "I was talking so much I drove right past our exit."
+            ],
+            "historicalEvolution": "From Latin 'exit', 'he or she goes out', a stage direction in plays from the 1500s; the noun for a way out followed. The numbered highway exit is a 20th-century American development."
+          },
+          {
+            "term": "take the exit",
+            "chinese": "从出口驶出",
+            "ipa": "/ˌteɪk ði ˈɛɡzɪt/",
+            "originalMeaning": "To leave a highway by a particular exit; the standard way to give highway directions in American English, often 'take Exit 9'.",
+            "synonyms": [
+              "get off at",
+              "exit at",
+              "turn off at"
+            ],
+            "antonyms": [
+              "stay on",
+              "pass the exit"
+            ],
+            "examples": [
+              "Take the exit for Route 1 and then turn right at the light.",
+              "The GPS told me to take the exit, but the ramp was closed."
+            ],
+            "historicalEvolution": "Follows the pattern of 'take the road' or 'take a turn', where 'take' means choose a route; it became standard in mid-20th-century American driving directions."
+          },
+          {
+            "term": "miss your exit",
+            "chinese": "错过出口",
+            "ipa": "/ˌmɪs jɚ ˈɛɡzɪt/",
+            "originalMeaning": "To drive past the exit you meant to take, usually by accident. Very common in American conversation.",
+            "synonyms": [
+              "overshoot your exit",
+              "drive past your exit"
+            ],
+            "antonyms": [
+              "make your exit",
+              "catch your exit"
+            ],
+            "examples": [
+              "I missed my exit and had to drive ten miles to turn around.",
+              "Stay in the right lane so you don't miss your exit."
+            ],
+            "historicalEvolution": "A natural combination of 'miss' (fail to reach) and 'exit', common since numbered highway exits became widespread in the US in the 1950s and 1960s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛɡ zɪt",
-          "fastIpa": "ˈɛɡzɪt",
-          "notes": "重音在第一音节；x 读 /ɡz/ 浊音组合，不要读成 /ks/。"
+          "slowIpa": "/ˈɛɡ.zɪt/",
+          "fastIpa": "/ˈɛɡzɪt/",
+          "carefulSpeakerGuide": "Two syllables: EG-zit, stress on the first. Many Americans say EK-sit instead; both are standard. End with a light t.",
+          "fastSpeechFeatures": [
+            "The x is voiced /ɡz/ for many speakers; /ks/ is an equally standard alternative: /ˈɛksɪt/.",
+            "Final t is often unreleased or glottalized: /ˈɛɡzɪʔ/.",
+            "Before a vowel the t may flap: 'exit on the left' /ˈɛɡzɪɾ‿ɑn/."
+          ],
+          "intonationAndChunking": "Alone: EX-it↘. In 'take EXit TWELVE' the number takes the main stress; in 'I MISSED my EXit' both MISSED and EXIT are stressed.",
+          "keyDifference": "Stress the first syllable and keep the final t short; do not add a vowel ('exit-uh')."
         },
-        "usageNotes": "图上标音方向对，美式读作 ˈɛɡzɪt。exit 作动词是『离开』，但高速语境里多作名词指出口。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "exit",
+              "explanation": "Plural 'exits'. With numbers it is capitalized and takes no article: 'Take Exit 9.' Otherwise: 'the next exit', 'off the exit'. As a verb (exit, exited, exiting): 'Exit the highway at Main Street.' Related: 'exit ramp', 'exit number'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a car signals right and moves onto a highway exit ramp that splits off from the main lanes, trees along the ramp; elevated wide shot from behind, soft morning light, any overhead signs out of frame. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛɡzɪt/"
       }
     },
     {
       "id": "12",
       "word": "entrance",
       "chinese": "入口",
-      "ipa": "ˈɛntrəns",
+      "ipa": "/ˈɛntrəns/",
       "image": "vocab/highways/12.webp",
       "analysis": {
-        "sense": "A place where vehicles enter a highway, or a door or passage for entering a building.",
-        "definition": "A way in, especially the ramp or opening where traffic joins a highway or enters a parking lot or building.",
-        "examples": [
-          "The freeway entrance is two blocks ahead.",
-          "Use the side entrance after 6 p.m."
-        ],
-        "forms": [
-          "entrances"
-        ],
-        "wordFamily": [
-          {
-            "word": "entrance ramp",
-            "pos": "noun",
-            "chinese": "入口匝道"
-          },
-          {
-            "word": "enter",
-            "pos": "verb",
-            "chinese": "进入"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "exit"
-        ],
-        "confusables": [],
-        "history": "entrance 由 enter（进入，源自法语 entrer，拉丁语 intrare『走进去』）加名词后缀 -ance 构成，字面就是『进入的地方』。",
-        "mnemonic": "enter（进入）+ -ance = entrance 入口，和 exit 出口成对记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'entrance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词；freeway entrance 是美国路牌固定说法。"
-        },
+        "translation": "入口",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国高速入口匝道也说 on-ramp，entrance 更泛指入口处。",
+          "explanation": "Yes — 'entrance' is natural American English for the way onto a highway, though drivers usually say 'on-ramp' or 'entrance ramp' rather than 'entrance' alone.",
           "evidence": [
-            "路牌：freeway entrance",
-            "建筑：main entrance"
+            "US signs and directions say 'Entrance' on ramp signs and 'the entrance to I-95'.",
+            "In casual speech Americans say 'the on-ramp' or 'get on the highway at Elm Street'.",
+            "'Entrance' is very common for buildings and parks: 'the main entrance', 'park entrance'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "entrance",
+            "chinese": "入口",
+            "ipa": "/ˈɛntrəns/",
+            "originalMeaning": "A place where vehicles or people go in, such as the ramp where traffic joins a highway or the door of a building. Neutral.",
+            "synonyms": [
+              "entry",
+              "way in",
+              "on-ramp",
+              "access point"
+            ],
+            "antonyms": [
+              "exit",
+              "way out"
+            ],
+            "examples": [
+              "The highway entrance is just past the gas station on the right.",
+              "Meet me at the north entrance of the stadium."
+            ],
+            "historicalEvolution": "From Middle French 'entrance', from 'entrer', to enter, ultimately Latin 'intrare'. It entered English in the 1500s for the act of entering, then for the place you enter."
+          },
+          {
+            "term": "entrance ramp",
+            "chinese": "入口匝道",
+            "ipa": "/ˈɛntrəns ˌræmp/",
+            "originalMeaning": "A ramp that takes traffic onto a highway; a more formal term for an on-ramp, used on signs and in traffic law. Standard American term.",
+            "synonyms": [
+              "on-ramp",
+              "slip road",
+              "access ramp"
+            ],
+            "antonyms": [
+              "exit ramp",
+              "off-ramp"
+            ],
+            "examples": [
+              "The entrance ramp is short, so you need to speed up quickly.",
+              "Crews closed the entrance ramp overnight for repaving."
+            ],
+            "historicalEvolution": "A 20th-century American compound paired with 'exit ramp', formed as limited-access highways separated entering and leaving traffic."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛn trəns",
-          "fastIpa": "ˈɛntrəns",
-          "notes": "重音在第一音节 en-；第二音节弱读 /trəns/，不要读成『恩穿斯』。"
+          "slowIpa": "/ˈɛn.trəns/",
+          "fastIpa": "/ˈɛntrəns/",
+          "carefulSpeakerGuide": "Two syllables: EN-truns, stress on the first. The second vowel is a weak schwa; end with s, not z.",
+          "fastSpeechFeatures": [
+            "The tr blend sounds close to 'chr': /ˈɛntʃrəns/.",
+            "The second syllable reduces to schwa: /trəns/.",
+            "In 'entrance ramp' the s runs straight into r: /ˈɛntrəns‿ræmp/."
+          ],
+          "intonationAndChunking": "Alone: EN-trance↘. In 'the main EN-trance' the noun keeps its first-syllable stress; in 'EN-trance ramp' the stress stays on EN.",
+          "keyDifference": "Stress EN and reduce the second vowel; do not stress the second syllable, which turns it into the verb 'entrance' (to enchant)."
         },
-        "usageNotes": "图上标音把弱读元音写成 a，美式读作 ˈɛntrəns。⚠️ entrance 重音在前是名词『入口』；动词 entranced（使着迷）重音在后，不要混读。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "entrance",
+              "explanation": "Plural 'entrances'. Prepositions: 'the entrance to the highway', 'at the entrance', 'through the main entrance'. Also uncountable for the act or right of entering: 'entrance fee', 'entrance exam'. The verb 'entrance' (en-TRANCE) means to fascinate."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a highway entrance ramp branching off a suburban road, a minivan turning onto it and heading up toward the elevated highway; wide shot from the roadside, clear morning light, landscaped grass along the ramp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛntrəns/"
       }
     },
     {
       "id": "13",
       "word": "lane",
       "chinese": "车道",
-      "ipa": "leɪn",
+      "ipa": "/leɪn/",
       "image": "vocab/highways/13.webp",
       "analysis": {
-        "sense": "One of the marked strips of a road that a single line of vehicles travels in.",
-        "definition": "A division of a roadway marked by painted lines, wide enough for one vehicle, such as the left lane or the carpool lane.",
-        "examples": [
-          "Stay in the right lane if you're driving slowly.",
-          "The carpool lane requires two or more people."
-        ],
-        "forms": [
-          "lanes"
-        ],
-        "wordFamily": [
-          {
-            "word": "carpool lane",
-            "pos": "noun",
-            "chinese": "拼车车道"
-          },
-          {
-            "word": "bike lane",
-            "pos": "noun",
-            "chinese": "自行车道"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "lane 源自古英语 lanu（窄路、小巷），本指乡间窄道。现代公路把路面划成一条条 lane；在美国开车语境里 lane 主要指车道，作街道名时也常见于 Lane 结尾的路名。",
-        "mnemonic": "lane 像一条『线』：路面划出的每条线内就是一条 lane 车道。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'lane' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "开车日常词；change lanes（变道）是固定搭配。"
-        },
+        "translation": "车道",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国的 carpool lane / HOV lane 是高速拼车道，路牌常见。",
+          "explanation": "Yes — 'lane' is the standard American word for one marked strip of a road, as in 'the left lane' and 'change lanes'.",
           "evidence": [
-            "路牌：lane ends、merge left",
-            "日常说法：change lanes"
+            "Everyday driving talk: 'Get in the right lane', 'He cut across three lanes.'",
+            "American terms: 'carpool lane' or 'HOV lane', 'fast lane', 'turn lane', 'passing lane'.",
+            "Traffic reports: 'two lanes are blocked'.",
+            "Shared with British English, where the left lane of a motorway is the slow one."
           ]
         },
+        "terms": [
+          {
+            "term": "lane",
+            "chinese": "车道",
+            "ipa": "/leɪn/",
+            "originalMeaning": "One of the strips of a road marked by painted lines, wide enough for a single line of vehicles. Neutral and standard.",
+            "synonyms": [
+              "traffic lane",
+              "travel lane"
+            ],
+            "antonyms": [
+              "shoulder",
+              "median"
+            ],
+            "examples": [
+              "Stay in the left lane if you're going to the airport.",
+              "Construction closed one lane, so traffic was crawling for miles."
+            ],
+            "historicalEvolution": "From Old English 'lanu', a narrow way or path between hedges or buildings. The sense of a marked strip of a road developed in the early 20th century with painted road lines."
+          },
+          {
+            "term": "change lanes",
+            "chinese": "变道",
+            "ipa": "/ˌtʃeɪndʒ ˈleɪnz/",
+            "originalMeaning": "To move your vehicle from one lane into another. Plural 'lanes' because two lanes are involved. Standard driving phrase.",
+            "synonyms": [
+              "switch lanes",
+              "move over",
+              "merge"
+            ],
+            "antonyms": [
+              "stay in your lane"
+            ],
+            "examples": [
+              "Always check your blind spot before you change lanes.",
+              "He kept changing lanes trying to get ahead of everyone."
+            ],
+            "historicalEvolution": "A 20th-century driving phrase following the pattern of 'change trains' and 'change seats', where the plural shows a switch from one to another."
+          },
+          {
+            "term": "stay in your lane",
+            "chinese": "做好分内事；别多管闲事",
+            "ipa": "/ˌsteɪ ɪn jɚ ˈleɪn/",
+            "originalMeaning": "Literally, keep driving in your own lane; figuratively, stick to what you know and stay out of matters outside your role. Informal; can sound rude.",
+            "synonyms": [
+              "mind your own business",
+              "stick to what you know"
+            ],
+            "antonyms": [
+              "overstep",
+              "butt in"
+            ],
+            "examples": [
+              "The new manager told the sales team to stay in their lane and leave pricing to finance.",
+              "I'm not a doctor, so I'll stay in my lane on that one."
+            ],
+            "historicalEvolution": "The literal driving instruction became a popular American figure of speech in the 2010s, especially online and in sports commentary."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "leɪn",
-          "fastIpa": "leɪn",
-          "notes": "单音节读 /leɪn/；元音是双元音 /eɪ/，不要读成『蓝』。"
+          "slowIpa": "/ˈleɪn/",
+          "fastIpa": "/leɪn/",
+          "carefulSpeakerGuide": "One syllable: LAYN. A clear l with the tongue tip up, a full 'ay' glide, and a firm final n.",
+          "fastSpeechFeatures": [
+            "The vowel is nasalized before n: /leɪ̃n/.",
+            "In 'lane is closed' the n links into the vowel: /ˈleɪn‿ɪz/.",
+            "The plural 'lanes' ends in z: /leɪnz/."
+          ],
+          "intonationAndChunking": "Alone it falls: LANE↘. In 'the LEFT lane' and 'CARpool lane' the modifier takes the stress; in 'change LANES' the noun does.",
+          "keyDifference": "Keep l and n distinct; Chinese speakers from some regions mix them ('nane', 'lame'). End with n, not ng."
         },
-        "usageNotes": "图上标音是拼写式标音，美式读作 leɪn。变道说 change lanes（复数），不要说 change lane。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "lane",
+              "explanation": "Plural 'lanes'. Prepositions: 'in the left lane' (not 'on'), 'into the next lane', 'across lanes'. Compounds: 'carpool lane', 'bike lane', 'turn lane'. 'A four-lane highway' uses the singular as a modifier."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: overhead view of a multi-lane highway with crisp painted lane lines, cars evenly spaced in each lane and one car signaling to move into the next lane; high drone shot looking down, bright midday light, sharp shadows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/leɪn/"
       }
     },
     {
       "id": "14",
       "word": "merge",
       "chinese": "并道；汇入",
-      "ipa": "mɝdʒ",
+      "ipa": "/mɝdʒ/",
       "image": "vocab/highways/14.webp",
       "analysis": {
-        "sense": "To join traffic moving in the same direction, blending into the flow without stopping.",
-        "definition": "To come together into one stream, especially when vehicles from an on-ramp join highway traffic or two lanes become one.",
-        "examples": [
-          "Merge carefully — traffic is fast here.",
-          "The two lanes merge into one after the bridge."
-        ],
-        "forms": [
-          "merges",
-          "merged",
-          "merging"
-        ],
-        "wordFamily": [
-          {
-            "word": "merger",
-            "pos": "noun",
-            "chinese": "合并（公司）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "merge 源自拉丁语 mergere（浸没、沉入），17 世纪进入英语后引申为『融入、合并』。并道就是把自己的车『沉入』主车流里。",
-        "mnemonic": "merge 是『汇入』：像水流汇合一样并入主路车流。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'merge' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "开车日常词；美国路牌 MERGE 是并道警告标志。"
-        },
+        "translation": "并道；汇入车流",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国高速入口处 merge 是司机每天用的词。",
+          "explanation": "Yes — 'merge' is the standard American verb for joining a flow of traffic, as from an on-ramp onto a highway or when two lanes become one.",
           "evidence": [
-            "路牌：MERGE、merge left",
-            "导航：merge onto I-5"
+            "US road signs read 'Merge', 'Lane Ends Merge Left', and 'Merging Traffic'.",
+            "Drivers say 'merge onto the highway' and 'let him merge'.",
+            "Some states promote the 'zipper merge', taking turns where a lane ends.",
+            "Shared with British English, which also uses 'filter' and 'merge in turn'."
           ]
         },
+        "terms": [
+          {
+            "term": "merge",
+            "chinese": "并道；汇入车流",
+            "ipa": "/mɝdʒ/",
+            "originalMeaning": "Of a vehicle or traffic, to move into and join another stream of traffic going the same way, without stopping. Neutral; also used for companies or roads joining.",
+            "synonyms": [
+              "join",
+              "move over",
+              "blend in",
+              "filter in"
+            ],
+            "antonyms": [
+              "split",
+              "diverge",
+              "exit"
+            ],
+            "examples": [
+              "Speed up on the ramp so you can merge onto the freeway safely.",
+              "The two right lanes merge into one just after the bridge."
+            ],
+            "historicalEvolution": "From Latin 'mergere', to dip or plunge, which also gave 'submerge'. In English it first meant to sink or immerse; the sense of combining into one developed in the 1700s, and the traffic sense in the 20th century."
+          },
+          {
+            "term": "zipper merge",
+            "chinese": "拉链式并道",
+            "ipa": "/ˈzɪpɚ ˌmɝdʒ/",
+            "originalMeaning": "A way of merging where a lane ends: drivers use both lanes until the merge point, then take turns entering one lane, like the teeth of a zipper. American traffic term.",
+            "synonyms": [
+              "late merge",
+              "taking turns"
+            ],
+            "antonyms": [
+              "early merge"
+            ],
+            "examples": [
+              "The state is putting up signs to encourage the zipper merge in work zones.",
+              "If everyone did the zipper merge, the backup would be a lot shorter."
+            ],
+            "historicalEvolution": "Promoted by US state transportation departments, notably Minnesota, from the 2000s; the image comes from the alternating teeth of a zipper."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mɝdʒ",
-          "fastIpa": "mɝdʒ",
-          "notes": "单音节读 /mɝdʒ/；元音是重读 r 化元音 /ɝ/，词尾 dge 读 /dʒ/。"
+          "slowIpa": "/ˈmɝdʒ/",
+          "fastIpa": "/mɝdʒ/",
+          "carefulSpeakerGuide": "One syllable: MERJ. The vowel is the r-colored 'er' of 'her', with the tongue bunched or curled; end with a voiced 'j' sound.",
+          "fastSpeechFeatures": [
+            "The vowel is a single r-colored sound /ɝ/, not 'meh-r'.",
+            "In 'merge onto' the dʒ links into the vowel: /ˈmɝdʒ‿ɑntu/.",
+            "'Merging' adds a syllable: /ˈmɝdʒɪŋ/."
+          ],
+          "intonationAndChunking": "Alone it falls: MERGE↘. In 'merge onto the HIGHway' the stress lands on HIGHWAY; in 'ZIPper merge' on ZIPPER.",
+          "keyDifference": "Make the American 'er' vowel, not 'ma' or 'meh', and end with a voiced 'j', not 'ch' or 'zh'."
         },
-        "usageNotes": "图上标音把元音写成长 e，美式读作 mɝdʒ。⚠️ 图上译『合并，并道』；merge 不只是公司『合并』，高速语境里就是并道汇入，入口匝道尽头必须 merge。"
+        "grammar": {
+          "structure": "Regular verb, usually intransitive",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "merge",
+              "explanation": "Forms: merge, merged, merged, merging. Intransitive with prepositions: 'merge onto/into the highway', 'merge left/right', 'merge with'. The noun is 'merger' for companies and 'merge' (informal) for the traffic point: 'a tight merge'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a silver SUV accelerates along an on-ramp and merges into the right lane of a busy highway between two cars; elevated side view, late-afternoon light, smooth flow of traffic. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mɝdʒ/"
       }
     },
     {
       "id": "15",
       "word": "yield",
       "chinese": "让行",
-      "ipa": "jild",
+      "ipa": "/jild/",
       "image": "vocab/highways/15.webp",
       "analysis": {
-        "sense": "To slow down or stop and let other traffic go first, as required by a yield sign.",
-        "definition": "To give the right of way to other vehicles or pedestrians, especially where a ramp joins a highway or at a yield sign.",
-        "examples": [
-          "Yield to traffic already on the freeway.",
-          "You must yield to pedestrians in the crosswalk."
-        ],
-        "forms": [
-          "yields",
-          "yielded",
-          "yielding"
-        ],
-        "wordFamily": [
-          {
-            "word": "yield sign",
-            "pos": "noun",
-            "chinese": "让行标志"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "yield 源自古英语 gieldan（支付、给予），本义是『给出、产出』（如庄稼 yield 收成）。交通义是把优先权『让给』别人，美国让行标志就是红白三角的 YIELD。",
-        "mnemonic": "yield 是『让出』：把路权让给主路车辆，先 yield 再并道。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'yield' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国开车日常词；yield to 是固定搭配。"
-        },
+        "translation": "让行",
         "americanEnglish": {
           "status": "american",
-          "explanation": "交通让行义是美式说法，路牌写 YIELD；英国对应说法是 give way，美国路牌不用 give way。",
+          "explanation": "Yes — 'yield' is the American traffic word for letting other vehicles go first; British English says 'give way'.",
           "evidence": [
-            "路牌：YIELD、yield to pedestrians",
-            "交规：yield the right of way"
+            "US road signs are red-and-white triangles reading 'Yield'; British signs read 'Give Way'.",
+            "Driving tests and traffic law: 'yield to oncoming traffic', 'yield to pedestrians'.",
+            "Americans also say 'yield the right of way'.",
+            "'Give way' is understood in the US but not used on signs."
           ]
         },
+        "terms": [
+          {
+            "term": "yield",
+            "chinese": "让行",
+            "ipa": "/jild/",
+            "originalMeaning": "To slow down or stop and let other vehicles or pedestrians go first because they have the right of way. Standard American traffic term; in general English also 'give way' or 'produce'.",
+            "synonyms": [
+              "give way",
+              "let go first",
+              "give the right of way"
+            ],
+            "antonyms": [
+              "cut off",
+              "take the right of way"
+            ],
+            "examples": [
+              "You have to yield to traffic already on the roundabout.",
+              "Always yield to pedestrians in a crosswalk."
+            ],
+            "historicalEvolution": "From Old English 'gieldan', to pay or repay. It later meant to give up or surrender, and that sense of giving way led to the traffic use; the American 'Yield' sign dates from the 1950s."
+          },
+          {
+            "term": "yield sign",
+            "chinese": "让行标志",
+            "ipa": "/ˈjild ˌsaɪn/",
+            "originalMeaning": "A downward-pointing red-and-white triangular sign telling drivers to slow down and give the right of way to other traffic. American term; British 'give way sign'.",
+            "synonyms": [
+              "give way sign"
+            ],
+            "antonyms": [
+              "stop sign"
+            ],
+            "examples": [
+              "There's a yield sign at the end of the on-ramp, not a stop sign.",
+              "He rolled right through the yield sign without looking."
+            ],
+            "historicalEvolution": "The first US yield sign was put up in Tulsa, Oklahoma, in 1950; the triangular red-and-white design became standard in the 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jild",
-          "fastIpa": "jild",
-          "notes": "单音节读 /jild/；y 读 /j/，ie 读长音 /i/，不要读成『耶尔德』。"
+          "slowIpa": "/ˈjild/",
+          "fastIpa": "/jild/",
+          "carefulSpeakerGuide": "One syllable: YEELD. Start with a y sound, hold a long 'ee', then a dark l and a light d.",
+          "fastSpeechFeatures": [
+            "The l is dark after the vowel and can make it sound like 'yee-uld': /jiəɫd/.",
+            "Before a consonant the d is often dropped: 'yield to' /ˈjil tə/.",
+            "The y and ee blend smoothly; there is no separate 'ee' before y."
+          ],
+          "intonationAndChunking": "Alone it falls: YIELD↘. In 'YIELD sign' the stress is on YIELD; in 'yield to PEDestrians' the object takes the main stress.",
+          "keyDifference": "Say the dark l clearly before d; without it, 'yield' sounds like 'yeed'."
         },
-        "usageNotes": "图上标音方向对，美式读作 jild。⚠️ yield 还有『产量、收益』义（crop yield、bond yield），交通语境里是让行；英国说法 give way 不要搬到美国路牌语境。"
+        "grammar": {
+          "structure": "Regular verb, intransitive (also transitive in 'yield the right of way')",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "yield",
+              "explanation": "Forms: yield, yielded, yielded, yielding. Intransitive with 'to': 'yield to oncoming traffic'. Transitive: 'yield the right of way'. In other contexts it means produce ('The farm yields corn') or give in ('yield to pressure'); the noun 'yield' means output or return."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a car slows at the end of a highway on-ramp, the driver looking over her shoulder at approaching traffic before entering; medium shot from the passenger side, late-afternoon light, a red-and-white triangular road sign shown from behind so its face is not visible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jild/"
       }
     },
     {
       "id": "16",
       "word": "speed limit",
       "chinese": "限速",
-      "ipa": "ˈspid ˌlɪmɪt",
+      "ipa": "/ˈspidlɪmɪt/",
       "image": "vocab/highways/16.webp",
       "analysis": {
-        "sense": "The maximum speed at which vehicles are legally allowed to travel on a road.",
-        "definition": "The highest legal speed for a stretch of road, shown on speed limit signs in miles per hour in the United States.",
-        "examples": [
-          "The speed limit here is 65 miles per hour.",
-          "He got a ticket for driving over the speed limit."
-        ],
-        "forms": [
-          "speed limits"
-        ],
-        "wordFamily": [
-          {
-            "word": "speeding",
-            "pos": "noun",
-            "chinese": "超速"
-          },
-          {
-            "word": "limit",
-            "pos": "noun",
-            "chinese": "限度；上限"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "speed 源自古英语 spēd（成功、迅速），limit 源自拉丁语 limes（边界）。speed limit 字面是『速度的边界』，20 世纪汽车普及后成为各国交规的固定说法，美国用英里每小时标示。",
-        "mnemonic": "speed（速度）+ limit（上限）= 限速 speed limit，牌子上写 mph。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'speed limit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "开车日常词；over the speed limit 是超速的固定说法。"
-        },
+        "translation": "限速；最高时速",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；区别在单位：美国限速牌用 mph（英里/小时），不要按公里读。",
+          "explanation": "Yes — 'speed limit' is the standard American term for the maximum legal speed, posted in miles per hour.",
           "evidence": [
-            "路牌：SPEED LIMIT 65",
-            "日常说法：drive the speed limit"
+            "US signs read 'Speed Limit 65', with speeds in mph.",
+            "Drivers say 'go over the speed limit', 'do the speed limit', and 'ten over the speed limit'.",
+            "Typical US interstate limits are 65 to 75 mph, with some rural roads at 80.",
+            "Shared with British English, where limits are also in mph."
           ]
         },
+        "terms": [
+          {
+            "term": "speed limit",
+            "chinese": "限速；最高时速",
+            "ipa": "/ˈspid ˌlɪmɪt/",
+            "originalMeaning": "The maximum speed at which vehicles may legally travel on a particular road, shown on signs. Neutral and standard.",
+            "synonyms": [
+              "maximum speed",
+              "posted speed"
+            ],
+            "antonyms": [
+              "minimum speed"
+            ],
+            "examples": [
+              "The speed limit drops to 25 when you enter the town.",
+              "Most people drive a little over the speed limit on the interstate."
+            ],
+            "historicalEvolution": "A compound of 'speed' and 'limit' that appears in the early 1900s with the first motor-vehicle laws; Connecticut passed the first US speed limit law in 1901."
+          },
+          {
+            "term": "over the speed limit",
+            "chinese": "超速",
+            "ipa": "/ˌoʊvɚ ðə ˈspid ˌlɪmɪt/",
+            "originalMeaning": "Driving faster than the legal maximum; used with 'go', 'drive', or a number ('fifteen over the speed limit'). Neutral.",
+            "synonyms": [
+              "speeding",
+              "above the limit"
+            ],
+            "antonyms": [
+              "under the speed limit",
+              "below the limit"
+            ],
+            "examples": [
+              "She got a ticket for going twenty over the speed limit.",
+              "My dad never drives even one mile over the speed limit."
+            ],
+            "historicalEvolution": "A natural combination of 'over' meaning more than and 'speed limit', common since speed limits were posted widely in the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈspid ˌlɪm ɪt",
-          "fastIpa": "ˈspid ˌlɪmɪt",
-          "notes": "重音在 speed，limit 次重音；speed 读 /spid/ 长音，不要读成图上误标的样子。"
+          "slowIpa": "/ˈspid | ˌlɪm.ɪt/",
+          "fastIpa": "/ˈspidlɪmɪt/",
+          "carefulSpeakerGuide": "Two words: SPEED LIM-it, main stress on SPEED, because it is a compound noun. 'Limit' has two short 'ih' vowels and ends in a light t.",
+          "fastSpeechFeatures": [
+            "The d of 'speed' runs into the l of 'limit' with lateral release: /ˈspid‿lɪmɪt/.",
+            "The final t is often unreleased or glottalized: /ˈlɪmɪʔ/.",
+            "The p in 'sp' is unaspirated after s."
+          ],
+          "intonationAndChunking": "Alone: SPEED limit↘. In 'Ten over the SPEED limit' the main stress stays on SPEED; with a number, 'the speed limit is SIXTY-five' moves the focus to the number.",
+          "keyDifference": "Stress SPEED, not LIMIT, and keep 'limit' short with lax vowels ('LIM-it', not 'lee-meet')."
         },
-        "usageNotes": "⚠️ 图上译『速度限制』；日常说法是『限速』。图上标音把 speed 误标成 spied、重音也放错，美式读作 ˈspid ˌlɪmɪt。⚠️ 美国限速是 mph：65 mph 约等于 105 km/h，不要按公里数开。"
+        "grammar": {
+          "structure": "Countable noun (compound noun)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "speed limit",
+              "explanation": "Plural 'speed limits'. Stressed on the first word, like most compound nouns. Prepositions and verbs: 'over/under the speed limit', 'obey/exceed the speed limit', 'do the speed limit' (drive exactly at it). 'The speed limit is 55' needs no unit in speech; 'mph' is understood."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a highway patrol car parked on a grassy median with an officer aiming a radar gun at oncoming traffic on a rural interstate; medium-wide shot from behind the patrol car, bright midday light, open farmland on both sides. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspidlɪmɪt/"
       }
     },
     {
       "id": "17",
       "word": "sign",
       "chinese": "标志；指示牌",
-      "ipa": "saɪn",
+      "ipa": "/saɪn/",
       "image": "vocab/highways/17.webp",
       "analysis": {
-        "sense": "A board or notice by the road that gives drivers information, warnings, or directions.",
-        "definition": "A displayed notice with words or symbols, such as a road sign showing directions, exits, or warnings.",
-        "examples": [
-          "Follow the signs for the airport.",
-          "That sign says the road is closed ahead."
-        ],
-        "forms": [
-          "signs",
-          "signed",
-          "signing"
-        ],
-        "wordFamily": [
-          {
-            "word": "road sign",
-            "pos": "noun",
-            "chinese": "路牌"
-          },
-          {
-            "word": "signal",
-            "pos": "noun",
-            "chinese": "信号"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sine"
-        ],
-        "history": "sign 源自拉丁语 signum（标记、记号），和 signal、signature 同源。路牌就是给司机看的『标记』，美国高速绿底白字的指示牌叫 guide sign。",
-        "mnemonic": "sign 是『记号』：路边的记号牌就是 sign 指示牌。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'sign' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词；road sign / street sign 是常用搭配。"
-        },
+        "translation": "标志；指示牌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国高速指示牌多为绿底白字，警告标志多为黄底黑字。",
+          "explanation": "Yes — 'sign' is the standard American word for a board by the road with directions, warnings, or rules, as in 'road sign', 'exit sign', and 'stop sign'.",
           "evidence": [
-            "路牌说法：exit sign、warning sign",
-            "日常说法：follow the signs"
+            "Directions often rely on it: 'Follow the signs for downtown.'",
+            "American highway signs are green for directions, blue for services, and brown for attractions.",
+            "Common compounds: 'stop sign', 'exit sign', 'yield sign', 'billboard' (for a large ad).",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "sign",
+            "chinese": "标志；指示牌",
+            "ipa": "/saɪn/",
+            "originalMeaning": "A board or panel by a road showing words or symbols that give drivers directions, warnings, or rules. Neutral and standard.",
+            "synonyms": [
+              "road sign",
+              "marker",
+              "signpost",
+              "notice"
+            ],
+            "antonyms": [
+              "unmarked road"
+            ],
+            "examples": [
+              "Watch for signs to the airport after the bridge.",
+              "I didn't see the sign, so I missed the turn."
+            ],
+            "historicalEvolution": "From Old French 'signe', from Latin 'signum', a mark or token. In English it has meant a mark or gesture since the 1200s, and a board displaying information since the 1300s, at first for shops and inns."
+          },
+          {
+            "term": "road sign",
+            "chinese": "交通标志；路标",
+            "ipa": "/ˈroʊd ˌsaɪn/",
+            "originalMeaning": "A sign beside or above a road that gives information, directions, or warnings to drivers. Neutral.",
+            "synonyms": [
+              "traffic sign",
+              "signpost",
+              "highway sign"
+            ],
+            "antonyms": [
+              "billboard"
+            ],
+            "examples": [
+              "The road signs were covered in snow, so we relied on the GPS.",
+              "In the driving test you have to identify common road signs."
+            ],
+            "historicalEvolution": "A compound of 'road' and 'sign' recorded from the late 1800s, when cycling and motoring clubs put up the first warning signs; US standards came with the federal manual in 1935."
+          },
+          {
+            "term": "stop sign",
+            "chinese": "停车标志",
+            "ipa": "/ˈstɑp ˌsaɪn/",
+            "originalMeaning": "A red, eight-sided sign telling drivers to come to a complete stop before going on. Neutral.",
+            "synonyms": [
+              "four-way stop"
+            ],
+            "antonyms": [
+              "yield sign"
+            ],
+            "examples": [
+              "Make a full stop at the stop sign, don't just slow down.",
+              "There's a stop sign at the end of the exit ramp."
+            ],
+            "historicalEvolution": "The first stop signs appeared in Detroit in 1915; the red octagon became the US standard in 1954."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "saɪn",
-          "fastIpa": "saɪn",
-          "notes": "单音节读 /saɪn/；g 不发音，不要读成『赛格恩』。"
+          "slowIpa": "/ˈsaɪn/",
+          "fastIpa": "/saɪn/",
+          "carefulSpeakerGuide": "One syllable: SINE, rhyming with 'line'. The g is silent; end with a clear n.",
+          "fastSpeechFeatures": [
+            "The g is never pronounced, though it is heard in 'signal' and 'signature'.",
+            "In 'sign up ahead' the n links into the vowel: /ˈsaɪn‿ʌp/.",
+            "Plural 'signs' ends in z: /saɪnz/."
+          ],
+          "intonationAndChunking": "Alone it falls: SIGN↘. In compounds the first word takes the stress: 'STOP sign', 'ROAD sign', 'EXit sign'.",
+          "keyDifference": "Do not pronounce the g; the word sounds exactly like 'sine'."
         },
-        "usageNotes": "图上标音是拼写式标音，美式读作 saɪn。⚠️ sign 的 g 不发音，但 signal、signature 里的 g 要发音；sign 作动词是『签字』，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sign",
+              "explanation": "Plural 'signs'. Prepositions: 'follow the signs for/to', 'a sign for the airport', 'the sign says…' (Americans say a sign 'says', not 'writes'). Compounds stress the first word: 'stop sign', 'exit sign'. The verb 'sign' means write your name."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a large green overhead highway sign gantry spanning several lanes of traffic, its panels seen edge-on from a sharp angle so no lettering is visible, cars passing beneath; wide shot from the shoulder, late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/saɪn/"
       }
     },
     {
       "id": "18",
       "word": "service area",
       "chinese": "服务区",
-      "ipa": "ˈsɝvɪs ˌɛriə",
+      "ipa": "/ˈsɝvɪsɛriə/",
       "image": "vocab/highways/18.webp",
       "analysis": {
-        "sense": "A place beside a highway with gas, food, restrooms, and parking where drivers can stop without leaving the highway system.",
-        "definition": "A roadside facility on a toll highway offering fuel, restaurants, restrooms, and parking for travelers.",
-        "examples": [
-          "We stopped at a service area for gas and coffee.",
-          "The next service area is 30 miles ahead."
-        ],
-        "forms": [
-          "service areas"
-        ],
-        "wordFamily": [
-          {
-            "word": "service",
-            "pos": "noun",
-            "chinese": "服务"
-          },
-          {
-            "word": "area",
-            "pos": "noun",
-            "chinese": "区域"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "service 源自拉丁语 servitium（服务），area 源自拉丁语 area（空地、场地）。service area 字面是『提供服务的场地』，美国收费高速沿线常见，英国高速也用同一说法。",
-        "mnemonic": "service（服务）+ area（区）= 高速服务区 service area。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'service area' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "旅行日常词；美国东海岸收费高速多用 service area，西海岸更常说 rest stop。"
-        },
+        "translation": "服务区",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英都用；美国收费高速（如新泽西收费公路）沿线叫 service area，免费高速多叫 rest area。",
+          "explanation": "Yes — 'service area' is used in the US, especially on toll roads in the Northeast like the New Jersey Turnpike, but many Americans say 'service plaza', 'travel plaza', or simply 'rest stop'.",
           "evidence": [
-            "路牌：service area ahead",
-            "旅行说法：stop at the service area"
+            "The New Jersey Turnpike and Garden State Parkway call their stops 'service areas'.",
+            "The Pennsylvania and Ohio Turnpikes and the Mass Pike use 'service plaza'; Florida uses 'service plaza' too.",
+            "On free interstates, a stop with gas and food is usually a cluster of businesses at an exit, not a service area.",
+            "British English says 'services' or 'motorway services'."
           ]
         },
+        "terms": [
+          {
+            "term": "service area",
+            "chinese": "服务区",
+            "ipa": "/ˈsɝvɪs ˌɛriə/",
+            "originalMeaning": "A place right beside a highway, usually a toll road, with gas, restaurants, restrooms, and parking, reached without leaving the highway. Standard but regional in the US.",
+            "synonyms": [
+              "service plaza",
+              "travel plaza",
+              "rest stop",
+              "services"
+            ],
+            "antonyms": [
+              "rest area"
+            ],
+            "examples": [
+              "Let's stop at the next service area for gas and coffee.",
+              "The service area on the turnpike was packed on Thanksgiving weekend."
+            ],
+            "historicalEvolution": "A compound of 'service' and 'area' that spread with the toll turnpikes of the 1940s and 1950s, which built fuel and food stops along the road so drivers would not need to exit."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɝ vɪs ˌɛ ri ə",
-          "fastIpa": "ˈsɝvɪs ˌɛriə",
-          "notes": "重音在第一音节 serv-；service 首音节读 /sɝ/ 带 r 化元音，area 读 /ˈɛriə/ 三个音节。"
+          "slowIpa": "/ˈsɝ.vɪs | ˌɛr.i.ə/",
+          "fastIpa": "/ˈsɝvɪsɛriə/",
+          "carefulSpeakerGuide": "Two words: SER-vis AIR-ee-uh, main stress on SER. 'Service' has an r-colored first vowel and v, not w; 'area' has three syllables.",
+          "fastSpeechFeatures": [
+            "The s of 'service' links into the vowel of 'area': /ˈsɝvɪs‿ɛriə/.",
+            "'Area' is three syllables, /ˈɛriə/, with the last a weak schwa.",
+            "Many Americans pronounce 'area' with a vowel closer to /æ/ or /eɪ/ before r."
+          ],
+          "intonationAndChunking": "Alone: SERvice area↘. As a compound noun the main stress stays on SER: 'the next SERvice area'.",
+          "keyDifference": "Use v, not w, in 'service', and say all three syllables of 'area'."
         },
-        "usageNotes": "图上标音方向接近，美式读作 ˈsɝvɪs ˌɛriə。⚠️ 美国免费高速的休息区多叫 rest area / rest stop，service area 多见于收费高速且通常有加油站和餐厅。"
+        "grammar": {
+          "structure": "Countable noun (compound noun)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "service area",
+              "explanation": "Plural 'service areas'. Stressed on the first word. Prepositions: 'at the service area', 'stop at the next service area', 'pull into a service area'. Often named after a person or place: 'the Vince Lombardi Service Area'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a busy highway service area with a gas station, a low building of restaurants, and a parking lot full of cars and families stretching their legs, the highway visible behind; wide shot from the edge of the lot, warm late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɝvɪsɛriə/"
       }
     },
     {
       "id": "19",
       "word": "rest stop",
       "chinese": "休息区（休息站）",
-      "ipa": "ˈrɛst ˌstɑp",
+      "ipa": "/ˈrɛstɑp/",
       "image": "vocab/highways/19.webp",
       "analysis": {
-        "sense": "A place beside a highway where drivers can park, use restrooms, and take a break.",
-        "definition": "A roadside stopping place on a highway, usually with parking, restrooms, and picnic tables, but often no gas or restaurants.",
-        "examples": [
-          "Let's pull into the next rest stop and stretch.",
-          "The rest stop was closed for repairs."
-        ],
-        "forms": [
-          "rest stops"
-        ],
-        "wordFamily": [
-          {
-            "word": "rest",
-            "pos": "noun",
-            "chinese": "休息"
-          },
-          {
-            "word": "stop",
-            "pos": "noun",
-            "chinese": "停靠点"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "rest 源自古英语 ræst（休息），stop 源自古英语 stoppian（堵住、停下）。rest stop 字面是『停下来休息的地方』，随美国州际公路网建设成为沿线标配。",
-        "mnemonic": "rest（休息）+ stop（停）= 停下来休息的 rest stop。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'rest stop' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国自驾日常词；路牌也写 rest area，两者基本同义。"
-        },
+        "translation": "休息区；休息站",
         "americanEnglish": {
           "status": "american",
-          "explanation": "rest stop 是美式说法；英国高速休息设施叫 services，美国不用 services 指休息区。",
+          "explanation": "Yes — 'rest stop' is the everyday American word for a place beside the highway to park, use the restroom, and take a break; official signs usually say 'rest area'.",
           "evidence": [
-            "路牌：REST AREA、rest stop ahead",
-            "自驾说法：stop at a rest stop"
+            "Highway signs read 'Rest Area 2 Miles'; in conversation Americans say 'Let's pull over at the next rest stop.'",
+            "US rest stops on interstates usually have restrooms, vending machines, and picnic tables, but often no gas or restaurants.",
+            "Americans also use 'rest stop' loosely for a service area with food and gas.",
+            "British English says 'services' for a full stop and 'lay-by' for a simple pull-off."
           ]
         },
+        "terms": [
+          {
+            "term": "rest stop",
+            "chinese": "休息区；休息站",
+            "ipa": "/ˈrɛst ˌstɑp/",
+            "originalMeaning": "A place beside a highway where drivers can park, use restrooms, and take a short break; officially often called a rest area. Informal, standard American.",
+            "synonyms": [
+              "rest area",
+              "service area",
+              "pull-off"
+            ],
+            "antonyms": [
+              "nonstop drive"
+            ],
+            "examples": [
+              "We stopped at a rest stop to let the dog stretch his legs.",
+              "The next rest stop isn't for another sixty miles, so go now."
+            ],
+            "historicalEvolution": "A compound of 'rest' and 'stop' common in American English from the mid-20th century, when the Interstate Highway System built roadside rest areas in the 1950s and 1960s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛst ˌstɑp",
-          "fastIpa": "ˈrɛst ˌstɑp",
-          "notes": "重音在 rest，stop 次重音；stop 元音读 /ɑ/ 张大嘴，不要读成长音『斯托普』。"
+          "slowIpa": "/ˈrɛst | ˌstɑp/",
+          "fastIpa": "/ˈrɛstɑp/",
+          "carefulSpeakerGuide": "Two words: REST stop, main stress on REST. Short 'e' in 'rest', open 'ah' in 'stop', and a closed p at the end.",
+          "fastSpeechFeatures": [
+            "The two s-t clusters merge: 'rest stop' often sounds like /ˈrɛstɑp/ with one /st/.",
+            "The final p is unreleased before a pause or consonant: /stɑp̚/.",
+            "The t in 'stop' is unaspirated after s."
+          ],
+          "intonationAndChunking": "Alone: REST stop↘. As a compound noun it keeps stress on REST: 'the next REST stop'.",
+          "keyDifference": "Stress REST, not STOP, and use the open American 'ah' in 'stop' rather than a rounded 'o'."
         },
-        "usageNotes": "⚠️ 图上译『休息站』；这里作『休息区（休息站）』，路牌也写 rest area。图上标音把 stop 元音写成长音，美式读作 ˈrɛst ˌstɑp。⚠️ rest stop 通常只有厕所和停车位，没有加油站；要加油吃饭找 service area 或下高速。"
+        "grammar": {
+          "structure": "Countable noun (compound noun)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "rest stop",
+              "explanation": "Plural 'rest stops'. Stressed on the first word. Prepositions: 'at the rest stop', 'pull into/off at a rest stop', 'stop at the next rest stop'. Sometimes hyphenated as 'rest-stop' when used as a modifier: 'rest-stop vending machines'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a quiet interstate rest stop with a small brick restroom building, picnic tables under shade trees, and a few parked cars, a family walking a dog on the grass; wide shot, soft late-morning light, open countryside behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛstɑp/"
       }
     },
     {
       "id": "20",
       "word": "emergency lane",
       "chinese": "应急车道",
-      "ipa": "ɪˈmɝdʒənsi ˌleɪn",
+      "ipa": "/əˈmɝdʒənsiˌleɪn/",
       "image": "vocab/highways/20.webp",
       "analysis": {
-        "sense": "The paved strip at the edge of a highway kept for emergencies; in everyday U.S. driving it is more often called the shoulder.",
-        "definition": "A lane at the edge of a highway reserved for emergency vehicles and for cars that must stop in an emergency, not for regular driving; Americans more often call this strip the shoulder in daily speech.",
-        "examples": [
-          "An ambulance sped down the emergency lane.",
-          "Never park in the emergency lane unless your car breaks down."
-        ],
-        "forms": [
-          "emergency lanes"
-        ],
-        "wordFamily": [
-          {
-            "word": "emergency",
-            "pos": "noun",
-            "chinese": "紧急情况"
-          },
-          {
-            "word": "emergency vehicle",
-            "pos": "noun",
-            "chinese": "应急车辆"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "emergency 源自拉丁语 emergere（浮出、冒出），指突然冒出的紧急情况；lane 是车道。emergency lane 字面是『紧急情况车道』，美国交规禁止占用，违者重罚。",
-        "mnemonic": "emergency（紧急）+ lane（车道）= 应急车道，平时绝对不能占。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about highways showing the English word 'emergency lane' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "交规与导航用语，日常开车也常用。"
-        },
+        "translation": "应急车道",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英都懂；美国日常更常把路肩叫 shoulder，应急车道概念在交规里用 emergency lane 表述。",
+          "status": "not_american",
+          "explanation": "No — Americans understand 'emergency lane' and some state laws use it, but drivers call this strip the 'shoulder' ('pull over onto the shoulder'); 'emergency lane' sounds formal or translated in conversation.",
           "evidence": [
-            "交规：do not drive in the emergency lane",
-            "路牌：emergency parking only"
+            "Everyday speech and traffic reports use 'shoulder': 'a stalled car on the right shoulder'.",
+            "'Emergency lane' appears in some state statutes and on a few signs, such as 'Emergency Stopping Only'.",
+            "In parts of New England 'breakdown lane' is the regional term for the same strip.",
+            "British English calls it the 'hard shoulder'."
           ]
         },
+        "terms": [
+          {
+            "term": "emergency lane",
+            "chinese": "应急车道",
+            "ipa": "/ɪˈmɝdʒənsi ˌleɪn/",
+            "originalMeaning": "The paved strip at the edge of a highway reserved for emergency stops and emergency vehicles, not for regular driving. Understood in the US but formal; the everyday word is 'shoulder'.",
+            "synonyms": [
+              "shoulder",
+              "breakdown lane",
+              "hard shoulder"
+            ],
+            "antonyms": [
+              "travel lane",
+              "traffic lane"
+            ],
+            "examples": [
+              "Driving in the emergency lane to skip traffic can get you a heavy fine.",
+              "The ambulance raced up the emergency lane past the stopped cars."
+            ],
+            "historicalEvolution": "A descriptive compound of 'emergency' and 'lane' from the second half of the 20th century, used in traffic law and road engineering; in American speech the older word 'shoulder' remained the usual term."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈmɝ dʒən si ˌleɪn",
-          "fastIpa": "ɪˈmɝdʒənsi ˌleɪn",
-          "notes": "重音在第二音节 mer-；mer 读 /mɝ/ 带 r 化元音，lane 次重音，不要把重音放第一个音节。"
+          "slowIpa": "/ɪ.ˈmɝ.dʒən.si | ˌleɪn/",
+          "fastIpa": "/əˈmɝdʒənsiˌleɪn/",
+          "carefulSpeakerGuide": "Five syllables in all: ih-MER-jun-see LANE, main stress on MER. The first vowel is weak, the second is an r-colored 'er', and the third reduces to schwa.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces toward schwa: /əˈmɝdʒənsi/.",
+            "The middle syllable reduces: 'gen' becomes /dʒən/.",
+            "The final 'ee' of 'emergency' links smoothly into 'lane'."
+          ],
+          "intonationAndChunking": "Alone: e-MER-gen-cy lane↘. As a compound noun the main stress stays on MER: 'in the e-MER-gency lane'.",
+          "keyDifference": "Stress MER, not the first or last syllable, and make it the American r-colored 'er'."
         },
-        "usageNotes": "图上标音重音位置对但元音失真，美式读作 ɪˈmɝdʒənsi ˌleɪn。⚠️ emergency lane 和 shoulder（路肩）在美国常指同一条边带，区别是 emergency lane 强调『只供紧急使用』的法规属性。"
+        "grammar": {
+          "structure": "Countable noun (compound noun)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "emergency lane",
+              "explanation": "Plural 'emergency lanes'. Stressed on 'emergency'. Prepositions: 'in the emergency lane', 'pull into the emergency lane'. In American speech, replace it with 'shoulder': 'pull over onto the shoulder'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an ambulance with flashing lights drives along the paved emergency lane at the edge of a jammed highway, stopped cars filling the travel lanes beside it; elevated wide shot from behind, late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈmɝdʒənsiˌleɪn/"
       }
     }
   ]

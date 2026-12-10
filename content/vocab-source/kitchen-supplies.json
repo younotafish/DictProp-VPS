@@ -13,1083 +13,1490 @@
       "id": "01",
       "word": "tupperware",
       "chinese": "塑料保鲜盒",
-      "ipa": "ˈtʌpɚˌwɛr",
+      "ipa": "/ˈtʌpɚwɛr/",
       "image": "vocab/kitchen-supplies/01.webp",
       "analysis": {
-        "sense": "A plastic container with a tight lid for storing food, named after the Tupperware brand but often used for any similar food-storage box.",
-        "definition": "A sealable plastic food-storage container; in everyday American speech the brand name is widely used generically for plastic containers that keep leftovers fresh.",
-        "examples": [
-          "Put the leftover soup in a Tupperware and stick it in the fridge.",
-          "She packed her lunch in a small Tupperware."
-        ],
-        "forms": [
-          "tupperwares"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "plastic container",
-          "food storage container",
-          "leftovers container"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "silverware"
-        ],
-        "history": "源自美国品牌名：1946 年厄尔·塔珀（Earl Tupper）推出带密封盖的塑料保鲜盒，靠『Tupperware party』家庭聚会直销走红，品牌名后来在口语里泛化成一切塑料保鲜盒的代称。",
-        "mnemonic": "tupperware 里有 ware（器皿）：塔珀牌的器皿，就是塑料保鲜盒。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'Tupperware' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；本是商标名，口语里已泛化，正式写作或商务场合更稳妥的说法是 plastic food container。"
-        },
+        "translation": "塑料保鲜盒；食品收纳盒",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美国品牌名在美国口语里泛化最彻底，是典型的美式日常说法；其他英语地区也懂，但泛化程度以美国最高。",
+          "explanation": "Yes — Americans use 'Tupperware' generically for any plastic food-storage container with a lid, whatever the brand; it is a trademark (properly capitalized), and stores and recipes say 'food storage containers'.",
           "evidence": [
-            "美国人装剩菜时常说 Put it in a Tupperware",
-            "超市货架旁口语里 tupperware 可指任何牌子的塑料保鲜盒"
+            "Everyday speech: 'Put the leftovers in Tupperware', 'Can I borrow some Tupperware?'.",
+            "Store aisles and product listings use the neutral 'food storage containers'; many people also just say 'containers'.",
+            "'Tupperware party' (home sales gatherings) is a well-known piece of mid-century American culture."
           ]
         },
+        "terms": [
+          {
+            "term": "tupperware",
+            "chinese": "塑料保鲜盒",
+            "ipa": "/ˈtʌpɚˌwɛr/",
+            "originalMeaning": "Plastic containers with tight-fitting lids for storing food, especially leftovers; originally the Tupperware brand, now used for similar containers generally. Informal when used generically.",
+            "synonyms": [
+              "food storage containers",
+              "plastic containers",
+              "leftover containers"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My mom always sends me home with leftovers in Tupperware.",
+              "Half the Tupperware in our cabinet has lost its lid."
+            ],
+            "historicalEvolution": "From the brand name created by American inventor Earl Tupper, who began selling his sealed plastic containers in 1946; 'Tupper' plus '-ware' (manufactured goods, as in 'glassware'). The name spread through home 'Tupperware parties' and became a generic word."
+          },
+          {
+            "term": "Tupperware party",
+            "chinese": "特百惠家庭推销会",
+            "ipa": "/ˈtʌpɚˌwɛr ˌpɑrti/",
+            "originalMeaning": "A social gathering at someone's home where a sales representative demonstrates and sells Tupperware products; now often a symbol of 1950s–60s American suburban life.",
+            "synonyms": [
+              "home party",
+              "direct-sales party"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandmother bought her whole kitchen set at a Tupperware party in 1962.",
+              "The new skincare brand is basically a Tupperware party on Instagram."
+            ],
+            "historicalEvolution": "The home-party sales model was popularized for Tupperware in the early 1950s, largely by saleswoman Brownie Wise, and the phrase became shorthand for direct selling at home."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʌp ɚ ˌwɛr",
-          "fastIpa": "ˈtʌpɚˌwɛr",
-          "notes": "重音在第一音节；-ware 读 /wɛr/ 带次重音，词尾的 r 要发出来，别读成英式的无 r 音。"
+          "slowIpa": "/ˈtʌ.pɚ.ˌwɛr/",
+          "fastIpa": "/ˈtʌpɚwɛr/",
+          "carefulSpeakerGuide": "Three syllables: TUP-er-wair. Main stress on TUP, light secondary on 'ware'. 'Tup' has the short 'uh' of 'cup'. 'ware' is a w sound (lips rounded, not v) followed by 'air' with an American r.",
+          "fastSpeechFeatures": [
+            "The middle syllable is a short r-colored schwa: /pɚ/.",
+            "'ware' sounds like 'wear'/'where': /wɛr/."
+          ],
+          "intonationAndChunking": "In 'put it in TUPperware' and 'a TUPperware party', stress TUP.",
+          "keyDifference": "Use a real w in 'ware' and keep the r: TUP-er-wair, not 'ta-pe-vei'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写成『型料保鲜盒』，首字有误，本卡订正为『塑料保鲜盒』。注意它是商标名：泛指时小写 tupperware 很常见，指品牌本身时首字母大写。"
+        "grammar": {
+          "structure": "Noun (usually uncountable; informally countable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "tupperware",
+              "explanation": "Usually a mass noun like 'glassware': 'a lot of Tupperware', 'a piece of Tupperware', 'a Tupperware container'. Informally countable: 'Grab a Tupperware.' As a brand name it is capitalized in writing. It also works as a modifier: 'a Tupperware lid'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person at a kitchen counter spoons leftover pasta into a clear plastic food-storage container, with several stacked lidded containers of rice and vegetables beside it; medium close shot, warm evening kitchen lighting, plain unbranded containers. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʌpɚwɛr/"
       }
     },
     {
       "id": "02",
       "word": "refrigerator",
       "chinese": "冰箱",
-      "ipa": "rɪˈfrɪdʒəˌreɪtɚ",
+      "ipa": "/rəˈfrɪdʒəˌreɪɾɚ/",
       "image": "vocab/kitchen-supplies/02.webp",
       "analysis": {
-        "sense": "The large electric appliance that keeps food and drinks cold; in everyday speech Americans usually shorten it to fridge.",
-        "definition": "A large kitchen appliance that keeps food and drinks cold and fresh; the full, formal word for what most people call a fridge in daily conversation.",
-        "examples": [
-          "Put the milk back in the refrigerator so it doesn't spoil.",
-          "Their new refrigerator has a freezer drawer at the bottom."
-        ],
-        "forms": [
-          "refrigerators"
-        ],
-        "wordFamily": [
-          {
-            "word": "fridge",
-            "pos": "noun",
-            "chinese": "冰箱（口语简称）"
-          },
-          {
-            "word": "refrigerate",
-            "pos": "verb",
-            "chinese": "冷藏"
-          },
-          {
-            "word": "refrigerated",
-            "pos": "adjective",
-            "chinese": "冷藏的"
-          }
-        ],
-        "synonyms": [
-          "fridge",
-          "icebox (old-fashioned)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "freezer"
-        ],
-        "history": "源自拉丁语 refrigerare（使冷却），由 re- 加 frigerare（变冷，来自 frigus 冷）构成；20 世纪初家用冰箱普及后，refrigerator 成为正式名称，口语简称 fridge 随后流行。",
-        "mnemonic": "refrigerator 里藏着 frigid（寒冷的）：让食物一直待在寒冷里的大家伙，就是冰箱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'refrigerator' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都可用，但偏正式、偏长；美国人日常几乎都说 fridge，说明书、租房合同和家电广告里才常用全称。"
-        },
+        "translation": "冰箱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；两地日常口语都更爱用简称 fridge，全称 refrigerator 多见于正式文本。",
+          "explanation": "Yes — 'refrigerator' is correct American English, used in stores, manuals and formal speech, but in everyday conversation Americans almost always say 'fridge'.",
           "evidence": [
-            "美国租房合同里写 refrigerator，口语里说 fridge",
-            "家电卖场标牌用 refrigerator，家里人只说 fridge"
+            "Appliance stores and product listings say 'refrigerator'; people at home say 'Put it in the fridge'.",
+            "Some older Americans still say 'icebox', a holdover from before electric refrigerators.",
+            "Same word in American and British English; both use 'fridge' casually."
           ]
         },
+        "terms": [
+          {
+            "term": "refrigerator",
+            "chinese": "冰箱",
+            "ipa": "/rɪˈfrɪdʒəˌreɪtɚ/",
+            "originalMeaning": "A large electric kitchen appliance that keeps food and drinks cold; the full, somewhat formal word for a fridge.",
+            "synonyms": [
+              "fridge",
+              "icebox",
+              "cooler"
+            ],
+            "antonyms": [
+              "oven",
+              "heater"
+            ],
+            "examples": [
+              "We need a bigger refrigerator now that we cook at home every night.",
+              "The magnets on the refrigerator door hold the kids' drawings."
+            ],
+            "historicalEvolution": "From Latin 'refrigerare' (to make cool), from 're-' (again) and 'frigus' (cold). 'Refrigerator' named cooling devices from the 1600s and iceboxes in the 1800s; electric home refrigerators spread in the US in the 1920s and 1930s."
+          },
+          {
+            "term": "fridge",
+            "chinese": "冰箱",
+            "ipa": "/frɪdʒ/",
+            "originalMeaning": "The everyday short word for a refrigerator; standard in conversation.",
+            "synonyms": [
+              "refrigerator",
+              "icebox"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's some leftover pizza in the fridge if you're hungry.",
+              "Our fridge is making a weird humming noise again."
+            ],
+            "historicalEvolution": "A clipped form of 'refrigerator', perhaps influenced by the brand name Frigidaire; it appeared in the 1920s and spelled 'fridge' with a d to show the 'j' sound."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈfrɪ dʒə ˌreɪ tɚ",
-          "fastIpa": "rɪˈfrɪdʒəˌreɪtɚ",
-          "notes": "重音在第二音节；-gerator 读 /dʒəˌreɪtɚ/，g 在这里读 /dʒ/ 不是 /g/，词尾带儿化音 /tɚ/。"
+          "slowIpa": "/rɪ.ˈfrɪ.dʒə.ˌreɪ.tɚ/",
+          "fastIpa": "/rəˈfrɪdʒəˌreɪɾɚ/",
+          "carefulSpeakerGuide": "Five syllables: ri-FRIJ-uh-ray-ter. Main stress on FRIJ, secondary on 'ray'. Three r's: keep them American, never l. 'g' is the soft 'j' sound. The final 't' becomes a flap, a quick d-like tap.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: '-rator' sounds like 'ray-der' /ˈreɪɾɚ/.",
+            "The first vowel reduces to schwa: /rə/."
+          ],
+          "intonationAndChunking": "In 'put it in the reFRIGerator' stress FRIG; in 'reFRIGerator DOOR', FRIG and DOOR.",
+          "keyDifference": "Stress the second syllable, FRIJ, and flap the t: ri-FRIJ-uh-ray-der."
         },
-        "usageNotes": "⚠️ 海报 IPA 开头严重失真（[/n'fndʒereɪta(r)/] 一类），本卡按标准美式 rɪˈfrɪdʒəˌreɪtɚ 重标。日常说话优先用 fridge，全称留给正式场合。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "refrigerator",
+              "explanation": "Plural 'refrigerators'. Prepositions: 'in the refrigerator' (inside), 'on the refrigerator' (on the door or top). Verb: 'refrigerate' ('Refrigerate after opening'); adjective 'refrigerated'. In speech prefer 'fridge'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man opens a stainless-steel refrigerator in a bright home kitchen and reaches for a carton of milk, shelves stocked with produce and leftovers lit by the interior light; medium shot, morning daylight from a side window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈfrɪdʒəˌreɪɾɚ/"
       }
     },
     {
       "id": "03",
       "word": "microwave",
       "chinese": "微波炉",
-      "ipa": "ˈmaɪkrəˌweɪv",
+      "ipa": "/ˈmaɪkrəweɪv/",
       "image": "vocab/kitchen-supplies/03.webp",
       "analysis": {
-        "sense": "A small oven that cooks or heats food very fast using microwave energy; also used as a verb meaning to heat something in it.",
-        "definition": "An electric oven that heats food quickly with microwaves; as a verb, to cook or reheat food in such an oven — a daily word in American kitchens.",
-        "examples": [
-          "Just microwave the leftovers for two minutes.",
-          "The microwave beeped when the popcorn was done."
-        ],
-        "forms": [
-          "microwaves",
-          "microwaved",
-          "microwaving"
-        ],
-        "wordFamily": [
-          {
-            "word": "microwave",
-            "pos": "verb",
-            "chinese": "用微波炉加热"
-          },
-          {
-            "word": "microwavable",
-            "pos": "adjective",
-            "chinese": "可微波加热的"
-          }
-        ],
-        "synonyms": [
-          "microwave oven"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "oven"
-        ],
-        "history": "由 micro-（微小的）加 wave（波）构成，本指波长很短的电磁波；二战后雷达工程师发现微波能加热食物，1947 年第一台商用微波炉问世，设备名就直接借用了这种波的名字。",
-        "mnemonic": "micro（微）+ wave（波）：用看不见的微波加热食物的炉子，就是微波炉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'microwave' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与书面都高频；既是名词也是动词，Microwave it for a minute 是厨房里最常见的指令之一。"
-        },
+        "translation": "微波炉；用微波炉加热",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；微波炉由美国公司率先商用，microwave 作动词的用法在美国日常英语里尤其普遍。",
+          "status": "american",
+          "explanation": "Yes — 'microwave' is the everyday American word for a microwave oven and also the normal verb for heating food in one; almost no one says 'microwave oven' in conversation.",
           "evidence": [
-            "美国人常说 Microwave it for thirty seconds",
-            "食品包装上的 microwavable（可微波）标识"
+            "Everyday speech and packaging: 'Microwave on high for two minutes', 'Is this bowl microwave-safe?'.",
+            "Casual slang verb: 'nuke it for a minute'.",
+            "British English uses 'microwave' the same way."
           ]
         },
+        "terms": [
+          {
+            "term": "microwave",
+            "chinese": "微波炉；用微波炉加热",
+            "ipa": "/ˈmaɪkroʊˌweɪv/",
+            "originalMeaning": "A small electric oven that heats food quickly using microwave radiation; as a verb, to heat or cook food in it.",
+            "synonyms": [
+              "microwave oven",
+              "nuke",
+              "reheat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Just microwave the soup for two minutes and stir it halfway through.",
+              "The office microwave always has a line at lunchtime."
+            ],
+            "historicalEvolution": "From 'micro-' (small) and 'wave', first a physics term in the 1930s for very short electromagnetic waves. Cooking with microwaves was developed in the US in the 1940s; countertop home models became common in the 1970s, and the noun and verb were shortened from 'microwave oven'."
+          },
+          {
+            "term": "microwave-safe",
+            "chinese": "可微波加热的",
+            "ipa": "/ˈmaɪkroʊˌweɪv ˈseɪf/",
+            "originalMeaning": "Of a dish or container, able to be used in a microwave without melting, cracking or sparking.",
+            "synonyms": [
+              "microwavable",
+              "oven-safe"
+            ],
+            "antonyms": [
+              "not microwave-safe"
+            ],
+            "examples": [
+              "Check the bottom of the bowl to see if it's microwave-safe.",
+              "Metal containers aren't microwave-safe, so transfer the food first."
+            ],
+            "historicalEvolution": "A late 20th-century compound adjective that spread with home microwaves and product labeling."
+          },
+          {
+            "term": "nuke",
+            "chinese": "用微波炉热一下",
+            "ipa": "/nuk/",
+            "originalMeaning": "Informal American slang: to heat food in a microwave. Literally, to attack with nuclear weapons.",
+            "synonyms": [
+              "microwave",
+              "zap",
+              "heat up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My coffee got cold, so I nuked it for thirty seconds.",
+              "Don't nuke fish in the office kitchen."
+            ],
+            "historicalEvolution": "'Nuke' was American slang for a nuclear weapon from the 1950s; the joking sense 'to microwave' appeared in the 1980s as microwaves became household appliances."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmaɪ krə ˌweɪv",
-          "fastIpa": "ˈmaɪkrəˌweɪv",
-          "notes": "重音在第一音节；micro 读 /maɪkrə/，wave 读 /weɪv/，结尾 v 音要咬下唇发出来。"
+          "slowIpa": "/ˈmaɪ.kroʊ.ˌweɪv/",
+          "fastIpa": "/ˈmaɪkrəweɪv/",
+          "carefulSpeakerGuide": "Three syllables: MY-kro-wave. Main stress on MY, secondary on 'wave'. 'cr' is a tight cluster. 'wave' starts with w (rounded lips) and ends with v (teeth on lip); keep both, and voice the final v.",
+          "fastSpeechFeatures": [
+            "The middle vowel often reduces: /ˈmaɪkrəweɪv/.",
+            "The final v links into a following vowel: 'microwave it' /ˈmaɪkrəweɪvɪt/."
+          ],
+          "intonationAndChunking": "In 'MIcrowave it for a MINute' stress MI and MIN; in 'MIcrowave-SAFE' both parts carry stress.",
+          "keyDifference": "End with a voiced v, not f or w: MY-kro-wave."
         },
-        "usageNotes": "⚠️ 海报 gloss 写成『微波护』，末字有误，本卡订正为『微波炉』；海报 IPA 尾部亦失真，已重标。它和 oven 不同：microwave 加热快但不上色，烤东西仍要用 oven。"
+        "grammar": {
+          "structure": "Countable noun; also transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "microwave",
+              "explanation": "Plural 'microwaves'. 'in the microwave', 'put something in the microwave'. As a modifier: 'microwave popcorn', 'microwave dinner'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "microwave",
+              "explanation": "Forms: microwave, microwaves, microwaved, microwaving. Transitive: 'microwave the leftovers'. Adjective: 'microwavable' (also spelled 'microwaveable')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a small apartment kitchen places a bowl of leftover soup into an open countertop microwave, the interior light on; medium shot, warm evening light, appliance display blank. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmaɪkrəweɪv/"
       }
     },
     {
       "id": "04",
       "word": "spice rack",
       "chinese": "调料架",
-      "ipa": "ˈspaɪs ˌræk",
+      "ipa": "/ˈspaɪsræk/",
       "image": "vocab/kitchen-supplies/04.webp",
       "analysis": {
-        "sense": "A small rack or shelf that holds jars of spices, keeping cooking seasonings organized and within reach.",
-        "definition": "A rack, shelf, or organizer that stores spice jars in the kitchen so seasonings like cumin, paprika, and cinnamon stay tidy and easy to grab while cooking.",
-        "examples": [
-          "The cumin is on the spice rack next to the stove.",
-          "She organized all her spice jars on a wooden spice rack."
-        ],
-        "forms": [
-          "spice racks"
-        ],
-        "wordFamily": [
-          {
-            "word": "spice",
-            "pos": "noun",
-            "chinese": "香料；调味料"
-          },
-          {
-            "word": "rack",
-            "pos": "noun",
-            "chinese": "架子；搁架"
-          }
-        ],
-        "synonyms": [
-          "spice shelf",
-          "spice organizer"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "wine rack"
-        ],
-        "history": "spice 源自拉丁语 species（种类、货物），中世纪时香料是昂贵进口货，spice 一度泛指贵重商品；rack 源自中古荷兰语 rek（伸展的框架）。合起来就是专门收纳香料罐的小架子。",
-        "mnemonic": "spice（香料）+ rack（架子）：摆满香料罐的架子，就是调料架。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'spice rack' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，家居收纳和做饭语境高频；rack 还可指各种搁架，如 wine rack（酒架）、shoe rack（鞋架）。"
-        },
+        "translation": "调料架",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国厨房里旋转式 spice rack 和抽屉式收纳都很常见。",
+          "status": "american",
+          "explanation": "Yes — 'spice rack' is the ordinary American term for a rack or shelf unit that holds spice jars; it is also used for drawer and cabinet organizers.",
           "evidence": [
-            "美国家居店常见的 lazy Susan spice rack（旋转调料架）",
-            "食谱里常写 keep spices on a rack near the stove"
+            "Home stores sell 'spice racks' for walls, counters and cabinet doors.",
+            "Americans also say 'spice drawer' or 'spice cabinet' for where they keep spices.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "spice rack",
+            "chinese": "调料架",
+            "ipa": "/ˈspaɪs ˌræk/",
+            "originalMeaning": "A small rack, shelf or organizer that holds jars or bottles of spices and dried herbs in a kitchen.",
+            "synonyms": [
+              "spice organizer",
+              "spice shelf",
+              "spice holder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We mounted a spice rack inside the pantry door.",
+              "She alphabetized every jar on her spice rack."
+            ],
+            "historicalEvolution": "A compound of 'spice' (from Old French 'espice', from Latin 'species', goods or kind) and 'rack' (a framework for holding things, from Middle Dutch 'rec'). Spice racks became popular household items in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈspaɪs ˌræk",
-          "fastIpa": "ˈspaɪs ˌræk",
-          "notes": "两个词都重读，spice 读 /spaɪs/，rack 读 /ræk/，嘴巴张开读 æ，别读成『瑞克』。"
+          "slowIpa": "/ˈspaɪs ˌræk/",
+          "fastIpa": "/ˈspaɪsræk/",
+          "carefulSpeakerGuide": "Two words: SPICE rack. Stress SPICE, as in most compound nouns. 'sp' has no puff of air after p. 'rack' has the American 'a' of 'cat' and an r, not an l; finish the k without a vowel.",
+          "fastSpeechFeatures": [
+            "The s links straight into the r with no pause: /ˈspaɪsræk/.",
+            "The final k is often unreleased before another word."
+          ],
+          "intonationAndChunking": "In 'on the SPICE rack' and 'a WOODen SPICE rack', the main stress of the compound stays on SPICE.",
+          "keyDifference": "Stress SPICE, not rack, and use an r in 'rack' (not 'lack')."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 spice 写成近似 [spars]、rack 写成 [reek]，均失真，本卡按 ˈspaɪs ˌræk 重标。spice 指粉末状香料调味料，herb 多指香草叶，别混用。"
+        "grammar": {
+          "structure": "Compound noun (countable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "spice rack",
+              "explanation": "Plural 'spice racks'; only the second word takes the plural. Prepositions: 'on the spice rack' (on its shelves), 'in the spice rack' (inside an enclosed one). 'Spice' works as a noun modifier here and stays singular."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home cook reaches for a small glass jar on a wall-mounted wooden spice rack above the stove, rows of jars filled with red, yellow and green spices; medium close shot, warm natural kitchen light, jars without labels. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspaɪsræk/"
       }
     },
     {
       "id": "05",
       "word": "oven",
       "chinese": "烤箱",
-      "ipa": "ˈʌvən",
+      "ipa": "/ˈʌvn̩/",
       "image": "vocab/kitchen-supplies/05.webp",
       "analysis": {
-        "sense": "The enclosed, heated part of a stove or range where food is baked or roasted; the standard appliance for baking bread, cakes, and casseroles.",
-        "definition": "An enclosed heated compartment used for baking and roasting food; in American homes it is usually the lower part of a stove or a separate built-in unit.",
-        "examples": [
-          "Preheat the oven to 350 degrees before baking the cookies.",
-          "Take the pizza out of the oven — it's ready."
-        ],
-        "forms": [
-          "ovens"
-        ],
-        "wordFamily": [
-          {
-            "word": "bake",
-            "pos": "verb",
-            "chinese": "烘烤"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "stove"
-        ],
-        "history": "源自古英语 ofen，本义就是加热食物的封闭腔体，与德语 Ofen 同源；几千年来从土窑到电烤箱，oven 一直是『烘烤食物的热箱子』。",
-        "mnemonic": "oven 的 ʌ 像短促的『啊』：把面团送进热箱子烤，就是 oven 在干活。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'oven' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语核心词；烘焙食谱里 preheat the oven（预热烤箱）是第一步的固定说法。"
-        },
+        "translation": "烤箱",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；注意美国人说 oven 专指烤的腔体，整个灶具连同炉头叫 stove 或 range。",
+          "status": "american",
+          "explanation": "Yes — 'oven' is the standard American word for the enclosed baking compartment, usually the lower part of a stove (also called a 'range'); the burners on top are the 'stovetop'.",
           "evidence": [
-            "美国食谱固定句 Preheat the oven to 350°F",
-            "感恩节烤火鸡全程围绕 the oven"
+            "American recipes say 'Preheat the oven to 350°F', always in Fahrenheit.",
+            "In the US 'oven' is the box; 'stove' or 'range' is the whole appliance; 'stovetop' is the top.",
+            "Smaller countertop versions are 'toaster ovens' or 'air fryers'."
           ]
         },
+        "terms": [
+          {
+            "term": "oven",
+            "chinese": "烤箱",
+            "ipa": "/ˈʌvən/",
+            "originalMeaning": "An enclosed, heated compartment for baking or roasting food; in American homes usually built into a stove or into a wall.",
+            "synonyms": [
+              "range",
+              "stove",
+              "toaster oven"
+            ],
+            "antonyms": [
+              "refrigerator",
+              "freezer"
+            ],
+            "examples": [
+              "Take the cookies out of the oven when the edges turn golden.",
+              "Our oven runs hot, so I always bake things a few minutes less."
+            ],
+            "historicalEvolution": "From Old English 'ofen' (furnace, oven), related to German 'Ofen' and Dutch 'oven'. The word has meant a heated chamber for baking since Old English times."
+          },
+          {
+            "term": "preheat the oven",
+            "chinese": "预热烤箱",
+            "ipa": "/priˈhit ði ˈʌvən/",
+            "originalMeaning": "To turn the oven on in advance so it reaches the right temperature before the food goes in; the standard first step of American recipes.",
+            "synonyms": [
+              "heat the oven",
+              "warm up the oven"
+            ],
+            "antonyms": [
+              "turn off the oven"
+            ],
+            "examples": [
+              "Preheat the oven to 400 degrees and line a baking sheet with foil.",
+              "I forgot to preheat the oven, so dinner was twenty minutes late."
+            ],
+            "historicalEvolution": "'Preheat' ('pre-' before plus 'heat') appeared in the late 1800s; the recipe phrase became fixed as thermostat-controlled ovens spread in the 20th century."
+          },
+          {
+            "term": "bun in the oven",
+            "chinese": "怀孕了",
+            "ipa": "/ˈbʌn ɪn ði ˈʌvən/",
+            "originalMeaning": "Informal, playful idiom: a baby on the way, usually in 'have a bun in the oven' (to be pregnant).",
+            "synonyms": [
+              "expecting",
+              "pregnant",
+              "with child"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She patted her belly and said they had a bun in the oven.",
+              "Their holiday card announced a bun in the oven."
+            ],
+            "historicalEvolution": "A slang metaphor comparing pregnancy to bread baking in an oven, recorded from the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʌ vən",
-          "fastIpa": "ˈʌvən",
-          "notes": "只有两个音节，重音在第一音节；v 是咬唇音，读 /ˈʌvən/，别读成『阿温』。"
+          "slowIpa": "/ˈʌ.vən/",
+          "fastIpa": "/ˈʌvn̩/",
+          "carefulSpeakerGuide": "Two syllables: UH-vun. Stress the first. The first vowel is the short 'uh' of 'cup', not 'oh' (it does not sound like 'over'). The 'v' is voiced, with the teeth on the lower lip.",
+          "fastSpeechFeatures": [
+            "The second syllable becomes a syllabic n: /ˈʌvn̩/.",
+            "In 'the oven' 'the' is said /ði/ before the vowel: /ðiˈʌvn̩/."
+          ],
+          "intonationAndChunking": "In 'preHEAT the OVen' stress HEAT and OV; in 'a TOASTer oven', TOAST.",
+          "keyDifference": "Say UH-vun with the 'cup' vowel, not 'OH-ven'."
         },
-        "usageNotes": "oven 与 stove 别混：oven 是烤箱腔体，stove/range 是带炉头的整台灶具。美国食谱温度用华氏度，350°F 约等于 175°C。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "oven",
+              "explanation": "Plural 'ovens'. Prepositions: 'in the oven', 'out of the oven', 'into the oven'. Collocations: 'preheat/turn on/turn off the oven', 'bake/roast in the oven'. Compounds: 'oven mitt', 'oven-safe', 'oven-baked'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman wearing quilted mitts slides a tray of golden roasted vegetables out of an open home oven, warm light glowing from inside; medium shot at counter height, cozy evening kitchen lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʌvn̩/"
       }
     },
     {
       "id": "06",
       "word": "blender",
       "chinese": "搅拌机",
-      "ipa": "ˈblɛndɚ",
+      "ipa": "/ˈblɛndɚ/",
       "image": "vocab/kitchen-supplies/06.webp",
       "analysis": {
-        "sense": "An electric kitchen machine with spinning blades that mixes liquids and soft foods into a smooth texture, used for smoothies, soups, and sauces.",
-        "definition": "An electric appliance with fast-spinning blades at the bottom of a jar, used to blend fruit, ice, and liquids into smoothies, shakes, soups, and sauces.",
-        "examples": [
-          "Throw the bananas and yogurt in the blender for a smoothie.",
-          "This blender can crush ice in seconds."
-        ],
-        "forms": [
-          "blenders"
-        ],
-        "wordFamily": [
-          {
-            "word": "blend",
-            "pos": "verb",
-            "chinese": "混合；搅拌"
-          },
-          {
-            "word": "blend",
-            "pos": "noun",
-            "chinese": "混合物；混合"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "food processor",
-          "juicer"
-        ],
-        "history": "来自 blend（混合，源自古诺斯语 blanda 混合）加器物后缀 -er；20 世纪初电动搅拌机在美国酒吧和家庭普及，最初走红是因为做奶昔和鸡尾酒。",
-        "mnemonic": "blend（混合）+ -er（干活的机器）：负责把东西混到一起的机器，就是搅拌机。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'blender' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；做 smoothie（果昔）时 blender 是美国厨房出镜率最高的机器之一。"
-        },
+        "translation": "搅拌机；料理机",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，美国更常用 blender；英国老式说法 liquidizer 在美国几乎不用。",
+          "status": "american",
+          "explanation": "Yes — 'blender' is the standard American word for the countertop appliance with a jar and spinning blades; a handheld one is an 'immersion blender' (British 'hand blender' or 'stick blender').",
           "evidence": [
-            "美国健身人群早餐必备 blender 做 protein smoothie",
-            "食谱动词短语 blend until smooth"
+            "Common American phrases: 'throw it in the blender', 'blender smoothie', 'high-speed blender'.",
+            "'Immersion blender' is the usual American name for the stick version.",
+            "A 'mixer' is a different appliance that beats batter and dough; Americans keep the two distinct."
           ]
         },
+        "terms": [
+          {
+            "term": "blender",
+            "chinese": "搅拌机；料理机",
+            "ipa": "/ˈblɛndɚ/",
+            "originalMeaning": "An electric kitchen appliance with a jar and fast-spinning blades at the bottom, used to purée or mix food and drinks such as smoothies, soups and sauces.",
+            "synonyms": [
+              "food processor",
+              "liquidizer",
+              "mixer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I make a spinach smoothie in the blender every morning.",
+              "Let the soup cool a little before you pour it into the blender."
+            ],
+            "historicalEvolution": "From the verb 'blend' (from Middle English 'blenden', probably of Old Norse origin) plus '-er'. The electric drink blender was developed in the US in the 1920s and 1930s and was popularized as the Waring Blendor; 'blender' became the generic name."
+          },
+          {
+            "term": "immersion blender",
+            "chinese": "手持料理棒",
+            "ipa": "/ɪˈmɝʒən ˌblɛndɚ/",
+            "originalMeaning": "A handheld stick blender with blades at the end, put directly into a pot or cup to purée food.",
+            "synonyms": [
+              "stick blender",
+              "hand blender"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use an immersion blender to purée the soup right in the pot.",
+              "My immersion blender is perfect for one-person smoothies."
+            ],
+            "historicalEvolution": "Handheld blenders were introduced in Europe in the 1950s; 'immersion blender' (from 'immersion', dipping into liquid) became the common American name later in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈblɛn dɚ",
-          "fastIpa": "ˈblɛndɚ",
-          "notes": "重音在第一音节；词尾 -er 读儿化弱音 /dɚ/，别读成清晰的『德尔』。"
+          "slowIpa": "/ˈblɛn.dɚ/",
+          "fastIpa": "/ˈblɛndɚ/",
+          "carefulSpeakerGuide": "Two syllables: BLEN-der. Stress the first. 'bl' is a tight cluster with a clear l. The 'e' is short, as in 'bed'. End with an r-colored schwa, not 'dah'.",
+          "fastSpeechFeatures": [
+            "In fast speech the d after n can weaken: /ˈblɛnɚ/.",
+            "In 'the blender' the article is a quick schwa: /ðəˈblɛndɚ/."
+          ],
+          "intonationAndChunking": "In 'throw it in the BLENder' stress BLEN; in 'imMERsion blender', MER.",
+          "keyDifference": "Keep 'bl' together without an extra vowel and end with an American r: BLEN-der, not 'bu-LEN-da'."
         },
-        "usageNotes": "blender 与 juicer（榨汁机）、food processor（食品加工机）不同：blender 靠液体把食材打匀成糊状，果昔、浓汤都用它。英式老说法 liquidizer 在美国几乎不用。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "blender",
+              "explanation": "Plural 'blenders'. Prepositions: 'in the blender', 'into the blender'. Verb: 'blend' ('Blend until smooth'). Noun of the result: 'a blend'. A 'mixer' beats batter; a 'food processor' chops and slices; a 'blender' liquefies."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a sunlit kitchen counter, a person holds the lid of a running blender as strawberries, banana and ice swirl into a pink smoothie, cut fruit on a board nearby; medium close shot, bright morning light, unbranded appliance. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈblɛndɚ/"
       }
     },
     {
       "id": "07",
       "word": "trash can",
       "chinese": "垃圾桶",
-      "ipa": "ˈtræʃ ˌkæn",
+      "ipa": "/ˈtræʃkæn/",
       "image": "vocab/kitchen-supplies/07.webp",
       "analysis": {
-        "sense": "A container for throwing away garbage, found in kitchens, offices, and streets; the standard American word for a waste bin.",
-        "definition": "A bin that holds garbage and household waste until it is taken out; Americans say trash can indoors and outdoors, at home, at work, and in public places.",
-        "examples": [
-          "Throw that wrapper in the trash can.",
-          "He took the trash can out to the curb on Monday night."
-        ],
-        "forms": [
-          "trash cans"
-        ],
-        "wordFamily": [
-          {
-            "word": "trash",
-            "pos": "noun",
-            "chinese": "垃圾"
-          },
-          {
-            "word": "trash",
-            "pos": "verb",
-            "chinese": "扔掉；毁坏"
-          }
-        ],
-        "synonyms": [
-          "garbage can",
-          "waste bin"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "wastebasket"
-        ],
-        "history": "trash 源自古诺斯语 tros（落叶、碎屑），本指没用的残渣；can 源自古英语 canne（容器）。trash can 是美国人把『装废物的容器』说得最直白的组合。",
-        "mnemonic": "trash（垃圾）+ can（罐子、容器）：装垃圾的容器，就是垃圾桶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'trash can' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语核心词；美国人分垃圾时还常说 trash（干垃圾）与 recycling（可回收物）相对。"
-        },
+        "translation": "垃圾桶",
         "americanEnglish": {
           "status": "american",
-          "explanation": "这是典型的美式说法：英国人多说 bin 或 rubbish bin，美国人说 trash can / garbage can。",
+          "explanation": "Yes — 'trash can' is the standard American word for a garbage container, indoors or out; 'garbage can' is equally American, while British English says 'bin' or 'rubbish bin'.",
           "evidence": [
-            "美国人口语 Throw it in the trash can",
-            "市政收垃圾日把 trash cans 推到路边（curb）"
+            "Everyday American phrases: 'throw it in the trash', 'take out the trash', 'kitchen trash can'.",
+            "'Garbage can' is just as common in some regions; 'wastebasket' is a small one under a desk.",
+            "'Bin' and 'rubbish' sound British to Americans, though 'recycling bin' is normal in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "trash can",
+            "chinese": "垃圾桶",
+            "ipa": "/ˈtræʃ ˌkæn/",
+            "originalMeaning": "A container, usually with a lid, for holding household or public waste until it is collected.",
+            "synonyms": [
+              "garbage can",
+              "wastebasket",
+              "trash bin"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kitchen trash can is full again.",
+              "Please don't throw food in the office trash can by my desk."
+            ],
+            "historicalEvolution": "'Trash' meant refuse or worthless things from the 1500s, perhaps of Scandinavian origin; the sense 'household garbage' is mainly American. 'Can' here means a metal container; 'trash can' appears in American English by the early 1900s."
+          },
+          {
+            "term": "take out the trash",
+            "chinese": "倒垃圾",
+            "ipa": "/ˈteɪk ˈaʊt ðə ˈtræʃ/",
+            "originalMeaning": "To carry a full trash bag out of the house to the outdoor bin or collection point; a typical household chore.",
+            "synonyms": [
+              "take out the garbage",
+              "empty the trash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you take out the trash before you go to bed?",
+              "Trash pickup is Thursday, so we take out the trash Wednesday night."
+            ],
+            "historicalEvolution": "A 20th-century American household phrase; British English says 'take out the rubbish' or 'take the bins out'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtræʃ ˌkæn",
-          "fastIpa": "ˈtræʃ ˌkæn",
-          "notes": "trash 读 /træʃ/，æ 要张大嘴；can 在词组里重读 /kæn/，别弱读成 /kən/。"
+          "slowIpa": "/ˈtræʃ ˌkæn/",
+          "fastIpa": "/ˈtræʃkæn/",
+          "carefulSpeakerGuide": "Two words: TRASH can. Stress TRASH. Both have the American 'a' of 'cat', and before n many Americans glide it ('kee-an'). 'tr' sounds close to 'chr'. Finish 'sh' cleanly before the k.",
+          "fastSpeechFeatures": [
+            "'tr' is affricated, sounding like 'chr': /tʃræʃ/.",
+            "The vowel in 'can' is raised before n in most American accents, sounding close to /kɛən/."
+          ],
+          "intonationAndChunking": "In 'THROW it in the TRASH' stress THROW and TRASH; in 'the KITchen TRASH can' stress KIT and TRASH.",
+          "keyDifference": "Stress TRASH, not can, and use the wide American 'a' in both words."
         },
-        "usageNotes": "美国英语里 trash 和 garbage 都指垃圾：garbage 偏厨余湿垃圾，trash 偏干废物；小号的办公室纸篓叫 wastebasket，别都说 trash can。"
+        "grammar": {
+          "structure": "Compound noun (countable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "trash can",
+              "explanation": "Plural 'trash cans'. Prepositions: 'in the trash can', 'into the trash can'. 'Trash' itself is uncountable: 'a lot of trash', 'a piece of trash', never 'a trash'. 'The trash' can mean the can or its contents: 'Throw it in the trash.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a modern kitchen, a teenager steps on the pedal of a stainless-steel trash can and drops vegetable peels inside, the lid open; medium shot, bright natural light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtræʃkæn/"
       }
     },
     {
       "id": "08",
       "word": "toaster",
       "chinese": "烤面包机",
-      "ipa": "ˈtoʊstɚ",
+      "ipa": "/ˈtoʊstɚ/",
       "image": "vocab/kitchen-supplies/08.webp",
       "analysis": {
-        "sense": "A small electric appliance that browns slices of bread on both sides and pops them up when done.",
-        "definition": "A small countertop appliance with slots on top: you drop in bread slices, it toasts them golden and pops them up — a breakfast staple in American kitchens.",
-        "examples": [
-          "Put two slices of bread in the toaster.",
-          "The toaster popped up, and breakfast was ready."
-        ],
-        "forms": [
-          "toasters"
-        ],
-        "wordFamily": [
-          {
-            "word": "toast",
-            "pos": "noun",
-            "chinese": "烤面包片；吐司"
-          },
-          {
-            "word": "toast",
-            "pos": "verb",
-            "chinese": "烤（面包）；敬酒"
-          }
-        ],
-        "synonyms": [
-          "bread toaster"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "toaster oven"
-        ],
-        "history": "来自 toast（烤面包，源自拉丁语 tostus 烤干的）加 -er；电动烤面包机 20 世纪初在美国量产，『啪』地弹起吐司成了美式早餐的标志画面。",
-        "mnemonic": "toast（烤面包）+ -er（机器）：把面包烤到金黄还会弹起来的机器，就是烤面包机。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'toaster' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，早餐语境高频；toast 一词还可指敬酒，但在本主题只取烤面包义。"
-        },
+        "translation": "烤面包机；多士炉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；弹起式 toaster 是美式早餐台面的标配。",
+          "explanation": "Yes — 'toaster' is the standard word in American and British English for the pop-up appliance that browns bread; Americans also have the 'toaster oven', a small countertop oven.",
           "evidence": [
-            "美国早餐场景 toast and eggs 里的 toaster",
-            "bagel 也常放进 toaster 复烤"
+            "Typical American phrases: 'put a bagel in the toaster', 'two-slice toaster'.",
+            "The 'toaster oven' is a common American appliance that toasts, bakes and reheats.",
+            "Familiar foods are named for it: 'toaster waffles', 'toaster pastries'."
           ]
         },
+        "terms": [
+          {
+            "term": "toaster",
+            "chinese": "烤面包机",
+            "ipa": "/ˈtoʊstɚ/",
+            "originalMeaning": "A small electric appliance with slots that browns slices of bread on both sides, usually popping them up when done.",
+            "synonyms": [
+              "pop-up toaster",
+              "toaster oven"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The toaster popped and both slices were burned black.",
+              "We keep the toaster next to the coffee maker."
+            ],
+            "historicalEvolution": "From the verb 'toast' (to brown by heat), from Old French 'toster', from Latin 'tostus' (parched), plus '-er'. Electric toasters appeared around 1900, and the automatic pop-up toaster was patented in the US in the early 1920s."
+          },
+          {
+            "term": "toaster oven",
+            "chinese": "小烤箱",
+            "ipa": "/ˈtoʊstɚ ˌʌvən/",
+            "originalMeaning": "A small countertop oven that toasts bread and can also bake or reheat small portions of food.",
+            "synonyms": [
+              "countertop oven",
+              "mini oven"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I reheat pizza in the toaster oven so the crust stays crispy.",
+              "Our dorm only allowed a toaster oven, not a full stove."
+            ],
+            "historicalEvolution": "A mid-20th-century American appliance and compound noun, from 'toaster' and 'oven'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtoʊ stɚ",
-          "fastIpa": "ˈtoʊstɚ",
-          "notes": "重音在第一音节；toa 读 /toʊ/ 双元音滑到位，词尾读儿化 /tɚ/。"
+          "slowIpa": "/ˈtoʊ.stɚ/",
+          "fastIpa": "/ˈtoʊstɚ/",
+          "carefulSpeakerGuide": "Two syllables: TOH-ster. Stress the first. 'toa' is the 'oh' glide /oʊ/, with the lips rounding at the end. The 'st' cluster stays together, and the ending is an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The t in 'st' is unaspirated: /stɚ/.",
+            "In 'toaster oven' the r links into the vowel: /ˈtoʊstɚˈʌvn̩/."
+          ],
+          "intonationAndChunking": "In 'put it in the TOASTer' stress TOAST; in 'TOASTer oven' the main stress stays on TOAST.",
+          "keyDifference": "Use the gliding 'oh' and end with r: TOH-ster, not 'TAO-si-ta'."
         },
-        "usageNotes": "⚠️ 海报 IPA 写成近似 [teosta(r)]，元音失真，本卡按 ˈtoʊstɚ 重标。toaster 是弹起式小机器，能烤整块食物的台式小烤箱叫 toaster oven，别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toaster",
+              "explanation": "Plural 'toasters'. Prepositions: 'in the toaster', 'out of the toaster'. Verb: 'toast' ('toast a bagel'); noun 'toast' (toasted bread) is uncountable: 'a slice of toast', 'two pieces of toast'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two golden slices of bread pop up from a chrome toaster on a breakfast counter as a man in a sweater reaches for them, butter and a coffee mug nearby; close-medium shot, soft morning sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtoʊstɚ/"
       }
     },
     {
       "id": "09",
       "word": "oven mitt",
       "chinese": "烤箱手套",
-      "ipa": "ˈʌvən ˌmɪt",
+      "ipa": "/ˈʌvn̩mɪʔ/",
       "image": "vocab/kitchen-supplies/09.webp",
       "analysis": {
-        "sense": "A thick, padded glove worn to protect your hand when taking hot pans and dishes out of the oven.",
-        "definition": "A heavily padded glove, usually made of quilted fabric or silicone, that insulates your hand so you can safely grab hot baking trays, pans, and casserole dishes.",
-        "examples": [
-          "Use an oven mitt — that pan just came out of the oven.",
-          "She grabbed the hot tray with an oven mitt."
-        ],
-        "forms": [
-          "oven mitts"
-        ],
-        "wordFamily": [
-          {
-            "word": "mitt",
-            "pos": "noun",
-            "chinese": "连指手套"
-          },
-          {
-            "word": "mitten",
-            "pos": "noun",
-            "chinese": "连指手套"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "potholder"
-        ],
-        "history": "mitt 是 mitten（连指手套）的短形，mitten 经法语 mitaine 来自中古法语 mite（手套），更早的来源不完全确定；oven mitt 就是给端烤盘的手穿的『隔热连指手套』，形状像棒球手套的厚实版。",
-        "mnemonic": "oven（烤箱）+ mitt（连指手套）：从烤箱端热盘子时戴的厚手套，就是烤箱手套。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'oven mitt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，烘焙和厨房安全语境必备；美国商店里多按一副或单只售卖。"
-        },
+        "translation": "隔热手套；烤箱手套",
         "americanEnglish": {
           "status": "american",
-          "explanation": "oven mitt 是美式常用说法；英国人更常说 oven glove，美国人听到也懂，但自己说 mitt。",
+          "explanation": "Yes — 'oven mitt' is the standard American term for the padded glove used to handle hot pans; British English usually says 'oven glove'. Americans also use 'pot holder' for a flat padded square.",
           "evidence": [
-            "美国烘焙用品区标牌 oven mitts",
-            "食谱安全提示 Use oven mitts when handling hot pans"
+            "American stores sell 'oven mitts' and 'pot holders' as a set.",
+            "'Oven glove' is the usual British term and sounds slightly foreign in the US.",
+            "In speech Americans may just say 'mitt': 'Hand me a mitt'."
           ]
         },
+        "terms": [
+          {
+            "term": "oven mitt",
+            "chinese": "隔热手套",
+            "ipa": "/ˈʌvən ˌmɪt/",
+            "originalMeaning": "A thick, insulated glove, usually without separate fingers, worn to protect the hand when handling hot pans, trays and dishes.",
+            "synonyms": [
+              "oven glove",
+              "pot holder",
+              "mitt"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grab an oven mitt; that pan handle is really hot.",
+              "Our silicone oven mitts are easier to wash than the cloth ones."
+            ],
+            "historicalEvolution": "'Mitt' is a shortening of 'mitten' (from Old French 'mitaine'), used in English from the 1700s; 'oven mitt' became the common American name for the kitchen glove in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʌ vən ˌmɪt",
-          "fastIpa": "ˈʌvən ˌmɪt",
-          "notes": "oven 读 /ˈʌvən/，mitt 读 /mɪt/，双 t 只发一个短促的 /t/，结尾别拖长。"
+          "slowIpa": "/ˈʌ.vən ˌmɪt/",
+          "fastIpa": "/ˈʌvn̩mɪʔ/",
+          "carefulSpeakerGuide": "Two words: UH-vun mitt. Main stress on UH. 'oven' has the 'cup' vowel, not 'oh'. 'mitt' has a short 'i' as in 'sit', and the final t is light or held.",
+          "fastSpeechFeatures": [
+            "'oven' becomes /ˈʌvn̩/ with a syllabic n linking into the m.",
+            "The final t of 'mitt' is often a glottal stop: /mɪʔ/."
+          ],
+          "intonationAndChunking": "In 'GRAB an OVen mitt' stress GRAB and OV.",
+          "keyDifference": "Stress OVEN, not mitt, and use the 'cup' vowel: UH-vun mitt."
         },
-        "usageNotes": "oven mitt 是连指的整只手套；垫在手掌下的方形隔热垫叫 potholder，两者常成套卖，别混为一谈。英国人更常说 oven glove。"
+        "grammar": {
+          "structure": "Compound noun (countable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "oven mitt",
+              "explanation": "Plural 'oven mitts'; often talked about in pairs: 'a pair of oven mitts'. Verbs: 'put on/wear/use an oven mitt'. 'Oven' is a noun modifier and stays singular."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man wearing thick red quilted oven mitts lifts a bubbling lasagna in a glass dish out of an open oven; close-medium shot focused on the mitts and dish, warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʌvn̩mɪʔ/"
       }
     },
     {
       "id": "10",
       "word": "dishwasher",
       "chinese": "洗碗机",
-      "ipa": "ˈdɪʃˌwɑʃɚ",
+      "ipa": "/ˈdɪʃwɑʃɚ/",
       "image": "vocab/kitchen-supplies/10.webp",
       "analysis": {
-        "sense": "A machine that washes dishes, glasses, and utensils automatically with hot water and detergent; also, a person whose job is washing dishes.",
-        "definition": "A built-in or portable kitchen machine that sprays hot soapy water to wash and rinse dishes; in American homes, loading and running the dishwasher is a daily routine.",
-        "examples": [
-          "Load the dishwasher and run it after dinner.",
-          "The dishwasher is full of clean plates."
-        ],
-        "forms": [
-          "dishwashers"
-        ],
-        "wordFamily": [
-          {
-            "word": "dish",
-            "pos": "noun",
-            "chinese": "盘子；餐具"
-          },
-          {
-            "word": "wash",
-            "pos": "verb",
-            "chinese": "洗"
-          }
-        ],
-        "synonyms": [
-          "dish machine (commercial)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "dish rack"
-        ],
-        "history": "由 dish（餐具）加 wash（洗）加 -er 构成的复合词；Josephine Cochrane 1886 年已为洗碗机取得专利，20 世纪中叶起洗碗机逐步进入美国家庭，dishwasher 从此固定指这台机器。",
-        "mnemonic": "dish（餐具）+ wash（洗）+ -er（机器）：替你洗餐具的机器，就是洗碗机。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'dishwasher' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语核心词；load / unload / run the dishwasher 是美国人每天挂在嘴边的家务说法。"
-        },
+        "translation": "洗碗机",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国新房多把 dishwasher 作标配嵌入橱柜，租房广告常把它列为卖点。",
+          "status": "american",
+          "explanation": "Yes — 'dishwasher' is the standard American word for the kitchen machine that washes dishes, and also for a restaurant worker who washes them; built-in dishwashers are common in American homes.",
           "evidence": [
-            "美国家务口头禅 Load the dishwasher",
-            "租房广告标配清单 in-unit dishwasher"
+            "Everyday phrases: 'load/unload the dishwasher', 'run the dishwasher', 'dishwasher-safe'.",
+            "Rental listings commonly list 'dishwasher' as an amenity.",
+            "In restaurants the worker is a 'dishwasher' or informally a 'dishie'."
           ]
         },
+        "terms": [
+          {
+            "term": "dishwasher",
+            "chinese": "洗碗机；洗碗工",
+            "ipa": "/ˈdɪʃˌwɑʃɚ/",
+            "originalMeaning": "A machine that washes dishes, glasses and utensils automatically with hot water and detergent; also, a person whose job is washing dishes.",
+            "synonyms": [
+              "dish machine",
+              "dishie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Whoever cooks doesn't have to unload the dishwasher.",
+              "His first job was as a dishwasher at a diner."
+            ],
+            "historicalEvolution": "A compound of 'dish' and 'washer'. It meant a person who washes dishes from the 1500s; the machine sense dates from the late 1800s, when Josephine Cochrane patented a practical dishwasher in the US in 1886."
+          },
+          {
+            "term": "load the dishwasher",
+            "chinese": "把碗碟放进洗碗机",
+            "ipa": "/ˈloʊd ðə ˈdɪʃˌwɑʃɚ/",
+            "originalMeaning": "To put dirty dishes into the racks of a dishwasher; the opposite is 'unload', taking the clean dishes out.",
+            "synonyms": [
+              "fill the dishwasher"
+            ],
+            "antonyms": [
+              "unload the dishwasher",
+              "empty the dishwasher"
+            ],
+            "examples": [
+              "My husband and I argue about the right way to load the dishwasher.",
+              "Rinse the plates before you load the dishwasher."
+            ],
+            "historicalEvolution": "A 20th-century household collocation that spread as home dishwashers became common in the US after the 1950s."
+          },
+          {
+            "term": "dishwasher-safe",
+            "chinese": "可用洗碗机清洗的",
+            "ipa": "/ˈdɪʃˌwɑʃɚ ˈseɪf/",
+            "originalMeaning": "Of dishes or utensils, able to be washed in a dishwasher without damage.",
+            "synonyms": [
+              "machine-washable"
+            ],
+            "antonyms": [
+              "hand-wash only"
+            ],
+            "examples": [
+              "These knives aren't dishwasher-safe, so wash them by hand.",
+              "Is this travel mug dishwasher-safe?"
+            ],
+            "historicalEvolution": "A late 20th-century compound adjective, used on product labels like 'microwave-safe'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɪʃ ˌwɑʃ ɚ",
-          "fastIpa": "ˈdɪʃˌwɑʃɚ",
-          "notes": "重音在第一音节；wash 读 /wɑʃ/，词尾 -er 读儿化弱音 /ɚ/。"
+          "slowIpa": "/ˈdɪʃ.ˌwɑ.ʃɚ/",
+          "fastIpa": "/ˈdɪʃwɑʃɚ/",
+          "carefulSpeakerGuide": "Three syllables: DISH-wah-sher. Main stress on DISH. Two 'sh' sounds; make both with rounded lips. 'wa' is a w plus the open American 'ah'. End with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The two words run together with no pause: /ˈdɪʃwɑʃɚ/.",
+            "In 'the dishwasher' 'the' is a weak /ðə/."
+          ],
+          "intonationAndChunking": "In 'LOAD the DISHwasher' stress LOAD and DISH; in 'DISHwasher-SAFE' both DISH and SAFE carry stress.",
+          "keyDifference": "Stress DISH and use 'wah' (not 'woh' or 'vah'): DISH-wah-sher."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 wash 部分写成近似 [wolə]，失真明显，本卡按 ˈdɪʃˌwɑʃɚ 重标。dishwasher 还可指『洗碗工』（餐厅岗位），靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dishwasher",
+              "explanation": "Plural 'dishwashers'. Prepositions: 'in the dishwasher', 'put something in the dishwasher'. Verbs: 'load', 'unload', 'empty', 'run', 'start'. Also names a job: 'work as a dishwasher'. Written as one word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a father and young daughter load plates into the lower rack of an open built-in dishwasher in a bright family kitchen after dinner; medium shot, warm evening pendant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɪʃwɑʃɚ/"
       }
     },
     {
       "id": "11",
       "word": "apron",
       "chinese": "围裙",
-      "ipa": "ˈeɪprən",
+      "ipa": "/ˈeɪprən/",
       "image": "vocab/kitchen-supplies/11.webp",
       "analysis": {
-        "sense": "A piece of clothing worn over the front of your clothes to protect them while cooking, cleaning, or working.",
-        "definition": "A protective garment tied around the waist and neck, worn over clothes in the kitchen to keep off splashes, flour, and grease; also worn by baristas, butchers, and craftspeople.",
-        "examples": [
-          "She put on an apron before kneading the dough.",
-          "The barista wore a denim apron with big pockets."
-        ],
-        "forms": [
-          "aprons"
-        ],
-        "wordFamily": [
-          {
-            "word": "apron strings",
-            "pos": "noun",
-            "chinese": "（对母亲的）依恋（习语）"
-          }
-        ],
-        "synonyms": [
-          "smock (looser, for art/work)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "bib"
-        ],
-        "history": "源自中古英语 napron（餐巾布），来自法语 naperon；因为 a napron 被听岔成 an apron，n 就这么丢了——这是英语史上最有名的『丢字母』词源故事之一。",
-        "mnemonic": "apron 原是 napron：一块护住衣服的布，听岔了一个字母，就成了围裙的名字。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'apron' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；厨房、咖啡馆和工坊语境都常见，带口袋的 apron 还是美国餐饮从业者的标志装扮。"
-        },
+        "translation": "围裙",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；发音都是 /ˈeɪprən/，首音节读 A 的字母音。",
+          "explanation": "Yes — 'apron' is the standard word in American and British English for a garment worn over clothes to protect them while cooking or working.",
           "evidence": [
-            "美国烹饪节目主持人标志性的 apron",
-            "咖啡馆店员的 denim apron"
+            "Common phrases: 'put on an apron', 'a chef's apron', 'a barbecue apron'.",
+            "Baristas, butchers and hardware store staff in the US wear aprons as part of their uniforms.",
+            "Also used for the paved area at an airport gate and the front of a stage, in technical contexts."
           ]
         },
+        "terms": [
+          {
+            "term": "apron",
+            "chinese": "围裙",
+            "ipa": "/ˈeɪprən/",
+            "originalMeaning": "A garment tied around the waist, often also around the neck, worn over the front of clothes to keep them clean while cooking or working.",
+            "synonyms": [
+              "smock",
+              "pinafore",
+              "bib apron"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put on an apron before you start frying the bacon.",
+              "The barista wiped her hands on her apron and took my order."
+            ],
+            "historicalEvolution": "From Middle English 'napron', from Old French 'naperon' (small tablecloth), from 'nape' (cloth), from Latin 'mappa' (napkin). 'A napron' was misheard as 'an apron' in the 1400s and 1500s, and the n moved to the article."
+          },
+          {
+            "term": "tied to someone's apron strings",
+            "chinese": "离不开母亲；过分依赖母亲",
+            "ipa": "/ˈtaɪd tə ˈsʌmwʌnz ˈeɪprən ˌstrɪŋz/",
+            "originalMeaning": "Idiom: too dependent on or controlled by one's mother (or wife), especially of a grown man; disapproving and somewhat old-fashioned.",
+            "synonyms": [
+              "mama's boy",
+              "overly dependent",
+              "under someone's thumb"
+            ],
+            "antonyms": [
+              "independent",
+              "self-reliant"
+            ],
+            "examples": [
+              "He's thirty-five and still tied to his mother's apron strings.",
+              "Moving across the country was her way of cutting the apron strings."
+            ],
+            "historicalEvolution": "The image of a child holding the strings of a mother's apron dates from at least the 1500s; the phrase 'cut the apron strings' (to become independent) is a later variant."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈeɪ prən",
-          "fastIpa": "ˈeɪprən",
-          "notes": "重音在第一音节；a 读字母音 /eɪ/，pron 弱读 /prən/，别读成『阿普隆』。"
+          "slowIpa": "/ˈeɪ.prən/",
+          "fastIpa": "/ˈeɪprən/",
+          "carefulSpeakerGuide": "Two syllables: AY-prun. Stress the first. Start with the 'ay' glide /eɪ/, then a tight 'pr' cluster with an American r. The second syllable is a weak schwa, so it does not sound like 'ron'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces strongly; some speakers say /ˈeɪpɚn/.",
+            "In 'an apron' the n links: /əˈneɪprən/."
+          ],
+          "intonationAndChunking": "In 'put ON an Apron' stress ON and A; in 'Apron strings', A.",
+          "keyDifference": "Reduce the second syllable: AY-prun, not 'AY-pron'."
         },
-        "usageNotes": "apron 是系在身前的围裙（成人做饭用）；bib 是给婴幼儿或吃龙虾时用的小围兜，别混。习语 tied to someone's apron strings 指过度依赖（多指对母亲）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "apron",
+              "explanation": "Plural 'aprons'. Verbs: 'put on/wear/tie/take off an apron'. Article 'an' before it: 'an apron'. Prepositions: 'in an apron' ('a chef in an apron'), 'apron pocket'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a grandmother ties a striped cotton apron around her young grandson's waist in a flour-dusted home kitchen, a mixing bowl ready on the counter; medium shot, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈeɪprən/"
       }
     },
     {
       "id": "12",
       "word": "frying pan",
       "chinese": "煎锅",
-      "ipa": "ˈfraɪɪŋ ˌpæn",
+      "ipa": "/ˈfraɪɪŋpæn/",
       "image": "vocab/kitchen-supplies/12.webp",
       "analysis": {
-        "sense": "A shallow, flat-bottomed pan with a long handle, used for frying eggs, pancakes, and other foods on the stove.",
-        "definition": "A wide, shallow pan with low sides and a long handle for frying, searing, and sautéing on a stovetop — the pan for eggs, bacon, grilled cheese, and stir-fries.",
-        "examples": [
-          "Heat some oil in a frying pan and crack in the eggs.",
-          "She flipped the pancakes in a big frying pan."
-        ],
-        "forms": [
-          "frying pans"
-        ],
-        "wordFamily": [
-          {
-            "word": "fry",
-            "pos": "verb",
-            "chinese": "油煎；油炸"
-          },
-          {
-            "word": "pan",
-            "pos": "noun",
-            "chinese": "平底锅；锅"
-          }
-        ],
-        "synonyms": [
-          "skillet",
-          "fry pan"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "saucepan"
-        ],
-        "history": "fry 源自拉丁语 frigere（在油里煎烤）；pan 源自古英语 panne（浅锅）。frying pan 就是字面组合：专门用来煎东西的浅锅，美式口语里也常叫 skillet。",
-        "mnemonic": "frying（煎）+ pan（浅锅）：在炉头上煎鸡蛋、煎培根的浅锅，就是煎锅。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'frying pan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语核心词；美国南部和日常口语里 skillet 与 frying pan 几乎 interchangeable（可互换）。"
-        },
+        "translation": "平底煎锅",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式同义说法 skillet 在美国尤其常见，英国则多说 frying pan。",
+          "explanation": "Yes — 'frying pan' is standard American English, used alongside 'skillet' (very common in the US, especially for cast iron and in recipes) and 'fry pan' (common in product listings).",
           "evidence": [
-            "美国食谱常写 in a large skillet / frying pan",
-            "早餐煎蛋培根的默认工具 frying pan"
+            "American recipes often say 'skillet': 'Heat oil in a large skillet'.",
+            "'Cast-iron skillet' is the fixed phrase; nobody says 'cast-iron frying pan' in recipes.",
+            "Stores use 'frying pan', 'fry pan' and 'skillet' interchangeably for nonstick pans."
           ]
         },
+        "terms": [
+          {
+            "term": "frying pan",
+            "chinese": "平底煎锅",
+            "ipa": "/ˈfraɪɪŋ ˌpæn/",
+            "originalMeaning": "A wide, shallow, flat-bottomed pan with a long handle, used for frying, searing and sautéing food on a stove.",
+            "synonyms": [
+              "skillet",
+              "fry pan",
+              "sauté pan"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Melt a little butter in the frying pan before you add the eggs.",
+              "This nonstick frying pan is scratched, so it's time for a new one."
+            ],
+            "historicalEvolution": "From 'fry' (from Old French 'frire', from Latin 'frigere', to roast or fry) plus 'pan' (Old English 'panne'). 'Frying pan' has been used since the 1300s."
+          },
+          {
+            "term": "out of the frying pan and into the fire",
+            "chinese": "才出狼窝，又入虎口",
+            "ipa": "/ˈaʊt əv ðə ˈfraɪɪŋ ˌpæn ənd ˈɪntə ðə ˈfaɪɚ/",
+            "originalMeaning": "Idiom: escaping one bad situation only to end up in a worse one; usually 'jump out of the frying pan into the fire'.",
+            "synonyms": [
+              "from bad to worse",
+              "out of the pan and into the fire"
+            ],
+            "antonyms": [
+              "out of the woods"
+            ],
+            "examples": [
+              "Quitting a bad job for one with an even worse boss was out of the frying pan and into the fire.",
+              "They fixed the leak but flooded the basement, so it was out of the frying pan and into the fire."
+            ],
+            "historicalEvolution": "An old proverb found in English since the 1500s, with similar sayings in earlier Greek and medieval European sources."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfraɪ ɪŋ ˌpæn",
-          "fastIpa": "ˈfraɪɪŋ ˌpæn",
-          "notes": "frying 读 /ˈfraɪɪŋ/，注意中间有两个音段 frai-ing；pan 读 /pæn/，æ 张大嘴。"
+          "slowIpa": "/ˈfraɪ.ɪŋ ˌpæn/",
+          "fastIpa": "/ˈfraɪɪŋpæn/",
+          "carefulSpeakerGuide": "Three syllables: FRY-ing pan. Main stress on FRY. 'fr' is a tight cluster, f with teeth on lip and then the American r. '-ing' ends in the back 'ng' sound with no hard g. 'pan' has the American 'a' of 'cat'.",
+          "fastSpeechFeatures": [
+            "'-ing' may become /ɪn/ in casual speech: 'fryin' pan' /ˈfraɪɪn pæn/.",
+            "The 'ng' or n may assimilate to m before p: /ˈfraɪɪmpæn/."
+          ],
+          "intonationAndChunking": "In 'a NONstick FRYing pan' stress NON and FRY; the compound keeps main stress on FRY.",
+          "keyDifference": "Stress FRYING, not pan, and keep the 'fr' cluster clean: FRY-ing pan."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 frying 写成近似 [fraun]，失真，本卡按 ˈfraɪɪŋ ˌpæn 重标。frying pan 浅而敞口，saucepan 深而带盖，选锅先看深度。"
+        "grammar": {
+          "structure": "Compound noun (countable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "frying pan",
+              "explanation": "Plural 'frying pans'. Prepositions: 'in the frying pan', 'heat oil in a frying pan'. 'Frying' is a gerund used as a modifier (a pan for frying), so it does not mean the pan itself is frying."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two sunny-side-up eggs sizzle in a black frying pan on a gas stove while a hand holds the long handle; close-medium shot from above at an angle, warm morning kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfraɪɪŋpæn/"
       }
     },
     {
       "id": "13",
       "word": "corkscrew",
       "chinese": "红酒开瓶器",
-      "ipa": "ˈkɔrkˌskru",
+      "ipa": "/ˈkɔrkskru/",
       "image": "vocab/kitchen-supplies/13.webp",
       "analysis": {
-        "sense": "A tool with a spiral metal point that you twist into a wine cork and then pull to remove the cork from the bottle.",
-        "definition": "A handheld tool whose spiral worm is screwed into a cork so the cork can be pulled out of a wine bottle; the classic way to open wine before dinner.",
-        "examples": [
-          "He twisted the corkscrew into the cork and pulled it out.",
-          "You need a corkscrew to open this bottle of red wine."
-        ],
-        "forms": [
-          "corkscrews",
-          "corkscrewed",
-          "corkscrewing"
-        ],
-        "wordFamily": [
-          {
-            "word": "cork",
-            "pos": "noun",
-            "chinese": "（酒瓶）软木塞"
-          },
-          {
-            "word": "screw",
-            "pos": "noun",
-            "chinese": "螺丝；螺旋"
-          }
-        ],
-        "synonyms": [
-          "wine opener",
-          "waiter's friend (lever type)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "bottle opener"
-        ],
-        "history": "由 cork（软木塞）加 screw（螺旋）构成：螺旋钻进软木塞再拔出来，动作和形状都像开塞钻；18 世纪葡萄酒用软木塞封瓶后，这种工具随之普及。",
-        "mnemonic": "cork（软木塞）+ screw（螺旋）：用螺旋钻软木塞的工具，就是红酒开瓶器。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'corkscrew' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，葡萄酒语境必备；餐厅侍酒师用的杠杆式开瓶器俗称 waiter's friend。"
-        },
+        "translation": "开瓶器；红酒开瓶器",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法带 r 音 /ˈkɔrkˌskru/，英式则无 r 音且带长音符号。",
+          "explanation": "Yes — 'corkscrew' is the standard name for the spiral tool that pulls corks; in American conversation people often just say 'wine opener', and servers use a folding 'wine key'.",
           "evidence": [
-            "美国超市酒类区旁售卖 corkscrew",
-            "开酒口头句 Grab the corkscrew"
+            "Everyday American question: 'Do you have a wine opener?' or 'Where's the corkscrew?'.",
+            "Restaurant staff call the folding waiter's corkscrew a 'wine key'.",
+            "A 'bottle opener' is a different tool, for beer and soda caps."
           ]
         },
+        "terms": [
+          {
+            "term": "corkscrew",
+            "chinese": "开瓶器；红酒开瓶器",
+            "ipa": "/ˈkɔrkˌskru/",
+            "originalMeaning": "A tool with a spiral metal point that is twisted into a cork so it can be pulled out of a bottle, especially a wine bottle; also used as an adjective for spiral shapes.",
+            "synonyms": [
+              "wine opener",
+              "wine key",
+              "corkscrew opener"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We brought a bottle of wine to the picnic but forgot the corkscrew.",
+              "The cork broke in half because I pushed the corkscrew in at an angle."
+            ],
+            "historicalEvolution": "A compound of 'cork' (the stopper, from Spanish 'alcorque' or Arabic, uncertain) and 'screw'. 'Corkscrew' is recorded from the early 1700s, replacing the earlier 'bottlescrew'; the adjective 'corkscrew' for spiral shapes came later."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɔrk ˌskru",
-          "fastIpa": "ˈkɔrkˌskru",
-          "notes": "重音在第一音节；cork 读 /kɔrk/ 带 r 音，screw 读 /skru/，别按英式读成无 r 的长音。"
+          "slowIpa": "/ˈkɔrk.ˌskru/",
+          "fastIpa": "/ˈkɔrkskru/",
+          "carefulSpeakerGuide": "Two syllables: CORK-screw. Main stress on CORK. 'cork' has 'or' with an American r and a final k that runs into 'scr', a three-consonant cluster. Do not put a vowel between the consonants.",
+          "fastSpeechFeatures": [
+            "The k of 'cork' is unreleased before 'scr': /ˈkɔrkskru/.",
+            "'scr' is one tight cluster; the k in it is unaspirated."
+          ],
+          "intonationAndChunking": "In 'WHERE's the CORKscrew?' stress WHERE and CORK.",
+          "keyDifference": "Keep the clusters tight with no added vowels: CORK-skroo, not 'ko-ke-si-ku-ru'."
         },
-        "usageNotes": "⚠️ 海报 IPA 用英式长音标法（[kɔ:kskru:]、无 r 音），本卡按美式 ˈkɔrkˌskru 重标。corkscrew 专拔软木塞；开啤酒瓶盖的叫 bottle opener，别混。海报 gloss『开瓶器』偏宽，本卡订正为更准确的『红酒开瓶器』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "corkscrew",
+              "explanation": "Plural 'corkscrews'. Patterns: 'open a bottle with a corkscrew', 'use a corkscrew'. As a modifier or adjective: 'corkscrew curls', 'a corkscrew roller coaster'. As a verb (regular): 'to corkscrew' means to move in a spiral."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a dinner table set for friends, a man uses a lever corkscrew to pull the cork from a wine bottle while two guests watch smiling; medium close shot, warm candlelight and string lights, label turned away. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɔrkskru/"
       }
     },
     {
       "id": "14",
       "word": "saucepan",
       "chinese": "单柄深锅",
-      "ipa": "ˈsɔsˌpæn",
+      "ipa": "/ˈsɔspæn/",
       "image": "vocab/kitchen-supplies/14.webp",
       "analysis": {
-        "sense": "A deep pan with a long handle and usually a lid, used for making sauces, boiling pasta water, heating soup, and simmering food.",
-        "definition": "A deep, round cooking pan with a single long handle and often a lid, sized for sauces, soups, oatmeal, and boiling vegetables on the stovetop.",
-        "examples": [
-          "Warm the soup in a saucepan over low heat.",
-          "She boiled the pasta water in a large saucepan."
-        ],
-        "forms": [
-          "saucepans"
-        ],
-        "wordFamily": [
-          {
-            "word": "sauce",
-            "pos": "noun",
-            "chinese": "酱汁；调味汁"
-          },
-          {
-            "word": "pan",
-            "pos": "noun",
-            "chinese": "锅"
-          }
-        ],
-        "synonyms": [
-          "pot (larger, two handles)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "frying pan",
-          "stockpot"
-        ],
-        "history": "由 sauce（酱汁）加 pan（锅）构成：最初就是专门在炉头上熬酱汁的中深锅，后来泛指带长柄和盖子的日常煮锅。",
-        "mnemonic": "sauce（酱汁）+ pan（锅）：熬酱、热汤、煮燕麦的那口深锅，就是 saucepan。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'saucepan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，食谱里出现频率极高，常带容量说明，如 a medium saucepan。"
-        },
+        "translation": "带柄深锅；炖锅",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食谱按 small / medium / large saucepan 给尺寸，是备菜说明的标准写法。",
+          "explanation": "Yes — 'saucepan' is correct American English and appears in recipes and cookware sets, but in conversation Americans usually say 'pot' or 'small pot'.",
           "evidence": [
-            "美国食谱固定搭配 a medium saucepan over medium heat",
-            "煮通心粉、热汤都用 saucepan"
+            "American recipes: 'In a medium saucepan, bring the milk to a simmer'.",
+            "At home people say 'Grab the small pot' rather than 'the saucepan'.",
+            "Cookware sets are sold as '2-quart saucepan', with sizes in quarts."
           ]
         },
+        "terms": [
+          {
+            "term": "saucepan",
+            "chinese": "带柄深锅；炖锅",
+            "ipa": "/ˈsɔsˌpæn/",
+            "originalMeaning": "A deep, round cooking pan with straight sides, one long handle and often a lid, used for heating sauces and soups, boiling and simmering on a stove.",
+            "synonyms": [
+              "pot",
+              "small pot",
+              "stockpot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Warm the milk in a small saucepan, but don't let it boil.",
+              "I cook oatmeal in the same saucepan every morning."
+            ],
+            "historicalEvolution": "A compound of 'sauce' (from Old French, from Latin 'salsa', salted) and 'pan'. Recorded from the 1680s, it first meant a small pan for making sauces and later any deep handled pan."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɔs ˌpæn",
-          "fastIpa": "ˈsɔsˌpæn",
-          "notes": "sauce 读 /sɔs/，pan 读 /pæn/；连读时注意 s 与 p 之间不要加元音。"
+          "slowIpa": "/ˈsɔs.ˌpæn/",
+          "fastIpa": "/ˈsɔspæn/",
+          "carefulSpeakerGuide": "Two syllables: SAWS-pan. Main stress on SAUCE. Many Americans say the first vowel as 'ah' (/ˈsɑspæn/); both are fine. 'pan' has the American 'a' of 'cat'.",
+          "fastSpeechFeatures": [
+            "The s runs directly into the p with no gap: /ˈsɔspæn/.",
+            "The vowel in 'pan' is raised before n in most American accents, close to /pɛən/."
+          ],
+          "intonationAndChunking": "In 'a MEDium SAUCEpan' stress MED and SAUCE.",
+          "keyDifference": "Stress SAUCE and keep it one word: SAWS-pan, not 'sau-si-PAN'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 pan 写成近似 [pen]，失真，本卡按 ˈsɔsˌpæn 重标。saucepan 比 frying pan 深、比 stockpot（汤锅）小，多带盖和单长柄；⚠️ 海报 gloss『炖锅』偏宽：saucepan 是带单长柄的中深锅（熬酱、热汤、煮燕麦），真正的炖锅是双耳的 Dutch oven / stew pot，本卡 gloss 已订正为『单柄深锅』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "saucepan",
+              "explanation": "Plural 'saucepans'. Written as one word. Prepositions: 'in a saucepan', 'a saucepan of water'. Size words come first: 'a small/medium/2-quart saucepan'. Compare 'skillet' (shallow) and 'stockpot' (large and deep, two handles)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cook stirs simmering tomato sauce in a stainless-steel saucepan with a long handle on a stovetop, steam rising, a wooden spoon in hand; close-medium shot, warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɔspæn/"
       }
     },
     {
       "id": "15",
       "word": "cutting board",
       "chinese": "砧板",
-      "ipa": "ˈkʌtɪŋ ˌbɔrd",
+      "ipa": "/ˈkʌɾɪŋbɔrd/",
       "image": "vocab/kitchen-supplies/15.webp",
       "analysis": {
-        "sense": "A flat board of wood, plastic, or bamboo placed on the counter to protect it while you cut food with a knife.",
-        "definition": "A sturdy flat board used as a cutting surface for vegetables, meat, bread, and fruit; it protects the countertop and keeps the knife from dulling too fast.",
-        "examples": [
-          "Chop the onions on a cutting board.",
-          "Use a separate cutting board for raw chicken."
-        ],
-        "forms": [
-          "cutting boards"
-        ],
-        "wordFamily": [
-          {
-            "word": "cut",
-            "pos": "verb",
-            "chinese": "切；割"
-          },
-          {
-            "word": "board",
-            "pos": "noun",
-            "chinese": "板；木板"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "butcher block"
-        ],
-        "history": "由 cutting（切）加 board（板）构成；board 源自古英语 bord（木板、桌面），厨房里最古老的工具之一就是一块切食物的厚木板，名字也就直白地留了下来。",
-        "mnemonic": "cutting（切）+ board（板）：切菜切肉时垫着的那块板，就是砧板。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'cutting board' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语核心词；食品安全建议里 separate cutting boards for meat and veggies（生熟分板）是美国厨房常识。"
-        },
+        "translation": "砧板；切菜板",
         "americanEnglish": {
           "status": "american",
-          "explanation": "cutting board 是美式常用说法；英国人多说 chopping board，美国人听得懂但自己说 cutting board。",
+          "explanation": "Yes — 'cutting board' is the standard American term; British English usually says 'chopping board'.",
           "evidence": [
-            "美国食品安全宣传 raw meat 用单独 cutting board",
-            "家居店按 wood / plastic cutting board 分类售卖"
+            "American stores and recipes say 'cutting board': 'Transfer the chicken to a cutting board'.",
+            "'Chopping board' sounds British to most Americans.",
+            "A large wooden one for serving cheese or meat is a 'charcuterie board' or 'serving board'."
           ]
         },
+        "terms": [
+          {
+            "term": "cutting board",
+            "chinese": "砧板；切菜板",
+            "ipa": "/ˈkʌtɪŋ ˌbɔrd/",
+            "originalMeaning": "A flat board of wood, plastic or bamboo used as a surface for cutting food, protecting both the counter and the knife.",
+            "synonyms": [
+              "chopping board",
+              "carving board",
+              "butcher block"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use a separate cutting board for raw chicken.",
+              "Let the steak rest on the cutting board for five minutes before slicing."
+            ],
+            "historicalEvolution": "From 'cutting' (from 'cut', Middle English 'cutten', probably of Scandinavian origin) and 'board' (Old English 'bord', plank). 'Cutting board' is attested from the 1800s and became the standard American kitchen term."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʌ tɪŋ ˌbɔrd",
-          "fastIpa": "ˈkʌtɪŋ ˌbɔrd",
-          "notes": "cutting 读 /ˈkʌtɪŋ/，注意 tt 在美式口语里常发轻弹音；board 读 /bɔrd/ 带 r 音。"
+          "slowIpa": "/ˈkʌ.tɪŋ ˌbɔrd/",
+          "fastIpa": "/ˈkʌɾɪŋbɔrd/",
+          "carefulSpeakerGuide": "Three syllables: CUT-ting board. Main stress on CUT. The t between vowels becomes a quick flap, like a soft d. 'board' has 'or' with an American r and ends in a clear d.",
+          "fastSpeechFeatures": [
+            "The t in 'cutting' flaps: /ˈkʌɾɪŋ/.",
+            "'-ing' may become /ɪn/ casually: 'cuttin' board'."
+          ],
+          "intonationAndChunking": "In 'on the CUTting board' stress CUT; in 'a WOODen CUTting board', WOOD and CUT.",
+          "keyDifference": "Flap the t and stress CUT: CUD-ding board, not 'ka-ting BOH-de'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 cutting 写成近似 [kʌtm]、board 用英式长音，本卡按美式 ˈkʌtɪŋ ˌbɔrd 重标。生肉与蔬果分开用板，是美国厨房的卫生标配。英国人多说 chopping board。"
+        "grammar": {
+          "structure": "Compound noun (countable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cutting board",
+              "explanation": "Plural 'cutting boards'. Preposition 'on': 'chop the onions on a cutting board'. 'Cutting' is a gerund modifier (a board for cutting). Materials come first: 'a wooden/plastic/bamboo cutting board'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home cook dices a red onion on a thick wooden cutting board with a chef's knife, chopped carrots and celery piled to one side; close overhead-angle shot, bright natural daylight on a light countertop. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʌɾɪŋbɔrd/"
       }
     },
     {
       "id": "16",
       "word": "spatula",
       "chinese": "锅铲",
-      "ipa": "ˈspætʃələ",
+      "ipa": "/ˈspætʃələ/",
       "image": "vocab/kitchen-supplies/16.webp",
       "analysis": {
-        "sense": "A kitchen tool with a flat, flexible or firm blade on a handle, used for flipping burgers and pancakes, scraping bowls, and spreading frosting.",
-        "definition": "A flat-bladed hand tool on a long handle: a firm one flips eggs and burgers in a pan, while a flexible silicone one scrapes batter from bowls and spreads icing.",
-        "examples": [
-          "Flip the burgers with a spatula.",
-          "She scraped the bowl clean with a silicone spatula."
-        ],
-        "forms": [
-          "spatulas"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "turner (for flipping)",
-          "scraper (flexible type)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scraper"
-        ],
-        "history": "源自拉丁语 spatula（小宽片），是 spatha（宽刃、桨片）的指小形式；本义就是『小宽片』——不管是翻鱼的铲还是刮盆的硅胶片，核心都是一片扁平的叶片。",
-        "mnemonic": "spatula 的拉丁老家是『小宽片』：记住那片扁叶子，锅铲和刮刀都是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'spatula' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；美式英语里 spatula 一词多义，买的时候要分清是翻食物的金属/硅胶铲还是刮盆的软刮刀。"
-        },
+        "translation": "锅铲；刮刀",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，但美式用法覆盖更宽：美国人把翻煎蛋的铲和刮面糊的硅胶片都叫 spatula。",
+          "status": "american",
+          "explanation": "Yes — in American English 'spatula' covers both the flat turner for flipping burgers and pancakes and the flexible rubber scraper for bowls; British English calls the flipper a 'fish slice' or 'turner'.",
           "evidence": [
-            "美国食谱 Flip with a spatula",
-            "烘焙区 silicone spatula 指刮刀而非锅铲"
+            "Americans flip pancakes and burgers 'with a spatula'; 'turner' appears mostly on product listings.",
+            "A 'rubber spatula' or 'silicone spatula' scrapes batter from a bowl.",
+            "In British usage 'spatula' mainly means the scraper or spreading tool."
           ]
         },
+        "terms": [
+          {
+            "term": "spatula",
+            "chinese": "锅铲；刮刀",
+            "ipa": "/ˈspætʃələ/",
+            "originalMeaning": "A kitchen tool with a broad, flat blade on a handle, used for flipping and lifting food in a pan, or, if flexible, for scraping, mixing and spreading.",
+            "synonyms": [
+              "turner",
+              "flipper",
+              "scraper"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Slide the spatula under the pancake and flip it in one quick move.",
+              "Use a spatula to get every bit of batter out of the bowl."
+            ],
+            "historicalEvolution": "From Latin 'spatula' (a flat piece, broad blade), a diminutive of 'spatha' (broad sword), from Greek 'spathē'. It first named a flat medical and druggist's tool in the 1500s, and later kitchen tools."
+          },
+          {
+            "term": "rubber spatula",
+            "chinese": "橡胶刮刀",
+            "ipa": "/ˈrʌbɚ ˈspætʃələ/",
+            "originalMeaning": "A spatula with a flexible rubber or silicone head, used to scrape bowls clean and fold ingredients together.",
+            "synonyms": [
+              "silicone spatula",
+              "bowl scraper"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Fold the egg whites into the batter gently with a rubber spatula.",
+              "My rubber spatula melted a little when I left it in the hot pan."
+            ],
+            "historicalEvolution": "A 20th-century American kitchen term; heat-resistant silicone versions, still often called 'rubber spatulas', spread in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈspæ tʃə lə",
-          "fastIpa": "ˈspætʃələ",
-          "notes": "重音在第一音节；spa 读 /spæ/ 张大嘴，tula 弱读 /tʃələ/，别逐字读成『斯帕图拉』。"
+          "slowIpa": "/ˈspæ.tʃə.lə/",
+          "fastIpa": "/ˈspætʃələ/",
+          "carefulSpeakerGuide": "Three syllables: SPATCH-uh-luh. Stress the first. 'sp' has no puff of air after p. The 'a' is the American 'a' of 'cat'. In American speech the 't' before 'u' usually becomes 'ch'. The last two syllables are weak schwas with a clear l.",
+          "fastSpeechFeatures": [
+            "'tu' becomes /tʃ/: /ˈspætʃələ/ (a careful /ˈspætjələ/ is rare in the US).",
+            "The two final vowels are both reduced schwas."
+          ],
+          "intonationAndChunking": "In 'FLIP it with the SPATula' stress FLIP and SPAT; in 'RUBber SPATula' both carry stress.",
+          "keyDifference": "Stress the first syllable and use 'ch': SPATCH-uh-luh, not 'spa-TU-la'."
         },
-        "usageNotes": "⚠️ 海报 IPA 开头写成近似 [spest-]，失真，本卡按 ˈspætʃələ 重标。海报 gloss『锅铲』取其翻炒义；在烘焙语境 spatula 还可指硅胶刮刀/抹刀，靠场景区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "spatula",
+              "explanation": "Plural 'spatulas'. Pattern: 'flip/scrape/spread with a spatula'. Types come first: 'a metal/rubber/silicone/offset spatula'. Not to be confused with 'ladle' (for liquids) or 'tongs' (for gripping)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dad flips a golden pancake with a wide metal spatula over a griddle while his kids watch at the counter; medium shot, bright Saturday-morning sunlight in a home kitchen. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspætʃələ/"
       }
     },
     {
       "id": "17",
       "word": "peeler",
       "chinese": "削皮刀",
-      "ipa": "ˈpilɚ",
+      "ipa": "/ˈpilɚ/",
       "image": "vocab/kitchen-supplies/17.webp",
       "analysis": {
-        "sense": "A small handheld tool with a sharp swivel blade that removes the skin from potatoes, carrots, apples, and other produce.",
-        "definition": "A small kitchen tool with a short handle and a sharp, often swiveling blade, used to shave off potato skins, carrot peels, and apple skins quickly and thinly.",
-        "examples": [
-          "Use a peeler to peel the potatoes.",
-          "This peeler makes quick work of a bag of carrots."
-        ],
-        "forms": [
-          "peelers"
-        ],
-        "wordFamily": [
-          {
-            "word": "peel",
-            "pos": "verb",
-            "chinese": "削皮；剥皮"
-          },
-          {
-            "word": "peel",
-            "pos": "noun",
-            "chinese": "（果蔬）外皮"
-          }
-        ],
-        "synonyms": [
-          "vegetable peeler",
-          "potato peeler"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "grater"
-        ],
-        "history": "来自 peel（削皮，源自拉丁语 pilare 拔毛、去皮）加 -er；Y 形和直柄削皮刀 20 世纪在欧美家庭普及后，peeler 就成了这类小工具的通称。",
-        "mnemonic": "peel（削皮）+ -er（工具）：专门削皮的小工具，就是削皮刀。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'peeler' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，常以全称 vegetable peeler 出现在购物清单和食谱工具列表里。"
-        },
+        "translation": "削皮器；削皮刀",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式读法词尾带儿化音 /ˈpilɚ/。",
+          "status": "american",
+          "explanation": "Yes — 'peeler' is the ordinary American word, usually in the fuller forms 'vegetable peeler' or 'potato peeler'; although the Chinese name contains the word for 'knife', in English it is a 'peeler', not a 'peeling knife'.",
           "evidence": [
-            "美国食谱工具清单里的 vegetable peeler",
-            "感恩节削土豆皮必备 peeler"
+            "American recipes say 'Peel the carrots with a vegetable peeler'.",
+            "Stores sell 'Y-peelers' and 'swivel peelers'.",
+            "A 'paring knife' is the small knife some people use instead; it is a different tool."
           ]
         },
+        "terms": [
+          {
+            "term": "peeler",
+            "chinese": "削皮器",
+            "ipa": "/ˈpilɚ/",
+            "originalMeaning": "A small handheld kitchen tool with a slotted, often swiveling blade that shaves the thin skin off fruits and vegetables.",
+            "synonyms": [
+              "vegetable peeler",
+              "potato peeler",
+              "paring knife"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Run the peeler down the cucumber to make thin ribbons for the salad.",
+              "My grandma could peel an apple faster with a knife than I can with a peeler."
+            ],
+            "historicalEvolution": "From the verb 'peel' (from Old English 'pilian', from Latin 'pilare', to strip of hair) plus '-er'. The modern swivel-blade kitchen peeler appeared in the 20th century."
+          },
+          {
+            "term": "vegetable peeler",
+            "chinese": "蔬菜削皮器",
+            "ipa": "/ˈvɛdʒtəbəl ˌpilɚ/",
+            "originalMeaning": "The full, common name for a peeler used on vegetables and fruit.",
+            "synonyms": [
+              "peeler",
+              "potato peeler",
+              "Y-peeler"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use a vegetable peeler to shave thin curls of parmesan.",
+              "Is the vegetable peeler in the drawer or in the dishwasher?"
+            ],
+            "historicalEvolution": "A 20th-century compound noun naming the tool by what it peels."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpi lɚ",
-          "fastIpa": "ˈpilɚ",
-          "notes": "只有两个音节，重音在第一音节；pee 读长音 /pi/，词尾 -ler 读 /lɚ/ 儿化收尾。"
+          "slowIpa": "/ˈpi.lɚ/",
+          "fastIpa": "/ˈpilɚ/",
+          "carefulSpeakerGuide": "Two syllables: PEE-ler. Stress the first, with a long 'ee'. The l is a clear l between vowels, then an r-colored schwa; keep l and r distinct.",
+          "fastSpeechFeatures": [
+            "The l before the r-colored vowel is a light, clear l, and the tongue moves straight from the ridge into the r: /ˈpilɚ/.",
+            "In 'vegetable peeler', 'vegetable' is usually three syllables: /ˈvɛdʒtəbəl/."
+          ],
+          "intonationAndChunking": "In 'a VEGetable PEELer' stress VEG and PEEL; in 'USE the PEELer', USE and PEEL.",
+          "keyDifference": "Separate the l from the final r: PEE-ler, not 'PEE-luh' or 'PEE-rer'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写成『削皮力』，末字有误，本卡订正为『削皮刀』；海报 IPA 带英式长音标记，已按美式 ˈpilɚ 重标。peeler 削的是薄皮，削厚块要用 knife。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "peeler",
+              "explanation": "Plural 'peelers'. Pattern: 'peel something with a peeler'. Verb: 'peel' ('peel the potatoes'); noun 'peel' (the skin: 'orange peel') and 'peelings' (the strips removed). Types: 'swivel peeler', 'Y-peeler', 'julienne peeler'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close view of hands using a swivel vegetable peeler to strip a long ribbon of skin from a carrot over a bowl of peelings on a kitchen counter; shallow depth of field, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpilɚ/"
       }
     },
     {
       "id": "18",
       "word": "whisk",
       "chinese": "打蛋器",
-      "ipa": "wɪsk",
+      "ipa": "/wɪsk/",
       "image": "vocab/kitchen-supplies/18.webp",
       "analysis": {
-        "sense": "A kitchen tool made of looped wires on a handle, used to beat eggs, whip cream, and mix batter smoothly; also the verb for using it.",
-        "definition": "A utensil of curved wires joined to a handle, used to beat air into eggs and cream and to blend sauces and batters without lumps; as a verb, to mix with this tool.",
-        "examples": [
-          "Whisk the eggs with a little milk before scrambling.",
-          "She whisked the cream until soft peaks formed."
-        ],
-        "forms": [
-          "whisks",
-          "whisked",
-          "whisking"
-        ],
-        "wordFamily": [
-          {
-            "word": "whisk",
-            "pos": "verb",
-            "chinese": "搅打；抽打"
-          },
-          {
-            "word": "whisk",
-            "pos": "noun",
-            "chinese": "（快速）掠过（另一义）"
-          }
-        ],
-        "synonyms": [
-          "egg whisk",
-          "balloon whisk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "egg beater"
-        ],
-        "history": "源自斯堪的纳维亚语 visk（一束小枝、刷子），本是用细枝捆成的掸子；钢丝打蛋器的线圈形状正像一束收拢的细枝，名字便沿用了下来。",
-        "mnemonic": "whisk 的老家是『一束细枝』：钢丝线圈就是现代版的细枝束，抽打蛋液最拿手。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'whisk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，名词动词同形；烘焙食谱里 Whisk together the flour and salt 是高频指令。"
-        },
+        "translation": "打蛋器；搅拌器",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；单音节词，拼写里的 wh 在现代美式发音里直接读 /w/。",
+          "explanation": "Yes — 'whisk' is the standard word in American and British English for the wire-loop tool and for the verb of beating with it; American recipes use both constantly.",
           "evidence": [
-            "美国烘焙食谱固定指令 Whisk until combined",
-            "打发奶油必备 balloon whisk"
+            "American recipes: 'Whisk the eggs and milk together', 'Whisk until smooth'.",
+            "An electric version is a 'hand mixer' or 'stand mixer' with a 'whisk attachment'.",
+            "The verb also means to take someone somewhere quickly: 'whisked away'."
           ]
         },
+        "terms": [
+          {
+            "term": "whisk",
+            "chinese": "打蛋器；搅打",
+            "ipa": "/wɪsk/",
+            "originalMeaning": "A kitchen utensil of looped wires on a handle, used to beat eggs, whip cream and mix sauces smoothly; as a verb, to beat or mix with one.",
+            "synonyms": [
+              "beater",
+              "eggbeater",
+              "beat",
+              "whip"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Whisk the dressing until the oil and vinegar come together.",
+              "I couldn't find a whisk, so I beat the eggs with a fork."
+            ],
+            "historicalEvolution": "From Middle English 'wisk' (a quick sweeping movement), of Scandinavian origin, related to Old Norse 'visk' (a wisp, bundle). It meant a small broom of twigs or straw, then a kitchen beater; the verb sense 'to beat eggs' dates from the 1600s."
+          },
+          {
+            "term": "whisk together",
+            "chinese": "搅拌均匀",
+            "ipa": "/ˈwɪsk təˈɡɛðɚ/",
+            "originalMeaning": "To mix two or more ingredients evenly with a whisk; standard recipe phrasing.",
+            "synonyms": [
+              "beat together",
+              "mix",
+              "combine"
+            ],
+            "antonyms": [
+              "separate"
+            ],
+            "examples": [
+              "In a large bowl, whisk together the flour, sugar and baking soda.",
+              "Whisk together the soy sauce and honey for the glaze."
+            ],
+            "historicalEvolution": "A recipe formula pairing 'whisk' with 'together', common in American cookbooks of the 20th century."
+          },
+          {
+            "term": "whisk away",
+            "chinese": "迅速带走",
+            "ipa": "/ˈwɪsk əˈweɪ/",
+            "originalMeaning": "To take someone or something somewhere quickly and suddenly, often in the passive: 'be whisked away'.",
+            "synonyms": [
+              "rush off",
+              "spirit away",
+              "sweep away"
+            ],
+            "antonyms": [
+              "linger",
+              "leave behind"
+            ],
+            "examples": [
+              "The singer was whisked away in a black SUV after the show.",
+              "He whisked her away to Paris for their anniversary."
+            ],
+            "historicalEvolution": "From the older sense of 'whisk', a quick sweeping motion, used for moving people quickly since the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "wɪsk",
-          "fastIpa": "wɪsk",
-          "notes": "单音节 /wɪsk/，一口气读完；wh 读 /w/ 不读 /hw/，i 是短音 /ɪ/，别读成长音。"
+          "slowIpa": "/wɪsk/",
+          "fastIpa": "/wɪsk/",
+          "carefulSpeakerGuide": "One syllable: WISK. Start with w (rounded lips, not v). The vowel is a short 'i' as in 'sit', not 'ee'. End with the 'sk' cluster, without adding a vowel after the k.",
+          "fastSpeechFeatures": [
+            "Before a consonant, the final k may be unreleased: 'whisk together' /ˈwɪsk təˈɡɛðɚ/.",
+            "In 'whisked' the ending is /skt/: /wɪskt/, often simplified to /wɪst/."
+          ],
+          "intonationAndChunking": "In 'WHISK toGETHer the EGGS' stress WHISK, GETH and EGGS; in 'WHISKED aWAY', WHISKED and WAY.",
+          "keyDifference": "Short 'i' and a clean final 'sk': WISK, not 'weesk' or 'wis-ku'."
         },
-        "usageNotes": "⚠️ 海报 IPA 写成 [/wisk/]，用字母 i 代替音标 /ɪ/，本卡订正为 wɪsk。whisk 靠手腕抽打带入空气；电动的 egg beater / hand mixer 是另一类工具。"
+        "grammar": {
+          "structure": "Countable noun; also transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "whisk",
+              "explanation": "Plural 'whisks'. Pattern: 'beat/mix with a whisk', 'a balloon whisk', 'a whisk attachment'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "whisk",
+              "explanation": "Forms: whisk, whisks, whisked, whisking. Transitive: 'whisk the eggs', 'whisk together the flour and sugar', 'whisk in the butter'. Figurative: 'whisk someone away/off' (often passive)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a baker beats eggs and milk in a glass mixing bowl with a stainless-steel balloon whisk, frothy liquid swirling, flour and butter on the counter; close-medium shot, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɪsk/"
       }
     },
     {
       "id": "19",
       "word": "ladle",
       "chinese": "汤勺",
-      "ipa": "ˈleɪdəl",
+      "ipa": "/ˈleɪdl̩/",
       "image": "vocab/kitchen-supplies/19.webp",
       "analysis": {
-        "sense": "A long-handled spoon with a deep bowl at the end, used for serving soup, stew, and sauce from a pot.",
-        "definition": "A large spoon with a long handle and a deep cup-shaped bowl, designed for scooping and serving soups, stews, chili, and punch without dripping.",
-        "examples": [
-          "Use a ladle to serve the soup.",
-          "He ladled stew into each bowl."
-        ],
-        "forms": [
-          "ladles",
-          "ladled",
-          "ladling"
-        ],
-        "wordFamily": [
-          {
-            "word": "ladle",
-            "pos": "verb",
-            "chinese": "用汤勺舀"
-          }
-        ],
-        "synonyms": [
-          "soup ladle",
-          "serving spoon (broader)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scoop"
-        ],
-        "history": "源自古英语 hlædel（舀水的器具），与 load（装载）同源，本义就是『把液体装起来舀出去的工具』；几百年来形状没大变：长柄加深碗。",
-        "mnemonic": "ladle 和 load 是亲戚：把汤『装』进深碗再端出去的长柄勺，就是汤勺。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about kitchen supplies showing the English word 'ladle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；名词动词同形，ladle out soup 是自助餐和家庭餐桌上的常见说法。"
-        },
+        "translation": "长柄汤勺；大汤勺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 /ˈleɪdəl/，第二音节是成音节的 /dəl/。",
+          "explanation": "Yes — 'ladle' is the standard word in American and British English for the long-handled, deep-bowled serving spoon; it is also a verb meaning to serve with one.",
           "evidence": [
-            "美国餐桌说法 Ladle the soup into bowls",
-            "火锅与自助餐台必备 ladle"
+            "Common phrases: 'soup ladle', 'ladle the soup into bowls'.",
+            "American recipes and cooking shows say 'ladle' rather than 'big spoon' for this tool.",
+            "Figurative 'ladle out' (to give out generously) appears in journalism."
           ]
         },
+        "terms": [
+          {
+            "term": "ladle",
+            "chinese": "长柄汤勺",
+            "ipa": "/ˈleɪdəl/",
+            "originalMeaning": "A large spoon with a long handle and a deep, cup-shaped bowl, used to scoop and serve soup, stew or sauce; as a verb, to serve with one.",
+            "synonyms": [
+              "soup ladle",
+              "dipper",
+              "scoop",
+              "serving spoon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use the ladle to fill each bowl about halfway.",
+              "There's a big ladle hanging next to the stove."
+            ],
+            "historicalEvolution": "From Old English 'hlædel', from 'hladan' (to load, to draw water), with the instrument suffix '-el'. It has meant a long-handled scoop since Old English times."
+          },
+          {
+            "term": "ladle out",
+            "chinese": "舀出；大量分发",
+            "ipa": "/ˈleɪdəl ˈaʊt/",
+            "originalMeaning": "To serve food with a ladle; figuratively, to hand out something such as money or praise freely and in large amounts.",
+            "synonyms": [
+              "dish out",
+              "dole out",
+              "serve up"
+            ],
+            "antonyms": [
+              "hold back",
+              "withhold"
+            ],
+            "examples": [
+              "Volunteers ladled out chili at the community center.",
+              "The coach ladled out praise after the big win."
+            ],
+            "historicalEvolution": "The verb 'ladle' developed from the noun by the 1700s; the figurative sense of handing things out generously followed in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈleɪ dəl",
-          "fastIpa": "ˈleɪdəl",
-          "notes": "重音在第一音节；la 读 /leɪ/ 双元音，dle 读 /dəl/ 一带而过，别读成『雷德尔』三个音节。"
+          "slowIpa": "/ˈleɪ.dəl/",
+          "fastIpa": "/ˈleɪdl̩/",
+          "carefulSpeakerGuide": "Two syllables: LAY-dul. Stress the first, with the 'ay' glide. Start with a clear l, end with a dark l: the second syllable is just d plus a syllabic dark l, with no vowel after it.",
+          "fastSpeechFeatures": [
+            "The final syllable is a syllabic dark l: /ˈleɪdl̩/.",
+            "In 'ladled out' the d before the l is released laterally into it: /ˈleɪdl̩d ˈaʊt/."
+          ],
+          "intonationAndChunking": "In 'a SOUP ladle' stress SOUP; in 'LADle it OUT', LAD and OUT.",
+          "keyDifference": "End with a dark l, not 'dou' or 'de-lu': LAY-dl."
         },
-        "usageNotes": "⚠️ 海报 IPA 写成近似 [leɪrdl]，多出 r 音，本卡订正为 ˈleɪdəl（无 r）。ladle 碗深柄长专舀汤水；平勺 serving spoon 盛干菜，别混。"
+        "grammar": {
+          "structure": "Countable noun; also transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ladle",
+              "explanation": "Plural 'ladles'. Patterns: 'a ladle of soup' (as a measure), 'serve with a ladle'. Verb (regular): ladle, ladles, ladled, ladling: 'ladle the stew into bowls', 'ladle out'. Spelled -le, not -el."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman ladles steaming chicken soup from a large pot into a white bowl on a stovetop, the ladle mid-pour; close-medium shot, warm cozy kitchen light on a winter evening. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈleɪdl̩/"
       }
     }
   ]

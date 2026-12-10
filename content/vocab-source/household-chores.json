@@ -13,877 +13,1555 @@
       "id": "01",
       "word": "sweep the floor",
       "chinese": "扫地",
-      "ipa": "ˈswip ðə ˌflɔr",
+      "ipa": "/ˈswip ðə ˈflɔr/",
       "image": "vocab/household-chores/01.webp",
       "analysis": {
-        "sense": "To clean a floor by brushing dirt and dust into a pile with a broom.",
-        "definition": "To push dust, crumbs, and dirt across a floor with a broom, usually gathering them into a dustpan afterward.",
-        "examples": [
-          "I sweep the floor after dinner every night.",
-          "Can you sweep the floor while I wash the dishes?"
-        ],
-        "forms": [
-          "swept the floor",
-          "sweeping the floor"
-        ],
-        "wordFamily": [
-          {
-            "word": "sweep",
-            "pos": "verb",
-            "chinese": "扫；清扫"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "sweep 源自古英语 swāpan（扫、掠过），floor 源自古英语 flōr（地面、地板）。sweep the floor 字面就是『扫地板』，是家里最基础的家务短语之一。",
-        "mnemonic": "sweep 像扫帚横扫的动作：先 sweep（扫）再把灰扫进 dustpan（簸箕）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'sweep the floor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；和 mop the floor（拖地）常成对出现，先扫后拖。"
-        },
+        "translation": "扫地",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常家务清单里 sweep the floor 是固定说法。",
+          "explanation": "Yes — 'sweep the floor' is exactly how Americans describe cleaning a floor with a broom, in every register from chore charts to job listings.",
           "evidence": [
-            "美国家务清单常写 sweep and mop the floors",
-            "扫地机器人广告里也用 sweep"
+            "The verb 'sweep' implies a broom; Americans do not add 'with a broom' unless contrasting it with a vacuum.",
+            "Often shortened to just 'sweep' ('I'll sweep, you mop') or extended to 'sweep up' when the focus is on collecting the dirt.",
+            "Used the same way in British English; no regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "sweep the floor",
+            "chinese": "扫地",
+            "ipa": "/ˈswip ðə ˈflɔr/",
+            "originalMeaning": "To clean a floor by brushing dust, crumbs, and dirt into a pile with a broom, usually so it can be collected in a dustpan. Neutral, everyday wording.",
+            "synonyms": [
+              "sweep up",
+              "sweep out",
+              "sweep the kitchen"
+            ],
+            "antonyms": [
+              "track in dirt",
+              "mess up the floor"
+            ],
+            "examples": [
+              "Can you sweep the floor after dinner? There are crumbs all over the kitchen.",
+              "The barber swept the floor between customers so hair wouldn't pile up."
+            ],
+            "historicalEvolution": "'Sweep' goes back to Old English 'swāpan' (to sweep, rush along) and has meant cleaning with a brush since Middle English. 'Floor' is from Old English 'flōr'; the combination is simply the verb with its most common object."
+          },
+          {
+            "term": "sweep up",
+            "chinese": "把……扫起来；扫干净",
+            "ipa": "/ˌswip ˈʌp/",
+            "originalMeaning": "To gather dirt, broken glass, or debris into one place with a broom so it can be removed; also used without an object to mean finish sweeping an area.",
+            "synonyms": [
+              "clean up",
+              "brush up"
+            ],
+            "antonyms": [
+              "scatter",
+              "spill"
+            ],
+            "examples": [
+              "Don't walk in here barefoot until I sweep up the broken glass.",
+              "The volunteers swept up after the parade and bagged all the confetti."
+            ],
+            "historicalEvolution": "A phrasal verb formed from 'sweep' plus the completive particle 'up', which signals gathering something together; recorded in this sense since the 1500s."
+          },
+          {
+            "term": "sweep something under the rug",
+            "chinese": "掩盖问题；把问题藏起来不处理",
+            "ipa": "/ˈswip ˌsʌmθɪŋ ˌʌndɚ ðə ˈrʌɡ/",
+            "originalMeaning": "To hide a problem, mistake, or scandal instead of dealing with it; literally, to hide dirt by sweeping it under a rug rather than throwing it out. The 'rug' version is the usual American one.",
+            "synonyms": [
+              "cover up",
+              "hush up",
+              "bury",
+              "paper over"
+            ],
+            "antonyms": [
+              "bring to light",
+              "address head-on",
+              "come clean about"
+            ],
+            "examples": [
+              "The company tried to sweep the safety complaints under the rug until a reporter called.",
+              "We can't just sweep this argument under the rug; it's going to come up again."
+            ],
+            "historicalEvolution": "The image of hiding dust under floor coverings appears in the mid-1900s; British English tends to say 'under the carpet', while American English strongly prefers 'under the rug'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈswip ðə ˌflɔr",
-          "fastIpa": "ˈswip ðə ˌflɔr",
-          "notes": "重音在 sweep，floor 次重音；中间的 the 弱读成 ðə，不要读成 ði。floor 的元音是 /ɔr/，带 r 音。"
+          "slowIpa": "/ˈswip | ðə | ˈflɔr/",
+          "fastIpa": "/ˈswip ðə ˈflɔr/",
+          "carefulSpeakerGuide": "SWEEP the FLOOR. 'Sweep' starts with a rounded 'sw' (lips pushed forward for w, not v) and has a long tense 'ee'; close the lips fully for the final p. 'The' is a weak 'thuh' with the tongue between the teeth, and 'floor' ends in a clear American r.",
+          "fastSpeechFeatures": [
+            "'the' reduces to /ðə/, so 'sweep the' runs together as /swip ðə/ with the p unreleased.",
+            "'floor' keeps a full rhotic ending /flɔr/, not /flɔ/."
+          ],
+          "intonationAndChunking": "One chunk with two beats: SWEEP the FLOOR↘, the stronger fall on FLOOR. In 'SWEEP UP' the particle carries the main stress.",
+          "keyDifference": "Keep the final p of 'sweep' and say 'the' with th, not 'de' or 'ze'."
         },
-        "usageNotes": "海报标音 [swi:p ðe flo:r] 用长音符号和 e 拼弱读，本卡按美式重标 ˈswip ðə ˌflɔr。⚠️ sweep 是干扫（扫帚），mop the floor 是湿拖，两步别混。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + definite noun phrase (verb + object)",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "sweep",
+              "explanation": "'Sweep' is irregular: sweep, swept, swept, sweeping (not 'sweeped'). It takes the surface as its object ('sweep the floor, the porch') or the dirt ('sweep the crumbs into the dustpan'). Related nouns: 'a sweep' (one pass of cleaning), 'sweeper'."
+            },
+            {
+              "label": "Definite article",
+              "excerpt": "the floor",
+              "explanation": "'The floor' means the floor of the room you are in, so the article is required; 'sweep floor' is a Chinese-influenced error. With a possessive it becomes 'sweep my room' or 'sweep the kitchen'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a sunlit American kitchen sweeps crumbs into a neat pile with a long-handled broom, a dustpan waiting on the tile floor beside her; medium-wide shot at waist height, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈswip ðə ˈflɔr/"
       }
     },
     {
       "id": "02",
       "word": "mop the floor",
       "chinese": "拖地",
-      "ipa": "ˈmɑp ðə ˌflɔr",
+      "ipa": "/ˈmɑp ðə ˈflɔr/",
       "image": "vocab/household-chores/02.webp",
       "analysis": {
-        "sense": "To clean a floor with a wet mop.",
-        "definition": "To wash a hard floor by pushing a wet mop back and forth over it, usually after sweeping.",
-        "examples": [
-          "She mops the floor once a week.",
-          "Please mop the floor before the guests arrive."
-        ],
-        "forms": [
-          "mopped the floor",
-          "mopping the floor"
-        ],
-        "wordFamily": [
-          {
-            "word": "mop",
-            "pos": "noun",
-            "chinese": "拖把"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "mop 一词 15 世纪前后见于英语，来源说法不一，可能与拉丁语 mappa（布巾）有关——最早的拖把就是绑在棍子上的布条。floor 源自古英语 flōr。",
-        "mnemonic": "mop（拖把）+ floor（地板）：拿拖把在地板上推来推去就是拖地。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'mop the floor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；mop 也可单独作动词，如 mop the kitchen。"
-        },
+        "translation": "拖地",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国清洁用品包装和家务清单里都是 mop the floor。",
+          "explanation": "Yes — 'mop the floor' is the normal American way to say you washed a hard floor with a wet mop.",
           "evidence": [
-            "美国超市清洁区标 mop refills（拖把替换头）",
-            "家务清单常写 sweep and mop"
+            "Commonly paired with sweeping in chore lists: 'sweep and mop the floors'.",
+            "Often shortened to 'mop' ('I just mopped, don't walk there') because the floor is understood.",
+            "Shared with British English; Americans also use 'mop the floor with someone' as a slangy idiom for beating them badly."
           ]
         },
+        "terms": [
+          {
+            "term": "mop the floor",
+            "chinese": "拖地",
+            "ipa": "/ˈmɑp ðə ˈflɔr/",
+            "originalMeaning": "To wash a hard floor by pushing a wet mop back and forth over it, usually after sweeping. Neutral, everyday wording.",
+            "synonyms": [
+              "wash the floor",
+              "mop up",
+              "swab the floor"
+            ],
+            "antonyms": [
+              "track mud in",
+              "dirty the floor"
+            ],
+            "examples": [
+              "Watch your step — I just mopped the floor and it's still wet.",
+              "The night janitor mops the floor of the lobby after the office closes."
+            ],
+            "historicalEvolution": "'Mop' as a noun dates from the 1400s ('mappe'), possibly from Latin 'mappa' (napkin, cloth), though the link is uncertain. The verb 'to mop' followed in the 1700s."
+          },
+          {
+            "term": "mop up",
+            "chinese": "擦干；收拾残局",
+            "ipa": "/ˌmɑp ˈʌp/",
+            "originalMeaning": "To soak up spilled liquid with a mop, cloth, or towel; figuratively, to finish dealing with the last remaining parts of a problem or operation.",
+            "synonyms": [
+              "wipe up",
+              "soak up",
+              "clean up",
+              "wrap up"
+            ],
+            "antonyms": [
+              "spill",
+              "leave a mess"
+            ],
+            "examples": [
+              "Grab some paper towels and mop up that juice before the dog licks it.",
+              "Most of the outage was fixed overnight; the team is just mopping up a few remaining issues."
+            ],
+            "historicalEvolution": "Formed from 'mop' plus the completive particle 'up' in the 1700s. The figurative sense of clearing out remaining resistance came from military use in the early 1900s."
+          },
+          {
+            "term": "mop the floor with someone",
+            "chinese": "把某人打得落花流水；完胜某人",
+            "ipa": "/ˈmɑp ðə ˈflɔr wɪð ˌsʌmˌwʌn/",
+            "originalMeaning": "To defeat someone completely and easily, in a game, debate, or fight; the literal image is using the loser like a mop. Informal, mainly American.",
+            "synonyms": [
+              "crush",
+              "trounce",
+              "wipe the floor with",
+              "destroy"
+            ],
+            "antonyms": [
+              "lose to",
+              "get beaten by"
+            ],
+            "examples": [
+              "My little sister mopped the floor with me at Mario Kart last night.",
+              "The challenger mopped the floor with the senator in the first debate."
+            ],
+            "historicalEvolution": "Recorded in American English from the late 1800s as boxing and fighting slang; British English more often says 'wipe the floor with someone'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɑp ðə ˌflɔr",
-          "fastIpa": "ˈmɑp ðə ˌflɔr",
-          "notes": "重音在 mop，floor 次重音；mop 的元音是张大嘴的 /ɑ/，不要读成 /oʊ/。the 弱读 ðə。"
+          "slowIpa": "/ˈmɑp | ðə | ˈflɔr/",
+          "fastIpa": "/ˈmɑp ðə ˈflɔr/",
+          "carefulSpeakerGuide": "MOP the FLOOR. American 'mop' has an open 'ah' vowel /ɑ/, like 'father', not a rounded 'o'. Close the lips for the final p, then say a weak 'thuh' and a fully rhotic 'floor'.",
+          "fastSpeechFeatures": [
+            "The p of 'mop' is unreleased before 'the': /mɑp̚ ðə/.",
+            "'the' weakens to /ðə/ and links straight into 'floor'."
+          ],
+          "intonationAndChunking": "MOP the FLOOR↘ as one chunk with the main fall on FLOOR. In 'MOP UP' the particle UP is stressed.",
+          "keyDifference": "Use the open American /ɑ/ in 'mop' (sounds close to 'mahp'), and don't drop the final p."
         },
-        "usageNotes": "海报标音 [mop ðe flo:r] 把 mop 元音写成 o，本卡按美式重标 ˈmɑp ðə ˌflɔr。⚠️ 先 sweep 再 mop：没扫就拖只会把灰抹匀。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + definite noun phrase",
+          "points": [
+            {
+              "label": "Regular transitive verb",
+              "excerpt": "mop",
+              "explanation": "Forms: mop, mopped, mopped, mopping (double the p). 'Mop' is both the tool (noun) and the action (verb). Its object is the surface ('mop the kitchen') or, with 'up', the liquid ('mop up the spill')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a T-shirt pushes a wet string mop across a gleaming tiled kitchen floor, a yellow mop bucket on wheels beside him and a fresh wet sheen behind the mop; medium shot from a low angle, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɑp ðə ˈflɔr/"
       }
     },
     {
       "id": "03",
       "word": "clean the toilet",
       "chinese": "清洁马桶",
-      "ipa": "ˈklin ðə ˌtɔɪlət",
+      "ipa": "/ˈklin ðə ˈtɔɪlət/",
       "image": "vocab/household-chores/03.webp",
       "analysis": {
-        "sense": "To wash and disinfect a toilet bowl and seat.",
-        "definition": "To scrub the inside of a toilet bowl and wipe down the seat and rim so the toilet is sanitary.",
-        "examples": [
-          "He cleans the toilet every Saturday morning.",
-          "Use a brush to clean the toilet bowl."
-        ],
-        "forms": [
-          "cleaned the toilet",
-          "cleaning the toilet"
-        ],
-        "wordFamily": [
-          {
-            "word": "toilet",
-            "pos": "noun",
-            "chinese": "马桶；厕所"
-          },
-          {
-            "word": "cleaner",
-            "pos": "noun",
-            "chinese": "清洁剂"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "clean 源自古英语 clǣne（干净的）；toilet 经法语 toilette（小布巾、梳妆）演变而来，原指梳妆打扮，后来婉指厕所和马桶。",
-        "mnemonic": "clean（清洁）+ toilet（马桶）：把马桶刷干净，短语直译即可。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'clean the toilet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；toilet 在这里指马桶本身，不是指卫生间。"
-        },
+        "translation": "清洁马桶；刷马桶",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国清洁剂标签上常写 toilet bowl cleaner。",
+          "status": "american",
+          "explanation": "Yes — 'clean the toilet' is plain, natural American English; Americans call the fixture 'the toilet' and also say 'scrub the toilet'.",
           "evidence": [
-            "美国超市有 toilet bowl cleaner 专区",
-            "家务分工表里 clean the bathroom 包含这一项"
+            "American English uses 'toilet' for the bowl itself; 'bathroom' is the room, so 'clean the bathroom' is the bigger job.",
+            "British speakers may say 'loo', which Americans recognize but do not use.",
+            "Product labels say 'toilet bowl cleaner', and chore charts list 'scrub toilets'."
           ]
         },
+        "terms": [
+          {
+            "term": "clean the toilet",
+            "chinese": "清洁马桶",
+            "ipa": "/ˈklin ðə ˈtɔɪlət/",
+            "originalMeaning": "To scrub the inside of a toilet bowl and wipe the seat, lid, and rim so the toilet is sanitary. Neutral household wording.",
+            "synonyms": [
+              "scrub the toilet",
+              "clean the bowl"
+            ],
+            "antonyms": [
+              "neglect the bathroom"
+            ],
+            "examples": [
+              "Whoever loses the bet has to clean the toilet this week.",
+              "I clean the toilet every Saturday with bleach and a stiff brush."
+            ],
+            "historicalEvolution": "'Toilet' comes from French 'toilette' (a small cloth, then the act of dressing and grooming); by the 1800s it named a dressing room and then the fixture itself, especially in American English."
+          },
+          {
+            "term": "toilet brush",
+            "chinese": "马桶刷",
+            "ipa": "/ˈtɔɪlət ˌbrʌʃ/",
+            "originalMeaning": "A stiff-bristled brush on a handle, kept beside the toilet in a holder and used to scrub the inside of the bowl.",
+            "synonyms": [
+              "bowl brush",
+              "toilet bowl brush"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Keep a toilet brush in each bathroom so nobody has an excuse.",
+              "The new toilet brush has silicone bristles that don't trap gunk."
+            ],
+            "historicalEvolution": "A 20th-century compound of 'toilet' and 'brush' that spread with indoor flush toilets."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈklin ðə ˌtɔɪ lət",
-          "fastIpa": "ˈklin ðə ˌtɔɪlət",
-          "notes": "重音在 clean，toilet 次重音在第一音节 tɔɪ；toilet 是两个音节，别读成一个音节。the 弱读 ðə。"
+          "slowIpa": "/ˈklin | ðə | ˈtɔɪ.lət/",
+          "fastIpa": "/ˈklin ðə ˈtɔɪlət/",
+          "carefulSpeakerGuide": "CLEAN the TOI-let. 'Clean' has a long 'ee' and a clear final n. 'Toilet' is two syllables with stress on the first: TOY-lut; the second vowel is a weak schwa, not 'let'.",
+          "fastSpeechFeatures": [
+            "The final t of 'toilet' is often unreleased or glottalized: /ˈtɔɪləʔ/.",
+            "'clean the' links: the n runs straight into /ð/."
+          ],
+          "intonationAndChunking": "CLEAN the TOIlet↘, with the fall on the first syllable of TOILET.",
+          "keyDifference": "Say 'toilet' as TOY-lut with a weak second syllable, not 'twa-LET'."
         },
-        "usageNotes": "海报标音 [kli:n ðe 'toylet] 用 oy 拼双元音，本卡按标准 IPA 重标 ˈklin ðə ˌtɔɪlət。⚠️ clean the toilet 是刷马桶，flush the toilet 是冲水，别混。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + definite noun phrase",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toilet",
+              "explanation": "'Toilet' is countable ('two toilets'). In American English it means the fixture; in British English it can also mean the room. Common compounds: 'toilet seat', 'toilet paper', 'toilet bowl'. 'Clean' as a verb is regular: cleaned, cleaning."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman wearing yellow rubber gloves scrubs the inside of a white toilet bowl with a toilet brush in a small, bright home bathroom, a spray bottle of cleaner on the tank; medium shot from the side, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈklin ðə ˈtɔɪlət/"
       }
     },
     {
       "id": "04",
       "word": "wash dishes",
       "chinese": "洗碗",
-      "ipa": "ˈwɑʃ ˌdɪʃɪz",
+      "ipa": "/ˈwɑʃ ˈdɪʃɪz/",
       "image": "vocab/household-chores/04.webp",
       "analysis": {
-        "sense": "To clean plates, bowls, and utensils by hand or in a dishwasher.",
-        "definition": "To wash dirty plates, bowls, cups, and cutlery, either by hand in the sink or by loading a dishwasher.",
-        "examples": [
-          "I'll wash dishes if you cook tonight.",
-          "We take turns washing dishes after dinner."
-        ],
-        "forms": [
-          "washed dishes",
-          "washing dishes"
-        ],
-        "wordFamily": [
-          {
-            "word": "dish",
-            "pos": "noun",
-            "chinese": "盘子；一道菜"
-          },
-          {
-            "word": "dishwasher",
-            "pos": "noun",
-            "chinese": "洗碗机"
-          }
-        ],
-        "synonyms": [
-          "do the dishes"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "wash 源自古英语 wascan（洗）；dish 经拉丁语 discus（圆盘）进入英语。wash dishes 里的 dishes 泛指一桌子餐具，不只是盘子。",
-        "mnemonic": "wash（洗）+ dishes（餐具）：饭后水槽里那一堆，全归这个短语管。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'wash dishes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；口语里 do the dishes 同样常用。"
-        },
+        "translation": "洗碗",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人饭后分工最常说的就是 wash dishes / do the dishes。",
+          "explanation": "Yes — Americans understand 'wash dishes', but in everyday talk they usually say 'do the dishes' or 'wash the dishes' with the article.",
           "evidence": [
-            "美国家庭常说 You cook, I'll do the dishes",
-            "洗碗机广告主打 wash more dishes at once"
+            "'Wash dishes' without 'the' sounds like a job description ('I washed dishes at a diner in college').",
+            "At home Americans say 'do the dishes' or 'wash the dishes'; British English says 'do the washing-up'.",
+            "'Dishes' in American English covers plates, bowls, cups, pots, and silverware, not only dishes in the narrow sense."
           ]
         },
+        "terms": [
+          {
+            "term": "wash dishes",
+            "chinese": "洗碗",
+            "ipa": "/ˈwɑʃ ˈdɪʃəz/",
+            "originalMeaning": "To clean dirty plates, bowls, cups, utensils, and pots after a meal, by hand in the sink or by loading a dishwasher. Without an article it sounds like work in general, often as a job.",
+            "synonyms": [
+              "do the dishes",
+              "wash up",
+              "clean up after dinner"
+            ],
+            "antonyms": [
+              "dirty the dishes",
+              "leave the dishes"
+            ],
+            "examples": [
+              "He washed dishes at a burger place the summer he turned sixteen.",
+              "I don't mind washing dishes if someone else cooks."
+            ],
+            "historicalEvolution": "'Dish' comes from Old English 'disc' (plate, bowl), borrowed from Latin 'discus'. Using 'dishes' for all tableware being cleaned is long established in American English."
+          },
+          {
+            "term": "do the dishes",
+            "chinese": "洗碗",
+            "ipa": "/ˈdu ðə ˈdɪʃəz/",
+            "originalMeaning": "The most common American way to say clean all the dishes from a meal, by hand or with a dishwasher.",
+            "synonyms": [
+              "wash the dishes",
+              "clean up the kitchen"
+            ],
+            "antonyms": [
+              "leave the dishes in the sink"
+            ],
+            "examples": [
+              "You cooked, so I'll do the dishes.",
+              "The kids take turns doing the dishes on weeknights."
+            ],
+            "historicalEvolution": "Part of a general English pattern of 'do' plus a chore ('do the laundry', 'do the shopping'), common since the 1800s; 'do the dishes' is the standard American form."
+          },
+          {
+            "term": "load the dishwasher",
+            "chinese": "把碗放进洗碗机",
+            "ipa": "/ˈloʊd ðə ˈdɪʃˌwɑʃɚ/",
+            "originalMeaning": "To put dirty dishes into a dishwasher's racks so it can run; its partner is 'unload the dishwasher', taking clean dishes out and putting them away.",
+            "synonyms": [
+              "fill the dishwasher",
+              "stack the dishwasher"
+            ],
+            "antonyms": [
+              "unload the dishwasher",
+              "empty the dishwasher"
+            ],
+            "examples": [
+              "Rinse your plate and load the dishwasher before you go upstairs.",
+              "We argue every week about the right way to load the dishwasher."
+            ],
+            "historicalEvolution": "Dishwashers became common in American homes after the 1950s, and 'load' and 'unload the dishwasher' became standard chore phrases along with them."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɑʃ ˌdɪʃ ɪz",
-          "fastIpa": "ˈwɑʃ ˌdɪʃɪz",
-          "notes": "重音在 wash，dishes 次重音；dishes 是两个音节，词尾读 /ɪz/。wash 的元音是 /ɑ/，不是 /ɔ/。"
+          "slowIpa": "/ˈwɑʃ | ˈdɪʃ.əz/",
+          "fastIpa": "/ˈwɑʃ ˈdɪʃɪz/",
+          "carefulSpeakerGuide": "WASH DISH-es. Start 'wash' with rounded lips for w (not v) and an open 'ah' vowel /ɑ/. 'Dishes' has two syllables with stress on the first; the plural ending is a voiced 'iz' or 'uz', not 's'.",
+          "fastSpeechFeatures": [
+            "The sh of 'wash' runs directly into d: /wɑʃˈdɪʃɪz/ with no vowel added in between.",
+            "The plural ending is a weak /ɪz/ or /əz/ with a voiced z."
+          ],
+          "intonationAndChunking": "WASH DISHes↘, with the main fall on DISH. In 'DO the DISHes' the fall is on DISH as well.",
+          "keyDifference": "Don't insert a vowel after 'wash' ('washy dishes'); go straight from sh to d."
         },
-        "usageNotes": "海报标音字形失真（近似 [woʃ 'dʃhz]），本卡按美式重标 ˈwɑʃ ˌdɪʃɪz。⚠️ dishes 在这里泛指餐具，洗衣服是 wash clothes / do laundry。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + plural noun object with no article",
+          "points": [
+            {
+              "label": "Countable noun (plural)",
+              "excerpt": "dishes",
+              "explanation": "'Dish' takes '-es' in the plural because it ends in sh. 'The dishes' means the particular dirty dishes from a meal, which is why Americans usually add 'the' at home. 'Wash' is regular: washed, washing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple stands at a kitchen sink after dinner, one washing a plate in soapy water while the other dries a bowl with a towel, a stack of dishes in a drying rack; medium shot, warm evening pendant light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɑʃ ˈdɪʃɪz/"
       }
     },
     {
       "id": "05",
       "word": "hang up clothes",
       "chinese": "挂衣服",
-      "ipa": "ˌhæŋ ˈʌp ˌkloʊðz",
+      "ipa": "/ˌhæŋˈʌp ˈkloʊz/",
       "image": "vocab/household-chores/05.webp",
       "analysis": {
-        "sense": "To put clothes on hangers or a line so they dry or stay unwrinkled.",
-        "definition": "To hang garments on hangers in a closet, or on a clothesline to dry, instead of leaving them in a pile.",
-        "examples": [
-          "Hang up your clothes instead of throwing them on the chair.",
-          "She hung up the wet clothes to dry."
-        ],
-        "forms": [
-          "hung up clothes",
-          "hanging up clothes"
-        ],
-        "wordFamily": [
-          {
-            "word": "hang",
-            "pos": "verb",
-            "chinese": "挂"
-          },
-          {
-            "word": "hanger",
-            "pos": "noun",
-            "chinese": "衣架"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "hang 源自古英语 hangian（悬挂）；clothes 源自古英语 clāþas（布匹，cloth 的复数），后来专指衣服。hang up 里的 up 表示『挂上去并挂好』。",
-        "mnemonic": "hang（挂）+ up（上去）：把衣服挂上衣架，别堆在椅子上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'hang up clothes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；父母催孩子收拾房间的高频句就是 Hang up your clothes。"
-        },
+        "translation": "挂衣服；晾衣服",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国衣架包装上常写 hang up clothes to save space 一类说法。",
+          "explanation": "Yes — 'hang up clothes' is natural American English, mostly meaning putting clothes on hangers in a closet; for drying, Americans say 'hang clothes out to dry' or 'hang them on the line'.",
           "evidence": [
-            "美国公寓衣橱广告强调 hang-up space（挂衣空间）",
-            "日常口语 Hang up your coat"
+            "Parents say 'Hang up your clothes' to kids who leave them on the floor; the closet is understood.",
+            "Most Americans use a dryer, so 'hang (clothes) to dry' on care labels and 'line-dry' are the drying phrases.",
+            "'Hang up' alone also means ending a phone call, so the object 'clothes' or 'your coat' keeps it clear."
           ]
         },
+        "terms": [
+          {
+            "term": "hang up clothes",
+            "chinese": "把衣服挂起来；挂衣服",
+            "ipa": "/ˌhæŋ ˈʌp ˈkloʊz/",
+            "originalMeaning": "To put garments on hangers or hooks, especially in a closet, instead of leaving them in a pile; less often, to hang them on a line or rack to dry.",
+            "synonyms": [
+              "put away clothes",
+              "hang clothes",
+              "put clothes on hangers"
+            ],
+            "antonyms": [
+              "throw clothes on the floor",
+              "leave clothes in a pile"
+            ],
+            "examples": [
+              "Hang up your clothes before they get wrinkled on the chair.",
+              "After unpacking, I hung up my clothes in the hotel closet."
+            ],
+            "historicalEvolution": "'Hang' comes from Old English 'hangian'. The phrasal verb 'hang up' (suspend on a hook) is old; applying it to clothes in a closet became the everyday phrase as closets and hangers spread in the 1900s."
+          },
+          {
+            "term": "hang something out to dry",
+            "chinese": "把……晾干；（比喻）撒手不管，让某人独自承担",
+            "ipa": "/ˈhæŋ ˌsʌmθɪŋ ˌaʊt tə ˈdraɪ/",
+            "originalMeaning": "Literally, to hang wet laundry outdoors to dry; figuratively, usually 'hang someone out to dry', to abandon someone to take the blame or face trouble alone. The figurative use is common in American English.",
+            "synonyms": [
+              "line-dry",
+              "abandon",
+              "throw under the bus",
+              "leave in the lurch"
+            ],
+            "antonyms": [
+              "tumble-dry",
+              "back up",
+              "stand by"
+            ],
+            "examples": [
+              "It's sunny, so I'm going to hang the sheets out to dry.",
+              "When the project failed, his boss hung him out to dry in front of the client."
+            ],
+            "historicalEvolution": "The literal laundry phrase is old; the figurative 'leave someone exposed and helpless' sense became common in American English in the mid-1900s."
+          },
+          {
+            "term": "clothes hanger",
+            "chinese": "衣架",
+            "ipa": "/ˈkloʊz ˌhæŋɚ/",
+            "originalMeaning": "A shaped piece of plastic, wood, or wire with a hook, used to hang a garment in a closet; often just 'hanger'.",
+            "synonyms": [
+              "hanger",
+              "coat hanger"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're out of clothes hangers, so half my shirts are still folded.",
+              "Velvet clothes hangers keep silky blouses from sliding off."
+            ],
+            "historicalEvolution": "The modern wire coat hanger was patented in the United States in the early 1900s; 'hanger' itself comes from the verb 'hang'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌhæŋ ˈʌp ˌkloʊðz",
-          "fastIpa": "ˌhæŋ ˈʌp ˌkloʊðz",
-          "notes": "短语动词重音在小品词 up 上：hang UP your clothes；clothes 元音是双元音 /oʊ/，词尾浊音 /ðz/，别读成 cloth（布，/klɔθ/）。"
+          "slowIpa": "/ˌhæŋ ˈʌp | ˈkloʊz/",
+          "fastIpa": "/ˌhæŋˈʌp ˈkloʊz/",
+          "carefulSpeakerGuide": "hang UP CLOTHES. 'Hang' ends in the ng sound /ŋ/ with no hard g after it. 'Clothes' is one syllable, usually said like 'close' (KLOHZ); the th is often dropped even by careful American speakers.",
+          "fastSpeechFeatures": [
+            "'hang up' links: the /ŋ/ runs into the vowel, /hæŋʌp/, without adding g.",
+            "'clothes' is normally /kloʊz/, the th silent in ordinary speech."
+          ],
+          "intonationAndChunking": "hang UP your CLOTHES↘: the particle UP and the noun CLOTHES are stressed, with the fall on CLOTHES.",
+          "keyDifference": "Say 'clothes' as one syllable (KLOHZ), not 'clo-thes', and end 'hang' with ng, not 'hang-g'."
         },
-        "usageNotes": "海报标音 [harn ʌp kleodz] 把 ŋ 写成 rn、把 /oʊ/ 写成 eo，本卡按美式重标 ˈhæŋ ʌp ˌkloʊðz。⚠️ hang up 还可指挂电话，靠宾语区分：hang up clothes 是挂衣服。"
+        "grammar": {
+          "structure": "Phrasal verb (separable) + plural noun object",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "hang up",
+              "explanation": "Separable: 'hang up your coat' or 'hang your coat up'; with a pronoun the particle must follow it ('hang it up', not 'hang up it'). 'Hang' meaning suspend is irregular: hung, hung. The regular 'hanged' is only for executions."
+            },
+            {
+              "label": "Plural-only noun",
+              "excerpt": "clothes",
+              "explanation": "'Clothes' has no singular form and takes a plural verb ('My clothes are wet'). For one item say 'a piece of clothing' or name it ('a shirt'). Don't confuse it with 'cloths' (pieces of fabric)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage boy hangs a shirt on a hanger in an open bedroom closet, a small pile of clean clothes on the bed behind him; medium shot, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌhæŋˈʌp ˈkloʊz/"
       }
     },
     {
       "id": "06",
       "word": "do laundry",
       "chinese": "洗衣服",
-      "ipa": "ˈdu ˌlɔndri",
+      "ipa": "/də ˈlɔndri/",
       "image": "vocab/household-chores/06.webp",
       "analysis": {
-        "sense": "To wash, dry, and fold clothes and linens.",
-        "definition": "To do the whole job of washing clothes — sorting, running the washer and dryer, and folding — not just one load.",
-        "examples": [
-          "I do laundry on Sunday afternoons.",
-          "It's your turn to do laundry this week."
-        ],
-        "forms": [
-          "did laundry",
-          "doing laundry"
-        ],
-        "wordFamily": [
-          {
-            "word": "laundry",
-            "pos": "noun",
-            "chinese": "待洗衣物；洗衣房"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "laundry 源自拉丁语 lavāre（洗），经古法语进入英语，原指洗衣的地方或洗好的衣物。do laundry 是美式家务搭配，do 后面接一整件家务活。",
-        "mnemonic": "do（做）+ laundry（一堆待洗衣物）：洗烘叠一条龙，就是 do laundry。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'do laundry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；laundry 还可指洗衣房（laundry room）。"
-        },
+        "translation": "洗衣服",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国公寓广告必写 in-unit laundry（户内洗衣机）。",
+          "status": "american",
+          "explanation": "Yes — 'do laundry' / 'do the laundry' is the standard American phrase for the whole job of washing, drying, and folding clothes.",
           "evidence": [
-            "美国租房广告常标 washer/dryer in unit",
-            "日常口语 I need to do laundry tonight"
+            "British English more often says 'do the washing'; Americans say 'do laundry'.",
+            "Apartment listings mention 'laundry in unit' and 'laundry room', and people say 'I have to do laundry tonight'.",
+            "'Do laundry' without 'the' is common in American speech for the chore in general."
           ]
         },
+        "terms": [
+          {
+            "term": "do laundry",
+            "chinese": "洗衣服",
+            "ipa": "/ˈdu ˈlɔndri/",
+            "originalMeaning": "To wash, dry, and usually fold a batch of clothes, towels, and sheets; the whole chore, not just running the washer.",
+            "synonyms": [
+              "do the laundry",
+              "wash clothes",
+              "do the washing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I usually do laundry on Sunday nights so I have clean clothes for the week.",
+              "Our building has no washer, so I do laundry at the laundromat down the street."
+            ],
+            "historicalEvolution": "'Laundry' comes from Middle English 'lavendrie', from Old French, ultimately from Latin 'lavare' (to wash). It first meant a place for washing and later the clothes being washed."
+          },
+          {
+            "term": "a load of laundry",
+            "chinese": "一桶衣服；一批要洗的衣物",
+            "ipa": "/ə ˈloʊd əv ˈlɔndri/",
+            "originalMeaning": "The amount of laundry washed in one cycle of a washing machine; Americans count laundry this way ('two loads').",
+            "synonyms": [
+              "a wash",
+              "a batch of laundry"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you throw a load of laundry in before you leave?",
+              "With three kids, we do a load of laundry almost every day."
+            ],
+            "historicalEvolution": "'Load' (what can be carried at once) is an old word; its use for one washer cycle spread with home washing machines in the 20th century."
+          },
+          {
+            "term": "air one's dirty laundry",
+            "chinese": "家丑外扬",
+            "ipa": "/ˈɛr wʌnz ˈdɝɾi ˈlɔndri/",
+            "originalMeaning": "To discuss private, embarrassing family or personal problems in public; literally, to hang dirty clothes where everyone can see them. Common in American English.",
+            "synonyms": [
+              "wash one's dirty linen in public",
+              "overshare",
+              "go public with private problems"
+            ],
+            "antonyms": [
+              "keep it private",
+              "keep it in the family"
+            ],
+            "examples": [
+              "I wish they wouldn't air their dirty laundry at every family barbecue.",
+              "The two founders aired their dirty laundry on social media for a week."
+            ],
+            "historicalEvolution": "Comes from the older saying 'wash one's dirty linen in public', from French 'il faut laver son linge sale en famille'; American English favors 'dirty laundry' and the verb 'air'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdu ˌlɔn dri",
-          "fastIpa": "ˈdu ˌlɔndri",
-          "notes": "重音在 do，laundry 次重音在第一音节 lɔn；laundry 是两个音节，au 读 /ɔ/，不要读成 /aʊ/。"
+          "slowIpa": "/ˈdu | ˈlɔn.dri/",
+          "fastIpa": "/də ˈlɔndri/",
+          "carefulSpeakerGuide": "do LAUN-dry. 'Laundry' is two syllables, LAWN-dree, with stress on the first; the d and r form a cluster with no vowel between them. Many Americans say the first vowel as 'ah' (LAHN-dree).",
+          "fastSpeechFeatures": [
+            "'do' weakens to /də/ before 'laundry' in quick speech.",
+            "The /ndr/ cluster in 'laundry' is said in one move, /ˈlɔndri/, with no vowel added."
+          ],
+          "intonationAndChunking": "do LAUNdry↘: 'do' is light and the fall is on LAUN. In 'a LOAD of LAUNdry' both nouns are stressed.",
+          "keyDifference": "Keep the n in 'laundry' (not 'lawdry') and don't break 'dr' with a vowel."
         },
-        "usageNotes": "海报标音 [du: 'loundri] 把 laundry 元音写成 ou，本卡按美式重标 ˈdu ˌlɔndri。⚠️ laundry 是不可数名词，不说 do a laundry；一机衣服是 a load of laundry。"
+        "grammar": {
+          "structure": "Verb phrase: light verb 'do' + uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "laundry",
+              "explanation": "'Laundry' is uncountable: 'a lot of laundry', 'some laundry', never 'laundries' for clothes. Count it with 'a load of laundry' or 'a basket of laundry'. 'A laundry' (countable) is a business that washes clothes. 'Do' is irregular: did, done."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in a small apartment laundry room pulls warm clothes from a front-loading dryer into a plastic laundry basket, a washer running beside it; medium shot, bright overhead light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/də ˈlɔndri/"
       }
     },
     {
       "id": "07",
       "word": "declutter the desk",
       "chinese": "整理书桌",
-      "ipa": "ˌdiˈklʌtɚ ðə ˌdɛsk",
+      "ipa": "/diˈklʌɾɚ ðə ˈdɛsk/",
       "image": "vocab/household-chores/07.webp",
       "analysis": {
-        "sense": "To remove unnecessary items from a desk so it looks tidy.",
-        "definition": "To clear away papers, gadgets, and clutter from a desk, keeping only what you actually use.",
-        "examples": [
-          "I declutter the desk before starting a big project.",
-          "Decluttering the desk took ten minutes."
-        ],
-        "forms": [
-          "decluttered the desk",
-          "decluttering the desk"
-        ],
-        "wordFamily": [
-          {
-            "word": "clutter",
-            "pos": "noun",
-            "chinese": "杂物；凌乱"
-          },
-          {
-            "word": "desk",
-            "pos": "noun",
-            "chinese": "书桌"
-          }
-        ],
-        "synonyms": [
-          "clear the desk"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "declutter 是 20 世纪出现的词：de-（去除）+ clutter（杂物，源自中古英语 clotter，结块、堆积）。先有 clutter 指一堆杂物，declutter 就是把杂物清走。",
-        "mnemonic": "de-（去掉）+ clutter（杂物）：把书桌上的杂物去掉，就是整理书桌。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'declutter the desk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；收纳整理类内容里的高频词，对象可换成 room / closet / inbox。"
-        },
+        "translation": "清理书桌；整理桌面杂物",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国收纳整理类书籍和节目把 declutter 当核心词用。",
+          "status": "american",
+          "explanation": "Yes — 'declutter' is widely used in American English, especially in home-organizing and productivity talk; in casual speech Americans also say 'clean off my desk' or 'clear off my desk'.",
           "evidence": [
-            "美国书店有整排 decluttering 主题书",
-            "日常说法 declutter your closet"
+            "'Declutter' became mainstream through American home-organizing books, blogs, and TV makeover shows.",
+            "It means getting rid of things you don't need, not just tidying; for straightening up only, 'clean off' or 'organize' fits better.",
+            "In speech people more often say 'my desk' than 'the desk'."
           ]
         },
+        "terms": [
+          {
+            "term": "declutter the desk",
+            "chinese": "清理书桌上的杂物",
+            "ipa": "/diˈklʌɾɚ ðə ˈdɛsk/",
+            "originalMeaning": "To remove unneeded papers, gadgets, and objects from a desk so that only what you actually use remains. Slightly self-help or organizing in tone.",
+            "synonyms": [
+              "clean off the desk",
+              "clear off the desk",
+              "organize the desk"
+            ],
+            "antonyms": [
+              "clutter up the desk",
+              "pile up"
+            ],
+            "examples": [
+              "I declutter my desk every Friday so Monday doesn't start with a mess.",
+              "Before the video interview, she decluttered the desk behind her laptop."
+            ],
+            "historicalEvolution": "'Clutter' comes from an older 'clotter' (to clot, heap up). 'Declutter', with the prefix 'de-' (remove), is recorded from the mid-20th century and became popular in organizing culture from the 1990s."
+          },
+          {
+            "term": "clear off",
+            "chinese": "清空（表面）；把……上的东西拿走",
+            "ipa": "/ˌklɪr ˈɔf/",
+            "originalMeaning": "To remove everything from a surface such as a table, desk, or counter so it is empty and usable.",
+            "synonyms": [
+              "clean off",
+              "empty",
+              "clear away"
+            ],
+            "antonyms": [
+              "pile up",
+              "cover"
+            ],
+            "examples": [
+              "Clear off the table so we can put the pizza down.",
+              "I cleared off a shelf in the fridge for your groceries."
+            ],
+            "historicalEvolution": "A phrasal verb from 'clear' (Old French 'cler', Latin 'clarus') plus 'off'; in British English 'clear off!' is also a rude way to tell someone to leave."
+          },
+          {
+            "term": "clutter",
+            "chinese": "杂物；凌乱",
+            "ipa": "/ˈklʌɾɚ/",
+            "originalMeaning": "A messy collection of things lying around that make a space look untidy or crowded; as a verb, to fill a space untidily.",
+            "synonyms": [
+              "mess",
+              "junk",
+              "stuff",
+              "jumble"
+            ],
+            "antonyms": [
+              "order",
+              "neatness"
+            ],
+            "examples": [
+              "The counter is covered in clutter: mail, keys, chargers, and receipts.",
+              "Don't clutter the hallway with your shoes."
+            ],
+            "historicalEvolution": "From the late Middle English verb 'clotter' (to form clots, heap together), influenced by 'clatter'; the sense of disordered heaps of things is from the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdi ˈklʌ tɚ ðə ˌdɛsk",
-          "fastIpa": "ˌdiˈklʌtɚ ðə ˌdɛsk",
-          "notes": "主重音在 clutter 的 klʌ，de- 和 desk 是次重音；词尾 -ter 弱读成 /tɚ/ 带 r 音。the 弱读 ðə。"
+          "slowIpa": "/di.ˈklʌt.ɚ | ðə | ˈdɛsk/",
+          "fastIpa": "/diˈklʌɾɚ ðə ˈdɛsk/",
+          "carefulSpeakerGuide": "de-CLUT-ter the DESK. Stress the second syllable of 'declutter'; the tt between vowels becomes a quick American flap, so it sounds like de-CLUD-er. 'Desk' ends in a full sk cluster.",
+          "fastSpeechFeatures": [
+            "Flap t in 'declutter': /diˈklʌɾɚ/.",
+            "The final cluster in 'desk' is kept: /dɛsk/, with the k audible before a pause."
+          ],
+          "intonationAndChunking": "deCLUTter the DESK↘, the main fall on DESK.",
+          "keyDifference": "Flap the tt in 'declutter' and finish 'desk' with both s and k."
         },
-        "usageNotes": "海报标音 [di:'klʌtə ðe desk] 把词尾写成 ə 无 r 音，本卡按美式重标 ˌdiˈklʌtɚ ðə ˌdɛsk。⚠️ declutter 强调『清走没用的东西』，只是摆整齐用 tidy up。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + definite noun phrase",
+          "points": [
+            {
+              "label": "Regular transitive verb",
+              "excerpt": "declutter",
+              "explanation": "Forms: declutter, decluttered, decluttering. Takes the space as object ('declutter the garage, my closet') or none ('I need to declutter'). The noun is 'clutter' (uncountable); the adjective is 'cluttered'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman sorts a messy home-office desk, dropping old papers into a recycling bin while a cleared half of the desk holds only a laptop and a lamp; medium shot over her shoulder, soft daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/diˈklʌɾɚ ðə ˈdɛsk/"
       }
     },
     {
       "id": "08",
       "word": "fold clothes",
       "chinese": "叠衣服",
-      "ipa": "ˈfoʊld ˌkloʊðz",
+      "ipa": "/ˈfoʊl ˈkloʊz/",
       "image": "vocab/household-chores/08.webp",
       "analysis": {
-        "sense": "To bend clean clothes into neat flat shapes for storage.",
-        "definition": "To fold shirts, pants, and towels into neat rectangles after laundry so they fit in drawers or on shelves.",
-        "examples": [
-          "Fold clothes right after the dryer stops.",
-          "He folds clothes while watching TV."
-        ],
-        "forms": [
-          "folded clothes",
-          "folding clothes"
-        ],
-        "wordFamily": [
-          {
-            "word": "fold",
-            "pos": "verb",
-            "chinese": "折叠"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "unfold clothes"
-        ],
-        "confusables": [],
-        "history": "fold 源自古英语 fealdan（折叠、对折），和德语 falten 同源。fold clothes 就是把洗好的衣服一件件对折整齐。",
-        "mnemonic": "fold（对折）+ clothes（衣服）：洗完烘完，最后一道工序是叠。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'fold clothes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；fold 还可指折纸、折叠椅（folding chair）。"
-        },
+        "translation": "叠衣服",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国洗衣店服务常写 wash and fold（洗加叠）。",
+          "explanation": "Yes — 'fold clothes' is natural American English; after a load is dry Americans also say 'fold the laundry'.",
           "evidence": [
-            "美国自助洗衣店招牌 wash & fold",
-            "日常口语 fold the laundry"
+            "'Fold the laundry' is the usual phrasing when it comes straight out of the dryer.",
+            "Retail jobs list 'folding' as a task, as in folding clothes on display tables.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "fold clothes",
+            "chinese": "叠衣服",
+            "ipa": "/ˈfoʊld ˈkloʊz/",
+            "originalMeaning": "To bend clean shirts, pants, and towels into neat, flat shapes so they can be stored in drawers or on shelves.",
+            "synonyms": [
+              "fold the laundry",
+              "fold up clothes"
+            ],
+            "antonyms": [
+              "crumple",
+              "unfold"
+            ],
+            "examples": [
+              "I like to fold clothes while I watch TV.",
+              "She worked at a clothing store folding clothes and helping in the fitting rooms."
+            ],
+            "historicalEvolution": "'Fold' comes from Old English 'faldan' / 'fealdan' (to fold, wrap). 'Clothes' is the old plural of 'cloth', specialized to mean garments."
+          },
+          {
+            "term": "put away",
+            "chinese": "把……收起来；放回原处",
+            "ipa": "/ˌpʊt əˈweɪ/",
+            "originalMeaning": "To put things back where they are kept, such as folded clothes in drawers or dishes in cabinets.",
+            "synonyms": [
+              "store",
+              "tidy away",
+              "stash"
+            ],
+            "antonyms": [
+              "take out",
+              "leave out"
+            ],
+            "examples": [
+              "Fold your clothes and put them away before bed.",
+              "I put away the groceries while he started dinner."
+            ],
+            "historicalEvolution": "A phrasal verb from 'put' plus 'away' recorded since Middle English; the household sense of storing things is the most common today."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfoʊld ˌkloʊðz",
-          "fastIpa": "ˈfoʊld ˌkloʊðz",
-          "notes": "重音在 fold，clothes 次重音；fold 和 clothes 的元音都是双元音 /oʊ/，别读成短 o。"
+          "slowIpa": "/ˈfoʊld | ˈkloʊz/",
+          "fastIpa": "/ˈfoʊl ˈkloʊz/",
+          "carefulSpeakerGuide": "FOLD CLOTHES. 'Fold' has the 'oh' diphthong /oʊ/, a dark l, and a final d. 'Clothes' is one syllable, KLOHZ.",
+          "fastSpeechFeatures": [
+            "The d of 'fold' is usually dropped between l and k: 'fold clothes' sounds like /foʊl kloʊz/.",
+            "Dark l in 'fold': the back of the tongue rises, so it sounds close to 'fohwld'."
+          ],
+          "intonationAndChunking": "FOLD CLOTHES↘, two strong beats with the fall on CLOTHES.",
+          "keyDifference": "Keep the l in 'fold' (not 'foad') and say 'clothes' as one syllable."
         },
-        "usageNotes": "海报标音 [fəold kleodz] 把两处 /oʊ/ 写成 əo、eo，本卡按美式重标 ˈfoʊld ˌkloʊðz。⚠️ fold clothes 是叠，iron clothes 是熨，顺序一般先熨后叠。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + plural-only noun object",
+          "points": [
+            {
+              "label": "Regular transitive verb",
+              "excerpt": "fold",
+              "explanation": "Forms: fold, folded, folding. Often with 'up' ('fold up the towels') or a result phrase ('fold it in half', 'fold it into thirds'). Related: 'folding chair', 'unfold'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman sits on a bed folding a T-shirt into a neat square beside stacks of folded towels and an empty laundry basket; medium shot, warm afternoon light through sheer curtains. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfoʊl ˈkloʊz/"
       }
     },
     {
       "id": "09",
       "word": "disinfect counters",
       "chinese": "消毒厨房台面",
-      "ipa": "ˌdɪsɪnˈfɛkt ˌkaʊntɚz",
+      "ipa": "/ˌdɪsɪnˈfɛk ˈkaʊnɚz/",
       "image": "vocab/household-chores/09.webp",
       "analysis": {
-        "sense": "To clean kitchen counters with a disinfectant to kill germs.",
-        "definition": "To wipe down kitchen countertops with a disinfecting cleaner so bacteria on the surface are killed.",
-        "examples": [
-          "Disinfect counters after handling raw chicken.",
-          "She disinfects the counters every evening."
-        ],
-        "forms": [
-          "disinfected counters",
-          "disinfecting counters"
-        ],
-        "wordFamily": [
-          {
-            "word": "disinfectant",
-            "pos": "noun",
-            "chinese": "消毒剂"
-          },
-          {
-            "word": "counter",
-            "pos": "noun",
-            "chinese": "厨房台面"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "disinfect 由 dis-（去除）+ infect（感染，源自拉丁语 inficere，浸染、污染）构成，19 世纪卫生学兴起后成为常用词。counter 原指算账的柜台，后来指厨房台面。",
-        "mnemonic": "dis-（除掉）+ infect（感染）：把台面上的细菌除掉，就是消毒厨房台面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'disinfect counters' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；食品安全语境高频，如处理生肉后 disinfect counters。"
-        },
+        "translation": "给台面消毒",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国消毒湿巾包装常写 disinfects hard surfaces。",
+          "status": "american",
+          "explanation": "Yes — 'counters' is the American word for kitchen work surfaces, and 'disinfect' is the usual word on American cleaning labels; in speech people often say 'wipe down the counters'.",
           "evidence": [
-            "美国消毒产品标签写 kills 99.9% of germs",
-            "厨房卫生指南常提 disinfect countertops"
+            "British English calls these 'worktops'; American English says 'counters' or 'countertops'.",
+            "American product labels read 'disinfects hard surfaces' and 'kills 99.9% of germs'.",
+            "Everyday speech uses 'the counters' with the article: 'disinfect the counters'."
           ]
         },
+        "terms": [
+          {
+            "term": "disinfect counters",
+            "chinese": "给台面消毒",
+            "ipa": "/ˌdɪsɪnˈfɛkt ˈkaʊntɚz/",
+            "originalMeaning": "To clean kitchen or bathroom countertops with a chemical that kills bacteria and viruses, not just remove visible dirt.",
+            "synonyms": [
+              "sanitize the counters",
+              "wipe down the counters",
+              "clean the countertops"
+            ],
+            "antonyms": [
+              "contaminate"
+            ],
+            "examples": [
+              "Always disinfect the counters after you cut raw chicken.",
+              "During flu season, I disinfect counters and doorknobs every night."
+            ],
+            "historicalEvolution": "'Disinfect' comes from French 'désinfecter' (de- 'remove' plus 'infect'), recorded in English from the 1600s. 'Counter' first meant a table for counting money in a shop; American English extended it to kitchen work surfaces."
+          },
+          {
+            "term": "wipe down",
+            "chinese": "（把表面）擦一遍",
+            "ipa": "/ˌwaɪp ˈdaʊn/",
+            "originalMeaning": "To clean the whole of a surface by wiping it with a damp cloth, sponge, or wipe.",
+            "synonyms": [
+              "wipe off",
+              "clean",
+              "sponge down"
+            ],
+            "antonyms": [
+              "smear",
+              "dirty"
+            ],
+            "examples": [
+              "Please wipe down the gym equipment after you use it.",
+              "I wiped down the high chair after the baby smeared banana everywhere."
+            ],
+            "historicalEvolution": "From Old English 'wīpian' (to wipe) plus the particle 'down', which here suggests covering a whole surface; common in American English since the 20th century."
+          },
+          {
+            "term": "disinfecting wipes",
+            "chinese": "消毒湿巾",
+            "ipa": "/ˌdɪsɪnˈfɛktɪŋ ˈwaɪps/",
+            "originalMeaning": "Pre-moistened disposable cloths soaked in disinfectant, sold in tubs for cleaning hard surfaces.",
+            "synonyms": [
+              "sanitizing wipes",
+              "antibacterial wipes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Keep a tub of disinfecting wipes under the kitchen sink.",
+              "The teacher asked every family to send in disinfecting wipes."
+            ],
+            "historicalEvolution": "Disposable disinfecting wipes became a common American household product in the 1990s and 2000s; 'wipe' as a noun for such a cloth comes from the verb."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɪs ɪn ˈfɛkt ˌkaʊn tɚz",
-          "fastIpa": "ˌdɪsɪnˈfɛkt ˌkaʊntɚz",
-          "notes": "主重音在 fɛkt，counters 次重音在第一音节 kaʊn；counters 词尾是 /tɚz/ 带 r 音，别读成 tez。"
+          "slowIpa": "/ˌdɪs.ɪn.ˈfɛkt | ˈkaʊn.tɚz/",
+          "fastIpa": "/ˌdɪsɪnˈfɛk ˈkaʊnɚz/",
+          "carefulSpeakerGuide": "dis-in-FECT COUN-ters. Main stress on FECT, secondary on DIS. 'Counters' has stress on COUN; many Americans drop the t after n, so it sounds like COUN-erz. End with a voiced z.",
+          "fastSpeechFeatures": [
+            "The t of 'disinfect' is often dropped before k: /dɪsɪnˈfɛk ˈkaʊnɚz/.",
+            "In 'counters' the t after n is commonly dropped: /ˈkaʊnɚz/."
+          ],
+          "intonationAndChunking": "disinFECT the COUNters↘: the strongest fall is on COUN.",
+          "keyDifference": "Put the stress on FECT, not DIS, and end 'counters' with r and z."
         },
-        "usageNotes": "⚠️ 海报 gloss『消毒柜台』不准确：counters 这里指厨房台面，不是柜台，本卡释义取『消毒厨房台面』。海报标音 [,disin'fekt 'kauntez] 把 counters 写成 kauntez，本卡按美式重标 ˌdɪsɪnˈfɛkt ˌkaʊntɚz。⚠️ wipe 是擦掉污渍，disinfect 是杀菌消毒，程度更深。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + plural noun object",
+          "points": [
+            {
+              "label": "Regular transitive verb",
+              "excerpt": "disinfect",
+              "explanation": "Forms: disinfect, disinfected, disinfecting. Nouns: 'disinfectant' (the product) and 'disinfection' (the process). 'Sanitize' is a near-synonym used on labels with a slightly weaker meaning."
+            },
+            {
+              "label": "Countable noun (plural)",
+              "excerpt": "counters",
+              "explanation": "'Counter' is countable. 'Countertop' names the surface itself. 'On the counter' is the usual preposition, as in 'Leave it on the counter'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man sprays disinfectant on a white quartz kitchen countertop and wipes it with a cloth, a cutting board drying nearby; close-medium shot at counter height, bright clean daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdɪsɪnˈfɛk ˈkaʊnɚz/"
       }
     },
     {
       "id": "10",
       "word": "iron clothes",
       "chinese": "熨衣服",
-      "ipa": "ˈaɪɚn ˌkloʊðz",
+      "ipa": "/ˈaɪɚn ˈkloʊz/",
       "image": "vocab/household-chores/10.webp",
       "analysis": {
-        "sense": "To press clothes with a hot iron to remove wrinkles.",
-        "definition": "To smooth out wrinkles in shirts, pants, and dresses by pressing them with a heated iron.",
-        "examples": [
-          "He irons his clothes the night before work.",
-          "Iron clothes on a low setting if they're delicate."
-        ],
-        "forms": [
-          "ironed clothes",
-          "ironing clothes"
-        ],
-        "wordFamily": [
-          {
-            "word": "iron",
-            "pos": "noun",
-            "chinese": "熨斗；铁"
-          },
-          {
-            "word": "ironing board",
-            "pos": "noun",
-            "chinese": "熨衣板"
-          }
-        ],
-        "synonyms": [
-          "press clothes"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "iron 源自古英语 īren / īsen（铁），熨斗因为是铁做的而得名，iron 作动词『熨』由此而来。美式发音里 iron 的 r 位置和拼写不一致，是个老牌例外。",
-        "mnemonic": "iron（铁→熨斗）+ clothes：拿铁家伙压平衣服，就是熨衣服。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'iron clothes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；正式场合也说 press，如 dry cleaners press shirts。"
-        },
+        "translation": "熨衣服",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国干洗店服务常写 wash and press。",
+          "explanation": "Yes — 'iron clothes' is natural American English; Americans also say 'iron a shirt' or 'do the ironing', and steamers are increasingly common.",
           "evidence": [
-            "美国干洗店招牌 laundry and dry cleaning",
-            "日常口语 iron a shirt"
+            "'Iron' is pronounced with r before n in American English: /ˈaɪɚn/, sounding like 'EYE-urn'.",
+            "Americans also use 'press' for a shirt ('pressed shirts' at the dry cleaner).",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "iron clothes",
+            "chinese": "熨衣服",
+            "ipa": "/ˈaɪɚn ˈkloʊz/",
+            "originalMeaning": "To smooth wrinkles out of garments by pressing them with a heated iron, usually on an ironing board.",
+            "synonyms": [
+              "press clothes",
+              "do the ironing",
+              "steam clothes"
+            ],
+            "antonyms": [
+              "wrinkle",
+              "crease",
+              "crumple"
+            ],
+            "examples": [
+              "I iron clothes on Sunday nights so my work shirts are ready.",
+              "The hotel had an iron in the closet, so I ironed my clothes before the wedding."
+            ],
+            "historicalEvolution": "'Iron' comes from Old English 'īsern' / 'īren' (the metal). Heated flat irons for smoothing cloth gave the tool its name, and the verb 'to iron' followed in the 1600s."
+          },
+          {
+            "term": "iron out",
+            "chinese": "消除（分歧）；解决（问题）",
+            "ipa": "/ˌaɪɚn ˈaʊt/",
+            "originalMeaning": "To solve small problems or settle disagreements so a plan works smoothly; literally, to press wrinkles out of cloth.",
+            "synonyms": [
+              "work out",
+              "smooth over",
+              "sort out",
+              "resolve"
+            ],
+            "antonyms": [
+              "complicate",
+              "stir up"
+            ],
+            "examples": [
+              "We still need to iron out a few details before we sign the lease.",
+              "The two teams met to iron out their differences over the schedule."
+            ],
+            "historicalEvolution": "Extends the literal 'iron out wrinkles' to problems; the figurative sense is recorded from the early 1900s and is common in American business talk."
+          },
+          {
+            "term": "do the ironing",
+            "chinese": "熨衣服（做熨烫这项家务）",
+            "ipa": "/ˈdu ði ˈaɪɚnɪŋ/",
+            "originalMeaning": "To iron the whole pile of clothes waiting to be pressed, treated as a household chore; 'the ironing' means those clothes or the job itself.",
+            "synonyms": [
+              "iron the clothes",
+              "do the pressing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll do the ironing tonight while I listen to a podcast.",
+              "Nobody in our house likes to do the ironing, so the shirts pile up."
+            ],
+            "historicalEvolution": "Follows the general English pattern of 'do' plus a chore noun ('do the dishes', 'do the laundry'); 'ironing' as a noun for clothes to be ironed dates from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ ɚn ˌkloʊðz",
-          "fastIpa": "ˈaɪɚn ˌkloʊðz",
-          "notes": "重音在 iron 第一音节 aɪ，clothes 次重音；iron 读两个音节 /ˈaɪɚn/，r 在元音之后，别按拼写读成 /aɪrɒn/。"
+          "slowIpa": "/ˈaɪ.ɚn | ˈkloʊz/",
+          "fastIpa": "/ˈaɪɚn ˈkloʊz/",
+          "carefulSpeakerGuide": "I-ron CLOTHES. Americans say 'iron' as EYE-urn: the r comes before the n, and there is no 'ron' sound. 'Clothes' is one syllable, KLOHZ.",
+          "fastSpeechFeatures": [
+            "'iron' is often squeezed to nearly one syllable, /aɪrn/.",
+            "In 'iron out', the n links into the vowel: /aɪɚˈnaʊt/."
+          ],
+          "intonationAndChunking": "IRon CLOTHES↘, the fall on CLOTHES. In 'IRon OUT the DEtails' the particle and the object are stressed.",
+          "keyDifference": "Say 'iron' as EYE-urn, never 'eye-RON'."
         },
-        "usageNotes": "⚠️ 海报中文释义误印为『叠衣服』，iron clothes 是熨衣服，本卡已订正。海报标音 ['aɪen kleodz] 把 /ɚ/ 写成 e、/oʊ/ 写成 eo，本卡按美式重标 ˈaɪɚn ˌkloʊðz。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb (zero-derived from a noun) + plural-only noun",
+          "points": [
+            {
+              "label": "Regular transitive verb",
+              "excerpt": "iron",
+              "explanation": "Forms: iron, ironed, ironing. 'Iron' is both the tool (countable noun) and the action. 'The ironing' (uncountable) means clothes waiting to be ironed or the chore itself: 'do the ironing'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man irons a light blue dress shirt on an ironing board, steam rising from the iron, other shirts on hangers behind him; medium shot, soft morning light in a living room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaɪɚn ˈkloʊz/"
       }
     },
     {
       "id": "11",
       "word": "polish furniture",
       "chinese": "抛光家具",
-      "ipa": "ˈpɑlɪʃ ˌfɝnɪtʃɚ",
+      "ipa": "/ˈpɑlɪʃ ˈfɝnɪtʃɚ/",
       "image": "vocab/household-chores/11.webp",
       "analysis": {
-        "sense": "To rub wooden furniture with polish to make it shine.",
-        "definition": "To apply furniture polish and buff wooden tables, chairs, or cabinets until the surface shines.",
-        "examples": [
-          "Polish furniture with a soft cloth.",
-          "They polish the furniture before the holidays."
-        ],
-        "forms": [
-          "polished furniture",
-          "polishing furniture"
-        ],
-        "wordFamily": [
-          {
-            "word": "polish",
-            "pos": "noun",
-            "chinese": "抛光剂；光泽"
-          },
-          {
-            "word": "furniture",
-            "pos": "noun",
-            "chinese": "家具"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "polish 源自拉丁语 polīre（磨光、使光滑）；furniture 经法语 fourniture 进入英语，原指配备的物件，后来专指家具。polish furniture 就是给木家具上光。",
-        "mnemonic": "polish（磨光）+ furniture（家具）：擦到反光，才算抛光。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'polish furniture' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；furniture 是不可数名词，不说 furnitures。"
-        },
+        "translation": "给家具上光；擦亮家具",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市家具护理区标 furniture polish。",
+          "explanation": "Yes — 'polish furniture' is natural American English for rubbing wooden furniture with polish until it shines; it sounds a little old-fashioned as a weekly chore, since many people now just dust.",
           "evidence": [
-            "美国超市清洁区有 furniture polish 专架",
-            "日常说法 polish the table"
+            "American stores sell 'furniture polish' in spray cans, with 'lemon oil' a common type.",
+            "People often combine the two jobs: 'dust and polish the furniture'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "polish furniture",
+            "chinese": "给家具上光；擦亮家具",
+            "ipa": "/ˈpɑlɪʃ ˈfɝnɪtʃɚ/",
+            "originalMeaning": "To apply polish or wax to wooden furniture and rub it with a cloth until the surface shines and is protected.",
+            "synonyms": [
+              "wax furniture",
+              "buff furniture",
+              "shine furniture"
+            ],
+            "antonyms": [
+              "dull",
+              "scratch"
+            ],
+            "examples": [
+              "My grandmother polished the furniture every Saturday, and the house smelled like lemon.",
+              "Polish the dining table before the guests arrive."
+            ],
+            "historicalEvolution": "'Polish' comes from Old French 'poliss-', from Latin 'polire' (to smooth, make shine), and entered English around 1300. 'Furniture' is from French 'fourniture' (equipment)."
+          },
+          {
+            "term": "furniture polish",
+            "chinese": "家具上光剂",
+            "ipa": "/ˈfɝnɪtʃɚ ˌpɑlɪʃ/",
+            "originalMeaning": "A spray, cream, or oil that cleans wooden furniture and leaves a protective shine.",
+            "synonyms": [
+              "wood polish",
+              "furniture wax"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Spray a little furniture polish on the cloth, not directly on the wood.",
+              "We ran out of furniture polish, so I used olive oil and vinegar."
+            ],
+            "historicalEvolution": "A compound of 'furniture' and 'polish' (noun, 'a substance that makes things shine'); spray furniture polish became a household staple in mid-20th-century America."
+          },
+          {
+            "term": "polish off",
+            "chinese": "迅速吃完；很快干完",
+            "ipa": "/ˌpɑlɪʃ ˈɔf/",
+            "originalMeaning": "To finish food, a drink, or a task quickly and completely. Informal.",
+            "synonyms": [
+              "finish off",
+              "wolf down",
+              "knock out"
+            ],
+            "antonyms": [
+              "leave unfinished",
+              "pick at"
+            ],
+            "examples": [
+              "The kids polished off the whole pizza in ten minutes.",
+              "I polished off the report on the train and sent it before lunch."
+            ],
+            "historicalEvolution": "Recorded from the early 1800s, originally in boxing for finishing an opponent; the food sense followed later in the century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɑ lɪʃ ˌfɝ nɪ tʃɚ",
-          "fastIpa": "ˈpɑlɪʃ ˌfɝnɪtʃɚ",
-          "notes": "主重音在 polish 第一音节 pɑ，furniture 次重音在 fɝ；furniture 是三个音节，中间是 /nɪ/，词尾 /tʃɚ/ 带 r 音。"
+          "slowIpa": "/ˈpɑl.ɪʃ | ˈfɝ.nɪ.tʃɚ/",
+          "fastIpa": "/ˈpɑlɪʃ ˈfɝnɪtʃɚ/",
+          "carefulSpeakerGuide": "POL-ish FUR-ni-ture. 'Polish' has an open 'ah' /ɑ/ (PAH-lish); with a capital P, 'Polish' (from Poland) is POH-lish. 'Furniture' has three syllables, stress on FUR, ending in 'cher' /tʃɚ/.",
+          "fastSpeechFeatures": [
+            "The sh of 'polish' runs straight into f: /ˈpɑlɪʃˈfɝnɪtʃɚ/.",
+            "The middle syllable of 'furniture' is short and weak: /nɪ/ or /nə/."
+          ],
+          "intonationAndChunking": "POLish the FURniture↘, the fall on FUR.",
+          "keyDifference": "Say 'polish' as PAH-lish, not POH-lish (that means 'from Poland'), and make 'furniture' end in 'cher', not 'chure'."
         },
-        "usageNotes": "海报标音字形失真（近似 ['puich 'farnittʃə]），本卡按美式重标 ˈpɑlɪʃ ˌfɝnɪtʃɚ。⚠️ polish 是上光抛光，dust 是掸灰，先掸灰再抛光。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "furniture",
+              "explanation": "'Furniture' is uncountable: 'a lot of furniture', 'a piece of furniture', never 'furnitures'. It takes a singular verb ('The furniture is new'). 'Polish' is a regular verb: polished, polishing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an older woman rubs a dark wooden dining table with a soft cloth, the polished surface reflecting a vase of flowers, a spray can of polish on a coaster; medium close shot, warm afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑlɪʃ ˈfɝnɪtʃɚ/"
       }
     },
     {
       "id": "12",
       "word": "dust tables",
       "chinese": "擦桌子",
-      "ipa": "ˈdʌst ˌteɪbəlz",
+      "ipa": "/ˈdʌs ˈteɪbl̩z/",
       "image": "vocab/household-chores/12.webp",
       "analysis": {
-        "sense": "To remove dust from table surfaces with a cloth.",
-        "definition": "To wipe dust off tables and other flat surfaces, usually with a dry or slightly damp cloth.",
-        "examples": [
-          "Dust the tables before setting out snacks.",
-          "She dusts tables and shelves every week."
-        ],
-        "forms": [
-          "dusted tables",
-          "dusting tables"
-        ],
-        "wordFamily": [
-          {
-            "word": "dust",
-            "pos": "noun",
-            "chinese": "灰尘"
-          },
-          {
-            "word": "duster",
-            "pos": "noun",
-            "chinese": "掸子；抹布"
-          },
-          {
-            "word": "table",
-            "pos": "noun",
-            "chinese": "桌子"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "dust 源自古英语 dūst（灰尘、粉末）；dust 作动词『掸灰』是名词转用。table 经拉丁语 tabula（木板）进入英语。",
-        "mnemonic": "dust（灰尘）作动词就是『去灰』：dust tables = 把桌上的灰擦掉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'dust tables' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；dust 还可指给蛋糕撒糖粉（dust with powdered sugar），靠语境区分。"
-        },
+        "translation": "擦掉桌上的灰；掸桌子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国清洁用品有 dusting spray（除尘喷雾）。",
+          "explanation": "Yes — the verb 'dust' (remove dust from) is normal American English; at home people say 'dust the tables' or simply 'dust', more than the bare 'dust tables'.",
           "evidence": [
-            "美国家务清单常写 dust furniture",
-            "日常口语 dust the shelves"
+            "'Dust' as a verb means removing dust, not adding it, except in cooking ('dust with powdered sugar').",
+            "Chore charts list 'dust' as its own job, beside 'vacuum' and 'mop'.",
+            "Americans usually add 'the': 'dust the tables', 'dust the furniture'."
           ]
         },
+        "terms": [
+          {
+            "term": "dust tables",
+            "chinese": "掸去桌上的灰",
+            "ipa": "/ˈdʌst ˈteɪbəlz/",
+            "originalMeaning": "To wipe dust off table surfaces, usually with a dry or slightly damp cloth or a duster.",
+            "synonyms": [
+              "dust the furniture",
+              "wipe the tables"
+            ],
+            "antonyms": [
+              "let dust collect"
+            ],
+            "examples": [
+              "I dust the tables and shelves once a week, or my allergies act up.",
+              "Before the open house, the realtor dusted the end tables and fluffed the pillows."
+            ],
+            "historicalEvolution": "The noun 'dust' is from Old English 'dūst'. The verb meaning 'remove dust from' dates from the 1500s, an example of a verb that can mean either removing or adding a substance."
+          },
+          {
+            "term": "dust off",
+            "chinese": "掸去灰尘；（比喻）重新拿出来用",
+            "ipa": "/ˌdʌst ˈɔf/",
+            "originalMeaning": "To brush dust off something; figuratively, to bring back into use something that has not been used for a long time.",
+            "synonyms": [
+              "brush off",
+              "revive",
+              "bring back"
+            ],
+            "antonyms": [
+              "shelve",
+              "put away"
+            ],
+            "examples": [
+              "He dusted off the old guitar in the garage and started taking lessons.",
+              "I dusted off my resume for the first time in five years."
+            ],
+            "historicalEvolution": "Literal since at least the 1600s; the figurative 'bring back into use' sense became common in 20th-century American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʌst ˌteɪ bəlz",
-          "fastIpa": "ˈdʌst ˌteɪbəlz",
-          "notes": "重音在 dust，tables 次重音在第一音节 teɪ；tables 是两个音节，第二音节弱读 /bəlz/，别漏掉中间的 ə。"
+          "slowIpa": "/ˈdʌst | ˈteɪ.bəlz/",
+          "fastIpa": "/ˈdʌs ˈteɪbl̩z/",
+          "carefulSpeakerGuide": "DUST TA-bles. 'Dust' has the short 'uh' /ʌ/ and ends in st. 'Tables' is TAY-bulz with a dark l and a voiced z at the end.",
+          "fastSpeechFeatures": [
+            "The t of 'dust' merges with the t of 'tables': /dʌs ˈteɪbl̩z/.",
+            "Syllabic dark l in 'tables': /ˈteɪbl̩z/, no full vowel between b and l."
+          ],
+          "intonationAndChunking": "DUST the TAbles↘, the fall on TA.",
+          "keyDifference": "End 'tables' with a dark l plus z (TAY-bulz), not 'tay-bo' or 'tay-bus'."
         },
-        "usageNotes": "海报标音 [dʌst 'tetblz] 把 /eɪ/ 写成 e 且漏掉弱读音节，本卡按美式重标 ˈdʌst ˌteɪbəlz。⚠️ dust tables 是掸灰擦桌，要上光是 polish furniture。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb (removing a substance) + plural noun",
+          "points": [
+            {
+              "label": "Regular transitive verb",
+              "excerpt": "dust",
+              "explanation": "Forms: dust, dusted, dusting. The object is the surface ('dust the shelves'). It can stand alone ('I dusted'). Related: 'duster' (the tool), 'dusty' (adjective). In baking, 'dust X with flour' means sprinkle it on."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman wipes a wooden side table with a microfiber cloth, a lamp and a few books moved aside, fine dust visible in a beam of sunlight; medium close shot, warm natural light in a living room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʌs ˈteɪbl̩z/"
       }
     },
     {
       "id": "13",
       "word": "tidy the sofa",
       "chinese": "整理沙发",
-      "ipa": "ˈtaɪdi ðə ˌsoʊfə",
+      "ipa": "/ˈtaɪɾi ðə ˈsoʊfə/",
       "image": "vocab/household-chores/13.webp",
       "analysis": {
-        "sense": "To straighten cushions and clear items off a sofa.",
-        "definition": "To put sofa cushions back in place and remove blankets, books, or clutter so the sofa looks neat.",
-        "examples": [
-          "Tidy the sofa before your parents arrive.",
-          "He tidied the sofa and folded the blanket."
-        ],
-        "forms": [
-          "tidied the sofa",
-          "tidying the sofa"
-        ],
-        "wordFamily": [
-          {
-            "word": "tidy",
-            "pos": "adjective",
-            "chinese": "整洁的"
-          },
-          {
-            "word": "sofa",
-            "pos": "noun",
-            "chinese": "沙发"
-          }
-        ],
-        "synonyms": [
-          "straighten up the sofa"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "tidy 源自 tide（时节、时机）加 -y，原指『合时宜的』，后来引申为整洁有序；sofa 经阿拉伯语 ṣuffa（长椅）进入欧洲语言。tidy the sofa 就是把沙发收拾整齐。",
-        "mnemonic": "tidy（整洁）+ sofa（沙发）：靠垫摆正、杂物清走，沙发就 tidy 了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'tidy the sofa' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；tidy up 是更口语的说法，如 tidy up the living room。"
-        },
+        "translation": "整理沙发",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人日常更常说 couch，sofa 偏家具店和书面说法，但人人听得懂。",
+          "status": "not_american",
+          "explanation": "No — Americans understand it, but 'tidy the sofa' sounds British or translated; an American would say 'straighten up the couch' or 'fix the couch cushions'.",
           "evidence": [
-            "美国家具店标 sofa，日常口语多说 couch",
-            "日常说法 tidy up the room"
+            "'Tidy' as a bare verb is more British; Americans use 'tidy up' less often than 'straighten up' or 'pick up'.",
+            "'Couch' is more common than 'sofa' in everyday American speech; 'sofa' sounds a bit more formal or like store language.",
+            "The specific actions are named: 'fluff the pillows', 'fold the throw blanket', 'put the cushions back'."
           ]
         },
+        "terms": [
+          {
+            "term": "tidy the sofa",
+            "chinese": "整理沙发",
+            "ipa": "/ˈtaɪdi ðə ˈsoʊfə/",
+            "originalMeaning": "To put sofa cushions back in place, fold blankets, and remove clutter so the sofa looks neat. British-leaning; the American equivalent is 'straighten up the couch'.",
+            "synonyms": [
+              "straighten up the couch",
+              "fix the cushions",
+              "neaten the sofa"
+            ],
+            "antonyms": [
+              "mess up the couch"
+            ],
+            "examples": [
+              "Could you tidy the sofa before your grandparents get here? There are toys everywhere.",
+              "I tidied the sofa and folded the blanket before the movie night."
+            ],
+            "historicalEvolution": "'Tidy' first meant 'timely' or 'seasonable' (from 'tide', time), then 'neat and orderly' by the 1700s. 'Sofa' comes via French and Turkish from Arabic 'ṣuffa' (a raised bench)."
+          },
+          {
+            "term": "straighten up",
+            "chinese": "收拾整齐；整理",
+            "ipa": "/ˌstreɪtn̩ ˈʌp/",
+            "originalMeaning": "To make a room or area neat by putting things back in place; the everyday American phrase for a quick tidying.",
+            "synonyms": [
+              "tidy up",
+              "pick up",
+              "clean up"
+            ],
+            "antonyms": [
+              "mess up",
+              "trash"
+            ],
+            "examples": [
+              "Let me straighten up the living room before you come in.",
+              "We straightened up the office before the inspection."
+            ],
+            "historicalEvolution": "From 'straight' (Old English 'streht', stretched) plus '-en' and the particle 'up'; the household tidying sense became common in 20th-century American English."
+          },
+          {
+            "term": "fluff the pillows",
+            "chinese": "把靠垫拍松",
+            "ipa": "/ˈflʌf ðə ˈpɪloʊz/",
+            "originalMeaning": "To shake or pat pillows or cushions so they become full and plump again after being flattened.",
+            "synonyms": [
+              "plump the cushions",
+              "fluff up the pillows"
+            ],
+            "antonyms": [
+              "flatten",
+              "squash"
+            ],
+            "examples": [
+              "She fluffed the pillows on the couch and folded the throw over the arm.",
+              "Hotel housekeepers fluff the pillows every morning."
+            ],
+            "historicalEvolution": "'Fluff' (soft light material) appears in the 1700s, of uncertain origin; the verb 'fluff up' or 'fluff' (make soft and full) followed. British English more often says 'plump the cushions'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtaɪ di ðə ˌsoʊ fə",
-          "fastIpa": "ˈtaɪdi ðə ˌsoʊfə",
-          "notes": "重音在 tidy 第一音节 taɪ，sofa 次重音在 soʊ；sofa 第二音节弱读 /fə/。the 弱读 ðə。"
+          "slowIpa": "/ˈtaɪ.di | ðə | ˈsoʊ.fə/",
+          "fastIpa": "/ˈtaɪɾi ðə ˈsoʊfə/",
+          "carefulSpeakerGuide": "TI-dy the SO-fa. 'Tidy' is TIE-dee, and the d between vowels is a light flap. 'Sofa' is SOH-fuh with a weak schwa at the end.",
+          "fastSpeechFeatures": [
+            "The d in 'tidy' is flapped: /ˈtaɪɾi/.",
+            "'the' weakens to /ðə/; 'sofa' ends in a short schwa /ə/."
+          ],
+          "intonationAndChunking": "TIdy the SOfa↘, the fall on SO.",
+          "keyDifference": "In American speech, swap in 'straighten up the couch'; if you say 'sofa', keep the last syllable a weak 'fuh'."
         },
-        "usageNotes": "海报标音 ['taɪdi ðe 'səofa] 把 sofa 写成 səofa，本卡按美式重标 ˈtaɪdi ðə ˌsoʊfə。⚠️ 美国口语沙发多说 couch，tidy the couch 同样成立。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + definite noun phrase",
+          "points": [
+            {
+              "label": "Regular transitive verb",
+              "excerpt": "tidy",
+              "explanation": "Forms: tidy, tidied, tidying (y changes to i before -ed). Usually 'tidy up' or 'tidy (up) the room'. 'Tidy' is also an adjective ('a tidy desk'), and 'tidy sum' means a large amount of money."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman straightens throw pillows on a gray couch and folds a knit blanket over its arm, a few toys gathered in a basket on the floor; medium shot, soft evening lamp light in a living room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtaɪɾi ðə ˈsoʊfə/"
       }
     },
     {
       "id": "14",
       "word": "wipe windows",
       "chinese": "擦窗户",
-      "ipa": "ˈwaɪp ˌwɪndoʊz",
+      "ipa": "/ˈwaɪp ˈwɪnəz/",
       "image": "vocab/household-chores/14.webp",
       "analysis": {
-        "sense": "To clean window glass with a cloth or paper towel.",
-        "definition": "To wipe dirt, fingerprints, and streaks off window glass, usually with glass cleaner and a cloth.",
-        "examples": [
-          "Wipe windows with a microfiber cloth.",
-          "They wipe the windows every spring."
-        ],
-        "forms": [
-          "wiped windows",
-          "wiping windows"
-        ],
-        "wordFamily": [
-          {
-            "word": "wipe",
-            "pos": "verb",
-            "chinese": "擦拭"
-          },
-          {
-            "word": "window",
-            "pos": "noun",
-            "chinese": "窗户"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "wipe 源自古英语 wīpian（擦）；window 源自古诺斯语 vindauga，字面是『风之眼』（vindr 风 + auga 眼），维京人给墙上通风口起的名字。",
-        "mnemonic": "wipe（擦）+ windows（窗户）：玻璃上的指纹，一擦就没。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'wipe windows' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；wipe 还可指擦桌子、擦手（wipe your hands）。"
-        },
+        "translation": "擦窗户",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国玻璃清洁剂广告常说 streak-free shine。",
+          "explanation": "Yes — 'wipe windows' is understandable American English, though Americans more often say 'wash the windows' or 'clean the windows'.",
           "evidence": [
-            "美国超市玻璃清洁剂标 glass cleaner",
-            "日常口语 wipe down the counters"
+            "'Wash the windows' and 'clean the windows' are the usual chore phrases, even when only spray and a cloth are used.",
+            "'Wipe' suggests a quick pass, such as fingerprints or condensation.",
+            "Products are sold as 'glass cleaner' and promise a 'streak-free shine'."
           ]
         },
+        "terms": [
+          {
+            "term": "wipe windows",
+            "chinese": "擦窗户",
+            "ipa": "/ˈwaɪp ˈwɪndoʊz/",
+            "originalMeaning": "To clean dirt, fingerprints, and streaks from window glass by rubbing it with a cloth or paper towel, usually with glass cleaner.",
+            "synonyms": [
+              "wash the windows",
+              "clean the windows",
+              "do the windows"
+            ],
+            "antonyms": [
+              "smudge",
+              "streak"
+            ],
+            "examples": [
+              "The kids left handprints everywhere, so I had to wipe the windows again.",
+              "I wipe the windows with newspaper and vinegar to avoid streaks."
+            ],
+            "historicalEvolution": "'Wipe' is from Old English 'wīpian'. 'Window' comes from Old Norse 'vindauga', literally 'wind eye', an opening that let in air and light."
+          },
+          {
+            "term": "wipe off",
+            "chinese": "擦掉",
+            "ipa": "/ˌwaɪp ˈɔf/",
+            "originalMeaning": "To remove dirt, liquid, or marks from a surface by wiping.",
+            "synonyms": [
+              "wipe away",
+              "rub off",
+              "clean off"
+            ],
+            "antonyms": [
+              "smear on",
+              "leave"
+            ],
+            "examples": [
+              "Wipe off the fingerprints on the glass door before the clients come in.",
+              "He wiped off the sweat with the back of his hand."
+            ],
+            "historicalEvolution": "'Wipe' plus the particle 'off' (removal), in use since Middle English; 'wipe off the map' (destroy completely) is a later figurative extension."
+          },
+          {
+            "term": "glass cleaner",
+            "chinese": "玻璃清洁剂",
+            "ipa": "/ˈɡlæs ˌklinɚ/",
+            "originalMeaning": "A spray cleaner made for windows, mirrors, and other glass that dries without leaving streaks.",
+            "synonyms": [
+              "window cleaner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Spray the glass cleaner on the cloth, not straight on the TV screen.",
+              "We're out of glass cleaner, so add it to the shopping list."
+            ],
+            "historicalEvolution": "A 20th-century compound of 'glass' and 'cleaner'; ammonia-based spray glass cleaners became a fixture of American households from the mid-1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwaɪp ˌwɪn doʊz",
-          "fastIpa": "ˈwaɪp ˌwɪndoʊz",
-          "notes": "重音在 wipe，windows 次重音在第一音节 wɪn；windows 第二音节是双元音 /doʊz/，别读成 dooz 的长音。"
+          "slowIpa": "/ˈwaɪp | ˈwɪn.doʊz/",
+          "fastIpa": "/ˈwaɪp ˈwɪnəz/",
+          "carefulSpeakerGuide": "WIPE WIN-dows. Both words start with w: round the lips, don't touch the teeth as for v. 'Windows' is WIN-dohz, stress on WIN, ending in a voiced z.",
+          "fastSpeechFeatures": [
+            "The p of 'wipe' is unreleased before w: /waɪp̚ ˈwɪndoʊz/.",
+            "In casual speech the d of 'windows' can drop and the vowel reduce: /ˈwɪnəz/."
+          ],
+          "intonationAndChunking": "WIPE the WINdows↘, the fall on WIN.",
+          "keyDifference": "Say w, not v, at the start of both words."
         },
-        "usageNotes": "海报标音 [waɪp 'windooz] 把 /oʊ/ 写成 oo 长音，本卡按美式重标 ˈwaɪp ˌwɪndoʊz。⚠️ wipe 是擦拭动作本身，彻底清洗窗户也可说 clean the windows。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + plural noun",
+          "points": [
+            {
+              "label": "Regular transitive verb",
+              "excerpt": "wipe",
+              "explanation": "Forms: wipe, wiped, wiping. Takes the surface ('wipe the table') or the dirt ('wipe the crumbs off the table'). Combines with particles: 'wipe off', 'wipe down', 'wipe up' (a spill). Related noun: 'a wipe' (a disposable cloth)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man sprays cleaner on a large living-room window and wipes it with a cloth, a garden visible through the half-clean glass; medium shot from inside, bright midday daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪp ˈwɪnəz/"
       }
     },
     {
       "id": "15",
       "word": "scrub the sink",
       "chinese": "刷水槽",
-      "ipa": "ˈskrʌb ðə ˌsɪŋk",
+      "ipa": "/ˈskrʌb ðə ˈsɪŋk/",
       "image": "vocab/household-chores/15.webp",
       "analysis": {
-        "sense": "To clean a sink by rubbing hard with a brush or sponge.",
-        "definition": "To scour the inside of a kitchen or bathroom sink with a brush or sponge to remove stains and buildup.",
-        "examples": [
-          "Scrub the sink after washing greasy pans.",
-          "She scrubbed the sink until it shone."
-        ],
-        "forms": [
-          "scrubbed the sink",
-          "scrubbing the sink"
-        ],
-        "wordFamily": [
-          {
-            "word": "scrub",
-            "pos": "verb",
-            "chinese": "用力刷洗"
-          },
-          {
-            "word": "sink",
-            "pos": "noun",
-            "chinese": "水槽"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "scrub 可能源自荷兰语 schrobben（刷洗），16 世纪进入英语，专指用力擦洗；sink 源自古英语 sincan（下沉），水槽是凹下去的盆。",
-        "mnemonic": "scrub 是『使劲刷』：水槽里的油垢，光 wipe 不够，得 scrub。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'scrub the sink' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；scrub 比 wipe 力度大，用于顽固污渍。"
-        },
+        "translation": "刷洗水槽",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国清洁海绵包装常写 scrub sponge。",
+          "explanation": "Yes — 'scrub the sink' is natural American English; 'scrub' signals hard rubbing to remove stains and buildup, more effort than 'clean'.",
           "evidence": [
-            "美国超市有 scrub brush（刷子）专区",
-            "日常口语 scrub the tub"
+            "'Sink' covers both the kitchen and the bathroom basin in American English; 'basin' alone is British or old-fashioned.",
+            "Americans say 'scrub brush'; British English says 'scrubbing brush'.",
+            "'Scrub' is common in chore talk: 'scrub the tub', 'scrub the pots'."
           ]
         },
+        "terms": [
+          {
+            "term": "scrub the sink",
+            "chinese": "刷洗水槽",
+            "ipa": "/ˈskrʌb ðə ˈsɪŋk/",
+            "originalMeaning": "To clean the inside of a kitchen or bathroom sink by rubbing hard with a brush, sponge, or scouring pad to remove stains and buildup.",
+            "synonyms": [
+              "scour the sink",
+              "clean the sink"
+            ],
+            "antonyms": [
+              "stain",
+              "neglect"
+            ],
+            "examples": [
+              "I scrub the sink with baking soda once a week to get the coffee stains out.",
+              "After painting, we scrubbed the sink to get the dried paint off."
+            ],
+            "historicalEvolution": "'Scrub' probably comes from Middle Dutch or Low German 'schrubben'; it appears in English in the 1300s. 'Sink' (a basin with a drain) comes from the verb 'sink' and dates from the 1400s."
+          },
+          {
+            "term": "scrub brush",
+            "chinese": "硬毛刷；刷子",
+            "ipa": "/ˈskrʌb ˌbrʌʃ/",
+            "originalMeaning": "A brush with short, stiff bristles used for hard cleaning of floors, sinks, tubs, and pots. American term.",
+            "synonyms": [
+              "scrubber",
+              "cleaning brush"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use the scrub brush on the grout; the sponge won't get it clean.",
+              "Keep a scrub brush by the kitchen sink for the cast-iron pan."
+            ],
+            "historicalEvolution": "American compound of 'scrub' and 'brush'; British English generally prefers 'scrubbing brush'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskrʌb ðə ˌsɪŋk",
-          "fastIpa": "ˈskrʌb ðə ˌsɪŋk",
-          "notes": "重音在 scrub，sink 次重音；sink 词尾是 /ŋk/，n 和 k 之间不要加元音。the 弱读 ðə。"
+          "slowIpa": "/ˈskrʌb | ðə | ˈsɪŋk/",
+          "fastIpa": "/ˈskrʌb ðə ˈsɪŋk/",
+          "carefulSpeakerGuide": "SCRUB the SINK. 'Scrub' starts with the three-consonant cluster skr, no vowel in between, and ends in a voiced b. 'Sink' has the short /ɪ/ and ends in ngk; keep it different from 'think'.",
+          "fastSpeechFeatures": [
+            "The b of 'scrub' is unreleased before 'the': /skrʌb̚ ðə/.",
+            "'sink' ends with /ŋk/: the n becomes ng before k."
+          ],
+          "intonationAndChunking": "SCRUB the SINK↘, the fall on SINK.",
+          "keyDifference": "Don't break 'scr' with vowels ('suh-cuh-rub'), and keep 'sink' with s, not th."
         },
-        "usageNotes": "海报标音 [skrʌb ðe sɪŋk] 基本正确，本卡把弱读 the 规范为 ðə，标 ˈskrʌb ðə ˌsɪŋk。⚠️ scrub 强调用力刷，wipe 只是擦，选词看污渍程度。"
+        "grammar": {
+          "structure": "Verb phrase: transitive verb + definite noun phrase",
+          "points": [
+            {
+              "label": "Regular transitive verb",
+              "excerpt": "scrub",
+              "explanation": "Forms: scrub, scrubbed, scrubbing (double the b). Takes the surface ('scrub the floor') or the dirt with 'off/out' ('scrub the stain out'). 'Scrubs' (plural noun) also means the clothes nurses and doctors wear."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person in rubber gloves scrubs a white porcelain kitchen sink with a stiff brush, baking soda paste visible on the basin, a chrome faucet above; close-medium shot from above the counter, bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskrʌb ðə ˈsɪŋk/"
       }
     },
     {
       "id": "16",
       "word": "take out trash",
       "chinese": "倒垃圾",
-      "ipa": "ˌteɪk ˈaʊt ˌtræʃ",
+      "ipa": "/ˌteɪˈkaʊ ˈtræʃ/",
       "image": "vocab/household-chores/16.webp",
       "analysis": {
-        "sense": "To carry household garbage outside to a bin or dumpster.",
-        "definition": "To take a full bag of household trash out of the kitchen and put it in an outdoor trash can or dumpster.",
-        "examples": [
-          "Take out the trash before it starts to smell.",
-          "It's his job to take out trash on Tuesdays."
-        ],
-        "forms": [
-          "took out trash",
-          "taking out trash"
-        ],
-        "wordFamily": [
-          {
-            "word": "trash",
-            "pos": "noun",
-            "chinese": "垃圾"
-          },
-          {
-            "word": "trash can",
-            "pos": "noun",
-            "chinese": "垃圾桶"
-          }
-        ],
-        "synonyms": [
-          "take out the garbage"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "take 源自古诺斯语 taka（拿、取）；trash 16 世纪见于英语，来源不确切，可能与斯堪的纳维亚语的『碎屑』有关。take out trash 就是把垃圾拎出去。",
-        "mnemonic": "take out（拿出去）+ trash（垃圾）：拎着垃圾袋出门，就是倒垃圾。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'take out trash' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常短语；完整说法 take out the trash 更常见。"
-        },
+        "translation": "倒垃圾",
         "americanEnglish": {
           "status": "american",
-          "explanation": "trash 是美式日常词，英式日常更常说 rubbish；美国人倒垃圾就说 take out the trash。",
+          "explanation": "Yes — 'take out the trash' is a classic American chore phrase; Americans keep the article, so 'take out trash' without 'the' sounds like a chore-list shorthand.",
           "evidence": [
-            "美国小区垃圾桶标 trash / recycling",
-            "美国家务分工表常写 take out the trash"
+            "'Trash' and 'garbage' are the American words; British English says 'rubbish' and 'take the bins out'.",
+            "Parents say 'Take out the trash' to kids, and 'trash day' is the day the city collects it.",
+            "The bare form 'take out trash' appears mainly in lists and job duties."
           ]
         },
+        "terms": [
+          {
+            "term": "take out trash",
+            "chinese": "倒垃圾",
+            "ipa": "/ˈteɪk ˌaʊt ˈtræʃ/",
+            "originalMeaning": "To carry household garbage out of the house to an outdoor trash can, dumpster, or curb for collection. American; normally said with 'the'.",
+            "synonyms": [
+              "take out the garbage",
+              "take the trash out",
+              "empty the trash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His only chores were to feed the dog and take out trash on Tuesdays.",
+              "The job listing included cleaning the break room and taking out trash."
+            ],
+            "historicalEvolution": "'Trash' first meant broken twigs and rubbish (late 1500s, possibly of Scandinavian origin); in American English it became the general word for household waste."
+          },
+          {
+            "term": "take out the trash",
+            "chinese": "倒垃圾",
+            "ipa": "/ˈteɪk ˌaʊt ðə ˈtræʃ/",
+            "originalMeaning": "The everyday American form of the chore, with 'the' because it refers to your household's trash.",
+            "synonyms": [
+              "take out the garbage",
+              "take the trash out"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you take out the trash on your way to the car?",
+              "It's your turn to take out the trash; the bag is overflowing."
+            ],
+            "historicalEvolution": "The standard American phrasing since at least the mid-20th century; 'take out the trash' is also slang for getting rid of a bad person or thing."
+          },
+          {
+            "term": "trash can",
+            "chinese": "垃圾桶",
+            "ipa": "/ˈtræʃ ˌkæn/",
+            "originalMeaning": "A container for household waste, indoors or outdoors; the common American term beside 'garbage can'.",
+            "synonyms": [
+              "garbage can",
+              "wastebasket",
+              "bin"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't put the trash can at the curb until Wednesday night.",
+              "There's a trash can under the sink for food scraps."
+            ],
+            "historicalEvolution": "American compound of 'trash' and 'can' (a metal container); British English says 'rubbish bin' or 'dustbin'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌteɪk ˈaʊt ˌtræʃ",
-          "fastIpa": "ˌteɪk ˈaʊt ˌtræʃ",
-          "notes": "短语动词重音在小品词 out 上：take OUT the trash；take 是双元音 /eɪ/，out 是 /aʊt/，trash 词尾 /ʃ/ 要发清。"
+          "slowIpa": "/ˈteɪk | ˈaʊt | ˈtræʃ/",
+          "fastIpa": "/ˌteɪˈkaʊ ˈtræʃ/",
+          "carefulSpeakerGuide": "take OUT TRASH. 'Take' ends in k, which links to 'out'. 'Trash' has the flat American 'a' /æ/, like 'cat', and a tr cluster that sounds almost like 'chr'.",
+          "fastSpeechFeatures": [
+            "Linking: 'take out' sounds like 'tay-kout' /teɪˈkaʊt/.",
+            "The t of 'out' is unreleased or glottalized before 'trash': /aʊʔ træʃ/.",
+            "'tr' is affricated: the t is pronounced close to ch before r."
+          ],
+          "intonationAndChunking": "take OUT the TRASH↘: OUT and TRASH are stressed, the fall on TRASH.",
+          "keyDifference": "Link 'take out' into 'tay-kout' and use the wide /æ/ in 'trash', not 'trosh'."
         },
-        "usageNotes": "海报标音 [teik aʊt træʃ] 用 ei 拼双元音且多一个括号，本卡按美式重标 ˈteɪk aʊt ˌtræʃ。⚠️ 日常完整说法是 take out the trash，分类回收是 take out the recycling。"
+        "grammar": {
+          "structure": "Phrasal verb (separable) + uncountable noun",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "take out",
+              "explanation": "Separable: 'take out the trash' or 'take the trash out'; with a pronoun, 'take it out'. 'Take' is irregular: took, taken. 'Take out' also means removing something from inside, or treating someone to a meal or date."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "trash",
+              "explanation": "'Trash' is uncountable: 'some trash', 'a bag of trash', never 'trashes'. Normally used with 'the' for your own household's waste. As a verb, 'trash' means wreck or harshly criticize."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenager in a hoodie carries a full black trash bag down a suburban driveway toward a wheeled trash can at the curb at dusk; medium-wide shot, soft blue evening light with a porch light glowing. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌteɪˈkaʊ ˈtræʃ/"
       }
     }
   ]

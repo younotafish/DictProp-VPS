@@ -12,1447 +12,2044 @@
       "id": "01",
       "word": "neglect",
       "chinese": "忽略",
-      "ipa": "nɪˈɡlɛkt",
+      "ipa": "/nəˈɡlɛk/",
       "image": "vocab/opinions-attitudes/01.webp",
       "analysis": {
-        "sense": "To fail to give enough attention or care to someone or something; to leave something undone or uncared for.",
-        "definition": "To not pay proper attention to a person, a duty, or a thing, so that it is left uncared for, forgotten, or allowed to get worse.",
-        "examples": [
-          "He neglected his health for years while working nonstop.",
-          "Don't neglect to water the plants while I'm away."
-        ],
-        "forms": [
-          "neglected",
-          "neglecting",
-          "neglects"
-        ],
-        "wordFamily": [
-          {
-            "word": "neglectful",
-            "pos": "adjective",
-            "chinese": "疏忽的"
-          },
-          {
-            "word": "negligence",
-            "pos": "noun",
-            "chinese": "疏忽；过失"
-          }
-        ],
-        "synonyms": [
-          "ignore",
-          "overlook",
-          "disregard"
-        ],
-        "antonyms": [
-          "cherish",
-          "attend to",
-          "care for"
-        ],
-        "confusables": [
-          "negligence",
-          "negligent"
-        ],
-        "history": "源自拉丁语 neglectus，是 neglegere（不理会、轻忽）的过去分词，由 neg-（不）加 legere（拾起、选择）构成；字面就是『该拾起来的事没有拾』，引申为疏忽、忽略。",
-        "mnemonic": "neglect 里有 neg-（不）加 lect（拾、选）：该管的事不去拾起来放好，就是忽略。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Neglect' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，既可指一时的忽略，也可指长期的疏于照顾；涉及责任时语气较重，如 child neglect（疏于照护儿童）。"
-        },
+        "translation": "忽视；疏于照顾；忽略",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国职场、医疗与法律语境里表示『疏忽、未尽照顾』的标准词。",
+          "explanation": "Yes — neglect is the standard American verb and noun for failing to give proper care or attention, used the same way in British English.",
           "evidence": [
-            "美国法律与新闻中 child neglect（儿童疏于照护）是固定说法",
-            "美国职场常说 neglect a duty / neglect your health"
+            "Common US collocations: 'neglect your health', 'a neglected house', 'child neglect', 'animal neglect'.",
+            "'Child neglect' is a legal term in American family law and news.",
+            "'Neglect to do something' (fail to do it) sounds formal or slightly ironic; casual speech says 'forgot to'."
           ]
         },
+        "terms": [
+          {
+            "term": "neglect",
+            "chinese": "忽视；疏于照顾",
+            "ipa": "/nɪˈɡlɛkt/",
+            "originalMeaning": "To fail to give a person, duty or thing the care or attention it needs, so that it suffers or gets worse; also the noun for that failure.",
+            "synonyms": [
+              "ignore",
+              "overlook",
+              "disregard",
+              "let slide"
+            ],
+            "antonyms": [
+              "care for",
+              "look after",
+              "attend to",
+              "tend"
+            ],
+            "examples": [
+              "I neglected the garden all summer, and now it's full of weeds.",
+              "Don't neglect your friends just because work is busy."
+            ],
+            "historicalEvolution": "From Latin 'neglegere', to disregard, literally 'not pick up', from 'nec', not, plus 'legere', to choose or gather. It entered English in the early 1500s."
+          },
+          {
+            "term": "neglect to",
+            "chinese": "没有做……；疏忽未做",
+            "ipa": "/nɪˈɡlɛkt tu/",
+            "originalMeaning": "To fail to do something you should have done, often hinting that the omission was convenient; formal or ironic.",
+            "synonyms": [
+              "fail to",
+              "omit to",
+              "forget to"
+            ],
+            "antonyms": [
+              "remember to",
+              "make sure to"
+            ],
+            "examples": [
+              "The landlord neglected to mention that the heater doesn't work.",
+              "He neglected to tell his wife he'd quit his job."
+            ],
+            "historicalEvolution": "The infinitive pattern dates from the 1500s, soon after the verb entered English; it is now typical in news and complaint letters."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "nɪ ˈɡlɛkt",
-          "fastIpa": "nɪˈɡlɛkt",
-          "notes": "重音在第二音节；开头 nɪ 的 ɪ 是短音，海报用无点 ı 表示，本卡按标准美式 IPA 重标。"
+          "slowIpa": "/nɪ.ˈɡlɛkt/",
+          "fastIpa": "/nəˈɡlɛk/",
+          "carefulSpeakerGuide": "ne-GLECT: two syllables, stress on GLECT. The first syllable is a quick 'nih' or 'nuh'. 'gl' is a tight cluster, no vowel between. End with 'kt': both consonants are there, even if the t is light.",
+          "fastSpeechFeatures": [
+            "Before a consonant, the final t often drops or is unreleased: 'neglect to' sounds like 'nuh-GLEK-tuh'.",
+            "Past tense 'neglected' adds a syllable: 'nuh-GLEK-tid'."
+          ],
+          "intonationAndChunking": "In 'Don't neglect your health', stress GLECT and HEALTH: don't neGLECT your HEALTH.",
+          "keyDifference": "Keep the 'gl' cluster tight and close with a k sound; 'ni-ge-lek' with inserted vowels is the common error."
         },
-        "usageNotes": "neglect 与 ignore 的区别：ignore 强调故意不理会（多为一时），neglect 强调疏于照顾、未尽到责任（常是长期积累的结果）；neglect 还可作名词表示『疏忽』状态。"
+        "grammar": {
+          "structure": "Regular transitive verb (also a noun)",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "neglect",
+              "explanation": "Forms: neglect, neglected, neglecting. Takes a direct object ('neglect the kids') or an infinitive ('neglect to pay'). As an uncountable noun: 'years of neglect', 'child neglect'. Adjectives: neglected (uncared for), negligent (legally careless), neglectful (habitually not caring)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: an abandoned suburban house with peeling paint, an overgrown lawn and a sagging porch, a rusty bicycle in the tall grass, flat overcast light; no text, letters, signs, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/nəˈɡlɛk/"
       }
     },
     {
       "id": "02",
       "word": "approve",
       "chinese": "批准",
-      "ipa": "əˈpruv",
+      "ipa": "/əˈpruv/",
       "image": "vocab/opinions-attitudes/02.webp",
       "analysis": {
-        "sense": "To officially agree to or allow something; also, to think something is good (approve of).",
-        "definition": "To give formal permission for a plan, request, or document; with 'of', to have a positive opinion about a person or a choice.",
-        "examples": [
-          "The manager approved my vacation request yesterday.",
-          "Her parents don't approve of her plan to quit her job."
-        ],
-        "forms": [
-          "approved",
-          "approving",
-          "approves"
-        ],
-        "wordFamily": [
-          {
-            "word": "approval",
-            "pos": "noun",
-            "chinese": "批准；赞成"
-          },
-          {
-            "word": "approving",
-            "pos": "adjective",
-            "chinese": "赞许的"
-          }
-        ],
-        "synonyms": [
-          "authorize",
-          "endorse",
-          "support"
-        ],
-        "antonyms": [
-          "reject",
-          "disapprove",
-          "veto"
-        ],
-        "confusables": [
-          "approval",
-          "approving"
-        ],
-        "history": "源自拉丁语 approbare（赞同、认可为好），由 ad-（向）加 probare（检验、证明为好）构成，与 prove 同根；字面是『检验后认定合格』，所以天生带正式认可的意味。",
-        "mnemonic": "approve 里藏着 prove（证明合格）：检验通过、盖章认可，就是批准。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Approve' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场与正式语境的高频词：批准申请、预算、文件都用它；日常聊天里 approve of 表示态度上的赞成。"
-        },
+        "translation": "赞成；认可；批准",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国职场文件与邮件里表示批准的标准动词。",
+          "explanation": "Yes — approve is standard in American English both for official permission ('approve a loan') and, with 'of', for a positive opinion.",
           "evidence": [
-            "美国职场邮件高频句 The request has been approved",
-            "美国公司流程里 manager approval 是标准说法"
+            "Official use is very common in the US: 'Your application has been approved', 'Congress approved the bill'.",
+            "Opinion use needs 'of': 'My parents don't approve of my boyfriend'.",
+            "Polling language: 'approval rating', 'Do you approve of the president's job performance?'."
           ]
         },
+        "terms": [
+          {
+            "term": "approve",
+            "chinese": "批准；认可",
+            "ipa": "/əˈpruv/",
+            "originalMeaning": "To officially accept or allow a plan, request or document; with 'of', to think that someone or something is good or acceptable.",
+            "synonyms": [
+              "authorize",
+              "sign off on",
+              "endorse",
+              "OK"
+            ],
+            "antonyms": [
+              "reject",
+              "deny",
+              "veto"
+            ],
+            "examples": [
+              "The bank finally approved our mortgage.",
+              "My manager approved my vacation request for July."
+            ],
+            "historicalEvolution": "From Old French 'aprover', from Latin 'approbare', to assent to or find good, from 'probare', to test. It entered English in the 1300s meaning to prove or confirm; the senses of sanction and favorable opinion followed."
+          },
+          {
+            "term": "approve of",
+            "chinese": "赞成；认可；看得惯",
+            "ipa": "/əˈpruv əv/",
+            "originalMeaning": "To have a positive opinion of a person, choice or behavior and think it is right or suitable.",
+            "synonyms": [
+              "be in favor of",
+              "support",
+              "think well of"
+            ],
+            "antonyms": [
+              "disapprove of",
+              "object to"
+            ],
+            "examples": [
+              "Her parents never approved of her decision to drop out.",
+              "Do you approve of how the school handled it?"
+            ],
+            "historicalEvolution": "The 'of' construction developed in the 1600s to separate personal judgment from formal sanction; it is now the normal way to express opinion with this verb."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈpruv",
-          "fastIpa": "əˈpruv",
-          "notes": "重音在第二音节；首音节是弱化的 ə，海报写成 e，本卡按美式读法订正。"
+          "slowIpa": "/ə.ˈpruv/",
+          "fastIpa": "/əˈpruv/",
+          "carefulSpeakerGuide": "a-PPROVE: two syllables, stress on PROVE. The first syllable is a quick schwa 'uh'. The vowel is a long 'oo'. End with a voiced v: the vowel before it is long, and the v buzzes against your lip.",
+          "fastSpeechFeatures": [
+            "In 'approve of', the v links into a weak 'of': 'uh-PROO-vuv'.",
+            "Past tense 'approved' ends in /vd/: 'uh-PROOVD'."
+          ],
+          "intonationAndChunking": "In 'They don't approve of it', stress DON'T and PROVE: they DON'T apPROVE of it, with 'of it' unstressed.",
+          "keyDifference": "End with a real v, not f or w; 'a-proof' changes the word."
         },
-        "usageNotes": "approve 与 approve of 别混：approve 直接接申请、计划、预算（有批准权）；approve of 接人或做法，只表示『赞成、觉得好』，没有批准权的意思。"
+        "grammar": {
+          "structure": "Regular verb (transitive, or intransitive with 'of')",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "approve",
+              "explanation": "Forms: approve, approved, approving. Transitive for official permission ('approve the budget'); with 'of' for opinion ('approve of the plan'). 'I approve your idea' sounds like an official decision; for personal opinion use 'approve of'. Nouns: approval ('get approval for'), adjectives: approving, approved."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a loan officer smiling and shaking hands with a young couple across a desk in a bright bank office, the couple visibly relieved and happy; no text, documents with readable writing, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/əˈpruv/"
       }
     },
     {
       "id": "03",
       "word": "disapprove",
       "chinese": "不赞成",
-      "ipa": "ˌdɪsəˈpruv",
+      "ipa": "/ˌdɪsəˈpruv/",
       "image": "vocab/opinions-attitudes/03.webp",
       "analysis": {
-        "sense": "To think that something is wrong or bad; to have an unfavorable opinion of a person, an idea, or a behavior.",
-        "definition": "To not approve of something; to judge it negatively, often in a way that shows in your words, your face, or a formal vote.",
-        "examples": [
-          "Many residents disapprove of the new parking rules.",
-          "She disapproved of his rude comment and told him so."
-        ],
-        "forms": [
-          "disapproved",
-          "disapproving",
-          "disapproves"
-        ],
-        "wordFamily": [
-          {
-            "word": "disapproval",
-            "pos": "noun",
-            "chinese": "不赞成；反对"
-          },
-          {
-            "word": "disapproving",
-            "pos": "adjective",
-            "chinese": "不赞成的"
-          }
-        ],
-        "synonyms": [
-          "object to",
-          "condemn",
-          "frown on"
-        ],
-        "antonyms": [
-          "approve",
-          "endorse",
-          "support"
-        ],
-        "confusables": [
-          "disapproval"
-        ],
-        "history": "由 dis-（反向、否定）加 approve 构成，而 approve 源自拉丁语 approbare（认可为好）；disapprove 就是把『认可』整个反过来，18 世纪起成为表达不赞成的标准词。",
-        "mnemonic": "dis- 是反向开关：approve 盖下去的章，disapprove 就是把章收回来——不赞成。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Disapprove' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，语气比 hate 温和、比 dislike 正式；民调与新闻里是表达不支持的标准词。"
-        },
+        "translation": "不赞成；反对",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻民调里 disapprove 是与 approve 成对出现的固定表态词。",
+          "explanation": "Yes — disapprove is the standard word in American English for having a negative opinion of something, normally followed by 'of'.",
           "evidence": [
-            "美国民调报道高频句 Voters disapprove of the policy",
-            "美国职场里 express disapproval 是正式说法"
+            "US polls ask whether people 'approve or disapprove' of an official's performance.",
+            "Everyday pattern: 'My mom disapproves of tattoos'.",
+            "In casual speech Americans also say 'not OK with' or 'not a fan of'; 'disapprove' is slightly more formal."
           ]
         },
+        "terms": [
+          {
+            "term": "disapprove",
+            "chinese": "不赞成；反对",
+            "ipa": "/ˌdɪsəˈpruv/",
+            "originalMeaning": "To think that someone or something is wrong, bad or unacceptable; also to refuse official approval.",
+            "synonyms": [
+              "object",
+              "frown on",
+              "condemn",
+              "reject"
+            ],
+            "antonyms": [
+              "approve",
+              "endorse",
+              "support"
+            ],
+            "examples": [
+              "A majority of voters disapprove of the new tax.",
+              "She didn't say anything, but I could tell she disapproved."
+            ],
+            "historicalEvolution": "Formed in the 1600s from the prefix 'dis-', not, plus 'approve'. Like 'approve', it can mean formal refusal but is now used mostly for opinions."
+          },
+          {
+            "term": "disapprove of",
+            "chinese": "不赞成；看不惯",
+            "ipa": "/ˌdɪsəˈpruv əv/",
+            "originalMeaning": "To have an unfavorable opinion about a person, choice or behavior.",
+            "synonyms": [
+              "frown on",
+              "object to",
+              "take a dim view of"
+            ],
+            "antonyms": [
+              "approve of"
+            ],
+            "examples": [
+              "My grandparents disapprove of couples living together before marriage.",
+              "The coach disapproves of players posting on social media during the season."
+            ],
+            "historicalEvolution": "Parallel to 'approve of'; the 'of' pattern became standard by the eighteenth century for expressing personal judgment."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɪs ə ˈpruv",
-          "fastIpa": "ˌdɪsəˈpruv",
-          "notes": "重音在最后的 pruv 上，前面的 dɪsə 轻读；海报把 dɪsə 误写成 dise，本卡已订正。"
+          "slowIpa": "/ˌdɪs.ə.ˈpruv/",
+          "fastIpa": "/ˌdɪsəˈpruv/",
+          "carefulSpeakerGuide": "dis-a-PPROVE: three syllables, main stress on PROVE, a lighter beat on 'dis'. The middle syllable is a schwa. End with a voiced v and a long 'oo'.",
+          "fastSpeechFeatures": [
+            "The s of 'dis' links to the schwa: 'di-suh-PROOV'.",
+            "In 'disapprove of', v links into weak 'of': 'dis-uh-PROO-vuv'."
+          ],
+          "intonationAndChunking": "In 'They strongly disapprove of it', stress STRONG and PROVE: they STRONGly disapPROVE of it. To contrast with approve, stress DIS instead.",
+          "keyDifference": "Keep main stress on PROVE; only move it to DIS when contrasting directly with 'approve'."
         },
-        "usageNotes": "固定搭配是 disapprove of somebody/something，不能直接说 disapprove somebody；表达『当面表示不赞成』常用 a disapproving look（不赞成的眼神）。"
+        "grammar": {
+          "structure": "Regular verb (usually intransitive with 'of')",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "disapprove",
+              "explanation": "Forms: disapprove, disapproved, disapproving. Usually 'disapprove of + noun or -ing' ('disapprove of smoking'); it can stand alone ('She disapproves'). Noun: disapproval ('a look of disapproval'); adjective: disapproving ('a disapproving frown')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: an older woman at a family dinner table, arms crossed and lips pressed together, giving a disapproving look at her teenage grandson who is showing off a new tattoo, warm home lighting; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˌdɪsəˈpruv/"
       }
     },
     {
       "id": "04",
       "word": "admire",
       "chinese": "钦佩",
-      "ipa": "ədˈmaɪr",
+      "ipa": "/ədˈmaɪɚ/",
       "image": "vocab/opinions-attitudes/04.webp",
       "analysis": {
-        "sense": "To respect and like someone because of their ability, qualities, or achievements; also to look at something beautiful with pleasure.",
-        "definition": "To hold someone in high regard for what they are or what they have done; also used when you look at a view or an object with real enjoyment.",
-        "examples": [
-          "I admire her honesty, even when the truth is hard to hear.",
-          "We stood on the deck admiring the sunset over the bay."
-        ],
-        "forms": [
-          "admired",
-          "admiring",
-          "admires"
-        ],
-        "wordFamily": [
-          {
-            "word": "admiration",
-            "pos": "noun",
-            "chinese": "钦佩；赞赏"
-          },
-          {
-            "word": "admirer",
-            "pos": "noun",
-            "chinese": "钦佩者；仰慕者"
-          },
-          {
-            "word": "admirable",
-            "pos": "adjective",
-            "chinese": "令人钦佩的"
-          }
-        ],
-        "synonyms": [
-          "respect",
-          "look up to",
-          "appreciate"
-        ],
-        "antonyms": [
-          "despise",
-          "scorn",
-          "look down on"
-        ],
-        "confusables": [
-          "admirable",
-          "admiration"
-        ],
-        "history": "源自拉丁语 admirari（惊奇地看、赞叹），由 ad- 加 mirari（惊奇）构成，与 miracle 同根；本义是『看得惊叹』，钦佩正是这种带着惊叹的敬重。",
-        "mnemonic": "admire 的根是『惊奇地看』：看得眼睛发亮、心生佩服，就是钦佩。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Admire' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都自然，语气真诚正面；夸同事、长辈、作品时都合适，是很稳妥的赞美动词。"
-        },
+        "translation": "钦佩；欣赏；赞赏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把核心双元音 aɪ 误写成 ar，本卡按美式读法 ədˈmaɪr 收录（带 r 音）。",
+          "explanation": "Yes — admire is the standard American word for respecting someone's qualities or achievements, and for looking at something with pleasure.",
           "evidence": [
-            "美国人夸同事常说 I admire your patience",
-            "美式发音中词尾 -mire 读 /maɪr/，r 音明显"
+            "Everyday frames: 'I really admire her for…', 'someone I admire'.",
+            "Also used for looking at things: 'admire the view', 'admire your work'.",
+            "Neutral register; more serious than 'look up to' and warmer than 'respect'."
           ]
         },
+        "terms": [
+          {
+            "term": "admire",
+            "chinese": "钦佩；欣赏",
+            "ipa": "/ədˈmaɪɚ/",
+            "originalMeaning": "To respect and approve of someone because of their qualities or achievements; also to look at something and enjoy its beauty.",
+            "synonyms": [
+              "respect",
+              "look up to",
+              "think highly of",
+              "esteem"
+            ],
+            "antonyms": [
+              "despise",
+              "look down on",
+              "scorn"
+            ],
+            "examples": [
+              "I've always admired my aunt; she raised three kids and finished law school.",
+              "We stopped at the overlook to admire the view."
+            ],
+            "historicalEvolution": "From French 'admirer', from Latin 'admirari', to wonder at, from 'mirari', to wonder. In the 1500s it meant to marvel at; the sense of high regard developed from there."
+          },
+          {
+            "term": "admire someone for",
+            "chinese": "因……而钦佩某人",
+            "ipa": "/ədˈmaɪɚ ˈsʌmˌwʌn fɚ/",
+            "originalMeaning": "To respect a person because of a particular quality or action, named after 'for'.",
+            "synonyms": [
+              "respect someone for",
+              "give someone credit for"
+            ],
+            "antonyms": [
+              "blame someone for",
+              "despise someone for"
+            ],
+            "examples": [
+              "I admire you for speaking up in that meeting.",
+              "People admire him for his honesty, even when it hurts."
+            ],
+            "historicalEvolution": "The 'for' pattern, naming the reason, is standard modern English for verbs of judgment, like 'praise for' and 'blame for'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "əd ˈmaɪr",
-          "fastIpa": "ədˈmaɪr",
-          "notes": "重音在第二音节；-mire 是一个连贯的 /maɪr/，别读成海报写的 marər 两个音节。"
+          "slowIpa": "/əd.ˈmaɪ.ɚ/",
+          "fastIpa": "/ədˈmaɪɚ/",
+          "carefulSpeakerGuide": "ad-MIRE: two syllables, stress on MIRE. The first syllable is a weak 'uhd'. 'mire' sounds like 'my-er' with an American r at the end. Make the d briefly before m; do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "The d is unreleased before m: 'uhd'-MY-er'.",
+            "'Admired' ends in /ɚd/: 'uhd-MY-erd'."
+          ],
+          "intonationAndChunking": "In 'I really admire her', stress REAL and MIRE, with 'her' unstressed: I REALly adMIRE her.",
+          "keyDifference": "Finish with a full American r ('my-er'), not 'my-ah'."
         },
-        "usageNotes": "常用结构 admire somebody for something（因某事钦佩某人）；admire 还可以指欣赏景物（admire the view），这时没有『佩服』的含义。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "admire",
+              "explanation": "Forms: admire, admired, admiring. Always takes an object: 'I admire her', not 'I admire to her'. Patterns: admire someone for something or -ing, admire someone's courage. Nouns: admiration (uncountable), admirer (person); adjective: admirable (deserving admiration)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young apprentice watching with respect as an older woodworker carefully finishes a handmade table in a sunlit workshop, sawdust in the air; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ədˈmaɪɚ/"
       }
     },
     {
       "id": "05",
       "word": "despise",
       "chinese": "鄙视",
-      "ipa": "dɪˈspaɪz",
+      "ipa": "/dəˈspaɪz/",
       "image": "vocab/opinions-attitudes/05.webp",
       "analysis": {
-        "sense": "To hate and look down on someone or something strongly; to consider them worthless or beneath you.",
-        "definition": "A strong feeling of contempt mixed with dislike: you do not just dislike the person or thing, you think they are low and unworthy of respect.",
-        "examples": [
-          "He despises dishonesty in any form.",
-          "She despised the long commute and finally moved closer to work."
-        ],
-        "forms": [
-          "despised",
-          "despising",
-          "despises"
-        ],
-        "wordFamily": [
-          {
-            "word": "despicable",
-            "pos": "adjective",
-            "chinese": "可鄙的；卑劣的"
-          }
-        ],
-        "synonyms": [
-          "hate",
-          "loathe",
-          "scorn"
-        ],
-        "antonyms": [
-          "admire",
-          "respect",
-          "cherish"
-        ],
-        "confusables": [
-          "despite",
-          "despicable"
-        ],
-        "history": "源自拉丁语 despicere（俯视、轻视），由 de-（向下）加 specere（看）构成；字面就是『从上往下看不起』，鄙视的画面感正来自这个词根。",
-        "mnemonic": "despise 里有 spec（看）：从上往下俯视、根本看不起，就是鄙视。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Despise' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气很强，书面和口语都可用；因为带明显的轻蔑感，对人使用时冲击力比 hate 更大。"
-        },
+        "translation": "鄙视；看不起；极其厌恶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是英语里表达强烈鄙视的标准词，没有英式专有色彩。",
+          "explanation": "Yes — despise is used in American English for very strong dislike mixed with contempt, though it sounds more serious than casual 'hate'.",
           "evidence": [
-            "美国评论与小说中 despise 是鄙视义的常用动词",
-            "美式口语里 I despise... 常用于强烈表态"
+            "In casual talk Americans say 'can't stand' or 'hate'; 'despise' sounds deliberate and intense.",
+            "Common objects: hypocrisy, liars, bullies ('I despise bullies').",
+            "Also used humorously for strong tastes: 'I despise cilantro'."
           ]
         },
+        "terms": [
+          {
+            "term": "despise",
+            "chinese": "鄙视；看不起",
+            "ipa": "/dɪˈspaɪz/",
+            "originalMeaning": "To feel strong dislike and contempt for someone or something, regarding them as worthless or morally low.",
+            "synonyms": [
+              "loathe",
+              "detest",
+              "scorn",
+              "look down on"
+            ],
+            "antonyms": [
+              "admire",
+              "respect",
+              "esteem"
+            ],
+            "examples": [
+              "She despises people who are rude to waiters.",
+              "I used to despise running, but now I actually look forward to it."
+            ],
+            "historicalEvolution": "From Old French 'despire', from Latin 'despicere', to look down on, from 'de-', down, plus 'specere', to look. It entered English around 1300; the literal 'look down' image survives in the meaning."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈspaɪz",
-          "fastIpa": "dɪˈspaɪz",
-          "notes": "重音在第二音节；海报把 dɪ 误写成 dr，本卡已订正；-spise 读 /spaɪz/，s 在这里浊化成 z。"
+          "slowIpa": "/dɪ.ˈspaɪz/",
+          "fastIpa": "/dəˈspaɪz/",
+          "carefulSpeakerGuide": "de-SPISE: two syllables, stress on SPISE. The first syllable is a weak 'dih'. After s, the p has no puff of air. The word ends in a voiced z, not s: 'dih-SPYZ'.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces toward schwa: 'duh-SPYZ'.",
+            "Past tense 'despised' ends in /zd/: 'duh-SPYZD'."
+          ],
+          "intonationAndChunking": "In 'I absolutely despise it', stress SO and SPISE, with a strong fall on SPISE: I abSOlutely deSPISE it.",
+          "keyDifference": "End with a buzzing z; 'de-spice' with an s sounds like a different word."
         },
-        "usageNotes": "注意别和 despite（尽管）混：拼写只差一个字母，意思毫无关系；despise 的语气是『恨 + 看不起』，比 hate 多一层轻蔑。"
+        "grammar": {
+          "structure": "Regular transitive verb (stative)",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "despise",
+              "explanation": "Forms: despise, despised, despising. Takes a noun or -ing object ('despise liars', 'despise waiting in line'). As a stative verb it is rarely used in the progressive ('I despise', not 'I'm despising'). Adjective: despicable (deserving contempt), not 'despisable'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a woman in a café glaring with cold contempt at a man in a suit who is loudly berating a young waiter, other customers looking uncomfortable, natural daylight; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/dəˈspaɪz/"
       }
     },
     {
       "id": "06",
       "word": "praise",
       "chinese": "赞扬",
-      "ipa": "preɪz",
+      "ipa": "/preɪz/",
       "image": "vocab/opinions-attitudes/06.webp",
       "analysis": {
-        "sense": "To express admiration or approval of someone or something in words; as a noun, the words of admiration themselves.",
-        "definition": "To say good things about a person, a piece of work, or an achievement, usually publicly or to the person directly.",
-        "examples": [
-          "The teacher praised him for helping his classmates.",
-          "Her first novel received a lot of praise from critics."
-        ],
-        "forms": [
-          "praised",
-          "praising",
-          "praises"
-        ],
-        "wordFamily": [
-          {
-            "word": "praiseworthy",
-            "pos": "adjective",
-            "chinese": "值得称赞的"
-          }
-        ],
-        "synonyms": [
-          "compliment",
-          "applaud",
-          "commend"
-        ],
-        "antonyms": [
-          "criticize",
-          "blame",
-          "condemn"
-        ],
-        "confusables": [
-          "pray",
-          "praiseworthy"
-        ],
-        "history": "源自古法语 preisier（珍视、赞扬），再上溯晚期拉丁语 pretiare（定价、估值），与 price、prize 同根；字面是『给某样东西标出高价值』，引申为用言语把它捧高。",
-        "mnemonic": "praise 和 price 同根：给一样东西标出高价，就是用话把它捧高——赞扬。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Praise' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，是最中性的『表扬』词；职场、学校、家庭场景都自然。"
-        },
+        "translation": "赞扬；称赞；表扬",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是美国学校与职场表扬用语的默认词。",
+          "explanation": "Yes — praise is the standard American word, as verb and noun, for expressing approval and admiration.",
           "evidence": [
-            "美国职场常说 praise someone for a job well done",
-            "美剧与日常对话里 praise 是表扬义的高频词"
+            "Common collocations: 'high praise', 'praise someone for', 'win praise', 'heap praise on'.",
+            "US news often reports that critics 'praised' a film or a policy.",
+            "In parenting and teaching, 'praise effort, not intelligence' is familiar advice; 'Praise the Lord' is common in American religious speech."
           ]
         },
+        "terms": [
+          {
+            "term": "praise",
+            "chinese": "赞扬；称赞",
+            "ipa": "/preɪz/",
+            "originalMeaning": "To express approval or admiration for someone or something in words; as a noun, the words of approval themselves.",
+            "synonyms": [
+              "compliment",
+              "applaud",
+              "commend",
+              "acclaim"
+            ],
+            "antonyms": [
+              "criticize",
+              "condemn",
+              "blame"
+            ],
+            "examples": [
+              "The teacher praised the kids for cleaning up without being asked.",
+              "The new album got a lot of praise from critics."
+            ],
+            "historicalEvolution": "From Old French 'preisier', to value or prize, from Late Latin 'pretiare', from 'pretium', price. It entered English around 1300; 'praise', 'price' and 'prize' all share this root."
+          },
+          {
+            "term": "high praise",
+            "chinese": "高度赞扬",
+            "ipa": "/ˈhaɪ ˈpreɪz/",
+            "originalMeaning": "Very strong approval, especially from someone whose opinion matters; 'That's high praise' acknowledges a big compliment.",
+            "synonyms": [
+              "glowing praise",
+              "acclaim",
+              "rave reviews"
+            ],
+            "antonyms": [
+              "harsh criticism"
+            ],
+            "examples": [
+              "She said my code was clean. Coming from her, that's high praise.",
+              "The chef's tacos won high praise from local food critics."
+            ],
+            "historicalEvolution": "A long-standing collocation; the response 'That's high praise' is common in modern American conversation."
+          },
+          {
+            "term": "sing someone's praises",
+            "chinese": "对某人赞不绝口",
+            "ipa": "/ˈsɪŋ ˈsʌmˌwʌnz ˈpreɪzɪz/",
+            "originalMeaning": "To praise someone enthusiastically and often, especially to other people.",
+            "synonyms": [
+              "rave about",
+              "talk up",
+              "speak highly of"
+            ],
+            "antonyms": [
+              "badmouth",
+              "trash-talk"
+            ],
+            "examples": [
+              "My dentist has been singing your praises; she says you're the best physical therapist in town.",
+              "Everyone in the office is singing the new intern's praises."
+            ],
+            "historicalEvolution": "From the religious idea of singing praises to God, recorded since the 1500s; later applied to people in ordinary speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "preɪz",
-          "fastIpa": "preɪz",
-          "notes": "只有一个音节；ai 读双元音 /eɪ/，词尾 se 读 /z/ 不是 /s/。"
+          "slowIpa": "/preɪz/",
+          "fastIpa": "/preɪz/",
+          "carefulSpeakerGuide": "PRAISE: one syllable. Start with 'pr' as one cluster, no vowel between. The vowel is the 'ay' of 'day'. End with a voiced z, not s, so it does not sound like 'price'.",
+          "fastSpeechFeatures": [
+            "In 'praised him', the z and d merge and h drops: 'PRAYZ-dim'.",
+            "In 'praises', the ending is 'iz': 'PRAY-ziz'."
+          ],
+          "intonationAndChunking": "In 'That's high praise', stress HIGH and PRAISE, with the fall on PRAISE.",
+          "keyDifference": "End with a buzzing z; 'prays' and 'praise' sound the same, but 'price' with s is a different word."
         },
-        "usageNotes": "praise 作名词不可数：说 a lot of praise，不能说 a praise；动词结构是 praise somebody for something。海报 IPA 用简化写法，本卡按标准美式 IPA 标注。"
+        "grammar": {
+          "structure": "Regular verb and uncountable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "praise",
+              "explanation": "Forms: praise, praised, praising. Pattern: praise someone for something or -ing ('praised her for her courage'). Formal or religious: praise God."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "praise",
+              "explanation": "Usually uncountable: 'a lot of praise', not 'many praises' (except in 'sing someone's praises'). Patterns: praise for something, win/earn praise. Adjective: praiseworthy."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: an elementary school teacher crouching beside a smiling young boy, giving him a high five as he holds up a finished science project, bright classroom daylight; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/preɪz/"
       }
     },
     {
       "id": "07",
       "word": "criticize",
       "chinese": "批评",
-      "ipa": "ˈkrɪtɪˌsaɪz",
+      "ipa": "/ˈkrɪɾəˌsaɪz/",
       "image": "vocab/opinions-attitudes/07.webp",
       "analysis": {
-        "sense": "批评、指责；指出缺点或表达不满。",
-        "definition": "To express disapproval of someone or something by pointing out their faults; it can be harsh or, in phrases like criticize constructively, meant to help.",
-        "forms": [
-          "criticized",
-          "criticizing",
-          "criticizes"
-        ],
-        "wordFamily": [
-          {
-            "word": "criticism",
-            "pos": "noun",
-            "chinese": "批评、评论"
-          },
-          {
-            "word": "critic",
-            "pos": "noun",
-            "chinese": "批评者；评论家"
-          },
-          {
-            "word": "critical",
-            "pos": "adjective",
-            "chinese": "批评的；关键的"
-          }
-        ],
-        "synonyms": [
-          "fault",
-          "condemn",
-          "rebuke"
-        ],
-        "antonyms": [
-          "praise",
-          "compliment",
-          "applaud"
-        ],
-        "confusables": [
-          "critical",
-          "critique"
-        ],
-        "examples": [
-          "The report criticized the city for ignoring the problem.",
-          "My boss criticized my first draft, but her comments helped."
-        ],
-        "history": "源自希腊语 kritikos（能判断的），来自 krinein（分辨、裁决）；critic 本义是『评判者』，criticize 就是行使评判——指出好坏，所以它既能是恶意指责，也能是建设性批评，全看语境与方式。",
-        "mnemonic": "criticize 的根是『评判』：像评论家一样逐条挑毛病——挑得有理是批评，挑得刻薄就是指责。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Criticize' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，是『批评』义最中性的词；职场里要注意 constructive criticism（建设性批评）的说法来软化语气。"
-        },
+        "translation": "批评；指责；评论",
         "americanEnglish": {
           "status": "american",
-          "explanation": "词本身美英通用，但拼写是美式：美国拼 criticize（-ize），英国多拼 criticise；本卡用美式拼写。海报用的正是 -ize 拼法。",
+          "explanation": "Yes — criticize is the standard American verb for pointing out faults; the -ize spelling is the American norm, while British writers often use 'criticise'.",
           "evidence": [
-            "美国出版物与职场文件一律拼 criticize",
-            "美式拼写 -ize 是牛津与美国主流词典的共同标准"
+            "American spelling is 'criticize'; British English mostly writes 'criticise'.",
+            "Common US frames: 'criticize someone for', 'be widely criticized', 'harshly criticized'.",
+            "In casual speech Americans also say 'call out', 'trash' or 'rip into' for harsh criticism."
           ]
         },
+        "terms": [
+          {
+            "term": "criticize",
+            "chinese": "批评；指责",
+            "ipa": "/ˈkrɪtəˌsaɪz/",
+            "originalMeaning": "To say what you think is wrong or bad about someone or something; also, more neutrally, to analyze the merits and faults of a work.",
+            "synonyms": [
+              "find fault with",
+              "condemn",
+              "slam",
+              "knock"
+            ],
+            "antonyms": [
+              "praise",
+              "commend",
+              "compliment"
+            ],
+            "examples": [
+              "The governor was criticized for taking a vacation during the storm.",
+              "It's easy to criticize, but can you suggest a better plan?"
+            ],
+            "historicalEvolution": "Formed in the 1640s from 'critic' plus the verb suffix '-ize'. 'Critic' comes through Latin from Greek 'kritikos', able to judge, from 'krinein', to separate or decide."
+          },
+          {
+            "term": "criticize someone for",
+            "chinese": "因……批评某人",
+            "ipa": "/ˈkrɪtəˌsaɪz ˈsʌmˌwʌn fɚ/",
+            "originalMeaning": "To blame a person for a particular action or failing, named after 'for'.",
+            "synonyms": [
+              "blame someone for",
+              "fault someone for",
+              "slam someone for"
+            ],
+            "antonyms": [
+              "praise someone for",
+              "commend someone for"
+            ],
+            "examples": [
+              "Fans criticized the coach for benching his best player.",
+              "Don't criticize your kids for crying; ask what's wrong."
+            ],
+            "historicalEvolution": "The 'for' pattern, naming the reason, is standard modern English for verbs of judgment, like 'praise for' and 'blame for'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkrɪ tɪ ˌsaɪz",
-          "fastIpa": "ˈkrɪtɪˌsaɪz",
-          "notes": "重音在第一音节；-cize 读 /saɪz/；三音节中间的 ti 轻读，别逐字硬读。"
+          "slowIpa": "/ˈkrɪ.tə.ˌsaɪz/",
+          "fastIpa": "/ˈkrɪɾəˌsaɪz/",
+          "carefulSpeakerGuide": "CRIT-i-cize: three syllables, main stress on CRIT, lighter on 'cize'. The middle syllable is a schwa. The c in 'cize' is an s sound, and the word ends with a voiced z: 'KRIT-uh-syz'.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: 'KRID-uh-syz'.",
+            "The 'cr' cluster is said as one sound unit, no vowel between."
+          ],
+          "intonationAndChunking": "In 'He was harshly criticized', stress HARSH and CRIT: he was HARSHly CRITicized.",
+          "keyDifference": "Stress CRIT, flap the t, and end on z; 'cri-TI-cize' or ending with s are the main errors."
         },
-        "usageNotes": "在美国请写 criticize（-ize）。criticize somebody/something for something 是常用结构；接受批评的地道说法是 take criticism well。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "criticize",
+              "explanation": "Forms: criticize, criticized, criticizing. Patterns: criticize someone/something, criticize someone for + noun or -ing, be criticized by. Word family: criticism (noun), critic (person), critical (adj.), critique (a detailed review, noun or verb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a stern female manager in an office pointing at a laptop screen while a young employee sits stiffly, looking embarrassed, other coworkers blurred in the background, neutral office light; no readable screen content, text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈkrɪɾəˌsaɪz/"
       }
     },
     {
       "id": "08",
       "word": "respect",
       "chinese": "尊重",
-      "ipa": "rɪˈspɛkt",
+      "ipa": "/rəˈspɛk/",
       "image": "vocab/opinions-attitudes/08.webp",
       "analysis": {
-        "sense": "Admiration for someone because of their qualities or achievements; also polite, considerate treatment of others.",
-        "definition": "To admire and value someone for who they are or what they have done; as a noun, the regard and polite consideration you show toward people, their rights, and their feelings.",
-        "examples": [
-          "I have a lot of respect for how she handled the crisis.",
-          "Treat everyone on the team with respect, no matter their title."
-        ],
-        "forms": [
-          "respects",
-          "respected",
-          "respecting"
-        ],
-        "wordFamily": [
-          {
-            "word": "respectful",
-            "pos": "adjective",
-            "chinese": "恭敬的；尊重他人的"
-          },
-          {
-            "word": "respectable",
-            "pos": "adjective",
-            "chinese": "值得尊敬的；体面的"
-          },
-          {
-            "word": "respectfully",
-            "pos": "adverb",
-            "chinese": "恭敬地"
-          }
-        ],
-        "synonyms": [
-          "admiration",
-          "regard",
-          "esteem"
-        ],
-        "antonyms": [
-          "disrespect",
-          "contempt",
-          "scorn"
-        ],
-        "confusables": [
-          "respectful",
-          "respectable"
-        ],
-        "history": "源自拉丁语 respectus（回望、重视），来自 respicere（回头看）——字面是『值得你回头再看一眼』的人，才配得上尊重。",
-        "mnemonic": "re-（再）加 spect（看）：respect 就是『值得再看一眼』——重视，才会回头看。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Respect' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都高频；职场里 show respect、earn respect 是标准搭配，语气庄重但不生硬。"
-        },
+        "translation": "尊重；敬重",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是美国职场文化的核心词。",
+          "explanation": "Yes — respect is the core American word, verb and noun, for regard for someone's qualities and for treating people considerately.",
           "evidence": [
-            "美国职场文化里 mutual respect 是高频短语",
-            "经典歌曲《Respect》的拼唱 R-E-S-P-E-C-T 是美国流行文化符号"
+            "Everyday collocations: 'earn respect', 'show respect', 'respect someone's privacy', 'with all due respect'.",
+            "'Respect' alone is also used in casual speech as approval: 'You did it yourself? Respect.'",
+            "American parents and schools stress 'respect your elders' and 'be respectful'."
           ]
         },
+        "terms": [
+          {
+            "term": "respect",
+            "chinese": "尊重；敬重",
+            "ipa": "/rɪˈspɛkt/",
+            "originalMeaning": "To admire someone for their qualities or achievements, or to treat people, rules and feelings with consideration; also the noun for that attitude.",
+            "synonyms": [
+              "admire",
+              "esteem",
+              "honor",
+              "regard"
+            ],
+            "antonyms": [
+              "disrespect",
+              "scorn",
+              "despise"
+            ],
+            "examples": [
+              "I don't agree with her, but I respect how hard she fights for her students.",
+              "Please respect the neighbors and keep the music down after ten."
+            ],
+            "historicalEvolution": "From Latin 'respectus', a looking back or regard, from 'respicere', to look back at. It entered English in the 1300s; the idea moved from 'looking again' to 'giving attention and regard'."
+          },
+          {
+            "term": "with all due respect",
+            "chinese": "恕我直言",
+            "ipa": "/wɪð ˈɔl ˈdu rɪˈspɛkt/",
+            "originalMeaning": "A polite phrase used before disagreeing with someone, often someone senior; it can sound sharp or sarcastic.",
+            "synonyms": [
+              "no offense, but",
+              "respectfully"
+            ],
+            "antonyms": [],
+            "examples": [
+              "With all due respect, sir, those numbers are from last year.",
+              "With all due respect, you've never actually run a restaurant."
+            ],
+            "historicalEvolution": "Formal courtesy language from the 1800s that became a stock opener in American meetings and courtrooms, often signaling strong disagreement."
+          },
+          {
+            "term": "earn someone's respect",
+            "chinese": "赢得某人的尊重",
+            "ipa": "/ˈɝn ˈsʌmˌwʌnz rɪˈspɛkt/",
+            "originalMeaning": "To make someone respect you through your actions over time.",
+            "synonyms": [
+              "win someone's respect",
+              "gain someone's respect"
+            ],
+            "antonyms": [
+              "lose someone's respect"
+            ],
+            "examples": [
+              "The new supervisor earned the crew's respect by working the night shifts herself.",
+              "You don't get respect by demanding it; you earn it."
+            ],
+            "historicalEvolution": "A common modern collocation reflecting the American idea that respect is earned rather than owed by status."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈspɛkt",
-          "fastIpa": "rɪˈspɛkt",
-          "notes": "重音在第二音节；开头 re- 轻读 /rɪ/。⚠️ 原帖 IPA 首音误写作 n，本卡已订正。"
+          "slowIpa": "/rɪ.ˈspɛkt/",
+          "fastIpa": "/rəˈspɛk/",
+          "carefulSpeakerGuide": "re-SPECT: two syllables, stress on SPECT. The first syllable is a weak 'rih' with an American r. The p after s has no puff. End with the 'kt' cluster; the t may be light but the k is clear.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final t is often unreleased or dropped: 'respect them' sounds like 'ruh-SPEK-them'.",
+            "'Respected' adds a syllable: 'ruh-SPEK-tid'."
+          ],
+          "intonationAndChunking": "In 'with all due respect', stress ALL, DUE and SPECT, with a falling tone and a slight pause after SPECT before the disagreement: with ALL DUE reSPECT / ….",
+          "keyDifference": "Stress SPECT, and start with a soft American r rather than a rolled or 'l'-like sound."
         },
-        "usageNotes": "respectful（待人恭敬的）与 respectable（值得尊敬的；体面的）只差后缀、意思不同，是经典易混点。with all due respect 是美国人礼貌提出异议的开场白。"
+        "grammar": {
+          "structure": "Regular transitive verb and uncountable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "respect",
+              "explanation": "Forms: respect, respected, respecting. Patterns: respect someone for something, respect someone's wishes/privacy/decision. Adjectives: respectful (showing respect), respectable (socially acceptable), respective (each separately); do not mix them up."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "respect",
+              "explanation": "Uncountable for the attitude: 'respect for others', 'show respect'. Countable only in 'in many respects' (ways) and the plural 'pay your respects' (visit or attend a funeral to honor someone)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young soldier in dress uniform shaking hands with an elderly veteran in a wheelchair at an outdoor memorial event, both serious and warm, soft overcast light; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/rəˈspɛk/"
       }
     },
     {
       "id": "09",
       "word": "disrespect",
       "chinese": "不尊重",
-      "ipa": "ˌdɪsrɪˈspɛkt",
+      "ipa": "/ˌdɪsrəˈspɛk/",
       "image": "vocab/opinions-attitudes/09.webp",
       "analysis": {
-        "sense": "To treat someone without respect, in a rude or insulting way; as a noun, rude behavior that shows a lack of respect.",
-        "definition": "To speak to or treat a person as if they do not deserve basic respect; the noun names that kind of rude treatment itself.",
-        "examples": [
-          "He felt disrespected when his boss kept cutting him off in the meeting.",
-          "Talking over the speaker is a sign of disrespect."
-        ],
-        "forms": [
-          "disrespected",
-          "disrespecting",
-          "disrespects"
-        ],
-        "wordFamily": [
-          {
-            "word": "disrespectful",
-            "pos": "adjective",
-            "chinese": "不敬的；无礼的"
-          }
-        ],
-        "synonyms": [
-          "insult",
-          "slight",
-          "disregard"
-        ],
-        "antonyms": [
-          "respect",
-          "honor",
-          "admire"
-        ],
-        "confusables": [
-          "disrespectful"
-        ],
-        "history": "由 dis-（否定、反向）加 respect 构成，而 respect 源自拉丁语 respicere（回头看、顾及）；disrespect 就是把这份顾及整个拿掉，20 世纪后动词用法在口语里迅速普及。",
-        "mnemonic": "dis- 把 respect 反过来：尊重拿掉、顾及收回，就是不尊重。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Disrespect' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "名词用法中性通用；动词用法（Don't disrespect me）在美式日常口语里非常常见，语气直接、带情绪。"
-        },
+        "translation": "不尊重；无礼；冒犯",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，动词用法在美国口语中尤其流行；海报 IPA 多写了一个 n（dısn），本卡已订正为 ˌdɪsrɪˈspɛkt。",
+          "explanation": "Yes — disrespect is standard as a noun everywhere; its use as a verb ('He disrespected me') is especially common in American English and fully accepted today.",
           "evidence": [
-            "美国日常口语高频句 Don't disrespect me",
-            "美国校园与职场守则里 disrespect 是常见条目词"
+            "The verb use spread from African American English and sports talk in the 1980s and is now mainstream American.",
+            "Slang short form 'dis' (also 'diss') comes from it: 'Are you dissing me?'.",
+            "Fixed phrase: 'No disrespect, but…' before a criticism."
           ]
         },
+        "terms": [
+          {
+            "term": "disrespect",
+            "chinese": "不尊重；无礼",
+            "ipa": "/ˌdɪsrɪˈspɛkt/",
+            "originalMeaning": "Rude or insulting behavior that shows a lack of respect; as a verb, to treat someone in that way.",
+            "synonyms": [
+              "rudeness",
+              "contempt",
+              "insult",
+              "disregard"
+            ],
+            "antonyms": [
+              "respect",
+              "courtesy",
+              "deference"
+            ],
+            "examples": [
+              "Talking on your phone during the funeral was a sign of total disrespect.",
+              "Don't let anyone disrespect you in your own house."
+            ],
+            "historicalEvolution": "The noun dates from the 1600s, formed from 'dis-' plus 'respect'. The verb existed earlier but was rare until it was revived in American speech in the 1980s."
+          },
+          {
+            "term": "no disrespect",
+            "chinese": "无意冒犯；没有不尊重的意思",
+            "ipa": "/ˈnoʊ ˌdɪsrɪˈspɛkt/",
+            "originalMeaning": "Said before or after a remark that might sound critical, to show you do not mean to offend; often 'no disrespect, but' or 'no disrespect intended'.",
+            "synonyms": [
+              "no offense",
+              "with all due respect"
+            ],
+            "antonyms": [],
+            "examples": [
+              "No disrespect, but your directions got us totally lost.",
+              "I meant no disrespect; I just didn't know the rules."
+            ],
+            "historicalEvolution": "A twentieth-century formula alongside 'no offense'; 'I meant no disrespect' is a standard apology."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɪs rɪ ˈspɛkt",
-          "fastIpa": "ˌdɪsrɪˈspɛkt",
-          "notes": "重音在最后的 -spect 上；中间的 rɪ 轻读，别像海报那样多读出一个 n 音。"
+          "slowIpa": "/ˌdɪs.rɪ.ˈspɛkt/",
+          "fastIpa": "/ˌdɪsrəˈspɛk/",
+          "carefulSpeakerGuide": "dis-re-SPECT: three syllables, main stress on SPECT, lighter beat on 'dis'. Move cleanly from s to r without a vowel between. The p after s has no puff. End with 'kt'.",
+          "fastSpeechFeatures": [
+            "The 're' reduces to 'ruh': 'dis-ruh-SPEK'.",
+            "The final t is often unreleased before a consonant: 'disrespect them'."
+          ],
+          "intonationAndChunking": "In 'No disrespect, but…', stress NO and SPECT, then pause with a slight rise before 'but': NO disreSPECT / but ….",
+          "keyDifference": "Join s and r directly; inserting a vowel ('dis-uh-re-spect') adds a syllable."
         },
-        "usageNotes": "正式场合表达『不尊重』更稳妥的说法是 a lack of respect；动词 disrespect 语气较冲，多用于口语和当面冲突的场景。"
+        "grammar": {
+          "structure": "Uncountable noun and regular transitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "disrespect",
+              "explanation": "Uncountable: 'a lack of respect', 'show disrespect to/toward someone'. Pattern: disrespect for something ('disrespect for the law'). Adjective: disrespectful ('That was disrespectful')."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "disrespect",
+              "explanation": "Forms: disrespect, disrespected, disrespecting. Takes a direct object: 'He disrespected his coach'. Common in American speech; in formal writing, 'show disrespect to' is safer."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a teenage boy rolling his eyes and turning his back on an elderly man who is speaking to him on a city sidewalk, the man looking hurt, bright afternoon light; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˌdɪsrəˈspɛk/"
       }
     },
     {
       "id": "10",
       "word": "appreciate",
       "chinese": "欣赏",
-      "ipa": "əˈpriʃiˌeɪt",
+      "ipa": "/əˈpriʃiˌeɪt/",
       "image": "vocab/opinions-attitudes/10.webp",
       "analysis": {
-        "sense": "To recognize the value or beauty of something and enjoy it; the word also commonly means to be grateful and to understand.",
-        "definition": "To see what is good about something — art, work, a view, a person's effort — and enjoy or value it for that reason.",
-        "examples": [
-          "I really appreciate good design when I see it.",
-          "Traveling slowly helps you appreciate a new city."
-        ],
-        "forms": [
-          "appreciated",
-          "appreciating",
-          "appreciates"
-        ],
-        "wordFamily": [
-          {
-            "word": "appreciation",
-            "pos": "noun",
-            "chinese": "欣赏；感激"
-          },
-          {
-            "word": "appreciative",
-            "pos": "adjective",
-            "chinese": "感激的；欣赏的"
-          }
-        ],
-        "synonyms": [
-          "value",
-          "enjoy",
-          "admire"
-        ],
-        "antonyms": [
-          "overlook",
-          "undervalue",
-          "disregard"
-        ],
-        "confusables": [
-          "appreciation"
-        ],
-        "history": "源自拉丁语 appretiare（估价、珍视），由 ad- 加 pretium（价格）构成，与 praise 同根；本义是『给某物估出它的价值』，先估出价值，才会有欣赏与感激。",
-        "mnemonic": "appreciate 的根是『估价』：心里给它标了个高价，才会欣赏它、感激它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Appreciate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用；本帖收『欣赏』义，而它在美国职场邮件里表示『感激』的用法频率同样极高。"
-        },
+        "translation": "欣赏；感激；理解",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场邮件结尾的 I appreciate it 是最典型的感激表达之一。",
+          "explanation": "Yes — appreciate is very common in American English, most often meaning to be grateful ('I appreciate it'), and also to value and enjoy something or fully understand it.",
           "evidence": [
-            "美国职场邮件高频句 I appreciate your help",
-            "美国日常对话里 appreciate good food/music 是欣赏义的常见搭配"
+            "'I appreciate it' and 'Appreciate it!' are everyday American ways to say thanks.",
+            "'I'd appreciate it if you…' is a standard polite request, sometimes a firm one.",
+            "In finance, 'appreciate' also means to rise in value ('Homes appreciated 5% last year')."
           ]
         },
+        "terms": [
+          {
+            "term": "appreciate",
+            "chinese": "欣赏；感激；理解",
+            "ipa": "/əˈpriʃiˌeɪt/",
+            "originalMeaning": "To recognize the value or quality of something and enjoy it; also to be grateful for something, or to understand a situation fully.",
+            "synonyms": [
+              "value",
+              "admire",
+              "be grateful for",
+              "recognize"
+            ],
+            "antonyms": [
+              "take for granted",
+              "overlook",
+              "disregard"
+            ],
+            "examples": [
+              "You start to appreciate your parents more once you have kids.",
+              "I really appreciate you driving me to the airport so early."
+            ],
+            "historicalEvolution": "From Late Latin 'appretiare', to set a price on, from 'pretium', price. In the 1650s it meant to estimate the worth of something; the senses of valuing highly and being grateful developed from there."
+          },
+          {
+            "term": "I'd appreciate it if",
+            "chinese": "如果……我将不胜感激；请你……",
+            "ipa": "/aɪd əˈpriʃiˌeɪt ɪt ɪf/",
+            "originalMeaning": "A polite way to ask for something; in a cool tone it signals a firm demand or irritation.",
+            "synonyms": [
+              "I'd be grateful if",
+              "would you mind"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'd appreciate it if you could send the files by Friday.",
+              "I'd appreciate it if you didn't read my texts."
+            ],
+            "historicalEvolution": "A twentieth-century polite formula; the 'it' is required in this pattern, a common learner error being 'I'd appreciate if'."
+          },
+          {
+            "term": "appreciate in value",
+            "chinese": "升值；增值",
+            "ipa": "/əˈpriʃiˌeɪt ɪn ˈvælju/",
+            "originalMeaning": "Of property, currency or investments: to increase in price or worth over time.",
+            "synonyms": [
+              "gain value",
+              "go up in value",
+              "rise"
+            ],
+            "antonyms": [
+              "depreciate",
+              "lose value"
+            ],
+            "examples": [
+              "Houses in this neighborhood have appreciated in value since the new school opened.",
+              "Classic cars can appreciate in value if you keep them in good condition."
+            ],
+            "historicalEvolution": "The financial sense dates from the late 1700s in American English, returning to the root idea of 'price'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈpri ʃi ˌeɪt",
-          "fastIpa": "əˈpriʃiˌeɪt",
-          "notes": "重音在第二音节；-ciate 读 /ʃiˌeɪt/；海报把 pri 写成长音 pri: 且尾音含糊，本卡按美式读法订正。"
+          "slowIpa": "/ə.ˈpri.ʃi.ˌeɪt/",
+          "fastIpa": "/əˈpriʃiˌeɪt/",
+          "carefulSpeakerGuide": "a-PPRE-ci-ate: four syllables, main stress on PREE, a lighter beat on 'ate'. The 'ci' is 'shee' in American English, not 'see'. The first syllable is a quick schwa.",
+          "fastSpeechFeatures": [
+            "In 'appreciate it', the t flaps before a vowel: 'uh-PREE-shee-ay-dit'.",
+            "Casual 'Appreciate it!' drops the subject and often the first syllable becomes very weak: 'PREE-shee-ay-dit'."
+          ],
+          "intonationAndChunking": "In 'I really appreciate it', stress REAL and PREE, with 'it' unstressed: I REALly apPREciate it.",
+          "keyDifference": "Say the 'ci' as 'shee' and put stress on PREE; 'a-pre-SEE-ate' is a common error."
         },
-        "usageNotes": "appreciate 有三个高频义项：欣赏（本卡）、感激（I appreciate it）、理解（I appreciate your concern）；它没有进行时表示状态时多用一般现在时。"
+        "grammar": {
+          "structure": "Regular transitive verb (also intransitive in finance)",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "appreciate",
+              "explanation": "Forms: appreciate, appreciated, appreciating. Takes an object: 'I appreciate your help', 'I appreciate it', 'I appreciate you coming'. Do not say 'I appreciate for your help'. Patterns: appreciate + -ing, appreciate that + clause (understand). Nouns: appreciation; adjectives: appreciative (grateful)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young woman in an art museum standing quietly before a large landscape painting, absorbed and smiling softly, soft gallery lighting, other visitors blurred behind; no text, letters, plaques, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/əˈpriʃiˌeɪt/"
       }
     },
     {
       "id": "11",
       "word": "dislike",
       "chinese": "不喜欢",
-      "ipa": "dɪsˈlaɪk",
+      "ipa": "/dɪsˈlaɪk/",
       "image": "vocab/opinions-attitudes/11.webp",
       "analysis": {
-        "sense": "To not like someone or something; as a noun, a feeling of not liking a person, a food, an activity, or an idea.",
-        "definition": "A mild-to-medium negative feeling: you would rather avoid the thing, but it does not fill you with the anger or contempt that hate or despise carry.",
-        "examples": [
-          "I dislike waking up early, but the job requires it.",
-          "She has a strong dislike of spicy food."
-        ],
-        "forms": [
-          "disliked",
-          "disliking",
-          "dislikes"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "disrelish",
-          "not care for",
-          "be averse to"
-        ],
-        "antonyms": [
-          "like",
-          "enjoy",
-          "love"
-        ],
-        "confusables": [
-          "unlike"
-        ],
-        "history": "由 dis-（否定）加 like 构成，而 like 源自古英语 lician（使愉悦、合意）；dislike 是英语里构词最透明的反义对之一：不合意，就是不喜欢。",
-        "mnemonic": "dis-（不）加 like（喜欢）：拼起来就是不喜欢——最直白的一对反义构词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dislike' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气比 hate 温和得多，是日常表达『不喜欢』的稳妥词；正式一点的说法是 not a fan of。"
-        },
+        "translation": "不喜欢；厌恶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共同的默认『不喜欢』词。",
+          "explanation": "Yes — dislike is a standard word in American English, though in conversation Americans more often say 'don't like' or 'not a fan of'.",
           "evidence": [
-            "美国日常对话里 I dislike... 比 I hate... 更克制常见于正式场合",
-            "美国问卷与评论中 dislike 是标准选项词"
+            "The verb 'dislike' sounds slightly formal in speech; 'I don't like' is far more common.",
+            "The noun is common in 'likes and dislikes' and 'take an instant dislike to'.",
+            "On social media 'dislike' also names a thumbs-down button."
           ]
         },
+        "terms": [
+          {
+            "term": "dislike",
+            "chinese": "不喜欢；厌恶",
+            "ipa": "/dɪsˈlaɪk/",
+            "originalMeaning": "To not like someone or something; a mild to moderate negative feeling, weaker than hate. As a noun, that feeling.",
+            "synonyms": [
+              "not care for",
+              "object to",
+              "be averse to",
+              "not be a fan of"
+            ],
+            "antonyms": [
+              "like",
+              "enjoy",
+              "be fond of"
+            ],
+            "examples": [
+              "Most cats dislike being picked up by strangers.",
+              "His dislike of crowds is why he never goes to concerts."
+            ],
+            "historicalEvolution": "Formed in the 1500s from 'dis-' plus 'like'; it largely replaced older native forms like 'mislike'."
+          },
+          {
+            "term": "likes and dislikes",
+            "chinese": "好恶；喜欢和不喜欢的东西",
+            "ipa": "/ˈlaɪks ənd ˈdɪsˌlaɪks/",
+            "originalMeaning": "The things a person enjoys and the things they do not; their personal preferences.",
+            "synonyms": [
+              "preferences",
+              "tastes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The babysitter asked about the kids' likes and dislikes at dinner.",
+              "It takes time to learn a new partner's likes and dislikes."
+            ],
+            "historicalEvolution": "A paired phrase from the nineteenth century using the nouns 'likes' and 'dislikes'; note the stress shift to DIS in this pair."
+          },
+          {
+            "term": "take a dislike to",
+            "chinese": "开始讨厌；对……产生反感",
+            "ipa": "/ˈteɪk ə dɪsˈlaɪk tu/",
+            "originalMeaning": "To begin to dislike someone, often quickly and without a clear reason.",
+            "synonyms": [
+              "take against",
+              "not warm to"
+            ],
+            "antonyms": [
+              "take a liking to",
+              "warm to"
+            ],
+            "examples": [
+              "For some reason, the dog took an instant dislike to my brother.",
+              "The new boss took a dislike to him from day one."
+            ],
+            "historicalEvolution": "Recorded from the 1700s, parallel to 'take a liking to'; slightly literary in American English, most often with 'instant'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪs ˈlaɪk",
-          "fastIpa": "dɪsˈlaɪk",
-          "notes": "重音在第二音节的 like 上；dis- 轻读为 /dɪs/，海报用无点 ı 表示，本卡按标准 IPA 重标。"
+          "slowIpa": "/dɪs.ˈlaɪk/",
+          "fastIpa": "/dɪsˈlaɪk/",
+          "carefulSpeakerGuide": "dis-LIKE: two syllables, stress on LIKE as a verb. Move from s to a clear l with no vowel between. End with a k; do not add a vowel after it. In 'likes and DISlikes', the stress shifts to DIS for contrast.",
+          "fastSpeechFeatures": [
+            "'Disliked' ends in /kt/: 'dis-LYKT'.",
+            "In 'dislike it', the k links into 'it': 'dis-LY-kit'."
+          ],
+          "intonationAndChunking": "In 'I really dislike it', stress REAL and LIKE: I REALly disLIKE it. In 'likes and dislikes', stress LIKES and DIS.",
+          "keyDifference": "Stress LIKE in normal use, and shift to DIS only when contrasting with 'likes'."
         },
-        "usageNotes": "强度阶梯：dislike（不喜欢）< hate（讨厌，口语常夸张）< despise/loathe（鄙视、厌恶）；礼貌表达不喜欢时优先用 dislike 或 don't like。"
+        "grammar": {
+          "structure": "Regular transitive verb (stative) and countable/uncountable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "dislike",
+              "explanation": "Forms: dislike, disliked, disliking. Takes a noun or -ing object: 'dislike flying'; avoid 'dislike to fly'. Stative: not used in the progressive. As a noun: 'a dislike of/for something' (countable or uncountable)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close shot: a little girl at a kitchen table wrinkling her nose and pushing away a plate of broccoli, her mother smiling patiently beside her, warm home daylight; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/dɪsˈlaɪk/"
       }
     },
     {
       "id": "12",
       "word": "like",
       "chinese": "喜欢",
-      "ipa": "laɪk",
+      "ipa": "/laɪk/",
       "image": "vocab/opinions-attitudes/12.webp",
       "analysis": {
-        "sense": "To enjoy or feel positive about someone or something; the basic everyday verb of liking, the opposite of dislike.",
-        "definition": "To find a person, food, activity, or experience pleasant and enjoyable; used for tastes and preferences of every size, from coffee to careers.",
-        "examples": [
-          "I like working from home on Fridays.",
-          "Do you like spicy food? I love it."
-        ],
-        "forms": [
-          "likes",
-          "liked",
-          "liking"
-        ],
-        "wordFamily": [
-          {
-            "word": "likable",
-            "pos": "adjective",
-            "chinese": "讨人喜欢的"
-          },
-          {
-            "word": "liking",
-            "pos": "noun",
-            "chinese": "喜爱；爱好"
-          }
-        ],
-        "synonyms": [
-          "enjoy",
-          "be into",
-          "be fond of"
-        ],
-        "antonyms": [
-          "dislike",
-          "hate",
-          "can't stand"
-        ],
-        "confusables": [
-          "likely",
-          "alike"
-        ],
-        "history": "源自古英语 lician（使愉悦、与……相配），与 gelic（相似的）同源；『合得来』既是相似也是喜欢，like 的介词义『像』和动词义『喜欢』正是从同一个词根分出来的。",
-        "mnemonic": "like 的画面是『合拍』：合得来、顺眼、顺口，就是喜欢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Like' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "英语里使用频率最高的喜好动词，从日常闲聊到正式问卷都自然；语气中等，love 更强，enjoy 更强调享受过程。"
-        },
+        "translation": "喜欢；喜爱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共同的默认喜好动词；海报 IPA 与标准读法一致（ı 为其简化写法）。",
+          "explanation": "Yes — like is the basic everyday verb for enjoying or feeling positive about something, used constantly in American English.",
           "evidence": [
-            "美国日常对话最高频的喜好表达 I like it",
-            "美国餐厅与问卷里 Do you like...? 是标准问法"
+            "Core patterns: 'I like coffee', 'I like to cook' and 'I like cooking' are both natural in American English.",
+            "'Would like' is the standard polite way to order or ask: 'I'd like a large coffee'.",
+            "On social media 'like' is also a verb and noun for the thumbs-up button; as a filler word ('it was, like, huge') it is very casual."
           ]
         },
+        "terms": [
+          {
+            "term": "like",
+            "chinese": "喜欢；喜爱",
+            "ipa": "/laɪk/",
+            "originalMeaning": "To find someone or something pleasant, enjoyable or satisfactory; the neutral everyday verb of preference.",
+            "synonyms": [
+              "enjoy",
+              "be fond of",
+              "be into",
+              "care for"
+            ],
+            "antonyms": [
+              "dislike",
+              "hate"
+            ],
+            "examples": [
+              "I like my coffee black, no sugar.",
+              "Do you like your new job so far?"
+            ],
+            "historicalEvolution": "From Old English 'lician', to please, where the thing liked was the subject ('it likes me' meant 'it pleases me'). By the 1300s the person became the subject, giving modern 'I like it'."
+          },
+          {
+            "term": "would like",
+            "chinese": "想要；希望",
+            "ipa": "/wʊd ˈlaɪk/",
+            "originalMeaning": "A polite way to say what you want or to make an offer; usually contracted to 'I'd like'.",
+            "synonyms": [
+              "want",
+              "wish",
+              "would love"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'd like a table for two, please.",
+              "Would you like to join us for dinner on Saturday?"
+            ],
+            "historicalEvolution": "Combines the conditional 'would' with 'like', softening a direct 'want'; standard polite usage since at least the 1700s."
+          },
+          {
+            "term": "feel like",
+            "chinese": "想要；有心情做",
+            "ipa": "/ˈfil ˌlaɪk/",
+            "originalMeaning": "To want to do or have something at the moment, followed by a noun or -ing form; very common in casual American speech.",
+            "synonyms": [
+              "be in the mood for",
+              "want",
+              "fancy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I don't feel like cooking tonight; let's order pizza.",
+              "Do you feel like going for a walk?"
+            ],
+            "historicalEvolution": "The sense of desire developed in the nineteenth century from 'feel like' meaning to seem similar to; it is now one of the most common ways Americans express a current wish."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "laɪk",
-          "fastIpa": "laɪk",
-          "notes": "只有一个音节；i 读双元音 /aɪ/；词尾 k 收住即可，别拖成长音。"
+          "slowIpa": "/laɪk/",
+          "fastIpa": "/laɪk/",
+          "carefulSpeakerGuide": "LIKE: one syllable. Start with a clear l, tongue tip behind the upper teeth, not n or r. The vowel is the 'eye' diphthong. End with a k and no extra vowel.",
+          "fastSpeechFeatures": [
+            "In 'I'd like', the d is unreleased before l: 'eye'-LIKE'.",
+            "In 'like it', the k links: 'LY-kit'."
+          ],
+          "intonationAndChunking": "In 'I'd like a coffee', the peak is on COF: I'd like a COFfee, with 'like' only lightly stressed.",
+          "keyDifference": "Make a clean l at the start and a quiet k at the end; Chinese speakers sometimes say 'lai' with no final consonant."
         },
-        "usageNotes": "⚠️ 同词不同义（与已上线条目区分）：《老外口头禅》主题的 like 是口头填充词/介词『像』（It was, like, huge），《社交媒体》主题的 like 是『点赞』（点按钮的动作、可数名词）；本条收的是 like 的核心动词义『喜欢』，后接名词或动名词（like swimming），表达真实喜好。"
+        "grammar": {
+          "structure": "Regular transitive verb (stative)",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "like",
+              "explanation": "Forms: like, liked, liking. Always takes an object: 'I like it', not 'I like'. Followed by -ing or to + verb ('I like swimming' / 'I like to swim'). Stative: normally not progressive ('I like it', not 'I'm liking it', though the latter is heard in casual American ads). 'Would like' takes to + verb: 'I'd like to go'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close shot: a smiling young man tasting a spoonful of soup at a farmers market stall and giving an enthusiastic thumbs up to the vendor, bright outdoor daylight; no text, letters, signs, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/laɪk/"
       }
     },
     {
       "id": "13",
       "word": "hate",
       "chinese": "憎恨",
-      "ipa": "heɪt",
+      "ipa": "/heɪʔ/",
       "image": "vocab/opinions-attitudes/13.webp",
       "analysis": {
-        "sense": "To dislike someone or something very strongly; in everyday speech it often just means 'really don't like'.",
-        "definition": "An intense negative feeling toward a person, a thing, or a situation; in casual American speech it is often used loosely for strong everyday dislikes.",
-        "examples": [
-          "I hate being stuck in traffic on Monday mornings.",
-          "She hates the taste of cilantro and picks it out of every dish."
-        ],
-        "forms": [
-          "hated",
-          "hating",
-          "hates"
-        ],
-        "wordFamily": [
-          {
-            "word": "hateful",
-            "pos": "adjective",
-            "chinese": "可恨的"
-          },
-          {
-            "word": "hatred",
-            "pos": "noun",
-            "chinese": "憎恨；仇恨"
-          }
-        ],
-        "synonyms": [
-          "detest",
-          "loathe",
-          "despise"
-        ],
-        "antonyms": [
-          "love",
-          "adore",
-          "cherish"
-        ],
-        "confusables": [
-          "hatred",
-          "hateful"
-        ],
-        "history": "源自古英语 hatian（憎恨），是日耳曼语族最古老的情绪动词之一，与德语 hassen 同根；几千年来词形几乎没变，是英语核心情感词的活化石。",
-        "mnemonic": "hate 是最古老的情绪词之一：短、硬、只有一个音节——讨厌到极点时，话也变短了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Hate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里常被夸张使用（I hate Mondays）；但涉及族群、身份时 hate 是非常严重的词（hate speech），使用时要注意场合。"
-        },
+        "translation": "憎恨；讨厌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；海报 gloss『憎恨』对应的是它的强义，日常口语里多为夸张的『讨厌』。",
+          "explanation": "Yes — hate is the standard word for intense dislike, and in casual American speech it is used loosely for everyday dislikes ('I hate Mondays').",
           "evidence": [
-            "美国口语里 I hate it when... 是高频抱怨句式",
-            "美国新闻里 hate crime / hate speech 是固定法律与社会用语"
+            "Loose casual use is very common: 'I hate traffic', 'I hate when that happens'.",
+            "Serious uses: 'hate crime', 'hate speech' are American legal and news terms.",
+            "'Hater' (someone who criticizes out of envy) is current informal slang."
           ]
         },
+        "terms": [
+          {
+            "term": "hate",
+            "chinese": "憎恨；讨厌",
+            "ipa": "/heɪt/",
+            "originalMeaning": "To dislike someone or something intensely; in casual speech, to strongly dislike something minor. As a noun, intense hostility.",
+            "synonyms": [
+              "detest",
+              "loathe",
+              "despise",
+              "can't stand"
+            ],
+            "antonyms": [
+              "love",
+              "adore",
+              "like"
+            ],
+            "examples": [
+              "I hate driving in the snow.",
+              "She hates it when people are late without texting."
+            ],
+            "historicalEvolution": "From Old English 'hatian' (verb) and 'hete' (noun), related to German 'hassen'. It has meant intense hostility since Old English times; the weakened casual use is a later development."
+          },
+          {
+            "term": "hate to say it",
+            "chinese": "我不想这么说，但……",
+            "ipa": "/ˈheɪt tə ˈseɪ ɪt/",
+            "originalMeaning": "Used, usually as 'I hate to say it, but', to introduce an unwelcome truth or criticism politely.",
+            "synonyms": [
+              "I'm sorry to say",
+              "unfortunately"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I hate to say it, but I think we're lost.",
+              "I hate to say it, but your ex was right about the car."
+            ],
+            "historicalEvolution": "A twentieth-century softener in conversational English; 'I hate to say I told you so' is a related common formula."
+          },
+          {
+            "term": "love-hate relationship",
+            "chinese": "又爱又恨的关系",
+            "ipa": "/ˈlʌv ˈheɪt rɪˈleɪʃənˌʃɪp/",
+            "originalMeaning": "Mixed feelings of liking and disliking the same person or thing at once.",
+            "synonyms": [
+              "mixed feelings",
+              "ambivalence"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I have a love-hate relationship with running.",
+              "Most New Yorkers have a love-hate relationship with the subway."
+            ],
+            "historicalEvolution": "Used in psychology in the early twentieth century and widespread in everyday American speech by the 1950s and after."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "heɪt",
-          "fastIpa": "heɪt",
-          "notes": "只有一个音节；a 读双元音 /eɪ/；海报 IPA 与标准读法一致（ı 为其简化写法）。"
+          "slowIpa": "/heɪt/",
+          "fastIpa": "/heɪʔ/",
+          "carefulSpeakerGuide": "HATE: one syllable. A light breathy h, the 'ay' vowel of 'day', and a final t. Do not add a vowel after the t ('hay-tuh').",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop before a consonant: 'I hate Mondays' sounds like 'I hay' Mondays'.",
+            "In 'hate it', the t flaps: 'HAY-dit'."
+          ],
+          "intonationAndChunking": "In 'I hate when that happens', stress HATE and HAP: I HATE when that HAPpens.",
+          "keyDifference": "Keep the final t short or as a catch in the throat; never release it with an extra vowel."
         },
-        "usageNotes": "海报 gloss『憎恨』是 hate 的强义端：日常对话里 hate 多数时候只是夸张的『讨厌』（I hate cilantro），真正的憎恨义作名词时常用 hatred。"
+        "grammar": {
+          "structure": "Regular transitive verb (stative) and uncountable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "hate",
+              "explanation": "Forms: hate, hated, hating. Takes a noun, -ing or to + verb ('I hate waiting' / 'I hate to wait'). American casual pattern: 'I hate it when…' or 'I hate when…'. Nouns: hate (uncountable), hatred (deeper, more formal); adjective: hateful."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a frustrated commuter gripping the steering wheel in bumper-to-bumper highway traffic, exasperated face, rows of brake lights ahead in late afternoon light; no text, letters, signs, license plates, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/heɪʔ/"
       }
     },
     {
       "id": "14",
       "word": "favor",
       "chinese": "偏爱",
-      "ipa": "ˈfeɪvɚ",
+      "ipa": "/ˈfeɪvɚ/",
       "image": "vocab/opinions-attitudes/14.webp",
       "analysis": {
-        "sense": "To prefer one person or thing over others, sometimes unfairly; as a noun, a helpful act you do for someone.",
-        "definition": "As a verb, to treat one side with special support or preference; as a noun, the everyday word for a small act of help you ask for or offer.",
-        "examples": [
-          "The coach was accused of favoring senior players.",
-          "Could you do me a favor and hold the door?"
-        ],
-        "forms": [
-          "favored",
-          "favoring",
-          "favors"
-        ],
-        "wordFamily": [
-          {
-            "word": "favorite",
-            "pos": "adjective",
-            "chinese": "最喜欢的"
-          },
-          {
-            "word": "favorable",
-            "pos": "adjective",
-            "chinese": "有利的；赞成的"
-          }
-        ],
-        "synonyms": [
-          "prefer",
-          "support",
-          "back"
-        ],
-        "antonyms": [
-          "oppose",
-          "neglect",
-          "disfavor"
-        ],
-        "confusables": [
-          "favorite",
-          "favorable"
-        ],
-        "history": "源自拉丁语 favor（善意、支持），来自动词 favere（善待、支持）；古罗马人把『神或人给的好意』就叫 favor，偏爱与帮忙两个义项都从这份好意里长出来。",
-        "mnemonic": "favor 的画面是『偏心的好意』：对谁格外关照就是偏爱，帮人一把也是这份好意。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Favor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "动词『偏爱』多见于报道与评论，常带不公的暗示；名词 do me a favor 则是日常口语里最常用的求助句式。"
-        },
+        "translation": "偏爱；支持；赞成",
         "americanEnglish": {
           "status": "american",
-          "explanation": "词本身美英通用，但拼写是美式：美国拼 favor（无 u），英国拼 favour；本卡用美式拼写，海报用的正是 favor。",
+          "explanation": "Yes — favor is the American spelling (British 'favour'), and the verb meaning to prefer or support is natural in American English, especially in news and formal speech.",
           "evidence": [
-            "美国出版物一律拼作 favor",
-            "Do me a favor 是美式日常高频请求句式"
+            "American spelling drops the u: 'favor', 'favorite', 'favorable'.",
+            "US news and polls: 'Most voters favor the plan', 'the team favored to win'.",
+            "'Play favorites' (treat one person better unfairly) is a common American phrase.",
+            "The noun 'a favor' (a kind act) is everyday: 'Can you do me a favor?'."
           ]
         },
+        "terms": [
+          {
+            "term": "favor",
+            "chinese": "偏爱；支持；赞成",
+            "ipa": "/ˈfeɪvɚ/",
+            "originalMeaning": "To prefer or support one person, option or side over others, sometimes unfairly; as a noun, approval, or a kind act done for someone.",
+            "synonyms": [
+              "prefer",
+              "support",
+              "back",
+              "side with"
+            ],
+            "antonyms": [
+              "oppose",
+              "disfavor"
+            ],
+            "examples": [
+              "Most of the town favors building a new library.",
+              "Parents shouldn't favor one child over the others."
+            ],
+            "historicalEvolution": "From Old French 'favor', from Latin 'favor', goodwill, from 'favere', to show kindness. Noah Webster's dictionaries made the '-or' spelling standard in the US in the early 1800s."
+          },
+          {
+            "term": "in favor of",
+            "chinese": "支持；赞成",
+            "ipa": "/ɪn ˈfeɪvɚ əv/",
+            "originalMeaning": "Supporting or agreeing with a plan, idea or person; also choosing one thing instead of another ('rejected in favor of').",
+            "synonyms": [
+              "for",
+              "supportive of",
+              "in support of"
+            ],
+            "antonyms": [
+              "against",
+              "opposed to"
+            ],
+            "examples": [
+              "All those in favor of ordering Thai food, raise your hand.",
+              "They dropped the beach trip in favor of a cheaper camping weekend."
+            ],
+            "historicalEvolution": "Recorded since the 1500s; 'All in favor?' is the standard American formula for calling a vote in meetings."
+          },
+          {
+            "term": "do someone a favor",
+            "chinese": "帮某人一个忙",
+            "ipa": "/ˈdu ˈsʌmˌwʌn ə ˈfeɪvɚ/",
+            "originalMeaning": "To help someone with something, usually as a kindness.",
+            "synonyms": [
+              "help someone out",
+              "lend someone a hand"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you do me a favor and grab my mail while I'm away?",
+              "Do yourself a favor and back up your phone tonight."
+            ],
+            "historicalEvolution": "A long-standing phrase; the ironic 'Do yourself a favor and…', meaning 'you really should', is a common modern American usage."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfeɪ vɚ",
-          "fastIpa": "ˈfeɪvɚ",
-          "notes": "重音在第一音节；词尾 -or 读弱化的儿化音 /vɚ/；海报把 eɪ 误写成 e（fervər），本卡已订正。"
+          "slowIpa": "/ˈfeɪ.vɚ/",
+          "fastIpa": "/ˈfeɪvɚ/",
+          "carefulSpeakerGuide": "FA-vor: two syllables, stress on FAY. Start with f, then the 'ay' vowel, then a real v with teeth on the lower lip, not w or b. End with an r-colored 'er' sound, not 'or'.",
+          "fastSpeechFeatures": [
+            "In 'in favor of', 'of' weakens to 'uv' and links: 'in FAY-ver-uv'.",
+            "The final syllable is a single r-colored schwa: 'FAY-ver'."
+          ],
+          "intonationAndChunking": "In 'Can you do me a favor?', stress FAY with a rising question tone: can you do me a FAvor↗. In 'all in favor', stress ALL and FAY.",
+          "keyDifference": "Make a real v in the middle; 'fay-wer' or 'fay-ber' are common Chinese-speaker substitutions."
         },
-        "usageNotes": "favor 两大义项别混：动词『偏爱』常含不公意味（favor one candidate over another）；名词『帮忙』用于 do me a favor。在美国请写 favor，不要写英式 favour。"
+        "grammar": {
+          "structure": "Regular transitive verb and countable/uncountable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "favor",
+              "explanation": "Forms: favor, favored, favoring. Patterns: favor something, favor one person over another, be favored to win (expected to win). Related adjectives: favorite, favorable; noun: favoritism (unfair preference)."
+            },
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "favor",
+              "explanation": "Countable as a kind act ('ask a favor', 'owe someone a favor'); uncountable as approval ('find favor with', 'in favor of'). 'Ask someone a favor' and 'ask a favor of someone' are both correct."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a community town hall meeting where most of the residents raise their hands in a vote, a moderator counting at the front, warm indoor lighting in a school gym; no text, letters, banners, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈfeɪvɚ/"
       }
     },
     {
       "id": "15",
       "word": "oppose",
       "chinese": "反对",
-      "ipa": "əˈpoʊz",
+      "ipa": "/əˈpoʊz/",
       "image": "vocab/opinions-attitudes/15.webp",
       "analysis": {
-        "sense": "To disagree with and try to stop a plan, an idea, or a person; to be actively against something.",
-        "definition": "To take the other side: you not only dislike the proposal, you argue, vote, or act against it.",
-        "examples": [
-          "Many residents oppose the plan to build a highway through the park.",
-          "She opposed the proposal at the meeting and explained why."
-        ],
-        "forms": [
-          "opposed",
-          "opposing",
-          "opposes"
-        ],
-        "wordFamily": [
-          {
-            "word": "opposition",
-            "pos": "noun",
-            "chinese": "反对；反对派"
-          },
-          {
-            "word": "opponent",
-            "pos": "noun",
-            "chinese": "对手；反对者"
-          },
-          {
-            "word": "opposite",
-            "pos": "adjective",
-            "chinese": "相反的"
-          }
-        ],
-        "synonyms": [
-          "resist",
-          "object to",
-          "fight"
-        ],
-        "antonyms": [
-          "support",
-          "approve",
-          "back"
-        ],
-        "confusables": [
-          "opposite",
-          "opponent"
-        ],
-        "history": "源自拉丁语 opponere（摆在对面、与……相对），由 ob-（对着、迎着）加 ponere（放置）构成；字面就是『把自己摆到对面去』，反对的姿态感正来自这里。",
-        "mnemonic": "op-（对着）加 pose（摆放）：把自己摆在对面，就是反对。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Oppose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻、会议与日常争论都通用；比 dislike 态度更主动，比 condemn 语气更就事论事。"
-        },
+        "translation": "反对；抵制",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻里 oppose a bill / oppose the plan 是报道政策争议的默认动词。",
+          "explanation": "Yes — oppose is the standard word for disagreeing with and actively working against a plan, idea or person, common in American politics and news.",
           "evidence": [
-            "美国新闻高频搭配 oppose the bill",
-            "美国会议与听证报道中 opposed to 是固定表达"
+            "US news uses it constantly: 'Democrats oppose the bill', 'opposed the merger'.",
+            "'Be opposed to' (adjective form) is the natural way to state personal opinion: 'I'm opposed to the new rule'.",
+            "In casual speech Americans also say 'be against'."
           ]
         },
+        "terms": [
+          {
+            "term": "oppose",
+            "chinese": "反对；抵制",
+            "ipa": "/əˈpoʊz/",
+            "originalMeaning": "To disagree with a plan, policy or person and try to stop or defeat it, by arguing, voting or acting against it.",
+            "synonyms": [
+              "object to",
+              "resist",
+              "fight",
+              "be against"
+            ],
+            "antonyms": [
+              "support",
+              "favor",
+              "back"
+            ],
+            "examples": [
+              "Neighbors oppose the new apartment building because of traffic.",
+              "She'll oppose him in next year's election."
+            ],
+            "historicalEvolution": "From Old French 'opposer', formed on Latin 'opponere', to set against, influenced by French 'poser', to place. It entered English in the late 1300s."
+          },
+          {
+            "term": "be opposed to",
+            "chinese": "反对",
+            "ipa": "/bi əˈpoʊzd tu/",
+            "originalMeaning": "To disagree with something as a matter of opinion; followed by a noun or -ing form.",
+            "synonyms": [
+              "be against",
+              "object to",
+              "disapprove of"
+            ],
+            "antonyms": [
+              "be in favor of",
+              "support"
+            ],
+            "examples": [
+              "I'm not opposed to working weekends if the pay is fair.",
+              "Many parents are opposed to later school start times."
+            ],
+            "historicalEvolution": "The participle used as an adjective, common since the 1600s; 'to' here is a preposition, so it takes -ing ('opposed to moving')."
+          },
+          {
+            "term": "as opposed to",
+            "chinese": "而不是；与……相对",
+            "ipa": "/æz əˈpoʊzd tu/",
+            "originalMeaning": "Used to contrast two things, meaning 'rather than' or 'in contrast to'.",
+            "synonyms": [
+              "rather than",
+              "instead of",
+              "in contrast to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I prefer working in the morning, as opposed to late at night.",
+              "It's a real leather jacket, as opposed to the fake stuff."
+            ],
+            "historicalEvolution": "Recorded from the 1700s; very common in modern American speech when clarifying a choice."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈpoʊz",
-          "fastIpa": "əˈpoʊz",
-          "notes": "重音在第二音节；海报把 ə 写成 e、oʊ 写成 oo，本卡按美式读法订正；词尾 se 读 /z/。"
+          "slowIpa": "/ə.ˈpoʊz/",
+          "fastIpa": "/əˈpoʊz/",
+          "carefulSpeakerGuide": "o-PPOSE: two syllables, stress on POSE. The first syllable is a quick schwa 'uh', not 'oh'. 'pose' has the 'oh' diphthong and ends with a voiced z.",
+          "fastSpeechFeatures": [
+            "'Opposed to' blurs into 'uh-POHS-tuh': the z-d cluster loses its voicing before t.",
+            "The first syllable is very short and quiet."
+          ],
+          "intonationAndChunking": "In 'I'm strongly opposed to it', stress STRONG and POSED: I'm STRONGly opPOSED to it, with 'to it' trailing off.",
+          "keyDifference": "Reduce the first syllable to 'uh' and stress POSE; saying 'OH-pose' with first-syllable stress sounds foreign."
         },
-        "usageNotes": "最常用的结构是 be opposed to something；oppose 也可直接接宾语（oppose the plan）。oppose 强调立场与行动，不等于人身攻击。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "oppose",
+              "explanation": "Forms: oppose, opposed, opposing. Takes a direct object without a preposition: 'oppose the plan', not 'oppose to the plan'. Adjective phrase: be opposed to + noun or -ing. Word family: opposition (noun), opponent (person), opposite (adj. or noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: residents at a city council meeting standing and speaking against a proposal, one woman at the microphone gesturing firmly, council members listening at a long table, fluorescent indoor light; no text, letters, signs, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/əˈpoʊz/"
       }
     },
     {
       "id": "16",
       "word": "value",
       "chinese": "重视",
-      "ipa": "ˈvælju",
+      "ipa": "/ˈvælju/",
       "image": "vocab/opinions-attitudes/16.webp",
       "analysis": {
-        "sense": "To think something is important and worth caring about; also, to estimate how much money something is worth.",
-        "definition": "As a verb of attitude, to hold something — time, honesty, friendship, feedback — as genuinely important in your life or work.",
-        "examples": [
-          "Our team values honest feedback, even when it's critical.",
-          "I value my weekends with family more than any bonus."
-        ],
-        "forms": [
-          "valued",
-          "valuing",
-          "values"
-        ],
-        "wordFamily": [
-          {
-            "word": "valuable",
-            "pos": "adjective",
-            "chinese": "宝贵的；有价值的"
-          },
-          {
-            "word": "values",
-            "pos": "noun",
-            "chinese": "价值观"
-          }
-        ],
-        "synonyms": [
-          "cherish",
-          "appreciate",
-          "treasure"
-        ],
-        "antonyms": [
-          "disregard",
-          "undervalue",
-          "neglect"
-        ],
-        "confusables": [
-          "valuable",
-          "values"
-        ],
-        "history": "源自拉丁语 valere（强健、有价值），经古法语 value 进入英语，与 valid、valor 同根；本义围绕『有分量、值』，动词『重视』就是承认这份分量。",
-        "mnemonic": "value 的根是『有分量、值』：在心里掂出分量、觉得重要，就是重视。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Value' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场与日常都通用；公司文化、团队价值观的语境里 value 是核心词（We value transparency）。"
-        },
+        "translation": "重视；珍视；评估价值",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把首元音 æ 误写成 eə（veəlju:），本卡按美式读法 ˈvælju 订正。",
+          "explanation": "Yes — value as a verb meaning to consider something important is natural American English, frequent in workplace and relationship talk.",
           "evidence": [
-            "美国公司文化页高频句 We value our customers",
-            "美国职场里 value feedback / value your time 是常见搭配"
+            "Common frames: 'We value your feedback', 'I value our friendship', 'value honesty'.",
+            "Customer-service scripts in the US use 'We value your business' and 'Your call is important to us'.",
+            "The money sense is also common: 'The house was valued at $400,000'."
           ]
         },
+        "terms": [
+          {
+            "term": "value",
+            "chinese": "重视；珍视",
+            "ipa": "/ˈvælju/",
+            "originalMeaning": "To consider someone or something important and worth caring about; also to estimate how much money something is worth.",
+            "synonyms": [
+              "prize",
+              "treasure",
+              "appreciate",
+              "respect"
+            ],
+            "antonyms": [
+              "undervalue",
+              "disregard",
+              "take for granted"
+            ],
+            "examples": [
+              "I really value having a boss who trusts me.",
+              "The painting was valued at over a million dollars."
+            ],
+            "historicalEvolution": "The verb developed in the 1400s from the noun 'value', from Old French and ultimately Latin 'valere', to be worth. It first meant to estimate worth; the sense of holding something important is from the 1500s."
+          },
+          {
+            "term": "place a high value on",
+            "chinese": "高度重视",
+            "ipa": "/ˈpleɪs ə ˈhaɪ ˈvælju ɑn/",
+            "originalMeaning": "To consider something very important; somewhat formal, common in writing and interviews.",
+            "synonyms": [
+              "put a premium on",
+              "prioritize",
+              "set great store by"
+            ],
+            "antonyms": [
+              "place little value on"
+            ],
+            "examples": [
+              "Our team places a high value on clear communication.",
+              "Her family places a high value on education."
+            ],
+            "historicalEvolution": "Uses 'value' as a noun inside a verb phrase; common in American business and academic writing since the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvæl ju",
-          "fastIpa": "ˈvælju",
-          "notes": "重音在第一音节；æ 是大口音 /æ/，别读成海报写的 eə；词尾 -ue 读 /ju/。"
+          "slowIpa": "/ˈvæl.ju/",
+          "fastIpa": "/ˈvælju/",
+          "carefulSpeakerGuide": "VAL-yoo: two syllables, stress on VAL. Begin with a real v, teeth on the lower lip. The first vowel is the wide 'a' of 'cat'. The l slides into a 'y' glide.",
+          "fastSpeechFeatures": [
+            "'Valued' ends in /jud/: 'VAL-yood'.",
+            "In 'value it', the final 'oo' glides into 'it' with a slight w: 'VAL-yoo-wit'."
+          ],
+          "intonationAndChunking": "In 'We really value your feedback', stress REAL, VAL and FEED: we REALly VALue your FEEDback.",
+          "keyDifference": "Start with v, not w; 'wal-yoo' is the most noticeable error."
         },
-        "usageNotes": "value 作动词是『重视』，作名词是『价值』，复数 values 则是『价值观』（company values）；本卡收海报的动词『重视』义。⚠️ 同词不同词性（与姊妹帖区分）：《人生观》主题的 value 是名词『价值；价值观』（core values），本条是动词『重视』，词性不同、用法不同，别混。"
+        "grammar": {
+          "structure": "Regular transitive verb (stative)",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "value",
+              "explanation": "Forms: value, valued, valuing. Takes a direct object: 'value honesty', 'value someone's opinion'. Pattern for price: be valued at + amount. Stative: usually not progressive. Related: valued (adj., 'a valued customer'), valuable, invaluable (extremely useful)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: two old friends laughing together over coffee at a diner booth, one hand on the other's shoulder, warm morning light through the window; no text, letters, menus, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈvælju/"
       }
     },
     {
       "id": "17",
       "word": "ignore",
       "chinese": "忽视",
-      "ipa": "ɪɡˈnɔr",
+      "ipa": "/ɪɡˈnɔr/",
       "image": "vocab/opinions-attitudes/17.webp",
       "analysis": {
-        "sense": "To pay no attention to someone or something on purpose; to act as if they are not there.",
-        "definition": "To deliberately pay no attention to a person, sound, message, or fact; to refuse to notice or respond.",
-        "forms": [
-          "ignored",
-          "ignoring",
-          "ignores"
-        ],
-        "wordFamily": [
-          {
-            "word": "ignorant",
-            "pos": "adjective",
-            "chinese": "无知的"
-          },
-          {
-            "word": "ignorance",
-            "pos": "noun",
-            "chinese": "无知"
-          }
-        ],
-        "synonyms": [
-          "disregard",
-          "overlook",
-          "tune out"
-        ],
-        "antonyms": [
-          "notice",
-          "heed",
-          "acknowledge"
-        ],
-        "confusables": [
-          "ignorant"
-        ],
-        "examples": [
-          "He ignored my texts for three days.",
-          "You can't just ignore a check-engine light and hope for the best."
-        ],
-        "history": "源自拉丁语 ignorare（不知道、不理会），由 in-（不）加 gnarus（知道的）构成；本义『不知道』，后发展出主动的『故意不理会』，是现代最常用的忽视词。",
-        "mnemonic": "ignore 里藏着『装不知道』：明明看见了，却装作没这回事——故意不理，就是 ignore。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Ignore' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里最常用的『不理会』词，没有之一；任何非正式场合都自然。"
-        },
+        "translation": "忽视；不理会",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共同的默认忽视词。",
+          "explanation": "Yes — ignore is the standard everyday word for deliberately paying no attention to someone or something, identical in American and British English.",
           "evidence": [
-            "美国日常对话最高频的忽视词，如 Just ignore him",
-            "社交媒体语境里 ignore a message/friend request 的说法"
+            "Everyday frames: 'Just ignore him', 'She ignored my texts', 'ignore the warning signs'.",
+            "Note a false friend: English 'ignore' means deliberately not paying attention, not 'being unaware of'.",
+            "Neutral register; 'ghost' is current slang for ignoring someone's messages completely."
           ]
         },
+        "terms": [
+          {
+            "term": "ignore",
+            "chinese": "忽视；不理会",
+            "ipa": "/ɪɡˈnɔr/",
+            "originalMeaning": "To deliberately pay no attention to someone or something, or to refuse to notice or respond to it.",
+            "synonyms": [
+              "disregard",
+              "overlook",
+              "tune out",
+              "brush off"
+            ],
+            "antonyms": [
+              "notice",
+              "heed",
+              "pay attention to",
+              "acknowledge"
+            ],
+            "examples": [
+              "He totally ignored me at the party, like we'd never met.",
+              "If the check-engine light comes on, don't ignore it."
+            ],
+            "historicalEvolution": "From Latin 'ignorare', not to know. In the early 1600s English 'ignore' meant to be ignorant of; the modern sense of deliberately disregarding developed in the early 1800s."
+          },
+          {
+            "term": "ignore at your peril",
+            "chinese": "忽视会自食其果",
+            "ipa": "/ɪɡˈnɔr ət jɚ ˈpɛrəl/",
+            "originalMeaning": "Used to warn that ignoring something will lead to serious trouble.",
+            "synonyms": [
+              "ignore at your own risk"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Customer complaints are something businesses ignore at their peril.",
+              "That pain in your chest is a symptom you ignore at your peril."
+            ],
+            "historicalEvolution": "Built on the older phrase 'at your peril', meaning at your own risk, recorded from the 1300s; this combination is common in journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪɡ ˈnɔr",
-          "fastIpa": "ɪɡˈnɔr",
-          "notes": "重音在第二音节；美式 nor 带 r 音 /nɔr/。"
+          "slowIpa": "/ɪɡ.ˈnɔr/",
+          "fastIpa": "/ɪɡˈnɔr/",
+          "carefulSpeakerGuide": "ig-NORE: two syllables, stress on NORE. The g closes the first syllable and is not released with a vowel ('ig-uh-nore'). End with an American r: 'ig-NOR'.",
+          "fastSpeechFeatures": [
+            "The g is unreleased before n: 'ig'-NOR'.",
+            "In 'ignore it', the r links into 'it': 'ig-NOR-it'."
+          ],
+          "intonationAndChunking": "In 'Just ignore him', stress JUST and NORE, with 'him' reduced to 'im': JUST igNORE 'im.",
+          "keyDifference": "Keep stress on NORE and finish with a strong American r, not 'ig-NAW'."
         },
-        "usageNotes": "ignore 强调『故意』：ignore a text/a warning 都是明知而装不知；与 ignorant（无知的）同根但词性义不同，骂人无知别用错成 ignore。ignore 与 disregard 的区别：ignore 更口语、更万能，disregard 更正式、多接规则类对象。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "ignore",
+              "explanation": "Forms: ignore, ignored, ignoring. Always takes an object, without a preposition: 'ignore the noise'. Do not confuse with 'be ignorant of' (not know). Nouns: ignorance (lack of knowledge), not 'ignorement'; adjective: ignorant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a teenage girl on a sofa staring at her phone with headphones on while her father stands behind her talking and waving a hand for her attention, evening living-room lamplight; no readable screen, text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ɪɡˈnɔr/"
       }
     },
     {
       "id": "18",
       "word": "esteem",
       "chinese": "尊敬",
-      "ipa": "ɪˈstim",
+      "ipa": "/əˈstim/",
       "image": "vocab/opinions-attitudes/18.webp",
       "analysis": {
-        "sense": "To respect and admire someone greatly; as a noun, the respect and admiration that people have for a person.",
-        "definition": "A formal word for deep respect: you hold the person's character, work, or reputation in genuinely high regard.",
-        "examples": [
-          "She is a highly esteemed professor in her field.",
-          "His years of honest work earned him the esteem of the whole town."
-        ],
-        "forms": [
-          "esteemed",
-          "esteeming",
-          "esteems"
-        ],
-        "wordFamily": [
-          {
-            "word": "self-esteem",
-            "pos": "noun",
-            "chinese": "自尊；自尊心"
-          }
-        ],
-        "synonyms": [
-          "respect",
-          "admire",
-          "honor"
-        ],
-        "antonyms": [
-          "despise",
-          "scorn",
-          "disrespect"
-        ],
-        "confusables": [
-          "self-esteem",
-          "estimate"
-        ],
-        "history": "源自拉丁语 aestimare（估量、估价），经古法语 estimer 进入英语，与 estimate 是同源双词；本义是『给一个人估出高价值』，尊敬正是这种发自内心的高度评价。",
-        "mnemonic": "esteem 和 estimate 同源：心里给一个人估出高价，就是尊敬。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Esteem' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式庄重，多见于书面语与固定搭配（highly esteemed、self-esteem）；日常口语里美国人更常用 respect。"
-        },
+        "translation": "尊重；敬重；好评",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，但日常频率都不高；在美国更多出现在正式评价与心理学词汇 self-esteem 中。",
+          "explanation": "Yes — esteem is used in American English, but mainly as a noun in fixed phrases ('hold someone in high esteem', 'self-esteem'); the verb sounds formal.",
           "evidence": [
-            "美国学术与职场评价里 highly esteemed 是固定褒义搭配",
-            "self-esteem 是美国心理学与教育的高频词"
+            "'Self-esteem' is an everyday American word in psychology, parenting and school talk.",
+            "'Hold someone in high esteem' and 'a token of our esteem' are common formal phrases.",
+            "The adjective 'esteemed' ('our esteemed colleague') is formal and sometimes ironic."
           ]
         },
+        "terms": [
+          {
+            "term": "esteem",
+            "chinese": "尊重；敬重",
+            "ipa": "/ɪˈstim/",
+            "originalMeaning": "Respect and admiration for a person, especially for their character or work; as a verb, to respect greatly. Formal.",
+            "synonyms": [
+              "respect",
+              "regard",
+              "admiration",
+              "high opinion"
+            ],
+            "antonyms": [
+              "contempt",
+              "disdain",
+              "disrespect"
+            ],
+            "examples": [
+              "The award is a sign of the esteem her colleagues have for her.",
+              "He's esteemed by students for his patience."
+            ],
+            "historicalEvolution": "From Old French 'estimer', from Latin 'aestimare', to value or estimate. 'Estimate' comes from the same root; 'esteem' first meant to judge worth, then narrowed to respect by the 1500s."
+          },
+          {
+            "term": "hold someone in high esteem",
+            "chinese": "非常敬重某人",
+            "ipa": "/ˈhoʊld ˈsʌmˌwʌn ɪn ˈhaɪ ɪˈstim/",
+            "originalMeaning": "To respect and admire a person greatly.",
+            "synonyms": [
+              "think highly of",
+              "look up to",
+              "admire"
+            ],
+            "antonyms": [
+              "hold in contempt",
+              "look down on"
+            ],
+            "examples": [
+              "Her patients hold her in high esteem.",
+              "Coach Miller is held in high esteem by everyone in this town."
+            ],
+            "historicalEvolution": "A long-standing formal phrase; 'high esteem' and 'low esteem' have been used since the 1600s."
+          },
+          {
+            "term": "self-esteem",
+            "chinese": "自尊心；自信",
+            "ipa": "/ˌsɛlf ɪˈstim/",
+            "originalMeaning": "A person's sense of their own worth and confidence in themselves.",
+            "synonyms": [
+              "self-respect",
+              "self-worth",
+              "confidence"
+            ],
+            "antonyms": [
+              "insecurity",
+              "self-doubt"
+            ],
+            "examples": [
+              "Losing his job really hurt his self-esteem.",
+              "Team sports can build kids' self-esteem."
+            ],
+            "historicalEvolution": "Recorded from the 1600s, but popularized by American psychology, especially William James in 1890 and the self-esteem movement of the 1970s and 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈstim",
-          "fastIpa": "ɪˈstim",
-          "notes": "重音在第二音节；首音节 ɪ 短而轻，海报误写成 r，本卡已订正；-teem 读长音 /tim/。"
+          "slowIpa": "/ɪ.ˈstim/",
+          "fastIpa": "/əˈstim/",
+          "carefulSpeakerGuide": "es-TEEM: two syllables, stress on TEEM. The first syllable is a weak 'ih' or 'uh'. The t after s has no puff of air. Long 'ee' vowel, closed lips for the final m.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated, sounding close to d: 'uh-STEEM' sounds like 'uh-sdeem'.",
+            "In 'high esteem', the 'eye' glides into the next vowel with a slight y: 'HIGH-yuh-STEEM'."
+          ],
+          "intonationAndChunking": "In 'hold her in high esteem', stress HOLD, HIGH and TEEM: HOLD her in HIGH esTEEM. In 'self-esteem', stress TEEM more strongly.",
+          "keyDifference": "Stress TEEM and keep the first syllable weak; 'ES-teem' with first-syllable stress is a typical error."
         },
-        "usageNotes": "esteem 比 respect 更正式：日常说 I respect her，写正式评价说 She is highly esteemed；最常见的日常搭配其实是 self-esteem（自尊）。"
+        "grammar": {
+          "structure": "Uncountable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "esteem",
+              "explanation": "Uncountable: 'great esteem', not 'an esteem'. Patterns: hold someone in high/low esteem, a mark/token of esteem. As a regular verb (esteem, esteemed, esteeming), it is formal and usually passive: 'She is highly esteemed'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a retiring school principal receiving a standing ovation from teachers and parents in a school auditorium, visibly moved, warm stage lighting; no text, letters, banners, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/əˈstim/"
       }
     },
     {
       "id": "19",
       "word": "scorn",
       "chinese": "轻蔑",
-      "ipa": "skɔrn",
+      "ipa": "/skɔrn/",
       "image": "vocab/opinions-attitudes/19.webp",
       "analysis": {
-        "sense": "Strong contempt mixed with disgust; to reject something with utter contempt.",
-        "definition": "A powerful feeling of contempt and disgust toward someone or something considered worthless; as a verb, to reject or refuse something with complete contempt.",
-        "forms": [
-          "scorned",
-          "scorning",
-          "scorns"
-        ],
-        "wordFamily": [
-          {
-            "word": "scornful",
-            "pos": "adjective",
-            "chinese": "轻蔑的"
-          }
-        ],
-        "synonyms": [
-          "contempt",
-          "disdain",
-          "derision"
-        ],
-        "antonyms": [
-          "admiration",
-          "respect",
-          "praise"
-        ],
-        "confusables": [
-          "scornful"
-        ],
-        "examples": [
-          "She poured scorn on the idea that money could buy happiness.",
-          "He scorned their offer of help and walked away alone."
-        ],
-        "history": "源自古法语 escarn（嘲笑、轻蔑），词源可能与日耳曼语的『剪、割』有关；中世纪英语里 scorn 一直是最强烈的蔑视词之一，比 contempt 更带厌恶感。",
-        "mnemonic": "scorn 的画面是『嗤之以鼻加转身走开』：鄙视到连多看一眼都不愿意——厌恶感就是它的记忆点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scorn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气强烈且略带文气，日常口语较少单独使用；pour scorn on 是评论写作里的固定搭配。"
-        },
+        "translation": "轻蔑；鄙视；不屑",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法带明显的 r 音，与英式无 r 读法不同。",
+          "explanation": "Yes — scorn is understood and used in American English, but it is a literary, forceful word found more in writing and news than in casual conversation.",
           "evidence": [
-            "美国评论与社论中 pour scorn on 的固定搭配",
-            "美式发音 /skɔrn/ 的儿化 r 是标志"
+            "Typical in news and commentary: 'drew scorn from critics', 'heaped scorn on the plan'.",
+            "In conversation Americans more often say 'look down on', 'sneer at' or 'roll their eyes'.",
+            "The phrase 'a woman scorned', from a proverb about rejected love, is widely known."
           ]
         },
+        "terms": [
+          {
+            "term": "scorn",
+            "chinese": "轻蔑；鄙视",
+            "ipa": "/skɔrn/",
+            "originalMeaning": "A strong feeling that someone or something is worthless or ridiculous, often shown openly; as a verb, to treat or reject with contempt.",
+            "synonyms": [
+              "contempt",
+              "disdain",
+              "derision",
+              "mockery"
+            ],
+            "antonyms": [
+              "respect",
+              "admiration",
+              "esteem"
+            ],
+            "examples": [
+              "The plan drew scorn from economists on both sides.",
+              "He scorned the idea of asking for help, and it cost him."
+            ],
+            "historicalEvolution": "From Old French 'escarn', mockery, of Germanic origin. It entered English around 1200 meaning mockery or derision; the verb sense of rejecting with contempt followed."
+          },
+          {
+            "term": "heap scorn on",
+            "chinese": "对……百般嘲讽；严厉嘲讽",
+            "ipa": "/ˈhip ˈskɔrn ɑn/",
+            "originalMeaning": "To criticize or mock someone or something very strongly and openly; British English often uses 'pour scorn on'.",
+            "synonyms": [
+              "ridicule",
+              "deride",
+              "mock",
+              "pour scorn on"
+            ],
+            "antonyms": [
+              "praise",
+              "heap praise on"
+            ],
+            "examples": [
+              "Late-night hosts heaped scorn on the senator's excuse.",
+              "Critics heaped scorn on the remake, but it made a fortune."
+            ],
+            "historicalEvolution": "Follows the 'heap X on' pattern, as in 'heap praise on'; 'pour scorn on' is the more British variant, though both appear in American news."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skɔrn",
-          "fastIpa": "skɔrn",
-          "notes": "只有一个音节；美式读法带 r 音 /skɔrn/，海报写的无 r 读法是英式，已按美式收录。"
+          "slowIpa": "/skɔrn/",
+          "fastIpa": "/skɔrn/",
+          "carefulSpeakerGuide": "SCORN: one syllable. Start with 'sk', with no puff after the k and no vowel between s and k. The vowel is 'or' with a strong American r, and the word ends in n.",
+          "fastSpeechFeatures": [
+            "The k after s is unaspirated, sounding close to g: 'sgorn'.",
+            "'Scorned' ends in /rnd/: 'SKORND'."
+          ],
+          "intonationAndChunking": "In 'drew scorn from critics', stress DREW, SCORN and CRIT: DREW SCORN from CRITics, with the fall on CRIT.",
+          "keyDifference": "Do not insert a vowel before or inside 'sk' ('e-scorn', 'si-korn'); start directly with s."
         },
-        "usageNotes": "scorn 的常用搭配：pour/heaped scorn on something（对……大加鄙夷）、treat with scorn；动词义『鄙弃』常接 offer/advice，表示不屑地拒绝。"
+        "grammar": {
+          "structure": "Uncountable noun and regular transitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "scorn",
+              "explanation": "Uncountable: 'full of scorn', not 'a scorn'. Patterns: scorn for someone/something, with scorn, pour/heap scorn on. Adjective: scornful ('a scornful laugh')."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "scorn",
+              "explanation": "Forms: scorn, scorned, scorning. Takes an object: 'scorn the offer'. Formal or literary; casual speech prefers 'turn down' or 'look down on'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close shot: a wealthy-looking man at a gala looking down his nose with a sneering half-smile at a nervous young waiter offering a tray, elegant ballroom lighting; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/skɔrn/"
       }
     },
     {
       "id": "20",
       "word": "commend",
       "chinese": "称赞",
-      "ipa": "kəˈmɛnd",
+      "ipa": "/kəˈmɛn/",
       "image": "vocab/opinions-attitudes/20.webp",
       "analysis": {
-        "sense": "To praise someone formally and publicly for something they have done; in formal use, also to recommend.",
-        "definition": "Official, public praise: a person's work or bravery is formally recognized, often with an award, a letter, or a public statement.",
-        "examples": [
-          "The firefighter was commended for saving the child.",
-          "The committee commended her years of service to the school."
-        ],
-        "forms": [
-          "commended",
-          "commending",
-          "commends"
-        ],
-        "wordFamily": [
-          {
-            "word": "commendation",
-            "pos": "noun",
-            "chinese": "表彰；嘉奖"
-          },
-          {
-            "word": "commendable",
-            "pos": "adjective",
-            "chinese": "值得称赞的"
-          }
-        ],
-        "synonyms": [
-          "praise",
-          "applaud",
-          "compliment"
-        ],
-        "antonyms": [
-          "condemn",
-          "criticize",
-          "blame"
-        ],
-        "confusables": [
-          "condemn",
-          "recommend"
-        ],
-        "history": "源自拉丁语 commendare（托付、推荐），由 com- 加 mandare（托付、命令）构成，与 command 同根；值得托付重任、值得公开推荐的人，自然值得称赞。",
-        "mnemonic": "commend 里有 mand（托付）：值得托付重任的人，当然值得公开称赞。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Commend' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "多用于官方表彰、颁奖与正式信函；日常口头夸人用 praise 更自然，commend 会显得隆重。"
-        },
+        "translation": "表扬；称赞；推荐",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国警方、军方与学校的正式表彰里 be commended for 是标准说法。",
+          "explanation": "Yes — commend is used in American English for formal, often public praise, though in everyday talk people say 'praise' or 'give credit'.",
           "evidence": [
-            "美国新闻里 officers were commended for bravery 是常见表彰句式",
-            "美国学校与机构的 commendation letter 是正式嘉奖形式"
+            "Typical in official statements: 'The mayor commended the firefighters for their bravery'.",
+            "Military and police use 'commendation' for a formal award.",
+            "The adjective 'commendable' ('a commendable effort') is common in formal feedback and can sound faintly patronizing."
           ]
         },
+        "terms": [
+          {
+            "term": "commend",
+            "chinese": "表扬；称赞",
+            "ipa": "/kəˈmɛnd/",
+            "originalMeaning": "To praise someone formally and often publicly for something they have done; in formal use, also to recommend or entrust.",
+            "synonyms": [
+              "praise",
+              "applaud",
+              "salute",
+              "acclaim"
+            ],
+            "antonyms": [
+              "criticize",
+              "condemn",
+              "censure"
+            ],
+            "examples": [
+              "The judge commended the jury for its careful work.",
+              "The principal commended two students who stopped a fight on the bus."
+            ],
+            "historicalEvolution": "From Latin 'commendare', to entrust or recommend, from 'com-' plus 'mandare', to commit or order. It entered English in the 1300s meaning to entrust or recommend; the sense of praising followed."
+          },
+          {
+            "term": "commend someone for",
+            "chinese": "因……表扬某人",
+            "ipa": "/kəˈmɛnd ˈsʌmˌwʌn fɚ/",
+            "originalMeaning": "To formally praise a person for a specific action or quality, named after 'for'.",
+            "synonyms": [
+              "praise someone for",
+              "recognize someone for",
+              "applaud someone for"
+            ],
+            "antonyms": [
+              "criticize someone for",
+              "reprimand someone for"
+            ],
+            "examples": [
+              "The fire chief commended the neighbor for pulling the kids out of the house.",
+              "I have to commend you for staying so calm with that customer."
+            ],
+            "historicalEvolution": "Follows the standard modern pattern for verbs of judgment with 'for', like 'praise for' and 'criticize for'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kə ˈmɛnd",
-          "fastIpa": "kəˈmɛnd",
-          "notes": "重音在第二音节；首音节弱化为 /kə/，海报写成 ke，本卡按美式读法订正。"
+          "slowIpa": "/kə.ˈmɛnd/",
+          "fastIpa": "/kəˈmɛn/",
+          "carefulSpeakerGuide": "com-MEND: two syllables, stress on MEND. The first syllable is a weak 'kuh'. 'mend' has the vowel of 'bed'. End with 'nd'; do not drop the d in careful speech.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final d may drop: 'commend them' sounds like 'kuh-MEN-them'.",
+            "'Commended' adds a syllable: 'kuh-MEN-did'."
+          ],
+          "intonationAndChunking": "In 'I want to commend the team', stress MEND and TEAM: I want to comMEND the TEAM.",
+          "keyDifference": "Stress MEND and use the 'e' of 'bed'; avoid confusing it with 'command' (/kəˈmænd/)."
         },
-        "usageNotes": "⚠️ commend 与 condemn 只差几个字母、意思正相反（称赞 vs 谴责），是本帖最容易混的一对，拼写时务必看清中间是 m 还是 demn。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "commend",
+              "explanation": "Forms: commend, commended, commending. Patterns: commend someone for something or -ing, commend someone on their work, commend something to someone (recommend). Nouns: commendation (formal praise or an award); adjective: commendable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a city mayor at a podium outdoors shaking hands with a firefighter in uniform while other firefighters stand proudly behind, bright daylight; no text, letters, banners, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/kəˈmɛn/"
       }
     },
     {
       "id": "21",
       "word": "condemn",
       "chinese": "谴责",
-      "ipa": "kənˈdɛm",
+      "ipa": "/kənˈdɛm/",
       "image": "vocab/opinions-attitudes/21.webp",
       "analysis": {
-        "sense": "谴责、强烈斥责；官方或公开地表达严厉反对。",
-        "definition": "To express very strong disapproval of something, especially publicly or officially; also, in law, to sentence someone or declare property unfit.",
-        "forms": [
-          "condemned",
-          "condemning",
-          "condemns"
-        ],
-        "wordFamily": [
-          {
-            "word": "condemnation",
-            "pos": "noun",
-            "chinese": "谴责"
-          },
-          {
-            "word": "condemned",
-            "pos": "adjective",
-            "chinese": "被谴责的；被判刑的"
-          }
-        ],
-        "synonyms": [
-          "denounce",
-          "censure",
-          "deplore"
-        ],
-        "antonyms": [
-          "praise",
-          "approve",
-          "endorse"
-        ],
-        "confusables": [
-          "condone",
-          "commend"
-        ],
-        "examples": [
-          "World leaders condemned the attack in a joint statement.",
-          "The mayor condemned the violence and called for calm."
-        ],
-        "history": "源自拉丁语 condemnare（宣判有罪），由 con- 加 damnare（判罚）构成，与 damn 同根；本义是法庭上的『定罪宣判』，引申为道德与舆论层面的强烈谴责，所以 condemn 天生带官方、分量重的语气。",
-        "mnemonic": "condemn 和 damn 同根：像法官宣判一样『定罪』——政府声明里用的谴责，就是这个分量。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Condemn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "政府声明、新闻报道和社论里的标准谴责词，语气庄重严厉；日常小事用它会过重。"
-        },
+        "translation": "谴责；强烈指责",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国官方声明与新闻报道谴责表态的标准词；海报 IPA 的词尾元音 e 已按标准美式读法订正为 /ɛ/。",
+          "explanation": "Yes — condemn is the standard American word for strong, usually public disapproval, frequent in news and official statements.",
           "evidence": [
-            "美国国务院与白宫声明中 condemned 是高频表态词",
-            "美国新闻标题中 condemn 是谴责义的默认动词"
+            "US news headlines: 'Leaders condemn the attack', 'strongly condemned the violence'.",
+            "In American law and real estate, a 'condemned' building is officially declared unsafe to live in.",
+            "Register is serious and official; in casual speech people say 'slam' or 'call out'."
           ]
         },
+        "terms": [
+          {
+            "term": "condemn",
+            "chinese": "谴责；强烈指责",
+            "ipa": "/kənˈdɛm/",
+            "originalMeaning": "To express very strong disapproval of something, especially publicly or officially; also to sentence someone in court or declare a building unfit for use.",
+            "synonyms": [
+              "denounce",
+              "censure",
+              "criticize",
+              "deplore"
+            ],
+            "antonyms": [
+              "praise",
+              "commend",
+              "approve",
+              "condone"
+            ],
+            "examples": [
+              "The school board condemned the racist graffiti and promised an investigation.",
+              "The old hotel was condemned after the earthquake."
+            ],
+            "historicalEvolution": "From Latin 'condemnare', to sentence or blame, from 'damnare', to condemn, related to 'damn'. It entered English around 1300 with the legal sense; general strong disapproval developed alongside."
+          },
+          {
+            "term": "strongly condemn",
+            "chinese": "强烈谴责",
+            "ipa": "/ˈstrɔŋli kənˈdɛm/",
+            "originalMeaning": "A fixed official phrase for the strongest public disapproval, especially of violence or injustice.",
+            "synonyms": [
+              "unequivocally condemn",
+              "denounce"
+            ],
+            "antonyms": [
+              "condone"
+            ],
+            "examples": [
+              "The company strongly condemned the harassment of its employees online.",
+              "Both parties strongly condemned the shooting."
+            ],
+            "historicalEvolution": "A modern diplomatic and press-release formula; Americans often perceive it as stock official language."
+          },
+          {
+            "term": "be condemned to",
+            "chinese": "注定要；被迫",
+            "ipa": "/bi kənˈdɛmd tu/",
+            "originalMeaning": "To be forced into an unpleasant situation or fate, literally or figuratively.",
+            "synonyms": [
+              "be doomed to",
+              "be sentenced to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Those who don't learn from history are condemned to repeat it.",
+              "Without a car, I was condemned to two hours on the bus every day."
+            ],
+            "historicalEvolution": "Extends the legal sense of sentencing; widely quoted through George Santayana's 1905 line about repeating history."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈdɛm",
-          "fastIpa": "kənˈdɛm",
-          "notes": "重音在第二音节；词尾 mn 只读 /m/，n 不发音，别读成『康戴姆恩』。"
+          "slowIpa": "/kən.ˈdɛm/",
+          "fastIpa": "/kənˈdɛm/",
+          "carefulSpeakerGuide": "con-DEMN: two syllables, stress on DEMN. The n at the end of the spelling is silent: say 'kun-DEM'. 'dem' has the vowel of 'bed'. Close the lips for the final m.",
+          "fastSpeechFeatures": [
+            "The silent final n stays silent in 'condemned' ('kun-DEMD') but returns in 'condemnation' ('kahn-dem-NAY-shun').",
+            "The first syllable reduces to 'kun' or 'k'n'."
+          ],
+          "intonationAndChunking": "In 'We strongly condemn this attack', stress STRONG, DEMN and TACK: we STRONGly conDEMN this atTACK.",
+          "keyDifference": "Do not pronounce the final n; end cleanly on m."
         },
-        "usageNotes": "condemn 多用于公开、官方场合谴责行为或事件；它还有『判刑、宣布（建筑）危房』的法律义。别和 condone（纵容、宽恕）混，两词意思正相反。"
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "condemn",
+              "explanation": "Forms: condemn, condemned, condemning. Patterns: condemn something, condemn someone for something or -ing, condemn someone to something (sentence or doom), be condemned as + noun or adj. Noun: condemnation. Do not confuse with 'condone' (accept bad behavior)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a serious city official speaking at a podium with a row of community leaders standing grimly behind her at a press conference, outdoor overcast light; no text, letters, banners, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/kənˈdɛm/"
       }
     },
     {
       "id": "22",
       "word": "cherish",
       "chinese": "珍惜",
-      "ipa": "ˈtʃɛrɪʃ",
+      "ipa": "/ˈtʃɛrɪʃ/",
       "image": "vocab/opinions-attitudes/22.webp",
       "analysis": {
-        "sense": "To love and care for someone or something deeply and protect it; to hold a memory, a hope, or a relationship dear.",
-        "definition": "A warm, deep kind of valuing: you do not just appreciate the person or moment, you guard it because it matters to your heart.",
-        "examples": [
-          "She cherishes the time she spends with her grandparents.",
-          "He still cherishes the letter his father wrote him years ago."
-        ],
-        "forms": [
-          "cherished",
-          "cherishing",
-          "cherishes"
-        ],
-        "wordFamily": [
-          {
-            "word": "cherished",
-            "pos": "adjective",
-            "chinese": "珍爱的；珍视的"
-          }
-        ],
-        "synonyms": [
-          "treasure",
-          "value",
-          "hold dear"
-        ],
-        "antonyms": [
-          "neglect",
-          "disregard",
-          "abandon"
-        ],
-        "confusables": [
-          "treasure",
-          "perish"
-        ],
-        "history": "源自古法语 cherir（珍爱），来自动词的词根 cher（亲爱的、珍贵的），再上溯拉丁语 carus（亲爱的），与 charity、caress 同根；cherish 的核心从来都是『把对方当宝贝』。",
-        "mnemonic": "cherish 里藏着 cher（亲爱的、珍贵的）：把人或回忆当宝贝一样护着，就是珍惜。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cherish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "情感色彩浓，口语书面都可用；常接 time、memories、friendship 这类珍贵而易逝的对象。"
-        },
+        "translation": "珍惜；珍爱；怀有",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 严重乱码（写成 'tlerı），本卡按标准美式读法 ˈtʃɛrɪʃ 重标。",
+          "explanation": "Yes — cherish is natural in American English for loving and protecting something precious, though it sounds warm and somewhat formal, typical of cards, vows and speeches.",
           "evidence": [
-            "美国婚礼誓词与歌曲里 cherish 是经典用词（to love and to cherish）",
-            "美国日常表达里 cherish the memories 是高频搭配"
+            "Traditional American wedding vows include 'to love and to cherish'.",
+            "Common objects: memories, moments, friendships, freedom ('cherish every moment').",
+            "In casual speech Americans say 'treasure' or 'really value'; 'cherish' adds emotional weight."
           ]
         },
+        "terms": [
+          {
+            "term": "cherish",
+            "chinese": "珍惜；珍爱",
+            "ipa": "/ˈtʃɛrɪʃ/",
+            "originalMeaning": "To love and care for someone or something deeply and protect it; also to keep a memory, hope or idea in your mind because it is precious.",
+            "synonyms": [
+              "treasure",
+              "hold dear",
+              "prize",
+              "adore"
+            ],
+            "antonyms": [
+              "neglect",
+              "take for granted",
+              "disregard"
+            ],
+            "examples": [
+              "I'll always cherish those summers at my grandparents' lake house.",
+              "Cherish the time with your kids; they grow up fast."
+            ],
+            "historicalEvolution": "From Old French 'cherir', to hold dear, from 'cher', dear, from Latin 'carus', dear. It entered English in the 1300s; the related 'caress' and 'charity' share the Latin root."
+          },
+          {
+            "term": "cherished memories",
+            "chinese": "珍贵的回忆",
+            "ipa": "/ˈtʃɛrɪʃt ˈmɛməriz/",
+            "originalMeaning": "Memories that someone treasures and keeps close because they mean a great deal.",
+            "synonyms": [
+              "treasured memories",
+              "fond memories"
+            ],
+            "antonyms": [
+              "painful memories",
+              "bad memories"
+            ],
+            "examples": [
+              "The photo album is full of cherished memories from our first year in America.",
+              "Some of my most cherished memories are of cooking with my dad."
+            ],
+            "historicalEvolution": "Uses the past participle 'cherished' as an adjective; a frequent collocation in American cards, obituaries and speeches."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɛ rɪʃ",
-          "fastIpa": "ˈtʃɛrɪʃ",
-          "notes": "重音在第一音节；开头 ch 读 /tʃ/，词尾 -ish 读 /ɪʃ/；海报的标音字形损坏严重，以本卡为准。"
+          "slowIpa": "/ˈtʃɛr.ɪʃ/",
+          "fastIpa": "/ˈtʃɛrɪʃ/",
+          "carefulSpeakerGuide": "CHER-ish: two syllables, stress on CHER. Start with 'ch' as in 'church', then the vowel of 'bed' and an American r. The second syllable is a short 'ish' ending in 'sh'.",
+          "fastSpeechFeatures": [
+            "The r links the two syllables: 'CHEH-rish'.",
+            "Past tense 'cherished' ends in /ʃt/: 'CHER-isht'."
+          ],
+          "intonationAndChunking": "In 'cherish every moment', stress CHER and MO: CHERish every MOment, with a warm falling tone.",
+          "keyDifference": "Use the short 'e' of 'bed', not 'cheer'; and end with 'sh', not 's'."
         },
-        "usageNotes": "cherish 的情感比 value 更深一层：value 是理性上重视，cherish 是感情上珍爱呵护。"
+        "grammar": {
+          "structure": "Regular transitive verb (stative)",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "cherish",
+              "explanation": "Forms: cherish, cherished, cherishing. Takes a direct object: 'cherish your health', 'cherish the memory of'. Usually not progressive. 'Cherished' is common as an adjective ('a cherished tradition')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close shot: an elderly woman sitting by a window gently holding an old framed wedding photo against her chest, eyes closed with a soft smile, warm afternoon light; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈtʃɛrɪʃ/"
       }
     }
   ]

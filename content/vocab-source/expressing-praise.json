@@ -10,1246 +10,1545 @@
   "words": [
     {
       "analysis": {
+        "translation": "极好的；了不起的；棒极了",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — terrific is a standard, warm American word of praise, especially in speech (\"That's terrific!\", \"You look terrific\"); it is shared with British English and sounds friendly and slightly old-school next to awesome.",
           "evidence": [
-            "美国日常口语中夸人夸事的高频词，如 a terrific job",
-            "美剧和日常对话里常听到的正面评价词"
-          ],
-          "explanation": "美英通用，赞美义在两地口语里都是高频词。",
-          "status": "shared"
+            "A stock spoken reaction to good news in American offices and families: \"That's terrific news.\"",
+            "Common in praise of people's work or looks: \"You did a terrific job\", \"You look terrific.\"",
+            "Neutral to informal register; it reads a little more adult and less slangy than awesome.",
+            "The older sense \"terrifying\" is obsolete in everyday use, so it is never misunderstood as frightening."
+          ]
         },
-        "antonyms": [
-          "terrible",
-          "awful",
-          "dreadful"
-        ],
-        "confusables": [
-          "terrible",
-          "terrifying"
-        ],
-        "definition": "Extremely good; used to praise something enthusiastically, from a meal or a movie to someone's work or a piece of news.",
-        "examples": [
-          "You did a terrific job on the presentation — the client loved it.",
-          "We had a terrific time in San Diego last weekend."
-        ],
-        "forms": [
-          "terrifically"
-        ],
-        "history": "源自拉丁语 terrificus（令人恐惧的），由 terrere（使惊吓）加 -ficus 构成，最初在英语里只表示『可怕的』；19 世纪末起在口语里反转出『极好的』义项，是典型的语义反转词，和 awful 的命运正好相反。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Terrific' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "terrific 和 terrible 长得像亲戚：一个吓人到极点、一个好到极点——记住『极端家族』里 terrific 是夸人的那个。",
-        "pronunciation": {
-          "fastIpa": "təˈrɪfɪk",
-          "notes": "重音在第二音节；词尾 -fic 读 /fɪk/，别读成『菲克』的重读长音。",
-          "slowIpa": "tə ˈrɪ fɪk"
-        },
-        "register": {
-          "explanation": "日常口语和非正式书面语都常用，语气热情；正式报告中可用 excellent 替代。",
-          "level": "日常口语"
-        },
-        "sense": "Excellent; wonderful — a strong, enthusiastic word of praise for things, experiences, and performances.",
-        "synonyms": [
-          "excellent",
-          "fantastic",
-          "great"
-        ],
-        "usageNotes": "terrific 只用赞美义时别和 terrifying 混：terrifying 永远是『吓人的』；terrific 修饰消息时要注意语境，a terrific storm 仍可指可怕的暴风雨。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "使恐惧、使害怕",
-            "pos": "verb",
-            "word": "terrify"
+            "term": "terrific",
+            "chinese": "极好的；了不起的",
+            "ipa": "/təˈrɪfɪk/",
+            "originalMeaning": "Extremely good, enjoyable, or impressive. Informal to neutral; used for news, results, performances, and how someone looks or feels. Literally it once meant causing terror.",
+            "synonyms": [
+              "great",
+              "excellent",
+              "fantastic",
+              "wonderful",
+              "superb"
+            ],
+            "antonyms": [
+              "terrible",
+              "awful",
+              "dreadful"
+            ],
+            "examples": [
+              "You did a terrific job on the budget presentation this morning.",
+              "We found a terrific little taco place two blocks from the hotel."
+            ],
+            "historicalEvolution": "Borrowed in the 1660s from Latin terrificus, \"causing terror,\" from terrere, \"to frighten.\" By the late 1800s it had become an intensifier meaning \"very great, severe,\" and in the 1930s it shifted to its main modern sense of \"excellent,\" a path also taken by awesome and tremendous."
           },
           {
-            "chinese": "惊恐的",
-            "pos": "adjective",
-            "word": "terrified"
+            "term": "feel terrific",
+            "chinese": "感觉好极了",
+            "ipa": "/ˌfil təˈrɪfɪk/",
+            "originalMeaning": "To feel extremely well, healthy, or happy, physically or emotionally. A common everyday answer to \"How are you feeling?\"",
+            "synonyms": [
+              "feel great",
+              "feel fantastic",
+              "feel wonderful"
+            ],
+            "antonyms": [
+              "feel awful",
+              "feel terrible",
+              "feel lousy"
+            ],
+            "examples": [
+              "After a full night's sleep and a long run, I feel terrific.",
+              "The doctor asked how I was doing after the surgery, and I told her I felt terrific."
+            ],
+            "historicalEvolution": "A natural combination of feel plus the 20th-century praise sense of terrific; it became a stock reply to questions about health and mood in mid-1900s American speech."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/tə.ˈrɪ.fɪk/",
+          "fastIpa": "/tɚˈrɪfɪk/",
+          "carefulSpeakerGuide": "Three syllables: tuh-RIF-ic, stress on the second. The first vowel is a weak schwa, not a full \"tea\" or \"ter.\" Make the r a real American r with the tongue pulled back, not a tap or an l. Both i's are short, as in \"if.\" Finish with a clearly released k.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a quick schwa, often colored by the following r: /tɚ/.",
+            "The final /k/ links to a following vowel: \"terrific idea\" sounds like /təˈrɪfɪˌkaɪˈdiə/."
+          ],
+          "intonationAndChunking": "Stress falls on RIF. In \"That's terRIFic!\" the main pitch peak lands on RIF and falls; in \"a terrific JOB\" the noun takes the final stress, and RIF gets a smaller secondary rise.",
+          "keyDifference": "Keep the first syllable tiny and put all the weight on RIF; saying TER-ri-fic with first-syllable stress sounds foreign."
+        },
+        "grammar": {
+          "structure": "Adjective (non-gradable in meaning, but often used with intensifiers like \"absolutely\")",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "terrific",
+              "explanation": "Used before a noun (a terrific idea) or after a linking verb (That's terrific; You look terrific). Because it already means \"extremely good,\" Americans pair it with absolutely or just rather than very. Adverb: terrifically. Do not confuse it with terrifying or terrible, which are negative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a bright modern office: a middle-aged manager smiling broadly and giving an enthusiastic thumbs-up to a young colleague who has just finished presenting at a whiteboard, coworkers clapping in the soft background, natural window light. No text, letters, logos or captions anywhere; not an illustration, not a 3D render.",
+        "naturalSpeechIpa": "/tɚˈrɪfɪk/"
       },
       "chinese": "极好的",
       "id": "01",
       "image": "vocab/expressing-praise/01.webp",
-      "ipa": "təˈrɪfɪk",
+      "ipa": "/tɚˈrɪfɪk/",
       "word": "terrific"
     },
     {
       "analysis": {
+        "translation": "令人惊叹的；太棒了；了不起的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — amazing is one of the most frequent praise words in present-day American English, used for food, people, experiences and results; it is shared with British English but especially heavy in American speech and social media.",
           "evidence": [
-            "美国人日常夸赞的高频词，如 That looks amazing",
-            "社交媒体和广告文案中的常用赞美词"
-          ],
-          "explanation": "美英完全通用，是两地共同的默认赞美词。",
-          "status": "shared"
+            "Ubiquitous in casual American speech and reviews: \"The food was amazing.\"",
+            "So overused that in careful writing it can sound gushing; editors often swap it for a more specific word.",
+            "Keeps its older sense of \"causing surprise\" in patterns like \"It's amazing how fast kids learn.\"",
+            "Works for both people and things, and as a one-word reply: \"Amazing!\""
+          ]
         },
-        "antonyms": [
-          "ordinary",
-          "unremarkable",
-          "dull"
-        ],
-        "confusables": [
-          "amusing",
-          "amazed"
-        ],
-        "definition": "Extremely impressive or surprising; used for people, experiences, results, and things that go far beyond what you expected.",
-        "examples": [
-          "The view from the top of the mountain was amazing.",
-          "She's an amazing cook — everything she makes tastes great."
-        ],
-        "forms": [
-          "amazingly"
-        ],
-        "history": "源自古英语 amasian（使迷惑、使惊呆），本义是『让人愣住』；amazing 把这种『愣住』的感觉用在了正面的惊叹上，18 世纪后逐渐固定为赞美词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Amazing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "amazing 里藏着 maze（迷宫）：好到让你像走进迷宫一样愣住回不过神——惊叹就是这种感觉。",
-        "pronunciation": {
-          "fastIpa": "əˈmeɪzɪŋ",
-          "notes": "重音在第二音节；-zing 读 /zɪŋ/，别读成拼音式的发音。",
-          "slowIpa": "ə ˈmeɪ zɪŋ"
-        },
-        "register": {
-          "explanation": "美式日常口语里使用频率最高的赞美词之一，语气真诚直接，任何非正式场合都合适。",
-          "level": "日常口语"
-        },
-        "sense": "Causing great surprise and admiration; so good or impressive that it almost takes your breath away.",
-        "synonyms": [
-          "astonishing",
-          "incredible",
-          "wonderful"
-        ],
-        "usageNotes": "⚠️ 海报把 amazing 的中文 gloss 误写成『太凉人了』，应为『太惊人了/令人惊叹的』，本卡已订正。amazing 修饰人或物都可以；对人说 You look amazing 是非常地道的夸奖。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "使惊叹",
-            "pos": "verb",
-            "word": "amaze"
+            "term": "amazing",
+            "chinese": "令人惊叹的；太棒了",
+            "ipa": "/əˈmeɪzɪŋ/",
+            "originalMeaning": "Causing great surprise or wonder; in everyday use, extremely good or impressive. Very common and informal in praise, sometimes overused.",
+            "synonyms": [
+              "incredible",
+              "astonishing",
+              "wonderful",
+              "fantastic",
+              "awesome"
+            ],
+            "antonyms": [
+              "ordinary",
+              "unremarkable",
+              "disappointing"
+            ],
+            "examples": [
+              "My grandmother makes an amazing peach cobbler every Fourth of July.",
+              "Our new nurse has been amazing with the kids on the ward."
+            ],
+            "historicalEvolution": "From the verb amaze, Old English amasian, \"to stupefy, bewilder,\" related to maze. Early amazing (1500s) meant bewildering or alarming; the sense \"wonderful, causing admiring surprise\" grew from the 1700s and became the dominant casual praise use in the late 20th century."
           },
           {
-            "chinese": "惊叹、惊愕",
-            "pos": "noun",
-            "word": "amazement"
-          },
-          {
-            "chinese": "感到惊叹的",
-            "pos": "adjective",
-            "word": "amazed"
+            "term": "it's amazing how",
+            "chinese": "真不可思议……竟然……",
+            "ipa": "/ɪts əˈmeɪzɪŋ ˈhaʊ/",
+            "originalMeaning": "A fixed frame for expressing surprise at a fact: \"It's amazing how (much/fast/quickly) + clause.\" Here amazing keeps its \"surprising\" sense rather than meaning \"excellent.\"",
+            "synonyms": [
+              "it's incredible how",
+              "it's remarkable how",
+              "it's crazy how"
+            ],
+            "antonyms": [
+              "it's no surprise that",
+              "of course"
+            ],
+            "examples": [
+              "It's amazing how much cleaner the apartment feels after we got rid of the old couch.",
+              "It's amazing how quickly a toddler picks up new words."
+            ],
+            "historicalEvolution": "Built on amazing's original sense of causing surprise; the anticipatory-it pattern with a wh-clause has been standard in English since the 1800s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈmeɪ.zɪŋ/",
+          "fastIpa": "/əˈmeɪzɪn/",
+          "carefulSpeakerGuide": "Three syllables: uh-MAY-zing, stress on MAY. Start with a weak schwa, not a full \"ah.\" The middle sound is a voiced z, not s. MAY is a gliding diphthong, ay. End with ng made at the back of the mouth, with no added g or k.",
+          "fastSpeechFeatures": [
+            "The opening schwa is very short and often blends into a preceding word: \"so amazing\" /soʊəˈmeɪzɪŋ/.",
+            "In very casual speech the ending can be /ɪn/: amazin'."
+          ],
+          "intonationAndChunking": "As an exclamation, \"aMAzing!\" carries a high fall on MAY, often stretched for emphasis. In \"an amazing VIEW,\" the noun gets the final stress.",
+          "keyDifference": "Voice the z clearly; an s makes it sound like \"a-macing.\""
+        },
+        "grammar": {
+          "structure": "Adjective (participial adjective from the verb amaze)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "amazing",
+              "explanation": "The -ing form describes what causes the feeling (an amazing trip); the -ed form describes the person who feels it (I was amazed). A common learner error is \"I am amazing by the view\" for \"I am amazed by the view.\" Adverb: amazingly (amazingly good)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-medium shot at a sunny backyard picnic table: a young woman takes her first bite of a homemade dessert and reacts with wide eyes and an open-mouthed delighted smile while a friend watches proudly, warm late-afternoon light. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/əˈmeɪzɪn/"
       },
       "chinese": "令人惊叹的",
       "id": "02",
       "image": "vocab/expressing-praise/02.webp",
-      "ipa": "əˈmeɪzɪŋ",
+      "ipa": "/əˈmeɪzɪn/",
       "word": "amazing"
     },
     {
       "analysis": {
+        "translation": "太棒了；极好的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — awesome as an all-purpose word for \"great\" is strongly associated with American speech, especially among younger and middle-aged speakers; it is casual and would be out of place in formal writing.",
           "evidence": [
-            "Awesome! 是美国人脱口而出的赞美感叹",
-            "源自美国冲浪与滑板青年文化的俚语用法"
-          ],
-          "explanation": "赞美义是地道的美式用法：20 世纪 80 年代从美国青年俚语扩散到全世界，如今是美式口语的招牌词。",
-          "status": "american"
+            "A stereotypically American reply: \"Awesome, thanks!\" closes countless service conversations and texts.",
+            "The slang sense spread from 1980s American youth culture (surfer and Valley Girl speech) and is now everyday casual usage.",
+            "In formal or literary writing it can still mean \"inspiring awe,\" as in \"the awesome power of the ocean.\"",
+            "Too casual for a job reference or academic review, where excellent or outstanding fits better."
+          ]
         },
-        "antonyms": [
-          "awful",
-          "terrible",
-          "lame"
-        ],
-        "confusables": [
-          "awful",
-          "awe"
-        ],
-        "definition": "Originally 'inspiring awe'; in everyday American English it simply means excellent or impressive and is used for almost anything positive.",
-        "examples": [
-          "Awesome! I can't believe you got the tickets.",
-          "The concert last night was totally awesome."
-        ],
-        "forms": [
-          "awesomely"
-        ],
-        "history": "由 awe（敬畏）加后缀 -some 构成，16 世纪末出现时指『令人敬畏的』；20 世纪 80 年代在美国青年俚语（冲浪、滑板文化）里被彻底口语化，变成万能赞美词，是美式英语向外输出的代表词之一。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Awesome' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "awesome 和 awful 是 awe 的一对反义后代：一个『敬畏到叫好』、一个『敬畏到发抖』——记住 awe 这个根，两个词一起拿下。",
-        "pronunciation": {
-          "fastIpa": "ˈɔsəm",
-          "notes": "只有两个音节；美式发音里 aw 读 /ɔ/，部分美国人读 /ɑ/，两种都正常。",
-          "slowIpa": "ˈɔ səm"
-        },
-        "register": {
-          "explanation": "美式口语的标志性赞美词，语气随意亲切；正式写作中应换用 impressive 或 excellent。",
-          "level": "日常口语"
-        },
-        "sense": "Extremely good or impressive; in casual American speech, the all-purpose word for 'great!'",
-        "synonyms": [
-          "amazing",
-          "great",
-          "fantastic"
-        ],
-        "usageNotes": "单独成句 Awesome! 是最典型的美式回应；但语气偏随意，长辈或正式场合面前夸人建议用 wonderful 或 impressive 更稳妥。本词在《老外口头禅》主题中同义复用本条内容。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "敬畏、惊叹",
-            "pos": "noun",
-            "word": "awe"
-          },
-          {
-            "chinese": "糟糕的；可怕的",
-            "pos": "adjective",
-            "word": "awful"
+            "term": "awesome",
+            "chinese": "太棒了；极好的",
+            "ipa": "/ˈɔsəm/",
+            "originalMeaning": "Extremely good, cool, or enjoyable; also a casual way to say \"great, thanks.\" Informal and very American. Its older formal sense is \"inspiring awe, overwhelmingly impressive or frightening.\"",
+            "synonyms": [
+              "great",
+              "amazing",
+              "fantastic",
+              "cool",
+              "excellent"
+            ],
+            "antonyms": [
+              "lame",
+              "terrible",
+              "awful"
+            ],
+            "examples": [
+              "The concert last night was awesome; they played for almost three hours.",
+              "\"I already picked up the groceries.\" \"Awesome, that saves me a trip.\""
+            ],
+            "historicalEvolution": "Formed in the 1590s from awe plus -some, meaning \"full of awe\" and soon \"inspiring awe or dread.\" The slang sense \"excellent\" took hold in American youth speech around 1980 and has since become the default casual praise word in the US."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɔ.səm/",
+          "fastIpa": "/ˈɑsəm/",
+          "carefulSpeakerGuide": "Two syllables: AW-sum, stress on the first. The first vowel is an open aw (many Americans say it like the a in \"father\"). There is no w sound and no l. The second syllable is a weak schwa plus a firmly closed m, with lips together.",
+          "fastSpeechFeatures": [
+            "Many Americans with the cot-caught merger say the first vowel as /ɑ/, so it sounds like \"AH-sum.\"",
+            "The schwa in the second syllable is very short, making it sound almost like \"AWS-m.\""
+          ],
+          "intonationAndChunking": "As a reply, \"AWEsome!\" uses a high fall on the first syllable, often stretched; a light, quick \"awesome\" with a small rise sounds like a casual \"okay, thanks.\"",
+          "keyDifference": "Close the lips on the final m; ending in n or dropping the m sounds like \"awesun.\""
+        },
+        "grammar": {
+          "structure": "Adjective; also used alone as an interjection",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "awesome",
+              "explanation": "Used before a noun (an awesome weekend), after a linking verb (That sounds awesome), or alone as a reply (Awesome!). Adverb: awesomely (rare). Comparatives exist in speech (more awesome), but most speakers prefer \"so awesome\" or \"totally awesome.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a skate park on a sunny afternoon: a teenage skateboarder lands a jump while two friends on the edge cheer with raised arms and big grins, natural bright daylight, slight motion in the board. No text, letters, logos or captions; no illustration, animation or render.",
+        "naturalSpeechIpa": "/ˈɑsəm/"
       },
       "chinese": "太棒了",
       "id": "03",
       "image": "vocab/expressing-praise/03.webp",
-      "ipa": "ˈɔsəm",
+      "ipa": "/ˈɑsəm/",
       "word": "awesome"
     },
     {
       "analysis": {
+        "translation": "极好的；一流的；卓越的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — superb is natural in American English, but it belongs to a slightly polished register: restaurant and wine reviews, sports commentary, and formal praise rather than casual chat.",
           "evidence": [
-            "美国餐厅与酒店评论里的高频褒义词",
-            "美式发音中 -erb 读儿化的 /ɝb/"
-          ],
-          "explanation": "美英通用；海报给的 IPA 是英式读法，本卡按美式读法 suˈpɝb 收录（带 r 音、儿化元音 ɝ）。",
-          "status": "shared"
+            "Typical in reviews and commentary: \"superb service,\" \"a superb catch,\" \"superb acting.\"",
+            "Rarely used as a one-word reply in casual American conversation, where great or awesome is more usual.",
+            "Signals quality and skill rather than excitement; it sounds measured and educated.",
+            "Used the same way in British English."
+          ]
         },
-        "antonyms": [
-          "poor",
-          "inferior",
-          "substandard"
+        "terms": [
+          {
+            "term": "superb",
+            "chinese": "极好的；一流的",
+            "ipa": "/sʊˈpɝb/",
+            "originalMeaning": "Of the highest quality; excellent and done with great skill. Neutral to formal; common in reviews of food, performances, and craftsmanship.",
+            "synonyms": [
+              "excellent",
+              "outstanding",
+              "first-rate",
+              "exquisite",
+              "superlative"
+            ],
+            "antonyms": [
+              "poor",
+              "mediocre",
+              "inferior"
+            ],
+            "examples": [
+              "The steak was cooked to a superb medium-rare.",
+              "The shortstop made a superb diving catch to end the inning."
+            ],
+            "historicalEvolution": "Borrowed in the 1540s from Latin superbus, \"proud, haughty, splendid,\" perhaps from super, \"above.\" It first described things grand or majestic in appearance; by the 1700s it meant simply \"of the highest quality.\""
+          }
         ],
-        "confusables": [
-          "super",
-          "supreme"
-        ],
-        "definition": "Of extremely high quality; splendid and first-rate, used for things done or made exceptionally well.",
-        "examples": [
-          "The hotel offered superb service from check-in to checkout.",
-          "He gave a superb performance in the final game."
-        ],
-        "forms": [
-          "superbly"
-        ],
-        "history": "源自拉丁语 superbus（高傲的、华美的），由 super（在……之上）派生；进入英语后褒义固定为『品质在众者之上』，傲气褪去，只剩『顶级』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Superb' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "superb = super（超级）再加一档：超级之上还有一级，就是『顶级好』——比 super 还讲究的夸法。",
         "pronunciation": {
-          "fastIpa": "suˈpɝb",
-          "notes": "重音在第二音节；美式读法里 erb 是一个儿化音 /ɝ/，不要按英式读成不带 r 的长音。",
-          "slowIpa": "su ˈpɝb"
+          "slowIpa": "/sʊ.ˈpɝb/",
+          "fastIpa": "/səˈpɝb/",
+          "carefulSpeakerGuide": "Two syllables: suh-PURB, stress on the second. The first syllable is short and light. The stressed vowel is the r-colored ur of \"bird,\" with the tongue bunched and no separate vowel before the r. End with a voiced b, lips closed; do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces toward schwa: /səˈpɝb/.",
+            "The final /b/ is often unreleased before a consonant: \"superb food\" /səˈpɝb̚ ˈfud/."
+          ],
+          "intonationAndChunking": "Stress PURB. In \"a superb PERformance,\" the noun takes the main stress and PURB a secondary rise; alone, \"suPERB\" falls sharply on the second syllable.",
+          "keyDifference": "Stress the second syllable; SU-perb with first-syllable stress sounds like \"super.\""
         },
-        "register": {
-          "explanation": "语气比 awesome 正式一档，评论、测评和商务语境里常见，口语里用会显得略带文采。",
-          "level": "中性"
+        "grammar": {
+          "structure": "Adjective (absolute in meaning)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "superb",
+              "explanation": "Used before nouns (a superb meal) and after linking verbs (The view was superb). Because it already means \"the best quality,\" it rarely takes very or a comparative; absolutely superb or truly superb is the natural emphasis. Adverb: superbly (superbly played)."
+            }
+          ]
         },
-        "sense": "Excellent of the highest quality; first-class, whether it's food, service, skill, or a performance.",
-        "synonyms": [
-          "excellent",
-          "outstanding",
-          "first-rate"
-        ],
-        "usageNotes": "superb 常修饰品质类名词：superb service / a superb meal / superb skills；夸人整体时说 She is superb at her job 比单说人更自然。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo, close-up in an upscale restaurant: a chef carefully places the final garnish on a beautifully plated dish while a diner in soft focus nods with an appreciative smile, warm low ambient lighting, shallow depth of field. No text, letters, logos or captions; not an illustration or 3D render.",
+        "naturalSpeechIpa": "/səˈpɝb/"
       },
       "chinese": "极好的",
       "id": "04",
       "image": "vocab/expressing-praise/04.webp",
-      "ipa": "suˈpɝb",
+      "ipa": "/səˈpɝb/",
       "word": "superb"
     },
     {
       "analysis": {
+        "translation": "才华横溢的；聪明绝顶的；出色的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans use brilliant for exceptional intelligence or talent (a brilliant surgeon, a brilliant idea) and for very bright light or color, but not as the casual British exclamation \"Brilliant!\" meaning \"great, thanks.\"",
           "evidence": [
-            "美国职场评价中夸专业能力的高频词，如 a brilliant engineer",
-            "海报 gloss 才华横溢的正是这一共有义项"
-          ],
-          "explanation": "形容才华、表现时美英完全通用；本卡收的是『才华横溢』这一两地共有的核心义。",
-          "status": "shared"
+            "American praise use centers on minds and skill: \"a brilliant scientist,\" \"a brilliant move.\"",
+            "The one-word reply \"Brilliant!\" for \"great\" or \"cheers\" is heard by Americans as British.",
+            "Also literal in both varieties: \"brilliant sunshine,\" \"brilliant blue.\"",
+            "For casual American enthusiasm, awesome or great replaces the British exclamation."
+          ]
         },
-        "antonyms": [
-          "dull",
-          "mediocre",
-          "dim"
-        ],
-        "confusables": [
-          "bright",
-          "shiny"
-        ],
-        "definition": "Showing exceptional intelligence, talent, or skill; by extension, excellent or impressive in a way that stands out.",
-        "examples": [
-          "She's a brilliant engineer — she solved the bug in ten minutes.",
-          "The pianist gave a brilliant performance last night."
-        ],
-        "forms": [
-          "brilliantly"
-        ],
-        "history": "源自法语 brillant（闪耀的），再上溯意大利语 brillare（闪光）；本义是『像宝石一样发光』，19 世纪起引申为『才华发光』，是『聪明』的经典隐喻词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Brilliant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "brilliant 的本义是『闪闪发光』：才华横溢的人就像宝石一样会发光——光越亮，人越出色。",
-        "pronunciation": {
-          "fastIpa": "ˈbrɪliənt",
-          "notes": "三音节，重音在第一音节；中间 li 轻读，别把每个音节都读重。",
-          "slowIpa": "ˈbrɪ li ənt"
-        },
-        "register": {
-          "explanation": "夸才华时美英通用；注意英国人单独说 Brilliant! 常等于『太好了』，美国人这样用较少，更多是实指才华出众。",
-          "level": "中性"
-        },
-        "sense": "Extremely intelligent or skillful; also used more generally for something outstandingly good.",
-        "synonyms": [
-          "gifted",
-          "exceptional",
-          "outstanding"
-        ],
-        "usageNotes": "在美国夸点子可以说 That's a brilliant idea!；但对美国人单说 Brilliant! 作感叹时不如 Awesome!/Great! 自然，那更像英式口头禅。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "才华；光辉",
-            "pos": "noun",
-            "word": "brilliance"
+            "term": "brilliant",
+            "chinese": "才华横溢的；绝妙的",
+            "ipa": "/ˈbrɪljənt/",
+            "originalMeaning": "Exceptionally intelligent, talented, or skillful; of an idea or move, very clever and effective. Literally, shining very brightly. In American use it is admiring but not slangy.",
+            "synonyms": [
+              "gifted",
+              "talented",
+              "ingenious",
+              "exceptional",
+              "clever"
+            ],
+            "antonyms": [
+              "dull",
+              "stupid",
+              "mediocre"
+            ],
+            "examples": [
+              "She's a brilliant engineer who can explain anything to a five-year-old.",
+              "Hiring a food truck for the office party was a brilliant move."
+            ],
+            "historicalEvolution": "Borrowed in the 1680s from French brillant, \"shining,\" present participle of briller, \"to shine,\" perhaps from Italian brillare. The literal sense of sparkling light extended to dazzling talent or intellect in the 1700s; the casual \"great!\" sense is a later, mainly British development."
+          },
+          {
+            "term": "brilliant idea",
+            "chinese": "绝妙的主意",
+            "ipa": "/ˌbrɪljənt aɪˈdiə/",
+            "originalMeaning": "A very clever, original, effective idea. Can be sarcastic in context (\"Whose brilliant idea was this?\") when the idea went badly.",
+            "synonyms": [
+              "great idea",
+              "stroke of genius",
+              "inspired idea"
+            ],
+            "antonyms": [
+              "terrible idea",
+              "bad idea"
+            ],
+            "examples": [
+              "Bringing a portable charger on the hike turned out to be a brilliant idea.",
+              "Okay, whose brilliant idea was it to schedule the meeting at 7 a.m. on a Monday?"
+            ],
+            "historicalEvolution": "A natural collocation from the 18th-century intellectual sense of brilliant; its sarcastic use developed in modern informal speech."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈbrɪl.jənt/",
+          "fastIpa": "/ˈbrɪljən(t)/",
+          "carefulSpeakerGuide": "Two syllables in normal speech: BRIL-yunt, stress on the first. The i is short, as in \"bill.\" The double l is a single light l followed by a y sound, not \"bri-li-ant\" with three full syllables. Keep the r clear right after the b; do not insert a vowel between b and r.",
+          "fastSpeechFeatures": [
+            "The final /t/ after n is often weak or unreleased: brillian(t).",
+            "The /lj/ cluster makes the l sound light and slightly palatal."
+          ],
+          "intonationAndChunking": "Stress BRIL. In \"a brilliant iDEA,\" idea carries the final stress; in sarcastic \"BRILliant,\" the first syllable is drawn out with a flat or falling tone.",
+          "keyDifference": "Say it in two syllables, BRIL-yunt; three equal syllables sound unnatural."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "brilliant",
+              "explanation": "Used for people (a brilliant lawyer), ideas and actions (a brilliant plan), and light or color (brilliant sunlight). Gradable: quite brilliant, absolutely brilliant. Noun: brilliance; adverb: brilliantly. Also a noun in jewelry: a brilliant is a diamond with a particular cut."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a university lab: a young scientist stands at a glass board covered in diagrams, explaining a solution with an animated gesture while two older colleagues lean in, visibly impressed, cool natural daylight from tall windows. No legible text, letters, logos or captions anywhere; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈbrɪljən(t)/"
       },
       "chinese": "才华横溢的",
       "id": "05",
       "image": "vocab/expressing-praise/05.webp",
-      "ipa": "ˈbrɪliənt",
+      "ipa": "/ˈbrɪljən(t)/",
       "word": "brilliant"
     },
     {
       "analysis": {
+        "translation": "令人惊艳的；极美的；惊人的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — stunning is standard American English for striking beauty (a stunning view, you look stunning) and for shocking results (a stunning upset); it is common in speech, news and real-estate language alike.",
           "evidence": [
-            "美国旅游与摄影语境里夸景色的高频词，如 a stunning view",
-            "红毯与时尚报道中夸造型的常用词"
-          ],
-          "explanation": "美英通用，是美国人夸景色和外貌时的常用升级词。",
-          "status": "shared"
+            "A go-to compliment on appearance: \"You look stunning in that dress.\"",
+            "Stock real-estate and travel phrasing: \"stunning ocean views.\"",
+            "Headline use for shocking events: \"a stunning upset,\" \"a stunning reversal.\"",
+            "Slightly more elegant than gorgeous; still natural in casual speech."
+          ]
         },
-        "antonyms": [
-          "plain",
-          "unimpressive",
-          "ordinary"
-        ],
-        "confusables": [
-          "stunned",
-          "stunting"
-        ],
-        "definition": "So beautiful, impressive, or surprising that it has a powerful effect on you; often used for views, looks, and results.",
-        "examples": [
-          "The bride looked stunning in her dress.",
-          "We watched a stunning sunset over the Pacific."
-        ],
-        "forms": [
-          "stunningly"
-        ],
-        "history": "源自动词 stun（击晕、震住，来自古法语 estoner，再上溯拉丁语 ex + tonare『雷击』）；stunning 字面是『美到把人震住』，19 世纪起固定为赞美词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Stunning' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "stun 是『震晕』：stunning 就是美到把人当场震住——先想雷击般的冲击感，再记这个词。",
-        "pronunciation": {
-          "fastIpa": "ˈstʌnɪŋ",
-          "notes": "重音在第一音节；u 读短音 /ʌ/，整体接近『斯达宁』的连读。",
-          "slowIpa": "ˈstʌ nɪŋ"
-        },
-        "register": {
-          "explanation": "日常口语常用，尤其夸外貌、景色、照片时；语气比 beautiful 更强、更有冲击力。",
-          "level": "日常口语"
-        },
-        "sense": "Extremely impressive or beautiful, in a way that momentarily stops you in your tracks.",
-        "synonyms": [
-          "breathtaking",
-          "gorgeous",
-          "striking"
-        ],
-        "usageNotes": "stunning 多用于外貌、景色、效果这类『视觉冲击』对象；夸人能力时用 brilliant/outstanding 更贴切。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "使震惊；使目瞪口呆",
-            "pos": "verb",
-            "word": "stun"
-          },
-          {
-            "chinese": "目瞪口呆的",
-            "pos": "adjective",
-            "word": "stunned"
+            "term": "stunning",
+            "chinese": "令人惊艳的；极美的",
+            "ipa": "/ˈstʌnɪŋ/",
+            "originalMeaning": "Extremely beautiful or impressive, so that it briefly leaves you speechless; also, very surprising or shocking. Literally, making someone dazed, as by a blow.",
+            "synonyms": [
+              "gorgeous",
+              "breathtaking",
+              "striking",
+              "spectacular",
+              "dazzling"
+            ],
+            "antonyms": [
+              "plain",
+              "unattractive",
+              "dull"
+            ],
+            "examples": [
+              "The cabin has stunning views of the lake from every window.",
+              "You look stunning; that color is perfect on you."
+            ],
+            "historicalEvolution": "From the verb stun, Middle English stonen, from Old French estoner, \"to daze, stupefy\" (the same source as astonish). Stunning meant literally dazing in the 1600s; the figurative \"strikingly beautiful or impressive\" sense developed in the 1800s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈstʌ.nɪŋ/",
+          "fastIpa": "/ˈstʌnɪn/",
+          "carefulSpeakerGuide": "Two syllables: STUN-ing, stress on the first. The st cluster has no vowel between s and t, and the t is unaspirated after s. The vowel is the short u of \"cup.\" End with a back ng; do not add g or k.",
+          "fastSpeechFeatures": [
+            "After s, the /t/ is unaspirated, so it sounds close to \"sdun.\"",
+            "Casual speech may end in /ɪn/: stunnin'."
+          ],
+          "intonationAndChunking": "Stress STUN. In \"absolutely STUNning,\" the peak lands on STUN with a long fall; in \"stunning VIEWS,\" the noun takes the final stress.",
+          "keyDifference": "Do not insert a vowel before or inside st: say STUN, not \"suh-tun\" or \"es-tun.\""
+        },
+        "grammar": {
+          "structure": "Adjective (participial adjective from the verb stun)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "stunning",
+              "explanation": "The -ing form describes what causes the effect (a stunning dress); stunned describes the person affected (We were stunned by the news). Usually not used with very; use absolutely or truly. Adverb: stunningly (stunningly beautiful)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot at golden hour: a couple stands on a mountain overlook, the woman with her hand over her mouth in awe as they look out at a sweeping valley and lake glowing in warm sunset light, seen from slightly behind and to the side. No text, letters, logos or captions; no illustration, animation or render.",
+        "naturalSpeechIpa": "/ˈstʌnɪn/"
       },
       "chinese": "令人惊艳的",
       "id": "06",
       "image": "vocab/expressing-praise/06.webp",
-      "ipa": "ˈstʌnɪŋ",
+      "ipa": "/ˈstʌnɪn/",
       "word": "stunning"
     },
     {
       "analysis": {
+        "translation": "优秀的；极好的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — excellent is the safest, most widely acceptable praise word in American English, natural in report cards, performance reviews, customer service and everyday speech (\"Excellent!\").",
           "evidence": [
-            "美国学校成绩与绩效评价的常用词",
-            "客服与商务邮件里的标准褒义词，如 Excellent work"
-          ],
-          "explanation": "美英完全通用，是学校、职场评价体系里的标准用词。",
-          "status": "shared"
+            "Standard evaluation term: \"excellent condition,\" \"excellent credit,\" \"Overall rating: Excellent.\"",
+            "Works in formal writing where awesome or amazing would sound too casual.",
+            "Also a spoken reply showing approval: \"Excellent, let's get started.\"",
+            "Identical in British usage."
+          ]
         },
-        "antonyms": [
-          "poor",
-          "terrible",
-          "subpar"
-        ],
-        "confusables": [
-          "excel"
-        ],
-        "definition": "Of very high quality or merit; used in both formal evaluations and everyday speech to say something is really good.",
-        "examples": [
-          "Excellent work — this is exactly what we needed.",
-          "The restaurant has excellent reviews online."
-        ],
-        "forms": [
-          "excellently"
-        ],
-        "history": "源自拉丁语 excellere（超越、突出），由 ex-（出）加 cellere（升起）构成；字面就是『高出众人一头』，15 世纪进入英语后一直是标准的褒义词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Excellent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "excel（胜过别人）加 -ent：优秀就是『比别人高出一截』的状态——记住 excel 这个动词，形容词自然就会了。",
-        "pronunciation": {
-          "fastIpa": "ˈɛksələnt",
-          "notes": "重音在第一音节；中间音节弱化成 /ə/，三音节别拖长。",
-          "slowIpa": "ˈɛk sə lənt"
-        },
-        "register": {
-          "explanation": "最稳妥的万能赞美词：正式评价、邮件、口语都合适，没有任何语域风险。",
-          "level": "中性"
-        },
-        "sense": "Extremely good; of the highest quality or standard — the safe, all-purpose formal praise word.",
-        "synonyms": [
-          "outstanding",
-          "superb",
-          "first-class"
-        ],
-        "usageNotes": "单独成句 Excellent! 在美国口语里也自然，常用于回应好消息；写邮件夸人时 Excellent work 比 Awesome work 更正式。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "擅长；胜过",
-            "pos": "verb",
-            "word": "excel"
-          },
-          {
-            "chinese": "卓越",
-            "pos": "noun",
-            "word": "excellence"
+            "term": "excellent",
+            "chinese": "优秀的；极好的",
+            "ipa": "/ˈɛksələnt/",
+            "originalMeaning": "Extremely good; of very high quality, standard, or merit. Neutral register, suitable for both formal evaluation and conversation.",
+            "synonyms": [
+              "outstanding",
+              "superb",
+              "first-rate",
+              "exceptional",
+              "great"
+            ],
+            "antonyms": [
+              "poor",
+              "bad",
+              "inferior"
+            ],
+            "examples": [
+              "The used car was in excellent condition, with only 30,000 miles on it.",
+              "\"I finished the report early.\" \"Excellent, then we can send it out today.\""
+            ],
+            "historicalEvolution": "From Old French excellent, from Latin excellens, present participle of excellere, \"to rise above, surpass.\" In Middle English (1300s) it meant superior or eminent, even in a bad way; the plain \"very good\" meaning became standard by the 1600s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛk.sə.lənt/",
+          "fastIpa": "/ˈɛksələn(t)/",
+          "carefulSpeakerGuide": "Three syllables: EX-uh-lunt, stress on the first. The first vowel is short e as in \"bed,\" not ee. The x is ks. Both later vowels are weak schwas. Keep the l light and the final nt short.",
+          "fastSpeechFeatures": [
+            "The middle vowels are reduced schwas, so the word sounds compact: /ˈɛksələnt/.",
+            "Final /t/ is often unreleased or dropped before a consonant: \"excellen(t) work.\""
+          ],
+          "intonationAndChunking": "Stress EX. As a reply, \"EXcellent\" often has a slow, satisfied fall across the word; in \"excellent conDItion,\" the noun takes the final stress.",
+          "keyDifference": "Reduce the second and third syllables; giving them full vowels (ex-SEL-lent) moves the stress and sounds wrong."
+        },
+        "grammar": {
+          "structure": "Adjective (absolute in meaning)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "excellent",
+              "explanation": "Before nouns (an excellent teacher) and after linking verbs (Her English is excellent). Often followed by at or in for skills (excellent at math, excellent in her field). Very excellent is avoided; say truly or absolutely excellent. Family: excel (verb), excellence (noun), excellently (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a high-school classroom: a teacher hands back a graded paper to a smiling student, both looking pleased, other students at desks in soft focus, natural daylight through windows; the paper's marks are not legible. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈɛksələn(t)/"
       },
       "chinese": "优秀的",
       "id": "07",
       "image": "vocab/expressing-praise/07.webp",
-      "ipa": "ˈɛksələnt",
+      "ipa": "/ˈɛksələn(t)/",
       "word": "excellent"
     },
     {
       "analysis": {
+        "translation": "壮丽的；极好的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes, but carefully — Americans understand splendid and use it for grand, impressive things (a splendid view, a splendid ballroom), while \"Splendid!\" as a reply for \"great\" sounds old-fashioned or British; most Americans would say great or wonderful.",
           "evidence": [
-            "美国旅行写作中描写建筑与景色的常用词",
-            "美式英语词典标注为通用词，无英式专有标记"
-          ],
-          "explanation": "美英通用，但日常口语频率都不高；在美国更多出现在书面描写里，本卡按共有词收录。",
-          "status": "shared"
+            "Natural in descriptive, slightly literary writing: \"splendid architecture,\" \"in splendid condition.\"",
+            "As casual praise (\"That's splendid!\") it strikes many Americans as quaint, upper-class or British.",
+            "Survives in fixed phrases such as \"splendid isolation.\"",
+            "Everyday American equivalents: great, wonderful, terrific."
+          ]
         },
-        "antonyms": [
-          "dismal",
-          "poor",
-          "shabby"
-        ],
-        "confusables": [
-          "splendor"
-        ],
-        "definition": "Very impressive in appearance or quality; splendid adds a touch of grandeur and formality to praise.",
-        "examples": [
-          "The palace is a splendid example of 18th-century architecture.",
-          "We spent a splendid afternoon in the botanical garden."
-        ],
-        "forms": [
-          "splendidly"
-        ],
-        "history": "源自拉丁语 splendidus（光辉的），来自 splendere（发光、闪耀）；本义『亮闪闪』，引申为『辉煌、出色』，是带古典气息的赞美词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Splendid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "splendid 和 splendor（辉煌）是一家：脑子里先浮现一座金光闪闪的宫殿，splendid 的『辉煌感』就记住了。",
-        "pronunciation": {
-          "fastIpa": "ˈsplɛndɪd",
-          "notes": "重音在第一音节；开头 spl- 三个辅音要连贯，别在中间加元音。",
-          "slowIpa": "ˈsplɛn dɪd"
-        },
-        "register": {
-          "explanation": "语气偏正式、略带古典色彩；美国日常口语里用得不多，多见于描写建筑、景色和较正式的叙述。",
-          "level": "正式"
-        },
-        "sense": "Magnificent and impressive, especially in appearance; also a somewhat old-fashioned word for 'excellent'.",
-        "synonyms": [
-          "magnificent",
-          "glorious",
-          "superb"
-        ],
-        "usageNotes": "美国人日常夸人夸事很少用 splendid（会显得有点老派），但描写建筑、庆典、景色时它非常贴切；口语赞美优先用 amazing/excellent。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "辉煌；壮丽",
-            "pos": "noun",
-            "word": "splendor"
+            "term": "splendid",
+            "chinese": "壮丽的；极好的",
+            "ipa": "/ˈsplɛndɪd/",
+            "originalMeaning": "Magnificent and impressive, especially in appearance or display; also, simply excellent. Somewhat formal or old-fashioned in casual American speech.",
+            "synonyms": [
+              "magnificent",
+              "grand",
+              "glorious",
+              "excellent",
+              "wonderful"
+            ],
+            "antonyms": [
+              "shabby",
+              "plain",
+              "dismal"
+            ],
+            "examples": [
+              "The old hotel's lobby has a splendid marble staircase.",
+              "We had splendid weather for the whole week at the lake."
+            ],
+            "historicalEvolution": "Borrowed in the 1620s from Latin splendidus, \"bright, shining, magnificent,\" from splendere, \"to shine.\" It first described brilliance and grandeur of display; the weakened sense \"very good\" arose in the 1600s and became a hallmark of genteel British speech."
+          },
+          {
+            "term": "splendid isolation",
+            "chinese": "光荣孤立；独处一隅",
+            "ipa": "/ˌsplɛndɪd ˌaɪsəˈleɪʃən/",
+            "originalMeaning": "Being apart from others, often by choice and with some comfort or pride. Originally a 19th-century term for Britain's policy of avoiding alliances; now used playfully for anyone or anything pleasantly cut off.",
+            "synonyms": [
+              "seclusion",
+              "solitude",
+              "self-imposed isolation"
+            ],
+            "antonyms": [
+              "togetherness",
+              "involvement",
+              "alliance"
+            ],
+            "examples": [
+              "He spent the summer in splendid isolation at a cabin with no Wi-Fi.",
+              "The old farmhouse sits in splendid isolation at the end of a three-mile dirt road."
+            ],
+            "historicalEvolution": "Popularized in the 1890s to describe British foreign policy under Lord Salisbury, which avoided permanent alliances with other powers. The phrase was soon applied ironically or lightly to people and places that stand alone."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsplɛn.dɪd/",
+          "fastIpa": "/ˈsplɛndəd/",
+          "carefulSpeakerGuide": "Two syllables: SPLEN-did, stress on the first. The spl cluster has no vowel inside it, and the p is unaspirated after s. The e is short as in \"bed.\" Keep both d's voiced; the final d is light but present.",
+          "fastSpeechFeatures": [
+            "The second vowel often reduces to schwa: /ˈsplɛndəd/.",
+            "The final /d/ is often unreleased before a consonant: \"splendi(d) view.\""
+          ],
+          "intonationAndChunking": "Stress SPLEN. In \"a splendid VIEW,\" the noun gets the final stress; in \"splendid isoLAtion,\" the main stress is on LA.",
+          "keyDifference": "Keep spl together as one cluster; no vowel before s and none between p and l."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "splendid",
+              "explanation": "Used before nouns (a splendid palace) and after linking verbs (The garden looks splendid). Family: splendor (American spelling; British splendour), splendidly (splendidly dressed). In casual American speech it often signals humor or mock formality."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide interior shot of a grand historic hotel ballroom: crystal chandeliers, gilded moldings and a sweeping marble staircase, a few elegantly dressed guests pausing to look up in admiration, warm golden light. No text, letters, logos or captions; not an illustration or 3D render.",
+        "naturalSpeechIpa": "/ˈsplɛndəd/"
       },
       "chinese": "辉煌的",
       "id": "08",
       "image": "vocab/expressing-praise/08.webp",
-      "ipa": "ˈsplɛndɪd",
+      "ipa": "/ˈsplɛndəd/",
       "word": "splendid"
     },
     {
       "analysis": {
+        "translation": "极好的；太棒了",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — fantastic is a high-frequency American praise word, natural as an adjective (a fantastic weekend) and as an enthusiastic one-word reply (\"Fantastic!\"); it is slightly less slangy than awesome.",
           "evidence": [
-            "美国日常对话中回应好消息的高频词，如 That's fantastic!",
-            "商务邮件里也常见的积极评价词"
-          ],
-          "explanation": "美英通用，是美国人回应好消息时的常用词。",
-          "status": "shared"
+            "Common reaction to news or plans: \"That's fantastic!\"",
+            "Fits both personal and work contexts: \"fantastic job,\" \"fantastic results.\"",
+            "The older sense \"based on fantasy, imaginary\" survives in phrases like \"fantastic creatures\" and \"fantastic claims.\"",
+            "Equally common in British English."
+          ]
         },
-        "antonyms": [
-          "awful",
-          "dreadful",
-          "lousy"
-        ],
-        "confusables": [
-          "fantasy",
-          "fanciful"
-        ],
-        "definition": "Very good or impressive; in conversation it works as an all-round praise word for news, plans, and results.",
-        "examples": [
-          "That's fantastic news — congratulations!",
-          "The team did a fantastic job this quarter."
-        ],
-        "forms": [
-          "fantastically"
-        ],
-        "history": "源自希腊语 phantastikos（想象的），经拉丁语和法语进入英语，本义『只存在于想象中的』；因为『好得像幻想一样』，20 世纪固定为赞美词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fantastic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "fantastic 和 fantasy 同根：好到像幻想成真——记住『梦想级的好』，就是 fantastic。",
-        "pronunciation": {
-          "fastIpa": "fænˈtæstɪk",
-          "notes": "重音在第二音节；美式口语里中间的 t 有时弱化，听感接近 fan-TAS-tik。",
-          "slowIpa": "fæn ˈtæs tɪk"
-        },
-        "register": {
-          "explanation": "日常口语高频赞美词，语气热情；单独成句 Fantastic! 回应好消息非常自然。",
-          "level": "日常口语"
-        },
-        "sense": "Extremely good; also, as a standalone reply, an enthusiastic 'that's great!'",
-        "synonyms": [
-          "terrific",
-          "amazing",
-          "wonderful"
-        ],
-        "usageNotes": "fantastic 还有『奇异的、异想天开的』旧义，读文学作品时要注意；日常对话中默认是赞美义。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "幻想；奇幻",
-            "pos": "noun",
-            "word": "fantasy"
+            "term": "fantastic",
+            "chinese": "极好的；太棒了",
+            "ipa": "/fænˈtæstɪk/",
+            "originalMeaning": "Extremely good or enjoyable. Informal to neutral. Its earlier and still-used sense is \"imaginary, wildly strange, or unbelievable,\" as in fantasy.",
+            "synonyms": [
+              "great",
+              "terrific",
+              "wonderful",
+              "amazing",
+              "superb"
+            ],
+            "antonyms": [
+              "awful",
+              "terrible",
+              "dreadful"
+            ],
+            "examples": [
+              "We had a fantastic time at your wedding; the band was great.",
+              "\"I got the apartment!\" \"Fantastic! When do you move in?\""
+            ],
+            "historicalEvolution": "From Old French fantastique, via Late Latin from Greek phantastikos, \"able to create mental images,\" related to phantasia, \"imagination.\" For centuries it meant imaginary or bizarre; the casual sense \"excellent\" spread from the 1930s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/fæn.ˈtæs.tɪk/",
+          "fastIpa": "/fənˈtæstɪk/",
+          "carefulSpeakerGuide": "Three syllables: fan-TAS-tic, stress on the second. Use the wide American a of \"cat\" in TAS. Start with f, lips touching the lower lip lightly, not p or h. The t in TAS is aspirated; the t after s in -tic is softer.",
+          "fastSpeechFeatures": [
+            "The first syllable often reduces to /fən/ in quick speech.",
+            "The final /k/ links to a following vowel: \"fantastic idea\" /fænˈtæstɪˌkaɪˈdiə/."
+          ],
+          "intonationAndChunking": "Stress TAS. As a reply, \"fanTAStic!\" has a high, stretched fall on TAS; in \"a fantastic WEEKend,\" the noun carries the final stress.",
+          "keyDifference": "Use the open American \"cat\" vowel in TAS; a narrow \"tes\" sounds non-native."
+        },
+        "grammar": {
+          "structure": "Adjective; also used alone as an interjection",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "fantastic",
+              "explanation": "Before nouns (a fantastic meal), after linking verbs (You look fantastic), or alone as a reply. Since it means \"extremely good,\" Americans intensify with absolutely or just rather than very. Adverb: fantastically (fantastically rich)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a cozy apartment kitchen: a young man holding a phone to his ear jumps with joy as he hears good news, while his roommate turns from the stove with a surprised grin, warm evening light. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/fənˈtæstɪk/"
       },
       "chinese": "极好的",
       "id": "09",
       "image": "vocab/expressing-praise/09.webp",
-      "ipa": "fænˈtæstɪk",
+      "ipa": "/fənˈtæstɪk/",
       "word": "fantastic"
     },
     {
       "analysis": {
+        "translation": "壮观的；惊人的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — spectacular is standard American English for things that are dramatic and impressive to see, such as views, fireworks, plays in sports, or failures; it is common in speech, news and advertising.",
           "evidence": [
-            "美国国家公园与旅游语境夸景色的高频词",
-            "体育解说中夸表现的常用词，如 a spectacular catch"
-          ],
-          "explanation": "美英通用；海报 IPA 把中间误写成双 t，本卡已按标准美式读法订正。",
-          "status": "shared"
+            "Typical with visual nouns: \"spectacular views,\" \"a spectacular fireworks show.\"",
+            "Sports commentary: \"a spectacular catch.\"",
+            "Can be ironic with failure: \"It was a spectacular failure,\" \"fail spectacularly.\"",
+            "Also a noun in American show business: \"a holiday spectacular.\""
+          ]
         },
-        "antonyms": [
-          "dull",
-          "underwhelming",
-          "ordinary"
-        ],
-        "confusables": [
-          "spectacle",
-          "speculative"
-        ],
-        "definition": "Extremely impressive or visually striking, especially something you watch — a view, a show, a performance, or an event.",
-        "examples": [
-          "The fireworks show was spectacular.",
-          "The trail offers spectacular views of the canyon."
-        ],
-        "forms": [
-          "spectacularly"
-        ],
-        "history": "源自拉丁语 spectaculum（公开表演、景观），来自 spectare（观看）；字面就是『值得看的大场面』，壮观的重点在『看』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Spectacular' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "spectacular 里藏着 spectator（观众）：能让全场观众都瞪大眼睛的场面，就是壮观。",
-        "pronunciation": {
-          "fastIpa": "spɛkˈtækjəlɚ",
-          "notes": "重音在第二音节；词尾 -lar 美式读儿化的 /lɚ/。",
-          "slowIpa": "spɛk ˈtæ kjə lɚ"
-        },
-        "register": {
-          "explanation": "口语书面都通用，尤其用于景色、演出、体育表现等『看得见的大场面』。",
-          "level": "中性"
-        },
-        "sense": "Very impressive and dramatic to watch; grand in scale or effect.",
-        "synonyms": [
-          "breathtaking",
-          "stunning",
-          "dramatic"
-        ],
-        "usageNotes": "spectacular 强调『视觉与场面』，也可以作名词指大型演出（a holiday spectacular）；夸抽象成果时用 outstanding 更合适。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "壮观场面；奇观",
-            "pos": "noun",
-            "word": "spectacle"
-          },
-          {
-            "chinese": "观众",
-            "pos": "noun",
-            "word": "spectator"
+            "term": "spectacular",
+            "chinese": "壮观的；惊人的",
+            "ipa": "/spɛkˈtækjəlɚ/",
+            "originalMeaning": "Very impressive and dramatic to look at; striking in scale, beauty, or effect. Also used for dramatic success or, ironically, dramatic failure.",
+            "synonyms": [
+              "breathtaking",
+              "dramatic",
+              "impressive",
+              "stunning",
+              "magnificent"
+            ],
+            "antonyms": [
+              "unimpressive",
+              "ordinary",
+              "lackluster"
+            ],
+            "examples": [
+              "We watched a spectacular thunderstorm roll across the plains from the porch.",
+              "The new restaurant was a spectacular failure and closed after three months."
+            ],
+            "historicalEvolution": "Formed in the 1680s from Latin spectaculum, \"a public show, sight,\" from spectare, \"to watch,\" plus -ar. It first meant \"relating to a show\"; the sense \"strikingly impressive\" became common in the 1800s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/spɛk.ˈtæ.kjə.lɚ/",
+          "fastIpa": "/spəkˈtækjəlɚ/",
+          "carefulSpeakerGuide": "Four syllables: spek-TAK-yuh-ler, stress on the second. TAK uses the open \"cat\" vowel. The -cu- is k plus y plus schwa, not \"koo.\" End with an r-colored schwa, ler, with the tongue pulled back; do not say \"la.\"",
+          "fastSpeechFeatures": [
+            "The first syllable reduces: /spək/.",
+            "The ending -ular is fully reduced: /jəlɚ/."
+          ],
+          "intonationAndChunking": "Stress TAK. In \"absolutely specTACular,\" the peak is on TAK; in \"a spectacular VIEW,\" the noun takes the final stress.",
+          "keyDifference": "Finish with an American r-colored -ler, not a British-style \"-luh\" or a full \"lar.\""
+        },
+        "grammar": {
+          "structure": "Adjective (gradable); also a countable noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "spectacular",
+              "explanation": "Before nouns (a spectacular sunset) and after linking verbs (The show was spectacular). Adverb: spectacularly, often with succeed or fail. As a countable noun it names a lavish show: a Christmas spectacular. Related noun: spectacle."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot at night over a riverfront: a huge fireworks display bursts in gold and red above the water while a crowd on the bank watches in silhouette, some pointing up, natural low-light exposure with reflections on the river. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/spəkˈtækjəlɚ/"
       },
       "chinese": "壮观的",
       "id": "10",
       "image": "vocab/expressing-praise/10.webp",
-      "ipa": "spɛkˈtækjəlɚ",
+      "ipa": "/spəkˈtækjəlɚ/",
       "word": "spectacular"
     },
     {
       "analysis": {
+        "translation": "极好的；绝妙的；光彩照人的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — fabulous is natural in American English, especially for looks, style, parties and deals; it carries a glamorous, playful, sometimes theatrical tone that makes it more expressive than great.",
           "evidence": [
-            "美国时尚与生活方式语境的高频赞美词",
-            "口语缩略形 fab 是美式日常说法"
-          ],
-          "explanation": "美英通用；美国口语里常缩短成 fab（口语俚语）夸东西好。",
-          "status": "shared"
+            "Common in fashion and lifestyle talk: \"You look fabulous!\"",
+            "Playful or camp in tone in some communities; the clipped form \"fab\" is informal.",
+            "Also a marketing word: \"fabulous prizes,\" \"fabulous deals.\"",
+            "The literal sense \"from fables, legendary\" is rare and literary today."
+          ]
         },
-        "antonyms": [
-          "dreadful",
-          "horrible",
-          "plain"
-        ],
-        "confusables": [
-          "fabled",
-          "famous"
-        ],
-        "definition": "Extremely good, especially in a glamorous or impressive way; used for looks, events, deals, and experiences.",
-        "examples": [
-          "You look fabulous in that jacket.",
-          "We found a fabulous little bakery near the hotel."
-        ],
-        "forms": [
-          "fabulously"
-        ],
-        "history": "源自拉丁语 fabulosus（寓言中的、传说般的），来自 fabula（故事、寓言）；本义『只在传说里才有』，引申为『好得不像真的、绝妙的』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fabulous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "fabulous 来自 fable（寓言）：好到像寓言里才有的东西——『传说级的好』就是绝妙。",
-        "pronunciation": {
-          "fastIpa": "ˈfæbjələs",
-          "notes": "重音在第一音节；中间 bjə 连读，别读成四个音节。",
-          "slowIpa": "ˈfæ bjə ləs"
-        },
-        "register": {
-          "explanation": "日常口语常用，带一点时尚、华丽的语感；夸穿搭、造型、派对时尤其贴切。",
-          "level": "日常口语"
-        },
-        "sense": "Extraordinary and wonderful, often with a glamorous, stylish flair.",
-        "synonyms": [
-          "marvelous",
-          "fantastic",
-          "glamorous"
-        ],
-        "usageNotes": "fabulous 的语感偏『华丽、时尚』，夸技术方案时不如 excellent/brilliant 贴切；夸造型、活动、旅行体验时最自然。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "寓言",
-            "pos": "noun",
-            "word": "fable"
+            "term": "fabulous",
+            "chinese": "极好的；绝妙的",
+            "ipa": "/ˈfæbjələs/",
+            "originalMeaning": "Extremely good or pleasing, often in a glamorous, stylish way. Informal and expressive. Literally, belonging to fables or legends; hence also \"extraordinary\" (fabulous wealth).",
+            "synonyms": [
+              "fantastic",
+              "wonderful",
+              "marvelous",
+              "glamorous",
+              "terrific"
+            ],
+            "antonyms": [
+              "dreadful",
+              "drab",
+              "ordinary"
+            ],
+            "examples": [
+              "You look fabulous; did you get a new haircut?",
+              "We found a fabulous deal on a beach rental for the last week of August."
+            ],
+            "historicalEvolution": "From Latin fabulosus, \"celebrated in fable,\" from fabula, \"story.\" From the 1400s it meant \"mythical\" and then \"astonishing, incredible\" (fabulous wealth); the casual \"wonderful\" sense spread in the 1950s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfæ.bjə.ləs/",
+          "fastIpa": "/ˈfæbjələs/",
+          "carefulSpeakerGuide": "Three syllables: FAB-yuh-lus, stress on the first. Use the open \"cat\" vowel in FAB. The -bu- is b plus y plus schwa, not \"boo.\" The last two syllables are weak. End on a clear s.",
+          "fastSpeechFeatures": [
+            "The middle and final vowels reduce to schwa, making the word quick and light.",
+            "The ending can link to a vowel: \"fabulous idea\" /ˈfæbjələsaɪˈdiə/."
+          ],
+          "intonationAndChunking": "Stress FAB. In the exclamation \"You look FAbulous!\" the first syllable is often stretched with a high fall for theatrical effect.",
+          "keyDifference": "Put a y-glide after the b, FAB-yuh-lus; saying \"fa-boo-lous\" sounds off."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "fabulous",
+              "explanation": "Before nouns (a fabulous party) and after linking verbs (She looks fabulous). Adverb: fabulously, often with rich or wealthy (fabulously wealthy). Clipped informal form: fab."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a stylish boutique: a woman steps out of a fitting room in an elegant red dress and her friend reacts with hands clasped and a delighted smile, soft warm boutique lighting and a mirror in the background. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈfæbjələs/"
       },
       "chinese": "绝妙的",
       "id": "11",
       "image": "vocab/expressing-praise/11.webp",
-      "ipa": "ˈfæbjələs",
+      "ipa": "/ˈfæbjələs/",
       "word": "fabulous"
     },
     {
       "analysis": {
+        "translation": "极好的；精彩绝伦的；轰动的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — sensational is natural in American English in two uses: enthusiastic praise (\"The food was sensational\") and, in media talk, news that is exaggerated to excite (sensational headlines), which is often negative.",
           "evidence": [
-            "美国体育报道夸表现的常用词，如 a sensational debut",
-            "娱乐新闻里形容轰动事件的常用词"
-          ],
-          "explanation": "美英通用，美国体育与娱乐报道里夸表现的高频词。",
-          "status": "shared"
+            "Praise use is common for food, performances and singers: \"a sensational voice.\"",
+            "In journalism it often criticizes: \"sensational coverage\" means hyped and shocking.",
+            "Related noun sensationalism is a standard media-criticism term in the US.",
+            "Praise sense is a bit more showy and old-fashioned than amazing."
+          ]
         },
-        "antonyms": [
-          "unremarkable",
-          "dull",
-          "ordinary"
-        ],
-        "confusables": [
-          "sensitive",
-          "sensible"
-        ],
-        "definition": "Very impressive or exciting, often with a sense of public buzz; also used for news that causes a stir.",
-        "examples": [
-          "The young singer gave a sensational performance.",
-          "The team pulled off a sensational comeback in the last minute."
-        ],
-        "forms": [
-          "sensationally"
-        ],
-        "history": "源自拉丁语 sensus（感觉），经 sensation（感觉；轰动事件）派生；19 世纪新闻业兴起后，sensational 先形容『耸人听闻的新闻』，后引申出正面的『轰动、出色』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sensational' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "sensational 的核心是 sensation（轰动）：好到让全场都『有感觉』、成为话题，就是轰动级的好。",
-        "pronunciation": {
-          "fastIpa": "sɛnˈseɪʃənəl",
-          "notes": "重音在第二音节；-tion 读 /ʃən/，不要逐字硬读。",
-          "slowIpa": "sɛn ˈseɪ ʃə nəl"
-        },
-        "register": {
-          "explanation": "口语书面通用；要注意它在新闻语境里可带贬义（耸人听闻），夸表现时则是明确的褒义。",
-          "level": "中性"
-        },
-        "sense": "Causing great excitement and interest; outstanding in a way that grabs everyone's attention.",
-        "synonyms": [
-          "spectacular",
-          "phenomenal",
-          "stunning"
-        ],
-        "usageNotes": "sensational headlines 通常指『耸人听闻的标题』（贬义）；夸人表现时要放在 performance/debut 这类词旁边，褒义才明确。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "轰动；感觉",
-            "pos": "noun",
-            "word": "sensation"
-          },
-          {
-            "chinese": "感觉；意义",
-            "pos": "noun",
-            "word": "sense"
+            "term": "sensational",
+            "chinese": "极好的；轰动的",
+            "ipa": "/sɛnˈseɪʃənəl/",
+            "originalMeaning": "Extremely good or exciting; outstanding in a way that causes a strong reaction. Also, of news, presented to shock or excite rather than inform.",
+            "synonyms": [
+              "spectacular",
+              "superb",
+              "thrilling",
+              "phenomenal",
+              "stunning"
+            ],
+            "antonyms": [
+              "mediocre",
+              "dull",
+              "unremarkable"
+            ],
+            "examples": [
+              "The lead singer has a sensational voice; the whole room went quiet.",
+              "The tabloids ran sensational headlines about the celebrity divorce."
+            ],
+            "historicalEvolution": "From sensation, \"feeling, excitement,\" from Medieval Latin sensatio, ultimately from Latin sensus, \"feeling.\" In the 1840s sensational meant \"relating to sensation\" and soon \"aiming to excite\" (sensational novels); the praise sense \"excellent\" spread in the 20th century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/sɛn.ˈseɪ.ʃə.nəl/",
+          "fastIpa": "/sənˈseɪʃnəl/",
+          "carefulSpeakerGuide": "Four syllables: sen-SAY-shuh-nul, stress on the second. The -tion is sh, not s or t. SAY is a gliding ay. End with a dark l after a weak schwa, with the tongue back.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /sən/.",
+            "The -tional ending often compresses to /ʃnəl/, nearly three syllables in all.",
+            "The final l is dark: /ɫ/."
+          ],
+          "intonationAndChunking": "Stress SAY. In \"absolutely senSAtional,\" the peak lands on SAY; in \"sensational HEADlines,\" the noun takes the final stress.",
+          "keyDifference": "Say the middle as sh, sen-SAY-shun-ul; avoid a hissing s or a clear t."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sensational",
+              "explanation": "Before nouns (a sensational performance, sensational claims) and after linking verbs (The dessert was sensational). The noun sensation also praises people: \"She was an overnight sensation.\" Related: sensationally, sensationalism, sensationalize."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium-wide shot in a jazz club: a female singer belts a high note into a vintage microphone under a warm spotlight while the audience at small tables watches spellbound, some mid-applause, moody natural stage lighting. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/sənˈseɪʃnəl/"
       },
       "chinese": "轰动的",
       "id": "12",
       "image": "vocab/expressing-praise/12.webp",
-      "ipa": "sɛnˈseɪʃənəl",
+      "ipa": "/sənˈseɪʃnəl/",
       "word": "sensational"
     },
     {
       "analysis": {
+        "translation": "非常漂亮的；极美的；宜人的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — gorgeous is very common in American speech for beautiful people, places, colors, food and weather (\"It's gorgeous out\"); it is warm and informal, more emotional than beautiful.",
           "evidence": [
-            "美国日常口语夸天气的高频说法，如 a gorgeous day",
-            "时尚与生活语境里夸外貌的常用词"
-          ],
-          "explanation": "美英通用；美国人夸天气时说 a gorgeous day 非常典型。",
-          "status": "shared"
+            "Everyday compliments: \"You look gorgeous,\" \"What a gorgeous dress.\"",
+            "Weather talk: \"It's a gorgeous day.\"",
+            "Fixed intensified phrase: \"drop-dead gorgeous.\"",
+            "It does not mean ornate or elaborately decorated; it simply means very beautiful."
+          ]
         },
-        "antonyms": [
-          "ugly",
-          "hideous",
-          "plain"
+        "terms": [
+          {
+            "term": "gorgeous",
+            "chinese": "非常漂亮的；极美的",
+            "ipa": "/ˈɡɔrdʒəs/",
+            "originalMeaning": "Very beautiful or attractive; also very pleasant, especially of weather. Warm, informal, and common for people, places, colors, and things.",
+            "synonyms": [
+              "beautiful",
+              "stunning",
+              "lovely",
+              "striking",
+              "breathtaking"
+            ],
+            "antonyms": [
+              "ugly",
+              "plain",
+              "unattractive"
+            ],
+            "examples": [
+              "It's a gorgeous day, so let's eat lunch outside.",
+              "The bride looked gorgeous walking down the aisle."
+            ],
+            "historicalEvolution": "From Old French gorgias, \"elegant, fashionable, showy,\" of uncertain origin, possibly linked to gorge, \"throat,\" via ornaments worn at the neck. In the 1400s it meant richly colored or splendid; the general \"very beautiful\" sense became dominant later."
+          },
+          {
+            "term": "drop-dead gorgeous",
+            "chinese": "美得惊人的；美艳绝伦的",
+            "ipa": "/ˌdrɑp ˌdɛd ˈɡɔrdʒəs/",
+            "originalMeaning": "Extremely, strikingly attractive, usually of a person. Informal and emphatic; drop-dead is a slang intensifier meaning so impressive that it could make you collapse.",
+            "synonyms": [
+              "stunning",
+              "breathtaking",
+              "knockout"
+            ],
+            "antonyms": [
+              "homely",
+              "plain"
+            ],
+            "examples": [
+              "Her new boyfriend is drop-dead gorgeous, and he's a really nice guy too.",
+              "The beach house is drop-dead gorgeous, with glass walls facing the ocean."
+            ],
+            "historicalEvolution": "Drop-dead as an intensifier (\"stunning enough to make you drop dead\") appears in American slang in the 1960s–70s, and drop-dead gorgeous became a fixed phrase by the 1980s."
+          }
         ],
-        "confusables": [
-          "gorge",
-          "glorious"
-        ],
-        "definition": "Extremely beautiful or pleasant; commonly used for appearance, scenery, colors, and weather.",
-        "examples": [
-          "It's a gorgeous day — let's eat outside.",
-          "She wore a gorgeous blue dress to the gala."
-        ],
-        "forms": [
-          "gorgeously"
-        ],
-        "history": "源自古法语 gorgias（华丽的、时髦的），可能与 gorge（喉咙；华丽的衣领装饰）有关；16 世纪进入英语，词义从『穿戴华丽』扩展为泛指『极美』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Gorgeous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "gorgeous 的画面感是『盛装』：像穿上最华丽的礼服出场一样美——华丽本身就是记忆点。",
         "pronunciation": {
-          "fastIpa": "ˈɡɔrdʒəs",
-          "notes": "美式读法带 r 音 /ɡɔr-/；-geous 读 /dʒəs/，别逐字硬读。",
-          "slowIpa": "ˈɡɔr dʒəs"
+          "slowIpa": "/ˈɡɔr.dʒəs/",
+          "fastIpa": "/ˈɡɔrdʒəs/",
+          "carefulSpeakerGuide": "Two syllables: GOR-jus, stress on the first. The first syllable is or with a strong American r. The middle is a j sound, not g or zh. The second vowel is a short schwa; end with s.",
+          "fastSpeechFeatures": [
+            "The r is strong and links directly into /dʒ/: GOR-jus.",
+            "In \"drop-dead gorgeous,\" the /p/ of drop is often unreleased: /ˈdrɑp̚ ˌdɛd/."
+          ],
+          "intonationAndChunking": "Stress GOR. In \"You look GORgeous!\" the first syllable is often lengthened with a big fall; in \"a gorgeous DAY,\" the noun takes the final stress.",
+          "keyDifference": "Keep the American r in GOR and use a j sound after it; \"go-geous\" without r sounds British or unclear."
         },
-        "register": {
-          "explanation": "日常口语高频词，夸天气、外貌、景色都自然；语气比 beautiful 更热烈。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "gorgeous",
+              "explanation": "Before nouns (a gorgeous sunset) and after linking verbs (The weather is gorgeous). Can address people affectionately in casual speech (\"Hi, gorgeous\"). Adverb: gorgeously (gorgeously decorated). Not used for complicated or ornate in a neutral sense."
+            }
+          ]
         },
-        "sense": "Very beautiful and attractive, often in a rich, striking way — used for people, places, weather, and things.",
-        "synonyms": [
-          "stunning",
-          "beautiful",
-          "lovely"
-        ],
-        "usageNotes": "gorgeous 可以夸男性也可以夸女性（多指整体造型与气质）；美国口语里夸天气、景色时它的出现频率甚至高于 beautiful。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot of a quiet beach at sunset: a woman in a sundress walks barefoot along the waterline, turning to smile at the camera as soft pink and gold light fills the sky and reflects on wet sand. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈɡɔrdʒəs/"
       },
       "chinese": "华丽的",
       "id": "13",
       "image": "vocab/expressing-praise/13.webp",
-      "ipa": "ˈɡɔrdʒəs",
+      "ipa": "/ˈɡɔrdʒəs/",
       "word": "gorgeous"
     },
     {
       "analysis": {
+        "translation": "非凡的；卓越的；引人注目的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — remarkable is standard educated American English, used in speech and writing for achievements, recoveries and qualities that are unusual enough to deserve notice; it sounds measured rather than gushing.",
           "evidence": [
-            "美国绩效与学术评价中夸进步的常用词，如 remarkable progress",
-            "新闻报道中形容成就的标准用词"
-          ],
-          "explanation": "美英通用，是美国职场与学术评价里的常见褒义词。",
-          "status": "shared"
+            "Common in news and speeches: \"a remarkable recovery,\" \"a remarkable achievement.\"",
+            "Adds the idea of surprise or rarity, not only quality.",
+            "Takes a \"for\" phrase in descriptions: \"remarkable for its clarity.\"",
+            "Equally standard in British English."
+          ]
         },
-        "antonyms": [
-          "ordinary",
-          "unremarkable",
-          "average"
-        ],
-        "confusables": [
-          "remark",
-          "marketable"
-        ],
-        "definition": "Unusual, excellent, or significant enough to be noticed and commented on; used for achievements, progress, and qualities.",
-        "examples": [
-          "She made remarkable progress in just three months.",
-          "It's a remarkable achievement for such a young team."
-        ],
-        "forms": [
-          "remarkably"
-        ],
-        "history": "源自法语 remarquer（注意到、标出），由 re- 加 marquer（做标记）构成；字面『值得被标出来』——卓越的东西就是值得被圈出来的东西。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Remarkable' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "remark 是『评论、指出』：remarkable 就是『值得专门指出来评论一番』——好到值得被点名。",
-        "pronunciation": {
-          "fastIpa": "rɪˈmɑrkəbəl",
-          "notes": "重音在第二音节；美式读法中 mar 带 r 音 /mɑr/。",
-          "slowIpa": "rɪ ˈmɑr kə bəl"
-        },
-        "register": {
-          "explanation": "语气稳重，书面和正式口语都合适；夸进步、成就时尤其常用。",
-          "level": "中性"
-        },
-        "sense": "Worthy of notice; unusual or excellent in a way that deserves attention.",
-        "synonyms": [
-          "exceptional",
-          "noteworthy",
-          "extraordinary"
-        ],
-        "usageNotes": "remarkable 语气比 amazing 克制、比 excellent 更强调『不寻常』；写推荐信和评价时是很有分寸感的一个词。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "评论；指出",
-            "pos": "verb",
-            "word": "remark"
+            "term": "remarkable",
+            "chinese": "非凡的；卓越的",
+            "ipa": "/rɪˈmɑrkəbəl/",
+            "originalMeaning": "Unusual or impressive enough to be noticed and talked about; strikingly good or surprising. Neutral to formal register.",
+            "synonyms": [
+              "extraordinary",
+              "exceptional",
+              "striking",
+              "notable",
+              "outstanding"
+            ],
+            "antonyms": [
+              "ordinary",
+              "unremarkable",
+              "commonplace"
+            ],
+            "examples": [
+              "He made a remarkable recovery and was back at work two weeks after the surgery.",
+              "It's remarkable how calm she stays when everything goes wrong."
+            ],
+            "historicalEvolution": "From French remarquable, from remarquer, \"to notice, observe\" (re- plus marquer, \"to mark\"). It entered English around 1600 meaning \"worthy of notice\"; the evaluative sense \"extraordinary, impressive\" grew from that."
           },
           {
-            "chinese": "平平无奇的",
-            "pos": "adjective",
-            "word": "unremarkable"
+            "term": "remarkable for",
+            "chinese": "因……而引人注目",
+            "ipa": "/rɪˈmɑrkəbəl fɚ/",
+            "originalMeaning": "Notable or distinguished because of a particular feature. Pattern: be remarkable for + noun. Neutral to formal.",
+            "synonyms": [
+              "notable for",
+              "noted for",
+              "distinguished by"
+            ],
+            "antonyms": [
+              "unremarkable in"
+            ],
+            "examples": [
+              "The town is remarkable for its well-preserved 19th-century storefronts.",
+              "Her first novel was remarkable for its honest portrayal of immigrant life."
+            ],
+            "historicalEvolution": "A standard prepositional pattern since the 1700s, using for to introduce the reason something stands out."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/rɪ.ˈmɑr.kə.bəl/",
+          "fastIpa": "/rəˈmɑrkəbəl/",
+          "carefulSpeakerGuide": "Four syllables: ri-MAR-kuh-bul, stress on the second. Start with an American r, lips rounded slightly. MAR uses the open a of \"car\" with a full r. The -able ending is weak: kuh-bul, with a dark l.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /rə/.",
+            "The -able ending is reduced, often with a syllabic l: /kəbl̩/."
+          ],
+          "intonationAndChunking": "Stress MAR. In \"a remarkable reCOVery,\" the main stress moves to the noun; in \"It's reMARKable how...,\" MAR carries the focus.",
+          "keyDifference": "Do not stress -able; keep it weak and put the stress firmly on MAR."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "remarkable",
+              "explanation": "Before nouns (a remarkable woman), after linking verbs (Her progress is remarkable), and in \"It is remarkable that/how + clause.\" Takes for with a reason (remarkable for its size). Adverb: remarkably, often an intensifier (remarkably similar). Opposite: unremarkable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a hospital physical-therapy room: an elderly man takes confident steps without a walker while his therapist and adult daughter watch with amazed, emotional smiles, soft natural daylight. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/rəˈmɑrkəbəl/"
       },
       "chinese": "卓越的",
       "id": "14",
       "image": "vocab/expressing-praise/14.webp",
-      "ipa": "rɪˈmɑrkəbəl",
+      "ipa": "/rəˈmɑrkəbəl/",
       "word": "remarkable"
     },
     {
       "analysis": {
+        "translation": "令人印象深刻的；令人钦佩的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — impressive is the standard American word for things that earn admiration through skill, size, quality or achievement, and a safe choice in professional settings (\"Your résumé is impressive\").",
           "evidence": [
-            "美国招聘与面试评价的常用词，如 an impressive candidate",
-            "商务演示后评价方案的常用词"
-          ],
-          "explanation": "美英通用；美国面试、评审语境里的标准褒义词。",
-          "status": "shared"
+            "Common at work and school: \"impressive results,\" \"an impressive résumé.\"",
+            "As a short reply it can be sincere or teasing: \"Impressive!\"",
+            "Collocates with array, list, and record: \"an impressive array of options.\"",
+            "Does not mean \"memorable\" in a neutral sense; it always implies admiration."
+          ]
         },
-        "antonyms": [
-          "unimpressive",
-          "mediocre",
-          "weak"
-        ],
-        "confusables": [
-          "impression",
-          "expressive"
-        ],
-        "definition": "Evoking admiration through quality, scale, or achievement; the standard word for praise in professional contexts.",
-        "examples": [
-          "Her resume is impressive — ten years at top tech companies.",
-          "The new bridge is an impressive piece of engineering."
-        ],
-        "forms": [
-          "impressively"
-        ],
-        "history": "源自动词 impress（压印、盖印），来自拉丁语 imprimere（压入）；impressive 的字面画面是『在心里压出一个印子』——印象深刻就是这么来的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Impressive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "impress 是往心里『压印』：impressive 的东西看过之后会在脑子里留下一个深深的印子。",
-        "pronunciation": {
-          "fastIpa": "ɪmˈprɛsɪv",
-          "notes": "重音在第二音节；开头 im- 读 /ɪm/，别读成长音。",
-          "slowIpa": "ɪm ˈprɛ sɪv"
-        },
-        "register": {
-          "explanation": "职场与正式场合最常用的赞美词之一，语气专业、稳重，几乎不会用错场合。",
-          "level": "中性"
-        },
-        "sense": "Making you admire and respect someone or something because of skill, size, quality, or achievement.",
-        "synonyms": [
-          "remarkable",
-          "outstanding",
-          "formidable"
-        ],
-        "usageNotes": "impressive 后面常接具体对象才有力：an impressive track record / an impressive demo；面试后说 I was very impressed 是地道的回应方式。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "使印象深刻",
-            "pos": "verb",
-            "word": "impress"
+            "term": "impressive",
+            "chinese": "令人印象深刻的；令人钦佩的",
+            "ipa": "/ɪmˈprɛsɪv/",
+            "originalMeaning": "Causing admiration because of skill, size, quality, or achievement. Neutral register, suitable in professional and casual contexts.",
+            "synonyms": [
+              "remarkable",
+              "striking",
+              "admirable",
+              "outstanding",
+              "commanding"
+            ],
+            "antonyms": [
+              "unimpressive",
+              "underwhelming",
+              "mediocre"
+            ],
+            "examples": [
+              "Your sales numbers this quarter are really impressive.",
+              "The new bridge is an impressive piece of engineering."
+            ],
+            "historicalEvolution": "Formed in the 1590s from impress, \"to make a mark, to affect deeply\" (from Latin imprimere, \"to press into\"), plus -ive. It first meant \"able to make a deep impression\"; the sense \"inspiring admiration\" became dominant in the 1800s."
           },
           {
-            "chinese": "印象",
-            "pos": "noun",
-            "word": "impression"
+            "term": "an impressive array of",
+            "chinese": "一系列令人赞叹的",
+            "ipa": "/ən ɪmˈprɛsɪv əˈreɪ əv/",
+            "originalMeaning": "A large, varied, and admirable collection or range of things. Common in reviews, marketing, and news descriptions.",
+            "synonyms": [
+              "a wide range of",
+              "a remarkable selection of",
+              "a host of"
+            ],
+            "antonyms": [
+              "a limited selection of",
+              "a handful of"
+            ],
+            "examples": [
+              "The farmers market has an impressive array of local cheeses.",
+              "She brings an impressive array of skills to the team, from coding to design."
+            ],
+            "historicalEvolution": "Array meant a military line-up in Middle English and later \"an orderly display\"; the collocation with impressive became a standard descriptive phrase in modern journalism and promotional writing."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪm.ˈprɛ.sɪv/",
+          "fastIpa": "/ɪmˈprɛsɪv/",
+          "carefulSpeakerGuide": "Three syllables: im-PRESS-iv, stress on the second. The first syllable is a short i with lips closing for m. PRESS has short e as in \"bed.\" End with a real v, upper teeth on the lower lip and voicing on; not f and not w.",
+          "fastSpeechFeatures": [
+            "The /m/ and /p/ share the same lip closure, so there is no gap between them.",
+            "The final /v/ is often partly devoiced at the end of a phrase but still made with teeth on lip."
+          ],
+          "intonationAndChunking": "Stress PRESS. As a reply, \"imPRESSive\" usually falls; in \"an impressive reSUME,\" the noun takes the final stress.",
+          "keyDifference": "Finish with a voiced v made with the teeth; Chinese speakers often end in f or drop it."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "impressive",
+              "explanation": "Before nouns (an impressive building) and after linking verbs (That's impressive). Gradable: very impressive, most impressive. Family: impress (verb), impressed (the person feeling it: I was impressed by...), impression (noun), impressively (adverb). Common error: \"I was impressive by her talk\" for \"I was impressed by her talk.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a conference room: a hiring manager reviews a candidate's portfolio on a tablet and raises her eyebrows with an approving nod while the young candidate sits across the table smiling nervously, bright natural window light. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ɪmˈprɛsɪv/"
       },
       "chinese": "令人印象深刻的",
       "id": "15",
       "image": "vocab/expressing-praise/15.webp",
-      "ipa": "ɪmˈprɛsɪv",
+      "ipa": "/ɪmˈprɛsɪv/",
       "word": "impressive"
     },
     {
       "analysis": {
+        "translation": "非凡的；惊人的；了不起的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — phenomenal is natural American praise for exceptional talent, growth or results (\"She's a phenomenal athlete,\" \"phenomenal growth\"); it is strong, enthusiastic and common in business and sports talk.",
           "evidence": [
-            "美国商业报道夸增长的常用词，如 phenomenal growth",
-            "体育报道形容天才选手的常用词"
-          ],
-          "explanation": "美英通用；海报 IPA 拼写混乱，本卡已按标准美式读法订正。",
-          "status": "shared"
+            "Frequent in sports and business: \"phenomenal season,\" \"phenomenal growth.\"",
+            "Also casual praise: \"The food was phenomenal.\"",
+            "Its technical philosophical sense, \"relating to phenomena,\" is rare outside academic writing.",
+            "Stronger and more emphatic than impressive."
+          ]
         },
-        "antonyms": [
-          "ordinary",
-          "average",
-          "unexceptional"
-        ],
-        "confusables": [
-          "phenomenon",
-          "nominal"
-        ],
-        "definition": "Extremely successful, impressive, or unusual; used for talent, growth, results, and performances that stand far above normal.",
-        "examples": [
-          "The app saw phenomenal growth in its first year.",
-          "She's a phenomenal athlete — a once-in-a-generation talent."
-        ],
-        "forms": [
-          "phenomenally"
-        ],
-        "history": "源自希腊语 phainomenon（显现之物、现象），经 phenomenon 派生；本义『现象级的』，因为真正的现象级事物罕见，引申为『非凡的』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Phenomenal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "phenomenon 是『现象级事件』：phenomenal 就是好到成为一种现象——罕见，所以非凡。",
-        "pronunciation": {
-          "fastIpa": "fɪˈnɑmɪnəl",
-          "notes": "重音在第二音节；ph 读 /f/；美式读法里 na 读 /nɑ/。",
-          "slowIpa": "fɪ ˈnɑ mɪ nəl"
-        },
-        "register": {
-          "explanation": "口语书面通用，语气较强；美国商业语境里夸增长、业绩时非常常见。",
-          "level": "中性"
-        },
-        "sense": "Extraordinary and remarkable; far beyond the ordinary, especially in talent, success, or growth.",
-        "synonyms": [
-          "exceptional",
-          "extraordinary",
-          "sensational"
-        ],
-        "usageNotes": "phenomenal 语气很强，多用于真正突出的对象（增长、天赋、成功）；日常小事连用会显得夸张，美国人也会用它带一点幽默的夸张感。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "现象；非凡的人或事",
-            "pos": "noun",
-            "word": "phenomenon"
+            "term": "phenomenal",
+            "chinese": "非凡的；惊人的",
+            "ipa": "/fəˈnɑmənəl/",
+            "originalMeaning": "Extraordinarily good, large, or successful; far beyond the ordinary. Enthusiastic and fairly informal. Technically, relating to phenomena that can be perceived by the senses.",
+            "synonyms": [
+              "extraordinary",
+              "exceptional",
+              "outstanding",
+              "remarkable",
+              "incredible"
+            ],
+            "antonyms": [
+              "ordinary",
+              "unexceptional",
+              "mediocre"
+            ],
+            "examples": [
+              "The rookie had a phenomenal season and broke the team's scoring record.",
+              "Demand for the new phone has been phenomenal; stores sold out in a day."
+            ],
+            "historicalEvolution": "Formed in the early 1800s from phenomenon (via Late Latin from Greek phainomenon, \"that which appears\") plus -al. It first meant \"perceptible to the senses\"; the sense \"extraordinary, prodigious\" appeared in the mid-1800s, by analogy with phenomenon meaning a remarkable person or thing."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/fə.ˈnɑ.mə.nəl/",
+          "fastIpa": "/fəˈnɑmənl̩/",
+          "carefulSpeakerGuide": "Four syllables: fuh-NAH-muh-nul, stress on the second. Start with f, not p or h. NAH has the open a of \"father.\" Keep n, m, n distinct: n-AH-m-uh-n. End with a dark l.",
+          "fastSpeechFeatures": [
+            "The ending -nal often becomes a syllabic l: /nl̩/.",
+            "The first syllable is a quick schwa: /fə/."
+          ],
+          "intonationAndChunking": "Stress NAH. In \"absolutely pheNOMenal,\" NAH carries the peak; in \"phenomenal GROWTH,\" the noun takes the final stress.",
+          "keyDifference": "Keep the n-m-n order clear; mixing them into \"phe-nom-i-mal\" is a common slip."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable but usually absolute in force)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "phenomenal",
+              "explanation": "Before nouns (a phenomenal player) and after linking verbs (The response was phenomenal). Adverb: phenomenally (phenomenally successful). Noun: phenomenon, plural phenomena; using phenomena as a singular is a common error."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot in a packed basketball arena: a young player soars for a dunk while the crowd behind the basket leaps to its feet cheering, bright arena lighting with crisp motion. No text, letters, logos, jersey numbers or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/fəˈnɑmənl̩/"
       },
       "chinese": "非凡的",
       "id": "16",
       "image": "vocab/expressing-praise/16.webp",
-      "ipa": "fɪˈnɑmɪnəl",
+      "ipa": "/fəˈnɑmənl̩/",
       "word": "phenomenal"
     },
     {
       "analysis": {
+        "translation": "难以置信的；极好的；惊人的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — incredible is one of the most common American praise words for food, people, experiences and performances, and it still keeps its literal meaning \"hard to believe\" in contexts like \"an incredible story.\"",
           "evidence": [
-            "美国餐厅评论里夸食物的高频词，如 The food was incredible",
-            "日常口语中表达惊叹的常用词"
-          ],
-          "explanation": "美英通用，是美国人夸食物和体验时的常用词。",
-          "status": "shared"
+            "High-frequency casual praise: \"The view was incredible.\"",
+            "Literal use: \"Her excuse was frankly incredible\" means unbelievable, not excellent.",
+            "Adverb incredibly is a very common intensifier: \"incredibly hard.\"",
+            "Often confused by learners with incredulous, which describes a person who doesn't believe."
+          ]
         },
-        "antonyms": [
-          "ordinary",
-          "believable",
-          "unremarkable"
-        ],
-        "confusables": [
-          "incredulous",
-          "credible"
-        ],
-        "definition": "Impossible or very difficult to believe; by extension, extremely good or impressive, for food, stories, prices, and performances.",
-        "examples": [
-          "The food at that tiny restaurant was incredible.",
-          "He told us an incredible story about his trip."
-        ],
-        "forms": [
-          "incredibly"
-        ],
-        "history": "源自拉丁语 incredibilis（难以置信的），由 in-（不）加 credere（相信）构成；字面『信不了』，口语里转成最高级的赞美：好到不敢信。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Incredible' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "in-（不）加 credible（可信的）：incredible 就是『好到让人不敢相信是真的』——不敢信，就是它的记忆点。",
-        "pronunciation": {
-          "fastIpa": "ɪnˈkrɛdəbəl",
-          "notes": "重音在第二音节；-dible 轻读成 /dəbəl/，别逐字读。",
-          "slowIpa": "ɪn ˈkrɛ də bəl"
-        },
-        "register": {
-          "explanation": "日常口语高频词，好坏语境都能用（难以置信的好事或坏事），靠上下文分褒贬。",
-          "level": "日常口语"
-        },
-        "sense": "So good, big, or impressive that it is hard to believe; extremely good.",
-        "synonyms": [
-          "unbelievable",
-          "amazing",
-          "phenomenal"
-        ],
-        "usageNotes": "incredible 本身中性偏褒：incredible news 要看语境；形容人『一脸不信』要用 incredulous，别用错。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "可信的",
-            "pos": "adjective",
-            "word": "credible"
-          },
-          {
-            "chinese": "信用；功劳",
-            "pos": "noun",
-            "word": "credit"
+            "term": "incredible",
+            "chinese": "难以置信的；极好的",
+            "ipa": "/ɪnˈkrɛdəbəl/",
+            "originalMeaning": "Extremely good, large, or impressive; also, literally, impossible or very hard to believe. Very common in informal praise.",
+            "synonyms": [
+              "amazing",
+              "unbelievable",
+              "astonishing",
+              "phenomenal",
+              "extraordinary"
+            ],
+            "antonyms": [
+              "believable",
+              "ordinary",
+              "unimpressive"
+            ],
+            "examples": [
+              "The view from the top of the trail is incredible, so bring your camera.",
+              "She survived three days in the desert, which is an incredible story."
+            ],
+            "historicalEvolution": "From Latin incredibilis, \"not to be believed,\" from in-, \"not,\" plus credibilis, from credere, \"to believe.\" In the 1400s it meant only \"unbelievable\"; the casual sense \"wonderful\" became common in the 20th century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪn.ˈkrɛ.də.bəl/",
+          "fastIpa": "/ɪŋˈkrɛɾəbl̩/",
+          "carefulSpeakerGuide": "Four syllables: in-KRED-uh-bul, stress on the second. KRED has short e as in \"bed\"; do not insert a vowel between k and r. The -ible ending is weak, uh-bul, with a dark l.",
+          "fastSpeechFeatures": [
+            "The /n/ assimilates to /ŋ/ before /k/: \"ing-KRED-ible.\"",
+            "The /d/ between vowels becomes a flap: /ˈkrɛɾəbl̩/.",
+            "The ending is often a syllabic l."
+          ],
+          "intonationAndChunking": "Stress KRED. As an exclamation, \"inCREDible!\" has a high stretched fall on KRED; in \"an incredible STOry,\" the noun takes the final stress.",
+          "keyDifference": "Keep kr together with no vowel, and stress KRED, not the first syllable."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable but usually absolute in force)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "incredible",
+              "explanation": "Before nouns (an incredible meal) and after linking verbs (It was incredible). Adverb incredibly is a frequent intensifier (incredibly kind). Do not confuse with incredulous, \"showing disbelief\" (an incredulous look). Opposite of the literal sense: credible."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot from behind and to the side: two hikers reach a cliff-top viewpoint and stop with arms spread wide as a vast canyon opens below them in bright morning light. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ɪŋˈkrɛɾəbl̩/"
       },
       "chinese": "难以置信的",
       "id": "17",
       "image": "vocab/expressing-praise/17.webp",
-      "ipa": "ɪnˈkrɛdəbəl",
+      "ipa": "/ɪŋˈkrɛɾəbl̩/",
       "word": "incredible"
     },
     {
       "analysis": {
+        "translation": "杰出的；出色的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — outstanding is standard American praise, especially in evaluations and awards (\"Outstanding Student,\" \"outstanding performance\"); Americans also use it constantly in finance for money still owed (an outstanding balance).",
           "evidence": [
-            "美国学校与公司颁奖用语，如 outstanding achievement",
-            "绩效评价里的标准褒义词"
-          ],
-          "explanation": "美英通用；注意它在美国财务语境里还表示『未结清的』，与赞美义靠语境区分。",
-          "status": "shared"
+            "Typical in formal praise and awards: \"Outstanding Achievement Award.\"",
+            "Spoken approval in the military and sports: \"Outstanding!\"",
+            "Banking and billing sense: \"outstanding balance,\" \"outstanding invoices\" means unpaid.",
+            "Also \"unresolved\": \"outstanding issues,\" \"an outstanding warrant.\""
+          ]
         },
-        "antonyms": [
-          "mediocre",
-          "average",
-          "ordinary"
-        ],
-        "confusables": [
-          "upstanding"
-        ],
-        "definition": "Exceptionally good; standing out from others through excellence, used for people, work, and achievements.",
-        "examples": [
-          "She received an award for her outstanding contribution to the team.",
-          "He's an outstanding student in every subject."
-        ],
-        "forms": [
-          "outstandingly"
-        ],
-        "history": "由 out（向外）加 standing（站立）构成，字面『站得比别人靠外、显眼』；17 世纪起引申为『杰出的』，另外还有一个同形义『未偿付的』（outstanding balance）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Outstanding' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "out 加 standing：站在一群人里明显高出一头、被一眼看到的那个，就是 outstanding。",
-        "pronunciation": {
-          "fastIpa": "aʊtˈstændɪŋ",
-          "notes": "重音在第二音节；out 读 /aʊt/，双元音要滑到位。",
-          "slowIpa": "aʊt ˈstæn dɪŋ"
-        },
-        "register": {
-          "explanation": "正式与日常都可用，是评价、颁奖、推荐信里的标准褒义词。",
-          "level": "中性"
-        },
-        "sense": "Clearly better than all the others; excellent in a way that stands out from the group.",
-        "synonyms": [
-          "exceptional",
-          "remarkable",
-          "excellent"
-        ],
-        "usageNotes": "小心双关：outstanding payment/balance 是『未付清的账款』（中性财务词），别把 Your outstanding balance 误读成夸奖。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "地位；声誉",
-            "pos": "noun",
-            "word": "standing"
+            "term": "outstanding",
+            "chinese": "杰出的；出色的",
+            "ipa": "/aʊtˈstændɪŋ/",
+            "originalMeaning": "Exceptionally good; clearly better than others in a group. Neutral to formal; common in evaluations and awards. Literally, standing out or projecting from a surface.",
+            "synonyms": [
+              "excellent",
+              "exceptional",
+              "superb",
+              "distinguished",
+              "first-rate"
+            ],
+            "antonyms": [
+              "mediocre",
+              "average",
+              "unremarkable"
+            ],
+            "examples": [
+              "She received the award for outstanding service to the community.",
+              "The kitchen staff did an outstanding job during the holiday rush."
+            ],
+            "historicalEvolution": "From the verb phrase stand out, \"to project, be prominent,\" with the particle moved in front: outstanding, recorded from the 1600s for things physically projecting. The sense \"conspicuously excellent\" developed in the 1800s, alongside \"remaining unsettled\" for debts."
+          },
+          {
+            "term": "outstanding balance",
+            "chinese": "未付余额；欠款",
+            "ipa": "/ˌaʊtˌstændɪŋ ˈbæləns/",
+            "originalMeaning": "The amount of money still owed on an account, loan, or bill. Standard American banking and billing term; here outstanding means \"not yet paid,\" not \"excellent.\"",
+            "synonyms": [
+              "unpaid balance",
+              "amount due",
+              "balance owed"
+            ],
+            "antonyms": [
+              "paid in full",
+              "zero balance"
+            ],
+            "examples": [
+              "You have an outstanding balance of $82 on your credit card.",
+              "The clinic won't schedule a new appointment until the outstanding balance is paid."
+            ],
+            "historicalEvolution": "Outstanding has meant \"remaining unpaid or unsettled\" since the 1800s, from the image of an item standing out on the books; the phrase is now standard on American statements and bills."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/aʊt.ˈstæn.dɪŋ/",
+          "fastIpa": "/aʊ(t)ˈstændɪŋ/",
+          "carefulSpeakerGuide": "Three syllables: out-STAN-ding, stress on the second when it stands alone. OUT is a gliding ow. STAN uses the open \"cat\" vowel. Before a stressed noun the stress often shifts forward: OUT-standing PERformance.",
+          "fastSpeechFeatures": [
+            "The /t/ of out is unreleased or glottal before /st/: /aʊʔˈstændɪŋ/.",
+            "Stress shift before a stressed noun: \"an OUTstanding JOB.\""
+          ],
+          "intonationAndChunking": "Alone: \"outSTANding!\" with a strong fall on STAN. In a phrase: \"an OUTstanding perFORmance,\" with secondary stress on OUT and the main stress on the noun.",
+          "keyDifference": "Use the wide \"cat\" vowel in STAN; a narrow e sound makes it sound like \"out-stending.\""
+        },
+        "grammar": {
+          "structure": "Adjective (gradable in the praise sense; non-gradable in the \"unpaid\" sense)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "outstanding",
+              "explanation": "Praise sense: before nouns or after linking verbs (an outstanding teacher; Her work is outstanding). Unpaid or unresolved sense: usually before nouns (outstanding debts) or predicative (Two invoices are still outstanding). Adverb: outstandingly. Related phrasal verb: stand out (She really stands out)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a school auditorium: a young teacher walks onto a small stage to receive a glass award from the principal while colleagues in the front rows stand and applaud, warm stage lighting. No text, letters, logos or captions; the award has no engraving visible; not an illustration or render.",
+        "naturalSpeechIpa": "/aʊ(t)ˈstændɪŋ/"
       },
       "chinese": "杰出的",
       "id": "18",
       "image": "vocab/expressing-praise/18.webp",
-      "ipa": "aʊtˈstændɪŋ",
+      "ipa": "/aʊ(t)ˈstændɪŋ/",
       "word": "outstanding"
     },
     {
       "analysis": {
+        "translation": "极好的；令人惊叹的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — marvelous with one l is the American spelling (British marvellous); the word is natural but has a warm, slightly theatrical or old-fashioned ring in casual American speech, where wonderful or amazing is more common.",
           "evidence": [
-            "美国出版物一律拼作 marvelous",
-            "海报用的正是美式拼法 marvelous"
-          ],
-          "explanation": "词本身美英通用，但拼写有别：美式拼 marvelous（一个 l），英式多拼 marvellous（两个 l）；本卡用美式拼写。",
-          "status": "shared"
+            "Spelling: American marvelous, British marvellous.",
+            "Used for experiences, food, weather and performances: \"We had a marvelous time.\"",
+            "Can sound genteel or dramatic in casual talk; amazing is the everyday choice.",
+            "Related noun marvel and verb marvel at are fully current."
+          ]
         },
-        "antonyms": [
-          "dreadful",
-          "awful",
-          "terrible"
-        ],
-        "confusables": [
-          "marvel"
-        ],
-        "definition": "Causing wonder; extremely good or enjoyable, used for experiences, weather, ideas, and results.",
-        "examples": [
-          "We had a marvelous time at the beach house.",
-          "That's a marvelous idea — let's do it."
-        ],
-        "forms": [
-          "marvelously"
-        ],
-        "history": "源自古法语 merveille（奇迹），再上溯拉丁语 mirabilia（奇事）；字面『像奇迹一样』，赞美义就是『好得像奇迹』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Marvelous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "marvel 是『奇迹』（漫威 Marvel 同源）：marvelous 就是『奇迹般的好』——想到超级英雄电影就想起它。",
-        "pronunciation": {
-          "fastIpa": "ˈmɑrvələs",
-          "notes": "重音在第一音节；美式读法带 r 音；三音节中间弱化。",
-          "slowIpa": "ˈmɑr və ləs"
-        },
-        "register": {
-          "explanation": "日常口语常用，语气温暖亲切；在美国的使用频率略低于 wonderful，但完全自然。",
-          "level": "日常口语"
-        },
-        "sense": "Extremely good; wonderful in a way that feels like a small marvel.",
-        "synonyms": [
-          "wonderful",
-          "fantastic",
-          "fabulous"
-        ],
-        "usageNotes": "在美国请写 marvelous（单 l）；看到双 l 的 marvellous 基本是英式文本。语气上 marvelous 比 wonderful 稍带一点惊叹感。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "奇迹；令人惊叹的事物",
-            "pos": "noun",
-            "word": "marvel"
+            "term": "marvelous",
+            "chinese": "极好的；令人惊叹的",
+            "ipa": "/ˈmɑrvələs/",
+            "originalMeaning": "Extremely good or pleasing; causing wonder or admiration. Warm and slightly old-fashioned or theatrical in casual American speech.",
+            "synonyms": [
+              "wonderful",
+              "splendid",
+              "fabulous",
+              "superb",
+              "delightful"
+            ],
+            "antonyms": [
+              "dreadful",
+              "awful",
+              "ordinary"
+            ],
+            "examples": [
+              "We had a marvelous time at the lake house; thanks for inviting us.",
+              "The children's choir did a marvelous job with the holiday concert."
+            ],
+            "historicalEvolution": "From Old French merveillos, from merveille, \"a wonder,\" from Latin mirabilia, \"wonderful things,\" from mirari, \"to wonder at.\" In the 1300s it meant \"astonishing, miraculous\"; the weakened sense \"excellent\" developed by the 1700s."
+          },
+          {
+            "term": "marvel at",
+            "chinese": "对……惊叹",
+            "ipa": "/ˈmɑrvəl æt/",
+            "originalMeaning": "To feel or show great wonder and admiration about something. A slightly literary but common verb pattern.",
+            "synonyms": [
+              "be amazed by",
+              "wonder at",
+              "admire"
+            ],
+            "antonyms": [
+              "shrug off",
+              "be unimpressed by"
+            ],
+            "examples": [
+              "Tourists stood on the bridge, marveling at the size of the waterfall.",
+              "I still marvel at how my mom raised four kids while working two jobs."
+            ],
+            "historicalEvolution": "The verb marvel, from Old French merveiller, has been used with at since Middle English for wondering at something remarkable."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmɑr.və.ləs/",
+          "fastIpa": "/ˈmɑrvləs/",
+          "carefulSpeakerGuide": "Three syllables: MAR-vuh-lus, stress on the first. MAR has the open \"car\" vowel with a strong American r. The v is voiced, with upper teeth on the lower lip, not a w. The last two syllables are weak.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops, making two syllables: /ˈmɑrvləs/.",
+            "The /r/ links straight into /v/ with no break."
+          ],
+          "intonationAndChunking": "Stress MAR. As an exclamation, \"MARvelous!\" often has a long, gliding fall on MAR; in \"a marvelous TIME,\" the noun takes the final stress.",
+          "keyDifference": "Make a true v with teeth on lip; \"mar-wuh-lus\" is a common error."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "marvelous",
+              "explanation": "Before nouns (a marvelous idea) and after linking verbs (The weather was marvelous). Adverb: marvelously. Family: marvel (noun: a marvel of engineering; verb: marvel at). Spell with one l in American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a sunny garden party: an elderly woman in a sun hat raises her teacup and beams at the host, who presents a beautifully arranged dessert table, soft afternoon light filtering through trees. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈmɑrvləs/"
       },
       "chinese": "不可思议的",
       "id": "19",
       "image": "vocab/expressing-praise/19.webp",
-      "ipa": "ˈmɑrvələs",
+      "ipa": "/ˈmɑrvləs/",
       "word": "marvelous"
     },
     {
       "analysis": {
+        "translation": "宏伟的；壮丽的；极好的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — magnificent is natural American English for things grand in size, beauty or quality, such as cathedrals, views, animals and performances; it is a little formal and rarely used for small everyday things.",
           "evidence": [
-            "美国国家公园与地标描写中的常用词",
-            "正式评论中形容建筑与景观的标准用词"
-          ],
-          "explanation": "美英通用，是美国旅行与建筑描写里的标准词。",
-          "status": "shared"
+            "Typical with grand nouns: \"a magnificent cathedral,\" \"a magnificent view.\"",
+            "Praise for performances or achievements: \"a magnificent performance.\"",
+            "Sounds overblown for ordinary items; Americans would not say \"a magnificent sandwich\" except jokingly.",
+            "Same usage in British English."
+          ]
         },
-        "antonyms": [
-          "modest",
-          "humble",
-          "shabby"
-        ],
-        "confusables": [
-          "magnify",
-          "significant"
-        ],
-        "definition": "Extremely beautiful, elaborate, or impressive, especially in size or quality; used for buildings, views, and achievements.",
-        "examples": [
-          "The cathedral is a magnificent building.",
-          "From the summit, the view was simply magnificent."
-        ],
-        "forms": [
-          "magnificently"
-        ],
-        "history": "源自拉丁语 magnificus（伟大的、华美的），由 magnus（大）加 facere（做）构成；字面『成就宏大之作』，词义始终围绕『大而华美』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Magnificent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "magn- 是『大』（magnify 放大同根）：magnificent 就是『大到让人仰望』的美——宏伟先记『大』。",
-        "pronunciation": {
-          "fastIpa": "mæɡˈnɪfɪsənt",
-          "notes": "重音在第二音节；开头 mag- 读 /mæɡ/，g 要发出来，别吞掉。",
-          "slowIpa": "mæɡ ˈnɪ fɪ sənt"
-        },
-        "register": {
-          "explanation": "语气庄重，多用于建筑、景色、成就的描写；日常小事用它会显得过于隆重。",
-          "level": "正式"
-        },
-        "sense": "Grand and impressive in scale, beauty, or quality; splendid in a majestic way.",
-        "synonyms": [
-          "splendid",
-          "grand",
-          "majestic"
-        ],
-        "usageNotes": "magnificent 适合『宏大』的对象（建筑、景色、成就）；夸一个小物件用它会语气过重，日常夸赞用 gorgeous/excellent 更合适。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "宏伟；壮丽",
-            "pos": "noun",
-            "word": "magnificence"
-          },
-          {
-            "chinese": "放大",
-            "pos": "verb",
-            "word": "magnify"
+            "term": "magnificent",
+            "chinese": "宏伟的；壮丽的",
+            "ipa": "/mæɡˈnɪfəsənt/",
+            "originalMeaning": "Extremely impressive because of great size, beauty, or quality; grand and splendid. Somewhat formal; used for buildings, scenery, animals, and outstanding performances.",
+            "synonyms": [
+              "splendid",
+              "grand",
+              "majestic",
+              "superb",
+              "glorious"
+            ],
+            "antonyms": [
+              "modest",
+              "humble",
+              "shabby"
+            ],
+            "examples": [
+              "The cathedral's magnificent stained-glass windows glowed in the afternoon sun.",
+              "We watched a magnificent bald eagle land on a branch above the river."
+            ],
+            "historicalEvolution": "From Old French magnificent, from Latin magnificus, \"doing great deeds, splendid,\" from magnus, \"great,\" plus facere, \"to make, do.\" In the 1400s it described lavish, generous people; the sense \"grand in appearance\" followed in the 1500s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/mæɡ.ˈnɪ.fə.sənt/",
+          "fastIpa": "/məɡˈnɪfəsn̩t/",
+          "carefulSpeakerGuide": "Four syllables: mag-NIF-uh-sunt, stress on the second. Pronounce the g at the end of the first syllable, then n; do not drop it. NIF has a short i. The -cent is weak, suhnt; c is s here, not k.",
+          "fastSpeechFeatures": [
+            "The first vowel can reduce toward schwa: /məɡ/.",
+            "The ending often has a syllabic n: /sn̩t/."
+          ],
+          "intonationAndChunking": "Stress NIF. In \"absolutely magNIFicent,\" NIF carries the peak; in \"a magnificent VIEW,\" the noun takes the final stress.",
+          "keyDifference": "Keep the g before n, mag-NIF; saying \"ma-NIF\" drops a sound Americans expect."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable but usually absolute in force)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "magnificent",
+              "explanation": "Before nouns (a magnificent palace) and after linking verbs (The view is magnificent). Noun: magnificence; adverb: magnificently. Avoid very magnificent; use truly or absolutely magnificent."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide low-angle shot of a grand Gothic cathedral interior: soaring stone arches and glowing stained-glass windows, a small group of visitors standing in the aisle looking up in awe, shafts of natural light falling across the floor. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/məɡˈnɪfəsn̩t/"
       },
       "chinese": "宏伟的",
       "id": "20",
       "image": "vocab/expressing-praise/20.webp",
-      "ipa": "mæɡˈnɪfɪsənt",
+      "ipa": "/məɡˈnɪfəsn̩t/",
       "word": "magnificent"
     }
   ]

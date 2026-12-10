@@ -1,1154 +1,1791 @@
 {
- "id": "social-media",
- "theme": "社交媒体",
- "themeEn": "Social Media",
- "title": "词汇量暴涨|分类记单词|社交媒体的英语词汇",
- "accent": "indigo",
- "sourceKind": "video",
- "sourceLabel": "分类记单词 · 小红书",
- "sourceUrl": "https://www.rednote.com/discovery/item/6afbcda6000000002b03b2c6?type=video&xsec_token=ABLP2lha5FLT6ynaqwEDMv8NOkJxOEoHc8o08Zz_gXh6w=&xsec_source=pc_share",
- "words": [
-  {
-   "id": "01",
-   "word": "engagement",
-   "chinese": "互动",
-   "ipa": "ɪnˈɡeɪdʒmənt",
-   "image": "vocab/social-media/01.webp",
-   "analysis": {
-    "sense": "The interactions — likes, comments, shares — that a post or account gets on social media; also, more generally, involvement.",
-    "definition": "On social media, the total interaction an audience has with content — likes, comments, shares, saves and clicks; in wider use it also means involvement or a formal agreement to marry.",
-    "forms": [
-     "engagements"
-    ],
-    "wordFamily": [
-     {
-      "word": "engage",
-      "pos": "verb",
-      "chinese": "参与；互动"
-     },
-     {
-      "word": "engaging",
-      "pos": "adjective",
-      "chinese": "吸引人的"
-     }
-    ],
-    "synonyms": [
-     "interaction",
-     "involvement",
-     "participation"
-    ],
-    "antonyms": [
-     "apathy",
-     "detachment"
-    ],
-    "confusables": [
-     "engagement ring（订婚戒指，是另一个义项）"
-    ],
-    "examples": [
-     "This post got a ton of engagement in the first hour.",
-     "Brands care more about engagement than follower count."
-    ],
-    "history": "源自法语 engager（抵押、承诺），由 en- 加 gage（抵押品）构成，本义是『把东西押出去作承诺』；后来引申出订婚、参与、交战等义，社交媒体时代又被营销行业借去专指用户与内容的『互动量』。",
-    "mnemonic": "engagement 里藏着 engage（参与）：粉丝愿意点、愿意评、愿意转，就是把自己的注意力『押』了进来——押注式的参与，就是互动。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Engagement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "营销与社交媒体行业的标准术语，日常聊天里说帖子互动高也自然；订婚义则偏正式。"
+  "id": "social-media",
+  "theme": "社交媒体",
+  "themeEn": "Social Media",
+  "title": "词汇量暴涨|分类记单词|社交媒体的英语词汇",
+  "accent": "indigo",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6afbcda6000000002b03b2c6?type=video&xsec_token=ABLP2lha5FLT6ynaqwEDMv8NOkJxOEoHc8o08Zz_gXh6w=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "engagement",
+      "chinese": "互动",
+      "ipa": "/ɪŋˈɡeɪdʒmənt/",
+      "image": "vocab/social-media/01.webp",
+      "analysis": {
+        "translation": "互动；参与度",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'engagement' is the standard American industry and everyday word for the likes, comments, shares and saves a post or account gets.",
+          "evidence": [
+            "Marketers, creators and platform dashboards in the US all label this metric 'engagement' or 'engagement rate'.",
+            "Tech and business coverage routinely says a post 'got a lot of engagement' or that a brand wants to 'boost engagement'.",
+            "In ordinary conversation people also just say 'likes and comments'; 'engagement' sounds a bit more professional.",
+            "Do not confuse it with the older senses 'a promise to marry' and 'a booked appearance', which context separates."
+          ]
+        },
+        "terms": [
+          {
+            "term": "engagement",
+            "chinese": "互动；参与度",
+            "ipa": "/ɪnˈɡeɪdʒmənt/",
+            "originalMeaning": "On social media, the total amount of interaction people have with content: likes, comments, shares, saves and clicks. Usually uncountable; a business and creator term.",
+            "synonyms": [
+              "interaction",
+              "activity",
+              "involvement"
+            ],
+            "antonyms": [
+              "indifference",
+              "disengagement"
+            ],
+            "examples": [
+              "Her cooking videos get way more engagement than her travel posts.",
+              "The new manager wants to boost engagement by replying to every comment within an hour."
+            ],
+            "historicalEvolution": "From French 'engager' (to pledge), built on 'gage' (a pledge). In English 'engagement' meant a formal promise from the 1600s, hence a promise to marry; 'involvement, participation' grew in the 20th century, and the social-media metric sense spread in the 2000s and 2010s."
+          },
+          {
+            "term": "engagement rate",
+            "chinese": "互动率",
+            "ipa": "/ɪnˈɡeɪdʒmənt ˌreɪt/",
+            "originalMeaning": "The share of viewers or followers who interact with a post, usually given as a percentage; used by brands to judge how valuable an account is.",
+            "synonyms": [
+              "interaction rate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A smaller account with a high engagement rate can be worth more to a brand than a huge one.",
+              "Our engagement rate dropped after we started posting three times a day."
+            ],
+            "historicalEvolution": "A compound of 'engagement' in its online-marketing sense and 'rate'; it became standard analytics vocabulary in the 2010s as platforms began reporting interaction statistics."
+          },
+          {
+            "term": "drive engagement",
+            "chinese": "提高互动量",
+            "ipa": "/ˌdraɪv ɪnˈɡeɪdʒmənt/",
+            "originalMeaning": "To cause more people to interact with content or a product; marketing jargon, common in meetings and job listings.",
+            "synonyms": [
+              "boost engagement",
+              "increase interaction"
+            ],
+            "antonyms": [
+              "kill engagement"
+            ],
+            "examples": [
+              "Polls and questions in your story tend to drive engagement.",
+              "The job listing asks for someone who can drive engagement across all our channels."
+            ],
+            "historicalEvolution": "Uses 'drive' in its business sense of 'push forward, cause to grow' (as in 'drive sales'), applied to the online metric from the 2010s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪn.ˈɡeɪdʒ.mənt/",
+          "fastIpa": "/ɪŋˈɡeɪdʒmənt/",
+          "carefulSpeakerGuide": "Three syllables: in-GAGE-ment, stress on the middle. The middle vowel is the long 'ay' of 'page', and the g is hard (as in 'go'), then a 'j' sound. The last syllable is a weak 'muhnt' with a real final t.",
+          "fastSpeechFeatures": [
+            "The n of 'en' assimilates to /ŋ/ before the hard g: /ɪŋˈɡeɪdʒ/.",
+            "The final t is often unreleased or glottalized: /mən(t)/, especially before another consonant as in 'engagement rate'."
+          ],
+          "intonationAndChunking": "Alone: in-GAGE-ment. In 'engagement rate' the main stress stays on GAGE and 'rate' is secondary: en-GAGE-ment rate. In 'drive engagement' the phrase stress falls on GAGE.",
+          "keyDifference": "Keep the stress on the second syllable and say the vowel as 'ay', not 'eh'; do not stress the first syllable or drop the final t."
+        },
+        "grammar": {
+          "structure": "Noun, usually uncountable in this sense",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "engagement",
+              "explanation": "In the social-media sense it is uncountable: 'a lot of engagement', 'more engagement', not 'many engagements'. The countable plural 'engagements' belongs to other senses (appointments, marriage promises). Word family: engage (verb), engaged, engaging (adjectives); 'engage with a post'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up over the shoulder of a young woman in a sunny apartment watching her phone screen light up with a stream of heart and comment icons on her latest photo, smiling with surprise; soft natural window light, shallow depth of field; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪŋˈɡeɪdʒmənt/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；社交媒体『互动量』义由美国营销与平台行业推广（如 Facebook 的 engagement metrics），全球通用。",
-     "evidence": [
-      "美国平台与营销行业用 engagement rate（互动率）衡量内容表现",
-      "美剧和日常对话里 engagement 也常指订婚，需靠语境区分"
-     ]
+    {
+      "id": "02",
+      "word": "social",
+      "chinese": "社交",
+      "ipa": "/ˈsoʊʃl̩/",
+      "image": "vocab/social-media/02.webp",
+      "analysis": {
+        "translation": "社交的；社会的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'social' is everyday American English, both for meeting and interacting with people and, in compounds like 'social media', for online interaction.",
+          "evidence": [
+            "'Social media' is the standard US term for platforms like Instagram, TikTok and Facebook.",
+            "Marketing teams often shorten it to 'social' as a noun: 'Who runs our social?'",
+            "'Social' for people ('a social person', 'a social event') is equally common in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "social",
+            "chinese": "社交的；社会的",
+            "ipa": "/ˈsoʊʃəl/",
+            "originalMeaning": "Relating to people meeting, talking and spending time together, or to society; in online use, relating to interaction between users of a platform.",
+            "synonyms": [
+              "interactive",
+              "communal",
+              "sociable"
+            ],
+            "antonyms": [
+              "solitary",
+              "antisocial"
+            ],
+            "examples": [
+              "I'm not very social after a long week, so I'll probably stay home.",
+              "The app added social features so you can see what your friends are listening to."
+            ],
+            "historicalEvolution": "From Latin 'socialis' (of companions, allied), from 'socius' (companion). It entered English in the 1500s meaning 'allied' and by the 1700s meant 'relating to society'; 'social media' was coined in the 2000s for interactive online platforms."
+          },
+          {
+            "term": "social media",
+            "chinese": "社交媒体",
+            "ipa": "/ˌsoʊʃəl ˈmidiə/",
+            "originalMeaning": "Websites and apps that let people create and share content and interact with each other, such as Instagram, TikTok, YouTube and X.",
+            "synonyms": [
+              "social networks",
+              "social platforms"
+            ],
+            "antonyms": [
+              "traditional media",
+              "print media"
+            ],
+            "examples": [
+              "She found out about the job opening on social media.",
+              "My parents limit how much time my little brother spends on social media."
+            ],
+            "historicalEvolution": "Combines 'social' with 'media' (channels of communication). Scattered uses appear in the 1990s; the phrase became the dominant term in the mid-2000s as blogs, Facebook and YouTube grew."
+          },
+          {
+            "term": "social media presence",
+            "chinese": "社交媒体形象；社媒存在感",
+            "ipa": "/ˌsoʊʃəl ˈmidiə ˌprɛzəns/",
+            "originalMeaning": "How visible and active a person or business is across social platforms: its accounts, posting habits and audience.",
+            "synonyms": [
+              "online presence",
+              "digital footprint"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bakery barely had a social media presence until its owner started posting videos.",
+              "Recruiters will probably check your social media presence before an interview."
+            ],
+            "historicalEvolution": "Extends the older phrase 'online presence' (1990s) to social platforms; common in marketing writing since about 2010."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsoʊ.ʃəl/",
+          "fastIpa": "/ˈsoʊʃl̩/",
+          "carefulSpeakerGuide": "Two syllables: SO-shul, stress on the first. Start with a long 'oh' that glides (/oʊ/), then 'sh', then a weak syllable ending in a dark l with the tongue tip touching the ridge behind the teeth.",
+          "fastSpeechFeatures": [
+            "The second syllable often becomes a syllabic dark l: /ˈsoʊʃl̩/.",
+            "In 'social media' the final l links straight into the m: /ˌsoʊʃl̩ ˈmidiə/."
+          ],
+          "intonationAndChunking": "Alone: SO-cial. In 'social media' the stronger stress moves to MEdia: social MEdia. In 'social media presence' it is social MEdia PREsence, with the strongest beat on MEdia.",
+          "keyDifference": "Finish with a real dark l instead of dropping it or turning it into an 'o' sound ('so-sho'), and keep the 'oh' a full glide."
+        },
+        "grammar": {
+          "structure": "Adjective; also an informal noun in marketing ('our social')",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "social",
+              "explanation": "Mostly used before a noun: 'social media', 'social skills', 'social life'. After 'be' it describes a person who enjoys company ('He's very social'), which overlaps with 'sociable'. Adverb: socially ('socially awkward'). Opposite: 'antisocial', which in everyday American speech often just means 'not wanting company'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot of a group of friends in their twenties sitting on a park lawn at golden hour, two of them laughing while showing each other photos on their phones; natural warm light, relaxed candid composition; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsoʊʃl̩/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ɪn ˈɡeɪdʒ mənt",
-     "fastIpa": "ɪnˈɡeɪdʒmənt",
-     "notes": "重音在第二音节；-gage 读 /ɡeɪdʒ/，别读成『盖奇』；词尾 -ment 轻读。"
+    {
+      "id": "03",
+      "word": "media",
+      "chinese": "媒体",
+      "ipa": "/ˈmidiə/",
+      "image": "vocab/social-media/03.webp",
+      "analysis": {
+        "translation": "媒体",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'media' is the normal American word for TV, newspapers, websites and social platforms as a group, and most Americans treat it as a singular mass noun.",
+          "evidence": [
+            "'The media is…' is now the usual American pattern in speech and most journalism; 'the media are' survives in formal and academic writing.",
+            "Common US collocations: 'the media', 'social media', 'news media', 'mainstream media', 'media coverage'.",
+            "The singular 'medium' is reserved for one channel or for art materials, not for the press as a whole."
+          ]
+        },
+        "terms": [
+          {
+            "term": "media",
+            "chinese": "媒体；传媒",
+            "ipa": "/ˈmidiə/",
+            "originalMeaning": "The channels of mass communication, such as television, radio, newspapers and online platforms, considered together; often 'the media' means journalists and news outlets.",
+            "synonyms": [
+              "the press",
+              "news outlets",
+              "mass media"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The senator refused to talk to the media after the hearing.",
+              "Most of what teenagers watch now comes from social media, not TV."
+            ],
+            "historicalEvolution": "Plural of Latin 'medium' (middle, means). 'Medium' meant a channel of communication by the 1800s; 'media' for newspapers and radio as a group appeared in advertising in the 1920s, and its use as a singular collective noun became common later in the century."
+          },
+          {
+            "term": "the media",
+            "chinese": "新闻媒体；媒体界",
+            "ipa": "/ðə ˈmidiə/",
+            "originalMeaning": "Journalists and news organizations as a group, especially as a force that shapes public opinion.",
+            "synonyms": [
+              "the press",
+              "the news media"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The story blew up once the media got hold of it.",
+              "A lot of people say they don't trust the media anymore."
+            ],
+            "historicalEvolution": "With the definite article, 'the media' became a set way of referring to the press and broadcasters from the mid-20th century, often in political debate."
+          },
+          {
+            "term": "media coverage",
+            "chinese": "媒体报道",
+            "ipa": "/ˈmidiə ˌkʌvərɪdʒ/",
+            "originalMeaning": "The amount and kind of reporting that news outlets give to an event or person.",
+            "synonyms": [
+              "press coverage",
+              "news coverage"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The protest got almost no media coverage until a video of it went viral.",
+              "The startup's launch attracted a ton of media coverage."
+            ],
+            "historicalEvolution": "'Coverage' in the sense of reporting news dates from the early 1900s in American journalism; 'media coverage' became the standard collocation after mid-century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmi.di.ə/",
+          "fastIpa": "/ˈmidiə/",
+          "carefulSpeakerGuide": "Three syllables: MEE-dee-uh, stress on the first. The first vowel is a long 'ee', the d is a clear d, and the ending is a light 'ee-uh'.",
+          "fastSpeechFeatures": [
+            "The last two syllables often blend into a glide: /ˈmidjə/.",
+            "In 'the media' the article is weak /ðə/, so the phrase sounds like 'thuh MEE-dee-uh'."
+          ],
+          "intonationAndChunking": "Alone: ME-dia. In 'social media' the stress is social ME-dia; in 'media coverage' it is ME-dia COV-erage, with the main stress on ME.",
+          "keyDifference": "Say the first vowel as long 'ee' (MEE-dee-uh), not 'meh' or 'may'; and start 'the' with a voiced th, not z or d."
+        },
+        "grammar": {
+          "structure": "Plural noun often used as a singular mass noun",
+          "points": [
+            {
+              "label": "Collective noun",
+              "excerpt": "media",
+              "explanation": "Historically the plural of 'medium', so careful writers may say 'the media are'. In current American usage 'the media is' is standard and widely accepted. It takes no plural -s ('medias' is wrong for the press). Use 'medium' for a single channel ('Radio is a medium') or for art materials ('mixed media' is the plural there)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium-wide shot of a cluster of reporters holding microphones and cameras toward a spokesperson on the steps of a stone government building, overcast daylight; documentary composition; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmidiə/"
+      }
     },
-    "usageNotes": "⚠️ 一词多义：engagement 在日常新闻里常指『订婚』，在社交媒体语境里才是『互动（量）』；看上下文再决定译法。"
-   }
-  },
-  {
-   "id": "02",
-   "word": "social",
-   "chinese": "社交",
-   "ipa": "ˈsoʊʃəl",
-   "image": "vocab/social-media/02.webp",
-   "analysis": {
-    "sense": "Relating to society and to spending time with other people; in 'social media', relating to online interaction.",
-    "definition": "Connected with society and with people interacting and communicating, whether face to face or through online platforms.",
-    "forms": [
-     "socially"
-    ],
-    "wordFamily": [
-     {
-      "word": "society",
-      "pos": "noun",
-      "chinese": "社会"
-     },
-     {
-      "word": "socialize",
-      "pos": "verb",
-      "chinese": "社交；交往"
-     }
-    ],
-    "synonyms": [
-     "communal",
-     "public",
-     "interpersonal"
-    ],
-    "antonyms": [
-     "antisocial",
-     "private"
-    ],
-    "confusables": [
-     "sociable（爱社交的，形容人）"
-    ],
-    "examples": [
-     "She's very social — she knows everyone at work.",
-     "Social media changed how we keep in touch with friends."
-    ],
-    "history": "源自拉丁语 socialis（伙伴的、联盟的），来自 socius（伙伴、同伴）；本义就是『有伙伴的』，所以 social 的一切义项——社会、社交、社群——都围绕『人与人相连』展开。",
-    "mnemonic": "social 的词根 soci- 是『伙伴』：有伙伴、有往来，就是 social——记住 socius（同伴），society、socialize 一串都通了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Social' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "各语域通用；social media 是固定搭配，social butterfly（交际花）是口语习语。"
+    {
+      "id": "04",
+      "word": "notification",
+      "chinese": "通知",
+      "ipa": "/ˌnoʊɾəfəˈkeɪʃn̩/",
+      "image": "vocab/social-media/04.webp",
+      "analysis": {
+        "translation": "通知；提醒",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'notification' is the standard American word for an app or phone alert; Americans say 'I got a notification' or just 'a notif' informally.",
+          "evidence": [
+            "iPhone and Android settings label this feature 'Notifications', so the word is universal in tech talk.",
+            "Common phrasing: 'turn on notifications', 'mute notifications', 'push notification'.",
+            "Young speakers often clip it to 'notif' or say 'I got a ping'; formal letters keep the older sense of an official notice."
+          ]
+        },
+        "terms": [
+          {
+            "term": "notification",
+            "chinese": "通知；（手机）推送提醒",
+            "ipa": "/ˌnoʊtəfəˈkeɪʃən/",
+            "originalMeaning": "An alert from an app or device telling you something new has happened, such as a message, a like or an update; more generally, the act of formally informing someone.",
+            "synonyms": [
+              "alert",
+              "ping",
+              "notice"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I keep getting notifications from a group chat I never even joined.",
+              "You'll receive a notification when your package is out for delivery."
+            ],
+            "historicalEvolution": "From Medieval Latin 'notificatio', from 'notificare' (to make known), built on 'notus' (known). It meant a formal notice in English from the 1400s; the smartphone-alert sense spread with mobile apps around 2009."
+          },
+          {
+            "term": "push notification",
+            "chinese": "推送通知",
+            "ipa": "/ˈpʊʃ ˌnoʊtəfəˈkeɪʃən/",
+            "originalMeaning": "A message an app sends to your phone's screen even when the app is not open.",
+            "synonyms": [
+              "push alert"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The news app sent a push notification the moment the verdict came in.",
+              "I turned off push notifications for every shopping app on my phone."
+            ],
+            "historicalEvolution": "From 'push' technology, in which a server sends data without being asked; the term spread when Apple introduced its push notification service for iPhone apps in 2009."
+          },
+          {
+            "term": "turn off notifications",
+            "chinese": "关闭通知",
+            "ipa": "/ˌtɝn ˈɔf ˌnoʊtəfəˈkeɪʃənz/",
+            "originalMeaning": "To change your settings so an app stops sending you alerts; also 'turn on notifications' for the reverse.",
+            "synonyms": [
+              "mute notifications",
+              "silence alerts"
+            ],
+            "antonyms": [
+              "turn on notifications"
+            ],
+            "examples": [
+              "I had to turn off notifications for the family group chat during finals.",
+              "If you want to see my new videos first, turn on notifications."
+            ],
+            "historicalEvolution": "Applies the ordinary phrasal verbs 'turn off' and 'turn on' (used for switches since the 1800s) to app settings in the smartphone era."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌnoʊ.tə.fə.ˈkeɪ.ʃən/",
+          "fastIpa": "/ˌnoʊɾəfəˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "Five syllables: no-tuh-fuh-KAY-shun. Main stress on KAY, lighter stress on the first syllable NO. The second and third syllables are quick weak 'tuh-fuh', and the f is a real f with the lower lip on the teeth.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps to a quick d-like sound: /noʊɾə/.",
+            "The last syllable reduces to a syllabic n: /ˈkeɪʃn̩/."
+          ],
+          "intonationAndChunking": "Alone: no-ti-fi-CA-tion. In 'push notification' the strongest stress shifts to PUSH: PUSH notification. In 'turn off notifications' the main stress falls on OFF, with a secondary beat on CA.",
+          "keyDifference": "Put the main stress on the fourth syllable, KAY, and keep syllables two and three short and weak instead of giving every syllable equal weight."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "notification",
+              "explanation": "Countable in the app sense: 'a notification', 'three notifications', 'get a notification from'. Verb: notify ('The app notifies you when…'); 'notify someone of something' is formal. In the general sense 'notification of the decision' it can be uncountable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a smartphone lying face up on a wooden desk beside a coffee mug, its lock screen glowing with a stack of blurred alert banners while a hand reaches for it; soft morning light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌnoʊɾəfəˈkeɪʃn̩/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；social media 这一搭配本身由美国互联网行业定型并输出全球。",
-     "evidence": [
-      "social media 一词在美国科技媒体中定型，如 Social Media Examiner",
-      "美国人口语习语 social butterfly 两地通用"
-     ]
+    {
+      "id": "05",
+      "word": "platform",
+      "chinese": "平台",
+      "ipa": "/ˈplæʔfɔrm/",
+      "image": "vocab/social-media/05.webp",
+      "analysis": {
+        "translation": "平台",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — Americans routinely call Instagram, TikTok, YouTube and similar services 'platforms', in tech news, business and everyday talk.",
+          "evidence": [
+            "US news writes 'social media platforms' and asks whether a platform should remove certain posts.",
+            "Creators talk about growing 'on every platform' or 'switching platforms'.",
+            "Related verb 'deplatform' (to ban someone from a service) is common in American political debate."
+          ]
+        },
+        "terms": [
+          {
+            "term": "platform",
+            "chinese": "平台",
+            "ipa": "/ˈplætfɔrm/",
+            "originalMeaning": "An online service or app that hosts user accounts and content and gives people tools to post, follow and interact; literally a raised flat surface, as at a train station or stage.",
+            "synonyms": [
+              "site",
+              "service",
+              "app",
+              "network"
+            ],
+            "antonyms": [],
+            "examples": [
+              "TikTok is the platform where most of her followers found her.",
+              "The company is launching its own streaming platform next year."
+            ],
+            "historicalEvolution": "From Middle French 'plate forme' (flat shape, plan). In English from the 1500s it meant a plan or a raised level surface; by the 1800s a political program; in computing it meant the system software runs on, and by the 2010s an online service that hosts users."
+          },
+          {
+            "term": "give someone a platform",
+            "chinese": "给某人发声的舞台",
+            "ipa": "/ˌɡɪv ˈsʌmwən ə ˈplætfɔrm/",
+            "originalMeaning": "To give a person a place, such as a show, stage or account, where a large audience can hear their views; often used critically about people with offensive views.",
+            "synonyms": [
+              "give someone a voice",
+              "give someone airtime"
+            ],
+            "antonyms": [
+              "deplatform"
+            ],
+            "examples": [
+              "Critics said the podcast shouldn't give a conspiracy theorist a platform.",
+              "The festival gives young local musicians a platform they'd never get otherwise."
+            ],
+            "historicalEvolution": "Builds on the old sense of a speaker's raised stage, where someone stood to address a crowd; the figurative use widened with broadcast and online media."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈplæt.fɔrm/",
+          "fastIpa": "/ˈplæʔfɔrm/",
+          "carefulSpeakerGuide": "Two syllables: PLAT-form, stress on the first. The first vowel is the open 'a' of 'cat'; the second syllable is 'form' with a clear American r.",
+          "fastSpeechFeatures": [
+            "The t before f is usually glottalized or unreleased: /ˈplæʔfɔrm/.",
+            "The second syllable keeps a full vowel with r-coloring; it is not reduced to 'fum'."
+          ],
+          "intonationAndChunking": "Alone: PLAT-form. In 'social media platform' the main stress is on MEdia with a secondary beat on PLAT. In 'give someone a platform' the phrase ends with stress on PLAT.",
+          "keyDifference": "Keep the 'pl' cluster without an extra vowel ('puh-lat') and give the first vowel the wide 'a' of 'cat', not 'eh'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "platform",
+              "explanation": "Countable: 'a platform', 'on every platform', 'social media platforms'. The preposition is usually 'on': 'on the platform', 'post on a platform'. Related: 'cross-platform' (adjective), 'deplatform' (verb, to ban from a service)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young content creator at a desk with a ring light, holding up a phone and a tablet side by side, each showing a different colorful app home screen blurred out; warm indoor light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈplæʔfɔrm/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈsoʊ ʃəl",
-     "fastIpa": "ˈsoʊʃəl",
-     "notes": "重音在第一音节；美式 so- 读 /soʊ/ 双元音；海报标音把 oʊ 写成 oo，本卡已按标准美式 IPA 重标。"
+    {
+      "id": "06",
+      "word": "privacy",
+      "chinese": "隐私",
+      "ipa": "/ˈpraɪvəsi/",
+      "image": "vocab/social-media/06.webp",
+      "analysis": {
+        "translation": "隐私",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'privacy' is the everyday American word for keeping personal information and life to yourself, and for controlling who sees it online.",
+          "evidence": [
+            "Apps label the controls 'privacy settings', and US news covers 'privacy laws' and 'data privacy'.",
+            "Americans say /ˈpraɪvəsi/ with the 'eye' vowel; the British /ˈprɪvəsi/ sounds foreign in the US.",
+            "Fixed phrases like 'invasion of privacy' and 'right to privacy' are part of American legal language."
+          ]
+        },
+        "terms": [
+          {
+            "term": "privacy",
+            "chinese": "隐私；私密",
+            "ipa": "/ˈpraɪvəsi/",
+            "originalMeaning": "The state of being free from other people's attention, and the right to control what personal information others can see or collect about you.",
+            "synonyms": [
+              "confidentiality",
+              "seclusion",
+              "personal space"
+            ],
+            "antonyms": [
+              "publicity",
+              "exposure"
+            ],
+            "examples": [
+              "I made my account private because I care about my privacy.",
+              "The hotel rooms have thick curtains for extra privacy."
+            ],
+            "historicalEvolution": "From 'private' plus '-cy'; 'private' comes from Latin 'privatus' (set apart, belonging to oneself). 'Privacy' is recorded from the 1400s meaning seclusion; the legal idea of a 'right to privacy' was shaped by an 1890 American law article, and data privacy became central in the internet era."
+          },
+          {
+            "term": "privacy settings",
+            "chinese": "隐私设置",
+            "ipa": "/ˈpraɪvəsi ˌsɛtɪŋz/",
+            "originalMeaning": "The options in an app or account that control who can see your posts, find you, or use your data.",
+            "synonyms": [
+              "privacy controls"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Check your privacy settings before you post photos of your kids.",
+              "The update reset everyone's privacy settings to public."
+            ],
+            "historicalEvolution": "A computing compound that became familiar in the late 2000s as social networks added controls over who could see profiles."
+          },
+          {
+            "term": "invasion of privacy",
+            "chinese": "侵犯隐私",
+            "ipa": "/ɪnˌveɪʒən əv ˈpraɪvəsi/",
+            "originalMeaning": "An act that intrudes on someone's private life or information without permission; also a legal term for that wrong.",
+            "synonyms": [
+              "intrusion",
+              "privacy violation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Reading your teenager's texts without asking feels like an invasion of privacy.",
+              "She sued the magazine for invasion of privacy."
+            ],
+            "historicalEvolution": "A legal phrase from late 19th- and early 20th-century American law, as courts began recognizing privacy as something that could be violated."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpraɪ.və.si/",
+          "fastIpa": "/ˈpraɪvəsi/",
+          "carefulSpeakerGuide": "Three syllables: PRY-vuh-see, stress on the first. The first vowel is 'eye', the v is a real v with the lower lip touching the upper teeth, and the middle vowel is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The middle vowel is a short schwa: /ˈpraɪvəsi/, never a full 'ah'.",
+            "In 'privacy settings' the t in 'settings' flaps: /ˈsɛɾɪŋz/."
+          ],
+          "intonationAndChunking": "Alone: PRI-va-cy. In 'privacy settings' the stronger stress stays on PRI: PRIvacy settings. In 'invasion of privacy' the phrase ends on PRI.",
+          "keyDifference": "Use the American 'eye' vowel (PRY-vuh-see), not the British 'ih' (PRIV-uh-see), and make v a buzzing v, not w."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "privacy",
+              "explanation": "Uncountable: 'some privacy', 'a lot of privacy', never 'a privacy' or 'privacies'. Typical patterns: 'respect someone's privacy', 'in the privacy of your own home', 'privacy policy'. Adjective: private; adverb: privately."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman sitting on a train holding her phone close and tilting it away from the curious stranger beside her; soft daylight through the window; candid documentary framing; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpraɪvəsi/"
+      }
     },
-    "usageNotes": "social 单独用多指『社交的、社会的』；和 media 连用才是『社交媒体』，本帖把两个词拆开列出，实际使用时要连读连用。"
-   }
-  },
-  {
-   "id": "03",
-   "word": "media",
-   "chinese": "媒体",
-   "ipa": "ˈmidiə",
-   "image": "vocab/social-media/03.webp",
-   "analysis": {
-    "sense": "The channels of mass communication — TV, newspapers, websites and social platforms — as a collective group.",
-    "definition": "The main means of mass communication (television, radio, newspapers, and online platforms) considered as a group; the plural of medium.",
-    "forms": [
-     "medias"
-    ],
-    "wordFamily": [
-     {
-      "word": "medium",
-      "pos": "noun",
-      "chinese": "媒介；介质"
-     },
-     {
-      "word": "multimedia",
-      "pos": "noun",
-      "chinese": "多媒体"
-     }
-    ],
-    "synonyms": [
-     "press",
-     "channels",
-     "outlets"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "medium（单数：一種媒介；也指灵媒）"
-    ],
-    "examples": [
-     "The story was all over the media within hours.",
-     "He works in media and covers tech news."
-    ],
-    "history": "media 是拉丁语 medium（中间物）的复数形式：信息要经过一个『中间物』才能传到大众手里，这个中间物就是媒介；20 世纪起 media 固定指大众传播渠道整体。",
-    "mnemonic": "media = medium 的复数：一个 channel 是一个 medium，很多 channel 合起来就是 the media——单复数关系就是记忆点。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Media' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "新闻与日常语境都通用；作主语时动词可用复数（the media are）或单数（the media is），美国口语里单数更常见。"
+    {
+      "id": "07",
+      "word": "post",
+      "chinese": "帖子",
+      "ipa": "/poʊs(t)/",
+      "image": "vocab/social-media/07.webp",
+      "analysis": {
+        "translation": "帖子；发帖",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'post' is the standard American word for a piece of content on social media and for the act of publishing it.",
+          "evidence": [
+            "Americans say 'Did you see her post?' and 'I posted it on Instagram'.",
+            "The verb pattern is 'post something on/to' a platform; 'post online' is common.",
+            "In the US 'post' does not mean mail (Americans say 'mail'), so the social-media sense dominates."
+          ]
+        },
+        "terms": [
+          {
+            "term": "post",
+            "chinese": "帖子；发布",
+            "ipa": "/poʊst/",
+            "originalMeaning": "As a noun, a message, photo or video published on a social platform or forum; as a verb, to publish such content online.",
+            "synonyms": [
+              "update",
+              "upload",
+              "share"
+            ],
+            "antonyms": [
+              "delete",
+              "take down"
+            ],
+            "examples": [
+              "His last post got more comments than anything he's ever written.",
+              "Don't post anything from the party until everyone says it's okay."
+            ],
+            "historicalEvolution": "This 'post' comes from the sense 'to put up a notice' on a post or wall (1600s), from Latin 'postis' (doorpost). It carried over to messages on online bulletin boards in the 1980s and to social media in the 2000s."
+          },
+          {
+            "term": "post (something) on",
+            "chinese": "在……上发布",
+            "ipa": "/ˈpoʊst ɑn/",
+            "originalMeaning": "To publish content on a particular platform or page; 'post to' is also used, especially for a story or a feed.",
+            "synonyms": [
+              "put up on",
+              "upload to"
+            ],
+            "antonyms": [
+              "take down from"
+            ],
+            "examples": [
+              "She posted the photos on Facebook so her grandparents could see them.",
+              "The band posted a teaser on YouTube last night."
+            ],
+            "historicalEvolution": "Continues the older pattern 'post a notice on the door', transferred from physical boards to web pages."
+          },
+          {
+            "term": "repost",
+            "chinese": "转发",
+            "ipa": "/riˈpoʊst/",
+            "originalMeaning": "To share someone else's post again on your own account; as a noun (stressed REpost), the shared copy.",
+            "synonyms": [
+              "reshare",
+              "share"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thanks for reposting my fundraiser, it really helped.",
+              "That meme is a repost from at least five years ago."
+            ],
+            "historicalEvolution": "Formed from 're-' (again) and 'post'; common since forum culture of the 2000s and later as a built-in feature on platforms such as TikTok."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpoʊst/",
+          "fastIpa": "/poʊs(t)/",
+          "carefulSpeakerGuide": "One syllable: POHST. A long gliding 'oh' (/oʊ/), then s and t together. Keep both final consonants.",
+          "fastSpeechFeatures": [
+            "The final t often drops before a consonant: 'post this' sounds like /poʊs ðɪs/.",
+            "Before a vowel the t links forward: 'post it' sounds like /poʊ stɪt/."
+          ],
+          "intonationAndChunking": "In 'post it on Instagram' the stress falls on POST and IN-: POST it on INstagram. As a noun in 'her last post', the stress is on POST.",
+          "keyDifference": "Use the gliding 'oh' (not short 'o' as in 'pot') and finish the 'st' cluster without adding a vowel after it ('post-uh')."
+        },
+        "grammar": {
+          "structure": "Countable noun; regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "post",
+              "explanation": "Countable: 'a post', 'her posts'. Common phrases: 'make a post', 'a sponsored post', 'like a post'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "post",
+              "explanation": "Regular: post, posted, posting. Transitive: 'post a photo'; also intransitive: 'She hasn't posted in weeks'. The platform follows 'on' or 'to'. The noun 'posting' is used for job listings ('a job posting')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, over-the-shoulder shot of a young man on a cafe terrace tapping the share button on his phone after photographing his latte art, cup in the foreground; soft afternoon daylight; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/poʊs(t)/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，无拼读差异；social media 的 media 与传统 media 同源同义。",
-     "evidence": [
-      "美国新闻语境 the media 指主流媒体整体",
-      "美式口语中 the media is 的单数用法很常见"
-     ]
+    {
+      "id": "08",
+      "word": "profile",
+      "chinese": "个人资料",
+      "ipa": "/ˈproʊfaɪəl/",
+      "image": "vocab/social-media/08.webp",
+      "analysis": {
+        "translation": "个人主页；个人资料",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'profile' is the standard American word for your page on a social app, with your photo, name, bio and posts.",
+          "evidence": [
+            "Americans say 'check out my profile', 'update your profile', 'profile picture' (often 'profile pic' or 'pfp').",
+            "Dating apps and LinkedIn use the same word, so it is universal across platforms.",
+            "Outside the internet it also means a short biographical article ('a New Yorker profile') or a side view of a face."
+          ]
+        },
+        "terms": [
+          {
+            "term": "profile",
+            "chinese": "个人主页；个人资料",
+            "ipa": "/ˈproʊfaɪl/",
+            "originalMeaning": "On social media, the page that shows a user's photo, name, bio and content; more generally, a short description of a person, or the outline of a face seen from the side.",
+            "synonyms": [
+              "page",
+              "account",
+              "bio"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I looked at his profile before agreeing to meet him for coffee.",
+              "Add a short bio to your profile so people know what you do."
+            ],
+            "historicalEvolution": "From Italian 'profilo' (outline), from 'profilare' (to draw in outline). In English from the 1600s it meant a side view; by the 1900s a short biographical sketch, and in the internet age a user's personal page."
+          },
+          {
+            "term": "profile picture",
+            "chinese": "头像",
+            "ipa": "/ˈproʊfaɪl ˌpɪktʃɚ/",
+            "originalMeaning": "The small photo or image that represents you on an account; informally 'profile pic' or 'pfp'.",
+            "synonyms": [
+              "profile pic",
+              "avatar",
+              "pfp"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She changed her profile picture to a photo of her new puppy.",
+              "It's hard to recognize him because his profile picture is a cartoon."
+            ],
+            "historicalEvolution": "A compound that spread with social networks in the 2000s; the clipped 'profile pic' and the abbreviation 'pfp' are later informal forms."
+          },
+          {
+            "term": "keep a low profile",
+            "chinese": "保持低调",
+            "ipa": "/ˌkip ə ˌloʊ ˈproʊfaɪl/",
+            "originalMeaning": "To avoid attracting attention, online or in public, for a while.",
+            "synonyms": [
+              "lie low",
+              "stay under the radar"
+            ],
+            "antonyms": [
+              "make a splash",
+              "be in the spotlight"
+            ],
+            "examples": [
+              "After the scandal, the CEO kept a low profile for months.",
+              "I'm keeping a low profile on social media until the job search is over."
+            ],
+            "historicalEvolution": "'Low profile' (a small, inconspicuous outline) was used of vehicles and objects, then of people's public visibility from the 1960s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈproʊ.faɪl/",
+          "fastIpa": "/ˈproʊfaɪəl/",
+          "carefulSpeakerGuide": "Two syllables: PRO-file, stress on the first. Start with 'pr' and a long gliding 'oh', then 'file' with the 'eye' vowel and a dark l.",
+          "fastSpeechFeatures": [
+            "Before the dark l the 'eye' vowel gets a small schwa off-glide: /faɪəl/.",
+            "In 'profile picture' the final l links into p and the t in 'picture' becomes /tʃ/: /ˈproʊfaɪl ˈpɪktʃɚ/."
+          ],
+          "intonationAndChunking": "Alone: PRO-file. In 'profile picture' the stronger stress stays on PRO. In 'keep a low profile' the phrase stress lands on PRO, with LOW also strong.",
+          "keyDifference": "Stress the first syllable and use 'oh' (PRO-file), not 'pruh-FILE', and finish with a dark l rather than dropping it."
+        },
+        "grammar": {
+          "structure": "Countable noun; also a verb meaning to write a short biography",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "profile",
+              "explanation": "Countable: 'a profile', 'two profiles'. Prepositions: 'on my profile', 'in profile' (seen from the side). As a verb, 'profile someone' means write a short biography, or (in policing) single someone out by group traits ('racial profiling')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman's hands holding a phone showing a blurred personal page with a round headshot at the top, while she sits at a kitchen counter in natural morning light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈproʊfaɪəl/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈmi di ə",
-     "fastIpa": "ˈmidiə",
-     "notes": "重音在第一音节；me- 读长音 /mi/；词尾 -dia 轻读 /diə/，别逐字硬读。"
+    {
+      "id": "09",
+      "word": "share",
+      "chinese": "分享",
+      "ipa": "/ʃɛr/",
+      "image": "vocab/social-media/09.webp",
+      "analysis": {
+        "translation": "分享；转发",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'share' is the normal American word for passing a post on to others, and for the button that does it.",
+          "evidence": [
+            "Americans say 'share a post', 'share it to your story', 'thanks for sharing'.",
+            "The noun counts a post's spread: 'The video has 10,000 shares'.",
+            "The general sense 'use or divide jointly' is identical in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "share",
+            "chinese": "分享；转发",
+            "ipa": "/ʃɛr/",
+            "originalMeaning": "On social media, to pass content on by reposting it or sending it to friends; in general use, to have, use or divide something together with others, or to tell people about something.",
+            "synonyms": [
+              "repost",
+              "forward",
+              "pass on"
+            ],
+            "antonyms": [
+              "keep to yourself",
+              "withhold"
+            ],
+            "examples": [
+              "Please share this post so we can find our lost cat.",
+              "My roommate and I share a car to save money."
+            ],
+            "historicalEvolution": "From Old English 'scearu' (a cutting, division), related to 'shear'. The noun meant a portion from the 1300s and the verb 'to divide, give part of' from the 1500s; the social-media sense spread with share buttons in the 2000s."
+          },
+          {
+            "term": "overshare",
+            "chinese": "过度分享（私事）",
+            "ipa": "/ˌoʊvɚˈʃɛr/",
+            "originalMeaning": "To reveal too much personal information, especially online or to people you barely know; informal and mildly critical.",
+            "synonyms": [
+              "TMI",
+              "reveal too much"
+            ],
+            "antonyms": [
+              "keep private"
+            ],
+            "examples": [
+              "Sorry to overshare, but my doctor's appointment was a nightmare.",
+              "Some parents overshare about their kids on Instagram."
+            ],
+            "historicalEvolution": "Formed from 'over-' (too much) and 'share' in its sense of telling personal feelings; recorded from the 1990s and widely used in the social-media era."
+          },
+          {
+            "term": "share (something) with",
+            "chinese": "与……分享",
+            "ipa": "/ˈʃɛr wɪð/",
+            "originalMeaning": "To give someone part of something, let them use it, or tell them information or feelings.",
+            "synonyms": [
+              "pass on to",
+              "tell"
+            ],
+            "antonyms": [
+              "keep from",
+              "hide from"
+            ],
+            "examples": [
+              "She shared the link with her whole group chat.",
+              "Thanks for sharing that with me, I know it wasn't easy."
+            ],
+            "historicalEvolution": "The usual complement of 'share' since early modern English; 'with' names the person who receives a part or the information."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈʃɛr/",
+          "fastIpa": "/ʃɛr/",
+          "carefulSpeakerGuide": "One syllable: SHAIR. Round the lips for 'sh', open to the vowel of 'bed', then curl into a clear American r without a separate 'uh'.",
+          "fastSpeechFeatures": [
+            "Before a vowel the r links forward: 'share it' sounds like /ʃɛ rɪt/.",
+            "In 'share with' the r flows straight into w with no pause: /ʃɛr wɪð/."
+          ],
+          "intonationAndChunking": "In 'please share this post' the stress falls on SHARE and POST. In 'thanks for sharing' the main stress is on SHAR-.",
+          "keyDifference": "Say 'sh', not 's' or 'x'-like 'ɕ', and finish with a full r instead of 'sheh'."
+        },
+        "grammar": {
+          "structure": "Regular verb; countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "share",
+              "explanation": "Regular: share, shared, sharing. Transitive: 'share a post'; 'share something with someone'; 'share to your story'. Intransitive: 'Thanks for sharing'. As a noun it is countable: 'a post with 2,000 shares'; also 'your fair share' (a portion)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of two teenage friends on a school bench, one turning her phone so the other can see a video while pressing the send-to-friend button; natural afternoon light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ʃɛr/"
+      }
     },
-    "usageNotes": "media 是集合概念：说『一家媒体』要用 a media outlet / a news organization，不能说 a media；和 social 连用组成 social media（社交媒体）。"
-   }
-  },
-  {
-   "id": "04",
-   "word": "notification",
-   "chinese": "通知",
-   "ipa": "ˌnoʊtəfəˈkeɪʃən",
-   "image": "vocab/social-media/04.webp",
-   "analysis": {
-    "sense": "An alert on your phone or in an app telling you something new has happened — a message, a like, an update.",
-    "definition": "A message or alert that informs you about something, especially the pop-up alerts apps send to your phone or account.",
-    "forms": [
-     "notifications"
-    ],
-    "wordFamily": [
-     {
-      "word": "notify",
-      "pos": "verb",
-      "chinese": "通知"
-     },
-     {
-      "word": "notice",
-      "pos": "noun",
-      "chinese": "通知；注意"
-     }
-    ],
-    "synonyms": [
-     "alert",
-     "notice",
-     "update"
-    ],
-    "antonyms": [
-     "silence"
-    ],
-    "confusables": [
-     "notice（更泛指的『通知/告示』，不是手机弹窗专名）"
-    ],
-    "examples": [
-     "I turned off notifications for that app — it was buzzing all day.",
-     "You get a notification whenever someone mentions you."
-    ],
-    "history": "源自拉丁语 notificare（使知晓），由 notus（已知的）加 facere（做）构成，字面『让某事被知道』；智能手机时代，notification 固定指 app 推送到你屏幕上的那条提醒。",
-    "mnemonic": "notify 是『让它被知道』：手机一震、一亮，notification 就是来『让你知道』的那条消息——not- 是『知』，记这一根就够了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Notification' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "科技语境标准词；口语里也常缩减说 I got a notification 或直接说 alert。"
+    {
+      "id": "10",
+      "word": "story",
+      "chinese": "限时动态",
+      "ipa": "/ˈstɔri/",
+      "image": "vocab/social-media/10.webp",
+      "analysis": {
+        "translation": "限时动态；快拍",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — Americans call these 24-hour photo and video posts 'stories', as in 'Did you see my story?' or 'I posted it on my story'.",
+          "evidence": [
+            "Instagram, Snapchat and Facebook all use 'Stories' as the feature name in their US apps.",
+            "Common patterns: 'post to your story', 'add to your story', 'watch someone's story', 'story highlights'.",
+            "Context separates it from the ordinary sense of a told or written account."
+          ]
+        },
+        "terms": [
+          {
+            "term": "story",
+            "chinese": "限时动态；快拍",
+            "ipa": "/ˈstɔri/",
+            "originalMeaning": "On Instagram, Snapchat and similar apps, a photo or short video that stays visible for 24 hours and then disappears; in general use, an account of real or imagined events.",
+            "synonyms": [
+              "update",
+              "snap"
+            ],
+            "antonyms": [
+              "permanent post"
+            ],
+            "examples": [
+              "She posted a story from the concert but deleted it an hour later.",
+              "I only found out you were in town because I saw your story."
+            ],
+            "historicalEvolution": "From Anglo-French 'estorie', from Latin 'historia' (account, history). It meant a narrative of events from the 1200s; Snapchat introduced 'Stories' for 24-hour posts in 2013 and Instagram adopted the name in 2016."
+          },
+          {
+            "term": "post (something) to your story",
+            "chinese": "发到限时动态",
+            "ipa": "/ˈpoʊst tə jɚ ˈstɔri/",
+            "originalMeaning": "To add a photo or video to your 24-hour story; 'add to your story' and 'put it on your story' are also common.",
+            "synonyms": [
+              "add to your story",
+              "put on your story"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't post that to your story, I look terrible in it.",
+              "He posted the whole hike to his story, one clip at a time."
+            ],
+            "historicalEvolution": "A pattern that became everyday speech after Stories launched on Snapchat and Instagram in the mid-2010s."
+          },
+          {
+            "term": "story highlights",
+            "chinese": "精选快拍",
+            "ipa": "/ˈstɔri ˌhaɪlaɪts/",
+            "originalMeaning": "Old stories saved to your profile in labeled groups so they don't disappear after 24 hours; often just 'highlights'.",
+            "synonyms": [
+              "highlights"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The restaurant keeps its menu in its story highlights.",
+              "I made a story highlight of our trip to Japan."
+            ],
+            "historicalEvolution": "Named after Instagram's 2017 feature that let users pin expired stories to their profiles; 'highlight' itself means the best or most memorable part."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈstɔ.ri/",
+          "fastIpa": "/ˈstɔri/",
+          "carefulSpeakerGuide": "Two syllables: STOR-ee, stress on the first. Start the 'st' cluster with no vowel before or between, use the 'or' of 'more' with a curled American r, and end with a light 'ee'.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated, so it sounds close to d: /ˈstɔri/, not /ˈstʰɔri/.",
+            "In 'your story' the 'your' reduces to /jɚ/: /jɚ ˈstɔri/."
+          ],
+          "intonationAndChunking": "In 'post it to your story' the stress falls on POST and STO-: POST it to your STOry. In 'story highlights' the stronger stress stays on STO-.",
+          "keyDifference": "Do not add a vowel before or inside 'st' ('e-story' or 'suh-tory'), and keep a real r instead of 'stoh-ee'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "story",
+              "explanation": "Countable; plural 'stories' (y changes to ies). The preposition is 'on' or 'to': 'on my story', 'post to your story'. The American spelling 'story' also covers a building level, which British English spells 'storey'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman at an outdoor concert at dusk holding up her phone vertically to record the brightly lit stage, friends around her; warm stage lights and natural evening sky; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈstɔri/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；推送通知义由美国智能手机平台（iOS/Android）定型，全球一致。",
-     "evidence": [
-      "美国用户日常说法 Turn off notifications 是手机设置里的标准短语",
-      "push notification 为两地共同的科技术语"
-     ]
+    {
+      "id": "11",
+      "word": "like",
+      "chinese": "点赞",
+      "ipa": "/laɪk/",
+      "image": "vocab/social-media/11.webp",
+      "analysis": {
+        "translation": "点赞；赞",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'like' is the standard American verb and noun for tapping the heart or thumbs-up on a post.",
+          "evidence": [
+            "Americans say 'She liked my photo', 'How many likes did it get?' and 'Leave a like'.",
+            "YouTubers' sign-off 'like and subscribe' is a widely known American catchphrase.",
+            "The noun 'a like' is a count noun only in this online sense."
+          ]
+        },
+        "terms": [
+          {
+            "term": "like",
+            "chinese": "点赞；赞",
+            "ipa": "/laɪk/",
+            "originalMeaning": "As a verb, to show approval of a post by tapping its like button; as a noun, one such tap, counted as approval.",
+            "synonyms": [
+              "heart",
+              "upvote",
+              "react to"
+            ],
+            "antonyms": [
+              "unlike",
+              "dislike"
+            ],
+            "examples": [
+              "My mom likes every single photo I post, even the blurry ones.",
+              "The video hit a million likes in two days."
+            ],
+            "historicalEvolution": "From Old English 'lician' (to please). The meaning 'to find agreeable' developed in Middle English; Facebook made the Like button famous in 2009, turning 'like' into a click and a countable noun."
+          },
+          {
+            "term": "leave a like",
+            "chinese": "点个赞",
+            "ipa": "/ˌliv ə ˈlaɪk/",
+            "originalMeaning": "To tap the like button on a post or video; a common request from creators to viewers.",
+            "synonyms": [
+              "hit like",
+              "give it a like"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If this helped you, please leave a like.",
+              "I always leave a like on my friends' videos to help them out."
+            ],
+            "historicalEvolution": "Modeled on 'leave a comment'; spread with YouTube creator culture in the 2010s."
+          },
+          {
+            "term": "like and subscribe",
+            "chinese": "点赞并订阅",
+            "ipa": "/ˌlaɪk ən səbˈskraɪb/",
+            "originalMeaning": "A stock request at the end of a video asking viewers to like it and subscribe to the channel; often quoted jokingly.",
+            "synonyms": [
+              "hit like and subscribe"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He ended every video with 'Don't forget to like and subscribe!'",
+              "My nephew said 'like and subscribe' after showing us his sandcastle."
+            ],
+            "historicalEvolution": "A YouTube catchphrase of the 2010s; its constant repetition made it a familiar joke in American popular culture."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlaɪk/",
+          "fastIpa": "/laɪk/",
+          "carefulSpeakerGuide": "One syllable: LIKE. A clear light l at the start, the full 'eye' glide, and a real k at the end.",
+          "fastSpeechFeatures": [
+            "Before another consonant the final k is often unreleased: 'like this' sounds like /laɪk̚ ðɪs/.",
+            "In 'leave a like' the v links into the weak article: /ˈli və ˈlaɪk/."
+          ],
+          "intonationAndChunking": "In 'like and subscribe' the stresses fall on LIKE and -SCRIBE. In 'How many likes did it get?' the focus is on LIKES.",
+          "keyDifference": "Keep the final k audible or at least closed; do not drop it or add a vowel after it ('lai-kuh')."
+        },
+        "grammar": {
+          "structure": "Regular transitive verb; countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "like",
+              "explanation": "Regular: like, liked, liking. In this sense it takes a direct object: 'like a post', 'like someone's photo'. The opposite action is 'unlike'. Note that 'I like your post' can mean either 'I enjoy it' or 'I tapped like'."
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "like",
+              "explanation": "The noun is countable: 'a like', 'ten thousand likes', 'get likes'. This noun use exists only in the online sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, extreme close-up of a thumb tapping a small heart icon on a phone screen showing a blurred photo of a beach sunset, a cozy blanket in the background; warm lamp light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/laɪk/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˌnoʊ tə fə ˈkeɪ ʃən",
-     "fastIpa": "ˌnoʊtəfəˈkeɪʃən",
-     "notes": "主重音在第四音节 -ca-；开头 no- 美式读 /noʊ/；海报标音用 oo 表 /oʊ/，本卡已重标。"
+    {
+      "id": "12",
+      "word": "feed",
+      "chinese": "动态",
+      "ipa": "/fid/",
+      "image": "vocab/social-media/12.webp",
+      "analysis": {
+        "translation": "动态；信息流",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'feed' is the standard American word for the stream of posts an app shows you, as in 'scrolling through my feed'.",
+          "evidence": [
+            "Americans say 'It popped up on my feed' and 'My feed is all dogs now'.",
+            "Facebook's 'News Feed' (2006) made the word familiar; Instagram and LinkedIn use it too.",
+            "TikTok users say 'For You page' (FYP) instead of 'feed' for its recommended stream."
+          ]
+        },
+        "terms": [
+          {
+            "term": "feed",
+            "chinese": "（信息）动态；信息流",
+            "ipa": "/fid/",
+            "originalMeaning": "The continuously updated stream of posts, photos and videos that a social app shows you, drawn from accounts you follow and recommendations.",
+            "synonyms": [
+              "timeline",
+              "stream",
+              "news feed"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My feed has been nothing but wedding photos all summer.",
+              "I muted a few accounts to clean up my feed."
+            ],
+            "historicalEvolution": "From the verb 'feed' (Old English 'fedan', to give food). The noun meant food for animals and then a supply of material into a machine; 'web feed' for automatic updates appeared around 2000, and Facebook's News Feed (2006) fixed the social-media sense."
+          },
+          {
+            "term": "news feed",
+            "chinese": "新闻推送；动态消息",
+            "ipa": "/ˈnuz ˌfid/",
+            "originalMeaning": "The main page of a social network showing a constantly updated list of posts from friends, pages and ads.",
+            "synonyms": [
+              "feed",
+              "timeline"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her engagement announcement was all over my news feed.",
+              "The company changed how posts are ranked in the news feed."
+            ],
+            "historicalEvolution": "Older journalism used 'news feed' for a wire service supply of stories; Facebook adopted the term for its home stream in 2006."
+          },
+          {
+            "term": "scroll through your feed",
+            "chinese": "刷动态",
+            "ipa": "/ˌskroʊl θru jɚ ˈfid/",
+            "originalMeaning": "To move down a social app's stream of posts with your finger, often aimlessly; close to the Chinese idea of browsing endlessly.",
+            "synonyms": [
+              "browse your feed",
+              "doomscroll"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I wasted an hour scrolling through my feed instead of studying.",
+              "He scrolls through his feed every morning before getting out of bed."
+            ],
+            "historicalEvolution": "'Scroll' (to move text on a screen) comes from rolling a paper scroll; the phrase became common with smartphones in the 2010s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfid/",
+          "fastIpa": "/fid/",
+          "carefulSpeakerGuide": "One syllable: FEED. Start with a real f, hold a long tense 'ee', and finish with a voiced d.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased: 'my feed' ends with /fid̚/.",
+            "The long vowel before the voiced d is held longer than in 'feet', which helps the listener hear d, not t."
+          ],
+          "intonationAndChunking": "In 'scrolling through my feed' the stress falls on SCROLL- and FEED. In 'news feed' the stronger stress is on NEWS.",
+          "keyDifference": "Keep the vowel long and the final d voiced so it doesn't sound like 'feet' or 'fee'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "feed",
+              "explanation": "Countable, usually with a possessive: 'my feed', 'your Instagram feed'. Preposition: 'on my feed' or 'in my feed'. The verb 'feed' is irregular (feed, fed, fed) but belongs to the food sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young man lying in bed in a dark room, his face lit by his phone as his thumb flicks up through a blurred stream of photos; cool screen glow as the only light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/fid/"
+      }
     },
-    "usageNotes": "手机语境里 notification 特指 app 弹窗推送；正式公文里的『通知』多用 notice，别把公司公告说成 notification。"
-   }
-  },
-  {
-   "id": "05",
-   "word": "platform",
-   "chinese": "平台",
-   "ipa": "ˈplætˌfɔrm",
-   "image": "vocab/social-media/05.webp",
-   "analysis": {
-    "sense": "A social media service or app — like Instagram, TikTok or X — where people create accounts and share content.",
-    "definition": "In the social media context, an online service or app that hosts user accounts and content and provides the tools to post, follow and interact.",
-    "forms": [
-     "platforms"
-    ],
-    "wordFamily": [
-     {
-      "word": "platform economy",
-      "pos": "noun",
-      "chinese": "平台经济"
-     }
-    ],
-    "synonyms": [
-     "app",
-     "service",
-     "site"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "feed（平台里的内容流，不是平台本身）"
-    ],
-    "examples": [
-     "TikTok is her main platform — that's where her audience is.",
-     "The platform removed the video for breaking its rules."
-    ],
-    "history": "来自法语 plateforme，字面『平坦的形状』（plat『平的』加 forme『形状』）：先指讲台、站台，后被计算机行业借指『承载其他应用的基础系统』，社交媒体 platform 正是这一引申——一个承载账号与内容的『台子』。",
-    "mnemonic": "plat（平）加 form（形状）= 一个平平的台子：所有人站到同一个台子上发帖、关注、互动，这个台子就是 platform。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Platform' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "科技与商业报道的标准词，日常聊天说『在哪个平台』也完全自然。"
+    {
+      "id": "13",
+      "word": "comment",
+      "chinese": "评论",
+      "ipa": "/ˈkɑmɛn(t)/",
+      "image": "vocab/social-media/13.webp",
+      "analysis": {
+        "translation": "评论",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'comment' is the standard American noun and verb for a reply written under a post or video.",
+          "evidence": [
+            "Americans say 'leave a comment', 'read the comments', 'the comment section'.",
+            "'Don't read the comments' is a common American joke about hostile replies.",
+            "'No comment' is the standard phrase for refusing to answer a reporter."
+          ]
+        },
+        "terms": [
+          {
+            "term": "comment",
+            "chinese": "评论；留言",
+            "ipa": "/ˈkɑmɛnt/",
+            "originalMeaning": "A written remark or reaction under a post, video or article; as a verb, to write such a reply or to give an opinion about something.",
+            "synonyms": [
+              "reply",
+              "remark",
+              "response"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Someone left a really rude comment on my cooking video.",
+              "She commented on every photo from my trip."
+            ],
+            "historicalEvolution": "From Latin 'commentum' (invention, interpretation), from 'comminisci' (to devise). It meant an explanatory note from the 1300s and a remark of opinion later; online comments date from early web forums and blogs."
+          },
+          {
+            "term": "comment section",
+            "chinese": "评论区",
+            "ipa": "/ˈkɑmɛnt ˌsɛkʃən/",
+            "originalMeaning": "The area under a post, video or article where people leave comments; often 'the comments'.",
+            "synonyms": [
+              "the comments",
+              "replies"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The comment section under that video turned into a huge argument.",
+              "I found the answer to my question in the comment section."
+            ],
+            "historicalEvolution": "A compound that became common with news websites and blogs in the 2000s."
+          },
+          {
+            "term": "comment on",
+            "chinese": "对……发表评论",
+            "ipa": "/ˈkɑmɛnt ɑn/",
+            "originalMeaning": "To give an opinion or write a reply about something specific; 'comment on a post', 'decline to comment on'.",
+            "synonyms": [
+              "remark on",
+              "respond to"
+            ],
+            "antonyms": [
+              "ignore"
+            ],
+            "examples": [
+              "The company declined to comment on the rumors.",
+              "My uncle comments on all my posts with emojis."
+            ],
+            "historicalEvolution": "'Comment on' has been the standard verb pattern since the 1500s, first for writing notes on a text."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkɑ.mɛnt/",
+          "fastIpa": "/ˈkɑmɛn(t)/",
+          "carefulSpeakerGuide": "Two syllables: KAH-ment, stress on the first. The first vowel is the open American 'ah' of 'father', not 'oh'. The second syllable has a clear 'eh' and ends in nt.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped or glottalized: /ˈkɑmɛn(t)/, especially before a consonant.",
+            "Before a vowel the t can flap: 'comment on' sounds like /ˈkɑmɛɾ ɑn/ or /ˈkɑmɛn ɑn/."
+          ],
+          "intonationAndChunking": "As noun and verb the stress is on the first syllable: COM-ment. In 'comment section' the stronger stress stays on COM. In 'leave a comment' the phrase ends on COM.",
+          "keyDifference": "Stress the first syllable, never 'com-MENT', and use 'ah', not 'oh' (KAH-ment, not KOH-ment)."
+        },
+        "grammar": {
+          "structure": "Countable noun; regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "comment",
+              "explanation": "Countable: 'a comment', 'the comments'. Common phrases: 'leave a comment', 'make a comment about', 'no comment'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "comment",
+              "explanation": "Regular: comment, commented, commenting. Usually 'comment on something'; it can take a that-clause ('He commented that…'). Do not say 'comment something' for a post; say 'comment on a post'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman on a city bus typing a reply with both thumbs on her phone, the screen showing a blurred list of replies under a video; soft overcast light through the window; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkɑmɛn(t)/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，科技语境全球一致；美式口语里具体指某个 app 时也常直接说 app，但讨论规则、审核、商业模式时必用 platform。",
-     "evidence": [
-      "美国科技媒体说 social media platforms 指 Instagram、TikTok、X 等",
-      "美国国会听证与报道中 platform 一词高频出现"
-     ]
+    {
+      "id": "14",
+      "word": "influencer",
+      "chinese": "网红",
+      "ipa": "/ˈɪnfluənsɚ/",
+      "image": "vocab/social-media/14.webp",
+      "analysis": {
+        "translation": "网红；有影响力的博主",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'influencer' is the standard American word for a person with a large online following who can shape what followers buy or think.",
+          "evidence": [
+            "US media, brands and the FTC all use 'influencer', e.g. rules for 'influencer marketing'.",
+            "Americans also say 'content creator' or just 'creator', which many influencers prefer as less salesy.",
+            "It can sound slightly mocking in casual speech ('He thinks he's an influencer')."
+          ]
+        },
+        "terms": [
+          {
+            "term": "influencer",
+            "chinese": "网红；有影响力的博主",
+            "ipa": "/ˈɪnfluənsɚ/",
+            "originalMeaning": "A person who has built a large, engaged audience on social media and can influence followers' opinions and purchases, often working with brands for pay.",
+            "synonyms": [
+              "content creator",
+              "creator",
+              "social media star"
+            ],
+            "antonyms": [
+              "follower"
+            ],
+            "examples": [
+              "The brand sent free sneakers to a dozen fitness influencers.",
+              "She quit her office job to become a full-time travel influencer."
+            ],
+            "historicalEvolution": "From 'influence' plus '-er'; 'influence' comes from Medieval Latin 'influentia' (a flowing in), first used of the stars' supposed power over people. 'Influencer' meant any person with sway from the 1600s; the social-media sense took off in the mid-2010s."
+          },
+          {
+            "term": "micro-influencer",
+            "chinese": "小网红；微型网红",
+            "ipa": "/ˈmaɪkroʊ ˌɪnfluənsɚ/",
+            "originalMeaning": "An influencer with a relatively small but loyal following, often a few thousand to about 100,000, usually in one niche.",
+            "synonyms": [
+              "niche creator"
+            ],
+            "antonyms": [
+              "mega-influencer",
+              "celebrity"
+            ],
+            "examples": [
+              "Local restaurants often work with micro-influencers instead of celebrities.",
+              "As a micro-influencer, he gets more replies than accounts ten times his size."
+            ],
+            "historicalEvolution": "Formed with the prefix 'micro-' (small) in marketing writing around 2016 to distinguish smaller creators from celebrity accounts."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɪn.flu.ən.sɚ/",
+          "fastIpa": "/ˈɪnfluənsɚ/",
+          "carefulSpeakerGuide": "Four syllables: IN-floo-un-sir, with strong stress on the FIRST syllable. Keep 'fl' together, then a weak 'un' and an r-colored ending like 'sir'.",
+          "fastSpeechFeatures": [
+            "The middle 'u-en' often compresses to /ˈɪnflwənsɚ/.",
+            "The ending -cer is a single r-colored schwa /sɚ/, not 'sah'."
+          ],
+          "intonationAndChunking": "Alone: IN-flu-en-cer. In 'fitness influencer' the stronger stress is on FIT-, with IN- secondary. In 'micro-influencer' MI- and IN- both carry stress, with IN- slightly stronger.",
+          "keyDifference": "Stress the first syllable, IN, not the second ('in-FLU-encer'), and end with an American r-colored 'sir'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "influencer",
+              "explanation": "Countable: 'an influencer', 'influencers'. Often used before another noun: 'influencer marketing', 'influencer culture'. Related forms: influence (noun and verb), influential (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a stylish young woman filming herself with a phone on a small tripod as she holds up a skincare bottle in a bright, plant-filled living room; soft daylight and a ring light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɪnfluənsɚ/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈplæt ˌfɔrm",
-     "fastIpa": "ˈplætˌfɔrm",
-     "notes": "重音在第一音节 plat-；æ 是大口『艾』音；词尾 form 的 r 美式要卷舌，不要读成英式的 fɔːm。"
-    },
-    "usageNotes": "本卡收社交媒体义（Instagram、TikTok 这类服务本身）；与《外卖》主题的 platform（外卖交易平台）同词、语境不同：共同核心都是『承载交易的线上台子』，但指代对象不同，别把外卖平台的例句搬到这里。"
-   }
-  },
-  {
-   "id": "06",
-   "word": "privacy",
-   "chinese": "隐私",
-   "ipa": "ˈpraɪvəsi",
-   "image": "vocab/social-media/06.webp",
-   "analysis": {
-    "sense": "Your right to keep personal information and activity to yourself, and to control who can see it online.",
-    "definition": "The state of being free from public attention, and the right to control what personal information others can see or collect about you.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "private",
-      "pos": "adjective",
-      "chinese": "私人的；私密的"
-     },
-     {
-      "word": "privately",
-      "pos": "adverb",
-      "chinese": "私下地"
-     }
-    ],
-    "synonyms": [
-     "secrecy",
-     "confidentiality"
-    ],
-    "antonyms": [
-     "exposure",
-     "publicity"
-    ],
-    "confusables": [
-     "private（形容词『私人的』，别和名词 privacy 混用）"
-    ],
-    "examples": [
-     "Check your privacy settings before you post photos of your kids.",
-     "She values her privacy and rarely posts anything personal."
-    ],
-    "history": "源自拉丁语 privatus（与公共事务分离的、私人的），由 privare（使分离）派生；privacy 的核心画面从古至今没变——把自己与公众『隔开』的那道界限。",
-    "mnemonic": "privacy 来自 private（私人的）：private 的东西加上 -cy 变成名词——『私人的状态』就是隐私，词形变化就是记忆点。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Privacy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "各语域通用；privacy settings（隐私设置）是所有美国平台设置页里的固定说法。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；读音有别：美式读 ˈpraɪvəsi（pri- 读 /praɪ/），英式常读 ˈprɪvəsi；本卡按美式收录，海报标音混乱已订正。",
-     "evidence": [
-      "美式词典（Merriam-Webster）首选读法为 ˈpraɪvəsi",
-      "美国平台设置页统一用 Privacy Settings 一词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈpraɪ və si",
-     "fastIpa": "ˈpraɪvəsi",
-     "notes": "美式读法重音在第一音节，pri- 读 /praɪ/（像 price 的开头）；不要按英式读成 /ˈprɪvəsi/。"
-    },
-    "usageNotes": "⚠️ 海报标音『prervesi』拼写混乱，本卡订正为美式 ˈpraɪvəsi。privacy 是不可数名词：说『注重隐私』用 value privacy，不加 a、不加复数。"
-   }
-  },
-  {
-   "id": "07",
-   "word": "post",
-   "chinese": "帖子",
-   "ipa": "poʊst",
-   "image": "vocab/social-media/07.webp",
-   "analysis": {
-    "sense": "A piece of content — text, photo or video — published on social media; also the act of publishing it.",
-    "definition": "As a noun, a message, photo or video shared on a social media platform or forum; as a verb, to publish such content online.",
-    "forms": [
-     "posts",
-     "posted",
-     "posting"
-    ],
-    "wordFamily": [
-     {
-      "word": "poster",
-      "pos": "noun",
-      "chinese": "海报；发帖人"
-     },
-     {
-      "word": "posting",
-      "pos": "noun",
-      "chinese": "帖子；发布"
-     }
-    ],
-    "synonyms": [
-     "update",
-     "upload"
-    ],
-    "antonyms": [
-     "draft"
-    ],
-    "confusables": [
-     "poster（海报/发帖人，不是帖子本身）"
-    ],
-    "examples": [
-     "Her latest post got two thousand likes.",
-     "I usually post on Instagram twice a week."
-    ],
-    "history": "名词 post 的『帖子』义来自早期网络论坛：把消息『钉』在公告板上，就像把信塞进邮筒（post 也有『邮寄、张贴』义，同源于拉丁语 ponere『放置』）；社交媒体时代固定为平台上发布的每一条内容。",
-    "mnemonic": "post 的老本行是『把东西放出去、贴出去』：邮寄是把信放出去，发帖是把内容放出去——一个动作，两个时代。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Post' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "社交媒体日常用语，动词名词同形；正式写作里描述发布行为可用 publish。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "『帖子/发帖』的网络义由美国早期论坛与社交平台（Facebook、Twitter）定型并输出全球，是地道的美式网络用语。",
-     "evidence": [
-      "Facebook 时代起 post 固定为平台内容单位，如 Facebook post",
-      "美国人日常说 post a photo / write a post"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "poʊst",
-     "fastIpa": "poʊst",
-     "notes": "单音节；美式 o 读 /oʊ/ 双元音；海报标音『poost』把 oʊ 写成 oo，本卡已重标。"
-    },
-    "usageNotes": "post 名动同形：a post 是『一条帖子』，to post 是『发帖』；注意别和 poster（海报）混淆。另有 post 作『邮政/职位』的旧义，靠语境区分。"
-   }
-  },
-  {
-   "id": "08",
-   "word": "profile",
-   "chinese": "个人资料",
-   "ipa": "ˈproʊˌfaɪl",
-   "image": "vocab/social-media/08.webp",
-   "analysis": {
-    "sense": "Your page on a social platform: your photo, name, bio and posts — the identity you show other users.",
-    "definition": "On social media, the page that presents a user's photo, name, bio and content; more generally, a short description of a person or thing.",
-    "forms": [
-     "profiles"
-    ],
-    "wordFamily": [
-     {
-      "word": "profile picture",
-      "pos": "noun",
-      "chinese": "头像"
-     }
-    ],
-    "synonyms": [
-     "account page",
-     "bio page"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "avatar（专指头像图片本身，不是整个资料页）"
-    ],
-    "examples": [
-     "Her profile says she's a photographer based in LA.",
-     "Tap his profile to see all his posts."
-    ],
-    "history": "源自意大利语 profilo（轮廓、侧面像），由拉丁语 pro-（向前）加 filum（线）构成，本义是『用线条勾出的侧脸轮廓』；社交媒体的 profile 正是这个隐喻——你在网上勾给别人看的那张『侧脸』。",
-    "mnemonic": "profile 本是『侧脸轮廓线』：网上那页照片加简介，就是你递给全世界的侧脸——画面一出来，词就记住了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Profile' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "各语域通用；profile picture（头像）、profile page（主页）是平台固定说法。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；社交媒体『个人主页』义由美国平台定型，全球一致。",
-     "evidence": [
-      "美国平台统一用 profile 指用户主页，如 Instagram profile",
-      "profile picture 是两地共同的说法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈproʊ ˌfaɪl",
-     "fastIpa": "ˈproʊˌfaɪl",
-     "notes": "重音在第一音节；pro- 美式读 /proʊ/；海报标音把 oʊ 写成 oo，本卡已重标。"
-    },
-    "usageNotes": "profile 指整个『个人资料页』，头像本身叫 profile picture 或 avatar，别把一张头像说成 profile。keep a low profile 是习语『保持低调』，与社交媒体无关。"
-   }
-  },
-  {
-   "id": "09",
-   "word": "share",
-   "chinese": "分享",
-   "ipa": "ʃɛr",
-   "image": "vocab/social-media/09.webp",
-   "analysis": {
-    "sense": "To repost or send content to others on social media; the button and the act that spread a post further.",
-    "definition": "On social media, to pass content on to other people — reposting it or sending it to friends; in general use, to divide or use something jointly with others.",
-    "forms": [
-     "shares",
-     "shared",
-     "sharing"
-    ],
-    "wordFamily": [
-     {
-      "word": "shared",
-      "pos": "adjective",
-      "chinese": "共享的"
-     },
-     {
-      "word": "sharing",
-      "pos": "noun",
-      "chinese": "分享"
-     }
-    ],
-    "synonyms": [
-     "repost",
-     "forward",
-     "pass along"
-    ],
-    "antonyms": [
-     "keep to yourself",
-     "withhold"
-    ],
-    "confusables": [
-     "sheer（纯粹的，读音相近）"
-    ],
-    "examples": [
-     "Please share this post if you found it helpful.",
-     "He shared the video with our group chat."
-    ],
-    "history": "源自古英语 scearu（份额、切割），与 shear（剪）同源：本义是『把一份东西切出来分给别人』；社交媒体的 share 把这个动作搬到了线上——把内容『切一份』送到别人的信息流里。",
-    "mnemonic": "share 的祖先是『剪下一份』：点一下分享，就是把这条内容剪一份送给朋友——老动作，新按钮。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Share' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语高频动词；社交媒体语境里是平台核心动作之一，与 like、comment 并列。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；『转发/分享内容』义由美国平台（Facebook 的 Share 按钮）定型，全球通用。",
-     "evidence": [
-      "Facebook 的 Share 按钮定型了这一网络义",
-      "美国人日常说 Share this with your friends"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ʃɛr",
-     "fastIpa": "ʃɛr",
-     "notes": "单音节；开头 sh 读 /ʃ/；美式带 r 音，读 /ʃɛr/，别读成英式不带 r 的长音。"
-    },
-    "usageNotes": "share 在社交媒体上是『转发给他人』，自己原创发布要用 post；另外 share 还有『股份』义（a share of stock），靠语境区分。"
-   }
-  },
-  {
-   "id": "10",
-   "word": "story",
-   "chinese": "限时动态",
-   "ipa": "ˈstɔri",
-   "image": "vocab/social-media/10.webp",
-   "analysis": {
-    "sense": "On Instagram, Snapchat and similar apps, a photo or short video that disappears after 24 hours.",
-    "definition": "In the social media sense, a short photo or video update that stays visible for only 24 hours; in general use, an account of real or imagined events told to entertain.",
-    "forms": [
-     "stories"
-    ],
-    "wordFamily": [
-     {
-      "word": "storyteller",
-      "pos": "noun",
-      "chinese": "讲故事的人"
-     }
-    ],
-    "synonyms": [
-     "snap",
-     "status update"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "history（历史；与 story 同源但义不同）"
-    ],
-    "examples": [
-     "She posted a story from the concert last night.",
-     "Check his story — the link is only up for a day."
-    ],
-    "history": "源自拉丁语 historia（历史、叙述），经古法语 estoire 进入英语；本义就是『讲一件事』。2013 年 Snapchat 首创 Stories 功能、后被 Instagram 采用：把一天的片段串成一个会消失的『故事』，词义由此多出限时动态一层。",
-    "mnemonic": "story 本是『讲一件事』：限时动态就是把你的一天讲成一个 24 小时后散场的故事——讲完就消失，正是它的卖点。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Story' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "社交媒体日常用语；美国人会直接说 Post it to your story 或看语境说 Instagram story。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "限时动态义是美国平台创造的：Snapchat 2013 年推出 Stories，Instagram 2016 年跟进，是地道的美国平台产物。",
-     "evidence": [
-      "Snapchat（美国公司）2013 年首创 Stories 功能",
-      "Instagram Stories 为美国平台跟进的同名功能"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈstɔ ri",
-     "fastIpa": "ˈstɔri",
-     "notes": "重音在第一音节；美式 stor- 带 r 音读 /stɔr/；词尾 -y 读 /i/。"
-    },
-    "usageNotes": "⚠️ 海报 gloss 给的是『故事』（story 的通用义），但在本帖社交媒体主题下 story 特指 24 小时消失的『限时动态/快拍』，卡面已订正；日常说『讲个故事』仍是 tell a story，两个义项靠语境区分。"
-   }
-  },
-  {
-   "id": "11",
-   "word": "like",
-   "chinese": "点赞",
-   "ipa": "laɪk",
-   "image": "vocab/social-media/11.webp",
-   "analysis": {
-    "sense": "To tap the thumbs-up or heart on a post to show approval; the count of those taps a post receives.",
-    "definition": "As a verb, to show you approve of a post by tapping its like button; as a noun, each such tap counted as approval — a post's likes.",
-    "forms": [
-     "likes",
-     "liked",
-     "liking"
-    ],
-    "wordFamily": [
-     {
-      "word": "likable",
-      "pos": "adjective",
-      "chinese": "讨人喜欢的"
-     }
-    ],
-    "synonyms": [
-     "upvote",
-     "heart",
-     "endorse"
-    ],
-    "antonyms": [
-     "dislike"
-    ],
-    "confusables": [
-     "like（介词『像』/ 口头填充词 like，与本义不同）"
-    ],
-    "examples": [
-     "Like this post if you agree.",
-     "The video hit a million likes in two days."
-    ],
-    "history": "动词 like 源自古英语 lician（使愉悦、与……相配）；2009 年 Facebook 推出 Like 按钮（竖起的大拇指），like 由此从『喜欢』变成一个可计数的点击动作，名词『一个赞』也是这时才有的新义。",
-    "mnemonic": "like 本是心里『喜欢』；Facebook 把它做成了一个按钮——喜欢从此可以数出来：点一下，就是一个 like。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Like' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "社交媒体最基础的日常用词；名词『赞』的说法（get likes）在口语和报道里都极常见。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "点赞义是美国平台创造的：Facebook（美国公司）2009 年上线 Like 按钮，这一义项是地道的美式网络产物，后输出全球。",
-     "evidence": [
-      "Facebook 2009 年推出 Like 按钮，定型点赞义",
-      "美国人日常说 hit like / a million likes"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "laɪk",
-     "fastIpa": "laɪk",
-     "notes": "单音节；i 读双元音 /aɪ/；词尾 k 要收住，别拖成长音。"
-    },
-    "usageNotes": "本卡只收『点赞』义，与《老外口头禅》主题的 like（介词『像』+ 口头填充词，如 It was, like, huge）同形不同义：那个 like 不能数、不能点击，这个 like 可以 get a million likes。like 还有动词『喜欢』的本义（I like it），点赞义正是从它长出来的。"
-   }
-  },
-  {
-   "id": "12",
-   "word": "feed",
-   "chinese": "动态",
-   "ipa": "fid",
-   "image": "vocab/social-media/12.webp",
-   "analysis": {
-    "sense": "The stream of posts and updates from accounts you follow, shown in the app when you open it.",
-    "definition": "The continuously updated stream of content — posts, photos, videos — that a social platform shows you, drawn from accounts you follow and its recommendations.",
-    "forms": [
-     "feeds"
-    ],
-    "wordFamily": [
-     {
-      "word": "feedback",
-      "pos": "noun",
-      "chinese": "反馈"
-     }
-    ],
-    "synonyms": [
-     "timeline",
-     "stream",
-     "home page"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "feedback（反馈，只差一个 back，义完全不同）"
-    ],
-    "examples": [
-     "My feed is full of travel photos today.",
-     "I saw it on my feed this morning."
-    ],
-    "history": "feed 本是动词『喂食』（古英语 fedan）；网络时代被借作名词，指平台像投喂一样源源不断送到你面前的那条内容流——你刷得越久，它喂得越多，这个隐喻正是各平台算法的核心。",
-    "mnemonic": "feed 就是『投喂』：平台把帖子一条条喂到你眼前，你低头刷手机的样子，就是在被 feed——画面扎心，但记得牢。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Feed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "社交媒体日常用语；news feed 是 Facebook 定型的说法，美国人也常直接说 my feed。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "内容流义由美国平台定型：Facebook 2006 年推出 News Feed，这一用法是地道的美国互联网产物。",
-     "evidence": [
-      "Facebook 2006 年上线 News Feed 功能",
-      "美国人日常说 scroll through my feed"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "fid",
-     "fastIpa": "fid",
-     "notes": "单音节；ee 读长音 /i/；词尾 d 收住，不要读成『飞的』。"
-    },
-    "usageNotes": "feed 指『刷到的内容流』整体，不是单条帖子；feedback（反馈）是另一个词，别混。作动词时 feed 仍是『喂；饲养』的本义。"
-   }
-  },
-  {
-   "id": "13",
-   "word": "comment",
-   "chinese": "评论",
-   "ipa": "ˈkɑˌmɛnt",
-   "image": "vocab/social-media/13.webp",
-   "analysis": {
-    "sense": "A written reply or reaction under a post; also to write such a reply.",
-    "definition": "A remark or opinion written in response to a post, video or article; as a verb, to write such a response or to remark on something.",
-    "forms": [
-     "comments",
-     "commented",
-     "commenting"
-    ],
-    "wordFamily": [
-     {
-      "word": "commentary",
-      "pos": "noun",
-      "chinese": "解说；评论集"
-     },
-     {
-      "word": "commentator",
-      "pos": "noun",
-      "chinese": "评论员；解说员"
-     }
-    ],
-    "synonyms": [
-     "reply",
-     "remark",
-     "response"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "commend（赞扬，拼写相近）"
-    ],
-    "examples": [
-     "She left a sweet comment under my photo.",
-     "Hundreds of people commented on the video."
-    ],
-    "history": "源自拉丁语 commentum（虚构、解释），由 com- 加 mentum（与 mens『心智』相关）构成，本义是『心里想出来的话』；从学术批注到帖子下方的留言，comment 始终是『针对某个内容说出自己的想法』。",
-    "mnemonic": "comment = 把心里的想法（ment- 是『想』）写到内容下面：你在帖子下方打的那行字，就是你的 comment。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Comment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "各语域通用；社交媒体里动词名词同形，leave a comment 是最地道的搭配。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；留言义随美国平台的评论区功能定型，全球一致。",
-     "evidence": [
-      "美国平台评论区统一称 comments section",
-      "leave a comment 是两地共同的地道搭配"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈkɑ ˌmɛnt",
-     "fastIpa": "ˈkɑˌmɛnt",
-     "notes": "重音在第一音节；美式 o 读 /ɑ/；海报标音的 a: 已按美式订正为 /ɑ/。"
-    },
-    "usageNotes": "comment 区是 comments section；对真人当面评价时 No comment. 是固定说法『无可奉告』。comment on 是动词搭配：comment on the post。"
-   }
-  },
-  {
-   "id": "14",
-   "word": "influencer",
-   "chinese": "网红",
-   "ipa": "ˈɪnfluənsɚ",
-   "image": "vocab/social-media/14.webp",
-   "analysis": {
-    "sense": "A person with a large online following who can shape what followers buy, watch or believe.",
-    "definition": "Someone who has built a large, engaged audience on social media and is able to influence followers' opinions and purchases, often working with brands for pay.",
-    "forms": [
-     "influencers"
-    ],
-    "wordFamily": [
-     {
-      "word": "influence",
-      "pos": "noun",
-      "chinese": "影响；影响力"
-     },
-     {
-      "word": "influential",
-      "pos": "adjective",
-      "chinese": "有影响力的"
-     }
-    ],
-    "synonyms": [
-     "creator",
-     "KOL",
-     "internet celebrity"
-    ],
-    "antonyms": [
-     "nobody"
-    ],
-    "confusables": [
-     "influenza（流感，词源同为『流入』，别混）"
-    ],
-    "examples": [
-     "The brand paid an influencer to promote the skincare line.",
-     "She became a travel influencer with two million followers."
-    ],
-    "history": "源自拉丁语 influere（流入），古人相信星辰的『流出物』会影响人的命运，influence 由此得名；influencer 是社交媒体时代的新造词——影响力不再来自星辰，而来自粉丝量，2010 年代随 Instagram 营销兴起而普及。",
-    "mnemonic": "influence 是『流进来的影响』：influencer 就是那个能把影响『流』进成千上万人手机里的人——词根画面自带传播感。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Influencer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "营销与媒体报道的标准词，日常聊天也常用；语气中性，有时带一点调侃。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "influencer 的网红义在美国社交媒体营销行业定型（Instagram 品牌合作），后输出全球；中国语境的 KOL 与之对应。",
-     "evidence": [
-      "美国 Instagram 品牌营销催生 influencer economy 说法",
-      "Merriam-Webster 于 2019 年正式收录 influencer 的网红义"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈɪn flu ən sɚ",
-     "fastIpa": "ˈɪnfluənsɚ",
-     "notes": "重音在第一音节；词尾 -cer 美式读儿化音 /sɚ/；海报标音的 ser 已按美式订正。"
-    },
-    "usageNotes": "influencer 强调『能带货、能影响决策』，与单纯出名的 celebrity 不同；近几年美国人也爱用 creator（创作者）自称，语气更职业化。"
-   }
-  },
-  {
-   "id": "15",
-   "word": "follow",
-   "chinese": "关注",
-   "ipa": "ˈfɑloʊ",
-   "image": "vocab/social-media/15.webp",
-   "analysis": {
-    "sense": "To subscribe to someone's account so their posts appear in your feed; the basic connection on social platforms.",
-    "definition": "On social media, to choose to see another account's posts in your feed by tapping Follow; in general use, to go or come after someone or something.",
-    "forms": [
-     "follows",
-     "followed",
-     "following"
-    ],
-    "wordFamily": [
-     {
-      "word": "follower",
-      "pos": "noun",
-      "chinese": "粉丝；追随者"
-     },
-     {
-      "word": "following",
-      "pos": "noun",
-      "chinese": "粉丝群；下列"
-     }
-    ],
-    "synonyms": [
-     "subscribe",
-     "add"
-    ],
-    "antonyms": [
-     "unfollow",
-     "block"
-    ],
-    "confusables": [
-     "follow up（跟进，是短语动词，义不同）"
-    ],
-    "examples": [
-     "Follow me on Instagram for daily recipes.",
-     "I follow a few photographers for inspiration."
-    ],
-    "history": "源自古英语 folgian（跟随、伴随），词根与 folk（人们）相关，本义就是『跟着人走』；社交媒体把『跟着看』做成一个按钮：点了 follow，对方今后的每条动态都会『跟』到你的信息流里。",
-    "mnemonic": "follow 的本义是迈开腿『跟在后面走』：点了关注，你就是在网上跟在这个人后面走——他发什么，你都能跟上。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Follow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "社交媒体最基础的动作词，日常口语高频；follow back 是『回关』的地道说法。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；『关注账号』义由美国平台（Twitter 的 Follow 按钮）定型，全球一致。",
-     "evidence": [
-      "Twitter（美国平台）以 Follow 按钮定型关注义",
-      "follow back / unfollow 是两地共同的网络说法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈfɑ loʊ",
-     "fastIpa": "ˈfɑloʊ",
-     "notes": "重音在第一音节；美式 o 读 /ɑ/、词尾 -low 读 /loʊ/；海报标音的 oo 已按美式重标。"
-    },
-    "usageNotes": "follow 是单向的：你 follow 明星，明星不必回关；双向好友关系在 Facebook 叫 friend，别混。follow up（跟进邮件、后续）是另一个短语。"
-   }
-  },
-  {
-   "id": "16",
-   "word": "viral",
-   "chinese": "病毒式传播的",
-   "ipa": "ˈvaɪrəl",
-   "image": "vocab/social-media/16.webp",
-   "analysis": {
-    "sense": "Spreading extremely fast online from person to person, like a virus — said of videos, posts and memes.",
-    "definition": "Spreading rapidly across the internet as people share it with each other, in a pattern compared to how a virus passes from person to person.",
-    "forms": [
-     "virally"
-    ],
-    "wordFamily": [
-     {
-      "word": "virus",
-      "pos": "noun",
-      "chinese": "病毒"
-     }
-    ],
-    "synonyms": [
-     "trending",
-     "explosive",
-     "widely shared"
-    ],
-    "antonyms": [
-     "ignored",
-     "unnoticed"
-    ],
-    "confusables": [
-     "viral（医学义『病毒性的』，如 viral infection）"
-    ],
-    "examples": [
-     "The clip went viral overnight — ten million views by morning.",
-     "It's a viral dance challenge everyone's doing."
-    ],
-    "history": "由 virus（病毒，拉丁语本义『毒液』）加形容词后缀 -al 构成；医学义是『病毒引起的』，1990 年代营销人借这个画面造出 viral marketing——让信息像病毒一样人传人，go viral 由此成为网络爆红的标准说法。",
-    "mnemonic": "viral 的画面就是病毒传播：一传十、十传百——一条视频一夜之间『感染』全网，就是 go viral。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Viral' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语与媒体报道都高频；固定搭配 go viral（爆红）必须整体记。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "网络爆红义源自美国营销界的 viral marketing 概念（1990 年代 Hotmail 增长案例），后随美国平台扩散全球。",
-     "evidence": [
-      "viral marketing 概念 1990 年代在美国营销界定型",
-      "go viral 是美国媒体报道网络爆红的标准短语"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈvaɪ rəl",
-     "fastIpa": "ˈvaɪrəl",
-     "notes": "重音在第一音节；vi- 读 /vaɪ/ 双元音；词尾 -ral 轻读 /rəl/，带 r 音。"
-    },
-    "usageNotes": "viral 在本帖是褒义的『爆红』，但在医学语境里 viral infection 是『病毒感染』（中性偏负面）；说一条内容爆红要用 go viral，不能单说 It is viral 就完事——可以，但 go viral 更地道。⚠️ viral 的医学义『病毒的、病毒性的』另有专条收于《细菌病毒》主题，两条不要互相替换。"
-   }
-  },
-  {
-   "id": "17",
-   "word": "trend",
-   "chinese": "趋势",
-   "ipa": "trɛnd",
-   "image": "vocab/social-media/17.webp",
-   "analysis": {
-    "sense": "Something currently popular online — a topic, sound, dance or style that many people are copying right now.",
-    "definition": "On social media, a topic, hashtag, song or style that is suddenly popular; in general use, the general direction in which something is changing.",
-    "forms": [
-     "trends",
-     "trended",
-     "trending"
-    ],
-    "wordFamily": [
-     {
-      "word": "trending",
-      "pos": "adjective",
-      "chinese": "热门的；上趋势的"
-     },
-     {
-      "word": "trendy",
-      "pos": "adjective",
-      "chinese": "时髦的"
-     }
-    ],
-    "synonyms": [
-     "craze",
-     "fad",
-     "movement"
-    ],
-    "antonyms": [
-     "decline"
-    ],
-    "confusables": [
-     "trending（形容词『正热门的』，是 trend 的现在分词形）"
-    ],
-    "examples": [
-     "That dance is the latest trend on TikTok.",
-     "The hashtag trended worldwide for two days."
-    ],
-    "history": "源自古英语 trendan（转动、滚动），本义是『朝某个方向转过去』；先引申为河流、山势的走向，再引申为社会潮流的方向，社交媒体时代专指当下正在蹿红的话题与玩法。",
-    "mnemonic": "trend 的祖先是『转弯』：潮水转了方向，大家跟着转——趋势就是人群集体转向的那个方向。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Trend' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "各语域通用；trending 是平台热搜区的固定说法（Trending 页/榜）。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；『热搜话题』义由美国平台 Twitter 的 Trending Topics 定型，全球通用。",
-     "evidence": [
-      "Twitter 的 Trending 功能定型了 trend 的热搜义",
-      "美国人日常说 What's trending today"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "trɛnd",
-     "fastIpa": "trɛnd",
-     "notes": "单音节；开头 tr- 连读成 /tr/，别加元音读成『特润德』；e 读短音 /ɛ/。"
-    },
-    "usageNotes": "trend 可作动词：The topic trended all day（这话题热搜了一整天）；trendy 形容人/物『时髦』，fad 则指来得快去得快的短暂风潮，trend 的持续性更强。"
-   }
-  },
-  {
-   "id": "18",
-   "word": "hashtag",
-   "chinese": "话题标签",
-   "ipa": "ˈhæʃˌtæɡ",
-   "image": "vocab/social-media/18.webp",
-   "analysis": {
-    "sense": "A word or phrase after the # symbol that labels a post and makes it findable under a topic.",
-    "definition": "A word or phrase preceded by the symbol #, used on social media to categorize posts and make them searchable by topic; also the symbol's name in this use.",
-    "forms": [
-     "hashtags"
-    ],
-    "wordFamily": [
-     {
-      "word": "hash",
-      "pos": "noun",
-      "chinese": "井号；碎肉菜"
-     },
-     {
-      "word": "tag",
-      "pos": "noun",
-      "chinese": "标签"
-     }
-    ],
-    "synonyms": [
-     "topic tag",
-     "label"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "hash brown（薯饼，hash 的另一个义）"
-    ],
-    "examples": [
-     "Add a few hashtags so more people can find your post.",
-     "The campaign used the hashtag #SaveTheBees."
-    ],
-    "history": "由 hash（# 号，源自该符号像切碎的刻痕，与 hash『切碎』同源）加 tag（标签）拼成；2007 年美国用户 Chris Messina 在 Twitter 上提议用 # 给话题分组，hashtag 由此诞生，是社交媒体原生词汇。",
-    "mnemonic": "hashtag = hash（#）+ tag（标签）：井号后面挂个标签，帖子就被分进了同一个话题筐——构成即定义。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Hashtag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "社交媒体日常用语；口语里美国人会把 hashtag 直接说进句子：Hashtag blessed."
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "hashtag 是地道的美国平台产物：2007 年在 Twitter（美国）上被提议并采用，后成为全平台标准。",
-     "evidence": [
-      "2007 年 Chris Messina 在 Twitter 提议 # 分组用法",
-      "牛津词典 2014 年收录 hashtag 一词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈhæʃ ˌtæɡ",
-     "fastIpa": "ˈhæʃˌtæɡ",
-     "notes": "重音在第一音节；两个 a 都读 /æ/ 大口音；sh 读 /ʃ/，别读成 s。"
-    },
-    "usageNotes": "hashtag 既指『#标签』这个整体，也常被用来指 # 符号本身（正式场合 # 叫 pound sign 或 number sign）；写标签时词组要连写无空格：#socialmedia。"
-   }
-  },
-  {
-   "id": "19",
-   "word": "follower",
-   "chinese": "粉丝",
-   "ipa": "ˈfɑloʊɚ",
-   "image": "vocab/social-media/19.webp",
-   "analysis": {
-    "sense": "A person who follows your account and sees your posts in their feed; your audience count on a platform.",
-    "definition": "Someone who has chosen to follow an account on social media, so that its posts appear in their feed; more generally, a supporter or admirer of a person or idea.",
-    "forms": [
-     "followers"
-    ],
-    "wordFamily": [
-     {
+    {
+      "id": "15",
       "word": "follow",
-      "pos": "verb",
-      "chinese": "关注；跟随"
-     },
-     {
-      "word": "following",
-      "pos": "noun",
-      "chinese": "粉丝群"
-     }
-    ],
-    "synonyms": [
-     "fan",
-     "subscriber",
-     "supporter"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "following（你关注的人/你的粉丝群，别和 follower 单数混）"
-    ],
-    "examples": [
-     "She has over a million followers on TikTok.",
-     "Most of his followers are from the US."
-    ],
-    "history": "由 follow（跟随，古英语 folgian）加表示人的后缀 -er 构成，字面『跟在后面的人』；社交媒体把它量化成主页上那个数字——你的 follower 数就是公开计数的『跟随者』人数。",
-    "mnemonic": "follower = follow + er（人）：点过关注、跟在你账号后面的人，一个一个数出来，就是粉丝数。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Follower' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "社交媒体日常用语；统计语境里 follower count（粉丝数）是固定说法。"
+      "chinese": "关注",
+      "ipa": "/ˈfɑloʊ/",
+      "image": "vocab/social-media/15.webp",
+      "analysis": {
+        "translation": "关注",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'follow' is the standard American verb for subscribing to an account so its posts show up in your feed.",
+          "evidence": [
+            "Americans say 'follow me on Instagram', 'I followed her back', 'Who do you follow?'",
+            "The Follow button uses the same word on every major US platform.",
+            "'Unfollow' and 'follow back' are everyday terms."
+          ]
+        },
+        "terms": [
+          {
+            "term": "follow",
+            "chinese": "关注",
+            "ipa": "/ˈfɑloʊ/",
+            "originalMeaning": "On social media, to choose to see an account's posts in your feed by tapping its Follow button; in general use, to go or come after someone or something.",
+            "synonyms": [
+              "subscribe to",
+              "keep up with"
+            ],
+            "antonyms": [
+              "unfollow",
+              "block"
+            ],
+            "examples": [
+              "I followed the bakery after I tried their croissants.",
+              "You should follow her if you like hiking photos."
+            ],
+            "historicalEvolution": "From Old English 'folgian' (to go after, accompany, serve). The sense of keeping track of a person's activity ('follow a team') is old; Twitter made 'follow' an online action around 2007."
+          },
+          {
+            "term": "follow back",
+            "chinese": "回关",
+            "ipa": "/ˌfɑloʊ ˈbæk/",
+            "originalMeaning": "To follow someone who already follows you.",
+            "synonyms": [
+              "return the follow"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He followed me first, so I followed him back.",
+              "She only follows back people she actually knows."
+            ],
+            "historicalEvolution": "A phrasal verb that grew up on Twitter and Instagram in the late 2000s."
+          },
+          {
+            "term": "unfollow",
+            "chinese": "取消关注",
+            "ipa": "/ʌnˈfɑloʊ/",
+            "originalMeaning": "To stop following an account so its posts no longer appear in your feed.",
+            "synonyms": [
+              "stop following",
+              "mute"
+            ],
+            "antonyms": [
+              "follow"
+            ],
+            "examples": [
+              "I unfollowed him after he posted the same meme ten times.",
+              "She'll know if you unfollow her."
+            ],
+            "historicalEvolution": "Formed with 'un-' (reverse) and 'follow' in the late 2000s, alongside 'unfriend'."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfɑ.loʊ/",
+          "fastIpa": "/ˈfɑloʊ/",
+          "carefulSpeakerGuide": "Two syllables: FAH-loh, stress on the first. The first vowel is the open American 'ah' of 'father'; the second is a gliding 'oh'. Use a light l, not an r.",
+          "fastSpeechFeatures": [
+            "Before a vowel the final glide links with a w: 'follow us' sounds like /ˈfɑloʊ wʌs/.",
+            "In 'follow back' the stress shifts to BACK, and 'follow' stays light."
+          ],
+          "intonationAndChunking": "Alone: FOL-low. In 'follow me on Instagram' the stress falls on FOL- and IN-. In 'follow back' the stronger stress is on BACK.",
+          "keyDifference": "Use American 'ah' (FAH-loh), not British 'aw' or short 'o', and keep the l light and clear, not r."
+        },
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "follow",
+              "explanation": "Regular: follow, followed, following. Transitive: 'follow someone', 'follow an account'. 'Follow someone on Instagram' names the platform with 'on'. Nouns: 'a follow' (one act of following, informal), 'follower', and 'following' ('She has a big following')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, over-the-shoulder shot of a young man in a coffee shop tapping a button under a blurred profile header on his phone, a cappuccino beside him; warm natural light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfɑloʊ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；粉丝义随美国平台的 follower 计数定型，全球一致；美式读音词尾带儿化音 /ɚ/。",
-     "evidence": [
-      "美国平台主页统一显示 followers 计数",
-      "美式读法 follower 词尾为 /oʊɚ/，带 r 音"
-     ]
+    {
+      "id": "16",
+      "word": "viral",
+      "chinese": "病毒式传播的",
+      "ipa": "/ˈvaɪrl̩/",
+      "image": "vocab/social-media/16.webp",
+      "analysis": {
+        "translation": "病毒式传播的；爆火的",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'viral' is the everyday American word for a video, post or meme that spreads very fast online, usually in 'go viral'.",
+          "evidence": [
+            "American news constantly reports that a clip 'went viral'.",
+            "Collocations: 'a viral video', 'viral post', 'viral moment'.",
+            "Its medical sense ('a viral infection') stays common, and context separates the two."
+          ]
+        },
+        "terms": [
+          {
+            "term": "viral",
+            "chinese": "病毒式传播的；爆火的",
+            "ipa": "/ˈvaɪrəl/",
+            "originalMeaning": "Spreading extremely fast across the internet as people share it, the way a virus passes from person to person; literally, caused by a virus.",
+            "synonyms": [
+              "trending",
+              "blowing up",
+              "widespread"
+            ],
+            "antonyms": [
+              "obscure",
+              "unnoticed"
+            ],
+            "examples": [
+              "A viral video of a cat playing piano got him millions of views.",
+              "The bakery's viral cake sold out every morning for a month."
+            ],
+            "historicalEvolution": "From 'virus' plus '-al'; 'virus' is Latin for poison. 'Viral' meant 'of a virus' from the 1940s; 'viral marketing' appeared in the 1990s, and 'go viral' became common with YouTube in the late 2000s."
+          },
+          {
+            "term": "go viral",
+            "chinese": "爆火；疯传",
+            "ipa": "/ˌɡoʊ ˈvaɪrəl/",
+            "originalMeaning": "To suddenly spread widely online and be seen by huge numbers of people.",
+            "synonyms": [
+              "blow up",
+              "take off",
+              "spread like wildfire"
+            ],
+            "antonyms": [
+              "flop"
+            ],
+            "examples": [
+              "His joke about airport food went viral overnight.",
+              "Nobody can predict which posts will go viral."
+            ],
+            "historicalEvolution": "The phrase spread in the late 2000s as YouTube videos began reaching millions of viewers through sharing."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈvaɪ.rəl/",
+          "fastIpa": "/ˈvaɪrl̩/",
+          "carefulSpeakerGuide": "Two syllables: VY-rul, stress on the first. Start with a buzzing v (lower lip on upper teeth), then 'eye', then a quick 'rul' ending in a dark l.",
+          "fastSpeechFeatures": [
+            "The second syllable often becomes a syllabic l after r: /ˈvaɪrl̩/.",
+            "In 'went viral' the t is unreleased before v: /wɛn(t) ˈvaɪrl̩/."
+          ],
+          "intonationAndChunking": "In 'go viral' and 'went viral' the main stress falls on VI-. In 'a viral video' both VI- and VI- (of video) carry stress, with the second slightly stronger.",
+          "keyDifference": "Make v a real v (not w), and say the r and the dark l clearly; Chinese speakers often say 'wai-ro'."
+        },
+        "grammar": {
+          "structure": "Adjective (non-gradable in the strict sense, but often used with 'really')",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "viral",
+              "explanation": "Used before a noun ('a viral video') or after 'go' and 'be' ('It went viral', 'The clip is viral'). 'Go viral' uses 'go' as a linking verb (like 'go bad'), past 'went viral'. Noun form: 'virality'. Informally people say 'really viral' or 'super viral'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of several people in a subway car all watching the same short video on their separate phones and laughing, the same blurred scene visible on each screen; cool fluorescent light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈvaɪrl̩/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈfɑ loʊ ɚ",
-     "fastIpa": "ˈfɑloʊɚ",
-     "notes": "重音在第一音节；美式 fol- 读 /fɑ/、词尾读 /oʊɚ/ 带 r 音；海报标音『fe:looer』首元音错误，已订正为 /ˈfɑloʊɚ/。"
+    {
+      "id": "17",
+      "word": "trend",
+      "chinese": "趋势",
+      "ipa": "/trɛnd/",
+      "image": "vocab/social-media/17.webp",
+      "analysis": {
+        "translation": "潮流；热门话题",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans call a sudden online craze a 'trend' and say a topic is 'trending'.",
+          "evidence": [
+            "Common phrases: 'a TikTok trend', 'hop on a trend', 'It's trending on X'.",
+            "The general sense 'direction of change' ('a downward trend') is the same in British English.",
+            "'Trendy' (fashionable) is an older, slightly dated adjective from the same root."
+          ]
+        },
+        "terms": [
+          {
+            "term": "trend",
+            "chinese": "潮流；热门话题",
+            "ipa": "/trɛnd/",
+            "originalMeaning": "On social media, a topic, sound, dance, challenge or style that many people are suddenly copying or discussing; in general use, the direction in which something is changing.",
+            "synonyms": [
+              "craze",
+              "fad",
+              "challenge"
+            ],
+            "antonyms": [],
+            "examples": [
+              "That dance trend was everywhere for about two weeks.",
+              "There's a clear trend toward working from home."
+            ],
+            "historicalEvolution": "From Old English 'trendan' (to turn, roll). The verb meant 'to turn in a direction' in the 1500s; the noun 'general direction' appears in the 1700s, 'fashion' in the 1900s, and 'trending' as an online status spread with Twitter's Trending Topics around 2008."
+          },
+          {
+            "term": "be trending",
+            "chinese": "上热搜",
+            "ipa": "/bi ˈtrɛndɪŋ/",
+            "originalMeaning": "To be one of the most discussed topics on a platform at the moment.",
+            "synonyms": [
+              "be blowing up",
+              "be all over social media"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The singer's name was trending after her surprise announcement.",
+              "Why is pineapple pizza trending again?"
+            ],
+            "historicalEvolution": "From Twitter's 'Trending Topics' list (2008), which shifted 'trend' from a slow statistical movement to an instant online status."
+          },
+          {
+            "term": "jump on a trend",
+            "chinese": "跟风；追热点",
+            "ipa": "/ˌdʒʌmp ɑn ə ˈtrɛnd/",
+            "originalMeaning": "To join a popular online trend by making your own version; 'hop on a trend' and 'jump on the bandwagon' are close.",
+            "synonyms": [
+              "hop on a trend",
+              "jump on the bandwagon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Brands love to jump on a trend, but they're usually late.",
+              "My dad tried to jump on the trend and posted his own dance video."
+            ],
+            "historicalEvolution": "Parallels the older idiom 'jump on the bandwagon' (late 1800s American politics), applied to online trends."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈtrɛnd/",
+          "fastIpa": "/trɛnd/",
+          "carefulSpeakerGuide": "One syllable: TREND. Start with 'tr' (which sounds close to 'chr'), use the vowel of 'bed', and finish with both n and d.",
+          "fastSpeechFeatures": [
+            "The t before r is affricated, so 'tr' sounds like /tʃr/: /tʃrɛnd/.",
+            "In 'trending' the d may weaken: /ˈtrɛndɪŋ/ or nearly /ˈtrɛnɪŋ/ in fast speech."
+          ],
+          "intonationAndChunking": "In 'It's trending on X' the main stress is on TREND-. In 'jump on a trend' the phrase stress lands on TREND, with JUMP also strong.",
+          "keyDifference": "Do not insert a vowel between t and r ('tuh-rend'), and keep the final d instead of dropping it."
+        },
+        "grammar": {
+          "structure": "Countable noun; regular intransitive verb (trending)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "trend",
+              "explanation": "Countable: 'a trend', 'the latest trends'. Prepositions: 'a trend toward/in something', 'a TikTok trend'. Adjective: trendy (fashionable)."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "trend",
+              "explanation": "Regular: trend, trended, trending. Online it is used mostly in the progressive: 'is trending', 'was trending'. In business it means 'move in a direction': 'Sales are trending upward'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot of a group of teenagers in a school courtyard filming each other doing the same synchronized dance move on their phones; bright midday sun; candid documentary framing; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/trɛnd/"
+      }
     },
-    "usageNotes": "⚠️ 海报标音把 follower 首音节误写成 fe:，正确美式读法是 /ˈfɑloʊɚ/。follower 是『关注你的人』，following 是『你关注的人（集合）』：1M followers 和 200 following 方向正好相反，别说反。"
-   }
-  }
- ]
+    {
+      "id": "18",
+      "word": "hashtag",
+      "chinese": "话题标签",
+      "ipa": "/ˈhæʃtæɡ/",
+      "image": "vocab/social-media/18.webp",
+      "analysis": {
+        "translation": "话题标签；井号标签",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'hashtag' is the universal American word for a tag like #tbt, and Americans also call the symbol # 'hashtag' in this use.",
+          "evidence": [
+            "Americans say 'use the hashtag', 'What's the hashtag?' and 'hashtag goals' jokingly out loud.",
+            "The symbol itself is traditionally the 'pound sign' in the US (as on a phone keypad), while 'hash' is more British; 'hashtag' combines with the online sense everywhere.",
+            "Brands and events publish official hashtags."
+          ]
+        },
+        "terms": [
+          {
+            "term": "hashtag",
+            "chinese": "话题标签；井号标签",
+            "ipa": "/ˈhæʃtæɡ/",
+            "originalMeaning": "A word or phrase after the # symbol that labels a post and makes it searchable by topic; also spoken aloud jokingly before a phrase.",
+            "synonyms": [
+              "tag",
+              "topic tag"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use the wedding hashtag so we can find all your photos.",
+              "The campaign's hashtag spread across the country in a day."
+            ],
+            "historicalEvolution": "From 'hash' (a name for the # symbol, probably from 'hatch' as in cross-hatching) plus 'tag'. Chris Messina proposed using # to group tweets in 2007, and 'hashtag' entered major dictionaries by 2014."
+          },
+          {
+            "term": "hashtag activism",
+            "chinese": "话题标签行动主义；网络行动主义",
+            "ipa": "/ˈhæʃtæɡ ˌæktəvɪzəm/",
+            "originalMeaning": "Supporting a cause mainly by posting or sharing a hashtag; often used critically to suggest it achieves little.",
+            "synonyms": [
+              "slacktivism",
+              "online activism"
+            ],
+            "antonyms": [
+              "grassroots organizing"
+            ],
+            "examples": [
+              "Critics dismissed the campaign as hashtag activism.",
+              "Hashtag activism helped bring national attention to the issue."
+            ],
+            "historicalEvolution": "A phrase that appeared around 2011 as social-media campaigns grew, frequently in debates about their real-world impact."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhæʃ.tæɡ/",
+          "fastIpa": "/ˈhæʃtæɡ/",
+          "carefulSpeakerGuide": "Two syllables: HASH-tag, stress on the first. Both vowels are the open 'a' of 'cat'. Use a real h, a clear 'sh', and end with a voiced g.",
+          "fastSpeechFeatures": [
+            "The final g is often unreleased: /ˈhæʃtæɡ̚/.",
+            "The second syllable keeps its full vowel; it does not reduce to schwa."
+          ],
+          "intonationAndChunking": "Alone: HASH-tag. In 'the wedding hashtag' the stronger stress is on WED-, with HASH secondary. In 'hashtag activism' the main stress is on AC-.",
+          "keyDifference": "Use the wide 'a' of 'cat' in both syllables, not 'eh' ('hesh-teg'), and voice the final g so it isn't 'hashtack'."
+        },
+        "grammar": {
+          "structure": "Countable noun; also a verb ('to hashtag a post')",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hashtag",
+              "explanation": "Countable: 'a hashtag', 'too many hashtags'. Patterns: 'use a hashtag', 'under the hashtag', 'the hashtag #…'. As an informal regular verb: 'hashtag your photos' (hashtagged, hashtagging)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of wedding guests at a reception holding up their phones to photograph the couple's first dance under string lights, a small framed sign on a table blurred beyond legibility; warm evening light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈhæʃtæɡ/"
+      }
+    },
+    {
+      "id": "19",
+      "word": "follower",
+      "chinese": "粉丝",
+      "ipa": "/ˈfɑloʊwɚ/",
+      "image": "vocab/social-media/19.webp",
+      "analysis": {
+        "translation": "粉丝；关注者",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'follower' is the standard American word for someone who follows your account, and 'followers' is the audience count.",
+          "evidence": [
+            "Americans say 'She has 2 million followers' and 'I lost followers after that post'.",
+            "'Fan' is used for devoted admirers, while 'follower' is the platform's neutral count.",
+            "In general use 'follower' can also mean a supporter or someone who copies others ('a follower, not a leader')."
+          ]
+        },
+        "terms": [
+          {
+            "term": "follower",
+            "chinese": "粉丝；关注者",
+            "ipa": "/ˈfɑloʊɚ/",
+            "originalMeaning": "Someone who follows an account on social media so its posts appear in their feed; more generally, a supporter of a person or idea.",
+            "synonyms": [
+              "subscriber",
+              "fan",
+              "audience member"
+            ],
+            "antonyms": [
+              "leader"
+            ],
+            "examples": [
+              "He only has about two hundred followers, but they're all real friends.",
+              "Her followers noticed right away that she'd deleted the photo."
+            ],
+            "historicalEvolution": "From 'follow' plus '-er'; Old English 'folgere' meant a servant or disciple. 'Supporter of a person or idea' is the long-standing sense; the social-media count dates from Twitter around 2007."
+          },
+          {
+            "term": "follower count",
+            "chinese": "粉丝数",
+            "ipa": "/ˈfɑloʊɚ ˌkaʊnt/",
+            "originalMeaning": "The number of people who follow an account, often treated as a measure of popularity.",
+            "synonyms": [
+              "following",
+              "audience size"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Brands look at more than follower count when choosing partners.",
+              "Her follower count doubled after the interview."
+            ],
+            "historicalEvolution": "A compound common since the early 2010s as follower numbers became a public measure of influence."
+          },
+          {
+            "term": "gain followers",
+            "chinese": "涨粉",
+            "ipa": "/ˌɡeɪn ˈfɑloʊɚz/",
+            "originalMeaning": "To get more people to follow your account; the opposite is 'lose followers'.",
+            "synonyms": [
+              "grow your following",
+              "get followers"
+            ],
+            "antonyms": [
+              "lose followers"
+            ],
+            "examples": [
+              "Posting every day helped her gain followers fast.",
+              "He gained ten thousand followers after his video went viral."
+            ],
+            "historicalEvolution": "Uses 'gain' in its ordinary sense of 'obtain more of'; a set phrase in creator talk since the 2010s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfɑ.loʊ.ɚ/",
+          "fastIpa": "/ˈfɑloʊwɚ/",
+          "carefulSpeakerGuide": "Three syllables: FAH-loh-er, stress on the first. Open 'ah', a light l, a gliding 'oh', then an r-colored ending as in 'her'.",
+          "fastSpeechFeatures": [
+            "A w glide links the 'oh' to the ending: /ˈfɑloʊwɚ/.",
+            "In fast speech it can shrink to two syllables: /ˈfɑlwɚ/."
+          ],
+          "intonationAndChunking": "Alone: FOL-low-er. In 'two million followers' the stresses fall on MIL- and FOL-. In 'follower count' the stronger stress stays on FOL-.",
+          "keyDifference": "End with an American r-colored 'er', not 'ah' ('fol-lo-ah'), and use 'ah' in the first syllable."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "follower",
+              "explanation": "Countable: 'a follower', '10K followers'. Patterns: 'have followers', 'gain/lose followers', 'a follower of someone'. Compare 'following' (uncountable singular noun for the whole audience: 'a huge following')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young musician sitting on her bed with a guitar, staring delighted at her phone as a counter of new people on her account climbs, blurred digits on screen; soft lamp light; no readable text, letters, logos, captions or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfɑloʊwɚ/"
+      }
+    }
+  ]
 }

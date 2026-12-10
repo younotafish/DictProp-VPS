@@ -11,1225 +11,1632 @@
   "words": [
     {
       "analysis": {
-        "sense": "Easily annoyed or angered; quick to snap over small things, often because of tiredness, pain, or stress.",
-        "definition": "Describes someone whose patience is thin right now — minor noise, delays, or questions can set them off, even if they are normally calm.",
-        "examples": [
-          "He gets irritable when he hasn't slept well, so we let him nap first.",
-          "The kids were hot, hungry, and irritable on the long drive home."
-        ],
-        "forms": [
-          "irritably"
-        ],
-        "wordFamily": [
-          {
-            "word": "irritate",
-            "pos": "verb",
-            "chinese": "使烦躁；刺激"
-          },
-          {
-            "word": "irritation",
-            "pos": "noun",
-            "chinese": "烦躁；恼怒"
-          },
-          {
-            "word": "irritated",
-            "pos": "adjective",
-            "chinese": "恼怒的"
-          }
-        ],
-        "synonyms": [
-          "cranky",
-          "touchy",
-          "testy"
-        ],
-        "antonyms": [
-          "patient",
-          "easygoing",
-          "calm"
-        ],
-        "confusables": [
-          "irritated",
-          "irrigated"
-        ],
-        "history": "源自拉丁语 irritare（激怒、刺激），本义是『被刺激得发痒发疼』；身体的不适感先行，后来才引申为情绪上的一碰就火。",
-        "mnemonic": "irritable 和 irritate（惹恼）同根：像皮肤被刺激一样，一碰就疼、一碰就火，就是易怒。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Irritable' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about bad temper.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，是描述『易怒』最标准、最安全的词；医学语境里也用，如 irritable bowel（肠易激）。"
-        },
+        "translation": "易怒的；烦躁的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共有的核心词；本卡 IPA 按美式 ˈɪrɪtəbəl 收录。",
+          "explanation": "Yes — irritable is standard American English for being easily annoyed, often because of tiredness, hunger, pain or stress; it is neutral and fits both conversation and medical contexts.",
           "evidence": [
-            "美国日常对话高频词，如 Don't mind him, he's just irritable today",
-            "职场与医疗文本中都常见"
+            "Common in US health writing as a symptom: Lack of sleep can make you irritable.",
+            "More neutral than cranky or grumpy, which are more casual.",
+            "Usually describes a temporary state rather than someone's permanent personality."
           ]
         },
+        "terms": [
+          {
+            "term": "irritable",
+            "chinese": "易怒的；烦躁的",
+            "ipa": "/ˈɪrətəbəl/",
+            "originalMeaning": "Easily annoyed or made impatient, so that small things provoke a sharp reaction; usually a temporary state caused by stress, fatigue, hunger or illness.",
+            "synonyms": [
+              "cranky",
+              "irascible",
+              "touchy",
+              "short-tempered",
+              "on edge"
+            ],
+            "antonyms": [
+              "easygoing",
+              "even-tempered",
+              "patient",
+              "good-humored"
+            ],
+            "examples": [
+              "I get irritable when I skip lunch, so don't take it personally.",
+              "The baby has been irritable all day because she's teething."
+            ],
+            "historicalEvolution": "From Latin irritabilis, from irritare 'to provoke, stir up.' It appears in English in the 17th century, first in medical and scientific use for tissue that reacts to stimulus, then for people who are quick to anger."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪ rɪ tə bəl",
-          "fastIpa": "ˈɪrɪtəbəl",
-          "notes": "重音在第一音节；四个音节里后三个都弱读，别把 -table 读成『桌子』的 table。"
+          "slowIpa": "/ˈɪ.rə.tə.bəl/",
+          "fastIpa": "/ˈɪrəɾəbəl/",
+          "carefulSpeakerGuide": "EER-uh-tuh-bul: four syllables, stress on the first. The first vowel is the short ɪ of it, followed directly by an American r. The last syllable is a syllabic l, bul, with a dark l.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: EER-uh-duh-bul.",
+            "The ending -ble is a dark syllabic l, often just bl̩ with no clear vowel."
+          ],
+          "intonationAndChunking": "In 'I get IRritable when I'm HUNgry,' stress IR in irritable and HUN in hungry, with a fall at the end.",
+          "keyDifference": "Stress the first syllable and flap the t: EER-uh-duh-bul, not ir-RI-ta-ble."
         },
-        "usageNotes": "irritable 多指一时的状态（累、饿、疼时易怒）；说人天生脾气差可用 short-tempered。注意 irritable bowel syndrome 是医学固定说法『肠易激综合征』。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "irritable",
+              "explanation": "Gradable: very irritable, more irritable. Used before a noun (an irritable toddler) or after be, get or feel (I feel irritable). Word family: irritate (verb), irritation (noun), irritability (noun), irritably (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a tired young father at a kitchen counter late at night, rubbing his forehead and frowning while a dishwasher beeps and a toddler's toys clutter the floor, medium shot, harsh overhead kitchen light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɪrəɾəbəl/"
       },
       "chinese": "易怒的",
       "id": "01",
       "image": "vocab/short-temper/01.webp",
-      "ipa": "ˈɪrɪtəbəl",
+      "ipa": "/ˈɪrəɾəbəl/",
       "word": "irritable"
     },
     {
       "analysis": {
-        "sense": "In a bad mood and a little rude about it; complaining and hard to please, but not truly furious.",
-        "definition": "The everyday word for someone who is grouchy and low-spirited — they grumble, frown, and snap a bit, like a tired coworker before coffee.",
-        "examples": [
-          "Grandpa gets grumpy if you wake him up from his nap.",
-          "Our manager was grumpy all morning until the system came back up."
-        ],
-        "forms": [
-          "grumpily",
-          "grumpiness"
-        ],
-        "wordFamily": [
-          {
-            "word": "grump",
-            "pos": "noun",
-            "chinese": "脾气暴躁的人；牢骚"
-          }
-        ],
-        "synonyms": [
-          "grouchy",
-          "cranky",
-          "surly"
-        ],
-        "antonyms": [
-          "cheerful",
-          "good-humored",
-          "sunny"
-        ],
-        "confusables": [
-          "grump",
-          "grumpy cat (meme)"
-        ],
-        "history": "18 世纪拟声词 grum（嘟囔、哼哼）的派生词，模仿人低声抱怨的声音；grumpy 的画面就是一个人全程哼哼唧唧、满脸不高兴。",
-        "mnemonic": "grumpy 就是一直在『哼』的人：想象白雪公主里那个 Grumpy（爱生气矮人），嘟囔抱怨一整天。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Grumpy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about bad temper.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语高频词，语气带一点亲切的调侃；说长辈或同事时通常不算严重冒犯，但别对客户用。"
-        },
+        "translation": "脾气坏的；心情不好的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；因迪士尼《白雪公主》的矮人 Grumpy 和 Grumpy Cat 表情包，在美国流行文化里尤其深入人心。",
+          "explanation": "Yes — grumpy is a very common informal American word for being in a bad, complaining mood; it is mild and often affectionate.",
           "evidence": [
-            "美国人形容没睡好的人，如 a grumpy old man",
-            "流行文化形象 Grumpy Cat 即源于此词"
+            "Everyday US usage: I'm grumpy before my coffee; a grumpy old man.",
+            "Milder and more humorous than angry or furious; often used about yourself, kids or older relatives.",
+            "Familiar from Grumpy, one of the seven dwarfs in Disney's 1937 Snow White."
           ]
         },
+        "terms": [
+          {
+            "term": "grumpy",
+            "chinese": "脾气坏的；心情不好的",
+            "ipa": "/ˈɡrʌmpi/",
+            "originalMeaning": "In a bad mood and showing it by complaining, frowning or being a little rude; annoyed but not truly furious. Informal, often light or affectionate.",
+            "synonyms": [
+              "grouchy",
+              "cranky",
+              "crabby",
+              "sulky"
+            ],
+            "antonyms": [
+              "cheerful",
+              "good-humored",
+              "sunny"
+            ],
+            "examples": [
+              "Don't talk to me before my first cup of coffee; I'm grumpy.",
+              "The kids got grumpy after three hours in the car."
+            ],
+            "historicalEvolution": "From grump, an imitative word for a sulky mood or complaint recorded in the 18th century, with the adjective suffix -y. It has stayed informal and is often used humorously."
+          },
+          {
+            "term": "grumpy old man",
+            "chinese": "爱发牢骚的老头",
+            "ipa": "/ˈɡrʌmpi oʊld mæn/",
+            "originalMeaning": "A stock figure of an older man who complains about everything; often used jokingly, including about oneself.",
+            "synonyms": [
+              "old grouch",
+              "curmudgeon",
+              "crank"
+            ],
+            "antonyms": [
+              "ray of sunshine"
+            ],
+            "examples": [
+              "My dad has turned into a grumpy old man about loud music at restaurants.",
+              "I sound like a grumpy old man, but phones at the dinner table drive me nuts."
+            ],
+            "historicalEvolution": "A long-familiar stereotype in English, reinforced for Americans by the 1993 comedy film Grumpy Old Men. People now use it self-mockingly when they catch themselves complaining."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡrʌm pi",
-          "fastIpa": "ˈɡrʌmpi",
-          "notes": "重音在第一音节；u 读短音 /ʌ/，-py 读轻快的 /pi/。"
+          "slowIpa": "/ˈɡrʌm.pi/",
+          "fastIpa": "/ˈɡrʌmpi/",
+          "carefulSpeakerGuide": "GRUM-pee: two syllables, stress on the first. Start with g plus r and no vowel between them. The stressed vowel is the ʌ of cup. Close the lips for m and p.",
+          "fastSpeechFeatures": [
+            "The m and p share one lip closure: GRUM-pee, not grum-uh-pee.",
+            "In 'grumpy old man,' the final ee links into old: GRUM-pee-YOLD."
+          ],
+          "intonationAndChunking": "In 'a GRUMpy old MAN,' stress GRUM and MAN, with old lighter.",
+          "keyDifference": "Use the ʌ of cup, not the a of father: GRUM, not GRAHM."
         },
-        "usageNotes": "grumpy 程度不重：是『闹小脾气、爱抱怨』，不是暴怒；形容猫、老人、小孩都很常见，带点可爱色彩。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "grumpy",
+              "explanation": "Gradable: grumpier, grumpiest, a little grumpy. Used before a noun (a grumpy neighbor) or after be, get, look (She looks grumpy). Related: grump (noun, a grumpy person), grumpily (adverb), grumpiness (noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a sleepy man in a bathrobe slumped at a kitchen table, scowling at an empty coffee mug while the coffee maker drips behind him, medium close-up, soft early-morning window light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɡrʌmpi/"
       },
       "chinese": "脾气坏的",
       "id": "02",
       "image": "vocab/short-temper/02.webp",
-      "ipa": "ˈɡrʌmpi",
+      "ipa": "/ˈɡrʌmpi/",
       "word": "grumpy"
     },
     {
       "analysis": {
+        "translation": "脾气急的；动不动就发火的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — short-tempered is natural American English for someone who loses their temper quickly; in conversation Americans also say he has a short temper or he has a short fuse.",
           "evidence": [
-            "美国职场评价中的常用词，如 a short-tempered boss",
-            "美式发音带 r 音 /ʃɔrt/ 与儿化尾音 /tɛmpɚd/"
-          ],
-          "explanation": "美英通用；美式读法中 short 的 r 要发出来（/ʃɔrt/），temper 尾音是儿化的 /ɚ/。",
-          "status": "shared"
+            "Common in descriptions of people and their behavior: a short-tempered boss.",
+            "Can describe a lasting trait or a mood on a particular day: Sorry I was short-tempered this morning.",
+            "Hyphenated before a noun; American speech often prefers the phrase have a short temper."
+          ]
         },
-        "antonyms": [
-          "patient",
-          "even-tempered",
-          "easygoing"
-        ],
-        "confusables": [
-          "short-fused"
-        ],
-        "definition": "Tending to lose your temper quickly over small provocations; describes a lasting personality trait rather than a passing mood.",
-        "examples": [
-          "He's a great manager, but he's short-tempered when deadlines slip.",
-          "Driving in rush-hour traffic makes even patient people short-tempered."
-        ],
-        "forms": [],
-        "history": "由 short（短）加 temper（脾气）构成：脾气像一根很短的引线，一点就着；temper 一词源自拉丁语 temperare（调和），脾气『短』就是调和的余量少。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Short-tempered' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "short-tempered = 脾气的『引线很短』：short 是导火索短，脾气自然一点就爆。",
-        "pronunciation": {
-          "fastIpa": "ʃɔrtˈtɛmpɚd",
-          "notes": "主重音落在 tempered 上；short 里的 r 不能吞掉，-pered 读 /pɚd/。",
-          "slowIpa": "ʃɔrt ˈtɛm pɚd"
-        },
-        "register": {
-          "explanation": "口语书面都通用，是描述『急性子』性格最标准、中性的说法，职场评价里也常见。",
-          "level": "中性"
-        },
-        "sense": "Quick to become angry; having very little patience before losing your temper.",
-        "synonyms": [
-          "quick-tempered",
-          "hot-tempered",
-          "irritable"
-        ],
-        "usageNotes": "short-tempered 说的是长期性格（天生急性子）；如果只是今天心情差，用 irritable 或 grumpy 更准。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "脾气",
-            "pos": "noun",
-            "word": "temper"
+            "term": "short-tempered",
+            "chinese": "脾气急的；易发火的",
+            "ipa": "/ˌʃɔrtˈtɛmpɚd/",
+            "originalMeaning": "Quick to become angry; having very little patience before losing your temper over small things.",
+            "synonyms": [
+              "quick-tempered",
+              "irritable",
+              "testy",
+              "irascible"
+            ],
+            "antonyms": [
+              "even-tempered",
+              "patient",
+              "easygoing"
+            ],
+            "examples": [
+              "He gets short-tempered when he hasn't slept.",
+              "The short-tempered customer started yelling after a two-minute wait."
+            ],
+            "historicalEvolution": "A compound of short and tempered, from temper, whose older sense was a balanced mixture of the body's humors. Short-tempered is recorded from the late 19th century; the image is of patience that runs out quickly."
           },
           {
-            "chinese": "急性子；易怒的脾气",
-            "pos": "noun",
-            "word": "short temper"
+            "term": "have a short temper",
+            "chinese": "脾气急；容易发火",
+            "ipa": "/hæv ə ˈʃɔrt ˈtɛmpɚ/",
+            "originalMeaning": "To be the kind of person who gets angry quickly and easily.",
+            "synonyms": [
+              "have a short fuse",
+              "have a quick temper",
+              "fly off the handle easily"
+            ],
+            "antonyms": [
+              "have the patience of a saint",
+              "be slow to anger"
+            ],
+            "examples": [
+              "My grandfather had a short temper but a big heart.",
+              "She has a short temper when it comes to people being late."
+            ],
+            "historicalEvolution": "Temper here means a tendency to anger, a sense that developed in the 19th century from older uses for one's mental disposition or mood."
+          },
+          {
+            "term": "lose your temper",
+            "chinese": "发脾气；动怒",
+            "ipa": "/luz jʊr ˈtɛmpɚ/",
+            "originalMeaning": "To suddenly become angry and show it, after trying to stay calm. Here temper means composure, which is lost.",
+            "synonyms": [
+              "blow up",
+              "fly off the handle",
+              "snap",
+              "lose it"
+            ],
+            "antonyms": [
+              "keep your temper",
+              "keep your cool",
+              "stay calm"
+            ],
+            "examples": [
+              "I lost my temper and yelled at the kids, and I felt terrible afterward.",
+              "The coach lost his temper and threw his clipboard."
+            ],
+            "historicalEvolution": "Here temper keeps its older meaning of calm, balanced state of mind, so losing it means becoming angry. The phrase is recorded from the 17th century and remains the standard way to describe an outburst."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌʃɔrt.ˈtɛm.pɚd/",
+          "fastIpa": "/ˌʃɔrʔˈtɛmpɚd/",
+          "carefulSpeakerGuide": "short-TEM-perd: main stress on TEM, secondary on short. Start with sh, not s. Pronounce the r in short. The ending -ered is a single syllable ɚd.",
+          "fastSpeechFeatures": [
+            "The t of short before another t is usually unreleased or a glottal stop: shor'-TEM-perd.",
+            "The -ed ending is just d after ɚ; do not add an extra syllable."
+          ],
+          "intonationAndChunking": "Before a noun, stress often shifts toward the first part: a SHORT-tempered BOSS; alone at the end of a sentence it is short-TEMpered.",
+          "keyDifference": "Do not release two separate t sounds; hold one t and move into TEM."
+        },
+        "grammar": {
+          "structure": "Compound adjective (gradable)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "short-tempered",
+              "explanation": "Formed from adjective + noun + -ed, like hot-tempered and good-natured. Hyphenated in most American dictionaries. Gradable: very short-tempered, more short-tempered. Noun phrase: a short temper."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in a business suit at a coffee shop counter, face red and hand raised in exasperation at a nervous young barista, other customers looking away awkwardly, medium shot, bright natural daylight; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌʃɔrʔˈtɛmpɚd/"
       },
       "chinese": "急性子的",
       "id": "03",
       "image": "vocab/short-temper/03.webp",
-      "ipa": "ʃɔrtˈtɛmpɚd",
+      "ipa": "/ˌʃɔrʔˈtɛmpɚd/",
       "word": "short-tempered"
     },
     {
       "analysis": {
+        "translation": "脾气暴躁的；火爆脾气的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — hot-tempered is natural American English for someone prone to sudden, intense anger; in conversation Americans also call such a person a hothead.",
           "evidence": [
-            "美国日常对话中形容火爆脾气的常用词",
-            "美式 hot 读 /hɑt/，与 hurt /hɝt/ 完全不同"
-          ],
-          "explanation": "美英通用；海报把 hot 的音标误写成 [hurt]（那是『受伤』的读音），本卡已订正为美式读法 /hɑt/。",
-          "status": "shared"
+            "Common in descriptions of characters, athletes and relatives: a hot-tempered coach.",
+            "Suggests heated, explosive anger, stronger than short-tempered or irritable.",
+            "Hothead and have a hot temper are frequent everyday alternatives."
+          ]
         },
-        "antonyms": [
-          "calm",
-          "mild-mannered",
-          "even-tempered"
-        ],
-        "confusables": [
-          "hot-headed"
-        ],
-        "definition": "Quick to flare up into strong anger; suggests not just impatience but heated, explosive reactions when provoked.",
-        "examples": [
-          "He's hot-tempered, but he calms down just as fast as he blows up.",
-          "A hot-tempered argument broke out over the parking spot."
-        ],
-        "forms": [],
-        "history": "hot 在这里取古义『情绪炽热』：英语自古用温度比喻脾气，hot-tempered 就是『脾气像火一样烫』，与 cool-headed（冷静）正好成对。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Hot-tempered' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "脾气像开水一样滚烫、一碰就烫手——hot（烫）加 tempered，就是 hot-tempered。",
-        "pronunciation": {
-          "fastIpa": "hɑtˈtɛmpɚd",
-          "notes": "hot 读 /hɑt/，千万别读成 hurt；主重音在 tempered，尾音儿化 /ɚ/。",
-          "slowIpa": "hɑt ˈtɛm pɚd"
-        },
-        "register": {
-          "explanation": "口语书面通用，语气比 short-tempered 更强，强调发火时的激烈程度。",
-          "level": "中性"
-        },
-        "sense": "Having a fiery temper; prone to sudden, intense outbursts of anger.",
-        "synonyms": [
-          "fiery",
-          "explosive",
-          "quick-tempered"
-        ],
-        "usageNotes": "⚠️ 海报 IPA 把 hot 写成 [hurt]，是明显的错误（hurt 是『受伤；疼痛』）。hot-tempered 强调发作时的『火爆』，比 short-tempered 更激烈。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "脾气",
-            "pos": "noun",
-            "word": "temper"
+            "term": "hot-tempered",
+            "chinese": "脾气暴躁的；火爆的",
+            "ipa": "/ˌhɑtˈtɛmpɚd/",
+            "originalMeaning": "Prone to sudden, intense and heated anger; quick to flare up into shouting or a fight when provoked.",
+            "synonyms": [
+              "hotheaded",
+              "fiery",
+              "quick-tempered",
+              "volatile"
+            ],
+            "antonyms": [
+              "even-tempered",
+              "calm",
+              "levelheaded"
+            ],
+            "examples": [
+              "Her hot-tempered brother has been thrown out of more than one bar.",
+              "The hot-tempered pitcher got ejected for arguing with the umpire."
+            ],
+            "historicalEvolution": "From hot, long used of passion and anger, and tempered. It goes back to the old theory of humors, in which a hot temperament made a person quick to anger; the compound is recorded from the 19th century."
           },
           {
-            "chinese": "脾气暴躁的人",
-            "pos": "noun",
-            "word": "hothead"
+            "term": "hot temper",
+            "chinese": "火爆脾气",
+            "ipa": "/hɑt ˈtɛmpɚ/",
+            "originalMeaning": "A tendency to become angry quickly and intensely.",
+            "synonyms": [
+              "quick temper",
+              "short fuse",
+              "fiery temper"
+            ],
+            "antonyms": [
+              "even temper",
+              "calm disposition"
+            ],
+            "examples": [
+              "He's working on his hot temper with a therapist.",
+              "Her hot temper cost her the promotion."
+            ],
+            "historicalEvolution": "Temper meaning 'tendency to anger' developed in the 19th century; hot temper uses the long-standing image of anger as heat, as in boiling mad and hothead."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌhɑt.ˈtɛm.pɚd/",
+          "fastIpa": "/ˌhɑʔˈtɛmpɚd/",
+          "carefulSpeakerGuide": "hot-TEM-perd: main stress on TEM, secondary on hot. The vowel in hot is the open American ɑ of father, not a rounded British o. The ending -ered is one syllable.",
+          "fastSpeechFeatures": [
+            "The t of hot is unreleased or a glottal stop before the next t: ha'-TEM-perd.",
+            "The final d after ɚ is short and light."
+          ],
+          "intonationAndChunking": "Alone it is hot-TEMpered; before a noun it often becomes HOT-tempered BROTHer.",
+          "keyDifference": "Use the American open ɑ in hot and hold one t, not two."
+        },
+        "grammar": {
+          "structure": "Compound adjective (gradable)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "hot-tempered",
+              "explanation": "Adjective + noun + -ed compound, hyphenated before or after a noun in most American dictionaries. Gradable: very hot-tempered. Related noun phrase: a hot temper; synonym noun: hothead."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a baseball manager in uniform shouting face-to-face with an umpire at home plate, arms waving and veins visible on his neck, players watching from the dugout, telephoto medium shot, bright stadium daylight; no readable text, numbers, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌhɑʔˈtɛmpɚd/"
       },
       "chinese": "暴躁的",
       "id": "04",
       "image": "vocab/short-temper/04.webp",
-      "ipa": "hɑtˈtɛmpɚd",
+      "ipa": "/ˌhɑʔˈtɛmpɚd/",
       "word": "hot-tempered"
     },
     {
       "analysis": {
+        "translation": "急性子的；易发怒的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — quick-tempered is natural American English and nearly synonymous with short-tempered, stressing how fast the anger comes.",
           "evidence": [
-            "美国口语中与 short-tempered 并用的常用词",
-            "美式读法 kwɪk 带清晰的 /kw/ 起始音"
-          ],
-          "explanation": "美英通用；-tempered 的美式尾音是儿化的 /ɚ/，海报写成 [tempard] 一类的简化标音，本卡已重标。",
-          "status": "shared"
+            "Used in descriptions of personality: a quick-tempered but loyal friend.",
+            "Slightly more written than spoken; in conversation people often say he has a quick temper.",
+            "Implies speed of anger, not necessarily its intensity, unlike hot-tempered."
+          ]
         },
-        "antonyms": [
-          "patient",
-          "even-tempered",
-          "easygoing"
-        ],
-        "confusables": [
-          "temperamental"
-        ],
-        "definition": "Losing your temper fast and with little provocation; nearly a synonym of short-tempered, with the emphasis on speed.",
-        "examples": [
-          "She's quick-tempered with customer service reps, which embarrasses her kids.",
-          "A quick-tempered coach can scare young players instead of motivating them."
-        ],
-        "forms": [],
-        "history": "quick 在古英语里本有『活着的、有生气的』之意，后来才固定为『快』；quick-tempered 取的正是『反应快』——脾气来得快，一触即发。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Quick-tempered' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "quick 是『快』：quick-tempered 就是脾气来得比别人都快，话还没说完就已经发火了。",
-        "pronunciation": {
-          "fastIpa": "kwɪkˈtɛmpɚd",
-          "notes": "quick 开头的 /kw/ 要连贯；主重音在 tempered 上。",
-          "slowIpa": "kwɪk ˈtɛm pɚd"
-        },
-        "register": {
-          "explanation": "口语书面通用，与 short-tempered 几乎可互换，日常对话里 short-tempered 略更常见。",
-          "level": "中性"
-        },
-        "sense": "Becoming angry very quickly and easily, often over minor things.",
-        "synonyms": [
-          "short-tempered",
-          "hot-tempered",
-          "irritable"
-        ],
-        "usageNotes": "quick-tempered 和 short-tempered 意思几乎相同：一个强调『快』，一个强调引线『短』；实际使用中可互换。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "脾气",
-            "pos": "noun",
-            "word": "temper"
+            "term": "quick-tempered",
+            "chinese": "急性子的；易发怒的",
+            "ipa": "/ˌkwɪkˈtɛmpɚd/",
+            "originalMeaning": "Becoming angry very quickly and with little provocation; the emphasis is on how fast anger appears.",
+            "synonyms": [
+              "short-tempered",
+              "hot-tempered",
+              "irascible",
+              "touchy"
+            ],
+            "antonyms": [
+              "even-tempered",
+              "patient",
+              "placid"
+            ],
+            "examples": [
+              "He's quick-tempered, but he calms down just as fast.",
+              "The quick-tempered chef was known for throwing pans across the kitchen."
+            ],
+            "historicalEvolution": "A compound of quick, in its sense of 'fast,' and tempered. It is recorded from the 19th century, alongside other compounds such as hot-tempered and ill-tempered."
           },
           {
-            "chinese": "易怒的脾气",
-            "pos": "noun",
-            "word": "quick temper"
+            "term": "quick temper",
+            "chinese": "急脾气",
+            "ipa": "/kwɪk ˈtɛmpɚ/",
+            "originalMeaning": "A tendency to get angry fast over small things.",
+            "synonyms": [
+              "short temper",
+              "short fuse",
+              "hot temper"
+            ],
+            "antonyms": [
+              "even temper",
+              "patience"
+            ],
+            "examples": [
+              "My mom has a quick temper, so we learned to clean our rooms before she got home.",
+              "His quick temper got him benched twice this season."
+            ],
+            "historicalEvolution": "Temper as 'tendency to anger' is a 19th-century development; quick temper is the noun phrase behind quick-tempered."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌkwɪk.ˈtɛm.pɚd/",
+          "fastIpa": "/ˌkwɪkˈtɛmpɚd/",
+          "carefulSpeakerGuide": "kwik-TEM-perd: main stress on TEM. Start with k plus a rounded w, not kv. The vowel in quick is short ɪ. The ending -ered is one syllable.",
+          "fastSpeechFeatures": [
+            "The k of quick is usually unreleased before t: kwik'-TEM-perd.",
+            "The final d is light and short."
+          ],
+          "intonationAndChunking": "Alone it is quick-TEMpered; before a noun it often becomes QUICK-tempered CHEF.",
+          "keyDifference": "Round your lips for kw: kwik, not kvik or kik."
+        },
+        "grammar": {
+          "structure": "Compound adjective (gradable)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "quick-tempered",
+              "explanation": "Adjective + noun + -ed compound, normally hyphenated. Gradable: very quick-tempered. Use it before a noun or after be: He's quick-tempered. Noun phrase: a quick temper."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a chef in a busy restaurant kitchen snapping angrily at a line cook over a burnt pan, other cooks keeping their heads down, medium shot, bright stainless-steel kitchen lighting with steam; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌkwɪkˈtɛmpɚd/"
       },
       "chinese": "易怒的",
       "id": "05",
       "image": "vocab/short-temper/05.webp",
-      "ipa": "kwɪkˈtɛmpɚd",
+      "ipa": "/ˌkwɪkˈtɛmpɚd/",
       "word": "quick-tempered"
     },
     {
       "analysis": {
+        "translation": "脾气坏的；坏脾气的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — bad-tempered is understood and used in American English, but it is more frequent in British English; Americans more often say grumpy, cranky or ill-tempered.",
           "evidence": [
-            "美国词典（如 Merriam-Webster）收录该词且美国人日常能懂",
-            "海报 IPA 把 bad 误写成 [beed]，本卡已订正为 /bæd/"
-          ],
-          "explanation": "这个词在英式英语里明显更常用；美国人完全能懂、词典也收录，但日常更常说 ill-tempered、short-tempered 或 cranky，所以标为 british-leaning，学的时候认得即可，说的时候优先用美式高频替代词。",
-          "status": "british-leaning"
+            "Common in British writing; American speakers reach first for grumpy, cranky or mean.",
+            "In the US it often describes animals or older relatives: a bad-tempered old cat.",
+            "The noun phrase in a bad temper is also chiefly British; Americans say in a bad mood."
+          ]
         },
-        "antonyms": [
-          "good-tempered",
-          "good-natured",
-          "pleasant"
-        ],
-        "confusables": [
-          "ill-tempered"
-        ],
-        "definition": "Frequently in a bad mood and easily annoyed; describes someone whose default setting seems to be irritation with other people.",
-        "examples": [
-          "The bad-tempered clerk snapped at everyone in line.",
-          "He gets bad-tempered whenever the Wi-Fi goes down."
-        ],
-        "forms": [],
-        "history": "最直白的构词：bad（坏）加 tempered（脾气的），字面就是『带着一副坏脾气』；它和 good-tempered 成对出现，是英语里最透明的脾气类复合词之一。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Bad-tempered' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "不用绕弯：bad-tempered 就是字面意思——bad（坏）+ temper（脾气），坏脾气本人。",
-        "pronunciation": {
-          "fastIpa": "bædˈtɛmpɚd",
-          "notes": "bad 读 /bæd/；海报误写成 [beed]（那是 bead 的音），本卡已订正。",
-          "slowIpa": "bæd ˈtɛm pɚd"
-        },
-        "register": {
-          "explanation": "意思清楚、语气中性；不过在美国日常口语中的出现频率低于 ill-tempered 和 short-tempered。",
-          "level": "中性"
-        },
-        "sense": "Often angry or annoyed; having an unpleasant, irritable disposition.",
-        "synonyms": [
-          "ill-tempered",
-          "grumpy",
-          "cranky"
-        ],
-        "usageNotes": "⚠️ 海报 IPA 把 bad 写成 [beed] 是错误的。在美国想表达同一个意思，说 ill-tempered / short-tempered 更地道；bad-tempered 认得、能用，但频率偏英式。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "脾气",
-            "pos": "noun",
-            "word": "temper"
+            "term": "bad-tempered",
+            "chinese": "脾气坏的",
+            "ipa": "/ˌbædˈtɛmpɚd/",
+            "originalMeaning": "Often angry or easily annoyed; having an unpleasant, irritable disposition, or being in an irritable mood.",
+            "synonyms": [
+              "grumpy",
+              "cranky",
+              "ill-tempered",
+              "surly"
+            ],
+            "antonyms": [
+              "good-tempered",
+              "good-natured",
+              "even-tempered"
+            ],
+            "examples": [
+              "The bad-tempered goose at the petting zoo chased every kid who came near.",
+              "He's bad-tempered in the mornings until he's had breakfast."
+            ],
+            "historicalEvolution": "A compound of bad and tempered recorded from the 18th century, formed like good-tempered and ill-tempered on temper in its older sense of disposition."
           },
           {
-            "chinese": "好脾气的",
-            "pos": "adjective",
-            "word": "good-tempered"
+            "term": "in a bad mood",
+            "chinese": "心情不好",
+            "ipa": "/ɪn ə ˈbæd ˈmud/",
+            "originalMeaning": "Feeling irritable or unhappy for a while; the usual American phrase where British English might say in a bad temper.",
+            "synonyms": [
+              "in a funk",
+              "out of sorts",
+              "grumpy"
+            ],
+            "antonyms": [
+              "in a good mood",
+              "in high spirits"
+            ],
+            "examples": [
+              "Stay away from the boss today; she's in a bad mood.",
+              "I woke up in a bad mood and spilled coffee on my shirt, so it got worse."
+            ],
+            "historicalEvolution": "Mood comes from Old English mōd 'mind, spirit, courage'; the sense of a temporary state of feeling developed in Middle English, and in a bad mood is now the everyday American phrase for a passing bad temper."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌbæd.ˈtɛm.pɚd/",
+          "fastIpa": "/ˌbædˈtɛmpɚd/",
+          "carefulSpeakerGuide": "bad-TEM-perd: main stress on TEM. The vowel in bad is the long, open æ of cat, which Americans stretch before d. The ending -ered is one syllable.",
+          "fastSpeechFeatures": [
+            "The d of bad is unreleased before t: ba'-TEM-perd.",
+            "The æ in bad is noticeably long in American speech, close to baed."
+          ],
+          "intonationAndChunking": "Alone it is bad-TEMpered; before a noun it becomes BAD-tempered GOOSE.",
+          "keyDifference": "Keep æ in bad clearly different from ɛ in bed."
+        },
+        "grammar": {
+          "structure": "Compound adjective (gradable)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "bad-tempered",
+              "explanation": "Adjective + noun + -ed compound, hyphenated. Gradable: very bad-tempered, though worse-tempered is rare; more bad-tempered is usual. Opposite: good-tempered."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a hissing white goose with wings spread chasing a laughing young boy across a farm petting area, parents watching behind a wooden fence, medium wide shot, bright summer daylight; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌbædˈtɛmpɚd/"
       },
       "chinese": "坏脾气的",
       "id": "06",
       "image": "vocab/short-temper/06.webp",
-      "ipa": "bædˈtɛmpɚd",
+      "ipa": "/ˌbædˈtɛmpɚd/",
       "word": "bad-tempered"
     },
     {
       "analysis": {
+        "translation": "脾气不好的；暴躁的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — ill-tempered is used in American English, but it is more formal or literary than grumpy or cranky; it appears mostly in writing, reviews and journalism.",
           "evidence": [
-            "美国新闻与日常叙述中常见的脾气描写词",
-            "美式读法 -tempered 尾音儿化 /ɚ/"
-          ],
-          "explanation": "美英通用，在美国的使用频率高于 bad-tempered，是美式语境里更常见的那个说法。",
-          "status": "shared"
+            "Common in news and sports writing: an ill-tempered game, an ill-tempered exchange.",
+            "Often describes situations or events, not just people: an ill-tempered debate.",
+            "In casual American speech, cranky, grumpy or mean is more natural."
+          ]
         },
-        "antonyms": [
-          "good-tempered",
-          "amiable",
-          "good-natured"
-        ],
-        "confusables": [
-          "ill-humored"
-        ],
-        "definition": "Characteristically grumpy, unfriendly, and quick to anger; a slightly more formal counterpart to bad-tempered.",
-        "examples": [
-          "An ill-tempered email from a client can ruin your whole morning.",
-          "The ill-tempered guard waved us through without a word."
-        ],
-        "forms": [],
-        "history": "这里的 ill 不是『生病』，而是古义『坏的、恶的』（同 ill will 恶意）；ill-tempered 字面是『脾气是坏的』，17 世纪起固定为形容人脾气差。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Ill-tempered' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "ill 在这里是『坏』不是『病』：ill-tempered = 脾气坏，记住 ill will（恶意）里的 ill 就不会误读成『病脾气』。",
-        "pronunciation": {
-          "fastIpa": "ɪlˈtɛmpɚd",
-          "notes": "ill 读短音 /ɪl/，别拖长；主重音在 tempered。",
-          "slowIpa": "ɪl ˈtɛm pɚd"
-        },
-        "register": {
-          "explanation": "语气比 bad-tempered 稍正式一点，新闻和书面叙述里常见，美国日常口语也能用。",
-          "level": "中性"
-        },
-        "sense": "Having a bad temper; rude, unfriendly, and easily angered.",
-        "synonyms": [
-          "bad-tempered",
-          "surly",
-          "cranky"
-        ],
-        "usageNotes": "ill-tempered 与 bad-tempered 同义，但在美国更常用；注意 ill 在这里是『坏』的古义，不是生病。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "脾气",
-            "pos": "noun",
-            "word": "temper"
+            "term": "ill-tempered",
+            "chinese": "脾气不好的；暴躁的",
+            "ipa": "/ˌɪlˈtɛmpɚd/",
+            "originalMeaning": "Bad-tempered, irritable and unfriendly; also describes an event full of anger and hostility. More formal than bad-tempered.",
+            "synonyms": [
+              "bad-tempered",
+              "irascible",
+              "surly",
+              "cantankerous"
+            ],
+            "antonyms": [
+              "good-natured",
+              "amiable",
+              "even-tempered"
+            ],
+            "examples": [
+              "The meeting turned ill-tempered when the budget cuts came up.",
+              "An ill-tempered security guard waved us away without answering our question."
+            ],
+            "historicalEvolution": "Recorded from the late 16th century, when ill-tempered meant having a bad mixture of the bodily humors, and so an unhealthy or unbalanced disposition. The modern sense of irritable and hostile grew from that."
           },
           {
-            "chinese": "坏心情；坏脾气",
-            "pos": "noun",
-            "word": "ill humor"
+            "term": "ill temper",
+            "chinese": "坏脾气；恶劣情绪",
+            "ipa": "/ɪl ˈtɛmpɚ/",
+            "originalMeaning": "An angry, irritable mood or disposition; formal.",
+            "synonyms": [
+              "bad temper",
+              "irritability",
+              "bad mood"
+            ],
+            "antonyms": [
+              "good humor",
+              "good temper"
+            ],
+            "examples": [
+              "He apologized for his ill temper at the end of a long day.",
+              "Her ill temper made the long road trip miserable for everyone."
+            ],
+            "historicalEvolution": "Ill as 'bad' comes from Old Norse illr; it survives mostly in fixed expressions such as ill will, ill-advised and ill temper."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌɪl.ˈtɛm.pɚd/",
+          "fastIpa": "/ˌɪlˈtɛmpɚd/",
+          "carefulSpeakerGuide": "ill-TEM-perd: main stress on TEM. Ill has a short ɪ and a dark l, with the tongue tip touching the ridge behind the teeth. Do not drop the l or turn it into a vowel.",
+          "fastSpeechFeatures": [
+            "The dark l of ill runs straight into t with no vowel between.",
+            "The ending -ered is one syllable ɚd."
+          ],
+          "intonationAndChunking": "Alone it is ill-TEMpered; before a noun it often becomes ILL-tempered EXchange.",
+          "keyDifference": "Pronounce the dark l clearly; do not say i-TEM-perd or io-TEM-perd."
+        },
+        "grammar": {
+          "structure": "Compound adjective (gradable)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "ill-tempered",
+              "explanation": "Adjective + noun + -ed compound, hyphenated. Describes people (an ill-tempered guard) and events (an ill-tempered debate). Gradable: increasingly ill-tempered. Noun phrase: ill temper."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a tense city council meeting, two council members leaning across a long table and arguing with sharp gestures while others look down, medium wide shot, flat fluorescent meeting-room light; no readable text, nameplates, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌɪlˈtɛmpɚd/"
       },
       "chinese": "脾气不好的",
       "id": "07",
       "image": "vocab/short-temper/07.webp",
-      "ipa": "ɪlˈtɛmpɚd",
+      "ipa": "/ˌɪlˈtɛmpɚd/",
       "word": "ill-tempered"
     },
     {
       "analysis": {
+        "translation": "脾气古怪爱争吵的；难相处的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — cantankerous is used in American English for a stubborn, quarrelsome, hard-to-please person, often with a humorous tone; it is a little literary but widely known.",
           "evidence": [
-            "美国口语中形容爱抬杠老人的经典词，如 a cantankerous old-timer",
-            "美式重音在第二音节 kæn-TANG-ker-əs"
-          ],
-          "explanation": "美英通用，在美国口语里尤其常见，常带幽默色彩；海报 IPA [keen 'teenkares] 错乱严重，本卡已按标准美式读法重标。",
-          "status": "shared"
+            "Typically used of older people, mules or machines: a cantankerous old neighbor.",
+            "Often affectionate or jokey rather than harsh.",
+            "More bookish than cranky or grouchy, but common in American journalism and fiction."
+          ]
         },
-        "antonyms": [
-          "agreeable",
-          "good-natured",
-          "easygoing"
+        "terms": [
+          {
+            "term": "cantankerous",
+            "chinese": "脾气古怪爱争吵的；难相处的",
+            "ipa": "/kænˈtæŋkərəs/",
+            "originalMeaning": "Bad-tempered, argumentative and uncooperative, always ready to complain or quarrel; often said with mild humor of stubborn older people.",
+            "synonyms": [
+              "crotchety",
+              "curmudgeonly",
+              "quarrelsome",
+              "irascible",
+              "ornery"
+            ],
+            "antonyms": [
+              "agreeable",
+              "affable",
+              "easygoing",
+              "good-natured"
+            ],
+            "examples": [
+              "Our cantankerous neighbor complains about every leaf that blows onto his lawn.",
+              "The senator was cantankerous in hearings but generous in private."
+            ],
+            "historicalEvolution": "Recorded from the late 18th century; its origin is uncertain. One suggestion is a blend of Middle English contek 'strife' or contakour 'troublemaker' with words such as rancorous."
+          }
         ],
-        "confusables": [
-          "contentious"
-        ],
-        "definition": "Bad-tempered, quarrelsome, and uncooperative; often used with a hint of humor for stubborn older people who argue about everything.",
-        "examples": [
-          "The cantankerous old man argues with the HOA about everything.",
-          "Don't mind him — he gets cantankerous whenever his routine changes."
-        ],
-        "forms": [
-          "cantankerously"
-        ],
-        "history": "词源不甚明确，可能源自中古英语 contek（争吵）加后缀演变而成，18 世纪在英语中定型；它那种『拗口难念』的发音，恰好和词义『难相处』互相呼应。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cantankerous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "这个词本身就拗口难念——像它形容的人一样难相处：念得越别扭，记得越牢。",
         "pronunciation": {
-          "fastIpa": "kænˈtæŋkərəs",
-          "notes": "重音在第二音节；中间的 /ŋk/ 要连贯，尾音弱化成 /ərəs/，别逐字硬读。",
-          "slowIpa": "kæn ˈtæŋ kər əs"
+          "slowIpa": "/kæn.ˈtæŋ.kə.rəs/",
+          "fastIpa": "/kænˈtæŋkrəs/",
+          "carefulSpeakerGuide": "kan-TANG-ker-us: four syllables, stress on the second. Both a vowels are the æ of cat. The n before k is pronounced ng: TANG. The last two syllables are weak.",
+          "fastSpeechFeatures": [
+            "The n in -tank- assimilates to ŋ before k: kan-TANG-krus.",
+            "The weak middle vowel often drops in fast speech, leaving three syllables."
+          ],
+          "intonationAndChunking": "In 'a canTANkerous old NEIGHbor,' stress TAN in the adjective and NEIGH in the noun.",
+          "keyDifference": "Stress the second syllable: kan-TANG-krus, not KAN-tan-ker-us."
         },
-        "register": {
-          "explanation": "日常口语里带幽默感的词，常形容爱抬杠的老人；语气是调侃多于指责，正式文件里不用。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "cantankerous",
+              "explanation": "Gradable: more cantankerous, increasingly cantankerous. Used before a noun or after be/get/grow: He grew more cantankerous with age. Related: cantankerously (adverb), cantankerousness (noun)."
+            }
+          ]
         },
-        "sense": "Argumentative, stubborn, and hard to get along with; always ready to complain or fight.",
-        "synonyms": [
-          "grouchy",
-          "ornery",
-          "argumentative"
-        ],
-        "usageNotes": "⚠️ 海报 IPA 把这个词写成 [keen 'teenkares]，与真实读音相差甚远，本卡已订正。cantankerous 重点在『爱争吵、难合作』，不只是心情不好。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo of an elderly man in a cardigan standing on his front lawn, scowling and pointing at a few fallen leaves while a young neighbor holds a rake by the fence, medium wide shot, crisp autumn afternoon light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kænˈtæŋkrəs/"
       },
       "chinese": "爱争吵的",
       "id": "08",
       "image": "vocab/short-temper/08.webp",
-      "ipa": "kænˈtæŋkərəs",
+      "ipa": "/kænˈtæŋkrəs/",
       "word": "cantankerous"
     },
     {
       "analysis": {
+        "translation": "暴躁的；爱发脾气的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — crabby is a common informal American word for being irritable and snappish, especially temporarily; it is rare in British English, which prefers ratty or grumpy.",
           "evidence": [
-            "美国日常口语高频词，如 The kids are crabby today",
-            "美式 æ 音在 crabby 中清晰可辨"
-          ],
-          "explanation": "美英通用，美国人形容孩子闹觉、大人饿急了的烦躁时非常常用；海报 IPA [ˈkreebi] 把元音读错，本卡已订正为 /ˈkræbi/。",
-          "status": "shared"
+            "Everyday US speech: I get crabby when I'm hungry; a crabby toddler.",
+            "Informal and mild, often used about yourself, kids or coworkers.",
+            "British speakers more often say ratty, crotchety or grumpy for the same mood."
+          ]
         },
-        "antonyms": [
-          "cheerful",
-          "pleasant",
-          "good-humored"
-        ],
-        "confusables": [
-          "crabbed"
-        ],
-        "definition": "In a snappish, complaining mood; used for temporary irritability, the way someone gets when tired, hungry, or stuck in traffic.",
-        "examples": [
-          "The baby gets crabby right before her nap.",
-          "I get crabby when I skip lunch — sorry about the short replies."
-        ],
-        "forms": [
-          "crabbier",
-          "crabbiest"
-        ],
-        "history": "来自 crab（螃蟹）：螃蟹横行、夹人，于是英语用 crabby 形容人『横着来、爱夹人』；19 世纪美国英语里这个比喻固定下来，成为日常词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Crabby' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "螃蟹横着走还爱夹人——crabby 的人就是这样：横着来、开口就『夹』你一句。",
-        "pronunciation": {
-          "fastIpa": "ˈkræbi",
-          "notes": "a 读 /æ/（嘴巴张大的那个音）；海报写成 [kreebi] 是错的，别读成『克瑞比』。",
-          "slowIpa": "ˈkræ bi"
-        },
-        "register": {
-          "explanation": "日常口语词，多形容一时的烦躁（累了、饿了、孩子闹觉），语气轻松，不算重话。",
-          "level": "日常口语"
-        },
-        "sense": "Irritable and complaining, especially in a snappish, petty way.",
-        "synonyms": [
-          "grouchy",
-          "cranky",
-          "grumpy"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [ˈkreebi] 错误，正确读音是 /ˈkræbi/。crabby 多指一时的小烦躁，程度比 hot-tempered 轻得多。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "螃蟹",
-            "pos": "noun",
-            "word": "crab"
+            "term": "crabby",
+            "chinese": "暴躁的；爱发脾气的",
+            "ipa": "/ˈkræbi/",
+            "originalMeaning": "Irritable, complaining and quick to snap, usually as a passing mood caused by tiredness, hunger or discomfort. Informal.",
+            "synonyms": [
+              "cranky",
+              "grumpy",
+              "grouchy",
+              "testy"
+            ],
+            "antonyms": [
+              "cheerful",
+              "good-humored",
+              "pleasant"
+            ],
+            "examples": [
+              "Sorry I was so crabby yesterday; I barely slept.",
+              "The kids get crabby around four if they haven't had a snack."
+            ],
+            "historicalEvolution": "From crab with the suffix -y, recorded in the 16th century. It may refer to the crab's sideways, pinching manner or to the sour crab apple; the exact source is uncertain. The informal sense 'grouchy' is now mainly American."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkræ.bi/",
+          "fastIpa": "/ˈkræbi/",
+          "carefulSpeakerGuide": "KRAB-ee: two syllables, stress on the first. Start with k plus r, no vowel between. The vowel is the open æ of cat. Keep b voiced.",
+          "fastSpeechFeatures": [
+            "The æ before b is slightly lengthened in American speech.",
+            "The r in kr is partly devoiced after k."
+          ],
+          "intonationAndChunking": "In 'I get CRABby when I'm HUNgry,' stress CRAB and HUN, falling at the end.",
+          "keyDifference": "Use æ, not ɛ or ɑ: KRAB-ee, not KREB-ee or KRAHB-ee."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "crabby",
+              "explanation": "Gradable: crabbier, crabbiest. Common after get, be, feel: He gets crabby. Related: crab (informal noun or verb, to complain), crabbiness (noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a frowning young boy with crossed arms slumped in a grocery cart while his mother pushes it down a cereal aisle, medium shot, bright supermarket lighting; packaging blurred with no readable text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkræbi/"
       },
       "chinese": "易怒的",
       "id": "09",
       "image": "vocab/short-temper/09.webp",
-      "ipa": "ˈkræbi",
+      "ipa": "/ˈkræbi/",
       "word": "crabby"
     },
     {
       "analysis": {
+        "translation": "爱发牢骚的；脾气坏的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — grouchy is a common informal American word for being irritable and grumbling; grouch itself began as American slang.",
           "evidence": [
-            "美国儿童节目《芝麻街》角色 Oscar the Grouch",
-            "美国日常口语中形容爱抱怨者的常用词"
-          ],
-          "explanation": "美英通用；海报把中文 gloss 写成乱码『发车强的』，正确意思是『爱发牢骚的』，本卡已订正。",
-          "status": "shared"
+            "Everyday US speech: grouchy in the morning, a grouchy neighbor.",
+            "Known to every American child through Oscar the Grouch on Sesame Street.",
+            "British English understands it but more often uses grumpy or ratty."
+          ]
         },
-        "antonyms": [
-          "cheerful",
-          "good-humored",
-          "easygoing"
-        ],
-        "confusables": [
-          "grouch"
-        ],
-        "definition": "Irritable and given to grumbling complaints; grouchy people don't explode — they mutter, frown, and complain their way through the day.",
-        "examples": [
-          "Grandpa gets grouchy if dinner is late.",
-          "She was grouchy all day after the flight delay."
-        ],
-        "forms": [
-          "grouchier",
-          "grouchiest",
-          "grouchily"
-        ],
-        "history": "源自 grouch 一词，可能经由法语 groucher（嘟囔抱怨）进入英语，19 世纪末在美国口语中流行；《芝麻街》的 Grouch（Oscar the Grouch）是这个词最有名的文化符号。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Grouchy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "grouch 是『发牢骚』本身：grouchy 的人整天 grouch——记住 Oscar the Grouch 那个住垃圾桶的牢骚大王就行。",
-        "pronunciation": {
-          "fastIpa": "ˈɡraʊtʃi",
-          "notes": "ou 读双元音 /aʊ/，ch 读 /tʃ/；海报 IPA 写作 ['graotʃi] 是简化拼法，本卡已按标准 IPA 重标。",
-          "slowIpa": "ˈɡraʊ tʃi"
-        },
-        "register": {
-          "explanation": "日常口语词，强调『抱怨、嘟囔』这一面；语气带调侃，说人 grouchy 一般不伤感情。",
-          "level": "日常口语"
-        },
-        "sense": "Complaining and bad-tempered; grumbling about things in an irritable way.",
-        "synonyms": [
-          "grumpy",
-          "crabby",
-          "cranky"
-        ],
-        "usageNotes": "⚠️ 海报的中文 gloss『发车强的』是乱码（疑为排版/生成错误），grouchy 的正确意思是『爱发牢骚的、脾气暴躁的』，本卡 chinese 已订正。grouchy 重在抱怨，grumpy 重在脸色难看，两词常互换。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "爱发牢骚的人",
-            "pos": "noun",
-            "word": "grouch"
+            "term": "grouchy",
+            "chinese": "爱发牢骚的；脾气坏的",
+            "ipa": "/ˈɡraʊtʃi/",
+            "originalMeaning": "Bad-tempered and complaining, grumbling about things rather than exploding in anger. Informal.",
+            "synonyms": [
+              "grumpy",
+              "crabby",
+              "cranky",
+              "sour"
+            ],
+            "antonyms": [
+              "cheerful",
+              "sunny",
+              "good-humored"
+            ],
+            "examples": [
+              "He's always grouchy on Mondays.",
+              "The grouchy cashier sighed at every coupon I handed her."
+            ],
+            "historicalEvolution": "From grouch, American slang from the 1890s, probably from grutch 'to complain,' from Old French groucher, a word related to grudge. Grouchy followed in the early 20th century."
           },
           {
-            "chinese": "发牢骚；抱怨",
-            "pos": "verb",
-            "word": "grouch"
+            "term": "grouch",
+            "chinese": "爱发牢骚的人；怨气",
+            "ipa": "/ɡraʊtʃ/",
+            "originalMeaning": "A person who is habitually bad-tempered and complaining; also, informally, a complaint or a fit of bad temper.",
+            "synonyms": [
+              "grump",
+              "crank",
+              "curmudgeon",
+              "sourpuss"
+            ],
+            "antonyms": [
+              "optimist",
+              "ray of sunshine"
+            ],
+            "examples": [
+              "Don't be such a grouch; it's just one rainy day.",
+              "My uncle acts like a grouch, but he slips the kids twenty-dollar bills."
+            ],
+            "historicalEvolution": "Recorded in American English from the 1890s. Oscar the Grouch, who first appeared on Sesame Street in 1969, made the word familiar to generations of Americans."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡraʊ.tʃi/",
+          "fastIpa": "/ˈɡraʊtʃi/",
+          "carefulSpeakerGuide": "GROW-chee, where GROW rhymes with cow: two syllables, stress on the first. The vowel is the aʊ of now, not the oʊ of go. The ch is a full tʃ.",
+          "fastSpeechFeatures": [
+            "The aʊ glide is clear and full: g-r-ow.",
+            "In grouch at the end of a phrase, the tʃ is fully released."
+          ],
+          "intonationAndChunking": "In 'He's ALways GROUCHy on MONdays,' stress AL, GROUCH and MON, falling on Mondays.",
+          "keyDifference": "Use aʊ as in now: GROUCH rhymes with couch, not coach."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "grouchy",
+              "explanation": "Gradable: grouchier, grouchiest. Common after be, get, feel: I get grouchy when I'm tired. Related: grouch (countable noun, a grouchy person), grouchiness (noun), grouchily (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a middle-aged man in a rumpled sweater sitting on a park bench, arms folded and frowning at a group of noisy teenagers skateboarding nearby, medium shot, overcast afternoon light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɡraʊtʃi/"
       },
       "chinese": "爱发牢骚的",
       "id": "10",
       "image": "vocab/short-temper/10.webp",
-      "ipa": "ˈɡraʊtʃi",
+      "ipa": "/ˈɡraʊtʃi/",
       "word": "grouchy"
     },
     {
       "analysis": {
-        "sense": "Irritable and impatient; quick to take offense and snap back when pressed or questioned.",
-        "definition": "Describes someone whose patience snaps under questioning — the testy witness in a hearing, the testy coach at a press conference after a loss.",
-        "examples": [
-          "The CEO grew testy when reporters kept asking about the layoffs.",
-          "Don't ask him about the deadline today — he's testy about it."
-        ],
-        "forms": [
-          "testily",
-          "testiness"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "irritable",
-          "snappish",
-          "touchy"
-        ],
-        "antonyms": [
-          "patient",
-          "calm",
-          "good-humored"
-        ],
-        "confusables": [
-          "testy vs. test (false friend)"
-        ],
-        "history": "源自古法语 teste（头），经 testif（头硬的、任性的）演变：字面是『硬着头顶人』，后固定为一点就炸的急躁。",
-        "mnemonic": "testy 的老祖宗是『头』：硬着头、顶着人说话——被多问两句就顶回去，就是 testy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Testy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about bad temper.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面皆可；新闻里形容听证会、记者会上被问急了的人时非常典型。"
-        },
+        "translation": "暴躁的；不耐烦的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国政治新闻里 a testy exchange（火药味十足的交锋）是高频搭配。",
+          "explanation": "Yes — testy is natural American English for irritable and impatient, especially under questioning or pressure; it is particularly common in news writing.",
           "evidence": [
-            "美国新闻中形容听证会交锋，如 a testy hearing",
-            "日常对话中形容被问烦了的人"
+            "A favorite of US political and sports journalism: a testy exchange, a testy press conference.",
+            "Describes both people and interactions: The interview got testy.",
+            "Less common in casual talk than cranky or snippy, but widely understood."
           ]
         },
+        "terms": [
+          {
+            "term": "testy",
+            "chinese": "暴躁的；不耐烦的",
+            "ipa": "/ˈtɛsti/",
+            "originalMeaning": "Irritable and impatient, quick to snap back when questioned, criticized or pressed; also describes a tense, sharp-tongued exchange.",
+            "synonyms": [
+              "snippy",
+              "touchy",
+              "irritable",
+              "prickly",
+              "short"
+            ],
+            "antonyms": [
+              "patient",
+              "good-humored",
+              "even-tempered"
+            ],
+            "examples": [
+              "The coach got testy when reporters asked about his job security.",
+              "I was a little testy on the phone because I'd been on hold for an hour."
+            ],
+            "historicalEvolution": "From Anglo-Norman testif 'headstrong,' from Old French teste 'head.' In late Middle English it meant headstrong or impetuous; by the 16th century it had shifted to irritable and easily annoyed."
+          },
+          {
+            "term": "testy exchange",
+            "chinese": "火药味十足的交锋",
+            "ipa": "/ˈtɛsti ɪksˈtʃeɪndʒ/",
+            "originalMeaning": "A short, tense conversation in which people answer each other sharply and impatiently.",
+            "synonyms": [
+              "heated exchange",
+              "tense back-and-forth",
+              "spat"
+            ],
+            "antonyms": [
+              "friendly chat",
+              "cordial exchange"
+            ],
+            "examples": [
+              "The debate's most memorable moment was a testy exchange over health care.",
+              "There was a testy exchange between the two neighbors about the property line."
+            ],
+            "historicalEvolution": "A fixed pairing in American news writing, used to describe tense moments in hearings, interviews and debates without implying a full-blown fight."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɛs ti",
-          "fastIpa": "ˈtɛsti",
-          "notes": "重音在第一音节；和 test 只差一个 y，但词义与考试无关，别被带偏。"
+          "slowIpa": "/ˈtɛs.ti/",
+          "fastIpa": "/ˈtɛsti/",
+          "carefulSpeakerGuide": "TESS-tee: two syllables, stress on the first. The vowel is the ɛ of bed. The t after s is a plain t, not flapped and not dropped.",
+          "fastSpeechFeatures": [
+            "The st cluster stays intact: TESS-tee, not TESS-ee.",
+            "The first t is aspirated at the start of the stressed syllable."
+          ],
+          "intonationAndChunking": "In 'a TESty exCHANGE,' stress TES and CHANGE, with the fall on change.",
+          "keyDifference": "Keep the t after s: TESS-tee, and do not confuse it with tasty (TAY-stee)."
         },
-        "usageNotes": "testy 常和『被追问』的场景绑在一起：testy about a topic = 一提这事就急。它和考试 test 没有任何关系。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "testy",
+              "explanation": "Gradable: testier, testiest, a little testy. Used before a noun (a testy reply) or after be/get (Things got testy). Related: testily (adverb), testiness (noun). Not related to test."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a football coach at a post-game press conference podium, leaning into the microphones with a clenched jaw and pointing at a reporter, cameras and raised phones in the foreground, medium shot, bright media-room lighting; no readable text, logos or captions, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈtɛsti/"
       },
       "chinese": "急躁的",
       "id": "11",
       "image": "vocab/short-temper/11.webp",
-      "ipa": "ˈtɛsti",
+      "ipa": "/ˈtɛsti/",
       "word": "testy"
     },
     {
       "analysis": {
-        "sense": "Easily offended or upset, especially about a particular subject; you have to watch what you say around them.",
-        "definition": "Describes someone who takes things personally and reacts defensively at the slightest hint of criticism — or a topic that itself is delicate and risky to bring up.",
-        "examples": [
-          "He's touchy about his height, so nobody jokes about it at work.",
-          "Immigration is a touchy subject at family dinners."
-        ],
-        "forms": [
-          "touchily",
-          "touchiness"
-        ],
-        "wordFamily": [
-          {
-            "word": "touch",
-            "pos": "verb",
-            "chinese": "触碰"
-          }
-        ],
-        "synonyms": [
-          "sensitive",
-          "thin-skinned",
-          "irritable"
-        ],
-        "antonyms": [
-          "easygoing",
-          "thick-skinned",
-          "unfazed"
-        ],
-        "confusables": [
-          "touching",
-          "touchy-feely"
-        ],
-        "history": "由 touch（触碰）派生：像一碰就疼的伤口，touchy 的人一被『碰到』某个话题就立刻有反应，19 世纪起固定为『敏感易怒』。",
-        "mnemonic": "touchy 就是『一碰就疼』：话题像他的伤口，你刚碰到，他就跳起来——敏感点即痛点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Touchy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about bad temper.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，中性偏贬；既可说人敏感，也可说话题棘手（a touchy subject）。"
-        },
+        "translation": "敏感易怒的；容易生气的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国人说人『玻璃心、碰不得』时的常用词。",
+          "explanation": "Yes — touchy is a common informal American word for someone easily offended, and for a subject that is risky to bring up.",
           "evidence": [
-            "美国职场对话常见，如 He's a little touchy about feedback",
-            "a touchy subject 是固定搭配"
+            "Everyday US patterns: He's touchy about his weight; a touchy subject.",
+            "Informal but not slang; fine at work: That's a touchy issue with the client.",
+            "Not related to touching people physically; for that Americans say touchy-feely or handsy."
           ]
         },
+        "terms": [
+          {
+            "term": "touchy",
+            "chinese": "敏感易怒的；容易生气的",
+            "ipa": "/ˈtʌtʃi/",
+            "originalMeaning": "Easily offended or upset, reacting defensively to small remarks, especially about one particular subject; of a topic, delicate and likely to cause offense.",
+            "synonyms": [
+              "sensitive",
+              "thin-skinned",
+              "prickly",
+              "defensive"
+            ],
+            "antonyms": [
+              "thick-skinned",
+              "easygoing",
+              "unflappable"
+            ],
+            "examples": [
+              "Don't mention the divorce; she's still touchy about it.",
+              "He gets touchy whenever anyone criticizes his cooking."
+            ],
+            "historicalEvolution": "Recorded from the early 17th century, probably an alteration of tetchy 'irritable,' influenced by touch, as if the person reacts when touched. The sense of a delicate topic followed later."
+          },
+          {
+            "term": "touchy subject",
+            "chinese": "敏感话题",
+            "ipa": "/ˈtʌtʃi ˈsʌbdʒɪkt/",
+            "originalMeaning": "A topic that easily upsets people or causes an argument, so it must be raised carefully.",
+            "synonyms": [
+              "sensitive topic",
+              "sore spot",
+              "hot-button issue"
+            ],
+            "antonyms": [
+              "safe topic",
+              "neutral topic"
+            ],
+            "examples": [
+              "Money is a touchy subject in a lot of families.",
+              "Politics became such a touchy subject that we banned it at Thanksgiving."
+            ],
+            "historicalEvolution": "An extension of touchy from people to topics; touchy subject and touchy issue are common in modern American conversation."
+          },
+          {
+            "term": "touchy about",
+            "chinese": "对……很敏感",
+            "ipa": "/ˈtʌtʃi əˈbaʊt/",
+            "originalMeaning": "Easily upset when a particular subject, often a personal weakness, is mentioned.",
+            "synonyms": [
+              "sensitive about",
+              "defensive about",
+              "self-conscious about"
+            ],
+            "antonyms": [
+              "relaxed about",
+              "comfortable with"
+            ],
+            "examples": [
+              "My brother is touchy about his receding hairline.",
+              "She's a little touchy about her age, so skip the birthday jokes."
+            ],
+            "historicalEvolution": "About is the standard preposition after touchy and sensitive when naming the topic; touchy with someone is rarer and means irritable toward that person."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʌ tʃi",
-          "fastIpa": "ˈtʌtʃi",
-          "notes": "重音在第一音节；tch 读 /tʃ/，别读成两个分开的音。"
+          "slowIpa": "/ˈtʌ.tʃi/",
+          "fastIpa": "/ˈtʌtʃi/",
+          "carefulSpeakerGuide": "TUH-chee: two syllables, stress on the first. The vowel is the ʌ of cup, not the oo of food. The ch is a full tʃ.",
+          "fastSpeechFeatures": [
+            "In 'touchy about,' the final ee links into about with a light y glide: TUH-chee-yuh-BOUT.",
+            "The about in this pattern is unstressed until its last syllable."
+          ],
+          "intonationAndChunking": "In 'He's TOUCHy about his WEIGHT,' stress TOUCH and WEIGHT, falling on weight.",
+          "keyDifference": "Use ʌ as in cup: TUH-chee, not TOO-chee."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『敏感的』；放在本帖（脾气不好）的语境里，touchy 说的是『敏感易怒』——话题一碰就炸。touchy about 后面接让人敏感的具体话题；别和 touching（感人的）混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "touchy",
+              "explanation": "Gradable: touchier, touchiest. Usually after be or get, often with about plus a topic: She's touchy about her grades. Before a noun it usually describes a topic: a touchy subject. Related: touchiness (noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a family dinner where a young man stiffens and looks away defensively as his aunt gestures toward his plate, other relatives exchanging awkward glances, medium shot, warm indoor evening light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈtʌtʃi/"
       },
       "chinese": "敏感的",
       "id": "12",
       "image": "vocab/short-temper/12.webp",
-      "ipa": "ˈtʌtʃi",
+      "ipa": "/ˈtʌtʃi/",
       "word": "touchy"
     },
     {
       "analysis": {
+        "translation": "喜怒无常的；情绪多变的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — moody is the everyday American word for someone whose mood changes often or who is sulky and gloomy; it is informal and very common.",
           "evidence": [
-            "美国日常对话中形容青少年情绪的常用词",
-            "口语搭配 in a moody mood 不常用，直接 be moody 即可"
-          ],
-          "explanation": "美英完全通用；海报 IPA ['mu:di] 与美式读法一致，仅长音标记习惯不同，本卡写作 ˈmudi。",
-          "status": "shared"
+            "Common about teenagers, partners and coworkers: a moody teenager.",
+            "Can also describe atmosphere in art and design: moody lighting, a moody photo.",
+            "Implies changeable or sulky moods rather than explosive anger."
+          ]
         },
-        "antonyms": [
-          "steady",
-          "even-tempered",
-          "cheerful"
-        ],
-        "confusables": [
-          "mood"
-        ],
-        "definition": "Prone to shifting moods — friendly one hour, silent and sulky the next; often used for teenagers or for temporary emotional weather.",
-        "examples": [
-          "Teenagers can be moody, but it usually passes.",
-          "He's been moody since the layoffs were announced."
-        ],
-        "forms": [
-          "moodier",
-          "moodiest",
-          "moodily"
-        ],
-        "history": "由 mood（心情）加 -y 构成；mood 源自古英语 mod（心智、勇气），moody 最初指『勇猛的』，后来才转到『情绪起伏大』这一现代义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Moody' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "moody 就是 mood（情绪）多到溢出来：情绪像天气一样说变就变的人，就是 moody。",
-        "pronunciation": {
-          "fastIpa": "ˈmudi",
-          "notes": "oo 读长音 /u/，两音节干脆利落。",
-          "slowIpa": "ˈmu di"
-        },
-        "register": {
-          "explanation": "日常口语常用，多形容青少年或一段时间内的情绪状态；说成年人 moody 略带批评，但不算重话。",
-          "level": "日常口语"
-        },
-        "sense": "Having moods that change often and unpredictably; sometimes sulky or gloomy.",
-        "synonyms": [
-          "temperamental",
-          "volatile",
-          "sulky"
-        ],
-        "usageNotes": "moody 强调情绪『阴晴不定』，不一定发火——沉默、阴沉也算；和 bad-tempered 的区别在于 moody 的核心是变化无常。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "情绪；心情",
-            "pos": "noun",
-            "word": "mood"
+            "term": "moody",
+            "chinese": "喜怒无常的；情绪多变的",
+            "ipa": "/ˈmudi/",
+            "originalMeaning": "Having moods that change often and unpredictably, or often being sulky, gloomy and hard to read; also, of a scene or picture, dark and atmospheric.",
+            "synonyms": [
+              "temperamental",
+              "volatile",
+              "sulky",
+              "changeable"
+            ],
+            "antonyms": [
+              "even-tempered",
+              "stable",
+              "cheerful"
+            ],
+            "examples": [
+              "My sister was so moody in middle school that we never knew which version would come home.",
+              "He gets moody when work is stressful and barely talks at dinner."
+            ],
+            "historicalEvolution": "From Old English mōdig 'brave, proud, high-spirited,' from mōd 'mind, spirit.' The modern sense of being subject to changing or gloomy moods appears in the late 16th century, as mood narrowed to mean a temporary state of feeling."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmu.di/",
+          "fastIpa": "/ˈmuɾi/",
+          "carefulSpeakerGuide": "MOO-dee: two syllables, stress on the first. The vowel is the long u of food. The d is between vowels.",
+          "fastSpeechFeatures": [
+            "The d between vowels is often a flap ɾ, very close to the sound in muddy said quickly.",
+            "The stressed u is long and tense; keep it distinct from the ʌ of muddy."
+          ],
+          "intonationAndChunking": "In 'a MOOdy TEENager,' stress MOO and TEEN.",
+          "keyDifference": "Keep the long u of food: MOO-dee, not MUD-ee."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "moody",
+              "explanation": "Gradable: moodier, moodiest. Used before a noun (a moody teenager) or after be/get. Related: mood (noun), moodiness (noun), moodily (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a teenage girl sitting on her bed with headphones on, knees pulled up and staring out a rainy window, ignoring her mother who stands in the doorway, medium shot, cool gray daylight; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmuɾi/"
       },
       "chinese": "情绪多变的",
       "id": "13",
       "image": "vocab/short-temper/13.webp",
-      "ipa": "ˈmudi",
+      "ipa": "/ˈmuɾi/",
       "word": "moody"
     },
     {
       "analysis": {
-        "sense": "In American English: irritable, grouchy, and easily annoyed, often from tiredness, hunger, or discomfort; (of machines) also unreliable and hard to start.",
-        "definition": "The everyday American word for low-grade bad temper — the cranky toddler who missed a nap, the cranky commuter stuck in traffic, the cranky old printer that jams again.",
-        "examples": [
-          "The baby gets cranky right before her nap.",
-          "I'm always cranky when I skip breakfast."
-        ],
-        "forms": [
-          "crankier",
-          "crankiest",
-          "crankily",
-          "crankiness"
-        ],
-        "wordFamily": [
-          {
-            "word": "crank",
-            "pos": "noun",
-            "chinese": "曲柄；古怪的人"
-          }
-        ],
-        "synonyms": [
-          "grumpy",
-          "irritable",
-          "grouchy"
-        ],
-        "antonyms": [
-          "cheerful",
-          "patient",
-          "easygoing"
-        ],
-        "confusables": [
-          "cranky (US: irritable) vs. cranky (UK: eccentric)"
-        ],
-        "history": "源自 crank（曲柄）：摇曲柄费劲又吱呀作响，19 世纪美国口语先用 cranky 形容机器难启动、身体不舒服，后固定指人烦躁易怒。",
-        "mnemonic": "crank 是老机器的『摇把』：摇不动、吱吱响——cranky 的人就像那台老机器，浑身不顺、一点就响。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cranky' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about bad temper.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语高频词，语气随意亲切；形容小孩、伴侣、同事的小脾气都自然。"
-        },
+        "translation": "暴躁的；烦躁的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "『易怒烦躁』义是美式核心义：在英国 cranky 主要指『古怪的』；本帖 gloss『暴躁的』取的正是美式义，本卡只收美式义。",
+          "explanation": "Yes — cranky is the everyday American word for low-grade irritability, especially from tiredness or hunger; in British English cranky more often means eccentric.",
           "evidence": [
-            "美国父母形容闹觉的孩子，如 a cranky baby",
-            "美国人自嘲没吃早饭时 I'm cranky"
+            "Extremely common in US speech: a cranky toddler who missed a nap, cranky before coffee.",
+            "British English uses cranky mainly for odd or eccentric, so the irritable sense is distinctly American.",
+            "Also used of machines that work unreliably: a cranky old printer."
           ]
         },
+        "terms": [
+          {
+            "term": "cranky",
+            "chinese": "暴躁的；烦躁的",
+            "ipa": "/ˈkræŋki/",
+            "originalMeaning": "In American English, irritable and easily annoyed, usually because of tiredness, hunger or discomfort; of a machine, unreliable and hard to operate. Informal.",
+            "synonyms": [
+              "grumpy",
+              "crabby",
+              "grouchy",
+              "irritable"
+            ],
+            "antonyms": [
+              "cheerful",
+              "good-humored",
+              "content"
+            ],
+            "examples": [
+              "The baby gets cranky if she misses her afternoon nap.",
+              "I'm cranky because the AC broke and I didn't sleep."
+            ],
+            "historicalEvolution": "From crank, which in American English came to mean an ill-tempered or eccentric person in the 19th century; the ultimate origin is uncertain, possibly related to words meaning sick or crooked. The irritable sense of cranky became established in American English by the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkræŋ ki",
-          "fastIpa": "ˈkræŋki",
-          "notes": "重音在第一音节；nk 读 /ŋk/，鼻音要到位，别读成 kranky 的拼音式发音。"
+          "slowIpa": "/ˈkræŋ.ki/",
+          "fastIpa": "/ˈkræŋki/",
+          "carefulSpeakerGuide": "KRANG-kee: two syllables, stress on the first. The n is pronounced ng before k. The vowel before ng in American English often sounds close to ay or eh rather than a pure æ.",
+          "fastSpeechFeatures": [
+            "The n assimilates to ŋ before k: KRANG-kee.",
+            "The æ before ŋ is raised in many American accents, sounding like krayng-kee."
+          ],
+          "intonationAndChunking": "In 'a CRANKy TODdler,' stress CRANK and TOD.",
+          "keyDifference": "Use ŋ before k: KRANG-kee, not KRAN-kee with a tongue-tip n."
         },
-        "usageNotes": "⚠️ 本帖 gloss『暴躁的』取 cranky 的美式核心义：在美国说某人 cranky 就是说他烦躁易怒；英式里 cranky 主要指『古怪的』，两义别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "cranky",
+              "explanation": "Gradable: crankier, crankiest. Usually after get, be, feel: The kids are getting cranky. Related: crank (noun, an odd or grumpy person), crankiness (noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a crying, red-faced toddler in a car seat pushing away a toy while a tired mother in the front seat turns around to comfort him, medium shot, soft afternoon light through car windows; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkræŋki/"
       },
       "chinese": "暴躁的",
       "id": "14",
       "image": "vocab/short-temper/14.webp",
-      "ipa": "ˈkræŋki",
+      "ipa": "/ˈkræŋki/",
       "word": "cranky"
     },
     {
       "analysis": {
+        "translation": "脾气火爆的；激烈的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — fiery is natural American English for a passionate, quick-to-flare temperament or temper; it often carries some admiration as well as warning.",
           "evidence": [
-            "美国体育报道常用 a fiery coach / a fiery temper",
-            "美式读法三音节 /ˈfaɪəri/，r 音清晰"
-          ],
-          "explanation": "美英通用；a fiery temper 是两地共有的固定搭配。海报 gloss 只写『激烈的』，本卡按本帖主题订正为脾气义『脾气火爆的』。",
-          "status": "shared"
+            "Common pairings: a fiery temper, a fiery speech, a fiery redhead (a dated stereotype).",
+            "Often admiring of passion and spirit, not purely negative like bad-tempered.",
+            "Also literal: fiery explosions, and of food: a fiery hot sauce."
+          ]
         },
-        "antonyms": [
-          "calm",
-          "mild",
-          "cool-headed"
-        ],
-        "confusables": [
-          "fire"
-        ],
-        "definition": "Full of fire: a fiery temper flares up fast and burns hot — passionate, intense, and quick to respond angrily when challenged.",
-        "examples": [
-          "The fiery coach argued with the referee again.",
-          "She has a fiery temper but a kind heart."
-        ],
-        "forms": [
-          "fierier",
-          "fieriest"
-        ],
-        "history": "由 fire（火）加 -y 构成，是英语里最古老的『火脾气』表达之一；从字面『像火一样』引申出『脾气火爆、言辞激烈』两条线。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fiery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "fiery 就是 fire 加身：脾气像火，一点就燃、燃起来还很旺——不用背，画面自己会记。",
-        "pronunciation": {
-          "fastIpa": "ˈfaɪəri",
-          "notes": "读作三音节 FIRE-uh-ree；中间的 r 在美式读法里要发出来，别读成两音节。",
-          "slowIpa": "ˈfaɪ ər i"
-        },
-        "register": {
-          "explanation": "口语书面都可用；除了脾气，还常形容演讲激烈（a fiery speech）、食物辛辣（fiery salsa），要靠搭配定意思。",
-          "level": "中性"
-        },
-        "sense": "Having a passionate, easily ignited temper; quick to argue or fight back.",
-        "synonyms": [
-          "hot-tempered",
-          "passionate",
-          "explosive"
-        ],
-        "usageNotes": "海报 gloss『激烈的』对应的是 fiery speech（激烈的演讲）那条线；在本帖『脾气不好』主题下应取 a fiery temper 的『脾气火爆』义，本卡 chinese 已订正。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "火",
-            "pos": "noun",
-            "word": "fire"
+            "term": "fiery",
+            "chinese": "脾气火爆的；激烈的",
+            "ipa": "/ˈfaɪəri/",
+            "originalMeaning": "Of a person or temper, passionate and quick to flare into anger or strong argument; literally, consisting of fire or burning hot.",
+            "synonyms": [
+              "hot-tempered",
+              "passionate",
+              "volatile",
+              "spirited"
+            ],
+            "antonyms": [
+              "calm",
+              "placid",
+              "mild-mannered"
+            ],
+            "examples": [
+              "The fiery senator never backed down from an argument on the floor.",
+              "She's fiery on the court but the sweetest person off it."
+            ],
+            "historicalEvolution": "Formed in Middle English from fire plus -y, first meaning burning or full of fire. The figurative sense of passionate or easily angered developed by the 16th century."
+          },
+          {
+            "term": "fiery temper",
+            "chinese": "火爆脾气",
+            "ipa": "/ˈfaɪəri ˈtɛmpɚ/",
+            "originalMeaning": "A temper that flares up fast and burns hot, producing intense but often short-lived anger.",
+            "synonyms": [
+              "hot temper",
+              "quick temper",
+              "short fuse"
+            ],
+            "antonyms": [
+              "even temper",
+              "calm disposition"
+            ],
+            "examples": [
+              "Her fiery temper got her thrown out of the game.",
+              "He inherited his dad's fiery temper and his mom's stubbornness."
+            ],
+            "historicalEvolution": "Combines fiery with temper in its 19th-century sense of a tendency to anger, part of the long English habit of describing anger as heat and fire."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfaɪ.ə.ri/",
+          "fastIpa": "/ˈfaɪri/",
+          "carefulSpeakerGuide": "FY-uh-ree in careful speech, often just FY-ree: stress on the first. Start with f, not h. The first vowel is the aɪ of fire. Spelling is fiery, not firey.",
+          "fastSpeechFeatures": [
+            "The middle schwa usually merges, making two syllables: FY-ree.",
+            "The r begins the last syllable clearly."
+          ],
+          "intonationAndChunking": "In 'a FIery TEMper,' stress FI and TEM.",
+          "keyDifference": "Start with a clear f and the aɪ glide: FY-ree, not HY-ree or FEE-ree."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "fiery",
+              "explanation": "Gradable: fierier, fieriest, though more fiery is common. Used before a noun (a fiery speech) or after be. Note the spelling: fire drops its e and adds -iery, so fiery, not firey."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a female basketball player shouting and gesturing fiercely at a referee during a game, teammates pulling her back, crowd blurred behind, telephoto medium shot, bright arena lighting; no readable text, numbers, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfaɪri/"
       },
       "chinese": "脾气火爆的",
       "id": "15",
       "image": "vocab/short-temper/15.webp",
-      "ipa": "ˈfaɪəri",
+      "ipa": "/ˈfaɪri/",
       "word": "fiery"
     },
     {
       "analysis": {
+        "translation": "情绪不稳定的；易突变的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — volatile is natural American English for a person, temper or situation that can suddenly turn angry or explosive; it is somewhat formal and common in news.",
           "evidence": [
-            "美国财经新闻高频词 volatile market",
-            "日常搭配 a volatile temper / a volatile situation"
-          ],
-          "explanation": "美英通用；美式读法首元音是 /ɑ/、尾音弱化，本卡按 /ˈvɑlətəl/ 收录，海报的 ['va:letl] 已重标。",
-          "status": "shared"
+            "Common pairings: a volatile temper, a volatile relationship, a volatile situation.",
+            "Also very common in finance and politics: volatile markets, a volatile region.",
+            "More formal than moody; it stresses unpredictability and risk of sudden explosion."
+          ]
         },
-        "antonyms": [
-          "stable",
-          "steady",
-          "predictable"
-        ],
-        "confusables": [
-          "versatile"
-        ],
-        "definition": "Unstable and prone to sudden shifts; a volatile temper or situation can swing from calm to explosive with almost no warning.",
-        "examples": [
-          "Their relationship is volatile — one small comment can start a huge fight.",
-          "He has a volatile temper, so the team walks on eggshells around him."
-        ],
-        "forms": [],
-        "history": "源自拉丁语 volatilis（会飞的、易挥发的），本是化学词（液体易挥发）；引申到人身上，就是情绪像挥发性液体一样不稳定、随时可能爆。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Volatile' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "化学课上 volatile 是『易挥发』：脾气 volatile 的人就像一瓶没盖紧的酒精——不稳定，还随时可能着。",
-        "pronunciation": {
-          "fastIpa": "ˈvɑlətəl",
-          "notes": "重音在第一音节；后面两个音节都弱化，别把 -tile 读成『泰尔』。",
-          "slowIpa": "ˈvɑ lə təl"
-        },
-        "register": {
-          "explanation": "口语书面通用，除脾气外还高频用于股市（volatile market）、局势（volatile situation）和化学（volatile chemicals）。",
-          "level": "中性"
-        },
-        "sense": "Likely to change suddenly and unpredictably, especially into anger or conflict.",
-        "synonyms": [
-          "temperamental",
-          "moody",
-          "unpredictable"
-        ],
-        "usageNotes": "volatile 的核心是『不稳定、说变就变』，用在脾气上强调不可预测；它和 versatile（多才多艺的）拼写相近，是常见的混淆对。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "易变性；不稳定性",
-            "pos": "noun",
-            "word": "volatility"
+            "term": "volatile",
+            "chinese": "情绪不稳定的；易突变的",
+            "ipa": "/ˈvɑlətəl/",
+            "originalMeaning": "Liable to change suddenly and unpredictably, especially into anger or violence; in chemistry, evaporating easily.",
+            "synonyms": [
+              "explosive",
+              "unstable",
+              "unpredictable",
+              "erratic",
+              "temperamental"
+            ],
+            "antonyms": [
+              "stable",
+              "steady",
+              "even-tempered"
+            ],
+            "examples": [
+              "Their volatile relationship swung from screaming matches to grand apologies.",
+              "The crowd grew volatile as rumors spread that the concert was canceled."
+            ],
+            "historicalEvolution": "From Latin volatilis 'flying,' from volare 'to fly.' Early English uses referred to birds; by the 17th century it described substances that evaporate quickly, and from there people and situations that change suddenly."
+          },
+          {
+            "term": "volatile temper",
+            "chinese": "阴晴不定的脾气",
+            "ipa": "/ˈvɑlətəl ˈtɛmpɚ/",
+            "originalMeaning": "A temper that can switch from calm to explosive anger with little or no warning.",
+            "synonyms": [
+              "explosive temper",
+              "hair-trigger temper",
+              "unpredictable temper"
+            ],
+            "antonyms": [
+              "even temper",
+              "steady temperament"
+            ],
+            "examples": [
+              "Employees tiptoed around the founder's volatile temper.",
+              "His volatile temper made every family holiday tense."
+            ],
+            "historicalEvolution": "Combines volatile in its sense of 'unstable' with temper as 'tendency to anger'; common in American biography and journalism."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈvɑ.lə.təl/",
+          "fastIpa": "/ˈvɑləɾl̩/",
+          "carefulSpeakerGuide": "VAH-luh-tul: three syllables, stress on the first. Start with a true v, upper teeth on the lower lip, not w. American English ends in a weak -tul with a dark l, not the British -tile.",
+          "fastSpeechFeatures": [
+            "The t is flapped and the last syllable is a syllabic l: VAH-luh-dl.",
+            "The first vowel is the open American ɑ of father."
+          ],
+          "intonationAndChunking": "In 'a VOLatile situAtion,' stress VOL and AY.",
+          "keyDifference": "Use the American ending -dl, not British -tile, and begin with a true v."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "volatile",
+              "explanation": "Gradable: more volatile, highly volatile, increasingly volatile. Describes people, tempers, situations, markets and chemicals. Noun: volatility (market volatility)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a tense standoff on a city street at dusk, a crowd of agitated people shouting and pushing near a line of police officers, wide shot, mixed streetlight and fading daylight; no readable signs, text, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈvɑləɾl̩/"
       },
       "chinese": "情绪易变的",
       "id": "16",
       "image": "vocab/short-temper/16.webp",
-      "ipa": "ˈvɑlətəl",
+      "ipa": "/ˈvɑləɾl̩/",
       "word": "volatile"
     },
     {
       "analysis": {
+        "translation": "暴躁的；一点就炸的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — explosive is natural American English for a temper or outburst that erupts suddenly and violently; it also describes tense situations and strong growth.",
           "evidence": [
-            "美国日常搭配 an explosive temper",
-            "新闻常用 an explosive situation 形容一触即发的局势"
-          ],
-          "explanation": "美英通用；海报 IPA 尾部误写成 [sploosry]，本卡已按标准美式读法订正为 /ɪkˈsploʊsɪv/。",
-          "status": "shared"
+            "Common pairings: an explosive temper, an explosive argument, an explosive situation.",
+            "Stronger than short-tempered: it suggests shouting, slammed doors or worse.",
+            "In US news it also means sensational or dramatic: explosive allegations, explosive growth."
+          ]
         },
-        "antonyms": [
-          "calm",
-          "mild-mannered",
-          "easygoing"
-        ],
-        "confusables": [
-          "explosion"
-        ],
-        "definition": "Capable of bursting out suddenly with great force; an explosive temper goes from zero to shouting in seconds, and an explosive situation is one argument away from chaos.",
-        "examples": [
-          "He has an explosive temper — small mistakes turn into shouting matches.",
-          "The meeting turned explosive when the budget cuts were announced."
-        ],
-        "forms": [
-          "explosively"
-        ],
-        "history": "源自拉丁语 explodere（喝倒彩、轰下台），由 ex-（出）加 plaudere（拍手）构成，本义是『把人轰出去』；近代才固定为『爆炸』，再引申到脾气。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Explosive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "explosive 的词源居然是『被轰下台』：想想一个脾气 explosive 的人发火时，全场都想把他『轰出去』——画面很贴切。",
-        "pronunciation": {
-          "fastIpa": "ɪkˈsploʊsɪv",
-          "notes": "重音在第二音节；plo 读 /ploʊ/ 双元音要滑到位，尾音是 /sɪv/ 不是 /sri/。",
-          "slowIpa": "ɪk ˈsploʊ sɪv"
-        },
-        "register": {
-          "explanation": "口语书面通用；本义是『爆炸性的』（炸药、爆炸），形容脾气和局势时是比喻义，语气很强。",
-          "level": "中性"
-        },
-        "sense": "Tending to erupt suddenly and violently, like an explosion — used of tempers and situations.",
-        "synonyms": [
-          "fiery",
-          "hot-tempered",
-          "volatile"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [ɪk'sploosry] 的尾部是错的。海报 gloss『爆炸性的』是字面义；在本帖主题下取比喻义『脾气火爆的、一触即发的』，本卡 chinese 已订正。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "爆炸",
-            "pos": "verb",
-            "word": "explode"
+            "term": "explosive",
+            "chinese": "暴躁的；一点就炸的",
+            "ipa": "/ɪkˈsploʊsɪv/",
+            "originalMeaning": "Of a temper or person, likely to burst suddenly into violent anger; of a situation, likely to erupt into conflict. Literally, able to blow up.",
+            "synonyms": [
+              "volatile",
+              "fiery",
+              "hot-tempered",
+              "eruptive"
+            ],
+            "antonyms": [
+              "calm",
+              "controlled",
+              "even-tempered"
+            ],
+            "examples": [
+              "His explosive outbursts finally got him fired.",
+              "The argument over the will turned explosive within minutes."
+            ],
+            "historicalEvolution": "From explode, from Latin explodere 'to drive off by clapping,' from ex- 'out' and plaudere 'to clap,' first used of hissing an actor off the stage. The sense of bursting violently came in the 17th century, and explosive followed, with figurative uses for tempers and situations by the 19th century."
           },
           {
-            "chinese": "爆炸",
-            "pos": "noun",
-            "word": "explosion"
-          },
-          {
-            "chinese": "炸药",
-            "pos": "noun",
-            "word": "explosive"
+            "term": "explosive temper",
+            "chinese": "火爆脾气；一点就着的脾气",
+            "ipa": "/ɪkˈsploʊsɪv ˈtɛmpɚ/",
+            "originalMeaning": "A temper that goes from calm to shouting or violent anger in seconds.",
+            "synonyms": [
+              "volatile temper",
+              "hair-trigger temper",
+              "fiery temper"
+            ],
+            "antonyms": [
+              "even temper",
+              "calm disposition"
+            ],
+            "examples": [
+              "The star's explosive temper made directors nervous about working with him.",
+              "Counseling helped him get a handle on his explosive temper."
+            ],
+            "historicalEvolution": "A modern pairing that builds on the image of anger as a blast; it is common in American biography, journalism and discussions of anger management."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪk.ˈsploʊ.sɪv/",
+          "fastIpa": "/ɪkˈsploʊsɪv/",
+          "carefulSpeakerGuide": "ik-SPLOH-siv: three syllables, stress on the second. The x is ks and runs into spl. The stressed vowel is the oʊ of go. The s in the middle is voiceless s, not z. End with a voiced v.",
+          "fastSpeechFeatures": [
+            "The cluster k-s-p-l has no vowels inserted: ik-SPLOH, not ek-suh-puh-LOH.",
+            "The final v is short but voiced; do not turn it into f."
+          ],
+          "intonationAndChunking": "In 'an exPLOsive TEMper,' stress PLO and TEM, falling on temper.",
+          "keyDifference": "Keep k-s-p-l as one tight cluster and end with a real v."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable); also a countable noun",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "explosive",
+              "explanation": "As an adjective it is gradable: highly explosive, increasingly explosive. As a countable noun it means a substance that explodes: The police found explosives. Word family: explode (verb), explosion (noun), explosively (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in a kitchen slamming his hand on the counter and shouting, a mug tipping over and his startled partner stepping back, medium shot, warm evening kitchen light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪkˈsploʊsɪv/"
       },
       "chinese": "脾气火爆的",
       "id": "17",
       "image": "vocab/short-temper/17.webp",
-      "ipa": "ɪkˈsploʊsɪv",
+      "ipa": "/ɪkˈsploʊsɪv/",
       "word": "explosive"
     },
     {
       "analysis": {
+        "translation": "易怒的；暴躁的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes, but only in literary or historical writing — choleric is not an everyday word on either side of the Atlantic; educated Americans may recognize it from novels or the four temperaments, but in speech they say hot-tempered, irritable or short-tempered.",
           "evidence": [
-            "英语文学与性格描写中的经典词，如 a choleric temperament",
-            "心理学史语境 the four temperaments 之一"
-          ],
-          "explanation": "美英共有但都属书面低频词；海报 IPA ['ka:lenk] 错乱（把 /rɪk/ 写成了 /lenk/），本卡已按美式读法订正为 /ˈkɑlərɪk/。",
-          "status": "shared"
+            "Rare and literary in modern American English; mainly found in older novels, history and psychology texts on the four temperaments.",
+            "Easily confused with cholera, the disease, by many speakers.",
+            "Natural American equivalents: hot-tempered, irascible (also formal), quick-tempered."
+          ]
         },
-        "antonyms": [
-          "phlegmatic",
-          "calm",
-          "placid"
-        ],
-        "confusables": [
-          "cholera"
-        ],
-        "definition": "Quick-tempered and irritable by temperament; a formal, old-fashioned word from the ancient theory of the four humors, rarely used in everyday conversation.",
-        "examples": [
-          "The choleric boss terrified new hires with his sudden rages.",
-          "In the novel, the choleric colonel shouts at everyone before breakfast."
-        ],
-        "forms": [
-          "cholerically"
-        ],
-        "history": "来自古希腊医学的『四体液说』：choler 指黄胆汁，古人认为黄胆汁过多的人易怒好斗，于是 choleric 成了『易怒型体质』的专名，是带医学史色彩的词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Choleric' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "四体液说里 choler（黄胆汁）主怒：choleric 就是『黄胆汁型』——和中医『肝火旺』的思路异曲同工，靠这个联想记。",
-        "pronunciation": {
-          "fastIpa": "ˈkɑlərɪk",
-          "notes": "重音在第一音节，ch 读 /k/ 不读 /tʃ/；中间带 r 音 /lər/。",
-          "slowIpa": "ˈkɑ lər ɪk"
-        },
-        "register": {
-          "explanation": "正式、文学色彩浓的词，日常口语几乎不用；多见于小说、性格类型描写和心理学史语境，美国人日常说脾气差不会用它。",
-          "level": "正式"
-        },
-        "sense": "Easily angered; having a temperament that flares up quickly (a formal, literary word).",
-        "synonyms": [
-          "irascible",
-          "hot-tempered",
-          "bilious"
-        ],
-        "usageNotes": "⚠️ 海报 IPA ['ka:lenk] 错误。choleric 是认读词而非口头词：看小说、心理学文章时认得即可，日常对话说人脾气差请用 short-tempered / hot-tempered。注意别和 cholera（霍乱）混淆。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "怒气（古语）",
-            "pos": "noun",
-            "word": "choler"
+            "term": "choleric",
+            "chinese": "易怒的；暴躁的",
+            "ipa": "/ˈkɑlərɪk/",
+            "originalMeaning": "Easily angered by temperament; irritable and quick to flare up. Formal or literary; originally, having too much yellow bile in the old theory of the four humors.",
+            "synonyms": [
+              "irascible",
+              "hot-tempered",
+              "quick-tempered",
+              "bad-tempered"
+            ],
+            "antonyms": [
+              "phlegmatic",
+              "placid",
+              "even-tempered"
+            ],
+            "examples": [
+              "The novel's choleric old general shouts at everyone from the cook to the colonel.",
+              "In the old theory of temperaments, a choleric person was ambitious but quick to anger."
+            ],
+            "historicalEvolution": "From Greek kholērikos, via Latin cholericus and Old French, from kholē 'bile.' Medieval medicine held that an excess of yellow bile, one of the four humors, made a person angry and irritable; the word survived after the theory faded."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkɑ.lə.rɪk/",
+          "fastIpa": "/ˈkɑlərɪk/",
+          "carefulSpeakerGuide": "KAH-luh-rik: three syllables, stress on the first. The ch is k, as in chorus. The first vowel is the open ɑ of father. Some Americans say kuh-LAIR-ik, which is also accepted.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to a quick schwa: KAH-luh-rik.",
+            "The final k is often unreleased before a pause."
+          ],
+          "intonationAndChunking": "In 'a CHOLeric old GENeral,' stress CHOL and GEN.",
+          "keyDifference": "Pronounce ch as k and stress the first syllable: KAH-luh-rik, not CHO-le-ric."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "choleric",
+              "explanation": "Gradable in principle (more choleric), but mostly used before a noun to name a temperament: a choleric disposition. Related: choler (archaic noun, anger), which is the source of the humor sense; compare the other temperaments sanguine, melancholic and phlegmatic."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a gray-haired man in an old-fashioned three-piece suit at the head of a dining table, face flushed red as he slams his fist down and berates a startled young servant, period setting, medium shot, warm candle and window light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkɑlərɪk/"
       },
       "chinese": "易怒的",
       "id": "18",
       "image": "vocab/short-temper/18.webp",
-      "ipa": "ˈkɑlərɪk",
+      "ipa": "/ˈkɑlərɪk/",
       "word": "choleric"
     },
     {
       "analysis": {
-        "sense": "Childishly sulky and irritable; snapping or whining when things don't go your way, like a spoiled kid.",
-        "definition": "Describes grown-ups behaving like a tantrum-throwing child — a petulant boss who pouts at criticism, a petulant star who storms off over a small slight.",
-        "examples": [
-          "The petulant manager slammed the report down when his idea was rejected.",
-          "She gave a petulant shrug and refused to answer."
-        ],
-        "forms": [
-          "petulantly",
-          "petulance"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "peevish",
-          "sulky",
-          "childish"
-        ],
-        "antonyms": [
-          "mature",
-          "patient",
-          "even-tempered"
-        ],
-        "confusables": [
-          "petulant vs. petal (sound trap)"
-        ],
-        "history": "源自拉丁语 petulans（任性的、放肆的），来自 petere（冲向、攻击）；本义带『横冲直撞耍性子』的劲，后固定指孩子气的任性易怒。",
-        "mnemonic": "petulant 就是『成年人耍小孩脾气』：被否了就摔东西、撅嘴——画面感就是记忆点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Petulant' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about bad temper.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面皆可，评论里形容公众人物耍性子时高频；语气是明确的批评。"
-        },
+        "translation": "任性使气的；耍小孩子脾气的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国媒体形容政客、明星耍性子时常用此词。",
+          "explanation": "Yes — petulant is used in educated American English, especially in writing and commentary, for childishly sulky, bad-tempered behavior; in casual speech people might say bratty or whiny.",
           "evidence": [
-            "美国新闻中形容公众人物，如 a petulant outburst",
-            "日常评论中形容伴侣或同事耍脾气"
+            "Common in US sports and political commentary: a petulant response, a petulant star.",
+            "Always critical: it accuses an adult of acting like a spoiled child.",
+            "Everyday alternatives: bratty, sulky, whiny, throwing a tantrum."
           ]
         },
+        "terms": [
+          {
+            "term": "petulant",
+            "chinese": "任性使气的；耍小孩子脾气的",
+            "ipa": "/ˈpɛtʃələnt/",
+            "originalMeaning": "Childishly sulky and bad-tempered when you do not get what you want, often pouting, whining or storming off. Critical; usually said of adults.",
+            "synonyms": [
+              "sulky",
+              "peevish",
+              "bratty",
+              "huffy",
+              "pouty"
+            ],
+            "antonyms": [
+              "gracious",
+              "good-natured",
+              "mature"
+            ],
+            "examples": [
+              "After losing the match, he gave a petulant two-word interview and walked off.",
+              "Her petulant reply to the client's feedback cost us the account."
+            ],
+            "historicalEvolution": "From Latin petulans 'forward, impudent,' from petere 'to aim at, seek.' It entered English in the late 16th century meaning insolent or wanton; the modern sense of childishly peevish developed in the 18th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɛ tʃə lənt",
-          "fastIpa": "ˈpɛtʃələnt",
-          "notes": "重音在第一音节；-tu- 读 /tʃə/，别逐字读成 tu。"
+          "slowIpa": "/ˈpɛ.tʃə.lənt/",
+          "fastIpa": "/ˈpɛtʃələnt/",
+          "carefulSpeakerGuide": "PETCH-uh-lunt: three syllables, stress on the first. The t before u becomes ch: PETCH, not PET-yoo. The vowel is ɛ of bed. The last two syllables are weak.",
+          "fastSpeechFeatures": [
+            "The t plus the following y-glide fuses into tʃ: PETCH-uh-lunt.",
+            "The final t is light and often unreleased."
+          ],
+          "intonationAndChunking": "In 'a PETulant REPly,' stress PET and PLY.",
+          "keyDifference": "Say PETCH-uh-lunt with ch, and stress the first syllable."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『任性的』，但 petulant = 任性 + 易怒 + 孩子气，三样缺一不可；它几乎只用于批评成年人像小孩。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "petulant",
+              "explanation": "Gradable: more petulant, increasingly petulant. Describes people and their behavior (a petulant tone, a petulant tweet). Related: petulance (noun), petulantly (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a professional tennis player after a lost match, pouting and throwing his racket onto the court while the umpire and opponent look on, telephoto medium shot, bright stadium daylight; no readable text, logos, scoreboards or captions, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpɛtʃələnt/"
       },
       "chinese": "任性的",
       "id": "19",
       "image": "vocab/short-temper/19.webp",
-      "ipa": "ˈpɛtʃələnt",
+      "ipa": "/ˈpɛtʃələnt/",
       "word": "petulant"
     },
     {
       "analysis": {
-        "sense": "Easily annoyed and complaining; fretful and cross over trivial things, in a weak, whiny way.",
-        "definition": "Describes a fretful, childish irritability — the peevish tone of someone who is tired, sick, or just determined to be dissatisfied with everything.",
-        "examples": [
-          "The peevish child whined through the whole car ride.",
-          "He answered in a peevish voice, annoyed by every question."
-        ],
-        "forms": [
-          "peevishly",
-          "peevishness"
-        ],
-        "wordFamily": [
-          {
-            "word": "peeve",
-            "pos": "verb",
-            "chinese": "惹恼"
-          },
-          {
-            "word": "pet peeve",
-            "pos": "noun",
-            "chinese": "最受不了的事；心头之恨"
-          }
-        ],
-        "synonyms": [
-          "fretful",
-          "petulant",
-          "querulous"
-        ],
-        "antonyms": [
-          "patient",
-          "cheerful",
-          "content"
-        ],
-        "confusables": [
-          "peeve",
-          "peevish vs. previous (look trap)"
-        ],
-        "history": "源自中古英语 pevish（任性的、乖戾的），词源不甚确定；动词 peeve 和名词 pet peeve（最讨厌的事）都是它 20 世纪的美国后代。",
-        "mnemonic": "peevish 的后代 pet peeve 你天天用：一点小事就上头抱怨——peevish 就是『满身 pet peeve』的状态。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Peevish' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about bad temper.",
-        "register": {
-          "level": "中性",
-          "explanation": "略带老派、文学色彩，日常口语频率中等；但它的亲戚 pet peeve 是美式口语超高频词。"
-        },
+        "translation": "爱发牢骚的；易烦躁的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "词本身美英通用；其派生词 pet peeve 则是地道美式口语，美国人面试闲聊必聊。",
+          "explanation": "Yes — peevish is understood by educated Americans but sounds literary or old-fashioned; in conversation they say cranky, whiny or annoyed, though the related phrase pet peeve is extremely common.",
           "evidence": [
-            "美国日常高频说法 What's your pet peeve?",
-            "文学描写中形容烦躁语气"
+            "Mostly found in fiction, reviews and formal writing: a peevish tone.",
+            "Everyday American alternatives: cranky, whiny, irritated, annoyed.",
+            "Pet peeve, built on the same root, is everyday American English for a small thing that especially annoys you."
           ]
         },
+        "terms": [
+          {
+            "term": "peevish",
+            "chinese": "爱发牢骚的；易烦躁的",
+            "ipa": "/ˈpivɪʃ/",
+            "originalMeaning": "Easily annoyed and complaining in a fretful, childish way, especially about small things. Literary or old-fashioned in tone.",
+            "synonyms": [
+              "fretful",
+              "querulous",
+              "petulant",
+              "cranky",
+              "irritable"
+            ],
+            "antonyms": [
+              "good-humored",
+              "easygoing",
+              "cheerful"
+            ],
+            "examples": [
+              "By the end of the long flight, even the flight attendants sounded peevish.",
+              "He wrote a peevish email complaining that the coffee in the break room was lukewarm."
+            ],
+            "historicalEvolution": "Recorded in late Middle English, first meaning perverse or silly; its origin is unknown. By the 16th century it meant irritable and fretful, the sense it keeps today."
+          },
+          {
+            "term": "pet peeve",
+            "chinese": "最讨厌的事；特别反感的小事",
+            "ipa": "/ˈpɛt ˈpiv/",
+            "originalMeaning": "A small habit or situation that annoys you personally more than it would bother most people.",
+            "synonyms": [
+              "bugbear",
+              "pet hate",
+              "sore point"
+            ],
+            "antonyms": [
+              "pet favorite",
+              "guilty pleasure"
+            ],
+            "examples": [
+              "My biggest pet peeve is people who chew with their mouths open.",
+              "Slow walkers in airports are a major pet peeve of mine."
+            ],
+            "historicalEvolution": "Peeve is a back-formation from peevish, recorded in American English in the early 20th century; pet peeve, with pet meaning 'favorite,' followed in the 1910s and 1920s. British English often says pet hate instead."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpi vɪʃ",
-          "fastIpa": "ˈpivɪʃ",
-          "notes": "重音在第一音节；第一音节是长音 /i/，结尾 -vish 读 /vɪʃ/。"
+          "slowIpa": "/ˈpi.vɪʃ/",
+          "fastIpa": "/ˈpivɪʃ/",
+          "carefulSpeakerGuide": "PEE-vish: two syllables, stress on the first. The first vowel is the long i of see. The v is a true v, teeth on lip, not w or f. End with a clear sh.",
+          "fastSpeechFeatures": [
+            "In 'pet peeve,' the t of pet is often unreleased before p: pe'-PEEV.",
+            "The v at the end of peeve is voiced and slightly lengthens the vowel before it."
+          ],
+          "intonationAndChunking": "In 'my biggest PET PEEVE,' both words are stressed, with the strongest fall on PEEVE.",
+          "keyDifference": "Use a real v and a long ee: PEE-vish, not PEE-wish or PIH-vish."
         },
-        "usageNotes": "peevish 的抱怨感比 irritable 更『碎、更孩子气』；记住它的家族词 pet peeve（个人最受不了的小事），面试破冰常被问到。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "peevish",
+              "explanation": "Gradable: more peevish. Describes people and their tone (a peevish remark). Related: peevishly (adverb), peevishness (noun); peeve (verb, informal: It peeves me) and peeved (adjective, annoyed) are common in American speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a tired woman in a crowded airport gate area, frowning and muttering as she shakes a lukewarm paper cup of coffee, other travelers slumped in seats behind her, medium close-up, flat fluorescent terminal light; no readable text, signs, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpivɪʃ/"
       },
       "chinese": "易怒的",
       "id": "20",
       "image": "vocab/short-temper/20.webp",
-      "ipa": "ˈpivɪʃ",
+      "ipa": "/ˈpivɪʃ/",
       "word": "peevish"
     }
   ]

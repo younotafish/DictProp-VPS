@@ -13,1017 +13,1501 @@
       "id": "01",
       "word": "mustard",
       "chinese": "芥末；芥末酱",
-      "ipa": "ˈmʌstɚd",
+      "ipa": "/ˈmʌstɚd/",
       "image": "vocab/condiments/01.webp",
       "analysis": {
-        "sense": "The pungent yellow sauce made from mustard seeds, served with hot dogs and sandwiches; also the plant and its seeds used as a spice.",
-        "definition": "A sharp-tasting yellow or brown paste made from ground mustard seeds, vinegar, and spices; a classic American hot-dog and sandwich topping, and the seed itself used whole or ground in cooking.",
-        "examples": [
-          "Pass the mustard — this hot dog needs a little kick.",
-          "She spread Dijon mustard on the sandwich."
-        ],
-        "forms": [
-          "mustards"
-        ],
-        "wordFamily": [
-          {
-            "word": "mustard",
-            "pos": "adjective",
-            "chinese": "芥末黄色的"
-          }
-        ],
-        "synonyms": [
-          "mustard sauce"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "custard"
-        ],
-        "history": "源自古法语 moustarde，来自拉丁语 mustum（未发酵的葡萄汁）：最早的芥末酱就是用葡萄汁调芥末籽粉做成的，词根里藏着它的原始配方。",
-        "mnemonic": "mustard 的开头 must- 就是葡萄汁 must：芥末籽粉加葡萄汁调开，就是最早的芥末酱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'mustard' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，美式热狗、三明治场景的标配词；yellow mustard 是美国最常见的那一款。"
-        },
+        "translation": "芥末酱；黄芥末",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国饮食文化里 yellow mustard（美式黄芥末酱）是最具代表性的用法。",
+          "explanation": "Yes — 'mustard' is the everyday American word; by default Americans mean bright yellow mustard on hot dogs. The green Japanese paste is 'wasabi', not mustard.",
           "evidence": [
-            "美国热狗摊的经典搭配是 ketchup and mustard",
-            "美式烧烤里常说 a mustard-based sauce"
+            "American menus and grocery shelves separate 'yellow mustard', 'Dijon mustard', 'spicy brown mustard', and 'honey mustard'.",
+            "The green paste served with sushi is called 'wasabi' in the US, even though Chinese often calls it a kind of mustard.",
+            "The word is shared with British English, where the default is the hotter English mustard."
           ]
         },
+        "terms": [
+          {
+            "term": "mustard",
+            "chinese": "芥末酱；黄芥末",
+            "ipa": "/ˈmʌstɚd/",
+            "originalMeaning": "A sharp-tasting yellow or brown paste made from ground mustard seeds mixed with vinegar, water, and spices, used on hot dogs, sandwiches, and in dressings; also the seed used as a spice.",
+            "synonyms": [
+              "yellow mustard",
+              "Dijon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I like my hot dog with mustard and onions, no ketchup.",
+              "Whisk a spoonful of mustard into the vinaigrette so it doesn't separate."
+            ],
+            "historicalEvolution": "From Old French 'moustarde', from 'moust' (must, unfermented grape juice), because the ground seeds were originally mixed with must. The word has named the condiment since the 1200s."
+          },
+          {
+            "term": "yellow mustard",
+            "chinese": "美式黄芥末酱",
+            "ipa": "/ˈjɛloʊ ˈmʌstɚd/",
+            "originalMeaning": "The mild, bright yellow mustard colored with turmeric that Americans put on hot dogs and burgers; often called 'American mustard' abroad.",
+            "synonyms": [
+              "ballpark mustard",
+              "American mustard"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Ballpark hot dogs come with yellow mustard and relish.",
+              "Kids usually prefer yellow mustard because it isn't very spicy."
+            ],
+            "historicalEvolution": "The mild turmeric-colored style was popularized in the US in the early 1900s, notably at the 1904 St. Louis World's Fair."
+          },
+          {
+            "term": "Dijon mustard",
+            "chinese": "第戎芥末酱",
+            "ipa": "/diˈʒɑn ˈmʌstɚd/",
+            "originalMeaning": "A smooth, pale, sharp mustard in the style of Dijon, France, traditionally made with white wine or verjuice; common in American salad dressings and sauces.",
+            "synonyms": [
+              "Dijon",
+              "French mustard"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Brush the salmon with Dijon mustard before you add the breadcrumbs.",
+              "This recipe calls for a tablespoon of Dijon mustard in the dressing."
+            ],
+            "historicalEvolution": "Named after Dijon, in Burgundy, a center of mustard making since the Middle Ages; the modern recipe dates from the 1800s."
+          },
+          {
+            "term": "cut the mustard",
+            "chinese": "达到要求；够格",
+            "ipa": "/ˈkʌt ðə ˈmʌstɚd/",
+            "originalMeaning": "To be good enough to meet a standard; usually negative ('doesn't cut the mustard'), informal and a little old-fashioned.",
+            "synonyms": [
+              "make the grade",
+              "measure up",
+              "cut it"
+            ],
+            "antonyms": [
+              "fall short",
+              "not make the cut"
+            ],
+            "examples": [
+              "The new phone looks nice, but its battery just doesn't cut the mustard.",
+              "If the intern can't cut the mustard, they won't get a job offer."
+            ],
+            "historicalEvolution": "American slang recorded around 1900; the origin is uncertain. 'Mustard' was then slang for the best of something, but no explanation is proven."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmʌs tɚd",
-          "fastIpa": "ˈmʌstɚd",
-          "notes": "重音在第一音节；-tard 读 /tɚd/ 带儿化弱读，别读成『塔德』。"
+          "slowIpa": "/ˈmʌs.tɚd/",
+          "fastIpa": "/ˈmʌstɚd/",
+          "carefulSpeakerGuide": "Two syllables: MUS-terd. Stress the first syllable with the 'uh' of 'cup'. The second syllable is an r-colored schwa, ending in a light d.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to /tɚd/, with no full vowel.",
+            "The final d is often unreleased before a consonant: 'mustard sauce' /ˈmʌstɚd̚ ˈsɔs/."
+          ],
+          "intonationAndChunking": "In 'KETCHup and MUStard' the stresses fall on KETCH and MUS. In 'DiJON MUStard' the stronger fall lands on MUS.",
+          "keyDifference": "Use /ʌ/ in the first syllable (not 'moo') and an r-colored second syllable, not 'mus-tahd'."
         },
-        "usageNotes": "中文『芥末』在国内有时指日式 wasabi（山葵），但英语 mustard 是芥菜籽做的芥末酱，两者不是一回事，点餐时别混。mustard 也是芥末籽本身（mustard seeds）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "mustard",
+              "explanation": "Usually uncountable: 'some mustard', 'a squirt of mustard', 'too much mustard'. Countable for types: 'a range of mustards'. As a modifier: 'mustard seeds', 'mustard yellow'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a summer backyard barbecue, a man squeezes a zigzag of yellow mustard from an unlabeled squeeze bottle onto a grilled hot dog in a bun; close medium shot, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmʌstɚd/"
       }
     },
     {
       "id": "02",
       "word": "salt",
       "chinese": "盐",
-      "ipa": "sɔlt",
+      "ipa": "/sɑɫt/",
       "image": "vocab/condiments/02.webp",
       "analysis": {
-        "sense": "The white mineral crystals used to season food; as a verb, to add salt to food.",
-        "definition": "Sodium chloride in crystal or ground form, the most basic seasoning in cooking; also used as a verb meaning to season food with it.",
-        "examples": [
-          "Add a pinch of salt to the soup.",
-          "Salt the pasta water before it boils."
-        ],
-        "forms": [
-          "salts",
-          "salted",
-          "salting"
-        ],
-        "wordFamily": [
-          {
-            "word": "salty",
-            "pos": "adjective",
-            "chinese": "咸的"
-          },
-          {
-            "word": "salted",
-            "pos": "adjective",
-            "chinese": "加盐的；盐腌的"
-          }
-        ],
-        "synonyms": [
-          "seasoning",
-          "table salt"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "malt"
-        ],
-        "history": "源自古英语 sealt，与拉丁语 sal 同源；传说罗马士兵的部分军饷曾以盐发放，英语 salary（薪水）源自拉丁语 salarium（与盐有关的津贴）——盐与钱的这层关联半是传说、半是词源。",
-        "mnemonic": "salt 和 salary 是亲戚：传说古罗马士兵领『盐钱』，盐贵重到和工资挂钩。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'salt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与厨房场景的最高频词之一；a pinch of salt（一小撮盐）是菜谱标准说法。"
-        },
+        "translation": "盐；食盐",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美式菜谱里 kosher salt（犹太盐/粗盐）是美国厨房的标志性用盐。",
+          "explanation": "Yes — 'salt' is the only everyday word for this seasoning in American English; types are named as 'table salt', 'kosher salt', and 'sea salt'.",
           "evidence": [
-            "美国菜谱最常写 kosher salt 和 sea salt",
-            "美式口语 take it with a grain of salt 表示半信半疑"
+            "American recipes often specify 'kosher salt', and stores shelve 'iodized salt' and 'sea salt'.",
+            "The American idiom is 'take it with a grain of salt'; British English says 'pinch of salt'.",
+            "'Salt and pepper' is the fixed order for the table pair in American English."
           ]
         },
+        "terms": [
+          {
+            "term": "salt",
+            "chinese": "盐；食盐",
+            "ipa": "/sɔlt/",
+            "originalMeaning": "Sodium chloride, the white crystals used to season and preserve food; also used as a verb meaning to add salt.",
+            "synonyms": [
+              "table salt",
+              "sea salt"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The soup needs a little more salt.",
+              "Generously salt the pasta water before you add the noodles."
+            ],
+            "historicalEvolution": "From Old English 'sealt', from a root shared with Latin 'sal' and Greek 'hals'. 'Salary' is related through Latin 'salarium', though the story that Roman soldiers were paid in salt is not proven."
+          },
+          {
+            "term": "take something with a grain of salt",
+            "chinese": "对……持保留态度；半信半疑",
+            "ipa": "/ˈteɪk ˌsʌmθɪŋ wɪð ə ˈɡreɪn əv ˈsɔlt/",
+            "originalMeaning": "To be skeptical about something and not believe it completely; the American form of the British 'with a pinch of salt'.",
+            "synonyms": [
+              "be skeptical of",
+              "take with a pinch of salt",
+              "not take at face value"
+            ],
+            "antonyms": [
+              "take at face value",
+              "swallow whole"
+            ],
+            "examples": [
+              "Take online reviews with a grain of salt; some of them are fake.",
+              "He exaggerates everything, so I take his stories with a grain of salt."
+            ],
+            "historicalEvolution": "From the Latin phrase 'cum grano salis' (with a grain of salt), used in English writing from the 1600s; the idea is that a little salt makes something easier to swallow."
+          },
+          {
+            "term": "salt and pepper",
+            "chinese": "椒盐；盐和胡椒",
+            "ipa": "/ˌsɔlt ən ˈpɛpɚ/",
+            "originalMeaning": "The pair of basic table seasonings; as an adjective ('salt-and-pepper'), it describes hair that is mixed dark and gray.",
+            "synonyms": [
+              "seasoning"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Season the steak with salt and pepper and let it rest.",
+              "He has salt-and-pepper hair now, but he still looks young."
+            ],
+            "historicalEvolution": "The pairing on Western tables became standard in the 1600s and 1700s; the hair sense dates from the 1900s."
+          },
+          {
+            "term": "worth one's salt",
+            "chinese": "称职的；名副其实的",
+            "ipa": "/ˈwɝθ wʌnz ˈsɔlt/",
+            "originalMeaning": "Good at one's job and deserving respect; usually 'any X worth their salt'.",
+            "synonyms": [
+              "competent",
+              "capable",
+              "worth their weight in gold"
+            ],
+            "antonyms": [
+              "incompetent",
+              "useless"
+            ],
+            "examples": [
+              "Any mechanic worth their salt will tell you to change the oil regularly.",
+              "A teacher worth her salt knows when a student is struggling."
+            ],
+            "historicalEvolution": "Recorded since the 1800s; it is popularly linked to Roman soldiers' salt allowances, but that origin is uncertain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɔlt",
-          "fastIpa": "sɔlt",
-          "notes": "单音节；al 读 /ɔl/，嘴巴微微张开，别读成『扫特』。"
+          "slowIpa": "/sɔlt/",
+          "fastIpa": "/sɑɫt/",
+          "carefulSpeakerGuide": "One syllable: SAWLT. An open 'aw' or 'ah' vowel, a dark l with the tongue back, and a clear t. Do not drop the l.",
+          "fastSpeechFeatures": [
+            "Many Americans say /sɑlt/ with an unrounded 'ah'.",
+            "The dark l colors the vowel: /sɔɫt/; before a consonant the t is unreleased."
+          ],
+          "intonationAndChunking": "In 'SALT and PEPper' the stresses fall on SALT and PEP, with 'and' reduced to /ən/.",
+          "keyDifference": "Keep the dark l: 'salt', not 'saut' or 'sot'."
         },
-        "usageNotes": "salt 既是名词也是动词（Salt the eggs）。习语 take something with a grain of salt = 对某话半信半疑。海报中央的大盐罐画的就是它。"
+        "grammar": {
+          "structure": "Uncountable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "salt",
+              "explanation": "Uncountable: 'a pinch of salt', 'too much salt'. Countable only for types or in chemistry: 'bath salts', 'mineral salts'. As a regular verb: 'salt the fries', 'salted butter', 'salt the roads' (to melt ice). Adjective: 'salty'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a chef's fingers sprinkle coarse salt from high above onto a steak sizzling in a cast-iron pan, grains caught mid-air; close shot, dramatic warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɑɫt/"
       }
     },
     {
       "id": "03",
       "word": "sugar",
       "chinese": "糖",
-      "ipa": "ˈʃʊɡɚ",
+      "ipa": "/ˈʃʊɡɚ/",
       "image": "vocab/condiments/03.webp",
       "analysis": {
-        "sense": "The sweet white or brown crystals used to sweeten food and drinks; also a term of endearment in the American South.",
-        "definition": "A sweet crystalline substance from sugarcane or sugar beets, used to sweeten food and drinks; in American Southern speech, also a warm way to address someone you love.",
-        "examples": [
-          "Do you take sugar in your coffee?",
-          "This recipe calls for a cup of brown sugar."
-        ],
-        "forms": [
-          "sugars",
-          "sugared",
-          "sugaring"
-        ],
-        "wordFamily": [
-          {
-            "word": "sugary",
-            "pos": "adjective",
-            "chinese": "含糖的；甜腻的"
-          },
-          {
-            "word": "sugar-free",
-            "pos": "adjective",
-            "chinese": "无糖的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "salt"
-        ],
-        "confusables": [
-          "cougar"
-        ],
-        "history": "经古法语 sucre、阿拉伯语 sukkar，源头是梵语 śarkarā（砂砾、粗糖）：糖最初以粗粒结晶的样子从印度传向世界，名字里带着『砂粒』的样子。",
-        "mnemonic": "sugar 的远祖意思是『小砂粒』：早期的糖就是一粒粒像砂子一样的结晶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'sugar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；咖啡、烘焙场景必备词，美式南方口语里 Sugar 还可作亲昵称呼。"
-        },
+        "translation": "糖；白糖",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国烘焙用量杯量 sugar，美式菜谱里的 powdered sugar 就是糖粉。",
+          "explanation": "Yes — 'sugar' is the standard American word; American names for some types differ from British ones, such as 'powdered sugar' for British 'icing sugar'.",
           "evidence": [
-            "美国咖啡店常问 Sugar? 回答常是 Two sugars, please",
-            "美式烘焙高频词 brown sugar（红糖）"
+            "American stores sell 'granulated sugar', 'brown sugar', and 'powdered' or 'confectioners' sugar'.",
+            "British 'icing sugar' and 'caster sugar' are 'powdered sugar' and 'superfine sugar' in the US.",
+            "In the American South, 'sugar' is also an affectionate way to address someone."
           ]
         },
+        "terms": [
+          {
+            "term": "sugar",
+            "chinese": "糖；白糖",
+            "ipa": "/ˈʃʊɡɚ/",
+            "originalMeaning": "A sweet crystalline substance made from sugarcane or sugar beets, used to sweeten food and drinks.",
+            "synonyms": [
+              "granulated sugar",
+              "sweetener"
+            ],
+            "antonyms": [
+              "salt"
+            ],
+            "examples": [
+              "Do you take sugar in your coffee?",
+              "Cut the sugar in this recipe by half and the cookies are still sweet enough."
+            ],
+            "historicalEvolution": "Via Old French 'sucre' and Medieval Latin 'succarum' from Arabic 'sukkar', from Persian, ultimately from Sanskrit 'sharkara' (grit, gravel). It reached English in the 1200s."
+          },
+          {
+            "term": "brown sugar",
+            "chinese": "红糖；黄糖",
+            "ipa": "/ˌbraʊn ˈʃʊɡɚ/",
+            "originalMeaning": "Moist sugar containing some molasses, which gives it a brown color and a caramel flavor; sold as 'light' or 'dark' in the US.",
+            "synonyms": [
+              "light brown sugar",
+              "dark brown sugar"
+            ],
+            "antonyms": [
+              "white sugar"
+            ],
+            "examples": [
+              "Pack the brown sugar firmly into the measuring cup.",
+              "Sprinkle brown sugar on your oatmeal for a little sweetness."
+            ],
+            "historicalEvolution": "Named for its color; American brown sugar is usually refined white sugar with molasses added back."
+          },
+          {
+            "term": "powdered sugar",
+            "chinese": "糖粉",
+            "ipa": "/ˌpaʊdɚd ˈʃʊɡɚ/",
+            "originalMeaning": "Very finely ground sugar mixed with a little cornstarch, used for frosting and dusting desserts; the American term for British 'icing sugar'.",
+            "synonyms": [
+              "confectioners' sugar",
+              "icing sugar"
+            ],
+            "antonyms": [
+              "granulated sugar"
+            ],
+            "examples": [
+              "Dust the brownies with powdered sugar right before serving.",
+              "Beat butter and powdered sugar together to make a simple frosting."
+            ],
+            "historicalEvolution": "A descriptive American compound; 'confectioners' sugar' is the older trade name for the same product."
+          },
+          {
+            "term": "sugarcoat",
+            "chinese": "粉饰；把……说得好听些",
+            "ipa": "/ˈʃʊɡɚˌkoʊt/",
+            "originalMeaning": "To make bad news or an unpleasant fact sound better than it is; literally to coat something with sugar.",
+            "synonyms": [
+              "gloss over",
+              "soften",
+              "whitewash"
+            ],
+            "antonyms": [
+              "tell it like it is",
+              "be blunt"
+            ],
+            "examples": [
+              "I won't sugarcoat it: the project is way over budget.",
+              "Doctors shouldn't sugarcoat a diagnosis, but they can deliver it kindly."
+            ],
+            "historicalEvolution": "From sugar-coated pills, which hid the bitter taste of medicine; the figurative verb has been used since the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃʊ ɡɚ",
-          "fastIpa": "ˈʃʊɡɚ",
-          "notes": "重音在第一音节；开头 su 读 /ʃʊ/ 不是 /su/，词尾 -gar 读儿化弱音 /ɡɚ/。"
+          "slowIpa": "/ˈʃʊɡ.ɚ/",
+          "fastIpa": "/ˈʃʊɡɚ/",
+          "carefulSpeakerGuide": "Two syllables: SHUG-er. It begins with 'sh', not 's', and uses the short 'oo' of 'book'. Stress the first syllable and end with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The second syllable is a quick r-colored schwa: /ɡɚ/.",
+            "In 'sugar in it', the r links into the vowel: /ˈʃʊɡɚrɪnɪt/."
+          ],
+          "intonationAndChunking": "In 'BROWN SUgar' both are stressed, with the fall on SU. In 'SUGarcoat' the main stress is on SUG.",
+          "keyDifference": "Start with 'sh': 'SHUG-er', not 'SUG-er'."
         },
-        "usageNotes": "数糖包时可以说 two sugars（两包/两勺糖）。注意与 salt 成对出现：sugar 管甜、salt 管咸，别拿混。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sugar",
+              "explanation": "Uncountable: 'a teaspoon of sugar', 'too much sugar'. Countable when it means a spoonful or lump: 'Two sugars, please.' Plural also for chemical types: 'natural sugars'. Adjective: 'sugary'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a spoon pours white sugar into a steaming cup of coffee on a café table, a few crystals falling; close shot, shallow depth of field, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃʊɡɚ/"
       }
     },
     {
       "id": "04",
       "word": "soy sauce",
       "chinese": "酱油",
-      "ipa": "ˌsɔɪ ˈsɔs",
+      "ipa": "/ˈsɔɪsɑs/",
       "image": "vocab/condiments/04.webp",
       "analysis": {
-        "sense": "A dark, salty sauce made from fermented soybeans, used in East Asian cooking and as a table seasoning.",
-        "definition": "A thin, dark-brown liquid fermented from soybeans (often with wheat), used to add saltiness and umami to stir-fries, marinades, and dipping sauces.",
-        "examples": [
-          "Add two tablespoons of soy sauce to the stir-fry.",
-          "She dipped the sushi in soy sauce."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "soybean",
-            "pos": "noun",
-            "chinese": "大豆；黄豆"
-          },
-          {
-            "word": "light soy sauce",
-            "pos": "noun",
-            "chinese": "生抽"
-          },
-          {
-            "word": "dark soy sauce",
-            "pos": "noun",
-            "chinese": "老抽"
-          }
-        ],
-        "synonyms": [
-          "shoyu (Japanese)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fish sauce",
-          "tamari"
-        ],
-        "history": "soy 来自日语『酱油』（shōyu）的音译，17 世纪随贸易进入英语；sauce 是后加的说明词。酱油原产中国、经日本传到西方，所以英语借的是日语音。",
-        "mnemonic": "soy sauce 的 soy 是日语『酱油』的半截音译：记住『酱油去日本转了一圈才进英语』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'soy sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与烹饪通用词；美国中餐、日餐语境里出现频率极高。"
-        },
+        "translation": "酱油",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；酱油在美国已是日常调料，Kikkoman 等品牌是美国超市常客。",
+          "explanation": "Yes — 'soy sauce' is the standard American name; 'soya sauce' is an older British form.",
           "evidence": [
-            "美国超市货架上的 low-sodium soy sauce",
-            "美式寿司吃法 dip it in soy sauce"
+            "American supermarkets stock 'soy sauce' and 'low-sodium soy sauce' in the international aisle.",
+            "Takeout restaurants hand out 'soy sauce packets'.",
+            "Darker and gluten-free types are sold as 'dark soy sauce' and 'tamari'."
           ]
         },
+        "terms": [
+          {
+            "term": "soy sauce",
+            "chinese": "酱油",
+            "ipa": "/ˈsɔɪ ˌsɔs/",
+            "originalMeaning": "A thin, dark-brown, salty liquid made from fermented soybeans, usually with wheat, used to add saltiness and savory flavor in East Asian cooking and as a dipping sauce.",
+            "synonyms": [
+              "soy",
+              "shoyu",
+              "tamari"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you grab some extra soy sauce packets with the takeout?",
+              "Marinate the chicken in soy sauce, garlic, and a little honey."
+            ],
+            "historicalEvolution": "'Soy' comes from Japanese 'shoyu', itself from Chinese words for fermented sauce and oil; Dutch traders spread the word, and English used 'soy' alone for the sauce from the late 1600s before 'soy sauce' became standard."
+          },
+          {
+            "term": "low-sodium soy sauce",
+            "chinese": "低钠酱油；减盐酱油",
+            "ipa": "/ˌloʊ ˈsoʊdiəm ˈsɔɪ ˌsɔs/",
+            "originalMeaning": "Soy sauce with significantly less salt than regular soy sauce; a standard American product label.",
+            "synonyms": [
+              "reduced-sodium soy sauce",
+              "lite soy sauce"
+            ],
+            "antonyms": [
+              "regular soy sauce"
+            ],
+            "examples": [
+              "My doctor told me to switch to low-sodium soy sauce.",
+              "Use low-sodium soy sauce so the stir-fry doesn't get too salty."
+            ],
+            "historicalEvolution": "'Sodium' is the usual American labeling word for salt content, so 'low-sodium' became the standard product label in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌsɔɪ ˈsɔs",
-          "fastIpa": "ˌsɔɪ ˈsɔs",
-          "notes": "两词重音在 sauce 上；soy 读 /sɔɪ/ 一个滑音读完，别拆成『索伊』。"
+          "slowIpa": "/ˈsɔɪ ˌsɔs/",
+          "fastIpa": "/ˈsɔɪsɑs/",
+          "carefulSpeakerGuide": "Two syllables: SOY-sawce. Main stress on SOY. 'Sauce' rhymes with 'boss' for many Americans; end with a clear s, not z.",
+          "fastSpeechFeatures": [
+            "Speakers with the cot-caught merger say 'sauce' as /sɑs/.",
+            "The two words run together with no pause: /ˈsɔɪsɔs/."
+          ],
+          "intonationAndChunking": "Compound stress: SOY sauce, with the fall on SOY. In 'a little SOY sauce' the focus is on SOY.",
+          "keyDifference": "Put the stress on SOY, and keep 'sauce' short, not 'saw-se'."
         },
-        "usageNotes": "美式超市里还分 regular 与 low-sodium 两种。注意 soy sauce 是咸味调料，不是甜面酱那类 thick sauce。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "soy sauce",
+              "explanation": "Uncountable: 'a splash of soy sauce', 'too much soy sauce'. Count it with containers: 'a bottle of soy sauce', 'two packets of soy sauce'. 'Soy sauces' is used only for different types."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person dips a piece of sushi into a small ceramic dish of dark soy sauce at a restaurant counter, chopsticks in hand; close shot, shallow depth of field, warm ambient light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɔɪsɑs/"
       }
     },
     {
       "id": "05",
       "word": "vinegar",
       "chinese": "醋",
-      "ipa": "ˈvɪnəɡɚ",
+      "ipa": "/ˈvɪnɪɡɚ/",
       "image": "vocab/condiments/05.webp",
       "analysis": {
-        "sense": "A sour liquid made by fermenting alcohol, used to add acidity to dressings, marinades, and pickles.",
-        "definition": "An acidic liquid produced when alcohol ferments further into acetic acid; common types include white vinegar, apple cider vinegar, and balsamic vinegar, used in cooking, pickling, and cleaning.",
-        "examples": [
-          "Add a splash of vinegar to the salad dressing.",
-          "She pickled the onions in vinegar and sugar."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "vinaigrette",
-            "pos": "noun",
-            "chinese": "油醋汁"
-          },
-          {
-            "word": "apple cider vinegar",
-            "pos": "noun",
-            "chinese": "苹果醋"
-          },
-          {
-            "word": "balsamic vinegar",
-            "pos": "noun",
-            "chinese": "巴萨米克醋（意大利香醋）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "vinaigrette"
-        ],
-        "history": "源自古法语 vin aigre，字面是『酸掉的酒』（vin 酒 + aigre 酸）；酒继续发酵变酸成醋，词源本身就是制醋原理。",
-        "mnemonic": "vinegar = vin（酒）+ aigre（酸）：酒酸了，就是醋。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'vinegar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语通用词；厨房、腌渍和家务清洁语境都常见。"
-        },
+        "translation": "醋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国厨房里 white vinegar 还常用于清洁，是美式生活小窍门的常客。",
+          "explanation": "Yes — 'vinegar' is the standard American word; Americans name types such as 'white vinegar', 'apple cider vinegar', and 'balsamic vinegar'.",
           "evidence": [
-            "美国沙拉酱 oil and vinegar 是最基础的搭配",
-            "美式生活帖里 white vinegar 常被推荐用来除水垢"
+            "American supermarkets shelve 'distilled white vinegar', 'apple cider vinegar', 'red wine vinegar', and 'rice vinegar'.",
+            "White vinegar is also a common American household cleaner.",
+            "British 'malt vinegar' on fish and chips is less common in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "vinegar",
+            "chinese": "醋",
+            "ipa": "/ˈvɪnəɡɚ/",
+            "originalMeaning": "A sour liquid made by fermenting wine, cider, or other alcohol into acetic acid, used in dressings, marinades, pickling, and cleaning.",
+            "synonyms": [
+              "white vinegar",
+              "acetic acid"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add a splash of vinegar to the water when you poach eggs.",
+              "My grandmother cleaned the windows with vinegar and newspaper."
+            ],
+            "historicalEvolution": "From Old French 'vinaigre', from 'vin' (wine) and 'aigre' (sour): literally 'sour wine'. It entered English in the 1300s."
+          },
+          {
+            "term": "apple cider vinegar",
+            "chinese": "苹果醋",
+            "ipa": "/ˈæpəl ˌsaɪdɚ ˈvɪnəɡɚ/",
+            "originalMeaning": "Vinegar made from fermented apple juice, with a fruity sourness; in the US also sold as a health and wellness product.",
+            "synonyms": [
+              "cider vinegar",
+              "ACV"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some people drink a spoonful of apple cider vinegar in water every morning.",
+              "This coleslaw dressing uses apple cider vinegar instead of mayo."
+            ],
+            "historicalEvolution": "In American English, 'cider' means unfiltered apple juice, so 'apple cider vinegar' became the standard US label; British English usually says 'cider vinegar'."
+          },
+          {
+            "term": "balsamic vinegar",
+            "chinese": "意大利香醋；黑醋",
+            "ipa": "/bɔlˈsæmɪk ˈvɪnəɡɚ/",
+            "originalMeaning": "A dark, sweet, thick Italian vinegar made from cooked grape juice and aged in wooden barrels, used on salads, cheeses, and roasted vegetables.",
+            "synonyms": [
+              "balsamic",
+              "aceto balsamico"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Drizzle balsamic vinegar over the tomatoes and fresh mozzarella.",
+              "A good aged balsamic vinegar can cost more than a bottle of wine."
+            ],
+            "historicalEvolution": "From Italian 'aceto balsamico', from 'balsamo' (balsam), suggesting a soothing or restorative quality; it comes from the Modena region and became widely known in the US in the 1980s."
+          },
+          {
+            "term": "rice vinegar",
+            "chinese": "米醋",
+            "ipa": "/ˈraɪs ˌvɪnəɡɚ/",
+            "originalMeaning": "A mild, slightly sweet vinegar made from fermented rice, used in sushi rice, dressings, and Asian dishes.",
+            "synonyms": [
+              "rice wine vinegar"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Season the sushi rice with rice vinegar, sugar, and salt.",
+              "This cucumber salad needs a splash of rice vinegar."
+            ],
+            "historicalEvolution": "A descriptive compound; American labels often say 'rice wine vinegar', though it is made from rice, not finished wine."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɪ nə ɡɚ",
-          "fastIpa": "ˈvɪnəɡɚ",
-          "notes": "重音在第一音节；中间与词尾都弱化，-gar 读 /ɡɚ/ 带儿化音。"
+          "slowIpa": "/ˈvɪn.ə.ɡɚ/",
+          "fastIpa": "/ˈvɪnɪɡɚ/",
+          "carefulSpeakerGuide": "Three syllables: VIN-uh-ger. Stress the first syllable. Start with a real v (teeth on lower lip), not w; the middle vowel is a weak schwa, and the ending is r-colored.",
+          "fastSpeechFeatures": [
+            "The middle vowel is reduced: /ə/ or /ɪ/.",
+            "The ending is an r-colored schwa: /ɡɚ/, not 'gah'."
+          ],
+          "intonationAndChunking": "In 'apple CIder VINegar' the strongest stress falls on VIN. In 'oil and VINegar' the focus falls on VIN.",
+          "keyDifference": "Use v, not w, and keep the stress on the first syllable, not 'vi-NEE-gar'."
         },
-        "usageNotes": "vinegar 种类很多：apple cider vinegar 苹果醋、balsamic vinegar 意大利黑醋、white vinegar 白醋。做中式凉菜的『醋』在美国超市对应 rice vinegar（米醋）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "vinegar",
+              "explanation": "Uncountable: 'a splash of vinegar', 'a bottle of vinegar'. Countable only for types: 'flavored vinegars'. Adjective: 'vinegary'. Fixed pair: 'oil and vinegar'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cook drizzles vinegar from a small glass cruet over a fresh green salad in a wooden bowl on a kitchen counter; close medium shot, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɪnɪɡɚ/"
       }
     },
     {
       "id": "06",
       "word": "oyster sauce",
       "chinese": "蚝油",
-      "ipa": "ˈɔɪstɚ sɔs",
+      "ipa": "/ˈɔɪstɚsɑs/",
       "image": "vocab/condiments/06.webp",
       "analysis": {
-        "sense": "A thick, dark, savory sauce made from oyster extract, used to deepen flavor in stir-fries and marinades.",
-        "definition": "A glossy, dark-brown sauce made by cooking down oyster juices with salt and sugar; a Cantonese kitchen staple that adds rich umami to stir-fried vegetables, noodles, and meats.",
-        "examples": [
-          "Add a spoon of oyster sauce to the broccoli stir-fry.",
-          "Oyster sauce makes the marinade taste deeper and richer."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "oyster",
-            "pos": "noun",
-            "chinese": "牡蛎；蚝"
-          },
-          {
-            "word": "stir-fry sauce",
-            "pos": "noun",
-            "chinese": "炒菜酱汁（泛称）"
-          }
-        ],
-        "synonyms": [
-          "oyster-flavored sauce"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "hoisin sauce"
-        ],
-        "history": "蚝油是 19 世纪末广东珠海市南水镇的李锦裳熬蚝汤偶然熬浓而发明的，李锦记由此创立；英语 oyster sauce 是直译名，随粤菜移民进入美国中餐馆后定型。",
-        "mnemonic": "oyster sauce 是『熬干的蚝汤』：蚝（oyster）的鲜味全浓缩在一瓶黑亮酱里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'oyster sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与烹饪词；美国中餐外卖和超市亚洲区都常见。"
-        },
+        "translation": "蚝油",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国，蚝油是中餐外卖与家庭炒菜的常见调料，亚洲超市必备。",
+          "explanation": "Yes — 'oyster sauce' is the standard name in American English, used on menus ('beef in oyster sauce') and in grocery stores.",
           "evidence": [
-            "美国亚洲超市货架上的 Lee Kum Kee oyster sauce",
-            "美式中餐菜单里 beef with oyster sauce 是常见菜名"
+            "American Chinese restaurant menus list dishes such as 'Chinese broccoli with oyster sauce'.",
+            "Mainstream American supermarkets stock it in the Asian foods aisle.",
+            "There is no other common American name; vegetarian versions are sold as 'vegetarian oyster sauce' or 'mushroom stir-fry sauce'."
           ]
         },
+        "terms": [
+          {
+            "term": "oyster sauce",
+            "chinese": "蚝油",
+            "ipa": "/ˈɔɪstɚ ˌsɔs/",
+            "originalMeaning": "A thick, glossy, dark-brown sauce made from oyster extract with salt and sugar, used to add savory depth to stir-fries, noodles, and vegetables, especially in Cantonese cooking.",
+            "synonyms": [
+              "stir-fry sauce"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Toss the bok choy with garlic and a spoonful of oyster sauce.",
+              "The beef in oyster sauce is the best thing on their menu."
+            ],
+            "historicalEvolution": "Traditionally credited to Lee Kum Sheung, who is said to have discovered it in Guangdong in 1888 when a pot of oysters cooked down too long. The English name is a direct description."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔɪ stɚ sɔs",
-          "fastIpa": "ˈɔɪstɚ sɔs",
-          "notes": "oyster 重音在第一音节，-ster 读 /stɚ/ 儿化弱读；sauce 读 /sɔs/ 收尾。"
+          "slowIpa": "/ˈɔɪ.stɚ ˌsɔs/",
+          "fastIpa": "/ˈɔɪstɚsɑs/",
+          "carefulSpeakerGuide": "Three syllables: OY-ster-sawce. Main stress on OY. 'Oyster' starts with the 'oy' of 'boy', and its second syllable is an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The r of 'oyster' runs straight into 'sauce': /ˈɔɪstɚsɔs/.",
+            "Many speakers say 'sauce' as /sɑs/."
+          ],
+          "intonationAndChunking": "Compound stress: OYSter sauce, with the fall on OY. In 'BEEF in OYSter sauce' the stresses fall on BEEF and OY.",
+          "keyDifference": "Say 'oyster' with the 'oy' glide and a real r, not 'oy-si-tah'."
         },
-        "usageNotes": "oyster sauce（蚝油）与 hoisin sauce（海鲜酱）名字易混：蚝油咸鲜带蚝汁，海鲜酱其实不含海鲜、是甜味豆酱，买的时候看准瓶子。蚝油比 soy sauce 更稠、带甜味。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "oyster sauce",
+              "explanation": "Uncountable: 'a tablespoon of oyster sauce', 'a bottle of oyster sauce'. In menu names it follows 'in' or 'with': 'beef in oyster sauce', 'greens with oyster sauce'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cook drizzles glossy dark oyster sauce over bright green stir-fried bok choy in a wok, steam rising; close shot, warm restaurant kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔɪstɚsɑs/"
       }
     },
     {
       "id": "07",
       "word": "chili powder",
       "chinese": "辣椒粉",
-      "ipa": "ˈtʃɪli ˌpaʊdɚ",
+      "ipa": "/ˈtʃɪliˌpaʊɾɚ/",
       "image": "vocab/condiments/07.webp",
       "analysis": {
-        "sense": "Ground dried chili peppers; in the US, usually a blend of ground chilies with cumin, garlic, and oregano used for chili con carne and Tex-Mex dishes.",
-        "definition": "A red spice powder: in American grocery stores it usually means a blended seasoning of ground dried chilies, cumin, garlic powder, and oregano; in its plain sense, simply ground dried chili peppers.",
-        "examples": [
-          "Season the beef with chili powder and cumin.",
-          "A teaspoon of chili powder adds warmth, not just heat."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "chili",
-            "pos": "noun",
-            "chinese": "辣椒；辣肉酱"
-          },
-          {
-            "word": "powder",
-            "pos": "noun",
-            "chinese": "粉；粉末"
-          }
-        ],
-        "synonyms": [
-          "chili seasoning"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "curry powder",
-          "cayenne pepper"
-        ],
-        "history": "chili 来自纳瓦特尔语（阿兹特克语）chīlli（辣椒），随西班牙人传遍世界；powder 源自拉丁语 pulvis（灰尘、粉末）——chili powder 就是『磨成粉的辣椒』。",
-        "mnemonic": "chili 是阿兹特克人给辣椒起的名字：chili powder 字面直白——把辣椒磨成粉（powder）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'chili powder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与美式烹饪高频；Tex-Mex 和美式 chili（辣肉酱）场景的标志性调料。"
-        },
+        "translation": "辣椒粉",
         "americanEnglish": {
           "status": "american",
-          "explanation": "这个词的美式义最突出：美国超市里的 chili powder 默认是调好的混合香料粉（辣椒+孜然+大蒜粉等），专为美式辣肉酱和 Tex-Mex 菜而设。",
+          "explanation": "Yes — 'chili powder' is the American term, and in US stores it usually means a blend of ground chilies with cumin, garlic, and oregano rather than pure ground chili.",
           "evidence": [
-            "美国菜谱写 chili powder 时默认指混合香料粉",
-            "美式 chili cook-off（辣肉酱大赛）离不开 chili powder"
+            "American recipes for chili con carne and tacos call for 'chili powder', meaning the blend.",
+            "Pure ground chilies are labeled by type in the US: 'cayenne pepper', 'ancho chili powder', 'chipotle powder'.",
+            "British English spells it 'chilli powder' and usually means pure ground chilies."
           ]
         },
+        "terms": [
+          {
+            "term": "chili powder",
+            "chinese": "辣椒粉",
+            "ipa": "/ˈtʃɪli ˌpaʊdɚ/",
+            "originalMeaning": "A red spice powder; in the US, usually a blend of ground dried chilies, cumin, garlic powder, and oregano, used in chili and Tex-Mex dishes. In other places, simply ground dried chilies.",
+            "synonyms": [
+              "chili seasoning",
+              "ground chili"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add two tablespoons of chili powder to the beans and ground beef.",
+              "I rub the chicken with chili powder, salt, and lime before grilling."
+            ],
+            "historicalEvolution": "'Chili' comes from Spanish 'chile', from Nahuatl 'chilli'. The American blend was commercialized in Texas in the 1890s to make chili con carne easier to cook."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɪ li ˌpaʊ dɚ",
-          "fastIpa": "ˈtʃɪli ˌpaʊdɚ",
-          "notes": "chili 两音节重音在前，读 /tʃ/ 开头不是 /th/；powder 的 -der 读 /dɚ/ 儿化弱音。"
+          "slowIpa": "/ˈtʃɪl.i ˌpaʊ.dɚ/",
+          "fastIpa": "/ˈtʃɪliˌpaʊɾɚ/",
+          "carefulSpeakerGuide": "Four syllables: CHIL-ee-pow-der. Main stress on CHIL. 'Chili' sounds exactly like 'chilly'; 'powder' has the 'ow' of 'cow' and ends in an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The d in 'powder' is often a flap: /ˈpaʊɾɚ/.",
+            "The final vowel of 'chili' links straight into 'powder': /ˈtʃɪliˌpaʊdɚ/."
+          ],
+          "intonationAndChunking": "Compound stress: CHILi powder, with the fall on CHIL. In 'a TEAspoon of CHILi powder' the stresses fall on TEA and CHIL.",
+          "keyDifference": "Stress CHILi, not powDER, and use a clear l, not 'chee-ree'."
         },
-        "usageNotes": "⚠️ 在美国买 chili powder 要注意：货架上的多是混合调味粉，不是纯辣椒粉；想要纯的、辣的，找 cayenne pepper 或 crushed red pepper。它与本主题的 curry powder 都是『粉状复合香料』，但一个是美式 Tex-Mex 风、一个是印度风，别互相替代。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "chili powder",
+              "explanation": "Uncountable: 'a teaspoon of chili powder', 'a pinch of chili powder'. American spelling 'chili' (plural 'chilies' or 'chiles'); British 'chilli'. Do not confuse with 'chili', the stew."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hand sprinkles red chili powder from a measuring spoon into a pot of simmering beef and bean chili on a stovetop; close shot, shallow depth of field, warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɪliˌpaʊɾɚ/"
       }
     },
     {
       "id": "08",
       "word": "pepper",
       "chinese": "胡椒",
-      "ipa": "ˈpɛpɚ",
+      "ipa": "/ˈpɛpɚ/",
       "image": "vocab/condiments/08.webp",
       "analysis": {
-        "sense": "The pungent black spice made from dried peppercorns, ground over food at the table; also bell peppers and chili peppers as vegetables.",
-        "definition": "Ground dried peppercorns — black pepper — the table spice paired with salt everywhere in America; the same word also names bell peppers and chili peppers as vegetables.",
-        "examples": [
-          "Freshly ground black pepper makes a difference.",
-          "Salt and pepper to taste."
-        ],
-        "forms": [
-          "peppers",
-          "peppered",
-          "peppering"
-        ],
-        "wordFamily": [
-          {
-            "word": "peppercorn",
-            "pos": "noun",
-            "chinese": "胡椒粒"
-          },
-          {
-            "word": "peppery",
-            "pos": "adjective",
-            "chinese": "胡椒味的；辛辣的"
-          }
-        ],
-        "synonyms": [
-          "black pepper",
-          "ground pepper"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "paper"
-        ],
-        "history": "源自拉丁语 piper，终极源头是梵语 pippalī（长胡椒）：胡椒沿丝绸之路从印度传到欧洲，中世纪时贵比黄金，一度能当租金和嫁妆——peppercorn rent（象征性租金）一词由此而来。",
-        "mnemonic": "pepper 曾贵比黄金：英语里 peppercorn rent 指『一粒胡椒的租金』，就是象征性收费的意思。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'pepper' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语最高频调料词之一；salt and pepper 是美式餐桌的固定搭配，像一个词一样连用。"
-        },
+        "translation": "胡椒；胡椒粉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；但要注意美式英语里 pepper 单说时也可指甜椒/辣椒（蔬菜），靠语境区分。",
+          "explanation": "Yes — at the table, Americans say 'pepper' for ground black pepper; the same word also names bell peppers and chili peppers, so context decides.",
           "evidence": [
-            "美式餐桌固定句 Please pass the salt and pepper",
-            "菜谱结尾的 salt and pepper to taste（盐和胡椒适量）"
+            "'Salt and pepper' on every American restaurant table means salt and black pepper.",
+            "Waiters in the US ask 'Would you like fresh pepper?' and grind it at the table.",
+            "Vegetable peppers are named 'bell peppers' in the US; British English often says 'peppers' or 'capsicum'."
           ]
         },
+        "terms": [
+          {
+            "term": "pepper",
+            "chinese": "胡椒；胡椒粉",
+            "ipa": "/ˈpɛpɚ/",
+            "originalMeaning": "The hot, pungent spice made from dried peppercorns, usually ground black pepper used at the table with salt.",
+            "synonyms": [
+              "black pepper",
+              "ground pepper"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could you pass the pepper, please?",
+              "A little pepper brings out the flavor of the eggs."
+            ],
+            "historicalEvolution": "From Old English 'pipor', via Latin 'piper' and Greek 'peperi', ultimately from Sanskrit 'pippali' (long pepper). Spanish explorers later applied the word to the unrelated New World chili and bell peppers."
+          },
+          {
+            "term": "black pepper",
+            "chinese": "黑胡椒",
+            "ipa": "/ˌblæk ˈpɛpɚ/",
+            "originalMeaning": "Pepper made from whole dried, unripe peppercorns, ground coarse or fine; the standard table pepper in the US.",
+            "synonyms": [
+              "ground pepper",
+              "cracked pepper"
+            ],
+            "antonyms": [
+              "white pepper"
+            ],
+            "examples": [
+              "Finish the pasta with parmesan and plenty of black pepper.",
+              "This steak rub is mostly coarse black pepper and salt."
+            ],
+            "historicalEvolution": "Named for the dark, wrinkled peppercorns; it is distinguished from white pepper, which is made from the same seeds with the outer layer removed."
+          },
+          {
+            "term": "pepper with",
+            "chinese": "使布满；不断夹杂",
+            "ipa": "/ˈpɛpɚ wɪð/",
+            "originalMeaning": "To fill something with many small instances of something, such as a speech peppered with jokes; also to hit with many small objects, like questions or pellets.",
+            "synonyms": [
+              "sprinkle with",
+              "dot with",
+              "bombard with"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She peppered her speech with funny stories about her team.",
+              "Reporters peppered the mayor with questions about the budget."
+            ],
+            "historicalEvolution": "From the image of sprinkling ground pepper over food; the figurative verb has been used since the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɛ pɚ",
-          "fastIpa": "ˈpɛpɚ",
-          "notes": "重音在第一音节；词尾 -per 读 /pɚ/ 儿化弱音，别读成『佩帕』两个满音节。"
+          "slowIpa": "/ˈpɛp.ɚ/",
+          "fastIpa": "/ˈpɛpɚ/",
+          "carefulSpeakerGuide": "Two syllables: PEP-er. Stress the first syllable with a short 'eh'. Both p sounds are aspirated, and the ending is an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The ending is a single r-colored vowel: /ɚ/.",
+            "In 'salt and pepper', 'and' reduces to /ən/ or /n̩/."
+          ],
+          "intonationAndChunking": "In 'SALT and PEPper' the stresses fall on SALT and PEP. In 'BLACK PEPper' the stronger fall is on PEP.",
+          "keyDifference": "Aspirate the first p (a puff of air) and finish with an American r, not 'pe-pah'."
         },
-        "usageNotes": "pepper 一词两用：调料义是胡椒（black pepper），蔬菜义是甜椒/辣椒（bell pepper / hot pepper）。餐桌上说 pepper 默认是胡椒。"
+        "grammar": {
+          "structure": "Uncountable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pepper",
+              "explanation": "The spice is uncountable: 'a pinch of pepper', 'too much pepper'. The vegetable is countable: 'two red peppers'. As a regular verb: 'pepper the steak', 'peppered with questions'. Adjective: 'peppery'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a waiter grinds black pepper from a tall wooden pepper mill over a plate of pasta at a restaurant table; close medium shot, warm evening restaurant light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɛpɚ/"
       }
     },
     {
       "id": "09",
       "word": "sesame oil",
       "chinese": "芝麻油",
-      "ipa": "ˈsɛsəmi ˌɔɪl",
+      "ipa": "/ˈsɛsəmiˌjɔɪɫ/",
       "image": "vocab/condiments/09.webp",
       "analysis": {
-        "sense": "The oil pressed from sesame seeds — toasted sesame oil is dark and fragrant and used in small amounts to finish Asian dishes; untoasted sesame oil is pale and mild, used for cooking.",
-        "definition": "An aromatic oil pressed from sesame seeds — the toasted kind is dark and nutty, the untoasted kind pale and mild; a few drops finish soups, noodles, dumplings, and salads across East Asian cooking, and it is sold in every Asian market in the US.",
-        "examples": [
-          "Finish the soup with a drizzle of sesame oil.",
-          "Sesame oil burns easily — add it at the end."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sesame",
-            "pos": "noun",
-            "chinese": "芝麻"
-          },
-          {
-            "word": "oil",
-            "pos": "noun",
-            "chinese": "油"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sesame seeds"
-        ],
-        "history": "sesame 源自希腊语 sēsamon，芝麻是人类最古老的油料作物之一；英语习语 Open sesame（芝麻开门）出自《一千零一夜》，芝麻在西方文化里自带『宝藏』联想。",
-        "mnemonic": "Open sesame!——《阿里巴巴》里打开宝藏的咒语用的就是芝麻（sesame）；芝麻油就是这种古老种子的油。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'sesame oil' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，美国亚洲超市与食谱里常见；toasted sesame oil（焙香芝麻油）是货架上的常见标注。"
-        },
+        "translation": "芝麻油；香油",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国中餐、日餐食谱里 sesame oil 是标准收尾油。",
+          "explanation": "Yes — 'sesame oil' is the standard American name; recipes specify 'toasted sesame oil' when they mean the dark, fragrant kind used as a finishing oil.",
           "evidence": [
-            "美国食谱常见句 a drizzle of sesame oil",
-            "亚洲超市货架上的 toasted sesame oil"
+            "American recipes write 'toasted sesame oil' to separate it from pale, untoasted sesame oil.",
+            "Mainstream supermarkets stock it in the Asian foods aisle; Asian markets carry many brands.",
+            "There is no other common American name for it."
           ]
         },
+        "terms": [
+          {
+            "term": "sesame oil",
+            "chinese": "芝麻油；香油",
+            "ipa": "/ˈsɛsəmi ˌɔɪl/",
+            "originalMeaning": "Oil pressed from sesame seeds; the toasted kind is dark and nutty and used in small amounts to finish dishes, while the untoasted kind is pale and mild.",
+            "synonyms": [
+              "toasted sesame oil"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add a few drops of sesame oil to the noodles right before serving.",
+              "The dumpling dipping sauce is soy sauce, vinegar, and a little sesame oil."
+            ],
+            "historicalEvolution": "'Sesame' comes via Latin from Greek 'sesamon', a word of Semitic origin; sesame is one of the oldest oilseed crops."
+          },
+          {
+            "term": "toasted sesame oil",
+            "chinese": "焙炒芝麻油；香油",
+            "ipa": "/ˈtoʊstɪd ˈsɛsəmi ˌɔɪl/",
+            "originalMeaning": "Dark amber oil pressed from roasted sesame seeds, with a strong nutty aroma; used as a flavoring, not for high-heat frying.",
+            "synonyms": [
+              "dark sesame oil",
+              "roasted sesame oil"
+            ],
+            "antonyms": [
+              "untoasted sesame oil"
+            ],
+            "examples": [
+              "Drizzle toasted sesame oil over the cucumber salad.",
+              "Don't fry with toasted sesame oil; it burns and turns bitter."
+            ],
+            "historicalEvolution": "The modifier 'toasted' became standard on American labels as East Asian cooking became mainstream in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛ sə mi ˌɔɪl",
-          "fastIpa": "ˈsɛsəmi ˌɔɪl",
-          "notes": "sesame 三音节重音在第一音节，读 /ˈsɛsəmi/ 不是『塞萨米』的重读尾音；oil 单音节 /ɔɪl/。"
+          "slowIpa": "/ˈsɛs.ə.mi ˌɔɪl/",
+          "fastIpa": "/ˈsɛsəmiˌjɔɪɫ/",
+          "carefulSpeakerGuide": "Four syllables: SES-uh-mee-oyl. Main stress on SES. 'Sesame' has three syllables with a weak middle schwa; 'oil' has the 'oy' glide and a dark l.",
+          "fastSpeechFeatures": [
+            "A y-glide links 'sesame' to 'oil': /ˈsɛsəmi‿jɔɪl/.",
+            "The l of 'oil' is dark: /ɔɪɫ/."
+          ],
+          "intonationAndChunking": "Compound stress: SESame oil, with the fall on SES. In 'a DROP of SESame oil' the stresses fall on DROP and SES.",
+          "keyDifference": "Say 'sesame' as three syllables, SES-uh-mee, not 'se-SAME'."
         },
-        "usageNotes": "芝麻油香味浓、烟点低，美式食谱都强调最后淋（finish with ...），不适合高温爆炒。中文也叫香油，英文标签常写 toasted sesame oil。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sesame oil",
+              "explanation": "Uncountable: 'a few drops of sesame oil', 'a bottle of sesame oil'. Modifiers go in front: 'toasted sesame oil', 'pure sesame oil'. Related: 'sesame seeds', 'sesame paste' (tahini)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a few drops of amber sesame oil fall from a small spoon onto a bowl of cold noodles topped with scallions and sesame seeds; close shot, shallow depth of field, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛsəmiˌjɔɪɫ/"
       }
     },
     {
       "id": "10",
       "word": "garlic powder",
       "chinese": "大蒜粉",
-      "ipa": "ˈɡɑrlɪk ˌpaʊdɚ",
+      "ipa": "/ˈɡɑrlɪkˌpaʊɾɚ/",
       "image": "vocab/condiments/10.webp",
       "analysis": {
-        "sense": "Dried garlic ground into a powder, a shelf-stable seasoning used in rubs, sauces, and everyday American cooking.",
-        "definition": "A fine powder made from dehydrated garlic cloves; it disperses evenly in dry rubs, spice blends, soups, and sauces, and is a pantry staple in American kitchens.",
-        "examples": [
-          "Garlic powder goes in the dry rub for the ribs.",
-          "Sprinkle garlic powder over the fries."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "garlic",
-            "pos": "noun",
-            "chinese": "大蒜"
-          },
-          {
-            "word": "powder",
-            "pos": "noun",
-            "chinese": "粉；粉末"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "garlic salt"
-        ],
-        "history": "garlic 源自古英语 gārlēac，由 gār（矛）加 lēac（韭葱类植物）构成——蒜叶尖尖像矛头，古英语人就按形状给它起了『矛头葱』的名字。",
-        "mnemonic": "garlic 在古英语里是『矛头葱』：蒜的叶子尖得像矛，名字就是照着样子起的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'garlic powder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与美式烹饪高频；烧烤 dry rub（干腌料）和薯条调味的常客。"
-        },
+        "translation": "大蒜粉；蒜粉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市香料区 garlic powder 与 onion powder 并排卖，是基础调料组合。",
+          "explanation": "Yes — 'garlic powder' is the standard American name, and the spice itself is a staple of American home cooking and seasoning blends.",
           "evidence": [
-            "美式烧烤食谱的 dry rub 里必有 garlic powder",
-            "美国超市常卖的 garlic powder 与 onion powder 组合"
+            "Every American supermarket spice aisle carries 'garlic powder' alongside 'garlic salt', which is garlic powder mixed with salt.",
+            "American recipes for rubs, wings, and garlic bread often list it.",
+            "Coarser versions are labeled 'granulated garlic'."
           ]
         },
+        "terms": [
+          {
+            "term": "garlic powder",
+            "chinese": "大蒜粉；蒜粉",
+            "ipa": "/ˈɡɑrlɪk ˌpaʊdɚ/",
+            "originalMeaning": "Dried garlic ground into a fine powder, a shelf-stable seasoning used in rubs, spice blends, sauces, and soups.",
+            "synonyms": [
+              "granulated garlic",
+              "dehydrated garlic"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Mix garlic powder and paprika into the flour before you bread the chicken.",
+              "We were out of fresh garlic, so I used a teaspoon of garlic powder instead."
+            ],
+            "historicalEvolution": "'Garlic' comes from Old English 'garleac', literally 'spear leek', after the plant's spear-shaped leaves. Garlic powder became a common American pantry item in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡɑr lɪk ˌpaʊ dɚ",
-          "fastIpa": "ˈɡɑrlɪk ˌpaʊdɚ",
-          "notes": "garlic 重音在第一音节，gar- 读 /ɡɑr/ 带 r 音；powder 的 -der 读 /dɚ/。"
+          "slowIpa": "/ˈɡɑr.lɪk ˌpaʊ.dɚ/",
+          "fastIpa": "/ˈɡɑrlɪkˌpaʊɾɚ/",
+          "carefulSpeakerGuide": "Four syllables: GAR-lick-pow-der. Main stress on GAR. 'Garlic' uses the open 'ah' plus an American r; release the k before 'powder'.",
+          "fastSpeechFeatures": [
+            "The d of 'powder' is often a flap: /ˈpaʊɾɚ/.",
+            "The k of 'garlic' may be unreleased before p: /ˈɡɑrlɪk̚ ˈpaʊdɚ/."
+          ],
+          "intonationAndChunking": "Compound stress: GARlic powder, with the fall on GAR. In 'SALT, PEPper, and GARlic powder' each listed item gets its own stress.",
+          "keyDifference": "Pronounce the r in 'garlic' (GAR-, not GAH-) and keep the stress on the first word."
         },
-        "usageNotes": "garlic powder（纯大蒜粉）≠ garlic salt（大蒜盐，混了盐）：做菜时用错会过咸。它是本主题 chili powder 美式混合粉的常见成分之一。也别与 garlic seasoning 混淆：后者通常是含盐、香草等的复合调味粉，不是纯大蒜粉。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "garlic powder",
+              "explanation": "Uncountable: 'a teaspoon of garlic powder', 'a dash of garlic powder'. 'Garlic' itself is uncountable for the flavor, but you count 'cloves' or 'heads of garlic'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home cook sprinkles pale garlic powder from a measuring spoon over raw chicken wings in a mixing bowl on a kitchen counter; close shot, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑrlɪkˌpaʊɾɚ/"
       }
     },
     {
       "id": "11",
       "word": "ginger powder",
       "chinese": "姜粉",
-      "ipa": "ˈdʒɪndʒɚ ˌpaʊdɚ",
+      "ipa": "/ˈdʒɪndʒɚˌpaʊɾɚ/",
       "image": "vocab/condiments/11.webp",
       "analysis": {
-        "sense": "Dried ground ginger, a warm spice used in baking, curries, and drinks; also called ground ginger.",
-        "definition": "The ground dried rhizome of the ginger plant — warm, pungent, and slightly sweet — used in gingerbread, spice blends, curries, and teas; on American shelves it is usually labeled ground ginger.",
-        "examples": [
-          "Ginger powder and cinnamon go into the gingerbread.",
-          "Stir a little ginger powder into the tea."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ginger",
-            "pos": "noun",
-            "chinese": "姜；生姜"
-          },
-          {
-            "word": "ground ginger",
-            "pos": "noun",
-            "chinese": "姜粉（货架常用名）"
-          }
-        ],
-        "synonyms": [
-          "ground ginger"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ginger ale"
-        ],
-        "history": "ginger 经拉丁语 zingiber、希腊语 zingiberis，源头是梵语 śṛṅgavera（角状的）——姜的根茎长得像鹿角，这个名字从古印度一路传到了英语。",
-        "mnemonic": "ginger 的词源是『长得像角』：姜块弯弯曲曲像鹿角，古印度人就这么叫它，名字一路传到英语。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'ginger powder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词；美国超市货架上更常见的标签是 ground ginger，ginger powder 是同一物的直白说法。"
-        },
+        "translation": "姜粉",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式烘焙（gingerbread、pumpkin spice）里姜粉是固定成员。",
+          "status": "not_american",
+          "explanation": "No — Americans understand 'ginger powder', but American spice labels and recipes almost always say 'ground ginger'.",
           "evidence": [
-            "美式姜饼食谱里的 ground ginger",
-            "南瓜香料 pumpkin spice 的成分含姜粉"
+            "US spice jars are labeled 'ground ginger', the same pattern as 'ground cinnamon' and 'ground cumin'.",
+            "'Ginger powder' appears mainly in recipes translated from Asian or Indian cooking.",
+            "American baking recipes for gingerbread and pumpkin pie list 'ground ginger'."
           ]
         },
+        "terms": [
+          {
+            "term": "ginger powder",
+            "chinese": "姜粉",
+            "ipa": "/ˈdʒɪndʒɚ ˌpaʊdɚ/",
+            "originalMeaning": "The dried root of the ginger plant ground into a fine, warm, slightly sweet and spicy powder, used in baking, spice blends, curries, and teas.",
+            "synonyms": [
+              "ground ginger",
+              "dried ginger"
+            ],
+            "antonyms": [
+              "fresh ginger"
+            ],
+            "examples": [
+              "If you don't have fresh ginger, a pinch of ginger powder works in the stir-fry.",
+              "The recipe calls for a teaspoon of ginger powder, which is the same as ground ginger."
+            ],
+            "historicalEvolution": "'Ginger' comes from Old English 'gingifer', via Latin 'zingiber' and Greek, from a word in an Indian language for the plant; ginger has been traded from Asia to Europe since antiquity."
+          },
+          {
+            "term": "ground ginger",
+            "chinese": "姜粉",
+            "ipa": "/ˌɡraʊnd ˈdʒɪndʒɚ/",
+            "originalMeaning": "The usual American name for ginger powder, used on spice jars and in recipes.",
+            "synonyms": [
+              "ginger powder",
+              "dried ginger"
+            ],
+            "antonyms": [
+              "fresh ginger"
+            ],
+            "examples": [
+              "Gingerbread cookies need ground ginger, cinnamon, and molasses.",
+              "Add a quarter teaspoon of ground ginger to the pumpkin pie filling."
+            ],
+            "historicalEvolution": "'Ground' is the past participle of 'grind'; American labeling uses it for nearly every powdered spice."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒɪn dʒɚ ˌpaʊ dɚ",
-          "fastIpa": "ˈdʒɪndʒɚ ˌpaʊdɚ",
-          "notes": "ginger 两音节都带 /dʒ/ 音，-ger 读 /dʒɚ/ 儿化弱读，别读成『格』。"
+          "slowIpa": "/ˈdʒɪn.dʒɚ ˌpaʊ.dɚ/",
+          "fastIpa": "/ˈdʒɪndʒɚˌpaʊɾɚ/",
+          "carefulSpeakerGuide": "Four syllables: JIN-jer-pow-der. Main stress on JIN. Both g sounds in 'ginger' are soft, like j, and both words end in an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The d of 'powder' is often a flap: /ˈpaʊɾɚ/.",
+            "The r at the end of 'ginger' links smoothly into 'powder'."
+          ],
+          "intonationAndChunking": "Compound stress: GINger powder, with the fall on GIN. In 'GROUND GINger' the stronger fall is on GIN.",
+          "keyDifference": "Use a soft 'j' sound for both g's: JIN-jer, not 'GIN-ger' with a hard g."
         },
-        "usageNotes": "美国买姜粉看标签 ground ginger。它与鲜姜（fresh ginger）风味不同：姜粉偏暖甜、多用于烘焙，鲜姜偏辛辣、多用于炒菜，别等量互换。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ginger powder",
+              "explanation": "Uncountable: 'a teaspoon of ginger powder', 'a pinch of ginger powder'. The American label pattern is 'ground' plus the spice: 'ground ginger', 'ground cloves'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a baker adds a spoonful of pale tan ginger powder to a bowl of flour and spices for gingerbread, a knob of fresh ginger root beside the bowl; close shot, warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒɪndʒɚˌpaʊɾɚ/"
       }
     },
     {
       "id": "12",
       "word": "cumin",
       "chinese": "孜然",
-      "ipa": "ˈkumɪn",
+      "ipa": "/ˈkʌmən/",
       "image": "vocab/condiments/12.webp",
       "analysis": {
-        "sense": "A warm, earthy seed spice, whole or ground, essential in Mexican, Indian, and Middle Eastern cooking — and in Xinjiang-style lamb skewers.",
-        "definition": "The dried seeds of a small herb in the parsley family, used whole or ground; their warm, earthy, slightly smoky flavor defines many Mexican, Indian, Middle Eastern, and Chinese barbecue dishes.",
-        "examples": [
-          "Toast the cumin seeds before grinding them.",
-          "Cumin is the backbone of this taco seasoning."
-        ],
-        "forms": [
-          "cumins"
-        ],
-        "wordFamily": [
-          {
-            "word": "cumin seed",
-            "pos": "noun",
-            "chinese": "孜然籽"
-          }
-        ],
-        "synonyms": [
-          "ground cumin",
-          "cumin seeds"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "caraway"
-        ],
-        "history": "源自拉丁语 cuminum、希腊语 kyminon，再往前是闪语词源；孜然是人类最古老的香料之一，法老墓和古希腊餐桌上都有它——几千年来它一直是肉菜去膻增香的主力。",
-        "mnemonic": "cumin 是有几千年历史的老香料：从法老墓到新疆羊肉串，人类一直用它给肉去膻增香。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'cumin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，美国超市香料区与墨西哥、印度食谱里高频；ground cumin（孜然粉）是常见标签。"
-        },
+        "translation": "孜然；孜然粉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用发音有多个变体，本卡按美式常见读法 /ˈkumɪn/ 收录；它是美式 taco seasoning 和 chili powder 混合粉的核心成分。",
+          "explanation": "Yes — 'cumin' is the standard American name; it is a core spice in Tex-Mex chili and tacos, so most American cooks know it.",
           "evidence": [
-            "美国食谱里的 ground cumin 是 taco 调味的灵魂",
-            "美式 chili powder 混合粉必含 cumin"
+            "American spice aisles carry 'ground cumin' and 'cumin seed'.",
+            "Tex-Mex recipes for chili, tacos, and fajitas commonly list cumin.",
+            "Pronunciation varies in the US: KUH-min, KYOO-min, and KOO-min are all heard."
           ]
         },
+        "terms": [
+          {
+            "term": "cumin",
+            "chinese": "孜然；孜然粉",
+            "ipa": "/ˈkʌmən/ or /ˈkjumən/",
+            "originalMeaning": "The dried seeds of a small plant in the parsley family, used whole or ground; warm, earthy, and slightly smoky, central to Mexican, Indian, Middle Eastern, and Xinjiang-style cooking.",
+            "synonyms": [
+              "cumin seed",
+              "ground cumin"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The lamb skewers were coated in cumin and chili flakes.",
+              "Toast the cumin in a dry pan for a minute to bring out the flavor."
+            ],
+            "historicalEvolution": "From Old English 'cymen', via Latin 'cuminum' and Greek 'kyminon', from a Semitic source. Cumin is one of the oldest recorded spices."
+          },
+          {
+            "term": "ground cumin",
+            "chinese": "孜然粉",
+            "ipa": "/ˌɡraʊnd ˈkʌmən/",
+            "originalMeaning": "Cumin seeds ground into powder; the form most American recipes call for.",
+            "synonyms": [
+              "cumin powder"
+            ],
+            "antonyms": [
+              "whole cumin"
+            ],
+            "examples": [
+              "Stir a teaspoon of ground cumin into the black beans.",
+              "Ground cumin loses its flavor fast, so buy small jars."
+            ],
+            "historicalEvolution": "Follows the American labeling pattern of 'ground' plus the spice name."
+          },
+          {
+            "term": "cumin seeds",
+            "chinese": "孜然粒",
+            "ipa": "/ˈkʌmən ˌsidz/",
+            "originalMeaning": "Whole dried cumin seeds, often toasted or fried in oil before use.",
+            "synonyms": [
+              "whole cumin",
+              "cumin seed"
+            ],
+            "antonyms": [
+              "ground cumin"
+            ],
+            "examples": [
+              "Fry the cumin seeds in hot oil until they crackle.",
+              "The bread had whole cumin seeds baked into the crust."
+            ],
+            "historicalEvolution": "The seed is the part of the plant that has always been used; 'cumin seed' and 'cumin seeds' are both common on American labels."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈku mɪn",
-          "fastIpa": "ˈkumɪn",
-          "notes": "本卡读法 /ˈkumɪn/：第一音节读 /ku/ 长音；也有人读 /ˈkʌmɪn/ 或 /ˈkjumɪn/，都是可接受变体。"
+          "slowIpa": "/ˈkʌm.ən/",
+          "fastIpa": "/ˈkʌmən/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: KUH-min, KYOO-min, or KOO-min. All three are heard in the US; pick one and use it consistently. The second syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The second vowel is reduced: /mən/, often almost /mn̩/.",
+            "In 'cumin and chili', the n links into 'and': /ˈkʌmənən ˈtʃɪli/."
+          ],
+          "intonationAndChunking": "In 'GROUND CUmin' the stronger fall is on CU. In 'CUmin and CHIli' the stresses fall on CU and CHI.",
+          "keyDifference": "Stress the first syllable and reduce the second, not 'cu-MIN'."
         },
-        "usageNotes": "孜然在中文里也叫枯茗。注意 cumin 与 caraway（葛缕子）外形相似但不是一回事。它是本主题 chili powder、curry powder 两款混合粉的共同成分。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cumin",
+              "explanation": "Uncountable: 'a teaspoon of cumin', 'too much cumin'. Specify form with 'ground cumin' or 'cumin seeds'. As a modifier: 'cumin lamb', 'cumin-spiced'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: lamb skewers coated in cumin and chili flakes sizzle over glowing charcoal at a night street stall, a vendor's hand turning them; close shot, smoky warm firelight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʌmən/"
       }
     },
     {
       "id": "13",
       "word": "curry powder",
       "chinese": "咖喱粉",
-      "ipa": "ˈkɝi ˌpaʊdɚ",
+      "ipa": "/ˈkɝiˌpaʊɾɚ/",
       "image": "vocab/condiments/13.webp",
       "analysis": {
-        "sense": "A blended yellow spice mix — typically turmeric, cumin, coriander, and chilies — used to make curry-flavored dishes.",
-        "definition": "A ready-made blend of ground spices, usually turmeric (which gives the yellow color), cumin, coriander, fenugreek, and chili; a shortcut seasoning for curries and curry-flavored dishes.",
-        "examples": [
-          "Add two teaspoons of curry powder to the coconut milk.",
-          "Curry powder gives the rice its golden color."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "curry",
-            "pos": "noun",
-            "chinese": "咖喱（菜）"
-          },
-          {
-            "word": "powder",
-            "pos": "noun",
-            "chinese": "粉；粉末"
-          }
-        ],
-        "synonyms": [
-          "curry seasoning"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "chili powder",
-          "garam masala"
-        ],
-        "history": "curry 来自泰米尔语 kari（酱汁、配菜）；curry powder 这种『预调混合粉』其实是英国殖民时期为方便在印度服役的英国人带回国而发明的——印度家庭传统上是每餐现磨香料（masala），不用现成咖喱粉。",
-        "mnemonic": "curry powder 是英国人发明的『印度香料快捷包』：curry 来自泰米尔语 kari（酱汁），混合粉则是为了带回英国方便用才出现的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'curry powder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与超市语境常见；美国超市国际区和香料区都能买到，Madras curry powder 是常见款。"
-        },
+        "translation": "咖喱粉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；这个『混合粉』概念本身就源于英国饮食文化，在美国超市同样普及。",
+          "explanation": "Yes — 'curry powder' is the standard American name for the ready-made yellow spice blend sold in supermarkets.",
           "evidence": [
-            "美国超市常见的 Madras curry powder",
-            "美式食谱句 curry powder and coconut milk"
+            "American spice aisles carry 'curry powder' and sometimes 'madras curry powder'.",
+            "American recipes for curry chicken salad and curried egg salad use it.",
+            "Indian cooks in the US often prefer their own spice blends, such as 'garam masala', which is a different mix."
           ]
         },
+        "terms": [
+          {
+            "term": "curry powder",
+            "chinese": "咖喱粉",
+            "ipa": "/ˈkɝi ˌpaʊdɚ/",
+            "originalMeaning": "A ready-made blend of ground spices, typically turmeric (which makes it yellow), coriander, cumin, fenugreek, and chili, used as a shortcut for curry-flavored dishes.",
+            "synonyms": [
+              "curry spice blend",
+              "madras curry powder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Stir a spoonful of curry powder into the chicken salad for color and flavor.",
+              "Fry the onions with curry powder before adding the coconut milk."
+            ],
+            "historicalEvolution": "'Curry' comes from Tamil 'kari' (sauce, relish). Pre-mixed curry powder was a British invention of the 1700s for recreating Indian dishes at home, and it is not a traditional Indian product."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɝ i ˌpaʊ dɚ",
-          "fastIpa": "ˈkɝi ˌpaʊdɚ",
-          "notes": "curry 重音在第一音节，-cur- 读重读儿化元音 /kɝ/，是本主题里典型的 ɝ 用例；powder 的 -der 读 /dɚ/。"
+          "slowIpa": "/ˈkɝ.i ˌpaʊ.dɚ/",
+          "fastIpa": "/ˈkɝiˌpaʊɾɚ/",
+          "carefulSpeakerGuide": "Four syllables: KER-ee-pow-der. Main stress on KER. In American English 'curry' sounds like 'Kerry' with an r-colored vowel, not 'KAH-ree'.",
+          "fastSpeechFeatures": [
+            "'Curry' has an r-colored vowel: /ˈkɝi/.",
+            "The d in 'powder' is often a flap: /ˈpaʊɾɚ/."
+          ],
+          "intonationAndChunking": "Compound stress: CURry powder, with the fall on CUR. In 'a TEAspoon of CURry powder' the stresses fall on TEA and CUR.",
+          "keyDifference": "Use the American r-colored /ɝ/ in 'curry', not the British /ʌ/ or 'ka-li'."
         },
-        "usageNotes": "curry powder 是混合香料，不是单一香料：主要靠 turmeric（姜黄）上色。它与本主题的 chili powder 同为『粉状复合香料』——一个印度风、一个美式 Tex-Mex 风。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "curry powder",
+              "explanation": "Uncountable: 'a tablespoon of curry powder'. 'Curry' alone is the dish ('a chicken curry', countable). The adjective 'curried' means flavored with curry: 'curried egg salad'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a spoonful of golden yellow curry powder is stirred into sizzling onions in a skillet, steam and color rising; close overhead shot, warm stovetop light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɝiˌpaʊɾɚ/"
       }
     },
     {
       "id": "14",
       "word": "ketchup",
       "chinese": "番茄酱",
-      "ipa": "ˈkɛtʃəp",
+      "ipa": "/ˈkɛtʃəp/",
       "image": "vocab/condiments/14.webp",
       "analysis": {
-        "sense": "A thick, sweet-and-tangy red sauce made from tomatoes, eaten with fries, burgers, and hot dogs.",
-        "definition": "A smooth, cooked tomato sauce sweetened and seasoned with vinegar and spices; in the US it is the default table sauce for fries and burgers.",
-        "examples": [
-          "She put ketchup on her fries.",
-          "Do you want ketchup or mustard on your hot dog?"
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ketchup bottle",
-            "pos": "noun",
-            "chinese": "番茄酱瓶"
-          }
-        ],
-        "synonyms": [
-          "tomato ketchup"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tomato sauce"
-        ],
-        "history": "源自闽南语『鲑汁』（kê-chiap，一种鱼酱汁）的音译，经马来语、英语转手；18 世纪英国人做过蘑菇版、核桃版，19 世纪美国人改用番茄，才变成今天的红色番茄酱。",
-        "mnemonic": "ketchup 的祖先其实是福建鱼汁，漂洋过海到美国才『红』成番茄酱——记住这条旅行路线就不会忘。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'ketchup' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；美国快餐语境里单说 ketchup 人人都懂指番茄酱。"
-        },
+        "translation": "番茄酱",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英同词；番茄版 ketchup 是在美国定型的，如今是美式快餐的标志调料。",
+          "status": "american",
+          "explanation": "Yes — 'ketchup' is the normal American word; 'catsup' is an old variant, and British speakers sometimes say 'tomato sauce' for it.",
           "evidence": [
-            "美国快餐店里 fries and ketchup 是默认组合",
-            "Heinz 是美国最具代表性的 ketchup 品牌"
+            "American restaurants put 'ketchup' on every diner table next to the mustard.",
+            "'Catsup' survives on a few old labels but sounds dated; Americans say 'ketchup'.",
+            "In the US 'tomato sauce' means a pasta sauce, not ketchup."
           ]
         },
+        "terms": [
+          {
+            "term": "ketchup",
+            "chinese": "番茄酱",
+            "ipa": "/ˈkɛtʃəp/",
+            "originalMeaning": "A thick, smooth, sweet-and-tangy red sauce made from tomatoes, vinegar, sugar, and spices; the default American sauce for fries, burgers, and hot dogs.",
+            "synonyms": [
+              "catsup",
+              "tomato ketchup"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could I get some extra ketchup for my fries?",
+              "My son puts ketchup on everything, even scrambled eggs."
+            ],
+            "historicalEvolution": "Probably from a southern Chinese (Hokkien) word for a fermented fish sauce, borrowed via Malay in the late 1600s; early English ketchups were made from mushrooms or walnuts, and tomato ketchup became the American standard in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɛ tʃəp",
-          "fastIpa": "ˈkɛtʃəp",
-          "notes": "重音在第一音节；-tchup 读 /tʃəp/ 弱化，别按拼写读成『凯特查普』。"
+          "slowIpa": "/ˈkɛtʃ.əp/",
+          "fastIpa": "/ˈkɛtʃəp/",
+          "carefulSpeakerGuide": "Two syllables: KETCH-up. Stress the first syllable with a short 'eh'. The second syllable is a weak schwa plus p, not a full 'up'.",
+          "fastSpeechFeatures": [
+            "Some Americans say the first vowel as /æ/: /ˈkætʃəp/.",
+            "The final p is often unreleased before a consonant: 'ketchup bottle' /ˈkɛtʃəp̚ ˈbɑɾəl/."
+          ],
+          "intonationAndChunking": "In 'KETCHup and MUStard' the stresses fall on KETCH and MUS. Alone: KETCHup↘.",
+          "keyDifference": "Say 'ch' clearly and reduce the second vowel: KETCH-up, not 'ke-chap' with two equal syllables."
         },
-        "usageNotes": "⚠️ 中文『番茄酱』有两个对应词：蘸薯条的甜酸酱是 ketchup；做意面、披萨的咸味番茄酱糊是 tomato sauce / tomato paste，别买错。ketchup 与 catch up 近音（元音不同），听力里靠语境分。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ketchup",
+              "explanation": "Uncountable: 'some ketchup', 'a bottle of ketchup', 'a packet of ketchup'. Do not say 'a ketchup' unless you mean a packet in casual speech. It goes 'on' food: 'ketchup on fries'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a diner booth, a woman squeezes red ketchup from an unlabeled squeeze bottle onto a basket of golden french fries beside a burger; close medium shot, warm diner lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɛtʃəp/"
       }
     },
     {
       "id": "15",
       "word": "mayonnaise",
       "chinese": "蛋黄酱",
-      "ipa": "ˌmeɪəˈneɪz",
+      "ipa": "/ˈmæneɪz/",
       "image": "vocab/condiments/15.webp",
       "analysis": {
-        "sense": "A thick, creamy white sauce made by whisking egg yolks with oil and a little vinegar or lemon juice.",
-        "definition": "A stable emulsion of egg yolk and oil, seasoned with vinegar or lemon juice and salt; used as a sandwich spread, salad dressing base, and dip base.",
-        "examples": [
-          "Spread mayonnaise on both slices of bread.",
-          "Potato salad is usually made with mayonnaise."
-        ],
-        "forms": [
-          "mayonnaises"
-        ],
-        "wordFamily": [
-          {
-            "word": "mayo",
-            "pos": "noun",
-            "chinese": "蛋黄酱（口语缩略形）"
-          }
-        ],
-        "synonyms": [
-          "mayo (short form)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "aioli"
-        ],
-        "history": "源自法语 mayonnaise，词源有争议：一说来自西班牙梅诺卡岛港口马翁（Mahón），1756 年法军攻占该岛后把这种酱带回法国；一说来自古法语 moyeu（蛋黄）。",
-        "mnemonic": "mayonnaise 记『蛋黄加油打成的白酱』：名字再长，核心就是蛋黄（yolk）+ 油的乳化。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'mayonnaise' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，食品标签、食谱和正式文本用全称；日常口语里美国人更常说缩略形 mayo。"
-        },
+        "translation": "蛋黄酱；美乃滋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国三明治文化里 mayo 是默认抹酱，Hellmann's 是国民品牌。",
+          "explanation": "Yes — 'mayonnaise' is the full American word, but in everyday speech and on menus Americans usually say 'mayo'.",
           "evidence": [
-            "美国人点三明治常说 mayo 代替全称",
-            "美式 potato salad 和 tuna salad 都以 mayonnaise 打底"
+            "Sandwich shops ask 'Mayo or mustard?'; 'mayonnaise' in full sounds more formal.",
+            "Jar labels and recipes write 'mayonnaise'; spicy versions are 'sriracha mayo' or 'chipotle mayo'.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "mayonnaise",
+            "chinese": "蛋黄酱；美乃滋",
+            "ipa": "/ˈmeɪəˌneɪz/",
+            "originalMeaning": "A thick, creamy white sauce made by whisking egg yolks with oil and a little vinegar or lemon juice, used as a sandwich spread and as a base for dressings and dips.",
+            "synonyms": [
+              "mayo",
+              "aioli"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Mix the tuna with mayonnaise, celery, and a squeeze of lemon.",
+              "Hold the mayonnaise on my sandwich, please."
+            ],
+            "historicalEvolution": "Borrowed from French in the early 1800s; its origin is uncertain. A popular theory links it to Mahón, a port on Menorca captured by the French in 1756, but this is not proven."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌmeɪ ə ˈneɪz",
-          "fastIpa": "ˌmeɪəˈneɪz",
-          "notes": "主重音在最后一音节 -naise /neɪz/；开头 may- 是次重音，别把重音放在第一音节。"
+          "slowIpa": "/ˈmeɪ.ə.ˌneɪz/",
+          "fastIpa": "/ˈmæneɪz/",
+          "carefulSpeakerGuide": "Three syllables: MAY-uh-naze. Main stress on MAY, secondary on 'naze'. End with a voiced z, not s. 'Mayo' is MAY-oh.",
+          "fastSpeechFeatures": [
+            "In fast casual speech it often shrinks to two syllables: /ˈmæneɪz/, 'MAN-aze'.",
+            "The final sound is a voiced /z/."
+          ],
+          "intonationAndChunking": "In 'a little MAYonnaise' the focus falls on MAY. In 'hold the MAYo' the fall lands on MAY.",
+          "keyDifference": "Stress the first syllable and end with z: MAY-uh-naze, not 'may-o-NAISE' with s."
         },
-        "usageNotes": "口语里直接说 mayo 就行（extra mayo = 多加蛋黄酱）。中文 gloss『蛋黄酱』是它的通行译名；注意它与 salad dressing（沙拉调味汁）不是完全一回事。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "mayonnaise",
+              "explanation": "Uncountable: 'a spoonful of mayonnaise', 'a jar of mayonnaise'. Clipped form 'mayo' is just as common in speech. Used with 'on' or 'in': 'mayo on the bun', 'mayonnaise in the potato salad'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person spreads creamy white mayonnaise with a butter knife onto a slice of bread for a turkey sandwich on a cutting board; close shot, soft natural kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmæneɪz/"
       }
     },
     {
       "id": "16",
       "word": "honey",
       "chinese": "蜂蜜",
-      "ipa": "ˈhʌni",
+      "ipa": "/ˈhʌni/",
       "image": "vocab/condiments/16.webp",
       "analysis": {
-        "sense": "A thick, sweet, golden liquid made by bees, used to sweeten tea, toast, and sauces.",
-        "definition": "A natural sweetener produced by bees from flower nectar; in the kitchen it sweetens drinks and glazes, and in a seasoning lineup it often stands next to syrups and sauces.",
-        "examples": [
-          "Stir a spoon of honey into your tea.",
-          "She drizzled honey over the fried chicken."
-        ],
-        "forms": [
-          "honeys"
-        ],
-        "wordFamily": [
-          {
-            "word": "honeybee",
-            "pos": "noun",
-            "chinese": "蜜蜂"
-          },
-          {
-            "word": "honeycomb",
-            "pos": "noun",
-            "chinese": "蜂巢"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "molasses"
-        ],
-        "history": "源自古英语 hunig，与德语 Honig 同源，是日耳曼语的老词；蜜蜂酿蜜的历史比英语还长。honey 后来还引申出『亲爱的』这一称呼义。",
-        "mnemonic": "honey 记『蜜蜂的金子』：甜、稠、金黄，茶里放一勺就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'honey' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；本卡取食材义。honey 作称呼语（亲爱的）是另一常见用法，靠语境区分。"
-        },
+        "translation": "蜂蜜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人称呼伴侣时 Honey 是最经典的昵称，美剧里天天出现。",
+          "explanation": "Yes — 'honey' is the standard American word; it also serves as a very common term of endearment ('Thanks, honey').",
           "evidence": [
-            "美剧经典台词 Honey, I'm home",
-            "美国茶饮里 honey instead of sugar 是常见说法"
+            "American stores sell 'raw honey', 'clover honey', and honey in plastic 'honey bears'.",
+            "'Honey mustard' is a standard American dipping sauce for chicken tenders.",
+            "As a form of address ('honey', 'hon') it is common, especially for partners and children."
           ]
         },
+        "terms": [
+          {
+            "term": "honey",
+            "chinese": "蜂蜜",
+            "ipa": "/ˈhʌni/",
+            "originalMeaning": "A thick, sweet, golden liquid made by bees from flower nectar, used to sweeten tea, toast, sauces, and glazes.",
+            "synonyms": [
+              "nectar"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I put a spoonful of honey in my tea when I have a sore throat.",
+              "Brush the ham with honey and brown sugar before baking."
+            ],
+            "historicalEvolution": "From Old English 'hunig', a word shared across the Germanic languages. The endearment 'honey' has been used since the 1300s."
+          },
+          {
+            "term": "raw honey",
+            "chinese": "生蜂蜜；原蜜",
+            "ipa": "/ˌrɔ ˈhʌni/",
+            "originalMeaning": "Honey that has not been heated or finely filtered, often cloudy and sold at farmers' markets and health stores.",
+            "synonyms": [
+              "unfiltered honey",
+              "unprocessed honey"
+            ],
+            "antonyms": [
+              "processed honey",
+              "pasteurized honey"
+            ],
+            "examples": [
+              "We buy raw honey from a beekeeper at the farmers' market.",
+              "Raw honey often turns thick and crystallizes in the jar."
+            ],
+            "historicalEvolution": "'Raw' meaning unprocessed became a popular American food label with the natural-foods movement of the late 20th century."
+          },
+          {
+            "term": "honey mustard",
+            "chinese": "蜂蜜芥末酱",
+            "ipa": "/ˌhʌni ˈmʌstɚd/",
+            "originalMeaning": "A sweet and tangy sauce made from honey and mustard, a classic American dip for chicken tenders and pretzels and a salad dressing.",
+            "synonyms": [
+              "honey mustard sauce",
+              "honey mustard dressing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get honey mustard with my chicken tenders?",
+              "This salad comes with a light honey mustard dressing."
+            ],
+            "historicalEvolution": "Honey and mustard have been combined for centuries, but bottled honey mustard became a mainstream American dipping sauce in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhʌ ni",
-          "fastIpa": "ˈhʌni",
-          "notes": "重音在第一音节；hon- 读 /hʌn/ 不是『哈』，-ey 读 /i/ 收尾轻快。"
+          "slowIpa": "/ˈhʌn.i/",
+          "fastIpa": "/ˈhʌni/",
+          "carefulSpeakerGuide": "Two syllables: HUH-nee. Stress the first syllable with the short 'uh' of 'cup', not 'ho' or 'ha'. Pronounce the h clearly.",
+          "fastSpeechFeatures": [
+            "In 'honey and lemon', the vowel links with a slight y-glide: /ˈhʌni‿jən ˈlɛmən/.",
+            "In address ('thanks, honey') it is often unstressed and quick."
+          ],
+          "intonationAndChunking": "In 'HONey MUStard' the stronger fall is on MUS. In 'thanks, HONey' the fall lands on HON.",
+          "keyDifference": "Use /ʌ/ in the first syllable: HUH-nee, not 'HO-nee' or 'HA-nee'."
         },
-        "usageNotes": "honey 一词两用：食物义蜂蜜；称呼义『亲爱的』。超市里 raw honey 是生蜂蜜，honey 不能给一岁以下婴儿吃（美国儿科常识）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "honey",
+              "explanation": "Uncountable as food: 'a spoonful of honey', 'a jar of honey'. Countable for types ('local honeys') and as a form of address ('Hi, honey'). Related: 'honeycomb', 'honeybee', 'honeyed' (sweet-sounding)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: golden honey drips slowly from a wooden honey dipper into a cup of tea on a sunny kitchen table; close shot, shallow depth of field, warm morning backlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhʌni/"
       }
     },
     {
       "id": "17",
       "word": "monosodium glutamate",
       "chinese": "味精",
-      "ipa": "ˌmɑnəˈsoʊdiəm ˈɡlutəˌmeɪt",
+      "ipa": "/ˌmɑnəˈsoʊdiəm ˈɡluɾəmeɪt/",
       "image": "vocab/condiments/17.webp",
       "analysis": {
-        "sense": "The white crystalline seasoning that adds umami flavor to food, almost always called MSG in everyday American English.",
-        "definition": "A sodium salt of glutamic acid used as a flavor enhancer; it delivers pure umami — the savory fifth taste — and is sold and discussed in the US almost exclusively under its abbreviation, MSG.",
-        "examples": [
-          "A pinch of monosodium glutamate deepens the broth's flavor.",
-          "Most people just call monosodium glutamate MSG."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "MSG",
-            "pos": "noun",
-            "chinese": "味精（通用简称）"
-          },
-          {
-            "word": "glutamate",
-            "pos": "noun",
-            "chinese": "谷氨酸盐"
-          }
-        ],
-        "synonyms": [
-          "MSG",
-          "umami seasoning"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "sodium"
-        ],
-        "history": "glutamate 源自 glutamic acid（谷氨酸），谷氨酸最早从面筋蛋白中分离出来，名称与 gluten 同源；1908 年日本化学家池田菊苗从海带汤里鉴定出这种鲜味成分并命名为 umami（鲜味），味精由此诞生。",
-        "mnemonic": "味精的学名里藏着面筋：glutamate 源自 gluten（面筋），而它的鲜味是 1908 年从海带汤里被正式发现的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'monosodium glutamate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "正式/成分表用词：日常美国人只说 MSG，全称 monosodium glutamate 出现在食品成分表和科普文章里。"
-        },
+        "translation": "味精；谷氨酸钠",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，但日常口径高度一致地用简称 MSG；全称是食品科学与标签语言。",
+          "explanation": "Yes — it is the correct full name, but it is technical; in everyday American speech, on menus, and on packaging people say 'MSG'.",
           "evidence": [
-            "美国食品成分表上印 monosodium glutamate",
-            "日常对话与新闻里一律简称 MSG"
+            "American restaurant menus and signs say 'No MSG' or 'No MSG added', not the full name.",
+            "The full name appears on ingredient lists and in science or nutrition writing.",
+            "In the US the product is sometimes sold under the brand name 'Accent' or as 'Ajinomoto' in Asian markets."
           ]
         },
+        "terms": [
+          {
+            "term": "monosodium glutamate",
+            "chinese": "味精；谷氨酸钠",
+            "ipa": "/ˌmɑnəˈsoʊdiəm ˈɡlutəˌmeɪt/",
+            "originalMeaning": "The sodium salt of glutamic acid, a white crystalline flavor enhancer that gives food a savory (umami) taste; technical and formal.",
+            "synonyms": [
+              "MSG",
+              "flavor enhancer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The label lists monosodium glutamate near the end of the ingredients.",
+              "Scientific reviews have found no clear evidence that monosodium glutamate causes headaches in normal amounts."
+            ],
+            "historicalEvolution": "The Japanese chemist Kikunae Ikeda isolated glutamate as the source of savory taste in 1908, named that taste 'umami', and helped launch the commercial product in 1909. The English name describes its chemistry."
+          },
+          {
+            "term": "MSG",
+            "chinese": "味精",
+            "ipa": "/ˌɛm ɛs ˈdʒi/",
+            "originalMeaning": "The everyday abbreviation of monosodium glutamate, used in conversation, on menus, and in the press.",
+            "synonyms": [
+              "monosodium glutamate",
+              "flavor enhancer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A lot of chefs now openly add MSG to make their food taste richer.",
+              "Does this soup have MSG in it?"
+            ],
+            "historicalEvolution": "Initialism of 'monosodium glutamate', common in American English since the mid-1900s; its bad reputation from the late 1960s has been largely rejected by later research."
+          },
+          {
+            "term": "no MSG added",
+            "chinese": "不添加味精",
+            "ipa": "/ˈnoʊ ˌɛm ɛs ˈdʒi ˈædɪd/",
+            "originalMeaning": "A label or menu claim that no MSG was added to the food; often shortened to 'No MSG'.",
+            "synonyms": [
+              "MSG-free",
+              "no added MSG"
+            ],
+            "antonyms": [
+              "contains MSG"
+            ],
+            "examples": [
+              "The takeout place had a sign in the window: 'No MSG added.'",
+              "The broth says no MSG added, but yeast extract contains glutamate too."
+            ],
+            "historicalEvolution": "Became common on American restaurant signs and packaging from the 1970s, after public worry about MSG; the US FDA does not allow 'No MSG' on foods with naturally high glutamate ingredients."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌmɑ nə ˈsoʊ di əm ˈɡlu tə ˌmeɪt",
-          "fastIpa": "ˌmɑnəˈsoʊdiəm ˈɡlutəˌmeɪt",
-          "notes": "长词拆开读：mo-no-SO-di-um GLU-ta-mate；两个重音分别在 so- 和 glu- 上，别一口气糊过去。"
+          "slowIpa": "/ˌmɑn.ə.ˈsoʊ.di.əm ˈɡlu.tə.ˌmeɪt/",
+          "fastIpa": "/ˌmɑnəˈsoʊdiəm ˈɡluɾəmeɪt/",
+          "carefulSpeakerGuide": "Eight syllables: mon-uh-SO-dee-um GLOO-tuh-mate. Main stresses on SO and GLOO. 'MSG' is said letter by letter: em-ess-JEE, stress on JEE.",
+          "fastSpeechFeatures": [
+            "The t in 'glutamate' is often a flap: /ˈɡluɾəmeɪt/.",
+            "In 'MSG', the letters link: /ˌɛmɛsˈdʒi/."
+          ],
+          "intonationAndChunking": "In 'monoSOdium GLUtamate' the two stresses fall on SO and GLU, with the fall on GLU. In 'NO em-ess-GEE' the stresses fall on NO and GEE.",
+          "keyDifference": "Put the stress on SO and GLOO, not on the first syllable of each word."
         },
-        "usageNotes": "记住简称 MSG 就够日常用了。美国超市卖的 Ac'cent 调味粉主要成分就是它。中文『味精』对应的日常英文就是 MSG，全称只在成分表里见。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "monosodium glutamate",
+              "explanation": "Uncountable: 'a pinch of monosodium glutamate', 'contains monosodium glutamate'. The abbreviation 'MSG' takes no article: 'add MSG', 'no MSG'. Related noun: 'glutamate'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cook's hand adds a small pinch of white MSG crystals from a tiny dish into a pot of steaming noodle soup in a restaurant kitchen; close shot, warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌmɑnəˈsoʊdiəm ˈɡluɾəmeɪt/"
       }
     },
     {
       "id": "18",
       "word": "chicken powder",
       "chinese": "鸡粉",
-      "ipa": "ˈtʃɪkɪn ˌpaʊdɚ",
+      "ipa": "/ˈtʃɪkənˌpaʊɾɚ/",
       "image": "vocab/condiments/18.webp",
       "analysis": {
-        "sense": "A powdered chicken-flavored seasoning used to add savory depth to soups and stir-fries, sold in Asian markets in the US; the mainstream American equivalent is chicken bouillon powder.",
-        "definition": "A dry seasoning powder with chicken flavor (usually chicken extract, salt, and flavor enhancers), dissolved into soups, congee, and stir-fries across Chinese home cooking and sold in US Asian grocery stores.",
-        "examples": [
-          "Stir a spoonful of chicken powder into the soup.",
-          "Chicken powder gives the fried rice a savory base."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "chicken bouillon",
-            "pos": "noun",
-            "chinese": "鸡汤块；鸡精（美式常用说法）"
-          },
-          {
-            "word": "powder",
-            "pos": "noun",
-            "chinese": "粉；粉末"
-          }
-        ],
-        "synonyms": [
-          "chicken bouillon powder"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "chicken broth"
-        ],
-        "history": "powder 源自拉丁语 pulvis（粉末）；chicken powder 是把『鸡汤的鲜味做成粉』的直白商品命名——美国主流超市对应的产品叫 chicken bouillon（源自法语 bouillir，煮沸），同一个需求，两种命名传统。",
-        "mnemonic": "chicken powder 是『把鸡汤做成粉』的直白中文式命名；美国人给同类产品起了个法语名叫 bouillon——记住这个对应关系，在美国超市就不会找错货架。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about condiments showing the English word 'chicken powder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词；在美国主要出现在亚洲超市（如 Knorr 鸡粉）和中餐语境，主流超市的对应货架标签是 chicken bouillon。"
-        },
+        "translation": "鸡粉；鸡精",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "chicken powder 是英语商品名，见于美国及英国的亚洲超市（如 Knorr Chicken Powder）；美国主流超市与食谱的对应说法是 chicken bouillon powder，两者指同一类产品。",
+          "status": "not_american",
+          "explanation": "No — 'chicken powder' is a translation used on imported Asian products; mainstream Americans say 'chicken bouillon' or 'chicken bouillon powder'.",
           "evidence": [
-            "美国亚洲超市货架上的 Knorr Chicken Powder",
-            "美国主流食谱写 chicken bouillon powder"
+            "American supermarkets sell 'chicken bouillon cubes' and 'chicken bouillon powder' or 'granules'.",
+            "'Chicken powder' is found mainly on packages in US Asian grocery stores.",
+            "Many Americans would not recognize 'chicken powder' as a seasoning without context."
           ]
         },
+        "terms": [
+          {
+            "term": "chicken powder",
+            "chinese": "鸡粉；鸡精",
+            "ipa": "/ˈtʃɪkən ˌpaʊdɚ/",
+            "originalMeaning": "A dry, chicken-flavored seasoning powder, usually chicken extract with salt and flavor enhancers, stirred into soups, congee, and stir-fries in Chinese home cooking.",
+            "synonyms": [
+              "chicken bouillon powder",
+              "chicken stock powder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My mom adds a little chicken powder to the soup instead of salt.",
+              "You can find chicken powder at any Asian grocery store."
+            ],
+            "historicalEvolution": "A modern English name for a 20th-century commercial seasoning, translated directly from its name in Chinese markets."
+          },
+          {
+            "term": "chicken bouillon",
+            "chinese": "鸡汤块；鸡精",
+            "ipa": "/ˈtʃɪkən ˈbʊljɑn/",
+            "originalMeaning": "Concentrated chicken broth in cube, granule, or paste form, dissolved in hot water to make broth or season food; the mainstream American product.",
+            "synonyms": [
+              "chicken stock cube",
+              "chicken base"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Dissolve a cube of chicken bouillon in two cups of hot water.",
+              "I keep chicken bouillon in the pantry for quick soups."
+            ],
+            "historicalEvolution": "'Bouillon' is French for broth, from 'bouillir' (to boil). Bouillon cubes became common in American kitchens in the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɪ kɪn ˌpaʊ dɚ",
-          "fastIpa": "ˈtʃɪkɪn ˌpaʊdɚ",
-          "notes": "chicken 两音节重音在前，读 /tʃ/ 开头；powder 次重音，-der 读 /dɚ/。"
+          "slowIpa": "/ˈtʃɪk.ən ˌpaʊ.dɚ/",
+          "fastIpa": "/ˈtʃɪkənˌpaʊɾɚ/",
+          "carefulSpeakerGuide": "Four syllables: CHICK-en-pow-der. Main stress on CHICK. The second syllable of 'chicken' is a weak schwa, nearly just n.",
+          "fastSpeechFeatures": [
+            "'Chicken' often ends in a syllabic n: /ˈtʃɪkn̩/.",
+            "The d in 'powder' is often a flap: /ˈpaʊɾɚ/."
+          ],
+          "intonationAndChunking": "Compound stress: CHICKen powder, with the fall on CHICK. In 'CHICKen BOUillon' both words are stressed, with the fall on BOU.",
+          "keyDifference": "Reduce the second syllable of 'chicken'; don't say 'chi-KEN' with a full 'e'."
         },
-        "usageNotes": "在美国主流超市找鸡粉，要看 chicken bouillon powder；chicken base 多为膏状浓缩鸡汤底，不是干粉。chicken powder 这个标签主要在亚洲超市。它与 chicken broth（盒装鸡汤，液体）不是一回事。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "chicken powder",
+              "explanation": "Uncountable: 'a teaspoon of chicken powder', 'a jar of chicken powder'. 'Chicken' works as a modifier here, so it stays singular. The American product is counted in 'cubes' or 'teaspoons of bouillon'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home cook stirs a spoonful of pale yellow chicken powder into a pot of simmering congee on a gas stove, steam rising; close overhead shot, warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɪkənˌpaʊɾɚ/"
       }
     }
   ]

@@ -13,1020 +13,1581 @@
       "id": "01",
       "word": "sunscreen",
       "chinese": "防晒霜",
-      "ipa": "ˈsʌnˌskrin",
+      "ipa": "/ˈsʌnskrin/",
       "image": "vocab/cosmetics/01.webp",
       "analysis": {
-        "sense": "A cream or lotion put on the skin to protect it from the sun's rays.",
-        "definition": "A topical product applied to skin to absorb or reflect ultraviolet radiation and prevent sunburn; labeled with an SPF rating.",
-        "examples": [
-          "Put on sunscreen before you go to the beach.",
-          "This sunscreen doesn't leave a white cast."
-        ],
-        "forms": [
-          "sunscreens"
-        ],
-        "wordFamily": [
-          {
-            "word": "sun",
-            "pos": "noun",
-            "chinese": "太阳"
-          },
-          {
-            "word": "screen",
-            "pos": "noun",
-            "chinese": "屏障；屏幕"
-          }
-        ],
-        "synonyms": [
-          "sunblock"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "sun（太阳）+ screen（屏障）的复合词，20 世纪中期随防晒产品普及定型：给皮肤挡太阳的一层屏障，就是防晒霜。",
-        "mnemonic": "sun（太阳）+ screen（屏障）：挡在皮肤和太阳之间，就是防晒霜。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'sunscreen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；SPF 30 sunscreen 是美国货架上的固定标示法。"
-        },
+        "translation": "防晒霜；防晒乳",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国海滩与户外用品区 sunscreen 是核心品类。",
+          "status": "american",
+          "explanation": "Yes — 'sunscreen' is the everyday American word for any cream, lotion, stick or spray that protects skin from UV rays.",
           "evidence": [
-            "美国产品标签 SPF 50 sunscreen",
-            "wear sunscreen 是日常固定搭配"
+            "American drugstores, dermatologists and the FDA all use 'sunscreen' as the standard category name.",
+            "British speakers often say 'sun cream' or 'suncream', which sounds foreign to most Americans.",
+            "'Sunblock' is still heard in the US but sounds a bit old-fashioned; regulators discourage it because no product blocks all UV.",
+            "Americans usually name the strength by 'SPF' ('SPF 50 sunscreen'), not by any other label."
           ]
         },
+        "terms": [
+          {
+            "term": "sunscreen",
+            "chinese": "防晒霜；防晒乳",
+            "ipa": "/ˈsʌnˌskrin/",
+            "originalMeaning": "A cream, lotion, gel, stick or spray applied to the skin to absorb or reflect ultraviolet rays and prevent sunburn; mass noun, but countable for kinds or bottles.",
+            "synonyms": [
+              "sunblock",
+              "sunscreen lotion",
+              "SPF"
+            ],
+            "antonyms": [
+              "tanning oil"
+            ],
+            "examples": [
+              "I always throw a travel-size sunscreen in my bag before a ball game.",
+              "My dermatologist told me to wear sunscreen every day, even when it's cloudy."
+            ],
+            "historicalEvolution": "A compound of 'sun' and 'screen' (a shield). It first meant a shade or awning that kept off sunlight; the sense of a protective skin product spread in the mid-20th century as commercial lotions and later SPF ratings appeared."
+          },
+          {
+            "term": "reapply sunscreen",
+            "chinese": "补涂防晒",
+            "ipa": "/ˌriəˈplaɪ ˈsʌnˌskrin/",
+            "originalMeaning": "To put sunscreen on again after some time, sweating or swimming, because its protection wears off; standard advice phrasing on labels and from doctors.",
+            "synonyms": [
+              "put on more sunscreen",
+              "touch up your sunscreen"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The lifeguard reminded everyone to reapply sunscreen after getting out of the pool.",
+              "If you're hiking all day, reapply sunscreen every two hours."
+            ],
+            "historicalEvolution": "'Reapply' is 're-' plus 'apply', both from Latin through French. The pairing with sunscreen became a fixed piece of public-health advice once products began carrying water-resistance and reapplication directions in the late 20th century."
+          },
+          {
+            "term": "broad-spectrum sunscreen",
+            "chinese": "广谱防晒霜",
+            "ipa": "/ˌbrɔdˈspɛktrəm ˈsʌnˌskrin/",
+            "originalMeaning": "Sunscreen that protects against both UVA and UVB rays; 'broad spectrum' is a regulated label term on US products.",
+            "synonyms": [
+              "UVA/UVB sunscreen",
+              "full-spectrum sunscreen"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Look for a broad-spectrum sunscreen with at least SPF 30.",
+              "The pediatrician said a mineral broad-spectrum sunscreen is fine for the baby."
+            ],
+            "historicalEvolution": "'Broad-spectrum' was borrowed from science and medicine (as in broad-spectrum antibiotics). The FDA's 2011 labeling rules made 'broad spectrum' a tested claim on American sunscreens, which fixed the phrase in everyday shopping language."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsʌn ˌskrin",
-          "fastIpa": "ˈsʌnˌskrin",
-          "notes": "重音在 sun，screen 带次重音；sun 的 u 读 /ʌ/，screen 读 /skrin/。"
+          "slowIpa": "/ˈsʌn.ˌskrin/",
+          "fastIpa": "/ˈsʌnskrin/",
+          "carefulSpeakerGuide": "Two syllables, SUN-screen, with the main stress on SUN. The vowel in 'sun' is the short open ʌ of 'cup', not 'a'. Say the cluster 'scr' with no vowel between s and k, and end with a long tense 'ee' plus a clear n.",
+          "fastSpeechFeatures": [
+            "The n of 'sun' runs straight into the s of 'screen' with no break: /ˈsʌnskrin/.",
+            "In 'put on sunscreen', 'on' is unstressed and links to 'sun': /pʊɾ ɑn ˈsʌnskrin/."
+          ],
+          "intonationAndChunking": "Alone: SUN-screen↘. In phrases: 'put on SUNscreen↘', 'reAPPLY your SUNscreen↘', 'SPF thirty SUNscreen' with the strongest beat on the number.",
+          "keyDifference": "Keep the stress on the first syllable (SUN-screen, not sun-SCREEN) and do not insert a vowel inside 'scr' ('su-ku-reen')."
         },
-        "usageNotes": "海报标音把词尾写成长音，标准美式为 ˈsʌnˌskrin。sunblock 是近义说法，日常两者可互换。"
+        "grammar": {
+          "structure": "Noun, uncountable as a substance and countable for products or kinds",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sunscreen",
+              "explanation": "As a substance it takes no article: 'wear sunscreen', 'put on sunscreen', 'some sunscreen'. Countable for brands or bottles: 'two sunscreens', 'a good sunscreen for the face'. The verb is 'put on' or 'apply', not 'paint' or 'rub on' as the default; 'wear sunscreen' describes the habit. Often modified by SPF: 'SPF 30 sunscreen'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a sunny beach, a woman squeezes white sunscreen lotion from a plain unlabeled bottle into her palm while a child waits with a towel; medium shot, bright midday light, turquoise water behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsʌnskrin/"
       }
     },
     {
       "id": "02",
       "word": "lipstick",
       "chinese": "口红",
-      "ipa": "ˈlɪpˌstɪk",
+      "ipa": "/ˈlɪpstɪk/",
       "image": "vocab/cosmetics/02.webp",
       "analysis": {
-        "sense": "A colored cosmetic in stick form, applied to the lips.",
-        "definition": "A waxy, pigmented cosmetic shaped into a stick in a twist-up tube, used to color and moisturize the lips.",
-        "examples": [
-          "She reapplied her lipstick after lunch.",
-          "That red lipstick suits you."
-        ],
-        "forms": [
-          "lipsticks"
-        ],
-        "wordFamily": [
-          {
-            "word": "lip",
-            "pos": "noun",
-            "chinese": "嘴唇"
-          },
-          {
-            "word": "stick",
-            "pos": "noun",
-            "chinese": "棒；条"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "lip gloss"
-        ],
-        "history": "lip（嘴唇）+ stick（棒）的复合词，19 世纪末随管状口红的发明定型：给嘴唇上色的那根棒，就是口红。",
-        "mnemonic": "lip（唇）+ stick（棒）：涂嘴唇的色棒，就是口红。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'lipstick' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；matte lipstick、red lipstick 是常见搭配。"
-        },
+        "translation": "口红；唇膏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆柜台 lipstick 是核心品类。",
+          "explanation": "Yes — 'lipstick' is the standard word in American and British English for colored lip makeup in stick form.",
           "evidence": [
-            "美国美妆品类 matte lipstick",
-            "wear lipstick 是固定搭配"
+            "Used on every American makeup counter and in beauty media; no regional alternative exists.",
+            "For clear moisturizing sticks Americans say 'lip balm' or the brand name 'ChapStick', not 'lipstick'.",
+            "Also common in idioms and politics: 'lipstick on a pig' is a well-known American expression."
           ]
         },
+        "terms": [
+          {
+            "term": "lipstick",
+            "chinese": "口红；唇膏",
+            "ipa": "/ˈlɪpˌstɪk/",
+            "originalMeaning": "A colored cosmetic, usually in a twist-up stick, applied to the lips; mass noun for the substance and countable for individual tubes or shades.",
+            "synonyms": [
+              "lip color",
+              "lippie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She checked her lipstick in the rearview mirror before walking into the interview.",
+              "There's a smudge of red lipstick on the rim of this coffee mug."
+            ],
+            "historicalEvolution": "A compound of 'lip' and 'stick', recorded from the 1880s when colored lip pomade began to be sold in stick form. Mass-produced metal twist-up tubes in the early 20th century made the word universal."
+          },
+          {
+            "term": "lipstick on a pig",
+            "chinese": "给猪涂口红；表面粉饰，换汤不换药",
+            "ipa": "/ˈlɪpˌstɪk ɑn ə ˈpɪɡ/",
+            "originalMeaning": "A superficial cosmetic change that fails to hide something's basic flaws; literally, putting makeup on a pig. Informal, common in American politics and business.",
+            "synonyms": [
+              "window dressing",
+              "a cosmetic fix",
+              "papering over the cracks"
+            ],
+            "antonyms": [
+              "a real fix",
+              "an overhaul"
+            ],
+            "examples": [
+              "Renaming the fees without lowering them is just putting lipstick on a pig.",
+              "The new logo is nice, but if the app still crashes, it's lipstick on a pig."
+            ],
+            "historicalEvolution": "Older sayings mocked dressing up a pig; the lipstick version became widespread in American English in the late 20th century and drew national attention during the 2008 presidential campaign."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɪp ˌstɪk",
-          "fastIpa": "ˈlɪpˌstɪk",
-          "notes": "重音在 lip，stick 带次重音；两个 i 都是短音 /ɪ/。"
+          "slowIpa": "/ˈlɪp.ˌstɪk/",
+          "fastIpa": "/ˈlɪpstɪk/",
+          "carefulSpeakerGuide": "Two syllables, LIP-stick, main stress on LIP. Both vowels are the short lax ɪ of 'sit', not the long 'ee'. Release the p softly into the s, and finish with a clear k.",
+          "fastSpeechFeatures": [
+            "The p is often unreleased before s: /ˈlɪp̚stɪk/.",
+            "The t after s is unaspirated, so 'stick' sounds close to 'sdick'."
+          ],
+          "intonationAndChunking": "Alone: LIP-stick↘. In 'RED LIPstick' both get beats with the last strong one on LIP; in 'putting LIPstick on a PIG↘' the final fall lands on PIG.",
+          "keyDifference": "Keep both vowels short (lɪp, stɪk); a long 'leep-steek' is the most noticeable Chinese-speaker accent here."
         },
-        "usageNotes": "海报标音方向对，标准美式为 ˈlɪpˌstɪk。口红管身拧出膏体，液体唇釉则说 liquid lipstick。"
+        "grammar": {
+          "structure": "Noun, uncountable for the substance and countable for tubes or shades",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "lipstick",
+              "explanation": "Uncountable: 'She wasn't wearing any lipstick', 'a bit of lipstick on your teeth'. Countable: 'I own way too many lipsticks', 'a nude lipstick'. Verbs: 'put on', 'wear', 'apply', 'reapply', 'take off'. Shades follow as adjectives or nouns: 'red lipstick', 'a matte lipstick'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman applying bright red lipstick in front of a bathroom mirror, the open tube in her hand, soft window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɪpstɪk/"
       }
     },
     {
       "id": "03",
       "word": "foundation",
       "chinese": "粉底",
-      "ipa": "faʊnˈdeɪʃən",
+      "ipa": "/faʊnˈdeɪʃn̩/",
       "image": "vocab/cosmetics/03.webp",
       "analysis": {
-        "sense": "A skin-colored cream or liquid applied to the face as a base for makeup.",
-        "definition": "A tinted cosmetic applied over the whole face to even out skin tone and create a smooth base under other makeup; sold in liquid, cream, and powder forms.",
-        "examples": [
-          "She blends foundation with a sponge.",
-          "This foundation matches my skin tone."
-        ],
-        "forms": [
-          "foundations"
-        ],
-        "wordFamily": [
-          {
-            "word": "found",
-            "pos": "verb",
-            "chinese": "创立；建立"
-          },
-          {
-            "word": "fundamental",
-            "pos": "adjective",
-            "chinese": "根本的；基础的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "fountain"
-        ],
-        "history": "源自拉丁语 fundatio（打地基）：粉底是整个妆面的『地基』，先铺平肤色，后面的彩妆才立得住。",
-        "mnemonic": "foundation 本义是地基：妆先打地基，就是粉底。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'foundation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；liquid foundation、full-coverage foundation 按质地和遮瑕力细分。"
-        },
+        "translation": "粉底；粉底液",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆店 foundation 按色号和肤质陈列。",
+          "explanation": "Yes — 'foundation' is the standard American and British word for the tinted base makeup worn over the whole face.",
           "evidence": [
-            "美国美妆说法 shade match 指选粉底色号",
-            "full-coverage foundation 是固定品类名"
+            "Sephora, Ulta and drugstores in the US sell it under the category name 'foundation'.",
+            "Americans describe it by form and coverage: 'liquid foundation', 'powder foundation', 'full-coverage foundation'.",
+            "Context removes ambiguity with the building or charity senses of the same word."
           ]
         },
+        "terms": [
+          {
+            "term": "foundation",
+            "chinese": "粉底",
+            "ipa": "/faʊnˈdeɪʃən/",
+            "originalMeaning": "A skin-colored liquid, cream or powder spread over the face to even out skin tone and form a base for other makeup; uncountable for the product, countable for kinds or shades.",
+            "synonyms": [
+              "base",
+              "foundation makeup",
+              "liquid foundation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I can never find a foundation that matches my skin tone in the winter.",
+              "She blended the foundation down her neck so there wasn't a line at her jaw."
+            ],
+            "historicalEvolution": "From Latin 'fundatio' via Old French, 'foundation' meant the base of a building from the 1300s. The makeup sense, a base layer under other cosmetics, appears in the early 20th century, extended from the idea of an underlying support."
+          },
+          {
+            "term": "full-coverage foundation",
+            "chinese": "高遮瑕粉底",
+            "ipa": "/ˌfʊlˈkʌvərɪdʒ faʊnˈdeɪʃən/",
+            "originalMeaning": "Foundation with enough pigment to hide redness, spots and uneven tone completely; contrasted with light or sheer coverage. Standard beauty-retail term.",
+            "synonyms": [
+              "heavy-coverage foundation",
+              "high-coverage foundation"
+            ],
+            "antonyms": [
+              "sheer foundation",
+              "light-coverage foundation"
+            ],
+            "examples": [
+              "For the wedding photos, the makeup artist used a full-coverage foundation.",
+              "Full-coverage foundation feels too heavy on me in the summer."
+            ],
+            "historicalEvolution": "'Coverage' (how much something covers) became beauty-industry jargon in the later 20th century; ranking foundations as sheer, medium or full coverage is now universal in American product descriptions."
+          },
+          {
+            "term": "lay the foundation for",
+            "chinese": "为……打下基础",
+            "ipa": "/ˌleɪ ðə faʊnˈdeɪʃən fɚ/",
+            "originalMeaning": "To create the basic conditions that make something later possible; figurative use of laying a building's base. This is the general sense of the word, not the makeup one.",
+            "synonyms": [
+              "pave the way for",
+              "set the stage for",
+              "lay the groundwork for"
+            ],
+            "antonyms": [
+              "undermine"
+            ],
+            "examples": [
+              "Her early research laid the foundation for the company's best-selling product.",
+              "Reading to kids every night lays the foundation for strong literacy later."
+            ],
+            "historicalEvolution": "Literal 'lay a foundation' for a building is old in English; the figurative use for ideas, careers and relationships is attested from at least the 1600s and remains common in formal and journalistic American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "faʊn ˈdeɪ ʃən",
-          "fastIpa": "faʊnˈdeɪʃən",
-          "notes": "重音在第二音节；foun 读 /faʊn/，da 读 /deɪ/，tion 弱读 /ʃən/。"
+          "slowIpa": "/faʊn.ˈdeɪ.ʃən/",
+          "fastIpa": "/faʊnˈdeɪʃn̩/",
+          "carefulSpeakerGuide": "Three syllables, foun-DA-tion, with the main stress on DA. Start with an f made with the top teeth on the lower lip, then the diphthong 'ow' as in 'now'. The last syllable is a weak 'shun', not 'shee-on'.",
+          "fastSpeechFeatures": [
+            "The final syllable reduces to a syllabic n: /-ʃn̩/.",
+            "The first vowel can shorten in quick speech, so it sounds like 'fn-DAY-shn'."
+          ],
+          "intonationAndChunking": "Alone: foun-DA↘-tion. In 'LIQuid founDAtion' the strongest beat is on DA; in 'lay the founDAtion for SUCcess' the focus moves to the final content word.",
+          "keyDifference": "Put the stress on DA and keep the ending weak (shn); saying every syllable evenly ('fown-dei-shen') sounds foreign."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 faʊnˈdeɪʃən。foundation 还指建筑地基和基金会，靠语境区分。"
+        "grammar": {
+          "structure": "Noun, uncountable for the product and countable for shades or kinds",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "foundation",
+              "explanation": "Uncountable: 'I'm not wearing foundation today', 'a little foundation'. Countable: 'This brand makes 40 foundations', 'a dewy foundation'. Verbs: 'apply', 'blend', 'wear'. In makeup talk it often takes a shade complement: 'foundation in the shade 220'. Word family: 'found' (verb, to establish), 'foundational' (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a makeup artist blends liquid foundation onto a client's cheek with a damp sponge in a bright salon, several unlabeled bottles of skin-tone liquid on the counter; medium close-up, soft diffused daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/faʊnˈdeɪʃn̩/"
       }
     },
     {
       "id": "04",
       "word": "serum",
       "chinese": "精华液",
-      "ipa": "ˈsɪrəm",
+      "ipa": "/ˈsɪrəm/",
       "image": "vocab/cosmetics/04.webp",
       "analysis": {
-        "sense": "A concentrated liquid skincare product applied in small amounts to treat specific skin concerns.",
-        "definition": "A lightweight, concentrated treatment with active ingredients such as vitamin C or hyaluronic acid, applied in a few drops before moisturizer.",
-        "examples": [
-          "She applies vitamin C serum every morning.",
-          "A few drops of serum go a long way."
-        ],
-        "forms": [
-          "serums",
-          "sera"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "serious"
-        ],
-        "history": "源自拉丁语 serum（乳清、浆液）：医学里指血清，护肤借用这个名字，强调高浓度、少量滴用的精华质地。",
-        "mnemonic": "serum 原是血清：借名护肤，强调高浓度小瓶精华。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'serum' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "护肤日常词；vitamin C serum、hyaluronic acid serum 按成分命名。"
-        },
+        "translation": "精华液；精华",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国护肤货架 serum 是独立品类。",
+          "explanation": "Yes — 'serum' is the standard American skincare word for a light, concentrated treatment liquid applied before moisturizer.",
           "evidence": [
-            "美国护肤品类 vitamin C serum",
-            "apply serum 是固定搭配"
+            "US skincare brands and retailers label these products 'serum' ('vitamin C serum', 'hyaluronic acid serum').",
+            "Americans would not call it 'essence'; in the US 'essence' names a different, more watery Korean- or Japanese-style step.",
+            "Outside beauty, 'serum' is a medical word (blood serum, antivenom serum), so context matters."
           ]
         },
+        "terms": [
+          {
+            "term": "serum",
+            "chinese": "精华液",
+            "ipa": "/ˈsɪrəm/",
+            "originalMeaning": "A lightweight, concentrated skincare liquid with active ingredients, applied in a few drops after cleansing and before moisturizer; countable.",
+            "synonyms": [
+              "face serum",
+              "treatment serum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I put on two drops of serum before my moisturizer every morning.",
+              "That tiny bottle of retinol serum cost more than my whole grocery run."
+            ],
+            "historicalEvolution": "From Latin 'serum', whey or watery fluid. English used it from the 1600s for watery body fluids and later for blood serum and antitoxins. Cosmetics companies borrowed the clinical-sounding word for concentrated skin treatments in the late 20th century."
+          },
+          {
+            "term": "vitamin C serum",
+            "chinese": "维C精华",
+            "ipa": "/ˌvaɪɾəmɪn ˈsi ˌsɪrəm/",
+            "originalMeaning": "A serum based on vitamin C (ascorbic acid), sold to brighten skin and protect against environmental damage; one of the most common serum types named in American shops.",
+            "synonyms": [
+              "brightening serum",
+              "vitamin C treatment"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My vitamin C serum turned orange, so I think it oxidized.",
+              "She recommends a vitamin C serum in the morning and retinol at night."
+            ],
+            "historicalEvolution": "'Vitamin' was coined in 1912 (originally 'vitamine'); topical vitamin C products became a mainstream skincare category in the US from the 1990s onward."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɪ rəm",
-          "fastIpa": "ˈsɪrəm",
-          "notes": "重音在第一音节；se 读 /sɪ/，rum 弱读 /rəm/，共两个音节。"
+          "slowIpa": "/ˈsɪr.əm/",
+          "fastIpa": "/ˈsɪrəm/",
+          "carefulSpeakerGuide": "Two syllables, SEER-um, stress on the first. The first vowel before r is close to the 'ee' in 'here', colored by a strong American r. The second syllable is a weak schwa plus m; close the lips fully at the end.",
+          "fastSpeechFeatures": [
+            "The schwa can almost disappear, giving /ˈsɪrm̩/.",
+            "In 'face serum' the s of 'face' links straight into 'serum' with one long s sound."
+          ],
+          "intonationAndChunking": "Alone: SEE-rum↘. In 'vitamin C SErum' the strongest beat is on C, then a smaller one on SE; in 'a FACE serum', FACE carries the contrast.",
+          "keyDifference": "Do not say 'see-room' with a full 'oo'; the second syllable is a quick weak 'um', and the r must be clearly pronounced."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈsɪrəm。serum 一次只用几滴，涂在保湿霜之前。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "serum",
+              "explanation": "Plural 'serums' in everyday and beauty use ('I layer two serums'); the Latin plural 'sera' appears only in technical medical writing. Often preceded by an ingredient or function noun: 'retinol serum', 'hydrating serum'. Used with 'a few drops of', 'apply', 'layer', 'pat in'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a bathroom sink lets a single drop of clear golden serum fall from a glass dropper onto her fingertips, an unlabeled amber bottle beside her; close-up, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪrəm/"
       }
     },
     {
       "id": "05",
       "word": "mascara",
       "chinese": "睫毛膏",
-      "ipa": "mæˈskærə",
+      "ipa": "/məˈskɛrə/",
       "image": "vocab/cosmetics/05.webp",
       "analysis": {
-        "sense": "A cosmetic applied with a small brush to darken and thicken the eyelashes.",
-        "definition": "A pigmented cosmetic, usually black or brown, brushed onto the eyelashes to make them look darker, longer, and thicker.",
-        "examples": [
-          "She put on mascara before the party.",
-          "This mascara doesn't smudge."
-        ],
-        "forms": [
-          "mascaras"
-        ],
-        "wordFamily": [
-          {
-            "word": "mask",
-            "pos": "noun",
-            "chinese": "面具；面膜"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "massacre"
-        ],
-        "history": "来源说法不一，多认为经意大利语 maschera 或西班牙语 máscara（面具）而来：给睫毛『戴面具』上色，是帮助记词的画面，不必当作确切词源。",
-        "mnemonic": "mascara 和 mask 是亲戚：给睫毛戴一层面具，就是睫毛膏。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'mascara' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；waterproof mascara、volumizing mascara 按功效细分。"
-        },
+        "translation": "睫毛膏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 mascara 是核心品类。",
+          "explanation": "Yes — 'mascara' is the only common word in American English for the cosmetic brushed onto eyelashes.",
           "evidence": [
-            "美国美妆品类 waterproof mascara",
-            "apply mascara 是固定搭配"
+            "Used universally on US packaging, in stores and in beauty videos.",
+            "Americans describe it as 'waterproof mascara', 'lengthening mascara' or 'volumizing mascara'.",
+            "'Her mascara ran' is a stock American way to say someone cried with makeup on."
           ]
         },
+        "terms": [
+          {
+            "term": "mascara",
+            "chinese": "睫毛膏",
+            "ipa": "/mæˈskɛrə/",
+            "originalMeaning": "A cosmetic, usually black or brown, brushed onto the eyelashes with a small spiral wand to make them look darker, longer and thicker; uncountable for the substance, countable for products.",
+            "synonyms": [
+              "lash color"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I skip foundation most days, but I never leave the house without mascara.",
+              "She buys waterproof mascara for weddings because she always cries."
+            ],
+            "historicalEvolution": "Borrowed in the late 1800s from Spanish 'máscara' or Italian 'maschera', meaning a mask, ultimately of uncertain origin. The English word was narrowed to eyelash cosmetic, which spread with commercial products in the early 20th century."
+          },
+          {
+            "term": "mascara runs",
+            "chinese": "睫毛膏晕开；哭花了妆",
+            "ipa": "/mæˈskɛrə ˈrʌnz/",
+            "originalMeaning": "Mascara smears or streaks down the face because of tears, sweat or rain; often used to signal that someone has been crying.",
+            "synonyms": [
+              "mascara smudges",
+              "mascara smears"
+            ],
+            "antonyms": [],
+            "examples": [
+              "By the end of the vows, half the guests had mascara running down their cheeks.",
+              "Wear waterproof mascara if you don't want it to run in the rain."
+            ],
+            "historicalEvolution": "The verb 'run' for liquids spreading or flowing is old in English; applied to mascara it became a cliché of 20th-century fiction and film for tearful scenes."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mæ ˈskæ rə",
-          "fastIpa": "mæˈskærə",
-          "notes": "重音在第二音节；两个 a 都读 /æ/，词尾弱读 /rə/。"
+          "slowIpa": "/mæ.ˈskɛr.ə/",
+          "fastIpa": "/məˈskɛrə/",
+          "carefulSpeakerGuide": "Three syllables, ma-SCARE-uh, stress on the middle. The middle vowel is the 'e' of 'care' (many Americans say it like 'mass-CARE-uh'), followed by a strong American r. The first and last syllables are light.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /məˈskɛrə/.",
+            "The k after s is unaspirated, so 'sca' sounds close to 'sga'."
+          ],
+          "intonationAndChunking": "Alone: ma-SCA↘-ra. In 'WATERproof mascara' the strongest beat goes on WA; in 'her masCAra RAN↘' the fall lands on RAN.",
+          "keyDifference": "Stress the middle syllable and keep the American r: not 'MA-si-ka-la'."
         },
-        "usageNotes": "海报标音方向对，标准美式为 mæˈskærə。⚠️ massacre（屠杀）与 mascara 形近音近，别读混。"
+        "grammar": {
+          "structure": "Noun, uncountable for the substance and countable for products",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "mascara",
+              "explanation": "Uncountable: 'put on mascara', 'two coats of mascara', 'She wasn't wearing mascara'. Countable: 'I've tried a dozen mascaras'. Verbs: 'apply', 'put on', 'take off', 'remove'. Adjectives describe effect: 'lengthening', 'volumizing', 'waterproof'. Plural 'mascaras'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: extreme close-up of a woman leaning toward a mirror, mouth slightly open, sweeping a black mascara wand up through her upper lashes; soft natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/məˈskɛrə/"
       }
     },
     {
       "id": "06",
       "word": "moisturizer",
       "chinese": "保湿霜",
-      "ipa": "ˈmɔɪstʃəˌraɪzɚ",
+      "ipa": "/ˈmɔɪstʃəraɪzɚ/",
       "image": "vocab/cosmetics/06.webp",
       "analysis": {
-        "sense": "A cream or lotion applied to the skin to keep it soft and prevent dryness.",
-        "definition": "A skincare product that hydrates the skin and locks in moisture, applied after cleansing and serum, in cream, lotion, or gel form.",
-        "examples": [
-          "She uses moisturizer twice a day.",
-          "This moisturizer is good for dry skin."
-        ],
-        "forms": [
-          "moisturizers"
-        ],
-        "wordFamily": [
-          {
-            "word": "moisture",
-            "pos": "noun",
-            "chinese": "水分；湿气"
-          },
-          {
-            "word": "moisturize",
-            "pos": "verb",
-            "chinese": "保湿；滋润"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 moist（湿润）加 -izer：让皮肤保持湿润的东西，就是保湿霜；美式拼 moisturizer，英式拼 moisturiser。",
-        "mnemonic": "moist（湿润）+ izer：给皮肤补水锁水的，就是保湿霜。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'moisturizer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；daily moisturizer、tinted moisturizer 是常见品类。"
-        },
+        "translation": "保湿霜；润肤乳",
         "americanEnglish": {
           "status": "american",
-          "explanation": "moisturizer 是美式拼写（z），英国拼 moisturiser（s）。",
+          "explanation": "Yes — 'moisturizer' with a z is the everyday American word for face and body cream that hydrates the skin.",
           "evidence": [
-            "美国护肤品标签拼写 moisturizer",
-            "daily moisturizer 是固定品类名"
+            "US spelling is 'moisturizer'; British publications often spell it 'moisturiser'.",
+            "Americans also say 'lotion' for body products and 'face cream' or just 'cream', but 'moisturizer' is the general category word.",
+            "Common in the phrase 'tinted moisturizer' and in labels like 'daily moisturizer with SPF'."
           ]
         },
+        "terms": [
+          {
+            "term": "moisturizer",
+            "chinese": "保湿霜；润肤乳",
+            "ipa": "/ˈmɔɪstʃəˌraɪzɚ/",
+            "originalMeaning": "A cream, lotion or gel applied to the skin to add and lock in moisture so it stays soft and not dry; countable for products, uncountable for the substance.",
+            "synonyms": [
+              "lotion",
+              "face cream",
+              "hydrating cream"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My skin gets so dry in the winter that I switch to a thicker moisturizer.",
+              "Put on your moisturizer while your face is still a little damp."
+            ],
+            "historicalEvolution": "From 'moisture' (Old French 'moistour') plus the suffix '-ize', giving 'moisturize' in the mid-20th century, then the agent noun 'moisturizer' as the product name as American cosmetics marketing grew."
+          },
+          {
+            "term": "tinted moisturizer",
+            "chinese": "有色润肤霜；素颜霜",
+            "ipa": "/ˈtɪntɪd ˈmɔɪstʃəˌraɪzɚ/",
+            "originalMeaning": "A moisturizer with a little skin-colored pigment, giving sheer coverage as a lighter alternative to foundation.",
+            "synonyms": [
+              "skin tint",
+              "BB cream"
+            ],
+            "antonyms": [
+              "full-coverage foundation"
+            ],
+            "examples": [
+              "On weekends I just wear tinted moisturizer and some lip balm.",
+              "Tinted moisturizer won't cover acne scars, but it evens out redness."
+            ],
+            "historicalEvolution": "A descriptive compound from the late 20th century, when brands began marketing sheer, tinted alternatives to traditional foundation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɔɪs tʃə ˌraɪ zɚ",
-          "fastIpa": "ˈmɔɪstʃəˌraɪzɚ",
-          "notes": "重音在第一音节；mois 读 /mɔɪs/，tur 弱读 /tʃə/，izer 读 /ˌraɪzɚ/。"
+          "slowIpa": "/ˈmɔɪs.tʃə.ˌraɪ.zɚ/",
+          "fastIpa": "/ˈmɔɪstʃəraɪzɚ/",
+          "carefulSpeakerGuide": "Four syllables, MOIS-chur-eye-zer, main stress on MOIS, a lighter secondary beat on RYE. The 'st' plus 'ur' becomes 'schur' (the t sounds like ch). The middle z is voiced, and the ending is the r-colored 'er' of 'butter'.",
+          "fastSpeechFeatures": [
+            "The t before the r-syllable turns into ch: /ˈmɔɪstʃɚ-/.",
+            "The second syllable often shrinks almost to nothing: /ˈmɔɪstʃraɪzɚ/."
+          ],
+          "intonationAndChunking": "Alone: MOIS↘-tur-iz-er. In 'TINTed MOISturizer' both words get a beat with the main one on MOIS; in 'put on some MOISturizer↘' the fall runs through MOIS.",
+          "keyDifference": "Voice the z (not s) and end with an American 'er'; 'moi-si-ture-rai-ser' with an s and no r sounds foreign."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈmɔɪstʃəˌraɪzɚ。⚠️ 美式拼 moisturizer 带 z，英式拼 moisturiser 带 s。"
+        "grammar": {
+          "structure": "Noun, countable for products and uncountable for the substance",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "moisturizer",
+              "explanation": "Countable: 'a lightweight moisturizer', 'I've gone through three moisturizers'. Uncountable: 'a dab of moisturizer', 'put on moisturizer'. Word family: 'moisturize' (verb: 'moisturize twice a day'), 'moisturizing' (adjective: 'moisturizing cream'), 'moisture' (noun). American spelling uses z throughout."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a bathroom smooths white moisturizer from an open unlabeled jar onto his cheek, towel over his shoulder; medium close-up, soft morning light from a frosted window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɔɪstʃəraɪzɚ/"
       }
     },
     {
       "id": "07",
       "word": "eyeliner",
       "chinese": "眼线笔",
-      "ipa": "ˈaɪˌlaɪnɚ",
+      "ipa": "/ˈaɪlaɪnɚ/",
       "image": "vocab/cosmetics/07.webp",
       "analysis": {
-        "sense": "A cosmetic used to draw a line along the edge of the eyelids.",
-        "definition": "A pencil, liquid, or gel cosmetic used to outline the eyes along the lash line, making them appear larger and more defined.",
-        "examples": [
-          "She drew a wing with liquid eyeliner.",
-          "This eyeliner stays on all day."
-        ],
-        "forms": [
-          "eyeliners"
-        ],
-        "wordFamily": [
-          {
-            "word": "eye",
-            "pos": "noun",
-            "chinese": "眼睛"
-          },
-          {
-            "word": "line",
-            "pos": "noun",
-            "chinese": "线条"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "eye（眼睛）+ liner（勾线工具）的复合词：沿着眼睑边缘勾一条线，就是眼线笔的全部工作。",
-        "mnemonic": "eye（眼）+ liner（勾线）：给眼睛勾边，就是眼线笔。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'eyeliner' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；liquid eyeliner、pencil eyeliner、gel eyeliner 按质地细分。"
-        },
+        "translation": "眼线笔；眼线液；眼线",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 eyeliner 按质地陈列。",
+          "explanation": "Yes — 'eyeliner' is the standard American word for the pencil, liquid or gel used to draw a line along the lashes.",
           "evidence": [
-            "美国美妆品类 liquid eyeliner",
-            "winged eyeliner 是固定妆容说法"
+            "Sold under 'eyeliner' in every US store; the form is added as a modifier: 'pencil eyeliner', 'liquid eyeliner', 'gel eyeliner'.",
+            "'Winged eyeliner' or 'a cat eye' is the everyday American name for the flicked-out style.",
+            "Shortened to 'liner' in casual beauty talk."
           ]
         },
+        "terms": [
+          {
+            "term": "eyeliner",
+            "chinese": "眼线笔；眼线液",
+            "ipa": "/ˈaɪˌlaɪnɚ/",
+            "originalMeaning": "A cosmetic in pencil, liquid or gel form used to draw a line along the edge of the eyelids, close to the lashes, to define the eyes; uncountable for the makeup, countable for products.",
+            "synonyms": [
+              "liner",
+              "eye pencil",
+              "kohl"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My hand was shaking, so my eyeliner came out crooked on one side.",
+              "He wore black eyeliner to the concert to match the band."
+            ],
+            "historicalEvolution": "A compound of 'eye' and 'liner' (something that draws lines). Lining the eyes is ancient, as in Egyptian kohl, but the English word 'eyeliner' dates from the mid-20th century commercial cosmetics boom."
+          },
+          {
+            "term": "winged eyeliner",
+            "chinese": "眼线上挑；猫眼妆眼线",
+            "ipa": "/ˈwɪŋd ˈaɪˌlaɪnɚ/",
+            "originalMeaning": "Eyeliner drawn so it flicks outward and upward past the outer corner of the eye, like a small wing; also called a cat eye.",
+            "synonyms": [
+              "cat-eye liner",
+              "a cat eye",
+              "flicked liner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It took me years to get my winged eyeliner even on both sides.",
+              "She paired winged eyeliner with red lipstick for a retro look."
+            ],
+            "historicalEvolution": "The style was famous in 1950s and 1960s Hollywood; the descriptive name 'winged eyeliner' became especially common with online makeup tutorials in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ ˌlaɪ nɚ",
-          "fastIpa": "ˈaɪˌlaɪnɚ",
-          "notes": "重音在 eye，liner 带次重音；两个双元音都是 /aɪ/，词尾弱读儿化 /nɚ/。"
+          "slowIpa": "/ˈaɪ.ˌlaɪ.nɚ/",
+          "fastIpa": "/ˈaɪlaɪnɚ/",
+          "carefulSpeakerGuide": "Three syllables, EYE-line-er, with main stress on EYE and a lighter beat on LINE. Both vowels are the diphthong 'eye'. Make a clear l with the tongue tip up, not an n, and finish with the American 'er'.",
+          "fastSpeechFeatures": [
+            "The two diphthongs glide into each other smoothly with no catch between them.",
+            "The ending is a single r-colored vowel /ɚ/, not 'ner' with a separate vowel."
+          ],
+          "intonationAndChunking": "Alone: EYE↘-liner. In 'LIQuid EYEliner' both carry a beat, strongest on EYE; in 'WINGED eyeliner' the contrast stress is on WINGED.",
+          "keyDifference": "Keep l and n distinct (LINE, not NINE) and end with an American r sound."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈaɪˌlaɪnɚ。画眼尾上扬的 wing 是美式妆容的标志性画法。"
+        "grammar": {
+          "structure": "Noun, uncountable for the makeup and countable for products",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "eyeliner",
+              "explanation": "Uncountable: 'She wears a lot of eyeliner', 'a thin line of eyeliner'. Countable: 'This brand's eyeliners smudge'. Usually one word, occasionally written 'eye liner'. Verbs: 'put on', 'apply', 'draw', 'smudge'. 'Line your eyes' is the related verb phrase."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a young woman drawing a precise black liquid eyeliner line along her upper lash line, elbow propped on a vanity, gazing into a mirror; soft daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaɪlaɪnɚ/"
       }
     },
     {
       "id": "08",
       "word": "toner",
       "chinese": "爽肤水",
-      "ipa": "ˈtoʊnɚ",
+      "ipa": "/ˈtoʊnɚ/",
       "image": "vocab/cosmetics/08.webp",
       "analysis": {
-        "sense": "A liquid applied to the face after cleansing to refresh the skin and prepare it for moisturizer.",
-        "definition": "A watery skincare liquid swept or patted over the face after washing, used to remove residue, rebalance the skin, and prep it for serum and moisturizer.",
-        "examples": [
-          "She pats toner on with a cotton pad.",
-          "This toner is alcohol-free."
-        ],
-        "forms": [
-          "toners"
-        ],
-        "wordFamily": [
-          {
-            "word": "tone",
-            "pos": "verb",
-            "chinese": "使紧致；调理"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tuner"
-        ],
-        "history": "源自 tone（调理、使紧致）：早期爽肤水主打收敛紧致，名字由此而来；如今多为补水调理型。",
-        "mnemonic": "toner 来自 tone（调理）：洁面后调理皮肤的那瓶水，就是爽肤水。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'toner' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "护肤日常词；hydrating toner、exfoliating toner 按功效细分。"
-        },
+        "translation": "爽肤水；化妆水",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国护肤流程里 toner 是洁面后的固定一步。",
+          "explanation": "Yes — 'toner' is the standard American word for the watery liquid used on the face after cleansing.",
           "evidence": [
-            "美国护肤说法 alcohol-free toner",
-            "apply toner 是固定搭配"
+            "US skincare brands and stores label it 'toner' or 'facial toner'; 'astringent' is the older word for a stronger, alcohol-based kind.",
+            "The routine is commonly described as 'cleanse, tone, moisturize'.",
+            "The same word also means printer and photocopier powder, so Americans say 'facial toner' when context is unclear."
           ]
         },
+        "terms": [
+          {
+            "term": "toner",
+            "chinese": "爽肤水；化妆水",
+            "ipa": "/ˈtoʊnɚ/",
+            "originalMeaning": "A thin skincare liquid swiped or patted onto the face after washing to remove residue and prepare the skin for serum and moisturizer; countable for products.",
+            "synonyms": [
+              "facial toner",
+              "astringent",
+              "skin tonic"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I put toner on a cotton pad and swipe it over my face after I wash it.",
+              "Her dermatologist told her to switch to an alcohol-free toner."
+            ],
+            "historicalEvolution": "From 'tone' (to give firmness or tone to) plus '-er'. The skincare sense comes from the idea of 'toning' the skin and became standard in mid-20th-century cosmetics; the printer-powder sense developed separately from photography."
+          },
+          {
+            "term": "exfoliating toner",
+            "chinese": "去角质爽肤水",
+            "ipa": "/ɛksˈfoʊliˌeɪɾɪŋ ˈtoʊnɚ/",
+            "originalMeaning": "A toner containing mild acids such as glycolic or salicylic acid that loosen dead skin cells; a common product type in American skincare.",
+            "synonyms": [
+              "acid toner",
+              "chemical exfoliant"
+            ],
+            "antonyms": [
+              "hydrating toner"
+            ],
+            "examples": [
+              "Don't use an exfoliating toner the same night as retinol.",
+              "An exfoliating toner cleared up the bumps on my forehead."
+            ],
+            "historicalEvolution": "'Exfoliate' comes from Latin 'exfoliare', to strip of leaves. Acid-based exfoliating toners became mainstream in US drugstores from the 1990s onward."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtoʊ nɚ",
-          "fastIpa": "ˈtoʊnɚ",
-          "notes": "重音在第一音节；to 读双元音 /toʊ/，ner 弱读儿化 /nɚ/。"
+          "slowIpa": "/ˈtoʊ.nɚ/",
+          "fastIpa": "/ˈtoʊnɚ/",
+          "carefulSpeakerGuide": "Two syllables, TOE-ner, stress on the first. The vowel is the diphthong 'oh' that glides toward 'oo', not a flat 'o'. End with the American r-colored 'er'.",
+          "fastSpeechFeatures": [
+            "The t at the start is strongly aspirated: /tʰoʊ-/.",
+            "The second syllable is a single r-colored vowel: /-nɚ/."
+          ],
+          "intonationAndChunking": "Alone: TO↘-ner. In 'cleanse, TONE, moisturize' each verb is its own chunk; in 'a HYdrating toner' the stress moves to the modifier.",
+          "keyDifference": "Use the gliding 'oh' (toʊ) and finish with an r; 'tuo-na' without the r sounds foreign."
         },
-        "usageNotes": "海报标音把双元音写成 oo，应按美式重标 ˈtoʊnɚ。toner 还指打印机墨粉，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun (also uncountable for the substance)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toner",
+              "explanation": "Countable for products: 'a gentle toner', 'two toners'. Uncountable for the liquid: 'a little toner on a cotton pad'. Related verb 'tone': 'cleanse, tone and moisturize'. Do not confuse with 'tonic' in drinks or 'toner' cartridges for printers."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a bathroom counter presses a cotton pad soaked with clear liquid toner against her cheek, an unlabeled clear bottle in front of her; medium close-up, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtoʊnɚ/"
       }
     },
     {
       "id": "09",
       "word": "blush",
       "chinese": "腮红",
-      "ipa": "blʌʃ",
+      "ipa": "/blʌʃ/",
       "image": "vocab/cosmetics/09.webp",
       "analysis": {
-        "sense": "A pink or red cosmetic applied to the cheeks to give them color.",
-        "definition": "A powder, cream, or liquid cosmetic brushed onto the apples of the cheeks to add a healthy flush of color; the name comes from the natural reddening of the cheeks.",
-        "examples": [
-          "She dabbed blush on her cheeks.",
-          "That peach blush looks natural."
-        ],
-        "forms": [
-          "blushes"
-        ],
-        "wordFamily": [
-          {
-            "word": "blusher",
-            "pos": "noun",
-            "chinese": "腮红（英式说法）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "brush",
-          "flush"
-        ],
-        "history": "源自古英语 blyscan（发红、发亮），与 blaze（火焰）同源：腮红就是把自然脸红的那抹红，人为刷到脸颊上。",
-        "mnemonic": "blush 本义脸红：把脸红的颜色刷上脸颊，就是腮红。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'blush' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；powder blush、cream blush 按质地细分，色号多以 peach、rose 命名。"
-        },
+        "translation": "腮红",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国美妆区 blush 指腮红，英国也常用 blusher。",
+          "status": "american",
+          "explanation": "Yes — 'blush' is the usual American name for cheek color; British English more often says 'blusher'.",
           "evidence": [
-            "美国美妆品类 cream blush",
-            "apply blush 是固定搭配"
+            "US brands and retailers label the category 'blush' ('powder blush', 'cream blush').",
+            "'Blusher' is the common British term and sounds slightly foreign or old-fashioned in the US.",
+            "The same word is also the verb and noun for turning red from embarrassment, which context separates."
           ]
         },
+        "terms": [
+          {
+            "term": "blush",
+            "chinese": "腮红",
+            "ipa": "/blʌʃ/",
+            "originalMeaning": "A pink, peach or red powder, cream or liquid applied to the cheeks to give them color; named after the natural reddening of the face. Uncountable for the makeup, countable for products.",
+            "synonyms": [
+              "blusher",
+              "cheek color",
+              "rouge"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A little blush makes me look less tired on early mornings.",
+              "She swept peach blush across her cheekbones with a big fluffy brush."
+            ],
+            "historicalEvolution": "From Old English 'blyscan', to redden or glow. The noun for a reddening of the face is medieval; Americans adopted 'blush' as the name for cheek makeup in the 20th century, gradually replacing the older French-derived 'rouge'."
+          },
+          {
+            "term": "cream blush",
+            "chinese": "腮红膏",
+            "ipa": "/ˈkrim ˌblʌʃ/",
+            "originalMeaning": "Blush in a soft cream or balm texture, applied with fingers or a sponge for a dewy finish, as opposed to powder blush.",
+            "synonyms": [
+              "blush stick",
+              "liquid blush"
+            ],
+            "antonyms": [
+              "powder blush"
+            ],
+            "examples": [
+              "Cream blush looks more natural on dry skin than powder does.",
+              "I tap cream blush onto my cheeks with my ring finger."
+            ],
+            "historicalEvolution": "A straightforward descriptive compound used in American cosmetics marketing; cream textures returned strongly in the 2010s with the 'no-makeup makeup' trend."
+          },
+          {
+            "term": "at first blush",
+            "chinese": "乍一看；初看起来",
+            "ipa": "/æt ˌfɝst ˈblʌʃ/",
+            "originalMeaning": "When first seen or considered, before closer examination; fixed idiom unrelated to makeup, using an old sense of 'blush' as a glance. Slightly formal.",
+            "synonyms": [
+              "at first glance",
+              "on the face of it",
+              "initially"
+            ],
+            "antonyms": [
+              "on closer inspection",
+              "on reflection"
+            ],
+            "examples": [
+              "At first blush, the offer looked generous, but the fine print told a different story.",
+              "The plan seems simple at first blush, yet it needs three departments to agree."
+            ],
+            "historicalEvolution": "'Blush' once meant a glance or quick look in Middle English; that sense has died out except in this idiom, recorded since the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "blʌʃ",
-          "fastIpa": "blʌʃ",
-          "notes": "只有一个音节；u 读 /ʌ/，sh 读 /ʃ/，别和 brush 混读。"
+          "slowIpa": "/ˈblʌʃ/",
+          "fastIpa": "/blʌʃ/",
+          "carefulSpeakerGuide": "One syllable, BLUSH. Say b and l together with no vowel between them, use the short ʌ of 'cup', and end with a clear 'sh' made with rounded lips.",
+          "fastSpeechFeatures": [
+            "Before a vowel, the sh links forward: 'blush on' sounds like 'blu-shon'.",
+            "The l after b is clear and light, not dark."
+          ],
+          "intonationAndChunking": "Alone: BLUSH↘. In 'PEACH blush' or 'CREAM blush' the descriptive word usually takes the stronger stress; in 'put on some BLUSH↘' the fall lands on BLUSH.",
+          "keyDifference": "Do not insert a vowel between b and l ('buh-lush') and do not add one after sh ('blushee')."
         },
-        "usageNotes": "海报标音方向对，标准美式为 blʌʃ。与《社恐》主题的 blush（脸红）同词不同义：这里是刷在脸颊上的腮红产品。英国也把腮红叫 blusher。"
+        "grammar": {
+          "structure": "Noun, uncountable for the makeup and countable for products",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "blush",
+              "explanation": "As makeup: 'a touch of blush', 'too much blush', no article. Countable for products: 'a new blush', 'drugstore blushes'. Plural 'blushes'. Same spelling is the verb 'blush' (blushed, blushing) meaning to turn red from embarrassment."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman sweeping a large fluffy brush with soft pink powder blush across her cheekbone, a compact in her other hand; warm natural light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/blʌʃ/"
       }
     },
     {
       "id": "10",
       "word": "cleanser",
       "chinese": "洁面乳",
-      "ipa": "ˈklɛnzɚ",
+      "ipa": "/ˈklɛnzɚ/",
       "image": "vocab/cosmetics/10.webp",
       "analysis": {
-        "sense": "A product used to wash the face and remove dirt, oil, and makeup.",
-        "definition": "A facial washing product, usually a gel, foam, or cream, that removes dirt, oil, and makeup without the harshness of regular soap.",
-        "examples": [
-          "She washes her face with a gentle cleanser.",
-          "This cleanser doesn't dry out my skin."
-        ],
-        "forms": [
-          "cleansers"
-        ],
-        "wordFamily": [
-          {
-            "word": "cleanse",
-            "pos": "verb",
-            "chinese": "清洁"
-          },
-          {
-            "word": "clean",
-            "pos": "adjective",
-            "chinese": "干净的"
-          }
-        ],
-        "synonyms": [
-          "face wash"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cleaner"
-        ],
-        "history": "源自 cleanse（清洁）加 -er：专门负责清洁面部的产品，就是洁面乳；与 household cleaner（家用清洁剂）分工不同。",
-        "mnemonic": "cleanse（清洁）+ er：洗脸专用的清洁产品，就是洁面乳。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'cleanser' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "护肤日常词；gentle cleanser、foaming cleanser 按质地和肤质细分。"
-        },
+        "translation": "洁面乳；洗面奶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国护肤货架 cleanser 专指洁面产品。",
+          "explanation": "Yes — 'cleanser' is the standard American skincare word for a face-washing product; in casual speech Americans also say 'face wash'.",
           "evidence": [
-            "美国护肤品类 gentle cleanser",
-            "face wash 是美式同义说法"
+            "US packaging uses 'facial cleanser', 'gentle cleanser', 'foaming cleanser'.",
+            "In everyday talk 'face wash' is equally common and slightly more casual.",
+            "'Double cleansing' (oil cleanser then water-based cleanser) is a familiar term in American skincare media."
           ]
         },
+        "terms": [
+          {
+            "term": "cleanser",
+            "chinese": "洁面乳；洗面奶",
+            "ipa": "/ˈklɛnzɚ/",
+            "originalMeaning": "A gel, foam, cream or oil used to wash the face and remove dirt, oil and makeup more gently than ordinary soap; countable. Also any cleaning agent, as in 'household cleanser'.",
+            "synonyms": [
+              "face wash",
+              "facial cleanser",
+              "facial wash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If your face feels tight after washing, your cleanser is probably too harsh.",
+              "I keep a travel bottle of cleanser in my gym bag."
+            ],
+            "historicalEvolution": "From the verb 'cleanse' (Old English 'clǣnsian', to make clean) plus '-er'. It long meant any cleaning substance; the specific skincare sense became standard with 20th-century cosmetics."
+          },
+          {
+            "term": "oil cleanser",
+            "chinese": "卸妆油；洁颜油",
+            "ipa": "/ˈɔɪl ˌklɛnzɚ/",
+            "originalMeaning": "An oil-based cleanser that dissolves makeup and sunscreen, usually the first step of double cleansing, followed by a water-based cleanser.",
+            "synonyms": [
+              "cleansing oil",
+              "cleansing balm"
+            ],
+            "antonyms": [
+              "water-based cleanser"
+            ],
+            "examples": [
+              "An oil cleanser takes off waterproof mascara without any scrubbing.",
+              "She uses an oil cleanser at night and just water in the morning."
+            ],
+            "historicalEvolution": "Cleansing oils were long popular in Japan and Korea; the term 'oil cleanser' and the 'double cleanse' routine spread in the US with K-beauty in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈklɛn zɚ",
-          "fastIpa": "ˈklɛnzɚ",
-          "notes": "重音在第一音节；e 读短音 /ɛ/，ser 弱读儿化 /zɚ/，s 读浊音 /z/。"
+          "slowIpa": "/ˈklɛn.zɚ/",
+          "fastIpa": "/ˈklɛnzɚ/",
+          "carefulSpeakerGuide": "Two syllables, CLEN-zer, stress on the first. Despite the spelling 'clean', the vowel is short ɛ as in 'bed'. The s is voiced as z, and the ending is the American 'er'.",
+          "fastSpeechFeatures": [
+            "The n and z join closely: /ˈklɛnzɚ/, with no vowel between them.",
+            "The k is aspirated before l, so it begins with a puff of air."
+          ],
+          "intonationAndChunking": "Alone: CLEN↘-ser. In 'a GENtle CLEANser' both carry beats with the stronger on CLEAN; in 'FOAMing cleanser' the stress goes to the modifier.",
+          "keyDifference": "Say 'clen', not 'cleen': the short ɛ vowel and the z sound are the two fixes."
         },
-        "usageNotes": "海报标音方向对，标准美式为 ˈklɛnzɚ。⚠️ cleaner 多指家用清洁剂，洗脸的产品说 cleanser 或 face wash。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cleanser",
+              "explanation": "Plural 'cleansers': 'a gentle cleanser', 'I've tried several cleansers'. Uncountable with quantity words for the substance: 'a pump of cleanser'. Word family: 'cleanse' (verb, /klɛnz/), 'cleansing' (noun and adjective: 'cleansing oil'), 'clean' (with a different vowel)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man at a bathroom sink lathers white foaming cleanser on his face with both hands, water running, unlabeled tube on the counter; medium shot, bright soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈklɛnzɚ/"
       }
     },
     {
       "id": "11",
       "word": "eyeshadow",
       "chinese": "眼影",
-      "ipa": "ˈaɪˌʃædoʊ",
+      "ipa": "/ˈaɪʃæɾoʊ/",
       "image": "vocab/cosmetics/11.webp",
       "analysis": {
-        "sense": "A colored cosmetic applied to the eyelids to add color and depth.",
-        "definition": "A pigmented powder or cream applied to the eyelids and brow bone, sold in palettes of many shades to create looks from natural to dramatic.",
-        "examples": [
-          "She blended brown eyeshadow into the crease.",
-          "That eyeshadow palette has twelve shades."
-        ],
-        "forms": [
-          "eyeshadows"
-        ],
-        "wordFamily": [
-          {
-            "word": "eye",
-            "pos": "noun",
-            "chinese": "眼睛"
-          },
-          {
-            "word": "shadow",
-            "pos": "noun",
-            "chinese": "阴影；影子"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "eye（眼睛）+ shadow（阴影）的复合词：给眼睑打上一层有色『阴影』，让眼睛显得深邃，就是眼影。",
-        "mnemonic": "eye（眼）+ shadow（影）：给眼皮打阴影，就是眼影。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'eyeshadow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；eyeshadow palette（眼影盘）是美国美妆店的核心品类。"
-        },
+        "translation": "眼影",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 eyeshadow 多以 palette 形式出售。",
+          "explanation": "Yes — 'eyeshadow' (also written 'eye shadow') is the standard American word for colored makeup on the eyelids.",
           "evidence": [
-            "美国美妆品类 eyeshadow palette",
-            "blend eyeshadow 是固定搭配"
+            "US stores and brands use both spellings; the one-word form is more common in recent beauty writing.",
+            "Usually sold as an 'eyeshadow palette' or 'single shadow'; in casual talk just 'shadow'.",
+            "Common looks are named with it: 'a smoky eye', 'shimmer shadow', 'matte shadow'."
           ]
         },
+        "terms": [
+          {
+            "term": "eyeshadow",
+            "chinese": "眼影",
+            "ipa": "/ˈaɪˌʃædoʊ/",
+            "originalMeaning": "A colored powder or cream applied to the eyelids and the area under the brow to add color and depth; uncountable for the makeup, countable for shades or products.",
+            "synonyms": [
+              "eye shadow",
+              "shadow",
+              "eye color"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She wore gold eyeshadow to match her dress.",
+              "I only use neutral eyeshadow for work."
+            ],
+            "historicalEvolution": "A compound of 'eye' and 'shadow', because the color darkens the lid like a shadow. Eye paint is ancient, but the English name became common with commercial cosmetics in the early to mid-20th century."
+          },
+          {
+            "term": "eyeshadow palette",
+            "chinese": "眼影盘",
+            "ipa": "/ˈaɪˌʃædoʊ ˈpælət/",
+            "originalMeaning": "A flat case holding several eyeshadow shades side by side, usually with a mirror; the standard way eyeshadow is sold in the US.",
+            "synonyms": [
+              "shadow palette"
+            ],
+            "antonyms": [
+              "single eyeshadow"
+            ],
+            "examples": [
+              "This eyeshadow palette has twelve shades, but I only use three.",
+              "He got his sister a holiday eyeshadow palette from Sephora."
+            ],
+            "historicalEvolution": "'Palette' is French, from Latin 'pala', a spade, and first meant an artist's paint board. Cosmetics brands borrowed it for multi-shade cases, a format that exploded in the US in the 2010s."
+          },
+          {
+            "term": "smoky eye",
+            "chinese": "烟熏妆",
+            "ipa": "/ˌsmoʊki ˈaɪ/",
+            "originalMeaning": "An eye makeup look made by blending dark eyeshadow so it fades softly outward, giving a smoldering, smoky effect.",
+            "synonyms": [
+              "smoky eye makeup",
+              "smoky look"
+            ],
+            "antonyms": [
+              "natural look",
+              "no-makeup look"
+            ],
+            "examples": [
+              "She did a dramatic smoky eye for the gala.",
+              "A smoky eye works better with a pale lip."
+            ],
+            "historicalEvolution": "Smudged dark eye looks were popular in the 1920s and 1960s; the phrase 'smoky eye' became standard beauty-magazine vocabulary from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ ˌʃæ doʊ",
-          "fastIpa": "ˈaɪˌʃædoʊ",
-          "notes": "重音在 eye，shadow 带次重音；sha 读 /ʃæ/，dow 读 /doʊ/。"
+          "slowIpa": "/ˈaɪ.ˌʃæ.doʊ/",
+          "fastIpa": "/ˈaɪʃæɾoʊ/",
+          "carefulSpeakerGuide": "Three syllables, EYE-sha-doh, main stress on EYE, lighter beat on SHA. The SHA vowel is the open æ of 'cat'. The d is light and the ending is the gliding 'oh'.",
+          "fastSpeechFeatures": [
+            "The d between vowels is often flapped: /ˈʃæɾoʊ/, a single quick tap of the tongue rather than a full d.",
+            "The two words blend into one unit with no pause between 'eye' and 'shadow'."
+          ],
+          "intonationAndChunking": "Alone: EYE↘-shadow. In 'GOLD eyeshadow' the color word takes the main stress; in 'an EYEshadow PALette' the stronger beat often falls on PAL.",
+          "keyDifference": "Use the open æ in 'shad-' (not 'shah' or 'sheh') and finish with a gliding 'oh'."
         },
-        "usageNotes": "海报标音把词尾写成 oo，应按美式重标 ˈaɪˌʃædoʊ。眼影盘在美国叫 eyeshadow palette。"
+        "grammar": {
+          "structure": "Noun, uncountable for the makeup and countable for shades or products",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "eyeshadow",
+              "explanation": "Uncountable: 'She wears a lot of eyeshadow', 'a sweep of eyeshadow'. Countable: 'two eyeshadows in the same color family'. Spelled 'eyeshadow' or 'eye shadow'; both are correct in American English. Verbs: 'apply', 'blend', 'pack on'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a makeup artist blending bronze eyeshadow onto a model's closed eyelid with a small brush, an open multi-shade palette held below; soft studio daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaɪʃæɾoʊ/"
       }
     },
     {
       "id": "12",
       "word": "brow pencil",
       "chinese": "眉笔",
-      "ipa": "ˈbraʊ ˌpɛnsəl",
+      "ipa": "/ˈbraʊpɛnsl̩/",
       "image": "vocab/cosmetics/12.webp",
       "analysis": {
-        "sense": "A pencil-shaped cosmetic used to fill in and shape the eyebrows.",
-        "definition": "A slim cosmetic pencil for drawing hair-like strokes through the brows, filling sparse areas and defining their shape; often with a spoolie brush on the other end.",
-        "examples": [
-          "She filled in her brows with a brow pencil.",
-          "This brow pencil matches my hair color."
-        ],
-        "forms": [
-          "brow pencils"
-        ],
-        "wordFamily": [
-          {
-            "word": "brow",
-            "pos": "noun",
-            "chinese": "眉毛；额头"
-          },
-          {
-            "word": "eyebrow",
-            "pos": "noun",
-            "chinese": "眉毛"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "brow（眉）+ pencil（笔）的复合词：形状像铅笔、专画眉毛，就是眉笔；brow 是 eyebrow 的日常简称。",
-        "mnemonic": "brow（眉）+ pencil（笔）：画眉毛的笔，就是眉笔。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'brow pencil' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；美国美妆里 brow 单独就指眉毛，如 brow gel（眉胶）。"
-        },
+        "translation": "眉笔",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 brow pencil 多带螺旋刷头。",
+          "explanation": "Yes — Americans say 'brow pencil' or 'eyebrow pencil'; 'brow pencil' is the usual short form on US beauty shelves.",
           "evidence": [
-            "美国美妆品类 brow pencil",
-            "fill in your brows 是固定搭配"
+            "US brands label the product 'brow pencil' and use 'brows' for eyebrows throughout ('brow gel', 'brow powder').",
+            "'Eyebrow pencil' is slightly more general and equally understood.",
+            "The verb phrase 'fill in your brows' is how Americans describe using it."
           ]
         },
+        "terms": [
+          {
+            "term": "brow pencil",
+            "chinese": "眉笔",
+            "ipa": "/ˈbraʊ ˌpɛnsəl/",
+            "originalMeaning": "A slim cosmetic pencil used to draw hair-like strokes in the eyebrows, filling sparse spots and defining their shape; countable.",
+            "synonyms": [
+              "eyebrow pencil",
+              "brow liner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I use a light brown brow pencil because black looks too harsh on me.",
+              "My brow pencil snapped, so I had to sharpen it down to a stub."
+            ],
+            "historicalEvolution": "'Brow' is Old English 'brū', eyebrow; 'pencil' is from Latin 'penicillus', a small brush. Eyebrow pencils were sold from the early 20th century, and the clipped form 'brow pencil' spread in later beauty marketing."
+          },
+          {
+            "term": "fill in your brows",
+            "chinese": "填补眉毛；画眉",
+            "ipa": "/ˌfɪl ˈɪn jɚ ˈbraʊz/",
+            "originalMeaning": "To use pencil, powder or gel to cover sparse areas in the eyebrows so they look fuller and evenly shaped; everyday beauty phrasing.",
+            "synonyms": [
+              "do your brows",
+              "draw on your brows"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I always fill in my brows even when I'm not wearing any other makeup.",
+              "If you fill in your brows too dark, they'll look drawn on."
+            ],
+            "historicalEvolution": "'Fill in' (to complete an empty space) is long established; applied to eyebrows it became standard in American beauty talk with the full-brow trend of the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbraʊ ˌpɛn səl",
-          "fastIpa": "ˈbraʊ ˌpɛnsəl",
-          "notes": "重音在 brow，pencil 带次重音；brow 读双元音 /braʊ/，cil 弱读 /səl/。"
+          "slowIpa": "/ˈbraʊ | ˈpɛn.səl/",
+          "fastIpa": "/ˈbraʊpɛnsl̩/",
+          "carefulSpeakerGuide": "BROW-pen-cil, main stress on BROW. 'Brow' rhymes with 'cow', not 'grow'. In 'pencil' the first vowel is short ɛ, and the ending is a syllabic dark l with no clear vowel: 'pen-sl'.",
+          "fastSpeechFeatures": [
+            "The final l in 'pencil' is dark and syllabic: /ˈpɛnsl̩/.",
+            "The w-like end of 'brow' glides directly into p without a pause."
+          ],
+          "intonationAndChunking": "As a compound: BROW pencil↘, with stress on BROW. In 'a light BROWN brow pencil' the color can take contrastive stress.",
+          "keyDifference": "Say 'brow' with the 'ow' of 'cow' (not 'bro'), and finish 'pencil' with a dark l rather than a vowel like 'pen-so'."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈbraʊˌpɛnsəl。brow 是 eyebrow 的简称，美妆语境里单独用。"
+        "grammar": {
+          "structure": "Compound noun (countable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "brow pencil",
+              "explanation": "Noun plus noun, stressed on the first part. Plural on the head noun only: 'brow pencils', never 'brows pencil'. 'Brow' here works like an adjective and stays singular even though people have two brows. Takes color modifiers in front: 'a taupe brow pencil'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman drawing short strokes into her eyebrow with a slim brown pencil while looking into a handheld mirror; soft window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbraʊpɛnsl̩/"
       }
     },
     {
       "id": "13",
       "word": "concealer",
       "chinese": "遮瑕膏",
-      "ipa": "kənˈsilɚ",
+      "ipa": "/kənˈsilɚ/",
       "image": "vocab/cosmetics/13.webp",
       "analysis": {
-        "sense": "A thick cosmetic used to cover dark circles, blemishes, and other imperfections.",
-        "definition": "A highly pigmented cream or liquid, thicker than foundation, dabbed onto dark circles, spots, and redness to hide them and even out the skin.",
-        "examples": [
-          "She dabbed concealer under her eyes.",
-          "This concealer covers redness well."
-        ],
-        "forms": [
-          "concealers"
-        ],
-        "wordFamily": [
-          {
-            "word": "conceal",
-            "pos": "verb",
-            "chinese": "隐藏；遮盖"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 conceal（隐藏）加 -er：专门负责把黑眼圈、痘印『藏起来』的产品，就是遮瑕膏。",
-        "mnemonic": "conceal（隐藏）+ er：把瑕疵藏起来的，就是遮瑕膏。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'concealer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；under-eye concealer、color corrector 按用途细分。"
-        },
+        "translation": "遮瑕膏；遮瑕液",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 concealer 是底妆核心品类。",
+          "explanation": "Yes — 'concealer' is the standard American word for thick makeup used to hide dark circles and blemishes.",
           "evidence": [
-            "美国美妆说法 under-eye concealer",
-            "dab on concealer 是固定搭配"
+            "US brands sell 'liquid concealer', 'stick concealer' and 'under-eye concealer'.",
+            "Americans use it as distinct from 'foundation': concealer is spot coverage, foundation covers the whole face.",
+            "'Color corrector' is the related American term for green or peach concealers."
           ]
         },
+        "terms": [
+          {
+            "term": "concealer",
+            "chinese": "遮瑕膏；遮瑕液",
+            "ipa": "/kənˈsilɚ/",
+            "originalMeaning": "A thick, highly pigmented makeup dabbed onto dark circles, spots or redness to hide them; heavier than foundation. Uncountable for the makeup, countable for products.",
+            "synonyms": [
+              "cover-up",
+              "spot concealer",
+              "color corrector"
+            ],
+            "antonyms": [
+              "highlighter"
+            ],
+            "examples": [
+              "After a red-eye flight, I needed a lot of concealer under my eyes.",
+              "She dabbed concealer on the pimple and blended it with her fingertip."
+            ],
+            "historicalEvolution": "From 'conceal' (Latin 'concelare', to hide completely) plus '-er'. Long used of any person or thing that hides; the makeup sense became standard from the mid-20th century."
+          },
+          {
+            "term": "under-eye concealer",
+            "chinese": "眼下遮瑕；黑眼圈遮瑕",
+            "ipa": "/ˌʌndɚˈaɪ kənˈsilɚ/",
+            "originalMeaning": "Concealer designed for the thin skin beneath the eyes, used to hide dark circles and puffiness; usually lighter and creamier than spot concealer.",
+            "synonyms": [
+              "eye concealer",
+              "dark-circle concealer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Under-eye concealer one shade lighter than your skin brightens your face.",
+              "Too much under-eye concealer will crease by lunchtime."
+            ],
+            "historicalEvolution": "A descriptive compound; 'under-eye' as an adjective ('under-eye bags', 'under-eye circles') became common in 20th-century American beauty advertising."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈsi lɚ",
-          "fastIpa": "kənˈsilɚ",
-          "notes": "重音在第二音节；con 弱读 /kən/，ceal 读 /sil/，ler 弱读儿化 /lɚ/。"
+          "slowIpa": "/kən.ˈsi.lɚ/",
+          "fastIpa": "/kənˈsilɚ/",
+          "carefulSpeakerGuide": "Three syllables, con-SEAL-er, stress on SEAL. The first syllable is a weak 'kun'. SEAL has a long tense 'ee' and a dark l, and the ending is the American 'er'.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /kən-/.",
+            "The l between vowels is light but the r-colored ending follows directly: /-lɚ/."
+          ],
+          "intonationAndChunking": "Alone: con-CEAL↘-er. In 'under-EYE conCEALer' the stronger beat is usually on CEAL; in 'a dab of conCEALer' the fall runs through CEAL.",
+          "keyDifference": "Stress the middle syllable and keep the first one weak: 'kun-SEEL-er', not 'KONG-see-la'."
         },
-        "usageNotes": "⚠️ 海报 gloss『速瑕膏』是错字，应订正为『遮瑕膏』。海报标音字形失真，应按美式重标 kənˈsilɚ。"
+        "grammar": {
+          "structure": "Noun, uncountable for the makeup and countable for products",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "concealer",
+              "explanation": "Uncountable: 'a little concealer', 'wear concealer'. Countable: 'a creamy concealer', 'two concealers in different shades'. Verbs: 'dab', 'blend', 'set', 'apply'. Word family: 'conceal' (verb), 'concealment' (noun, formal), 'concealed' (adjective: 'concealed carry')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a tired-looking woman dabbing skin-tone concealer under her eye with a fingertip at a bathroom mirror, a small unlabeled tube in her other hand; soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənˈsilɚ/"
       }
     },
     {
       "id": "14",
       "word": "lip liner",
       "chinese": "唇线笔",
-      "ipa": "ˈlɪp ˌlaɪnɚ",
+      "ipa": "/ˈlɪplaɪnɚ/",
       "image": "vocab/cosmetics/14.webp",
       "analysis": {
-        "sense": "A pencil used to outline the lips before applying lipstick.",
-        "definition": "A firm cosmetic pencil drawn around the edge of the lips to define their shape, prevent lipstick from bleeding, and make color last longer.",
-        "examples": [
-          "She outlined her lips with lip liner.",
-          "Lip liner keeps lipstick from feathering."
-        ],
-        "forms": [
-          "lip liners"
-        ],
-        "wordFamily": [
-          {
-            "word": "lip",
-            "pos": "noun",
-            "chinese": "嘴唇"
-          },
-          {
-            "word": "line",
-            "pos": "verb",
-            "chinese": "勾边；画线"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "eyeliner"
-        ],
-        "history": "lip（唇）+ liner（勾线工具）的复合词：先给嘴唇勾一圈边，再填口红，就是唇线笔的工作顺序。",
-        "mnemonic": "lip（唇）+ liner（勾线）：给嘴唇勾边，就是唇线笔。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'lip liner' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；常与同色系 lipstick 搭配出售。"
-        },
+        "translation": "唇线笔",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 lip liner 与 lipstick 相邻陈列。",
+          "explanation": "Yes — 'lip liner' is the standard American word for the pencil used to outline the lips.",
           "evidence": [
-            "美国美妆搭配 lip liner and lipstick",
-            "outline your lips 是固定搭配"
+            "US stores sell it as 'lip liner' or 'lip pencil'; both are understood.",
+            "Usually written as two words, sometimes 'lipliner'.",
+            "Overlining with lip liner to make lips look fuller is a well-known American beauty trend term."
           ]
         },
+        "terms": [
+          {
+            "term": "lip liner",
+            "chinese": "唇线笔",
+            "ipa": "/ˈlɪp ˌlaɪnɚ/",
+            "originalMeaning": "A firm cosmetic pencil used to draw around the edge of the lips to define their shape and stop lipstick from spreading; uncountable for the makeup, countable for pencils.",
+            "synonyms": [
+              "lip pencil",
+              "lip definer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use a lip liner that matches your lipstick so the edge doesn't show.",
+              "My lip liner stayed on even after my lipstick had faded."
+            ],
+            "historicalEvolution": "A compound of 'lip' and 'liner', formed on the model of 'eyeliner'. Lip pencils were sold from the mid-20th century; heavy dark lip liner was a signature 1990s look."
+          },
+          {
+            "term": "overline your lips",
+            "chinese": "画唇线扩大唇形",
+            "ipa": "/ˌoʊvɚˈlaɪn jɚ ˈlɪps/",
+            "originalMeaning": "To draw lip liner just outside the natural lip line so the lips look fuller; informal beauty term.",
+            "synonyms": [
+              "overdraw your lips"
+            ],
+            "antonyms": [
+              "underline your lips"
+            ],
+            "examples": [
+              "If you overline your lips too much, it looks obvious in daylight.",
+              "She overlines her lips slightly instead of getting fillers."
+            ],
+            "historicalEvolution": "Formed from 'over-' and 'line'; the term became common in the 2010s when social-media makeup tutorials popularized fuller lip looks."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɪp ˌlaɪ nɚ",
-          "fastIpa": "ˈlɪp ˌlaɪnɚ",
-          "notes": "重音在 lip，liner 带次重音；lip 的 i 是短音 /ɪ/，liner 读 /laɪnɚ/。"
+          "slowIpa": "/ˈlɪp | ˌlaɪ.nɚ/",
+          "fastIpa": "/ˈlɪplaɪnɚ/",
+          "carefulSpeakerGuide": "LIP-line-er, main stress on LIP. 'Lip' has the short ɪ of 'sit'. Release the p softly into the l of 'liner', keep l clearly different from n, and end with the American 'er'.",
+          "fastSpeechFeatures": [
+            "The p is unreleased before l: /ˈlɪp̚laɪnɚ/.",
+            "The ending is a single r-colored vowel /ɚ/."
+          ],
+          "intonationAndChunking": "As a compound: LIP liner↘, stress on LIP. In 'a NUDE LIP liner' the color word can take a strong beat as well.",
+          "keyDifference": "Stress LIP, not LINER, and keep the short vowel in 'lip' (not 'leep')."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈlɪpˌlaɪnɚ。唇线笔先勾边、口红后填色，顺序别反。"
+        "grammar": {
+          "structure": "Compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "lip liner",
+              "explanation": "Noun plus noun, stressed on the first part. Plural on the second word: 'lip liners'. Uncountable for the makeup: 'a bit of lip liner'. 'Lip' stays singular as a modifier. Related verb: 'line your lips'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman carefully tracing the edge of her upper lip with a rose-colored pencil, mouth relaxed, hand steadied on her chin; warm natural light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɪplaɪnɚ/"
       }
     },
     {
       "id": "15",
       "word": "powder",
       "chinese": "散粉",
-      "ipa": "ˈpaʊdɚ",
+      "ipa": "/ˈpaʊɾɚ/",
       "image": "vocab/cosmetics/15.webp",
       "analysis": {
-        "sense": "A fine, loose cosmetic powder dusted over makeup to set it and reduce shine.",
-        "definition": "A finely milled loose or pressed powder applied over foundation to set makeup, absorb oil, and give a matte finish; also called setting powder.",
-        "examples": [
-          "She set her makeup with loose powder.",
-          "This powder controls shine all day."
-        ],
-        "forms": [
-          "powders"
-        ],
-        "wordFamily": [
-          {
-            "word": "powdery",
-            "pos": "adjective",
-            "chinese": "粉状的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "power"
-        ],
-        "history": "源自拉丁语 pulvis（灰尘、粉末），经古法语 poudre 进入英语；美妆借用本义，指细到像灰的定妆粉。",
-        "mnemonic": "powder 本义是细粉：扑在妆面上定妆控油，就是散粉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'powder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；loose powder 是散粉，pressed powder 是粉饼，setting powder 是定妆粉总称。"
-        },
+        "translation": "散粉；定妆粉；蜜粉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 powder 指散粉或粉饼类定妆产品。",
+          "explanation": "Yes — Americans say 'powder' for face powder, and specify 'setting powder' or 'translucent powder' when they mean the loose powder that sets makeup.",
           "evidence": [
-            "美国美妆品类 loose powder",
-            "set your makeup with powder 是固定搭配"
+            "US brands sell 'setting powder', 'loose powder', 'pressed powder' and 'translucent powder'.",
+            "Plain 'powder' is clear in makeup context ('powder your face'); otherwise it can mean any fine dust or baby powder.",
+            "'Powder your nose' survives as an old-fashioned euphemism for going to the restroom."
           ]
         },
+        "terms": [
+          {
+            "term": "powder",
+            "chinese": "散粉；定妆粉",
+            "ipa": "/ˈpaʊdɚ/",
+            "originalMeaning": "A fine loose or pressed cosmetic powder dusted over foundation to set makeup, absorb oil and reduce shine; uncountable, countable for products.",
+            "synonyms": [
+              "face powder",
+              "setting powder",
+              "translucent powder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A little powder on my T-zone keeps me from looking shiny in photos.",
+              "She pressed loose powder under her eyes so the concealer wouldn't crease."
+            ],
+            "historicalEvolution": "From Old French 'poudre', from Latin 'pulvis', dust. English used it for any fine dust from the 1200s; cosmetic face powder was common by the 1500s, and the 'setting powder' label is modern."
+          },
+          {
+            "term": "setting powder",
+            "chinese": "定妆粉",
+            "ipa": "/ˈsɛɾɪŋ ˌpaʊdɚ/",
+            "originalMeaning": "Powder applied as the last step to fix liquid and cream makeup in place and keep it from sliding or creasing.",
+            "synonyms": [
+              "finishing powder",
+              "loose powder"
+            ],
+            "antonyms": [
+              "setting spray"
+            ],
+            "examples": [
+              "Don't skip setting powder if your foundation slides off by noon.",
+              "The makeup artist used a big puff to press on setting powder."
+            ],
+            "historicalEvolution": "Uses 'set' in the sense of making something firm and fixed; the label 'setting powder' became standard in American beauty retail in the late 20th century."
+          },
+          {
+            "term": "powder your nose",
+            "chinese": "去补个妆；去洗手间",
+            "ipa": "/ˈpaʊdɚ jɚ ˈnoʊz/",
+            "originalMeaning": "A polite, old-fashioned euphemism for going to the restroom; literally, touching up face powder. Now used mostly jokingly.",
+            "synonyms": [
+              "use the restroom",
+              "freshen up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Excuse me, I'm just going to powder my nose before the next course.",
+              "My grandma still says she needs to powder her nose before we leave."
+            ],
+            "historicalEvolution": "Recorded from the early 20th century, when women discreetly left the table to refresh makeup; the phrase became a genteel cover for using the restroom."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpaʊ dɚ",
-          "fastIpa": "ˈpaʊdɚ",
-          "notes": "重音在第一音节；pow 读双元音 /paʊ/，der 弱读儿化 /dɚ/。"
+          "slowIpa": "/ˈpaʊ.dɚ/",
+          "fastIpa": "/ˈpaʊɾɚ/",
+          "carefulSpeakerGuide": "Two syllables, POW-der, stress on the first. 'Pow' rhymes with 'cow'. The second syllable is the American r-colored 'er'. The d is light and quick.",
+          "fastSpeechFeatures": [
+            "The d between vowels is often flapped: /ˈpaʊɾɚ/, close to a quick 'pow-r'.",
+            "The p is strongly aspirated at the start."
+          ],
+          "intonationAndChunking": "Alone: POW↘-der. In 'SETting powder' the modifier takes the main stress; in 'POWder your NOSE↘' the fall lands on NOSE.",
+          "keyDifference": "End with an American 'er' (not 'da') and keep the 'ow' of 'cow' in the first syllable."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈpaʊdɚ。与《药店》主题的 powder（粉末、药粉）同词不同义：这里专指扑脸定妆的散粉。"
+        "grammar": {
+          "structure": "Noun, uncountable for the substance and countable for products; also a verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "powder",
+              "explanation": "Mass noun: 'a dusting of powder', 'too much powder'. Countable for products: 'a pressed powder', 'two powders'. Also a regular verb: 'powder your face', 'powdered', 'powdering'. Adjective: 'powdery'. Distinguish 'pressed powder' (in a compact) from 'loose powder' (in a jar)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a makeup artist presses a fluffy brush loaded with translucent loose powder onto a bride's forehead, a fine cloud of powder in the light; medium close-up, soft window daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpaʊɾɚ/"
       }
     },
     {
       "id": "16",
       "word": "lip gloss",
       "chinese": "唇彩",
-      "ipa": "ˈlɪp ˌɡlɑs",
+      "ipa": "/ˈlɪpɡlɑs/",
       "image": "vocab/cosmetics/16.webp",
       "analysis": {
-        "sense": "A shiny liquid cosmetic applied to the lips for gloss and light color.",
-        "definition": "A glossy liquid or gel lip product, usually sheer and shiny, applied with a wand to give lips shine and a hint of color without the opacity of lipstick.",
-        "examples": [
-          "She swiped on some lip gloss.",
-          "This lip gloss isn't sticky."
-        ],
-        "forms": [
-          "lip glosses"
-        ],
-        "wordFamily": [
-          {
-            "word": "lip",
-            "pos": "noun",
-            "chinese": "嘴唇"
-          },
-          {
-            "word": "gloss",
-            "pos": "noun",
-            "chinese": "光泽"
-          },
-          {
-            "word": "glossy",
-            "pos": "adjective",
-            "chinese": "有光泽的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "lipstick"
-        ],
-        "history": "lip（唇）+ gloss（光泽）的复合词：不追求遮盖力、专给嘴唇加一层光泽，就是唇彩与口红的分工。",
-        "mnemonic": "lip（唇）+ gloss（光泽）：给嘴唇加光泽的，就是唇彩。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'lip gloss' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；clear lip gloss、tinted lip gloss 按颜色细分。"
-        },
+        "translation": "唇彩；唇蜜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 lip gloss 多为刷头管装。",
+          "explanation": "Yes — 'lip gloss' is the standard American word for shiny, usually sheer lip makeup, often applied with a wand.",
           "evidence": [
-            "美国美妆品类 tinted lip gloss",
-            "swipe on lip gloss 是固定搭配"
+            "US beauty retailers use 'lip gloss' as a category; casual speech often shortens it to 'gloss'.",
+            "Americans contrast it with 'lipstick' (more opaque) and 'lip balm' (for moisture, little or no color).",
+            "Strongly associated with the late 1990s and 2000s, and back in fashion with newer 'lip oil' products."
           ]
         },
+        "terms": [
+          {
+            "term": "lip gloss",
+            "chinese": "唇彩；唇蜜",
+            "ipa": "/ˈlɪp ˌɡlɑs/",
+            "originalMeaning": "A shiny liquid or gel cosmetic for the lips, usually sheer, applied with a wand or from a tube to add shine and a little color; uncountable, countable for products.",
+            "synonyms": [
+              "gloss",
+              "lip shine",
+              "lip oil"
+            ],
+            "antonyms": [
+              "matte lipstick"
+            ],
+            "examples": [
+              "My hair kept sticking to my lip gloss in the wind.",
+              "She keeps a tube of clear lip gloss in every jacket pocket."
+            ],
+            "historicalEvolution": "'Gloss' (a shine on a surface) is of uncertain, probably Scandinavian origin. Glossy lip products were introduced for film in the 1930s, and 'lip gloss' became an everyday retail term in the US by the 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɪp ˌɡlɑs",
-          "fastIpa": "ˈlɪp ˌɡlɑs",
-          "notes": "重音在 lip，gloss 带次重音；gloss 的 o 读 /ɑ/ 张大嘴，词尾 s 是清音。"
+          "slowIpa": "/ˈlɪp | ˌɡlɑs/",
+          "fastIpa": "/ˈlɪpɡlɑs/",
+          "carefulSpeakerGuide": "LIP-gloss, main stress on LIP. Say g and l together with no vowel between them. In General American 'gloss' has the open ɑ of 'father' (some speakers use ɔ), not a rounded British o. End with a clear s.",
+          "fastSpeechFeatures": [
+            "The p is unreleased before g: /ˈlɪp̚ɡlɑs/.",
+            "With a following vowel the s links: 'lip gloss on' sounds like 'lip-glah-son'."
+          ],
+          "intonationAndChunking": "As a compound: LIP gloss↘, stress on LIP. In 'CLEAR lip gloss' the modifier can take an equal or stronger beat.",
+          "keyDifference": "No extra vowel between g and l ('ge-loss') and keep 'lip' short."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈlɪpˌɡlɑs。唇彩重光泽、口红重遮盖，选购时别混。"
+        "grammar": {
+          "structure": "Compound noun, uncountable for the substance and countable for products",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "lip gloss",
+              "explanation": "Noun plus noun, stress on the first word. Uncountable: 'a swipe of lip gloss', 'wearing lip gloss'. Countable: 'lip glosses' (plural on the second word). Verbs: 'put on', 'apply', 'swipe on'. 'Gloss' is also a verb: 'glossed lips'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a teenage girl applying clear shiny lip gloss with a doe-foot wand in a car's sun-visor mirror, light catching the shine on her lips; warm afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɪpɡlɑs/"
       }
     },
     {
       "id": "17",
       "word": "highlighter",
       "chinese": "高光",
-      "ipa": "ˈhaɪˌlaɪtɚ",
+      "ipa": "/ˈhaɪlaɪɾɚ/",
       "image": "vocab/cosmetics/17.webp",
       "analysis": {
-        "sense": "A shimmery cosmetic applied to the high points of the face to catch the light.",
-        "definition": "A light-reflecting powder, cream, or liquid dabbed on cheekbones, brow bones, and the bridge of the nose to create a glowing, lifted effect.",
-        "examples": [
-          "She swept highlighter over her cheekbones.",
-          "This highlighter gives a natural glow."
-        ],
-        "forms": [
-          "highlighters"
-        ],
-        "wordFamily": [
-          {
-            "word": "highlight",
-            "pos": "verb",
-            "chinese": "强调；突出"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 highlight（突出、打亮）加 -er：荧光笔把文字打亮，高光粉把脸颊高点打亮，同一个画面。",
-        "mnemonic": "highlighter 原是荧光笔：把脸颊高点打亮，就是高光。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'highlighter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；powder highlighter、liquid highlighter 按质地细分。"
-        },
+        "translation": "高光；提亮粉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 highlighter 是面部彩妆核心品类。",
+          "explanation": "Yes — in makeup context Americans call this product 'highlighter'; the same word also means a fluorescent marker pen.",
           "evidence": [
-            "美国美妆品类 liquid highlighter",
-            "glow 是高光妆效的固定说法"
+            "US brands sell 'powder highlighter', 'liquid highlighter' and 'highlighter sticks'.",
+            "In everyday American speech outside beauty, 'highlighter' most often means a yellow marker for text.",
+            "Beauty speakers often pair it with contour: 'contour and highlight'."
           ]
         },
+        "terms": [
+          {
+            "term": "highlighter",
+            "chinese": "高光；提亮粉",
+            "ipa": "/ˈhaɪˌlaɪɾɚ/",
+            "originalMeaning": "A shimmery, light-reflecting powder, cream or liquid applied to cheekbones, brow bones and the nose bridge to make those areas catch light; uncountable, countable for products.",
+            "synonyms": [
+              "illuminator",
+              "strobe cream",
+              "shimmer"
+            ],
+            "antonyms": [
+              "contour",
+              "bronzer"
+            ],
+            "examples": [
+              "Her highlighter was so bright it practically glowed in the flash photos.",
+              "I dab a little highlighter on my cheekbones for evenings out."
+            ],
+            "historicalEvolution": "From 'highlight' (the brightest part of a picture, from painting and photography) plus '-er'. The marker-pen sense appeared in the 1960s; the makeup sense grew with stage and then mainstream cosmetics in the late 20th century."
+          },
+          {
+            "term": "contour and highlight",
+            "chinese": "修容和打高光",
+            "ipa": "/ˈkɑnˌtʊr ən ˈhaɪˌlaɪt/",
+            "originalMeaning": "To shade some areas of the face darker and brighten others with lighter products, shaping the face through light and shadow.",
+            "synonyms": [
+              "sculpt",
+              "shape the face"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She learned to contour and highlight from YouTube tutorials.",
+              "You don't need to contour and highlight for a casual coffee date."
+            ],
+            "historicalEvolution": "Stage and film makeup artists used light and shadow for decades; the pairing became mass vocabulary in the 2010s through celebrity makeup and social media."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhaɪ ˌlaɪ tɚ",
-          "fastIpa": "ˈhaɪˌlaɪtɚ",
-          "notes": "重音在第一音节，light 带次重音；两个双元音都是 /aɪ/，词尾弱读儿化 /tɚ/。"
+          "slowIpa": "/ˈhaɪ.ˌlaɪ.tɚ/",
+          "fastIpa": "/ˈhaɪlaɪɾɚ/",
+          "carefulSpeakerGuide": "Three syllables, HIGH-ligh-ter, main stress on HIGH. Both main vowels are 'eye'. The 'gh' is silent. Keep l clear, and end with the American 'er'.",
+          "fastSpeechFeatures": [
+            "The t between the vowel and 'er' is flapped: /ˈhaɪlaɪɾɚ/, sounding like 'HIGH-lie-der'.",
+            "The h at the start is a light breath, not a rough throat sound."
+          ],
+          "intonationAndChunking": "Alone: HIGH↘-lighter. In 'LIQuid HIGHlighter' the strongest beat is on HIGH; in 'conTOUR and HIGHlight' both verbs get stress.",
+          "keyDifference": "Flap the t ('lie-der') and make the h a soft breath; a hard 'hai-lai-te' sounds foreign."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈhaɪˌlaɪtɚ。highlighter 还指荧光笔，靠语境区分。"
+        "grammar": {
+          "structure": "Noun, uncountable for the makeup and countable for products",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "highlighter",
+              "explanation": "Uncountable: 'a touch of highlighter', 'too much highlighter'. Countable: 'a champagne highlighter', 'two highlighters'. Related verb: 'highlight your cheekbones'. Same word is a countable noun for a marker pen ('a yellow highlighter'), so context decides."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's face in three-quarter profile as a fan brush sweeps shimmering champagne highlighter along her cheekbone, light catching the glow; warm side lighting, dark background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaɪlaɪɾɚ/"
       }
     },
     {
       "id": "18",
       "word": "nail polish",
       "chinese": "指甲油",
-      "ipa": "ˈneɪl ˌpɑlɪʃ",
+      "ipa": "/ˈneɪlpɑlɪʃ/",
       "image": "vocab/cosmetics/18.webp",
       "analysis": {
-        "sense": "A colored liquid painted on the nails to decorate and protect them.",
-        "definition": "A lacquer-like cosmetic brushed onto fingernails or toenails in countless colors and finishes, from glossy red to matte nude, often with base and top coats.",
-        "examples": [
-          "She painted her nails with red nail polish.",
-          "This nail polish dries fast."
-        ],
-        "forms": [
-          "nail polishes"
-        ],
-        "wordFamily": [
-          {
-            "word": "nail",
-            "pos": "noun",
-            "chinese": "指甲；钉子"
-          },
-          {
-            "word": "polish",
-            "pos": "verb",
-            "chinese": "抛光；擦亮"
-          }
-        ],
-        "synonyms": [
-          "nail lacquer"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "nail（指甲）+ polish（抛光）的复合词：给指甲上一层有色光泽，如同给表面抛光，就是指甲油。",
-        "mnemonic": "nail（指甲）+ polish（抛光）：给指甲抛光上色，就是指甲油。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'nail polish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；gel polish 是凝胶甲油，top coat 是亮油封层。"
-        },
+        "translation": "指甲油",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，美国以 nail polish 为主；英国也常说 nail varnish。",
+          "status": "american",
+          "explanation": "Yes — 'nail polish' is the everyday American word; British English often says 'nail varnish'.",
           "evidence": [
-            "美国美甲品类 gel nail polish",
-            "paint your nails 是固定搭配"
+            "US salons, drugstores and brands use 'nail polish'; 'nail varnish' sounds British to Americans.",
+            "Americans also say 'nail lacquer' in more upscale branding, and 'gel polish' for gel manicures.",
+            "'Polish' alone is common in salon talk: 'pick a polish', 'chipped polish'."
           ]
         },
+        "terms": [
+          {
+            "term": "nail polish",
+            "chinese": "指甲油",
+            "ipa": "/ˈneɪl ˌpɑlɪʃ/",
+            "originalMeaning": "A colored or clear lacquer brushed onto fingernails or toenails to decorate and protect them; uncountable, countable for bottles or colors.",
+            "synonyms": [
+              "polish",
+              "nail lacquer",
+              "nail varnish"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I chipped my nail polish opening a can of soda.",
+              "She picked a dark red nail polish for her holiday manicure."
+            ],
+            "historicalEvolution": "'Polish' (from Old French 'polir', Latin 'polire', to make smooth) meant a shine-giving substance by the 1700s. Modern nail lacquer was developed from car-paint technology in the 1920s, and 'nail polish' became the American name."
+          },
+          {
+            "term": "nail polish remover",
+            "chinese": "洗甲水",
+            "ipa": "/ˈneɪl ˌpɑlɪʃ rɪˈmuvɚ/",
+            "originalMeaning": "A solvent, often containing acetone, used to dissolve and wipe off nail polish.",
+            "synonyms": [
+              "polish remover",
+              "acetone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The whole apartment smelled like nail polish remover.",
+              "Do you have any nail polish remover and cotton balls?"
+            ],
+            "historicalEvolution": "A descriptive compound that appeared alongside modern lacquer polish in the early 20th century."
+          },
+          {
+            "term": "chipped nail polish",
+            "chinese": "剥落的指甲油",
+            "ipa": "/ˈtʃɪpt ˈneɪl ˌpɑlɪʃ/",
+            "originalMeaning": "Nail polish that has cracked or flaked off in small pieces at the edges; common collocation describing a neglected manicure.",
+            "synonyms": [
+              "peeling polish",
+              "flaking polish"
+            ],
+            "antonyms": [
+              "a fresh manicure"
+            ],
+            "examples": [
+              "I can't go to the interview with chipped nail polish.",
+              "Chipped nail polish looks worse than no polish at all."
+            ],
+            "historicalEvolution": "'Chip' (to break off small pieces) is Middle English; the pairing became a standard way to describe worn polish once nail lacquer spread in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈneɪl ˌpɑ lɪʃ",
-          "fastIpa": "ˈneɪl ˌpɑlɪʃ",
-          "notes": "重音在 nail，polish 带次重音；nail 读 /neɪl/，polish 的 o 读 /ɑ/。"
+          "slowIpa": "/ˈneɪl | ˌpɑ.lɪʃ/",
+          "fastIpa": "/ˈneɪlpɑlɪʃ/",
+          "carefulSpeakerGuide": "NAIL-pol-ish, main stress on NAIL. 'Nail' has the diphthong 'ay' and ends in a dark l. In 'polish' the first vowel is the open ɑ of 'father', and the ending is a short 'ish'. Do not confuse with 'Polish' (from Poland), which has 'oh'.",
+          "fastSpeechFeatures": [
+            "Dark l at the end of 'nail' runs straight into p: /ˈneɪɫpɑlɪʃ/.",
+            "With a following vowel, sh links forward: 'polish on' sounds like 'pah-li-shon'."
+          ],
+          "intonationAndChunking": "As a compound: NAIL polish↘, stress on NAIL. In 'NAIL polish reMOVer' the main beats fall on NAIL and MOV.",
+          "keyDifference": "Say 'PAH-lish' with the ɑ of 'father', not 'POH-lish', and finish 'nail' with a real dark l."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈneɪlˌpɑlɪʃ。英国也把指甲油叫 nail varnish，美国以 nail polish 为主。"
+        "grammar": {
+          "structure": "Compound noun, uncountable for the substance and countable for bottles or colors",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "nail polish",
+              "explanation": "Noun plus noun, stressed on the first word. Uncountable: 'two coats of nail polish', 'wearing nail polish'. Countable: 'a drawer full of nail polishes'. Verbs: 'paint', 'put on', 'apply', 'take off', 'chip'. 'Polish' is also a verb: 'polish your nails' or 'paint your nails'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a manicurist brushing glossy red nail polish onto a client's fingernail at a salon table, small unlabeled bottles in the background; bright soft overhead light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈneɪlpɑlɪʃ/"
       }
     },
     {
       "id": "19",
       "word": "primer",
       "chinese": "妆前乳",
-      "ipa": "ˈpraɪmɚ",
+      "ipa": "/ˈpraɪmɚ/",
       "image": "vocab/cosmetics/19.webp",
       "analysis": {
-        "sense": "A base product applied before foundation to smooth the skin and help makeup last longer.",
-        "definition": "A preparatory layer smoothed over moisturizer and under foundation to blur pores, control oil, and extend makeup wear; the makeup sense of a word that also means a first coat of paint.",
-        "examples": [
-          "She applies primer before foundation.",
-          "This primer blurs pores."
-        ],
-        "forms": [
-          "primers"
-        ],
-        "wordFamily": [
-          {
-            "word": "prime",
-            "pos": "verb",
-            "chinese": "使做好准备；打底"
-          },
-          {
-            "word": "primary",
-            "pos": "adjective",
-            "chinese": "首要的；初级的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "primary"
-        ],
-        "history": "源自拉丁语 primus（第一）：油漆的第一层底漆叫 primer，美妆借用同一逻辑——妆面的第一层打底，就是妆前乳。",
-        "mnemonic": "primer 本义是第一层：妆的第一层打底，就是妆前乳。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'primer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；pore-filling primer、hydrating primer 按功效细分。"
-        },
+        "translation": "妆前乳；隔离霜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆区 primer 是底妆第一步。",
+          "explanation": "Yes — in makeup, Americans call the base layer worn under foundation 'primer' or 'face primer'.",
           "evidence": [
-            "美国美妆说法 primer before foundation",
-            "makeup primer 是固定品类名"
+            "US brands sell 'face primer', 'pore-filling primer', 'eye primer' and 'lip primer'.",
+            "The same word means a first coat of paint, which Americans know from hardware stores.",
+            "In the makeup and paint senses it is pronounced with the 'eye' vowel; the schoolbook sense is often said with a short i."
           ]
         },
+        "terms": [
+          {
+            "term": "primer",
+            "chinese": "妆前乳",
+            "ipa": "/ˈpraɪmɚ/",
+            "originalMeaning": "A cream, gel or lotion smoothed on before foundation to blur pores, control oil and help makeup last longer; extended from a first coat of paint.",
+            "synonyms": [
+              "face primer",
+              "makeup base",
+              "pore filler"
+            ],
+            "antonyms": [
+              "setting spray"
+            ],
+            "examples": [
+              "A good primer keeps my foundation from sliding off in the heat.",
+              "She uses a mattifying primer on her nose and forehead."
+            ],
+            "historicalEvolution": "From the verb 'prime' (to prepare a surface; from Latin 'primus', first) plus '-er'. A primer was a first coat for painting or a charge to fire a gun from the 1600s to 1800s; the makeup sense developed in the late 20th century."
+          },
+          {
+            "term": "eye primer",
+            "chinese": "眼部打底；眼影打底",
+            "ipa": "/ˈaɪ ˌpraɪmɚ/",
+            "originalMeaning": "A primer for the eyelids that keeps eyeshadow from creasing or fading and makes colors look brighter.",
+            "synonyms": [
+              "eyeshadow primer",
+              "eyeshadow base"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Without eye primer, my eyeshadow creases within an hour.",
+              "A dab of eye primer made the shimmer look twice as bright."
+            ],
+            "historicalEvolution": "A descriptive compound that became common in American beauty retail in the 2000s with dedicated eyelid primers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpraɪ mɚ",
-          "fastIpa": "ˈpraɪmɚ",
-          "notes": "重音在第一音节；pri 读双元音 /praɪ/，mer 弱读儿化 /mɚ/。"
+          "slowIpa": "/ˈpraɪ.mɚ/",
+          "fastIpa": "/ˈpraɪmɚ/",
+          "carefulSpeakerGuide": "Two syllables, PRY-mer, stress on PRY. In this sense the vowel is 'eye' (rhymes with 'timer'). Say p and r together with no vowel between them, and end with the American 'er'.",
+          "fastSpeechFeatures": [
+            "The p is aspirated and the r follows immediately, partly devoiced: /pʰɹ̥aɪ-/.",
+            "The ending is a single r-colored vowel: /-mɚ/."
+          ],
+          "intonationAndChunking": "Alone: PRI↘-mer. In 'FACE primer' or 'EYE primer' the modifier takes the main stress; in 'put on PRImer FIRST↘' the fall lands on FIRST.",
+          "keyDifference": "Use the 'eye' vowel (PRY-mer) for makeup and paint; 'PRIM-er' with a short i is the schoolbook sense."
         },
-        "usageNotes": "海报标音字形失真，应按美式重标 ˈpraɪmɚ。primer 还指油漆底漆，读音相同；指入门读物时读 /ˈprɪmɚ/。"
+        "grammar": {
+          "structure": "Noun, uncountable for the substance and countable for products",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "primer",
+              "explanation": "Uncountable: 'a thin layer of primer', 'wear primer under foundation'. Countable: 'a silicone primer', 'two primers'. Related verb 'prime': 'prime your skin', 'prime the walls'. Homograph: a 'primer' is also an introductory textbook, often pronounced /ˈprɪmɚ/ in American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a vanity spreads a clear, silky primer over her forehead with her fingertips before makeup, unlabeled small tube and foundation bottle in front of her; medium close-up, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpraɪmɚ/"
       }
     }
   ]

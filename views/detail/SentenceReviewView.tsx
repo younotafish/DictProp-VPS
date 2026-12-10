@@ -188,17 +188,22 @@ export function SentenceReviewView({
   // A catalog line's lesson offers its favorite bookmark (SentenceActionsRow), whichever sentence catalog
   // the line is from: the line is favorited when its catalog key is among the favorites App read from the
   // library. The favorite acts on the record's data, from which App builds the favorite's draft
-  // (catalogFavorites.ts). A vocab word's record is no sentence's lesson — its card has its own bookmark.
-  const catalogFavoriteKind = catalogPreviewKind === 'real-life' || catalogPreviewKind === 'essay' || catalogPreviewKind === 'rednote'
+  // (catalogFavorites.ts). A themed word opens in this lesson too, and its bookmark toggles the word's notebook
+  // favorite (App's handler tells the two apart by the record's catalog).
+  const catalogFavoriteKind = catalogPreviewKind === 'real-life' || catalogPreviewKind === 'essay' ||
+    catalogPreviewKind === 'rednote' || catalogPreviewKind === 'vocab'
     ? catalogPreviewKind
+    : undefined;
+  const deletableCatalogKind = catalogFavoriteKind === 'rednote' || catalogFavoriteKind === 'vocab'
+    ? catalogFavoriteKind
     : undefined;
   const catalogSentenceData = catalogFavoriteKind
     ? (currentSentence?.data as SentenceData | undefined)
     : undefined;
   const catalogFavorite = !!catalogSentenceData?.catalogSentenceId && !!catalogFavoriteKind &&
     !!catalogFavoriteIds?.has(catalogFavoriteKey(catalogFavoriteKind, catalogSentenceData.catalogSentenceId));
-  // A RedNote line's lesson also offers its Delete (SentenceActionsRow): the line goes out of the learner's
-  // scenes under the library's undo offer; a favorite saved from it stays, as the learner's own sentence. The
+  // A RedNote line's or themed word's lesson also offers its Delete (SentenceActionsRow): the line goes out of the
+  // learner's scenes (or the word out of its theme) under the library's undo offer; a favorite saved from it stays, as the learner's own sentence. The
   // plan is the line's own progress record flagged (services/catalogDeletions.ts's model). The record is the run's sentence item, never `currentItem`: that is the sentence's
   // source word card, and writing it under the record's id would turn the record into a word card, losing
   // its schedule and hiding nothing. The destructive guard is the delete's own (useSentenceActions guards
@@ -213,8 +218,8 @@ export function SentenceReviewView({
       ? savedSentenceItemsRef.current.find(item => item.data.id === snapshot.data.id && !item.isDeleted) ?? snapshot
       : null;
     const recordData = record?.data as SentenceData | undefined;
-    if (catalogFavoriteKind !== 'rednote' || !record || record.type !== 'sentence' || !onCommitItemChanges) return;
-    if (recordData?.catalogKind !== 'rednote' || !recordData.catalogSentenceId) return;
+    if (!deletableCatalogKind || !record || record.type !== 'sentence' || !onCommitItemChanges) return;
+    if (recordData?.catalogKind !== deletableCatalogKind || !recordData.catalogSentenceId) return;
     if (!acceptDestructive(lastCatalogDeleteAtRef, performance.now())) return;
     onCommitItemChanges({
       upserts: [{
@@ -736,9 +741,10 @@ export function SentenceReviewView({
               onToggleCatalogFavorite={catalogSentenceData && onToggleCatalogFavorite
                 ? () => onToggleCatalogFavorite(catalogSentenceData)
                 : undefined}
-              onDeleteCatalogLine={catalogFavoriteKind === 'rednote' && catalogSentenceData && onCommitItemChanges
+              onDeleteCatalogLine={deletableCatalogKind && catalogSentenceData && onCommitItemChanges
                 ? handleDeleteCatalogLine
                 : undefined}
+              catalogLineNoun={deletableCatalogKind === 'vocab' ? 'word' : 'line'}
             />
           </div>
         </div>

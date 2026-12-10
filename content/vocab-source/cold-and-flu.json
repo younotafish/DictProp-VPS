@@ -10,1172 +10,1646 @@
   "words": [
     {
       "analysis": {
+        "translation": "康复；痊愈",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'recovery' is the everyday American word for getting well again, used by doctors, news reports and get-well cards alike.",
           "evidence": [
-            "美国慰问卡固定句 Wishing you a speedy recovery",
-            "医院里的 recovery room（术后恢复室）"
-          ],
-          "explanation": "美英通用；美国医疗与保险语境里 recovery 是标准词（recovery room 恢复室）。",
-          "status": "shared"
+            "Get-well cards and texts say 'Wishing you a speedy recovery'.",
+            "Hospitals use 'recovery room' and 'recovery time' for the period after surgery.",
+            "Same meaning and frequency in British English."
+          ]
         },
-        "antonyms": [
-          "relapse",
-          "decline",
-          "worsening"
-        ],
-        "confusables": [
-          "discovery"
-        ],
-        "definition": "The return to normal health after being sick or hurt, or the return of something to a normal or stronger state, such as an economy or a lost item.",
-        "examples": [
-          "She made a full recovery from the flu in about a week.",
-          "Rest and fluids are the best path to a quick recovery."
-        ],
-        "forms": [
-          "recoveries"
-        ],
-        "history": "源自拉丁语 recuperare（重新得到、收复），由 re-（重新）加 capere（拿、取）构成；本义是『把失去的东西拿回来』，健康义就是把丢掉的健康拿回来，经济复苏义也出自这里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Recovery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "recovery = re-（重新）+ cover 的亲戚『拿回』：把健康重新拿回来，就是康复。",
-        "pronunciation": {
-          "fastIpa": "rɪˈkʌvəri",
-          "notes": "重音在第二音节；开头 re- 读 /rɪ/，不要读成两个 r。",
-          "slowIpa": "rɪ ˈkʌ və ri"
-        },
-        "register": {
-          "explanation": "口语书面通用；祝福病人时美国人常说 Wishing you a speedy recovery，是慰问卡上的标准句。",
-          "level": "中性"
-        },
-        "sense": "The process of getting back to normal health after an illness or injury; also, getting something back or returning to a normal state.",
-        "synonyms": [
-          "healing",
-          "convalescence",
-          "comeback"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [rr'kʌveri] 首音节失真（rr 不是合法拼读），已按标准美式 rɪˈkʌvəri 重标。make a (full/speedy) recovery 是最常用搭配。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "康复；恢复；找回",
-            "pos": "verb",
-            "word": "recover"
+            "term": "recovery",
+            "chinese": "康复；痊愈",
+            "ipa": "/rɪˈkʌvəri/",
+            "originalMeaning": "The process of returning to normal health and strength after an illness, injury or operation.",
+            "synonyms": [
+              "recuperation",
+              "healing",
+              "convalescence"
+            ],
+            "antonyms": [
+              "relapse",
+              "deterioration",
+              "decline"
+            ],
+            "examples": [
+              "Recovery from the flu can take a couple of weeks, so don't rush back to the gym.",
+              "The doctor said her recovery after knee surgery was going better than expected."
+            ],
+            "historicalEvolution": "From Anglo-French 'recoverie', from 'recover', ultimately from Latin 'recuperare' (to get back). It first meant regaining something lost, and from the 1400s also the regaining of health."
           },
           {
-            "chinese": "可恢复的；可找回的",
-            "pos": "adjective",
-            "word": "recoverable"
+            "term": "make a full recovery",
+            "chinese": "完全康复",
+            "ipa": "/ˌmeɪk ə ˌfʊl rɪˈkʌvəri/",
+            "originalMeaning": "To get completely well again after an illness or injury, with no lasting effects.",
+            "synonyms": [
+              "recover fully",
+              "bounce back"
+            ],
+            "antonyms": [
+              "never fully recover"
+            ],
+            "examples": [
+              "The team says the quarterback is expected to make a full recovery.",
+              "She had pneumonia last winter but made a full recovery."
+            ],
+            "historicalEvolution": "A standard English collocation; 'make' is the normal light verb with 'recovery', as in 'make progress'."
+          },
+          {
+            "term": "speedy recovery",
+            "chinese": "早日康复",
+            "ipa": "/ˌspidi rɪˈkʌvəri/",
+            "originalMeaning": "A quick return to health; used almost entirely in the formula 'Wishing you a speedy recovery'.",
+            "synonyms": [
+              "quick recovery",
+              "get well soon"
+            ],
+            "antonyms": [
+              "slow recovery"
+            ],
+            "examples": [
+              "We all signed a card wishing our manager a speedy recovery.",
+              "Sorry to hear about your surgery. Here's to a speedy recovery!"
+            ],
+            "historicalEvolution": "'Speedy' is from 'speed', Old English 'sped' (success, prosperity); the phrase has been a conventional get-well wish since at least the nineteenth century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/rɪ.ˈkʌ.və.ri/",
+          "fastIpa": "/rɪˈkʌvri/",
+          "carefulSpeakerGuide": "ri-KUV-er-ee, stress on the second syllable with the short 'uh' vowel. The first syllable is weak; the v must touch the lower lip.",
+          "fastSpeechFeatures": [
+            "The schwa after v usually disappears, leaving three syllables: /rɪˈkʌvri/.",
+            "In 'speedy recovery' the d of 'speedy' is a flap: 'SPEE-dee'."
+          ],
+          "intonationAndChunking": "Wishing you a SPEEdy reCOVery↘: two stressed beats, with the final fall on COV.",
+          "keyDifference": "Stress the second syllable, re-COV-ery, and use v with the teeth on the lip, not w."
+        },
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "recovery",
+              "explanation": "Uncountable for the process ('Recovery takes time'); countable with an adjective ('a full recovery', 'a slow recovery'). Preposition: 'recovery from the flu'. Verb: recover (from); adjective: 'on the road to recovery'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman wrapped in a blanket sits up on a sofa by a sunny window, smiling as she sips tea, tissues and a thermometer set aside on the table; medium shot, warm morning light suggesting she is feeling better. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪˈkʌvri/"
       },
       "chinese": "康复",
       "id": "01",
       "image": "vocab/cold-and-flu/01.webp",
-      "ipa": "rɪˈkʌvəri",
+      "ipa": "/rɪˈkʌvri/",
       "word": "recovery"
     },
     {
       "analysis": {
+        "translation": "感冒",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'a cold' is the everyday American word for a mild viral illness of the nose and throat; Americans say 'I have a cold' or 'I'm getting a cold' and reserve 'the flu' for something worse.",
           "evidence": [
-            "美国人请病假常说 I'm staying home — I caught a cold",
-            "药店里的 cold medicine（感冒药）是美式货架上的标准分类"
-          ],
-          "explanation": "美英完全通用；catch a cold / have a cold 是两地共同的固定搭配。",
-          "status": "shared"
+            "Pharmacy aisles are labeled 'Cold & Flu', and medicine boxes say 'cold and sinus relief'.",
+            "Countable with 'a': 'I have a cold', never 'I have cold'.",
+            "Same in British English."
+          ]
         },
-        "antonyms": [
-          "flu (more severe)",
-          "hot (temperature sense)"
-        ],
-        "confusables": [
-          "flu"
-        ],
-        "definition": "The common cold: a mild viral infection of the nose and throat. The same word is also the everyday adjective for low temperature and an unfriendly manner.",
-        "examples": [
-          "I caught a cold from my coworker last week.",
-          "She stayed home with a bad cold and drank hot tea all day."
-        ],
-        "forms": [
-          "colds"
-        ],
-        "history": "源自古英语 cald/ceald（冷），是日耳曼语的老词；感冒义来自古代医学观念——受凉会招来这种病，于是『冷』本身就成了这种常见病的名字，catch a cold 字面就是『染上寒气』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Cold' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "cold 既是『冷』也是『感冒』：老观念里感冒是冻出来的，一个词记住两件事。",
-        "pronunciation": {
-          "fastIpa": "koʊld",
-          "notes": "单音节；o 读双元音 /oʊ/，别按海报的 [koold] 读成 /u/。",
-          "slowIpa": "koʊld"
-        },
-        "register": {
-          "explanation": "日常口语核心词；请病假时美国人就说 I have a cold，不需要任何医学术语。",
-          "level": "日常口语"
-        },
-        "sense": "A common mild illness of the nose and throat caused by a virus, with sneezing, a runny nose, and a cough; as an adjective, low in temperature.",
-        "synonyms": [
-          "head cold",
-          "the sniffles",
-          "chill (adjective sense)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [koold] 把 /oʊ/ 写成 oo，已重标。本帖取名词『感冒』义；与 flu 的区别：cold 症状轻、慢慢来，flu 来得猛、常伴高烧和全身酸痛。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "冷的；冷淡的",
-            "pos": "adjective",
-            "word": "cold"
+            "term": "cold",
+            "chinese": "感冒",
+            "ipa": "/koʊld/",
+            "originalMeaning": "A common mild viral infection of the nose and throat, causing a runny or stuffy nose, sneezing, sore throat and cough.",
+            "synonyms": [
+              "common cold",
+              "head cold",
+              "bug"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've had a cold all week and I keep going through boxes of tissues.",
+              "Wash your hands; half the office has a cold right now."
+            ],
+            "historicalEvolution": "From Old English 'cald' (cold). The illness sense, from the 1500s, reflects the old belief that chills and cold weather caused it."
           },
           {
-            "chinese": "冷淡地",
-            "pos": "adverb",
-            "word": "coldly"
+            "term": "catch a cold",
+            "chinese": "得感冒；着凉",
+            "ipa": "/ˌkætʃ ə ˈkoʊld/",
+            "originalMeaning": "To become infected with a cold; the most common verb phrase for getting one.",
+            "synonyms": [
+              "come down with a cold",
+              "pick up a cold"
+            ],
+            "antonyms": [
+              "shake off a cold"
+            ],
+            "examples": [
+              "Put a jacket on or you'll catch a cold.",
+              "I think I caught a cold from my son's daycare."
+            ],
+            "historicalEvolution": "'Catch' has been used of illnesses since the 1500s, as if the disease were something seized from the air or another person."
+          },
+          {
+            "term": "come down with a cold",
+            "chinese": "患上感冒",
+            "ipa": "/ˌkʌm ˈdaʊn wɪð ə ˈkoʊld/",
+            "originalMeaning": "To start showing the symptoms of a cold; used for the first day or two of feeling sick.",
+            "synonyms": [
+              "catch a cold",
+              "be coming down with something"
+            ],
+            "antonyms": [
+              "get over a cold"
+            ],
+            "examples": [
+              "I think I'm coming down with a cold, so I'm going to work from home today.",
+              "She came down with a cold right before her flight."
+            ],
+            "historicalEvolution": "The phrasal verb 'come down with' (fall ill with) is recorded from the early twentieth century and is especially common in American English."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/koʊld/",
+          "fastIpa": "/koʊɫd/",
+          "carefulSpeakerGuide": "One syllable: COLD. Aspirated k, the American 'oh' glide, a dark l and a final d. Don't drop the l ('code') or the d ('coal').",
+          "fastSpeechFeatures": [
+            "The l is dark /ɫ/ before d, so 'cold' can sound like 'cowld'.",
+            "In 'a cold' the article is a weak schwa: 'uh-COLD'."
+          ],
+          "intonationAndChunking": "I have a COLD↘; I'm coming DOWN with a COLD↘ with stress on DOWN and COLD.",
+          "keyDifference": "Keep both the dark l and the final d: 'cold', not 'code' or 'coal'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cold",
+              "explanation": "As the illness it is countable and needs 'a': 'I have a cold', 'two colds this winter'. A common error is 'I have cold' or 'I got cold' (which means 'I felt chilly'). Collocations: catch, have, get over, shake a cold; a bad cold, a head cold, a chest cold."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man with a red nose sits at his kitchen table in a hoodie, blowing his nose into a tissue, a box of tissues and a mug of tea in front of him; medium close-up, soft gray daylight from a window. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/koʊɫd/"
       },
       "chinese": "感冒",
       "id": "02",
       "image": "vocab/cold-and-flu/02.webp",
-      "ipa": "koʊld",
+      "ipa": "/koʊɫd/",
       "word": "cold"
     },
     {
       "analysis": {
+        "translation": "流感",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'the flu' is the everyday American word for influenza; Americans say 'I have the flu' with 'the', get a 'flu shot', and also loosely call any bad bug 'the flu'.",
           "evidence": [
-            "美国药房每年秋季的 flu shot 宣传",
-            "新闻里的 flu season（流感季）"
-          ],
-          "explanation": "美英通用；美国语境里 flu season、flu shot 是每年秋冬的固定说法。",
-          "status": "shared"
+            "Pharmacies post 'Flu shots available' signs every fall; 'influenza' is the formal medical term.",
+            "American usage strongly prefers 'the flu'; British speakers also say 'flu' without the article.",
+            "'Stomach flu' is an American name for stomach viruses that are not influenza at all."
+          ]
         },
-        "antonyms": [
-          "common cold (milder illness)"
-        ],
-        "confusables": [
-          "cold"
-        ],
-        "definition": "Influenza: a contagious viral illness that hits suddenly with fever, chills, muscle aches, and deep tiredness, and can be dangerous for the elderly and very young.",
-        "examples": [
-          "The flu knocked him out for five days.",
-          "She gets a flu shot every fall."
-        ],
-        "forms": [],
-        "history": "influenza 的缩略形。influenza 来自意大利语，本义是『（星象的）影响』——中世纪认为流感是星辰影响造成的；英语在 19 世纪把它缩成 flu，成了日常说法，全称只留在医学文件里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Flu' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "flu 是 influenza 砍掉头尾的短打版：病来得快，词也短得快。",
-        "pronunciation": {
-          "fastIpa": "flu",
-          "notes": "单音节 /flu/；海报的 [flu:] 长音标记在美式口语里不需要拖长。",
-          "slowIpa": "flu"
-        },
-        "register": {
-          "explanation": "日常口语与新闻都用 flu；influenza 只出现在医学与官方文件里。flu shot（流感疫苗）是美国秋季高频词。",
-          "level": "日常口语"
-        },
-        "sense": "A serious viral illness (short for influenza) with high fever, body aches, and exhaustion — much heavier than a common cold.",
-        "synonyms": [
-          "influenza",
-          "grippe (old-fashioned)"
-        ],
-        "usageNotes": "说『得了流感』用 have the flu / come down with the flu，常带 the；说普通感冒则说 a cold。stomach flu 是口语里对肠胃炎的俗称，其实与流感病毒无关。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "流行性感冒（全称）",
-            "pos": "noun",
-            "word": "influenza"
+            "term": "flu",
+            "chinese": "流感",
+            "ipa": "/flu/",
+            "originalMeaning": "Influenza: a contagious viral illness that comes on suddenly with fever, chills, body aches, cough and exhaustion, and is more serious than a cold.",
+            "synonyms": [
+              "influenza"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Half my kid's class is out with the flu this week.",
+              "I thought it was just a cold, but the test came back positive for the flu."
+            ],
+            "historicalEvolution": "Shortened in the 1830s from 'influenza', an Italian word meaning influence, because outbreaks were once blamed on the influence of the stars."
+          },
+          {
+            "term": "flu shot",
+            "chinese": "流感疫苗注射",
+            "ipa": "/ˈflu ˌʃɑt/",
+            "originalMeaning": "A yearly injection of influenza vaccine; the standard American term, used by pharmacies and doctors.",
+            "synonyms": [
+              "flu vaccine",
+              "flu jab"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can get a flu shot at the pharmacy without an appointment.",
+              "My arm was a little sore the day after my flu shot."
+            ],
+            "historicalEvolution": "'Shot' meaning an injection is American slang from the early twentieth century; 'flu shot' became common as yearly flu vaccination spread from the 1940s. British English prefers 'flu jab'."
+          },
+          {
+            "term": "come down with the flu",
+            "chinese": "得了流感",
+            "ipa": "/ˌkʌm ˈdaʊn wɪð ðə ˈflu/",
+            "originalMeaning": "To fall ill with the flu; used when the symptoms are just starting.",
+            "synonyms": [
+              "catch the flu",
+              "get the flu"
+            ],
+            "antonyms": [
+              "get over the flu"
+            ],
+            "examples": [
+              "He came down with the flu the day before Thanksgiving.",
+              "If you come down with the flu, call your doctor about antivirals right away."
+            ],
+            "historicalEvolution": "Combines the early-twentieth-century phrasal verb 'come down with' (fall ill with) with 'the flu'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/flu/",
+          "fastIpa": "/flu/",
+          "carefulSpeakerGuide": "One syllable: FLOO, rhymes with 'blue'. Start with an f made with teeth on lip, then a clear l and a long 'oo'. Don't put a vowel between f and l.",
+          "fastSpeechFeatures": [
+            "In 'the flu' the article is weak /ðə/, so it sounds like 'thuh-FLOO'.",
+            "In 'flu shot' the main stress falls on FLU: /ˈflu ˌʃɑt/."
+          ],
+          "intonationAndChunking": "I have the FLU↘; I got my FLU shot↘ with the stress on FLU.",
+          "keyDifference": "Use 'the' before it in American English ('I have the flu'), and keep the fl cluster tight: FLOO, not 'fu-lu'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (usually with 'the')",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "flu",
+              "explanation": "Uncountable, and in American English usually with 'the': 'I have the flu', 'She's out with the flu'. No plural ('two flus' is wrong; say 'two bouts of flu'). As a modifier: flu shot, flu season, flu symptoms."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pale, exhausted woman lies in bed under heavy blankets with a thermometer in her mouth, a glass of water and pill bottles on the nightstand, curtains half drawn; medium shot, dim gray daylight. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/flu/"
       },
       "chinese": "流感",
       "id": "03",
       "image": "vocab/cold-and-flu/03.webp",
-      "ipa": "flu",
+      "ipa": "/flu/",
       "word": "flu"
     },
     {
       "analysis": {
+        "translation": "发烧；发热",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'fever' is the everyday word; Americans say 'I have a fever' or 'I'm running a fever' and measure it in Fahrenheit, with about 100.4°F as the usual fever line.",
           "evidence": [
-            "美国儿科常说 a fever of 102 (Fahrenheit)",
-            "美式发音 FEE-ver，词尾带明显的 r 音"
-          ],
-          "explanation": "美英同词；区别在体温单位——美国用华氏度报告 fever 的读数。词尾 -er 美式带 r 音 /ɚ/。",
-          "status": "shared"
+            "US doctors and the CDC describe a fever as 100.4°F (38°C) or higher.",
+            "Countable with 'a': 'She has a fever'; British speakers also say 'a temperature' for the same thing.",
+            "Common fixed phrases: run a fever, spike a fever, fever breaks."
+          ]
         },
-        "antonyms": [
-          "normal temperature"
-        ],
-        "confusables": [
-          "feverish"
-        ],
-        "definition": "An abnormally high body temperature, typically a sign that the immune system is fighting off an infection; measured in the US in Fahrenheit, with 98.6°F as normal.",
-        "examples": [
-          "The baby has a fever of 102 degrees.",
-          "His fever broke overnight and he felt much better."
-        ],
-        "forms": [
-          "fevers"
-        ],
-        "history": "源自拉丁语 febris（发烧），经古英语 fefor 进入英语；这个拉丁词根还留在了 February（二月）以外的词里，如 febrile（发热的，医学词）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Fever' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "fever 里的 fev- 和 febrile、February 的 feb- 是远亲：记住『feb/fev = 热』这一串。",
-        "pronunciation": {
-          "fastIpa": "ˈfivɚ",
-          "notes": "重音在第一音节；词尾 -ver 美式读 /vɚ/ 带 r 音，别按海报读成不带 r 的 [ver]。",
-          "slowIpa": "ˈfi vɚ"
-        },
-        "register": {
-          "explanation": "日常口语与医疗场合都用；美国说体温用华氏度，have a fever of 102 就是 102°F（约 38.9°C）。",
-          "level": "日常口语"
-        },
-        "sense": "A body temperature that is higher than normal, usually because the body is fighting an infection.",
-        "synonyms": [
-          "high temperature",
-          "elevated temperature"
-        ],
-        "usageNotes": "⚠️ 海报 IPA ['fi:ver] 是无 r 音的标法，已按美式 ˈfivɚ 重标。常用搭配：have/run a fever（在发烧）、fever broke（退烧了）。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "发烧的；发热的",
-            "pos": "adjective",
-            "word": "feverish"
+            "term": "fever",
+            "chinese": "发烧；发热",
+            "ipa": "/ˈfivɚ/",
+            "originalMeaning": "A body temperature higher than normal, usually a sign that the body is fighting an infection.",
+            "synonyms": [
+              "temperature",
+              "high temperature"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My daughter woke up with a fever, so I kept her home from school.",
+              "Call the doctor if the fever lasts more than three days."
+            ],
+            "historicalEvolution": "From Old English 'fefor', from Latin 'febris'. The figurative sense of intense excitement, as in 'World Cup fever', came later."
           },
           {
-            "chinese": "狂热地；急切地",
-            "pos": "adverb",
-            "word": "feverishly"
+            "term": "run a fever",
+            "chinese": "发烧",
+            "ipa": "/ˌrʌn ə ˈfivɚ/",
+            "originalMeaning": "To have a fever, especially one that continues for a while; common in American speech.",
+            "synonyms": [
+              "have a fever",
+              "have a temperature"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He's been running a fever since last night.",
+              "If your child is running a fever, keep them home for 24 hours after it goes away."
+            ],
+            "historicalEvolution": "'Run' in the sense of 'have or carry' a condition, as in 'run a temperature', is recorded from the late 1800s and is especially frequent in American English."
+          },
+          {
+            "term": "the fever breaks",
+            "chinese": "退烧",
+            "ipa": "/ðə ˈfivɚ ˌbreɪks/",
+            "originalMeaning": "A fever suddenly goes down, often with sweating, marking the turn toward recovery.",
+            "synonyms": [
+              "the fever goes down",
+              "the fever comes down"
+            ],
+            "antonyms": [
+              "the fever spikes"
+            ],
+            "examples": [
+              "Her fever finally broke around 3 a.m., and she slept through till morning.",
+              "Once the fever breaks, you'll feel a lot better."
+            ],
+            "historicalEvolution": "The image of a fever 'breaking' like a wave or a spell dates back centuries in English medical writing and remains the everyday expression."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfi.vɚ/",
+          "fastIpa": "/ˈfivɚ/",
+          "carefulSpeakerGuide": "FEE-ver, stress on the first syllable. Long 'ee', then a real v with teeth on the lower lip, then an r-colored ending.",
+          "fastSpeechFeatures": [
+            "The ending '-ver' is a single r-colored schwa /vɚ/.",
+            "In 'a fever' the article is a weak schwa: 'uh-FEE-ver'."
+          ],
+          "intonationAndChunking": "She's RUNning a FEver↘, with stress on RUN and FE.",
+          "keyDifference": "Use a real v, not w or f, and end with an American r: FEE-ver, not 'fee-wa'."
+        },
+        "grammar": {
+          "structure": "Countable noun (also uncountable in medical writing)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fever",
+              "explanation": "Usually countable with 'a': 'I have a fever', 'a high fever', 'a low-grade fever'. Uncountable in general statements: 'Fever is a common symptom'. Adjective: feverish. Verbs: have, run, spike, bring down, break."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mother sits on the edge of a child's bed holding a digital thermometer and resting the back of her hand on the flushed forehead of her sleepy young son; medium close-up, soft warm bedside lamp light at night. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfivɚ/"
       },
       "chinese": "发烧",
       "id": "04",
       "image": "vocab/cold-and-flu/04.webp",
-      "ipa": "ˈfivɚ",
+      "ipa": "/ˈfivɚ/",
       "word": "fever"
     },
     {
       "analysis": {
+        "translation": "止痛药",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'painkiller' is common in American English, but labels and pharmacists usually say 'pain reliever', and in conversation people often just name the brand, like 'Tylenol' or 'Advil'.",
           "evidence": [
-            "美国药店的 pain relief 货架",
-            "新闻里关于 prescription painkillers（处方止痛药）的报道"
-          ],
-          "explanation": "美英通用；美国人也常说 pain reliever，两词可互换，painkiller 略更口语。",
-          "status": "shared"
+            "US drug boxes say 'pain reliever/fever reducer' rather than 'painkiller'.",
+            "In American news 'painkillers' often refers to prescription opioids, as in 'addicted to painkillers'.",
+            "Americans say 'acetaminophen' for the drug the British call 'paracetamol'."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "pain reliever"
-        ],
-        "definition": "Any drug taken to relieve pain — from over-the-counter tablets for a headache to stronger prescription medicines after surgery.",
-        "examples": [
-          "Take a painkiller if your head still hurts.",
-          "The dentist prescribed a stronger painkiller after the surgery."
-        ],
-        "forms": [
-          "painkillers"
-        ],
-        "history": "复合词：pain（疼痛，源自拉丁语 poena，惩罚）加 killer（杀手）；19 世纪麻醉与镇痛药普及后出现，字面就是『疼痛杀手』——只管杀痛，不管病因。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Painkiller' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "painkiller = pain（痛）+ killer（杀手）：专杀疼痛的药，就是止痛药。",
-        "pronunciation": {
-          "fastIpa": "ˈpeɪnˌkɪlɚ",
-          "notes": "主重音在 pain 上；pain 读 /peɪn/，别按海报的 [peen] 读成 /pin/。",
-          "slowIpa": "ˈpeɪn ˌkɪ lɚ"
-        },
-        "register": {
-          "explanation": "日常口语词；医学正式名是 analgesic。美国药店货架与处方语境里 painkiller 都通用。",
-          "level": "日常口语"
-        },
-        "sense": "A medicine that reduces or stops pain, such as ibuprofen or acetaminophen, without necessarily treating the cause.",
-        "synonyms": [
-          "pain reliever",
-          "analgesic (medical)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA ['peen,kɪler] 把 pain 误标成 peen，已重标。注意：painkiller 只止痛不治病，感冒时它压的是头痛和发烧带来的酸痛。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "疼痛",
-            "pos": "noun",
-            "word": "pain"
-          },
-          {
-            "chinese": "疼痛的",
-            "pos": "adjective",
-            "word": "painful"
-          },
-          {
-            "chinese": "无痛的",
-            "pos": "adjective",
-            "word": "painless"
+            "term": "painkiller",
+            "chinese": "止痛药",
+            "ipa": "/ˈpeɪnˌkɪlɚ/",
+            "originalMeaning": "A medicine that reduces or stops pain, from over-the-counter pills such as ibuprofen to prescription drugs such as opioids.",
+            "synonyms": [
+              "pain reliever",
+              "pain medication",
+              "analgesic"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Take a couple of painkillers and try to get some sleep.",
+              "After the surgery, she tried to stop the prescription painkillers as soon as she could."
+            ],
+            "historicalEvolution": "A compound of 'pain' and 'killer', recorded from the mid-1800s, first in American advertising for patent medicines."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpeɪn.ˌkɪ.lɚ/",
+          "fastIpa": "/ˈpeɪŋkɪlɚ/",
+          "carefulSpeakerGuide": "PAIN-kill-er, main stress on PAIN. 'Pain' has the 'ay' glide; 'kill' has a short 'i' and a clear l; the ending is an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The n of 'pain' assimilates to /ŋ/ before k: 'paing-killer'.",
+            "The '-er' ending is a short /ɚ/."
+          ],
+          "intonationAndChunking": "Take some PAINkillers↘, with the main stress on PAIN.",
+          "keyDifference": "Stress PAIN, not 'killer', and keep the short 'i' in 'kill' (not 'keel')."
+        },
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "painkiller",
+              "explanation": "Countable, often plural: 'a painkiller', 'take two painkillers'. Also spelled 'pain killer' or 'pain-killer'. Verbs: take, be on, prescribe painkillers. Adjective form: 'pain-killing'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photo: a man with a tired face holds two white tablets in his palm and a glass of water at a kitchen counter, an unlabeled pill bottle beside him; soft morning window light, shallow depth of field. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpeɪŋkɪlɚ/"
       },
       "chinese": "止痛药",
       "id": "05",
       "image": "vocab/cold-and-flu/05.webp",
-      "ipa": "ˈpeɪnˌkɪlɚ",
+      "ipa": "/ˈpeɪŋkɪlɚ/",
       "word": "painkiller"
     },
     {
       "analysis": {
+        "translation": "咳嗽",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'cough' is the everyday word for both the action and the symptom in American and British English; Americans also say 'cough drop' for a medicated lozenge.",
           "evidence": [
-            "美国药店的 cough drops / cough syrup",
-            "看诊描述症状的 I have a bad cough"
-          ],
-          "explanation": "美英同词；发音上美式多读 /kɔf/（也有人读 /kɑf/），海报的 [ko:f] 是英式长音标法。",
-          "status": "shared"
+            "Pharmacies stock 'cough syrup', 'cough drops' and 'cough suppressants'.",
+            "Used as both verb ('He's coughing') and noun ('a bad cough').",
+            "Spelling and pronunciation trip learners: it rhymes with 'off'."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "sneeze"
-        ],
-        "definition": "The sudden expulsion of air from the lungs with a sharp sound, as the body clears the throat and airways; as a noun, the sound or the condition of coughing repeatedly.",
-        "examples": [
-          "He coughed all night and barely slept.",
-          "That dry cough has been hanging on for two weeks."
-        ],
-        "forms": [
-          "coughs",
-          "coughed",
-          "coughing"
-        ],
-        "history": "源自中古英语 coughen，是个拟声词，模仿的正是咳嗽时喉咙发出的声音；gh 的拼写保留了下来，发音却简化成了 /f/——英语里 -ough 的多种读法中它读『off』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Cough' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "cough 是拟声词：读出来 /kɔf/ 就像咳了一声；记住 -ough 在这里读 off 的音。",
-        "pronunciation": {
-          "fastIpa": "kɔf",
-          "notes": "单音节；拼写里的 gh 读 /f/，元音是 /ɔ/，别读成 [ko:f] 的长 o。",
-          "slowIpa": "kɔf"
-        },
-        "register": {
-          "explanation": "日常口语核心词，名词动词同形；看医生时描述症状就说 I have a cough。",
-          "level": "日常口语"
-        },
-        "sense": "To force air out of the lungs with a sudden harsh noise; also the act or sound itself, often a symptom of a cold.",
-        "synonyms": [
-          "hack (a smoker's cough)",
-          "tussis (medical)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [ko:f] 为英式标法，已按美式 kɔf 重标。搭配：a dry cough（干咳）、a wet/productive cough（带痰的咳）、cough up phlegm（咳痰）。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "止咳糖；润喉糖",
-            "pos": "noun",
-            "word": "cough drop"
+            "term": "cough",
+            "chinese": "咳嗽",
+            "ipa": "/kɔf/",
+            "originalMeaning": "To push air out of the lungs suddenly with a harsh noise, as the body clears the throat and airways; as a noun, the act, the sound, or the illness of coughing repeatedly.",
+            "synonyms": [
+              "hack",
+              "clear one's throat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've had this dry cough for two weeks and it's keeping me up at night.",
+              "Please cough into your elbow, not your hand."
+            ],
+            "historicalEvolution": "From Middle English 'coughen', probably imitative of the sound and related to Old English 'cohhetan'. The spelling '-ough' kept an older pronunciation while the sound shifted to /f/."
           },
           {
-            "chinese": "止咳糖浆",
-            "pos": "noun",
-            "word": "cough syrup"
+            "term": "cough drop",
+            "chinese": "止咳糖；润喉糖",
+            "ipa": "/ˈkɔf ˌdrɑp/",
+            "originalMeaning": "A small medicated candy dissolved in the mouth to soothe a cough or sore throat; the American term.",
+            "synonyms": [
+              "throat lozenge",
+              "lozenge"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you have a cough drop? My throat is killing me.",
+              "She kept a bag of honey cough drops on her desk all winter."
+            ],
+            "historicalEvolution": "'Drop' for a small candy dates from the 1700s; 'cough drop' has been common in American English since the 1800s. British speakers more often say 'cough sweet'."
+          },
+          {
+            "term": "cough up",
+            "chinese": "咳出；不情愿地交出钱",
+            "ipa": "/ˌkɔf ˈʌp/",
+            "originalMeaning": "Literally, to bring something up from the lungs by coughing; informally, to hand over money or information reluctantly.",
+            "synonyms": [
+              "bring up",
+              "fork over",
+              "pay up"
+            ],
+            "antonyms": [
+              "hold on to"
+            ],
+            "examples": [
+              "If you're coughing up green mucus, you should see a doctor.",
+              "I had to cough up $200 to fix the car."
+            ],
+            "historicalEvolution": "The literal sense is old; the slang sense of handing over money is recorded from the late 1800s, especially in American English."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/kɔf/",
+          "fastIpa": "/kɑf/",
+          "carefulSpeakerGuide": "One syllable: KOFF, rhyming with 'off'. Aspirated k, an open 'aw' vowel, and a final f with teeth on the lower lip. Many Americans use the 'ah' vowel of 'father' here.",
+          "fastSpeechFeatures": [
+            "Speakers with the cot-caught merger say /kɑf/ with the vowel of 'father'.",
+            "In 'cough up' the f links into the vowel: 'kaw-FUP'."
+          ],
+          "intonationAndChunking": "I have a bad COUGH↘; COUGH into your ELbow↘, with stress on COUGH and EL.",
+          "keyDifference": "It ends in f, not 'g' or 'h': KOFF, rhyming with 'off', despite the '-ough' spelling."
+        },
+        "grammar": {
+          "structure": "Regular verb and countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "cough",
+              "explanation": "Intransitive verb: cough, coughs, coughed, coughing. Transitive only with what comes out: 'cough up blood'. As a noun it is countable: 'a cough', 'a dry cough', 'a hacking cough'. 'I have a cough' (the illness) vs 'I coughed' (one act)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a winter coat on a commuter train coughs into the crook of his elbow while nearby passengers glance over; medium shot, cool fluorescent train lighting with gray daylight through the windows. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kɑf/"
       },
       "chinese": "咳嗽",
       "id": "06",
       "image": "vocab/cold-and-flu/06.webp",
-      "ipa": "kɔf",
+      "ipa": "/kɑf/",
       "word": "cough"
     },
     {
       "analysis": {
+        "translation": "抗病毒药",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'antiviral' is the normal term in American medicine and news, both as a noun ('an antiviral') and as an adjective ('antiviral medication'); in conversation people often name the drug, such as Tamiflu or Paxlovid.",
           "evidence": [
-            "美国 CDC 流感指南里的 antiviral treatment",
-            "药房处方 Tamiflu 时的 antiviral 说法"
-          ],
-          "explanation": "美英通用；anti- 在美式里常读 /ænti/（也有人读 /æntaɪ/），两种都在美国通用。",
-          "status": "shared"
+            "The CDC recommends 'antiviral drugs' for flu, best started within two days of symptoms.",
+            "News reports during COVID used 'antivirals' as a plural noun, as in 'antivirals like Paxlovid'.",
+            "Same use in British English."
+          ]
         },
-        "antonyms": [
-          "antibiotic (targets bacteria, not viruses)"
-        ],
-        "confusables": [
-          "antibiotic"
-        ],
-        "definition": "A medicine that stops a virus from multiplying — for flu, drugs like Tamiflu work best when taken within the first two days; also used as an adjective before nouns.",
-        "examples": [
-          "The doctor prescribed an antiviral for her flu.",
-          "Antiviral drugs work best when you start them early."
-        ],
-        "forms": [
-          "antivirals"
-        ],
-        "history": "anti-（反对、抗）加 viral（病毒的）：anti- 来自希腊语 anti（对抗），virus 来自拉丁语『毒液』；20 世纪病毒学成熟后造出的词，字面就是『对抗病毒（的药）』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Antiviral' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "anti（抗）+ virus（病毒）：名字直接写明了它的活儿——抗病毒。",
-        "pronunciation": {
-          "fastIpa": "ˌæntiˈvaɪrəl",
-          "notes": "主重音在 -vi- 上；末尾 -ral 读 /rəl/ 弱化，别按海报的 [ral] 读满。",
-          "slowIpa": "ˌæn ti ˈvaɪ rəl"
-        },
-        "register": {
-          "explanation": "偏医学用词，但新闻和药房语境里普通人也常听到；流感季报道 Tamiflu 时 antiviral 是标配词。",
-          "level": "医学/专业"
-        },
-        "sense": "A drug that fights viruses inside the body; as an adjective, describing something that works against viruses.",
-        "synonyms": [
-          "antiviral drug",
-          "antiviral medication"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [ˌæanti'vaɪral] 首音节多出一个 a、末音节未弱化，已重标。关键区分：antiviral 对病毒，antibiotic 对细菌——普通感冒吃抗生素没用，这是美国医生反复强调的一点。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "病毒",
-            "pos": "noun",
-            "word": "virus"
+            "term": "antiviral",
+            "chinese": "抗病毒药",
+            "ipa": "/ˌæntiˈvaɪrəl/",
+            "originalMeaning": "A drug that stops a virus from multiplying in the body; as an adjective, acting against viruses.",
+            "synonyms": [
+              "antiviral drug",
+              "antiviral medication"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her doctor prescribed an antiviral because she'd tested positive for the flu on day one.",
+              "Antivirals don't cure a cold, but they can shorten the flu by a day or so."
+            ],
+            "historicalEvolution": "Formed in English in the mid-twentieth century from the prefix 'anti-' (against) and 'viral', from 'virus'. Effective antiviral drugs became widely used from the 1980s."
           },
           {
-            "chinese": "病毒的；病毒性的",
-            "pos": "adjective",
-            "word": "viral"
-          },
-          {
-            "chinese": "抗生素（针对细菌）",
-            "pos": "noun",
-            "word": "antibiotic"
+            "term": "antiviral medication",
+            "chinese": "抗病毒药物",
+            "ipa": "/ˌæntiˈvaɪrəl ˌmɛdəˈkeɪʃən/",
+            "originalMeaning": "Prescription medicine that fights a viral infection; the usual phrase in American health advice.",
+            "synonyms": [
+              "antiviral drug",
+              "antiviral"
+            ],
+            "antonyms": [
+              "antibiotic"
+            ],
+            "examples": [
+              "Antiviral medication works best if you start it within 48 hours of your first symptoms.",
+              "Ask your doctor whether antiviral medication is right for you."
+            ],
+            "historicalEvolution": "A common modern medical collocation; 'medication' itself comes from Latin 'medicari' (to heal)."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌæn.ti.ˈvaɪ.rəl/",
+          "fastIpa": "/ˌæntiˈvaɪrəl/",
+          "carefulSpeakerGuide": "an-tee-VY-rul, main stress on VY. Many Americans also say an-tie-VY-rul. The v must use teeth on lip, and 'viral' ends in a weak 'rul' with a dark l.",
+          "fastSpeechFeatures": [
+            "In fast American speech the nt can lose the t: 'an-nee-VY-rul'.",
+            "Some speakers say the prefix as /ˌæntaɪ/ ('an-tie')."
+          ],
+          "intonationAndChunking": "antiVIral↘; in 'an antiviral DRUG' the main stress shifts to DRUG.",
+          "keyDifference": "Stress VY, not the first syllable, and say 'viral' with the 'eye' sound: VY-rul, not 'vee-ral'."
+        },
+        "grammar": {
+          "structure": "Countable noun and adjective",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "antiviral",
+              "explanation": "As a noun it is countable: 'an antiviral', 'antivirals'. As an adjective it comes before the noun: 'antiviral drugs', 'antiviral treatment'. Contrast 'antibiotic', which acts on bacteria, not viruses."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a pharmacy counter, a pharmacist hands a small white prescription bag to a tired-looking customer in a scarf and explains the dosage; medium shot, bright even store lighting with shelves softly blurred behind. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæntiˈvaɪrəl/"
       },
       "chinese": "抗病毒药",
       "id": "07",
       "image": "vocab/cold-and-flu/07.webp",
-      "ipa": "ˌæntiˈvaɪrəl",
+      "ipa": "/ˌæntiˈvaɪrəl/",
       "word": "antiviral"
     },
     {
       "analysis": {
+        "translation": "打喷嚏；喷嚏",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'sneeze' is the everyday word for the verb and the noun; Americans respond to a sneeze with 'Bless you' or 'Gesundheit'.",
           "evidence": [
-            "美国人听到喷嚏说 Bless you",
-            "过敏季广告里的 sneezing and itchy eyes"
-          ],
-          "explanation": "美英通用；打喷嚏后的回应 Bless you 是美国日常礼仪的一部分。",
-          "status": "shared"
+            "Saying 'Bless you' after someone sneezes is a near-universal American habit.",
+            "Allergy medicine boxes list 'sneezing' among symptoms.",
+            "Same use in British English."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "cough"
-        ],
-        "definition": "An involuntary explosive burst of air through the nose and mouth caused by irritation — from a cold, dust, pepper, or allergies.",
-        "examples": [
-          "The pepper made everyone at the table sneeze.",
-          "She sneezed three times in a row during the meeting."
-        ],
-        "forms": [
-          "sneezes",
-          "sneezed",
-          "sneezing"
-        ],
-        "history": "源自古英语 fneosan（打喷嚏），中古时期首字母 f 被误读成 s，成了 sneeze——这是英语史上著名的『抄写员看错字母』事件之一，词形本身就是个美丽的错误。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Sneeze' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "sneeze 的 s 是抄错的 f：记住这个小事故，就再也不会拼错这个词。",
-        "pronunciation": {
-          "fastIpa": "sniz",
-          "notes": "单音节；sn 开头连读要利落，元音 /i/ 短促，别按海报 [sni:z] 拖长。",
-          "slowIpa": "sniz"
-        },
-        "register": {
-          "explanation": "日常口语词；别人打喷嚏时美国人说 Bless you!，这是最常见的社交回应。",
-          "level": "日常口语"
-        },
-        "sense": "To suddenly blow air out of the nose and mouth in a way you cannot control, usually because of a cold or allergies; also the act itself.",
-        "synonyms": [
-          "atishoo (British, playful)"
-        ],
-        "usageNotes": "sneeze 名词动词同形；连续打喷嚏说 sneeze three times in a row。注意和 cough 分工：sneeze 走鼻子，cough 走喉咙和肺。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "老想打喷嚏的",
-            "pos": "adjective",
-            "word": "sneezy"
+            "term": "sneeze",
+            "chinese": "打喷嚏；喷嚏",
+            "ipa": "/sniz/",
+            "originalMeaning": "To suddenly and uncontrollably force air out through the nose and mouth because something irritates the nose; as a noun, one such burst.",
+            "synonyms": [
+              "achoo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Dust makes me sneeze every time I clean the closet.",
+              "He let out a huge sneeze in the middle of the meeting."
+            ],
+            "historicalEvolution": "From Middle English 'snesen', probably a misreading of earlier 'fnesen' (to snort), with 'sn-' reinforced by words like 'snore' and 'snout'."
+          },
+          {
+            "term": "nothing to sneeze at",
+            "chinese": "不可小觑",
+            "ipa": "/ˈnʌθɪŋ tə ˈsniz æt/",
+            "originalMeaning": "Worth taking seriously; not small or trivial, used especially of amounts of money or achievements.",
+            "synonyms": [
+              "not to be sneezed at",
+              "not bad at all",
+              "significant"
+            ],
+            "antonyms": [
+              "peanuts",
+              "chump change"
+            ],
+            "examples": [
+              "A 10% raise is nothing to sneeze at.",
+              "Second place out of 300 runners is nothing to sneeze at."
+            ],
+            "historicalEvolution": "From 'sneeze at' meaning to dismiss with contempt, recorded from the early 1800s; the 'nothing to' form is common in American English."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/sniz/",
+          "fastIpa": "/sniz/",
+          "carefulSpeakerGuide": "One syllable: SNEEZE. Start with 'sn' together, no vowel before the s; long 'ee'; end with a buzzing z, not s.",
+          "fastSpeechFeatures": [
+            "The final z is voiced; the vowel before it is lengthened slightly.",
+            "In 'sneezing' the z continues into the -ing: /ˈsnizɪŋ/."
+          ],
+          "intonationAndChunking": "It's nothing to SNEEZE at↘ with the main stress on SNEEZE and 'at' unstressed.",
+          "keyDifference": "End with a voiced z: 'sneeze' rhymes with 'please', not 'niece'."
+        },
+        "grammar": {
+          "structure": "Regular verb and countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "sneeze",
+              "explanation": "Intransitive: sneeze, sneezes, sneezed, sneezing. Countable noun: 'a sneeze', 'a fit of sneezes'. Patterns: 'make someone sneeze', 'sneeze into a tissue', 'sneeze at something' (dismiss it, usually negative)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a sunny spring park scrunches her face and sneezes into a tissue, flowering trees around her with pollen drifting in the light; medium close-up, bright natural sunlight. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sniz/"
       },
       "chinese": "打喷嚏",
       "id": "08",
       "image": "vocab/cold-and-flu/08.webp",
-      "ipa": "sniz",
+      "ipa": "/sniz/",
       "word": "sneeze"
     },
     {
       "analysis": {
+        "translation": "糖浆；止咳糖浆",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'syrup' is the standard word; in a cold-and-flu context Americans almost always say 'cough syrup', and otherwise 'syrup' most often means pancake or maple syrup.",
           "evidence": [
-            "美国早餐的 maple syrup",
-            "药店货架上的 cough syrup"
-          ],
-          "explanation": "美英同词；美式发音以 /ˈsɪrəp/ 为主（也有人读 /ˈsɝəp/），拼写 syrup 两地相同。",
-          "status": "shared"
+            "Drugstores sell 'cough syrup' and children's medicine as 'liquid' or 'syrup'.",
+            "At breakfast 'syrup' on its own means pancake or maple syrup.",
+            "Americans also say 'cough medicine' for the same product."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "molasses"
-        ],
-        "definition": "A thick sweet liquid made from sugar — poured on pancakes as maple syrup, or used as the base of liquid medicines like cough syrup.",
-        "examples": [
-          "Take two teaspoons of cough syrup before bed.",
-          "He poured maple syrup all over his pancakes."
-        ],
-        "forms": [
-          "syrups"
-        ],
-        "history": "源自阿拉伯语 sharab（饮料、糖浆），经拉丁语 sirupus 和古法语进入英语；词源本身就是『甜饮料』——从中东的甜饮到美式煎饼的枫糖浆，再到药水基底，一条甜味线串下来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Syrup' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "syrup 的祖先是阿拉伯语的『甜饮料』：凡是黏稠香甜的液体，都归它管。",
-        "pronunciation": {
-          "fastIpa": "ˈsɪrəp",
-          "notes": "重音在第一音节；syr- 读 /sɪr/，别按海报的 ['sirep] 读成『赛雷普』。",
-          "slowIpa": "ˈsɪ rəp"
-        },
-        "register": {
-          "explanation": "日常口语词；在本帖感冒语境里默认指 cough syrup（止咳糖浆），餐桌上则指 maple syrup（枫糖浆）。",
-          "level": "日常口语"
-        },
-        "sense": "A thick, sweet liquid; in the medicine context, a sweet liquid medicine such as cough syrup that is easy to swallow.",
-        "synonyms": [
-          "cough medicine (liquid form)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA ['sirep] 元音全错，已按美式 ˈsɪrəp 重标。感冒语境看到单独的 syrup，先想到 cough syrup。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "糖浆般黏稠的；过分煽情的",
-            "pos": "adjective",
-            "word": "syrupy"
+            "term": "syrup",
+            "chinese": "糖浆",
+            "ipa": "/ˈsɪrəp/",
+            "originalMeaning": "A thick, sweet liquid made with sugar; in medicine, a sweet liquid used to deliver a drug, especially cough medicine.",
+            "synonyms": [
+              "liquid medicine",
+              "elixir"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pediatrician said to give her two teaspoons of the syrup before bed.",
+              "Can you pass the syrup? These pancakes are a little dry."
+            ],
+            "historicalEvolution": "From Old French 'sirop', from Medieval Latin 'siropus', from Arabic 'sharab' (drink). It came into English in the 1300s, first for medicinal sweet drinks."
           },
           {
+            "term": "cough syrup",
             "chinese": "止咳糖浆",
-            "pos": "noun",
-            "word": "cough syrup"
+            "ipa": "/ˈkɔf ˌsɪrəp/",
+            "originalMeaning": "A thick, sweet liquid medicine taken to calm a cough or loosen mucus.",
+            "synonyms": [
+              "cough medicine",
+              "cough suppressant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "This cough syrup tastes awful, but it actually helps me sleep.",
+              "Check the label, because some cough syrups aren't safe for young kids."
+            ],
+            "historicalEvolution": "A common English compound since the 1800s, when patent-medicine 'cough syrups' were widely sold in the US."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɪr.əp/",
+          "fastIpa": "/ˈsɝəp/",
+          "carefulSpeakerGuide": "SIR-up or SEER-up: both are standard American, with stress on the first syllable. The second syllable is a weak 'up' with a schwa, and the p at the end is released or held.",
+          "fastSpeechFeatures": [
+            "Many Americans merge the first syllable into an r-colored vowel: /ˈsɝəp/, like 'sir-up'.",
+            "The final p is often unreleased at the end of a phrase."
+          ],
+          "intonationAndChunking": "COUGH syrup↘, with the main stress on COUGH; 'MAple syrup' likewise.",
+          "keyDifference": "Stress the first syllable and keep the second weak: SIR-up, not 'see-RUP'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (countable for types)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "syrup",
+              "explanation": "Uncountable for the liquid: 'some syrup', 'a spoonful of syrup'. Countable for kinds or brands: 'cough syrups for kids'. Adjective: syrupy (also figurative, meaning overly sweet or sentimental)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photo: a parent pours dark red cough syrup from an unlabeled bottle into a small plastic dosing cup beside a sniffling child at a kitchen table at night; warm overhead kitchen light, shallow depth of field. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɝəp/"
       },
       "chinese": "糖浆",
       "id": "09",
       "image": "vocab/cold-and-flu/09.webp",
-      "ipa": "ˈsɪrəp",
+      "ipa": "/ˈsɝəp/",
       "word": "syrup"
     },
     {
       "analysis": {
+        "translation": "流鼻涕",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'a runny nose' is exactly how Americans describe this symptom, in conversation and on medicine labels; you 'have a runny nose'.",
           "evidence": [
-            "美国感冒药广告里的 runny nose, sneezing, and cough",
-            "儿科问诊的常见主诉 a runny nose"
-          ],
-          "explanation": "美英通用；have a runny nose 是两地共同的症状描述方式。",
-          "status": "shared"
+            "US cold and allergy medicine labels list 'runny nose' among the symptoms they relieve.",
+            "The pattern is 'I have a runny nose', not 'my nose is running water'; 'My nose is running' is also common.",
+            "British English uses the same phrase."
+          ]
         },
-        "antonyms": [
-          "stuffy nose",
-          "blocked nose"
-        ],
-        "confusables": [
-          "stuffy nose"
-        ],
-        "definition": "The condition of having mucus constantly dripping from the nose, typical of a common cold or hay fever; you describe it by saying you have a runny nose.",
-        "examples": [
-          "I've had a runny nose and watery eyes all week.",
-          "A runny nose is usually the first sign of a cold."
-        ],
-        "forms": [],
-        "history": "runny 是 run（流淌）的形容词形：run 本义是流动，鼻涕止不住地『流』，就成了 runny nose；同一个 runny 还能形容没熟透的煎蛋（蛋黄流淌）和化开的妆。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Runny nose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "runny = 还在 run（流）：鼻子像关不紧的水龙头，就是 runny nose。",
-        "pronunciation": {
-          "fastIpa": "ˈrʌni noʊz",
-          "notes": "重音在 runny 上；nose 读 /noʊz/ 双元音收尾，别按海报的 [nouz] 读成 /u/。",
-          "slowIpa": "ˈrʌ ni noʊz"
-        },
-        "register": {
-          "explanation": "日常口语短语；医生问诊时也会直接用它，医学术语 rhinorrhea 普通人基本不用。",
-          "level": "日常口语"
-        },
-        "sense": "A nose that keeps producing thin mucus that runs out, one of the classic symptoms of a cold or allergies.",
-        "synonyms": [
-          "rhinorrhea (medical)",
-          "the sniffles"
-        ],
-        "usageNotes": "⚠️ 海报 IPA 把 nose 标成 [nouz]，已重标。固定说法是 have a runny nose（带 a）；与 stuffy nose 正好相反：一个流不停，一个堵得慌。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "流淌的；稀的",
-            "pos": "adjective",
-            "word": "runny"
+            "term": "runny nose",
+            "chinese": "流鼻涕",
+            "ipa": "/ˌrʌni ˈnoʊz/",
+            "originalMeaning": "A nose that keeps producing thin mucus that drips out, a typical symptom of a cold or allergies.",
+            "synonyms": [
+              "nasal discharge",
+              "drippy nose"
+            ],
+            "antonyms": [
+              "stuffy nose",
+              "dry nose"
+            ],
+            "examples": [
+              "I have a runny nose and a scratchy throat, so I'm staying home.",
+              "Kids in daycare seem to have a runny nose all winter."
+            ],
+            "historicalEvolution": "'Runny', from 'run' plus '-y', is recorded from the early 1800s; 'runny nose' became the standard everyday phrase in the twentieth century."
           },
           {
-            "chinese": "鼻塞",
-            "pos": "noun",
-            "word": "stuffy nose"
+            "term": "my nose is running",
+            "chinese": "我在流鼻涕",
+            "ipa": "/maɪ ˈnoʊz ɪz ˈrʌnɪŋ/",
+            "originalMeaning": "The everyday way to say that mucus is dripping from your nose right now.",
+            "synonyms": [
+              "I have a runny nose",
+              "my nose won't stop dripping"
+            ],
+            "antonyms": [
+              "my nose is stuffed up"
+            ],
+            "examples": [
+              "Sorry, my nose is running; do you have a tissue?",
+              "Every time I eat spicy food my nose starts running."
+            ],
+            "historicalEvolution": "Uses 'run' in its old sense of a liquid flowing, as in 'running water'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌrʌ.ni | ˈnoʊz/",
+          "fastIpa": "/ˌrʌniˈnoʊz/",
+          "carefulSpeakerGuide": "RUN-ee NOSE, with the main stress on NOSE. 'Runny' has the short 'uh' vowel; 'nose' has the American 'oh' glide and ends with a buzzing z.",
+          "fastSpeechFeatures": [
+            "The two words run together: 'runny-NOSE'.",
+            "The final s of 'nose' is voiced /z/."
+          ],
+          "intonationAndChunking": "I have a runny NOSE↘, falling on NOSE.",
+          "keyDifference": "Begin with a clear English r (lips rounded, tongue not touching), not l, and end 'nose' with z: RUN-ee NOZE."
+        },
+        "grammar": {
+          "structure": "Noun phrase (adjective + countable noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "runny nose",
+              "explanation": "Used with 'a' after 'have': 'I have a runny nose', 'a kid with a runny nose'. 'Runny' also describes food that is too liquid: 'runny eggs'. Verb alternative: 'My nose is running'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photo: a little boy in a knit hat with a red, damp nose stands outdoors in winter while his mother wipes his nose with a tissue; soft overcast daylight, snowy street blurred behind. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌrʌniˈnoʊz/"
       },
       "chinese": "流鼻涕",
       "id": "10",
       "image": "vocab/cold-and-flu/10.webp",
-      "ipa": "ˈrʌni noʊz",
+      "ipa": "/ˌrʌniˈnoʊz/",
       "word": "runny nose"
     },
     {
       "analysis": {
+        "translation": "感染",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'infection' is the standard word for an illness caused by germs; Americans name the site, as in 'ear infection', 'sinus infection' and 'urinary tract infection'.",
           "evidence": [
-            "美国诊所常见诊断 an ear infection",
-            "伤口护理说明里的 signs of infection"
-          ],
-          "explanation": "美英通用；美国就诊时 infection 是医生解释病情的核心词之一。",
-          "status": "shared"
+            "'Sinus infection' and 'ear infection' are among the most common reasons Americans see a doctor.",
+            "American doctors say 'upper respiratory infection' where British speakers might say 'chest infection'.",
+            "Countable for one illness ('an infection'), uncountable for the process ('risk of infection')."
+          ]
         },
-        "antonyms": [
-          "sterility",
-          "recovery"
-        ],
-        "confusables": [
-          "inflammation"
-        ],
-        "definition": "The invasion of the body or a body part by disease-causing germs, and the illness that follows; doctors specify the site, as in a chest infection or an ear infection.",
-        "examples": [
-          "The cut got red and swollen — it might be an infection.",
-          "She's on antibiotics for a sinus infection."
-        ],
-        "forms": [
-          "infections"
-        ],
-        "history": "源自拉丁语 inficere（浸入、玷污、毒害），由 in- 加 facere（做）构成；本义是『把坏东西做进（身体）里』——细菌病毒潜入繁殖，就是 infection 的词源画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Infection' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "infection 是 in（进入）+ 做坏事：病菌潜入身体里搞破坏，就是感染。",
-        "pronunciation": {
-          "fastIpa": "ɪnˈfɛkʃən",
-          "notes": "重音在第二音节；末尾 -tion 读 /ʃən/ 弱化，别按海报的 [ʃan] 读成 a。",
-          "slowIpa": "ɪn ˈfɛk ʃən"
-        },
-        "register": {
-          "explanation": "口语医疗都通用；说部位时用 a + 部位 + infection（ear/chest/sinus infection）是最地道的描述法。",
-          "level": "中性"
-        },
-        "sense": "An illness caused by germs — bacteria or viruses — entering and multiplying in the body, or in one part of it.",
-        "synonyms": [
-          "contamination (of a wound)",
-          "sepsis (severe, medical)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [ɪn'fekʃan] 末音节误标，已重标。区分 infection（感染，有病菌）与 inflammation（炎症，身体的红肿热痛反应）——炎症可以由感染引起，但两者不是一回事。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "感染；传染",
-            "pos": "verb",
-            "word": "infect"
+            "term": "infection",
+            "chinese": "感染",
+            "ipa": "/ɪnˈfɛkʃən/",
+            "originalMeaning": "An illness caused by bacteria, viruses or other germs entering and multiplying in the body or in one part of it; also the process of becoming infected.",
+            "synonyms": [
+              "bug",
+              "virus"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor said it's a viral infection, so antibiotics won't help.",
+              "Keep the cut clean and covered to prevent infection."
+            ],
+            "historicalEvolution": "From Late Latin 'infectio', from 'inficere' (to stain, dip into, taint). It entered English in the 1300s for moral or physical contamination; the germ sense became precise after germ theory in the late 1800s."
           },
           {
-            "chinese": "传染性的",
-            "pos": "adjective",
-            "word": "infectious"
+            "term": "sinus infection",
+            "chinese": "鼻窦炎",
+            "ipa": "/ˈsaɪnəs ɪnˌfɛkʃən/",
+            "originalMeaning": "Inflammation and infection of the sinuses, with facial pressure, congestion and thick mucus; the everyday American term for sinusitis.",
+            "synonyms": [
+              "sinusitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My cold turned into a sinus infection, and my whole face hurts.",
+              "Most sinus infections clear up on their own within ten days."
+            ],
+            "historicalEvolution": "'Sinus' is Latin for a curve or hollow; the compound is the plain-language name Americans use instead of the medical 'sinusitis'."
           },
           {
-            "chinese": "被感染的",
-            "pos": "adjective",
-            "word": "infected"
+            "term": "ear infection",
+            "chinese": "耳朵感染；中耳炎",
+            "ipa": "/ˈɪr ɪnˌfɛkʃən/",
+            "originalMeaning": "An infection of the ear, usually the middle ear, very common in young children after a cold.",
+            "synonyms": [
+              "otitis media"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The baby kept pulling at her ear, and it turned out to be an ear infection.",
+              "He gets an ear infection almost every time he has a cold."
+            ],
+            "historicalEvolution": "A plain English compound used by American parents and pediatricians in place of the medical term 'otitis media'."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪn.ˈfɛk.ʃən/",
+          "fastIpa": "/ɪnˈfɛkʃən/",
+          "carefulSpeakerGuide": "in-FEK-shun, stress on the second syllable. Short 'e' in FEK, then a clear k before the 'shun' ending.",
+          "fastSpeechFeatures": [
+            "The ending '-tion' is a weak /ʃən/, often with a syllabic n: /ˈfɛkʃn̩/.",
+            "In compounds like 'ear infection' the main stress falls on the first word: EAR infection."
+          ],
+          "intonationAndChunking": "a SInus infection↘, an EAR infection↘: in these compounds the stress moves to the first word.",
+          "keyDifference": "Keep the k before 'shun': in-FEK-shun, not 'in-fe-shun'."
+        },
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "infection",
+              "explanation": "Countable for one illness ('an ear infection', 'two infections'); uncountable for the process ('risk of infection'). Verb: infect; adjective: infectious (spreads easily) and infected ('The cut is infected')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a pediatric exam room, a doctor looks into a toddler's ear with an otoscope while the child sits on a parent's lap; medium shot, clean bright clinic lighting. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈfɛkʃən/"
       },
       "chinese": "感染",
       "id": "11",
       "image": "vocab/cold-and-flu/11.webp",
-      "ipa": "ɪnˈfɛkʃən",
+      "ipa": "/ɪnˈfɛkʃən/",
       "word": "infection"
     },
     {
       "analysis": {
+        "translation": "鼻塞",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'a stuffy nose' is the everyday American phrase; people also say 'I'm stuffed up' or 'I'm congested', and medicine labels say 'nasal congestion'.",
           "evidence": [
-            "美国感冒药宣传语 relieves stuffy nose and congestion",
-            "日常对话里的 I can't breathe, my nose is so stuffy"
-          ],
-          "explanation": "美英通用；美国感冒药广告里 stuffy nose 是与 runny nose 并列的经典症状词。",
-          "status": "shared"
+            "US decongestant boxes advertise relief from 'nasal congestion' and 'stuffy nose'.",
+            "'I'm all stuffed up' is very common in conversation.",
+            "British speakers more often say 'blocked nose' or 'bunged up'."
+          ]
         },
-        "antonyms": [
-          "runny nose",
-          "clear nose"
-        ],
-        "confusables": [
-          "runny nose"
-        ],
-        "definition": "Nasal congestion: the feeling that your nose is stuffed full and air cannot pass, typical of a cold, and worst when lying down at night.",
-        "examples": [
-          "My stuffy nose kept me up all night.",
-          "Steam helps clear a stuffy nose."
-        ],
-        "forms": [],
-        "history": "stuffy 来自 stuff（塞满、填充物）：鼻子像被东西『塞满』了，就是 stuffy；同一个 stuffy 还形容房间闷热不透气（a stuffy room）和人古板（a stuffy old man），核心画面都是『堵、不通气』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Stuffy nose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "stuff 是『往里塞』：鼻子被塞满了、气过不去，就是 stuffy nose。",
-        "pronunciation": {
-          "fastIpa": "ˈstʌfi noʊz",
-          "notes": "重音在 stuffy 上；nose 读 /noʊz/，别按海报的 [nooz] 读成 /u/ 长音。",
-          "slowIpa": "ˈstʌ fi noʊz"
-        },
-        "register": {
-          "explanation": "日常口语短语；药品包装上写 congestion，口头描述症状时美国人就说 stuffy nose。",
-          "level": "日常口语"
-        },
-        "sense": "A nose blocked by swollen tissue and thick mucus so that breathing through it is hard — the opposite of a runny nose.",
-        "synonyms": [
-          "blocked nose",
-          "nasal congestion (medical)",
-          "congested nose"
-        ],
-        "usageNotes": "⚠️ 海报 IPA 把 nose 标成 [nooz]，已重标。说法：have a stuffy nose；形容词 stuffy 单用还可指房间闷热，别混淆语境。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "堵住的；闷热不透气的",
-            "pos": "adjective",
-            "word": "stuffy"
-          },
-          {
-            "chinese": "堵塞；充血（医学说法）",
-            "pos": "noun",
-            "word": "congestion"
-          },
-          {
+            "term": "stuffy nose",
             "chinese": "鼻塞",
-            "pos": "noun",
-            "word": "stuffy nose"
+            "ipa": "/ˌstʌfi ˈnoʊz/",
+            "originalMeaning": "A nose that is blocked by swollen tissue and mucus, making it hard to breathe through, typical of a cold or allergies.",
+            "synonyms": [
+              "nasal congestion",
+              "blocked nose",
+              "stuffed-up nose"
+            ],
+            "antonyms": [
+              "runny nose",
+              "clear nose"
+            ],
+            "examples": [
+              "I can't taste anything with this stuffy nose.",
+              "A humidifier in the bedroom helps with a stuffy nose at night."
+            ],
+            "historicalEvolution": "'Stuffy', from 'stuff' (to fill), meant 'badly ventilated' from the 1800s; applied to a congested nose in the twentieth century."
+          },
+          {
+            "term": "stuffed up",
+            "chinese": "鼻子堵了",
+            "ipa": "/ˌstʌft ˈʌp/",
+            "originalMeaning": "Having a blocked nose; informal and very common in American speech, as in 'I'm all stuffed up'.",
+            "synonyms": [
+              "congested",
+              "plugged up"
+            ],
+            "antonyms": [
+              "clear"
+            ],
+            "examples": [
+              "I'm so stuffed up I sound like a different person on the phone.",
+              "The baby's stuffed up and can't nurse well."
+            ],
+            "historicalEvolution": "From the verb 'stuff up' (to block by filling), used of the nose since the early twentieth century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌstʌ.fi | ˈnoʊz/",
+          "fastIpa": "/ˌstʌfiˈnoʊz/",
+          "carefulSpeakerGuide": "STUFF-ee NOSE, with the main stress on NOSE. 'Stuffy' begins with 'st' together (the t not aspirated after s) and has the short 'uh' vowel; 'nose' ends in z.",
+          "fastSpeechFeatures": [
+            "After s, the t is unaspirated, so 'st' sounds close to 'sd'.",
+            "In 'stuffed up' the -ed is a /t/ that links into 'up': 'stuff-TUP'."
+          ],
+          "intonationAndChunking": "I have a stuffy NOSE↘; I'm all stuffed UP↘.",
+          "keyDifference": "Use the short 'uh' in 'stuffy' (not 'staff-y' or 'stoo-fy') and end 'nose' with a voiced z."
+        },
+        "grammar": {
+          "structure": "Noun phrase (adjective + countable noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "stuffy nose",
+              "explanation": "Used with 'a' after 'have': 'I have a stuffy nose'. 'Stuffy' also describes a room with stale air ('It's stuffy in here') and a formal, old-fashioned person ('a stuffy professor'). Adjective alternative: 'I'm congested'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man lies awake in bed at night propped on two pillows, pinching the bridge of his nose with a miserable expression, a humidifier misting on the nightstand; medium shot, dim blue-gray night light with a small lamp glow. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌstʌfiˈnoʊz/"
       },
       "chinese": "鼻塞",
       "id": "12",
       "image": "vocab/cold-and-flu/12.webp",
-      "ipa": "ˈstʌfi noʊz",
+      "ipa": "/ˌstʌfiˈnoʊz/",
       "word": "stuffy nose"
     },
     {
       "analysis": {
+        "translation": "病毒",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'virus' is the standard word; Americans also use it loosely for any contagious illness ('There's a virus going around') and 'stomach virus' for a stomach bug.",
           "evidence": [
-            "美国新闻里的 respiratory virus",
-            "网络说法 go viral（爆火）源自病毒传播的比喻"
-          ],
-          "explanation": "美英通用；形容词 viral 在美国网络语境里还有『爆火』义（go viral），与医学义靠语境区分。",
-          "status": "shared"
+            "'There's a virus going around' is a very common American explanation for a wave of illness at school or work.",
+            "Doctors tell patients 'It's just a virus' when antibiotics won't help.",
+            "Same in British English; the computer sense is also shared."
+          ]
         },
-        "antonyms": [
-          "bacteria (different kind of germ)"
-        ],
-        "confusables": [
-          "bacteria"
-        ],
-        "definition": "A microscopic particle of genetic material in a protein coat that infects living cells and copies itself, causing disease; by extension, a harmful computer program that spreads the same way.",
-        "examples": [
-          "Colds are caused by viruses, so antibiotics won't help.",
-          "The virus spread quickly through the whole office."
-        ],
-        "forms": [
-          "viruses"
-        ],
-        "history": "直接来自拉丁语 virus，本义是『毒液、黏液』；19 世纪末科学家发现比细菌还小的致病因子时借用了这个老词——先有『毒』的画面，后有显微镜下的实体。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Virus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "virus 在拉丁语里就是『毒液』：一滴看不见的毒，钻进细胞里复制自己。",
-        "pronunciation": {
-          "fastIpa": "ˈvaɪrəs",
-          "notes": "重音在第一音节；末尾 -rus 读 /rəs/ 弱化，别按海报的 ['vaɪras] 读成 a。",
-          "slowIpa": "ˈvaɪ rəs"
-        },
-        "register": {
-          "explanation": "口语与科普都通用；日常说『染上病毒』美国人还会说 pick up a virus / a stomach virus。",
-          "level": "中性"
-        },
-        "sense": "A tiny infectious agent that can only multiply inside living cells and causes illnesses from the common cold to the flu; also, malicious computer software.",
-        "synonyms": [
-          "pathogen (broader term)",
-          "bug (informal)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA ['vaɪras] 末音节误标，已重标。关键常识：cold 和 flu 都是 virus 引起，所以 antibiotics（杀细菌）无效，要用 antiviral 或靠免疫力。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "病毒的；病毒性的；（网络）爆火的",
-            "pos": "adjective",
-            "word": "viral"
+            "term": "virus",
+            "chinese": "病毒",
+            "ipa": "/ˈvaɪrəs/",
+            "originalMeaning": "A microscopic infectious agent that can multiply only inside living cells and causes diseases such as colds, flu and COVID-19; loosely, an illness caused by one.",
+            "synonyms": [
+              "bug",
+              "germ"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor said it's just a virus and it should clear up in a week.",
+              "Scientists are tracking how the new virus spreads."
+            ],
+            "historicalEvolution": "From Latin 'virus' (poison, slimy liquid). In English it first meant venom, then any disease agent; its modern sense of a non-bacterial microbe dates from the 1890s, and the computer sense from the 1970s–80s."
           },
           {
-            "chinese": "抗病毒药",
-            "pos": "noun",
-            "word": "antiviral"
+            "term": "a virus going around",
+            "chinese": "有病毒在传播",
+            "ipa": "/ə ˈvaɪrəs ˌɡoʊɪŋ əˈraʊnd/",
+            "originalMeaning": "A contagious illness that many people in a place are catching at the same time; very common in conversation.",
+            "synonyms": [
+              "a bug going around",
+              "something going around"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a virus going around the office, so half the team is out.",
+              "The school nurse said there's a stomach virus going around the second grade."
+            ],
+            "historicalEvolution": "Uses 'go around' in the sense of spreading from person to person, as in 'a rumor going around'."
+          },
+          {
+            "term": "stomach virus",
+            "chinese": "肠胃病毒；肠胃炎",
+            "ipa": "/ˈstʌmək ˌvaɪrəs/",
+            "originalMeaning": "A viral infection of the stomach and intestines causing vomiting and diarrhea, often norovirus; also called 'stomach bug' or, inaccurately, 'stomach flu'.",
+            "synonyms": [
+              "stomach bug",
+              "stomach flu",
+              "gastroenteritis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He's home with a stomach virus and can barely keep water down.",
+              "A stomach virus spread through the cruise ship in two days."
+            ],
+            "historicalEvolution": "A plain American compound that grew common in the twentieth century as a lay term for viral gastroenteritis."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈvaɪ.rəs/",
+          "fastIpa": "/ˈvaɪrəs/",
+          "carefulSpeakerGuide": "VY-rus, stress on the first syllable. Real v with teeth on the lower lip, the 'eye' glide, then a weak 'rus' with a schwa.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to /rəs/.",
+            "Plural 'viruses' adds /ɪz/ or /əz/: /ˈvaɪrəsɪz/."
+          ],
+          "intonationAndChunking": "There's a VIrus going aROUND↘, with stresses on VI and ROUND.",
+          "keyDifference": "Start with a real v and use the 'eye' vowel: VY-rus, not 'wai-rus' or 'vee-rus'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "virus",
+              "explanation": "Countable: 'a virus', plural 'viruses' (never 'viri'). Adjective: viral ('a viral infection'; also 'go viral' online). Verbs: catch, pick up, have, spread, fight off a virus."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a research lab, a scientist in gloves and safety glasses studies a high-resolution microscope image of round virus particles on a large monitor; medium shot, cool blue lab lighting. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvaɪrəs/"
       },
       "chinese": "病毒",
       "id": "13",
       "image": "vocab/cold-and-flu/13.webp",
-      "ipa": "ˈvaɪrəs",
+      "ipa": "/ˈvaɪrəs/",
       "word": "virus"
     },
     {
       "analysis": {
+        "translation": "症状",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'symptom' is the everyday word; Americans constantly say 'symptoms' in health contexts, as in 'flu-like symptoms' and 'What are your symptoms?'",
           "evidence": [
-            "美国就诊问卷上的 list your symptoms",
-            "药品说明里的 symptom relief（缓解症状）"
-          ],
-          "explanation": "美英通用；拼写里的 p 不发音，两地读法一致。",
-          "status": "shared"
+            "Doctors and nurse lines ask 'What symptoms are you having?' or 'When did your symptoms start?'",
+            "'Flu-like symptoms' and 'cold symptoms' are standard on medicine labels and in news.",
+            "Same in British English."
+          ]
         },
-        "antonyms": [
-          "asymptomatic state"
-        ],
-        "confusables": [
-          "syndrome"
-        ],
-        "definition": "Any feeling or sign that indicates a disease or condition, experienced by the patient; doctors ask about symptoms to figure out the diagnosis.",
-        "examples": [
-          "Her first symptom was a sore throat.",
-          "Tell the doctor about all your symptoms, even the small ones."
-        ],
-        "forms": [
-          "symptoms"
-        ],
-        "history": "源自希腊语 symptoma（发生的事、偶然遭遇），由 syn-（一起）加 piptein（落下）构成，字面是『一起落下来的事』；医学上引申为疾病『落』在病人身上的各种表现。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Symptom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "symptom 是『落在你身上的信号』：发烧咳嗽都是病派来的信使，先于诊断到达。",
-        "pronunciation": {
-          "fastIpa": "ˈsɪmptəm",
-          "notes": "重音在第一音节；词中的 p 要发出来（/mpt/ 三连辅音），末尾读 /təm/ 弱化，别按海报读成 [tem]。",
-          "slowIpa": "ˈsɪmp təm"
-        },
-        "register": {
-          "explanation": "口语医疗都通用；就诊时 What are your symptoms? 是医生的标准问句。",
-          "level": "中性"
-        },
-        "sense": "A change in the body that shows something is wrong — fever, cough, and pain are symptoms of an underlying illness.",
-        "synonyms": [
-          "sign (doctor-observed)",
-          "indication"
-        ],
-        "usageNotes": "⚠️ 海报 IPA ['sɪmptem] 末音节误标，已重标。区分 symptom（病人自己感觉到的，如头痛）与 sign（医生查出来的，如化验异常）——口语里混用无妨，正式语境要分清。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "有症状的",
-            "pos": "adjective",
-            "word": "symptomatic"
+            "term": "symptom",
+            "chinese": "症状",
+            "ipa": "/ˈsɪmptəm/",
+            "originalMeaning": "A physical or mental change, such as pain, fever or fatigue, that a person feels and that suggests a disease or condition; figuratively, a sign of a larger problem.",
+            "synonyms": [
+              "sign",
+              "indication"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My symptoms started with a sore throat and turned into a cough two days later.",
+              "Call your doctor if your symptoms get worse after a week."
+            ],
+            "historicalEvolution": "From Late Latin 'symptoma', from Greek 'symptoma' (chance occurrence, mishap), from 'sympiptein' (to fall together). Medical use in English dates from the 1500s."
           },
           {
-            "chinese": "无症状的",
-            "pos": "adjective",
-            "word": "asymptomatic"
+            "term": "flu-like symptoms",
+            "chinese": "类流感症状",
+            "ipa": "/ˈfluˌlaɪk ˈsɪmptəmz/",
+            "originalMeaning": "Symptoms resembling the flu, such as fever, chills, aches and tiredness, used when the cause is not or not yet confirmed as influenza.",
+            "synonyms": [
+              "flu symptoms",
+              "cold symptoms"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some people get mild flu-like symptoms for a day after the vaccine.",
+              "She stayed home with flu-like symptoms and took a COVID test."
+            ],
+            "historicalEvolution": "A twentieth-century medical phrase that spread into everyday American English through health warnings and drug labels."
+          },
+          {
+            "term": "show symptoms",
+            "chinese": "出现症状",
+            "ipa": "/ˌʃoʊ ˈsɪmptəmz/",
+            "originalMeaning": "To have visible or noticeable signs of an illness; often negative, as in 'not show any symptoms'.",
+            "synonyms": [
+              "develop symptoms",
+              "be symptomatic"
+            ],
+            "antonyms": [
+              "be asymptomatic"
+            ],
+            "examples": [
+              "You can spread the flu a day before you show any symptoms.",
+              "He was exposed but never showed symptoms."
+            ],
+            "historicalEvolution": "A standard medical collocation; the related adjective 'asymptomatic' became everyday vocabulary in the US during the COVID-19 pandemic."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɪmp.təm/",
+          "fastIpa": "/ˈsɪmtəm/",
+          "carefulSpeakerGuide": "SIMP-tum, stress on the first syllable. Short 'i' as in 'sit'; the second syllable is a weak 'tum' with a schwa.",
+          "fastSpeechFeatures": [
+            "The p in 'mpt' is often barely audible: /ˈsɪmtəm/.",
+            "Plural 'symptoms' ends in /mz/."
+          ],
+          "intonationAndChunking": "What are your SYMPtoms↘? flu-like SYMPtoms↘, with the main stress on SYMP.",
+          "keyDifference": "Use a short 'i' and a weak second syllable: SIMP-tum, not 'sim-TOM'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "symptom",
+              "explanation": "Countable, usually plural: 'symptoms of the flu', 'a common symptom'. Prepositions: 'a symptom of' (an illness), 'symptoms started/got worse/went away'. Adjectives: symptomatic, asymptomatic."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a doctor's office, a patient describes how she feels, touching her throat, while the doctor listens and types on a laptop; medium shot, soft natural light from a window. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪmtəm/"
       },
       "chinese": "症状",
       "id": "14",
       "image": "vocab/cold-and-flu/14.webp",
-      "ipa": "ˈsɪmptəm",
+      "ipa": "/ˈsɪmtəm/",
       "word": "symptom"
     },
     {
       "analysis": {
+        "translation": "喉咙痛",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'a sore throat' is the everyday American phrase for throat pain; 'scratchy throat' describes a milder, early version.",
           "evidence": [
-            "美国人描述感冒开场白 I have a sore throat",
-            "药店货架上的 sore throat lozenges（润喉糖）"
-          ],
-          "explanation": "美英通用；sore 在美式里表『疼痛』的用法尤其活跃（sore muscles 运动后酸痛）。",
-          "status": "shared"
+            "Lozenge and tea packaging in the US says 'soothes sore throats'.",
+            "'Strep throat' is the common American name for a bacterial throat infection.",
+            "Same phrase in British English."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "strep throat"
-        ],
-        "definition": "A painful, irritated throat — it hurts to swallow or talk; one of the earliest and most common symptoms of a cold.",
-        "examples": [
-          "I woke up with a sore throat and a fever.",
-          "Warm tea with honey helps soothe a sore throat."
-        ],
-        "forms": [],
-        "history": "sore 源自古英语 sar（疼痛、伤口），throat 源自古英语 throte（喉咙）；两个都是日耳曼老词，组合起来就是最朴素的症状描述——英语描述身体不适常用这种『部位+感受』的老词拼法。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Sore throat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "sore（痛）+ throat（喉咙）：两个大白话老词一拼，就是喉咙痛，不用背医学术语。",
-        "pronunciation": {
-          "fastIpa": "sɔr θroʊt",
-          "notes": "sore 美式带 r 音 /sɔr/；throat 的 oa 读 /oʊ/，别按海报的 [θroot] 读成 /u/。",
-          "slowIpa": "sɔr θroʊt"
-        },
-        "register": {
-          "explanation": "日常口语短语；医学名 pharyngitis 只出现在病历里。have a sore throat 是请假和就诊的高频句。",
-          "level": "日常口语"
-        },
-        "sense": "Pain, scratchiness, or rawness in the throat, usually from a cold, the flu, or straining your voice.",
-        "synonyms": [
-          "throat pain",
-          "pharyngitis (medical)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [so:r θroot] 两处元音都不合美式，已重标。注意区分 strep throat（链球菌咽喉炎，需抗生素）与普通 sore throat（多为病毒引起）。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "疼痛的；酸痛的",
-            "pos": "adjective",
-            "word": "sore"
+            "term": "sore throat",
+            "chinese": "喉咙痛",
+            "ipa": "/ˌsɔr ˈθroʊt/",
+            "originalMeaning": "Pain, scratchiness or rawness in the throat that makes swallowing or talking hurt, often an early symptom of a cold or flu.",
+            "synonyms": [
+              "scratchy throat",
+              "throat pain"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I woke up with a sore throat, so I think I'm getting sick.",
+              "Gargling with warm salt water can ease a sore throat."
+            ],
+            "historicalEvolution": "'Sore' comes from Old English 'sar' (painful); 'throat' from Old English 'throte'. The phrase has been the plain English name for the symptom for centuries."
           },
           {
-            "chinese": "喉咙",
-            "pos": "noun",
-            "word": "throat"
+            "term": "strep throat",
+            "chinese": "链球菌性咽喉炎",
+            "ipa": "/ˈstrɛp ˌθroʊt/",
+            "originalMeaning": "A bacterial throat infection caused by streptococcus, with a very sore throat and fever, treated with antibiotics.",
+            "synonyms": [
+              "strep",
+              "streptococcal pharyngitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pediatrician did a quick swab to check for strep throat.",
+              "She missed a week of school with strep throat."
+            ],
+            "historicalEvolution": "'Strep' is a twentieth-century clipping of 'streptococcus', from Greek 'streptos' (twisted) and 'kokkos' (berry); 'strep throat' is the everyday American term."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌsɔr | ˈθroʊt/",
+          "fastIpa": "/ˌsɔrˈθroʊt̚/",
+          "carefulSpeakerGuide": "sore THROAT, main stress on THROAT. 'Sore' sounds like 'sore' or 'soar' with an American r. 'Throat' starts with θ, the tongue between the teeth, then r, the 'oh' glide and a final t.",
+          "fastSpeechFeatures": [
+            "The r of 'sore' runs into θ with no vowel in between.",
+            "The final t of 'throat' is often unreleased: /θroʊt̚/."
+          ],
+          "intonationAndChunking": "I have a sore THROAT↘, falling on THROAT.",
+          "keyDifference": "Start 'throat' with θ (tongue between the teeth), not s or f: THROAT, not 'sroat' or 'froat'."
+        },
+        "grammar": {
+          "structure": "Noun phrase (adjective + countable noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sore throat",
+              "explanation": "Used with 'a' after 'have' or 'get': 'I have a sore throat', not 'my throat is sore throat'. 'My throat is sore' and 'My throat hurts' are also natural. Plural is possible: 'remedies for sore throats'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a scarf winces as she touches her throat while holding a steaming mug of tea with honey at a kitchen counter; medium close-up, soft gray morning light. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌsɔrˈθroʊt̚/"
       },
       "chinese": "喉咙痛",
       "id": "15",
       "image": "vocab/cold-and-flu/15.webp",
-      "ipa": "sɔr θroʊt",
+      "ipa": "/ˌsɔrˈθroʊt̚/",
       "word": "sore throat"
     },
     {
       "analysis": {
+        "translation": "痰",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'phlegm' is correct and understood, but it sounds a little clinical or unpleasant; in everyday American talk people often say 'mucus' or 'stuff' and cough medicine boxes say 'mucus' or 'chest congestion'.",
           "evidence": [
-            "美国感冒药标签上常见 mucus & phlegm 的搭配（如祛痰药说明）",
-            "临床上咳出的痰样本叫 sputum，是 phlegm 的医学对应词",
-            "拼写陷阱美英相同：ph 读 /f/，g 不发音"
-          ],
-          "explanation": "美英同词同拼写同发音，没有地区差异。",
-          "status": "shared"
+            "US expectorant labels say 'loosens phlegm (mucus)' or simply 'relieves chest congestion'.",
+            "Doctors ask 'Are you coughing anything up?' rather than naming it.",
+            "Same use in British English."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "mucus",
-          "snot",
-          "sputum"
-        ],
-        "definition": "The thick mucus that is coughed up from the chest and throat, especially when you are sick.",
-        "examples": [
-          "He kept coughing up thick phlegm all morning.",
-          "This medicine helps loosen the phlegm in your chest."
-        ],
-        "forms": [],
-        "history": "phlegm 来自希腊语 phlegma（炎症、黏液），词根 phlegein 是『燃烧』——古希腊体液说把这种黏液和身体的『热』联系在一起。它经拉丁语 phlegma、古法语 fleume 进入英语，后来拼写被按希腊原形改回 phlegm，g 从此成了不发音的哑巴字母。它还是古代『四体液』之一，phlegmatic（黏液质的，后引申为冷静淡漠）就出自这里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Phlegm' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "拼写记忆：phlegm 的 g 是个『哑巴字母』——痰堵在喉咙里发不出声，g 也一样发不出声；再记住 ph 读 /f/，整个词就一个音节 /flɛm/。",
-        "pronunciation": {
-          "fastIpa": "flɛm",
-          "notes": "最大的坑：ph = /f/，而且 g 完全不发音，整个词只有一个音节 /flɛm/，千万别读成「弗莱格姆」。",
-          "slowIpa": "f l ɛ m"
-        },
-        "register": {
-          "explanation": "普通人日常也用、医生也用的标准词，不算生僻术语；药店里感冒药包装上就印着它。",
-          "level": "中性"
-        },
-        "sense": "The thick mucus coughed up from the chest and throat when you are sick.",
-        "synonyms": [
-          "sputum (medical)",
-          "chest mucus"
-        ],
-        "usageNotes": "phlegm 与 mucus 的核心区别在来源：phlegm 是从胸腔、下呼吸道咳上来的痰；鼻腔里的黏液叫 mucus（流出来就是 snot）。说「咳痰」用 cough up phlegm。本帖海报 IPA 写作 [flem]，与标准美式 flɛm 只差元音符号的写法，读音要点同此。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "冷静淡漠的；黏液质的（源于古代体液说）",
-            "pos": "adjective",
-            "word": "phlegmatic"
+            "term": "phlegm",
+            "chinese": "痰",
+            "ipa": "/flɛm/",
+            "originalMeaning": "The thick mucus produced in the throat and chest, especially during a cold or chest infection, and coughed up.",
+            "synonyms": [
+              "mucus",
+              "sputum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've been coughing up phlegm all morning.",
+              "Drinking plenty of water helps thin the phlegm so it's easier to clear."
+            ],
+            "historicalEvolution": "From Greek 'phlegma' (inflammation, then mucus), through Latin and French. In old medicine it was one of the four 'humors', thought to make people calm, which is why 'phlegmatic' means unexcitable."
           },
           {
-            "chinese": "多痰的；带痰声的",
-            "pos": "adjective",
-            "word": "phlegmy"
+            "term": "cough up phlegm",
+            "chinese": "咳痰",
+            "ipa": "/ˌkɔf ʌp ˈflɛm/",
+            "originalMeaning": "To bring phlegm up from the chest or throat by coughing.",
+            "synonyms": [
+              "bring up mucus",
+              "clear one's throat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you're coughing up yellow or green phlegm for more than a week, see a doctor.",
+              "He kept coughing up phlegm after the cold was gone."
+            ],
+            "historicalEvolution": "Combines the phrasal verb 'cough up' with its most common object in medical talk."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/flɛm/",
+          "fastIpa": "/flɛm/",
+          "carefulSpeakerGuide": "One syllable: FLEM. The 'ph' is f and the g is silent. Short 'e' as in 'bed', and end with a closed m.",
+          "fastSpeechFeatures": [
+            "The fl cluster is tight with no vowel between f and l.",
+            "The final m is held with the lips closed."
+          ],
+          "intonationAndChunking": "I'm coughing up PHLEGM↘, with the main stress on PHLEGM.",
+          "keyDifference": "The g is silent: say FLEM, not 'fleg-em'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "phlegm",
+              "explanation": "Uncountable: 'a lot of phlegm', not 'a phlegm' or 'phlegms'. Verbs: cough up, bring up, clear, loosen. Related adjective 'phlegmatic' means calm and hard to excite, not 'full of phlegm'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man sitting on the edge of a bed in a robe coughs heavily into a tissue, a box of tissues and a mug on the nightstand; medium shot, dim early-morning bedroom light. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/flɛm/"
       },
       "chinese": "痰",
       "id": "16",
       "image": "vocab/cold-and-flu/16.webp",
-      "ipa": "flɛm",
+      "ipa": "/flɛm/",
       "word": "phlegm"
     },
     {
       "analysis": {
+        "translation": "发冷；寒战",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans say 'I have the chills' or 'fever and chills' for the shivering, cold feeling that comes with a rising fever; in this sense the word is plural.",
           "evidence": [
-            "美国流感症状清单里的 chills and fever",
-            "就诊时的 I keep getting chills"
-          ],
-          "explanation": "美英通用；have chills 是两地共同的发烧前症状描述。",
-          "status": "shared"
+            "'Fever and chills' is a standard symptom pair on US medical sites and drug labels.",
+            "In conversation: 'I've got the chills' or 'I can't stop shivering'.",
+            "'Give someone chills' is a separate figurative use for fear or strong emotion."
+          ]
         },
-        "antonyms": [
-          "fever flush",
-          "hot flashes"
-        ],
-        "confusables": [
-          "chilly"
-        ],
-        "definition": "Repeated episodes of shivering and feeling cold even under blankets, a classic sign that a fever is coming on or climbing; used in the plural in this medical sense.",
-        "examples": [
-          "He had chills and a fever of 103 last night.",
-          "The flu usually starts with chills and body aches."
-        ],
-        "forms": [],
-        "history": "源自古英语 cele/ciele（寒冷），与 cold 同属日耳曼『冷』词族；医学义的复数 chills 在 18 世纪后固定下来，专指发烧前那种一阵阵的寒战，和单数表示『凉意』的 chill 分工。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Chills' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "chills 是 chill 的复数：一阵不够，是一阵接一阵地冷到发抖——发烧前的寒战就是复数的人生。",
-        "pronunciation": {
-          "fastIpa": "tʃɪlz",
-          "notes": "单音节；开头是 /tʃ/，中间有短元音 /ɪ/——海报的 [tʰlz] 把元音整个丢了，别跟着读。",
-          "slowIpa": "tʃɪlz"
-        },
-        "register": {
-          "explanation": "日常口语与就诊描述都用复数形 chills；医生记录里也会写 chills，是症状清单的常客。",
-          "level": "日常口语"
-        },
-        "sense": "Sudden feelings of cold and shivering that sweep over the body, usually when a fever is rising.",
-        "synonyms": [
-          "shivering",
-          "rigors (medical)",
-          "the shivers"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [tʰlz] 缺失元音且辅音失真，已按 tʃɪlz 重标；gloss 原只写『发冷』，本卡补『寒战』——发烧时的 chills 是冷到发抖的寒战，不只是觉得冷。口语里 chill 还有『放松、冷静』义（just chill），与本义靠语境区分。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "寒意；凉意",
-            "pos": "noun",
-            "word": "chill"
+            "term": "chills",
+            "chinese": "发冷；寒战",
+            "ipa": "/tʃɪlz/",
+            "originalMeaning": "Episodes of feeling cold and shivering, even in a warm place, usually as a fever starts or rises.",
+            "synonyms": [
+              "shivers",
+              "rigors",
+              "the shakes"
+            ],
+            "antonyms": [
+              "hot flashes",
+              "sweats"
+            ],
+            "examples": [
+              "I had chills all night even under three blankets.",
+              "Call your doctor if you have a high fever with chills."
+            ],
+            "historicalEvolution": "From Old English 'ciele' (cold). The medical sense of a shivering fit dates from the 1400s and is usually plural in modern use."
           },
           {
-            "chinese": "寒冷的；冷飕飕的",
-            "pos": "adjective",
-            "word": "chilly"
-          },
-          {
-            "chinese": "使变冷；放松（口语）",
-            "pos": "verb",
-            "word": "chill"
+            "term": "give someone chills",
+            "chinese": "让人起鸡皮疙瘩；让人不寒而栗",
+            "ipa": "/ˌɡɪv ˌsʌmwʌn ˈtʃɪlz/",
+            "originalMeaning": "To cause a sudden shiver of fear, excitement or deep emotion; very common informally for strong reactions to music, stories or performances.",
+            "synonyms": [
+              "give someone goosebumps",
+              "send chills down someone's spine"
+            ],
+            "antonyms": [
+              "leave someone cold"
+            ],
+            "examples": [
+              "Her performance of the national anthem gave me chills.",
+              "That true-crime podcast gives me chills every time."
+            ],
+            "historicalEvolution": "A figurative extension of the physical sense of shivering, widespread in American English since the twentieth century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/tʃɪlz/",
+          "fastIpa": "/tʃɪɫz/",
+          "carefulSpeakerGuide": "One syllable: CHILLS. The 'ch' sound, a short 'i' as in 'sit', then a dark l and a buzzing z.",
+          "fastSpeechFeatures": [
+            "The l before z is dark /ɫ/: 'chiuhlz'.",
+            "In 'fever and chills', 'and' reduces to /ən/: 'fever-un-CHILLS'."
+          ],
+          "intonationAndChunking": "fever and CHILLS↘; It gave me CHILLS↘.",
+          "keyDifference": "Keep the short 'i' (not 'cheels') and finish with l plus a voiced z."
+        },
+        "grammar": {
+          "structure": "Plural noun (in the symptom sense)",
+          "points": [
+            {
+              "label": "Plural noun",
+              "excerpt": "chills",
+              "explanation": "In the medical sense it is usually plural: 'I have chills', 'I've got the chills'. Singular 'a chill' means a brief cold feeling ('a chill in the air', 'I felt a chill'). The verb 'chill' means to make cold or, informally, to relax."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man huddles under a thick comforter on a sofa, shivering and clutching the blanket to his chin, a thermometer and tissues on the coffee table; medium shot, dim cool evening light from a window. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tʃɪɫz/"
       },
       "chinese": "发冷；寒战",
       "id": "17",
       "image": "vocab/cold-and-flu/17.webp",
-      "ipa": "tʃɪlz",
+      "ipa": "/tʃɪɫz/",
       "word": "chills"
     },
     {
       "analysis": {
+        "translation": "疲劳；乏力",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'fatigue' is the standard medical word for deep tiredness and is common in American health writing; in conversation Americans usually say 'exhausted', 'wiped out' or 'run-down'.",
           "evidence": [
-            "美国 CDC 症状列表里的 fatigue",
-            "健康报道中的 chronic fatigue（慢性疲劳）"
-          ],
-          "explanation": "美英通用；美国健康媒体列流感症状时 fatigue 是标准用词。",
-          "status": "shared"
+            "CDC and medical sites list 'fatigue' among flu and COVID symptoms.",
+            "Everyday speech prefers 'I'm exhausted' or 'I'm totally wiped out'; 'I have fatigue' sounds clinical.",
+            "Common compounds: 'chronic fatigue', 'Zoom fatigue', 'decision fatigue'."
+          ]
         },
-        "antonyms": [
-          "energy",
-          "alertness",
-          "vigor"
-        ],
-        "confusables": [
-          "tiredness"
-        ],
-        "definition": "A deep, lingering exhaustion of body or mind — as a flu symptom it is the heavy, wiped-out feeling that makes even small tasks feel hard.",
-        "examples": [
-          "Fatigue is one of the main symptoms of the flu.",
-          "Even after ten hours of sleep, the fatigue didn't lift."
-        ],
-        "forms": [],
-        "history": "源自法语 fatigue，来自拉丁语 fatigare（使疲惫、累垮）；17 世纪进入英语，先用于军队（fatigue duty 杂务勤务），后成为医学描述『病理性疲惫』的标准词，比 tired 分量重得多。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Fatigue' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "fatigue 比 tired 重一档：tired 是『累了想睡』，fatigue 是『睡了还累』——病里的累用它。",
-        "pronunciation": {
-          "fastIpa": "fəˈtiɡ",
-          "notes": "重音在第二音节；首音节弱读 /fə/，-tigue 读 /tiɡ/，别按海报的 [fe'tiig] 把每个音节读满。",
-          "slowIpa": "fə ˈtiɡ"
-        },
-        "register": {
-          "explanation": "口语书面通用，但语气比 tired 正式、医学味更浓；症状清单和健康报道里用 fatigue，日常聊天说累多用 tired/exhausted。",
-          "level": "中性"
-        },
-        "sense": "Extreme tiredness that rest does not quickly fix, often a symptom of illness; more serious and medical than everyday 'tired.'",
-        "synonyms": [
-          "exhaustion",
-          "weariness",
-          "lethargy"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [fe'tiig] 首音节与末尾均失真，已重标。选词分寸：普通累用 tired，病中那种沉重无力用 fatigue，累到极限用 exhausted。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "疲惫不堪的",
-            "pos": "adjective",
-            "word": "fatigued"
+            "term": "fatigue",
+            "chinese": "疲劳；乏力",
+            "ipa": "/fəˈtiɡ/",
+            "originalMeaning": "Extreme tiredness of body or mind that rest does not quickly relieve, often a symptom of illness; more formal and medical than 'tiredness'.",
+            "synonyms": [
+              "exhaustion",
+              "tiredness",
+              "weariness"
+            ],
+            "antonyms": [
+              "energy",
+              "vigor",
+              "alertness"
+            ],
+            "examples": [
+              "The fatigue from the flu lasted almost two weeks after the fever was gone.",
+              "Fatigue is one of the most common side effects of the treatment."
+            ],
+            "historicalEvolution": "From French 'fatigue', from 'fatiguer', from Latin 'fatigare' (to tire out). It entered English in the 1600s; senses like 'metal fatigue' and 'combat fatigue' came later."
           },
           {
-            "chinese": "累的（日常说法）",
-            "pos": "adjective",
-            "word": "tired"
+            "term": "chronic fatigue",
+            "chinese": "慢性疲劳",
+            "ipa": "/ˌkrɑnɪk fəˈtiɡ/",
+            "originalMeaning": "Long-lasting, unexplained exhaustion; also short for chronic fatigue syndrome (ME/CFS), a recognized medical condition.",
+            "synonyms": [
+              "ME/CFS",
+              "persistent fatigue"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After her infection she developed chronic fatigue and had to cut back her hours.",
+              "Doctors now take chronic fatigue much more seriously than they used to."
+            ],
+            "historicalEvolution": "The name 'chronic fatigue syndrome' was adopted by US health authorities in the late 1980s; interest grew again with long COVID."
+          },
+          {
+            "term": "decision fatigue",
+            "chinese": "决策疲劳",
+            "ipa": "/dɪˈsɪʒən fəˌtiɡ/",
+            "originalMeaning": "The mental tiredness that comes from making many decisions, leading to worse choices later; a popular term from psychology.",
+            "synonyms": [
+              "mental fatigue",
+              "burnout"
+            ],
+            "antonyms": [],
+            "examples": [
+              "By Friday night I have such decision fatigue that I can't even pick a restaurant.",
+              "Some executives wear the same outfit every day to avoid decision fatigue."
+            ],
+            "historicalEvolution": "Coined in the 2000s in American psychology and popularized by journalist John Tierney in 2011."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/fə.ˈtiɡ/",
+          "fastIpa": "/fəˈtiɡ/",
+          "carefulSpeakerGuide": "fuh-TEEG, stress on the second syllable. The first vowel is a weak schwa, the second a long 'ee', and the word ends with a g; the final 'ue' is silent.",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick /fə/.",
+            "The t is aspirated because it begins the stressed syllable: /fəˈtʰiɡ/."
+          ],
+          "intonationAndChunking": "I've had a lot of faTIGUE↘; chronic faTIGUE↘.",
+          "keyDifference": "Stress the second syllable, fuh-TEEG, and don't pronounce the final 'ue'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "fatigue",
+              "explanation": "Uncountable: 'symptoms include fatigue', 'a feeling of fatigue', not 'a fatigue'. Adjective: fatigued (formal for 'very tired'). 'Fatigues' (plural) means military work clothes, a different sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pale, worn-out woman in sweatpants lies slumped on a couch in the middle of the afternoon with her eyes half closed, an untouched laptop and a glass of water on the table; medium shot, flat gray daylight. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fəˈtiɡ/"
       },
       "chinese": "疲劳",
       "id": "18",
       "image": "vocab/cold-and-flu/18.webp",
-      "ipa": "fəˈtiɡ",
+      "ipa": "/fəˈtiɡ/",
       "word": "fatigue"
     },
     {
       "analysis": {
+        "translation": "头痛",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'headache' is the everyday word for head pain in American and British English, and it is also used figuratively for any annoying problem.",
           "evidence": [
-            "日常对话里的 I have a headache",
-            "止痛药广告针对的 headache relief"
-          ],
-          "explanation": "美英完全通用；a splitting headache（头痛欲裂）是两地共同的夸张说法。",
-          "status": "shared"
+            "Pain reliever boxes in the US list 'headache' first among the pains they treat.",
+            "Figurative use is common at work: 'This tax form is a real headache'.",
+            "Countable with 'a': 'I have a headache'."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "migraine"
-        ],
-        "definition": "Pain in the head of any kind — dull, throbbing, or sharp — a common symptom of colds, flu, stress, and lack of sleep; figuratively, anything that causes persistent trouble.",
-        "examples": [
-          "I have a splitting headache — I need to lie down.",
-          "This cold gave me a headache and a sore throat."
-        ],
-        "forms": [
-          "headaches"
-        ],
-        "history": "head（头）加 ache（持续性疼痛）的复合词，古英语时代就已成形；ache 家族还有 toothache、stomachache、backache——英语表达『哪儿疼』的经典公式就是部位加 ache。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cold and flu showing the English word 'Headache' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "head + ache（疼）= 头痛；学会这个公式，toothache、stomachache 一串全通。",
-        "pronunciation": {
-          "fastIpa": "ˈhɛdeɪk",
-          "notes": "重音在第一音节；-ache 读 /eɪk/，别按海报的 ['hederk] 把 /eɪ/ 读成 r 音节。",
-          "slowIpa": "ˈhɛ deɪk"
-        },
-        "register": {
-          "explanation": "日常口语核心词；have a headache 是最基本的身体不适表达之一。",
-          "level": "日常口语"
-        },
-        "sense": "A continuous pain in the head; also used figuratively for a person or problem that causes a lot of trouble.",
-        "synonyms": [
-          "head pain",
-          "migraine (severe, one-sided)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA ['hederk] 严重失真，已重标。区分 headache（普通头痛）与 migraine（偏头痛，常伴恶心、怕光）——别把所有头痛都说成 migraine。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "头",
-            "pos": "noun",
-            "word": "head"
+            "term": "headache",
+            "chinese": "头痛",
+            "ipa": "/ˈhɛdˌeɪk/",
+            "originalMeaning": "A continuous pain in the head, dull, throbbing or sharp; figuratively, a person or problem that causes ongoing trouble.",
+            "synonyms": [
+              "migraine",
+              "head pain"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I get a headache if I skip my morning coffee.",
+              "Switching to the new software has been a huge headache for the whole team."
+            ],
+            "historicalEvolution": "From Old English 'heafodece', from 'heafod' (head) and 'ece' (ache). The figurative sense of a troublesome problem is recorded from the 1930s, especially in American English."
           },
           {
-            "chinese": "疼痛（持续性的）",
-            "pos": "noun",
-            "word": "ache"
+            "term": "splitting headache",
+            "chinese": "剧烈头痛",
+            "ipa": "/ˌsplɪɾɪŋ ˈhɛdˌeɪk/",
+            "originalMeaning": "A very severe headache, as if the head were splitting open.",
+            "synonyms": [
+              "pounding headache",
+              "throbbing headache",
+              "migraine"
+            ],
+            "antonyms": [
+              "mild headache"
+            ],
+            "examples": [
+              "I woke up with a splitting headache and couldn't look at my phone.",
+              "The music was so loud I left with a splitting headache."
+            ],
+            "historicalEvolution": "'Splitting' in the sense of extremely painful has been used of headaches since the 1800s."
           },
           {
-            "chinese": "偏头痛",
-            "pos": "noun",
-            "word": "migraine"
+            "term": "a real headache",
+            "chinese": "很头疼的事；麻烦事",
+            "ipa": "/ə ˌril ˈhɛdˌeɪk/",
+            "originalMeaning": "Something that causes a lot of trouble, frustration or work; informal.",
+            "synonyms": [
+              "a pain",
+              "a hassle",
+              "a nightmare"
+            ],
+            "antonyms": [
+              "a breeze",
+              "a piece of cake"
+            ],
+            "examples": [
+              "Parking downtown is a real headache on weekends.",
+              "Getting all the permits for the renovation turned out to be a real headache."
+            ],
+            "historicalEvolution": "Extends the figurative sense of 'headache' that became common in American English in the 1930s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhɛd.ˌeɪk/",
+          "fastIpa": "/ˈhɛdeɪk/",
+          "carefulSpeakerGuide": "HED-ake, main stress on HED. 'Head' has the short 'e' and a d that links straight into 'ache', which sounds like 'ake' (the 'ch' is a k).",
+          "fastSpeechFeatures": [
+            "The d of 'head' links into the vowel of 'ache': 'he-dake'.",
+            "Plural 'headaches' ends in /ks/."
+          ],
+          "intonationAndChunking": "I have a HEADache↘; It's a REAL HEADache↘, with stress on REAL and HEAD.",
+          "keyDifference": "Say 'ache' as 'ake' /eɪk/, not with a 'ch' sound, and stress HEAD."
+        },
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "headache",
+              "explanation": "Countable: 'I have a headache', not 'I have headache' or 'my head is headache'. Collocations: get, have, give someone a headache; a bad, mild, pounding, splitting headache. Same pattern as 'stomachache', 'toothache', 'backache'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an office worker sits at a desk with eyes closed, pressing her fingertips to her temples in pain, a glass of water beside her keyboard; medium close-up, harsh overhead office lighting with a window softly blurred behind. No illustration, animation, 3D render, collage, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhɛdeɪk/"
       },
       "chinese": "头痛",
       "id": "19",
       "image": "vocab/cold-and-flu/19.webp",
-      "ipa": "ˈhɛdeɪk",
+      "ipa": "/ˈhɛdeɪk/",
       "word": "headache"
     }
   ]

@@ -12,1314 +12,1976 @@
       "id": "01",
       "word": "cheekbone",
       "chinese": "颧骨",
-      "ipa": "ˈtʃikˌboʊn",
+      "ipa": "/ˈtʃikboʊn/",
       "image": "vocab/facial-features/01.webp",
       "analysis": {
-        "sense": "The bone under each eye that shapes the middle of your face; high cheekbones are often seen as a beauty feature.",
-        "definition": "The prominent bone on each side of the face below the eye; it forms the cheek's shape and connects the face to the skull.",
-        "examples": [
-          "Her high cheekbones give her face a strong, defined look.",
-          "He bruised his cheekbone in the fall but nothing was broken."
-        ],
-        "forms": [
-          "cheekbones"
-        ],
-        "wordFamily": [
-          {
-            "word": "cheek",
-            "pos": "noun",
-            "chinese": "脸颊"
-          },
-          {
-            "word": "bone",
-            "pos": "noun",
-            "chinese": "骨头"
-          }
-        ],
-        "synonyms": [
-          "zygomatic bone"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cheek"
-        ],
-        "history": "复合词：cheek（脸颊，源自古英语 ceace）加 bone（骨头，源自古英语 ban）；字面就是『脸颊上的骨头』，解剖学正式名是 zygomatic bone（颧骨）。",
-        "mnemonic": "cheekbone = cheek（脸颊）+ bone（骨头）：摸一摸眼睛下面那块硬骨头，就是脸颊的骨头。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Cheekbone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与美容、健身内容里高频（high cheekbones）；解剖学正式场合多用 zygomatic bone。"
-        },
+        "translation": "颧骨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是描述长相时两地都用的普通词。",
+          "explanation": "Yes — 'cheekbone' is the everyday American word for this bone, shared with British English; doctors may say 'zygomatic bone', but nobody else does.",
           "evidence": [
-            "美国美容内容里常说 high cheekbones",
-            "美式发音 cheek 读 /tʃik/，不带长音标记"
+            "Beauty and makeup writing in the US constantly says 'high cheekbones' and 'highlight your cheekbones'.",
+            "The anatomical term 'zygomatic bone' appears only in medical or dental contexts.",
+            "It is most often used in the plural, since people have two and talk about them as a pair."
           ]
         },
+        "terms": [
+          {
+            "term": "cheekbone",
+            "chinese": "颧骨",
+            "ipa": "/ˈtʃikˌboʊn/",
+            "originalMeaning": "The bone on each side of the face below the eye that gives the upper cheek its shape and prominence. Neutral, everyday word; usually plural when describing someone's looks.",
+            "synonyms": [
+              "zygomatic bone",
+              "cheek"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She swept a little bronzer along her cheekbones before heading out.",
+              "The hockey puck hit him right on the cheekbone, and it swelled up overnight."
+            ],
+            "historicalEvolution": "A simple compound of 'cheek' (Old English ceace, which first meant the jaw) and 'bone' (Old English ban). It has been used for this facial bone since Middle English."
+          },
+          {
+            "term": "high cheekbones",
+            "chinese": "高颧骨；颧骨高",
+            "ipa": "/ˌhaɪ ˈtʃikˌboʊnz/",
+            "originalMeaning": "Cheekbones set high and prominent on the face, commonly regarded in American culture as an attractive, model-like feature.",
+            "synonyms": [
+              "prominent cheekbones",
+              "sculpted cheekbones",
+              "chiseled features"
+            ],
+            "antonyms": [
+              "flat cheekbones",
+              "full cheeks"
+            ],
+            "examples": [
+              "With those high cheekbones, he gets asked all the time if he models.",
+              "The casting call was looking for an actress with high cheekbones and dark hair."
+            ],
+            "historicalEvolution": "The phrase grew out of descriptive physical writing in the 19th century and became a fixed compliment in fashion and Hollywood talk during the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃik ˌboʊn",
-          "fastIpa": "ˈtʃikˌboʊn",
-          "notes": "主重音在第一音节；bone 读 /boʊn/ 双元音，海报把这个音写成了 oo，本卡已按美式重标。"
+          "slowIpa": "/ˈtʃik.ˌboʊn/",
+          "fastIpa": "/ˈtʃikboʊn/",
+          "carefulSpeakerGuide": "CHEEK-bone: two syllables, main stress on CHEEK. 'Cheek' has a long, tense i and starts with tʃ, not ts; 'bone' has the gliding oʊ and must end in a clear n, not ŋ.",
+          "fastSpeechFeatures": [
+            "The k of 'cheek' is usually unreleased before b, so the two consonants run together.",
+            "The plural 'cheekbones' ends in a voiced z sound: /ˈtʃikˌboʊnz/."
+          ],
+          "intonationAndChunking": "Compound noun with front stress: CHEEKbone. In the phrase it shifts: 'HIGH CHEEKbones ↘', with 'high' and 'cheek' both strong.",
+          "keyDifference": "End 'bone' with the tongue tip on the ridge behind the teeth (n), not at the back (ŋ), so it does not sound like 'boang'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 bone 的 /oʊ/ 误写成 oo，已订正。夸人颧骨好看的固定说法是 high cheekbones（高颧骨）。"
+        "grammar": {
+          "structure": "Countable compound noun (noun + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cheekbone",
+              "explanation": "Plural 'cheekbones', and the plural is the normal form when describing a face: 'She has great cheekbones.' The singular is used for one side, often in injury talk: 'a fractured cheekbone'. Written as one word, not 'cheek bone'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up portrait of a young woman in three-quarter profile by a window, soft side light catching her prominent cheekbones, a makeup artist's brush lightly touching the top of one cheekbone, shallow depth of field, natural skin texture. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈtʃikboʊn/"
       }
     },
     {
       "id": "02",
       "word": "jawline",
       "chinese": "下颌线",
-      "ipa": "ˈdʒɔˌlaɪn",
+      "ipa": "/ˈdʒɑlaɪn/",
       "image": "vocab/facial-features/02.webp",
       "analysis": {
-        "sense": "The line formed by the lower jaw along the bottom edge of the face; a sharp jawline is widely seen as attractive.",
-        "definition": "The outline of the lower jaw from ear to chin; in beauty and fitness talk, a defined or sharp jawline is a desired facial feature.",
-        "examples": [
-          "Losing weight made his jawline much more defined.",
-          "The photo was taken from an angle that showed off her jawline."
-        ],
-        "forms": [
-          "jawlines"
-        ],
-        "wordFamily": [
-          {
-            "word": "jaw",
-            "pos": "noun",
-            "chinese": "下颌"
-          },
-          {
-            "word": "line",
-            "pos": "noun",
-            "chinese": "线条"
-          }
-        ],
-        "synonyms": [
-          "jaw contour"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "jaw"
-        ],
-        "history": "复合词：jaw（下颌）加 line（线条），20 世纪后期随美容与健身文化流行起来，字面就是『下颌的线条』，中文网络说法『下颌线』正是它的直译。",
-        "mnemonic": "jawline = jaw（下颌）+ line（线）：沿着下巴边缘描出的那条线，就是下颌线。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Jawline' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与社交媒体美容内容里高频；sharp / defined jawline 是最常见的搭配。"
-        },
+        "translation": "下颌线；下巴轮廓",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；下颌线审美是美国健身与美容内容里的热门话题。",
+          "explanation": "Yes — 'jawline' is the standard American word for the outline of the lower jaw, very common in beauty, fitness and grooming talk.",
           "evidence": [
-            "美国健身博主常说 a sharp jawline",
-            "搭配 chiseled jawline（轮廓分明的下颌线）在美国媒体里很常见"
+            "'A sharp jawline' and 'a defined jawline' are stock phrases in US skincare, cosmetic-procedure and fitness marketing.",
+            "Barbers and men's grooming content talk about beards that 'shape the jawline'.",
+            "It is a neutral, everyday word, not slang, and is spelled as one word."
           ]
         },
+        "terms": [
+          {
+            "term": "jawline",
+            "chinese": "下颌线；下巴轮廓",
+            "ipa": "/ˈdʒɔˌlaɪn/",
+            "originalMeaning": "The outline of the lower jaw, running from below the ear to the chin, as it shapes the bottom of the face. Used mostly when judging appearance.",
+            "synonyms": [
+              "jaw",
+              "jaw contour",
+              "chin line"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He grew a short beard to give his jawline a little more definition.",
+              "Her jawline looks sharper since she started sleeping better and cutting back on salt."
+            ],
+            "historicalEvolution": "Formed in English from 'jaw' and 'line'; it is recorded from the early 20th century. 'Jaw' itself appears in late Middle English, perhaps from Old French joue 'cheek', though its origin is uncertain."
+          },
+          {
+            "term": "sharp jawline",
+            "chinese": "清晰的下颌线；下颌线分明",
+            "ipa": "/ˌʃɑrp ˈdʒɔˌlaɪn/",
+            "originalMeaning": "A jawline with a clear, angular edge and little softness under it, widely praised as attractive; also said as 'a defined' or 'chiseled jawline'.",
+            "synonyms": [
+              "defined jawline",
+              "chiseled jaw",
+              "strong jaw"
+            ],
+            "antonyms": [
+              "soft jawline",
+              "double chin"
+            ],
+            "examples": [
+              "The new Superman actor has the kind of sharp jawline casting directors love.",
+              "Good posture alone can make your jawline look sharper in photos."
+            ],
+            "historicalEvolution": "'Sharp' meaning clearly outlined is old, but 'sharp jawline' as a beauty ideal spread with fashion photography and, more recently, social media and cosmetic-procedure marketing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒɔ ˌlaɪn",
-          "fastIpa": "ˈdʒɔˌlaɪn",
-          "notes": "主重音在第一音节；jaw 读 /dʒɔ/，美式不拖长音，海报的长音标记已去掉。"
+          "slowIpa": "/ˈdʒɔ.ˌlaɪn/",
+          "fastIpa": "/ˈdʒɑlaɪn/",
+          "carefulSpeakerGuide": "JAW-line: main stress on JAW, secondary on line. Start with dʒ (like 'judge'), not a soft Chinese j; the vowel is an open ɔ or ɑ. Make the l in 'line' with the tongue tip up, and end with a clear n.",
+          "fastSpeechFeatures": [
+            "Many Americans merge 'caught' and 'cot', so 'jaw' is often ɑ rather than ɔ.",
+            "The vowel of 'jaw' flows straight into the l with no break."
+          ],
+          "intonationAndChunking": "Front-stressed compound: JAWline. In the phrase, both adjective and noun get stress: 'a SHARP JAWline ↘'.",
+          "keyDifference": "Give 'jaw' a full open vowel and a voiced dʒ start; a narrow or unvoiced start makes it sound like 'chaw' or 'joe'."
         },
-        "usageNotes": "jawline 指整条下颌轮廓线；单个下颌骨是 jaw，下巴尖是 chin，三者别混。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "jawline",
+              "explanation": "Usually singular, because a face has one jawline: 'He has a strong jawline.' Plural 'jawlines' only when comparing people. Typically modified by adjectives such as sharp, defined, strong, soft, square."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 side-profile photo of a clean-shaven man in his thirties against a plain gray studio wall, hard side light outlining his jaw from ear to chin, head slightly raised, crisp focus, neutral expression. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈdʒɑlaɪn/"
       }
     },
     {
       "id": "03",
       "word": "eye",
       "chinese": "眼睛",
-      "ipa": "aɪ",
+      "ipa": "/aɪ/",
       "image": "vocab/facial-features/03.webp",
       "analysis": {
-        "sense": "The organ you see with; also used in many everyday phrases about looking, attention, and judgment.",
-        "definition": "One of the two organs of sight on the face; as a verb, to look at something closely or with interest.",
-        "examples": [
-          "She has dark brown eyes and long lashes.",
-          "He eyed the last slice of pizza but didn't take it."
-        ],
-        "forms": [
-          "eyes",
-          "eyed",
-          "eyeing"
-        ],
-        "wordFamily": [
-          {
-            "word": "eyeball",
-            "pos": "noun",
-            "chinese": "眼球"
-          },
-          {
-            "word": "eyelid",
-            "pos": "noun",
-            "chinese": "眼皮；眼睑"
-          },
-          {
-            "word": "eyebrow",
-            "pos": "noun",
-            "chinese": "眉毛"
-          }
-        ],
-        "synonyms": [
-          "sight organ"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "I"
-        ],
-        "history": "源自古英语 eage，与德语 Auge 同源，是英语里最古老的核心词之一；因为眼睛是观察的中心，后来引申出『注目、鉴别力』等大量短语，如 keep an eye on。",
-        "mnemonic": "eye 和 I 同音：『我』用眼睛看世界——记住这对同音词，eye 就是眼睛。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Eye' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词，口语书面都高频；动词义 eye（盯着看）也常见于日常叙述。"
-        },
+        "translation": "眼睛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，发音与用法无差异。",
+          "explanation": "Yes — 'eye' is the basic word in all English, and Americans use it in many everyday idioms about watching and paying attention.",
           "evidence": [
-            "美国口语高频短语 keep an eye on it",
-            "eye contact（眼神交流）是美国社交礼仪常用词"
+            "It is one of the most frequent body-part words in American English.",
+            "Idioms such as 'keep an eye on' and 'see eye to eye' are used across all registers, from offices to parenting.",
+            "As a verb, 'eye' means to look at something with interest: 'She eyed the last slice of pizza.'"
           ]
         },
+        "terms": [
+          {
+            "term": "eye",
+            "chinese": "眼睛",
+            "ipa": "/aɪ/",
+            "originalMeaning": "One of the two organs of sight in the face. Also used as a verb meaning to look at something closely, often with desire or suspicion.",
+            "synonyms": [
+              "peeper",
+              "orb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got sunscreen in my eye and couldn't open it for a minute.",
+              "The kids were eyeing the cookies on the counter."
+            ],
+            "historicalEvolution": "From Old English eage, from a Germanic word related to German Auge, and ultimately to the Indo-European root behind Latin oculus. The spelling 'eye' settled in early modern English while the sound shifted to the modern aɪ."
+          },
+          {
+            "term": "keep an eye on",
+            "chinese": "留意；照看",
+            "ipa": "/ˌkip ən ˈaɪ ɑn/",
+            "originalMeaning": "To watch someone or something regularly so that it stays safe or so you notice changes; literally, to keep your gaze on it.",
+            "synonyms": [
+              "watch",
+              "keep tabs on",
+              "monitor",
+              "look after"
+            ],
+            "antonyms": [
+              "neglect",
+              "ignore",
+              "lose track of"
+            ],
+            "examples": [
+              "Can you keep an eye on my laptop while I grab a coffee?",
+              "We're keeping an eye on the storm, but the flight should still leave on time."
+            ],
+            "historicalEvolution": "Phrases with 'eye' meaning watchful attention go back to Middle English. 'Keep an eye on' became a fixed idiom by the 18th century and is now completely ordinary."
+          },
+          {
+            "term": "see eye to eye",
+            "chinese": "意见一致",
+            "ipa": "/ˌsi ˈaɪ tə ˈaɪ/",
+            "originalMeaning": "To agree with someone; usually used in the negative to say people disagree, as in 'we don't see eye to eye'.",
+            "synonyms": [
+              "agree",
+              "be on the same page",
+              "be of one mind"
+            ],
+            "antonyms": [
+              "disagree",
+              "clash",
+              "butt heads"
+            ],
+            "examples": [
+              "My sister and I don't see eye to eye on politics, so we avoid it at Thanksgiving.",
+              "The two founders finally saw eye to eye on the hiring plan."
+            ],
+            "historicalEvolution": "The wording comes from the King James Bible (Isaiah 52:8), where it meant seeing face to face. By the 19th century it had taken on its modern meaning of agreeing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "aɪ",
-          "fastIpa": "aɪ",
-          "notes": "只有一个音 /aɪ/，与代词 I 完全同音，靠语境区分。"
+          "slowIpa": "/aɪ/",
+          "fastIpa": "/aɪ/",
+          "carefulSpeakerGuide": "EYE: one syllable, identical to 'I'. It is a full diphthong that starts open (a) and glides up toward ɪ; do not shorten it to a flat a.",
+          "fastSpeechFeatures": [
+            "In 'keep an eye on', 'an' links to 'eye' and 'eye' links to 'on' with a light y-glide: 'kee-pə-NAI-yon'.",
+            "In 'see eye to eye', 'to' reduces to tə."
+          ],
+          "intonationAndChunking": "In idioms the stress falls on 'eye': 'keep an EYE on it ↘'; 'we don't see EYE to EYE ↘'.",
+          "keyDifference": "Link the words around 'eye' so 'an eye on' sounds like one smooth chunk, instead of separate words with glottal stops."
         },
-        "usageNotes": "eye 是整个器官的统称；指眼球本体用 eyeball，指有色部分用 iris，黑眼珠中心用 pupil。"
+        "grammar": {
+          "structure": "Countable noun; also a transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "eye",
+              "explanation": "Plural 'eyes'. As a verb it is regular and transitive: eye, eyed, eyeing (also spelled eying); 'He eyed the stranger suspiciously.' Common derivatives: eyesight, eyewitness, eye-catching."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a mother at a sunny playground bench, looking up from her phone to watch her small son on the slide, her attentive eyes clearly in focus in the foreground, warm afternoon light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/aɪ/"
       }
     },
     {
       "id": "04",
       "word": "ear",
       "chinese": "耳朵",
-      "ipa": "ɪr",
+      "ipa": "/ɪr/",
       "image": "vocab/facial-features/04.webp",
       "analysis": {
-        "sense": "The organ you hear with, on each side of the head; also the outer part you can see.",
-        "definition": "One of the two organs of hearing on the sides of the head, including the visible outer part and the inner structures.",
-        "examples": [
-          "She tucked her hair behind her ear.",
-          "He has a good ear for music and picks up songs fast."
-        ],
-        "forms": [
-          "ears"
-        ],
-        "wordFamily": [
-          {
-            "word": "eardrum",
-            "pos": "noun",
-            "chinese": "耳膜；鼓膜"
-          },
-          {
-            "word": "earlobe",
-            "pos": "noun",
-            "chinese": "耳垂"
-          },
-          {
-            "word": "earring",
-            "pos": "noun",
-            "chinese": "耳环；耳钉"
-          }
-        ],
-        "synonyms": [
-          "hearing organ"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ere"
-        ],
-        "history": "源自古英语 eare，与拉丁语 auris（耳朵）同出一个印欧词根；因为听与辨音都靠耳朵，引申出 an ear for music（音乐鉴赏力）这类说法。",
-        "mnemonic": "ear 藏在 hear（听）里面：拿掉 h，听声音的器官就是 ear。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Ear' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；play by ear（随机应变）等习语在美国口语里也很常见。"
-        },
+        "translation": "耳朵",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音带明显的 r 音 /ɪr/。",
+          "explanation": "Yes — 'ear' is the basic word everywhere, and American English uses it in common idioms such as 'play it by ear' and 'I'm all ears'.",
           "evidence": [
-            "美国口语习语 play by ear",
-            "美式读法 ear 带 r 音，与海报标音方向一致"
+            "It names both the visible outer ear and the hearing organ as a whole.",
+            "'Play it by ear' (improvise without a plan) is extremely common in American planning talk.",
+            "'An ear for' something means natural skill at hearing it: 'an ear for music', 'an ear for languages'."
           ]
         },
+        "terms": [
+          {
+            "term": "ear",
+            "chinese": "耳朵",
+            "ipa": "/ɪr/",
+            "originalMeaning": "One of the two organs of hearing on the sides of the head, including the visible outer part; by extension, the ability to hear or appreciate sounds.",
+            "synonyms": [
+              "hearing",
+              "lug"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My ears are still ringing from the concert last night.",
+              "She has a great ear for accents and can imitate anyone."
+            ],
+            "historicalEvolution": "From Old English eare, from a Germanic word related to German Ohr and, further back, to Latin auris. The meaning of musical or linguistic sensitivity developed by the 15th century."
+          },
+          {
+            "term": "play it by ear",
+            "chinese": "见机行事；随机应变",
+            "ipa": "/ˌpleɪ ɪt baɪ ˈɪr/",
+            "originalMeaning": "To decide what to do as things happen instead of planning ahead; literally, to play music by listening rather than reading notes.",
+            "synonyms": [
+              "wing it",
+              "improvise",
+              "go with the flow"
+            ],
+            "antonyms": [
+              "plan ahead",
+              "stick to the script"
+            ],
+            "examples": [
+              "We don't have a dinner reservation, so let's just play it by ear.",
+              "I'm not sure how long the meeting will run; I'll play it by ear."
+            ],
+            "historicalEvolution": "Playing music 'by ear' is recorded from the 17th century. The figurative 'play it by ear', meaning to improvise in any situation, became common in the 20th century."
+          },
+          {
+            "term": "all ears",
+            "chinese": "洗耳恭听",
+            "ipa": "/ˌɔl ˈɪrz/",
+            "originalMeaning": "Listening eagerly and with full attention; used in 'I'm all ears' to invite someone to speak.",
+            "synonyms": [
+              "listening closely",
+              "attentive",
+              "eager to hear"
+            ],
+            "antonyms": [
+              "not listening",
+              "tuned out"
+            ],
+            "examples": [
+              "You have a better idea? I'm all ears.",
+              "The kids were all ears when Grandpa started telling stories about the war."
+            ],
+            "historicalEvolution": "The image of being made entirely of ears appears in English writing by the 17th century. 'I'm all ears' is now a fixed, often slightly playful, conversational formula."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪr",
-          "fastIpa": "ɪr",
-          "notes": "单音节，美式读 /ɪr/ 带 r 音，别读成英式的 /ɪə/。"
+          "slowIpa": "/ɪr/",
+          "fastIpa": "/ɪr/",
+          "carefulSpeakerGuide": "EAR: one syllable, the vowel of 'it' gliding into a strong American r. Do not add a vowel after r ('ee-ah') and do not drop the r as in British speech.",
+          "fastSpeechFeatures": [
+            "Before r the vowel is often slightly closer, near i: 'ear' sounds like 'eer'.",
+            "In 'all ears' the l of 'all' is dark and links straight into 'ears'."
+          ],
+          "intonationAndChunking": "Stress lands on 'ear' at the end of the idioms: 'let's play it by EAR ↘'; 'I'm all EARS ↘'.",
+          "keyDifference": "Curl into a real r at the end; without it, 'ear' sounds like the British 'eah' or like 'year' with a missing y."
         },
-        "usageNotes": "ear 是统称；软软的下端是 earlobe（耳垂），里面的薄膜是 eardrum（耳膜）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ear",
+              "explanation": "Plural 'ears'. Used in the singular, without a plural, for the sense of sensitivity: 'an ear for music', 'a good ear'. Prepositions: 'in your ear', 'behind your ear'. Related words: earache, earring, earplug, earful."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young man in a quiet café cupping a hand behind his ear and leaning toward a friend across the table to hear her better, shallow depth of field, warm indoor light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪr/"
       }
     },
     {
       "id": "05",
       "word": "nose",
       "chinese": "鼻子",
-      "ipa": "noʊz",
+      "ipa": "/noʊz/",
       "image": "vocab/facial-features/05.webp",
       "analysis": {
-        "sense": "The part of the face between the eyes and the mouth that you breathe and smell with.",
-        "definition": "The facial organ used for breathing and smelling; also, by extension, a sense of smell or the front tip of something, like a plane.",
-        "examples": [
-          "She wrinkled her nose at the bad smell.",
-          "The dog's nose is always wet and cold."
-        ],
-        "forms": [
-          "noses",
-          "nosed",
-          "nosing"
-        ],
-        "wordFamily": [
-          {
-            "word": "nostril",
-            "pos": "noun",
-            "chinese": "鼻孔"
-          },
-          {
-            "word": "nasal",
-            "pos": "adjective",
-            "chinese": "鼻的；鼻腔的"
-          }
-        ],
-        "synonyms": [
-          "snout（多指动物）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "knows"
-        ],
-        "history": "源自古英语 nosu，与德语 Nase 同源；因为鼻子总在最前面探路，英语里 poke your nose into（多管闲事）、follow your nose（凭直觉走）都由它而来。",
-        "mnemonic": "nose 和 knows 同音：鼻子最『知道』味道——闻一闻就 knows（知道）是什么。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Nose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词，口语书面都高频。"
-        },
+        "translation": "鼻子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读 /noʊz/，海报把 /oʊ/ 写成了 oo，已订正。",
+          "explanation": "Yes — 'nose' is the basic word everywhere; Americans also use it in very common phrases like 'blow your nose' and 'right under your nose'.",
           "evidence": [
-            "美国口语短语 right under your nose（就在眼皮底下）",
-            "美式发音 nose 是双元音 /oʊ/ 起头"
+            "'Blow your nose' is the only everyday way to say clearing the nose into a tissue.",
+            "'A runny nose' and 'a stuffy nose' are the standard American cold-symptom phrases.",
+            "Informal synonyms such as 'schnoz' are joking and much rarer."
           ]
         },
+        "terms": [
+          {
+            "term": "nose",
+            "chinese": "鼻子",
+            "ipa": "/noʊz/",
+            "originalMeaning": "The part of the face above the mouth used for breathing and smelling; by extension, a sense of smell or an instinct for finding something.",
+            "synonyms": [
+              "schnoz",
+              "snout"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My nose has been running all day; I think I'm getting a cold.",
+              "She has a real nose for a good story, which makes her a great reporter."
+            ],
+            "historicalEvolution": "From Old English nosu, related to German Nase and Latin nasus. The figurative sense of an instinct for something developed by the 17th century."
+          },
+          {
+            "term": "blow your nose",
+            "chinese": "擤鼻涕",
+            "ipa": "/ˌbloʊ jɚ ˈnoʊz/",
+            "originalMeaning": "To clear mucus from your nose by breathing out hard through it into a tissue or handkerchief.",
+            "synonyms": [
+              "clear your nose"
+            ],
+            "antonyms": [
+              "sniffle"
+            ],
+            "examples": [
+              "Here's a tissue; go ahead and blow your nose.",
+              "He kept blowing his nose all through the movie."
+            ],
+            "historicalEvolution": "'Blow' in the sense of forcing air out is Old English; 'blow one's nose' is recorded from late Middle English and has stayed the standard phrase."
+          },
+          {
+            "term": "right under your nose",
+            "chinese": "就在眼皮底下",
+            "ipa": "/ˌraɪt ˌʌndɚ jɚ ˈnoʊz/",
+            "originalMeaning": "Very close to you or happening openly in front of you, yet unnoticed.",
+            "synonyms": [
+              "in plain sight",
+              "in front of you"
+            ],
+            "antonyms": [
+              "far away",
+              "out of sight"
+            ],
+            "examples": [
+              "I searched everywhere for my keys, and they were right under my nose.",
+              "The manager was stealing from the company right under the owner's nose."
+            ],
+            "historicalEvolution": "'Under one's nose' meaning close at hand dates from the 16th century, and the sense of something happening unnoticed followed naturally from it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "noʊz",
-          "fastIpa": "noʊz",
-          "notes": "单音节；no 读双元音 /oʊ/ 再滑到 /z/，别读成单个长音 /u/。"
+          "slowIpa": "/noʊz/",
+          "fastIpa": "/noʊz/",
+          "carefulSpeakerGuide": "NOSE: one syllable, n plus the gliding vowel oʊ and a voiced z at the end. Keep the z buzzing; do not turn it into s ('nose' vs 'gross').",
+          "fastSpeechFeatures": [
+            "In 'blow your nose', 'your' reduces to jɚ.",
+            "Final z often links into a following vowel: 'nose is' sounds like 'no-zis'."
+          ],
+          "intonationAndChunking": "Stress falls on 'nose' at the end of the phrases: 'blow your NOSE ↘'; 'right under my NOSE ↘'.",
+          "keyDifference": "Voice the final z and keep the vowel a glide (oʊ); a flat o with a final s makes it sound like 'nos' or 'gnaws'."
         },
-        "usageNotes": "⚠️ 海报 IPA [nooz] 把双元音误写成长音，已按美式 noʊz 重标。鼻孔是 nostril，鼻子的形容词是 nasal。"
+        "grammar": {
+          "structure": "Countable noun; also an intransitive verb in 'nose around'",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "nose",
+              "explanation": "Plural 'noses'. As a verb it is regular: 'nose around' means to snoop, and 'nose ahead' means to move forward slightly. Related words: nosy (nosey), nosebleed, nose job."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman with a cold sitting on a couch wrapped in a blanket, blowing her nose into a tissue, a box of tissues and a mug of tea beside her, soft daylight from a window. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/noʊz/"
       }
     },
     {
       "id": "06",
       "word": "eyeball",
       "chinese": "眼球",
-      "ipa": "ˈaɪˌbɔl",
+      "ipa": "/ˈaɪbɑɫ/",
       "image": "vocab/facial-features/06.webp",
       "analysis": {
-        "sense": "The whole round ball of the eye, including the white, the iris, and the pupil.",
-        "definition": "The globe-shaped organ inside the eye socket — the entire eye structure, not just the part you see in the mirror.",
-        "examples": [
-          "The doctor examined his eyeball for signs of injury.",
-          "Don't stare at the sun — it can damage your eyeballs."
-        ],
-        "forms": [
-          "eyeballs",
-          "eyeballed",
-          "eyeballing"
-        ],
-        "wordFamily": [
-          {
-            "word": "eye",
-            "pos": "noun",
-            "chinese": "眼睛"
-          },
-          {
-            "word": "ball",
-            "pos": "noun",
-            "chinese": "球"
-          }
-        ],
-        "synonyms": [
-          "globe of the eye"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "eye"
-        ],
-        "history": "复合词：eye（眼睛）加 ball（球），16 世纪起用，因为眼球的形状就是一个球体；现代口语又引申出 eyeball（盯着估量、目测）的动词用法。",
-        "mnemonic": "eyeball = eye + ball：眼睛里的那个『球』，形状说明一切。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Eyeball' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里说眼球本体时用它；医学写作里更常用 globe 或直接说 eye。"
-        },
+        "translation": "眼球；眼珠",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 eyeball it（目测一下）是很地道的说法。",
+          "explanation": "Yes — 'eyeball' is the normal word for the whole ball of the eye, and Americans also use it informally as a verb meaning to estimate by looking.",
           "evidence": [
-            "美国人常说 just eyeball it（目测就行）",
-            "美式发音第二音节带次重音 /ˌbɔl/"
+            "In medical talk it is the plain word for the globe of the eye.",
+            "'Just eyeball it' is a very common American kitchen and workshop phrase for measuring without tools.",
+            "'Up to my eyeballs' (overwhelmed) is informal American usage."
           ]
         },
+        "terms": [
+          {
+            "term": "eyeball",
+            "chinese": "眼球；眼珠",
+            "ipa": "/ˈaɪˌbɔl/",
+            "originalMeaning": "The round, ball-shaped organ of the eye inside the socket, including the white, iris and pupil. As an informal verb, to look at someone hard, or to estimate by eye.",
+            "synonyms": [
+              "eye",
+              "globe of the eye"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor shone a light on my eyeball to check for a scratch.",
+              "The bouncer eyeballed my ID for a long time before letting me in."
+            ],
+            "historicalEvolution": "Formed from 'eye' and 'ball' in the late 16th century. The informal verb meaning to stare at or size up someone is 20th-century American slang that is now widely used."
+          },
+          {
+            "term": "eyeball it",
+            "chinese": "目测；凭眼估计",
+            "ipa": "/ˈaɪˌbɔl ɪt/",
+            "originalMeaning": "To estimate an amount or measurement by looking rather than measuring precisely. Informal and very common in cooking and DIY.",
+            "synonyms": [
+              "estimate",
+              "guesstimate",
+              "ballpark it"
+            ],
+            "antonyms": [
+              "measure precisely"
+            ],
+            "examples": [
+              "I never use a measuring cup for rice; I just eyeball it.",
+              "Don't eyeball the cut; use a tape measure so the shelves line up."
+            ],
+            "historicalEvolution": "This extends the American slang verb 'eyeball' (to look at closely), recorded from the early 20th century; the estimate sense became common in later 20th-century everyday talk."
+          },
+          {
+            "term": "up to my eyeballs",
+            "chinese": "忙得不可开交；深陷其中",
+            "ipa": "/ˌʌp tə maɪ ˈaɪˌbɔlz/",
+            "originalMeaning": "Having an overwhelming amount of something, usually work or debt; literally, buried up to the level of your eyes.",
+            "synonyms": [
+              "swamped",
+              "snowed under",
+              "up to my neck"
+            ],
+            "antonyms": [
+              "free",
+              "caught up"
+            ],
+            "examples": [
+              "I'm up to my eyeballs in grading this week, so let's meet next Monday.",
+              "After college they were up to their eyeballs in student loans."
+            ],
+            "historicalEvolution": "One of several 'up to the ...' exaggerations (up to my neck, up to my ears). The eyeballs version is informal and became common in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ ˌbɔl",
-          "fastIpa": "ˈaɪˌbɔl",
-          "notes": "主重音在第一音节；ball 读 /bɔl/，美式不加长音标记，海报标音已按美式调整。"
+          "slowIpa": "/ˈaɪ.ˌbɔl/",
+          "fastIpa": "/ˈaɪbɑɫ/",
+          "carefulSpeakerGuide": "EYE-ball: main stress on EYE, secondary on ball. 'Ball' ends with a dark l: lift the back of the tongue and touch the tip to the ridge; do not replace it with an o or w sound.",
+          "fastSpeechFeatures": [
+            "Final l is dark (ɫ), heard as a hollow, back sound.",
+            "With the cot-caught merger, many Americans say 'ball' with ɑ.",
+            "In 'eyeball it', the dark l links to 'it': 'EYE-ba-lit'."
+          ],
+          "intonationAndChunking": "Front-stressed compound: EYEball. As a verb phrase: 'just EYEball it ↘', with 'it' unstressed.",
+          "keyDifference": "Finish 'ball' with a real tongue-tip l; many Chinese speakers end it with an o-like vowel ('bao'), which loses the word."
         },
-        "usageNotes": "eye 是统称（含眼皮等周边），eyeball 专指球体本身；看医生说 my eye hurts 即可，不必说 eyeball。"
+        "grammar": {
+          "structure": "Countable noun; also a regular transitive verb (informal)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "eyeball",
+              "explanation": "Plural 'eyeballs'. As a verb: eyeball, eyeballed, eyeballing; it takes a direct object ('eyeball the distance', 'eyeballed the newcomer'). The verb is informal; in writing prefer 'estimate' or 'look over'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a home cook in a bright kitchen pouring olive oil straight from the bottle into a pan without a measuring spoon, squinting slightly to judge the amount, natural daylight, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈaɪbɑɫ/"
       }
     },
     {
       "id": "07",
       "word": "mouth",
       "chinese": "嘴巴",
-      "ipa": "maʊθ",
+      "ipa": "/maʊθ/",
       "image": "vocab/facial-features/07.webp",
       "analysis": {
-        "sense": "The opening in the face used for eating, speaking, and breathing; the lips and the space inside them.",
-        "definition": "The part of the face below the nose used to eat, drink, speak, and smile; as a verb (pronounced differently) it means to form words silently with the lips.",
-        "examples": [
-          "Open your mouth and say 'ahh,' the dentist said.",
-          "She covered her mouth when she laughed."
-        ],
-        "forms": [
-          "mouths",
-          "mouthed",
-          "mouthing"
-        ],
-        "wordFamily": [
-          {
-            "word": "lip",
-            "pos": "noun",
-            "chinese": "嘴唇"
-          },
-          {
-            "word": "tongue",
-            "pos": "noun",
-            "chinese": "舌头"
-          },
-          {
-            "word": "tooth",
-            "pos": "noun",
-            "chinese": "牙齿"
-          }
-        ],
-        "synonyms": [
-          "lips（侧重唇部）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "mouse"
-        ],
-        "history": "源自古英语 muþ，与德语 Mund 同源；因为嘴是河流与洞口的『出口』，英语里河口、瓶口也都叫 mouth，核心画面始终是『开口』。",
-        "mnemonic": "mouth 里的 ou 发 /aʊ/：张大嘴喊一声『凹』，嘴型正好就是发这个音的样子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Mouth' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；名词读 /maʊθ/，动词读 /maʊð/，是美国课堂爱讲的发音区别。"
-        },
+        "translation": "嘴；嘴巴",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；名词 /θ/、动词 /ð/ 的读音区别两地一致。",
+          "explanation": "Yes — 'mouth' is the basic word everywhere; Americans also use it in idioms about talking, such as 'word of mouth' and 'keep your mouth shut'.",
           "evidence": [
-            "美国牙科常用句 Open your mouth, please",
-            "动词 mouth the words（对口型）在美国口语里常见"
+            "'Word of mouth' is the standard business term for recommendations passed from person to person.",
+            "'Big mouth' and 'keep your mouth shut' are everyday informal phrases about talking too much.",
+            "As a verb, 'mouth' (with a voiced ð) means to form words silently: 'She mouthed thank you.'"
           ]
         },
+        "terms": [
+          {
+            "term": "mouth",
+            "chinese": "嘴；嘴巴",
+            "ipa": "/maʊθ/",
+            "originalMeaning": "The opening in the lower face, with the lips and the space inside, used for eating, drinking and speaking; by extension, a person's way of talking.",
+            "synonyms": [
+              "lips",
+              "trap",
+              "kisser"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't talk with your mouth full.",
+              "From across the room, she mouthed 'call me' and pointed at her phone."
+            ],
+            "historicalEvolution": "From Old English muth, related to German Mund. The verb sense of forming words without sound developed from the earlier sense of speaking pompously."
+          },
+          {
+            "term": "word of mouth",
+            "chinese": "口碑；口口相传",
+            "ipa": "/ˌwɝd əv ˈmaʊθ/",
+            "originalMeaning": "Information or recommendations passed from person to person by talking, rather than through advertising or print.",
+            "synonyms": [
+              "referrals",
+              "buzz",
+              "personal recommendations"
+            ],
+            "antonyms": [
+              "advertising",
+              "marketing"
+            ],
+            "examples": [
+              "The bakery never advertised; it grew entirely through word of mouth.",
+              "Most of our new clients find us by word of mouth."
+            ],
+            "historicalEvolution": "'By word of mouth', meaning by speech rather than in writing, is recorded from the 16th century. The marketing sense of customer recommendation became prominent in the 20th century."
+          },
+          {
+            "term": "keep your mouth shut",
+            "chinese": "闭嘴；守口如瓶",
+            "ipa": "/ˌkip jɚ ˈmaʊθ ˈʃʌt/",
+            "originalMeaning": "To stay silent, especially to avoid revealing a secret or saying something that causes trouble. Blunt and informal.",
+            "synonyms": [
+              "keep quiet",
+              "stay quiet",
+              "keep it to yourself"
+            ],
+            "antonyms": [
+              "blab",
+              "spill the beans",
+              "speak up"
+            ],
+            "examples": [
+              "If you want this surprise party to work, keep your mouth shut around Jen.",
+              "I should have kept my mouth shut instead of criticizing his plan in the meeting."
+            ],
+            "historicalEvolution": "A literal image of closed lips meaning silence, found in English since at least early modern times; the set phrase is common in modern informal speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "maʊθ",
-          "fastIpa": "maʊθ",
-          "notes": "名词读 /maʊθ/，尾音是清辅音 /θ/，舌尖轻触上齿；海报把 /aʊ/ 写成 ao，已订正。"
+          "slowIpa": "/maʊθ/",
+          "fastIpa": "/maʊθ/",
+          "carefulSpeakerGuide": "MOUTH: one syllable, the vowel aʊ as in 'now', ending in the voiceless θ. Put the tongue tip lightly between the teeth and blow; do not end with s or f ('mouse', 'mouf').",
+          "fastSpeechFeatures": [
+            "The verb 'to mouth' ends with voiced ð: /maʊð/.",
+            "The plural 'mouths' is often /maʊðz/ in American speech, though /maʊθs/ is also heard.",
+            "In 'word of mouth', 'of' reduces to ə or əv."
+          ],
+          "intonationAndChunking": "Stress the last content word: 'by word of MOUTH ↘'; 'keep your MOUTH SHUT ↘'.",
+          "keyDifference": "End with a true θ; 'mouth' with s sounds exactly like 'mouse'."
         },
-        "usageNotes": "⚠️ 名词 mouth 读 maʊθ，动词 mouth（对口型）读 maʊð，别读混。嘴唇专指 lip。"
+        "grammar": {
+          "structure": "Countable noun; also a regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mouth",
+              "explanation": "Plural 'mouths'. The verb 'mouth' (mouthed, mouthing) means to say silently or to say insincerely: 'mouthing the lyrics', 'mouthing platitudes'. Related words: mouthful, mouthwash, mouth-watering, loudmouth."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman at a crowded party silently mouthing words to a friend across the room, lips clearly forming a word, hand near her cheek, warm ambient light, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/maʊθ/"
       }
     },
     {
       "id": "08",
       "word": "eardrum",
       "chinese": "耳膜；鼓膜",
-      "ipa": "ˈɪrˌdrʌm",
+      "ipa": "/ˈɪrdrʌm/",
       "image": "vocab/facial-features/08.webp",
       "analysis": {
-        "sense": "The thin piece of skin inside the ear that vibrates when sound hits it, letting you hear.",
-        "definition": "The tympanic membrane — a thin, tight membrane deep in the ear canal that vibrates with sound and can be damaged by very loud noise or pressure.",
-        "examples": [
-          "A loud explosion can burst an eardrum.",
-          "The doctor said my eardrum looks healthy."
-        ],
-        "forms": [
-          "eardrums"
-        ],
-        "wordFamily": [
-          {
-            "word": "ear",
-            "pos": "noun",
-            "chinese": "耳朵"
-          },
-          {
-            "word": "drum",
-            "pos": "noun",
-            "chinese": "鼓"
-          }
-        ],
-        "synonyms": [
-          "tympanic membrane"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "earring"
-        ],
-        "history": "复合词：ear（耳朵）加 drum（鼓）——这层膜受声波震动的方式就像鼓面被敲击，18 世纪解剖学按这个比喻给它命名，医学正式名是 tympanic membrane。",
-        "mnemonic": "eardrum = ear + drum（鼓）：耳朵里有一面小鼓，声音敲在上面你才能听见。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Eardrum' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "日常健康话题里也能用，但本质是解剖名词；医生口头也常说 eardrum，不必用正式名 tympanic membrane。"
-        },
+        "translation": "耳膜；鼓膜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国耳鼻喉科就诊时 eardrum 是医生对患者用的标准说法。",
+          "explanation": "Yes — 'eardrum' is the everyday American word; doctors also use it with patients, saving 'tympanic membrane' for technical writing.",
           "evidence": [
-            "美国儿科常说 ear infection can affect the eardrum",
-            "美式发音 ear 带 r 音 /ɪr/"
+            "'A ruptured eardrum' or 'a perforated eardrum' is how US clinics and health sites name the injury.",
+            "'Tympanic membrane' appears in medical records and textbooks, not conversation.",
+            "People use it hyperbolically for loud noise: 'That music is going to burst my eardrums.'"
           ]
         },
+        "terms": [
+          {
+            "term": "eardrum",
+            "chinese": "耳膜；鼓膜",
+            "ipa": "/ˈɪrˌdrʌm/",
+            "originalMeaning": "The thin, tightly stretched membrane between the outer and middle ear that vibrates when sound waves hit it.",
+            "synonyms": [
+              "tympanic membrane",
+              "tympanum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pressure change on the flight made my eardrums hurt.",
+              "Don't use cotton swabs too deep, or you could damage your eardrum."
+            ],
+            "historicalEvolution": "Formed from 'ear' and 'drum' in the 17th century, comparing the membrane to the stretched skin of a drum. It translates the older Latin-derived 'tympanum', which also means drum."
+          },
+          {
+            "term": "ruptured eardrum",
+            "chinese": "鼓膜穿孔",
+            "ipa": "/ˌrʌptʃɚd ˈɪrˌdrʌm/",
+            "originalMeaning": "A tear or hole in the eardrum, caused by infection, sudden pressure or very loud noise; the standard medical name for this injury in patient-facing language.",
+            "synonyms": [
+              "perforated eardrum",
+              "burst eardrum"
+            ],
+            "antonyms": [
+              "intact eardrum"
+            ],
+            "examples": [
+              "The diver came up too fast and ended up with a ruptured eardrum.",
+              "A ruptured eardrum usually heals on its own within a few weeks."
+            ],
+            "historicalEvolution": "'Rupture', from Latin ruptura 'a breaking', has been used in English medicine since late Middle English; combined with 'eardrum' it became the standard clinical phrase in modern times."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪr ˌdrʌm",
-          "fastIpa": "ˈɪrˌdrʌm",
-          "notes": "主重音在第一音节；drum 读 /drʌm/，中间是短音 /ʌ/。"
+          "slowIpa": "/ˈɪr.ˌdrʌm/",
+          "fastIpa": "/ˈɪrdrʌm/",
+          "carefulSpeakerGuide": "EAR-drum: main stress on EAR. Both syllables contain r: an r-colored 'ear' and the cluster dr in 'drum'. 'Drum' has the short ʌ of 'cup' and ends with closed lips (m).",
+          "fastSpeechFeatures": [
+            "The r of 'ear' runs straight into the d, so the middle is one smooth rd cluster.",
+            "dr is often affricated, sounding close to 'jr': 'EAR-jrum'."
+          ],
+          "intonationAndChunking": "Front-stressed compound: EARdrum. In the phrase: 'a RUPtured EARdrum ↘'.",
+          "keyDifference": "Keep both r sounds and do not insert a vowel between d and r ('dee-rum'); 'drum' is one syllable."
         },
-        "usageNotes": "海报 gloss 作『耳膜』，是日常说法；医学正式中文名是『鼓膜』，本卡 gloss 并记为『耳膜；鼓膜』。掏耳朵别深入耳道，就是怕伤到它。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "eardrum",
+              "explanation": "Plural 'eardrums'. Common verbs with it: burst, rupture, perforate, damage. Usually written as one word. The plural is common in loud-noise talk: 'It hurt my eardrums.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a doctor in a bright exam room using an otoscope to look inside a seated patient's ear, the patient tilting his head, soft clinical lighting, medium close-up. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɪrdrʌm/"
       }
     },
     {
       "id": "09",
       "word": "lip",
       "chinese": "嘴唇",
-      "ipa": "lɪp",
+      "ipa": "/lɪp/",
       "image": "vocab/facial-features/09.webp",
       "analysis": {
-        "sense": "One of the two soft edges around the mouth; lips are used for speaking, eating, and kissing, and their color and shape are a key facial feature.",
-        "definition": "The upper or lower fleshy edge of the mouth; usually used in the plural, lips, for both together.",
-        "examples": [
-          "Her lips were chapped from the cold wind.",
-          "He bit his lip and didn't say anything."
-        ],
-        "forms": [
-          "lips"
-        ],
-        "wordFamily": [
-          {
-            "word": "lipstick",
-            "pos": "noun",
-            "chinese": "口红"
-          },
-          {
-            "word": "mouth",
-            "pos": "noun",
-            "chinese": "嘴巴"
-          }
-        ],
-        "synonyms": [
-          "mouth edge"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "rip"
-        ],
-        "history": "源自古英语 lippa，与德语 Lippe 同源；因为嘴唇是说话的门面，英语里 lip service（口头敷衍）、read my lips（听好了）都从它引申。",
-        "mnemonic": "lip 很短：嘴唇一张一合就发完——短词配短动作，lips 就是嘴唇。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Lip' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；说两片嘴唇时几乎总是用复数 lips。"
-        },
+        "translation": "嘴唇",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用。",
+          "explanation": "Yes — 'lip' is the basic word everywhere; Americans also use it in common compounds and idioms such as 'lip balm' and 'bite your lip'.",
           "evidence": [
-            "美国口语习语 bite your lip（忍住不说）",
-            "护唇产品在美国叫 lip balm"
+            "US drugstores sell 'lip balm' (often called by the brand name ChapStick) and 'lipstick'.",
+            "Usually plural, 'lips', when both are meant; the singular names one ('a split lip').",
+            "Informally, 'lip' also means rude back talk: 'Don't give me any lip.'"
           ]
         },
+        "terms": [
+          {
+            "term": "lip",
+            "chinese": "嘴唇",
+            "ipa": "/lɪp/",
+            "originalMeaning": "Either of the two soft, fleshy edges of the mouth; also the edge of a container or opening. Informally, cheeky back talk.",
+            "synonyms": [
+              "lips",
+              "rim"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My lips get so chapped in the winter.",
+              "He took a ball to the face and ended up with a split lip."
+            ],
+            "historicalEvolution": "From Old English lippa, related to Dutch lip and German Lippe, and more distantly to Latin labium. The slang sense of insolent talk appeared in the 19th century."
+          },
+          {
+            "term": "lip balm",
+            "chinese": "润唇膏",
+            "ipa": "/ˈlɪp ˌbɑm/",
+            "originalMeaning": "A waxy product, usually in a small stick or tube, put on the lips to keep them from drying or cracking.",
+            "synonyms": [
+              "ChapStick",
+              "lip salve"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I keep a lip balm in every jacket pocket.",
+              "Pick a lip balm with SPF if you're going skiing."
+            ],
+            "historicalEvolution": "'Balm' comes through Old French from Latin balsamum, a fragrant healing resin. Stick lip balms became widespread in the US from the late 19th century, and 'lip balm' is the generic name."
+          },
+          {
+            "term": "bite your lip",
+            "chinese": "忍住不说",
+            "ipa": "/ˌbaɪt jɚ ˈlɪp/",
+            "originalMeaning": "To stop yourself from saying what you think, usually to avoid an argument; literally, to press your teeth on your lip.",
+            "synonyms": [
+              "hold your tongue",
+              "bite your tongue",
+              "keep quiet"
+            ],
+            "antonyms": [
+              "speak your mind",
+              "blurt out"
+            ],
+            "examples": [
+              "When my uncle started on politics, I just bit my lip.",
+              "She had to bite her lip to keep from laughing during the speech."
+            ],
+            "historicalEvolution": "Biting the lip as a sign of holding back anger or emotion appears in English literature by the 16th century; the figurative idiom for staying silent is now ordinary."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "lɪp",
-          "fastIpa": "lɪp",
-          "notes": "单音节，短音 /ɪ/ 收尾接 /p/，干脆利落，别拖成长音。"
+          "slowIpa": "/lɪp/",
+          "fastIpa": "/lɪp/",
+          "carefulSpeakerGuide": "LIP: one syllable with a short, lax ɪ (not the long i of 'leap'). Start with a clear, light l and close the lips fully for the final p.",
+          "fastSpeechFeatures": [
+            "Final p is often unreleased before a consonant: 'lip balm' has no puff between p and b.",
+            "In 'bite your lip', 'bite' ends in an unreleased or glottalized t before 'your'."
+          ],
+          "intonationAndChunking": "'LIP balm' is a compound with front stress. In the idiom, stress the noun: 'I just BIT my LIP ↘'.",
+          "keyDifference": "Keep the vowel short and lax; 'leap' and 'lip' are different words."
         },
-        "usageNotes": "单数 lip 指一片唇（upper lip 上唇 / lower lip 下唇），统称两片要用复数 lips；嘴巴整体是 mouth。"
+        "grammar": {
+          "structure": "Countable noun; also uncountable in the slang sense",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "lip",
+              "explanation": "Plural 'lips', the usual form for both together: 'She pressed her lips together.' Specify 'upper lip' or 'lower lip' for one. The back-talk sense is uncountable: 'any lip', 'a lot of lip'. Related words: lipstick, lip-sync, lip-read."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman outdoors on a cold winter day applying lip balm from a small stick, scarf around her neck, breath faintly visible, soft overcast light, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/lɪp/"
       }
     },
     {
       "id": "10",
       "word": "earlobe",
       "chinese": "耳垂",
-      "ipa": "ˈɪrˌloʊb",
+      "ipa": "/ˈɪrloʊb/",
       "image": "vocab/facial-features/10.webp",
       "analysis": {
-        "sense": "The soft, fleshy lower part of the outer ear that hangs down; the usual place for pierced earrings.",
-        "definition": "The soft lower section of the external ear, made of skin and fat with no cartilage; the standard spot for ear piercings.",
-        "examples": [
-          "Her earrings hung from her earlobes.",
-          "He has attached earlobes, so they don't hang free."
-        ],
-        "forms": [
-          "earlobes"
-        ],
-        "wordFamily": [
-          {
-            "word": "ear",
-            "pos": "noun",
-            "chinese": "耳朵"
-          },
-          {
-            "word": "lobe",
-            "pos": "noun",
-            "chinese": "垂片；叶状部"
-          }
-        ],
-        "synonyms": [
-          "ear lap（旧称）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "earring"
-        ],
-        "history": "复合词：ear（耳朵）加 lobe（垂下的叶状部分，源自希腊语 lobos，圆形的垂片）；耳垂就是耳朵下端那片软软垂着的肉。",
-        "mnemonic": "earlobe = ear + lobe（垂片）：耳朵下面垂着的那一小片，就是耳垂。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Earlobe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里打耳洞、戴耳环话题的必备词；医学上也用同一词。"
-        },
+        "translation": "耳垂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报把 lobe 的 /oʊ/ 写成 oo，已订正。",
+          "explanation": "Yes — 'earlobe' is the standard word in American English; in casual talk people often shorten it to 'lobe', especially at piercing studios.",
           "evidence": [
-            "美国打耳洞常说 pierce your earlobes",
-            "美式发音 lobe 读 /loʊb/ 双元音"
+            "Piercing shops list 'lobe piercing' or 'earlobe piercing' as the basic, most common option.",
+            "Americans usually say 'get your ears pierced' when the earlobes are meant.",
+            "It is written as one word; 'ear lobe' is an older or less common spelling."
           ]
         },
+        "terms": [
+          {
+            "term": "earlobe",
+            "chinese": "耳垂",
+            "ipa": "/ˈɪrˌloʊb/",
+            "originalMeaning": "The soft, fleshy lower part of the outer ear, made of skin and fat with no cartilage; the usual place for a piercing.",
+            "synonyms": [
+              "lobe",
+              "ear lobe"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She wore small pearl studs in each earlobe.",
+              "He tugs on his earlobe whenever he's thinking hard."
+            ],
+            "historicalEvolution": "A compound of 'ear' and 'lobe', recorded from the 19th century. 'Lobe' came into English through Late Latin from Greek lobos, a rounded projection, used in anatomy for parts of the lungs, brain and ear."
+          },
+          {
+            "term": "get your ears pierced",
+            "chinese": "打耳洞",
+            "ipa": "/ˌɡɛt jɚ ˈɪrz ˌpɪrst/",
+            "originalMeaning": "To have small holes made in your earlobes, usually by a professional, so you can wear earrings. Causative 'get + object + past participle'.",
+            "synonyms": [
+              "have your ears pierced",
+              "get a lobe piercing"
+            ],
+            "antonyms": [
+              "let your piercings close"
+            ],
+            "examples": [
+              "I got my ears pierced at the mall when I was eight.",
+              "She wants to get her ears pierced again, higher up this time."
+            ],
+            "historicalEvolution": "Ear piercing is ancient, but the casual American phrase 'get your ears pierced' became common in the mid-20th century as mall jewelry stores began offering quick piercings."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪr ˌloʊb",
-          "fastIpa": "ˈɪrˌloʊb",
-          "notes": "主重音在第一音节；lobe 读 /loʊb/，别按海报的 oo 读成长音 /u/。"
+          "slowIpa": "/ˈɪr.ˌloʊb/",
+          "fastIpa": "/ˈɪrloʊb/",
+          "carefulSpeakerGuide": "EAR-lobe: main stress on EAR, secondary on lobe. Move from the r of 'ear' to the l of 'lobe' without a vowel in between, and finish with a voiced b.",
+          "fastSpeechFeatures": [
+            "The r-to-l transition is quick: the tongue moves from a curled r up to the tooth ridge for l.",
+            "Final b is often unreleased, but the vowel before it stays long because b is voiced."
+          ],
+          "intonationAndChunking": "Front-stressed compound: EARlobe. In the phrase: 'I got my EARS pierced ↘', with stress on 'ears'.",
+          "keyDifference": "Keep r and l distinct; Chinese speakers often blur 'ear-lobe' into 'ee-lobe' or 'ear-robe'."
         },
-        "usageNotes": "⚠️ 海报 IPA [ˈɪrloob] 误写，已重标。耳垂分 attached（贴着脸）和 detached（垂下来）两种，美国人聊长相时常提。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "earlobe",
+              "explanation": "Plural 'earlobes'. Prepositions: 'in your earlobe' for piercings, 'on your earlobe' for something resting there. Often shortened to 'lobe' in piercing contexts."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a teenage girl in a bright jewelry store having her earlobe pierced by a gloved technician, a small gold stud being placed, her mother smiling in the soft-focus background, clean even lighting. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɪrloʊb/"
       }
     },
     {
       "id": "11",
       "word": "tongue",
       "chinese": "舌头",
-      "ipa": "tʌŋ",
+      "ipa": "/tʌŋ/",
       "image": "vocab/facial-features/11.webp",
       "analysis": {
-        "sense": "The soft muscle inside the mouth used for tasting, speaking, eating, and licking.",
-        "definition": "The movable muscular organ in the mouth that handles taste, speech, chewing, and swallowing; also a word for a language, as in mother tongue.",
-        "examples": [
-          "Stick out your tongue, the doctor said.",
-          "The hot soup burned his tongue."
-        ],
-        "forms": [
-          "tongues"
-        ],
-        "wordFamily": [
-          {
-            "word": "taste bud",
-            "pos": "noun",
-            "chinese": "味蕾"
-          },
-          {
-            "word": "mouth",
-            "pos": "noun",
-            "chinese": "嘴巴"
-          }
-        ],
-        "synonyms": [
-          "lingua（拉丁正式）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tong"
-        ],
-        "history": "源自古英语 tunge，与德语 Zunge 同源；因为舌头决定说话，英语里 tongue 引申为『语言』，mother tongue 就是母语，这是它最重要的引申义。",
-        "mnemonic": "tongue 的 ng 收在鼻腔里：发音时舌头抵住上颚——用舌头本身记住 tongue。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Tongue' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；tongue-tied（张口结舌）、hold your tongue（别说了）都是美国口语习语。"
-        },
+        "translation": "舌头",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读 /tʌŋ/，词尾只有鼻音、没有 /g/ 音。",
+          "explanation": "Yes — 'tongue' is the basic word everywhere, and American English uses it in many common idioms about speaking.",
           "evidence": [
-            "美国习语 hold your tongue",
-            "mother tongue（母语）是美英共同说法"
+            "'On the tip of my tongue' is the standard way to say you almost remember a word.",
+            "'Tongue-tied' and 'bite your tongue' are everyday informal phrases.",
+            "'Tongue' also means a language in set phrases like 'mother tongue', though 'native language' is more common in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "tongue",
+            "chinese": "舌头",
+            "ipa": "/tʌŋ/",
+            "originalMeaning": "The soft, movable muscle in the mouth used for tasting, chewing, swallowing and speaking; also, in fixed phrases, a language.",
+            "synonyms": [
+              "language"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I burned my tongue on the coffee.",
+              "The doctor asked me to stick out my tongue and say 'ah'."
+            ],
+            "historicalEvolution": "From Old English tunge, related to German Zunge; Latin lingua comes from the same ancient root. The spelling with -gue is a later scribal habit, while the pronunciation stayed tʌŋ."
+          },
+          {
+            "term": "on the tip of my tongue",
+            "chinese": "话到嘴边说不出来",
+            "ipa": "/ɑn ðə ˈtɪp əv maɪ ˈtʌŋ/",
+            "originalMeaning": "Almost but not quite remembered: you know a word or name but cannot bring it out right now.",
+            "synonyms": [
+              "almost remembered",
+              "can't quite recall"
+            ],
+            "antonyms": [
+              "completely forgotten",
+              "at your fingertips"
+            ],
+            "examples": [
+              "Her name is on the tip of my tongue; she was in our chemistry class.",
+              "The answer was on the tip of my tongue, but the buzzer went off."
+            ],
+            "historicalEvolution": "Having something 'at the tip of one's tongue', meaning ready to say, appears by the 17th century; the modern sense of a word you can't quite retrieve became standard later and is even used by psychologists ('tip-of-the-tongue state')."
+          },
+          {
+            "term": "tongue-tied",
+            "chinese": "张口结舌；说不出话",
+            "ipa": "/ˈtʌŋˌtaɪd/",
+            "originalMeaning": "Unable to speak easily because you are nervous, shy or embarrassed; literally, having a medical condition that limits tongue movement.",
+            "synonyms": [
+              "speechless",
+              "at a loss for words",
+              "flustered"
+            ],
+            "antonyms": [
+              "articulate",
+              "chatty",
+              "smooth-talking"
+            ],
+            "examples": [
+              "I always get tongue-tied when I talk to my boss's boss.",
+              "He was so tongue-tied on the first date that she did most of the talking."
+            ],
+            "historicalEvolution": "Recorded from the early 16th century, first for the physical condition of a too-short membrane under the tongue, then figuratively for speechlessness."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʌŋ",
-          "fastIpa": "tʌŋ",
-          "notes": "单音节；结尾 /ŋ/ 是鼻音，不要再补一个 /g/ 读成『汤哥』。"
+          "slowIpa": "/tʌŋ/",
+          "fastIpa": "/tʌŋ/",
+          "carefulSpeakerGuide": "TONGUE: one syllable, rhymes with 'young'. The vowel is ʌ as in 'cup', and it ends with the velar nasal ŋ only, with no g released. The letters -gue are silent.",
+          "fastSpeechFeatures": [
+            "No final g sound: 'tongue' ends in ŋ like 'sung'.",
+            "In 'tongue-tied', the ŋ meets t, and both syllables are clear: 'TUNG-tied'."
+          ],
+          "intonationAndChunking": "In the idiom, stress 'tip' and 'tongue': 'it's on the TIP of my TONGUE ↘'.",
+          "keyDifference": "Say it like 'tung', not 'tong' or 'tong-gyu'; the vowel is ʌ and there is no extra g or vowel at the end."
         },
-        "usageNotes": "tongue 还有『语言』义（mother tongue 母语）；说舌头本体时就是本卡的解剖义。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tongue",
+              "explanation": "Plural 'tongues'. Possessive is common ('his tongue'). In the language sense it often appears in set phrases ('mother tongue', 'speak in tongues'). Related forms: tongue-tied, tongue-in-cheek, tongue twister."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a friendly pediatrician in a bright clinic holding a wooden tongue depressor as a smiling young boy sticks out his tongue, his mother beside him, soft natural light, medium close-up. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/tʌŋ/"
       }
     },
     {
       "id": "12",
       "word": "gum",
       "chinese": "牙龈",
-      "ipa": "ɡʌm",
+      "ipa": "/ɡʌm/",
       "image": "vocab/facial-features/12.webp",
       "analysis": {
-        "sense": "The firm pink tissue that surrounds the base of the teeth and holds them in place; in everyday American English it is almost always plural, gums.",
-        "definition": "The soft tissue around the teeth inside the mouth; healthy gums are pink and firm, and bleeding gums are an early sign of gum disease. (Different word from chewing gum.)",
-        "examples": [
-          "Brush along the gum line to keep your gums healthy.",
-          "His gums bled the first week he started flossing."
-        ],
-        "forms": [
-          "gums"
-        ],
-        "wordFamily": [
-          {
-            "word": "tooth",
-            "pos": "noun",
-            "chinese": "牙齿"
-          },
-          {
-            "word": "gum disease",
-            "pos": "noun",
-            "chinese": "牙龈疾病；牙周病"
-          }
-        ],
-        "synonyms": [
-          "gingiva（医学正式）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "chewing gum"
-        ],
-        "history": "牙龈义源自古英语 goma（上颚、牙床），与口香糖的 gum（树胶，源自拉丁语 gummi）来源完全不同，只是现代拼写撞在了一起，是英语里典型的同形异义词。",
-        "mnemonic": "牙龈的 gum 和口香糖同名不同源：记住『牙床上的 gum 不是能嚼的 gum』，反而记得牢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Gum' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "牙科与日常健康话题常用；指牙龈时口语几乎总用复数 gums，单数 gum line（牙龈线）是固定搭配。"
-        },
+        "translation": "牙龈；牙床",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国牙科宣传里 gum disease（牙周病）是高频词。",
+          "explanation": "Yes — 'gums' is the everyday American word for this tissue; in this sense it is almost always plural, and dentists use it with patients too.",
           "evidence": [
-            "美国牙科常说 healthy gums",
-            "gum line 是美国口腔护理产品的常用说法"
+            "US dentists and toothpaste ads talk about 'healthy gums', 'bleeding gums' and 'gum disease'.",
+            "The singular 'gum' in this sense appears mainly in compounds like 'gum line' and 'gum disease'.",
+            "'Gingiva' is the clinical term, used only in dental writing.",
+            "Context separates it from 'gum' meaning chewing gum, a different word."
           ]
         },
+        "terms": [
+          {
+            "term": "gum",
+            "chinese": "牙龈；牙床",
+            "ipa": "/ɡʌm/",
+            "originalMeaning": "The firm pink tissue that covers the jawbone and surrounds the base of the teeth; usually used in the plural, gums.",
+            "synonyms": [
+              "gums",
+              "gingiva"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My gums bleed a little when I floss, so my dentist told me to floss more, not less.",
+              "The baby keeps rubbing her gums because a tooth is coming in."
+            ],
+            "historicalEvolution": "From Old English goma, meaning the palate or inside of the mouth, related to Old Norse gómr. It is unrelated to 'gum' meaning a sticky substance, which came via Old French and Latin from Greek kommi."
+          },
+          {
+            "term": "gum disease",
+            "chinese": "牙周病；牙龈疾病",
+            "ipa": "/ˈɡʌm dɪˌziz/",
+            "originalMeaning": "Infection and inflammation of the gums and the tissue holding the teeth, ranging from mild gingivitis to serious periodontitis; the everyday term used by American dentists with patients.",
+            "synonyms": [
+              "periodontal disease",
+              "gingivitis",
+              "periodontitis"
+            ],
+            "antonyms": [
+              "healthy gums"
+            ],
+            "examples": [
+              "Smoking makes gum disease much more likely.",
+              "The hygienist said I have early gum disease and showed me how to brush along the gum line."
+            ],
+            "historicalEvolution": "A plain modern compound of 'gum' and 'disease', which spread through 20th-century American dental public-health campaigns as the friendly alternative to 'periodontal disease'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡʌm",
-          "fastIpa": "ɡʌm",
-          "notes": "单音节；中间是短音 /ʌ/，和 tongue、drum 里的元音相同。"
+          "slowIpa": "/ɡʌm/",
+          "fastIpa": "/ɡʌm/",
+          "carefulSpeakerGuide": "GUM: one syllable, g plus the short ʌ of 'cup', closed with the lips for m. The plural 'gums' ends with a voiced z: /ɡʌmz/.",
+          "fastSpeechFeatures": [
+            "Final m in 'gum' links smoothly into a following vowel: 'gum is' sounds like 'gu-miz'.",
+            "In 'gum disease', the stress goes to 'gum' and 'disease' is lighter."
+          ],
+          "intonationAndChunking": "Front-stressed compound: 'GUM disease ↘'. In a sentence: 'my GUMS are BLEEDing ↘'.",
+          "keyDifference": "Use ʌ, not ɑ or u; 'gum' should not sound like 'gom' or 'goom'."
         },
-        "usageNotes": "⚠️ 指牙龈时美式口语通常用复数 gums（My gums are sore），海报用单数 Gum 作词头，本卡保留单数并在此注明；与 chewing gum（口香糖）是两个词源、两个意思。口香糖义的 gum 见《零食》主题。"
+        "grammar": {
+          "structure": "Countable noun, usually plural in this sense",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "gum",
+              "explanation": "In the mouth sense the plural 'gums' is the normal form: 'brush your gums', 'my gums hurt'. The singular appears mainly as a modifier: 'gum line', 'gum tissue', 'gum disease'. Do not confuse with uncountable 'gum' meaning chewing gum."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a dental hygienist in a bright modern clinic gently examining a patient's gums with a small mirror, the patient's mouth open showing pink gums and white teeth, soft clinical light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɡʌm/"
       }
     },
     {
       "id": "13",
       "word": "tooth",
       "chinese": "牙齿",
-      "ipa": "tuθ",
+      "ipa": "/tuθ/",
       "image": "vocab/facial-features/13.webp",
       "analysis": {
-        "sense": "One of the hard white structures in the mouth used for biting and chewing food.",
-        "definition": "A hard, bony structure rooted in the jaw, used to bite and grind food; adults normally have 32 teeth. The plural, teeth, is irregular.",
-        "examples": [
-          "The baby is cutting his first tooth.",
-          "She chipped a tooth on the hard candy."
-        ],
-        "forms": [
-          "teeth（复数）"
-        ],
-        "wordFamily": [
-          {
-            "word": "teeth",
-            "pos": "noun",
-            "chinese": "牙齿（复数）"
-          },
-          {
-            "word": "toothache",
-            "pos": "noun",
-            "chinese": "牙痛"
-          },
-          {
-            "word": "toothbrush",
-            "pos": "noun",
-            "chinese": "牙刷"
-          }
-        ],
-        "synonyms": [
-          "fang（指尖牙/兽牙）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "truth"
-        ],
-        "history": "源自古英语 toþ，与德语 Zahn 同源；它的复数 teeth 来自古英语元音变化，所以不是加 -s，而是换元音——这是小学英语最先学的特殊复数之一。",
-        "mnemonic": "一颗 tooth，两颗 teeth：复数换了元音——把这个『不规则』本身当记忆点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Tooth' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；sweet tooth（爱吃甜食）是美国口语里的高频习语。"
-        },
+        "translation": "牙齿；牙",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读 /tuθ/，不写长音标记，海报的 [tu:θ] 已按美式调整。",
+          "explanation": "Yes — 'tooth' is the basic word everywhere; Americans also use it in very common compounds and idioms such as 'sweet tooth' and 'wisdom tooth'.",
           "evidence": [
-            "美国习语 have a sweet tooth（爱吃甜的）",
-            "美国孩子文化里的 Tooth Fairy（牙仙子）"
+            "The irregular plural 'teeth' is the form used most of the time: 'brush your teeth'.",
+            "'Sweet tooth' (a love of sweets) is everyday American conversation.",
+            "'Wisdom teeth' removal is a common rite of passage for American teens and young adults."
           ]
         },
+        "terms": [
+          {
+            "term": "tooth",
+            "chinese": "牙齿；牙",
+            "ipa": "/tuθ/",
+            "originalMeaning": "One of the hard, white, bony structures rooted in the jaws, used for biting and chewing; also a point on a comb, saw or gear.",
+            "synonyms": [
+              "fang",
+              "molar",
+              "incisor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I chipped a tooth on a popcorn kernel.",
+              "Don't forget to brush your teeth before bed."
+            ],
+            "historicalEvolution": "From Old English toth, plural teth; the vowel change in the plural is the same old pattern seen in foot/feet. It goes back to an Indo-European root also behind Latin dens and Greek odous."
+          },
+          {
+            "term": "sweet tooth",
+            "chinese": "爱吃甜食",
+            "ipa": "/ˌswit ˈtuθ/",
+            "originalMeaning": "A strong liking for sugary foods; always singular, as in 'have a sweet tooth'.",
+            "synonyms": [
+              "love of sweets",
+              "sugar craving"
+            ],
+            "antonyms": [
+              "savory tooth"
+            ],
+            "examples": [
+              "My dad has a huge sweet tooth; he keeps candy in the glove compartment.",
+              "If you have a sweet tooth, you'll love the desserts here."
+            ],
+            "historicalEvolution": "'Tooth' meaning taste or liking for a food is recorded from the late 14th century, and 'sweet tooth' is the one example of that sense still in everyday use."
+          },
+          {
+            "term": "wisdom tooth",
+            "chinese": "智齿",
+            "ipa": "/ˈwɪzdəm ˌtuθ/",
+            "originalMeaning": "Any of the four back molars that usually come in during the late teens or twenties, often removed because there is not enough room.",
+            "synonyms": [
+              "third molar"
+            ],
+            "antonyms": [
+              "baby tooth"
+            ],
+            "examples": [
+              "I'm getting my wisdom teeth out on Friday, so I'll be eating smoothies all weekend.",
+              "One of her wisdom teeth is coming in sideways."
+            ],
+            "historicalEvolution": "Named because these teeth appear at an age when a person is supposedly wiser, echoing the Latin dentes sapientiae. The English phrase is recorded from the 17th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tuθ",
-          "fastIpa": "tuθ",
-          "notes": "单音节；结尾 /θ/ 舌尖轻触上齿送气，别读成 /s/。"
+          "slowIpa": "/tuθ/",
+          "fastIpa": "/tuθ/",
+          "carefulSpeakerGuide": "TOOTH: one syllable, an aspirated t, the long u of 'food', and a voiceless θ at the end with the tongue between the teeth. The plural 'teeth' is /tiθ/.",
+          "fastSpeechFeatures": [
+            "Initial t is aspirated, with a clear puff of air.",
+            "In 'sweet tooth', the t of 'sweet' is often unreleased before the t of 'tooth', so you hear one long t closure."
+          ],
+          "intonationAndChunking": "'a sweet TOOTH ↘' takes main stress on 'tooth'; 'WISdom tooth' is front-stressed like most compounds.",
+          "keyDifference": "End with θ, not s or f; 'tooth' with s sounds like 'toos', and 'teeth' with s sounds like 'tease'."
         },
-        "usageNotes": "单数 tooth、复数 teeth 必须记牢；一颗牙痛是 a toothache。海报 IPA 的长音标记属英式式标法，本卡已去掉。"
+        "grammar": {
+          "structure": "Countable noun with an irregular plural",
+          "points": [
+            {
+              "label": "Irregular plural",
+              "excerpt": "tooth",
+              "explanation": "Singular 'tooth', plural 'teeth' (never 'tooths'). Compounds use 'tooth' as the first part even when many are meant: 'toothbrush', 'toothpaste', 'toothache'. In 'sweet tooth' the singular is fixed: 'She has a sweet tooth.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a father and young daughter brushing their teeth side by side at a bathroom sink in the morning, both with foamy toothpaste and toothbrushes, mirror reflection, bright natural light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/tuθ/"
       }
     },
     {
       "id": "14",
       "word": "nasal",
       "chinese": "鼻的；鼻腔的",
-      "ipa": "ˈneɪzəl",
+      "ipa": "/ˈneɪzɫ̩/",
       "image": "vocab/facial-features/14.webp",
       "analysis": {
-        "sense": "Related to the nose; describing sounds made through the nose, passages inside the nose, or medicines and sprays used in the nose.",
-        "definition": "An adjective meaning of or relating to the nose — nasal passages, a nasal voice, nasal spray; it is an adjective, not the name of a body part.",
-        "examples": [
-          "The cold left him with a blocked nasal passage.",
-          "She has a slightly nasal voice when she has allergies."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "nose",
-            "pos": "noun",
-            "chinese": "鼻子"
-          },
-          {
-            "word": "nostril",
-            "pos": "noun",
-            "chinese": "鼻孔"
-          },
-          {
-            "word": "nasally",
-            "pos": "adverb",
-            "chinese": "带鼻音地"
-          }
-        ],
-        "synonyms": [
-          "rhinal（罕见医学词）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "navel"
-        ],
-        "history": "源自拉丁语 nasus（鼻子）加形容词后缀 -al，字面就是『鼻子的』；语言学借它指鼻音（m、n、ng），医学借它指鼻腔相关的结构与给药方式。",
-        "mnemonic": "nasal 里藏着 nas-（鼻子）：nose、nostril 的近亲，带 nas- 的词都和鼻子有关。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Nasal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏专业：日常多出现在 nasal spray（鼻喷剂）、nasal voice（鼻音重的嗓音）等固定搭配里，单独使用频率不高。"
-        },
+        "translation": "鼻的；鼻腔的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国药房里 nasal spray 是感冒季的常备品类。",
+          "explanation": "Yes — 'nasal' is the standard adjective in American English for things relating to the nose, common on medicine labels and in descriptions of voices.",
           "evidence": [
-            "美国药房品类 nasal spray / nasal decongestant",
-            "语言学里的 nasal consonant（鼻辅音）"
+            "US pharmacy shelves are full of 'nasal spray', 'nasal decongestant' and 'nasal strips'.",
+            "'Nasal congestion' is the standard symptom phrase on American cold-medicine packaging.",
+            "'A nasal voice' describes someone who sounds like they speak through the nose."
           ]
         },
+        "terms": [
+          {
+            "term": "nasal",
+            "chinese": "鼻的；鼻腔的",
+            "ipa": "/ˈneɪzəl/",
+            "originalMeaning": "Relating to the nose; of a voice or sound, produced with air passing through the nose. An adjective, not the name of a body part.",
+            "synonyms": [
+              "nose-related",
+              "twangy"
+            ],
+            "antonyms": [
+              "oral"
+            ],
+            "examples": [
+              "The doctor said I have swelling in my nasal passages.",
+              "He has a slightly nasal voice that's easy to recognize on the radio."
+            ],
+            "historicalEvolution": "From Medieval Latin nasalis, from Latin nasus 'nose', entering English in the 17th century. Its use for speech sounds such as m and n followed soon after in grammar writing."
+          },
+          {
+            "term": "nasal spray",
+            "chinese": "鼻喷剂；鼻腔喷雾",
+            "ipa": "/ˈneɪzəl ˌspreɪ/",
+            "originalMeaning": "A liquid medicine sprayed into the nostrils to relieve congestion or allergies, or to deliver a drug.",
+            "synonyms": [
+              "decongestant spray",
+              "saline spray"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I use a saline nasal spray every morning during allergy season.",
+              "Don't use a decongestant nasal spray for more than three days in a row."
+            ],
+            "historicalEvolution": "A 20th-century compound that became common as over-the-counter sprays spread in the US from the mid-1900s."
+          },
+          {
+            "term": "nasal congestion",
+            "chinese": "鼻塞",
+            "ipa": "/ˌneɪzəl kənˈdʒɛstʃən/",
+            "originalMeaning": "Blockage of the nasal passages caused by swollen tissue, as with a cold or allergies; the formal or label term for a stuffy nose.",
+            "synonyms": [
+              "stuffy nose",
+              "stuffed-up nose",
+              "blocked nose"
+            ],
+            "antonyms": [
+              "clear nasal passages"
+            ],
+            "examples": [
+              "This medicine relieves nasal congestion and sinus pressure.",
+              "The nasal congestion kept me up half the night."
+            ],
+            "historicalEvolution": "'Congestion', from Latin congestio 'a heaping up', was a medical term by the 18th century; 'nasal congestion' is the standard modern clinical and labeling phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈneɪ zəl",
-          "fastIpa": "ˈneɪzəl",
-          "notes": "重音在第一音节；词尾读 /zəl/，海报把弱读音节写成了音节辅音 l，本卡按美式补全为 /əl/。"
+          "slowIpa": "/ˈneɪ.zəl/",
+          "fastIpa": "/ˈneɪzɫ̩/",
+          "carefulSpeakerGuide": "NA-sal: two syllables, stress on the first, which has the diphthong eɪ as in 'day'. The second syllable is a weak z plus dark l; the z is voiced, not s.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a syllabic dark l: 'NAY-zl'.",
+            "Keep the z voiced; 'nasal' with s sounds wrong."
+          ],
+          "intonationAndChunking": "In 'NAsal spray' the stress is on 'nasal'; in 'nasal conGEStion' the main stress shifts to the noun.",
+          "keyDifference": "Say the first vowel as eɪ ('NAY'), not æ or ɑ, and voice the z: NAY-zl, not 'na-sal'."
         },
-        "usageNotes": "⚠️ nasal 是形容词，不是五官名词：海报 gloss『鼻的』译法本身没错，本卡 gloss 补为『鼻的；鼻腔的』。说鼻子本体要用 nose。"
+        "grammar": {
+          "structure": "Adjective (non-gradable, mostly attributive)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "nasal",
+              "explanation": "Usually comes before a noun: 'nasal spray', 'nasal passages', 'nasal voice'. Used after a verb mainly for voices: 'He sounds nasal.' It does not name the nose itself; the noun is 'nose'. Related: nasally, nasal cavity."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man with allergies standing in a sunny kitchen using a small nasal spray bottle in one nostril, tissues on the counter, spring trees outside the window, natural light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈneɪzɫ̩/"
       }
     },
     {
       "id": "15",
       "word": "cheek",
       "chinese": "脸颊",
-      "ipa": "tʃik",
+      "ipa": "/tʃik/",
       "image": "vocab/facial-features/15.webp",
       "analysis": {
-        "sense": "The soft part on each side of the face below the eye and between the nose and the ear.",
-        "definition": "The fleshy side of the face below the eye; cheeks show blushes, dimples, and pinches, and the word can also mean rude boldness in phrases like have the cheek to do something.",
-        "examples": [
-          "The cold wind turned her cheeks red.",
-          "Grandma kissed him on the cheek."
-        ],
-        "forms": [
-          "cheeks"
-        ],
-        "wordFamily": [
-          {
-            "word": "cheekbone",
-            "pos": "noun",
-            "chinese": "颧骨"
-          },
-          {
-            "word": "dimples",
-            "pos": "noun",
-            "chinese": "酒窝"
-          }
-        ],
-        "synonyms": [
-          "face side"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "chic"
-        ],
-        "history": "源自古英语 ceace（下颌、脸颊），本指脸的两侧；因为脸颊涨红常与情绪外露相连，后来 cheek 在英式口语里引申出『厚脸皮』义，美式日常以本义为主。",
-        "mnemonic": "cheek 和 cheekbone 是邻居：脸颊的软肉是 cheek，里面撑着的骨头是 cheekbone。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Cheek' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；cheek kiss（贴面吻）在美国社交场合也是常用说法。"
-        },
+        "translation": "脸颊；面颊",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读 /tʃik/ 短促，不带长音标记，海报的 [tʃi:k] 已按美式调整。",
+          "explanation": "Yes — 'cheek' is the basic word for this part of the face everywhere; the sense of rude boldness ('the cheek of it') is chiefly British, and Americans say 'nerve' instead.",
           "evidence": [
-            "美国口语 turn the other cheek（不还手、容忍）",
-            "美式发音 cheek 为 /tʃik/"
+            "Americans say 'rosy cheeks', 'kiss on the cheek' and 'pinch your cheeks' just as in British English.",
+            "For rude boldness Americans use 'He had the nerve to...' rather than 'He had the cheek to...'.",
+            "'Tongue-in-cheek' (said half-jokingly) is common in American writing and speech."
           ]
         },
+        "terms": [
+          {
+            "term": "cheek",
+            "chinese": "脸颊；面颊",
+            "ipa": "/tʃik/",
+            "originalMeaning": "Either side of the face below the eye, between the nose and the ear; the soft, fleshy part that blushes or dimples.",
+            "synonyms": [
+              "jowl",
+              "face"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her cheeks turned bright red when everyone started singing to her.",
+              "He kissed his grandma on the cheek and headed out the door."
+            ],
+            "historicalEvolution": "From Old English ceace or ceoce, which originally meant the jaw or jawbone. The meaning moved to the soft side of the face in Middle English; the British slang sense of impudence dates from the 19th century."
+          },
+          {
+            "term": "tongue-in-cheek",
+            "chinese": "半开玩笑的；调侃的",
+            "ipa": "/ˌtʌŋ ɪn ˈtʃik/",
+            "originalMeaning": "Said or done with gentle irony, not meant to be taken seriously; literally, pressing the tongue into the cheek to hold back a smile.",
+            "synonyms": [
+              "ironic",
+              "facetious",
+              "half-joking",
+              "wry"
+            ],
+            "antonyms": [
+              "serious",
+              "earnest",
+              "sincere"
+            ],
+            "examples": [
+              "The title of the article was tongue-in-cheek; nobody actually thinks cats run the internet.",
+              "He said it tongue-in-cheek, but some people took it literally."
+            ],
+            "historicalEvolution": "Putting the tongue in the cheek as a gesture is recorded in the 18th century; by the 19th century the phrase meant speaking insincerely or ironically, its main modern sense."
+          },
+          {
+            "term": "turn the other cheek",
+            "chinese": "以德报怨；不还手",
+            "ipa": "/ˌtɝn ði ˌʌðɚ ˈtʃik/",
+            "originalMeaning": "To choose not to retaliate when someone hurts or insults you; literally, offering the other side of your face after being struck.",
+            "synonyms": [
+              "let it go",
+              "take the high road",
+              "rise above it"
+            ],
+            "antonyms": [
+              "retaliate",
+              "hit back",
+              "get even"
+            ],
+            "examples": [
+              "When the other team started trash-talking, the coach told us to turn the other cheek.",
+              "It's hard to turn the other cheek when someone insults your family."
+            ],
+            "historicalEvolution": "From the Sermon on the Mount (Matthew 5:39), known to English speakers through Tyndale's and the King James translations. It has long been a common saying beyond religious contexts."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʃik",
-          "fastIpa": "tʃik",
-          "notes": "单音节；开头 /tʃ/ 像『吃』的声母，元音 /i/ 短促收尾。"
+          "slowIpa": "/tʃik/",
+          "fastIpa": "/tʃik/",
+          "carefulSpeakerGuide": "CHEEK: one syllable, tʃ as in 'church', the long tense i, and a final k. Spread the lips for the vowel and release or stop cleanly on k.",
+          "fastSpeechFeatures": [
+            "Final k is often unreleased before a consonant: 'cheekbone', 'cheek to cheek'.",
+            "In 'tongue-in-cheek', 'in' is weak and links: 'tung-in-CHEEK'."
+          ],
+          "intonationAndChunking": "Stress falls on 'cheek' at the end of both idioms: 'tongue-in-CHEEK ↘'; 'turn the other CHEEK ↘'.",
+          "keyDifference": "Keep the vowel long and tense; a short ɪ turns 'cheek' into 'chick'."
         },
-        "usageNotes": "cheek 是软组织（脸蛋），cheekbone 是里面的骨头；酒窝 dimples 就长在 cheeks 上。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cheek",
+              "explanation": "Plural 'cheeks', often with adjectives like rosy, chubby, flushed. Prepositions: 'on the cheek' (a kiss), 'down her cheeks' (tears). The British uncountable sense of impudence ('a lot of cheek') is uncommon in American speech; use 'nerve'. Related: cheeky, cheekbone."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a grandmother in a cozy living room giving her grown grandson a kiss on the cheek as he leaves, both smiling, warm afternoon window light, medium close-up. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/tʃik/"
       }
     },
     {
       "id": "16",
       "word": "nostril",
       "chinese": "鼻孔",
-      "ipa": "ˈnɑstrəl",
+      "ipa": "/ˈnɑstrɫ̩/",
       "image": "vocab/facial-features/16.webp",
       "analysis": {
-        "sense": "One of the two openings at the bottom of the nose that air moves through when you breathe.",
-        "definition": "Either of the two external openings of the nose; nostrils can flare when someone breathes hard, is angry, or smells something strong.",
-        "examples": [
-          "His nostrils flared when he got angry.",
-          "Breathe in slowly through your nostrils."
-        ],
-        "forms": [
-          "nostrils"
-        ],
-        "wordFamily": [
-          {
-            "word": "nose",
-            "pos": "noun",
-            "chinese": "鼻子"
-          },
-          {
-            "word": "nasal",
-            "pos": "adjective",
-            "chinese": "鼻的；鼻腔的"
-          }
-        ],
-        "synonyms": [
-          "naris（医学正式，复数 nares）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "nasal"
-        ],
-        "history": "源自古英语 nosþyrl，字面是 nose（鼻子）加 þyrl（小孔、穿孔）——『鼻子上的孔』，词源本身就是定义；中古英语拼写演变后成了今天的 nostril。",
-        "mnemonic": "nostril = nose 的小孔（古英语 þyrl 是『孔』）：鼻子上的孔，就是鼻孔。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Nostril' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与健康话题都常用；flare your nostrils（气得鼻孔张开）是常见的表情描写。"
-        },
+        "translation": "鼻孔",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读 /ˈnɑstrəl/，第一个元音是 /ɑ/ 不拖长，海报长音标记已去掉。",
+          "explanation": "Yes — 'nostril' is the standard word for each opening of the nose in American English, used in everyday speech and by doctors alike.",
           "evidence": [
-            "美国写作里常见的 his nostrils flared",
-            "瑜伽与呼吸指导里 breathe through your nostrils"
+            "Nasal-spray directions in the US say 'one spray in each nostril'.",
+            "'Flared nostrils' is the usual descriptive phrase for anger or heavy breathing.",
+            "There is no common informal substitute; 'nares' is purely medical."
           ]
         },
+        "terms": [
+          {
+            "term": "nostril",
+            "chinese": "鼻孔",
+            "ipa": "/ˈnɑstrəl/",
+            "originalMeaning": "Either of the two openings at the bottom of the nose through which air passes in breathing.",
+            "synonyms": [
+              "naris",
+              "nasal opening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put one spray in each nostril twice a day.",
+              "The smell of fresh bread hit my nostrils as soon as I walked in."
+            ],
+            "historicalEvolution": "From Old English nosthyrl, literally 'nose hole', combining nosu 'nose' and thyrel 'hole' (related to 'through' and 'thrill'). Over time the compound wore down to 'nostril'."
+          },
+          {
+            "term": "flare your nostrils",
+            "chinese": "鼻翼扩张；鼻孔张大",
+            "ipa": "/ˌflɛr jɚ ˈnɑstrəlz/",
+            "originalMeaning": "To widen the nostrils, often when angry, breathing hard or smelling something strongly.",
+            "synonyms": [
+              "dilate your nostrils"
+            ],
+            "antonyms": [
+              "pinch your nose"
+            ],
+            "examples": [
+              "She flared her nostrils and stared at him, and he knew he was in trouble.",
+              "Horses flare their nostrils after a hard run."
+            ],
+            "historicalEvolution": "'Flare' first described a spreading flame or shape; its use for nostrils that widen is recorded from the 19th century and is now the standard collocation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnɑ strəl",
-          "fastIpa": "ˈnɑstrəl",
-          "notes": "重音在第一音节；str 连读别拆开，词尾读 /trəl/ 弱化。"
+          "slowIpa": "/ˈnɑs.trəl/",
+          "fastIpa": "/ˈnɑstrɫ̩/",
+          "carefulSpeakerGuide": "NOS-tril: two syllables, stress on the first, which has the open ɑ of 'father'. The second syllable is weak: 'trəl' with a schwa and a dark l, not a full 'trill'.",
+          "fastSpeechFeatures": [
+            "The second syllable often reduces to a syllabic dark l: 'NAH-strl'.",
+            "The str cluster stays together without an added vowel."
+          ],
+          "intonationAndChunking": "Stress the first syllable: NOStril. In the phrase: 'her NOStrils FLARED ↘'.",
+          "keyDifference": "Reduce the second syllable to a schwa; saying a full 'tril' with a clear i sounds foreign."
         },
-        "usageNotes": "一个鼻孔是 one nostril，两边合起来常说 nostrils；鼻子整体是 nose。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "nostril",
+              "explanation": "Plural 'nostrils', common since people have two: 'Breathe in through your nostrils.' Prepositions: 'in each nostril', 'up your nostril'. Verbs often used with it: flare, block, pinch."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a racehorse just after a race, nostrils flared wide and breath steaming in the cool morning air, a handler holding its bridle, soft early light, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈnɑstrɫ̩/"
       }
     },
     {
       "id": "17",
       "word": "jaw",
       "chinese": "下颌",
-      "ipa": "dʒɔ",
+      "ipa": "/dʒɑ/",
       "image": "vocab/facial-features/17.webp",
       "analysis": {
-        "sense": "The lower bone of the face that moves when you talk and chew; it holds the bottom teeth. (The chin is only the front tip of it.)",
-        "definition": "The movable lower part of the face and skull that opens and closes the mouth; the upper, fixed part is the upper jaw. Jaw is the whole bone, not just the chin.",
-        "examples": [
-          "He clenched his jaw when he heard the news.",
-          "The boxer took a punch to the jaw."
-        ],
-        "forms": [
-          "jaws"
-        ],
-        "wordFamily": [
-          {
-            "word": "jawline",
-            "pos": "noun",
-            "chinese": "下颌线"
-          },
-          {
-            "word": "chin",
-            "pos": "noun",
-            "chinese": "下巴（尖）"
-          }
-        ],
-        "synonyms": [
-          "mandible（医学正式）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "jar"
-        ],
-        "history": "源自中古英语 jawe，可能与法语 joue（脸颊）有关；本指整副上下颌，后来日常用法集中在可活动的下颌，医学正式名是 mandible（下颌骨）。",
-        "mnemonic": "jaw 是会动的：说话、嚼东西时动的那一整块，就是 jaw；不动的下巴尖只是 chin。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Jaw' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；drop your jaw（惊掉下巴）等说法在美国口语里很常见。"
-        },
+        "translation": "下颌；颌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读 /dʒɔ/，不拖长音。",
+          "explanation": "Yes — 'jaw' is the basic word for the jawbone everywhere, and Americans use it in very common phrases like 'my jaw dropped' and 'jaw-dropping'.",
           "evidence": [
-            "美国口语 his jaw dropped（他惊呆了）",
-            "美式发音 jaw 为 /dʒɔ/ 单音节"
+            "'Jaw' covers the whole bony frame of the mouth; 'chin' is only its front point.",
+            "'Clench your jaw' is common in stress and dental talk (Americans see dentists for jaw clenching and TMJ).",
+            "'Jaw-dropping' is a staple of American reviews and headlines."
           ]
         },
+        "terms": [
+          {
+            "term": "jaw",
+            "chinese": "下颌；颌",
+            "ipa": "/dʒɔ/",
+            "originalMeaning": "Either of the two bony structures that frame the mouth and hold the teeth, especially the movable lower one used for chewing and speaking.",
+            "synonyms": [
+              "jawbone",
+              "mandible"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My jaw hurts from chewing gum all afternoon.",
+              "He clenches his jaw when he's stressed, and his dentist made him a night guard."
+            ],
+            "historicalEvolution": "Recorded from late Middle English; it may come from Old French joue 'cheek', but the origin is uncertain. The slang verb 'to jaw', meaning to talk at length, appeared in the 18th century."
+          },
+          {
+            "term": "jaw-dropping",
+            "chinese": "令人瞠目结舌的；惊人的",
+            "ipa": "/ˈdʒɔˌdrɑpɪŋ/",
+            "originalMeaning": "So surprising or impressive that it makes your mouth fall open; informal but common in reviews and news.",
+            "synonyms": [
+              "stunning",
+              "astonishing",
+              "breathtaking",
+              "mind-blowing"
+            ],
+            "antonyms": [
+              "unremarkable",
+              "underwhelming",
+              "ho-hum"
+            ],
+            "examples": [
+              "The view from the top of the canyon was jaw-dropping.",
+              "They paid a jaw-dropping amount for that tiny apartment."
+            ],
+            "historicalEvolution": "Built on the image of the jaw dropping in astonishment, an old literary image; the adjective 'jaw-dropping' spread in the late 20th century, especially in American media."
+          },
+          {
+            "term": "my jaw dropped",
+            "chinese": "我惊得目瞪口呆",
+            "ipa": "/maɪ ˈdʒɔ ˌdrɑpt/",
+            "originalMeaning": "I was so shocked or amazed that my mouth fell open; a common informal way to report astonishment.",
+            "synonyms": [
+              "I was stunned",
+              "I was floored",
+              "I was speechless"
+            ],
+            "antonyms": [
+              "I wasn't surprised",
+              "I saw it coming"
+            ],
+            "examples": [
+              "When she told me the price, my jaw dropped.",
+              "His jaw dropped when he saw his old car fully restored."
+            ],
+            "historicalEvolution": "Describing a dropped jaw as a sign of shock appears in 19th-century fiction and has become a stock expression in modern conversation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dʒɔ",
-          "fastIpa": "dʒɔ",
-          "notes": "单音节；开头 /dʒ/ 像『之』的浊化音，元音 /ɔ/ 嘴型半开。"
+          "slowIpa": "/dʒɔ/",
+          "fastIpa": "/dʒɑ/",
+          "carefulSpeakerGuide": "JAW: one syllable, voiced dʒ as in 'judge', then an open ɔ or ɑ held a little long. There is no r and no final consonant.",
+          "fastSpeechFeatures": [
+            "With the cot-caught merger, many Americans pronounce it /dʒɑ/.",
+            "In 'my jaw dropped', the vowel of 'jaw' runs into dr with no break."
+          ],
+          "intonationAndChunking": "Stress the noun in the clause: 'my JAW dropped ↘'. The adjective is front-stressed: 'a JAW-dropping view ↘'.",
+          "keyDifference": "Start with a voiced dʒ and keep the mouth open for the vowel; a rounded o makes it sound like 'Joe'."
         },
-        "usageNotes": "⚠️ 海报 gloss 把 jaw 译作『下巴』，不准：jaw 是整个下颌，下巴（尖）是 chin，本卡 gloss 已订正为『下颌』，IPA 的长音标记也已去掉。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "jaw",
+              "explanation": "Plural 'jaws'; 'upper jaw' and 'lower jaw' name the two parts. The plural 'jaws' can mean the mouth of an animal or a dangerous grip ('the jaws of death'). As a verb 'jaw' is informal slang for chatting. Related: jawbone, jawline."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young man at a car dealership staring at a price tag on a windshield, his jaw dropped open in shock, salesperson smiling in the soft-focus background, bright showroom lighting. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/dʒɑ/"
       }
     },
     {
       "id": "18",
       "word": "iris",
       "chinese": "虹膜",
-      "ipa": "ˈaɪrɪs",
+      "ipa": "/ˈaɪrɪs/",
       "image": "vocab/facial-features/18.webp",
       "analysis": {
-        "sense": "The colored ring in the center of the eye that controls how much light enters through the pupil.",
-        "definition": "The colored muscular disc of the eye around the pupil; it gives eyes their color and widens or narrows the pupil in response to light.",
-        "examples": [
-          "Her iris is a light hazel color.",
-          "The iris adjusts the pupil size in bright light."
-        ],
-        "forms": [
-          "irises",
-          "irides（医学复数）"
-        ],
-        "wordFamily": [
-          {
-            "word": "pupil",
-            "pos": "noun",
-            "chinese": "瞳孔"
-          },
-          {
-            "word": "eye",
-            "pos": "noun",
-            "chinese": "眼睛"
-          }
-        ],
-        "synonyms": [
-          "colored part of the eye"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自希腊语 iris（彩虹），古希腊人看这圈有颜色的膜像一道彩虹，就用彩虹女神伊里斯的名字命名；同一词还指鸢尾花，因为花色同样斑斓。",
-        "mnemonic": "iris 在希腊语里是『彩虹』：眼睛里那圈彩色的膜，就是虹膜。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Iris' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "本质是解剖名词，但日常聊眼睛颜色时也常用；说眼睛颜色美国人更常直接说 blue eyes，而不是提 iris。"
-        },
+        "translation": "虹膜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国验光与眼科检查中 iris 是标准术语。",
+          "explanation": "Yes — 'iris' is the standard word for the colored part of the eye in all English; in casual talk Americans more often just say 'eye color'.",
           "evidence": [
-            "美国眼科检查项目里常提 iris",
-            "美式发音 /ˈaɪrɪs/ 带 r 音"
+            "Eye doctors and anatomy classes use 'iris' with patients and students.",
+            "Security technology uses 'iris scan' and 'iris recognition'.",
+            "In everyday conversation people say 'She has green eyes' rather than naming the iris."
           ]
         },
+        "terms": [
+          {
+            "term": "iris",
+            "chinese": "虹膜",
+            "ipa": "/ˈaɪrɪs/",
+            "originalMeaning": "The thin, colored, circular muscle of the eye around the pupil; it gives the eye its color and controls how much light enters.",
+            "synonyms": [
+              "eye color"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The iris tightens to make the pupil smaller in bright sunlight.",
+              "Her irises are a pale gray that looks almost silver in photos."
+            ],
+            "historicalEvolution": "From Greek iris 'rainbow', also the name of the goddess of the rainbow, via Latin. English used it for the colored part of the eye from the early modern period, comparing its many colors to a rainbow; the flower is named for the same reason."
+          },
+          {
+            "term": "iris scan",
+            "chinese": "虹膜扫描",
+            "ipa": "/ˈaɪrɪs ˌskæn/",
+            "originalMeaning": "A biometric check that identifies a person by photographing the unique patterns of their iris.",
+            "synonyms": [
+              "iris recognition",
+              "eye scan",
+              "biometric scan"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some airports let you skip the line with an iris scan.",
+              "The lab door won't open without a badge and an iris scan."
+            ],
+            "historicalEvolution": "Iris recognition technology was developed in the late 20th century, and 'iris scan' became the everyday name as it appeared in airports, phones and movies."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ rɪs",
-          "fastIpa": "ˈaɪrɪs",
-          "notes": "重音在第一音节；美式带 r 音 /aɪr/，别读成英式的 /aɪə/。"
+          "slowIpa": "/ˈaɪ.rɪs/",
+          "fastIpa": "/ˈaɪrɪs/",
+          "carefulSpeakerGuide": "I-ris: two syllables, stress on the first, which is the diphthong aɪ as in 'eye'. Then a clear American r and a short ɪ, ending in a voiceless s.",
+          "fastSpeechFeatures": [
+            "The r links the two syllables smoothly: 'EYE-ris'.",
+            "The plural 'irises' adds a syllable: /ˈaɪrɪsɪz/."
+          ],
+          "intonationAndChunking": "Stress the first syllable: Iris. In the compound: 'Iris scan ↘', front-stressed.",
+          "keyDifference": "Start with the full diphthong aɪ; reading it as 'ee-ris' (as in many other languages) is wrong in English."
         },
-        "usageNotes": "iris 是有颜色的那圈（决定眼睛颜色），正中心的黑孔是 pupil（瞳孔），两者是同心圆关系，别混。 iris 在《常见花卉》主题里指鸢尾花，与本条虹膜义靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "iris",
+              "explanation": "Plural 'irises' in everyday use (the Latin plural 'irides' is rare and technical). Also the name of a flower, with the same plural. Related adjective in medicine: 'iridescent' comes from the rainbow sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 extreme macro photo of a human eye, the green-and-gold iris filling the frame with fine fibrous detail around a dark pupil, a soft ring light reflected, crisp focus. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈaɪrɪs/"
       }
     },
     {
       "id": "19",
       "word": "pupil",
       "chinese": "瞳孔",
-      "ipa": "ˈpjupəl",
+      "ipa": "/ˈpjupɫ̩/",
       "image": "vocab/facial-features/19.webp",
       "analysis": {
-        "sense": "The black circular opening in the center of the iris that lets light into the eye; it gets bigger in the dark and smaller in bright light.",
-        "definition": "The dark round hole at the center of the eye through which light passes; its size is controlled by the iris. (A different, more common meaning of pupil is a student.)",
-        "examples": [
-          "Her pupils dilated in the dim room.",
-          "The doctor shone a light to check his pupils."
-        ],
-        "forms": [
-          "pupils"
-        ],
-        "wordFamily": [
-          {
-            "word": "iris",
-            "pos": "noun",
-            "chinese": "虹膜"
-          },
-          {
-            "word": "dilate",
-            "pos": "verb",
-            "chinese": "（瞳孔）放大；扩张"
-          }
-        ],
-        "synonyms": [
-          "eye opening"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 pupilla（小玩偶、小孤儿），因为凑近看别人的瞳孔时，里面映着一个小小的人影，古罗马人就用『小人儿』给它命名；学生义的 pupil 也来自同一词根的『被监护的孩子』。",
-        "mnemonic": "pupil 里有个『小人儿』：瞳孔里映出的小小影子，就是它名字的由来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Pupil' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖义偏专业，但日常新闻与影视里 pupils dilated（瞳孔放大）也很常见；注意它更常见的学生义靠语境区分。"
-        },
+        "translation": "瞳孔",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读 /ˈpjupəl/，词尾是 /pəl/ 不是音节辅音，海报标音已补全。",
+          "explanation": "Yes — 'pupil' is the standard word for the dark opening of the eye in all English; note that its 'student' sense sounds formal or British in America, where 'student' is used.",
           "evidence": [
-            "美国急救检查常说 pupils are equal and reactive",
-            "美式发音 pupil 为 /ˈpjupəl/"
+            "Eye doctors talk about 'dilating your pupils' before an eye exam.",
+            "'Dilated pupils' is a standard medical observation in American ERs and on TV dramas.",
+            "In the school sense Americans mostly say 'student', so 'pupil' is usually understood as the eye part in everyday talk."
           ]
         },
+        "terms": [
+          {
+            "term": "pupil",
+            "chinese": "瞳孔",
+            "ipa": "/ˈpjupəl/",
+            "originalMeaning": "The round black opening at the center of the iris through which light enters the eye; it widens in the dark and narrows in bright light.",
+            "synonyms": [
+              "pupillary opening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Your pupils get bigger when you walk into a dark room.",
+              "The nurse shone a penlight into each pupil to check his reaction."
+            ],
+            "historicalEvolution": "From Latin pupilla, literally 'little doll', because you see a tiny image of yourself reflected in another person's pupil. It entered English in late Middle English and shares its root with 'pupil' meaning a young student."
+          },
+          {
+            "term": "dilated pupils",
+            "chinese": "瞳孔放大；散瞳",
+            "ipa": "/ˌdaɪˌleɪtəd ˈpjupəlz/",
+            "originalMeaning": "Pupils that have widened, whether naturally in dim light, from eye drops at an eye exam, or from drugs, injury or strong emotion.",
+            "synonyms": [
+              "enlarged pupils",
+              "wide pupils"
+            ],
+            "antonyms": [
+              "constricted pupils",
+              "pinpoint pupils"
+            ],
+            "examples": [
+              "After the eye exam my pupils were dilated, so I couldn't drive home.",
+              "The paramedic noted dilated pupils and asked if he'd hit his head."
+            ],
+            "historicalEvolution": "'Dilate', from Latin dilatare 'to spread out', has been used in English medicine since late Middle English; 'dilated pupils' is a standard clinical phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpju pəl",
-          "fastIpa": "ˈpjupəl",
-          "notes": "重音在第一音节；开头 /pju/ 连读像『飘』的轻声起头，词尾弱读 /pəl/。"
+          "slowIpa": "/ˈpju.pəl/",
+          "fastIpa": "/ˈpjupɫ̩/",
+          "carefulSpeakerGuide": "PU-pil: two syllables, stress on the first, which is 'pyoo' with a y-glide after p. The second syllable is weak: a schwa or just a syllabic dark l.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a syllabic l: 'PYOO-pl'.",
+            "Initial p is aspirated; the second p is lighter because it starts an unstressed syllable."
+          ],
+          "intonationAndChunking": "Stress the first syllable: PUpil. In the phrase: 'DIlated PUpils ↘'.",
+          "keyDifference": "Include the y sound: 'PYOO-pl', not 'POO-pil'."
         },
-        "usageNotes": "⚠️ pupil 一词两义：瞳孔（本卡）与小学生/学生。看语境：谈眼睛、光线、放大（dilate）时是瞳孔义。海报 IPA 把词尾写成音节辅音，已按美式补为 /pəl/。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pupil",
+              "explanation": "Plural 'pupils'. Common verbs: dilate, constrict, contract. Context separates it from the homonym 'pupil' (a student). Adjective: 'pupillary' in medicine, as in 'pupillary response'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of an emergency nurse shining a penlight into a seated patient's eye, the patient's pupil visibly constricting, dim exam room with the penlight as the main light source, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpjupɫ̩/"
       }
     },
     {
       "id": "20",
       "word": "eyelid",
       "chinese": "眼皮；眼睑",
-      "ipa": "ˈaɪlɪd",
+      "ipa": "/ˈaɪlɪd/",
       "image": "vocab/facial-features/20.webp",
       "analysis": {
-        "sense": "The thin piece of skin that moves over the eye to close it, blink, and protect it.",
-        "definition": "The fold of skin that covers and uncovers the eyeball; blinking spreads tears across the eye and keeps it moist. The formal medical word for the same part is also eyelid in patient-facing language.",
-        "examples": [
-          "Her eyelids felt heavy after the long flight.",
-          "He has a small cut on his upper eyelid."
-        ],
-        "forms": [
-          "eyelids"
-        ],
-        "wordFamily": [
-          {
-            "word": "eyelash",
-            "pos": "noun",
-            "chinese": "睫毛"
-          },
-          {
-            "word": "eye",
-            "pos": "noun",
-            "chinese": "眼睛"
-          },
-          {
-            "word": "blink",
-            "pos": "verb",
-            "chinese": "眨眼"
-          }
-        ],
-        "synonyms": [
-          "lid（简略说法）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "eyelash"
-        ],
-        "history": "复合词：eye（眼睛）加 lid（盖子，源自古英语 hlid，本义就是可开合的盖）——眼皮就是眼睛的盖子，词源与功能完全对应。",
-        "mnemonic": "eyelid = eye 的 lid（盖子）：眼睛的盖子开开合合，就是眼皮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Eyelid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与健康话题都常用；droopy eyelids（眼皮下垂）是常见的长相与医美描述。"
-        },
+        "translation": "眼皮；眼睑",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国眼科与医美内容里 eyelid 是标准用词。",
+          "explanation": "Yes — 'eyelid' is the standard word in American English, used by everyone including doctors; note that 'not bat an eyelid' is British, and Americans say 'not bat an eye'.",
           "evidence": [
-            "美国医美话题 eyelid surgery（眼睑手术）",
-            "日常说法 heavy eyelids（眼皮沉，想睡）"
+            "US cosmetic surgeons advertise 'eyelid surgery' (medically, blepharoplasty).",
+            "'Double eyelid' is used in American English, especially when discussing East Asian beauty standards and surgery.",
+            "Americans say 'He didn't bat an eye'; 'bat an eyelid' sounds British."
           ]
         },
+        "terms": [
+          {
+            "term": "eyelid",
+            "chinese": "眼皮；眼睑",
+            "ipa": "/ˈaɪˌlɪd/",
+            "originalMeaning": "Either of the two folds of skin that close over the eye to protect it and spread tears when you blink.",
+            "synonyms": [
+              "lid"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My eyelids were so heavy during the lecture that I could barely stay awake.",
+              "She brushed a little shimmer across her eyelids."
+            ],
+            "historicalEvolution": "A Middle English compound of 'eye' and 'lid' (Old English hlid 'cover, door'). It has kept the same meaning since the 13th century."
+          },
+          {
+            "term": "double eyelids",
+            "chinese": "双眼皮",
+            "ipa": "/ˌdʌbəl ˈaɪˌlɪdz/",
+            "originalMeaning": "Upper eyelids with a visible crease above the lash line; the opposite of 'monolids'. Common in discussions of East Asian appearance and cosmetic surgery.",
+            "synonyms": [
+              "eyelid crease",
+              "creased eyelids"
+            ],
+            "antonyms": [
+              "monolids",
+              "single eyelids"
+            ],
+            "examples": [
+              "Some of her friends in Seoul got surgery to create double eyelids.",
+              "Makeup tutorials for monolids are different from ones for double eyelids."
+            ],
+            "historicalEvolution": "The English phrase translates the East Asian beauty term and became familiar in American English in the late 20th century through discussions of cosmetic surgery and Asian American identity."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ lɪd",
-          "fastIpa": "ˈaɪlɪd",
-          "notes": "两音节，重音在第一音节；lid 读 /lɪd/ 短音，别读成长音。"
+          "slowIpa": "/ˈaɪ.ˌlɪd/",
+          "fastIpa": "/ˈaɪlɪd/",
+          "carefulSpeakerGuide": "EYE-lid: main stress on EYE, secondary on lid. 'Lid' has the short ɪ of 'sit' and ends with a d you can hear or feel; keep the vowel short.",
+          "fastSpeechFeatures": [
+            "Final d is often unreleased before a consonant, but the vowel before it stays slightly lengthened.",
+            "The plural 'eyelids' ends in dz: /ˈaɪˌlɪdz/."
+          ],
+          "intonationAndChunking": "Front-stressed compound: EYElid. In the phrase: 'DOUble EYElids ↘'.",
+          "keyDifference": "Keep 'lid' short (ɪ), not 'lead' (li); and do not drop the final d."
         },
-        "usageNotes": "海报 gloss 作『眼皮』，本卡并记正式名『眼睑』。eyelid 是皮，边缘的毛是 eyelash（睫毛）。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "eyelid",
+              "explanation": "Plural 'eyelids'. Specify 'upper eyelid' or 'lower eyelid'. Common verbs: close, droop, twitch, flutter. Shortened to 'lid' in makeup talk ('lid color')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a tired college student at a library desk late at night, heavy eyelids half closed over an open textbook, warm desk-lamp light, the rest of the library dim and blurred. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈaɪlɪd/"
       }
     },
     {
       "id": "21",
       "word": "eyelash",
       "chinese": "睫毛",
-      "ipa": "ˈaɪˌlæʃ",
+      "ipa": "/ˈaɪlæʃ/",
       "image": "vocab/facial-features/21.webp",
       "analysis": {
-        "sense": "One of the short curved hairs that grow along the edge of the eyelids and keep dust out of the eyes; usually talked about as a group, eyelashes.",
-        "definition": "The fringe of hairs on the eyelid edges that protects the eyes from dust and sweat; in beauty talk, long eyelashes are a prized feature and mascara is made for them.",
-        "examples": [
-          "A loose eyelash fell onto her cheek.",
-          "She wears mascara to make her eyelashes look longer."
-        ],
-        "forms": [
-          "eyelashes"
-        ],
-        "wordFamily": [
-          {
-            "word": "eyelid",
-            "pos": "noun",
-            "chinese": "眼皮；眼睑"
-          },
-          {
-            "word": "lash",
-            "pos": "noun",
-            "chinese": "睫毛（简略）"
-          },
-          {
-            "word": "mascara",
-            "pos": "noun",
-            "chinese": "睫毛膏"
-          }
-        ],
-        "synonyms": [
-          "lash"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "eyelid"
-        ],
-        "history": "复合词：eye（眼睛）加 lash（本义是鞭子的柔软末端、抽打），因为睫毛细长弯曲像小鞭梢，19 世纪起固定为睫毛的说法，日常也常简称 lashes。",
-        "mnemonic": "eyelash 的 lash 像小鞭梢：眼皮边缘一排细长弯毛，就是睫毛。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Eyelash' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与美妆话题高频；说一整排时几乎总用复数 eyelashes 或简称 lashes。"
-        },
+        "translation": "睫毛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆货架上 lash 产品（lash serum、false lashes）都用这个词根。",
+          "explanation": "Yes — 'eyelash' is the standard word everywhere; in American beauty talk it is very often shortened to 'lashes'.",
           "evidence": [
-            "美国美妆常用词 false eyelashes（假睫毛）",
-            "口语简称 lashes 在美国非常普遍"
+            "US beauty counters sell 'false lashes' and 'lash extensions' more often than the full word.",
+            "'Eyelashes' in the plural is the normal form; one hair is 'an eyelash', as in 'make a wish on an eyelash'.",
+            "'Bat your eyelashes' is the common phrase for flirtatious blinking."
           ]
         },
+        "terms": [
+          {
+            "term": "eyelash",
+            "chinese": "睫毛",
+            "ipa": "/ˈaɪˌlæʃ/",
+            "originalMeaning": "One of the short, curved hairs growing along the edge of the eyelids that help keep dust out of the eyes; usually plural.",
+            "synonyms": [
+              "lash",
+              "lashes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You've got an eyelash on your cheek; make a wish.",
+              "The baby has the longest eyelashes I've ever seen."
+            ],
+            "historicalEvolution": "A compound of 'eye' and 'lash', recorded from the 18th century. 'Lash' had meant a whip's thong or stroke; its application to the eye's fringe of hairs may compare them to fine strands of a whip."
+          },
+          {
+            "term": "false eyelashes",
+            "chinese": "假睫毛",
+            "ipa": "/ˌfɔls ˈaɪˌlæʃɪz/",
+            "originalMeaning": "Artificial lashes glued along the lash line to make the eyelashes look longer and thicker; often shortened to 'falsies' or 'false lashes'.",
+            "synonyms": [
+              "false lashes",
+              "falsies",
+              "lash extensions"
+            ],
+            "antonyms": [
+              "natural lashes"
+            ],
+            "examples": [
+              "She wore false eyelashes for the wedding photos.",
+              "One of my false eyelashes came unglued halfway through the night."
+            ],
+            "historicalEvolution": "False eyelashes were popularized by the Hollywood film industry in the early 20th century and became a mainstream American cosmetic in the 1960s."
+          },
+          {
+            "term": "bat your eyelashes",
+            "chinese": "眨眼放电；抛媚眼",
+            "ipa": "/ˌbæt jɚ ˈaɪˌlæʃɪz/",
+            "originalMeaning": "To blink quickly and repeatedly, especially to flirt or to charm someone into doing something.",
+            "synonyms": [
+              "flutter your eyelashes",
+              "make eyes at",
+              "flirt"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She batted her eyelashes at the bouncer, but he still wanted her ID.",
+              "Don't bat your eyelashes at me; you're still doing the dishes."
+            ],
+            "historicalEvolution": "'Bat' here is an old verb meaning to flutter or blink, related to a hawk beating its wings; 'bat one's eyes/eyelashes' became a familiar American expression in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ ˌlæʃ",
-          "fastIpa": "ˈaɪˌlæʃ",
-          "notes": "主重音在第一音节；lash 读 /læʃ/，元音是张口的 /æ/。"
+          "slowIpa": "/ˈaɪ.ˌlæʃ/",
+          "fastIpa": "/ˈaɪlæʃ/",
+          "carefulSpeakerGuide": "EYE-lash: main stress on EYE, secondary on lash. 'Lash' has the open front æ of 'cat'; drop the jaw. Finish with ʃ ('sh'), not s.",
+          "fastSpeechFeatures": [
+            "The plural 'eyelashes' adds a weak syllable: 'EYE-lash-iz'.",
+            "In 'bat your eyelashes', 'bat your' often merges into 'ba-chur' through t + y assimilation."
+          ],
+          "intonationAndChunking": "Front-stressed compound: EYElash. In the phrase: 'she BATted her EYElashes ↘'.",
+          "keyDifference": "Open the mouth wide for æ; a narrow e makes 'lash' sound like 'lesh'."
         },
-        "usageNotes": "一根是 an eyelash，整排是 eyelashes；海报 IPA 与美式基本一致，仅补次重音标记。"
+        "grammar": {
+          "structure": "Countable compound noun, usually plural",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "eyelash",
+              "explanation": "Plural 'eyelashes' (add -es after sh). The plural is the usual form ('long eyelashes'); the singular names one hair ('an eyelash in my eye'). In beauty talk it shortens to 'lash' or 'lashes': 'lash curler', 'lash line'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a makeup artist using tweezers to place a strip of false eyelashes on a client's closed eye in a brightly lit studio, mirror lights reflected, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈaɪlæʃ/"
       }
     },
     {
       "id": "22",
       "word": "eyebrow",
       "chinese": "眉毛",
-      "ipa": "ˈaɪˌbraʊ",
+      "ipa": "/ˈaɪbraʊ/",
       "image": "vocab/facial-features/22.webp",
       "analysis": {
-        "sense": "The line of short hairs above each eye that keeps sweat out and carries a lot of facial expression.",
-        "definition": "The strip of hair growing on the ridge above the eye socket; eyebrows frame the eyes and move with expressions — raised eyebrows show surprise, furrowed ones show worry or anger.",
-        "examples": [
-          "She raised an eyebrow at his excuse.",
-          "He furrowed his eyebrows, trying to remember."
-        ],
-        "forms": [
-          "eyebrows"
-        ],
-        "wordFamily": [
-          {
-            "word": "eye",
-            "pos": "noun",
-            "chinese": "眼睛"
-          },
-          {
-            "word": "brow",
-            "pos": "noun",
-            "chinese": "眉；额"
-          }
-        ],
-        "synonyms": [
-          "brow"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "eyelash"
-        ],
-        "history": "复合词：eye（眼睛）加 brow（眉弓、额角，源自古英语 bru，本指眉毛与眼睑一带）；古英语里 bru 本身就是眉毛，后来才需要 eye- 前缀把它与额头义分开。",
-        "mnemonic": "eyebrow = eye 上面的 brow：眼睛上方那道毛，就是眉毛；raise an eyebrow 是它最有名的动作。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about facial features showing the English word 'Eyebrow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；raise / furrow your eyebrows 是美国口语里描写表情的高频搭配。"
-        },
+        "translation": "眉毛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 末尾的 /ʊ/ 字形失真，本卡按美式 /ˈaɪˌbraʊ/ 收录。",
+          "explanation": "Yes — 'eyebrow' is the standard word everywhere; in American beauty talk it is often shortened to 'brows', and 'raise eyebrows' is a common idiom for causing mild disapproval.",
           "evidence": [
-            "美国口语 raise an eyebrow（表示怀疑或惊讶）",
-            "美式发音 brow 读 /braʊ/"
+            "US salons offer 'brow waxing', 'brow threading' and 'brow lamination'.",
+            "'Raised eyebrows' or 'raise some eyebrows' is common in American news writing for surprise or disapproval.",
+            "Usually plural: 'thick eyebrows', 'pluck your eyebrows'."
           ]
         },
+        "terms": [
+          {
+            "term": "eyebrow",
+            "chinese": "眉毛",
+            "ipa": "/ˈaɪˌbraʊ/",
+            "originalMeaning": "The strip of short hairs growing on the ridge above each eye; it keeps sweat out of the eye and shows expressions like surprise or worry.",
+            "synonyms": [
+              "brow"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She gets her eyebrows threaded every few weeks.",
+              "He raised one eyebrow when I said I'd be ready in five minutes."
+            ],
+            "historicalEvolution": "From 'eye' and 'brow' (Old English bru, which could mean the eyebrow, eyelid or forehead). The compound appears in late Middle English and gave 'brow' a clearer meaning."
+          },
+          {
+            "term": "raise eyebrows",
+            "chinese": "引起惊讶或非议",
+            "ipa": "/ˌreɪz ˈaɪˌbraʊz/",
+            "originalMeaning": "To cause surprise, doubt or mild disapproval; literally, to lift the eyebrows in surprise.",
+            "synonyms": [
+              "cause a stir",
+              "turn heads",
+              "raise questions"
+            ],
+            "antonyms": [
+              "go unnoticed",
+              "fly under the radar"
+            ],
+            "examples": [
+              "The CEO's huge bonus raised eyebrows among employees who had just lost their raises.",
+              "Wearing sneakers to the gala definitely raised a few eyebrows."
+            ],
+            "historicalEvolution": "Raising the eyebrows as a sign of surprise is described in English writing for centuries; the figurative 'raise eyebrows', meaning to provoke disapproval, became common in 20th-century journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ ˌbraʊ",
-          "fastIpa": "ˈaɪˌbraʊ",
-          "notes": "主重音在第一音节；brow 读 /braʊ/，与 how 同韵。"
+          "slowIpa": "/ˈaɪ.ˌbraʊ/",
+          "fastIpa": "/ˈaɪbraʊ/",
+          "carefulSpeakerGuide": "EYE-brow: main stress on EYE, secondary on brow. 'Brow' rhymes with 'cow' (aʊ), not with 'grow'; the br cluster has no vowel between b and r.",
+          "fastSpeechFeatures": [
+            "The plural 'eyebrows' ends in a voiced z: /ˈaɪˌbraʊz/.",
+            "In 'raised a few eyebrows', 'few' links to 'eyebrows' with a light w-glide."
+          ],
+          "intonationAndChunking": "Front-stressed compound: EYEbrow. In the idiom: 'it RAISED a few EYEbrows ↘'.",
+          "keyDifference": "Say 'brow' with aʊ as in 'how'; 'bro' or 'brew' are common errors."
         },
-        "usageNotes": "眉毛是 eyebrow，眼皮边缘的毛是 eyelash（睫毛），位置一上一下别混。海报标音末字形有失真，已重标。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "eyebrow",
+              "explanation": "Plural 'eyebrows', the usual form for a pair. In the idiom 'raise eyebrows' the noun is plural and often quantified: 'raised a few eyebrows', 'raised some eyebrows'. In beauty talk it shortens to 'brow(s)'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an office meeting where a woman at the table raises one eyebrow skeptically while a colleague presents, other coworkers glancing at her, bright modern conference room with daylight, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈaɪbraʊ/"
       }
     }
   ]

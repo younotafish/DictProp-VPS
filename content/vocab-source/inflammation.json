@@ -12,1091 +12,1441 @@
       "id": "01",
       "word": "rhinitis",
       "chinese": "鼻炎",
-      "ipa": "raɪˈnaɪtɪs",
+      "ipa": "/raɪˈnaɪɾəs/",
       "image": "vocab/inflammation/01.webp",
       "analysis": {
-        "sense": "Inflammation of the lining inside the nose, usually from allergies or a virus, causing sneezing, congestion, and a runny nose.",
-        "definition": "Swelling and irritation of the nasal lining — most often allergic rhinitis (hay fever) or the rhinitis that comes with a common cold.",
-        "examples": [
-          "His allergic rhinitis flares up every spring when the pollen count is high.",
-          "The doctor said the constant sneezing was rhinitis, not a sinus infection."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "rhinal",
-            "pos": "adjective",
-            "chinese": "鼻的"
-          },
-          {
-            "word": "rhinovirus",
-            "pos": "noun",
-            "chinese": "鼻病毒（普通感冒病毒）"
-          }
-        ],
-        "synonyms": [
-          "nasal inflammation",
-          "hay fever（特指过敏性）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "sinusitis"
-        ],
-        "history": "源自希腊语 rhis/rhinos（鼻子）加后缀 -itis（炎症）；字面就是『鼻子的炎症』，也是认识整个 -itis 家族的第一个词根：rhino- 指鼻。",
-        "mnemonic": "rhinitis 拆开看：rhino（鼻子，犀牛 rhinoceros 的『角鼻』）+ -itis（炎症）——鼻子发炎就是鼻炎。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Rhinitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，但过敏季患者在美国诊所和药房也天天说；日常口语里大家更常说 allergies 或 a stuffy nose。"
-        },
+        "translation": "鼻炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；美式读法中 rhi- 读 /raɪ/，与英式相同，属国际医学拉丁词系。",
+          "explanation": "Yes — 'rhinitis' is the standard medical term, but in everyday American speech people say 'allergies', 'hay fever' or 'a stuffy nose' instead.",
           "evidence": [
-            "美国药房的 allergy 区常年标着 allergic rhinitis",
-            "美式发音 rai-NY-tis，重音在第二音节"
+            "Doctors and drug labels say 'allergic rhinitis'; patients say 'my allergies are acting up'.",
+            "Allergy medicine boxes in US pharmacies list 'hay fever or other upper respiratory allergies'.",
+            "The same Greek-based term is used in British and international medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "rhinitis",
+            "chinese": "鼻炎",
+            "ipa": "/raɪˈnaɪtɪs/",
+            "originalMeaning": "Inflammation of the mucous membrane lining the nose, causing sneezing, congestion and a runny nose, most often from allergies or a cold virus. Medical register.",
+            "synonyms": [
+              "nasal inflammation",
+              "hay fever",
+              "coryza"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My doctor said the constant sniffling is rhinitis, not a cold that won't go away.",
+              "Some people get rhinitis every time they eat spicy food."
+            ],
+            "historicalEvolution": "A 19th-century medical coinage from Greek rhis, rhinos 'nose' plus -itis, the suffix for inflammation. It is recorded in English from the 1880s."
+          },
+          {
+            "term": "allergic rhinitis",
+            "chinese": "过敏性鼻炎",
+            "ipa": "/əˈlɝdʒɪk raɪˈnaɪtɪs/",
+            "originalMeaning": "Rhinitis triggered by allergens such as pollen, dust mites, mold or pet dander; the medical name for hay fever and seasonal allergies.",
+            "synonyms": [
+              "hay fever",
+              "seasonal allergies"
+            ],
+            "antonyms": [
+              "nonallergic rhinitis"
+            ],
+            "examples": [
+              "Allergic rhinitis gets worse for me every April when the oak trees bloom.",
+              "The allergist prescribed a nasal spray for my son's allergic rhinitis."
+            ],
+            "historicalEvolution": "A clinical term from the early 20th century, after the concept of allergy was introduced in 1906; the everyday 'hay fever' dates from the early 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "raɪ ˈnaɪ tɪs",
-          "fastIpa": "raɪˈnaɪtɪs",
-          "notes": "重音在第二音节；开头的 rh 只读 /r/，h 不发音，别读成『日』。"
+          "slowIpa": "/raɪ.ˈnaɪ.tɪs/",
+          "fastIpa": "/raɪˈnaɪɾəs/",
+          "carefulSpeakerGuide": "Three syllables: rye-NYE-tis, stress on NYE. Both first syllables have the 'eye' diphthong. Start with an American r, lips rounded and tongue not touching the roof of the mouth.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: rye-NYE-dis.",
+            "The last vowel reduces to schwa: -dəs."
+          ],
+          "intonationAndChunking": "In the phrase the stress falls on the second word's NYE: al-LER-gic rhi-NI-tis↘.",
+          "keyDifference": "Keep the American r at the start and stress NYE; 'li-NI-tis' or 'RHI-ni-tis' are typical slips."
         },
-        "usageNotes": "allergic rhinitis 就是过敏性鼻炎（花粉症 hay fever）；普通感冒引起的鼻炎也叫 rhinitis，但美国人日常只会说 I have a cold。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "rhinitis",
+              "explanation": "Used without an article: 'suffer from rhinitis', 'have rhinitis', 'a case of rhinitis'. Types go in front: allergic, chronic, nonallergic rhinitis. The -itis suffix always means inflammation; the adjective form is rare, so say 'rhinitis symptoms'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman on a park bench in spring blows her red nose into a tissue, eyes watering, with blooming trees and floating pollen in the soft background; medium close-up, warm afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/raɪˈnaɪɾəs/"
       }
     },
     {
       "id": "02",
       "word": "inflammation",
       "chinese": "炎症",
-      "ipa": "ˌɪnfləˈmeɪʃən",
+      "ipa": "/ˌɪnfləˈmeɪʃn̩/",
       "image": "vocab/inflammation/02.webp",
       "analysis": {
-        "sense": "The body's protective response to injury or infection — redness, swelling, heat, and pain in the affected area; the umbrella word for all the -itis words.",
-        "definition": "A localized physical reaction in which part of the body becomes red, swollen, hot, and painful, especially as a response to injury or infection.",
-        "examples": [
-          "The cream helps reduce inflammation around the cut.",
-          "Chronic inflammation in the joints can damage them over time."
-        ],
-        "forms": [
-          "inflammations"
-        ],
-        "wordFamily": [
-          {
-            "word": "inflame",
-            "pos": "verb",
-            "chinese": "发炎；激起（怒火）"
-          },
-          {
-            "word": "inflamed",
-            "pos": "adjective",
-            "chinese": "发炎的；红肿的"
-          },
-          {
-            "word": "inflammatory",
-            "pos": "adjective",
-            "chinese": "炎症的；煽动性的"
-          },
-          {
-            "word": "anti-inflammatory",
-            "pos": "adjective",
-            "chinese": "抗炎的；消炎的"
-          }
-        ],
-        "synonyms": [
-          "swelling",
-          "redness",
-          "irritation"
-        ],
-        "antonyms": [
-          "healing",
-          "recovery"
-        ],
-        "confusables": [
-          "infection"
-        ],
-        "history": "源自拉丁语 inflammare（点燃、燃起），由 in- 加 flamma（火焰）构成；古人看发炎处又红又热，就像『着了火』——inflammation 字面就是身体里起了一把火。",
-        "mnemonic": "inflammation 里藏着 flame（火焰）：发炎的地方红、肿、热、痛，就像皮肤底下点了一把小火。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Inflammation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "本帖的总称词，口语书面都通用；健康、护肤、健身内容里 anti-inflammatory（抗炎）是美国社交媒体的高频词。"
-        },
+        "translation": "炎症；发炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；海报 IPA 把词尾写成音节辅音 [ʃn]，本卡按标准美式补全为 ˌɪnfləˈmeɪʃən。",
+          "explanation": "Yes — 'inflammation' is the ordinary word Americans use, in medicine and in everyday health talk.",
           "evidence": [
-            "美国健康内容里高频的 anti-inflammatory diet（抗炎饮食）",
-            "OTC 药名里的 reduces inflammation and pain"
+            "Drug ads describe ibuprofen and naproxen as reducing 'pain and inflammation'.",
+            "Wellness media talk constantly about 'chronic inflammation' and 'anti-inflammatory' foods.",
+            "In everyday speech people also say a body part is 'swollen' or 'inflamed'."
           ]
         },
+        "terms": [
+          {
+            "term": "inflammation",
+            "chinese": "炎症；发炎",
+            "ipa": "/ˌɪnfləˈmeɪʃən/",
+            "originalMeaning": "The body's protective response to injury, infection or irritation, in which an area becomes red, swollen, hot and painful. Also the general term behind all the -itis conditions.",
+            "synonyms": [
+              "swelling",
+              "irritation",
+              "soreness"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Ice the ankle for twenty minutes to bring down the inflammation.",
+              "Her blood test showed signs of inflammation, so the doctor ordered more tests."
+            ],
+            "historicalEvolution": "From Latin inflammatio, from inflammare 'to set on fire', from flamma 'flame'. In English from the early 1500s, first for setting something on fire; the medical sense, from the burning heat of an inflamed area, appears in the 1530s."
+          },
+          {
+            "term": "chronic inflammation",
+            "chinese": "慢性炎症",
+            "ipa": "/ˈkrɑnɪk ˌɪnfləˈmeɪʃən/",
+            "originalMeaning": "Low-level inflammation that lasts for months or years, linked to conditions such as heart disease, diabetes and arthritis.",
+            "synonyms": [
+              "long-term inflammation",
+              "systemic inflammation"
+            ],
+            "antonyms": [
+              "acute inflammation"
+            ],
+            "examples": [
+              "Researchers think chronic inflammation plays a role in heart disease.",
+              "She cut back on sugar because she read it can drive chronic inflammation."
+            ],
+            "historicalEvolution": "'Chronic' comes from Greek khronikos 'of time'. The phrase is long established in medicine and became a popular wellness buzzword in the 2000s."
+          },
+          {
+            "term": "anti-inflammatory",
+            "chinese": "消炎的；消炎药",
+            "ipa": "/ˌæntiɪnˈflæməˌtɔri/",
+            "originalMeaning": "Reducing inflammation; as a noun, a drug that does this, such as ibuprofen or aspirin.",
+            "synonyms": [
+              "NSAID",
+              "anti-inflammatory drug"
+            ],
+            "antonyms": [
+              "pro-inflammatory"
+            ],
+            "examples": [
+              "Take an anti-inflammatory like Advil with food.",
+              "Turmeric is often marketed for its anti-inflammatory properties."
+            ],
+            "historicalEvolution": "Formed in the 1920s from 'anti-' plus 'inflammatory'; the drug class name 'nonsteroidal anti-inflammatory drug' (NSAID) dates from the 1960s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɪn flə ˈmeɪ ʃən",
-          "fastIpa": "ˌɪnfləˈmeɪʃən",
-          "notes": "主重音在第三音节 -ma-；fla 读 /flə/ 弱化，词尾 -tion 读 /ʃən/ 不是 /ʃn/。"
+          "slowIpa": "/ˌɪn.flə.ˈmeɪ.ʃən/",
+          "fastIpa": "/ˌɪnfləˈmeɪʃn̩/",
+          "carefulSpeakerGuide": "Four syllables: in-fluh-MAY-shun, main stress on MAY. The second syllable is a weak schwa (fluh, not flam), and -tion is 'shun'.",
+          "fastSpeechFeatures": [
+            "The n before f may be pronounced with lips touching teeth: imf-luh-MAY-shun.",
+            "The ending -tion becomes a syllabic n: MAY-shn."
+          ],
+          "intonationAndChunking": "Stress MAY in phrases: re-DUCE the in-flam-MA-tion↘; CHRON-ic in-flam-MA-tion↘.",
+          "keyDifference": "The stress moves: in-FLAME and in-FLAM-ma-to-ry, but in-flam-MA-tion; keep the second syllable weak."
         },
-        "usageNotes": "⚠️ inflammation（炎症，身体的反应）≠ infection（感染，病原体入侵）：感染会引起炎症，但过敏、扭伤引起的炎症并无感染。anti-inflammatory 是『抗炎/消炎』，NSAIDs（布洛芬等）即此类。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "inflammation",
+              "explanation": "Usually uncountable: 'reduce inflammation', 'signs of inflammation', 'inflammation of the joints'. Countable occasionally for a specific case: 'an inflammation of the eye'. Word family: inflame (verb), inflamed (adjective: 'an inflamed throat'), inflammatory (adjective). Note spelling: double m in inflammation, single m in inflame."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a runner sitting on a locker room bench holding an ice pack against a visibly red, swollen ankle, sneakers off beside him; soft overhead light with shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɪnfləˈmeɪʃn̩/"
       }
     },
     {
       "id": "03",
       "word": "gastritis",
       "chinese": "胃炎",
-      "ipa": "ɡæˈstraɪtɪs",
+      "ipa": "/ɡæˈstraɪɾəs/",
       "image": "vocab/inflammation/03.webp",
       "analysis": {
-        "sense": "Inflammation of the stomach lining, which can cause stomach pain, nausea, bloating, and indigestion.",
-        "definition": "Irritation and swelling of the lining of the stomach, often from alcohol, painkillers like ibuprofen, stress, or an H. pylori infection.",
-        "examples": [
-          "Drinking on an empty stomach gave him a bad flare of gastritis.",
-          "The endoscopy showed mild gastritis, and the doctor prescribed acid reducers."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "gastric",
-            "pos": "adjective",
-            "chinese": "胃的"
-          },
-          {
-            "word": "gastroenteritis",
-            "pos": "noun",
-            "chinese": "胃肠炎"
-          }
-        ],
-        "synonyms": [
-          "stomach inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "gastroenteritis"
-        ],
-        "history": "源自希腊语 gaster（胃、肚子）加 -itis（炎症）；gastro- 是『胃』的词根，gastric（胃的）、gastroenteritis（胃肠炎）都是它的亲戚。",
-        "mnemonic": "gastritis = gastro（胃）+ -itis（炎）：记住 gastro 是胃，看到 gastro- 开头的医学词先往胃上想。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Gastritis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "诊所与检查报告用词；美国人日常说胃不舒服更常用 an upset stomach 或 acid reflux，不会随口说 gastritis。"
-        },
+        "translation": "胃炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；美式读法重音在第二音节，gas- 读 /ɡæ/。",
+          "explanation": "Yes — 'gastritis' is the standard medical term in American English; in casual speech people describe it as stomach pain or an upset stomach.",
           "evidence": [
-            "美国医院内镜报告常用 chronic gastritis",
-            "美式发音 gas-TRY-tis"
+            "Gastroenterologists and medical sites such as the Mayo Clinic use 'gastritis' for stomach-lining inflammation.",
+            "Patients typically say 'my stomach is killing me' or 'I have bad heartburn' before a diagnosis.",
+            "The word is the same in British and American medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "gastritis",
+            "chinese": "胃炎",
+            "ipa": "/ɡæˈstraɪtɪs/",
+            "originalMeaning": "Inflammation of the stomach lining, causing upper belly pain, nausea and bloating; often from H. pylori infection, alcohol or painkillers like ibuprofen. Medical register.",
+            "synonyms": [
+              "stomach inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor said taking ibuprofen every day for my back had given me gastritis.",
+              "He was diagnosed with gastritis after weeks of stomach pain after meals."
+            ],
+            "historicalEvolution": "Coined in medical Latin in the early 1800s from Greek gaster, gastros 'stomach' plus -itis 'inflammation'. It entered English medical writing around 1806."
+          },
+          {
+            "term": "chronic gastritis",
+            "chinese": "慢性胃炎",
+            "ipa": "/ˈkrɑnɪk ɡæˈstraɪtɪs/",
+            "originalMeaning": "Gastritis that develops slowly and lasts a long time, often caused by H. pylori bacteria.",
+            "synonyms": [
+              "long-term gastritis"
+            ],
+            "antonyms": [
+              "acute gastritis"
+            ],
+            "examples": [
+              "Her chronic gastritis cleared up after a course of antibiotics for H. pylori.",
+              "Chronic gastritis often has no symptoms until an endoscopy finds it."
+            ],
+            "historicalEvolution": "A standard clinical collocation; the role of H. pylori in chronic gastritis was shown in the early 1980s by Barry Marshall and Robin Warren."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡæ ˈstraɪ tɪs",
-          "fastIpa": "ɡæˈstraɪtɪs",
-          "notes": "重音在第二音节；开头的 ga 读 /ɡæ/ 嘴巴张开，别读成『哥』。"
+          "slowIpa": "/ɡæ.ˈstraɪ.tɪs/",
+          "fastIpa": "/ɡæˈstraɪɾəs/",
+          "carefulSpeakerGuide": "Three syllables: gas-TRY-tis, stress on TRY. The first vowel is /æ/ as in 'cat', and str is a tight cluster with no vowel inserted.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: gas-TRY-dis.",
+            "The str cluster often sounds like 'shtr' in casual speech."
+          ],
+          "intonationAndChunking": "In phrases, stress TRY: CHRON-ic gas-TRI-tis↘.",
+          "keyDifference": "Keep str as one cluster: 'gas-si-TRY-tis' with an added vowel is the common error."
         },
-        "usageNotes": "gastritis 是胃黏膜发炎；若同时拉肚子多半是 gastroenteritis（胃肠炎，俗称 stomach flu），两者别混。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "gastritis",
+              "explanation": "No article in general use: 'have gastritis', 'be diagnosed with gastritis', 'treat gastritis'. Types come before it: acute, chronic, erosive gastritis. Related words with the same root: gastric (adjective), gastroenterologist (specialist)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man sits on an exam table in a clinic, one hand pressed to his upper belly, while a doctor gently palpates his abdomen; medium shot, soft daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡæˈstraɪɾəs/"
       }
     },
     {
       "id": "04",
       "word": "pneumonitis",
       "chinese": "肺炎",
-      "ipa": "ˌnuməˈnaɪtɪs",
+      "ipa": "/ˌnuməˈnaɪɾəs/",
       "image": "vocab/inflammation/04.webp",
       "analysis": {
-        "sense": "Inflammation of the lung tissue itself, often from inhaling irritants, chemicals, or radiation — as opposed to pneumonia, which is specifically an infection.",
-        "definition": "Inflammation of the lungs, typically caused by breathing in irritants, dust, mold, or drugs, or by radiation treatment, rather than by germs.",
-        "examples": [
-          "The factory worker developed pneumonitis after years of breathing chemical fumes.",
-          "Radiation pneumonitis is a known side effect of chest radiotherapy."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pneumonia",
-            "pos": "noun",
-            "chinese": "肺炎（感染性）"
-          },
-          {
-            "word": "pneumonic",
-            "pos": "adjective",
-            "chinese": "肺的；肺炎的"
-          }
-        ],
-        "synonyms": [
-          "lung inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pneumonia"
-        ],
-        "history": "源自希腊语 pneumon（肺）加 -itis（炎症）；pneumon- 与气（pneuma，空气、呼吸）同源，所以 pneu- 开头的词（pneumonia 肺炎）大多和肺、和空气有关，开头的 p 不发音。",
-        "mnemonic": "pneumonitis 里的 pneu- 是『气/肺』：肺里进了刺激物发了炎，就是 pneumonitis；记住 p 是哑巴，不出声。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Pneumonitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "专业医学词，日常几乎不用；海报 IPA 用了带 /j/ 的英式式读法（njuː），本卡按美式 ˌnuməˈnaɪtɪs 收录（美式无 /j/ 音）。"
-        },
+        "translation": "肺炎；非感染性肺部炎症",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "词本身美英通用，但读音分美英：美式 pneu- 读 /nuː/（无 y 音），英式常读 /njuː/；本卡用美式读法。",
+          "explanation": "Yes — 'pneumonitis' is the correct medical term, but it is specialist vocabulary; most Americans only know 'pneumonia', which means a lung infection.",
           "evidence": [
-            "美国医学文献统一拼写 pneumonitis，美式读音 noo-mə-NY-tis",
-            "美式英语的 yod-dropping：news 读 /nuːz/ 同理"
+            "US doctors use 'pneumonitis' for lung inflammation from chemicals, drugs, radiation or inhaled dust, and 'pneumonia' for infection.",
+            "Cancer patients hear 'radiation pneumonitis'; farmers and bird owners may hear 'hypersensitivity pneumonitis'.",
+            "Chinese medical usage often covers both conditions with one word, so learners should keep the English distinction: pneumonia for infection, pneumonitis for inflammation from other causes."
           ]
         },
+        "terms": [
+          {
+            "term": "pneumonitis",
+            "chinese": "肺炎；非感染性肺部炎症",
+            "ipa": "/ˌnuməˈnaɪtɪs/",
+            "originalMeaning": "Inflammation of lung tissue, usually from inhaled irritants, certain drugs or radiation rather than an infection; contrasts with pneumonia, which is caused by germs. Clinical register.",
+            "synonyms": [
+              "lung inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her shortness of breath after radiation turned out to be pneumonitis, not an infection.",
+              "The doctor stopped the new medication because it can cause pneumonitis."
+            ],
+            "historicalEvolution": "Formed in the 1800s from Greek pneumon 'lung' plus -itis. The Greek initial pn- is kept in spelling, but English drops the p sound."
+          },
+          {
+            "term": "radiation pneumonitis",
+            "chinese": "放射性肺炎",
+            "ipa": "/ˌreɪdiˈeɪʃən ˌnuməˈnaɪtɪs/",
+            "originalMeaning": "Lung inflammation caused by radiation therapy to the chest, typically appearing weeks to months after treatment.",
+            "synonyms": [
+              "radiation-induced lung injury"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The oncologist warned that a dry cough after treatment might be radiation pneumonitis.",
+              "Radiation pneumonitis is usually treated with steroids."
+            ],
+            "historicalEvolution": "A clinical term from the early 20th century, when chest radiation therapy came into use."
+          },
+          {
+            "term": "hypersensitivity pneumonitis",
+            "chinese": "过敏性肺炎",
+            "ipa": "/ˌhaɪpɚˌsɛnsəˈtɪvəti ˌnuməˈnaɪtɪs/",
+            "originalMeaning": "Lung inflammation caused by an immune reaction to repeatedly inhaled dust, such as mold, bird droppings or hay; also called farmer's lung or bird fancier's lung.",
+            "synonyms": [
+              "extrinsic allergic alveolitis",
+              "farmer's lung"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His hypersensitivity pneumonitis improved once he got rid of the moldy humidifier.",
+              "Pigeon breeders are at higher risk of hypersensitivity pneumonitis."
+            ],
+            "historicalEvolution": "Described in the 1930s as 'farmer's lung'; the umbrella term 'hypersensitivity pneumonitis' became standard in American medicine in the later 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌnu mə ˈnaɪ tɪs",
-          "fastIpa": "ˌnuməˈnaɪtɪs",
-          "notes": "开头的 p 完全不发音；美式读 /nu/ 开头，不要加英式的 /j/ 读成『nju』。"
+          "slowIpa": "/ˌnu.mə.ˈnaɪ.tɪs/",
+          "fastIpa": "/ˌnuməˈnaɪɾəs/",
+          "carefulSpeakerGuide": "Four syllables: noo-muh-NYE-tis, main stress on NYE. The p is silent, the first vowel is 'oo' in American English (not 'nyoo'), and the second syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: noo-muh-NYE-dis.",
+            "The second syllable reduces to schwa."
+          ],
+          "intonationAndChunking": "In phrases the stress lands on NYE: ra-di-A-tion pneu-mo-NI-tis↘.",
+          "keyDifference": "Drop the p and stress NYE; also don't confuse it with 'pneumonia' (noo-MOH-nyuh), a different condition."
         },
-        "usageNotes": "⚠️ 与 pneumonia（肺炎）的关键区别：pneumonia 特指感染（细菌/病毒）引起的肺炎，pneumonitis 泛指肺部炎症、尤指吸入刺激物、药物或放疗引起的非感染性炎症；中文都译『肺炎』，看英文时要分清。海报 gloss 只写『肺炎』，本卡在释义中补明区别。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pneumonitis",
+              "explanation": "Used without an article: 'develop pneumonitis', 'be treated for pneumonitis'. Types come before it: radiation, chemical, aspiration, hypersensitivity pneumonitis. Related: pneumonia (infection), pneumothorax (collapsed lung), pulmonary (adjective for lungs)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pulmonologist and an older female patient sit side by side looking at a chest X-ray on a lightbox in a dim exam room, the doctor pointing to a hazy area of the lungs; medium shot, cool light from the lightbox. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌnuməˈnaɪɾəs/"
       }
     },
     {
       "id": "05",
       "word": "arthritis",
       "chinese": "关节炎",
-      "ipa": "ɑrˈθraɪtɪs",
+      "ipa": "/ɑrˈθraɪɾəs/",
       "image": "vocab/inflammation/05.webp",
       "analysis": {
-        "sense": "Inflammation of one or more joints, causing pain, stiffness, and swelling — common types include osteoarthritis and rheumatoid arthritis.",
-        "definition": "A condition in which the joints become inflamed, painful, and stiff; it affects over fifty million adults in the US.",
-        "examples": [
-          "Her arthritis makes it hard to open jars in the morning.",
-          "He takes medication to manage his rheumatoid arthritis."
-        ],
-        "forms": [
-          "arthritides"
-        ],
-        "wordFamily": [
-          {
-            "word": "arthritic",
-            "pos": "adjective",
-            "chinese": "关节炎的；患关节炎的"
-          },
-          {
-            "word": "osteoarthritis",
-            "pos": "noun",
-            "chinese": "骨关节炎"
-          },
-          {
-            "word": "rheumatoid",
-            "pos": "adjective",
-            "chinese": "类风湿的"
-          }
-        ],
-        "synonyms": [
-          "joint inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "arthrosis（非炎性关节病，罕用）"
-        ],
-        "history": "源自希腊语 arthron（关节）加 -itis（炎症）；arthro- 是『关节』词根，节肢动物 arthropod（关节+脚）也来自它。",
-        "mnemonic": "arthritis = arthro（关节）+ -itis（炎）：关节发炎、又痛又僵，就是关节炎。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Arthritis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中老年健康话题的日常词，美国人谈父母辈健康时天天说；海报 IPA 用英式无 r 音的 [ɑː]，本卡按美式 ɑrˈθraɪtɪs 重标（带 r 音）。"
-        },
+        "translation": "关节炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；读音差异只在 r 音：美式 arth- 读 /ɑrθ/ 带 r，英式读 /ɑːθ/。",
+          "explanation": "Yes — 'arthritis' is the everyday American word for painful, inflamed joints, used by doctors and laypeople alike.",
           "evidence": [
-            "美国 CDC 统计常用 arthritis 作为疾病类名",
-            "美式发音 ar-THRY-tis，th 是清齿擦音 /θ/"
+            "Americans say 'my arthritis is acting up' when joints ache in cold or wet weather.",
+            "The Arthritis Foundation and the CDC use it as an umbrella term for over a hundred joint conditions.",
+            "Pharmacy shelves sell 'arthritis pain' versions of acetaminophen and topical creams."
           ]
         },
+        "terms": [
+          {
+            "term": "arthritis",
+            "chinese": "关节炎",
+            "ipa": "/ɑrˈθraɪtɪs/",
+            "originalMeaning": "Inflammation of one or more joints, causing pain, swelling and stiffness; an umbrella term for conditions such as osteoarthritis and rheumatoid arthritis.",
+            "synonyms": [
+              "joint inflammation",
+              "rheumatism"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandmother's arthritis makes it hard for her to open jars.",
+              "He had to quit running because of arthritis in his knees."
+            ],
+            "historicalEvolution": "From Greek arthritis 'disease of the joints', from arthron 'joint' plus -itis. It entered English in the 1540s and is one of the oldest -itis words in everyday use."
+          },
+          {
+            "term": "rheumatoid arthritis",
+            "chinese": "类风湿性关节炎",
+            "ipa": "/ˈrumətɔɪd ɑrˈθraɪtɪs/",
+            "originalMeaning": "An autoimmune disease in which the immune system attacks the joint lining, usually in matching joints on both sides of the body, such as both hands.",
+            "synonyms": [
+              "RA"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She was diagnosed with rheumatoid arthritis at thirty-two.",
+              "New drugs have made rheumatoid arthritis much easier to control."
+            ],
+            "historicalEvolution": "The name was proposed by the English physician Alfred Garrod in 1859; 'rheumatoid' is from Greek rheuma 'flow', after an old idea that disease came from bodily fluids."
+          },
+          {
+            "term": "osteoarthritis",
+            "chinese": "骨关节炎",
+            "ipa": "/ˌɑstioʊɑrˈθraɪtɪs/",
+            "originalMeaning": "The most common form of arthritis, in which the cartilage cushioning the ends of bones wears down over time, causing pain and stiffness.",
+            "synonyms": [
+              "degenerative joint disease",
+              "wear-and-tear arthritis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Osteoarthritis in her hip finally led to a hip replacement.",
+              "The doctor said the stiffness in my fingers is early osteoarthritis."
+            ],
+            "historicalEvolution": "Formed in the late 1800s from Greek osteon 'bone' plus 'arthritis'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɑr ˈθraɪ tɪs",
-          "fastIpa": "ɑrˈθraɪtɪs",
-          "notes": "th 读清音 /θ/，舌尖轻触上齿；重音在第二音节，开头 ar 带 r 音卷舌。"
+          "slowIpa": "/ɑr.ˈθraɪ.tɪs/",
+          "fastIpa": "/ɑrˈθraɪɾəs/",
+          "carefulSpeakerGuide": "Three syllables: ar-THRY-tis, stress on THRY. Say a full American r in 'ar', then a voiceless th /θ/ straight into r: thr, as in 'three'.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: ar-THRY-dis.",
+            "The last vowel reduces to schwa."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on THRY: RHEU-ma-toid ar-THRI-tis↘ / my ar-THRI-tis is ACT-ing up↘.",
+          "keyDifference": "Make the thr cluster with tongue between the teeth; 'ar-SRY-tis' or 'ar-FRY-tis' are typical errors."
         },
-        "usageNotes": "最常见的两类：osteoarthritis（骨关节炎，磨损型）和 rheumatoid arthritis（类风湿关节炎，自身免疫型）；痛风 gout 是另一回事，别混。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "arthritis",
+              "explanation": "Normally uncountable with no article: 'She has arthritis', 'arthritis in my knees'. The possessive is common: 'my arthritis', 'his arthritis'. Adjective: arthritic ('arthritic hands'). Plural forms are rare; say 'types of arthritis'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of an elderly woman's knuckly hands struggling to twist open a glass jar at a kitchen counter, her face softly out of focus behind; warm window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑrˈθraɪɾəs/"
       }
     },
     {
       "id": "06",
       "word": "uveitis",
       "chinese": "葡萄膜炎",
-      "ipa": "ˌjuviˈaɪtɪs",
+      "ipa": "/ˌjuviˈaɪɾəs/",
       "image": "vocab/inflammation/06.webp",
       "analysis": {
-        "sense": "Inflammation of the uvea, the middle layer of the eye, which can cause eye pain, redness, light sensitivity, and blurred vision.",
-        "definition": "Swelling and inflammation inside the eye, in the pigmented middle layer called the uvea; it needs prompt eye-doctor care to protect vision.",
-        "examples": [
-          "The ophthalmologist diagnosed uveitis and started him on steroid eye drops.",
-          "Untreated uveitis can lead to permanent vision loss."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "uvea",
-            "pos": "noun",
-            "chinese": "葡萄膜（眼球中层）"
-          },
-          {
-            "word": "uveal",
-            "pos": "adjective",
-            "chinese": "葡萄膜的"
-          }
-        ],
-        "synonyms": [
-          "eye inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "conjunctivitis"
-        ],
-        "history": "源自拉丁语 uva（葡萄）加 -itis：眼球中层血管膜剥开像一串葡萄，故名 uvea（葡萄膜）；uveitis 就是这层膜发炎。",
-        "mnemonic": "uvea 来自拉丁语『葡萄』：眼球中层像颗紫葡萄，这层『葡萄皮』发炎就是 uveitis。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Uveitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "眼科专业词，日常极少出现；普通人说眼睛发炎只会说 an eye infection 或 pink eye。"
-        },
+        "translation": "葡萄膜炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用眼科术语；美式读法 ˌjuviˈaɪtɪs，重音在第三音节。",
+          "explanation": "Yes — 'uveitis' is the standard medical term in American ophthalmology; laypeople rarely know it and would describe a painful red eye.",
           "evidence": [
-            "美国眼科（AAO）科普页把 uveitis 列为致盲性眼病之一",
-            "美式发音 yoo-vee-EYE-tis"
+            "The American Academy of Ophthalmology and the National Eye Institute use 'uveitis'.",
+            "It is distinct from pink eye: uveitis is inside the eye and can threaten vision.",
+            "The term is identical in British and international medicine."
           ]
         },
+        "terms": [
+          {
+            "term": "uveitis",
+            "chinese": "葡萄膜炎",
+            "ipa": "/ˌjuviˈaɪtɪs/",
+            "originalMeaning": "Inflammation of the uvea, the pigmented middle layer of the eye that includes the iris, causing eye pain, redness, light sensitivity and blurred vision. Clinical register.",
+            "synonyms": [
+              "iritis",
+              "intraocular inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The eye doctor said it was uveitis, not pink eye, and started her on steroid drops.",
+              "People with certain autoimmune diseases are more likely to get uveitis."
+            ],
+            "historicalEvolution": "From Medieval Latin uvea, literally 'grape-like', from Latin uva 'grape', because the dark layer resembles a peeled grape, plus -itis. The term is recorded in English from the mid-1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌju vi ˈaɪ tɪs",
-          "fastIpa": "ˌjuviˈaɪtɪs",
-          "notes": "四音节，重音在 -i-（EYE）上；开头 u 读 /ju/ 长音，别读成『乌』。"
+          "slowIpa": "/ˌju.vi.ˈaɪ.tɪs/",
+          "fastIpa": "/ˌjuviˈaɪɾəs/",
+          "carefulSpeakerGuide": "Four syllables: you-vee-EYE-tis, main stress on EYE. Start with 'you', make the v a real v with teeth on the lip, and keep 'vee' and 'eye' as separate vowels.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: you-vee-EYE-dis.",
+            "A light y glide links vee and eye: you-vee-yeye-dis."
+          ],
+          "intonationAndChunking": "Alone: u-ve-I-tis↘; in a phrase: AN-te-ri-or u-ve-I-tis↘.",
+          "keyDifference": "Give the word four syllables with stress on EYE; squeezing it into 'you-VIE-tis' loses a syllable."
         },
-        "usageNotes": "uveitis 是眼球内部发炎，比结膜炎（conjunctivitis，眼球表面）深得多、也危险得多，出现眼痛+怕光+视力模糊要尽快看眼科。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "uveitis",
+              "explanation": "Used without an article: 'develop uveitis', 'a flare of uveitis'. Types are named by location: anterior, intermediate, posterior uveitis. Related: uvea (the eye layer), iritis (inflammation of the iris, the most common form)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a dim ophthalmology exam room, an eye doctor examines a young man's red, squinting eye through a slit-lamp microscope, the narrow beam of light falling on his eye; side view at medium close range. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌjuviˈaɪɾəs/"
       }
     },
     {
       "id": "07",
       "word": "conjunctivitis",
       "chinese": "结膜炎",
-      "ipa": "kənˌdʒʌŋktɪˈvaɪtɪs",
+      "ipa": "/kənˌdʒʌŋktəˈvaɪɾəs/",
       "image": "vocab/inflammation/07.webp",
       "analysis": {
-        "sense": "Inflammation of the thin tissue covering the white of the eye, causing redness, itching, and discharge; commonly called pink eye.",
-        "definition": "An inflammation or infection of the conjunctiva, the clear tissue over the white of the eye, making the eye look pink or red — hence 'pink eye.'",
-        "examples": [
-          "Her conjunctivitis turned both eyes red and itchy.",
-          "Pink eye — conjunctivitis — spreads easily among kids at school."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "conjunctiva",
-            "pos": "noun",
-            "chinese": "结膜"
-          },
-          {
-            "word": "conjunctival",
-            "pos": "adjective",
-            "chinese": "结膜的"
-          }
-        ],
-        "synonyms": [
-          "pink eye"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "stye（麦粒肿）"
-        ],
-        "history": "由拉丁语 conjunctiva（结膜，意为『连接者』，因其连接眼球与眼睑）加希腊语后缀 -itis（炎症）构成，字面就是『结膜的炎症』。",
-        "mnemonic": "conjunctiv（结膜）+ itis（炎症）：又是 -itis！结膜发炎就是结膜炎，美国口语叫 pink eye。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Conjunctivitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "病历与诊断用 conjunctivitis；日常生活中美国人几乎都说口语名 pink eye，学校请假条上也常见。"
-        },
+        "translation": "结膜炎；红眼病",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常说法 pink eye 指的就是 conjunctivitis。",
+          "explanation": "Yes — 'conjunctivitis' is the medical term, but in everyday American English nearly everyone says 'pink eye'.",
           "evidence": [
-            "美国学校与儿科诊所通知里高频的 pink eye",
-            "美式读法主重音在 -vi- 读 /vaɪ/"
+            "Schools and daycares send notes home about 'pink eye' and keep children home until treated.",
+            "Doctors write 'conjunctivitis' in the chart and often say 'pink eye' to patients.",
+            "British speakers more often use 'conjunctivitis' in everyday speech."
           ]
         },
+        "terms": [
+          {
+            "term": "conjunctivitis",
+            "chinese": "结膜炎；红眼病",
+            "ipa": "/kənˌdʒʌŋktəˈvaɪtɪs/",
+            "originalMeaning": "Inflammation of the conjunctiva, the thin clear membrane over the white of the eye and inside the eyelids, causing redness, itching and discharge; caused by viruses, bacteria or allergies. Medical register.",
+            "synonyms": [
+              "pink eye"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pediatrician said it was viral conjunctivitis and would clear up on its own.",
+              "Allergic conjunctivitis makes my eyes itchy every spring."
+            ],
+            "historicalEvolution": "Formed in medical Latin in the early 1800s from conjunctiva, short for membrana conjunctiva 'connecting membrane', plus -itis. It entered English around 1835."
+          },
+          {
+            "term": "pink eye",
+            "chinese": "红眼病",
+            "ipa": "/ˈpɪŋk ˌaɪ/",
+            "originalMeaning": "The everyday American name for conjunctivitis, especially the contagious kind common among children.",
+            "synonyms": [
+              "conjunctivitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Half my son's kindergarten class has pink eye this week.",
+              "Wash your hands often, because pink eye spreads fast."
+            ],
+            "historicalEvolution": "An American folk name from the late 1800s, describing the color of the inflamed eye; it is far more common in the US than in Britain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˌdʒʌŋk tɪ ˈvaɪ tɪs",
-          "fastIpa": "kənˌdʒʌŋktɪˈvaɪtɪs",
-          "notes": "六音节，主重音在 -vi-；开头 con- 弱读，-junc- 连读成 /dʒʌŋk/。"
+          "slowIpa": "/kən.ˌdʒʌŋk.tə.ˈvaɪ.tɪs/",
+          "fastIpa": "/kənˌdʒʌŋktəˈvaɪɾəs/",
+          "carefulSpeakerGuide": "Six syllables: kun-junk-tih-VYE-tis, main stress on VYE, secondary on JUNK. Use a real v, and keep the nk-t cluster clear.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: VYE-dis.",
+            "The k in junk-t is often unreleased: kun-jung-tuh-VYE-dis."
+          ],
+          "intonationAndChunking": "Stress falls on VYE: VI-ral con-junc-ti-VI-tis↘; for the everyday name, stress PINK: PINK eye↘.",
+          "keyDifference": "Place the main stress on VYE, late in the word; spreading equal stress across six syllables makes it hard to follow."
         },
-        "usageNotes": "记住美国口语名 pink eye：医生写 conjunctivitis，家长和学校通知里写 pink eye，指同一个病；词虽长，拆成 con-junc-ti-VI-tis 就顺了。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "conjunctivitis",
+              "explanation": "Used without an article: 'have conjunctivitis', 'a case of conjunctivitis'. Types come first: viral, bacterial, allergic conjunctivitis. 'Pink eye' is also uncountable: 'He has pink eye', not 'a pink eye'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mother kneels in a bright bathroom gently wiping her young son's red, watery eye with a damp cotton pad, close-up of both faces from the side; soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənˌdʒʌŋktəˈvaɪɾəs/"
       }
     },
     {
       "id": "08",
       "word": "tendonitis",
       "chinese": "肌腱炎",
-      "ipa": "ˌtɛndəˈnaɪtɪs",
+      "ipa": "/ˌtɛndəˈnaɪɾəs/",
       "image": "vocab/inflammation/08.webp",
       "analysis": {
-        "sense": "Inflammation or irritation of a tendon — the thick cord connecting muscle to bone — usually from overuse or repetitive motion.",
-        "definition": "Pain and swelling in a tendon caused by repetitive strain, common in the elbow (tennis elbow), shoulder, wrist, and Achilles tendon.",
-        "examples": [
-          "Typing all day gave her tendonitis in her wrist.",
-          "He rested his Achilles tendonitis for six weeks before running again."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "tendon",
-            "pos": "noun",
-            "chinese": "肌腱"
-          },
-          {
-            "word": "tendinitis",
-            "pos": "noun",
-            "chinese": "肌腱炎（医学首选拼写）"
-          }
-        ],
-        "synonyms": [
-          "tendinitis"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "arthritis"
-        ],
-        "history": "由 tendon（肌腱，源自拉丁语 tendere，拉伸）加 -itis 构成；肌腱是把肌肉『拉』在骨头上的绳索，拉伤用过度就会发炎。",
-        "mnemonic": "tendon 是『拉紧的绳』：肌肉靠它拉动骨头，这根绳用太狠发了炎，就是 tendonitis。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Tendonitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "运动与办公健康话题的常用词；注意拼写：医学文献首选 tendinitis，海报与日常写作里 tendonitis 同样常见且被词典收录，本卡按海报拼写收录。"
-        },
+        "translation": "肌腱炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；tendonitis 是 tendon 的直推拼法，在美国日常与新闻写作里极常见，tendinitis 则在临床文献里占优。",
+          "explanation": "Yes — 'tendonitis' is the usual American spelling and word; 'tendinitis' is the spelling many medical sources prefer, and both are said the same way.",
           "evidence": [
-            "美国运动医学报道常用 tennis elbow is a form of tendonitis",
-            "Merriam-Webster 将 tendonitis 列为 tendinitis 的变体拼写"
+            "Sports medicine and physical therapy clinics use both 'tendonitis' and 'tendinitis'; the Mayo Clinic writes 'tendinitis'.",
+            "Everyday names for common types include 'tennis elbow' and 'jumper's knee'.",
+            "Doctors increasingly say 'tendinopathy' because many cases involve little actual inflammation."
           ]
         },
+        "terms": [
+          {
+            "term": "tendonitis",
+            "chinese": "肌腱炎",
+            "ipa": "/ˌtɛndəˈnaɪtɪs/",
+            "originalMeaning": "Inflammation or irritation of a tendon, the tough cord that connects muscle to bone, usually from overuse or repetitive motion, causing pain near a joint.",
+            "synonyms": [
+              "tendinitis",
+              "tendinopathy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got tendonitis in my wrist from typing all day without a break.",
+              "The pitcher missed two weeks with tendonitis in his shoulder."
+            ],
+            "historicalEvolution": "Formed in the early 1900s from 'tendon' plus -itis; 'tendon' comes from Medieval Latin tendo, linked to Latin tendere 'to stretch'. The variant 'tendinitis' follows the Latin stem tendin-."
+          },
+          {
+            "term": "tennis elbow",
+            "chinese": "网球肘",
+            "ipa": "/ˈtɛnɪs ˌɛlboʊ/",
+            "originalMeaning": "Tendonitis of the tendons on the outer side of the elbow, caused by repetitive gripping and wrist movement; not limited to tennis players.",
+            "synonyms": [
+              "lateral epicondylitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've never played tennis, but painting the whole house gave me tennis elbow.",
+              "The physical therapist gave him a brace for his tennis elbow."
+            ],
+            "historicalEvolution": "The name 'lawn-tennis arm' was used in the 1880s; 'tennis elbow' became the standard everyday term in the early 20th century."
+          },
+          {
+            "term": "Achilles tendonitis",
+            "chinese": "跟腱炎",
+            "ipa": "/əˈkɪliz ˌtɛndəˈnaɪtɪs/",
+            "originalMeaning": "Inflammation of the Achilles tendon at the back of the ankle, common in runners and in people who suddenly increase activity.",
+            "synonyms": [
+              "Achilles tendinopathy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Achilles tendonitis kept her out of the marathon this year.",
+              "Wearing worn-out running shoes can lead to Achilles tendonitis."
+            ],
+            "historicalEvolution": "The tendon is named after the Greek hero Achilles, whose heel was his one weak spot; the term 'Achilles tendon' appears in English in the early 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌtɛn də ˈnaɪ tɪs",
-          "fastIpa": "ˌtɛndəˈnaɪtɪs",
-          "notes": "重音在第三音节 -ni-；ten- 读 /tɛn/ 短音，别读成『坦』。"
+          "slowIpa": "/ˌtɛn.də.ˈnaɪ.tɪs/",
+          "fastIpa": "/ˌtɛndəˈnaɪɾəs/",
+          "carefulSpeakerGuide": "Four syllables: ten-duh-NYE-tis, main stress on NYE, light secondary on TEN. The second syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: ten-duh-NYE-dis.",
+            "The d is often barely released after n: ten-nuh-NYE-dis."
+          ],
+          "intonationAndChunking": "Stress moves to NYE: a-CHIL-les ten-don-I-tis↘; but in the compound, stress TEN: TEN-nis elbow↘.",
+          "keyDifference": "The stress moves from TEN in 'tendon' to NYE in 'tendonitis'; keeping it on TEN sounds wrong."
         },
-        "usageNotes": "拼写待注意：写病历、学术文本请用 tendinitis；日常说 tendonitis 完全没问题，两个读音相同。tennis elbow、golfer's elbow 都是它的具体类型。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "tendonitis",
+              "explanation": "Used without an article: 'I have tendonitis', 'tendonitis in my shoulder'. The body part follows with 'in': 'tendonitis in the elbow', or comes before it: 'Achilles tendonitis', 'wrist tendonitis'. Both spellings, tendonitis and tendinitis, are accepted."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a physical therapist in a bright clinic presses on the outer elbow of a woman seated at a treatment table, her face wincing slightly, medium close-up from the side; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌtɛndəˈnaɪɾəs/"
       }
     },
     {
       "id": "09",
       "word": "tonsillitis",
       "chinese": "扁桃体炎",
-      "ipa": "ˌtɑnsəˈlaɪtɪs",
+      "ipa": "/ˌtɑnsəˈlaɪɾəs/",
       "image": "vocab/inflammation/09.webp",
       "analysis": {
-        "sense": "Inflammation of the tonsils, the two soft pads at the back of the throat, usually causing a severe sore throat and fever.",
-        "definition": "Swollen, infected tonsils — most common in kids — with sore throat, trouble swallowing, and sometimes white patches on the tonsils.",
-        "examples": [
-          "The pediatrician said her tonsillitis needs antibiotics this time.",
-          "He kept getting tonsillitis, so the doctor suggested removing his tonsils."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "tonsil",
-            "pos": "noun",
-            "chinese": "扁桃体"
-          },
-          {
-            "word": "tonsillectomy",
-            "pos": "noun",
-            "chinese": "扁桃体切除术"
-          }
-        ],
-        "synonyms": [
-          "tonsil inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pharyngitis"
-        ],
-        "history": "源自拉丁语 tonsillae（扁桃体）加 -itis；tonsil 的形状像杏仁（拉丁语里与杏仁词近形），中文『扁桃』也是按形状取名，东西方想到了一处。",
-        "mnemonic": "tonsillitis = tonsil（扁桃体）+ -itis：嗓子后头两颗『杏仁』肿了痛了，就是扁桃体炎。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Tonsillitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "儿科与家庭日常词，美国父母很熟悉；海报 IPA 用英式 [ɒ] 类元音，本卡按美式 ˌtɑnsəˈlaɪtɪs 重标。"
-        },
+        "translation": "扁桃体炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；元音差异：美式 ton- 读 /tɑn/，英式读 /tɒn/。",
+          "explanation": "Yes — 'tonsillitis' is the normal term in American English, used by doctors and parents alike.",
           "evidence": [
-            "美国儿科常见诊断 strep throat vs. tonsillitis 的区分",
-            "美式发音 tahn-sə-LY-tis"
+            "Parents say a child 'keeps getting tonsillitis' and may need to 'get their tonsils out'.",
+            "When the cause is strep bacteria, Americans usually just say 'strep throat'.",
+            "The word is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "tonsillitis",
+            "chinese": "扁桃体炎",
+            "ipa": "/ˌtɑnsəˈlaɪtɪs/",
+            "originalMeaning": "Inflammation of the tonsils, the two soft pads of tissue at the back of the throat, usually from a viral or bacterial infection, causing a sore throat, fever and painful swallowing.",
+            "synonyms": [
+              "inflamed tonsils",
+              "quinsy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My daughter missed a week of school with tonsillitis.",
+              "After his fifth round of tonsillitis in a year, the doctor suggested surgery."
+            ],
+            "historicalEvolution": "Formed in the early 1800s from 'tonsil' plus -itis; 'tonsil' comes from Latin tonsillae, the word for the tonsils, of uncertain origin. The double l follows the Latin stem."
+          },
+          {
+            "term": "get one's tonsils out",
+            "chinese": "切除扁桃体",
+            "ipa": "/ˈɡɛt wʌnz ˈtɑnsəlz ˈaʊt/",
+            "originalMeaning": "To have the tonsils surgically removed (a tonsillectomy), often after repeated tonsillitis; the everyday American way to say it.",
+            "synonyms": [
+              "have a tonsillectomy",
+              "have one's tonsils removed"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got my tonsils out when I was seven and lived on ice cream for a week.",
+              "The ENT thinks he should get his tonsils out this summer."
+            ],
+            "historicalEvolution": "A colloquial phrasal pattern from the 20th century, when tonsillectomy was one of the most common childhood operations in the US."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌtɑn sə ˈlaɪ tɪs",
-          "fastIpa": "ˌtɑnsəˈlaɪtɪs",
-          "notes": "重音在第三音节；第二音节弱读 /sə/，别把每个音节都读满。"
+          "slowIpa": "/ˌtɑn.sə.ˈlaɪ.tɪs/",
+          "fastIpa": "/ˌtɑnsəˈlaɪɾəs/",
+          "carefulSpeakerGuide": "Four syllables: tahn-suh-LIE-tis, main stress on LIE, secondary on TAHN. The first vowel is the American open 'ah' /ɑ/, and the l is a clear l before the stressed vowel.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: tahn-suh-LIE-dis.",
+            "In 'tonsils' the final l is dark and syllabic: TAHN-slz."
+          ],
+          "intonationAndChunking": "Stress falls on LIE: she has TON-sil-LI-tis↘; in the phrase: get her TON-sils OUT↘.",
+          "keyDifference": "Use the American /ɑ/ in the first syllable, and keep l and n distinct; 'TON-si-NI-tis' is a common slip."
         },
-        "usageNotes": "tonsillitis 是扁桃体本身发炎，pharyngitis（咽炎）是整个咽部发炎，strep throat（链球菌咽喉炎）则是细菌感染的诊断名，三者在美国诊所常被一起鉴别。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "tonsillitis",
+              "explanation": "Used without an article: 'have tonsillitis', 'a bout of tonsillitis'. Spelling: double l, unlike 'tonsil' with one l. Related: tonsils (usually plural), tonsillectomy (removal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family doctor holds a tongue depressor and a small penlight while a young girl on the exam table opens her mouth wide, her mother watching from a chair, medium shot from the side; warm clinic light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌtɑnsəˈlaɪɾəs/"
       }
     },
     {
       "id": "10",
       "word": "bursitis",
       "chinese": "滑囊炎",
-      "ipa": "bɝˈsaɪtɪs",
+      "ipa": "/bɚˈsaɪɾəs/",
       "image": "vocab/inflammation/10.webp",
       "analysis": {
-        "sense": "Inflammation of a bursa — a tiny fluid-filled sac that cushions bones, tendons, and muscles near joints like the shoulder, elbow, and hip.",
-        "definition": "Painful swelling of the small cushioning sacs around a joint, often from repetitive motion, pressure, or injury.",
-        "examples": [
-          "Kneeling on hard floors at work caused bursitis in his knee.",
-          "Her shoulder bursitis flares up whenever she swims too much."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "bursa",
-            "pos": "noun",
-            "chinese": "滑囊；滑液囊"
-          },
-          {
-            "word": "bursal",
-            "pos": "adjective",
-            "chinese": "滑囊的"
-          }
-        ],
-        "synonyms": [
-          "bursa inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "arthritis"
-        ],
-        "history": "源自拉丁语 bursa（钱包、皮袋）加 -itis：滑囊是个装着润滑液的小『钱袋』，垫在关节处防摩擦；同根词 bursar（财务主管）管的也是『钱袋』。",
-        "mnemonic": "bursa 是拉丁语『小钱袋』：关节旁的小液袋像钱包一样鼓着，发炎肿起来就是 bursitis。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Bursitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "骨科与康复科用词；海报 IPA 用英式无 r 音 [bɑː]，本卡按美式 bɝˈsaɪtɪs 重标（儿化音）。"
-        },
+        "translation": "滑囊炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；读音差在首音节：美式 /bɝ/ 带儿化，英式 /bɜː/ 无 r 音。",
+          "explanation": "Yes — 'bursitis' is the standard term in American medicine and is fairly well known to the public, especially for shoulders, hips and knees.",
           "evidence": [
-            "美国康复诊所常见诊断 hip bursitis / shoulder bursitis",
-            "美式发音 bur-SY-tis，bur 带卷舌"
+            "Orthopedists and physical therapists diagnose 'hip bursitis' or 'shoulder bursitis' and may give a cortisone shot.",
+            "Older folk names include 'housemaid's knee' and 'student's elbow'.",
+            "The term is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "bursitis",
+            "chinese": "滑囊炎",
+            "ipa": "/bɚˈsaɪtɪs/",
+            "originalMeaning": "Inflammation of a bursa, a small fluid-filled sac that cushions bones, tendons and muscles near a joint, usually from repetitive motion, pressure or injury.",
+            "synonyms": [
+              "bursal inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Kneeling on the tile floor for days gave the contractor bursitis in his knee.",
+              "Her hip bursitis makes it painful to sleep on her side."
+            ],
+            "historicalEvolution": "Formed in the mid-1800s from 'bursa' plus -itis; 'bursa' is Medieval Latin for 'bag, purse', from Greek byrsa 'hide, wineskin', the same root as 'purse' and 'bursar'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bɝ ˈsaɪ tɪs",
-          "fastIpa": "bɝˈsaɪtɪs",
-          "notes": "只有两音节有内容：bur-SAItis，重音在第二音节，首音节是儿化音 /bɝ/ 一带而过。"
+          "slowIpa": "/bɚ.ˈsaɪ.tɪs/",
+          "fastIpa": "/bɚˈsaɪɾəs/",
+          "carefulSpeakerGuide": "Three syllables: ber-SY-tis, stress on SY. The first syllable is an unstressed r-colored 'ber', with no separate vowel before the r.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: ber-SY-dis.",
+            "The first syllable is very short: br-SY-dis."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on SY: HIP bur-SI-tis↘ / bur-SI-tis in my SHOUL-der↘.",
+          "keyDifference": "Make the first syllable an r-colored /bɚ/ and stress SY; 'BUR-si-tis' with stress on the first syllable is the typical error."
         },
-        "usageNotes": "bursitis 疼在关节『旁边』的软组织，arthritis 疼在关节『里面』；两者症状像，诊断时常被区分。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "bursitis",
+              "explanation": "Used without an article: 'have bursitis', 'bursitis in the shoulder'. The location can come first: hip, knee, elbow bursitis. Related: bursa (singular sac), bursae or bursas (plural)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged tile installer kneeling on a bathroom floor pauses and rubs his swollen knee, a bucket of grout beside him, medium shot from a low angle; natural light from a small window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bɚˈsaɪɾəs/"
       }
     },
     {
       "id": "11",
       "word": "appendicitis",
       "chinese": "阑尾炎",
-      "ipa": "əˌpɛndəˈsaɪtɪs",
+      "ipa": "/əˌpɛndəˈsaɪɾəs/",
       "image": "vocab/inflammation/11.webp",
       "analysis": {
-        "sense": "Inflammation of the appendix, usually an emergency that causes pain moving to the lower right belly and typically requires surgery.",
-        "definition": "A painful swelling of the appendix — the small pouch attached to the large intestine — most often treated by removing it (an appendectomy).",
-        "examples": [
-          "The ER confirmed appendicitis, and she had surgery that night.",
-          "Pain that starts near your belly button and moves to the lower right side is a classic sign of appendicitis."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "appendix",
-            "pos": "noun",
-            "chinese": "阑尾；附录"
-          },
-          {
-            "word": "appendectomy",
-            "pos": "noun",
-            "chinese": "阑尾切除术"
-          }
-        ],
-        "synonyms": [
-          "appendix inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "gastritis"
-        ],
-        "history": "源自拉丁语 appendix（附属物、悬挂之物）加 -itis；appendix 本义是『挂在大件旁边的附属品』——阑尾是肠子旁的小附属，书后的『附录』也是同一个词。",
-        "mnemonic": "appendix 一词两义：书后面挂着的是附录，肠子旁边挂着的是阑尾；阑尾发炎就是 appendicitis。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Appendicitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "急诊常识词，美国人从小被教要警惕右下腹痛；海报 IPA 次重音与元音标注含混，本卡按美式 əˌpɛndəˈsaɪtɪs 重标。"
-        },
+        "translation": "阑尾炎；盲肠炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式第二音节读 /pɛn/，词首弱读 /ə/。",
+          "explanation": "Yes — 'appendicitis' is the standard word in American English, and the public knows it well as a surgical emergency.",
           "evidence": [
-            "美国急诊科普的经典句 pain in the lower right abdomen",
-            "美式发音 ə-pen-də-SY-tis"
+            "Americans say someone was 'rushed to the ER with appendicitis' or 'had their appendix out'.",
+            "A 'burst' or 'ruptured appendix' is the common way to describe its dangerous complication.",
+            "The term is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "appendicitis",
+            "chinese": "阑尾炎；盲肠炎",
+            "ipa": "/əˌpɛndəˈsaɪtɪs/",
+            "originalMeaning": "Inflammation of the appendix, a small pouch attached to the large intestine, causing pain that often moves to the lower right abdomen; usually treated as an emergency.",
+            "synonyms": [
+              "inflamed appendix"
+            ],
+            "antonyms": [],
+            "examples": [
+              "What we thought was food poisoning turned out to be appendicitis.",
+              "He had appendicitis in college and was in surgery within three hours."
+            ],
+            "historicalEvolution": "Coined in 1886 by the American physician Reginald Fitz, who showed that the appendix was the source of a deadly abdominal illness and urged early surgery. It combines 'appendix' with -itis."
+          },
+          {
+            "term": "appendectomy",
+            "chinese": "阑尾切除术",
+            "ipa": "/ˌæpənˈdɛktəmi/",
+            "originalMeaning": "Surgery to remove the appendix, usually done today through small keyhole incisions.",
+            "synonyms": [
+              "appendix removal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She was home the day after her appendectomy.",
+              "Most appendectomies are now done laparoscopically."
+            ],
+            "historicalEvolution": "Formed in the 1890s from 'append(ix)' plus -ectomy 'surgical removal', from Greek ektome 'cutting out'. British English also uses 'appendicectomy'."
+          },
+          {
+            "term": "ruptured appendix",
+            "chinese": "阑尾穿孔",
+            "ipa": "/ˈrʌptʃɚd əˈpɛndɪks/",
+            "originalMeaning": "An inflamed appendix that has burst, spreading infection into the abdomen; a serious complication of untreated appendicitis.",
+            "synonyms": [
+              "burst appendix",
+              "perforated appendix"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He waited too long to see a doctor and ended up with a ruptured appendix.",
+              "A ruptured appendix can lead to a week in the hospital."
+            ],
+            "historicalEvolution": "A descriptive medical phrase in use since the late 1800s; 'burst appendix' is the more casual everyday version."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˌpɛn də ˈsaɪ tɪs",
-          "fastIpa": "əˌpɛndəˈsaɪtɪs",
-          "notes": "五音节慢读：ə-PEN-də-SY-tis，主重音在 -ci-；开头的 a 弱读成 /ə/，别读『阿』。"
+          "slowIpa": "/ə.ˌpɛn.də.ˈsaɪ.tɪs/",
+          "fastIpa": "/əˌpɛndəˈsaɪɾəs/",
+          "carefulSpeakerGuide": "Five syllables: uh-pen-dih-SY-tis, main stress on SY. Start with a weak schwa, and note that the c is an s sound before i.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: uh-pen-duh-SY-dis.",
+            "The first syllable is nearly silent: puh-pen-duh-SY-dis."
+          ],
+          "intonationAndChunking": "The stress moves to SY: rushed to the ER with ap-pen-di-CI-tis↘.",
+          "keyDifference": "Stress SY, not PEN as in 'appendix', and say the c as /s/, not /k/."
         },
-        "usageNotes": "appendix 还有『附录』义（书的附录也叫 appendix）；appendicitis 是外科急症，美国语境里怀疑阑尾炎直接去 ER，不要在家观察。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "appendicitis",
+              "explanation": "Used without an article: 'have appendicitis', 'be hospitalized with appendicitis', 'a case of appendicitis'. Related: appendix (plural appendixes for the organ; appendices is mainly for book sections), appendectomy (removal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital emergency room, a young man lies curled on a gurney clutching his lower right abdomen as a doctor in scrubs presses gently on his belly, medium shot; cool clinical lighting with a curtain in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˌpɛndəˈsaɪɾəs/"
       }
     },
     {
       "id": "12",
       "word": "cystitis",
       "chinese": "膀胱炎",
-      "ipa": "sɪˈstaɪtɪs",
+      "ipa": "/sɪˈstaɪɾəs/",
       "image": "vocab/inflammation/12.webp",
       "analysis": {
-        "sense": "Inflammation of the bladder, usually caused by a bacterial infection, causing burning and frequent urination.",
-        "definition": "Inflammation of the urinary bladder, most often from a bacterial urinary tract infection, with symptoms like burning when peeing, urgency, and pelvic discomfort.",
-        "examples": [
-          "Her cystitis came back twice this year, so the doctor ordered a culture.",
-          "Drinking water helps, but cystitis from bacteria usually needs antibiotics."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "cyst",
-            "pos": "noun",
-            "chinese": "囊肿"
-          },
-          {
-            "word": "cystoscopy",
-            "pos": "noun",
-            "chinese": "膀胱镜检查"
-          }
-        ],
-        "synonyms": [
-          "bladder infection"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "urethritis"
-        ],
-        "history": "源自希腊语 kystis（囊、膀胱）加表示炎症的后缀 -itis（炎症）；膀胱在古希腊语里就是『囊』，加 -itis 就是膀胱发炎，构词一目了然。",
-        "mnemonic": "cystitis 拆开记：cyst- 是膀胱那个『囊』，-itis 是『发炎』后缀——囊发炎，就是膀胱炎。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Cystitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "临床诊断名；美国日常更常说 bladder infection 或 UTI（尿路感染），cystitis 是医生写进病历的词。"
-        },
+        "translation": "膀胱炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医学界通用拼写与读法一致。",
+          "explanation": "Yes — 'cystitis' is the medical term, but Americans usually say 'bladder infection' or 'UTI' (urinary tract infection) instead.",
           "evidence": [
-            "美国患者教育材料常把 cystitis 解释为 bladder infection",
-            "-itis 炎症后缀在美国医学词里系统通用"
+            "In US conversation, 'I think I have a UTI' is far more common than 'I have cystitis'.",
+            "American doctors use 'cystitis' mostly in charts and for noninfectious forms such as interstitial cystitis.",
+            "In Britain, 'cystitis' is a more familiar everyday word."
           ]
         },
+        "terms": [
+          {
+            "term": "cystitis",
+            "chinese": "膀胱炎",
+            "ipa": "/sɪˈstaɪtɪs/",
+            "originalMeaning": "Inflammation of the urinary bladder, most often from a bacterial infection, causing burning and frequent, urgent urination. Medical register; everyday American speech says 'bladder infection' or 'UTI'.",
+            "synonyms": [
+              "bladder infection",
+              "UTI"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The urgent care doctor diagnosed cystitis and prescribed three days of antibiotics.",
+              "Drinking plenty of water can help prevent cystitis."
+            ],
+            "historicalEvolution": "Formed in the late 1700s from Greek kystis 'bladder, pouch' plus -itis. The same root gives 'cyst'."
+          },
+          {
+            "term": "interstitial cystitis",
+            "chinese": "间质性膀胱炎",
+            "ipa": "/ˌɪntɚˈstɪʃəl sɪˈstaɪtɪs/",
+            "originalMeaning": "A chronic bladder condition causing pelvic pain and frequent urination without infection; also called painful bladder syndrome.",
+            "synonyms": [
+              "painful bladder syndrome",
+              "IC"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After months of negative urine tests, she was finally diagnosed with interstitial cystitis.",
+              "Coffee and citrus often make interstitial cystitis worse."
+            ],
+            "historicalEvolution": "Named in the late 1800s; the US urologist Guy Hunner described its characteristic bladder lesions in 1915."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪ ˈstaɪ tɪs",
-          "fastIpa": "sɪˈstaɪtɪs",
-          "notes": "cy 读 /sɪ/ 不是『开』；重音在第二音节，两音节收尾利落。"
+          "slowIpa": "/sɪ.ˈstaɪ.tɪs/",
+          "fastIpa": "/sɪˈstaɪɾəs/",
+          "carefulSpeakerGuide": "Three syllables: sis-TY-tis, stress on TY. The c is an s sound, and st forms a tight cluster before the 'eye' diphthong.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: sis-TY-dis.",
+            "The first syllable is short and weak: sə-STY-dis."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on TY: in-ter-STI-tial cys-TI-tis↘.",
+          "keyDifference": "Say /s/ for the c and stress TY; 'KIS-ti-tis' with a k sound is a typical error."
         },
-        "usageNotes": "cystitis 特指膀胱的炎症，是 UTI（尿路感染）最常见的类型；与 urethritis（尿道炎）按部位区分，别统称成一个词。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cystitis",
+              "explanation": "Used without an article: 'have cystitis', 'recurrent cystitis'. Types come first: acute, bacterial, interstitial cystitis. 'UTI' is countable: 'I keep getting UTIs.' Related: cyst (a sac), cystoscopy (looking inside the bladder)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman sits on a couch wrapped in a blanket, one hand on her lower belly and a large glass of water on the coffee table, looking uncomfortable, medium shot; soft evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɪˈstaɪɾəs/"
       }
     },
     {
       "id": "13",
       "word": "hepatitis",
       "chinese": "肝炎",
-      "ipa": "ˌhɛpəˈtaɪtɪs",
+      "ipa": "/ˌhɛpəˈtaɪɾəs/",
       "image": "vocab/inflammation/13.webp",
       "analysis": {
-        "sense": "Inflammation of the liver, most often caused by viruses (hepatitis A, B, and C), alcohol, or certain drugs.",
-        "definition": "Liver inflammation that can be acute or chronic; viral types spread through food, blood, or bodily fluids and are prevented partly by vaccines.",
-        "examples": [
-          "He was vaccinated against hepatitis B before traveling.",
-          "Untreated hepatitis C can slowly damage the liver over decades."
-        ],
-        "forms": [
-          "hepatitides"
-        ],
-        "wordFamily": [
-          {
-            "word": "hepatic",
-            "pos": "adjective",
-            "chinese": "肝的"
-          },
-          {
-            "word": "hepatologist",
-            "pos": "noun",
-            "chinese": "肝病科医生"
-          }
-        ],
-        "synonyms": [
-          "liver inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "gastritis"
-        ],
-        "history": "源自希腊语 hepar/hepatos（肝）加 -itis；hepat- 是『肝』的词根，hepatic（肝的）也来自它——古希腊人以肝为生命中心，词根留到了今天的病历里。",
-        "mnemonic": "hepatitis = hepat（肝）+ -itis：记住 hepat 是肝，hepatitis 就是肝炎，A、B、C 型只是病毒不同。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Hepatitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "公共卫生高频词，疫苗与献血话题里常见；海报 IPA 首音节元音误作 [e]，本卡按美式 ˌhɛpəˈtaɪtɪs 订正为 /ɛ/。"
-        },
+        "translation": "肝炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式首音节读 /hɛ/ 短音。",
+          "explanation": "Yes — 'hepatitis' is the standard American word, and the virus types are named with letters: hepatitis A, B and C.",
           "evidence": [
-            "美国 CDC 的疫苗接种表含 hepatitis A / hepatitis B 疫苗",
-            "美式发音 hep-ə-TY-tis"
+            "The CDC and doctors' offices use 'hepatitis B vaccine' and 'hepatitis C screening'.",
+            "In casual medical talk Americans shorten it to 'hep', as in 'hep C'.",
+            "The term is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "hepatitis",
+            "chinese": "肝炎",
+            "ipa": "/ˌhɛpəˈtaɪtɪs/",
+            "originalMeaning": "Inflammation of the liver, most often caused by viruses (hepatitis A, B, C, D or E), heavy alcohol use, certain drugs or autoimmune disease; can be short-term or chronic.",
+            "synonyms": [
+              "liver inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Travelers to some countries should get vaccinated against hepatitis A.",
+              "Years of heavy drinking left him with alcoholic hepatitis."
+            ],
+            "historicalEvolution": "Formed in the early 1700s from Greek hepar, hepatos 'liver' plus -itis. The lettered virus names began with hepatitis A and B in the 1940s to 1960s; hepatitis C was identified in 1989."
+          },
+          {
+            "term": "hepatitis B",
+            "chinese": "乙型肝炎；乙肝",
+            "ipa": "/ˌhɛpəˈtaɪtɪs ˈbi/",
+            "originalMeaning": "A liver infection caused by the hepatitis B virus, spread through blood and bodily fluids, which can become chronic and lead to cirrhosis or liver cancer; preventable by vaccine.",
+            "synonyms": [
+              "hep B",
+              "HBV"
+            ],
+            "antonyms": [],
+            "examples": [
+              "US babies get their first hepatitis B shot right after birth.",
+              "He found out he had chronic hepatitis B during a routine blood test."
+            ],
+            "historicalEvolution": "Named in the 1940s when British doctors divided viral hepatitis into types A and B; the virus was identified in the 1960s by Baruch Blumberg, and a vaccine followed in 1981."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌhɛ pə ˈtaɪ tɪs",
-          "fastIpa": "ˌhɛpəˈtaɪtɪs",
-          "notes": "重音在第三音节；he 读 /hɛ/ 短促，中间 pa 弱读 /pə/。"
+          "slowIpa": "/ˌhɛ.pə.ˈtaɪ.tɪs/",
+          "fastIpa": "/ˌhɛpəˈtaɪɾəs/",
+          "carefulSpeakerGuide": "Four syllables: hep-uh-TY-tis, main stress on TY, secondary on HEP. The first t is a clear aspirated t at the start of the stressed syllable; the second is flapped.",
+          "fastSpeechFeatures": [
+            "The second t is flapped: hep-uh-TY-dis.",
+            "The second syllable is a weak schwa."
+          ],
+          "intonationAndChunking": "With a letter, the letter gets the final stress: hep-a-ti-tis B↘ / get tested for hep C↘.",
+          "keyDifference": "Aspirate the stressed t in TY and flap only the second one; 'hep-a-DY-dis' with two flaps blurs the word."
         },
-        "usageNotes": "常考搭配：hepatitis A/B/C（甲/乙/丙型肝炎）；甲肝走食物传播、乙肝丙肝走血液与体液，乙肝有疫苗是美国入职体检常查项。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "hepatitis",
+              "explanation": "Used without an article: 'have hepatitis', 'hepatitis C infection'. Virus types follow as a capital letter with no hyphen: 'hepatitis B'. Related: hepatic (adjective, of the liver), hepatologist (liver specialist)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a pediatric clinic, a nurse gives a vaccine shot in the thigh of a calm newborn held by its mother, close-up from the side; soft, warm lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌhɛpəˈtaɪɾəs/"
       }
     },
     {
       "id": "14",
       "word": "peritonitis",
       "chinese": "腹膜炎",
-      "ipa": "ˌpɛrətəˈnaɪtɪs",
+      "ipa": "/ˌpɛrəɾəˈnaɪɾəs/",
       "image": "vocab/inflammation/14.webp",
       "analysis": {
-        "sense": "Inflammation of the peritoneum, the thin membrane lining the belly and covering the abdominal organs — usually a serious emergency.",
-        "definition": "A dangerous inflammation of the abdominal lining, often from a burst appendix or a hole in the stomach or intestine, requiring emergency treatment.",
-        "examples": [
-          "A ruptured appendix can lead to peritonitis if not treated quickly.",
-          "Peritonitis caused severe abdominal pain and a high fever."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "peritoneum",
-            "pos": "noun",
-            "chinese": "腹膜"
-          },
-          {
-            "word": "peritoneal",
-            "pos": "adjective",
-            "chinese": "腹膜的"
-          }
-        ],
-        "synonyms": [
-          "abdominal lining inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "appendicitis"
-        ],
-        "history": "源自希腊语 peritonaion（绷紧包围之物，腹膜）加 -itis；peri- 是『周围』（perimeter 周长同根），这层膜把腹腔器官整个包起来。",
-        "mnemonic": "peri- 是『围一圈』：腹膜把肚子里的器官包了一圈，这层『包装膜』发炎就是 peritonitis。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Peritonitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "急诊与外科专业词，日常几乎不用，新闻报道严重腹痛急症时会出现。"
-        },
+        "translation": "腹膜炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 元音 [e] 应为 /ɛ/，本卡按美式 ˌpɛrətəˈnaɪtɪs 重标。",
+          "explanation": "Yes — 'peritonitis' is the standard medical term in American English; the public knows it mainly as the dangerous result of a burst appendix.",
           "evidence": [
-            "美国急诊文献中 peritonitis 常与 ruptured appendix 连用",
-            "美式发音 pair-ə-tə-NY-tis"
+            "ER doctors and surgeons use 'peritonitis' for inflammation of the abdominal lining.",
+            "Patients with kidney failure on peritoneal dialysis are warned about peritonitis as an infection risk.",
+            "The term is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "peritonitis",
+            "chinese": "腹膜炎",
+            "ipa": "/ˌpɛrətəˈnaɪtɪs/",
+            "originalMeaning": "Inflammation of the peritoneum, the thin membrane lining the abdominal wall and covering the organs, usually from infection after a burst appendix or a hole in the gut; a medical emergency.",
+            "synonyms": [
+              "abdominal infection"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her appendix burst, and she developed peritonitis before surgeons could operate.",
+              "Peritonitis can be fatal if it isn't treated quickly with antibiotics and surgery."
+            ],
+            "historicalEvolution": "Formed in the late 1700s from 'peritoneum' plus -itis. 'Peritoneum' comes from Greek peritonaion, literally 'stretched around', from peri 'around' and teinein 'to stretch'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌpɛ rə tə ˈnaɪ tɪs",
-          "fastIpa": "ˌpɛrətəˈnaɪtɪs",
-          "notes": "六个音节按 ˌpɛ-rə-tə-ˈnaɪ-tɪs 切开慢读；中间两个音节都弱读，别逐字用力。"
+          "slowIpa": "/ˌpɛ.rə.tə.ˈnaɪ.tɪs/",
+          "fastIpa": "/ˌpɛrəɾəˈnaɪɾəs/",
+          "carefulSpeakerGuide": "Five syllables: pair-uh-tuh-NYE-tis, main stress on NYE, light secondary on PAIR. The middle two syllables are weak schwas; the r is the American r, not a tap.",
+          "fastSpeechFeatures": [
+            "Both t sounds are flapped in fast speech: pair-uh-duh-NYE-dis.",
+            "The middle syllables reduce strongly, so the word can sound like pair-dn-NYE-dis."
+          ],
+          "intonationAndChunking": "Alone: per-i-to-NI-tis↘; in a phrase: she de-VEL-oped per-i-to-NI-tis↘.",
+          "keyDifference": "Keep the middle syllables short and put the punch on NYE; stressing each syllable evenly makes it unrecognizable."
         },
-        "usageNotes": "peritonitis 常是阑尾穿孔、胃穿孔的并发症，属于外科急症；它和 gastritis（胃炎，程度轻得多）不在一个危险等级。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "peritonitis",
+              "explanation": "Used without an article: 'develop peritonitis', 'be treated for peritonitis'. Types come first: bacterial, spontaneous, secondary peritonitis. Related: peritoneum (the membrane), peritoneal (adjective, as in 'peritoneal dialysis')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a surgical team in green scrubs wheels a gurney with a pale patient quickly down a hospital corridor toward the operating room, motion slightly blurred, medium-wide shot; bright overhead lights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌpɛrəɾəˈnaɪɾəs/"
       }
     },
     {
       "id": "15",
       "word": "sinusitis",
       "chinese": "鼻窦炎",
-      "ipa": "ˌsaɪnəˈsaɪtɪs",
+      "ipa": "/ˌsaɪnəˈsaɪɾəs/",
       "image": "vocab/inflammation/15.webp",
       "analysis": {
-        "sense": "Inflammation of the sinuses — the air-filled spaces behind the forehead, cheeks, and nose — causing facial pressure, congestion, and thick mucus.",
-        "definition": "Swelling of the sinus lining, often after a cold or from allergies; when bacteria are involved, US doctors may call it a sinus infection.",
-        "examples": [
-          "Her cold turned into sinusitis, with pressure pain across her cheeks.",
-          "Most sinusitis clears up on its own without antibiotics."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sinus",
-            "pos": "noun",
-            "chinese": "鼻窦；窦"
-          },
-          {
-            "word": "sinus infection",
-            "pos": "noun",
-            "chinese": "鼻窦感染（日常说法）"
-          }
-        ],
-        "synonyms": [
-          "sinus infection（日常）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "rhinitis"
-        ],
-        "history": "源自拉丁语 sinus（弯曲、凹腔）加 -itis；sinus 本义是『弯进去的口袋』，鼻窦正是颅骨里几个弯弯的空腔，英文里地形与身体的『湾』都用它。",
-        "mnemonic": "sinus 是头骨里的『小山洞』：鼻窦这几个洞发炎堵塞、脸胀头疼，就是 sinusitis。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Sinusitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "秋冬高频词；美国人日常更常说 a sinus infection，病历上写 sinusitis；海报 IPA 为简化标音，本卡按标准美式 ˌsaɪnəˈsaɪtɪs 收录。"
-        },
+        "translation": "鼻窦炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法中 si- 两处都是 /saɪ/ 双元音。",
+          "explanation": "Yes — 'sinusitis' is the medical term, but in everyday American English people usually say 'sinus infection'.",
           "evidence": [
-            "美国诊所常说 a sinus infection 而不是 sinusitis",
-            "美式发音 SY-nə-SY-tis"
+            "Americans say 'I've got a sinus infection' and buy 'sinus' versions of decongestants.",
+            "Doctors use 'acute' or 'chronic sinusitis' in charts, and newer guidelines prefer 'rhinosinusitis'.",
+            "Most cases follow a cold and are viral, though 'sinus infection' is often assumed to need antibiotics."
           ]
         },
+        "terms": [
+          {
+            "term": "sinusitis",
+            "chinese": "鼻窦炎",
+            "ipa": "/ˌsaɪnəˈsaɪtɪs/",
+            "originalMeaning": "Inflammation of the lining of the sinuses, the air-filled spaces behind the cheeks, forehead and nose, causing facial pressure, congestion and thick nasal discharge. Medical register.",
+            "synonyms": [
+              "sinus infection",
+              "rhinosinusitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pressure behind my eyes was sinusitis, not a migraine.",
+              "He gets sinusitis every winter after a cold."
+            ],
+            "historicalEvolution": "Formed in the late 1800s from 'sinus' plus -itis; 'sinus' is Latin for 'curve, fold, hollow'."
+          },
+          {
+            "term": "sinus infection",
+            "chinese": "鼻窦感染",
+            "ipa": "/ˈsaɪnəs ɪnˌfɛkʃən/",
+            "originalMeaning": "The everyday American term for sinusitis, whether viral or bacterial.",
+            "synonyms": [
+              "sinusitis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've had a sinus infection for ten days, and my whole face hurts.",
+              "Most sinus infections clear up without antibiotics."
+            ],
+            "historicalEvolution": "A plain descriptive compound that became the standard lay term in American English in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌsaɪ nə ˈsaɪ tɪs",
-          "fastIpa": "ˌsaɪnəˈsaɪtɪs",
-          "notes": "两个 saɪ 对称出现：SY-nə-SY-tis，重音在第三个音节，别把第一个读成『西』。"
+          "slowIpa": "/ˌsaɪ.nə.ˈsaɪ.tɪs/",
+          "fastIpa": "/ˌsaɪnəˈsaɪɾəs/",
+          "carefulSpeakerGuide": "Four syllables: sy-nuh-SY-tis, main stress on the second SY, secondary on the first. Both stressed syllables have the 'eye' diphthong; the middle syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The t of -itis is flapped: sy-nuh-SY-dis.",
+            "The middle syllable reduces to schwa."
+          ],
+          "intonationAndChunking": "Stress the second SY: CHRON-ic si-nu-SI-tis↘; in the everyday phrase, stress SI-: a SI-nus in-fec-tion↘.",
+          "keyDifference": "Put the main stress on the third syllable, not the first as in 'sinus'."
         },
-        "usageNotes": "rhinitis（鼻炎，鼻腔黏膜）vs sinusitis（鼻窦炎，鼻窦腔）：感冒拖久了、出现面部压痛和黄绿脓涕，多半已从前者发展到后者。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sinusitis",
+              "explanation": "Used without an article: 'have sinusitis', 'a bout of sinusitis'. Types come first: acute, chronic sinusitis. 'Sinus infection' is countable: 'a sinus infection', 'two sinus infections this year'. Related: sinus (plural sinuses)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man at a home office desk presses his fingertips to his cheekbones and the bridge of his nose, eyes closed in discomfort, tissues and a mug of tea nearby, medium close-up; soft gray daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌsaɪnəˈsaɪɾəs/"
       }
     },
     {
       "id": "16",
       "word": "prostatitis",
       "chinese": "前列腺炎",
-      "ipa": "ˌprɑstəˈtaɪtɪs",
+      "ipa": "/ˌprɑstəˈtaɪɾəs/",
       "image": "vocab/inflammation/16.webp",
       "analysis": {
-        "sense": "Inflammation of the prostate gland in men, which can cause pelvic pain and trouble urinating.",
-        "definition": "Swelling and irritation of the prostate — a walnut-sized gland below the bladder in men — sometimes from infection, sometimes without a clear cause.",
-        "examples": [
-          "His prostatitis caused a constant dull ache and frequent trips to the bathroom.",
-          "The urologist prescribed a long course of antibiotics for bacterial prostatitis."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "prostate",
-            "pos": "noun",
-            "chinese": "前列腺"
-          },
-          {
-            "word": "prostatic",
-            "pos": "adjective",
-            "chinese": "前列腺的"
-          }
-        ],
-        "synonyms": [
-          "prostate inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cystitis"
-        ],
-        "history": "源自希腊语 prostates（站在前面的人、守卫者）加 -itis；前列腺『站』在膀胱出口守门，古希腊解剖学家就按位置给它起了这个名字。",
-        "mnemonic": "prostate 是膀胱门口的『守卫』：守卫发了炎，尿频、会阴胀痛就来了——prostatitis。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Prostatitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "泌尿科用词；海报 IPA 用英式 [ɒ]，本卡按美式 ˌprɑstəˈtaɪtɪs 重标（美式读 /ɑ/）。"
-        },
+        "translation": "前列腺炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；元音差：美式 pros- 读 /prɑs/，英式读 /prɒs/。",
+          "explanation": "Yes — 'prostatitis' is the standard medical term in American English, used by urologists and in patient information.",
           "evidence": [
-            "美国泌尿科（urology）门诊常见诊断 chronic prostatitis",
-            "美式发音 PRAHS-tə-TY-tis"
+            "Urologists distinguish acute bacterial, chronic bacterial and chronic nonbacterial prostatitis.",
+            "Many Americans mispronounce and misspell 'prostate' as 'prostrate'; the correct root has no r after t.",
+            "The term is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "prostatitis",
+            "chinese": "前列腺炎",
+            "ipa": "/ˌprɑstəˈtaɪtɪs/",
+            "originalMeaning": "Inflammation of the prostate, the walnut-sized gland below the bladder in men, causing pelvic pain and painful or difficult urination; sometimes caused by bacteria, often with no clear cause.",
+            "synonyms": [
+              "prostate inflammation",
+              "chronic pelvic pain syndrome"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The urologist said his pelvic pain was chronic prostatitis.",
+              "Acute bacterial prostatitis usually comes on suddenly with fever and chills."
+            ],
+            "historicalEvolution": "Formed in the mid-1800s from 'prostate' plus -itis. 'Prostate' comes via French from Greek prostates 'one standing in front', because the gland sits in front of the bladder."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌprɑ stə ˈtaɪ tɪs",
-          "fastIpa": "ˌprɑstəˈtaɪtɪs",
-          "notes": "重音在第三音节；注意 prostate（前列腺）不要和 prostrate（俯卧的）拼混，只差一个字母。"
+          "slowIpa": "/ˌprɑ.stə.ˈtaɪ.tɪs/",
+          "fastIpa": "/ˌprɑstəˈtaɪɾəs/",
+          "carefulSpeakerGuide": "Four syllables: prah-stuh-TY-tis, main stress on TY, secondary on PRAH. There is no r after st: it is 'prostate', not 'prostrate'. The stressed t is aspirated, the last t flapped.",
+          "fastSpeechFeatures": [
+            "The final t is flapped: prah-stuh-TY-dis.",
+            "The second syllable reduces to schwa."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on TY: CHRON-ic pros-ta-TI-tis↘.",
+          "keyDifference": "Don't insert an r: 'pros-TRA-ti-tis' is a common error even among native speakers."
         },
-        "usageNotes": "易混词警告：prostate（前列腺，名词）≠ prostrate（俯卧；沮丧的）——拼写差一个 r，意思毫无关系，写作时最容易栽在这里。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "prostatitis",
+              "explanation": "Used without an article: 'have prostatitis', 'be treated for prostatitis'. Types come first: acute, chronic, bacterial prostatitis. Related: prostate (the gland), prostatic (adjective). 'Prostrate' is a different word, meaning lying face down."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man in a urology clinic sits across a desk from a doctor who explains something with a plastic anatomical pelvic model, medium shot from the side; calm, soft office lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌprɑstəˈtaɪɾəs/"
       }
     },
     {
       "id": "17",
       "word": "pancreatitis",
       "chinese": "胰腺炎",
-      "ipa": "ˌpæŋkriəˈtaɪtɪs",
+      "ipa": "/ˌpæŋkriəˈtaɪɾəs/",
       "image": "vocab/inflammation/17.webp",
       "analysis": {
-        "sense": "Inflammation of the pancreas, often triggered by gallstones or heavy drinking, causing severe upper belly pain.",
-        "definition": "A painful inflammation of the pancreas — the organ behind the stomach that makes digestive enzymes and insulin — which can be a medical emergency.",
-        "examples": [
-          "Years of heavy drinking led to acute pancreatitis and a week in the hospital.",
-          "Gallstones are the most common cause of pancreatitis in the US."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pancreas",
-            "pos": "noun",
-            "chinese": "胰腺"
-          },
-          {
-            "word": "pancreatic",
-            "pos": "adjective",
-            "chinese": "胰腺的"
-          }
-        ],
-        "synonyms": [
-          "pancreas inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "gastritis"
-        ],
-        "history": "源自希腊语 pankreas（全部是肉，pan- 全部 + kreas 肉）加 -itis；古人看胰腺是一团均匀的『肉』，就直白地叫它『全肉』，pan-（全）还见于 panorama（全景）。",
-        "mnemonic": "pancreatitis 拆给胰腺本身：pancreas（胰腺）+ -itis；记住 pan- 是『全』，和 panorama 的『全景』同根。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Pancreatitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "急诊与消化科用词；美国健康新闻里与酗酒、胆结石话题绑定出现。"
-        },
+        "translation": "胰腺炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 ˌpæŋkriəˈtaɪtɪs，pan- 读 /pæn/ 后鼻化为 /ŋ/。",
+          "explanation": "Yes — 'pancreatitis' is the standard term in American English, known to the public mostly through gallstones and heavy drinking.",
           "evidence": [
-            "美国医院急诊常见诊断 acute pancreatitis",
-            "美式发音 pan-kree-ə-TY-tis"
+            "ER doctors diagnose 'acute pancreatitis' from severe upper belly pain and blood tests.",
+            "News and drug warnings mention pancreatitis as a rare side effect of some diabetes and weight-loss drugs.",
+            "The term is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "pancreatitis",
+            "chinese": "胰腺炎",
+            "ipa": "/ˌpæŋkriəˈtaɪtɪs/",
+            "originalMeaning": "Inflammation of the pancreas, the gland behind the stomach that makes digestive enzymes and insulin, causing severe upper abdominal pain that often spreads to the back.",
+            "synonyms": [
+              "pancreatic inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He ended up in the hospital with pancreatitis after a weekend of heavy drinking.",
+              "Her pancreatitis was caused by a gallstone blocking the duct."
+            ],
+            "historicalEvolution": "Formed in the mid-1800s from 'pancreas' plus -itis. 'Pancreas' is from Greek pankreas, literally 'all flesh', from pan 'all' and kreas 'flesh'."
+          },
+          {
+            "term": "acute pancreatitis",
+            "chinese": "急性胰腺炎",
+            "ipa": "/əˈkjut ˌpæŋkriəˈtaɪtɪs/",
+            "originalMeaning": "A sudden attack of pancreatitis, usually caused by gallstones or alcohol, that can range from mild to life-threatening.",
+            "synonyms": [
+              "pancreatitis attack"
+            ],
+            "antonyms": [
+              "chronic pancreatitis"
+            ],
+            "examples": [
+              "Acute pancreatitis usually means a few days in the hospital with IV fluids and no food.",
+              "The doctors ruled out a heart attack and diagnosed acute pancreatitis."
+            ],
+            "historicalEvolution": "Described clinically in 1889 by the American pathologist Reginald Fitz, who also named appendicitis."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌpæŋ kri ə ˈtaɪ tɪs",
-          "fastIpa": "ˌpæŋkriəˈtaɪtɪs",
-          "notes": "五音节慢读；crea 部分读 /kriə/ 两段滑过，重音在 -ti-。"
+          "slowIpa": "/ˌpæŋ.kri.ə.ˈtaɪ.tɪs/",
+          "fastIpa": "/ˌpæŋkriəˈtaɪɾəs/",
+          "carefulSpeakerGuide": "Five syllables: pang-kree-uh-TY-tis, main stress on TY, secondary on PANG. The n before k is pronounced ng; the American /æ/ is in the first syllable.",
+          "fastSpeechFeatures": [
+            "The last t is flapped: pang-kree-uh-TY-dis.",
+            "The -ea- can merge into one syllable: pang-kryuh-TY-dis."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on TY: a-CUTE pan-cre-a-TI-tis↘.",
+          "keyDifference": "Move the stress to TY; 'PAN-cre-as' keeps stress on the first syllable, but the -itis word does not."
         },
-        "usageNotes": "pancreatitis 的上腹痛常向背部放射，与 gastritis（胃炎）的烧灼感不同；急性发作是急症，美国语境直接去 ER。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pancreatitis",
+              "explanation": "Used without an article: 'have pancreatitis', 'a bout of pancreatitis', 'an attack of pancreatitis'. Types come first: acute, chronic, gallstone pancreatitis. Related: pancreas (the organ), pancreatic (adjective, as in 'pancreatic cancer')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a hospital gown lies in a hospital bed with an IV in his arm, a hand pressed to his upper abdomen, while a nurse adjusts the IV bag, medium shot from the foot of the bed; cool morning light through blinds. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌpæŋkriəˈtaɪɾəs/"
       }
     },
     {
       "id": "18",
       "word": "mastitis",
       "chinese": "乳腺炎",
-      "ipa": "mæˈstaɪtɪs",
+      "ipa": "/mæˈstaɪɾəs/",
       "image": "vocab/inflammation/18.webp",
       "analysis": {
-        "sense": "Inflammation of breast tissue, most common in breastfeeding mothers, causing pain, swelling, redness, and sometimes fever.",
-        "definition": "A painful breast infection or inflammation, usually in the first weeks of breastfeeding, when bacteria enter through cracked skin or a blocked milk duct.",
-        "examples": [
-          "The new mom developed mastitis and needed antibiotics right away.",
-          "Warm compresses and continued nursing can help clear mastitis early."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "mammary",
-            "pos": "adjective",
-            "chinese": "乳房的；乳腺的"
-          },
-          {
-            "word": "mastectomy",
-            "pos": "noun",
-            "chinese": "乳房切除术"
-          }
-        ],
-        "synonyms": [
-          "breast inflammation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pancreatitis"
-        ],
-        "history": "源自希腊语 mastos（乳房）加 -itis；mast- 是『乳房』词根，mastectomy（乳房切除术）与它同根，词根来自婴儿唤母的自然音 ma-。",
-        "mnemonic": "mastitis = mast（乳房）+ -itis：哺乳期乳腺堵了、细菌进去了，又痛又烧，就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Mastitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "母婴与妇科话题常用词，美国哺乳咨询（lactation consultant）语境里高频。"
-        },
+        "translation": "乳腺炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 mæˈstaɪtɪs，重音在第二音节。",
+          "explanation": "Yes — 'mastitis' is the standard term in American English, well known among breastfeeding mothers, lactation consultants and dairy farmers.",
           "evidence": [
-            "美国儿科与产科科普常提醒 mastitis needs prompt treatment",
-            "美式发音 mas-TY-tis"
+            "Lactation consultants and OB-GYNs use it for painful breast inflammation during breastfeeding.",
+            "American parenting forums talk about 'clogged ducts' turning into mastitis.",
+            "The same word is used in dairy farming for udder infections in cows."
           ]
         },
+        "terms": [
+          {
+            "term": "mastitis",
+            "chinese": "乳腺炎",
+            "ipa": "/mæˈstaɪtɪs/",
+            "originalMeaning": "Inflammation of breast tissue, most common in breastfeeding women, causing pain, swelling, redness, warmth and sometimes fever; in cattle, inflammation of the udder.",
+            "synonyms": [
+              "breast infection",
+              "breast inflammation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Three weeks after the baby came, she got mastitis and spent two days with a fever.",
+              "The lactation consultant said to keep nursing through mastitis."
+            ],
+            "historicalEvolution": "Formed in the early 1800s from Greek mastos 'breast' plus -itis. The same root appears in 'mastectomy' and 'mastodon', named for the nipple-shaped bumps on its teeth."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mæ ˈstaɪ tɪs",
-          "fastIpa": "mæˈstaɪtɪs",
-          "notes": "只有三音节，短而利落：mas-TY-tis，重音在中间。"
+          "slowIpa": "/mæ.ˈstaɪ.tɪs/",
+          "fastIpa": "/mæˈstaɪɾəs/",
+          "carefulSpeakerGuide": "Three syllables: mass-TY-tis, stress on TY. The first vowel is the American /æ/ of 'cat'; st forms a tight cluster.",
+          "fastSpeechFeatures": [
+            "The last t is flapped: mass-TY-dis.",
+            "The first vowel may reduce toward schwa: muh-STY-dis."
+          ],
+          "intonationAndChunking": "Alone: mas-TI-tis↘; in a phrase: she came DOWN with mas-TI-tis↘.",
+          "keyDifference": "Stress TY and keep st together; 'MAS-ti-tis' with stress on the first syllable is wrong."
         },
-        "usageNotes": "mastitis 多发生在产后哺乳期；乳房红肿热痛加发烧是典型组合，美国医生通常建议继续哺乳排空并尽快就诊。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "mastitis",
+              "explanation": "Used without an article: 'get mastitis', 'come down with mastitis', 'a case of mastitis'. Related: mastectomy (surgical removal of a breast), mammary (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tired new mother in a robe sits in a nursing chair by a window, holding a warm compress against her chest under the robe while her baby sleeps in a bassinet beside her, modest framing, medium shot; soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mæˈstaɪɾəs/"
       }
     },
     {
       "id": "19",
       "word": "pharyngitis",
       "chinese": "咽炎",
-      "ipa": "ˌfærɪnˈdʒaɪtɪs",
+      "ipa": "/ˌfærənˈdʒaɪɾəs/",
       "image": "vocab/inflammation/19.webp",
       "analysis": {
-        "sense": "Inflammation of the pharynx — the back of the throat — in plain terms, a sore throat, most often from a virus.",
-        "definition": "Redness and pain in the throat behind the mouth and nasal cavity; in US clinics it is the medical name behind most sore-throat visits.",
-        "examples": [
-          "The rapid strep test ruled out bacterial pharyngitis.",
-          "Viral pharyngitis usually gets better in a few days without antibiotics."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pharynx",
-            "pos": "noun",
-            "chinese": "咽"
-          },
-          {
-            "word": "laryngitis",
-            "pos": "noun",
-            "chinese": "喉炎"
-          }
-        ],
-        "synonyms": [
-          "sore throat（日常）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tonsillitis"
-        ],
-        "history": "源自希腊语 pharynx（咽喉）加 -itis；pharyng- 与 laryng-（喉）只差一个字母：咽在上、喉在下，古希腊人用两个近形词分指上下两段通道。",
-        "mnemonic": "pharyngitis 是病历版的 sore throat：记住 pharynx 是咽，医生写在单子上的就是这个长词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about inflammation showing the English word 'Pharyngitis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "病历用词；美国人日常一律说 a sore throat，没人会说 I have pharyngitis；海报 IPA 为简化标音，本卡按美式 ˌfærɪnˈdʒaɪtɪs 收录。"
-        },
+        "translation": "咽炎",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式 pha- 读 /fæ/，ryn 带 r 音。",
+          "explanation": "Yes — 'pharyngitis' is the medical term, but in everyday American English people just say 'sore throat', or 'strep throat' when it is bacterial.",
           "evidence": [
-            "美国诊所病历写 pharyngitis，患者口头说 sore throat",
-            "美式发音 fair-in-JY-tis"
+            "Doctors write 'pharyngitis' or 'strep pharyngitis' in charts; patients say 'I have a sore throat'.",
+            "Urgent care clinics advertise rapid 'strep tests', not pharyngitis tests.",
+            "The term is identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "pharyngitis",
+            "chinese": "咽炎",
+            "ipa": "/ˌfærənˈdʒaɪtɪs/",
+            "originalMeaning": "Inflammation of the pharynx, the back of the throat behind the mouth and nose, causing a sore throat and painful swallowing; usually viral, sometimes from strep bacteria. Medical register.",
+            "synonyms": [
+              "sore throat",
+              "strep throat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The rapid strep test was negative, so the doctor called it viral pharyngitis.",
+              "Teachers who talk all day can get pharyngitis from straining their voices."
+            ],
+            "historicalEvolution": "Formed in the early 1800s from Greek pharynx, pharyngos 'throat' plus -itis. The g in the Greek stem becomes a soft j sound before i in English."
+          },
+          {
+            "term": "strep pharyngitis",
+            "chinese": "链球菌性咽炎",
+            "ipa": "/ˈstrɛp ˌfærənˈdʒaɪtɪs/",
+            "originalMeaning": "Pharyngitis caused by group A streptococcus bacteria, treated with antibiotics; the clinical name for strep throat.",
+            "synonyms": [
+              "strep throat",
+              "streptococcal pharyngitis"
+            ],
+            "antonyms": [
+              "viral pharyngitis"
+            ],
+            "examples": [
+              "Strep pharyngitis is most common in school-age kids.",
+              "Untreated strep pharyngitis can lead to rheumatic fever."
+            ],
+            "historicalEvolution": "'Strep' is a 20th-century clipping of 'streptococcus', from Greek streptos 'twisted' and kokkos 'berry'; 'strep throat' became the everyday American name by the 1950s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌfæ rɪn ˈdʒaɪ tɪs",
-          "fastIpa": "ˌfærɪnˈdʒaɪtɪs",
-          "notes": "ph 读 /f/；重音在 -gi-（JY），ryn 读 /rɪn/ 带 r 音，别读成『润』。"
+          "slowIpa": "/ˌfæ.rən.ˈdʒaɪ.tɪs/",
+          "fastIpa": "/ˌfærənˈdʒaɪɾəs/",
+          "carefulSpeakerGuide": "Four syllables: fair-un-JY-tis, main stress on JY. 'Ph' is f; the g is a soft j sound here, unlike the hard k in 'pharynx'.",
+          "fastSpeechFeatures": [
+            "The last t is flapped: fair-un-JY-dis.",
+            "The n links into j: fair-un-JY."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on JY: VI-ral pha-ryn-GI-tis↘.",
+          "keyDifference": "Use a soft /dʒ/ for g and stress JY; 'fa-RIN-gi-tis' with a hard g is a common error."
         },
-        "usageNotes": "三兄弟分工：pharyngitis（咽炎，整个咽部）、tonsillitis（扁桃体炎，只扁桃体）、laryngitis（喉炎，再往下，常伴失声）——按部位从上到下排。"
+        "grammar": {
+          "structure": "Uncountable noun (medical condition)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pharyngitis",
+              "explanation": "Used without an article: 'have pharyngitis', 'acute pharyngitis'. Types come first: viral, bacterial, strep pharyngitis. Related: pharynx (plural pharynges or pharynxes), pharyngeal (adjective). Note how the g changes: pharynx /ˈfærɪŋks/, pharyngitis /dʒ/."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a doctor in an urgent care exam room shines a penlight into the open mouth of a teenage boy who holds his throat, medium close-up from the side; soft clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌfærənˈdʒaɪɾəs/"
       }
     }
   ]

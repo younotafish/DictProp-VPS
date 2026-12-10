@@ -13,820 +13,1445 @@
       "id": "01",
       "word": "Armani",
       "chinese": "阿玛尼",
-      "ipa": "ɑrˈmɑni",
+      "ipa": "/ɑrˈmɑni/",
       "image": "vocab/luxury-brands/01.webp",
       "analysis": {
-        "sense": "An Italian luxury fashion house known for tailored suits and understated elegance.",
-        "definition": "The Italian luxury brand founded by Giorgio Armani, famous for clean-lined suits, evening wear, fragrances, and the more accessible Armani Exchange line.",
-        "examples": [
-          "He wore an Armani suit to the wedding.",
-          "The Armani store at the mall was having a private sale."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1975 年由 Giorgio Armani 在米兰创立，以柔软剪裁的西装革新了正装，品牌名即创始人姓氏。",
-        "mnemonic": "Armani 读 ar-MAH-nee：Ar- 读 /ɑr/、重音在中间的 MAH、结尾 -ni 读 /ni/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Armani' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈西装、晚装与香水时直接用原名作定语，如 an Armani suit。"
-        },
+        "translation": "阿玛尼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国百货与专卖店以 Armani 原名行销，副线 Emporio Armani、Armani Exchange 分开标示。",
+          "explanation": "Yes — Americans use the name 'Armani' for the brand and its clothes, pronounced ar-MAH-nee, often specifying 'Giorgio Armani' for the top line or 'Armani Exchange' for the cheaper mall line.",
           "evidence": [
-            "美国门店招牌 Armani",
-            "an Armani suit 是常见搭配"
+            "'An Armani suit' is a common American shorthand for an expensive, well-cut suit.",
+            "US malls carry the lower-priced 'Armani Exchange', often called 'A/X'.",
+            "Americans keep an Italian-like stress on the second syllable but use an American r."
           ]
         },
+        "terms": [
+          {
+            "term": "Armani",
+            "chinese": "阿玛尼",
+            "ipa": "/ɑrˈmɑni/",
+            "originalMeaning": "An Italian luxury fashion house known for softly tailored suits, evening wear, and fragrances; also used for its clothes, as in 'wearing Armani'.",
+            "synonyms": [
+              "Giorgio Armani",
+              "the house of Armani"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He showed up to the interview in a navy Armani suit.",
+              "The Armani store on Fifth Avenue has a café on the top floor."
+            ],
+            "historicalEvolution": "Named after designer Giorgio Armani, who founded the company in Milan in 1975 with his partner Sergio Galeotti. His unstructured jackets for men and women made the name famous in the US, helped by films like 'American Gigolo' (1980)."
+          },
+          {
+            "term": "Armani suit",
+            "chinese": "阿玛尼西装",
+            "ipa": "/ɑrˈmɑni ˌsut/",
+            "originalMeaning": "A suit made by Armani; often used as a symbol of expensive, polished business style.",
+            "synonyms": [
+              "designer suit",
+              "tailored suit"
+            ],
+            "antonyms": [
+              "off-the-rack suit"
+            ],
+            "examples": [
+              "Everyone at the law firm seemed to own at least one Armani suit.",
+              "He spilled coffee on his Armani suit five minutes before the meeting."
+            ],
+            "historicalEvolution": "The phrase became a status marker in 1980s America, when Wall Street and Hollywood adopted Armani's relaxed tailoring."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɑr ˈmɑ ni",
-          "fastIpa": "ɑrˈmɑni",
-          "notes": "重音在第二音节 /ˈmɑ/，三个音节 ɑr-ˈmɑ-ni；开头的 Ar- 带儿化 /ɑr/，别读成平声。"
+          "slowIpa": "/ɑr.ˈmɑ.ni/",
+          "fastIpa": "/ɑrˈmɑni/",
+          "carefulSpeakerGuide": "Three syllables: ar-MAH-nee, stress on the middle. Both a's are the open American 'ah'. The first syllable has a curled American r.",
+          "fastSpeechFeatures": [
+            "The r of the first syllable runs directly into m: /ɑɚˈmɑni/.",
+            "The final 'ee' is short and unstressed."
+          ],
+          "intonationAndChunking": "In 'an arMAni suit', the main stress stays on MA, and 'suit' carries a lighter beat.",
+          "keyDifference": "Stress the middle syllable: ar-MAH-nee, not AR-ma-ni."
         },
-        "usageNotes": "海报标音字形失真（首字母形似 c、m 上带横线），应按美式重标 ɑrˈmɑni。日常说 an Armani suit、Armani sunglasses，品牌名直接作定语；副线 Emporio Armani、Armani Exchange 定位更亲民，别和主线混为一谈。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Armani",
+              "explanation": "Always capitalized and used without an article for the company ('Armani launched a new line'). It also modifies nouns ('an Armani suit') and can stand for its clothes ('She was wearing Armani'). 'At Armani' means at the store."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a softly tailored charcoal suit adjusts his cuff in front of a mirror in a minimalist, beige-toned Italian menswear boutique; medium shot, soft diffused daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑrˈmɑni/"
       }
     },
     {
       "id": "02",
       "word": "Louis Vuitton",
       "chinese": "路易威登",
-      "ipa": "ˌlui vɪˈtɑn",
+      "ipa": "/ˌluiˈvwitɑn/",
       "image": "vocab/luxury-brands/02.webp",
       "analysis": {
-        "sense": "A French luxury house famous for monogrammed luggage and handbags.",
-        "definition": "The French luxury brand founded by Louis Vuitton, best known for its LV monogram canvas bags, trunks, and leather goods; part of the LVMH group.",
-        "examples": [
-          "She saved up for a Louis Vuitton handbag.",
-          "The Louis Vuitton store had a line out the door on Saturday."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1854 年 Louis Vuitton 在巴黎创立，最初做旅行箱包；经典 Monogram 老花图案 1896 年推出，至今是品牌标志。",
-        "mnemonic": "Louis 读 loo-EE、Vuitton 读 vi-TAHN：法语名，重音落在最后的 -ton，其中的 /t/ 明确发音，不要吞掉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Louis Vuitton' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈包袋、旅行箱与皮具时直接用原名，口语常简称 LV。"
-        },
+        "translation": "路易威登",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专卖店与官网均用 Louis Vuitton 原名，LV 是日常简称。",
+          "explanation": "Yes — Americans use 'Louis Vuitton', usually pronounced LOO-ee vwee-TAHN, and very often just say 'LV'.",
           "evidence": [
-            "美国专卖店招牌 Louis Vuitton",
-            "a Louis Vuitton bag 是常见搭配"
+            "American fashion media and shoppers say 'Louis Vuitton', 'Louis', or 'LV' ('my LV bag').",
+            "A common mispronunciation is 'LOO-iss vuh-TAWN'; educated speakers drop the s in 'Louis'.",
+            "The brand is part of LVMH, the French luxury group whose name begins with it."
           ]
         },
+        "terms": [
+          {
+            "term": "Louis Vuitton",
+            "chinese": "路易威登",
+            "ipa": "/ˌlui vwiˈtɑn/",
+            "originalMeaning": "A French luxury house famous for trunks, luggage, and handbags made of brown canvas printed with an interlocking LV monogram.",
+            "synonyms": [
+              "LV",
+              "Louis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She saved for a year to buy her first Louis Vuitton bag.",
+              "The Louis Vuitton store downtown had a line out the door on Saturday."
+            ],
+            "historicalEvolution": "Named after Louis Vuitton, a French trunk-maker who opened his Paris workshop in 1854. The LV monogram canvas was created in 1896 to fight copies; the company merged into LVMH in 1987."
+          },
+          {
+            "term": "LV",
+            "chinese": "路易威登的缩写",
+            "ipa": "/ˌɛl ˈvi/",
+            "originalMeaning": "The common short name for Louis Vuitton, taken from its monogram; used in casual speech and on social media.",
+            "synonyms": [
+              "Louis Vuitton",
+              "Louis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Is that bag real LV or a knockoff?",
+              "He wore an LV belt with jeans and a white T-shirt."
+            ],
+            "historicalEvolution": "Based on the initials in the monogram from 1896; the spoken abbreviation became common in American slang and hip-hop from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌlu i vɪ ˈtɑn",
-          "fastIpa": "ˌlui vɪˈtɑn",
-          "notes": "按美式读 ˌlui vɪˈtɑn：Louis 的 s 不发音；Vuitton 读 vɪ-ˈtɑn，/t/ 明确发音、重音在末音节。别按拼写读成『路易斯·维特恩』。"
+          "slowIpa": "/ˌlu.i vwi.ˈtɑn/",
+          "fastIpa": "/ˌluiˈvwitɑn/",
+          "carefulSpeakerGuide": "Four syllables: LOO-ee vwee-TAHN, main stress on TAHN. 'Louis' has no s. 'Vuitton' starts with v and w together, 'vwee', and ends in 'tahn', an American approximation of the French nasal vowel.",
+          "fastSpeechFeatures": [
+            "The two words run together with no pause: 'looee-vwee-TAHN'.",
+            "Some speakers simplify 'vwee' to 'vee': /ˌlui viˈtɑn/."
+          ],
+          "intonationAndChunking": "Said as one unit with the fall on TAHN: 'a louis vuiTTON bag', with 'bag' lighter.",
+          "keyDifference": "Drop the s in 'Louis' and start 'Vuitton' with a quick 'vw': LOO-ee vwee-TAHN."
         },
-        "usageNotes": "海报标音 ['lu:i vi'ton] 把重音与元音都标偏，应订正为 ˌlui vɪˈtɑn。口语里常简称 LV（读 el-vee）；说 a Louis Vuitton bag 即可，不必加 's。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Louis Vuitton",
+              "explanation": "Capitalized, no article for the company ('Louis Vuitton opened a new store'). As a modifier: 'a Louis Vuitton bag'. It can stand for its products ('She carries Louis Vuitton'). The possessive is rare; say 'Louis Vuitton's new collection' or 'the new Louis Vuitton collection'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a stack of vintage brown canvas travel trunks with brass corners and leather handles in a softly lit Paris boutique window, a shopper pausing on the sidewalk outside; medium-wide shot, evening streetlight and warm interior glow; the canvas shows no readable letters. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌluiˈvwitɑn/"
       }
     },
     {
       "id": "03",
       "word": "Gucci",
       "chinese": "古驰",
-      "ipa": "ˈɡutʃi",
+      "ipa": "/ˈɡutʃi/",
       "image": "vocab/luxury-brands/03.webp",
       "analysis": {
-        "sense": "An Italian luxury fashion house known for bold, logo-heavy designs.",
-        "definition": "The Italian luxury brand founded by Guccio Gucci in Florence, known for its double-G logo, horsebit loafers, and flamboyant runway style.",
-        "examples": [
-          "Those Gucci loafers cost more than my rent.",
-          "She carried a vintage Gucci bag from the nineties."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1921 年 Guccio Gucci 在佛罗伦萨创立，起家做皮具与行李用品；双 G 标志取自创始人姓名首字母。",
-        "mnemonic": "Gucci 读 GOO-chee：cc 在 i 前读 /tʃ/，结尾 i 读 /i/ 不吞掉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Gucci' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈乐福鞋、包袋与成衣时直接用原名作定语。"
-        },
+        "translation": "古驰",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专柜与官网以 Gucci 原名行销，双 G 标志是其识别点。",
+          "explanation": "Yes — Americans use 'Gucci' (GOO-chee) for the brand and its products; it also became slang meaning 'good' or 'fine', now somewhat dated.",
           "evidence": [
-            "美国专柜招牌 Gucci",
-            "Gucci loafers 是常见搭配"
+            "'Gucci loafers', 'a Gucci belt', and 'Gucci sneakers' are common in American speech.",
+            "The slang 'It's all Gucci' (everything's fine) spread through hip-hop in the 2010s and now sounds playful or dated.",
+            "Americans pronounce the double c as 'ch', following Italian."
           ]
         },
+        "terms": [
+          {
+            "term": "Gucci",
+            "chinese": "古驰",
+            "ipa": "/ˈɡutʃi/",
+            "originalMeaning": "An Italian luxury fashion house from Florence known for its interlocking double-G logo, horsebit loafers, and green-red-green stripe.",
+            "synonyms": [
+              "the house of Gucci"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He wore Gucci loafers without socks to the wedding.",
+              "The Gucci belt with the big double-G buckle is everywhere this year."
+            ],
+            "historicalEvolution": "Named after Guccio Gucci, who opened a leather-goods shop in Florence in 1921 after working at the Savoy Hotel in London. The family feud and the 1995 murder of Maurizio Gucci were dramatized in the 2021 film 'House of Gucci'."
+          },
+          {
+            "term": "it's all Gucci",
+            "chinese": "一切都好",
+            "ipa": "/ɪts ˌɔl ˈɡutʃi/",
+            "originalMeaning": "Slang: everything is fine or good; the brand name used as an adjective for something excellent.",
+            "synonyms": [
+              "it's all good",
+              "no worries",
+              "we're good"
+            ],
+            "antonyms": [
+              "it's a mess"
+            ],
+            "examples": [
+              "Sorry I'm late. — Don't worry, it's all Gucci.",
+              "My car's fixed, rent's paid, so it's all Gucci now."
+            ],
+            "historicalEvolution": "Hip-hop slang from the 2000s and 2010s, modeled on 'it's all good'; it peaked in social media use around 2016 and is now used jokingly."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡu tʃi",
-          "fastIpa": "ˈɡutʃi",
-          "notes": "两个音节 ˈɡu-tʃi，重音在前；cc 读 /tʃ/ 而非 /k/，别读成 GOO-kee。"
+          "slowIpa": "/ˈɡu.tʃi/",
+          "fastIpa": "/ˈɡutʃi/",
+          "carefulSpeakerGuide": "Two syllables: GOO-chee, stress on the first. The first vowel is a long 'oo'. The cc is 'ch', not 'k' or 's'.",
+          "fastSpeechFeatures": [
+            "In 'it's all Gucci', 'all' links into G: /ɪtsɔlˈɡutʃi/.",
+            "The final 'ee' is short and unstressed."
+          ],
+          "intonationAndChunking": "In 'it's all GUCci', the fall goes on GUC. In 'GUCci LOAFers', both words carry stress, with the final fall on LOAF.",
+          "keyDifference": "Pronounce the cc as 'ch': GOO-chee."
         },
-        "usageNotes": "海报标音 ['guchi] 用 ch 拼写代替 /tʃ/，方向对但非标准 IPA，标准美式写 ˈɡutʃi。日常作定语：Gucci belt、Gucci sneakers；俚语里 gucci 小写还可形容『时髦、没问题』，但品牌义始终大写。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively and as a slang adjective",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Gucci",
+              "explanation": "Capitalized, no article for the company ('Gucci is owned by Kering'). Used as a modifier ('a Gucci bag') or for its products ('dressed head to toe in Gucci'). In slang it works as a predicate adjective ('It's all Gucci'), usually lowercase online."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a man's feet in polished brown leather horsebit loafers stepping onto a marble floor in an elegant hotel lobby; low angle, warm ambient light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡutʃi/"
       }
     },
     {
       "id": "04",
       "word": "Chanel",
       "chinese": "香奈儿",
-      "ipa": "ʃəˈnɛl",
+      "ipa": "/ʃəˈnɛl/",
       "image": "vocab/luxury-brands/04.webp",
       "analysis": {
-        "sense": "A French luxury house famous for tweed jackets, quilted bags, and No. 5 perfume.",
-        "definition": "The French luxury brand founded by Coco Chanel in Paris, iconic for the little black dress, quilted flap bags with chain straps, and Chanel No. 5 fragrance.",
-        "examples": [
-          "She wore a Chanel jacket with jeans.",
-          "Chanel No. 5 is still one of the best-selling perfumes in the world."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "20 世纪初 Coco Chanel 在巴黎创立，以简洁实穿的女装（小黑裙、粗花呢外套）打破当时繁复的着装规范。",
-        "mnemonic": "Chanel 读 shuh-NEL：Ch- 读 /ʃ/ 不是 /tʃ/，重音在后。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Chanel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈粗花呢外套、包袋与香水时直接用原名。"
-        },
+        "translation": "香奈儿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美妆柜台与精品店均用 Chanel 原名，No. 5 是香水名。",
+          "explanation": "Yes — Americans say 'Chanel' as shuh-NELL for the brand, its perfume, and its clothes.",
           "evidence": [
-            "美国美妆柜台 Chanel No. 5",
-            "a Chanel jacket 是常见搭配"
+            "'Chanel No. 5', 'a Chanel bag', and 'a Chanel jacket' are standard American phrases.",
+            "Americans stress the second syllable and reduce the first to a schwa.",
+            "Also a female first name in the US, sometimes spelled 'Shanel' or 'Chanelle'."
           ]
         },
+        "terms": [
+          {
+            "term": "Chanel",
+            "chinese": "香奈儿",
+            "ipa": "/ʃəˈnɛl/",
+            "originalMeaning": "A French luxury house known for tweed suits, quilted handbags with chain straps, the little black dress, and No. 5 perfume.",
+            "synonyms": [
+              "the house of Chanel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandmother still wears the Chanel jacket she bought in the seventies.",
+              "The Chanel counter at Nordstrom was offering free samples."
+            ],
+            "historicalEvolution": "Named after Gabrielle 'Coco' Chanel, who opened a hat shop in Paris in 1910 and went on to popularize simple, comfortable clothes for women. Chanel No. 5 perfume was launched in 1921."
+          },
+          {
+            "term": "Chanel No. 5",
+            "chinese": "香奈儿五号香水",
+            "ipa": "/ʃəˌnɛl ˌnʌmbɚ ˈfaɪv/",
+            "originalMeaning": "Chanel's most famous perfume, a floral-aldehyde scent; often cited as the classic luxury fragrance.",
+            "synonyms": [
+              "No. 5"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She always smelled faintly of Chanel No. 5.",
+              "I bought my mom a small bottle of Chanel No. 5 for her birthday."
+            ],
+            "historicalEvolution": "Created by perfumer Ernest Beaux and launched in 1921; Marilyn Monroe's remark that she wore only Chanel No. 5 to bed made it famous in the US."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃə ˈnɛl",
-          "fastIpa": "ʃəˈnɛl",
-          "notes": "两个音节 ʃə-ˈnɛl，重音在第二音节；首音节弱读 /ʃə/，别把重音放前面。"
+          "slowIpa": "/ʃə.ˈnɛl/",
+          "fastIpa": "/ʃəˈnɛl/",
+          "carefulSpeakerGuide": "Two syllables: shuh-NELL, stress on the second. Start with 'sh', not 's' or 'ch'. The second syllable has the short 'e' of 'bell' and ends in a dark l.",
+          "fastSpeechFeatures": [
+            "The first vowel is a quick schwa: /ʃə/.",
+            "The final l is dark; before a vowel it links: 'Chanel ad' /ʃəˈnɛlæd/."
+          ],
+          "intonationAndChunking": "Alone it is chaNEL, with the fall on NEL. In 'a chanel BAG', the main fall usually moves to BAG, while NEL keeps a secondary beat.",
+          "keyDifference": "Begin with 'sh' and stress NEL; do not say 'CHA-nel' with a ch sound."
         },
-        "usageNotes": "海报标音字形失真（形似 [[e'nel]），应订正为 ʃəˈnɛl。说 a Chanel bag、Chanel perfume；注意 Ch- 在此读 /ʃ/，与 Gucci 的 /tʃ/ 不同。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Chanel",
+              "explanation": "Capitalized, no article for the company ('Chanel released a new perfume'). As a modifier: 'a Chanel bag'. It can stand for its clothes ('She was wearing Chanel') or perfume. 'At Chanel' means at its store or counter."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elegant older woman in a cream bouclé tweed jacket with a black quilted leather handbag on a gold chain strap walks down a Paris street; medium shot, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃəˈnɛl/"
       }
     },
     {
       "id": "05",
       "word": "Hermès",
       "chinese": "爱马仕",
-      "ipa": "ɛrˈmɛz",
+      "ipa": "/ɚˈmɛz/",
       "image": "vocab/luxury-brands/05.webp",
       "analysis": {
-        "sense": "A French luxury house famous for Birkin and Kelly handbags and silk scarves.",
-        "definition": "The French luxury brand founded by Thierry Hermès, renowned for handcrafted leather goods such as the Birkin and Kelly bags, silk scarves, and equestrian heritage.",
-        "examples": [
-          "A Birkin from Hermès can cost more than a car.",
-          "She tied a Hermès silk scarf around her bag handle."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1837 年 Thierry Hermès 在巴黎创立，起家做马具与鞍具，马车标志即源于此；后扩展到皮具、丝巾与成衣。",
-        "mnemonic": "Hermès 读 er-MEZ：H 不发音，结尾 -ès 读 /ɛz/ 带浊音 z，别读成『赫尔梅斯』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Hermès' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈皮具、丝巾时直接用原名，Birkin、Kelly 是包款名。"
-        },
+        "translation": "爱马仕",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专卖店以 Hermès 原名行销，英文文本里也常省去重音符号写作 Hermes。",
+          "explanation": "Yes — Americans use the name, and fashion-literate speakers say air-MEZ; 'HER-meez', like the Greek god, is a common mistake.",
           "evidence": [
-            "美国专卖店招牌 Hermès",
-            "a Hermès silk scarf 是常见搭配"
+            "American fashion media say 'air-MEZ', and the brand's own US advertising uses that pronunciation.",
+            "'A Hermès scarf' and 'a Birkin' are standard references to its best-known products.",
+            "In English text the accent is often dropped ('Hermes'), but the pronunciation stays air-MEZ."
           ]
         },
+        "terms": [
+          {
+            "term": "Hermès",
+            "chinese": "爱马仕",
+            "ipa": "/ɛrˈmɛz/",
+            "originalMeaning": "A French luxury house known for handmade leather goods, especially the Birkin and Kelly bags, silk scarves, and saddles.",
+            "synonyms": [
+              "the house of Hermès"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She tied a silk Hermès scarf around the handle of her bag.",
+              "The waiting list for a Hermès bag can be years long."
+            ],
+            "historicalEvolution": "Named after Thierry Hermès, who opened a harness workshop for horse carriages in Paris in 1837. As cars replaced horses, the company moved into luggage, handbags, and silk scarves; its horse-and-carriage emblem recalls those roots."
+          },
+          {
+            "term": "Hermès Birkin",
+            "chinese": "爱马仕铂金包",
+            "ipa": "/ɛrˌmɛz ˈbɝkɪn/",
+            "originalMeaning": "Hermès's most famous handbag, a structured leather tote that is extremely expensive and hard to buy; often just called 'a Birkin'.",
+            "synonyms": [
+              "Birkin",
+              "Birkin bag"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A rare Hermès Birkin sold at auction for more than a house.",
+              "On the show, she keeps her Hermès Birkin on its own shelf."
+            ],
+            "historicalEvolution": "Designed in 1984 for the British-French actress Jane Birkin after she told Hermès's chief executive on a flight that she could not find a good leather bag."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɛr ˈmɛz",
-          "fastIpa": "ɛrˈmɛz",
-          "notes": "两个音节 ɛr-ˈmɛz，重音在后；H 不发音、词尾 s 读 /z/，与希腊神话人物 Hermes（读 ˈhɝmiz）读法不同。"
+          "slowIpa": "/ɛr.ˈmɛz/",
+          "fastIpa": "/ɚˈmɛz/",
+          "carefulSpeakerGuide": "Two syllables: air-MEZ, stress on the second. The H is silent. The second syllable rhymes with 'fez' and ends in z, not s.",
+          "fastSpeechFeatures": [
+            "The first syllable often reduces to an r-colored schwa: /ɚˈmɛz/.",
+            "The final z links into a vowel: 'Hermès is' /ɚˈmɛzɪz/."
+          ],
+          "intonationAndChunking": "In 'an herMÈS SCARF', the phrase ends with the fall on SCARF; in 'herMÈS BIRkin', BIR carries the final fall.",
+          "keyDifference": "Silent H and stress on the second syllable: air-MEZ, not HER-meez."
         },
-        "usageNotes": "海报标音 [er'mes] 词尾误标清音 /s/，应订正为 ɛrˈmɛz。拼写带重音符号 è，英文文本里也常写作 Hermes；Birkin、Kelly 是它最有名的两款包名。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Hermès",
+              "explanation": "Capitalized, no article for the company ('Hermès raised its prices'). Because the H is silent, careful speakers say 'an Hermès scarf', though many writers use 'a'. The possessive is usually avoided: 'the new Hermès collection' rather than 'Hermès's new collection'. It can stand for its products ('She collects Hermès')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a craftsman in a leather apron hand-stitches an orange leather handbag at a wooden workbench in a quiet Paris atelier, tools laid out beside him; close-medium shot, soft north-window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚˈmɛz/"
       }
     },
     {
       "id": "06",
       "word": "Prada",
       "chinese": "普拉达",
-      "ipa": "ˈprɑdə",
+      "ipa": "/ˈprɑɾə/",
       "image": "vocab/luxury-brands/06.webp",
       "analysis": {
-        "sense": "An Italian luxury house known for minimalist nylon bags and sharp tailoring.",
-        "definition": "The Italian luxury brand founded by Mario Prada in Milan, famous for black nylon backpacks, minimalist ready-to-wear, and the Miu Miu sister label.",
-        "examples": [
-          "Her Prada nylon backpack has lasted ten years.",
-          "The Prada store on Fifth Avenue is always busy."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1913 年 Mario Prada 在米兰创立，起家做皮具；孙女 Miuccia Prada 掌舵后以极简尼龙包打响名号。",
-        "mnemonic": "Prada 读 PRAH-duh：重音在前，结尾 a 弱读 /ə/，别把尾音读成响亮的『达』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Prada' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈尼龙包与成衣时直接用原名，副线 Miu Miu 分开说。"
-        },
+        "translation": "普拉达",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专卖店与百货专柜以 Prada 原名行销。",
+          "explanation": "Yes — Americans say PRAH-duh for the brand; it is widely known thanks to the book and film 'The Devil Wears Prada'.",
           "evidence": [
-            "美国专柜招牌 Prada",
-            "a Prada nylon backpack 是常见搭配"
+            "'Prada' is a household name in the US; 'a Prada bag' or 'Prada shoes' needs no explanation.",
+            "The title 'The Devil Wears Prada' turned the name into shorthand for elite fashion culture.",
+            "Americans reduce the final vowel to a schwa."
           ]
         },
+        "terms": [
+          {
+            "term": "Prada",
+            "chinese": "普拉达",
+            "ipa": "/ˈprɑdə/",
+            "originalMeaning": "An Italian luxury fashion house from Milan known for black nylon bags, minimalist clothing, and its triangular metal logo plaque.",
+            "synonyms": [
+              "the house of Prada"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She's had the same black Prada backpack since college.",
+              "They walked past the Prada store and stopped to look at the window display."
+            ],
+            "historicalEvolution": "Named after Mario Prada, who opened a leather-goods shop in Milan in 1913 with his brother Martino. His granddaughter Miuccia Prada turned it into a fashion house; her black nylon backpack of 1984 made it famous."
+          },
+          {
+            "term": "The Devil Wears Prada",
+            "chinese": "穿普拉达的女王",
+            "ipa": "/ðə ˈdɛvəl ˌwɛrz ˈprɑdə/",
+            "originalMeaning": "A 2003 novel and 2006 film about a young assistant to a cruel fashion-magazine editor; the title is used to describe a glamorous, demanding boss or workplace.",
+            "synonyms": [
+              "fashion-world satire"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My new manager is straight out of The Devil Wears Prada.",
+              "We watched The Devil Wears Prada for the third time last night."
+            ],
+            "historicalEvolution": "Lauren Weisberger's novel, based loosely on her time at a fashion magazine, became a hit film starring Meryl Streep and Anne Hathaway; the title has been a cultural reference ever since."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɑ də",
-          "fastIpa": "ˈprɑdə",
-          "notes": "两个音节 ˈprɑ-də，重音在前、尾音节弱读；元音是 /ɑ/ 不是 /æ/。"
+          "slowIpa": "/ˈprɑ.də/",
+          "fastIpa": "/ˈprɑɾə/",
+          "carefulSpeakerGuide": "Two syllables: PRAH-duh, stress on the first. Start with a tight 'pr' with no vowel between. The first vowel is a wide American 'ah'; the second is a weak 'uh'.",
+          "fastSpeechFeatures": [
+            "The d between vowels is flapped: /ˈprɑɾə/.",
+            "The final schwa links smoothly into a following vowel: 'Prada outlet' /ˈprɑɾə ˈaʊtlɛt/."
+          ],
+          "intonationAndChunking": "In 'the DEVil wears PRAda', the final fall lands on PRA.",
+          "keyDifference": "Flap the d and reduce the last vowel: PRAH-duh, not PRA-DA with two equal syllables."
         },
-        "usageNotes": "⚠️ 海报中文印作「普拉丽」，标准中文名是「普拉达」，已订正；海报标音 ['pra'de] 尾音误标，标准美式写 ˈprɑdə。副线 Miu Miu 读 MYOO-myoo，定位更年轻。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Prada",
+              "explanation": "Capitalized, no article for the company ('Prada owns Miu Miu'). As a modifier: 'Prada shoes'. It can stand for its products ('She wears Prada'). 'At Prada' means at its store."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young professional woman in a sleek black outfit carrying a minimalist black nylon backpack walks briskly through a modern Milan street; medium shot tracking her, crisp morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑɾə/"
       }
     },
     {
       "id": "07",
       "word": "Dior",
       "chinese": "迪奥",
-      "ipa": "diˈɔr",
+      "ipa": "/ˈdjɔr/",
       "image": "vocab/luxury-brands/07.webp",
       "analysis": {
-        "sense": "A French luxury house famous for the New Look silhouette, Lady Dior bags, and beauty products.",
-        "definition": "The French luxury brand founded by Christian Dior in Paris, iconic for the 1947 New Look, Lady Dior handbags, and a large cosmetics and fragrance business.",
-        "examples": [
-          "She bought a Dior lipstick at the duty-free shop.",
-          "The Lady Dior bag is named after Princess Diana."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1946 年 Christian Dior 在巴黎创立，次年推出收腰丰裙的 New Look 系列，震动战后时装界。",
-        "mnemonic": "Dior 读 dee-OR：两个音节、重音在后，结尾 -or 带儿化 /ɔr/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Dior' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈成衣、包袋与美妆时直接用原名，全称 Christian Dior 偏正式。"
-        },
+        "translation": "迪奥",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商场美妆专柜以 Dior 原名行销，Lady Dior 是包款名。",
+          "explanation": "Yes — Americans say dee-OR for the brand, its clothes, and its large makeup and fragrance line.",
           "evidence": [
-            "美国美妆专柜 Dior lipstick",
-            "the Lady Dior bag 是固定说法"
+            "American department-store beauty counters sell 'Dior' lipstick and the 'Sauvage' fragrance.",
+            "'Christian Dior' is used formally; 'Dior' alone is the everyday name.",
+            "Americans pronounce the final r fully: dee-OR."
           ]
         },
+        "terms": [
+          {
+            "term": "Dior",
+            "chinese": "迪奥",
+            "ipa": "/diˈɔr/",
+            "originalMeaning": "A French luxury house founded by Christian Dior, known for feminine couture, the Lady Dior handbag, and cosmetics and fragrances.",
+            "synonyms": [
+              "Christian Dior",
+              "the house of Dior"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She tried on a Dior lipstick at the makeup counter.",
+              "The Dior show in Paris opened fashion week."
+            ],
+            "historicalEvolution": "Christian Dior opened his couture house in Paris in 1946. His first collection in 1947, with cinched waists and full skirts, was named the 'New Look' by the American editor Carmel Snow."
+          },
+          {
+            "term": "Lady Dior",
+            "chinese": "戴妃包",
+            "ipa": "/ˌleɪdi diˈɔr/",
+            "originalMeaning": "Dior's quilted, structured handbag with dangling letter charms, named in honor of Princess Diana.",
+            "synonyms": [
+              "Lady Dior bag"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She carried a small black Lady Dior to the gala.",
+              "The Lady Dior has come in dozens of colors since the nineties."
+            ],
+            "historicalEvolution": "The bag, first called 'Chouchou', was given to Princess Diana in 1995; after she was often photographed with it, Dior renamed it 'Lady Dior' in 1996."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "di ˈɔr",
-          "fastIpa": "diˈɔr",
-          "notes": "两个音节 di-ˈɔr，重音在第二音节；尾音 /ɔr/ 嘴型圆、带 r 色彩。"
+          "slowIpa": "/di.ˈɔr/",
+          "fastIpa": "/ˈdjɔr/",
+          "carefulSpeakerGuide": "Two syllables: dee-OR, stress on the second. The first is a quick 'dee'; the second is 'or' with a curled American r.",
+          "fastSpeechFeatures": [
+            "The two vowels can merge into one syllable with a y glide: /djɔr/.",
+            "The r links into a vowel: 'Dior event' /diˈɔrɪˈvɛnt/."
+          ],
+          "intonationAndChunking": "In 'a diOR BAG', the main fall usually goes on BAG; in 'LAdy diOR', the fall goes on OR.",
+          "keyDifference": "Stress OR and pronounce the final r: dee-OR, not DEE-oh."
         },
-        "usageNotes": "海报标音 [di'or] 方向对，标准美式写 diˈɔr。美妆线在美国商场专柜很常见，说 Dior foundation、Dior lipstick 即可；全称 Christian Dior 多用于正式场合。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Dior",
+              "explanation": "Capitalized, no article for the company ('Dior named a new designer'). As a modifier: 'a Dior dress'. It can stand for its products ('wearing Dior'). Possessive 'Dior's' ('Dior's new collection')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a model in a cinched-waist jacket and full pleated skirt walks a bright Paris runway lined with photographers; wide shot from the end of the runway, crisp stage lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdjɔr/"
       }
     },
     {
       "id": "08",
       "word": "Burberry",
       "chinese": "博柏利",
-      "ipa": "ˈbɝbɚi",
+      "ipa": "/ˈbɝbəri/",
       "image": "vocab/luxury-brands/08.webp",
       "analysis": {
-        "sense": "A British luxury house famous for trench coats and its beige check pattern.",
-        "definition": "The British luxury brand founded by Thomas Burberry, iconic for the gabardine trench coat and the camel, black, and red check pattern.",
-        "examples": [
-          "He wore a Burberry trench coat over his suit.",
-          "The Burberry check scarf is a classic winter gift."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1856 年 Thomas Burberry 在英格兰创立，发明了防水的 gabardine 面料，风衣（trench coat）由此成名。",
-        "mnemonic": "Burberry 读 BER-buh-ree：首音节是重读儿化元音 /ɝ/，像 bird 的元音。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Burberry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈风衣与格纹单品时直接用原名，格纹叫 Burberry check。"
-        },
+        "translation": "博柏利",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；英国品牌，美国专卖店与百货均以 Burberry 原名行销。",
+          "explanation": "Yes — Americans say BUR-bair-ee or BUR-buh-ree for the British brand, best known for its trench coats and camel-black-red check.",
           "evidence": [
-            "美国专柜招牌 Burberry",
-            "a Burberry trench coat 是常见搭配"
+            "'A Burberry trench' and 'the Burberry check' are common references in American fashion talk.",
+            "Americans pronounce both r's; the British say /ˈbɜːbəri/ without them.",
+            "Formerly 'Burberrys' (with an s), the company dropped the s in 1999."
           ]
         },
+        "terms": [
+          {
+            "term": "Burberry",
+            "chinese": "博柏利",
+            "ipa": "/ˈbɝˌbɛri/",
+            "originalMeaning": "A British luxury fashion house known for gabardine trench coats and its signature check pattern of camel, black, red, and white.",
+            "synonyms": [
+              "the house of Burberry"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He's worn the same Burberry trench coat every fall for ten years.",
+              "She wrapped a Burberry scarf around her neck before heading out into the snow."
+            ],
+            "historicalEvolution": "Founded by Thomas Burberry in Basingstoke, England, in 1856. He invented the weatherproof fabric gabardine in 1879, and his trench coats were worn by British officers in World War I."
+          },
+          {
+            "term": "Burberry check",
+            "chinese": "博柏利格纹",
+            "ipa": "/ˈbɝˌbɛri ˈtʃɛk/",
+            "originalMeaning": "Burberry's trademark tartan-like pattern of camel, black, red, and white lines, used on linings, scarves, and bags.",
+            "synonyms": [
+              "Burberry plaid",
+              "Nova check"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The coat looks plain until you see the Burberry check lining.",
+              "A Burberry check scarf is the classic gift for a first winter in a cold city."
+            ],
+            "historicalEvolution": "Introduced as a trench-coat lining in the 1920s and trademarked later; Americans often call it 'Burberry plaid', using the American word for tartan patterns."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɝ bɚ i",
-          "fastIpa": "ˈbɝbɚi",
-          "notes": "三个音节 ˈbɝ-bɚ-i，重音在前；首音节用重读儿化元音 /ɝ/，中间音节是弱读儿化 /bɚ/。"
+          "slowIpa": "/ˈbɝ.bɛr.i/",
+          "fastIpa": "/ˈbɝbəri/",
+          "carefulSpeakerGuide": "Three syllables: BUR-bair-ee, stress on the first. The first syllable is an r-colored 'ur' as in 'fur', not 'boo' or 'bah'. Pronounce both r's.",
+          "fastSpeechFeatures": [
+            "The middle vowel often reduces to schwa: /ˈbɝbəri/.",
+            "The first syllable is a single r-colored vowel /ɝ/, with no separate vowel before the r."
+          ],
+          "intonationAndChunking": "In 'a BURberry TRENCH coat', the fall goes on TRENCH; in 'the BURberry CHECK', it goes on CHECK.",
+          "keyDifference": "Stress BUR and make it a full r-colored 'ur': BUR-bair-ee."
         },
-        "usageNotes": "海报标音字形严重失真（形似 [i'vorberi]），应订正为 ˈbɝbɚi。中文旧译「巴宝莉」现已少用，官方中文名「博柏利」；标志性格纹英文叫 Burberry check。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Burberry",
+              "explanation": "Capitalized, no article for the company ('Burberry is based in London'). As a modifier: 'a Burberry scarf'. It can stand for its products ('dressed in Burberry'). Do not add an s: the old 'Burberrys' name was dropped."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a classic belted beige trench coat with the collar turned up walks across a wet London street in light rain, a black umbrella in hand; medium-wide shot, gray diffused daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɝbəri/"
       }
     },
     {
       "id": "09",
       "word": "Cartier",
       "chinese": "卡地亚",
-      "ipa": "ˈkɑrtiˌeɪ",
+      "ipa": "/ˌkɑrˈtjeɪ/",
       "image": "vocab/luxury-brands/09.webp",
       "analysis": {
-        "sense": "A French luxury jeweler and watchmaker famous for the Love bracelet and Tank watch.",
-        "definition": "The French luxury jewelry and watch house founded by Louis-François Cartier in Paris, known for the Love bracelet, Tank watch, and red jewelry boxes.",
-        "examples": [
-          "He proposed with a Cartier ring.",
-          "The Cartier Love bracelet screws onto your wrist."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1847 年 Louis-François Cartier 在巴黎创立，从珠宝工坊起家，后以 Tank 腕表、Love 手镯等经典设计闻名。",
-        "mnemonic": "Cartier 美式读 CAR-tee-ay：重音在前、结尾 -ier 读 /eɪ/，别按拼写读成『卡蒂尔』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Cartier' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈珠宝与腕表时直接用原名，Love bracelet、Tank 是产品名。"
-        },
+        "translation": "卡地亚",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国珠宝专柜与官网以 Cartier 原名行销。",
+          "explanation": "Yes — Americans say car-tee-AY for the French jeweler and watchmaker, known for the Love bracelet and the Tank watch.",
           "evidence": [
-            "美国专柜招牌 Cartier",
-            "the Cartier Love bracelet 是固定说法"
+            "American shoppers and media refer to 'a Cartier Love bracelet' and 'a Cartier Tank'.",
+            "Americans keep the French stress on the last syllable but pronounce the r in 'car'.",
+            "A common error is 'CAR-teer' or 'car-TEER'."
           ]
         },
+        "terms": [
+          {
+            "term": "Cartier",
+            "chinese": "卡地亚",
+            "ipa": "/ˌkɑrtiˈeɪ/",
+            "originalMeaning": "A French luxury jewelry and watch house known for the Love bracelet, the Tank watch, and its red leather boxes.",
+            "synonyms": [
+              "the house of Cartier"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He proposed with a ring from Cartier.",
+              "Her Cartier watch was a gift from her father when she graduated."
+            ],
+            "historicalEvolution": "Founded by Louis-François Cartier in Paris in 1847. His grandsons made it international; the Tank watch appeared in 1917, and the Love bracelet, which screws shut, in 1969."
+          },
+          {
+            "term": "Cartier Love bracelet",
+            "chinese": "卡地亚Love手镯",
+            "ipa": "/ˌkɑrtiˈeɪ ˈlʌv ˌbreɪslət/",
+            "originalMeaning": "A flat oval gold bracelet with screw motifs that fastens with a tiny screwdriver, worn as a symbol of commitment.",
+            "synonyms": [
+              "Love bracelet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She hasn't taken off her Cartier Love bracelet since her anniversary.",
+              "A Cartier Love bracelet costs more than my car."
+            ],
+            "historicalEvolution": "Designed by Aldo Cipullo in New York in 1969; early advertising stressed that the wearer could not remove it alone, which made it a symbol of devotion."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑr ti ˌeɪ",
-          "fastIpa": "ˈkɑrtiˌeɪ",
-          "notes": "三个音节 ˈkɑr-ti-ˌeɪ，主重音在前、次重音在尾；结尾不读 /r/，是 /eɪ/ 的滑音。"
+          "slowIpa": "/ˌkɑr.ti.ˈeɪ/",
+          "fastIpa": "/ˌkɑrˈtjeɪ/",
+          "carefulSpeakerGuide": "Three syllables: car-tee-AY, main stress on the last. 'Car' has an American r. The last syllable is 'ay'; the final r in the spelling is silent.",
+          "fastSpeechFeatures": [
+            "The middle 'ee' becomes a y glide, giving two syllables: /kɑrˈtjeɪ/.",
+            "The t after r may sound close to a d in quick speech: /kɑrˈdjeɪ/."
+          ],
+          "intonationAndChunking": "In 'a cartiER WATCH', the main fall usually moves to WATCH, with a peak on the AY of Cartier.",
+          "keyDifference": "End with 'ay', not 'er' or 'eer': car-tee-AY."
         },
-        "usageNotes": "⚠️ 海报中文印作「纪地亚」，标准中文名是「卡地亚」，已订正；海报标音 [k'ɪar'tjei] 失真，标准美式写 ˈkɑrtiˌeɪ。Love bracelet 是它最出圈的单品，美国专柜与官网均用 Cartier 原名。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Cartier",
+              "explanation": "Capitalized, no article for the company ('Cartier made the ring'). As a modifier: 'a Cartier watch'. 'From Cartier' means bought at its store. It can stand for a piece ('She's wearing Cartier')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man opens a small red leather jewelry box to show a diamond ring to a surprised woman at a candlelit restaurant table; close-medium shot, warm candlelight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌkɑrˈtjeɪ/"
       }
     },
     {
       "id": "10",
       "word": "Rolex",
       "chinese": "劳力士",
-      "ipa": "ˈroʊlɛks",
+      "ipa": "/ˈroʊlɛks/",
       "image": "vocab/luxury-brands/10.webp",
       "analysis": {
-        "sense": "A Swiss luxury watchmaker famous for durable, status-symbol wristwatches.",
-        "definition": "The Swiss luxury watch brand founded by Hans Wilsdorf, known for models like the Submariner, Daytona, and Datejust, and for holding value on the resale market.",
-        "examples": [
-          "He finally bought the Rolex he had wanted for years.",
-          "A steel Rolex Daytona can sell above retail."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1905 年 Hans Wilsdorf 在伦敦创立（后迁往日内瓦），以精准耐用的腕表立足，表冠标志是其招牌。",
-        "mnemonic": "Rolex 读 ROH-leks：重音在前，首音节是双元音 /oʊ/，结尾 -ex 读 /ɛks/ 清脆收尾。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Rolex' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈腕表时直接用原名，也可单独说 a Rolex 指一块表。"
-        },
+        "translation": "劳力士",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；瑞士品牌，美国授权表行以 Rolex 原名行销，Submariner、Daytona 是表款名。",
+          "explanation": "Yes — Americans say ROH-lex for the Swiss watchmaker, and 'a Rolex' commonly means one of its watches.",
           "evidence": [
-            "美国表行招牌 Rolex",
-            "a Rolex watch 是常见搭配"
+            "'He wears a Rolex' and 'a fake Rolex' are everyday American phrases.",
+            "The plural 'Rolexes' is used for several watches.",
+            "Models like the Submariner and Daytona are familiar to American watch buyers."
           ]
         },
+        "terms": [
+          {
+            "term": "Rolex",
+            "chinese": "劳力士",
+            "ipa": "/ˈroʊlɛks/",
+            "originalMeaning": "A Swiss luxury watchmaker, or one of its watches, known as a status symbol for durability and resale value.",
+            "synonyms": [
+              "Rolex watch"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My uncle bought himself a Rolex when he retired.",
+              "Be careful buying a Rolex online; there are a lot of fakes."
+            ],
+            "historicalEvolution": "Founded in London in 1905 by Hans Wilsdorf and Alfred Davis; the name 'Rolex', trademarked in 1908, was chosen because it was short and easy to say in many languages, and its exact origin is uncertain. The company moved to Geneva in 1919."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈroʊ lɛks",
-          "fastIpa": "ˈroʊlɛks",
-          "notes": "两个音节 ˈroʊ-lɛks，重音在前；o 读 /oʊ/ 不是短 /ɑ/。"
+          "slowIpa": "/ˈroʊ.lɛks/",
+          "fastIpa": "/ˈroʊlɛks/",
+          "carefulSpeakerGuide": "Two syllables: ROH-lex, stress on the first. Start with an American r, lips slightly rounded, and the gliding 'oh'. End with the full cluster ks; do not drop the s.",
+          "fastSpeechFeatures": [
+            "The x is /ks/, and in the plural 'Rolexes' a vowel is added: /ˈroʊlɛksɪz/.",
+            "The l is light at the start of the second syllable."
+          ],
+          "intonationAndChunking": "In 'a ROlex', the stress stays on RO; in 'a FAKE ROlex', both words are stressed, with the fall on RO.",
+          "keyDifference": "Separate r and l clearly: ROH-lex, not 'loh-rex'."
         },
-        "usageNotes": "海报标音 ['raoleks] 首元音误标，应订正为 ˈroʊlɛks。日常说 a Rolex watch 或直接 a Rolex；Submariner、Daytona 是具体表款名。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also a countable noun for a watch",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Rolex",
+              "explanation": "Capitalized, no article for the company ('Rolex raised prices'). Often countable for a watch: 'a Rolex', 'two Rolexes'. As a modifier: 'a Rolex watch', though 'a Rolex' alone is more common."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a man's wrist wearing a stainless-steel watch with a black dial and rotating bezel as he rests his hand on a sailboat's wooden rail; shallow depth of field, bright sunlight on the water. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈroʊlɛks/"
       }
     },
     {
       "id": "11",
       "word": "Tiffany & Co",
       "chinese": "蒂芙尼",
-      "ipa": "ˈtɪfəni ənd ˌkoʊ",
+      "ipa": "/ˈtɪfəniənˈkoʊ/",
       "image": "vocab/luxury-brands/11.webp",
       "analysis": {
-        "sense": "An American luxury jeweler famous for diamond engagement rings and robin's-egg blue boxes.",
-        "definition": "The American luxury jewelry house founded by Charles Lewis Tiffany in New York, iconic for diamond engagement rings, the Tiffany setting, and its signature blue box.",
-        "examples": [
-          "He bought the engagement ring at Tiffany & Co.",
-          "The little blue box from Tiffany & Co. gave it away."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1837 年 Charles Lewis Tiffany 在纽约创立，以钻石订婚戒指与标志性的知更鸟蛋蓝礼盒闻名。",
-        "mnemonic": "Tiffany & Co 读 TIFF-uh-nee and KOH：& 读 and，Co 是 company 的缩写但读 /koʊ/，不读全称。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Tiffany & Co' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈钻戒与珠宝时用全称，口语常简称 Tiffany。"
-        },
+        "translation": "蒂芙尼",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美国本土品牌；美国门店与官网用 Tiffany & Co 全称，标志性蓝色叫 Tiffany blue。",
+          "status": "american",
+          "explanation": "Yes — it is an American brand; Americans usually call it 'Tiffany's' or 'Tiffany' in speech and reserve 'Tiffany & Co.' for formal writing.",
           "evidence": [
-            "美国门店招牌 Tiffany & Co",
-            "Tiffany blue 是固定说法"
+            "Americans say 'a ring from Tiffany's' or 'the little blue box from Tiffany', far more often than 'Tiffany and Company'.",
+            "When the full name is read aloud, the ampersand is 'and': 'Tiffany and Co.' or 'Tiffany and Company'.",
+            "The flagship store on Fifth Avenue in New York is a landmark, made famous by 'Breakfast at Tiffany's'."
           ]
         },
+        "terms": [
+          {
+            "term": "Tiffany & Co",
+            "chinese": "蒂芙尼",
+            "ipa": "/ˈtɪfəni ən ˈkoʊ/",
+            "originalMeaning": "An American luxury jeweler based in New York, known for diamond engagement rings and robin's-egg blue boxes; commonly called 'Tiffany's'.",
+            "synonyms": [
+              "Tiffany's",
+              "Tiffany",
+              "Tiffany and Company"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He bought her a silver necklace from Tiffany & Co for their first anniversary.",
+              "Tiffany & Co is known for its six-prong engagement ring setting."
+            ],
+            "historicalEvolution": "Founded in New York in 1837 by Charles Lewis Tiffany and John B. Young as a stationery and fancy-goods store; it took the name Tiffany & Co. in 1853. LVMH bought the company in 2021."
+          },
+          {
+            "term": "Tiffany blue",
+            "chinese": "蒂芙尼蓝",
+            "ipa": "/ˈtɪfəni ˈblu/",
+            "originalMeaning": "The light robin's-egg blue of Tiffany's boxes and bags; also used as a general color name.",
+            "synonyms": [
+              "robin's-egg blue",
+              "turquoise"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bridesmaids wore Tiffany blue dresses.",
+              "Her eyes lit up when she saw the little Tiffany blue box."
+            ],
+            "historicalEvolution": "Chosen by Charles Lewis Tiffany for the company's catalog cover in 1845 and later trademarked; the color is so closely tied to the brand that it is protected as a custom shade."
+          },
+          {
+            "term": "Breakfast at Tiffany's",
+            "chinese": "蒂凡尼的早餐",
+            "ipa": "/ˈbrɛkfəst æt ˈtɪfəniz/",
+            "originalMeaning": "Truman Capote's 1958 novella and the 1961 film starring Audrey Hepburn, which opens with her character eating a pastry outside the Tiffany store.",
+            "synonyms": [
+              "the Audrey Hepburn film"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She did her hair like Audrey Hepburn in Breakfast at Tiffany's.",
+              "We stood outside the Fifth Avenue store and re-created the opening of Breakfast at Tiffany's."
+            ],
+            "historicalEvolution": "The film's opening scene made the Tiffany store a symbol of glamour and longing; the title, with its possessive 'Tiffany's', reinforced the everyday short name."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɪ fə ni ənd ˌkoʊ",
-          "fastIpa": "ˈtɪfəni ənd ˌkoʊ",
-          "notes": "Tiffany 三音节 ˈtɪ-fə-ni 主重音在前；& 弱读 /ənd/，Co 带次重音读 ˌkoʊ。"
+          "slowIpa": "/ˈtɪf.ə.ni ənd ˈkoʊ/",
+          "fastIpa": "/ˈtɪfəniənˈkoʊ/",
+          "carefulSpeakerGuide": "TIFF-uh-nee and CO: 'Tiffany' has three syllables with stress on the first; the middle is a weak schwa. The ampersand is read 'and', reduced to 'n'. 'Co' is said 'koh', or in full as 'Company'.",
+          "fastSpeechFeatures": [
+            "'And' reduces to /ən/ and links to Tiffany: 'Tiffany-n-Co'.",
+            "The middle vowel of 'Tiffany' is a quick schwa: /ˈtɪfəni/."
+          ],
+          "intonationAndChunking": "Spoken as one unit: 'TIFfany and CO', with the final fall on CO. In everyday speech: 'a ring from TIFfany's'.",
+          "keyDifference": "Stress TIF and reduce the rest; read '&' as a quick 'n'."
         },
-        "usageNotes": "海报标音 ['tifani ænd koo] 把 and 与 Co 都标偏，应订正为 ˈtɪfəni ənd ˌkoʊ。口语常简称 Tiffany；标志性蓝色叫 Tiffany blue。"
+        "grammar": {
+          "structure": "Proper noun (company name with ampersand)",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Tiffany & Co",
+              "explanation": "A company name, capitalized, with no article. 'Co' abbreviates 'Company' and is often written 'Co.' with a period. In speech Americans use the possessive store name 'Tiffany's' ('I bought it at Tiffany's'), just as they say 'Macy's'. As a modifier, 'Tiffany' alone is usual: 'a Tiffany ring'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a black dress and sunglasses holds a coffee and pastry while gazing into an elegant jewelry store window on a quiet New York avenue at dawn; medium shot from the side, soft early-morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɪfəniənˈkoʊ/"
       }
     },
     {
       "id": "12",
       "word": "Fendi",
       "chinese": "芬迪",
-      "ipa": "ˈfɛndi",
+      "ipa": "/ˈfɛndi/",
       "image": "vocab/luxury-brands/12.webp",
       "analysis": {
-        "sense": "An Italian luxury house known for fur, the Baguette bag, and the double-F logo.",
-        "definition": "The Italian luxury brand founded by Adele and Edoardo Fendi in Rome, famous for fur craftsmanship, the Baguette bag, and its double-F logo.",
-        "examples": [
-          "The Fendi Baguette bag became famous on TV in the nineties.",
-          "She wore a Fendi coat with the double-F logo."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1925 年 Fendi 夫妇在罗马创立，起家做皮草与皮具；Baguette 法棍包是其最有名的单品之一。",
-        "mnemonic": "Fendi 读 FEN-dee：重音在前、结尾 i 读 /i/，和 Gucci 一样尾音不吞。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Fendi' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈皮草、皮具与 Baguette 包时直接用原名。"
-        },
+        "translation": "芬迪",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专卖店与百货专柜以 Fendi 原名行销，双 F 是其标志。",
+          "explanation": "Yes — Americans say FEN-dee for the Roman fashion house, best known in the US for the Baguette bag.",
           "evidence": [
-            "美国专柜招牌 Fendi",
-            "the Fendi Baguette bag 是固定说法"
+            "'Sex and the City' made 'the Fendi Baguette' famous with American audiences around 2000.",
+            "American fashion media also refer to its double-F logo, often called the 'FF' or 'Zucca' print.",
+            "The pronunciation is straightforward and fully anglicized."
           ]
         },
+        "terms": [
+          {
+            "term": "Fendi",
+            "chinese": "芬迪",
+            "ipa": "/ˈfɛndi/",
+            "originalMeaning": "An Italian luxury house from Rome known for fur and leather goods, the Baguette handbag, and its double-F logo.",
+            "synonyms": [
+              "the house of Fendi"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She found a vintage Fendi bag at a thrift store for forty dollars.",
+              "The Fendi show was the highlight of Milan Fashion Week."
+            ],
+            "historicalEvolution": "Founded in Rome in 1925 by Adele and Edoardo Fendi as a fur and leather shop; their five daughters expanded it, and Karl Lagerfeld, who joined in 1965, designed the double-F logo."
+          },
+          {
+            "term": "Fendi Baguette",
+            "chinese": "芬迪法棍包",
+            "ipa": "/ˈfɛndi bæˈɡɛt/",
+            "originalMeaning": "Fendi's small, short-strapped shoulder bag, carried tucked under the arm like a loaf of French bread.",
+            "synonyms": [
+              "Baguette bag",
+              "Baguette"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The Fendi Baguette is back in style, so I'm glad I kept mine.",
+              "She tucked a sequined Fendi Baguette under her arm and left for the party."
+            ],
+            "historicalEvolution": "Designed by Silvia Venturini Fendi in 1997 and named for the way it is carried; its appearance on 'Sex and the City' made it one of the first 'It bags'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɛn di",
-          "fastIpa": "ˈfɛndi",
-          "notes": "两个音节 ˈfɛn-di，重音在前；元音 /ɛ/ 嘴型半开，别读成 /æ/。"
+          "slowIpa": "/ˈfɛn.di/",
+          "fastIpa": "/ˈfɛndi/",
+          "carefulSpeakerGuide": "Two syllables: FEN-dee, stress on the first. Start with f (teeth on lip), not h. The first vowel is the short 'e' of 'bed'.",
+          "fastSpeechFeatures": [
+            "The n and d form one smooth cluster with no vowel between them.",
+            "In 'Fendi Baguette', stress shifts to the second word's last syllable: /ˈfɛndi bæˈɡɛt/."
+          ],
+          "intonationAndChunking": "In 'a FENdi baGUETTE', the final fall goes on GUETTE.",
+          "keyDifference": "Use a clear f and short 'e': FEN-dee, not 'FAN-dee' or 'HEN-dee'."
         },
-        "usageNotes": "海报标音 ['fendi] 基本正确，标准 IPA 写 ˈfɛndi。双 F 标志英文可说 double-F logo；Baguette bag 直译『法棍包』。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Fendi",
+              "explanation": "Capitalized, no article for the company ('Fendi is part of LVMH'). As a modifier: 'a Fendi bag'. It can stand for its products ('She was wearing Fendi')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a stylish woman walks along a sunlit Rome street with a small rectangular shoulder bag tucked under her arm, ancient stone buildings behind her; medium shot, warm late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɛndi/"
       }
     },
     {
       "id": "13",
       "word": "Balenciaga",
       "chinese": "巴黎世家",
-      "ipa": "bəˌlɛnsiˈɑɡə",
+      "ipa": "/bəˌlɛnsiˈɑɡə/",
       "image": "vocab/luxury-brands/13.webp",
       "analysis": {
-        "sense": "A Spanish luxury house known for sculptural tailoring and chunky sneakers.",
-        "definition": "The luxury brand founded by Cristóbal Balenciaga in Spain and later based in Paris, now known for oversized silhouettes, chunky sneakers, and logo streetwear.",
-        "examples": [
-          "Those chunky Balenciaga sneakers were everywhere last year.",
-          "She wore an oversized Balenciaga hoodie."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "20 世纪初由 Cristóbal Balenciaga 在西班牙创立，后迁往巴黎；以雕塑般的剪裁著称，近年以街头风单品出圈。",
-        "mnemonic": "Balenciaga 读 buh-len-see-AH-guh：五音节、重音在倒数第二的 AH，-ci- 读 /si/ 不是 /tʃi/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Balenciaga' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈成衣与运动鞋时直接用原名，街头风单品语境常见。"
-        },
+        "translation": "巴黎世家",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专卖店与潮流买手店以 Balenciaga 原名行销。",
+          "explanation": "Yes — Americans say buh-len-see-AH-guh for the brand, best known today for oversized streetwear and chunky sneakers.",
           "evidence": [
-            "美国门店招牌 Balenciaga",
-            "Balenciaga sneakers 是常见搭配"
+            "American shoppers talk about 'Balenciaga sneakers' and 'Balenciaga hoodies'.",
+            "The Spanish 'th' sound for c (Castilian) is not used; Americans say 's'.",
+            "The name is long, but Americans do not usually abbreviate it."
           ]
         },
+        "terms": [
+          {
+            "term": "Balenciaga",
+            "chinese": "巴黎世家",
+            "ipa": "/bəˌlɛnsiˈɑɡə/",
+            "originalMeaning": "A luxury fashion house founded by the Spanish designer Cristóbal Balenciaga and based in Paris, known historically for sculptural couture and today for oversized streetwear and chunky sneakers.",
+            "synonyms": [
+              "the house of Balenciaga"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Those Balenciaga sneakers cost more than my rent.",
+              "The museum had a whole exhibit on Balenciaga's sculptural gowns from the 1950s."
+            ],
+            "historicalEvolution": "Cristóbal Balenciaga opened his first house in San Sebastián, Spain, in 1917 and moved to Paris in 1937, where he became famous for his architectural shapes. He closed the house in 1968; it was revived in the 1980s and is now owned by Kering."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bə ˌlɛn si ˈɑ ɡə",
-          "fastIpa": "bəˌlɛnsiˈɑɡə",
-          "notes": "五个音节 bə-ˌlɛn-si-ˈɑ-ɡə，主重音在第四音节；首音节弱读，别逐字母拼读。"
+          "slowIpa": "/bə.ˌlɛn.si.ˈɑ.ɡə/",
+          "fastIpa": "/bəˌlɛnsiˈɑɡə/",
+          "carefulSpeakerGuide": "Five syllables: buh-LEN-see-AH-guh, main stress on AH, secondary on LEN. The c is 's'. The g is hard, as in 'go'. The first and last syllables are weak schwas.",
+          "fastSpeechFeatures": [
+            "The 'see-AH' sequence glides together: /siˈjɑ/.",
+            "The first syllable is a very quick schwa: /bə/."
+          ],
+          "intonationAndChunking": "In 'balenciAga SNEAKers', the peak is on AH and the final fall on SNEAK.",
+          "keyDifference": "Put the main stress on AH, not on LEN: buh-len-see-AH-guh."
         },
-        "usageNotes": "海报标音字形失真（带变音符号，形似 [bē lensi'ɑ:ga]），应订正为 bəˌlɛnsiˈɑɡə。中文名「巴黎世家」是通行旧称；品牌源于西班牙、后来在巴黎发展，记的时候把中文名和英文名直接对应即可。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Balenciaga",
+              "explanation": "Capitalized, no article for the company ('Balenciaga released a new sneaker'). As a modifier: 'Balenciaga sneakers'. Possessive 'Balenciaga's' can refer to the designer or the house."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in an oversized black hoodie and bulky, thick-soled gray sneakers waits on a city crosswalk, shot low from the curb to emphasize the sneakers; overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bəˌlɛnsiˈɑɡə/"
       }
     },
     {
       "id": "14",
       "word": "Yves Saint Laurent",
       "chinese": "伊夫·圣罗兰",
-      "ipa": "ˌiv sɑn lɔˈrɑn",
+      "ipa": "/ˌivsænlɔˈrɑn/",
       "image": "vocab/luxury-brands/14.webp",
       "analysis": {
-        "sense": "A French luxury house known for tuxedo suits for women and the YSL monogram.",
-        "definition": "The French luxury brand founded by Yves Saint Laurent and Pierre Bergé in Paris, iconic for Le Smoking tuxedo suit, the interlocking YSL logo, and beauty products.",
-        "examples": [
-          "She wore a Yves Saint Laurent blazer to the gala.",
-          "Yves Saint Laurent lipstick is a duty-free favorite."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1961 年 Yves Saint Laurent 与 Pierre Bergé 在巴黎创立；女性吸烟装（Le Smoking）是其标志性设计。",
-        "mnemonic": "Yves Saint Laurent 偏法式读 eev sahn law-RAHN：Yves 读 /iv/、Saint 不读英文 saint、重音在最后。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Yves Saint Laurent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈成衣与美妆时用全称，口语常简称 YSL。"
-        },
+        "translation": "伊夫·圣罗兰",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专柜与美妆柜台以 Yves Saint Laurent 或 YSL 行销。",
+          "explanation": "Yes — Americans know the house as 'Yves Saint Laurent' or simply 'YSL'; its fashion line has been branded 'Saint Laurent' since 2012, while the makeup is still 'YSL Beauty'.",
           "evidence": [
-            "美国美妆柜台 YSL lipstick",
-            "a Yves Saint Laurent blazer 是常见搭配"
+            "In American speech 'YSL' is the most common name, especially for bags and lipstick.",
+            "Americans approximate the French: EEV san lor-AHN, without the nasal vowels.",
+            "Fashion media say 'Saint Laurent' for current runway collections."
           ]
         },
+        "terms": [
+          {
+            "term": "Yves Saint Laurent",
+            "chinese": "伊夫·圣罗兰",
+            "ipa": "/ˌiv ˌsæn lɔˈrɑn/",
+            "originalMeaning": "A French luxury fashion house known for bringing the tuxedo to women's fashion, its interlocking YSL logo, and its beauty line.",
+            "synonyms": [
+              "YSL",
+              "Saint Laurent"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She wore a black Yves Saint Laurent tuxedo jacket instead of a dress.",
+              "The Yves Saint Laurent museum in Marrakech is worth a visit."
+            ],
+            "historicalEvolution": "Founded in Paris in 1961 by designer Yves Saint Laurent and his partner Pierre Bergé. His 'Le Smoking' tuxedo for women (1966) and early ready-to-wear boutiques changed fashion; the house is now owned by Kering."
+          },
+          {
+            "term": "YSL",
+            "chinese": "圣罗兰的缩写",
+            "ipa": "/ˌwaɪ ˌɛs ˈɛl/",
+            "originalMeaning": "The common abbreviation for Yves Saint Laurent, taken from its interlocking logo; standard in casual American speech.",
+            "synonyms": [
+              "Yves Saint Laurent",
+              "Saint Laurent"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She got a YSL lipstick for her birthday.",
+              "That YSL clutch is on sale this weekend."
+            ],
+            "historicalEvolution": "The YSL logo was designed by Cassandre in 1961; the initials became the everyday name in English, especially for accessories and cosmetics."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌiv sɑn lɔ ˈrɑn",
-          "fastIpa": "ˌiv sɑn lɔˈrɑn",
-          "notes": "三个词 ˌiv sɑn lɔ-ˈrɑn，重音在末音节；Yves 的 s 不发音，Laurent 结尾 t 不发音、元音带鼻化感。"
+          "slowIpa": "/ˌiv ˌsæn lɔ.ˈrɑn/",
+          "fastIpa": "/ˌivsænlɔˈrɑn/",
+          "carefulSpeakerGuide": "EEV san lor-AHN, main stress on AHN. 'Yves' is one syllable, 'eev', with a voiced v. 'Saint' is 'san', not 'saint'. The final t in 'Laurent' is silent.",
+          "fastSpeechFeatures": [
+            "The words run together: 'eev-san-lor-AHN'.",
+            "Many Americans say 'Saint' as /sæ̃/ with a slight nasal vowel, imitating French."
+          ],
+          "intonationAndChunking": "Said as one unit with the fall on AHN: 'yves saint laurENT'. For 'YSL', stress the last letter: 'why-ess-ELL'.",
+          "keyDifference": "Do not pronounce it like English 'saint' or sound the final t: EEV san lor-AHN."
         },
-        "usageNotes": "⚠️ 海报词头错拼为 “Yyes Saint Yaurent”（Yves 与 Laurent 的首字母被印成 Y），正确拼写是 Yves Saint Laurent，已订正；海报标音 [i v sẽ aloròn] 亦为失真字形。口语常简称 YSL（读三个字母）。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Yves Saint Laurent",
+              "explanation": "Capitalized, no article for the company. It names both the designer and the house, so context decides ('Yves Saint Laurent died in 2008' vs. 'Yves Saint Laurent launched a perfume'). As a modifier: 'a Yves Saint Laurent bag'; 'a YSL bag' is more common in speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a confident woman in a black tuxedo-style suit with satin lapels and a white shirt stands in a dimly lit Paris bar, one hand in her pocket; medium shot, moody warm lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌivsænlɔˈrɑn/"
       }
     },
     {
       "id": "15",
       "word": "Givenchy",
       "chinese": "纪梵希",
-      "ipa": "ʒɪˈvɑnʃi",
+      "ipa": "/ʒɪˈvɑnʃi/",
       "image": "vocab/luxury-brands/15.webp",
       "analysis": {
-        "sense": "A French luxury house known for elegant couture and the little black dress in Breakfast at Tiffany's.",
-        "definition": "The French luxury brand founded by Hubert de Givenchy in Paris, famous for refined couture, the dress Audrey Hepburn wore in Breakfast at Tiffany's, and fragrances.",
-        "examples": [
-          "Audrey Hepburn's black dress was designed by Givenchy.",
-          "She picked a Givenchy perfume at the counter."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1952 年 Hubert de Givenchy 在巴黎创立，以优雅简洁的高级定制闻名，与奥黛丽·赫本的合作成为影史经典。",
-        "mnemonic": "Givenchy 美式读 zhi-VAHN-shee：首音 /ʒ/ 像 measure 的 s，重音在中间，结尾 -chy 读 /ʃi/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Givenchy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈高级定制与香水时直接用原名。"
-        },
+        "translation": "纪梵希",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国百货香水柜台与专卖店以 Givenchy 原名行销。",
+          "explanation": "Yes — Americans say zhee-VON-shee for the French house, often linked with Audrey Hepburn and 'Breakfast at Tiffany's'.",
           "evidence": [
-            "美国香水柜台 Givenchy perfume",
-            "a Givenchy dress 是常见搭配"
+            "American fashion media and beauty counters say 'Givenchy', approximating the French.",
+            "Americans start with the 'zh' of 'measure', not 'j' or 'g'.",
+            "A common mispronunciation is 'giv-EN-chee'."
           ]
         },
+        "terms": [
+          {
+            "term": "Givenchy",
+            "chinese": "纪梵希",
+            "ipa": "/ʒiˈvɑnʃi/",
+            "originalMeaning": "A French luxury fashion house known for elegant couture, the black dress Audrey Hepburn wore in 'Breakfast at Tiffany's', and fragrances and makeup.",
+            "synonyms": [
+              "the house of Givenchy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She wore a simple black Givenchy dress to the premiere.",
+              "I picked up a Givenchy lipstick at the airport duty-free shop."
+            ],
+            "historicalEvolution": "Founded in Paris in 1952 by Hubert de Givenchy. His long friendship with Audrey Hepburn, whom he dressed for films including 'Sabrina' and 'Breakfast at Tiffany's', made the name famous in America; the house is now owned by LVMH."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʒɪ ˈvɑn ʃi",
-          "fastIpa": "ʒɪˈvɑnʃi",
-          "notes": "三个音节 ʒɪ-ˈvɑn-ʃi，重音在第二音节；首音是浊擦音 /ʒ/，别读成 /ɡ/ 或 /dʒ/ 开头。"
+          "slowIpa": "/ʒi.ˈvɑn.ʃi/",
+          "fastIpa": "/ʒɪˈvɑnʃi/",
+          "carefulSpeakerGuide": "Three syllables: zhee-VAHN-shee, stress on the middle. Begin with 'zh' as in 'measure'. The middle has an American 'ah' plus n, approximating the French nasal vowel. 'Ch' is 'sh'.",
+          "fastSpeechFeatures": [
+            "The first vowel shortens: /ʒɪ/.",
+            "The n and sh run together with no vowel between them: /ˈvɑnʃi/."
+          ],
+          "intonationAndChunking": "In 'a giVENchy DRESS', the peak is on VEN and the final fall on DRESS.",
+          "keyDifference": "Start with 'zh' and say 'ch' as 'sh': zhee-VAHN-shee, not giv-EN-chee."
         },
-        "usageNotes": "⚠️ 海报中文印作「博柏希」（与 Burberry 的「博柏利」混排），标准中文名是「纪梵希」，已订正；海报标音 [ʒi'voʒi] 中段失真，标准美式写 ʒɪˈvɑnʃi。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Givenchy",
+              "explanation": "Capitalized, no article for the company ('Givenchy named a new creative director'). As a modifier: 'a Givenchy dress'. It can stand for its products ('wearing Givenchy')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elegant woman in a sleeveless black column dress, pearl necklace, and long black gloves stands on a city sidewalk at dawn holding a paper coffee cup; medium shot, soft early-morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʒɪˈvɑnʃi/"
       }
     },
     {
       "id": "16",
       "word": "Valentino",
       "chinese": "华伦天奴",
-      "ipa": "ˌvælənˈtinoʊ",
+      "ipa": "/ˌvælənˈtinoʊ/",
       "image": "vocab/luxury-brands/16.webp",
       "analysis": {
-        "sense": "An Italian luxury house known for red gowns and romantic, feminine designs.",
-        "definition": "The Italian luxury brand founded by Valentino Garavani in Rome, famous for its signature Valentino red gowns, Rockstud shoes, and romantic couture.",
-        "examples": [
-          "She wore a red Valentino gown on the red carpet.",
-          "Valentino Rockstud heels are easy to spot."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1960 年 Valentino Garavani 在罗马创立，以标志性的『Valentino 红』礼服与浪漫女装闻名。",
-        "mnemonic": "Valentino 读 val-en-TEE-noh：重音在 -ti-，结尾 o 读双元音 /oʊ/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Valentino' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈礼服与 Rockstud 鞋履时直接用原名。"
-        },
+        "translation": "华伦天奴",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专卖店与百货专柜以 Valentino 原名行销，Valentino red 是标志色。",
+          "explanation": "Yes — Americans say val-en-TEE-noh for the Roman fashion house, famous for its red gowns and studded shoes.",
           "evidence": [
-            "美国专柜招牌 Valentino",
-            "a red Valentino gown 是常见搭配"
+            "Red-carpet coverage in the US regularly mentions 'a Valentino gown'.",
+            "'Valentino red' is a known fashion color term.",
+            "Americans also know 'Rockstud' heels as a Valentino signature."
           ]
         },
+        "terms": [
+          {
+            "term": "Valentino",
+            "chinese": "华伦天奴",
+            "ipa": "/ˌvælənˈtinoʊ/",
+            "originalMeaning": "An Italian luxury fashion house from Rome known for romantic couture gowns, a signature shade of red, and studded Rockstud shoes.",
+            "synonyms": [
+              "Valentino Garavani",
+              "the house of Valentino"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She walked the red carpet in a strapless Valentino gown.",
+              "My sister finally bought the Valentino heels she'd wanted for years."
+            ],
+            "historicalEvolution": "Founded in Rome in 1960 by designer Valentino Garavani and his business partner Giancarlo Giammetti. Jacqueline Kennedy's patronage in the 1960s made the name famous in America."
+          },
+          {
+            "term": "Valentino red",
+            "chinese": "华伦天奴红",
+            "ipa": "/ˌvælənˈtinoʊ ˈrɛd/",
+            "originalMeaning": "The bright, slightly orange-tinged red that became the house's signature color.",
+            "synonyms": [
+              "Valentino Rosso",
+              "signature red"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The finale dress was, of course, Valentino red.",
+              "She painted her nails Valentino red to match her dress."
+            ],
+            "historicalEvolution": "Valentino said he was inspired by red costumes at the opera in Barcelona as a student; red dresses appeared in his first collections and became his trademark."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌvæ lən ˈti noʊ",
-          "fastIpa": "ˌvælənˈtinoʊ",
-          "notes": "四个音节 ˌvæ-lən-ˈti-noʊ，主重音在第三音节；第二音节弱读 /lən/。"
+          "slowIpa": "/ˌvæl.ən.ˈti.noʊ/",
+          "fastIpa": "/ˌvælənˈtinoʊ/",
+          "carefulSpeakerGuide": "Four syllables: val-un-TEE-noh, main stress on TEE. Start with a true v. The second syllable is a weak schwa. End with the gliding 'oh'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to schwa or syllabic n: /ˌvæln̩ˈtinoʊ/.",
+            "The t before the stressed vowel is aspirated, not flapped: /ˈtʰi/."
+          ],
+          "intonationAndChunking": "In 'a valenTIno GOWN', the peak is on TI and the final fall on GOWN.",
+          "keyDifference": "Stress TEE and use a real v at the start: val-un-TEE-noh."
         },
-        "usageNotes": "海报标音字形失真（形似 [,velian'tirnoo]），应订正为 ˌvælənˈtinoʊ。中文名「华伦天奴」为通行译名；Rockstud 铆钉鞋是其标志性单品。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Valentino",
+              "explanation": "Capitalized, no article for the company ('Valentino showed in Paris'). As a modifier: 'a Valentino gown'. It can stand for the designer or the house, and for its products ('dressed in Valentino')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an actress in a flowing bright red silk gown poses on a red carpet as photographers' flashes go off behind a rope line; medium-wide shot, evening event lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌvælənˈtinoʊ/"
       }
     },
     {
       "id": "17",
       "word": "Bottega Veneta",
       "chinese": "葆蝶家",
-      "ipa": "boʊˌtɛɡə vəˈnɛtə",
+      "ipa": "/boʊˈteɪɡə vəˈnɛɾə/",
       "image": "vocab/luxury-brands/17.webp",
       "analysis": {
-        "sense": "An Italian luxury house known for woven intrecciato leather bags without visible logos.",
-        "definition": "The Italian luxury brand founded in Vicenza, famous for its intrecciato woven leather, understated logo-free bags, and chunky woven sandals.",
-        "examples": [
-          "Her Bottega Veneta bag has no visible logo.",
-          "The woven leather is Bottega Veneta's signature."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1966 年在意大利维琴察创立，以 intrecciato 编织皮革工艺立足，主打无明显标志的低调设计。",
-        "mnemonic": "Bottega Veneta 读 boh-TEG-uh vuh-NET-uh：主重音在 Veneta 的 NET，Bottega 的 TEG 是次重音，结尾 a 都弱读 /ə/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Bottega Veneta' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈编织皮具时直接用英文原名，中文旧译葆蝶家少用。"
-        },
+        "translation": "葆蝶家",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专卖店与官网以 Bottega Veneta 原名行销，intrecciato 是其编织工艺名。",
+          "explanation": "Yes — Americans say boh-TAY-guh veh-NET-uh, and fashion insiders often shorten it to 'Bottega' or 'BV'.",
           "evidence": [
-            "美国门店招牌 Bottega Veneta",
-            "woven leather 是其标志性工艺说法"
+            "American fashion media use 'Bottega' as shorthand ('a Bottega bag').",
+            "The brand is known for 'quiet luxury': woven leather with no visible logo.",
+            "Americans flap the t in 'Veneta' in casual speech."
           ]
         },
+        "terms": [
+          {
+            "term": "Bottega Veneta",
+            "chinese": "葆蝶家",
+            "ipa": "/boʊˈteɪɡə vəˈnɛtə/",
+            "originalMeaning": "An Italian luxury house from the Veneto region known for intrecciato, its woven leather, and for bags without visible logos.",
+            "synonyms": [
+              "Bottega",
+              "BV"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her Bottega Veneta bag has no logo, but anyone in fashion recognizes the weave.",
+              "The Bottega Veneta store was full of soft woven leather pouches."
+            ],
+            "historicalEvolution": "Founded in Vicenza, Italy, in 1966 by Michele Taddei and Renzo Zengiaro; the name means 'Venetian workshop'. Its 1970s slogan, 'When your own initials are enough', summed up its logo-free style. It is now owned by Kering."
+          },
+          {
+            "term": "Bottega",
+            "chinese": "葆蝶家的简称",
+            "ipa": "/boʊˈteɪɡə/",
+            "originalMeaning": "The common short name for Bottega Veneta among shoppers and fashion writers.",
+            "synonyms": [
+              "Bottega Veneta",
+              "BV"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Is that a Bottega? I love the green.",
+              "Everyone at the show was wearing Bottega boots."
+            ],
+            "historicalEvolution": "Italian 'bottega' means a workshop or shop; the shortened brand name spread in fashion media from the late 2010s, when the house's popularity surged."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "boʊ ˌtɛ ɡə və ˈnɛ tə",
-          "fastIpa": "boʊˌtɛɡə vəˈnɛtə",
-          "notes": "Bottega 三音节 boʊ-ˌtɛ-ɡə 带次重音，Veneta 三音节 və-ˈnɛ-tə 主重音在第二音节；别逐字重读尾音。"
+          "slowIpa": "/boʊ.ˈteɪ.ɡə və.ˈnɛ.tə/",
+          "fastIpa": "/boʊˈteɪɡə vəˈnɛɾə/",
+          "carefulSpeakerGuide": "boh-TAY-guh veh-NET-uh, stress on TAY and NET. The g in 'Bottega' is hard. 'Veneta' starts with a true v. The final vowels are weak schwas.",
+          "fastSpeechFeatures": [
+            "The t in 'Veneta' is flapped: /vəˈnɛɾə/.",
+            "The first vowel of 'Veneta' reduces to schwa: /və/."
+          ],
+          "intonationAndChunking": "Said as one unit, 'botTEga veNEta', with the final fall on NE.",
+          "keyDifference": "Stress the second syllable of each word: boh-TAY-guh veh-NET-uh."
         },
-        "usageNotes": "⚠️ 海报标音 [bo'teiga ve'neita] 元音多处误标，标准美式写 boʊˌtɛɡə vəˈnɛtə。中文「葆蝶家」是旧译名，现官方与媒体多直接用英文名 Bottega Veneta，看到旧译能对上即可。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Bottega Veneta",
+              "explanation": "Capitalized, no article for the company ('Bottega Veneta hired a new designer'). As a modifier: 'a Bottega Veneta bag'. The short form 'Bottega' works the same way and can be countable for a bag ('a Bottega')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of hands holding a soft leather handbag woven in a tight basket-weave pattern, resting on a café table beside an espresso; shallow depth of field, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/boʊˈteɪɡə vəˈnɛɾə/"
       }
     },
     {
       "id": "18",
       "word": "Bvlgari",
       "chinese": "宝格丽",
-      "ipa": "ˈbʌlɡɚi",
+      "ipa": "/ˈbʊlɡəri/",
       "image": "vocab/luxury-brands/18.webp",
       "analysis": {
-        "sense": "An Italian luxury jeweler known for bold gold jewelry and the Serpenti snake motif.",
-        "definition": "The Italian luxury jewelry house founded by Sotirios Voulgaris in Rome, known for bold colored-gem jewelry, Serpenti snake designs, and the Bvlgari spelling with a V.",
-        "examples": [
-          "She wore a Bvlgari Serpenti bracelet.",
-          "The Bvlgari store spells its name with a V."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1884 年希腊银匠 Sotirios Voulgaris 在罗马创立；品牌拼写 Bvlgari 用古典拉丁字母 V 代替 U，是刻意的复古设计。",
-        "mnemonic": "Bvlgari 读 BUL-gər-ee：拼写里的 V 是古典拉丁字母写法、相当于 U，读音按 Bulgari，重音在前，别读出 /v/ 音。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Bvlgari' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈珠宝时按 Bvlgari 拼写、按 Bulgari 读音。"
-        },
+        "translation": "宝格丽",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国珠宝专柜以 Bvlgari 原名行销，Serpenti 是其蛇形系列名。",
+          "explanation": "Yes — Americans say BUL-guh-ree (or bul-GAR-ee) for the Roman jeweler; the V in the logo is pronounced as a U.",
           "evidence": [
-            "美国专柜招牌 Bvlgari",
-            "a Bvlgari Serpenti bracelet 是常见搭配"
+            "The company's legal name is Bulgari, and many American writers spell it that way; 'Bvlgari' is the logo spelling.",
+            "A common error is to read the V as v: 'BUV-gar-ee'.",
+            "American shoppers know it for Serpenti snake jewelry and watches."
           ]
         },
+        "terms": [
+          {
+            "term": "Bvlgari",
+            "chinese": "宝格丽",
+            "ipa": "/ˈbʊlɡəri/",
+            "originalMeaning": "An Italian luxury jewelry and watch house from Rome known for bold colored gems, the Serpenti snake motif, and fragrances; also spelled Bulgari.",
+            "synonyms": [
+              "Bulgari"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She wore a gold Bvlgari snake bracelet that coiled around her wrist.",
+              "The Bvlgari hotel in Milan has a beautiful garden bar."
+            ],
+            "historicalEvolution": "Founded in Rome in 1884 by Sotirios Voulgaris, a Greek silversmith whose name was Italianized as Bulgari. The logo uses V for U, as in classical Latin inscriptions; LVMH bought the company in 2011."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌl ɡɚ i",
-          "fastIpa": "ˈbʌlɡɚi",
-          "notes": "三个音节 ˈbʌl-ɡɚ-i，重音在前；第二音节是弱读儿化 /ɡɚ/，拼写中的 v 在此不发 /v/ 音。"
+          "slowIpa": "/ˈbʊl.ɡə.ri/",
+          "fastIpa": "/ˈbʊlɡəri/",
+          "carefulSpeakerGuide": "Three syllables: BUL-guh-ree, stress on the first. The V is read as the short 'u' of 'full'. The l is dark before g. The middle is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The middle syllable may nearly disappear: /ˈbʊlɡri/.",
+            "Many Americans stress the second syllable instead: /bʊlˈɡɑri/."
+          ],
+          "intonationAndChunking": "In 'a BVLgari BRACElet', both words carry stress and the final fall is on BRACE.",
+          "keyDifference": "Read the V as 'u': BUL-guh-ree, never 'buv-'."
         },
-        "usageNotes": "海报标音 ['bulgari] 未标重音与弱读，标准美式写 ˈbʌlɡɚi。⚠️ 拼写是 Bvlgari（v 代 u），但读音按 Bulgari 读；写品牌名时别擅自改成 Bulgari。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Bvlgari",
+              "explanation": "Capitalized, no article for the company ('Bvlgari opened a new hotel'). Spelled 'Bvlgari' in the logo and 'Bulgari' in the company name and much journalism; both are correct. As a modifier: 'a Bvlgari watch'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's wrist wrapped in a gold coiled snake bracelet with gemstone eyes, her hand resting on a marble table in a Rome jewelry salon; shallow depth of field, warm spotlighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʊlɡəri/"
       }
     },
     {
       "id": "19",
       "word": "Versace",
       "chinese": "范思哲",
-      "ipa": "vɚˈsɑtʃi",
+      "ipa": "/vɚˈsɑtʃi/",
       "image": "vocab/luxury-brands/19.webp",
       "analysis": {
-        "sense": "An Italian luxury house known for the Medusa head logo and glamorous, bold prints.",
-        "definition": "The Italian luxury brand founded by Gianni Versace in Milan, iconic for the Medusa head logo, gold baroque prints, and glamorous runway shows.",
-        "examples": [
-          "The Versace shirt had a gold Medusa print.",
-          "She wore a Versace dress to the premiere."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1978 年 Gianni Versace 在米兰创立，以美杜莎头像标志与华丽印花著称，是意大利奢侈品牌的代表之一。",
-        "mnemonic": "Versace 读 ver-SAH-chee：结尾 -ce 读 /tʃi/ 且 e 要发音，别吞掉尾音。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Versace' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈成衣与印花单品时直接用原名，美杜莎是其标志。"
-        },
+        "translation": "范思哲",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专卖店与百货专柜以 Versace 原名行销。",
+          "explanation": "Yes — Americans usually say ver-SAH-chee for the Milan fashion house; the Italian-like ver-SAH-chay is also heard, while 'ver-SAYS' is a mistake.",
           "evidence": [
-            "美国专柜招牌 Versace",
-            "a Versace dress 是常见搭配"
+            "'Versace' is a household name in the US, partly through hip-hop lyrics and the 1997 killing of Gianni Versace in Miami.",
+            "American media mostly say ver-SAH-chee; the Italian final vowel is closer to 'chay'.",
+            "The Medusa-head logo and gold baroque prints are its recognized signatures."
           ]
         },
+        "terms": [
+          {
+            "term": "Versace",
+            "chinese": "范思哲",
+            "ipa": "/vɚˈsɑtʃi/",
+            "originalMeaning": "An Italian luxury fashion house from Milan known for its Medusa-head logo, gold baroque prints, and bold, glamorous style.",
+            "synonyms": [
+              "Gianni Versace",
+              "the house of Versace"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He wore a loud silk Versace shirt to the beach party.",
+              "The Versace mansion in Miami Beach is now a hotel."
+            ],
+            "historicalEvolution": "Founded in Milan in 1978 by Gianni Versace. After he was murdered outside his Miami Beach home in 1997, his sister Donatella Versace led the house for more than 25 years."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "vɚ ˈsɑ tʃi",
-          "fastIpa": "vɚˈsɑtʃi",
-          "notes": "三个音节 vɚ-ˈsɑ-tʃi，重音在第二音节；首音节弱读带 r 色彩 /vɚ/。"
+          "slowIpa": "/vɚ.ˈsɑ.tʃi/",
+          "fastIpa": "/vɚˈsɑtʃi/",
+          "carefulSpeakerGuide": "Three syllables: ver-SAH-chee, stress on the middle. Begin with a real v plus an r-colored schwa. The c is 'ch', and the final e is pronounced.",
+          "fastSpeechFeatures": [
+            "The first syllable is a single r-colored vowel /vɚ/, not 'ver' with a full e.",
+            "Some speakers end with /eɪ/ instead of /i/: /vɚˈsɑtʃeɪ/."
+          ],
+          "intonationAndChunking": "In 'a verSAce SHIRT', the peak is on SA and the final fall on SHIRT.",
+          "keyDifference": "Pronounce the final e and say c as 'ch': ver-SAH-chee, never 'ver-SAYS'."
         },
-        "usageNotes": "海报标音 [ver'sa:chei] 尾音误标，应订正为 vɚˈsɑtʃi。美杜莎标志英文叫 Medusa head；副线 Versace Jeans Couture 定位更低。"
+        "grammar": {
+          "structure": "Proper noun (brand name); also used attributively",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Versace",
+              "explanation": "Capitalized, no article for the company ('Versace released a new fragrance'). As a modifier: 'a Versace dress'. It can stand for the designer, the family, or the products ('wearing Versace')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a bold black-and-gold baroque-print silk shirt leans on a balcony railing overlooking Miami Beach at sunset; medium shot, warm golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/vɚˈsɑtʃi/"
       }
     },
     {
       "id": "20",
       "word": "Dolce & Gabbana",
       "chinese": "杜嘉班纳",
-      "ipa": "ˌdoʊltʃeɪ ənd ɡəˈbɑnə",
+      "ipa": "/ˌdoʊltʃeɪənɡəˈbɑnə/",
       "image": "vocab/luxury-brands/20.webp",
       "analysis": {
-        "sense": "An Italian luxury house known for Sicilian-inspired, glamorous womenswear.",
-        "definition": "The Italian luxury brand founded by Domenico Dolce and Stefano Gabbana in Milan, known for lace dresses, leopard prints, and Sicilian-inspired glamour; often shortened to D&G.",
-        "examples": [
-          "She wore a Dolce & Gabbana lace dress.",
-          "He wore a Dolce & Gabbana suit to the premiere."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1985 年 Domenico Dolce 与 Stefano Gabbana 在米兰创立，设计灵感常取自西西里风情，以蕾丝与豹纹闻名。",
-        "mnemonic": "Dolce & Gabbana 读 DOHL-chay and guh-BAH-nuh：Dolce 带次重音、结尾读 /tʃeɪ/，主重音在 Gabbana 中间。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about luxury brands showing the English word 'Dolce & Gabbana' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品牌专有名词；谈蕾丝裙与西装时用全称，口语常简称 D&G。"
-        },
+        "translation": "杜嘉班纳",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国专卖店与百货专柜以 Dolce & Gabbana 原名行销。",
+          "explanation": "Yes — Americans say DOHL-chay and guh-BAH-nuh for the Milan fashion house, and often shorten it to 'D&G' (dee-and-JEE).",
           "evidence": [
-            "美国专柜招牌 Dolce & Gabbana",
-            "a Dolce & Gabbana lace dress 是常见搭配"
+            "American shoppers and media use both the full name and 'D&G'.",
+            "The ampersand is read 'and', reduced to 'n'.",
+            "'Dolce' is said with 'ch'; a common error is 'DOLE-see'."
           ]
         },
+        "terms": [
+          {
+            "term": "Dolce & Gabbana",
+            "chinese": "杜嘉班纳",
+            "ipa": "/ˌdoʊltʃeɪ ən ɡəˈbɑnə/",
+            "originalMeaning": "An Italian luxury fashion house from Milan known for lace, leopard prints, and glamorous designs inspired by Sicily.",
+            "synonyms": [
+              "D&G",
+              "Dolce"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She wore a black lace Dolce & Gabbana dress to the opera.",
+              "The Dolce & Gabbana store had lemon prints everywhere this summer."
+            ],
+            "historicalEvolution": "Founded in Milan in 1985 by designers Domenico Dolce and Stefano Gabbana. Their cheaper 'D&G' line was folded into the main label in 2012, but 'D&G' remains a common nickname for the brand."
+          },
+          {
+            "term": "D&G",
+            "chinese": "杜嘉班纳的缩写",
+            "ipa": "/ˌdi ən ˈdʒi/",
+            "originalMeaning": "The common abbreviation of Dolce & Gabbana, used in casual speech and on products.",
+            "synonyms": [
+              "Dolce & Gabbana"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He bought D&G sunglasses at the airport.",
+              "Her perfume is that D&G one with the blue bottle."
+            ],
+            "historicalEvolution": "First a separate younger line (1994–2012); the initials survived as the everyday name for the whole brand."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdoʊl tʃeɪ ənd ɡə ˈbɑ nə",
-          "fastIpa": "ˌdoʊltʃeɪ ənd ɡəˈbɑnə",
-          "notes": "Dolce 两音节 ˌdoʊl-tʃeɪ 带次重音，& 弱读 /ənd/，Gabbana 三音节 ɡə-ˈbɑ-nə 主重音在中。"
+          "slowIpa": "/ˈdoʊl.tʃeɪ ənd ɡə.ˈbɑ.nə/",
+          "fastIpa": "/ˌdoʊltʃeɪənɡəˈbɑnə/",
+          "carefulSpeakerGuide": "DOHL-chay and guh-BAH-nuh. 'Dolce' has stress on the first syllable, a dark l, and 'ch' for c. '&' reduces to 'n'. 'Gabbana' has stress on BAH, with weak schwas on either side.",
+          "fastSpeechFeatures": [
+            "'And' reduces to /ən/ and links: 'Dolce-n-Gabbana'.",
+            "The l in 'Dolce' is dark and runs into ch: /ˈdoʊɫtʃeɪ/."
+          ],
+          "intonationAndChunking": "Spoken as one unit, 'DOLce and gabBAna', with the final fall on BA. For 'D&G', the fall goes on G.",
+          "keyDifference": "Say 'Dolce' as DOHL-chay and stress BAH in Gabbana."
         },
-        "usageNotes": "海报标音 ['doltʃei and ge'ba:na] 方向接近但元音与重音不规范，标准美式写 ˌdoʊltʃeɪ ənd ɡəˈbɑnə。口语常简称 D&G（读 dee-and-gee）。"
+        "grammar": {
+          "structure": "Proper noun (company name with ampersand)",
+          "points": [
+            {
+              "label": "Proper noun",
+              "excerpt": "Dolce & Gabbana",
+              "explanation": "Capitalized, no article, and treated as singular when it names the company ('Dolce & Gabbana is launching a perfume'). As a modifier: 'a Dolce & Gabbana dress'. The ampersand is read 'and'. When it means the two designers, it can be plural ('Dolce and Gabbana were in the front row')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a black lace dress and dark sunglasses sits at an outdoor café in a sunlit Sicilian piazza, a bowl of lemons on the table; medium shot, bright Mediterranean light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdoʊltʃeɪənɡəˈbɑnə/"
       }
     }
   ]

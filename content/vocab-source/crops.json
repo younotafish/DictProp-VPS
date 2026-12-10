@@ -12,1005 +12,1687 @@
       "id": "01",
       "word": "quinoa",
       "chinese": "藜麦",
-      "ipa": "ˈkinwɑ",
+      "ipa": "/ˈkinwɑ/",
       "image": "vocab/crops/01.webp",
       "analysis": {
-        "sense": "A tiny, protein-rich Andean seed cooked like a grain, popular in salads and grain bowls.",
-        "definition": "A small seed from the Andes with complete protein, rinsed and cooked like rice; technically a seed, but used as a grain in salads and bowls.",
-        "examples": [
-          "This salad has quinoa, kale, and roasted sweet potatoes.",
-          "Rinse quinoa before cooking to remove its bitter coating."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "couscous"
-        ],
-        "history": "来自西班牙语 quinoa，源头是克丘亚语 kinwa——安第斯山民种植了几千年的高原种子，近几十年才成为风靡全球的健康食品。",
-        "mnemonic": "quinoa 的读法不按拼写走：记住 keen-wah（ˈkinwɑ），『藜麦 keen、哇一声』，一次记对。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'quinoa' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "健康饮食语境高频词，餐厅菜单和超市谷物区都常见。"
-        },
+        "translation": "藜麦",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，读音都按西班牙语来源读作 ˈkinwɑ。",
+          "explanation": "Yes — 'quinoa' is the only name Americans use for this Andean seed, and it is a familiar health-food word in the US.",
           "evidence": [
-            "美国超市谷物区 quinoa 是常驻健康食材",
-            "美国餐厅的 grain bowl 常以 quinoa 打底"
+            "Sold under 'quinoa' in every major US supermarket, often as 'white', 'red' or 'tricolor quinoa'.",
+            "Common on American menus in 'quinoa bowls' and 'quinoa salad'.",
+            "Many Americans once mispronounced it 'kwin-OH-uh'; the standard is 'KEEN-wah', which is now widely known."
           ]
         },
+        "terms": [
+          {
+            "term": "quinoa",
+            "chinese": "藜麦",
+            "ipa": "/ˈkinˌwɑ/",
+            "originalMeaning": "The small, protein-rich seeds of an Andean plant, rinsed and cooked like rice and eaten as a grain; uncountable. Technically a seed, but treated as a whole grain in cooking.",
+            "synonyms": [
+              "ancient grain",
+              "pseudocereal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I make a big batch of quinoa on Sunday for lunches all week.",
+              "The salad comes with quinoa, roasted chickpeas and feta."
+            ],
+            "historicalEvolution": "Borrowed through Spanish 'quinua' from Quechua 'kinwa', the language of the Andes. Known in English since the 1600s, it became an American health-food staple in the 2000s and 2010s."
+          },
+          {
+            "term": "quinoa bowl",
+            "chinese": "藜麦碗",
+            "ipa": "/ˈkinˌwɑ ˌboʊl/",
+            "originalMeaning": "A single-serving meal built on a base of quinoa topped with vegetables, protein and a dressing; a standard item at American fast-casual restaurants.",
+            "synonyms": [
+              "grain bowl",
+              "power bowl"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I grabbed a quinoa bowl with salmon and avocado for lunch.",
+              "The cafe's quinoa bowl is basically a salad with more protein."
+            ],
+            "historicalEvolution": "'Bowl' as the name of a one-dish meal spread in American restaurants in the 2010s ('burrito bowl', 'poke bowl'), and quinoa became one of its most common bases."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkin wɑ",
-          "fastIpa": "ˈkinwɑ",
-          "notes": "两音节：/ˈkin wɑ/；qui- 读 /ki/，不要按字母猜成 /kwɪ/。"
+          "slowIpa": "/ˈkin.ˌwɑ/",
+          "fastIpa": "/ˈkinwɑ/",
+          "carefulSpeakerGuide": "Two syllables, KEEN-wah, stress on KEEN. Ignore the spelling: the 'qu' is a k, the 'i' is a long 'ee', and 'noa' becomes 'n' plus 'wah'. Make the w with rounded lips, not a v.",
+          "fastSpeechFeatures": [
+            "The n of 'keen' links directly into the w: /ˈkinwɑ/.",
+            "The k is strongly aspirated at the start."
+          ],
+          "intonationAndChunking": "Alone: KEEN↘-wah. In 'QUINoa SALad' both words get a beat with the stronger on SAL; in 'RED quinoa' the color word takes contrastive stress.",
+          "keyDifference": "Say 'KEEN-wah', not 'kwee-NO-ah' or 'kui-nuo-a'; the spelling misleads."
         },
-        "usageNotes": "⚠️ 海报标音 ['ki:nwa:] 把长音拖满，本卡已按美式 ˈkinwɑ 收录。藜麦严格说是种子不是谷物，但烹饪上一直按谷物使用，煮前冲洗能去掉表面的苦味。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "quinoa",
+              "explanation": "Mass noun with no plural in normal use: 'a cup of quinoa', 'some quinoa', 'cooked quinoa'. Works as a modifier: 'quinoa salad', 'quinoa flour'. Verbs: 'rinse', 'cook', 'simmer', 'fluff'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: overhead view of a person in a home kitchen fluffing freshly cooked white and red quinoa in a pot with a fork, steam rising, bowls of chopped vegetables nearby; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkinwɑ/"
       }
     },
     {
       "id": "02",
       "word": "rice",
       "chinese": "大米",
-      "ipa": "raɪs",
+      "ipa": "/raɪs/",
       "image": "vocab/crops/02.webp",
       "analysis": {
-        "sense": "The starchy grain that is a staple food for half the world, cooked plain or used in dishes from sushi to jambalaya.",
-        "definition": "The seeds of the rice plant, husked and cooked as one of the world's most common staple grains; also the cooked food itself, served with almost any cuisine.",
-        "examples": [
-          "We had rice with grilled chicken for dinner.",
-          "This rice cooker makes perfect rice every time."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "paddy",
-            "pos": "noun",
-            "chinese": "稻谷；稻田"
-          },
-          {
-            "word": "rice flour",
-            "pos": "noun",
-            "chinese": "米粉（粉状）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "rye",
-          "lice"
-        ],
-        "history": "经古法语 ris、意大利语 riso，源自希腊语 oryza，最终可追溯到亚洲栽培稻的古名；英语里 rice 自中世纪起就是这种东方谷物的固定名字。",
-        "mnemonic": "rice 的发音 /raɪs/ 和 ice 只差一个 r：煮熟的白米饭，像一碗晶莹的小冰粒。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'rice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "主食词，是日常餐桌上出现频率最高的谷物词之一。"
-        },
+        "translation": "大米；稻米；米饭",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，拼写读音无差别。",
+          "explanation": "Yes — 'rice' is the one American word for the grain, the plant and the cooked food; English does not separate raw rice and cooked rice the way Chinese does.",
           "evidence": [
-            "美国菜单上 steamed rice 是各国菜系的通用配菜",
-            "超市大米区按 long-grain、jasmine、basmati 分类出售"
+            "Americans say 'rice' for uncooked grains in the bag, the plant in the field and the cooked dish on the plate.",
+            "Types are named by modifiers: 'white rice', 'brown rice', 'jasmine rice', 'sushi rice'.",
+            "A rice field is a 'rice paddy' or 'rice field'; 'paddy' alone is less common in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "rice",
+            "chinese": "大米；稻米；米饭",
+            "ipa": "/raɪs/",
+            "originalMeaning": "The starchy grain of a cereal grass grown in flooded fields, husked and cooked as a staple food; also the plant itself and the cooked dish. Uncountable.",
+            "synonyms": [
+              "grain",
+              "steamed rice"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get brown rice instead of white with that?",
+              "We always make too much rice and turn the leftovers into fried rice."
+            ],
+            "historicalEvolution": "From Old French 'ris', via Italian and Latin 'oryza', from Greek 'oryza', probably from an Asian source. It entered English in the 1200s; rice became a major crop in the American South from the late 1600s."
+          },
+          {
+            "term": "fried rice",
+            "chinese": "炒饭",
+            "ipa": "/ˌfraɪd ˈraɪs/",
+            "originalMeaning": "Cooked rice stir-fried with oil, egg, vegetables and often meat or shrimp; a staple of American Chinese takeout.",
+            "synonyms": [
+              "stir-fried rice"
+            ],
+            "antonyms": [
+              "steamed rice"
+            ],
+            "examples": [
+              "We ordered shrimp fried rice and two egg rolls.",
+              "Day-old rice works best for fried rice because it isn't mushy."
+            ],
+            "historicalEvolution": "A direct description of the Chinese dish; it became an everyday American takeout item in the 20th century with Chinese American restaurants."
+          },
+          {
+            "term": "rice paddy",
+            "chinese": "稻田；水田",
+            "ipa": "/ˈraɪs ˌpædi/",
+            "originalMeaning": "A flooded field where rice is grown.",
+            "synonyms": [
+              "rice field",
+              "paddy field",
+              "paddy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The train passed miles of rice paddies outside Bangkok.",
+              "In California, rice paddies are flooded in winter to give migrating birds a place to rest."
+            ],
+            "historicalEvolution": "'Paddy' comes from Malay 'padi', rice in the husk, borrowed in the 1600s; it later came to mean the field itself, and 'rice paddy' is the usual American phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "raɪs",
-          "fastIpa": "raɪs",
-          "notes": "单音节 /raɪs/，aɪ 双元音从 /a/ 滑到 /ɪ/，收尾 /s/ 干净利落。"
+          "slowIpa": "/ˈraɪs/",
+          "fastIpa": "/raɪs/",
+          "carefulSpeakerGuide": "One syllable, RICE, rhyming with 'nice'. Start with an American r (tongue pulled back, lips slightly rounded, tip not touching anything), never an l. End with a clear voiceless s.",
+          "fastSpeechFeatures": [
+            "Before a vowel the s links forward: 'rice and beans' sounds like 'rai-sand beans'.",
+            "In 'fried rice' the d is often unreleased before r: /ˌfraɪd̚ ˈraɪs/."
+          ],
+          "intonationAndChunking": "Alone: RICE↘. In compounds the stress usually goes on the first word ('BROWN rice', 'JASmine rice'), but in 'fried RICE' the main stress falls on RICE.",
+          "keyDifference": "Use a true r, not l: 'lice' (insects) instead of 'rice' is a classic and embarrassing mix-up."
         },
-        "usageNotes": "rice 是不可数名词：说 a bowl of rice，不说 a rice；只有指不同品种时才用 rices。海报标音 [rais] 是简化写法，本卡按标准美式 raɪs 收录。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "rice",
+              "explanation": "No plural and no 'a': 'some rice', 'a bowl of rice', 'a grain of rice', not 'a rice' or 'rices'. Countable only when naming varieties in technical writing ('aromatic rices'). Verbs: 'cook', 'steam', 'make' rice. Also used as a modifier: 'rice cooker', 'rice noodles'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family dinner table with a steaming bowl of white rice in the center as a man scoops rice onto a child's plate with a paddle; medium shot, warm indoor evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/raɪs/"
       }
     },
     {
       "id": "03",
       "word": "wheat",
       "chinese": "小麦",
-      "ipa": "wit",
+      "ipa": "/wit/",
       "image": "vocab/crops/03.webp",
       "analysis": {
-        "sense": "The cereal grain ground into flour for bread, pasta, and noodles; one of the world's main staple crops.",
-        "definition": "A widely grown cereal whose grains are milled into flour for bread, pasta, and pastries; whole wheat versions keep the bran and germ for extra fiber.",
-        "examples": [
-          "Kansas is famous for its wheat fields.",
-          "Whole wheat bread has more fiber than white bread."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "whole wheat",
-            "pos": "adjective",
-            "chinese": "全麦的"
-          },
-          {
-            "word": "wheat germ",
-            "pos": "noun",
-            "chinese": "小麦胚芽"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "weed"
-        ],
-        "history": "源自古英语 hwǣte，与 white 同根——小麦磨出的面粉在一片粗粮里最显白，古英语便以『白』的词根给它命名。",
-        "mnemonic": "wheat 和 white 只差两个字母：磨出白面粉的那种谷物，就是小麦。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'wheat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "农业、食品与烘焙语境的标准词，口语书面都常用。"
-        },
+        "translation": "小麦",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；whole wheat 是美国食品标签上的固定说法。",
+          "explanation": "Yes — 'wheat' is the standard American word for the cereal crop and its grain, and it appears daily in food labeling.",
           "evidence": [
-            "美国食品标签常用 whole wheat 标全麦产品",
-            "堪萨斯州在英文报道里常被称作美国的小麦主产区"
+            "US bread is labeled 'whole wheat' or 'white'; Americans ask for 'wheat toast' at diners.",
+            "In the US, 'wheat bread' usually means brown bread made partly or fully with whole wheat flour.",
+            "Common in farming and news: 'wheat prices', 'the wheat harvest', 'Kansas wheat'."
           ]
         },
+        "terms": [
+          {
+            "term": "wheat",
+            "chinese": "小麦",
+            "ipa": "/wit/",
+            "originalMeaning": "A cereal grass widely grown for its grain, which is milled into flour for bread, pasta and baked goods; also the grain itself. Uncountable.",
+            "synonyms": [
+              "grain",
+              "cereal crop"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most of the wheat grown in Kansas is used for bread flour.",
+              "She can't eat wheat, so we found a gluten-free bakery."
+            ],
+            "historicalEvolution": "From Old English 'hwǣte', related to 'white', probably because of its pale flour. It has named the grain in English since before 1000; North America became one of the world's great wheat regions in the 1800s."
+          },
+          {
+            "term": "whole wheat",
+            "chinese": "全麦",
+            "ipa": "/ˌhoʊl ˈwit/",
+            "originalMeaning": "Made from the entire wheat kernel, including the bran and germ, rather than refined white flour; the standard American label (British 'wholemeal').",
+            "synonyms": [
+              "whole grain",
+              "wholemeal"
+            ],
+            "antonyms": [
+              "refined",
+              "white"
+            ],
+            "examples": [
+              "I'll have a turkey sandwich on whole wheat, please.",
+              "Whole wheat pasta keeps me full a lot longer."
+            ],
+            "historicalEvolution": "Recorded in American English from the 1800s, when health reformers promoted unrefined flour; 'wholemeal' is the British counterpart."
+          },
+          {
+            "term": "separate the wheat from the chaff",
+            "chinese": "去粗取精；区分优劣",
+            "ipa": "/ˈsɛpəˌreɪt ðə ˈwit frəm ðə ˈtʃæf/",
+            "originalMeaning": "To pick out what is valuable or useful from what is worthless; literally, separating grain from husks after threshing.",
+            "synonyms": [
+              "sort the good from the bad",
+              "weed out"
+            ],
+            "antonyms": [
+              "lump together"
+            ],
+            "examples": [
+              "The first round of interviews helps us separate the wheat from the chaff.",
+              "With so many online reviews, it's hard to separate the wheat from the chaff."
+            ],
+            "historicalEvolution": "From the image of threshing and winnowing grain, made familiar through the Bible's English translations; the idiom has been in figurative use for centuries."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "wit",
-          "fastIpa": "wit",
-          "notes": "单音节 /wit/；开头的 wh 在美式里多读 /w/，与 wit（机智）同音。"
+          "slowIpa": "/ˈwit/",
+          "fastIpa": "/wit/",
+          "carefulSpeakerGuide": "One syllable, WHEAT, sounding like 'weet'. Most Americans pronounce 'wh' as a plain w, with rounded lips, not a v. The vowel is a long tense 'ee', and the t at the end should be heard, at least as a stop.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased or glottalized before a consonant: 'wheat bread' as /ˈwit̚ brɛd/.",
+            "Before a vowel the t can flap: 'wheat is' as /ˈwiɾ ɪz/."
+          ],
+          "intonationAndChunking": "Alone: WHEAT↘. In 'whole WHEAT' the stress falls on WHEAT; in 'WHEAT bread' it falls on WHEAT and the noun is lighter.",
+          "keyDifference": "Start with a rounded-lip w (not 'v') and keep the vowel long and the t present: 'weet', not 'vit' or 'wee'."
         },
-        "usageNotes": "wheat 是不可数名词；小麦磨成的粉是 flour，别把 wheat 当 flour 用。buckwheat（荞麦）名字里虽有 wheat，却不是小麦。海报标音 [wi:t] 方向对，本卡按美式写 wit。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "wheat",
+              "explanation": "Mass noun: 'a field of wheat', 'tons of wheat', 'a grain of wheat'; no 'a wheat'. Countable only for varieties ('durum and other wheats'). Widely used as a modifier: 'wheat flour', 'wheat field', 'wheat allergy'. 'Wheat' alone in a diner means wheat toast."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a farmer in a cap walks through a golden wheat field at harvest time, running his hand over ripe heads of wheat, a combine harvester in the distance; wide shot, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wit/"
       }
     },
     {
       "id": "04",
       "word": "corn",
       "chinese": "玉米",
-      "ipa": "kɔrn",
+      "ipa": "/kɔrn/",
       "image": "vocab/crops/04.webp",
       "analysis": {
-        "sense": "The tall American cereal plant with yellow kernels on a cob, eaten as a vegetable and used for flour, oil, and animal feed.",
-        "definition": "A tall grass grown for its large ears of yellow kernels; eaten on the cob, ground into cornmeal, and processed into oil, syrup, and feed across the Americas.",
-        "examples": [
-          "We grilled corn on the cob at the barbecue.",
-          "Corn tortillas are made from ground corn."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "cornmeal",
-            "pos": "noun",
-            "chinese": "玉米面"
-          },
-          {
-            "word": "popcorn",
-            "pos": "noun",
-            "chinese": "爆米花"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "acorn"
-        ],
-        "history": "源自古英语 corn（谷物、籽粒），本是各类谷物的统称；到了北美殖民地，它被当地最主要的作物玉米独占，美式英语里 corn 从此专指玉米。",
-        "mnemonic": "corn on the cob，一整根玉米棒配黄油，是美国夏日烧烤最经典的画面，看到画面就记住这个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'corn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国日常餐桌高频词，烧烤、超市和快餐语境里天天出现。"
-        },
+        "translation": "玉米",
         "americanEnglish": {
           "status": "american",
-          "explanation": "在美国 corn 专指玉米；英国人把玉米叫 maize，corn 在英式英语里泛指当地谷物。",
+          "explanation": "Yes — 'corn' is the American word for maize; British English often keeps 'maize' for the crop and uses 'corn' more broadly for grain.",
           "evidence": [
-            "美国菜单上的 corn on the cob 就是玉米棒",
-            "英式英语称玉米为 maize，超市罐头也标 sweetcorn 或 maize"
+            "Americans say 'corn on the cob', 'corn field', 'cornbread' and 'canned corn'; 'maize' sounds technical or foreign in the US.",
+            "In British usage 'corn' can mean any cereal grain, especially wheat, and the crop is 'maize' or 'sweetcorn'.",
+            "Common in US news and policy: 'corn prices', 'the Corn Belt', 'corn ethanol'."
           ]
         },
+        "terms": [
+          {
+            "term": "corn",
+            "chinese": "玉米",
+            "ipa": "/kɔrn/",
+            "originalMeaning": "A tall grass native to the Americas, grown for large ears of kernels on a cob, eaten as a vegetable and used for meal, oil, syrup and feed; also the kernels. Uncountable.",
+            "synonyms": [
+              "maize",
+              "sweet corn"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We grilled corn with butter and chili powder at the barbecue.",
+              "Iowa grows more corn than almost any other state."
+            ],
+            "historicalEvolution": "Old English 'corn' meant any grain. Early English settlers in America called maize 'Indian corn', and Americans later shortened it to 'corn', narrowing the word to this one crop."
+          },
+          {
+            "term": "corn on the cob",
+            "chinese": "玉米棒；整根玉米",
+            "ipa": "/ˌkɔrn ɑn ðə ˈkɑb/",
+            "originalMeaning": "An ear of sweet corn cooked and eaten whole by biting the kernels off the central core; a classic American summer side.",
+            "synonyms": [
+              "ear of corn",
+              "corncob"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Nothing says summer like corn on the cob and burgers.",
+              "Corn on the cob is hard to eat with braces."
+            ],
+            "historicalEvolution": "A 19th-century American expression; 'cob' is an old English word for a lump or rounded mass, used for the core of the ear."
+          },
+          {
+            "term": "corny",
+            "chinese": "老套的；俗气的",
+            "ipa": "/ˈkɔrni/",
+            "originalMeaning": "Trite, overly sentimental or so obvious that it is mildly embarrassing, especially of jokes or movies; informal American adjective built on 'corn'.",
+            "synonyms": [
+              "cheesy",
+              "hokey",
+              "cringey"
+            ],
+            "antonyms": [
+              "clever",
+              "edgy",
+              "sophisticated"
+            ],
+            "examples": [
+              "My dad's jokes are so corny, but we laugh anyway.",
+              "The ending was a little corny, but I still cried."
+            ],
+            "historicalEvolution": "From 'corn' plus '-y'. In the early 20th century 'corn-fed' and 'corny' suggested rural, unsophisticated taste; by the 1930s 'corny' meant hackneyed or sentimental."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kɔrn",
-          "fastIpa": "kɔrn",
-          "notes": "单音节 /kɔrn/，元音后紧跟 r 音，一口气收住，别读成两个音节。"
+          "slowIpa": "/ˈkɔrn/",
+          "fastIpa": "/kɔrn/",
+          "carefulSpeakerGuide": "One syllable, CORN. Aspirate the k, use the vowel of 'or', and pronounce a full American r before the n. End with a clear n, not 'ng'.",
+          "fastSpeechFeatures": [
+            "In 'corn on the cob' the n links into 'on': /ˌkɔrnɑn ðə ˈkɑb/.",
+            "Final n before b in 'cornbread' may shift toward m: /ˈkɔrmbrɛd/."
+          ],
+          "intonationAndChunking": "Alone: CORN↘. In 'corn on the COB↘' the main stress falls on COB; in 'CORNbread' or 'CORN field' it falls on CORN.",
+          "keyDifference": "Keep the r: 'korn', not 'kon' or 'kaw-en', and end with n rather than 'ng'."
         },
-        "usageNotes": "海报标音 [ko:rn] 方向对，本卡按美式写 kɔrn。corn 作食物是不可数名词；脚上的鸡眼也叫 corn，靠语境区分。英式/学术上玉米叫 maize。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "corn",
+              "explanation": "Mass noun: 'a field of corn', 'a can of corn', 'some corn'. To count, say 'an ear of corn' or 'a kernel of corn', not 'a corn'. ('A corn' does exist, but it means a hard patch of skin on the foot.) Modifier uses: 'corn tortillas', 'corn syrup', 'cornstarch'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a summer backyard barbecue, a man turns ears of yellow corn on a grill while a woman holds a buttered cob on a plate; medium shot, warm evening sunlight, light smoke. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kɔrn/"
       }
     },
     {
       "id": "05",
       "word": "buckwheat",
       "chinese": "荞麦",
-      "ipa": "ˈbʌkwit",
+      "ipa": "/ˈbʌkwit/",
       "image": "vocab/crops/05.webp",
       "analysis": {
-        "sense": "A triangular seed used like a grain for noodles, pancakes, and porridge — despite its name, it is not wheat and is gluten-free.",
-        "definition": "The dark triangular seeds of a flowering plant, ground into flour for soba noodles and pancakes; treated as a grain in cooking but unrelated to wheat.",
-        "examples": [
-          "Soba noodles are traditionally made from buckwheat flour.",
-          "Buckwheat pancakes have a nutty, earthy flavor."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "buckwheat flour",
-            "pos": "noun",
-            "chinese": "荞麦粉"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "wheat"
-        ],
-        "history": "buck 来自 beech（山毛榉），wheat 指谷物——荞麦籽形状像山毛榉的三角小坚果，又被当谷物吃，荷兰语 boekweit 便称它『山毛榉小麦』，英语直译沿用至今。",
-        "mnemonic": "buckwheat 是『假小麦』：名字带 wheat，植物学上却和真小麦毫无关系，记住这层反差就不会忘。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'buckwheat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "食品语境词，日餐、早餐与无麸质食品区常见。"
-        },
+        "translation": "荞麦",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；荞麦面和荞麦煎饼在两种英语里都用这个名字。",
+          "explanation": "Yes — 'buckwheat' is the standard American name for the crop and its seeds, though most Americans meet it mainly in pancakes or soba noodles.",
           "evidence": [
-            "美国早餐店菜单上有 buckwheat pancakes",
-            "日餐 soba 在美国菜单上标注为 buckwheat noodles"
+            "Common in 'buckwheat pancakes' on American breakfast menus and 'buckwheat flour' in baking aisles.",
+            "Soba is often described in US restaurants as 'buckwheat noodles'.",
+            "Toasted buckwheat groats are sold as 'kasha', a word familiar from Eastern European Jewish cooking in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "buckwheat",
+            "chinese": "荞麦",
+            "ipa": "/ˈbʌkˌwit/",
+            "originalMeaning": "The triangular seeds of a flowering plant, used as a grain or ground into flour for pancakes and noodles; despite its name, it is not related to wheat and contains no gluten. Uncountable.",
+            "synonyms": [
+              "kasha",
+              "buckwheat groats"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The diner's buckwheat pancakes are darker and nuttier than regular ones.",
+              "Soba noodles are made from buckwheat, but many brands mix in wheat flour."
+            ],
+            "historicalEvolution": "Probably from Middle Dutch 'boecweite', literally 'beech wheat', because its three-sided seeds look like small beechnuts. English adopted the word in the 1500s."
+          },
+          {
+            "term": "buckwheat noodles",
+            "chinese": "荞麦面",
+            "ipa": "/ˈbʌkˌwit ˈnudəlz/",
+            "originalMeaning": "Thin noodles made wholly or partly from buckwheat flour, especially Japanese soba; often served cold with a dipping sauce.",
+            "synonyms": [
+              "soba",
+              "soba noodles"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In the summer I eat cold buckwheat noodles with a soy dipping sauce.",
+              "Check the label if you're gluten-free, because some buckwheat noodles contain wheat."
+            ],
+            "historicalEvolution": "A descriptive English name for soba that spread in the US as Japanese food became mainstream from the 1980s onward."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌk wit",
-          "fastIpa": "ˈbʌkwit",
-          "notes": "重音在第一音节；buck 读 /bʌk/ 短促有力，wheat 部分读 /wit/ 轻收。"
+          "slowIpa": "/ˈbʌk.ˌwit/",
+          "fastIpa": "/ˈbʌkwit/",
+          "carefulSpeakerGuide": "Two syllables, BUCK-wheat, main stress on BUCK. 'Buck' has the short ʌ of 'cup'. 'Wheat' starts with a rounded-lip w and has a long 'ee' and a final t.",
+          "fastSpeechFeatures": [
+            "The k is unreleased before w: /ˈbʌk̚wit/.",
+            "The final t is often unreleased or glottalized before a consonant, as in 'buckwheat pancakes'."
+          ],
+          "intonationAndChunking": "Alone: BUCK↘-wheat. In 'BUCKwheat PANcakes' the strongest beat goes on PAN; in 'BUCKwheat flour' it stays on BUCK.",
+          "keyDifference": "Stress BUCK, not 'wheat', and say w with rounded lips, not v."
         },
-        "usageNotes": "⚠️ 海报标音 ['bukwi:t] 首元音标错，本卡已重标为 ˈbʌkwit。荞麦本身不含麸质，所以无麸质食品区常见它的身影。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "buckwheat",
+              "explanation": "Mass noun: 'a bag of buckwheat', 'cooked buckwheat'; no plural in normal use. Often a modifier: 'buckwheat flour', 'buckwheat honey', 'buckwheat pancakes'. The hulled seeds are 'buckwheat groats'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a diner breakfast plate with a stack of dark brown buckwheat pancakes being drizzled with maple syrup by a customer's hand, coffee mug beside it; close-up, warm morning light through a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌkwit/"
       }
     },
     {
       "id": "06",
       "word": "sorghum",
       "chinese": "高粱",
-      "ipa": "ˈsɔrɡəm",
+      "ipa": "/ˈsɔrɡəm/",
       "image": "vocab/crops/06.webp",
       "analysis": {
-        "sense": "A drought-resistant cereal grain grown for food, syrup, and animal feed, common in African and Asian cooking and in the American South.",
-        "definition": "A tall, drought-tolerant grain from Africa, eaten as a whole grain or flour, boiled into sweet syrup, and widely used as livestock feed.",
-        "examples": [
-          "Sorghum syrup is a traditional sweetener in the South.",
-          "Farmers plant sorghum where the climate is too dry for corn."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sorghum flour",
-            "pos": "noun",
-            "chinese": "高粱粉"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "millet"
-        ],
-        "history": "经意大利语 sorgo 进入英语，可能源自拉丁语 Syricum（叙利亚的）一词；这种原产非洲的耐旱谷物经地中海贸易传入欧洲时，被安上了东方的地名。",
-        "mnemonic": "sorghum 中间的 gh 只读一个 /ɡ/：sor-gum 两下读完，高粱到手，别逐字母硬拼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'sorghum' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "农业与食品语境词，日常餐桌出现频率低于 corn 和 wheat。"
-        },
+        "translation": "高粱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国南方的高粱糖浆传统让它在美式饮食里很有存在感。",
+          "explanation": "Yes — 'sorghum' is the standard American name for the grain, though many Americans know it best as a Southern syrup or a gluten-free flour.",
           "evidence": [
-            "美国南方的传统甜味剂就是 sorghum syrup",
-            "无麸质烘焙食谱里常用 sorghum flour"
+            "US farmers grow sorghum mainly on the Great Plains for animal feed and ethanol; news calls it 'grain sorghum' or 'milo'.",
+            "'Sorghum syrup' (often just 'sorghum') is a traditional sweetener in the American South.",
+            "Health-food stores sell 'sorghum flour' as a gluten-free option."
           ]
         },
+        "terms": [
+          {
+            "term": "sorghum",
+            "chinese": "高粱",
+            "ipa": "/ˈsɔrɡəm/",
+            "originalMeaning": "A tall, drought-tolerant cereal grass grown for its grain, sweet syrup and animal feed; also the grain itself. Uncountable.",
+            "synonyms": [
+              "milo",
+              "grain sorghum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sorghum handles the dry summers in western Kansas better than corn does.",
+              "Chinese baijiu is often distilled from sorghum."
+            ],
+            "historicalEvolution": "From Modern Latin 'sorghum', from Italian 'sorgo', of uncertain origin. The crop came to North America from Africa in the colonial era; the word is recorded in English from the 1590s."
+          },
+          {
+            "term": "sorghum syrup",
+            "chinese": "高粱糖浆",
+            "ipa": "/ˈsɔrɡəm ˌsɪrəp/",
+            "originalMeaning": "A thick, dark, sweet syrup boiled down from the juice of sweet sorghum stalks, traditional in the rural American South.",
+            "synonyms": [
+              "sorghum molasses",
+              "sorghum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandmother in Tennessee poured sorghum syrup over hot biscuits.",
+              "The chef glazes the pork belly with sorghum syrup and black pepper."
+            ],
+            "historicalEvolution": "Sweet sorghum was promoted in the US in the 1850s as a homegrown sugar source; in the South its syrup is still loosely called 'sorghum molasses'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɔr ɡəm",
-          "fastIpa": "ˈsɔrɡəm",
-          "notes": "重音在第一音节；gh 读 /ɡ/，第二音节弱读 /ɡəm/，别把元音读成 a。"
+          "slowIpa": "/ˈsɔr.ɡəm/",
+          "fastIpa": "/ˈsɔrɡəm/",
+          "carefulSpeakerGuide": "Two syllables, SOR-gum, stress on SOR. Say a full American r after the 'or' vowel. The 'gh' is a hard g, and the second syllable is a weak schwa plus m with the lips closed.",
+          "fastSpeechFeatures": [
+            "The schwa can nearly vanish, giving /ˈsɔrɡm̩/.",
+            "The r and g follow each other with no vowel between them."
+          ],
+          "intonationAndChunking": "Alone: SOR↘-ghum. In 'SORghum syrup' and 'SORghum flour' the main stress stays on SOR.",
+          "keyDifference": "Keep the r and use a weak second syllable: 'SOR-gum', not 'so-gum' or 'so-gu-mu'."
         },
-        "usageNotes": "⚠️ 海报标音 ['so:rgem] 元音失真，本卡已重标为 ˈsɔrɡəm。高粱米、高粱面在美国多以 sorghum flour 的形式出现在无麸质食品区。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sorghum",
+              "explanation": "Mass noun: 'acres of sorghum', 'a bag of sorghum flour'; no plural in everyday use (botanists may say 'sorghums' for species). Common modifier: 'sorghum syrup', 'sorghum field'. In the South 'sorghum' alone can mean the syrup."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a farmer stands in a field of tall sorghum plants with heavy reddish-brown grain heads at shoulder height, inspecting one head in his hand; wide shot, golden late-summer sunlight on the Great Plains. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɔrɡəm/"
       }
     },
     {
       "id": "07",
       "word": "yam",
       "chinese": "山药",
-      "ipa": "jæm",
+      "ipa": "/jæm/",
       "image": "vocab/crops/07.webp",
       "analysis": {
-        "sense": "A starchy tropical tuber with rough, bark-like skin and dry flesh; Chinese yam is the long, pale type used in soups and stir-fries.",
-        "definition": "A tropical tuber with rough skin and dry, starchy flesh; Chinese yam is the long, pale, slightly sticky type used in soups and stir-fries.",
-        "examples": [
-          "Chinese yam goes into the pork rib soup.",
-          "The store labels orange sweet potatoes as yams."
-        ],
-        "forms": [
-          "yams"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sweet potato",
-          "taro"
-        ],
-        "history": "经葡萄牙语 inhame 源自西非语言 nyami（吃），大航海时代随奴隶贸易传入美洲；山药在中文里也叫淮山、薯蓣。",
-        "mnemonic": "yam 一音节短促：山药脆生生，读得干脆。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'yam' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "食品语境词，美国超市标签与亚超语境含义不同，需留意。"
-        },
+        "translation": "山药；薯蓣",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "yam 本义美英通用，指真正的薯蓣类块茎；美国超市把橙肉红薯混标为 yam 是零售习惯，不改变词义本身。",
+          "explanation": "Yes, with a catch — 'yam' is the botanical English name, but in American supermarkets 'yam' usually labels an orange sweet potato, so for this vegetable Americans say 'Chinese yam' or 'nagaimo'.",
           "evidence": [
-            "亚超 Chinese yam 指山药",
-            "美国超市 garnet yam 实际是橙肉红薯品种，属混标"
+            "US grocery stores often sell orange-fleshed sweet potatoes as 'yams', and 'candied yams' at Thanksgiving are sweet potatoes.",
+            "True yams (genus Dioscorea) are found mainly in Asian, African and Caribbean markets in the US.",
+            "Asian grocers in the US label the long pale tuber 'Chinese yam', 'mountain yam' or 'nagaimo'."
           ]
         },
+        "terms": [
+          {
+            "term": "yam",
+            "chinese": "山药；薯蓣",
+            "ipa": "/jæm/",
+            "originalMeaning": "The starchy tuber of a tropical climbing plant (genus Dioscorea), with rough skin and white or purple flesh; in everyday American use often loosely applied to orange sweet potatoes.",
+            "synonyms": [
+              "Chinese yam",
+              "true yam",
+              "nagaimo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The Chinese yam in this soup is slightly slimy when you cut it.",
+              "At the African market, the yams were the size of small logs."
+            ],
+            "historicalEvolution": "From Portuguese 'inhame' or Spanish 'ñame', probably from a West African language word meaning 'to eat'. The word reached English in the 1600s; enslaved Africans in the American South applied it to the local sweet potato, which created the American confusion."
+          },
+          {
+            "term": "Chinese yam",
+            "chinese": "山药；怀山",
+            "ipa": "/ˌtʃaɪˈniz ˈjæm/",
+            "originalMeaning": "The long, pale, slightly slimy tuber (Dioscorea polystachya) used in Chinese soups and stir-fries; the precise American name for this vegetable.",
+            "synonyms": [
+              "nagaimo",
+              "mountain yam",
+              "cinnamon vine"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wear gloves when you peel Chinese yam, or your hands might itch.",
+              "She stir-fried Chinese yam with snow peas and wood ear mushrooms."
+            ],
+            "historicalEvolution": "A descriptive English name used by botanists and grocers; 'nagaimo', the Japanese name, has become common on US Asian-market labels since the late 20th century."
+          },
+          {
+            "term": "candied yams",
+            "chinese": "蜜汁红薯",
+            "ipa": "/ˌkændid ˈjæmz/",
+            "originalMeaning": "An American side dish of orange sweet potatoes baked with butter, brown sugar and often marshmallows, traditional at Thanksgiving; despite the name, not true yams.",
+            "synonyms": [
+              "sweet potato casserole",
+              "glazed sweet potatoes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My aunt always brings candied yams with marshmallows on top to Thanksgiving.",
+              "Candied yams are basically dessert pretending to be a side dish."
+            ],
+            "historicalEvolution": "A Southern American dish whose name reflects the long US habit of calling sweet potatoes 'yams'; recipes with marshmallows spread in the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jæm",
-          "fastIpa": "jæm",
-          "notes": "单音节 /jæm/，y 读 /j/，元音 /æ/ 张口。"
+          "slowIpa": "/ˈjæm/",
+          "fastIpa": "/jæm/",
+          "carefulSpeakerGuide": "One syllable, YAM. Start with a y glide, use the open æ of 'cat' (mouth wide, jaw low), and close the lips firmly for the final m.",
+          "fastSpeechFeatures": [
+            "Before a vowel the m links: 'yam and pork' sounds like 'ya-mand pork'.",
+            "Many Americans raise the æ before m, so it may sound close to 'yeh-um'."
+          ],
+          "intonationAndChunking": "Alone: YAM↘. In 'chinese YAM' the main stress falls on YAM; in 'canDIED YAMS' the stronger beat falls on YAMS.",
+          "keyDifference": "Use the wide æ of 'cat', not 'yem' or 'yahm', and finish with closed lips for m."
         },
-        "usageNotes": "海报标音正确。⚠️ 美国超市的 yam 多半是橙肉红薯，真正的山药在亚超标 Chinese yam，别买错。"
+        "grammar": {
+          "structure": "Countable noun (also uncountable as food)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "yam",
+              "explanation": "Countable for whole tubers: 'two yams', 'a large yam'. Uncountable when cut up as food: 'a few slices of yam', 'some yam in the soup'. Plural 'yams'. In the US, confirm whether a recipe's 'yams' means true yams or sweet potatoes."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a wooden cutting board in a home kitchen, a cook peels a long, pale, hairy-skinned Chinese yam with a vegetable peeler, white slippery slices piled beside it; close-up, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jæm/"
       }
     },
     {
       "id": "08",
       "word": "barley",
       "chinese": "大麦",
-      "ipa": "ˈbɑrli",
+      "ipa": "/ˈbɑrli/",
       "image": "vocab/crops/08.webp",
       "analysis": {
-        "sense": "A cereal grain used for beer, whiskey, soups, and animal feed, with chewy, pearly grains when cooked.",
-        "definition": "One of the oldest cultivated grains, used to brew beer and distill whiskey, thicken soups, and feed livestock; its cooked grains are chewy and mild.",
-        "examples": [
-          "Beef and barley soup is perfect for a cold day.",
-          "Most beer is brewed from barley malt."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "barley malt",
-            "pos": "noun",
-            "chinese": "大麦芽"
-          },
-          {
-            "word": "barley tea",
-            "pos": "noun",
-            "chinese": "大麦茶"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "barely"
-        ],
-        "history": "源自古英语 bærlic（大麦的），与古英语 bere（大麦）同源；大麦是人类最早驯化的谷物之一，也是啤酒与威士忌的源头粮食。",
-        "mnemonic": "barley 里藏着 bar：酒吧（bar）里啤酒的源头，就是大麦（barley）麦芽。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'barley' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "食品、酿造与农业语境的标准词。"
-        },
+        "translation": "大麦",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，啤酒文化让它在两种英语里都很高频。",
+          "explanation": "Yes — 'barley' is the standard American word for the grain, used in cooking, brewing and farming.",
           "evidence": [
-            "美国精酿啤酒介绍里必提 barley malt",
-            "大麦茶在美国亚超按 barley tea 出售"
+            "Familiar in American kitchens through 'beef barley soup' and 'pearl barley'.",
+            "Brewing and whiskey talk uses 'malted barley' constantly.",
+            "Korean and Japanese restaurants in the US serve 'barley tea'."
           ]
         },
+        "terms": [
+          {
+            "term": "barley",
+            "chinese": "大麦",
+            "ipa": "/ˈbɑrli/",
+            "originalMeaning": "A cereal grain with chewy kernels, used in soups and stews, malted for beer and whiskey, and grown as animal feed; also the plant. Uncountable.",
+            "synonyms": [
+              "pearl barley",
+              "malted barley"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I added a handful of barley to the soup to make it more filling.",
+              "Most beer is brewed from malted barley."
+            ],
+            "historicalEvolution": "From Old English 'bærlic', an adjective from 'bere', barley. One of the earliest domesticated grains, it has been grown in Britain since prehistory and in North America since colonial times."
+          },
+          {
+            "term": "pearl barley",
+            "chinese": "去壳大麦；珍珠麦",
+            "ipa": "/ˌpɝl ˈbɑrli/",
+            "originalMeaning": "Barley that has had its hull and bran polished off, leaving small, round, pale grains that cook faster; the form usually sold in US supermarkets.",
+            "synonyms": [
+              "pearled barley"
+            ],
+            "antonyms": [
+              "hulled barley"
+            ],
+            "examples": [
+              "Pearl barley cooks in about 30 minutes, which is quicker than brown rice.",
+              "The salad has pearl barley, roasted squash and goat cheese."
+            ],
+            "historicalEvolution": "Named for the small, pearl-like shape of the polished grains; the term is recorded in English since the 1600s."
+          },
+          {
+            "term": "barley tea",
+            "chinese": "大麦茶",
+            "ipa": "/ˈbɑrli ˌti/",
+            "originalMeaning": "A caffeine-free drink made by steeping roasted barley in water, served hot or cold; common in Korean and Japanese restaurants in the US.",
+            "synonyms": [
+              "roasted barley tea",
+              "boricha",
+              "mugicha"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The Korean barbecue place brought us a pitcher of cold barley tea.",
+              "Barley tea tastes nutty, a little like toasted bread."
+            ],
+            "historicalEvolution": "An English rendering of the East Asian drink; it became familiar to Americans through Korean and Japanese restaurants and Asian groceries from the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɑr li",
-          "fastIpa": "ˈbɑrli",
-          "notes": "重音在第一音节；/ɑr/ 带 r 音张口读，第二音节 /li/ 轻收。"
+          "slowIpa": "/ˈbɑr.li/",
+          "fastIpa": "/ˈbɑrli/",
+          "carefulSpeakerGuide": "Two syllables, BAR-lee, stress on BAR. Use the open ɑ of 'father' plus a full American r, then a clear l and a short 'ee'. Make sure the r and l are both heard.",
+          "fastSpeechFeatures": [
+            "The r and l sit side by side: the tongue moves from the bunched r to the tip-up l with no vowel between them.",
+            "In 'barley soup' the final vowel links smoothly into s."
+          ],
+          "intonationAndChunking": "Alone: BAR↘-ley. In 'PEARL BARley' both get beats with the main one on BAR; in 'BARley tea' the main stress stays on BAR.",
+          "keyDifference": "Pronounce both r and l: 'BAR-lee', not 'BA-lee' or 'BA-ree'."
         },
-        "usageNotes": "⚠️ 海报标音 ['ba:rli] 用 a: 代替 /ɑ/，本卡已重标为 ˈbɑrli。barley 与 barely 只差一个字母、发音也不同：大麦是 ˈbɑrli，barely（几乎不）是 ˈbɛrli。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "barley",
+              "explanation": "Mass noun: 'a cup of barley', 'fields of barley', 'a grain of barley'; no plural in normal use. Common modifier: 'barley soup', 'barley tea', 'barley malt'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home cook ladles thick beef and barley soup with plump pale barley grains into a bowl on a stovetop, steam rising; close-up, warm kitchen light on a winter evening. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɑrli/"
       }
     },
     {
       "id": "09",
       "word": "taro",
       "chinese": "芋头",
-      "ipa": "ˈtɑroʊ",
+      "ipa": "/ˈtɑroʊ/",
       "image": "vocab/crops/09.webp",
       "analysis": {
-        "sense": "A starchy tropical root with brown skin and white or purple-flecked flesh, steamed, mashed, or used in desserts and bubble tea.",
-        "definition": "A tropical root vegetable cooked like a potato; in the US it is best known as the purple flavor in taro bubble tea and Asian desserts.",
-        "examples": [
-          "Taro bubble tea is her go-to order.",
-          "The taro is steamed and mashed into a smooth paste."
-        ],
-        "forms": [
-          "taros"
-        ],
-        "wordFamily": [
-          {
-            "word": "taro ball",
-            "pos": "noun",
-            "chinese": "芋圆"
-          },
-          {
-            "word": "taro paste",
-            "pos": "noun",
-            "chinese": "芋泥"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "yam"
-        ],
-        "history": "源自波利尼西亚语言（毛利语、塔希提语）taro，是太平洋岛民种了上千年的主粮作物名称，随海上贸易原样进入英语。",
-        "mnemonic": "taro 的读音像『他-肉』的英文版？更靠谱的记法：taro bubble tea 那杯紫色奶茶，紫色来自 taro。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'taro' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "在美国日常语境里多见于奶茶店与亚洲超市，奶茶爱好者必识。"
-        },
+        "translation": "芋头；芋艿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，词源在太平洋岛屿；在美国因奶茶文化而大幅流行。",
+          "explanation": "Yes — 'taro' is the name Americans use for this root, best known in the US as a bubble tea flavor and in Hawaiian poi.",
           "evidence": [
-            "美国奶茶店菜单上的 taro milk tea",
-            "夏威夷传统食物 poi 由 taro 制成"
+            "US bubble tea shops list 'taro milk tea', which many Americans know as the purple flavor.",
+            "In Hawaii, taro (kalo) is a staple, mashed into poi.",
+            "Asian grocers sell whole taro root, sometimes labeled 'eddo' or 'dasheen' for certain varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "taro",
+            "chinese": "芋头",
+            "ipa": "/ˈtɑroʊ/",
+            "originalMeaning": "The starchy root (corm) of a tropical plant with brown hairy skin and white or purple-flecked flesh, eaten cooked and used in desserts; uncountable as food, countable for whole roots.",
+            "synonyms": [
+              "taro root",
+              "dasheen",
+              "eddo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll get a large taro milk tea with boba, please.",
+              "Steamed taro has a soft, slightly sweet, nutty texture."
+            ],
+            "historicalEvolution": "Borrowed in the 1700s from Polynesian languages (compare Tahitian and Maori 'taro'), through European voyagers in the Pacific. The crop itself was domesticated thousands of years ago in Southeast Asia."
+          },
+          {
+            "term": "taro milk tea",
+            "chinese": "芋头奶茶；香芋奶茶",
+            "ipa": "/ˈtɑroʊ ˈmɪlk ˌti/",
+            "originalMeaning": "A sweet milky tea flavored with taro, usually lavender-colored and served with tapioca pearls; a top seller at American boba shops.",
+            "synonyms": [
+              "taro bubble tea",
+              "taro boba"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Taro milk tea is purple because many shops use a powder with coloring.",
+              "My niece orders taro milk tea every time we walk past the mall."
+            ],
+            "historicalEvolution": "Taro drinks came to the US with Taiwanese bubble tea in the 1990s and became mainstream in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɑ roʊ",
-          "fastIpa": "ˈtɑroʊ",
-          "notes": "重音在第一音节；美式读 /ˈtɑroʊ/，尾音是 /oʊ/ 不是英式的 /əʊ/。"
+          "slowIpa": "/ˈtɑ.roʊ/",
+          "fastIpa": "/ˈtɑroʊ/",
+          "carefulSpeakerGuide": "Two syllables, TAH-roh, stress on the first. Many Americans also say TARE-oh /ˈtɛroʊ/; both are accepted. Aspirate the t, use an American r (not a tapped or rolled one), and end with the gliding 'oh'.",
+          "fastSpeechFeatures": [
+            "The t is strongly aspirated: /ˈtʰɑroʊ/.",
+            "In 'taro milk tea' the final glide links smoothly into m."
+          ],
+          "intonationAndChunking": "Alone: TA↘-ro. In 'TAro milk TEA' the main beats fall on TA and TEA.",
+          "keyDifference": "Use an American r, not a Spanish-style tap or an l, and end with 'oh' rather than a flat 'o'."
         },
-        "usageNotes": "⚠️ 海报标音把首元音 ɑː 拖长，本卡按美式 ˈtɑroʊ 重标。生 taro 含草酸钙结晶，必须煮熟才能吃。在亚洲超市里别与 yam（山药）混淆，两者口感差别很大。"
+        "grammar": {
+          "structure": "Noun, uncountable as food and countable for whole roots",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "taro",
+              "explanation": "Uncountable as food: 'some taro', 'mashed taro', 'taro-flavored'. Countable for whole roots: 'three taros' or more often 'three taro roots'. Common modifier: 'taro milk tea', 'taro chips', 'taro root'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman at a bubble tea shop counter receives a clear cup of lavender taro milk tea with black tapioca pearls at the bottom, a few whole brown taro roots displayed beside the register; medium shot, bright indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɑroʊ/"
       }
     },
     {
       "id": "10",
       "word": "oats",
       "chinese": "燕麦",
-      "ipa": "oʊts",
+      "ipa": "/oʊts/",
       "image": "vocab/crops/10.webp",
       "analysis": {
-        "sense": "The grains of the oat plant, usually rolled or steel-cut and eaten as oatmeal, granola, and baked goods.",
-        "definition": "The seeds of the oat plant, sold rolled, steel-cut, or ground, and eaten mainly as breakfast cereal, oatmeal, and oat milk.",
-        "examples": [
-          "I eat oats with berries for breakfast almost every day.",
-          "These cookies are made with rolled oats."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "oat",
-            "pos": "noun",
-            "chinese": "燕麦（单粒或植株）"
-          },
-          {
-            "word": "oatmeal",
-            "pos": "noun",
-            "chinese": "燕麦粥"
-          },
-          {
-            "word": "oat milk",
-            "pos": "noun",
-            "chinese": "燕麦奶"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "oath"
-        ],
-        "history": "源自古英语 āte（燕麦粒）；英语里 oats 习惯以复数形式出现，就像它在碗里从来不是一粒，而是一把一把的样子。",
-        "mnemonic": "oats 结尾的 s 不是装饰：燕麦总是一大把出现，复数形式就是它当食物时的标准长相。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'oats' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "早餐语境高频词，oatmeal、oat milk 都由它派生。"
-        },
+        "translation": "燕麦",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；燕麦早餐在两种英语文化里都很日常。",
+          "explanation": "Yes — 'oats' is the standard American word for the grain, usually plural; the cooked breakfast is 'oatmeal'.",
           "evidence": [
-            "美国早餐经典 oatmeal 就是用 oats 煮的",
-            "美国咖啡店菜单上 oat milk latte 已是标配"
+            "US stores sell 'rolled oats', 'old-fashioned oats', 'quick oats' and 'steel-cut oats'.",
+            "Americans call the hot cereal 'oatmeal'; 'porridge' sounds British or old-fashioned to them.",
+            "The singular 'oat' appears mainly as a modifier: 'oat milk', 'oat bran'."
           ]
         },
+        "terms": [
+          {
+            "term": "oats",
+            "chinese": "燕麦",
+            "ipa": "/oʊts/",
+            "originalMeaning": "The grain of a cereal grass, usually sold rolled, steel-cut or ground and eaten as oatmeal, granola and in baking; also the crop. Plural in form.",
+            "synonyms": [
+              "rolled oats",
+              "oatmeal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I soak oats in milk overnight so breakfast is ready when I wake up.",
+              "Add a cup of oats to the cookie dough for extra chew."
+            ],
+            "historicalEvolution": "From Old English 'āte' (plural 'ātan'), of uncertain further origin. Long associated with animal feed and Scottish cooking, oats became an American breakfast staple through packaged rolled oats in the late 1800s."
+          },
+          {
+            "term": "overnight oats",
+            "chinese": "隔夜燕麦",
+            "ipa": "/ˌoʊvɚˈnaɪt ˈoʊts/",
+            "originalMeaning": "Uncooked rolled oats soaked in milk or yogurt in the fridge overnight and eaten cold for breakfast.",
+            "synonyms": [
+              "soaked oats",
+              "muesli"
+            ],
+            "antonyms": [
+              "hot oatmeal"
+            ],
+            "examples": [
+              "I make five jars of overnight oats on Sunday for the workweek.",
+              "Overnight oats with peanut butter and banana taste like dessert."
+            ],
+            "historicalEvolution": "Based on Swiss Bircher muesli of the early 1900s; the name 'overnight oats' spread through American food blogs and social media in the 2010s."
+          },
+          {
+            "term": "sow your wild oats",
+            "chinese": "年少轻狂；（年轻时）放纵享乐",
+            "ipa": "/ˌsoʊ jɚ ˌwaɪld ˈoʊts/",
+            "originalMeaning": "To have a period of carefree, often sexually adventurous behavior while young, before settling down; informal and somewhat old-fashioned.",
+            "synonyms": [
+              "live it up",
+              "have your fling",
+              "party hard"
+            ],
+            "antonyms": [
+              "settle down"
+            ],
+            "examples": [
+              "He sowed his wild oats in his twenties and got married at thirty-five.",
+              "Her parents hoped she'd sow her wild oats in college and then focus on her career."
+            ],
+            "historicalEvolution": "Wild oats are a useless weed, so sowing them was a waste of effort; the image of foolish youthful behavior is recorded in English from the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "oʊts",
-          "fastIpa": "oʊts",
-          "notes": "单音节 /oʊts/，以双元音 /oʊ/ 开头，/ts/ 收尾干净，别读成 /u/ 长音。"
+          "slowIpa": "/ˈoʊts/",
+          "fastIpa": "/oʊts/",
+          "carefulSpeakerGuide": "One syllable, OATS. Begin with the gliding diphthong 'oh' that rounds toward 'oo', then a tight 'ts' cluster. Do not add a vowel after s.",
+          "fastSpeechFeatures": [
+            "The t is very short, often just a stop before s: /oʊʔts/ or /oʊts/.",
+            "In 'rolled oats' the d links into the vowel: /ˌroʊl ˈdoʊts/ heard as 'rol-doats'."
+          ],
+          "intonationAndChunking": "Alone: OATS↘. In 'ROLLED oats' or 'STEEL-cut oats' the modifier takes the main stress; in 'overnight OATS' the stress falls on OATS.",
+          "keyDifference": "Keep the final 'ts' crisp and use the gliding 'oh' (not a flat 'o'): 'ohts', not 'ou-si'."
         },
-        "usageNotes": "⚠️ 海报标音 [oots] 把 /oʊ/ 写成了 oo，本卡已订正为 oʊts。作为食物时 oats 用复数形式；单说一株或一粒燕麦才用单数 oat。"
+        "grammar": {
+          "structure": "Plural-only noun in everyday use (singular 'oat' mainly as a modifier)",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "oats",
+              "explanation": "Takes plural agreement: 'Oats are cheap', 'a cup of oats'. Not counted with numbers ('three oats' is wrong). The singular 'oat' appears as a modifier: 'oat milk', 'oat bran', 'oat flour'. 'Oatmeal' is uncountable and names the cooked cereal or ground oats."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person at a kitchen counter in the morning pours rolled oats from a glass jar into a bowl, a pot of steaming oatmeal and sliced bananas nearby; close-up, bright natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊts/"
       }
     },
     {
       "id": "11",
       "word": "sesame",
       "chinese": "芝麻",
-      "ipa": "ˈsɛsəmi",
+      "ipa": "/ˈsɛsəmi/",
       "image": "vocab/crops/11.webp",
       "analysis": {
-        "sense": "Tiny oval seeds, white or black, used on buns, in oils, and in tahini.",
-        "definition": "The small flat seeds of a tropical plant, valued for their nutty flavor in baking, sesame oil, and tahini paste.",
-        "examples": [
-          "Sesame seeds top the burger buns.",
-          "A drizzle of sesame oil finishes the dish."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sesame oil",
-            "pos": "noun",
-            "chinese": "芝麻油"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tahini"
-        ],
-        "history": "经拉丁语源自希腊语 sēsamon，芝麻是人类最早栽培的油料作物之一，《一千零一夜》里『芝麻开门』借的正是它。",
-        "mnemonic": "SES-uh-mee：芝麻开门 Open Sesame，重音在第一音节。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'sesame' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "食品日常词，汉堡面包、芝麻油、tahini 语境高频。"
-        },
+        "translation": "芝麻",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食品标签自 2023 年起把 sesame 列为主要过敏原。",
+          "explanation": "Yes — 'sesame' is the standard American word for the seeds and the plant, usually heard as 'sesame seeds' or 'sesame oil'.",
           "evidence": [
-            "美国 FDA 把 sesame 列为第九大主要过敏原",
-            "汉堡包 sesame seed bun 是标配"
+            "American burger buns are famously topped with 'sesame seeds'.",
+            "Sesame is one of the major food allergens required on US labels since 2023.",
+            "The children's show 'Sesame Street' makes the word familiar to nearly every American."
           ]
         },
+        "terms": [
+          {
+            "term": "sesame",
+            "chinese": "芝麻",
+            "ipa": "/ˈsɛsəmi/",
+            "originalMeaning": "A tropical plant grown for its small oval seeds, white or black, used for their nutty flavor in baking, oil and tahini; also the seeds collectively. Uncountable.",
+            "synonyms": [
+              "sesame seeds",
+              "benne"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sprinkle some toasted sesame over the noodles before serving.",
+              "The menu marks every dish that contains sesame because of allergies."
+            ],
+            "historicalEvolution": "From Greek 'sēsamon', of Semitic origin, through Latin. It entered English in the 1400s; in the American South the seeds were also called 'benne', a word brought from West Africa."
+          },
+          {
+            "term": "sesame oil",
+            "chinese": "芝麻油；香油",
+            "ipa": "/ˈsɛsəmi ˌɔɪl/",
+            "originalMeaning": "Oil pressed from sesame seeds; toasted sesame oil is dark and strongly flavored and is used in small amounts to finish Asian dishes.",
+            "synonyms": [
+              "toasted sesame oil"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A few drops of sesame oil make the cucumber salad taste restaurant-quality.",
+              "Don't fry with toasted sesame oil, since it burns easily."
+            ],
+            "historicalEvolution": "Sesame oil is among the oldest pressed oils; it became a standard item in American supermarkets as Chinese, Korean and Japanese cooking spread in the 20th century."
+          },
+          {
+            "term": "open sesame",
+            "chinese": "芝麻开门",
+            "ipa": "/ˌoʊpən ˈsɛsəmi/",
+            "originalMeaning": "A magic password that opens a door, or figuratively any easy means of gaining access or success; from the 'Ali Baba' story. Playful.",
+            "synonyms": [
+              "magic key",
+              "golden ticket",
+              "passport"
+            ],
+            "antonyms": [
+              "dead end"
+            ],
+            "examples": [
+              "He said 'open sesame' as the garage door rose, and the kids cracked up.",
+              "An Ivy League degree isn't an open sesame to every job."
+            ],
+            "historicalEvolution": "From the English translations of 'Ali Baba and the Forty Thieves', a tale added to 'The Thousand and One Nights' in the early 1700s; the figurative use followed in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛs ə mi",
-          "fastIpa": "ˈsɛsəmi",
-          "notes": "三音节重音在前，尾音 /mi/，别按拼写读成『西萨米』。"
+          "slowIpa": "/ˈsɛs.ə.mi/",
+          "fastIpa": "/ˈsɛsəmi/",
+          "carefulSpeakerGuide": "Three syllables, SES-uh-mee, stress on the first. The first vowel is short ɛ as in 'bed'. The middle is a weak schwa, and the final 'e' is pronounced as 'ee', not silent.",
+          "fastSpeechFeatures": [
+            "The middle schwa is very short: /ˈsɛsəmi/ can sound like 'SES-mee'.",
+            "In 'sesame oil' the final 'ee' glides into the vowel of 'oil' with a slight y sound."
+          ],
+          "intonationAndChunking": "Alone: SES↘-a-me. In 'SESame seeds' the main stress stays on SES; in 'open SESame↘' the fall lands on SES.",
+          "keyDifference": "Say all three syllables and stress the first: 'SES-uh-mee', not 'se-SAME' or 'sez-am'."
         },
-        "usageNotes": "海报标音基本正确，本卡按美式写 ˈsɛsəmi。⚠️ 芝麻在美国是法定主要过敏原，包装上会特别标注。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sesame",
+              "explanation": "Mass noun: 'a sprinkle of sesame', 'contains sesame'. To count, say 'sesame seeds' ('a teaspoon of sesame seeds'). Common modifier: 'sesame oil', 'sesame paste', 'sesame bagel', 'sesame chicken'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a cook's fingers sprinkling white and black sesame seeds over a bowl of glossy noodles, a small dish of seeds beside it on a dark wooden table; warm side light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛsəmi/"
       }
     },
     {
       "id": "12",
       "word": "millet",
       "chinese": "小米",
-      "ipa": "ˈmɪlɪt",
+      "ipa": "/ˈmɪlɪt/",
       "image": "vocab/crops/12.webp",
       "analysis": {
-        "sense": "A group of small round grains from grasses, cooked like rice or porridge; the classic grain for Chinese millet porridge.",
-        "definition": "Small round seeds of several grasses, cooked whole as porridge or a rice substitute; the type used for Chinese millet porridge is mainly foxtail millet.",
-        "examples": [
-          "Millet porridge is a classic breakfast in northern China.",
-          "She swapped rice for millet to add variety to her meals."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "foxtail millet",
-            "pos": "noun",
-            "chinese": "粟；谷子"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sorghum"
-        ],
-        "history": "源自古法语 millet，来自拉丁语 milium（粟）；小米类谷物在欧亚大陆被种植了几千年，是最古老的主食之一。",
-        "mnemonic": "millet 里两个 i 都是短音：mi-lit 两小粒蹦出来，正像一碗小米的颗粒感。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'millet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "食品与健康饮食语境词，超市谷物区和菜谱里都常见。"
-        },
+        "translation": "小米；粟",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健康食品语境里 millet 是常驻谷物。",
+          "explanation": "Yes — 'millet' is the standard American word, but most Americans know it vaguely as birdseed or a health-food grain rather than a breakfast staple.",
           "evidence": [
-            "美国超市健康谷物区出售 hulled millet",
-            "小米粥在英文食谱里通称 millet porridge"
+            "Millet is a common ingredient in American birdseed mixes.",
+            "Health-food stores sell it as a gluten-free whole grain; recipes call for 'cooked millet' or 'millet porridge'.",
+            "The Chinese breakfast grain is mostly foxtail millet; Americans rarely make that distinction."
           ]
         },
+        "terms": [
+          {
+            "term": "millet",
+            "chinese": "小米",
+            "ipa": "/ˈmɪlɪt/",
+            "originalMeaning": "The small, round seeds of several cereal grasses, cooked whole as porridge or a rice substitute, or used as birdseed; also the plants. Uncountable.",
+            "synonyms": [
+              "foxtail millet",
+              "proso millet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My mom makes millet porridge whenever someone in the family is sick.",
+              "The bird feeder mix is mostly millet and sunflower seeds."
+            ],
+            "historicalEvolution": "From French 'millet', a diminutive of 'mil', from Latin 'milium'. One of the oldest cultivated grains in China, it entered English in the 1400s."
+          },
+          {
+            "term": "millet porridge",
+            "chinese": "小米粥",
+            "ipa": "/ˈmɪlɪt ˈpɔrɪdʒ/",
+            "originalMeaning": "A soft, yellowish porridge of millet boiled in water, a traditional breakfast and comfort food in northern China.",
+            "synonyms": [
+              "millet congee",
+              "millet gruel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Millet porridge with a little brown sugar is my go-to breakfast in the winter.",
+              "The Chinese restaurant serves millet porridge only on weekend mornings."
+            ],
+            "historicalEvolution": "A descriptive English name for the northern Chinese dish; 'porridge' is the British-leaning word, but Americans use it for East Asian grain dishes alongside 'congee'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɪ lɪt",
-          "fastIpa": "ˈmɪlɪt",
-          "notes": "两音节都读短促的 /ɪ/，重音在第一音节，别把任何一节拖成长音。"
+          "slowIpa": "/ˈmɪl.ɪt/",
+          "fastIpa": "/ˈmɪlɪt/",
+          "carefulSpeakerGuide": "Two syllables, MIL-it, stress on the first. Both vowels are the short lax ɪ of 'sit', not 'ee'. The l is clear between the vowels, and the t at the end is a light stop.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottalized: /ˈmɪlɪʔ/.",
+            "Before a vowel the t may flap: 'millet is' as /ˈmɪlɪɾ ɪz/."
+          ],
+          "intonationAndChunking": "Alone: MIL↘-let. In 'MILlet PORridge' both words get a beat with the stronger on POR; in 'FOXtail millet' the modifier takes the stress.",
+          "keyDifference": "Use short vowels (MIL-it), not 'mee-lay' as in French, and do not drop the final t entirely."
         },
-        "usageNotes": "海报标音基本正确，本卡按美式写 ˈmɪlɪt。millet 是粟类谷物的统称，中文『小米』特指其中最常见的一种。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "millet",
+              "explanation": "Mass noun: 'a cup of millet', 'cooked millet', no plural in everyday use (botanists say 'millets' for species). Common modifier: 'millet porridge', 'millet flour'. Do not confuse with 'mullet' (a fish or a hairstyle)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a steaming bowl of golden millet porridge on a breakfast table in a Chinese home, a spoon lifting some porridge, small plates of pickles nearby; close-up, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɪlɪt/"
       }
     },
     {
       "id": "13",
       "word": "peanut",
       "chinese": "花生",
-      "ipa": "ˈpinʌt",
+      "ipa": "/ˈpinʌt/",
       "image": "vocab/crops/13.webp",
       "analysis": {
-        "sense": "A legume whose pods ripen underground, eaten roasted or ground into peanut butter.",
-        "definition": "The edible seed of a legume that buries its pods in soil; a staple snack and the base of peanut butter, despite not being a true nut.",
-        "examples": [
-          "Peanut butter sandwiches are a lunchbox classic.",
-          "He is allergic to peanuts."
-        ],
-        "forms": [
-          "peanuts"
-        ],
-        "wordFamily": [
-          {
-            "word": "peanut butter",
-            "pos": "noun",
-            "chinese": "花生酱"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "almond",
-          "cashew"
-        ],
-        "history": "pea（豌豆）+ nut（坚果）的复合词，因其豆科身份得名；原产南美，乔治·华盛顿·卡弗在美国推广了花生的上百种用途。",
-        "mnemonic": "pea（豌豆）+ nut（坚果）：其实是豆子，不是坚果。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'peanut' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "零食与过敏语境高频词，peanut butter 是美国国民食品。"
-        },
+        "translation": "花生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；英式口语也说 groundnut，但 peanut 更常见。",
+          "explanation": "Yes — 'peanut' is the everyday word in both American and British English; British speakers also say 'groundnut' in farming contexts and 'monkey nut' for peanuts in the shell.",
           "evidence": [
-            "美国学校常设 peanut-free 教室",
-            "peanut butter and jelly 是经典三明治"
+            "Peanuts and peanut butter are iconic American foods; ballparks sell 'peanuts and Cracker Jack'.",
+            "'Peanut allergy' is a major public-health term in the US, with 'peanut-free' schools and flights.",
+            "Common idioms: 'work for peanuts', 'the peanut gallery'."
           ]
         },
+        "terms": [
+          {
+            "term": "peanut",
+            "chinese": "花生",
+            "ipa": "/ˈpiˌnʌt/",
+            "originalMeaning": "The edible seed of a legume whose pods ripen underground, eaten roasted or made into peanut butter and oil; not a true nut botanically. Countable.",
+            "synonyms": [
+              "groundnut",
+              "goober"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We shelled roasted peanuts and threw the shells on the floor of the bar.",
+              "Is there any peanut in this sauce? My son is allergic."
+            ],
+            "historicalEvolution": "An American compound of 'pea' and 'nut', recorded around 1800, because the seed grows in a pod like a pea and tastes like a nut. The plant came from South America, reaching North America through Africa."
+          },
+          {
+            "term": "peanut butter",
+            "chinese": "花生酱",
+            "ipa": "/ˈpinʌt ˌbʌɾɚ/",
+            "originalMeaning": "A paste made from ground roasted peanuts, sold smooth or crunchy; an American pantry staple, eaten in sandwiches and snacks.",
+            "synonyms": [
+              "nut butter"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A peanut butter and jelly sandwich was my lunch every day in elementary school.",
+              "Do you like your peanut butter creamy or crunchy?"
+            ],
+            "historicalEvolution": "Developed in the late 1800s in North America and popularized as a cheap protein in the early 20th century; 'PB&J' became a national shorthand."
+          },
+          {
+            "term": "work for peanuts",
+            "chinese": "拿微薄的工资干活",
+            "ipa": "/ˌwɝk fɚ ˈpiˌnʌts/",
+            "originalMeaning": "To work for very little money; 'peanuts' here means a trivial amount. Informal.",
+            "synonyms": [
+              "work for next to nothing",
+              "work for chump change"
+            ],
+            "antonyms": [
+              "make a killing",
+              "earn big bucks"
+            ],
+            "examples": [
+              "Interns at the magazine basically work for peanuts.",
+              "I'm not going to work for peanuts after ten years of experience."
+            ],
+            "historicalEvolution": "'Peanuts' meaning a small or worthless amount is recorded in American English from the 1930s, since peanuts were cheap snacks."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpi nʌt",
-          "fastIpa": "ˈpinʌt",
-          "notes": "两音节重音在前，第二音节 /nʌt/ 元音是 /ʌ/。"
+          "slowIpa": "/ˈpi.ˌnʌt/",
+          "fastIpa": "/ˈpinʌt/",
+          "carefulSpeakerGuide": "Two syllables, PEE-nut, main stress on PEE. The first vowel is a long 'ee'; the second is the short ʌ of 'cup'. The final t is a light stop.",
+          "fastSpeechFeatures": [
+            "The t before 'butter' is unreleased or glottalized: /ˈpinʌʔ ˌbʌɾɚ/.",
+            "In 'peanut butter' the tt in 'butter' is flapped: /ˈbʌɾɚ/."
+          ],
+          "intonationAndChunking": "Alone: PEA↘-nut. In 'PEAnut butter' the main stress stays on PEA; in 'work for PEAnuts↘' the fall lands on PEA.",
+          "keyDifference": "Stress the first syllable and keep the second as 'nut', not 'nat' or 'noot'."
         },
-        "usageNotes": "海报标音基本正确，本卡按美式写 ˈpinʌt。⚠️ 花生是豆科植物不是坚果，过敏标注里与 tree nuts 分开列。"
+        "grammar": {
+          "structure": "Countable noun (uncountable as an ingredient)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "peanut",
+              "explanation": "Plural 'peanuts': 'a handful of peanuts', 'a bag of peanuts'. Uncountable when meaning the ingredient: 'This contains peanut'. Common modifier: 'peanut butter', 'peanut oil', 'peanut allergy'. Informal plural 'peanuts' also means a tiny amount of money."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a baseball stadium, a fan cracks open a roasted peanut shell from a paper bag on his lap, the green field blurred behind him; medium close-up, bright afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpinʌt/"
       }
     },
     {
       "id": "14",
       "word": "soybean",
       "chinese": "大豆",
-      "ipa": "ˈsɔɪbin",
+      "ipa": "/ˈsɔɪbin/",
       "image": "vocab/crops/14.webp",
       "analysis": {
-        "sense": "The protein-rich bean of the soy plant, eaten whole or turned into tofu, soy milk, soy sauce, and oil.",
-        "definition": "A small round bean from East Asia that is a major source of plant protein and oil, used in foods like tofu, tempeh, edamame, and soy sauce.",
-        "examples": [
-          "Soybeans are the main ingredient in tofu and soy milk.",
-          "Farmers in Iowa grow corn and soybeans on a huge scale."
-        ],
-        "forms": [
-          "soybeans"
-        ],
-        "wordFamily": [
-          {
-            "word": "soy",
-            "pos": "noun",
-            "chinese": "大豆；豆制品（统称）"
-          },
-          {
-            "word": "soy milk",
-            "pos": "noun",
-            "chinese": "豆浆"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "edamame"
-        ],
-        "history": "soy 来自日语 shōyu（酱油）一词经荷兰语转入英语，bean 是古英语 bēan（豆）；原产东亚的大豆先是靠酱油被西方认识，后来整颗豆子就叫了 soybean。",
-        "mnemonic": "soybean = soy（大豆）+ bean（豆）：能做成酱油、豆腐的那种豆，就是大豆。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'soybean' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "食品与农业语境的标准词，超市、菜谱和农业新闻里都用 soybean。"
-        },
+        "translation": "大豆；黄豆",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式标准词头是 soybean（一个词）；英式更常写 soya bean 或单独用 soya。",
+          "explanation": "Yes — 'soybean' is the American word; British English more often says 'soya bean' and 'soya'.",
           "evidence": [
-            "美国超市豆制品区标的是 soybeans 与 soy milk",
-            "英式食品包装上常见 soya bean 写法"
+            "US agriculture and news use 'soybeans' ('soybean exports', 'soybean futures'); the US is one of the world's top producers.",
+            "Americans say 'soy milk', 'soy sauce' and 'soy protein', where British English often says 'soya'.",
+            "Young green soybeans in the pod are called 'edamame' on American menus."
           ]
         },
+        "terms": [
+          {
+            "term": "soybean",
+            "chinese": "大豆；黄豆",
+            "ipa": "/ˈsɔɪˌbin/",
+            "originalMeaning": "The protein-rich bean of an East Asian legume, used whole or processed into tofu, soy milk, soy sauce, oil and animal feed; also the plant. Countable.",
+            "synonyms": [
+              "soya bean",
+              "soy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Much of the soybean crop in Illinois ends up as animal feed.",
+              "She soaks dried soybeans overnight to make her own soy milk."
+            ],
+            "historicalEvolution": "'Soy' comes through Dutch 'soja' from Japanese 'shōyu' (soy sauce), which goes back to Chinese. 'Soybean' appears in American English in the late 1800s and became a major US crop in the 20th century."
+          },
+          {
+            "term": "edamame",
+            "chinese": "毛豆",
+            "ipa": "/ˌɛdəˈmɑmeɪ/",
+            "originalMeaning": "Young green soybeans cooked in the pod and usually salted, eaten as a snack or appetizer; the common American menu word for them.",
+            "synonyms": [
+              "green soybeans",
+              "soybeans in the pod"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We started with a bowl of salted edamame at the sushi bar.",
+              "My kids eat frozen edamame like candy."
+            ],
+            "historicalEvolution": "Borrowed from Japanese, literally 'branch bean'; it spread in the US with sushi restaurants from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɔɪ bin",
-          "fastIpa": "ˈsɔɪbin",
-          "notes": "重音在第一音节；soy 读 /sɔɪ/ 双元音滑到位，bean 读 /bin/ 短促收尾，别拖成长音。"
+          "slowIpa": "/ˈsɔɪ.ˌbin/",
+          "fastIpa": "/ˈsɔɪbin/",
+          "carefulSpeakerGuide": "Two syllables, SOY-bean, main stress on SOY. 'Soy' rhymes with 'boy'. 'Bean' has a long tense 'ee' and ends in a clear n.",
+          "fastSpeechFeatures": [
+            "The diphthong in 'soy' glides straight into b with no pause.",
+            "In the plural, the final n links into z: /ˈsɔɪbinz/."
+          ],
+          "intonationAndChunking": "Alone: SOY↘-bean. In 'SOYbean OIL' the strongest beat goes on OIL; in 'SOYbean farmers' it stays on SOY.",
+          "keyDifference": "Keep 'bean' long (been-like 'ee') and finish with n, not 'ng': 'SOY-been', not 'SOY-bing'."
         },
-        "usageNotes": "⚠️ 海报标音把 bean 部分写成长音 iː，本卡已按美式 ˈsɔɪbin 收录。大豆在青毛豆阶段采收就是 edamame（毛豆），是同一植物的不同采收期。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "soybean",
+              "explanation": "Plural 'soybeans': 'a field of soybeans', 'a pound of soybeans'. Often plural for the crop: 'Soybeans are traded on the commodities market'. Modifier: 'soybean oil', 'soybean meal'. The shortened 'soy' is used for products ('soy milk', 'soy sauce'). Also written 'soy bean'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a farmer kneels in a green Midwest soybean field, opening a fuzzy pod to show the round beans inside, rows stretching to the horizon; medium shot, warm late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɔɪbin/"
       }
     },
     {
       "id": "15",
       "word": "potato",
       "chinese": "土豆",
-      "ipa": "pəˈteɪtoʊ",
+      "ipa": "/pəˈteɪɾoʊ/",
       "image": "vocab/crops/15.webp",
       "analysis": {
-        "sense": "A starchy round vegetable that grows underground, eaten boiled, baked, mashed, or fried.",
-        "definition": "The world's most versatile tuber: baked, mashed, fried, or chipped, it anchors everything from steak dinners to fast-food fries.",
-        "examples": [
-          "Baked potatoes with sour cream are a steakhouse classic.",
-          "He peeled the potatoes for the soup."
-        ],
-        "forms": [
-          "potatoes"
-        ],
-        "wordFamily": [
-          {
-            "word": "mashed potatoes",
-            "pos": "noun",
-            "chinese": "土豆泥"
-          },
-          {
-            "word": "potato chips",
-            "pos": "noun",
-            "chinese": "薯片"
-          }
-        ],
-        "synonyms": [
-          "spud"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tomato"
-        ],
-        "history": "源自西班牙语 patata，融合泰诺语 batata（甘薯）与克丘亚语 papa（土豆），16 世纪随哥伦布大交换从美洲传遍世界，最后成了全球第四大主粮。",
-        "mnemonic": "potato 和 tomato 只差一个字母的开头：一个长在地下（potato），一个挂在藤上（tomato）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'potato' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；复数 potatoes 要加 -es，是拼写小陷阱。"
-        },
+        "translation": "土豆；马铃薯",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国俚语里 potato 也写作 spud，couch potato（沙发土豆）是国民级习语。",
+          "explanation": "Yes — 'potato' is the standard American word for the vegetable and the plant.",
           "evidence": [
-            "美式习语 couch potato",
-            "快餐说法 fries 来自 French fries（炸薯条）"
+            "Americans name dishes with it: 'mashed potatoes', 'baked potato', 'potato salad'.",
+            "Casual US speech also uses 'spud' (informal) and 'tater' (Southern, folksy), as in 'tater tots'.",
+            "Note the American terms 'French fries' (British 'chips') and 'potato chips' (British 'crisps')."
           ]
         },
+        "terms": [
+          {
+            "term": "potato",
+            "chinese": "土豆；马铃薯",
+            "ipa": "/pəˈteɪtoʊ/",
+            "originalMeaning": "The starchy underground tuber of a plant native to the Andes, eaten boiled, baked, mashed or fried; also the plant. Countable, plural 'potatoes'.",
+            "synonyms": [
+              "spud",
+              "tater",
+              "white potato"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll have the steak with a baked potato and a side salad.",
+              "Peel the potatoes and cut them into cubes before boiling them."
+            ],
+            "historicalEvolution": "From Spanish 'patata', a blend of Taino 'batata' (sweet potato) and Quechua 'papa'. English first used 'potato' for the sweet potato in the 1500s; the Andean white potato took over the name by the 1700s."
+          },
+          {
+            "term": "couch potato",
+            "chinese": "电视迷；懒散久坐的人",
+            "ipa": "/ˈkaʊtʃ pəˌteɪtoʊ/",
+            "originalMeaning": "A person who spends a lot of time sitting on the couch watching TV and getting little exercise; informal, mildly mocking American expression.",
+            "synonyms": [
+              "slacker",
+              "homebody",
+              "lazybones"
+            ],
+            "antonyms": [
+              "gym rat",
+              "go-getter"
+            ],
+            "examples": [
+              "I turn into a total couch potato every winter.",
+              "He was a couch potato until he started training for a 5K."
+            ],
+            "historicalEvolution": "Coined in American English in the 1970s, playing on 'boob tube' (TV) and the image of a potato sitting still; it was quickly adopted worldwide."
+          },
+          {
+            "term": "hot potato",
+            "chinese": "烫手山芋；棘手问题",
+            "ipa": "/ˌhɑt pəˈteɪtoʊ/",
+            "originalMeaning": "A controversial or awkward issue that nobody wants to deal with; literally, a potato too hot to hold. Common in American political journalism.",
+            "synonyms": [
+              "thorny issue",
+              "can of worms",
+              "touchy subject"
+            ],
+            "antonyms": [
+              "non-issue"
+            ],
+            "examples": [
+              "Immigration reform has been a political hot potato for decades.",
+              "Nobody on the team wanted the budget cuts, so the decision got passed around like a hot potato."
+            ],
+            "historicalEvolution": "From the older phrase 'drop like a hot potato', recorded in the 1800s; the noun use for a controversial issue developed in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pə ˈteɪ toʊ",
-          "fastIpa": "pəˈteɪtoʊ",
-          "notes": "重音在第二音节；首音节弱读 /pə/，结尾读 /toʊ/，不要读成英式的 /təʊ/ 平调。"
+          "slowIpa": "/pə.ˈteɪ.toʊ/",
+          "fastIpa": "/pəˈteɪɾoʊ/",
+          "carefulSpeakerGuide": "Three syllables, puh-TAY-toh, stress on TAY. The first syllable is a weak 'puh'. TAY has the diphthong 'ay' with an aspirated t. The last syllable is 'toh' or, in fast speech, a flapped 'doh'.",
+          "fastSpeechFeatures": [
+            "The second t is flapped: /pəˈteɪɾoʊ/, sounding like 'puh-TAY-doh'.",
+            "The first vowel can nearly disappear: /pˈteɪɾoʊ/ in quick speech."
+          ],
+          "intonationAndChunking": "Alone: po-TA↘-to. In 'MASHED poTAtoes' both get beats with the main one on TA; in 'COUCH potato' the stress shifts to COUCH.",
+          "keyDifference": "Keep the first syllable weak and stress TAY: not 'PO-TA-TO' with three equal beats."
         },
-        "usageNotes": "海报标音方向对，本卡按美式写 pəˈteɪtoʊ。复数是 potatoes（加 es）。与 tomato（番茄）只差首字母，点餐时别读错。"
+        "grammar": {
+          "structure": "Countable noun (uncountable as a food mass)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "potato",
+              "explanation": "Plural adds -es: 'potatoes' (a common spelling error is 'potatos'). Countable: 'two potatoes', 'a bag of potatoes'. Uncountable for the cooked food mass: 'some mashed potato', 'a forkful of potato'. Modifier: 'potato salad', 'potato chips'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a farmer in a field digs up a plant with a garden fork, revealing clusters of fresh brown potatoes in dark soil, a wooden crate half full beside him; medium shot, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pəˈteɪɾoʊ/"
       }
     },
     {
       "id": "16",
       "word": "tea",
       "chinese": "茶",
-      "ipa": "ti",
+      "ipa": "/ti/",
       "image": "vocab/crops/16.webp",
       "analysis": {
-        "sense": "A hot drink made by pouring water over the dried leaves of the tea plant; also the leaves themselves.",
-        "definition": "The world's most common hot infusion: dried tea leaves steeped in hot water, served plain or with milk, lemon, or sugar; also used for herbal infusions in everyday speech.",
-        "examples": [
-          "Would you like a cup of tea?",
-          "She drinks green tea every morning instead of coffee."
-        ],
-        "forms": [
-          "teas"
-        ],
-        "wordFamily": [
-          {
-            "word": "teapot",
-            "pos": "noun",
-            "chinese": "茶壶"
-          },
-          {
-            "word": "teacup",
-            "pos": "noun",
-            "chinese": "茶杯"
-          },
-          {
-            "word": "teaspoon",
-            "pos": "noun",
-            "chinese": "茶匙"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tee"
-        ],
-        "history": "tea 源自闽南语『茶』的读音 tê，经荷兰商人以 thee 的形式带入欧洲，17 世纪进入英语写作 tea；走海路的地区多用 tea 系词，走陆路的地区多用 cha 系词。",
-        "mnemonic": "tea 和闽南语 tê 同音同源：福建茶从海路漂到英语里，就成了 tea。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'tea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的核心词；a cup of tea 是点单标配，herbal tea 指不含茶叶的花草茶。"
-        },
+        "translation": "茶；茶叶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国 tea 默认可冰可热，点单时常要分清 iced tea 还是 hot tea。",
+          "explanation": "Yes — 'tea' is the standard American word for the drink, the leaves and the plant; in the US South, 'tea' by default often means sweet iced tea.",
           "evidence": [
-            "美国餐厅常见的 iced tea / sweet tea",
-            "日常问句 Would you like a cup of tea?"
+            "Americans specify 'hot tea' or 'iced tea'; in the South, ordering 'tea' usually gets you sweet iced tea.",
+            "'Herbal tea' covers caffeine-free infusions, though tea purists call them 'tisanes'.",
+            "'Spill the tea' (share gossip) is current American slang from drag and Black LGBTQ culture."
           ]
         },
+        "terms": [
+          {
+            "term": "tea",
+            "chinese": "茶；茶叶",
+            "ipa": "/ti/",
+            "originalMeaning": "A drink made by steeping the dried leaves of the tea plant in hot water; also the leaves and the evergreen shrub that produces them. Uncountable, countable for cups or kinds.",
+            "synonyms": [
+              "cuppa",
+              "brew",
+              "infusion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get a hot tea with lemon instead of coffee?",
+              "My grandparents grew tea on a hillside farm in Fujian."
+            ],
+            "historicalEvolution": "Borrowed in the 1600s through Dutch 'thee' from the Min Chinese (Amoy) pronunciation 'tê'; languages that took Mandarin or Cantonese 'chá' got forms like 'chai'. Tea was central to colonial American life, famously in the 1773 Boston Tea Party."
+          },
+          {
+            "term": "not my cup of tea",
+            "chinese": "不合我的胃口；不是我喜欢的",
+            "ipa": "/ˌnɑt maɪ ˌkʌp əv ˈti/",
+            "originalMeaning": "Not something I like or am interested in; a polite way to express dislike. Common in American English despite its British feel.",
+            "synonyms": [
+              "not my thing",
+              "not for me",
+              "not my style"
+            ],
+            "antonyms": [
+              "right up my alley",
+              "my kind of thing"
+            ],
+            "examples": [
+              "Horror movies just aren't my cup of tea.",
+              "Camping is fine, but backpacking for a week is not my cup of tea."
+            ],
+            "historicalEvolution": "'My cup of tea' meaning something one likes is British, recorded from the early 1900s; the negative form became the more common one and is well established in the US."
+          },
+          {
+            "term": "spill the tea",
+            "chinese": "爆料；说八卦",
+            "ipa": "/ˌspɪl ðə ˈti/",
+            "originalMeaning": "To share juicy gossip or reveal private information; 'tea' here means gossip or truth. Current informal slang, especially online.",
+            "synonyms": [
+              "dish",
+              "spill the beans",
+              "dish the dirt"
+            ],
+            "antonyms": [
+              "keep it to yourself",
+              "keep mum"
+            ],
+            "examples": [
+              "Okay, spill the tea: what happened at the party after I left?",
+              "She spilled the tea about her coworker's secret engagement."
+            ],
+            "historicalEvolution": "'Tea' or 'T' meaning gossip or truth comes from Black drag culture in the US, recorded from the 1990s; 'spill the tea' spread widely through social media and reality TV in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ti",
-          "fastIpa": "ti",
-          "notes": "单音节长音 /i/，读满即可；与字母 T 同音。"
+          "slowIpa": "/ˈti/",
+          "fastIpa": "/ti/",
+          "carefulSpeakerGuide": "One syllable, TEA, same as the letter T. Aspirate the t with a strong puff of air, and hold a long tense 'ee'.",
+          "fastSpeechFeatures": [
+            "The t is strongly aspirated at the start of a stressed syllable: /tʰi/.",
+            "In 'cup of tea', 'of' reduces to a schwa: /ˈkʌpə ˈti/."
+          ],
+          "intonationAndChunking": "Alone: TEA↘. In 'ICED tea' and 'HERbal tea' the modifier usually takes the main stress; in 'not my CUP of tea' the stress falls on CUP.",
+          "keyDifference": "Give the t a clear puff of air and keep the vowel long: 'tee', not an unaspirated 'di'."
         },
-        "usageNotes": "注意 herbal tea、ginger tea 这类说法里的 tea 是借名：里面未必有茶叶，是美国人对热泡饮品的统称。tee 是高尔夫球座，与 tea 同音不同词。注意英式英语里 tea 还可指下午茶餐点，美国日常一般只指茶本身。海报标音 [ti:] 方向对，本卡按美式写 ti。"
+        "grammar": {
+          "structure": "Noun, uncountable for the drink or leaves and countable for cups or kinds",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "tea",
+              "explanation": "Uncountable: 'Do you drink tea?', 'a cup of tea', 'loose-leaf tea'. Countable for servings or kinds: 'two teas, please', 'herbal teas'. Verbs: 'make', 'brew', 'steep', 'drink'. Modifier: 'tea bag', 'tea party', 'teacup'. 'Tea' also names a light afternoon meal, more in British use."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman pours steaming amber tea from a clay teapot into a small cup at a wooden table by a window, loose tea leaves in a dish beside the pot; close-up, soft natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ti/"
       }
     },
     {
       "id": "17",
       "word": "sugarcane",
       "chinese": "甘蔗",
-      "ipa": "ˈʃʊɡɚˌkeɪn",
+      "ipa": "/ˈʃʊɡɚkeɪn/",
       "image": "vocab/crops/17.webp",
       "analysis": {
-        "sense": "A tall tropical grass with sweet juice in its stalks, the main source of sugar.",
-        "definition": "A giant tropical grass whose fibrous stalks are crushed for sugar and molasses; also chewed fresh or pressed into juice.",
-        "examples": [
-          "Sugarcane fields stretch along the highway in Florida.",
-          "Fresh sugarcane juice is sold at the night market."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sugar",
-            "pos": "noun",
-            "chinese": "糖"
-          },
-          {
-            "word": "cane sugar",
-            "pos": "noun",
-            "chinese": "蔗糖"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sugar beet"
-        ],
-        "history": "sugar + cane（芦苇状茎）的复合词，甘蔗原产新几内亚，沿贸易路线传遍热带；殖民时代的蔗糖种植园深刻改变了美洲历史。",
-        "mnemonic": "sugar（糖）+ cane（秆）：甜的秆子就是甘蔗。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'sugarcane' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "农业与食品语境词，蔗糖来源讨论中常见。"
-        },
+        "translation": "甘蔗",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；佛罗里达与路易斯安那是美国甘蔗主产区。",
+          "explanation": "Yes — 'sugarcane' (also written 'sugar cane') is the standard American word for the plant and its stalks.",
           "evidence": [
-            "Florida 是美国主要 sugarcane 产区",
-            "食品标签 cane sugar 指蔗糖"
+            "Used in US farming news about Louisiana and Florida, the main American sugarcane states.",
+            "Both 'sugarcane' and 'sugar cane' appear in American writing; the closed form is increasingly common.",
+            "'Cane sugar' (the product) is a common US label, contrasted with 'beet sugar' and 'corn syrup'."
           ]
         },
+        "terms": [
+          {
+            "term": "sugarcane",
+            "chinese": "甘蔗",
+            "ipa": "/ˈʃʊɡɚˌkeɪn/",
+            "originalMeaning": "A tall tropical grass with thick, jointed stalks full of sweet juice, crushed to make sugar, molasses and rum; also chewed or pressed fresh. Uncountable.",
+            "synonyms": [
+              "sugar cane",
+              "cane"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We bought fresh sugarcane juice from a street vendor in Ho Chi Minh City.",
+              "Most of Louisiana's sugarcane is harvested in the fall."
+            ],
+            "historicalEvolution": "A compound of 'sugar' (via Old French and Arabic 'sukkar', ultimately from Sanskrit) and 'cane' (Greek 'kanna', reed). The crop spread from New Guinea and South Asia to the Americas, where colonial plantations relied on enslaved labor."
+          },
+          {
+            "term": "cane sugar",
+            "chinese": "蔗糖",
+            "ipa": "/ˈkeɪn ˌʃʊɡɚ/",
+            "originalMeaning": "Sugar made from sugarcane rather than sugar beets; on US labels it often signals a less processed or more natural product.",
+            "synonyms": [
+              "sucrose",
+              "raw sugar"
+            ],
+            "antonyms": [
+              "beet sugar",
+              "corn syrup"
+            ],
+            "examples": [
+              "This soda is made with real cane sugar instead of corn syrup.",
+              "The recipe calls for a cup of organic cane sugar."
+            ],
+            "historicalEvolution": "The compound became a useful contrast once beet sugar spread in the 1800s; in the US it gained marketing weight against high-fructose corn syrup from the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃʊɡ ɚ ˌkeɪn",
-          "fastIpa": "ˈʃʊɡɚˌkeɪn",
-          "notes": "三音节，主重音在 sugar，次重音在 cane；中间弱读 /ɚ/。"
+          "slowIpa": "/ˈʃʊɡ.ɚ.ˌkeɪn/",
+          "fastIpa": "/ˈʃʊɡɚkeɪn/",
+          "carefulSpeakerGuide": "Three syllables, SHUG-er-cane, main stress on SHUG, secondary on CANE. 'Sugar' begins with 'sh', not 's', and has the short ʊ of 'book', then the American 'er'. 'Cane' has the 'ay' diphthong and a clear n.",
+          "fastSpeechFeatures": [
+            "The r-colored vowel of 'sugar' links straight into k: /ˈʃʊɡɚkeɪn/.",
+            "The k of 'cane' is aspirated because it begins a stressed syllable."
+          ],
+          "intonationAndChunking": "Alone: SU↘-gar-cane. In 'SUGarcane JUICE' the strongest beat falls on JUICE; in 'CANE sugar' the stress moves to CANE.",
+          "keyDifference": "Start 'sugar' with 'sh' (not 'su') and keep the r: 'SHUG-er-cane'."
         },
-        "usageNotes": "海报标音基本正确，本卡按美式写 ˈʃʊɡɚˌkeɪn。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sugarcane",
+              "explanation": "Mass noun: 'fields of sugarcane', 'a stalk of sugarcane', 'sugarcane juice'. To count, say 'stalks of sugarcane'. Spelled as one word or two ('sugar cane'). Not the same as 'candy cane', the striped Christmas candy."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a field worker in a wide-brimmed hat cuts tall green-and-purple sugarcane stalks with a machete, a bundle of cut cane on his shoulder; medium-wide shot, hot bright tropical sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃʊɡɚkeɪn/"
       }
     },
     {
       "id": "18",
       "word": "cotton",
       "chinese": "棉花",
-      "ipa": "ˈkɑtən",
+      "ipa": "/ˈkɑʔn̩/",
       "image": "vocab/crops/18.webp",
       "analysis": {
-        "sense": "A plant grown for the soft white fibers around its seeds, spun into cloth.",
-        "definition": "A warm-climate plant whose seed hairs are harvested as the world's most common natural fiber for clothing and textiles.",
-        "examples": [
-          "Cotton fields turn white in the fall.",
-          "This shirt is one hundred percent cotton."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "cotton candy",
-            "pos": "noun",
-            "chinese": "棉花糖"
-          },
-          {
-            "word": "cottonwood",
-            "pos": "noun",
-            "chinese": "杨树"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "linen",
-          "wool"
-        ],
-        "history": "经法语 coton 源自阿拉伯语 qutn，棉花栽培在印度河流域已有数千年；轧棉机的发明曾深刻改变美国南方的农业与历史。",
-        "mnemonic": "COT-ton：棉花软乎乎，第二音节弱读 /tən/。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'cotton' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "服装标签与农业日常词，100% cotton 是购物高频短语。"
-        },
+        "translation": "棉花；棉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国是全球主要棉花出口国之一。",
+          "explanation": "Yes — 'cotton' is the standard American word for the plant, its fiber and the fabric made from it.",
           "evidence": [
-            "服装标签 100% cotton 是标准写法",
-            "美国南部 cotton 种植历史悠久"
+            "US clothing labels read '100% cotton'; Americans also say 'cotton T-shirt', 'cotton sheets'.",
+            "Daily products: 'cotton balls', 'cotton swabs' (often by the brand 'Q-tips'), 'cotton candy' (British 'candyfloss').",
+            "Historically central to the American South, as in 'King Cotton' and 'the Cotton Belt'."
           ]
         },
+        "terms": [
+          {
+            "term": "cotton",
+            "chinese": "棉花；棉",
+            "ipa": "/ˈkɑtən/",
+            "originalMeaning": "A warm-climate plant grown for the soft white fibers around its seeds, which are spun into thread and woven into cloth; also the fiber and the fabric. Uncountable.",
+            "synonyms": [
+              "cotton fiber",
+              "cotton fabric"
+            ],
+            "antonyms": [
+              "synthetic",
+              "polyester"
+            ],
+            "examples": [
+              "Cotton sheets stay cooler than polyester in the summer.",
+              "The cotton fields in Mississippi turn white just before harvest."
+            ],
+            "historicalEvolution": "From Arabic 'quṭn' through Spanish and Old French 'coton', entering English around 1300. Cotton became the dominant crop of the American South in the 1800s after the cotton gin, a history bound up with slavery."
+          },
+          {
+            "term": "cotton candy",
+            "chinese": "棉花糖",
+            "ipa": "/ˈkɑtən ˌkændi/",
+            "originalMeaning": "Spun sugar formed into a fluffy cloud, usually pink or blue, sold at fairs; the American term (British 'candyfloss').",
+            "synonyms": [
+              "candyfloss",
+              "fairy floss",
+              "spun sugar"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids got sticky blue cotton candy all over their faces at the fair.",
+              "The sunset was so pink it looked like cotton candy."
+            ],
+            "historicalEvolution": "Machine-spun sugar was introduced as 'fairy floss' at the 1904 St. Louis World's Fair; the name 'cotton candy' became standard in the US by the 1920s."
+          },
+          {
+            "term": "cotton ball",
+            "chinese": "棉球；化妆棉",
+            "ipa": "/ˈkɑtən ˌbɔl/",
+            "originalMeaning": "A small ball of soft cotton fiber used to apply or remove makeup, clean wounds or apply medicine; American term (British 'cotton wool ball').",
+            "synonyms": [
+              "cotton pad",
+              "cotton wool ball"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Soak a cotton ball in nail polish remover and hold it on the nail.",
+              "The nurse pressed a cotton ball on my arm after the shot."
+            ],
+            "historicalEvolution": "A 20th-century American compound; British English keeps the older 'cotton wool' for the material."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑ tən",
-          "fastIpa": "ˈkɑtən",
-          "notes": "两音节重音在前，第二音节弱读 /tən/，t 带轻微喉塞感。"
+          "slowIpa": "/ˈkɑt.ən/",
+          "fastIpa": "/ˈkɑʔn̩/",
+          "carefulSpeakerGuide": "Two syllables, KAHT-n, stress on the first. The first vowel is the open ɑ of 'father', not a rounded 'o'. In natural American speech the tt becomes a glottal stop followed directly by a syllabic n, with no vowel in between.",
+          "fastSpeechFeatures": [
+            "The tt before syllabic n is glottalized: /ˈkɑʔn̩/, the classic American pattern also heard in 'button' and 'mountain'.",
+            "There is no flap here: the t is not pronounced as a d."
+          ],
+          "intonationAndChunking": "Alone: COT↘-ton. In 'COTton CANdy' both get beats with the main one on CAN; in 'a hundred percent COTton↘' the fall lands on COT.",
+          "keyDifference": "Use the American glottal stop plus n ('KAH-ʔn'), not 'ko-ten' with a full second vowel or 'ka-den' with a flap."
         },
-        "usageNotes": "⚠️ 海报标音元音字形失真，本卡订正为 ˈkɑtən。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cotton",
+              "explanation": "Mass noun: 'made of cotton', 'a bale of cotton', 'pure cotton'; no plural in normal use. Works as a modifier: 'cotton shirt', 'cotton field', 'cotton swab'. The phrasal verb 'cotton on (to)', meaning to begin to understand, is mainly British and informal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a farmer's hand pulls a fluffy white boll of cotton from a plant in a vast cotton field ready for harvest; close-up foreground with the field stretching behind, warm early-morning sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑʔn̩/"
       }
     },
     {
       "id": "19",
       "word": "sweet potato",
       "chinese": "红薯",
-      "ipa": "swit pəˈteɪtoʊ",
+      "ipa": "/ˈswit pəˌteɪɾoʊ/",
       "image": "vocab/crops/19.webp",
       "analysis": {
-        "sense": "A root vegetable with orange or purple flesh and a sweet taste, baked, mashed, or made into fries.",
-        "definition": "A sweet-tasting root vegetable with orange flesh, a Thanksgiving staple in the US, eaten baked, mashed, or as fries.",
-        "examples": [
-          "Roasted sweet potato fries are my favorite side.",
-          "She mashed the sweet potatoes with a little butter."
-        ],
-        "forms": [
-          "sweet potatoes"
-        ],
-        "wordFamily": [
-          {
-            "word": "sweet potato fries",
-            "pos": "noun",
-            "chinese": "红薯条"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "potato",
-          "yam"
-        ],
-        "history": "potato 源自西班牙语 patata，融合了泰诺语 batata（甘薯）与克丘亚语 papa（土豆）；sweet potato 是 batata 的直系后代——味甜的薯，名字里写得明明白白。",
-        "mnemonic": "sweet（甜）+ potato（薯）：吃起来甜的薯，就是 sweet potato。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about crops showing the English word 'sweet potato' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国日常口语高频，感恩节餐桌的固定成员（sweet potato casserole）。"
-        },
+        "translation": "红薯；甘薯；地瓜",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国超市常把 sweet potato 与 yam 混标，其实植物学上是两种东西。",
+          "status": "american",
+          "explanation": "Yes — 'sweet potato' is the standard American word, though US grocery stores often label the orange-fleshed kind 'yams'.",
           "evidence": [
-            "感恩节名菜 sweet potato casserole",
-            "美式配菜 sweet potato fries"
+            "Common on American menus: 'sweet potato fries', 'sweet potato casserole', 'sweet potato pie'.",
+            "Many Americans say 'yams' for the same vegetable, especially at Thanksgiving ('candied yams').",
+            "Varieties are told apart by flesh color: orange (Garnet, Jewel), white, and purple (Okinawan)."
           ]
         },
+        "terms": [
+          {
+            "term": "sweet potato",
+            "chinese": "红薯；地瓜",
+            "ipa": "/ˈswit pəˌteɪtoʊ/",
+            "originalMeaning": "The sweet, starchy root of a tropical vine (unrelated to the ordinary potato), usually with orange flesh, eaten baked, mashed or as fries; countable, plural 'sweet potatoes'.",
+            "synonyms": [
+              "yam",
+              "Garnet yam",
+              "batata"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll get a side of sweet potato fries instead of regular fries.",
+              "On cold days, my dad buys roasted sweet potatoes from a street cart in Beijing."
+            ],
+            "historicalEvolution": "This plant was the original 'potato' in English (from Taino 'batata', 1500s). After the Andean white potato took the plain name, 'sweet potato' was used from the 1700s to tell them apart."
+          },
+          {
+            "term": "sweet potato fries",
+            "chinese": "红薯条",
+            "ipa": "/ˈswit pəˌteɪtoʊ ˈfraɪz/",
+            "originalMeaning": "Strips of sweet potato fried or baked like French fries; a common upgrade side at American restaurants.",
+            "synonyms": [
+              "sweet potato wedges"
+            ],
+            "antonyms": [
+              "regular fries"
+            ],
+            "examples": [
+              "Sweet potato fries cost an extra two dollars at most burger places.",
+              "I bake sweet potato fries with a little paprika and olive oil."
+            ],
+            "historicalEvolution": "Became a fixture on American restaurant menus in the 2000s as a perceived healthier alternative to French fries."
+          },
+          {
+            "term": "sweet potato pie",
+            "chinese": "红薯派",
+            "ipa": "/ˈswit pəˌteɪtoʊ ˈpaɪ/",
+            "originalMeaning": "A custard pie made with mashed sweet potatoes, sugar and spices, traditional in the American South and in African American holiday cooking.",
+            "synonyms": [
+              "sweet potato custard pie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandmother's sweet potato pie is the first dessert gone every Thanksgiving.",
+              "Some people say sweet potato pie is creamier than pumpkin pie."
+            ],
+            "historicalEvolution": "Recipes appear in American cookbooks from the late 1700s; the pie has deep roots in Southern and African American food traditions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "swit pə ˈteɪ toʊ",
-          "fastIpa": "swit pəˈteɪtoʊ",
-          "notes": "重音落在 potato 的第二音节；结尾 to 读 /toʊ/ 双元音，不要按英式读成 /təʊ/ 的弱化版。"
+          "slowIpa": "/ˈswit | pə.ˈteɪ.toʊ/",
+          "fastIpa": "/ˈswit pəˌteɪɾoʊ/",
+          "carefulSpeakerGuide": "SWEET po-ta-to, main stress on SWEET as a compound, with a lighter beat on TAY. 'Sweet' needs a rounded-lip w after s. 'Potato' starts with a weak 'puh', and the second t is flapped.",
+          "fastSpeechFeatures": [
+            "The final t of 'sweet' is unreleased before p: /ˈswit̚ pə-/.",
+            "The second t of 'potato' is flapped: /pəˈteɪɾoʊ/."
+          ],
+          "intonationAndChunking": "As a compound: SWEET potato↘. In 'SWEET potato FRIES' the main beats fall on SWEET and FRIES.",
+          "keyDifference": "Put the main stress on SWEET to mark the compound, and round your lips for w after s ('sweet', not 'sveet')."
         },
-        "usageNotes": "海报标音方向对，本卡按美式写 swit pəˈteɪtoʊ。美国超市里 yam 常被当作 sweet potato 的别名混用，真正的 yam 皮更粗糙、肉更干，选购时看拉丁学名最稳。"
+        "grammar": {
+          "structure": "Compound noun (countable; uncountable as a food mass)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "sweet potato",
+              "explanation": "Adjective plus noun forming a fixed compound, stressed on the first word (compare 'a sweet POTATO', meaning any potato that tastes sweet). Plural on the head: 'sweet potatoes'. Uncountable as food: 'some mashed sweet potato'. Modifier: 'sweet potato fries', 'sweet potato pie'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a cold winter street, a vendor hands a split-open roasted sweet potato with steaming orange flesh to a customer in a puffy coat, an old metal drum roaster beside them; medium shot, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈswit pəˌteɪɾoʊ/"
       }
     }
   ]

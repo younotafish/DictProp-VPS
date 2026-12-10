@@ -13,1078 +13,1881 @@
       "id": "01",
       "word": "bowl",
       "chinese": "碗",
-      "ipa": "boʊl",
+      "ipa": "/boʊl/",
       "image": "vocab/household-essentials/01.webp",
       "analysis": {
-        "sense": "A deep, round dish used for holding soup, cereal, rice, or salad.",
-        "definition": "A round, deep container with a wide open top, used for serving and eating foods with liquid or loose pieces, such as soup, cereal, and rice.",
-        "examples": [
-          "She ate a bowl of oatmeal for breakfast.",
-          "Pass me that big bowl for the salad."
-        ],
-        "forms": [
-          "bowls"
-        ],
-        "wordFamily": [
-          {
-            "word": "bowling",
-            "pos": "noun",
-            "chinese": "保龄球"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "bowel"
-        ],
-        "history": "源自古英语 bolla（杯子、碗），和 ball（球）是远亲——都来自『圆的东西』这个老词根。碗的圆弧形状正是名字的来源。",
-        "mnemonic": "bowl 和 ball 是亲戚：都是圆的，碗就是半个圆球。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'bowl' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐桌日常词；a bowl of cereal/soup/rice 是高频搭配。"
-        },
+        "translation": "碗",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；Super Bowl 是美国橄榄球总决赛，借的是碗状体育场的形状。",
+          "explanation": "Yes — 'bowl' is the everyday American word for a deep, round dish for soup, cereal, rice, or salad.",
           "evidence": [
-            "美国早餐 a bowl of cereal 是固定搭配",
-            "Super Bowl 是美国橄榄球总决赛"
+            "Menus and packaging use it constantly: 'a bowl of chili', 'cereal bowl', 'salad bowl', 'rice bowl'.",
+            "'Bowl' is also an American restaurant category for a meal served in one ('a burrito bowl', 'a poke bowl').",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "bowl",
+            "chinese": "碗",
+            "ipa": "/boʊl/",
+            "originalMeaning": "A round, deep dish with a wide open top, used for serving or eating food with liquid or loose pieces, such as soup, cereal, rice, or salad.",
+            "synonyms": [
+              "dish",
+              "basin"
+            ],
+            "antonyms": [
+              "plate"
+            ],
+            "examples": [
+              "I eat a bowl of oatmeal every morning before work.",
+              "Put the leftover pasta in a bowl and cover it with plastic wrap."
+            ],
+            "historicalEvolution": "From Old English 'bolla' (pot, cup), related to words meaning something round and swollen. The sense of a round dish for food has been stable since Old English."
+          },
+          {
+            "term": "a bowl of",
+            "chinese": "一碗……",
+            "ipa": "/ə ˈboʊl əv/",
+            "originalMeaning": "The amount a bowl holds; the usual way to count soup, cereal, rice, noodles, or ice cream.",
+            "synonyms": [
+              "a serving of",
+              "a helping of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Nothing beats a hot bowl of ramen on a rainy day.",
+              "The kids each had a bowl of ice cream after the game."
+            ],
+            "historicalEvolution": "A measure phrase formed like 'a cup of' or 'a glass of', in use since Middle English."
+          },
+          {
+            "term": "mixing bowl",
+            "chinese": "搅拌碗；和面盆",
+            "ipa": "/ˈmɪksɪŋ ˌboʊl/",
+            "originalMeaning": "A large bowl used in the kitchen for mixing ingredients, such as batter, dough, or salad.",
+            "synonyms": [
+              "prep bowl",
+              "batter bowl"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Whisk the eggs and sugar together in a large mixing bowl.",
+              "We got a set of stainless-steel mixing bowls as a wedding gift."
+            ],
+            "historicalEvolution": "A compound of 'mixing' and 'bowl' found in American cookbooks from the 1800s on."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "boʊl",
-          "fastIpa": "boʊl",
-          "notes": "ow 读双元音 /oʊ/；别读成海报标的 [bool] 长音。"
+          "slowIpa": "/ˈboʊl/",
+          "fastIpa": "/boʊl/",
+          "carefulSpeakerGuide": "One syllable: BOHL. The vowel is the 'oh' glide /oʊ/, and it ends in a dark l with the back of the tongue raised. It sounds the same as 'bowl' (the game) and 'bole', not like 'ball'.",
+          "fastSpeechFeatures": [
+            "Dark l at the end: /boʊɫ/, sounding close to 'bohwl'.",
+            "In 'a bowl of', the l links into 'of': /ə ˈboʊləv/."
+          ],
+          "intonationAndChunking": "Alone it falls: BOWL↘. In 'a BOWL of CEReal', BOWL and CE carry stress.",
+          "keyDifference": "Say /boʊl/ with 'oh', not /bɔl/ like 'ball', and keep the final l."
         },
-        "usageNotes": "⚠️ 海报标音 [bool] 是错的：bowl 的元音是双元音 /oʊ/，本卡订正为 boʊl。bowl 还可指大碗状的场地（stadium bowl）。bowel（肠道）与 bowl 近音，点餐时别说错。 a bowl of 在《常见量词》里是量词『一碗』，与本条碗义靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bowl",
+              "explanation": "Plural 'bowls'. Used with 'of' to measure food ('two bowls of rice'). Compounds name the use: 'soup bowl', 'cereal bowl', 'fruit bowl', 'dog bowl'. As a verb, 'bowl' refers to bowling, a different word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a steaming ceramic bowl of noodle soup on a wooden kitchen table, a person's hands holding a spoon over it; close-medium shot from slightly above, warm morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/boʊl/"
       }
     },
     {
       "id": "02",
       "word": "toothbrush",
       "chinese": "牙刷",
-      "ipa": "ˈtuθˌbrʌʃ",
+      "ipa": "/ˈtuθbrʌʃ/",
       "image": "vocab/household-essentials/02.webp",
       "analysis": {
-        "sense": "A small brush with bristles for cleaning your teeth.",
-        "definition": "A handheld brush with a small head of bristles, used with toothpaste to clean teeth and gums.",
-        "examples": [
-          "Replace your toothbrush every three months.",
-          "She packed a toothbrush for the trip."
-        ],
-        "forms": [
-          "toothbrushes"
-        ],
-        "wordFamily": [
-          {
-            "word": "tooth",
-            "pos": "noun",
-            "chinese": "牙齿"
-          },
-          {
-            "word": "brush",
-            "pos": "noun",
-            "chinese": "刷子"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "toothbrush 是 tooth（牙齿，源自古英语 tōþ）+ brush（刷子）的复合词，19 世纪牙刷普及后成为日常词。构词直白：刷牙的刷子。",
-        "mnemonic": "tooth（牙）+ brush（刷）：刷牙的刷子，就是 toothbrush。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'toothbrush' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常用品词；电动牙刷是 electric toothbrush。"
-        },
+        "translation": "牙刷",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国牙医诊所常送 free toothbrush。",
+          "explanation": "Yes — 'toothbrush' is the standard word everywhere in the United States, from drugstore aisles to dentists' offices.",
           "evidence": [
-            "美国超市口腔护理区标 toothbrushes",
-            "牙医常说 brush twice a day"
+            "Written as one word; 'tooth brush' with a space is an error.",
+            "Dentists say 'manual toothbrush' versus 'electric toothbrush' and recommend 'soft bristles'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "toothbrush",
+            "chinese": "牙刷",
+            "ipa": "/ˈtuθˌbrʌʃ/",
+            "originalMeaning": "A small brush with a handle and a head of bristles, used with toothpaste to clean the teeth and gums.",
+            "synonyms": [
+              "brush"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't forget to pack your toothbrush; the hotel won't have one.",
+              "Dentists say you should replace your toothbrush every three months."
+            ],
+            "historicalEvolution": "A compound of 'tooth' and 'brush' recorded from the 1600s; mass-produced bristle toothbrushes spread in the 1800s, and nylon bristles came in the 1930s."
+          },
+          {
+            "term": "electric toothbrush",
+            "chinese": "电动牙刷",
+            "ipa": "/ɪˌlɛktrɪk ˈtuθˌbrʌʃ/",
+            "originalMeaning": "A battery-powered toothbrush whose head vibrates or rotates to clean the teeth.",
+            "synonyms": [
+              "power toothbrush",
+              "sonic toothbrush"
+            ],
+            "antonyms": [
+              "manual toothbrush"
+            ],
+            "examples": [
+              "My dentist talked me into buying an electric toothbrush.",
+              "The electric toothbrush buzzes for two minutes and then shuts off."
+            ],
+            "historicalEvolution": "Electric toothbrushes were introduced in the 1950s and 1960s and became common in American homes from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtuθ ˌbrʌʃ",
-          "fastIpa": "ˈtuθˌbrʌʃ",
-          "notes": "重音在 tooth，brush 次重音；tooth 词尾是清音 /θ/，舌尖轻触上齿，别读成 /s/。"
+          "slowIpa": "/ˈtuθ.ˌbrʌʃ/",
+          "fastIpa": "/ˈtuθbrʌʃ/",
+          "carefulSpeakerGuide": "TOOTH-brush, stress on TOOTH. 'Tooth' ends in th /θ/: put the tongue tip between the teeth and blow, not s or f. Then go straight into the br cluster.",
+          "fastSpeechFeatures": [
+            "The /θ/ runs straight into /b/ with no vowel between them: /ˈtuθbrʌʃ/.",
+            "The second syllable keeps a clear 'uh' vowel /ʌ/ under secondary stress."
+          ],
+          "intonationAndChunking": "TOOTHbrush↘, with the fall on TOOTH, as in most compound nouns.",
+          "keyDifference": "Say a real th in 'tooth' (not 'toose' or 'toof')."
         },
-        "usageNotes": "海报标音 ['tu:θbrʌʃ] 带长音符号，本卡按美式去掉长音符号标 ˈtuθˌbrʌʃ。⚠️ 和 toothpaste（牙膏）成对记，一个是刷子一个是膏。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toothbrush",
+              "explanation": "Plural 'toothbrushes' (add -es after sh). The first part stays singular: not 'teethbrush'. Verb phrase: 'brush your teeth', not 'toothbrush your teeth'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a bathroom squeezes a line of toothpaste onto a toothbrush over a white sink, a cup with another toothbrush on the counter; close-medium shot, bright morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtuθbrʌʃ/"
       }
     },
     {
       "id": "03",
       "word": "toothpaste",
       "chinese": "牙膏",
-      "ipa": "ˈtuθˌpeɪst",
+      "ipa": "/ˈtuθpeɪst/",
       "image": "vocab/household-essentials/03.webp",
       "analysis": {
-        "sense": "A paste you put on a toothbrush to clean your teeth.",
-        "definition": "A minty paste squeezed from a tube onto a toothbrush, used to clean teeth and freshen breath.",
-        "examples": [
-          "We're almost out of toothpaste.",
-          "Squeeze a pea-sized amount of toothpaste onto the brush."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "tooth",
-            "pos": "noun",
-            "chinese": "牙齿"
-          },
-          {
-            "word": "paste",
-            "pos": "noun",
-            "chinese": "膏体"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "toothpaste 是 tooth（牙齿）+ paste（膏体，源自拉丁语 pasta，面团）拼成的复合词。19 世纪末管装牙膏出现后，这个词走进千家万户。",
-        "mnemonic": "tooth（牙）+ paste（膏）：挤在牙刷上的膏，就是牙膏。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'toothpaste' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常用品词；不可数名词，一管牙膏是 a tube of toothpaste。"
-        },
+        "translation": "牙膏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市牙膏货架标 toothpaste。",
+          "explanation": "Yes — 'toothpaste' is the ordinary American word, used on packaging, in ads, and at the dentist.",
           "evidence": [
-            "美国牙膏包装常写 fluoride toothpaste",
-            "日常口语 We're out of toothpaste"
+            "Sold in 'tubes'; Americans say 'a tube of toothpaste'.",
+            "'Whitening toothpaste' and 'fluoride toothpaste' are common American label phrases.",
+            "The idiom 'you can't put the toothpaste back in the tube' is common in American news and politics."
           ]
         },
+        "terms": [
+          {
+            "term": "toothpaste",
+            "chinese": "牙膏",
+            "ipa": "/ˈtuθˌpeɪst/",
+            "originalMeaning": "A paste, usually minty and containing fluoride, squeezed from a tube onto a toothbrush to clean the teeth and freshen the breath.",
+            "synonyms": [
+              "dentifrice",
+              "tooth gel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're almost out of toothpaste, so add it to the shopping list.",
+              "My son only likes the bubblegum toothpaste with sparkles in it."
+            ],
+            "historicalEvolution": "A compound of 'tooth' and 'paste' from the 1800s; earlier people used tooth powders. Toothpaste in collapsible tubes appeared in the late 1800s."
+          },
+          {
+            "term": "a tube of toothpaste",
+            "chinese": "一管牙膏",
+            "ipa": "/ə ˈtub əv ˈtuθˌpeɪst/",
+            "originalMeaning": "The usual container and counting phrase for toothpaste, which is uncountable.",
+            "synonyms": [
+              "a toothpaste tube"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I bought a travel-size tube of toothpaste at the airport.",
+              "Someone left the cap off the tube of toothpaste again."
+            ],
+            "historicalEvolution": "Collapsible metal tubes were adapted for toothpaste in the 1890s; the counting phrase followed the package."
+          },
+          {
+            "term": "you can't put the toothpaste back in the tube",
+            "chinese": "覆水难收",
+            "ipa": "/ju ˈkænt ˈpʊt ðə ˈtuθˌpeɪst ˈbæk ɪn ðə ˈtub/",
+            "originalMeaning": "Once something has been said, revealed, or done, you cannot undo it; literally, squeezed-out toothpaste cannot be returned to its tube. Common in American speech and commentary.",
+            "synonyms": [
+              "what's done is done",
+              "there's no going back",
+              "you can't unring a bell"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Once the photos were online, you couldn't put the toothpaste back in the tube.",
+              "He apologized, but you can't put the toothpaste back in the tube after a comment like that."
+            ],
+            "historicalEvolution": "A modern American saying, popular in politics from the 1970s, that updates older images like 'you can't unring a bell'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtuθ ˌpeɪst",
-          "fastIpa": "ˈtuθˌpeɪst",
-          "notes": "重音在 tooth，paste 次重音；paste 是双元音 /eɪ/，p 是清音，别读成 /b/。"
+          "slowIpa": "/ˈtuθ.ˌpeɪst/",
+          "fastIpa": "/ˈtuθpeɪst/",
+          "carefulSpeakerGuide": "TOOTH-paste, stress on TOOTH. Make a real th /θ/ at the end of 'tooth', then a clear p. 'Paste' rhymes with 'taste' and ends in st.",
+          "fastSpeechFeatures": [
+            "The /θ/ goes straight into /p/: /ˈtuθpeɪst/, no vowel added.",
+            "The final t of 'paste' is often unreleased before a pause."
+          ],
+          "intonationAndChunking": "TOOTHpaste↘, the fall on TOOTH. In 'a TUBE of TOOTHpaste' both TUBE and TOOTH are stressed.",
+          "keyDifference": "Use th, not s, in 'tooth', and keep the long 'ay' in 'paste', not 'pest'."
         },
-        "usageNotes": "⚠️ 海报标音 ['tu:θberst] 把 paste 标成 berst，本卡订正为 ˈtuθˌpeɪst。toothpaste 不可数，不说 a toothpaste，要说 a tube of toothpaste。"
+        "grammar": {
+          "structure": "Uncountable compound noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "toothpaste",
+              "explanation": "Uncountable: 'some toothpaste', 'too much toothpaste', not 'a toothpaste' for the substance. Count it with 'a tube of'. 'A toothpaste' is possible only for a brand or type ('a whitening toothpaste')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a hand squeezing a blue-and-white tube of toothpaste onto a toothbrush above a bathroom sink, a small ribbon of paste on the bristles; tight shot, soft bathroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtuθpeɪst/"
       }
     },
     {
       "id": "04",
       "word": "plate",
       "chinese": "盘子",
-      "ipa": "pleɪt",
+      "ipa": "/pleɪt/",
       "image": "vocab/household-essentials/04.webp",
       "analysis": {
-        "sense": "A flat dish from which food is eaten or served.",
-        "definition": "A shallow, flat dish, usually round, used to hold and serve food for one person or to present shared dishes.",
-        "examples": [
-          "He filled his plate with salad.",
-          "Could you pass me a clean plate?"
-        ],
-        "forms": [
-          "plates",
-          "plated",
-          "plating"
-        ],
-        "wordFamily": [
-          {
-            "word": "plateful",
-            "pos": "noun",
-            "chinese": "一盘的量"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "platter"
-        ],
-        "history": "源自古法语 plate（扁平的金属片），再往上是希腊语 platys（扁平的）。盘子的核心特征就是『扁平』，词源和形状直接对应。",
-        "mnemonic": "plate 的老家是『扁平』：扁扁一片盛菜，就是盘子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'plate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐桌日常词；paper plate、dinner plate、salad plate 按用途细分。"
-        },
+        "translation": "盘子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国一次性盘子叫 paper plates，车牌叫 license plate。",
+          "explanation": "Yes — 'plate' is the everyday American word for the flat dish you eat from or serve food on.",
           "evidence": [
-            "美国餐厅 paper plates 是一次性盘子的固定说法",
-            "license plate 是美国车牌的说法"
+            "Americans say 'dinner plate', 'salad plate', 'paper plate', and 'clean your plate'.",
+            "Restaurants use 'plate' for a portion or main dish ('a combo plate', 'small plates').",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "plate",
+            "chinese": "盘子",
+            "ipa": "/pleɪt/",
+            "originalMeaning": "A flat, shallow, usually round dish from which food is eaten or on which it is served.",
+            "synonyms": [
+              "dish",
+              "platter",
+              "saucer"
+            ],
+            "antonyms": [
+              "bowl"
+            ],
+            "examples": [
+              "Grab a plate; the pizza's on the counter.",
+              "She stacked the dirty plates by the sink after the party."
+            ],
+            "historicalEvolution": "From Old French 'plate' (a thin flat piece of metal), ultimately from Greek 'platys' (flat, broad). It meant a flat metal sheet before it meant a dish, a sense established by the 1400s."
+          },
+          {
+            "term": "have a lot on one's plate",
+            "chinese": "要做的事情很多；忙得不可开交",
+            "ipa": "/ˈhæv ə ˈlɑt ɑn wʌnz ˈpleɪt/",
+            "originalMeaning": "To have many tasks, responsibilities, or problems to deal with at once. Very common in American conversation.",
+            "synonyms": [
+              "be swamped",
+              "have one's hands full",
+              "be stretched thin"
+            ],
+            "antonyms": [
+              "have time on one's hands",
+              "be free"
+            ],
+            "examples": [
+              "I'd love to help, but I have a lot on my plate this week.",
+              "With a new baby and a new job, they have a lot on their plate."
+            ],
+            "historicalEvolution": "Based on the image of a plate piled with food; the figurative phrase is recorded from the 20th century and is especially common in American English."
+          },
+          {
+            "term": "paper plate",
+            "chinese": "纸盘",
+            "ipa": "/ˈpeɪpɚ ˌpleɪt/",
+            "originalMeaning": "A disposable plate made of paper or cardboard, used at picnics, parties, and cookouts.",
+            "synonyms": [
+              "disposable plate"
+            ],
+            "antonyms": [
+              "china plate"
+            ],
+            "examples": [
+              "Let's just use paper plates for the barbecue so we don't have to wash dishes.",
+              "The office party had pizza on paper plates."
+            ],
+            "historicalEvolution": "Mass-produced paper plates appeared in the United States in the early 1900s and became a staple of American casual dining."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pleɪt",
-          "fastIpa": "pleɪt",
-          "notes": "a 读双元音 /eɪ/，像 day 的元音；别读成海报标的 [plert]。"
+          "slowIpa": "/ˈpleɪt/",
+          "fastIpa": "/pleɪt/",
+          "carefulSpeakerGuide": "One syllable: PLAYT. Start with a tight pl cluster (no vowel between p and l), use the 'ay' glide /eɪ/, and finish with a t.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased or glottalized: /pleɪʔ/.",
+            "Before a vowel the t flaps: 'plate of food' sounds like /ˈpleɪɾəv ˈfud/."
+          ],
+          "intonationAndChunking": "Alone: PLATE↘. In 'a LOT on my PLATE' the main fall is on PLATE.",
+          "keyDifference": "Don't add a vowel after p ('puh-late') and keep the 'ay' long, not 'plet'."
         },
-        "usageNotes": "⚠️ 海报标音 [plert] 是错的：plate 的元音是 /eɪ/ 不是 /ɚ/，本卡订正为 pleɪt。plate 还指车牌（license plate）和电镀（gold-plated）。 a plate of 在《常见量词》里是量词『一盘』，与本条盘子义靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "plate",
+              "explanation": "Plural 'plates'. 'A plate of' measures food ('a plate of spaghetti'). Food sits 'on' a plate but 'in' a bowl. Other senses include 'license plate' and 'home plate' in baseball."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a white dinner plate with grilled salmon, rice, and green beans set on a wooden table beside a fork and knife; close-medium shot from slightly above, warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pleɪt/"
       }
     },
     {
       "id": "05",
       "word": "towel",
       "chinese": "毛巾",
-      "ipa": "ˈtaʊəl",
+      "ipa": "/taʊl/",
       "image": "vocab/household-essentials/05.webp",
       "analysis": {
-        "sense": "A piece of cloth used for drying your body or hands.",
-        "definition": "A soft, absorbent cloth used to dry your hands, face, or body after washing or showering.",
-        "examples": [
-          "Hang the towel back on the rack.",
-          "Bring a beach towel for the pool."
-        ],
-        "forms": [
-          "towels"
-        ],
-        "wordFamily": [
-          {
-            "word": "bath towel",
-            "pos": "noun",
-            "chinese": "浴巾"
-          },
-          {
-            "word": "hand towel",
-            "pos": "noun",
-            "chinese": "擦手巾"
-          },
-          {
-            "word": "paper towel",
-            "pos": "noun",
-            "chinese": "厨房纸巾"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tower"
-        ],
-        "history": "towel 经古法语 toaille 进入英语，源头可能与日耳曼语的『洗』有关。毛巾的本职就是吸水擦干，几百年没变。",
-        "mnemonic": "towel 擦干身体，tower 是高塔：多一个 r，意思差十万八千里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'towel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常用品词；bath towel 浴巾、hand towel 擦手巾、beach towel 沙滩巾。"
-        },
+        "translation": "毛巾；浴巾",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国酒店浴室标 towels，厨房纸巾叫 paper towels。",
+          "explanation": "Yes — 'towel' is the standard American word; Americans usually specify the type: 'bath towel', 'hand towel', 'beach towel', and for the small face cloth, 'washcloth'.",
           "evidence": [
-            "美国超市纸品区标 paper towels",
-            "酒店房卡常写 reuse your towel"
+            "The Chinese category covers what Americans split into 'towel' (for drying) and 'washcloth' (for washing the face or body).",
+            "'Paper towel' is the American name for kitchen roll.",
+            "'Throw in the towel' (give up) is common in American sports and business talk."
           ]
         },
+        "terms": [
+          {
+            "term": "towel",
+            "chinese": "毛巾；浴巾",
+            "ipa": "/ˈtaʊəl/",
+            "originalMeaning": "A piece of thick, absorbent cloth or paper used for drying the body, hands, or dishes.",
+            "synonyms": [
+              "bath towel",
+              "hand towel",
+              "dish towel"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There are clean towels in the hall closet if you want to shower.",
+              "She wrapped her wet hair in a towel and answered the door."
+            ],
+            "historicalEvolution": "From Old French 'toaille' (cloth for washing or wiping), of Germanic origin; it entered English in the 1200s."
+          },
+          {
+            "term": "throw in the towel",
+            "chinese": "认输；放弃",
+            "ipa": "/ˈθroʊ ɪn ðə ˈtaʊəl/",
+            "originalMeaning": "To give up or admit defeat; literally, a boxer's trainer throwing a towel into the ring to stop a fight.",
+            "synonyms": [
+              "give up",
+              "call it quits",
+              "admit defeat",
+              "quit"
+            ],
+            "antonyms": [
+              "persevere",
+              "hang in there",
+              "stick it out"
+            ],
+            "examples": [
+              "After three failed restaurants, he finally threw in the towel.",
+              "Don't throw in the towel yet; we still have two games left."
+            ],
+            "historicalEvolution": "From early-1900s American boxing, where a towel (earlier a sponge, as in 'throw up the sponge') thrown into the ring signaled surrender."
+          },
+          {
+            "term": "paper towel",
+            "chinese": "厨房纸巾；擦手纸",
+            "ipa": "/ˈpeɪpɚ ˌtaʊəl/",
+            "originalMeaning": "A sheet of disposable absorbent paper, usually from a roll in the kitchen, used for wiping spills and drying hands. American term; British English says 'kitchen roll'.",
+            "synonyms": [
+              "kitchen roll"
+            ],
+            "antonyms": [
+              "cloth towel"
+            ],
+            "examples": [
+              "Grab a paper towel; I spilled the coffee.",
+              "Public restrooms have hand dryers or paper towels."
+            ],
+            "historicalEvolution": "Roll paper towels were introduced in the United States in the early 1900s and became a household staple by mid-century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtaʊ əl",
-          "fastIpa": "ˈtaʊəl",
-          "notes": "重音在第一音节 taʊ，towel 是两个音节；第二音节弱读 /əl/，别读成一个音节。"
+          "slowIpa": "/ˈtaʊ.əl/",
+          "fastIpa": "/taʊl/",
+          "carefulSpeakerGuide": "TOW-ul, stress on the first part. The vowel is 'ow' as in 'cow', then a weak schwa and a dark l. Many Americans squeeze it to one syllable, TOWL.",
+          "fastSpeechFeatures": [
+            "Often reduced to one syllable: /taʊl/.",
+            "Dark l at the end, with no 'o' vowel after it."
+          ],
+          "intonationAndChunking": "TOWel↘, the fall on the first part. In 'THROW in the TOWel' THROW and TOW carry stress.",
+          "keyDifference": "Say 'ow' as in 'cow' and end with l, not 'tow-er' or 'tow-o'."
         },
-        "usageNotes": "海报标音字形失真（近似 ['taɵel]），本卡按美式重标 ˈtaʊəl。⚠️ towel（毛巾）和 tower（塔）只差尾音，听力里靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "towel",
+              "explanation": "Plural 'towels'. Common compounds: 'bath towel', 'hand towel', 'beach towel', 'dish towel', 'paper towel'. As a verb, 'towel off' or 'towel dry' means dry yourself or your hair with a towel."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a bathrobe dries her face with a thick white towel in a bright bathroom, folded towels stacked on a shelf behind her; medium shot, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/taʊl/"
       }
     },
     {
       "id": "06",
       "word": "knife",
       "chinese": "刀",
-      "ipa": "naɪf",
+      "ipa": "/naɪf/",
       "image": "vocab/household-essentials/06.webp",
       "analysis": {
-        "sense": "A tool with a sharp blade, used for cutting food in the kitchen or materials as a utility tool.",
-        "definition": "A tool with a sharp metal blade fixed to a handle, used for cutting; in the kitchen larger versions chop and slice, and as a tool a utility knife or pocket knife cuts boxes, rope, and other materials.",
-        "examples": [
-          "Use a sharp knife to slice the bread.",
-          "Keep a utility knife in the toolbox for opening boxes."
-        ],
-        "forms": [
-          "knives"
-        ],
-        "wordFamily": [
-          {
-            "word": "knife",
-            "pos": "verb",
-            "chinese": "用刀刺；用刀切"
-          },
-          {
-            "word": "penknife",
-            "pos": "noun",
-            "chinese": "小折刀"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "knight"
-        ],
-        "history": "源自古英语 cnīf，k 在中古英语里还发音，后来在词首辅音丛里脱落，只剩拼写。复数 knives 的 f 变 v 是古英语浊化的遗留，和 wife→wives 同一规律。",
-        "mnemonic": "knife 的 k 是哑巴：只写不读，开口就是 /naɪf/；复数 f 变 v 成 knives。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'knife' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "厨房与工具日常词；chef's knife、steak knife 是厨房分类，utility knife（美工刀）、pocket knife（折叠小刀）是工具分类。"
-        },
+        "translation": "刀；餐刀",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；knife and fork 是固定搭配。",
+          "explanation": "Yes — 'knife' is the standard American word for any cutting blade with a handle, from table knives to kitchen and utility knives.",
           "evidence": [
-            "美国餐桌 knife and fork 是固定搭配",
-            "steak knife 是美国牛排馆标配说法"
+            "Americans name the type: 'butter knife', 'steak knife', 'chef's knife', 'pocketknife'.",
+            "The k is silent in all varieties of English.",
+            "'Go under the knife' (have surgery) is common in American media."
           ]
         },
+        "terms": [
+          {
+            "term": "knife",
+            "chinese": "刀",
+            "ipa": "/naɪf/",
+            "originalMeaning": "A tool or utensil with a sharp blade fixed to a handle, used for cutting food at the table or in the kitchen, or for cutting materials.",
+            "synonyms": [
+              "blade",
+              "cutter"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use the big knife to cut the watermelon; this one's too small.",
+              "He opened the boxes with a pocketknife."
+            ],
+            "historicalEvolution": "From late Old English 'cnīf', borrowed from Old Norse 'knífr'. The k was pronounced until about the 1600s, when the initial 'kn' cluster lost its k in English."
+          },
+          {
+            "term": "butter knife",
+            "chinese": "黄油刀；餐刀",
+            "ipa": "/ˈbʌɾɚ ˌnaɪf/",
+            "originalMeaning": "A small knife with a blunt, rounded blade for spreading butter; Americans also use the term loosely for an ordinary dull table knife.",
+            "synonyms": [
+              "table knife",
+              "spreader"
+            ],
+            "antonyms": [
+              "steak knife",
+              "sharp knife"
+            ],
+            "examples": [
+              "You can't cut steak with a butter knife.",
+              "Spread the peanut butter with a butter knife."
+            ],
+            "historicalEvolution": "A compound of 'butter' and 'knife' from the 1800s, when individual butter knives became part of table settings."
+          },
+          {
+            "term": "go under the knife",
+            "chinese": "动手术",
+            "ipa": "/ˈɡoʊ ˌʌndɚ ðə ˈnaɪf/",
+            "originalMeaning": "To have a surgical operation, often cosmetic surgery; informal and journalistic.",
+            "synonyms": [
+              "have surgery",
+              "be operated on"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The quarterback will go under the knife to repair his knee.",
+              "She denied going under the knife and credited sleep and sunscreen."
+            ],
+            "historicalEvolution": "Recorded from the late 1800s, from the image of a surgeon's scalpel; now common in American celebrity and sports reporting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "naɪf",
-          "fastIpa": "naɪf",
-          "notes": "k 不发音；ai 是双元音 /aɪ/，从 /ɑ/ 滑向 /ɪ/。"
+          "slowIpa": "/ˈnaɪf/",
+          "fastIpa": "/naɪf/",
+          "carefulSpeakerGuide": "One syllable: NIFE. The k is silent. The vowel is the 'eye' glide /aɪ/, and it ends in a clear f. Plural 'knives' ends in a voiced v plus z: NIVEZ.",
+          "fastSpeechFeatures": [
+            "Before a vowel, f links forward: 'a knife and fork' sounds like /ə ˈnaɪf ən ˈfɔrk/.",
+            "In 'knives' the f becomes a voiced /v/: /naɪvz/."
+          ],
+          "intonationAndChunking": "Alone: KNIFE↘. In 'KNIFE and FORK', 'and' weakens to /ən/ and the fall is on FORK.",
+          "keyDifference": "Don't pronounce the k, and switch to v in the plural 'knives'."
         },
-        "usageNotes": "⚠️ 海报标音 [nart] 是错的：knife 读 naɪf，k 不发音、词尾是 /f/ 不是 /rt/，本卡已订正。⚠️ 复数是 knives 不是 knifes。knight（骑士）与 knife 近音，两个词的 k 都不发音。"
+        "grammar": {
+          "structure": "Countable noun with irregular plural",
+          "points": [
+            {
+              "label": "Irregular plural",
+              "excerpt": "knife",
+              "explanation": "Plural 'knives' (f changes to v plus -es), not 'knifes'. As a verb, 'knife' means stab ('he was knifed'). Americans set the table with 'a knife, fork, and spoon'; 'silverware' (British 'cutlery') covers them together."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cook slices a tomato on a wooden cutting board with a large chef's knife, other vegetables nearby on a kitchen counter; close-medium shot at counter level, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/naɪf/"
       }
     },
     {
       "id": "07",
       "word": "soap",
       "chinese": "肥皂",
-      "ipa": "soʊp",
+      "ipa": "/soʊp/",
       "image": "vocab/household-essentials/07.webp",
       "analysis": {
-        "sense": "A substance used with water for washing your body or hands.",
-        "definition": "A cleansing product, usually in bar or liquid form, that removes dirt and germs from skin when used with water.",
-        "examples": [
-          "Wash your hands with soap and water.",
-          "This soap smells like lavender."
-        ],
-        "forms": [
-          "soaps"
-        ],
-        "wordFamily": [
-          {
-            "word": "bar soap",
-            "pos": "noun",
-            "chinese": "块状肥皂"
-          },
-          {
-            "word": "liquid soap",
-            "pos": "noun",
-            "chinese": "洗手液"
-          },
-          {
-            "word": "soapy",
-            "pos": "adjective",
-            "chinese": "满是泡沫的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "soup"
-        ],
-        "history": "soap 源自古英语 sāpe，据传与日耳曼人用灰烬和油脂染发、清洁的古法有关。肥皂从奢侈品变成日用品，是 19 世纪工业生产的结果。",
-        "mnemonic": "soap 洗手，soup 喝汤：一个字母之差，别把肥皂端上桌。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'soap' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常用品词；块状叫 bar soap，液体洗手液叫 liquid soap / hand soap。"
-        },
+        "translation": "肥皂；香皂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国洗手间标 soap，超市有 bar soap 专架。",
+          "explanation": "Yes — 'soap' is the everyday American word for any cleanser used with water; Americans add the form or use: 'bar soap', 'hand soap', 'dish soap', 'body wash'.",
           "evidence": [
-            "美国公共洗手间洗手液机标 soap",
-            "日常口语 soap and water"
+            "'Dish soap' is the American term for what British English calls 'washing-up liquid'.",
+            "Liquid soap for the body is usually sold as 'body wash' in the United States.",
+            "'Soap' alone can also be short for 'soap opera'."
           ]
         },
+        "terms": [
+          {
+            "term": "soap",
+            "chinese": "肥皂；香皂",
+            "ipa": "/soʊp/",
+            "originalMeaning": "A cleansing substance, as a bar or liquid, that removes dirt and germs from skin or surfaces when used with water.",
+            "synonyms": [
+              "cleanser",
+              "hand soap",
+              "body wash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wash your hands with soap and warm water for twenty seconds.",
+              "There's no soap in the guest bathroom; can you put out a new bottle?"
+            ],
+            "historicalEvolution": "From Old English 'sāpe', a Germanic word; Latin 'sapo' is probably borrowed from Germanic. Soap made from fat and lye is ancient."
+          },
+          {
+            "term": "a bar of soap",
+            "chinese": "一块肥皂",
+            "ipa": "/ə ˈbɑr əv ˈsoʊp/",
+            "originalMeaning": "A solid block of soap; the standard counting phrase for soap in solid form.",
+            "synonyms": [
+              "a cake of soap",
+              "bar soap"
+            ],
+            "antonyms": [
+              "liquid soap"
+            ],
+            "examples": [
+              "The hotel left a tiny bar of soap wrapped in paper by the sink.",
+              "I buy handmade bars of soap at the farmers market."
+            ],
+            "historicalEvolution": "'Bar' (a long solid block) has been used for soap since the 1800s; 'cake of soap' is the older, now dated phrasing."
+          },
+          {
+            "term": "dish soap",
+            "chinese": "洗洁精",
+            "ipa": "/ˈdɪʃ ˌsoʊp/",
+            "originalMeaning": "Liquid detergent for washing dishes by hand. American term; British English says 'washing-up liquid'.",
+            "synonyms": [
+              "dishwashing liquid",
+              "dish detergent"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add a squirt of dish soap to the hot water and let the pan soak.",
+              "Never put dish soap in the dishwasher; it'll foam all over the floor."
+            ],
+            "historicalEvolution": "Liquid dish soap became common in American kitchens in the 1950s; the compound 'dish soap' is the usual American name."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "soʊp",
-          "fastIpa": "soʊp",
-          "notes": "单音节词，元音是双元音 /oʊ/，词尾 p 发清；别读成 soup 的 /u/。"
+          "slowIpa": "/ˈsoʊp/",
+          "fastIpa": "/soʊp/",
+          "carefulSpeakerGuide": "One syllable: SOHP. Use the 'oh' glide /oʊ/ and close the lips firmly for the final p. Don't add a vowel after it.",
+          "fastSpeechFeatures": [
+            "Final p is often unreleased before a consonant: 'soap dish' sounds like /soʊp̚ dɪʃ/.",
+            "In 'soap and water', p links into 'and': /ˈsoʊpən ˈwɔɾɚ/."
+          ],
+          "intonationAndChunking": "Alone: SOAP↘. In 'SOAP and WAter' the fall is on WA.",
+          "keyDifference": "Keep the 'oh' glide (not 'sop') and finish with p, not 'soap-uh'."
         },
-        "usageNotes": "海报标音 [soop] 把双元音写成 oo 长音，本卡按美式重标 soʊp。⚠️ soap（肥皂）和 soup（汤）近音，点餐和购物时别说混。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for types and bars)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "soap",
+              "explanation": "Usually uncountable: 'some soap', 'soap and water'. Count it with 'a bar of soap' or 'a bottle of soap'. 'Soaps' means kinds of soap or soap operas. Verb: 'soap up' (cover with soap). Adjective: 'soapy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: hands lathering a white bar of soap under running water at a bathroom sink, thick foam on the fingers; close-up shot, bright clean daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/soʊp/"
       }
     },
     {
       "id": "08",
       "word": "spoon",
       "chinese": "勺子",
-      "ipa": "spun",
+      "ipa": "/spun/",
       "image": "vocab/household-essentials/08.webp",
       "analysis": {
-        "sense": "A utensil with a small shallow bowl on a handle, used for eating, serving, or stirring.",
-        "definition": "A handled utensil with a small oval bowl, used to eat soft foods, serve portions, measure ingredients, or stir drinks.",
-        "examples": [
-          "She stirred her coffee with a spoon.",
-          "The baby grabbed the spoon and banged the tray."
-        ],
-        "forms": [
-          "spoons",
-          "spooned",
-          "spooning"
-        ],
-        "wordFamily": [
-          {
-            "word": "teaspoon",
-            "pos": "noun",
-            "chinese": "茶匙；小勺"
-          },
-          {
-            "word": "tablespoon",
-            "pos": "noun",
-            "chinese": "大勺；量匙"
-          },
-          {
-            "word": "spoonful",
-            "pos": "noun",
-            "chinese": "一勺的量"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 spōn，本义是『木片、刨花』——早期勺子就是削薄的木片。后来金属、陶瓷勺普及，名字没换。",
-        "mnemonic": "spoon 的老家是『一片木头』：削薄一片木头，就是最原始的勺子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'spoon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐桌日常词；teaspoon、tablespoon 在美国食谱里同时是量具单位。"
-        },
+        "translation": "勺子；汤匙",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食谱里 teaspoon/tablespoon 是量具单位。",
+          "explanation": "Yes — 'spoon' is the standard American word; Americans distinguish 'teaspoon', 'soup spoon', 'tablespoon', and 'serving spoon'.",
           "evidence": [
-            "美国食谱里 teaspoon/tablespoon 是量具单位",
-            "spoon rest 是美国厨房用品的固定说法"
+            "In recipes, 'teaspoon' and 'tablespoon' are exact measurements (tsp, tbsp).",
+            "'Spoon' is also a verb: 'spoon the sauce over the chicken'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "spoon",
+            "chinese": "勺子；汤匙",
+            "ipa": "/spun/",
+            "originalMeaning": "A utensil with a small, shallow oval bowl on a handle, used for eating, stirring, serving, or measuring.",
+            "synonyms": [
+              "teaspoon",
+              "tablespoon",
+              "ladle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get a spoon for my soup?",
+              "Stir the coffee with a spoon and let it cool a bit."
+            ],
+            "historicalEvolution": "From Old English 'spōn', which meant a chip or splinter of wood; the meaning shifted to an eating utensil in Middle English, when spoons were often carved from wood."
+          },
+          {
+            "term": "spoon-feed",
+            "chinese": "用勺子喂；（比喻）填鸭式灌输",
+            "ipa": "/ˈspunˌfid/",
+            "originalMeaning": "Literally, to feed a baby or patient with a spoon; figuratively, to give someone information or help in so much detail that they don't have to think for themselves. Usually critical.",
+            "synonyms": [
+              "hand-feed",
+              "hold someone's hand",
+              "baby"
+            ],
+            "antonyms": [
+              "make someone think for themselves"
+            ],
+            "examples": [
+              "The nurse spoon-fed him applesauce after the surgery.",
+              "Good teachers don't spoon-feed the answers; they ask questions."
+            ],
+            "historicalEvolution": "Recorded from the 1600s in the literal sense; the figurative sense of handing over information without effort became common in the 1800s and 1900s."
+          },
+          {
+            "term": "born with a silver spoon in one's mouth",
+            "chinese": "含着金汤匙出生；生于富贵之家",
+            "ipa": "/ˈbɔrn wɪð ə ˈsɪlvɚ ˈspun ɪn wʌnz ˈmaʊθ/",
+            "originalMeaning": "Born into a wealthy, privileged family; often slightly critical. Chinese uses gold where English uses silver.",
+            "synonyms": [
+              "born rich",
+              "privileged",
+              "well-off from birth"
+            ],
+            "antonyms": [
+              "self-made",
+              "born poor"
+            ],
+            "examples": [
+              "He likes to talk about hard work, but he was born with a silver spoon in his mouth.",
+              "Nobody in her family was born with a silver spoon in their mouth."
+            ],
+            "historicalEvolution": "Linked to the old custom of giving a silver spoon as a christening gift; the phrase is recorded in English from the early 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "spun",
-          "fastIpa": "spun",
-          "notes": "oo 读长音 /u/，嘴唇收圆；别读成短音 /spʌn/。"
+          "slowIpa": "/ˈspun/",
+          "fastIpa": "/spun/",
+          "carefulSpeakerGuide": "One syllable: SPOON. The p after s is unaspirated (no puff of air), so it sounds close to 'sboon'. Hold the long tense 'oo' and end with a clear n.",
+          "fastSpeechFeatures": [
+            "Unaspirated p after s: /spun/, not /spʰun/.",
+            "Final n links into a following vowel: 'a spoon of sugar' becomes /ə ˈspunəv ˈʃʊɡɚ/."
+          ],
+          "intonationAndChunking": "Alone: SPOON↘. In 'a SILver SPOON' both SIL and SPOON are stressed, the fall on SPOON.",
+          "keyDifference": "Don't put a vowel before s ('e-spoon') and keep the n distinct from ng."
         },
-        "usageNotes": "⚠️ 海报标音 [spurn] 是错的：spoon 没有 r 音，本卡订正为 spun。spoon 还可作动词『用勺舀』：Spoon the sauce over the pasta。spoonful 是一勺的量（a spoonful of sugar），不是勺子本身。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "spoon",
+              "explanation": "Plural 'spoons'. 'A spoonful' is the amount a spoon holds (plural 'spoonfuls'). As a verb, 'spoon' means move food with a spoon ('spoon the batter into the pan'); spooned, spooning."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a toddler in a high chair eagerly takes a spoonful of yogurt from a parent's silver spoon in a sunny kitchen; close-medium shot at the child's eye level, warm morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/spun/"
       }
     },
     {
       "id": "09",
       "word": "shampoo",
       "chinese": "洗发水",
-      "ipa": "ʃæmˈpu",
+      "ipa": "/ʃæmˈpu/",
       "image": "vocab/household-essentials/09.webp",
       "analysis": {
-        "sense": "A liquid soap used for washing your hair.",
-        "definition": "A scented liquid cleanser massaged into wet hair and rinsed out to clean the hair and scalp.",
-        "examples": [
-          "This shampoo is good for dry hair.",
-          "Rinse the shampoo out with warm water."
-        ],
-        "forms": [
-          "shampoos"
-        ],
-        "wordFamily": [
-          {
-            "word": "shampoo",
-            "pos": "verb",
-            "chinese": "用洗发水洗（头）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "shampoo 源自印地语 chāmpnā（按摩、揉搓），18 世纪经英属印度传入英语，原指头部按摩，后来专指洗发水。词源里藏着『揉头皮』的动作。",
-        "mnemonic": "shampoo 本义是『揉按头皮』：洗头时揉一揉，就是 shampoo。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'shampoo' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常用品词；洗发后用的护发素是 conditioner，别买错。"
-        },
+        "translation": "洗发水",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市洗护区标 shampoo / conditioner 并排卖。",
+          "explanation": "Yes — 'shampoo' is the standard American word, both for the product and as a verb for washing hair or carpets.",
           "evidence": [
-            "美国酒店小瓶标 shampoo 和 conditioner",
-            "日常口语 shampoo and conditioner"
+            "Usually paired with 'conditioner' on store shelves and in hotel bathrooms.",
+            "Salons say 'shampoo and blow-dry'; carpet companies offer 'carpet shampooing'.",
+            "Stress is on the second syllable: sham-POO."
           ]
         },
+        "terms": [
+          {
+            "term": "shampoo",
+            "chinese": "洗发水；洗发露",
+            "ipa": "/ʃæmˈpu/",
+            "originalMeaning": "A liquid soap made for washing the hair and scalp, massaged into wet hair and rinsed out.",
+            "synonyms": [
+              "hair wash",
+              "cleanser"
+            ],
+            "antonyms": [
+              "conditioner"
+            ],
+            "examples": [
+              "We're out of shampoo, so I used body wash on my hair.",
+              "This shampoo is for curly hair and doesn't strip out the oils."
+            ],
+            "historicalEvolution": "From Hindi 'chāmpo', the imperative of 'chāmpnā' (to press, knead, massage). It entered English in the 1700s for a head massage and by the 1860s meant washing the hair, and then the product."
+          },
+          {
+            "term": "dry shampoo",
+            "chinese": "干发喷雾；免洗洗发剂",
+            "ipa": "/ˌdraɪ ʃæmˈpu/",
+            "originalMeaning": "A powder or aerosol spray that absorbs oil in the hair so it looks cleaner without being washed.",
+            "synonyms": [
+              "hair powder",
+              "no-rinse shampoo"
+            ],
+            "antonyms": [
+              "wet shampoo"
+            ],
+            "examples": [
+              "I overslept, so I used dry shampoo instead of washing my hair.",
+              "A can of dry shampoo is a must on camping trips."
+            ],
+            "historicalEvolution": "Dry hair-cleaning powders existed for centuries; aerosol dry shampoo was sold in the mid-1900s and became very popular again in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃæm ˈpu",
-          "fastIpa": "ʃæmˈpu",
-          "notes": "重音在第二音节 pu，第一音节弱读 ʃæm；词尾是长音 /u/，p 发清，别读成 /b/。"
+          "slowIpa": "/ʃæm.ˈpu/",
+          "fastIpa": "/ʃæmˈpu/",
+          "carefulSpeakerGuide": "sham-POO, with the stress on the second syllable. 'Sh' is made with rounded lips; the first vowel is the wide American 'a' /æ/ as in 'cat'. End with a long 'oo'.",
+          "fastSpeechFeatures": [
+            "The first vowel can weaken to a schwa in fast speech: /ʃəmˈpu/.",
+            "The m and p belong together (both use the lips), so there is no gap between the syllables."
+          ],
+          "intonationAndChunking": "shamPOO↘. In 'shamPOO and CONditioner' the falls are on POO and CON.",
+          "keyDifference": "Put the stress on POO, not SHAM, and say /ʃ/, not /s/."
         },
-        "usageNotes": "海报标音 [ʃæm'pu:] 方向对，本卡去掉长音符号按美式标 ʃæmˈpu。⚠️ shampoo 洗发，conditioner 护发，顺序先 shampoo 后 conditioner。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for types); also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "shampoo",
+              "explanation": "Uncountable for the substance ('some shampoo', 'a bottle of shampoo'); countable for kinds ('shampoos for oily hair'). As a verb: shampoo, shampooed, shampooing ('shampoo the carpet')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hairdresser massages shampoo lather into a client's hair at a salon wash basin, the client relaxing with eyes closed; medium close shot from the side, soft warm salon lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃæmˈpu/"
       }
     },
     {
       "id": "10",
       "word": "fork",
       "chinese": "叉子",
-      "ipa": "fɔrk",
+      "ipa": "/fɔrk/",
       "image": "vocab/household-essentials/10.webp",
       "analysis": {
-        "sense": "A utensil with three or four prongs, used for picking up and eating food.",
-        "definition": "A handled utensil ending in several pointed prongs, used to spear, hold, and lift food to the mouth; the standard partner of the table knife.",
-        "examples": [
-          "He speared a piece of chicken with his fork.",
-          "Could I get an extra fork, please?"
-        ],
-        "forms": [
-          "forks",
-          "forked",
-          "forking"
-        ],
-        "wordFamily": [
-          {
-            "word": "fork",
-            "pos": "verb",
-            "chinese": "分叉；用叉叉起"
-          },
-          {
-            "word": "pitchfork",
-            "pos": "noun",
-            "chinese": "干草叉"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cork"
-        ],
-        "history": "源自拉丁语 furca（分叉的杆子、叉），经古法语进入英语。餐叉的形状就是一根杆子在末端分叉，词义和形状完全对应；道路 fork（岔路）也是同一个『分叉』画面。",
-        "mnemonic": "fork 的老家是『分叉的杆子』：叉齿分叉、岔路分叉，都是 fork。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'fork' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐桌日常词；salad fork、dinner fork、dessert fork 按道次细分，是美国正式摆台的固定分类。"
-        },
+        "translation": "叉子；餐叉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐厅摆台 fork 在盘子左侧。",
+          "explanation": "Yes — 'fork' is the standard American word for the pronged eating utensil.",
           "evidence": [
-            "美国餐厅摆台 fork 在盘子左侧",
-            "salad fork / dinner fork 是美国餐具店的固定分类"
+            "American table manners often switch the fork to the right hand after cutting, unlike the European style.",
+            "'Fork over' (hand over money reluctantly) is informal American usage.",
+            "'Fork' also names a split in a road or river and, in tech, a copy of a code project."
           ]
         },
+        "terms": [
+          {
+            "term": "fork",
+            "chinese": "叉子；餐叉",
+            "ipa": "/fɔrk/",
+            "originalMeaning": "A utensil with a handle and usually three or four prongs (tines), used to pick up, hold, and eat food.",
+            "synonyms": [
+              "dinner fork",
+              "salad fork"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get a clean fork? I dropped mine on the floor.",
+              "Mash the bananas with a fork before you add them to the batter."
+            ],
+            "historicalEvolution": "From Old English 'forca' (a pitchfork), from Latin 'furca'. Table forks spread in Europe from Italy in the 1500s and 1600s, and the eating-utensil sense followed."
+          },
+          {
+            "term": "fork over",
+            "chinese": "（不情愿地）交出（钱）",
+            "ipa": "/ˌfɔrk ˈoʊvɚ/",
+            "originalMeaning": "To hand over money or something valuable, usually unwillingly. Informal, chiefly American; 'fork out' is also used.",
+            "synonyms": [
+              "shell out",
+              "cough up",
+              "pay up"
+            ],
+            "antonyms": [
+              "hold on to",
+              "keep"
+            ],
+            "examples": [
+              "We had to fork over $200 for the concert tickets.",
+              "Fork over the remote; it's my turn to pick a show."
+            ],
+            "historicalEvolution": "Recorded in the 1800s, possibly from 'forks' as old slang for fingers; 'fork over' is more American, 'fork out' more British."
+          },
+          {
+            "term": "a fork in the road",
+            "chinese": "岔路口；（比喻）人生的抉择点",
+            "ipa": "/ə ˈfɔrk ɪn ðə ˈroʊd/",
+            "originalMeaning": "A place where a road divides into two; figuratively, a point where you must choose between paths in life or business.",
+            "synonyms": [
+              "crossroads",
+              "turning point",
+              "decision point"
+            ],
+            "antonyms": [],
+            "examples": [
+              "At the fork in the road, take the left toward the lake.",
+              "Graduating felt like a fork in the road: grad school or a job in New York."
+            ],
+            "historicalEvolution": "Based on the old sense of 'fork' as a split into branches, like the prongs of a pitchfork; the figurative life-choice use is common in modern American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fɔrk",
-          "fastIpa": "fɔrk",
-          "notes": "元音是 /ɔr/，带儿化色彩，嘴型圆而松；别读成 /fɑk/ 把 r 吞掉。"
+          "slowIpa": "/ˈfɔrk/",
+          "fastIpa": "/fɔrk/",
+          "carefulSpeakerGuide": "One syllable: FORK. Start with f (top teeth on the lower lip), use the vowel in 'more' with a full American r, and end with k.",
+          "fastSpeechFeatures": [
+            "The r colors the vowel strongly: /fɔrk/.",
+            "Final k is often unreleased before a consonant: 'fork lift' becomes /fɔrk̚ lɪft/."
+          ],
+          "intonationAndChunking": "Alone: FORK↘. In 'KNIFE and FORK' the fall is on FORK.",
+          "keyDifference": "Pronounce the r so 'fork' doesn't sound like 'fock' or 'folk'."
         },
-        "usageNotes": "海报标音 [fɔ:rk] 带长音符号，本卡按美式去掉长音符号标 fɔrk。fork 还可作动词『分叉』：The road forks here。注意与 cork（软木塞）只差首音，别听混。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fork",
+              "explanation": "Plural 'forks'. Eat something 'with a fork'. The prongs are 'tines'. As a verb: 'the road forks', 'fork over', 'fork the repository'; forked, forking. 'Silverware' covers forks, knives, and spoons together."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person twirls spaghetti onto a silver fork over a plate of pasta in a cozy restaurant; close-medium shot, warm candlelight and soft bokeh in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fɔrk/"
       }
     },
     {
       "id": "11",
       "word": "comb",
       "chinese": "梳子",
-      "ipa": "koʊm",
+      "ipa": "/koʊm/",
       "image": "vocab/household-essentials/11.webp",
       "analysis": {
-        "sense": "A flat tool with teeth used to arrange your hair.",
-        "definition": "A flat strip of plastic or wood with a row of teeth, used to untangle and arrange hair.",
-        "examples": [
-          "She ran a comb through her hair.",
-          "Keep a comb in your bag."
-        ],
-        "forms": [
-          "combs"
-        ],
-        "wordFamily": [
-          {
-            "word": "comb",
-            "pos": "verb",
-            "chinese": "梳头"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "come"
-        ],
-        "history": "comb 源自古英语 camb（梳子），和德语 Kamm 同源；词尾的 b 在中世纪后逐渐不发音，只留在拼写里。蜂巢的巢房也叫 comb，因为形状像梳齿。",
-        "mnemonic": "comb 词尾 b 不发音：记住『梳子藏了个哑巴 b』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'comb' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常用品词；comb 也可作动词『梳头』，如 comb your hair。"
-        },
+        "translation": "梳子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国理发店和超市日用品区都有 combs。",
+          "explanation": "Yes — 'comb' is the standard American word for a toothed tool used to arrange hair; a tool with bristles is a 'brush' or 'hairbrush'.",
           "evidence": [
-            "美国超市标 combs and brushes",
-            "日常口语 comb your hair"
+            "Americans distinguish 'comb' (a row of teeth) from 'hairbrush' (bristles or pins).",
+            "The b is silent: 'comb' rhymes with 'home'.",
+            "'Go over something with a fine-tooth comb' is common in American usage (also 'fine-toothed comb')."
           ]
         },
+        "terms": [
+          {
+            "term": "comb",
+            "chinese": "梳子",
+            "ipa": "/koʊm/",
+            "originalMeaning": "A flat strip of plastic, metal, or wood with a row of narrow teeth, used to untangle and arrange the hair.",
+            "synonyms": [
+              "hair comb",
+              "pick"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He keeps a little black comb in his back pocket.",
+              "Use a wide-tooth comb on wet hair so it doesn't break."
+            ],
+            "historicalEvolution": "From Old English 'camb', a Germanic word; the b was once pronounced and became silent in Middle English."
+          },
+          {
+            "term": "comb through",
+            "chinese": "仔细搜查；逐一梳理",
+            "ipa": "/ˌkoʊm ˈθru/",
+            "originalMeaning": "To search through something very carefully and thoroughly, such as documents, data, or an area; literally, to pass a comb through hair.",
+            "synonyms": [
+              "go through",
+              "sift through",
+              "scour",
+              "pore over"
+            ],
+            "antonyms": [
+              "skim",
+              "glance at"
+            ],
+            "examples": [
+              "Investigators combed through thousands of emails.",
+              "I combed through the reviews before booking the hotel."
+            ],
+            "historicalEvolution": "The figurative verb 'comb' (search thoroughly) dates from the 1800s, from the image of a comb catching everything as it passes."
+          },
+          {
+            "term": "with a fine-tooth comb",
+            "chinese": "仔细地；一丝不苟地",
+            "ipa": "/wɪð ə ˈfaɪn ˌtuθ ˈkoʊm/",
+            "originalMeaning": "Very carefully, examining every detail, usually after verbs like 'go over' or 'go through'.",
+            "synonyms": [
+              "meticulously",
+              "thoroughly",
+              "in detail"
+            ],
+            "antonyms": [
+              "carelessly",
+              "superficially"
+            ],
+            "examples": [
+              "The lawyers went over the contract with a fine-tooth comb.",
+              "Go through your tax return with a fine-tooth comb before you file."
+            ],
+            "historicalEvolution": "From the fine-toothed combs used to remove lice and nits; the figurative phrase appears in the late 1800s. 'Fine-tooth' is the common American form."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "koʊm",
-          "fastIpa": "koʊm",
-          "notes": "单音节词，元音是双元音 /oʊ/；词尾 b 不发音，只读到 /m/ 为止。"
+          "slowIpa": "/ˈkoʊm/",
+          "fastIpa": "/koʊm/",
+          "carefulSpeakerGuide": "One syllable: KOHM. The b is silent. Use the 'oh' glide /oʊ/ and close the lips for a final m.",
+          "fastSpeechFeatures": [
+            "Silent b in 'comb', 'combed', and 'combing': /koʊmd/, /ˈkoʊmɪŋ/.",
+            "In 'comb through' the m runs into th: /koʊmˈθru/."
+          ],
+          "intonationAndChunking": "Alone: COMB↘. In 'go through it with a FINE-tooth COMB' the falls are on FINE and COMB.",
+          "keyDifference": "Don't pronounce the b, even in 'combing'."
         },
-        "usageNotes": "海报标音 [koam] 把双元音写成 oa，本卡按美式重标 koʊm。⚠️ comb 的 b 是哑巴字母，和 climb、thumb 一类。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "comb",
+              "explanation": "Plural 'combs'. As a verb, 'comb your hair' and 'comb out' (untangle); combed, combing. Figuratively, 'comb the area' means search it. Do not use 'comb' for a bristle brush; that is a 'brush' or 'hairbrush'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in front of a bathroom mirror combs his damp hair with a black plastic comb, a towel around his neck; medium close shot, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/koʊm/"
       }
     },
     {
       "id": "12",
       "word": "napkin",
       "chinese": "餐巾",
-      "ipa": "ˈnæpkɪn",
+      "ipa": "/ˈnæpkɪn/",
       "image": "vocab/household-essentials/12.webp",
       "analysis": {
-        "sense": "A piece of cloth or paper used at meals to wipe the mouth and protect clothing.",
-        "definition": "A square of cloth or paper placed on the lap or beside the plate during a meal, used to wipe the mouth and fingers and catch spills.",
-        "examples": [
-          "He unfolded his napkin and placed it on his lap.",
-          "Could I get an extra napkin?"
-        ],
-        "forms": [
-          "napkins"
-        ],
-        "wordFamily": [
-          {
-            "word": "napkin ring",
-            "pos": "noun",
-            "chinese": "餐巾环"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tissue"
-        ],
-        "history": "源自古法语 nappe（桌布）加指小后缀 -kin，字面是『小桌布』——中世纪人把桌布一角搭在腿上擦手，后来单独做成小方巾，名字保留了下来。",
-        "mnemonic": "napkin 是『小桌布』：从桌布一角独立出来的擦嘴小方巾。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'napkin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐桌日常词；paper napkin 与 cloth napkin 按材质区分。"
-        },
+        "translation": "餐巾；餐巾纸",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美国统一以 napkin 为标准说法；英国也用 napkin（尤其布餐巾和较正式语境），日常口语里 serviette 更具英式色彩。",
+          "status": "american",
+          "explanation": "Yes — 'napkin' is the American word for both cloth and paper table napkins; British speakers may say 'serviette' for the paper kind.",
           "evidence": [
-            "美国餐厅 paper napkins 随餐提供",
-            "美国超市 napkins 是独立货架品类"
+            "Fast-food restaurants have 'napkin dispensers'; Americans say 'Can I get some napkins?'.",
+            "'Serviette' is understood but sounds British or Canadian to Americans.",
+            "In British English 'napkin' can also suggest a baby's 'nappy', a confusion that doesn't arise in American English."
           ]
         },
+        "terms": [
+          {
+            "term": "napkin",
+            "chinese": "餐巾；餐巾纸",
+            "ipa": "/ˈnæpkɪn/",
+            "originalMeaning": "A square of cloth or paper used at meals to wipe the mouth and fingers and to protect clothing.",
+            "synonyms": [
+              "serviette",
+              "table napkin"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put your napkin on your lap before you start eating.",
+              "Can you grab some extra napkins? These wings are messy."
+            ],
+            "historicalEvolution": "From Middle English 'napekin', from Old French 'nappe' (tablecloth, from Latin 'mappa') plus the diminutive '-kin'; literally, a little tablecloth."
+          },
+          {
+            "term": "paper napkin",
+            "chinese": "餐巾纸",
+            "ipa": "/ˈpeɪpɚ ˈnæpkɪn/",
+            "originalMeaning": "A disposable napkin made of soft paper, used at casual meals and in fast-food restaurants.",
+            "synonyms": [
+              "serviette"
+            ],
+            "antonyms": [
+              "cloth napkin"
+            ],
+            "examples": [
+              "The diner put a stack of paper napkins in the middle of the table.",
+              "She wrote her number on a paper napkin."
+            ],
+            "historicalEvolution": "Paper napkins became widespread in the United States in the early 1900s, with the growth of restaurants and picnics."
+          },
+          {
+            "term": "back-of-the-napkin",
+            "chinese": "（计算或草图）粗略的；随手的",
+            "ipa": "/ˌbæk əv ðə ˈnæpkɪn/",
+            "originalMeaning": "Done quickly and roughly, as if scribbled on a napkin in a restaurant; used of calculations, sketches, or business ideas. An American variant of 'back-of-the-envelope'.",
+            "synonyms": [
+              "back-of-the-envelope",
+              "rough",
+              "ballpark"
+            ],
+            "antonyms": [
+              "detailed",
+              "rigorous"
+            ],
+            "examples": [
+              "My back-of-the-napkin math says we'll break even in about two years.",
+              "The founders drew the first logo as a back-of-the-napkin sketch."
+            ],
+            "historicalEvolution": "Draws on stories of famous ideas sketched on restaurant napkins; it became a common American business expression in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnæp kɪn",
-          "fastIpa": "ˈnæpkɪn",
-          "notes": "重音在第一音节；a 读 /æ/ 张大嘴；第二音节弱读 /kɪn/。"
+          "slowIpa": "/ˈnæp.kɪn/",
+          "fastIpa": "/ˈnæpkɪn/",
+          "carefulSpeakerGuide": "NAP-kin, stress on the first syllable. The first vowel is the wide American 'a' /æ/ as in 'cat'; the second is short and weak.",
+          "fastSpeechFeatures": [
+            "The p is unreleased before k: /ˈnæp̚kɪn/.",
+            "The second vowel can weaken toward a schwa: /ˈnæpkən/."
+          ],
+          "intonationAndChunking": "NAPkin↘. In 'Can I get some NAPkins?' the fall is on NAP.",
+          "keyDifference": "Use the open /æ/ and stress NAP, not 'nap-KIN'."
         },
-        "usageNotes": "海报标音字形略失真（近似 ['næepkɪn]），本卡按美式标 ˈnæpkɪn。在美国要餐巾就说 napkin；serviette 是偏英式的日常说法，美国人听得懂但自己不说。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "napkin",
+              "explanation": "Plural 'napkins'. You 'put your napkin on your lap' and 'wipe your mouth with a napkin'. Related: 'napkin ring', 'napkin holder'. 'Sanitary napkin' is a separate sense meaning a menstrual pad."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a diner wipes his fingers with a white paper napkin at a casual barbecue restaurant table covered with ribs and a napkin dispenser; medium shot, warm indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnæpkɪn/"
       }
     },
     {
       "id": "13",
       "word": "mirror",
       "chinese": "镜子",
-      "ipa": "ˈmɪrɚ",
+      "ipa": "/ˈmɪrɚ/",
       "image": "vocab/household-essentials/13.webp",
       "analysis": {
-        "sense": "A smooth surface, usually glass coated with metal, that reflects a clear image of whatever is in front of it.",
-        "definition": "A piece of glass with a reflective backing that shows your reflection; in a bathroom it hangs above the sink for shaving, brushing teeth, and checking your face.",
-        "examples": [
-          "Wipe the mirror after your shower — the steam fogged it up.",
-          "She checked her teeth in the bathroom mirror before leaving."
-        ],
-        "forms": [
-          "mirrors",
-          "mirrored",
-          "mirroring"
-        ],
-        "wordFamily": [
-          {
-            "word": "mirror",
-            "pos": "verb",
-            "chinese": "照；映出；反映"
-          },
-          {
-            "word": "mirrored",
-            "pos": "adjective",
-            "chinese": "装有镜子的；镜像的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "error"
-        ],
-        "history": "源自拉丁语 mirari（惊奇地看、凝视），经古法语 mireor 进入英语；本义与『对着看』有关——镜子最初就是让人端详自己的工具，与 miracle、admire 同根。",
-        "mnemonic": "mirror 和 admire 是远亲：站在镜子前 admire（欣赏）一下自己，就记住了 mirror。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'mirror' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；bathroom mirror（浴室镜）、rearview mirror（后视镜）都是固定搭配。"
-        },
+        "translation": "镜子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用词，无拼写或用法差异。",
+          "explanation": "Yes — 'mirror' is the standard American word for a reflecting glass, whether on a bathroom wall, a closet door, or a car.",
           "evidence": [
-            "美国人常说 bathroom mirror 和 rearview mirror（后视镜）",
-            "check yourself in the mirror 是日常说法"
+            "Americans name the type: 'bathroom mirror', 'full-length mirror', 'rearview mirror', 'side mirror'.",
+            "'Look in the mirror' (preposition 'in') is the natural phrasing.",
+            "The American pronunciation is rhotic and often close to one syllable: 'meer'."
           ]
         },
+        "terms": [
+          {
+            "term": "mirror",
+            "chinese": "镜子",
+            "ipa": "/ˈmɪrɚ/",
+            "originalMeaning": "A piece of glass with a reflective metal coating on the back that shows a clear image of whatever is in front of it.",
+            "synonyms": [
+              "looking glass",
+              "reflector"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bathroom mirror fogs up every time I shower.",
+              "She hung a big round mirror in the hallway to make it feel bigger."
+            ],
+            "historicalEvolution": "From Old French 'mireor', from Latin 'mirari' (to wonder at, admire). It entered English around 1200; 'looking glass' is the older native English term, now dated."
+          },
+          {
+            "term": "look in the mirror",
+            "chinese": "照镜子；（比喻）自我反省",
+            "ipa": "/ˈlʊk ɪn ðə ˈmɪrɚ/",
+            "originalMeaning": "To look at your reflection in a mirror; figuratively, to honestly examine your own behavior or responsibility.",
+            "synonyms": [
+              "check your reflection",
+              "take a hard look at yourself",
+              "self-reflect"
+            ],
+            "antonyms": [
+              "blame others"
+            ],
+            "examples": [
+              "He looked in the mirror and straightened his tie before the interview.",
+              "Before you criticize your team, maybe look in the mirror."
+            ],
+            "historicalEvolution": "The literal phrase is old; the figurative sense of self-examination became common in 20th-century American sports and political speech."
+          },
+          {
+            "term": "rearview mirror",
+            "chinese": "后视镜",
+            "ipa": "/ˈrɪrˌvju ˈmɪrɚ/",
+            "originalMeaning": "The mirror inside a car, above the windshield, that lets the driver see behind; figuratively, 'in the rearview mirror' means in the past.",
+            "synonyms": [
+              "rear mirror",
+              "side mirror"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Check your rearview mirror before you change lanes.",
+              "With the recession in the rearview mirror, companies started hiring again."
+            ],
+            "historicalEvolution": "Car rearview mirrors date from the early 1900s; the compound 'rearview mirror' is standard American usage, and the 'in the past' metaphor followed."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɪr ɚ",
-          "fastIpa": "ˈmɪrɚ",
-          "notes": "两音节但读起来接近一个滑音；美式词尾是儿化弱音 /ɚ/，别读成两个清清楚楚的音节。"
+          "slowIpa": "/ˈmɪr.ɚ/",
+          "fastIpa": "/ˈmɪrɚ/",
+          "carefulSpeakerGuide": "MIR-ror, stress on the first syllable. Short /ɪ/ as in 'sit', then two r sounds that blend into a long rhotic 'ur'. Many Americans say it almost as one syllable, 'meer'.",
+          "fastSpeechFeatures": [
+            "Often compressed to near one syllable: /mɪɚ/ or /mɪr/.",
+            "Both r's are rhotic; there is no 'mee-ra' ending."
+          ],
+          "intonationAndChunking": "MIRror↘. In 'LOOK in the MIRror' the fall is on MIR.",
+          "keyDifference": "Keep the vowel short /ɪ/ and end with an American 'r', not 'mee-ruh'."
         },
-        "usageNotes": "海报标音 ['mɪrer] 把词尾写成 er，本卡按美式重标 ˈmɪrɚ。开车语境里 mirror 还指后视镜/侧镜（rearview mirror / side mirror）；动词 mirror 可表示『如实反映』，如 The results mirror public opinion。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mirror",
+              "explanation": "Plural 'mirrors'. Your reflection is 'in the mirror', not 'on' it. As a verb, 'mirror' means copy or reflect closely ('Sales mirrored last year's'); mirrored, mirroring."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman checks her reflection in a large round bathroom mirror above a white sink, adjusting an earring; medium shot from slightly behind her shoulder so both she and her reflection show, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɪrɚ/"
       }
     },
     {
       "id": "14",
       "word": "sponge",
       "chinese": "海绵",
-      "ipa": "spʌndʒ",
+      "ipa": "/spʌndʒ/",
       "image": "vocab/household-essentials/14.webp",
       "analysis": {
-        "sense": "A soft, porous material used for washing dishes and surfaces.",
-        "definition": "A light, absorbent block with many holes, used with water and soap to wash dishes, counters, and spills.",
-        "examples": [
-          "Use a sponge to wipe the counter.",
-          "This sponge is falling apart."
-        ],
-        "forms": [
-          "sponges"
-        ],
-        "wordFamily": [
-          {
-            "word": "scrub sponge",
-            "pos": "noun",
-            "chinese": "百洁布海绵"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "sponge 经拉丁语 spongia 源自希腊语 spongos（海绵动物），天然海绵用了几千年，今天厨房里多是合成海绵，名字沿用至今。",
-        "mnemonic": "sponge 全身是孔、吸水一流：名字来自海里的海绵动物。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'sponge' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常用品词；厨房洗碗海绵常带百洁布面，叫 scrub sponge。"
-        },
+        "translation": "海绵；百洁布",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市清洁区标 sponges。",
+          "explanation": "Yes — 'sponge' is the everyday American word for the soft, absorbent block used to wash dishes and wipe surfaces.",
           "evidence": [
-            "美国超市清洁用品标 scrub sponges",
-            "日常口语 wipe it up with a sponge"
+            "Kitchen sponges in the United States often have a green scouring side, so 'sponge' covers that too.",
+            "'Sponge off someone' (live off them) and 'soak it up like a sponge' are common American idioms.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "sponge",
+            "chinese": "海绵",
+            "ipa": "/spʌndʒ/",
+            "originalMeaning": "A soft, light, porous block of synthetic or natural material that absorbs water, used for washing dishes, cleaning surfaces, or bathing.",
+            "synonyms": [
+              "scrubber",
+              "scrub sponge"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Replace your kitchen sponge every couple of weeks; it gets gross.",
+              "Wipe the counter with a damp sponge."
+            ],
+            "historicalEvolution": "From Old English 'sponge', borrowed from Latin 'spongia' and Greek 'spongia'; it first named the sea animal whose skeleton was used for washing."
+          },
+          {
+            "term": "sponge off",
+            "chinese": "靠别人生活；揩油",
+            "ipa": "/ˈspʌndʒ ˌɔf/",
+            "originalMeaning": "To live on other people's money or generosity without paying your share. Informal and critical.",
+            "synonyms": [
+              "freeload",
+              "mooch off",
+              "live off"
+            ],
+            "antonyms": [
+              "pay one's way",
+              "support oneself"
+            ],
+            "examples": [
+              "He's thirty and still sponging off his parents.",
+              "I don't want to sponge off you; let me pay for dinner."
+            ],
+            "historicalEvolution": "Based on the idea of a sponge soaking up what is around it; this sense of 'sponge' is recorded from the 1600s, and the American form 'sponge off' is common today."
+          },
+          {
+            "term": "like a sponge",
+            "chinese": "像海绵一样（吸收知识）",
+            "ipa": "/ˌlaɪk ə ˈspʌndʒ/",
+            "originalMeaning": "Very quickly and eagerly, said of someone absorbing information, especially children learning.",
+            "synonyms": [
+              "eagerly",
+              "quickly",
+              "voraciously"
+            ],
+            "antonyms": [
+              "slowly",
+              "reluctantly"
+            ],
+            "examples": [
+              "Little kids pick up languages like a sponge.",
+              "She soaked up everything at her first internship like a sponge."
+            ],
+            "historicalEvolution": "A simile built on the sponge's ability to absorb water, used figuratively for learning since at least the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "spʌndʒ",
-          "fastIpa": "spʌndʒ",
-          "notes": "单音节词，元音是 /ʌ/，词尾是 /ndʒ/ 三个音连读；别把 g 读出来成 /ɡ/。"
+          "slowIpa": "/ˈspʌndʒ/",
+          "fastIpa": "/spʌndʒ/",
+          "carefulSpeakerGuide": "One syllable: SPUNJ. The vowel is the short 'uh' /ʌ/, not 'o'. End with n plus the 'j' sound /dʒ/.",
+          "fastSpeechFeatures": [
+            "Unaspirated p after s: /spʌndʒ/.",
+            "The /ndʒ/ ending is voiced; before a vowel it links: 'sponge off' becomes /ˈspʌndʒɔf/."
+          ],
+          "intonationAndChunking": "Alone: SPONGE↘. In 'SPONGing off his PARents' the falls are on SPONG and PAR.",
+          "keyDifference": "Say 'spunj' with /ʌ/, not 'spong' with an o, and keep the voiced 'j' ending."
         },
-        "usageNotes": "海报标音 [spʌndʒ] 与美式一致。⚠️ sponge cake 是海绵蛋糕，和洗碗海绵同名，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sponge",
+              "explanation": "Plural 'sponges'. As a verb, 'sponge' means wipe with a sponge ('sponge the stain') or live off others ('sponge off'); sponged, sponging. Adjective: 'spongy'. 'Sponge cake' is a light cake."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hand squeezes soapy water from a yellow-and-green kitchen sponge over a sink full of dishes, suds dripping; close-up shot at counter height, bright kitchen daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/spʌndʒ/"
       }
     },
     {
       "id": "15",
       "word": "razor",
       "chinese": "剃须刀",
-      "ipa": "ˈreɪzɚ",
+      "ipa": "/ˈreɪzɚ/",
       "image": "vocab/household-essentials/15.webp",
       "analysis": {
-        "sense": "A tool with a sharp blade used for shaving hair.",
-        "definition": "A handheld tool with a sharp blade, used to shave facial or body hair close to the skin.",
-        "examples": [
-          "He shaves with an electric razor.",
-          "Change the razor blade when it gets dull."
-        ],
-        "forms": [
-          "razors"
-        ],
-        "wordFamily": [
-          {
-            "word": "electric razor",
-            "pos": "noun",
-            "chinese": "电动剃须刀"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "laser"
-        ],
-        "history": "razor 源自古法语 rasor，来自拉丁语 rādere（刮、剃）。剃须刀的本职几千年没变，只是从直柄刀变成了安全刀片和电动款。",
-        "mnemonic": "razor 负责『刮』：和 shave（剃须）成对记，razor 是工具。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'razor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常用品词；电动剃须刀 electric razor，一次性剃须刀 disposable razor。"
-        },
+        "translation": "剃刀；剃须刀",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市个护区标 razors and blades。",
+          "explanation": "Yes — 'razor' is the standard American word for a shaving tool; on its own it usually means a manual blade razor, and the motorized kind is an 'electric razor' or 'shaver'.",
           "evidence": [
-            "美国超市标 men's razors",
-            "日常口语 electric razor"
+            "Drugstores sell 'disposable razors', 'razor blades', and 'razor cartridges'.",
+            "Americans say 'electric razor' or 'shaver' for the motorized type.",
+            "'Razor-thin' (an extremely small margin) is common in American election coverage."
           ]
         },
+        "terms": [
+          {
+            "term": "razor",
+            "chinese": "剃刀；剃须刀",
+            "ipa": "/ˈreɪzɚ/",
+            "originalMeaning": "A handheld tool with one or more very sharp blades, used to shave hair from the face or body close to the skin.",
+            "synonyms": [
+              "shaver",
+              "safety razor",
+              "disposable razor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I forgot my razor, so I'll have to buy a disposable one at the drugstore.",
+              "He cut himself with a new razor and had to put a bit of tissue on it."
+            ],
+            "historicalEvolution": "From Old French 'rasor', from 'raser' (to shave, scrape), ultimately Latin 'radere' (to scrape). It entered English around 1300."
+          },
+          {
+            "term": "razor blade",
+            "chinese": "刀片；剃须刀片",
+            "ipa": "/ˈreɪzɚ ˌbleɪd/",
+            "originalMeaning": "A thin, very sharp steel blade for a razor; also used alone as a cutting tool.",
+            "synonyms": [
+              "blade",
+              "cartridge"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Replacement razor blades are surprisingly expensive.",
+              "Use a razor blade to scrape the paint off the window glass."
+            ],
+            "historicalEvolution": "Disposable double-edged razor blades were introduced in the United States in the early 1900s, making the compound common."
+          },
+          {
+            "term": "razor-thin",
+            "chinese": "极微小的；极其接近的",
+            "ipa": "/ˌreɪzɚ ˈθɪn/",
+            "originalMeaning": "Extremely narrow or small, usually describing a margin of victory or a profit; literally, as thin as a razor's edge.",
+            "synonyms": [
+              "paper-thin",
+              "very narrow",
+              "slim"
+            ],
+            "antonyms": [
+              "comfortable",
+              "wide",
+              "huge"
+            ],
+            "examples": [
+              "She won the election by a razor-thin margin of 200 votes.",
+              "Grocery stores operate on razor-thin profit margins."
+            ],
+            "historicalEvolution": "A compound adjective based on the thin edge of a razor; it became a favorite of American news writing in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈreɪ zɚ",
-          "fastIpa": "ˈreɪzɚ",
-          "notes": "重音在第一音节 reɪ，razor 是两个音节；词尾弱读 /zɚ/ 带 r 音，z 是浊音。"
+          "slowIpa": "/ˈreɪ.zɚ/",
+          "fastIpa": "/ˈreɪzɚ/",
+          "carefulSpeakerGuide": "RAY-zer, stress on the first syllable. Start with an American r (tongue not touching the roof of the mouth), use the 'ay' glide, a voiced z, and end with a rhotic 'er'.",
+          "fastSpeechFeatures": [
+            "The z is fully voiced between vowels: /ˈreɪzɚ/, not /ˈreɪsɚ/.",
+            "The ending is a single r-colored vowel /ɚ/."
+          ],
+          "intonationAndChunking": "RAzor↘. In 'a RAzor-THIN MARgin' the stresses fall on RA, THIN, and MAR.",
+          "keyDifference": "Start with r, not l ('lazer'), and use a voiced z."
         },
-        "usageNotes": "海报标音 ['reɪzer] 把词尾写成 er，本卡按美式重标 ˈreɪzɚ。⚠️ razor（剃须刀）和 laser（激光）近音，购物时别说混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "razor",
+              "explanation": "Plural 'razors'. You 'shave with a razor'. Compounds: 'razor blade', 'safety razor', 'straight razor', 'electric razor'. The verb for using it is 'shave', not 'razor'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man with shaving cream on his jaw draws a razor along his cheek in front of a bathroom mirror; close-medium shot showing him and his reflection, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈreɪzɚ/"
       }
     },
     {
       "id": "16",
       "word": "detergent",
       "chinese": "洗涤剂",
-      "ipa": "dɪˈtɝdʒənt",
+      "ipa": "/dɪˈtɝdʒənt/",
       "image": "vocab/household-essentials/16.webp",
       "analysis": {
-        "sense": "A cleaning substance used for washing clothes or dishes.",
-        "definition": "A powder or liquid cleaner that removes dirt and grease, used in laundry or dishwashing.",
-        "examples": [
-          "Add detergent before starting the washer.",
-          "This detergent works in cold water."
-        ],
-        "forms": [
-          "detergents"
-        ],
-        "wordFamily": [
-          {
-            "word": "laundry detergent",
-            "pos": "noun",
-            "chinese": "洗衣液"
-          },
-          {
-            "word": "dish detergent",
-            "pos": "noun",
-            "chinese": "洗洁精"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "detergent 源自拉丁语 dētergēre（擦掉、洗净），20 世纪合成洗涤剂普及后成为日用品词。洗衣液、洗洁精都归它管。",
-        "mnemonic": "de-（去掉）+ terg（擦）：把污渍擦掉的，就是洗涤剂。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'detergent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；洗衣液 laundry detergent，洗洁精 dish detergent。"
-        },
+        "translation": "洗涤剂；洗衣液",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市洗衣区整排标 laundry detergent。",
+          "explanation": "Yes — Americans say 'detergent', most often in 'laundry detergent'; for hand-washing dishes they usually say 'dish soap', and for the machine 'dishwasher detergent'.",
           "evidence": [
-            "美国超市标 liquid laundry detergent",
-            "日常口语 detergent pods（洗衣凝珠）"
+            "American store aisles are labeled 'laundry detergent', sold as liquid, powder, or pods.",
+            "Alone, 'detergent' usually means laundry detergent in American speech.",
+            "'Dish soap' is far more common than 'dish detergent' for hand-washing."
           ]
         },
+        "terms": [
+          {
+            "term": "detergent",
+            "chinese": "洗涤剂；洗衣液",
+            "ipa": "/dɪˈtɝdʒənt/",
+            "originalMeaning": "A synthetic cleaning substance, as a liquid, powder, or pod, that removes dirt and grease from clothes or dishes.",
+            "synonyms": [
+              "laundry soap",
+              "cleaner",
+              "cleaning agent"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use less detergent if you have a high-efficiency washer.",
+              "I switched to an unscented detergent because of my son's eczema."
+            ],
+            "historicalEvolution": "From Latin 'detergere' (to wipe off, cleanse), from 'de-' (away) and 'tergere' (to wipe). It meant any cleansing agent from the 1600s; synthetic laundry detergents spread after World War II."
+          },
+          {
+            "term": "laundry detergent",
+            "chinese": "洗衣液；洗衣粉",
+            "ipa": "/ˈlɔndri dɪˌtɝdʒənt/",
+            "originalMeaning": "Detergent made for washing clothes in a washing machine, sold as liquid, powder, or pods.",
+            "synonyms": [
+              "laundry soap",
+              "washing powder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We need a big jug of laundry detergent from Costco.",
+              "Keep the laundry detergent pods away from the kids."
+            ],
+            "historicalEvolution": "The compound became standard in the United States after the 1940s, when synthetic detergents replaced soap flakes for laundry."
+          },
+          {
+            "term": "dishwasher detergent",
+            "chinese": "洗碗机洗涤剂",
+            "ipa": "/ˈdɪʃˌwɑʃɚ dɪˌtɝdʒənt/",
+            "originalMeaning": "A low-sudsing detergent, as gel, powder, or pods, made only for automatic dishwashers.",
+            "synonyms": [
+              "dishwasher pods",
+              "dishwasher soap"
+            ],
+            "antonyms": [
+              "dish soap"
+            ],
+            "examples": [
+              "We ran out of dishwasher detergent, so the dishes are piling up.",
+              "Don't use dish soap instead of dishwasher detergent unless you want a floor full of bubbles."
+            ],
+            "historicalEvolution": "Appeared with home dishwashers in mid-20th-century America; pre-measured pods became popular in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈtɝ dʒənt",
-          "fastIpa": "dɪˈtɝdʒənt",
-          "notes": "重音在第二音节 tɝ，detergent 是三个音节；中间是重读 r 化元音 /ɝ/，别读成 /ə/。"
+          "slowIpa": "/dɪ.ˈtɝ.dʒənt/",
+          "fastIpa": "/dɪˈtɝdʒənt/",
+          "carefulSpeakerGuide": "de-TER-gent, with the stress on the middle syllable. The first syllable is weak 'dih'; the stressed one has the r-colored vowel /ɝ/ as in 'her'; the last is a weak 'junt'.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces: /dəˈtɝdʒənt/.",
+            "The final t is often unreleased or dropped after n: /dɪˈtɝdʒən/."
+          ],
+          "intonationAndChunking": "deTERgent↘. In 'LAUNdry deTERgent' the main stress is on LAUN, with a secondary beat on TER.",
+          "keyDifference": "Stress TER, not DE, and make it a rhotic 'ter' /tɝ/."
         },
-        "usageNotes": "海报标音 [dr'tə:rdʒent] 把首音节写成 dr、重读音节写成长 ə，本卡订正为 dɪˈtɝdʒənt。⚠️ detergent 是洗涤剂总称，肥皂是 soap，两者别混。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for types)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "detergent",
+              "explanation": "Usually uncountable: 'some detergent', 'a capful of detergent', 'a bottle of detergent'. Countable for kinds ('eco-friendly detergents'). Adjective use is rare; 'detergent' is mainly a noun."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman pours blue liquid laundry detergent from a measuring cap into the drawer of a front-loading washing machine in a bright laundry room; close-medium shot, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪˈtɝdʒənt/"
       }
     },
     {
       "id": "17",
       "word": "dustpan",
       "chinese": "簸箕",
-      "ipa": "ˈdʌstˌpæn",
+      "ipa": "/ˈdʌspæn/",
       "image": "vocab/household-essentials/17.webp",
       "analysis": {
-        "sense": "A flat pan with a handle used to collect swept-up dust.",
-        "definition": "A shallow, flat container with a handle that you hold against the floor while sweeping dust and crumbs into it.",
-        "examples": [
-          "Sweep the crumbs into the dustpan.",
-          "The broom and dustpan hang by the door."
-        ],
-        "forms": [
-          "dustpans"
-        ],
-        "wordFamily": [
-          {
-            "word": "dust",
-            "pos": "noun",
-            "chinese": "灰尘"
-          },
-          {
-            "word": "pan",
-            "pos": "noun",
-            "chinese": "浅盘"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "dustpan 是 dust（灰尘）+ pan（浅盘）的复合词：一个用来接灰的浅盘。扫帚和簸箕在英语里也常成对出售，叫 broom and dustpan set。",
-        "mnemonic": "dust（灰）+ pan（盘）：接灰的盘子，就是簸箕。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'dustpan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常用品词；和 broom 成对出现，扫地两件套。"
-        },
+        "translation": "簸箕",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市清洁区标 broom and dustpan sets。",
+          "explanation": "Yes — 'dustpan' is the standard American word; Americans pair it with a broom: 'a broom and dustpan'.",
           "evidence": [
-            "美国超市清洁区 broom & dustpan 套装",
-            "日常口语 sweep it into the dustpan"
+            "Written as one word in American dictionaries and stores.",
+            "Americans say 'broom and dustpan'; British English typically says 'dustpan and brush' for the small hand set.",
+            "Upright dustpans with long handles are sold as 'lobby dustpans' or 'upright dustpans'."
           ]
         },
+        "terms": [
+          {
+            "term": "dustpan",
+            "chinese": "簸箕",
+            "ipa": "/ˈdʌstˌpæn/",
+            "originalMeaning": "A flat, shallow scoop with a handle that you hold against the floor while sweeping dust and crumbs into it.",
+            "synonyms": [
+              "dust pan",
+              "scoop"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hold the dustpan while I sweep up the broken glass.",
+              "The dustpan hangs on a hook in the pantry next to the broom."
+            ],
+            "historicalEvolution": "A compound of 'dust' and 'pan' recorded from the 1700s; it has stayed the standard name for the tool."
+          },
+          {
+            "term": "broom and dustpan",
+            "chinese": "扫帚和簸箕",
+            "ipa": "/ˈbrum ən ˈdʌstˌpæn/",
+            "originalMeaning": "The usual American pairing for the two tools used together to sweep up dirt.",
+            "synonyms": [
+              "dustpan and brush"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you get the broom and dustpan? The kids spilled cereal everywhere.",
+              "Every classroom has a broom and dustpan in the corner."
+            ],
+            "historicalEvolution": "A fixed pairing of two long-established household words; British English more often says 'dustpan and brush' for a hand-held set."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʌst ˌpæn",
-          "fastIpa": "ˈdʌstˌpæn",
-          "notes": "重音在 dust，pan 次重音；pan 的元音是 /æ/，p 发清，别读成 /b/。"
+          "slowIpa": "/ˈdʌst.ˌpæn/",
+          "fastIpa": "/ˈdʌspæn/",
+          "carefulSpeakerGuide": "DUST-pan, stress on DUST. The first vowel is the short 'uh' /ʌ/; the second is the wide /æ/ as in 'pan'.",
+          "fastSpeechFeatures": [
+            "The t of 'dust' drops before p: /ˈdʌspæn/.",
+            "In 'broom and dustpan', 'and' weakens to /ən/."
+          ],
+          "intonationAndChunking": "DUSTpan↘, the fall on DUST, as in most compound nouns.",
+          "keyDifference": "Stress the first part, DUST-pan, not dust-PAN."
         },
-        "usageNotes": "⚠️ 海报标音 ['dʌstbzen] 把 pan 标成 bzen、中文释义字形亦失真（应为『簸箕』），本卡订正为 ˈdʌstˌpæn，释义取簸箕。⚠️ dustbin 是英式『垃圾桶』，美国说 trash can，别和 dustpan（簸箕）混。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dustpan",
+              "explanation": "Plural 'dustpans'. You 'sweep dirt into the dustpan' and 'empty the dustpan into the trash'. Usually mentioned with a broom; the verb for the action is 'sweep'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person crouches on a kitchen floor holding a plastic dustpan while sweeping a small pile of crumbs into it with a broom; close-medium shot near floor level, bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʌspæn/"
       }
     },
     {
       "id": "18",
       "word": "broom",
       "chinese": "扫帚",
-      "ipa": "brum",
+      "ipa": "/brum/",
       "image": "vocab/household-essentials/18.webp",
       "analysis": {
-        "sense": "A brush with a long handle, used for sweeping floors.",
-        "definition": "A long-handled brush with stiff bristles, used for sweeping dust and dirt off floors; a dustpan collects what it sweeps up.",
-        "examples": [
-          "Sweep the porch with the broom.",
-          "She grabbed a broom and dustpan to clean up the glass."
-        ],
-        "forms": [
-          "brooms"
-        ],
-        "wordFamily": [
-          {
-            "word": "broomstick",
-            "pos": "noun",
-            "chinese": "扫帚柄"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 brōm，本指金雀花这种灌木——早期的扫帚就是捆一把金雀花的枝条，植物名慢慢变成了工具名。",
-        "mnemonic": "broom 扫地：oo 读长音 /u/，扫帚一挥，灰尘全走。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'broom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常词；broom and dustpan（扫帚和簸箕）是固定搭配。"
-        },
+        "translation": "扫帚",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市清洁区标 brooms。",
+          "explanation": "Yes — 'broom' is the standard American word for a long-handled sweeping brush.",
           "evidence": [
-            "美国超市清洁区 broom and dustpan",
-            "日常口语 sweep with a broom"
+            "American stores sell 'angle brooms' and 'push brooms' (wide brooms for garages and sidewalks).",
+            "Witches in American Halloween imagery ride a 'broom' or 'broomstick'.",
+            "The proverb 'a new broom sweeps clean' is understood, though it sounds a bit old-fashioned."
           ]
         },
+        "terms": [
+          {
+            "term": "broom",
+            "chinese": "扫帚",
+            "ipa": "/brum/",
+            "originalMeaning": "A cleaning tool with a long handle and a head of stiff bristles or straw, used for sweeping floors and outdoor surfaces.",
+            "synonyms": [
+              "push broom",
+              "sweeper",
+              "broomstick"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grab the broom and sweep the porch before the guests come.",
+              "The janitor pushed a wide broom down the school hallway."
+            ],
+            "historicalEvolution": "From Old English 'brōm', the name of the shrub broom; bundles of its twigs were used for sweeping, so the plant gave its name to the tool."
+          },
+          {
+            "term": "a new broom sweeps clean",
+            "chinese": "新官上任三把火",
+            "ipa": "/ə ˈnu ˈbrum ˈswips ˈklin/",
+            "originalMeaning": "A new person in charge often makes big changes at first, getting rid of old habits or staff. Proverbial and slightly old-fashioned.",
+            "synonyms": [
+              "new management, new rules",
+              "out with the old, in with the new"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new principal replaced half the staff in her first month; a new broom sweeps clean.",
+              "A new broom sweeps clean, so expect the new CEO to cut some projects."
+            ],
+            "historicalEvolution": "Recorded as a proverb in English from the 1500s; Americans also say 'a new broom' alone for a reform-minded newcomer, more often in business or politics."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "brum",
-          "fastIpa": "brum",
-          "notes": "单音节词，元音是长音 /u/，词尾 /m/ 收尾；别读成 room 前加 b 的拖长版，干脆利落。"
+          "slowIpa": "/ˈbrum/",
+          "fastIpa": "/brum/",
+          "carefulSpeakerGuide": "One syllable: BROOM. Start with a tight br cluster, hold the long tense 'oo', and close the lips for the final m.",
+          "fastSpeechFeatures": [
+            "No vowel between b and r: /brum/, not /bəˈrum/.",
+            "Final m links into a following vowel: 'broom and dustpan' becomes /ˈbrumən ˈdʌspæn/."
+          ],
+          "intonationAndChunking": "Alone: BROOM↘. In 'a NEW BROOM sweeps CLEAN' the beats are NEW, BROOM, and CLEAN.",
+          "keyDifference": "Keep the long 'oo' and the m ending; 'broom' should not sound like 'brum' with a short vowel or 'brown'."
         },
-        "usageNotes": "⚠️ 海报中文释义字形失真（『扫帚』的帚印成近似『昂』），本卡释义取扫帚。海报标音 [bru:m] 带长音符号，本卡按美式标 brum。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "broom",
+              "explanation": "Plural 'brooms'. You 'sweep with a broom'; there is no common verb 'to broom'. Related: 'broomstick' (the handle, or a witch's broom), 'broom closet'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an older man sweeps fallen autumn leaves off a front porch with a straw broom, a small house and maple trees behind him; medium-wide shot, golden late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/brum/"
       }
     },
     {
       "id": "19",
       "word": "mop",
       "chinese": "拖把",
-      "ipa": "mɑp",
+      "ipa": "/mɑp/",
       "image": "vocab/household-essentials/19.webp",
       "analysis": {
-        "sense": "A tool with a long handle and a head of cloth or strings, used for washing floors.",
-        "definition": "A cleaning tool with a long handle and a head made of cloth strips, sponge, or microfiber, used wet to wash floors.",
-        "examples": [
-          "Wring out the mop before you start.",
-          "She mopped the kitchen floor after dinner."
-        ],
-        "forms": [
-          "mops"
-        ],
-        "wordFamily": [
-          {
-            "word": "mop",
-            "pos": "verb",
-            "chinese": "用拖把拖（地）"
-          },
-          {
-            "word": "mop bucket",
-            "pos": "noun",
-            "chinese": "拖把桶"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "可能源自拉丁语 mappa（布巾）：最早的拖把就是绑在长杆上的一块布，吸水擦地，原理几百年没变。",
-        "mnemonic": "mop 拖地：短短一个音节 /mɑp/，像拖把往地上一按。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'mop' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家务日常词；动词 mop the floor 是固定搭配。"
-        },
+        "translation": "拖把",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市清洁区标 mops and buckets。",
+          "explanation": "Yes — 'mop' is the standard American word for a long-handled floor-washing tool; Americans name the type: 'string mop', 'sponge mop', 'spin mop', 'flat mop'.",
           "evidence": [
-            "美国超市清洁区 spin mop（旋转拖把）",
-            "日常口语 mop the kitchen floor"
+            "Product names like 'Swiffer' are often used for disposable-pad floor cleaners, but 'mop' is the general word.",
+            "Janitors use a 'mop and bucket' with a wringer.",
+            "'A mop of hair' (thick, messy hair) is a common figurative use."
           ]
         },
+        "terms": [
+          {
+            "term": "mop",
+            "chinese": "拖把",
+            "ipa": "/mɑp/",
+            "originalMeaning": "A cleaning tool with a long handle and a head of yarn, cloth strips, sponge, or microfiber, used wet to wash floors.",
+            "synonyms": [
+              "string mop",
+              "sponge mop",
+              "floor mop"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The mop is in the garage next to the bucket.",
+              "Wring out the mop really well or the floor will stay wet for an hour."
+            ],
+            "historicalEvolution": "Recorded from the 1400s as 'mappe', possibly from Latin 'mappa' (napkin, cloth), though the link is uncertain."
+          },
+          {
+            "term": "mop and bucket",
+            "chinese": "拖把和水桶",
+            "ipa": "/ˈmɑp ən ˈbʌkət/",
+            "originalMeaning": "The pair of tools used to wash floors: the mop, and a bucket of water, often with a wringer.",
+            "synonyms": [
+              "mop bucket"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Someone spilled soda in aisle five; bring the mop and bucket.",
+              "I keep the mop and bucket in the laundry room."
+            ],
+            "historicalEvolution": "A long-standing pairing in household and janitorial work; wheeled mop buckets with wringers became standard in American institutions in the 20th century."
+          },
+          {
+            "term": "a mop of hair",
+            "chinese": "一头蓬乱的头发",
+            "ipa": "/ə ˈmɑp əv ˈhɛr/",
+            "originalMeaning": "A thick, messy, often curly head of hair, compared to the strands of a mop head.",
+            "synonyms": [
+              "shock of hair",
+              "mane",
+              "thatch of hair"
+            ],
+            "antonyms": [
+              "buzz cut",
+              "bald head"
+            ],
+            "examples": [
+              "The boy had a mop of red curls that fell into his eyes.",
+              "He showed up with a mop of hair that hadn't seen a barber in months."
+            ],
+            "historicalEvolution": "A figurative use of 'mop' from the 1800s, based on the resemblance between messy hair and a mop head."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mɑp",
-          "fastIpa": "mɑp",
-          "notes": "单音节词，元音是张大嘴的 /ɑ/；别读成 /oʊ/，也别和 map 的 /æ/ 混。"
+          "slowIpa": "/ˈmɑp/",
+          "fastIpa": "/mɑp/",
+          "carefulSpeakerGuide": "One syllable: MAHP. American 'mop' uses the open /ɑ/ as in 'father', not a rounded British 'o'. Close the lips fully for the final p.",
+          "fastSpeechFeatures": [
+            "Final p unreleased before a consonant: 'mop bucket' sounds like /mɑp̚ ˈbʌkət/.",
+            "Before a vowel the p links: 'a mop of hair' becomes /ə ˈmɑpəv ˈhɛr/."
+          ],
+          "intonationAndChunking": "Alone: MOP↘. In 'MOP and BUCKet' the fall is on BUCK.",
+          "keyDifference": "Use the open American /ɑ/ and keep the final p."
         },
-        "usageNotes": "海报标音 [mop] 把元音写成 o，本卡按美式重标 mɑp。⚠️ mop（拖把）和 map（地图）只差元音，听力里靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mop",
+              "explanation": "Plural 'mops'. As a verb: 'mop the floor', 'mop up a spill'; mopped, mopping. 'A mop of hair' is a figurative noun use."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a janitor wrings a gray string mop into a yellow wheeled bucket in a school hallway, the freshly mopped floor shining behind him; medium shot, even fluorescent light mixed with window daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mɑp/"
       }
     },
     {
       "id": "20",
       "word": "bucket",
       "chinese": "水桶",
-      "ipa": "ˈbʌkɪt",
+      "ipa": "/ˈbʌkɪt/",
       "image": "vocab/household-essentials/20.webp",
       "analysis": {
-        "sense": "An open container with a handle, used for carrying water, paint, or other things.",
-        "definition": "A round open container, usually with a handle over the top, for carrying liquids or loose material such as water, sand, or paint.",
-        "examples": [
-          "Fill the bucket with soapy water.",
-          "He carried a bucket of paint up the ladder."
-        ],
-        "forms": [
-          "buckets"
-        ],
-        "wordFamily": [
-          {
-            "word": "bucketful",
-            "pos": "noun",
-            "chinese": "一桶的量"
-          }
-        ],
-        "synonyms": [
-          "pail"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语一类表示『小桶』的词，英语里 13 世纪左右已在用；从木桶到塑料桶，形状一直是敞口加提梁。",
-        "mnemonic": "bucket 提水：记住 bu- 的短促 /ʌ/，一桶水拎起来就走。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household essentials showing the English word 'bucket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家里、工地、清洁都用的日常词；a bucket of water 是固定搭配。"
-        },
+        "translation": "水桶；桶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国五金店标 buckets，拖把桶叫 mop bucket。",
+          "explanation": "Yes — 'bucket' is the everyday American word for an open container with a handle; 'pail' is understood but sounds old-fashioned or regional.",
           "evidence": [
-            "美国超市清洁区 mop bucket",
-            "日常口语 a bucket of water"
+            "Hardware stores sell 'five-gallon buckets'; restaurants sell 'a bucket of chicken'.",
+            "'Pail' survives mainly in fixed phrases and children's stories ('pail and shovel').",
+            "Several bucket idioms are common in American speech: 'kick the bucket', 'a drop in the bucket', 'bucket list'."
           ]
         },
+        "terms": [
+          {
+            "term": "bucket",
+            "chinese": "水桶；桶",
+            "ipa": "/ˈbʌkət/",
+            "originalMeaning": "A round, open container, usually with a handle over the top, used to carry water, paint, sand, or other loose material.",
+            "synonyms": [
+              "pail",
+              "container",
+              "tub"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Fill the bucket with warm water and a little floor cleaner.",
+              "The kids brought buckets and shovels to the beach."
+            ],
+            "historicalEvolution": "From Anglo-Norman 'buquet' (tub, pail), perhaps from Old English 'būc' (belly, pitcher); recorded from the 1200s."
+          },
+          {
+            "term": "kick the bucket",
+            "chinese": "翘辫子；死掉",
+            "ipa": "/ˈkɪk ðə ˈbʌkət/",
+            "originalMeaning": "To die. Informal and humorous; avoid it when talking about a real recent death.",
+            "synonyms": [
+              "die",
+              "pass away",
+              "bite the dust"
+            ],
+            "antonyms": [
+              "live on",
+              "survive"
+            ],
+            "examples": [
+              "My old laptop finally kicked the bucket after eight years.",
+              "He joked that he'd travel the world before he kicked the bucket."
+            ],
+            "historicalEvolution": "Recorded from the late 1700s; its origin is uncertain, and the popular explanations (a kicked-away bucket at a hanging, or a beam called a 'bucket' used for hanging animals) are unproven."
+          },
+          {
+            "term": "a drop in the bucket",
+            "chinese": "杯水车薪；沧海一粟",
+            "ipa": "/ə ˈdrɑp ɪn ðə ˈbʌkət/",
+            "originalMeaning": "An amount so small that it makes almost no difference compared with what is needed. American form; British English prefers 'a drop in the ocean'.",
+            "synonyms": [
+              "a drop in the ocean",
+              "a trifle",
+              "next to nothing"
+            ],
+            "antonyms": [
+              "a game changer",
+              "a huge difference"
+            ],
+            "examples": [
+              "A $50 donation is a drop in the bucket compared with the cost of the new roof.",
+              "The tax cut is a drop in the bucket for big companies."
+            ],
+            "historicalEvolution": "Goes back to Isaiah 40:15 in the King James Bible ('the nations are as a drop of a bucket'); the American phrasing 'a drop in the bucket' became fixed in the 1800s."
+          },
+          {
+            "term": "bucket list",
+            "chinese": "遗愿清单；人生愿望清单",
+            "ipa": "/ˈbʌkət ˌlɪst/",
+            "originalMeaning": "A list of things you want to do or experience before you die, or more loosely before a certain time.",
+            "synonyms": [
+              "wish list",
+              "life goals"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Seeing the northern lights is at the top of my bucket list.",
+              "We crossed the Grand Canyon off our bucket list last summer."
+            ],
+            "historicalEvolution": "Built on 'kick the bucket'; the phrase spread widely after the 2007 American film 'The Bucket List'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌ kɪt",
-          "fastIpa": "ˈbʌkɪt",
-          "notes": "重音在第一音节 bʌ，bucket 是两个音节；第二音节弱读 /kɪt/，t 发清。"
+          "slowIpa": "/ˈbʌk.ət/",
+          "fastIpa": "/ˈbʌkɪt/",
+          "carefulSpeakerGuide": "BUCK-it, stress on the first syllable. The first vowel is the short 'uh' /ʌ/; the second is weak, 'it' or 'ut', not 'ket' with a full e.",
+          "fastSpeechFeatures": [
+            "The final t is often glottalized or unreleased: /ˈbʌkəʔ/.",
+            "Before a vowel the t can flap: 'a bucket of water' sounds like /ə ˈbʌkəɾəv ˈwɔɾɚ/."
+          ],
+          "intonationAndChunking": "BUCKet↘. In 'KICK the BUCKet' the beats are KICK and BUCK; in 'BUCKet list' the main stress is on BUCK.",
+          "keyDifference": "Make the second syllable weak (BUCK-it), not 'buck-KET'."
         },
-        "usageNotes": "海报标音 ['bʌkɪt] 与美式一致。⚠️ bucket list 是『人生愿望清单』，和水桶无关，是固定说法。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bucket",
+              "explanation": "Plural 'buckets'. 'A bucket of' measures contents ('a bucket of ice'). 'Bucketful' is the amount it holds. Informal 'buckets' means a lot: 'It's raining buckets', 'cry buckets'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a child carries a red plastic bucket full of seawater across wet sand toward a half-built sandcastle at the beach; medium-wide shot at the child's eye level, bright late-morning sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌkɪt/"
       }
     }
   ]

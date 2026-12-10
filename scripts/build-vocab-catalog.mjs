@@ -2,16 +2,22 @@
 // Merges the themed-vocabulary fragments (content/vocab-source/<themeId>.json, one theme object each, written
 // by the content lane) into content/vocab-catalog.json, the catalog services/vocabCatalog.ts bundles.
 //
-// Every word's analysis must pass the detailed word-analysis contract (scripts/offline/word-analysis-contract.mjs),
-// the word's ipa must be the analysis's fastIpa, and the word's picture must exist under public/vocab/<themeId>/.
+// A word opens in the same lesson as a RedNote line, so every word's analysis must pass the detailed
+// sentence-analysis contract (scripts/offline/sentence-analysis-contract.mjs) with the word as the line's text:
+// every grammar excerpt found verbatim in the word, the word's ipa the analysis's fastIpa, and the word's picture
+// under public/vocab/<themeId>/. Each word gains `analysisRev`, a short hash of its analysis, as RedNote lines do.
 // Any failure names the theme and the word and stops the merge without writing the catalog, as with the RedNote
 // catalog. With no fragments there is nothing to merge, so the checked-in catalog stands.
 //
 // Usage: node scripts/build-vocab-catalog.mjs
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { isDetailedWordAnalysis } from './offline/word-analysis-contract.mjs';
+import {
+  isDetailedSentenceAnalysis,
+  sentenceGrammarExcerptMatchesText,
+} from './offline/sentence-analysis-contract.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const sourceDir = join(root, 'content', 'vocab-source');
@@ -86,16 +92,35 @@ for (const file of files) {
       fail(at, `image file is missing: public/${word.image}`);
     }
     const analysis = word.analysis;
-    if (!isDetailedWordAnalysis(analysis)) {
-      fail(at, 'analysis does not pass isDetailedWordAnalysis (complete detailed word analysis required)');
+    if (analysis && typeof analysis === 'object' && 'definition' in analysis && 'register' in analysis) {
+      fail(at, 'analysis is the old word-card shape; a word now carries the sentence-lesson analysis RedNote lines do ' +
+        '(translation, americanEnglish, terms with the word first, pronunciation, grammar, imagePrompt), its text the word');
       return;
+    }
+    if (!isDetailedSentenceAnalysis(analysis)) {
+      fail(at, 'analysis does not pass isDetailedSentenceAnalysis (complete detailed analysis required)');
+      return;
+    }
+    if (analysis.naturalSpeechIpa !== analysis.pronunciation.fastIpa) {
+      fail(at, 'analysis.naturalSpeechIpa must equal analysis.pronunciation.fastIpa');
     }
     if (typeof word.ipa === 'string' && word.ipa !== analysis.pronunciation.fastIpa) {
       fail(at, `ipa must equal analysis.pronunciation.fastIpa (${analysis.pronunciation.fastIpa})`);
     }
+    for (const point of analysis.grammar.points) {
+      if (!sentenceGrammarExcerptMatchesText(word.word, point.excerpt)) {
+        fail(at, `grammar excerpt not found verbatim in the word: ${JSON.stringify(point.excerpt)} (${point.label})`);
+      }
+    }
   });
 
-  themes.push(theme);
+  themes.push({
+    ...theme,
+    words: theme.words.map(word => ({
+      ...word,
+      analysisRev: createHash('sha256').update(JSON.stringify(word.analysis)).digest('hex').slice(0, 12),
+    })),
+  });
 }
 
 if (problems.length > 0) {

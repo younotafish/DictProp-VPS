@@ -12,1457 +12,2002 @@
       "id": "01",
       "word": "surprised",
       "chinese": "惊讶的",
-      "ipa": "sɚˈpraɪzd",
+      "ipa": "/səˈpraɪzd/",
       "image": "vocab/emotional-states/01.webp",
       "analysis": {
-        "sense": "Feeling surprise because something unexpected happened; amazed, whether pleasantly or not.",
-        "definition": "Feeling or showing surprise; used when something happens that you did not expect, from a surprise party to unexpected news.",
-        "forms": [
-          "surprisingly"
-        ],
-        "wordFamily": [
-          {
-            "word": "surprise",
-            "pos": "verb",
-            "chinese": "使惊讶"
-          },
-          {
-            "word": "surprise",
-            "pos": "noun",
-            "chinese": "惊讶；意想不到的事"
-          },
-          {
-            "word": "surprising",
-            "pos": "adjective",
-            "chinese": "令人惊讶的"
-          }
-        ],
-        "synonyms": [
-          "amazed",
-          "astonished",
-          "shocked"
-        ],
-        "antonyms": [
-          "unsurprised",
-          "expectant"
-        ],
-        "confusables": [
-          "surprising",
-          "shocked"
-        ],
-        "examples": [
-          "I was surprised to see my old teacher at the airport.",
-          "She looked surprised when we jumped out and yelled 'Surprise!'"
-        ],
-        "history": "源自古法语 surprise（被突然袭击、措手不及），由 sur-（在……之上）加 prendre（抓取）构成，字面是『从上面一把抓住』；英语里从军事突袭义引申为一切『没预料到』的心理冲击。",
-        "mnemonic": "surprise 的画面是被人从背后一把抓住：surprised 就是被意外『抓了个正着』时瞪大眼睛的样子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Surprised' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里说自己或他人反应的高频词，任何非正式场合都自然，书面语也通用。"
-        },
+        "translation": "惊讶的；吃惊的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美式发音第一个音节是儿化的 sɚ-，本卡按美式读法收录。",
+          "explanation": "Yes — surprised is the everyday American word for reacting to something you did not expect, good or bad.",
           "evidence": [
-            "美国人回应意外消息的常用说法，如 I was so surprised",
-            "美剧中生日惊喜桥段的高频台词词"
+            "Extremely frequent in speech: I'm surprised, I was so surprised, don't be surprised.",
+            "Neutral register; stronger options are shocked, stunned or blown away.",
+            "Takes at, by or that-clauses and to-infinitives: surprised at the price, surprised to see you."
           ]
         },
+        "terms": [
+          {
+            "term": "surprised",
+            "chinese": "惊讶的；吃惊的",
+            "ipa": "/sɚˈpraɪzd/",
+            "originalMeaning": "Feeling or showing mild shock or wonder because something unexpected has happened.",
+            "synonyms": [
+              "astonished",
+              "amazed",
+              "startled",
+              "taken aback",
+              "caught off guard"
+            ],
+            "antonyms": [
+              "unsurprised",
+              "unfazed",
+              "expecting it"
+            ],
+            "examples": [
+              "I was surprised to see my old roommate working the counter at the airport coffee shop.",
+              "She looked surprised when the whole office started singing happy birthday."
+            ],
+            "historicalEvolution": "From surprise, Old French surprendre 'to overtake, seize suddenly', from sur 'over' and prendre 'to take'. In the 1400s it meant a sudden military attack; the sense of feeling unexpected wonder developed in the 1600s."
+          },
+          {
+            "term": "pleasantly surprised",
+            "chinese": "又惊又喜；没想到挺好",
+            "ipa": "/ˈplɛzəntli sɚˈpraɪzd/",
+            "originalMeaning": "Happily surprised because something turned out better than you expected. Very common in reviews and polite conversation.",
+            "synonyms": [
+              "delighted",
+              "impressed",
+              "happily surprised"
+            ],
+            "antonyms": [
+              "disappointed",
+              "let down"
+            ],
+            "examples": [
+              "I didn't expect much from the airport sushi, but I was pleasantly surprised.",
+              "The team was pleasantly surprised by how many people showed up for the early meeting."
+            ],
+            "historicalEvolution": "A fixed adverb-plus-participle pairing that became a cliche of reviews and testimonials in the 20th century; the opposite is usually expressed with disappointed."
+          },
+          {
+            "term": "I wouldn't be surprised if",
+            "chinese": "如果……我也不会意外；很可能",
+            "ipa": "/aɪ ˈwʊdənt bi sɚˈpraɪzd ɪf/",
+            "originalMeaning": "A way of saying that you think something is quite likely, introduced by a conditional clause. Conversational.",
+            "synonyms": [
+              "I bet",
+              "it's quite likely that",
+              "chances are"
+            ],
+            "antonyms": [
+              "I'd be shocked if",
+              "there's no way"
+            ],
+            "examples": [
+              "I wouldn't be surprised if it snows tonight; the sky looks heavy.",
+              "Honestly, I wouldn't be surprised if they get engaged this summer."
+            ],
+            "historicalEvolution": "A natural English hedge built from would plus a negative and surprised, long common in conversation to predict something politely without sounding certain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɚ ˈpraɪ zd",
-          "fastIpa": "sɚˈpraɪzd",
-          "notes": "重音在第二音节；开头 sɚ 是儿化弱读，别读成『瑟』的重音；-prised 读 /praɪzd/，结尾 zd 要连读到位。"
+          "slowIpa": "/sɚ.ˈpraɪzd/",
+          "fastIpa": "/səˈpraɪzd/",
+          "carefulSpeakerGuide": "ser-PRIZED: two syllables, stress on the second. Many Americans keep the first r (ser-), while others drop it in fast speech (suh-). The vowel is the eye of prize. End with z plus d, both voiced; do not add a vowel after the d.",
+          "fastSpeechFeatures": [
+            "The first r is often lost by dissimilation: suh-PRIZED.",
+            "The ending -zed is a voiced zd cluster, not s-t or zuh-duh.",
+            "In surprised to see you, the d merges with the t: surprise-to."
+          ],
+          "intonationAndChunking": "Main stress on PRIZED: I was ↘surPRISED. In I wouldn't be surPRISED if / it SNOWS, the pause comes before if.",
+          "keyDifference": "Keep both final sounds voiced and joined, zd, with no extra vowel: ser-PRIZED, not sur-prai-zed."
         },
-        "usageNotes": "区分 surprised（感到惊讶，人的感受）和 surprising（令人惊讶，事物的性质）：I'm surprised by the surprising news. 语气强度弱于 shocked，日常小事用 surprised 最自然。"
+        "grammar": {
+          "structure": "Participial adjective (gradable), from the past participle of surprise",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "surprised",
+              "explanation": "The -ed form describes the person who feels it (I'm surprised); the -ing form describes the cause (surprising news). Patterns: surprised at/by something, surprised to do, surprised (that) + clause. Compared with more/most or modified by very, a little, so."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a woman stepping into a dim living room as the lights come on and friends jump up holding a cake, her hands raised to her open mouth and eyes wide; medium shot from inside the room, warm indoor lighting. No text, letters, banners, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/səˈpraɪzd/"
       }
     },
     {
       "id": "02",
       "word": "hopeful",
       "chinese": "充满希望的",
-      "ipa": "ˈhoʊpfəl",
+      "ipa": "/ˈhoʊpfəl/",
       "image": "vocab/emotional-states/02.webp",
       "analysis": {
-        "sense": "Feeling hope; believing that what you want is likely to happen.",
-        "definition": "Having or showing hope; optimistic about a future outcome, such as a result, a recovery, or a change for the better.",
-        "forms": [
-          "hopefully"
-        ],
-        "wordFamily": [
-          {
-            "word": "hope",
-            "pos": "verb",
-            "chinese": "希望"
-          },
-          {
-            "word": "hope",
-            "pos": "noun",
-            "chinese": "希望"
-          },
-          {
-            "word": "hopeless",
-            "pos": "adjective",
-            "chinese": "绝望的；无望的"
-          }
-        ],
-        "synonyms": [
-          "optimistic",
-          "confident",
-          "expectant"
-        ],
-        "antonyms": [
-          "hopeless",
-          "pessimistic",
-          "despairing"
-        ],
-        "confusables": [
-          "hopeless",
-          "hopefully"
-        ],
-        "examples": [
-          "We're hopeful that the weather will clear up by Saturday.",
-          "She sounded hopeful about getting the job."
-        ],
-        "history": "由 hope（希望，源自古英语 hopian）加后缀 -ful（充满……的）构成，字面就是『心里装满了希望』；16 世纪起固定为形容人的心态与展望。",
-        "mnemonic": "hope 加 ful（满）：心里被 hope 装得满满的，就是 hopeful——『装满希望』直接记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Hopeful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，语气积极稳重；新闻和职场语境里表达谨慎乐观时非常常见。"
-        },
+        "translation": "充满希望的；抱有希望的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报把元音误写成 oo，本卡按美式标准读法 ˈhoʊpfəl 订正（oʊ 双元音）。",
+          "explanation": "Yes — hopeful is standard American English for feeling that something you want is likely or possible, used in speech, news and formal writing.",
           "evidence": [
-            "美国新闻里表达谨慎乐观的高频词，如 hopeful signs",
-            "日常对话里谈结果与前景时的常用说法"
+            "Typical uses: I'm hopeful, we remain hopeful, a hopeful sign.",
+            "Often more measured than optimistic, signaling cautious hope in news and medical updates.",
+            "As a noun, a hopeful is a candidate: a presidential hopeful, common in US political news."
           ]
         },
+        "terms": [
+          {
+            "term": "hopeful",
+            "chinese": "充满希望的；抱有希望的",
+            "ipa": "/ˈhoʊpfəl/",
+            "originalMeaning": "Feeling or showing hope that something you want will happen; also, giving reason for hope (a hopeful sign).",
+            "synonyms": [
+              "optimistic",
+              "positive",
+              "upbeat",
+              "encouraged"
+            ],
+            "antonyms": [
+              "hopeless",
+              "pessimistic",
+              "despairing",
+              "discouraged"
+            ],
+            "examples": [
+              "The doctors are hopeful that he'll be able to walk again by spring.",
+              "After the second interview, she felt hopeful for the first time in months."
+            ],
+            "historicalEvolution": "From hope, Old English hopa, plus -ful 'full of'. Recorded from the 1200s; the noun use for a person hoping to succeed, as in a presidential hopeful, dates from the 1700s."
+          },
+          {
+            "term": "remain hopeful",
+            "chinese": "仍抱有希望",
+            "ipa": "/rɪˈmeɪn ˈhoʊpfəl/",
+            "originalMeaning": "To keep believing that a good outcome is possible despite difficulty or uncertainty. Common in news statements and official updates.",
+            "synonyms": [
+              "stay positive",
+              "keep hoping",
+              "stay optimistic"
+            ],
+            "antonyms": [
+              "give up hope",
+              "lose hope"
+            ],
+            "examples": [
+              "Rescue teams remain hopeful that the missing hikers are sheltering in a cave.",
+              "Talks have stalled, but both sides remain hopeful about a deal."
+            ],
+            "historicalEvolution": "A formal linking-verb pattern with remain plus an adjective; it became a stock phrase in journalism and press releases in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhoʊp fəl",
-          "fastIpa": "ˈhoʊpfəl",
-          "notes": "重音在第一音节；hope 的 o 读双元音 /oʊ/，别读成海报标的长音 oo；-ful 弱读成 /fəl/。"
+          "slowIpa": "/ˈhoʊp.fəl/",
+          "fastIpa": "/ˈhoʊpfəl/",
+          "carefulSpeakerGuide": "HOPE-ful: two syllables, stress on the first. The vowel is the gliding oh of hope, not a flat o. Close the p before the f with no vowel in between. The suffix is weak: fuhl, with a dark l.",
+          "fastSpeechFeatures": [
+            "The p is unreleased before f: hope-ful, not ho-puh-ful.",
+            "The suffix -ful reduces to schwa plus dark l."
+          ],
+          "intonationAndChunking": "In We're ↘HOPEful the main stress is on HOPE. In remain HOPEful the adjective carries the focus.",
+          "keyDifference": "Use the full oh glide and a weak ending: HOHP-fuhl, not hop-FUL."
         },
-        "usageNotes": "⚠️ 海报 IPA 写作 ['hoopfl]，把 /oʊ/ 误写成 oo 且漏了弱读音节，本卡已订正为 ˈhoʊpfəl。hopeful 常接 about / that：hopeful about the future；副词 hopefully 在口语里还可作『但愿』开句（Hopefully, ...），是美式日常高频用法。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a countable noun for a candidate",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "hopeful",
+              "explanation": "Patterns: hopeful about/of something, hopeful that + clause. Compared with more/most hopeful. Adverb hopefully, which in American speech mostly means 'I hope' (Hopefully it won't rain). Noun use: Olympic hopefuls."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young man sitting on a hospital waiting-room bench, leaning forward with clasped hands and a small, tentative smile as a doctor approaches him with a reassuring expression; medium shot, soft natural daylight from a window. No text, letters, signs, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈhoʊpfəl/"
       }
     },
     {
       "id": "03",
       "word": "happy",
       "chinese": "快乐的",
-      "ipa": "ˈhæpi",
+      "ipa": "/ˈhæpi/",
       "image": "vocab/emotional-states/03.webp",
       "analysis": {
-        "sense": "Feeling pleasure and contentment; glad and in a good mood.",
-        "definition": "Feeling or showing pleasure, joy, or satisfaction; the basic everyday word for a positive mood and for being pleased with something.",
-        "forms": [
-          "happier",
-          "happiest",
-          "happily"
-        ],
-        "wordFamily": [
-          {
-            "word": "happiness",
-            "pos": "noun",
-            "chinese": "幸福；快乐"
-          },
-          {
-            "word": "unhappy",
-            "pos": "adjective",
-            "chinese": "不快乐的"
-          }
-        ],
-        "synonyms": [
-          "glad",
-          "cheerful",
-          "delighted"
-        ],
-        "antonyms": [
-          "sad",
-          "unhappy",
-          "miserable"
-        ],
-        "confusables": [
-          "happen",
-          "glad"
-        ],
-        "examples": [
-          "I'm so happy for you — congratulations on the new job!",
-          "The kids were happy playing in the yard all afternoon."
-        ],
-        "history": "源自中古英语 hap（运气、机缘，与 happen 同根）加 -y，最初指『幸运的』；运气好自然心情好，词义逐渐从『幸运』滑向『快乐』，14 世纪后固定为基本情绪词。",
-        "mnemonic": "happy 和 happen 同根：好事 happen（发生）了，人就 happy——『好事发生，心情就好』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Happy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的情绪词，老少咸宜、任何场合都不出错；语气强度中等，强烈的快乐可用 thrilled/delighted 升级。"
-        },
+        "translation": "快乐的；高兴的；满意的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共同的最基本情绪词之一。",
+          "explanation": "Yes — happy is the basic American word for feeling pleasure or contentment, and it is also used constantly for being satisfied with something or willing to do something.",
           "evidence": [
-            "美国日常祝福语 Happy birthday / Happy New Year 的核心词",
-            "美式口语里表达满意的高频说法，如 I'm happy with it"
+            "Core everyday adjective: I'm so happy, a happy kid.",
+            "Satisfaction sense: Are you happy with your new phone?",
+            "Willingness sense in service and work English: I'd be happy to help, Happy to chat.",
+            "Fixed greetings: Happy birthday, Happy holidays."
           ]
         },
+        "terms": [
+          {
+            "term": "happy",
+            "chinese": "快乐的；高兴的",
+            "ipa": "/ˈhæpi/",
+            "originalMeaning": "Feeling or showing pleasure, joy or contentment; also, satisfied with something.",
+            "synonyms": [
+              "glad",
+              "cheerful",
+              "joyful",
+              "content",
+              "pleased"
+            ],
+            "antonyms": [
+              "sad",
+              "unhappy",
+              "miserable",
+              "upset"
+            ],
+            "examples": [
+              "The kids were so happy when the first snow fell that they ran outside in their pajamas.",
+              "He seems really happy since he moved closer to his family."
+            ],
+            "historicalEvolution": "From Middle English hap 'chance, luck', from Old Norse happ, plus -y. In the 1300s happy meant 'lucky'; the sense 'feeling pleasure' developed by the 1500s, while lucky survives in happy accident."
+          },
+          {
+            "term": "happy to",
+            "chinese": "乐意；很愿意",
+            "ipa": "/ˈhæpi tu/",
+            "originalMeaning": "Willing or glad to do something; a polite, very common American way to offer help or agree.",
+            "synonyms": [
+              "glad to",
+              "willing to",
+              "more than happy to"
+            ],
+            "antonyms": [
+              "reluctant to",
+              "unwilling to"
+            ],
+            "examples": [
+              "If you need a ride to the airport, I'm happy to drive you.",
+              "Our team is happy to answer any questions after the demo."
+            ],
+            "historicalEvolution": "Happy plus a to-infinitive, meaning glad to do something, is recorded since the 1600s; its use as a polite offer in service language spread widely in 20th-century American English."
+          },
+          {
+            "term": "happy with",
+            "chinese": "对……满意",
+            "ipa": "/ˈhæpi wɪð/",
+            "originalMeaning": "Satisfied with something or someone; the normal everyday way to ask about or express satisfaction.",
+            "synonyms": [
+              "satisfied with",
+              "pleased with",
+              "content with"
+            ],
+            "antonyms": [
+              "unhappy with",
+              "dissatisfied with",
+              "disappointed in"
+            ],
+            "examples": [
+              "Are you happy with how the haircut turned out?",
+              "The client wasn't happy with the first draft, so we're starting over."
+            ],
+            "historicalEvolution": "The pattern happy with something in the sense 'satisfied' grew common in the 20th century, alongside the older pleased with."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhæ pi",
-          "fastIpa": "ˈhæpi",
-          "notes": "重音在第一音节；结尾 y 读短促的 /i/，美式口语里两音节干脆利落，别拖长。"
+          "slowIpa": "/ˈhæ.pi/",
+          "fastIpa": "/ˈhæpi/",
+          "carefulSpeakerGuide": "HAP-ee: two syllables, stress on the first. The first vowel is the open æ of cat, with the jaw lowered; not the e of bed. Pronounce the h clearly, and end on a light ee.",
+          "fastSpeechFeatures": [
+            "In happy to, the vowel of to reduces: HAP-ee-tuh.",
+            "In happy with, the th is often softened and links: happy-with."
+          ],
+          "intonationAndChunking": "As a statement of feeling: I'm so ↘HAPpy. In I'd be HAPpy to HELP, both words are stressed, with the fall on HELP.",
+          "keyDifference": "Open the jaw for æ: HAP-ee, not HEP-ee."
         },
-        "usageNotes": "happy 既能说心情（feel happy），也能说对某事满意（happy with the result）；替别人高兴固定说 happy for you。比较级是 happier（y 变 i），别写成 more happy。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "happy",
+              "explanation": "Forms happier and happiest; adverb happily; noun happiness; opposite unhappy. Patterns: happy about/with/for someone (I'm happy for you), happy to do, happy (that) + clause. Happy for you means pleased about someone else's good news."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of two young children in pajamas laughing and running across a snowy front yard, arms spread wide, while a parent watches smiling from the porch; wide shot, soft bright morning winter light. No text, letters, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈhæpi/"
       }
     },
     {
       "id": "04",
       "word": "sad",
       "chinese": "悲伤的",
-      "ipa": "sæd",
+      "ipa": "/sæd/",
       "image": "vocab/emotional-states/04.webp",
       "analysis": {
-        "sense": "Feeling sorrow or unhappiness; down because something bad or disappointing happened.",
-        "definition": "Feeling unhappy or sorrowful; also used for things that make you feel that way, and informally for something pathetic or regrettable.",
-        "forms": [
-          "sadder",
-          "saddest",
-          "sadly"
-        ],
-        "wordFamily": [
-          {
-            "word": "sadness",
-            "pos": "noun",
-            "chinese": "悲伤"
-          },
-          {
-            "word": "sadden",
-            "pos": "verb",
-            "chinese": "使悲伤"
-          }
-        ],
-        "synonyms": [
-          "unhappy",
-          "down",
-          "blue"
-        ],
-        "antonyms": [
-          "happy",
-          "cheerful",
-          "joyful"
-        ],
-        "confusables": [
-          "said",
-          "blue"
-        ],
-        "examples": [
-          "She felt sad when her best friend moved away.",
-          "It's a sad story — the old theater closed for good."
-        ],
-        "history": "源自古英语 sæd，本义是『吃饱的、满足的』，后经『沉重的、厌倦的』逐步滑向『悲伤的』，是英语里著名的词义下沉案例；与 satisfied 的拉丁语同源词 satis（足够）遥相呼应。",
-        "mnemonic": "sad 的老本义是『沉重』：心里沉甸甸、提不起劲，就是悲伤的样子——记住『沉』就记住 sad。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sad' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的负面情绪词，口语书面都可用；美式俚语里 feeling blue 与它同义但更口语化。"
-        },
+        "translation": "悲伤的；难过的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；注意美式俚语义『可悲的、逊的』（That's sad）在美国年轻人对话里很常见。",
+          "explanation": "Yes — sad is the basic American word for unhappy or sorrowful, and in casual speech it also means pathetic or disappointing.",
           "evidence": [
-            "美国日常对话表达难过的基础词，如 I feel sad",
-            "美式俚语中形容某事很逊的说法 That's just sad"
+            "Core everyday adjective: I'm sad, a sad movie, sad news.",
+            "Common softened expressions: I'm sad to see you go, It's sad that...",
+            "Informal judgment sense: That's kind of sad, meaning pathetic or embarrassing.",
+            "Near-synonyms for stronger feeling: heartbroken, devastated, down."
           ]
         },
+        "terms": [
+          {
+            "term": "sad",
+            "chinese": "悲伤的；难过的",
+            "ipa": "/sæd/",
+            "originalMeaning": "Feeling or showing sorrow or unhappiness; also, causing that feeling. Informally, pathetic or regrettable.",
+            "synonyms": [
+              "unhappy",
+              "down",
+              "sorrowful",
+              "blue",
+              "heartbroken"
+            ],
+            "antonyms": [
+              "happy",
+              "glad",
+              "cheerful"
+            ],
+            "examples": [
+              "My daughter was sad for days after her best friend moved to another state.",
+              "It's sad that the old bookstore downtown is finally closing."
+            ],
+            "historicalEvolution": "From Old English sæd 'sated, weary of', related to Latin satis 'enough'. Over the Middle Ages it moved from 'full' to 'serious, steadfast' and then to 'sorrowful', the main sense since the 1300s."
+          },
+          {
+            "term": "sad to see someone go",
+            "chinese": "舍不得某人离开",
+            "ipa": "/sæd tə ˈsi ˈsʌmˌwʌn ɡoʊ/",
+            "originalMeaning": "A warm, common way to say you will miss someone who is leaving a job, team or place.",
+            "synonyms": [
+              "sorry to see someone go",
+              "going to miss someone"
+            ],
+            "antonyms": [
+              "glad to see the back of someone",
+              "good riddance"
+            ],
+            "examples": [
+              "Everyone at the office was sad to see Maria go after twelve years.",
+              "We're sad to see you go, but this new job sounds perfect for you."
+            ],
+            "historicalEvolution": "A conventional farewell formula in English, common in workplaces and announcements; the structure is sad plus a to-infinitive of reason."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sæd",
-          "fastIpa": "sæd",
-          "notes": "单音节；æ 是大口音，嘴巴张开读，别读成中文的『赛德』；结尾 d 要发出来但别加重。"
+          "slowIpa": "/sæd/",
+          "fastIpa": "/sæd/",
+          "carefulSpeakerGuide": "SAD: one syllable. Use the long, open æ of cat, slightly drawn out before the voiced d. End with a real d, not t, and do not add a vowel after it. Compare sad (long æ) and sat (shorter æ).",
+          "fastSpeechFeatures": [
+            "The vowel lengthens before voiced d: saad, which signals the d even when it is unreleased.",
+            "In sad to see, the d and t merge into one stop: sa-tuh-see."
+          ],
+          "intonationAndChunking": "As a statement: That's so ↘SAD. In We're SAD to see you ↘GO, sad and go both carry stress.",
+          "keyDifference": "Lengthen the æ and keep the d voiced: saad, not set or sat."
         },
-        "usageNotes": "sad 既形容人难过，也形容事令人难过（a sad movie）；美式口语里还能贬义说人或事『可悲、太逊』（a sad excuse）。别和 said 混：拼写差一个字母，发音也不同（sæd vs sɛd）。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sad",
+              "explanation": "Forms sadder and saddest (double the d); adverb sadly; noun sadness; verb sadden. Patterns: sad about something, sad to do, sad (that) + clause. Sadly at the start of a sentence means 'unfortunately'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a girl around ten sitting on a front step hugging her knees, watching a moving truck pull away down a suburban street, her expression downcast; medium shot from the side, soft overcast daylight. No text, letters, truck logos, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/sæd/"
       }
     },
     {
       "id": "05",
       "word": "angry",
       "chinese": "生气的",
-      "ipa": "ˈæŋɡri",
+      "ipa": "/ˈæŋɡri/",
       "image": "vocab/emotional-states/05.webp",
       "analysis": {
-        "sense": "Feeling strong displeasure; mad at someone or about something.",
-        "definition": "Feeling or showing anger; in American English it is the standard everyday word for being mad, upset, or annoyed at a person or situation.",
-        "forms": [
-          "angrier",
-          "angriest",
-          "angrily"
-        ],
-        "wordFamily": [
-          {
-            "word": "anger",
-            "pos": "noun",
-            "chinese": "愤怒"
-          },
-          {
-            "word": "anger",
-            "pos": "verb",
-            "chinese": "使生气"
-          }
-        ],
-        "synonyms": [
-          "mad",
-          "furious",
-          "annoyed"
-        ],
-        "antonyms": [
-          "calm",
-          "pleased",
-          "content"
-        ],
-        "confusables": [
-          "mad",
-          "hungry"
-        ],
-        "examples": [
-          "He was angry about the canceled flight.",
-          "Don't be angry with me — it was an honest mistake."
-        ],
-        "history": "源自古诺斯语 angr（悲伤、烦恼），与 angst（焦虑）同根；进入中古英语后词义从『烦恼痛苦』收窄为『愤怒』，anger 先作名词，后派生出形容词 angry。",
-        "mnemonic": "angry 里的 angr 和 angst（焦虑）是亲戚：心里先烦躁不安，再烧成怒火——先烦后怒，就是 angry。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Angry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常表达生气的基础词；美国口语里 mad 使用频率同样极高，angry 稍显正式、书面一点。"
-        },
+        "translation": "生气的；愤怒的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；但在美国日常对话里，表达『生气』最常脱口而出的是 mad，angry 是两地共同的标准词。",
+          "explanation": "Yes — angry is standard American English for feeling strong displeasure, though in everyday speech Americans often say mad, upset or pissed instead.",
           "evidence": [
-            "美国日常对话里与 mad 并行使用的标准说法，如 I'm angry at him",
-            "新闻与书面语中表达愤怒的默认词"
+            "Mad is the most common casual American equivalent: Are you mad at me?",
+            "Angry sounds more neutral or serious and is standard in news and writing: angry protesters.",
+            "Prepositions: angry at or with a person, angry about something.",
+            "Pissed or pissed off is common but vulgar in American English."
           ]
         },
+        "terms": [
+          {
+            "term": "angry",
+            "chinese": "生气的；愤怒的",
+            "ipa": "/ˈæŋɡri/",
+            "originalMeaning": "Feeling or showing strong displeasure or hostility toward someone or something you think is wrong or unfair.",
+            "synonyms": [
+              "mad",
+              "upset",
+              "furious",
+              "irritated",
+              "annoyed"
+            ],
+            "antonyms": [
+              "calm",
+              "pleased",
+              "content",
+              "happy"
+            ],
+            "examples": [
+              "Customers got angry when the airline canceled the flight without any explanation.",
+              "He wasn't angry at his son for denting the car, just worried that he'd been hurt."
+            ],
+            "historicalEvolution": "From anger, Old Norse angr 'grief, trouble', plus -y. In the 1300s angry meant 'troublesome, vexing'; the sense 'feeling anger' became dominant by the 1500s."
+          },
+          {
+            "term": "get angry",
+            "chinese": "发火；生气",
+            "ipa": "/ɡɛt ˈæŋɡri/",
+            "originalMeaning": "To become angry; get marks the change from calm to anger. The everyday spoken pattern.",
+            "synonyms": [
+              "get mad",
+              "lose your temper",
+              "blow up"
+            ],
+            "antonyms": [
+              "calm down",
+              "keep your cool"
+            ],
+            "examples": [
+              "Please don't get angry, but I accidentally deleted your playlist.",
+              "My dad never yelled; when he got angry he just went very quiet."
+            ],
+            "historicalEvolution": "Get plus an adjective for a change of state has been standard English since the 1600s and is especially common in American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæŋ ɡri",
-          "fastIpa": "ˈæŋɡri",
-          "notes": "重音在第一音节；ŋg 连读，n 变成鼻音 ŋ 后紧跟 g，别读成『安格瑞』的三个分开音节。"
+          "slowIpa": "/ˈæŋ.ɡri/",
+          "fastIpa": "/ˈæŋɡri/",
+          "carefulSpeakerGuide": "ANG-gree: two syllables, stress on the first. The first vowel is æ, which before ng sounds raised, close to the vowel in rain for many Americans. Say ng followed by a real g: ang-gree. The r is American, tongue pulled back, not rolled.",
+          "fastSpeechFeatures": [
+            "The æ before ng is raised and slightly gliding in most American accents.",
+            "In get angry, the t of get is flapped and links: ge-dangry."
+          ],
+          "intonationAndChunking": "As a statement: She was really ↘ANGry. In Are you ANGry at me? ↗ the rise comes at the end.",
+          "keyDifference": "Keep the g after ng and do not insert a vowel before r: ANG-gree, not an-guh-ree or hungry."
         },
-        "usageNotes": "介词搭配分对象：angry with/at a person（对人），angry about/at a thing（对事）。强度阶梯：annoyed < angry/mad < furious；别把 angry 和 hungry 看混，两词只差一个首字母。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "angry",
+              "explanation": "Forms angrier and angriest; adverb angrily; noun anger. Patterns: angry at/with someone, angry about/over something, angry that + clause. Common error: angry to someone; say angry at or with."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a frustrated traveler at an airport service desk, brows drawn together and jaw tight, gesturing sharply at a departures screen that is out of focus while a calm agent listens; medium shot, cool fluorescent terminal lighting. No text, letters, readable screens, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈæŋɡri/"
       }
     },
     {
       "id": "06",
       "word": "excited",
       "chinese": "兴奋的",
-      "ipa": "ɪkˈsaɪtɪd",
+      "ipa": "/ɪkˈsaɪɾɪd/",
       "image": "vocab/emotional-states/06.webp",
       "analysis": {
-        "sense": "Feeling very enthusiastic and eager; thrilled about something good that is happening or coming.",
-        "definition": "Feeling or showing strong enthusiasm and eagerness; the standard word for the energized, happy anticipation of a trip, event, news, or opportunity.",
-        "forms": [
-          "excitedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "excite",
-            "pos": "verb",
-            "chinese": "使兴奋"
-          },
-          {
-            "word": "exciting",
-            "pos": "adjective",
-            "chinese": "令人兴奋的"
-          },
-          {
-            "word": "excitement",
-            "pos": "noun",
-            "chinese": "兴奋"
-          }
-        ],
-        "synonyms": [
-          "thrilled",
-          "eager",
-          "pumped"
-        ],
-        "antonyms": [
-          "bored",
-          "uninterested",
-          "calm"
-        ],
-        "confusables": [
-          "exciting",
-          "incited"
-        ],
-        "examples": [
-          "The kids are so excited about the trip to Disneyland.",
-          "I'm excited to start my new job next week."
-        ],
-        "history": "源自动词 excite（唤起、激起），来自拉丁语 excitare（叫醒、驱使出），由 ex-（出）加 citare（召唤）构成；字面是『把情绪从身体里叫出来』，兴奋正是一种被唤醒的状态。",
-        "mnemonic": "excite 是『把情绪叫醒』：excited 就是情绪被叫醒、整个人来劲的状态——想到『叫醒』就想到兴奋。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Excited' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语里表达期待与兴奋的第一选择，老少咸宜；年轻人还会用口语化的 pumped / stoked 升级语气。"
-        },
+        "translation": "兴奋的；激动的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国人表达正面期待时使用频率最高的词之一。",
+          "explanation": "Yes — excited is the everyday American word for eager, happy anticipation, and Americans use it very generously, from vacations to work projects.",
           "evidence": [
-            "美国日常对话高频句型 I'm so excited about...",
-            "美剧与广告里表达期待的标准用词"
+            "Extremely common in speech and workplace English: I'm so excited, We're excited to announce...",
+            "Corporate and marketing language overuses it; We're excited to share is a press-release cliche.",
+            "Pattern: excited about/for something, excited to do something.",
+            "Shared with British English, though Americans use it more often and more casually."
           ]
         },
+        "terms": [
+          {
+            "term": "excited",
+            "chinese": "兴奋的；激动的",
+            "ipa": "/ɪkˈsaɪtɪd/",
+            "originalMeaning": "Very enthusiastic and eager, especially about something that is about to happen.",
+            "synonyms": [
+              "thrilled",
+              "eager",
+              "pumped",
+              "enthusiastic",
+              "psyched"
+            ],
+            "antonyms": [
+              "bored",
+              "indifferent",
+              "apathetic",
+              "calm"
+            ],
+            "examples": [
+              "The kids were too excited about Disneyland to fall asleep.",
+              "I'm really excited to start the new job on Monday."
+            ],
+            "historicalEvolution": "Past participle of excite, from Latin excitare 'to call out, rouse', from ex- 'out' and ciere 'to set in motion'. Excite meant 'stir up' from the 1300s; excited for an eager emotional state is recorded from the 1800s."
+          },
+          {
+            "term": "excited about",
+            "chinese": "对……感到兴奋",
+            "ipa": "/ɪkˈsaɪtɪd əˈbaʊt/",
+            "originalMeaning": "Feeling eager and happy anticipation about a specific event, plan or piece of news. The most common preposition with excited.",
+            "synonyms": [
+              "looking forward to",
+              "thrilled about",
+              "pumped about"
+            ],
+            "antonyms": [
+              "dreading",
+              "bored by"
+            ],
+            "examples": [
+              "She's excited about the trip, but nervous about flying alone.",
+              "Nobody seemed very excited about the new office layout."
+            ],
+            "historicalEvolution": "The pairing with about became the standard everyday pattern in 20th-century English; American speech also uses excited for in the same sense."
+          },
+          {
+            "term": "don't get too excited",
+            "chinese": "别高兴得太早",
+            "ipa": "/doʊnt ɡɛt tu ɪkˈsaɪtɪd/",
+            "originalMeaning": "A warning not to expect too much or celebrate too early, because the outcome is uncertain or modest.",
+            "synonyms": [
+              "don't get your hopes up",
+              "don't count your chickens"
+            ],
+            "antonyms": [
+              "go ahead and celebrate"
+            ],
+            "examples": [
+              "Don't get too excited; it's just a second interview, not an offer.",
+              "I found a parking spot, but don't get too excited, it's six blocks away."
+            ],
+            "historicalEvolution": "A common conversational formula combining get plus an adjective with too, used to lower expectations in a friendly way."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈsaɪ tɪd",
-          "fastIpa": "ɪkˈsaɪtɪd",
-          "notes": "重音在第二音节；美式口语里中间的 t 常读成轻快的闪音，听感接近 ik-SY-did，但慢读时按 /tɪd/ 读清楚最稳妥。"
+          "slowIpa": "/ɪk.ˈsaɪ.tɪd/",
+          "fastIpa": "/ɪkˈsaɪɾɪd/",
+          "carefulSpeakerGuide": "ik-SITE-id: three syllables, stress on the second. The x is ks. The stressed vowel is the eye of site. The ending -ted is a full extra syllable, id, because the stem ends in t.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: ik-SIDE-id.",
+            "The first vowel is very short, sometimes close to a schwa: uk-SIDE-id."
+          ],
+          "intonationAndChunking": "Main stress on SITE: I'm so ex↘CITed. In We're exCITed to anNOUNCE, the fall usually goes on the following verb.",
+          "keyDifference": "Flap the t and keep the -ed as a light extra syllable: ik-SIDE-id, not ik-SAIT or ik-sai-TED."
         },
-        "usageNotes": "区分 excited（人兴奋）和 exciting（事令人兴奋）：I'm excited about the exciting news. 搭配固定：excited about 某事、excited to do 某事、excited for 某人（替他兴奋）。"
+        "grammar": {
+          "structure": "Participial adjective (gradable), from the past participle of excite",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "excited",
+              "explanation": "The -ed form describes the person (I'm excited); the -ing form describes the cause (exciting news). Patterns: excited about/for something, excited to do, excited (that) + clause. Common error: I'm exciting, which means you cause excitement."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of two young siblings bouncing on a hotel bed in front of a window, grinning and holding mouse-ear headbands, with suitcases open on the floor; medium shot, bright morning sunlight from the window. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪkˈsaɪɾɪd/"
       }
     },
     {
       "id": "07",
       "word": "nervous",
       "chinese": "紧张的",
-      "ipa": "ˈnɝvəs",
+      "ipa": "/ˈnɝvəs/",
       "image": "vocab/emotional-states/07.webp",
       "analysis": {
-        "sense": "Feeling worried and slightly frightened about something you have to do; tense and easily alarmed.",
-        "definition": "Anxious and tense, especially before or during something important like a test, a speech, or a first meeting.",
-        "forms": [
-          "nervously"
-        ],
-        "wordFamily": [
-          {
-            "word": "nerve",
-            "pos": "noun",
-            "chinese": "神经；勇气"
-          },
-          {
-            "word": "nervousness",
-            "pos": "noun",
-            "chinese": "紧张；神经质"
-          }
-        ],
-        "synonyms": [
-          "anxious",
-          "tense",
-          "jittery"
-        ],
-        "antonyms": [
-          "calm",
-          "confident",
-          "relaxed"
-        ],
-        "confusables": [
-          "nervous system (medical term)"
-        ],
-        "examples": [
-          "I always get nervous before a big presentation.",
-          "He gave a nervous laugh and looked away."
-        ],
-        "history": "源自拉丁语 nervus（肌腱、神经），nervous 本义与神经有关；18 世纪起从『神经的』引申为『神经过敏、容易紧张』，现代义就是上场前的那种发紧感。",
-        "mnemonic": "nervous 的根是 nerve（神经）：一紧张，神经先绷起来——从身体的神经记到心情的紧张。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Nervous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，尤其指临场前的紧张；医学语境里 nervous system 是『神经系统』，靠语境区分。"
-        },
+        "translation": "紧张的；不安的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音为英式无 r 读法，本卡按美式儿化 /ˈnɝvəs/ 收录。",
+          "explanation": "Yes — nervous is the everyday American word for feeling worried and tense, especially before something you have to do, such as a test, speech or interview.",
           "evidence": [
-            "美国日常高频说法 get nervous before a test",
-            "美式发音中 er 读儿化音 /ɝ/"
+            "Core spoken word: I'm nervous about the interview, Don't be nervous.",
+            "Milder and more situational than anxious, which suggests longer or deeper worry.",
+            "Informal alternatives: jittery, on edge, have butterflies.",
+            "Nervous wreck is a common informal phrase for someone extremely nervous."
           ]
         },
+        "terms": [
+          {
+            "term": "nervous",
+            "chinese": "紧张的；不安的",
+            "ipa": "/ˈnɝvəs/",
+            "originalMeaning": "Worried and tense, often with a jittery physical feeling, especially before or during something important or uncertain.",
+            "synonyms": [
+              "anxious",
+              "jittery",
+              "tense",
+              "on edge",
+              "uneasy"
+            ],
+            "antonyms": [
+              "calm",
+              "relaxed",
+              "confident",
+              "composed"
+            ],
+            "examples": [
+              "I always get nervous before giving a presentation, even to people I know.",
+              "The dog gets nervous during thunderstorms and hides under the bed."
+            ],
+            "historicalEvolution": "From Latin nervosus 'sinewy, vigorous', from nervus 'sinew, nerve'. In the 1400s it meant 'strong, sinewy'; in the 1600s it came to mean 'of the nerves', and the sense 'easily agitated, anxious' developed in the 1700s."
+          },
+          {
+            "term": "a nervous wreck",
+            "chinese": "紧张得要命的人",
+            "ipa": "/ə ˈnɝvəs ˈrɛk/",
+            "originalMeaning": "A person who is extremely nervous or worried, to the point of being unable to function normally. Informal and often humorous.",
+            "synonyms": [
+              "a bundle of nerves",
+              "a basket case"
+            ],
+            "antonyms": [
+              "cool as a cucumber",
+              "calm and collected"
+            ],
+            "examples": [
+              "I was a nervous wreck the night before my driving test.",
+              "Mom's a nervous wreck whenever my brother goes skydiving."
+            ],
+            "historicalEvolution": "Wreck in the sense 'a person whose health or nerves are broken' dates from the 1700s; nervous wreck became a common informal phrase in the late 1800s and 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnɝ vəs",
-          "fastIpa": "ˈnɝvəs",
-          "notes": "重音在第一音节；美式读法第一个音节是儿化音 /nɝ/，别读成英式的 /nɜː/ 长音。"
+          "slowIpa": "/ˈnɝ.vəs/",
+          "fastIpa": "/ˈnɝvəs/",
+          "carefulSpeakerGuide": "NER-vus: two syllables, stress on the first. The first vowel is the r-colored vowel of her, one sound, not ner plus a separate r. The v is voiced, with the top teeth on the lower lip; do not make it w. End with a weak schwa plus s.",
+          "fastSpeechFeatures": [
+            "The second vowel reduces to schwa: NER-vuss.",
+            "In nervous about, the s links to the vowel: nervou-sabout."
+          ],
+          "intonationAndChunking": "As a statement: I'm really ↘NERVous. In a NERVous ↘WRECK, both words are stressed with the fall on WRECK.",
+          "keyDifference": "Use a real v and a rhotic first vowel: NER-vus, not neh-wus."
         },
-        "usageNotes": "get nervous / feel nervous 是最自然的说法；nervous about 是为具体事紧张，nervous of 在美式里少用，别套英式搭配。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "nervous",
+              "explanation": "Compared with more/most nervous. Adverb nervously; noun nervousness. Patterns: nervous about/of something, nervous about doing, get nervous. A nervous system is the biological sense, unrelated to feelings."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman waiting outside a conference room, fiddling with a folder and biting her lip, knee bouncing, as a door opens beside her; medium shot, cool office lighting with soft daylight. No text, letters, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈnɝvəs/"
       }
     },
     {
       "id": "08",
       "word": "calm",
       "chinese": "平静的",
-      "ipa": "kɑm",
+      "ipa": "/kɑm/",
       "image": "vocab/emotional-states/08.webp",
       "analysis": {
-        "sense": "Peaceful and relaxed; not excited, worried, or angry.",
-        "definition": "Not feeling strong emotion; quiet and in control, used for a person's mood as well as for weather, the sea, or a place.",
-        "forms": [
-          "calmer",
-          "calmest",
-          "calmly"
-        ],
-        "wordFamily": [
-          {
-            "word": "calm",
-            "pos": "verb",
-            "chinese": "使平静；镇定下来"
-          },
-          {
-            "word": "calmness",
-            "pos": "noun",
-            "chinese": "平静；镇定"
-          }
-        ],
-        "synonyms": [
-          "relaxed",
-          "peaceful",
-          "composed"
-        ],
-        "antonyms": [
-          "anxious",
-          "agitated",
-          "panicked"
-        ],
-        "confusables": [
-          "come",
-          "palm"
-        ],
-        "examples": [
-          "Try to stay calm and take a deep breath.",
-          "The lake was perfectly calm early in the morning."
-        ],
-        "history": "源自希腊语 kauma（灼热）经拉丁语 cauma（正午酷热）演变：地中海正午热浪里万物静止，引申出『无风、平静』，再扩展到人的情绪——词义从『热得发蔫』变成了『静』。",
-        "mnemonic": "calm 里的 l 不发音：就像真正的平静一样，l 悄无声息——『安静的 l』帮你记住拼写和读法。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Calm' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，既能形容人镇定，也能形容天气、海面平静；安抚别人时 Keep calm / Stay calm 是固定说法。"
-        },
+        "translation": "平静的；镇定的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标英式长音 [ka:m]，美式读法是短一些的 /kɑm/ 且 l 同样不发音，本卡按美式收录。",
+          "explanation": "Yes — calm is standard American English for a person who is peaceful and not upset, excited or panicking, and also for quiet weather or water.",
           "evidence": [
-            "美国日常安抚用语 Stay calm 的核心词",
-            "天气预报里形容无风平静的高频词，如 calm winds"
+            "Core everyday word: stay calm, calm down, a calm voice.",
+            "Calm down is very common but can sound dismissive when said to an upset person.",
+            "In many American accents the l is silent (kahm), though some speakers pronounce it."
           ]
         },
+        "terms": [
+          {
+            "term": "calm",
+            "chinese": "平静的；镇定的",
+            "ipa": "/kɑm/",
+            "originalMeaning": "Not showing or feeling nervousness, anger or strong emotion; peaceful and in control. Also of weather or water: still, not stormy.",
+            "synonyms": [
+              "composed",
+              "relaxed",
+              "serene",
+              "collected",
+              "unruffled"
+            ],
+            "antonyms": [
+              "agitated",
+              "upset",
+              "panicked",
+              "anxious"
+            ],
+            "examples": [
+              "The pilot's calm voice over the speaker made everyone stop panicking.",
+              "She stayed calm while she wrapped the cut and called for help."
+            ],
+            "historicalEvolution": "From Old French calme, via Italian calma, probably from Late Latin cauma 'heat of the midday', from Greek kauma 'burning heat'. The idea was the stillness of a hot noon when everyone rested; it first described the sea and weather, then a person's mood by the 1500s."
+          },
+          {
+            "term": "calm down",
+            "chinese": "冷静下来；平静下来",
+            "ipa": "/kɑm ˈdaʊn/",
+            "originalMeaning": "To become less upset, excited or angry, or to make someone do so. Saying it directly to an upset person can sound dismissive.",
+            "synonyms": [
+              "settle down",
+              "chill out",
+              "relax",
+              "cool down"
+            ],
+            "antonyms": [
+              "freak out",
+              "get worked up",
+              "panic"
+            ],
+            "examples": [
+              "It took the baby twenty minutes to calm down after the fireworks.",
+              "I went for a walk to calm myself down before replying to the email."
+            ],
+            "historicalEvolution": "A phrasal verb from calm plus down, recorded from the 1800s. Its use as a blunt command grew so common that Americans now often soften it with take a breath or it's going to be okay."
+          },
+          {
+            "term": "stay calm",
+            "chinese": "保持冷静",
+            "ipa": "/steɪ ˈkɑm/",
+            "originalMeaning": "To remain in control of your emotions in a stressful or dangerous situation. Common in instructions and advice.",
+            "synonyms": [
+              "keep calm",
+              "keep your cool",
+              "keep a level head"
+            ],
+            "antonyms": [
+              "panic",
+              "lose your head"
+            ],
+            "examples": [
+              "If your car starts to skid, stay calm and steer gently in the direction you want to go.",
+              "The teacher stayed calm and walked the class out during the fire alarm."
+            ],
+            "historicalEvolution": "A standard linking-verb pattern with stay plus an adjective; it is the usual American phrasing in safety advice, where British signage favors keep calm."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kɑm",
-          "fastIpa": "kɑm",
-          "notes": "单音节；l 不发音，只读 /kɑm/，千万别读成『卡尔姆』；美式 a 是开大的 /ɑ/。"
+          "slowIpa": "/kɑm/",
+          "fastIpa": "/kɑm/",
+          "carefulSpeakerGuide": "KAHM: one syllable. Use the open ah of father, not the æ of cat. The l is silent for most Americans (kahm); some say kahlm, also acceptable. End with a closed m.",
+          "fastSpeechFeatures": [
+            "The l is silent for most speakers: kahm.",
+            "In calm down, the m and d link with no vowel between: kahm-down."
+          ],
+          "intonationAndChunking": "In calm ↘DOWN and stay ↘CALM, the main stress falls on the last word. As a command, a falling tone sounds firm.",
+          "keyDifference": "Open the mouth wide for ah and keep the vowel distinct from cam: kahm, not kæm."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式 [ka:m]，本卡订正为美式 kɑm，并提醒 l 不发音。calm 既是形容词也是动词：Calm down 是让情绪平复下来的高频短语；形容天气时 calm 指无风，别和 warm 混用场景。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb and an uncountable noun",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "calm",
+              "explanation": "Forms calmer and calmest; adverb calmly; noun calmness or calm (the calm before the storm). Used after linking verbs: stay calm, keep calm, remain calm, seem calm. Verb calm (someone) down is a separable phrasal verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a paramedic kneeling beside an injured cyclist on a sidewalk, speaking steadily with a relaxed face and steady hands while bystanders look worried behind them; medium shot, soft daylight. No text, letters, uniform lettering, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kɑm/"
       }
     },
     {
       "id": "09",
       "word": "anxious",
       "chinese": "焦虑的",
-      "ipa": "ˈæŋkʃəs",
+      "ipa": "/ˈæŋkʃəs/",
       "image": "vocab/emotional-states/09.webp",
       "analysis": {
-        "sense": "Worried and uneasy about something uncertain; feeling anxiety about what might happen.",
-        "definition": "Feeling worried, nervous, or uneasy about something with an uncertain outcome; the core everyday adjective for anxiety.",
-        "forms": [
-          "anxiously"
-        ],
-        "wordFamily": [
-          {
-            "word": "anxiety",
-            "pos": "noun",
-            "chinese": "焦虑"
-          },
-          {
-            "word": "anxiousness",
-            "pos": "noun",
-            "chinese": "焦虑感"
-          }
-        ],
-        "synonyms": [
-          "worried",
-          "nervous",
-          "uneasy"
-        ],
-        "antonyms": [
-          "calm",
-          "relaxed",
-          "confident"
-        ],
-        "confusables": [
-          "anxious vs eager (usage note)"
-        ],
-        "examples": [
-          "I'm anxious about the interview tomorrow.",
-          "She gave me an anxious look when the phone rang."
-        ],
-        "history": "源自拉丁语 anxius（焦虑的），来自 angere（勒紧、使窒息）——焦虑在词源里就是『被勒住、喘不过气』的感觉，17 世纪进入英语后一直是核心情绪词。",
-        "mnemonic": "anxious 里有 ang-（勒紧）：焦虑就是心里像被绳子勒住一样发紧——身体感觉就是记忆点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Anxious' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语与书面语都高频，是表达焦虑最默认的形容词，任何场合都安全。"
-        },
+        "translation": "焦虑的；担忧的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共同的默认焦虑词。",
+          "explanation": "Yes — anxious is standard American English for feeling worried and uneasy about an uncertain outcome; it also has a second, eager sense, anxious to do something.",
           "evidence": [
-            "美国日常高频说法 anxious about the test",
-            "心理健康语境通用词 anxiety 的形容词形式"
+            "Common in health and everyday contexts: I feel anxious, anxious about money.",
+            "Implies longer or deeper worry than nervous; in clinical contexts it links to anxiety disorders.",
+            "Anxious to + verb (eager) is common in American speech and writing: We're anxious to hear back."
           ]
         },
+        "terms": [
+          {
+            "term": "anxious",
+            "chinese": "焦虑的；担忧的",
+            "ipa": "/ˈæŋkʃəs/",
+            "originalMeaning": "Feeling worried, nervous or uneasy about something whose outcome is uncertain.",
+            "synonyms": [
+              "worried",
+              "uneasy",
+              "nervous",
+              "apprehensive",
+              "on edge"
+            ],
+            "antonyms": [
+              "calm",
+              "relaxed",
+              "at ease",
+              "untroubled"
+            ],
+            "examples": [
+              "She's been anxious all week waiting for the biopsy results.",
+              "Crowded subway cars make me anxious, so I take the early train."
+            ],
+            "historicalEvolution": "From Latin anxius 'troubled, uneasy', from angere 'to choke, distress'. Recorded in English from the 1620s; the sense 'eagerly wishing' followed in the 1700s."
+          },
+          {
+            "term": "anxious to",
+            "chinese": "急于；渴望",
+            "ipa": "/ˈæŋkʃəs tu/",
+            "originalMeaning": "Eager or impatient to do something, often with a slight sense of worry or urgency.",
+            "synonyms": [
+              "eager to",
+              "keen to",
+              "impatient to",
+              "dying to"
+            ],
+            "antonyms": [
+              "reluctant to",
+              "hesitant to"
+            ],
+            "examples": [
+              "After six months abroad, he was anxious to see his family.",
+              "The company is anxious to fix the bug before the holiday sales start."
+            ],
+            "historicalEvolution": "The 'eager' sense developed in the 1700s from the idea of being uneasy until something happens; some usage guides once objected to it, but it is now standard."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæŋk ʃəs",
-          "fastIpa": "ˈæŋkʃəs",
-          "notes": "重音在第一音节；x 在这里读 /kʃ/，连读成一个整体，别拆成两个词。"
+          "slowIpa": "/ˈæŋk.ʃəs/",
+          "fastIpa": "/ˈæŋkʃəs/",
+          "carefulSpeakerGuide": "ANK-shus: two syllables, stress on the first. There is no x sound: the spelling xi is pronounced k plus sh, after an ng. The second vowel is a weak schwa, and it ends in s. Compare the noun anxiety, ang-ZAI-uh-tee.",
+          "fastSpeechFeatures": [
+            "The k is often barely released between ng and sh: ang-shus.",
+            "The second vowel reduces to schwa."
+          ],
+          "intonationAndChunking": "As a statement: I feel really ↘ANXious. In ANXious to ↘SEE them, the following verb takes the fall.",
+          "keyDifference": "Say ANK-shus with sh, not ank-see-us or ang-zee-us."
         },
-        "usageNotes": "anxious about 是『为……焦虑』；美式口语里 anxious to do 还可表示『急切想做』（偏 eager 义），读语境区分，正式写作慎用后一义。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "anxious",
+              "explanation": "Compared with more/most anxious. Adverb anxiously; noun anxiety. Patterns: anxious about something (worried), anxious for/to do something or anxious that + clause (eager). Context decides between the two senses."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a woman sitting alone in a clinic waiting room, staring at her phone with a tense face, one hand pressed to her mouth and her foot tapping; medium shot, cool fluorescent lighting with soft window light. No text, letters, readable phone screen, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈæŋkʃəs/"
       }
     },
     {
       "id": "10",
       "word": "joyful",
       "chinese": "喜悦的",
-      "ipa": "ˈdʒɔɪfəl",
+      "ipa": "/ˈdʒɔɪfəl/",
       "image": "vocab/emotional-states/10.webp",
       "analysis": {
-        "sense": "Feeling or showing great joy; full of happiness and delight.",
-        "definition": "Feeling, expressing, or causing great pleasure and happiness; a slightly warmer, more elevated word than happy, common for occasions and reunions.",
-        "forms": [
-          "joyfully"
-        ],
-        "wordFamily": [
-          {
-            "word": "joy",
-            "pos": "noun",
-            "chinese": "喜悦；乐趣"
-          },
-          {
-            "word": "joyous",
-            "pos": "adjective",
-            "chinese": "喜悦的；令人高兴的"
-          }
-        ],
-        "synonyms": [
-          "delighted",
-          "elated",
-          "overjoyed"
-        ],
-        "antonyms": [
-          "sorrowful",
-          "miserable",
-          "gloomy"
-        ],
-        "confusables": [
-          "joyous",
-          "enjoyable"
-        ],
-        "examples": [
-          "It was a joyful reunion after five years apart.",
-          "The room filled with joyful laughter."
-        ],
-        "history": "由 joy（喜悦，源自古法语 joie，再上溯拉丁语 gaudium『高兴』）加 -ful（充满）构成，字面『装满了喜悦』；中古英语起多用于庆典与团聚等有仪式感的场合。",
-        "mnemonic": "joy 加 ful：心里装满 joy 的状态就是 joyful——和 hopeful 同一个『装满』公式，一起记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Joyful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气比 happy 更温暖浓烈、略带书面感；节日祝福、婚礼、团聚等场景非常贴切，日常小事用它会稍显隆重。"
-        },
+        "translation": "喜悦的；欢乐的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 漏了中间的弱读音节，本卡订正为 ˈdʒɔɪfəl（三段式读法）。",
+          "explanation": "Yes — joyful is natural American English, but it is warmer and more elevated than happy, typical of writing, ceremonies, music and religious or holiday language.",
           "evidence": [
-            "美国节日与婚礼祝福中的常用词，如 a joyful celebration",
-            "圣诞歌曲 Joy to the World 一脉的节日语汇"
+            "Common pairings: a joyful reunion, a joyful celebration, joyful noise.",
+            "Rare as a casual statement about yourself; people say super happy or thrilled instead.",
+            "Frequent in church, holiday and wedding contexts in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "joyful",
+            "chinese": "喜悦的；欢乐的",
+            "ipa": "/ˈdʒɔɪfəl/",
+            "originalMeaning": "Feeling, expressing or causing great happiness and delight. Warmer and more formal than happy.",
+            "synonyms": [
+              "jubilant",
+              "elated",
+              "delighted",
+              "cheerful",
+              "glad"
+            ],
+            "antonyms": [
+              "sorrowful",
+              "mournful",
+              "joyless",
+              "gloomy"
+            ],
+            "examples": [
+              "The airport arrivals hall was full of joyful reunions the week before Christmas.",
+              "Their wedding was loud, joyful and over three hours late."
+            ],
+            "historicalEvolution": "From joy, Old French joie, from Latin gaudium 'gladness', plus -ful. Recorded in English from the 1200s and long common in religious writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒɔɪ fəl",
-          "fastIpa": "ˈdʒɔɪfəl",
-          "notes": "重音在第一音节；oy 读双元音 /ɔɪ/，滑音要到位；-ful 弱读 /fəl/，别读成沉重的『福』。"
+          "slowIpa": "/ˈdʒɔɪ.fəl/",
+          "fastIpa": "/ˈdʒɔɪfəl/",
+          "carefulSpeakerGuide": "JOY-ful: two syllables, stress on the first. Start with j as in jam. The vowel is the oy of boy, a clear glide. The suffix is weak: fuhl, with a dark l.",
+          "fastSpeechFeatures": [
+            "The suffix -ful reduces to schwa plus dark l.",
+            "Before a vowel the l links: joyful occasion."
+          ],
+          "intonationAndChunking": "Before a noun the noun usually takes the main stress: a joyful reUNion. As a comment: It was so ↘JOYful.",
+          "keyDifference": "Make the oy a full glide and keep -ful weak: JOY-fuhl, not jo-FUL."
         },
-        "usageNotes": "⚠️ 海报 IPA 写作 ['dʒɔɪfl]，漏掉弱读音节，本卡订正为 ˈdʒɔɪfəl。joyful 与 joyous 几乎同义，joyful 更常用；形容场合时 a joyful occasion 比 a happy occasion 更有仪式感。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "joyful",
+              "explanation": "Compared with more/most joyful. Adverb joyfully; noun joyfulness; related joyous (similar, slightly more literary). Used before a noun more than after be in casual speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a soldier in uniform hugging his young daughter and wife in a busy airport arrivals hall, all three laughing with tears in their eyes while people around them smile; medium shot, bright natural light from large terminal windows. No text, letters, signs, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈdʒɔɪfəl/"
       }
     },
     {
       "id": "11",
       "word": "depressed",
       "chinese": "沮丧的",
-      "ipa": "dɪˈprɛst",
+      "ipa": "/dɪˈprɛst/",
       "image": "vocab/emotional-states/11.webp",
       "analysis": {
-        "sense": "Feeling very sad and low, without energy or hope, for a noticeable period.",
-        "definition": "Feeling deeply unhappy and discouraged; in everyday speech it means down and low for days, and in medical use it relates to clinical depression.",
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "depress",
-            "pos": "verb",
-            "chinese": "使沮丧；使萧条"
-          },
-          {
-            "word": "depression",
-            "pos": "noun",
-            "chinese": "抑郁；萧条"
-          },
-          {
-            "word": "depressing",
-            "pos": "adjective",
-            "chinese": "令人沮丧的"
-          }
-        ],
-        "synonyms": [
-          "down",
-          "low",
-          "dejected"
-        ],
-        "antonyms": [
-          "cheerful",
-          "elated",
-          "upbeat"
-        ],
-        "confusables": [
-          "depressing",
-          "oppressed"
-        ],
-        "examples": [
-          "He felt depressed after losing his job.",
-          "Rainy weeks like this make me feel a little depressed."
-        ],
-        "history": "源自拉丁语 depressus（被压下去的），由 de-（向下）加 premere（压）构成；情绪义就是『整个人被往下压』，与压力 pressure 同根——被压得抬不起头，正是沮丧的体感。",
-        "mnemonic": "de-（向下）加 press（压）：心情被一只手死死往下压，就是 depressed——『压下去』就是它的字面义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Depressed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常口语里指持续数日的低落；注意它同时是医学词，说自己 depressed 语气比 sad 重得多，别随口夸大。"
-        },
+        "translation": "沮丧的；消沉的；抑郁的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；日常义与医学义在美国语境里同样常见，本卡收日常『沮丧低落』义并在用法中区分。",
+          "explanation": "Yes — depressed is standard American English, but Americans increasingly reserve it for clinical depression or serious low moods; for ordinary disappointment they say down, bummed or feeling low.",
           "evidence": [
-            "美国日常对话里形容持续低落的常用说法，如 I feel depressed",
-            "心理健康讨论中的基础词汇"
+            "Medical sense is common in US speech and media: diagnosed as depressed, treated for depression.",
+            "Casual use (I'm so depressed my team lost) still occurs but is often seen as careless.",
+            "Milder options: down, blue, bummed out.",
+            "Economic sense exists too: depressed prices, a depressed market."
           ]
         },
+        "terms": [
+          {
+            "term": "depressed",
+            "chinese": "沮丧的；抑郁的",
+            "ipa": "/dɪˈprɛst/",
+            "originalMeaning": "Feeling deeply unhappy, hopeless and low in energy for a long period; in medical use, suffering from clinical depression.",
+            "synonyms": [
+              "down",
+              "low",
+              "despondent",
+              "dejected",
+              "blue"
+            ],
+            "antonyms": [
+              "cheerful",
+              "upbeat",
+              "elated",
+              "happy"
+            ],
+            "examples": [
+              "After he lost his job, he was depressed for months and barely left the apartment.",
+              "If you've felt depressed for more than two weeks, it's worth talking to a doctor."
+            ],
+            "historicalEvolution": "From depress, Old French depresser, from Latin deprimere 'to press down'. It first meant physically pressed down; the sense 'low in spirits' is recorded from the 1600s, and the clinical sense developed in 19th- and 20th-century psychiatry."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈprɛst",
-          "fastIpa": "dɪˈprɛst",
-          "notes": "重音在第二音节；中间元音是 /ɛ/ 不是 /eɪ/，海报把这一音标错，本卡已订正；词尾 -ssed 读 /st/。"
+          "slowIpa": "/dɪ.ˈprɛst/",
+          "fastIpa": "/dɪˈprɛst/",
+          "carefulSpeakerGuide": "dih-PREST: two syllables, stress on the second. The -ssed ending is st, with no extra syllable. Keep the pr cluster tight, and use the e of bed.",
+          "fastSpeechFeatures": [
+            "The -ed is a t sound after s: -prest, not -pres-sed.",
+            "Before a consonant the final t is often unreleased: depressed for months."
+          ],
+          "intonationAndChunking": "Main stress on PREST: He's been really de↘PRESSED. In clinical phrases the noun often takes stress: dePRESSED MOOD.",
+          "keyDifference": "Do not add a syllable: dih-PREST, two beats only."
         },
-        "usageNotes": "⚠️ 海报 IPA 写作 [dɪ'prest]，元音误标，本卡订正为 dɪˈprɛst。区分 depressed（人感到沮丧）和 depressing（事令人沮丧）：The news is depressing; I feel depressed. 长期严重低落涉及临床 depression，日常表达慎用重词。"
+        "grammar": {
+          "structure": "Participial adjective (gradable), from the past participle of depress",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "depressed",
+              "explanation": "The -ed form describes the person (I feel depressed); the -ing form describes the cause (depressing news). Noun depression. Patterns: depressed about something, feel/get depressed. Compared with more/most or modified by very, clinically, severely."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a man in his thirties sitting on the edge of an unmade bed in a dim apartment, shoulders slumped and eyes downcast, curtains half drawn and unopened mail on the nightstand; medium-wide shot, dull gray daylight through the curtains. No text, letters, readable mail, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/dɪˈprɛst/"
       }
     },
     {
       "id": "12",
       "word": "frustrated",
       "chinese": "挫败的",
-      "ipa": "ˈfrʌstreɪtɪd",
+      "ipa": "/ˈfrʌˌstreɪɾɪd/",
       "image": "vocab/emotional-states/12.webp",
       "analysis": {
-        "sense": "Feeling annoyed and discouraged because you cannot do or achieve what you are trying to do.",
-        "definition": "Feeling upset, annoyed, or discouraged because something keeps blocking your effort or progress; common for work, tech problems, and repeated failures.",
-        "forms": [
-          "frustratedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "frustrate",
-            "pos": "verb",
-            "chinese": "使受挫；使懊恼"
-          },
-          {
-            "word": "frustrating",
-            "pos": "adjective",
-            "chinese": "令人懊恼的"
-          },
-          {
-            "word": "frustration",
-            "pos": "noun",
-            "chinese": "挫败感；懊恼"
-          }
-        ],
-        "synonyms": [
-          "annoyed",
-          "discouraged",
-          "fed up"
-        ],
-        "antonyms": [
-          "satisfied",
-          "encouraged",
-          "relieved"
-        ],
-        "confusables": [
-          "frustrating",
-          "angry"
-        ],
-        "examples": [
-          "I got frustrated after the app crashed for the third time.",
-          "She's frustrated with how slow the process is."
-        ],
-        "history": "源自拉丁语 frustratus（被欺骗、落空的），来自 frustra（徒然、白费）；字面就是『努力全白费』——反复使劲却毫无进展，正是 frustration 的核心体验。",
-        "mnemonic": "frustrated 的词根是『徒然』：使尽力气却全是白费，那种又急又气的感觉就是它——记住『白费劲』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Frustrated' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语里表达『受阻而懊恼』的高频词，工作、软件故障、办事受阻等场景天天用；语气比 angry 更具体、更克制。"
-        },
+        "translation": "沮丧的；受挫的；恼火的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；重音位置两地一致都在第一音节，海报把重音标到第二音节，本卡已订正。",
+          "explanation": "Yes — frustrated is the everyday American word for feeling annoyed and discouraged because something keeps blocking what you are trying to do.",
           "evidence": [
-            "美国职场与日常对话的高频说法，如 I'm frustrated with this software",
-            "客服与投诉语境中表达受阻懊恼的标准用词"
+            "Extremely common in work, tech and parenting talk: I'm so frustrated with this printer.",
+            "Differs from angry: the focus is on blocked effort, not on blaming someone.",
+            "Prepositions: frustrated with a person or thing, frustrated by a situation, frustrated at a delay."
           ]
         },
+        "terms": [
+          {
+            "term": "frustrated",
+            "chinese": "沮丧的；受挫的",
+            "ipa": "/ˈfrʌˌstreɪtɪd/",
+            "originalMeaning": "Annoyed and discouraged because you cannot do, change or achieve something despite trying.",
+            "synonyms": [
+              "fed up",
+              "exasperated",
+              "annoyed",
+              "thwarted",
+              "discouraged"
+            ],
+            "antonyms": [
+              "satisfied",
+              "content",
+              "fulfilled",
+              "pleased"
+            ],
+            "examples": [
+              "I get frustrated when the app logs me out every time I switch screens.",
+              "Teachers are frustrated that the new rules keep changing mid-semester."
+            ],
+            "historicalEvolution": "From frustrate, Latin frustrari 'to deceive, disappoint', from frustra 'in vain'. Frustrate meant 'make useless, defeat' from the 1400s; frustrated as an emotional state became common in the 20th century, helped by psychology."
+          },
+          {
+            "term": "frustrated with",
+            "chinese": "对……感到恼火",
+            "ipa": "/ˈfrʌˌstreɪtɪd wɪð/",
+            "originalMeaning": "Annoyed at a particular person, tool or situation that keeps preventing progress. The most common pattern in speech.",
+            "synonyms": [
+              "fed up with",
+              "annoyed with",
+              "sick of"
+            ],
+            "antonyms": [
+              "happy with",
+              "satisfied with"
+            ],
+            "examples": [
+              "My son is frustrated with math because the homework doesn't match what the teacher explained.",
+              "Voters are frustrated with how slowly the bridge repairs are going."
+            ],
+            "historicalEvolution": "The with-pattern, parallel to happy with and annoyed with, became standard in 20th-century English for the cause of frustration."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfrʌ streɪ tɪd",
-          "fastIpa": "ˈfrʌstreɪtɪd",
-          "notes": "重音在第一音节（海报误标在第二音节）；美式口语里 -ted 的 t 常读闪音，听感接近 FRUS-tray-did，慢读按 /tɪd/ 读清即可。"
+          "slowIpa": "/ˈfrʌ.ˌstreɪ.tɪd/",
+          "fastIpa": "/ˈfrʌˌstreɪɾɪd/",
+          "carefulSpeakerGuide": "FRUS-tray-tid: three syllables, main stress on FRUS, a lighter beat on tray. Keep fr and str as tight clusters with no added vowels. The -ted ending is a full extra syllable, id.",
+          "fastSpeechFeatures": [
+            "The t of -trated is flapped: FRUS-tray-did.",
+            "The str cluster stays intact: frus-tray, not fu-ru-su-tray."
+          ],
+          "intonationAndChunking": "Main stress on FRUS: I'm so ↘FRUStrated. In FRUStrated with the ↘PRINTer, the object takes the fall.",
+          "keyDifference": "Stress the first syllable and keep the clusters tight: FRUS-tray-did, not fru-STRA-ted."
         },
-        "usageNotes": "⚠️ 海报 IPA 把重音误标在第二音节 [frʌ'streɪtɪd]，标准读法重音在第一音节 ˈfrʌstreɪtɪd，本卡已订正。区分 frustrated（人受挫）和 frustrating（事令人受挫）；搭配：frustrated with 人/事、frustrated by 某事、frustrated at 结果。"
+        "grammar": {
+          "structure": "Participial adjective (gradable), from the past participle of frustrate",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "frustrated",
+              "explanation": "The -ed form describes the person (I'm frustrated); the -ing form describes the cause (a frustrating delay). Noun frustration. Patterns: frustrated with/by/at something, frustrated that + clause, get frustrated."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a man at a home desk pressing both palms against his forehead in exasperation while a jammed printer beside him blinks, crumpled paper scattered nearby; medium shot, warm lamp light in the evening. No text, letters, readable screens, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfrʌˌstreɪɾɪd/"
       }
     },
     {
       "id": "13",
       "word": "content",
       "chinese": "满足的",
-      "ipa": "kənˈtɛnt",
+      "ipa": "/kənˈtɛnt/",
       "image": "vocab/emotional-states/13.webp",
       "analysis": {
-        "sense": "Satisfied and at peace with what you have; not wanting more or different.",
-        "definition": "In a state of peaceful satisfaction; happy with your situation and not wanting anything more, a quieter and deeper feeling than a moment of excitement.",
-        "forms": [
-          "contentedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "contentment",
-            "pos": "noun",
-            "chinese": "满足；知足"
-          },
-          {
-            "word": "discontent",
-            "pos": "noun",
-            "chinese": "不满"
-          }
-        ],
-        "synonyms": [
-          "satisfied",
-          "at peace",
-          "fulfilled"
-        ],
-        "antonyms": [
-          "dissatisfied",
-          "restless",
-          "discontented"
-        ],
-        "confusables": [
-          "contents",
-          "contest"
-        ],
-        "examples": [
-          "After a long day, he was content just sitting on the porch with a book.",
-          "She seems content with her quiet life in the suburbs."
-        ],
-        "history": "源自拉丁语 contentus（被装在里面的、满足的），来自 continere（容纳、包住，与 container 同根）；心被『装满、容纳得下』，就不再向外抓取——知足的画面感正在于此。",
-        "mnemonic": "content 和 container 同根：心像容器一样被装满了，就不再缺什么——『装满即知足』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Content' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气温和内敛，多形容长期的满足状态而非一时高兴；写作和日常对话都自然，语气比 satisfied 更带安宁感。"
-        },
+        "translation": "满足的；知足的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；形容词读 kənˈtɛnt（重音在后），与名词『内容』的重音前移读法两地一致地区分，本卡收形容词义。",
+          "explanation": "Yes — content is standard American English for quiet satisfaction, though it is used mainly after a verb (I'm content) and sounds slightly formal; casual speech often says happy or fine with.",
           "evidence": [
-            "美国日常对话里形容知足状态的常用说法，如 content with life",
-            "生活方式与心理话题中的常见词，如 feeling content"
+            "Typical uses: content with what I have, content to stay home.",
+            "Before a noun, Americans say contented instead: a contented sigh.",
+            "Easily confused in writing with the noun content (CON-tent), meaning material or media.",
+            "Fixed phrase to your heart's content is common."
           ]
         },
+        "terms": [
+          {
+            "term": "content",
+            "chinese": "满足的；知足的",
+            "ipa": "/kənˈtɛnt/",
+            "originalMeaning": "Peacefully satisfied with your situation and not wanting more or something different. Used after a verb, not before a noun.",
+            "synonyms": [
+              "satisfied",
+              "contented",
+              "at peace",
+              "fulfilled",
+              "happy"
+            ],
+            "antonyms": [
+              "discontented",
+              "dissatisfied",
+              "restless",
+              "unhappy"
+            ],
+            "examples": [
+              "He's perfectly content with a small apartment as long as it's near the beach.",
+              "The baby seemed content to sit on the blanket and chew on a spoon."
+            ],
+            "historicalEvolution": "From Old French content, from Latin contentus 'contained, satisfied', past participle of continere 'to hold together'. The idea is being contained within one's limits; recorded in English from the late 1300s."
+          },
+          {
+            "term": "content with",
+            "chinese": "满足于",
+            "ipa": "/kənˈtɛnt wɪð/",
+            "originalMeaning": "Satisfied with something and not looking for more; can also mean willing to accept something less than ideal.",
+            "synonyms": [
+              "satisfied with",
+              "happy with",
+              "okay with"
+            ],
+            "antonyms": [
+              "dissatisfied with",
+              "unhappy with"
+            ],
+            "examples": [
+              "She was content with second place after such a tough season.",
+              "Most of the team is content with remote work and doesn't want to go back to the office."
+            ],
+            "historicalEvolution": "Content followed by with has been the normal English pattern since Middle English; content to plus a verb developed alongside it."
+          },
+          {
+            "term": "to your heart's content",
+            "chinese": "尽情地；随心所欲地",
+            "ipa": "/tə jɚ ˈhɑrts kənˈtɛnt/",
+            "originalMeaning": "As much as you want, until you are fully satisfied. Here content is a noun meaning satisfaction, stressed the same way as the adjective.",
+            "synonyms": [
+              "as much as you like",
+              "to your satisfaction",
+              "freely"
+            ],
+            "antonyms": [
+              "sparingly",
+              "in moderation"
+            ],
+            "examples": [
+              "The resort has a private beach where kids can splash around to their heart's content.",
+              "Once the exams were over, I slept to my heart's content."
+            ],
+            "historicalEvolution": "Recorded since the 1500s, including in Shakespeare; the noun content meaning 'satisfaction' survives today mainly in this phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈtɛnt",
-          "fastIpa": "kənˈtɛnt",
-          "notes": "形容词重音在第二音节 kənˈtɛnt；千万别和名词 content（内容，ˈkɑntɛnt，重音在前）读混——重音位置就是词义开关。"
+          "slowIpa": "/kən.ˈtɛnt/",
+          "fastIpa": "/kənˈtɛnt/",
+          "carefulSpeakerGuide": "kun-TENT: two syllables, stress on the second. The first vowel is a weak schwa. Stress matters: con-TENT (satisfied) vs CON-tent (material, media). End with n plus t; the t is often unreleased.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to kn or kun.",
+            "The final t is often unreleased or glottalized before a consonant: content with."
+          ],
+          "intonationAndChunking": "Main stress on TENT: I'm perfectly con↘TENT. In to your HEART'S con↘TENT, both HEART and TENT are stressed.",
+          "keyDifference": "Stress the second syllable for the adjective: kun-TENT; CON-tent is a different word."
         },
-        "usageNotes": "同形异读是本词最大的坑：形容词『满足的』读 kənˈtɛnt，名词『内容』读 ˈkɑntɛnt。搭配：content with 某事（对……满意知足）；语气上 content 是安静的满足，不同于 happy 的外显快乐。"
+        "grammar": {
+          "structure": "Adjective (predicative only)",
+          "points": [
+            {
+              "label": "Predicative adjective",
+              "excerpt": "content",
+              "explanation": "Used after linking verbs (be, seem, feel), not before a noun: She's content, but a contented cat. Patterns: content with something, content to do. Noun contentment. Rarely compared; quite or perfectly content is usual."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an older man in a porch rocking chair holding a mug of coffee, eyes half closed and a quiet smile on his face as he looks out over a misty field at dawn, a dog asleep at his feet; medium-wide shot, soft golden early-morning light. No text, letters, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kənˈtɛnt/"
       }
     },
     {
       "id": "14",
       "word": "stressed",
       "chinese": "有压力的",
-      "ipa": "strɛst",
+      "ipa": "/strɛst/",
       "image": "vocab/emotional-states/14.webp",
       "analysis": {
-        "sense": "Feeling worried and tense because of pressure from work, school, money, or life in general.",
-        "definition": "Under mental or emotional pressure that leaves you tense, tired, and unable to fully relax.",
-        "forms": [
-          "stressed out"
-        ],
-        "wordFamily": [
-          {
-            "word": "stress",
-            "pos": "noun",
-            "chinese": "压力"
-          },
-          {
-            "word": "stressful",
-            "pos": "adjective",
-            "chinese": "压力大的（指事物）"
-          }
-        ],
-        "synonyms": [
-          "overwhelmed",
-          "tense",
-          "pressured"
-        ],
-        "antonyms": [
-          "relaxed",
-          "calm",
-          "carefree"
-        ],
-        "confusables": [
-          "stressful",
-          "distressed"
-        ],
-        "examples": [
-          "I've been really stressed about money lately.",
-          "She looks stressed — let's give her a break."
-        ],
-        "history": "stress 源自拉丁语 strictus（拉紧的），经古法语 estrece（压迫）进入英语，先作物理学『应力』讲，20 世纪心理学兴起后固定指心理压力，stressed 随之成为日常词。",
-        "mnemonic": "stress 的词根是『拉紧』：stressed 就是人被生活拉到最紧的那根弦的状态——紧，就是它的本义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Stressed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语超高频词，口语里常说 stressed out，语气随意亲切，任何非正式场合都自然。"
-        },
+        "translation": "有压力的；紧张焦虑的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；stressed out 这一强化说法在美式口语里尤其高频。",
+          "explanation": "Yes — stressed is the everyday American word for feeling tense and worried under pressure, usually in the phrase stressed out in casual speech.",
           "evidence": [
-            "美国口语高频短语 stressed out",
-            "职场日常说法 stressed about work"
+            "Very frequent: I'm so stressed, stressed about money, stressed out from work.",
+            "Stressed out is especially American and informal; stressed alone is neutral.",
+            "Often linked to workload and deadlines rather than fear."
           ]
         },
+        "terms": [
+          {
+            "term": "stressed",
+            "chinese": "有压力的；紧张焦虑的",
+            "ipa": "/strɛst/",
+            "originalMeaning": "Feeling worried and tense because of mental or emotional pressure, such as work, money or deadlines.",
+            "synonyms": [
+              "under pressure",
+              "tense",
+              "frazzled",
+              "overwhelmed",
+              "strained"
+            ],
+            "antonyms": [
+              "relaxed",
+              "calm",
+              "at ease",
+              "laid-back"
+            ],
+            "examples": [
+              "I've been really stressed since tax season started.",
+              "She gets stressed when people show up at her house unannounced."
+            ],
+            "historicalEvolution": "From stress, a shortening of distress, from Old French destresse. Stress meant physical pressure or strain; the sense of mental strain was popularized in the 1930s to 1950s by the endocrinologist Hans Selye, and stressed as a feeling followed."
+          },
+          {
+            "term": "stressed out",
+            "chinese": "压力山大；焦虑不堪",
+            "ipa": "/ˌstrɛst ˈaʊt/",
+            "originalMeaning": "Very stressed, to the point of feeling overwhelmed. Informal and especially common in American English.",
+            "synonyms": [
+              "frazzled",
+              "overwhelmed",
+              "burned out",
+              "wound up"
+            ],
+            "antonyms": [
+              "chilled out",
+              "relaxed",
+              "laid-back"
+            ],
+            "examples": [
+              "Everyone in the office is stressed out about the product launch.",
+              "Don't get stressed out over the seating chart; people will sit wherever they want."
+            ],
+            "historicalEvolution": "An American informal formation from the 1980s, using the intensifying particle out as in burned out and freaked out; it quickly became mainstream."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "strɛst",
-          "fastIpa": "strɛst",
-          "notes": "只有一个音节，str- 三辅音连读要干脆，别在中间加元音读成『斯特』两拍。"
+          "slowIpa": "/strɛst/",
+          "fastIpa": "/strɛst/",
+          "carefulSpeakerGuide": "STREST: one syllable. Start with s, t, r together with no vowels in between. The vowel is the e of bed. The -ssed ending is st, not an extra syllable.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated: sdrest.",
+            "In stressed out, the t links into out: stres-tout."
+          ],
+          "intonationAndChunking": "As a statement: I'm so ↘STRESSED. In stressed ↘OUT, the particle takes the main stress.",
+          "keyDifference": "Keep str as one cluster and stop at one syllable: strest, not suh-tu-reh-sed."
         },
-        "usageNotes": "人『有压力』用 stressed，事『压力大』用 stressful：I'm stressed / The job is stressful，这组主客区别是考试与口语的双重高频点。"
+        "grammar": {
+          "structure": "Participial adjective (gradable), from the past participle of stress",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "stressed",
+              "explanation": "The -ed form describes the person (I'm stressed); the -ful form describes the cause (a stressful job). Patterns: stressed about/over something, stressed out, get stressed. Compared with more/most or modified by so, really."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young office worker at a cluttered desk with sticky notes and coffee cups, rubbing her temples while her phone and laptop both light up with notifications; medium shot, cool overhead office lighting late in the evening. No text, letters, readable notes or screens, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/strɛst/"
       }
     },
     {
       "id": "15",
       "word": "relaxed",
       "chinese": "放松的",
-      "ipa": "rɪˈlækst",
+      "ipa": "/rɪˈlækst/",
       "image": "vocab/emotional-states/15.webp",
       "analysis": {
-        "sense": "Feeling calm and free from tension or worry; at ease in body and mind.",
-        "definition": "Feeling physically and mentally loose and comfortable, without stress or pressure; also describes an informal, laid-back atmosphere or attitude.",
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "relax",
-            "pos": "verb",
-            "chinese": "放松；休息"
-          },
-          {
-            "word": "relaxing",
-            "pos": "adjective",
-            "chinese": "令人放松的"
-          },
-          {
-            "word": "relaxation",
-            "pos": "noun",
-            "chinese": "放松；休闲"
-          }
-        ],
-        "synonyms": [
-          "calm",
-          "at ease",
-          "laid-back"
-        ],
-        "antonyms": [
-          "stressed",
-          "tense",
-          "uptight"
-        ],
-        "confusables": [
-          "relaxing",
-          "released"
-        ],
-        "examples": [
-          "After the exam, I finally felt relaxed.",
-          "We spent a relaxed Sunday morning at the farmers market."
-        ],
-        "history": "源自拉丁语 relaxare（放松、松开），由 re-（回）加 laxare（使松，与 lax『松弛』同根）构成；字面就是『把绷紧的东西重新松开』，身体和心情一起松下来。",
-        "mnemonic": "re- 加 lax（松）：把绷紧的发条重新松回去，就是 relaxed——记住 lax 这个『松』词根。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Relaxed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里形容身心放松与氛围随和的高频词；形容人随和好相处时 a relaxed attitude 也很常用。"
-        },
+        "translation": "放松的；轻松自在的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是美国人形容度假、周末状态的常用词。",
+          "explanation": "Yes — relaxed is standard American English for feeling calm and free from tension, and also for an informal, easygoing atmosphere or attitude.",
           "evidence": [
-            "美国日常对话里形容周末与度假状态的高频词，如 a relaxed weekend",
-            "瑜伽与休闲语境中的常用说法"
+            "Common in daily speech: I feel so relaxed, a relaxed vibe.",
+            "Describes places and rules too: a relaxed dress code, a relaxed restaurant.",
+            "Casual near-synonyms: chill, laid-back, mellow."
           ]
         },
+        "terms": [
+          {
+            "term": "relaxed",
+            "chinese": "放松的；轻松自在的",
+            "ipa": "/rɪˈlækst/",
+            "originalMeaning": "Calm and free from tension or worry in body and mind; of a place or attitude, informal and easygoing.",
+            "synonyms": [
+              "at ease",
+              "laid-back",
+              "calm",
+              "easygoing",
+              "chill"
+            ],
+            "antonyms": [
+              "tense",
+              "stressed",
+              "uptight",
+              "on edge"
+            ],
+            "examples": [
+              "After a week at the lake, I came back more relaxed than I've felt all year.",
+              "The startup has a relaxed dress code, so most people wear jeans."
+            ],
+            "historicalEvolution": "From relax, Latin relaxare 'to loosen, open', from re- 'back' and laxare 'to loosen'. Relax meant 'loosen' from the 1400s; the sense 'become less tense or anxious' and relaxed as a mood grew common in the 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈlækst",
-          "fastIpa": "rɪˈlækst",
-          "notes": "重音在第二音节；-laxed 读 /lækst/，kst 三个辅音要连贯；海报 IPA 开头误写成双 r，本卡已订正。"
+          "slowIpa": "/rɪ.ˈlækst/",
+          "fastIpa": "/rɪˈlækst/",
+          "carefulSpeakerGuide": "rih-LAKST: two syllables, stress on the second. The x is ks, and the -ed adds a t: the ending is k-s-t. Use the æ of cat. Start with an American r, not l.",
+          "fastSpeechFeatures": [
+            "The final kst cluster often simplifies to ks before a consonant: relaxed dress code.",
+            "The first vowel is very short: ruh-LAKST."
+          ],
+          "intonationAndChunking": "Main stress on LAKST: I feel so re↘LAXED. In a reLAXED ↘VIBE, the noun takes the fall.",
+          "keyDifference": "Pronounce the three-consonant ending kst without adding a vowel: rih-LAKST, not ri-lak-sed."
         },
-        "usageNotes": "⚠️ 海报 IPA 写作 [/rr'lækst/]，开头多了一个 r，系笔误，本卡订正为 rɪˈlækst。区分 relaxed（人感到放松）和 relaxing（事令人放松）：a relaxing bath makes me relaxed. 与 stressed 正好是一对反义搭档。"
+        "grammar": {
+          "structure": "Participial adjective (gradable), from the past participle of relax",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "relaxed",
+              "explanation": "The -ed form describes the person or atmosphere (a relaxed evening); the -ing form describes the cause (a relaxing bath). Patterns: relaxed about something (not worried), feel/look relaxed. Compared with more/most relaxed."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a woman lying back in a hammock on a lakeside dock with her eyes closed and arms loose, a book resting on her chest and calm water behind her; wide shot, soft warm late-afternoon light. No text, letters, readable book cover, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/rɪˈlækst/"
       }
     },
     {
       "id": "16",
       "word": "bored",
       "chinese": "无聊的",
-      "ipa": "bɔrd",
+      "ipa": "/bɔrd/",
       "image": "vocab/emotional-states/16.webp",
       "analysis": {
-        "sense": "Feeling uninterested and restless because nothing is engaging your attention.",
-        "definition": "Feeling tired of something because it is dull or repetitive; the standard word for the flat, restless feeling of having nothing interesting to do.",
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "bore",
-            "pos": "verb",
-            "chinese": "使厌烦；钻孔"
-          },
-          {
-            "word": "boring",
-            "pos": "adjective",
-            "chinese": "无聊的；令人厌烦的"
-          },
-          {
-            "word": "boredom",
-            "pos": "noun",
-            "chinese": "无聊；厌倦"
-          }
-        ],
-        "synonyms": [
-          "uninterested",
-          "restless",
-          "fed up"
-        ],
-        "antonyms": [
-          "interested",
-          "engaged",
-          "excited"
-        ],
-        "confusables": [
-          "boring",
-          "board"
-        ],
-        "examples": [
-          "The kids get bored on long car rides.",
-          "I'm bored — let's go do something fun."
-        ],
-        "history": "源自动词 bore 的比喻义：bore 本义是『钻孔』，18 世纪起俚语里把『像被钻子慢慢钻一样难熬』的乏味感叫 bore，boredom 与 bored 随之流行；词源细节虽有争议，这个钻孔画面流传最广。",
-        "mnemonic": "bore 是『钻孔』：无聊就像被钻子一点点慢慢钻，难熬又没法躲——记住这个画面，bored 忘不掉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Bored' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里说无聊的基础词，孩子和大人都天天用；正式写作中可换用 uninterested，但口语里 bored 无可替代。"
-        },
+        "translation": "无聊的；厌倦的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标英式长音 [bo:rd]，美式读法元音是 /ɔ/ 且 r 发音卷舌，本卡按美式 bɔrd 收录。",
+          "explanation": "Yes — bored is the everyday American word for feeling restless and uninterested because nothing holds your attention.",
           "evidence": [
-            "美国日常对话里孩子与成人说无聊的高频说法，如 I'm bored",
-            "美剧里表达百无聊赖的常用台词词"
+            "Core spoken word: I'm bored, bored at work, bored of this show.",
+            "Bored of is now common in American speech alongside the traditional bored with.",
+            "Frequent learner error: I'm boring means you are dull, not that you feel bored.",
+            "Intensified idioms: bored to death, bored stiff, bored out of my mind."
           ]
         },
+        "terms": [
+          {
+            "term": "bored",
+            "chinese": "无聊的；厌倦的",
+            "ipa": "/bɔrd/",
+            "originalMeaning": "Feeling tired and restless because something is dull, repetitive or because you have nothing interesting to do.",
+            "synonyms": [
+              "uninterested",
+              "restless",
+              "fed up",
+              "jaded",
+              "listless"
+            ],
+            "antonyms": [
+              "interested",
+              "engaged",
+              "excited",
+              "absorbed"
+            ],
+            "examples": [
+              "The kids got bored ten minutes into the drive and started counting cows.",
+              "I was so bored at the conference that I reorganized my entire inbox."
+            ],
+            "historicalEvolution": "From the verb bore 'to weary by dullness', which appeared in the 1760s; its origin is uncertain, possibly a figurative use of bore 'to drill', as if being slowly drilled into. The adjective bored followed by the 1800s."
+          },
+          {
+            "term": "bored to death",
+            "chinese": "无聊死了",
+            "ipa": "/ˈbɔrd tə ˈdɛθ/",
+            "originalMeaning": "Extremely bored. An informal exaggeration; similar idioms include bored to tears and bored stiff.",
+            "synonyms": [
+              "bored stiff",
+              "bored to tears",
+              "bored out of my mind"
+            ],
+            "antonyms": [
+              "on the edge of my seat",
+              "riveted"
+            ],
+            "examples": [
+              "I was bored to death during the three-hour budget meeting.",
+              "My little brother is bored to death whenever we visit museums."
+            ],
+            "historicalEvolution": "An exaggerating to death phrase, like scared to death, attested since the 1800s; it remains one of the most common ways to stress boredom in casual speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bɔrd",
-          "fastIpa": "bɔrd",
-          "notes": "单音节；美式读法带卷舌 r 音 /bɔrd/，别按英式读成长音且吞掉 r；与 board 同音，别拼混。"
+          "slowIpa": "/bɔrd/",
+          "fastIpa": "/bɔrd/",
+          "carefulSpeakerGuide": "BORD: one syllable, sounds the same as board. The vowel is the or of door, with a full American r. End with a voiced d; do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "The d is often unreleased before a consonant: bored to death sounds like bor-tuh-death.",
+            "The r colors the vowel throughout: bawrd, not baw-d."
+          ],
+          "intonationAndChunking": "As a complaint: I'm so ↘BORED. In BORED to ↘DEATH, both words are stressed, with the fall on DEATH.",
+          "keyDifference": "Keep the American r and voiced d: bord, the same as board, not baw-ed."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式 [bo:rd]，本卡订正为美式 bɔrd。最经典的区分：bored 是人感到无聊（I am bored），boring 是事本身无聊（The movie is boring）——说 I am boring 等于自称『我是个无聊的人』，千万别说错。"
+        "grammar": {
+          "structure": "Participial adjective (gradable), from the past participle of bore",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "bored",
+              "explanation": "The -ed form describes the person (I'm bored); the -ing form describes the cause (a boring class). Patterns: bored with/of something, bored doing something, get bored. Noun boredom."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a teenage boy slouched low in the back seat of a car, chin propped on his hand, staring blankly out the window at an empty highway landscape; medium shot from inside the car, flat midday daylight. No text, letters, road signs, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/bɔrd/"
       }
     },
     {
       "id": "17",
       "word": "confident",
       "chinese": "自信的",
-      "ipa": "ˈkɑnfɪdənt",
+      "ipa": "/ˈkɑnfədənt/",
       "image": "vocab/emotional-states/17.webp",
       "analysis": {
-        "sense": "Feeling sure about your own abilities or about how something will turn out.",
-        "definition": "Feeling or showing self-assurance; certain that you can do something well or that a plan or outcome will succeed.",
-        "forms": [
-          "confidently"
-        ],
-        "wordFamily": [
-          {
-            "word": "confidence",
-            "pos": "noun",
-            "chinese": "信心；自信"
-          },
-          {
-            "word": "confide",
-            "pos": "verb",
-            "chinese": "倾诉；信赖"
-          }
-        ],
-        "synonyms": [
-          "self-assured",
-          "sure",
-          "certain"
-        ],
-        "antonyms": [
-          "insecure",
-          "doubtful",
-          "unsure"
-        ],
-        "confusables": [
-          "confidence",
-          "confidential"
-        ],
-        "examples": [
-          "She felt confident walking into the interview.",
-          "I'm confident the team can finish on time."
-        ],
-        "history": "源自拉丁语 confidere（完全信任），由 con-（完全）加 fidere（信任，与 faith 同根）构成；自信的本质是『完全信任自己』，词根把这层意思写得明明白白。",
-        "mnemonic": "con-（完全）加 fid（信任）：对自己百分百信任，就是 confident——『全心信任自己』直接记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Confident' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，职场语境里是高频褒义词；既能形容对自己有信心，也能形容对结果有把握。"
-        },
+        "translation": "自信的；有把握的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标的是英式 ɒ 音读法，美式第一个元音读 /ɑ/，本卡按美式 ˈkɑnfɪdənt 收录。",
+          "explanation": "Yes — confident is the standard American word for feeling sure of yourself or sure that something will turn out well.",
           "evidence": [
-            "美国职场与面试语境的高频词，如 a confident candidate",
-            "日常对话里表达把握的常用说法，如 I'm confident that..."
+            "Common in work and everyday talk: I'm confident we'll hit the deadline, a confident speaker.",
+            "Two senses: self-assured (a confident person) and certain (confident that it will work).",
+            "Prepositions: confident in yourself or someone, confident about or of something, confident that + clause."
           ]
         },
+        "terms": [
+          {
+            "term": "confident",
+            "chinese": "自信的；有把握的",
+            "ipa": "/ˈkɑnfədənt/",
+            "originalMeaning": "Feeling sure of your own abilities or qualities; also, feeling certain that something will happen or is true.",
+            "synonyms": [
+              "self-assured",
+              "sure",
+              "certain",
+              "poised",
+              "secure"
+            ],
+            "antonyms": [
+              "insecure",
+              "unsure",
+              "doubtful",
+              "self-conscious"
+            ],
+            "examples": [
+              "After months of practice, she walked into the audition feeling confident.",
+              "He's a confident driver now, even on icy roads."
+            ],
+            "historicalEvolution": "From Latin confidens, present participle of confidere 'to trust fully', from con- (intensive) and fidere 'to trust'. In English from the 1570s; it once also meant 'overbold'."
+          },
+          {
+            "term": "confident that",
+            "chinese": "确信……；有把握……",
+            "ipa": "/ˈkɑnfədənt ðæt/",
+            "originalMeaning": "Certain that something is true or will happen, followed by a clause. Common in planning, business and news statements.",
+            "synonyms": [
+              "sure that",
+              "certain that",
+              "positive that"
+            ],
+            "antonyms": [
+              "doubtful that",
+              "unsure whether"
+            ],
+            "examples": [
+              "We're confident that the repairs will be done before the storm season.",
+              "I'm confident that she'll get the scholarship."
+            ],
+            "historicalEvolution": "The that-clause pattern after confident has been standard since the 1600s; it parallels sure that and certain that."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑn fɪ dənt",
-          "fastIpa": "ˈkɑnfɪdənt",
-          "notes": "重音在第一音节；美式读法 con- 读 /kɑn/ 不是英式 /kɒn/；词尾 -dent 弱读成 /dənt/，海报误写成 /dant/，已订正。"
+          "slowIpa": "/ˈkɑn.fə.dənt/",
+          "fastIpa": "/ˈkɑnfədənt/",
+          "carefulSpeakerGuide": "KAHN-fuh-dunt: three syllables, stress on the first. The first vowel is the ah of father. The middle and last vowels are weak schwas; do not say fi-dent with a clear i. End with n plus a light t.",
+          "fastSpeechFeatures": [
+            "Both unstressed vowels reduce: KAHN-fuh-dnt.",
+            "The final t is often unreleased or glottalized: confident that sounds like confiden' that."
+          ],
+          "intonationAndChunking": "Main stress on KAHN: I feel ↘CONfident. In I'm CONfident that / we'll ↘MAKE it, a short break comes after that.",
+          "keyDifference": "Stress the first syllable and reduce the rest: KAHN-fuh-dunt, not con-FI-dent."
         },
-        "usageNotes": "⚠️ 海报 IPA 写作英式风格的 ['konfidant]，元音与弱读音节均不准，本卡订正为美式 ˈkɑnfɪdənt。搭配：confident about 某事、confident in oneself（对自己有信心）、confident that + 句子。别和 confidential（机密的）混，那是另一个词。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "confident",
+              "explanation": "Compared with more/most confident. Adverb confidently; noun confidence. Patterns: confident in someone, confident about/of something, confident that + clause. Do not confuse with confidant (a trusted friend) or confidential (secret)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman striding onto a theater stage for an audition, shoulders back, chin up and smiling steadily at a panel seated in the dark front row; medium-wide shot from the side of the stage, warm stage lighting. No text, letters, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkɑnfədənt/"
       }
     },
     {
       "id": "18",
       "word": "afraid",
       "chinese": "害怕的",
-      "ipa": "əˈfreɪd",
+      "ipa": "/əˈfreɪd/",
       "image": "vocab/emotional-states/18.webp",
       "analysis": {
-        "sense": "Feeling fear; frightened about something that might happen or something in front of you.",
-        "definition": "Feeling fear or worry; also used politely to soften bad news in the pattern I'm afraid that..., which is extremely common in American speech.",
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "fear",
-            "pos": "noun",
-            "chinese": "恐惧"
-          },
-          {
-            "word": "fear",
-            "pos": "verb",
-            "chinese": "害怕；担心"
-          }
-        ],
-        "synonyms": [
-          "scared",
-          "frightened",
-          "fearful"
-        ],
-        "antonyms": [
-          "brave",
-          "fearless",
-          "confident"
-        ],
-        "confusables": [
-          "scared",
-          "ashamed"
-        ],
-        "examples": [
-          "She's afraid of spiders.",
-          "I'm afraid I can't make it to the meeting tomorrow."
-        ],
-        "history": "源自古法语 afrayer（惊吓）的过去分词，经中古英语 affraied 进入英语；本义是『被吓到的（状态）』，所以它至今只能作表语形容词（be afraid），不能放在名词前面。",
-        "mnemonic": "afraid 出身是『被吓到』的状态词：记住它天生跟在 be 后面用——I'm afraid 就是它最自然的出场方式。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Afraid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里说害怕的基础词；I'm afraid... 作委婉开场白时语气礼貌，是商务与日常对话里都高频的软化句式。"
-        },
+        "translation": "害怕的；担心的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；委婉用法 I'm afraid I can't... 在美国日常与商务对话里尤其常见。",
+          "explanation": "Yes — afraid is standard American English for feeling fear, and I'm afraid is very common as a polite softener before bad news; in casual speech scared is often preferred for fear itself.",
           "evidence": [
-            "美国日常对话里表达害怕与委婉拒绝的高频说法，如 I'm afraid so",
-            "客服与商务邮件里的标准软化句式"
+            "Scared is the more casual American choice: I'm scared of spiders.",
+            "Afraid is neutral and common in writing and set patterns: afraid of, afraid to, afraid that.",
+            "Polite softener: I'm afraid we're out of that, I'm afraid not.",
+            "Used only after a verb; Americans say a frightened child, not an afraid child."
           ]
         },
+        "terms": [
+          {
+            "term": "afraid",
+            "chinese": "害怕的；担心的",
+            "ipa": "/əˈfreɪd/",
+            "originalMeaning": "Feeling fear or anxiety about possible danger, harm or an unwanted outcome. Used after a verb, not before a noun.",
+            "synonyms": [
+              "scared",
+              "frightened",
+              "fearful",
+              "terrified",
+              "worried"
+            ],
+            "antonyms": [
+              "unafraid",
+              "fearless",
+              "brave",
+              "confident"
+            ],
+            "examples": [
+              "My son used to be afraid of the dark, so we kept the hallway light on.",
+              "A lot of people are afraid to speak up in meetings when the boss is there."
+            ],
+            "historicalEvolution": "Originally the past participle of the obsolete verb affray 'to frighten', from Anglo-French afrayer. The spelling afraid became separate from the verb by the 1500s, while affray survives only as a legal term for a public fight."
+          },
+          {
+            "term": "I'm afraid",
+            "chinese": "恐怕；很抱歉",
+            "ipa": "/aɪm əˈfreɪd/",
+            "originalMeaning": "A polite phrase used to soften bad news, a refusal or disagreement; it expresses regret, not fear. Often followed by that-clause, so, or not.",
+            "synonyms": [
+              "unfortunately",
+              "I'm sorry, but",
+              "sadly"
+            ],
+            "antonyms": [
+              "good news",
+              "luckily",
+              "fortunately"
+            ],
+            "examples": [
+              "I'm afraid the doctor is fully booked until next Thursday.",
+              "Can you come tonight? I'm afraid not, I have to work late."
+            ],
+            "historicalEvolution": "The softening use developed from the sense 'I fear that', recorded since the 1500s; it is now a fixed politeness formula in both American and British English."
+          },
+          {
+            "term": "afraid of",
+            "chinese": "害怕……",
+            "ipa": "/əˈfreɪd əv/",
+            "originalMeaning": "Feeling fear about a specific thing, person or situation, or about doing something.",
+            "synonyms": [
+              "scared of",
+              "frightened of",
+              "terrified of"
+            ],
+            "antonyms": [
+              "unafraid of",
+              "comfortable with"
+            ],
+            "examples": [
+              "I'm still a little afraid of driving on the freeway.",
+              "Our cat is afraid of the vacuum cleaner and hides whenever it comes out."
+            ],
+            "historicalEvolution": "Of has been the standard preposition after afraid since Middle English, parallel to scared of and frightened of."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈfreɪd",
-          "fastIpa": "əˈfreɪd",
-          "notes": "重音在第二音节；开头弱读 /ə/ 别读成重音的『啊』；-fraid 的 ai 读双元音 /eɪ/。"
+          "slowIpa": "/ə.ˈfreɪd/",
+          "fastIpa": "/əˈfreɪd/",
+          "carefulSpeakerGuide": "uh-FRAYD: two syllables, stress on the second. The first vowel is a quick schwa. Keep fr as a tight cluster, use the ay of rain, and end with a voiced d.",
+          "fastSpeechFeatures": [
+            "In I'm afraid, the m links straight into the schwa: I'ma-fraid.",
+            "In afraid of, the d links and of reduces to uv: afrai-duv."
+          ],
+          "intonationAndChunking": "In I'm aFRAID / we're ↘CLOSED, the softener is a separate chunk with low pitch and the bad news carries the fall. In afraid of the ↘DARK, the object takes the main stress.",
+          "keyDifference": "Keep the first syllable a weak schwa and the stress on FRAYD: uh-FRAYD, not AH-fraid."
         },
-        "usageNotes": "afraid 只能作表语：说 I'm afraid of heights，不能说 an afraid child（要说 a frightened child）。高频委婉用法：I'm afraid that's not possible（恐怕不行）；回答坏消息时 I'm afraid so / I'm afraid not 非常地道。海报把弱读音节标作 a，本卡按标准标为 ə。"
+        "grammar": {
+          "structure": "Adjective (predicative only)",
+          "points": [
+            {
+              "label": "Predicative adjective",
+              "excerpt": "afraid",
+              "explanation": "Used only after a linking verb: The child is afraid, but a frightened child or a scared child. Patterns: afraid of something or doing, afraid to do, afraid (that) + clause. Modified by very, really, a little, not by much in casual speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a small child in pajamas peeking out from under a blanket in a dark bedroom, eyes wide as a parent switches on the hallway light at the half-open door; medium shot, dim blue night light with a warm strip of light from the hallway. No text, letters, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈfreɪd/"
       }
     },
     {
       "id": "19",
       "word": "proud",
       "chinese": "自豪的",
-      "ipa": "praʊd",
+      "ipa": "/praʊd/",
       "image": "vocab/emotional-states/19.webp",
       "analysis": {
-        "sense": "Feeling deep pleasure and satisfaction about something you or people close to you achieved.",
-        "definition": "Feeling pleased and honored about an achievement, a quality, or someone you are connected to; also, in a negative use, too focused on your own importance.",
-        "forms": [
-          "prouder",
-          "proudest",
-          "proudly"
-        ],
-        "wordFamily": [
-          {
-            "word": "pride",
-            "pos": "noun",
-            "chinese": "自豪；骄傲"
-          }
-        ],
-        "synonyms": [
-          "pleased",
-          "honored",
-          "thrilled"
-        ],
-        "antonyms": [
-          "ashamed",
-          "humble",
-          "embarrassed"
-        ],
-        "confusables": [
-          "pride",
-          "arrogant"
-        ],
-        "examples": [
-          "We're so proud of you for graduating.",
-          "He's proud of the house he built himself."
-        ],
-        "history": "源自古法语 prud（勇敢的、优秀的），再上溯拉丁语 prodesse（有益处）；中古英语里 proud 兼有褒贬两义，褒义是『为成就自豪』，贬义是『傲慢』，靠语境和搭配区分至今。",
-        "mnemonic": "proud 的核心画面是挺起胸膛：为自己人或自己的成果挺胸抬头，就是自豪——想到『挺胸』就想到 proud。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Proud' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里表达自豪的第一选择，尤其父母对孩子、团队对成员；单独形容人时偶有『傲慢』贬义，搭配 of 时基本都是褒义。"
-        },
+        "translation": "自豪的；骄傲的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；海报 IPA 把双元音误写成 ao，本卡订正为 praʊd。",
+          "explanation": "Yes — proud is the everyday American word for feeling pleased and honored about your own or someone else's achievement; it can also mean arrogant.",
           "evidence": [
-            "美国日常对话里父母夸孩子的高频说法，如 I'm proud of you",
-            "毕业与颁奖场合的标准表达"
+            "Very common positive use: I'm so proud of you, a proud parent.",
+            "Negative sense (too proud to ask for help) is also everyday.",
+            "Fixed American expressions: proud to announce, proud supporter of, Proud parent of an honor student bumper stickers."
           ]
         },
+        "terms": [
+          {
+            "term": "proud",
+            "chinese": "自豪的；骄傲的",
+            "ipa": "/praʊd/",
+            "originalMeaning": "Feeling deep pleasure and satisfaction because of something you or someone close to you has achieved or is. Also, having too high an opinion of yourself.",
+            "synonyms": [
+              "pleased",
+              "gratified",
+              "honored",
+              "delighted"
+            ],
+            "antonyms": [
+              "ashamed",
+              "embarrassed",
+              "humble",
+              "modest"
+            ],
+            "examples": [
+              "My grandparents were so proud when I became the first in the family to graduate from college.",
+              "He was too proud to admit he was lost, so we drove around for an hour."
+            ],
+            "historicalEvolution": "From late Old English prud, borrowed from Old French prud, prod 'brave, worthy', from Late Latin prode 'advantageous'. Its earliest English sense was largely negative, 'arrogant'; the positive sense of justified pleasure is recorded from Middle English."
+          },
+          {
+            "term": "proud of",
+            "chinese": "为……感到自豪",
+            "ipa": "/ˈpraʊd əv/",
+            "originalMeaning": "Feeling pride about a specific person, achievement or quality. The most common pattern, especially in I'm proud of you.",
+            "synonyms": [
+              "pleased with",
+              "delighted with"
+            ],
+            "antonyms": [
+              "ashamed of",
+              "embarrassed by"
+            ],
+            "examples": [
+              "I'm really proud of you for finishing the marathon.",
+              "The town is proud of its old bridge and puts it on every postcard."
+            ],
+            "historicalEvolution": "Proud of has been the normal pattern since Middle English, parallel to ashamed of."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "praʊd",
-          "fastIpa": "praʊd",
-          "notes": "单音节；ou 读双元音 /aʊ/，从 a 滑到 ʊ 一气呵成；海报误写 [praod]，别照着读成两个分开的音。"
+          "slowIpa": "/praʊd/",
+          "fastIpa": "/praʊd/",
+          "carefulSpeakerGuide": "PROWD: one syllable. Keep pr as one cluster, then the ow of cow, a wide glide from ah to oo. End with a voiced d, and do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "In proud of you, the d links and of reduces: prow-duh-vyuh.",
+            "The vowel lengthens before voiced d."
+          ],
+          "intonationAndChunking": "In I'm so ↘PROUD of you, the main stress usually falls on PROUD, not on you. Contrastive: I'm proud of ↘YOU, not me.",
+          "keyDifference": "Make the ow glide full and keep the d: prowd, not prod or prou."
         },
-        "usageNotes": "⚠️ 海报 IPA 写作 [praod]，系 ao 笔误，本卡订正为 praʊd。固定搭配 proud of 人/事；名词是 pride。褒贬分界：proud of your daughter 是自豪，too proud to apologize（骄傲到不肯道歉）则是贬义傲慢。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "proud",
+              "explanation": "Forms prouder and proudest; adverb proudly; noun pride. Patterns: proud of something or someone, proud to do, proud (that) + clause, too proud to do (negative sense)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an older couple beaming and clapping in the audience as their granddaughter in a cap and gown crosses a graduation stage, the grandmother wiping a tear; medium shot from the audience row, bright outdoor daylight. No text, letters, banners, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/praʊd/"
       }
     },
     {
       "id": "20",
       "word": "embarrassed",
       "chinese": "尴尬的",
-      "ipa": "ɪmˈbærəst",
+      "ipa": "/ɪmˈbɛrəst/",
       "image": "vocab/emotional-states/20.webp",
       "analysis": {
-        "sense": "Feeling awkward, self-conscious, or ashamed in front of other people.",
-        "definition": "Feeling uncomfortable, self-conscious, or slightly ashamed because of something awkward that happened, especially in public or in front of others.",
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "embarrass",
-            "pos": "verb",
-            "chinese": "使尴尬"
-          },
-          {
-            "word": "embarrassing",
-            "pos": "adjective",
-            "chinese": "令人尴尬的"
-          },
-          {
-            "word": "embarrassment",
-            "pos": "noun",
-            "chinese": "尴尬；难堪"
-          }
-        ],
-        "synonyms": [
-          "awkward",
-          "self-conscious",
-          "mortified"
-        ],
-        "antonyms": [
-          "unfazed",
-          "confident",
-          "proud"
-        ],
-        "confusables": [
-          "embarrassing",
-          "ashamed"
-        ],
-        "examples": [
-          "I was so embarrassed when I called the teacher 'Mom'.",
-          "He looked embarrassed about forgetting her name."
-        ],
-        "history": "源自法语 embarrasser（阻碍、使陷入窘境），再上溯葡萄牙语 baraço（绳索、套索）；字面是『被绳子缠住动弹不得』——当众出糗时手足无措，正是这种被缠住的感觉。",
-        "mnemonic": "embarrass 的老本义是『被绳子缠住』：众目睽睽下被缠住、动弹不得，就是尴尬——记住这个画面，拼写里的双 r 双 s 也顺带记牢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Embarrassed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里说尴尬的高频词，强度从轻微不好意思到无地自容都可覆盖；加强版可用 mortified（美式口语很常见）。"
-        },
+        "translation": "尴尬的；难为情的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是美国人形容社交出糗时最常用的词。",
+          "explanation": "Yes — embarrassed is the everyday American word for feeling awkward, self-conscious or slightly ashamed in front of others.",
           "evidence": [
-            "美国日常对话里形容出糗的高频说法，如 I was so embarrassed",
-            "美剧喜剧桥段里的常用台词词"
+            "Very common in speech: I was so embarrassed, Don't be embarrassed.",
+            "Milder than ashamed, which involves moral guilt.",
+            "Patterns: embarrassed about/by something, embarrassed to do something.",
+            "Common learner error: I'm embarrassing means you cause embarrassment."
           ]
         },
+        "terms": [
+          {
+            "term": "embarrassed",
+            "chinese": "尴尬的；难为情的",
+            "ipa": "/ɪmˈbɛrəst/",
+            "originalMeaning": "Feeling awkward, self-conscious or slightly ashamed, usually because of something that happened in front of other people.",
+            "synonyms": [
+              "self-conscious",
+              "awkward",
+              "mortified",
+              "sheepish",
+              "humiliated"
+            ],
+            "antonyms": [
+              "unembarrassed",
+              "confident",
+              "at ease",
+              "proud"
+            ],
+            "examples": [
+              "I was so embarrassed when my phone rang in the middle of the wedding vows.",
+              "He looked embarrassed when his mom showed his baby photos to his girlfriend."
+            ],
+            "historicalEvolution": "From embarrass, French embarrasser 'to block, obstruct', from Spanish or Portuguese embaraçar, related to barra 'bar'. It first meant 'to hamper', then 'to perplex', and by the 1800s 'to make someone feel awkward'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪm ˈbæ rəst",
-          "fastIpa": "ɪmˈbærəst",
-          "notes": "重音在第二音节；注意双 r 双 s 的拼写；词尾 -assed 读 /əst/ 弱读，别逐字硬读成『阿斯特』。"
+          "slowIpa": "/ɪm.ˈbɛ.rəst/",
+          "fastIpa": "/ɪmˈbɛrəst/",
+          "carefulSpeakerGuide": "im-BAIR-ust: three syllables, stress on the second. The stressed vowel is like air in most American accents (merged with Mary and merry). The -assed ending is ust: a schwa plus st, not ass-ed.",
+          "fastSpeechFeatures": [
+            "The ending -assed reduces to schwa plus st: -rust.",
+            "The first syllable is very short: um-BAIR-ust."
+          ],
+          "intonationAndChunking": "Main stress on BAIR: I was so em↘BARrassed. In emBARrassed to ↘ASK, the following verb takes the fall.",
+          "keyDifference": "Stress BAIR and finish with a light st: im-BAIR-ust, not em-ba-RASS-ed."
         },
-        "usageNotes": "经典区分：embarrassed 是人感到尴尬（I felt embarrassed），embarrassing 是事令人尴尬（an embarrassing moment）。拼写高频错误预警：embarrassed 有两个 r 和两个 s。程度比 ashamed 轻，日常小糗事用 embarrassed 最贴切。"
+        "grammar": {
+          "structure": "Participial adjective (gradable), from the past participle of embarrass",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "embarrassed",
+              "explanation": "The -ed form describes the person (I'm embarrassed); the -ing form describes the cause (an embarrassing moment). Noun embarrassment. Spelled with double r and double s. Patterns: embarrassed about/by something, embarrassed to do."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young man at an outdoor wedding ceremony fumbling to silence his ringing phone, face flushed and grimacing, while guests in the row ahead turn to look at him; medium shot, soft natural afternoon light. No text, letters, readable phone screen, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪmˈbɛrəst/"
       }
     },
     {
       "id": "21",
       "word": "guilty",
       "chinese": "内疚的",
-      "ipa": "ˈɡɪlti",
+      "ipa": "/ˈɡɪlti/",
       "image": "vocab/emotional-states/21.webp",
       "analysis": {
-        "sense": "Feeling ashamed and sorry because you know you did something wrong; also, legally responsible for a crime.",
-        "definition": "Feeling regret and self-blame for a wrong you committed; in law, having been proven responsible for an offense.",
-        "forms": [
-          "guiltily",
-          "guiltier",
-          "guiltiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "guilt",
-            "pos": "noun",
-            "chinese": "内疚；罪责"
-          },
-          {
-            "word": "guilt-trip",
-            "pos": "verb",
-            "chinese": "使（某人）内疚"
-          }
-        ],
-        "synonyms": [
-          "ashamed",
-          "remorseful",
-          "sorry"
-        ],
-        "antonyms": [
-          "innocent",
-          "proud"
-        ],
-        "confusables": [
-          "guilt vs guilty"
-        ],
-        "examples": [
-          "I feel guilty about forgetting her birthday.",
-          "He felt so guilty that he confessed everything."
-        ],
-        "history": "源自古英语 gylt（罪行、债务），guilty 就是『带着 gylt 的状态』；这个词从一开始就同时管着法律上的『有罪』和良心上的『有愧』，两种含义靠语境区分，至今未分家。",
-        "mnemonic": "guilty 的根是 guilt（罪责感）：心里背着一笔 guilt，走路都抬不起头——那种沉重感就是 guilty。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Guilty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词（feel guilty）；在法庭语境里它同时是正式法律词（plead guilty / not guilty）。"
-        },
+        "translation": "内疚的；愧疚的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，法律义与内疚义两地相同。",
+          "explanation": "Yes — guilty is the everyday American word for feeling bad because you did something wrong, and also the legal verdict for someone responsible for a crime.",
           "evidence": [
-            "美国日常说法 feel guilty about... 是表达内疚的默认句型",
-            "法庭用语 plead not guilty 在美国影视中极常见"
+            "Very common in speech: I feel guilty, a guilty conscience.",
+            "Legal sense is constant in US news: found guilty, pleaded guilty.",
+            "Light everyday use: guilty pleasure for something enjoyed but considered silly."
           ]
         },
+        "terms": [
+          {
+            "term": "guilty",
+            "chinese": "内疚的；愧疚的",
+            "ipa": "/ˈɡɪlti/",
+            "originalMeaning": "Feeling ashamed and sorry because you know you have done something wrong or failed to do something; in law, responsible for a crime.",
+            "synonyms": [
+              "remorseful",
+              "ashamed",
+              "sorry",
+              "contrite",
+              "regretful"
+            ],
+            "antonyms": [
+              "innocent",
+              "guiltless",
+              "blameless",
+              "unrepentant"
+            ],
+            "examples": [
+              "I felt guilty for missing my sister's recital, so I took her out for ice cream.",
+              "The jury found him guilty on all three counts."
+            ],
+            "historicalEvolution": "From Old English gyltig, from gylt 'crime, sin', of uncertain further origin. The legal and moral sense 'having committed an offense' came first; the sense of feeling remorse developed later."
+          },
+          {
+            "term": "feel guilty about",
+            "chinese": "对……感到内疚",
+            "ipa": "/fil ˈɡɪlti əˈbaʊt/",
+            "originalMeaning": "To feel remorse or regret about something you did or did not do. The most common spoken pattern of the emotional sense.",
+            "synonyms": [
+              "feel bad about",
+              "regret",
+              "beat yourself up about"
+            ],
+            "antonyms": [
+              "feel good about",
+              "feel no remorse"
+            ],
+            "examples": [
+              "Don't feel guilty about taking a sick day; that's what they're for.",
+              "She still feels guilty about not visiting her grandmother more often."
+            ],
+            "historicalEvolution": "Feel plus guilty, with about for the cause, became the standard way to talk about remorse in 20th-century English."
+          },
+          {
+            "term": "guilty pleasure",
+            "chinese": "罪恶的快感；明知不该却忍不住喜欢的事",
+            "ipa": "/ˈɡɪlti ˈplɛʒɚ/",
+            "originalMeaning": "Something you enjoy even though you think it is silly, unhealthy or low-quality, and are a little embarrassed to admit liking.",
+            "synonyms": [
+              "indulgence",
+              "secret vice"
+            ],
+            "antonyms": [
+              "chore",
+              "obligation"
+            ],
+            "examples": [
+              "Reality dating shows are my guilty pleasure after a long day.",
+              "Gas station nachos are his guilty pleasure on road trips."
+            ],
+            "historicalEvolution": "Recorded since the 1800s in a literal moral sense; its light, joking use for low-brow tastes in music, food and TV spread in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡɪl ti",
-          "fastIpa": "ˈɡɪlti",
-          "notes": "重音在第一音节；u 不发音，别读成『古一提』；-ty 读 /ti/。"
+          "slowIpa": "/ˈɡɪl.ti/",
+          "fastIpa": "/ˈɡɪlti/",
+          "carefulSpeakerGuide": "GIL-tee: two syllables, stress on the first. The u is silent; start with a hard g. The vowel is the short i of gift. The l is dark before the t. The t is not flapped because it follows l, so keep a real t.",
+          "fastSpeechFeatures": [
+            "The l is dark and velarized before t.",
+            "In feel guilty about, the y-sound links to about: guil-tee-yabout."
+          ],
+          "intonationAndChunking": "As a statement: I feel so ↘GUILty. In found ↘GUILty, the adjective takes the main stress. In GUILty ↘PLEASure, the noun takes the fall.",
+          "keyDifference": "Short i and a dark l: GIL-tee, not gee-tee or gwil-tee."
         },
-        "usageNotes": "feel guilty about/for... 表内疚；guilty pleasure（罪恶的快乐）是美国口语热词，指明知不该却忍不住喜欢的东西，别按字面理解成道歉。"
+        "grammar": {
+          "structure": "Adjective (gradable in the emotional sense)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "guilty",
+              "explanation": "Forms guiltier and guiltiest; adverb guiltily; noun guilt (uncountable). Patterns: feel guilty about/for something, guilty of a crime, plead guilty, be found guilty. In the legal sense it is not graded."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a teenage boy standing in a kitchen holding the pieces of a broken ceramic vase, head lowered and eyes avoiding his mother, who stands in the doorway with arms crossed; medium shot, soft natural afternoon light. No text, letters, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɡɪlti/"
       }
     },
     {
       "id": "22",
       "word": "jealous",
       "chinese": "嫉妒的",
-      "ipa": "ˈdʒɛləs",
+      "ipa": "/ˈdʒɛləs/",
       "image": "vocab/emotional-states/22.webp",
       "analysis": {
-        "sense": "Feeling unhappy or angry because someone has something you want, or because of a rival in a relationship.",
-        "definition": "Feeling resentful or bitter because another person has success, possessions, or attention you want; also used for possessive protectiveness in relationships.",
-        "forms": [
-          "jealously"
-        ],
-        "wordFamily": [
-          {
-            "word": "jealousy",
-            "pos": "noun",
-            "chinese": "嫉妒；妒忌"
-          }
-        ],
-        "synonyms": [
-          "envious",
-          "resentful",
-          "possessive"
-        ],
-        "antonyms": [
-          "content",
-          "generous",
-          "trusting"
-        ],
-        "confusables": [
-          "envious",
-          "zealous"
-        ],
-        "examples": [
-          "She was jealous of her coworker's promotion.",
-          "Don't be jealous — your turn will come."
-        ],
-        "history": "源自古法语 jalous，再上溯希腊语 zelos（热情、妒忌，与 zeal 同根）；嫉妒与热忱本是一体两面：太在乎、太想要，才会烧成妒火——词源里藏着这层心理。",
-        "mnemonic": "jealous 和 zeal（热忱）同根：因为太想要、太在乎，才 jealous——记住『热过头变成妒』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Jealous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里说嫉妒的基础词；口语里轻描淡写地说 I'm so jealous! 常带羡慕玩笑语气，未必是真妒忌，要靠语气判断。"
-        },
+        "translation": "嫉妒的；吃醋的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报把元音标作 e，美式标准读法是 /ɛ/，本卡订正为 ˈdʒɛləs。",
+          "explanation": "Yes — jealous is the everyday American word both for resentment of someone's success or possessions and for possessive fear of losing a partner's attention.",
           "evidence": [
-            "美国日常对话里的高频说法，如 I'm jealous of your vacation",
-            "流行文化中表达羡慕嫉妒的常用词"
+            "Very common in speech: I'm so jealous, a jealous boyfriend.",
+            "In casual American speech I'm so jealous often just means I wish I had that, said lightly as a compliment.",
+            "Envious is the more precise word for wanting what someone else has, but jealous is far more frequent in speech.",
+            "Preposition: jealous of someone or something."
           ]
         },
+        "terms": [
+          {
+            "term": "jealous",
+            "chinese": "嫉妒的；吃醋的",
+            "ipa": "/ˈdʒɛləs/",
+            "originalMeaning": "Feeling unhappy or resentful because someone has something you want, or afraid that someone will take away a partner's love or attention.",
+            "synonyms": [
+              "envious",
+              "resentful",
+              "possessive",
+              "green with envy"
+            ],
+            "antonyms": [
+              "content",
+              "secure",
+              "trusting"
+            ],
+            "examples": [
+              "Everyone at work is jealous of her new remote job in Hawaii.",
+              "He gets jealous whenever his girlfriend mentions her coworker."
+            ],
+            "historicalEvolution": "From Old French gelos, from Medieval Latin zelosus 'full of zeal', from Greek zēlos 'zeal, rivalry'. In the 1200s it meant 'zealous, devoted'; the senses of possessive suspicion and envy developed in Middle English. Zealous comes from the same root."
+          },
+          {
+            "term": "jealous of",
+            "chinese": "嫉妒……",
+            "ipa": "/ˈdʒɛləs əv/",
+            "originalMeaning": "Feeling jealousy toward a particular person or about something they have.",
+            "synonyms": [
+              "envious of",
+              "resentful of"
+            ],
+            "antonyms": [
+              "happy for",
+              "glad for"
+            ],
+            "examples": [
+              "My younger brother was jealous of the attention the new baby got.",
+              "Honestly, I'm a little jealous of your vacation photos."
+            ],
+            "historicalEvolution": "Of has been the standard preposition after jealous since the 1400s, parallel to envious of."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒɛ ləs",
-          "fastIpa": "ˈdʒɛləs",
-          "notes": "重音在第一音节；ea 读短音 /ɛ/ 不是 /iː/，海报标作 e 不够准确，已订正；词尾 -lous 弱读 /ləs/。"
+          "slowIpa": "/ˈdʒɛ.ləs/",
+          "fastIpa": "/ˈdʒɛləs/",
+          "carefulSpeakerGuide": "JEL-us: two syllables, stress on the first. Start with j as in jam. The vowel is the e of bed, not ee. The second syllable is a weak schwa plus s.",
+          "fastSpeechFeatures": [
+            "The second vowel reduces to schwa: JEL-us.",
+            "In jealous of, the s links to of: jealou-suv."
+          ],
+          "intonationAndChunking": "As a light compliment: I'm so ↘JEALous! In JEALous of her ↘JOB, the object takes the main stress.",
+          "keyDifference": "Use the short e of bed and a weak second syllable: JEL-us, not JEE-lus or jeh-LOUS."
         },
-        "usageNotes": "⚠️ 海报 IPA 写作 ['dʒeləs]，元音应为 /ɛ/，本卡订正为 ˈdʒɛləs。jealous 与 envious 的细微分工：jealous 更偏『怕失去、怕被抢』（含感情里的占有欲），envious 更偏『羡慕别人有的』；口语里常混用。搭配：jealous of 人/事。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "jealous",
+              "explanation": "Compared with more/most jealous. Adverb jealously (jealously guarded secret); noun jealousy. Patterns: jealous of someone or something, jealous that + clause. Common error: jealous with or jealous at; use jealous of."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman at a party glancing sideways with narrowed eyes and a tight smile as her boyfriend laughs with another woman across the room; medium shot with the couple softly out of focus in the background, warm indoor evening light. No text, letters, captions, logos or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈdʒɛləs/"
       }
     }
   ]

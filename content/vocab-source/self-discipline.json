@@ -13,1098 +13,1663 @@
       "id": "01",
       "word": "abstinence",
       "chinese": "戒绝；节制",
-      "ipa": "ˈæbstənəns",
+      "ipa": "/ˈæbstənəns/",
       "image": "vocab/self-discipline/01.webp",
       "analysis": {
-        "sense": "The practice of deliberately giving something up, especially alcohol or sex, for health, religious, or personal reasons.",
-        "definition": "Voluntarily avoiding something pleasurable or harmful — most often alcohol, drugs, or sex — as a matter of discipline or principle.",
-        "examples": [
-          "After years of heavy drinking, he chose total abstinence.",
-          "The program teaches abstinence from alcohol during recovery."
-        ],
-        "forms": [
-          "abstinences"
-        ],
-        "wordFamily": [
-          {
-            "word": "abstain",
-            "pos": "verb",
-            "chinese": "戒绝；弃权"
-          },
-          {
-            "word": "abstinent",
-            "pos": "adjective",
-            "chinese": "节制的；戒绝的"
-          }
-        ],
-        "synonyms": [
-          "self-denial",
-          "temperance",
-          "sobriety"
-        ],
-        "antonyms": [
-          "indulgence",
-          "excess",
-          "addiction"
-        ],
-        "confusables": [
-          "abstinence",
-          "absence"
-        ],
-        "history": "源自拉丁语 abstinentia（克制、戒绝），由 abs-（离开）加 tenere（持有）构成，字面是『把手拿开、不去碰』；中世纪起多用于宗教斋戒，后扩展到戒酒、戒毒等现代语境。",
-        "mnemonic": "abstinence 里藏着 abs（远离）：把手从酒杯上拿开、离它远远的，就是戒绝。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Abstinence' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气偏正式，常见于健康、戒酒戒毒和宗教语境；日常口语里美国人更常说 I quit drinking 或 I'm sober。"
-        },
+        "translation": "戒绝；节制",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国戒酒互助（如 AA）语境里 abstinence 是标准说法。",
+          "explanation": "Yes — abstinence is the standard American word for deliberately refraining from alcohol, drugs, sex or certain foods, though it sounds formal or clinical in casual talk.",
           "evidence": [
-            "美国戒酒项目里常说 total abstinence from alcohol",
-            "性教育讨论中的 abstinence-only 是美国常见政策术语"
+            "Common in US health, recovery and religious contexts: alcohol abstinence, abstinence from drugs, abstinence during Lent.",
+            "In American public debate it is strongly tied to sex education, as in abstinence-only programs.",
+            "In everyday speech Americans more often say quit drinking, give up sugar or go sober; abstinence is the formal noun for it."
           ]
         },
+        "terms": [
+          {
+            "term": "abstinence",
+            "chinese": "戒绝；禁欲；节制",
+            "ipa": "/ˈæbstənəns/",
+            "originalMeaning": "The practice of deliberately not doing or consuming something you could enjoy, especially alcohol, drugs or sex, for health, moral or religious reasons. Formal; usually followed by from.",
+            "synonyms": [
+              "self-denial",
+              "refraining",
+              "sobriety",
+              "forbearance",
+              "teetotalism"
+            ],
+            "antonyms": [
+              "indulgence",
+              "overindulgence",
+              "excess"
+            ],
+            "examples": [
+              "After his diagnosis, his doctor recommended total abstinence from alcohol.",
+              "She treats February as a month of abstinence from online shopping."
+            ],
+            "historicalEvolution": "From Latin abstinentia, from abstinere 'to hold back,' built from abs- 'away' and tenere 'to hold.' It entered English through Old French in the 14th century, first for religious fasting and self-denial, and later widened to alcohol, drugs and sex."
+          },
+          {
+            "term": "total abstinence",
+            "chinese": "完全戒绝",
+            "ipa": "/ˈtoʊtəl ˈæbstənəns/",
+            "originalMeaning": "Complete avoidance of something, with no exceptions, most often alcohol; contrasts with cutting down or drinking in moderation.",
+            "synonyms": [
+              "complete abstention",
+              "going cold turkey",
+              "sobriety"
+            ],
+            "antonyms": [
+              "moderation",
+              "occasional use"
+            ],
+            "examples": [
+              "For some people with a drinking problem, total abstinence works better than trying to cut back.",
+              "The program requires total abstinence from all drugs, including marijuana."
+            ],
+            "historicalEvolution": "The phrase was a slogan of the 19th-century temperance movement in Britain and the United States, whose 'total abstinence' pledges went further than earlier calls for moderate drinking. It survives today in addiction treatment and medical advice."
+          },
+          {
+            "term": "abstinence-only",
+            "chinese": "只倡导婚前禁欲的",
+            "ipa": "/ˈæbstənəns ˈoʊnli/",
+            "originalMeaning": "Describing sex education that teaches avoiding sex until marriage as the only acceptable choice, without covering contraception. A term mainly from American politics and schooling.",
+            "synonyms": [
+              "abstinence-until-marriage",
+              "abstinence-based"
+            ],
+            "antonyms": [
+              "comprehensive sex education"
+            ],
+            "examples": [
+              "The state dropped its abstinence-only curriculum after years of debate.",
+              "Researchers compared teen pregnancy rates in districts with abstinence-only and comprehensive programs."
+            ],
+            "historicalEvolution": "The label spread in the United States in the 1980s and 1990s, when federal funding began to support programs teaching abstinence until marriage. It remains a politically charged term in American debates about schools and public health."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæb stə nəns",
-          "fastIpa": "ˈæbstənəns",
-          "notes": "重音在第一音节；中间的 ti 读 /tə/ 弱化，别读成『提』。"
+          "slowIpa": "/ˈæb.stə.nəns/",
+          "fastIpa": "/ˈæbstənəns/",
+          "carefulSpeakerGuide": "AB-stuh-nunce: three syllables, stress on the first. The first vowel is the open æ of cat, not the a of father. The second and third vowels are both weak schwas, and the word ends in -nce, an n followed by a clear s, not a full vowel.",
+          "fastSpeechFeatures": [
+            "The middle syllable -sti- reduces to a quick schwa: AB-stuh-nunce, not ab-STI-nence.",
+            "Final -nce is n plus s with no vowel after it; do not add an extra syllable like nen-si."
+          ],
+          "intonationAndChunking": "In 'total ABSTINENCE' or 'abstinence from ALCOHOL,' the main stress falls on AB- of abstinence or on the following noun that carries new information; abstinence-ONLY puts a strong secondary stress on only.",
+          "keyDifference": "Keep the stress on the first syllable and reduce the next two: AB-stuh-nunce, not ab-STEE-nance."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『禁欲』，过窄：abstinence 的核心义是主动戒绝（尤指酒），禁欲只是其中一种，本卡已订正为『戒绝；节制』。投票语境里 abstain 还可表示『弃权』。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "abstinence",
+              "explanation": "Normally uncountable: no plural and no a/an (say total abstinence, not an abstinence). The usual preposition is from: abstinence from alcohol. Word family: abstain from (verb), abstinent (adjective), abstention (formal noun, also for not voting)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in his thirties at a lively restaurant table with friends, smiling as he holds up a palm to decline a bottle of wine a friend offers and keeps a glass of sparkling water, medium shot, warm evening light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈæbstənəns/"
       }
     },
     {
       "id": "02",
       "word": "discipline",
       "chinese": "纪律；自律",
-      "ipa": "ˈdɪsəplɪn",
+      "ipa": "/ˈdɪsəplɪn/",
       "image": "vocab/self-discipline/02.webp",
       "analysis": {
-        "sense": "Training yourself to follow rules and control your behavior; also, the ability to keep doing that consistently — self-control in action.",
-        "definition": "The practice of controlling your own behavior and sticking to a plan or rules, even when it's hard; also an academic field or area of study.",
-        "examples": [
-          "Waking up at five every morning takes real discipline.",
-          "Discipline in the kitchen keeps the whole restaurant running smoothly."
-        ],
-        "forms": [
-          "disciplines",
-          "disciplined",
-          "disciplining"
-        ],
-        "wordFamily": [
-          {
-            "word": "discipline",
-            "pos": "verb",
-            "chinese": "管教；惩戒"
-          },
-          {
-            "word": "disciplined",
-            "pos": "adjective",
-            "chinese": "自律的；训练有素的"
-          },
-          {
-            "word": "disciplinary",
-            "pos": "adjective",
-            "chinese": "纪律的；惩戒的"
-          }
-        ],
-        "synonyms": [
-          "self-control",
-          "willpower",
-          "order"
-        ],
-        "antonyms": [
-          "chaos",
-          "indulgence",
-          "laziness"
-        ],
-        "confusables": [
-          "discipline",
-          "disciple"
-        ],
-        "history": "源自拉丁语 disciplina（教导、训练），与 discipulus（学生、门徒）同源；本义是『门徒接受的训练』，后引申为军纪、管教，再到现代人最看重的 self-discipline（自律）。",
-        "mnemonic": "discipline 和 disciple（门徒）是亲戚：自律就是把自己当门徒一样天天训练。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Discipline' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用；本帖主题『自律』对应的固定说法是 self-discipline，单说 discipline 更多指纪律/管教。"
-        },
+        "translation": "自律；纪律",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国职场和健身文化里 self-discipline 是高频关键词。",
+          "explanation": "Yes — discipline is the everyday American word for the ability to make yourself stick to a plan, and also for rules and order imposed by others.",
           "evidence": [
-            "美国人谈习惯养成时常说 It takes discipline, not motivation",
-            "军队与学校语境的 discipline problems"
+            "Common in US talk about fitness, studying and money: It takes discipline to get up at five and run.",
+            "Also used for punishment and order in schools, workplaces and the military, as in school discipline or disciplinary action.",
+            "As a noun meaning self-control it is often modified: financial discipline, mental discipline, self-discipline."
           ]
         },
+        "terms": [
+          {
+            "term": "discipline",
+            "chinese": "自律；纪律",
+            "ipa": "/ˈdɪsəplɪn/",
+            "originalMeaning": "The ability to control your own behavior and keep following a plan or rules, even when you would rather not; also order kept by rules and punishment. Separately, an academic field.",
+            "synonyms": [
+              "self-control",
+              "self-discipline",
+              "willpower",
+              "rigor"
+            ],
+            "antonyms": [
+              "indiscipline",
+              "laziness",
+              "self-indulgence"
+            ],
+            "examples": [
+              "Saving for a down payment takes real discipline when your friends are always going out.",
+              "The new coach brought more discipline to a team that used to show up late to practice."
+            ],
+            "historicalEvolution": "From Latin disciplina 'instruction, training,' related to discipulus 'pupil,' the source of disciple. It came into English through Old French around the 13th century, first for teaching and penance, and later for orderly conduct produced by training and for the self-control that sustains it."
+          },
+          {
+            "term": "self-discipline",
+            "chinese": "自律；自我约束",
+            "ipa": "/ˌsɛlfˈdɪsəplɪn/",
+            "originalMeaning": "The ability to make yourself do what you should, or avoid what you should not, without anyone else enforcing it.",
+            "synonyms": [
+              "self-control",
+              "willpower",
+              "self-restraint"
+            ],
+            "antonyms": [
+              "self-indulgence",
+              "impulsiveness"
+            ],
+            "examples": [
+              "Working from home takes a lot of self-discipline, especially with the TV in the next room.",
+              "She credits her self-discipline to years of early-morning swim practice."
+            ],
+            "historicalEvolution": "A compound of self- and discipline recorded from the 18th century, when self- compounds for inner moral qualities multiplied. It became a staple of 20th-century American self-help and productivity writing."
+          },
+          {
+            "term": "instill discipline",
+            "chinese": "培养纪律性；灌输纪律",
+            "ipa": "/ɪnˈstɪl ˈdɪsəplɪn/",
+            "originalMeaning": "To gradually build the habit of discipline in someone, usually a child, student, player or recruit, through steady training and rules.",
+            "synonyms": [
+              "teach discipline",
+              "build discipline",
+              "cultivate discipline"
+            ],
+            "antonyms": [
+              "spoil",
+              "indulge"
+            ],
+            "examples": [
+              "Many parents sign their kids up for martial arts to instill discipline.",
+              "Boot camp is designed to instill discipline from the very first morning."
+            ],
+            "historicalEvolution": "Instill comes from Latin instillare 'to put in drop by drop,' so the phrase pictures discipline being added a little at a time. The American spelling is instill; British English usually writes instil."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɪ sə plɪn",
-          "fastIpa": "ˈdɪsəplɪn",
-          "notes": "三音节，重音在第一音节；中间 ci 读 /sə/，别读成『赛』。"
+          "slowIpa": "/ˈdɪ.sə.plɪn/",
+          "fastIpa": "/ˈdɪsəplɪn/",
+          "carefulSpeakerGuide": "DIS-uh-plin: three syllables, stress on the first. The sc is just one s sound; there is no k. The middle vowel is a quick schwa, and the last syllable is plin with a short i, not pline or pling.",
+          "fastSpeechFeatures": [
+            "The letters sc are pronounced as a single s: DIS-uh-plin, never dis-kuh-plin.",
+            "The final n must be a clean alveolar n, not ng."
+          ],
+          "intonationAndChunking": "In 'It takes DISCIPLINE' or 'self-DISCIPLINE,' the stress falls on DIS-; in the adjective disciplinary it shifts in many American speakers' mouths to DIS-uh-pluh-nair-ee.",
+          "keyDifference": "Say a single s and reduce the middle: DIS-uh-plin, not di-SKI-pline."
         },
-        "usageNotes": "本帖主题词：谈个人自律时优先用 self-discipline；discipline 单用还可指『学科』（an academic discipline）和『惩戒』，靠语境区分。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable); also a transitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "discipline",
+              "explanation": "In the self-control sense it is uncountable: It takes discipline, not It takes a discipline. As 'academic field' it is countable: scientific disciplines. Common verbs: have, show, lack, maintain discipline. Word family: disciplined (adjective), disciplinary (adjective), self-disciplined."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "discipline",
+              "explanation": "As a verb (disciplined, disciplining) it usually means to punish or formally reprimand: The officer was disciplined for misconduct. Discipline yourself to do something means to train yourself to do it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman lacing her running shoes on a dark front porch before sunrise, a phone alarm glowing beside her and a quiet suburban street behind, medium shot, cool blue predawn light with a warm porch lamp; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈdɪsəplɪn/"
       }
     },
     {
       "id": "03",
       "word": "restraint",
       "chinese": "克制",
-      "ipa": "rɪˈstreɪnt",
+      "ipa": "/rəˈstreɪnt/",
       "image": "vocab/self-discipline/03.webp",
       "analysis": {
-        "sense": "Calm, controlled behavior; the ability to hold yourself back from saying or doing what you feel like doing.",
-        "definition": "Self-control in speech and action; also, a device or rule that limits movement or freedom, such as a seat belt in a car.",
-        "examples": [
-          "She showed great restraint and didn't respond to the rude comment.",
-          "He exercised restraint and only ate one slice of cake."
-        ],
-        "forms": [
-          "restraints"
-        ],
-        "wordFamily": [
-          {
-            "word": "restrain",
-            "pos": "verb",
-            "chinese": "克制；制止"
-          },
-          {
-            "word": "restrained",
-            "pos": "adjective",
-            "chinese": "克制的；有节制的"
-          }
-        ],
-        "synonyms": [
-          "self-control",
-          "moderation",
-          "reserve"
-        ],
-        "antonyms": [
-          "indulgence",
-          "excess",
-          "outburst"
-        ],
-        "confusables": [
-          "restraint",
-          "constraint"
-        ],
-        "history": "源自拉丁语 restringere（拉紧、束缚），由 re- 加 stringere（系紧）构成；字面是『把自己拉住』——克制就是在冲动出口前先把缰绳收紧。",
-        "mnemonic": "restraint 里有 strain（拉紧）的影子：像拉紧缰绳一样拉住自己，就是克制。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Restraint' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，语气略显成熟稳重；日常夸人冷静时 show restraint 是很地道的说法。"
-        },
+        "translation": "克制；自制",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国法律与汽车语境里 restraint 还指约束装置（如 child restraint 儿童安全座椅）。",
+          "explanation": "Yes — restraint is the usual educated American word for holding back from saying or doing what you feel like, especially when angry or tempted.",
           "evidence": [
-            "美国人常说 show restraint / exercise restraint",
-            "汽车安全语境的 child restraint system"
+            "Frequent in US news and politics: Officials urged restraint on both sides; the police showed restraint.",
+            "Everyday collocations include show restraint, exercise restraint and with restraint.",
+            "Also has a concrete sense in American usage: car-seat restraints, physical restraints in hospitals and jails."
           ]
         },
+        "terms": [
+          {
+            "term": "restraint",
+            "chinese": "克制；自制",
+            "ipa": "/rɪˈstreɪnt/",
+            "originalMeaning": "Calm control over your words, actions or feelings, so that you do not act on an urge such as anger, spending or overreacting. Slightly formal; also used for physical devices that hold someone in place.",
+            "synonyms": [
+              "self-control",
+              "self-restraint",
+              "composure",
+              "moderation"
+            ],
+            "antonyms": [
+              "impulsiveness",
+              "excess",
+              "abandon"
+            ],
+            "examples": [
+              "It took a lot of restraint not to reply to his rude email right away.",
+              "The designer used color with restraint, so the one red chair really stood out."
+            ],
+            "historicalEvolution": "From Old French restreinte, from restreindre 'to hold back,' going back to Latin restringere 'to bind back tightly.' In late Middle English it meant physical confinement; the sense of controlling one's own feelings and behavior developed from the 16th century on."
+          },
+          {
+            "term": "show restraint",
+            "chinese": "保持克制",
+            "ipa": "/ʃoʊ rɪˈstreɪnt/",
+            "originalMeaning": "To deliberately hold back from a strong reaction, such as anger, force or overspending, when you could easily give in to it.",
+            "synonyms": [
+              "exercise restraint",
+              "hold back",
+              "keep your cool"
+            ],
+            "antonyms": [
+              "lash out",
+              "overreact",
+              "go overboard"
+            ],
+            "examples": [
+              "The referee showed restraint and gave a warning instead of a red card.",
+              "I showed restraint at the bakery and bought only one croissant."
+            ],
+            "historicalEvolution": "A natural verb-noun pairing; show and exercise restraint became especially common in 20th-century diplomatic and news language, where governments and police are urged to show restraint."
+          },
+          {
+            "term": "self-restraint",
+            "chinese": "自我克制",
+            "ipa": "/ˌsɛlf rɪˈstreɪnt/",
+            "originalMeaning": "Control that you impose on yourself, holding back from what you want to do without anyone forcing you.",
+            "synonyms": [
+              "self-control",
+              "self-discipline",
+              "willpower"
+            ],
+            "antonyms": [
+              "self-indulgence",
+              "impulsiveness"
+            ],
+            "examples": [
+              "With a box of donuts in the break room, self-restraint is hard to come by.",
+              "The senator praised her colleagues' self-restraint during a tense hearing."
+            ],
+            "historicalEvolution": "Formed from self- and restraint and recorded from the 18th century. It overlaps heavily with self-control, but stresses holding back rather than pushing yourself forward."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈstreɪnt",
-          "fastIpa": "rɪˈstreɪnt",
-          "notes": "重音在第二音节；straint 读 /streɪnt/，一个音节收尾干净。"
+          "slowIpa": "/rɪ.ˈstreɪnt/",
+          "fastIpa": "/rəˈstreɪnt/",
+          "carefulSpeakerGuide": "ruh-STRAINT: two syllables, stress on the second. The cluster str has no vowel between s, t and r. The vowel is the long ay of rain. End with n and a light t; do not drop the t or add a vowel after it.",
+          "fastSpeechFeatures": [
+            "The first syllable re- reduces to a quick rɪ or rə.",
+            "Final -nt often has a short unreleased t, especially before another consonant: show restraint now."
+          ],
+          "intonationAndChunking": "In 'show re-STRAINT' and 'exercise re-STRAINT,' the main stress lands on STRAINT, with the verb lighter.",
+          "keyDifference": "Keep s-t-r as one tight cluster with no vowel inserted: ruh-STRAINT, not ruh-suh-TRAIN."
         },
-        "usageNotes": "海报 IPA 把首音节误标为 [rɪ] 的变体且重音含混，本卡按标准美式 rɪˈstreɪnt 收录。show/exercise restraint 是最常用搭配。"
+        "grammar": {
+          "structure": "Noun (uncountable for self-control; countable for a device or rule)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "restraint",
+              "explanation": "In the self-control sense it is uncountable: show restraint, with great restraint. Countable uses mean a device or rule: seat restraints, restraints on trade. Related verb: restrain (restrain yourself from doing something); adjective: restrained (a restrained response)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in an office, jaw tight, slowly lowering his phone with a deep breath instead of typing a reply, a coworker watching from across the desk, medium close-up, soft window light; no text, letters, captions or logos, no readable screen, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/rəˈstreɪnt/"
       }
     },
     {
       "id": "04",
       "word": "frugality",
       "chinese": "节俭",
-      "ipa": "fruˈɡæləti",
+      "ipa": "/fruˈɡæləɾi/",
       "image": "vocab/self-discipline/04.webp",
       "analysis": {
-        "sense": "The habit of spending money carefully and avoiding waste; being economical with money and resources.",
-        "definition": "Careful, economical use of money and resources — spending on what matters and cutting what doesn't, without being cheap or stingy.",
-        "examples": [
-          "Their frugality in their thirties let them retire early.",
-          "Frugality doesn't mean never enjoying life — it means not wasting money."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "frugal",
-            "pos": "adjective",
-            "chinese": "节俭的"
-          },
-          {
-            "word": "frugally",
-            "pos": "adverb",
-            "chinese": "节俭地"
-          }
-        ],
-        "synonyms": [
-          "thrift",
-          "economy",
-          "prudence"
-        ],
-        "antonyms": [
-          "extravagance",
-          "wastefulness",
-          "spending spree"
-        ],
-        "confusables": [
-          "frugality",
-          "fragility"
-        ],
-        "history": "源自拉丁语 frugalis（节俭的、值得的），来自 frux/frugis（果实、收成）；本义与『好好使用收成』有关——节俭的本质是珍惜产出、不糟蹋东西。",
-        "mnemonic": "frugal 和 fruit 同一片田：珍惜每一颗果实、不浪费收成，就是 frugality。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Frugality' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气正面、中性，是理财写作里的常用词；口语里美国人更常直接用形容词 frugal 或 thrifty。"
-        },
+        "translation": "节俭；俭朴",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国个人理财（FIRE 运动）写作里 frugality 是核心词。",
+          "explanation": "Yes — frugality is standard American English for careful, economical spending, though in conversation Americans more often use the adjective frugal.",
           "evidence": [
-            "美国理财博主常写 frugality tips",
-            "形容词 frugal 在日常口语里更常见"
+            "Common in US personal-finance writing and blogs about budgeting and early retirement.",
+            "Conversation favors the adjective: She's really frugal; live frugally.",
+            "Positive or neutral in tone, unlike cheap or stingy, which criticize someone for not spending."
           ]
         },
+        "terms": [
+          {
+            "term": "frugality",
+            "chinese": "节俭；俭朴",
+            "ipa": "/fruˈɡæləti/",
+            "originalMeaning": "The habit of using money and resources carefully and avoiding waste, spending on what matters rather than on luxuries. Approving in tone; slightly formal.",
+            "synonyms": [
+              "thrift",
+              "thriftiness",
+              "economy",
+              "prudence"
+            ],
+            "antonyms": [
+              "extravagance",
+              "wastefulness",
+              "lavishness"
+            ],
+            "examples": [
+              "His frugality paid off when he bought his first house in cash at thirty-five.",
+              "They brag about their frugality: secondhand furniture, home cooking and no car payment."
+            ],
+            "historicalEvolution": "From Latin frugalitas, from frugalis 'thrifty,' from frugi 'useful, worthy,' related to frux 'fruit, produce.' It entered English in the 16th century and kept its approving sense of wise economy."
+          },
+          {
+            "term": "live frugally",
+            "chinese": "节俭度日",
+            "ipa": "/lɪv ˈfruɡəli/",
+            "originalMeaning": "To keep your everyday spending low on purpose, buying only what you need and avoiding waste.",
+            "synonyms": [
+              "live on a budget",
+              "live within your means",
+              "pinch pennies"
+            ],
+            "antonyms": [
+              "live large",
+              "splurge",
+              "live beyond your means"
+            ],
+            "examples": [
+              "They lived frugally for five years so one of them could go back to school.",
+              "Living frugally in a big city usually means roommates and a lot of rice and beans."
+            ],
+            "historicalEvolution": "Frugally is the adverb of frugal, recorded from the late 16th century. The phrase live frugally is a fixture of modern American personal-finance writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fru ˈɡæ lə ti",
-          "fastIpa": "fruˈɡæləti",
-          "notes": "重音在第二音节；ga 读 /ɡæ/，嘴巴张开，别读成『哥』。"
+          "slowIpa": "/fru.ˈɡæ.lə.ti/",
+          "fastIpa": "/fruˈɡæləɾi/",
+          "carefulSpeakerGuide": "froo-GAL-uh-tee: four syllables, stress on the second. The stressed vowel is the æ of cat. Start with a true f plus r, no vowel between them. In the adjective frugal the stress moves to the first syllable: FROO-gul.",
+          "fastSpeechFeatures": [
+            "The t in -ty is flapped in American speech, sounding like a quick d: froo-GAL-uh-dee.",
+            "The l before the schwa is a clear, light l; keep the tongue tip up."
+          ],
+          "intonationAndChunking": "fru-GAL-i-ty carries its main stress on GAL; in 'live FRUGALLY,' the stress shifts to FRU- of the adverb.",
+          "keyDifference": "Remember the stress shift: fru-GAL-i-ty but FRU-gal and FRU-gal-ly."
         },
-        "usageNotes": "frugality 是褒义（会过日子），别和 stingy（抠门，贬义）混用；夸人节俭用 frugal/thrifty，批评人小气才用 cheap/stingy。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "frugality",
+              "explanation": "Uncountable: no plural, no a/an. Word family: frugal (adjective), frugally (adverb). In speech, He's frugal is more common than He practices frugality."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young couple at a small kitchen table sorting grocery coupons and a handwritten budget beside jars of home-cooked lentils and rice, medium shot, natural afternoon window light; no readable text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/fruˈɡæləɾi/"
       }
     },
     {
       "id": "05",
       "word": "fortitude",
       "chinese": "坚韧不拔",
-      "ipa": "ˈfɔrtəˌtud",
+      "ipa": "/ˈfɔrɾəˌtud/",
       "image": "vocab/self-discipline/05.webp",
       "analysis": {
-        "sense": "Mental and emotional strength that lets you face pain, danger, or difficulty with courage and patience.",
-        "definition": "Courage and endurance in hardship; the quiet strength to keep going through pain, illness, or long difficulties without giving up.",
-        "examples": [
-          "She faced the long treatment with remarkable fortitude.",
-          "It took fortitude to rebuild his life after losing everything."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "fortify",
-            "pos": "verb",
-            "chinese": "加强；设防"
-          }
-        ],
-        "synonyms": [
-          "courage",
-          "resilience",
-          "grit"
-        ],
-        "antonyms": [
-          "cowardice",
-          "weakness",
-          "giving up"
-        ],
-        "confusables": [
-          "fortitude",
-          "attitude"
-        ],
-        "history": "源自拉丁语 fortitudo（力量、勇敢），来自 fortis（强壮的）；与 fort（堡垒）、fortify（设防）同根——内心的 fortitude 就是建在心里的堡垒。",
-        "mnemonic": "fortitude 里有 fort（堡垒）：心里有一座堡垒的人，困难再大也打不垮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Fortitude' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式、书面色彩强，多见于演讲、悼词和评论；日常口语里美国人更爱用 grit 或 toughness。"
-        },
+        "translation": "坚韧不拔；刚毅",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 是英式读法（无 r 音、带 /tj/），本卡按美式 ˈfɔrtəˌtud 收录（带 r 音）。",
+          "explanation": "Yes — fortitude is understood by educated Americans and used in serious writing, speeches and religious contexts, but it is formal; everyday speech prefers grit, toughness or strength.",
           "evidence": [
-            "美国演讲中常见的 moral fortitude",
-            "美式读法中 forti- 带明显的 r 音"
+            "Typical of eulogies, sermons, news profiles and commencement speeches rather than casual conversation.",
+            "Grit and resilience are the more current American words in self-help and education writing.",
+            "The jocular American phrase intestinal fortitude means guts or nerve."
           ]
         },
+        "terms": [
+          {
+            "term": "fortitude",
+            "chinese": "坚韧不拔；刚毅",
+            "ipa": "/ˈfɔrtəˌtud/",
+            "originalMeaning": "Courage and inner strength in bearing pain, danger or long hardship calmly, without complaining or giving up. Formal and admiring.",
+            "synonyms": [
+              "grit",
+              "resilience",
+              "courage",
+              "endurance",
+              "backbone"
+            ],
+            "antonyms": [
+              "cowardice",
+              "faintheartedness",
+              "weakness"
+            ],
+            "examples": [
+              "She faced two years of chemotherapy with remarkable fortitude.",
+              "Running a small business through the pandemic took a lot of fortitude."
+            ],
+            "historicalEvolution": "From Latin fortitudo 'strength, courage,' from fortis 'strong.' It entered English in the 15th century and has long named one of the four cardinal virtues, alongside prudence, justice and temperance."
+          },
+          {
+            "term": "intestinal fortitude",
+            "chinese": "胆量；勇气",
+            "ipa": "/ɪnˈtɛstənəl ˈfɔrtəˌtud/",
+            "originalMeaning": "A humorous, mock-formal American expression for courage or nerve; literally 'strength of the intestines,' a polite way of saying guts.",
+            "synonyms": [
+              "guts",
+              "nerve",
+              "backbone",
+              "spine"
+            ],
+            "antonyms": [
+              "cowardice",
+              "spinelessness"
+            ],
+            "examples": [
+              "Nobody on the committee had the intestinal fortitude to vote against the boss.",
+              "It takes intestinal fortitude to try the ghost-pepper wings."
+            ],
+            "historicalEvolution": "An American euphemism for guts, recorded from the early 20th century and popular in sports and political commentary. Its humor comes from dressing up a blunt slang word in Latinate vocabulary."
+          },
+          {
+            "term": "moral fortitude",
+            "chinese": "道德勇气；道义上的坚定",
+            "ipa": "/ˈmɔrəl ˈfɔrtəˌtud/",
+            "originalMeaning": "The strength to do what you believe is right even when it is costly, unpopular or frightening.",
+            "synonyms": [
+              "moral courage",
+              "integrity",
+              "conviction"
+            ],
+            "antonyms": [
+              "moral cowardice",
+              "spinelessness"
+            ],
+            "examples": [
+              "Blowing the whistle on her own company took enormous moral fortitude.",
+              "The biography praises his moral fortitude during the civil rights movement."
+            ],
+            "historicalEvolution": "A combination going back to the classical and Christian idea of fortitude as a virtue of the soul rather than the body. It remains common in formal American writing about leaders and conscience."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɔr tə ˌtud",
-          "fastIpa": "ˈfɔrtəˌtud",
-          "notes": "重音在第一音节；美式读法带 r 音 /fɔr/，tude 读 /tud/ 不要学英式读成 /tjuːd/。"
+          "slowIpa": "/ˈfɔr.tə.ˌtud/",
+          "fastIpa": "/ˈfɔrɾəˌtud/",
+          "carefulSpeakerGuide": "FOR-tuh-tood: three syllables, main stress on the first, light secondary stress on the last. Pronounce the r after o. Americans say -tood with the oo of food, not the British -tyood.",
+          "fastSpeechFeatures": [
+            "The t after r in for-ti- is often flapped: FOR-duh-tood.",
+            "The final d is short and often unreleased before a pause."
+          ],
+          "intonationAndChunking": "In 'with remarkable FORTITUDE' or 'intestinal FORTITUDE,' the phrase stress lands on FOR-.",
+          "keyDifference": "Use American -tood, not -tyood, and keep the stress on FOR-."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式（ˈfɔːtɪtjuːd），已按美式重标。fortitude 强调『长期扛住』的坚韧，不同于一瞬间的 bravery。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "fortitude",
+              "explanation": "Uncountable: no plural, no a/an. Typical patterns: with fortitude, show fortitude, the fortitude to do something. There is no common verb or adjective in the same family."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a middle-aged woman with a headscarf after chemotherapy, walking steadily on a hospital physical-therapy track with a calm determined expression while a nurse walks beside her, medium shot, bright natural light from tall windows; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfɔrɾəˌtud/"
       }
     },
     {
       "id": "06",
       "word": "endurance",
       "chinese": "耐力",
-      "ipa": "ɪnˈdʊrəns",
+      "ipa": "/ɪnˈdʊrəns/",
       "image": "vocab/self-discipline/06.webp",
       "analysis": {
-        "sense": "The ability to keep going through something difficult, painful, or tiring for a long time without giving up.",
-        "definition": "Physical or mental stamina — the capacity to sustain effort or hardship over a long period; in sports, the foundation of long-distance performance.",
-        "examples": [
-          "Marathon training builds both endurance and patience.",
-          "The job requires a lot of emotional endurance."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "endure",
-            "pos": "verb",
-            "chinese": "忍耐；持续"
-          },
-          {
-            "word": "enduring",
-            "pos": "adjective",
-            "chinese": "持久的"
-          }
-        ],
-        "synonyms": [
-          "stamina",
-          "persistence",
-          "resilience"
-        ],
-        "antonyms": [
-          "exhaustion",
-          "weakness",
-          "fragility"
-        ],
-        "confusables": [
-          "endurance",
-          "insurance"
-        ],
-        "history": "源自拉丁语 indurare（使变硬、使坚忍），由 in- 加 durus（硬的）构成，与 durable（耐用的）同根；变『硬』了，才能扛得久——耐力的词源本身就是答案。",
-        "mnemonic": "endurance 和 durable 同根（dur- 是『硬、持久』）：身体变『耐造』了，才有耐力。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Endurance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，体育语境里是标准词（endurance training / endurance athlete）。"
-        },
+        "translation": "耐力；忍耐力",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 用了英式连读 /dj/，美式读法为 /dʊr/，本卡已重标。",
+          "explanation": "Yes — endurance is the standard American word for the ability to keep going through long physical or mental strain, especially common in sports and fitness.",
           "evidence": [
-            "美国体育语境的 endurance athlete",
-            "美式发音 en-DUR-ance，带 r 音"
+            "American sports and fitness vocabulary is full of it: endurance athlete, endurance training, endurance race.",
+            "Stamina is the close everyday synonym; endurance sounds slightly more technical or formal.",
+            "Also used for long ordeals: a test of endurance, beyond endurance."
           ]
         },
+        "terms": [
+          {
+            "term": "endurance",
+            "chinese": "耐力；忍耐力",
+            "ipa": "/ɪnˈdʊrəns/",
+            "originalMeaning": "The ability to keep up a physical or mental effort, or to bear pain or hardship, for a long time without stopping or giving up.",
+            "synonyms": [
+              "stamina",
+              "staying power",
+              "perseverance",
+              "fortitude"
+            ],
+            "antonyms": [
+              "weakness",
+              "fatigue"
+            ],
+            "examples": [
+              "Swimming builds endurance without pounding your knees.",
+              "Sitting through a five-hour board meeting is its own kind of endurance."
+            ],
+            "historicalEvolution": "From endure, via Old French endurer from Latin indurare 'to make hard,' from durus 'hard.' Endurance appears in the late 15th century, first meaning hardship that is suffered, then the capacity to bear it."
+          },
+          {
+            "term": "endurance training",
+            "chinese": "耐力训练",
+            "ipa": "/ɪnˈdʊrəns ˈtreɪnɪŋ/",
+            "originalMeaning": "Exercise designed to build the body's ability to sustain effort over a long time, such as distance running, cycling or swimming.",
+            "synonyms": [
+              "cardio training",
+              "aerobic training",
+              "distance training"
+            ],
+            "antonyms": [
+              "strength training",
+              "sprint training"
+            ],
+            "examples": [
+              "Her marathon plan mixes endurance training with two days of weights.",
+              "Endurance training lowers your resting heart rate over time."
+            ],
+            "historicalEvolution": "A 20th-century term from exercise science and coaching, popularized in the United States with the jogging and triathlon booms of the 1970s and 1980s."
+          },
+          {
+            "term": "test of endurance",
+            "chinese": "耐力的考验",
+            "ipa": "/tɛst əv ɪnˈdʊrəns/",
+            "originalMeaning": "An experience so long or hard that getting through it shows how much strain someone can take; often used humorously for tedious events.",
+            "synonyms": [
+              "ordeal",
+              "marathon",
+              "trial"
+            ],
+            "antonyms": [
+              "breeze",
+              "cakewalk"
+            ],
+            "examples": [
+              "The cross-country drive with three kids turned into a real test of endurance.",
+              "The final round of the spelling bee became a test of endurance for the judges."
+            ],
+            "historicalEvolution": "A long-established combination of test and endurance; it is used literally of races and expeditions and, by extension, of any long, wearing experience."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈdʊr əns",
-          "fastIpa": "ɪnˈdʊrəns",
-          "notes": "重音在第二音节；美式读 /dʊr/ 带 r 音，别按英式读成 /djʊə/。"
+          "slowIpa": "/ɪn.ˈdʊr.əns/",
+          "fastIpa": "/ɪnˈdʊrəns/",
+          "carefulSpeakerGuide": "in-DUR-unce: three syllables, stress on the second. The stressed vowel is the short ʊ of book followed by r, not the yoo of British endyoorance. The last syllable is a weak schwa plus n and s.",
+          "fastSpeechFeatures": [
+            "Some Americans also say en-DUR-ance with ɛ; both are standard.",
+            "The r colors the stressed vowel strongly: DUR sounds close to the word door said quickly."
+          ],
+          "intonationAndChunking": "In 'en-DUR-ance training,' the compound stress stays on DUR; in 'a test of en-DUR-ance,' DUR carries the phrase's main stress.",
+          "keyDifference": "Use American -dur- with no y sound, and stress the second syllable, not the first."
         },
-        "usageNotes": "⚠️ 海报 IPA [ɪnˈdjʊərəns] 是英式读法，已按美式 ɪnˈdʊrəns 重标。endurance 偏体力/持续力，patience 偏心理耐心，别混用。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "endurance",
+              "explanation": "Uncountable: build endurance, not build an endurance. It often modifies other nouns: endurance athlete, endurance event. Word family: endure (verb), enduring (adjective, lasting), endurable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a sweat-soaked cyclist climbing a long mountain road alone, legs pumping and face set in concentration, switchbacks winding below, wide shot from the roadside, golden late-afternoon light; no text, letters, numbers, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪnˈdʊrəns/"
       }
     },
     {
       "id": "07",
       "word": "moderation",
       "chinese": "适度",
-      "ipa": "ˌmɑdəˈreɪʃən",
+      "ipa": "/ˌmɑɾəˈreɪʃən/",
       "image": "vocab/self-discipline/07.webp",
       "analysis": {
-        "sense": "Avoiding extremes; keeping amounts, behavior, or opinions within reasonable, healthy limits.",
-        "definition": "The practice of not doing anything to excess — eating, drinking, working, or speaking in balanced amounts; often in the phrase 'in moderation.'",
-        "examples": [
-          "You can still enjoy dessert — just eat it in moderation.",
-          "Moderation is key when it comes to caffeine."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "moderate",
-            "pos": "adjective",
-            "chinese": "适度的；温和的"
-          },
-          {
-            "word": "moderate",
-            "pos": "verb",
-            "chinese": "缓和；主持（讨论）"
-          },
-          {
-            "word": "moderator",
-            "pos": "noun",
-            "chinese": "主持人；版主"
-          }
-        ],
-        "synonyms": [
-          "balance",
-          "restraint",
-          "temperance"
-        ],
-        "antonyms": [
-          "excess",
-          "extremes",
-          "overindulgence"
-        ],
-        "confusables": [
-          "moderation",
-          "meditation"
-        ],
-        "history": "源自拉丁语 moderatio（节制、适中），来自 modus（尺度、方式），与 mode、model 同源；核心画面是『有尺度』——凡事量到合适的刻度为止。",
-        "mnemonic": "moderation 的核心是 mode（尺度）：给每件事都量好刻度、不越界，就是适度。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Moderation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；固定短语 in moderation（适度地）是美国健康类内容里出现频率最高的搭配之一。"
-        },
+        "translation": "适度；节制",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 后半段误写，本卡按标准美式 ˌmɑdəˈreɪʃən 收录。",
+          "explanation": "Yes — moderation is the usual American word for avoiding extremes, heard most in the fixed phrase in moderation.",
           "evidence": [
-            "美国健康建议里高频的 in moderation",
-            "社交媒体里的 content moderation（内容审核）是其现代引申义"
+            "US health advice uses it constantly: Drink in moderation; red meat in moderation.",
+            "The saying everything in moderation is widely known in American speech.",
+            "In tech it also means reviewing user posts, as in content moderation, a separate sense."
           ]
         },
+        "terms": [
+          {
+            "term": "moderation",
+            "chinese": "适度；节制",
+            "ipa": "/ˌmɑdəˈreɪʃən/",
+            "originalMeaning": "Keeping amounts, habits or opinions within reasonable limits and avoiding extremes, especially with food, alcohol, spending or political views.",
+            "synonyms": [
+              "restraint",
+              "temperance",
+              "balance",
+              "self-control"
+            ],
+            "antonyms": [
+              "excess",
+              "overindulgence",
+              "extremism"
+            ],
+            "examples": [
+              "Coffee is fine for most people as long as it's in moderation.",
+              "Voters rewarded her moderation on taxes after years of extreme proposals."
+            ],
+            "historicalEvolution": "From Latin moderatio, from moderari 'to keep within measure,' related to modus 'measure.' It entered English in the late 14th century; the ideal of avoiding extremes goes back to Greek and Roman ethics."
+          },
+          {
+            "term": "in moderation",
+            "chinese": "适量地；有节制地",
+            "ipa": "/ɪn ˌmɑdəˈreɪʃən/",
+            "originalMeaning": "In limited, sensible amounts, not too much; usually about eating, drinking or habits.",
+            "synonyms": [
+              "in small amounts",
+              "sparingly",
+              "within reason"
+            ],
+            "antonyms": [
+              "to excess",
+              "in excess",
+              "overboard"
+            ],
+            "examples": [
+              "Dark chocolate is good for you in moderation.",
+              "Video games aren't a problem in moderation, but four hours a night is a lot."
+            ],
+            "historicalEvolution": "A fixed prepositional phrase since the 17th century. It became a standard formula in 20th-century American nutrition and alcohol guidance."
+          },
+          {
+            "term": "everything in moderation",
+            "chinese": "凡事适度",
+            "ipa": "/ˈɛvriˌθɪŋ ɪn ˌmɑdəˈreɪʃən/",
+            "originalMeaning": "A saying meaning that almost anything is acceptable if you do not overdo it; often used to justify a small treat.",
+            "synonyms": [
+              "all things in moderation",
+              "nothing in excess"
+            ],
+            "antonyms": [
+              "all or nothing"
+            ],
+            "examples": [
+              "Have a slice of cake. Everything in moderation, right?",
+              "My grandmother lived to ninety-eight on the rule of everything in moderation."
+            ],
+            "historicalEvolution": "It echoes the ancient Greek maxim 'nothing in excess,' inscribed at Delphi, and similar Roman sayings. The English wording became a popular modern proverb; it is sometimes jokingly extended to 'including moderation.'"
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌmɑ də ˈreɪ ʃən",
-          "fastIpa": "ˌmɑdəˈreɪʃən",
-          "notes": "主重音在第三音节 -ra-；开头 mo 读 /mɑ/ 弱读，别读成『谋』。"
+          "slowIpa": "/ˌmɑ.də.ˈreɪ.ʃən/",
+          "fastIpa": "/ˌmɑɾəˈreɪʃən/",
+          "carefulSpeakerGuide": "mod-uh-RAY-shun: four syllables, main stress on the third. The first vowel is the open ɑ of father. The -tion ending is shun with a weak schwa.",
+          "fastSpeechFeatures": [
+            "The d between vowels is flapped, so mod-er- sounds like ma-ruh: ma-ruh-RAY-shun.",
+            "-tion reduces to a quick shən, sometimes almost shn."
+          ],
+          "intonationAndChunking": "In 'in modeRAtion' the phrase stress falls on RAY; in 'EVERYthing in modeRAtion' there are two peaks, on EV- and RAY, with a fall at the end.",
+          "keyDifference": "Put the main stress on RAY, not on MOD, and use the American open ɑ in the first syllable."
         },
-        "usageNotes": "in moderation 是必学搭配：Everything in moderation（凡事适度）是美国人常挂在嘴边的生活信条。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "moderation",
+              "explanation": "Uncountable: no plural, no a/an. Most often in the phrase in moderation, which acts like an adverb (drink in moderation). Word family: moderate (adjective /ˈmɑdərət/, verb /ˈmɑdəˌreɪt/), moderately, moderator."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman at a dinner party serving herself one small slice of chocolate cake from a large platter while other guests chat, close-up on her hand and plate with faces softly in the background, warm evening light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌmɑɾəˈreɪʃən/"
       }
     },
     {
       "id": "08",
       "word": "focus",
       "chinese": "专注",
-      "ipa": "ˈfoʊkəs",
+      "ipa": "/ˈfoʊkəs/",
       "image": "vocab/self-discipline/08.webp",
       "analysis": {
-        "sense": "Full attention on one thing; as a verb, to direct your attention or effort at a specific task and ignore distractions.",
-        "definition": "Concentration on a single task or goal; also the central point of attention or interest. As a verb it means to pay full attention or aim your effort.",
-        "examples": [
-          "Turn off your phone if you want to focus on studying.",
-          "Her focus during the final round impressed the judges."
-        ],
-        "forms": [
-          "focuses",
-          "focused",
-          "focusing"
-        ],
-        "wordFamily": [
-          {
-            "word": "focused",
-            "pos": "adjective",
-            "chinese": "专注的"
-          },
-          {
-            "word": "unfocused",
-            "pos": "adjective",
-            "chinese": "不集中的"
-          }
-        ],
-        "synonyms": [
-          "concentration",
-          "attention",
-          "discipline"
-        ],
-        "antonyms": [
-          "distraction",
-          "multitasking",
-          "scattered attention"
-        ],
-        "confusables": [
-          "focus",
-          "locust"
-        ],
-        "history": "源自拉丁语 focus（炉灶、火炉），本是家庭的中心点；17 世纪光学借它指透镜汇聚光线的『焦点』，后引申为注意力的汇聚点——专注就是把散光聚成一束。",
-        "mnemonic": "focus 本是『焦点』：像透镜把阳光聚到一点那样，把注意力聚到一件事上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Focus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与职场都高频；focus on 是最常用搭配，会议里说 Let's focus 是标准开场。"
-        },
+        "translation": "专注；集中注意力",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 /oʊ/ 误写成 /oo/，本卡按美式 ˈfoʊkəs 收录。",
+          "explanation": "Yes — focus is the everyday American word for concentrated attention, both as a noun and a verb, and it is very frequent in work, school and sports talk.",
           "evidence": [
-            "美国职场高频句 Let's focus on the goal",
-            "美式发音 FO-kəs，第一个音节是双元音 /oʊ/"
+            "Extremely common in US offices and coaching: stay focused, lose focus, our focus this quarter.",
+            "The verb focus on is far more common in conversation than concentrate on.",
+            "Also has an optical sense: The photo is out of focus."
           ]
         },
+        "terms": [
+          {
+            "term": "focus",
+            "chinese": "专注；焦点",
+            "ipa": "/ˈfoʊkəs/",
+            "originalMeaning": "Concentrated attention on one task or goal, with distractions shut out; also the main point of attention. Literally, the point where light rays meet to make a sharp image.",
+            "synonyms": [
+              "concentration",
+              "attention",
+              "single-mindedness"
+            ],
+            "antonyms": [
+              "distraction",
+              "inattention"
+            ],
+            "examples": [
+              "I put my phone in another room so I can keep my focus while I write.",
+              "The goalie's focus never wavered, even with the crowd screaming behind her."
+            ],
+            "historicalEvolution": "Latin focus meant 'hearth, fireplace.' Johannes Kepler used it in 1604 for the point where light rays converge, and English took it into optics and geometry; the sense of a center of attention followed in the 18th and 19th centuries, and the verb in the 19th."
+          },
+          {
+            "term": "focus on",
+            "chinese": "专注于；集中于",
+            "ipa": "/ˈfoʊkəs ɑn/",
+            "originalMeaning": "To give most or all of your attention or effort to one thing.",
+            "synonyms": [
+              "concentrate on",
+              "zero in on",
+              "home in on"
+            ],
+            "antonyms": [
+              "neglect",
+              "ignore"
+            ],
+            "examples": [
+              "This semester I want to focus on my grades instead of picking up extra shifts.",
+              "Let's focus on the problems we can actually fix."
+            ],
+            "historicalEvolution": "The verb focus, at first literal (to bring light rays or a lens into focus), was extended in the 19th century to attention and effort; focus on is now one of the most common verb patterns in American workplace English."
+          },
+          {
+            "term": "lose focus",
+            "chinese": "分心；失去专注",
+            "ipa": "/luz ˈfoʊkəs/",
+            "originalMeaning": "To stop concentrating, so that your attention drifts away from the task or goal.",
+            "synonyms": [
+              "get distracted",
+              "zone out",
+              "lose concentration"
+            ],
+            "antonyms": [
+              "stay focused",
+              "keep your focus"
+            ],
+            "examples": [
+              "I always lose focus around three in the afternoon.",
+              "The team lost focus in the second half and gave up two quick goals."
+            ],
+            "historicalEvolution": "A 20th-century pairing that mirrors the photographic image of a picture going blurry. It is especially common in American sports commentary and productivity talk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfoʊ kəs",
-          "fastIpa": "ˈfoʊkəs",
-          "notes": "两音节，重音在第一音节；fo 读 /foʊ/ 双元音滑到位，别读成单个 /u/。"
+          "slowIpa": "/ˈfoʊ.kəs/",
+          "fastIpa": "/ˈfoʊkəs/",
+          "carefulSpeakerGuide": "FOH-kus: two syllables, stress on the first. The first vowel is the gliding oʊ of go, not a flat o. The second vowel is a weak schwa, and the word ends in a clear s. The plural is focuses or, in science, foci.",
+          "fastSpeechFeatures": [
+            "In 'focus on,' the final s links to the vowel: FOH-kuh-son.",
+            "The second syllable stays reduced; do not say foh-KOOS."
+          ],
+          "intonationAndChunking": "In 'stay FOcused' and 'lose FOcus,' FOH carries the stress; in 'FOcus on the GOAL,' on is weak and the object carries the final stress.",
+          "keyDifference": "Use the full oʊ glide in FOH and keep the second syllable a quick kus."
         },
-        "usageNotes": "⚠️ 海报 IPA [ˈfookas] 不规范，已重标。名词动词同形；过去式可写 focused 或 focussed，美式以 focused 为主。"
+        "grammar": {
+          "structure": "Noun (uncountable and countable); also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "focus",
+              "explanation": "As 'concentration' it is uncountable: keep your focus, lack focus. As 'main point of attention' it is countable: Our main focus this year is hiring. Plurals: focuses (general), foci (technical)."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "focus",
+              "explanation": "Verb forms: focuses, focused, focusing (American spelling with one s; focussed is chiefly British). Usually intransitive with on: focus on your breathing. Adjective: focused (a focused student)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a college student at a library desk wearing noise-canceling headphones, eyes locked on a textbook while friends chat blurred in the background, shallow depth of field, soft afternoon light from tall windows; no readable text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfoʊkəs/"
       }
     },
     {
       "id": "09",
       "word": "persistence",
       "chinese": "坚持",
-      "ipa": "pɚˈsɪstəns",
+      "ipa": "/pɚˈsɪstəns/",
       "image": "vocab/self-discipline/09.webp",
       "analysis": {
-        "sense": "Continuing to do something despite difficulty, opposition, or slow progress; refusing to give up over time.",
-        "definition": "Steady, determined continuation in a task or belief even when it is hard or takes a long time; the quality behind most long-term success stories.",
-        "examples": [
-          "His persistence finally paid off — he passed the exam on the third try.",
-          "Success in sales takes persistence more than talent."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "persist",
-            "pos": "verb",
-            "chinese": "坚持；持续"
-          },
-          {
-            "word": "persistent",
-            "pos": "adjective",
-            "chinese": "坚持不懈的；持续的"
-          }
-        ],
-        "synonyms": [
-          "perseverance",
-          "determination",
-          "tenacity"
-        ],
-        "antonyms": [
-          "quitting",
-          "inconsistency",
-          "laziness"
-        ],
-        "confusables": [
-          "persistence",
-          "resistance"
-        ],
-        "history": "源自拉丁语 persistere（站稳、坚持到底），由 per-（贯穿）加 sistere（站立）构成，与 consist、resist 同根；字面是『从头到尾站着不走』——坚持就是不离场。",
-        "mnemonic": "persistence 里有 sist（站）：别人都走了你还站着不走，这就是坚持。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Persistence' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，语气正面；求职信和绩效评价里 persistence 是常被夸的品质。"
-        },
+        "translation": "坚持不懈；毅力",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 首音节误标，本卡按美式 pɚˈsɪstəns 收录（首音节儿化弱读）。",
+          "explanation": "Yes — persistence is the standard American word for refusing to give up over a long time, common in career, sales and success stories.",
           "evidence": [
-            "美国面试评价里的 persistence and follow-through",
-            "美式读法中 per- 弱读成 /pɚ/"
+            "Frequent in US business and self-help writing: Persistence pays off.",
+            "Neighboring words differ in tone: perseverance is more formal and moral, persistence more practical; grit is the trendy education word.",
+            "Can be negative when someone keeps pushing unwanted requests: the salesman's persistence was annoying."
           ]
         },
+        "terms": [
+          {
+            "term": "persistence",
+            "chinese": "坚持不懈；毅力",
+            "ipa": "/pɚˈsɪstəns/",
+            "originalMeaning": "Continuing firmly with an effort or plan despite difficulty, failure or opposition, over a long time; also the fact of something continuing to exist.",
+            "synonyms": [
+              "perseverance",
+              "determination",
+              "tenacity",
+              "grit"
+            ],
+            "antonyms": [
+              "giving up",
+              "irresolution",
+              "quitting"
+            ],
+            "examples": [
+              "After forty rejections, her persistence finally landed her a literary agent.",
+              "The puppy's persistence at the back door eventually got him a walk."
+            ],
+            "historicalEvolution": "From the verb persist, via French from Latin persistere 'to continue steadfastly,' from per- 'through' and sistere 'to stand.' Persistence is recorded in English from the 16th century."
+          },
+          {
+            "term": "persistence pays off",
+            "chinese": "坚持终有回报",
+            "ipa": "/pɚˈsɪstəns peɪz ɔf/",
+            "originalMeaning": "A saying meaning that if you keep trying long enough, you will eventually succeed.",
+            "synonyms": [
+              "practice makes perfect",
+              "slow and steady wins the race",
+              "if at first you don't succeed, try, try again"
+            ],
+            "antonyms": [
+              "quitters never win"
+            ],
+            "examples": [
+              "Persistence paid off: the city finally fixed the pothole after my sixth email.",
+              "He called the hiring manager every week, and persistence paid off."
+            ],
+            "historicalEvolution": "Built on the American idiom pay off 'to bring good results,' current since the early 20th century. The phrase is a staple of American motivational talk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɚ ˈsɪs təns",
-          "fastIpa": "pɚˈsɪstəns",
-          "notes": "重音在第二音节；第一音节是儿化弱读 /pɚ/，别读成清晰的『佩尔』。"
+          "slowIpa": "/pɚ.ˈsɪs.təns/",
+          "fastIpa": "/pɚˈsɪstəns/",
+          "carefulSpeakerGuide": "per-SIS-tunce: three syllables, stress on the second. The first syllable is a weak r-colored ɚ, not a full per. The stressed vowel is the short ɪ of sit. Keep the t in -stence; it is not flapped after s.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a light pɚ.",
+            "In 'persistence pays off,' the s of pays links into off: payz-OFF."
+          ],
+          "intonationAndChunking": "In 'per-SIS-tence PAYS OFF,' stress SIS and then OFF, with a falling tune at the end.",
+          "keyDifference": "Reduce the first syllable to pɚ and put the clear stress on SIS."
         },
-        "usageNotes": "persistence 强调『时间久、不放弃』；它还有个技术义（数据持久化），在软件语境里读到时别误会成本帖的品质义。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "persistence",
+              "explanation": "Uncountable: no plural, no a/an. Patterns: persistence in doing something, with persistence. Word family: persist (verb, persist in/with), persistent (adjective, which can be approving or annoyed in tone)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman at a small apartment desk, a stack of opened envelopes beside her, smiling with relief as she reads an acceptance email on her laptop, medium shot, warm evening lamp light; no readable text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/pɚˈsɪstəns/"
       }
     },
     {
       "id": "10",
       "word": "diligence",
       "chinese": "勤奋",
-      "ipa": "ˈdɪlədʒəns",
+      "ipa": "/ˈdɪlədʒəns/",
       "image": "vocab/self-discipline/10.webp",
       "analysis": {
-        "sense": "Steady, earnest effort in your work or duties; doing things carefully and consistently over time.",
-        "definition": "Careful and persistent work effort — the habit of doing your job thoroughly and responsibly, day after day, without cutting corners.",
-        "examples": [
-          "Her diligence at work earned her a promotion.",
-          "Learning a language takes diligence, not just talent."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "diligent",
-            "pos": "adjective",
-            "chinese": "勤奋的"
-          },
-          {
-            "word": "diligently",
-            "pos": "adverb",
-            "chinese": "勤奋地"
-          }
-        ],
-        "synonyms": [
-          "industriousness",
-          "hard work",
-          "carefulness"
-        ],
-        "antonyms": [
-          "negligence",
-          "laziness",
-          "carelessness"
-        ],
-        "confusables": [
-          "diligence",
-          "intelligence"
-        ],
-        "history": "源自拉丁语 diligentia（细心、勤勉），来自 diligere（珍爱、看重），由 dis- 加 legere（挑选）构成；勤奋的词源是『因为珍爱而用心挑选每一件事』。",
-        "mnemonic": "diligence 的根是『珍爱』：真心看重手头的事，才会一件件用心做完。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Diligence' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式，多见于评价、推荐信和法律语境（due diligence 尽职调查）；日常口语夸人勤奋更常用 hardworking。"
-        },
+        "translation": "勤奋；勤勉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 严重失真（[ˈdɪlʊdʒans]），本卡按标准美式 ˈdɪlədʒəns 重标。",
+          "explanation": "Yes — diligence is standard American English for careful, steady hard work, though it sounds a bit formal; in speech Americans often say hard work or hardworking.",
           "evidence": [
-            "美国商业法律术语 due diligence（尽职调查）",
-            "推荐信里的 diligence and attention to detail"
+            "Common in performance reviews, recommendation letters and formal praise: her diligence and attention to detail.",
+            "The adjective diligent is more frequent in conversation than the noun.",
+            "The fixed phrase due diligence is everyday American business and legal jargon."
           ]
         },
+        "terms": [
+          {
+            "term": "diligence",
+            "chinese": "勤奋；勤勉",
+            "ipa": "/ˈdɪlədʒəns/",
+            "originalMeaning": "Careful, steady and conscientious effort in your work or duties, kept up over time without cutting corners.",
+            "synonyms": [
+              "industriousness",
+              "conscientiousness",
+              "hard work",
+              "application"
+            ],
+            "antonyms": [
+              "laziness",
+              "negligence",
+              "carelessness"
+            ],
+            "examples": [
+              "Her diligence in checking every invoice saved the company thousands of dollars.",
+              "He studied for the bar exam with a diligence his roommates found exhausting."
+            ],
+            "historicalEvolution": "From Latin diligentia 'attentiveness, care,' from diligere 'to value highly, love,' from di- 'apart' and legere 'to choose.' It came into English through Old French in the 14th century, keeping the idea of caring enough to take pains."
+          },
+          {
+            "term": "due diligence",
+            "chinese": "尽职调查；应尽的审慎",
+            "ipa": "/du ˈdɪlədʒəns/",
+            "originalMeaning": "The careful research and checking expected before a decision, especially before buying a company, investing or signing a contract; informally, doing your homework.",
+            "synonyms": [
+              "research",
+              "vetting",
+              "background check",
+              "homework"
+            ],
+            "antonyms": [
+              "negligence",
+              "recklessness"
+            ],
+            "examples": [
+              "Do your due diligence and read reviews before hiring a contractor.",
+              "The deal fell through after due diligence turned up hidden debts."
+            ],
+            "historicalEvolution": "Originally a legal phrase meaning the care a reasonable person is expected to take. U.S. securities law in the 1930s made it a defense for brokers who investigated properly, and it spread into general American business talk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɪ lə dʒəns",
-          "fastIpa": "ˈdɪlədʒəns",
-          "notes": "重音在第一音节；中间读 /lə/ 弱化，gence 读 /dʒəns/。"
+          "slowIpa": "/ˈdɪ.lə.dʒəns/",
+          "fastIpa": "/ˈdɪlədʒəns/",
+          "carefulSpeakerGuide": "DIL-uh-junce: three syllables, stress on the first. The g is soft, a dʒ as in judge. The middle vowel is a quick schwa. Keep a clear l at the start of the second syllable.",
+          "fastSpeechFeatures": [
+            "The middle vowel nearly disappears in quick speech: DIL-junce.",
+            "In 'due diligence,' due is pronounced doo in American English, not dyoo or joo."
+          ],
+          "intonationAndChunking": "In 'due DILigence,' the main stress falls on DIL; in 'with great DILigence,' the noun carries the final stress.",
+          "keyDifference": "Stress the first syllable and use a soft g: DIL-uh-junce, not di-LEE-gence."
         },
-        "usageNotes": "⚠️ 海报 IPA 误写明显，已订正。记住固定术语 due diligence（并购/投资前的尽职调查），是 diligence 在美国职场最高频的出现场景。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "diligence",
+              "explanation": "Uncountable: no plural, no a/an. Patterns: diligence in doing something, with diligence. Word family: diligent (adjective), diligently (adverb), as in work diligently."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an accountant in a quiet office carefully checking a printed invoice against a laptop spreadsheet, pen in hand and ruler under a line, close-up with shallow depth of field, soft daylight; no readable text, numbers, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈdɪlədʒəns/"
       }
     },
     {
       "id": "11",
       "word": "rigor",
       "chinese": "严谨",
-      "ipa": "ˈrɪɡɚ",
+      "ipa": "/ˈrɪɡɚ/",
       "image": "vocab/self-discipline/11.webp",
       "analysis": {
-        "sense": "Strictness and thoroughness in applying rules, standards, or careful thinking; not letting sloppy work pass.",
-        "definition": "The quality of being extremely thorough, careful, and strict — in research, training, or standards — where every detail is checked and nothing is assumed.",
-        "examples": [
-          "The study was praised for its scientific rigor.",
-          "The training program is known for its rigor."
-        ],
-        "forms": [
-          "rigors"
-        ],
-        "wordFamily": [
-          {
-            "word": "rigorous",
-            "pos": "adjective",
-            "chinese": "严谨的；严格的"
-          },
-          {
-            "word": "rigorously",
-            "pos": "adverb",
-            "chinese": "严谨地"
-          }
-        ],
-        "synonyms": [
-          "thoroughness",
-          "strictness",
-          "precision"
-        ],
-        "antonyms": [
-          "sloppiness",
-          "carelessness",
-          "laxity"
-        ],
-        "confusables": [
-          "rigor",
-          "vigor"
-        ],
-        "history": "源自拉丁语 rigor（僵直、严厉），来自 rigere（僵硬）；本义是『硬邦邦不弯曲』，引申为标准不打折、治学不含糊的严谨。",
-        "mnemonic": "rigor 的根是『僵硬』：标准像铁板一样硬、不弯不让，就是严谨。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Rigor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式，学术与专业语境高频（academic/scientific rigor）；日常口语里夸人做事认真多用形容词 rigorous 或 thorough。"
-        },
+        "translation": "严谨；严格",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式拼写 rigor（无 u），英式拼 rigour——本词用美式拼写收录。",
+          "status": "american",
+          "explanation": "Yes — rigor is the American spelling of this word, used in education, science and training for strict thoroughness; British English writes rigour.",
           "evidence": [
-            "美国学术评价里的 academic rigor",
-            "美式拼写 rigor 对比英式 rigour"
+            "American spelling drops the u: rigor, as in color and honor; British English uses rigour.",
+            "Common in US education talk: academic rigor, a rigorous curriculum.",
+            "The plural the rigors of means hardships, as in the rigors of military life."
           ]
         },
+        "terms": [
+          {
+            "term": "rigor",
+            "chinese": "严谨；严格",
+            "ipa": "/ˈrɪɡɚ/",
+            "originalMeaning": "The quality of being extremely thorough, careful and exact, applying high standards with no shortcuts; in plural, harsh demands or hardships. Literally, stiffness.",
+            "synonyms": [
+              "thoroughness",
+              "precision",
+              "strictness",
+              "exactness"
+            ],
+            "antonyms": [
+              "sloppiness",
+              "laxity",
+              "carelessness"
+            ],
+            "examples": [
+              "The study was praised for its rigor, with every result replicated twice.",
+              "She brings the same rigor to her workouts that she brings to her lab work."
+            ],
+            "historicalEvolution": "From Latin rigor 'stiffness, numbness,' from rigere 'to be stiff.' In Middle English it meant harshness or severity; the sense of strict precision in thought or method developed later. The medical sense survives in rigor mortis, the stiffness after death."
+          },
+          {
+            "term": "academic rigor",
+            "chinese": "学术严谨性；课业的难度和要求",
+            "ipa": "/ˌækəˈdɛmɪk ˈrɪɡɚ/",
+            "originalMeaning": "The degree to which schoolwork or research demands deep thinking, high standards and hard work.",
+            "synonyms": [
+              "academic challenge",
+              "intellectual rigor",
+              "high standards"
+            ],
+            "antonyms": [
+              "grade inflation",
+              "easy coursework"
+            ],
+            "examples": [
+              "Parents chose the charter school for its academic rigor.",
+              "Critics say the new online program lacks academic rigor."
+            ],
+            "historicalEvolution": "A common phrase in American education policy since the late 20th century, especially in debates about standards, AP classes and college readiness."
+          },
+          {
+            "term": "the rigors of",
+            "chinese": "……的艰苦；……的严酷考验",
+            "ipa": "/ðə ˈrɪɡɚz əv/",
+            "originalMeaning": "The hard, demanding conditions of an activity or situation that test someone's strength and discipline.",
+            "synonyms": [
+              "the hardships of",
+              "the demands of",
+              "the challenges of"
+            ],
+            "antonyms": [
+              "the comforts of",
+              "the ease of"
+            ],
+            "examples": [
+              "Nothing prepared him for the rigors of residency at a big-city hospital.",
+              "These boots are built to handle the rigors of a Minnesota winter."
+            ],
+            "historicalEvolution": "This plural use goes back to the older meaning of rigor as harshness or severity, especially of weather and discipline, and remains common in American journalism and advertising."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɪ ɡɚ",
-          "fastIpa": "ˈrɪɡɚ",
-          "notes": "两音节，重音在第一音节；词尾 -or 美式读儿化 /ɚ/。"
+          "slowIpa": "/ˈrɪ.ɡɚ/",
+          "fastIpa": "/ˈrɪɡɚ/",
+          "carefulSpeakerGuide": "RIG-er: two syllables, stress on the first. Begin with an American r, lips slightly rounded, tongue not touching the roof of the mouth, not an l. The ending -or is an r-colored schwa ɚ, as in teacher.",
+          "fastSpeechFeatures": [
+            "The final -or is a single r-colored vowel ɚ, not 'or' with a full o.",
+            "In 'the rigors of,' the z of rigors links into of: RIG-er-zuv."
+          ],
+          "intonationAndChunking": "In 'aca-DEM-ic RIG-or,' both words carry stress, with the stronger one on RIG; in 'the RIG-ors of RES-idency,' the following noun takes the final stress.",
+          "keyDifference": "Make the first sound a true American r, not l or w, and end with ɚ."
         },
-        "usageNotes": "⚠️ 海报 gloss『严格』是形容词式 gloss，本卡订正为名词『严谨』。注意拼写：美国一律写 rigor，不写 rigour。rigors 复数还可指（疾病的）寒战、艰苦条件。"
+        "grammar": {
+          "structure": "Uncountable noun; countable in the plural sense of hardships",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "rigor",
+              "explanation": "As 'thoroughness' it is uncountable: with rigor, intellectual rigor. The plural rigors is used for harsh conditions: the rigors of training. Word family: rigorous (adjective), rigorously (adverb). Spelling: American rigor, British rigour, but rigorous in both."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a scientist in a lab coat examining a row of sample tubes with a magnifier while a colleague takes careful notes on a clipboard, medium shot, clean white laboratory lighting; no readable text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈrɪɡɚ/"
       }
     },
     {
       "id": "12",
       "word": "temperance",
       "chinese": "节制",
-      "ipa": "ˈtɛmpərəns",
+      "ipa": "/ˈtɛmprəns/",
       "image": "vocab/self-discipline/12.webp",
       "analysis": {
-        "sense": "Self-control in behavior, especially not drinking too much alcohol; moderation in all appetites.",
-        "definition": "Moderation and self-restraint, historically tied to drinking alcohol; more broadly, keeping every desire and habit within healthy limits.",
-        "examples": [
-          "He practiced temperance and stopped drinking entirely.",
-          "Temperance in spending keeps the family budget healthy."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "temperate",
-            "pos": "adjective",
-            "chinese": "节制的；温和的"
-          },
-          {
-            "word": "temper",
-            "pos": "noun",
-            "chinese": "脾气；情绪"
-          }
-        ],
-        "synonyms": [
-          "moderation",
-          "restraint",
-          "abstinence"
-        ],
-        "antonyms": [
-          "excess",
-          "intemperance",
-          "indulgence"
-        ],
-        "confusables": [
-          "temperance",
-          "temperature"
-        ],
-        "history": "源自拉丁语 temperantia（节制、适度），来自 temperare（调和、使适中），与 temperature 同源；核心画面是『调和到不高不低』——节制就是给欲望调温。",
-        "mnemonic": "temperance 和 temperature 同根：像调温度一样把欲望调到不高不低，就是节制。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Temperance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式且略带历史感（美国禁酒运动 Temperance Movement）；现代日常说节制更常用 moderation，temperance 多见于书面与美德讨论。"
-        },
+        "translation": "节制；戒酒",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国历史语境里特指禁酒运动，是理解美国近代史的关键词。",
+          "explanation": "Yes — temperance is understood in American English, but it sounds old-fashioned or formal; Americans mostly meet it in history (the temperance movement) and in lists of classical virtues, and say moderation or self-control in daily speech.",
           "evidence": [
-            "美国历史课里的 Temperance Movement（禁酒运动）",
-            "古典美德牌与美德清单中的 temperance"
+            "Strongly tied in US history to the 19th- and early 20th-century anti-alcohol movement that led to Prohibition.",
+            "Survives in formal ethics and religious writing as one of the cardinal virtues.",
+            "In modern conversation moderation is the normal word: drink in moderation, not drink with temperance."
           ]
         },
+        "terms": [
+          {
+            "term": "temperance",
+            "chinese": "节制；戒酒",
+            "ipa": "/ˈtɛmpərəns/",
+            "originalMeaning": "Self-control and moderation in satisfying desires, especially for food and drink; historically, avoiding alcohol or drinking very little. Formal or historical in tone.",
+            "synonyms": [
+              "moderation",
+              "self-restraint",
+              "abstinence",
+              "sobriety"
+            ],
+            "antonyms": [
+              "intemperance",
+              "excess",
+              "overindulgence"
+            ],
+            "examples": [
+              "The philosopher listed temperance alongside courage and justice as a mark of good character.",
+              "Her great-grandmother signed a temperance pledge and never touched a drop."
+            ],
+            "historicalEvolution": "From Anglo-Norman temperaunce, from Latin temperantia 'moderation,' from temperare 'to mix in due proportion, restrain.' It named one of the four cardinal virtues in medieval English and, in the 19th century, became the banner word of campaigns against alcohol."
+          },
+          {
+            "term": "temperance movement",
+            "chinese": "禁酒运动",
+            "ipa": "/ˈtɛmpərəns ˈmuvmənt/",
+            "originalMeaning": "The 19th- and early 20th-century social campaign, strong in the United States and Britain, to reduce or ban the drinking of alcohol.",
+            "synonyms": [
+              "anti-alcohol movement",
+              "prohibitionism"
+            ],
+            "antonyms": [
+              "repeal movement"
+            ],
+            "examples": [
+              "The temperance movement helped push the country toward Prohibition in 1920.",
+              "Many women first got involved in politics through the temperance movement."
+            ],
+            "historicalEvolution": "Organized American temperance societies appeared in the 1820s; groups such as the Woman's Christian Temperance Union, founded in 1874, helped win the Eighteenth Amendment, which banned alcohol from 1920 until its repeal in 1933."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɛm pə rəns",
-          "fastIpa": "ˈtɛmpərəns",
-          "notes": "重音在第一音节；三音节后两节都弱化，别把每个音节读满。"
+          "slowIpa": "/ˈtɛm.pə.rəns/",
+          "fastIpa": "/ˈtɛmprəns/",
+          "carefulSpeakerGuide": "TEM-per-unce: three syllables in careful speech, stress on the first. The first vowel is the ɛ of bed. The middle and last vowels are weak.",
+          "fastSpeechFeatures": [
+            "In fast speech the middle vowel often drops, giving two syllables: TEM-prunce.",
+            "The m and p join smoothly; do not insert a vowel between them."
+          ],
+          "intonationAndChunking": "In 'the TEMperance movement,' the compound stress falls on TEM, with movement lighter.",
+          "keyDifference": "Stress TEM and let the rest reduce; do not give the second syllable a full vowel."
         },
-        "usageNotes": "temperance 是古典『四枢德』之一，语气比 moderation 庄重；在美国语境看到大写 Temperance，多半指禁酒运动。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "temperance",
+              "explanation": "Uncountable: no plural, no a/an. Often used before another noun: temperance movement, temperance pledge. Opposite: intemperance; related adjective: temperate (moderate, also of climate)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a historical reenactment: women in long early-1900s dresses and hats marching down a small-town main street holding blank banners, onlookers on wooden sidewalks, wide shot, soft overcast daylight; banners and signs blank with no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈtɛmprəns/"
       }
     },
     {
       "id": "13",
       "word": "willpower",
       "chinese": "意志力",
-      "ipa": "ˈwɪlˌpaʊɚ",
+      "ipa": "/ˈwɪlˌpaʊɚ/",
       "image": "vocab/self-discipline/13.webp",
       "analysis": {
-        "sense": "The mental strength to control your impulses and make yourself do what you decided, especially when it's hard or tempting not to.",
-        "definition": "Self-control powered by determination: the ability to resist short-term temptation and stick to long-term goals, like a muscle that tires with use.",
-        "examples": [
-          "It takes willpower to skip dessert when everyone else is having cake.",
-          "He used sheer willpower to finish the last mile."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "will",
-            "pos": "noun",
-            "chinese": "意志；意愿"
-          },
-          {
-            "word": "power",
-            "pos": "noun",
-            "chinese": "力量"
-          }
-        ],
-        "synonyms": [
-          "self-control",
-          "determination",
-          "discipline"
-        ],
-        "antonyms": [
-          "weakness",
-          "impulsiveness",
-          "giving in"
-        ],
-        "confusables": [
-          "willpower",
-          "will power（同词异写）"
-        ],
-        "history": "复合词：will（意志，源自古英语 willa，意愿）加 power（力量，源自拉丁语 posse，能、可以）；19 世纪起在英语里固定为『用意志驱动自己的力量』，是心理学与自助文化普及的词。",
-        "mnemonic": "willpower = will（意志）+ power（力量）：意志本身就是一种力量，合起来就是意志力。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Willpower' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，健身、戒烟、减肥话题里几乎必出现；写法是一个词 willpower，不是两个词。"
-        },
+        "translation": "意志力；毅力",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "意志力的现代流行义由美国自助与心理学文化推向全球，如今是美式日常口语的核心词。",
+          "explanation": "Yes — willpower is the everyday American word for the strength to resist temptation and make yourself follow through, common in talk about diets, quitting habits and studying.",
           "evidence": [
-            "美国健身与习惯养成内容里高频的 willpower",
-            "心理学术语 ego depletion 讨论的就是 willpower"
+            "Very common in US self-help, diet and psychology writing: It takes willpower to skip dessert.",
+            "Written as one word in American usage; will power as two words is now rare.",
+            "Self-control is the more clinical synonym in psychology; willpower is the conversational one."
           ]
         },
+        "terms": [
+          {
+            "term": "willpower",
+            "chinese": "意志力；毅力",
+            "ipa": "/ˈwɪlˌpaʊɚ/",
+            "originalMeaning": "The mental strength to control your impulses and make yourself do what you decided, especially resisting short-term temptation for a long-term goal.",
+            "synonyms": [
+              "self-control",
+              "self-discipline",
+              "determination",
+              "resolve"
+            ],
+            "antonyms": [
+              "weakness",
+              "impulsiveness",
+              "self-indulgence"
+            ],
+            "examples": [
+              "I don't have the willpower to keep cookies in the house.",
+              "Quitting vaping cold turkey took every bit of her willpower."
+            ],
+            "historicalEvolution": "A compound of will 'determination' and power, recorded from the mid-19th century. Its use grew with 20th-century psychology and self-help writing, and research on self-control has kept it in popular science."
+          },
+          {
+            "term": "sheer willpower",
+            "chinese": "全凭意志力",
+            "ipa": "/ʃɪr ˈwɪlˌpaʊɚ/",
+            "originalMeaning": "Willpower alone, without help or advantages; used when someone succeeds only because they refused to give up.",
+            "synonyms": [
+              "pure determination",
+              "sheer grit",
+              "sheer force of will"
+            ],
+            "antonyms": [
+              "luck",
+              "natural talent"
+            ],
+            "examples": [
+              "He finished the marathon on a sprained ankle through sheer willpower.",
+              "She got through grad school on coffee and sheer willpower."
+            ],
+            "historicalEvolution": "Sheer here keeps its old sense of 'pure, unmixed,' also seen in sheer luck and sheer nonsense. The pairing is common in American sports writing and personal stories."
+          },
+          {
+            "term": "lack the willpower",
+            "chinese": "缺乏意志力",
+            "ipa": "/læk ðə ˈwɪlˌpaʊɚ/",
+            "originalMeaning": "To be unable to make yourself do something hard or resist something tempting.",
+            "synonyms": [
+              "be too weak",
+              "can't bring yourself to",
+              "lack self-control"
+            ],
+            "antonyms": [
+              "have the willpower",
+              "muster the willpower"
+            ],
+            "examples": [
+              "Most people who quit the gym don't lack the willpower so much as the time.",
+              "I lack the willpower to stop after one episode."
+            ],
+            "historicalEvolution": "A regular verb-object pairing that grew with willpower itself; it is usually followed by to plus a verb, as in lack the willpower to say no."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɪl ˌpaʊ ɚ",
-          "fastIpa": "ˈwɪlˌpaʊɚ",
-          "notes": "重音在第一音节；power 美式读 /paʊɚ/ 两段滑音收尾，别读成『泡儿』。"
+          "slowIpa": "/ˈwɪl.ˌpaʊ.ɚ/",
+          "fastIpa": "/ˈwɪlˌpaʊɚ/",
+          "carefulSpeakerGuide": "WILL-pow-er: main stress on WILL, secondary on pow. Begin with a rounded w, not a v. The l at the end of will is a dark l, tongue tip up. Power ends with an r-colored ɚ.",
+          "fastSpeechFeatures": [
+            "Power is often squeezed into one syllable: WILL-pow'r, /ˈwɪlˌpaʊɚ/ said quickly.",
+            "The dark l in will runs straight into p with no vowel between."
+          ],
+          "intonationAndChunking": "In 'sheer WILLpower' and 'lack the WILLpower,' the main stress stays on WILL.",
+          "keyDifference": "Start with w, not v, and keep the stress on WILL, not on POW."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 power 部分误写成 [paʊar] 一类，已按美式 ˈwɪlˌpaʊɚ 重标。注意与 discipline 的区别：willpower 是当下的抵抗力，discipline 是长期的系统。"
+        "grammar": {
+          "structure": "Uncountable noun (compound)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "willpower",
+              "explanation": "Uncountable: have willpower, not have a willpower. Usually followed by to plus a verb: the willpower to say no. Written as one word; there is no adjective form, so use strong-willed for a person."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in an office break room looking at an open box of glazed donuts, then pushing it away and picking up an apple, medium close-up, warm fluorescent and window light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈwɪlˌpaʊɚ/"
       }
     },
     {
       "id": "14",
       "word": "commitment",
       "chinese": "承诺；投入",
-      "ipa": "kəˈmɪtmənt",
+      "ipa": "/kəˈmɪʔmənt/",
       "image": "vocab/self-discipline/14.webp",
       "analysis": {
-        "sense": "A firm decision to give your time and effort to a goal, habit, or course of action — and to keep showing up for it over time.",
-        "definition": "Dedication to a goal or plan that you follow through on, day after day; in the self-discipline sense, the promise you make to yourself and actually keep, like a training schedule or a savings target.",
-        "examples": [
-          "Keeping a workout routine takes real commitment.",
-          "She made a commitment to write for thirty minutes every morning."
-        ],
-        "forms": [
-          "commitments"
-        ],
-        "wordFamily": [
-          {
-            "word": "commit",
-            "pos": "verb",
-            "chinese": "承诺；致力于"
-          },
-          {
-            "word": "committed",
-            "pos": "adjective",
-            "chinese": "坚定投入的"
-          }
-        ],
-        "synonyms": [
-          "dedication",
-          "devotion",
-          "follow-through"
-        ],
-        "antonyms": [
-          "indecision",
-          "flakiness",
-          "quitting"
-        ],
-        "confusables": [
-          "commitment",
-          "comment"
-        ],
-        "history": "源自拉丁语 committere（交托、连结），由 com-（一起）加 mittere（送出）构成；字面是『把自己交托出去』——对目标的 commitment，就是把自己的时间和精力押给它。",
-        "mnemonic": "commit 是『把自己送出去』：对目标许下 commitment，就是把自己交托给这个目标。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Commitment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用；make a commitment 是标准搭配，职场里 commitments 还常指手头的工作承诺/待办事项。"
-        },
+        "translation": "投入；承诺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场里 my commitments 常指已承诺的工作事项。",
+          "explanation": "Yes — commitment is a very common American word for dedication to a goal or obligation, used in workplaces, relationships and fitness.",
           "evidence": [
-            "美国职场说法 honor your commitments",
-            "make a commitment to + 目标是高频句型"
+            "Frequent in US job postings and team talk: commitment to excellence, a time commitment.",
+            "In relationships it means long-term loyalty: commitment issues, afraid of commitment.",
+            "Also means a scheduled obligation: I have a prior commitment on Friday."
           ]
         },
+        "terms": [
+          {
+            "term": "commitment",
+            "chinese": "投入；承诺",
+            "ipa": "/kəˈmɪtmənt/",
+            "originalMeaning": "A firm decision to give your time, effort or loyalty to a goal, person or plan and to keep following through; also a promise or an obligation that takes up time.",
+            "synonyms": [
+              "dedication",
+              "devotion",
+              "pledge",
+              "resolve"
+            ],
+            "antonyms": [
+              "indifference",
+              "half-heartedness",
+              "ambivalence"
+            ],
+            "examples": [
+              "Learning the piano as an adult is a big commitment, at least thirty minutes a day.",
+              "I can't join you on Saturday; I have a work commitment."
+            ],
+            "historicalEvolution": "From commit, via Latin committere 'to join, entrust,' from com- 'together' and mittere 'to send.' Commitment appears in the early 17th century, first for entrusting or committing someone to prison; the sense of dedication to a cause became common in the 20th century."
+          },
+          {
+            "term": "make a commitment",
+            "chinese": "作出承诺",
+            "ipa": "/meɪk ə kəˈmɪtmənt/",
+            "originalMeaning": "To promise firmly to do something or to devote yourself to someone or something over time.",
+            "synonyms": [
+              "pledge",
+              "commit",
+              "promise"
+            ],
+            "antonyms": [
+              "back out",
+              "renege"
+            ],
+            "examples": [
+              "I made a commitment to walk ten thousand steps every day this year.",
+              "The company made a public commitment to cut its emissions in half by 2030."
+            ],
+            "historicalEvolution": "A standard verb-noun pairing in modern English; make is the usual verb with commitment, just as with promise and decision."
+          },
+          {
+            "term": "commitment to",
+            "chinese": "对……的投入；致力于",
+            "ipa": "/kəˈmɪtmənt tu/",
+            "originalMeaning": "Dedication to a goal, cause, person or activity; followed by a noun or an -ing form, never by a bare verb.",
+            "synonyms": [
+              "dedication to",
+              "devotion to"
+            ],
+            "antonyms": [
+              "indifference to"
+            ],
+            "examples": [
+              "His commitment to the team showed when he came back early from injury.",
+              "We value her commitment to improving patient care."
+            ],
+            "historicalEvolution": "Here to is a preposition, as in dedication to and devotion to, which is why the pattern takes an -ing form: commitment to improving, not commitment to improve."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kə ˈmɪt mənt",
-          "fastIpa": "kəˈmɪtmənt",
-          "notes": "重音在第二音节；双 t 只发一个 /t/ 音，别读出停顿。"
+          "slowIpa": "/kə.ˈmɪt.mənt/",
+          "fastIpa": "/kəˈmɪʔmənt/",
+          "carefulSpeakerGuide": "kuh-MIT-ment: three syllables, stress on the second. The first syllable is a quick schwa, not a full kom. Spelling has double m and double t, but each is pronounced once.",
+          "fastSpeechFeatures": [
+            "The t before m is usually a glottal stop or unreleased t: kuh-MIʔ-ment.",
+            "The last syllable reduces to mənt with a light final t."
+          ],
+          "intonationAndChunking": "In 'make a comMITment' and 'comMITment to the TEAM,' MIT carries the word stress and the new information at the end takes the phrase's final stress.",
+          "keyDifference": "Reduce the first syllable to kuh and stress MIT; do not say KOM-mit-ment."
         },
-        "usageNotes": "⚠️ 本条与《两性关系》主题的 commitment 不同义：那条专指关系中『定下来、长期忠诚』的承诺；本条是自律语境下『对目标的承诺与持续投入』，例句与搭配（make a commitment to a goal）也不同，两条不要互相替换。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "commitment",
+              "explanation": "Countable for specific promises or obligations (make a commitment, prior commitments); uncountable for the quality (show commitment). After commitment to, use a noun or -ing form. Spelling: one t in commit plus -ment, but double t before vowels in committed and committing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman in her forties practicing piano at home before work, a coffee mug and a practice calendar with checkmarks on the wall beside her, medium shot, soft early-morning light through a window; no readable text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kəˈmɪʔmənt/"
       }
     },
     {
       "id": "15",
       "word": "dedication",
       "chinese": "奉献；投入",
-      "ipa": "ˌdɛdəˈkeɪʃən",
+      "ipa": "/ˌdɛdəˈkeɪʃən/",
       "image": "vocab/self-discipline/15.webp",
       "analysis": {
-        "sense": "Complete devotion of time and effort to a purpose, task, or person; working at something wholeheartedly for a long time.",
-        "definition": "The quality of giving a lot of time, energy, and heart to something you believe in — a craft, a cause, a team — and sticking with it for years.",
-        "examples": [
-          "Her dedication to the team inspired everyone around her.",
-          "Becoming a doctor takes years of dedication."
-        ],
-        "forms": [
-          "dedications"
-        ],
-        "wordFamily": [
-          {
-            "word": "dedicate",
-            "pos": "verb",
-            "chinese": "奉献；致力于；题献"
-          },
-          {
-            "word": "dedicated",
-            "pos": "adjective",
-            "chinese": "专注投入的；专用的"
-          }
-        ],
-        "synonyms": [
-          "commitment",
-          "devotion",
-          "perseverance"
-        ],
-        "antonyms": [
-          "apathy",
-          "neglect",
-          "half-heartedness"
-        ],
-        "confusables": [
-          "dedication",
-          "indication"
-        ],
-        "history": "源自拉丁语 dedicare（宣布奉献、献给神），由 de- 加 dicare（宣告）构成；最初是把建筑献给神明的仪式，后引申为把人生精力献给一件事。",
-        "mnemonic": "dedication 原是『献给神明』：把最宝贵的时间精力像献祭一样给出去，就是奉献。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Dedication' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，语气正面郑重；颁奖词、悼词和推荐信里高频，日常夸同事用 dedication 显得真诚有分量。"
-        },
+        "translation": "投入；奉献",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场评价里 dedication 是标准褒义词。",
+          "explanation": "Yes — dedication is the standard American word for giving a great deal of time and effort to something you care about, common in praise of workers, athletes and volunteers.",
           "evidence": [
-            "美国颁奖语境的 years of dedication",
-            "书前页的 dedication（献词）是同一词的另一用法"
+            "Typical of American awards, eulogies and employee recognition: in honor of her dedication to our students.",
+            "Also names a formal ceremony or a book's opening note: the dedication of a new library.",
+            "Warmer than commitment; it suggests love for the work, not only a promise."
           ]
         },
+        "terms": [
+          {
+            "term": "dedication",
+            "chinese": "投入；奉献",
+            "ipa": "/ˌdɛdɪˈkeɪʃən/",
+            "originalMeaning": "Wholehearted devotion of time and energy to a purpose, task, cause or person, kept up over a long period; also an inscription or ceremony honoring someone.",
+            "synonyms": [
+              "devotion",
+              "commitment",
+              "diligence",
+              "wholeheartedness"
+            ],
+            "antonyms": [
+              "indifference",
+              "apathy",
+              "half-heartedness"
+            ],
+            "examples": [
+              "Becoming a concert violinist takes years of dedication.",
+              "The nurses' dedication during the flu season didn't go unnoticed."
+            ],
+            "historicalEvolution": "From Latin dedicatio, from dedicare 'to proclaim, consecrate.' In late Middle English it meant setting a church or altar apart for God; from there it spread to devoting one's life or effort to a purpose, and to the note honoring someone in a book."
+          },
+          {
+            "term": "dedication to",
+            "chinese": "对……的奉献；致力于",
+            "ipa": "/ˌdɛdɪˈkeɪʃən tu/",
+            "originalMeaning": "Devotion to a goal, activity, cause or group; followed by a noun or an -ing form.",
+            "synonyms": [
+              "commitment to",
+              "devotion to"
+            ],
+            "antonyms": [
+              "neglect of"
+            ],
+            "examples": [
+              "Her dedication to her craft shows in every stitch.",
+              "The award recognizes his dedication to helping homeless veterans."
+            ],
+            "historicalEvolution": "To is a preposition here, so it takes an -ing form: dedication to helping, not dedication to help. The verb pattern is parallel: be dedicated to helping."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɛ də ˈkeɪ ʃən",
-          "fastIpa": "ˌdɛdəˈkeɪʃən",
-          "notes": "主重音在第三音节 -ca-；开头 de 弱读，别读成『爹』。"
+          "slowIpa": "/ˌdɛ.dɪ.ˈkeɪ.ʃən/",
+          "fastIpa": "/ˌdɛdəˈkeɪʃən/",
+          "carefulSpeakerGuide": "ded-ih-KAY-shun: four syllables, main stress on KAY, secondary on DED. The first vowel is the ɛ of bed. The ending -tion is shun with a weak vowel.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a schwa: ded-uh-KAY-shun.",
+            "The ending -tion often sounds like shn."
+          ],
+          "intonationAndChunking": "In 'dediCAtion to her CRAFT,' stress KAY in the noun and put the final, falling stress on the last content word.",
+          "keyDifference": "Put the main stress on KAY, not on DED."
         },
-        "usageNotes": "dedication 还有『献词』义（书或作品开头献给某人的话）；本帖取『投入、奉献』义。语气比 commitment 更强调长期与真心。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dedication",
+              "explanation": "In the devotion sense it is uncountable: years of dedication, show dedication. Countable for a book's note or a ceremony: the dedication reads To my mother. Word family: dedicate (verb), dedicated (adjective, a dedicated teacher)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an elderly luthier in a small workshop carefully sanding the body of an unfinished violin, tools and wood shavings around him, close-up on hands with his focused face visible, warm lamp light; no text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌdɛdəˈkeɪʃən/"
       }
     },
     {
       "id": "16",
       "word": "austerity",
       "chinese": "简朴",
-      "ipa": "ɔˈstɛrəti",
+      "ipa": "/ɑˈstɛrəɾi/",
       "image": "vocab/self-discipline/16.webp",
       "analysis": {
-        "sense": "A deliberately simple, strict way of living with very little spending or luxury; also, government policies that cut public spending.",
-        "definition": "Severe simplicity in lifestyle — living with the basics, no frills — or, in economics, strict government measures that reduce spending and borrowing.",
-        "examples": [
-          "During the debt payoff years, they lived in near austerity.",
-          "The country adopted austerity measures after the financial crisis."
-        ],
-        "forms": [
-          "austerities"
-        ],
-        "wordFamily": [
-          {
-            "word": "austere",
-            "pos": "adjective",
-            "chinese": "简朴的；严峻的"
-          }
-        ],
-        "synonyms": [
-          "frugality",
-          "simplicity",
-          "self-denial"
-        ],
-        "antonyms": [
-          "luxury",
-          "extravagance",
-          "abundance"
-        ],
-        "confusables": [
-          "austerity",
-          "authority"
-        ],
-        "history": "源自希腊语 austeros（干涩的、严厉的），经拉丁语 austerus 进入英语；本义是味觉上的『干涩难咽』，引申为生活上的清苦严苛与财政上的紧缩。",
-        "mnemonic": "austerity 的原味是『干涩』：日子过得像没放糖的苦茶，清苦而克制，就是简朴紧缩。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Austerity' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式，新闻与经济报道高频（austerity measures 紧缩措施）；形容个人生活简朴时略显严肃，日常更常用 simple living。"
-        },
+        "translation": "简朴；朴素",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 首音节失真，本卡按美式 ɔˈstɛrəti 收录。",
+          "explanation": "Yes — austerity is understood in American English, but Americans mostly hear it in the economic sense of government spending cuts; for a simple personal lifestyle they more often say simplicity, frugality or minimalism.",
           "evidence": [
-            "财经新闻高频词 austerity measures",
-            "欧洲债务危机报道中的 austerity"
+            "In US news it is chiefly about budgets: austerity measures, austerity in Europe.",
+            "For a person's plain way of living, austere (adjective) is more common: an austere life, an austere room.",
+            "Formal in tone; rare in casual conversation."
           ]
         },
+        "terms": [
+          {
+            "term": "austerity",
+            "chinese": "简朴；朴素",
+            "ipa": "/ɔˈstɛrəti/",
+            "originalMeaning": "Strict, deliberate simplicity in how one lives, with no luxury or comfort beyond what is needed; also severe government cuts to public spending. Formal.",
+            "synonyms": [
+              "plainness",
+              "simplicity",
+              "frugality",
+              "self-denial"
+            ],
+            "antonyms": [
+              "luxury",
+              "extravagance",
+              "indulgence"
+            ],
+            "examples": [
+              "The monks live in austerity, with a bed, a desk and little else.",
+              "After paying off his loans, he kept up the austerity of his student years for another decade."
+            ],
+            "historicalEvolution": "From Latin austeritas, from austerus 'harsh, severe,' from Greek austēros, originally 'making the tongue dry, bitter.' It entered English in the 14th century for sternness and strict self-denial; the economic sense became prominent in postwar Britain in the 1940s and returned widely after the 2008 financial crisis."
+          },
+          {
+            "term": "austerity measures",
+            "chinese": "紧缩措施",
+            "ipa": "/ɔˈstɛrəti ˈmɛʒɚz/",
+            "originalMeaning": "Government policies that cut public spending, raise taxes or both, to reduce a budget deficit or debt.",
+            "synonyms": [
+              "spending cuts",
+              "budget cuts",
+              "belt-tightening"
+            ],
+            "antonyms": [
+              "stimulus",
+              "economic stimulus"
+            ],
+            "examples": [
+              "The austerity measures closed libraries and froze teachers' pay.",
+              "Protesters filled the streets to oppose new austerity measures."
+            ],
+            "historicalEvolution": "The phrase became common in news English after World War II and again in the European debt crisis of the 2010s. It is usually plural and appears mostly in political and economic reporting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɔ ˈstɛ rə ti",
-          "fastIpa": "ɔˈstɛrəti",
-          "notes": "重音在第二音节；开头 au 读 /ɔ/，别读成『奥』的拖长音。"
+          "slowIpa": "/ɔ.ˈstɛ.rə.ti/",
+          "fastIpa": "/ɑˈstɛrəɾi/",
+          "carefulSpeakerGuide": "aw-STAIR-uh-tee: four syllables, stress on the second. Many Americans say the first vowel as ɑ (ah) because of the cot-caught merger; both are fine. The stressed vowel is ɛ before r, like the e in very.",
+          "fastSpeechFeatures": [
+            "The t in -ty is flapped: aw-STAIR-uh-dee.",
+            "The first syllable is short and unstressed, often ɑ in fast speech."
+          ],
+          "intonationAndChunking": "In 'auSTERity measures,' the main stress stays on STER of austerity, with measures lighter.",
+          "keyDifference": "Stress the second syllable and keep s-t together: aw-STAIR-uh-dee, not AUS-ter-ity."
         },
-        "usageNotes": "⚠️ 海报 gloss『简朴』只覆盖生活义；austerity 在新闻里更常见的是财政『紧缩』义，本卡两义都收。语气比 frugality 冷峻，不带温情。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "austerity",
+              "explanation": "Usually uncountable: live in austerity, a period of austerity. It often modifies another noun: austerity budget, austerity measures. Related adjective: austere (plain, severe, without decoration)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a sparse monastery cell with whitewashed walls, a narrow wooden bed, one chair and a plain desk, a robed monk reading by the single window, wide shot, soft natural window light; no readable text, letters, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɑˈstɛrəɾi/"
       }
     },
     {
       "id": "17",
       "word": "consistency",
       "chinese": "一致性；持之以恒",
-      "ipa": "kənˈsɪstənsi",
+      "ipa": "/kənˈsɪstənsi/",
       "image": "vocab/self-discipline/17.webp",
       "analysis": {
-        "sense": "Doing something the same way, regularly, over time — showing up again and again so results add up; also, agreement between things that should match.",
-        "definition": "Steady regularity in behavior or performance: doing the right thing repeatedly, not just once; also the quality of facts or statements agreeing with each other.",
-        "examples": [
-          "Consistency, not intensity, is what builds good habits.",
-          "The key to learning English is consistency — a little every day."
-        ],
-        "forms": [
-          "consistencies"
-        ],
-        "wordFamily": [
-          {
-            "word": "consistent",
-            "pos": "adjective",
-            "chinese": "一贯的；持续的"
-          },
-          {
-            "word": "consistently",
-            "pos": "adverb",
-            "chinese": "一贯地"
-          },
-          {
-            "word": "consist",
-            "pos": "verb",
-            "chinese": "由……组成"
-          }
-        ],
-        "synonyms": [
-          "regularity",
-          "steadiness",
-          "uniformity"
-        ],
-        "antonyms": [
-          "inconsistency",
-          "sporadic effort",
-          "unpredictability"
-        ],
-        "confusables": [
-          "consistency",
-          "consistently（词性勿混）"
-        ],
-        "history": "源自拉丁语 consistere（站在一起、稳固），由 com-（一起）加 sistere（站立）构成，与 persistence 同根；字面是『稳稳站住』——状态稳、动作稳，才有一致性。",
-        "mnemonic": "consistency 里有 sist（站）：天天都稳稳站在同一个位置做同一件事，就是持之以恒。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Consistency' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；习惯养成类内容里 Consistency is key 是美国自媒体的口头禅级说法。"
-        },
+        "translation": "持之以恒；一贯性",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 首音节误写 ken，本卡按美式 kənˈsɪstənsi 收录。",
+          "explanation": "Yes — consistency is a very common American word for doing something regularly and reliably over time, a favorite of coaches, fitness trainers and self-help writers.",
           "evidence": [
-            "美国习惯养成内容高频句 Consistency is key",
-            "职场评价里的 consistency in quality"
+            "Common in US fitness and habit talk: Consistency beats intensity; consistency is key.",
+            "In sports and business it means reliable performance: The team lacks consistency.",
+            "Also means agreement between things (logical consistency) and thickness of a mixture (the consistency of the batter)."
           ]
         },
+        "terms": [
+          {
+            "term": "consistency",
+            "chinese": "持之以恒；一贯性",
+            "ipa": "/kənˈsɪstənsi/",
+            "originalMeaning": "Doing something in the same way, regularly and reliably, over a long period so that results build up; also agreement between parts or statements, or how thick a liquid is.",
+            "synonyms": [
+              "regularity",
+              "steadiness",
+              "reliability",
+              "dependability"
+            ],
+            "antonyms": [
+              "inconsistency",
+              "irregularity",
+              "erratic behavior"
+            ],
+            "examples": [
+              "With language learning, consistency matters more than marathon study sessions.",
+              "Fans love the restaurant for its consistency; the burger tastes the same every time."
+            ],
+            "historicalEvolution": "From consistent, ultimately Latin consistere 'to stand firm, stand together.' In the late 16th century it meant firmness or thickness of a substance; the sense of steady uniformity in behavior or reasoning developed in the 17th century."
+          },
+          {
+            "term": "consistency is key",
+            "chinese": "坚持才是关键",
+            "ipa": "/kənˈsɪstənsi ɪz ki/",
+            "originalMeaning": "A modern saying meaning that regular, steady effort matters more than occasional bursts of hard work.",
+            "synonyms": [
+              "slow and steady wins the race",
+              "little and often"
+            ],
+            "antonyms": [
+              "all or nothing"
+            ],
+            "examples": [
+              "When it comes to flossing, consistency is key.",
+              "My trainer's favorite line is consistency is key, which is easy to say at 6 a.m."
+            ],
+            "historicalEvolution": "A 20th- and 21st-century American saying spread by coaching, fitness culture and social media. The pattern X is key, meaning X is the most important factor, is itself informal modern English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈsɪs tən si",
-          "fastIpa": "kənˈsɪstənsi",
-          "notes": "重音在第二音节；开头 con- 弱读 /kən/，别读成『肯』的重音。"
+          "slowIpa": "/kən.ˈsɪs.tən.si/",
+          "fastIpa": "/kənˈsɪstənsi/",
+          "carefulSpeakerGuide": "kun-SIS-tun-see: four syllables, stress on the second. The first syllable is a weak kən, not a full kon. Keep a real t after s; the final -cy is see.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to kən or even kn.",
+            "The t after s is not flapped; it stays a plain t, often lightly released."
+          ],
+          "intonationAndChunking": "In 'conSIStency is KEY,' stress SIS and then KEY, with a falling tune on key.",
+          "keyDifference": "Reduce the first syllable and stress SIS: kun-SIS-tun-see, not KON-sis-ten-see."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『一致性』；在自律语境里它更指『日复一日的持续性』，本卡 gloss 补为『一致性；持之以恒』。与 persistence 的区别：persistence 强调不放弃，consistency 强调规律重复。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "consistency",
+              "explanation": "Usually uncountable: lack consistency, with consistency. Countable only rarely, for a particular thickness or texture: a smooth, creamy consistency. Word family: consistent (adjective, consistent with), consistently (adverb), inconsistency (opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman doing her morning stretches on a yoga mat in the same sunny corner of her living room, a wall calendar beside her with a long unbroken row of checkmarks, medium shot, warm morning light; no readable text, numbers, captions or logos, no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kənˈsɪstənsi/"
       }
     }
   ]

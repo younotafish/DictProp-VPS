@@ -5,72 +5,19 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
-import { isDetailedWordAnalysis } from '../../scripts/offline/word-analysis-contract.mjs';
 import { buildCatalog } from '../../services/vocabCatalog.ts';
-import type { WordAnalysis } from '../../types.ts';
+import type { SentenceAnalysis } from '../../types.ts';
+import { EYE_GUNK_ANALYSIS } from '../support/word-analysis-fixture.ts';
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
-function analysis(overrides: Partial<WordAnalysis> = {}): WordAnalysis {
-  return {
-    sense: 'noun: the stuff that collects in the corners of the eyes',
-    definition: 'The yellowish substance that collects in the corners of the eyes during sleep.',
-    forms: [],
-    wordFamily: [{ word: 'gunky', pos: 'adj', chinese: '黏糊糊的' }],
-    antonyms: [],
-    confusables: ['crud', 'goop'],
-    register: { level: '日常口语', explanation: 'The everyday word; doctors say rheum.' },
-    americanEnglish: {
-      status: 'american',
-      explanation: 'The usual American word for it.',
-      evidence: ['US dictionaries list “eye gunk” as informal American.'],
-    },
-    synonyms: ['sleep', 'rheum'],
-    examples: ['I woke up with eye gunk in the corners of my eyes.', 'Wipe the eye gunk away with a warm cloth.'],
-    history: 'Gunk is American slang from the 1920s, probably from a trade name for a cleaning compound.',
-    mnemonic: 'Gunk is any sticky mess — this is the eye kind, stuck in the corner.',
-    imagePrompt: 'A close-up cartoon of a sleepy eye with a small crusty yellow blob in its inner corner, soft morning light.',
-    pronunciation: { slowIpa: '/ˈaɪ ˈɡʌŋk/', fastIpa: '/aɪ ˈɡʌŋk/', notes: 'The two words run together.' },
-    usageNotes: 'Informal; fine with family, odd in a clinic.',
-    ...overrides,
-  };
-}
-
-test('a complete word analysis passes the contract', () => {
-  assert.equal(isDetailedWordAnalysis(analysis()), true);
-  // Synonyms may honestly be empty, and so may the other lists.
-  assert.equal(isDetailedWordAnalysis(analysis({ synonyms: [], forms: [], wordFamily: [], antonyms: [], confusables: [] })), true);
+// A word's analysis is the sentence-lesson contract with the word as the line's text (scripts/build-vocab-catalog.mjs).
+const analysis = (fastIpa = EYE_GUNK_ANALYSIS.pronunciation!.fastIpa): SentenceAnalysis => ({
+  ...structuredClone(EYE_GUNK_ANALYSIS),
+  pronunciation: { ...EYE_GUNK_ANALYSIS.pronunciation!, fastIpa },
+  naturalSpeechIpa: fastIpa,
 });
-
-test('the contract refuses an analysis with any piece missing or off-contract', () => {
-  // Off-list enum values are poked in after construction: the typed helper would refuse them at compile time.
-  const offLevel = analysis();
-  (offLevel.register as { level: string }).level = '俚语';
-  const offStatus = analysis();
-  (offStatus.americanEnglish as { status: string }).status = 'not_american';
-  const broken: [string, unknown][] = [
-    ['no analysis', null],
-    ['empty definition', analysis({ definition: '  ' })],
-    ['a short definition', analysis({ definition: 'Eye goo.' })],
-    ['a short sense', analysis({ sense: 'n.' })],
-    ['a register level off the list', offLevel],
-    ['an empty register explanation', analysis({ register: { level: '中性', explanation: '' } })],
-    ['an american status off the list', offStatus],
-    ['no american evidence', analysis({ americanEnglish: { status: 'shared', explanation: 'x', evidence: [] } })],
-    ['one example', analysis({ examples: ['Only one.'] })],
-    ['three examples', analysis({ examples: ['One.', 'Two.', 'Three.'] })],
-    ['an empty pronunciation note', analysis({ pronunciation: { slowIpa: '/a/', fastIpa: '/a/', notes: '' } })],
-    ['empty usage notes', analysis({ usageNotes: '' })],
-    ['a short history', analysis({ history: 'From Latin.' })],
-    ['a short mnemonic', analysis({ mnemonic: 'Sticky.' })],
-    ['a short image prompt', analysis({ imagePrompt: 'An eye with gunk.' })],
-    ['a word family entry without Chinese', analysis({ wordFamily: [{ word: 'gunky', pos: 'adj', chinese: 'sticky' }] })],
-    ['an empty string in the forms', analysis({ forms: [''] })],
-    // The retired shallow field: an analysis still carrying it was never migrated to the full standard.
-    ['a leftover memoryHook', { ...analysis(), memoryHook: 'Gunk is any sticky mess.' }],
-  ];
-  for (const [name, value] of broken) assert.equal(isDetailedWordAnalysis(value), false, name);
-});
+const EYE_GUNK_IPA = EYE_GUNK_ANALYSIS.pronunciation!.fastIpa;
 
 const rawTheme = () => ({
   version: 1 as const,
@@ -84,8 +31,8 @@ const rawTheme = () => ({
     sourceKind: 'video' as const,
     accent: 'violet' as const,
     words: [
-      { id: '01', word: 'eye gunk', ipa: '/aɪ ˈɡʌŋk/', chinese: '眼屎', image: 'vocab/body-fluids/01.webp', analysis: analysis() },
-      { id: '02', word: 'earwax', ipa: '/ˈɪrˌwæks/', chinese: '耳屎', image: 'vocab/body-fluids/02.webp', analysis: analysis({ pronunciation: { slowIpa: '/ˈɪrˌwæks/', fastIpa: '/ˈɪrˌwæks/', notes: 'Two clear beats.' } }) },
+      { id: '01', word: 'eye gunk', ipa: EYE_GUNK_IPA, chinese: '眼屎', image: 'vocab/body-fluids/01.webp', analysis: analysis() },
+      { id: '02', word: 'eye gunk', ipa: '/ˈɪrˌwæks/', chinese: '眼屎', image: 'vocab/body-fluids/02.webp', analysis: analysis('/ˈɪrˌwæks/') },
     ],
   }],
 });
@@ -128,7 +75,9 @@ function scratchRepo() {
   mkdirSync(join(root, 'content', 'vocab-source'), { recursive: true });
   mkdirSync(join(root, 'public', 'vocab', 'body-fluids'), { recursive: true });
   cpSync(join(repoRoot, 'scripts', 'build-vocab-catalog.mjs'), join(root, 'scripts', 'build-vocab-catalog.mjs'));
-  cpSync(join(repoRoot, 'scripts', 'offline', 'word-analysis-contract.mjs'), join(root, 'scripts', 'offline', 'word-analysis-contract.mjs'));
+  mkdirSync(join(root, 'server', 'src'), { recursive: true });
+  cpSync(join(repoRoot, 'scripts', 'offline', 'sentence-analysis-contract.mjs'), join(root, 'scripts', 'offline', 'sentence-analysis-contract.mjs'));
+  cpSync(join(repoRoot, 'server', 'src', 'sentence-analysis.ts'), join(root, 'server', 'src', 'sentence-analysis.ts'));
   writeFileSync(join(root, 'public', 'vocab', 'body-fluids', '01.webp'), 'fake-webp');
   writeFileSync(join(root, 'public', 'vocab', 'body-fluids', '02.webp'), 'fake-webp');
   return root;
@@ -149,7 +98,9 @@ test('the build script merges a valid fragment and refuses a broken one without 
     assert.equal(catalog.themes.length, 1);
     assert.equal(catalog.themes[0].words.length, 2);
 
-    const brokenFragment = { ...fragment, words: [{ ...fragment.words[0], analysis: analysis({ examples: ['Only one.'] }) }, fragment.words[1]] };
+    assert.match(catalog.themes[0].words[0].analysisRev, /^[0-9a-f]{12}$/, 'each word is stamped with its analysis version');
+
+    const brokenFragment = { ...fragment, words: [{ ...fragment.words[0], analysis: { ...analysis(), translation: '' } }, fragment.words[1]] };
     writeFileSync(join(root, 'content', 'vocab-source', 'body-fluids.json'), JSON.stringify(brokenFragment));
     const refused = runBuild(root);
     assert.equal(refused.status, 1);
@@ -177,6 +128,23 @@ test('the build script keeps a string description and refuses a non-string one',
     assert.match(refused.stderr, /description must be a non-empty string/);
     // The good catalog stands.
     assert.equal(JSON.parse(readFileSync(join(root, 'content', 'vocab-catalog.json'), 'utf8')).themes[0].description, '本主题海报为 AI 生成。');
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('the build script refuses a grammar excerpt that is not in the word', () => {
+  const root = scratchRepo();
+  try {
+    const fragment = { ...rawTheme().themes[0] };
+    const off = analysis();
+    const grammar = off.grammar!;
+    off.grammar = { ...grammar, points: [{ ...grammar.points[0], excerpt: 'earwax' }] };
+    fragment.words = [{ ...fragment.words[0], analysis: off }, fragment.words[1]];
+    writeFileSync(join(root, 'content', 'vocab-source', 'body-fluids.json'), JSON.stringify(fragment));
+    const refused = runBuild(root);
+    assert.equal(refused.status, 1);
+    assert.match(refused.stderr, /grammar excerpt not found verbatim/);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

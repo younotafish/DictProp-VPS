@@ -12,1233 +12,1833 @@
       "id": "01",
       "word": "contemptuous",
       "chinese": "轻蔑的",
-      "ipa": "kənˈtɛmptʃuəs",
+      "ipa": "/kənˈtɛmtʃuəs/",
       "image": "vocab/polite-insults/01.webp",
       "analysis": {
-        "sense": "Showing contempt — looking down on someone as worthless or beneath you; stronger and colder than just being rude.",
-        "definition": "Feeling or showing deep disrespect and scorn; treating someone or something as if it were worthless and beneath consideration.",
-        "forms": [
-          "contemptuously"
-        ],
-        "wordFamily": [
-          {
-            "word": "contempt",
-            "pos": "noun",
-            "chinese": "轻蔑；藐视"
-          },
-          {
-            "word": "contemptible",
-            "pos": "adjective",
-            "chinese": "可鄙的；卑劣的"
-          }
-        ],
-        "synonyms": [
-          "scornful",
-          "disdainful",
-          "dismissive"
-        ],
-        "antonyms": [
-          "respectful",
-          "admiring",
-          "humble"
-        ],
-        "confusables": [
-          "contemptible",
-          "contentious"
-        ],
-        "examples": [
-          "She gave him a contemptuous look and walked away without a word.",
-          "His contemptuous tone made it clear he thought the idea was beneath him."
-        ],
-        "history": "源自拉丁语 contemptus（被轻视的），来自动词 contemnere（藐视、看不起），由 con- 加 temnere（轻视）构成；英语里 contempt 先指『藐视法庭』式的公然不敬，后泛指对人对事的深度轻蔑，contemptuous 就是『满脸写着看不起』的形容词。",
-        "mnemonic": "contemptuous 的核心画面是『鼻子朝天』：把对方 contempt（轻蔑）满满地写在脸上——记住 contempt 这个名词，形容词自然就出来了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Contemptuous' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气较重、偏正式，多用于描写神态、语气和评论；日常口头骂人更常用 rude 或 dismissive，contemptuous 是『杀伤力升级版』。"
-        },
+        "translation": "轻蔑的；鄙视的；不屑的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国新闻、评论和日常书面语里描写轻蔑神态的标准词。",
+          "explanation": "Yes — contemptuous is standard American English for showing that you think someone is worthless or beneath you; it is a fairly formal, educated word.",
           "evidence": [
-            "美国评论中常见 a contemptuous look / a contemptuous dismissal",
-            "美剧和新闻里描写政客神态时常用 contemptuous"
+            "Common in writing and news (a contemptuous tone, contemptuous of the law).",
+            "In casual speech Americans more often say looked down on or acted like he was better than us.",
+            "Often confused with contemptible, which means 'deserving contempt'."
           ]
         },
+        "terms": [
+          {
+            "term": "contemptuous",
+            "chinese": "轻蔑的；鄙视的",
+            "ipa": "/kənˈtɛmptʃuəs/",
+            "originalMeaning": "Showing a strong feeling that someone or something is worthless, stupid, or beneath your respect. Formal and strongly negative.",
+            "synonyms": [
+              "scornful",
+              "disdainful",
+              "derisive",
+              "sneering"
+            ],
+            "antonyms": [
+              "respectful",
+              "admiring",
+              "deferential"
+            ],
+            "examples": [
+              "She gave the reporter a contemptuous look and walked away without answering.",
+              "His contemptuous comments about service workers cost him the election."
+            ],
+            "historicalEvolution": "From Medieval Latin contemptuosus, from Latin contemptus 'scorn', from contemnere 'to despise'. In the 1500s it could mean either 'scornful' or 'despicable'; by the 1700s the 'despicable' sense had passed to contemptible."
+          },
+          {
+            "term": "contemptuous of",
+            "chinese": "蔑视……；看不起……",
+            "ipa": "/kənˈtɛmptʃuəs əv/",
+            "originalMeaning": "Openly scornful of a person, group, rule, or idea; of is the standard preposition.",
+            "synonyms": [
+              "scornful of",
+              "dismissive of",
+              "disdainful of"
+            ],
+            "antonyms": [
+              "respectful of",
+              "in awe of"
+            ],
+            "examples": [
+              "The CEO was openly contemptuous of anyone without an Ivy League degree.",
+              "Critics say the agency has been contemptuous of public opinion."
+            ],
+            "historicalEvolution": "Contemptuous of follows the older pattern scornful of and has been the usual construction since the eighteenth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈtɛmp tʃu əs",
-          "fastIpa": "kənˈtɛmptʃuəs",
-          "notes": "重音在第二音节；-tuous 读 /tʃuəs/，不要逐字读成『图奥斯』；海报标音把这段写乱了，本卡已订正。"
+          "slowIpa": "/kən.ˈtɛmp.tʃu.əs/",
+          "fastIpa": "/kənˈtɛmtʃuəs/",
+          "carefulSpeakerGuide": "con-TEMP-chu-ous: four syllables, stress on TEMP. The first syllable is a weak kən. The t before u sounds like ch: temp-choo-us. The ending -əs is weak.",
+          "fastSpeechFeatures": [
+            "The p is often dropped between m and ch: /kənˈtɛmtʃuəs/.",
+            "The last two syllables may blend: /ˈtɛmtʃwəs/."
+          ],
+          "intonationAndChunking": "In a conTEMPtuous look, the stress falls on TEMP and LOOK, with LOOK carrying the final focus.",
+          "keyDifference": "Stress TEMP and say tu as choo, not too."
         },
-        "usageNotes": "contemptuous 和 contemptible 别混：前者是『摆出轻蔑的人』，后者是『值得被轻蔑的人或事』。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "contemptuous",
+              "explanation": "Used before a noun (a contemptuous smile) or after be (he was contemptuous). Complement: contemptuous of someone or something. Word family: contempt (uncountable noun, as in hold someone in contempt), contemptuously (adverb). Contemptible means 'deserving contempt': a contemptible lie, not a contemptuous lie."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up: in an upscale office lobby a well-dressed executive looks down his nose with a curled lip at a nervous young courier holding a package, cool daylight from tall windows; no text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kənˈtɛmtʃuəs/"
       }
     },
     {
       "id": "02",
       "word": "rude",
       "chinese": "粗鲁的",
-      "ipa": "rud",
+      "ipa": "/rud/",
       "image": "vocab/polite-insults/02.webp",
       "analysis": {
-        "sense": "Impolite and bad-mannered; the everyday, all-purpose word for behavior that shows no respect or consideration.",
-        "definition": "Not polite; having bad manners and showing a lack of respect or consideration for other people and their feelings.",
-        "forms": [
-          "rudely",
-          "rudeness"
-        ],
-        "wordFamily": [
-          {
-            "word": "rudeness",
-            "pos": "noun",
-            "chinese": "粗鲁；无礼"
-          }
-        ],
-        "synonyms": [
-          "impolite",
-          "disrespectful",
-          "discourteous"
-        ],
-        "antonyms": [
-          "polite",
-          "courteous",
-          "respectful"
-        ],
-        "confusables": [
-          "crude",
-          "lewd"
-        ],
-        "examples": [
-          "It's rude to stare at people on the train.",
-          "He was rude to the waiter for no reason at all."
-        ],
-        "history": "源自拉丁语 rudis（粗糙的、未加工的、没教养的），本指未经雕琢的原石；进入英语后从『粗糙』引申为『举止粗糙、没礼貌』，和 crude 同出一脉——没被文明『打磨』过，就是 rude。",
-        "mnemonic": "rudis 是『没打磨的原石』：rude 的人就像原石一样棱角扎人、没被礼貌打磨过——粗糙就是粗鲁。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Rude' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础、最万能的『没礼貌』，儿童教育里天天用（That's rude!）；语气直接但不粗俗，任何场合都能说。"
-        },
+        "translation": "粗鲁的；无礼的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是美国人教孩子礼貌时使用频率最高的词。",
+          "explanation": "Yes — rude is the most common everyday American word for impolite or offensive behavior.",
           "evidence": [
-            "美国父母常对孩子说 That's rude, say sorry",
-            "客服与学校场景里的标准用词 rude behavior"
+            "Core conversational word (That was so rude; Don't be rude).",
+            "Americans often say it's rude to plus a verb to state manners rules.",
+            "Rude awakening is a frequent fixed phrase with a different, figurative sense."
           ]
         },
+        "terms": [
+          {
+            "term": "rude",
+            "chinese": "粗鲁的；无礼的",
+            "ipa": "/rud/",
+            "originalMeaning": "Not polite; behaving or speaking in a way that is offensive, disrespectful, or inconsiderate toward others.",
+            "synonyms": [
+              "impolite",
+              "discourteous",
+              "disrespectful",
+              "ill-mannered"
+            ],
+            "antonyms": [
+              "polite",
+              "courteous",
+              "well-mannered"
+            ],
+            "examples": [
+              "It's rude to check your phone while someone is talking to you.",
+              "The server was so rude that we left without ordering dessert."
+            ],
+            "historicalEvolution": "From Old French rude, from Latin rudis 'rough, unformed, untaught'. In the 1300s it meant 'uneducated, coarse, unrefined'; the sense 'impolite, offensive' became dominant later."
+          },
+          {
+            "term": "rude to",
+            "chinese": "对……无礼",
+            "ipa": "/ˈrud tə/",
+            "originalMeaning": "Impolite toward a particular person; to names the person who receives the rudeness.",
+            "synonyms": [
+              "impolite to",
+              "disrespectful to",
+              "short with"
+            ],
+            "antonyms": [
+              "polite to",
+              "courteous to"
+            ],
+            "examples": [
+              "Don't be rude to your sister; she's trying to help.",
+              "He was rude to the flight attendant and got a warning from the crew."
+            ],
+            "historicalEvolution": "Rude to someone parallels kind to and polite to and has been standard since the eighteenth century."
+          },
+          {
+            "term": "rude awakening",
+            "chinese": "幡然醒悟；残酷的现实打击",
+            "ipa": "/ˈrud əˈweɪkənɪŋ/",
+            "originalMeaning": "A sudden, unpleasant discovery that a situation is worse than you believed; figurative, from being woken roughly.",
+            "synonyms": [
+              "reality check",
+              "wake-up call",
+              "shock"
+            ],
+            "antonyms": [
+              "pleasant surprise"
+            ],
+            "examples": [
+              "If you think college is easy, you're in for a rude awakening.",
+              "Their first electric bill in the new house was a rude awakening."
+            ],
+            "historicalEvolution": "Here rude keeps its old sense 'rough, violent'. The phrase was used literally in the nineteenth century and became mainly figurative in the twentieth."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rud",
-          "fastIpa": "rud",
-          "notes": "只有一个音节，u 读长音 /u/；结尾 d 要收住，别拖成两拍。"
+          "slowIpa": "/rud/",
+          "fastIpa": "/rud/",
+          "carefulSpeakerGuide": "RUDE: one syllable. Start with an American r, lips slightly rounded and tongue not touching the roof of the mouth; do not use l. The vowel is a long oo. Finish with a voiced d.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased before a consonant: rude to sounds like /ˈruʔ tə/ or /ˈrud̚ tə/.",
+            "The vowel is slightly longer before voiced d than it would be before t."
+          ],
+          "intonationAndChunking": "In That was so RUDE, the pitch falls sharply on RUDE. In rude awakening, the main stress is on WAK: a rude a-WAK-ening.",
+          "keyDifference": "Use a real r, not l, and keep the final d voiced so it is not heard as root."
         },
-        "usageNotes": "rude 是大词、总称：只是没礼貌用 rude 就够了；带轻蔑用 contemptuous，带顶撞用 insolent，别一上来就用重词。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "rude",
+              "explanation": "Used before a noun (a rude comment) or after be (that's rude). Comparative ruder, superlative rudest. Patterns: rude to someone, it's rude to do something, rude of someone to do something. Word family: rudeness (noun), rudely (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: at a café counter a man in a suit talks on his phone and waves the barista away with his hand while she tries to take his order, other customers glancing over, bright morning light; no text, letters, captions, logos or watermarks, nothing legible on the menu; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/rud/"
       }
     },
     {
       "id": "03",
       "word": "impolite",
       "chinese": "不礼貌的",
-      "ipa": "ˌɪmpəˈlaɪt",
+      "ipa": "/ˌɪmpəˈlaɪʔ/",
       "image": "vocab/polite-insults/03.webp",
       "analysis": {
-        "sense": "Not polite; showing bad manners, but in a milder, more matter-of-fact way than rude.",
-        "definition": "Not having or showing good manners; not polite, though usually less emotionally charged than rude.",
-        "forms": [
-          "impolitely"
-        ],
-        "wordFamily": [
-          {
-            "word": "polite",
-            "pos": "adjective",
-            "chinese": "礼貌的"
-          },
-          {
-            "word": "impoliteness",
-            "pos": "noun",
-            "chinese": "不礼貌"
-          }
-        ],
-        "synonyms": [
-          "rude",
-          "discourteous",
-          "ill-mannered"
-        ],
-        "antonyms": [
-          "polite",
-          "courteous",
-          "well-mannered"
-        ],
-        "confusables": [
-          "impolite 与 polite 只差前缀，别漏读 im-"
-        ],
-        "examples": [
-          "It's impolite to talk with your mouth full.",
-          "He didn't mean to be impolite — he just didn't know the custom."
-        ],
-        "history": "由 polite 加否定前缀 im- 构成；polite 源自拉丁语 politus（被磨光的、文雅的），来自动词 polire（擦亮、打磨）——礼貌就是被社会规范『打磨光亮』，impolite 就是还没磨好的那一面。",
-        "mnemonic": "impolite = im-（不）+ polite（礼貌的）：记不住长词时先记 polite，再加个『不』字头就成了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Impolite' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气比 rude 温和、客观，像在陈述事实而不是指责；写邮件或委婉提醒别人时更合适。"
-        },
+        "translation": "不礼貌的；失礼的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国学校、职场礼仪培训里的标准用词。",
+          "explanation": "Yes — impolite is understood and used in American English, but it is milder and more formal than rude, which is the everyday choice.",
           "evidence": [
-            "美国礼仪教材常用 impolite 指餐桌与手机礼仪",
-            "商务写作中委婉指出失礼行为时常用"
+            "Most common in the pattern it's impolite to plus a verb, explaining etiquette.",
+            "Sounds gentler and more reserved than rude; useful when you want to criticize softly.",
+            "In casual speech, not very polite or kind of rude is more natural."
           ]
         },
+        "terms": [
+          {
+            "term": "impolite",
+            "chinese": "不礼貌的；失礼的",
+            "ipa": "/ˌɪmpəˈlaɪt/",
+            "originalMeaning": "Not following accepted good manners; a milder, more formal word than rude.",
+            "synonyms": [
+              "rude",
+              "discourteous",
+              "ill-mannered",
+              "uncivil"
+            ],
+            "antonyms": [
+              "polite",
+              "courteous",
+              "gracious"
+            ],
+            "examples": [
+              "I didn't want to seem impolite, so I ate a little of everything my host offered.",
+              "Leaving without saying goodbye felt impolite, so she went back to thank them."
+            ],
+            "historicalEvolution": "Formed in the early 1600s from im- 'not' plus polite, from Latin politus 'polished'. It has always been the gentler counterpart to rude."
+          },
+          {
+            "term": "it's impolite to",
+            "chinese": "……是不礼貌的",
+            "ipa": "/ɪts ˌɪmpəˈlaɪt tə/",
+            "originalMeaning": "A set pattern for stating a rule of etiquette, followed by a base verb.",
+            "synonyms": [
+              "it's rude to",
+              "it's bad manners to"
+            ],
+            "antonyms": [
+              "it's polite to",
+              "it's good manners to"
+            ],
+            "examples": [
+              "In many cultures it's impolite to start eating before the host does.",
+              "My mom taught us that it's impolite to ask people how much they earn."
+            ],
+            "historicalEvolution": "The anticipatory it plus adjective plus to-infinitive pattern is long established; with impolite it is a staple of etiquette guides and parenting advice."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪm pə ˈlaɪt",
-          "fastIpa": "ˌɪmpəˈlaɪt",
-          "notes": "重音在第三音节 -lite；开头的 im- 轻读，中间 pə 弱化，别逐音节重读。"
+          "slowIpa": "/ˌɪm.pə.ˈlaɪt/",
+          "fastIpa": "/ˌɪmpəˈlaɪʔ/",
+          "carefulSpeakerGuide": "im-po-LITE: three syllables, main stress on LITE, lighter stress on IM. The middle syllable is a weak schwa. Use a clear l at the start of LITE.",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop before a pause or consonant: /ˌɪmpəˈlaɪʔ/.",
+            "In impolite to, the t of impolite merges with the t of to: /ˌɪmpəˈlaɪtə/."
+          ],
+          "intonationAndChunking": "In it's imPOlite to ask, the stresses fall on LITE and ASK, with ASK carrying the final focus.",
+          "keyDifference": "Stress the last syllable, LITE, not the first."
         },
-        "usageNotes": "和 rude 的分工：当面指责、情绪强时用 rude；客观描述、语气缓和时用 impolite。本主题里它是最『礼貌地骂人』的一个词。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "impolite",
+              "explanation": "Used before a noun (an impolite question) or after be (that was impolite). Very often in the pattern it's impolite to do something. Comparative more impolite. Word family: impoliteness (noun), impolitely (adverb). Do not confuse with impolitic, 'unwise'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: at a family dinner table a teenage boy reaches across the table and starts eating before anyone else while his grandmother, still serving, looks at him with mild disapproval, warm evening light; no text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌɪmpəˈlaɪʔ/"
       }
     },
     {
       "id": "04",
       "word": "cynical",
       "chinese": "愤世嫉俗的",
-      "ipa": "ˈsɪnɪkəl",
+      "ipa": "/ˈsɪnɪkl̩/",
       "image": "vocab/polite-insults/04.webp",
       "analysis": {
-        "sense": "Believing that people only act out of selfish interest; distrustful of sincerity and quick to assume the worst motives.",
-        "definition": "Distrusting or doubting people's honesty and goodness; believing that everyone acts only in their own self-interest.",
-        "forms": [
-          "cynically"
-        ],
-        "wordFamily": [
-          {
-            "word": "cynic",
-            "pos": "noun",
-            "chinese": "愤世嫉俗者；怀疑论者"
-          },
-          {
-            "word": "cynicism",
-            "pos": "noun",
-            "chinese": "愤世嫉俗；玩世不恭"
-          }
-        ],
-        "synonyms": [
-          "distrustful",
-          "skeptical",
-          "pessimistic"
-        ],
-        "antonyms": [
-          "trusting",
-          "optimistic",
-          "idealistic"
-        ],
-        "confusables": [
-          "clinical",
-          "cyclical"
-        ],
-        "examples": [
-          "Don't be so cynical — some people really do just want to help.",
-          "Years in politics made him cynical about every promise he heard."
-        ],
-        "history": "源自古希腊犬儒学派（Cynics）：创始人第欧根尼主张抛弃世俗欲望、像狗（希腊语 kyon，狗）一样活着，后人用 cynic 称这类看破世情的人；词义逐渐变成『不相信任何人的动机是善的』，即今天的愤世嫉俗。",
-        "mnemonic": "cynical 的祖先是希腊语里『狗』派哲学家：第欧根尼看破红尘、谁的面子都不给——不信人善，就是 cynical。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cynical' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都常用，多形容态度、评论和媒体口吻；它骂的不是没礼貌，而是『把世界想得太坏』。"
-        },
+        "translation": "愤世嫉俗的；对人性持怀疑态度的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 gloss『愤世嫉俗的』可用，但美式核心义更具体：不相信他人的真诚与善意，本卡 sense 已按此收录。",
+          "explanation": "Yes — cynical is very common in American English for believing that people act only out of self-interest and distrusting their motives.",
           "evidence": [
-            "美国政治评论中常见 cynical about politics",
-            "日常对话 Don't be so cynical 是高频句"
+            "Frequent in political talk (voters are cynical about Washington).",
+            "Also used for actions done for selfish gain: a cynical ploy, a cynical marketing move.",
+            "Not the same as skeptical, which means 'doubting until shown evidence' and is more neutral."
           ]
         },
+        "terms": [
+          {
+            "term": "cynical",
+            "chinese": "愤世嫉俗的；不相信人性的",
+            "ipa": "/ˈsɪnɪkəl/",
+            "originalMeaning": "Believing that people are motivated mainly by selfishness and distrusting their sincerity or good intentions.",
+            "synonyms": [
+              "distrustful",
+              "jaded",
+              "world-weary",
+              "skeptical"
+            ],
+            "antonyms": [
+              "idealistic",
+              "trusting",
+              "naive"
+            ],
+            "examples": [
+              "After years of broken promises, he's become cynical about politicians.",
+              "Don't be so cynical; some people really do volunteer just to help."
+            ],
+            "historicalEvolution": "From the Cynics, ancient Greek philosophers who scorned wealth and convention, from Greek kynikos 'doglike', apparently a nickname for their rough lifestyle. By the 1600s cynical meant 'sneering, faultfinding', and later 'distrusting human sincerity'."
+          },
+          {
+            "term": "cynical about",
+            "chinese": "对……持怀疑态度",
+            "ipa": "/ˈsɪnɪkəl əˈbaʊt/",
+            "originalMeaning": "Distrustful of the motives or value of a particular person, group, or idea.",
+            "synonyms": [
+              "jaded about",
+              "distrustful of",
+              "skeptical of"
+            ],
+            "antonyms": [
+              "idealistic about",
+              "hopeful about"
+            ],
+            "examples": [
+              "A lot of young people are cynical about the housing market.",
+              "She's cynical about online reviews because so many are fake."
+            ],
+            "historicalEvolution": "Cynical about grew common in the twentieth century as the word moved from philosophy to everyday attitude."
+          },
+          {
+            "term": "cynical ploy",
+            "chinese": "别有用心的伎俩",
+            "ipa": "/ˈsɪnɪkəl ˈplɔɪ/",
+            "originalMeaning": "A clever action done for selfish advantage while pretending to have better motives; common in politics and business commentary.",
+            "synonyms": [
+              "self-serving move",
+              "publicity stunt",
+              "calculated move"
+            ],
+            "antonyms": [
+              "sincere gesture",
+              "genuine effort"
+            ],
+            "examples": [
+              "Critics called the tax rebate a cynical ploy to win votes.",
+              "The sudden discount looked like a cynical ploy to clear old stock."
+            ],
+            "historicalEvolution": "Here cynical describes an act rather than an attitude; the phrase became a common journalistic collocation in the late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɪ nɪ kəl",
-          "fastIpa": "ˈsɪnɪkəl",
-          "notes": "重音在第一音节；cy 读 /sɪ/，别按字母读成『凯』。"
+          "slowIpa": "/ˈsɪn.ɪ.kəl/",
+          "fastIpa": "/ˈsɪnɪkl̩/",
+          "carefulSpeakerGuide": "CYN-i-cal: three syllables, stress on the first. The c is s, and the y is short i: SIN-i-kul. End with a dark l.",
+          "fastSpeechFeatures": [
+            "The ending -cal becomes a syllabic dark l: /kl̩/.",
+            "In cynical about, the l links into about: /ˈsɪnɪkləˈbaʊt/."
+          ],
+          "intonationAndChunking": "In Don't be so CYNical, the peak falls on CYN. In a cynical PLOY, PLOY carries the final focus.",
+          "keyDifference": "Start with s and short i, SIN-, not sigh- or kin-."
         },
-        "usageNotes": "cynical 不是一般的『悲观』：pessimistic 是觉得结果会坏，cynical 是觉得人心本来就坏、动机都不纯——骂人时后者更伤人。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "cynical",
+              "explanation": "Used before a noun (a cynical view, a cynical move) or after be (he's cynical). Complement: cynical about something. Word family: cynic (person), cynicism (noun), cynically (adverb). It can describe a person's attitude or an action done for selfish reasons."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a living room a middle-aged man sits back on the couch with arms crossed and a skeptical half-smile, rolling his eyes at a politician speaking on the TV, evening lamplight; no text, letters, captions, logos or watermarks, nothing legible on the screen; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsɪnɪkl̩/"
       }
     },
     {
       "id": "05",
       "word": "sarcastic",
       "chinese": "讽刺的",
-      "ipa": "sɑrˈkæstɪk",
+      "ipa": "/sɚˈkæstɪk/",
       "image": "vocab/polite-insults/05.webp",
       "analysis": {
-        "sense": "Using words that mean the opposite of what you say, in a mocking way meant to criticize or make fun of someone.",
-        "definition": "Marked by sarcasm; saying the opposite of what you mean in a tone that mocks, criticizes, or wounds.",
-        "forms": [
-          "sarcastically"
-        ],
-        "wordFamily": [
-          {
-            "word": "sarcasm",
-            "pos": "noun",
-            "chinese": "讽刺；挖苦"
-          }
-        ],
-        "synonyms": [
-          "mocking",
-          "snide",
-          "ironic"
-        ],
-        "antonyms": [
-          "sincere",
-          "genuine",
-          "straightforward"
-        ],
-        "confusables": [
-          "ironic",
-          "sardonic"
-        ],
-        "examples": [
-          "Oh, great, another meeting — he said in a sarcastic tone.",
-          "Stop being sarcastic and just tell me what you really think."
-        ],
-        "history": "源自希腊语 sarkazein（撕肉、咬牙切齿地说话），来自 sarx（肉）；sarcasm 字面就是『用话撕肉』——话里带钩、专门戳人，这正是讽刺挖苦的杀伤力来源，sarcastic 是它的形容词。",
-        "mnemonic": "sarcastic 的词根是『撕肉』：讽刺的话就像带倒钩，听着是夸、实则撕下一块肉——疼，就是对了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sarcastic' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常超高频，形容语气、回复和段子都行；注意它本身是中性描述词，说别人 sarcastic 未必是夸奖。"
-        },
+        "translation": "讽刺的；挖苦的；说反话的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音用的是英式不发 r 的读法，本卡按美式带 r 的 sɑrˈkæstɪk 收录。",
+          "explanation": "Yes — sarcastic is the everyday American word for saying the opposite of what you mean to mock or show annoyance; sarcasm is central to American humor.",
           "evidence": [
-            "美剧里描写语气的高频词 a sarcastic comment",
-            "美国人自嘲时常说 Sorry, I was being sarcastic"
+            "Extremely common in conversation (Are you being sarcastic?; I was being sarcastic).",
+            "Online, Americans mark it with /s or point it out with Sarcasm aside.",
+            "Can be playful between friends or hurtful, depending on tone."
           ]
         },
+        "terms": [
+          {
+            "term": "sarcastic",
+            "chinese": "讽刺的；挖苦的",
+            "ipa": "/sɑrˈkæstɪk/",
+            "originalMeaning": "Saying the opposite of what you mean in a mocking tone, to show annoyance, criticize, or be funny at someone's expense.",
+            "synonyms": [
+              "mocking",
+              "sardonic",
+              "ironic",
+              "snarky"
+            ],
+            "antonyms": [
+              "sincere",
+              "earnest",
+              "genuine"
+            ],
+            "examples": [
+              "When I told him we'd be stuck in traffic for two hours, he said, \"Oh, great,\" in a sarcastic voice.",
+              "My teenage daughter is so sarcastic that I can never tell if she's joking."
+            ],
+            "historicalEvolution": "From sarcasm, via Late Latin from Greek sarkasmos, from sarkazein 'to tear flesh, to sneer', from sarx 'flesh'. Sarcastic appears in the late 1600s."
+          },
+          {
+            "term": "sarcastic remark",
+            "chinese": "讽刺的话",
+            "ipa": "/sɑrˈkæstɪk rɪˈmɑrk/",
+            "originalMeaning": "A comment that uses mocking irony to criticize or tease.",
+            "synonyms": [
+              "snide comment",
+              "dig",
+              "jab",
+              "wisecrack"
+            ],
+            "antonyms": [
+              "sincere compliment"
+            ],
+            "examples": [
+              "She made a sarcastic remark about my cooking, and the whole table laughed.",
+              "His sarcastic remarks in meetings are starting to annoy the team."
+            ],
+            "historicalEvolution": "A common collocation since the nineteenth century, alongside sarcastic comment and sarcastic tone."
+          },
+          {
+            "term": "being sarcastic",
+            "chinese": "在说反话；在讽刺",
+            "ipa": "/ˈbiɪŋ sɑrˈkæstɪk/",
+            "originalMeaning": "Speaking sarcastically at this moment, as opposed to being a sarcastic person; often used to clarify that a remark was not literal.",
+            "synonyms": [
+              "joking",
+              "kidding",
+              "not being serious"
+            ],
+            "antonyms": [
+              "being serious",
+              "being sincere"
+            ],
+            "examples": [
+              "Relax, I was being sarcastic; I love your haircut.",
+              "Are you being sarcastic, or do you actually want to go?"
+            ],
+            "historicalEvolution": "Uses the progressive be being plus adjective to describe temporary behavior; very common in American conversation and online since the late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɑr ˈkæs tɪk",
-          "fastIpa": "sɑrˈkæstɪk",
-          "notes": "重音在第二音节；美式读法第一个 r 要发出来，sar- 读 /sɑr/，别读成英式的 /sɑː/。"
+          "slowIpa": "/sɑr.ˈkæs.tɪk/",
+          "fastIpa": "/sɚˈkæstɪk/",
+          "carefulSpeakerGuide": "sar-CAS-tic: three syllables, stress on CAS with the flat American a of cat. The first syllable has an American r. End with a clear k.",
+          "fastSpeechFeatures": [
+            "The first syllable often reduces to /sɚ/.",
+            "The stressed æ is raised and lengthened in many American accents before s."
+          ],
+          "intonationAndChunking": "In Are you being sarCAStic?, CAS carries the peak and the pitch rises at the end. In I was being sarcastic, the peak is on CAS and falls.",
+          "keyDifference": "Stress CAS and use the flat a of cat: sar-KAS-tic."
         },
-        "usageNotes": "sarcastic 和 ironic 别混：ironic 是『有反讽意味的』（可不针对人），sarcastic 专门指带嘲讽、冲着人去的挖苦。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sarcastic",
+              "explanation": "Used before a noun (a sarcastic comment) or after be (he's sarcastic). With the progressive, be being sarcastic describes one remark rather than a trait. Patterns: sarcastic about something, sarcastic to someone. Word family: sarcasm (uncountable noun), sarcastically (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a car stuck in heavy traffic a young woman in the passenger seat gives a wide, fake smile and a slow thumbs-up to the driver while traffic stretches ahead, overcast daylight; no text, letters, captions, logos or watermarks, no legible signs or plates; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/sɚˈkæstɪk/"
       }
     },
     {
       "id": "06",
       "word": "snide",
       "chinese": "挖苦的",
-      "ipa": "snaɪd",
+      "ipa": "/snaɪd/",
       "image": "vocab/polite-insults/06.webp",
       "analysis": {
-        "sense": "Unkind and insulting in an indirect, sneering way; a snide remark puts someone down while pretending to be casual.",
-        "definition": "Demeaning or derogatory in a sly, indirect way; used especially for remarks that insult someone under the surface.",
-        "forms": [
-          "snidely"
-        ],
-        "wordFamily": [
-          {
-            "word": "snideness",
-            "pos": "noun",
-            "chinese": "刻薄；阴损"
-          }
-        ],
-        "synonyms": [
-          "sneering",
-          "derogatory",
-          "sarcastic"
-        ],
-        "antonyms": [
-          "kind",
-          "complimentary",
-          "sincere"
-        ],
-        "confusables": [
-          "snide 与 sneer 形近义近，注意拼写"
-        ],
-        "examples": [
-          "He made a snide remark about her accent during the meeting.",
-          "Ignore the snide comments online — they're not worth your time."
-        ],
-        "history": "来源不明的 19 世纪俚语，最早在英国学生与市井俚语里指『假货、冒牌货』，后在美国口语里固定为『阴损挖苦的』，专指那种不当面骂、却字字贬人的 remark 与 comment。",
-        "mnemonic": "snide 就像 sneer（冷笑）压低声音的版本：不明着骂，专在旁边阴一句——阴损感就是它的记忆点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Snide' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语里专修饰 remark/comment/aside 这类『阴话』；语气比 sarcastic 更阴、更不友好。"
-        },
+        "translation": "冷嘲热讽的；暗含讥讽的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，在美国口语和新闻里形容阴损评论非常常见，固定搭配 snide remark/comment 已完全美式化。",
+          "explanation": "Yes — snide is used in American English for mean, sneering remarks made indirectly, especially in snide remark and snide comment.",
           "evidence": [
-            "美国媒体常用 snide remark / snide comment",
-            "日常对话里指网上阴损留言时常用"
+            "Almost always appears in snide remark, snide comment, or snide tone.",
+            "Slightly educated register; in casual speech snarky or passive-aggressive often covers similar ground.",
+            "Implies hidden or sideways meanness rather than open rudeness."
           ]
         },
+        "terms": [
+          {
+            "term": "snide",
+            "chinese": "冷嘲热讽的；暗讽的",
+            "ipa": "/snaɪd/",
+            "originalMeaning": "Mocking or insulting in an indirect, sly, and mean-spirited way, often disguised as a casual comment.",
+            "synonyms": [
+              "sneering",
+              "snarky",
+              "nasty",
+              "derogatory"
+            ],
+            "antonyms": [
+              "kind",
+              "sincere",
+              "complimentary"
+            ],
+            "examples": [
+              "He kept making snide jokes about my old car until I asked him to stop.",
+              "Her tone was polite, but the comment underneath was pretty snide."
+            ],
+            "historicalEvolution": "Of uncertain origin; it first appeared in the 1850s as slang for 'counterfeit, sham' (snide coins). By the early twentieth century it meant 'mean, sneering', the only common sense today."
+          },
+          {
+            "term": "snide remark",
+            "chinese": "冷嘲热讽的话",
+            "ipa": "/ˈsnaɪd rɪˈmɑrk/",
+            "originalMeaning": "A sly, mocking comment meant to belittle someone, often made in passing.",
+            "synonyms": [
+              "dig",
+              "jab",
+              "backhanded comment",
+              "cheap shot"
+            ],
+            "antonyms": [
+              "genuine compliment"
+            ],
+            "examples": [
+              "My aunt made a snide remark about my weight at Thanksgiving.",
+              "The senator ignored the snide remarks and stuck to her point."
+            ],
+            "historicalEvolution": "The pairing with remark and comment became fixed in the twentieth century and now accounts for most uses of the word."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "snaɪd",
-          "fastIpa": "snaɪd",
-          "notes": "只有一个音节，sn- 开头连读，别在 s 后面加元音读成『斯奈德』两拍半。"
+          "slowIpa": "/snaɪd/",
+          "fastIpa": "/snaɪd/",
+          "carefulSpeakerGuide": "SNIDE: one syllable, rhymes with side. Start sn with no vowel between s and n. Glide ah-ee and finish with a voiced d.",
+          "fastSpeechFeatures": [
+            "In snide remark, the d is unreleased before r: /ˈsnaɪd̚ rɪˈmɑrk/.",
+            "The vowel is long before the voiced d."
+          ],
+          "intonationAndChunking": "In a SNIDE reMARK, both words take stress, with the final focus on MARK unless snide is being contrasted.",
+          "keyDifference": "Do not insert a vowel in sn-: SNIDE, not suh-nide."
         },
-        "usageNotes": "snide 的关键是『间接』：当面大骂不叫 snide，笑里藏刀、借题发挥的贬损才叫 snide remarks。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "snide",
+              "explanation": "Most often before a noun (a snide remark, snide comments), less often after be (that was snide). Comparative snider or more snide. Adverb snidely. It usually describes words or tone rather than a person's whole character."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: at an office desk a smirking coworker leans over a cubicle wall muttering a side comment, while the young woman at the desk stiffens with an uncomfortable, hurt expression, fluorescent office light; no text, letters, captions, logos or watermarks, nothing legible on screens; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/snaɪd/"
       }
     },
     {
       "id": "07",
       "word": "patronizing",
       "chinese": "屈尊俯就的",
-      "ipa": "ˈpeɪtrəˌnaɪzɪŋ",
+      "ipa": "/ˈpeɪtrəˌnaɪzɪŋ/",
       "image": "vocab/polite-insults/07.webp",
       "analysis": {
-        "sense": "Treating someone as if you were smarter or better than them, in a way that pretends to be kind or helpful.",
-        "definition": "Showing an attitude of superiority toward someone, treating them as less intelligent or less important while appearing kind or helpful.",
-        "forms": [
-          "patronizingly"
-        ],
-        "wordFamily": [
-          {
-            "word": "patronize",
-            "pos": "verb",
-            "chinese": "屈尊俯就地对待；光顾"
-          },
-          {
-            "word": "patron",
-            "pos": "noun",
-            "chinese": "赞助人；老顾客"
-          }
-        ],
-        "synonyms": [
-          "condescending",
-          "superior",
-          "smug"
-        ],
-        "antonyms": [
-          "respectful",
-          "humble",
-          "egalitarian"
-        ],
-        "confusables": [
-          "condescending"
-        ],
-        "examples": [
-          "Don't talk to me in that patronizing tone — I know how this works.",
-          "Her patronizing smile made the whole team uncomfortable."
-        ],
-        "history": "源自拉丁语 patronus（保护人、赞助人），来自 pater（父亲）；古罗马的 patron 对门客居高临下地施恩，patronizing 就继承了这种『像长辈施恩一样对你说话』的姿态——表面和气，骨子里高人一等。",
-        "mnemonic": "patron 是『金主爸爸』：patronizing 就是用金主爸爸对下人的口气跟你说话——和气只是包装。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Patronizing' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场与日常都常用，是指出『态度居高临下』时最精准的词之一；海报 gloss『高人一等的』意思对，本卡改用更贴切的『屈尊俯就的』与 condescending 区分。"
-        },
+        "translation": "以恩人自居的；居高临下的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，但读音有别：美式重读 pei-（/ˈpeɪ-/），海报给的是英式 /ˈpæ-/ 读法，本卡按美式收录。",
+          "explanation": "Yes — patronizing is common in American English for talking to someone as if they were less intelligent; Americans pronounce it PAY-truh-nizing, unlike the British PAT-ruh-nizing.",
           "evidence": [
-            "美国职场反馈中常见 a patronizing tone",
-            "美式词典标注 patronize 首选读法为 /ˈpeɪtrəˌnaɪz/"
+            "Frequent in workplace and relationship complaints (a patronizing tone, Don't patronize me).",
+            "American spelling uses -ize; British English allows patronising.",
+            "Close to condescending; patronizing more often suggests fake kindness or over-explaining."
           ]
         },
+        "terms": [
+          {
+            "term": "patronizing",
+            "chinese": "以恩人自居的；居高临下的",
+            "ipa": "/ˈpeɪtrəˌnaɪzɪŋ/",
+            "originalMeaning": "Treating someone as though they are less intelligent or capable than you, often while appearing kind or helpful.",
+            "synonyms": [
+              "condescending",
+              "talking down",
+              "superior",
+              "belittling"
+            ],
+            "antonyms": [
+              "respectful",
+              "humble",
+              "egalitarian"
+            ],
+            "examples": [
+              "The salesman's patronizing explanation of how a phone works made my mom furious.",
+              "It's patronizing to assume older employees can't learn new software."
+            ],
+            "historicalEvolution": "From patronize, from patron, from Latin patronus 'protector', from pater 'father'. To patronize meant 'to support as a patron' in the 1500s; by the late 1700s it also meant 'to treat with an air of condescension', as a patron might a dependent."
+          },
+          {
+            "term": "patronize",
+            "chinese": "以居高临下的态度对待",
+            "ipa": "/ˈpeɪtrəˌnaɪz/",
+            "originalMeaning": "To speak to or treat someone as if they were less intelligent or important; also, separately, to be a regular customer of a business.",
+            "synonyms": [
+              "talk down to",
+              "condescend to",
+              "belittle"
+            ],
+            "antonyms": [
+              "respect",
+              "treat as an equal"
+            ],
+            "examples": [
+              "Don't patronize me; I know exactly what the contract says.",
+              "She felt the doctor was patronizing her by not answering her questions directly."
+            ],
+            "historicalEvolution": "The verb kept both its 'support as a customer or sponsor' sense and the later 'treat condescendingly' sense; in conversation the condescending meaning is now the more common."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpeɪ trə ˌnaɪ zɪŋ",
-          "fastIpa": "ˈpeɪtrəˌnaɪzɪŋ",
-          "notes": "美式重音在第一音节，pa- 读 /peɪ/，不是英式的 /pæ/；-izing 轻重分明，别拖长。"
+          "slowIpa": "/ˈpeɪ.trə.ˌnaɪ.zɪŋ/",
+          "fastIpa": "/ˈpeɪtrəˌnaɪzɪŋ/",
+          "carefulSpeakerGuide": "PA-tron-iz-ing: four syllables, main stress on PA (said PAY), secondary on NIZ. The second syllable is a weak trə. The z in -izing is voiced, not s.",
+          "fastSpeechFeatures": [
+            "The tr cluster is affricated, sounding close to /tʃr/: PAY-chruh-nize-ing.",
+            "The final -ing is a clear velar nasal, not -in in careful speech."
+          ],
+          "intonationAndChunking": "In Don't be so PAtronizing, the peak falls on PA. In a patronizing TONE, TONE carries the final focus.",
+          "keyDifference": "Say PAY, not PAT, as Americans do, and keep the z voiced."
         },
-        "usageNotes": "patronize 还有『光顾（店铺）』的中性义：We patronize that café 是夸店，不是骂人；形容态度时才是贬义，靠语境分。"
+        "grammar": {
+          "structure": "Adjective (gradable), from the present participle of patronize",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "patronizing",
+              "explanation": "An -ing adjective describing behavior that patronizes: a patronizing tone, she's being patronizing. Pattern: it's patronizing to do something, patronizing toward someone. Gradable (very, a little). Related: patronize (verb, transitive: patronize someone), patronizingly (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in an electronics store a young salesman leans in with an exaggerated, slow, overly sweet explanation, pointing at a phone's screen, while an older woman listens with a flat, unimpressed expression, bright store lighting; no text, letters, captions, logos or watermarks, nothing legible on screens; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpeɪtrəˌnaɪzɪŋ/"
       }
     },
     {
       "id": "08",
       "word": "condescending",
       "chinese": "居高临下的",
-      "ipa": "ˌkɑndəˈsɛndɪŋ",
+      "ipa": "/ˌkɑndəˈsɛndɪŋ/",
       "image": "vocab/polite-insults/08.webp",
       "analysis": {
-        "sense": "Behaving as if you are better or more important than other people; talking down to them.",
-        "definition": "Having or showing an attitude of superiority; treating others as if they were less intelligent, important, or capable.",
-        "forms": [
-          "condescendingly"
-        ],
-        "wordFamily": [
-          {
-            "word": "condescend",
-            "pos": "verb",
-            "chinese": "屈尊；俯就"
-          },
-          {
-            "word": "condescension",
-            "pos": "noun",
-            "chinese": "居高临下；屈尊"
-          }
-        ],
-        "synonyms": [
-          "patronizing",
-          "supercilious",
-          "haughty"
-        ],
-        "antonyms": [
-          "humble",
-          "respectful",
-          "modest"
-        ],
-        "confusables": [
-          "patronizing",
-          "descending"
-        ],
-        "examples": [
-          "He gave a condescending laugh and explained it like I was five.",
-          "I hate that condescending voice customer service sometimes uses."
-        ],
-        "history": "源自拉丁语 condescendere（一起降下来），由 con-（一起）加 descendere（下降）构成，本义中性，指地位高的人『屈尊降格』与人交往；到 18 世纪后词义翻转为贬义，专指那种摆明了『我纡尊降贵跟你说话』的姿态。",
-        "mnemonic": "condescend 字面是『降下来跟你说话』：他把『降』这个动作做给你看，居高临下就藏在这个『降』里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Condescending' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都常用，Explain it like I'm five 式的讲解最容易被贴这个标签；语气比 rude 重、比 contemptuous 轻。"
-        },
+        "translation": "居高临下的；高人一等的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音首音节用英式 /kɒn/，本卡按美式 /kɑn/ 收录。",
+          "explanation": "Yes — condescending is the standard American word for acting superior and talking down to people; it is very common in everyday complaints.",
           "evidence": [
-            "美国职场与社交媒体高频词 a condescending tone",
-            "日常抱怨 He was so condescending 非常常见"
+            "Frequent in conversation and reviews (a condescending tone, so condescending).",
+            "The phrasal verb talk down to is the casual equivalent.",
+            "Slightly broader than patronizing: it covers any attitude of superiority, not only fake kindness."
           ]
         },
+        "terms": [
+          {
+            "term": "condescending",
+            "chinese": "居高临下的；高人一等的",
+            "ipa": "/ˌkɑndəˈsɛndɪŋ/",
+            "originalMeaning": "Showing that you think you are better, smarter, or more important than others, especially in the way you speak to them.",
+            "synonyms": [
+              "patronizing",
+              "superior",
+              "haughty",
+              "snooty"
+            ],
+            "antonyms": [
+              "respectful",
+              "humble",
+              "modest"
+            ],
+            "examples": [
+              "His condescending tone made it clear he thought we were all beginners.",
+              "I asked a simple question, and she gave me a condescending smile."
+            ],
+            "historicalEvolution": "From condescend, from Late Latin condescendere 'to stoop', from con- plus descendere 'to come down'. In the 1300s it meant 'to graciously lower oneself to an inferior's level', often as praise; by the 1700s the sense of showing superiority dominated."
+          },
+          {
+            "term": "condescending tone",
+            "chinese": "居高临下的语气",
+            "ipa": "/ˌkɑndəˈsɛndɪŋ ˈtoʊn/",
+            "originalMeaning": "A way of speaking that signals you think the listener is inferior or slow.",
+            "synonyms": [
+              "patronizing tone",
+              "superior attitude"
+            ],
+            "antonyms": [
+              "respectful tone",
+              "friendly tone"
+            ],
+            "examples": [
+              "The customer service rep used a condescending tone, as if I'd never used a computer.",
+              "Try to give feedback without a condescending tone."
+            ],
+            "historicalEvolution": "A frequent twentieth-century collocation; tone and attitude are the nouns most often paired with condescending."
+          },
+          {
+            "term": "talk down to",
+            "chinese": "以居高临下的口吻对……说话",
+            "ipa": "/ˈtɔk ˈdaʊn tə/",
+            "originalMeaning": "To speak to someone as if they were less intelligent or important than you; the everyday phrasal verb for being condescending.",
+            "synonyms": [
+              "condescend to",
+              "patronize",
+              "belittle"
+            ],
+            "antonyms": [
+              "treat as an equal",
+              "speak respectfully to"
+            ],
+            "examples": [
+              "Good teachers never talk down to their students.",
+              "I hate it when mechanics talk down to me because I'm a woman."
+            ],
+            "historicalEvolution": "Recorded from the late nineteenth century, building on the spatial idea of looking down on someone; common in American speech since the early twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌkɑn də ˈsɛn dɪŋ",
-          "fastIpa": "ˌkɑndəˈsɛndɪŋ",
-          "notes": "重音在第三音节 -scend-；开头 con- 美式读 /kɑn/，别读英式的 /kɒn/。"
+          "slowIpa": "/ˌkɑn.də.ˈsɛn.dɪŋ/",
+          "fastIpa": "/ˌkɑndəˈsɛndɪŋ/",
+          "carefulSpeakerGuide": "con-de-SCEND-ing: four syllables, main stress on SCEND (said SEND), secondary on CON. The second syllable is a weak schwa. The sc is just s.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces fully: /ˌkɑndə-/.",
+            "In casual speech the -nd- can simplify toward /ˈsɛnɪŋ/."
+          ],
+          "intonationAndChunking": "In He's so condeSCENDing, the peak falls on SCEND. In talk DOWN to me, the stress falls on DOWN and to is weak.",
+          "keyDifference": "Put the main stress on SCEND, the third syllable, not on CON."
         },
-        "usageNotes": "和 patronizing 几乎同义：condescending 更强调『姿态高』，patronizing 更强调『假装好心地施恩』，日常使用中可以互换。"
+        "grammar": {
+          "structure": "Adjective (gradable), from the present participle of condescend",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "condescending",
+              "explanation": "An -ing adjective: a condescending remark, he's condescending. Pattern: condescending to or toward someone. Gradable (very, a bit). Related: condescend (verb, intransitive: condescend to someone, condescend to do something), condescension (noun), condescendingly (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a car repair garage a mechanic leans on the counter with a smug half-smile, explaining with exaggerated slowness to a young woman customer who listens with a skeptical, irritated look, natural garage light; no text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌkɑndəˈsɛndɪŋ/"
       }
     },
     {
       "id": "09",
       "word": "dismissive",
       "chinese": "轻蔑的",
-      "ipa": "dɪsˈmɪsɪv",
+      "ipa": "/dəˈsmɪsɪv/",
       "image": "vocab/polite-insults/09.webp",
       "analysis": {
-        "sense": "Showing that you think someone or something is not worth considering; brushing it aside.",
-        "definition": "Treating an idea, person, or concern as unimportant and not worth your time or attention, often with a wave of the hand, literally or figuratively.",
-        "forms": [
-          "dismissively"
-        ],
-        "wordFamily": [
-          {
-            "word": "dismiss",
-            "pos": "verb",
-            "chinese": "不予考虑；解雇"
-          },
-          {
-            "word": "dismissal",
-            "pos": "noun",
-            "chinese": "驳回；解雇"
-          }
-        ],
-        "synonyms": [
-          "disdainful",
-          "contemptuous",
-          "scornful"
-        ],
-        "antonyms": [
-          "respectful",
-          "attentive",
-          "considerate"
-        ],
-        "confusables": [
-          "dismissal"
-        ],
-        "examples": [
-          "She was dismissive of his concerns and changed the subject.",
-          "He gave a dismissive wave and went back to his laptop."
-        ],
-        "history": "源自动词 dismiss（打发走、驳回），来自拉丁语 dimittere（送走、放开）；dismissive 就是把对方的意见像打发人一样随手送走，不屑一顾。",
-        "mnemonic": "dismissive 的画面是『挥手打发』：对方话还没说完，你已经摆手让他走开——不屑一顾就是这个动作。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dismissive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语高频词，形容态度时非常常用；语气不算粗鲁，但明确表示『不值得理会』。"
-        },
+        "translation": "轻视的；不屑一顾的；漠然置之的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，在美国日常对话和职场语境里尤其高频。",
+          "explanation": "Yes — dismissive is common in American English for treating someone's ideas or concerns as not worth considering.",
           "evidence": [
-            "美国职场沟通中形容态度的常用词，如 a dismissive attitude",
-            "美剧里描写人物摆手打发的经典形容词"
+            "Frequent in workplace, health care, and relationship talk (the doctor was dismissive of my symptoms).",
+            "Dismissive of is the standard pattern.",
+            "Describes brushing something aside, which is milder than open contempt."
           ]
         },
+        "terms": [
+          {
+            "term": "dismissive",
+            "chinese": "轻视的；不屑一顾的",
+            "ipa": "/dɪsˈmɪsɪv/",
+            "originalMeaning": "Showing that you think someone or something is unimportant and not worth your attention, often by brushing it aside quickly.",
+            "synonyms": [
+              "disdainful",
+              "scornful",
+              "offhand",
+              "brushing off"
+            ],
+            "antonyms": [
+              "attentive",
+              "respectful",
+              "receptive"
+            ],
+            "examples": [
+              "When I raised the safety issue, my manager gave a dismissive wave and changed the subject.",
+              "Teenagers can be dismissive of advice from their parents."
+            ],
+            "historicalEvolution": "From dismiss, from Latin dimittere 'to send away'. Dismissive appeared in the 1600s meaning 'sending away'; the attitude sense, 'brushing aside as unimportant', became common in the twentieth century."
+          },
+          {
+            "term": "dismissive of",
+            "chinese": "对……不屑一顾",
+            "ipa": "/dɪsˈmɪsɪv əv/",
+            "originalMeaning": "Treating a particular person, idea, or concern as unimportant; of is the standard preposition.",
+            "synonyms": [
+              "scornful of",
+              "contemptuous of",
+              "quick to brush off"
+            ],
+            "antonyms": [
+              "receptive to",
+              "open to"
+            ],
+            "examples": [
+              "Some doctors are dismissive of women's pain.",
+              "Don't be so dismissive of his idea; it might actually work."
+            ],
+            "historicalEvolution": "The pattern dismissive of became standard as the attitude sense spread in the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪs ˈmɪ sɪv",
-          "fastIpa": "dɪsˈmɪsɪv",
-          "notes": "重音在第二音节；海报把第二音节误写成 mist，已订正为 /mɪs/。"
+          "slowIpa": "/dɪs.ˈmɪs.ɪv/",
+          "fastIpa": "/dəˈsmɪsɪv/",
+          "carefulSpeakerGuide": "dis-MISS-ive: three syllables, stress on MISS. All vowels are short i. End with a voiced v, teeth on the lower lip.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /də/ or /dɪ/, and the s often joins the stressed syllable.",
+            "In dismissive of, the v links into of: /dɪsˈmɪsɪvəv/."
+          ],
+          "intonationAndChunking": "In He was really disMISSive, the peak falls on MISS. In dismissive of my CONcerns, the final focus is on CON.",
+          "keyDifference": "Stress MISS and finish with a real v, not f or w."
         },
-        "usageNotes": "dismissive 常接 of：be dismissive of someone's concerns/ideas；注意别和 dismiss 的『解雇』义混淆，a dismissive boss 是态度傲慢，dismissal 才是解雇。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "dismissive",
+              "explanation": "Used before a noun (a dismissive shrug) or after be (she was dismissive). Complement: dismissive of something or someone. Word family: dismiss (verb), dismissal (noun), dismissively (adverb). Learners sometimes say dismissive to; use dismissive of."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a meeting room a young employee speaks earnestly while her manager, without looking up from his phone, waves his hand to brush her off, colleagues looking uneasy, neutral office daylight; no text, letters, captions, logos or watermarks, nothing legible on devices; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/dəˈsmɪsɪv/"
       }
     },
     {
       "id": "10",
       "word": "facetious",
       "chinese": "乱开玩笑的",
-      "ipa": "fəˈsiʃəs",
+      "ipa": "/fəˈsiʃəs/",
       "image": "vocab/polite-insults/10.webp",
       "analysis": {
-        "sense": "Treating a serious matter with jokes at an inappropriate time; not meant seriously, but often annoying for that reason.",
-        "definition": "Treating serious issues with deliberately inappropriate humor; joking around when the situation calls for seriousness.",
-        "forms": [
-          "facetiously"
-        ],
-        "wordFamily": [
-          {
-            "word": "facetiousness",
-            "pos": "noun",
-            "chinese": "不合时宜的玩笑；诙谐"
-          }
-        ],
-        "synonyms": [
-          "flippant",
-          "joking",
-          "tongue-in-cheek"
-        ],
-        "antonyms": [
-          "serious",
-          "earnest",
-          "solemn"
-        ],
-        "confusables": [
-          "factitious",
-          "facetious 含全部五个元音字母各一次，注意拼写顺序"
-        ],
-        "examples": [
-          "I was being facetious — of course I don't actually want to quit.",
-          "His facetious comments during the funeral planning upset everyone."
-        ],
-        "history": "源自法语 facétieux，再上溯拉丁语 facetia（玩笑、机智的话）；16 世纪进入英语时是褒义『诙谐机智』，后来逐渐带上贬义，专指在严肃场合不合时宜地抖机灵——玩笑开错了场合，就成了 facetious。",
-        "mnemonic": "facetious 是英语里少数把 a、e、i、o、u 五个元音各用一次且按顺序排好的词——记住这个拼写彩蛋，词就忘不了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Facetious' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏书面和正式口语，日常聊天里美国人更常说 I was just kidding；facetious 多用于解释或批评『玩笑开得不是时候』。"
-        },
+        "translation": "开玩笑不合时宜的；油腔滑调的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国书面语和正式口语里的标准词。",
+          "explanation": "Yes — facetious is used in educated American English for joking about something serious at the wrong time; I'm being facetious is a common way to say a remark was not meant literally.",
           "evidence": [
-            "美国写作中常见 a facetious remark",
-            "正式场合解释 I'm being facetious 是固定用法"
+            "Typical in the self-correction I was just being facetious.",
+            "Educated register; in casual talk Americans say joking around or not taking it seriously.",
+            "It can be neutral (a joking aside) or critical (inappropriate joking)."
           ]
         },
+        "terms": [
+          {
+            "term": "facetious",
+            "chinese": "开玩笑不合时宜的；不正经的",
+            "ipa": "/fəˈsiʃəs/",
+            "originalMeaning": "Treating a serious matter with jokes or flippant humor, often in a way that seems inappropriate; also, said as a joke and not meant literally.",
+            "synonyms": [
+              "flippant",
+              "joking",
+              "tongue-in-cheek",
+              "glib"
+            ],
+            "antonyms": [
+              "serious",
+              "earnest",
+              "sincere"
+            ],
+            "examples": [
+              "His facetious comments during the safety briefing annoyed the supervisor.",
+              "I wasn't being facetious; I really think we should cancel the trip."
+            ],
+            "historicalEvolution": "From French facétieux, from facétie 'a jest', from Latin facetia 'wit', from facetus 'witty, elegant'. In the 1500s it simply meant 'witty, humorous'; the sense 'inappropriately joking' developed later and now dominates."
+          },
+          {
+            "term": "just being facetious",
+            "chinese": "只是开玩笑而已",
+            "ipa": "/ˈdʒʌst ˈbiɪŋ fəˈsiʃəs/",
+            "originalMeaning": "A way of explaining that a remark was a joke and not meant seriously.",
+            "synonyms": [
+              "only joking",
+              "just kidding",
+              "tongue-in-cheek"
+            ],
+            "antonyms": [
+              "dead serious",
+              "completely sincere"
+            ],
+            "examples": [
+              "Relax, I was just being facetious when I said we should move to Antarctica.",
+              "Sorry, I was just being facetious; I know the deadline matters."
+            ],
+            "historicalEvolution": "Uses the progressive be being plus adjective for a temporary behavior; common in American speech and writing since the mid twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fə ˈsi ʃəs",
-          "fastIpa": "fəˈsiʃəs",
-          "notes": "重音在第二音节；-ti- 读 /ʃ/，整体三音节，别按字母逐个硬读；海报标音已按标准美式重标。"
+          "slowIpa": "/fə.ˈsi.ʃəs/",
+          "fastIpa": "/fəˈsiʃəs/",
+          "carefulSpeakerGuide": "fa-CE-tious: three syllables, stress on CE (said SEE). The first syllable is a weak fə. The tious is shus: fuh-SEE-shus.",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick, reduced /fə/.",
+            "The final -tious is always /ʃəs/, never /tiəs/."
+          ],
+          "intonationAndChunking": "In I was just being faCEtious, the peak falls on CE and drops through -tious.",
+          "keyDifference": "Say fuh-SEE-shus, stressing the middle; do not pronounce the t."
         },
-        "usageNotes": "自称 I was being facetious 等于承认『我刚才是开玩笑的』，带一点文绉绉的幽默；说别人 facetious 则多是批评对方不分场合。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "facetious",
+              "explanation": "Used before a noun (a facetious remark) or after be (he was being facetious). Commonly in the progressive be being facetious for one remark. Comparative more facetious. Word family: facetiously (adverb), facetiousness (noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: during a serious team meeting about budget cuts, a young man grins and makes a joking gesture while colleagues around the table stare at him unamused and the manager frowns, neutral office daylight; no text, letters, captions, logos or watermarks, nothing legible on papers or screens; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/fəˈsiʃəs/"
       }
     },
     {
       "id": "11",
       "word": "disrespectful",
       "chinese": "不尊重的",
-      "ipa": "ˌdɪsrɪˈspɛktfəl",
+      "ipa": "/ˌdɪsrəˈspɛkfl̩/",
       "image": "vocab/polite-insults/11.webp",
       "analysis": {
-        "sense": "Showing a lack of respect; rude toward someone or something that deserves consideration.",
-        "definition": "Showing a lack of respect or courtesy; behaving in a way that disregards the feelings, status, or importance of others.",
-        "forms": [
-          "disrespectfully"
-        ],
-        "wordFamily": [
-          {
-            "word": "disrespect",
-            "pos": "noun",
-            "chinese": "不尊重；轻蔑"
-          },
-          {
-            "word": "respectful",
-            "pos": "adjective",
-            "chinese": "尊重的；恭敬的"
-          }
-        ],
-        "synonyms": [
-          "rude",
-          "impolite",
-          "insolent"
-        ],
-        "antonyms": [
-          "respectful",
-          "courteous",
-          "polite"
-        ],
-        "confusables": [
-          "disrespectful 与 respectful 只差前缀 dis-"
-        ],
-        "examples": [
-          "Talking back to your teacher like that is disrespectful.",
-          "It was disrespectful to laugh during the ceremony."
-        ],
-        "history": "由 respect 加否定前缀 dis- 再加 -ful 构成；respect 源自拉丁语 respectus（回头看、重视），来自 respicere（回望）——尊重本是『愿意回头正眼看你』，disrespectful 就是连正眼都不给。",
-        "mnemonic": "respect 的词根是『回头看』：disrespectful 就是连回头正眼看你都不肯——不看，就是不尊重。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Disrespectful' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "学校、家庭和职场里最常用的『不尊重』说法，语气明确但克制，是可以当面说出口的批评词。"
-        },
+        "translation": "不尊重的；无礼的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音把第二音节误写成 dɪsn（n 音），本卡已订正为 dɪsrɪ-。",
+          "explanation": "Yes — disrespectful is common in American English, especially for behavior toward parents, teachers, elders, or authority.",
           "evidence": [
-            "美国学校守则常用 disrespectful behavior",
-            "家长教育孩子时常说 That's disrespectful"
+            "Very common in parenting and school contexts (That's disrespectful; Don't be disrespectful to your mother).",
+            "Casual American speech also uses the verb disrespect and slang dis.",
+            "Stronger than impolite: it implies a failure to give someone the regard they deserve."
           ]
         },
+        "terms": [
+          {
+            "term": "disrespectful",
+            "chinese": "不尊重的；无礼的",
+            "ipa": "/ˌdɪsrɪˈspɛktfəl/",
+            "originalMeaning": "Showing a lack of respect or courtesy toward someone or something that deserves it.",
+            "synonyms": [
+              "rude",
+              "insolent",
+              "impertinent",
+              "discourteous"
+            ],
+            "antonyms": [
+              "respectful",
+              "polite",
+              "deferential"
+            ],
+            "examples": [
+              "It's disrespectful to talk on your phone during a funeral.",
+              "The coach benched him for being disrespectful to the referee."
+            ],
+            "historicalEvolution": "Formed in the 1670s from disrespect plus -ful; respect comes from Latin respectus 'regard', literally 'looking back at'."
+          },
+          {
+            "term": "disrespectful to",
+            "chinese": "对……不尊重",
+            "ipa": "/ˌdɪsrɪˈspɛktfəl tə/",
+            "originalMeaning": "Treating a particular person or group without proper respect; toward is also used.",
+            "synonyms": [
+              "rude to",
+              "insolent toward"
+            ],
+            "antonyms": [
+              "respectful to",
+              "deferential to"
+            ],
+            "examples": [
+              "Students who are disrespectful to substitute teachers will lose recess.",
+              "His comments were disrespectful to veterans."
+            ],
+            "historicalEvolution": "Follows respectful to; both to and toward have been standard since the eighteenth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɪs rɪ ˈspɛkt fəl",
-          "fastIpa": "ˌdɪsrɪˈspɛktfəl",
-          "notes": "重音在第三音节 -spect-；开头 dis- 后的 r 要发出来，别读成海报标音里的 n。"
+          "slowIpa": "/ˌdɪs.rɪ.ˈspɛkt.fəl/",
+          "fastIpa": "/ˌdɪsrəˈspɛkfl̩/",
+          "carefulSpeakerGuide": "dis-re-SPECT-ful: four syllables, main stress on SPECT, secondary on DIS. The re is weak, rə. The ending -ful is a weak fəl with a dark l.",
+          "fastSpeechFeatures": [
+            "The t in -spectful is usually dropped between k and f: /ˈspɛkfl̩/.",
+            "The ending becomes a syllabic dark l: /fl̩/."
+          ],
+          "intonationAndChunking": "In That's so disreSPECTful, the peak falls on SPECT. In disrespectful to the REF, the final focus is on REF.",
+          "keyDifference": "Stress SPECT and keep -ful weak: dis-ruh-SPEK-ful."
         },
-        "usageNotes": "disrespectful 是总称式的批评：比 rude 更强调『不尊重对方的身份或感受』，对长辈、上级、场合失敬时最贴切。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "disrespectful",
+              "explanation": "Used before a noun (a disrespectful comment) or after be (don't be disrespectful). Patterns: disrespectful to or toward someone, it's disrespectful to do something. Word family: disrespect (noun and verb), disrespectfully (adverb), respectful (opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a high school classroom a teenage boy slouches with his feet on the desk and rolls his eyes while his teacher speaks to him, classmates watching awkwardly, bright window daylight; no text, letters, captions, logos or watermarks, no writing on the board; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌdɪsrəˈspɛkfl̩/"
       }
     },
     {
       "id": "12",
       "word": "insolent",
       "chinese": "傲慢无礼的",
-      "ipa": "ˈɪnsələnt",
+      "ipa": "/ˈɪnsələn/",
       "image": "vocab/polite-insults/12.webp",
       "analysis": {
-        "sense": "Boldly rude and disrespectful, especially toward someone in authority; showing a proud, contemptuous lack of respect.",
-        "definition": "Rudely bold and disrespectful, especially toward authority; insolent behavior combines rudeness with arrogance.",
-        "forms": [
-          "insolently"
-        ],
-        "wordFamily": [
-          {
-            "word": "insolence",
-            "pos": "noun",
-            "chinese": "傲慢无礼；侮慢"
-          }
-        ],
-        "synonyms": [
-          "impudent",
-          "insulting",
-          "disrespectful"
-        ],
-        "antonyms": [
-          "respectful",
-          "humble",
-          "deferential"
-        ],
-        "confusables": [
-          "insolent 与 insult 形近，词源不同，别混拼"
-        ],
-        "examples": [
-          "The insolent student talked back and rolled his eyes at the principal.",
-          "He was fired for his insolent attitude toward customers."
-        ],
-        "history": "源自拉丁语 insolens（不习惯的、过分的、傲慢的），由 in-（不）加 solens（习惯的）构成，本义『不按惯例出牌』；进入英语后固定为『对权威傲慢无礼』——不守规矩到了脸上，就是 insolent。",
-        "mnemonic": "insolens 本义是『不按老规矩来』：insolent 的人把规矩和长辈一起踩在脚下，傲慢全写在脸上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Insolent' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式、较重，多用于描写对上级、长辈、权威的顶撞；日常口头更常用 rude 或 disrespectful。"
-        },
+        "translation": "傲慢无礼的；目中无人的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国学校纪律与职场记录中形容顶撞行为的标准词。",
+          "explanation": "Yes, but mainly in writing — insolent is understood by educated Americans yet sounds formal and somewhat old-fashioned; in speech people say disrespectful, rude, or mouthy.",
           "evidence": [
-            "美国学校处分记录常用 insolent behavior",
-            "职场书面警告中形容顶撞上级时常用"
+            "Most common in novels, history, and formal reports (an insolent servant, an insolent reply).",
+            "Typically describes disrespect toward authority: parents, teachers, officers, employers.",
+            "In casual American speech, mouthy or talking back is more natural."
           ]
         },
+        "terms": [
+          {
+            "term": "insolent",
+            "chinese": "傲慢无礼的；目中无人的",
+            "ipa": "/ˈɪnsələnt/",
+            "originalMeaning": "Boldly rude and disrespectful, especially toward someone in authority, with an attitude of contempt. Formal and somewhat literary.",
+            "synonyms": [
+              "impudent",
+              "impertinent",
+              "insubordinate",
+              "cheeky"
+            ],
+            "antonyms": [
+              "respectful",
+              "deferential",
+              "polite"
+            ],
+            "examples": [
+              "The officer warned the driver that an insolent attitude would not help him.",
+              "The principal suspended the student for insolent behavior toward a teacher."
+            ],
+            "historicalEvolution": "From Latin insolent-, 'unaccustomed, immoderate, arrogant', from in- 'not' plus solere 'to be accustomed'. In the 1300s it meant 'arrogant, proud'; the sense 'contemptuously rude' became established in the 1600s."
+          },
+          {
+            "term": "insolent tone",
+            "chinese": "傲慢无礼的语气",
+            "ipa": "/ˈɪnsələnt ˈtoʊn/",
+            "originalMeaning": "A disrespectful, defiant way of speaking, especially to a superior.",
+            "synonyms": [
+              "insubordinate tone",
+              "mouthy tone",
+              "defiant tone"
+            ],
+            "antonyms": [
+              "respectful tone"
+            ],
+            "examples": [
+              "The manager did not appreciate the new hire's insolent tone.",
+              "Her insolent tone with the judge earned her a stern warning."
+            ],
+            "historicalEvolution": "Insolent has long paired with nouns of speech and manner, such as tone, reply, and stare."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪn sə lənt",
-          "fastIpa": "ˈɪnsələnt",
-          "notes": "重音在第一音节；中间音节弱化成 /ə/，三音节别逐个重读。"
+          "slowIpa": "/ˈɪn.sə.lənt/",
+          "fastIpa": "/ˈɪnsələn/",
+          "carefulSpeakerGuide": "IN-so-lent: three syllables, stress on the first. The second and third syllables are weak schwas: IN-suh-lunt. Use a clear l, not n.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped or glottalized: /ˈɪnsələn/.",
+            "The middle schwa can be very short: /ˈɪnslənt/."
+          ],
+          "intonationAndChunking": "In an INsolent TONE, stress falls on IN and TONE, with TONE carrying the final focus.",
+          "keyDifference": "Stress only IN and keep l and n distinct: IN-suh-lunt."
         },
-        "usageNotes": "insolent 的典型场景是『下对上』：学生顶撞老师、员工顶撞老板；平级之间吵架一般用 rude，不用 insolent。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "insolent",
+              "explanation": "Used before a noun (an insolent reply) or after be (he was insolent). Pattern: insolent to or toward someone. Word family: insolence (uncountable noun), insolently (adverb). It usually involves someone of lower status defying someone of higher status."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a school principal's office a teenage girl leans back with a defiant smirk and crossed arms while the stern principal speaks to her from behind the desk, soft daylight from blinds; no text, letters, captions, logos or watermarks, nothing legible on papers; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɪnsələn/"
       }
     },
     {
       "id": "13",
       "word": "audacious",
       "chinese": "大胆无礼的",
-      "ipa": "ɔˈdeɪʃəs",
+      "ipa": "/ɑˈdeɪʃəs/",
       "image": "vocab/polite-insults/13.webp",
       "analysis": {
-        "sense": "Bold to the point of rudeness or disrespect; in this theme's sense, recklessly daring and impudent — though the word is often a compliment for brave boldness.",
-        "definition": "Showing a willingness to take surprisingly bold risks; in its negative sense, bold in a rude, disrespectful, or unrestrained way.",
-        "forms": [
-          "audaciously"
-        ],
-        "wordFamily": [
-          {
-            "word": "audacity",
-            "pos": "noun",
-            "chinese": "大胆；放肆"
-          }
-        ],
-        "synonyms": [
-          "bold",
-          "daring",
-          "brazen"
-        ],
-        "antonyms": [
-          "timid",
-          "cautious",
-          "respectful"
-        ],
-        "confusables": [
-          "audacious 与 audacity 是同族词，注意词尾变化"
-        ],
-        "examples": [
-          "It was an audacious move, and somehow it worked.",
-          "He had the audacity to ask for a raise on his first day — some called it audacious, others brilliant."
-        ],
-        "history": "源自法语 audacieux，再上溯拉丁语 audax（大胆的），来自动词 audere（敢于）；词义天生两面：在创新者身上是褒义的『敢闯』，在失礼者身上就是贬义的『放肆无礼』，褒贬全看说话人的立场。",
-        "mnemonic": "audere 是『敢』：audacious 的人什么都敢——敢闯是英雄，敢顶撞就是放肆，褒贬只在一念之间。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Audacious' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都常用；本帖只取其贬义一面，实际使用中它更多是褒义或中性偏褒，骂人时不如 brazen 直接。"
-        },
+        "translation": "大胆无礼的；肆无忌惮的；大胆的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商业与体育报道里 audacious 多为褒义，本卡按帖子主题收其『大胆无礼』义并在 usageNotes 中标明褒义主用法。",
+          "explanation": "Yes — audacious is used in American English, but most often as praise for bold ambition (an audacious plan); the negative 'shamelessly bold' sense in this theme exists and depends on context.",
           "evidence": [
-            "美国报道中常见 an audacious plan / an audacious shot",
-            "日常惊叹 He has the audacity to... 可褒可贬"
+            "Positive uses dominate in business and sports (an audacious goal, an audacious comeback).",
+            "Negative uses describe nerve that shocks people (an audacious lie, an audacious request).",
+            "The noun audacity is common in the sarcastic American phrase the audacity, expressing outrage."
           ]
         },
+        "terms": [
+          {
+            "term": "audacious",
+            "chinese": "大胆无礼的；肆无忌惮的",
+            "ipa": "/ɔˈdeɪʃəs/",
+            "originalMeaning": "Shockingly bold in a way that ignores rules, risks, or manners; can be a compliment for daring or a criticism for nerve.",
+            "synonyms": [
+              "bold",
+              "brazen",
+              "daring",
+              "nervy"
+            ],
+            "antonyms": [
+              "timid",
+              "cautious",
+              "meek"
+            ],
+            "examples": [
+              "It was audacious of him to ask for a raise on his second day.",
+              "The thieves pulled off an audacious robbery in broad daylight."
+            ],
+            "historicalEvolution": "From French audacieux, from Latin audacia 'boldness', from audax 'bold', from audere 'to dare'. From the 1500s it carried both senses, 'admirably daring' and 'shamelessly bold'."
+          },
+          {
+            "term": "audacious goal",
+            "chinese": "宏大的目标；大胆的目标",
+            "ipa": "/ɔˈdeɪʃəs ˈɡoʊl/",
+            "originalMeaning": "A very ambitious target that seems almost impossible; the positive sense common in American business talk.",
+            "synonyms": [
+              "ambitious target",
+              "moonshot",
+              "big hairy audacious goal"
+            ],
+            "antonyms": [
+              "modest goal",
+              "safe target"
+            ],
+            "examples": [
+              "The startup set an audacious goal of reaching a million users in a year.",
+              "Running a marathon six months after surgery was an audacious goal."
+            ],
+            "historicalEvolution": "Popularized in American management writing, especially by the 1994 book Built to Last and its phrase big hairy audacious goal."
+          },
+          {
+            "term": "the audacity",
+            "chinese": "真有脸；好大的胆子",
+            "ipa": "/ði ɔˈdæsədi/",
+            "originalMeaning": "An exclamation of outrage at someone's nerve or shameless behavior; often said alone in casual and online speech.",
+            "synonyms": [
+              "the nerve",
+              "the gall",
+              "how dare they"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He took credit for my idea in front of the boss. The audacity!",
+              "She had the audacity to ask me to pay for her parking ticket."
+            ],
+            "historicalEvolution": "Have the audacity to has been used since the 1700s; the bare exclamation The audacity! spread through American social media in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɔ ˈdeɪ ʃəs",
-          "fastIpa": "ɔˈdeɪʃəs",
-          "notes": "重音在第二音节；au- 读 /ɔ/，-cious 读 /ʃəs/，别逐字硬读。"
+          "slowIpa": "/ɔ.ˈdeɪ.ʃəs/",
+          "fastIpa": "/ɑˈdeɪʃəs/",
+          "carefulSpeakerGuide": "au-DA-cious: three syllables, stress on DA (said DAY). The first syllable is aw (ah for many Americans). The cious is shus: aw-DAY-shus.",
+          "fastSpeechFeatures": [
+            "Many Americans use /ɑ/ in the first syllable: ah-DAY-shus.",
+            "The noun audacity flaps its t: /ɔˈdæsədi/."
+          ],
+          "intonationAndChunking": "In an auDAcious plan, DAY and PLAN carry stress, with the final focus on PLAN. In The auDAcity!, the pitch jumps on DA and falls.",
+          "keyDifference": "Stress DAY and say -cious as shus; note the vowel changes to a short a in audacity."
         },
-        "usageNotes": "⚠️ 本词在美式日常里多为褒义（敢想敢干）；只有语境明确冲着『没规矩、顶撞』时才是海报 gloss 的『大胆无礼』，使用时要靠上下文定褒贬。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "audacious",
+              "explanation": "Used before a noun (an audacious plan) or after be (that was audacious). Pattern: it's audacious of someone to do something. Word family: audacity (uncountable noun, as in have the audacity to), audaciously (adverb). Context decides praise versus criticism."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a corporate office a young new employee confidently places a document on a startled senior manager's desk and gestures as if asking for a promotion, coworkers staring through the glass wall, crisp daylight; no text, letters, captions, logos or watermarks, nothing legible on the document; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɑˈdeɪʃəs/"
       }
     },
     {
       "id": "14",
       "word": "brazen",
       "chinese": "厚颜无耻的",
-      "ipa": "ˈbreɪzən",
+      "ipa": "/ˈbreɪzn̩/",
       "image": "vocab/polite-insults/14.webp",
       "analysis": {
-        "sense": "Bold and shameless, without any attempt to hide wrong or rude behavior; doing something outrageous openly.",
-        "definition": "Bold, shameless, and unashamed; behaving in a rude or dishonest way openly, without embarrassment or concealment.",
-        "forms": [
-          "brazenly"
-        ],
-        "wordFamily": [
-          {
-            "word": "brazenness",
-            "pos": "noun",
-            "chinese": "厚颜无耻"
-          }
-        ],
-        "synonyms": [
-          "shameless",
-          "bold",
-          "audacious"
-        ],
-        "antonyms": [
-          "ashamed",
-          "timid",
-          "modest"
-        ],
-        "confusables": [
-          "brazen 与 brazier 形近，意思完全不同"
-        ],
-        "examples": [
-          "It was a brazen lie, and he told it with a straight face.",
-          "She made a brazen attempt to cut in line in front of everyone."
-        ],
-        "history": "源自古英语 bræsen（黄铜制的），来自 bræs（黄铜）；黄铜脸皮厚、敲上去还响，brazen 就从『黄铜的』引申为『脸皮像黄铜一样厚』——厚颜无耻的字面出处就在这里，和中文『厚脸皮』异曲同工。",
-        "mnemonic": "brazen 的本义是『黄铜脸』：脸皮是黄铜做的，敲都不脸红——厚颜无耻，画面感拉满。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Brazen' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都常用，常修饰 lie、attempt、attitude；语气比 bold 重得多，是明确的贬义指控。"
-        },
+        "translation": "厚颜无耻的；明目张胆的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国新闻里形容明目张胆行为的高频词。",
+          "explanation": "Yes — brazen is common in American English, especially in news, for wrongdoing done openly and without shame (a brazen theft, a brazen lie).",
           "evidence": [
-            "美国新闻常用 a brazen lie / a brazen robbery",
-            "日常指责明目张胆插队、撒谎时常用"
+            "Frequent in crime and political reporting (a brazen daylight robbery).",
+            "Implies no attempt to hide the act, which makes it worse.",
+            "Educated but not stuffy; usable in conversation."
           ]
         },
+        "terms": [
+          {
+            "term": "brazen",
+            "chinese": "厚颜无耻的；明目张胆的",
+            "ipa": "/ˈbreɪzən/",
+            "originalMeaning": "Bold and shameless, doing something wrong or rude openly without any attempt to hide it or any sign of embarrassment.",
+            "synonyms": [
+              "shameless",
+              "barefaced",
+              "flagrant",
+              "unabashed"
+            ],
+            "antonyms": [
+              "ashamed",
+              "sheepish",
+              "furtive"
+            ],
+            "examples": [
+              "In a brazen move, the shoplifter waved at the security camera on his way out.",
+              "It was a brazen lie, and everyone in the room knew it."
+            ],
+            "historicalEvolution": "From Old English bræsen 'made of brass'. By the 1500s brazen meant 'hard and shameless', as in brazen-faced, from the idea of a face as hard as brass that cannot blush."
+          },
+          {
+            "term": "brazen it out",
+            "chinese": "厚着脸皮硬撑",
+            "ipa": "/ˈbreɪzən ɪt ˈaʊt/",
+            "originalMeaning": "To act confident and unashamed in a situation where you should feel embarrassed or guilty, refusing to admit fault.",
+            "synonyms": [
+              "tough it out",
+              "bluff it out",
+              "double down"
+            ],
+            "antonyms": [
+              "own up",
+              "come clean",
+              "apologize"
+            ],
+            "examples": [
+              "Caught in the lie, he decided to brazen it out instead of apologizing.",
+              "She forgot his name but brazened it out with a big smile."
+            ],
+            "historicalEvolution": "The verb brazen, 'to face boldly', dates from the 1500s; brazen it out has been the usual form since the 1600s."
+          },
+          {
+            "term": "brazen attempt",
+            "chinese": "明目张胆的企图",
+            "ipa": "/ˈbreɪzən əˈtɛmpt/",
+            "originalMeaning": "An open, shameless effort to do something wrong or unfair; a common news collocation.",
+            "synonyms": [
+              "shameless attempt",
+              "blatant attempt",
+              "barefaced effort"
+            ],
+            "antonyms": [
+              "discreet effort",
+              "subtle approach"
+            ],
+            "examples": [
+              "Critics called the new rule a brazen attempt to silence journalists.",
+              "The fake charity was a brazen attempt to cash in on the disaster."
+            ],
+            "historicalEvolution": "A modern journalistic pairing; brazen is frequently matched with attempt, theft, attack, and lie in American news."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbreɪ zən",
-          "fastIpa": "ˈbreɪzən",
-          "notes": "重音在第一音节；-zen 读 /zən/，弱化收尾，别读成『赞』的重音。"
+          "slowIpa": "/ˈbreɪ.zən/",
+          "fastIpa": "/ˈbreɪzn̩/",
+          "carefulSpeakerGuide": "BRA-zen: two syllables, stress on the first, said BRAY-zn. The z is voiced, not s. The second syllable is just a quick syllabic n.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic n: /ˈbreɪzn̩/.",
+            "In brazen it out, the words link: /ˈbreɪzn̩ ɪɾ ˈaʊt/, with the t of it flapped."
+          ],
+          "intonationAndChunking": "In a BRAzen LIE, both words take stress, with the final focus on LIE. In brazen it OUT, OUT carries the strongest beat.",
+          "keyDifference": "Voice the z and reduce the end: BRAY-zn, not bray-sen."
         },
-        "usageNotes": "固定搭配 to brazen it out 指『硬着头皮撑到底、死不认错』，是美国口语里很地道的用法。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb in brazen it out",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "brazen",
+              "explanation": "Used before a noun (a brazen theft) or after be (they were brazen about it). Comparative more brazen. Word family: brazenly (adverb), brazenness (noun). As a verb it appears almost only in brazen it out (brazened, brazening)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium-wide shot: in a busy convenience store a young man calmly walks out holding an armful of snacks without paying, glancing back with a smug grin at a shocked cashier, bright store lighting; no text, letters, captions, logos or watermarks, no legible packaging or signs; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈbreɪzn̩/"
       }
     },
     {
       "id": "15",
       "word": "impudent",
       "chinese": "放肆的",
-      "ipa": "ˈɪmpjədənt",
+      "ipa": "/ˈɪmpjədn̩t/",
       "image": "vocab/polite-insults/15.webp",
       "analysis": {
-        "sense": "Not showing due respect; bold and rude in a way that disregards authority or good manners.",
-        "definition": "Failing to show proper respect; impertinently bold or rude, especially toward someone who deserves respect.",
-        "forms": [
-          "impudently"
-        ],
-        "wordFamily": [
-          {
-            "word": "impudence",
-            "pos": "noun",
-            "chinese": "放肆；无礼"
-          }
-        ],
-        "synonyms": [
-          "insolent",
-          "impertinent",
-          "brazen"
-        ],
-        "antonyms": [
-          "respectful",
-          "humble",
-          "courteous"
-        ],
-        "confusables": [
-          "impudent 与 imprudent（不谨慎的）只差一个字母，最易混"
-        ],
-        "examples": [
-          "The impudent boy stuck out his tongue at the teacher.",
-          "Don't be impudent — apologize to your grandmother right now."
-        ],
-        "history": "源自拉丁语 impudens（不知羞耻的），由 in-（不）加 pudens（害羞的、知耻的，来自 pudere 知耻）构成；字面就是『不知羞耻』——放肆的本质，在词源里就是脸皮上少了一层『耻』。",
-        "mnemonic": "impudent = 不（im-）+ 知耻（pudens）：不知耻，自然就放肆——记住『无耻』这条线，词义就通了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Impudent' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式、略带老派，多用于长辈训斥晚辈或书面描写；日常口头美国人更常说 rude、fresh 或 sassy。"
-        },
+        "translation": "放肆的；冒失无礼的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国现代口语里频率不高，但在教育、文学与正式批评中完全通用，本卡按共有词收录。",
+          "explanation": "Yes, but it is formal and old-fashioned — educated Americans understand impudent, yet in speech they say disrespectful, mouthy, or fresh.",
           "evidence": [
-            "美国文学与教育语境中常见 impudent child",
-            "正式训斥场合 Don't be impudent 仍在使用"
+            "Mostly found in older novels, period dramas, and formal writing.",
+            "Typically describes a younger or junior person being cheeky toward an elder or superior.",
+            "In everyday American speech, sassy or mouthy is the natural choice."
           ]
         },
+        "terms": [
+          {
+            "term": "impudent",
+            "chinese": "放肆的；冒失无礼的",
+            "ipa": "/ˈɪmpjədənt/",
+            "originalMeaning": "Not showing proper respect; boldly rude or cheeky, especially toward someone older or in authority. Formal and somewhat old-fashioned.",
+            "synonyms": [
+              "impertinent",
+              "insolent",
+              "cheeky",
+              "mouthy"
+            ],
+            "antonyms": [
+              "respectful",
+              "polite",
+              "deferential"
+            ],
+            "examples": [
+              "The impudent young clerk corrected the judge in front of the whole courtroom.",
+              "In the old movie, the butler gives an impudent reply and is promptly fired."
+            ],
+            "historicalEvolution": "From Latin impudent-, from in- 'not' plus pudent- 'ashamed', from pudere 'to be ashamed'. In the 1300s it meant 'shameless, immodest'; the milder sense 'disrespectfully bold' became usual from the 1600s."
+          },
+          {
+            "term": "impudent question",
+            "chinese": "冒昧无礼的问题",
+            "ipa": "/ˈɪmpjədənt ˈkwɛstʃən/",
+            "originalMeaning": "A question that is rude or overly personal for the speaker's position; the phrase pardon my impudence is a jokey apology before one.",
+            "synonyms": [
+              "impertinent question",
+              "nosy question",
+              "cheeky question"
+            ],
+            "antonyms": [
+              "respectful question",
+              "polite inquiry"
+            ],
+            "examples": [
+              "Forgive the impudent question, but how much did you pay for this house?",
+              "The reporter's impudent question about the senator's divorce drew gasps."
+            ],
+            "historicalEvolution": "Impudent has long modified nouns of speech, such as question, remark, and reply; the jokey apologetic use is modern."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪm pjə dənt",
-          "fastIpa": "ˈɪmpjədənt",
-          "notes": "重音在第一音节；-pu- 读 /pjə/，带一个轻微的 j 音，别读成『普』。"
+          "slowIpa": "/ˈɪm.pjə.dənt/",
+          "fastIpa": "/ˈɪmpjədn̩t/",
+          "carefulSpeakerGuide": "IM-pu-dent: three syllables, stress on the first. The second syllable has a y glide: pyuh. The end is a weak -dənt: IM-pyuh-dunt.",
+          "fastSpeechFeatures": [
+            "The ending becomes /dn̩t/ with a syllabic n.",
+            "The y glide after p is kept, even in fast speech."
+          ],
+          "intonationAndChunking": "In an IMpudent QUEStion, IM and QUES carry stress, with the final focus on QUES.",
+          "keyDifference": "Stress IM and keep the y glide: IM-pyuh-dunt, not im-POO-dent."
         },
-        "usageNotes": "最容易混的是 imprudent（不谨慎的、鲁莽的）：impudent 骂的是态度无礼，imprudent 说的是做事欠考虑，拼写只差一个 r。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "impudent",
+              "explanation": "Used before a noun (an impudent child) or after be (he was impudent). Pattern: impudent to someone. Word family: impudence (uncountable noun, as in pardon my impudence), impudently (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a wood-paneled study a cheeky teenage boy grins and talks back to his elderly grandfather, who sits upright in an armchair raising an eyebrow in disbelief, warm lamplight; no text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɪmpjədn̩t/"
       }
     },
     {
       "id": "16",
       "word": "fresh",
       "chinese": "没大没小的；放肆的",
-      "ipa": "frɛʃ",
+      "ipa": "/frɛʃ/",
       "image": "vocab/polite-insults/16.webp",
       "analysis": {
-        "sense": "In its impudent sense: overly familiar or disrespectful, especially in Don't get fresh with me! — acting with inappropriate boldness or sexual forwardness.",
-        "definition": "In informal American English, impudent or overly familiar; fresh describes rude, forward behavior, especially talk or advances that cross a line.",
-        "forms": [
-          "fresher",
-          "freshest"
-        ],
-        "wordFamily": [
-          {
-            "word": "freshness",
-            "pos": "noun",
-            "chinese": "新鲜；放肆（旧）"
-          }
-        ],
-        "synonyms": [
-          "impudent",
-          "forward",
-          "sassy"
-        ],
-        "antonyms": [
-          "respectful",
-          "polite",
-          "reserved"
-        ],
-        "confusables": [],
-        "examples": [
-          "Don't get fresh with me — show some respect.",
-          "The kid got fresh with his mom, so she sent him to his room."
-        ],
-        "history": "fresh 的『放肆』义是地道的美国俚语：19 世纪中叶在美国出现，可能借自德语 frech（放肆的、无礼的）；从『新鲜、大胆』滑向『没大没小地越界』，到 20 世纪固定在 Don't get fresh! 这句美式口头禅里流传至今。",
-        "mnemonic": "记住一句美式台词就记住它：Don't get fresh with me!（别跟我没大没小的！）——fresh 在这里和『新鲜』毫无关系。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fresh' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式口语俚语，略带老派色彩（长辈、老电影里最常见），年轻人用得少但人人都懂；海报 gloss『冒失的』不准确，本卡订正为『没大没小的；放肆的』。"
-        },
+        "translation": "没大没小的；放肆的；轻佻的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "『放肆、无礼』义是美国俚语（约 1848 年起见于美国用法，可能源自德语 frech），韦氏词典专列此义并给出 Don't get fresh with me! 为例句。",
+          "explanation": "Yes — this sense of fresh, 'cheeky or sexually forward', is chiefly American, but it now sounds dated, like something a parent or grandparent would say: Don't get fresh with me.",
           "evidence": [
-            "韦氏词典 fresh 第 4 义：impudent, rude — Don't get fresh with me!",
-            "美国影视与长辈训话中的高频句 Don't get fresh"
+            "Most often heard in the set phrase get fresh with someone.",
+            "Common in mid-twentieth-century American speech and older films; younger speakers say mouthy, sassy, or handsy instead.",
+            "It can mean talking back to an elder or making unwelcome romantic advances, depending on context."
           ]
         },
+        "terms": [
+          {
+            "term": "fresh",
+            "chinese": "没大没小的；放肆的",
+            "ipa": "/frɛʃ/",
+            "originalMeaning": "Informal, chiefly American and somewhat dated: rude and overly familiar, especially talking back disrespectfully or making unwelcome sexual advances.",
+            "synonyms": [
+              "sassy",
+              "mouthy",
+              "cheeky",
+              "forward"
+            ],
+            "antonyms": [
+              "respectful",
+              "polite",
+              "well-behaved"
+            ],
+            "examples": [
+              "My grandmother told me not to be fresh when I rolled my eyes at her.",
+              "When he tried to put his arm around her uninvited, she told him he was being fresh."
+            ],
+            "historicalEvolution": "Fresh comes from Old English fersc 'not salt, pure'. This informal American sense, 'impudent', appears in the mid-1800s and may have been influenced by German frech 'impudent'."
+          },
+          {
+            "term": "get fresh with",
+            "chinese": "对……放肆；对……毛手毛脚",
+            "ipa": "/ˈɡɛt ˈfrɛʃ wɪð/",
+            "originalMeaning": "To speak to someone disrespectfully, or to make unwelcome romantic or physical advances toward them; dated American.",
+            "synonyms": [
+              "talk back to",
+              "mouth off to",
+              "make a pass at"
+            ],
+            "antonyms": [
+              "show respect to",
+              "keep your distance from"
+            ],
+            "examples": [
+              "Don't you get fresh with me, young man!",
+              "In old movies, the heroine slaps any guy who tries to get fresh with her."
+            ],
+            "historicalEvolution": "Recorded in American English from the late 1800s, it was very common in the early to mid twentieth century and is now mainly heard from older speakers or used humorously."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "frɛʃ",
-          "fastIpa": "frɛʃ",
-          "notes": "只有一个音节；结尾 -sh 读 /ʃ/，海报标音 [fre] 漏掉了尾音，正确读法是 frɛʃ。"
+          "slowIpa": "/frɛʃ/",
+          "fastIpa": "/frɛʃ/",
+          "carefulSpeakerGuide": "FRESH: one syllable. Start with f plus an American r, with no vowel between them. The vowel is the short e of bed. End with a rounded sh.",
+          "fastSpeechFeatures": [
+            "In get fresh with, the t of get is unreleased: /ˈɡɛʔ ˈfrɛʃ wɪð/.",
+            "The r after f is slightly devoiced."
+          ],
+          "intonationAndChunking": "In Don't get FRESH with me!, the strongest stress and a sharp fall land on FRESH; with me is low.",
+          "keyDifference": "Keep fr together with no vowel between them, and use the short e of bed: FRESH, not fuh-RESH."
         },
-        "usageNotes": "本卡只收 fresh 的美式俚语义；它 99% 的日常用法仍是『新鲜的、新来的』，脱离 Don't get fresh 这类语境不要乱用成骂人词。食物『新鲜』义的 fresh 见《形容味道》《描述味道》主题。"
+        "grammar": {
+          "structure": "Adjective (gradable), informal",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "fresh",
+              "explanation": "In this sense it is used mostly after be or get (don't be fresh, he got fresh with her), rarely before a noun. Pattern: fresh with someone. Context separates it from the common senses 'new' and 'not stale'. Comparative fresher, superlative freshest."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a cozy kitchen an elderly grandmother wags her finger sternly at a smirking teenage grandson who has just talked back to her, warm afternoon light through curtains; no text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/frɛʃ/"
       }
     },
     {
       "id": "17",
       "word": "flippant",
       "chinese": "轻率的",
-      "ipa": "ˈflɪpənt",
+      "ipa": "/ˈflɪpn̩t/",
       "image": "vocab/polite-insults/17.webp",
       "analysis": {
-        "sense": "Not serious or respectful enough about something important; treating serious matters lightly or dismissively.",
-        "definition": "Showing a lack of proper seriousness or respect; making light of things that should be treated seriously.",
-        "forms": [
-          "flippantly"
-        ],
-        "wordFamily": [
-          {
-            "word": "flippancy",
-            "pos": "noun",
-            "chinese": "轻率；不严肃"
-          }
-        ],
-        "synonyms": [
-          "facetious",
-          "glib",
-          "dismissive"
-        ],
-        "antonyms": [
-          "serious",
-          "respectful",
-          "earnest"
-        ],
-        "confusables": [
-          "flippant 与 flip（翻转）形近，词源上并无直接关系，别望文生义"
-        ],
-        "examples": [
-          "His flippant answer about the layoffs angered the whole staff.",
-          "Don't be flippant — this is a serious decision for the family."
-        ],
-        "history": "17 世纪出现时指『能说会道、口齿伶俐』（与 flip 的灵活感有关），本是褒义；后逐渐翻转为贬义，专指『嘴皮子利索却不把正事当回事』——轻率的杀伤力不在 rude，而在『你根本没把这事放在心上』。",
-        "mnemonic": "flippant 的人嘴像翻书一样快：什么都能随口接一句玩笑——正事被他一翻页就翻过去了，这就是轻率。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Flippant' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都常用，常修饰 remark、answer、attitude；批评的是态度不严肃，而不是脏话或顶撞。"
-        },
+        "translation": "轻率的；漫不经心的；不严肃的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国职场与媒体批评中形容轻率言论的标准词；海报标音 ['fupent] 漏音误拼，本卡订正为 ˈflɪpənt。",
+          "explanation": "Yes — flippant is used in American English for treating a serious subject too lightly or disrespectfully; it is educated but common.",
           "evidence": [
-            "美国媒体常用 a flippant remark about...",
-            "职场反馈中批评不严肃答复时常用"
+            "Frequent in criticism of public figures (a flippant remark about the victims).",
+            "Often appears in apologies: I didn't mean to sound flippant.",
+            "Close to facetious; flippant stresses careless disrespect, facetious stresses inappropriate joking."
           ]
         },
+        "terms": [
+          {
+            "term": "flippant",
+            "chinese": "轻率的；漫不经心的",
+            "ipa": "/ˈflɪpənt/",
+            "originalMeaning": "Not showing the seriousness or respect a situation deserves; treating important matters casually or with careless humor.",
+            "synonyms": [
+              "offhand",
+              "glib",
+              "casual",
+              "facetious"
+            ],
+            "antonyms": [
+              "serious",
+              "respectful",
+              "earnest"
+            ],
+            "examples": [
+              "His flippant answer about the layoffs upset employees who had just lost their jobs.",
+              "I didn't mean to sound flippant; I know how hard this has been for you."
+            ],
+            "historicalEvolution": "Probably from flip 'to toss lightly', with an -ant ending; it appeared around 1600 meaning 'nimble, talkative' and by the 1700s meant 'lacking proper seriousness'."
+          },
+          {
+            "term": "flippant about",
+            "chinese": "对……轻率；对……不当回事",
+            "ipa": "/ˈflɪpənt əˈbaʊt/",
+            "originalMeaning": "Treating a particular serious topic too casually.",
+            "synonyms": [
+              "casual about",
+              "cavalier about",
+              "glib about"
+            ],
+            "antonyms": [
+              "serious about",
+              "careful about"
+            ],
+            "examples": [
+              "You shouldn't be so flippant about your health.",
+              "Some fans were flippant about the player's injury, which angered his family."
+            ],
+            "historicalEvolution": "Flippant about developed as the attitude sense became central in the eighteenth and nineteenth centuries."
+          },
+          {
+            "term": "flippant remark",
+            "chinese": "轻率的话；不严肃的评论",
+            "ipa": "/ˈflɪpənt rɪˈmɑrk/",
+            "originalMeaning": "A careless comment that treats something serious too lightly; a frequent collocation in news and apologies.",
+            "synonyms": [
+              "offhand comment",
+              "glib remark",
+              "throwaway line"
+            ],
+            "antonyms": [
+              "considered response",
+              "thoughtful comment"
+            ],
+            "examples": [
+              "The governor apologized for a flippant remark about the flood victims.",
+              "One flippant remark in the interview cost him the job."
+            ],
+            "historicalEvolution": "Flippant has paired with remark, comment, and answer since the nineteenth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈflɪ pənt",
-          "fastIpa": "ˈflɪpənt",
-          "notes": "重音在第一音节；flip- 读 /flɪp/ 短音，别按海报标音读成 /fu/。"
+          "slowIpa": "/ˈflɪ.pənt/",
+          "fastIpa": "/ˈflɪpn̩t/",
+          "carefulSpeakerGuide": "FLIP-pant: two syllables, stress on FLIP. Begin fl with no vowel between f and l. The second syllable is weak: -pənt.",
+          "fastSpeechFeatures": [
+            "The ending can become a syllabic n: /ˈflɪpn̩t/.",
+            "The final t is often unreleased before a consonant: flippant remark /ˈflɪpn̩ʔ rɪˈmɑrk/."
+          ],
+          "intonationAndChunking": "In I didn't mean to sound FLIPpant, the peak falls on FLIP. In a flippant reMARK, MARK carries the final focus.",
+          "keyDifference": "Stress FLIP and reduce the second syllable; do not say flip-PANT."
         },
-        "usageNotes": "和 facetious 的分工：facetious 是『在严肃场合开玩笑』，flippant 是『对严肃问题态度轻飘』——前者错在玩笑，后者错在态度。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "flippant",
+              "explanation": "Used before a noun (a flippant reply) or after be or sound (he sounded flippant). Pattern: flippant about something. Word family: flippancy (noun), flippantly (adverb). Common error: confusing it with flip as in flip the coin; flippant only describes attitude."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: at a press conference a politician in a suit shrugs with a careless smile at the podium while a worried-looking audience of local residents watches, flash photography and gray daylight; no text, letters, captions, logos or watermarks, no legible signs; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈflɪpn̩t/"
       }
     },
     {
       "id": "18",
       "word": "pert",
       "chinese": "唐突的",
-      "ipa": "pɝt",
+      "ipa": "/pɝʔ/",
       "image": "vocab/polite-insults/18.webp",
       "analysis": {
-        "sense": "Saucy and impudently bold in speech or behavior; also, in its other common sense, lively and trim in a cheerful way.",
-        "definition": "Boldly forward in speech or behavior; impudent or saucy — a somewhat dated, literary sense of a word Americans more often meet meaning lively and trim.",
-        "forms": [
-          "perter",
-          "pertest",
-          "pertly"
-        ],
-        "wordFamily": [
-          {
-            "word": "pertness",
-            "pos": "noun",
-            "chinese": "唐突；活泼"
-          }
-        ],
-        "synonyms": [
-          "saucy",
-          "impudent",
-          "forward"
-        ],
-        "antonyms": [
-          "shy",
-          "reserved",
-          "respectful"
-        ],
-        "confusables": [
-          "pert 与 perk（振作；福利）形近音近，注意区分"
-        ],
-        "examples": [
-          "She gave him a pert reply and tossed her head.",
-          "His pert answer earned him a stern look from the teacher."
-        ],
-        "history": "源自中古英语，是 apert（坦率的、公开的）的缩略形，再上溯拉丁语 apertus（打开的）；本义『把话敞开了说』，好的方向发展成『活泼伶俐』，过头了就成了『唐突冒失』——pert 的两面都来自这份『敞开』。",
-        "mnemonic": "pert 是 apert（敞开）缩掉头：话说得太敞、太直，就是唐突；收着点说，就是活泼——一词两面，全看分寸。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Pert' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "正式",
-          "explanation": "偏书面、略显老派；海报 gloss『唐突的』对应其 saucy 义，该义在现代美式口语里已少用，美国人更常遇到的是『活泼小巧的』（a pert nose），本卡两义并记、以帖义为主。"
-        },
+        "translation": "冒失的；没礼貌的；俏皮放肆的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英共有词，美国词典（American Heritage 等）列有『boldly forward; saucy』义，并非英式专有；但该义在现代口语中偏书面、略陈旧，本卡如实标注。",
+          "explanation": "No — in this sense, pert is dated and literary in American English; Americans would say sassy, mouthy, or cheeky. Today pert is mostly heard meaning 'small, neat, and attractive', as in a pert nose.",
           "evidence": [
-            "American Heritage Dictionary 列 pert 第 3 义 Impudently bold; saucy",
-            "美国文学作品中 a pert reply / a pert young woman 仍可见"
+            "The impudent sense survives mainly in older novels and period dramas (a pert reply).",
+            "Modern American uses lean toward appearance: a pert nose, pert hat.",
+            "Sassy is the natural current American word for the same playful disrespect."
           ]
         },
+        "terms": [
+          {
+            "term": "pert",
+            "chinese": "冒失的；俏皮放肆的",
+            "ipa": "/pɝt/",
+            "originalMeaning": "Of speech or manner: lively but slightly disrespectful or forward, especially from a young person. Dated and literary in this sense.",
+            "synonyms": [
+              "sassy",
+              "saucy",
+              "impertinent",
+              "cheeky"
+            ],
+            "antonyms": [
+              "respectful",
+              "demure",
+              "meek"
+            ],
+            "examples": [
+              "In the novel, the pert young maid always has a clever answer for her employer.",
+              "The teacher did not appreciate her pert reply."
+            ],
+            "historicalEvolution": "From Old French apert 'open, skillful', from Latin apertus 'open'; the first syllable dropped in Middle English. It meant 'open, bold' and then 'saucy, forward' by the 1500s, and later 'neat and jaunty' in appearance."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɝt",
-          "fastIpa": "pɝt",
-          "notes": "只有一个音节，美式读儿化音 /pɝt/；海报标音 [pə:t] 是英式读法，本卡已按美式订正。"
+          "slowIpa": "/pɝt/",
+          "fastIpa": "/pɝʔ/",
+          "carefulSpeakerGuide": "PERT: one syllable, rhymes with hurt. The vowel is the r-colored ɝ, tongue curled back. Aspirate the p with a puff of air and finish with a t.",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop or unreleased: /pɝʔ/.",
+            "The p is strongly aspirated at the start of the stressed syllable."
+          ],
+          "intonationAndChunking": "In a PERT rePLY, both words take stress, with the final focus on PLY.",
+          "keyDifference": "Make the r-colored vowel, not pet or put, and keep the p aspirated."
         },
-        "usageNotes": "日常交流里骂人唐突，美国人更常用 fresh、sassy 或 out of line；pert 主要在阅读中识别即可，主动使用会显得文绉绉。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "pert",
+              "explanation": "Usually before a noun (a pert answer, a pert young woman), less often after be. Comparative perter or more pert. Adverb pertly. Related impertinent shares the root idea of boldness. In modern use it often describes appearance instead of behavior."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a period-drama style Victorian drawing room a young maid in a white apron answers a stern older lady with a cheeky, knowing smile and raised chin, soft natural window light; no text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/pɝʔ/"
       }
     },
     {
       "id": "19",
       "word": "saucy",
       "chinese": "放肆俏皮的",
-      "ipa": "ˈsɔsi",
+      "ipa": "/ˈsɑsi/",
       "image": "vocab/polite-insults/19.webp",
       "analysis": {
-        "sense": "Impudently bold or disrespectful in a lively, playful way; saucy talk is cheeky with a grin, not with malice.",
-        "definition": "Impertinently bold and impudent, often in a lively or playful way; also used for things with a bold, lively flair.",
-        "forms": [
-          "saucier",
-          "sauciest",
-          "saucily"
-        ],
-        "wordFamily": [
-          {
-            "word": "sauciness",
-            "pos": "noun",
-            "chinese": "放肆；俏皮"
-          }
-        ],
-        "synonyms": [
-          "sassy",
-          "pert",
-          "impudent"
-        ],
-        "antonyms": [
-          "polite",
-          "reserved",
-          "demure"
-        ],
-        "confusables": [
-          "sassy",
-          "sauce"
-        ],
-        "examples": [
-          "She shot back a saucy reply that made everyone laugh.",
-          "Don't give me that saucy look, young lady."
-        ],
-        "history": "由 sauce（酱汁；旧俚语里指无礼顶撞）加 -y 构成；16 世纪起 sauce 在口语里就有『顶嘴、放肆』的俚语义，saucy 就成了『像蘸了辣酱一样呛人又带劲』的词——放肆里带着俏皮，是它和纯贬义 rude 的区别。",
-        "mnemonic": "saucy 像蘸了辣酱的话：呛人、带劲、还有点好吃——放肆得让人想笑，就是 saucy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Saucy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语常用，语气比 insolent 轻得多，常带玩笑和赞赏色彩；海报 gloss『莽撞的』不准确（莽撞指做事鲁莽），本卡订正为『放肆俏皮的』。"
-        },
+        "translation": "冒失俏皮的；放肆的；带点挑逗的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，且在美式口语里非常活跃：韦氏词典列其首要俚义为 impertinently bold and impudent，美国日常对话与影视中高频出现。",
+          "explanation": "Yes, but it is less common in American speech than in British — Americans understand saucy for cheeky, playful boldness, and also for mildly risqué content, but for talking back they usually say sassy.",
           "evidence": [
-            "韦氏词典 saucy 义项 impertinently bold and impudent",
-            "美剧与日常对话中 a saucy reply / saucy look 常见"
+            "In the US, saucy often describes flirtatious or mildly sexy content (a saucy romance novel).",
+            "British English uses saucy more widely; sassy is its everyday American counterpart for cheekiness.",
+            "Implies playful boldness rather than malice."
           ]
         },
+        "terms": [
+          {
+            "term": "saucy",
+            "chinese": "冒失俏皮的；带点挑逗的",
+            "ipa": "/ˈsɔsi/",
+            "originalMeaning": "Boldly and playfully disrespectful, often with a cheeky grin; also, mildly sexual in a lighthearted way.",
+            "synonyms": [
+              "cheeky",
+              "sassy",
+              "impertinent",
+              "flirtatious"
+            ],
+            "antonyms": [
+              "respectful",
+              "demure",
+              "prim"
+            ],
+            "examples": [
+              "The waiter gave a saucy reply that made the whole table laugh.",
+              "She wrote a saucy little note and tucked it into his lunch bag."
+            ],
+            "historicalEvolution": "Formed from sauce plus -y around 1500. Its first sense was 'flavored with sauce', and within a few decades it also meant 'impertinent', from the idea of a sharp, spicy manner. The sense 'mildly risqué' developed in the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɔ si",
-          "fastIpa": "ˈsɔsi",
-          "notes": "重音在第一音节；sau- 读 /sɔ/，别读成『骚』的拼音式发音。"
+          "slowIpa": "/ˈsɔ.si/",
+          "fastIpa": "/ˈsɑsi/",
+          "carefulSpeakerGuide": "SAU-cy: two syllables, stress on the first, said SAW-see. Both consonants are s. Many Americans say SAH-see.",
+          "fastSpeechFeatures": [
+            "With the cot-caught merger the first vowel becomes /ɑ/: SAH-see.",
+            "The final y is a short, tense ee."
+          ],
+          "intonationAndChunking": "In a SAUcy reply, the peak falls on SAU, with the final focus on REPLY if new.",
+          "keyDifference": "Say SAW-see or SAH-see, not SAS-see; keep it distinct from sassy."
         },
-        "usageNotes": "saucy 和 sassy 是近亲：saucy 更老派、更偏『言语顶撞带笑』，sassy 更现代、更偏『态度自信带刺』；两者都可褒可贬，看语气。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "saucy",
+              "explanation": "Used before a noun (a saucy grin) or after be (she was saucy). Comparative saucier, superlative sauciest. Adverb saucily. Context separates the cheeky sense from the food sense (a saucy pasta dish, meaning with lots of sauce)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a lively diner a waitress leans on the counter with a playful smirk and one raised eyebrow, bantering with laughing regular customers, warm afternoon light; no text, letters, captions, logos or watermarks, no legible menus; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsɑsi/"
       }
     },
     {
       "id": "20",
       "word": "sassy",
       "chinese": "没大没小的",
-      "ipa": "ˈsæsi",
+      "ipa": "/ˈsæsi/",
       "image": "vocab/polite-insults/20.webp",
       "analysis": {
-        "sense": "Bold, spirited, and quick to talk back; sassy can be a criticism for rudeness or a compliment for confident, lively attitude, depending on tone.",
-        "definition": "Impudent or disrespectful in speech, especially talking back; in modern American use, also bold, confident, and lively in an attractive way.",
-        "forms": [
-          "sassier",
-          "sassiest",
-          "sassily"
-        ],
-        "wordFamily": [
-          {
-            "word": "sass",
-            "pos": "noun",
-            "chinese": "顶嘴；放肆的话"
-          },
-          {
-            "word": "sass",
-            "pos": "verb",
-            "chinese": "顶嘴；回嘴"
-          }
-        ],
-        "synonyms": [
-          "saucy",
-          "bold",
-          "spirited"
-        ],
-        "antonyms": [
-          "polite",
-          "meek",
-          "reserved"
-        ],
-        "confusables": [
-          "saucy"
-        ],
-        "examples": [
-          "Don't get sassy with me, young man.",
-          "She's sassy, funny, and totally confident on stage."
-        ],
-        "history": "地道的美国词：19 世纪由 saucy 在美国口语里变体而来（先作 sassey，后固定为 sassy），sass 本身成了『顶嘴』的名词和动词；20 世纪后词义扩出一面褒义，形容自信张扬、伶牙俐齿的魅力，尤其在当代美国流行文化里高频出现。",
-        "mnemonic": "sassy 是 saucy 的美国亲生变体：同一个『呛』字，美国人把它穿出了自信款——顶嘴是它，魅力也是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sassy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, next to a cartoon panda mascot in the full poster.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常高频词，褒贬全看语气：长辈训孩子时是『没大没小』，夸人时是『自信伶俐、有态度』；海报只给『无礼的』一面，本卡补全褒义并以帖义『没大没小的』作卡面 gloss。"
-        },
+        "translation": "没大没小的；爱顶嘴的；神气活现的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "sassy 源自 saucy 的美国口语变体，sass（顶嘴）是美国俚语；其现代褒义用法（自信张扬）也是在美国流行文化中定型的。",
+          "explanation": "Yes — sassy is a distinctly American word, used both as a criticism for talking back and, increasingly, as a compliment for bold, confident style.",
           "evidence": [
-            "美国口语高频句 Don't get sassy with me",
-            "美国流行文化中 sassy 常作褒义形容自信女性与角色"
+            "Parents and teachers say Don't get sassy with me to a child who talks back.",
+            "In fashion and pop culture it is praise: a sassy haircut, a sassy attitude.",
+            "Originated as an American variant of saucy; it is the everyday US word for this idea."
           ]
         },
+        "terms": [
+          {
+            "term": "sassy",
+            "chinese": "没大没小的；爱顶嘴的",
+            "ipa": "/ˈsæsi/",
+            "originalMeaning": "Boldly disrespectful in a lively way, especially talking back; also, positively, confident, spirited, and stylish.",
+            "synonyms": [
+              "mouthy",
+              "cheeky",
+              "saucy",
+              "feisty"
+            ],
+            "antonyms": [
+              "respectful",
+              "meek",
+              "polite"
+            ],
+            "examples": [
+              "Our seven-year-old has gotten really sassy lately, rolling her eyes at every request.",
+              "She showed up with a sassy new bob and bright red lipstick."
+            ],
+            "historicalEvolution": "An American variant of saucy, recorded from the 1830s, with the vowel changed. Its positive sense, 'spirited and stylish', grew in the twentieth century."
+          },
+          {
+            "term": "sass",
+            "chinese": "顶嘴；没大没小的话",
+            "ipa": "/sæs/",
+            "originalMeaning": "As a noun, disrespectful back talk; as a verb, to talk back to someone rudely. Informal American.",
+            "synonyms": [
+              "back talk",
+              "lip",
+              "mouth",
+              "talk back"
+            ],
+            "antonyms": [
+              "respect",
+              "deference"
+            ],
+            "examples": [
+              "I don't want any sass from you; just clean your room.",
+              "Don't sass your teacher, or you'll end up in the principal's office."
+            ],
+            "historicalEvolution": "A back-formation from sassy, recorded in American English from the mid-1800s; the verb followed in the late 1800s."
+          },
+          {
+            "term": "get sassy with",
+            "chinese": "对……顶嘴；对……没大没小",
+            "ipa": "/ˈɡɛt ˈsæsi wɪð/",
+            "originalMeaning": "To start talking back to someone disrespectfully; a common warning from American parents.",
+            "synonyms": [
+              "talk back to",
+              "mouth off to",
+              "get smart with"
+            ],
+            "antonyms": [
+              "show respect to"
+            ],
+            "examples": [
+              "Don't get sassy with me, young lady!",
+              "He got sassy with the umpire and was thrown out of the game."
+            ],
+            "historicalEvolution": "Follows the pattern of get fresh with and get smart with, all American warnings against back talk from the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsæ si",
-          "fastIpa": "ˈsæsi",
-          "notes": "重音在第一音节；a 读 /æ/ 大口音，嘴角咧开读，别读成『塞西』的短音。"
+          "slowIpa": "/ˈsæ.si/",
+          "fastIpa": "/ˈsæsi/",
+          "carefulSpeakerGuide": "SAS-sy: two syllables, stress on the first. The vowel is the flat a of cat, mouth wide; end with a tense ee.",
+          "fastSpeechFeatures": [
+            "The æ is lengthened and slightly raised in many American accents.",
+            "In get sassy with, the t of get is unreleased: /ˈɡɛʔ ˈsæsi wɪð/."
+          ],
+          "intonationAndChunking": "In Don't get SASsy with me!, the strongest stress and a sharp fall land on SAS.",
+          "keyDifference": "Use the flat a of cat, SAS-see, so it is not heard as saucy, SAW-see."
         },
-        "usageNotes": "对孩子或下属说 Don't get sassy 是警告；对朋友说 You're so sassy 可能是夸奖——听语气、看关系，别一刀切理解成骂人。"
+        "grammar": {
+          "structure": "Adjective (gradable), informal",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sassy",
+              "explanation": "Used before a noun (a sassy reply, a sassy outfit) or after be or get (she's getting sassy). Pattern: sassy with someone. Comparative sassier, superlative sassiest. Related: sass (noun and verb), sassily (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a bright family kitchen a seven-year-old girl stands with one hand on her hip, rolling her eyes and talking back to her exasperated mother, who holds a laundry basket, warm morning light; no text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsæsi/"
       }
     }
   ]

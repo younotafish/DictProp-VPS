@@ -13,1135 +13,1866 @@
       "id": "01",
       "word": "window",
       "chinese": "靠窗座位",
-      "ipa": "ˈwɪndoʊ",
+      "ipa": "/ˈwɪnoʊ/",
       "image": "vocab/airport-check-in/01.webp",
       "analysis": {
-        "sense": "In a seat-selection context, the seat next to the window; the word itself means an opening with glass that lets in light and air.",
-        "definition": "A window is a glass-covered opening in a wall or vehicle; on a plane, a window seat is the seat beside that window, chosen for the view and a wall to lean on.",
-        "examples": [
-          "I picked a window seat so I could watch the coastline.",
-          "Is there a window seat available on the earlier flight?"
-        ],
-        "forms": [
-          "windows"
-        ],
-        "wordFamily": [
-          {
-            "word": "window seat",
-            "pos": "noun",
-            "chinese": "靠窗座位"
-          },
-          {
-            "word": "window shade",
-            "pos": "noun",
-            "chinese": "遮阳板；窗帘"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古诺斯语 vindauga，字面是『风的眼睛』（vindr 风 + auga 眼睛），维京人给墙上透风采光的洞口起的名字，后来装上玻璃仍沿用。",
-        "mnemonic": "window = wind（风）+ 眼睛的洞：靠窗座位就是挨着这只『眼睛』坐。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'window' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "选座时单独说 window 是 window seat 的口语省略，值机柜台和选座页面都这么用。"
-        },
+        "translation": "靠窗座位；窗户",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；靠窗座位在美国航空公司选座图上标 window，靠过道标 aisle。",
+          "explanation": "Yes — when an American agent asks 'Window or aisle?', 'window' alone means a window seat; the full phrase 'window seat' is also very common.",
           "evidence": [
-            "美国航司选座图把靠窗座标为 window",
-            "值机时常问 Window or aisle?"
+            "American check-in agents and booking sites offer 'window', 'middle', or 'aisle' seats.",
+            "Passengers say 'I'd like a window' or 'Can I get a window seat?'",
+            "The bare word for the seat works only in seat-selection talk; elsewhere 'window' means the glass opening.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "window",
+            "chinese": "靠窗座位；窗户",
+            "ipa": "/ˈwɪndoʊ/",
+            "originalMeaning": "An opening in a wall or vehicle fitted with glass to let in light and allow a view; in seat selection, short for a window seat.",
+            "synonyms": [
+              "window seat",
+              "pane"
+            ],
+            "antonyms": [
+              "aisle",
+              "aisle seat"
+            ],
+            "examples": [
+              "If there's a window left, I'll take it; I love watching the takeoff.",
+              "Open a window; it's stuffy in here."
+            ],
+            "historicalEvolution": "From Old Norse 'vindauga', literally 'wind eye', an opening in the roof for air and smoke. It replaced Old English 'eagþyrel' (eye-hole) in the 1200s."
+          },
+          {
+            "term": "window seat",
+            "chinese": "靠窗座位",
+            "ipa": "/ˈwɪndoʊ ˌsit/",
+            "originalMeaning": "A seat on a plane, train, or bus next to the window; the stress falls on 'window' because it is a compound noun.",
+            "synonyms": [
+              "window"
+            ],
+            "antonyms": [
+              "aisle seat",
+              "middle seat"
+            ],
+            "examples": [
+              "I always book a window seat on red-eye flights so I can lean against the wall and sleep.",
+              "The kids fought over the window seat for the whole train ride."
+            ],
+            "historicalEvolution": "Originally a built-in bench beneath a house window, recorded from the 1700s; the travel sense spread with trains, buses, and then airlines in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɪn doʊ",
-          "fastIpa": "ˈwɪndoʊ",
-          "notes": "两音节，重音在第一音节 /ˈwɪn/；第二音节是双元音 /doʊ/，别读成短促的『豆』。"
+          "slowIpa": "/ˈwɪn.doʊ/",
+          "fastIpa": "/ˈwɪnoʊ/",
+          "carefulSpeakerGuide": "Two syllables: WIN-doh, stress on the first. Start with rounded lips for w, not v. The second syllable is the diphthong 'oh'.",
+          "fastSpeechFeatures": [
+            "In casual speech the d after n is often dropped: /ˈwɪnoʊ/.",
+            "The final diphthong may shorten toward /ə/ in very fast speech: 'window seat' /ˈwɪnə ˌsit/."
+          ],
+          "intonationAndChunking": "'WINdow or AISLE?' with a rise on WINDOW and a fall on AISLE. In 'a WINdow seat' the compound stress stays on WIN.",
+          "keyDifference": "Use a rounded w, not v, and stress WIN; in 'window seat' do not stress 'seat'."
         },
-        "usageNotes": "⚠️ 图上译『窗户』是词的本义；《机场值机》里与 seat、row、aisle 并列时指靠窗座位，完整说法 window seat。图上标音把双元音写成 oo，美式读作 ˈwɪndoʊ。问偏好就说 Window or aisle?"
+        "grammar": {
+          "structure": "Countable noun; also used attributively in compounds",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "window",
+              "explanation": "Plural 'windows'. 'A window' can stand alone for a window seat in seat-selection talk. As a noun modifier it forms compounds: 'window seat', 'window shade', 'drive-through window'. Prepositions: 'by the window', 'out the window' (American; British often 'out of the window')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a passenger in a plane window seat looks out at a sunrise over clouds, the oval window filling part of the frame, empty middle seat beside her; medium close shot from the aisle side, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɪnoʊ/"
       }
     },
     {
       "id": "02",
       "word": "row",
       "chinese": "排",
-      "ipa": "roʊ",
+      "ipa": "/roʊ/",
       "image": "vocab/airport-check-in/02.webp",
       "analysis": {
-        "sense": "A line of seats side by side on a plane, identified by a number such as row 14.",
-        "definition": "A row is a line of people or things arranged side by side; on a plane each row of seats has a number, and your boarding pass shows it with your seat letter.",
-        "examples": [
-          "We're in row 14, seats A and B.",
-          "The exit row has more legroom."
-        ],
-        "forms": [
-          "rows"
-        ],
-        "wordFamily": [
-          {
-            "word": "exit row",
-            "pos": "noun",
-            "chinese": "紧急出口排"
-          },
-          {
-            "word": "front row",
-            "pos": "noun",
-            "chinese": "前排"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "raw"
-        ],
-        "history": "源自古英语 rāw，本义就是『一排、一列』，和表示划船、吵架的 row 是同形异词，发音也不同。",
-        "mnemonic": "row 像一排座椅横着排开：登机牌上 14A 的 14 就是 row 号。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'row' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场和机上日常词；exit row（紧急出口排）腿部空间大，常要额外付费或满足年龄要求。"
-        },
+        "translation": "排",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国登机牌上 row 与 seat letter 一起定位座位。",
+          "explanation": "Yes — Americans say 'row' for a numbered line of seats on a plane, as in 'row 14'; gate agents board passengers by rows or groups.",
           "evidence": [
-            "登机牌印 row 14、seat A",
-            "美国航司把紧急出口排叫 exit row"
+            "Boarding passes show 'Row' and 'Seat', and announcements say 'rows 20 through 35'.",
+            "'Exit row' is standard American airline vocabulary for the row by the emergency exits.",
+            "The same word is used for theaters and stadiums ('front row').",
+            "This 'row' rhymes with 'go'; the rhyme with 'cow' means a quarrel and is mainly British."
           ]
         },
+        "terms": [
+          {
+            "term": "row",
+            "chinese": "排；行",
+            "ipa": "/roʊ/",
+            "originalMeaning": "A line of seats or things arranged side by side; on a plane, each numbered line of seats across the cabin.",
+            "synonyms": [
+              "line",
+              "tier",
+              "rank"
+            ],
+            "antonyms": [
+              "column"
+            ],
+            "examples": [
+              "We're in row 22, seats A and B.",
+              "Let's sit in the back row so we can leave early."
+            ],
+            "historicalEvolution": "From Old English 'rāw' (a line, series), of Germanic origin. Unrelated to the quarrel sense 'row' (rhymes with 'cow'), which is of uncertain origin from the 1700s."
+          },
+          {
+            "term": "exit row",
+            "chinese": "紧急出口排",
+            "ipa": "/ˈɛɡzɪt ˌroʊ/",
+            "originalMeaning": "The row of seats beside an airplane's emergency exits, which offers extra legroom; passengers there must be willing and able to help in an evacuation.",
+            "synonyms": [
+              "emergency exit row"
+            ],
+            "antonyms": [
+              "bulkhead row"
+            ],
+            "examples": [
+              "I paid thirty dollars extra for an exit row seat because I'm six-four.",
+              "The flight attendant asked everyone in the exit row to confirm they could open the door."
+            ],
+            "historicalEvolution": "Airline term from the jet age; US federal rules on who may sit in exit rows date from 1990 and made the phrase familiar to American travelers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "roʊ",
-          "fastIpa": "roʊ",
-          "notes": "单音节 /roʊ/，是双元音滑向 /ʊ/；注意同形词 row（吵架）读 /raʊ/，本义不读那个音。"
+          "slowIpa": "/ˈroʊ/",
+          "fastIpa": "/roʊ/",
+          "carefulSpeakerGuide": "One syllable: ROH, rhyming with 'go'. Start with an American r, lips slightly rounded but not a w, and glide from 'o' to 'oo'.",
+          "fastSpeechFeatures": [
+            "In 'row fourteen' the word is short and unstressed compared with the number: /roʊ ˌfɔrˈtin/.",
+            "Linking before a vowel: 'row eight' /roʊ‿weɪt/."
+          ],
+          "intonationAndChunking": "In 'ROW four-TEEN' the number carries the main stress. In 'EXit row' the compound stress is on EX.",
+          "keyDifference": "Do not replace the American r with l or w, and do not make it rhyme with 'cow'."
         },
-        "usageNotes": "图上标音把双元音写成 oo，美式读作 roʊ。⚠️ row 有三个同形词：本义『排』读 /roʊ/，划船也读 /roʊ/，吵架读 /raʊ/。座位定位说 row 14, seat A。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "row",
+              "explanation": "Plural 'rows'. Before a number no article is used: 'row 14', 'in row 14'. Otherwise 'the front row', 'a row of seats'. Prepositions: 'in a row' (also means consecutively: 'three days in a row'). Spelling also covers the verb 'row' (to paddle a boat)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: inside an airplane cabin before boarding, neat rows of empty blue seats stretch toward the back, with overhead bins open; wide shot from the front aisle, soft cabin lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/roʊ/"
       }
     },
     {
       "id": "03",
       "word": "check-in",
       "chinese": "办理登机手续；值机",
-      "ipa": "ˈtʃɛkˌɪn",
+      "ipa": "/ˈtʃɛkɪn/",
       "image": "vocab/airport-check-in/03.webp",
       "analysis": {
-        "sense": "The process of reporting your arrival for a flight, confirming your seat, and dropping off checked bags.",
-        "definition": "Check-in is the airline process before a flight where your reservation and ID are confirmed, bags are tagged, and a boarding pass is issued; it can be done online, at a kiosk, or at the counter.",
-        "examples": [
-          "Online check-in opens 24 hours before departure.",
-          "Check-in closes 45 minutes before the flight."
-        ],
-        "forms": [
-          "check-ins"
-        ],
-        "wordFamily": [
-          {
-            "word": "check in",
-            "pos": "verb",
-            "chinese": "办理登机手续；入住"
-          },
-          {
-            "word": "check-in counter",
-            "pos": "noun",
-            "chinese": "值机柜台"
-          },
-          {
-            "word": "check-in kiosk",
-            "pos": "noun",
-            "chinese": "自助值机机"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 check 加 in 构成；check 源自国际象棋的『将军』（经古法语 eschec 来自波斯语 shāh『王』），由此引申出核对、查验义，并非来自棋盘格纹。航空值机义随民航普及在 20 世纪固定下来，酒店入住也用同一词。",
-        "mnemonic": "check（核对）+ in（进来）：先核对身份，才算正式『进』了这趟航班。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'check-in' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场与酒店通用词；名词和定语都写 check-in，动词分开写 check in。"
-        },
+        "translation": "办理登机手续；值机",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场指示牌写 check-in，英式说法相同。",
+          "explanation": "Yes — 'check-in' (noun) and 'check in' (verb) are the standard American terms for registering for a flight and dropping off bags; hotels use them too.",
           "evidence": [
-            "美国机场大厅指示牌写 airline check-in",
-            "航司 App 里 online check-in 是固定按钮名"
+            "American airlines offer 'online check-in' starting 24 hours before departure.",
+            "Airport signs read 'Check-In' and 'Bag Drop'.",
+            "The noun is hyphenated ('check-in'); the verb is two words ('check in').",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "check-in",
+            "chinese": "办理登机手续；值机",
+            "ipa": "/ˈtʃɛkˌɪn/",
+            "originalMeaning": "The process at an airport, hotel, or event of registering one's arrival; for flights, confirming the booking and ID, checking bags, and receiving a boarding pass.",
+            "synonyms": [
+              "registration",
+              "bag drop"
+            ],
+            "antonyms": [
+              "checkout"
+            ],
+            "examples": [
+              "Check-in closes forty-five minutes before international flights.",
+              "The hotel's check-in time is three o'clock, but they let us in at noon."
+            ],
+            "historicalEvolution": "From the phrasal verb 'check in', recorded in American English from the early 1900s for registering at a hotel; the noun 'check-in' followed in the mid-20th century with air travel."
+          },
+          {
+            "term": "check in",
+            "chinese": "办理登机或入住手续",
+            "ipa": "/ˌtʃɛk ˈɪn/",
+            "originalMeaning": "Phrasal verb: to register at an airport, hotel, or appointment; also to check a bag so it travels in the hold.",
+            "synonyms": [
+              "register",
+              "sign in"
+            ],
+            "antonyms": [
+              "check out"
+            ],
+            "examples": [
+              "You can check in on the app and skip the counter.",
+              "We checked in two bags and carried on the rest."
+            ],
+            "historicalEvolution": "Combines 'check' (to verify against a list, an American sense from the 1800s) with 'in'; used for hotels from about 1900 and for flights from the mid-1900s."
+          },
+          {
+            "term": "online check-in",
+            "chinese": "网上值机",
+            "ipa": "/ˌɑnˈlaɪn ˈtʃɛkˌɪn/",
+            "originalMeaning": "Checking in for a flight through an airline's website or app before arriving at the airport, usually opening 24 hours before departure.",
+            "synonyms": [
+              "mobile check-in",
+              "web check-in"
+            ],
+            "antonyms": [
+              "counter check-in",
+              "airport check-in"
+            ],
+            "examples": [
+              "Online check-in opens exactly twenty-four hours before your flight.",
+              "I did online check-in, so I only had to stop at bag drop."
+            ],
+            "historicalEvolution": "Introduced by airlines around 1999 and 2000 as internet booking spread; it is now the default for most American travelers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɛk ˌɪn",
-          "fastIpa": "ˈtʃɛkˌɪn",
-          "notes": "主重音在 check，次重音在 in：ˈtʃɛkˌɪn；ch 读 /tʃ/，别读成 /ʃ/。"
+          "slowIpa": "/ˈtʃɛk.ˌɪn/",
+          "fastIpa": "/ˈtʃɛkɪn/",
+          "carefulSpeakerGuide": "Two syllables: CHECK-in. The noun has stress on CHECK; the verb 'check IN' has stress on IN. Use the short 'e' of 'bed'.",
+          "fastSpeechFeatures": [
+            "The k links straight into the vowel: /ˈtʃɛk‿ɪn/, sounding like 'cheh-kin'.",
+            "In the verb, 'checked in' links too: /tʃɛkt‿ɪn/."
+          ],
+          "intonationAndChunking": "Noun: 'the CHECK-in COUNter'. Verb: 'I already checked IN↘'. The stress shift tells listeners which one you mean.",
+          "keyDifference": "Link the k into 'in' without a pause or added vowel ('checku-in'), and use the right stress for noun versus verb."
         },
-        "usageNotes": "⚠️ 图上译『办理登机手续』；这里的中文还包括口语常说的『值机』，是同一件事。图上标音方向对，美式读作 ˈtʃɛkˌɪn，主重音在 check、次重音在 in。拼写分工：名词/定语 check-in（check-in counter），动词 check in（We checked in online）。"
+        "grammar": {
+          "structure": "Noun (uncountable or countable), from the phrasal verb 'check in'",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "check-in",
+              "explanation": "Hyphenated as a noun ('Check-in is at the counter') and before nouns ('check-in counter', 'check-in time'). Usually uncountable for the process; countable for an instance ('a quick check-in'). The verb is unhyphenated: 'check in', 'checked in', 'checking in'; 'check in for a flight', 'check in at the hotel'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler hands her passport to a smiling airline agent at an airport check-in desk while her suitcase sits on the belt beside her; medium shot, bright terminal daylight through glass walls. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɛkɪn/"
       }
     },
     {
       "id": "04",
       "word": "counter",
       "chinese": "柜台",
-      "ipa": "ˈkaʊntɚ",
+      "ipa": "/ˈkaʊnɚ/",
       "image": "vocab/airport-check-in/04.webp",
       "analysis": {
-        "sense": "The desk at the airport where airline staff check you in and take your bags.",
-        "definition": "A counter is a long flat-topped desk where customers are served; at the airport, the check-in counter is where agents verify ID, weigh bags, and issue boarding passes.",
-        "examples": [
-          "Please go to the United counter to check your bag.",
-          "There was no line at the counter this morning."
-        ],
-        "forms": [
-          "counters"
-        ],
-        "wordFamily": [
-          {
-            "word": "check-in counter",
-            "pos": "noun",
-            "chinese": "值机柜台"
-          },
-          {
-            "word": "ticket counter",
-            "pos": "noun",
-            "chinese": "售票柜台"
-          },
-          {
-            "word": "count",
-            "pos": "verb",
-            "chinese": "计数；数"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 comptoir（算账的桌子），与 count（计数）同源：最早是商人当面数钱算账的台面，后来泛指一切服务柜台。",
-        "mnemonic": "counter 是 count（数钱）的地方：柜台前称行李、算超重费，都在台面上办。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'counter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场、银行、商店通用；美国机场也常直接说 ticket counter 指航司柜台区。"
-        },
+        "translation": "柜台",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场指示牌和广播都用 counter 指值机柜台。",
+          "explanation": "Yes — Americans call the airline desk the 'check-in counter' or 'ticket counter'; 'counter' is the normal word for any service desk at a store, bank, or airport.",
           "evidence": [
-            "机场广播请旅客前往 the ticket counter",
-            "航司柜台上方标 check-in counter"
+            "American airports use 'ticket counter' where British airports more often say 'check-in desk'.",
+            "Fast-food and pharmacy customers 'order at the counter' or buy medicine 'over the counter'.",
+            "Shared word, with 'counter' more frequent in American usage than 'desk' for airlines."
           ]
         },
+        "terms": [
+          {
+            "term": "counter",
+            "chinese": "柜台",
+            "ipa": "/ˈkaʊntɚ/",
+            "originalMeaning": "A long, flat-topped surface across which customers are served or business is done; at an airport, the desk where agents check in passengers and bags.",
+            "synonyms": [
+              "desk",
+              "service desk"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The line at the counter was so long that we checked in at a kiosk instead.",
+              "Please pay at the counter before you leave."
+            ],
+            "historicalEvolution": "From Anglo-French 'countour', from Medieval Latin 'computatorium', a table or desk for counting money. The sense of a shop's serving surface dates from the 1600s."
+          },
+          {
+            "term": "ticket counter",
+            "chinese": "售票柜台；航空公司柜台",
+            "ipa": "/ˈtɪkɪt ˌkaʊntɚ/",
+            "originalMeaning": "An airline or train station desk where tickets are sold or changed and passengers check in; the usual American airport term.",
+            "synonyms": [
+              "check-in counter",
+              "ticket desk"
+            ],
+            "antonyms": [
+              "gate"
+            ],
+            "examples": [
+              "After the cancellation, everyone lined up at the ticket counter to rebook.",
+              "Go to the ticket counter if you need to pay for an extra bag."
+            ],
+            "historicalEvolution": "Used at American railroad stations from the 1800s and carried over to airports; British usage tends to prefer 'ticket office' or 'check-in desk'."
+          },
+          {
+            "term": "over the counter",
+            "chinese": "非处方的",
+            "ipa": "/ˌoʊvɚ ðə ˈkaʊntɚ/",
+            "originalMeaning": "Of medicine, sold without a doctor's prescription; abbreviated OTC.",
+            "synonyms": [
+              "nonprescription",
+              "OTC"
+            ],
+            "antonyms": [
+              "prescription-only",
+              "by prescription"
+            ],
+            "examples": [
+              "You can get that allergy medicine over the counter at any drugstore.",
+              "Over-the-counter painkillers didn't help, so she saw a doctor."
+            ],
+            "historicalEvolution": "From the image of buying directly across a shop counter; the medical sense became standard in the United States in the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkaʊn tɚ",
-          "fastIpa": "ˈkaʊntɚ",
-          "notes": "两音节，重音在第一音节；aʊ 是双元音，词尾是弱读儿化音 /tɚ/，别读成『康特尔』。"
+          "slowIpa": "/ˈkaʊn.tɚ/",
+          "fastIpa": "/ˈkaʊnɚ/",
+          "carefulSpeakerGuide": "Two syllables: KOWN-ter, stress on the first. Start with the 'ow' of 'cow'. The second syllable is a weak r-colored 'er'.",
+          "fastSpeechFeatures": [
+            "In fast American speech the t after n often disappears: /ˈkaʊnɚ/, sounding like 'cow-ner'.",
+            "The final '-er' is a single r-colored schwa /ɚ/."
+          ],
+          "intonationAndChunking": "In 'the TICKet counter' the compound stress is on TICK. In 'at the COUNter' the stress falls on COUN.",
+          "keyDifference": "Pronounce the American r at the end; do not say 'cown-tuh' or 'kang-ter'."
         },
-        "usageNotes": "图上标音把双元音和词尾都写变了形，美式读作 ˈkaʊntɚ。搭配：check-in counter 值机柜台、ticket counter 售票柜台。排队在美国说 line，不说 queue。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "counter",
+              "explanation": "Plural 'counters'. Prepositions: 'at the counter', 'behind the counter', 'across the counter'. Forms compounds: 'check-in counter', 'ticket counter', 'kitchen counter'. Also an adjective-like prefix 'counter-' (opposite) and a verb 'counter' (to respond against), which are different senses."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a long row of airline check-in counters in a busy airport terminal, agents behind them serving travelers with suitcases; wide shot at eye level, bright daylight from a glass ceiling. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkaʊnɚ/"
       }
     },
     {
       "id": "05",
       "word": "boarding pass",
       "chinese": "登机牌",
-      "ipa": "ˈbɔrdɪŋ ˌpæs",
+      "ipa": "/ˈbɔrɾɪŋ ˌpæs/",
       "image": "vocab/airport-check-in/05.webp",
       "analysis": {
-        "sense": "The document or phone screen that lets you board the plane, showing your seat, gate, and boarding time.",
-        "definition": "A boarding pass is the pass issued at check-in that authorizes a passenger to board a specific flight; it lists the gate, boarding time, seat, and a barcode scanned at the gate.",
-        "examples": [
-          "Keep your boarding pass handy at the gate.",
-          "My boarding pass is on my phone."
-        ],
-        "forms": [
-          "boarding passes"
-        ],
-        "wordFamily": [
-          {
-            "word": "board",
-            "pos": "verb",
-            "chinese": "登机；上船"
-          },
-          {
-            "word": "boarding time",
-            "pos": "noun",
-            "chinese": "登机时间"
-          },
-          {
-            "word": "boarding group",
-            "pos": "noun",
-            "chinese": "登机组别"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "board 本义是木板，引申为『上船、上飞机』（踩上甲板）；pass 是通行凭证。boarding pass 就是『登机凭证』，纸质和电子版同名。",
-        "mnemonic": "boarding（登机）+ pass（通行证）：过登机口扫的就是这张 pass。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'boarding pass' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场核心词；手机电子登机牌和纸质版都叫 boarding pass。"
-        },
+        "translation": "登机牌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，美国机场统一说 boarding pass；英国有时也说 boarding card，但 pass 在英国同样通行。",
+          "explanation": "Yes — 'boarding pass' is the only standard American term for the paper or phone document that lets you board a flight.",
           "evidence": [
-            "美国登机口广播请出示 boarding pass",
-            "航司 App 把电子登机牌叫 mobile boarding pass"
+            "TSA officers ask for 'your ID and boarding pass' at security.",
+            "Airline apps store a 'mobile boarding pass' with a scannable code.",
+            "Americans do not call it a 'boarding card', which is heard in British English.",
+            "'Ticket' is used loosely in speech but refers to the purchase, not the gate document."
           ]
         },
+        "terms": [
+          {
+            "term": "boarding pass",
+            "chinese": "登机牌",
+            "ipa": "/ˈbɔrdɪŋ ˌpæs/",
+            "originalMeaning": "A paper or digital document issued at check-in that allows a passenger to board a specific flight, showing the gate, boarding time, seat, and a scannable barcode.",
+            "synonyms": [
+              "boarding card",
+              "mobile boarding pass"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Have your boarding pass and ID ready when you reach security.",
+              "My phone died, so I had to print a paper boarding pass at the kiosk."
+            ],
+            "historicalEvolution": "A compound of 'boarding' (getting on a ship or vehicle, from 'board', the deck) and 'pass' (a permit). It was used for ships before airlines adopted it in the mid-20th century."
+          },
+          {
+            "term": "mobile boarding pass",
+            "chinese": "电子登机牌",
+            "ipa": "/ˈmoʊbəl ˈbɔrdɪŋ ˌpæs/",
+            "originalMeaning": "A boarding pass stored on a smartphone, usually in an airline app or digital wallet, scanned at security and the gate.",
+            "synonyms": [
+              "digital boarding pass",
+              "e-boarding pass"
+            ],
+            "antonyms": [
+              "paper boarding pass"
+            ],
+            "examples": [
+              "Add your mobile boarding pass to your phone's wallet before you leave home.",
+              "The scanner wouldn't read my mobile boarding pass until I turned up the brightness."
+            ],
+            "historicalEvolution": "Introduced in the United States in 2007 and 2008 under TSA pilot programs; now the most common form for American domestic travel."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɔr dɪŋ ˌpæs",
-          "fastIpa": "ˈbɔrdɪŋ ˌpæs",
-          "notes": "boarding 主重音、pass 次重音：ˈbɔrdɪŋ ˌpæs；pass 的元音是 /æ/，别读成『怕死』的长音。"
+          "slowIpa": "/ˈbɔr.dɪŋ ˌpæs/",
+          "fastIpa": "/ˈbɔrɾɪŋ ˌpæs/",
+          "carefulSpeakerGuide": "Three syllables: BOR-ding pass, main stress on BOR, as in most compound nouns. Say the American r and the 'a' of 'cat' in 'pass'. End with a clear ng, not n plus g.",
+          "fastSpeechFeatures": [
+            "The d after r is often flapped: /ˈbɔrɾɪŋ/.",
+            "'-ing' stays /ɪŋ/; the final s of 'pass' links into a following vowel: 'pass and ID' /pæs‿ən/."
+          ],
+          "intonationAndChunking": "'Your BOARDing pass, please↘' with the peak on BOARD. 'Boarding pass and I-D' groups as one chunk.",
+          "keyDifference": "Stress BOARD, not PASS, and keep the /æ/ in 'pass' rather than 'pahs' or 'pess'."
         },
-        "usageNotes": "图上标音把 /æ/ 写成 ee，美式读作 ˈbɔrdɪŋ ˌpæs。登机牌上最要紧三项：gate、boarding time、seat；boarding time 比起飞时间早，别按起飞时间到登机口。"
+        "grammar": {
+          "structure": "Compound noun (countable)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "boarding pass",
+              "explanation": "Countable: 'a boarding pass', plural 'boarding passes'. The first element 'boarding' is a gerund modifying 'pass', so the stress falls on it. Verbs: 'print / scan / show / download a boarding pass'. Prepositions: 'on the boarding pass' (what is printed there)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airport gate, a traveler holds out a smartphone showing a barcode while a gate agent scans it with a handheld scanner; close-medium shot focused on the hands, soft terminal lighting, blurred plane window behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/ˈbɔrɾɪŋ ˌpæs/"
       }
     },
     {
       "id": "06",
       "word": "passport",
       "chinese": "护照",
-      "ipa": "ˈpæˌspɔrt",
+      "ipa": "/ˈpæspɔrt/",
       "image": "vocab/airport-check-in/06.webp",
       "analysis": {
-        "sense": "The official booklet that proves your identity and nationality when you travel abroad.",
-        "definition": "A passport is a government-issued travel document with your photo and personal details, required for international flights and checked at check-in and border control.",
-        "examples": [
-          "The agent asked for my passport and boarding pass.",
-          "Make sure your passport is valid for at least six months."
-        ],
-        "forms": [
-          "passports"
-        ],
-        "wordFamily": [
-          {
-            "word": "passport control",
-            "pos": "noun",
-            "chinese": "护照查验；边检"
-          },
-          {
-            "word": "passport photo",
-            "pos": "noun",
-            "chinese": "护照照片"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 pass（通过）+ port（港口）构成：中世纪出入港口、关口需要官方许可文书，pass the port 的凭证后来演变成现代护照。",
-        "mnemonic": "pass（通过）+ port（口岸）：能让你通过口岸的那本小册子就是护照。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'passport' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "出境旅行必备词；美国国内航班不用护照，用驾照等带照片的 ID 即可。"
-        },
+        "translation": "护照",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国国务院签发 U.S. passport，机场查验说法一致。",
+          "explanation": "Yes — 'passport' is the universal term; Americans need one for international flights, though domestic flights accept a driver's license or REAL ID.",
           "evidence": [
-            "美国机场国际柜台查验 passport",
-            "TSA 接受 passport 作为身份证件"
+            "International check-in agents ask, 'May I see your passport?'",
+            "Americans also talk about a 'passport card', a US-only ID valid at land and sea borders with Canada and Mexico.",
+            "Common verbs in American speech: 'renew', 'apply for', 'get' a passport.",
+            "Shared word worldwide."
           ]
         },
+        "terms": [
+          {
+            "term": "passport",
+            "chinese": "护照",
+            "ipa": "/ˈpæsˌpɔrt/",
+            "originalMeaning": "An official government document certifying a person's identity and citizenship, required for international travel and checked at check-in and border control.",
+            "synonyms": [
+              "travel document",
+              "ID"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Make sure your passport is valid for six months after your trip.",
+              "She keeps her passport in a zipped pocket so she never loses it."
+            ],
+            "historicalEvolution": "From French 'passeport', literally 'pass (through the) port' or gate, from 'passer' (to pass) and 'port' (port, gate). In English since the late 1400s; the modern booklet format dates from the early 20th century."
+          },
+          {
+            "term": "passport control",
+            "chinese": "护照检查处；边检",
+            "ipa": "/ˈpæsˌpɔrt kənˈtroʊl/",
+            "originalMeaning": "The airport or border checkpoint where officials inspect travelers' passports and visas before they enter or leave a country.",
+            "synonyms": [
+              "immigration",
+              "border control",
+              "customs and immigration"
+            ],
+            "antonyms": [
+              "domestic arrivals"
+            ],
+            "examples": [
+              "The line at passport control took over an hour.",
+              "After passport control, follow the signs to baggage claim."
+            ],
+            "historicalEvolution": "The phrase spread in the 20th century as passport checks became routine. Americans often say 'immigration' or 'customs' for arriving in the US."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpæ ˌspɔrt",
-          "fastIpa": "ˈpæˌspɔrt",
-          "notes": "主重音在第一音节、次重音在 port：ˈpæˌspɔrt；第一音节元音 /æ/，port 带儿化 /ɔr/。"
+          "slowIpa": "/ˈpæs.ˌpɔrt/",
+          "fastIpa": "/ˈpæspɔrt/",
+          "carefulSpeakerGuide": "Two syllables: PASS-port, stress on the first. Use the 'a' of 'cat', and an r-colored 'or' in the second syllable, ending with t.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased or glottalized: /ˈpæspɔrʔ/.",
+            "Before a vowel the t can flap: 'passport is' /ˈpæspɔrɾ ɪz/."
+          ],
+          "intonationAndChunking": "'Can I see your PASSport?↗' rises on PASS. In 'PASSport conTROL' the second word carries the main stress.",
+          "keyDifference": "Stress PASS and use /æ/; avoid 'PAH-sport' or dropping the r."
         },
-        "usageNotes": "图上标音把 /æ/ 和 /ɔr/ 都写变了形，美式读作 ˈpæˌspɔrt。⚠️ 很多国家要求护照有效期在入境时还有六个月以上，订票前先查到期日。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "passport",
+              "explanation": "Plural 'passports'. Possessive is common: 'my passport', 'your passport'. Verbs: 'apply for', 'renew', 'show', 'stamp' a passport. Preposition: 'in my passport' for stamps and visas. Figurative 'a passport to success' means a means of achieving something."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a border officer in a booth looks up from an open passport toward a traveler standing at the window, a stamp in his other hand; medium shot from beside the booth, cool fluorescent airport lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/ˈpæspɔrt/"
       }
     },
     {
       "id": "07",
       "word": "luggage",
       "chinese": "行李",
-      "ipa": "ˈlʌɡɪdʒ",
+      "ipa": "/ˈlʌɡɪdʒ/",
       "image": "vocab/airport-check-in/07.webp",
       "analysis": {
-        "sense": "Bags and suitcases you take when you travel, treated as a whole rather than counted one by one.",
-        "definition": "Luggage is the bags, suitcases, and belongings a traveler takes on a trip; it is uncountable, so one item is a piece of luggage and it is divided into carry-on and checked luggage.",
-        "examples": [
-          "How many pieces of luggage are you checking?",
-          "Keep your luggage with you at all times."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "carry-on luggage",
-            "pos": "noun",
-            "chinese": "随身行李"
-          },
-          {
-            "word": "checked luggage",
-            "pos": "noun",
-            "chinese": "托运行李"
-          },
-          {
-            "word": "luggage storage",
-            "pos": "noun",
-            "chinese": "行李寄存"
-          }
-        ],
-        "synonyms": [
-          "baggage"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 lug（拖、拽）加 -age 构成，字面是『拖着走的东西』；早期行李靠人拖拽搬运，词义由此固定。",
-        "mnemonic": "luggage 是 lug（拖）着走的东西：行李箱拖着走，画面就是词义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'luggage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "旅行通用词，不可数；美国机场寄存和提取处 luggage 与 baggage 都能见到。"
-        },
+        "translation": "行李",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场寄存服务叫 luggage storage，提取行李处叫 baggage claim，两词分工见搭配。",
+          "explanation": "Yes — 'luggage' is natural in American English for a traveler's bags and suitcases; in casual speech Americans most often just say 'bags', and airlines officially say 'baggage'.",
           "evidence": [
-            "美国车站寄存柜标 luggage storage",
-            "机场广播提醒旅客看管 luggage"
+            "American stores have 'luggage departments' and sell 'luggage sets'.",
+            "Airline policies and signs prefer 'baggage' ('checked baggage', 'baggage claim').",
+            "In conversation: 'How many bags are you checking?' is more common than 'How much luggage?'",
+            "Shared with British English; the uncountable grammar is the same."
           ]
         },
+        "terms": [
+          {
+            "term": "luggage",
+            "chinese": "行李",
+            "ipa": "/ˈlʌɡɪdʒ/",
+            "originalMeaning": "The suitcases, bags, and other containers a traveler takes on a trip, treated as an uncountable whole.",
+            "synonyms": [
+              "baggage",
+              "bags",
+              "suitcases"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The airline lost our luggage, so we spent the first day in the same clothes.",
+              "We bought new luggage with spinner wheels before the trip."
+            ],
+            "historicalEvolution": "From 'lug' (to drag something heavy) plus '-age', on the model of 'baggage'. It appeared in the late 1500s, originally implying burdensome things to be dragged along."
+          },
+          {
+            "term": "a piece of luggage",
+            "chinese": "一件行李",
+            "ipa": "/ə ˈpis əv ˈlʌɡɪdʒ/",
+            "originalMeaning": "One suitcase or bag; the standard way to count uncountable 'luggage'.",
+            "synonyms": [
+              "a bag",
+              "a suitcase"
+            ],
+            "antonyms": [
+              "all the luggage"
+            ],
+            "examples": [
+              "Each passenger may check one piece of luggage for free.",
+              "Don't leave any piece of luggage unattended in the terminal."
+            ],
+            "historicalEvolution": "'A piece of' has long been used to count mass nouns in English ('a piece of advice'); airline rules made 'piece of luggage' a fixed counting phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlʌ ɡɪdʒ",
-          "fastIpa": "ˈlʌɡɪdʒ",
-          "notes": "两音节，重音在第一音节 /ˈlʌ/；结尾 /dʒ/ 要读出，别吞成『拉给』。"
+          "slowIpa": "/ˈlʌ.ɡɪdʒ/",
+          "fastIpa": "/ˈlʌɡɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: LUG-ij, stress on the first. The first vowel is the short 'uh' of 'cup'. The ending is a soft j sound, not 'gage' or 'guh-jee'.",
+          "fastSpeechFeatures": [
+            "The second syllable is weak: /-ɪdʒ/ or /-ədʒ/.",
+            "Before a vowel the dʒ links: 'luggage is' /ˈlʌɡɪdʒ‿ɪz/."
+          ],
+          "intonationAndChunking": "'Where's our LUGgage?↘' with the fall on LUG. In 'CARry-on LUGgage' both chunks carry stress.",
+          "keyDifference": "End with /dʒ/ and no extra vowel; avoid 'lug-gay-jee' or 'la-gage'."
         },
-        "usageNotes": "图上标音方向对，美式读作 ˈlʌɡɪdʒ。⚠️ luggage 不可数：一件说 a piece of luggage，不能说 a luggage 或 luggages。英国车站的寄存处常叫 left luggage，美国说 luggage storage。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "luggage",
+              "explanation": "No plural: say 'my luggage' or 'two pieces of luggage', never 'two luggages'. Takes singular verbs ('Your luggage is here') and 'much / a lot of / some', not 'many'. Compounds: 'luggage tag', 'luggage cart', 'carry-on luggage', 'checked luggage'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family stands at an airport curb beside a pile of suitcases and duffel bags on a luggage cart, the father counting the bags; medium-wide shot, bright morning daylight outside the terminal. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlʌɡɪdʒ/"
       }
     },
     {
       "id": "08",
       "word": "suitcase",
       "chinese": "行李箱",
-      "ipa": "ˈsutˌkeɪs",
+      "ipa": "/ˈsutkeɪs/",
       "image": "vocab/airport-check-in/08.webp",
       "analysis": {
-        "sense": "A rectangular case with a handle, used for carrying clothes when traveling.",
-        "definition": "A suitcase is a sturdy rectangular case for packing clothes and belongings; modern ones usually have wheels and a telescoping handle and come in carry-on and checked sizes.",
-        "examples": [
-          "She packed a week's clothes in one suitcase.",
-          "My suitcase was the last one on the belt."
-        ],
-        "forms": [
-          "suitcases"
-        ],
-        "wordFamily": [
-          {
-            "word": "suit",
-            "pos": "noun",
-            "chinese": "西装；套装"
-          },
-          {
-            "word": "case",
-            "pos": "noun",
-            "chinese": "箱子；盒子"
-          },
-          {
-            "word": "rolling suitcase",
-            "pos": "noun",
-            "chinese": "拉杆行李箱"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 suit（套装）+ case（箱子）构成：最早是专门装一套西装、避免压皱的箱子，后来泛指一切旅行行李箱。",
-        "mnemonic": "suit（西装）+ case（箱）：最初装西装的箱子，现在装什么都叫 suitcase。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'suitcase' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "旅行日常词；『手提箱』的译法偏旧，现在带轮拉杆的也统称 suitcase。"
-        },
+        "translation": "行李箱；手提箱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商店按 carry-on / checked 尺寸卖 suitcase。",
+          "explanation": "Yes — 'suitcase' is the everyday American word for a rectangular travel case; for small wheeled ones Americans also say 'roller bag' or 'carry-on'.",
           "evidence": [
-            "美国行李店把拉杆箱标为 rolling suitcase",
-            "航司尺寸页用 suitcase 指托运箱"
+            "Common in American speech: 'pack your suitcase', 'a big suitcase', 'a hard-shell suitcase'.",
+            "Travelers and flight attendants often say 'roller bag' or 'rolling suitcase' for wheeled cabin bags.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "suitcase",
+            "chinese": "行李箱",
+            "ipa": "/ˈsutˌkeɪs/",
+            "originalMeaning": "A rectangular case with a handle, usually with wheels today, used for carrying clothes and belongings when traveling.",
+            "synonyms": [
+              "bag",
+              "roller bag",
+              "case"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I can never fit everything in my suitcase on the way home.",
+              "Her suitcase was so heavy that the agent made her move some things to her carry-on."
+            ],
+            "historicalEvolution": "A compound of 'suit' (a set of clothes) and 'case', recorded from the late 1800s, originally for a case big enough to carry a suit."
+          },
+          {
+            "term": "live out of a suitcase",
+            "chinese": "过着四处奔波的生活",
+            "ipa": "/ˈlɪv aʊt əv ə ˈsutˌkeɪs/",
+            "originalMeaning": "To travel so constantly that you never fully unpack and keep your belongings in a suitcase.",
+            "synonyms": [
+              "be on the road",
+              "travel constantly"
+            ],
+            "antonyms": [
+              "settle down",
+              "stay put"
+            ],
+            "examples": [
+              "As a consultant, I lived out of a suitcase for three years.",
+              "I'm tired of living out of a suitcase and want a home base."
+            ],
+            "historicalEvolution": "An idiom from the mid-20th century, common in American talk about traveling salespeople, touring musicians, and consultants."
+          },
+          {
+            "term": "pack a suitcase",
+            "chinese": "收拾行李箱",
+            "ipa": "/ˈpæk ə ˈsutˌkeɪs/",
+            "originalMeaning": "To put clothes and belongings into a suitcase to prepare for a trip.",
+            "synonyms": [
+              "pack",
+              "pack up",
+              "pack your bags"
+            ],
+            "antonyms": [
+              "unpack"
+            ],
+            "examples": [
+              "I usually pack a suitcase the night before an early flight.",
+              "She packed a suitcase and drove to her sister's after the argument."
+            ],
+            "historicalEvolution": "'Pack' in the sense of filling a container dates from Middle English; with 'suitcase' it became a standard travel collocation in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsut ˌkeɪs",
-          "fastIpa": "ˈsutˌkeɪs",
-          "notes": "主重音在 suit、次重音在 case：ˈsutˌkeɪs；case 元音是双元音 /eɪ/，别读成『开死』。"
+          "slowIpa": "/ˈsut.ˌkeɪs/",
+          "fastIpa": "/ˈsutkeɪs/",
+          "carefulSpeakerGuide": "Two syllables: SOOT-kayss, stress on the first. 'Suit' has the long 'oo' of 'boot', not 'sweet'. Both syllables end in voiceless sounds: t and s.",
+          "fastSpeechFeatures": [
+            "The t before k is unreleased or glottalized: /ˈsuʔkeɪs/.",
+            "Second syllable keeps its full diphthong /eɪ/."
+          ],
+          "intonationAndChunking": "'PACK your SUITcase' with stress on PACK and SUIT. In 'a BIG SUITcase' SUIT stays prominent.",
+          "keyDifference": "Say /sut/, not 'sweet' or 'syoot'; and stress SUIT, not CASE."
         },
-        "usageNotes": "图上标音把 /eɪ/ 写成 er，美式读作 ˈsutˌkeɪs；⚠️ 图上译『手提箱』偏旧；现代带轮拉杆箱也统称 suitcase，这里作『行李箱』。尺寸说法：carry-on suitcase 登机箱、checked suitcase 托运箱。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "suitcase",
+              "explanation": "Plural 'suitcases'. Unlike 'luggage', it is countable: 'two suitcases'. Verbs: 'pack', 'unpack', 'check', 'roll', 'zip' a suitcase. Prepositions: 'in my suitcase', 'out of a suitcase'. Written as one word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman kneels on a bedroom floor pressing down on an overstuffed open suitcase to zip it, clothes piled around her; medium shot from slightly above, warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsutkeɪs/"
       }
     },
     {
       "id": "09",
       "word": "baggage",
       "chinese": "行李",
-      "ipa": "ˈbæɡɪdʒ",
+      "ipa": "/ˈbæɡɪdʒ/",
       "image": "vocab/airport-check-in/09.webp",
       "analysis": {
-        "sense": "The bags you check in or carry on a trip, especially as handled by the airline.",
-        "definition": "Baggage is a traveler's bags and belongings, especially in airline contexts: checked baggage goes in the hold, and you collect it at baggage claim after landing.",
-        "examples": [
-          "Baggage claim is on the lower level.",
-          "The airline lost my baggage in Denver."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "baggage claim",
-            "pos": "noun",
-            "chinese": "行李提取处"
-          },
-          {
-            "word": "checked baggage",
-            "pos": "noun",
-            "chinese": "托运行李"
-          },
-          {
-            "word": "baggage fee",
-            "pos": "noun",
-            "chinese": "行李费"
-          }
-        ],
-        "synonyms": [
-          "luggage"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 bagage（行李、辎重），由 bag 加 -age 构成，中世纪指军队随行物资，后来专指旅客行李。",
-        "mnemonic": "baggage 是 bag 的集合：所有 bag 打包成一堆，就是 baggage。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'baggage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场官方用语偏多：baggage claim、baggage fee 都是固定搭配；不可数。"
-        },
+        "translation": "行李",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国机场提取处统一叫 baggage claim，是最典型的美国机场说法之一。",
+          "status": "american",
+          "explanation": "Yes — 'baggage' is the standard American airline and official term, as in 'checked baggage' and 'baggage claim'; it is somewhat more American than 'luggage' in airport contexts.",
           "evidence": [
-            "美国机场指示牌写 baggage claim",
-            "航司收费页写 checked baggage fee"
+            "US airports universally label the arrivals area 'Baggage Claim' (British airports often say 'Baggage Reclaim').",
+            "Airline fee tables and TSA rules use 'checked baggage' and 'carry-on baggage'.",
+            "The figurative 'emotional baggage' is very common in American speech.",
+            "In casual talk Americans more often just say 'bags'."
           ]
         },
+        "terms": [
+          {
+            "term": "baggage",
+            "chinese": "行李",
+            "ipa": "/ˈbæɡɪdʒ/",
+            "originalMeaning": "A traveler's bags and suitcases, especially as handled by an airline or other carrier; uncountable. Figuratively, past experiences or problems that affect someone emotionally.",
+            "synonyms": [
+              "luggage",
+              "bags",
+              "suitcases"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Checked baggage over fifty pounds costs an extra hundred dollars.",
+              "Our baggage came out on carousel four about twenty minutes after we landed."
+            ],
+            "historicalEvolution": "From Old French 'bagage', from 'bague' (a bundle). In English from the 1400s, originally an army's portable equipment; the sense of a traveler's luggage followed, and 'emotional baggage' appeared in the 20th century."
+          },
+          {
+            "term": "baggage claim",
+            "chinese": "行李提取处",
+            "ipa": "/ˈbæɡɪdʒ ˌkleɪm/",
+            "originalMeaning": "The area of an airport where arriving passengers collect their checked bags from carousels.",
+            "synonyms": [
+              "baggage reclaim",
+              "carousel area"
+            ],
+            "antonyms": [
+              "bag drop"
+            ],
+            "examples": [
+              "I'll pick you up outside baggage claim, door six.",
+              "We waited at baggage claim for forty minutes before learning our bags were in Denver."
+            ],
+            "historicalEvolution": "An American term from mid-20th-century commercial aviation; British airports often use 'baggage reclaim'."
+          },
+          {
+            "term": "emotional baggage",
+            "chinese": "情感包袱",
+            "ipa": "/ɪˈmoʊʃənəl ˈbæɡɪdʒ/",
+            "originalMeaning": "Unresolved feelings, fears, or problems from past experiences that a person carries into new relationships or situations.",
+            "synonyms": [
+              "hang-ups",
+              "issues",
+              "scars"
+            ],
+            "antonyms": [
+              "a clean slate",
+              "a fresh start"
+            ],
+            "examples": [
+              "Everyone brings some emotional baggage into a new relationship.",
+              "He has a lot of emotional baggage from his divorce."
+            ],
+            "historicalEvolution": "The figurative 'baggage' for burdensome ideas or feelings dates from the early 1900s; 'emotional baggage' became popular in American self-help and pop psychology in the 1970s and 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbæ ɡɪdʒ",
-          "fastIpa": "ˈbæɡɪdʒ",
-          "notes": "两音节，重音在第一音节 /ˈbæ/；结尾 /dʒ/ 读完整，别读成『拜给』。"
+          "slowIpa": "/ˈbæ.ɡɪdʒ/",
+          "fastIpa": "/ˈbæɡɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: BAG-ij, stress on the first. Use the 'a' of 'cat' (often slightly raised before g in American speech). End with a soft j sound.",
+          "fastSpeechFeatures": [
+            "Many Americans raise /æ/ before g, so it can sound close to 'beh-gij' or 'bayg-ij'.",
+            "The second syllable is weak: /-ɪdʒ/ or /-ədʒ/."
+          ],
+          "intonationAndChunking": "In 'BAGgage claim' the compound stress is on BAG. In 'CHECKED BAGgage' both are stressed, with BAG strongest.",
+          "keyDifference": "Do not say 'ba-GAZH' as in French or add a final vowel; it ends in /dʒ/."
         },
-        "usageNotes": "图上标音把 /æ/ 写成 ee，美式读作 ˈbæɡɪdʒ。⚠️ baggage 不可数：一件说 a piece of baggage。与 luggage 基本同义，机场官方搭配多用 baggage（baggage claim），日常寄存多用 luggage（luggage storage）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "baggage",
+              "explanation": "No plural: 'two pieces of baggage' or 'two bags', not 'two baggages'. Singular verb: 'Your baggage is on carousel three.' Compounds: 'baggage claim', 'baggage allowance', 'baggage fee', 'baggage handler'. Figurative 'baggage' is also uncountable: 'a lot of baggage'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: passengers crowd around a moving baggage carousel at an airport, one man reaching to pull a black suitcase off the belt; medium-wide shot, cool overhead terminal lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbæɡɪdʒ/"
       }
     },
     {
       "id": "10",
       "word": "scale",
       "chinese": "秤",
-      "ipa": "skeɪl",
+      "ipa": "/skeɪɫ/",
       "image": "vocab/airport-check-in/10.webp",
       "analysis": {
-        "sense": "The scale at the check-in counter where your suitcase is weighed before it is checked.",
-        "definition": "A luggage scale is a weighing machine used at airport check-in to check whether a checked bag is within the airline's weight allowance; a small handheld luggage scale does the same job at home.",
-        "examples": [
-          "Put your suitcase on the scale at the counter.",
-          "The scale showed 52 pounds, so I moved a book to my carry-on."
-        ],
-        "forms": [
-          "scales"
-        ],
-        "wordFamily": [
-          {
-            "word": "luggage scale",
-            "pos": "noun",
-            "chinese": "行李秤"
-          },
-          {
-            "word": "bathroom scale",
-            "pos": "noun",
-            "chinese": "体重秤"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "scale 来自古诺斯语 skál『碗』，天平的两个托盘像两只碗，词义就从『碗』转到『天平、秤』；今天值机柜台的行李秤仍沿用这个名字。",
-        "mnemonic": "scale 原是天平托盘那只『碗』：把行李放上这只『碗』称重，就是行李秤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'scale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场值机场景词；柜台的行李秤和家里用的手持 luggage scale 都叫 scale。"
-        },
+        "translation": "秤；磅秤",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国柜台秤读数以 pounds（磅）显示。",
+          "status": "american",
+          "explanation": "Yes — Americans say 'a scale' (singular) for a weighing machine, as in 'put your bag on the scale'; British English often uses the plural 'scales'.",
           "evidence": [
-            "美国值机柜台 scale 显示磅数",
-            "手持行李秤在美国商店叫 luggage scale"
+            "American check-in agents say 'Go ahead and put it on the scale.'",
+            "Bathroom and kitchen scales are 'a scale' in American usage ('step on the scale').",
+            "British speakers more often say 'a pair of scales' or 'the scales'.",
+            "Travelers buy a 'luggage scale' to weigh bags at home."
           ]
         },
+        "terms": [
+          {
+            "term": "scale",
+            "chinese": "秤；磅秤",
+            "ipa": "/skeɪl/",
+            "originalMeaning": "A device for weighing people or objects; at an airport, the platform beside the check-in counter that weighs checked bags.",
+            "synonyms": [
+              "weighing machine",
+              "balance"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The scale said fifty-two pounds, so I moved my shoes into my backpack.",
+              "I try not to step on the scale during the holidays."
+            ],
+            "historicalEvolution": "From Old Norse 'skál' (bowl), referring to the pans of a balance. It entered English in the 1200s; the singular for the whole device is now usual in American English."
+          },
+          {
+            "term": "luggage scale",
+            "chinese": "行李秤",
+            "ipa": "/ˈlʌɡɪdʒ ˌskeɪl/",
+            "originalMeaning": "A small handheld device that hooks onto a bag's handle to weigh it, used to avoid overweight fees.",
+            "synonyms": [
+              "handheld scale",
+              "bag scale"
+            ],
+            "antonyms": [
+              "bathroom scale"
+            ],
+            "examples": [
+              "A cheap luggage scale saved me from paying an overweight fee.",
+              "I weigh every bag with a luggage scale before we leave for the airport."
+            ],
+            "historicalEvolution": "Portable spring and digital luggage scales became popular consumer items in the 2000s, when US airlines tightened weight limits and added bag fees."
+          },
+          {
+            "term": "tip the scales",
+            "chinese": "左右局势；重达",
+            "ipa": "/ˈtɪp ðə ˈskeɪlz/",
+            "originalMeaning": "To be the deciding factor that makes one outcome more likely; also, with 'at', to weigh a certain amount.",
+            "synonyms": [
+              "tip the balance",
+              "be the deciding factor",
+              "swing it"
+            ],
+            "antonyms": [
+              "make no difference"
+            ],
+            "examples": [
+              "The extra legroom tipped the scales in favor of the pricier airline.",
+              "The heavyweight champion tipped the scales at two hundred and forty pounds."
+            ],
+            "historicalEvolution": "From the image of a balance scale tipping to one side; recorded in figurative use from the 1600s and common in American sports writing for weigh-ins."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skeɪl",
-          "fastIpa": "skeɪl",
-          "notes": "单音节 /skeɪl/；sk 开头别加元音读成『斯给尔』，元音是双元音 /eɪ/。"
+          "slowIpa": "/ˈskeɪl/",
+          "fastIpa": "/skeɪɫ/",
+          "carefulSpeakerGuide": "One syllable: SKAYL. The k after s is unaspirated, so it sounds a little like g. Glide through 'ay' and end with a dark l, the tongue tip touching the ridge behind the teeth.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /skeɪɫ/, sometimes with a short schwa glide, 'skay-uhl'.",
+            "Linking: 'on the scale' /ɑn ðə ˈskeɪɫ/; 'scale it' links l into the vowel."
+          ],
+          "intonationAndChunking": "'Put it on the SCALE↘' with the fall on SCALE.",
+          "keyDifference": "Pronounce the final l; do not drop it ('skay') or add a vowel ('skay-lo')."
         },
-        "usageNotes": "图上标音方向对，美式读作 skeɪl。⚠️ 《超市》里的 scale 是称果蔬的秤，《音乐基础》里的 scale 是音阶；这里是值机柜台的行李秤。秤义源自古诺斯语『碗』，音阶义源自拉丁语『梯子』，同形不同源，靠场景区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scale",
+              "explanation": "Plural 'scales'. American English uses the singular for one device: 'a scale', 'the bathroom scale'; British often 'scales'. Prepositions: 'on the scale'. The same spelling has unrelated senses: fish scales, a scale of 1 to 10, musical scales, and the verb 'scale' (to climb, or to grow in size)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airport check-in counter, a traveler lifts a large suitcase onto the weighing platform while the agent glances at the digital display; medium shot, bright terminal daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text on the display.",
+        "naturalSpeechIpa": "/skeɪɫ/"
       }
     },
     {
       "id": "11",
       "word": "weight",
       "chinese": "重量",
-      "ipa": "weɪt",
+      "ipa": "/weɪt/",
       "image": "vocab/airport-check-in/11.webp",
       "analysis": {
-        "sense": "How heavy a person or thing is.",
-        "definition": "The measure of how heavy someone or something is, measured in pounds in the US; also, importance or influence in a figurative sense.",
-        "examples": [
-          "The weight limit for a checked bag is 50 pounds.",
-          "What's the weight of this suitcase?"
-        ],
-        "forms": [
-          "weights"
-        ],
-        "wordFamily": [
-          {
-            "word": "weigh",
-            "pos": "verb",
-            "chinese": "称重；权衡"
-          },
-          {
-            "word": "weight loss",
-            "pos": "noun",
-            "chinese": "减重"
-          },
-          {
-            "word": "overweight",
-            "pos": "adjective",
-            "chinese": "超重的"
-          }
-        ],
-        "synonyms": [
-          "heaviness"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "wait"
-        ],
-        "history": "源自古英语 gewiht，与动词 weigh（称量）同根，本义就是『称出来的分量』；gh 是历史拼写残留，现代发音里已经不发音。",
-        "mnemonic": "weight 里的 gh 是『哑巴字母』：记住 weigh（称）加 t，分量就出来了，gh 不出声。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'weight' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的基础词；美国机场行李限重以 pounds（磅）计，常见上限 50 磅。"
-        },
+        "translation": "重量",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；区别只在单位——美国用磅（lb），英国常用公斤，词本身无差别。",
+          "explanation": "Yes — 'weight' is the standard word; in the US bag weight is given in pounds, so Americans say 'the weight limit is fifty pounds'.",
           "evidence": [
-            "美国航司限重写 50 lbs",
-            "柜台问行李重量用 weight"
+            "US airline rules state weight limits in pounds, with kilograms in smaller print.",
+            "Common collocations: 'weight limit', 'over the weight limit', 'lose weight', 'gain weight'.",
+            "Figurative uses like 'carry weight' and 'pull your weight' are everyday American idioms.",
+            "Shared word in all varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "weight",
+            "chinese": "重量",
+            "ipa": "/weɪt/",
+            "originalMeaning": "How heavy a person or thing is, measured in units such as pounds or kilograms; figuratively, importance or influence.",
+            "synonyms": [
+              "heaviness",
+              "mass",
+              "load"
+            ],
+            "antonyms": [
+              "lightness",
+              "weightlessness"
+            ],
+            "examples": [
+              "What's the weight of your bag?",
+              "He lost a lot of weight after he started cycling to work."
+            ],
+            "historicalEvolution": "From Old English 'wiht', related to 'weigh'. The spelling with 'gh' was influenced by 'weigh'; the figurative sense of importance dates from the 1300s."
+          },
+          {
+            "term": "weight limit",
+            "chinese": "重量限制",
+            "ipa": "/ˈweɪt ˌlɪmɪt/",
+            "originalMeaning": "The maximum weight allowed, for example for a checked bag, a bridge, or an elevator.",
+            "synonyms": [
+              "weight allowance",
+              "maximum weight"
+            ],
+            "antonyms": [
+              "no limit"
+            ],
+            "examples": [
+              "Most US airlines set the weight limit for economy bags at fifty pounds.",
+              "The bridge has a weight limit of ten tons."
+            ],
+            "historicalEvolution": "A 20th-century compound used in transport and engineering; widely known to travelers since airlines began charging for heavy bags."
+          },
+          {
+            "term": "pull your weight",
+            "chinese": "尽自己的一份力",
+            "ipa": "/ˈpʊl jɚ ˈweɪt/",
+            "originalMeaning": "To do your fair share of the work in a group.",
+            "synonyms": [
+              "do your part",
+              "carry your share",
+              "pitch in"
+            ],
+            "antonyms": [
+              "slack off",
+              "freeload"
+            ],
+            "examples": [
+              "If you're staying here, you need to pull your weight with the chores.",
+              "One person on the team wasn't pulling his weight."
+            ],
+            "historicalEvolution": "From rowing, where each rower must pull an oar with force matching his own weight; figurative use dates from the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "weɪt",
-          "fastIpa": "weɪt",
-          "notes": "单音节 /weɪt/，gh 不发音，别读成『喂格特』；与 wait 同音，靠语境区分。"
+          "slowIpa": "/ˈweɪt/",
+          "fastIpa": "/weɪt/",
+          "carefulSpeakerGuide": "One syllable: WAYT, the same as 'wait'. The gh is silent. Start with rounded lips for w, glide through 'ay', and close with t.",
+          "fastSpeechFeatures": [
+            "Final t is unreleased or glottalized: /weɪʔ/.",
+            "Before a vowel it flaps: 'weight of' /ˈweɪɾ əv/."
+          ],
+          "intonationAndChunking": "'What's the WEIGHT LIMit?' with stress on WEIGHT in the compound. 'Pull your WEIGHT↘' falls on WEIGHT.",
+          "keyDifference": "Use w, not v, and do not pronounce the gh; 'weight' sounds exactly like 'wait'."
         },
-        "usageNotes": "图上标音把双元音写成 er，美式读作 weɪt。《体检》里 weight 指体重，《机场值机》里指行李重量，核心义同为『分量多重』。动词是 weigh：The bag weighs 48 pounds。"
+        "grammar": {
+          "structure": "Noun (uncountable for the quality; countable for specific amounts or objects)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "weight",
+              "explanation": "Usually uncountable: 'Weight matters on small planes', 'gain weight'. Countable for objects used for lifting ('lift weights') or specific values ('different weights'). Verb: 'weigh' ('The bag weighs fifty pounds'), not 'weight'. Adjective: 'weighty' (serious)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler at home lifts a packed duffel bag with a handheld luggage scale hooked to the strap, frowning at the reading; close-medium shot, soft daylight in a hallway. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/weɪt/"
       }
     },
     {
       "id": "12",
       "word": "overweight",
       "chinese": "超重的",
-      "ipa": "ˌoʊvɚˈweɪt",
+      "ipa": "/ˌoʊvɚˈweɪt/",
       "image": "vocab/airport-check-in/12.webp",
       "analysis": {
-        "sense": "Heavier than the allowed limit, so the airline charges an extra fee for the bag.",
-        "definition": "Overweight means above a permitted or healthy weight; for luggage, a bag over the airline's limit, usually 50 pounds, that triggers an overweight fee.",
-        "examples": [
-          "Your bag is overweight by three pounds.",
-          "The overweight fee is $100 on this airline."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "weight",
-            "pos": "noun",
-            "chinese": "重量"
-          },
-          {
-            "word": "overweight fee",
-            "pos": "noun",
-            "chinese": "超重费"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 over（超过）+ weight（重量）构成，构词透明：超过限额的重量状态，行李和人都能用。",
-        "mnemonic": "over（超）+ weight（重）：秤一超线，就是 overweight。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'overweight' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场收费场景高频；形容人时指超重，形容行李指超过限额。"
-        },
+        "translation": "超重的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国航司收费表固定写 overweight baggage fee。",
+          "explanation": "Yes — American airlines and travelers say an 'overweight bag' and charge an 'overweight bag fee'; the word also means above a healthy body weight.",
           "evidence": [
-            "美国航司行李页列 overweight fee",
-            "柜台提醒 Your bag is overweight"
+            "US airline fee tables list 'overweight bags' (usually 51 to 70 pounds) and 'oversize bags'.",
+            "Agents say 'Your bag's overweight' when it is over 50 pounds.",
+            "For people, 'overweight' is the neutral medical term; Americans avoid 'fat' as rude.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "overweight",
+            "chinese": "超重的",
+            "ipa": "/ˌoʊvɚˈweɪt/",
+            "originalMeaning": "Heavier than the permitted or normal limit; for luggage, over the airline's weight allowance so a fee applies; for people, above a healthy weight.",
+            "synonyms": [
+              "too heavy",
+              "over the limit",
+              "heavy"
+            ],
+            "antonyms": [
+              "underweight",
+              "within the limit"
+            ],
+            "examples": [
+              "My suitcase was three pounds overweight, so I wore my jacket onto the plane.",
+              "The doctor said I'm slightly overweight and should walk more."
+            ],
+            "historicalEvolution": "Formed from 'over' plus 'weight'; as a noun meaning excess weight it dates from the 1500s, and the adjective for people and goods became common in the 1800s and 1900s."
+          },
+          {
+            "term": "overweight bag fee",
+            "chinese": "行李超重费",
+            "ipa": "/ˌoʊvɚˈweɪt ˈbæɡ ˌfi/",
+            "originalMeaning": "An extra charge an airline adds when a checked bag weighs more than the free limit.",
+            "synonyms": [
+              "overweight fee",
+              "excess baggage charge"
+            ],
+            "antonyms": [
+              "free baggage allowance"
+            ],
+            "examples": [
+              "The overweight bag fee was more than the bag was worth.",
+              "We repacked at the counter to avoid a hundred-dollar overweight bag fee."
+            ],
+            "historicalEvolution": "Excess-baggage charges are old, but separate overweight fees became familiar to Americans after airlines unbundled bag fees around 2008."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌoʊ vɚ ˈweɪt",
-          "fastIpa": "ˌoʊvɚˈweɪt",
-          "notes": "三音节，主重音在 weight、次重音在 o：ˌoʊvɚˈweɪt；中间是弱读儿化音 /vɚ/。"
+          "slowIpa": "/ˌoʊ.vɚ.ˈweɪt/",
+          "fastIpa": "/ˌoʊvɚˈweɪt/",
+          "carefulSpeakerGuide": "Three syllables: oh-ver-WAYT, main stress on WAYT, secondary on OH. Use a voiced v in the middle and an r-colored schwa. Stress moves to OH before a noun: 'an OVerweight BAG'.",
+          "fastSpeechFeatures": [
+            "Final t is unreleased or glottalized: /ˌoʊvɚˈweɪʔ/.",
+            "Before a stressed noun the main stress shifts forward: /ˈoʊvɚweɪt ˈbæɡ/."
+          ],
+          "intonationAndChunking": "'Your bag's overWEIGHT↘' falls on WEIGHT. 'An OVerweight BAG' moves stress forward to avoid two stresses side by side.",
+          "keyDifference": "Keep v and w distinct in 'over-weight' and pronounce the r."
         },
-        "usageNotes": "⚠️ 图上译『超重』；这里作形容词『超重的』，形容行李超过限额。图上标音把双元音写成 oo 和 er，美式读作 ˌoʊvɚˈweɪt。常见句：Your bag is overweight by two pounds（超了两磅）。超重费常比提前买第二件行李还贵，先在家用 luggage scale 自查。"
+        "grammar": {
+          "structure": "Adjective (also a noun in British usage)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "overweight",
+              "explanation": "Used predicatively ('The bag is overweight') and attributively ('an overweight bag'). With a measurement: 'three pounds overweight'. Can be graded: 'slightly / seriously overweight'. Compare 'oversize' (too big in dimensions), a separate airline fee category."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airport check-in counter, a flustered traveler kneels beside an open suitcase on the floor moving shoes into a backpack while the agent waits patiently; medium shot, bright terminal daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊvɚˈweɪt/"
       }
     },
     {
       "id": "13",
       "word": "allowance",
       "chinese": "行李限额",
-      "ipa": "əˈlaʊəns",
+      "ipa": "/əˈlaʊəns/",
       "image": "vocab/airport-check-in/13.webp",
       "analysis": {
-        "sense": "The amount of baggage you may bring free, by number of pieces, weight, or size.",
-        "definition": "An allowance is an amount permitted; a baggage allowance is how many bags, and up to what weight and size, an airline lets you bring without extra charge.",
-        "examples": [
-          "My ticket includes a two-bag allowance.",
-          "Check your baggage allowance before you pack."
-        ],
-        "forms": [
-          "allowances"
-        ],
-        "wordFamily": [
-          {
-            "word": "allow",
-            "pos": "verb",
-            "chinese": "允许"
-          },
-          {
-            "word": "baggage allowance",
-            "pos": "noun",
-            "chinese": "行李限额"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 allow（允许，源自古法语『分配、批准』）加 -ance 构成，本义是『被批准的量』，行李限额、零花钱、免税额度都用它。",
-        "mnemonic": "allowance 是 allow（允许）给你的量：航司允许带多少，就是多少限额。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'allowance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "航司条款和票面用语；日常口语也指孩子的零花钱，靠语境区分。"
-        },
+        "translation": "限额；免费行李额",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国航司票面写 baggage allowance。",
+          "explanation": "Yes — 'baggage allowance' is the standard airline term for how much you may bring free; note that for Americans 'allowance' alone most often means a child's weekly pocket money.",
           "evidence": [
-            "美国航司订单页列 baggage allowance",
-            "国际票常含两件行李 allowance"
+            "Airline websites and tickets state the 'baggage allowance' or 'free baggage allowance'.",
+            "In everyday American speech, 'allowance' alone means money parents give children ('ten dollars a week allowance').",
+            "British English uses 'pocket money' for the child's money, so the bare word is less ambiguous there.",
+            "The idiom 'make allowances for' is shared."
           ]
         },
+        "terms": [
+          {
+            "term": "allowance",
+            "chinese": "限额；允许量",
+            "ipa": "/əˈlaʊəns/",
+            "originalMeaning": "The amount of something permitted, especially within a set of rules; in air travel, how many bags and how much weight are included in the fare. In American English also a child's regular pocket money.",
+            "synonyms": [
+              "limit",
+              "quota",
+              "allotment"
+            ],
+            "antonyms": [
+              "excess",
+              "overage"
+            ],
+            "examples": [
+              "International economy tickets often include an allowance of two checked bags.",
+              "My son gets an allowance for doing the dishes and taking out the trash."
+            ],
+            "historicalEvolution": "From Old French 'alouance', from 'alouer' (to allot, approve). In the 1400s it meant praise or permission; the sense of a fixed amount allotted developed in the 1500s, and the child's-money sense is chiefly American."
+          },
+          {
+            "term": "baggage allowance",
+            "chinese": "免费行李额",
+            "ipa": "/ˈbæɡɪdʒ əˌlaʊəns/",
+            "originalMeaning": "The number, weight, and size of bags an airline lets a passenger bring without extra charge.",
+            "synonyms": [
+              "bag allowance",
+              "free baggage limit"
+            ],
+            "antonyms": [
+              "excess baggage"
+            ],
+            "examples": [
+              "Basic economy fares don't include a checked baggage allowance.",
+              "Check your baggage allowance before you pack for the trip."
+            ],
+            "historicalEvolution": "Standard airline language since early commercial aviation, when tickets specified a weight allowance; the piece system replaced weight on many US routes from the 1970s."
+          },
+          {
+            "term": "make allowances for",
+            "chinese": "体谅；考虑到",
+            "ipa": "/ˈmeɪk əˈlaʊənsɪz fɔr/",
+            "originalMeaning": "To judge someone less harshly or plan differently because of a special circumstance.",
+            "synonyms": [
+              "take into account",
+              "cut someone some slack",
+              "excuse"
+            ],
+            "antonyms": [
+              "hold against",
+              "make no exceptions"
+            ],
+            "examples": [
+              "We have to make allowances for him; he's only been here a week.",
+              "Make allowances for traffic when you plan your drive to the airport."
+            ],
+            "historicalEvolution": "From the older sense of 'allowance' as indulgence or tolerance, recorded from the 1600s; the phrase remains common in American and British English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈlaʊ əns",
-          "fastIpa": "əˈlaʊəns",
-          "notes": "三音节，重音在第二音节 /ˈlaʊ/；首尾都是弱读 /ə/，别把每个音节都读重。"
+          "slowIpa": "/ə.ˈlaʊ.əns/",
+          "fastIpa": "/əˈlaʊəns/",
+          "carefulSpeakerGuide": "Three syllables: uh-LOW-unss, with LOW rhyming with 'cow'. Stress the second syllable. End with n plus s, not a z.",
+          "fastSpeechFeatures": [
+            "The last two syllables often blend: /əˈlaʊns/.",
+            "A small t can appear between n and s: /əˈlaʊənts/."
+          ],
+          "intonationAndChunking": "In 'BAGgage alLOWance' the compound stress is on BAG, with a secondary beat on LOW.",
+          "keyDifference": "Say the 'ow' of 'cow', not 'oh' ('a-LOH-ance'), and stress that syllable."
         },
-        "usageNotes": "图上标音把双元音写成 ao，美式读作 əˈlaʊəns；⚠️ 图上译『限额』；机场语境里专指『行李限额』。allowance 还可指零花钱（weekly allowance），机场语境只指行李额度。零花钱/津贴义见《各种钱》，靠语境区分。"
+        "grammar": {
+          "structure": "Noun (countable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "allowance",
+              "explanation": "Plural 'allowances'. Patterns: 'an allowance of + amount', 'a baggage / weight allowance', 'within the allowance'. Verb 'allow' (to permit). In the plural fixed phrase 'make allowances for', it means tolerance."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple at home sits on the floor beside two large suitcases and a carry-on, the woman checking the airline's bag rules on a laptop while the man weighs a bag; medium shot, warm evening living-room light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/əˈlaʊəns/"
       }
     },
     {
       "id": "14",
       "word": "carry-on",
       "chinese": "随身行李",
-      "ipa": "ˈkæriˌɑn",
+      "ipa": "/ˈkɛriɑn/",
       "image": "vocab/airport-check-in/14.webp",
       "analysis": {
-        "sense": "A bag small enough to take into the cabin with you instead of checking it.",
-        "definition": "A carry-on is a bag a passenger carries onto the plane and stows in the overhead bin or under the seat, subject to size and weight limits set by the airline.",
-        "examples": [
-          "Your carry-on must fit in the overhead bin.",
-          "I travel with just a carry-on for short trips."
-        ],
-        "forms": [
-          "carry-ons"
-        ],
-        "wordFamily": [
-          {
-            "word": "carry",
-            "pos": "verb",
-            "chinese": "携带；提"
-          },
-          {
-            "word": "carry-on bag",
-            "pos": "noun",
-            "chinese": "登机包"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 carry（携带）+ on（上飞机）构成，民航时代的美式说法：自己提上飞机的行李，与托运的 checked bag 相对。",
-        "mnemonic": "carry（提）+ on（上机）：自己提上飞机的，就是 carry-on。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'carry-on' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国机场和航司官网核心词；名词和定语都写 carry-on。"
-        },
+        "translation": "随身行李",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式说法；英国更常说 hand luggage，美国机场统一说 carry-on。",
+          "explanation": "Yes — 'carry-on' is the everyday American term for a bag you take into the cabin; British English more often says 'hand luggage'.",
           "evidence": [
-            "美国航司官网写 carry-on bag 尺寸限制",
-            "登机广播提醒 carry-on 放进 overhead bin"
+            "US airlines and the TSA use 'carry-on bag' and 'carry-on allowance'.",
+            "Americans use the noun alone: 'Is that your carry-on?'",
+            "British travelers more often say 'hand luggage' or 'cabin bag'.",
+            "'Personal item' is the US term for the second, smaller bag that goes under the seat."
           ]
         },
+        "terms": [
+          {
+            "term": "carry-on",
+            "chinese": "随身行李",
+            "ipa": "/ˈkæriˌɑn/",
+            "originalMeaning": "A bag small enough to take into an airplane cabin and store in the overhead bin, as opposed to checking it.",
+            "synonyms": [
+              "carry-on bag",
+              "hand luggage",
+              "cabin bag",
+              "roller bag"
+            ],
+            "antonyms": [
+              "checked bag",
+              "checked luggage"
+            ],
+            "examples": [
+              "I travel with just a carry-on so I don't have to wait at baggage claim.",
+              "The flight was full, so they asked people to check their carry-ons at the gate."
+            ],
+            "historicalEvolution": "From the phrasal verb 'carry on' (take aboard); the noun and adjective 'carry-on' arose in American aviation in the mid-20th century."
+          },
+          {
+            "term": "carry on",
+            "chinese": "随身带上飞机",
+            "ipa": "/ˌkæri ˈɑn/",
+            "originalMeaning": "Phrasal verb: to take a bag aboard an aircraft with you instead of checking it. Distinct from the general sense 'continue'.",
+            "synonyms": [
+              "bring on board",
+              "take on"
+            ],
+            "antonyms": [
+              "check"
+            ],
+            "examples": [
+              "You can carry on one bag and one personal item.",
+              "I always carry on my laptop and medication."
+            ],
+            "historicalEvolution": "An American aviation extension of 'carry' plus 'on' (onto the vehicle); the more general 'carry on' meaning continue dates from the 1600s and is more British-flavored in casual speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæ ri ˌɑn",
-          "fastIpa": "ˈkæriˌɑn",
-          "notes": "主重音在 car、次重音在 on：ˈkæriˌɑn；on 读 /ɑn/，别读成『开瑞昂』拖长。"
+          "slowIpa": "/ˈkæ.ri.ˌɑn/",
+          "fastIpa": "/ˈkɛriɑn/",
+          "carefulSpeakerGuide": "Three syllables: KAIR-ee-ahn for the noun, stress on the first. The verb 'carry ON' stresses 'on'. Use the American r and an open 'ah' for 'on'.",
+          "fastSpeechFeatures": [
+            "Many Americans merge 'carry' toward 'Kerry': /ˈkɛri/.",
+            "The y-glide links 'carry' and 'on': /ˈkɛri‿jɑn/."
+          ],
+          "intonationAndChunking": "Noun: 'Is that your CARry-on?↗'. Verb: 'I'll just carry it ON↘'.",
+          "keyDifference": "Stress the first syllable for the noun and the last for the verb; keep the r clear."
         },
-        "usageNotes": "图上标音把 /æ/ 写成 ee，美式读作 ˈkæriˌɑn。⚠️ 美式说法是 carry-on，英式 hand luggage 在美国也能懂但不是机场标牌用语。液体限制常说 3-1-1 rule：每瓶不超过 3.4 盎司装一袋。"
+        "grammar": {
+          "structure": "Countable noun; also an adjective before nouns",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "carry-on",
+              "explanation": "Hyphenated as a noun and adjective: 'a carry-on', plural 'carry-ons'; 'carry-on bag', 'carry-on luggage'. The verb is two words without a hyphen: 'carry on a bag' or 'carry a bag on'. Unlike 'luggage', the noun is countable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a business traveler lifts a small wheeled bag into an airplane's overhead bin while other passengers wait in the aisle; medium shot from the aisle, soft cabin lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɛriɑn/"
       }
     },
     {
       "id": "15",
       "word": "gate",
       "chinese": "登机口",
-      "ipa": "ɡeɪt",
+      "ipa": "/ɡeɪt/",
       "image": "vocab/airport-check-in/15.webp",
       "analysis": {
-        "sense": "The numbered door and waiting area where passengers board their flight.",
-        "definition": "A gate is the designated area in an airport terminal where passengers wait and board a specific flight, identified by a letter and number such as Gate B12.",
-        "examples": [
-          "Our flight leaves from Gate B12.",
-          "The gate changed, so check the screens."
-        ],
-        "forms": [
-          "gates"
-        ],
-        "wordFamily": [
-          {
-            "word": "gate agent",
-            "pos": "noun",
-            "chinese": "登机口工作人员"
-          },
-          {
-            "word": "departure gate",
-            "pos": "noun",
-            "chinese": "登机口"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "gait"
-        ],
-        "history": "源自古英语 geat（开口、通道），本义是围墙上的门；机场把『登机的门』沿用此词，编号后就是登机口。",
-        "mnemonic": "gate 是『门』：登机口就是上飞机前最后那道门。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'gate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机场日常词；gate agent 是登机口处理改签升舱的工作人员。"
-        },
+        "translation": "登机口",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场登机口编号如 B12，广播统一说 gate。",
+          "explanation": "Yes — 'gate' is the standard word for the numbered boarding area; Americans say 'at the gate', 'gate change', and 'gate agent'.",
           "evidence": [
-            "美国机场指示牌写 Gates B1–B20",
-            "登机广播说 Now boarding at Gate B12"
+            "US boarding passes and departure boards show the 'Gate', such as 'Gate B12'.",
+            "'Gate agent' is the American term for the airline employee who boards passengers.",
+            "Announcements: 'There has been a gate change.'",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "gate",
+            "chinese": "登机口",
+            "ipa": "/ɡeɪt/",
+            "originalMeaning": "The numbered area in an airport terminal where passengers wait for and board a specific flight; generally, a hinged barrier in a fence or wall.",
+            "synonyms": [
+              "boarding gate",
+              "departure gate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our flight leaves from gate C7, all the way at the end of the terminal.",
+              "Please be at the gate thirty minutes before departure."
+            ],
+            "historicalEvolution": "From Old English 'geat' (an opening, a door in a wall). The airport sense developed in the mid-20th century from the gates that led onto the tarmac."
+          },
+          {
+            "term": "gate change",
+            "chinese": "登机口变更",
+            "ipa": "/ˈɡeɪt ˌtʃeɪndʒ/",
+            "originalMeaning": "A last-minute move of a flight's boarding to a different gate.",
+            "synonyms": [
+              "new gate",
+              "reassigned gate"
+            ],
+            "antonyms": [
+              "same gate"
+            ],
+            "examples": [
+              "The app alerted me to a gate change, so I ran to the other concourse.",
+              "We almost missed the flight because of a gate change."
+            ],
+            "historicalEvolution": "Airline jargon from the jet age that became common traveler vocabulary with app notifications."
+          },
+          {
+            "term": "gate agent",
+            "chinese": "登机口工作人员",
+            "ipa": "/ˈɡeɪt ˌeɪdʒənt/",
+            "originalMeaning": "The airline employee at the gate who handles boarding, seat changes, and standby lists.",
+            "synonyms": [
+              "gate attendant",
+              "airline agent"
+            ],
+            "antonyms": [
+              "flight attendant"
+            ],
+            "examples": [
+              "Ask the gate agent if there are any aisle seats left.",
+              "The gate agent called our names for an upgrade."
+            ],
+            "historicalEvolution": "An American airline job title from the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡeɪt",
-          "fastIpa": "ɡeɪt",
-          "notes": "单音节 /ɡeɪt/，元音双元音 /eɪ/；图上标音字形失真，别读『格特』。"
+          "slowIpa": "/ˈɡeɪt/",
+          "fastIpa": "/ɡeɪt/",
+          "carefulSpeakerGuide": "One syllable: GAYT. A voiced g, the diphthong 'ay', and a final t. It rhymes with 'late'.",
+          "fastSpeechFeatures": [
+            "Final t is often glottalized: 'the gate' /ðə ɡeɪʔ/.",
+            "Before a vowel the t flaps: 'gate eight' /ɡeɪɾ ˈeɪt/."
+          ],
+          "intonationAndChunking": "'GATE B-TWELVE' puts the main stress on the number. In 'GATE change' the compound stress is on GATE.",
+          "keyDifference": "Do not drop the final t or add a vowel ('gay-tuh'); keep the diphthong /eɪ/, not /ɛ/."
         },
-        "usageNotes": "图上标音把 /eɪ/ 写成 er，美式读作 ɡeɪt。登机口可能临时变更（gate change），到机场后盯大屏和航司 App，别只认登机牌上印的旧号码。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "gate",
+              "explanation": "Plural 'gates'. Before a number no article: 'Gate 12', 'from Gate 12'. Otherwise 'the gate'. Prepositions: 'at the gate', 'to the gate'. Compounds: 'gate agent', 'gate change', 'gate area', 'gate check' (checking a bag at the gate)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: passengers sit with backpacks in an airport gate area as an aircraft parked outside a tall window is prepared for boarding, an agent at a podium near the jet bridge door; wide shot, late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡeɪt/"
       }
     },
     {
       "id": "16",
       "word": "departure",
       "chinese": "出发",
-      "ipa": "dɪˈpɑrtʃɚ",
+      "ipa": "/dɪˈpɑrtʃɚ/",
       "image": "vocab/airport-check-in/16.webp",
       "analysis": {
-        "sense": "The act of leaving, and the time a flight is scheduled to take off.",
-        "definition": "Departure is the act of leaving a place; at the airport, departures are outgoing flights, shown on the departures board with times, gates, and status.",
-        "examples": [
-          "The departure time is 9:40 a.m.",
-          "Follow signs for Departures on the upper level."
-        ],
-        "forms": [
-          "departures"
-        ],
-        "wordFamily": [
-          {
-            "word": "depart",
-            "pos": "verb",
-            "chinese": "出发；离开"
-          },
-          {
-            "word": "departures board",
-            "pos": "noun",
-            "chinese": "出发信息屏"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "arrival"
-        ],
-        "confusables": [],
-        "history": "由 depart（离开，源自古法语 departir，原义『分开』）加 -ure 构成：与一地『分开』就是出发。",
-        "mnemonic": "departure 是 depart（离开）的名词：大屏上 Departures 全是离开的航班。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'departure' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "机场指示牌和时刻表用语；口语问时间常说 What time do we leave?"
-        },
+        "translation": "出发；离港",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场出发层指示牌写 Departures。",
+          "explanation": "Yes — 'departure' is the standard term for a flight leaving, used on boards and tickets; in speech Americans more often say 'leave' or 'take off' ('What time do we leave?').",
           "evidence": [
-            "美国机场路牌分 Departures 与 Arrivals",
-            "大屏标题写 Departures"
+            "US airports label the upper roadway 'Departures' and show 'departure times' on boards.",
+            "Tickets show 'Departure' and 'Arrival'; agents say 'scheduled departure'.",
+            "In casual speech the verb 'leave' is far more common: 'Our flight leaves at six.'",
+            "'Departure lounge' is British; Americans say 'gate area' or 'waiting area'."
           ]
         },
+        "terms": [
+          {
+            "term": "departure",
+            "chinese": "出发；离港",
+            "ipa": "/dɪˈpɑrtʃɚ/",
+            "originalMeaning": "The act of leaving a place, especially the scheduled leaving of a plane, train, or bus; also a flight that leaves. Somewhat formal.",
+            "synonyms": [
+              "leaving",
+              "takeoff",
+              "exit"
+            ],
+            "antonyms": [
+              "arrival"
+            ],
+            "examples": [
+              "Our departure was delayed two hours because of fog.",
+              "Arrive at the airport at least two hours before departure."
+            ],
+            "historicalEvolution": "From Old French 'departeure', from 'departir' (to divide, go away). In English since the 1400s; the transportation sense became central in the 19th century with railway timetables."
+          },
+          {
+            "term": "departure time",
+            "chinese": "起飞时间；出发时间",
+            "ipa": "/dɪˈpɑrtʃɚ ˌtaɪm/",
+            "originalMeaning": "The scheduled time when a flight or vehicle is due to leave.",
+            "synonyms": [
+              "takeoff time",
+              "leaving time"
+            ],
+            "antonyms": [
+              "arrival time"
+            ],
+            "examples": [
+              "The departure time on the app changed again.",
+              "Boarding usually starts forty minutes before the departure time."
+            ],
+            "historicalEvolution": "A timetable term from 19th-century railways that passed to airlines."
+          },
+          {
+            "term": "a departure from",
+            "chinese": "背离；偏离",
+            "ipa": "/ə dɪˈpɑrtʃɚ frəm/",
+            "originalMeaning": "A change from the usual way of doing something or from an established practice.",
+            "synonyms": [
+              "a break from",
+              "a shift from",
+              "a deviation from"
+            ],
+            "antonyms": [
+              "a return to",
+              "in keeping with"
+            ],
+            "examples": [
+              "The new menu is a big departure from the restaurant's usual comfort food.",
+              "Her latest album is a departure from her earlier country sound."
+            ],
+            "historicalEvolution": "A figurative extension of 'departure' (leaving) recorded from the 1600s; common in American reviews and journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈpɑr tʃɚ",
-          "fastIpa": "dɪˈpɑrtʃɚ",
-          "notes": "三音节，重音在第二音节 /ˈpɑr/；ture 读 /tʃɚ/，别读成『迪帕秋尔』。"
+          "slowIpa": "/dɪ.ˈpɑr.tʃɚ/",
+          "fastIpa": "/dɪˈpɑrtʃɚ/",
+          "carefulSpeakerGuide": "Three syllables: dih-PAR-cher, stress on the second. The 't' + 'ure' is 'ch', not 't-yur'. Pronounce both r sounds.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /dɪ/ or /də/.",
+            "'-ture' is always /tʃɚ/ in GA."
+          ],
+          "intonationAndChunking": "In 'deLAYED deparTURE' both content words carry stress; in 'dePARture time' the main beat is on PAR.",
+          "keyDifference": "Say 'ch' for '-ture' and keep the r: dih-PAR-cher, not 'de-par-tyoo'."
         },
-        "usageNotes": "图上标音元音和词尾都有偏差，美式读作 dɪˈpɑrtʃɚ。机场分层：Departures 出发层送人，Arrivals 到达层接人，送机别走错层。"
+        "grammar": {
+          "structure": "Noun (countable or uncountable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "departure",
+              "explanation": "Countable for individual flights ('departures to Chicago'), uncountable for the act ('before departure'). Plural 'Departures' labels the airport area. Verb: 'depart' (formal; 'The flight departs at 6'). Prepositions: 'departure for / to a place', 'departure from a place', and figurative 'a departure from'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler pulling a suitcase stops beneath a large flight information screen in a terminal, looking up to check her flight; medium-wide shot, cool terminal lighting, screen glow on her face. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/dɪˈpɑrtʃɚ/"
       }
     },
     {
       "id": "17",
       "word": "flight",
       "chinese": "航班",
-      "ipa": "flaɪt",
+      "ipa": "/flaɪt/",
       "image": "vocab/airport-check-in/17.webp",
       "analysis": {
-        "sense": "A scheduled trip by plane, identified by an airline and number such as UA 857.",
-        "definition": "A flight is a journey made by aircraft, or a scheduled service on a route; passengers refer to it by airline and flight number and check its status before leaving for the airport.",
-        "examples": [
-          "Our flight to Denver is delayed by an hour.",
-          "What's your flight number?"
-        ],
-        "forms": [
-          "flights"
-        ],
-        "wordFamily": [
-          {
-            "word": "fly",
-            "pos": "verb",
-            "chinese": "飞；乘飞机"
-          },
-          {
-            "word": "flight attendant",
-            "pos": "noun",
-            "chinese": "乘务员"
-          },
-          {
-            "word": "connecting flight",
-            "pos": "noun",
-            "chinese": "转机航班"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 flyht（飞行），与 fly 同根；从『飞这个动作』引申为『一趟航班』，是民航时代的固定用法。",
-        "mnemonic": "flight 是 fly 的名词：一趟飞，就是一个 flight。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'flight' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "旅行核心词；转机说 connecting flight，直飞说 nonstop flight。"
-        },
+        "translation": "航班",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国机场大屏按 flight number 列航班。",
+          "explanation": "Yes — 'flight' is the standard word for a scheduled plane trip; Americans say 'catch a flight', 'book a flight', and 'my flight got canceled'.",
           "evidence": [
-            "美国航司 App 显示 flight status",
-            "广播说 Flight UA 857 is now boarding"
+            "Flights are identified by airline and number: 'United 857'.",
+            "Common American phrases: 'red-eye flight', 'connecting flight', 'nonstop flight'.",
+            "'My flight got canceled' (one l) is the American spelling; British uses 'cancelled'.",
+            "Shared word."
           ]
         },
+        "terms": [
+          {
+            "term": "flight",
+            "chinese": "航班；飞行",
+            "ipa": "/flaɪt/",
+            "originalMeaning": "A journey made by aircraft, or a scheduled air service on a particular route identified by a number.",
+            "synonyms": [
+              "plane trip",
+              "air trip",
+              "service"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My flight lands at nine, so I'll text you from the plane.",
+              "We booked a cheap flight to Denver for Thanksgiving."
+            ],
+            "historicalEvolution": "From Old English 'flyht', related to 'fly'. It long meant the act of flying, as of birds; the sense of a scheduled air journey arose in the early 20th century."
+          },
+          {
+            "term": "connecting flight",
+            "chinese": "转机航班",
+            "ipa": "/kəˈnɛktɪŋ ˈflaɪt/",
+            "originalMeaning": "A second flight that a passenger takes after landing at an intermediate airport on the way to the final destination.",
+            "synonyms": [
+              "connection",
+              "layover flight"
+            ],
+            "antonyms": [
+              "nonstop flight",
+              "direct flight"
+            ],
+            "examples": [
+              "We missed our connecting flight in Atlanta and had to stay overnight.",
+              "The connecting flight leaves just fifty minutes after we land."
+            ],
+            "historicalEvolution": "Airline term that spread with the US hub-and-spoke system after deregulation in 1978."
+          },
+          {
+            "term": "catch a flight",
+            "chinese": "赶飞机",
+            "ipa": "/ˈkætʃ ə ˈflaɪt/",
+            "originalMeaning": "To take a flight, often implying the need to be on time; informal.",
+            "synonyms": [
+              "take a flight",
+              "make a flight",
+              "fly out"
+            ],
+            "antonyms": [
+              "miss a flight"
+            ],
+            "examples": [
+              "I have to leave the party early to catch a flight.",
+              "We caught the last flight out before the storm."
+            ],
+            "historicalEvolution": "Extends 'catch' in its sense of being in time for transport ('catch a train'), recorded from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "flaɪt",
-          "fastIpa": "flaɪt",
-          "notes": "单音节 /flaɪt/；元音是双元音 /aɪ/，别读成『福莱特』加元音。"
+          "slowIpa": "/ˈflaɪt/",
+          "fastIpa": "/flaɪt/",
+          "carefulSpeakerGuide": "One syllable: FLITE. 'Fl' together with no vowel between, the 'eye' diphthong, and a final t. The gh is silent.",
+          "fastSpeechFeatures": [
+            "Final t is often glottalized: 'my flight' /maɪ flaɪʔ/.",
+            "Before a vowel it flaps: 'flight is' /ˈflaɪɾ ɪz/."
+          ],
+          "intonationAndChunking": "'My FLIGHT got CANceled↘' with stress on FLIGHT and CAN. In 'conNECTing FLIGHT' the noun takes the main stress.",
+          "keyDifference": "Do not insert a vowel ('fu-light') or confuse l with r ('fright')."
         },
-        "usageNotes": "图上标音把 /aɪ/ 写成 ar，美式读作 flaɪt。⚠️ 直飞在美国说 nonstop；direct flight 可能中途停靠但不换机，买票时别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "flight",
+              "explanation": "Plural 'flights'. Verbs: 'book', 'catch', 'take', 'miss', 'board' a flight. Prepositions: 'on a flight' ('I met her on the flight'), 'a flight to / from', 'the flight from New York to LA'. Also uncountable for the act of flying ('in flight'), and 'a flight of stairs'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a passenger jet climbs away from a runway at sunset, landing gear retracting, seen from beyond the airport fence; wide shot, warm golden light, slight heat shimmer. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/flaɪt/"
       }
     },
     {
       "id": "18",
       "word": "ticket",
       "chinese": "机票",
-      "ipa": "ˈtɪkɪt",
+      "ipa": "/ˈtɪkɪt/",
       "image": "vocab/airport-check-in/18.webp",
       "analysis": {
-        "sense": "The reservation record that entitles you to fly; today usually an e-ticket tied to a confirmation code.",
-        "definition": "A ticket is a document or electronic record showing you have paid for travel; an airline e-ticket is stored under a confirmation code and exchanged for a boarding pass at check-in.",
-        "examples": [
-          "I booked the ticket online last night.",
-          "Keep your confirmation code; that's your ticket."
-        ],
-        "forms": [
-          "tickets"
-        ],
-        "wordFamily": [
-          {
-            "word": "e-ticket",
-            "pos": "noun",
-            "chinese": "电子机票"
-          },
-          {
-            "word": "ticket counter",
-            "pos": "noun",
-            "chinese": "售票柜台"
-          },
-          {
-            "word": "round-trip ticket",
-            "pos": "noun",
-            "chinese": "往返票"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 étiquette（小标签、小纸条），英语借入后拼写简化为 ticket；从『贴在货物上的标签』变成一切入场、乘车凭证。",
-        "mnemonic": "ticket 老家是『小标签』：贴上标签，就证明你买了这一程。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'ticket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机票、车票、门票通用；美国买机票后拿到的是 confirmation code（确认码），纸质票很少见。"
-        },
+        "translation": "机票；票",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国航司邮件标题常写 eTicket receipt。",
+          "explanation": "Yes — Americans say 'plane ticket' or just 'ticket' for the paid booking, even though it is now an e-ticket under a confirmation number; 'round-trip ticket' is the American term for what British English calls a 'return ticket'.",
           "evidence": [
-            "美国航司确认邮件写 eTicket",
-            "机场柜台叫 ticket counter"
+            "Everyday American speech: 'I bought my ticket', 'plane tickets are expensive right now'.",
+            "Americans say 'round-trip ticket'; British usage prefers 'return ticket'.",
+            "Airline systems use 'e-ticket' and 'confirmation number' or 'record locator'.",
+            "The ticket is distinct from the boarding pass, which you show at the gate."
           ]
         },
+        "terms": [
+          {
+            "term": "ticket",
+            "chinese": "机票；票",
+            "ipa": "/ˈtɪkɪt/",
+            "originalMeaning": "A paper or electronic record showing that a person has paid for travel or entry; an airline ticket today is usually an e-ticket tied to a confirmation number.",
+            "synonyms": [
+              "e-ticket",
+              "reservation",
+              "booking",
+              "fare"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Plane tickets to Hawaii double around spring break.",
+              "Can you change your ticket to the morning flight?"
+            ],
+            "historicalEvolution": "From obsolete French 'étiquet' (a label, note), the same source as 'etiquette'. In English from the 1500s for a short notice; the travel and admission sense developed in the 1600s and 1700s."
+          },
+          {
+            "term": "round-trip ticket",
+            "chinese": "往返机票",
+            "ipa": "/ˈraʊndˌtrɪp ˈtɪkɪt/",
+            "originalMeaning": "A ticket covering travel to a destination and back again; the American term for a British 'return ticket'.",
+            "synonyms": [
+              "round trip",
+              "return ticket"
+            ],
+            "antonyms": [
+              "one-way ticket"
+            ],
+            "examples": [
+              "A round-trip ticket was only forty dollars more than one way.",
+              "I booked a round-trip ticket but might stay longer."
+            ],
+            "historicalEvolution": "'Round trip' is an American phrase from the 1800s railroad era; Britain kept 'return ticket'."
+          },
+          {
+            "term": "one-way ticket",
+            "chinese": "单程票",
+            "ipa": "/ˈwʌnˌweɪ ˈtɪkɪt/",
+            "originalMeaning": "A ticket for travel to a destination only, not back; also used figuratively for something that leads irreversibly to a bad outcome.",
+            "synonyms": [
+              "single ticket",
+              "one-way"
+            ],
+            "antonyms": [
+              "round-trip ticket"
+            ],
+            "examples": [
+              "She bought a one-way ticket to Seattle and started a new life.",
+              "Skipping practice is a one-way ticket to the bench."
+            ],
+            "historicalEvolution": "American railway term from the 1800s; British English says 'single ticket'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɪ kɪt",
-          "fastIpa": "ˈtɪkɪt",
-          "notes": "两音节，重音在第一音节；两个元音都是短 /ɪ/，别读成『提克特』拖长。"
+          "slowIpa": "/ˈtɪ.kɪt/",
+          "fastIpa": "/ˈtɪkɪt/",
+          "carefulSpeakerGuide": "Two syllables: TIK-it, stress on the first. Both vowels are the short 'ih' of 'sit'. The first t is aspirated; the final t is light.",
+          "fastSpeechFeatures": [
+            "Final t is glottalized or unreleased: /ˈtɪkɪʔ/.",
+            "Before a vowel it flaps: 'ticket agent' /ˈtɪkɪɾ ˈeɪdʒənt/."
+          ],
+          "intonationAndChunking": "'ROUND-trip TICKet' carries stress on ROUND and TICK. 'I need a TICKet↘' falls on TICK.",
+          "keyDifference": "Use short /ɪ/ in both syllables; avoid 'tee-ket' or 'tea-kit'."
         },
-        "usageNotes": "图上标音方向对，美式读作 ˈtɪkɪt。往返票美国说 round-trip ticket，单程 one-way ticket；英国 return ticket 在美国也懂，但订票网站用 round-trip。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ticket",
+              "explanation": "Plural 'tickets'. Patterns: 'a ticket to + place' ('a ticket to Boston'), 'a ticket for + event or date'. Verbs: 'buy', 'book', 'change', 'cancel' a ticket. Also means a traffic fine in American usage ('a speeding ticket'), and is a verb there ('He got ticketed')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man sitting on a couch books a flight on his laptop, credit card in hand, a backpack and travel guidebook beside him; medium shot, soft evening light from a floor lamp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/ˈtɪkɪt/"
       }
     },
     {
       "id": "19",
       "word": "seat",
       "chinese": "座位",
-      "ipa": "sit",
+      "ipa": "/sit/",
       "image": "vocab/airport-check-in/19.webp",
       "analysis": {
-        "sense": "The chair assigned to you on the plane, identified by row number and letter.",
-        "definition": "A seat is a place to sit; on a plane your assigned seat is shown as a row and letter, and seats are sold as window, middle, or aisle, with extra-legroom options for a fee.",
-        "examples": [
-          "Please take your seat; we're about to depart.",
-          "I paid extra for an aisle seat."
-        ],
-        "forms": [
-          "seats"
-        ],
-        "wordFamily": [
-          {
-            "word": "seat belt",
-            "pos": "noun",
-            "chinese": "安全带"
-          },
-          {
-            "word": "seat assignment",
-            "pos": "noun",
-            "chinese": "座位分配"
-          },
-          {
-            "word": "sit",
-            "pos": "verb",
-            "chinese": "坐"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古诺斯语 sæti（座位），与 sit（坐）同根：坐的地方就是 seat。",
-        "mnemonic": "seat 是 sit（坐）的地方：登机牌上的 14A 就是你的 seat。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'seat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "机上日常词；安全带 seat belt 起飞降落必须系好，广播高频句。"
-        },
+        "translation": "座位",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国航司选座页统一用 seat。",
+          "explanation": "Yes — 'seat' is the standard word; Americans talk about 'seat selection', 'middle seat', and 'seat assignment' when booking flights.",
           "evidence": [
-            "机上广播说 Please take your seat",
-            "选座页标 seat map"
+            "US airlines charge for 'seat selection' on basic economy fares.",
+            "'Middle seat' is the least popular seat in American travel complaints and jokes.",
+            "Agents say 'Your seat is 22A' or 'You don't have a seat assignment yet.'",
+            "Shared word."
           ]
         },
+        "terms": [
+          {
+            "term": "seat",
+            "chinese": "座位",
+            "ipa": "/sit/",
+            "originalMeaning": "A place to sit; on a plane, the specific chair assigned to a passenger, identified by row number and letter.",
+            "synonyms": [
+              "chair",
+              "place",
+              "spot"
+            ],
+            "antonyms": [
+              "standing room"
+            ],
+            "examples": [
+              "Is anyone sitting in this seat?",
+              "My seat is 14C, on the aisle near the wing."
+            ],
+            "historicalEvolution": "From Old Norse 'sæti', related to Old English 'sittan' (to sit). It has meant a place to sit since the 1200s; 'seat' as an assigned place in a vehicle or theater followed."
+          },
+          {
+            "term": "seat assignment",
+            "chinese": "座位分配",
+            "ipa": "/ˈsit əˌsaɪnmənt/",
+            "originalMeaning": "The specific seat an airline allots to a passenger, either chosen at booking or given at check-in.",
+            "synonyms": [
+              "seat allocation",
+              "assigned seat"
+            ],
+            "antonyms": [
+              "open seating"
+            ],
+            "examples": [
+              "Basic economy doesn't come with a seat assignment until check-in.",
+              "I asked the gate agent to change my seat assignment so I could sit with my son."
+            ],
+            "historicalEvolution": "American airline term used since the mid-20th century; 'allocation' is the more common British word."
+          },
+          {
+            "term": "middle seat",
+            "chinese": "中间座位",
+            "ipa": "/ˈmɪdəl ˌsit/",
+            "originalMeaning": "The seat between the window and aisle seats in a row of three, generally considered the least comfortable.",
+            "synonyms": [
+              "center seat"
+            ],
+            "antonyms": [
+              "window seat",
+              "aisle seat"
+            ],
+            "examples": [
+              "I got stuck in the middle seat for a five-hour flight.",
+              "The person in the middle seat should get both armrests."
+            ],
+            "historicalEvolution": "A natural descriptive term from the jet era of three-seat rows; it is a staple of American travel humor and etiquette debates."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sit",
-          "fastIpa": "sit",
-          "notes": "单音节 /sit/，元音是长 /i/；与 sit /sɪt/ 只差元音长短，别混。"
+          "slowIpa": "/ˈsit/",
+          "fastIpa": "/sit/",
+          "carefulSpeakerGuide": "One syllable: SEET, with the long tense 'ee' vowel, not the short 'i' of 'sit'. End with a light t.",
+          "fastSpeechFeatures": [
+            "Final t is glottalized before consonants: 'seat belt' /ˈsiʔ bɛlt/.",
+            "Before a vowel it flaps: 'seat assignment' /ˈsiɾ əˌsaɪnmənt/."
+          ],
+          "intonationAndChunking": "'MIDdle seat' and 'WINdow seat' stress the first word. 'Is this SEAT taken?↗' rises at the end.",
+          "keyDifference": "Keep the vowel long and tense /i/; 'seat' and 'sit' must sound different."
         },
-        "usageNotes": "图上标音方向对，美式读作 sit。⚠️ seat /sit/ 与 sit /sɪt/ 对比：座位元音长，坐下元音短。中间座 middle seat 是三人排最不受欢迎的位置。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "seat",
+              "explanation": "Plural 'seats'. Prepositions: 'in a seat' (on a plane or in a theater), 'on a seat' (a bench or bike seat). Verbs: 'take a seat' (sit down), 'save a seat', 'book a seat'. Also a verb: 'The plane seats 180 people'; 'Please be seated.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a passenger squeezes into a middle seat between two larger travelers on a full airplane, shoulders hunched, holding her bag on her lap; medium shot from the row in front, cool cabin lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sit/"
       }
     },
     {
       "id": "20",
       "word": "aisle",
       "chinese": "过道",
-      "ipa": "aɪl",
+      "ipa": "/aɪɫ/",
       "image": "vocab/airport-check-in/20.webp",
       "analysis": {
-        "sense": "The walkway between rows of seats; an aisle seat is next to that walkway.",
-        "definition": "An aisle is a passage between rows of seats in a plane, theater, or store; an aisle seat gives easy access to stand up and reach the lavatory.",
-        "examples": [
-          "I prefer an aisle seat on long flights.",
-          "Please keep the aisle clear."
-        ],
-        "forms": [
-          "aisles"
-        ],
-        "wordFamily": [
-          {
-            "word": "aisle seat",
-            "pos": "noun",
-            "chinese": "靠过道座位"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "isle"
-        ],
-        "history": "源自古法语 ele（翅膀，引申为教堂侧廊），拼写后来受 isle（岛）影响加了 s，但 s 不发音；从教堂侧道泛指一切座位间过道。",
-        "mnemonic": "aisle 的 s 是哑巴：读作『爱欧』，就是座位中间那条道。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about airport check-in showing the English word 'aisle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "选座时与 window 成对出现；超市货架间过道也叫 aisle。"
-        },
+        "translation": "过道",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国选座图把靠过道座标为 aisle。",
+          "explanation": "Yes — 'aisle' is the standard American word for the walkway between seats on a plane or in a theater, and for the long passages in stores; 'aisle seat' is the usual seat choice.",
           "evidence": [
-            "美国航司选座图 aisle 与 window 成对",
-            "超市指示牌标 aisle 编号"
+            "Agents ask 'Window or aisle?'; Americans often prefer an aisle for legroom and easy bathroom access.",
+            "American grocery stores have numbered aisles ('cereal is in aisle 5').",
+            "In American politics 'across the aisle' means working with the other party.",
+            "Shared with British English, which also uses 'gangway' for some seating areas."
           ]
         },
+        "terms": [
+          {
+            "term": "aisle",
+            "chinese": "过道",
+            "ipa": "/aɪl/",
+            "originalMeaning": "A passage between rows of seats in a plane, theater, church, or store; in seat selection, short for an aisle seat.",
+            "synonyms": [
+              "walkway",
+              "passage",
+              "gangway"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Please keep your bags out of the aisle during the meal service.",
+              "The paper towels are two aisles over."
+            ],
+            "historicalEvolution": "From Old French 'ele' (wing), from Latin 'ala' (wing), for the side sections of a church. The silent s was added in the 1700s by confusion with 'isle'; the sense shifted to the passage between pews and seats."
+          },
+          {
+            "term": "aisle seat",
+            "chinese": "靠过道座位",
+            "ipa": "/ˈaɪl ˌsit/",
+            "originalMeaning": "A seat next to the aisle, which makes it easy to stand up, stretch, or reach the restroom without disturbing others.",
+            "synonyms": [
+              "aisle"
+            ],
+            "antonyms": [
+              "window seat",
+              "middle seat"
+            ],
+            "examples": [
+              "I always pick an aisle seat on long flights so I can stretch my legs.",
+              "Could I switch to an aisle seat? I get claustrophobic by the window."
+            ],
+            "historicalEvolution": "Used in American theaters before aviation and adopted by airlines in the 20th century."
+          },
+          {
+            "term": "across the aisle",
+            "chinese": "跨越党派",
+            "ipa": "/əˈkrɔs ði ˈaɪl/",
+            "originalMeaning": "Involving members of the other political party, from the aisle dividing the parties in Congress; 'reach across the aisle' means to seek bipartisan cooperation.",
+            "synonyms": [
+              "bipartisan",
+              "across party lines"
+            ],
+            "antonyms": [
+              "partisan",
+              "along party lines"
+            ],
+            "examples": [
+              "The senator promised to reach across the aisle on infrastructure.",
+              "The bill passed with support from across the aisle."
+            ],
+            "historicalEvolution": "From the central aisle separating Democrats and Republicans in the US House and Senate chambers; common in American political journalism from the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "aɪl",
-          "fastIpa": "aɪl",
-          "notes": "单音节 /aɪl/；s 不发音，与 isle（岛）同音，别读成『艾斯乐』。"
+          "slowIpa": "/ˈaɪl/",
+          "fastIpa": "/aɪɫ/",
+          "carefulSpeakerGuide": "One syllable: ILE, exactly like 'I'll' and 'isle'. The s is silent. Glide through 'eye' and end with a dark l.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /aɪɫ/, often with a light schwa glide, 'eye-uhl'.",
+            "Linking: 'an aisle seat' /ən‿aɪɫ sit/."
+          ],
+          "intonationAndChunking": "'WINdow or AISLE?↘' falls on AISLE. In 'AISLE seat' the compound stress is on AISLE.",
+          "keyDifference": "Never pronounce the s; 'aisle' sounds like 'I'll', not 'eyes-ul'."
         },
-        "usageNotes": "图上标音方向对，美式读作 aɪl。选座口诀：window 看风景靠墙睡，aisle 起身自由不用麻烦邻座。过道别堆行李，广播会说 Keep the aisle clear。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "aisle",
+              "explanation": "Plural 'aisles'. Prepositions: 'in the aisle', 'down the aisle' ('walk down the aisle' also means get married), 'across the aisle'. Before a number in stores: 'aisle 5'. Spelled with a silent s; do not confuse with homophones 'isle' (island) and 'I'll'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a flight attendant pushes a drinks cart down a narrow airplane aisle while a passenger in an aisle seat leans in to make room; medium shot looking down the aisle, soft cabin lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪɫ/"
       }
     }
   ]

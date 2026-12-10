@@ -13,1063 +13,1907 @@
       "id": "01",
       "word": "tax",
       "chinese": "税",
-      "ipa": "tæks",
+      "ipa": "/tæks/",
       "image": "vocab/types-of-money/01.webp",
       "analysis": {
-        "sense": "Money people and businesses must pay to the government.",
-        "definition": "Money charged by a government on income, sales, property, and other things, used to pay for public services.",
-        "examples": [
-          "Sales tax is added at the register.",
-          "He files his taxes every April."
-        ],
-        "forms": [
-          "taxes"
-        ],
-        "wordFamily": [
-          {
-            "word": "tax return",
-            "pos": "noun",
-            "chinese": "报税表"
-          },
-          {
-            "word": "income tax",
-            "pos": "noun",
-            "chinese": "所得税"
-          },
-          {
-            "word": "sales tax",
-            "pos": "noun",
-            "chinese": "销售税"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 taxare（评估、估价）。先评估你值多少、赚多少，再按比例征收，tax 从『估价』变成了『税』。",
-        "mnemonic": "tax 先『评估』后征收：政府估完你的收入，再收走一笔，就是税。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'tax' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与正式都用；美国 sales tax（销售税）结账时另加，标价不含税。"
-        },
+        "translation": "税；税款",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国每年四月 tax season（报税季）是全民话题。",
+          "explanation": "Yes — 'tax' is the everyday and official American word for money paid to the government, used identically in British English.",
           "evidence": [
-            "美国结账小票 sales tax 单独一行",
-            "tax return 是美国报税固定说法"
+            "The IRS, state governments, and store receipts all use 'tax' ('sales tax', 'income tax', 'property tax').",
+            "Americans say 'plus tax' when quoting prices, because US shelf prices usually exclude sales tax.",
+            "'Taxes' in the plural is the common way to talk about the yearly filing: 'I still have to do my taxes.'"
           ]
         },
+        "terms": [
+          {
+            "term": "tax",
+            "chinese": "税；税款",
+            "ipa": "/tæks/",
+            "originalMeaning": "Money that a government requires people and businesses to pay, based on income, purchases, property, or other activity, to fund public services. Neutral in every register.",
+            "synonyms": [
+              "levy",
+              "duty",
+              "tariff"
+            ],
+            "antonyms": [
+              "subsidy",
+              "refund"
+            ],
+            "examples": [
+              "The sweater was $40, but it came to $43.20 with tax.",
+              "Most of my paycheck goes to rent and taxes."
+            ],
+            "historicalEvolution": "From Old French 'taxer', from Latin 'taxare' (to assess, evaluate, censure). It entered English around 1300 as a verb meaning to impose a levy, and the noun for the levy itself followed in the 1300s."
+          },
+          {
+            "term": "tax return",
+            "chinese": "纳税申报表",
+            "ipa": "/ˈtæks rɪˌtɝn/",
+            "originalMeaning": "The official form a person or business files with the tax authority each year reporting income and calculating how much tax is owed or refunded.",
+            "synonyms": [
+              "tax filing",
+              "return"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I filed my tax return online the weekend before the April deadline.",
+              "The lender asked for copies of our last two years of tax returns."
+            ],
+            "historicalEvolution": "'Return' in the sense of an official report or statement sent back to an authority dates from the 1600s; 'tax return' became the standard term as income taxes spread in the early 20th century."
+          },
+          {
+            "term": "tax break",
+            "chinese": "税收优惠；减税",
+            "ipa": "/ˈtæks ˌbreɪk/",
+            "originalMeaning": "A legal reduction in the tax someone must pay, such as a deduction, credit, or exemption granted for a particular activity. Informal but common in news.",
+            "synonyms": [
+              "tax cut",
+              "tax credit",
+              "tax incentive"
+            ],
+            "antonyms": [
+              "tax hike",
+              "tax increase"
+            ],
+            "examples": [
+              "Homeowners get a tax break on the interest they pay on their mortgage.",
+              "The city offered the company a big tax break to build its warehouse here."
+            ],
+            "historicalEvolution": "Uses 'break' in its American sense of a lucky chance or favorable treatment ('give me a break'); the compound is recorded from the mid-20th century in US political and business writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tæks",
-          "fastIpa": "tæks",
-          "notes": "单音节 /tæks/，元音 /æ/ 嘴张大，词尾 /ks/ 两个音都要发清。"
+          "slowIpa": "/ˈtæks/",
+          "fastIpa": "/tæks/",
+          "carefulSpeakerGuide": "One syllable: TAKS. Open the mouth wide for the 'a' in 'cat', then close with a crisp k and s together; the t at the start is aspirated with a puff of air.",
+          "fastSpeechFeatures": [
+            "Initial t is strongly aspirated: /tʰæks/.",
+            "In 'tax return' the final s links straight into r with no added vowel: /ˈtæks rɪˌtɝn/."
+          ],
+          "intonationAndChunking": "Alone it falls: TAX↘. In 'plus TAX' and 'INcome tax' the stress pattern differs: the compound 'income tax' stresses the first word, while 'tax RETURN' is stressed as TAX re-TURN with the main beat on TAX.",
+          "keyDifference": "Use the wide /æ/ of 'cat', not /ɛ/ ('techs') or /ɑ/ ('tocks'), and do not add a vowel after the s ('tax-uh')."
         },
-        "usageNotes": "海报标音把元音标错，标准美式读作 tæks。⚠️ 美国标价通常不含 sales tax，结账才加；file your taxes 是『报税』，tax refund 是退税。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable); also a regular verb",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "tax",
+              "explanation": "Uncountable for tax in general ('how much tax did you pay?'), countable for a specific kind ('a new tax on soda', 'local taxes'). Typical prepositions: 'a tax on something', 'before tax', 'after tax', 'pay tax on'. As a verb it is regular ('taxed', 'taxing'): 'Wine is taxed heavily.' The adjective 'taxing' also means tiring or demanding."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple sits at a kitchen table at night with a laptop, a calculator, and stacks of receipts and pay stubs, the woman frowning at the screen while the man adds numbers; medium shot, warm overhead lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tæks/"
       }
     },
     {
       "id": "02",
       "word": "money",
       "chinese": "钱",
-      "ipa": "ˈmʌni",
+      "ipa": "/ˈmʌni/",
       "image": "vocab/types-of-money/02.webp",
       "analysis": {
-        "sense": "Coins and bills used to buy things, or wealth in general.",
-        "definition": "The medium of exchange in the form of coins and bills, and more broadly the funds a person has available to spend or save.",
-        "examples": [
-          "How much money do you need?",
-          "Money doesn't grow on trees."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "money order",
-            "pos": "noun",
-            "chinese": "汇票"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 Moneta，罗马女神朱诺的称号，她的神庙旁就是铸币厂。铸币的地方叫 Moneta，铸出来的钱就叫 money，mint（铸币厂）也同源。",
-        "mnemonic": "money 来自女神神庙旁的铸币厂：钱在神庙边上铸出来，名字就沾了神光。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'money' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的词；通常不可数，日常不说 a money；moneys、monies 只在法律、金融正式文本里偶见。"
-        },
+        "translation": "钱；金钱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；make money、save money 是日常核心搭配。",
+          "explanation": "Yes — 'money' is the universal everyday word for money in American English, in every register.",
           "evidence": [
-            "make money 是日常口语高频搭配",
-            "money order 是美国邮局汇款方式"
+            "Used in all contexts from casual talk ('I'm out of money') to economics reporting ('the money supply').",
+            "Americans use slang alternatives casually ('cash', 'bucks', 'dough'), but 'money' remains the neutral default.",
+            "Shared with all varieties of English; no regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "money",
+            "chinese": "钱；金钱",
+            "ipa": "/ˈmʌni/",
+            "originalMeaning": "The coins, bills, and account balances people use to buy things and pay for services; more broadly, wealth or the funds a person has available.",
+            "synonyms": [
+              "cash",
+              "funds",
+              "dough",
+              "bucks"
+            ],
+            "antonyms": [
+              "debt",
+              "poverty"
+            ],
+            "examples": [
+              "Do you have any money on you? I left my wallet at home.",
+              "They spent a lot of money fixing up the old house."
+            ],
+            "historicalEvolution": "From Old French 'moneie', from Latin 'moneta' (mint, coinage), named after the temple of Juno Moneta in Rome, where coins were minted. It entered English in the 1200s."
+          },
+          {
+            "term": "make money",
+            "chinese": "赚钱",
+            "ipa": "/ˌmeɪk ˈmʌni/",
+            "originalMeaning": "To earn money through work, business, or investment. The normal American verb is 'make', not 'earn' in casual speech.",
+            "synonyms": [
+              "earn money",
+              "bring in money",
+              "turn a profit"
+            ],
+            "antonyms": [
+              "lose money"
+            ],
+            "examples": [
+              "She makes good money as a dental hygienist.",
+              "The food truck didn't start making money until its second summer."
+            ],
+            "historicalEvolution": "'Make' meaning to gain or acquire dates back to Middle English; 'make money' in the sense of earning is recorded from the 1500s and is the dominant everyday collocation today."
+          },
+          {
+            "term": "money's tight",
+            "chinese": "手头紧；钱紧",
+            "ipa": "/ˌmʌniz ˈtaɪt/",
+            "originalMeaning": "An informal way to say someone does not have much money to spend right now; 'tight' here means scarce or limited.",
+            "synonyms": [
+              "strapped for cash",
+              "short on money",
+              "broke"
+            ],
+            "antonyms": [
+              "flush",
+              "well off"
+            ],
+            "examples": [
+              "Money's tight this month, so we're cooking at home instead of going out.",
+              "I'd love to come on the trip, but money's tight until I find a new job."
+            ],
+            "historicalEvolution": "'Tight' describing money that is scarce or hard to borrow appears in 19th-century financial English ('tight money market'); the personal, conversational 'money's tight' is a 20th-century extension."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmʌ ni",
-          "fastIpa": "ˈmʌni",
-          "notes": "重音在第一音节，元音 /ʌ/ 短促，别读成『马尼』的长音。"
+          "slowIpa": "/ˈmʌ.ni/",
+          "fastIpa": "/ˈmʌni/",
+          "carefulSpeakerGuide": "Two syllables: MUN-ee. The first vowel is the short 'u' of 'cup', not the 'o' of 'hot' or 'go'. Stress the first syllable.",
+          "fastSpeechFeatures": [
+            "The first vowel stays /ʌ/ despite the spelling with o.",
+            "In 'make money' the k is released straight into the m without a vowel: /ˌmeɪk ˈmʌni/."
+          ],
+          "intonationAndChunking": "Alone: MON-ey↘. In 'make MONey' and 'save MONey' the noun takes the main stress.",
+          "keyDifference": "Say /ˈmʌni/ like 'hunny', not /ˈmɑni/ or /ˈmoʊni/; the spelling o misleads many learners."
         },
-        "usageNotes": "海报标音方向对，标准美式读作 ˈmʌni。⚠️ money 不可数：much money、a lot of money。俚语 dough、bucks 指钱属俚语层级（bucks 只数美元张数），正式场合用 money。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "money",
+              "explanation": "No plural in everyday use and no 'a': say 'some money', 'much money', 'a lot of money', never 'a money' or 'many moneys'. It takes a singular verb: 'Money is tight.' To count, use units: 'twenty dollars', 'a sum of money'. The plural 'monies' or 'moneys' exists only in legal and accounting writing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man at a kitchen counter counts a small pile of US dollar bills and coins next to an open wallet, concentrating; close-medium shot, soft daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmʌni/"
       }
     },
     {
       "id": "03",
       "word": "cash",
       "chinese": "现金",
-      "ipa": "kæʃ",
+      "ipa": "/kæʃ/",
       "image": "vocab/types-of-money/03.webp",
       "analysis": {
-        "sense": "Money in the form of bills and coins, not checks or cards.",
-        "definition": "Physical money — bills and coins — as opposed to money paid by card, check, or bank transfer.",
-        "examples": [
-          "Do you take cash or card?",
-          "He paid in cash."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "cashier",
-            "pos": "noun",
-            "chinese": "收银员"
-          },
-          {
-            "word": "cash register",
-            "pos": "noun",
-            "chinese": "收银机"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 caisse（钱箱），再往上是意大利语 cassa（箱子）。先指装钱的箱子，后来指箱子里的现钱本身。",
-        "mnemonic": "cash 的祖先是『钱箱』：箱子里的现钞，就是 cash。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'cash' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；pay in cash（付现金）、cash only（只收现金）是美国小店常见说法。"
-        },
+        "translation": "现金；现钱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国小餐馆、农夫市场常挂 cash only。",
+          "explanation": "Yes — 'cash' is the normal American word for bills and coins as opposed to cards or checks.",
           "evidence": [
-            "美国小店门口 cash only 牌子常见",
-            "pay in cash 是日常口语固定搭配"
+            "Stores and restaurants post signs like 'Cash only' and cashiers ask 'Cash or card?'",
+            "'Cash back' is a standard American term both for getting bills at a checkout and for credit card rewards.",
+            "Informally Americans also use 'cash' for money in general: 'I'm a little low on cash.'"
           ]
         },
+        "terms": [
+          {
+            "term": "cash",
+            "chinese": "现金；现钱",
+            "ipa": "/kæʃ/",
+            "originalMeaning": "Money in the form of bills and coins, as opposed to payment by card, check, or transfer; informally, money that is immediately available.",
+            "synonyms": [
+              "bills",
+              "change",
+              "hard currency"
+            ],
+            "antonyms": [
+              "credit"
+            ],
+            "examples": [
+              "The taco stand only takes cash, so I stopped at an ATM first.",
+              "Do you mind if I pay you back in cash?"
+            ],
+            "historicalEvolution": "From Middle French 'casse' (money box), from Italian 'cassa' and Latin 'capsa' (box). In the late 1500s it meant a box for money; by the 1600s it meant the ready money itself."
+          },
+          {
+            "term": "pay in cash",
+            "chinese": "用现金支付",
+            "ipa": "/ˌpeɪ ɪn ˈkæʃ/",
+            "originalMeaning": "To pay with bills and coins rather than a card, check, or app. Americans say both 'pay in cash' and 'pay cash'.",
+            "synonyms": [
+              "pay cash",
+              "pay with cash"
+            ],
+            "antonyms": [
+              "pay by card",
+              "charge it"
+            ],
+            "examples": [
+              "If you pay in cash, the mechanic knocks ten percent off.",
+              "Hardly anyone at the farmers market pays in cash anymore."
+            ],
+            "historicalEvolution": "A transparent combination of 'pay' and 'in cash' (in the form of cash), in use since cash came to mean ready money in the 1600s."
+          },
+          {
+            "term": "cash in on",
+            "chinese": "趁机牟利；利用……赚钱",
+            "ipa": "/ˌkæʃ ˈɪn ɑn/",
+            "originalMeaning": "To profit from a situation, trend, or opportunity, often in a way that seems opportunistic. Literal origin: exchanging chips or bonds for cash.",
+            "synonyms": [
+              "capitalize on",
+              "profit from",
+              "exploit"
+            ],
+            "antonyms": [
+              "miss out on"
+            ],
+            "examples": [
+              "Stores cashed in on the craze by selling knockoff versions of the toy.",
+              "He's trying to cash in on his fame with a line of energy drinks."
+            ],
+            "historicalEvolution": "'Cash in' first meant to exchange poker chips or securities for money (late 1800s, American). The figurative 'cash in on' (to profit from) followed in the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kæʃ",
-          "fastIpa": "kæʃ",
-          "notes": "单音节 /kæʃ/，元音 /æ/ 嘴张大，词尾是 /ʃ/ 不是 /tʃ/。"
+          "slowIpa": "/ˈkæʃ/",
+          "fastIpa": "/kæʃ/",
+          "carefulSpeakerGuide": "One syllable: KASH. Aspirated k, the wide 'a' of 'cat', and a long 'sh' with rounded lips at the end.",
+          "fastSpeechFeatures": [
+            "Initial k is aspirated: /kʰæʃ/.",
+            "In 'cash in' the sh links directly into the vowel: /kæ ʃɪn/."
+          ],
+          "intonationAndChunking": "Alone it falls: CASH↘. In 'CASH or CARD?' the question rises on CARD; in 'cash IN on' the stress falls on IN.",
+          "keyDifference": "Keep /æ/ open and wide (like 'cat'), not /ɛ/; otherwise it sounds like 'kesh'."
         },
-        "usageNotes": "海报标音字形不规范，标准美式读作 kæʃ。⚠️ cash 不可数，不说 a cash；cash 与 credit 相对：pay cash 还是 put it on a credit card。俚语 dough 指钱属俚语层级，正式场合用 cash/money。"
+        "grammar": {
+          "structure": "Uncountable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cash",
+              "explanation": "No plural and no 'a': 'some cash', 'a lot of cash', 'pay in cash'. Common compounds: 'cash register', 'cash flow', 'petty cash'. As a verb it is regular: 'cash a check' (exchange it for money), 'cashed', 'cashing'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a busy taco truck window, a customer hands folded US bills to a smiling vendor while others wait in line on a sunny street; medium shot, bright afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kæʃ/"
       }
     },
     {
       "id": "04",
       "word": "coin",
       "chinese": "硬币",
-      "ipa": "kɔɪn",
+      "ipa": "/kɔɪn/",
       "image": "vocab/types-of-money/04.webp",
       "analysis": {
-        "sense": "A small round piece of metal used as money.",
-        "definition": "A flat round piece of metal issued by a government as money, such as a quarter or a dime in the United States.",
-        "examples": [
-          "He dropped a coin into the tip jar.",
-          "I need coins for the parking meter."
-        ],
-        "forms": [
-          "coins"
-        ],
-        "wordFamily": [
-          {
-            "word": "coin",
-            "pos": "verb",
-            "chinese": "创造（新词）；铸币"
-          },
-          {
-            "word": "coin purse",
-            "pos": "noun",
-            "chinese": "零钱包"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 cuneus（楔子）。古代铸币的模具是楔形钢模，coin 先指模具，后来指压出来的硬币本身。",
-        "mnemonic": "coin 的祖先是铸币的楔形模具：模子压出来的圆片，就是硬币。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'coin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词；美国硬币有 penny（1 分）、nickel（5 分）、dime（10 分）、quarter（25 分）。"
-        },
+        "translation": "硬币",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国停车咪表、洗衣房都说 coins。",
+          "explanation": "Yes — 'coin' is the standard word, though Americans more often name the coin itself: penny, nickel, dime, quarter.",
           "evidence": [
-            "美国自助洗衣房 coin laundry 是固定说法",
-            "parking meter 投 coins 是日常场景"
+            "Everyday speech favors the specific names ('Do you have a quarter for the meter?') or 'change' for loose coins.",
+            "'Coin' is used in general statements and on signs: 'coin laundry', 'coin-operated', 'coin collection'.",
+            "Shared with British English; the US differs only in its coin names."
           ]
         },
+        "terms": [
+          {
+            "term": "coin",
+            "chinese": "硬币",
+            "ipa": "/kɔɪn/",
+            "originalMeaning": "A small, flat, usually round piece of metal issued by a government as money, such as a penny, nickel, dime, or quarter in the US.",
+            "synonyms": [
+              "change",
+              "piece",
+              "token"
+            ],
+            "antonyms": [
+              "bill",
+              "paper money"
+            ],
+            "examples": [
+              "The vending machine kept spitting my coin back out.",
+              "My grandfather left me a jar full of old silver coins."
+            ],
+            "historicalEvolution": "From Old French 'coin' (wedge, corner, die for stamping), from Latin 'cuneus' (wedge). It first meant the stamping die, then by the late 1300s the stamped piece of money."
+          },
+          {
+            "term": "flip a coin",
+            "chinese": "掷硬币；抛硬币决定",
+            "ipa": "/ˌflɪp ə ˈkɔɪn/",
+            "originalMeaning": "To toss a coin in the air and use which side lands up (heads or tails) to decide something by chance.",
+            "synonyms": [
+              "toss a coin",
+              "toss up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We couldn't agree on a restaurant, so we flipped a coin.",
+              "The referee flips a coin before the game to see who kicks off."
+            ],
+            "historicalEvolution": "Deciding by tossing a coin goes back to ancient Rome; 'flip' in this sense is American English from the late 1800s, where British speakers usually say 'toss a coin'."
+          },
+          {
+            "term": "the other side of the coin",
+            "chinese": "事情的另一面",
+            "ipa": "/ði ˈʌðɚ ˌsaɪd əv ðə ˈkɔɪn/",
+            "originalMeaning": "The opposite or contrasting aspect of a situation, often the downside of something that seems good. Literally, the reverse face of a coin.",
+            "synonyms": [
+              "the flip side",
+              "on the other hand",
+              "the downside"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Working from home saves time; the other side of the coin is that I never really log off.",
+              "Low rent is great, but the other side of the coin is a ninety-minute commute."
+            ],
+            "historicalEvolution": "Based on the image of a coin's two faces representing two views of one thing; the idiom is recorded from the 1800s. Americans also say 'the flip side'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kɔɪn",
-          "fastIpa": "kɔɪn",
-          "notes": "单音节，双元音 /ɔɪ/，别读成『康』。"
+          "slowIpa": "/ˈkɔɪn/",
+          "fastIpa": "/kɔɪn/",
+          "carefulSpeakerGuide": "One syllable: KOYN. Glide from the 'aw' of 'law' to the 'i' of 'sit', then finish with a clear n by touching the tongue to the ridge behind the teeth.",
+          "fastSpeechFeatures": [
+            "The diphthong /ɔɪ/ is one glide, not two syllables.",
+            "In 'flip a coin' the article reduces and links: /flɪpə ˈkɔɪn/."
+          ],
+          "intonationAndChunking": "Alone: COIN↘. In 'FLIP a COIN' both verb and noun are stressed, with the strongest beat on COIN.",
+          "keyDifference": "Close fully on n; do not let it fade into a nasal vowel or turn into ng ('koing')."
         },
-        "usageNotes": "海报标音字形不规范，标准美式读作 kɔɪn。⚠️ 零钱总称 change，coin 专指硬币本身：I need change for the bus（我要零钱坐车）。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb (to coin a word)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "coin",
+              "explanation": "Plural 'coins': 'a handful of coins'. For loose coins in general Americans usually say uncountable 'change': 'Do you have any change?' As a verb, 'coin' means to invent a new word or phrase: 'She coined the term.' The fixed tag 'to coin a phrase' introduces a cliché ironically."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a person's hand dropping a quarter into a parking meter on a city sidewalk, a few other coins resting in the palm; shallow depth of field, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kɔɪn/"
       }
     },
     {
       "id": "05",
       "word": "rent",
       "chinese": "租金",
-      "ipa": "rɛnt",
+      "ipa": "/rɛnt/",
       "image": "vocab/types-of-money/05.webp",
       "analysis": {
-        "sense": "Money paid regularly to live in a house or apartment you do not own.",
-        "definition": "A regular payment, usually monthly, made to a landlord for the use of a house, apartment, or other property.",
-        "examples": [
-          "Rent is due on the first of the month.",
-          "Their rent went up $200 this year."
-        ],
-        "forms": [
-          "rents"
-        ],
-        "wordFamily": [
-          {
-            "word": "rent",
-            "pos": "verb",
-            "chinese": "租；出租"
-          },
-          {
-            "word": "rental",
-            "pos": "adjective",
-            "chinese": "出租的；租赁的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 rente（收入、定期付款），再往上是拉丁语 reddere（交回）。定期『交回』给房东的那笔钱，就是租金。",
-        "mnemonic": "rent 是定期『交回去』的钱：每月交回房东手里，住他的房子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'rent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频；美国租房 rent 每月一号到期，late fee 逾期费紧随其后。"
-        },
+        "translation": "租金；房租",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国租房市场 rent 是核心词。",
+          "explanation": "Yes — 'rent' is the standard American word for the regular payment to a landlord, and also the verb for renting an apartment, car, or equipment.",
           "evidence": [
-            "美国租房广告 rent 标价是首要信息",
-            "rent is due 是房东催租固定说法"
+            "Americans 'pay rent' monthly and say 'rent is due on the first.'",
+            "Americans use 'rent' where British speakers often say 'hire' for short-term use: 'rent a car', 'rent a tux'.",
+            "Signs read 'For Rent' in the US, where British signs usually say 'To Let'."
           ]
         },
+        "terms": [
+          {
+            "term": "rent",
+            "chinese": "租金；房租",
+            "ipa": "/rɛnt/",
+            "originalMeaning": "A regular payment, usually monthly, made to a landlord for the use of a house, apartment, office, or land.",
+            "synonyms": [
+              "rental payment",
+              "lease payment"
+            ],
+            "antonyms": [
+              "mortgage payment"
+            ],
+            "examples": [
+              "Rent in this neighborhood went up almost twenty percent last year.",
+              "I split the rent with two roommates."
+            ],
+            "historicalEvolution": "From Old French 'rente' (income, revenue), from Vulgar Latin 'rendita', related to 'render' (give back). It entered English around 1200 meaning income; the sense of payment for the use of property followed soon after."
+          },
+          {
+            "term": "for rent",
+            "chinese": "出租；招租",
+            "ipa": "/fɚ ˈrɛnt/",
+            "originalMeaning": "Available to be rented, used on signs and in listings for apartments, houses, and equipment. The standard American phrase where British English says 'to let'.",
+            "synonyms": [
+              "available",
+              "for lease",
+              "up for rent"
+            ],
+            "antonyms": [
+              "for sale",
+              "occupied"
+            ],
+            "examples": [
+              "There's a 'For Rent' sign on the duplex across the street.",
+              "They have kayaks for rent down by the dock."
+            ],
+            "historicalEvolution": "Formed from 'for' plus the noun 'rent', on the pattern of 'for sale'; it became the usual American sign wording in the 19th century."
+          },
+          {
+            "term": "rent out",
+            "chinese": "把……租出去",
+            "ipa": "/ˌrɛnt ˈaʊt/",
+            "originalMeaning": "To let someone else use your property in return for rent; the owner's side of the deal.",
+            "synonyms": [
+              "lease out",
+              "let"
+            ],
+            "antonyms": [
+              "rent from",
+              "move into"
+            ],
+            "examples": [
+              "They rent out their basement apartment to grad students.",
+              "We rented the house out while we were overseas."
+            ],
+            "historicalEvolution": "A phrasal verb from 'rent' plus the directional 'out', parallel to 'hire out' and 'farm out'; recorded from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɛnt",
-          "fastIpa": "rɛnt",
-          "notes": "单音节 /rɛnt/，词尾 /nt/ 要发清，别吞掉 t。"
+          "slowIpa": "/ˈrɛnt/",
+          "fastIpa": "/rɛnt/",
+          "carefulSpeakerGuide": "One syllable: RENT. Start with an American r (tongue pulled back, not touching the roof), use the short 'e' of 'bed', then n and t together.",
+          "fastSpeechFeatures": [
+            "Final t after n is often unreleased: /rɛnt̚/.",
+            "In 'rent out' the nt can become a nasal flap: /ˌrɛn ˈaʊt/ or /ˌrɛɾ̃ ˈaʊt/."
+          ],
+          "intonationAndChunking": "Alone: RENT↘. In 'PAY the RENT' and 'for RENT' the noun carries the main stress; in 'rent OUT' the particle takes it.",
+          "keyDifference": "Use an American r, not an l or a trilled r; 'lent' and 'rent' are different words."
         },
-        "usageNotes": "海报标音方向对，标准美式写作 rɛnt。⚠️ rent 既是名词租金也是动词租：rent an apartment（租公寓）；房东叫 landlord，押金叫 security deposit。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for amounts); also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "rent",
+              "explanation": "Usually uncountable with no article: 'pay rent', 'rent is due', 'how much is rent?'; countable for levels or amounts: 'rents are rising.' As a verb it is regular and works from both sides: 'I rent an apartment from Mr. Lee' (tenant) and 'Mr. Lee rents the apartment to me' (owner). Related: 'rental' (adjective and noun), 'renter' (tenant)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman standing in the doorway of a modest apartment hands an envelope to her middle-aged landlord in the hallway; medium shot, natural light from a hallway window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɛnt/"
       }
     },
     {
       "id": "06",
       "word": "note",
       "chinese": "纸币",
-      "ipa": "noʊt",
+      "ipa": "/noʊt/",
       "image": "vocab/types-of-money/06.webp",
       "analysis": {
-        "sense": "A piece of paper money, especially in British usage; Americans usually say bill.",
-        "definition": "Paper money issued by a bank or government. The word is standard in British English for bills; in the United States, bill is the everyday word.",
-        "examples": [
-          "He paid with a ten-pound note in London.",
-          "The Treasury reported strong demand for the $100 note."
-        ],
-        "forms": [
-          "notes"
-        ],
-        "wordFamily": [
-          {
-            "word": "banknote",
-            "pos": "noun",
-            "chinese": "纸币（正式说法）"
-          },
-          {
-            "word": "notebook",
-            "pos": "noun",
-            "chinese": "笔记本"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 nota（记号）。纸币本质是银行签发的『票据』，promissory note（本票）缩略成 note，后来在英国成了纸币的日常名。",
-        "mnemonic": "note 本义『记号、票据』：银行开的票据当钱花，英国人就叫它纸币。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'note' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "英国日常说 a £10 note；美国日常说 bill，note 指纸币只在正式金融语境（如 Federal Reserve note）出现。"
-        },
+        "translation": "纸币；钞票",
         "americanEnglish": {
-          "status": "british-leaning",
-          "explanation": "纸币义以英国用法为主；美国真实用例是钞票上印的 Federal Reserve Note 和金融报道的 banknote，日常购物美国人说 bill 不说 note。",
+          "status": "not_american",
+          "explanation": "No — for paper money Americans say 'bill' ('a twenty-dollar bill'); 'note' in this sense is British, and Americans use it only in formal or technical contexts.",
           "evidence": [
-            "美国钞票上印有 Federal Reserve Note 字样",
-            "金融报道 banknote 指各国纸币"
+            "Everyday American speech: 'a five-dollar bill', 'Do you have anything smaller than a twenty?' — not 'a five-pound note'.",
+            "US currency is formally printed 'Federal Reserve Note', so 'note' survives in banking, numismatics, and economics writing.",
+            "'Banknote' appears in American news and collecting contexts, but not at the cash register.",
+            "In British English 'note' is the normal word: 'a ten-pound note'."
           ]
         },
+        "terms": [
+          {
+            "term": "note",
+            "chinese": "纸币；钞票",
+            "ipa": "/noʊt/",
+            "originalMeaning": "A piece of paper money issued by a central bank or government. The everyday word in British English; Americans say 'bill' and keep 'note' for formal or technical use.",
+            "synonyms": [
+              "bill",
+              "banknote",
+              "paper money"
+            ],
+            "antonyms": [
+              "coin"
+            ],
+            "examples": [
+              "In London, the cab driver couldn't break a fifty-pound note.",
+              "Every US bill is technically a Federal Reserve note."
+            ],
+            "historicalEvolution": "From Latin 'nota' (mark, sign) via Old French. 'Note' meant a written memorandum in Middle English; a 'promissory note' (a written promise to pay) led to the 1600s sense of paper money issued by a bank."
+          },
+          {
+            "term": "banknote",
+            "chinese": "纸币；钞票",
+            "ipa": "/ˈbæŋkˌnoʊt/",
+            "originalMeaning": "A piece of paper money issued by a bank, especially a central bank; a formal or technical word in American English.",
+            "synonyms": [
+              "bill",
+              "paper currency"
+            ],
+            "antonyms": [
+              "coin"
+            ],
+            "examples": [
+              "The museum has a display of Civil War-era banknotes.",
+              "Several countries now print their banknotes on plastic instead of paper."
+            ],
+            "historicalEvolution": "Formed from 'bank' plus 'note' in the late 1600s, when English banks began issuing written promises to pay that circulated as money."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "noʊt",
-          "fastIpa": "noʊt",
-          "notes": "单音节，双元音 /oʊ/ 读满，别读成短促的『诺特』。"
+          "slowIpa": "/ˈnoʊt/",
+          "fastIpa": "/noʊt/",
+          "carefulSpeakerGuide": "One syllable: NOHT. The vowel is a glide from 'o' toward 'oo' with rounding lips; end with a short t.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased or glottalized: /noʊʔ/.",
+            "Before a vowel it flaps: 'a note of thanks' /ə ˈnoʊɾ əv ˈθæŋks/."
+          ],
+          "intonationAndChunking": "Alone: NOTE↘. In 'a ten-POUND note' (British usage) the stress falls on the amount, with 'note' unstressed, just as Americans say 'a TWENty-dollar bill'.",
+          "keyDifference": "Make /oʊ/ a real glide that ends with rounded lips, not a flat /o/ or /ɔ/, and do not add a vowel after t."
         },
-        "usageNotes": "海报标音字形不规范，标准美式读作 noʊt。⚠️ 纸币义是英式日常说法，美国日常说 bill（a $20 bill），说 note 美国人多半理解成笔记/便条。note 在《音乐基础》主题里是『音符』，靠语境区分。 订单备注义见《送外卖》主题。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "note",
+              "explanation": "Plural 'notes'. The amount comes before it as a hyphenated, singular modifier: 'a ten-pound note', 'a twenty-dollar bill' (never 'a ten-pounds note'). In American English replace it with 'bill' in everyday talk; 'note' otherwise means a short written message, a musical tone, or a comment."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a London market stall, a customer hands a folded paper banknote to a vendor across a crate of apples; medium close-up of the hands with the vendor's face slightly out of focus, overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊt/"
       }
     },
     {
       "id": "07",
       "word": "loan",
       "chinese": "贷款",
-      "ipa": "loʊn",
+      "ipa": "/loʊn/",
       "image": "vocab/types-of-money/07.webp",
       "analysis": {
-        "sense": "Money borrowed from a bank that must be paid back with interest.",
-        "definition": "An amount of money borrowed, usually from a bank, that is repaid over time, typically with interest added.",
-        "examples": [
-          "She took out a loan to buy a car.",
-          "His student loan payments start next month."
-        ],
-        "forms": [
-          "loans"
-        ],
-        "wordFamily": [
-          {
-            "word": "loan",
-            "pos": "verb",
-            "chinese": "借出（钱）"
-          },
-          {
-            "word": "borrower",
-            "pos": "noun",
-            "chinese": "借款人"
-          },
-          {
-            "word": "lender",
-            "pos": "noun",
-            "chinese": "贷款方；出借人"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "lone"
-        ],
-        "history": "源自古诺斯语 lán（借出的东西）。维京人的词进入英语后专指借出的钱，borrow 是借入动作，loan 是借到的那笔钱。",
-        "mnemonic": "loan 是『借到的那笔钱』：borrow 是动作，loan 是到手的钱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'loan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与金融都用；student loan（学生贷款）、home loan（房贷）是美国生活核心词。"
-        },
+        "translation": "贷款；借款",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国学生贷款、车贷都说 loan。",
+          "explanation": "Yes — 'loan' is the standard American word for borrowed money, especially from a bank, and Americans also use it freely as a verb.",
           "evidence": [
-            "student loan 是美国社会话题高频词",
-            "take out a loan 是固定搭配"
+            "Common American compounds: 'student loan', 'car loan', 'home loan', 'small-business loan'.",
+            "American English uses 'loan' as a verb ('Can you loan me twenty bucks?'), which some British speakers avoid in favor of 'lend'.",
+            "Banks and news reports use the word constantly; it is neutral in register."
           ]
         },
+        "terms": [
+          {
+            "term": "loan",
+            "chinese": "贷款；借款",
+            "ipa": "/loʊn/",
+            "originalMeaning": "A sum of money that one person or institution gives another on the understanding that it will be paid back, usually with interest.",
+            "synonyms": [
+              "advance",
+              "credit",
+              "mortgage"
+            ],
+            "antonyms": [
+              "gift",
+              "grant"
+            ],
+            "examples": [
+              "They needed a loan to open the bakery.",
+              "My brother gave me a loan when my car broke down, and I paid him back in a month."
+            ],
+            "historicalEvolution": "From Old Norse 'lán' (a loan), related to Old English 'lǣn'. It entered English around 1200; 'lend' comes from the same Germanic root."
+          },
+          {
+            "term": "take out a loan",
+            "chinese": "申请并获得贷款；贷款",
+            "ipa": "/ˌteɪk ˈaʊt ə ˈloʊn/",
+            "originalMeaning": "To borrow money formally from a bank or lender under an agreement to repay it. The standard American verb phrase for borrowing from a bank.",
+            "synonyms": [
+              "borrow",
+              "get a loan"
+            ],
+            "antonyms": [
+              "pay off a loan"
+            ],
+            "examples": [
+              "We took out a loan to redo the kitchen.",
+              "Most of my classmates had to take out loans to pay for college."
+            ],
+            "historicalEvolution": "Uses 'take out' in its sense of obtaining an official document or arrangement (as in 'take out insurance', 'take out a mortgage'), common from the late 1800s."
+          },
+          {
+            "term": "student loan",
+            "chinese": "助学贷款；学生贷款",
+            "ipa": "/ˈstudənt ˌloʊn/",
+            "originalMeaning": "Money borrowed to pay for college or graduate school, usually repaid after graduation; in the US often issued by the federal government.",
+            "synonyms": [
+              "education loan",
+              "college loan"
+            ],
+            "antonyms": [
+              "scholarship",
+              "grant"
+            ],
+            "examples": [
+              "She's still paying off her student loans ten years after law school.",
+              "He refinanced his student loans to get a lower interest rate."
+            ],
+            "historicalEvolution": "A straightforward compound that became a fixed American term after the federal student loan programs of the late 1950s and 1960s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "loʊn",
-          "fastIpa": "loʊn",
-          "notes": "单音节，双元音 /oʊ/ 读满，词尾 /n/ 别吞。"
+          "slowIpa": "/ˈloʊn/",
+          "fastIpa": "/loʊn/",
+          "carefulSpeakerGuide": "One syllable: LOHN, sounding exactly like 'lone'. Start with a light l, glide from 'o' to 'oo', and end with a clear n.",
+          "fastSpeechFeatures": [
+            "Homophone of 'lone'.",
+            "In 'take out a loan' the words link: /teɪ kaʊɾə ˈloʊn/, with a flap for the t of 'out'."
+          ],
+          "intonationAndChunking": "Alone: LOAN↘. In 'take OUT a LOAN' the main beat is on LOAN; in the compound 'STUdent loan' the first word is stressed.",
+          "keyDifference": "Keep l and n distinct: many speakers confuse 'loan' with 'known' or 'lone' with 'Noah'. Touch the tongue for l at the start and for n at the end."
         },
-        "usageNotes": "海报标音字形不规范，标准美式读作 loʊn。⚠️ borrow 是借入、lend 是借出、loan 是借到的钱：take out a loan（办贷款），pay off a loan（还清贷款）。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "loan",
+              "explanation": "Plural 'loans': 'a loan from the bank', 'a loan of $5,000', 'pay back / pay off a loan'. 'On loan' means borrowed temporarily ('a painting on loan from the Met'). As a verb it is regular ('loaned'); Americans accept 'loan me', though 'lend me' is more formal. Do not confuse with 'borrow': you borrow from someone, they lend or loan to you."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young couple sits across a desk from a bank loan officer who slides a contract and pen toward them in a bright branch office; medium shot from the side, even daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/loʊn/"
       }
     },
     {
       "id": "08",
       "word": "dollar",
       "chinese": "美元",
-      "ipa": "ˈdɑlɚ",
+      "ipa": "/ˈdɑlɚ/",
       "image": "vocab/types-of-money/08.webp",
       "analysis": {
-        "sense": "The unit of money used in the United States and several other countries.",
-        "definition": "The basic unit of currency in the United States, worth 100 cents; also the name of the currency unit in Canada, Australia, and other countries.",
-        "examples": [
-          "It costs twenty dollars.",
-          "The dollar rose against the euro today."
-        ],
-        "forms": [
-          "dollars"
-        ],
-        "wordFamily": [
-          {
-            "word": "dollar bill",
-            "pos": "noun",
-            "chinese": "美元钞票"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自德语 Taler（一种银币），得名于产银的 Joachimsthal（约阿希姆斯谷）。这个词随银币传遍欧洲，英语里拼成 dollar，后来成了美国货币名。",
-        "mnemonic": "dollar 的祖先是山谷里铸的银币 Taler，音近形近，一路传到美国。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'dollar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与财经都用；口语里一美元常说 a buck（俚语层级，见用法说明），正式场合仍用 dollar。"
-        },
+        "translation": "美元；元",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美元是美国法定货币，dollar 也是加拿大、澳大利亚等国的货币单位名。",
+          "status": "american",
+          "explanation": "Yes — 'dollar' is the name of the US currency and the everyday American word for it, with 'buck' as the casual alternative.",
           "evidence": [
-            "美国价格标签与账单都以 dollars 计价",
-            "the U.S. dollar 是全球外汇报道的固定说法"
+            "Prices are said as 'twenty dollars', or casually 'twenty bucks'.",
+            "Americans often drop 'dollars' in quick price talk: 'It's twelve ninety-nine.'",
+            "Canada, Australia, and other countries also have dollars; Americans say 'US dollars' only when comparing currencies."
           ]
         },
+        "terms": [
+          {
+            "term": "dollar",
+            "chinese": "美元；元",
+            "ipa": "/ˈdɑlɚ/",
+            "originalMeaning": "The basic unit of money in the United States, equal to 100 cents; also the currency unit of Canada, Australia, and several other countries.",
+            "synonyms": [
+              "buck",
+              "greenback"
+            ],
+            "antonyms": [
+              "cent"
+            ],
+            "examples": [
+              "Coffee here is four dollars, which feels like a lot.",
+              "Can I borrow a dollar for the vending machine?"
+            ],
+            "historicalEvolution": "From Low German and Dutch 'daler', from German 'Taler', short for 'Joachimstaler', a silver coin minted in Joachimstal, Bohemia, in the 1500s. English applied it to Spanish silver coins, and the new United States adopted it as its unit in 1792."
+          },
+          {
+            "term": "top dollar",
+            "chinese": "高价；最高价",
+            "ipa": "/ˌtɑp ˈdɑlɚ/",
+            "originalMeaning": "The highest price or a very high price, either paid or received. Informal, mainly American.",
+            "synonyms": [
+              "a premium",
+              "a high price",
+              "a fortune"
+            ],
+            "antonyms": [
+              "a bargain",
+              "rock-bottom price"
+            ],
+            "examples": [
+              "Collectors will pay top dollar for a mint-condition first edition.",
+              "If you want top dollar for your house, fix the roof first."
+            ],
+            "historicalEvolution": "American slang from the mid-20th century, combining 'top' (highest) and 'dollar' as shorthand for price."
+          },
+          {
+            "term": "bet your bottom dollar",
+            "chinese": "确信无疑；敢打包票",
+            "ipa": "/ˌbɛt jɚ ˌbɑɾəm ˈdɑlɚ/",
+            "originalMeaning": "To be completely sure of something; literally, to bet even your last dollar on it. Informal and a little old-fashioned but widely understood.",
+            "synonyms": [
+              "you can bet",
+              "count on it",
+              "rest assured"
+            ],
+            "antonyms": [
+              "doubt it"
+            ],
+            "examples": [
+              "If there's free pizza, you can bet your bottom dollar he'll be there.",
+              "You can bet your bottom dollar prices will go up again next year."
+            ],
+            "historicalEvolution": "Comes from 19th-century American poker and gambling talk, where your 'bottom dollar' was the last coin at the bottom of your stack."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɑ lɚ",
-          "fastIpa": "ˈdɑlɚ",
-          "notes": "重音在第一音节，第二音节是弱读的 /lɚ/ 带儿化，别把尾音读成清晰的『勒』。"
+          "slowIpa": "/ˈdɑ.lɚ/",
+          "fastIpa": "/ˈdɑlɚ/",
+          "carefulSpeakerGuide": "Two syllables: DAH-ler. Open the jaw for the 'ah' in 'father', then a short unstressed r-colored vowel. Stress the first syllable.",
+          "fastSpeechFeatures": [
+            "The second syllable is a weak r-colored schwa /ɚ/, not a full 'lar'.",
+            "Before a number noun it often shortens: 'a dollar fifty' /ə ˈdɑlɚ ˈfɪfti/."
+          ],
+          "intonationAndChunking": "Alone: DOL-lar↘. In 'four DOLlars' both are stressed, the stronger beat on the number when contrasting prices: 'FOUR dollars, not five'.",
+          "keyDifference": "Use the American /ɑ/ ('dah'), not a rounded /ɔ/ ('daw') or /o/, and make the ending r-colored, not 'dol-la'."
         },
-        "usageNotes": "海报标音把首元音拉长、词尾也标错，标准美式读作 ˈdɑlɚ。符号是 $，写在数字前（$20）。⚠️ 口语俚语 buck 指一美元（twenty bucks = 二十美元），属日常俚语层级，正式写作不用。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dollar",
+              "explanation": "Plural 'dollars': 'ten dollars'. Before a noun the amount is singular and hyphenated: 'a ten-dollar bill', 'a million-dollar house'. In speech 'and' is not needed between dollars and cents: 'three dollars (and) fifty cents' or simply 'three fifty'. Written with the symbol before the number: $10."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a hand pulling a crisp US one-dollar bill from a worn leather wallet at a convenience store counter, a cashier's hand waiting; shallow depth of field, warm indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɑlɚ/"
       }
     },
     {
       "id": "09",
       "word": "debt",
       "chinese": "债务",
-      "ipa": "dɛt",
+      "ipa": "/dɛt/",
       "image": "vocab/types-of-money/09.webp",
       "analysis": {
-        "sense": "Money that you owe to a person, bank, or company and must pay back.",
-        "definition": "An amount of money owed to someone else, such as a loan balance or credit card balance that has to be repaid.",
-        "examples": [
-          "He is still paying off his student loan debt.",
-          "The company has very little debt."
-        ],
-        "forms": [
-          "debts"
-        ],
-        "wordFamily": [
-          {
-            "word": "debtor",
-            "pos": "noun",
-            "chinese": "债务人；欠债的人"
-          },
-          {
-            "word": "indebted",
-            "pos": "adjective",
-            "chinese": "欠债的；感激的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 debitum（欠下的东西）。拼写里的 b 是 16 世纪学者为显示拉丁词源硬加回去的，从来不发音，所以 debt 读作 /dɛt/。",
-        "mnemonic": "debt 里的 b 是『欠着不读』的字母——欠债的人连发音都省了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'debt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与财经都常用；in debt（负债中）、pay off debt（还清债务）是高频搭配。"
-        },
+        "translation": "债务；欠款",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国个人理财语境里 credit card debt、student loan debt 天天出现。",
+          "explanation": "Yes — 'debt' is the standard American word for money owed, used in everyday speech and in finance.",
           "evidence": [
-            "美国理财报道高频词 credit card debt",
-            "in debt 是日常口语固定说法"
+            "Common American collocations: 'credit card debt', 'student debt', 'medical debt', 'the national debt'.",
+            "Americans say 'in debt' and 'pay off debt'; 'get out of debt' is a common personal-finance phrase.",
+            "Shared with British English; neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "debt",
+            "chinese": "债务；欠款",
+            "ipa": "/dɛt/",
+            "originalMeaning": "Money that one person or organization owes to another and must pay back; also the state of owing money.",
+            "synonyms": [
+              "liability",
+              "arrears",
+              "obligation"
+            ],
+            "antonyms": [
+              "asset",
+              "credit",
+              "savings"
+            ],
+            "examples": [
+              "They paid off all their credit card debt before the wedding.",
+              "The company took on too much debt and went bankrupt."
+            ],
+            "historicalEvolution": "From Old French 'dette', from Latin 'debitum' (thing owed). Middle English spelled it 'dette'; scholars in the 1400s–1500s added the silent b to show the Latin origin, but the pronunciation never changed."
+          },
+          {
+            "term": "in debt",
+            "chinese": "负债；欠债",
+            "ipa": "/ɪn ˈdɛt/",
+            "originalMeaning": "Owing money to someone or to a lender. Often intensified: 'deep in debt', 'up to my eyeballs in debt'.",
+            "synonyms": [
+              "owing money",
+              "in the red",
+              "in hock"
+            ],
+            "antonyms": [
+              "debt-free",
+              "in the black",
+              "solvent"
+            ],
+            "examples": [
+              "He's been in debt since he lost his job.",
+              "A lot of graduates start their careers deep in debt."
+            ],
+            "historicalEvolution": "A prepositional phrase in use since Middle English, when 'in dette' already meant owing money."
+          },
+          {
+            "term": "pay off",
+            "chinese": "还清",
+            "ipa": "/ˌpeɪ ˈɔf/",
+            "originalMeaning": "To pay back the whole of a debt so nothing more is owed; used with debts, loans, credit cards, and mortgages.",
+            "synonyms": [
+              "repay",
+              "clear",
+              "settle"
+            ],
+            "antonyms": [
+              "run up",
+              "rack up"
+            ],
+            "examples": [
+              "It took us six years to pay off the car loan.",
+              "She's determined to pay off her debt before she turns thirty."
+            ],
+            "historicalEvolution": "'Pay off' originally meant to pay a worker or sailor in full and dismiss them (1700s); the sense of clearing a debt completely developed in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɛt",
-          "fastIpa": "dɛt",
-          "notes": "单音节 /dɛt/，b 完全不发音，千万别读成『德布特』。"
+          "slowIpa": "/ˈdɛt/",
+          "fastIpa": "/dɛt/",
+          "carefulSpeakerGuide": "One syllable: DET, rhyming with 'bet'. The b is completely silent. Use the short 'e' of 'bed' and end with a light t.",
+          "fastSpeechFeatures": [
+            "The b is never pronounced.",
+            "Final t is often glottalized before a consonant: 'debt collector' /ˈdɛʔ kəˌlɛktɚ/; before a vowel it flaps: 'in debt again' /ɪn ˈdɛɾ əˌɡɛn/."
+          ],
+          "intonationAndChunking": "Alone: DEBT↘. In 'credit card DEBT' and 'in DEBT' the noun carries the main stress.",
+          "keyDifference": "Never pronounce the b; 'debt' sounds exactly like 'det'."
         },
-        "usageNotes": "海报标音方向对，标准美式写作 dɛt。⚠️ 海报中文误印『便务』，正确写法是『债务』。b 不发音；in debt 是『欠着债』，和 loan（借入的那笔贷款）角度不同。"
+        "grammar": {
+          "structure": "Uncountable and countable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "debt",
+              "explanation": "Uncountable for debt in general ('too much debt', 'credit card debt'); countable for individual sums ('He has debts all over town', 'pay your debts'). Verbs that go with it: 'run up', 'rack up', 'take on', 'pay off', 'get out of'. 'Owe someone a debt of gratitude' is a formal figurative use. The person owing is a 'debtor'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a stressed young man sits at a desk at night surrounded by open credit card statements and bills, rubbing his forehead while looking at a laptop; medium shot, cool lamp light and dark background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɛt/"
       }
     },
     {
       "id": "10",
       "word": "euro",
       "chinese": "欧元",
-      "ipa": "ˈjʊroʊ",
+      "ipa": "/ˈjʊroʊ/",
       "image": "vocab/types-of-money/10.webp",
       "analysis": {
-        "sense": "The unit of money used in many countries of the European Union.",
-        "definition": "The official currency of the eurozone countries in Europe, introduced in 1999 and used as cash from 2002.",
-        "examples": [
-          "The hotel costs 120 euros a night.",
-          "She exchanged dollars for euros at the airport."
-        ],
-        "forms": [
-          "euros"
-        ],
-        "wordFamily": [
-          {
-            "word": "eurozone",
-            "pos": "noun",
-            "chinese": "欧元区"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "1995 年欧盟为统一货币定名时取 Europe 的词头造的新词，1999 年正式启用、2002 年纸币硬币流通，是货币史上少见的『先有名字、后有钱』。",
-        "mnemonic": "euro 就是 Europe 的头四个字母：欧洲的钱，名字直接截自欧洲。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'euro' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "财经与旅行语境常用；符号 € 写在数字前或后各国习惯不一，英语文本多写 €120。"
-        },
+        "translation": "欧元",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人去欧洲旅行、看汇率时都说 euros。",
+          "explanation": "Yes — Americans call the European currency the 'euro', pronounced YOOR-oh, the same name used across English.",
           "evidence": [
-            "美国机场兑换柜台标价含 euros",
-            "汇率报道 the euro fell 是固定说法"
+            "US news and travel sites use 'euro' and 'euros': 'The hotel was 150 euros a night.'",
+            "Americans say 'euros' as the plural; the invariable plural 'euro' is used mainly in EU official documents.",
+            "Common related term in US business news: 'the eurozone'."
           ]
         },
+        "terms": [
+          {
+            "term": "euro",
+            "chinese": "欧元",
+            "ipa": "/ˈjʊroʊ/",
+            "originalMeaning": "The single currency used by most member countries of the European Union, divided into 100 cents; introduced in 1999 and issued as cash from 2002.",
+            "synonyms": [
+              "EUR",
+              "European currency"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Dinner in Paris came to about sixty euros for the two of us.",
+              "The dollar is a little weaker against the euro this year."
+            ],
+            "historicalEvolution": "Coined from 'Europe' and adopted by European leaders as the currency's name in 1995. The currency launched for electronic payments in 1999 and as bills and coins in 2002."
+          },
+          {
+            "term": "eurozone",
+            "chinese": "欧元区",
+            "ipa": "/ˈjʊroʊˌzoʊn/",
+            "originalMeaning": "The group of European Union countries that use the euro as their official currency.",
+            "synonyms": [
+              "euro area"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Inflation in the eurozone fell faster than economists expected.",
+              "Croatia was one of the most recent countries to join the eurozone."
+            ],
+            "historicalEvolution": "Formed from 'euro' plus 'zone' in the late 1990s, when the currency was being introduced; the official EU term is 'euro area'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈjʊ roʊ",
-          "fastIpa": "ˈjʊroʊ",
-          "notes": "重音在第一音节，开头是 /j/ 加 /ʊ/，别读成『欧罗』；词尾双元音 /oʊ/ 读满。"
+          "slowIpa": "/ˈjʊ.roʊ/",
+          "fastIpa": "/ˈjʊroʊ/",
+          "carefulSpeakerGuide": "Two syllables: YOOR-oh. It begins with a y sound, like 'you', not 'oi-ro' or 'eu' as in European languages. Stress the first syllable.",
+          "fastSpeechFeatures": [
+            "Some Americans say /ˈjɝoʊ/ with an r-colored first vowel; both are standard.",
+            "In 'euros' the s is voiced: /ˈjʊroʊz/."
+          ],
+          "intonationAndChunking": "Alone: EU-ro↘. In 'fifty EUros' the noun is stressed unless the amount is contrasted.",
+          "keyDifference": "Start with /j/ as in 'you'; do not read the letters 'eu' as a vowel like 'ou-ro'."
         },
-        "usageNotes": "海报标音首元音标错、词尾字形不规范，标准美式读作 ˈjʊroʊ。复数加 s：euros；符号 €。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "euro",
+              "explanation": "Plural 'euros' in American and general English: 'twenty euros'. Before a noun: 'a fifty-euro note' (or 'bill'). Written with the symbol €; Americans usually place it before the number (€20). Lowercase in English, like 'dollar' and 'yen'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an American tourist at a sidewalk café in Rome hands euro coins and a banknote to a waiter beside a small espresso cup; medium shot, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjʊroʊ/"
       }
     },
     {
       "id": "11",
       "word": "prize",
       "chinese": "奖金/奖品",
-      "ipa": "praɪz",
+      "ipa": "/praɪz/",
       "image": "vocab/types-of-money/11.webp",
       "analysis": {
-        "sense": "Something won in a competition, game, or lottery.",
-        "definition": "Money or an object given to the winner of a competition, contest, or lottery, such as first prize or a cash prize.",
-        "examples": [
-          "She won first prize in the contest.",
-          "The lottery prize was ten million dollars."
-        ],
-        "forms": [
-          "prizes"
-        ],
-        "wordFamily": [
-          {
-            "word": "prize",
-            "pos": "verb",
-            "chinese": "珍视；高度重视"
-          },
-          {
-            "word": "prizewinner",
-            "pos": "noun",
-            "chinese": "获奖者"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "price"
-        ],
-        "history": "与 price 同源，都来自拉丁语 pretium（价值）。中世纪拼写分家：price 管价格，prize 管奖赏，读音也分开。",
-        "mnemonic": "prize 和 price 是分家的兄弟：一个是赢来的奖，一个是标的价格。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'prize' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与正式都用；win a prize、first prize 是固定搭配。"
-        },
+        "translation": "奖金；奖品",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国彩票、竞赛都说 prize。",
+          "explanation": "Yes — 'prize' is the normal American word for money or an object won in a contest, game, or lottery.",
           "evidence": [
-            "美国彩票 grand prize 是固定说法",
-            "Nobel Prize 是全球通用名称"
+            "Game shows, raffles, and lotteries use it constantly: 'grand prize', 'first prize', 'cash prize'.",
+            "'Prize money' is the standard term in US sports reporting for tournament winnings.",
+            "Shared with British English; neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "prize",
+            "chinese": "奖金；奖品",
+            "ipa": "/praɪz/",
+            "originalMeaning": "Money or an object given to someone who wins a competition, game, contest, or lottery.",
+            "synonyms": [
+              "award",
+              "reward",
+              "winnings",
+              "jackpot"
+            ],
+            "antonyms": [
+              "penalty",
+              "forfeit"
+            ],
+            "examples": [
+              "The grand prize in the raffle is a new pickup truck.",
+              "She won first prize at the county fair for her peach pie."
+            ],
+            "historicalEvolution": "From Old French 'pris' (price, value, reward), from Latin 'pretium' (price). 'Price' and 'prize' were one word in Middle English; the spelling 'prize' for a reward became distinct by the 1500s."
+          },
+          {
+            "term": "prize money",
+            "chinese": "奖金",
+            "ipa": "/ˈpraɪz ˌmʌni/",
+            "originalMeaning": "The money paid to the winners of a competition, especially a sports tournament.",
+            "synonyms": [
+              "winnings",
+              "purse",
+              "cash prize"
+            ],
+            "antonyms": [
+              "entry fee"
+            ],
+            "examples": [
+              "The prize money at the US Open is now the same for men and women.",
+              "He used his prize money from the science fair to buy a telescope."
+            ],
+            "historicalEvolution": "Originally (1700s) meant money from the sale of an enemy ship captured at sea, shared by the crew; the modern sense of competition winnings dates from the 1800s."
+          },
+          {
+            "term": "win a prize",
+            "chinese": "获奖；中奖",
+            "ipa": "/ˌwɪn ə ˈpraɪz/",
+            "originalMeaning": "To receive a prize as the winner of a contest, drawing, or game. The standard verb with 'prize' is 'win', not 'get' or 'gain'.",
+            "synonyms": [
+              "take home a prize",
+              "be awarded"
+            ],
+            "antonyms": [
+              "lose",
+              "come away empty-handed"
+            ],
+            "examples": [
+              "Every kid who finishes the reading challenge wins a prize.",
+              "I've never won a prize in a raffle in my life."
+            ],
+            "historicalEvolution": "'Win' has meant to gain by effort or contest since Old English; 'win a prize' became the standard collocation as prizes for contests spread from the 1500s on."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "praɪz",
-          "fastIpa": "praɪz",
-          "notes": "单音节，双元音 /aɪ/ 加浊音 /z/ 结尾，与 price 的清音 /s/ 相对。"
+          "slowIpa": "/ˈpraɪz/",
+          "fastIpa": "/praɪz/",
+          "carefulSpeakerGuide": "One syllable: PRIZE, rhyming with 'eyes'. Start with a tight 'pr' cluster, glide 'ah' to 'ee', and end with a buzzing z, not s.",
+          "fastSpeechFeatures": [
+            "Before the voiced z the vowel /aɪ/ is long, which separates 'prize' from 'price' /praɪs/.",
+            "Initial p is aspirated, so the r after it is partly devoiced: /pʰɹ̥aɪz/."
+          ],
+          "intonationAndChunking": "Alone: PRIZE↘. In 'FIRST prize' and 'GRAND prize' the adjective takes the stress; in 'win a PRIZE' the noun does.",
+          "keyDifference": "End with a voiced /z/ and a longer vowel; with /s/ it becomes 'price'."
         },
-        "usageNotes": "海报标音字形不规范，标准美式读作 praɪz。⚠️ prize 词尾浊音 /z/、price 词尾清音 /s/，一字之差意思全变；prize 靠赢，bonus 靠雇主多发。 award 偏正式授予的奖项/荣誉（如 an award for bravery），prize 是竞赛、抽奖里赢来的奖金奖品，两者不完全等同。"
+        "grammar": {
+          "structure": "Countable noun; also used as an adjective before nouns",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "prize",
+              "explanation": "Plural 'prizes': 'win a prize', 'award prizes', 'first/second prize' (no article with ordinals in this fixed use). Before a noun it means 'prize-winning' or 'most valued': 'a prize bull', 'her prize possession'. As a verb, 'prize' means to value highly: 'The wood is prized for its color.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a community fair, a beaming teenager holds an oversized check and a blue ribbon while an organizer shakes her hand on a small stage; medium shot, bright outdoor afternoon light, blurred crowd behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/praɪz/"
       }
     },
     {
       "id": "12",
       "word": "yuan",
       "chinese": "人民币/元",
-      "ipa": "juˈɑn",
+      "ipa": "/ˈjwɑn/",
       "image": "vocab/types-of-money/12.webp",
       "analysis": {
-        "sense": "The unit of money used in China; the currency is the renminbi.",
-        "definition": "The basic unit of China's currency, the renminbi; one yuan is divided into ten jiao, and its symbol is ¥.",
-        "examples": [
-          "The meal cost eighty yuan.",
-          "The yuan strengthened against the dollar."
-        ],
-        "forms": [
-          "yuan"
-        ],
-        "wordFamily": [
-          {
-            "word": "renminbi",
-            "pos": "noun",
-            "chinese": "人民币（货币名称）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "来自中文『元』，本指圆形钱币，与日元 yen、韩元 won 同源。英语按拼音拼作 yuan，货币体系名 renminbi（人民币）也直接借入英语财经报道。",
-        "mnemonic": "yuan 就是拼音『元』：和 yen、won 一家，都是圆形钱币的后代。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'yuan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "财经与旅行语境常用；复数不加 s，eighty yuan 就是八十元。"
-        },
+        "translation": "元；人民币",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国财经报道谈人民币汇率都说 yuan。",
+          "explanation": "Yes — Americans call China's currency the 'yuan' in news and business, with 'renminbi' as the more technical name; most say it yoo-AHN.",
           "evidence": [
-            "美国财经新闻 the Chinese yuan 是固定说法",
-            "汇率牌价 USD/CNY 对应 yuan"
+            "US financial news alternates between 'yuan' and 'renminbi', using 'yuan' for amounts: 'a fine of 50 million yuan'.",
+            "The plural is unchanged: 'ten yuan', not 'ten yuans'.",
+            "Many Americans mispronounce it as one syllable 'yawn' or 'wan'; educated speakers say /juˈɑn/."
           ]
         },
+        "terms": [
+          {
+            "term": "yuan",
+            "chinese": "元；人民币",
+            "ipa": "/juˈɑn/",
+            "originalMeaning": "The basic unit of China's currency, the renminbi, divided into ten jiao or a hundred fen; also used loosely as the name of the currency itself.",
+            "synonyms": [
+              "renminbi",
+              "RMB",
+              "CNY"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A bowl of noodles near the station cost about twenty yuan.",
+              "Analysts expect the yuan to weaken against the dollar this year."
+            ],
+            "historicalEvolution": "Borrowed into English in the early 1900s from Mandarin, where the word for the unit originally meant a round coin. It became the unit of the renminbi when the People's Republic issued it in 1948–49."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ju ˈɑn",
-          "fastIpa": "juˈɑn",
-          "notes": "两音节，重音在第二音节 /ɑn/，开头 /ju/ 像『由』，别读成『远』。"
+          "slowIpa": "/ju.ˈɑn/",
+          "fastIpa": "/ˈjwɑn/",
+          "carefulSpeakerGuide": "Two syllables in careful American speech: yoo-AHN, with stress on the second. Start with 'you', then open to the 'ah' of 'father' and close with n.",
+          "fastSpeechFeatures": [
+            "In fast speech the two vowels merge into one syllable: /jwɑn/.",
+            "In amounts the stress shifts to the number: 'TWENty yuan'."
+          ],
+          "intonationAndChunking": "Alone: yu-AN↘. Inside 'fifty yuan' the number carries the main stress and 'yuan' is lighter.",
+          "keyDifference": "English speakers use an American /ɑ/ ('ah'), not the front vowel of the Mandarin original; if the listener is American, the English form is clearer."
         },
-        "usageNotes": "海报标音方向对，标准美式读作 juˈɑn。⚠️ yuan 是单位『元』，renminbi 是货币名『人民币』；复数不变，符号 ¥ 与日元共用。"
+        "grammar": {
+          "structure": "Countable noun with an unchanged plural",
+          "points": [
+            {
+              "label": "Zero plural noun",
+              "excerpt": "yuan",
+              "explanation": "Singular and plural are the same: 'one yuan', 'a hundred yuan'. Before a noun: 'a 100-yuan note' (or 'bill'). Lowercase in English. The currency as a whole is often called the renminbi, abbreviated RMB, with the ISO code CNY; the symbol ¥ is shared with the Japanese yen."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a busy street-food stall in a Chinese city, a customer hands red paper banknotes to a vendor over steaming bowls of noodles; medium shot, warm evening light from overhead bulbs. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjwɑn/"
       }
     },
     {
       "id": "13",
       "word": "allowance",
       "chinese": "津贴",
-      "ipa": "əˈlaʊəns",
+      "ipa": "/əˈlaʊns/",
       "image": "vocab/types-of-money/13.webp",
       "analysis": {
-        "sense": "Money given regularly for a specific purpose, such as living expenses or a child's weekly spending money.",
-        "definition": "A sum of money given regularly for a particular purpose; in American families it often means the spending money parents give children, and in tax it means an amount you may deduct.",
-        "examples": [
-          "She gets a weekly allowance of ten dollars.",
-          "The job includes a travel allowance."
-        ],
-        "forms": [
-          "allowances"
-        ],
-        "wordFamily": [
-          {
-            "word": "allow",
-            "pos": "verb",
-            "chinese": "允许；给予"
-          },
-          {
-            "word": "allowable",
-            "pos": "adjective",
-            "chinese": "可扣除的；容许的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 allow（给予、拨给）加 -ance 构成，allow 源自古法语 alouer（分配、拨付）。定期『拨给』的一笔钱，就是津贴。",
-        "mnemonic": "allowance 是『拨给的钱』：allow 是拨付，定期拨到手的就是津贴。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'allowance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与正式都用；美国孩子零花钱就叫 allowance，税务里指可扣除额度。"
-        },
+        "translation": "零花钱；津贴；补贴",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国家庭给孩子 allowance 是常见育儿话题。",
+          "status": "american",
+          "explanation": "Yes — Americans use 'allowance' for the regular spending money parents give children, where British English says 'pocket money', and also for a fixed sum provided for expenses.",
           "evidence": [
-            "美国育儿报道 kids' allowance 是固定话题",
-            "tax allowance 是报税常见概念"
+            "'My allowance was five dollars a week' is typical American; British speakers usually say 'pocket money'.",
+            "Workplace use: 'a travel allowance', 'a clothing allowance', 'a per diem allowance'.",
+            "Airlines use 'baggage allowance' for the amount of luggage you may bring free."
           ]
         },
+        "terms": [
+          {
+            "term": "allowance",
+            "chinese": "零花钱；津贴；补贴",
+            "ipa": "/əˈlaʊəns/",
+            "originalMeaning": "A sum of money given regularly for a particular purpose, such as a child's weekly spending money from parents or an employer's payment for travel or housing.",
+            "synonyms": [
+              "pocket money",
+              "stipend",
+              "per diem",
+              "spending money"
+            ],
+            "antonyms": [
+              "deduction"
+            ],
+            "examples": [
+              "The kids get an allowance if they do their chores.",
+              "The company gives new hires a monthly housing allowance for their first year."
+            ],
+            "historicalEvolution": "From Old French 'alouance', from 'alouer' (to assign, allot). It entered English in the 1300s meaning praise or approval; the sense of a sum allotted for expenses developed in the 1500s."
+          },
+          {
+            "term": "make allowances for",
+            "chinese": "体谅；考虑到",
+            "ipa": "/ˌmeɪk əˈlaʊənsəz fɚ/",
+            "originalMeaning": "To judge someone less strictly, or plan more generously, because of a special circumstance such as age, illness, or inexperience.",
+            "synonyms": [
+              "take into account",
+              "cut someone some slack",
+              "allow for"
+            ],
+            "antonyms": [
+              "hold against"
+            ],
+            "examples": [
+              "We made allowances for him because it was his first week on the job.",
+              "When you plan the budget, make allowances for unexpected repairs."
+            ],
+            "historicalEvolution": "Uses the older sense of 'allowance' as a concession or deduction made for something; the phrase is recorded from the 1600s."
+          },
+          {
+            "term": "baggage allowance",
+            "chinese": "免费行李额",
+            "ipa": "/ˈbæɡɪdʒ əˌlaʊəns/",
+            "originalMeaning": "The amount or weight of luggage an airline lets a passenger bring without paying extra.",
+            "synonyms": [
+              "luggage allowance",
+              "bag limit"
+            ],
+            "antonyms": [
+              "excess baggage"
+            ],
+            "examples": [
+              "Basic economy tickets don't include a checked baggage allowance.",
+              "My suitcase was two pounds over the baggage allowance."
+            ],
+            "historicalEvolution": "A 20th-century compound from air and rail travel, using 'allowance' for a permitted amount."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈlaʊ əns",
-          "fastIpa": "əˈlaʊəns",
-          "notes": "重音在第二音节 /laʊ/，首尾音节都弱读，三音节 ə-ˈlaʊ-əns。"
+          "slowIpa": "/ə.ˈlaʊ.əns/",
+          "fastIpa": "/əˈlaʊns/",
+          "carefulSpeakerGuide": "Three syllables: uh-LOW-unts, with 'low' rhyming with 'cow'. Stress the middle syllable; the first and last are weak schwas.",
+          "fastSpeechFeatures": [
+            "The last two syllables often merge: /əˈlaʊns/.",
+            "A small t sound often slips in between n and s: /əˈlaʊənts/."
+          ],
+          "intonationAndChunking": "Alone: al-LOW-ance↘. In 'a WEEKly alLOWance' both content words are stressed, the stronger beat on the noun.",
+          "keyDifference": "The stressed vowel is /aʊ/ as in 'cow', not /oʊ/ as in 'low'; do not say 'a-LOW-ance'."
         },
-        "usageNotes": "海报标音字形不规范，标准美式读作 əˈlaʊəns。⚠️ 美国日常 allowance 常指给孩子的零花钱，职场指津贴补贴，税务指扣除额度，靠语境区分。 行李限额义（baggage allowance）见《机场值机》主题，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "allowance",
+              "explanation": "Plural 'allowances': 'a weekly allowance', 'an allowance of $10', 'a travel allowance'. Children 'get' or 'earn' an allowance; parents 'give' one. The plural is used in 'make allowances for' (be lenient about). Related verb 'allow' and phrase 'allow for' (plan for something)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a family kitchen, a father hands a few dollar bills to his smiling ten-year-old daughter who has just finished drying the dishes; medium shot, warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈlaʊns/"
       }
     },
     {
       "id": "14",
       "word": "yen",
       "chinese": "日元",
-      "ipa": "jɛn",
+      "ipa": "/jɛn/",
       "image": "vocab/types-of-money/14.webp",
       "analysis": {
-        "sense": "The unit of money used in Japan.",
-        "definition": "The official currency of Japan; its symbol is ¥ and the plural form is also yen.",
-        "examples": [
-          "The ramen cost 900 yen.",
-          "The yen weakened against the dollar."
-        ],
-        "forms": [
-          "yen"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自日语『円』（en，圆）。1871 年日本仿西方币制发行圆形硬币定名 yen，英语按当时的发音拼写沿用至今；和人民币的『元』同源于圆形钱币。",
-        "mnemonic": "yen 和『元』是亲戚：都是圆形钱币得名，日语 en 传到英语成了 yen。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'yen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "财经与旅行语境常用；复数不加 s，900 yen 就是九百日元。"
-        },
+        "translation": "日元",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人去日本旅行、看汇率都说 yen。",
+          "explanation": "Yes — Americans call Japan's currency the 'yen', pronounced like 'yen' in English, with an unchanged plural.",
           "evidence": [
-            "美国汇率报道 the Japanese yen 是固定说法",
-            "赴日旅行价格都以 yen 计"
+            "US news says 'a weaker yen' and 'about 150 yen to the dollar'.",
+            "The plural stays 'yen': 'a thousand yen', never 'yens'.",
+            "A separate, informal American word 'yen' means a craving, as in 'a yen for sushi'."
           ]
         },
+        "terms": [
+          {
+            "term": "yen",
+            "chinese": "日元",
+            "ipa": "/jɛn/",
+            "originalMeaning": "The official currency and basic monetary unit of Japan; the plural is also 'yen'.",
+            "synonyms": [
+              "JPY",
+              "Japanese currency"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A train ticket to the airport was about 1,300 yen.",
+              "The yen has lost value against the dollar, so Japan is cheap for tourists right now."
+            ],
+            "historicalEvolution": "From Japanese 'en' (round, circle; a round coin), related to Chinese 'yuan'. Japan adopted it as its currency unit in 1871, and English has used the spelling 'yen' since then, reflecting an older romanization."
+          },
+          {
+            "term": "a yen for",
+            "chinese": "渴望；很想要",
+            "ipa": "/ə ˈjɛn fɚ/",
+            "originalMeaning": "A strong desire or craving for something. A different word from the currency, spelled the same; informal and slightly old-fashioned.",
+            "synonyms": [
+              "a craving for",
+              "a hankering for",
+              "an itch for"
+            ],
+            "antonyms": [
+              "an aversion to"
+            ],
+            "examples": [
+              "I've had a yen for good Thai food all week.",
+              "He's always had a yen for travel."
+            ],
+            "historicalEvolution": "Unrelated to the currency: probably from Cantonese 'yan' (craving, especially for opium), first recorded in American slang around 1900 as 'yen' for a drug craving and later softened to any strong desire."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jɛn",
-          "fastIpa": "jɛn",
-          "notes": "单音节 /jɛn/，开头 /j/ 是『耶』的起音，别读成『延』的长音。"
+          "slowIpa": "/ˈjɛn/",
+          "fastIpa": "/jɛn/",
+          "carefulSpeakerGuide": "One syllable: YEN, rhyming with 'ten'. Start with a y glide, use the short 'e' of 'bed', and end with a clear n.",
+          "fastSpeechFeatures": [
+            "In 'a thousand yen' the number carries the stress and 'yen' is lighter.",
+            "The final n stays a full alveolar n; it does not become ng."
+          ],
+          "intonationAndChunking": "Alone: YEN↘. In 'the weak YEN' the noun takes the stress; in 'a thousand YEN' it is lighter than the number unless contrasted.",
+          "keyDifference": "Say /jɛn/ with an English short e, not the Japanese 'en' without the y."
         },
-        "usageNotes": "海报标音方向对，标准美式写作 jɛn。⚠️ 复数不变：1,000 yen，不写 yens。符号 ¥ 与人民币共用，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun with an unchanged plural",
+          "points": [
+            {
+              "label": "Zero plural noun",
+              "excerpt": "yen",
+              "explanation": "Singular and plural are the same: 'one yen', 'ten thousand yen'. Before a noun: 'a 1,000-yen note'. Lowercase in English; the symbol is ¥ and the code JPY. The unrelated 'yen' (craving) is a countable noun used mainly in 'a yen for'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler at a small Tokyo convenience store counter places yen coins and a paper bill on a cash tray while the clerk bows slightly; medium shot, bright fluorescent store light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛn/"
       }
     },
     {
       "id": "15",
       "word": "savings",
       "chinese": "储蓄",
-      "ipa": "ˈseɪvɪŋz",
+      "ipa": "/ˈseɪvɪnz/",
       "image": "vocab/types-of-money/15.webp",
       "analysis": {
-        "sense": "Money you have saved, usually in a bank account.",
-        "definition": "Money set aside and kept, typically in a savings account, rather than spent; the total amount a person has saved.",
-        "examples": [
-          "He put his savings into a high-yield account.",
-          "They used their savings for a down payment."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "save",
-            "pos": "verb",
-            "chinese": "存钱；节省；拯救"
-          },
-          {
-            "word": "savings account",
-            "pos": "noun",
-            "chinese": "储蓄账户"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 save（保存）加 -ing 再加 s 构成，save 源自拉丁语 salvus（安全的）。把钱『保安全』存起来，就是储蓄。",
-        "mnemonic": "savings 是『保安全的钱』：save 是保住，存进银行保住的钱叫储蓄。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'savings' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与金融都用；savings account（储蓄账户）是美国银行标配账户。"
-        },
+        "translation": "储蓄；积蓄；存款",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国银行 savings account 与 checking account 成对出现。",
+          "explanation": "Yes — 'savings' is the normal American word for money you have saved, especially in a bank account.",
           "evidence": [
-            "美国银行 savings account 是标准账户名",
-            "retirement savings 是美国理财高频词"
+            "Banks offer 'savings accounts' and 'high-yield savings'; 'checking and savings' is a standard pair in US banking.",
+            "Personal-finance talk: 'dip into my savings', 'wipe out their savings', 'life savings'.",
+            "Shared with British English; neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "savings",
+            "chinese": "储蓄；积蓄；存款",
+            "ipa": "/ˈseɪvɪŋz/",
+            "originalMeaning": "Money that a person has saved rather than spent, usually kept in a bank or invested.",
+            "synonyms": [
+              "nest egg",
+              "reserves",
+              "funds"
+            ],
+            "antonyms": [
+              "debt",
+              "spending"
+            ],
+            "examples": [
+              "We had to dip into our savings when the furnace died.",
+              "Most of her savings are in a retirement account."
+            ],
+            "historicalEvolution": "From the verb 'save', from Old French 'sauver' and Latin 'salvare' (to make safe). 'Saving' as a noun meaning economy appears in the 1300s; the plural 'savings' for money put aside became common in the 1700s, along with savings banks."
+          },
+          {
+            "term": "savings account",
+            "chinese": "储蓄账户",
+            "ipa": "/ˈseɪvɪŋz əˌkaʊnt/",
+            "originalMeaning": "A bank account that pays interest on money you keep in it and is meant for saving rather than daily spending, as opposed to a checking account.",
+            "synonyms": [
+              "deposit account",
+              "high-yield account"
+            ],
+            "antonyms": [
+              "checking account"
+            ],
+            "examples": [
+              "I move two hundred dollars into my savings account every payday.",
+              "Online banks usually pay higher interest on savings accounts."
+            ],
+            "historicalEvolution": "A compound that grew out of 19th-century savings banks, which were set up to encourage working people to save; it became the standard American banking term in the 20th century."
+          },
+          {
+            "term": "life savings",
+            "chinese": "毕生积蓄",
+            "ipa": "/ˌlaɪf ˈseɪvɪŋz/",
+            "originalMeaning": "All the money a person has saved over their whole life, used especially when it is spent, lost, or stolen.",
+            "synonyms": [
+              "nest egg",
+              "everything they had"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The scammers took an elderly man's entire life savings.",
+              "They put their life savings into opening the restaurant."
+            ],
+            "historicalEvolution": "A 20th-century compound, common in American news reporting about fraud, medical bills, and failed investments."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈseɪ vɪŋz",
-          "fastIpa": "ˈseɪvɪŋz",
-          "notes": "重音在第一音节，双元音 /eɪ/ 读满，词尾 /ŋz/ 两个音发清。"
+          "slowIpa": "/ˈseɪ.vɪŋz/",
+          "fastIpa": "/ˈseɪvɪnz/",
+          "carefulSpeakerGuide": "Two syllables: SAY-vingz. Stress the first. Make a real v with the top teeth on the lower lip, and end with a buzzing z.",
+          "fastSpeechFeatures": [
+            "The -ing is often reduced to /ɪn/ in casual speech: /ˈseɪvɪnz/.",
+            "The final s is voiced /z/ after the nasal."
+          ],
+          "intonationAndChunking": "Alone: SAV-ings↘. In the compound 'SAVings account' stress the first word; in 'my LIFE savings' the stress falls on LIFE.",
+          "keyDifference": "Use a true /v/ (teeth on lip), not /w/; 'savings' should not sound like 'sa-wings'."
         },
-        "usageNotes": "海报标音字形不规范，标准美式读作 ˈseɪvɪŋz。⚠️ savings 形式带 s、常作总称指全部存款，不说 a saving 指一笔存款。"
+        "grammar": {
+          "structure": "Plural-form noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "savings",
+              "explanation": "In the sense of money saved it is plural in form and usually takes a plural verb: 'Our savings are gone.' No 'a': say 'some savings', not 'a savings'. As a modifier it keeps the s: 'savings account', 'savings bond'. The singular 'a saving' or 'a savings of $50' (a reduction in cost) is a different sense; Americans often say 'a savings of' informally."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman at her desk drops coins into a large glass jar already half full of coins and folded bills, smiling with satisfaction; close-medium shot, soft window daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈseɪvɪnz/"
       }
     },
     {
       "id": "16",
       "word": "fund",
       "chinese": "基金/资金",
-      "ipa": "fʌnd",
+      "ipa": "/fʌnd/",
       "image": "vocab/types-of-money/16.webp",
       "analysis": {
-        "sense": "Money collected or set aside for a particular purpose, or an investment pool.",
-        "definition": "A sum of money saved or collected for a specific purpose; in investing, a pool of money managed for many investors, such as a mutual fund.",
-        "examples": [
-          "They set up a fund for his college education.",
-          "She invests in index funds."
-        ],
-        "forms": [
-          "funds"
-        ],
-        "wordFamily": [
-          {
-            "word": "fund",
-            "pos": "verb",
-            "chinese": "资助；拨款"
-          },
-          {
-            "word": "funding",
-            "pos": "noun",
-            "chinese": "资金；经费"
-          },
-          {
-            "word": "mutual fund",
-            "pos": "noun",
-            "chinese": "共同基金"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 fundus（底部、根基）。先指土地根基，后指『打底的本钱』，再演变为专款专用的资金池和投资基金。",
-        "mnemonic": "fund 是『打底的钱』：根基 fundus 在底下撑着，基金在底下撑着项目。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'fund' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "财经与日常都用；mutual fund、index fund 是美国人退休投资的标配。"
-        },
+        "translation": "基金；资金；专款",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 401(k) 里 index funds 是核心选项。",
+          "explanation": "Yes — Americans use 'fund' for money set aside for a purpose and for pooled investments, and the plural 'funds' for available money in general.",
           "evidence": [
-            "美国退休账户 index fund 是固定选项",
-            "emergency fund 是美国理财建议高频词"
+            "American personal finance: 'emergency fund', 'college fund', 'retirement fund'.",
+            "Investing terms: 'mutual fund', 'index fund', 'hedge fund'.",
+            "'Insufficient funds' is the standard US banking message for a bounced payment."
           ]
         },
+        "terms": [
+          {
+            "term": "fund",
+            "chinese": "基金；资金；专款",
+            "ipa": "/fʌnd/",
+            "originalMeaning": "A sum of money saved, collected, or set aside for a particular purpose; in investing, a pool of money from many people managed together. The plural 'funds' means money available to spend.",
+            "synonyms": [
+              "reserve",
+              "kitty",
+              "pool",
+              "endowment"
+            ],
+            "antonyms": [
+              "deficit"
+            ],
+            "examples": [
+              "We started a college fund for our daughter the year she was born.",
+              "The school is raising funds for a new playground."
+            ],
+            "historicalEvolution": "From Latin 'fundus' (bottom, piece of land, estate) via French 'fond'. It entered English in the 1600s meaning a stock or supply, and soon meant a stock of money for a purpose."
+          },
+          {
+            "term": "emergency fund",
+            "chinese": "应急基金；应急储备金",
+            "ipa": "/ɪˈmɝdʒənsi ˌfʌnd/",
+            "originalMeaning": "Money set aside to cover unexpected expenses such as job loss, medical bills, or car repairs. A core term in American personal-finance advice.",
+            "synonyms": [
+              "rainy-day fund",
+              "safety net",
+              "cushion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Experts say your emergency fund should cover three to six months of expenses.",
+              "I'm glad we had an emergency fund when the roof started leaking."
+            ],
+            "historicalEvolution": "A compound in use since the 1800s for public and organizational reserves; it became a household term through American personal-finance writing in the late 20th century."
+          },
+          {
+            "term": "mutual fund",
+            "chinese": "共同基金",
+            "ipa": "/ˈmjutʃuəl ˌfʌnd/",
+            "originalMeaning": "An investment company that pools money from many investors and buys a mix of stocks, bonds, or other assets managed by professionals.",
+            "synonyms": [
+              "investment fund",
+              "unit trust"
+            ],
+            "antonyms": [
+              "individual stock"
+            ],
+            "examples": [
+              "Most of my retirement money is in low-cost mutual funds.",
+              "The mutual fund lost value when the market dropped."
+            ],
+            "historicalEvolution": "The term spread in the US with the first modern open-end investment funds in Boston in the 1920s; British English more often says 'unit trust'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fʌnd",
-          "fastIpa": "fʌnd",
-          "notes": "单音节 /fʌnd/，元音 /ʌ/ 短促，词尾 /nd/ 发清。"
+          "slowIpa": "/ˈfʌnd/",
+          "fastIpa": "/fʌnd/",
+          "carefulSpeakerGuide": "One syllable: FUND. A real f (teeth on lower lip), the short 'u' of 'cup', then n and d together.",
+          "fastSpeechFeatures": [
+            "Final d is often unreleased: /fʌnd̚/.",
+            "In 'funds' the d may nearly disappear: /fʌnz/."
+          ],
+          "intonationAndChunking": "Alone: FUND↘. Compounds stress the first part: 'MUtual fund', 'eMERgency fund', 'COLlege fund'.",
+          "keyDifference": "Keep the final d audible; 'fun' and 'fund' are different words."
         },
-        "usageNotes": "海报标音正确，标准美式读作 fʌnd。⚠️ funds 复数常泛指『资金』（raise funds 筹款），单数 fund 多指具体的基金或专款；emergency fund 是应急储备金。"
+        "grammar": {
+          "structure": "Countable noun (plural 'funds' = money); also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fund",
+              "explanation": "Plural 'funds'. Singular for a specific pool of money ('a relief fund', 'set up a fund'); plural 'funds' for money in general, with a plural verb ('Funds are limited', 'raise funds', 'insufficient funds'). As a verb it is regular: 'The project is funded by a grant.' Related: 'funding' (uncountable), 'fundraiser'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a school gym fundraiser, parents drop bills into a large clear donation jar on a folding table while a volunteer smiles behind it; medium shot, bright indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fʌnd/"
       }
     },
     {
       "id": "17",
       "word": "profit",
       "chinese": "利润",
-      "ipa": "ˈprɑfɪt",
+      "ipa": "/ˈprɑfɪt/",
       "image": "vocab/types-of-money/17.webp",
       "analysis": {
-        "sense": "Money a business earns after paying all its costs.",
-        "definition": "The amount of money left over when a business subtracts its costs and expenses from the money it takes in.",
-        "examples": [
-          "The store made a profit last year.",
-          "They sold the house at a profit."
-        ],
-        "forms": [
-          "profits"
-        ],
-        "wordFamily": [
-          {
-            "word": "profitable",
-            "pos": "adjective",
-            "chinese": "盈利的；有利可图的"
-          },
-          {
-            "word": "profit margin",
-            "pos": "noun",
-            "chinese": "利润率"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "loss"
-        ],
-        "confusables": [
-          "prophet"
-        ],
-        "history": "源自拉丁语 profectus（前进、进展），经法语进入英语：生意『往前走』多出来的那部分，就是利润。",
-        "mnemonic": "profit 是生意前进（progress）多赚的那一截：进账减成本，剩下才是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'profit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "财经与日常都用；make a profit（盈利）、profit margin（利润率）是固定搭配。"
-        },
+        "translation": "利润；盈利",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司财报核心词就是 profit。",
+          "explanation": "Yes — 'profit' is the standard American word for money a business keeps after costs, used in everyday talk and in business news.",
           "evidence": [
-            "美国上市公司财报标题常用 profit rose/fell",
-            "profit margin 是美国商业报道高频词"
+            "Common American phrases: 'make a profit', 'turn a profit', 'profit margin', 'record profits'.",
+            "'Nonprofit' is the usual American word for a charitable organization.",
+            "Shared with British English; neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "profit",
+            "chinese": "利润；盈利",
+            "ipa": "/ˈprɑfɪt/",
+            "originalMeaning": "The money a business or person gains when income from a sale or activity is greater than its costs.",
+            "synonyms": [
+              "earnings",
+              "gain",
+              "return",
+              "margin"
+            ],
+            "antonyms": [
+              "loss"
+            ],
+            "examples": [
+              "The bakery barely made a profit its first year.",
+              "He bought the house cheap and sold it at a big profit."
+            ],
+            "historicalEvolution": "From Old French 'profit', from Latin 'profectus' (progress, advance), from 'proficere' (to make progress). It entered English around 1300 meaning benefit or advantage; the financial sense grew from that."
+          },
+          {
+            "term": "turn a profit",
+            "chinese": "实现盈利；开始赚钱",
+            "ipa": "/ˌtɝn ə ˈprɑfɪt/",
+            "originalMeaning": "To earn more money than you spend, especially for a business that had been losing money. Common in American business writing.",
+            "synonyms": [
+              "make a profit",
+              "be in the black",
+              "break even"
+            ],
+            "antonyms": [
+              "lose money",
+              "run at a loss"
+            ],
+            "examples": [
+              "The streaming service finally turned a profit after years of losses.",
+              "Most new restaurants take two or three years to turn a profit."
+            ],
+            "historicalEvolution": "Uses 'turn' in the commercial sense of producing gain from money in circulation, as in 'turn a dollar'; recorded in American English from the late 1800s."
+          },
+          {
+            "term": "nonprofit",
+            "chinese": "非营利组织",
+            "ipa": "/ˌnɑnˈprɑfɪt/",
+            "originalMeaning": "An organization, such as a charity or school, that uses its income for its mission instead of distributing profits to owners; also used as an adjective.",
+            "synonyms": [
+              "charity",
+              "not-for-profit",
+              "NGO"
+            ],
+            "antonyms": [
+              "for-profit company",
+              "business"
+            ],
+            "examples": [
+              "She left her finance job to work for a nonprofit that builds affordable housing.",
+              "The museum is run by a nonprofit foundation."
+            ],
+            "historicalEvolution": "Formed from 'non-' plus 'profit' in early 20th-century American English; the noun use for such an organization became common after US tax law created a category for them."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɑ fɪt",
-          "fastIpa": "ˈprɑfɪt",
-          "notes": "重音在第一音节，首元音是短促的 /ɑ/，别拉长成『普罗菲特』。"
+          "slowIpa": "/ˈprɑ.fɪt/",
+          "fastIpa": "/ˈprɑfɪt/",
+          "carefulSpeakerGuide": "Two syllables: PRAH-fit. Stress the first. Open 'ah' as in 'father', a real f, then a short 'i' and a light t. It sounds the same as 'prophet'.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased: /ˈprɑfɪt̚/.",
+            "Before a vowel it flaps: 'profit of' /ˈprɑfɪɾ əv/."
+          ],
+          "intonationAndChunking": "Alone: PROF-it↘. In 'make a PROFit' and 'turn a PROFit' the noun carries the main stress.",
+          "keyDifference": "Use an American /ɑ/ (as in 'father'), not /oʊ/ ('pro-fit'), and stress the first syllable."
         },
-        "usageNotes": "海报标音把首元音拉长，标准美式读作 ˈprɑfɪt。⚠️ profit 是扣完成本剩下的，revenue（营收）是总进账，两者别混；反义词 loss（亏损）。"
+        "grammar": {
+          "structure": "Countable and uncountable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "profit",
+              "explanation": "Uncountable in general statements ('There's no profit in it'), countable for amounts ('a profit of $2 million', 'record profits'). Fixed phrases: 'at a profit', 'for profit', 'make/turn a profit'. As a verb it is regular and usually takes 'from': 'Investors profited from the merger.' Adjective: 'profitable'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: the owner of a small bakery stands behind the counter after closing, smiling as she reviews a laptop spreadsheet next to a cash register and a tray of leftover pastries; medium shot, warm interior light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑfɪt/"
       }
     },
     {
       "id": "18",
       "word": "income",
       "chinese": "收入",
-      "ipa": "ˈɪnkʌm",
+      "ipa": "/ˈɪŋkʌm/",
       "image": "vocab/types-of-money/18.webp",
       "analysis": {
-        "sense": "Money that a person or business receives, especially from work.",
-        "definition": "Money received regularly from work, investments, or other sources, before taxes and expenses are taken out.",
-        "examples": [
-          "Their household income is about $120,000.",
-          "You have to report all income on your tax return."
-        ],
-        "forms": [
-          "incomes"
-        ],
-        "wordFamily": [
-          {
-            "word": "income tax",
-            "pos": "noun",
-            "chinese": "所得税"
-          },
-          {
-            "word": "gross income",
-            "pos": "noun",
-            "chinese": "总收入；税前收入"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 in（进来）加 come（来）构成，14 世纪先指『到来』，后来专指『进来的钱』，构词和中文『收入』完全对应。",
-        "mnemonic": "income 就是『进来的钱』：in + come，钱进来叫收入。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'income' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与财经都用；income tax（所得税）、gross income（税前收入）是美国生活高频词。"
-        },
+        "translation": "收入；收益",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国报税季 income 是核心词。",
+          "explanation": "Yes — 'income' is the standard American word for money received from work or investments, in conversation, banking, and government forms.",
           "evidence": [
-            "美国税表上 total income 是固定栏目",
-            "household income 是美国统计报道高频词"
+            "The IRS uses 'income' throughout ('taxable income', 'adjusted gross income').",
+            "Americans describe groups as 'low-income', 'middle-income', and 'high-income'.",
+            "Shared with British English; neutral to formal register."
           ]
         },
+        "terms": [
+          {
+            "term": "income",
+            "chinese": "收入；收益",
+            "ipa": "/ˈɪnˌkʌm/",
+            "originalMeaning": "Money that a person, household, or organization receives regularly from work, investments, a pension, or other sources.",
+            "synonyms": [
+              "earnings",
+              "pay",
+              "revenue",
+              "salary"
+            ],
+            "antonyms": [
+              "expenses",
+              "expenditure"
+            ],
+            "examples": [
+              "Their household income dropped when she went part-time.",
+              "Renting out the garage gives them a little extra income."
+            ],
+            "historicalEvolution": "Formed from 'in' plus 'come'. In the 1300s it meant an arrival or entrance; by the late 1500s it meant what 'comes in' from property or work, especially money."
+          },
+          {
+            "term": "income tax",
+            "chinese": "所得税",
+            "ipa": "/ˈɪnkʌm ˌtæks/",
+            "originalMeaning": "A tax paid on the money a person or business earns, collected in the US by the federal government and most states.",
+            "synonyms": [
+              "federal tax",
+              "tax on earnings"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Texas and Florida have no state income tax.",
+              "About a quarter of my paycheck goes to income tax and Social Security."
+            ],
+            "historicalEvolution": "Britain introduced an income tax in 1799 to fund the Napoleonic Wars; the permanent US federal income tax dates from the Sixteenth Amendment in 1913."
+          },
+          {
+            "term": "disposable income",
+            "chinese": "可支配收入",
+            "ipa": "/dɪˈspoʊzəbəl ˈɪnˌkʌm/",
+            "originalMeaning": "Money left after taxes, and in everyday use after essential bills, that a person can spend or save as they like.",
+            "synonyms": [
+              "spending money",
+              "discretionary income",
+              "take-home pay"
+            ],
+            "antonyms": [
+              "fixed expenses"
+            ],
+            "examples": [
+              "Young professionals with disposable income are the target market for this gym.",
+              "After rent and childcare, we don't have much disposable income."
+            ],
+            "historicalEvolution": "An economics term from the early 20th century, using 'disposable' in the sense of 'available to be disposed of or used'; it passed into everyday American English through news and marketing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪn kʌm",
-          "fastIpa": "ˈɪnkʌm",
-          "notes": "重音在第一音节，第二音节 /kʌm/ 别弱读成 /kəm/ 到听不见。"
+          "slowIpa": "/ˈɪn.ˌkʌm/",
+          "fastIpa": "/ˈɪŋkʌm/",
+          "carefulSpeakerGuide": "Two syllables: IN-kum. Strong stress on the first, a lighter secondary beat on the second. The second vowel is the 'u' of 'cup'.",
+          "fastSpeechFeatures": [
+            "The n assimilates to the following k, giving ng: /ˈɪŋkʌm/.",
+            "The second syllable can weaken toward /kəm/ in compounds like 'income tax'."
+          ],
+          "intonationAndChunking": "Alone: IN-come↘. In the compound 'INcome tax' the first word is stressed; in 'low-INcome families' the noun inside the modifier carries the beat.",
+          "keyDifference": "Stress the first syllable (IN-come); stressing the second makes it sound like an unfamiliar verb, and keep the second vowel as the /ʌ/ of \"cup\", not /oʊ/."
         },
-        "usageNotes": "海报标音把首音节标错，标准美式读作 ˈɪnkʌm。⚠️ income 是总进账，扣完税和开支剩下的不叫 income；gross income 税前、net income 税后到手。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "income",
+              "explanation": "Uncountable in general ('a source of income', 'how much income'); countable when talking about levels or households ('families on low incomes', 'an income of $60,000'). Size adjectives are 'high/low', not 'big/small' in formal use. Prepositions: 'income from investments', 'live on an income'. It is not a verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a freelance graphic designer at a home office desk looks at a laptop showing a bank deposit while holding a mug, nodding in relief; medium shot, soft morning light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪŋkʌm/"
       }
     },
     {
       "id": "19",
       "word": "wage",
       "chinese": "工资",
-      "ipa": "weɪdʒ",
+      "ipa": "/weɪdʒ/",
       "image": "vocab/types-of-money/19.webp",
       "analysis": {
-        "sense": "Money paid to a worker, usually by the hour or by the week.",
-        "definition": "Payment for work, typically calculated by the hour or week and paid regularly, especially for hourly or manual jobs.",
-        "examples": [
-          "He earns a wage of $18 an hour.",
-          "The minimum wage went up this year."
-        ],
-        "forms": [
-          "wages"
-        ],
-        "wordFamily": [
-          {
-            "word": "minimum wage",
-            "pos": "noun",
-            "chinese": "最低工资"
-          },
-          {
-            "word": "hourly wage",
-            "pos": "noun",
-            "chinese": "时薪"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 wage（抵押、保证），中世纪指雇主预付的保证金，后来变成按工时结算的报酬。",
-        "mnemonic": "wage 最早是『保证金』：干多少活、结多少钱，按小时算的工资就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'wage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与职场都用；美国说时薪工作用 wage，年薪制白领多用 salary。"
-        },
+        "translation": "工资；薪水",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；minimum wage（最低工资）是美国政策报道核心词。",
+          "explanation": "Yes — 'wage' is standard American English for pay figured by the hour or week, used mostly in its plural 'wages' and in fixed terms like 'minimum wage'.",
           "evidence": [
-            "美国各州 minimum wage 是新闻高频词",
-            "hourly wage 是美国招聘信息固定说法"
+            "Common American terms: 'minimum wage', 'hourly wage', 'wage gap', 'living wage'.",
+            "In conversation Americans usually say 'pay' or 'how much do you make an hour?' rather than 'wage' alone.",
+            "Contrasts with 'salary' (a fixed yearly amount) in US workplace talk."
           ]
         },
+        "terms": [
+          {
+            "term": "wage",
+            "chinese": "工资；薪水",
+            "ipa": "/weɪdʒ/",
+            "originalMeaning": "Money paid to a worker for work, usually calculated by the hour, day, or week, especially for hourly or manual jobs; often used in the plural.",
+            "synonyms": [
+              "pay",
+              "earnings",
+              "hourly rate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The warehouse raised its starting wage to twenty dollars an hour.",
+              "Wages haven't kept up with the cost of housing."
+            ],
+            "historicalEvolution": "From Old North French 'wage' (pledge, payment), of Germanic origin and related to 'wed' and 'gage'. It entered English in the 1300s meaning a pledge, and by the late 1300s meant payment for work."
+          },
+          {
+            "term": "minimum wage",
+            "chinese": "最低工资",
+            "ipa": "/ˌmɪnəməm ˈweɪdʒ/",
+            "originalMeaning": "The lowest hourly pay that employers are legally allowed to pay workers, set by federal, state, or city law in the US.",
+            "synonyms": [
+              "wage floor",
+              "base pay"
+            ],
+            "antonyms": [
+              "top pay"
+            ],
+            "examples": [
+              "My first job paid minimum wage, and I worked weekends to cover gas.",
+              "The city voted to raise its minimum wage to eighteen dollars."
+            ],
+            "historicalEvolution": "Legal minimum wages began in New Zealand and Australia in the 1890s; the US federal minimum wage was created by the Fair Labor Standards Act of 1938."
+          },
+          {
+            "term": "living wage",
+            "chinese": "基本生活工资",
+            "ipa": "/ˌlɪvɪŋ ˈweɪdʒ/",
+            "originalMeaning": "Pay high enough for a worker to afford basic needs such as housing, food, and health care in the area where they live, usually higher than the legal minimum.",
+            "synonyms": [
+              "fair wage",
+              "decent pay"
+            ],
+            "antonyms": [
+              "poverty wage",
+              "starvation wage"
+            ],
+            "examples": [
+              "Activists argue that the minimum wage isn't a living wage in big cities.",
+              "The company promised to pay every employee a living wage."
+            ],
+            "historicalEvolution": "Appears in late 19th-century British and American labor movements, using 'living' in the sense of 'enough to live on'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "weɪdʒ",
-          "fastIpa": "weɪdʒ",
-          "notes": "单音节，双元音 /eɪ/ 加 /dʒ/ 结尾，别读成『韦格』。"
+          "slowIpa": "/ˈweɪdʒ/",
+          "fastIpa": "/weɪdʒ/",
+          "carefulSpeakerGuide": "One syllable: WAYJ, rhyming with 'page'. Round the lips for w (not v), glide 'ay', and finish with the 'j' sound of 'judge'.",
+          "fastSpeechFeatures": [
+            "The final /dʒ/ is voiced and slightly lengthens the vowel before it.",
+            "In 'wages' the ending is a full syllable: /ˈweɪdʒɪz/."
+          ],
+          "intonationAndChunking": "Alone: WAGE↘. In 'MINimum WAGE' the main beat goes on WAGE; in 'the WAGE gap' the first noun is stressed.",
+          "keyDifference": "Start with rounded-lip /w/, not /v/, and end with /dʒ/, not /ʒ/ or /z/."
         },
-        "usageNotes": "海报标音字形不规范，标准美式读作 weɪdʒ。⚠️ wage 多指按小时/周结的工资（minimum wage 最低工资），salary 指按年谈、按月发的固定薪水，两者别混用。"
+        "grammar": {
+          "structure": "Countable noun (often plural); also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "wage",
+              "explanation": "Singular for a rate ('an hourly wage of $15', 'the minimum wage'), plural 'wages' for the money received ('Wages are paid every Friday'). Adjectives: 'low', 'high', 'decent', 'fair'. As a verb, 'wage' means to carry on a war or campaign ('wage war on'), a separate sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a line cook in an apron stands in a restaurant back hallway reading a printed pay stub, with stainless-steel kitchen equipment behind him; medium shot, fluorescent workplace light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/weɪdʒ/"
       }
     },
     {
       "id": "20",
       "word": "salary",
       "chinese": "薪水",
-      "ipa": "ˈsælɚi",
+      "ipa": "/ˈsælri/",
       "image": "vocab/types-of-money/20.webp",
       "analysis": {
-        "sense": "Fixed pay received regularly for a job, usually stated per year.",
-        "definition": "A fixed amount of money paid regularly by an employer for work, usually quoted as a yearly figure and paid monthly or biweekly.",
-        "examples": [
-          "Her starting salary is ninety thousand dollars.",
-          "The company pays her salary every two weeks."
-        ],
-        "forms": [
-          "salaries"
-        ],
-        "wordFamily": [
-          {
-            "word": "salaried",
-            "pos": "adjective",
-            "chinese": "拿固定薪水的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "celery"
-        ],
-        "history": "源自拉丁语 salarium，民间说法称罗马士兵领钱买盐（sal 是盐），但这多半是传说；可以确定的是它很早就指固定发放的报酬。",
-        "mnemonic": "传说 salary 和盐有关：古代拿钱买盐，今天拿固定薪水。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'salary' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场通用词；starting salary、salary range、annual salary 是美国求职高频搭配。"
-        },
+        "translation": "薪水；年薪",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 offer 里 base salary 是标准术语。",
+          "explanation": "Yes — 'salary' is the standard American word for fixed pay, usually quoted as a yearly figure, for office and professional jobs.",
           "evidence": [
-            "美国招聘信息 salary range 是固定栏目",
-            "base salary 是美国薪酬谈判核心词"
+            "Job listings quote salaries per year: 'Salary: $85,000–$95,000'.",
+            "Americans distinguish 'salaried' employees from 'hourly' workers, who earn wages and overtime.",
+            "'Six-figure salary' is a common American expression for $100,000 or more a year."
           ]
         },
+        "terms": [
+          {
+            "term": "salary",
+            "chinese": "薪水；年薪",
+            "ipa": "/ˈsæləri/",
+            "originalMeaning": "A fixed amount of money that an employer pays regularly for a job, usually stated as a yearly amount and paid monthly or every two weeks.",
+            "synonyms": [
+              "pay",
+              "earnings",
+              "compensation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She negotiated a higher salary before accepting the offer.",
+              "Teachers' salaries vary a lot from state to state."
+            ],
+            "historicalEvolution": "From Anglo-French 'salarie', from Latin 'salarium', a payment to Roman soldiers that is often linked to 'sal' (salt); the popular story that soldiers were paid in salt is not confirmed. It entered English in the 1300s."
+          },
+          {
+            "term": "starting salary",
+            "chinese": "起薪",
+            "ipa": "/ˌstɑrɾɪŋ ˈsæləri/",
+            "originalMeaning": "The salary paid to someone when they first begin a job, before any raises.",
+            "synonyms": [
+              "entry-level pay",
+              "base salary"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The starting salary for nurses here is higher than in the next county.",
+              "Engineering graduates often get the highest starting salaries."
+            ],
+            "historicalEvolution": "A 20th-century compound, common in American career and college reporting."
+          },
+          {
+            "term": "six-figure salary",
+            "chinese": "六位数年薪",
+            "ipa": "/ˌsɪksˈfɪɡjɚ ˈsæləri/",
+            "originalMeaning": "A yearly salary of at least $100,000; used to suggest a well-paid professional job. Informal but very common in American English.",
+            "synonyms": [
+              "high salary",
+              "big paycheck"
+            ],
+            "antonyms": [
+              "entry-level pay",
+              "minimum wage"
+            ],
+            "examples": [
+              "He left a six-figure salary in finance to teach high school.",
+              "Some coding bootcamps promise a six-figure salary that few graduates actually get."
+            ],
+            "historicalEvolution": "Refers to the six digits in an amount from 100,000 to 999,999; recorded in American business writing from the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsæ lɚ i",
-          "fastIpa": "ˈsælɚi",
-          "notes": "重音在第一音节，三音节 ˈsæ-lɚ-i，第二音节弱读儿化，别读成『萨拉里』三个重音。"
+          "slowIpa": "/ˈsæ.lə.ri/",
+          "fastIpa": "/ˈsælri/",
+          "carefulSpeakerGuide": "Three syllables: SAL-uh-ree. Stress the first. Use the wide 'a' of 'cat', a weak schwa, and an American r before the final 'ee'.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: /ˈsælri/.",
+            "The l before the schwa is light, but it darkens if the schwa drops: /ˈsæɫri/."
+          ],
+          "intonationAndChunking": "Alone: SAL-a-ry↘. In 'STARTing SALary' both words are stressed, the main beat on SALary; in 'a six-FIGure SALary' the strongest beat is on SALary.",
+          "keyDifference": "Keep l and r distinct: 'salary' has l then r, and confusing them makes it sound like 'celery' /ˈsɛləri/ or 'sarary'. Also keep the /æ/ of 'cat' in the first syllable."
         },
-        "usageNotes": "海报标音首元音标错，标准美式读作 ˈsælɚi。⚠️ salary 按年/月固定发放，wage 按小时算；问年薪说 What's your salary? 在美国属私人话题，慎问。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "salary",
+              "explanation": "Plural 'salaries'. Typical patterns: 'a salary of $70,000', 'an annual salary', 'earn/make a salary', 'on a salary'. Adjectives: 'high/low', 'starting', 'base', 'annual'. Related adjective 'salaried' (paid a salary rather than by the hour). Use 'salary' for professional jobs and 'wage' for hourly pay."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a glass-walled office, a hiring manager slides a printed job offer across the table to a smiling young professional in a blazer; medium shot, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsælri/"
       }
     }
   ]

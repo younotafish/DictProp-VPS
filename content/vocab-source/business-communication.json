@@ -13,1028 +13,1884 @@
       "id": "01",
       "word": "terms",
       "chinese": "条款",
-      "ipa": "tɝmz",
+      "ipa": "/tɝmz/",
       "image": "vocab/business-communication/01.webp",
       "analysis": {
-        "sense": "The conditions stated in an agreement or contract.",
-        "definition": "The specific conditions and rules that both sides agree to in a contract, deal, or payment arrangement.",
-        "examples": [
-          "Please read the terms before you sign.",
-          "We agreed on payment terms of thirty days."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "term",
-            "pos": "noun",
-            "chinese": "术语；期限"
-          },
-          {
-            "word": "terms and conditions",
-            "pos": "noun",
-            "chinese": "条款与条件"
-          }
-        ],
-        "synonyms": [
-          "conditions"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "term 源自拉丁语 terminus『界限、终点』：划定的界限就是期限与条件；terms 复数专指合同里一条条划定的条款。",
-        "mnemonic": "terms 是合同里划好的界线：一条一条，就是条款。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Terms' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "合同与法律语境常用词；terms and conditions 是固定说法。"
-        },
+        "translation": "条款；条件",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'terms' (always plural in this sense) is the standard American word for the conditions of a contract, sale, or payment, used the same way in British English.",
           "evidence": [
-            "terms and conditions 是美国网站与合同的标准标题",
-            "payment terms 是美国发票与采购的固定说法"
+            "Fixed American business and legal phrases use it: 'terms and conditions', 'payment terms', 'terms of service', 'terms of the deal'.",
+            "Invoices in the US routinely print payment terms such as 'Net 30'.",
+            "In this sense the word is plural-only; 'a term' alone means one clause or a period of time."
           ]
         },
+        "terms": [
+          {
+            "term": "terms",
+            "chinese": "条款；条件",
+            "ipa": "/tɝmz/",
+            "originalMeaning": "The conditions that the parties to an agreement accept, especially about price, payment, and obligations. Always plural in this sense; neutral business and legal register.",
+            "synonyms": [
+              "conditions",
+              "provisions",
+              "stipulations"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We agreed on the price, but the payment terms still need some work.",
+              "Before you click 'Accept', at least skim the terms."
+            ],
+            "historicalEvolution": "From Old French 'terme' (limit, set time), from Latin 'terminus' (boundary). 'Term' first meant a limit or fixed period; from the 1500s the plural came to mean the limiting conditions laid down in an agreement."
+          },
+          {
+            "term": "terms and conditions",
+            "chinese": "条款与条件",
+            "ipa": "/ˈtɝmz ən kənˈdɪʃənz/",
+            "originalMeaning": "The full set of rules and obligations that govern a sale, service, or contract, often in fine print; a fixed legal and commercial phrase.",
+            "synonyms": [
+              "terms of service",
+              "fine print",
+              "terms of use"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The free trial converts to a paid plan automatically; it's buried in the terms and conditions.",
+              "Our lawyer flagged two clauses in the supplier's terms and conditions."
+            ],
+            "historicalEvolution": "A legal doublet, pairing two near-synonyms as English legal style has done since Law French; it became the standard label for consumer fine print in the twentieth century and is now familiar from websites and apps."
+          },
+          {
+            "term": "come to terms",
+            "chinese": "达成协议；（与现实）妥协接受",
+            "ipa": "/ˈkʌm tə ˈtɝmz/",
+            "originalMeaning": "In business, to reach an agreement after negotiating; more often in everyday speech, 'come to terms with something' means to accept a difficult reality.",
+            "synonyms": [
+              "reach an agreement",
+              "strike a deal",
+              "settle"
+            ],
+            "antonyms": [
+              "break off talks",
+              "reach an impasse"
+            ],
+            "examples": [
+              "The two companies finally came to terms on a three-year licensing deal.",
+              "It took him months to come to terms with losing the account."
+            ],
+            "historicalEvolution": "Built on 'terms' as the conditions of an agreement, it first meant agreeing on conditions, as rival parties or armies did. The figurative 'come to terms with' a painful fact developed later and is now the more common use."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tɝmz",
-          "fastIpa": "tɝmz",
-          "notes": "单音节；元音 /ɝ/ 卷舌，词尾 /mz/ 连读清晰。"
+          "slowIpa": "/tɝmz/",
+          "fastIpa": "/tɝmz/",
+          "carefulSpeakerGuide": "One syllable: TERMZ. Aspirated t, then the r-colored vowel of 'her', closed lips for m, and a voiced z at the end.",
+          "fastSpeechFeatures": [
+            "In 'payment terms' the final t of 'payment' is often unreleased before t: /ˈpeɪmən(t) tɝmz/.",
+            "In 'terms and conditions', 'and' shrinks to /ən/ and links: /ˈtɝmz‿ən kənˈdɪʃənz/."
+          ],
+          "intonationAndChunking": "In 'PAYment terms' the main stress falls on PAY; in 'TERMS and conDItions' the stresses fall on TERMS and DI, with 'and' unstressed.",
+          "keyDifference": "Keep the r-colored vowel /ɝ/ (not 'tam' or 'teem') and end with a buzzing /z/, not /s/ or a dropped ending."
         },
-        "usageNotes": "海报标音 [/ts:rmz/] 把元音写没了，本卡按美式重标 tɝmz。⚠️ 条款义用复数 terms；单数 term 多指『术语』或『期限』。"
+        "grammar": {
+          "structure": "Plural noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "terms",
+              "explanation": "In the contract sense it is used only in the plural and takes a plural verb: 'The terms are generous.' Common patterns: 'on terms', 'under the terms of', 'agree to the terms', 'negotiate the terms'. The singular 'term' means a word, a period of time, or a single clause."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two business people at a conference table, one pointing with a pen at a clause in a printed contract while the other leans in to read it closely; close-medium shot, soft daylight from office windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tɝmz/"
       }
     },
     {
       "id": "02",
       "word": "negotiation",
       "chinese": "谈判",
-      "ipa": "nɪˌɡoʊʃiˈeɪʃən",
+      "ipa": "/nəˌɡoʊʃiˈeɪʃn̩/",
       "image": "vocab/business-communication/02.webp",
       "analysis": {
-        "sense": "Discussion between two sides aimed at reaching an agreement.",
-        "definition": "A formal discussion between two or more parties who are trying to reach an agreement on price, terms, salary, or other conditions.",
-        "examples": [
-          "Salary negotiation is normal after a job offer.",
-          "The negotiations lasted three weeks."
-        ],
-        "forms": [
-          "negotiations"
-        ],
-        "wordFamily": [
-          {
-            "word": "negotiate",
-            "pos": "verb",
-            "chinese": "谈判；协商"
-          },
-          {
-            "word": "negotiator",
-            "pos": "noun",
-            "chinese": "谈判者"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 negotiari（做生意、处理事务），由 neg-（不）+ otium（闲暇）构成，本义是『不得闲地忙事务』，后来专指谈判协商。",
-        "mnemonic": "neg（不）+ oti（闲）：没空闲、坐下来谈条件，就是 negotiation 谈判。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Negotiation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "商务和外交用语；salary negotiation、under negotiation 是美国职场高频说法。"
-        },
+        "translation": "谈判；协商",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'negotiation' is the standard word in American English for a formal discussion aimed at agreement, though in casual speech Americans often use the verb 'negotiate' or the plural 'negotiations' / 'talks'.",
           "evidence": [
-            "salary negotiation 是美国求职语境的固定说法",
-            "contract negotiation 是美国劳资新闻的高频词"
+            "US news usually uses the plural for ongoing formal processes: 'contract negotiations', 'trade negotiations'.",
+            "Common American workplace phrases: 'salary negotiation', 'open to negotiation', 'negotiation skills'.",
+            "Headline style often shortens it to 'talks'."
           ]
         },
+        "terms": [
+          {
+            "term": "negotiation",
+            "chinese": "谈判；协商",
+            "ipa": "/nɪˌɡoʊʃiˈeɪʃən/",
+            "originalMeaning": "Formal discussion between people or groups who want different things, aimed at reaching an agreement both can accept. Countable for a particular process, uncountable for the activity.",
+            "synonyms": [
+              "talks",
+              "bargaining",
+              "discussions"
+            ],
+            "antonyms": [
+              "ultimatum",
+              "impasse"
+            ],
+            "examples": [
+              "After a long negotiation, the landlord agreed to cut the rent by ten percent.",
+              "Most job offers leave some room for negotiation."
+            ],
+            "historicalEvolution": "From Latin 'negotiatio' (business, trade), from 'negotium' (business), literally 'not leisure' ('nec' + 'otium'). It entered English around 1400 meaning trading; the sense of discussion to reach an agreement became dominant from the 1500s."
+          },
+          {
+            "term": "up for negotiation",
+            "chinese": "可以商量的；可谈判的",
+            "ipa": "/ˌʌp fɚ nɪˌɡoʊʃiˈeɪʃən/",
+            "originalMeaning": "Still open to discussion and change rather than fixed; common in workplace and everyday American speech, often in the negative 'not up for negotiation'.",
+            "synonyms": [
+              "negotiable",
+              "open to discussion",
+              "on the table"
+            ],
+            "antonyms": [
+              "non-negotiable",
+              "set in stone",
+              "off the table"
+            ],
+            "examples": [
+              "The start date is up for negotiation, but the salary isn't.",
+              "Bedtime is not up for negotiation on school nights."
+            ],
+            "historicalEvolution": "Follows the pattern 'up for' + noun (up for sale, up for debate), meaning available for a process; the phrase became common in twentieth-century American English."
+          },
+          {
+            "term": "salary negotiation",
+            "chinese": "薪资谈判",
+            "ipa": "/ˈsæləri nɪˌɡoʊʃiˈeɪʃən/",
+            "originalMeaning": "The discussion between a job candidate or employee and an employer about pay and benefits, usually after a job offer.",
+            "synonyms": [
+              "pay negotiation",
+              "compensation discussion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She practiced her salary negotiation with a friend before the call with HR.",
+              "Many new grads skip salary negotiation and accept the first number."
+            ],
+            "historicalEvolution": "A modern noun compound; it became a standard career-advice topic in American English in the late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "nɪ ˌɡoʊ ʃi ˈeɪ ʃən",
-          "fastIpa": "nɪˌɡoʊʃiˈeɪʃən",
-          "notes": "五个音节，主重音在第四音节 /eɪ/；第二音节次重音，词尾弱读 /ʃən/。"
+          "slowIpa": "/nɪ.ˌɡoʊ.ʃi.ˈeɪ.ʃən/",
+          "fastIpa": "/nəˌɡoʊʃiˈeɪʃn̩/",
+          "carefulSpeakerGuide": "Five syllables: nih-GO-shee-AY-shun. Main stress on AY, secondary on GO. The first 'ti' is 'shee' and the second 'tion' is 'shun'; American speakers do not say 'see' in the middle.",
+          "fastSpeechFeatures": [
+            "The first vowel weakens to schwa: /nə-/.",
+            "The final '-tion' becomes a syllabic n: /ʃn̩/."
+          ],
+          "intonationAndChunking": "In 'salary negotiAtion' and 'up for negotiAtion' the main stress lands on AY; the earlier words carry lighter stress.",
+          "keyDifference": "Stress the fourth syllable AY, not the first, and say 'shee-AY', not 'see-AY'."
         },
-        "usageNotes": "海报标音 [/nı,gooʃi'eɪʃn/] 字形多处失真（ı、oo、词尾弱音节），本卡按美式重标 nɪˌɡoʊʃiˈeɪʃən。negotiations 复数常指一轮轮正式谈判。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "negotiation",
+              "explanation": "Uncountable for the activity ('open to negotiation'); countable for a specific process, often plural ('The negotiations lasted months'). Prepositions: 'negotiation with someone', 'negotiation over/on something', 'in negotiation'. Family: negotiate (verb), negotiator, negotiable, non-negotiable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two small teams of business people facing each other across a long boardroom table, one leader sliding a document across while the other considers it with folded hands; wide shot from the end of the table, neutral daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nəˌɡoʊʃiˈeɪʃn̩/"
       }
     },
     {
       "id": "03",
       "word": "proposal",
       "chinese": "提案",
-      "ipa": "prəˈpoʊzəl",
+      "ipa": "/prəˈpoʊzl̩/",
       "image": "vocab/business-communication/03.webp",
       "analysis": {
-        "sense": "A formal plan or suggestion put forward for others to consider.",
-        "definition": "A formal suggestion or plan presented to a group for discussion and approval, often in writing, such as a business or research proposal.",
-        "examples": [
-          "We submitted a proposal for the new project.",
-          "The board approved her proposal."
-        ],
-        "forms": [
-          "proposals"
-        ],
-        "wordFamily": [
-          {
-            "word": "propose",
-            "pos": "verb",
-            "chinese": "提议；求婚"
-          },
-          {
-            "word": "proposition",
-            "pos": "noun",
-            "chinese": "提议；主张"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 propose，来自拉丁语 proponere（摆到前面），pro- 向前 + ponere 放；把方案『摆到台面上』，就是提案。",
-        "mnemonic": "pro（向前）+ pose（放）：把方案摆到前面，就是 proposal 提案。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Proposal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场正式程度中等；submit a proposal、proposal deadline 是固定搭配。"
-        },
+        "translation": "提案；建议书；方案",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'proposal' is the normal American word for a formal plan or suggestion submitted for approval, in business, government, and research alike.",
           "evidence": [
-            "business proposal 是美国商务写作的固定说法",
-            "marriage proposal（求婚）是美国日常词"
+            "Standard US business vocabulary: 'submit a proposal', 'project proposal', 'request for proposals (RFP)'.",
+            "Used in American academia for 'grant proposal' and 'research proposal'.",
+            "In everyday American speech it also means a marriage proposal; context makes the sense clear."
           ]
         },
+        "terms": [
+          {
+            "term": "proposal",
+            "chinese": "提案；建议书",
+            "ipa": "/prəˈpoʊzəl/",
+            "originalMeaning": "A formal plan or suggestion, often written, that is put forward for others to consider and approve or reject.",
+            "synonyms": [
+              "plan",
+              "pitch",
+              "recommendation",
+              "offer"
+            ],
+            "antonyms": [
+              "rejection",
+              "counterproposal"
+            ],
+            "examples": [
+              "Our team has until Friday to send the client a revised proposal.",
+              "The city council voted down the proposal to add parking meters downtown."
+            ],
+            "historicalEvolution": "Formed in the 1600s from the verb 'propose' plus '-al'; 'propose' comes from Old French 'proposer', from Latin 'proponere' (to put forth). It replaced the older noun 'proposition' in many uses."
+          },
+          {
+            "term": "put forward a proposal",
+            "chinese": "提出提案",
+            "ipa": "/ˌpʊt ˈfɔrwɚd ə prəˈpoʊzəl/",
+            "originalMeaning": "To formally present a plan or suggestion for others to discuss and decide on; slightly formal, used in meetings and reports.",
+            "synonyms": [
+              "submit a proposal",
+              "pitch an idea",
+              "table a proposal"
+            ],
+            "antonyms": [
+              "withdraw a proposal",
+              "reject a proposal"
+            ],
+            "examples": [
+              "Marketing put forward a proposal to cut the print budget in half.",
+              "Anyone can put forward a proposal at the next town hall."
+            ],
+            "historicalEvolution": "Uses the phrasal verb 'put forward' (to offer for consideration), recorded since the 1500s, with 'proposal' as its usual object in modern business and civic English."
+          },
+          {
+            "term": "request for proposals",
+            "chinese": "征求建议书；招标邀请",
+            "ipa": "/rɪˈkwɛst fɚ prəˈpoʊzəlz/",
+            "originalMeaning": "A document in which a company or government agency describes a project and invites vendors to submit bids; usually shortened to RFP in American business.",
+            "synonyms": [
+              "RFP",
+              "call for proposals",
+              "tender"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The school district issued a request for proposals for a new bus contractor.",
+              "We're responding to three RFPs this month, so the sales team is swamped."
+            ],
+            "historicalEvolution": "A twentieth-century American procurement term; government and corporate purchasing departments standardized it, and the initialism RFP became everyday office vocabulary."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prə ˈpoʊ zəl",
-          "fastIpa": "prəˈpoʊzəl",
-          "notes": "三个音节，重音在第二音节 /poʊ/；首音节弱读 /prə/，词尾 /zəl/ 弱读。"
+          "slowIpa": "/prə.ˈpoʊ.zəl/",
+          "fastIpa": "/prəˈpoʊzl̩/",
+          "carefulSpeakerGuide": "Three syllables: pruh-POH-zul. Main stress on POH with the 'oh' glide; the first syllable is a weak schwa, and the s is a voiced z.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic dark l: /zl̩/.",
+            "The first syllable shrinks to /prə/ with almost no vowel."
+          ],
+          "intonationAndChunking": "In 'a new proPOsal' or 'subMIT a proPOsal' the stress stays on PO; in 'reQUEST for proPOsals' both REQUEST and PO are stressed.",
+          "keyDifference": "Use a voiced /z/ (not 'pro-POH-sal') and a weak first syllable, not a full 'pro'."
         },
-        "usageNotes": "海报标音 [/pre'poʊzl/] 把弱读元音写成 e，本卡按美式重标 prəˈpoʊzəl。⚠️ proposal 还指『求婚』，商务语境才是提案。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "proposal",
+              "explanation": "Plural 'proposals'. Patterns: 'a proposal for something', 'a proposal to do something', 'a proposal that + clause' (often with base-form verb: 'a proposal that the fee be waived'). Verbs: submit, draft, approve, reject. Family: propose (verb), proposition."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young professional standing beside a large monitor showing simple charts, presenting a plan to three colleagues seated at a meeting table who listen attentively; medium-wide shot, bright modern office with natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prəˈpoʊzl̩/"
       }
     },
     {
       "id": "04",
       "word": "contract",
       "chinese": "合同",
-      "ipa": "ˈkɑnˌtrækt",
+      "ipa": "/ˈkɑntrækt/",
       "image": "vocab/business-communication/04.webp",
       "analysis": {
-        "sense": "A formal written agreement that is legally binding.",
-        "definition": "A formal agreement between two or more parties, usually written and signed, that creates legal obligations for each side.",
-        "examples": [
-          "Read the contract carefully before you sign it.",
-          "Her contract runs through next June."
-        ],
-        "forms": [
-          "contracts"
-        ],
-        "wordFamily": [
-          {
-            "word": "contractor",
-            "pos": "noun",
-            "chinese": "承包商；合同工"
-          },
-          {
-            "word": "contractual",
-            "pos": "adjective",
-            "chinese": "合同的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "contrast"
-        ],
-        "history": "源自拉丁语 contrahere（拉到一起、订约），con- 一起 + trahere 拉；把双方『拉到一起』绑定的，就是合同。",
-        "mnemonic": "con（一起）+ tract（拉）：把双方拉到一起绑住，就是 contract 合同。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Contract' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "法律和职场正式用语；sign a contract、contract terms、under contract 都是固定搭配。"
-        },
+        "translation": "合同；契约",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'contract' is the standard American word for a legally binding agreement, used in law, business, sports, and employment.",
           "evidence": [
-            "sign a contract 是美国日常固定搭配",
-            "contract law 是美国法学院的标准课程名"
+            "Everyday American phrases: 'sign a contract', 'under contract', 'breach of contract', 'contract worker'.",
+            "US sports news constantly reports players' 'contract extensions' and 'contract years'.",
+            "Shared with British English; the noun is stressed on the first syllable, the verb usually on the second."
           ]
         },
+        "terms": [
+          {
+            "term": "contract",
+            "chinese": "合同；契约",
+            "ipa": "/ˈkɑnˌtrækt/",
+            "originalMeaning": "A formal agreement, usually written and signed, between two or more parties that creates obligations enforceable by law.",
+            "synonyms": [
+              "agreement",
+              "deal",
+              "pact"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Read the whole contract before you sign anything.",
+              "The quarterback just signed a four-year contract with the team."
+            ],
+            "historicalEvolution": "From Old French 'contract', from Latin 'contractus' (an agreement), past participle of 'contrahere' (to draw together). It entered English in the 1300s with its legal sense, which has stayed central."
+          },
+          {
+            "term": "breach of contract",
+            "chinese": "违约",
+            "ipa": "/ˈbritʃ əv ˈkɑnˌtrækt/",
+            "originalMeaning": "The failure of one party to do what a contract requires, giving the other party grounds to sue; a fixed legal term.",
+            "synonyms": [
+              "violation of contract",
+              "default"
+            ],
+            "antonyms": [
+              "performance",
+              "compliance"
+            ],
+            "examples": [
+              "The builder was sued for breach of contract after missing every deadline.",
+              "Leaving before the notice period ends could count as a breach of contract."
+            ],
+            "historicalEvolution": "'Breach' (a breaking) comes from Old English 'bryce'; the legal phrase has been standard in English common law for centuries and is used unchanged in American courts."
+          },
+          {
+            "term": "under contract",
+            "chinese": "受合同约束；已签约",
+            "ipa": "/ˌʌndɚ ˈkɑnˌtrækt/",
+            "originalMeaning": "Bound by a signed contract; in American real estate, 'under contract' means a buyer and seller have signed and the sale is pending.",
+            "synonyms": [
+              "signed",
+              "contracted",
+              "pending"
+            ],
+            "antonyms": [
+              "free agent",
+              "available"
+            ],
+            "examples": [
+              "The house we liked is already under contract.",
+              "She's under contract with the studio for two more films."
+            ],
+            "historicalEvolution": "A prepositional phrase that settled into a fixed expression in the twentieth century; the real-estate use is especially American."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑn ˌtrækt",
-          "fastIpa": "ˈkɑnˌtrækt",
-          "notes": "两个音节，主重音在第一音节，第二音节次重音；元音 /ɑ/ 开口大。"
+          "slowIpa": "/ˈkɑn.ˌtrækt/",
+          "fastIpa": "/ˈkɑntrækt/",
+          "carefulSpeakerGuide": "Two syllables: KAHN-trakt. As a noun, the main stress is on KAHN, with the open American 'ah'; the second syllable has the 'a' of 'cat' and ends in two consonants, k and t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: /ˈkɑntræk(t)/.",
+            "Before a consonant ('contract work') the k and t blend and the t may drop: /ˈkɑntræk wɝk/."
+          ],
+          "intonationAndChunking": "Noun 'CONtract' stresses the first syllable; the verb 'conTRACT' (to shrink, to catch a disease) stresses the second. In 'breach of CONtract' the phrase-final stress falls on CON.",
+          "keyDifference": "Stress the noun on the first syllable and finish the /kt/ cluster instead of adding a vowel ('contract-uh')."
         },
-        "usageNotes": "海报标音 [/'ka:ntreækt/] 元音字形失真，本卡按美式重标 ˈkɑnˌtrækt。contract 比 agreement 更正式、具法律约束力；动词 contract（收缩）重音在后。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "contract",
+              "explanation": "Plural 'contracts'. Patterns: 'a contract with someone', 'a contract for something', 'a contract to do something'. Verbs: sign, draw up, renew, terminate, break. As a verb (stress on the second syllable) it means to shrink or to catch an illness; 'contract out' means to outsource. Family: contractor, contractual."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a hand signing the last page of a multi-page document on a wooden desk, while another person's hand rests nearby waiting to countersign; shallow depth of field, warm office lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑntrækt/"
       }
     },
     {
       "id": "05",
       "word": "budget",
       "chinese": "预算",
-      "ipa": "ˈbʌdʒɪt",
+      "ipa": "/ˈbʌdʒət/",
       "image": "vocab/business-communication/05.webp",
       "analysis": {
-        "sense": "A plan for how much money will be spent, or the amount available to spend.",
-        "definition": "A financial plan that sets how much money can be spent on something over a period, or the total amount of money available for a purpose.",
-        "examples": [
-          "We need to stay within budget this quarter.",
-          "The project budget is fifty thousand dollars."
-        ],
-        "forms": [
-          "budgets"
-        ],
-        "wordFamily": [
-          {
-            "word": "budgetary",
-            "pos": "adjective",
-            "chinese": "预算的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 bougette（小皮包），据传英国财政大臣向议会提交财政计划时把文件装在皮包里打开，budget 于是成了『预算』。",
-        "mnemonic": "财政大臣打开小皮包公布花钱计划，就是 budget 预算。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Budget' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和家庭财务通用词；within budget、over budget、budget cut 都是高频搭配。"
-        },
+        "translation": "预算",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'budget' is the everyday American word for a spending plan or the money available, used at home, at work, and in government.",
           "evidence": [
-            "on a budget 是美国日常固定说法",
-            "federal budget 是美国新闻的高频词"
+            "Common American phrases: 'on a budget', 'over budget', 'under budget', 'budget cuts'.",
+            "Also used as an adjective in American retail and travel for cheap options: 'budget airline', 'budget hotel'.",
+            "US news covers 'the federal budget' and 'budget deficits' constantly."
           ]
         },
+        "terms": [
+          {
+            "term": "budget",
+            "chinese": "预算",
+            "ipa": "/ˈbʌdʒɪt/",
+            "originalMeaning": "A plan for how much money will be spent on what over a period, or the total amount of money available for a purpose.",
+            "synonyms": [
+              "spending plan",
+              "allocation",
+              "funds"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our marketing budget for next year got cut by twenty percent.",
+              "We're trying to keep the wedding under a $15,000 budget."
+            ],
+            "historicalEvolution": "From Old French 'bougette', a small leather bag or wallet. In eighteenth-century Britain, the Chancellor was said to 'open the budget' when presenting the yearly financial plan, so the word for the bag came to mean the plan itself."
+          },
+          {
+            "term": "on a budget",
+            "chinese": "预算有限；精打细算",
+            "ipa": "/ˌɑn ə ˈbʌdʒɪt/",
+            "originalMeaning": "Spending carefully because only a limited amount of money is available; very common in everyday American speech.",
+            "synonyms": [
+              "on a shoestring",
+              "frugally",
+              "cheaply"
+            ],
+            "antonyms": [
+              "money is no object",
+              "splurging"
+            ],
+            "examples": [
+              "We traveled through Europe on a budget, mostly in hostels.",
+              "Here are ten easy dinners for families on a budget."
+            ],
+            "historicalEvolution": "A twentieth-century phrase built on the household-planning sense of 'budget'; it is now a staple of American lifestyle and travel writing."
+          },
+          {
+            "term": "over budget",
+            "chinese": "超出预算",
+            "ipa": "/ˌoʊvɚ ˈbʌdʒɪt/",
+            "originalMeaning": "Costing more than the amount planned; standard in project management and news, paired with 'under budget' and 'on budget'.",
+            "synonyms": [
+              "over cost",
+              "in the red"
+            ],
+            "antonyms": [
+              "under budget",
+              "on budget"
+            ],
+            "examples": [
+              "The new stadium came in two years late and $300 million over budget.",
+              "If we add another vendor, we'll go over budget."
+            ],
+            "historicalEvolution": "A twentieth-century collocation from project and government accounting, used without an article."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌ dʒɪt",
-          "fastIpa": "ˈbʌdʒɪt",
-          "notes": "两个音节，重音在第一音节；中间 /dʒ/，词尾弱读 /dʒɪt/。"
+          "slowIpa": "/ˈbʌ.dʒɪt/",
+          "fastIpa": "/ˈbʌdʒət/",
+          "carefulSpeakerGuide": "Two syllables: BUH-jit. Stress on BUH with the short 'u' of 'cup'; 'dg' is the sound j; the ending is a short weak 'it'.",
+          "fastSpeechFeatures": [
+            "The second vowel weakens toward schwa: /ˈbʌdʒət/.",
+            "In 'budget cuts' the final t is unreleased before k: /ˈbʌdʒə(t) kʌts/."
+          ],
+          "intonationAndChunking": "In 'on a BUDget' and 'over BUDget' the main stress falls on BUD; in 'BUDget cuts' the stress is on BUD with 'cuts' secondary.",
+          "keyDifference": "Say /dʒ/ like the j in 'jump', not 'budge-et' with a full 'e', and don't add a vowel after the final t."
         },
-        "usageNotes": "海报标音 [/'bʌdʒɪt/] 基本正确，本卡按美式规范为 ˈbʌdʒɪt。under budget 是『低于预算』，over budget 是『超支』，成对记。"
+        "grammar": {
+          "structure": "Countable noun (also verb and adjective)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "budget",
+              "explanation": "Plural 'budgets'. Patterns: 'a budget for something', 'a budget of $5,000', 'on/over/under budget' (no article). Also a regular verb ('budget for something', budgeted, budgeting; the t is not doubled) and an attributive adjective meaning cheap ('budget hotel'). Family: budgetary."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple sitting at a kitchen table with a laptop, a calculator, and a stack of bills, the woman pointing at a figure while the man takes notes; medium shot, warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌdʒət/"
       }
     },
     {
       "id": "06",
       "word": "invoice",
       "chinese": "账单；发票",
-      "ipa": "ˈɪnvɔɪs",
+      "ipa": "/ˈɪnvɔɪs/",
       "image": "vocab/business-communication/06.webp",
       "analysis": {
-        "sense": "A bill sent to a customer listing goods or services and the amount owed.",
-        "definition": "A document a seller sends to a buyer requesting payment, listing what was delivered, quantities, prices, and the total due.",
-        "examples": [
-          "Please send the invoice to our accounting team.",
-          "The invoice is due within thirty days."
-        ],
-        "forms": [
-          "invoices",
-          "invoiced",
-          "invoicing"
-        ],
-        "wordFamily": [
-          {
-            "word": "invoice",
-            "pos": "verb",
-            "chinese": "开账单；开票"
-          }
-        ],
-        "synonyms": [
-          "bill"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 envois『寄出的东西』，来自 envoyer『寄送』：随货寄出的清单，后来专指请款的发票。",
-        "mnemonic": "invoice 本义是『寄出的清单』：寄给客户请款的，就是账单。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Invoice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "商务财务核心词；日常小额消费美国人说 receipt（收据），不说 invoice。"
-        },
+        "translation": "发票；账单",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'invoice' is the standard American business word for a bill a seller sends asking for payment; to consumers, Americans more often say 'bill'.",
           "evidence": [
-            "invoice number 是美国财务系统的固定字段",
-            "net 30 invoice terms 是美国 B2B 付款的常见说法"
+            "Standard in US business and freelancing: 'send an invoice', 'unpaid invoice', 'invoice number'.",
+            "Consumers usually speak of a 'bill' (phone bill, medical bill) rather than an invoice.",
+            "An American invoice is not a government-issued tax receipt (as a Chinese fapiao is); it is simply a request for payment."
           ]
         },
+        "terms": [
+          {
+            "term": "invoice",
+            "chinese": "发票；账单",
+            "ipa": "/ˈɪnˌvɔɪs/",
+            "originalMeaning": "A document a seller sends to a buyer listing the goods or services provided, their prices, and the total amount due.",
+            "synonyms": [
+              "bill",
+              "statement",
+              "billing statement"
+            ],
+            "antonyms": [
+              "receipt",
+              "payment"
+            ],
+            "examples": [
+              "I'll send you an invoice once the website goes live.",
+              "Accounting won't pay the invoice without a purchase order number."
+            ],
+            "historicalEvolution": "From the plural of earlier English 'invoy', from French 'envoi' (a sending), from 'envoyer' (to send). In the 1500s it meant a list of goods shipped; the sense of a bill requesting payment followed."
+          },
+          {
+            "term": "send an invoice",
+            "chinese": "开具发票；发送账单",
+            "ipa": "/ˌsɛnd ən ˈɪnˌvɔɪs/",
+            "originalMeaning": "To issue a bill to a client requesting payment; the verb 'invoice' (invoice the client) means the same.",
+            "synonyms": [
+              "bill",
+              "invoice",
+              "issue an invoice"
+            ],
+            "antonyms": [
+              "pay an invoice"
+            ],
+            "examples": [
+              "Freelancers should send an invoice the day a project wraps up.",
+              "Can you send an invoice to our accounts payable email instead?"
+            ],
+            "historicalEvolution": "A routine modern collocation; the verb use 'to invoice someone' has been recorded since the 1600s."
+          },
+          {
+            "term": "past-due invoice",
+            "chinese": "逾期账单",
+            "ipa": "/ˌpæstˈdu ˈɪnˌvɔɪs/",
+            "originalMeaning": "An invoice that has not been paid by its due date; 'past due' is the usual American term, also 'overdue'.",
+            "synonyms": [
+              "overdue invoice",
+              "unpaid invoice",
+              "outstanding invoice"
+            ],
+            "antonyms": [
+              "paid invoice"
+            ],
+            "examples": [
+              "We have three past-due invoices from the same client.",
+              "The vendor called about a past-due invoice from March."
+            ],
+            "historicalEvolution": "'Past due' (unpaid after the due date) is a mainly American banking and billing phrase from the 1800s, now standard on US bills and reminders."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪn vɔɪs",
-          "fastIpa": "ˈɪnvɔɪs",
-          "notes": "两个音节，重音在第一音节；双元音 /ɔɪ/ 滑开，词尾 /s/ 清晰。"
+          "slowIpa": "/ˈɪn.ˌvɔɪs/",
+          "fastIpa": "/ˈɪnvɔɪs/",
+          "carefulSpeakerGuide": "Two syllables: IN-voyss. Main stress on IN; the second syllable has the 'oy' of 'boy' and ends with a voiceless s.",
+          "fastSpeechFeatures": [
+            "The n may assimilate toward m before v: /ˈɪɱvɔɪs/.",
+            "In 'send an invoice' the words link: /sɛnd‿ən‿ˈɪnvɔɪs/."
+          ],
+          "intonationAndChunking": "In 'send an INvoice' and 'unpaid INvoice' the main stress falls on IN.",
+          "keyDifference": "Use a real /v/ with teeth on the lower lip, not /w/, and stress the first syllable."
         },
-        "usageNotes": "海报标音 [/'ınvɔrs/] 把 /ɔɪ/ 写成 ɔr，本卡按美式重标 ˈɪnvɔɪs。⚠️ invoice 是请款单，receipt 是付款后的收据，别混。"
+        "grammar": {
+          "structure": "Countable noun (also verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "invoice",
+              "explanation": "Plural 'invoices'. Patterns: 'an invoice for $2,000', 'an invoice for the work', 'pay/issue/send an invoice'. Also a regular transitive verb: 'invoice the client', 'invoice someone for something' (invoiced, invoicing)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a freelance designer at a home office desk reviewing a printed itemized bill beside her laptop, pen in hand, a mug of coffee nearby; over-the-shoulder medium shot, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪnvɔɪs/"
       }
     },
     {
       "id": "07",
       "word": "agenda",
       "chinese": "议程",
-      "ipa": "əˈdʒɛndə",
+      "ipa": "/əˈdʒɛndə/",
       "image": "vocab/business-communication/07.webp",
       "analysis": {
-        "sense": "A list of topics to be discussed at a meeting.",
-        "definition": "A plan or list of items to be dealt with at a meeting, in order; also a person's underlying goals or motives.",
-        "examples": [
-          "The first item on the agenda is the budget.",
-          "Please send the agenda before the meeting."
-        ],
-        "forms": [
-          "agendas"
-        ],
-        "wordFamily": [
-          {
-            "word": "agenda item",
-            "pos": "noun",
-            "chinese": "议程项目"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "agent"
-        ],
-        "history": "源自拉丁语 agenda『要做的事』，是 agere『做』的将来被动分词（gerundive，意为『应做的』）形式：会议上应做的事列成单子，就是议程。",
-        "mnemonic": "agenda 本义是『要做的事清单』：开会照着清单走，就是议程。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Agenda' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "会议常用词；hidden agenda 指不可告人的目的。"
-        },
+        "translation": "议程",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'agenda' is the standard American word for the list of items to be discussed at a meeting; it also means a person's or group's underlying goals.",
           "evidence": [
-            "meeting agenda 是美国职场邮件的固定说法",
-            "hidden agenda 是美国日常评论的高频词"
+            "Everyday American office phrases: 'Is there an agenda?', 'next item on the agenda', 'send out the agenda'.",
+            "In American politics and conversation, 'have an agenda' or 'a hidden agenda' means secret motives.",
+            "Treated as a singular countable noun (plural 'agendas'), despite its Latin plural origin."
           ]
         },
+        "terms": [
+          {
+            "term": "agenda",
+            "chinese": "议程",
+            "ipa": "/əˈdʒɛndə/",
+            "originalMeaning": "A list of topics to be discussed or matters to be dealt with at a meeting, usually in order.",
+            "synonyms": [
+              "schedule",
+              "program",
+              "docket",
+              "rundown"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Please send me the agenda before tomorrow's call.",
+              "Budget planning is the first thing on the agenda."
+            ],
+            "historicalEvolution": "From Latin 'agenda' (things to be done), plural of 'agendum', from 'agere' (to do). English borrowed it in the 1600s for religious duties; the meeting-list sense dates from the late 1800s, and it is now treated as singular."
+          },
+          {
+            "term": "on the agenda",
+            "chinese": "列入议程；在计划中",
+            "ipa": "/ˌɑn ði əˈdʒɛndə/",
+            "originalMeaning": "Scheduled for discussion at a meeting; more loosely, planned or considered important.",
+            "synonyms": [
+              "scheduled",
+              "up for discussion",
+              "on the docket"
+            ],
+            "antonyms": [
+              "off the agenda",
+              "off the table"
+            ],
+            "examples": [
+              "Is the hiring freeze on the agenda for Monday's meeting?",
+              "Buying a house isn't on the agenda until we pay off our loans."
+            ],
+            "historicalEvolution": "Literal at first, referring to the written list; the looser sense of anything planned or prioritized spread in the twentieth century."
+          },
+          {
+            "term": "hidden agenda",
+            "chinese": "不可告人的目的；隐藏的意图",
+            "ipa": "/ˌhɪdən əˈdʒɛndə/",
+            "originalMeaning": "A secret goal or motive behind someone's apparently open actions; mildly accusatory.",
+            "synonyms": [
+              "ulterior motive",
+              "ax to grind",
+              "secret plan"
+            ],
+            "antonyms": [
+              "open intentions",
+              "transparency"
+            ],
+            "examples": [
+              "I don't think she has a hidden agenda; she just wants the project to succeed.",
+              "Voters suspected the bill had a hidden agenda."
+            ],
+            "historicalEvolution": "Recorded from the mid-twentieth century, extending the meeting sense: the agenda that is not on the printed list."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈdʒɛn də",
-          "fastIpa": "əˈdʒɛndə",
-          "notes": "三个音节，重音在第二音节 /dʒɛn/；首尾音节都弱读 /ə/。"
+          "slowIpa": "/ə.ˈdʒɛn.də/",
+          "fastIpa": "/əˈdʒɛndə/",
+          "carefulSpeakerGuide": "Three syllables: uh-JEN-duh. Main stress on JEN; both outer vowels are weak schwas, and the g is the j sound.",
+          "fastSpeechFeatures": [
+            "In 'the agenda', 'the' becomes /ði/ before the vowel and links: /ði‿əˈdʒɛndə/.",
+            "The final vowel stays a short schwa with no added r."
+          ],
+          "intonationAndChunking": "In 'on the aGENda' and 'a hidden aGENda' the stress falls on GEN.",
+          "keyDifference": "Keep the first syllable a quick 'uh', not a full 'ah', and say 'JEN', not 'gen' with a hard g."
         },
-        "usageNotes": "海报标音 [/e'dʒenda/] 把弱读元音写成 e、a，本卡按美式重标 əˈdʒɛndə。agenda 与 agent 拼写接近，意思完全不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "agenda",
+              "explanation": "Singular in modern use with plural 'agendas': 'The agenda is long.' Patterns: 'on the agenda', 'top of the agenda', 'set the agenda' (decide what matters), 'have an agenda' (have motives). The Latin singular 'agendum' is rare and formal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a team leader at the head of a meeting table holding a printed one-page list and ticking off an item with a pen while colleagues with laptops look toward her; medium-wide shot, bright neutral office lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈdʒɛndə/"
       }
     },
     {
       "id": "08",
       "word": "agreement",
       "chinese": "协议",
-      "ipa": "əˈɡrimənt",
+      "ipa": "/əˈɡrimənt/",
       "image": "vocab/business-communication/08.webp",
       "analysis": {
-        "sense": "An arrangement or understanding between two or more parties.",
-        "definition": "A formal or informal understanding between parties about what each will do, sometimes written and signed, such as a rental or confidentiality agreement.",
-        "examples": [
-          "Both sides signed the agreement.",
-          "We reached an agreement on the salary."
-        ],
-        "forms": [
-          "agreements"
-        ],
-        "wordFamily": [
-          {
-            "word": "agree",
-            "pos": "verb",
-            "chinese": "同意"
-          },
-          {
-            "word": "agreeable",
-            "pos": "adjective",
-            "chinese": "令人愉快的；可接受的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自 agree（同意，来自拉丁语 ad- 向 + gratus 令人愉快的，经法语进入英语）+ -ment 名词后缀；双方都『乐意接受』的安排，就是协议。",
-        "mnemonic": "agree（同意）+ -ment：双方同意下来的安排，就是 agreement 协议。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Agreement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和法律通用词；sign an agreement、reach an agreement、NDA 保密协议是固定说法。"
-        },
+        "translation": "协议；协定",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'agreement' is the standard American word for an arrangement between parties, from a formal signed document to an informal understanding.",
           "evidence": [
-            "reach an agreement 是美国新闻的固定搭配",
-            "user agreement 是美国软件产品的标准文件"
+            "Common US document names: 'lease agreement', 'nondisclosure agreement (NDA)', 'purchase agreement'.",
+            "In conversation, Americans often say 'deal' for informal arrangements: 'We have a deal.'",
+            "Also means the state of agreeing: 'We're in agreement.'"
           ]
         },
+        "terms": [
+          {
+            "term": "agreement",
+            "chinese": "协议；协定",
+            "ipa": "/əˈɡrimənt/",
+            "originalMeaning": "An arrangement between two or more parties about what each will do, either written and signed or informally understood.",
+            "synonyms": [
+              "deal",
+              "contract",
+              "arrangement",
+              "understanding"
+            ],
+            "antonyms": [
+              "disagreement",
+              "dispute"
+            ],
+            "examples": [
+              "Both sides signed the agreement on Thursday.",
+              "We have an agreement that whoever cooks doesn't do the dishes."
+            ],
+            "historicalEvolution": "From Old French 'agreement', from 'agreer' (to please, to agree), built on 'à gré' (to one's liking), from Latin 'gratum' (pleasing). In English since the 1400s, first for harmony of opinion, then for a settled arrangement."
+          },
+          {
+            "term": "reach an agreement",
+            "chinese": "达成协议",
+            "ipa": "/ˌritʃ ən əˈɡrimənt/",
+            "originalMeaning": "To arrive at an arrangement both sides accept after discussion; standard in news and business.",
+            "synonyms": [
+              "strike a deal",
+              "come to terms",
+              "settle"
+            ],
+            "antonyms": [
+              "reach an impasse",
+              "break off talks"
+            ],
+            "examples": [
+              "The union and the hospital reached an agreement just before the strike deadline.",
+              "If we can't reach an agreement by Friday, the offer expires."
+            ],
+            "historicalEvolution": "'Reach' with an abstract goal (reach a decision, reach a verdict) is long established; this collocation is now one of the most frequent uses of 'agreement' in news English."
+          },
+          {
+            "term": "nondisclosure agreement",
+            "chinese": "保密协议",
+            "ipa": "/ˌnɑndɪsˈkloʊʒɚ əˈɡrimənt/",
+            "originalMeaning": "A legal contract in which a person or company promises not to reveal confidential information; almost always called an NDA in American offices.",
+            "synonyms": [
+              "NDA",
+              "confidentiality agreement"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Every contractor has to sign a nondisclosure agreement before seeing the product.",
+              "She couldn't talk about the settlement because of an NDA."
+            ],
+            "historicalEvolution": "A late-twentieth-century American legal term that spread with the technology industry; the initialism NDA is now common in everyday speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈɡri mənt",
-          "fastIpa": "əˈɡrimənt",
-          "notes": "三个音节，重音在第二音节 /ɡri/；首尾弱读，词尾 /mənt/ 轻读。"
+          "slowIpa": "/ə.ˈɡri.mənt/",
+          "fastIpa": "/əˈɡrimənt/",
+          "carefulSpeakerGuide": "Three syllables: uh-GREE-ment. Main stress on GREE with a long 'ee'; the first and last syllables are weak.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottal: /əˈɡrimən(t)/.",
+            "In 'reach an agreement' the words link: /ritʃ‿ən‿əˈɡrimənt/."
+          ],
+          "intonationAndChunking": "In 'reach an aGREEment' and 'lease aGREEment' the stress falls on GREE; in 'LEASE agreement' as a compound, LEASE carries the main stress.",
+          "keyDifference": "Pronounce the /ɡr/ cluster cleanly with an American r, and don't drop the final /nt/."
         },
-        "usageNotes": "海报标音 [/ə'gri:ment/] 词尾弱音节未弱读、长音符号多余，本卡按美式重标 əˈɡrimənt。agreement 范围比 contract 大：口头约定也算 agreement。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "agreement",
+              "explanation": "Countable for a specific arrangement ('a trade agreement', plural 'agreements'); uncountable for the state of agreeing ('in agreement', 'nod in agreement'). Patterns: 'an agreement with someone', 'an agreement on/about something', 'an agreement to do something', 'an agreement that + clause'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two business owners standing in a bright warehouse office shaking hands over a desk with a signed document and two pens on it; medium shot, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈɡrimənt/"
       }
     },
     {
       "id": "09",
       "word": "collaboration",
       "chinese": "合作",
-      "ipa": "kəˌlæbəˈreɪʃən",
+      "ipa": "/kəˌlæbəˈreɪʃn̩/",
       "image": "vocab/business-communication/09.webp",
       "analysis": {
-        "sense": "Working together with others to create or achieve something.",
-        "definition": "The act of working jointly with other people or organizations on a project, product, or piece of work.",
-        "examples": [
-          "The app was built in collaboration with local schools.",
-          "Good collaboration needs clear roles."
-        ],
-        "forms": [
-          "collaborations"
-        ],
-        "wordFamily": [
-          {
-            "word": "collaborate",
-            "pos": "verb",
-            "chinese": "合作；协作"
-          },
-          {
-            "word": "collaborator",
-            "pos": "noun",
-            "chinese": "合作者"
-          }
-        ],
-        "synonyms": [
-          "cooperation",
-          "teamwork"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 collaborare『一起劳动』，com-（共同）加 laborare（劳动）：一起干活，就是合作。",
-        "mnemonic": "co-（共同）+ labor（劳动）= 一起干活，合作。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Collaboration' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场与学术常用词；品牌联名也叫 collaboration。"
-        },
+        "translation": "合作；协作",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'collaboration' is the standard American word for working together on a shared project, common in business, tech, the arts, and academia.",
           "evidence": [
-            "in collaboration with 是美国正式文件的固定搭配",
-            "brand collaboration 是美国营销行业的标准说法"
+            "American workplaces use it constantly: 'collaboration tools', 'cross-team collaboration'.",
+            "In music and fashion, a joint release is 'a collaboration', often shortened to 'collab' in casual and online American English.",
+            "More specific than 'cooperation', which can mean simply not resisting."
           ]
         },
+        "terms": [
+          {
+            "term": "collaboration",
+            "chinese": "合作；协作",
+            "ipa": "/kəˌlæbəˈreɪʃən/",
+            "originalMeaning": "The act of working jointly with others to produce or achieve something; also a product made this way. In wartime contexts, it can mean helping an occupying enemy.",
+            "synonyms": [
+              "teamwork",
+              "partnership",
+              "cooperation",
+              "joint effort"
+            ],
+            "antonyms": [
+              "competition",
+              "working alone"
+            ],
+            "examples": [
+              "The app was a collaboration between our design team and an outside agency.",
+              "Remote work has made collaboration across time zones much easier."
+            ],
+            "historicalEvolution": "From French 'collaboration', from Late Latin 'collaborare' (to work together), from 'com-' (with) + 'laborare' (to work). Recorded in English from the 1800s; after World War II it also carried the negative sense of working with an enemy occupier."
+          },
+          {
+            "term": "in collaboration with",
+            "chinese": "与……合作",
+            "ipa": "/ɪn kəˌlæbəˈreɪʃən wɪð/",
+            "originalMeaning": "Working jointly with a named person or organization; a formal phrase common in credits, press releases, and reports.",
+            "synonyms": [
+              "together with",
+              "in partnership with",
+              "jointly with"
+            ],
+            "antonyms": [
+              "independently of"
+            ],
+            "examples": [
+              "The study was done in collaboration with Stanford researchers.",
+              "The sneaker was designed in collaboration with a Tokyo street artist."
+            ],
+            "historicalEvolution": "A formal prepositional phrase that became standard in academic and corporate credits during the twentieth century."
+          },
+          {
+            "term": "collab",
+            "chinese": "联名合作",
+            "ipa": "/ˈkoʊˌlæb/",
+            "originalMeaning": "Informal clipping of 'collaboration', used especially for joint music tracks, brand partnerships, and content creators working together.",
+            "synonyms": [
+              "team-up",
+              "joint project",
+              "partnership"
+            ],
+            "antonyms": [
+              "solo project"
+            ],
+            "examples": [
+              "That rapper just dropped a collab with a country singer.",
+              "The coffee chain's collab with a cereal brand sold out in a day."
+            ],
+            "historicalEvolution": "A clipped form recorded from the late twentieth century; it spread widely with social media and is now common in casual American English, though not in formal writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kə ˌlæb ə ˈreɪ ʃən",
-          "fastIpa": "kəˌlæbəˈreɪʃən",
-          "notes": "五个音节，主重音在第四音节 /reɪ/；第二音节次重音，首尾弱读。"
+          "slowIpa": "/kə.ˌlæ.bə.ˈreɪ.ʃən/",
+          "fastIpa": "/kəˌlæbəˈreɪʃn̩/",
+          "carefulSpeakerGuide": "Five syllables: kuh-LAB-uh-RAY-shun. Main stress on RAY, secondary on LAB with the 'a' of 'cat'; the first and third syllables are weak schwas.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic n: /ʃn̩/.",
+            "The third syllable is a very short schwa, so it sounds like 'kuh-LAB-uh-RAY-shn'."
+          ],
+          "intonationAndChunking": "In 'in collaboRAtion with' the main stress falls on RA, and 'with' stays unstressed.",
+          "keyDifference": "Put the main stress on RAY (the fourth syllable) and keep l and r distinct: l at the start of LAB, r at the start of RAY."
         },
-        "usageNotes": "海报标音 [/ke,læbe'reɪʃn/] 把弱读元音写成 e，本卡按美式重标 kəˌlæbəˈreɪʃən。collaboration 强调共同创作产出，cooperation 强调配合。"
+        "grammar": {
+          "structure": "Noun (uncountable and countable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "collaboration",
+              "explanation": "Uncountable for the activity ('collaboration is key'); countable for a specific joint project or product ('a collaboration between two brands', plural 'collaborations'). Patterns: 'collaboration with someone', 'collaboration between A and B', 'collaboration on something'. Family: collaborate (verb), collaborative, collaborator."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: four colleagues gathered around a whiteboard covered in sticky notes, one placing a note while the others point and discuss; medium-wide shot in a bright open-plan office with natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəˌlæbəˈreɪʃn̩/"
       }
     },
     {
       "id": "10",
       "word": "strategy",
       "chinese": "战略",
-      "ipa": "ˈstrætədʒi",
+      "ipa": "/ˈstræɾədʒi/",
       "image": "vocab/business-communication/10.webp",
       "analysis": {
-        "sense": "A long-term plan designed to achieve a major goal.",
-        "definition": "A carefully designed plan of action for achieving a long-term aim, in business, marketing, or competition.",
-        "examples": [
-          "Our strategy is to focus on small businesses first.",
-          "They changed their pricing strategy this year."
-        ],
-        "forms": [
-          "strategies"
-        ],
-        "wordFamily": [
-          {
-            "word": "strategic",
-            "pos": "adjective",
-            "chinese": "战略的；策略性的"
-          },
-          {
-            "word": "strategist",
-            "pos": "noun",
-            "chinese": "战略家；策略师"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自希腊语 strategia『将军的指挥术』，来自 strategos『将军』：最初是带兵打仗的谋略，后来泛指一切长远规划。",
-        "mnemonic": "strategy 本义是将军的指挥术：商场如战场，战略就是长远打法。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Strategy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "商务与日常都高频；marketing strategy、pricing strategy 是固定搭配。"
-        },
+        "translation": "战略；策略",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'strategy' is the standard American word for a long-term plan to reach a goal, used in business, politics, the military, and sports.",
           "evidence": [
-            "marketing strategy 是美国商学院与职场的常用词",
-            "exit strategy 是美国创业语境的固定说法"
+            "Common US business phrases: 'marketing strategy', 'growth strategy', 'exit strategy', 'go-to-market strategy'.",
+            "Americans distinguish 'strategy' (the overall plan) from 'tactics' (specific steps).",
+            "Heavily used, sometimes as corporate jargon, in American management writing."
           ]
         },
+        "terms": [
+          {
+            "term": "strategy",
+            "chinese": "战略；策略",
+            "ipa": "/ˈstrætədʒi/",
+            "originalMeaning": "A carefully planned approach for achieving a long-term goal, especially in business, politics, or competition; also the skill of making such plans.",
+            "synonyms": [
+              "plan",
+              "game plan",
+              "approach",
+              "roadmap"
+            ],
+            "antonyms": [
+              "improvisation"
+            ],
+            "examples": [
+              "Our strategy is to win small businesses first, then go after bigger clients.",
+              "Her strategy for paying off debt was to tackle the smallest balance first."
+            ],
+            "historicalEvolution": "From Greek 'strategia' (generalship), from 'strategos' (general), via French 'stratégie'. It entered English in the early 1800s as a military term; business use spread in the twentieth century."
+          },
+          {
+            "term": "exit strategy",
+            "chinese": "退出策略",
+            "ipa": "/ˈɛɡzɪt ˌstrætədʒi/",
+            "originalMeaning": "A plan for leaving a situation, business, or investment in the least damaging or most profitable way; also used jokingly for leaving a party or relationship.",
+            "synonyms": [
+              "way out",
+              "escape plan",
+              "endgame"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Investors asked the founders what their exit strategy was.",
+              "I always have an exit strategy when I go to my in-laws' parties."
+            ],
+            "historicalEvolution": "Originally American military language in the late twentieth century, it moved quickly into venture capital and everyday speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstræt ə dʒi",
-          "fastIpa": "ˈstrætədʒi",
-          "notes": "三个音节，重音在第一音节；中间弱读 /tə/，词尾 /dʒi/。"
+          "slowIpa": "/ˈstræ.tə.dʒi/",
+          "fastIpa": "/ˈstræɾədʒi/",
+          "carefulSpeakerGuide": "Three syllables: STRAT-uh-jee. Main stress on STRAT with the 'a' of 'cat'; the middle vowel is a schwa, and the g is the j sound.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: /ˈstræɾədʒi/, sounding like 'strad-uh-jee'.",
+            "The 'str' cluster has no vowel inserted between the consonants."
+          ],
+          "intonationAndChunking": "In 'marketing STRATegy' the compound stress falls on MARketing; in 'a new STRATegy' the stress falls on STRAT.",
+          "keyDifference": "Say 'str' as one cluster (not 'si-tra') and use the flap t: STRAD-uh-jee."
         },
-        "usageNotes": "海报标音 [/'strætədʒi/] 基本正确，本卡按美式规范为 ˈstrætədʒi。strategy 是长远方向，tactics 是具体打法，两者常对照出现。plan 泛指计划，strategy 强调长远方向。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "strategy",
+              "explanation": "Countable for a particular plan ('a strategy', plural 'strategies', y to ies); uncountable for the general skill ('a course in strategy'). Patterns: 'a strategy for doing something', 'a strategy to do something'. Family: strategic (adjective), strategically, strategize (verb), strategist."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: three executives in a glass-walled conference room studying a large wall map of regions with pins and arrows drawn on transparent overlays, one gesturing at a target area; medium shot, cool late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈstræɾədʒi/"
       }
     },
     {
       "id": "11",
       "word": "client",
       "chinese": "客户",
-      "ipa": "ˈklaɪənt",
+      "ipa": "/ˈklaɪənt/",
       "image": "vocab/business-communication/11.webp",
       "analysis": {
-        "sense": "A person or company that pays for professional services.",
-        "definition": "A person or organization that buys professional services, such as legal, consulting, or design work, from a person or firm.",
-        "examples": [
-          "Our biggest client renewed the contract.",
-          "She meets clients at their offices."
-        ],
-        "forms": [
-          "clients"
-        ],
-        "wordFamily": [
-          {
-            "word": "clientele",
-            "pos": "noun",
-            "chinese": "客户群"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 cliens（受庇护者、依附者），古罗马平民依附贵族寻求庇护，后来发展为『接受专业服务的人』。",
-        "mnemonic": "古代受贵族庇护的人，今天就是接受专业服务的 client 客户。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Client' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "专业服务行业用语；client meeting、client base 是固定搭配，零售业更常用 customer。"
-        },
+        "translation": "客户；委托人",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'client' is the standard American word for someone who pays for professional services; for shops and restaurants, Americans say 'customer'.",
           "evidence": [
-            "client meeting 是美国职场的固定说法",
-            "law firm 的客户在美国通常叫 client，很少叫 customer"
+            "Lawyers, consultants, agencies, accountants, and therapists have 'clients'; stores and airlines have 'customers'.",
+            "Common phrases: 'client meeting', 'client-facing role', 'new client'.",
+            "Calling a store shopper a 'client' sounds odd or upscale to American ears."
           ]
         },
+        "terms": [
+          {
+            "term": "client",
+            "chinese": "客户；委托人",
+            "ipa": "/ˈklaɪənt/",
+            "originalMeaning": "A person or organization that pays a professional or firm for services such as legal, financial, design, or consulting work.",
+            "synonyms": [
+              "customer",
+              "account",
+              "patron"
+            ],
+            "antonyms": [
+              "provider",
+              "vendor"
+            ],
+            "examples": [
+              "I have a client meeting at ten, so let's talk after lunch.",
+              "Her law firm lost its biggest client last year."
+            ],
+            "historicalEvolution": "From Latin 'cliens', a plebeian who depended on a patron in ancient Rome, via Anglo-French. In English since the 1300s; the sense of a person using a lawyer came first and spread to other professions."
+          },
+          {
+            "term": "client-facing",
+            "chinese": "直接面对客户的",
+            "ipa": "/ˈklaɪəntˌfeɪsɪŋ/",
+            "originalMeaning": "Describing a job or task that involves dealing directly with clients; American corporate jargon used in job postings.",
+            "synonyms": [
+              "customer-facing",
+              "front-line"
+            ],
+            "antonyms": [
+              "back-office",
+              "internal"
+            ],
+            "examples": [
+              "This is a client-facing role, so strong communication skills are a must.",
+              "He moved from engineering into a more client-facing position."
+            ],
+            "historicalEvolution": "A late-twentieth-century compound on the pattern of 'outward-facing', now standard in American hiring and consulting language."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈklaɪ ənt",
-          "fastIpa": "ˈklaɪənt",
-          "notes": "两个音节，重音在第一音节；双元音 /aɪ/ 滑开，词尾弱读 /ənt/。"
+          "slowIpa": "/ˈklaɪ.ənt/",
+          "fastIpa": "/ˈklaɪənt/",
+          "carefulSpeakerGuide": "Two syllables: KLY-ent. Main stress on KLY with the 'eye' sound, then a weak 'ent'.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased: /ˈklaɪən(t)/.",
+            "In 'client meeting' the t may disappear between n and m: /ˈklaɪən ˈmiɾɪŋ/."
+          ],
+          "intonationAndChunking": "In 'CLIENT meeting' as a compound, CLIENT carries the main stress; in 'a new CLIENT' the stress falls on CLIENT.",
+          "keyDifference": "Say two syllables, not one ('klynt'), and keep a clear light l after k."
         },
-        "usageNotes": "海报标音 [/'klarənt/] 把 /aɪə/ 写成 ar，本卡按美式重标 ˈklaɪənt。client 多指专业服务的长期客户，customer 多指零售买家。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "client",
+              "explanation": "Plural 'clients'. Patterns: 'a client of the firm', 'work with/for a client', 'take on / land / lose a client'. The collective term is 'clientele' (uncountable, a bit formal). Not used for ordinary shoppers, who are 'customers'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an architect seated across a table from a middle-aged couple, turning a tablet toward them to show house plans while they lean forward with interest; medium shot, warm natural light in a modern studio office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈklaɪənt/"
       }
     },
     {
       "id": "12",
       "word": "supplier",
       "chinese": "供应商",
-      "ipa": "səˈplaɪɚ",
+      "ipa": "/səˈplaɪɚ/",
       "image": "vocab/business-communication/12.webp",
       "analysis": {
-        "sense": "A company or person that provides goods or services to another business.",
-        "definition": "A business that sells and delivers products, parts, or services that another company needs, often under a long-term contract.",
-        "examples": [
-          "We switched to a cheaper supplier for packaging.",
-          "The factory depends on three main suppliers."
-        ],
-        "forms": [
-          "suppliers"
-        ],
-        "wordFamily": [
-          {
-            "word": "supply",
-            "pos": "verb",
-            "chinese": "供应；提供"
-          },
-          {
-            "word": "supply",
-            "pos": "noun",
-            "chinese": "供应量；存货"
-          },
-          {
-            "word": "supply chain",
-            "pos": "noun",
-            "chinese": "供应链"
-          }
-        ],
-        "synonyms": [
-          "vendor"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 supply（供应）加 -er（做事的人）构成；supply 源自拉丁语 supplere『补满、补足』——把对方缺的东西填满的人，就是 supplier。",
-        "mnemonic": "supply（供应）+ -er = 供应的人或公司，供应商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Supplier' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "采购、供应链语境的常用词；日常口语也通用。"
-        },
+        "translation": "供应商；供货商",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'supplier' is standard American English for a company that provides goods or materials to another business; Americans also say 'vendor', especially for services and software.",
           "evidence": [
-            "supply chain（供应链）是美国商务新闻的高频词",
-            "美国公司采购部门固定说法 approved supplier（合格供应商）"
+            "Manufacturing and retail news use it: 'auto parts supplier', 'switch suppliers'.",
+            "In American offices, 'vendor' is often preferred for service and software providers.",
+            "Shared with British English, which also uses it widely."
           ]
         },
+        "terms": [
+          {
+            "term": "supplier",
+            "chinese": "供应商",
+            "ipa": "/səˈplaɪɚ/",
+            "originalMeaning": "A company or person that provides goods, materials, or services to another business, often under an ongoing arrangement.",
+            "synonyms": [
+              "vendor",
+              "provider",
+              "distributor",
+              "wholesaler"
+            ],
+            "antonyms": [
+              "buyer",
+              "customer"
+            ],
+            "examples": [
+              "We're switching suppliers because our current one keeps missing deadlines.",
+              "The bakery buys its flour from a local supplier."
+            ],
+            "historicalEvolution": "From the verb 'supply' plus '-er'. 'Supply' comes from Old French 'soupleer', from Latin 'supplere' (to fill up, make complete). 'Supplier' has been recorded since the 1500s."
+          },
+          {
+            "term": "parts supplier",
+            "chinese": "零部件供应商",
+            "ipa": "/ˈpɑrts səˌplaɪɚ/",
+            "originalMeaning": "A company that makes or sells components to manufacturers, especially in the auto and electronics industries.",
+            "synonyms": [
+              "component maker",
+              "parts maker"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A fire at one parts supplier shut down three car plants.",
+              "Apple relies on parts suppliers in a dozen countries."
+            ],
+            "historicalEvolution": "A twentieth-century industrial compound, common in American business news about supply chains."
+          },
+          {
+            "term": "vendor",
+            "chinese": "供应商；卖方",
+            "ipa": "/ˈvɛndɚ/",
+            "originalMeaning": "A company that sells goods or services to a business; in American offices it is the everyday word for outside providers, especially of software and services.",
+            "synonyms": [
+              "supplier",
+              "provider",
+              "seller"
+            ],
+            "antonyms": [
+              "buyer",
+              "purchaser"
+            ],
+            "examples": [
+              "IT is evaluating three vendors for the new payroll system.",
+              "Every vendor has to fill out a tax form before we can pay them."
+            ],
+            "historicalEvolution": "From Anglo-French 'vendour', from Latin 'vendere' (to sell). It first meant a seller in property law; American corporate use widened it to any outside provider."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sə ˈplaɪ ɚ",
-          "fastIpa": "səˈplaɪɚ",
-          "notes": "三个音节，重音在第二音节 /plaɪ/；首音节弱读 /sə/，词尾儿化 /ɚ/。"
+          "slowIpa": "/sə.ˈplaɪ.ɚ/",
+          "fastIpa": "/səˈplaɪɚ/",
+          "carefulSpeakerGuide": "Three syllables: suh-PLY-er. Main stress on PLY with the 'eye' sound; the first syllable is a weak schwa and the ending is an r-colored 'er'.",
+          "fastSpeechFeatures": [
+            "The two final syllables can blend into one: /səˈplaɪɚ/ sounds close to 'suh-PLIRE'.",
+            "The first vowel reduces almost to nothing: /s(ə)ˈplaɪɚ/."
+          ],
+          "intonationAndChunking": "In 'a local supPLIer' the stress falls on PLI; in the compound 'PARTS supplier', PARTS takes the main stress.",
+          "keyDifference": "End with an American r-colored /ɚ/, not 'suppli-ah', and keep the first syllable weak."
         },
-        "usageNotes": "海报标音 [/se'plaıer/] 把弱读元音写成 e、双元音字形失真，本卡按美式重标 səˈplaɪɚ。supplier 偏长期供货关系；vendor 更泛指卖方，provider 多指服务提供方。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "supplier",
+              "explanation": "Plural 'suppliers'. Patterns: 'a supplier of something', 'a supplier to a company', 'switch/find/vet suppliers'. Family: supply (verb and noun, plural 'supplies'), supply chain. The y changes to i before -er."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a warehouse manager with a clipboard inspecting pallets of boxed goods being unloaded from a delivery truck, while the driver points to the shipment; medium-wide shot at a loading dock, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈplaɪɚ/"
       }
     },
     {
       "id": "13",
       "word": "partnership",
       "chinese": "合伙关系",
-      "ipa": "ˈpɑrtnɚˌʃɪp",
+      "ipa": "/ˈpɑrʔnɚʃɪp/",
       "image": "vocab/business-communication/13.webp",
       "analysis": {
-        "sense": "A business relationship in which two or more people or companies own and run a business together.",
-        "definition": "A legal business structure or working relationship in which partners share ownership, profits, and responsibility.",
-        "examples": [
-          "They formed a partnership to open the bakery.",
-          "The two firms announced a strategic partnership."
-        ],
-        "forms": [
-          "partnerships"
-        ],
-        "wordFamily": [
-          {
-            "word": "partner",
-            "pos": "noun",
-            "chinese": "合伙人；伙伴"
-          },
-          {
-            "word": "partner",
-            "pos": "verb",
-            "chinese": "与……合作"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 partner（合伙人）加 -ship（状态）构成；partner 源自古法语 parçonier『分份的人』——一起分担一份事业，就是合伙关系。",
-        "mnemonic": "partner 是『分份的人』：一起分担事业与利润，就是合伙关系。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Partnership' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "商业与法律语境常用词；strategic partnership 是公司合作的固定说法。"
-        },
+        "translation": "合伙关系；合作关系",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'partnership' is the standard American word both for a business owned by partners and for a cooperative relationship between companies or organizations.",
           "evidence": [
-            "strategic partnership 是美国公司新闻稿的固定说法",
-            "limited partnership（有限合伙）是美国常见的企业形式"
+            "US law recognizes 'general partnership' and 'limited liability partnership (LLP)' as business structures.",
+            "American press releases constantly announce 'a strategic partnership' between companies.",
+            "Also used for personal relationships: 'Marriage is a partnership.'"
           ]
         },
+        "terms": [
+          {
+            "term": "partnership",
+            "chinese": "合伙关系；合作关系",
+            "ipa": "/ˈpɑrtnɚˌʃɪp/",
+            "originalMeaning": "A relationship in which two or more people or organizations work together and share responsibilities and benefits; legally, a business owned jointly by partners who share its profits and liabilities.",
+            "synonyms": [
+              "alliance",
+              "collaboration",
+              "joint venture",
+              "association"
+            ],
+            "antonyms": [
+              "rivalry",
+              "competition"
+            ],
+            "examples": [
+              "The two startups announced a partnership to share delivery networks.",
+              "After ten years at the firm, she was finally offered a partnership."
+            ],
+            "historicalEvolution": "From 'partner' plus '-ship'. 'Partner' is an altered form of Middle English 'parcener' (joint heir), influenced by 'part'. 'Partnership' has meant a business association since the 1500s."
+          },
+          {
+            "term": "strategic partnership",
+            "chinese": "战略合作伙伴关系",
+            "ipa": "/strəˈtidʒɪk ˈpɑrtnɚˌʃɪp/",
+            "originalMeaning": "A long-term cooperative arrangement between companies or countries to pursue shared goals without merging; common in corporate announcements.",
+            "synonyms": [
+              "strategic alliance",
+              "joint venture",
+              "tie-up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The automaker formed a strategic partnership with a battery maker.",
+              "The two universities signed a strategic partnership on climate research."
+            ],
+            "historicalEvolution": "A late-twentieth-century business and diplomatic phrase; it became standard press-release wording in the 1990s."
+          },
+          {
+            "term": "in partnership with",
+            "chinese": "与……合作",
+            "ipa": "/ɪn ˈpɑrtnɚˌʃɪp wɪð/",
+            "originalMeaning": "Working together with a named organization or person, usually on a specific project.",
+            "synonyms": [
+              "together with",
+              "in collaboration with",
+              "jointly with"
+            ],
+            "antonyms": [
+              "independently"
+            ],
+            "examples": [
+              "The festival is run in partnership with the city's arts council.",
+              "We built the clinic in partnership with a local nonprofit."
+            ],
+            "historicalEvolution": "A long-standing prepositional phrase now common in sponsorship credits and nonprofit announcements."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɑrt nɚ ˌʃɪp",
-          "fastIpa": "ˈpɑrtnɚˌʃɪp",
-          "notes": "三个音节，主重音在第一音节，第三音节次重音；中间 /nɚ/ 儿化。"
+          "slowIpa": "/ˈpɑrt.nɚ.ˌʃɪp/",
+          "fastIpa": "/ˈpɑrʔnɚʃɪp/",
+          "carefulSpeakerGuide": "Three syllables: PART-ner-ship. Main stress on PART with an American r; the middle syllable is an r-colored 'er' and the last is a short 'ship' with a light secondary stress.",
+          "fastSpeechFeatures": [
+            "The t before n is often a glottal stop: /ˈpɑrʔnɚʃɪp/.",
+            "The final p is often unreleased."
+          ],
+          "intonationAndChunking": "In 'strategic PARTnership' and 'in PARTnership with' the main stress falls on PART.",
+          "keyDifference": "Pronounce both r sounds (PAR-, -ner) and keep 'ship' short with the vowel of 'sit', not 'sheep'."
         },
-        "usageNotes": "海报标音 [/'pa:rtnerʃıp/] 把元音写成长 a，本卡按美式重标 ˈpɑrtnɚˌʃɪp。同词在《两性关系》主题里指伴侣关系；本卡是商务义『合伙关系』，靠语境区分。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "partnership",
+              "explanation": "Countable for a specific relationship or business ('a partnership between two firms', plural 'partnerships'); uncountable for the state ('in partnership'). Patterns: 'partnership with someone', 'partnership between A and B', 'form/enter into/dissolve a partnership'. Family: partner (noun and verb: 'partner with someone')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two founders of a small coffee roastery standing side by side behind their shop counter, one arm around the other's shoulder, smiling at the camera; medium shot, warm morning light through the storefront window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑrʔnɚʃɪp/"
       }
     },
     {
       "id": "14",
       "word": "feedback",
       "chinese": "反馈",
-      "ipa": "ˈfidˌbæk",
+      "ipa": "/ˈfibæk/",
       "image": "vocab/business-communication/14.webp",
       "analysis": {
-        "sense": "Comments or information about how well something is working or how someone performed.",
-        "definition": "Responses or evaluations given to a person or company about a product, service, or performance, used for improvement.",
-        "examples": [
-          "We ask customers for feedback after every order.",
-          "Her manager gave her helpful feedback."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "feed back",
-            "pos": "verb",
-            "chinese": "反馈；回馈"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 feed（喂、输送）加 back（回来）构成，20 世纪初电子学里指信号回输，后来泛指意见回流：把感受送回来，就是反馈。",
-        "mnemonic": "feed + back = 把信息送回来：意见回流，就是反馈。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Feedback' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场与产品语境常用词；不可数名词，不说 feedbacks。"
-        },
+        "translation": "反馈；意见",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'feedback' is the everyday American word for comments on how well something or someone is doing, used heavily in workplaces and schools.",
           "evidence": [
-            "customer feedback 是美国产品团队的固定说法",
-            "performance feedback 是美国职场考核的标准词"
+            "American workplace phrases: 'give feedback', 'get feedback', 'constructive feedback', 'any feedback?'.",
+            "Always uncountable: Americans say 'some feedback' or 'a piece of feedback', never 'a feedback' or 'feedbacks'.",
+            "Also the technical term for the screech from a microphone near a speaker."
           ]
         },
+        "terms": [
+          {
+            "term": "feedback",
+            "chinese": "反馈；意见",
+            "ipa": "/ˈfidˌbæk/",
+            "originalMeaning": "Comments, criticism, or information about how well a person, product, or piece of work is performing, given so it can be improved.",
+            "synonyms": [
+              "input",
+              "comments",
+              "reaction",
+              "critique"
+            ],
+            "antonyms": [
+              "silence"
+            ],
+            "examples": [
+              "Thanks for the draft; I'll send you feedback by tomorrow.",
+              "Customer feedback convinced us to bring back the old design."
+            ],
+            "historicalEvolution": "A 1920s compound of 'feed' and 'back' from electrical engineering, for output returned to the input of a system. It spread to biology and management, and by the 1960s it meant responses about performance."
+          },
+          {
+            "term": "constructive feedback",
+            "chinese": "建设性意见",
+            "ipa": "/kənˈstrʌktɪv ˈfidˌbæk/",
+            "originalMeaning": "Criticism given in a helpful, specific way so the person can improve; a staple of American workplace language.",
+            "synonyms": [
+              "constructive criticism",
+              "helpful input"
+            ],
+            "antonyms": [
+              "harsh criticism",
+              "destructive criticism"
+            ],
+            "examples": [
+              "My manager is great at giving constructive feedback without making it personal.",
+              "Please keep your comments to constructive feedback."
+            ],
+            "historicalEvolution": "Modeled on 'constructive criticism' (from the early twentieth century); it became common in American management training in the late twentieth century."
+          },
+          {
+            "term": "give someone feedback",
+            "chinese": "给某人反馈意见",
+            "ipa": "/ˌɡɪv ˌsʌmwʌn ˈfidˌbæk/",
+            "originalMeaning": "To tell someone what you think of their work or performance; also 'give feedback on something'.",
+            "synonyms": [
+              "weigh in",
+              "share your thoughts",
+              "critique"
+            ],
+            "antonyms": [
+              "get feedback",
+              "receive feedback"
+            ],
+            "examples": [
+              "Can you give me some feedback on my slides before the meeting?",
+              "Teachers try to give students feedback within a week."
+            ],
+            "historicalEvolution": "A modern collocation; 'give' and 'get' are the most frequent verbs with 'feedback' in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfid ˌbæk",
-          "fastIpa": "ˈfidˌbæk",
-          "notes": "两个音节，主重音在第一音节，第二音节次重音；元音 /i/ 与 /æ/ 对比清晰。"
+          "slowIpa": "/ˈfid.ˌbæk/",
+          "fastIpa": "/ˈfibæk/",
+          "carefulSpeakerGuide": "Two syllables: FEED-back. Main stress on FEED with a long 'ee'; 'back' has the 'a' of 'cat' and a light secondary stress.",
+          "fastSpeechFeatures": [
+            "The d before b is often unreleased or merged: /ˈfi(d)bæk/.",
+            "The final k is often unreleased before a consonant."
+          ],
+          "intonationAndChunking": "As a compound, FEEDback stresses the first part; in 'constructive FEEDback', FEED still carries the phrase stress.",
+          "keyDifference": "Keep the long 'ee' in FEED and the open 'a' in back (not 'feed-bek'), with stress on the first syllable."
         },
-        "usageNotes": "海报标音 [/'fi:dbæk/] 方向对，本卡按美式去掉长音符号写 ˈfidˌbæk。⚠️ feedback 不可数：说 some feedback，不说 a feedback。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "feedback",
+              "explanation": "Uncountable: 'some feedback', 'a lot of feedback', 'a piece of feedback'; never 'a feedback' or 'feedbacks'. Patterns: 'feedback on/about something', 'feedback from someone', 'give/get/ask for feedback'. It takes a singular verb: 'The feedback was positive.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a manager and a young employee sitting side by side at a desk reviewing a document on a laptop, the manager pointing at the screen and smiling encouragingly while the employee takes notes; medium shot, soft office daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfibæk/"
       }
     },
     {
       "id": "15",
       "word": "approval",
       "chinese": "批准",
-      "ipa": "əˈpruvəl",
+      "ipa": "/əˈpruvl̩/",
       "image": "vocab/business-communication/15.webp",
       "analysis": {
-        "sense": "Official permission or agreement for something to happen.",
-        "definition": "Formal consent or authorization from a person or organization with the power to allow a plan, request, or expense.",
-        "examples": [
-          "The project needs approval from the finance team.",
-          "We got approval to hire two more people."
-        ],
-        "forms": [
-          "approvals"
-        ],
-        "wordFamily": [
-          {
-            "word": "approve",
-            "pos": "verb",
-            "chinese": "批准；赞成"
-          },
-          {
-            "word": "approved",
-            "pos": "adjective",
-            "chinese": "已批准的"
-          }
-        ],
-        "synonyms": [
-          "authorization",
-          "consent"
-        ],
-        "antonyms": [
-          "rejection",
-          "disapproval"
-        ],
-        "confusables": [],
-        "history": "由 approve（批准）加 -al 构成；approve 源自拉丁语 approbare『证明为好』——认定是好的、放行，就是批准。",
-        "mnemonic": "approve 是『认定为好并放行』：放行的结果，就是批准。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Approval' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场流程常用词；pending approval 指待批准。"
-        },
+        "translation": "批准；同意；认可",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'approval' is the standard American word for official permission, and also for a favorable opinion of someone or something.",
           "evidence": [
-            "pending approval 是美国职场系统的固定状态名",
-            "FDA approval 是美国新闻的高频词"
+            "American office phrases: 'get approval', 'pending approval', 'sign-off' (informal synonym).",
+            "US news uses it for regulators and polls: 'FDA approval', 'approval rating'.",
+            "In casual workplace speech, 'sign-off' or 'the green light' often replace it."
           ]
         },
+        "terms": [
+          {
+            "term": "approval",
+            "chinese": "批准；同意",
+            "ipa": "/əˈpruvəl/",
+            "originalMeaning": "Official permission or agreement from someone with the authority to allow a plan, request, or expense; also, a favorable opinion of someone or something.",
+            "synonyms": [
+              "authorization",
+              "consent",
+              "sign-off",
+              "permission"
+            ],
+            "antonyms": [
+              "rejection",
+              "refusal",
+              "disapproval"
+            ],
+            "examples": [
+              "Any purchase over $500 needs approval from your manager.",
+              "The drug is still waiting for FDA approval."
+            ],
+            "historicalEvolution": "From the verb 'approve' plus '-al'. 'Approve' comes from Old French 'aprover', from Latin 'approbare' (to assent to), from 'probare' (to test, find good). 'Approval' is recorded from the late 1600s."
+          },
+          {
+            "term": "pending approval",
+            "chinese": "待批准",
+            "ipa": "/ˈpɛndɪŋ əˈpruvəl/",
+            "originalMeaning": "Waiting to be officially approved before it can go ahead; common in office systems, contracts, and news.",
+            "synonyms": [
+              "awaiting approval",
+              "under review",
+              "on hold"
+            ],
+            "antonyms": [
+              "approved",
+              "finalized"
+            ],
+            "examples": [
+              "Your vacation request is pending approval.",
+              "The merger is pending approval from regulators."
+            ],
+            "historicalEvolution": "Uses 'pending' as a preposition meaning 'until' or 'awaiting', from French 'pendant'; the phrase is standard in modern administrative English."
+          },
+          {
+            "term": "approval rating",
+            "chinese": "支持率",
+            "ipa": "/əˈpruvəl ˌreɪɾɪŋ/",
+            "originalMeaning": "The percentage of people in a poll who approve of a leader or institution; a central term in American political reporting.",
+            "synonyms": [
+              "popularity rating",
+              "poll numbers"
+            ],
+            "antonyms": [
+              "disapproval rating"
+            ],
+            "examples": [
+              "The governor's approval rating jumped after the hurricane response.",
+              "Congress has had a low approval rating for years."
+            ],
+            "historicalEvolution": "Associated with Gallup's presidential polling, which began in the 1930s; the term is especially frequent in American news."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈpruv əl",
-          "fastIpa": "əˈpruvəl",
-          "notes": "三个音节，重音在第二音节 /pruv/；首尾弱读，词尾 /vəl/ 轻读。"
+          "slowIpa": "/ə.ˈpru.vəl/",
+          "fastIpa": "/əˈpruvl̩/",
+          "carefulSpeakerGuide": "Three syllables: uh-PROO-vul. Main stress on PROO with the long 'oo' of 'food'; the first syllable is a weak schwa and the ending is a dark l.",
+          "fastSpeechFeatures": [
+            "The ending is a syllabic dark l: /vl̩/.",
+            "In 'pending approval' the g links smoothly into the schwa: /ˈpɛndɪŋ‿əˈpruvl̩/."
+          ],
+          "intonationAndChunking": "In 'need apPROVal' and 'pending apPROVal' the stress falls on PROV; in 'apPROVal rating' as a compound, PROV is stressed first.",
+          "keyDifference": "Make /v/ with the teeth on the lower lip (not /w/ or /f/) and end with a dark l, not a vowel."
         },
-        "usageNotes": "海报标音 [/ə'pru:vl/] 词尾弱音节未展开、长音符号多余，本卡按美式重标 əˈpruvəl。approval 既指正式批准，也指赞同认可，靠语境区分。"
+        "grammar": {
+          "structure": "Uncountable noun (sometimes countable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "approval",
+              "explanation": "Mostly uncountable: 'get approval', 'need approval', 'with/without approval'. Countable for specific permits ('regulatory approvals'). Patterns: 'approval for something', 'approval from someone', 'approval to do something', 'seek someone's approval' (want their good opinion). Family: approve (of), disapprove, approved."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a senior manager at her desk signing a printed request form while a younger employee stands beside the desk looking relieved; medium shot, soft daylight in a private office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈpruvl̩/"
       }
     },
     {
       "id": "16",
       "word": "quotation",
       "chinese": "报价",
-      "ipa": "kwoʊˈteɪʃən",
+      "ipa": "/kwoʊˈteɪʃn̩/",
       "image": "vocab/business-communication/16.webp",
       "analysis": {
-        "sense": "A formal statement of how much a job or product will cost.",
-        "definition": "A written estimate from a seller stating the price for goods or work, which a buyer can accept or negotiate.",
-        "examples": [
-          "We received three quotations for the renovation.",
-          "The quotation is valid for thirty days."
-        ],
-        "forms": [
-          "quotations"
-        ],
-        "wordFamily": [
-          {
-            "word": "quote",
-            "pos": "noun",
-            "chinese": "报价；引语"
-          },
-          {
-            "word": "quote",
-            "pos": "verb",
-            "chinese": "报价；引用"
-          }
-        ],
-        "synonyms": [
-          "quote"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 quote（引用、报价）加 -ation 构成；quote 源自拉丁语 quotare『编号、标注』——把价格标出来报给对方，就是报价。",
-        "mnemonic": "quote 是把价格标出来：标出来的价格单，就是报价。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Quotation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "商务书面词；美国日常口语更常直接说 quote。"
-        },
+        "translation": "报价；报价单",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes, but formal — 'quotation' is correct in American procurement and legal writing (as in 'request for quotation'), while everyday American business speech almost always says 'quote': 'Can you send me a quote?'",
           "evidence": [
-            "request for quotation（RFQ）是美国采购流程的固定说法",
-            "美国口语里要报价常说 Can I get a quote?"
+            "American contractors, insurers, and vendors say 'get a quote', 'free quote', 'price quote'.",
+            "'Quotation' appears mostly in formal purchasing documents, as in 'request for quotation (RFQ)'.",
+            "In general American use, 'quotation' more often means words quoted from a speaker or writer."
           ]
         },
+        "terms": [
+          {
+            "term": "quotation",
+            "chinese": "报价；报价单",
+            "ipa": "/kwoʊˈteɪʃən/",
+            "originalMeaning": "A formal written statement of the price a seller will charge for specified goods or work; formal, used in procurement documents.",
+            "synonyms": [
+              "quote",
+              "estimate",
+              "bid",
+              "price"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Please submit a written quotation by the end of the month.",
+              "The quotation is valid for thirty days from the date of issue."
+            ],
+            "historicalEvolution": "From Medieval Latin 'quotatio', from 'quotare' (to number, mark with numbers), from Latin 'quot' (how many). It first meant numbering or citing passages; the commercial sense of a stated price dates from the early 1800s."
+          },
+          {
+            "term": "quote",
+            "chinese": "报价",
+            "ipa": "/kwoʊt/",
+            "originalMeaning": "The everyday American word for a stated price for a job or product, especially from contractors, insurers, and service providers.",
+            "synonyms": [
+              "estimate",
+              "bid",
+              "price"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We got three quotes for the new roof, and they were thousands apart.",
+              "The insurance website gives you a quote in five minutes."
+            ],
+            "historicalEvolution": "A clipping of 'quotation' recorded from the late 1800s; in American English it has largely replaced the full word in everyday commerce."
+          },
+          {
+            "term": "request for quotation",
+            "chinese": "询价单；询价请求",
+            "ipa": "/rɪˈkwɛst fɚ kwoʊˈteɪʃən/",
+            "originalMeaning": "A formal document a buyer sends to suppliers asking for prices on specified goods or services; usually shortened to RFQ.",
+            "synonyms": [
+              "RFQ",
+              "request for quote",
+              "invitation to bid"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Purchasing sent a request for quotation to five steel suppliers.",
+              "Our RFQ asks for unit prices and delivery times."
+            ],
+            "historicalEvolution": "A twentieth-century procurement term, parallel to 'request for proposals'; the initialism RFQ is standard in American purchasing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kwoʊ ˈteɪ ʃən",
-          "fastIpa": "kwoʊˈteɪʃən",
-          "notes": "三个音节，重音在第二音节 /teɪ/；首音节 /kwoʊ/ 双元音滑开，词尾弱读。"
+          "slowIpa": "/kwoʊ.ˈteɪ.ʃən/",
+          "fastIpa": "/kwoʊˈteɪʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: kwoh-TAY-shun. Main stress on TAY; the first syllable has the 'oh' glide, and 'qu' is k plus w.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic n: /ʃn̩/.",
+            "The first syllable may shorten slightly: /kwəˈteɪʃn̩/ in quick speech."
+          ],
+          "intonationAndChunking": "In 'a written quoTAtion' and 'request for quoTAtion' the stress falls on TA.",
+          "keyDifference": "Start with /kw/ (not 'ko-' or 'ku-') and stress the second syllable TAY."
         },
-        "usageNotes": "海报标音 [/kwoʊ'teıʃn/] 字形失真，本卡按美式重标 kwoʊˈteɪʃən。⚠️ quotation 还指『引语』；美国口语说报价更常用 quote。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "quotation",
+              "explanation": "Plural 'quotations'. Patterns: 'a quotation for something', 'a quotation of $8,000', 'submit/request/accept a quotation'. The verb 'quote' is used for prices: 'They quoted us $8,000.' The same noun also means a passage quoted from someone."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a contractor in a work jacket standing in a homeowner's kitchen, handing over a printed price sheet on a clipboard while the homeowner studies it; medium shot, natural daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kwoʊˈteɪʃn̩/"
       }
     },
     {
       "id": "17",
       "word": "discount",
       "chinese": "折扣",
-      "ipa": "ˈdɪskaʊnt",
+      "ipa": "/ˈdɪskaʊnt/",
       "image": "vocab/business-communication/17.webp",
       "analysis": {
-        "sense": "A reduction in the price of something, often shown as a percentage or an amount taken off.",
-        "definition": "A reduction in the usual price of something; the amount taken off the original price.",
-        "examples": [
-          "Students get a ten percent discount at this store.",
-          "The store gave me a discount on my first purchase."
-        ],
-        "forms": [
-          "discounts",
-          "discounted",
-          "discounting"
-        ],
-        "wordFamily": [
-          {
-            "word": "discount code",
-            "pos": "noun",
-            "chinese": "折扣码"
-          }
-        ],
-        "synonyms": [
-          "price cut"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "discount 一般认为来自中世纪拉丁语 discomputare『从账目中扣除』（dis-『除去』加 computare『计算』），经古法语 desconter / 意大利语 scontare 进入英语：本义就是『从总价里算掉一块』，后来逐渐成为零售业表示减价的标准词。",
-        "mnemonic": "dis-（拿掉）加 count（计算）：从要算的钱里拿掉一块，就是 discount。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Discount' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "购物和商务场合全通用，是『打折』最标准的说法，美国人问折扣就问 Is there a discount?"
-        },
+        "translation": "折扣",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式说法 a 20% discount / 20% off 两者都常见，off 的口语感更强。",
+          "explanation": "Yes — 'discount' is the everyday American word for a reduction in price, used in stores, business deals, and advertising.",
           "evidence": [
-            "美国结账页固定栏目 discount code",
-            "英式英语同样用 discount，无变体"
+            "American retail phrases: 'student discount', 'employee discount', 'senior discount', 'get a discount'.",
+            "In B2B deals, Americans speak of 'volume discounts' and 'early-payment discounts'.",
+            "Americans state the amount taken off, not the share paid: what Chinese calls 'eight-tenths of the price' is '20 percent off' or 'a 20 percent discount'."
           ]
         },
+        "terms": [
+          {
+            "term": "discount",
+            "chinese": "折扣",
+            "ipa": "/ˈdɪsˌkaʊnt/",
+            "originalMeaning": "A reduction in the usual price of something, given as a percentage or a fixed amount.",
+            "synonyms": [
+              "reduction",
+              "markdown",
+              "price cut",
+              "deal"
+            ],
+            "antonyms": [
+              "markup",
+              "surcharge",
+              "price increase"
+            ],
+            "examples": [
+              "Do you offer a discount if we pay the whole year up front?",
+              "Show your student ID and you'll get a ten percent discount."
+            ],
+            "historicalEvolution": "From Old French 'desconter' (to count off), from Medieval Latin 'discomputare' ('dis-' + 'computare', to count). In English from the 1600s as a deduction from an amount owed; the retail sense became common later."
+          },
+          {
+            "term": "volume discount",
+            "chinese": "批量折扣",
+            "ipa": "/ˈvɑljum ˌdɪskaʊnt/",
+            "originalMeaning": "A lower price per unit offered to a buyer who orders a large quantity.",
+            "synonyms": [
+              "bulk discount",
+              "quantity discount"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If we order 10,000 units, the supplier will give us a volume discount.",
+              "The software company offers volume discounts for teams over fifty."
+            ],
+            "historicalEvolution": "A twentieth-century commercial term from wholesale pricing."
+          },
+          {
+            "term": "at a discount",
+            "chinese": "打折地；低于原价",
+            "ipa": "/ˌæt ə ˈdɪsˌkaʊnt/",
+            "originalMeaning": "For less than the usual price; in finance, for less than face value.",
+            "synonyms": [
+              "on sale",
+              "cut-rate",
+              "below cost"
+            ],
+            "antonyms": [
+              "at full price",
+              "at a premium"
+            ],
+            "examples": [
+              "Outlet stores sell last season's clothes at a discount.",
+              "The bonds traded at a discount after the downgrade."
+            ],
+            "historicalEvolution": "First a finance phrase for securities sold below face value, it spread to general use for anything sold cheaply."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɪs kaʊnt",
-          "fastIpa": "ˈdɪskaʊnt",
-          "notes": "重音在第一音节（名词）；aʊ 双元音要滑开；注意作动词时重音可后移，但商务语境里它几乎总是名词。"
+          "slowIpa": "/ˈdɪs.ˌkaʊnt/",
+          "fastIpa": "/ˈdɪskaʊnt/",
+          "carefulSpeakerGuide": "Two syllables: DIS-kount. As a noun, main stress on DIS; the second syllable has the 'ow' of 'now' and ends in nt.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: /ˈdɪskaʊn(t)/.",
+            "In 'student discount' the stress pattern is STUdent DIScount, with the t of 'student' unreleased."
+          ],
+          "intonationAndChunking": "In 'get a DIScount' the stress falls on DIS; in the compound 'VOLume discount', VOL takes the main stress.",
+          "keyDifference": "Stress the noun on DIS and pronounce the /aʊ/ glide clearly; the verb (to dismiss as unimportant) is usually stressed on the second syllable."
         },
-        "usageNotes": "海报标音 [/'dıskaʊnt/] 把 /ʊ/ 写成 o 形字形，本卡按美式重标 ˈdɪskaʊnt。搭配：get a discount、a discount on bulk orders、discount code。美式口语里 20% OFF 更常说 twenty percent off——discount 是名词说法，off 是副词说法，意思相同。和 voucher（代金券）的区别是：discount 按比例减价，voucher 是凭券抵扣。deal 泛指划算的交易，和 discount（减价的幅度）不完全等同。"
+        "grammar": {
+          "structure": "Countable noun (also verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "discount",
+              "explanation": "Plural 'discounts'. Patterns: 'a discount on something', 'a 20 percent discount', 'at a discount', 'give/offer/get a discount'. As a regular verb it means to reduce a price ('discounted items') or to treat as unimportant ('Don't discount her opinion'). Adjective use: 'discount store'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cashier at a bookstore checkout scanning a student's ID card while the student waits with a stack of textbooks on the counter; medium shot, bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɪskaʊnt/"
       }
     },
     {
       "id": "18",
       "word": "investment",
       "chinese": "投资",
-      "ipa": "ɪnˈvɛstmənt",
+      "ipa": "/ɪnˈvɛsmənt/",
       "image": "vocab/business-communication/18.webp",
       "analysis": {
-        "sense": "Money put into something, such as a business or stocks, expecting a future return.",
-        "definition": "The act of putting money, time, or resources into a business, property, or financial asset in order to earn a profit later.",
-        "examples": [
-          "The startup raised a large investment from venture firms.",
-          "Education is an investment in your future."
-        ],
-        "forms": [
-          "investments"
-        ],
-        "wordFamily": [
-          {
-            "word": "invest",
-            "pos": "verb",
-            "chinese": "投资；投入"
-          },
-          {
-            "word": "investor",
-            "pos": "noun",
-            "chinese": "投资者"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 invest（投资）加 -ment 构成；invest 源自拉丁语 investire『给……穿上衣服』——把钱『穿』到一个项目上，期待它长大回报。",
-        "mnemonic": "invest 本义是给项目『穿上』钱：钱投进去等回报，就是投资。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Investment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "财经与日常都高频；也可指时间精力的投入。"
-        },
+        "translation": "投资；投入",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'investment' is the standard American word for money put into something expecting a return, and also, figuratively, for time or effort that pays off later.",
           "evidence": [
-            "return on investment（ROI）是美国商务的核心指标名",
-            "investment account 是美国券商的标准账户名"
+            "American finance phrases: 'investment banking', 'return on investment (ROI)', 'investment portfolio'.",
+            "In everyday speech, Americans call a durable purchase 'an investment': 'A good mattress is an investment.'",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "investment",
+            "chinese": "投资；投入",
+            "ipa": "/ɪnˈvɛstmənt/",
+            "originalMeaning": "Money put into a business, property, or financial asset in order to earn a profit later; also time or effort spent for future benefit.",
+            "synonyms": [
+              "stake",
+              "funding",
+              "capital outlay"
+            ],
+            "antonyms": [
+              "divestment",
+              "withdrawal"
+            ],
+            "examples": [
+              "The startup just received a $5 million investment from a venture fund.",
+              "Learning to code was the best investment I ever made in myself."
+            ],
+            "historicalEvolution": "From 'invest' plus '-ment'. 'Invest' comes from Latin 'investire' (to clothe), and first meant to dress someone in the robes of an office. The financial sense, possibly via Italian 'investire', appeared in the 1600s with the East India Company."
+          },
+          {
+            "term": "return on investment",
+            "chinese": "投资回报（率）",
+            "ipa": "/rɪˈtɝn ɑn ɪnˈvɛstmənt/",
+            "originalMeaning": "The profit or benefit gained from an investment compared with its cost; usually shortened to ROI in American business speech.",
+            "synonyms": [
+              "ROI",
+              "payoff",
+              "yield"
+            ],
+            "antonyms": [
+              "loss"
+            ],
+            "examples": [
+              "The new software paid for itself, so the return on investment was huge.",
+              "What's the ROI on this ad campaign?"
+            ],
+            "historicalEvolution": "A twentieth-century accounting term popularized by American corporate finance; 'ROI' is now common outside finance too."
+          },
+          {
+            "term": "a good investment",
+            "chinese": "一项划算的投资",
+            "ipa": "/ə ˌɡʊd ɪnˈvɛstmənt/",
+            "originalMeaning": "Something that is worth its cost because it will bring lasting value or profit; very common in everyday American speech for purchases.",
+            "synonyms": [
+              "worth the money",
+              "money well spent"
+            ],
+            "antonyms": [
+              "a waste of money",
+              "a bad investment"
+            ],
+            "examples": [
+              "A good winter coat is a good investment if you live in Chicago.",
+              "Is a master's degree still a good investment?"
+            ],
+            "historicalEvolution": "A natural collocation that extended from finance into everyday talk about purchases in the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈvɛst mənt",
-          "fastIpa": "ɪnˈvɛstmənt",
-          "notes": "三个音节，重音在第二音节 /vɛst/；首音节 /ɪn/，词尾弱读 /mənt/。"
+          "slowIpa": "/ɪn.ˈvɛst.mənt/",
+          "fastIpa": "/ɪnˈvɛsmənt/",
+          "carefulSpeakerGuide": "Three syllables: in-VEST-ment. Main stress on VEST with the short 'e'; 'in' and 'ment' are weak.",
+          "fastSpeechFeatures": [
+            "The t in 'stm' usually drops: /ɪnˈvɛsmənt/.",
+            "The final t is unreleased or glottal: /ɪnˈvɛsmən(t)/."
+          ],
+          "intonationAndChunking": "In 'return on inVESTment' the main stress falls on VEST; in 'a good inVESTment' both GOOD and VEST are stressed.",
+          "keyDifference": "Use a clear /v/ (not /w/), and let the t in the middle drop naturally instead of adding vowels: in-VES-ment."
         },
-        "usageNotes": "海报标音 [/m'vestment/] 把首音节写成 m，本卡按美式重标 ɪnˈvɛstmənt。investment 不只指钱：an investment of time 也是地道说法。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "investment",
+              "explanation": "Countable for a specific sum or asset ('a smart investment', plural 'investments'); uncountable for the activity ('foreign investment'). Patterns: 'investment in something', 'an investment of $1 million'. Family: invest (in), investor, reinvest."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a financial advisor and a young couple sitting at a round table, the advisor pointing to a rising line chart on a tablet while the couple listens; medium shot, soft natural light in a modern office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈvɛsmənt/"
       }
     },
     {
       "id": "19",
       "word": "profit",
       "chinese": "利润",
-      "ipa": "ˈprɑfɪt",
+      "ipa": "/ˈprɑfət/",
       "image": "vocab/business-communication/19.webp",
       "analysis": {
-        "sense": "Money a business earns after paying all its costs.",
-        "definition": "The amount of money left over when a business subtracts its costs and expenses from the money it takes in.",
-        "examples": [
-          "The store made a profit last year.",
-          "They sold the house at a profit."
-        ],
-        "forms": [
-          "profits"
-        ],
-        "wordFamily": [
-          {
-            "word": "profitable",
-            "pos": "adjective",
-            "chinese": "盈利的；有利可图的"
-          },
-          {
-            "word": "profit margin",
-            "pos": "noun",
-            "chinese": "利润率"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "loss"
-        ],
-        "confusables": [
-          "prophet"
-        ],
-        "history": "源自拉丁语 profectus（前进、进展），经法语进入英语：生意『往前走』多出来的那部分，就是利润。",
-        "mnemonic": "profit 是生意前进（progress）多赚的那一截：进账减成本，剩下才是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Profit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "财经与日常都用；make a profit（盈利）、profit margin（利润率）是固定搭配。"
-        },
+        "translation": "利润；盈利",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'profit' is the standard American word for the money a business keeps after its costs, used in business news and everyday speech.",
           "evidence": [
-            "profit margin 是美国财报与商务分析的固定说法",
-            "nonprofit（非营利组织）是美国日常词"
+            "Common US phrases: 'make a profit', 'turn a profit', 'profit margin', 'net profit'.",
+            "American corporate reports often say 'earnings' or 'net income' for the same idea.",
+            "'Nonprofit' is the standard American term for a charitable organization."
           ]
         },
+        "terms": [
+          {
+            "term": "profit",
+            "chinese": "利润；盈利",
+            "ipa": "/ˈprɑfɪt/",
+            "originalMeaning": "The money a business earns after subtracting all its costs and expenses from its revenue.",
+            "synonyms": [
+              "earnings",
+              "gain",
+              "net income",
+              "margin"
+            ],
+            "antonyms": [
+              "loss",
+              "deficit"
+            ],
+            "examples": [
+              "The bakery didn't make a profit until its third year.",
+              "They sold the house for a $40,000 profit."
+            ],
+            "historicalEvolution": "From Old French 'profit', from Latin 'profectus' (progress, advance), from 'proficere' (to make progress). In English since the 1300s it meant benefit in general; the financial sense became dominant later."
+          },
+          {
+            "term": "turn a profit",
+            "chinese": "实现盈利；扭亏为盈",
+            "ipa": "/ˌtɝn ə ˈprɑfɪt/",
+            "originalMeaning": "To begin making more money than you spend, often after a period of losses; common in American business news.",
+            "synonyms": [
+              "make money",
+              "break even",
+              "be in the black"
+            ],
+            "antonyms": [
+              "lose money",
+              "operate at a loss",
+              "be in the red"
+            ],
+            "examples": [
+              "The streaming service finally turned a profit last quarter.",
+              "Most new restaurants take a couple of years to turn a profit."
+            ],
+            "historicalEvolution": "Uses 'turn' in the sense of producing or gaining through trade, as in 'turn a quick buck'; the phrase is especially common in American English."
+          },
+          {
+            "term": "profit margin",
+            "chinese": "利润率",
+            "ipa": "/ˈprɑfɪt ˌmɑrdʒən/",
+            "originalMeaning": "Profit as a percentage of revenue; a key measure of how efficiently a business makes money.",
+            "synonyms": [
+              "margin",
+              "markup"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grocery stores run on thin profit margins.",
+              "Software companies can have profit margins above thirty percent."
+            ],
+            "historicalEvolution": "'Margin' in the sense of the difference between cost and selling price dates from the 1800s; the compound is standard in modern accounting and business journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɑ fɪt",
-          "fastIpa": "ˈprɑfɪt",
-          "notes": "两个音节，重音在第一音节；元音 /ɑ/ 开口大，词尾弱读 /fɪt/。"
+          "slowIpa": "/ˈprɑ.fɪt/",
+          "fastIpa": "/ˈprɑfət/",
+          "carefulSpeakerGuide": "Two syllables: PRAH-fit. Main stress on PRAH with the open American 'ah'; the second syllable is short and weak.",
+          "fastSpeechFeatures": [
+            "Before a vowel, the final t flaps: 'profit and loss' sounds like /ˈprɑfəɾ‿ən ˈlɔs/.",
+            "The second vowel weakens toward schwa: /ˈprɑfət/."
+          ],
+          "intonationAndChunking": "In 'turn a PROFit' the stress falls on PROF; in the compound 'PROFit margin', PROF takes the main stress.",
+          "keyDifference": "Use the American open 'ah' (PRAH-fit, not 'proh-fit') and keep the final t without adding a vowel."
         },
-        "usageNotes": "海报标音 [/'pra:fıt/] 把元音写成长 a，本卡按美式重标 ˈprɑfɪt。profit 与 prophet（先知）同音，拼写和意思完全不同。"
+        "grammar": {
+          "structure": "Countable and uncountable noun (also verb)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "profit",
+              "explanation": "Uncountable for profit in general ('profit is up'); countable for a specific amount ('a $40,000 profit', plural 'profits', often in company reports). Patterns: 'make/turn a profit', 'at a profit', 'profit from/on something'. As a regular verb, 'profit from' means to benefit (profited, profiting; the t is not doubled). Family: profitable, profitability, nonprofit."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: the owner of a small bakery standing behind the counter at closing time, counting cash from the register with a satisfied smile, empty display trays beside her; medium shot, warm interior lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑfət/"
       }
     }
   ]

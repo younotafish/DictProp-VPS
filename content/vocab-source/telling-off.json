@@ -1,1222 +1,1594 @@
 {
- "id": "telling-off",
- "theme": "怒人专用",
- "themeEn": "Telling People Off",
- "title": "词汇量暴涨|分类记单词|怒人专用的英语词汇",
- "accent": "indigo",
- "sourceKind": "video",
- "sourceLabel": "分类记单词 · 小红书",
- "sourceUrl": "https://www.rednote.com/discovery/item/6b10c33100000000090182f6?type=video&xsec_token=ABAHpqtQLeYsX_g72rDMdS2zIDA6FuDZUWOkzriTkDy64=&xsec_source=pc_share",
- "words": [
-  {
-   "id": "01",
-   "word": "sap",
-   "chinese": "容易上当的人",
-   "ipa": "sæp",
-   "image": "vocab/telling-off/01.webp",
-   "analysis": {
-    "sense": "A gullible person who is easily fooled or taken advantage of; a soft-hearted fool.",
-    "definition": "A person who is easily deceived or cheated; in American slang, someone too trusting or sentimental for their own good.",
-    "forms": [
-     "saps"
-    ],
-    "wordFamily": [
-     {
-      "word": "sappy",
-      "pos": "adjective",
-      "chinese": "多愁善感的；煽情过头的"
-     }
-    ],
-    "synonyms": [
-     "sucker",
-     "pushover",
-     "patsy"
-    ],
-    "antonyms": [
-     "skeptic",
-     "shrewd operator"
-    ],
-    "confusables": [
-     "sap (tree fluid)",
-     "sap (to weaken)"
-    ],
-    "examples": [
-     "Don't be a sap — that email asking for your password is obviously a scam.",
-     "He felt like a sap for believing the salesman's story."
-    ],
-    "history": "sap 本义是树液，也作动词表示『慢慢耗尽』；19 世纪美国俚语把 sap 用在人身上，指像树液一样『软、好榨取』的人，于是有了『容易上当的人』这个义项，是地道的美式俚语来源。",
-    "mnemonic": "sap 和 suck 只差一口气：容易上当的人就是容易被『吸走、榨干』的人——记住树液被慢慢抽走的画面，sap 的人义就通了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "美式俚语，语气是调侃多于恶毒，朋友间说 Don't be a sap 很常见；对陌生人说仍是冒犯。"
+  "id": "telling-off",
+  "theme": "怒人专用",
+  "themeEn": "Telling People Off",
+  "title": "词汇量暴涨|分类记单词|怒人专用的英语词汇",
+  "accent": "indigo",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b10c33100000000090182f6?type=video&xsec_token=ABAHpqtQLeYsX_g72rDMdS2zIDA6FuDZUWOkzriTkDy64=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "sap",
+      "chinese": "容易上当的人",
+      "ipa": "/sæp/",
+      "image": "vocab/telling-off/01.webp",
+      "analysis": {
+        "translation": "容易上当的人；冤大头；傻瓜",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'sap' for a gullible, easily used person is American slang, but it now sounds dated, like 1930s–40s gangster films; younger Americans more often say 'sucker' or 'pushover'.",
+          "evidence": [
+            "Strongly associated with hard-boiled detective fiction and old Hollywood dialogue ('you poor sap').",
+            "In everyday speech today 'sucker', 'pushover' or 'chump' carry the same idea more naturally.",
+            "The related adjective 'sappy' (overly sentimental) is far more current than the noun.",
+            "Rare in British English, where 'mug' fills the same slot."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sap",
+            "chinese": "容易上当的人；傻瓜",
+            "ipa": "/sæp/",
+            "originalMeaning": "A foolish, gullible person who is easily tricked or taken advantage of, often because they are too trusting or sentimental. Informal and somewhat dated American slang.",
+            "synonyms": [
+              "sucker",
+              "pushover",
+              "chump",
+              "dupe",
+              "patsy"
+            ],
+            "antonyms": [
+              "cynic",
+              "shrewd operator"
+            ],
+            "examples": [
+              "He lent his roommate three months' rent and never saw it again, the poor sap.",
+              "Only a sap would believe a stranger who says he's a prince stranded at the airport."
+            ],
+            "historicalEvolution": "Recorded in this sense from the early 1800s, short for 'sapskull' or 'saphead'. It draws on 'sap' as the soft, watery wood under a tree's bark, suggesting a soft-headed person; American crime fiction of the 1920s–40s made it famous."
+          },
+          {
+            "term": "poor sap",
+            "chinese": "可怜的冤大头",
+            "ipa": "/ˌpʊr ˈsæp/",
+            "originalMeaning": "A fixed phrase for someone you pity because they have been fooled, used, or left holding the bag; mixes sympathy with mild contempt.",
+            "synonyms": [
+              "poor sucker",
+              "poor guy",
+              "poor soul"
+            ],
+            "antonyms": [
+              "lucky dog"
+            ],
+            "examples": [
+              "Some poor sap is going to buy that car without noticing the frame is rusted through.",
+              "The poor sap waited outside the theater for two hours before realizing she wasn't coming."
+            ],
+            "historicalEvolution": "Combines 'poor' in its pitying sense with the slang noun 'sap'; the pairing became a stock phrase in early-20th-century American fiction and film and survives mostly in humorous or retro speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsæp/",
+          "fastIpa": "/sæp/",
+          "carefulSpeakerGuide": "One syllable: SAP. Open the jaw wide for the 'a' in 'cat' (æ), not the 'e' in 'set', and close the lips firmly for a final p without adding a vowel after it.",
+          "fastSpeechFeatures": [
+            "Final p is usually unreleased at the end of a phrase: 'the poor sap' ends in a silent lip closure, /sæp̚/.",
+            "Before a vowel it links: 'a sap like him' sounds like /ə ˈsæp laɪk ɪm/ with the p carried forward."
+          ],
+          "intonationAndChunking": "Alone it falls: SAP↘. In 'the POOR SAP↘' both words are stressed, the fall landing on SAP; in 'what a SAP↘' the main stress is on SAP.",
+          "keyDifference": "Make the vowel the wide æ of 'cat'; a narrow 'sep' or 'sup' changes the word, and never add 'puh' at the end."
+        },
+        "grammar": {
+          "structure": "Countable noun (informal)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sap",
+              "explanation": "Plural 'saps'. Usually with an article or a pitying adjective: 'a sap', 'the poor sap', 'some sap'. Do not confuse it with uncountable 'sap' (the fluid in plants) or the verb 'to sap' (to drain strength: 'The heat sapped my energy'). Related adjective: 'sappy' (too sentimental)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a city sidewalk, a smiling young man in a suit hands a thick envelope of cash to a slick stranger in sunglasses who is already turning to leave, while a passerby watches with a pitying wince; medium shot, overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sæp/"
+      }
     },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "指容易上当的人是美国俚语里长出来的义项，美国日常对话和影视里都很常见。",
-     "evidence": [
-      "Don't be a sap 是美式口头警告熟人的说法",
-      "美剧里常拿 sap 形容被骗了还帮人数钱的老好人"
-     ]
+    {
+      "id": "02",
+      "word": "idiot",
+      "chinese": "白痴",
+      "ipa": "/ˈɪdiət/",
+      "image": "vocab/telling-off/02.webp",
+      "analysis": {
+        "translation": "白痴；蠢货；傻瓜",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'idiot' is one of the most common everyday insults in American English, used for anyone who has done something stupid, from strangers in traffic to yourself.",
+          "evidence": [
+            "Extremely frequent in speech, TV and online comments; strong enough to sting but not profane.",
+            "Often turned on oneself ('I'm such an idiot, I left my keys inside').",
+            "The old clinical sense is obsolete; modern use is purely an insult.",
+            "Used the same way in British English, where 'prat' or 'plonker' are local alternatives."
+          ]
+        },
+        "terms": [
+          {
+            "term": "idiot",
+            "chinese": "白痴；蠢货",
+            "ipa": "/ˈɪdiət/",
+            "originalMeaning": "A very stupid person, or someone who has just acted extremely foolishly or carelessly. A common, fairly strong insult, but not a swear word.",
+            "synonyms": [
+              "moron",
+              "fool",
+              "imbecile",
+              "dummy"
+            ],
+            "antonyms": [
+              "genius",
+              "brain"
+            ],
+            "examples": [
+              "Some idiot cut across three lanes of traffic without signaling.",
+              "I felt like an idiot when I realized the meeting was yesterday."
+            ],
+            "historicalEvolution": "From Greek 'idiōtēs', a private person or layman without public skill, through Latin 'idiota' (an uneducated person) and Old French. In English from about 1300 it meant a person lacking reason; it was later a clinical label for severe disability, a use now abandoned, leaving only the insult."
+          },
+          {
+            "term": "complete idiot",
+            "chinese": "十足的白痴",
+            "ipa": "/kəmˌplit ˈɪdiət/",
+            "originalMeaning": "An intensified form calling someone utterly foolish; also used self-mockingly about a moment of embarrassment.",
+            "synonyms": [
+              "total idiot",
+              "absolute idiot",
+              "utter fool"
+            ],
+            "antonyms": [
+              "genius"
+            ],
+            "examples": [
+              "I made a complete idiot of myself by waving at someone who was waving at the person behind me.",
+              "Only a complete idiot would leave a laptop on the front seat in this neighborhood."
+            ],
+            "historicalEvolution": "Formed with 'complete' as an intensifier meaning 'utter', a pattern common since the 1800s ('a complete stranger', 'a complete fool'); 'total idiot' is an equally common American variant."
+          },
+          {
+            "term": "idiot-proof",
+            "chinese": "傻瓜式的；极易操作的",
+            "ipa": "/ˈɪdiət ˌpruf/",
+            "originalMeaning": "Designed so simply that nobody could use it wrongly or break it; informal and jokey, often said of devices, instructions or systems.",
+            "synonyms": [
+              "foolproof",
+              "user-friendly",
+              "dead simple"
+            ],
+            "antonyms": [
+              "complicated",
+              "error-prone"
+            ],
+            "examples": [
+              "The new coffee maker is idiot-proof: one button and you're done.",
+              "We made the checkout process idiot-proof after customers kept entering the wrong zip code."
+            ],
+            "historicalEvolution": "Modeled on 'foolproof' (early 1900s) and 'waterproof', with '-proof' meaning 'resistant to'. It appears from the mid-20th century and became common in tech and engineering slang."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɪ.di.ət/",
+          "fastIpa": "/ˈɪdiət/",
+          "carefulSpeakerGuide": "Three syllables: ID-ee-ut. Stress the first. Start with the short, lax 'i' of 'sit', not 'ee'; the last syllable is a weak schwa plus a crisp t.",
+          "fastSpeechFeatures": [
+            "The last two syllables often merge to /ˈɪdjət/, sounding like 'ID-yut'.",
+            "Final t is often glottalized at the end of a phrase: 'you idiot' ends /ˈɪdiəʔ/."
+          ],
+          "intonationAndChunking": "Alone it falls: ID↘iot. In 'what an IDiot↘' and 'such an IDiot↘' the main stress stays on the first syllable; in 'a comPLETE IDiot' the stronger beat is on ID.",
+          "keyDifference": "Use the short 'i' of 'sit' and put the weight on the first syllable; 'ee-dee-OT' with a full final vowel sounds foreign."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "idiot",
+              "explanation": "Plural 'idiots'. Common patterns: 'an idiot', 'you idiot', 'feel like an idiot', 'make an idiot of yourself'. Word family: 'idiotic' (adjective), 'idiocy' (noun). Note the article 'an' before the vowel sound."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man stands outside his car in a driveway, palm pressed to his forehead in self-disgust, as he looks through the window at the keys left in the ignition; medium shot, bright morning sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪdiət/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "s æ p",
-     "fastIpa": "sæp",
-     "notes": "只有一个音节；æ 是大口短音，嘴巴张开，别读成『塞普』的长音。"
+    {
+      "id": "03",
+      "word": "fool",
+      "chinese": "傻瓜",
+      "ipa": "/ful/",
+      "image": "vocab/telling-off/03.webp",
+      "analysis": {
+        "translation": "傻瓜；蠢人",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'fool' is standard American English, though as a direct insult it sounds a bit old-fashioned or biblical; it lives on strongly in fixed phrases like 'make a fool of yourself' and 'fool around'.",
+          "evidence": [
+            "Fixed expressions with 'fool' are everyday American speech; calling someone 'a fool' to their face sounds heavier and more formal than 'idiot'.",
+            "In African American English 'fool' is a common, often playful address ('quit playing, fool').",
+            "The verb 'to fool' (to trick) is very common: 'You can't fool me'.",
+            "Shared with British English, where it has the same senses."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fool",
+            "chinese": "傻瓜；蠢人",
+            "ipa": "/ful/",
+            "originalMeaning": "A person who acts unwisely or lacks good sense, or one who is easily tricked; also historically a court jester. As a verb, to deceive someone.",
+            "synonyms": [
+              "idiot",
+              "dope",
+              "simpleton",
+              "dupe"
+            ],
+            "antonyms": [
+              "sage",
+              "wise man"
+            ],
+            "examples": [
+              "He was a fool to quit his job before he had another one lined up.",
+              "Don't let the friendly email fool you; it's a scam."
+            ],
+            "historicalEvolution": "From Old French 'fol' (madman, jester), from Latin 'follis', a bellows or windbag, used mockingly for an empty-headed person. In English since the 1200s; the verb 'to fool' (to trick) followed in the 1500s."
+          },
+          {
+            "term": "make a fool of yourself",
+            "chinese": "出洋相；出丑",
+            "ipa": "/ˌmeɪk ə ˈful əv jɚˌsɛlf/",
+            "originalMeaning": "To behave in a way that makes you look silly or embarrassing in front of others; 'make a fool of someone' means to embarrass or trick them.",
+            "synonyms": [
+              "embarrass yourself",
+              "look ridiculous",
+              "humiliate yourself"
+            ],
+            "antonyms": [
+              "save face",
+              "keep your dignity"
+            ],
+            "examples": [
+              "I don't want to make a fool of myself on the dance floor at my sister's wedding.",
+              "He made a fool of himself by arguing with the referee on live TV."
+            ],
+            "historicalEvolution": "'Make a fool of' someone has been used since the 1600s, with 'fool' in its sense of a ridiculous person; the reflexive form with 'yourself' is the most common modern use."
+          },
+          {
+            "term": "fool around",
+            "chinese": "胡闹；瞎混；搞暧昧",
+            "ipa": "/ˌful əˈraʊnd/",
+            "originalMeaning": "To behave in a silly, unserious way or waste time; also, informally, to have casual sex or an affair. Context makes the meaning clear.",
+            "synonyms": [
+              "mess around",
+              "goof off",
+              "horse around"
+            ],
+            "antonyms": [
+              "get serious",
+              "buckle down"
+            ],
+            "examples": [
+              "Stop fooling around and finish your homework.",
+              "The kids were fooling around in the pool when the lifeguard blew the whistle."
+            ],
+            "historicalEvolution": "An American formation from the late 1800s, combining the verb 'fool' (to act foolishly) with 'around' meaning aimlessly; the sexual sense developed in the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈful/",
+          "fastIpa": "/ful/",
+          "carefulSpeakerGuide": "One syllable: FOOL. Bite the lower lip lightly for f, hold the long tense 'oo' of 'food', and finish with a dark l made with the back of the tongue raised; do not drop the l or turn it into 'o'.",
+          "fastSpeechFeatures": [
+            "The final l is dark and can sound like a short 'w'-ish glide after the vowel: /fuɫ/.",
+            "In 'fool around' the l links to the next vowel: /ˈfu.lə.ˈraʊnd/."
+          ],
+          "intonationAndChunking": "Alone it falls: FOOL↘. In 'make a FOOL of yourSELF' the main stress is on FOOL; in 'fool aROUND' the stress shifts to the particle.",
+          "keyDifference": "Keep the final dark l clearly; 'foo' without the l, or 'full' with a short vowel, are the two common errors."
+        },
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fool",
+              "explanation": "Plural 'fools'. Patterns: 'a fool', 'be a fool to do something', 'nobody's fool' (not easily tricked). Adjective 'foolish', noun 'foolishness'. Informal American 'fool' can also work before a noun: 'that fool dog'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "fool",
+              "explanation": "As a transitive verb: 'fool someone' (trick), 'fooled', 'fooling'. 'Fool someone into doing something' means to trick them into it. Intransitive in 'fool around' and 'fool with' (tamper with)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a wedding reception, a man in a loosened tie attempts an awkward dance move and slips, while guests at nearby tables laugh and cover their mouths; medium-wide shot, warm evening string lights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ful/"
+      }
     },
-    "usageNotes": "sap 还有树液义和『耗尽精力』的动词义（The heat sapped his energy）；本卡收的是骂人/调侃的人义。⚠️ 海报 IPA [sæp] 与美式读法一致，无订正。"
-   }
-  },
-  {
-   "id": "02",
-   "word": "idiot",
-   "chinese": "白痴",
-   "ipa": "ˈɪdiət",
-   "image": "vocab/telling-off/02.webp",
-   "analysis": {
-    "sense": "A stupid or foolish person; a strong insult for someone who has done something thoughtless.",
-    "definition": "A very stupid person, or someone who has just done something extremely foolish; one of the most common general insults in English.",
-    "forms": [
-     "idiots"
-    ],
-    "wordFamily": [
-     {
-      "word": "idiotic",
-      "pos": "adjective",
-      "chinese": "白痴般的；愚蠢的"
-     },
-     {
-      "word": "idiocy",
-      "pos": "noun",
-      "chinese": "愚蠢；白痴行为"
-     }
-    ],
-    "synonyms": [
-     "fool",
-     "moron",
-     "dummy"
-    ],
-    "antonyms": [
-     "genius",
-     "thinker"
-    ],
-    "confusables": [
-     "idiom",
-     "idiot savant"
-    ],
-    "examples": [
-     "I locked my keys in the car — I felt like a complete idiot.",
-     "Only an idiot would drive that fast on an icy road."
-    ],
-    "history": "源自希腊语 idiōtēs，本义是『普通平民、不担任公职的人』，经拉丁语 idiota（无学识的人）进入英语；因为『不懂公共事务』被引申为愚蠢，近代还曾被旧医学分类用作智力障碍的标签，这也是它今天冒犯性强的原因。",
-    "mnemonic": "idiot 和 idiom 只差一个字母结尾：一个是『白痴』、一个是『习语』——考试写错一个字母，意思就全反了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "粗俗",
-     "explanation": "强烈的侮辱词，且历史上与智力障碍标签有关；气头上朋友间偶尔脱口而出，但对陌生人、同事或孩子说都非常伤人，正式场合绝对禁用。"
+    {
+      "id": "04",
+      "word": "jerk",
+      "chinese": "混蛋",
+      "ipa": "/dʒɝk/",
+      "image": "vocab/telling-off/04.webp",
+      "analysis": {
+        "translation": "混蛋；讨厌鬼；混账东西",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'jerk' is the standard everyday American word for a rude, selfish or mean person; it criticizes behavior, not intelligence, and is mild enough for the office or around kids.",
+          "evidence": [
+            "Hugely common in American speech, sitcoms and advice columns ('My boss is a jerk').",
+            "It is the PG-rated choice; stronger versions with the same meaning are vulgar.",
+            "In British English the insult is understood but less common; Britons may say 'prat' or 'git'.",
+            "Unlike 'idiot', it does not imply stupidity: a brilliant person can be a jerk."
+          ]
+        },
+        "terms": [
+          {
+            "term": "jerk",
+            "chinese": "混蛋；讨厌鬼",
+            "ipa": "/dʒɝk/",
+            "originalMeaning": "A person who is rude, selfish, mean or inconsiderate toward others. Informal and mildly offensive; it targets bad behavior rather than lack of intelligence.",
+            "synonyms": [
+              "creep",
+              "louse",
+              "heel",
+              "pain"
+            ],
+            "antonyms": [
+              "sweetheart",
+              "nice guy",
+              "gentleman"
+            ],
+            "examples": [
+              "Some jerk took my parking spot while I was waiting with my blinker on.",
+              "I was a total jerk to my sister last night, so I'm calling to apologize."
+            ],
+            "historicalEvolution": "The insult appears in American slang in the 1930s; its origin is uncertain, perhaps from 'jerkwater', a backwoods town where trains stopped only to take on water, implying a hick. The verb 'jerk' (to pull suddenly) is older, from the 1500s."
+          },
+          {
+            "term": "jerk someone around",
+            "chinese": "耍弄某人；折腾某人",
+            "ipa": "/ˌdʒɝk ˈsʌmwʌn əˌraʊnd/",
+            "originalMeaning": "To treat someone unfairly by wasting their time, making false promises or repeatedly changing plans; informal American.",
+            "synonyms": [
+              "mess someone around",
+              "string someone along",
+              "give someone the runaround"
+            ],
+            "antonyms": [
+              "level with someone",
+              "be straight with someone"
+            ],
+            "examples": [
+              "The landlord has been jerking us around about fixing the heat for weeks.",
+              "Stop jerking me around and tell me if I got the job or not."
+            ],
+            "historicalEvolution": "Built on the literal verb 'jerk' (to pull suddenly back and forth), picturing someone yanked in different directions; recorded in American English from the mid-20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdʒɝk/",
+          "fastIpa": "/dʒɝk/",
+          "carefulSpeakerGuide": "One syllable: JERK. Begin with 'j' as in 'jam' with rounded lips, then the r-colored vowel of 'her' (ɝ) with the tongue bunched, and end with a clear k.",
+          "fastSpeechFeatures": [
+            "The vowel is fully r-colored throughout; there is no separate 'uh' before the r.",
+            "Final k is often unreleased before a consonant: 'jerk move' /dʒɝk̚ muv/."
+          ],
+          "intonationAndChunking": "Alone it falls: JERK↘. In 'what a JERK↘' and 'such a JERK↘' the stress lands on JERK; in 'JERK me aROUND' both the verb and particle are stressed.",
+          "keyDifference": "Say the r-colored vowel of 'bird', not 'jack' or 'jock'; and do not add 'kuh' at the end."
+        },
+        "grammar": {
+          "structure": "Countable noun (informal)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "jerk",
+              "explanation": "Plural 'jerks'. Patterns: 'a jerk', 'be a jerk to someone', 'be a jerk about something', 'act like a jerk'. Adjective 'jerky' means sudden and uneven ('jerky movements'), not rude, though 'jerkish' is sometimes heard. 'Beef jerky' is unrelated dried meat."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a crowded parking lot, a man in a sports car swerves into an open space just as a woman in a minivan with her turn signal on was about to take it; she throws up her hands behind the wheel; medium-wide shot, midday sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒɝk/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地最常见的通用骂人词之一，没有地区差异。",
-     "evidence": [
-      "美国日常对话中 idiot 是高频通用辱骂词",
-      "影视和新闻转述里都直接用 idiot 骂愚蠢行为"
-     ]
+    {
+      "id": "05",
+      "word": "moron",
+      "chinese": "蠢货",
+      "ipa": "/ˈmɔrɑn/",
+      "image": "vocab/telling-off/05.webp",
+      "analysis": {
+        "translation": "蠢货；白痴",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'moron' is a common American insult for someone acting very stupidly, harsher than 'fool' or 'dummy'; it was coined by an American psychologist and is used everywhere from traffic to talk radio.",
+          "evidence": [
+            "Coined in the US in 1910 as a clinical label; that use is long obsolete and only the insult remains.",
+            "Very common in heated speech and online comments; ruder than 'idiot' in tone.",
+            "Some people avoid it because of its history as a label for intellectual disability.",
+            "Understood and used in British English too, but its roots are American."
+          ]
+        },
+        "terms": [
+          {
+            "term": "moron",
+            "chinese": "蠢货；白痴",
+            "ipa": "/ˈmɔrɑn/",
+            "originalMeaning": "A very stupid person, or someone behaving with extremely poor judgment. A harsh, informal insult; originally a psychological term for mild intellectual disability.",
+            "synonyms": [
+              "idiot",
+              "imbecile",
+              "dimwit",
+              "nitwit"
+            ],
+            "antonyms": [
+              "genius",
+              "mastermind"
+            ],
+            "examples": [
+              "Some moron set off fireworks inside the apartment building.",
+              "I felt like a moron when I realized I'd been pushing a door marked pull."
+            ],
+            "historicalEvolution": "Coined in 1910 by the American psychologist Henry H. Goddard from Greek 'mōros' (foolish, dull) as a label for the mildest grade of intellectual disability. Within a few decades it had become a popular insult, and the clinical use was dropped."
+          },
+          {
+            "term": "total moron",
+            "chinese": "十足的蠢货",
+            "ipa": "/ˌtoʊɾəl ˈmɔrɑn/",
+            "originalMeaning": "An intensified insult meaning completely stupid; also used in self-mockery after an obvious mistake.",
+            "synonyms": [
+              "complete idiot",
+              "absolute moron"
+            ],
+            "antonyms": [
+              "genius"
+            ],
+            "examples": [
+              "My GPS sent me down a dirt road, and I followed it like a total moron.",
+              "He's not a total moron; he just never reads the instructions."
+            ],
+            "historicalEvolution": "Uses 'total' as an intensifier in the same pattern as 'total idiot' and 'total stranger', a pattern especially common in American speech since the mid-20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmɔr.ɑn/",
+          "fastIpa": "/ˈmɔrɑn/",
+          "carefulSpeakerGuide": "Two syllables: MOR-on. Stress the first. The first syllable is 'more' with a clear American r; the second is the open 'ah' of 'father' followed by n.",
+          "fastSpeechFeatures": [
+            "The r links straight into the second syllable: /ˈmɔ.rɑn/, never 'mo-ron' with a pause.",
+            "The second vowel may reduce slightly in fast speech: /ˈmɔrən/."
+          ],
+          "intonationAndChunking": "Alone it falls: MOR↘on. In 'you MORon↘' and 'what a MORon↘' the stress stays on the first syllable.",
+          "keyDifference": "Stress MOR, not 'mo-RON'; and make the first vowel the r-colored 'or' of 'more', not 'moo'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "moron",
+              "explanation": "Plural 'morons'. Patterns: 'a moron', 'you moron', 'feel like a moron'. Adjective 'moronic' (very stupid: 'a moronic idea'). Uncountable 'moronity' is rare; use 'stupidity' instead."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a frustrated driver leans out of his car window at a busy intersection, shouting at another car that has stopped across the crosswalk; pedestrians are forced to walk around it; medium shot, late afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɔrɑn/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈɪ di ət",
-     "fastIpa": "ˈɪdiət",
-     "notes": "重音在第一音节；中间 di 轻读，三音节别拖成『伊迪奥特』。"
+    {
+      "id": "06",
+      "word": "cretin",
+      "chinese": "笨蛋；白痴",
+      "ipa": "/ˈkriʔn̩/",
+      "image": "vocab/telling-off/06.webp",
+      "analysis": {
+        "translation": "白痴；蠢货",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans recognize 'cretin' as a harsh, somewhat literary insult, but it is far less common than 'idiot' or 'moron', and American pronunciation is KREE-tin, unlike British KRET-in.",
+          "evidence": [
+            "More typical of British insults, film villains and written invective than of everyday American arguments.",
+            "American dictionaries give /ˈkritn̩/ as the main pronunciation; /ˈkrɛtɪn/ is British.",
+            "Its origin as a label for congenital iodine-deficiency disorders makes it sound cruel to many speakers.",
+            "The medical term is obsolete; doctors now say 'congenital hypothyroidism'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "cretin",
+            "chinese": "白痴；蠢货",
+            "ipa": "/ˈkritn̩/",
+            "originalMeaning": "A stupid or contemptible person. An offensive, dated insult; originally a medical term for a person with stunted growth and intellectual disability caused by thyroid deficiency from birth.",
+            "synonyms": [
+              "idiot",
+              "imbecile",
+              "moron",
+              "halfwit"
+            ],
+            "antonyms": [
+              "genius",
+              "sage"
+            ],
+            "examples": [
+              "In the movie, the villain sneers at his henchman and calls him a cretin.",
+              "Only a cretin would post his home address and vacation dates online."
+            ],
+            "historicalEvolution": "From French 'crétin', from a Swiss French Alpine dialect word meaning 'Christian', used to stress that afflicted people were still human. English borrowed it in the late 1700s as a medical term; it became an insult in the 1900s as the medical use faded."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkri.tn̩/",
+          "fastIpa": "/ˈkriʔn̩/",
+          "carefulSpeakerGuide": "Two syllables: KREE-tn. Stress the first, with a long 'ee' as in 'tree'. The second syllable has almost no vowel: the tongue stays at the t position and releases through the nose into n.",
+          "fastSpeechFeatures": [
+            "The t before syllabic n is usually glottalized, as in 'button': /ˈkriʔn̩/.",
+            "No vowel is heard between t and n in natural American speech."
+          ],
+          "intonationAndChunking": "Alone it falls: CRE↘tin. In 'you CREtin↘' the stress stays on the first syllable.",
+          "keyDifference": "Say KREE-tn with a long 'ee' and a nasal release, like 'Cretan' or 'button'; 'kret-TEEN' or a full 'tin' sounds wrong in American English."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cretin",
+              "explanation": "Plural 'cretins'. Patterns: 'a cretin', 'you cretin'. Adjective 'cretinous' (stupid, contemptible) is literary. Because of its medical history, it is best kept for recognition rather than active use."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a dim, opulent office, a man in an expensive suit glares with contempt at a nervous henchman who has just knocked over a glass of wine onto important papers; medium shot, low moody lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkriʔn̩/"
+      }
     },
-    "usageNotes": "骂具体行为时美国人更常说 That was idiotic / an idiot move，比直接指着人骂 idiot 稍缓和；但本质仍是侮辱词，职场和课堂禁用。⚠️ 海报 IPA 与美式读法基本一致。"
-   }
-  },
-  {
-   "id": "03",
-   "word": "fool",
-   "chinese": "傻瓜",
-   "ipa": "fuːl",
-   "image": "vocab/telling-off/03.webp",
-   "analysis": {
-    "sense": "A person who acts unwisely or is easily tricked; also a verb meaning to trick someone.",
-    "definition": "Someone who behaves in a silly or unwise way, or who is easily deceived; as a verb, to fool someone is to trick them.",
-    "forms": [
-     "fools",
-     "fooled",
-     "fooling"
-    ],
-    "wordFamily": [
-     {
-      "word": "foolish",
-      "pos": "adjective",
-      "chinese": "愚蠢的"
-     },
-     {
-      "word": "foolproof",
-      "pos": "adjective",
-      "chinese": "万无一失的；傻瓜也不会用错的"
-     }
-    ],
-    "synonyms": [
-     "idiot",
-     "simpleton",
-     "dummy"
-    ],
-    "antonyms": [
-     "sage",
-     "wise person"
-    ],
-    "confusables": [
-     "full",
-     "foul"
-    ],
-    "examples": [
-     "Don't make a fool of yourself in front of everyone.",
-     "He fooled me into thinking the meeting was canceled."
-    ],
-    "history": "源自拉丁语 follis（风箱、皮囊），经古法语 fol 进入英语——脑袋像空皮囊一样空空的，就是 fool 最早的画面；中世纪宫廷里还有专职的 fool（弄臣），靠装傻逗乐，所以这个词天然带一点戏谑色彩。",
-    "mnemonic": "fool 的画面是宫廷小丑：帽子叮当响、专门出洋相——记住那个装傻逗乐的人，fool 就不会忘。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "最温和的『傻瓜』类词之一，语气可轻可重；April Fool 是愚人节固定说法，make a fool of yourself 是高频搭配。"
+    {
+      "id": "07",
+      "word": "imbecile",
+      "chinese": "蠢货；白痴",
+      "ipa": "/ˈɪmbəsəl/",
+      "image": "vocab/telling-off/07.webp",
+      "analysis": {
+        "translation": "蠢货；低能儿；白痴",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'imbecile' is understood and used by Americans as a strong insult, but it sounds formal and theatrical, the kind of word an angry professor or a cartoon villain uses rather than a typical driver in traffic.",
+          "evidence": [
+            "Its three syllables and Latin feel make it sound more educated and contemptuous than 'idiot'.",
+            "Formerly a clinical grade of intellectual disability; that use is obsolete and now considered offensive.",
+            "Also works as an adjective ('an imbecile decision'), though 'imbecilic' is more common.",
+            "Same meaning and register in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "imbecile",
+            "chinese": "蠢货；低能儿",
+            "ipa": "/ˈɪmbəsəl/",
+            "originalMeaning": "A very stupid person, or someone acting with absurd foolishness. A harsh, somewhat formal insult; formerly a clinical term for moderate intellectual disability.",
+            "synonyms": [
+              "idiot",
+              "moron",
+              "cretin",
+              "fool"
+            ],
+            "antonyms": [
+              "genius",
+              "intellectual"
+            ],
+            "examples": [
+              "The chef shouted that only an imbecile would put ketchup on a forty-dollar steak.",
+              "I'm not an imbecile; I know how to read a map."
+            ],
+            "historicalEvolution": "From Latin 'imbecillus' (weak, feeble), via French. It entered English in the 1500s as an adjective meaning physically weak, then 'weak-minded'. In the early 1900s it was a clinical category, and as that use was abandoned only the insult survived."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɪm.bə.səl/",
+          "fastIpa": "/ˈɪmbəsəl/",
+          "carefulSpeakerGuide": "Three syllables: IM-buh-sul. Stress the first. The middle and last vowels are weak schwas; end with a dark l. Some Americans say the last syllable as 'sill'.",
+          "fastSpeechFeatures": [
+            "The final syllable often becomes a syllabic l: /ˈɪmbəsl̩/.",
+            "The m and b are both made with the lips, so they flow together without a gap."
+          ],
+          "intonationAndChunking": "Alone it falls: IM↘becile. In 'you IMbecile↘' the main stress stays on the first syllable.",
+          "keyDifference": "Stress the first syllable and reduce the rest; avoid 'im-be-SEEL' with a stressed long final vowel."
+        },
+        "grammar": {
+          "structure": "Countable noun; also an adjective",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "imbecile",
+              "explanation": "Plural 'imbeciles'. Patterns: 'an imbecile', 'you imbecile'. Related forms: 'imbecilic' (adjective, very stupid), 'imbecility' (noun). As an adjective, 'imbecile' itself also appears before nouns: 'an imbecile remark'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a busy restaurant kitchen, a red-faced head chef in whites holds up a plate and berates a young line cook who stares at the floor; medium shot, bright fluorescent kitchen light with steam rising. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪmbəsəl/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，从日常口语到谚语（A fool and his money are soon parted）两地都在用。",
-     "evidence": [
-      "April Fools' Day 是美英共同的节日说法",
-      "美国口语里 Don't fool around 高频出现"
-     ]
+    {
+      "id": "08",
+      "word": "buffoon",
+      "chinese": "小丑",
+      "ipa": "/bəˈfun/",
+      "image": "vocab/telling-off/08.webp",
+      "analysis": {
+        "translation": "小丑；丑角；滑稽可笑的人",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans use 'buffoon' for someone, often a public figure, who acts in a loud, clownish, ridiculous way; it is common in political commentary and reviews and a little bookish in casual speech.",
+          "evidence": [
+            "Frequent in American opinion writing about politicians and celebrities who embarrass themselves.",
+            "Implies clownish behavior more than low intelligence.",
+            "In casual speech Americans often say 'clown' or 'goofball' instead.",
+            "Same meaning in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "buffoon",
+            "chinese": "小丑；滑稽可笑的人",
+            "ipa": "/bəˈfun/",
+            "originalMeaning": "A person who behaves in a ridiculous, clownish way, making themselves look foolish, especially when they should act seriously. Originally a professional jester or comic performer.",
+            "synonyms": [
+              "clown",
+              "fool",
+              "goofball",
+              "jester"
+            ],
+            "antonyms": [
+              "sage",
+              "statesman"
+            ],
+            "examples": [
+              "The senator came across as a buffoon after mangling basic facts during the debate.",
+              "My uncle plays the buffoon at every family party, wearing a lampshade by ten o'clock."
+            ],
+            "historicalEvolution": "From Italian 'buffone' (jester), from 'buffa' (a joke), related to 'buffare', to puff out the cheeks as clowns did. It came into English through French in the 1500s for a comic performer, and soon for anyone acting like one."
+          },
+          {
+            "term": "play the buffoon",
+            "chinese": "扮小丑；插科打诨",
+            "ipa": "/ˌpleɪ ðə bəˈfun/",
+            "originalMeaning": "To act deliberately silly or clownish, usually to entertain people or to avoid being taken seriously.",
+            "synonyms": [
+              "clown around",
+              "play the fool",
+              "ham it up"
+            ],
+            "antonyms": [
+              "act serious",
+              "keep a straight face"
+            ],
+            "examples": [
+              "He likes to play the buffoon in meetings, but his reports are sharp.",
+              "The talk-show host played the buffoon to put his nervous guest at ease."
+            ],
+            "historicalEvolution": "Follows the older pattern 'play the fool', in which 'play' means to act a role; recorded in English from the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/bə.ˈfun/",
+          "fastIpa": "/bəˈfun/",
+          "carefulSpeakerGuide": "Two syllables: buh-FOON. Stress the second, with a long 'oo' as in 'moon'. The first syllable is a weak schwa; do not say 'boo' or 'buff' at full strength.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a quick /bə/, so the word sounds almost like 'b'FOON'.",
+            "Final n is fully pronounced; it should not be dropped into a nasal vowel."
+          ],
+          "intonationAndChunking": "Alone it falls on the second syllable: buf↘FOON. In 'such a bufFOON↘' and 'play the bufFOON↘' the main stress stays on FOON.",
+          "keyDifference": "Put the stress on the second syllable; 'BUF-foon' with first-syllable stress is the most common learner error."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "buffoon",
+              "explanation": "Plural 'buffoons'. Patterns: 'a buffoon', 'act like a buffoon', 'play the buffoon'. Related: 'buffoonery' (uncountable, clownish behavior: 'the buffoonery in Congress'), 'buffoonish' (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a family backyard party, a middle-aged man wearing a lampshade on his head mugs and waves his arms while relatives laugh and roll their eyes; medium-wide shot, golden evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bəˈfun/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "f uː l",
-     "fastIpa": "fuːl",
-     "notes": "只有一个音节；uː 是长音，和 food 的 oo 一样，别读成短音的『富尔』。"
+    {
+      "id": "09",
+      "word": "dolt",
+      "chinese": "笨蛋",
+      "ipa": "/doʊlt/",
+      "image": "vocab/telling-off/09.webp",
+      "analysis": {
+        "translation": "笨蛋；蠢人",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'dolt' is understood in American English but sounds old-fashioned and literary; in conversation Americans more often say 'dummy', 'dope' or 'idiot'.",
+          "evidence": [
+            "Found mostly in writing, crossword puzzles and deliberately quaint insults.",
+            "Paints someone as dull and slow rather than mean.",
+            "The adjective 'doltish' is rarer still.",
+            "Same status in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dolt",
+            "chinese": "笨蛋；蠢人",
+            "ipa": "/doʊlt/",
+            "originalMeaning": "A slow-witted, dull person who seems unable to grasp things. A somewhat old-fashioned insult.",
+            "synonyms": [
+              "dunce",
+              "dimwit",
+              "blockhead",
+              "dummy"
+            ],
+            "antonyms": [
+              "genius",
+              "whiz"
+            ],
+            "examples": [
+              "The detective in the novel treats the local police chief as a lovable dolt.",
+              "Don't be a dolt; read the instructions before you plug it in."
+            ],
+            "historicalEvolution": "Recorded from the 1540s, probably a variant of obsolete 'dold' (stupid, dulled), related to 'dull'. Its meaning has stayed close to the original 'dull-minded person' ever since."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdoʊlt/",
+          "fastIpa": "/doʊlt/",
+          "carefulSpeakerGuide": "One syllable: DOLT, rhymes with 'bolt' and 'colt'. Glide the vowel from 'o' to 'oo' (oʊ), then a dark l and a light t. Keep both final consonants.",
+          "fastSpeechFeatures": [
+            "The dark l colors the vowel, so it sounds like /doʊɫt/.",
+            "Final t is often unreleased or glottalized at the end of a phrase: /doʊlʔ/."
+          ],
+          "intonationAndChunking": "Alone it falls: DOLT↘. In 'what a DOLT↘' and 'you DOLT↘' the stress lands on DOLT.",
+          "keyDifference": "Keep the l and the t both audible; 'dote' or 'doll' loses the word."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dolt",
+              "explanation": "Plural 'dolts'. Patterns: 'a dolt', 'you dolt'. Adjective 'doltish' (stupid, slow). It is not used as a verb or adjective itself."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a garage, a young man stares blankly at a half-assembled bookshelf with leftover screws scattered around him while an older woman reads the instruction booklet with a weary look; medium shot, soft overhead light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/doʊlt/"
+      }
     },
-    "usageNotes": "fool 作动词是『愚弄』：You fooled me! 是『你骗到我了』，带玩笑语气；fool around 是鬼混/瞎闹，别按字面理解。"
-   }
-  },
-  {
-   "id": "04",
-   "word": "jerk",
-   "chinese": "混蛋",
-   "ipa": "dʒɝk",
-   "image": "vocab/telling-off/04.webp",
-   "analysis": {
-    "sense": "A rude, selfish, or annoying person; the go-to American insult for bad behavior rather than low intelligence.",
-    "definition": "An unlikable person who behaves rudely or selfishly; in American English it criticizes how someone acts, not how smart they are.",
-    "forms": [
-     "jerks"
-    ],
-    "wordFamily": [
-     {
-      "word": "jerky",
-      "pos": "adjective",
-      "chinese": "一顿一顿的；抽动的（与骂人义无关）"
-     }
-    ],
-    "synonyms": [
-     "creep",
-     "jerk-off (vulgar)",
-     "brat"
-    ],
-    "antonyms": [
-     "gentleman",
-     "sweetheart"
-    ],
-    "confusables": [
-     "jerk (sudden pull)",
-     "beef jerky"
-    ],
-    "examples": [
-     "He cut in line and laughed about it — what a jerk.",
-     "Stop being a jerk and just apologize to her."
-    ],
-    "history": "jerk 本义是『猛地一拉、急抽』，来自动作词；20 世纪美国俚语先拿它指无足轻重的小人物，后来固定为『讨人厌的混蛋』——骂的是人品和行为，不是智商，这是它和 idiot 一类词最大的分工。",
-    "mnemonic": "jerk 原本是『猛拽一下』：混蛋就是那种突然拽你一下、把气氛弄坏的人——动作感就是记忆点。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "粗俗",
-     "explanation": "美式日常高频骂人词，强度中等：朋友间半开玩笑可用，对同事、上司或陌生人说就是明确的人身攻击，职场慎用。"
+    {
+      "id": "10",
+      "word": "nincompoop",
+      "chinese": "傻子",
+      "ipa": "/ˈnɪŋkəmpup/",
+      "image": "vocab/telling-off/10.webp",
+      "analysis": {
+        "translation": "傻子；笨蛋",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'nincompoop' is known to Americans, but it is old-fashioned and comic; people use it jokingly or to sound deliberately mild, as in cartoons and grandparents' scolding.",
+          "evidence": [
+            "The silly sound of the word makes the insult land as teasing rather than an attack.",
+            "Common in children's books, cartoons and playful banter, rare in genuine anger.",
+            "No regional difference; equally quaint in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "nincompoop",
+            "chinese": "傻子；笨蛋",
+            "ipa": "/ˈnɪŋkəmˌpup/",
+            "originalMeaning": "A foolish or silly person. An old-fashioned, humorous insult that sounds more teasing than cruel.",
+            "synonyms": [
+              "ninny",
+              "dope",
+              "goof",
+              "silly goose"
+            ],
+            "antonyms": [
+              "brain",
+              "genius"
+            ],
+            "examples": [
+              "My grandmother called the weatherman a nincompoop when it snowed on his 'sunny' forecast.",
+              "I locked my keys in the car again, like a total nincompoop."
+            ],
+            "historicalEvolution": "Recorded from the 1670s; its origin is uncertain. Samuel Johnson's guess that it came from Latin 'non compos mentis' (not of sound mind) is generally rejected; it may be a playful extension of the name 'Nicholas' or a nonsense coinage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnɪŋ.kəm.ˌpup/",
+          "fastIpa": "/ˈnɪŋkəmpup/",
+          "carefulSpeakerGuide": "Three syllables: NING-kum-poop. Main stress on the first, lighter stress on the last. The n before k becomes the 'ng' of 'sing'; the middle is a weak schwa; the end rhymes with 'hoop'.",
+          "fastSpeechFeatures": [
+            "The n assimilates to the following k: 'nin-' becomes /nɪŋ/.",
+            "The middle syllable reduces to /kəm/, and the m flows straight into the p."
+          ],
+          "intonationAndChunking": "Alone: NIN↘compoop, with a falling main stress on the first syllable and a secondary beat on POOP. In 'you NINcompoop↘' the main stress stays on NIN.",
+          "keyDifference": "Main stress on the first syllable and a weak middle; 'nin-COM-poop' with the stress in the middle sounds odd."
+        },
+        "grammar": {
+          "structure": "Countable noun (informal, humorous)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "nincompoop",
+              "explanation": "Plural 'nincompoops'. Patterns: 'a nincompoop', 'you nincompoop'. It has no common adjective or verb forms. The shortened, related-sounding 'ninny' is similarly quaint."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a cozy living room, an elderly woman in a cardigan points at the television and laughs while snow visibly falls outside the window behind her; medium shot, warm lamp light against a gray winter window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɪŋkəmpup/"
+      }
     },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "指『讨厌的人』是典型的美式用法，美国口语里骂行为差的人第一时间想到的就是 jerk。",
-     "evidence": [
-      "美国人骂插队、抢功劳的人最常用 jerk",
-      "美剧里 What a jerk! 是标志性台词"
-     ]
+    {
+      "id": "11",
+      "word": "blockhead",
+      "chinese": "木头脑袋",
+      "ipa": "/ˈblɑkhɛd/",
+      "image": "vocab/telling-off/11.webp",
+      "analysis": {
+        "translation": "木头脑袋；笨蛋",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans know 'blockhead' well, largely from Lucy's 'You blockhead!' in the Peanuts comics, but it is a dated, almost childlike insult today.",
+          "evidence": [
+            "Strongly linked in American memory to Charlie Brown and the Peanuts cartoons.",
+            "Sounds teasing and old-fashioned; adults rarely use it in real anger.",
+            "Implies stubborn slowness to understand.",
+            "Equally understood in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "blockhead",
+            "chinese": "木头脑袋；笨蛋",
+            "ipa": "/ˈblɑkˌhɛd/",
+            "originalMeaning": "A stupid or stubbornly slow person, as if their head were a solid block of wood. A mild, old-fashioned insult.",
+            "synonyms": [
+              "dunce",
+              "dimwit",
+              "numskull",
+              "knucklehead"
+            ],
+            "antonyms": [
+              "brain",
+              "whiz kid"
+            ],
+            "examples": [
+              "You blockhead, you put the milk in the cupboard again!",
+              "My brother called me a blockhead for trying to fix the outlet without turning off the power."
+            ],
+            "historicalEvolution": "Recorded from the 1540s, from 'block' (a wooden head-shaped form used by hat and wig makers) plus 'head'. The image of a wooden head standing in for a thinking one has kept the meaning steady for centuries."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈblɑk.ˌhɛd/",
+          "fastIpa": "/ˈblɑkhɛd/",
+          "carefulSpeakerGuide": "Two syllables: BLOCK-hed. Stress the first. 'Block' has the open 'ah' of 'father' in American English; 'head' keeps a clear h and the short 'e' of 'bed'.",
+          "fastSpeechFeatures": [
+            "The k is unreleased before h: /ˈblɑk̚hɛd/.",
+            "Final d is often unreleased at the end of a phrase."
+          ],
+          "intonationAndChunking": "Alone: BLOCK↘head, falling on the first syllable. In 'you BLOCKhead↘' the stress stays on BLOCK.",
+          "keyDifference": "Use the American 'ah' vowel in 'block' (not the British rounded 'o') and keep the h in 'head'."
+        },
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "blockhead",
+              "explanation": "Plural 'blockheads'. A closed compound written as one word. Patterns: 'a blockhead', 'you blockhead'. Adjective 'blockheaded' is rare."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a kitchen, a teenage girl holds up a milk carton she has just found in the pantry and stares in exasperation at her younger brother, who shrugs sheepishly; medium shot, bright morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈblɑkhɛd/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "dʒ ɝ k",
-     "fastIpa": "dʒɝk",
-     "notes": "只有一个音节；中间是儿化元音 /ɝ/，带 r 音，别按海报的英式写法读成不带 r 的长音。"
+    {
+      "id": "12",
+      "word": "knucklehead",
+      "chinese": "榆木脑袋",
+      "ipa": "/ˈnʌkl̩hɛd/",
+      "image": "vocab/telling-off/12.webp",
+      "analysis": {
+        "translation": "笨蛋；榆木脑袋；冒失鬼",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'knucklehead' is a classic American word for someone who keeps doing dumb or reckless things; it is usually affectionate or exasperated rather than truly hostile.",
+          "evidence": [
+            "Typical of American parents, coaches and older relatives scolding kids or friends ('Okay, knuckleheads, settle down').",
+            "Much milder than 'moron'; often signals fondness.",
+            "Of American origin and far less used in British English.",
+            "The Three Stooges-style slapstick image fits it well."
+          ]
+        },
+        "terms": [
+          {
+            "term": "knucklehead",
+            "chinese": "笨蛋；冒失鬼",
+            "ipa": "/ˈnʌkəlˌhɛd/",
+            "originalMeaning": "A person who acts stupidly or recklessly, especially one who keeps making the same kind of dumb mistake. Informal American, often affectionate or exasperated.",
+            "synonyms": [
+              "goofball",
+              "bonehead",
+              "doofus",
+              "numskull"
+            ],
+            "antonyms": [
+              "brain",
+              "smart cookie"
+            ],
+            "examples": [
+              "Some knucklehead tried to jump the creek on his bike and landed right in the mud.",
+              "The coach told his knuckleheads to stop goofing off and run the drill again."
+            ],
+            "historicalEvolution": "An American coinage recorded from the 1940s, combining 'knuckle' and 'head' to suggest a head as hard and empty as a knuckle bone. It spread through military and popular slang and has kept a jokey, scolding tone."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnʌ.kəl.ˌhɛd/",
+          "fastIpa": "/ˈnʌkl̩hɛd/",
+          "carefulSpeakerGuide": "Three beats: NUCK-ul-hed. Stress the first. The k is silent; start with n. The middle is a syllabic l, and 'head' keeps its h.",
+          "fastSpeechFeatures": [
+            "The middle syllable becomes a syllabic dark l with no vowel: /ˈnʌkl̩/.",
+            "The h of 'head' may weaken but usually stays audible."
+          ],
+          "intonationAndChunking": "Alone: KNUCK↘lehead, with the fall on the first syllable. In 'you KNUCKlehead↘' and 'those KNUCKleheads' the stress stays on KNUCK.",
+          "keyDifference": "Do not pronounce the k in 'kn'; start straight with n, and use the short 'uh' vowel of 'cup'."
+        },
+        "grammar": {
+          "structure": "Countable noun (compound, informal)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "knucklehead",
+              "explanation": "Plural 'knuckleheads'. Written as one word. Patterns: 'a knucklehead', 'you knucklehead', 'a bunch of knuckleheads'. Compare 'knuckle down' (to start working hard), which is unrelated in meaning."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage boy sits mud-splattered in a shallow creek beside his overturned bike while his friends on the bank laugh and one films on a phone; medium-wide shot, late afternoon sunlight through trees. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnʌkl̩hɛd/"
+      }
     },
-    "usageNotes": "⚠️ 海报 IPA 写成 [dʒə:rk]，偏英式标法，本卡按美式儿化音订正为 dʒɝk。jerk 还可指牛肉干（beef jerky）和猛拉动作，靠语境区分。"
-   }
-  },
-  {
-   "id": "05",
-   "word": "moron",
-   "chinese": "蠢货",
-   "ipa": "ˈmɔrɑn",
-   "image": "vocab/telling-off/05.webp",
-   "analysis": {
-    "sense": "A very stupid person; a harsh insult, stronger and ruder than fool.",
-    "definition": "A stupid person; originally a clinical label, now a common but harsh insult for someone acting with very poor judgment.",
-    "forms": [
-     "morons"
-    ],
-    "wordFamily": [
-     {
-      "word": "moronic",
-      "pos": "adjective",
-      "chinese": "蠢得离谱的"
-     }
-    ],
-    "synonyms": [
-     "idiot",
-     "imbecile",
-     "dimwit"
-    ],
-    "antonyms": [
-     "genius",
-     "brain"
-    ],
-    "confusables": [
-     "moron (Welsh surname)",
-     "moronic"
-    ],
-    "examples": [
-     "Some moron left the freezer door open all night.",
-     "The plan was so moronic that nobody took it seriously."
-    ],
-    "history": "moron 是 1910 年美国心理学家 Henry Goddard 造出来的词，借希腊语 mōros（愚钝的），用作旧智力分级里的一个等级名；等级制度废弃后，词留在了日常语言里变成骂人话，所以它和 idiot、imbecile 一样带着旧医学标签的冒犯底色。",
-    "mnemonic": "moron 里的 mor- 和 mortal 的『钝重感』无关，记画面就行：1910 年美国实验室里被钉在分级表上的标签词——来历越正式，今天骂人越扎人。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "粗俗",
-     "explanation": "强烈的侮辱词，且源于旧智力障碍分级；朋友间发火时偶见，但对任何人都属于人身攻击，正式和职场场合禁用。"
+    {
+      "id": "13",
+      "word": "numskull",
+      "chinese": "蠢人",
+      "ipa": "/ˈnʌmskʌl/",
+      "image": "vocab/telling-off/13.webp",
+      "analysis": {
+        "translation": "蠢人；笨蛋",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans know 'numskull' (more often spelled 'numbskull' in American writing) as a dated, comic insult for a dull, stupid person; it belongs to cartoons and playful teasing more than real arguments.",
+          "evidence": [
+            "Both spellings are standard; 'numbskull' is the more common one in current American usage.",
+            "Sounds old-fashioned and slapstick, like 'blockhead' or 'knucklehead'.",
+            "Used in British English with the same tone."
+          ]
+        },
+        "terms": [
+          {
+            "term": "numskull",
+            "chinese": "蠢人；笨蛋",
+            "ipa": "/ˈnʌmˌskʌl/",
+            "originalMeaning": "A stupid, slow-witted person, as if their skull were numb and empty. A mild, old-fashioned, often comic insult; also spelled 'numbskull'.",
+            "synonyms": [
+              "blockhead",
+              "dimwit",
+              "knucklehead",
+              "dunce"
+            ],
+            "antonyms": [
+              "brain",
+              "genius"
+            ],
+            "examples": [
+              "Which numskull left the freezer door open all night?",
+              "In the cartoon, the cat calls the dog a numskull every time he falls for the same trick."
+            ],
+            "historicalEvolution": "Recorded from the early 1700s, from 'numb' (lacking feeling) plus 'skull'. The spelling without b reflects the pronunciation; both forms have been used since the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnʌm.ˌskʌl/",
+          "fastIpa": "/ˈnʌmskʌl/",
+          "carefulSpeakerGuide": "Two syllables: NUM-skull. Stress the first. The b in 'numb' is silent. Both vowels are the short 'uh' of 'cup', and the word ends in a dark l.",
+          "fastSpeechFeatures": [
+            "The m runs directly into the sk cluster with no vowel inserted: /nʌmskʌl/.",
+            "Final dark l: /skʌɫ/."
+          ],
+          "intonationAndChunking": "Alone: NUM↘skull, falling on the first syllable. In 'you NUMskull↘' the stress stays on NUM.",
+          "keyDifference": "Keep 'sk' as a tight cluster without a vowel ('num-suh-kull' is wrong) and end with a clear l."
+        },
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "numskull",
+              "explanation": "Plural 'numskulls' (or 'numbskulls'). Written as one word. Patterns: 'a numskull', 'you numskull'. Choose one spelling and keep it consistent in a piece of writing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in the morning, a man in pajamas stands in front of a wide-open freezer with dripping ice cream cartons, turning to glare toward his roommates' rooms; medium shot, cool early daylight from a kitchen window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnʌmskʌl/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "虽由美国学者造词，但早已是美英通用的日常辱骂词，两地都常用。",
-     "evidence": [
-      "美国日常骂人话里 moron 频率很高",
-      "英美影视中都直接用 moron 骂蠢行"
-     ]
+    {
+      "id": "14",
+      "word": "dimwit",
+      "chinese": "蠢材",
+      "ipa": "/ˈdɪmwɪt/",
+      "image": "vocab/telling-off/14.webp",
+      "analysis": {
+        "translation": "蠢材；笨蛋",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'dimwit' is an American-born, mildly old-fashioned insult for someone slow to understand; the adjective 'dim-witted' is common in writing.",
+          "evidence": [
+            "First recorded in American English in the 1920s.",
+            "Milder than 'moron'; sounds a little cartoonish today.",
+            "The adjective 'dim' alone ('He's a bit dim') is more common in British English.",
+            "'Dim-witted' appears often in American reviews and journalism."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dimwit",
+            "chinese": "蠢材；笨蛋",
+            "ipa": "/ˈdɪmˌwɪt/",
+            "originalMeaning": "A person who is not very intelligent or is slow to understand. Informal and mildly insulting.",
+            "synonyms": [
+              "dope",
+              "nitwit",
+              "halfwit",
+              "dummy"
+            ],
+            "antonyms": [
+              "brain",
+              "whiz"
+            ],
+            "examples": [
+              "The movie's villain surrounds himself with dimwits who can't follow a simple plan.",
+              "Only a dimwit would reply-all to complain about the boss."
+            ],
+            "historicalEvolution": "An American coinage of the 1920s from 'dim' (not bright) and 'wit' (intelligence), picturing a mind glowing only faintly. The adjective 'dim-witted' arose around the same time."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdɪm.ˌwɪt/",
+          "fastIpa": "/ˈdɪmwɪt/",
+          "carefulSpeakerGuide": "Two syllables: DIM-wit. Stress the first. Both vowels are the short, lax 'i' of 'sit'. 'Wit' starts with rounded lips for w, not teeth on lip for v.",
+          "fastSpeechFeatures": [
+            "Final t is often glottalized: /ˈdɪmwɪʔ/.",
+            "The m flows straight into w with the lips staying close together."
+          ],
+          "intonationAndChunking": "Alone: DIM↘wit, falling on the first syllable. In 'you DIMwit↘' the stress stays on DIM.",
+          "keyDifference": "Say w with rounded lips, not v; 'dim-vit' is a common Chinese-speaker error."
+        },
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dimwit",
+              "explanation": "Plural 'dimwits'. Written as one word. Adjective 'dim-witted' (hyphenated): 'a dim-witted plan'. Similar compounds: 'nitwit', 'halfwit'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an open-plan office, a young employee stares in horror at his laptop screen after hitting send, while two coworkers behind him exchange wide-eyed looks; medium shot, cool fluorescent office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɪmwɪt/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈmɔ rɑn",
-     "fastIpa": "ˈmɔrɑn",
-     "notes": "重音在第一音节；美式读法第一音节是 /mɔr/ 带 r 音，别按海报的长音标法拖长。"
+    {
+      "id": "15",
+      "word": "simpleton",
+      "chinese": "头脑简单的人",
+      "ipa": "/ˈsɪmpl̩tn̩/",
+      "image": "vocab/telling-off/15.webp",
+      "analysis": {
+        "translation": "头脑简单的人；傻瓜",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans understand 'simpleton' as a person who is foolish and gullible, but the word is dated and bookish; in speech people say 'sucker', 'rube' or 'idiot'.",
+          "evidence": [
+            "Mostly found in literature, period dramas and deliberately old-fashioned insults.",
+            "Stresses naive, simple thinking and gullibility rather than rudeness.",
+            "Same meaning and register in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "simpleton",
+            "chinese": "头脑简单的人；傻瓜",
+            "ipa": "/ˈsɪmpəltən/",
+            "originalMeaning": "A foolish, gullible person who lacks common sense and judgment and is easily fooled. Old-fashioned and condescending.",
+            "synonyms": [
+              "fool",
+              "dupe",
+              "rube",
+              "dunce"
+            ],
+            "antonyms": [
+              "sophisticate",
+              "shrewd operator"
+            ],
+            "examples": [
+              "The con artist treated every customer as a simpleton who would believe anything.",
+              "He's no simpleton; he just likes to let people underestimate him."
+            ],
+            "historicalEvolution": "Recorded from the 1650s, formed from 'simple' in its older sense of 'foolish, lacking intelligence' plus the jocular ending '-ton', as in surnames like Singleton. It has kept the same meaning since."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɪm.pəl.tən/",
+          "fastIpa": "/ˈsɪmpl̩tn̩/",
+          "carefulSpeakerGuide": "Three syllables: SIM-pul-tun. Stress the first. The second and third syllables are weak: a syllabic l and then 'tn' with almost no vowel.",
+          "fastSpeechFeatures": [
+            "The last syllable reduces to a syllabic n: /tn̩/, sometimes with a glottal t.",
+            "The middle syllable is a syllabic dark l: /pl̩/."
+          ],
+          "intonationAndChunking": "Alone: SIM↘pleton, falling on the first syllable. In 'a SIMpleton↘' and 'no SIMpleton' the stress stays on SIM.",
+          "keyDifference": "Stress only the first syllable and reduce the rest; avoid a full 'TON' at the end."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "simpleton",
+              "explanation": "Plural 'simpletons'. Patterns: 'a simpleton', 'treat someone like a simpleton'. Related: 'simple-minded' (adjective). It is not used as an adjective itself."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a street-corner card table, a smooth-talking hustler shuffles cups while a wide-eyed, eager young man in a farm jacket hands over a bill, onlookers smirking behind him; medium shot, bright midday city light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪmpl̩tn̩/"
+      }
     },
-    "usageNotes": "⚠️ 海报 IPA 写成 ['mo:rɑ:n]，带长音标记，本卡按标准美式读法订正为 ˈmɔrɑn。形容词 moronic 常用来骂方案、言论：a moronic idea。"
-   }
-  },
-  {
-   "id": "06",
-   "word": "cretin",
-   "chinese": "笨蛋；白痴",
-   "ipa": "ˈkritɪn",
-   "image": "vocab/telling-off/06.webp",
-   "analysis": {
-    "sense": "A stupid, unpleasant person; a dated, offensive insult — not a medical term in modern everyday use.",
-    "definition": "An offensive word for a stupid person; it comes from an old medical name for a congenital thyroid condition, which is exactly why it sounds dated and cruel today.",
-    "forms": [
-     "cretins"
-    ],
-    "wordFamily": [
-     {
-      "word": "cretinous",
-      "pos": "adjective",
-      "chinese": "愚蠢透顶的"
-     }
-    ],
-    "synonyms": [
-     "moron",
-     "imbecile",
-     "idiot"
-    ],
-    "antonyms": [
-     "genius"
-    ],
-    "confusables": [
-     "cretinism (old medical term)"
-    ],
-    "examples": [
-     "Ignore him — he's acting like a complete cretin.",
-     "That cretin parked right across two spaces."
-    ],
-    "history": "cretin 源自法语阿尔卑斯方言 crétin，上溯拉丁语 christianus（基督徒）——旧时对先天甲状腺功能低下患者的一种委婉称呼，意为『也是人』；后来病名义退出医学，这个词只剩下骂人义，且因为牵涉疾病，今天用它非常冒犯、也显得老派。",
-    "mnemonic": "cretin 的词源最反转：它本是出于善意的委婉词，最后却变成了骂人话——记住这个反转，词义和它的『禁用感』一起记牢。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "粗俗",
-     "explanation": "带疾病歧视底色的老派侮辱词，现代美国日常已不常用；说出来既伤人又显得过时，了解即可，不建议主动使用。"
+    {
+      "id": "16",
+      "word": "clod",
+      "chinese": "呆子",
+      "ipa": "/klɑd/",
+      "image": "vocab/telling-off/16.webp",
+      "analysis": {
+        "translation": "呆子；笨拙迟钝的人",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans recognize 'clod' as an old-fashioned insult for a dull, clumsy or insensitive person, though it is far less common than 'oaf' or 'klutz' today.",
+          "evidence": [
+            "Mostly literary or teasing; heard in older films and from older speakers.",
+            "Implies both slowness and a lack of tact or grace.",
+            "The literal sense, a clod of dirt, is still common ('clods of earth').",
+            "'Clodhopper' is a related, similarly dated word for a clumsy rustic or a heavy shoe."
+          ]
+        },
+        "terms": [
+          {
+            "term": "clod",
+            "chinese": "呆子；笨拙迟钝的人",
+            "ipa": "/klɑd/",
+            "originalMeaning": "A dull, clumsy or insensitive person. Figurative use of the literal sense, a lump of earth or clay. Old-fashioned and mildly insulting.",
+            "synonyms": [
+              "oaf",
+              "lout",
+              "lummox",
+              "klutz"
+            ],
+            "antonyms": [
+              "sophisticate",
+              "charmer"
+            ],
+            "examples": [
+              "He's a sweet clod who never notices when he's hurt someone's feelings.",
+              "The farmer kicked a clod of dirt off his boot before stepping onto the porch."
+            ],
+            "historicalEvolution": "Old English had 'clod-' in compounds; 'clod' is a variant of 'clot', a lump. In the 1500s it was applied to a dull, boorish person, comparing them to a heavy lump of earth."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈklɑd/",
+          "fastIpa": "/klɑd/",
+          "carefulSpeakerGuide": "One syllable: KLOD, with the American 'ah' vowel of 'father'. Keep the k-l cluster tight with no vowel between, and end with a d you can feel, not a t.",
+          "fastSpeechFeatures": [
+            "Final d is often unreleased at the end of a phrase: /klɑd̚/.",
+            "The l is clear and comes right after k: /kl/ without an extra vowel."
+          ],
+          "intonationAndChunking": "Alone it falls: CLOD↘. In 'you CLOD↘' and 'a CLOD of DIRT' the stress lands on CLOD.",
+          "keyDifference": "Use the open American 'ah' and a voiced d; 'klot' or 'kuh-lod' are the usual mistakes."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "clod",
+              "explanation": "Plural 'clods'. For a person: 'a clod', 'you clod'. For earth: 'a clod of dirt/earth/mud'. Adjective 'cloddish' (clumsy, boorish) is rare."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a dinner party, a large man cheerfully talks with his mouth full while his date beside him looks mortified and other guests stare; medium shot, warm candlelight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/klɑd/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英都认识这个词，但两地现代口语里都已老派少用；不是英式专有词，是共有但过时的辱骂词。",
-     "evidence": [
-      "美英词典均收录 cretin 的骂人义",
-      "现代美式口语更常用 moron 或 idiot 代替它"
-     ]
+    {
+      "id": "17",
+      "word": "oaf",
+      "chinese": "呆笨的人",
+      "ipa": "/oʊf/",
+      "image": "vocab/telling-off/17.webp",
+      "analysis": {
+        "translation": "笨手笨脚的人；蠢笨的大块头",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans use 'oaf' for a clumsy, awkward, often big person with more size than sense or manners; it is a mild, slightly old-fashioned insult, especially in 'clumsy oaf' and 'big oaf'.",
+          "evidence": [
+            "Most often heard in the set phrases 'clumsy oaf' and 'big oaf'.",
+            "Mild enough for teasing; often said self-mockingly ('Sorry, I'm such an oaf').",
+            "The adjective 'oafish' is common in American reviews and journalism.",
+            "Same meaning in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "oaf",
+            "chinese": "笨手笨脚的人；呆笨的大个子",
+            "ipa": "/oʊf/",
+            "originalMeaning": "A clumsy, stupid or boorish person, usually imagined as a big, lumbering man. Informal and mildly insulting.",
+            "synonyms": [
+              "lummox",
+              "klutz",
+              "clod",
+              "lout"
+            ],
+            "antonyms": [
+              "gentleman",
+              "sophisticate"
+            ],
+            "examples": [
+              "Sorry, I'm such an oaf; let me pay for that glass.",
+              "Some oaf at the concert kept stepping on my feet."
+            ],
+            "historicalEvolution": "From the 1620s, a variant of 'auf' or 'ouphe', meaning an elf's child, from Old Norse 'álfr' (elf). It first meant a changeling, a misshapen or slow child believed to have been left by elves, then any clumsy fool."
+          },
+          {
+            "term": "clumsy oaf",
+            "chinese": "笨手笨脚的家伙",
+            "ipa": "/ˌklʌmzi ˈoʊf/",
+            "originalMeaning": "A set phrase for a person who keeps bumping into or breaking things; often used in exasperation or self-mockery.",
+            "synonyms": [
+              "klutz",
+              "butterfingers",
+              "bull in a china shop"
+            ],
+            "antonyms": [
+              "graceful person"
+            ],
+            "examples": [
+              "You clumsy oaf, you just knocked my coffee all over the keyboard!",
+              "I felt like a clumsy oaf on my first day of salsa class."
+            ],
+            "historicalEvolution": "A natural pairing of 'clumsy' with 'oaf' that became a stock phrase in the 1800s, since clumsiness was the core image of the noun."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊf/",
+          "fastIpa": "/oʊf/",
+          "carefulSpeakerGuide": "One syllable: OAF, rhymes with 'loaf'. Glide the vowel from 'o' to 'oo' (oʊ) and finish with a clear f from the upper teeth on the lower lip.",
+          "fastSpeechFeatures": [
+            "After 'an' the n links straight into the vowel: 'an oaf' sounds like /ə ˈnoʊf/.",
+            "Final f is held briefly and not followed by a vowel."
+          ],
+          "intonationAndChunking": "Alone it falls: OAF↘. In 'you CLUMsy OAF↘' and 'such an OAF↘' the strongest stress lands on OAF.",
+          "keyDifference": "Make the gliding oʊ, not a flat 'aw', and do not drop or soften the final f."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "oaf",
+              "explanation": "Plural 'oafs' (the old plural 'oaves' is now rare). Patterns: 'an oaf', 'a big oaf', 'a clumsy oaf'. Adjective 'oafish' (clumsy, boorish): 'oafish behavior'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a crowded coffee shop, a tall, broad man turning with his backpack knocks a full cup off a small table, coffee splashing, as the seated woman jerks back; medium shot, soft daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊf/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈkri tɪn",
-     "fastIpa": "ˈkritɪn",
-     "notes": "重音在第一音节；美式常见读法是 /ˈkritɪn/，也有人读 /ˈkrɛtɪn/，两种都被词典收录。"
+    {
+      "id": "18",
+      "word": "lout",
+      "chinese": "粗人",
+      "ipa": "/laʊt/",
+      "image": "vocab/telling-off/18.webp",
+      "analysis": {
+        "translation": "粗人；粗鲁无礼的家伙",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — but 'lout' is more typical of British English; Americans understand it and use it in writing, while in speech they more often say 'jerk', 'thug' or 'boor' for a rude, aggressive man.",
+          "evidence": [
+            "British press phrases like 'lager lout' and 'football louts' have no common American equivalent.",
+            "In American English the adjective 'loutish' appears more often than the noun, mainly in journalism.",
+            "It targets rough, aggressive manners rather than intelligence.",
+            "American speakers reach first for 'jerk' or 'boor' in everyday talk."
+          ]
+        },
+        "terms": [
+          {
+            "term": "lout",
+            "chinese": "粗人；粗鲁无礼的家伙",
+            "ipa": "/laʊt/",
+            "originalMeaning": "A rude, aggressive or ill-mannered man or boy whose behavior is rough and inconsiderate. Disapproving; more common in British than American English.",
+            "synonyms": [
+              "boor",
+              "thug",
+              "brute",
+              "yob"
+            ],
+            "antonyms": [
+              "gentleman"
+            ],
+            "examples": [
+              "A group of drunken louts was shouting at passersby outside the stadium.",
+              "The review called the main character a lout who treats waiters like servants."
+            ],
+            "historicalEvolution": "Recorded from the 1540s; the origin is uncertain, possibly from the old verb 'lout' (to bow, stoop), from Old English 'lūtan', or from a related Old Norse word meaning 'bent down'. The sense moved from an awkward bumpkin to a rough, ill-mannered man."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlaʊt/",
+          "fastIpa": "/laʊt/",
+          "carefulSpeakerGuide": "One syllable: LOUT, rhymes with 'shout'. Start with a clear l (tongue tip behind the teeth, not an n or r), glide 'ah' to 'oo' (aʊ), and finish with t.",
+          "fastSpeechFeatures": [
+            "Final t is glottalized or unreleased at the end of a phrase: /laʊʔ/.",
+            "Before a vowel the t can flap: 'a lout at the bar' /ə ˈlaʊɾ ət ðə bɑr/."
+          ],
+          "intonationAndChunking": "Alone it falls: LOUT↘. In 'drunken LOUTS↘' the main stress falls on LOUTS.",
+          "keyDifference": "Keep the l clearly an l, not n or r, and make the full aʊ glide of 'out'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "lout",
+              "explanation": "Plural 'louts'. Usually describes men or boys. Patterns: 'a lout', 'drunken louts'. Adjective 'loutish' (rude, aggressive): 'loutish behavior'. Uncountable 'loutishness'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: outside a sports bar at night, several rowdy young men in jerseys shout and jostle on the sidewalk while an older couple steps into the street to avoid them; medium-wide shot, neon and streetlight glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/laʊt/"
+      }
     },
-    "usageNotes": "⚠️ 海报 gloss 写『呆小病患者』，那是它过时的医学来源义，不是今天骂人时的意思；本卡 chinese 订正为『笨蛋；白痴』，医学来源只在词源里说明，切勿拿它称呼真正的患者。"
-   }
-  },
-  {
-   "id": "07",
-   "word": "imbecile",
-   "chinese": "蠢货；白痴",
-   "ipa": "ˈɪmbəsɪl",
-   "image": "vocab/telling-off/07.webp",
-   "analysis": {
-    "sense": "A stupid person; a formal-sounding but harsh insult, also usable as an adjective.",
-    "definition": "A person behaving very stupidly; like moron, it began as an old clinical grade and survives today only as an insult and as an adjective meaning idiotic.",
-    "forms": [
-     "imbeciles"
-    ],
-    "wordFamily": [
-     {
-      "word": "imbecilic",
-      "pos": "adjective",
-      "chinese": "愚蠢至极的"
-     },
-     {
-      "word": "imbecility",
-      "pos": "noun",
-      "chinese": "愚蠢；低能（旧）"
-     }
-    ],
-    "synonyms": [
-     "moron",
-     "idiot",
-     "halfwit"
-    ],
-    "antonyms": [
-     "genius",
-     "thinker"
-    ],
-    "confusables": [
-     "imbecile (adjective use)"
-    ],
-    "examples": [
-     "You imbecile — you deleted the only copy of the file!",
-     "The committee called the proposal imbecilic and sent it back."
-    ],
-    "history": "源自拉丁语 imbecillus（虚弱的），本义是身体或心智『弱』；近代曾被旧智力分级用作等级名，废弃后只剩骂人义。它的拼写和发音都偏『书面』，所以骂出口时有一种冷冷的、居高临下的刻薄感。",
-    "mnemonic": "imbecile 听起来像穿着西装骂人：越是发音一本正经，刻薄感越强——记住这种『冷骂』的气质就记住了它。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "粗俗",
-     "explanation": "强烈的侮辱词，源于旧智力障碍分级；语气刻薄正式，日常口头吵架反而少见，多出现在书面吐槽和影视台词里。"
+    {
+      "id": "19",
+      "word": "bozo",
+      "chinese": "蠢人",
+      "ipa": "/ˈboʊzoʊ/",
+      "image": "vocab/telling-off/19.webp",
+      "analysis": {
+        "translation": "蠢人；笨蛋；跳梁小丑",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'bozo' is an American put-down for a foolish, incompetent or ridiculous person, colored by Bozo the Clown; it is informal, dismissive and slightly old-fashioned.",
+          "evidence": [
+            "Bozo the Clown was a famous American children's TV character from the late 1940s on.",
+            "Used dismissively for people one doesn't take seriously ('some bozo in accounting').",
+            "Rare in British English.",
+            "Mild and jokey rather than vulgar."
+          ]
+        },
+        "terms": [
+          {
+            "term": "bozo",
+            "chinese": "蠢人；笨蛋",
+            "ipa": "/ˈboʊzoʊ/",
+            "originalMeaning": "A foolish, incompetent or ridiculous person whom one does not take seriously. Informal American slang with a clownish, dismissive flavor.",
+            "synonyms": [
+              "clown",
+              "doofus",
+              "goofball",
+              "dope"
+            ],
+            "antonyms": [
+              "pro",
+              "expert"
+            ],
+            "examples": [
+              "Some bozo in IT reset everyone's password on a Friday afternoon.",
+              "Don't listen to those bozos; they've never run a business."
+            ],
+            "historicalEvolution": "Recorded in American slang from the 1910s–20s for a fellow or guy, of uncertain origin. The clown character Bozo, created for children's records in 1946 and later a long-running TV show, reinforced the sense of a ridiculous fool."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈboʊ.zoʊ/",
+          "fastIpa": "/ˈboʊzoʊ/",
+          "carefulSpeakerGuide": "Two syllables: BOH-zoh. Stress the first. Both vowels glide from 'o' to 'oo' (oʊ). The middle consonant is a buzzing z, not s.",
+          "fastSpeechFeatures": [
+            "The second syllable is slightly shorter and lower in pitch.",
+            "In the plural 'bozos' both z sounds are voiced: /ˈboʊzoʊz/."
+          ],
+          "intonationAndChunking": "Alone: BO↘zo, falling on the first syllable. In 'some BOzo↘' and 'those BOzos↘' the stress stays on BO.",
+          "keyDifference": "Voice the z; 'bo-so' with an s sounds wrong."
+        },
+        "grammar": {
+          "structure": "Countable noun (informal)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bozo",
+              "explanation": "Plural 'bozos'. Patterns: 'a bozo', 'some bozo', 'you bozo'. Often preceded by 'some' to show contempt for an unnamed person."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an office on a Friday afternoon, several frustrated employees stand around a locked-out computer screen while a sheepish IT worker in a lanyard raises his hands apologetically; medium shot, warm late-day light through blinds. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈboʊzoʊ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；形容词 imbecilic 在美国评论写作里尤其常见。",
-     "evidence": [
-      "美国评论中 a imbecilic decision 这类用法常见",
-      "美英词典均标注其侮辱性"
-     ]
+    {
+      "id": "20",
+      "word": "dope",
+      "chinese": "呆子",
+      "ipa": "/doʊp/",
+      "image": "vocab/telling-off/20.webp",
+      "analysis": {
+        "translation": "呆子；傻瓜",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'dope' for a stupid person is informal American English, mild and often affectionate ('you big dope'); listeners tell it apart from the drug and the slang 'excellent' senses by context.",
+          "evidence": [
+            "A common mild insult in American speech, especially in 'you dope' and 'what a dope'.",
+            "Also American slang for drugs, and since the 1980s an adjective meaning 'excellent' ('That's dope'), so context matters.",
+            "The adjective 'dopey' (slow, foolish or drowsy) is very common.",
+            "Less common in British English as a person insult."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dope",
+            "chinese": "呆子；傻瓜",
+            "ipa": "/doʊp/",
+            "originalMeaning": "A stupid or slow-witted person; usually mild and teasing. Distinct from 'dope' meaning drugs and from the adjective meaning 'cool, excellent'.",
+            "synonyms": [
+              "dummy",
+              "dimwit",
+              "nitwit",
+              "goof"
+            ],
+            "antonyms": [
+              "brain",
+              "smart cookie"
+            ],
+            "examples": [
+              "I'm such a dope; I left my phone on the roof of the car and drove off.",
+              "Her big dope of a dog tried to fetch a stick from the frozen pond."
+            ],
+            "historicalEvolution": "From Dutch 'doop' (sauce, dip), borrowed into American English in the early 1800s for a thick liquid. It then came to mean a drug or narcotic, and by the mid-1800s a stupid person, as if dazed by drugs."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdoʊp/",
+          "fastIpa": "/doʊp/",
+          "carefulSpeakerGuide": "One syllable: DOPE, rhymes with 'hope'. Glide the vowel from 'o' to 'oo' (oʊ) and close with a firm p; do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "Final p is unreleased at the end of a phrase: /doʊp̚/.",
+            "In 'you dope' the 'you' reduces: /jə ˈdoʊp/."
+          ],
+          "intonationAndChunking": "Alone it falls: DOPE↘. In 'you big DOPE↘' and 'what a DOPE↘' the main stress lands on DOPE.",
+          "keyDifference": "Use the full oʊ glide and a closed p; a flat 'dop' or an added 'puh' changes the sound."
+        },
+        "grammar": {
+          "structure": "Countable noun (informal)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dope",
+              "explanation": "Plural 'dopes'. Patterns: 'a dope', 'you dope', 'a big dope of a dog' (the 'a N of a N' pattern for emphasis). Adjective 'dopey' (foolish, or drowsy). The uncountable 'dope' means drugs or, informally, inside information ('What's the dope on the new boss?')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a parking lot slaps her forehead and laughs at herself as she spots her phone still sitting on the roof of her car; medium shot, bright afternoon sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/doʊp/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈɪm bə sɪl",
-     "fastIpa": "ˈɪmbəsɪl",
-     "notes": "重音在第一音节；词尾是 /sɪl/ 短音，别按海报标法读成长音 /siːl/。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 写成 ['ɪmbəsi:l]，词尾长音有误，本卡订正为 ˈɪmbəsɪl；海报 gloss『低能儿』是旧医学标签义，本卡 chinese 订正为今天实际使用的骂人义『蠢货；白痴』。"
-   }
-  },
-  {
-   "id": "08",
-   "word": "buffoon",
-   "chinese": "小丑",
-   "ipa": "bəˈfuːn",
-   "image": "vocab/telling-off/08.webp",
-   "analysis": {
-    "sense": "A person who behaves in a silly, clownish way that makes them look ridiculous.",
-    "definition": "Someone who acts like a clown — loud, silly, and embarrassing — especially in public or in a position where they should know better.",
-    "forms": [
-     "buffoons"
-    ],
-    "wordFamily": [
-     {
-      "word": "buffoonery",
-      "pos": "noun",
-      "chinese": "小丑般的滑稽言行"
-     }
-    ],
-    "synonyms": [
-     "clown",
-     "joker",
-     "fool"
-    ],
-    "antonyms": [
-     "dignified leader",
-     "professional"
-    ],
-    "confusables": [
-     "baboon"
-    ],
-    "examples": [
-     "He turned the press conference into a joke, acting like a total buffoon.",
-     "Nobody took the buffoon seriously after that speech."
-    ],
-    "history": "源自意大利语 buffone（小丑、逗乐者），来自 buffa（玩笑、鼓起腮帮子的鬼脸）；16 世纪进入英语后一直指『以出丑逗乐的人』，用在政客、名人身上时杀伤力在于『不配位』。",
-    "mnemonic": "buffoon 和 baboon（狒狒）只差一个字母，画面也像：上蹿下跳出洋相——但拼写千万别写错，骂人写错词自己先成 buffoon。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "侮辱性中等，带嘲讽和文气；常用于评论公众人物的出丑表现，日常骂朋友略显夸张、戏剧化。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，美国政治评论里骂政客出丑时尤其常见。",
-     "evidence": [
-      "美国新闻评论常用 buffoon 形容出丑的公众人物",
-      "美英词典均以 clownish person 为核心义"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "bə ˈfuːn",
-     "fastIpa": "bəˈfuːn",
-     "notes": "重音在第二音节；第一音节弱读成 /bə/，别读成『巴夫恩』。"
-    },
-    "usageNotes": "buffoon 骂的是『行为像小丑』，不是智商低；buffoonery 是它的招牌名词，指一整套滑稽出丑的言行。"
-   }
-  },
-  {
-   "id": "09",
-   "word": "dolt",
-   "chinese": "笨蛋",
-   "ipa": "doʊlt",
-   "image": "vocab/telling-off/09.webp",
-   "analysis": {
-    "sense": "A slow-witted, dull person who seems unable to learn or understand.",
-    "definition": "A stupid, slow-thinking person; a somewhat old-fashioned insult that paints someone as dull and dense rather than mean.",
-    "forms": [
-     "dolts"
-    ],
-    "wordFamily": [
-     {
-      "word": "doltish",
-      "pos": "adjective",
-      "chinese": "迟钝愚笨的"
-     }
-    ],
-    "synonyms": [
-     "dimwit",
-     "blockhead",
-     "dummy"
-    ],
-    "antonyms": [
-     "quick learner",
-     "sharp mind"
-    ],
-    "confusables": [
-     "doltish",
-     "adult (sound-alike ending)"
-    ],
-    "examples": [
-     "The dolt couldn't figure out how to open the door and just stood there pushing.",
-     "Don't be such a dolt — read the instructions first."
-    ],
-    "history": "dolt 可能来自中古英语 dolled / dulled（变钝的），和 dull 同出一源：脑子像刀刃一样钝了，就是 dolt 的画面；16 世纪起固定为名词，指反应迟钝的笨人，今天听起来略带老派。",
-    "mnemonic": "dolt = dull（钝）的人版：脑子钝得切不动东西——把 dull 的钝感搬到人身上，就是 dolt。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "语气偏老派、略带文气，侮辱性中等；现代美国年轻人日常用得不多，多见于叙事和吐槽文章。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，无地区专有色彩；两地都把它当作略旧的『笨蛋』词认识。",
-     "evidence": [
-      "美英词典均收录 dolt 为通用词",
-      "美国叙事写作中仍可见 dolt 形容迟钝的人"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "d oʊ lt",
-     "fastIpa": "doʊlt",
-     "notes": "只有一个音节；结尾 lt 连读要干脆，别在中间加元音读成两个音节。"
-    },
-    "usageNotes": "dolt 强调『迟钝、学不会』，和 blockhead、dimwit 是一组『钝感』词；骂人恶毒程度低于 moron 一类。"
-   }
-  },
-  {
-   "id": "10",
-   "word": "nincompoop",
-   "chinese": "傻子",
-   "ipa": "ˈnɪŋkəmpuːp",
-   "image": "vocab/telling-off/10.webp",
-   "analysis": {
-    "sense": "A foolish, silly person; a playful, old-fashioned insult that sounds more funny than cruel.",
-    "definition": "A silly or foolish person; the word itself sounds so goofy that the insult usually lands as teasing rather than a real attack.",
-    "forms": [
-     "nincompoops"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "fool",
-     "simpleton",
-     "nitwit"
-    ],
-    "antonyms": [
-     "genius",
-     "wise person"
-    ],
-    "confusables": [
-     "nitwit",
-     "ninny"
-    ],
-    "examples": [
-     "You nincompoop, you put salt in the coffee again!",
-     "Only a nincompoop would believe that rumor."
-    ],
-    "history": "nincompoop 出现于 17 世纪末，词源至今不完全确定，一种说法与人名 Nicholas 和拉丁语 non compos mentis（神志不清）有关；无论哪种说法，它的长相和发音天生滑稽，所以三百多年来一直是『骂得好笑』的代表词。",
-    "mnemonic": "这个词本身就像在耍宝：一串音节蹦蹦跳跳，骂出口先把人逗笑——音效就是它的助记。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "侮辱性很低、带喜剧色彩的老派词；多用于亲近的人之间打趣，真正发火骂人时不会选它。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英都用，气质略显老派但两地都听得懂；不是英式专有词，美国怀旧和幽默语境里也常见。",
-     "evidence": [
-      "美国幽默写作和家庭对话里仍用 nincompoop 打趣",
-      "美英词典均收录且无地区限制标注"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈnɪŋ kəm puːp",
-     "fastIpa": "ˈnɪŋkəmpuːp",
-     "notes": "重音在第一音节；中间 ŋk 连读，词尾 puːp 是长音，别读太短。"
-    },
-    "usageNotes": "nincompoop 适合『笑着骂』的场景；近义的 nitwit（小笨蛋）语气类似。正式写作和真生气时都不用它。"
-   }
-  },
-  {
-   "id": "11",
-   "word": "blockhead",
-   "chinese": "木头脑袋",
-   "ipa": "ˈblɑkˌhɛd",
-   "image": "vocab/telling-off/11.webp",
-   "analysis": {
-    "sense": "A stupid person whose head might as well be a block of wood; slow to understand anything.",
-    "definition": "Someone considered very stupid or stubbornly slow to learn — as if their head were made of wood instead of brains.",
-    "forms": [
-     "blockheads"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "dimwit",
-     "numskull",
-     "dolt"
-    ],
-    "antonyms": [
-     "quick study",
-     "bright spark"
-    ],
-    "confusables": [
-     "block",
-     "blockade"
-    ],
-    "examples": [
-     "The blockhead forgot the meeting for the third time this week.",
-     "Move it, blockhead — you're standing in the doorway."
-    ],
-    "history": "blockhead 是 block（木块）加 head 的直白复合词，16 世纪就已出现；更早之前裁缝和制帽匠用的木头人头模型就叫 blockhead，拿它骂人等于说『你脑袋里装的是木头』，画面感极强。",
-    "mnemonic": "字面就是词义：block（木块）+ head（脑袋）= 木头脑袋——英语里最不需要解释的骂人词之一。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "侮辱性中等，带老派漫画感；查理·布朗就总被骂 blockhead，美国流行文化里这个词因此广为人知。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；因《花生漫画》在美国的流行，这个词在美国的认知度尤其高。",
-     "evidence": [
-      "《花生漫画》中 blockhead 是经典台词，美国人耳熟能详",
-      "美英词典均收录为通用辱骂词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈblɑk ˌhɛd",
-     "fastIpa": "ˈblɑkˌhɛd",
-     "notes": "重音在第一音节；美式读法 block 是 /blɑk/，别按海报的长音标法读成 [blɑːk]。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 写成 ['blɑ:khed]，长音和 e 音都不准，本卡订正为 ˈblɑkˌhɛd。blockhead 兼指『笨』和『不开窍、固执』。"
-   }
-  },
-  {
-   "id": "12",
-   "word": "knucklehead",
-   "chinese": "榆木脑袋",
-   "ipa": "ˈnʌkəlˌhɛd",
-   "image": "vocab/telling-off/12.webp",
-   "analysis": {
-    "sense": "A stupid or reckless person; a classic American insult, often used for someone who keeps doing dumb things.",
-    "definition": "Someone who acts stupidly or recklessly; in American speech it is the standard teasing-to-annoyed word for a guy who just did something dumb.",
-    "forms": [
-     "knuckleheads"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "blockhead",
-     "bonehead",
-     "dimwit"
-    ],
-    "antonyms": [
-     "genius",
-     "responsible adult"
-    ],
-    "confusables": [
-     "knuckle",
-     "knuckle sandwich (old slang)"
-    ],
-    "examples": [
-     "Nice going, knucklehead — you left the headlights on all night.",
-     "The knuckleheads tried to move the couch through the window."
-    ],
-    "history": "knucklehead 是美国词，20 世纪初出现：knuckle 是指关节，过去老师会用戒尺敲学生指关节，knucklehead 就被想象成『脑袋硬得像骨头关节』；二战时美军飞行员把一种发动机昵称为 Knucklehead，这个词随之在美国流行开来。",
-    "mnemonic": "knuckle（指关节）+ head：脑袋硬得像骨头疙瘩，敲都敲不醒——硬和笨一起记住。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "美式标志性骂人词，语气在打趣和真恼火之间；长辈训晚辈、朋友互损时都常见，侮辱性中等偏轻。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "地道的美式词：源自美国口语，二战后随美军和美式影视扩散，是美国人互损的招牌词之一。",
-     "evidence": [
-      "美国口语里训人常用 knucklehead，如教练训队员",
-      "美剧和体育解说里高频出现"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈnʌ kəl ˌhɛd",
-     "fastIpa": "ˈnʌkəlˌhɛd",
-     "notes": "重音在第一音节；kn- 开头 k 不发音，中间有弱读的 /əl/，别按海报标法吞掉。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 写成 ['nʌklhed]，漏了弱读音节且 e 音不准，本卡订正为 ˈnʌkəlˌhɛd。同组美式词还有 bonehead、meathead，分工略有不同。"
-   }
-  },
-  {
-   "id": "13",
-   "word": "numskull",
-   "chinese": "蠢人",
-   "ipa": "ˈnʌmˌskʌl",
-   "image": "vocab/telling-off/13.webp",
-   "analysis": {
-    "sense": "A stupid person with a numb, empty skull; also spelled numbskull in modern American English.",
-    "definition": "A dull, stupid person — literally a numb skull with nothing working inside; the modern spelling is often numbskull with a b.",
-    "forms": [
-     "numskulls"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "blockhead",
-     "dimwit",
-     "dolt"
-    ],
-    "antonyms": [
-     "brain",
-     "sharp thinker"
-    ],
-    "confusables": [
-     "numbskull (spelling variant)",
-     "skull"
-    ],
-    "examples": [
-     "The numskull put diesel in a gasoline car.",
-     "Don't trust that numskull with the house keys."
-    ],
-    "history": "numskull 由 numb（麻木的）加 skull（头骨）构成，18 世纪就已出现；原拼法把 numb 的 b 吞掉写成 num，后来很多人按发音来源又把 b 加回去写成 numbskull，两种拼法今天并存，词典都收。",
-    "mnemonic": "numb（麻木）+ skull（头骨）：脑袋麻木得没知觉——拼写里丢掉的那个 b，正是它『麻木到没反应』的注脚。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "老派漫画感的骂人词，侮辱性中等偏轻；现代美国日常口语里出现频率不高，多见于幽默和叙事语境。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；现代美式拼写更常见 numbskull，numskull 是两地都收的旧拼变体。",
-     "evidence": [
-      "美国词典同时收录 numskull 与 numbskull",
-      "美式写作中 numbskull 拼法更常见"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈnʌm ˌskʌl",
-     "fastIpa": "ˈnʌmˌskʌl",
-     "notes": "两个音节重音在前；注意拼写 numskull 里没有 b，但发音就是 numb 的 /nʌm/。"
-    },
-    "usageNotes": "认词时 numskull 和 numbskull 是同一个词，别当成两个；在美国自己写的时候用 numbskull 更现代。"
-   }
-  },
-  {
-   "id": "14",
-   "word": "dimwit",
-   "chinese": "蠢材",
-   "ipa": "ˈdɪmˌwɪt",
-   "image": "vocab/telling-off/14.webp",
-   "analysis": {
-    "sense": "A slow, stupid person whose mind seems dim, like a light turned down low.",
-    "definition": "Someone who is not very intelligent or is slow to understand; the image is of a mind glowing only dimly.",
-    "forms": [
-     "dimwits"
-    ],
-    "wordFamily": [
-     {
-      "word": "dimwitted",
-      "pos": "adjective",
-      "chinese": "头脑迟钝的"
-     }
-    ],
-    "synonyms": [
-     "halfwit",
-     "nitwit",
-     "dolt"
-    ],
-    "antonyms": [
-     "bright mind",
-     "genius"
-    ],
-    "confusables": [
-     "dim",
-     "dim sum (unrelated)"
-    ],
-    "examples": [
-     "The dimwit answered every email except the urgent one.",
-     "I'm such a dimwit — I booked the flight for the wrong month."
-    ],
-    "history": "dimwit 由 dim（昏暗的）加 wit（才智）构成，20 世纪初在美国口语里流行：才智像灯光一样被调暗了，就是 dimwit 的核心画面；它还有个亲戚 halfwit（半吊子脑子），骂法如出一辙。",
-    "mnemonic": "dim（调暗）+ wit（才智）：把智商的灯调到最暗——画面一出来，词义和拼写一起记住。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "侮辱性中等偏轻，常用于自嘲或熟人互损；对陌生人说仍是骂人，但杀伤力低于 moron 一类。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "虽在美国口语中流行开来，如今美英通用，两地都拿它当轻量版『蠢材』。",
-     "evidence": [
-      "美国日常互损和自嘲中 dimwit 很常见",
-      "美英词典均收录且无地区限制"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈdɪm ˌwɪt",
-     "fastIpa": "ˈdɪmˌwɪt",
-     "notes": "重音在第一音节；两个短音 /ɪ/ 都要短促，别拖长。"
-    },
-    "usageNotes": "自嘲时说 I'm such a dimwit 很地道，能把尴尬化解成玩笑；骂别人时注意场合。"
-   }
-  },
-  {
-   "id": "15",
-   "word": "simpleton",
-   "chinese": "头脑简单的人",
-   "ipa": "ˈsɪmpəltən",
-   "image": "vocab/telling-off/15.webp",
-   "analysis": {
-    "sense": "A person who is simple-minded, easily fooled, and lacking in judgment or worldly sense.",
-    "definition": "Someone who is foolish or gullible because they think about the world in an overly simple way and miss what is really going on.",
-    "forms": [
-     "simpletons"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "fool",
-     "sap",
-     "naive person"
-    ],
-    "antonyms": [
-     "sophisticated thinker",
-     "skeptic"
-    ],
-    "confusables": [
-     "simple",
-     "singleton"
-    ],
-    "examples": [
-     "The scammers target simpletons who believe every prize text they get.",
-     "He played the simpleton, but he knew exactly what was happening."
-    ],
-    "history": "simpleton 由 simple 加带贬义的人称后缀 -ton 构成，17 世纪出现；simple 本身从拉丁语 simplex（一重的、单纯的）来，用在人身上从『单纯』滑向『头脑简单、好骗』，simpleton 把这层贬义固定成了名词。",
-    "mnemonic": "simple（简单）+ -ton（人）：简单到成了『一种人』——后缀就是把它钉成名词的钉子。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "语气略带老派和叙事感，侮辱性中等；现代日常对话里不如 fool、sap 常用，多见于故事和评论。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，无英式专有色彩；两地文学和日常叙事里都用它指头脑简单的人。",
-     "evidence": [
-      "美英词典均收录 simpleton 为通用词",
-      "美国叙事写作中仍用它形容好骗的人"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈsɪm pəl tən",
-     "fastIpa": "ˈsɪmpəltən",
-     "notes": "重音在第一音节；中间有弱读的 /ə/，三音节，别按海报标法读成两段硬音。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 写成 ['sɪmpltən]，漏了弱读音节，本卡订正为 ˈsɪmpəltən。simpleton 强调『单纯好骗』，和 sap 是近义搭档。"
-   }
-  },
-  {
-   "id": "16",
-   "word": "clod",
-   "chinese": "呆子",
-   "ipa": "klɑd",
-   "image": "vocab/telling-off/16.webp",
-   "analysis": {
-    "sense": "A dull, clumsy, insensitive person; literally a lump of earth, used figuratively for a lumpy mind.",
-    "definition": "A stupid, awkward, or insensitive person; the base meaning is a lump of dirt or clay, and the insult says the person's head and manners are just as heavy.",
-    "forms": [
-     "clods"
-    ],
-    "wordFamily": [
-     {
-      "word": "clodhopper",
-      "pos": "noun",
-      "chinese": "乡巴佬；笨拙的人（旧式）"
-     }
-    ],
-    "synonyms": [
-     "oaf",
-     "lout",
-     "dolt"
-    ],
-    "antonyms": [
-     "graceful person",
-     "sensitive soul"
-    ],
-    "confusables": [
-     "cloud (look-alike)",
-     "clot"
-    ],
-    "examples": [
-     "The clod stepped on her foot and didn't even apologize.",
-     "He sat there like a clod while everyone else helped clean up."
-    ],
-    "history": "clod 本义是『土块、泥块』，来自中古英语，与 clot（凝块）同源；16 世纪起被拿来骂人：脑子像土块一样又硬又笨重、脚步也笨拙——英语里用『土』骂人的传统，clod 是代表之一。",
-    "mnemonic": "clod 就是一坨土：又硬、又重、又没反应——把土块的样子搬到人身上，词义自明。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "侮辱性中等，略显老派；现代美国口语里单用 clod 不算高频，但听懂无障碍，书面吐槽里更常见。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；派生词 clodhopper（穿大靴的乡下笨人）两地文学里都出现过。",
-     "evidence": [
-      "美英词典均收录 clod 的骂人义",
-      "美国叙事作品中仍用 clod 形容笨拙迟钝的人"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "k l ɑ d",
-     "fastIpa": "klɑd",
-     "notes": "只有一个音节；美式元音是 /ɑ/，别按海报的长音标法拖成 [klɑːd]。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 写成 [klɑ:d] 带长音标记，本卡按美式短音订正为 klɑd。注意别和 cloud（云）混拼，读音也完全不同。"
-   }
-  },
-  {
-   "id": "17",
-   "word": "oaf",
-   "chinese": "呆笨的人",
-   "ipa": "oʊf",
-   "image": "vocab/telling-off/17.webp",
-   "analysis": {
-    "sense": "A clumsy, stupid, or rude man, especially a big, awkward one who keeps bumping into things and people.",
-    "definition": "A clumsy, dim, or boorish person — usually imagined as large and lumbering, with more size than sense or manners.",
-    "forms": [
-     "oafs"
-    ],
-    "wordFamily": [
-     {
-      "word": "oafish",
-      "pos": "adjective",
-      "chinese": "笨拙粗鲁的"
-     }
-    ],
-    "synonyms": [
-     "lout",
-     "clod",
-     "brute"
-    ],
-    "antonyms": [
-     "gentleman",
-     "graceful person"
-    ],
-    "confusables": [
-     "oath (sound-alike)",
-     "loaf"
-    ],
-    "examples": [
-     "The oaf knocked over the display and just walked away.",
-     "Don't be such an oaf — hold the door for her."
-    ],
-    "history": "oaf 最早写作 auf，来自古诺斯语 álfr（精灵）一脉的民间传说：传说精灵会换走人类婴儿，留下的『换生儿』被认为迟钝异常，oaf 因此先指迟钝的孩子，后泛指笨拙粗鲁的大块头，词源带着一层民间故事的阴影。",
-    "mnemonic": "oaf 的老祖宗是传说里被精灵换走的孩子：记住这个有点暗黑的民间故事，这个短词就再也不会忘。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "侮辱性中等，多指男性、大块头、笨手笨脚又没礼貌的人；语气比 idiot 具体，有画面感。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，无地区差异；两地都用它形容笨拙粗鲁的人。",
-     "evidence": [
-      "美英词典均以 clumsy stupid person 为核心义",
-      "美国日常对话里 oaf 形容大块头笨人很常见"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "oʊ f",
-     "fastIpa": "oʊf",
-     "notes": "只有一个音节；oʊ 是双元音，要从 o 滑到 ʊ，别读成单个长音『欧夫』。"
-    },
-    "usageNotes": "oaf 几乎只用来形容男性且常带体型暗示；形容词 oafish 是『笨拙粗鲁的』。别和 oath（誓言）混读。"
-   }
-  },
-  {
-   "id": "18",
-   "word": "lout",
-   "chinese": "粗人",
-   "ipa": "laʊt",
-   "image": "vocab/telling-off/18.webp",
-   "analysis": {
-    "sense": "A rude, aggressive, ill-mannered man; the insult targets behavior and manners, not intelligence.",
-    "definition": "An ill-mannered, aggressive person, usually a man or boy, whose behavior is rough and inconsiderate; being a lout is about manners, not brains.",
-    "forms": [
-     "louts"
-    ],
-    "wordFamily": [
-     {
-      "word": "loutish",
-      "pos": "adjective",
-      "chinese": "粗鲁无礼的"
-     }
-    ],
-    "synonyms": [
-     "oaf",
-     "brute",
-     "boor"
-    ],
-    "antonyms": [
-     "gentleman",
-     "polite guest"
-    ],
-    "confusables": [
-     "loud (sound-alike)",
-     "loutish"
-    ],
-    "examples": [
-     "A couple of louts were shouting and throwing trash around the park.",
-     "He behaved like a complete lout at dinner."
-    ],
-    "history": "lout 可能来自中古英语 louten（弯腰、鞠躬），与古诺斯语 lútr（弯腰驼背的）有关；一种解释是它先指『笨拙地弯腰行礼的乡下人』，后固定为『粗鲁无礼的人』——骂的是举止，不是脑子。",
-    "mnemonic": "lout 和 loud 只差一个字母，画面也对得上：粗人往往又吵又横——但拼写是 lout，别写成 loud。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "侮辱性中等，专攻『没礼貌、粗野』；在美国的使用频率不如英国高，但完全通用、听懂无障碍。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；它在英国口语里更常见一些，但绝非英式专有词，美国媒体和日常语言里同样使用，本卡按共有词收录其通用义。",
-     "evidence": [
-      "美国新闻和日常语言中 lout 形容粗野男子很常见",
-      "美英词典均收录且未标英式专有"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "l aʊ t",
-     "fastIpa": "laʊt",
-     "notes": "只有一个音节；aʊ 双元音要滑到位，和 out 的元音相同。"
-    },
-    "usageNotes": "lout 的固定形象常和醉酒闹事连在一起（drunken louts）；形容词 loutish 是『粗鲁的』。"
-   }
-  },
-  {
-   "id": "19",
-   "word": "bozo",
-   "chinese": "蠢人",
-   "ipa": "ˈboʊzoʊ",
-   "image": "vocab/telling-off/19.webp",
-   "analysis": {
-    "sense": "A stupid or ridiculous person; a classic American put-down, also the name of a famous clown.",
-    "definition": "A foolish, incompetent, or ridiculous person; because Bozo was a beloved American TV clown, the word carries a clownish, dismissive flavor.",
-    "forms": [
-     "bozos"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "clown",
-     "jerk",
-     "dummy"
-    ],
-    "antonyms": [
-     "pro",
-     "expert"
-    ],
-    "confusables": [
-     "Bozo the Clown",
-     "bobo (unrelated)"
-    ],
-    "examples": [
-     "Some bozo deleted the backup the night before the launch.",
-     "Don't listen to that bozo — he has no idea what he's talking about."
-    ],
-    "history": "bozo 是 20 世纪初的美国俚语，来源有西班牙语影响的说法；真正让它家喻户晓的是 1946 年诞生的美国电视小丑 Bozo the Clown——从此 bozo 在美国就等于『像小丑一样不靠谱的蠢人』，是流行文化喂大的词。",
-    "mnemonic": "bozo 的记忆钩子就是 Bozo the Clown 本人：红鼻子小丑的脸往词上一贴，『蠢人』的意思永远忘不掉。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "美式标志性轻骂，语气轻蔑带好笑，侮辱性中等偏轻；朋友互损和吐槽不靠谱的人时高频出现。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "地道的美式词：由美国俚语和小丑 Bozo 的电视形象共同定型，是美国口语的代表性骂人词。",
-     "evidence": [
-      "Bozo the Clown 是美国国民级电视形象",
-      "美国口语里骂不靠谱的人常用 bozo"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈboʊ zoʊ",
-     "fastIpa": "ˈboʊzoʊ",
-     "notes": "重音在第一音节；两个 oʊ 双元音都要滑到位，节奏像『波-走』但更圆。"
-    },
-    "usageNotes": "bozo 常和具体吐槽连用（some bozo + 做了什么蠢事）；大写 Bozo 专指小丑本人，小写 bozo 才是骂人词。"
-   }
-  },
-  {
-   "id": "20",
-   "word": "dope",
-   "chinese": "呆子",
-   "ipa": "doʊp",
-   "image": "vocab/telling-off/20.webp",
-   "analysis": {
-    "sense": "A stupid person; in this insult sense, dope means a slow, silly fool — separate from its drug sense.",
-    "definition": "Someone who is stupid or slow to catch on; this is the older person sense of dope, distinct from its better-known meanings of drugs or, in newer slang, something excellent.",
-    "forms": [
-     "dopes"
-    ],
-    "wordFamily": [
-     {
-      "word": "dopey",
-      "pos": "adjective",
-      "chinese": "呆头呆脑的；昏昏沉沉的"
-     }
-    ],
-    "synonyms": [
-     "dummy",
-     "dimwit",
-     "fool"
-    ],
-    "antonyms": [
-     "genius",
-     "sharp thinker"
-    ],
-    "confusables": [
-     "dope (drugs)",
-     "dope (cool, slang)"
-    ],
-    "examples": [
-     "I felt like a dope for falling for the same trick twice.",
-     "Don't be a dope — check the address before you drive over."
-    ],
-    "history": "dope 来自荷兰语 doop（浓稠的蘸酱），先在美国指黏稠的药膏和鸦片制剂，19 世纪末美国俚语又拿它指『脑子糊成一团的人』；一个词三条命运线：毒品、呆子、还有新俚语里『超棒的』，全靠语境分。",
-    "mnemonic": "dope 的起点是『黏糊糊的一团』：脑子糊成一团的人就是呆子——黏糊的画面串起它的几个义项。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "骂人义语气中等偏轻，多是无奈式吐槽；但这个词最出名的是毒品义，单独说出口容易被误听，必须靠语境把人义坐实。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "指『呆子』是美国俚语里长出来的义项，美国日常对话中沿用至今。",
-     "evidence": [
-      "美国口语里 Don't be a dope 是常见提醒",
-      "派生词 dopey 在美国卡通里是经典呆角色名"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "d oʊ p",
-     "fastIpa": "doʊp",
-     "notes": "只有一个音节；oʊ 双元音滑到位，别读成短促的『多普』。"
-    },
-    "usageNotes": "本卡只收『呆子』义：dope 还有毒品义（违法语境）和新俚语『很棒』义（That's dope!），三个义项方向完全不同，听读时先看语境。"
-   }
-  },
-  {
-   "id": "21",
-   "word": "goon",
-   "chinese": "打手；蠢人",
-   "ipa": "ɡuːn",
-   "image": "vocab/telling-off/21.webp",
-   "analysis": {
-    "sense": "A violent hired thug; also, a stupid or oafish person who does someone else's dirty work.",
-    "definition": "A person hired to threaten or beat people up; by extension, any big, dumb, aggressive hired hand. Both senses are alive in American English.",
-    "forms": [
-     "goons"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "thug",
-     "henchman",
-     "enforcer"
-    ],
-    "antonyms": [
-     "hero",
-     "protector"
-    ],
-    "confusables": [
-     "goon (hockey enforcer)",
-     "goony"
-    ],
-    "examples": [
-     "The landlord sent a couple of goons to scare the tenants out.",
-     "He hired goons to stand outside the office and intimidate reporters."
-    ],
-    "history": "goon 是美国词，1920 年代先指笨拙可笑的人，受漫画角色 Alice the Goon 影响流行；随后在劳资冲突的报道里被用来称雇佣打手，『打手』义从此成为主流——先有蠢相，后有凶相，是它词义的演变顺序。",
-    "mnemonic": "goon 的一生分两幕：先是漫画里的傻大个，再是报道里的打手——记住这个顺序，两个义项一次拿下。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "『打手』义带明确的暴力与贬义，多用于新闻和指控语境；日常骂人时说别人是 goon 等于骂对方是没脑子的打手，很不客气。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "地道的美式词：从美国漫画和劳工新闻里长出来，hockey 里专职打架的球员至今还叫 goon。",
-     "evidence": [
-      "美国冰球术语里 goon 指专职打架的球员",
-      "美国新闻里 hired goons 是固定搭配"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ɡ uː n",
-     "fastIpa": "ɡuːn",
-     "notes": "只有一个音节；uː 是长音，和 goose 的 oo 一样，别读太短。"
-    },
-    "usageNotes": "海报 gloss『打手/蠢人』两个义项都对，本卡合并保留为『打手；蠢人』。goon squad 是『打手队』的固定说法。"
-   }
-  }
- ]
+    {
+      "id": "21",
+      "word": "goon",
+      "chinese": "打手；蠢人",
+      "ipa": "/ɡun/",
+      "image": "vocab/telling-off/21.webp",
+      "analysis": {
+        "translation": "打手；暴徒；蠢人",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'goon' is American slang for a hired thug who uses intimidation or violence, and also for a big, dumb, clumsy person; in hockey it means a player used mainly to fight.",
+          "evidence": [
+            "The thug sense is common in American news and crime shows ('the boss sent his goons').",
+            "'Goon squad' is a standard American phrase for a group of enforcers.",
+            "In ice hockey, a 'goon' is an enforcer who fights rather than scores.",
+            "British English uses it mainly for a silly person, partly from the 1950s radio comedy 'The Goon Show'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "goon",
+            "chinese": "打手；暴徒；蠢人",
+            "ipa": "/ɡun/",
+            "originalMeaning": "A person hired to threaten, intimidate or beat people up; also, a big, stupid, clumsy person. Informal and disapproving.",
+            "synonyms": [
+              "thug",
+              "heavy",
+              "enforcer",
+              "henchman"
+            ],
+            "antonyms": [
+              "peacemaker"
+            ],
+            "examples": [
+              "The developer sent a couple of goons to pressure the tenants into leaving.",
+              "The team traded its best goon because the league cracked down on fighting."
+            ],
+            "historicalEvolution": "Recorded from the 1920s for a stupid person, possibly from dialect 'gooney' (a simpleton). The comic-strip creature Alice the Goon in Popeye (1933) popularized it, and by the late 1930s American labor disputes gave it the sense of a hired thug."
+          },
+          {
+            "term": "goon squad",
+            "chinese": "打手团伙；打手队",
+            "ipa": "/ˈɡun ˌskwɑd/",
+            "originalMeaning": "A group of people hired or organized to intimidate, threaten or attack others, for example to break strikes or silence critics.",
+            "synonyms": [
+              "hit squad",
+              "enforcers",
+              "henchmen"
+            ],
+            "antonyms": [
+              "peacekeepers"
+            ],
+            "examples": [
+              "The union accused the company of sending a goon squad to break up the picket line.",
+              "Every action movie villain seems to have a goon squad in matching black suits."
+            ],
+            "historicalEvolution": "American, from the late 1930s labor movement, when companies and unions both hired toughs; 'squad' gives the image of an organized team of thugs."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡun/",
+          "fastIpa": "/ɡun/",
+          "carefulSpeakerGuide": "One syllable: GOON, rhymes with 'moon'. Start with a voiced g, hold the long tense 'oo', and finish with a clear n.",
+          "fastSpeechFeatures": [
+            "In 'goon squad' the n stays alveolar before s: /ɡun skwɑd/.",
+            "The vowel is long and tense; it should not shorten to the 'oo' of 'good'."
+          ],
+          "intonationAndChunking": "Alone it falls: GOON↘. In 'GOON squad' the stress falls on GOON; in 'his GOONS↘' the fall lands on GOONS.",
+          "keyDifference": "Keep the vowel long as in 'moon', not short as in 'good', and voice the initial g."
+        },
+        "grammar": {
+          "structure": "Countable noun (informal)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "goon",
+              "explanation": "Plural 'goons'. Patterns: 'a goon', 'hired goons', 'send in the goons', 'a goon squad'. Adjective 'goony' (silly, awkward) is informal and rare."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a dim apartment hallway, two hulking men in leather jackets loom over an elderly tenant standing in his doorway, one tapping his palm with a fist; medium shot, harsh overhead hallway light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡun/"
+      }
+    }
+  ]
 }

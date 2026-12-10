@@ -12,936 +12,1334 @@
       "id": "01",
       "word": "cardiologist",
       "chinese": "心脏病专家",
-      "ipa": "ˌkɑrdiˈɑlədʒɪst",
+      "ipa": "/ˌkɑrdiˈɑlədʒəst/",
       "image": "vocab/medical-specialists/01.webp",
       "analysis": {
-        "sense": "A doctor who specializes in the heart and blood vessels — diagnosing and treating heart disease.",
-        "definition": "A medical doctor who specializes in diagnosing and treating diseases of the heart and blood vessels, such as heart failure, arrhythmias, and coronary artery disease.",
-        "examples": [
-          "My dad sees a cardiologist twice a year to keep an eye on his heart.",
-          "The cardiologist ordered a stress test after the EKG looked off."
-        ],
-        "forms": [
-          "cardiologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "cardiology",
-            "pos": "noun",
-            "chinese": "心脏病学"
-          },
-          {
-            "word": "cardiac",
-            "pos": "adjective",
-            "chinese": "心脏的"
-          }
-        ],
-        "synonyms": [
-          "heart specialist",
-          "heart doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cardiology（学科名）"
-        ],
-        "history": "源自希腊语 kardia（心脏）加 -logist（研究……的专家，来自 logos，学说）；字面就是『研究心脏的人』，19 世纪末随心脏病学成为独立专科而固定下来。",
-        "mnemonic": "cardiologist 开头的 cardio- 就是『心脏』：健身房的 cardio（有氧运动）练的正是心脏，管心脏的专家就是 cardiologist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Cardiologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式的医学专科名称；美国人日常也会直接说 heart doctor，但病历、转诊和保险里一律用 cardiologist。"
-        },
+        "translation": "心脏科医生；心脏病专家",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用专科名称，拼写读法一致；美式读法中 car- 带 r 音。",
+          "explanation": "Yes — 'cardiologist' is the standard American term; in casual speech people also say 'heart doctor'.",
           "evidence": [
-            "美国转诊单上写 referral to a cardiologist",
-            "美式发音中 cardi- 的 r 要读出来"
+            "A primary care doctor 'refers you to a cardiologist' after an abnormal EKG.",
+            "Casual speech often says 'my heart doctor', especially among older patients.",
+            "Americans write 'EKG' for the heart test; British usage prefers 'ECG'.",
+            "The word itself is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "cardiologist",
+            "chinese": "心脏科医生；心脏病专家",
+            "ipa": "/ˌkɑrdiˈɑlədʒɪst/",
+            "originalMeaning": "A doctor who specializes in diagnosing and treating diseases of the heart and blood vessels, such as heart failure, irregular heartbeats and blocked arteries.",
+            "synonyms": [
+              "heart doctor",
+              "heart specialist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the chest pains, my doctor sent me to a cardiologist for a stress test.",
+              "Her cardiologist adjusted her blood pressure medication at the last visit."
+            ],
+            "historicalEvolution": "Formed in the early twentieth century from 'cardiology', from Greek 'kardia', 'heart', and '-logia', 'study', with the agent suffix '-ist'. Cardiology became a formal specialty in the 1920s and 1930s."
+          },
+          {
+            "term": "see a cardiologist",
+            "chinese": "看心脏科医生",
+            "ipa": "/ˈsi ə ˌkɑrdiˈɑlədʒɪst/",
+            "originalMeaning": "To have an appointment with a heart specialist. 'See' is the usual American verb for consulting any doctor.",
+            "synonyms": [
+              "get referred to a cardiologist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If the palpitations continue, you should see a cardiologist.",
+              "My dad sees a cardiologist twice a year since his bypass."
+            ],
+            "historicalEvolution": "Uses 'see' in its long-standing sense of consulting a professional, as in 'see a lawyer'. The pattern applies to every specialist."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌkɑr di ˈɑ lə dʒɪst",
-          "fastIpa": "ˌkɑrdiˈɑlədʒɪst",
-          "notes": "重音在第三音节 -ol-；car- 美式带 r 音读 /kɑr/，词尾 -gist 读 /dʒɪst/，别读成『吉斯特』的重读。"
+          "slowIpa": "/ˌkɑr.di.ˈɑl.ə.dʒɪst/",
+          "fastIpa": "/ˌkɑrdiˈɑlədʒəst/",
+          "carefulSpeakerGuide": "car-dee-OL-uh-jist, five syllables, main stress on OL. The first syllable is 'car' with a full American r. The stressed vowel is the ah of 'father'; -ogist is uh-jist.",
+          "fastSpeechFeatures": [
+            "The -ol- vowel is open ah, and the following o reduces to schwa: -AH-luh-jist.",
+            "The final -ist weakens toward -ust."
+          ],
+          "intonationAndChunking": "Main stress on the third syllable, as in every -ologist word: cardiOLogist↘. In a sentence: I'm SEEing a / cardiOLogist↘.",
+          "keyDifference": "Put the stress on OL, never on CAR or GIST; this -OL-ogist stress applies to the whole word family."
         },
-        "usageNotes": "⚠️ 海报 IPA 把重读音节的 /ɑ/ 写成 a、且用英式式长音符号，本卡按标准美式 ˌkɑrdiˈɑlədʒɪst 重标。看心脏问题先找 primary care doctor，再由其转诊到 cardiologist。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cardiologist",
+              "explanation": "Plural 'cardiologists'. Verbs: 'see, consult, be referred to a cardiologist'. Word family: 'cardiology' (the specialty), 'cardiac' (adjective: 'cardiac arrest'), 'cardiovascular'. Say 'a cardiologist' with 'a', since it begins with a consonant sound."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cardiologist in a white coat points to a plastic anatomical heart model while explaining to an older man and his daughter seated across a desk in a clinic office; medium shot, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌkɑrdiˈɑlədʒəst/"
       }
     },
     {
       "id": "02",
       "word": "dermatologist",
       "chinese": "皮肤科医生",
-      "ipa": "ˌdɝməˈtɑlədʒɪst",
+      "ipa": "/ˌdɝməˈtɑlədʒəst/",
       "image": "vocab/medical-specialists/02.webp",
       "analysis": {
-        "sense": "A doctor who specializes in skin, hair, and nails — treating everything from acne and eczema to skin cancer.",
-        "definition": "A medical doctor who specializes in diagnosing and treating conditions of the skin, hair, and nails, including acne, eczema, psoriasis, and skin cancer screening.",
-        "examples": [
-          "The dermatologist checked the mole and said it was nothing to worry about.",
-          "If the rash doesn't clear up in a week, go see a dermatologist."
-        ],
-        "forms": [
-          "dermatologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "dermatology",
-            "pos": "noun",
-            "chinese": "皮肤病学"
-          },
-          {
-            "word": "dermal",
-            "pos": "adjective",
-            "chinese": "皮肤的；真皮的"
-          }
-        ],
-        "synonyms": [
-          "skin doctor",
-          "skin specialist"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "dermatitis（皮炎）"
-        ],
-        "history": "源自希腊语 derma（皮肤）加 -logist（专家）；derma 是『皮』，研究皮肤的医生自然就是 dermatologist，19 世纪皮肤病学独立成科后此词固定。",
-        "mnemonic": "dermatologist 里的 derma 就是『皮』：护肤品广告里的 dermatologist tested（皮肤科医生测试）天天在美国电视上出现，记住广告就记住这个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Dermatologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称；口语里美国人也说 skin doctor，但预约、保险和转诊场合都用 dermatologist。"
-        },
+        "translation": "皮肤科医生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 出现 derrma 这类重复字母的失真写法，美式标准读法首音节儿化为 /dɝ/。",
+          "explanation": "Yes — 'dermatologist' is the standard American word, and it is very common in everyday talk about acne, moles and skincare; younger speakers often shorten it to 'derm'.",
           "evidence": [
-            "美国护肤品包装常见的 dermatologist tested",
-            "年度皮肤癌筛查常说 an annual skin check with a dermatologist"
+            "People say 'I have a dermatologist appointment' or 'My dermatologist recommended this sunscreen'.",
+            "The clipping 'derm' is common on social media and in skincare marketing ('derm-approved').",
+            "American dermatologists do annual 'skin checks' for skin cancer.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "dermatologist",
+            "chinese": "皮肤科医生",
+            "ipa": "/ˌdɝməˈtɑlədʒɪst/",
+            "originalMeaning": "A doctor who specializes in the skin, hair and nails, treating problems from acne and eczema to skin cancer.",
+            "synonyms": [
+              "skin doctor",
+              "derm"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My dermatologist finally found a treatment that cleared up my acne.",
+              "You should have a dermatologist look at that mole if it's changing shape."
+            ],
+            "historicalEvolution": "From 'dermatology', built from Greek 'derma', 'skin', and '-logia', 'study'; recorded in English in the early nineteenth century."
+          },
+          {
+            "term": "skin check",
+            "chinese": "皮肤检查",
+            "ipa": "/ˈskɪn ˌtʃɛk/",
+            "originalMeaning": "A full-body examination by a dermatologist looking for suspicious moles and early skin cancer. Everyday American term for the visit.",
+            "synonyms": [
+              "skin exam",
+              "skin cancer screening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I get a skin check every year because I spent so much time in the sun as a kid.",
+              "The dermatologist removed a spot during my skin check and sent it to the lab."
+            ],
+            "historicalEvolution": "A late-twentieth-century compound that spread with American skin cancer awareness campaigns."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɝ mə ˈtɑ lə dʒɪst",
-          "fastIpa": "ˌdɝməˈtɑlədʒɪst",
-          "notes": "重音在第三音节 -tol-；首音节 der- 美式儿化读 /dɝ/，别按海报的拼写式标音读。"
+          "slowIpa": "/ˌdɝ.mə.ˈtɑl.ə.dʒɪst/",
+          "fastIpa": "/ˌdɝməˈtɑlədʒəst/",
+          "carefulSpeakerGuide": "der-muh-TOL-uh-jist, five syllables, main stress on TOL. The first syllable is an r-colored vowel as in 'her'. TOL has the ah vowel of 'father'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a schwa: DER-muh-.",
+            "The t is aspirated because it begins the stressed syllable: der-muh-THOL."
+          ],
+          "intonationAndChunking": "Main stress on TOL: dermaTOLogist↘. In a sentence: my dermaTOLogist / recommended THIS↘.",
+          "keyDifference": "Use the r-colored 'er' in the first syllable and stress TOL; 'dee-ma-to-lo-jist' with even beats is the common mistake."
         },
-        "usageNotes": "⚠️ 海报 IPA 中 dermat- 被写成 derrma（r 重复、元音失真），本卡按标准美式 ˌdɝməˈtɑlədʒɪst 重标。美国人每年做一次 skin check（皮肤癌筛查）通常就是找 dermatologist。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dermatologist",
+              "explanation": "Plural 'dermatologists'. Verbs: 'see, go to, visit a dermatologist'. Word family: 'dermatology' (specialty), 'dermatological' (adjective), 'derm' (informal clipping). The possessive 'the dermatologist's (office)' is common in speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dermatologist wearing a head lamp examines a mole on a young woman's shoulder through a handheld dermatoscope in a bright clinic room; close-up, soft clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdɝməˈtɑlədʒəst/"
       }
     },
     {
       "id": "03",
       "word": "endocrinologist",
       "chinese": "内分泌科医生",
-      "ipa": "ˌɛndoʊkrɪˈnɑlədʒɪst",
+      "ipa": "/ˌɛndəkrəˈnɑlədʒəst/",
       "image": "vocab/medical-specialists/03.webp",
       "analysis": {
-        "sense": "A doctor who specializes in hormones and glands — treating diabetes, thyroid problems, and other hormone disorders.",
-        "definition": "A medical doctor who specializes in the endocrine system — the glands that make hormones — and treats conditions such as diabetes, thyroid disorders, and hormone imbalances.",
-        "examples": [
-          "Her endocrinologist adjusted her thyroid medication at the last visit.",
-          "Diabetes care in the US usually involves an endocrinologist."
-        ],
-        "forms": [
-          "endocrinologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "endocrinology",
-            "pos": "noun",
-            "chinese": "内分泌学"
-          },
-          {
-            "word": "endocrine",
-            "pos": "adjective",
-            "chinese": "内分泌的"
-          }
-        ],
-        "synonyms": [
-          "hormone specialist",
-          "hormone doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "endocrine（形容词：内分泌的）"
-        ],
-        "history": "源自希腊语 endon（内部）加 krinein（分泌、区分），再加 -logist；字面是『研究体内分泌的人』——激素从腺体直接分泌入血，这正是内分泌与外分泌的分界。",
-        "mnemonic": "endocrinologist 里藏着 endo-（内部）：激素在身体『内部』分泌入血，管这套系统的医生就是 endocrinologist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Endocrinologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称，日常口语很少用缩略说法；美国糖尿病和甲状腺患者对这个词非常熟悉。"
-        },
+        "translation": "内分泌科医生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用专科名称；美式读法中 -crin- 读 /krɪ/，不读英式偏长的元音。",
+          "explanation": "Yes — 'endocrinologist' is the standard American term for a hormone and gland specialist; in conversation it is often shortened to 'endo'.",
           "evidence": [
-            "美国糖尿病管理常说 your endocrinologist will adjust the dosage",
-            "甲状腺结节转诊常写 referral to endocrinology"
+            "Patients with diabetes or thyroid disease say 'my endocrinologist' or 'my endo'.",
+            "Primary care doctors 'refer you to endocrinology' for hard-to-control diabetes.",
+            "Patients rarely know a plain-English substitute, so the full word is widely recognized.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "endocrinologist",
+            "chinese": "内分泌科医生",
+            "ipa": "/ˌɛndəkrəˈnɑlədʒɪst/",
+            "originalMeaning": "A doctor who specializes in hormones and the glands that make them, treating conditions such as diabetes, thyroid disease and hormone imbalances.",
+            "synonyms": [
+              "endo",
+              "hormone specialist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My endocrinologist switched me to a new insulin pump last month.",
+              "If your thyroid levels stay off, you may need to see an endocrinologist."
+            ],
+            "historicalEvolution": "From 'endocrine', coined in the early twentieth century from Greek 'endon', 'within', and 'krinein', 'to separate', because the glands release their products inside the body. 'Endocrinology' became a specialty in the 1910s and 1920s."
+          },
+          {
+            "term": "endocrine system",
+            "chinese": "内分泌系统",
+            "ipa": "/ˈɛndəkrən ˌsɪstəm/",
+            "originalMeaning": "The network of glands, including the thyroid, pancreas and adrenal glands, that release hormones into the blood to regulate growth, metabolism and mood.",
+            "synonyms": [
+              "hormonal system"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Stress affects the endocrine system by raising cortisol levels.",
+              "In biology class we learned how the endocrine system controls growth."
+            ],
+            "historicalEvolution": "The term arose in early-twentieth-century physiology, after the discovery of secretin in 1902 established the idea of hormones as chemical messengers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɛn doʊ krɪ ˈnɑ lə dʒɪst",
-          "fastIpa": "ˌɛndoʊkrɪˈnɑlədʒɪst",
-          "notes": "全词六音节，重音在第五音节 -nol-；endo- 读 /ɛndoʊ/，别把 crine 读成『克莱恩』。"
+          "slowIpa": "/ˌɛn.də.krə.ˈnɑl.ə.dʒɪst/",
+          "fastIpa": "/ˌɛndəkrəˈnɑlədʒəst/",
+          "carefulSpeakerGuide": "en-duh-kruh-NOL-uh-jist, six syllables, main stress on NOL, lighter stress on EN. The two middle syllables are quick schwas. NOL has the ah of 'father'.",
+          "fastSpeechFeatures": [
+            "The second and third syllables both reduce to schwa: EN-duh-kruh-.",
+            "The kr cluster has a clear r with no vowel inserted between k and r."
+          ],
+          "intonationAndChunking": "Main stress on NOL: endocriNOLogist↘. The adjective has different stress: ENdocrine system↘.",
+          "keyDifference": "Stress NOL and keep the middle syllables tiny; Chinese speakers often give every syllable full weight, which makes the long word hard to follow."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 endo- 写成 ender-、crine 写成 kre，均已按标准美式重标。糖尿病、甲亢甲减、肾上腺问题都归 endocrinologist 管。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "endocrinologist",
+              "explanation": "Plural 'endocrinologists'; it takes 'an' because it starts with a vowel sound: 'an endocrinologist'. Verbs: 'see, be referred to an endocrinologist'. Word family: 'endocrinology', 'endocrine' (adjective). Stress shifts from EN-do-crine to endo-cri-NOL-ogist."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an endocrinologist sits beside a teenage girl and shows her how to attach a small continuous glucose monitor to the back of her upper arm, her mother watching; medium close-up, soft clinic light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɛndəkrəˈnɑlədʒəst/"
       }
     },
     {
       "id": "04",
       "word": "neurologist",
       "chinese": "神经科医生",
-      "ipa": "nʊˈrɑlədʒɪst",
+      "ipa": "/nʊˈrɑlədʒəst/",
       "image": "vocab/medical-specialists/04.webp",
       "analysis": {
-        "sense": "A doctor who specializes in the brain, spinal cord, and nerves — treating strokes, epilepsy, migraines, and similar conditions.",
-        "definition": "A medical doctor who specializes in diagnosing and treating disorders of the nervous system — the brain, spinal cord, and peripheral nerves — such as stroke, epilepsy, multiple sclerosis, and Parkinson's disease.",
-        "examples": [
-          "The neurologist ordered an MRI after his second seizure.",
-          "Chronic migraines are often treated by a neurologist."
-        ],
-        "forms": [
-          "neurologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "neurology",
-            "pos": "noun",
-            "chinese": "神经病学"
-          },
-          {
-            "word": "neural",
-            "pos": "adjective",
-            "chinese": "神经的"
-          }
-        ],
-        "synonyms": [
-          "nerve specialist",
-          "brain doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "neurosurgeon（神经外科医生）"
-        ],
-        "history": "源自希腊语 neuron（神经、筋腱）加 -logist；neuron 本义是『弦、腱』，古希腊人把神经看作体内的弦线，研究这套系统的专家即 neurologist。",
-        "mnemonic": "neurologist 的 neuro- 就是『神经』：科幻片里的 neural link（神经连接）用的是同一个词根，管神经系统的医生就是 neurologist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Neurologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称；注意与 neurosurgeon（做手术的神经外科医生）区分，neurologist 以药物和诊断为主、一般不主刀。"
-        },
+        "translation": "神经科医生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "词本身美英通用；区别在读法——英式带 /nj/（NYOO-），美式读 /nʊ/，海报的 njo 开头是英式式标音，本卡按美式收录。",
+          "explanation": "Yes — 'neurologist' is the standard American term for a doctor of the brain and nerves; it is distinct from 'neurosurgeon', who operates.",
           "evidence": [
-            "美式发音 noo-ROL-ə-jist，不带 y 音",
-            "美国医院科室牌 Neurology 用此词根"
+            "Patients with migraines or seizures say 'I'm seeing a neurologist'.",
+            "Americans distinguish 'neurologist' (diagnosis and medication) from 'neurosurgeon' (operations).",
+            "The idiom 'it's not brain surgery' refers to neurosurgeons, not neurologists.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "neurologist",
+            "chinese": "神经科医生",
+            "ipa": "/nʊˈrɑlədʒɪst/",
+            "originalMeaning": "A doctor who specializes in disorders of the brain, spinal cord and nerves, such as stroke, epilepsy, migraine and multiple sclerosis, treated without surgery.",
+            "synonyms": [
+              "nerve specialist",
+              "brain doctor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her headaches got so bad that her doctor referred her to a neurologist.",
+              "The neurologist ordered an MRI to rule out anything serious."
+            ],
+            "historicalEvolution": "From 'neurology', coined in the seventeenth century by the English physician Thomas Willis from Greek 'neuron', 'nerve', and '-logia', 'study'. It became a separate clinical specialty in the late nineteenth century."
+          },
+          {
+            "term": "neurosurgeon",
+            "chinese": "神经外科医生",
+            "ipa": "/ˈnʊroʊˌsɝdʒən/",
+            "originalMeaning": "A surgeon who operates on the brain, spine and nerves, as opposed to a neurologist, who treats them with medication and monitoring.",
+            "synonyms": [
+              "brain surgeon",
+              "spine surgeon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The neurosurgeon removed the tumor in a six-hour operation.",
+              "After the MRI, the neurologist sent him to a neurosurgeon to discuss his spine."
+            ],
+            "historicalEvolution": "Formed from 'neuro-' and 'surgeon' in the early twentieth century, as Harvey Cushing and others established brain surgery as a specialty."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "nʊ ˈrɑ lə dʒɪst",
-          "fastIpa": "nʊˈrɑlədʒɪst",
-          "notes": "重音在第二音节 -rol-；美式开头 neuro- 读 /nʊr/ 或 /nər/，不带英式的 /nj/ 腭音。"
+          "slowIpa": "/nʊ.ˈrɑl.ə.dʒɪst/",
+          "fastIpa": "/nʊˈrɑlədʒəst/",
+          "carefulSpeakerGuide": "noo-ROL-uh-jist, four syllables, stress on ROL. Most Americans start with plain noo, not nyoo. ROL has the ah of 'father' after a clear r.",
+          "fastSpeechFeatures": [
+            "The first syllable is short and unstressed: nuh-ROL- or noo-ROL-.",
+            "The -ogist ending reduces to -uh-jist."
+          ],
+          "intonationAndChunking": "Stress the second syllable: neuROLogist↘. Compare: NEUrosurgeon↘, with stress at the front.",
+          "keyDifference": "Make the r after the first syllable a real American r and stress it; 'nyu-lo-lo-jist' with l for r is a common error."
         },
-        "usageNotes": "⚠️ 海报 IPA 以 njo 开头，是英式 yod 读法，已按美式 nʊˈrɑlədʒɪst 重标。中风、癫痫、偏头痛、帕金森都归 neurologist；需要开颅手术时转 neurosurgeon。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "neurologist",
+              "explanation": "Plural 'neurologists'. Verbs: 'see, consult, be referred to a neurologist'. Word family: 'neurology', 'neurological' ('a neurological disorder'), 'neuro-' prefix. Do not use it for a surgeon; the operating doctor is a 'neurosurgeon'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a neurologist holds up a penlight and watches an older woman's eyes follow it during an exam, in a quiet clinic room with a brain MRI film on a lightbox in the background; medium close-up, soft light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nʊˈrɑlədʒəst/"
       }
     },
     {
       "id": "05",
       "word": "pediatrician",
       "chinese": "儿科医生",
-      "ipa": "ˌpidiəˈtrɪʃən",
+      "ipa": "/ˌpidiəˈtrɪʃn̩/",
       "image": "vocab/medical-specialists/05.webp",
       "analysis": {
-        "sense": "A doctor who specializes in the medical care of babies, children, and teenagers.",
-        "definition": "A medical doctor who specializes in the health and medical care of infants, children, and adolescents, from newborn checkups and vaccines through the teenage years.",
-        "examples": [
-          "We take our daughter to the same pediatrician for all her checkups.",
-          "The pediatrician said the fever should break by tomorrow."
-        ],
-        "forms": [
-          "pediatricians"
-        ],
-        "wordFamily": [
-          {
-            "word": "pediatrics",
-            "pos": "noun",
-            "chinese": "儿科学"
-          },
-          {
-            "word": "pediatric",
-            "pos": "adjective",
-            "chinese": "儿科的"
-          }
-        ],
-        "synonyms": [
-          "children's doctor",
-          "kids' doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pediatric（形容词）"
-        ],
-        "history": "源自希腊语 pais/paid-（孩子）加 iatros（医生），再加 -ician（从事……的人）；字面就是『给孩子看病的医生』，与 psychiatry 等词里的 -iatry 同源。",
-        "mnemonic": "pediatrician 里有 ped-（孩子/脚）：pedestrian 是用脚走路的行人，而 pediatric 的 ped- 指孩子——专门给孩子看病的就是 pediatrician。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Pediatrician' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式名称，但在美国家庭日常对话里出现频率极高，因为孩子从出生起就固定看一位 pediatrician。"
-        },
+        "translation": "儿科医生",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用（英式拼写为 paediatrician，美式省去 a 写 pediatrician，本卡用美式拼写）。",
+          "status": "american",
+          "explanation": "Yes — 'pediatrician' is the American spelling and the usual word; British English writes 'paediatrician', and British children more often see a general practitioner.",
           "evidence": [
-            "美式拼写 pediatrician 无 a，英式作 paediatrician",
-            "美国儿保说法 well-child visit with the pediatrician"
+            "American spelling drops the a of the British 'paed-', as in 'encyclopedia'.",
+            "Most American children have their own pediatrician as their regular doctor until about 18.",
+            "Parents say 'the pediatrician' or 'the kids' doctor': 'We have a pediatrician appointment for her shots'.",
+            "Regular visits are called 'well-child visits' or 'checkups'."
           ]
         },
+        "terms": [
+          {
+            "term": "pediatrician",
+            "chinese": "儿科医生",
+            "ipa": "/ˌpidiəˈtrɪʃən/",
+            "originalMeaning": "A doctor who specializes in the medical care of babies, children and teenagers, from newborn checkups and vaccines through adolescence.",
+            "synonyms": [
+              "children's doctor",
+              "kids' doctor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our pediatrician said the rash was nothing to worry about.",
+              "We picked a pediatrician before the baby was born."
+            ],
+            "historicalEvolution": "From 'pediatrics', built from Greek 'pais, paidos', 'child', and 'iatros', 'healer'. 'Pediatrician' appeared in the early twentieth century, with the simplified American spelling."
+          },
+          {
+            "term": "well-child visit",
+            "chinese": "儿童健康体检",
+            "ipa": "/ˌwɛl ˈtʃaɪld ˌvɪzɪt/",
+            "originalMeaning": "A scheduled checkup at the pediatrician for a healthy child to track growth, development and vaccines. Standard American term used by clinics and insurers.",
+            "synonyms": [
+              "well visit",
+              "checkup"
+            ],
+            "antonyms": [
+              "sick visit"
+            ],
+            "examples": [
+              "The baby gets three shots at her four-month well-child visit.",
+              "Insurance covers well-child visits, but sick visits might have a copay."
+            ],
+            "historicalEvolution": "Developed from the 'well-baby clinic' of early-twentieth-century American public health programs; 'well-child' became standard in pediatric guidelines."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌpi di ə ˈtrɪ ʃən",
-          "fastIpa": "ˌpidiəˈtrɪʃən",
-          "notes": "重音在第四音节 -tri-；结尾 -cian 读 /ʃən/，和 physician 的尾巴同一种读法。"
+          "slowIpa": "/ˌpi.di.ə.ˈtrɪʃ.ən/",
+          "fastIpa": "/ˌpidiəˈtrɪʃn̩/",
+          "carefulSpeakerGuide": "pee-dee-uh-TRISH-un, five syllables, main stress on TRISH. The first syllable is 'pee', not 'peh'. The ending -cian is shun.",
+          "fastSpeechFeatures": [
+            "The d is a flap because it falls between vowels: PEE-dee sounds like PEE-ree in quick speech.",
+            "-cian becomes a syllabic n: -TRISH-n.",
+            "The tr cluster sounds close to chr: -CHRISH-n."
+          ],
+          "intonationAndChunking": "Main stress on TRISH: pediaTRIcian↘. In a sentence: we have a / pediaTRIcian appointment↘.",
+          "keyDifference": "Stress TRISH and use a long ee in the first syllable; 'PE-di-a-tri-cian' with stress at the front is the common error."
         },
-        "usageNotes": "⚠️ 海报 IPA 字符失真（-trician 部分写作 trrʃn 一类），本卡按标准美式 ˌpidiəˈtrɪʃən 重标。美国孩子打疫苗、做体检都找 pediatrician，一般看到 18 岁。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pediatrician",
+              "explanation": "Plural 'pediatricians'. Verbs: 'take a child to the pediatrician', 'see a pediatrician'. Word family: 'pediatrics' (singular uncountable specialty: 'Pediatrics is demanding'), 'pediatric' (adjective: 'pediatric nurse'). British spelling: 'paediatrician'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling pediatrician kneels to listen to a toddler's chest with a stethoscope while the child sits on her mother's lap in a colorful exam room; medium shot, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌpidiəˈtrɪʃn̩/"
       }
     },
     {
       "id": "06",
       "word": "rheumatologist",
       "chinese": "风湿病专家",
-      "ipa": "ˌruməˈtɑlədʒɪst",
+      "ipa": "/ˌruməˈtɑlədʒəst/",
       "image": "vocab/medical-specialists/06.webp",
       "analysis": {
-        "sense": "A doctor who specializes in arthritis and autoimmune diseases that affect the joints, muscles, and bones.",
-        "definition": "A medical doctor who specializes in diagnosing and treating rheumatic diseases — arthritis, lupus, gout, and other autoimmune conditions affecting the joints, muscles, and connective tissue.",
-        "examples": [
-          "The rheumatologist confirmed it was rheumatoid arthritis, not just aging joints.",
-          "She sees a rheumatologist every three months to manage her lupus."
-        ],
-        "forms": [
-          "rheumatologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "rheumatology",
-            "pos": "noun",
-            "chinese": "风湿病学"
-          },
-          {
-            "word": "rheumatoid",
-            "pos": "adjective",
-            "chinese": "类风湿的"
-          }
-        ],
-        "synonyms": [
-          "arthritis specialist"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "rheumatism（风湿病，旧称）"
-        ],
-        "history": "源自希腊语 rheuma（流动、潮流）加 -logist；古希腊医学认为关节痛是体内『黏液流动』失调所致，rheuma 就是那股流液，词源里藏着两千年前的医学观。",
-        "mnemonic": "rheumatologist 的 rheuma 是『流动的液体』：古人以为关节里的黏液乱流才痛，专治这类关节与免疫病的就是 rheumatologist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Rheumatologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称；美国患者常因关节痛先看骨科，最后转到 rheumatologist 才确诊自身免疫病。"
-        },
+        "translation": "风湿科医生；风湿病专家",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；拼写中的 rh- 是希腊语来源的固定写法，美式读法直接读 /r/。",
+          "explanation": "Yes — 'rheumatologist' is the standard American term, though many patients only learn the word once referred for arthritis or an autoimmune disease.",
           "evidence": [
-            "美国常见诊断 rheumatoid arthritis 由 rheumatologist 管理",
-            "转诊说法 referral to rheumatology"
+            "Primary care doctors refer patients with lupus or rheumatoid arthritis 'to rheumatology'.",
+            "Patients say 'my rheumatologist' when managing a long-term autoimmune condition.",
+            "In English 'rheumatism' sounds old-fashioned; Americans say 'arthritis' instead.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "rheumatologist",
+            "chinese": "风湿科医生；风湿病专家",
+            "ipa": "/ˌruməˈtɑlədʒɪst/",
+            "originalMeaning": "A doctor who specializes in arthritis and autoimmune diseases affecting the joints, muscles and connective tissue, such as rheumatoid arthritis, lupus and gout.",
+            "synonyms": [
+              "arthritis specialist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My rheumatologist started me on a new drug for my rheumatoid arthritis.",
+              "Her joint pain and fatigue finally made sense after she saw a rheumatologist."
+            ],
+            "historicalEvolution": "From 'rheumatology', built on Greek 'rheuma', 'flow, stream', because ancient medicine blamed joint pain on fluids flowing into the joints. The specialty name dates from the 1940s."
+          },
+          {
+            "term": "rheumatoid arthritis",
+            "chinese": "类风湿性关节炎",
+            "ipa": "/ˈruməˌtɔɪd ɑrˈθraɪtɪs/",
+            "originalMeaning": "A long-term autoimmune disease in which the immune system attacks the lining of the joints, causing pain, swelling and stiffness, often in the hands. Often shortened to RA.",
+            "synonyms": [
+              "RA"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her rheumatoid arthritis makes it hard to open jars in the morning.",
+              "Rheumatoid arthritis is different from the wear-and-tear arthritis many older people get."
+            ],
+            "historicalEvolution": "The name was proposed by the English physician Alfred Garrod in 1859. 'Arthritis' comes from Greek 'arthron', 'joint', plus '-itis', 'inflammation'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌru mə ˈtɑ lə dʒɪst",
-          "fastIpa": "ˌruməˈtɑlədʒɪst",
-          "notes": "开头 rheu- 不读 r-h 两个音，只读 /ru/；重音在第三音节 -tol-。"
+          "slowIpa": "/ˌru.mə.ˈtɑl.ə.dʒɪst/",
+          "fastIpa": "/ˌruməˈtɑlədʒəst/",
+          "carefulSpeakerGuide": "roo-muh-TOL-uh-jist, five syllables, main stress on TOL. The rh is a plain r and the eu is oo. TOL has the ah of 'father'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a schwa: ROO-muh-.",
+            "The t at the start of TOL is aspirated because the syllable is stressed."
+          ],
+          "intonationAndChunking": "Main stress on TOL: rheumaTOLogist↘. In 'rheumatoid arthritis', both words carry stress: RHEUmatoid arTHRItis↘.",
+          "keyDifference": "Begin with a rounded American r, not l, and say roo, not ruh-yoo; then stress TOL."
         },
-        "usageNotes": "⚠️ 海报 IPA 把首音节弱化元音写成 a，本卡按标准美式 ˌruməˈtɑlədʒɪst 重标。类风湿关节炎、红斑狼疮、痛风都归 rheumatologist；与骨科（orthopedist）不同，它主打药物控制免疫炎症。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "rheumatologist",
+              "explanation": "Plural 'rheumatologists'. Verbs: 'see, be referred to a rheumatologist'. Word family: 'rheumatology', 'rheumatic' ('rheumatic fever'), 'rheumatoid' ('rheumatoid arthritis'). Note the silent h: the spelling 'rh' sounds like r."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a rheumatologist gently examines the swollen knuckles of a middle-aged woman's hand resting on a small table in a clinic room; close-up, soft daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌruməˈtɑlədʒəst/"
       }
     },
     {
       "id": "07",
       "word": "gynecologist",
       "chinese": "妇科医生",
-      "ipa": "ˌɡaɪnəˈkɑlədʒɪst",
+      "ipa": "/ˌɡaɪnəˈkɑlədʒəst/",
       "image": "vocab/medical-specialists/07.webp",
       "analysis": {
-        "sense": "A doctor who specializes in women's reproductive health — periods, pregnancy-related care, Pap smears, and menopause.",
-        "definition": "A medical doctor who specializes in the female reproductive system and women's health, providing Pap smears, pelvic exams, contraception advice, and treatment of conditions affecting the uterus and ovaries.",
-        "examples": [
-          "She books a Pap smear with her gynecologist once a year.",
-          "The gynecologist found a small cyst on the ultrasound."
-        ],
-        "forms": [
-          "gynecologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "gynecology",
-            "pos": "noun",
-            "chinese": "妇科学"
-          },
-          {
-            "word": "gynecological",
-            "pos": "adjective",
-            "chinese": "妇科的"
-          }
-        ],
-        "synonyms": [
-          "women's health doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "obstetrician（产科医生）"
-        ],
-        "history": "源自希腊语 gynē（女人、妻子）加 -logist；字面是『研究女性（健康）的人』，gyn- 这个词根在英语里专指女性，如 gynecology、androgynous 的一半来源。",
-        "mnemonic": "gynecologist 开头的 gyn- 就是『女人』：记住 gyn- = 女性，专看女性健康的医生就是 gynecologist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Gynecologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称；美国口语里常缩略说 the gyno，但正式场合和病历里用全称。"
-        },
+        "translation": "妇科医生",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写是美式：英式作 gynaecologist（多一个 a），美式省 a 写 gynecologist，本卡用美式拼写收录。",
+          "explanation": "Yes — 'gynecologist' is the American spelling (British 'gynaecologist'), but in everyday American speech women usually say 'OB-GYN' or 'gyno' for this doctor.",
           "evidence": [
-            "美式拼写 gynecologist 对比英式 gynaecologist",
-            "美国女性年度检查说法 annual visit to the gynecologist"
+            "Most American women see an 'OB-GYN', a doctor trained in both obstetrics and gynecology.",
+            "The casual clipping 'gyno' is common among younger women: 'I have a gyno appointment'.",
+            "American spelling drops the a of the British 'gynae-'.",
+            "A routine visit is a 'well-woman exam' or 'annual exam', often with a Pap smear."
           ]
         },
+        "terms": [
+          {
+            "term": "gynecologist",
+            "chinese": "妇科医生",
+            "ipa": "/ˌɡaɪnəˈkɑlədʒɪst/",
+            "originalMeaning": "A doctor who specializes in women's reproductive health, including pelvic exams, Pap smears, contraception and conditions of the uterus and ovaries.",
+            "synonyms": [
+              "OB-GYN",
+              "gyno",
+              "women's health doctor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My gynecologist recommended a different birth control pill.",
+              "She sees her gynecologist once a year for a routine exam."
+            ],
+            "historicalEvolution": "From 'gynecology', built from Greek 'gyne, gynaikos', 'woman', and '-logia', 'study'; recorded in the nineteenth century. The American spelling 'gyne-' replaced 'gynae-'."
+          },
+          {
+            "term": "OB-GYN",
+            "chinese": "妇产科医生",
+            "ipa": "/ˌoʊˌbiˌdʒiˌwaɪˈɛn/",
+            "originalMeaning": "A doctor who practices both obstetrics (pregnancy and childbirth) and gynecology; also the specialty itself. The everyday American term for a women's doctor.",
+            "synonyms": [
+              "obstetrician-gynecologist",
+              "gynecologist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her OB-GYN will deliver the baby at the hospital downtown.",
+              "I switched OB-GYNs because my old one retired."
+            ],
+            "historicalEvolution": "An American abbreviation of 'obstetrics and gynecology' that spread in the mid-twentieth century as the two fields were combined into one residency. It is spoken letter by letter."
+          },
+          {
+            "term": "Pap smear",
+            "chinese": "宫颈涂片检查",
+            "ipa": "/ˈpæp ˌsmɪr/",
+            "originalMeaning": "A quick test in which cells are gently collected from the cervix to screen for cervical cancer; the usual American name, also called a 'Pap test'.",
+            "synonyms": [
+              "Pap test",
+              "cervical screening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most women need a Pap smear every three years.",
+              "My Pap smear came back normal, so I don't need another one for a while."
+            ],
+            "historicalEvolution": "Named after the Greek-American doctor George Papanicolaou, who developed the test in the 1920s to 1940s. British usage prefers 'smear test' or 'cervical screening'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɡaɪ nə ˈkɑ lə dʒɪst",
-          "fastIpa": "ˌɡaɪnəˈkɑlədʒɪst",
-          "notes": "重音在第三音节 -col-；开头 gyne- 读 /ɡaɪn/，g 发硬音 /ɡ/，别读成软音。"
+          "slowIpa": "/ˌɡaɪ.nə.ˈkɑl.ə.dʒɪst/",
+          "fastIpa": "/ˌɡaɪnəˈkɑlədʒəst/",
+          "carefulSpeakerGuide": "guy-nuh-KOL-uh-jist, five syllables, main stress on KOL. The g is hard and the first syllable rhymes with 'guy'. KOL has the ah of 'father'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a schwa: GUY-nuh-.",
+            "The final -ist weakens toward -ust."
+          ],
+          "intonationAndChunking": "Main stress on KOL: gyneCOLogist↘. 'OB-GYN' is said as letters with the last one strongest: O-B-G-Y-N↘.",
+          "keyDifference": "Start with a hard g as in 'guy', not j; and stress KOL. Saying 'ji-nee-co-lo-jist' is a common error."
         },
-        "usageNotes": "⚠️ 海报 IPA 把首音节写成 gaina 一类拼写式标音，本卡按标准美式 ˌɡaɪnəˈkɑlədʒɪst 重标。妇科管生殖系统健康，产科 obstetrician 管怀孕分娩，两者常由同一位 OB-GYN 兼任。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "gynecologist",
+              "explanation": "Plural 'gynecologists'. Verbs: 'see, go to, visit a gynecologist'. Word family: 'gynecology', 'gynecological' ('a gynecological exam'). In speech, 'OB-GYN' is countable too: 'an OB-GYN' (with 'an', because it starts with the sound 'oh')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a female gynecologist in a white coat sits across a desk from a young woman, listening attentively and taking notes in a calm, private consultation room; medium shot, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɡaɪnəˈkɑlədʒəst/"
       }
     },
     {
       "id": "08",
       "word": "oncologist",
       "chinese": "肿瘤科医生",
-      "ipa": "ɑŋˈkɑlədʒɪst",
+      "ipa": "/ɑŋˈkɑlədʒəst/",
       "image": "vocab/medical-specialists/08.webp",
       "analysis": {
-        "sense": "A doctor who specializes in diagnosing and treating cancer, including chemotherapy and other cancer therapies.",
-        "definition": "A medical doctor who specializes in the diagnosis and treatment of cancer, coordinating chemotherapy, immunotherapy, and follow-up care for cancer patients.",
-        "examples": [
-          "The oncologist walked us through the treatment plan step by step.",
-          "After surgery, he met with an oncologist to discuss chemo."
-        ],
-        "forms": [
-          "oncologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "oncology",
-            "pos": "noun",
-            "chinese": "肿瘤学"
-          },
-          {
-            "word": "oncological",
-            "pos": "adjective",
-            "chinese": "肿瘤学的"
-          }
-        ],
-        "synonyms": [
-          "cancer specialist",
-          "cancer doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "oncology（学科名）"
-        ],
-        "history": "源自希腊语 onkos（肿块、肿瘤）加 -logist；onkos 本义是『负担、肿块』，研究肿块的学问叫 oncology，看肿瘤的医生就是 oncologist。",
-        "mnemonic": "oncologist 的 onco- 就是『肿块』：身上长出不该有的肿块，找的就是 oncologist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Oncologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称；美国癌症治疗团队的核心角色，患者口语里也直接说 my oncologist。"
-        },
+        "translation": "肿瘤科医生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式 on- 读 /ɑŋ/，英式偏 /ɒŋ/，本卡按美式收录。",
+          "explanation": "Yes — 'oncologist' is the standard American term for a cancer specialist; patients and news reports also say 'cancer doctor'.",
           "evidence": [
-            "美国癌症治疗说法 meet with your oncologist",
-            "化疗方案由 medical oncologist 制定"
+            "Patients say 'my oncologist' throughout cancer treatment.",
+            "Americans distinguish 'medical oncologist' (chemotherapy), 'radiation oncologist' and 'surgical oncologist'.",
+            "Hospitals often name the department 'oncology' or a 'cancer center'.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "oncologist",
+            "chinese": "肿瘤科医生",
+            "ipa": "/ɑnˈkɑlədʒɪst/",
+            "originalMeaning": "A doctor who specializes in diagnosing and treating cancer, including chemotherapy, immunotherapy and follow-up care.",
+            "synonyms": [
+              "cancer doctor",
+              "cancer specialist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her oncologist said the tumor had shrunk after three rounds of chemo.",
+              "We met with an oncologist to talk through the treatment options."
+            ],
+            "historicalEvolution": "From 'oncology', built from Greek 'onkos', 'mass, bulk', and '-logia', 'study'; recorded in the nineteenth century. Oncology became a recognized American subspecialty in the 1970s."
+          },
+          {
+            "term": "radiation oncologist",
+            "chinese": "放疗科医生",
+            "ipa": "/ˌreɪdiˈeɪʃən ɑnˈkɑlədʒɪst/",
+            "originalMeaning": "A cancer specialist who treats tumors with targeted radiation therapy, as opposed to a medical oncologist, who uses drugs.",
+            "synonyms": [
+              "radiotherapist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The radiation oncologist planned five weeks of daily treatment.",
+              "After surgery, she was referred to a radiation oncologist."
+            ],
+            "historicalEvolution": "The term replaced the older 'radiotherapist' in American usage during the late twentieth century as radiation treatment became part of oncology."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɑŋ ˈkɑ lə dʒɪst",
-          "fastIpa": "ɑŋˈkɑlədʒɪst",
-          "notes": "两音节起读：on- 美式读 /ɑŋ/，重音在第二音节 -col- 读 /kɑ/。"
+          "slowIpa": "/ɑn.ˈkɑl.ə.dʒɪst/",
+          "fastIpa": "/ɑŋˈkɑlədʒəst/",
+          "carefulSpeakerGuide": "on-KOL-uh-jist, four syllables, stress on KOL. Both o sounds are the ah of 'father' in American English. The c is a k.",
+          "fastSpeechFeatures": [
+            "The n assimilates to ng before k: ong-KOL-uh-jist.",
+            "The -ogist ending reduces to -uh-jist."
+          ],
+          "intonationAndChunking": "Stress the second syllable: onCOLogist↘. In the compound: radiation onCOLogist↘, with the strongest stress on the specialist word.",
+          "keyDifference": "Use the open ah vowel and stress KOL; Chinese speakers often round the first vowel to 'ong' as in Mandarin and stress it."
         },
-        "usageNotes": "⚠️ 海报 IPA 首音节写作 o，本卡按美式 ɑŋˈkɑlədʒɪst 重标。oncologist 内部还分 medical（化疗）、radiation（放疗）、surgical（手术）三类，中文都叫肿瘤科医生。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "oncologist",
+              "explanation": "Plural 'oncologists'; takes 'an': 'an oncologist'. Verbs: 'see, consult, be referred to an oncologist'. Word family: 'oncology' (specialty, uncountable), 'oncological'. Modifiers specify the type: 'pediatric oncologist', 'radiation oncologist'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an oncologist sits close to a bald middle-aged woman wearing a soft headscarf in an infusion center, holding her hand reassuringly while explaining something; medium shot, warm diffused light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑŋˈkɑlədʒəst/"
       }
     },
     {
       "id": "09",
       "word": "urologist",
       "chinese": "泌尿科医生",
-      "ipa": "jʊˈrɑlədʒɪst",
+      "ipa": "/jʊˈrɑlədʒəst/",
       "image": "vocab/medical-specialists/09.webp",
       "analysis": {
-        "sense": "A doctor who specializes in the urinary tract and male reproductive system — kidneys, bladder, prostate, and related surgery.",
-        "definition": "A medical doctor and surgeon who specializes in diseases of the urinary tract in all patients and the male reproductive system, treating kidney stones, prostate problems, and bladder conditions.",
-        "examples": [
-          "The urologist said the kidney stone would pass on its own.",
-          "Prostate screening is usually handled by a urologist."
-        ],
-        "forms": [
-          "urologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "urology",
-            "pos": "noun",
-            "chinese": "泌尿外科学"
-          },
-          {
-            "word": "urinary",
-            "pos": "adjective",
-            "chinese": "泌尿的；尿的"
-          }
-        ],
-        "synonyms": [
-          "urinary specialist"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "nephrologist（肾内科医生）"
-        ],
-        "history": "源自希腊语 ouron（尿）加 -logist，与 urine（尿液）同源；研究泌尿系统的专家即 urologist，这个专科从一开始就兼做泌尿系统手术。",
-        "mnemonic": "urologist 和 urine 同根（ur- = 尿）：管尿路和前列腺的医生就是 urologist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Urologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称；注意 urologist 本质是外科医生（泌尿外科），与不开刀的 nephrologist（肾内科）分工不同。"
-        },
+        "translation": "泌尿科医生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用专科名称，美式读法中 u- 为 /jʊ/。",
+          "explanation": "Yes — 'urologist' is the standard American term for a specialist in the urinary tract and male reproductive organs.",
           "evidence": [
-            "美国常见说法 see a urologist for kidney stones",
-            "前列腺检查说法 prostate exam by a urologist"
+            "Men with prostate problems or kidney stones say 'I have to see a urologist'.",
+            "Urologists are surgeons in the US, performing procedures like vasectomies.",
+            "It should not be confused with 'neurologist', which sounds similar.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "urologist",
+            "chinese": "泌尿科医生",
+            "ipa": "/jʊˈrɑlədʒɪst/",
+            "originalMeaning": "A doctor and surgeon who specializes in the urinary tract of all patients and the male reproductive system, treating kidney stones, bladder problems and prostate conditions.",
+            "synonyms": [
+              "urinary specialist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The urologist said the kidney stone was small enough to pass on its own.",
+              "After fifty, many men start seeing a urologist for prostate checks."
+            ],
+            "historicalEvolution": "From 'urology', built from Greek 'ouron', 'urine', and '-logia', 'study'; recorded in the mid-nineteenth century and established as a surgical specialty in the early twentieth."
+          },
+          {
+            "term": "kidney stone",
+            "chinese": "肾结石",
+            "ipa": "/ˈkɪdni ˌstoʊn/",
+            "originalMeaning": "A small, hard mineral deposit that forms in the kidney and can cause severe pain as it passes through the urinary tract.",
+            "synonyms": [
+              "renal calculus"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He said passing a kidney stone was the worst pain of his life.",
+              "Drinking more water helps prevent kidney stones."
+            ],
+            "historicalEvolution": "An old descriptive compound; the medical term 'calculus' is Latin for 'small stone'. The everyday phrase is used by patients and doctors alike."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jʊ ˈrɑ lə dʒɪst",
-          "fastIpa": "jʊˈrɑlədʒɪst",
-          "notes": "重音在第二音节 -rol-；开头 u- 读 /jʊ/（带轻微 y 音的短 u），词尾 -gist 读 /dʒɪst/。"
+          "slowIpa": "/jʊ.ˈrɑl.ə.dʒɪst/",
+          "fastIpa": "/jʊˈrɑlədʒəst/",
+          "carefulSpeakerGuide": "yoo-ROL-uh-jist, four syllables, stress on ROL. Begin with y as in 'you'. ROL has the ah of 'father' after a clear American r.",
+          "fastSpeechFeatures": [
+            "The first syllable is short and light: yuh-ROL-.",
+            "The -ogist ending reduces to -uh-jist."
+          ],
+          "intonationAndChunking": "Stress the second syllable: uROLogist↘. In a sentence: he's SEEing a / uROLogist↘.",
+          "keyDifference": "Begin with y and stress ROL; without the y it sounds like 'neurologist' minus the n, or 'oo-ro-lo-jist'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把首音节写成 jo 一类（带长音符号），本卡按美式 jʊˈrɑlədʒɪst 重标。肾结石、前列腺、膀胱问题找 urologist；肾功能本身（透析、肾炎）找 nephrologist。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "urologist",
+              "explanation": "Plural 'urologists'. Because it begins with the consonant sound y, it takes 'a', not 'an': 'a urologist'. Verbs: 'see, be referred to a urologist'. Word family: 'urology', 'urological', 'urine', 'urinary'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a urologist in a white coat points to a kidney ultrasound image on a monitor while a worried middle-aged man listens in a clinic room; medium shot, cool soft light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jʊˈrɑlədʒəst/"
       }
     },
     {
       "id": "10",
       "word": "ophthalmologist",
       "chinese": "眼科医生",
-      "ipa": "ˌɑfθəlˈmɑlədʒɪst",
+      "ipa": "/ˌɑfθəˈmɑlədʒəst/",
       "image": "vocab/medical-specialists/10.webp",
       "analysis": {
-        "sense": "A medical doctor who specializes in eyes — eye exams, eye disease, and eye surgery such as cataract operations.",
-        "definition": "A medical doctor who specializes in eye and vision care, qualified to diagnose and treat eye diseases, prescribe glasses, and perform eye surgery such as cataract and LASIK procedures.",
-        "examples": [
-          "The ophthalmologist said her cataracts were ready for surgery.",
-          "Unlike an optometrist, an ophthalmologist can perform eye surgery."
-        ],
-        "forms": [
-          "ophthalmologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "ophthalmology",
-            "pos": "noun",
-            "chinese": "眼科学"
-          },
-          {
-            "word": "ophthalmic",
-            "pos": "adjective",
-            "chinese": "眼的；眼科的"
-          }
-        ],
-        "synonyms": [
-          "eye doctor",
-          "eye surgeon"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "optometrist（验光师）"
-        ],
-        "history": "源自希腊语 ophthalmos（眼睛）加 -logist；ophthalmos 在希腊语里就是『眼球』，这个词根拼写怪异（ophth-），是英语里公认最难拼的医学词根之一。",
-        "mnemonic": "ophthalmologist 是全帖最难拼的词：把 ophthalmos（眼睛）拆成 o-phthal-mos 三段背，拼写和发音一起拿下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Ophthalmologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称；与 optometrist（验光师，无行医执照、不能做手术）严格区分，美国人配眼镜常把两者搞混。"
-        },
+        "translation": "眼科医生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；拼写 ophth- 两边一致，难点在发音而非拼写差异。",
+          "explanation": "Yes — 'ophthalmologist' is the correct American term for a medical doctor of the eyes, but in everyday speech most people say 'eye doctor', and for glasses they usually see an 'optometrist'.",
           "evidence": [
-            "美国眼科手术说法 cataract surgery by an ophthalmologist",
-            "医保分工里 ophthalmologist 走 medical insurance"
+            "Americans say 'eye doctor' for both an optometrist and an ophthalmologist.",
+            "Routine eye exams and glasses prescriptions are usually done by an optometrist (OD), not an ophthalmologist (MD).",
+            "Patients are sent to an ophthalmologist for cataract surgery, LASIK, glaucoma or retina problems.",
+            "The word is hard to spell and say even for native speakers; 'ophthamologist' without the l is a common slip."
           ]
         },
+        "terms": [
+          {
+            "term": "ophthalmologist",
+            "chinese": "眼科医生",
+            "ipa": "/ˌɑfθəlˈmɑlədʒɪst/",
+            "originalMeaning": "A medical doctor who specializes in eye health, diagnosing and treating eye diseases and performing eye surgery such as cataract removal.",
+            "synonyms": [
+              "eye doctor",
+              "eye surgeon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My optometrist noticed pressure in my eye and sent me to an ophthalmologist.",
+              "The ophthalmologist said my grandmother's cataract surgery went perfectly."
+            ],
+            "historicalEvolution": "From 'ophthalmology', built from Greek 'ophthalmos', 'eye', and '-logia', 'study'; recorded in the nineteenth century. The difficult 'phth' cluster comes straight from the Greek spelling."
+          },
+          {
+            "term": "eye doctor",
+            "chinese": "眼科医生；验光师",
+            "ipa": "/ˈaɪ ˌdɑktɚ/",
+            "originalMeaning": "The everyday American term for any professional who examines eyes, whether an optometrist or an ophthalmologist.",
+            "synonyms": [
+              "optometrist",
+              "ophthalmologist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I need to see the eye doctor because my glasses aren't strong enough.",
+              "The eye doctor put drops in to dilate my pupils."
+            ],
+            "historicalEvolution": "A plain compound that serves as the default spoken term, since the formal titles are long and many people don't distinguish the two professions."
+          },
+          {
+            "term": "optometrist",
+            "chinese": "验光师；视光医生",
+            "ipa": "/ɑpˈtɑmətrɪst/",
+            "originalMeaning": "A licensed eye-care professional (Doctor of Optometry, not a medical doctor) who does eye exams, prescribes glasses and contacts, and screens for eye disease.",
+            "synonyms": [
+              "eye doctor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The optometrist at the mall can give you an eye exam and new glasses in an hour.",
+              "My optometrist said I'm finally ready to try contact lenses."
+            ],
+            "historicalEvolution": "From Greek 'optos', 'seen', and '-metria', 'measuring'. The profession was licensed in American states in the early twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɑf θəl ˈmɑ lə dʒɪst",
-          "fastIpa": "ˌɑfθəlˈmɑlədʒɪst",
-          "notes": "最易读错的一个：ophth- 读 /ɑfθ/，ph 不读 /fθ/ 之外的怪音，th 是清齿擦音；重音在第三音节 -mol-。"
+          "slowIpa": "/ˌɑf.θəl.ˈmɑl.ə.dʒɪst/",
+          "fastIpa": "/ˌɑfθəˈmɑlədʒəst/",
+          "carefulSpeakerGuide": "off-thul-MOL-uh-jist, six syllables in careful speech, main stress on MOL. Begin with 'off' (ph is f), then th as in 'think'. Many Americans say 'op-' instead of 'off-', and both are accepted.",
+          "fastSpeechFeatures": [
+            "The l of 'thal' is often dropped in fluent speech: off-thuh-MOL-uh-jist.",
+            "The f and th are pronounced together with no vowel between them."
+          ],
+          "intonationAndChunking": "Main stress on MOL: ophthalMOLogist↘. In everyday speech it is replaced by EYE doctor↘.",
+          "keyDifference": "Put the stress on MOL and pronounce the f-th cluster without inserting a vowel; 'o-pu-ta-mo-lo-jist' is a typical error."
         },
-        "usageNotes": "⚠️ 海报 IPA 把首音节写成 offeel，严重失真，本卡按标准美式 ˌɑfθəlˈmɑlədʒɪst 重标（也有人读 ˌɑpθəl-）。白内障、青光眼等眼病与眼科手术找 ophthalmologist；单纯验光配镜找 optometrist。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ophthalmologist",
+              "explanation": "Plural 'ophthalmologists'; takes 'an': 'an ophthalmologist'. Verbs: 'see, be referred to an ophthalmologist'. Word family: 'ophthalmology', 'ophthalmic' ('ophthalmic surgery'). Spelling trap: 'phth' and the l before m are both written."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an ophthalmologist leans in at a slit lamp microscope examining the eye of an older man resting his chin on the instrument's support, in a darkened exam room; close-up, the lamp's narrow beam the main light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɑfθəˈmɑlədʒəst/"
       }
     },
     {
       "id": "11",
       "word": "dentist",
       "chinese": "牙医",
-      "ipa": "ˈdɛntɪst",
+      "ipa": "/ˈdɛnəst/",
       "image": "vocab/medical-specialists/11.webp",
       "analysis": {
-        "sense": "A health professional who takes care of teeth and gums — cleanings, fillings, crowns, and other dental work.",
-        "definition": "A licensed professional who diagnoses and treats problems with the teeth and gums, providing cleanings, fillings, extractions, crowns, and preventive dental care.",
-        "examples": [
-          "I have a dentist appointment on Tuesday for a cleaning.",
-          "The dentist found two cavities at my checkup."
-        ],
-        "forms": [
-          "dentists"
-        ],
-        "wordFamily": [
-          {
-            "word": "dental",
-            "pos": "adjective",
-            "chinese": "牙齿的；牙科的"
-          },
-          {
-            "word": "dentistry",
-            "pos": "noun",
-            "chinese": "牙科学"
-          }
-        ],
-        "synonyms": [
-          "dental doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "orthodontist（正畸医生）"
-        ],
-        "history": "源自拉丁语 dens/dentis（牙齿），经法语 dentiste 进入英语；dent- 是『牙』的词根，dental、denture（假牙）都是它的亲戚。",
-        "mnemonic": "dentist 的 dent- 就是『牙齿』：dental（牙科的）、denture（假牙）全是一家，管牙的就是 dentist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Dentist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，美国人半年一次的洗牙检查都说 go to the dentist，不带专科术语的距离感。"
-        },
+        "translation": "牙医",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，拼写读法一致。",
+          "explanation": "Yes — 'dentist' is the universal word; Americans typically 'go to the dentist' twice a year for a cleaning, done mostly by a 'dental hygienist'.",
           "evidence": [
-            "美国日常说法 dentist appointment",
-            "牙科保险说法 dental insurance covers two cleanings a year"
+            "People say 'I have a dentist appointment' or 'I'm going to the dentist'.",
+            "Routine visits in the US are 'cleanings' every six months, handled largely by a hygienist.",
+            "Specialists have their own names: 'orthodontist' for braces, 'oral surgeon' for wisdom teeth.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "dentist",
+            "chinese": "牙医",
+            "ipa": "/ˈdɛntɪst/",
+            "originalMeaning": "A licensed professional who diagnoses and treats problems with the teeth and gums, providing checkups, fillings, crowns and extractions.",
+            "synonyms": [
+              "dental surgeon",
+              "dental practitioner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I haven't been to the dentist in two years, and now my tooth hurts.",
+              "The dentist said I need a filling in one of my back teeth."
+            ],
+            "historicalEvolution": "Borrowed in the eighteenth century from French 'dentiste', from 'dent', 'tooth', ultimately Latin 'dens, dentis'. It replaced the older English 'tooth-drawer'."
+          },
+          {
+            "term": "go to the dentist",
+            "chinese": "看牙医",
+            "ipa": "/ˈɡoʊ tə ðə ˈdɛntɪst/",
+            "originalMeaning": "To visit a dentist for a checkup or treatment; 'the dentist' here means the dentist's office, not a particular person.",
+            "synonyms": [
+              "see the dentist",
+              "have a dental appointment"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Kids should go to the dentist every six months.",
+              "I'm going to the dentist after work to get my teeth cleaned."
+            ],
+            "historicalEvolution": "Follows the English pattern 'go to the doctor, go to the barber', where 'the' names the service generally. It has been standard since the nineteenth century."
+          },
+          {
+            "term": "teeth cleaning",
+            "chinese": "洗牙",
+            "ipa": "/ˈtiθ ˌklinɪŋ/",
+            "originalMeaning": "A routine appointment in which a dental hygienist removes plaque and tartar and polishes the teeth; in the US usually every six months.",
+            "synonyms": [
+              "dental cleaning",
+              "cleaning"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My insurance covers two teeth cleanings a year.",
+              "The hygienist found a small cavity during my teeth cleaning."
+            ],
+            "historicalEvolution": "Professional cleaning by trained hygienists began in the US in the early twentieth century, when Alfred Fones trained the first dental hygienists in 1913."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɛn tɪst",
-          "fastIpa": "ˈdɛntɪst",
-          "notes": "重音在第一音节；-tist 的 i 读短音 /ɪ/，别按海报拼写读成 tee。"
+          "slowIpa": "/ˈdɛn.tɪst/",
+          "fastIpa": "/ˈdɛnəst/",
+          "carefulSpeakerGuide": "DEN-tist, two syllables, stress on DEN. Short e as in 'bed'. Finish with the s-t cluster.",
+          "fastSpeechFeatures": [
+            "After n, the t is often dropped in casual American speech: DEN-ist.",
+            "The final t is usually unreleased or dropped before a consonant: the dentis' office."
+          ],
+          "intonationAndChunking": "Stress the first syllable: DENtist↘. In the phrase: go to the DENtist↘, with 'to the' reduced to tuh-thuh.",
+          "keyDifference": "Keep the final -st; Chinese speakers often add a vowel ('den-ti-si-te') or drop the s."
         },
-        "usageNotes": "⚠️ 海报 IPA 把短音 /ɪ/ 写成字母 i，本卡按标准美式 ˈdɛntɪst 重标。dentist 是本帖里唯一不带 -ologist 的日常词；矫正牙齿找 orthodontist，拔智齿常由 oral surgeon 经手。"
+        "grammar": {
+          "structure": "Countable noun (person; also the place)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dentist",
+              "explanation": "Plural 'dentists'. 'The dentist' or 'the dentist's' can mean the office: 'I'm at the dentist('s)'. Word family: 'dental' (adjective: 'dental insurance'), 'dentistry'. Say 'go to the dentist', not 'go to see dentist' without an article."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dentist wearing a mask and loupes holds a small mirror and probe inside the open mouth of a relaxed woman reclining in a dental chair under the overhead light; medium close-up, bright clinic light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɛnəst/"
       }
     },
     {
       "id": "12",
       "word": "psychiatrist",
       "chinese": "精神科医生",
-      "ipa": "saɪˈkaɪətrɪst",
+      "ipa": "/səˈkaɪətrəst/",
       "image": "vocab/medical-specialists/12.webp",
       "analysis": {
-        "sense": "A medical doctor who specializes in mental health — diagnosing mental illness and prescribing medication for it.",
-        "definition": "A medical doctor who specializes in diagnosing and treating mental health disorders such as depression, anxiety, schizophrenia, and bipolar disorder, and who can prescribe psychiatric medication.",
-        "examples": [
-          "The psychiatrist adjusted his antidepressant dose.",
-          "She's been seeing a psychiatrist for her anxiety since last year."
-        ],
-        "forms": [
-          "psychiatrists"
-        ],
-        "wordFamily": [
-          {
-            "word": "psychiatry",
-            "pos": "noun",
-            "chinese": "精神病学"
-          },
-          {
-            "word": "psychiatric",
-            "pos": "adjective",
-            "chinese": "精神科的"
-          }
-        ],
-        "synonyms": [
-          "shrink（俚语）",
-          "mental health doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "psychologist（心理学家）"
-        ],
-        "history": "源自希腊语 psychē（灵魂、心灵）加 iatros（医生）；字面是『治疗心灵的医生』，19 世纪精神医学独立成科后，psychiatrist 成为能开药的精神科医生专称。",
-        "mnemonic": "psychiatrist = psych（心灵）+ iatrist（医生）：能给心灵开药的医生就是 psychiatrist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Psychiatrist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称；口语俚语 shrink 也指心理治疗师，但正式场合和保险报销都用 psychiatrist。"
-        },
+        "translation": "精神科医生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；psy- 不发 p 音是两边共同的读法规则。",
+          "explanation": "Yes — 'psychiatrist' is the standard American term for a medical doctor who treats mental illness and can prescribe medication; it differs from 'psychologist' and 'therapist'.",
           "evidence": [
-            "美国心理健康说法 see a psychiatrist for medication management",
-            "处方权区分 psychiatrist can prescribe medication"
+            "Americans distinguish a psychiatrist (MD, prescribes medication) from a psychologist or therapist (talk therapy).",
+            "Many patients see a psychiatrist briefly for 'med management' and a therapist weekly.",
+            "The slang 'shrink' is informal and a little dated, often joking.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "psychiatrist",
+            "chinese": "精神科医生",
+            "ipa": "/səˈkaɪətrɪst/",
+            "originalMeaning": "A medical doctor who specializes in diagnosing and treating mental health conditions such as depression, anxiety, bipolar disorder and schizophrenia, including by prescribing medication.",
+            "synonyms": [
+              "shrink",
+              "mental health doctor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her psychiatrist adjusted the dose of her antidepressant.",
+              "Therapy helped, but he also saw a psychiatrist to talk about medication."
+            ],
+            "historicalEvolution": "From 'psychiatry', from Greek 'psyche', 'soul, mind', and 'iatreia', 'healing'; coined in German in the early nineteenth century. The p is silent in English."
+          },
+          {
+            "term": "therapist",
+            "chinese": "心理治疗师；心理咨询师",
+            "ipa": "/ˈθɛrəpɪst/",
+            "originalMeaning": "A trained professional, often a psychologist or licensed counselor, who treats mental and emotional problems through talk therapy; in everyday American use, the default word for this.",
+            "synonyms": [
+              "counselor",
+              "psychologist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My therapist helped me work through a lot of stress after the divorce.",
+              "It took a few tries to find a therapist I really clicked with."
+            ],
+            "historicalEvolution": "From 'therapy', Greek 'therapeia', 'healing, service'. 'Therapist' for a mental health counselor became common in American English in the mid to late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "saɪ ˈkaɪ ə trɪst",
-          "fastIpa": "saɪˈkaɪətrɪst",
-          "notes": "psy- 的 p 不发音，读 /saɪ/；重音在第二音节 -chi- 读 /kaɪ/，别读成『普赛』。"
+          "slowIpa": "/sə.ˈkaɪ.ə.trɪst/",
+          "fastIpa": "/səˈkaɪətrəst/",
+          "carefulSpeakerGuide": "suh-KYE-uh-trist, four syllables, stress on KYE. The p is silent and the first syllable is a weak suh (some say sigh). The stressed syllable rhymes with 'sky'.",
+          "fastSpeechFeatures": [
+            "The tr cluster sounds close to chr: -uh-christ.",
+            "The first syllable is nearly swallowed: s'KYE-uh-trist."
+          ],
+          "intonationAndChunking": "Stress the second syllable: psyCHIatrist↘. Compare: PSYchologist is psy-CHOL-ogist↘, a different stress.",
+          "keyDifference": "Silence the p and stress KYE; saying 'pu-sai-kia-trist' with a spoken p is the common error."
         },
-        "usageNotes": "⚠️ 海报 IPA 写作 sai'kaetrest 一类拼写式标音（æ 写成 ae、ɪ 写成 e），本卡按标准美式 saɪˈkaɪətrɪst 重标。关键区分：psychiatrist 是有处方权的医生，psychologist 做心理咨询与测评、一般不能开药。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "psychiatrist",
+              "explanation": "Plural 'psychiatrists'. Verbs: 'see, consult, be referred to a psychiatrist'. Word family: 'psychiatry', 'psychiatric' ('a psychiatric hospital'). Starts with the consonant sound s, so 'a psychiatrist'. Do not confuse with 'psychologist', who usually cannot prescribe medication."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a psychiatrist sits in an armchair across from a young man on a sofa in a calm, softly lit office with bookshelves and a plant, listening attentively; medium-wide shot, warm lamp and window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈkaɪətrəst/"
       }
     },
     {
       "id": "13",
       "word": "internist",
       "chinese": "内科医生",
-      "ipa": "ˈɪnˌtɝnɪst",
+      "ipa": "/ˈɪntɝnəst/",
       "image": "vocab/medical-specialists/13.webp",
       "analysis": {
-        "sense": "A doctor who specializes in internal medicine — diagnosing and managing complex adult diseases without surgery.",
-        "definition": "A medical doctor who specializes in internal medicine, focusing on the diagnosis and non-surgical treatment of complex diseases in adults, often serving as a primary care physician.",
-        "examples": [
-          "Her internist coordinates all her specialists and medications.",
-          "An internist is often the first doctor to sort out unexplained symptoms."
-        ],
-        "forms": [
-          "internists"
-        ],
-        "wordFamily": [
-          {
-            "word": "internal medicine",
-            "pos": "noun",
-            "chinese": "内科学"
-          },
-          {
-            "word": "internal",
-            "pos": "adjective",
-            "chinese": "内部的"
-          }
-        ],
-        "synonyms": [
-          "internal medicine doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "intern（实习医生）"
-        ],
-        "history": "由 internal medicine（内科学）加 -ist 构成；internal 来自拉丁语 internus（内部的）——专攻成人体内系统疾病、不动手术的医生，就叫 internist。",
-        "mnemonic": "internist 不是 intern（实习医生）：internist = internal（内部）+ ist，专看成人内科的资深医生，和刚毕业的实习生只差几个字母、差了十几年资历。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Internist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式名称；美国成年人常把 internist 当作自己的 primary care doctor（家庭医生式的主治医生）。"
-        },
+        "translation": "内科医生",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式 -tern- 儿化明显，本卡按美式收录。",
+          "status": "american",
+          "explanation": "Yes — 'internist' is chiefly American: it means a doctor of internal medicine for adults, often working as a primary care physician. British English says 'physician' or 'consultant in general medicine'.",
           "evidence": [
-            "美国说法 my internist handles my blood pressure",
-            "成人全科转诊常由 internist 协调"
+            "In the US an internist often serves as an adult's regular doctor, alongside 'family doctors'.",
+            "Most Americans say 'my primary care doctor' or 'PCP' rather than 'internist'.",
+            "'Internist' is not a doctor in training; that is an 'intern', a different word.",
+            "In British usage 'physician' carries this meaning, while in American usage 'physician' means any doctor."
           ]
         },
+        "terms": [
+          {
+            "term": "internist",
+            "chinese": "内科医生",
+            "ipa": "/ˈɪnˌtɝnɪst/",
+            "originalMeaning": "A doctor who specializes in internal medicine, diagnosing and treating diseases of adults without surgery, and often acting as an adult's primary care doctor.",
+            "synonyms": [
+              "internal medicine doctor",
+              "primary care physician"
+            ],
+            "antonyms": [
+              "surgeon"
+            ],
+            "examples": [
+              "My internist manages my diabetes and blood pressure, and sends me to specialists when needed.",
+              "She trained as an internist before specializing in cardiology."
+            ],
+            "historicalEvolution": "Formed in American English around 1904 from 'internal (medicine)' plus '-ist', translating German 'innere Medizin'. It is unrelated to 'intern', which comes from French 'interne', a resident hospital student."
+          },
+          {
+            "term": "primary care physician",
+            "chinese": "初级保健医生；家庭医生",
+            "ipa": "/ˈpraɪˌmɛri ˈkɛr fəˈzɪʃən/",
+            "originalMeaning": "The doctor a person sees first for general health needs and checkups, who refers them to specialists; usually an internist, family doctor or pediatrician. Often 'PCP'.",
+            "synonyms": [
+              "PCP",
+              "primary care doctor",
+              "family doctor"
+            ],
+            "antonyms": [
+              "specialist"
+            ],
+            "examples": [
+              "My insurance requires a referral from my primary care physician before I see a specialist.",
+              "I need to find a new primary care physician since I moved."
+            ],
+            "historicalEvolution": "The term 'primary care' arose in American health policy in the 1960s; managed-care insurance in the 1980s and 1990s made 'PCP' everyday vocabulary."
+          },
+          {
+            "term": "internal medicine",
+            "chinese": "内科",
+            "ipa": "/ɪnˈtɝnəl ˈmɛdəsən/",
+            "originalMeaning": "The medical specialty that deals with the prevention, diagnosis and non-surgical treatment of diseases in adults.",
+            "synonyms": [
+              "general medicine"
+            ],
+            "antonyms": [
+              "surgery"
+            ],
+            "examples": [
+              "He's doing his residency in internal medicine.",
+              "The clinic's internal medicine department handles most adult checkups."
+            ],
+            "historicalEvolution": "Calqued from German 'innere Medizin' in the late nineteenth century, originally to distinguish the treatment of internal diseases from surgery."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪn ˌtɝ nɪst",
-          "fastIpa": "ˈɪnˌtɝnɪst",
-          "notes": "重音在第一音节；-tern- 美式儿化读 /tɝn/，别按海报写出的双 r 读成拖长音。"
+          "slowIpa": "/ˈɪn.ˌtɝ.nɪst/",
+          "fastIpa": "/ˈɪntɝnəst/",
+          "carefulSpeakerGuide": "IN-ter-nist, three syllables, main stress on IN. The middle syllable is an r-colored vowel as in 'turn'. Some speakers stress -TER-: in-TER-nist; both are heard.",
+          "fastSpeechFeatures": [
+            "The final syllable reduces to -nust.",
+            "The middle syllable keeps its r-color: IN-turn-ust."
+          ],
+          "intonationAndChunking": "Stress the first syllable: INternist↘. Compare: inTERnal MEDicine↘, with stress on TER.",
+          "keyDifference": "Give the middle syllable a full American r ('turn'), not 'IN-ta-nist'; and don't confuse it with 'intern'."
         },
-        "usageNotes": "⚠️ 海报 IPA 中 -tern- 写作 terrn（r 重复），本卡按标准美式 ˈɪnˌtɝnɪst 重标。最大的坑是 intern（实习医生）：internist 是内科专科医生，两者资历完全不同，千万别混。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "internist",
+              "explanation": "Plural 'internists'; takes 'an': 'an internist'. Verbs: 'see an internist', 'my internist referred me'. Word family: 'internal medicine'. Not related to 'intern' or 'internship'. The Chinese idea of an inpatient medical department is 'internal medicine' in English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an internist in a white coat sits on a rolling stool facing an older man on an exam table, reviewing his medication list on a tablet held away from camera, in a tidy primary care office; medium shot, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪntɝnəst/"
       }
     },
     {
       "id": "14",
       "word": "radiologist",
       "chinese": "放射科医生",
-      "ipa": "ˌreɪdiˈɑlədʒɪst",
+      "ipa": "/ˌreɪdiˈɑlədʒəst/",
       "image": "vocab/medical-specialists/14.webp",
       "analysis": {
-        "sense": "A doctor who specializes in medical imaging — reading X-rays, CT scans, MRIs, and ultrasounds to diagnose disease.",
-        "definition": "A medical doctor who specializes in diagnosing diseases using medical imaging — X-rays, CT scans, MRIs, and ultrasounds — and in image-guided treatments such as interventional procedures.",
-        "examples": [
-          "The radiologist spotted the fracture on the CT scan.",
-          "Your MRI results will be read by a radiologist before your doctor calls you."
-        ],
-        "forms": [
-          "radiologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "radiology",
-            "pos": "noun",
-            "chinese": "放射学"
-          },
-          {
-            "word": "radiation",
-            "pos": "noun",
-            "chinese": "辐射；放射"
-          }
-        ],
-        "synonyms": [
-          "imaging specialist"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "radiographer（放射技师）"
-        ],
-        "history": "源自拉丁语 radius（射线、光束）加 -logist，与 radio（收音机，靠无线电波）同根；X 光发现后，『用射线看病』的专科 radiology 在 20 世纪初成形。",
-        "mnemonic": "radiologist 的 radio- 和收音机同一个根（射线/电波）：用各种『射线成像』看病的医生就是 radiologist。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Radiologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称；患者通常见不到 radiologist 本人，但每份影像报告都出自他们之手。"
-        },
+        "translation": "放射科医生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式 radio- 首元音为 /eɪ/。",
+          "explanation": "Yes — 'radiologist' is the standard American term for the doctor who reads X-rays, CT scans and MRIs; patients often meet the 'X-ray tech' or 'radiology tech' instead.",
           "evidence": [
-            "美国影像报告说法 read by a radiologist",
-            "CT 结果常说 the radiologist's report"
+            "Patients hear 'The radiologist will read your scan and send the report to your doctor'.",
+            "The person who takes the images is a 'radiologic technologist' or 'X-ray tech', not a radiologist.",
+            "Hospitals call the department 'radiology' or 'imaging'.",
+            "The word is the same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "radiologist",
+            "chinese": "放射科医生",
+            "ipa": "/ˌreɪdiˈɑlədʒɪst/",
+            "originalMeaning": "A doctor who specializes in diagnosing disease from medical images such as X-rays, CT scans, MRIs and ultrasounds, and in image-guided procedures.",
+            "synonyms": [
+              "imaging specialist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The radiologist spotted a tiny fracture that the ER doctor had missed.",
+              "My mammogram results will be ready once the radiologist reviews them."
+            ],
+            "historicalEvolution": "From 'radiology', built from Latin 'radius', 'ray', and '-logy', 'study'. The specialty arose soon after Röntgen discovered X-rays in 1895."
+          },
+          {
+            "term": "read a scan",
+            "chinese": "看片；读片",
+            "ipa": "/ˈrid ə ˈskæn/",
+            "originalMeaning": "To examine and interpret a medical image and write a report on what it shows; the standard verb for what a radiologist does.",
+            "synonyms": [
+              "interpret a scan",
+              "review imaging"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A radiologist has to read the scan before we can tell you anything.",
+              "She reads more than a hundred scans a day."
+            ],
+            "historicalEvolution": "Extends 'read' in its sense of interpreting signs, as in 'read a map'. Common in American hospital speech since the mid-twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌreɪ di ˈɑ lə dʒɪst",
-          "fastIpa": "ˌreɪdiˈɑlədʒɪst",
-          "notes": "重音在第三音节 -ol-；radio- 读 /reɪdi/，和收音机 radio 同一个开头。"
+          "slowIpa": "/ˌreɪ.di.ˈɑl.ə.dʒɪst/",
+          "fastIpa": "/ˌreɪdiˈɑlədʒəst/",
+          "carefulSpeakerGuide": "ray-dee-OL-uh-jist, five syllables, main stress on OL. The first syllable is 'ray' with a clear American r. OL has the ah of 'father'.",
+          "fastSpeechFeatures": [
+            "The d between vowels is a flap: RAY-dee sounds like RAY-ree.",
+            "The vowels of -di-ol- glide together: ray-dee-YOL-."
+          ],
+          "intonationAndChunking": "Main stress on OL: radiOLogist↘. In the phrase: the radiOLogist will / READ the scan↘.",
+          "keyDifference": "Start with a rounded American r, not l, and stress OL; 'LAY-di-o-lo-jist' is a common slip."
         },
-        "usageNotes": "⚠️ 海报 IPA 写作 readiolla 一类失真形式，本卡按标准美式 ˌreɪdiˈɑlədʒɪst 重标。注意与 radiation oncologist（放疗科医生，用放射线治癌）区分：radiologist 主业是看片子下诊断。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "radiologist",
+              "explanation": "Plural 'radiologists'. Verbs: a radiologist 'reads, interprets, reviews' images and 'writes a report'. Word family: 'radiology', 'radiological', 'radiation'. Distinguish from 'radiographer' (British) or 'X-ray tech' (American), who takes the images."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a radiologist sits in a dim reading room studying grayscale CT images of a chest on two large monitors, chin resting on one hand; medium shot from the side, lit mainly by the screen glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌreɪdiˈɑlədʒəst/"
       }
     },
     {
       "id": "15",
       "word": "surgeon",
       "chinese": "外科医生",
-      "ipa": "ˈsɝdʒən",
+      "ipa": "/ˈsɝdʒn̩/",
       "image": "vocab/medical-specialists/15.webp",
       "analysis": {
-        "sense": "A doctor who treats injuries and diseases by performing operations — cutting into the body to repair or remove what's wrong.",
-        "definition": "A medical doctor trained to perform surgery — operating on patients to repair injuries, remove diseased tissue, or correct structural problems, in specialties from general surgery to neurosurgery.",
-        "examples": [
-          "The surgeon removed his appendix in under an hour.",
-          "She's a heart surgeon at a major hospital in Houston."
-        ],
-        "forms": [
-          "surgeons"
-        ],
-        "wordFamily": [
-          {
-            "word": "surgery",
-            "pos": "noun",
-            "chinese": "手术；外科"
-          },
-          {
-            "word": "surgical",
-            "pos": "adjective",
-            "chinese": "外科的；手术的"
-          }
-        ],
-        "synonyms": [
-          "operating doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "physician（内科系医生统称）"
-        ],
-        "history": "源自希腊语 cheirourgos（用手工作的人），由 cheir（手）加 ergon（工作）构成，经拉丁语和古法语进入英语；词源直白点明：surgeon 是『用手（做手术）治病的人』。",
-        "mnemonic": "surgeon 的词源是『用手工作的人』：外科医生的看家本领就是一双手和手术刀，词本身就是这么说的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Surgeon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；美国医院里 surgeon 是最日常的医生称呼之一，可加领域前缀如 heart surgeon、brain surgeon。"
-        },
+        "translation": "外科医生",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法首音节儿化为 /sɝ/，海报把 /ɝ/ 写成 s 形失真字符，本卡已重标。",
+          "explanation": "Yes — 'surgeon' is the universal word for a doctor who operates; Americans address surgeons as 'Doctor', unlike the British tradition of 'Mr' or 'Ms'.",
           "evidence": [
-            "美国日常说法 heart surgeon / brain surgeon",
-            "手术同意书上签字的 operating surgeon"
+            "Americans name surgeons by area: 'orthopedic surgeon', 'heart surgeon', 'plastic surgeon'.",
+            "In the US every surgeon is called 'Dr.'; British surgeons traditionally drop the title and use 'Mr'.",
+            "'It's not brain surgery' is a common American way to say something is easy.",
+            "'Surgeon General' is the title of the top US public health official."
           ]
         },
+        "terms": [
+          {
+            "term": "surgeon",
+            "chinese": "外科医生",
+            "ipa": "/ˈsɝdʒən/",
+            "originalMeaning": "A doctor trained to treat injuries and diseases by operating, cutting into the body to repair or remove tissue.",
+            "synonyms": [
+              "operating doctor"
+            ],
+            "antonyms": [
+              "internist",
+              "physician"
+            ],
+            "examples": [
+              "The surgeon said the knee replacement went smoothly.",
+              "She always wanted to be a surgeon, even as a kid."
+            ],
+            "historicalEvolution": "From Anglo-French 'surgien', a contraction of Old French 'cirurgien', from Greek 'kheirourgia', 'handwork', from 'kheir', 'hand', and 'ergon', 'work'. It entered English around 1300."
+          },
+          {
+            "term": "orthopedic surgeon",
+            "chinese": "骨科医生",
+            "ipa": "/ˌɔrθəˈpidɪk ˈsɝdʒən/",
+            "originalMeaning": "A surgeon who specializes in bones, joints, ligaments and tendons, treating fractures, sports injuries and joint replacements; often just called 'an orthopedist' or 'ortho'.",
+            "synonyms": [
+              "orthopedist",
+              "bone doctor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the ski accident, an orthopedic surgeon repaired his torn ACL.",
+              "The orthopedic surgeon said I'd need a new hip within a few years."
+            ],
+            "historicalEvolution": "From Greek 'orthos', 'straight', and 'paideia', 'child-rearing', coined in French in 1741 for correcting children's deformities. The American spelling drops the a of 'orthopaedic'."
+          },
+          {
+            "term": "it's not brain surgery",
+            "chinese": "又不是什么难事",
+            "ipa": "/ɪts ˈnɑt ˈbreɪn ˌsɝdʒəri/",
+            "originalMeaning": "An informal phrase meaning a task is easy and doesn't require special expertise; often said with mild impatience.",
+            "synonyms": [
+              "it's not rocket science",
+              "it's a piece of cake"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Just follow the instructions on the box; it's not brain surgery.",
+              "Come on, it's not brain surgery, you only need to change the password."
+            ],
+            "historicalEvolution": "An American idiom from the late twentieth century, treating brain surgery as the most demanding job imaginable; it competes with 'it's not rocket science'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɝ dʒən",
-          "fastIpa": "ˈsɝdʒən",
-          "notes": "两音节，重音在第一音节；sur- 美式儿化读 /sɝ/，-geon 读 /dʒən/，别读成『瑟根』。"
+          "slowIpa": "/ˈsɝ.dʒən/",
+          "fastIpa": "/ˈsɝdʒn̩/",
+          "carefulSpeakerGuide": "SUR-jun, two syllables, stress on SUR. The first syllable is the r-colored vowel of 'her'. The g is soft (j), and the ending is a weak -un.",
+          "fastSpeechFeatures": [
+            "The final syllable becomes a syllabic n: SUR-jn.",
+            "The r-colored vowel is held through the first syllable with no separate vowel after r."
+          ],
+          "intonationAndChunking": "Stress the first syllable: SURgeon↘. In compounds, both parts get stress: orthoPEdic SURgeon↘; in the idiom: it's not BRAIN surgery↘.",
+          "keyDifference": "Use the r-colored 'er' sound and a soft j; 'see-zhen' or 'sir-gen' with hard g are common errors."
         },
-        "usageNotes": "⚠️ 海报 IPA 中 /ɝ/ 与 /ə/ 均失真（写作 ss:rdʒan 一类），本卡按标准美式 ˈsɝdʒən 重标。surgeon 是统称：普通外科是 general surgeon，心脏、神经等再冠专科名。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "surgeon",
+              "explanation": "Plural 'surgeons'. A surgeon 'operates on' a patient or 'performs surgery'. Word family: 'surgery' (uncountable for the field: 'have surgery'; American 'surgery' is not a doctor's office as in British English), 'surgical'. Say 'have surgery', not 'have a surgery', in most American speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a surgeon in scrubs, cap, mask and loupes concentrates over an operating table under bright surgical lights, assisted by a scrub nurse passing an instrument; medium close-up, cool clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɝdʒn̩/"
       }
     },
     {
       "id": "16",
       "word": "anesthesiologist",
       "chinese": "麻醉科医生",
-      "ipa": "ˌænəsˌθiziˈɑlədʒɪst",
+      "ipa": "/ˌænəsθiziˈɑlədʒəst/",
       "image": "vocab/medical-specialists/16.webp",
       "analysis": {
-        "sense": "A doctor who specializes in anesthesia — putting patients to sleep safely for surgery and managing pain during and after operations.",
-        "definition": "A medical doctor who specializes in administering anesthesia and keeping patients safe and pain-free before, during, and after surgery, including pain management and critical care in some settings.",
-        "examples": [
-          "The anesthesiologist explained how the epidural would work before the C-section.",
-          "Before surgery, the anesthesiologist asked about all his medications and allergies."
-        ],
-        "forms": [
-          "anesthesiologists"
-        ],
-        "wordFamily": [
-          {
-            "word": "anesthesia",
-            "pos": "noun",
-            "chinese": "麻醉"
-          },
-          {
-            "word": "anesthetic",
-            "pos": "noun",
-            "chinese": "麻醉剂"
-          }
-        ],
-        "synonyms": [
-          "anesthesia doctor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "anesthetist（麻醉师/麻醉护士）"
-        ],
-        "history": "源自希腊语 an-（无、没有）加 aisthēsis（感觉），字面是『没有感觉』；anesthesia 是『无感觉（状态）』，专司此事的医生即 anesthesiologist，19 世纪现代麻醉术诞生后此词固定。",
-        "mnemonic": "anesthesiologist 的核心是 an-（没有）+ esthesia（感觉）：让你『没有感觉』地睡过手术的医生，就是麻醉科医生。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical specialists showing the English word 'Anesthesiologist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式专科名称，是本帖最长的词；手术团队里与 surgeon 搭档，美国患者术前都会单独见 anesthesiologist 谈麻醉方案。"
-        },
+        "translation": "麻醉科医生；麻醉师",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写是美式：英式作 anaesthesiologist（an- 后多一个 a），美式省 a 写 anesthesiologist，本卡用美式拼写收录。",
+          "explanation": "Yes — 'anesthesiologist' is the American term for a medical doctor of anesthesia; British English says 'anaesthetist', a word that in the US usually means a nurse anesthetist.",
           "evidence": [
-            "美式拼写 anesthesiologist 对比英式 anaesthesiologist",
-            "术前谈话说法 meet the anesthesiologist before surgery"
+            "American hospitals say 'The anesthesiologist will meet you before surgery'.",
+            "In the US a 'nurse anesthetist' (CRNA) is a nurse; in Britain an 'anaesthetist' is a doctor.",
+            "American spelling drops the a of 'anaes-'.",
+            "Patients often just say 'the anesthesia doctor' or 'they put me under'."
           ]
         },
+        "terms": [
+          {
+            "term": "anesthesiologist",
+            "chinese": "麻醉科医生；麻醉师",
+            "ipa": "/ˌænəsˌθiziˈɑlədʒɪst/",
+            "originalMeaning": "A medical doctor who specializes in giving anesthesia and keeping patients safe and pain-free before, during and after surgery.",
+            "synonyms": [
+              "anesthesia doctor",
+              "anaesthetist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The anesthesiologist asked when I'd last eaten and whether I had any allergies.",
+              "During the C-section, the anesthesiologist stayed by her head the whole time."
+            ],
+            "historicalEvolution": "From 'anesthesia', coined in 1846 by Oliver Wendell Holmes Sr. from Greek 'anaisthesia', 'lack of sensation'. 'Anesthesiologist' was adopted in the US in the 1930s to mark physician specialists."
+          },
+          {
+            "term": "general anesthesia",
+            "chinese": "全身麻醉；全麻",
+            "ipa": "/ˈdʒɛnərəl ˌænəsˈθiʒə/",
+            "originalMeaning": "Medicine that makes a patient fully unconscious and unable to feel pain during surgery, as opposed to local anesthesia, which numbs one area.",
+            "synonyms": [
+              "being put under"
+            ],
+            "antonyms": [
+              "local anesthesia"
+            ],
+            "examples": [
+              "Wisdom tooth removal can be done under local or general anesthesia.",
+              "Older patients are sometimes confused for a day after general anesthesia."
+            ],
+            "historicalEvolution": "Distinguished from local anesthesia in the late nineteenth century, after cocaine was first used to numb the eye in 1884."
+          },
+          {
+            "term": "put someone under",
+            "chinese": "给某人实施全麻",
+            "ipa": "/ˈpʊt ˌsʌmwʌn ˈʌndɚ/",
+            "originalMeaning": "Informal: to make someone unconscious with general anesthesia for a procedure. Very common in everyday American speech.",
+            "synonyms": [
+              "sedate",
+              "anesthetize"
+            ],
+            "antonyms": [
+              "wake someone up"
+            ],
+            "examples": [
+              "They put me under for the colonoscopy, so I don't remember a thing.",
+              "Do they have to put the dog under just to clean his teeth?"
+            ],
+            "historicalEvolution": "Uses 'under' in the sense of 'under the influence of anesthesia'. The informal phrase is recorded from the mid-twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæ nəs ˌθi zi ˈɑ lə dʒɪst",
-          "fastIpa": "ˌænəsˌθiziˈɑlədʒɪst",
-          "notes": "全词七音节，重音在第六音节 -ol-；-thes- 读 /θi/（咬舌音 th 加长 i），是全词的发音难点。"
+          "slowIpa": "/ˌæn.əs.ˌθi.zi.ˈɑl.ə.dʒɪst/",
+          "fastIpa": "/ˌænəsθiziˈɑlədʒəst/",
+          "carefulSpeakerGuide": "an-us-thee-zee-OL-uh-jist, seven syllables, main stress on OL, secondary on AN and THEE. The first vowel is the a of 'cat'. Make a real th as in 'think' after the s.",
+          "fastSpeechFeatures": [
+            "The s and th run together without a vowel between them: -us-thee-.",
+            "The second syllable reduces to a schwa: AN-us-."
+          ],
+          "intonationAndChunking": "Main stress on OL: anesthesiOLogist↘. In 'general anesthesia', stress THEE: general anesTHEsia↘.",
+          "keyDifference": "Pronounce the s-th cluster cleanly and stress OL; Chinese speakers often say 's' for th and lose track of the stress in this long word."
         },
-        "usageNotes": "⚠️ 海报 gloss『麻醉师』不够准确：在美国 anesthesiologist 是有行医执照的医生，本卡订正为『麻醉科医生』；真正对应『麻醉师』的是 anesthetist（可含麻醉护士 nurse anesthetist）。海报 IPA 中段亦严重失真，已按标准美式重标。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "anesthesiologist",
+              "explanation": "Plural 'anesthesiologists'; takes 'an': 'an anesthesiologist'. Word family: 'anesthesia' (uncountable: 'under anesthesia'), 'anesthetic' (noun for the drug, and adjective), 'anesthetize' (verb). British spelling and title: 'anaesthetist'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an operating room, an anesthesiologist in cap and mask gently holds an oxygen mask over a calm patient's face on a gurney while monitoring equipment glows beside them; close-up, cool soft surgical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌænəsθiziˈɑlədʒəst/"
       }
     }
   ]

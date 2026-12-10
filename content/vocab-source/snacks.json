@@ -13,1101 +13,1698 @@
       "id": "01",
       "word": "taffy",
       "chinese": "太妃糖",
-      "ipa": "ˈtæfi",
+      "ipa": "/ˈtæfi/",
       "image": "vocab/snacks/01.webp",
       "analysis": {
-        "sense": "A chewy candy made by pulling boiled sugar, butter, and flavoring until it is light and stretchy.",
-        "definition": "A soft, chewy candy sold at fairs and boardwalks, often as salt water taffy in pastel colors.",
-        "examples": [
-          "We bought a box of salt water taffy at the boardwalk.",
-          "The taffy stuck to my teeth, so I ate it slowly."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "taffy pull",
-            "pos": "noun",
-            "chinese": "太妃糖拉制（传统做法）"
-          }
-        ],
-        "synonyms": [
-          "chewy candy",
-          "salt water taffy"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "toffee"
-        ],
-        "history": "源自 19 世纪美国的糖果名，词源不确定，可能与加勒比朗姆酒糖蜜 tafia 有关；著名的 salt water taffy（盐水太妃糖）19 世纪末在大西洋城海滨走红，名字里其实并不真的加海水。",
-        "mnemonic": "taffy 读作『太妃』的音译正好对上：拉得长长的、黏牙的糖，就是太妃糖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Taffy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "海滨小店、游乐场和糖果店语境的日常词，美国东海岸度假地尤其常见。"
-        },
+        "translation": "拉制软糖；太妃软糖",
         "americanEnglish": {
           "status": "american",
-          "explanation": "太妃糖文化本就源于美国海滨小镇，salt water taffy 是典型的美国零食说法。",
+          "explanation": "Yes — 'taffy' is the American word for soft, chewy pulled candy; British English uses 'toffee' for a harder caramel-like sweet, which is closer to what Chinese packaging labels as toffee.",
           "evidence": [
-            "美国大西洋城的特产 salt water taffy",
-            "美国游乐场小摊常卖 assorted taffy"
+            "'Saltwater taffy' in pastel wax-paper twists is a classic souvenir at American boardwalks and beach towns.",
+            "In the US, 'toffee' means a hard, brittle buttery candy (as in a toffee bar), clearly different from taffy.",
+            "Americans speak of 'taffy pulls' and pulling machines in candy shop windows."
           ]
         },
+        "terms": [
+          {
+            "term": "taffy",
+            "chinese": "拉制软糖；太妃软糖",
+            "ipa": "/ˈtæfi/",
+            "originalMeaning": "A soft, chewy candy made by boiling sugar, butter and flavoring, then stretching and folding it repeatedly until it turns light and pliable; usually sold in small wrapped pieces.",
+            "synonyms": [
+              "chewy candy",
+              "saltwater taffy"
+            ],
+            "antonyms": [
+              "hard candy"
+            ],
+            "examples": [
+              "We always bring home a box of taffy from the boardwalk.",
+              "Be careful with taffy if you have fillings; it really sticks to your teeth."
+            ],
+            "historicalEvolution": "An American variant of 'toffee', which itself comes from earlier 'toughy' or 'taffy' in British dialect; the ultimate origin is uncertain. In 19th-century America 'taffy' came to mean the pulled, chewy kind, while 'toffee' kept the hard sense."
+          },
+          {
+            "term": "saltwater taffy",
+            "chinese": "海盐太妃软糖",
+            "ipa": "/ˈsɔltˌwɔtɚ ˌtæfi/",
+            "originalMeaning": "Soft taffy in many flavors and pastel colors, sold individually wrapped, closely associated with the Atlantic City boardwalk and other American seaside resorts; it usually contains only a little salt and no seawater.",
+            "synonyms": [
+              "taffy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The candy shop on the pier sells saltwater taffy in about forty flavors.",
+              "Grandma always kept a bowl of saltwater taffy on the coffee table in summer."
+            ],
+            "historicalEvolution": "The name is tied to Atlantic City, New Jersey, in the 1880s; a popular story says a flooded candy shop sold its stock as 'saltwater taffy', but that account is unverified."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtæ fi",
-          "fastIpa": "ˈtæfi",
-          "notes": "两音节，重音在第一音节；结尾 -y 读轻快的 /i/，别拖成长音。"
+          "slowIpa": "/ˈtæ.fi/",
+          "fastIpa": "/ˈtæfi/",
+          "carefulSpeakerGuide": "Two syllables: TAF-fee, stress on the first. Open the jaw wide for the æ of 'cat'; the t at the start is aspirated (a small puff of air); end with a short 'ee'.",
+          "fastSpeechFeatures": [
+            "Initial t is strongly aspirated: /tʰæfi/.",
+            "In 'saltwater taffy' the t in water flaps: SALT-wah-der."
+          ],
+          "intonationAndChunking": "Alone it falls: TAF-fy↘. In 'SALTwater taffy' the compound's main stress falls on the first word.",
+          "keyDifference": "Use æ, not the 'ah' of 'toffee'; 'taffy' and 'toffee' are different candies and different vowels in American English."
         },
-        "usageNotes": "⚠️ taffy 和 toffee 别混：taffy 是美式拉制软糖，口感轻软；toffee 在美国同样日常，区别是更硬更脆。本卡的太妃糖指美式 taffy。"
+        "grammar": {
+          "structure": "Uncountable noun (also countable for pieces or kinds)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "taffy",
+              "explanation": "Usually uncountable: 'a box of taffy', 'a piece of taffy'. The plural 'taffies' is used for kinds or individual wrapped pieces in shop talk. Common collocations: 'pull taffy', 'a taffy pull', 'saltwater taffy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a candy shop window on a seaside boardwalk where a stainless-steel machine stretches a thick rope of pink taffy, with bins of pastel wax-paper-wrapped pieces in front; medium shot from outside the glass, bright summer daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtæfi/"
       }
     },
     {
       "id": "02",
       "word": "licorice",
       "chinese": "甘草糖",
-      "ipa": "ˈlɪkərɪʃ",
+      "ipa": "/ˈlɪkrɪʃ/",
       "image": "vocab/snacks/02.webp",
       "analysis": {
-        "sense": "A chewy candy traditionally flavored with licorice root (usually black); red \"licorice\" twists are usually strawberry-flavored and contain no licorice extract.",
-        "definition": "A sweet, chewy candy; the black kind is flavored with licorice root extract, while red twists such as Twizzlers are strawberry-flavored candy with little or no licorice in them.",
-        "examples": [
-          "She offered me a piece of black licorice at the movies.",
-          "Red licorice is my go-to road-trip snack."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "licorice root",
-            "pos": "noun",
-            "chinese": "甘草根"
-          }
-        ],
-        "synonyms": [
-          "licorice candy"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "liquor"
-        ],
-        "history": "源自希腊语 glykyrrhiza（甜根），由 glykys（甜的）加 rhiza（根）构成，经拉丁语和古法语进入英语；甘草根的甜度远高于蔗糖，自古就被当作甜味来源。",
-        "mnemonic": "licorice 的核心是『甜根』：记住 glyky- 是甜、-rhiza 是根，甘草糖就是用甜根做的糖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Licorice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；美国超市糖果区常见，美国人说 licorice 默认先想到黑色甘草扭糖。"
-        },
+        "translation": "甘草糖",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；拼写上美式写 licorice，英式常写 liquorice，美式拼写已是本卡词头。",
+          "status": "american",
+          "explanation": "Yes — 'licorice' is the American spelling (British: 'liquorice'), and Americans use it both for black licorice and, loosely, for red twists that contain no licorice at all.",
           "evidence": [
-            "美国影院零食 Twizzlers 是草莓味扭糖，常被叫作 red licorice",
-            "美式拼写 licorice 对比英式 liquorice"
+            "US candy aisles sell 'red licorice' twists such as Twizzlers, which are fruit-flavored chewy candy.",
+            "'Black licorice' is the term for the real anise-like flavor, famously divisive: Americans tend to love it or hate it.",
+            "The spelling 'liquorice' looks British to American readers."
           ]
         },
+        "terms": [
+          {
+            "term": "licorice",
+            "chinese": "甘草糖",
+            "ipa": "/ˈlɪkərɪʃ/ or /ˈlɪkrɪʃ/",
+            "originalMeaning": "A chewy candy, traditionally black and flavored with extract of licorice root (a sweet, anise-like taste), sold in ropes, twists and bites; also the plant root itself.",
+            "synonyms": [
+              "licorice candy",
+              "licorice twists"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandpa always had a bag of black licorice in his car.",
+              "She bought a giant tub of licorice for the movie night."
+            ],
+            "historicalEvolution": "Middle English, via Anglo-French and Late Latin 'liquiritia', an alteration (influenced by Latin 'liquor') of Greek 'glykyrrhiza', 'sweet root'. The root was used in medicine before it became a candy flavoring."
+          },
+          {
+            "term": "black licorice",
+            "chinese": "黑甘草糖",
+            "ipa": "/ˌblæk ˈlɪkərɪʃ/",
+            "originalMeaning": "Licorice candy actually flavored with licorice root or anise, black in color, with a strong, sharp, slightly bitter-sweet taste.",
+            "synonyms": [
+              "real licorice"
+            ],
+            "antonyms": [
+              "red licorice"
+            ],
+            "examples": [
+              "Black licorice is one of those flavors people either love or can't stand.",
+              "The FDA has warned that eating large amounts of black licorice every day can affect your heart."
+            ],
+            "historicalEvolution": "The color word became necessary in 20th-century America once red, fruit-flavored twists were also sold as 'licorice'."
+          },
+          {
+            "term": "red licorice",
+            "chinese": "红色扭扭糖",
+            "ipa": "/ˌrɛd ˈlɪkərɪʃ/",
+            "originalMeaning": "Chewy red twists or ropes, usually strawberry or cherry flavored, sold as licorice in the US though they contain little or no licorice extract.",
+            "synonyms": [
+              "licorice twists",
+              "Twizzlers"
+            ],
+            "antonyms": [
+              "black licorice"
+            ],
+            "examples": [
+              "The kids split a pack of red licorice on the drive to the lake.",
+              "Technically, red licorice isn't licorice at all."
+            ],
+            "historicalEvolution": "Modern American usage that extended 'licorice' from the flavor to the shape and texture of the candy once fruit-flavored versions became popular in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɪ kə rɪʃ",
-          "fastIpa": "ˈlɪkərɪʃ",
-          "notes": "重音在第一音节；词尾 -ice 读 /ɪʃ/，不是 /ɪs/——海报标音把结尾写成了 s 音，本卡已订正。"
+          "slowIpa": "/ˈlɪk.ə.rɪʃ/",
+          "fastIpa": "/ˈlɪkrɪʃ/",
+          "carefulSpeakerGuide": "Three syllables, often squeezed to two: LICK-uh-rish or LICK-rish, stress on the first. Most Americans end it with 'sh'; 'LICK-uh-riss' with s is also heard. The first vowel is the short i of 'sit'.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: /ˈlɪkrɪʃ/.",
+            "The final consonant is usually /ʃ/ despite the -ce spelling."
+          ],
+          "intonationAndChunking": "Alone it falls: LIC-o-rice↘. In 'BLACK licorice' and 'RED licorice' the contrastive color word often takes the main stress.",
+          "keyDifference": "Start with a clear l and the short i of 'lick', not 'lee'; 'LICK-rish' is the natural fast form."
         },
-        "usageNotes": "⚠️ 海报 IPA 结尾误标为 s 音，标准美式读 /ˈlɪkərɪʃ/。黑色甘草味两极分化明显，美国人聊起它常先问一句 love it or hate it。红色 licorice 多不含甘草提取物，就是草莓味软糖。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "licorice",
+              "explanation": "Normally uncountable: 'a bag of licorice', 'a piece/stick/twist of licorice'. Used attributively as a flavor: 'licorice candy', 'licorice flavor'. Spelling: American 'licorice', British 'liquorice'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a glass candy jar on a wooden counter filled with glossy black licorice ropes beside a jar of red twists, a child's hand reaching for one; close-up, warm old-fashioned candy store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɪkrɪʃ/"
       }
     },
     {
       "id": "03",
       "word": "snack",
       "chinese": "零食",
-      "ipa": "snæk",
+      "ipa": "/snæk/",
       "image": "vocab/snacks/03.webp",
       "analysis": {
-        "sense": "A small amount of food eaten between regular meals; also, to eat that kind of food.",
-        "definition": "Any small, casual food eaten between meals — chips, nuts, fruit, or a granola bar — and the act of eating it.",
-        "examples": [
-          "I grabbed a quick snack before the meeting.",
-          "Kids usually have a snack after school."
-        ],
-        "forms": [
-          "snacks",
-          "snacked",
-          "snacking"
-        ],
-        "wordFamily": [
-          {
-            "word": "snack bar",
-            "pos": "noun",
-            "chinese": "小吃店；零食棒（语境不同）"
-          },
-          {
-            "word": "snacky",
-            "pos": "adjective",
-            "chinese": "想吃零食的（口语）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "snake"
-        ],
-        "history": "源自中古荷兰语 snacken（猛咬、抓取），本义是『快速咬一口』；零食的本质就是正餐之外快速抓来吃的一小口，这个动作感至今还在词里。",
-        "mnemonic": "snack 和 snake 只差一个字母：蛇（snake）不会吃零食，snack 才是你下午三点抓的那包薯片。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Snack' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，名词动词都常用。"
-        },
+        "translation": "零食；小吃；吃零食",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "零食义的 snack 由美国休闲文化发扬光大，snack time、snack bar 都是美国校园与职场日常说法；词本身美英通用。",
+          "explanation": "Yes — 'snack' is the everyday American word for food eaten between meals and for the act of eating it; Americans use it constantly as noun and verb.",
           "evidence": [
-            "美国学校的 snack time",
-            "超市货架标的 snack-size（零食装）"
+            "Americans say 'grab a snack', 'snack time' (for kids) and 'a midnight snack'.",
+            "As a verb: 'I've been snacking all day', 'snack on almonds'.",
+            "Current slang also uses 'a snack' for an attractive person ('He looks like a snack'), playful and informal."
           ]
         },
+        "terms": [
+          {
+            "term": "snack",
+            "chinese": "零食；小吃",
+            "ipa": "/snæk/",
+            "originalMeaning": "A small amount of food eaten between regular meals, such as chips, fruit, nuts or crackers; as a verb, to eat such food.",
+            "synonyms": [
+              "bite",
+              "nibble",
+              "treat",
+              "munchies"
+            ],
+            "antonyms": [
+              "meal",
+              "full meal"
+            ],
+            "examples": [
+              "I always pack a snack for the afternoon so I don't raid the vending machine.",
+              "The kids get a snack right after school."
+            ],
+            "historicalEvolution": "From Middle Dutch 'snacken' (to snap, bite). In English it first meant a snap or bite (of a dog), then a share or portion in the 1600s, and by the mid-1700s a light bite of food between meals."
+          },
+          {
+            "term": "snack on",
+            "chinese": "以……当零食吃",
+            "ipa": "/ˈsnæk ˌɑn/",
+            "originalMeaning": "To eat a particular food as a snack, usually in small amounts over time.",
+            "synonyms": [
+              "nibble on",
+              "munch on",
+              "graze on"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I try to snack on carrots and hummus instead of chips.",
+              "We snacked on popcorn through the whole movie."
+            ],
+            "historicalEvolution": "Formed from the verb 'snack' (recorded from the early 1800s) plus 'on', following the pattern of 'feed on' and 'chew on'."
+          },
+          {
+            "term": "midnight snack",
+            "chinese": "夜宵",
+            "ipa": "/ˌmɪdnaɪt ˈsnæk/",
+            "originalMeaning": "Food eaten late at night, long after dinner, typically raided from the fridge.",
+            "synonyms": [
+              "late-night snack"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I caught my roommate making a grilled cheese as a midnight snack.",
+              "Leftover pizza is the perfect midnight snack."
+            ],
+            "historicalEvolution": "An American phrase recorded from the early 1900s; 'midnight' is used loosely for any time late at night."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "snæk",
-          "fastIpa": "snæk",
-          "notes": "单音节，一口气读完；sn- 开头别加元音读成『斯奈克』。"
+          "slowIpa": "/ˈsnæk/",
+          "fastIpa": "/snæk/",
+          "carefulSpeakerGuide": "One syllable: SNACK. Keep 'sn' as one cluster with no vowel between; open the jaw wide for æ; end with a real k.",
+          "fastSpeechFeatures": [
+            "Before a consonant the k is unreleased: 'snack time' is /snæk̚ taɪm/.",
+            "Before a vowel it links: 'snack on' is /snæ‿kɑn/."
+          ],
+          "intonationAndChunking": "Alone it falls: SNACK↘. In 'grab a SNACK' the noun takes the stress; in 'SNACK on CARrots' both the verb and its object are stressed.",
+          "keyDifference": "Do not insert a vowel ('suh-nack') and do not narrow æ to 'eh' ('sneck')."
         },
-        "usageNotes": "a snack 指一小份零食；想吃零食的状态口语说 feel snacky 或 have the munchies，后者更随意。"
+        "grammar": {
+          "structure": "Countable noun (also an intransitive verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "snack",
+              "explanation": "Plural 'snacks': 'a healthy snack', 'snacks for the road'. Common verbs: 'have/grab/pack a snack'. As a verb: 'snack, snacked, snacking', usually with 'on': 'snack on nuts'. Attributive uses: 'snack food', 'snack bar', 'snack time'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman at her home office desk takes an afternoon snack break, eating apple slices and peanut butter from a small plate while glancing at her laptop; medium shot, soft window daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/snæk/"
       }
     },
     {
       "id": "04",
       "word": "chips",
       "chinese": "薯片",
-      "ipa": "tʃɪps",
+      "ipa": "/tʃɪps/",
       "image": "vocab/snacks/04.webp",
       "analysis": {
-        "sense": "Thin slices of potato fried until crisp, sold in bags as a snack; short for potato chips.",
-        "definition": "Crispy fried potato slices eaten by the handful from a bag; in American English, chips on their own almost always means potato chips.",
-        "examples": [
-          "He opened a bag of chips and shared it with everyone.",
-          "Chips and salsa is the easiest party snack."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "potato chip",
-            "pos": "noun",
-            "chinese": "薯片（单片/全称）"
-          },
-          {
-            "word": "chip bag",
-            "pos": "noun",
-            "chinese": "薯片袋"
-          }
-        ],
-        "synonyms": [
-          "potato chips"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cheap"
-        ],
-        "history": "源自古英语 cipp（小片、碎片）的词根义『切下的薄片』；19 世纪美国把马铃薯切薄油炸成片，potato chips 就此诞生，后来简称为 chips。",
-        "mnemonic": "chip 本义是『薄片』：薯片就是把土豆切成一片片薄片炸脆，画面和词义完全对上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Chips' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；在美国点 chips 默认是薯片，配墨西哥餐时则常指玉米片（tortilla chips）。"
-        },
+        "translation": "薯片",
         "americanEnglish": {
           "status": "american",
-          "explanation": "薯片义是美式核心用法：英国人把薯片叫 crisps、把粗薯条叫 chips；美国人把薯片叫 chips、把薯条叫 fries——不是简单的镜像反转，本卡按美式收录。",
+          "explanation": "Yes — in American English 'chips' means thin, crispy snack chips, usually potato chips; British English calls these 'crisps' and uses 'chips' for what Americans call 'French fries'.",
           "evidence": [
-            "美国人说 a bag of chips 指袋装薯片",
-            "英式 chips 在美国对应 fries（薯条）"
+            "US grocery aisles are labeled 'chips' and include potato chips, tortilla chips and corn chips.",
+            "Ordering 'fish and chips' in the US gets fries, a borrowed British dish name; otherwise 'chips' never means fries.",
+            "Americans say 'a bag of chips' and 'chips and salsa' or 'chips and dip'."
           ]
         },
+        "terms": [
+          {
+            "term": "chips",
+            "chinese": "薯片",
+            "ipa": "/tʃɪps/",
+            "originalMeaning": "Thin slices of potato, or of corn or tortilla, fried or baked until crisp and eaten as a salty snack, usually from a bag.",
+            "synonyms": [
+              "potato chips",
+              "crisps"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you grab a bag of chips and some soda for the party?",
+              "He ate half a bag of chips before dinner and then wasn't hungry."
+            ],
+            "historicalEvolution": "From Old English 'cipp' (a small piece of wood). 'Chips' for thin fried potato pieces dates from the 1800s; in the US the word settled on the crisp kind, a sense often linked to 'Saratoga chips' of the 1850s, while British English kept it for thick fried strips."
+          },
+          {
+            "term": "potato chips",
+            "chinese": "薯片",
+            "ipa": "/pəˈteɪɾoʊ ˌtʃɪps/",
+            "originalMeaning": "The full name for thin, crisp fried potato slices; Americans usually shorten it to 'chips' unless contrasting with other kinds.",
+            "synonyms": [
+              "chips",
+              "crisps"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The deli sandwich comes with a pickle and a small bag of potato chips.",
+              "Kettle-cooked potato chips are thicker and crunchier than regular ones."
+            ],
+            "historicalEvolution": "Recorded in American English from the later 1800s; mass-produced bagged potato chips spread nationwide in the 1920s and 1930s."
+          },
+          {
+            "term": "chips and salsa",
+            "chinese": "玉米片配莎莎酱",
+            "ipa": "/ˌtʃɪps ən ˈsɑlsə/",
+            "originalMeaning": "Tortilla chips served with a bowl of salsa for dipping, the standard free starter at American Mexican restaurants and a common party snack.",
+            "synonyms": [
+              "chips and dip"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The server brought chips and salsa as soon as we sat down.",
+              "We just had chips and salsa and beer while we watched the game."
+            ],
+            "historicalEvolution": "Spread in the US with Tex-Mex restaurants in the mid-20th century; here 'chips' means tortilla chips, showing how widely the word covers crisp snacks."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʃɪps",
-          "fastIpa": "tʃɪps",
-          "notes": "单音节；开头 ch 读 /tʃ/——海报把这个音标写成了 th 样的乱码，本卡已订正为 /tʃɪps/。"
+          "slowIpa": "/ˈtʃɪps/",
+          "fastIpa": "/tʃɪps/",
+          "carefulSpeakerGuide": "One syllable: CHIPS. The vowel is the short lax i of 'sit', not the long ee of 'cheap'; end with a crisp ps cluster.",
+          "fastSpeechFeatures": [
+            "In 'chips and salsa', 'and' reduces to /ən/: CHIPS-n-SAL-sa."
+          ],
+          "intonationAndChunking": "Alone it falls: CHIPS↘. In 'CHIPS and SALsa' both nouns carry a beat, with the fall on salsa; in 'a bag of CHIPS' the stress lands on chips.",
+          "keyDifference": "Keep the vowel short; 'cheeps' sounds like 'cheap' and changes the word."
         },
-        "usageNotes": "⚠️ 海报 IPA 首音字符失真。美英大坑：在美国说 chips 是薯片，说薯条要用 fries；tortilla chips 是配莎莎酱的玉米片。"
+        "grammar": {
+          "structure": "Countable noun, plural",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "chips",
+              "explanation": "The plural of 'chip', almost always used in the plural for the snack: 'a bag of chips', 'Do you want some chips?'. 'A chip' is one piece. Kinds: 'potato chips', 'tortilla chips', 'corn chips'. In the US, 'fries' (French fries) are a different food; 'chips' for fries is British."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: friends on a couch at a casual game-night gathering reach into a big bowl of golden potato chips on the coffee table beside a bowl of dip; medium shot, warm living room lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tʃɪps/"
       }
     },
     {
       "id": "05",
       "word": "chocolate",
       "chinese": "巧克力",
-      "ipa": "ˈtʃɔklət",
+      "ipa": "/ˈtʃɑklət/",
       "image": "vocab/snacks/05.webp",
       "analysis": {
-        "sense": "A sweet food made from roasted cacao beans, eaten as bars and candies or used to flavor cakes, drinks, and desserts.",
-        "definition": "The beloved brown sweet made from cacao, sold as bars, chips, and drinks; also the flavor itself, and a rich brown color.",
-        "examples": [
-          "A box of chocolates is a classic Valentine's gift.",
-          "Hot chocolate with marshmallows is perfect in winter."
-        ],
-        "forms": [
-          "chocolates"
-        ],
-        "wordFamily": [
-          {
-            "word": "chocolaty",
-            "pos": "adjective",
-            "chinese": "巧克力味浓的"
-          },
-          {
-            "word": "chocolatier",
-            "pos": "noun",
-            "chinese": "巧克力师"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cocoa"
-        ],
-        "history": "源自纳瓦特尔语 chocolatl（巧克力饮），经西班牙语 chocolate 进入欧洲语言；原是中美洲的苦味饮品，加糖并工业化后风靡全球，美国的好时等品牌把它做成了大众零食。",
-        "mnemonic": "chocolate 的老家在中美洲的 chocolatl：从祭祀苦饮到情人节礼盒，这个词一路甜过来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Chocolate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；可作名词、口味名和颜色名（chocolate brown）。"
-        },
+        "translation": "巧克力",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音用了英式元音，本卡按美式 /ˈtʃɔklət/ 收录（只读两音节）。",
+          "explanation": "Yes — 'chocolate' is the everyday word in American English as everywhere, though Americans often call a packaged chocolate bar a 'candy bar'.",
           "evidence": [
-            "美国万圣节的 trick-or-treat 糖果以 chocolate 为主",
-            "hot chocolate 是美国冬季常见饮品"
+            "Americans say 'a chocolate bar', 'a piece of chocolate' and, for a box of filled candies, 'a box of chocolates'.",
+            "In the US, 'candy bar' covers chocolate-coated bars like Snickers; 'hot chocolate' is the usual name for the drink, with 'hot cocoa' also common.",
+            "Most Americans pronounce it in two syllables: CHOCK-lit."
           ]
         },
+        "terms": [
+          {
+            "term": "chocolate",
+            "chinese": "巧克力",
+            "ipa": "/ˈtʃɑklət/ or /ˈtʃɔklət/",
+            "originalMeaning": "A sweet food made from roasted, ground cacao beans, usually with sugar and often milk, eaten in bars and candies or used to flavor desserts and drinks; also the flavor and a dark brown color.",
+            "synonyms": [
+              "cocoa",
+              "cacao"
+            ],
+            "antonyms": [
+              "vanilla"
+            ],
+            "examples": [
+              "I keep a bar of dark chocolate in my desk for emergencies.",
+              "Do you want chocolate or vanilla on your cone?"
+            ],
+            "historicalEvolution": "From Spanish 'chocolate', borrowed from a Nahuatl word (the exact source form is debated) for a cacao drink. It entered English in the early 1600s as a drink, and solid eating chocolate developed in the 1800s."
+          },
+          {
+            "term": "hot chocolate",
+            "chinese": "热巧克力",
+            "ipa": "/ˌhɑt ˈtʃɑklət/",
+            "originalMeaning": "A hot drink made from chocolate or cocoa powder, milk or water and sugar, often topped with whipped cream or marshmallows.",
+            "synonyms": [
+              "hot cocoa",
+              "cocoa"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After sledding, the kids came in for hot chocolate with mini marshmallows.",
+              "The café makes its hot chocolate with real melted chocolate."
+            ],
+            "historicalEvolution": "Chocolate was first drunk in Mesoamerica and reached Europe as a beverage in the 1500s; 'hot chocolate' became the usual name once chocolate also meant a solid food."
+          },
+          {
+            "term": "dark chocolate",
+            "chinese": "黑巧克力",
+            "ipa": "/ˌdɑrk ˈtʃɑklət/",
+            "originalMeaning": "Chocolate with a high proportion of cacao and little or no milk, tasting more bitter and intense than milk chocolate.",
+            "synonyms": [
+              "bittersweet chocolate",
+              "semisweet chocolate"
+            ],
+            "antonyms": [
+              "milk chocolate",
+              "white chocolate"
+            ],
+            "examples": [
+              "I've switched to seventy percent dark chocolate because milk chocolate tastes too sweet now.",
+              "Melt the dark chocolate slowly so it doesn't burn."
+            ],
+            "historicalEvolution": "The contrast term grew in use after milk chocolate was developed in Switzerland in the 1870s, and became a marketing category with US health trends in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɔk lət",
-          "fastIpa": "ˈtʃɔklət",
-          "notes": "实际只读两个音节 /ˈtʃɔk-lət/，中间的 o 不发音，别读成三个音节的『巧克力特』。"
+          "slowIpa": "/ˈtʃɑk.lət/",
+          "fastIpa": "/ˈtʃɑklət/",
+          "carefulSpeakerGuide": "Usually two syllables in American speech: CHOCK-lit, stress on the first. The first vowel is the open 'ah' of 'father' (or 'aw' for some speakers); the second is a weak schwa. The middle 'o' is silent.",
+          "fastSpeechFeatures": [
+            "The middle vowel drops: three spelled syllables become two, /ˈtʃɑklət/.",
+            "The final t is often unreleased or glottal: /ˈtʃɑkləʔ/, especially before a consonant as in 'chocolate cake'."
+          ],
+          "intonationAndChunking": "Alone it falls: CHOC-late↘. In 'hot CHOColate' and 'dark CHOColate' chocolate carries the main stress; in 'CHOColate cake' the stress stays on chocolate.",
+          "keyDifference": "Say two syllables, CHOCK-lit, not 'cho-co-late' with three full vowels."
         },
-        "usageNotes": "⚠️ 海报 IPA 是英式读法且把第二音节写满，已按美式两音节重标。chocolate 和 cocoa 的区别：cocoa 是可可粉/原料，chocolate 是做好的成品。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for individual candies)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "chocolate",
+              "explanation": "As a substance it is uncountable: 'I love chocolate', 'a piece/square/bar of chocolate'. Countable 'a chocolate' means one filled candy: 'a box of chocolates'. Used as an adjective: 'chocolate cake', 'chocolate milk', and as a color: 'a chocolate-brown sofa'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a close-up of hands snapping a thick unwrapped bar of dark chocolate on a wooden table, small shards and a mug of coffee nearby; shallow depth of field, warm morning side light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɑklət/"
       }
     },
     {
       "id": "06",
       "word": "nachos",
       "chinese": "墨西哥玉米片",
-      "ipa": "ˈnɑtʃoʊz",
+      "ipa": "/ˈnɑtʃoʊz/",
       "image": "vocab/snacks/06.webp",
       "analysis": {
-        "sense": "A dish of tortilla chips topped with melted cheese and other toppings like beans, jalapeños, and salsa.",
-        "definition": "Tortilla chips covered with melted cheese and toppings, served hot as an appetizer or game-day snack; almost always plural.",
-        "examples": [
-          "We ordered nachos to share while watching the game.",
-          "These nachos come loaded with cheese, beans, and jalapeños."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "nacho cheese",
-            "pos": "noun",
-            "chinese": "玉米片芝士酱"
-          }
-        ],
-        "synonyms": [
-          "loaded tortilla chips"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tacos"
-        ],
-        "history": "得名于 1940 年代墨西哥边境小城的厨师 Ignacio Anaya，他的昵称正是 Nacho；他临时用玉米片加融化芝士款待客人，这道菜就以他的名字传遍美国。",
-        "mnemonic": "nachos 是厨师 Nacho 的名字：一盘端上桌的玉米片，就是『Nacho 的那道菜』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Nachos' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国餐厅、酒吧和球赛场景的高频词；单数 nacho 指一片，在口语里很少单用。"
-        },
+        "translation": "玉米片配芝士；墨西哥玉米片",
         "americanEnglish": {
           "status": "american",
-          "explanation": "这道菜在墨西哥边境诞生、在美国流行成国民小吃，game-day nachos 是典型的美式说法与吃法。",
+          "explanation": "Yes — 'nachos' is the everyday American word for tortilla chips topped with melted cheese and toppings, a fixture of Tex-Mex menus, stadiums and movie theaters.",
           "evidence": [
-            "美国球赛小吃的标配 nachos",
-            "餐厅菜单上的 loaded nachos"
+            "American menus offer 'loaded nachos' or 'supreme nachos' piled with beans, meat, jalapeños, sour cream and guacamole.",
+            "Stadiums and theaters sell 'ballpark nachos': chips with a cup of warm liquid cheese.",
+            "It is almost always plural: 'Let's get nachos', 'a plate of nachos'."
           ]
         },
+        "terms": [
+          {
+            "term": "nachos",
+            "chinese": "玉米片配芝士；墨西哥玉米片",
+            "ipa": "/ˈnɑtʃoʊz/",
+            "originalMeaning": "A dish of tortilla chips covered with melted cheese and often toppings such as beans, ground beef, jalapeños, salsa and sour cream, served hot as a snack or appetizer.",
+            "synonyms": [
+              "loaded tortilla chips"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We split a huge plate of nachos at the sports bar during the game.",
+              "The movie theater nachos come with a little cup of warm cheese sauce."
+            ],
+            "historicalEvolution": "Named after Ignacio 'Nacho' Anaya, who is credited with improvising the dish for customers in Piedras Negras, Mexico, around 1943. It spread through Texas and became a national American stadium snack in the 1970s."
+          },
+          {
+            "term": "loaded nachos",
+            "chinese": "满料玉米片",
+            "ipa": "/ˌloʊdɪd ˈnɑtʃoʊz/",
+            "originalMeaning": "Nachos piled high with many toppings, such as meat, beans, cheese, guacamole and sour cream, as opposed to plain chips and cheese.",
+            "synonyms": [
+              "supreme nachos"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The loaded nachos at that place are basically a full dinner.",
+              "We ordered loaded nachos for the table to share."
+            ],
+            "historicalEvolution": "Uses 'loaded' in its American food sense of 'heaped with extras', as in 'a loaded baked potato', a usage common on menus since the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnɑ tʃoʊz",
-          "fastIpa": "ˈnɑtʃoʊz",
-          "notes": "重音在第一音节；ch 读 /tʃ/，结尾 -os 读 /oʊz/。"
+          "slowIpa": "/ˈnɑ.tʃoʊz/",
+          "fastIpa": "/ˈnɑtʃoʊz/",
+          "carefulSpeakerGuide": "Two syllables: NAH-chohz, stress on the first. The first vowel is the open 'ah' of 'father'; the second is the 'oh' glide; the final s is voiced as z.",
+          "fastSpeechFeatures": [
+            "The final -s is voiced /z/ after the vowel."
+          ],
+          "intonationAndChunking": "Alone it falls: NA-chos↘. In 'LOADed NAchos' both words are stressed, with the fall on nachos; in 'a plate of NAchos' the stress falls on nachos.",
+          "keyDifference": "Use the 'ah' vowel of 'father', not the æ of 'cat': NAH-chohz, not NAT-chos."
         },
-        "usageNotes": "⚠️ 海报 gloss『玉米片』太笼统：nachos 不是早餐玉米片，而是配融化芝士和浇头的墨西哥玉米片拼盘，本卡 gloss 已订正。"
+        "grammar": {
+          "structure": "Countable noun, plural",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "nachos",
+              "explanation": "Almost always plural, treated as a plural noun: 'The nachos are great here', 'a plate/order of nachos'. The singular 'a nacho' means one topped chip and is mostly humorous. Attributive use: 'nacho cheese' (the processed cheese sauce), 'nacho-flavored chips' — here the singular form is used."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a large platter of tortilla chips smothered in melted cheese, black beans, sliced jalapeños, guacamole and sour cream on a sports-bar table, hands pulling cheesy chips away; overhead three-quarter angle, warm bar lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɑtʃoʊz/"
       }
     },
     {
       "id": "07",
       "word": "yogurt",
       "chinese": "酸奶",
-      "ipa": "ˈjoʊɡɚt",
+      "ipa": "/ˈjoʊɡɚt/",
       "image": "vocab/snacks/07.webp",
       "analysis": {
-        "sense": "A thick, tangy food made from fermented milk, eaten plain, with fruit, or frozen as a dessert.",
-        "definition": "A creamy dairy food made by fermenting milk with good bacteria; Americans eat it for breakfast, in smoothies, and as frozen yogurt.",
-        "examples": [
-          "I had Greek yogurt with berries for breakfast.",
-          "Frozen yogurt is a lighter alternative to ice cream."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "frozen yogurt",
-            "pos": "noun",
-            "chinese": "冻酸奶（冰淇淋）"
-          },
-          {
-            "word": "yogurt parfait",
-            "pos": "noun",
-            "chinese": "酸奶帕菲"
-          }
-        ],
-        "synonyms": [
-          "fermented milk"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "yoga"
-        ],
-        "history": "源自土耳其语 yoğurt（酸奶），本与『变稠、凝结』的词根有关；这种发酵乳食从中亚一带传入西方，20 世纪在美国成为日常健康食品。",
-        "mnemonic": "yogurt 开头的 yo 和 yoga 只差几个字母：一个是练完瑜伽后吃的那杯酸奶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Yogurt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；Greek yogurt（希腊酸奶）在美国超市和健身饮食里出现率极高。"
-        },
+        "translation": "酸奶",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；读音有别——美式带 r 音 /ˈjoʊɡɚt/，海报给的是英式读法，本卡按美式收录。",
+          "status": "american",
+          "explanation": "Yes — 'yogurt' is the standard American spelling and word; British English often spells it 'yoghurt' and pronounces the first vowel differently.",
           "evidence": [
-            "美国超市的 Greek yogurt 专柜",
-            "冻酸奶连锁店的 frozen yogurt（froyo）"
+            "American stores sell 'Greek yogurt', 'yogurt cups' and drinkable yogurt; 'yoghurt' looks British.",
+            "Americans say YOH-gurt; British speakers often say YOG-urt with the vowel of 'hot'.",
+            "'Frozen yogurt', often shortened to 'froyo', is a common American dessert."
           ]
         },
+        "terms": [
+          {
+            "term": "yogurt",
+            "chinese": "酸奶",
+            "ipa": "/ˈjoʊɡɚt/",
+            "originalMeaning": "A thick, tangy food made by fermenting milk with live bacteria, eaten plain, with fruit or granola, or blended into smoothies.",
+            "synonyms": [
+              "yoghurt"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I usually have yogurt with berries and granola for breakfast.",
+              "Swap the sour cream for plain yogurt to make the dip lighter."
+            ],
+            "historicalEvolution": "From Turkish 'yoğurt', from a verb meaning to knead or thicken. It appears in English accounts of travel in the 1600s, but yogurt only became a common American food in the later 20th century."
+          },
+          {
+            "term": "Greek yogurt",
+            "chinese": "希腊酸奶",
+            "ipa": "/ˌɡrik ˈjoʊɡɚt/",
+            "originalMeaning": "Strained yogurt with much of the liquid whey removed, making it thick, creamy and high in protein.",
+            "synonyms": [
+              "strained yogurt"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I use Greek yogurt instead of mayo in my chicken salad.",
+              "A cup of Greek yogurt has about twice the protein of regular yogurt."
+            ],
+            "historicalEvolution": "Strained yogurt is traditional across the eastern Mediterranean and Middle East; the label 'Greek yogurt' boomed in American supermarkets in the late 2000s and 2010s."
+          },
+          {
+            "term": "frozen yogurt",
+            "chinese": "冻酸奶",
+            "ipa": "/ˌfroʊzən ˈjoʊɡɚt/",
+            "originalMeaning": "A soft frozen dessert made with yogurt, served like soft-serve ice cream, often in self-serve shops with toppings; informally 'froyo'.",
+            "synonyms": [
+              "froyo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a self-serve frozen yogurt place next to the movie theater.",
+              "We got frozen yogurt with mochi and fresh strawberries on top."
+            ],
+            "historicalEvolution": "Developed in the US in the 1970s and popular in the 1980s as a lighter alternative to ice cream; a second wave of self-serve shops spread in the late 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈjoʊ ɡɚt",
-          "fastIpa": "ˈjoʊɡɚt",
-          "notes": "重音在第一音节；美式带 r 音读 /ɡɚt/——海报标音是无 r 音的英式读法，本卡已按美式重标。"
+          "slowIpa": "/ˈjoʊ.ɡɚt/",
+          "fastIpa": "/ˈjoʊɡɚt/",
+          "carefulSpeakerGuide": "Two syllables: YOH-gurt, stress on the first. Start with a 'y' glide into the 'oh' diphthong; the second syllable is an r-colored schwa with a hard g, ending in t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottal: /ˈjoʊɡɚʔ/.",
+            "In 'frozen yogurt' the n of frozen runs straight into the y glide."
+          ],
+          "intonationAndChunking": "Alone it falls: YO-gurt↘. In 'GREEK yogurt' the first word often takes the main stress as a type label; in 'frozen YOgurt' the stress falls on yogurt.",
+          "keyDifference": "Use the 'oh' of 'go' in the first syllable, not the 'ah' of British YOG-urt, and make the second syllable an r-colored 'gurt'."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式（无 r 音），已按美式重标。口语里 frozen yogurt 常缩成 froyo。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for servings or kinds)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "yogurt",
+              "explanation": "As a food it is uncountable: 'I eat a lot of yogurt', 'a cup/container of yogurt'. Countable 'a yogurt' or 'yogurts' means single-serving cups or kinds: 'She packed two yogurts'. Attributive uses: 'yogurt parfait', 'yogurt cup'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a glass bowl of thick white yogurt topped with blueberries, strawberries and granola on a kitchen counter, a spoon lifting a creamy scoop; close-up at a slight overhead angle, bright morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjoʊɡɚt/"
       }
     },
     {
       "id": "08",
       "word": "ice cream",
       "chinese": "冰淇淋",
-      "ipa": "ˈaɪs ˌkrim",
+      "ipa": "/ˈaɪskrim/",
       "image": "vocab/snacks/08.webp",
       "analysis": {
-        "sense": "A sweet frozen dessert made from cream and milk, flavored in countless ways and eaten in scoops or cones.",
-        "definition": "A frozen dairy dessert churned from cream, milk, and sugar, served by the scoop in cups or cones; America's favorite frozen treat.",
-        "examples": [
-          "Two scoops of vanilla ice cream, please.",
-          "The kids are screaming for ice cream."
-        ],
-        "forms": [
-          "ice creams"
-        ],
-        "wordFamily": [
-          {
-            "word": "ice-cream cone",
-            "pos": "noun",
-            "chinese": "冰淇淋蛋筒"
-          },
-          {
-            "word": "sundae",
-            "pos": "noun",
-            "chinese": "圣代（冰淇淋甜点）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "gelato",
-          "sundae"
-        ],
-        "history": "由 ice（冰）加 cream（奶油）构成的复合词，18 世纪起在英美上层流行，19 世纪美国实现量产后迅速平民化；美国人均冰淇淋消费量长期居世界前列，蛋筒和圣代都是美国发明的吃法。",
-        "mnemonic": "ice cream 就是字面拼图：冰过的奶油——把 ice 和 cream 冻在一起，画面一出词就记住。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Ice cream' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；点单单位是 scoop（一勺/一球），如 two scoops。"
-        },
+        "translation": "冰淇淋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国冰淇淋文化浓厚，ice cream truck（冰淇淋车）是美国夏日街区的标志性场景。",
+          "explanation": "Yes — 'ice cream' is the everyday word in American English; Americans also use specific terms like 'soft-serve', 'gelato' and 'sundae'.",
           "evidence": [
-            "美国夏日的 ice cream truck",
-            "按 pint（品脱）卖的整桶 ice cream"
+            "Americans say 'a scoop of ice cream', 'an ice cream cone' and 'an ice cream sandwich'.",
+            "'Ice cream truck' and 'ice cream social' are very American phrases.",
+            "Spelled as two words, usually hyphenated only before a noun in careful writing ('ice-cream cone'), though 'ice cream cone' is more common."
           ]
         },
+        "terms": [
+          {
+            "term": "ice cream",
+            "chinese": "冰淇淋",
+            "ipa": "/ˈaɪs ˌkrim/",
+            "originalMeaning": "A sweet frozen dessert made from cream or milk, sugar and flavorings, churned while freezing so it is smooth, and served in scoops, cones or cups.",
+            "synonyms": [
+              "gelato",
+              "soft-serve",
+              "frozen custard"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let's get ice cream after dinner; the new place downtown has lavender honey.",
+              "There's a tub of ice cream in the freezer if you want some."
+            ],
+            "historicalEvolution": "Originally 'iced cream', recorded in English from the late 1600s; the shortened 'ice cream' became standard in the 1700s. Mass production in the US from the mid-1800s made it an everyday American treat."
+          },
+          {
+            "term": "ice cream cone",
+            "chinese": "蛋筒冰淇淋",
+            "ipa": "/ˈaɪs ˌkrim ˌkoʊn/",
+            "originalMeaning": "A crisp, cone-shaped wafer that holds scoops of ice cream so it can be eaten by hand; also the cone with the ice cream in it.",
+            "synonyms": [
+              "cone",
+              "waffle cone",
+              "sugar cone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The little boy dropped his ice cream cone on the sidewalk and burst into tears.",
+              "I'll have a waffle cone with two scoops, please."
+            ],
+            "historicalEvolution": "Edible cones existed in the 1800s, and they were popularized in the US around the 1904 St. Louis World's Fair, though who invented them is disputed."
+          },
+          {
+            "term": "a scoop of ice cream",
+            "chinese": "一球冰淇淋",
+            "ipa": "/ə ˈskup əv ˈaɪs ˌkrim/",
+            "originalMeaning": "One rounded serving of ice cream made with an ice cream scoop; the standard unit at American ice cream shops ('one scoop or two?').",
+            "synonyms": [
+              "a serving of ice cream",
+              "a dollop of ice cream"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pie comes warm with a scoop of vanilla ice cream on top.",
+              "Two scoops of ice cream in a cup is my limit."
+            ],
+            "historicalEvolution": "The mechanical ice cream scoop was patented in the US in the late 1800s, fixing 'a scoop' as the serving unit."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪs ˌkrim",
-          "fastIpa": "ˈaɪs ˌkrim",
-          "notes": "主重音在 ice 上；cream 读 /krim/ 长音，别读成短音。"
+          "slowIpa": "/ˈaɪs ˌkrim/",
+          "fastIpa": "/ˈaɪskrim/",
+          "carefulSpeakerGuide": "Two words: ICE cream, main stress on ICE in most American speech. 'Ice' is the 'eye' diphthong plus s; 'cream' has the long ee and a clear kr cluster.",
+          "fastSpeechFeatures": [
+            "The s of ice links into the kr of cream with no pause: /ˈaɪskrim/.",
+            "The k after s is unaspirated, so 'ice cream' and 'I scream' sound nearly alike."
+          ],
+          "intonationAndChunking": "Alone it falls: ICE cream↘. In 'ICE cream cone' the stress stays on ice; in 'a SCOOP of ICE cream' scoop and ice carry the beats.",
+          "keyDifference": "Put the stress on ICE, and keep 'cream' a long ee with no vowel inserted between k and r."
         },
-        "usageNotes": "量词记牢：a scoop of ice cream（一球）、a pint of ice cream（一品脱桶）。sundae 是加了浇头和樱桃的冰淇淋圣代，是它的升级款亲戚。"
+        "grammar": {
+          "structure": "Uncountable noun (compound)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ice cream",
+              "explanation": "As a food it is uncountable: 'I love ice cream', 'a scoop/bowl/pint/tub of ice cream'. Countable 'an ice cream' means one serving or cone, mostly in casual speech: 'Let's get ice creams'. Before a noun: 'ice cream truck', 'ice cream sandwich'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a sunny small-town sidewalk, a laughing girl licks a two-scoop strawberry ice cream cone that has begun to drip down her hand while her father holds a vanilla cone; medium shot, bright summer afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaɪskrim/"
       }
     },
     {
       "id": "09",
       "word": "pudding",
       "chinese": "布丁",
-      "ipa": "ˈpʊdɪŋ",
+      "ipa": "/ˈpʊɾɪŋ/",
       "image": "vocab/snacks/09.webp",
       "analysis": {
-        "sense": "In American English, a soft, creamy cooked dessert, usually made with milk, sugar, and flavorings like chocolate or vanilla, eaten with a spoon.",
-        "definition": "A spoonable, custard-like dessert served chilled in cups; classic American flavors include chocolate, vanilla, tapioca, and rice pudding.",
-        "examples": [
-          "The kids each got a chocolate pudding cup.",
-          "Banana pudding is a Southern favorite."
-        ],
-        "forms": [
-          "puddings"
-        ],
-        "wordFamily": [
-          {
-            "word": "pudding cup",
-            "pos": "noun",
-            "chinese": "布丁杯"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "custard"
-        ],
-        "history": "源自古法语 boudin（香肠）一脉的词，原指咸味蒸煮食物；在美国英语里词义收窄，专指奶制、勺吃的软嫩甜点，如巧克力布丁和香蕉布丁，英式泛指甜点的用法不在本卡范围。",
-        "mnemonic": "pudding 在美国的画面是『小杯子里颤巍巍的奶冻』：拿勺子挖着吃的那杯，就是美式 pudding。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Pudding' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；美国超市里 pudding cup 是儿童零食的经典品类。"
-        },
+        "translation": "布丁；奶油布丁",
         "americanEnglish": {
           "status": "american",
-          "explanation": "本卡收美式义：pudding 在美国特指奶制软布丁（如巧克力布丁杯）；英国人把 pudding 泛用作『甜点』，那是英式用法，不在本卡范围。",
+          "explanation": "Yes — in American English 'pudding' means a soft, creamy, spoonable dessert, usually chocolate or vanilla; in British English it often means dessert in general or a steamed or baked dish.",
           "evidence": [
-            "美国午餐盒里的 pudding cup",
-            "美式甜点 chocolate pudding / rice pudding"
+            "American grocery stores sell 'pudding cups' and boxed 'instant pudding mix'.",
+            "British uses like 'What's for pudding?' (dessert) or 'Yorkshire pudding' and 'black pudding' (savory) are not everyday American meanings.",
+            "The firm, caramel-topped custard often sold in Asia as pudding is usually 'flan' in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "pudding",
+            "chinese": "布丁；奶油布丁",
+            "ipa": "/ˈpʊdɪŋ/",
+            "originalMeaning": "In American English, a soft, creamy, cooked dessert made from milk, sugar and a thickener, flavored with chocolate, vanilla or butterscotch, served chilled and eaten with a spoon.",
+            "synonyms": [
+              "custard",
+              "mousse",
+              "flan"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My mom used to put a chocolate pudding cup in my lunch every day.",
+              "Banana pudding with vanilla wafers is a classic Southern dessert."
+            ],
+            "historicalEvolution": "Middle English 'poding', originally a kind of sausage, perhaps from Old French 'boudin' (blood sausage). It broadened to boiled or steamed dishes and to desserts in general, and in American English narrowed to the creamy milk dessert by the 20th century."
+          },
+          {
+            "term": "pudding cup",
+            "chinese": "杯装布丁",
+            "ipa": "/ˈpʊdɪŋ ˌkʌp/",
+            "originalMeaning": "A small, sealed, single-serving plastic cup of ready-made pudding, a staple of American school lunches.",
+            "synonyms": [
+              "snack pack"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grab a pudding cup from the fridge if you want dessert.",
+              "The hospital tray came with a turkey sandwich and a vanilla pudding cup."
+            ],
+            "historicalEvolution": "Shelf-stable single-serve pudding cups became popular in the US from the late 1960s and 1970s."
+          },
+          {
+            "term": "the proof is in the pudding",
+            "chinese": "是好是坏，试过才知道",
+            "ipa": "/ðə ˈpruf ɪz ɪn ðə ˈpʊdɪŋ/",
+            "originalMeaning": "You can only judge whether something is good or works by trying it or seeing the results; a shortening of 'the proof of the pudding is in the eating'.",
+            "synonyms": [
+              "seeing is believing",
+              "results speak for themselves"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new coach talks a big game, but the proof is in the pudding.",
+              "They claim the app saves an hour a day; well, the proof is in the pudding."
+            ],
+            "historicalEvolution": "The full proverb, 'the proof of the pudding is in the eating', dates from the 1600s, when 'proof' meant 'test'. The shortened American form spread in the 20th century, though it makes less literal sense."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpʊ dɪŋ",
-          "fastIpa": "ˈpʊdɪŋ",
-          "notes": "重音在第一音节；u 读短音 /ʊ/，不是 /oʊ/——海报把元音标成了 o，本卡已订正。"
+          "slowIpa": "/ˈpʊd.ɪŋ/",
+          "fastIpa": "/ˈpʊɾɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: PUH-ding with the short /ʊ/ of 'put' and 'good', stress on the first. End with ŋ, with no hard g released.",
+          "fastSpeechFeatures": [
+            "The d between vowels is flapped: /ˈpʊɾɪŋ/, close to 'pudding' with a quick tap.",
+            "Casual speech may shorten -ing to /ɪn/: 'puddin''."
+          ],
+          "intonationAndChunking": "Alone it falls: PUD-ding↘. In 'chocolate PUDding' pudding carries the stress; in 'the PROOF is in the PUDding' both proof and pudding are stressed.",
+          "keyDifference": "Use the short /ʊ/ of 'good', not the long 'oo' of 'food' and not the /ʌ/ of 'cup'."
         },
-        "usageNotes": "⚠️ 海报 IPA 元音误标，已订正为 /ˈpʊdɪŋ/。和 custard 的区别：pudding 口感更稠、常用淀粉增稠，custard 靠蛋液凝固、更嫩滑。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for kinds or servings)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pudding",
+              "explanation": "As a food it is usually uncountable: 'some chocolate pudding', 'a bowl/cup of pudding'. Countable for kinds or single servings: 'puddings from around the world', 'two puddings'. Common types: 'rice pudding', 'bread pudding', 'banana pudding', 'tapioca pudding'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a child at a kitchen table digs a spoon into a small glass dish of glossy chocolate pudding topped with whipped cream; close-up at table height, warm afternoon kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpʊɾɪŋ/"
       }
     },
     {
       "id": "10",
       "word": "dried fruit",
       "chinese": "干果",
-      "ipa": "ˌdraɪd ˈfrut",
+      "ipa": "/ˌdraɪ ˈfrut/",
       "image": "vocab/snacks/10.webp",
       "analysis": {
-        "sense": "Fruit that has been dried to remove most of its water, eaten as a sweet, chewy snack.",
-        "definition": "Fruit preserved by drying — raisins, dried mango, and dried apricots are common kinds — eaten as a snack or used in baking and trail mix.",
-        "examples": [
-          "I keep a bag of dried fruit at my desk for afternoon snacks.",
-          "Dried fruit and nuts make a simple trail mix."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "dry",
-            "pos": "verb",
-            "chinese": "使干燥"
-          },
-          {
-            "word": "fruit leather",
-            "pos": "noun",
-            "chinese": "果丹皮类果泥干"
-          }
-        ],
-        "synonyms": [
-          "dehydrated fruit"
-        ],
-        "antonyms": [
-          "fresh fruit"
-        ],
-        "confusables": [
-          "trail mix"
-        ],
-        "history": "由 dried（干燥过的，dry 的过去分词）加 fruit（水果）构成；把水果脱水保存是人类最古老的储食方法之一，葡萄干、杏干在古代商路上就是便携零食。",
-        "mnemonic": "dried fruit 就是字面直译：被弄干（dried）的水果（fruit），脱了水、甜味更浓缩。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Dried fruit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；超市零食区和烘焙配料区都能见到这个说法。"
-        },
+        "translation": "果干；水果干",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音用了英式长音符号，本卡按标准美式 /ˌdraɪd ˈfrut/ 收录。",
+          "explanation": "Yes — 'dried fruit' is the normal American term for fruit with the water removed, like raisins, dried mango and dried apricots; it does not include nuts; nuts are a separate category.",
           "evidence": [
-            "美国超市零食区的 dried mango / dried apricots",
-            "trail mix 里必有的 dried fruit"
+            "US grocery stores shelve 'dried fruit' near nuts and 'trail mix'.",
+            "Americans name the specific fruit more often in speech: 'dried cranberries' (often by the brand name Craisins), 'dried mango', 'prunes' for dried plums.",
+            "Shared with British English, where 'dried fruit' also often means baking fruit like currants and sultanas."
           ]
         },
+        "terms": [
+          {
+            "term": "dried fruit",
+            "chinese": "果干；水果干",
+            "ipa": "/ˌdraɪd ˈfrut/",
+            "originalMeaning": "Fruit that has had most of its water removed by sun, air or machine drying, making it chewy, sweet and long-lasting, eaten as a snack or used in baking and cereals.",
+            "synonyms": [
+              "dehydrated fruit"
+            ],
+            "antonyms": [
+              "fresh fruit"
+            ],
+            "examples": [
+              "I pack a bag of nuts and dried fruit for long hikes.",
+              "She adds chopped dried fruit to her oatmeal every morning."
+            ],
+            "historicalEvolution": "A plain adjective-noun phrase; drying is one of the oldest ways of preserving fruit, practiced in the ancient Middle East and Mediterranean, and English has used the phrase for centuries."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdraɪd ˈfrut",
-          "fastIpa": "ˌdraɪd ˈfrut",
-          "notes": "重音落在 fruit 上；fruit 读单音节 /frut/，别把海报的长音标记读成拖长音。"
+          "slowIpa": "/ˈdraɪd ˈfrut/",
+          "fastIpa": "/ˌdraɪ ˈfrut/",
+          "carefulSpeakerGuide": "Two words: dried FRUIT, main stress on fruit. 'Dried' is one syllable (DRYD), with dr close to 'jr'; 'fruit' has a long 'oo' and a final t, with no vowel added after it.",
+          "fastSpeechFeatures": [
+            "The d of dried usually drops before the f of fruit: /ˌdraɪ ˈfrut/.",
+            "The final t of fruit is often unreleased."
+          ],
+          "intonationAndChunking": "As a phrase, the noun takes the main stress: dried FRUIT↘. In 'nuts and dried FRUIT' the fall comes on fruit.",
+          "keyDifference": "Say 'dried' as one syllable, not 'dry-ed', and keep 'fruit' a single syllable: FROOT, not 'fru-it'."
         },
-        "usageNotes": "dried fruit 是总称，raisin（葡萄干）只是其中一种；注意它和 nuts（坚果）常一起出现，但两者不是一回事。"
+        "grammar": {
+          "structure": "Uncountable noun phrase (adjective + noun)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dried fruit",
+              "explanation": "Treated as uncountable: 'a bag of dried fruit', 'some dried fruit', not 'dried fruits' in everyday speech (the plural is used for kinds: 'a variety of dried fruits'). 'Dried' is the past participle of 'dry' used as an adjective; compare 'dried herbs', 'dried beans'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: small ceramic bowls of dried apricots, raisins, dried mango slices and dried cranberries on a rustic wooden kitchen table, a hand taking an apricot; overhead three-quarter angle, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdraɪ ˈfrut/"
       }
     },
     {
       "id": "11",
       "word": "jerky",
       "chinese": "肉干；牛肉干",
-      "ipa": "ˈdʒɝki",
+      "ipa": "/ˈdʒɝki/",
       "image": "vocab/snacks/11.webp",
       "analysis": {
-        "sense": "The dried, seasoned meat sold in strips or pieces as a chewy, portable snack — most famously beef jerky in the US.",
-        "definition": "Dried meat cut into strips and seasoned or smoked so it keeps without refrigeration; a classic American road-trip and hiking snack.",
-        "examples": [
-          "Beef jerky is a staple snack on American road trips.",
-          "He packed some jerky and trail mix for the hike."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "jerky",
-            "pos": "adjective",
-            "chinese": "急动的；不平稳的"
-          }
-        ],
-        "synonyms": [
-          "dried meat",
-          "meat snack"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "jerk"
-        ],
-        "history": "源自西班牙语 charqui（干肉条），又上溯到克丘亚语 ch'arki（晒干的肉）；西班牙殖民者把这种南美干肉带到北美，英语把 charqui 读成了 jerky，成了美国西部拓荒者的标志性干粮。",
-        "mnemonic": "jerky 的画面是『嚼不烂、扯不断』：一根干肉条要使劲 jerk（猛扯）才咬得动，扯着扯着就记住 jerky 是肉干。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Jerky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市零食区和加油站的高频词，点名时多说 beef jerky / turkey jerky；另作形容词时指动作一顿一顿的（如 jerky movements）。"
-        },
+        "translation": "肉干；牛肉干",
         "americanEnglish": {
           "status": "american",
-          "explanation": "肉干零食文化以美国最盛，beef jerky 是典型的美国零食；读音按美式带 /ɝ/ 收录，海报为英式标音。",
+          "explanation": "Yes — 'jerky' is the everyday American word for dried, seasoned meat strips, most often 'beef jerky', sold at gas stations, grocery stores and outdoor shops.",
           "evidence": [
-            "美国加油站货架上的 beef jerky",
-            "户外徒步常备的 jerky"
+            "Americans say 'beef jerky', 'turkey jerky' and 'a bag of jerky'; it is a classic road-trip and hiking snack.",
+            "The British and Australians know the word mainly through American products; there is no common British equivalent apart from South African 'biltong'.",
+            "'Jerky' is also an unrelated adjective meaning moving in sudden jolts ('jerky camera work')."
           ]
         },
+        "terms": [
+          {
+            "term": "jerky",
+            "chinese": "肉干；牛肉干",
+            "ipa": "/ˈdʒɝki/",
+            "originalMeaning": "Lean meat cut into strips, seasoned or marinated, and dried or smoked so it keeps without refrigeration; eaten as a chewy, high-protein snack.",
+            "synonyms": [
+              "dried meat",
+              "beef jerky",
+              "meat snack"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We stopped at a gas station and loaded up on jerky and sunflower seeds.",
+              "Jerky is great on long hikes because it's light and doesn't spoil."
+            ],
+            "historicalEvolution": "From American Spanish 'charqui', from Quechua 'ch'arki' (dried meat). English adopted it as 'jerk' and 'jerked beef' in the 1700s; 'jerky' became the usual American form by the 1800s."
+          },
+          {
+            "term": "beef jerky",
+            "chinese": "牛肉干",
+            "ipa": "/ˌbif ˈdʒɝki/",
+            "originalMeaning": "Jerky made from beef, the most common kind in the US, sold in flavors like original, teriyaki and peppered.",
+            "synonyms": [
+              "jerky",
+              "dried beef"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He always keeps a bag of teriyaki beef jerky in his truck.",
+              "Beef jerky is a popular low-carb snack."
+            ],
+            "historicalEvolution": "Drying strips of meat was practiced by Indigenous peoples of the Americas long before Europeans arrived; settlers and cowboys adopted it, and packaged beef jerky became a mass-market American snack in the later 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒɝ ki",
-          "fastIpa": "ˈdʒɝki",
-          "notes": "重音在第一音节；中间是重读儿化音 /ɝ/——海报标音是无 r 音的英式读法，本卡已按美式重标。"
+          "slowIpa": "/ˈdʒɝ.ki/",
+          "fastIpa": "/ˈdʒɝki/",
+          "carefulSpeakerGuide": "Two syllables: JER-kee, stress on the first. Start with the 'j' of 'jam'; the stressed vowel is the r-colored /ɝ/ of 'her'; end with a short 'ee'.",
+          "fastSpeechFeatures": [
+            "The r-colored vowel runs directly into the k with no separate 'uh'."
+          ],
+          "intonationAndChunking": "Alone it falls: JER-ky↘. In 'beef JER-ky' the second word carries the main stress.",
+          "keyDifference": "Make the vowel an r-colored 'er', not 'jair-key' or 'jah-key'; the tongue curls back as in 'bird'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『牛肉干』：jerky 是肉干总称，最常见的是 beef jerky（牛肉干），也有 turkey jerky（火鸡肉干）等，本卡 gloss 已补全。注意 jerk（猛拉）与肉干 jerky 无关。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "jerky",
+              "explanation": "Uncountable: 'a bag of jerky', 'a piece/strip of jerky', not 'a jerky'. The meat is named in front: 'beef jerky', 'turkey jerky', 'salmon jerky'. Do not confuse it with the adjective 'jerky' (moving in sudden starts and stops), from 'jerk'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hiker resting on a rocky mountain overlook tears a strip of dark beef jerky from a plain resealable pouch, a backpack beside him; medium shot, crisp late-morning sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒɝki/"
       }
     },
     {
       "id": "12",
       "word": "wafer",
       "chinese": "威化饼",
-      "ipa": "ˈweɪfɚ",
+      "ipa": "/ˈweɪfɚ/",
       "image": "vocab/snacks/12.webp",
       "analysis": {
-        "sense": "A thin, crisp, light layered cookie, often with cream filling between the layers.",
-        "definition": "A very thin, crisp cookie, usually baked in layers with cream or chocolate filling between the sheets, light and flaky when bitten.",
-        "examples": [
-          "The wafer crumbled all over my shirt.",
-          "These chocolate wafers go perfectly with coffee."
-        ],
-        "forms": [
-          "wafers"
-        ],
-        "wordFamily": [
-          {
-            "word": "wafer stick",
-            "pos": "noun",
-            "chinese": "威化卷；蛋卷棒"
-          }
-        ],
-        "synonyms": [
-          "crisp cookie"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "waffle"
-        ],
-        "history": "源自古法语 wafla/gaufre（蜂窝格饼），与 waffle（华夫饼）同源，都来自『蜂窝格纹』的意象；威化饼表面的格纹正是这段亲缘的痕迹。",
-        "mnemonic": "wafer 和 waffle 是亲戚：都有蜂窝格纹，一个薄脆（wafer），一个厚软（waffle）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Wafer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常见；超市饼干区和冰淇淋配料里都能见到。"
-        },
+        "translation": "威化饼；薄脆饼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；读音按美式 /ˈweɪfɚ/（词尾儿化）收录，海报的 (r) 是英式标法。",
+          "explanation": "Yes — 'wafer' is the normal American word for a very thin, crisp, light cookie, including layered cream-filled ones; Americans also know 'vanilla wafers' as small round cookies.",
           "evidence": [
-            "美国超市的 wafer cookies（层状威化）",
-            "冰淇淋上插的 wafer stick"
+            "American stores sell 'wafer cookies' with cream filling and 'vanilla wafers', a staple of banana pudding.",
+            "Americans also use 'wafer' for the thin disk at Communion and in 'wafer-thin'.",
+            "Shared with British English, where 'wafer' can also mean an ice cream wafer or cone."
           ]
         },
+        "terms": [
+          {
+            "term": "wafer",
+            "chinese": "威化饼；薄脆饼",
+            "ipa": "/ˈweɪfɚ/",
+            "originalMeaning": "A very thin, light, crisp cookie, often baked in sheets and layered with cream or chocolate filling; also any thin crisp disk, such as a Communion wafer.",
+            "synonyms": [
+              "wafer cookie",
+              "thin cookie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She dipped a chocolate wafer into her coffee.",
+              "The vending machine only had peanut butter crackers and a pack of vanilla wafers."
+            ],
+            "historicalEvolution": "Middle English, from Anglo-French 'wafre', from a Germanic source related to Middle Low German 'wafel'; 'waffle' comes from the same root. The word has meant a thin, crisp baked cake since the 1300s."
+          },
+          {
+            "term": "wafer-thin",
+            "chinese": "极薄的",
+            "ipa": "/ˌweɪfɚ ˈθɪn/",
+            "originalMeaning": "Extremely thin; used of food slices, devices, margins of victory and the like.",
+            "synonyms": [
+              "paper-thin",
+              "razor-thin"
+            ],
+            "antonyms": [
+              "thick",
+              "chunky"
+            ],
+            "examples": [
+              "The deli slices the prosciutto wafer-thin.",
+              "The new laptop is wafer-thin but surprisingly sturdy."
+            ],
+            "historicalEvolution": "A compound adjective comparing something to a baked wafer, recorded from the late 1800s; often used figuratively, as in 'a wafer-thin majority'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈweɪ fɚ",
-          "fastIpa": "ˈweɪfɚ",
-          "notes": "重音在第一音节；词尾 -er 读非重读儿化音 /ɚ/——海报用英式 (r) 标记，本卡已按美式重标。"
+          "slowIpa": "/ˈweɪ.fɚ/",
+          "fastIpa": "/ˈweɪfɚ/",
+          "carefulSpeakerGuide": "Two syllables: WAY-fer, stress on the first. Start with a rounded w (lips forward, not teeth on lip); the first vowel is the 'ay' of 'day'; end with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The final -er is one r-colored vowel /ɚ/.",
+            "In 'wafer-thin' the th is the voiceless /θ/ with the tongue between the teeth."
+          ],
+          "intonationAndChunking": "Alone it falls: WA-fer↘. In 'vanilla WAfers' wafers takes the main stress; in 'wafer-THIN' the stress falls on thin.",
+          "keyDifference": "Begin with a true w made by the lips, not a v; 'vafer' is the common slip."
         },
-        "usageNotes": "⚠️ 海报 IPA 用英式 (r) 写法，已按美式重标。wafer（薄脆威化）和 waffle（厚格华夫）别混，口感完全不同。注意 vanilla wafers 是圆形香草饼干，不是层状威化。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "wafer",
+              "explanation": "Plural 'wafers': 'a box of vanilla wafers', 'a chocolate wafer'. Attributive use: 'wafer cookies', 'wafer bars'. The compound adjective 'wafer-thin' is hyphenated before a noun ('wafer-thin slices')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a close-up of a hand holding a layered cream-filled wafer cookie with one bite taken out, showing the crisp thin sheets and filling, a small plate of more wafers and a cup of tea behind it; shallow depth of field, soft afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪfɚ/"
       }
     },
     {
       "id": "13",
       "word": "candy",
       "chinese": "糖果",
-      "ipa": "ˈkændi",
+      "ipa": "/ˈkændi/",
       "image": "vocab/snacks/13.webp",
       "analysis": {
-        "sense": "Sweet food made with sugar or chocolate, sold in small pieces; the general American word for sweets.",
-        "definition": "Any small sweet treat made mainly of sugar — hard candy, gummies, and candy bars all count; candy is the everyday American word for what the British call sweets.",
-        "examples": [
-          "The kids got way too much candy on Halloween.",
-          "Would you like a piece of candy?"
-        ],
-        "forms": [
-          "candies"
-        ],
-        "wordFamily": [
-          {
-            "word": "candy bar",
-            "pos": "noun",
-            "chinese": "棒状巧克力糖"
-          },
-          {
-            "word": "candied",
-            "pos": "adjective",
-            "chinese": "糖渍的；蜜饯的"
-          }
-        ],
-        "synonyms": [
-          "treat",
-          "confection"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "candle"
-        ],
-        "history": "源头可追溯到梵语 khaṇḍa（糖块），经波斯语、阿拉伯语 qand（蔗糖结晶）和古法语传入英语；糖从东方奢侈品变成日常零食的路线，就藏在这个词的旅行史里。",
-        "mnemonic": "candy 和 candle 只差一个字母：蜡烛（candle）不能吃，能吃的甜的是 candy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Candy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，是美国人说『糖果』的默认词；万圣节、影院、收银台旁都是它的主场。"
-        },
+        "translation": "糖果",
         "americanEnglish": {
           "status": "american",
-          "explanation": "糖果义以 candy 为美式标志词：英国人泛称 sweets，美国人一律说 candy，本卡按美式收录。",
+          "explanation": "Yes — 'candy' is the everyday American word for sweets of all kinds, including chocolate bars; British English says 'sweets' and uses 'candy' mainly in compounds like 'candyfloss'.",
           "evidence": [
-            "美国万圣节的 trick-or-treat candy",
-            "美式说法 candy bar / candy store"
+            "Americans say 'candy bar', 'candy store' and 'trick-or-treat candy' at Halloween.",
+            "'Candy' covers chocolate in American English: a Snickers is a 'candy bar'.",
+            "British 'cotton candy' is 'candyfloss'; British 'sweets' sounds foreign to Americans."
           ]
         },
+        "terms": [
+          {
+            "term": "candy",
+            "chinese": "糖果",
+            "ipa": "/ˈkændi/",
+            "originalMeaning": "Sweet food made mainly of sugar or chocolate, sold in small pieces or bars, such as hard candy, gummies, lollipops and chocolate bars.",
+            "synonyms": [
+              "sweets",
+              "confectionery",
+              "treats"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids came home from trick-or-treating with pillowcases full of candy.",
+              "I try not to keep candy in the house because I'll eat it all."
+            ],
+            "historicalEvolution": "From 'sugar candy', via French 'sucre candi', from Arabic 'qandī', from Persian 'qand' (cane sugar), probably ultimately from Sanskrit 'khaṇḍa' (piece of sugar). In American English it broadened to all sweets by the 1800s."
+          },
+          {
+            "term": "candy bar",
+            "chinese": "巧克力棒；糖果棒",
+            "ipa": "/ˈkændi ˌbɑr/",
+            "originalMeaning": "A bar-shaped candy, usually chocolate-coated with fillings like nougat, caramel, peanuts or wafer, sold individually wrapped; British English says 'chocolate bar'.",
+            "synonyms": [
+              "chocolate bar"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I grabbed a candy bar from the checkout line while I waited.",
+              "He keeps a candy bar in his glove compartment for long drives."
+            ],
+            "historicalEvolution": "American term from the early 1900s, when mass-produced bars like the Hershey bar spread nationwide."
+          },
+          {
+            "term": "eye candy",
+            "chinese": "养眼的人或物；中看不中用的东西",
+            "ipa": "/ˈaɪ ˌkændi/",
+            "originalMeaning": "Someone or something attractive to look at but with little substance; informal and sometimes mildly objectifying when used of people.",
+            "synonyms": [
+              "window dressing",
+              "good-looking"
+            ],
+            "antonyms": [
+              "substance"
+            ],
+            "examples": [
+              "The movie's plot is thin, but the special effects are great eye candy.",
+              "The new dashboard has lots of eye candy but doesn't show the numbers we need."
+            ],
+            "historicalEvolution": "American slang recorded from the late 1970s, likening visual pleasure to the empty but enjoyable sweetness of candy."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæn di",
-          "fastIpa": "ˈkændi",
-          "notes": "重音在第一音节；an 读 /æn/，嘴巴张开，别读成『肯迪』。"
+          "slowIpa": "/ˈkæn.di/",
+          "fastIpa": "/ˈkændi/",
+          "carefulSpeakerGuide": "Two syllables: KAN-dee, stress on the first. The initial k is aspirated; the vowel is the æ of 'cat', slightly nasalized before n in American speech; end with a short 'ee'.",
+          "fastSpeechFeatures": [
+            "The æ before n is raised and nasalized in many American accents, sounding close to 'kee-an-dee'.",
+            "The initial k is aspirated: /kʰændi/."
+          ],
+          "intonationAndChunking": "Alone it falls: CAN-dy↘. Compounds stress the first part: 'CANdy bar', 'CANdy store', 'EYE candy'.",
+          "keyDifference": "Use æ, not 'ken-dee' or 'kahn-dee', and aspirate the k so it is not heard as 'gandy'."
         },
-        "usageNotes": "candy 在美国是糖果总称（不可数为主）；a piece of candy 是一颗/一块糖。英国人说 sweets，美国人听得懂但自己不说。"
+        "grammar": {
+          "structure": "Uncountable noun (countable in some uses)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "candy",
+              "explanation": "Usually uncountable in American English: 'a lot of candy', 'a piece of candy', 'Do you want some candy?'. Countable 'candies' refers to kinds or individual pieces: 'a bowl of hard candies'. Compounds: 'candy bar', 'cotton candy', 'candy cane', 'hard candy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two children in Halloween costumes sit on a living room rug sorting a heap of unbranded wrapped candy, lollipops and chocolate bars poured out of their trick-or-treat bags; overhead three-quarter shot, warm evening lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkændi/"
       }
     },
     {
       "id": "14",
       "word": "cookie",
       "chinese": "饼干",
-      "ipa": "ˈkʊki",
+      "ipa": "/ˈkʊki/",
       "image": "vocab/snacks/14.webp",
       "analysis": {
-        "sense": "A small, flat, sweet baked treat, often with chocolate chips, nuts, or raisins, eaten as a snack or dessert.",
-        "definition": "A small baked sweet, typically round and flat, that is crisp or chewy; the standard American word for what Britain calls a biscuit.",
-        "examples": [
-          "She baked a batch of chocolate chip cookies.",
-          "Can I have another cookie with my coffee?"
-        ],
-        "forms": [
-          "cookies"
-        ],
-        "wordFamily": [
-          {
-            "word": "cookie cutter",
-            "pos": "noun",
-            "chinese": "饼干模具"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "biscuit"
-        ],
-        "history": "源自荷兰语 koekje（小蛋糕），由荷兰移民带入北美殖民地，在美国英语里固定指甜味小圆饼；英国对应的词是 biscuit，美式 biscuit 却是松软的小面包（常配 gravy），极易混淆。",
-        "mnemonic": "cookie 是荷兰移民的 koekje（小蛋糕）：小小一枚、甜甜的，记住『小蛋糕变小饼』就对了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Cookie' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常高频词；chocolate chip cookie 是国民点心，圣诞季还有 cookie exchange。"
-        },
+        "translation": "曲奇；甜饼干",
         "americanEnglish": {
           "status": "american",
-          "explanation": "cookie 是美式标志词：美国人说饼干就用 cookie；英国的 biscuit 在美国另有所指（松软小面包），两者别混用。",
+          "explanation": "Yes — 'cookie' is the standard American word for a small, sweet baked treat; British English calls most of these 'biscuits', and in the US a 'biscuit' is a soft bread roll.",
           "evidence": [
-            "美国国民点心 chocolate chip cookie",
-            "圣诞老人传说里的 cookies and milk"
+            "Americans say 'chocolate chip cookies', 'Girl Scout cookies' and 'milk and cookies'.",
+            "Plain, dry, savory crisp baked squares are 'crackers' in the US, not cookies; one Chinese word covers both.",
+            "British English uses 'cookie' only for the large, chewy, American-style kind."
           ]
         },
+        "terms": [
+          {
+            "term": "cookie",
+            "chinese": "曲奇；甜饼干",
+            "ipa": "/ˈkʊki/",
+            "originalMeaning": "A small, flat, sweet baked treat, crisp or chewy, often containing chocolate chips, nuts, oats or raisins; also, informally, a person ('a smart cookie').",
+            "synonyms": [
+              "biscuit",
+              "treat"
+            ],
+            "antonyms": [
+              "cracker"
+            ],
+            "examples": [
+              "My grandma always has a tin of homemade cookies on the counter.",
+              "Do you want a cookie with your coffee?"
+            ],
+            "historicalEvolution": "From Dutch 'koekje' (little cake), a diminutive of 'koek' (cake), brought by Dutch settlers in New Amsterdam (later New York) and recorded in American English from the early 1700s."
+          },
+          {
+            "term": "chocolate chip cookie",
+            "chinese": "巧克力豆曲奇",
+            "ipa": "/ˌtʃɑklət ˈtʃɪp ˌkʊki/",
+            "originalMeaning": "A cookie made with butter and brown sugar and studded with small pieces of chocolate; the best-known American cookie.",
+            "synonyms": [
+              "Toll House cookie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Nothing beats a warm chocolate chip cookie straight out of the oven.",
+              "The café sells giant chocolate chip cookies by the register."
+            ],
+            "historicalEvolution": "Created in the 1930s by Ruth Wakefield at the Toll House Inn in Whitman, Massachusetts; chocolate makers then began selling 'chocolate chips' for home baking."
+          },
+          {
+            "term": "tough cookie",
+            "chinese": "硬汉；意志坚强的人",
+            "ipa": "/ˌtʌf ˈkʊki/",
+            "originalMeaning": "A strong, determined person who handles difficulty well and is not easily discouraged; informal and usually admiring.",
+            "synonyms": [
+              "fighter",
+              "tough customer",
+              "survivor"
+            ],
+            "antonyms": [
+              "pushover",
+              "softie"
+            ],
+            "examples": [
+              "My grandmother survived two surgeries this year; she's one tough cookie.",
+              "Don't worry about her in the negotiation; she's a tough cookie."
+            ],
+            "historicalEvolution": "American slang from the early 20th century, when 'cookie' came to mean a person, as in 'smart cookie'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʊ ki",
-          "fastIpa": "ˈkʊki",
-          "notes": "重音在第一音节；oo 读短音 /ʊ/——海报把元音标成了 o，本卡已订正。"
+          "slowIpa": "/ˈkʊ.ki/",
+          "fastIpa": "/ˈkʊki/",
+          "carefulSpeakerGuide": "Two syllables: KOOK-ee with the short /ʊ/ of 'book', stress on the first. Aspirate the first k; end with a short 'ee'.",
+          "fastSpeechFeatures": [
+            "In 'chocolate chip cookie' the t of chocolate is usually unreleased before ch: /ˈtʃɑklət̚ tʃɪp/."
+          ],
+          "intonationAndChunking": "Alone it falls: COO-kie↘. In 'chocolate CHIP cookie' the main stress falls on chip; in 'a TOUGH COOKie' the fall comes on cookie.",
+          "keyDifference": "Use the short /ʊ/ of 'book', not the long 'oo' of 'cool'; 'kooo-kee' sounds wrong."
         },
-        "usageNotes": "⚠️ 海报 IPA 元音误标，已订正为 /ˈkʊki/。和 biscuit 的分工要记牢：在美国 cookie 才是饼干，biscuit 指配肉汁吃的松软小面包；把两者标成同一个意思的是英式口径，在美国行不通。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cookie",
+              "explanation": "Plural 'cookies': 'bake cookies', 'a batch of cookies', 'a cookie jar'. Informally it means a person with an adjective: 'a smart cookie', 'a tough cookie'. Also a computing term ('accept cookies'). Distinguish 'cookie' (sweet) from 'cracker' (savory) and from American 'biscuit' (a soft bread)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a baking tray of freshly baked chocolate chip cookies on a kitchen counter, one broken in half with melted chocolate stretching, a glass of milk beside it; close-up, warm afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʊki/"
       }
     },
     {
       "id": "15",
       "word": "popcorn",
       "chinese": "爆米花",
-      "ipa": "ˈpɑpˌkɔrn",
+      "ipa": "/ˈpɑpkɔrn/",
       "image": "vocab/snacks/15.webp",
       "analysis": {
-        "sense": "Corn kernels that burst open when heated, eaten salted or sweet as a light snack.",
-        "definition": "Popped corn kernels, usually seasoned with salt and butter at the movies, or made sweet as kettle corn at fairs.",
-        "examples": [
-          "We shared a big bucket of popcorn at the movies.",
-          "Popcorn is an easy snack to make at home."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "kettle corn",
-            "pos": "noun",
-            "chinese": "甜咸爆米花"
-          },
-          {
-            "word": "popcorn bucket",
-            "pos": "noun",
-            "chinese": "爆米花桶"
-          }
-        ],
-        "synonyms": [
-          "popped corn"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pop"
-        ],
-        "history": "由 pop（砰地爆开）加 corn（玉米）构成；玉米粒受热时内部蒸汽冲破外壳『砰』地开花，这个拟声加食材的命名把制作过程直接写进了词里。",
-        "mnemonic": "popcorn 是会『pop』的 corn：玉米粒砰砰爆开的声音，就是这个词的前半截。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Popcorn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；美国影院文化里 popcorn 几乎等于看电影的代名词。"
-        },
+        "translation": "爆米花",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；读音按美式 /ˈpɑpˌkɔrn/ 收录（带 r 音、首元音 /ɑ/），海报为英式标音。",
+          "status": "american",
+          "explanation": "Yes — 'popcorn' is the everyday American word, and the snack is deeply tied to American movie theaters, microwaves and fairs.",
           "evidence": [
-            "美国影院的 a bucket of popcorn",
-            "集市上的 kettle corn"
+            "Americans say 'buttered popcorn', 'microwave popcorn' and 'kettle corn' for the sweet-salty fair kind.",
+            "Movie theaters sell it by size with 'butter topping'.",
+            "Figuratively, a 'popcorn movie' is a fun, undemanding blockbuster."
           ]
         },
+        "terms": [
+          {
+            "term": "popcorn",
+            "chinese": "爆米花",
+            "ipa": "/ˈpɑpˌkɔrn/",
+            "originalMeaning": "Kernels of a special type of corn that burst open into white, puffy pieces when heated, eaten salted, buttered or sweetened as a light snack.",
+            "synonyms": [
+              "popped corn",
+              "kettle corn"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We made a big bowl of popcorn and watched old movies all night.",
+              "The whole office smelled like burnt popcorn after someone left a bag in the microwave too long."
+            ],
+            "historicalEvolution": "'Pop' plus 'corn' (American English for maize), recorded in the US from the early 1800s. Popping corn is far older; archaeologists have found popped kernels thousands of years old in the Americas."
+          },
+          {
+            "term": "microwave popcorn",
+            "chinese": "微波炉爆米花",
+            "ipa": "/ˈmaɪkroʊˌweɪv ˈpɑpˌkɔrn/",
+            "originalMeaning": "Popcorn sold in a special paper bag with oil and seasoning, popped in a microwave oven in a few minutes.",
+            "synonyms": [
+              "bagged popcorn"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Microwave popcorn is my go-to snack for movie night.",
+              "Stop the microwave popcorn when the pops slow down, or it'll burn."
+            ],
+            "historicalEvolution": "Microwave popcorn bags were developed in the US in the 1970s and 1980s as home microwaves became common."
+          },
+          {
+            "term": "popcorn movie",
+            "chinese": "爆米花电影；商业娱乐片",
+            "ipa": "/ˈpɑpˌkɔrn ˌmuvi/",
+            "originalMeaning": "A light, entertaining, usually big-budget film meant for fun rather than artistic depth; informal and not necessarily negative.",
+            "synonyms": [
+              "blockbuster",
+              "crowd-pleaser"
+            ],
+            "antonyms": [
+              "art film",
+              "art-house film"
+            ],
+            "examples": [
+              "It's a popcorn movie, so don't expect much of a plot.",
+              "Summer is the season for big popcorn movies full of explosions."
+            ],
+            "historicalEvolution": "American film criticism slang from the late 20th century, from the habit of eating popcorn at the movies."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɑp ˌkɔrn",
-          "fastIpa": "ˈpɑpˌkɔrn",
-          "notes": "重音在第一音节；美式 corn 带 r 音读 /kɔrn/——海报标音是无 r 音的英式长音，本卡已按美式重标。"
+          "slowIpa": "/ˈpɑp.kɔrn/",
+          "fastIpa": "/ˈpɑpkɔrn/",
+          "carefulSpeakerGuide": "Two syllables: POP-corn, main stress on POP. The first vowel is the open 'ah' of 'father'; 'corn' has the 'or' of 'for' with a clear American r.",
+          "fastSpeechFeatures": [
+            "The first p is unreleased before the k: /ˈpɑp̚kɔrn/."
+          ],
+          "intonationAndChunking": "Alone it falls: POP-corn↘. Compounds keep the stress on the first element: 'POPcorn movie'; in 'buttered POPcorn' popcorn is stressed.",
+          "keyDifference": "Stress POP, not CORN, and pronounce the r in corn."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式读法，已按美式重标。量词：一桶 a bucket of popcorn，一袋 a bag of popcorn。"
+        "grammar": {
+          "structure": "Uncountable noun (compound)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "popcorn",
+              "explanation": "Uncountable: 'a bowl/bag/bucket of popcorn', 'some popcorn', not 'popcorns'. One piece is 'a piece of popcorn' or 'a kernel'. Verbs: 'make popcorn', 'pop popcorn'. As a modifier: 'popcorn machine', 'popcorn movie'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: friends in a dark movie theater share a large overflowing bucket of buttered popcorn, faces lit by the bluish glow of the screen; medium shot from the side, low ambient light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑpkɔrn/"
       }
     },
     {
       "id": "16",
       "word": "nuts",
       "chinese": "坚果",
-      "ipa": "nʌts",
+      "ipa": "/nʌts/",
       "image": "vocab/snacks/16.webp",
       "analysis": {
-        "sense": "Hard-shelled fruits or seeds eaten as a snack, such as almonds, walnuts, and peanuts; always plural in the snack sense.",
-        "definition": "Edible hard-shelled seeds and fruits — almonds, cashews, walnuts, pistachios — eaten roasted and salted by the handful.",
-        "examples": [
-          "He keeps a jar of mixed nuts on his desk.",
-          "Nuts and dried fruit are my favorite hiking snack."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "mixed nuts",
-            "pos": "noun",
-            "chinese": "什锦坚果"
-          },
-          {
-            "word": "nutty",
-            "pos": "adjective",
-            "chinese": "坚果味的；疯狂的（俚语）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 hnutu（坚果），是日耳曼语的老词；坚果带硬壳、耐存放，自古就是人类随身携带的零食，这个词也一路沿用至今。",
-        "mnemonic": "nuts 是复数出场：坚果从来都是一把一把吃的，单颗才说 a nut。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Nuts' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，指零食时几乎总用复数 nuts；超市货架常标 mixed nuts。"
-        },
+        "translation": "坚果",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音与美式一致，本卡按标准美式 /nʌts/ 收录。",
+          "explanation": "Yes — 'nuts' is the normal American word for almonds, cashews, walnuts and the like, eaten as a snack; Americans include peanuts in everyday speech though botanically they are legumes.",
           "evidence": [
-            "美国超市的 mixed nuts 罐头",
-            "酒吧小食 roasted nuts"
+            "US stores sell 'mixed nuts', 'roasted salted nuts' and 'trail mix'.",
+            "Food labels and menus warn 'may contain tree nuts'; 'tree nuts' excludes peanuts for allergy purposes.",
+            "Informally, 'nuts' also means crazy ('Are you nuts?') or very enthusiastic ('go nuts')."
           ]
         },
+        "terms": [
+          {
+            "term": "nuts",
+            "chinese": "坚果",
+            "ipa": "/nʌts/",
+            "originalMeaning": "Edible seeds or dry fruits with a hard shell, such as almonds, cashews, walnuts, pecans and pistachios, eaten raw or roasted as a snack.",
+            "synonyms": [
+              "tree nuts",
+              "mixed nuts"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I keep a jar of roasted nuts on my desk for when I get hungry.",
+              "The salad comes with candied nuts and goat cheese."
+            ],
+            "historicalEvolution": "From Old English 'hnutu', from a Germanic root shared with Dutch 'noot' and German 'Nuss'. The slang sense 'crazy' developed in the late 1800s from 'nut' meaning the head."
+          },
+          {
+            "term": "mixed nuts",
+            "chinese": "什锦坚果",
+            "ipa": "/ˌmɪkst ˈnʌts/",
+            "originalMeaning": "An assortment of different roasted nuts, such as almonds, cashews, peanuts and pecans, sold together in a can or bag.",
+            "synonyms": [
+              "assorted nuts"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There was a bowl of mixed nuts on the bar, and I ate all the cashews.",
+              "A can of mixed nuts makes an easy party snack."
+            ],
+            "historicalEvolution": "A descriptive phrase; canned mixed nuts became a common American party and holiday snack in the mid-20th century."
+          },
+          {
+            "term": "go nuts",
+            "chinese": "发疯；狂热；尽情放开",
+            "ipa": "/ˌɡoʊ ˈnʌts/",
+            "originalMeaning": "To become crazy or very angry, or to get extremely excited; 'go nuts!' can also mean 'go ahead and enjoy yourself freely'.",
+            "synonyms": [
+              "go crazy",
+              "go wild",
+              "lose it"
+            ],
+            "antonyms": [
+              "stay calm",
+              "keep it together"
+            ],
+            "examples": [
+              "The crowd went nuts when the home team scored in the last second.",
+              "There's plenty of food, so go nuts."
+            ],
+            "historicalEvolution": "From the slang 'nuts' (crazy), from 'off one's nut' (out of one's head), current in American English since the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "nʌts",
-          "fastIpa": "nʌts",
-          "notes": "单音节；u 读短音 /ʌ/，词尾 -ts 发音干脆收住。"
+          "slowIpa": "/ˈnʌts/",
+          "fastIpa": "/nʌts/",
+          "carefulSpeakerGuide": "One syllable: NUTS. The vowel is the short /ʌ/ of 'cup'; end with a crisp ts cluster.",
+          "fastSpeechFeatures": [
+            "In 'mixed nuts' the t of mixed often drops: /ˌmɪks ˈnʌts/."
+          ],
+          "intonationAndChunking": "Alone it falls: NUTS↘. In 'mixed NUTS' and 'go NUTS' the stress falls on nuts.",
+          "keyDifference": "Use /ʌ/, not the 'ah' of 'not': 'nuts' and 'nots' must sound different."
         },
-        "usageNotes": "nuts 还有俚语义『疯狂的』（You are nuts! 你疯了！）和螺母义，都是同一词的其他用法，靠语境区分；零食语境就是坚果。"
+        "grammar": {
+          "structure": "Countable noun, plural",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "nuts",
+              "explanation": "The plural of 'nut', used in the plural for the snack: 'a handful of nuts', 'I'm allergic to nuts'. 'A nut' is one. Informally 'nuts' is also an adjective meaning crazy: 'You're nuts', 'drive someone nuts', 'go nuts'. 'Nut' alone can mean an enthusiast: 'a fitness nut'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a wooden bowl filled with roasted almonds, cashews, walnuts and pistachios on a kitchen counter, a hand scooping out a small handful; close-up at a slight overhead angle, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nʌts/"
       }
     },
     {
       "id": "17",
       "word": "raisin",
       "chinese": "葡萄干",
-      "ipa": "ˈreɪzən",
+      "ipa": "/ˈreɪzn̩/",
       "image": "vocab/snacks/17.webp",
       "analysis": {
-        "sense": "A dried grape, eaten as a sweet snack or used in baking and cereals.",
-        "definition": "A grape dried until it is wrinkled, dark, and concentrated in sweetness; sold in small boxes as a classic lunchbox snack.",
-        "examples": [
-          "She put a small box of raisins in her kid's lunchbox.",
-          "Oatmeal raisin cookies are his favorite."
-        ],
-        "forms": [
-          "raisins"
-        ],
-        "wordFamily": [
-          {
-            "word": "golden raisin",
-            "pos": "noun",
-            "chinese": "金葡萄干"
-          },
-          {
-            "word": "raisin bread",
-            "pos": "noun",
-            "chinese": "葡萄干面包"
-          }
-        ],
-        "synonyms": [
-          "dried grape"
-        ],
-        "antonyms": [
-          "fresh grape"
-        ],
-        "confusables": [
-          "reason"
-        ],
-        "history": "源自古法语 raisin（葡萄，源自拉丁语 racemus 葡萄串）；有趣的是法语里这个词至今指新鲜葡萄，英语借来后专指晒干的那一种。",
-        "mnemonic": "raisin 和 reason 只差一个字母位置：葡萄干（raisin）是吃的，理由（reason）是说的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Raisin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常见；小盒装葡萄干是美国儿童午餐盒的经典单品。"
-        },
+        "translation": "葡萄干",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音用音节性 n，本卡按标准美式 /ˈreɪzən/ 收录。",
+          "explanation": "Yes — 'raisin' is the everyday American word for a dried grape; Americans use it for both dark and golden kinds, where British English often distinguishes 'sultanas'.",
           "evidence": [
-            "美国午餐盒里的 a box of raisins",
-            "燕麦葡萄干饼干 oatmeal raisin cookies"
+            "Americans buy small boxes of raisins for lunchboxes and eat 'oatmeal raisin cookies' and 'raisin bran' cereal.",
+            "Golden raisins are usually called 'golden raisins' in the US; 'sultana' is uncommon.",
+            "Figuratively, 'shriveled like a raisin' is a common comparison for wrinkled skin or fingers after a bath."
           ]
         },
+        "terms": [
+          {
+            "term": "raisin",
+            "chinese": "葡萄干",
+            "ipa": "/ˈreɪzən/",
+            "originalMeaning": "A grape that has been dried until it is dark, wrinkled, chewy and concentrated in sweetness, eaten as a snack or used in baking and cereals.",
+            "synonyms": [
+              "dried grape",
+              "sultana",
+              "golden raisin"
+            ],
+            "antonyms": [
+              "grape"
+            ],
+            "examples": [
+              "He picks every raisin out of his trail mix.",
+              "My fingers look like raisins after a long bath."
+            ],
+            "historicalEvolution": "From Old French 'raisin' (grape), from Latin 'racemus' (a cluster of grapes). English narrowed it to the dried grape by the 1300s, while French still uses it for fresh grapes."
+          },
+          {
+            "term": "oatmeal raisin cookie",
+            "chinese": "燕麦葡萄干曲奇",
+            "ipa": "/ˌoʊtmil ˈreɪzən ˌkʊki/",
+            "originalMeaning": "A chewy cookie made with rolled oats and raisins, often spiced with cinnamon; a classic American cookie sometimes joked about as a disappointing look-alike of chocolate chip.",
+            "synonyms": [
+              "oatmeal cookie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I thought it was a chocolate chip cookie, but it was oatmeal raisin.",
+              "My dad's favorite is a soft oatmeal raisin cookie with coffee."
+            ],
+            "historicalEvolution": "Oat cookies spread in the US in the late 1800s and early 1900s; recipes for oatmeal raisin cookies were popularized on oat packaging in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈreɪ zən",
-          "fastIpa": "ˈreɪzən",
-          "notes": "重音在第一音节；第二音节弱读 /zən/——海报用音节性 n 标记，本卡按标准美式写作 /ˈreɪzən/。"
+          "slowIpa": "/ˈreɪ.zən/",
+          "fastIpa": "/ˈreɪzn̩/",
+          "carefulSpeakerGuide": "Two syllables: RAY-zun, stress on the first. The s is voiced as z; the second syllable is a weak syllabic n, not 'sin'.",
+          "fastSpeechFeatures": [
+            "The second syllable becomes a syllabic n: /ˈreɪzn̩/.",
+            "The z stays voiced; 'race-in' with s is a common error."
+          ],
+          "intonationAndChunking": "Alone it falls: RAI-sin↘. In 'oatmeal RAISin cookie' the stress falls on raisin; in 'a box of RAIsins' it falls on raisins.",
+          "keyDifference": "Say RAY-zn with z and a reduced second syllable; 'ree-sin' or 'ray-sin' with s sounds wrong."
         },
-        "usageNotes": "raisin 是 dried fruit（干果）的一种：特指葡萄晒成的干。golden raisin 是浅色的金葡萄干。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "raisin",
+              "explanation": "Plural 'raisins': 'a box of raisins', 'a handful of raisins'. As a modifier the singular is used: 'raisin bread', 'oatmeal raisin cookies', 'raisin bran'. Related: 'prune' (dried plum), 'currant' (small dried grape in baking)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a child at a school cafeteria table pours raisins from a small plain cardboard box into her palm, a lunchbox open in front of her; close-up, bright even indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈreɪzn̩/"
       }
     },
     {
       "id": "18",
       "word": "marshmallow",
       "chinese": "棉花糖",
-      "ipa": "ˈmɑrʃˌmɛloʊ",
+      "ipa": "/ˈmɑrʃməloʊ/",
       "image": "vocab/snacks/18.webp",
       "analysis": {
-        "sense": "A soft, spongy, sweet candy made from whipped sugar, often roasted over a fire or floated in hot chocolate.",
-        "definition": "A pillowy white candy with a spongy texture; Americans roast marshmallows over campfires for s'mores and drop mini ones into hot chocolate.",
-        "examples": [
-          "We roasted marshmallows over the campfire.",
-          "She put mini marshmallows in her hot chocolate."
-        ],
-        "forms": [
-          "marshmallows"
-        ],
-        "wordFamily": [
-          {
-            "word": "s'more",
-            "pos": "noun",
-            "chinese": "烤棉花糖巧克力夹心饼"
-          },
-          {
-            "word": "marshmallow fluff",
-            "pos": "noun",
-            "chinese": "棉花糖酱"
-          }
-        ],
-        "synonyms": [
-          "spongy candy"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "mellow"
-        ],
-        "history": "源自 marsh（沼泽）加 mallow（锦葵）：古代用生长在沼泽边的药蜀葵根汁做软糖，现代棉花糖改用明胶打发，但老名字被保留了下来。",
-        "mnemonic": "marshmallow 老家在沼泽（marsh）边：用沼泽植物做的软糖，名字里还留着出身。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Marshmallow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常见；篝火、露营和热巧克力是它在美国最典型的出场场景。"
-        },
+        "translation": "棉花软糖；棉花糖",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；读音按美式 /ˈmɑrʃˌmɛloʊ/ 收录，海报标音多处与美式不符，已重标。",
+          "status": "american",
+          "explanation": "Yes — 'marshmallow' is the everyday American word for the soft, spongy white candy; spun-sugar candy, which shares its Chinese name, is 'cotton candy'.",
           "evidence": [
-            "美国露营的 s'mores（棉花糖+巧克力+全麦饼干）",
-            "热巧克力上的 mini marshmallows"
+            "Americans roast marshmallows over campfires to make 's'mores' and float 'mini marshmallows' in hot chocolate.",
+            "Sweet potato casserole topped with marshmallows is a Thanksgiving tradition in many US homes.",
+            "Most Americans say MARSH-mel-oh, with a vowel closer to 'mel' than 'mal'."
           ]
         },
+        "terms": [
+          {
+            "term": "marshmallow",
+            "chinese": "棉花软糖",
+            "ipa": "/ˈmɑrʃˌmɛloʊ/ or /ˈmɑrʃˌmæloʊ/",
+            "originalMeaning": "A soft, spongy, white candy made from sugar, corn syrup and gelatin whipped with air, eaten plain, toasted over a fire or added to hot drinks and desserts.",
+            "synonyms": [
+              "mallow",
+              "mini marshmallows"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids toasted marshmallows over the campfire until they turned golden.",
+              "I like a handful of mini marshmallows in my hot chocolate."
+            ],
+            "historicalEvolution": "From Old English 'merscmealwe', the marsh mallow plant, whose root sap was once whipped with sugar into a medicinal sweet. In the late 1800s gelatin replaced the root, and the candy kept the plant's name."
+          },
+          {
+            "term": "roast marshmallows",
+            "chinese": "烤棉花糖",
+            "ipa": "/ˌroʊst ˈmɑrʃˌmɛloʊz/",
+            "originalMeaning": "To toast marshmallows on a stick over a campfire or flame until the outside is browned and the inside is gooey; a classic American camping activity, often to make s'mores.",
+            "synonyms": [
+              "toast marshmallows"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We roasted marshmallows in the backyard fire pit after dinner.",
+              "She likes to roast marshmallows until they catch fire and turn black."
+            ],
+            "historicalEvolution": "Marshmallow roasts were a popular American social activity by the early 1900s, and the s'mores recipe appeared in Girl Scout publications in the 1920s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɑrʃ ˌmɛ loʊ",
-          "fastIpa": "ˈmɑrʃˌmɛloʊ",
-          "notes": "重音在第一音节；第二音节是 /mɛ/ 不是 /mæ/，词尾读 /oʊ/——海报标音重音、元音和词尾都与美式不符，本卡已订正。"
+          "slowIpa": "/ˈmɑrʃ.ˌmɛl.oʊ/",
+          "fastIpa": "/ˈmɑrʃməloʊ/",
+          "carefulSpeakerGuide": "Three syllables: MARSH-mel-oh, main stress on MARSH. Use a clear American r before sh; the middle vowel is usually 'e' as in 'mellow', though 'mal' as in 'mallow' is also heard; end on the 'oh' glide.",
+          "fastSpeechFeatures": [
+            "The middle vowel often reduces to schwa: /ˈmɑrʃməloʊ/.",
+            "The r and sh blend together: the tongue moves from r straight into sh."
+          ],
+          "intonationAndChunking": "Alone it falls: MARSH-mal-low↘. In 'roast MARSHmallows' the main stress stays on marsh; in 'mini MARSHmallows' likewise.",
+          "keyDifference": "Keep the r in 'marsh' and put the main stress on the first syllable: MARSH-mel-oh, not marsh-MAL-low."
         },
-        "usageNotes": "⚠️ 海报 IPA 错误较多，已全面重标。记住固定搭配 s'more：烤棉花糖夹巧克力和全麦饼干，是美国露营的国民甜点。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "marshmallow",
+              "explanation": "Plural 'marshmallows': 'a bag of marshmallows', 'toast a marshmallow'. Size words in front: 'mini marshmallows', 'jumbo marshmallows'. Used as a modifier: 'marshmallow fluff', 'marshmallow topping'. Not the same as 'cotton candy' (spun sugar)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at night by a crackling campfire, a teenager holds a long stick with a golden-brown toasted marshmallow while friends watch, faces lit orange by the flames; medium close-up, warm firelight against dark trees. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɑrʃməloʊ/"
       }
     },
     {
       "id": "19",
       "word": "lollipop",
       "chinese": "棒棒糖",
-      "ipa": "ˈlɑliˌpɑp",
+      "ipa": "/ˈlɑliˌpɑp/",
       "image": "vocab/snacks/19.webp",
       "analysis": {
-        "sense": "A hard candy on a stick that you lick or suck; a classic children's treat.",
-        "definition": "Hard candy mounted on a small stick, made to be licked slowly; banks and barbershops in the US often hand them out to kids.",
-        "examples": [
-          "The dentist gave the brave kid a lollipop.",
-          "She twirled the lollipop while she talked."
-        ],
-        "forms": [
-          "lollipops"
-        ],
-        "wordFamily": [
-          {
-            "word": "lollipop stick",
-            "pos": "noun",
-            "chinese": "棒棒糖棒"
-          }
-        ],
-        "synonyms": [
-          "sucker（美式同义口语）",
-          "candy on a stick"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "popsicle"
-        ],
-        "history": "词源说法不一，一说来自方言 lolly（舌头）加 pop（啪地塞进嘴里）；20 世纪初美国糖果商把它注册成商标推广，棒棒糖就此成为儿童糖果的代表形象。",
-        "mnemonic": "lollipop 尾巴是 pop：糖在嘴里啪地一含、一路舔着吃，就是棒棒糖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Lollipop' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常见；美国部分地区口语也把棒棒糖叫 sucker。"
-        },
+        "translation": "棒棒糖",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；元音按美式 /ɑ/ 收录，海报为英式 /ɒ/ 标音。",
+          "explanation": "Yes — 'lollipop' is the standard American word for hard candy on a stick; many Americans also say 'sucker', especially in the Midwest and South, while British English often says 'lolly'.",
           "evidence": [
-            "美国理发店和银行给小朋友的 lollipop",
-            "口语同义词 sucker"
+            "American doctors' offices, banks and barbershops famously hand out small lollipops to children.",
+            "'Sucker' is a common regional US synonym; 'lolly' sounds British or Australian, where it can also mean any candy.",
+            "'Lollipop' is used for both small round candies and large swirled ones."
           ]
         },
+        "terms": [
+          {
+            "term": "lollipop",
+            "chinese": "棒棒糖",
+            "ipa": "/ˈlɑliˌpɑp/",
+            "originalMeaning": "A piece of hard candy, usually round or flat, on the end of a small stick, made to be licked or sucked slowly.",
+            "synonyms": [
+              "sucker",
+              "lolly"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse gave my son a lollipop for being brave during his shots.",
+              "She walked around the fair with a huge rainbow swirl lollipop."
+            ],
+            "historicalEvolution": "Recorded from the late 1700s, possibly from northern English dialect 'lolly' (tongue) plus 'pop'; the origin is uncertain. The stick candy as sold today became common in the US in the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɑ li ˌpɑp",
-          "fastIpa": "ˈlɑliˌpɑp",
-          "notes": "重音在第一音节；两个 o 都读美式 /ɑ/——海报用的是英式 /ɒ/，本卡已按美式重标。"
+          "slowIpa": "/ˈlɑ.li.ˌpɑp/",
+          "fastIpa": "/ˈlɑliˌpɑp/",
+          "carefulSpeakerGuide": "Three syllables: LAH-lee-pop, main stress on the first, lighter stress on 'pop'. Both o vowels are the open 'ah' of 'father'; the l's are light at the start of syllables.",
+          "fastSpeechFeatures": [
+            "The final p is often unreleased: /ˈlɑliˌpɑp̚/."
+          ],
+          "intonationAndChunking": "Alone it falls: LOL-li-pop↘. In 'a big LOLlipop' the main stress stays on the first syllable.",
+          "keyDifference": "Use 'ah' for both o's (LAH-lee-pahp); the British rounded 'o' of 'lot' sounds non-American."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式元音，已按美式重标。和 popsicle 区分：lollipop 是硬糖，popsicle 是冰棍。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "lollipop",
+              "explanation": "Plural 'lollipops': 'a lollipop', 'a bag of lollipops'. Verbs: 'lick/suck (on) a lollipop'. The variant spelling 'lollypop' is rare in American English. Regional synonym: 'sucker'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling little boy in a pediatrician's office holds up a bright red round lollipop just handed to him by a nurse; medium close-up at child height, soft clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɑliˌpɑp/"
       }
     },
     {
       "id": "20",
       "word": "gum",
       "chinese": "口香糖",
-      "ipa": "ɡʌm",
+      "ipa": "/ɡʌm/",
       "image": "vocab/snacks/20.webp",
       "analysis": {
-        "sense": "Chewing gum: a soft, flavored substance you chew but do not swallow; sold as sticks, pellets, and bubble gum.",
-        "definition": "A flavored, chewy substance — chewing gum or bubble gum — that you chew for the taste and freshness without swallowing it.",
-        "examples": [
-          "Can I have a piece of gum?",
-          "Bubble gum loses its flavor pretty fast."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "chewing gum",
-            "pos": "noun",
-            "chinese": "口香糖（全称）"
-          },
-          {
-            "word": "bubble gum",
-            "pos": "noun",
-            "chinese": "泡泡糖"
-          },
-          {
-            "word": "gumball",
-            "pos": "noun",
-            "chinese": "球形口香糖"
-          }
-        ],
-        "synonyms": [
-          "chewing gum",
-          "bubble gum"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古埃及语和希腊语 kómmi、拉丁语 gummi，本指树上渗出的树胶；古人嚼树脂清洁牙齿，美国人 19 世纪把云杉树胶和后来的糖胶做成商品口香糖，这个『胶』字就留在了名字里。",
-        "mnemonic": "gum 的本义是『胶』：口香糖就是能嚼的胶——记住来源，嚼起来都更有画面感。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about snacks showing the English word 'Gum' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；单说 gum 在零食语境默认就是口香糖，全称是 chewing gum。"
-        },
+        "translation": "口香糖",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "口香糖的现代商品形态由美国发明并流行全球，chewing gum / bubble gum 都是美式日常说法；词本身美英通用。",
+          "status": "american",
+          "explanation": "Yes — Americans normally say just 'gum' for chewing gum ('Do you have any gum?'), while British speakers more often say 'chewing gum' in full.",
           "evidence": [
-            "美国便利店收银台旁的 packs of gum",
-            "泡泡糖 bubble gum"
+            "Everyday American phrases: 'a piece of gum', 'a stick of gum', 'chew gum'.",
+            "'Bubble gum' is the kind for blowing bubbles, and also a sweet pink flavor.",
+            "Teachers' classic rule is 'No gum in class'; 'gum' also means the flesh around the teeth, so context decides."
           ]
         },
+        "terms": [
+          {
+            "term": "gum",
+            "chinese": "口香糖",
+            "ipa": "/ɡʌm/",
+            "originalMeaning": "Chewing gum: a soft, flavored, rubbery substance chewed for its taste and to freshen breath, but not swallowed; sold in sticks, pellets or pieces.",
+            "synonyms": [
+              "chewing gum",
+              "bubble gum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you have any gum? I just had garlic bread.",
+              "Someone stuck their gum under the desk."
+            ],
+            "historicalEvolution": "From Old French 'gomme', from Latin 'gummi', from Greek 'kommi', probably ultimately from Egyptian; it first meant sticky plant resin. Chewing gum was commercialized in the US in the mid-1800s from spruce resin and later chicle, and Americans shortened the name to 'gum'."
+          },
+          {
+            "term": "chewing gum",
+            "chinese": "口香糖",
+            "ipa": "/ˈtʃuɪŋ ˌɡʌm/",
+            "originalMeaning": "The full name of gum made for chewing; Americans use it in writing, on packaging and in rules, and say 'gum' in conversation.",
+            "synonyms": [
+              "gum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Chewing gum is banned in some schools because kids stick it everywhere.",
+              "Sugar-free chewing gum can help clean your teeth after meals."
+            ],
+            "historicalEvolution": "Recorded in American English from the mid-1800s, when commercial gum went on sale; the short form 'gum' followed quickly."
+          },
+          {
+            "term": "bubble gum",
+            "chinese": "泡泡糖",
+            "ipa": "/ˈbʌbəl ˌɡʌm/",
+            "originalMeaning": "A stretchy kind of chewing gum that can be blown into bubbles, usually pink and very sweet; also used for its flavor and color, and for light, catchy music ('bubblegum pop').",
+            "synonyms": [
+              "gum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My little sister blew a bubble gum bubble so big it popped all over her face.",
+              "The ice cream shop has a bright pink bubble gum flavor."
+            ],
+            "historicalEvolution": "Gum that could be blown into bubbles was developed in Philadelphia in the late 1920s, and its pink color reportedly came from the only food dye on hand; 'bubblegum music' dates from the late 1960s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡʌm",
-          "fastIpa": "ɡʌm",
-          "notes": "单音节；u 读短音 /ʌ/，和海报标音一致。"
+          "slowIpa": "/ˈɡʌm/",
+          "fastIpa": "/ɡʌm/",
+          "carefulSpeakerGuide": "One syllable: GUM. Start with a voiced g; the vowel is the short /ʌ/ of 'cup'; close the lips fully for the final m.",
+          "fastSpeechFeatures": [
+            "In 'a piece of gum', 'of' reduces to /ə/: /ə ˈpis ə ˈɡʌm/."
+          ],
+          "intonationAndChunking": "Alone it falls: GUM↘. In compounds the first word takes the main stress: 'CHEWing gum', 'BUBble gum'; in 'a piece of GUM' gum takes the stress.",
+          "keyDifference": "Use /ʌ/, not 'gahm' or 'goom', and end with a closed-lip m, not n or ng."
         },
-        "usageNotes": "⚠️ 同形异义提醒：《五官描述》主题里的 gum 指『牙龈』，与本卡的『口香糖』是两个完全不同的词义（来源也不同），不要互相替换；零食语境说 a piece/stick of gum。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "gum",
+              "explanation": "Uncountable: 'Do you have any gum?', 'a piece/stick/pack of gum', not 'a gum' in careful speech. Verb: 'chew gum'. Compounds: 'chewing gum', 'bubble gum', 'sugar-free gum', 'nicotine gum'. Separate sense: 'gums' (countable, plural) means the tissue around the teeth."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage girl leaning against a school locker blows a big pink bubble gum bubble while a friend laughs beside her; medium close-up, bright fluorescent hallway light with soft background blur. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡʌm/"
       }
     }
   ]

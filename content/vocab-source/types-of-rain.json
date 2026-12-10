@@ -13,989 +13,1485 @@
       "id": "01",
       "word": "rain",
       "chinese": "雨",
-      "ipa": "reɪn",
+      "ipa": "/reɪn/",
       "image": "vocab/types-of-rain/01.webp",
       "analysis": {
-        "sense": "Water that falls from clouds in drops.",
-        "definition": "Water falling from the sky in drops; the general word for precipitation that is liquid rather than snow or ice.",
-        "examples": [
-          "We stayed inside because of the rain.",
-          "The rain stopped just before the game started."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "rainy",
-            "pos": "adjective",
-            "chinese": "多雨的；下雨的"
-          },
-          {
-            "word": "rainfall",
-            "pos": "noun",
-            "chinese": "降雨量"
-          },
-          {
-            "word": "raincoat",
-            "pos": "noun",
-            "chinese": "雨衣"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "reign",
-          "rein"
-        ],
-        "history": "源自古英语 regn，与德语 Regen 同源，是日耳曼语里最古老的天气词之一，几千年没怎么变样。",
-        "mnemonic": "rain 就是『雨』本雨：下雨是 rain，下雪是 snow，先把这个总称钉牢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'rain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的天气词，日常聊天和天气预报都用；作不可数名词，一般不加 a。"
-        },
+        "translation": "雨；雨水",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报里 rain 也是最常用的总称。",
+          "explanation": "Yes — 'rain' is the universal everyday word for water falling from clouds, as a noun and a verb.",
           "evidence": [
-            "美国天气预报常说 chance of rain（降雨概率）",
-            "rain or shine 是美国人说『风雨无阻』的固定说法"
+            "Forecasts say 'a chance of rain', 'rain likely after noon'.",
+            "Americans most often use the verb: 'It's raining', 'It rained all weekend.'",
+            "Shared with all varieties of English; neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "rain",
+            "chinese": "雨；雨水",
+            "ipa": "/reɪn/",
+            "originalMeaning": "Water that condenses in clouds and falls to the ground in drops; also a period of such weather.",
+            "synonyms": [
+              "rainfall",
+              "precipitation",
+              "showers",
+              "drizzle"
+            ],
+            "antonyms": [
+              "drought",
+              "sunshine"
+            ],
+            "examples": [
+              "The rain started just as we got to the trailhead.",
+              "We could really use some rain; the lawn is completely brown."
+            ],
+            "historicalEvolution": "From Old English 'regn', from a Proto-Germanic root shared with German 'Regen' and Dutch 'regen'. Both the noun and the verb have been in continuous use since Old English."
+          },
+          {
+            "term": "rain check",
+            "chinese": "改天再约；延期",
+            "ipa": "/ˈreɪn ˌtʃɛk/",
+            "originalMeaning": "A promise to accept an invitation at a later time, usually in 'take a rain check'; literally, a ticket stub for a later game when one is rained out. Also a store's voucher for a sold-out sale item.",
+            "synonyms": [
+              "another time",
+              "a raincheck"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm exhausted tonight. Can I take a rain check on dinner?",
+              "The store was out of the sale TVs, so they gave me a rain check."
+            ],
+            "historicalEvolution": "American baseball term from the late 1800s for a ticket stub that let fans return if a game was rained out. By the mid-1900s it meant postponing any invitation."
+          },
+          {
+            "term": "rain or shine",
+            "chinese": "无论晴雨；风雨无阻",
+            "ipa": "/ˌreɪn ɚ ˈʃaɪn/",
+            "originalMeaning": "Whatever the weather, or more broadly, no matter what happens; an event will happen as planned.",
+            "synonyms": [
+              "no matter what",
+              "come what may",
+              "regardless"
+            ],
+            "antonyms": [
+              "weather permitting"
+            ],
+            "examples": [
+              "The farmers market is open every Saturday, rain or shine.",
+              "He walks the dog at six every morning, rain or shine."
+            ],
+            "historicalEvolution": "A rhyming-style pairing recorded from the 1600s; it became a standard phrase on American event notices and posters."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "reɪn",
-          "fastIpa": "reɪn",
-          "notes": "双元音 /eɪ/ 要滑到位，结尾 n 轻收；别读成短促的『瑞恩』两截。"
+          "slowIpa": "/ˈreɪn/",
+          "fastIpa": "/reɪn/",
+          "carefulSpeakerGuide": "One syllable: RAIN, rhyming with 'train'. Start with an American r (tongue pulled back, lips slightly rounded), glide 'ay', end with n.",
+          "fastSpeechFeatures": [
+            "In 'rain or shine' the n links to the reduced 'or': /reɪnɚ ˈʃaɪn/.",
+            "In 'rain check' the n stays alveolar before ch: /ˈreɪn ˌtʃɛk/."
+          ],
+          "intonationAndChunking": "Alone: RAIN↘. In 'It's RAINing' the verb carries the stress; in the compound 'RAIN check' the first word takes it.",
+          "keyDifference": "Use an American r, not l: 'lane' and 'rain' are different words."
         },
-        "usageNotes": "海报标音把双元音写得近似 [reın]，本卡按美式重标 reɪn。rain 是总称，具体多大的雨再用 light / heavy 等词细分。"
+        "grammar": {
+          "structure": "Uncountable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "rain",
+              "explanation": "Usually uncountable: 'heavy rain', 'in the rain', 'a lot of rain'. 'The rains' (plural) means a rainy season, especially in tropical regions. As a verb it uses dummy 'it': 'It's raining', 'It rained hard last night'. Adjective: 'rainy'; compounds: 'raincoat', 'raindrop', 'rainfall'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: people with umbrellas cross a wet city intersection in steady rain, raindrops visible against dark storefronts and reflections on the pavement; wide shot at street level, soft gray daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/reɪn/"
       }
     },
     {
       "id": "02",
       "word": "drizzle",
       "chinese": "毛毛雨",
-      "ipa": "ˈdrɪzəl",
+      "ipa": "/ˈdrɪzl̩/",
       "image": "vocab/types-of-rain/02.webp",
       "analysis": {
-        "sense": "Very light, fine rain with tiny drops.",
-        "definition": "Fine, misty rain made of very small drops that fall slowly and barely wet the ground.",
-        "examples": [
-          "A light drizzle fell all morning.",
-          "It was only drizzling, so we kept walking."
-        ],
-        "forms": [
-          "drizzles",
-          "drizzled",
-          "drizzling"
-        ],
-        "wordFamily": [
-          {
-            "word": "drizzle",
-            "pos": "verb",
-            "chinese": "下毛毛雨；淋洒"
-          },
-          {
-            "word": "drizzly",
-            "pos": "adjective",
-            "chinese": "下着毛毛雨的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sprinkle"
-        ],
-        "history": "可能源自古英语 drēosan（落下、滴落）的指小形式，17 世纪前后以现在的形式流行开来；词源细节学界仍有争论。",
-        "mnemonic": "drizzle 的雨滴细得像雾：dri- 像滴（drip），-zzle 轻轻落下，毛毛雨就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'drizzle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常天气词，也常作动词用（It's drizzling）；比 rain 轻得多，伞可打可不打的程度。"
-        },
+        "translation": "毛毛雨；细雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报说 light drizzle、drizzle and fog 是沿海地区常见搭配。",
+          "explanation": "Yes — Americans use 'drizzle' for very light, fine rain, both as a noun and a verb, and in forecasts.",
           "evidence": [
-            "light drizzle 是美国天气预报的标准说法",
-            "drizzle 是美国西北部描述天气的高频词"
+            "US forecasts: 'patchy drizzle', 'drizzle and fog in the morning'.",
+            "Conversation: 'It's just drizzling, we don't need umbrellas.'",
+            "In cooking, Americans also 'drizzle' oil, syrup, or sauce over food."
           ]
         },
+        "terms": [
+          {
+            "term": "drizzle",
+            "chinese": "毛毛雨；细雨",
+            "ipa": "/ˈdrɪzəl/",
+            "originalMeaning": "Light rain made of very small, closely spaced drops that seem to float rather than fall, often with fog or low clouds.",
+            "synonyms": [
+              "mist",
+              "light rain",
+              "sprinkle"
+            ],
+            "antonyms": [
+              "downpour",
+              "deluge"
+            ],
+            "examples": [
+              "A cold drizzle kept falling all afternoon, so we stayed in and watched movies.",
+              "We finished the hike in a cold drizzle."
+            ],
+            "historicalEvolution": "Recorded from the mid-1500s, probably from Middle English 'drysning' (a falling of dew), related to Old English 'drēosan' (to fall). The exact origin is uncertain."
+          },
+          {
+            "term": "drizzle with",
+            "chinese": "在……上淋",
+            "ipa": "/ˈdrɪzəl wɪð/",
+            "originalMeaning": "In cooking, to pour a thin stream or light drops of liquid such as oil, honey, or sauce over food.",
+            "synonyms": [
+              "sprinkle with",
+              "dribble over",
+              "pour over"
+            ],
+            "antonyms": [
+              "drench",
+              "soak"
+            ],
+            "examples": [
+              "Drizzle the salad with olive oil and a squeeze of lemon.",
+              "She drizzled the pancakes with warm maple syrup."
+            ],
+            "historicalEvolution": "An extension of the weather verb to cooking, comparing a thin stream of liquid to fine rain; common in American recipes since the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdrɪ zəl",
-          "fastIpa": "ˈdrɪzəl",
-          "notes": "两个音节，重音在前：ˈdrɪz-əl。第二个音节是成音节的 /zəl/，不要读成『德里泽』。"
+          "slowIpa": "/ˈdrɪ.zəl/",
+          "fastIpa": "/ˈdrɪzl̩/",
+          "carefulSpeakerGuide": "Two syllables: DRIZ-ul. Stress the first. A tight 'dr' cluster (sounds close to 'jr'), short 'i' as in 'sit', a buzzing z, then a dark l.",
+          "fastSpeechFeatures": [
+            "The second syllable is a syllabic dark l with no clear vowel: /ˈdrɪzl̩/.",
+            "The d before r is often affricated: /ˈdʒrɪzl̩/."
+          ],
+          "intonationAndChunking": "Alone: DRIZ-zle↘. In 'a light DRIZzle' the noun is stressed; in 'DRIZzle it with OIL' both the verb and the object are stressed.",
+          "keyDifference": "Voice the z (not s) and finish with a dark l by raising the back of the tongue; do not add a vowel at the end ('drizzle-uh')."
         },
-        "usageNotes": "海报标音漏了结尾的弱元音，本卡重标 ˈdrɪzəl。drizzle 是持续的细密小雨，sprinkle 更像零星飘几滴。"
+        "grammar": {
+          "structure": "Noun (usually uncountable); also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "drizzle",
+              "explanation": "Usually uncountable ('some drizzle', 'patchy drizzle'), but 'a drizzle' is common for a spell of it or a small amount of liquid ('a drizzle of honey'). As a verb it is regular: 'It's drizzling' (weather, dummy 'it') and 'drizzle sauce over the fish' or 'drizzle the fish with sauce' (cooking). Adjective: 'drizzly'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a light rain jacket walks along a foggy harbor boardwalk, fine mist-like drizzle beading on her hood and railings, boats softly blurred behind; medium shot, flat gray morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdrɪzl̩/"
       }
     },
     {
       "id": "03",
       "word": "sprinkle",
       "chinese": "稀疏小雨",
-      "ipa": "ˈsprɪŋkəl",
+      "ipa": "/ˈsprɪŋkl̩/",
       "image": "vocab/types-of-rain/03.webp",
       "analysis": {
-        "sense": "A very light rain with only a few drops falling.",
-        "definition": "A light scattering of raindrops, so light that it hardly counts as rain; also used as a verb for scattering small drops or bits.",
-        "examples": [
-          "We felt a sprinkle of rain on the walk home.",
-          "It sprinkled for a minute and then stopped."
-        ],
-        "forms": [
-          "sprinkles"
-        ],
-        "wordFamily": [
-          {
-            "word": "sprinkle",
-            "pos": "verb",
-            "chinese": "洒；撒；下零星小雨"
-          },
-          {
-            "word": "sprinkler",
-            "pos": "noun",
-            "chinese": "洒水器；喷淋头"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "drizzle"
-        ],
-        "history": "源自中古荷兰语 sprenkelen（洒水），与英语 spread 的『散开』意象同源；本义就是把水点零星撒开。",
-        "mnemonic": "sprinkle 是『撒』：天上只撒下稀稀拉拉几滴，就是稀疏小雨；往蛋糕上撒糖霜也是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'sprinkle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语里多作动词（It might sprinkle）；名词用法也常见，指零星几滴的程度。"
-        },
+        "translation": "零星小雨；稀疏小雨",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人说 a sprinkle of rain 就是『飘了几滴雨』。",
+          "status": "american",
+          "explanation": "Yes — 'sprinkle' and especially 'It's sprinkling' are typical American ways to describe a few scattered raindrops; British English would more often say 'spitting'.",
           "evidence": [
-            "美国日常口语 It might sprinkle later（待会儿可能飘几滴）",
-            "烘焙里的 sprinkles（糖针）也是同一个『撒』义"
+            "Americans say 'It's just sprinkling' or 'a few sprinkles' when it barely rains; British speakers say 'It's spitting'.",
+            "US forecasts sometimes mention 'a few sprinkles' for very light, scattered rain.",
+            "The plural 'sprinkles' is also the American word for colored candy bits on ice cream and donuts."
           ]
         },
+        "terms": [
+          {
+            "term": "sprinkle",
+            "chinese": "零星小雨；稀疏小雨",
+            "ipa": "/ˈsprɪŋkəl/",
+            "originalMeaning": "A very light rain in which only scattered drops fall; often used as the verb 'It's sprinkling.' More general sense: to scatter small drops or bits over something.",
+            "synonyms": [
+              "drizzle",
+              "spitting",
+              "light shower"
+            ],
+            "antonyms": [
+              "downpour",
+              "deluge"
+            ],
+            "examples": [
+              "It's only a sprinkle, so let's keep playing.",
+              "It started to sprinkle right as we sat down on the patio."
+            ],
+            "historicalEvolution": "From Middle English 'sprenkelen' (late 1300s), probably from Middle Dutch 'sprenkelen' (to sprinkle, spot). The weather sense of a light scattered rain is recorded from the 1600s."
+          },
+          {
+            "term": "sprinkles",
+            "chinese": "彩色糖针；巧克力碎粒",
+            "ipa": "/ˈsprɪŋkəlz/",
+            "originalMeaning": "Tiny colored candy pieces scattered on ice cream, cupcakes, or donuts. The American word; some regions say 'jimmies', and British English says 'hundreds and thousands'.",
+            "synonyms": [
+              "jimmies",
+              "nonpareils"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get a vanilla cone with rainbow sprinkles?",
+              "The kids covered their cupcakes in way too many sprinkles."
+            ],
+            "historicalEvolution": "A 20th-century American use of the plural noun, from the idea of sprinkling them over desserts; 'jimmies' survives regionally around Boston and Philadelphia."
+          },
+          {
+            "term": "a sprinkling of",
+            "chinese": "少量的；零星的",
+            "ipa": "/ə ˈsprɪŋklɪŋ əv/",
+            "originalMeaning": "A small amount or number of something scattered here and there.",
+            "synonyms": [
+              "a handful of",
+              "a smattering of",
+              "a few"
+            ],
+            "antonyms": [
+              "a crowd of",
+              "plenty of"
+            ],
+            "examples": [
+              "The crowd was mostly locals, with a sprinkling of tourists.",
+              "Finish the soup with a sprinkling of fresh parsley."
+            ],
+            "historicalEvolution": "Uses the -ing noun from 'sprinkle' for a small scattered quantity, recorded from the 1400s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsprɪŋ kəl",
-          "fastIpa": "ˈsprɪŋkəl",
-          "notes": "重音在第一音节，中间是 /ŋk/ 连读，结尾 /kəl/ 弱读。"
+          "slowIpa": "/ˈsprɪŋ.kəl/",
+          "fastIpa": "/ˈsprɪŋkl̩/",
+          "carefulSpeakerGuide": "Two syllables: SPRING-kul. Stress the first. Say the 'spr' cluster with no vowel inside it, an 'ng' sound before the k, and end with a dark l.",
+          "fastSpeechFeatures": [
+            "The n before k is pronounced ng: /ŋk/.",
+            "The second syllable is a syllabic dark l: /kl̩/.",
+            "After s, the p is unaspirated: /spr/, not /spʰr/."
+          ],
+          "intonationAndChunking": "Alone: SPRIN-kle↘. In 'It's just SPRINkling' the verb takes the main stress; in 'RAINbow SPRINkles' both words carry beats.",
+          "keyDifference": "Do not break the cluster with vowels ('suh-pu-rinkle'); say 'spr' as one onset, and end with a dark l instead of 'kuh-luh'."
         },
-        "usageNotes": "海报标音漏了结尾弱元音，本卡重标 ˈsprɪŋkəl。sprinkle 比 drizzle 还轻：drizzle 是持续细雨，sprinkle 是零星几滴。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sprinkle",
+              "explanation": "As a weather noun: 'a sprinkle', 'a few sprinkles'. As a verb for weather it takes dummy 'it': 'It's sprinkling.' As a transitive verb: 'sprinkle salt on the fries' or 'sprinkle the fries with salt'. Related noun 'sprinkler' (lawn or fire sprinkler)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family at an outdoor café table glances up at a mostly cloudy sky as a few scattered raindrops dot the tabletop and their arms, sunlight still breaking through; medium shot, soft diffuse light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsprɪŋkl̩/"
       }
     },
     {
       "id": "04",
       "word": "shower",
       "chinese": "阵雨",
-      "ipa": "ˈʃaʊɚ",
+      "ipa": "/ʃaʊɚ/",
       "image": "vocab/types-of-rain/04.webp",
       "analysis": {
-        "sense": "A short period of rain that starts and stops suddenly.",
-        "definition": "A brief fall of rain, often heavy for a few minutes and then stopping, sometimes returning in bursts.",
-        "examples": [
-          "We got caught in a shower on the way to lunch.",
-          "Scattered showers are expected this afternoon."
-        ],
-        "forms": [
-          "showers"
-        ],
-        "wordFamily": [
-          {
-            "word": "shower",
-            "pos": "verb",
-            "chinese": "淋浴；倾泻而下"
-          },
-          {
-            "word": "showery",
-            "pos": "adjective",
-            "chinese": "阵雨不断的"
-          }
-        ],
-        "synonyms": [
-          "rain shower"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tower"
-        ],
-        "history": "源自古英语 scūr（阵雨、暴风雨），与德语 Schauer 同源；『淋浴』义是后来借『水从头顶洒下』的画面引申的。",
-        "mnemonic": "shower 像淋浴头：哗地下一阵又停，阵雨和淋浴共用一个词，画面完全一致。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'shower' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "天气预报高频词，scattered showers（局部阵雨）是固定搭配；日常也指淋浴，靠语境分。"
-        },
+        "translation": "阵雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报里 showers 专指阵雨，和 steady rain（持续降雨）相对。",
+          "explanation": "Yes — 'shower' is the standard forecast word for a brief fall of rain, especially in 'scattered showers'.",
           "evidence": [
-            "美国天气预报固定说法 scattered showers",
-            "April showers bring May flowers 是美国人熟知的谚语"
+            "US forecasts: 'scattered showers', 'showers and thunderstorms likely', 'a passing shower'.",
+            "In conversation Americans also say 'a quick rain' or 'it rained for a bit'; 'shower' leans toward weather-report style.",
+            "Americans also use 'shower' for a party with gifts, such as a 'baby shower' or 'bridal shower' — a different sense."
           ]
         },
+        "terms": [
+          {
+            "term": "shower",
+            "chinese": "阵雨",
+            "ipa": "/ˈʃaʊɚ/",
+            "originalMeaning": "A short period of rain, often fairly heavy, that starts and stops quickly, sometimes coming in several bursts over a day.",
+            "synonyms": [
+              "sprinkle",
+              "squall",
+              "rain shower"
+            ],
+            "antonyms": [
+              "dry spell"
+            ],
+            "examples": [
+              "We ducked into a coffee shop to wait out a passing shower.",
+              "The forecast calls for showers this afternoon, then clearing tonight."
+            ],
+            "historicalEvolution": "From Old English 'scūr' (a shower, storm), related to German 'Schauer'. The weather sense is the original one; the bathing sense came only in the 1800s."
+          },
+          {
+            "term": "scattered showers",
+            "chinese": "零星阵雨；局部阵雨",
+            "ipa": "/ˌskætɚd ˈʃaʊɚz/",
+            "originalMeaning": "A forecast term for short, separate bursts of rain that hit some places and miss others.",
+            "synonyms": [
+              "isolated showers",
+              "passing showers",
+              "spotty rain"
+            ],
+            "antonyms": [
+              "steady rain",
+              "widespread rain"
+            ],
+            "examples": [
+              "Scattered showers are possible this afternoon, so bring a jacket.",
+              "The weekend looks warm with a few scattered showers."
+            ],
+            "historicalEvolution": "Standard weather-report language in 20th-century American and British forecasting, using 'scattered' for activity spread unevenly over an area."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃaʊ ɚ",
-          "fastIpa": "ˈʃaʊɚ",
-          "notes": "双元音 /aʊ/ 后接弱读的 /ɚ/，一共两个音节，重音在前。"
+          "slowIpa": "/ˈʃaʊ.ɚ/",
+          "fastIpa": "/ʃaʊɚ/",
+          "carefulSpeakerGuide": "Two syllables, or nearly one: SHOW-er, with 'show' rhyming with 'cow'. Stress the first, and end with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "Often said as one long syllable: /ʃaʊɚ/ ≈ /ʃaʊr/.",
+            "In 'scattered showers' the t of 'scattered' is flapped: /ˈskæɾɚd ˈʃaʊɚz/."
+          ],
+          "intonationAndChunking": "Alone: SHOW-er↘. In 'SCATtered SHOWers' both words are stressed, the main beat on SHOWers.",
+          "keyDifference": "The first vowel is /aʊ/ as in 'cow', not /oʊ/ as in 'show'; 'shower' and 'show-er' (one who shows) are different."
         },
-        "usageNotes": "海报标音的元音字形失真，本卡重标 ˈʃaʊɚ。shower 强调『一阵一阵、来去突然』，不论雨量大小；持续下的是 rain。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "shower",
+              "explanation": "Plural 'showers', often used in the plural in forecasts ('showers likely'). Prepositions: 'caught in a shower'. As a verb, 'shower' can mean to fall like rain or to give generously: 'Confetti showered the couple', 'They showered her with gifts.' Adjective: 'showery' (weather with frequent showers)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a brief rain shower falls over a suburban park while sunlight already breaks through behind it, a jogger running under the trees with drops visible in the slanting light; wide shot, bright backlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃaʊɚ/"
       }
     },
     {
       "id": "05",
       "word": "downpour",
       "chinese": "倾盆大雨",
-      "ipa": "ˈdaʊnˌpɔr",
+      "ipa": "/ˈdaʊmˌpɔr/",
       "image": "vocab/types-of-rain/05.webp",
       "analysis": {
-        "sense": "A sudden, very heavy fall of rain.",
-        "definition": "A sudden heavy rainstorm in which a lot of rain falls in a short time, soaking everything quickly.",
-        "examples": [
-          "We ran for cover when the downpour started.",
-          "A brief downpour flooded the parking lot."
-        ],
-        "forms": [
-          "downpours"
-        ],
-        "wordFamily": [
-          {
-            "word": "downpouring",
-            "pos": "adjective",
-            "chinese": "倾盆而下的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "pour"
-        ],
-        "history": "down（向下）+ pour（倾倒）拼成的复合词，19 世纪开始流行；字面就是『往下倒』，画面感极强。",
-        "mnemonic": "down + pour = 天上往下倒水，倾盆大雨就是这么来的，不用死记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'downpour' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常和新闻都常用，强调雨来得急、量大；比 heavy rain 更有『瞬间浇透』的感觉。"
-        },
+        "translation": "倾盆大雨；骤雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻报道暴雨时 downpour 是常用词。",
+          "explanation": "Yes — Americans use 'downpour' for a sudden, very heavy rain, in news and in conversation.",
           "evidence": [
-            "美国新闻标题常用 downpour 描述短时强降雨",
-            "caught in a downpour 是『被大雨浇个正着』的固定说法"
+            "News reports: 'Heavy downpours caused flash flooding.'",
+            "Conversation: 'We got caught in a downpour on the way home.'",
+            "Shared with British English; neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "downpour",
+            "chinese": "倾盆大雨；骤雨",
+            "ipa": "/ˈdaʊnˌpɔr/",
+            "originalMeaning": "A sudden, very heavy fall of rain, usually lasting a short time.",
+            "synonyms": [
+              "deluge",
+              "cloudburst",
+              "torrent",
+              "soaker"
+            ],
+            "antonyms": [
+              "drizzle",
+              "sprinkle"
+            ],
+            "examples": [
+              "A sudden downpour sent everyone at the barbecue running for the garage.",
+              "Afternoon downpours are common in Florida in the summer."
+            ],
+            "historicalEvolution": "Formed from 'down' plus 'pour' in the early 1800s, describing rain that seems to be poured down from above."
+          },
+          {
+            "term": "caught in a downpour",
+            "chinese": "遭遇大雨；被大雨淋",
+            "ipa": "/ˌkɑt ɪn ə ˈdaʊnˌpɔr/",
+            "originalMeaning": "Outside without shelter when a sudden heavy rain starts, usually ending up soaked.",
+            "synonyms": [
+              "caught in the rain",
+              "rained on",
+              "soaked"
+            ],
+            "antonyms": [
+              "stayed dry"
+            ],
+            "examples": [
+              "I got caught in a downpour on my bike and showed up to work dripping.",
+              "We were caught in a downpour halfway up the trail."
+            ],
+            "historicalEvolution": "Uses 'caught' in its sense of being surprised by bad weather or circumstances, a pattern found since the 1600s ('caught in a storm')."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdaʊn ˌpɔr",
-          "fastIpa": "ˈdaʊnˌpɔr",
-          "notes": "down 重读、pour 次重读，pour 的元音是 /ɔr/，带儿化色彩。"
+          "slowIpa": "/ˈdaʊn.ˌpɔr/",
+          "fastIpa": "/ˈdaʊmˌpɔr/",
+          "carefulSpeakerGuide": "Two syllables: DOWN-por. Primary stress on DOWN, secondary on POUR. 'Down' rhymes with 'town'; 'pour' rhymes with 'more'.",
+          "fastSpeechFeatures": [
+            "The n assimilates to m before p: /ˈdaʊmˌpɔr/.",
+            "Some Americans say the second syllable with /oʊr/; both are acceptable."
+          ],
+          "intonationAndChunking": "Alone: DOWN-pour↘. In 'a sudden DOWNpour' the noun carries the main beat, on its first syllable.",
+          "keyDifference": "Stress DOWN, not POUR; the compound pattern puts the strong beat on the first part."
         },
-        "usageNotes": "海报标音把双元音和元音都写失真了，本卡重标 ˈdaʊnˌpɔr。downpour 强调突发和量大，持续时间通常不长。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "downpour",
+              "explanation": "Plural 'downpours'. Usually with 'a': 'a sudden downpour', 'a heavy downpour'. Typical verbs: 'get caught in', 'wait out'. Written as one word. The verb phrase is 'pour down' or 'pour': 'It's pouring.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: guests at a backyard barbecue run for cover under a garage as sheets of heavy rain pound the lawn and grill, water splashing off the patio; wide shot, dark stormy daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdaʊmˌpɔr/"
       }
     },
     {
       "id": "06",
       "word": "storm",
       "chinese": "暴风雨",
-      "ipa": "stɔrm",
+      "ipa": "/stɔrm/",
       "image": "vocab/types-of-rain/06.webp",
       "analysis": {
-        "sense": "Bad weather with strong wind and usually heavy rain or snow.",
-        "definition": "A period of violent weather with strong winds and heavy rain, snow, or thunder; also used for any severe weather system.",
-        "examples": [
-          "The storm knocked out power in our neighborhood.",
-          "A winter storm is heading toward the coast."
-        ],
-        "forms": [
-          "storms"
-        ],
-        "wordFamily": [
-          {
-            "word": "stormy",
-            "pos": "adjective",
-            "chinese": "暴风雨的；风浪大的"
-          },
-          {
-            "word": "snowstorm",
-            "pos": "noun",
-            "chinese": "暴风雪"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "calm"
-        ],
-        "confusables": [
-          "form"
-        ],
-        "history": "源自古英语 storm，与德语 Sturm 同源，本义就是『喧闹、骚动』，后来专指恶劣天气。",
-        "mnemonic": "storm 是天气『闹起来』：风雨雷电一起来，就是暴风雨；snowstorm 则是雪版的 storm。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'storm' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与新闻通用总称，前面加 winter / tropical 等词限定类型；比 rainstorm 范围广。"
-        },
+        "translation": "暴风雨；风暴",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国气象部门用 storm 统称各类强天气系统。",
+          "explanation": "Yes — 'storm' is the everyday American word for severe weather with strong wind and rain or snow, and it has many common figurative uses.",
           "evidence": [
-            "美国新闻常用 winter storm / tropical storm",
-            "storm warning（暴风雨警报）是美国气象的固定术语"
+            "Americans use it broadly: 'a big storm', 'winter storm', 'tropical storm', 'snowstorm'.",
+            "US forecasts and the National Weather Service use 'storm' in warnings: 'winter storm warning'.",
+            "Figurative American uses are frequent: 'storm out', 'take by storm', 'weather the storm'."
           ]
         },
+        "terms": [
+          {
+            "term": "storm",
+            "chinese": "暴风雨；风暴",
+            "ipa": "/stɔrm/",
+            "originalMeaning": "A period of violent weather with strong winds and usually heavy rain, snow, hail, or thunder and lightning.",
+            "synonyms": [
+              "tempest",
+              "gale",
+              "squall",
+              "rainstorm"
+            ],
+            "antonyms": [
+              "calm",
+              "fair weather"
+            ],
+            "examples": [
+              "The storm knocked out power for half the town.",
+              "We stayed inside and played board games while the storm passed."
+            ],
+            "historicalEvolution": "From Old English 'storm', from Proto-Germanic 'sturmaz', related to German 'Sturm'. The figurative uses (an outburst, an attack) appear in Middle English."
+          },
+          {
+            "term": "weather the storm",
+            "chinese": "渡过难关；经受住考验",
+            "ipa": "/ˌwɛðɚ ðə ˈstɔrm/",
+            "originalMeaning": "To survive a difficult period without serious harm; literally, a ship coming through a storm intact.",
+            "synonyms": [
+              "ride it out",
+              "pull through",
+              "hang in there"
+            ],
+            "antonyms": [
+              "go under",
+              "collapse"
+            ],
+            "examples": [
+              "The restaurant weathered the storm of the pandemic by switching to takeout.",
+              "We've had a rough year, but we'll weather the storm."
+            ],
+            "historicalEvolution": "From sailing, where 'weather' as a verb meant to come safely through bad weather (1600s); the figurative idiom followed in the 1700s."
+          },
+          {
+            "term": "storm out",
+            "chinese": "愤然离去；气冲冲地走出去",
+            "ipa": "/ˌstɔrm ˈaʊt/",
+            "originalMeaning": "To leave a place quickly and angrily, often noisily.",
+            "synonyms": [
+              "stomp off",
+              "walk out",
+              "flounce out"
+            ],
+            "antonyms": [
+              "stick around"
+            ],
+            "examples": [
+              "He stormed out of the meeting after they cut his budget.",
+              "She stormed out and slammed the door behind her."
+            ],
+            "historicalEvolution": "From the verb 'storm' meaning to rage or move violently (1600s onward); the phrasal verb with 'out' is recorded from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "stɔrm",
-          "fastIpa": "stɔrm",
-          "notes": "元音是 /ɔr/，r 要发出来；别读成『斯道姆』把 r 吞掉。"
+          "slowIpa": "/ˈstɔrm/",
+          "fastIpa": "/stɔrm/",
+          "carefulSpeakerGuide": "One syllable: STORM. Keep 'st' together with no vowel, use the 'or' of 'more', and close with m.",
+          "fastSpeechFeatures": [
+            "After s, the t is unaspirated: /st/.",
+            "The r is fully pronounced before m in American English: /ɔrm/."
+          ],
+          "intonationAndChunking": "Alone: STORM↘. In 'WINter storm' and 'TROPical storm' the stress is on the modifier; in 'STORM OUT' the stronger beat is on OUT.",
+          "keyDifference": "Keep the r (American rhotic): 'storm' is not 'stawm'. Do not insert a vowel before the s ('e-storm')."
         },
-        "usageNotes": "海报标音把元音写成长音，本卡按美式重标 stɔrm。storm 不限于雨，雪、风、雷都可以；只强调雨时用 rainstorm。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "storm",
+              "explanation": "Plural 'storms': 'a storm is coming', 'during the storm'. Compounds: 'thunderstorm', 'snowstorm', 'rainstorm', 'storm drain'. As a verb it is regular: 'storm out/off' (leave angrily), 'storm a building' (attack it). 'Take something by storm' means to quickly become very successful. Adjective: 'stormy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a violent storm lashes a coastal town, palm trees bending in strong wind, rain blowing across the street and waves crashing over a seawall; wide shot, dark gray light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/stɔrm/"
       }
     },
     {
       "id": "07",
       "word": "thunderstorm",
       "chinese": "雷阵雨",
-      "ipa": "ˈθʌndɚˌstɔrm",
+      "ipa": "/ˈθʌndɚˌstɔrm/",
       "image": "vocab/types-of-rain/07.webp",
       "analysis": {
-        "sense": "A storm with thunder, lightning, and usually heavy rain.",
-        "definition": "A storm that produces thunder and lightning, typically with heavy rain, gusty wind, and sometimes hail.",
-        "examples": [
-          "A thunderstorm rolled through just after dinner.",
-          "Severe thunderstorms may bring damaging winds tonight."
-        ],
-        "forms": [
-          "thunderstorms"
-        ],
-        "wordFamily": [
-          {
-            "word": "thunder",
-            "pos": "noun",
-            "chinese": "雷；雷声"
-          },
-          {
-            "word": "thunderous",
-            "pos": "adjective",
-            "chinese": "雷鸣般的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "thunder"
-        ],
-        "history": "thunder（雷）+ storm（暴风雨）的复合词，17 世纪前后成形；thunder 本身源自古英语 þunor，与北欧雷神 Thor 的名字同源。",
-        "mnemonic": "thunder + storm = 带雷的暴风雨，雷阵雨拆开就是答案。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'thunderstorm' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "天气预报和新闻的标准词；severe thunderstorm（强雷暴）是美国气象警报的固定级别说法。"
-        },
+        "translation": "雷暴；雷雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国中西部夏季雷暴频繁，thunderstorm warning 是日常能听到的警报词。",
+          "explanation": "Yes — 'thunderstorm' is the standard American term for a storm with thunder and lightning, used by forecasters and in conversation.",
           "evidence": [
-            "美国气象局发布 severe thunderstorm warning（强雷暴警报）",
-            "夏季午后 thunderstorm 在美国中西部是日常天气话题"
+            "The National Weather Service issues 'severe thunderstorm warnings' and 'watches'.",
+            "In speech Americans often shorten it to 'a storm' or 'thunder and lightning' when the context is clear.",
+            "Summer afternoon thunderstorms are a familiar pattern in much of the US."
           ]
         },
+        "terms": [
+          {
+            "term": "thunderstorm",
+            "chinese": "雷暴；雷雨",
+            "ipa": "/ˈθʌndɚˌstɔrm/",
+            "originalMeaning": "A storm that produces thunder and lightning, usually with heavy rain and gusty wind, sometimes hail.",
+            "synonyms": [
+              "electrical storm",
+              "storm",
+              "thundershower"
+            ],
+            "antonyms": [
+              "clear skies"
+            ],
+            "examples": [
+              "A thunderstorm rolled in just as the fireworks were about to start.",
+              "My dog hides under the bed during thunderstorms."
+            ],
+            "historicalEvolution": "A compound of 'thunder' (Old English 'þunor') and 'storm', recorded from the 1600s."
+          },
+          {
+            "term": "severe thunderstorm warning",
+            "chinese": "强雷暴警报",
+            "ipa": "/səˈvɪr ˈθʌndɚˌstɔrm ˌwɔrnɪŋ/",
+            "originalMeaning": "An official US weather alert that a thunderstorm with damaging winds or large hail is happening or about to happen in a specific area.",
+            "synonyms": [
+              "storm warning",
+              "weather alert"
+            ],
+            "antonyms": [
+              "all clear"
+            ],
+            "examples": [
+              "Our phones all buzzed with a severe thunderstorm warning during the game.",
+              "The pool closed when the county went under a severe thunderstorm warning."
+            ],
+            "historicalEvolution": "A US National Weather Service product formalized in the mid-20th century; a 'watch' means conditions are possible, a 'warning' means a storm is occurring or imminent."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈθʌn dɚ ˌstɔrm",
-          "fastIpa": "ˈθʌndɚˌstɔrm",
-          "notes": "三个音节，重音在 thunder 的第一音节，storm 次重读；th 是咬舌的 /θ/。"
+          "slowIpa": "/ˈθʌn.dɚ.ˌstɔrm/",
+          "fastIpa": "/ˈθʌndɚˌstɔrm/",
+          "carefulSpeakerGuide": "Three syllables: THUN-der-storm. Primary stress on THUN, secondary on STORM. Start with th (tongue between the teeth), not s or f.",
+          "fastSpeechFeatures": [
+            "'thunder' reduces its second syllable to /dɚ/.",
+            "The r of 'thunder' links directly to the s of 'storm': /ˈθʌndɚˌstɔrm/."
+          ],
+          "intonationAndChunking": "Alone: THUN-der-storm↘, with the strongest beat on THUN. In 'a severe THUNderstorm WARNing' the beats fall on THUN and WARN.",
+          "keyDifference": "Make a real /θ/ with the tongue between the teeth; 'sunderstorm' or 'funderstorm' is the most common error."
         },
-        "usageNotes": "海报标音把弱元音写成了 e、本卡重标 ˈθʌndɚˌstɔrm。thunderstorm 必须有雷电，只有大雨没有雷的是 downpour 或 rainstorm。"
+        "grammar": {
+          "structure": "Countable noun (closed compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "thunderstorm",
+              "explanation": "Plural 'thunderstorms'. Written as one word. Typical verbs: 'a thunderstorm hits, rolls in, passes, knocks out power'. Related words: 'thunder' (uncountable), 'thunderclap', 'lightning' (spelled without e, not 'lightening')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bolt of lightning strikes over open farmland under a towering dark storm cloud, heavy rain visible in curtains beneath it, a lone farmhouse in the foreground; wide landscape shot at dusk. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθʌndɚˌstɔrm/"
       }
     },
     {
       "id": "08",
       "word": "cloudburst",
       "chinese": "突降暴雨",
-      "ipa": "ˈklaʊdˌbɝst",
+      "ipa": "/ˈklaʊbˌbɝst/",
       "image": "vocab/types-of-rain/08.webp",
       "analysis": {
-        "sense": "A sudden, very heavy rain that falls in a short time over a small area.",
-        "definition": "An abrupt, intense downpour, as if a cloud had burst open, often causing flash flooding in a small area.",
-        "examples": [
-          "A cloudburst turned the street into a river in minutes.",
-          "The hike was cut short by a sudden cloudburst."
-        ],
-        "forms": [
-          "cloudbursts"
-        ],
-        "wordFamily": [
-          {
-            "word": "burst",
-            "pos": "verb",
-            "chinese": "爆裂；迸发"
-          },
-          {
-            "word": "cloudy",
-            "pos": "adjective",
-            "chinese": "多云的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "downpour"
-        ],
-        "history": "cloud（云）+ burst（爆裂）的复合词，19 世纪美国西部报道山洪时流行起来，画面是『云一下子爆开』。",
-        "mnemonic": "cloud + burst：云爆了，水全砸下来，就是突降暴雨。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'cloudburst' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏新闻和书面语，日常口语更常说 downpour；强调『毫无预兆、瞬间倾泻』。"
-        },
+        "translation": "突降暴雨；骤雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国西部山区夏季 cloudburst 引发山洪的报道常见。",
+          "explanation": "Yes — Americans understand 'cloudburst', but it is somewhat literary or journalistic; in conversation most say 'downpour' or 'it just opened up'.",
           "evidence": [
-            "美国西部新闻常用 cloudburst 解释突发山洪",
-            "cloudburst 在气象报道中指小范围极端短时强降雨"
+            "Appears in American news and weather writing about sudden flash floods.",
+            "Everyday speech prefers 'downpour', 'a sudden storm', or 'the sky opened up'.",
+            "Meteorologists treat it as an informal term rather than a technical category."
           ]
         },
+        "terms": [
+          {
+            "term": "cloudburst",
+            "chinese": "突降暴雨；骤雨",
+            "ipa": "/ˈklaʊdˌbɝst/",
+            "originalMeaning": "A sudden, extremely heavy rain over a small area for a short time, as if a cloud had burst open; often causes flash flooding. Somewhat literary.",
+            "synonyms": [
+              "downpour",
+              "deluge",
+              "torrent"
+            ],
+            "antonyms": [
+              "drizzle",
+              "sprinkle"
+            ],
+            "examples": [
+              "A cloudburst over the canyon sent a flash flood through the dry creek bed.",
+              "The parade was cut short by a cloudburst that lasted only ten minutes."
+            ],
+            "historicalEvolution": "Formed from 'cloud' plus 'burst' in early 19th-century American English, describing the image of a cloud breaking open and releasing all its water at once."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈklaʊd ˌbɝst",
-          "fastIpa": "ˈklaʊdˌbɝst",
-          "notes": "cloud 重读、burst 次重读；burst 的元音是重读 r 化元音 /ɝ/。"
+          "slowIpa": "/ˈklaʊd.ˌbɝst/",
+          "fastIpa": "/ˈklaʊbˌbɝst/",
+          "carefulSpeakerGuide": "Two syllables: CLOUD-burst. Primary stress on CLOUD, secondary on BURST. 'Cloud' rhymes with 'loud'; 'burst' has the r-colored vowel of 'bird'.",
+          "fastSpeechFeatures": [
+            "The d of 'cloud' assimilates to b or is unreleased before 'burst': /ˈklaʊbˌbɝst/.",
+            "The final t of 'burst' may drop before a consonant in connected speech."
+          ],
+          "intonationAndChunking": "Alone: CLOUD-burst↘. In 'a sudden CLOUDburst' the main beat is on CLOUD.",
+          "keyDifference": "Say /ɝ/ in 'burst' with the tongue curled back (like 'bird'), not /ʌ/ ('bust') or /ɔ/."
         },
-        "usageNotes": "海报标音把双元音和 r 化元音都写失真了，本卡重标 ˈklaʊdˌbɝst。cloudburst 比 downpour 更极端、更局部，常和山洪一起出现。"
+        "grammar": {
+          "structure": "Countable noun (closed compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cloudburst",
+              "explanation": "Plural 'cloudbursts'. Written as one word and usually used with 'a': 'a sudden cloudburst'. Common in the pattern 'a cloudburst over/in [place]'. The phrasal equivalent in speech is 'the sky opened up'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dark, low cloud dumps a dense column of rain over a small desert town while the surrounding hills remain dry and sunlit, muddy water starting to rush down a dirt road; wide landscape shot, dramatic contrasting light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈklaʊbˌbɝst/"
       }
     },
     {
       "id": "09",
       "word": "heavy rain",
       "chinese": "大雨",
-      "ipa": "ˈhɛvi ˌreɪn",
+      "ipa": "/ˌhɛvi ˈreɪn/",
       "image": "vocab/types-of-rain/09.webp",
       "analysis": {
-        "sense": "Rain that falls in large amounts.",
-        "definition": "Rain falling hard and in large quantity, enough to soak clothes quickly and reduce visibility.",
-        "examples": [
-          "Heavy rain is expected through the evening.",
-          "Drive carefully in heavy rain."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "heavily",
-            "pos": "adverb",
-            "chinese": "大量地；沉重地"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "light rain"
-        ],
-        "confusables": [
-          "heavy"
-        ],
-        "history": "heavy 源自古英语 hefig（沉重的），用来形容雨是『分量重』的引申；heavy rain 是英语里最直白的雨量分级说法。",
-        "mnemonic": "heavy 是『重』：雨下得很『重』，就是大雨；和 light rain 正好一对。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'heavy rain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "天气预报和日常都用；rain 一般作不可数名词，多直接说 heavy rain，指一场大雨时也可说 a heavy rain。"
-        },
+        "translation": "大雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报的雨量分级就用 light / moderate / heavy。",
+          "explanation": "Yes — 'heavy rain' is the standard American collocation for rain falling hard and in large amounts; Americans never say 'big rain' in this sense.",
           "evidence": [
-            "美国天气预报固定分级 light, moderate, heavy rain",
-            "heavy rain warning 是美国气象警报用语"
+            "Forecasts and news: 'heavy rain and flooding', 'periods of heavy rain'.",
+            "Conversation more often uses the verb: 'It's raining hard' or 'It's pouring.'",
+            "'Big rain' and 'strong rain', calques from Chinese, sound wrong to Americans."
           ]
         },
+        "terms": [
+          {
+            "term": "heavy rain",
+            "chinese": "大雨",
+            "ipa": "/ˌhɛvi ˈreɪn/",
+            "originalMeaning": "Rain falling hard and in large quantity, enough to soak people quickly, reduce visibility, and sometimes cause flooding. In US weather service terms, roughly more than 0.3 inch an hour.",
+            "synonyms": [
+              "downpour",
+              "pouring rain",
+              "torrential rain"
+            ],
+            "antonyms": [
+              "light rain",
+              "drizzle"
+            ],
+            "examples": [
+              "Heavy rain closed several roads near the river overnight.",
+              "We drove through heavy rain the whole way to the airport."
+            ],
+            "historicalEvolution": "'Heavy' meaning intense or abundant, applied to weather, dates from the 1300s; 'heavy rain' became the standard weather collocation in both British and American English."
+          },
+          {
+            "term": "rain hard",
+            "chinese": "下大雨",
+            "ipa": "/ˌreɪn ˈhɑrd/",
+            "originalMeaning": "To rain heavily; the common conversational verb form, usually 'It's raining hard'.",
+            "synonyms": [
+              "pour",
+              "rain heavily",
+              "come down in buckets"
+            ],
+            "antonyms": [
+              "drizzle",
+              "sprinkle"
+            ],
+            "examples": [
+              "It was raining so hard I could barely see the road.",
+              "It rained hard all night, but the morning was clear."
+            ],
+            "historicalEvolution": "Uses 'hard' as an adverb meaning with great force, a use found since Old English; with weather verbs it is the everyday alternative to 'heavily'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhɛ vi ˌreɪn",
-          "fastIpa": "ˈhɛvi ˌreɪn",
-          "notes": "heavy 重音在第一音节，rain 次重读；heavy 结尾是 /i/，别读成『哈维』。"
+          "slowIpa": "/ˈhɛ.vi ˈreɪn/",
+          "fastIpa": "/ˌhɛvi ˈreɪn/",
+          "carefulSpeakerGuide": "Three syllables: HEV-ee RAIN. The main stress is on RAIN, with a secondary beat on HEV. 'Heavy' has the short 'e' of 'bed' and a real v.",
+          "fastSpeechFeatures": [
+            "The final vowel of 'heavy' glides into the r of 'rain': /ˌhɛviˈreɪn/.",
+            "The v is voiced and short, not a w."
+          ],
+          "intonationAndChunking": "As a phrase: heavy RAIN↘, with the focus on RAIN. When contrasting intensity: 'HEAVY rain, not light rain', the stress moves to HEAVY.",
+          "keyDifference": "Use /v/ (teeth on lip) in 'heavy', and stress RAIN, not HEAVY, in neutral speech."
         },
-        "usageNotes": "海报标音把双元音写失真了，本卡重标 ˈhɛvi ˌreɪn。形容雨大用 heavy，不用 big rain，这是最常见的搭配错误。"
+        "grammar": {
+          "structure": "Noun phrase: adjective + uncountable noun",
+          "points": [
+            {
+              "label": "Adjective + noun collocation",
+              "excerpt": "heavy rain",
+              "explanation": "'Rain' is uncountable, so no 'a': 'There was heavy rain overnight', not 'a heavy rain' in most contexts (though 'a heavy rain' is possible for a single episode). The adjective 'heavy' is the standard intensity adjective for rain, snow, and traffic; avoid 'big', 'strong', or 'large'. Adverb form: 'It rained heavily'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: cars with headlights on crawl along a highway in heavy rain, wipers at full speed, spray rising from the tires and visibility low; medium-wide shot from the roadside, dim gray daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌhɛvi ˈreɪn/"
       }
     },
     {
       "id": "10",
       "word": "light rain",
       "chinese": "小雨",
-      "ipa": "ˈlaɪt ˌreɪn",
+      "ipa": "/ˌlaɪʔ ˈreɪn/",
       "image": "vocab/types-of-rain/10.webp",
       "analysis": {
-        "sense": "Rain that falls gently in small amounts.",
-        "definition": "Rain falling lightly, with small drops and low total amount, usually not enough to need an umbrella for long.",
-        "examples": [
-          "Light rain fell on and off all day.",
-          "The forecast calls for light rain in the morning."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "lightly",
-            "pos": "adverb",
-            "chinese": "轻轻地"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "heavy rain"
-        ],
-        "confusables": [
-          "lightning"
-        ],
-        "history": "light（轻）源自古英语 līht，形容雨是『分量轻』；注意别和表示『光亮』的 light 混源——那个源自古英语 lēoht。和 heavy rain 构成英语雨量分级的两端。",
-        "mnemonic": "light 是『轻』：雨下得很轻，就是小雨；记住 light 对 heavy 这一对。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'light rain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "天气预报固定分级词，日常也用；比 drizzle 范围广，不强调雨滴细不细。"
-        },
+        "translation": "小雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国天气预报里 light rain 是正式的雨量等级。",
+          "explanation": "Yes — 'light rain' is the standard American collocation for gentle rain with small drops; 'small rain' would sound wrong.",
           "evidence": [
-            "美国天气预报分级 light / moderate / heavy rain",
-            "light rain showers 是预报里常见的组合说法"
+            "Forecasts and weather apps use 'light rain' constantly: 'Light rain this afternoon.'",
+            "In conversation Americans also say 'It's raining a little' or 'It's just drizzling.'",
+            "Calques like 'small rain' are not used in modern English."
           ]
         },
+        "terms": [
+          {
+            "term": "light rain",
+            "chinese": "小雨",
+            "ipa": "/ˌlaɪt ˈreɪn/",
+            "originalMeaning": "Rain falling gently in small amounts, enough to wet the ground slowly; in US weather service terms, under about a tenth of an inch an hour.",
+            "synonyms": [
+              "drizzle",
+              "sprinkle",
+              "shower"
+            ],
+            "antonyms": [
+              "heavy rain",
+              "downpour"
+            ],
+            "examples": [
+              "There's light rain in the forecast, but it shouldn't cancel the game.",
+              "We walked home in light rain without bothering to open the umbrella."
+            ],
+            "historicalEvolution": "'Light' in the sense of small in amount or force dates from Old English 'leoht'; 'light rain' became the standard opposite of 'heavy rain' in weather language."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlaɪt ˌreɪn",
-          "fastIpa": "ˈlaɪt ˌreɪn",
-          "notes": "light 的双元音 /aɪ/ 要滑满，结尾 t 轻收；别和 lightning（闪电）混读。"
+          "slowIpa": "/ˈlaɪt ˈreɪn/",
+          "fastIpa": "/ˌlaɪʔ ˈreɪn/",
+          "carefulSpeakerGuide": "Two syllables: LIGHT RAIN, with the main stress on RAIN. Start 'light' with a clear l and 'rain' with an American r; they are different sounds.",
+          "fastSpeechFeatures": [
+            "The t of 'light' is glottalized or unreleased before r: /laɪʔ reɪn/.",
+            "The phrase forms one rhythmic unit with the strong beat on RAIN."
+          ],
+          "intonationAndChunking": "Neutral: light RAIN↘. Contrasting: 'just LIGHT rain' puts the stress on LIGHT.",
+          "keyDifference": "Keep l and r distinct in the same phrase: tongue tip touches the ridge for l in 'light', but stays back and free for r in 'rain'."
         },
-        "usageNotes": "海报标音把双元音写失真了，本卡重标 ˈlaɪt ˌreɪn。light rain 是雨量小，drizzle 是雨滴细，两者角度不同。"
+        "grammar": {
+          "structure": "Noun phrase: adjective + uncountable noun",
+          "points": [
+            {
+              "label": "Adjective + noun collocation",
+              "excerpt": "light rain",
+              "explanation": "'Rain' is uncountable, so usually no 'a': 'Light rain is expected.' 'A light rain' is possible for one episode ('A light rain was falling'). 'Light' is the standard low-intensity adjective for rain, snow, and wind; adverb form: 'It's raining lightly.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a cardigan walks a dog along a quiet tree-lined street in light rain, small drops speckling the sidewalk and his shoulders, no umbrella; medium shot, soft overcast light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌlaɪʔ ˈreɪn/"
       }
     },
     {
       "id": "11",
       "word": "moderate rain",
       "chinese": "中雨",
-      "ipa": "ˈmɑdɚət ˌreɪn",
+      "ipa": "/ˌmɑdrət ˈreɪn/",
       "image": "vocab/types-of-rain/11.webp",
       "analysis": {
-        "sense": "Rain that falls at a medium rate, neither light nor heavy.",
-        "definition": "Rain of medium intensity, steady enough to wet the ground and require an umbrella, but not torrential.",
-        "examples": [
-          "Moderate rain is expected this afternoon.",
-          "The trail was muddy after hours of moderate rain."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "moderately",
-            "pos": "adverb",
-            "chinese": "适度地"
-          },
-          {
-            "word": "moderation",
-            "pos": "noun",
-            "chinese": "适度；节制"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "moderate"
-        ],
-        "history": "moderate 源自拉丁语 moderatus（适度的、克制的），与 mode（方式、尺度）同源；中雨就是『尺度适中』的雨。",
-        "mnemonic": "moderate 是『适中』：不大不小，正好是中雨，卡在 light 和 heavy 中间。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'moderate rain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏天气预报用语，日常口语较少说，更多直接说 rain 或 it's raining pretty steadily。"
-        },
+        "translation": "中雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国气象分级里 moderate rain 是 light 与 heavy 之间的正式等级。",
+          "explanation": "Yes, but mostly in weather reports — 'moderate rain' is a forecasting and observation term; in conversation Americans would say 'steady rain' or 'it's raining pretty good'.",
           "evidence": [
-            "美国天气预报用 moderate rain 表示中等雨强",
-            "气象报告里 moderate rainfall 指中等降雨量"
+            "US weather observations and apps report 'moderate rain' as a category between light and heavy.",
+            "Chinese forecasts name this category constantly, but American speakers rarely say \"moderate rain\" in everyday talk.",
+            "Conversational equivalents: 'steady rain', 'a decent amount of rain', 'it's really coming down'."
           ]
         },
+        "terms": [
+          {
+            "term": "moderate rain",
+            "chinese": "中雨",
+            "ipa": "/ˌmɑdɚət ˈreɪn/",
+            "originalMeaning": "Rain of medium intensity, more than light but less than heavy; in US weather service terms, roughly 0.1 to 0.3 inch an hour. A technical, forecast-style term.",
+            "synonyms": [
+              "steady rain",
+              "rain"
+            ],
+            "antonyms": [
+              "light rain",
+              "heavy rain"
+            ],
+            "examples": [
+              "The app says moderate rain until about four, then clearing.",
+              "Moderate rain fell through the night, adding about an inch to the reservoir."
+            ],
+            "historicalEvolution": "From Latin 'moderatus' (kept within measure), via 'moderate' in English from the late 1300s. As a fixed weather category it belongs to 20th-century meteorological reporting."
+          },
+          {
+            "term": "steady rain",
+            "chinese": "持续不断的雨",
+            "ipa": "/ˌstɛdi ˈreɪn/",
+            "originalMeaning": "Rain that keeps falling at a fairly constant rate for a long time, without bursts or breaks; the natural conversational way to describe medium, continuous rain.",
+            "synonyms": [
+              "constant rain",
+              "moderate rain",
+              "soaking rain"
+            ],
+            "antonyms": [
+              "scattered showers",
+              "on-and-off rain"
+            ],
+            "examples": [
+              "A steady rain fell all through the funeral.",
+              "Farmers were glad for two days of steady rain after the dry spell."
+            ],
+            "historicalEvolution": "'Steady' (firm, regular) comes from 'stead' (place) in the 1500s; 'steady rain' is a long-standing descriptive collocation in American and British weather writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɑ dɚ ət ˌreɪn",
-          "fastIpa": "ˈmɑdɚət ˌreɪn",
-          "notes": "moderate 三个音节，重音在第一音节，结尾是弱读的 /ət/；rain 次重读。"
+          "slowIpa": "/ˈmɑ.dɚ.ət ˈreɪn/",
+          "fastIpa": "/ˌmɑdrət ˈreɪn/",
+          "carefulSpeakerGuide": "Four syllables: MOD-er-it RAIN. 'Moderate' as an adjective is stressed on the first syllable and ends in a weak 'it' sound, not 'ate'. Main phrase stress on RAIN.",
+          "fastSpeechFeatures": [
+            "The middle syllable of 'moderate' often drops: /ˈmɑdrət/.",
+            "The final t of 'moderate' is unreleased before r: /ˈmɑdrət̚ ˈreɪn/."
+          ],
+          "intonationAndChunking": "Neutral: moderate RAIN↘. In a forecast list: 'LIGHT rain this morning, MODerate rain this afternoon', the adjectives carry the contrast stress.",
+          "keyDifference": "The adjective ends in /ət/ ('MOD-er-it'); /eɪt/ ('mod-er-ATE') is the verb 'to moderate'."
         },
-        "usageNotes": "海报标音把元音写成长音又失真，本卡重标 ˈmɑdɚət ˌreɪn。moderate rain 多见于预报，日常聊天说中雨一般就说 steady rain。"
+        "grammar": {
+          "structure": "Noun phrase: adjective + uncountable noun",
+          "points": [
+            {
+              "label": "Adjective + noun collocation",
+              "excerpt": "moderate rain",
+              "explanation": "'Rain' is uncountable: 'moderate rain is expected', with no article. 'Moderate' here is an adjective (/ˈmɑdɚət/); the verb 'moderate' (/ˈmɑdəˌreɪt/) means to make or become less extreme. In conversation replace it with 'steady rain' or a verb phrase."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman under a large umbrella waits at a suburban bus stop as steady, medium rain falls in visible lines and forms small puddles along the curb; medium shot, even gray daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌmɑdrət ˈreɪn/"
       }
     },
     {
       "id": "12",
       "word": "pouring rain",
       "chinese": "倾盆大雨",
-      "ipa": "ˈpɔrɪŋ ˌreɪn",
+      "ipa": "/ˌpɔrɪn ˈreɪn/",
       "image": "vocab/types-of-rain/12.webp",
       "analysis": {
-        "sense": "Rain falling very heavily, as if poured from a bucket.",
-        "definition": "Extremely heavy rain coming down in sheets, the kind that soaks you in seconds.",
-        "examples": [
-          "We waited under the awning while the pouring rain passed.",
-          "It was pouring rain when we left the theater."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pour",
-            "pos": "verb",
-            "chinese": "倾倒；倾泻"
-          },
-          {
-            "word": "downpour",
-            "pos": "noun",
-            "chinese": "倾盆大雨"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "drizzle"
-        ],
-        "confusables": [
-          "pouring"
-        ],
-        "history": "pour 源自中古英语 pouren（倾倒），pouring rain 字面是『正在倾倒的雨』，和口语 it's pouring（雨下得跟倒一样）同源。",
-        "mnemonic": "pour 是『倒』：雨像用水桶往下倒，就是倾盆大雨；it's pouring 是口语版。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'pouring rain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语色彩浓，美国人更常直接说 It's pouring；pouring rain 多作名词短语出现在叙述里。"
-        },
+        "translation": "倾盆大雨；瓢泼大雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语 It's pouring out there 是说大雨的日常句。",
+          "explanation": "Yes — 'pouring rain' is natural American English, and 'It's pouring' is one of the most common ways Americans describe very heavy rain.",
           "evidence": [
-            "美国口语 It's pouring 指雨下得极大",
-            "pouring rain 在新闻叙述中形容倾盆而下的雨势"
+            "Typical phrasing: 'We stood in the pouring rain', 'out in the pouring rain'.",
+            "The verb form is even more common: 'It's pouring outside', 'It's pouring down.'",
+            "Related idiom: 'When it rains, it pours' (bad things come together)."
           ]
         },
+        "terms": [
+          {
+            "term": "pouring rain",
+            "chinese": "倾盆大雨；瓢泼大雨",
+            "ipa": "/ˌpɔrɪŋ ˈreɪn/",
+            "originalMeaning": "Very heavy rain falling continuously, as if poured from a container; used mainly after prepositions like 'in' or 'through'.",
+            "synonyms": [
+              "downpour",
+              "heavy rain",
+              "torrential rain"
+            ],
+            "antonyms": [
+              "drizzle",
+              "light rain"
+            ],
+            "examples": [
+              "The fans stayed in their seats through the pouring rain.",
+              "I changed a flat tire in the pouring rain last night."
+            ],
+            "historicalEvolution": "From 'pour' (Middle English 'pouren', origin uncertain) used of heavy rain since the 1600s; the present-participle adjective 'pouring' before 'rain' is recorded from the 1700s."
+          },
+          {
+            "term": "it's pouring",
+            "chinese": "雨下得很大",
+            "ipa": "/ɪts ˈpɔrɪŋ/",
+            "originalMeaning": "It is raining very heavily; the everyday conversational way to say this. Often extended to 'pouring down'.",
+            "synonyms": [
+              "it's coming down",
+              "it's raining cats and dogs",
+              "it's bucketing"
+            ],
+            "antonyms": [
+              "it's sprinkling",
+              "it's drizzling"
+            ],
+            "examples": [
+              "Grab an umbrella, it's pouring.",
+              "It's pouring, so let's just order delivery."
+            ],
+            "historicalEvolution": "The intransitive weather use of 'pour' with dummy 'it' dates from the early 1700s."
+          },
+          {
+            "term": "when it rains, it pours",
+            "chinese": "祸不单行",
+            "ipa": "/wɛn ɪt ˈreɪnz ɪt ˈpɔrz/",
+            "originalMeaning": "When one bad thing happens, other bad things tend to happen at the same time.",
+            "synonyms": [
+              "misfortunes never come singly",
+              "one thing after another"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My car broke down, then my laptop died. When it rains, it pours.",
+              "The day after he lost his job, his landlord raised the rent; when it rains, it pours."
+            ],
+            "historicalEvolution": "Adapted from the 18th-century proverb 'it never rains but it pours'; the American wording was popularized by the Morton Salt slogan in 1914."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɔ rɪŋ ˌreɪn",
-          "fastIpa": "ˈpɔrɪŋ ˌreɪn",
-          "notes": "pouring 重音在第一音节，元音 /ɔr/ 带儿化；rain 次重读。"
+          "slowIpa": "/ˈpɔr.ɪŋ ˈreɪn/",
+          "fastIpa": "/ˌpɔrɪn ˈreɪn/",
+          "carefulSpeakerGuide": "Three syllables: POUR-ing RAIN, main stress on RAIN. 'Pour' rhymes with 'more', with the r fully pronounced. Two r sounds close together: keep both.",
+          "fastSpeechFeatures": [
+            "The -ing often reduces to /ɪn/: /ˌpɔrɪn ˈreɪn/.",
+            "In 'it's pouring' the t and s cluster: /ɪts/."
+          ],
+          "intonationAndChunking": "In the POURing RAIN↘, both words strong, RAIN strongest; in 'It's POURing!' the stress and fall are on POUR.",
+          "keyDifference": "Pronounce the r in 'pour' fully, and do not confuse it with 'poor' or 'power'."
         },
-        "usageNotes": "海报标音把元音写成长音，本卡重标 ˈpɔrɪŋ ˌreɪn。pouring rain 和 downpour 都指倾盆大雨，前者强调雨势如注，后者强调来得突然。"
+        "grammar": {
+          "structure": "Noun phrase: participle adjective + uncountable noun",
+          "points": [
+            {
+              "label": "Participle adjective",
+              "excerpt": "pouring rain",
+              "explanation": "'Pouring' is a present participle used as an adjective. The phrase normally takes 'the' after a preposition: 'in the pouring rain', 'through the pouring rain'. As a verb, 'pour' with dummy 'it' describes heavy rain: 'It's pouring', 'It poured all night.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a soaked young man in a T-shirt jogs across a parking lot through pouring rain, water streaming off his hair and bouncing off car roofs; medium shot, dim stormy light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌpɔrɪn ˈreɪn/"
       }
     },
     {
       "id": "13",
       "word": "torrential rain",
       "chinese": "滂沱大雨",
-      "ipa": "təˈrɛnʃəl ˌreɪn",
+      "ipa": "/təˈrɛnʃl̩ ˈreɪn/",
       "image": "vocab/types-of-rain/13.webp",
       "analysis": {
-        "sense": "Extremely heavy rain falling fast, like a rushing torrent.",
-        "definition": "Rain falling in such volume and speed that it resembles a torrent, often causing flooding.",
-        "examples": [
-          "Torrential rain flooded roads across the county.",
-          "The match was postponed because of torrential rain."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "torrent",
-            "pos": "noun",
-            "chinese": "激流；洪流"
-          },
-          {
-            "word": "torrentially",
-            "pos": "adverb",
-            "chinese": "如激流般地"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "drizzle"
-        ],
-        "confusables": [
-          "torrent"
-        ],
-        "history": "torrential 来自 torrent（激流），源自拉丁语 torrens（奔涌的水流）；滂沱大雨就是『下成了激流』的雨。",
-        "mnemonic": "torrent 是激流，torrential rain 就是雨下得像激流一样冲，滂沱二字当之无愧。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'torrential rain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏新闻和书面语，日常口语说 pouring rain 或 downpour 就够了；torrential 显得更正式、更严重。"
-        },
+        "translation": "滂沱大雨；暴雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻报道洪灾时 torrential rain 是高频词。",
+          "explanation": "Yes — 'torrential rain' is natural American English, but it belongs to news and weather reporting rather than casual speech.",
           "evidence": [
-            "美国新闻用 torrential rain 描述致洪暴雨",
-            "torrential downpour 是报道中的加强说法"
+            "US news: 'Torrential rain triggered flash flooding across the region.'",
+            "In conversation Americans would say 'It's pouring' or 'It's coming down in buckets.'",
+            "Common pairings in reporting: 'torrential rain and flooding', 'torrential downpours'."
           ]
         },
+        "terms": [
+          {
+            "term": "torrential rain",
+            "chinese": "滂沱大雨；暴雨",
+            "ipa": "/təˈrɛnʃəl ˈreɪn/",
+            "originalMeaning": "Extremely heavy rain falling so fast and in such volume that it resembles a rushing stream, often causing flooding. Used mainly in news and formal writing.",
+            "synonyms": [
+              "downpour",
+              "deluge",
+              "pouring rain"
+            ],
+            "antonyms": [
+              "drizzle",
+              "light rain"
+            ],
+            "examples": [
+              "Torrential rain flooded the subway stations during the morning commute.",
+              "The hurricane brought torrential rain to the Gulf Coast."
+            ],
+            "historicalEvolution": "From 'torrent' (a fast, violent stream), from Latin 'torrens', 'torrentem' (rushing, roaring; originally burning). 'Torrential' appears in the mid-1800s, and 'torrential rain' quickly became a fixed collocation."
+          },
+          {
+            "term": "torrent",
+            "chinese": "急流；洪流；连珠炮般的一连串",
+            "ipa": "/ˈtɔrənt/",
+            "originalMeaning": "A violent, fast-moving stream of water; figuratively, a sudden flood of words, emotion, or criticism.",
+            "synonyms": [
+              "flood",
+              "deluge",
+              "stream",
+              "barrage"
+            ],
+            "antonyms": [
+              "trickle"
+            ],
+            "examples": [
+              "Rain turned the hiking trail into a muddy torrent.",
+              "The announcement set off a torrent of angry comments online."
+            ],
+            "historicalEvolution": "From French 'torrent', from Latin 'torrens' (rushing, of streams), the present participle of 'torrere' (to parch, burn). It entered English in the early 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tə ˈrɛn ʃəl ˌreɪn",
-          "fastIpa": "təˈrɛnʃəl ˌreɪn",
-          "notes": "torrential 重音在第二音节 /ˈrɛn/，第一音节弱读成 /tə/；rain 次重读。"
+          "slowIpa": "/tə.ˈrɛn.ʃəl ˈreɪn/",
+          "fastIpa": "/təˈrɛnʃl̩ ˈreɪn/",
+          "carefulSpeakerGuide": "Four syllables: tuh-REN-shul RAIN. Stress REN in 'torrential' and give the phrase its main beat on RAIN. The 'ti' is pronounced 'sh'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a schwa: /tə/; some speakers say /tɔ/.",
+            "The ending -tial is /ʃəl/, often a syllabic l: /ʃl̩/.",
+            "The dark l links straight into r: /ʃl̩ ˈreɪn/."
+          ],
+          "intonationAndChunking": "Neutral: tor-REN-tial RAIN↘, with beats on REN and RAIN.",
+          "keyDifference": "Stress the second syllable (tor-REN-tial), not the first, even though 'TOR-rent' stresses the first."
         },
-        "usageNotes": "海报标音把弱元音和词尾都写失真了，本卡重标 təˈrɛnʃəl ˌreɪn。torrential rain 是这组词里书面程度最高的，日常别乱用。"
+        "grammar": {
+          "structure": "Noun phrase: adjective + uncountable noun",
+          "points": [
+            {
+              "label": "Adjective + noun collocation",
+              "excerpt": "torrential rain",
+              "explanation": "'Torrential' is a non-gradable intensity adjective: say 'torrential rain', not 'very torrential rain'. It collocates almost only with rain words ('torrential downpour', 'torrential rains'). 'Rain' is uncountable here; the plural 'torrential rains' refers to a period of repeated heavy rain."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: torrential rain pours onto a city street that has become a rushing brown river, cars stranded with water up to their doors and a man wading through holding a backpack over his head; wide shot, dark stormy daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/təˈrɛnʃl̩ ˈreɪn/"
       }
     },
     {
       "id": "14",
       "word": "driving rain",
       "chinese": "风雨交加的雨",
-      "ipa": "ˈdraɪvɪŋ ˌreɪn",
+      "ipa": "/ˌdraɪvɪn ˈreɪn/",
       "image": "vocab/types-of-rain/14.webp",
       "analysis": {
-        "sense": "Rain blown sideways by strong wind.",
-        "definition": "Rain driven by wind so that it hits you almost horizontally and umbrellas barely help.",
-        "examples": [
-          "We walked home through driving rain and gusty wind.",
-          "The driving rain soaked through my jacket in minutes."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "drive",
-            "pos": "verb",
-            "chinese": "驱赶；驾驶"
-          },
-          {
-            "word": "wind-driven",
-            "pos": "adjective",
-            "chinese": "被风吹动的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "driving"
-        ],
-        "history": "driving 在这里不是『驾驶』，而是 drive 的古义『驱赶、逼迫』：雨被风赶着横扫过来，故名 driving rain。",
-        "mnemonic": "driving rain 不是『开车的雨』，是被风『赶』着横扫的雨，伞都挡不住的那种。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'driving rain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻和文学描写常用，日常口语会说 rain was blowing sideways；强调风雨交加、雨势横扫。"
-        },
+        "translation": "被风吹得斜打的大雨；疾风骤雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻描写风暴时 driving rain 是固定搭配。",
+          "explanation": "Yes — 'driving rain' is understood in American English, but it is mostly a writing and news term; in speech Americans say 'the rain was coming in sideways'.",
           "evidence": [
-            "美国新闻常用 driving rain 描写风暴中的横扫雨势",
-            "wind-driven rain 是气象报道的同义说法"
+            "Common in American journalism and novels: 'in the driving rain', 'through driving rain and wind'.",
+            "Conversation: 'It was raining sideways' or 'wind-driven rain'.",
+            "'Driving' here means forced along by wind, not anything to do with cars."
           ]
         },
+        "terms": [
+          {
+            "term": "driving rain",
+            "chinese": "被风吹得斜打的大雨；疾风骤雨",
+            "ipa": "/ˌdraɪvɪŋ ˈreɪn/",
+            "originalMeaning": "Heavy rain blown hard by strong wind so that it falls at a steep slant or nearly sideways, making umbrellas almost useless. Mainly written or journalistic.",
+            "synonyms": [
+              "wind-driven rain",
+              "lashing rain",
+              "sideways rain"
+            ],
+            "antonyms": [
+              "gentle rain",
+              "drizzle"
+            ],
+            "examples": [
+              "The marathon runners pushed on through driving rain and forty-mile-an-hour gusts.",
+              "Reporters stood on the beach in the driving rain as the hurricane approached."
+            ],
+            "historicalEvolution": "Uses an old sense of 'drive' (to be carried along violently by wind or current) known since Middle English; 'driving rain' and 'driving snow' appear in English writing from the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdraɪ vɪŋ ˌreɪn",
-          "fastIpa": "ˈdraɪvɪŋ ˌreɪn",
-          "notes": "driving 重音在第一音节，双元音 /aɪ/ 滑满；rain 次重读。"
+          "slowIpa": "/ˈdraɪ.vɪŋ ˈreɪn/",
+          "fastIpa": "/ˌdraɪvɪn ˈreɪn/",
+          "carefulSpeakerGuide": "Three syllables: DRY-ving RAIN, main stress on RAIN. Make a true v in 'driving', and keep the 'dr' cluster tight (it sounds close to 'jr').",
+          "fastSpeechFeatures": [
+            "The -ing can reduce to /ɪn/: /ˈdraɪvɪn/.",
+            "The d in 'dr' is often affricated: /dʒraɪvɪŋ/."
+          ],
+          "intonationAndChunking": "In the DRIVing RAIN↘, with the strongest beat on RAIN.",
+          "keyDifference": "Use /v/, not /w/ or /b/, in the middle of 'driving'."
         },
-        "usageNotes": "⚠️ 海报把 driving rain 译成「狂风暴雨」，本卡订正为「风雨交加的雨」：它强调雨被风吹得横扫，不一定伴随雷电。海报标音把双元音写失真了，本卡重标 ˈdraɪvɪŋ ˌreɪn。"
+        "grammar": {
+          "structure": "Noun phrase: participle adjective + uncountable noun",
+          "points": [
+            {
+              "label": "Participle adjective",
+              "excerpt": "driving rain",
+              "explanation": "'Driving' is a present participle used as an adjective meaning 'blown with force'. Usually after a preposition with 'the': 'in the driving rain', 'through driving rain'. It also pairs with 'snow' and 'wind': 'driving snow'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman leans into fierce wind on a seaside promenade as rain blows almost horizontally, her umbrella turned inside out and her coat flapping; medium shot, dark gray stormy light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdraɪvɪn ˈreɪn/"
       }
     },
     {
       "id": "15",
       "word": "sleet",
       "chinese": "冰粒（冻雨粒）",
-      "ipa": "slit",
+      "ipa": "/slit/",
       "image": "vocab/types-of-rain/15.webp",
       "analysis": {
-        "sense": "Small pellets of ice that fall like rain, formed when raindrops freeze before hitting the ground.",
-        "definition": "In American English, tiny ice pellets that bounce when they land, falling from winter clouds; different from snow and from freezing rain.",
-        "examples": [
-          "Sleet is expected before the snow arrives tonight.",
-          "The sleet stung our faces on the walk to the car."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sleety",
-            "pos": "adjective",
-            "chinese": "下冰粒的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sleep",
-          "sheet"
-        ],
-        "history": "源自中古英语 slete，可能与古挪威语 slydda（雨夹雪）有关；词义在大西洋两岸分了家，美国义专指冰粒。",
-        "mnemonic": "sleet 像 sheet（冰片）的小颗粒：美国说的 sleet 是砸在地上会弹跳的冰粒。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'sleet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "美国冬季天气预报的正式降水类型词，和 snow、freezing rain 并列分报。"
-        },
+        "translation": "冰粒；雨夹雪",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式义项：美国 sleet 指冰粒（冻雨粒）；英式 sleet 指雨夹雪，两边意思不同，赴美看预报要按美式理解。",
+          "explanation": "Yes — but meanings differ: in American usage 'sleet' means small ice pellets that bounce, while in British usage it means a mix of rain and snow.",
           "evidence": [
-            "美国天气预报把 sleet 列为独立降水类型",
-            "美国气象局定义 sleet 为落到地面前已冻结的冰粒"
+            "The US National Weather Service defines sleet as ice pellets: raindrops that freeze before reaching the ground.",
+            "Americans distinguish 'sleet' from 'freezing rain', which falls as liquid and freezes on contact.",
+            "British forecasts use 'sleet' for wet, partly melted snow mixed with rain.",
+            "In casual American speech people sometimes say 'sleet' loosely for any icy winter mix."
           ]
         },
+        "terms": [
+          {
+            "term": "sleet",
+            "chinese": "冰粒；雨夹雪",
+            "ipa": "/slit/",
+            "originalMeaning": "In American English, small, hard, translucent pellets of ice formed when raindrops freeze before reaching the ground; they bounce on landing. In British English, a mix of rain and snow.",
+            "synonyms": [
+              "ice pellets",
+              "wintry mix"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sleet was pinging off the windshield the whole drive home.",
+              "The forecast says rain turning to sleet after midnight."
+            ],
+            "historicalEvolution": "From Middle English 'slete', probably related to Low German 'sloten' (hail); origin not fully certain. The US meteorological definition as ice pellets was standardized in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "slit",
-          "fastIpa": "slit",
-          "notes": "单音节：slit。元音是长 /i/，像 sleep 里的音，词尾 /t/ 要发清。"
+          "slowIpa": "/ˈslit/",
+          "fastIpa": "/slit/",
+          "carefulSpeakerGuide": "One syllable: SLEET. A long, tense 'ee' as in 'see', sandwiched between a clear 'sl' cluster and a short t.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased: /slit̚/.",
+            "The l after s is clear and partially devoiced: /sl̥it/."
+          ],
+          "intonationAndChunking": "Alone: SLEET↘. In 'rain turning to SLEET' the noun is the focus.",
+          "keyDifference": "Use the long tense /i/; with the short /ɪ/ it becomes 'slit'."
         },
-        "usageNotes": "⚠️ 海报把 sleet 译成「雨夹雪」，那是英式义；本卡按美式订正为「冰粒（冻雨粒）」——美国预报里的 sleet 是会弹跳的小冰粒，雨夹雪美国人说 rain-snow mix。海报标音写成长音，本卡重标 slit。"
+        "grammar": {
+          "structure": "Uncountable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sleet",
+              "explanation": "Uncountable: 'some sleet', 'a mix of snow and sleet', never 'a sleet' or 'sleets'. As a verb with dummy 'it': 'It's sleeting.' Adjective: 'sleety'. Do not confuse with 'freezing rain' (liquid that freezes on surfaces) or 'hail' (larger ice balls from thunderstorms)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of tiny ice pellets bouncing off the hood of a dark car and collecting in white granules along the windshield wipers on a gray winter afternoon; shallow depth of field, cold flat light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/slit/"
       }
     },
     {
       "id": "16",
       "word": "hail",
       "chinese": "冰雹",
-      "ipa": "heɪl",
+      "ipa": "/heɪɫ/",
       "image": "vocab/types-of-rain/16.webp",
       "analysis": {
-        "sense": "Balls of ice that fall from storm clouds.",
-        "definition": "Frozen balls or lumps of ice falling from thunderclouds, ranging from pea-size to golf-ball-size and able to damage cars and crops.",
-        "examples": [
-          "Hail the size of quarters dented cars in the storm.",
-          "The thunderstorm dropped hail for ten minutes."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "hailstorm",
-            "pos": "noun",
-            "chinese": "冰雹暴"
-          },
-          {
-            "word": "hailstone",
-            "pos": "noun",
-            "chinese": "冰雹块"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "hale",
-          "hell"
-        ],
-        "history": "源自古英语 hagol，与德语 Hagel 同源，是日耳曼语里指冰雹的老词；打招呼的 hail（欢呼）是另一个词源。",
-        "mnemonic": "hail 和 hell 只差一个音：冰雹砸下来像地狱一样疼，记住 hail 是冰雹。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'hail' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "天气预报和新闻常用，常报尺寸（pea-size hail 豌豆大小）；日常也懂。"
-        },
+        "translation": "冰雹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国中部冰雹多发，预报里 hail size 是固定报告项。",
+          "explanation": "Yes — 'hail' is the standard American word for balls of ice falling from thunderstorms, used by forecasters and in conversation.",
           "evidence": [
-            "美国天气预报报告 hail 的尺寸如 quarter-size",
-            "severe thunderstorm 警报常提 damaging hail"
+            "US weather reports compare hail sizes to familiar objects: 'pea-size', 'quarter-size', 'golf-ball-size hail'.",
+            "Insurance and auto talk: 'hail damage', 'a hailstorm totaled my car'.",
+            "Shared with British English; the noun is uncountable, while individual pieces are 'hailstones'."
           ]
         },
+        "terms": [
+          {
+            "term": "hail",
+            "chinese": "冰雹",
+            "ipa": "/heɪl/",
+            "originalMeaning": "Balls or lumps of ice that fall from strong thunderstorms, ranging from pea-size to larger than a baseball, sometimes damaging cars, roofs, and crops.",
+            "synonyms": [
+              "hailstones"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The hail dented every car in the parking lot.",
+              "We heard hail hammering on the skylight for about five minutes."
+            ],
+            "historicalEvolution": "From Old English 'hægl', 'hagol', related to German 'Hagel'. The figurative use for a shower of objects ('a hail of bullets') appears in the 1500s. The verb 'hail' meaning to greet or call to is a separate word."
+          },
+          {
+            "term": "hailstorm",
+            "chinese": "雹暴；冰雹天气",
+            "ipa": "/ˈheɪlˌstɔrm/",
+            "originalMeaning": "A storm in which hail falls, often briefly and violently.",
+            "synonyms": [
+              "hail",
+              "severe storm"
+            ],
+            "antonyms": [
+              "clear weather"
+            ],
+            "examples": [
+              "A hailstorm wiped out half the vineyard's crop in one afternoon.",
+              "Body shops get busy after every big hailstorm in Denver."
+            ],
+            "historicalEvolution": "A compound of 'hail' and 'storm', recorded from the 1600s."
+          },
+          {
+            "term": "a hail of",
+            "chinese": "一阵密集的；雨点般的",
+            "ipa": "/ə ˈheɪl əv/",
+            "originalMeaning": "A large number of things coming at once, like falling hail, especially bullets, stones, or criticism.",
+            "synonyms": [
+              "a barrage of",
+              "a shower of",
+              "a volley of",
+              "a torrent of"
+            ],
+            "antonyms": [
+              "a trickle of"
+            ],
+            "examples": [
+              "The suspect was stopped in a hail of gunfire.",
+              "The CEO left the stage amid a hail of boos."
+            ],
+            "historicalEvolution": "A figurative use of the noun recorded since the 1500s, picturing objects falling as thickly and violently as hailstones."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "heɪl",
-          "fastIpa": "heɪl",
-          "notes": "双元音 /eɪ/ 滑满，结尾 l 轻收；别读成 hell。"
+          "slowIpa": "/ˈheɪl/",
+          "fastIpa": "/heɪɫ/",
+          "carefulSpeakerGuide": "One syllable: HAIL, the same as 'hale'. A breathy h, the glide 'ay', and a dark l with the back of the tongue raised.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /heɪɫ/, and some speakers add a slight schwa glide: /ˈheɪəɫ/.",
+            "In 'a hail of' the l links into the reduced 'of': /ə ˈheɪləv/."
+          ],
+          "intonationAndChunking": "Alone: HAIL↘. In 'golf-ball-size HAIL' the noun is the focus; in the compound 'HAILstorm' the first part is stressed.",
+          "keyDifference": "Pronounce the initial h as a light breath, not the rough, scraping Mandarin-style h made at the back of the mouth, and end with a dark l rather than dropping it (\"hay\")."
         },
-        "usageNotes": "海报标音把双元音写失真了，本卡重标 heɪl。hail 是雷暴云里形成的冰球，和 sleet 的小冰粒不是一回事，个头大得多。"
+        "grammar": {
+          "structure": "Uncountable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "hail",
+              "explanation": "Uncountable for the weather ('some hail', 'large hail'); for individual pieces use 'hailstones'. As a weather verb it takes dummy 'it': 'It hailed for ten minutes.' Figurative singular countable use: 'a hail of bullets'. The unrelated verb 'hail' means to call to or greet ('hail a cab') or to praise ('hailed as a hero')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: white hailstones the size of marbles bounce off a green lawn and a wooden deck while a family watches through a sliding glass door; medium-wide shot, dark stormy daylight with the stones sharply lit. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/heɪɫ/"
       }
     },
     {
       "id": "17",
       "word": "rainstorm",
       "chinese": "暴风雨",
-      "ipa": "ˈreɪnˌstɔrm",
+      "ipa": "/ˈreɪnˌstɔrm/",
       "image": "vocab/types-of-rain/17.webp",
       "analysis": {
-        "sense": "A storm with heavy rain and strong wind.",
-        "definition": "A period of heavy rain with strong wind, more focused on the rain than a general storm.",
-        "examples": [
-          "A rainstorm flooded the underpass overnight.",
-          "We lost power during the rainstorm."
-        ],
-        "forms": [
-          "rainstorms"
-        ],
-        "wordFamily": [
-          {
-            "word": "rain",
-            "pos": "noun",
-            "chinese": "雨"
-          },
-          {
-            "word": "storm",
-            "pos": "noun",
-            "chinese": "暴风雨"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "storm"
-        ],
-        "history": "rain + storm 的复合词，19 世纪前后成形；字面就是『带雨的暴风』，把 storm 的范围收窄到雨上。",
-        "mnemonic": "rain + storm：以雨为主的暴风雨，就是 rainstorm。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'rainstorm' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻和日常都用；比 storm 更具体，听者立刻知道主要是大雨加风。"
-        },
+        "translation": "暴雨；大雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻报道暴雨灾害时 rainstorm 常用。",
+          "explanation": "Yes — 'rainstorm' is a natural American word for a storm marked mainly by heavy rain rather than snow or thunder.",
           "evidence": [
-            "美国新闻标题常用 rainstorm 描述致灾暴雨",
-            "rainstorm 与 snowstorm 构成对称的一对词"
+            "Used in American news and speech: 'a big rainstorm', 'caught in a rainstorm'.",
+            "Americans often just say 'storm' when the context makes the rain clear.",
+            "Pairs with 'snowstorm', 'hailstorm', and 'thunderstorm' as everyday weather words."
           ]
         },
+        "terms": [
+          {
+            "term": "rainstorm",
+            "chinese": "暴雨；大雨",
+            "ipa": "/ˈreɪnˌstɔrm/",
+            "originalMeaning": "A storm with heavy rain, often with strong wind, in which rain rather than snow, hail, or lightning is the main feature.",
+            "synonyms": [
+              "storm",
+              "downpour",
+              "deluge"
+            ],
+            "antonyms": [
+              "dry spell",
+              "fair weather"
+            ],
+            "examples": [
+              "A rainstorm flooded the basement for the second time this year.",
+              "We sat in the car waiting for the rainstorm to let up."
+            ],
+            "historicalEvolution": "A compound of 'rain' and 'storm', recorded from the early 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈreɪn ˌstɔrm",
-          "fastIpa": "ˈreɪnˌstɔrm",
-          "notes": "rain 重读、storm 次重读；storm 的元音是 /ɔr/。"
+          "slowIpa": "/ˈreɪn.ˌstɔrm/",
+          "fastIpa": "/ˈreɪnˌstɔrm/",
+          "carefulSpeakerGuide": "Two syllables: RAIN-storm. Primary stress on RAIN, secondary on STORM. American r at the start, and the 'or' of 'more' in 'storm'.",
+          "fastSpeechFeatures": [
+            "The n of 'rain' links straight into the s of 'storm' with no pause.",
+            "The t after s is unaspirated: /st/."
+          ],
+          "intonationAndChunking": "Alone: RAIN-storm↘. In 'a heavy RAINstorm' the main beat is on RAIN.",
+          "keyDifference": "Stress the first part (RAIN-storm) as with all such compounds, and keep the r in 'storm'."
         },
-        "usageNotes": "海报标音把双元音和元音都写失真了，本卡重标 ˈreɪnˌstɔrm。rainstorm 和 storm 海报都译「暴风雨」，区别是 rainstorm 明确以雨为主，storm 还可以是雪暴或风暴。"
+        "grammar": {
+          "structure": "Countable noun (closed compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "rainstorm",
+              "explanation": "Plural 'rainstorms'. Written as one word. Usually with 'a': 'a heavy rainstorm', 'during a rainstorm'. Typical verbs: 'a rainstorm hits, passes, lets up'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a heavy rainstorm drenches a suburban street, gutters overflowing and trees swaying, viewed from inside a car with rain streaming down the windshield; medium-wide shot, dark gray daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈreɪnˌstɔrm/"
       }
     },
     {
       "id": "18",
       "word": "squall",
       "chinese": "狂风（常伴雨雪的突发阵风）",
-      "ipa": "skwɔl",
+      "ipa": "/skwɑɫ/",
       "image": "vocab/types-of-rain/18.webp",
       "analysis": {
-        "sense": "A sudden, violent gust of wind, often with rain or snow.",
-        "definition": "A brief, sharp burst of strong wind that arrives suddenly, frequently bringing a burst of rain or snow with it.",
-        "examples": [
-          "A squall hit the lake and capsized two sailboats.",
-          "Snow squalls made driving dangerous this afternoon."
-        ],
-        "forms": [
-          "squalls"
-        ],
-        "wordFamily": [
-          {
-            "word": "squally",
-            "pos": "adjective",
-            "chinese": "多阵风的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "calm"
-        ],
-        "confusables": [
-          "squalor"
-        ],
-        "history": "可能源自斯堪的纳维亚语的『尖叫、呼啸』一类词，17 世纪航海用语里指突然袭来的狂风；词源细节不完全确定。",
-        "mnemonic": "squall 是风『尖叫』着扑过来：一阵狂风突袭，常裹着雨雪，就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of rain showing the English word 'squall' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "气象和航海术语，日常口语少用；美国冬季的 snow squall（雪飑）警报是公众最常听到的用法。"
-        },
+        "translation": "飑；狂风暴雨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国气象局发布 snow squall warning 提醒高速上突发白茫茫。",
+          "explanation": "Yes — 'squall' is used in American English, mainly by forecasters, sailors, and in news; most people in conversation would just say 'a sudden storm'.",
           "evidence": [
-            "美国气象局的 snow squall warning 是冬季固定警报",
-            "航海天气预报报告 squalls 指突发阵风"
+            "US weather terms: 'squall line' (a line of thunderstorms), 'snow squall warning'.",
+            "Common in sailing and coastal weather reports.",
+            "Rare in casual speech outside weather contexts."
           ]
         },
+        "terms": [
+          {
+            "term": "squall",
+            "chinese": "飑；狂风暴雨",
+            "ipa": "/skwɔl/",
+            "originalMeaning": "A sudden, violent increase in wind, lasting minutes, often bringing a burst of rain, snow, or sleet. A meteorological and nautical term.",
+            "synonyms": [
+              "gust",
+              "gale",
+              "storm",
+              "blast"
+            ],
+            "antonyms": [
+              "lull",
+              "calm"
+            ],
+            "examples": [
+              "A squall came across the lake and nearly flipped our canoe.",
+              "The forecast warns of snow squalls that could drop visibility to zero."
+            ],
+            "historicalEvolution": "Recorded from the early 1700s as a sailor's word, probably from the earlier verb 'squall' (to scream), perhaps of Scandinavian origin; the link is not certain."
+          },
+          {
+            "term": "squall line",
+            "chinese": "飑线",
+            "ipa": "/ˈskwɔl ˌlaɪn/",
+            "originalMeaning": "A long line of thunderstorms moving together ahead of a cold front, bringing sudden strong winds and heavy rain.",
+            "synonyms": [
+              "line of storms",
+              "storm front"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A squall line moved through Ohio overnight, knocking down trees.",
+              "Forecasters expect a squall line to reach the city by late afternoon."
+            ],
+            "historicalEvolution": "A meteorological term from the early 20th century, adopted widely in US weather forecasting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skwɔl",
-          "fastIpa": "skwɔl",
-          "notes": "元音是 /ɔ/，嘴型圆；开头 skw 三个辅音连读，别加元音垫音。"
+          "slowIpa": "/ˈskwɔl/",
+          "fastIpa": "/skwɑɫ/",
+          "carefulSpeakerGuide": "One syllable: SKWAWL (many Americans say SKWAHL). Begin with 'sk', round the lips for w, open to 'aw' or 'ah', and finish with a dark l.",
+          "fastSpeechFeatures": [
+            "Speakers with the cot-caught merger say /skwɑl/; both forms are standard.",
+            "The final l is dark: /ɫ/.",
+            "After s, the k is unaspirated: /sk/."
+          ],
+          "intonationAndChunking": "Alone: SQUALL↘. In the compound 'SQUALL line' the first word is stressed; in 'snow SQUALLS' the beat is on SQUALLS.",
+          "keyDifference": "Round the lips for /w/ after k (not 'skall' or 'scoll'), and end with a dark l."
         },
-        "usageNotes": "⚠️ 海报把 squall 译成「狂风暴雨」，本卡订正为「狂风（常伴雨雪的突发阵风）」：squall 的核心是突发狂风，雨雪只是常客。海报标音写成长音，本卡重标 skwɔl。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "squall",
+              "explanation": "Plural 'squalls': 'a sudden squall', 'snow squalls'. Adjective: 'squally' (gusty, showery weather). As a verb, 'squall' means to cry loudly, as a baby does ('a squalling infant'), a separate everyday sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dark squall sweeps across a lake, whipping the water into whitecaps and slanting curtains of rain while a small sailboat heels over hard; wide shot from shore, dramatic dark sky with a bright strip of light on the horizon. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skwɑɫ/"
       }
     }
   ]

@@ -1,1319 +1,1899 @@
 {
- "id": "showing-contempt",
- "theme": "各种不屑",
- "themeEn": "Showing Contempt",
- "title": "词汇量暴涨|分类记单词|各种不屑的英语词汇",
- "accent": "amber",
- "sourceKind": "video",
- "sourceLabel": "分类记单词 · 小红书",
- "sourceUrl": "https://www.rednote.com/discovery/item/6b160a1a000000000901fba0?type=video&xsec_token=ABfLGsdkIzUb1Mqo2-xpIZV7poXjfzWFo9I5cVKidbe3Y=&xsec_source=pc_share",
- "words": [
-  {
-   "id": "01",
-   "word": "mock",
-   "chinese": "嘲弄",
-   "ipa": "mɑk",
-   "image": "vocab/showing-contempt/01.webp",
-   "analysis": {
-    "sense": "To make fun of someone or something in a cruel or scornful way; also, an imitation that ridicules the original.",
-    "definition": "To laugh at someone in an unkind way, often by copying what they say or do in a distorted, exaggerated way to make them look foolish.",
-    "forms": [
-     "mocked",
-     "mocking",
-     "mocks"
-    ],
-    "wordFamily": [
-     {
-      "word": "mockery",
-      "pos": "noun",
-      "chinese": "嘲笑、奚落"
-     },
-     {
-      "word": "mocking",
-      "pos": "adjective",
-      "chinese": "嘲弄的"
-     }
-    ],
-    "synonyms": [
-     "ridicule",
-     "jeer",
-     "scoff"
-    ],
-    "antonyms": [
-     "praise",
-     "respect",
-     "admire"
-    ],
-    "confusables": [
-     "mockingbird",
-     "mock-up"
-    ],
-    "examples": [
-     "The other kids mocked his accent until he stopped speaking up in class.",
-     "Don't mock her idea before you've even heard the whole plan."
-    ],
-    "history": "源自古法语 mocquer（嘲笑、愚弄），词源可能与『擤鼻子』的动作有关——对人擤鼻子正是古人表示轻蔑的手势；14 世纪进入英语后一直保留『以模仿取笑』的核心义。",
-    "mnemonic": "mock 的画面是『学人说话取笑』：像鹦鹉一样歪着嘴重复别人的话——模仿得越夸张，嘲弄味越浓。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Mock' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语和新闻里都常见，语气带明显的恶意取笑；正式写作中可用 ridicule 替代。"
+  "id": "showing-contempt",
+  "theme": "各种不屑",
+  "themeEn": "Showing Contempt",
+  "title": "词汇量暴涨|分类记单词|各种不屑的英语词汇",
+  "accent": "amber",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b160a1a000000000901fba0?type=video&xsec_token=ABfLGsdkIzUb1Mqo2-xpIZV7poXjfzWFo9I5cVKidbe3Y=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "mock",
+      "chinese": "嘲弄",
+      "ipa": "/mɑk/",
+      "image": "vocab/showing-contempt/01.webp",
+      "analysis": {
+        "translation": "嘲弄；嘲笑；模仿取笑",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'mock' is the standard American verb for making fun of someone cruelly, especially by imitating them; in casual speech 'make fun of' is even more frequent.",
+          "evidence": [
+            "Everyday American speech prefers 'make fun of' or 'tease'; 'mock' is slightly sharper and common in news, school, and online contexts.",
+            "Strongly associated with mimicking: Americans 'mock someone's accent' or 'mock the way someone walks'.",
+            "The adjective sense ('mock trial', 'mock interview', 'mock draft') is very common in American schools, law, and sports media.",
+            "Same meaning and register in British English; no regional difference."
+          ]
+        },
+        "terms": [
+          {
+            "term": "mock",
+            "chinese": "嘲弄；模仿取笑",
+            "ipa": "/mɑk/",
+            "originalMeaning": "To laugh at or make fun of someone or something unkindly, often by copying their words or manner in an exaggerated way. Neutral register; sharper than 'tease'.",
+            "synonyms": [
+              "make fun of",
+              "ridicule",
+              "taunt",
+              "deride",
+              "imitate"
+            ],
+            "antonyms": [
+              "praise",
+              "respect",
+              "admire"
+            ],
+            "examples": [
+              "A couple of kids on the bus mocked his accent until the driver told them to knock it off.",
+              "Late-night hosts mocked the senator's speech for days."
+            ],
+            "historicalEvolution": "From Old French 'mocquer' (to deride, jeer), of uncertain further origin. It entered English in the 1400s with the sense of deriding someone; the adjective sense 'imitation, not real' grew from the idea of a mocking copy."
+          },
+          {
+            "term": "make a mockery of",
+            "chinese": "使成为笑柄；践踏；嘲弄",
+            "ipa": "/ˌmeɪk ə ˈmɑkəri əv/",
+            "originalMeaning": "To make something such as a process, rule, or institution look foolish or meaningless, usually by abusing it or failing to respect what it stands for.",
+            "synonyms": [
+              "make a joke of",
+              "make a farce of",
+              "undermine",
+              "travesty"
+            ],
+            "antonyms": [
+              "uphold",
+              "honor",
+              "respect"
+            ],
+            "examples": [
+              "Letting the owner's son judge the contest made a mockery of the whole competition.",
+              "Critics said the rushed hearing made a mockery of due process."
+            ],
+            "historicalEvolution": "'Mockery' (from Old French 'moquerie') has meant derisive imitation since the 1400s. The phrase 'make a mockery of' is recorded by the 1800s and is now chiefly used for processes and institutions rather than people."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmɑk/",
+          "fastIpa": "/mɑk/",
+          "carefulSpeakerGuide": "One syllable: MOCK. The vowel is the open American 'ah' as in 'father', not the rounded British 'o'. End with a clear k.",
+          "fastSpeechFeatures": [
+            "Final k is often unreleased before a consonant: 'mocked him' sounds like /mɑkt̚ ɪm/ with a dropped h.",
+            "The past tense 'mocked' ends in a t sound /mɑkt/, not an extra syllable."
+          ],
+          "intonationAndChunking": "In 'they MOCKED him' the verb carries the stress; in 'make a MOCKery of the PROcess' the beats fall on MOCK and the object.",
+          "keyDifference": "Use the open American vowel /ɑ/ (like 'mahk'), and say 'mocked' as one syllable /mɑkt/, not 'mock-ed'."
+        },
+        "grammar": {
+          "structure": "Transitive verb (also an adjective meaning 'imitation' and a rare noun)",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "mock",
+              "explanation": "Regular: mocks, mocked, mocking. Takes a direct object: 'mock someone', 'mock someone for something', 'mock someone's accent'. Do not say 'mock at'. Word family: 'mockery' (noun), 'mocking' (adjective, 'a mocking tone'), 'mock' as an adjective before nouns ('a mock exam', 'mock surprise')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a school hallway, two teenage boys exaggeratedly imitate a classmate's walk behind his back while he looks over his shoulder, hurt; medium shot, fluorescent daylight from windows, natural colors. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mɑk/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地共同的日常嘲弄词。",
-     "evidence": [
-      "美国校园与职场语境里制止嘲笑的高频词，如 Stop mocking him",
-      "美剧里形容模仿取笑的常用动词"
-     ]
+    {
+      "id": "02",
+      "word": "ridicule",
+      "chinese": "奚落",
+      "ipa": "/ˈrɪdəkjul/",
+      "image": "vocab/showing-contempt/02.webp",
+      "analysis": {
+        "translation": "嘲笑；奚落；讥讽",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans use 'ridicule' as both noun and verb for mockery meant to make someone or something look foolish; it is somewhat more formal than 'make fun of'.",
+          "evidence": [
+            "Common in journalism, essays, and discussions of bullying or public figures ('faced public ridicule').",
+            "In casual talk Americans more often say 'make fun of' or 'get laughed at'.",
+            "The noun use is at least as frequent as the verb, especially in 'object of ridicule' and 'fear of ridicule'.",
+            "No difference between American and British usage."
+          ]
+        },
+        "terms": [
+          {
+            "term": "ridicule",
+            "chinese": "嘲笑；奚落",
+            "ipa": "/ˈrɪdəˌkjul/",
+            "originalMeaning": "Unkind words or laughter meant to make a person or idea look stupid; as a verb, to treat someone or something this way. Moderately formal.",
+            "synonyms": [
+              "mockery",
+              "derision",
+              "scorn",
+              "mock",
+              "deride"
+            ],
+            "antonyms": [
+              "praise",
+              "respect",
+              "admiration"
+            ],
+            "examples": [
+              "She was afraid of ridicule, so she never shared her poems with anyone at school.",
+              "People ridiculed the idea of streaming movies over the internet back in the nineties."
+            ],
+            "historicalEvolution": "From French 'ridicule', from Latin 'ridiculum' (a joke), from 'ridere' (to laugh). It entered English in the late 1600s as a noun; the verb followed soon after. 'Ridiculous' comes from the same Latin root."
+          },
+          {
+            "term": "hold up to ridicule",
+            "chinese": "使成为笑柄；公开嘲弄",
+            "ipa": "/ˌhoʊld ˈʌp tə ˈrɪdəˌkjul/",
+            "originalMeaning": "To present someone or something publicly in a way that invites others to laugh at it and see it as foolish.",
+            "synonyms": [
+              "make a laughingstock of",
+              "lampoon",
+              "pillory"
+            ],
+            "antonyms": [
+              "celebrate",
+              "hold up as an example"
+            ],
+            "examples": [
+              "The cartoon held the mayor's new parking rules up to ridicule.",
+              "No teacher should hold a struggling student up to ridicule in front of the class."
+            ],
+            "historicalEvolution": "Built on 'hold up' in its old sense of displaying something for people to see, as in 'hold up as a model'. The pattern 'hold up to ridicule / scorn' is recorded from the 1700s and remains a written, somewhat formal phrase."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈrɪ.də.ˌkjul/",
+          "fastIpa": "/ˈrɪdəkjul/",
+          "carefulSpeakerGuide": "Three syllables: RID-uh-kyool. Primary stress on the first syllable; the middle vowel is a weak schwa; the last syllable is 'kyool' with a y-glide and a dark l.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to a quick schwa: /ˈrɪdə-/.",
+            "Final l is dark (velarized), with the tongue back, not a clear 'l' or an 'o' sound."
+          ],
+          "intonationAndChunking": "In 'faced public RIDicule' and 'an OBject of RIDicule', the first syllable of 'ridicule' carries the beat and the phrase falls after it.",
+          "keyDifference": "Put the stress on RID, not on -cule; many learners say 'ri-di-KYOOL'. Keep the final l instead of dropping it."
+        },
+        "grammar": {
+          "structure": "Uncountable noun; also a regular transitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ridicule",
+              "explanation": "No plural and no 'a': 'face ridicule', 'be an object of ridicule', 'open yourself up to ridicule', 'fear of ridicule'. Do not say 'a ridicule'."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "ridicule",
+              "explanation": "Regular: ridicules, ridiculed, ridiculing. Takes a direct object: 'ridicule someone for something', 'ridicule an idea'. Related adjective: 'ridiculous' (absurd), which describes the thing, not the act of mocking."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a small-town meeting, a nervous young inventor holds a homemade prototype while several adults in folding chairs laugh and point at it; medium-wide shot from the side, warm overhead lighting in a community hall. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɪdəkjul/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "mɑk",
-     "fastIpa": "mɑk",
-     "notes": "只有一个音节；o 在美式英语里读 /ɑ/，别读成英式的 /ɒ/ 长音。"
+    {
+      "id": "03",
+      "word": "disdain",
+      "chinese": "蔑视",
+      "ipa": "/dɪsˈdeɪn/",
+      "image": "vocab/showing-contempt/03.webp",
+      "analysis": {
+        "translation": "蔑视；鄙夷；不屑",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'disdain' is natural American English, mostly in writing and thoughtful speech, for the feeling that someone or something is beneath you.",
+          "evidence": [
+            "Most common as a noun in phrases like 'disdain for' and 'with disdain', which appear often in American news and reviews.",
+            "The verb ('she disdained the offer') sounds literary; Americans more often say 'look down on' in conversation.",
+            "In casual speech 'looking down on' or 'can't stand' carries the same idea.",
+            "Used identically in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "disdain",
+            "chinese": "蔑视；鄙夷",
+            "ipa": "/dɪsˈdeɪn/",
+            "originalMeaning": "The feeling that someone or something is unworthy of your respect or attention; as a verb, to regard or reject with this feeling. Fairly formal.",
+            "synonyms": [
+              "contempt",
+              "scorn",
+              "derision",
+              "condescension"
+            ],
+            "antonyms": [
+              "respect",
+              "admiration",
+              "esteem"
+            ],
+            "examples": [
+              "The waiter looked at our coupon with open disdain.",
+              "He has nothing but disdain for people who cut in line."
+            ],
+            "historicalEvolution": "From Old French 'desdeignier', from Latin 'dedignari' (to reject as unworthy), from 'de-' (reverse) and 'dignari' (to deem worthy). It entered English around 1300 and has kept the sense of treating something as beneath one's dignity."
+          },
+          {
+            "term": "disdain for",
+            "chinese": "对……的蔑视",
+            "ipa": "/dɪsˈdeɪn fɚ/",
+            "originalMeaning": "Contempt directed at a particular person, group, or thing; the usual way to say what the disdain is aimed at.",
+            "synonyms": [
+              "contempt for",
+              "scorn for",
+              "disregard for"
+            ],
+            "antonyms": [
+              "respect for",
+              "admiration for"
+            ],
+            "examples": [
+              "Her disdain for small talk made office parties painful for her.",
+              "The company's disdain for customer complaints eventually cost it a lot of business."
+            ],
+            "historicalEvolution": "The noun 'disdain' has taken 'for' to name its target since at least the 1600s, parallel to 'contempt for' and 'scorn for'. Older texts also used 'disdain of', now rare."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dɪs.ˈdeɪn/",
+          "fastIpa": "/dɪsˈdeɪn/",
+          "carefulSpeakerGuide": "Two syllables: dis-DAIN. Stress the second syllable. The first syllable is short 'dis' with a real s; the second has the diphthong 'ay' and ends in a clear n.",
+          "fastSpeechFeatures": [
+            "The s and d stay distinct; the d is not voiced into the s: /dɪsˈdeɪn/, not /dɪzˈdeɪn/.",
+            "Final n links to a following vowel: 'disdain of' sounds like 'dis-DAY-nuv'."
+          ],
+          "intonationAndChunking": "In 'with open disDAIN' the main stress falls on DAIN at the end of the phrase; in 'disDAIN for SMALL TALK' the object also takes a beat and 'for' reduces to /fɚ/.",
+          "keyDifference": "Stress the second syllable, dis-DAIN, and use the full diphthong /eɪ/ rather than a flat 'en'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun; also a regular transitive verb (formal)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "disdain",
+              "explanation": "No plural: 'disdain for something', 'with disdain', 'open disdain', 'barely concealed disdain'. Adjective: 'disdainful'. Do not say 'a disdain to'."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "disdain",
+              "explanation": "Regular: disdains, disdained. Takes an object or a to-infinitive: 'disdain flattery', 'he disdained to answer'. This use is literary; in speech use 'look down on' or 'refuse to'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an upscale boutique, a well-dressed saleswoman looks down her nose with raised eyebrows at a casually dressed customer holding a worn backpack; medium close shot, soft bright store lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪsˈdeɪn/"
+      }
     },
-    "usageNotes": "mock 既是动词也是名词形容词：a mock exam 是『模拟考试』（中性义，不含嘲弄），要靠语境区分；取笑人时常接具体对象或 mock someone's accent/voice。"
-   }
-  },
-  {
-   "id": "02",
-   "word": "ridicule",
-   "chinese": "奚落",
-   "ipa": "ˈrɪdɪˌkjul",
-   "image": "vocab/showing-contempt/02.webp",
-   "analysis": {
-    "sense": "To mock or make fun of someone or something in a way meant to make them look stupid or worthless.",
-    "definition": "Unkind laughter or criticism that is meant to make a person, idea, or belief look foolish and unworthy of respect.",
-    "forms": [
-     "ridiculed",
-     "ridiculing",
-     "ridicules"
-    ],
-    "wordFamily": [
-     {
-      "word": "ridiculous",
-      "pos": "adjective",
-      "chinese": "荒谬的、可笑的"
-     }
-    ],
-    "synonyms": [
-     "mock",
-     "deride",
-     "taunt"
-    ],
-    "antonyms": [
-     "praise",
-     "respect",
-     "honor"
-    ],
-    "confusables": [
-     "ridiculous"
-    ],
-    "examples": [
-     "He was afraid the proposal would be met with ridicule, so he kept quiet.",
-     "The mayor's plan was ridiculed in every newspaper in town."
-    ],
-    "history": "源自拉丁语 ridiculus（可笑的），来自 ridere（笑）；本义只是『引人发笑』，进入英语后笑里带上了刀，固定为『奚落、嘲笑』，名词和动词同形。",
-    "mnemonic": "ridicule 和 ridiculous 是亲兄弟：把人说到 ridiculous（荒谬可笑）的地步，就是 ridicule（奚落）。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Ridicule' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都可用，语气比 mock 更正式一档；公开场合的奚落常用这个词描述。"
+    {
+      "id": "04",
+      "word": "contempt",
+      "chinese": "轻视",
+      "ipa": "/kənˈtɛmt/",
+      "image": "vocab/showing-contempt/04.webp",
+      "analysis": {
+        "translation": "轻视；蔑视；藐视",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'contempt' is the standard American word for the strong feeling that someone is worthless and beneath respect, and also a common legal term.",
+          "evidence": [
+            "Frequent in American news: 'held in contempt of court', 'held in contempt of Congress'.",
+            "In everyday speech Americans say 'look down on' or 'can't stand', but 'contempt' is normal in serious conversation.",
+            "Relationship research made 'contempt' a familiar word in American self-help talk as a sign a couple is in trouble.",
+            "Same meaning in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "contempt",
+            "chinese": "轻视；蔑视",
+            "ipa": "/kənˈtɛmpt/",
+            "originalMeaning": "A strong feeling that a person or thing is worthless and deserves no respect; also, in law, open disobedience or disrespect toward a court or legislature.",
+            "synonyms": [
+              "scorn",
+              "disdain",
+              "disrespect",
+              "loathing"
+            ],
+            "antonyms": [
+              "respect",
+              "admiration",
+              "esteem"
+            ],
+            "examples": [
+              "She couldn't hide her contempt for the manager who took credit for her work.",
+              "Eye-rolling during an argument is a classic sign of contempt."
+            ],
+            "historicalEvolution": "From Latin 'contemptus', from 'contemnere' (to scorn), formed from 'con-' (intensive) and 'temnere' (to despise). It entered English in the late 1300s; the legal sense of disobeying a court developed by the 1500s."
+          },
+          {
+            "term": "contempt of court",
+            "chinese": "藐视法庭罪",
+            "ipa": "/kənˈtɛmpt əv ˈkɔrt/",
+            "originalMeaning": "The offense of disobeying a court order or showing disrespect to a judge or court proceedings, which can be punished by fines or jail.",
+            "synonyms": [
+              "defiance of the court"
+            ],
+            "antonyms": [
+              "compliance with a court order"
+            ],
+            "examples": [
+              "The judge held the reporter in contempt of court for refusing to name her source.",
+              "If he keeps ignoring the subpoena, he could be found in contempt of court."
+            ],
+            "historicalEvolution": "The concept comes from English common law, where defying the king's courts was treated as defying the king. The phrase is recorded from the 1600s and carried into American law with the rest of the common-law system."
+          },
+          {
+            "term": "beneath contempt",
+            "chinese": "卑鄙至极；令人不齿",
+            "ipa": "/bɪˈniθ kənˈtɛmpt/",
+            "originalMeaning": "So bad or shameful that it does not even deserve contempt; utterly despicable.",
+            "synonyms": [
+              "despicable",
+              "contemptible",
+              "disgraceful",
+              "vile"
+            ],
+            "antonyms": [
+              "admirable",
+              "honorable"
+            ],
+            "examples": [
+              "Stealing from a children's charity is beneath contempt.",
+              "His comments about the victims were beneath contempt."
+            ],
+            "historicalEvolution": "A rhetorical intensifier built on the image of something too low even to be looked down on. It is recorded from the 1800s and survives as a fixed, emphatic phrase."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kən.ˈtɛmpt/",
+          "fastIpa": "/kənˈtɛmt/",
+          "carefulSpeakerGuide": "Two syllables: kun-TEMPT. The first syllable is a weak schwa; stress the second. The ending is a cluster m-p-t; close the lips for m and p, then release t.",
+          "fastSpeechFeatures": [
+            "The p in the -mpt cluster is often barely audible: /kənˈtɛmt/.",
+            "Before a consonant the final t is often unreleased: 'contempt for' /kənˈtɛmp(t)̚ fɚ/."
+          ],
+          "intonationAndChunking": "In 'held in conTEMPT of COURT' the strongest beat usually falls on COURT, with a secondary beat on TEMPT; 'of' reduces to /əv/.",
+          "keyDifference": "Do not add a vowel to the cluster ('con-temp-tuh'); end crisply with t, and keep the first syllable weak /kən/."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "contempt",
+              "explanation": "No plural: 'contempt for someone', 'with contempt', 'hold someone in contempt', 'treat someone with contempt'. Word family: 'contemptuous' (showing contempt: a contemptuous look) versus 'contemptible' (deserving contempt: a contemptible lie); learners often confuse these two."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a kitchen table during a tense argument, a woman crosses her arms and rolls her eyes with a cold half-smile while her partner speaks earnestly; medium shot, late-afternoon window light, natural colors. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənˈtɛmt/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，是两地新闻与正式叙述里形容公开奚落的标准词。",
-     "evidence": [
-      "美国新闻报道中形容提案被嘲讽的常用词，如 met with ridicule",
-      "校园反欺凌材料里的常见词"
-     ]
+    {
+      "id": "05",
+      "word": "scorn",
+      "chinese": "鄙视",
+      "ipa": "/skɔrn/",
+      "image": "vocab/showing-contempt/05.webp",
+      "analysis": {
+        "translation": "鄙视；蔑视；轻蔑地拒绝",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans use 'scorn' as a noun and verb for strong, open contempt, though it leans formal or literary; everyday speech uses 'look down on' or 'trash'.",
+          "evidence": [
+            "Common in American journalism and political writing: 'drew scorn from critics', 'poured scorn on the plan'.",
+            "The verb ('she scorned his offer') sounds literary; speakers usually say 'turned down' or 'rejected'.",
+            "Familiar from the saying 'Hell hath no fury like a woman scorned', widely quoted in American pop culture.",
+            "No US/UK difference."
+          ]
+        },
+        "terms": [
+          {
+            "term": "scorn",
+            "chinese": "鄙视；轻蔑",
+            "ipa": "/skɔrn/",
+            "originalMeaning": "Open, strong contempt, often mixed with mockery; as a verb, to show such contempt for someone or something, or to reject it as unworthy. Somewhat formal.",
+            "synonyms": [
+              "contempt",
+              "disdain",
+              "derision",
+              "spurn",
+              "deride"
+            ],
+            "antonyms": [
+              "respect",
+              "admiration",
+              "embrace"
+            ],
+            "examples": [
+              "The proposal drew scorn from both parties.",
+              "As a teenager he scorned anything his parents liked, including their music."
+            ],
+            "historicalEvolution": "From Old French 'escarn' (mockery), of Germanic origin. It entered English around 1200 as a noun meaning mockery; the verb sense of treating with contempt followed, and the meaning has stayed close to its origin."
+          },
+          {
+            "term": "pour scorn on",
+            "chinese": "对……嗤之以鼻；猛烈抨击",
+            "ipa": "/ˈpɔr ˈskɔrn ɑn/",
+            "originalMeaning": "To criticize an idea or claim contemptuously, making clear that you think it is foolish or worthless. Mainly written or journalistic.",
+            "synonyms": [
+              "deride",
+              "dismiss",
+              "ridicule",
+              "trash"
+            ],
+            "antonyms": [
+              "praise",
+              "endorse",
+              "champion"
+            ],
+            "examples": [
+              "Economists poured scorn on the plan to cut taxes and raise spending at the same time.",
+              "His old coach poured scorn on rumors that he was retiring."
+            ],
+            "historicalEvolution": "Built on the image of scorn as a liquid poured over its target, like the older 'pour contempt upon'. The phrase is recorded from the 1800s and is more common in British than American writing, though Americans understand it."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈskɔrn/",
+          "fastIpa": "/skɔrn/",
+          "carefulSpeakerGuide": "One syllable: SKORN. Start with an s-k cluster, no vowel between; the vowel is 'or' as in 'corn', with a full American r before the final n.",
+          "fastSpeechFeatures": [
+            "The r colors the vowel strongly: /ɔr/ blends into one r-colored sound before n.",
+            "Final n links to a following vowel: 'scorn on' sounds like 'skor-non'."
+          ],
+          "intonationAndChunking": "In 'drew SCORN from CRITics' both nouns carry beats; in 'poured SCORN on the PLAN' the stress is on SCORN and PLAN, with 'on the' reduced.",
+          "keyDifference": "Pronounce the r clearly (American rhotic 'skorn'), and do not insert a vowel before s ('es-corn') or between s and k."
+        },
+        "grammar": {
+          "structure": "Uncountable noun; also a regular transitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "scorn",
+              "explanation": "No plural: 'scorn for someone', 'with scorn', 'draw scorn', 'pour scorn on something', 'an object of scorn'. Adjective: 'scornful'."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "scorn",
+              "explanation": "Regular: scorns, scorned, scorning. Takes an object ('scorn an offer') or, literarily, a to-infinitive ('she scorned to reply'). The passive participle appears in 'a woman scorned' (rejected in love)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a press conference, a row of reporters reacts with skeptical, contemptuous expressions and shaking heads as a politician presents a chart off-frame; medium-wide shot, bright TV lights, realistic newsroom setting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skɔrn/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈrɪ dɪ kjul",
-     "fastIpa": "ˈrɪdɪˌkjul",
-     "notes": "重音在第一音节；-cule 读 /kjul/，别读成『丘』的短音。"
+    {
+      "id": "06",
+      "word": "sneer",
+      "chinese": "嘲笑",
+      "ipa": "/snɪr/",
+      "image": "vocab/showing-contempt/06.webp",
+      "analysis": {
+        "translation": "冷笑；嗤笑；讥笑",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'sneer' is natural American English for a contemptuous half-smile or a mocking remark, especially in writing and descriptions of people's expressions.",
+          "evidence": [
+            "Common in American fiction, film reviews, and journalism ('a sneering villain', 'he said with a sneer').",
+            "In casual speech Americans might say 'smirk' for a smug smile, but 'sneer' is specifically contemptuous, not just smug.",
+            "The verb usually takes 'at': 'sneer at someone's taste'.",
+            "Same in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sneer",
+            "chinese": "冷笑；嗤笑",
+            "ipa": "/snɪr/",
+            "originalMeaning": "A contemptuous facial expression in which one side of the upper lip is raised, or a mocking remark; as a verb, to make such a face or speak with mocking contempt.",
+            "synonyms": [
+              "smirk",
+              "scoff",
+              "jeer",
+              "curl your lip"
+            ],
+            "antonyms": [
+              "smile warmly",
+              "beam"
+            ],
+            "examples": [
+              "\"Nice car,\" he said with a sneer, looking at my old Honda.",
+              "The villain in the movie barely spoke; he just sneered at everyone."
+            ],
+            "historicalEvolution": "Of uncertain origin, possibly related to North Frisian and Danish words for snorting or grinning. It appeared in English in the 1550s meaning to snort like a horse, and by the late 1600s meant to smile or speak contemptuously."
+          },
+          {
+            "term": "sneer at",
+            "chinese": "嘲笑；对……嗤之以鼻",
+            "ipa": "/ˈsnɪr æt/",
+            "originalMeaning": "To show contempt for someone or something, especially something you consider low-class, naive, or unsophisticated.",
+            "synonyms": [
+              "look down on",
+              "scoff at",
+              "turn your nose up at",
+              "mock"
+            ],
+            "antonyms": [
+              "appreciate",
+              "admire",
+              "respect"
+            ],
+            "examples": [
+              "Food critics used to sneer at chain restaurants, but now some of them review them seriously.",
+              "Don't sneer at a steady government job; it pays the bills."
+            ],
+            "historicalEvolution": "The prepositional pattern with 'at' has been standard since the 1700s, parallel to 'scoff at' and 'laugh at'. The object is typically a taste, class, or idea rather than a physical target."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsnɪr/",
+          "fastIpa": "/snɪr/",
+          "carefulSpeakerGuide": "One syllable: SNEER. Start with an s-n cluster with no vowel between; the vowel glides into a strong American r at the end.",
+          "fastSpeechFeatures": [
+            "The vowel is r-colored: /ɪr/, sounding close to 'near' with an s in front.",
+            "Before a vowel the r links: 'sneer at' sounds like 'snee-rat'."
+          ],
+          "intonationAndChunking": "In 'said with a SNEER' the noun takes the final falling stress; in 'SNEER at CHAIN restaurants' 'at' is unstressed and the object carries the next beat.",
+          "keyDifference": "Finish with a real American r, not an 'uh' ending ('snee-uh'), and keep s and n together in one onset."
+        },
+        "grammar": {
+          "structure": "Intransitive verb (usually with 'at'); also a countable noun",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "sneer",
+              "explanation": "Regular: sneers, sneered, sneering. Usually 'sneer at someone/something'; it can also introduce speech: '\"Loser,\" she sneered.' It does not take a direct object without 'at'."
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "sneer",
+              "explanation": "Plural 'sneers'. Common patterns: 'with a sneer', 'a sneer on his face', 'the sneers of critics'. Adjective: 'sneering'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a parking lot, a young man in a designer jacket curls one side of his upper lip in a contemptuous sneer as he glances at an old dented car; close-up on his face with the car blurred behind, overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/snɪr/"
+      }
     },
-    "usageNotes": "ridicule 常以被动或名词形式出现：be held up to ridicule（成为笑柄）、met with ridicule（遭到奚落）；主动嘲笑人时也可以直接 ridicule someone。"
-   }
-  },
-  {
-   "id": "03",
-   "word": "disdain",
-   "chinese": "蔑视",
-   "ipa": "dɪsˈdeɪn",
-   "image": "vocab/showing-contempt/03.webp",
-   "analysis": {
-    "sense": "A feeling that someone or something is beneath you and not worth your respect or attention.",
-    "definition": "To regard someone or something with contempt, as if they are unworthy of respect; also the noun for that feeling of superiority and contempt.",
-    "forms": [
-     "disdained",
-     "disdaining",
-     "disdains"
-    ],
-    "wordFamily": [
-     {
+    {
+      "id": "07",
+      "word": "derision",
+      "chinese": "嘲弄",
+      "ipa": "/dəˈrɪʒən/",
+      "image": "vocab/showing-contempt/07.webp",
+      "analysis": {
+        "translation": "嘲笑；嘲弄；讥讽",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'derision' is used in American English, but mainly in writing and formal speech; in conversation Americans say people were 'laughed at' or 'mocked'.",
+          "evidence": [
+            "Typical of American journalism and history writing: 'met with derision', 'an object of derision'.",
+            "Rare in casual talk, where 'got laughed at' or 'everyone made fun of it' is normal.",
+            "Often describes how an idea or invention was first received before it succeeded.",
+            "No regional difference."
+          ]
+        },
+        "terms": [
+          {
+            "term": "derision",
+            "chinese": "嘲笑；嘲弄",
+            "ipa": "/dɪˈrɪʒən/",
+            "originalMeaning": "Contemptuous laughter or mockery aimed at someone or something regarded as ridiculous. Formal or written register.",
+            "synonyms": [
+              "ridicule",
+              "mockery",
+              "scorn",
+              "contempt"
+            ],
+            "antonyms": [
+              "praise",
+              "respect",
+              "acclaim"
+            ],
+            "examples": [
+              "When the team showed up in neon uniforms, fans greeted them with derision.",
+              "The first electric cars were met with derision from people who loved muscle cars."
+            ],
+            "historicalEvolution": "From Late Latin 'derisio', from 'deridere' (to laugh down, mock), from 'de-' (down) and 'ridere' (to laugh). It entered English around 1400 and is related to 'deride' and 'ridicule'."
+          },
+          {
+            "term": "met with derision",
+            "chinese": "遭到嘲笑",
+            "ipa": "/ˈmɛt wɪð dɪˈrɪʒən/",
+            "originalMeaning": "Received with mockery and contempt; used for how an idea, announcement, or performance is first greeted by others.",
+            "synonyms": [
+              "laughed off",
+              "ridiculed",
+              "jeered"
+            ],
+            "antonyms": [
+              "met with acclaim",
+              "well received",
+              "applauded"
+            ],
+            "examples": [
+              "The idea of a phone without buttons was met with derision by some industry experts.",
+              "His promise to finish the project in a week was met with derision from the team."
+            ],
+            "historicalEvolution": "Part of the general pattern 'be met with + noun' (met with silence, met with resistance), recorded since the 1700s. It is a common journalistic way to report a cold reception."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dɪ.ˈrɪ.ʒən/",
+          "fastIpa": "/dəˈrɪʒən/",
+          "carefulSpeakerGuide": "Three syllables: di-RIZH-un. Stress the second syllable. The middle consonant is 'zh' as in 'vision', not 'sh'. The last syllable is a weak 'un'.",
+          "fastSpeechFeatures": [
+            "The first vowel often reduces to a schwa: /də-/.",
+            "The ending -sion is a syllabic or near-syllabic /ʒən/, sometimes /ʒn̩/."
+          ],
+          "intonationAndChunking": "In 'met with deRISion' the main stress falls on RIS near the end of the phrase; 'with' is light.",
+          "keyDifference": "Voice the middle consonant: 'zh' /ʒ/ as in 'vision', not 'sh' /ʃ/ as in 'mission'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "derision",
+              "explanation": "No plural or 'a': 'met with derision', 'an object of derision', 'hoots of derision'. Word family: 'deride' (verb), 'derisive' (showing mockery: derisive laughter), 'derisory' (ridiculously small: a derisory offer); the last two are often confused."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a sunny 1960s-style racetrack infield, spectators laugh and point at an odd-looking small electric prototype car as its proud engineer stands beside it; wide shot, bright natural daylight, period clothing. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈrɪʒən/"
+      }
+    },
+    {
+      "id": "08",
       "word": "disdainful",
-      "pos": "adjective",
-      "chinese": "轻蔑的"
-     }
-    ],
-    "synonyms": [
-     "scorn",
-     "contempt",
-     "despise"
-    ],
-    "antonyms": [
-     "admire",
-     "respect",
-     "value"
-    ],
-    "confusables": [
-     "disdainful"
-    ],
-    "examples": [
-     "She disdained the cheap fast food and walked straight past the counter.",
-     "He looked at the messy desk with obvious disdain."
-    ],
-    "history": "源自古法语 desdeignier（认为不值得），由 des-（不）加 dignus（值得的）构成；字面就是『判定对方不配』，蔑视的优越感全在这个词根里。",
-    "mnemonic": "disdain 的词根是 dign（值得）：心里判定『你不配』，脸上自然就是蔑视——记住『不配』两个字。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Disdain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "语气较正式、带文气，日常口语里更多用 look down on；写评论和叙述时 disdain 很有分量。"
+      "chinese": "轻蔑的",
+      "ipa": "/dɪsˈdeɪnfl̩/",
+      "image": "vocab/showing-contempt/08.webp",
+      "analysis": {
+        "translation": "轻蔑的；鄙夷的；不屑的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans use 'disdainful' in writing and careful speech for a look, tone, or attitude that shows someone thinks others are beneath them.",
+          "evidence": [
+            "Common in American reviews, novels, and journalism: 'a disdainful look', 'disdainful of politicians'.",
+            "In conversation, 'snobby', 'condescending', or 'stuck-up' are the everyday equivalents.",
+            "Usually describes a visible manner rather than a hidden feeling.",
+            "Same in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "disdainful",
+            "chinese": "轻蔑的；鄙夷的",
+            "ipa": "/dɪsˈdeɪnfəl/",
+            "originalMeaning": "Showing in one's face, voice, or behavior the feeling that someone or something is unworthy of respect or attention. Somewhat formal.",
+            "synonyms": [
+              "scornful",
+              "contemptuous",
+              "haughty",
+              "condescending",
+              "snobbish"
+            ],
+            "antonyms": [
+              "respectful",
+              "admiring",
+              "humble"
+            ],
+            "examples": [
+              "The bartender gave a disdainful glance at my request for a sweet cocktail.",
+              "She's disdainful of anything that's popular on social media."
+            ],
+            "historicalEvolution": "Formed from 'disdain' plus the suffix '-ful' in the mid-1500s. 'Disdain' comes from Latin 'dedignari' (to reject as unworthy) through Old French."
+          },
+          {
+            "term": "disdainful of",
+            "chinese": "对……不屑一顾",
+            "ipa": "/dɪsˈdeɪnfəl əv/",
+            "originalMeaning": "Having contempt for a particular thing or kind of person; the usual way to name the target of a disdainful attitude.",
+            "synonyms": [
+              "contemptuous of",
+              "scornful of",
+              "dismissive of"
+            ],
+            "antonyms": [
+              "respectful of",
+              "appreciative of"
+            ],
+            "examples": [
+              "Many chefs are disdainful of pre-made sauces.",
+              "He was openly disdainful of anyone who hadn't gone to a top college."
+            ],
+            "historicalEvolution": "Adjectives of attitude formed with '-ful' commonly take 'of' (mindful of, scornful of). This pattern for 'disdainful' is recorded from the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dɪs.ˈdeɪn.fəl/",
+          "fastIpa": "/dɪsˈdeɪnfl̩/",
+          "carefulSpeakerGuide": "Three syllables: dis-DAIN-ful. Stress the middle syllable. The ending '-ful' is weak, a quick 'fl' with a dark l, not 'full'.",
+          "fastSpeechFeatures": [
+            "The suffix '-ful' reduces to a syllabic dark l: /-fl̩/.",
+            "Linking before 'of': 'disdainful of' sounds like 'dis-DAIN-fuh-luv'."
+          ],
+          "intonationAndChunking": "In 'a disDAINful LOOK' the adjective's stressed syllable and the noun both take beats; in 'disDAINful of POLitics' the target noun carries the following stress.",
+          "keyDifference": "Keep the suffix weak (/fəl/), not a strong 'FOOL'; the stress stays on DAIN."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "disdainful",
+              "explanation": "Gradable: 'more disdainful', 'slightly disdainful'. Used before nouns ('a disdainful smile') or after linking verbs ('she seemed disdainful'). Takes 'of' for its target: 'disdainful of rules'. Adverb: 'disdainfully'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a cocktail bar, a stylish bartender raises one eyebrow and glances sideways with a disdainful expression as a customer points at a sugary drink on the menu board out of frame; medium close shot, warm amber lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪsˈdeɪnfl̩/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，略偏书面；美国评论写作里是常见的蔑视词。",
-     "evidence": [
-      "美国书评影评中形容人物态度的常用词",
-      "美式发音中 dain 的双元音 /eɪ/ 清晰完整"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "dɪs ˈdeɪn",
-     "fastIpa": "dɪsˈdeɪn",
-     "notes": "重音在第二音节；dis- 轻读，dain 读 /deɪn/。"
-    },
-    "usageNotes": "disdain 既是名词也是动词：treat someone with disdain（以蔑视待人）；动词后常接不定式，disdain to reply 表示『不屑于回答』，优越感最强。"
-   }
-  },
-  {
-   "id": "04",
-   "word": "contempt",
-   "chinese": "轻视",
-   "ipa": "kənˈtɛmpt",
-   "image": "vocab/showing-contempt/04.webp",
-   "analysis": {
-    "sense": "A strong feeling that someone or something is worthless and beneath consideration; also a legal term for disobeying a court.",
-    "definition": "The feeling that a person or thing is completely worthless and does not deserve any respect; in law, contempt of court means disobeying or disrespecting a court order.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "contemptuous",
-      "pos": "adjective",
-      "chinese": "轻蔑的"
-     },
-     {
-      "word": "contemptible",
-      "pos": "adjective",
-      "chinese": "可鄙的"
-     }
-    ],
-    "synonyms": [
-     "scorn",
-     "disdain",
-     "derision"
-    ],
-    "antonyms": [
-     "respect",
-     "admiration",
-     "reverence"
-    ],
-    "confusables": [
-     "contemptuous",
-     "contemptible"
-    ],
-    "examples": [
-     "He had nothing but contempt for people who lied to get ahead.",
-     "She was found in contempt of court for refusing to testify."
-    ],
-    "history": "源自拉丁语 contemptus（轻视），来自 contemnere（彻底看轻），由 con-（完全）加 temnere（轻视）构成；中世纪起又被法律借用，指藐视法庭的行为。",
-    "mnemonic": "contempt 是『从头到脚看轻』：con- 是『彻底』，tempt 不是诱惑，而是『看轻』的词根——彻底看轻，就是轻视。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Contempt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "正式色彩明显，法律义 contempt of court 是美国新闻里的高频表达；日常吵架很少用它。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；法律短语 contempt of court 在美国司法报道里极常见。",
-     "evidence": [
-      "美国法庭新闻的高频词，如 held in contempt of court",
-      "美式发音中首音节弱化为 /kən/ 是标准读法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "kən ˈtɛmpt",
-     "fastIpa": "kənˈtɛmpt",
-     "notes": "重音在第二音节；首音节弱化读 /kən/，海报写的 ken 是错的，已订正。"
-    },
-    "usageNotes": "注意区分：contemptuous 是『（人）轻蔑的』（态度），contemptible 是『（人或事）可鄙的』（值得被轻视），方向正好相反，别用反。"
-   }
-  },
-  {
-   "id": "05",
-   "word": "scorn",
-   "chinese": "鄙视",
-   "ipa": "skɔrn",
-   "image": "vocab/showing-contempt/05.webp",
-   "analysis": {
-    "sense": "Strong contempt mixed with disgust; to reject something with utter contempt.",
-    "definition": "A powerful feeling of contempt and disgust toward someone or something considered worthless; as a verb, to reject or refuse something with complete contempt.",
-    "forms": [
-     "scorned",
-     "scorning",
-     "scorns"
-    ],
-    "wordFamily": [
-     {
+    {
+      "id": "09",
       "word": "scornful",
-      "pos": "adjective",
-      "chinese": "轻蔑的"
-     }
-    ],
-    "synonyms": [
-     "contempt",
-     "disdain",
-     "derision"
-    ],
-    "antonyms": [
-     "admiration",
-     "respect",
-     "praise"
-    ],
-    "confusables": [
-     "scornful"
-    ],
-    "examples": [
-     "She poured scorn on the idea that money could buy happiness.",
-     "He scorned their offer of help and walked away alone."
-    ],
-    "history": "源自古法语 escarn（嘲笑、轻蔑），词源可能与日耳曼语的『剪、割』有关；中世纪英语里 scorn 一直是最强烈的蔑视词之一，比 contempt 更带厌恶感。",
-    "mnemonic": "scorn 的画面是『嗤之以鼻加转身走开』：鄙视到连多看一眼都不愿意——厌恶感就是它的记忆点。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scorn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "语气强烈且略带文气，日常口语较少单独使用；pour scorn on 是评论写作里的固定搭配。"
+      "chinese": "轻蔑的",
+      "ipa": "/ˈskɔrnfl̩/",
+      "image": "vocab/showing-contempt/09.webp",
+      "analysis": {
+        "translation": "轻蔑的；鄙视的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'scornful' is natural American English in writing and careful speech for a look, laugh, or remark full of open contempt.",
+          "evidence": [
+            "Typical in American fiction and journalism: 'a scornful laugh', 'scornful of the critics'.",
+            "Everyday speech uses 'snide', 'nasty', or 'condescending' more often.",
+            "'Scornful' suggests harsher, more open contempt than 'disdainful', which is cooler and more aloof.",
+            "No regional difference."
+          ]
+        },
+        "terms": [
+          {
+            "term": "scornful",
+            "chinese": "轻蔑的；鄙视的",
+            "ipa": "/ˈskɔrnfəl/",
+            "originalMeaning": "Openly showing strong contempt, often mocking, in one's words, tone, or expression. Somewhat formal.",
+            "synonyms": [
+              "contemptuous",
+              "disdainful",
+              "derisive",
+              "sneering"
+            ],
+            "antonyms": [
+              "respectful",
+              "admiring",
+              "approving"
+            ],
+            "examples": [
+              "She gave a scornful laugh when he claimed he'd been too busy to call.",
+              "Longtime residents were scornful of the new luxury condos downtown."
+            ],
+            "historicalEvolution": "Formed from 'scorn' plus '-ful' in the 1400s. 'Scorn' came into English from Old French 'escarn' (mockery), itself of Germanic origin."
+          },
+          {
+            "term": "scornful of",
+            "chinese": "对……嗤之以鼻",
+            "ipa": "/ˈskɔrnfəl əv/",
+            "originalMeaning": "Showing open contempt for a particular person, group, or idea.",
+            "synonyms": [
+              "contemptuous of",
+              "dismissive of",
+              "disdainful of"
+            ],
+            "antonyms": [
+              "respectful of",
+              "supportive of"
+            ],
+            "examples": [
+              "Some old-school reporters are scornful of anyone who gets their news from TikTok.",
+              "He was scornful of the safety rules until he got hurt."
+            ],
+            "historicalEvolution": "Follows the common '-ful of' pattern for attitude adjectives, recorded for 'scornful' since the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈskɔrn.fəl/",
+          "fastIpa": "/ˈskɔrnfl̩/",
+          "carefulSpeakerGuide": "Two syllables: SKORN-ful. Stress the first syllable, with a full American r; the second syllable is a weak 'fl' with a dark l.",
+          "fastSpeechFeatures": [
+            "The suffix reduces to a syllabic dark l: /-fl̩/.",
+            "The n and f meet without a vowel between: 'skorn-fl'."
+          ],
+          "intonationAndChunking": "In 'a SCORNful LAUGH' stress falls on SCORN and LAUGH; in 'SCORNful of the CRITics' 'of the' is reduced and quick.",
+          "keyDifference": "Stress SCORN, keep the r, and make '-ful' a quick weak syllable rather than 'FULL'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "scornful",
+              "explanation": "Gradable: 'more scornful', 'openly scornful'. Used before nouns ('a scornful look') and after linking verbs ('they were scornful'). Takes 'of' for its target. Adverb: 'scornfully'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a living room, a woman with folded arms laughs scornfully, head tilted back, as her partner stands in the doorway holding a coat and making an excuse; medium shot, warm evening lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskɔrnfl̩/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式读法带明显的 r 音，与英式无 r 读法不同。",
-     "evidence": [
-      "美国评论与社论中 pour scorn on 的固定搭配",
-      "美式发音 /skɔrn/ 的儿化 r 是标志"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "skɔrn",
-     "fastIpa": "skɔrn",
-     "notes": "只有一个音节；美式读法带 r 音 /skɔrn/，海报写的无 r 读法是英式，已按美式收录。"
-    },
-    "usageNotes": "scorn 的常用搭配：pour/heaped scorn on something（对……大加鄙夷）、treat with scorn；动词义『鄙弃』常接 offer/advice，表示不屑地拒绝。"
-   }
-  },
-  {
-   "id": "06",
-   "word": "sneer",
-   "chinese": "嘲笑",
-   "ipa": "snɪr",
-   "image": "vocab/showing-contempt/06.webp",
-   "analysis": {
-    "sense": "To smile or speak in a scornful, mocking way that shows you think someone is beneath you.",
-    "definition": "An expression or remark that shows contempt in a mocking, superior way — one corner of the mouth curled up in disdain.",
-    "forms": [
-     "sneered",
-     "sneering",
-     "sneers"
-    ],
-    "wordFamily": [
-     {
+    {
+      "id": "10",
       "word": "sneering",
-      "pos": "adjective",
-      "chinese": "讥讽的"
-     }
-    ],
-    "synonyms": [
-     "mock",
-     "jeer",
-     "scoff"
-    ],
-    "antonyms": [
-     "smile warmly",
-     "praise",
-     "compliment"
-    ],
-    "confusables": [
-     "sneering",
-     "leer"
-    ],
-    "examples": [
-     "\"Nice try,\" he sneered, looking at my failed experiment.",
-     "She gave a sneer and turned back to her phone."
-    ],
-    "history": "词源与古英语和斯堪的纳维亚语的『鼻音、哼声』有关，最初指马打响鼻，后用来形容人从鼻子里哼出的轻蔑表情；16 世纪起固定为『冷笑、嘲笑』。",
-    "mnemonic": "sneer 是从鼻子里哼出来的笑：嘴角一边翘起、鼻子一哼——那个表情本身就是词义。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sneer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面通用，尤其适合描写表情和语气；小说和新闻叙事里很常见。"
+      "chinese": "讥讽的",
+      "ipa": "/ˈsnɪrɪŋ/",
+      "image": "vocab/showing-contempt/10.webp",
+      "analysis": {
+        "translation": "冷笑的；讥讽的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'sneering' is natural American English for a tone, look, or remark that mocks with an air of superiority, common in writing and reviews.",
+          "evidence": [
+            "Frequent in American criticism and journalism: 'a sneering tone', 'sneering contempt'.",
+            "Used to criticize elitism, as in 'sneering at ordinary people'.",
+            "In casual speech 'snide' or 'snotty' are close everyday alternatives.",
+            "Same in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sneering",
+            "chinese": "冷笑的；讥讽的",
+            "ipa": "/ˈsnɪrɪŋ/",
+            "originalMeaning": "Expressing mocking contempt with a sense of superiority, in a facial expression, tone of voice, or words.",
+            "synonyms": [
+              "snide",
+              "mocking",
+              "scornful",
+              "derisive",
+              "condescending"
+            ],
+            "antonyms": [
+              "respectful",
+              "warm",
+              "sincere"
+            ],
+            "examples": [
+              "I could do without his sneering comments about my hometown.",
+              "The review had a sneering tone that annoyed even the movie's critics."
+            ],
+            "historicalEvolution": "The present participle of 'sneer', used as an adjective since the 1700s. 'Sneer' itself is of uncertain origin and first meant snorting like a horse in the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsnɪr.ɪŋ/",
+          "fastIpa": "/ˈsnɪrɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: SNEER-ing. Stress the first syllable. Keep the American r and link it to '-ing'; end with the nasal 'ng' and no hard g.",
+          "fastSpeechFeatures": [
+            "The r links straight into the suffix: 'snee-ring'.",
+            "The ending is /ɪŋ/ with no released g; in casual speech it can be /ɪn/."
+          ],
+          "intonationAndChunking": "In 'his SNEERing COMments' the adjective and noun both take beats, with the stronger one usually on COMments.",
+          "keyDifference": "Make the r clear and end in /ŋ/ without adding a g sound ('sneering-guh')."
+        },
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "sneering",
+              "explanation": "An -ing form used as an adjective, mostly before nouns: 'a sneering remark', 'sneering contempt'. It can follow linking verbs but less often ('his tone was sneering'). Adverb: 'sneeringly'. It is also the -ing form of the verb: 'stop sneering at me'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an office meeting table, a man in a suit leans back with a sneering expression and a smirk while a younger colleague presents, the others looking uncomfortable; medium shot, cool daylight from large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsnɪrɪŋ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式读法 /snɪr/ 带 r 音。",
-     "evidence": [
-      "美国小说与新闻叙事中描写轻蔑表情的常用词",
-      "美剧台词里 sneer 常作舞台提示式的表情词"
-     ]
+    {
+      "id": "11",
+      "word": "dismissive",
+      "chinese": "不屑一顾的",
+      "ipa": "/dɪsˈmɪsɪv/",
+      "image": "vocab/showing-contempt/11.webp",
+      "analysis": {
+        "translation": "不屑一顾的；轻视的；漠然打发的",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'dismissive' is an everyday American word for brushing off a person or concern as unimportant, very common in workplace, health, and relationship talk.",
+          "evidence": [
+            "Heard constantly in American conversation: 'Don't be so dismissive', 'my doctor was really dismissive'.",
+            "Common in workplace feedback and therapy vocabulary for invalidating someone's feelings or concerns.",
+            "Milder and more everyday than 'contemptuous' or 'scornful'; it describes brushing aside rather than open mockery.",
+            "Also used in British English, but especially frequent in American speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dismissive",
+            "chinese": "不屑一顾的；轻视的",
+            "ipa": "/dɪsˈmɪsɪv/",
+            "originalMeaning": "Treating a person, idea, or concern as unworthy of serious attention, often by brushing it aside quickly. Neutral, common register.",
+            "synonyms": [
+              "offhand",
+              "brusque",
+              "condescending",
+              "disdainful"
+            ],
+            "antonyms": [
+              "attentive",
+              "receptive",
+              "respectful"
+            ],
+            "examples": [
+              "When I told my manager about the bug, she was pretty dismissive and changed the subject.",
+              "He gave a dismissive wave and went back to his phone."
+            ],
+            "historicalEvolution": "Formed from 'dismiss' plus '-ive' in the 1600s, first meaning 'serving to send away'. The current sense of brushing someone aside as unimportant became common in the 1900s. 'Dismiss' comes from Latin 'dimittere' (to send away)."
+          },
+          {
+            "term": "dismissive of",
+            "chinese": "对……不当回事",
+            "ipa": "/dɪsˈmɪsɪv əv/",
+            "originalMeaning": "Treating a particular concern, person, or idea as not worth considering.",
+            "synonyms": [
+              "contemptuous of",
+              "disdainful of",
+              "quick to brush off"
+            ],
+            "antonyms": [
+              "open to",
+              "receptive to"
+            ],
+            "examples": [
+              "Some doctors are dismissive of patients who describe vague symptoms.",
+              "Don't be so dismissive of her idea; let her finish."
+            ],
+            "historicalEvolution": "Follows the common pattern of attitude adjectives taking 'of' (critical of, supportive of), which became standard for 'dismissive' in the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dɪs.ˈmɪs.ɪv/",
+          "fastIpa": "/dɪsˈmɪsɪv/",
+          "carefulSpeakerGuide": "Three syllables: dis-MISS-iv. Stress the second syllable. All vowels are short 'i'. End with a voiced v, not f or w.",
+          "fastSpeechFeatures": [
+            "The final v is lightly voiced and often links to 'of': 'dismissive of' sounds like 'dis-MISS-i-vuv'.",
+            "The unstressed first syllable can reduce toward /dəs-/."
+          ],
+          "intonationAndChunking": "In 'she was REALly disMISSive' the strongest beat falls on MISS; in 'disMISSive of PAtients' the object carries the next beat.",
+          "keyDifference": "End with a real /v/ (teeth on lower lip), not 'w' or 'f'; stress MISS."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "dismissive",
+              "explanation": "Gradable: 'very dismissive', 'a bit dismissive'. Before nouns ('a dismissive tone', 'a dismissive wave') or after linking verbs ('he was dismissive'). Takes 'of' for its target. Adverb: 'dismissively'. Verb: 'dismiss' (brush aside; also fire from a job)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a modern office, a manager at her desk waves a hand dismissively without looking up from her laptop while an employee stands beside her holding a printout; medium shot, cool overhead office lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪsˈmɪsɪv/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "snɪr",
-     "fastIpa": "snɪr",
-     "notes": "只有一个音节；美式读法带 r 音 /snɪr/；sn- 开头要连贯，别加元音。"
+    {
+      "id": "12",
+      "word": "belittle",
+      "chinese": "贬低",
+      "ipa": "/bɪˈlɪɾl̩/",
+      "image": "vocab/showing-contempt/12.webp",
+      "analysis": {
+        "translation": "贬低；轻视；小看",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'belittle' is common American English for making someone or their achievements seem small or unimportant, especially in talk about bullying, parenting, and workplaces.",
+          "evidence": [
+            "Frequent in American discussions of emotional abuse and toxic bosses: 'He constantly belittled her'.",
+            "In casual speech Americans also say 'put someone down' or 'talk down to someone'.",
+            "Often paired with achievements or efforts: 'belittle someone's accomplishments'.",
+            "The word is famously an American coinage, attributed to Thomas Jefferson."
+          ]
+        },
+        "terms": [
+          {
+            "term": "belittle",
+            "chinese": "贬低；轻视",
+            "ipa": "/bɪˈlɪtəl/",
+            "originalMeaning": "To make a person, their feelings, or their achievements seem less important or less capable than they are, usually through dismissive or insulting words. Neutral register.",
+            "synonyms": [
+              "put down",
+              "disparage",
+              "diminish",
+              "talk down to",
+              "downplay"
+            ],
+            "antonyms": [
+              "praise",
+              "build up",
+              "compliment",
+              "encourage"
+            ],
+            "examples": [
+              "A good coach corrects mistakes without belittling the players.",
+              "She hated how her brother belittled her job at family dinners."
+            ],
+            "historicalEvolution": "Formed in American English from 'be-' plus 'little'. Thomas Jefferson used it in 1781 or 1782 in the sense 'make small', and British critics mocked it as an Americanism; the sense 'make seem unimportant' soon became standard everywhere."
+          },
+          {
+            "term": "put down",
+            "chinese": "贬低；奚落",
+            "ipa": "/ˌpʊt ˈdaʊn/",
+            "originalMeaning": "To criticize someone in a way that makes them feel stupid or unimportant, often in front of others. Informal, very common.",
+            "synonyms": [
+              "belittle",
+              "humiliate",
+              "insult",
+              "disparage"
+            ],
+            "antonyms": [
+              "build up",
+              "compliment",
+              "praise"
+            ],
+            "examples": [
+              "He always puts his wife down in front of their friends.",
+              "Stop putting yourself down; your presentation was great."
+            ],
+            "historicalEvolution": "'Put down' had many literal senses for centuries; the sense of humiliating someone by criticism is recorded in American English from the early 1900s. The noun 'put-down' (an insulting remark) followed in the 1960s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/bɪ.ˈlɪ.təl/",
+          "fastIpa": "/bɪˈlɪɾl̩/",
+          "carefulSpeakerGuide": "Three syllables in careful speech: bi-LIT-ul. Stress the second syllable. In natural American speech the t becomes a quick flap, so it sounds like 'bi-LIDdle', ending in a dark l.",
+          "fastSpeechFeatures": [
+            "Flap t: the t between a stressed vowel and the syllabic l becomes /ɾ/: /bɪˈlɪɾl̩/.",
+            "The final '-le' is a syllabic dark l with no clear vowel before it."
+          ],
+          "intonationAndChunking": "In 'he beLITtled her WORK' beats fall on LIT and WORK; in 'stop PUTting yourself DOWN' the particle DOWN takes the main stress.",
+          "keyDifference": "Use the American flap: 'bi-LIDdle' rather than a hard 't', and finish with a dark l rather than an 'o' sound."
+        },
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "belittle",
+              "explanation": "Regular: belittles, belittled, belittling. Requires an object: 'belittle someone', 'belittle someone's efforts'. Common adjective: 'belittling' ('belittling comments'). Not used with 'at' or 'of'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a family dinner table, a middle-aged man smirks and gestures dismissively at his younger sister, who looks down at her plate, embarrassed, as relatives look on awkwardly; medium-wide shot, warm indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bɪˈlɪɾl̩/"
+      }
     },
-    "usageNotes": "sneer 强调『表情+语气』：可以说 sneer at someone（对某人冷笑），也可以作名词 a sneer of contempt；它比 mock 更侧重脸上那个轻蔑的表情。"
-   }
-  },
-  {
-   "id": "07",
-   "word": "derision",
-   "chinese": "嘲弄",
-   "ipa": "dɪˈrɪʒən",
-   "image": "vocab/showing-contempt/07.webp",
-   "analysis": {
-    "sense": "Mockery; laughter and scorn directed at someone or something to make it look ridiculous.",
-    "definition": "Contemptuous laughter or mockery; the act of treating someone or something as ridiculous and worthy only of scorn.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "deride",
-      "pos": "verb",
-      "chinese": "嘲笑、奚落"
-     },
-     {
-      "word": "derisive",
-      "pos": "adjective",
-      "chinese": "嘲弄的"
-     }
-    ],
-    "synonyms": [
-     "ridicule",
-     "mockery",
-     "scorn"
-    ],
-    "antonyms": [
-     "praise",
-     "respect",
-     "approval"
-    ],
-    "confusables": [
-     "derisive",
-     "decision"
-    ],
-    "examples": [
-     "His first invention was met with derision by the experts of the day.",
-     "The proposal was greeted by derision from the back rows."
-    ],
-    "history": "源自拉丁语 deridere（嘲笑），由 de-（向下）加 ridere（笑）构成；字面是『笑着把人往下踩』，17 世纪起 derision 固定为名词『嘲弄、哄笑』。",
-    "mnemonic": "derision 里藏着 de-（往下）加笑：哄堂大笑把人往下踩——笑声朝下，就是嘲弄。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Derision' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "正式名词，日常口语很少用；多出现在叙述『遭到哄笑』的被动语境里。"
+    {
+      "id": "13",
+      "word": "depreciate",
+      "chinese": "贬低",
+      "ipa": "/dəˈpriʃieɪt/",
+      "image": "vocab/showing-contempt/13.webp",
+      "analysis": {
+        "translation": "贬低；轻视",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "No — in the sense of belittling, 'depreciate' is rare and formal in American English; Americans say 'belittle', 'downplay', or 'disparage', and use 'depreciate' almost only for losing monetary value.",
+          "evidence": [
+            "The everyday American meaning is financial: a car, a currency, or equipment 'depreciates' (loses value).",
+            "For making something seem unimportant, Americans say 'belittle', 'downplay', or 'play down'.",
+            "Its close relative 'deprecate' supplies the common 'self-deprecating' (modestly mocking oneself); 'self-depreciating' is a frequent mix-up.",
+            "The belittling sense is shared with British English and equally formal there."
+          ]
+        },
+        "terms": [
+          {
+            "term": "depreciate",
+            "chinese": "贬低；轻视；贬值",
+            "ipa": "/dɪˈpriʃiˌeɪt/",
+            "originalMeaning": "Formally, to represent someone or something as having little value; belittle. Much more commonly, to decrease in monetary value over time.",
+            "synonyms": [
+              "belittle",
+              "disparage",
+              "downplay",
+              "undervalue"
+            ],
+            "antonyms": [
+              "appreciate",
+              "praise",
+              "value"
+            ],
+            "examples": [
+              "She never depreciated the work of the junior staff, even when it was rough.",
+              "A new car starts to depreciate the moment you drive it off the lot."
+            ],
+            "historicalEvolution": "From Late Latin 'depretiare' (to lower the price of), from 'de-' (down) and 'pretium' (price). It entered English in the 1600s meaning to speak of something as of little worth; the financial sense of losing value became dominant from the 1700s onward."
+          },
+          {
+            "term": "self-deprecating",
+            "chinese": "自嘲的；自谦的",
+            "ipa": "/ˌsɛlf ˈdɛprəˌkeɪtɪŋ/",
+            "originalMeaning": "Modestly making fun of or playing down oneself, especially as a form of humor. Built on 'deprecate', a word often confused with 'depreciate'.",
+            "synonyms": [
+              "self-effacing",
+              "modest",
+              "humble"
+            ],
+            "antonyms": [
+              "boastful",
+              "arrogant",
+              "self-aggrandizing"
+            ],
+            "examples": [
+              "His self-deprecating jokes about his cooking made everyone relax.",
+              "She has a self-deprecating sense of humor that audiences love."
+            ],
+            "historicalEvolution": "'Deprecate' comes from Latin 'deprecari' (to pray against, ward off). In the 1800s it absorbed the sense of 'depreciate' (belittle), and 'self-deprecating' arose in the 20th century; 'self-depreciating' is an older variant now widely treated as a mistake."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dɪ.ˈpri.ʃi.ˌeɪt/",
+          "fastIpa": "/dəˈpriʃieɪt/",
+          "carefulSpeakerGuide": "Four syllables: di-PREE-shee-ate. Primary stress on PREE, a lighter beat on the last syllable 'ate'. The c is pronounced 'sh', not 's' or 'k'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a schwa: /də-/.",
+            "Final t is often unreleased or glottal before a consonant: 'depreciate fast' /dəˈpriʃieɪʔ fæst/."
+          ],
+          "intonationAndChunking": "In 'it will dePREciate QUICKly' the beats fall on PRE and QUICK. Compare 'self-DEPrecating', where stress falls on DEP.",
+          "keyDifference": "Say the middle 'shee' (/ʃi/), and do not confuse it with 'deprecate' /ˈdɛprəˌkeɪt/, which has a k and first-syllable stress."
+        },
+        "grammar": {
+          "structure": "Transitive verb (belittle sense); also an intransitive verb (lose value)",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "depreciate",
+              "explanation": "Regular: depreciates, depreciated, depreciating. In the belittling sense it takes an object ('depreciate someone's work'). In the common financial sense it is usually intransitive ('the car depreciated') or an accounting verb ('depreciate equipment over five years'). Noun: 'depreciation'. Opposite: 'appreciate'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a design studio, a senior manager waves aside a junior designer's sketches spread on a table with a bored, belittling expression while the designer stands stiffly; medium shot, soft daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈpriʃieɪt/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，偏书面；美国新闻叙述历史人物受嘲弄时常用。",
-     "evidence": [
-      "美国新闻中 met with derision / greeted with derision 的固定搭配",
-      "学术与评论写作里的标准名词"
-     ]
+    {
+      "id": "14",
+      "word": "disparage",
+      "chinese": "贬损",
+      "ipa": "/dɪˈspɛrɪdʒ/",
+      "image": "vocab/showing-contempt/14.webp",
+      "analysis": {
+        "translation": "贬损；诋毁；贬低",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'disparage' is used in American English, mostly in formal, legal, and business contexts; in conversation Americans say 'trash-talk', 'bad-mouth', or 'put down'.",
+          "evidence": [
+            "Common in American contracts and HR: 'non-disparagement clause', 'employees may not disparage the company'.",
+            "Frequent in news coverage of politics and celebrities: 'disparaging remarks'.",
+            "Casual equivalents are 'bad-mouth' and 'trash'.",
+            "Same meaning in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "disparage",
+            "chinese": "贬损；诋毁",
+            "ipa": "/dɪˈspɛrɪdʒ/",
+            "originalMeaning": "To speak about someone or something in a way that suggests it has little value or deserves little respect, often damaging its reputation. Formal register.",
+            "synonyms": [
+              "belittle",
+              "bad-mouth",
+              "denigrate",
+              "run down",
+              "deride"
+            ],
+            "antonyms": [
+              "praise",
+              "commend",
+              "extol"
+            ],
+            "examples": [
+              "Her severance agreement says she can't disparage the company on social media.",
+              "It's easy to disparage reality TV, but millions of people watch it."
+            ],
+            "historicalEvolution": "From Old French 'desparagier' (to marry someone of lower rank), from 'des-' (away) and 'parage' (equality of rank). It entered English around 1300 meaning to degrade by an unequal marriage, and by the 1500s meant to belittle in speech."
+          },
+          {
+            "term": "disparaging remarks",
+            "chinese": "贬损性言论",
+            "ipa": "/dɪˈspɛrɪdʒɪŋ rɪˈmɑrks/",
+            "originalMeaning": "Comments that criticize someone or something in a contemptuous or insulting way; a very common fixed collocation in news and workplace contexts.",
+            "synonyms": [
+              "insulting comments",
+              "derogatory remarks",
+              "put-downs",
+              "slurs"
+            ],
+            "antonyms": [
+              "compliments",
+              "praise"
+            ],
+            "examples": [
+              "The coach apologized for his disparaging remarks about the referees.",
+              "HR investigated after several employees reported disparaging remarks about their accents."
+            ],
+            "historicalEvolution": "The participial adjective 'disparaging' has been used since the 1600s; its pairing with 'remarks' or 'comments' became a standard journalistic collocation in the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dɪ.ˈspɛr.ɪdʒ/",
+          "fastIpa": "/dɪˈspɛrɪdʒ/",
+          "carefulSpeakerGuide": "Three syllables: di-SPAIR-ij. Stress the second syllable. In most American speech the stressed vowel sounds like 'air' (the same as 'pair'). End with a soft 'j' sound, not 'g'.",
+          "fastSpeechFeatures": [
+            "The s and p form one cluster in the stressed syllable, so p is unaspirated: /ˈspɛr/.",
+            "Final /dʒ/ links to a following vowel: 'disparage it' sounds like 'di-SPAIR-i-jit'."
+          ],
+          "intonationAndChunking": "In 'disPARaging reMARKS' both stressed syllables carry beats, with the stronger on MARKS at the end.",
+          "keyDifference": "Stress the second syllable (di-SPAIR-ij), not the first, and end with /dʒ/, not a hard 'g'."
+        },
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "disparage",
+              "explanation": "Regular: disparages, disparaged, disparaging. Takes a direct object: 'disparage a competitor', 'disparage someone's work'. Noun: 'disparagement'; adjective: 'disparaging'. Do not confuse with 'disparate' (very different) or 'disparity' (inequality)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright corporate conference room, an HR representative slides a severance agreement across the table to a departing employee, both serious, a pen ready on the papers; medium shot, cool daylight, documents blank and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪˈspɛrɪdʒ/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "dɪ ˈrɪ ʒən",
-     "fastIpa": "dɪˈrɪʒən",
-     "notes": "重音在第二音节；-sion 读 /ʒən/，是浊音，别读成 /ʃən/。"
+    {
+      "id": "15",
+      "word": "slight",
+      "chinese": "轻视",
+      "ipa": "/slaɪt/",
+      "image": "vocab/showing-contempt/15.webp",
+      "analysis": {
+        "translation": "怠慢；轻视；冷落",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'slight' as a verb and noun for disrespecting someone is used in American English, often in sports and news writing ('felt slighted'); in casual talk Americans say 'disrespect', 'snub', or 'diss'.",
+          "evidence": [
+            "Common in American sports media: players 'feel slighted' when overlooked in drafts or awards.",
+            "The noun appears in phrases like 'a perceived slight' and 'take it as a slight'.",
+            "Everyday speech prefers 'snub', 'disrespect', or slang 'diss'.",
+            "Do not confuse it with the far more common adjective 'slight' (small: a slight delay)."
+          ]
+        },
+        "terms": [
+          {
+            "term": "slight",
+            "chinese": "怠慢；轻视",
+            "ipa": "/slaɪt/",
+            "originalMeaning": "To insult someone by treating them as unimportant, for example by ignoring or overlooking them; as a noun, an act that does this. Distinct from the adjective meaning 'small'.",
+            "synonyms": [
+              "snub",
+              "disrespect",
+              "insult",
+              "rebuff",
+              "diss"
+            ],
+            "antonyms": [
+              "honor",
+              "acknowledge",
+              "respect"
+            ],
+            "examples": [
+              "He felt slighted when he wasn't invited to his coworker's wedding.",
+              "Leaving her off the thank-you list was an unintentional slight."
+            ],
+            "historicalEvolution": "The adjective 'slight' (thin, small) comes from a Germanic root related to Old Norse 'slettr' (smooth). From 'small, of little worth' came the 1590s verb 'to treat as of little importance', and the noun 'a slight' followed in the 1700s."
+          },
+          {
+            "term": "take it as a slight",
+            "chinese": "视为怠慢；当作不尊重",
+            "ipa": "/ˈteɪk ɪt əz ə ˈslaɪt/",
+            "originalMeaning": "To interpret someone's action, or lack of action, as a sign of disrespect toward you.",
+            "synonyms": [
+              "take offense",
+              "take it personally",
+              "feel snubbed"
+            ],
+            "antonyms": [
+              "take it in stride",
+              "shrug it off"
+            ],
+            "examples": [
+              "Don't take it as a slight if she doesn't text back right away; she's swamped.",
+              "Some members took it as a slight when the founder skipped their event."
+            ],
+            "historicalEvolution": "Built on the noun 'slight' (an act of disrespect) and the general pattern 'take something as an insult/compliment', both established by the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈslaɪt/",
+          "fastIpa": "/slaɪt/",
+          "carefulSpeakerGuide": "One syllable: SLITE. Start with an s-l cluster with no vowel between, use the diphthong 'eye', and end with t.",
+          "fastSpeechFeatures": [
+            "Final t is unreleased or glottal before a consonant: 'slight for' /slaɪʔ fɚ/.",
+            "In 'slighted' the t flaps: /ˈslaɪɾɪd/, sounding like 'SLY-did'."
+          ],
+          "intonationAndChunking": "In 'he felt SLIGHTed' the participle carries the main stress; in 'an unintenTIONal SLIGHT' the noun takes the final falling beat.",
+          "keyDifference": "Keep s and l together (no 'suh-lite'), and flap the t in 'slighted' the American way."
+        },
+        "grammar": {
+          "structure": "Transitive verb; also a countable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "slight",
+              "explanation": "Regular: slights, slighted, slighting. Most often passive or with 'feel': 'feel slighted', 'be slighted by someone'. Active use takes a direct object: 'She slighted him by not saying hello'."
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "slight",
+              "explanation": "Plural 'slights'. Common patterns: 'a slight against someone', 'a perceived slight', 'take something as a slight'. This noun is unrelated in use to the adjective 'slight' (small)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an office celebration, a woman stands alone holding a drink and watching as coworkers gather around and congratulate someone else, her face showing she feels overlooked; medium-wide shot, warm party lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/slaɪt/"
+      }
     },
-    "usageNotes": "derision 几乎只作名词用：hold someone in derision（把某人当笑柄）、an object of derision（笑柄）；要表示动作改用动词 deride 或 ridicule。"
-   }
-  },
-  {
-   "id": "08",
-   "word": "disdainful",
-   "chinese": "轻蔑的",
-   "ipa": "dɪsˈdeɪnfəl",
-   "image": "vocab/showing-contempt/08.webp",
-   "analysis": {
-    "sense": "Showing disdain; looking down on someone or something with scornful superiority.",
-    "definition": "Full of disdain; showing, in your face, voice, or manner, that you think someone or something is beneath your respect.",
-    "forms": [
-     "disdainfully"
-    ],
-    "wordFamily": [
-     {
-      "word": "disdain",
-      "pos": "noun",
-      "chinese": "蔑视"
-     },
-     {
-      "word": "disdain",
-      "pos": "verb",
-      "chinese": "蔑视"
-     }
-    ],
-    "synonyms": [
-     "scornful",
-     "contemptuous",
-     "dismissive"
-    ],
-    "antonyms": [
-     "respectful",
-     "admiring",
-     "humble"
-    ],
-    "confusables": [
-     "disdain"
-    ],
-    "examples": [
-     "She cast a disdainful glance at the cheap imitation bag.",
-     "His disdainful tone made it clear he thought the question was stupid."
-    ],
-    "history": "由 disdain（蔑视，源自拉丁语 dignus『值得』的否定式）加形容词后缀 -ful 构成，字面『充满了认为对方不配的感觉』，19 世纪起广泛用于描写神态语气。",
-    "mnemonic": "disdainful = disdain 装满（-ful）：整张脸都装满了『你不配』——满溢的轻蔑就是它。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Disdainful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "偏正式，多描写眼神、语气、态度；日常口语里美国人更常说 a dirty look 或 look down on。"
+    {
+      "id": "16",
+      "word": "disregard",
+      "chinese": "忽视",
+      "ipa": "/ˌdɪsrəˈɡɑrd/",
+      "image": "vocab/showing-contempt/16.webp",
+      "analysis": {
+        "translation": "漠视；无视；不顾",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'disregard' is standard American English, especially in formal, legal, and instructional contexts; in speech Americans often say 'ignore' instead.",
+          "evidence": [
+            "Familiar from American instructions and email: 'Please disregard my previous message'.",
+            "Common in law and news: 'reckless disregard', 'disregard for human life'.",
+            "As a verb it sounds more formal than 'ignore'; the noun is frequent in 'disregard for'.",
+            "Same in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "disregard",
+            "chinese": "漠视；无视",
+            "ipa": "/ˌdɪsrɪˈɡɑrd/",
+            "originalMeaning": "To pay no attention to something or treat it as unimportant; as a noun, a lack of attention or respect for something such as a rule, a warning, or someone's safety.",
+            "synonyms": [
+              "ignore",
+              "overlook",
+              "neglect",
+              "flout"
+            ],
+            "antonyms": [
+              "heed",
+              "observe",
+              "respect",
+              "regard"
+            ],
+            "examples": [
+              "Please disregard the last email; I attached the wrong file.",
+              "The driver showed a total disregard for the speed limit."
+            ],
+            "historicalEvolution": "Formed from 'dis-' (not) and 'regard' (to look at, take notice of), from French 'regarder'. Recorded as a verb in the 1600s and as a noun soon after."
+          },
+          {
+            "term": "disregard for",
+            "chinese": "对……的漠视",
+            "ipa": "/ˌdɪsrɪˈɡɑrd fɚ/",
+            "originalMeaning": "A lack of respect or concern for something important, such as safety, rules, or other people's feelings.",
+            "synonyms": [
+              "contempt for",
+              "indifference to",
+              "neglect of"
+            ],
+            "antonyms": [
+              "respect for",
+              "concern for",
+              "regard for"
+            ],
+            "examples": [
+              "The company was fined for its disregard for workplace safety.",
+              "His disregard for other people's time drives me crazy."
+            ],
+            "historicalEvolution": "The noun 'disregard' has taken 'for' or 'of' since the 1700s; 'disregard for' is now the dominant form, especially in the legal phrase 'reckless disregard for'."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌdɪs.rɪ.ˈɡɑrd/",
+          "fastIpa": "/ˌdɪsrəˈɡɑrd/",
+          "carefulSpeakerGuide": "Three syllables: dis-ri-GARD. Primary stress on the last syllable, a lighter beat on 'dis'. The last syllable has the open 'ah' vowel plus a full American r, then d.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces: /rɪ/ to /rə/.",
+            "Final d is often unreleased before a consonant: 'disregard the' /ˌdɪsrəˈɡɑrd̚ ðə/."
+          ],
+          "intonationAndChunking": "In 'please disreGARD my last eMAIL' the beats fall on GARD and MAIL; in 'total disreGARD for SAFEty' the stress is on GARD and SAFE.",
+          "keyDifference": "Stress the last syllable, GARD, and pronounce the r; do not stress 'DIS'."
+        },
+        "grammar": {
+          "structure": "Transitive verb; also an uncountable noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "disregard",
+              "explanation": "Regular: disregards, disregarded, disregarding. Takes a direct object: 'disregard a warning', 'disregard the noise'. More formal than 'ignore'."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "disregard",
+              "explanation": "Usually 'disregard for/of something', often with intensifiers: 'total/complete/blatant/reckless disregard'. The phrase 'in disregard of' means 'without respecting'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a city street, a cyclist rides straight through a red light past a crosswalk while pedestrians step back in surprise; wide shot, bright morning daylight, motion blur on the bike. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdɪsrəˈɡɑrd/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；描写神态语气的书面词，美国小说与评论中常见。",
-     "evidence": [
-      "美国小说中 a disdainful glance/look 的常见搭配",
-      "美式发音中三音节重音在中，节奏典型"
-     ]
+    {
+      "id": "17",
+      "word": "ignore",
+      "chinese": "忽略",
+      "ipa": "/ɪɡˈnɔr/",
+      "image": "vocab/showing-contempt/17.webp",
+      "analysis": {
+        "translation": "忽视；不理睬；无视",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'ignore' is the basic everyday American verb for deliberately not paying attention to someone or something.",
+          "evidence": [
+            "Extremely frequent in American speech: 'Just ignore him', 'She's ignoring my texts'.",
+            "Neutral register; fits conversation, writing, and instructions alike.",
+            "It means deliberately not paying attention, not 'not knowing'; learners sometimes confuse it with being ignorant of something.",
+            "No regional difference."
+          ]
+        },
+        "terms": [
+          {
+            "term": "ignore",
+            "chinese": "忽视；不理睬",
+            "ipa": "/ɪɡˈnɔr/",
+            "originalMeaning": "To deliberately pay no attention to a person, message, sound, or fact, or to refuse to acknowledge it. Neutral, very common.",
+            "synonyms": [
+              "disregard",
+              "tune out",
+              "brush off",
+              "snub"
+            ],
+            "antonyms": [
+              "pay attention to",
+              "heed",
+              "acknowledge",
+              "notice"
+            ],
+            "examples": [
+              "He's been ignoring my calls all week, so I'm guessing he's mad.",
+              "You can't just ignore the check-engine light forever."
+            ],
+            "historicalEvolution": "From Latin 'ignorare' (not to know, to disregard), via French 'ignorer'. In the 1600s English used it to mean 'not know', and by the early 1800s the current sense, deliberately disregard, had taken over. 'Ignorant' preserves the old 'not know' sense."
+          },
+          {
+            "term": "give someone the silent treatment",
+            "chinese": "对某人冷战；故意不理某人",
+            "ipa": "/ˈɡɪv ˈsʌmˌwʌn ðə ˈsaɪlənt ˈtritmənt/",
+            "originalMeaning": "To deliberately ignore someone and refuse to speak to them, usually to show anger or contempt. Informal, very common in American speech.",
+            "synonyms": [
+              "freeze out",
+              "give the cold shoulder",
+              "stonewall"
+            ],
+            "antonyms": [
+              "talk it out",
+              "make up"
+            ],
+            "examples": [
+              "After I forgot our anniversary, my wife gave me the silent treatment for two days.",
+              "The kids gave their dad the silent treatment when he took away their phones."
+            ],
+            "historicalEvolution": "'Silent treatment' appears in American English in the early 1900s, first for workers or groups shunning someone, later for personal relationships. The full phrase with 'give' became standard by mid-century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪɡ.ˈnɔr/",
+          "fastIpa": "/ɪɡˈnɔr/",
+          "carefulSpeakerGuide": "Two syllables: ig-NOR. Stress the second syllable. The first syllable ends in a light g; the second has the 'or' vowel and a full American r.",
+          "fastSpeechFeatures": [
+            "The g is often unreleased before n: /ɪɡ̚ˈnɔr/.",
+            "In 'ignoring' the r links to the suffix: 'ig-NOR-ing'."
+          ],
+          "intonationAndChunking": "In 'just igNORE him' the main stress falls on NORE and 'him' is weak; in 'she's igNORing my TEXTS' the beat lands on NOR and TEXTS.",
+          "keyDifference": "Stress the second syllable, ig-NORE, not 'IG-nore', and end with a clear r."
+        },
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "ignore",
+              "explanation": "Regular: ignores, ignored, ignoring. Always takes an object: 'ignore someone', 'ignore a warning', 'ignore the fact that…'. Do not say 'ignore about'. Related but different: 'ignorant' (lacking knowledge), 'ignorance' (lack of knowledge)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a coffee shop, a young woman stares at her phone with a stony face as it lights up with an incoming call, deliberately not answering, while her friend across the table watches; close medium shot, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪɡˈnɔr/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "dɪs ˈdeɪn fəl",
-     "fastIpa": "dɪsˈdeɪnfəl",
-     "notes": "重音在第二音节；-ful 轻读 /fəl/，别读成重音的『否』。"
+    {
+      "id": "18",
+      "word": "flout",
+      "chinese": "公然藐视",
+      "ipa": "/flaʊt/",
+      "image": "vocab/showing-contempt/18.webp",
+      "analysis": {
+        "translation": "公然藐视；无视",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'flout' is used in American English, chiefly in news and formal writing, for openly breaking rules or conventions; in speech Americans say 'break' or 'ignore the rules'.",
+          "evidence": [
+            "Common in American journalism: 'flouting the law', 'flouted COVID restrictions'.",
+            "Rare in casual conversation, where 'break the rules' or 'blow off the rules' is normal.",
+            "Frequently confused with 'flaunt' (show off); 'flaunt the rules' is widely considered an error.",
+            "Same in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "flout",
+            "chinese": "公然藐视；公然违反",
+            "ipa": "/flaʊt/",
+            "originalMeaning": "To openly disregard or break a rule, law, or custom, showing that you do not care about it. Formal, mainly written.",
+            "synonyms": [
+              "defy",
+              "disregard",
+              "violate",
+              "thumb your nose at"
+            ],
+            "antonyms": [
+              "obey",
+              "observe",
+              "comply with",
+              "follow"
+            ],
+            "examples": [
+              "Several restaurants flouted the city's indoor dining ban and stayed open.",
+              "He loves to flout the dress code by wearing sneakers with a suit."
+            ],
+            "historicalEvolution": "Of uncertain origin; possibly from Middle English 'flouten' (to play the flute), suggesting the sense 'to mock'. It meant 'to mock, jeer at' in the 1500s and shifted to 'openly disregard a rule' over later centuries."
+          },
+          {
+            "term": "flout the rules",
+            "chinese": "公然违反规定",
+            "ipa": "/ˈflaʊt ðə ˈrulz/",
+            "originalMeaning": "To break rules openly and deliberately, without trying to hide it.",
+            "synonyms": [
+              "break the rules",
+              "bend the rules",
+              "defy the rules"
+            ],
+            "antonyms": [
+              "follow the rules",
+              "play by the rules"
+            ],
+            "examples": [
+              "Some fans flouted the rules and brought drones into the stadium.",
+              "Players who flout the rules get benched, no matter how good they are."
+            ],
+            "historicalEvolution": "A common collocation of 'flout', with objects like 'rules', 'the law', or 'convention'. Its frequency grew in 20th-century journalism as the 'disregard' sense replaced the old 'mock' sense."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈflaʊt/",
+          "fastIpa": "/flaʊt/",
+          "carefulSpeakerGuide": "One syllable: FLOWT, rhyming with 'out'. Start with an f-l cluster with no vowel between, use the diphthong 'ow', and end with t.",
+          "fastSpeechFeatures": [
+            "Final t is unreleased before a consonant: 'flout the law' /flaʊt̚ ðə lɑ/.",
+            "In 'flouting' the t flaps: /ˈflaʊɾɪŋ/."
+          ],
+          "intonationAndChunking": "In 'FLOUTing the LAW' beats fall on FLOUT and LAW, with 'the' weak.",
+          "keyDifference": "Use the 'ow' diphthong /aʊ/ (flout), not the 'aw' of 'flaunt' /flɔnt/; the two words differ in meaning too."
+        },
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "flout",
+              "explanation": "Regular: flouts, flouted, flouting. Takes an abstract object: 'flout the law', 'flout regulations', 'flout convention'. Usually not used with people as objects today. Do not confuse with 'flaunt' (display proudly): you flout a rule but flaunt your wealth."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a quiet museum gallery floor, a confident young man in sunglasses casually leans against a roped-off sculpture and eats a sandwich while a security guard strides toward him; wide shot, soft gallery lighting, no signs visible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/flaʊt/"
+      }
     },
-    "usageNotes": "disdainful 描写的是『表现出轻蔑的人』：a disdainful look/tone/reply；别和 contemptible（可鄙的，被轻视的一方）混淆，方向相反。"
-   }
-  },
-  {
-   "id": "09",
-   "word": "scornful",
-   "chinese": "轻蔑的",
-   "ipa": "ˈskɔrnfəl",
-   "image": "vocab/showing-contempt/09.webp",
-   "analysis": {
-    "sense": "Showing scorn; expressing strong contempt and disgust toward someone or something.",
-    "definition": "Full of scorn; showing strong contempt, often with disgust, in the way you look, speak, or write about someone.",
-    "forms": [
-     "scornfully"
-    ],
-    "wordFamily": [
-     {
-      "word": "scorn",
-      "pos": "noun",
-      "chinese": "鄙视"
-     },
-     {
-      "word": "scorn",
-      "pos": "verb",
-      "chinese": "鄙弃"
-     }
-    ],
-    "synonyms": [
-     "disdainful",
-     "contemptuous",
-     "derisive"
-    ],
-    "antonyms": [
-     "respectful",
-     "admiring"
-    ],
-    "confusables": [
-     "scorn"
-    ],
-    "examples": [
-     "He was scornful of anyone who hadn't gone to college.",
-     "She gave a scornful laugh and shook her head."
-    ],
-    "history": "由 scorn（鄙视，源自古法语 escarn『嘲笑』）加 -ful 构成，字面『充满鄙视』；与 disdainful 是近义搭档，但 scornful 的厌恶味更重。",
-    "mnemonic": "scornful = scorn 装满（-ful）：鄙视装得太满，从眼神里溢出来——厌恶感比 disdainful 更浓。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scornful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都能用，描写态度时比 disdainful 更口语一点；常接 of 引出鄙视的对象。"
+    {
+      "id": "19",
+      "word": "spurn",
+      "chinese": "轻蔑地拒绝",
+      "ipa": "/spɝn/",
+      "image": "vocab/showing-contempt/19.webp",
+      "analysis": {
+        "translation": "轻蔑地拒绝；一口回绝；冷落",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'spurn' is understood in American English but is literary and mostly written; in speech Americans say 'turn down', 'reject', or 'blow off'.",
+          "evidence": [
+            "Appears in American journalism and fiction: 'spurned an offer', 'a spurned lover'.",
+            "Rare in conversation, where 'turn down' or 'reject' is normal.",
+            "The past participle 'spurned' (rejected in love) is the most common form in pop culture.",
+            "Same in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "spurn",
+            "chinese": "轻蔑地拒绝；一口回绝",
+            "ipa": "/spɝn/",
+            "originalMeaning": "To reject someone or something with contempt, as if unworthy of consideration. Literary or journalistic register.",
+            "synonyms": [
+              "reject",
+              "rebuff",
+              "turn down",
+              "scorn",
+              "snub"
+            ],
+            "antonyms": [
+              "accept",
+              "welcome",
+              "embrace"
+            ],
+            "examples": [
+              "The star player spurned a huge offer from a rival team to stay with his hometown club.",
+              "She spurned every attempt he made to apologize."
+            ],
+            "historicalEvolution": "From Old English 'spurnan' (to kick, strike against, reject), related to 'spur'. The literal sense of kicking something away gave way by the 1300s to rejecting with contempt."
+          },
+          {
+            "term": "spurned lover",
+            "chinese": "被抛弃的情人",
+            "ipa": "/ˈspɝnd ˈlʌvɚ/",
+            "originalMeaning": "A person whose romantic love has been rejected, often portrayed as hurt, angry, or vengeful.",
+            "synonyms": [
+              "jilted lover",
+              "rejected suitor",
+              "ex"
+            ],
+            "antonyms": [
+              "happy couple",
+              "beloved"
+            ],
+            "examples": [
+              "The movie's villain is a spurned lover who sets out to ruin the wedding.",
+              "Police first suspected a spurned lover, but the evidence pointed elsewhere."
+            ],
+            "historicalEvolution": "A stock phrase of romance and crime writing since at least the 1800s, built on the participle 'spurned' (rejected). It now appears mainly in news and entertainment writing."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈspɝn/",
+          "fastIpa": "/spɝn/",
+          "carefulSpeakerGuide": "One syllable: SPURN, rhyming with 'turn'. The s-p cluster has an unaspirated p; the vowel is the r-colored 'ur' sound of 'bird', then n.",
+          "fastSpeechFeatures": [
+            "After s, the p has no puff of air: /sp/ sounds closer to 'sb'.",
+            "The past form 'spurned' ends in /nd/: /spɝnd/."
+          ],
+          "intonationAndChunking": "In 'she SPURNED the OFfer' both SPURNED and OF carry beats; in 'a SPURNED LOVer' the noun takes slightly more stress.",
+          "keyDifference": "Make the vowel the American r-colored /ɝ/ (as in 'bird'), not 'spun' or 'spoon'."
+        },
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "spurn",
+              "explanation": "Regular: spurns, spurned, spurning. Takes an object: 'spurn an offer', 'spurn someone's advances'. The participle 'spurned' works as an adjective: 'a spurned lover'. Not used with 'at'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: outside an apartment door, a woman turns her face away and holds up a hand to refuse a bouquet of roses that a man offers her; medium shot, soft evening hallway lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/spɝn/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式读法 /ˈskɔrnfəl/ 带 r 音。",
-     "evidence": [
-      "美国日常叙述中 scornful of 的常见搭配",
-      "美式发音的 r 音是与英式读法的区别点"
-     ]
+    {
+      "id": "20",
+      "word": "scoff",
+      "chinese": "嘲笑",
+      "ipa": "/skɑf/",
+      "image": "vocab/showing-contempt/20.webp",
+      "analysis": {
+        "translation": "嗤之以鼻；嘲笑",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'scoff' is natural American English for mocking an idea with contemptuous disbelief, used in both speech and writing.",
+          "evidence": [
+            "Common in American conversation and news: 'People scoffed at the idea', 'he scoffed'.",
+            "Often describes a short contemptuous laugh or snort of disbelief, especially in fiction ('she scoffed').",
+            "The informal British sense 'eat greedily' is largely unknown in American English.",
+            "In casual speech, 'laughed it off' or 'rolled their eyes' express a similar reaction."
+          ]
+        },
+        "terms": [
+          {
+            "term": "scoff",
+            "chinese": "嗤之以鼻；嘲笑",
+            "ipa": "/skɑf/",
+            "originalMeaning": "To express contemptuous disbelief or mockery, often with a short laugh, about an idea, claim, or warning considered foolish.",
+            "synonyms": [
+              "sneer",
+              "mock",
+              "jeer",
+              "laugh off",
+              "pooh-pooh"
+            ],
+            "antonyms": [
+              "take seriously",
+              "praise",
+              "respect"
+            ],
+            "examples": [
+              "When I said I'd run a marathon, my brother just scoffed.",
+              "Investors scoffed when the company said it would sell glasses online."
+            ],
+            "historicalEvolution": "Probably from a Scandinavian source related to Danish 'skuffe' (to deceive). It entered English as a noun meaning 'mockery' in the 1300s; the verb 'to scoff (at)' is recorded from the late 1300s."
+          },
+          {
+            "term": "scoff at",
+            "chinese": "嘲笑；对……不屑一顾",
+            "ipa": "/ˈskɑf æt/",
+            "originalMeaning": "To mock or dismiss something as ridiculous or not worth taking seriously.",
+            "synonyms": [
+              "sneer at",
+              "laugh at",
+              "dismiss",
+              "deride"
+            ],
+            "antonyms": [
+              "take seriously",
+              "heed"
+            ],
+            "examples": [
+              "Some scientists scoffed at the theory at first, but it turned out to be right.",
+              "Don't scoff at a free upgrade; take it."
+            ],
+            "historicalEvolution": "'Scoff at' has been the standard pattern for naming the target since Middle English, parallel to 'laugh at' and 'mock at' (the latter now archaic)."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈskɑf/",
+          "fastIpa": "/skɑf/",
+          "carefulSpeakerGuide": "One syllable: SKAHF. The s-k cluster has an unaspirated k. In most of the US the vowel is the open 'ah' of 'father'; some speakers use 'aw' /ɔ/. End with a clear f.",
+          "fastSpeechFeatures": [
+            "The k after s has no puff of air: /sk/.",
+            "Final f links to a vowel: 'scoff at' sounds like 'skah-fat'."
+          ],
+          "intonationAndChunking": "In 'they SCOFFED at the iDEa' the beats fall on SCOFFED and DE; 'at the' is weak and quick.",
+          "keyDifference": "Keep s and k together with no vowel before s ('es-coff'), and say 'scoffed' as one syllable /skɑft/."
+        },
+        "grammar": {
+          "structure": "Intransitive verb (usually with 'at')",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "scoff",
+              "explanation": "Regular: scoffs, scoffed, scoffing. Used alone ('He scoffed') or with 'at' ('scoff at the idea'). It can introduce speech: '\"You? A chef?\" she scoffed.' It does not take a direct object in this sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a living room couch, a teenage brother lets out a skeptical laugh and rolls his eyes as his sister, wearing new running shoes, gestures proudly; medium shot, warm afternoon light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skɑf/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈskɔrn fəl",
-     "fastIpa": "ˈskɔrnfəl",
-     "notes": "重音在第一音节；美式读法带 r 音；海报标音混乱，已按标准美式重标。"
-    },
-    "usageNotes": "scornful 最常见的句型是 be scornful of someone/something（对……嗤之以鼻）；a scornful laugh/look 也是高频搭配。"
-   }
-  },
-  {
-   "id": "10",
-   "word": "sneering",
-   "chinese": "讥讽的",
-   "ipa": "ˈsnɪrɪŋ",
-   "image": "vocab/showing-contempt/10.webp",
-   "analysis": {
-    "sense": "Showing contempt in a mocking, superior way; describing a look, tone, or remark full of sneers.",
-    "definition": "Expressing contempt through a mocking smile, tone, or words; used to describe the attitude behind a sneer.",
-    "forms": [
-     "sneeringly"
-    ],
-    "wordFamily": [
-     {
-      "word": "sneer",
-      "pos": "verb",
-      "chinese": "嘲笑、冷笑"
-     },
-     {
-      "word": "sneer",
-      "pos": "noun",
-      "chinese": "嘲笑、冷笑"
-     }
-    ],
-    "synonyms": [
-     "mocking",
-     "scornful",
-     "derisive"
-    ],
-    "antonyms": [
-     "warm",
-     "sincere",
-     "admiring"
-    ],
-    "confusables": [
-     "sneer"
-    ],
-    "examples": [
-     "He made a sneering remark about her small-town accent.",
-     "The review was full of sneering comments about the young director."
-    ],
-    "history": "由 sneer（冷笑，词源与『鼻子哼声』有关）加 -ing 构成的形容词，19 世纪起常用来形容评论、语气和表情里那种高高在上的讥讽味。",
-    "mnemonic": "sneering 是 sneer 的『进行时定格』：嘴角正翘着、鼻子正哼着——讥讽正在发生的画面。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sneering' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面通用，尤其常见于影评、时评里形容刻薄语气；日常对话也能用。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式读法 /ˈsnɪrɪŋ/ 带 r 音。",
-     "evidence": [
-      "美国影评时评中 sneering tone/comments 的常见搭配",
-      "美剧评论里形容反派语气的常用词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈsnɪ rɪŋ",
-     "fastIpa": "ˈsnɪrɪŋ",
-     "notes": "重音在第一音节；美式读法带 r 音；海报标音拼写混乱，已重标。"
-    },
-    "usageNotes": "sneering 多作定语：a sneering tone/remark/review；它来自现在分词，语感比 sneer 本身更强调『态度持续而明显』。"
-   }
-  },
-  {
-   "id": "11",
-   "word": "dismissive",
-   "chinese": "不屑一顾的",
-   "ipa": "dɪsˈmɪsɪv",
-   "image": "vocab/showing-contempt/11.webp",
-   "analysis": {
-    "sense": "Showing that you think someone or something is not worth considering; brushing it aside.",
-    "definition": "Treating an idea, person, or concern as unimportant and not worth your time or attention, often with a wave of the hand, literally or figuratively.",
-    "forms": [
-     "dismissively"
-    ],
-    "wordFamily": [
-     {
-      "word": "dismiss",
-      "pos": "verb",
-      "chinese": "不予考虑；解雇"
-     },
-     {
-      "word": "dismissal",
-      "pos": "noun",
-      "chinese": "驳回；解雇"
-     }
-    ],
-    "synonyms": [
-     "disdainful",
-     "contemptuous",
-     "scornful"
-    ],
-    "antonyms": [
-     "respectful",
-     "attentive",
-     "considerate"
-    ],
-    "confusables": [
-     "dismissal"
-    ],
-    "examples": [
-     "She was dismissive of his concerns and changed the subject.",
-     "He gave a dismissive wave and went back to his laptop."
-    ],
-    "history": "源自动词 dismiss（打发走、驳回），来自拉丁语 dimittere（送走、放开）；dismissive 就是把对方的意见像打发人一样随手送走，不屑一顾。",
-    "mnemonic": "dismissive 的画面是『挥手打发』：对方话还没说完，你已经摆手让他走开——不屑一顾就是这个动作。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dismissive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "美式日常口语高频词，形容态度时非常常用；语气不算粗鲁，但明确表示『不值得理会』。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，在美国日常对话和职场语境里尤其高频。",
-     "evidence": [
-      "美国职场沟通中形容态度的常用词，如 a dismissive attitude",
-      "美剧里描写人物摆手打发的经典形容词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "dɪs ˈmɪ sɪv",
-     "fastIpa": "dɪsˈmɪsɪv",
-     "notes": "重音在第二音节；海报把第二音节误写成 mist，已订正为 /mɪs/。"
-    },
-    "usageNotes": "dismissive 常接 of：be dismissive of someone's concerns/ideas；注意别和 dismiss 的『解雇』义混淆，a dismissive boss 是态度傲慢，dismissal 才是解雇。"
-   }
-  },
-  {
-   "id": "12",
-   "word": "belittle",
-   "chinese": "贬低",
-   "ipa": "bɪˈlɪtəl",
-   "image": "vocab/showing-contempt/12.webp",
-   "analysis": {
-    "sense": "To make someone or something seem less important or less impressive than they really are.",
-    "definition": "To describe or treat someone or something in a way that makes them seem small, unimportant, or less capable than they really are.",
-    "forms": [
-     "belittled",
-     "belittling",
-     "belittles"
-    ],
-    "wordFamily": [
-     {
-      "word": "little",
-      "pos": "adjective",
-      "chinese": "小的"
-     }
-    ],
-    "synonyms": [
-     "disparage",
-     "depreciate",
-     "run down"
-    ],
-    "antonyms": [
-     "praise",
-     "build up",
-     "compliment"
-    ],
-    "confusables": [
-     "belittling"
-    ],
-    "examples": [
-     "Stop belittling your sister in front of her friends.",
-     "A good manager never belittles people for asking questions."
-    ],
-    "history": "由 be- 加 little（小）构成，字面『把人变小』；这个词因托马斯·杰斐逊 18 世纪末的使用记录而出名，是少数能追溯到美国早期文献的贬低词。",
-    "mnemonic": "belittle 就是 be + little：把一个人说小、看小——贬低的本质就是『缩小对方』。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Belittle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语常用，美国职场和家庭教育语境里出现频率很高；语气明确带批评色彩。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，在美国职场沟通与育儿话题中尤其常见。",
-     "evidence": [
-      "美国管理类文章中批评领导行为的高频词",
-      "美式口语里 Don't belittle me 是常见反驳句"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "bɪ ˈlɪ təl",
-     "fastIpa": "bɪˈlɪtəl",
-     "notes": "重音在第二音节；-tle 读 /təl/，t 不必爆破，轻轻带过即可。"
-    },
-    "usageNotes": "belittle 的对象多是人或其成就：belittle someone's efforts/achievements；它强调『言语上把人说小』，比 ignore 的无视更主动、更伤人。"
-   }
-  },
-  {
-   "id": "13",
-   "word": "depreciate",
-   "chinese": "贬低",
-   "ipa": "dɪˈpriʃiˌeɪt",
-   "image": "vocab/showing-contempt/13.webp",
-   "analysis": {
-    "sense": "To fall in value; also, in formal use, to belittle or speak of something as having little value.",
-    "definition": "Primarily, to lose value over time, as a car or currency does; secondarily and more formally, to undervalue or belittle someone or something.",
-    "forms": [
-     "depreciated",
-     "depreciating",
-     "depreciates"
-    ],
-    "wordFamily": [
-     {
-      "word": "depreciation",
-      "pos": "noun",
-      "chinese": "贬值；折旧"
-     },
-     {
-      "word": "appreciate",
-      "pos": "verb",
-      "chinese": "增值；欣赏"
-     }
-    ],
-    "synonyms": [
-     "belittle",
-     "disparage",
-     "devalue"
-    ],
-    "antonyms": [
-     "appreciate",
-     "praise",
-     "value"
-    ],
-    "confusables": [
-     "appreciate",
-     "deprecation"
-    ],
-    "examples": [
-     "A new car depreciates the moment you drive it off the lot.",
-     "He tended to depreciate his own achievements whenever anyone praised them."
-    ],
-    "history": "源自拉丁语 depretiatus（降价），由 de-（向下）加 pretium（价格）构成；本义是价格往下走，先用于财务『贬值』，后引申出正式的『贬低』义。",
-    "mnemonic": "depreciate 的词根是 price（价格）：价格往下掉是『贬值』，把人往下说就是『贬低』——一降到底。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Depreciate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "『贬低』义偏正式且不如 belittle 常用；日常语境里 depreciate 90% 指资产贬值、折旧。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；财务义在美国税务与会计语境里是绝对高频。",
-     "evidence": [
-      "美国税务话题中 depreciation（折旧）是核心术语",
-      "美式口语里谈车价必用 depreciate 指贬值"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "dɪ ˈpri ʃi eɪt",
-     "fastIpa": "dɪˈpriʃiˌeɪt",
-     "notes": "重音在第二音节；-ci- 读 /ʃi/，海报误写成 jie，已订正；注意它最常用的义项其实是财务上的『贬值』。"
-    },
-    "usageNotes": "⚠️ 海报只给了『贬低』一义，容易误导：depreciate 的主导义是『（资产）贬值、折旧』，说人『贬低』时更地道的词是 belittle/disparage；读到 depreciate 先想钱，再想人。"
-   }
-  },
-  {
-   "id": "14",
-   "word": "disparage",
-   "chinese": "贬损",
-   "ipa": "dɪˈspɛrɪdʒ",
-   "image": "vocab/showing-contempt/14.webp",
-   "analysis": {
-    "sense": "To speak about someone or something in a way that damages their reputation or makes them seem worthless.",
-    "definition": "To criticize someone or something in a way that suggests they have little value or importance, lowering them in other people's eyes.",
-    "forms": [
-     "disparaged",
-     "disparaging",
-     "disparages"
-    ],
-    "wordFamily": [
-     {
-      "word": "disparaging",
-      "pos": "adjective",
-      "chinese": "贬损的"
-     },
-     {
-      "word": "disparagement",
-      "pos": "noun",
-      "chinese": "贬损"
-     }
-    ],
-    "synonyms": [
-     "belittle",
-     "run down",
-     "badmouth"
-    ],
-    "antonyms": [
-     "praise",
-     "commend",
-     "speak highly of"
-    ],
-    "confusables": [
-     "disparaging"
-    ],
-    "examples": [
-     "He made disparaging remarks about his former employer in the interview.",
-     "Don't disparage a whole generation just because their habits differ from yours."
-    ],
-    "history": "源自古法语 desparagier（使门不当户不对），由 des- 加 parage（等级、出身）构成，原指『与低等级的人通婚而丢脸』，后泛化为『贬低、贬损』。",
-    "mnemonic": "disparage 的老本行是『拉低等级』：把对方的段位往下压——贬损就是给人降级。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Disparage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "偏正式，新闻和法律语境常见（如 non-disparagement clause 禁贬损条款）；日常口语可用 talk down/badmouth 替代。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美国雇佣合同里的 non-disparagement clause 是职场高频表达。",
-     "evidence": [
-      "美国职场法律用语 non-disparagement clause",
-      "新闻报道中 disparaging remarks 的固定搭配"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "dɪ ˈspɛ rɪdʒ",
-     "fastIpa": "dɪˈspɛrɪdʒ",
-     "notes": "重音在第二音节；海报把元音误写成 speendʒ，已订正为 /spɛrɪdʒ/。"
-    },
-    "usageNotes": "高频搭配：disparaging remarks/comments（贬损性言论）；职场文件里 non-disparagement 表示『双方不得互相贬损』，是离职协议的常见条款。"
-   }
-  },
-  {
-   "id": "15",
-   "word": "slight",
-   "chinese": "轻视",
-   "ipa": "slaɪt",
-   "image": "vocab/showing-contempt/15.webp",
-   "analysis": {
-    "sense": "To insult someone by treating them with a lack of respect or attention; a deliberate act of disrespect.",
-    "definition": "As a verb, to treat someone rudely through inattention or disrespect; as a noun, a deliberate insult or act of disrespect; the adjective 'slight' separately means small or slim.",
-    "forms": [
-     "slighted",
-     "slighting",
-     "slights"
-    ],
-    "wordFamily": [
-     {
-      "word": "slightly",
-      "pos": "adverb",
-      "chinese": "稍微"
-     }
-    ],
-    "synonyms": [
-     "snub",
-     "disrespect",
-     "ignore"
-    ],
-    "antonyms": [
-     "honor",
-     "respect",
-     "flatter"
-    ],
-    "confusables": [
-     "slightly",
-     "sleight"
-    ],
-    "examples": [
-     "She felt slighted when her name was left off the thank-you list.",
-     "He took the remark as a slight against his whole family."
-    ],
-    "history": "动词与名词的『轻视』义源自古诺斯语 sléttr（平的、轻的）一系的发展：把人看『轻』就是轻视；形容词『轻微的、纤细的』与它同源，都是『分量轻』的引申。",
-    "mnemonic": "slight 的核心是『轻』：分量轻 → 轻微的；把人看轻 → 轻视他——一个『轻』字串起三个义项。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Slight' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "动词名词的『轻视』义在口语书面都可用，feel slighted 是很地道的表达；形容词义『轻微的』频率更高，要靠语境区分。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；feel slighted 是美国日常对话里的常见表达。",
-     "evidence": [
-      "美国口语中 feel slighted（觉得被怠慢）的说法",
-      "职场叙事里 an unintended slight（无心的怠慢）的搭配"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "slaɪt",
-     "fastIpa": "slaɪt",
-     "notes": "只有一个音节；海报误写成 slart，已订正为 /slaɪt/。"
-    },
-    "usageNotes": "⚠️ slight 一词三义：形容词『轻微的/纤细的』（a slight fever）、动词『轻视、怠慢』（slight someone）、名词『怠慢之举』（a slight）；本卡收的是轻视义，别和 slight 的发音近亲 sleight（手法，如 sleight of hand）混淆。"
-   }
-  },
-  {
-   "id": "16",
-   "word": "disregard",
-   "chinese": "忽视",
-   "ipa": "ˌdɪsrɪˈɡɑrd",
-   "image": "vocab/showing-contempt/16.webp",
-   "analysis": {
-    "sense": "To pay no attention to something or someone; to treat it as unimportant.",
-    "definition": "To deliberately ignore something — a rule, a warning, a person — treating it as if it does not matter or does not exist.",
-    "forms": [
-     "disregarded",
-     "disregarding",
-     "disregards"
-    ],
-    "wordFamily": [
-     {
-      "word": "regard",
-      "pos": "verb",
-      "chinese": "看待；注视"
-     },
-     {
-      "word": "regardless",
-      "pos": "adverb",
-      "chinese": "不管怎样"
-     }
-    ],
-    "synonyms": [
-     "ignore",
-     "overlook",
-     "brush aside"
-    ],
-    "antonyms": [
-     "heed",
-     "observe",
-     "respect"
-    ],
-    "confusables": [
-     "regardless"
-    ],
-    "examples": [
-     "Drivers who disregard the speed limit put everyone at risk.",
-     "She showed a complete disregard for the safety rules."
-    ],
-    "history": "由 dis-（不）加 regard（注视、看重，源自古法语 regarder『看守』）构成，字面『连看都不看』；17 世纪起既作动词『忽视』，也作名词『漠视』。",
-    "mnemonic": "disregard = dis + regard（看重）：把『看重』拿掉，剩下的就是连看都不看的忽视。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Disregard' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面通用，语气比 ignore 略正式；名词 a complete disregard for 是评论里的高频搭配。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式读法 gard 带 r 音。",
-     "evidence": [
-      "美国新闻中 disregard for the law/rules 的固定搭配",
-      "正式通知里 disregarded 的常见用法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "dɪs rɪ ˈɡɑrd",
-     "fastIpa": "ˌdɪsrɪˈɡɑrd",
-     "notes": "重音在第三音节；美式 gard 带 r 音 /ɡɑrd/；海报标音拼写混乱，已重标。"
-    },
-    "usageNotes": "disregard 的对象多是规则、警告、感受、安全：disregard the warning / a disregard for safety；它比 ignore 更强调『明知存在却不放在眼里』。"
-   }
-  },
-  {
-   "id": "17",
-   "word": "ignore",
-   "chinese": "忽略",
-   "ipa": "ɪɡˈnɔr",
-   "image": "vocab/showing-contempt/17.webp",
-   "analysis": {
-    "sense": "To pay no attention to someone or something on purpose; to act as if they are not there.",
-    "definition": "To deliberately pay no attention to a person, sound, message, or fact; to refuse to notice or respond.",
-    "forms": [
-     "ignored",
-     "ignoring",
-     "ignores"
-    ],
-    "wordFamily": [
-     {
-      "word": "ignorant",
-      "pos": "adjective",
-      "chinese": "无知的"
-     },
-     {
-      "word": "ignorance",
-      "pos": "noun",
-      "chinese": "无知"
-     }
-    ],
-    "synonyms": [
-     "disregard",
-     "overlook",
-     "tune out"
-    ],
-    "antonyms": [
-     "notice",
-     "heed",
-     "acknowledge"
-    ],
-    "confusables": [
-     "ignorant"
-    ],
-    "examples": [
-     "He ignored my texts for three days.",
-     "You can't just ignore a check-engine light and hope for the best."
-    ],
-    "history": "源自拉丁语 ignorare（不知道、不理会），由 in-（不）加 gnarus（知道的）构成；本义『不知道』，后发展出主动的『故意不理会』，是现代最常用的忽视词。",
-    "mnemonic": "ignore 里藏着『装不知道』：明明看见了，却装作没这回事——故意不理，就是 ignore。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Ignore' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语里最常用的『不理会』词，没有之一；任何非正式场合都自然。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地共同的默认忽视词。",
-     "evidence": [
-      "美国日常对话最高频的忽视词，如 Just ignore him",
-      "社交媒体语境里 ignore a message/friend request 的说法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ɪɡ ˈnɔr",
-     "fastIpa": "ɪɡˈnɔr",
-     "notes": "重音在第二音节；美式 nor 带 r 音 /nɔr/。"
-    },
-    "usageNotes": "ignore 强调『故意』：ignore a text/a warning 都是明知而装不知；与 ignorant（无知的）同根但词性义不同，骂人无知别用错成 ignore。ignore 与 disregard 的区别：ignore 更口语、更万能，disregard 更正式、多接规则类对象。"
-   }
-  },
-  {
-   "id": "18",
-   "word": "flout",
-   "chinese": "公然藐视",
-   "ipa": "flaʊt",
-   "image": "vocab/showing-contempt/18.webp",
-   "analysis": {
-    "sense": "To openly disobey a rule, law, or convention in a scornful way, showing you do not care.",
-    "definition": "To defy a rule or custom openly and scornfully — not secretly breaking it, but breaking it in public to show contempt for it.",
-    "forms": [
-     "flouted",
-     "flouting",
-     "flouts"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "defy",
-     "disregard",
-     "mock"
-    ],
-    "antonyms": [
-     "obey",
-     "observe",
-     "respect"
-    ],
-    "confusables": [
-     "flaunt"
-    ],
-    "examples": [
-     "The company openly flouted the safety regulations for years.",
-     "Teenagers flout the dress code as a way of showing independence."
-    ],
-    "history": "词源可能与中古荷兰语 fluyten（吹笛子、嘲笑）或古法语的『吹口哨表示轻蔑』有关；16 世纪起 flout 固定为『公然藐视（规则）』，重点在公开与不屑。",
-    "mnemonic": "flout 的画面是『当众吹口哨』：规则贴在墙上，你当着所有人的面吹着口哨违反它——公然，就是关键词。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Flout' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "偏正式，新闻报道高频词；对象几乎总是规则、法律、惯例，不直接接人。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美国新闻里 flout the law/rules 是标准搭配。",
-     "evidence": [
-      "美国新闻标题中 flout the rules 的高频搭配",
-      "评论写作里形容公然违规的标准动词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "flaʊt",
-     "fastIpa": "flaʊt",
-     "notes": "只有一个音节；ou 读双元音 /aʊ/，别读成 /oʊ/。"
-    },
-    "usageNotes": "⚠️ 最易混词：flout（公然藐视规则）≠ flaunt（炫耀，flaunt your wealth）；连美国人自己都常写错。flout 的宾语是 rules/laws/conventions，不是人。"
-   }
-  },
-  {
-   "id": "19",
-   "word": "spurn",
-   "chinese": "轻蔑地拒绝",
-   "ipa": "spɝn",
-   "image": "vocab/showing-contempt/19.webp",
-   "analysis": {
-    "sense": "To reject someone or something with contempt, as if it were beneath you.",
-    "definition": "To refuse an offer, help, or a person scornfully, treating it as worthless or offensive to even consider.",
-    "forms": [
-     "spurned",
-     "spurning",
-     "spurns"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "reject scornfully",
-     "snub",
-     "disdain"
-    ],
-    "antonyms": [
-     "accept",
-     "welcome",
-     "embrace"
-    ],
-    "confusables": [
-     "spur"
-    ],
-    "examples": [
-     "She spurned his apology and deleted his number.",
-     "The voters spurned the corrupt candidate at the polls."
-    ],
-    "history": "源自古英语 spurnan（踢开、绊倒），本义是用脚把东西踢开；字面动作就是它的词义：像踢开一块石头一样拒绝——轻蔑全在那一脚里。",
-    "mnemonic": "spurn 是『一脚踢开』：offer 递到面前，你看都不看一脚踢开——这个动作画面就是词义本身。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Spurn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "偏正式、带文气，新闻叙事里形容拒绝提议、追求者时常见；日常口语多用 turn down flat。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式读法 /spɝn/ 带儿化音。",
-     "evidence": [
-      "美国政治新闻中 voters spurned 的常见用法",
-      "小说叙事里 spurned lover（被拒的追求者）的经典形象"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "spɝn",
-     "fastIpa": "spɝn",
-     "notes": "只有一个音节；美式读法是儿化元音 /ɝ/，海报的长音标法已按美式订正。"
-    },
-    "usageNotes": "spurn 的典型宾语：an offer、an apology、advances（求爱）、help；a spurned lover 是文学与新闻里的固定形象。别和 spur（刺激、马刺）混淆，拼写只差一个字母。"
-   }
-  },
-  {
-   "id": "20",
-   "word": "scoff",
-   "chinese": "嘲笑",
-   "ipa": "skɔf",
-   "image": "vocab/showing-contempt/20.webp",
-   "analysis": {
-    "sense": "To laugh or speak about something in a way that shows you think it is stupid or impossible.",
-    "definition": "To mock an idea, claim, or warning with contemptuous disbelief, as if it were too foolish to take seriously.",
-    "forms": [
-     "scoffed",
-     "scoffing",
-     "scoffs"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "mock",
-     "sneer",
-     "jeer"
-    ],
-    "antonyms": [
-     "believe",
-     "respect",
-     "take seriously"
-    ],
-    "confusables": [
-     "scofflaw"
-    ],
-    "examples": [
-     "Critics scoffed at the idea that people would pay for bottled water.",
-     "\"A haunted house?\" he scoffed. \"There's no such thing.\""
-    ],
-    "history": "词源可能来自斯堪的纳维亚语 skaup（嘲笑、戏弄）；14 世纪进入英语后一直表示带着不信的嘲笑——先觉得荒谬，再笑出声来。",
-    "mnemonic": "scoff 是『先不信、后发笑』：听到离谱的话先噗嗤一声——不屑和不信搅在一起的那声笑。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scoff' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语常用，尤其 scoff at the idea that… 是美国人反驳离谱说法时的招牌句式。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式发音 /skɔf/ 与 /skɑf/ 并存。",
-     "evidence": [
-      "美国日常对话中 scoff at the idea 的高频句式",
-      "美剧台词里表达不信嘲笑的常用动词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "skɔf",
-     "fastIpa": "skɔf",
-     "notes": "只有一个音节；美式读法 o 读 /ɔ/（部分美国人读 /ɑ/），两种都正常。"
-    },
-    "usageNotes": "scoff 几乎总接 at：scoff at a suggestion/warning/idea；它比 mock 多一层『根本不信』，对象多是观点说法，而不是人本身。另有一个不相关义：英式俚语 scoff 指狼吞虎咽，美式不用此义，本卡不收。"
-   }
-  },
-  {
-   "id": "21",
-   "word": "jeer",
-   "chinese": "讥笑",
-   "ipa": "dʒɪr",
-   "image": "vocab/showing-contempt/21.webp",
-   "analysis": {
-    "sense": "To shout or laugh at someone in a rude, mocking way, usually as part of a crowd.",
-    "definition": "To mock someone loudly and publicly, shouting rude remarks or laughing at them, typically as a group or crowd.",
-    "forms": [
-     "jeered",
-     "jeering",
-     "jeers"
-    ],
-    "wordFamily": [
-     {
-      "word": "jeering",
-      "pos": "adjective",
-      "chinese": "讥笑的"
-     }
-    ],
-    "synonyms": [
-     "mock",
-     "boo",
-     "taunt"
-    ],
-    "antonyms": [
-     "cheer",
-     "applaud",
-     "encourage"
-    ],
-    "confusables": [
-     "cheer"
-    ],
-    "examples": [
-     "The crowd jeered when the referee made the call.",
-     "He was jeered off the stage by an angry audience."
-    ],
-    "history": "词源不确定，可能与 cheer（欢呼）同源或互为反义戏仿：同样是人群喊叫，cheer 是喝彩、jeer 是倒彩；16 世纪起 jeer 固定为人群的讥笑起哄。",
-    "mnemonic": "jeer 和 cheer 只差一个字母、意思正相反：人群的喊声朝上捧是 cheer，朝下砸就是 jeer。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Jeer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语书面都可用，体育与政治集会报道里高频；强调人群集体起哄的场面。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式体育报道中形容主场球迷起哄的常用词。",
-     "evidence": [
-      "美国体育新闻中 fans jeered 的高频搭配",
-      "政治集会报道里 jeers and boos 的并列说法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "dʒɪr",
-     "fastIpa": "dʒɪr",
-     "notes": "只有一个音节；美式读法带 r 音 /dʒɪr/；j 读 /dʒ/，别读成拼音的 j。"
-    },
-    "usageNotes": "jeer 的典型主语是人群：fans/a crowd/the audience；常与 boo 连用（jeers and boos 嘘声一片）。与 cheer 拼写只差一字母、含义相反，是它最重要的易混点。"
-   }
-  }
- ]
+    {
+      "id": "21",
+      "word": "jeer",
+      "chinese": "讥笑",
+      "ipa": "/dʒɪr/",
+      "image": "vocab/showing-contempt/21.webp",
+      "analysis": {
+        "translation": "讥笑；嘲弄；起哄",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'jeer' is natural American English for loud, rude mockery, especially by a crowd; it is common in sports and news reporting.",
+          "evidence": [
+            "Typical of American sports coverage: 'Fans jeered the visiting team', 'boos and jeers'.",
+            "Often paired with 'boo': 'booed and jeered'.",
+            "Implies a group and noise, unlike quiet 'sneer' or 'scoff'.",
+            "In casual speech Americans might say 'heckle' or 'boo'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "jeer",
+            "chinese": "讥笑；起哄",
+            "ipa": "/dʒɪr/",
+            "originalMeaning": "To shout rude, mocking remarks or laugh loudly at someone, typically as part of a crowd; as a noun, such a shout.",
+            "synonyms": [
+              "boo",
+              "heckle",
+              "taunt",
+              "mock",
+              "hoot"
+            ],
+            "antonyms": [
+              "cheer",
+              "applaud",
+              "acclaim"
+            ],
+            "examples": [
+              "Fans jeered the referee after the controversial call.",
+              "The senator's speech was interrupted by jeers from the back of the room."
+            ],
+            "historicalEvolution": "Of uncertain origin; it appeared in English in the 1550s, possibly related to Dutch or German words for mocking or shouting. The noun 'a jeer' followed in the 1600s."
+          },
+          {
+            "term": "boos and jeers",
+            "chinese": "嘘声和嘲笑声",
+            "ipa": "/ˈbuz ən ˈdʒɪrz/",
+            "originalMeaning": "The loud, hostile noise of a crowd expressing disapproval and contempt.",
+            "synonyms": [
+              "catcalls",
+              "heckling",
+              "hooting"
+            ],
+            "antonyms": [
+              "cheers and applause",
+              "a standing ovation"
+            ],
+            "examples": [
+              "The quarterback left the field to boos and jeers from the home crowd.",
+              "Her announcement was met with boos and jeers."
+            ],
+            "historicalEvolution": "A common paired expression in sports and political reporting since the 20th century, combining 'boo' (a sound of disapproval, 1800s) and 'jeer'."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdʒɪr/",
+          "fastIpa": "/dʒɪr/",
+          "carefulSpeakerGuide": "One syllable: JEER, rhyming with 'here'. Start with the 'j' sound, glide into the r-colored vowel, and end with a full American r.",
+          "fastSpeechFeatures": [
+            "The vowel and r merge into one r-colored sound /ɪr/.",
+            "Before a vowel, the r links: 'jeered at' sounds like 'jeer-dat'."
+          ],
+          "intonationAndChunking": "In 'FANS JEERED the REF' each content word takes a beat; in 'to BOOS and JEERS' 'and' reduces to /ən/.",
+          "keyDifference": "End with a clear American r, not 'jee-uh', and do not confuse it with 'cheer' (the opposite): /dʒ/ versus /tʃ/."
+        },
+        "grammar": {
+          "structure": "Verb (transitive or with 'at'); also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "jeer",
+              "explanation": "Regular: jeers, jeered, jeering. Can take a direct object ('the crowd jeered him') or 'at' ('they jeered at the players'); both are standard in American English."
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "jeer",
+              "explanation": "Usually plural: 'jeers from the crowd', 'boos and jeers', 'to the jeers of fans'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a packed football stadium at night, fans in the stands shout and give thumbs-down gestures toward the field while a referee walks past below; wide shot from the field level looking up, bright stadium floodlights, no readable signs or logos. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒɪr/"
+      }
+    }
+  ]
 }

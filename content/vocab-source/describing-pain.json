@@ -12,1378 +12,2138 @@
       "id": "01",
       "word": "prickling",
       "chinese": "针刺般的疼痛",
-      "ipa": "ˈprɪkəlɪŋ",
+      "ipa": "/ˈprɪklɪŋ/",
       "image": "vocab/describing-pain/01.webp",
       "analysis": {
-        "sense": "A light, sharp, repeated sensation like tiny needles poking the skin; often describes nerve pain or the feeling when a numb limb wakes up.",
-        "definition": "A tingling, needle-like pain made of many tiny sharp points, as if small pins were lightly pricking the skin again and again.",
-        "examples": [
-          "He felt a prickling pain in his fingertips after the cold walk.",
-          "The rash came with a prickling sensation that would not go away."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "prickle",
-            "pos": "verb",
-            "chinese": "刺痛；感到刺痒"
-          },
-          {
-            "word": "prickly",
-            "pos": "adjective",
-            "chinese": "多刺的；易怒的"
-          }
-        ],
-        "synonyms": [
-          "tingling",
-          "pins and needles",
-          "stinging"
-        ],
-        "antonyms": [
-          "numbness",
-          "dullness"
-        ],
-        "confusables": [
-          "tingling"
-        ],
-        "history": "源自中古英语 prikke（刺、尖点），与 prick（刺）同源；本义是被细小尖物扎到的感觉，后来专门用来形容神经痛和肢体发麻后苏醒时那种密密麻麻的针刺感。",
-        "mnemonic": "prickling 里有 prick（扎）：像被很多小针一下下扎，就是 prickling。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Prickling' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "看诊描述神经症状时常用；日常口语里美国人更常说 pins and needles 或 tingling 来形容发麻的针刺感。"
-        },
+        "translation": "刺痛的；针扎似的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国神经科问诊中 prickling sensation 是标准描述词。",
+          "explanation": "Yes — Americans use 'prickling' for a light, pins-and-needles kind of discomfort, though it is more common in medical descriptions and writing than in casual talk, where people say 'tingling' or 'pins and needles'.",
           "evidence": [
-            "美国患者常说 a prickling feeling in my hands",
-            "医学问卷里的 prickling / tingling 并列选项"
+            "Common in American medical and health writing as 'a prickling sensation' or 'prickling or tingling', especially for nerve symptoms.",
+            "In everyday speech Americans more often say 'My foot fell asleep' or 'I've got pins and needles'.",
+            "Usually describes a sensation rather than strong pain; for something stronger people say 'stinging' or 'sharp'.",
+            "Shared with British English; no regional difference in meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "prickling",
+            "chinese": "刺痛的；针扎似的",
+            "ipa": "/ˈprɪklɪŋ/",
+            "originalMeaning": "Describing a light, repeated stinging feeling on the skin, as if tiny points were pricking it; typical of irritated nerves or a limb regaining feeling. Neutral, slightly clinical.",
+            "synonyms": [
+              "tingling",
+              "stinging",
+              "needle-like",
+              "prickly"
+            ],
+            "antonyms": [
+              "numb",
+              "painless"
+            ],
+            "examples": [
+              "She felt a prickling in her fingertips after shoveling snow without gloves.",
+              "The new wool sweater left a prickling rash along his neck."
+            ],
+            "historicalEvolution": "From the verb 'prickle', a diminutive of 'prick', going back to Old English 'pricel' (a goad or sharp point). 'Prickle' as a verb meaning to feel a stinging or tingling sensation is recorded from the 1500s, and the -ing form became a standard sensation word."
+          },
+          {
+            "term": "prickling sensation",
+            "chinese": "刺痛感；针刺感",
+            "ipa": "/ˈprɪklɪŋ sɛnˈseɪʃən/",
+            "originalMeaning": "The fixed phrase patients and doctors use for a mild needle-like feeling in the skin, often a sign of nerve irritation.",
+            "synonyms": [
+              "tingling sensation",
+              "pins-and-needles feeling"
+            ],
+            "antonyms": [
+              "numbness"
+            ],
+            "examples": [
+              "Tell the doctor if the prickling sensation in your feet gets worse at night.",
+              "Some sunscreens cause a prickling sensation on sensitive skin."
+            ],
+            "historicalEvolution": "A straightforward combination of 'prickling' with 'sensation' (from Latin 'sensatio'); it became a stock phrase in medical writing in the 19th and 20th centuries."
+          },
+          {
+            "term": "pins and needles",
+            "chinese": "发麻刺痛感；(手脚)麻了",
+            "ipa": "/ˈpɪnz ən ˈnidlz/",
+            "originalMeaning": "The prickling feeling in a limb that has been numb and is getting its feeling back; 'on pins and needles' figuratively means anxiously waiting.",
+            "synonyms": [
+              "tingling",
+              "a foot that's fallen asleep"
+            ],
+            "antonyms": [
+              "numbness"
+            ],
+            "examples": [
+              "I sat cross-legged so long that my whole leg went to pins and needles.",
+              "We were on pins and needles waiting for the test results."
+            ],
+            "historicalEvolution": "The image of many small sharp points describing the feeling is recorded from the early 1800s; the figurative 'on pins and needles' (anxious) followed later in the 19th century and is especially common in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɪ kə lɪŋ",
-          "fastIpa": "ˈprɪkəlɪŋ",
-          "notes": "重音在第一音节；中间是弱读 /kə/，别把三个音节都读满。"
+          "slowIpa": "/ˈprɪk.lɪŋ/",
+          "fastIpa": "/ˈprɪklɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: PRICK-ling. Stress the first. Keep the 'pr' cluster tight with no vowel between p and r, use a short 'i' as in 'pick', and go straight from k to l without adding 'uh'. End with a nasal 'ng', not 'n' or 'ng-g'.",
+          "fastSpeechFeatures": [
+            "The k is unreleased going into the l: /ˈprɪk̚lɪŋ/.",
+            "The l is a clear onset l here, not the dark l at the end of 'prickle'.",
+            "In 'a prickling sensation' the final ng links smoothly into the s with no added vowel."
+          ],
+          "intonationAndChunking": "In 'a PRICKling senSAtion' the first stress falls on PRICK and the main stress on SA; alone it falls: PRICKling↘.",
+          "keyDifference": "Do not insert a vowel inside 'kl' ('pric-ke-ling'); make it two clean syllables."
         },
-        "usageNotes": "⚠️ 海报 IPA 漏了中间的弱读 schwa，本卡按美式 ˈprɪkəlɪŋ 重标。prickling 强调『密密麻麻的小针点』，与单点尖锐的 sharp 区分。"
+        "grammar": {
+          "structure": "Participial adjective (also the -ing form of the verb 'prickle' and a noun for the sensation)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "prickling",
+              "explanation": "Present participle of 'prickle' used before a noun: 'a prickling pain', 'a prickling sensation'. Not gradable in practice (no 'very prickling'). As a verb: 'My skin prickled'; as a noun: 'a prickling in my hands'. Related: 'prickly' (adjective, covered in prickles; also touchy), 'prick' (to pierce lightly)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman sitting on a couch rubs her forearm and fingertips with a pained, puzzled expression, as if feeling tiny needle pricks after her arm fell asleep; close-up on her hand and face, soft window daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɪklɪŋ/"
       }
     },
     {
       "id": "02",
       "word": "gnawing",
       "chinese": "啮咬般的疼痛",
-      "ipa": "ˈnɔɪŋ",
+      "ipa": "/ˈnɔɪŋ/",
       "image": "vocab/describing-pain/02.webp",
       "analysis": {
-        "sense": "A steady, dull, wearing pain that feels as if something is slowly biting or chewing at you from inside; it does not let up.",
-        "definition": "A constant, nagging ache that feels like slow chewing or biting inside the body — classic for hunger pains and some stomach or bone pain.",
-        "examples": [
-          "A gnawing pain in his stomach kept him awake all night.",
-          "She described a gnawing ache deep in her hip."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "gnaw",
-            "pos": "verb",
-            "chinese": "啃；咬"
-          },
-          {
-            "word": "gnawing",
-            "pos": "noun",
-            "chinese": "啃咬般的持续疼痛"
-          }
-        ],
-        "synonyms": [
-          "nagging",
-          "persistent",
-          "wearing"
-        ],
-        "antonyms": [
-          "soothing",
-          "relief"
-        ],
-        "confusables": [
-          "nagging"
-        ],
-        "history": "源自古英语 gnagan（啃咬），是拟声色彩很强的日耳曼词；老鼠啃东西的声音和动作就是 gnaw 的画面，后来被借来形容那种被慢慢啃噬、挥之不去的疼痛。",
-        "mnemonic": "gnaw 是老鼠啃木头：疼痛像被小老鼠在身体里慢慢啃，就是 gnawing。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Gnawing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "书面和口语都用，多见于病痛叙述和文学描写；看诊时说 a gnawing pain 医生完全能懂。"
-        },
+        "translation": "折磨人的；隐隐咬噬般的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国胃病科普里 gnawing stomach pain 是形容饥饿样胃痛的固定说法。",
+          "explanation": "Yes — 'gnawing' is natural American English for a steady, wearing pain, most often hunger or stomach pain, and for a persistent worry ('a gnawing feeling').",
           "evidence": [
-            "美国健康科普常写 gnawing hunger pains",
-            "gnawing ache 是骨痛转述的高频词"
+            "Standard in American health writing: 'a gnawing or burning pain in the upper abdomen' is a textbook ulcer description.",
+            "'Gnawing hunger' and 'a gnawing feeling that something was wrong' are common in American fiction and journalism.",
+            "Slightly descriptive or written in tone; in casual talk people may say 'a constant ache' or 'it keeps bugging me'.",
+            "Shared with British English; no regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "gnawing",
+            "chinese": "折磨人的；隐隐咬噬般的",
+            "ipa": "/ˈnɔɪŋ/",
+            "originalMeaning": "Describing a dull, persistent pain or feeling that seems to slowly chew at you from inside and will not let up; literally, biting at something repeatedly.",
+            "synonyms": [
+              "nagging",
+              "persistent",
+              "aching",
+              "wearing"
+            ],
+            "antonyms": [
+              "fleeting",
+              "momentary"
+            ],
+            "examples": [
+              "By noon he had a gnawing emptiness in his stomach and no time for lunch.",
+              "She couldn't shake the gnawing worry that she'd left the stove on."
+            ],
+            "historicalEvolution": "From Old English 'gnagan' (to gnaw, bite repeatedly), related to Dutch 'knagen'. The figurative sense of pain, hunger, or worry 'gnawing' at a person is recorded from Middle English onward; the g has been silent since about the 1600s."
+          },
+          {
+            "term": "gnawing pain",
+            "chinese": "持续的隐痛；咬噬般的痛",
+            "ipa": "/ˈnɔɪŋ ˈpeɪn/",
+            "originalMeaning": "A steady, deep, dull pain that keeps wearing at you, often in the stomach or bones, rather than a sudden sharp one.",
+            "synonyms": [
+              "dull ache",
+              "nagging pain",
+              "constant ache"
+            ],
+            "antonyms": [
+              "sharp pain",
+              "shooting pain"
+            ],
+            "examples": [
+              "A gnawing pain that eases after eating can be a sign of an ulcer.",
+              "Her knee had a gnawing pain that got worse every time it rained."
+            ],
+            "historicalEvolution": "A combination of the adjective 'gnawing' and 'pain'; it became a standard phrase in English medical description by the 19th century."
+          },
+          {
+            "term": "gnaw at",
+            "chinese": "(担忧等)折磨；困扰",
+            "ipa": "/ˈnɔ æt/",
+            "originalMeaning": "Of a worry, doubt, or guilt: to keep troubling someone over time; literally, to bite at something repeatedly.",
+            "synonyms": [
+              "eat at",
+              "nag at",
+              "prey on"
+            ],
+            "antonyms": [
+              "reassure",
+              "put at ease"
+            ],
+            "examples": [
+              "The unanswered email gnawed at him all weekend.",
+              "Guilt over the argument kept gnawing at her until she called her sister."
+            ],
+            "historicalEvolution": "The literal phrase, used of animals biting at bones or wood, is old; the figurative use for emotions working on the mind developed in Middle and Early Modern English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnɔ ɪŋ",
-          "fastIpa": "ˈnɔɪŋ",
-          "notes": "g 不发音！gnawing 读 /ˈnɔɪŋ/，开头的 g 是哑音，别读成『格诺』。"
+          "slowIpa": "/ˈnɔ.ɪŋ/",
+          "fastIpa": "/ˈnɔɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: GNAW-ing, said 'NAW-ing'. The g is silent. Stress the first syllable, an open 'aw' vowel (many Americans say it close to 'ah'), then a short 'ing' ending in the nasal 'ng'.",
+          "fastSpeechFeatures": [
+            "The two vowels run together with no break or glottal stop: /ˈnɔɪŋ/.",
+            "Speakers with the cot-caught merger say /ˈnɑɪŋ/."
+          ],
+          "intonationAndChunking": "In 'a GNAWing PAIN' both words are stressed, with the main fall on PAIN; in 'it GNAWED at me' the stress is on GNAWED.",
+          "keyDifference": "Never pronounce the g; start the word with a plain n."
         },
-        "usageNotes": "⚠️ 海报 IPA 字符失真，本卡按美式 ˈnɔɪŋ 重标（g 不发音）。gnawing 的核心是『慢、钝、持续地啃』，与一阵阵的 shooting 相反。"
+        "grammar": {
+          "structure": "Participial adjective (from the verb 'gnaw')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "gnawing",
+              "explanation": "Used before a noun: 'gnawing pain', 'gnawing hunger', 'a gnawing feeling/doubt'. Rarely used after 'be' ('The pain was gnawing' sounds like the verb). Verb forms: gnaw, gnawed, gnawed (or 'gnawn', rare), gnawing; with 'at' or 'on': 'The dog gnawed on a bone', 'Doubt gnawed at her'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tired office worker at his desk late in the afternoon presses one hand to his upper stomach, wincing slightly, an untouched coffee beside his keyboard; medium close-up, cool fluorescent office light mixed with dim window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɔɪŋ/"
       }
     },
     {
       "id": "03",
       "word": "radiating",
       "chinese": "放射性疼痛",
-      "ipa": "ˈreɪdiˌeɪtɪŋ",
+      "ipa": "/ˈreɪdiˌeɪɾɪŋ/",
       "image": "vocab/describing-pain/03.webp",
       "analysis": {
-        "sense": "Pain that starts at one point and spreads outward along a path — for example from the lower back down the leg, or from the chest into the arm.",
-        "definition": "Pain that travels or spreads from its source to other areas of the body, the way heat radiates from a fire; a key word doctors ask about.",
-        "examples": [
-          "The pain is radiating from her lower back down into her left leg.",
-          "He felt chest pain radiating to his jaw and shoulder."
-        ],
-        "forms": [
-          "radiates",
-          "radiated"
-        ],
-        "wordFamily": [
-          {
-            "word": "radiate",
-            "pos": "verb",
-            "chinese": "放射；散发"
-          },
-          {
-            "word": "radiation",
-            "pos": "noun",
-            "chinese": "辐射；放射"
-          }
-        ],
-        "synonyms": [
-          "spreading",
-          "traveling",
-          "shooting"
-        ],
-        "antonyms": [
-          "localized",
-          "fixed"
-        ],
-        "confusables": [
-          "shooting"
-        ],
-        "history": "源自拉丁语 radius（光线、轮辐），radiate 本义是『像光线一样从中心向外散开』；疼痛像光线一样从源头向外扩散，就是 radiating pain。",
-        "mnemonic": "radiating 里有 radius（半径/光线）：疼痛像光线一样从一个点向外扩散，就是放射性疼痛。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Radiating' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "这是看诊核心词：美国医生问诊几乎必问 Does the pain radiate?（疼会往别处窜吗？），日常口语用得少。"
-        },
+        "translation": "放射性的；向外扩散的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国急诊分诊问卷里 radiating pain 是心脏病筛查的关键条目。",
+          "explanation": "Yes — 'radiating' is the standard word American doctors and patients use for pain that spreads from one spot to another, as in 'radiating down my leg'.",
           "evidence": [
-            "美国急诊常问 Is the pain radiating anywhere?",
-            "坐骨神经痛科普里的 radiating leg pain"
+            "American clinicians routinely ask 'Does the pain radiate anywhere?' and chart 'radiating to the left arm'.",
+            "Patients say 'it radiates down my leg' or 'it shoots down my leg' for sciatica.",
+            "Heart-attack warnings in the US list 'pain radiating to the arm, jaw, or back'.",
+            "Shared medical vocabulary across English varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "radiating",
+            "chinese": "放射性的；向外扩散的",
+            "ipa": "/ˈreɪdiˌeɪtɪŋ/",
+            "originalMeaning": "Of pain: spreading outward from where it starts to other parts of the body along a path; literally, sending out rays such as light or heat.",
+            "synonyms": [
+              "spreading",
+              "traveling",
+              "referred"
+            ],
+            "antonyms": [
+              "localized",
+              "contained"
+            ],
+            "examples": [
+              "He described a radiating pain that started in his lower back and ran down his right leg.",
+              "Call 911 for chest pressure with pain radiating into your jaw or left arm."
+            ],
+            "historicalEvolution": "From Latin 'radiare' (to emit rays), from 'radius' (ray, spoke). 'Radiate' entered English in the 1600s for light and heat; the medical sense of pain spreading from a center developed in the 19th century."
+          },
+          {
+            "term": "radiate down",
+            "chinese": "(疼痛)向下放射",
+            "ipa": "/ˈreɪdiˌeɪt ˈdaʊn/",
+            "originalMeaning": "Of pain: to spread from its source downward along a limb or the body, typically used with 'to' or 'into' a destination.",
+            "synonyms": [
+              "shoot down",
+              "travel down",
+              "spread down"
+            ],
+            "antonyms": [
+              "stay put",
+              "stay localized"
+            ],
+            "examples": [
+              "The pain radiates down the back of my thigh whenever I sit too long.",
+              "If numbness radiates down into your fingers, mention it at your appointment."
+            ],
+            "historicalEvolution": "Formed from the verb 'radiate' plus the directional particle 'down', following the medical use of 'radiate' that became standard in the 19th and 20th centuries."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈreɪ di ˌeɪ tɪŋ",
-          "fastIpa": "ˈreɪdiˌeɪtɪŋ",
-          "notes": "重音在第一音节；-di- 读 /di/ 不要读成『爹』，结尾 -ting 轻读。"
+          "slowIpa": "/ˈreɪ.diˌeɪ.tɪŋ/",
+          "fastIpa": "/ˈreɪdiˌeɪɾɪŋ/",
+          "carefulSpeakerGuide": "Four syllables: RAY-dee-ay-ting. Primary stress on RAY, lighter secondary stress on the third syllable 'ay'. Both 'ay' sounds are full diphthongs, and the middle 'dee' is short.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: '-ating' sounds like 'AY-ding' /ˈeɪɾɪŋ/.",
+            "'Radiates down' links the final s straight into d with no added vowel."
+          ],
+          "intonationAndChunking": "In 'RAYdiating PAIN' the first stress is on RAY and the main fall on PAIN; in 'it RAYdiates DOWN my LEG' the fall lands on LEG.",
+          "keyDifference": "Keep the first syllable as the diphthong 'ray', not 'ra' as in 'rat', and flap the t."
         },
-        "usageNotes": "⚠️ 海报 gloss『放射性的疼痛』已按医学术语习惯订正为『放射性疼痛』，IPA 亦已重标。回答医生时最有用的句型：The pain radiates down my leg. 注意它和 radiation（辐射）同根但无关核辐射，别怕用。"
+        "grammar": {
+          "structure": "Participial adjective (from the verb 'radiate')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "radiating",
+              "explanation": "Before a noun: 'radiating pain'. More often the verb is used: 'The pain radiates to/into/down/through ...'. Verb forms: radiate, radiated, radiating. Related: 'radiation' (noun), 'radiant' (glowing). Doctors also say 'referred pain' for pain felt away from its source, which is a related but distinct idea."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a doctor's exam room, a middle-aged man standing beside the exam table traces a line with his hand from his lower back down the side of his leg while a physician in a white coat watches and nods; medium shot, bright even clinical lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈreɪdiˌeɪɾɪŋ/"
       }
     },
     {
       "id": "04",
       "word": "shooting",
       "chinese": "闪电般的刺痛",
-      "ipa": "ˈʃutɪŋ",
+      "ipa": "/ˈʃuɾɪŋ/",
       "image": "vocab/describing-pain/04.webp",
       "analysis": {
-        "sense": "A sudden, sharp pain that darts through the body in a quick burst, like a bolt or a shot, and then may fade just as fast.",
-        "definition": "Brief, intense, darting pain that seems to shoot along a nerve or across an area — it comes in sudden jolts rather than staying steady.",
-        "examples": [
-          "I get a shooting pain down my arm when I turn my neck.",
-          "A shooting pain in her tooth made her gasp."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "shoot",
-            "pos": "verb",
-            "chinese": "射；射击"
-          },
-          {
-            "word": "shooting pain",
-            "pos": "noun phrase",
-            "chinese": "闪电样刺痛"
-          }
-        ],
-        "synonyms": [
-          "stabbing",
-          "darting",
-          "lightning-like"
-        ],
-        "antonyms": [
-          "dull",
-          "steady",
-          "constant"
-        ],
-        "confusables": [
-          "stabbing"
-        ],
-        "history": "shoot 源自古英语 sceotan（射出、飞速移动）；疼痛像子弹或闪电一样『嗖』地窜过去，英语就借了 shooting 来命名这种突发而短促的锐痛。",
-        "mnemonic": "shoot 是射出去：疼痛像子弹一样嗖地窜过，就是 shooting pain。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Shooting' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语和看诊都通用；a shooting pain 是美国人描述神经痛最顺口的说法之一。"
-        },
+        "translation": "窜痛的；剧烈刺痛的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国牙科和神经科科普里 shooting pain 是标准词。",
+          "explanation": "Yes — 'shooting pain' is one of the most common ways Americans describe a sudden, sharp pain that darts along a nerve or limb.",
           "evidence": [
-            "美国患者常说 shooting pains in my legs",
-            "牙科问诊的 shooting pain when I bite down"
+            "Everyday American phrasing: 'I get this shooting pain down my leg' or 'a pain shot up my arm'.",
+            "Used on US medical intake forms and pain checklists alongside 'stabbing', 'burning', and 'aching'.",
+            "As a pain word it almost always appears in the fixed pair 'shooting pain(s)' or with the verb 'shoot'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "shooting",
+            "chinese": "窜痛的；剧烈刺痛的",
+            "ipa": "/ˈʃutɪŋ/",
+            "originalMeaning": "Of pain: sudden, sharp, and darting, seeming to travel quickly along a nerve or through a part of the body; literally, moving fast like a fired shot.",
+            "synonyms": [
+              "darting",
+              "stabbing",
+              "lancinating",
+              "electric"
+            ],
+            "antonyms": [
+              "dull",
+              "steady"
+            ],
+            "examples": [
+              "Bending over to tie my shoes sent a shooting pain through my lower back.",
+              "Biting into ice cream gives me shooting pains in one tooth."
+            ],
+            "historicalEvolution": "From Old English 'sceotan' (to shoot, move swiftly). The sense of pain darting through the body is recorded from the 1500s, extending the idea of something moving fast like an arrow."
+          },
+          {
+            "term": "shooting pain",
+            "chinese": "窜痛；放电般的刺痛",
+            "ipa": "/ˈʃutɪŋ ˈpeɪn/",
+            "originalMeaning": "A brief, sharp pain that travels quickly along a path, often nerve-related, such as down a leg or up an arm.",
+            "synonyms": [
+              "stabbing pain",
+              "electric shock-like pain",
+              "jolt of pain"
+            ],
+            "antonyms": [
+              "dull ache",
+              "constant ache"
+            ],
+            "examples": [
+              "Sciatica often causes shooting pain from the buttock to the foot.",
+              "Every time he turned his head, a shooting pain ran up his neck."
+            ],
+            "historicalEvolution": "The fixed combination of 'shooting' and 'pain' has been standard in English medical description since at least the 18th century."
+          },
+          {
+            "term": "shoot up",
+            "chinese": "(疼痛)往上窜",
+            "ipa": "/ˈʃut ˈʌp/",
+            "originalMeaning": "Of pain: to travel suddenly upward through the body; with 'down', 'through', or 'into' it shows other directions. ('Shoot up' also means rise fast, as prices do.)",
+            "synonyms": [
+              "dart up",
+              "race up",
+              "radiate up"
+            ],
+            "antonyms": [
+              "fade",
+              "subside"
+            ],
+            "examples": [
+              "When I stepped on the nail, pain shot up my leg.",
+              "A jolt of pain shot up her arm when she hit her funny bone."
+            ],
+            "historicalEvolution": "The intransitive verb 'shoot' meaning to move swiftly, combined with directional particles, is old in English; its use for pain traveling through the body dates from Early Modern English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃu tɪŋ",
-          "fastIpa": "ˈʃutɪŋ",
-          "notes": "sh 读 /ʃ/，oo 读长音 /u/；别把 shooting 读成购物的 shopping。"
+          "slowIpa": "/ˈʃu.tɪŋ/",
+          "fastIpa": "/ˈʃuɾɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: SHOO-ting. Stress the first. Use 'sh' with rounded lips, a long tense 'oo' as in 'food' (not the short vowel of 'foot'), then a short 'ing'.",
+          "fastSpeechFeatures": [
+            "The t is flapped between vowels: 'shooting' sounds like 'SHOO-ding' /ˈʃuɾɪŋ/.",
+            "In 'pain shot up' the t of 'shot' is flapped before 'up': /ʃɑɾ ʌp/."
+          ],
+          "intonationAndChunking": "In 'a SHOOTing PAIN down my LEG' the main fall goes on LEG; with just the noun phrase, 'SHOOTing PAIN↘'.",
+          "keyDifference": "Keep the long 'oo' and flap the t; do not say 'sooting' with an s."
         },
-        "usageNotes": "⚠️ 海报 gloss『射击般的疼痛』是字面直译，本卡订正为『闪电般的刺痛』：shooting pain 的实际画面是疼痛像闪电一样窜过，而非被枪打中。它通常一阵一阵、来得快去得也快。"
+        "grammar": {
+          "structure": "Participial adjective (from the verb 'shoot')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "shooting",
+              "explanation": "Used before 'pain(s)': 'a shooting pain', 'shooting pains'. The verb is irregular: shoot, shot, shot. For pain it takes a direction: 'Pain shot down/up/through ...'. As a noun, 'shooting' usually means a gun incident, so avoid 'I have a shooting' for pain."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man halfway through lifting a cardboard box in his garage freezes and grabs his lower back with one hand, face tight with sudden pain; medium shot from the side, warm afternoon light through the open garage door. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃuɾɪŋ/"
       }
     },
     {
       "id": "05",
       "word": "acute",
       "chinese": "急性疼痛",
-      "ipa": "əˈkjut",
+      "ipa": "/əˈkjut/",
       "image": "vocab/describing-pain/05.webp",
       "analysis": {
-        "sense": "Pain that comes on suddenly and is usually sharp and intense, but lasts a relatively short time — the opposite of chronic.",
-        "definition": "Severe pain with a sudden onset and a limited course; in medicine, 'acute' describes timing and intensity, not just 'serious.'",
-        "examples": [
-          "He was rushed to the ER with acute abdominal pain.",
-          "Acute back pain usually improves within a few weeks."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "acutely",
-            "pos": "adverb",
-            "chinese": "尖锐地；急剧地"
-          },
-          {
-            "word": "acute care",
-            "pos": "noun phrase",
-            "chinese": "急症护理"
-          }
-        ],
-        "synonyms": [
-          "sudden",
-          "severe",
-          "intense"
-        ],
-        "antonyms": [
-          "chronic",
-          "mild",
-          "long-term"
-        ],
-        "confusables": [
-          "chronic"
-        ],
-        "history": "源自拉丁语 acutus（尖锐的、敏锐的），来自 acuere（磨尖）；本义是『尖』，医学上引申为发病急、势头猛的病程，与表示『久』的 chronic 正好成对。",
-        "mnemonic": "acute 的根是『尖』：像针尖一样突然扎进来、来势凶猛的，就是急性（疼痛）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Acute' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学标准术语；日常口语里 acute 还可形容感觉敏锐（acute sense of smell），但说疼痛时就是病程概念。"
-        },
+        "translation": "急性的；剧烈的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国医院科室名 acute care、保险术语里都用 acute 表『急症』。",
+          "explanation": "Yes — 'acute' is the standard American medical term for pain or illness that starts suddenly and lasts a short time, contrasted with 'chronic'; in casual speech it also means sharp or severe.",
           "evidence": [
-            "美国医院的 acute care hospital",
-            "医保语境的 acute pain management"
+            "US hospitals and insurers use 'acute care', 'acute pain', and 'acute injury' as standard categories.",
+            "Doctors contrast 'acute vs. chronic' pain by duration, not just severity.",
+            "In everyday talk people say 'sharp' or 'really bad'; 'acute' sounds clinical or educated.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "acute",
+            "chinese": "急性的；剧烈的",
+            "ipa": "/əˈkjut/",
+            "originalMeaning": "Of pain or illness: coming on suddenly, often intense, and lasting a relatively short time, as opposed to chronic; more generally, severe or sharp. Clinical or formal register.",
+            "synonyms": [
+              "sudden",
+              "sharp",
+              "severe",
+              "intense"
+            ],
+            "antonyms": [
+              "chronic",
+              "mild"
+            ],
+            "examples": [
+              "The ER doctor said it was acute appendicitis and scheduled surgery that night.",
+              "She felt an acute pain in her ankle the moment she landed wrong."
+            ],
+            "historicalEvolution": "From Latin 'acutus' (sharpened, pointed), past participle of 'acuere' (to sharpen). It entered English in the late 1300s for fevers and diseases that come to a crisis quickly, keeping that medical sense alongside 'sharp' and 'keen'."
+          },
+          {
+            "term": "acute pain",
+            "chinese": "急性疼痛",
+            "ipa": "/əˈkjut ˈpeɪn/",
+            "originalMeaning": "Pain that begins suddenly, usually from injury, surgery, or illness, and is expected to end as the cause heals, typically within weeks.",
+            "synonyms": [
+              "short-term pain",
+              "sudden pain"
+            ],
+            "antonyms": [
+              "chronic pain"
+            ],
+            "examples": [
+              "Ice and rest are the first steps for acute pain from a sprain.",
+              "The new guidelines limit opioid prescriptions for acute pain to a few days."
+            ],
+            "historicalEvolution": "A medical collocation built on the clinical sense of 'acute'; the acute-versus-chronic pain distinction became formalized in 20th-century pain medicine."
+          },
+          {
+            "term": "acute care",
+            "chinese": "急症护理；急性期医疗",
+            "ipa": "/əˈkjut ˈkɛr/",
+            "originalMeaning": "Short-term hospital treatment for a sudden, serious illness, injury, or surgery, as opposed to long-term or rehabilitative care; a standard US health-care category.",
+            "synonyms": [
+              "emergency care",
+              "hospital care",
+              "urgent care"
+            ],
+            "antonyms": [
+              "long-term care",
+              "chronic care"
+            ],
+            "examples": [
+              "After two days in acute care, he was moved to a rehab facility.",
+              "She works as a nurse in an acute care unit at a large hospital."
+            ],
+            "historicalEvolution": "An American health-administration term from the mid-20th century, used to classify hospitals and services by the urgency and length of treatment."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈkjut",
-          "fastIpa": "əˈkjut",
-          "notes": "重音在第二音节；cu 读 /kju/ 连读成一个滑音，别拆成『可优特』。"
+          "slowIpa": "/ə.ˈkjut/",
+          "fastIpa": "/əˈkjut/",
+          "carefulSpeakerGuide": "Two syllables: uh-CUTE. Stress the second. The first syllable is a quick schwa; the second is exactly the word 'cute', with a 'y' glide after k and a long 'oo'. End with a real t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased before a consonant: 'acute pain' /əˈkjut̚ peɪn/.",
+            "Before a vowel it can flap: 'acute injury' /əˈkjuɾ ˈɪndʒəri/."
+          ],
+          "intonationAndChunking": "In 'aCUTE PAIN' and 'aCUTE CARE' the main fall goes on the noun; in 'acute versus CHRONic' the contrast stress lands on both CUTE and CHRON.",
+          "keyDifference": "Stress the second syllable and keep the 'y' sound: uh-KYOOT, not 'A-coot'."
         },
-        "usageNotes": "⚠️ 海报 gloss 已按术语习惯订正为『急性疼痛』。acute 的关键不是『痛得重』而是『发作急、病程短』：再痛的慢性腰痛也不是 acute；和本主题的 chronic 必须成对记。"
+        "grammar": {
+          "structure": "Adjective (gradable in general use; classifying in medical use)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "acute",
+              "explanation": "Used before a noun ('acute pain', 'acute bronchitis') or after 'be' ('The pain was acute'). In the medical classifying sense it is not graded ('very acute appendicitis' is wrong), but in the general sense of sharp or keen it can be: 'an acute shortage', 'acutely aware'. Comparative 'more acute'. Related: 'acutely' (adverb), 'acuity' (sharpness)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young soccer player sits on a grass field clutching his ankle with an anguished face while a trainer kneels beside him with an ice pack; medium shot, bright midday sunlight, blurred teammates in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈkjut/"
       }
     },
     {
       "id": "06",
       "word": "chronic",
       "chinese": "慢性疼痛",
-      "ipa": "ˈkrɑnɪk",
+      "ipa": "/ˈkrɑnɪk/",
       "image": "vocab/describing-pain/06.webp",
       "analysis": {
-        "sense": "Pain that lasts a long time — weeks, months, or years — or keeps coming back, even after the original injury has healed.",
-        "definition": "Long-lasting or recurring pain, typically defined in US medicine as pain persisting beyond three months; the opposite of acute.",
-        "examples": [
-          "Millions of Americans live with chronic back pain.",
-          "Chronic pain can affect sleep, mood, and work."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "chronically",
-            "pos": "adverb",
-            "chinese": "长期地；慢性地"
-          }
-        ],
-        "synonyms": [
-          "long-term",
-          "persistent",
-          "ongoing"
-        ],
-        "antonyms": [
-          "acute",
-          "temporary",
-          "short-lived"
-        ],
-        "confusables": [
-          "acute"
-        ],
-        "history": "源自希腊语 chronos（时间），经拉丁语 chronicus 进入英语；词根就是『时间』——拖的时间够长，才叫 chronic，所以它天生是 chronic（慢性）而非『重』。",
-        "mnemonic": "chronic 里藏着 chronos（时间）：跟时间耗上了、拖很久的疼痛，就是慢性疼痛。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Chronic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学标准术语；美国 CDC 统计 chronic pain 时用的就是这个词，日常新闻里也高频。"
-        },
+        "translation": "慢性的；长期的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意美式发音首元音是 /ɑ/，海报的英式 /ɒ/ 读法已按美式改过。",
+          "explanation": "Yes — 'chronic' is the standard American word for pain or illness that lasts a long time or keeps coming back, used by doctors and laypeople alike.",
           "evidence": [
-            "CDC 报告标题里的 chronic pain",
-            "美国新闻常说 the chronic pain epidemic"
+            "'Chronic pain' is the established US medical and public-health term, usually meaning pain lasting more than three months.",
+            "Common in everyday speech: 'chronic back pain', 'a chronic condition'.",
+            "Informally it also means habitual: 'a chronic complainer', 'chronically late'.",
+            "Shared with British English, where it can also mean 'very bad' in casual speech; Americans do not use it that way."
           ]
         },
+        "terms": [
+          {
+            "term": "chronic",
+            "chinese": "慢性的；长期的",
+            "ipa": "/ˈkrɑnɪk/",
+            "originalMeaning": "Of pain or illness: lasting a long time or recurring persistently, often beyond normal healing time; by extension, habitual. Neutral and widely used.",
+            "synonyms": [
+              "long-term",
+              "persistent",
+              "ongoing",
+              "recurring"
+            ],
+            "antonyms": [
+              "acute",
+              "temporary"
+            ],
+            "examples": [
+              "Years of desk work left her with chronic neck pain.",
+              "He's a chronic overthinker who rereads every text before sending it."
+            ],
+            "historicalEvolution": "From Greek 'khronikos' (of time), from 'khronos' (time), via Latin and French. In English from the early 1600s for diseases of long duration, contrasted with acute ones; the sense of habitual developed later."
+          },
+          {
+            "term": "chronic pain",
+            "chinese": "慢性疼痛",
+            "ipa": "/ˈkrɑnɪk ˈpeɪn/",
+            "originalMeaning": "Pain that persists or keeps returning for months or years, often after an injury has healed, usually defined clinically as longer than three months.",
+            "synonyms": [
+              "persistent pain",
+              "long-term pain"
+            ],
+            "antonyms": [
+              "acute pain"
+            ],
+            "examples": [
+              "Millions of Americans live with chronic pain that affects their sleep and work.",
+              "Physical therapy helped him manage chronic pain without daily pills."
+            ],
+            "historicalEvolution": "A medical collocation built on the 'long-lasting' sense of 'chronic'; the term became a recognized clinical category in 20th-century pain medicine."
+          },
+          {
+            "term": "chronic condition",
+            "chinese": "慢性病",
+            "ipa": "/ˈkrɑnɪk kənˈdɪʃən/",
+            "originalMeaning": "A long-lasting health problem, such as diabetes, arthritis, or asthma, that is managed over time rather than cured quickly.",
+            "synonyms": [
+              "chronic illness",
+              "long-term condition"
+            ],
+            "antonyms": [
+              "acute illness",
+              "temporary condition"
+            ],
+            "examples": [
+              "Her insurance covers regular checkups for chronic conditions like asthma.",
+              "Living with a chronic condition means planning your day around your energy."
+            ],
+            "historicalEvolution": "A standard 20th-century health-care phrase combining 'chronic' with 'condition' in its medical sense of a state of health."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkrɑ nɪk",
-          "fastIpa": "ˈkrɑnɪk",
-          "notes": "美式读 /ˈkrɑnɪk/：chr 读 /kr/，o 读 /ɑ/ 大口音，别学英式读成 /ɒ/。"
+          "slowIpa": "/ˈkrɑ.nɪk/",
+          "fastIpa": "/ˈkrɑnɪk/",
+          "carefulSpeakerGuide": "Two syllables: KRAH-nick. Stress the first. The 'ch' is a hard k sound, never 'ch' as in 'chair'. Use the open 'ah' vowel, then a short 'i' and a clear final k.",
+          "fastSpeechFeatures": [
+            "The final k is often unreleased before a consonant: 'chronic pain' /ˈkrɑnɪk̚ peɪn/.",
+            "Before a vowel it links: 'chronic illness' /ˈkrɑnɪˈkɪlnəs/."
+          ],
+          "intonationAndChunking": "In 'CHRONic PAIN' the first stress is on CHRON and the main fall on PAIN; in contrast with acute, 'CHRONic, not aCUTE' stresses CHRON.",
+          "keyDifference": "Say a hard k at the start and the 'ah' vowel: KRAH-nick, not 'chro-NIC'."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式 /ˈkrɒnɪk/，已按美式重标为 ˈkrɑnɪk，gloss 订正为『慢性疼痛』。chronic 只说『久』不说『重』：轻微的疼痛拖上三个月也是 chronic pain。"
+        "grammar": {
+          "structure": "Adjective (classifying; also used in a gradable informal sense)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "chronic",
+              "explanation": "Before a noun ('chronic pain', 'chronic fatigue') or after 'be' ('The condition is chronic'). In medicine it classifies and is not graded; informally it describes habits ('a chronic liar'). Adverb 'chronically' ('chronically ill', 'chronically late'). Do not confuse with 'chronicle' (a record of events)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in her fifties sits at a kitchen table in the morning, one hand pressed to her lower back, a pill organizer and a heating pad beside her coffee, her expression weary and resigned; medium shot, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkrɑnɪk/"
       }
     },
     {
       "id": "07",
       "word": "mild",
       "chinese": "轻微的疼痛",
-      "ipa": "maɪld",
+      "ipa": "/maɪɫd/",
       "image": "vocab/describing-pain/07.webp",
       "analysis": {
-        "sense": "Pain that is weak and not very intense — noticeable, but easy to live with and rarely a sign of anything serious.",
-        "definition": "Gentle, low-level pain that does not interfere much with daily life; doctors grade pain as mild, moderate, or severe.",
-        "examples": [
-          "The shot causes only mild soreness for a day or two.",
-          "She reported mild pain after the workout, nothing serious."
-        ],
-        "forms": [
-          "milder",
-          "mildest"
-        ],
-        "wordFamily": [
-          {
-            "word": "mildly",
-            "pos": "adverb",
-            "chinese": "轻微地；温和地"
-          },
-          {
-            "word": "mildness",
-            "pos": "noun",
-            "chinese": "温和；轻微"
-          }
-        ],
-        "synonyms": [
-          "slight",
-          "minor",
-          "gentle"
-        ],
-        "antonyms": [
-          "severe",
-          "intense",
-          "excruciating"
-        ],
-        "confusables": [
-          "moderate"
-        ],
-        "history": "源自古英语 milde（温和的、仁慈的），本义形容人的性情与天气『温和不极端』；用在疼痛上，就是程度低、不凶、不碍事的那一档。",
-        "mnemonic": "mild 像微风：天气温和叫 mild，疼痛轻轻的也叫 mild，都是『不极端』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Mild' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；美国看诊时护士问疼痛程度，mild 是三个标准答案（mild / moderate / severe）里最低的一档。"
-        },
+        "translation": "轻微的；轻度的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国医疗问卷的 pain scale 用 mild 作为轻度疼痛的固定标签。",
+          "explanation": "Yes — 'mild' is the everyday and medical American word for pain that is noticeable but not strong, the bottom of the mild–moderate–severe scale.",
           "evidence": [
-            "美国疫苗说明里的 mild side effects",
-            "问诊回答 It's mild, like a two out of ten"
+            "US medicine labels and doctors use 'for mild to moderate pain' as a standard phrase.",
+            "Common in casual speech too: 'just a mild headache'.",
+            "Equally used for symptoms in general: 'mild fever', 'mild case of the flu'.",
+            "Shared across English varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "mild",
+            "chinese": "轻微的；轻度的",
+            "ipa": "/maɪld/",
+            "originalMeaning": "Of pain or symptoms: low in intensity, noticeable but not serious or disabling; generally, gentle and not harsh.",
+            "synonyms": [
+              "slight",
+              "minor",
+              "low-grade",
+              "faint"
+            ],
+            "antonyms": [
+              "severe",
+              "intense"
+            ],
+            "examples": [
+              "I had a mild headache, so I skipped the pills and drank some water.",
+              "Most kids who catch it only get mild symptoms for a day or two."
+            ],
+            "historicalEvolution": "From Old English 'milde' (gentle, merciful, kind), related to German 'mild'. The sense 'not severe' for illness and pain developed in Middle English from the idea of gentleness."
+          },
+          {
+            "term": "mild to moderate",
+            "chinese": "轻度至中度的",
+            "ipa": "/ˈmaɪld tə ˈmɑdərət/",
+            "originalMeaning": "A fixed phrase on the medical intensity scale covering pain or symptoms from low to middle strength, very common on American medicine labels.",
+            "synonyms": [
+              "low to medium",
+              "manageable"
+            ],
+            "antonyms": [
+              "moderate to severe"
+            ],
+            "examples": [
+              "Ibuprofen is recommended for mild to moderate pain after the procedure.",
+              "The study included patients with mild to moderate asthma."
+            ],
+            "historicalEvolution": "A clinical grading phrase from 20th-century medicine, built on the three-step scale mild, moderate, severe."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "maɪld",
-          "fastIpa": "maɪld",
-          "notes": "单音节；aɪ 双元音滑到位后紧跟 ld，尾音轻收，别加元音读成『麦尔德』。"
+          "slowIpa": "/ˈmaɪld/",
+          "fastIpa": "/maɪɫd/",
+          "carefulSpeakerGuide": "One syllable: MILED (rhymes with 'child'). Use the 'eye' diphthong, then a dark l made with the back of the tongue raised, then a clear d. Do not drop the l or the d.",
+          "fastSpeechFeatures": [
+            "The l is dark (velarized) before the final consonant: /maɪɫd/.",
+            "In 'mild pain' the d is often unreleased: /maɪɫd̚ peɪn/."
+          ],
+          "intonationAndChunking": "In 'a MILD HEADache' the main stress falls on HEAD; in 'MILD to MODerate' both scale words are stressed.",
+          "keyDifference": "Keep both the dark l and the final d; 'mile' or 'my-d' are wrong."
         },
-        "usageNotes": "⚠️ 本条与《食物口感》《描述味道》主题的 mild 不同义：那条指味道清淡、不辣；本条是疼痛分级里『轻微』的一档（mild pain），例句和搭配完全不同，两条不要互相替换。看诊回答疼痛程度时，mild 是最有用的词之一。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "mild",
+              "explanation": "Comparative 'milder', superlative 'mildest'. Before a noun ('mild pain') or after 'be' ('The pain is mild'). Adverb 'mildly' ('mildly painful', also 'mildly annoyed'). It also describes weather, food spice, and personality ('a mild salsa', 'a mild winter')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man at a laptop in a bright café lightly rubs one temple with two fingers, slightly squinting but otherwise relaxed, a glass of water beside him; medium close-up, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪɫd/"
       }
     },
     {
       "id": "08",
       "word": "severe",
       "chinese": "严重的疼痛",
-      "ipa": "sɪˈvɪr",
+      "ipa": "/səˈvɪr/",
       "image": "vocab/describing-pain/08.webp",
       "analysis": {
-        "sense": "Pain that is very strong and hard to bear — the top end of the scale doctors use when they ask how bad the pain is.",
-        "definition": "Very intense, serious pain that interferes with daily life and often needs medical attention; the highest grade in mild–moderate–severe.",
-        "examples": [
-          "He was in severe pain after the accident.",
-          "Severe headaches that wake you from sleep should be checked out."
-        ],
-        "forms": [
-          "more severe",
-          "most severe"
-        ],
-        "wordFamily": [
-          {
-            "word": "severely",
-            "pos": "adverb",
-            "chinese": "严重地"
-          },
-          {
-            "word": "severity",
-            "pos": "noun",
-            "chinese": "严重程度"
-          }
-        ],
-        "synonyms": [
-          "intense",
-          "serious",
-          "extreme"
-        ],
-        "antonyms": [
-          "mild",
-          "slight",
-          "minor"
-        ],
-        "confusables": [
-          "serious"
-        ],
-        "history": "源自拉丁语 severus（严厉的、严峻的），本义是面孔严肃、不留情面；引申到疼痛上，就是『来势不留情面』的重度疼痛，与天气的 severe（恶劣）同出一源。",
-        "mnemonic": "severe 的脸是严厉的：疼痛板起脸来不留情，就是 severe。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Severe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；美国新闻里的 severe weather 和看诊时的 severe pain 是同一个词的两个高频场景。"
-        },
+        "translation": "剧烈的；严重的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 带英式 /ɪə/，本卡已按美式 /sɪˈvɪr/（带 r 音）重标。",
+          "explanation": "Yes — 'severe' is the standard American word for very strong pain, used by doctors, on medicine labels, and in everyday speech.",
           "evidence": [
-            "美国问诊标准档位 severe pain",
-            "新闻里的 severe storm warnings"
+            "The top grade in the American clinical scale mild, moderate, severe.",
+            "US warning labels say 'Seek medical help if you have severe pain'.",
+            "In casual speech people also say 'really bad' or 'killing me', but 'severe' is natural when describing symptoms to a doctor.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "severe",
+            "chinese": "剧烈的；严重的",
+            "ipa": "/səˈvɪr/",
+            "originalMeaning": "Of pain or illness: very intense, serious, and hard to bear, often needing medical attention; generally, harsh or extreme.",
+            "synonyms": [
+              "intense",
+              "excruciating",
+              "acute",
+              "serious"
+            ],
+            "antonyms": [
+              "mild",
+              "slight"
+            ],
+            "examples": [
+              "She went to urgent care with severe stomach pain and a fever.",
+              "If you have a severe allergic reaction, use your EpiPen and call 911."
+            ],
+            "historicalEvolution": "From Latin 'severus' (strict, serious, austere), via French 'sévère'. In English from the 1500s meaning stern or strict; the sense of very intense, as in pain or weather, developed in the 1600s–1700s."
+          },
+          {
+            "term": "severe pain",
+            "chinese": "剧痛",
+            "ipa": "/səˈvɪr ˈpeɪn/",
+            "originalMeaning": "Pain at the top of the intensity scale, strong enough to interfere with normal activity and often a reason to seek urgent care.",
+            "synonyms": [
+              "intense pain",
+              "excruciating pain",
+              "agony"
+            ],
+            "antonyms": [
+              "mild pain",
+              "slight discomfort"
+            ],
+            "examples": [
+              "Severe pain after surgery is not normal, so call the nurse right away.",
+              "He was in severe pain until the paramedics gave him something."
+            ],
+            "historicalEvolution": "A standard combination of 'severe' and 'pain', fixed as a clinical grade in 20th-century medical assessment."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪ ˈvɪr",
-          "fastIpa": "sɪˈvɪr",
-          "notes": "重音在第二音节；美式词尾 -vere 读 /vɪr/ 带 r 音，别读成英式的 /vɪə/。"
+          "slowIpa": "/sə.ˈvɪr/",
+          "fastIpa": "/səˈvɪr/",
+          "carefulSpeakerGuide": "Two syllables: suh-VEER. Stress the second. The first syllable is a weak schwa. Make the v with the top teeth touching the lower lip (not w), then 'eer' with a strong American r at the end.",
+          "fastSpeechFeatures": [
+            "The first vowel is reduced to a quick schwa or nearly dropped: /s(ə)ˈvɪr/.",
+            "The final r is fully pronounced and links into a following vowel: 'severe allergic' /səˈvɪr əˈlɝdʒɪk/."
+          ],
+          "intonationAndChunking": "In 'seVERE PAIN' the main fall lands on PAIN; in 'it was seVERE' it falls on VERE.",
+          "keyDifference": "Say a real v, not w, and finish with a clear r: suh-VEER."
         },
-        "usageNotes": "看诊分级 mild / moderate / severe 里 severe 是最高档；说 I'm in severe pain 等于告诉医护『痛得很厉害』，是急诊语境的关键句。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "severe",
+              "explanation": "Comparative 'more severe' (or 'severer', rare), superlative 'most severe'. Before a noun ('severe pain', 'severe weather') or after 'be'. Adverb 'severely' ('severely injured'); noun 'severity'. It also means strict or plain: 'a severe haircut', 'a severe punishment'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a hospital emergency room, a man lies curled on a gurney gripping his side, face contorted in pain, while a nurse checks his IV; medium shot, cool clinical overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈvɪr/"
       }
     },
     {
       "id": "09",
       "word": "pain",
       "chinese": "疼痛",
-      "ipa": "peɪn",
+      "ipa": "/peɪn/",
       "image": "vocab/describing-pain/09.webp",
       "analysis": {
-        "sense": "The general word for an unpleasant physical feeling caused by illness or injury — the umbrella term for every kind of hurt.",
-        "definition": "Physical suffering or discomfort in the body; also used as a verb pattern in 'be in pain.' The most general pain word in English.",
-        "examples": [
-          "I have a pain in my left knee.",
-          "She was in a lot of pain after surgery."
-        ],
-        "forms": [
-          "pains"
-        ],
-        "wordFamily": [
-          {
-            "word": "painful",
-            "pos": "adjective",
-            "chinese": "疼痛的"
-          },
-          {
-            "word": "painless",
-            "pos": "adjective",
-            "chinese": "无痛的"
-          },
-          {
-            "word": "painkiller",
-            "pos": "noun",
-            "chinese": "止痛药"
-          }
-        ],
-        "synonyms": [
-          "hurt",
-          "suffering",
-          "discomfort"
-        ],
-        "antonyms": [
-          "relief",
-          "comfort"
-        ],
-        "confusables": [
-          "ache"
-        ],
-        "history": "源自拉丁语 poena（惩罚），经古法语 peine 进入英语；词源上 pain 本是『惩罚带来的苦』，所以英语里 pain 天生带着『受苦』的色彩，而不只是生理信号。",
-        "mnemonic": "pain 的老祖宗是『惩罚』（penalty 同源）：身体受罚般的苦，就是 pain。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Pain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常、最通用的疼痛词，口语书面都行；具体部位的持续钝痛美国人更爱用 ache（见本主题 ache 条）。"
-        },
+        "translation": "疼痛；痛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国止痛药广告和问诊里 pain 是出现频率最高的词。",
+          "explanation": "Yes — 'pain' is the general American word for physical hurt, used everywhere from casual talk to medical charts.",
           "evidence": [
-            "美国药房的 pain relief 专柜",
-            "问诊开场 Where is the pain?"
+            "Doctors in the US ask 'On a scale of 1 to 10, how bad is the pain?'",
+            "In casual speech Americans often say 'It hurts' or 'My back hurts' instead of naming 'pain'.",
+            "Common idioms: 'a pain in the neck', 'no pain, no gain', 'growing pains'.",
+            "Shared across English varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "pain",
+            "chinese": "疼痛；痛",
+            "ipa": "/peɪn/",
+            "originalMeaning": "The unpleasant physical feeling caused by injury or illness; the general term covering every kind of hurt. Also emotional suffering.",
+            "synonyms": [
+              "hurt",
+              "ache",
+              "discomfort",
+              "soreness"
+            ],
+            "antonyms": [
+              "relief",
+              "comfort"
+            ],
+            "examples": [
+              "The pain in my wrist gets worse when I type for hours.",
+              "Take two of these if the pain comes back tonight."
+            ],
+            "historicalEvolution": "From Old French 'peine', from Latin 'poena' (penalty, punishment), from Greek 'poinē'. It entered English around 1300 meaning punishment or suffering; the physical sense became central later in Middle English."
+          },
+          {
+            "term": "in pain",
+            "chinese": "疼痛中；很痛",
+            "ipa": "/ɪn ˈpeɪn/",
+            "originalMeaning": "Experiencing physical pain at the moment; used after 'be' or as a modifier.",
+            "synonyms": [
+              "hurting",
+              "suffering",
+              "in agony"
+            ],
+            "antonyms": [
+              "comfortable",
+              "pain-free"
+            ],
+            "examples": [
+              "The dog was clearly in pain, so we took him to the emergency vet.",
+              "Are you in pain right now, or does it only hurt when you walk?"
+            ],
+            "historicalEvolution": "A prepositional phrase with 'in' expressing a state, as in 'in trouble' or 'in danger'; recorded since Middle English."
+          },
+          {
+            "term": "a pain in the neck",
+            "chinese": "讨厌的人或事；麻烦",
+            "ipa": "/ə ˈpeɪn ɪn ðə ˈnɛk/",
+            "originalMeaning": "An informal idiom for a person or thing that is very annoying or troublesome; literally, a pain in one's neck.",
+            "synonyms": [
+              "nuisance",
+              "hassle",
+              "headache"
+            ],
+            "antonyms": [
+              "breeze",
+              "joy"
+            ],
+            "examples": [
+              "Renewing my passport was a real pain in the neck.",
+              "My little brother can be a pain in the neck when he's bored."
+            ],
+            "historicalEvolution": "An American coinage recorded from the early 1900s; it is often treated as a polite version of ruder variants naming other body parts."
+          },
+          {
+            "term": "no pain, no gain",
+            "chinese": "不劳无获；没有付出就没有收获",
+            "ipa": "/ˈnoʊ ˈpeɪn | ˈnoʊ ˈɡeɪn/",
+            "originalMeaning": "A saying that progress, especially in exercise, requires effort and discomfort.",
+            "synonyms": [
+              "you have to work for it",
+              "nothing ventured, nothing gained"
+            ],
+            "antonyms": [
+              "easy come, easy go"
+            ],
+            "examples": [
+              "My trainer just smiles and says 'no pain, no gain' when I complain.",
+              "Studying every night is tough, but no pain, no gain."
+            ],
+            "historicalEvolution": "Similar rhyming sayings date from the 1500s, but this exact slogan was popularized in the US in the early 1980s through aerobics and fitness culture."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "peɪn",
-          "fastIpa": "peɪn",
-          "notes": "单音节；a 读双元音 /eɪ/，滑音要到位，别读成中文的『潘』。"
+          "slowIpa": "/ˈpeɪn/",
+          "fastIpa": "/peɪn/",
+          "carefulSpeakerGuide": "One syllable: PAIN, the same as 'pane'. Start with an aspirated p (a puff of air), glide through the 'ay' diphthong, and end on a clear n.",
+          "fastSpeechFeatures": [
+            "In 'in pain' the n of 'in' can assimilate to m before p: /ɪm ˈpeɪn/.",
+            "The final n links into a following vowel: 'pain in the neck' /ˈpeɪ nɪn ðə ˈnɛk/."
+          ],
+          "intonationAndChunking": "In 'a PAIN in the NECK' the main fall is on NECK; in 'NO PAIN, NO GAIN' each content word is stressed, with a slight rise on PAIN↗ and a fall on GAIN↘.",
+          "keyDifference": "Make the vowel a full diphthong 'ay' and keep the p aspirated; 'pen' or 'ben' sounds wrong."
         },
-        "usageNotes": "pain 是总称：说不出类型时用它永远没错。固定搭配：be in pain（正痛着）、pain relief（止痛）、painkiller（止痛药）。与 ache 的分工见 ache 条。"
+        "grammar": {
+          "structure": "Noun (uncountable in general; countable for specific pains)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pain",
+              "explanation": "Usually uncountable: 'I'm in a lot of pain', 'back pain', 'pain relief'. Countable for a specific feeling: 'a sharp pain in my side', 'chest pains'. Plural 'pains' also means effort in 'take pains to'. 'Pain' as a verb is formal ('It pains me to say'); use 'hurt' for the body ('My knee hurts', not 'My knee pains'). Adjectives: 'painful', 'painless'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman sitting on a park bench after a run grimaces and holds her knee with both hands, running shoes and earbuds beside her; medium shot, soft early-morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/peɪn/"
       }
     },
     {
       "id": "10",
       "word": "ache",
       "chinese": "钝痛；隐痛",
-      "ipa": "eɪk",
+      "ipa": "/eɪk/",
       "image": "vocab/describing-pain/10.webp",
       "analysis": {
-        "sense": "A steady, dull, continuous pain — the kind you get in your head, teeth, back, or muscles after a long day; less sharp than pain in general.",
-        "definition": "A continuous, dull pain that stays in one area; used alone (headache, backache) or as a verb: my back aches.",
-        "examples": [
-          "I have a dull ache in my lower back.",
-          "After the long hike, my legs ached all evening."
-        ],
-        "forms": [
-          "aches",
-          "ached",
-          "aching"
-        ],
-        "wordFamily": [
-          {
-            "word": "achy",
-            "pos": "adjective",
-            "chinese": "隐隐作痛的"
-          },
-          {
-            "word": "headache",
-            "pos": "noun",
-            "chinese": "头痛"
-          },
-          {
-            "word": "backache",
-            "pos": "noun",
-            "chinese": "腰背痛"
-          }
-        ],
-        "synonyms": [
-          "dull pain",
-          "soreness",
-          "discomfort"
-        ],
-        "antonyms": [
-          "sharp pain",
-          "relief"
-        ],
-        "confusables": [
-          "pain"
-        ],
-        "history": "源自古英语 acan（疼痛，动词）与名词 ece；几百年来拼写受 pain 的类推影响才定型为 ache，但读音始终是 /eɪk/——拼写里的 h 不发音，是英语著名的『骗子拼写』之一。",
-        "mnemonic": "ache 的 h 是哑的：记住 headache 的读法 /ˈhɛdeɪk/，就不会把 ache 读错。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Ache' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；美国人说身体某个部位隐隐作痛时，第一反应就是 ache 或它的复合词（toothache、stomachache）。"
-        },
+        "translation": "疼痛；隐痛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；复合词 headache / backache / toothache 在美国医疗日常里天天用。",
+          "explanation": "Yes — 'ache' is the everyday American word for a dull, steady pain, used alone, as a verb ('My back aches'), and in compounds like 'headache' and 'stomachache'.",
           "evidence": [
-            "美国人常说 My whole body aches",
-            "药房广告里的 aches and pains"
+            "The compounds 'headache', 'toothache', 'stomachache', and 'backache' are the normal American words.",
+            "As a verb it is common: 'My legs ache after that hike'.",
+            "Americans say 'stomachache' where some British speakers say 'tummy ache'; both exist.",
+            "The pair 'aches and pains' is common in US speech and drug advertising."
           ]
         },
+        "terms": [
+          {
+            "term": "ache",
+            "chinese": "疼痛；隐痛",
+            "ipa": "/eɪk/",
+            "originalMeaning": "A continuous, dull pain in one part of the body that is steady rather than sharp; as a verb, to feel such pain.",
+            "synonyms": [
+              "dull pain",
+              "soreness",
+              "throb",
+              "pang"
+            ],
+            "antonyms": [
+              "relief",
+              "comfort"
+            ],
+            "examples": [
+              "I have a dull ache in my shoulder from sleeping on it wrong.",
+              "My feet ache after standing all day at the store."
+            ],
+            "historicalEvolution": "From Old English 'acan' (to ache). The noun was spelled 'ache' and pronounced with 'ch', while the verb was 'ake'; Samuel Johnson's 1755 dictionary helped fix the spelling 'ache' for both, with the k pronunciation of the verb."
+          },
+          {
+            "term": "aches and pains",
+            "chinese": "身体各处的酸痛",
+            "ipa": "/ˈeɪks ən ˈpeɪnz/",
+            "originalMeaning": "Various minor pains in the body, especially from age, exercise, or illness such as the flu.",
+            "synonyms": [
+              "soreness",
+              "twinges",
+              "minor pains"
+            ],
+            "antonyms": [
+              "feeling great",
+              "in good shape"
+            ],
+            "examples": [
+              "This pain reliever is for headaches, backaches, and minor aches and pains.",
+              "At 70, my dad says his aches and pains tell him when it's going to rain."
+            ],
+            "historicalEvolution": "An alliterating pair of near-synonyms, a common English pattern; recorded from the 19th century and popular in American medicine advertising."
+          },
+          {
+            "term": "ache all over",
+            "chinese": "浑身酸痛",
+            "ipa": "/ˈeɪk ˌɔl ˈoʊvɚ/",
+            "originalMeaning": "To feel aching throughout the whole body, as with the flu or after hard exercise.",
+            "synonyms": [
+              "be sore all over",
+              "feel achy"
+            ],
+            "antonyms": [
+              "feel fine"
+            ],
+            "examples": [
+              "I woke up with a fever and ached all over.",
+              "After my first day of moving boxes, I ached all over."
+            ],
+            "historicalEvolution": "A natural combination of 'ache' with the adverb phrase 'all over' (everywhere), common in Modern English speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "eɪk",
-          "fastIpa": "eɪk",
-          "notes": "读 /eɪk/，和字母 A 加 k 一样；ch 不读 /tʃ/，千万别读成『诶奇』。"
+          "slowIpa": "/ˈeɪk/",
+          "fastIpa": "/eɪk/",
+          "carefulSpeakerGuide": "One syllable: AKE, rhyming with 'make'. Despite the spelling, 'ch' is a k sound. Use the full 'ay' diphthong and a clear final k.",
+          "fastSpeechFeatures": [
+            "The final k links into a following vowel: 'ache all over' /ˈeɪ kɔl ˈoʊvɚ/.",
+            "In 'aches and pains', 'and' reduces to /ən/: /ˈeɪks ən ˈpeɪnz/."
+          ],
+          "intonationAndChunking": "In 'ACHES and PAINS' both nouns are stressed, with the fall on PAINS; in 'I ACHE all OVer' the fall is on OVer.",
+          "keyDifference": "Pronounce 'ch' as k: AKE, never 'aitch'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『疼痛』，与 pain 条完全同 gloss、丢失了区别，本卡订正为『钝痛；隐痛』：ache 专指持续的钝痛，pain 是总称。ache 还能直接当动词：My back aches.（我腰酸痛。）"
+        "grammar": {
+          "structure": "Countable noun and intransitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ache",
+              "explanation": "Countable: 'a dull ache', 'aches and pains'. Forms many compounds: headache, toothache, stomachache, backache, earache, heartache. As an intransitive verb: 'My back aches', 'aching muscles'; past 'ached'. Adjective 'achy' (informal, common in the US: 'I feel achy'). Figurative 'ache for' means long for."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man in a T-shirt stands in his living room stretching one shoulder and rubbing it with his opposite hand, a mild wince on his face, a moving box nearby; medium shot, warm evening lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/eɪk/"
       }
     },
     {
       "id": "11",
       "word": "soreness",
       "chinese": "酸痛",
-      "ipa": "ˈsɔrnəs",
+      "ipa": "/ˈsɔrnəs/",
       "image": "vocab/describing-pain/11.webp",
       "analysis": {
-        "sense": "The tender, aching feeling in muscles or skin after exercise, illness, or pressure — it hurts mildly, especially when touched or moved.",
-        "definition": "Muscle or tissue discomfort that feels tender and achy, typically after workouts, a cold, or sleeping in a bad position.",
-        "examples": [
-          "Muscle soreness after leg day can last two days.",
-          "The vaccine left some soreness in her arm."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sore",
-            "pos": "adjective",
-            "chinese": "酸痛的；疼痛的"
-          },
-          {
-            "word": "sore throat",
-            "pos": "noun phrase",
-            "chinese": "喉咙痛"
-          }
-        ],
-        "synonyms": [
-          "tenderness",
-          "ache",
-          "stiffness"
-        ],
-        "antonyms": [
-          "relief",
-          "recovery"
-        ],
-        "confusables": [
-          "tenderness"
-        ],
-        "history": "源自古英语 sar（疼痛的、悲伤的）加名词后缀 -ness；sore 本义就是『痛的、敏感的』，soreness 是这种酸痛状态的名字，与德语 sehr（非常）同源的强化语义有关。",
-        "mnemonic": "sore 是『一碰就痛』，加 -ness 变成名词：酸痛这种状态就是 soreness。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Soreness' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，健身和感冒语境里天天用；美国健身圈还把它缩写成 DOMS（延迟性肌肉酸痛）。"
-        },
+        "translation": "酸痛；疼痛感",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法带 r 音 /ˈsɔr/，海报的英式长音标法已按美式重标。",
+          "explanation": "Yes — 'soreness' is the normal American noun for the tender, achy feeling in muscles or skin, especially after exercise; in speech people more often use the adjective: 'I'm sore'.",
           "evidence": [
-            "美国健身博主常说 I'm so sore today",
-            "感冒药广告里的 aches and soreness"
+            "'Muscle soreness' is the standard phrase in American fitness and sports medicine.",
+            "In conversation Americans usually say 'I'm so sore from the gym' rather than naming 'soreness'.",
+            "Also used on medical leaflets: 'some soreness at the injection site'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "soreness",
+            "chinese": "酸痛；疼痛感",
+            "ipa": "/ˈsɔrnəs/",
+            "originalMeaning": "A mild, tender, aching pain in muscles, skin, or a body part, especially felt when it is touched or moved, as after exercise or injury.",
+            "synonyms": [
+              "tenderness",
+              "achiness",
+              "stiffness",
+              "discomfort"
+            ],
+            "antonyms": [
+              "comfort",
+              "relief"
+            ],
+            "examples": [
+              "You may feel some soreness in your arm after the flu shot.",
+              "A warm bath helps with the soreness after a long hike."
+            ],
+            "historicalEvolution": "From 'sore' plus the noun suffix '-ness'. 'Sore' goes back to Old English 'sar' (painful, grievous), related to German 'sehr' (very), which originally meant painfully."
+          },
+          {
+            "term": "muscle soreness",
+            "chinese": "肌肉酸痛",
+            "ipa": "/ˈmʌsəl ˈsɔrnəs/",
+            "originalMeaning": "Aching and stiffness in the muscles, especially the delayed kind felt a day or two after unaccustomed exercise.",
+            "synonyms": [
+              "sore muscles",
+              "muscle ache",
+              "DOMS"
+            ],
+            "antonyms": [
+              "loose muscles"
+            ],
+            "examples": [
+              "Muscle soreness usually peaks about two days after a hard workout.",
+              "Stretching and walking can ease muscle soreness after leg day."
+            ],
+            "historicalEvolution": "A 20th-century fitness and medical phrase; 'delayed onset muscle soreness' (DOMS) became a standard sports-science term in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɔr nəs",
-          "fastIpa": "ˈsɔrnəs",
-          "notes": "重音在第一音节；sor 读 /sɔr/ 带 r 音，-ness 弱读成 /nəs/。"
+          "slowIpa": "/ˈsɔr.nəs/",
+          "fastIpa": "/ˈsɔrnəs/",
+          "carefulSpeakerGuide": "Two syllables: SORE-ness. Stress the first. 'Sore' has the vowel of 'more' with a clear American r; the second syllable is a weak 'nuss' with a schwa.",
+          "fastSpeechFeatures": [
+            "The r flows directly into n with no vowel between: /ˈsɔrnəs/.",
+            "The suffix '-ness' is fully reduced to /nəs/, never 'ness' with a full e."
+          ],
+          "intonationAndChunking": "In 'MUSCle SOREness' both words are stressed, with the fall on SORE; in 'some SOREness in my ARM' the fall is on ARM.",
+          "keyDifference": "Pronounce the r in 'sore' clearly and reduce the ending: SORE-nuss, not 'so-NESS'."
         },
-        "usageNotes": "soreness 是名词，形容词是 sore：My arm is sore.（我胳膊酸痛。）运动后的酸痛用 soreness 最地道，比 pain 准确得多。"
+        "grammar": {
+          "structure": "Uncountable noun (from the adjective 'sore')",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "soreness",
+              "explanation": "Uncountable: 'some soreness', 'a lot of soreness', not 'a soreness' in normal use. More commonly the adjective is used: 'I'm sore', 'sore muscles', 'a sore throat', 'sore from running'. American informal 'sore' also means angry ('Are you still sore at me?')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in gym clothes sits on a bench in a locker room massaging his thigh with a foam roller beside him, face showing mild discomfort; medium shot, cool overhead gym lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɔrnəs/"
       }
     },
     {
       "id": "12",
       "word": "stitch",
       "chinese": "抽痛",
-      "ipa": "stɪtʃ",
+      "ipa": "/stɪtʃ/",
       "image": "vocab/describing-pain/12.webp",
       "analysis": {
-        "sense": "A sudden sharp pain in the side of the abdomen, usually during running or exercise — the classic 'side stitch' that makes you slow down.",
-        "definition": "A sharp, cramping pain in the side under the ribs, brought on by physical exertion; in US English almost always 'a stitch in my side.'",
-        "examples": [
-          "I had to stop — I got a stitch in my side.",
-          "Run slower until the stitch goes away."
-        ],
-        "forms": [
-          "stitches"
-        ],
-        "wordFamily": [
-          {
-            "word": "side stitch",
-            "pos": "noun phrase",
-            "chinese": "运动岔气痛"
-          }
-        ],
-        "synonyms": [
-          "side cramp",
-          "cramp"
-        ],
-        "antonyms": [
-          "relief"
-        ],
-        "confusables": [
-          "cramp"
-        ],
-        "history": "源自古英语 stice（刺、扎痛），与 stick（刺入）同源；跑步时肋下像被针扎一样的抽痛，英语借了『缝针』的 stitch 来命名——像被一针缝住似的。",
-        "mnemonic": "stitch 本是缝衣服的一针：肋下像被缝了一针似的抽痛，就是 a stitch。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Stitch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，跑步和健身语境专用；正式医学名叫 exercise-related transient abdominal pain，但没人日常这么说。"
-        },
+        "translation": "岔气；肋部刺痛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国跑者都说 a stitch in my side，是运动常识词。",
+          "explanation": "Yes — Americans say 'a stitch' or 'a side stitch' for the sharp pain under the ribs while running, nearly always as 'I've got a stitch in my side'.",
           "evidence": [
-            "美国跑步论坛高频句 How do I get rid of a stitch?",
-            "体育课里的 side stitch"
+            "The usual American phrasing is 'a stitch in my side' or 'a side stitch'; 'a cramp in my side' is also common.",
+            "Runners and coaches in the US use 'side stitch' as the everyday name for the condition.",
+            "Without context 'stitch' usually means a sewing or surgical stitch, so the pain sense needs 'in my side' or a running context.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "stitch",
+            "chinese": "岔气；肋部刺痛",
+            "ipa": "/stɪtʃ/",
+            "originalMeaning": "A sudden sharp, cramping pain in the side of the abdomen, just under the ribs, brought on by running or other exercise; its other senses are a sewing or surgical stitch.",
+            "synonyms": [
+              "side stitch",
+              "side cramp",
+              "twinge"
+            ],
+            "antonyms": [
+              "relief"
+            ],
+            "examples": [
+              "I got a stitch halfway through the 5K and had to walk for a minute.",
+              "Don't eat a big meal right before soccer practice or you'll get a stitch."
+            ],
+            "historicalEvolution": "From Old English 'stice' (a prick, a stab, a sharp pain), related to 'stick'. The pain sense is actually the oldest; the sewing sense, one prick of the needle, developed in Middle English."
+          },
+          {
+            "term": "a stitch in your side",
+            "chinese": "岔气；肋下刺痛",
+            "ipa": "/ə ˈstɪtʃ ɪn jɚ ˈsaɪd/",
+            "originalMeaning": "The everyday fixed phrase for a sharp pain in the side while running or exercising; the possessive changes with the person ('my', 'her').",
+            "synonyms": [
+              "side stitch",
+              "side cramp"
+            ],
+            "antonyms": [
+              "second wind"
+            ],
+            "examples": [
+              "If you get a stitch in your side, slow down and breathe deeply.",
+              "She laughed so hard at dinner she got a stitch in her side."
+            ],
+            "historicalEvolution": "The phrase preserves the original Old English pain sense of 'stitch' and has been standard since at least the 16th century."
+          },
+          {
+            "term": "in stitches",
+            "chinese": "笑得前仰后合",
+            "ipa": "/ɪn ˈstɪtʃɪz/",
+            "originalMeaning": "Laughing uncontrollably; from the idea of laughing so hard that it gives you a stitch in your side.",
+            "synonyms": [
+              "cracking up",
+              "doubled over with laughter",
+              "in hysterics"
+            ],
+            "antonyms": [
+              "stone-faced",
+              "unamused"
+            ],
+            "examples": [
+              "His best man speech had the whole room in stitches.",
+              "That video had me in stitches on the bus."
+            ],
+            "historicalEvolution": "Shakespeare's 'Twelfth Night' (around 1600) has 'laugh yourselves into stitches'; the shortened idiom 'in stitches' became common in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "stɪtʃ",
-          "fastIpa": "stɪtʃ",
-          "notes": "tch 读 /tʃ/ 一个音收尾，干脆利落；别学海报的错误标音。"
+          "slowIpa": "/ˈstɪtʃ/",
+          "fastIpa": "/stɪtʃ/",
+          "carefulSpeakerGuide": "One syllable: STITCH. Start with 'st' with no vowel before s ('es-titch' is wrong). The t after s is not aspirated. Short 'i' as in 'sit', then end on a firm 'ch'.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated, so it can sound close to 'sditch'.",
+            "In 'a stitch in my side' the 'ch' links into 'in': /ə ˈstɪ tʃɪn maɪ ˈsaɪd/."
+          ],
+          "intonationAndChunking": "In 'I've got a STITCH in my SIDE' the main fall goes on SIDE with a secondary stress on STITCH; in 'had us in STITCHes' the fall is on STITCH.",
+          "keyDifference": "Keep the short 'i' and finish with 'ch', not 'sh': STITCH, not 'steetch' or 'stish'."
         },
-        "usageNotes": "⚠️ 海报 IPA [stɪtb] 末尾字符明显失真（把 /ʃ/ 写成了 b），本卡按标准美式 stɪtʃ 重标。stitch 的疼痛义几乎只出现在 a stitch in my side 这个固定说法里，指跑步岔气痛。"
+        "grammar": {
+          "structure": "Countable noun (usually singular with 'a' in the pain sense)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "stitch",
+              "explanation": "In the pain sense it is used with 'a' and 'get/have': 'get a stitch', 'have a stitch in my side'. Plural 'stitches' mostly refers to sewing or surgery ('She needed six stitches') or the idiom 'in stitches'. As a verb, 'stitch' means sew ('stitch up a wound'), never feel pain."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a jogger on a riverside path slows to a walk, bent slightly forward with one hand pressed under her ribs on her right side, breathing hard; medium shot, golden early-evening light, blurred trees behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/stɪtʃ/"
       }
     },
     {
       "id": "13",
       "word": "throb",
       "chinese": "跳痛",
-      "ipa": "θrɑb",
+      "ipa": "/θrɑb/",
       "image": "vocab/describing-pain/13.webp",
       "analysis": {
-        "sense": "A pain that beats or pulses in a steady rhythm, like a heartbeat — common in infected teeth, swollen fingers, and bad headaches.",
-        "definition": "Pulsing pain that comes in regular waves matching the heartbeat; as a verb it describes the beating sensation itself.",
-        "examples": [
-          "My thumb is throbbing where I slammed it in the door.",
-          "A throbbing headache pounded behind her eyes."
-        ],
-        "forms": [
-          "throbs",
-          "throbbed",
-          "throbbing"
-        ],
-        "wordFamily": [
-          {
-            "word": "throbbing",
-            "pos": "adjective",
-            "chinese": "跳痛的；搏动性的"
-          }
-        ],
-        "synonyms": [
-          "pulsing",
-          "pounding",
-          "beating"
-        ],
-        "antonyms": [
-          "steady pain",
-          "numbness"
-        ],
-        "confusables": [
-          "sting"
-        ],
-        "history": "源自中古英语 throbben（搏动、跳动），很可能是拟声词——模仿心脏砰砰跳的声音；疼痛跟着心跳一波一波地来，英语就用这个『心跳声』来命名。",
-        "mnemonic": "throb 是拟声的心跳声：疼痛像心跳一样砰、砰、砰，就是 throb。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Throb' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，动词和名词都行；throbbing headache（搏动性头痛）是偏头痛描述的经典搭配。"
-        },
+        "translation": "跳痛；抽痛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式元音是 /ɑ/，海报的英式 /ɒ/ 已按美式改过。",
+          "explanation": "Yes — 'throb' is the natural American word for pain that pulses like a heartbeat, used mostly as a verb ('My head is throbbing') and in 'throbbing pain'.",
           "evidence": [
-            "美国人常说 My head is throbbing",
-            "牙科急诊描述 throbbing tooth pain"
+            "Common American phrasing: 'a throbbing headache', 'my tooth is throbbing'.",
+            "The verb and the -ing adjective are far more frequent than the noun 'a throb'.",
+            "US dental and medical sites list 'throbbing pain' as a key symptom of infection.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "throb",
+            "chinese": "抽痛；搏动",
+            "ipa": "/θrɑb/",
+            "originalMeaning": "To pulse with pain in a steady, strong rhythm like a heartbeat; as a noun, one such pulse of pain. More generally, to beat or vibrate strongly.",
+            "synonyms": [
+              "pulse",
+              "pound",
+              "ache",
+              "beat"
+            ],
+            "antonyms": [
+              "subside",
+              "ease"
+            ],
+            "examples": [
+              "My thumb throbbed for hours after I hit it with the hammer.",
+              "The bass from the party next door made the windows throb."
+            ],
+            "historicalEvolution": "Recorded from the late 1300s, probably imitative of a heavy, beating sound or movement; its exact origin is uncertain. It was used of the heart before pain."
+          },
+          {
+            "term": "throbbing headache",
+            "chinese": "一跳一跳的头痛",
+            "ipa": "/ˈθrɑbɪŋ ˈhɛdeɪk/",
+            "originalMeaning": "A headache that pulses or pounds in rhythm with the heartbeat, typical of migraines and hangovers.",
+            "synonyms": [
+              "pounding headache",
+              "splitting headache"
+            ],
+            "antonyms": [
+              "clear head"
+            ],
+            "examples": [
+              "I woke up with a throbbing headache after only four hours of sleep.",
+              "Bright light makes her throbbing headache even worse."
+            ],
+            "historicalEvolution": "A fixed descriptive pairing of the participle 'throbbing' and 'headache', common in medical and everyday English since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "θrɑb",
-          "fastIpa": "θrɑb",
-          "notes": "th 咬舌读 /θ/，o 读美式 /ɑ/ 大口音；单音节，收尾 b 要轻。"
+          "slowIpa": "/ˈθrɑb/",
+          "fastIpa": "/θrɑb/",
+          "carefulSpeakerGuide": "One syllable: THROB. Start with 'th' as in 'think', tongue tip lightly between the teeth, then go straight into r with no vowel between. Use the open 'ah' vowel and end with a voiced b.",
+          "fastSpeechFeatures": [
+            "In 'throbbing' the b links into the ending: /ˈθrɑbɪŋ/.",
+            "Before a consonant the final b is unreleased: 'throb gently' /θrɑb̚ ˈdʒɛntli/."
+          ],
+          "intonationAndChunking": "In 'a THROBbing HEADache' the main fall is on HEAD; in 'my TOOTH is THROBbing' it falls on THROB.",
+          "keyDifference": "Say 'th', not s or f, and no vowel before r: THROB, not 'srob', 'frob', or 'thuh-rob'."
         },
-        "usageNotes": "⚠️ 海报 gloss 把 throb 误标为『刺痛』（与 sting 条撞 gloss），本卡订正为『跳痛』：throb 的标志是跟着脉搏一跳一跳。最常用法是动词：My finger is throbbing."
+        "grammar": {
+          "structure": "Intransitive verb (also a countable noun)",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "throb",
+              "explanation": "Forms: throb, throbs, throbbed, throbbing (double the b). It takes no object: 'My head throbs', not 'My head throbs me'. Common with 'with': 'throb with pain'. The -ing form is the usual adjective: 'a throbbing pain'. As a noun: 'a dull throb'. 'Heartthrob' means an attractive celebrity."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man sits on the edge of his bed in the morning with both palms pressed to his temples and eyes squeezed shut, curtains half-drawn letting in harsh light; close-up, dim room with a bright window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/θrɑb/"
       }
     },
     {
       "id": "14",
       "word": "sting",
       "chinese": "刺痛",
-      "ipa": "stɪŋ",
+      "ipa": "/stɪŋ/",
       "image": "vocab/describing-pain/14.webp",
       "analysis": {
-        "sense": "A quick, sharp, burning pain like an insect bite or a nettle touch — it flares up fast and fades fairly fast.",
-        "definition": "A sudden sharp pain caused by an insect bite, a plant, or a harsh substance on the skin or eyes; also the verb for that sensation.",
-        "examples": [
-          "The antiseptic will sting a little when it goes on.",
-          "A bee sting hurts, but the sharp sting fades in minutes."
-        ],
-        "forms": [
-          "stings",
-          "stung"
-        ],
-        "wordFamily": [
-          {
-            "word": "stinging",
-            "pos": "adjective",
-            "chinese": "刺痛的"
-          },
-          {
-            "word": "bee sting",
-            "pos": "noun phrase",
-            "chinese": "蜜蜂蜇伤"
-          }
-        ],
-        "synonyms": [
-          "smarting",
-          "prickling",
-          "burning"
-        ],
-        "antonyms": [
-          "soothing",
-          "numbness"
-        ],
-        "confusables": [
-          "throb"
-        ],
-        "history": "源自古英语 stingan（刺、蜇），与 stick 同属『尖物刺入』的词族；蜜蜂的蜇针就叫 sting，疼痛像被蜇了一样尖锐短暂，就沿用了这个词。",
-        "mnemonic": "蜜蜂的针叫 sting：被蜇那一下的尖锐痛，就是 sting。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Sting' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；酒精棉擦伤口、洗发水进眼睛，美国人都会说 It stings!"
-        },
+        "translation": "刺痛；蜇痛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国急救科普里 bee sting 是夏季高频词。",
+          "explanation": "Yes — 'sting' is the everyday American word for a sharp, burning pain on the skin or in the eyes, and for an insect's attack itself.",
           "evidence": [
-            "美国人擦药时常说 This is going to sting",
-            "护肤品评价里的 It stings my eyes"
+            "Common American phrasing: 'a bee sting', 'my eyes sting', 'this might sting a little' (nurses before a shot).",
+            "Shampoo and sunscreen ads in the US promise 'no more tears' or 'won't sting your eyes'.",
+            "Figuratively it describes hurt feelings: 'Losing to them really stung'.",
+            "Shared with British English, which also uses 'nettle sting' more often."
           ]
         },
+        "terms": [
+          {
+            "term": "sting",
+            "chinese": "刺痛；蜇痛",
+            "ipa": "/stɪŋ/",
+            "originalMeaning": "A sharp, burning, usually short-lived pain on the skin or eyes, as from an insect, a plant, or a harsh liquid; as a verb, to cause or feel this pain.",
+            "synonyms": [
+              "smart",
+              "burn",
+              "prick",
+              "bite"
+            ],
+            "antonyms": [
+              "soothe",
+              "numb"
+            ],
+            "examples": [
+              "The antiseptic will sting for a second, then it'll feel better.",
+              "Chlorine in the pool always makes my eyes sting."
+            ],
+            "historicalEvolution": "From Old English 'stingan' (to pierce, stab), related to Old Norse 'stinga'. The insect sense and the feeling of sharp pain are both recorded in Old English; the figurative sense of hurting feelings followed in Middle English."
+          },
+          {
+            "term": "bee sting",
+            "chinese": "蜜蜂蜇伤",
+            "ipa": "/ˈbi ˌstɪŋ/",
+            "originalMeaning": "The wound and pain made when a bee pierces the skin with its stinger; a compound noun stressed on 'bee'.",
+            "synonyms": [
+              "insect sting",
+              "wasp sting"
+            ],
+            "antonyms": [
+              "insect repellent"
+            ],
+            "examples": [
+              "My nephew is allergic, so a bee sting means a trip to the ER.",
+              "Scrape the stinger out and put ice on the bee sting."
+            ],
+            "historicalEvolution": "A simple English compound of 'bee' and 'sting', in use since Middle English."
+          },
+          {
+            "term": "take the sting out of",
+            "chinese": "减轻(痛苦、打击)",
+            "ipa": "/ˈteɪk ðə ˈstɪŋ aʊt əv/",
+            "originalMeaning": "To make something painful or unpleasant less hurtful or easier to accept.",
+            "synonyms": [
+              "soften the blow",
+              "ease",
+              "cushion"
+            ],
+            "antonyms": [
+              "rub it in",
+              "add insult to injury"
+            ],
+            "examples": [
+              "A bigger severance package took some of the sting out of the layoff.",
+              "Winning the last game took the sting out of a losing season."
+            ],
+            "historicalEvolution": "A figurative extension of removing a stinger or the painful part of a sting; recorded from the 19th century and common in American sports and business writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "stɪŋ",
-          "fastIpa": "stɪŋ",
-          "notes": "单音节；结尾 ng 读鼻音 /ŋ/，不要再加一个 /ɡ/ 的音。"
+          "slowIpa": "/ˈstɪŋ/",
+          "fastIpa": "/stɪŋ/",
+          "carefulSpeakerGuide": "One syllable: STING. No vowel before s. The t after s is unaspirated. Short 'i' as in 'sit', ending on the back nasal 'ng' with no hard g.",
+          "fastSpeechFeatures": [
+            "In 'stinging' each 'ng' stays a nasal with no added g: /ˈstɪŋɪŋ/.",
+            "'Sting out' links the ng into the vowel: /ˈstɪŋ aʊt/ with no break."
+          ],
+          "intonationAndChunking": "In 'a BEE sting' the stress is on BEE; in 'it might STING a LITtle' the main fall is on LIT.",
+          "keyDifference": "End with 'ng', not 'n' or 'ng-k': STING, not 'stin' or 'stink'."
         },
-        "usageNotes": "sting 既是名词也是动词：伤口碰水会 sting（刺痛）。它与 throb 的分工：sting 是尖锐短暂的刺，throb 是跟着脉搏的跳痛，别混用。"
+        "grammar": {
+          "structure": "Irregular verb (transitive and intransitive) and countable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "sting",
+              "explanation": "Forms: sting, stung, stung, stinging. Transitive: 'A wasp stung me'. Intransitive: 'My eyes sting'. As a countable noun: 'a bee sting', 'a sharp sting'. Related: 'stinger' (US for the insect's sharp part; British often 'sting'), 'stinging' (adjective). A 'sting' is also a police undercover operation."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a sunny backyard, a young boy holds out his forearm with a small red bump while his mother presses an ice cube to it, the boy wincing; close-up of their hands and faces, bright summer daylight, blurred flowers behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/stɪŋ/"
       }
     },
     {
       "id": "15",
       "word": "burn",
       "chinese": "灼痛",
-      "ipa": "bɝn",
+      "ipa": "/bɝn/",
       "image": "vocab/describing-pain/15.webp",
       "analysis": {
-        "sense": "As a pain word, the hot, stinging feeling on skin or in muscles — though in everyday American English people more often say 'burning pain' or 'it burns.'",
-        "definition": "A hot, searing sensation like touching something hot; the noun 'burn' itself usually names the injury, while the feeling is 'burning.'",
-        "examples": [
-          "The sunburn made his shoulders burn all night.",
-          "Jalapeño juice made the cut on her finger burn."
-        ],
-        "forms": [
-          "burns",
-          "burned",
-          "burning"
-        ],
-        "wordFamily": [
-          {
-            "word": "burning",
-            "pos": "adjective",
-            "chinese": "灼痛的；燃烧的"
-          },
-          {
-            "word": "sunburn",
-            "pos": "noun",
-            "chinese": "晒伤"
-          }
-        ],
-        "synonyms": [
-          "burning",
-          "searing",
-          "stinging"
-        ],
-        "antonyms": [
-          "cooling",
-          "soothing"
-        ],
-        "confusables": [
-          "burning"
-        ],
-        "history": "源自古英语 bærnan/beornan（燃烧），是日耳曼语里最古老的词之一；皮肤像被火烤的热痛感，直接借了『燃烧』本身来命名，所以 burn 的痛感天生带着温度。",
-        "mnemonic": "burn 就是烧：皮肤像被火烧一样的热痛，就是 burn 的感觉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Burn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里作动词最自然（It burns）；只说名词 burn 时，美国人先想到的是『烧伤』这个伤本身，不是痛感。"
-        },
+        "translation": "灼痛；火辣辣的感觉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法带儿化 /bɝn/，海报的英式长音标法已按美式重标。",
+          "explanation": "Yes — but for the feeling Americans mostly use the verb ('It burns') or 'burning' ('a burning pain'); the noun 'burn' usually names the injury, except in the gym phrase 'feel the burn'.",
           "evidence": [
-            "健身语境的 Feel the burn!",
-            "美国人晒伤后常说 My back is burning"
+            "For sensation, typical American phrasing is 'it burns when I pee', 'my eyes are burning', 'a burning sensation'.",
+            "The noun 'a burn' normally means the injury: 'a second-degree burn'.",
+            "'Feel the burn' is an American fitness catchphrase for muscle burning during exercise.",
+            "'Sick burn' is current American slang for a clever insult, unrelated to pain."
           ]
         },
+        "terms": [
+          {
+            "term": "burn",
+            "chinese": "灼痛；烧伤",
+            "ipa": "/bɝn/",
+            "originalMeaning": "A hot, stinging pain like contact with fire, felt on the skin, in the throat, or in working muscles; as a noun it more often means an injury caused by heat, chemicals, or friction.",
+            "synonyms": [
+              "sting",
+              "smart",
+              "sear",
+              "scald"
+            ],
+            "antonyms": [
+              "soothe",
+              "cool"
+            ],
+            "examples": [
+              "Hot sauce gets on my fingers and then my eyes burn for ten minutes.",
+              "She has a small burn on her wrist from the oven rack."
+            ],
+            "historicalEvolution": "From Old English 'byrnan' and 'bærnan' (to burn, be on fire), merged in Middle English. The sense of feeling a hot, smarting pain developed from the literal fire sense by Middle English."
+          },
+          {
+            "term": "burning sensation",
+            "chinese": "灼烧感",
+            "ipa": "/ˈbɝnɪŋ sɛnˈseɪʃən/",
+            "originalMeaning": "A hot, stinging feeling, a fixed phrase on American medicine labels and in symptom descriptions, such as heartburn or nerve pain.",
+            "synonyms": [
+              "burning pain",
+              "stinging",
+              "heat"
+            ],
+            "antonyms": [
+              "cooling sensation",
+              "numbness"
+            ],
+            "examples": [
+              "A burning sensation in your chest after meals could be acid reflux.",
+              "Stop using the cream if it causes a burning sensation."
+            ],
+            "historicalEvolution": "A descriptive collocation of 'burning' and 'sensation' used in medical English since the 19th century."
+          },
+          {
+            "term": "feel the burn",
+            "chinese": "感到肌肉灼烧(练到位了)",
+            "ipa": "/ˈfil ðə ˈbɝn/",
+            "originalMeaning": "To feel the hot, tiring sensation in muscles during hard exercise, taken as a sign the workout is working; informal fitness language.",
+            "synonyms": [
+              "work hard",
+              "push through"
+            ],
+            "antonyms": [
+              "take it easy"
+            ],
+            "examples": [
+              "Hold the plank for thirty more seconds and feel the burn.",
+              "Three flights of stairs with groceries, and I could really feel the burn."
+            ],
+            "historicalEvolution": "Popularized in the US by Jane Fonda's aerobics workout videos in the early 1980s; it remains a well-known catchphrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bɝn",
-          "fastIpa": "bɝn",
-          "notes": "美式读 /bɝn/：ur 读成儿化元音 /ɝ/，一个音节收尾。"
+          "slowIpa": "/ˈbɝn/",
+          "fastIpa": "/bɝn/",
+          "carefulSpeakerGuide": "One syllable: BURN. The vowel is the American r-colored 'er' as in 'her', with the tongue bunched and no separate vowel before the r. End on a clear n.",
+          "fastSpeechFeatures": [
+            "In 'burning' the r-colored vowel flows straight into n: /ˈbɝnɪŋ/.",
+            "In 'feel the burn', 'the' reduces to /ðə/ and 'feel' has a dark l: /fiɫ ðə ˈbɝn/."
+          ],
+          "intonationAndChunking": "In 'FEEL the BURN' the main fall is on BURN; in 'a BURNing senSAtion' the fall lands on SA.",
+          "keyDifference": "Make the r-colored vowel /ɝ/, not 'bun' or 'born': lips relaxed, tongue curled or bunched."
         },
-        "usageNotes": "⚠️ 海报把 burn 单列为疼痛词，但自然的美式说法是 burning pain 或 It burns（动词）；名词 burn 单用指烧伤。健身圈的 Feel the burn!（感受肌肉灼烧感！）是它最有名的口号用法。 注意与《皮肤问题》《常见外伤》主题的 burn 区分：那里指皮肤被烫/烧造成的损伤（烧伤），本主题的 burn 是疼痛质地义，指灼痛感本身。"
+        "grammar": {
+          "structure": "Verb (intransitive and transitive) and countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "burn",
+              "explanation": "American past and past participle 'burned'; 'burnt' is mostly British, though Americans use it as an adjective ('burnt toast'). For pain the verb is intransitive: 'My throat burns', 'It burns when I swallow'. As a countable noun it names the injury: 'a burn', 'first-degree burns'. Related adjective: 'burning' ('a burning pain')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a sunlit fitness studio, a woman holding a low squat with dumbbells grits her teeth, thighs trembling with effort, an instructor encouraging her beside a mirror; medium shot, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bɝn/"
       }
     },
     {
       "id": "16",
       "word": "cramp",
       "chinese": "痉挛；抽筋痛",
-      "ipa": "kræmp",
+      "ipa": "/kræmp/",
       "image": "vocab/describing-pain/16.webp",
       "analysis": {
-        "sense": "A sudden, painful tightening of a muscle that locks up and will not relax for a few seconds or minutes — in the leg, foot, or stomach.",
-        "definition": "A sharp pain caused by a muscle contracting involuntarily; as a verb, 'my leg cramped up' describes the same event.",
-        "examples": [
-          "I woke up with a terrible cramp in my calf.",
-          "She gets stomach cramps before her period."
-        ],
-        "forms": [
-          "cramps",
-          "cramped",
-          "cramping"
-        ],
-        "wordFamily": [
-          {
-            "word": "crampy",
-            "pos": "adjective",
-            "chinese": "绞痛的；痉挛似的"
-          }
-        ],
-        "synonyms": [
-          "spasm",
-          "charley horse"
-        ],
-        "antonyms": [
-          "relaxation",
-          "relief"
-        ],
-        "confusables": [
-          "stitch"
-        ],
-        "history": "源自古法语 crampe、再往前是日耳曼语的『弯曲、钩住』词根（与 crumb 的弯曲义同族）；肌肉像被钩子钩住一样猛地缩紧，就是 cramp 的画面。",
-        "mnemonic": "cramp 的根是『钩住』：肌肉像被钩子猛地钩紧、松不开，就是抽筋。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Cramp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；美国人腿抽筋口语里还常说 charley horse（专指大腿抽筋）。"
-        },
+        "translation": "抽筋；痉挛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；period cramps（痛经抽痛）是美国女性健康语境的固定说法。",
+          "explanation": "Yes — 'cramp' is the normal American word for a sudden painful muscle tightening, with 'cramp up' as a common verb and plural 'cramps' often meaning period pain.",
           "evidence": [
-            "美国人常说 I have a cramp in my leg",
-            "药房里的 leg cramp relief 产品"
+            "Everyday American phrasing: 'a leg cramp', 'a calf cramp', 'my hand cramped up'.",
+            "In the US 'cramps' alone usually means menstrual cramps, unless context shows a muscle.",
+            "Americans rarely use 'charley horse' outside casual speech, but it is a uniquely American name for a leg cramp.",
+            "Shared with British English, though the US 'charley horse' is not used in Britain."
           ]
         },
+        "terms": [
+          {
+            "term": "cramp",
+            "chinese": "抽筋；痉挛",
+            "ipa": "/kræmp/",
+            "originalMeaning": "A sudden, involuntary, painful tightening of a muscle that will not relax for seconds or minutes, often in the leg, foot, or stomach.",
+            "synonyms": [
+              "spasm",
+              "charley horse",
+              "contraction",
+              "twinge"
+            ],
+            "antonyms": [
+              "relaxation"
+            ],
+            "examples": [
+              "A cramp in my calf woke me up at three in the morning.",
+              "Drink plenty of water during the race to avoid cramps."
+            ],
+            "historicalEvolution": "From Old French 'crampe', of Germanic origin, related to Dutch 'kramp' and to 'crimp' (to bend, compress). It entered English in the late 1300s for a painful muscle contraction."
+          },
+          {
+            "term": "cramp up",
+            "chinese": "抽筋",
+            "ipa": "/ˈkræmp ˈʌp/",
+            "originalMeaning": "Of a muscle or body part: to tighten painfully and involuntarily; informal and very common in American speech.",
+            "synonyms": [
+              "seize up",
+              "spasm",
+              "tighten up"
+            ],
+            "antonyms": [
+              "loosen up",
+              "relax"
+            ],
+            "examples": [
+              "My hand cramped up after signing all those forms.",
+              "His hamstring cramped up in the fourth quarter and he limped off."
+            ],
+            "historicalEvolution": "The verb 'cramp' (from the noun) plus the completive particle 'up'; this phrasal verb spread in 20th-century American English, especially in sports."
+          },
+          {
+            "term": "leg cramp",
+            "chinese": "腿抽筋",
+            "ipa": "/ˈlɛɡ ˌkræmp/",
+            "originalMeaning": "A painful involuntary tightening of a leg muscle, usually the calf, often at night or during exercise; a compound noun stressed on 'leg'.",
+            "synonyms": [
+              "charley horse",
+              "calf cramp"
+            ],
+            "antonyms": [
+              "relaxed muscle"
+            ],
+            "examples": [
+              "Pregnant women often get leg cramps at night.",
+              "Stretch your calf and flex your toes to stop a leg cramp."
+            ],
+            "historicalEvolution": "A descriptive English compound of 'leg' and 'cramp' in general use since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kræmp",
-          "fastIpa": "kræmp",
-          "notes": "单音节；a 读 /æ/ 大口音，mp 收尾要闭紧，别读成『克兰普』加元音。"
+          "slowIpa": "/ˈkræmp/",
+          "fastIpa": "/kræmp/",
+          "carefulSpeakerGuide": "One syllable: CRAMP. Aspirated k, then r with no vowel between. The vowel is the wide American 'a' of 'cat', then close the lips for m and release a light p.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final p is unreleased: 'cramp now' /kræmp̚ naʊ/.",
+            "'Cramped up' links the p and t into the vowel: /kræmp ˈtʌp/."
+          ],
+          "intonationAndChunking": "In 'a LEG cramp' the stress is on LEG; in 'my HAND CRAMPED UP' the main fall is on UP.",
+          "keyDifference": "Use the 'a' of 'cat' and keep the m and p: CRAMP, not 'crump' or 'cram'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『痉挛』（那是肌肉收缩的动作本身）；本词的完整 gloss 应为『痉挛；抽筋痛』，痛感义不能漏。cramp 与 stitch 的区别：cramp 是肌肉自己缩紧，stitch 是运动时肋下岔气痛。"
+        "grammar": {
+          "structure": "Countable noun (also an intransitive verb, usually 'cramp up')",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cramp",
+              "explanation": "Countable: 'a cramp', 'leg cramps'. Plural 'cramps' commonly means menstrual pain in the US ('I have cramps'). As a verb: 'My leg cramped (up)'. Do not confuse with 'cramped' (adjective), which means having too little space ('a cramped apartment'), or the idiom 'cramp someone's style'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a marathon runner sits on the curb beside the course, grabbing his calf with both hands, face twisted in pain, while a volunteer bends down to help stretch his foot; medium shot, overcast daylight, blurred runners passing behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kræmp/"
       }
     },
     {
       "id": "17",
       "word": "sharp",
       "chinese": "尖锐的疼痛",
-      "ipa": "ʃɑrp",
+      "ipa": "/ʃɑrp/",
       "image": "vocab/describing-pain/17.webp",
       "analysis": {
-        "sense": "Pain that feels like a knife or a needle point — intense, focused, and clearly located, the opposite of dull.",
-        "definition": "A strong, pointed pain that feels like being cut or stabbed; patients use it to contrast with dull, spread-out aches.",
-        "examples": [
-          "I felt a sharp pain in my side when I bent over.",
-          "Sharp chest pain should never be ignored."
-        ],
-        "forms": [
-          "sharper",
-          "sharpest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sharply",
-            "pos": "adverb",
-            "chinese": "尖锐地；急剧地"
-          },
-          {
-            "word": "sharpness",
-            "pos": "noun",
-            "chinese": "锋利；尖锐"
-          }
-        ],
-        "synonyms": [
-          "stabbing",
-          "piercing",
-          "intense"
-        ],
-        "antonyms": [
-          "dull",
-          "mild",
-          "vague"
-        ],
-        "confusables": [
-          "dull"
-        ],
-        "history": "源自古英语 scearp（锋利的、敏锐的），本义形容刀刃；刀刃扎进身体的感觉被借来形容疼痛——集中、明确、像被割被刺，就是 sharp pain。",
-        "mnemonic": "sharp 是刀刃的锋利：疼痛像刀刃一样集中扎人，就是 sharp。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Sharp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与看诊都高频；美国医生问 Is it sharp or dull? 是疼痛问诊的经典二选一。"
-        },
+        "translation": "尖锐的；剧烈的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 /ʃɑrp/ 带 r 音，海报的英式长音已按美式处理。",
+          "explanation": "Yes — 'sharp' is one of the most common American words for a sudden, intense, well-located pain, contrasted with 'dull'.",
           "evidence": [
-            "问诊经典句 Is the pain sharp or dull?",
-            "美国患者常说 a sharp pain in my knee"
+            "American doctors routinely ask 'Is it sharp or dull?'",
+            "Common phrasing: 'a sharp pain in my side', 'sharp, stabbing pain'.",
+            "On US pain questionnaires 'sharp' sits next to 'stabbing', 'burning', and 'aching'.",
+            "Shared across English varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "sharp",
+            "chinese": "尖锐的；剧烈的",
+            "ipa": "/ʃɑrp/",
+            "originalMeaning": "Of pain: sudden, intense, and clearly located, feeling like a cut or a stab, as opposed to a dull ache; literally, having a fine cutting edge or point.",
+            "synonyms": [
+              "stabbing",
+              "piercing",
+              "acute",
+              "knifelike"
+            ],
+            "antonyms": [
+              "dull",
+              "mild"
+            ],
+            "examples": [
+              "I felt something sharp in my knee when I jumped off the step.",
+              "The pain is sharp at first and then fades into an ache."
+            ],
+            "historicalEvolution": "From Old English 'scearp' (having a cutting edge; keen), related to German 'scharf'. The extension to intense, piercing pain is recorded in Old and Middle English."
+          },
+          {
+            "term": "sharp pain",
+            "chinese": "锐痛；刺痛",
+            "ipa": "/ˈʃɑrp ˈpeɪn/",
+            "originalMeaning": "A sudden, intense pain that feels like being cut or stabbed and can be pointed to exactly; a key phrase in describing symptoms to American doctors.",
+            "synonyms": [
+              "stabbing pain",
+              "shooting pain",
+              "twinge"
+            ],
+            "antonyms": [
+              "dull ache",
+              "dull pain"
+            ],
+            "examples": [
+              "Call your doctor if you have a sharp pain in your chest when you breathe in.",
+              "He felt a sharp pain in his foot and found a piece of glass."
+            ],
+            "historicalEvolution": "A fixed combination of 'sharp' and 'pain' used throughout Modern English and standard in clinical description."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃɑrp",
-          "fastIpa": "ʃɑrp",
-          "notes": "sh 读 /ʃ/，ar 读 /ɑr/ 带 r 音；单音节，p 收尾干脆。"
+          "slowIpa": "/ˈʃɑrp/",
+          "fastIpa": "/ʃɑrp/",
+          "carefulSpeakerGuide": "One syllable: SHARP. Rounded 'sh', then the open 'ah' vowel colored by a strong American r, then a p. Do not drop the r ('shop') and do not add a vowel after p.",
+          "fastSpeechFeatures": [
+            "In 'sharp pain' the two p sounds merge into one longer hold: /ʃɑr ˈpeɪn/.",
+            "The vowel is r-colored throughout: /ɑr/ sounds like one blended sound."
+          ],
+          "intonationAndChunking": "In 'a SHARP PAIN in my SIDE' the main fall is on SIDE; contrasting, 'SHARP, not DULL' stresses both adjectives.",
+          "keyDifference": "Keep the American r: SHARP, not 'shop' or 'shap'."
         },
-        "usageNotes": "sharp 与 dull 是看诊时必须会答的一对：sharp = 尖锐集中，dull = 钝而弥漫。记住问句 Is it sharp or dull? 就能应对大半问诊场景。 注意与《触感》主题的 sharp 区分：那里指物品锋利；本条指疼痛像刀刺针扎一样尖锐集中。 另与《应变能力》主题的 sharp（头脑、眼光敏锐）区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "sharp",
+              "explanation": "Comparative 'sharper', superlative 'sharpest'. Before a noun ('a sharp pain') or after 'be' ('The pain is sharp'). Adverb 'sharply' ('rose sharply'); 'sharp' is also an adverb for exact times ('at 9 sharp'). Verb 'sharpen'. Other senses: smart ('a sharp student'), stylish ('looking sharp'), sudden ('a sharp turn')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a barefoot woman on a beach lifts one foot and grabs it, wincing sharply, a broken shell visible in the sand beneath; medium shot, bright late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃɑrp/"
       }
     },
     {
       "id": "18",
       "word": "dull",
       "chinese": "钝痛",
-      "ipa": "dʌl",
+      "ipa": "/dʌɫ/",
       "image": "vocab/describing-pain/18.webp",
       "analysis": {
-        "sense": "A pain that is not sharp or intense but steady, heavy, and hard to pinpoint — like a constant pressure or a deep ache.",
-        "definition": "A muffled, low-level pain that lingers in the background; the opposite of sharp on the scale doctors ask about.",
-        "examples": [
-          "There's a dull pain behind my eyes.",
-          "He described a dull ache in his shoulder that never quite goes away."
-        ],
-        "forms": [
-          "duller",
-          "dullest"
-        ],
-        "wordFamily": [
-          {
-            "word": "dully",
-            "pos": "adverb",
-            "chinese": "迟钝地；隐隐地"
-          }
-        ],
-        "synonyms": [
-          "aching",
-          "heavy",
-          "nagging"
-        ],
-        "antonyms": [
-          "sharp",
-          "piercing",
-          "intense"
-        ],
-        "confusables": [
-          "sharp"
-        ],
-        "history": "源自古英语 dol（愚钝的、迟钝的）；刀钝了切不进去，疼痛『钝』了也扎不透——dull pain 就是那种闷闷的、定位模糊的持续痛，与 sharp 正好相对。",
-        "mnemonic": "dull 是钝刀：扎不透、闷在里面，就是钝痛 dull。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Dull' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与看诊都通用；dull ache 是美国人形容腰背、头痛时最常用的组合之一。"
-        },
+        "translation": "隐隐的；钝痛的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；dull headache / dull ache 在美国健康科普里随处可见。",
+          "explanation": "Yes — 'dull' is the standard American word for a steady, low-level, hard-to-pinpoint pain, most often in 'a dull ache'.",
           "evidence": [
-            "美国人常说 a dull, throbbing headache",
-            "问诊回答 It's more dull than sharp"
+            "American doctors ask whether pain is 'sharp or dull'; patients answer 'more of a dull ache'.",
+            "'Dull ache' and 'dull pain' are the dominant collocations.",
+            "Outside pain, Americans use 'dull' for boring or not shiny, so context matters.",
+            "Shared across English varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "dull",
+            "chinese": "隐隐的；钝痛的",
+            "ipa": "/dʌl/",
+            "originalMeaning": "Of pain: steady, low in intensity, and diffuse rather than sharp or well located; literally, of a blade, not sharp.",
+            "synonyms": [
+              "aching",
+              "muffled",
+              "low-grade",
+              "deep"
+            ],
+            "antonyms": [
+              "sharp",
+              "acute"
+            ],
+            "examples": [
+              "There's a dull pain behind my eyes whenever I skip coffee.",
+              "The dentist said a dull ache for a day or two after the filling is normal."
+            ],
+            "historicalEvolution": "From Old English 'dol' (foolish, stupid), related to German 'toll'. By Middle English it also meant blunt or not sharp, and from that came the sense of pain that is not sharp."
+          },
+          {
+            "term": "dull ache",
+            "chinese": "隐痛；钝痛",
+            "ipa": "/ˈdʌl ˈeɪk/",
+            "originalMeaning": "A steady, low-level pain that lingers in the background and is hard to pinpoint, the opposite of a sharp pain.",
+            "synonyms": [
+              "dull pain",
+              "nagging ache",
+              "low-grade pain"
+            ],
+            "antonyms": [
+              "sharp pain",
+              "stabbing pain"
+            ],
+            "examples": [
+              "I've had a dull ache in my lower back since the long flight.",
+              "The sharp pain is gone, but a dull ache is still there."
+            ],
+            "historicalEvolution": "A natural English collocation of 'dull' and 'ache', recorded from the 18th century and now the standard way to describe this kind of pain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dʌl",
-          "fastIpa": "dʌl",
-          "notes": "单音节；u 读短音 /ʌ/，别读成长音 /u/ 或中文的『达尔』。"
+          "slowIpa": "/ˈdʌl/",
+          "fastIpa": "/dʌɫ/",
+          "carefulSpeakerGuide": "One syllable: DULL, rhyming with 'gull'. Use the short, central 'uh' vowel and a dark l with the back of the tongue raised; do not end with 'o' or drop the l.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /dʌɫ/.",
+            "'Dull ache' links the l into the vowel: /ˈdʌ ˈleɪk/, which can sound like 'duh-lake'."
+          ],
+          "intonationAndChunking": "In 'a DULL ACHE' both words are stressed, with the fall on ACHE; contrasting, 'not SHARP, just DULL' stresses DULL.",
+          "keyDifference": "Keep the short 'uh' vowel and a full dark l: DULL, not 'doll' or 'do'."
         },
-        "usageNotes": "dull 的对手是 sharp：医生问 sharp or dull 时，闷痛、压痛、说不清具体点位的选 dull。它还可形容天气阴沉、刀不锋利，都是同一个『钝』字。 注意与《触感》主题的 dull 区分：那里指刃口钝、不锋利；本条指钝痛——不尖锐但持续沉重的痛感。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "dull",
+              "explanation": "Comparative 'duller', superlative 'dullest'. Before a noun ('a dull ache') or after 'be' ('The pain is dull'). Adverb 'dully'; noun 'dullness'. Other common senses: boring ('a dull meeting'), not bright ('dull colors'), not sharp ('a dull knife'). As a verb: 'dull the pain' means make it less intense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a business suit on a long flight shifts in his seat and presses a hand into his lower back with a tired, uncomfortable look; medium close-up, soft dim airplane cabin light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʌɫ/"
       }
     },
     {
       "id": "19",
       "word": "intense",
       "chinese": "剧烈的疼痛",
-      "ipa": "ɪnˈtɛns",
+      "ipa": "/ɪnˈtɛns/",
       "image": "vocab/describing-pain/19.webp",
       "analysis": {
-        "sense": "Pain that is extremely strong and hard to ignore — near the top of the scale, though it says nothing about how long it lasts.",
-        "definition": "Very powerful, concentrated pain; in medical notes it grades strength, like severe, but focuses on how overwhelming the feeling is.",
-        "examples": [
-          "The intense pain in his abdomen turned out to be appendicitis.",
-          "Labor pain is often described as intense and wave-like."
-        ],
-        "forms": [
-          "more intense",
-          "most intense"
-        ],
-        "wordFamily": [
-          {
-            "word": "intensely",
-            "pos": "adverb",
-            "chinese": "剧烈地；强烈地"
-          },
-          {
-            "word": "intensity",
-            "pos": "noun",
-            "chinese": "强度；剧烈程度"
-          }
-        ],
-        "synonyms": [
-          "severe",
-          "extreme",
-          "overwhelming"
-        ],
-        "antonyms": [
-          "mild",
-          "slight",
-          "faint"
-        ],
-        "confusables": [
-          "severe"
-        ],
-        "history": "源自拉丁语 intensus（拉紧的、绷紧的），来自 intendere（拉紧、伸向）；疼痛像被拉到极限的弦一样绷满，就是 intense——强度被拉满的画面。",
-        "mnemonic": "intense 的根是『拉紧』：疼痛像弦一样被拉满、绷到极限，就是剧烈。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Intense' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；美国新闻和病历里 intense pain 都常见，语气比 severe 稍偏感受描写。"
-        },
+        "translation": "剧烈的；强烈的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国疼痛量表说明里 intense 常与 severe 并列解释高分段。",
+          "explanation": "Yes — 'intense' is natural American English for pain that is extremely strong and hard to ignore, common in both medical and everyday descriptions.",
           "evidence": [
-            "美国患者常说 The pain is really intense",
-            "新闻里的 intense heat / intense pain 并行用法"
+            "Common phrasing: 'intense pain', 'intense cramping', 'the pain was so intense I couldn't stand up'.",
+            "Doctors more often write 'severe' on charts, but patients and journalists freely use 'intense'.",
+            "In casual American speech 'intense' also describes people, workouts, or movies: 'That was intense'.",
+            "Shared across English varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "intense",
+            "chinese": "剧烈的；强烈的",
+            "ipa": "/ɪnˈtɛns/",
+            "originalMeaning": "Of pain or a feeling: extremely strong, concentrated, and hard to ignore; it measures strength, not duration.",
+            "synonyms": [
+              "severe",
+              "excruciating",
+              "fierce",
+              "acute"
+            ],
+            "antonyms": [
+              "mild",
+              "faint"
+            ],
+            "examples": [
+              "The pain from the kidney stone was more intense than anything she'd felt.",
+              "He felt an intense burning in his throat after swallowing the pill dry."
+            ],
+            "historicalEvolution": "From Latin 'intensus' (stretched tight, strained), past participle of 'intendere' (to stretch toward), via French. In English from the early 1400s; the sense of extreme degree became general by the 1600s."
+          },
+          {
+            "term": "intense pain",
+            "chinese": "剧痛",
+            "ipa": "/ɪnˈtɛns ˈpeɪn/",
+            "originalMeaning": "Extremely strong pain that dominates attention, near the top of the pain scale.",
+            "synonyms": [
+              "severe pain",
+              "excruciating pain",
+              "agony"
+            ],
+            "antonyms": [
+              "mild discomfort",
+              "slight pain"
+            ],
+            "examples": [
+              "Intense pain that comes on suddenly is a reason to go to the ER.",
+              "Childbirth can bring intense pain even with an epidural."
+            ],
+            "historicalEvolution": "A standard English combination of 'intense' and 'pain', common in medical and general writing since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈtɛns",
-          "fastIpa": "ɪnˈtɛns",
-          "notes": "重音在第二音节；in- 弱读 /ɪn/，tense 读 /tɛns/ 别读成『坦斯』。"
+          "slowIpa": "/ɪn.ˈtɛns/",
+          "fastIpa": "/ɪnˈtɛns/",
+          "carefulSpeakerGuide": "Two syllables: in-TENSE. Stress the second. The first is a short, light 'in'; the second has the 'e' of 'ten', a clear n, and ends with s (like 'tense').",
+          "fastSpeechFeatures": [
+            "A small t sound often appears between n and s: /ɪnˈtɛnts/.",
+            "The t of '-tense' is aspirated because it starts the stressed syllable."
+          ],
+          "intonationAndChunking": "In 'inTENSE PAIN' the main fall goes on PAIN; in 'it was SO inTENSE' the fall lands on TENSE.",
+          "keyDifference": "Stress the second syllable: in-TENSE, not IN-tense."
         },
-        "usageNotes": "intense 与 severe 都表『重』：severe 是分级术语（mild/moderate/severe），intense 更偏主观感受的『剧烈难忍』，口语里两者常可互换。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "intense",
+              "explanation": "Comparative 'more intense', superlative 'most intense'. Before a noun ('intense pain') or after 'be' ('The pain was intense'). Adverb 'intensely'; nouns 'intensity' and 'intensification'; verb 'intensify'. Do not confuse with 'intensive', which means thorough or concentrated effort ('intensive care', 'an intensive course')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a hospital gown sits hunched forward on an ER bed, eyes squeezed shut and both hands gripping the bed rail, a nurse reaching to comfort her; medium shot, cool clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈtɛns/"
       }
     },
     {
       "id": "20",
       "word": "nagging",
       "chinese": "持续的疼痛",
-      "ipa": "ˈnæɡɪŋ",
+      "ipa": "/ˈnæɡɪŋ/",
       "image": "vocab/describing-pain/20.webp",
       "analysis": {
-        "sense": "A pain that is not very strong but never quite leaves — it keeps bothering you all day, like a voice that will not stop complaining.",
-        "definition": "Persistent, annoying low-level pain that lingers and wears you down over time rather than striking hard and fast.",
-        "examples": [
-          "I've had a nagging pain in my shoulder for weeks.",
-          "A nagging toothache finally sent her to the dentist."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "nag",
-            "pos": "verb",
-            "chinese": "唠叨；不断烦扰"
-          },
-          {
-            "word": "nagging ache",
-            "pos": "noun phrase",
-            "chinese": "挥之不去的隐痛"
-          }
-        ],
-        "synonyms": [
-          "persistent",
-          "gnawing",
-          "lingering"
-        ],
-        "antonyms": [
-          "sudden",
-          "sharp",
-          "brief"
-        ],
-        "confusables": [
-          "gnawing"
-        ],
-        "history": "nag 源自斯堪的纳维亚语 nagga（啃咬、烦扰），本义就是『不停地小口啃、不停地唠叨』；疼痛不重却整天缠着你，像耳边停不下来的唠叨声，就是 nagging。",
-        "mnemonic": "nag 是唠叨：疼痛像唠叨一样整天缠着你、赶不走，就是 nagging。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Nagging' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；nagging pain / nagging cough / nagging injury 是美国体育新闻和日常抱怨里的固定组合。"
-        },
+        "translation": "持续不断的；挥之不去的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国体育报道里 nagging injury（老伤缠人）是每周都见的说法。",
+          "explanation": "Yes — 'nagging' is natural American English for a mild pain or injury that keeps bothering you, and is a staple of US sports reporting ('a nagging hamstring injury').",
           "evidence": [
-            "体育新闻里的 a nagging hamstring injury",
-            "美国人常说 a nagging pain that won't go away"
+            "American sports coverage constantly reports players 'dealing with a nagging injury'.",
+            "Everyday use: 'a nagging cough', 'a nagging pain in my shoulder'.",
+            "Also common for persistent thoughts: 'a nagging doubt', 'a nagging feeling'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "nagging",
+            "chinese": "持续不断的；挥之不去的",
+            "ipa": "/ˈnæɡɪŋ/",
+            "originalMeaning": "Of pain, an injury, or a worry: not severe but persistent, continuing to bother you over time; literally, from 'nag', to keep complaining at someone.",
+            "synonyms": [
+              "persistent",
+              "lingering",
+              "niggling",
+              "gnawing"
+            ],
+            "antonyms": [
+              "fleeting",
+              "passing"
+            ],
+            "examples": [
+              "I've had a nagging pain in my wrist since I started the new job.",
+              "He finally saw a doctor about his nagging cough."
+            ],
+            "historicalEvolution": "From the verb 'nag' (to scold or pester constantly), recorded from the early 1800s and probably of Scandinavian origin, related to Norwegian 'nagga' (to gnaw). The figurative sense for persistent pain followed in the 19th century."
+          },
+          {
+            "term": "nagging injury",
+            "chinese": "久治不愈的伤",
+            "ipa": "/ˈnæɡɪŋ ˈɪndʒəri/",
+            "originalMeaning": "A minor but persistent injury that keeps limiting performance, especially an athlete's, without fully healing.",
+            "synonyms": [
+              "lingering injury",
+              "chronic injury"
+            ],
+            "antonyms": [
+              "clean bill of health"
+            ],
+            "examples": [
+              "The quarterback has been playing through a nagging ankle injury all season.",
+              "A nagging knee injury forced her to skip the spring marathon."
+            ],
+            "historicalEvolution": "A 20th-century sports-reporting collocation, especially frequent in American coverage of football, baseball, and basketball."
+          },
+          {
+            "term": "nagging doubt",
+            "chinese": "挥之不去的疑虑",
+            "ipa": "/ˈnæɡɪŋ ˈdaʊt/",
+            "originalMeaning": "A small but persistent feeling of uncertainty or suspicion that you cannot get rid of.",
+            "synonyms": [
+              "lingering doubt",
+              "gnawing doubt",
+              "misgiving"
+            ],
+            "antonyms": [
+              "certainty",
+              "confidence"
+            ],
+            "examples": [
+              "I signed the lease, but I had a nagging doubt about the landlord.",
+              "Despite the good reviews, she had a nagging doubt about the surgery."
+            ],
+            "historicalEvolution": "A figurative extension of 'nagging' to thoughts and feelings, common in English since the late 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnæ ɡɪŋ",
-          "fastIpa": "ˈnæɡɪŋ",
-          "notes": "重音在第一音节；gg 只发一个 /ɡ/ 音，别读出停顿。"
+          "slowIpa": "/ˈnæ.ɡɪŋ/",
+          "fastIpa": "/ˈnæɡɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: NAG-ing. Stress the first. Use the wide American 'a' of 'cat' (many Americans tense it slightly before g), a hard g, then a short 'ing'.",
+          "fastSpeechFeatures": [
+            "The vowel before g is often raised and lengthened in American speech: /ˈneəɡɪŋ/.",
+            "The g is a single hard stop; the 'ng' at the end has no added g."
+          ],
+          "intonationAndChunking": "In 'a NAGging INjury' the first stress is on NAG and the main fall on IN; in 'a NAGging DOUBT' the fall lands on DOUBT.",
+          "keyDifference": "Use the open 'a' of 'cat', not 'neg' or 'nog'."
         },
-        "usageNotes": "nagging 与 gnawing 是近义对：都表持续缠人的痛，gnawing 画面是『被啃』、更偏胃部和深部，nagging 画面是『被唠叨』、更偏日常抱怨语气。"
+        "grammar": {
+          "structure": "Participial adjective (from the verb 'nag')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "nagging",
+              "explanation": "Almost always before a noun: 'a nagging pain/injury/cough/doubt/feeling'. Verb forms: nag, nagged, nagging (double the g); the verb means to pester ('Stop nagging me') or, of pain or worry, to trouble ('The question nagged at him'). Related: 'a nag' (a person who nags)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a basketball player sits on the bench during a game with an ice wrap on his knee, rubbing it with a frustrated expression while teammates play behind him; medium shot, bright arena lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnæɡɪŋ/"
       }
     },
     {
       "id": "21",
       "word": "tender",
       "chinese": "触痛",
-      "ipa": "ˈtɛndɚ",
+      "ipa": "/ˈtɛndɚ/",
       "image": "vocab/describing-pain/21.webp",
       "analysis": {
-        "sense": "Sore and sensitive to touch — an area is tender when pressing on it hurts, even if it feels fine at rest.",
-        "definition": "Pain or sensitivity felt when an area is touched or pressed; doctors test for it during exams ('Is it tender here?').",
-        "examples": [
-          "My ankle is still tender to the touch after the sprain.",
-          "The doctor pressed around the scar and asked if it was tender."
-        ],
-        "forms": [
-          "more tender",
-          "most tender"
-        ],
-        "wordFamily": [
-          {
-            "word": "tenderness",
-            "pos": "noun",
-            "chinese": "压痛；触痛"
-          },
-          {
-            "word": "tenderly",
-            "pos": "adverb",
-            "chinese": "温柔地"
-          }
-        ],
-        "synonyms": [
-          "sore",
-          "sensitive",
-          "delicate"
-        ],
-        "antonyms": [
-          "numb",
-          "tough"
-        ],
-        "confusables": [
-          "sore"
-        ],
-        "history": "源自拉丁语 tener（柔软的、娇嫩的），经古法语 tendre 进入英语；娇嫩的地方一碰就痛，tender 的疼痛义正是从『柔软娇嫩』长出来的，与『温柔』义同根。",
-        "mnemonic": "tender 的根是『娇嫩』：娇嫩到一碰就痛，就是触痛 tender。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Tender' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "体检用语色彩明显：美国医生按压检查时问 Is this tender? 是固定句；但日常说 My knee is tender 也完全自然。"
-        },
+        "translation": "一碰就痛的；有触痛的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法词尾儿化 /dɚ/，名词形式 tenderness 是病历里的标准词（tenderness on palpation）。",
+          "explanation": "Yes — American doctors and patients use 'tender' for a spot that hurts when touched or pressed, especially in 'tender to the touch'.",
           "evidence": [
-            "体检固定问句 Is it tender when I press here?",
-            "病历术语 abdominal tenderness"
+            "Doctors ask 'Is this tender?' while pressing on the abdomen during an exam.",
+            "'Tender to the touch' is the fixed phrase on American medical sites and in everyday talk.",
+            "Also common for bruises, gums, and breasts: 'My gums are tender'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "tender",
+            "chinese": "一碰就痛的；有触痛的",
+            "ipa": "/ˈtɛndɚ/",
+            "originalMeaning": "Of a body part: sore and painful when touched or pressed, even if it feels fine at rest; its other senses are gentle and loving, or easy to chew.",
+            "synonyms": [
+              "sore",
+              "sensitive",
+              "achy",
+              "painful"
+            ],
+            "antonyms": [
+              "numb",
+              "insensitive"
+            ],
+            "examples": [
+              "The bruise on my shin is still tender a week later.",
+              "Her stomach was tender on the right side, so the doctor ordered an ultrasound."
+            ],
+            "historicalEvolution": "From Old French 'tendre' (soft, delicate), from Latin 'tener' (soft, young). It entered English around 1300 meaning soft or delicate; the sense of physically sensitive to pain developed in Middle English."
+          },
+          {
+            "term": "tender to the touch",
+            "chinese": "一碰就疼",
+            "ipa": "/ˈtɛndɚ tə ðə ˈtʌtʃ/",
+            "originalMeaning": "Painful when touched or pressed; the standard phrase for describing sore spots, swelling, or inflammation.",
+            "synonyms": [
+              "sore to the touch",
+              "sensitive"
+            ],
+            "antonyms": [
+              "painless",
+              "numb"
+            ],
+            "examples": [
+              "If the area around the cut is red and tender to the touch, it might be infected.",
+              "My knee is tender to the touch but I can still walk on it."
+            ],
+            "historicalEvolution": "A fixed descriptive phrase combining 'tender' with 'to the touch', used in English medical description since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɛn dɚ",
-          "fastIpa": "ˈtɛndɚ",
-          "notes": "重音在第一音节；词尾 -der 美式读 /dɚ/ 儿化弱读，别读成『腾德尔』。"
+          "slowIpa": "/ˈtɛn.dɚ/",
+          "fastIpa": "/ˈtɛndɚ/",
+          "carefulSpeakerGuide": "Two syllables: TEN-der. Stress the first. Use the 'e' of 'ten', a clear n and d, then the American r-colored schwa 'er', not 'dah'.",
+          "fastSpeechFeatures": [
+            "The ending is a single r-colored schwa /ɚ/, not 'der' with a full vowel.",
+            "In relaxed speech the d after n can weaken: /ˈtɛnɚ/, but careful speech keeps it."
+          ],
+          "intonationAndChunking": "In 'TENder to the TOUCH' the main fall goes on TOUCH, with 'to the' reduced to /tə ðə/.",
+          "keyDifference": "End with American 'er' /ɚ/: TEN-der, not 'ten-dah'."
         },
-        "usageNotes": "⚠️ tender 在本主题是形容词『一碰就痛』，名词形式是 tenderness（压痛）——病历里最常见。别和 tender（温柔的；嫩的牛排，食物义见《食物口感》主题）混淆：同一词根『娇嫩』，靠语境区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "tender",
+              "explanation": "Comparative 'more tender' or 'tenderer', superlative 'most tender' or 'tenderest'. Usually after 'be' for pain ('It's tender here'), also before a noun ('a tender spot'). Noun 'tenderness' ('abdominal tenderness'). Other senses: gentle ('a tender moment'), easy to chew ('tender steak'). 'Tender' is also a noun and verb in business ('legal tender', 'tender an offer')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright clinic, a doctor gently presses two fingers on a patient's lower abdomen while the patient, lying on an exam table, flinches and grimaces; medium shot, soft clinical daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɛndɚ/"
       }
     },
     {
       "id": "22",
       "word": "piercing",
       "chinese": "刺骨的疼痛",
-      "ipa": "ˈpɪrsɪŋ",
+      "ipa": "/ˈpɪrsɪŋ/",
       "image": "vocab/describing-pain/22.webp",
       "analysis": {
-        "sense": "An extremely sharp pain that feels as if something is cutting straight through you — among the strongest words for stabbing pain.",
-        "definition": "A very sharp, penetrating pain that seems to pass through the body; often used for ear, head, or nerve pain at high intensity.",
-        "examples": [
-          "A piercing pain shot through her ear.",
-          "He woke up with a piercing headache behind one eye."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pierce",
-            "pos": "verb",
-            "chinese": "刺穿；刺透"
-          },
-          {
-            "word": "piercing",
-            "pos": "noun",
-            "chinese": "穿孔饰品（如耳洞）"
-          }
-        ],
-        "synonyms": [
-          "stabbing",
-          "sharp",
-          "shooting"
-        ],
-        "antonyms": [
-          "dull",
-          "mild",
-          "soothing"
-        ],
-        "confusables": [
-          "prickling"
-        ],
-        "history": "源自古法语 percier（刺穿、穿透），词根画面就是利器穿过物体；疼痛像被利器直接穿透身体，英语就用 piercing 来命名这种顶级的锐痛。",
-        "mnemonic": "pierce 是刺穿：疼痛像利器穿透身体，就是 piercing。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing pain showing the English word 'Piercing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都用，强度词；piercing pain / piercing cry（尖利的叫声）都是它的常见搭配。"
-        },
+        "translation": "刺骨的；钻心的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法带 r 音 /ˈpɪrsɪŋ/，海报的英式 /ɪə/ 标法已按美式重标。",
+          "explanation": "Yes — 'piercing' is natural American English for an extremely sharp pain that seems to pass right through you, though it sounds more vivid and descriptive than everyday 'sharp' or 'stabbing'.",
           "evidence": [
-            "美国人常说 a piercing pain in my ear",
-            "piercing headache 是丛集性头痛报道的常用词"
+            "Used in American writing and patient descriptions for ear, eye, or head pain: 'a piercing pain behind my eye'.",
+            "Equally common for sounds and looks: 'a piercing scream', 'piercing blue eyes'.",
+            "In casual speech 'stabbing' or 'really sharp' is more frequent.",
+            "Note: as a noun, 'piercing' usually means a body piercing (an earring hole)."
           ]
         },
+        "terms": [
+          {
+            "term": "piercing",
+            "chinese": "刺骨的；钻心的",
+            "ipa": "/ˈpɪrsɪŋ/",
+            "originalMeaning": "Of pain: extremely sharp and penetrating, as if something were cutting straight through you; literally, making a hole through something. Also used for very loud, high sounds.",
+            "synonyms": [
+              "stabbing",
+              "sharp",
+              "knifelike",
+              "searing"
+            ],
+            "antonyms": [
+              "dull",
+              "mild"
+            ],
+            "examples": [
+              "She woke up with a piercing pain in her ear and a fever.",
+              "The cold wind was piercing, so we cut the walk short."
+            ],
+            "historicalEvolution": "From Old French 'percier' (to pierce), probably from Vulgar Latin 'pertusiare', based on Latin 'pertundere' (to bore through). It entered English around 1300; figurative uses for pain, sound, cold, and eyes date from Middle English."
+          },
+          {
+            "term": "piercing pain",
+            "chinese": "钻心的剧痛",
+            "ipa": "/ˈpɪrsɪŋ ˈpeɪn/",
+            "originalMeaning": "An intense, sharp pain that feels as though it penetrates deep into the body, stronger in tone than 'sharp pain'.",
+            "synonyms": [
+              "stabbing pain",
+              "shooting pain",
+              "searing pain"
+            ],
+            "antonyms": [
+              "dull ache"
+            ],
+            "examples": [
+              "A piercing pain behind one eye can be a sign of a cluster headache.",
+              "He felt a piercing pain in his heel every morning when he got out of bed."
+            ],
+            "historicalEvolution": "A descriptive collocation of 'piercing' and 'pain' found in English since at least the 17th century."
+          },
+          {
+            "term": "piercing scream",
+            "chinese": "刺耳的尖叫",
+            "ipa": "/ˈpɪrsɪŋ ˈskrim/",
+            "originalMeaning": "A very loud, high scream that seems to cut through all other sound; the same sharp, penetrating sense applied to sound.",
+            "synonyms": [
+              "shrill scream",
+              "ear-splitting shriek"
+            ],
+            "antonyms": [
+              "whisper",
+              "murmur"
+            ],
+            "examples": [
+              "A piercing scream from the next campsite woke everyone up.",
+              "The toddler let out a piercing scream when his balloon popped."
+            ],
+            "historicalEvolution": "The sense of 'piercing' for sharp, penetrating sounds has existed since Middle English; this pairing is a stock phrase in modern fiction and news."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɪr sɪŋ",
-          "fastIpa": "ˈpɪrsɪŋ",
-          "notes": "美式读 /ˈpɪrsɪŋ/：pir 带 r 音一个滑音，别学英式读成 /pɪə/。"
+          "slowIpa": "/ˈpɪr.sɪŋ/",
+          "fastIpa": "/ˈpɪrsɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: PEER-sing. Stress the first. 'Pier' has a short 'i' colored by a strong American r (like 'pier' or 'peer'), then 'sing' with an s, never 'sh'.",
+          "fastSpeechFeatures": [
+            "The r flows straight into s with no vowel between: /ˈpɪrsɪŋ/.",
+            "The p is strongly aspirated because it begins a stressed syllable."
+          ],
+          "intonationAndChunking": "In 'a PIERCing PAIN in my EAR' the main fall is on EAR; in 'a PIERCing SCREAM' it falls on SCREAM.",
+          "keyDifference": "Pronounce the r and use s: PEER-sing, not 'pee-sing' or 'per-shing'."
         },
-        "usageNotes": "piercing 是锐痛家族里最强的一档：比 sharp 更强调『穿透感』。注意它还有名词义『穿孔』（耳洞等饰品），在美妆语境读到时别误会成疼痛。"
+        "grammar": {
+          "structure": "Participial adjective (from the verb 'pierce')",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "piercing",
+              "explanation": "Usually before a noun: 'a piercing pain', 'a piercing scream', 'piercing eyes'. Can follow 'be' ('The cold was piercing'). Verb forms: pierce, pierced, piercing. As a countable noun, 'piercing' means a hole for jewelry ('She has three piercings'). Adverb 'piercingly' ('piercingly cold')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man at his desk at night clutches the side of his head over one ear, eyes squeezed shut and mouth open in a grimace of sharp pain, a desk lamp lighting his face; close-up, warm lamp light against a dark room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɪrsɪŋ/"
       }
     }
   ]

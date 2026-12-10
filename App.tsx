@@ -38,10 +38,12 @@ import {
   catalogFavoriteDraftFromCatalogData, catalogFavoriteKey, createCatalogFavoriteItem, indexCatalogFavorites,
   realLifeFavoriteDraft, redNoteCatalogFavoriteDraft, type CatalogFavoriteDraft,
 } from './services/catalogFavorites';
-import { createVocabFavoriteItem, createVocabExampleFavoriteItem, indexVocabExampleFavorites, indexVocabFavorites } from './services/vocabFavorites';
+import {
+  createVocabFavoriteItem, indexVocabFavorites, vocabFavoriteDraft, vocabFavoriteDraftFromRecord, type VocabFavoriteDraft,
+} from './services/vocabFavorites';
 import type { RedNoteSentence } from './services/rednoteCatalog';
 import type { RealLifeSentence } from './services/realLifeCatalog';
-import type { VocabTheme, VocabWord } from './services/vocabCatalog';
+import type { VocabWord } from './services/vocabCatalog';
 import { useBatchImport } from './hooks/useBatchImport';
 import { useSenseLookup } from './hooks/useSenseLookup';
 
@@ -191,9 +193,14 @@ function SignedInApp({ user }: { user: AuthUser }) {
   // line's catalog progress record is never the item either way. RedNote favorites saved before the general
   // mechanism keep their shipped shape and are indexed with the rest.
   const catalogFavorites = useMemo(() => indexCatalogFavorites(allSentenceItems), [allSentenceItems]);
+  // The lesson's bookmark reads one set: the sentence favorites' keys and the themed words' notebook favorites'
+  // (catalogFavoriteKey('vocab', <word id>)).
   const catalogFavoriteIds = useMemo(
-    () => new Set(catalogFavorites.keys()),
-    [catalogFavorites],
+    () => new Set([
+      ...catalogFavorites.keys(),
+      ...[...indexVocabFavorites(libraryWords).keys()].map(id => catalogFavoriteKey('vocab', id)),
+    ]),
+    [catalogFavorites, libraryWords],
   );
   const handleToggleCatalogFavorite = useCallback((draft: CatalogFavoriteDraft) => {
     const existing = indexCatalogFavorites(latestItemsRef.current)
@@ -208,26 +215,28 @@ function SignedInApp({ user }: { user: AuthUser }) {
   const handleToggleRedNoteFavoriteSentence = useCallback((sentence: RedNoteSentence) => {
     handleToggleCatalogFavorite(redNoteCatalogFavoriteDraft(sentence));
   }, [handleToggleCatalogFavorite]);
-  const handleToggleCatalogFavoriteData = useCallback((data: SentenceData) => {
-    const draft = catalogFavoriteDraftFromCatalogData(data);
-    if (draft) handleToggleCatalogFavorite(draft);
-  }, [handleToggleCatalogFavorite]);
   // Vocab favorites: the learner's own notebook cards favorited from themed-vocabulary words
   // (services/vocabFavorites.ts), toggled the same way — the delete's undo covers taking one away, and the
   // word's theme progress record is never the card either way.
-  const handleToggleVocabFavorite = useCallback((theme: VocabTheme, word: VocabWord) => {
-    const existing = indexVocabFavorites(latestItemsRef.current).get(word.id);
+  const handleToggleVocabFavoriteDraft = useCallback((draft: VocabFavoriteDraft) => {
+    const existing = indexVocabFavorites(latestItemsRef.current).get(draft.catalogWordId);
     if (existing) void handleDelete(existing.data.id);
-    else handleSave(createVocabFavoriteItem(theme, word));
+    else handleSave(createVocabFavoriteItem(draft));
   }, [latestItemsRef, handleDelete, handleSave]);
-  // Vocab example favorites: the word's first example as the learner's own sentence in the Sentences tab
-  // (services/vocabFavorites.ts), toggled the same way — the delete's undo covers taking one away, and
-  // neither the word favorite nor the word's theme progress record is the item either way.
-  const handleToggleVocabExampleFavorite = useCallback((theme: VocabTheme, word: VocabWord) => {
-    const existing = indexVocabExampleFavorites(latestItemsRef.current).get(word.id);
-    if (existing) void handleDelete(existing.data.id);
-    else handleSave(createVocabExampleFavoriteItem(theme, word));
-  }, [latestItemsRef, handleDelete, handleSave]);
+  const handleToggleVocabFavorite = useCallback((word: VocabWord) => {
+    handleToggleVocabFavoriteDraft(vocabFavoriteDraft(word));
+  }, [handleToggleVocabFavoriteDraft]);
+  // A lesson's bookmark hands over its record's data: a themed word's record toggles the word's notebook
+  // favorite, any other catalog line's its sentence favorite.
+  const handleToggleCatalogFavoriteData = useCallback((data: SentenceData) => {
+    if (data.catalogKind === 'vocab') {
+      const vocabDraft = vocabFavoriteDraftFromRecord(data);
+      if (vocabDraft) handleToggleVocabFavoriteDraft(vocabDraft);
+      return;
+    }
+    const draft = catalogFavoriteDraftFromCatalogData(data);
+    if (draft) handleToggleCatalogFavorite(draft);
+  }, [handleToggleCatalogFavorite, handleToggleVocabFavoriteDraft]);
   const { batchImportProgress, batchImportRunning, handleBatchImport, stopBatchImport } = useBatchImport(library, jobs, actions, speech);
   // A job result's Retry: a batch import's failed words imported again, or the speech sweep started again.
   const retryJob = useCallback((notice: JobNotice) => {
@@ -527,7 +536,6 @@ function SignedInApp({ user }: { user: AuthUser }) {
             onRepairItem={patchLiveItem}
             vocabFavoriteItems={libraryWords}
             onToggleVocabFavorite={handleToggleVocabFavorite}
-            onToggleVocabExampleFavorite={handleToggleVocabExampleFavorite}
           />
         </TabScreen>
       </main>

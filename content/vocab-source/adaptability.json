@@ -13,1197 +13,1809 @@
       "id": "01",
       "word": "intuitive",
       "chinese": "凭直觉的",
-      "ipa": "ɪnˈtuɪtɪv",
+      "ipa": "/ɪnˈtuəɾɪv/",
       "image": "vocab/adaptability/01.webp",
       "analysis": {
-        "sense": "Based on a gut feeling rather than on reasoning or proof.",
-        "definition": "Knowing or sensing something right away, without working it out step by step; also describing a design that feels easy to use without instructions.",
-        "examples": [
-          "She had an intuitive sense that the plan would fail.",
-          "The app is intuitive — I figured it out in a minute."
-        ],
-        "forms": [
-          "more intuitive",
-          "most intuitive"
-        ],
-        "wordFamily": [
-          {
-            "word": "intuition",
-            "pos": "noun",
-            "chinese": "直觉"
-          },
-          {
-            "word": "intuitively",
-            "pos": "adverb",
-            "chinese": "凭直觉地"
-          }
-        ],
-        "synonyms": [
-          "instinctive"
-        ],
-        "antonyms": [
-          "deliberate",
-          "calculated"
-        ],
-        "confusables": [],
-        "history": "源自拉丁语 intueri（凝视、注视），经中世纪拉丁语 intuitivus 进入英语；本义是『一眼看透』，后来指不靠推理、凭直觉把握。",
-        "mnemonic": "intuitive 里藏着 tuition 的影子：不用上课教、自己就懂，就是凭直觉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'intuitive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与职场都常用；夸产品好上手时 an intuitive interface 是固定说法。"
-        },
+        "translation": "凭直觉的；直观易懂的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国科技圈说 intuitive design / intuitive interface 非常高频。",
+          "explanation": "Yes — Americans use 'intuitive' both for a person who senses things without reasoning them out and, very often, for a product or design that is easy to use without instructions.",
           "evidence": [
-            "美国产品评测常说 intuitive interface",
-            "日常口语 a mother's intuitive sense"
+            "Tech reviews and app-store descriptions constantly praise an 'intuitive interface' or say an app is 'super intuitive'.",
+            "For people it is a compliment in workplace and personal contexts: 'She's very intuitive about what clients need.'",
+            "The derived 'counterintuitive' is frequent in American news, business writing, and podcasts.",
+            "Same meaning and register in British English; nothing regionally marked."
           ]
         },
+        "terms": [
+          {
+            "term": "intuitive",
+            "chinese": "凭直觉的；直观的",
+            "ipa": "/ɪnˈtuɪtɪv/",
+            "originalMeaning": "Knowing or understanding something immediately from instinct or feeling rather than conscious reasoning; of a design, easy to understand and use without explanation. Neutral to positive.",
+            "synonyms": [
+              "instinctive",
+              "perceptive",
+              "insightful",
+              "user-friendly"
+            ],
+            "antonyms": [
+              "analytical",
+              "counterintuitive",
+              "confusing"
+            ],
+            "examples": [
+              "Good nurses are intuitive; they can tell a patient is getting worse before the monitors show it.",
+              "The new banking app is so intuitive that my dad figured it out without calling me."
+            ],
+            "historicalEvolution": "From Medieval Latin 'intuitivus', from Latin 'intueri' (to look at, contemplate). It entered English in the 1500s for knowledge gained by direct insight; the sense 'easy to use without instructions' grew with personal computing in the 1980s."
+          },
+          {
+            "term": "counterintuitive",
+            "chinese": "违反直觉的",
+            "ipa": "/ˌkaʊntɚɪnˈtuɪtɪv/",
+            "originalMeaning": "Contrary to what common sense or first instinct would suggest, even though it turns out to be true or effective. Common in explanations, business, and science writing.",
+            "synonyms": [
+              "paradoxical",
+              "surprising",
+              "unexpected"
+            ],
+            "antonyms": [
+              "intuitive",
+              "obvious",
+              "commonsense"
+            ],
+            "examples": [
+              "It sounds counterintuitive, but taking a short break can help you finish the project faster.",
+              "Steering into a skid feels counterintuitive the first time you do it on ice."
+            ],
+            "historicalEvolution": "Formed in English from 'counter-' (against) plus 'intuitive'; it is recorded from the mid-20th century and became widespread in popular science and business writing from the 1980s on."
+          },
+          {
+            "term": "an intuitive grasp of",
+            "chinese": "对……的直觉性把握",
+            "ipa": "/ən ɪnˈtuɪtɪv ˈɡræsp əv/",
+            "originalMeaning": "A natural, instinctive understanding of a subject or skill that does not depend on formal training or step-by-step analysis.",
+            "synonyms": [
+              "a feel for",
+              "a natural sense of",
+              "a knack for"
+            ],
+            "antonyms": [
+              "a poor understanding of",
+              "no feel for"
+            ],
+            "examples": [
+              "She has an intuitive grasp of what makes a joke land with a crowd.",
+              "Kids who grow up bilingual often have an intuitive grasp of grammar they could never explain."
+            ],
+            "historicalEvolution": "A modern collocation combining 'intuitive' with 'grasp' in its figurative sense of mental understanding, which dates from the 1600s; the combined phrase is common in 20th-century writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈtu ɪ tɪv",
-          "fastIpa": "ɪnˈtuɪtɪv",
-          "notes": "四音节，重音在第二音节 tu；tu 读 /tu/，后面紧跟弱化的 /ɪ/，别读成『因图一提五』逐字音。"
+          "slowIpa": "/ɪn.ˈtu.ɪ.tɪv/",
+          "fastIpa": "/ɪnˈtuəɾɪv/",
+          "carefulSpeakerGuide": "Four syllables: in-TOO-ih-tiv, stress on the second. The first and last syllables use the short lax 'ih' vowel, not 'ee'. End with a clear voiced v, not f or w.",
+          "fastSpeechFeatures": [
+            "The t of '-tive' flaps between vowels: /ɪnˈtuəɾɪv/, sounding close to 'in-TOO-uh-div'.",
+            "The unstressed third syllable reduces toward schwa."
+          ],
+          "intonationAndChunking": "In 'a really in-TU-i-tive DE-sign' the main stress falls on the noun, with secondary prominence on TOO. Alone it falls: in-TU-i-tive↘.",
+          "keyDifference": "Keep the stress on TOO and the final v voiced; Chinese speakers often stress the first syllable or end with 'tif'."
         },
-        "usageNotes": "海报标音把第二、三音节写成长音加 i 的近似形，本卡按美式重标 ɪnˈtuɪtɪv。intuitive 既可形容人凭直觉，也可形容界面『不用学就会用』，靠主语区分。"
+        "grammar": {
+          "structure": "Adjective (gradable), used before nouns and after linking verbs",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "intuitive",
+              "explanation": "Takes 'very', 'more intuitive', 'most intuitive'. Works attributively ('an intuitive design') and predicatively ('The app is intuitive'). Common pattern: 'intuitive to use'. Word family: intuition (noun), intuitively (adverb), intuit (verb, formal). Avoid 'intuitional', which is rare."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elderly man in a sunlit kitchen confidently taps through a tablet for the first time, smiling, while his adult daughter watches from beside him with her hands off the device; medium close shot, soft morning window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text on the screen.",
+        "naturalSpeechIpa": "/ɪnˈtuəɾɪv/"
       }
     },
     {
       "id": "02",
       "word": "adaptable",
       "chinese": "有适应能力的",
-      "ipa": "əˈdæptəbəl",
+      "ipa": "/əˈdæptəbl̩/",
       "image": "vocab/adaptability/02.webp",
       "analysis": {
-        "sense": "Able to change and do well in new situations.",
-        "definition": "Good at adjusting to new conditions, roles, or demands without much trouble; a quality employers praise in people who handle change well.",
-        "examples": [
-          "She's adaptable — she settled into the new team within a week.",
-          "An adaptable worker can switch projects without complaining."
-        ],
-        "forms": [
-          "more adaptable",
-          "most adaptable"
-        ],
-        "wordFamily": [
-          {
-            "word": "adapt",
-            "pos": "verb",
-            "chinese": "适应；改编"
-          },
-          {
-            "word": "adaptability",
-            "pos": "noun",
-            "chinese": "适应能力"
-          },
-          {
-            "word": "adaptation",
-            "pos": "noun",
-            "chinese": "适应；改编作品"
-          }
-        ],
-        "synonyms": [
-          "versatile"
-        ],
-        "antonyms": [
-          "rigid",
-          "inflexible"
-        ],
-        "confusables": [
-          "adoptable"
-        ],
-        "history": "由 adapt（源自拉丁语 adaptare，使适合）加 -able 构成，17 世纪前后进入英语；字面就是『能被调整到合适的』。",
-        "mnemonic": "adapt + able：能 adapt（适应）的人，就是 adaptable。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'adaptable' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场评价高频词，简历和绩效评语里夸人适应力强常用它。"
-        },
+        "translation": "适应能力强的；可改编的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国招聘启事里 adaptable 几乎是软技能清单的标配词。",
+          "explanation": "Yes — 'adaptable' is the standard American word for a person, animal, or plan that adjusts well to new conditions; it is a staple of résumés, job ads, and performance reviews.",
           "evidence": [
-            "美国简历高频词 adaptable team player",
-            "绩效评语 adaptable to changing priorities"
+            "American job postings routinely list 'adaptable' or 'adaptable to change' among desired soft skills.",
+            "Nature writing uses it for species: 'Coyotes are highly adaptable.'",
+            "In casual speech Americans may say 'goes with the flow' or 'rolls with the punches' for the same idea.",
+            "Identical in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "adaptable",
+            "chinese": "适应能力强的",
+            "ipa": "/əˈdæptəbəl/",
+            "originalMeaning": "Able to adjust readily to new conditions, roles, or surroundings; of a thing, able to be modified for a new use. Positive, slightly formal, common in professional evaluations.",
+            "synonyms": [
+              "flexible",
+              "versatile",
+              "adjustable",
+              "easygoing"
+            ],
+            "antonyms": [
+              "rigid",
+              "inflexible",
+              "set in one's ways"
+            ],
+            "examples": [
+              "We need someone adaptable, because the job changes every time a new client signs on.",
+              "Raccoons are so adaptable that they thrive in downtown Chicago."
+            ],
+            "historicalEvolution": "From 'adapt' (from Latin 'adaptare', to fit to) plus '-able'. 'Adaptable' is recorded from the late 1700s; its use as a personality and workplace trait spread in the 20th century."
+          },
+          {
+            "term": "adaptable to",
+            "chinese": "能适应……的",
+            "ipa": "/əˈdæptəbəl tu/",
+            "originalMeaning": "Able to adjust to a particular situation or to be modified for a particular purpose; 'to' introduces the new condition or use.",
+            "synonyms": [
+              "able to adjust to",
+              "suited to",
+              "flexible about"
+            ],
+            "antonyms": [
+              "resistant to",
+              "unsuited to"
+            ],
+            "examples": [
+              "Our training program is adaptable to companies of any size.",
+              "Kids are usually more adaptable to a move than their parents expect."
+            ],
+            "historicalEvolution": "The preposition 'to' follows the verb 'adapt to', which has been used since the 1600s for fitting oneself or something to new conditions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈdæp tə bəl",
-          "fastIpa": "əˈdæptəbəl",
-          "notes": "四音节，重音在第二音节 dæp；首尾两个弱化元音都是 /ə/，别把词尾 -table 读成『特博』。"
+          "slowIpa": "/ə.ˈdæp.tə.bəl/",
+          "fastIpa": "/əˈdæptəbl̩/",
+          "carefulSpeakerGuide": "Four syllables: uh-DAP-tuh-bul, stress on the second. Use the open 'a' of 'cat' in DAP. The p is released lightly into t; do not drop it. The final syllable is a dark syllabic l.",
+          "fastSpeechFeatures": [
+            "The final '-ble' becomes a syllabic dark l: /-bl̩/.",
+            "The p before t is often unreleased: /ˈdæp̚tə-/."
+          ],
+          "intonationAndChunking": "In 'highly a-DAPT-a-ble' the stress stays on DAP; in 'a-DAPT-able to CHANGE' the phrase peaks on CHANGE.",
+          "keyDifference": "Say /æ/ in DAP, not /ɛ/ or /ɑ/, and keep the stress there instead of on the first syllable."
         },
-        "usageNotes": "海报标音把弱化元音写成 a，本卡按美式重标 əˈdæptəbəl。注意与 adoptable（可收养的/可采用的）只差一个字母，意思完全不同。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "adaptable",
+              "explanation": "'very adaptable', 'highly adaptable', 'more adaptable'. Often followed by 'to' + noun ('adaptable to change'). Word family: adapt (verb), adaptation (noun), adaptability (noun), adaptive (adjective, more technical). Do not confuse with 'adoptable' (able to be adopted)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young office worker on her first day calmly takes over a busy reception desk when the phone, a delivery, and a visitor arrive at once, smiling as she handles them; medium shot, bright modern lobby, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈdæptəbl̩/"
       }
     },
     {
       "id": "03",
       "word": "flexible",
       "chinese": "灵活的",
-      "ipa": "ˈflɛksəbəl",
+      "ipa": "/ˈflɛksəbl̩/",
       "image": "vocab/adaptability/03.webp",
       "analysis": {
-        "sense": "Willing and able to change plans, times, or ways of working when needed.",
-        "definition": "Of a person or a plan: not fixed rigidly, able to bend around new circumstances — like a schedule that can shift or a teammate who can take on different tasks.",
-        "examples": [
-          "My manager is flexible about working from home.",
-          "We need a flexible plan in case the weather changes."
-        ],
-        "forms": [
-          "more flexible",
-          "most flexible"
-        ],
-        "wordFamily": [
-          {
-            "word": "flex",
-            "pos": "verb",
-            "chinese": "弯曲；屈伸"
-          },
-          {
-            "word": "flexibility",
-            "pos": "noun",
-            "chinese": "灵活性；柔韧性"
-          },
-          {
-            "word": "flexibly",
-            "pos": "adverb",
-            "chinese": "灵活地"
-          }
-        ],
-        "synonyms": [
-          "easygoing"
-        ],
-        "antonyms": [
-          "rigid",
-          "inflexible"
-        ],
-        "confusables": [],
-        "history": "源自拉丁语 flexibilis（可弯曲的），来自 flectere（弯曲）；本义是材料弯而不折，后来引申到时间、计划和人的性格『灵活变通』。",
-        "mnemonic": "flexible 的根是 flex（弯）：计划能弯着绕开变化、不硬碰硬，就是 flexible。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'flexible' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与职场都高频；flexible schedule、flexible hours 是美国职场的固定搭配。"
-        },
+        "translation": "灵活的；可变通的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国招聘与排班语境里 flexible 是核心词。",
+          "explanation": "Yes — 'flexible' is the everyday American word for a person, plan, or schedule that can change when needed, and it is used constantly at work and in daily planning.",
           "evidence": [
-            "美国职场高频词 flexible schedule",
-            "租房广告 flexible lease terms"
+            "Job ads advertise 'flexible hours' and 'a flexible schedule'; employees ask about 'flexible work arrangements'.",
+            "In planning talk Americans say 'I'm flexible' to mean any time or place works for them.",
+            "The literal sense (bends easily: a flexible straw, flexible hamstrings) is equally common.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "flexible",
+            "chinese": "灵活的；可变通的",
+            "ipa": "/ˈflɛksəbəl/",
+            "originalMeaning": "Of a person or plan, willing or able to change to suit new circumstances; literally, able to bend easily without breaking. Neutral and very common.",
+            "synonyms": [
+              "adaptable",
+              "accommodating",
+              "open",
+              "adjustable"
+            ],
+            "antonyms": [
+              "rigid",
+              "inflexible",
+              "strict",
+              "fixed"
+            ],
+            "examples": [
+              "I'm flexible on dinner, so just pick whatever place has a table.",
+              "My manager is flexible as long as the work gets done."
+            ],
+            "historicalEvolution": "From Latin 'flexibilis' (that can be bent), from 'flectere' (to bend). It entered English in the 1400s in the physical sense; the figurative sense of a person or arrangement that can adapt followed by the 1600s."
+          },
+          {
+            "term": "flexible schedule",
+            "chinese": "弹性工作时间",
+            "ipa": "/ˈflɛksəbəl ˈskɛdʒul/",
+            "originalMeaning": "A work arrangement in which an employee can choose or vary their working hours rather than keeping fixed ones.",
+            "synonyms": [
+              "flexible hours",
+              "flextime",
+              "flexible work arrangement"
+            ],
+            "antonyms": [
+              "fixed schedule",
+              "nine-to-five"
+            ],
+            "examples": [
+              "She took the lower-paying job because it came with a flexible schedule.",
+              "A flexible schedule lets him pick up his kids from school at three."
+            ],
+            "historicalEvolution": "Part of the 'flextime' vocabulary that spread in American workplaces from the 1970s; 'flexible schedule' became standard HR language, and remote work after 2020 made it even more common."
+          },
+          {
+            "term": "be flexible about",
+            "chinese": "在……方面可以通融",
+            "ipa": "/bi ˈflɛksəbəl əˈbaʊt/",
+            "originalMeaning": "To be willing to accept changes or alternatives regarding something such as a time, price, place, or rule.",
+            "synonyms": [
+              "be open about",
+              "be easygoing about",
+              "be willing to bend on"
+            ],
+            "antonyms": [
+              "be strict about",
+              "insist on"
+            ],
+            "examples": [
+              "The landlord said he could be flexible about the move-in date.",
+              "We're flexible about the venue, but the date can't change."
+            ],
+            "historicalEvolution": "A natural extension of the figurative sense of 'flexible'; 'about', 'on', and 'with' are all used, with 'about' and 'on' most common in American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈflɛk sə bəl",
-          "fastIpa": "ˈflɛksəbəl",
-          "notes": "三音节，重音在第一音节；flex 读 /flɛks/ 一气呵成，中间 -i- 弱化成 /ə/。"
+          "slowIpa": "/ˈflɛk.sə.bəl/",
+          "fastIpa": "/ˈflɛksəbl̩/",
+          "carefulSpeakerGuide": "Three syllables: FLEK-suh-bul, stress on the first. Start with a clear 'fl' cluster, no vowel between f and l. The x is /ks/. End on a dark l.",
+          "fastSpeechFeatures": [
+            "The ending '-ible' reduces to /-səbl̩/ with a syllabic l.",
+            "In 'flexible hours' the l links into the vowel: /ˈflɛksəbl̩ ˈaʊɚz/."
+          ],
+          "intonationAndChunking": "In 'I'm FLEXible↘' the stress and fall land on FLEX. In 'a flexible SCHEDule' the noun carries the main stress.",
+          "keyDifference": "Say the vowel in FLEX as /ɛ/ (as in 'bed') and do not insert a vowel in 'fl'; avoid 'fu-lek-si-bo'."
         },
-        "usageNotes": "海报标音把弱化元音写成 a，本卡按美式重标 ˈflɛksəbəl。注意与《触感》主题的 flexible 区分：那里指材料易弯曲；本条指人或计划灵活变通。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "flexible",
+              "explanation": "'very flexible', 'more flexible'. Used before nouns ('flexible hours') and after linking verbs ('I'm flexible'). Prepositions: 'flexible about / on / with' something. Word family: flexibility (noun), flexibly (adverb), flex (verb), inflexible (opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mother works on a laptop at a kitchen table in mid-afternoon while her young son does homework beside her, a backpack just dropped by the door; medium shot, warm natural window light, relaxed home setting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈflɛksəbl̩/"
       }
     },
     {
       "id": "04",
       "word": "adjustable",
       "chinese": "可调整的",
-      "ipa": "əˈdʒʌstəbəl",
+      "ipa": "/əˈdʒʌstəbl̩/",
       "image": "vocab/adaptability/04.webp",
       "analysis": {
-        "sense": "Able to be changed in size, height, position, or setting.",
-        "definition": "Describing something you can move or set to fit your needs, like a chair, a strap, or a thermostat; the setting is not fixed.",
-        "examples": [
-          "The desk is adjustable, so I can raise it to stand.",
-          "She bought an adjustable wrench for the repair."
-        ],
-        "forms": [
-          "more adjustable",
-          "most adjustable"
-        ],
-        "wordFamily": [
-          {
-            "word": "adjust",
-            "pos": "verb",
-            "chinese": "调整；适应"
-          },
-          {
-            "word": "adjustment",
-            "pos": "noun",
-            "chinese": "调整；适应"
-          }
-        ],
-        "synonyms": [
-          "variable"
-        ],
-        "antonyms": [
-          "fixed"
-        ],
-        "confusables": [],
-        "history": "由 adjust（经法语 ajuster，源自拉丁语 ad- 加 juxta『靠近、贴合』）加 -able 构成；本义是『能调到贴合的』。",
-        "mnemonic": "adjust + able：能 adjust（调）高低松紧的，就是 adjustable。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'adjustable' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常购物与家居语境高频，adjustable chair / strap / rate 都是固定搭配。"
-        },
+        "translation": "可调节的；可调整的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商品说明里 adjustable 是卖点词，adjustable-rate mortgage 更是金融固定术语。",
+          "explanation": "Yes — Americans use 'adjustable' for any object whose size, height, position, or setting can be changed: chairs, straps, desks, beds, wrenches.",
           "evidence": [
-            "美国家居店 adjustable desk 是热卖品类",
-            "金融术语 adjustable-rate mortgage（ARM）"
+            "Product listings from American retailers use it everywhere: 'adjustable standing desk', 'adjustable strap', 'adjustable bed frame'.",
+            "'Adjustable wrench' is the American name for the tool British speakers often call an adjustable spanner.",
+            "'Adjustable-rate mortgage' (ARM) is a standard American banking term.",
+            "It is used mainly for things; for people Americans say 'flexible' or 'adaptable'."
           ]
         },
+        "terms": [
+          {
+            "term": "adjustable",
+            "chinese": "可调节的",
+            "ipa": "/əˈdʒʌstəbəl/",
+            "originalMeaning": "Able to be changed in size, position, level, or setting so as to fit a need; describes objects and financial terms rather than people.",
+            "synonyms": [
+              "adaptable",
+              "variable",
+              "modifiable",
+              "customizable"
+            ],
+            "antonyms": [
+              "fixed",
+              "nonadjustable",
+              "set"
+            ],
+            "examples": [
+              "The stroller has an adjustable handle, so both my wife and I can push it comfortably.",
+              "I finally bought an adjustable desk and now stand for half the workday."
+            ],
+            "historicalEvolution": "From the verb 'adjust' (via French from Latin 'ad' + 'juxta', near) plus '-able'. 'Adjustable' is recorded from the late 1700s and became a common product word with mass manufacturing."
+          },
+          {
+            "term": "adjustable-rate mortgage",
+            "chinese": "可调利率抵押贷款",
+            "ipa": "/əˈdʒʌstəbəl ˌreɪt ˈmɔrɡɪdʒ/",
+            "originalMeaning": "A home loan whose interest rate is fixed for an initial period and then changes periodically according to a market index; abbreviated ARM.",
+            "synonyms": [
+              "ARM",
+              "variable-rate mortgage"
+            ],
+            "antonyms": [
+              "fixed-rate mortgage"
+            ],
+            "examples": [
+              "They chose an adjustable-rate mortgage because they planned to sell within five years.",
+              "When rates jumped, the payments on her adjustable-rate mortgage went up by four hundred dollars."
+            ],
+            "historicalEvolution": "Introduced in the United States in the early 1980s after deregulation of savings and loans; the term and the acronym ARM became household words, especially around the 2008 housing crisis."
+          },
+          {
+            "term": "adjustable wrench",
+            "chinese": "活动扳手",
+            "ipa": "/əˈdʒʌstəbəl ˈrɛntʃ/",
+            "originalMeaning": "A wrench with a movable jaw that can be set to fit nuts and bolts of different sizes.",
+            "synonyms": [
+              "crescent wrench",
+              "monkey wrench"
+            ],
+            "antonyms": [
+              "fixed wrench",
+              "box wrench"
+            ],
+            "examples": [
+              "Hand me the adjustable wrench so I can tighten the faucet.",
+              "Keep an adjustable wrench in the car for loose battery terminals."
+            ],
+            "historicalEvolution": "The tool dates from the 19th century; Americans often call it a 'Crescent wrench' after a brand name, while British speakers say 'adjustable spanner'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈdʒʌs tə bəl",
-          "fastIpa": "əˈdʒʌstəbəl",
-          "notes": "四音节，重音在第二音节 dʒʌs；j 读 /dʒ/，别读成『阿贾斯特博』。"
+          "slowIpa": "/ə.ˈdʒʌs.tə.bəl/",
+          "fastIpa": "/əˈdʒʌstəbl̩/",
+          "carefulSpeakerGuide": "Four syllables: uh-JUST-uh-bul, stress on the second. The d is silent; 'dj' is just the j sound. The stressed vowel is the short 'uh' of 'just', not 'ah'.",
+          "fastSpeechFeatures": [
+            "The final '-able' becomes /-təbl̩/ with a syllabic l.",
+            "The first syllable reduces to a quick schwa: /ə/."
+          ],
+          "intonationAndChunking": "In 'an adJUSTable STRAP' the noun takes the main stress and JUST takes secondary stress.",
+          "keyDifference": "Keep the st cluster intact: 'just-uh', not 'jus-uh' or 'ju-si-tuh'."
         },
-        "usageNotes": "海报标音首尾弱化元音字形失真，本卡按美式重标 əˈdʒʌstəbəl。adjustable 形容物可调；形容人适应力强要用 adaptable，别混。"
+        "grammar": {
+          "structure": "Adjective (usually non-gradable, mostly attributive)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "adjustable",
+              "explanation": "Mostly used before nouns ('adjustable seat') or after 'be' ('The height is adjustable'). Usually not graded, though 'fully adjustable' and 'easily adjustable' are common. Word family: adjust (verb), adjustment (noun). Note the silent d in the spelling."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a home office presses a button to raise her standing desk while holding a coffee mug, the desk legs visibly extending; medium-wide shot, bright natural daylight from a side window, clean minimal room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈdʒʌstəbl̩/"
       }
     },
     {
       "id": "05",
       "word": "resilient",
       "chinese": "适应力强的；有韧性的",
-      "ipa": "rɪˈzɪliənt",
+      "ipa": "/rɪˈzɪljənt/",
       "image": "vocab/adaptability/05.webp",
       "analysis": {
-        "sense": "Able to recover quickly after problems, stress, or change.",
-        "definition": "Bouncing back after a setback instead of staying down; used for people, communities, and systems that absorb a shock and keep going.",
-        "examples": [
-          "Kids are resilient — she bounced back after the move.",
-          "A resilient team finds a new plan when the first one fails."
-        ],
-        "forms": [
-          "more resilient",
-          "most resilient"
-        ],
-        "wordFamily": [
-          {
-            "word": "resilience",
-            "pos": "noun",
-            "chinese": "韧性；恢复力"
-          },
-          {
-            "word": "resiliently",
-            "pos": "adverb",
-            "chinese": "有韧性地"
-          }
-        ],
-        "synonyms": [
-          "tough",
-          "hardy"
-        ],
-        "antonyms": [
-          "fragile"
-        ],
-        "confusables": [
-          "resistant"
-        ],
-        "history": "源自拉丁语 resilire（弹回、跳回），re-（回）加 salire（跳）；本义是『弹回去』，引申为受打击后恢复过来。",
-        "mnemonic": "resilient 像弹簧：压下去还能弹回来，就是有韧性。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'resilient' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式，心理、教育、职场语境都常用，夸人抗压恢复快。"
-        },
+        "translation": "有韧性的；适应力强的；能迅速恢复的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国学校和职场培训里 resilience 是热门话题词。",
+          "explanation": "Yes — 'resilient' is common in American English for people, communities, and systems that recover from hardship; it is a favorite word in news, psychology, and corporate language.",
           "evidence": [
-            "美国心理健康语境 resilient kids",
-            "新闻常用 a resilient economy"
+            "American news coverage after disasters praises 'resilient communities'; schools talk about raising 'resilient kids'.",
+            "Business and tech use it for systems and supply chains that withstand disruption.",
+            "In casual speech the idea is often 'bounce back' or 'tough'.",
+            "Shared with British English; heavy American use has made it something of a buzzword."
           ]
         },
+        "terms": [
+          {
+            "term": "resilient",
+            "chinese": "有韧性的；能迅速恢复的",
+            "ipa": "/rɪˈzɪljənt/",
+            "originalMeaning": "Able to recover quickly from difficulties, shocks, or change; literally, of a material, able to spring back into shape after being bent or compressed.",
+            "synonyms": [
+              "tough",
+              "hardy",
+              "durable",
+              "adaptable"
+            ],
+            "antonyms": [
+              "fragile",
+              "vulnerable",
+              "brittle"
+            ],
+            "examples": [
+              "Kids are more resilient than we give them credit for; she was laughing again a week after the move.",
+              "The town proved resilient and reopened its main street just months after the flood."
+            ],
+            "historicalEvolution": "From Latin 'resilire' (to leap back, rebound). It entered English in the 1600s in the physical sense of springing back; the psychological sense of recovering from adversity became prominent in the 20th century."
+          },
+          {
+            "term": "resilience",
+            "chinese": "韧性；恢复力",
+            "ipa": "/rɪˈzɪljəns/",
+            "originalMeaning": "The capacity to recover quickly from difficulty or to withstand stress; the noun form of 'resilient'.",
+            "synonyms": [
+              "toughness",
+              "grit",
+              "bounce-back ability"
+            ],
+            "antonyms": [
+              "fragility",
+              "vulnerability"
+            ],
+            "examples": [
+              "Coaches say resilience matters more than talent over a long season.",
+              "The pandemic tested the resilience of small businesses across the country."
+            ],
+            "historicalEvolution": "From Latin 'resilientia' via the same root; used in English from the 1600s for rebounding, it became a key term in psychology from the 1970s and in engineering and business later."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈzɪ li ənt",
-          "fastIpa": "rɪˈzɪliənt",
-          "notes": "四音节，重音在第二音节 zɪ；词尾 -ient 弱化成 /iənt/，别逐字读成『瑞兹里恩特』。"
+          "slowIpa": "/rɪ.ˈzɪl.jənt/",
+          "fastIpa": "/rɪˈzɪljənt/",
+          "carefulSpeakerGuide": "Three syllables: rih-ZIL-yunt, stress on the second. The s is pronounced as z. The l is followed by a y sound, not a full 'ee' syllable.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottalized: /rɪˈzɪljən(t̚)/.",
+            "The first syllable is a quick reduced /rɪ/."
+          ],
+          "intonationAndChunking": "In 'reMARKably reSILient↘' each word carries stress, with the fall on ZIL.",
+          "keyDifference": "Use z, not s: 'ri-ZIL-yent', not 'ri-SIL-yent'."
         },
-        "usageNotes": "⚠️ 海报 gloss『有弹性的适应力强的』偏直译，本卡订正为『适应力强的；有韧性的』——核心是受挫后恢复，不是物理弹性。海报标音词尾元音字形失真，本卡按美式重标 rɪˈzɪliənt。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "resilient",
+              "explanation": "'very resilient', 'remarkably resilient', 'more resilient'. Used before nouns ('a resilient economy') and after linking verbs ('She's resilient'). Can take 'to' for the stress withstood: 'resilient to drought'. Word family: resilience (noun), resiliently (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: neighbors in work gloves carry new drywall into a flood-damaged house while a woman in the doorway smiles and directs them, mud lines still visible on the siding; medium-wide shot, bright overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪˈzɪljənt/"
       }
     },
     {
       "id": "06",
       "word": "sharp",
       "chinese": "敏锐的",
-      "ipa": "ʃɑrp",
+      "ipa": "/ʃɑrp/",
       "image": "vocab/adaptability/06.webp",
       "analysis": {
-        "sense": "Quick to notice, understand, and react; mentally keen.",
-        "definition": "Describing a mind or a person who catches details fast and thinks clearly; a sharp eye spots mistakes, a sharp mind solves problems quickly.",
-        "examples": [
-          "She has a sharp eye for typos.",
-          "Stay sharp — the questions get harder from here."
-        ],
-        "forms": [
-          "sharper",
-          "sharpest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sharpen",
-            "pos": "verb",
-            "chinese": "磨快；使敏锐"
-          },
-          {
-            "word": "sharpness",
-            "pos": "noun",
-            "chinese": "敏锐；锋利"
-          },
-          {
-            "word": "sharply",
-            "pos": "adverb",
-            "chinese": "敏锐地；急剧地"
-          }
-        ],
-        "synonyms": [
-          "keen",
-          "astute"
-        ],
-        "antonyms": [
-          "dull",
-          "slow"
-        ],
-        "confusables": [
-          "shark"
-        ],
-        "history": "源自古英语 scearp（锋利的、敏锐的）；刀刃的锋利引申到头脑的敏锐，a sharp mind 就是『脑子像刀一样快』。",
-        "mnemonic": "sharp 是刀刃的快：眼睛和脑子快得像刀，就是敏锐。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'sharp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；a sharp eye、stay sharp 都是美国日常固定说法。"
-        },
+        "translation": "敏锐的；精明的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 /ʃɑrp/ 带 r 音。",
+          "explanation": "Yes — Americans commonly call a quick, intelligent person 'sharp'; it is everyday, informal-to-neutral praise.",
           "evidence": [
-            "美国日常说法 a sharp eye for detail",
-            "提醒人打起精神 stay sharp"
+            "Common in American workplace talk: 'She's really sharp' is a standard compliment for a quick-thinking colleague.",
+            "The idiom 'sharp as a tack' is distinctly common in American speech, often about older people who are mentally alert.",
+            "'Sharp' also means stylish in American usage ('You look sharp'), so context decides the sense.",
+            "Shared with British English, though the tack simile is more American."
           ]
         },
+        "terms": [
+          {
+            "term": "sharp",
+            "chinese": "敏锐的；机灵的",
+            "ipa": "/ʃɑrp/",
+            "originalMeaning": "Quick to notice, understand, and respond; mentally keen. Figurative from the literal sense of having a fine cutting edge or point. Informal to neutral.",
+            "synonyms": [
+              "quick",
+              "bright",
+              "smart",
+              "astute",
+              "on the ball"
+            ],
+            "antonyms": [
+              "slow",
+              "dull",
+              "dim"
+            ],
+            "examples": [
+              "The new intern is sharp; she caught an error in the budget that three of us missed.",
+              "My grandma is ninety and still sharp enough to beat everyone at poker."
+            ],
+            "historicalEvolution": "From Old English 'scearp' (having a cutting edge), related to German 'scharf'. The figurative senses of keen-witted and quick to perceive developed in Old and Middle English."
+          },
+          {
+            "term": "sharp as a tack",
+            "chinese": "非常机灵；头脑敏锐",
+            "ipa": "/ˈʃɑrp əz ə ˈtæk/",
+            "originalMeaning": "Very intelligent and mentally quick; often said of someone whose mind is clearer than expected, such as an elderly person.",
+            "synonyms": [
+              "quick-witted",
+              "on the ball",
+              "bright"
+            ],
+            "antonyms": [
+              "slow on the uptake",
+              "dim"
+            ],
+            "examples": [
+              "Don't let his age fool you; he's still sharp as a tack.",
+              "Their six-year-old is sharp as a tack and corrects my math."
+            ],
+            "historicalEvolution": "An American simile from the early 1900s, built on 'tack' (a short pointed nail); it extends older comparisons such as 'sharp as a needle'."
+          },
+          {
+            "term": "a sharp eye",
+            "chinese": "敏锐的眼光",
+            "ipa": "/ə ˈʃɑrp ˈaɪ/",
+            "originalMeaning": "An ability to notice small details, mistakes, or quality quickly; often 'have a sharp eye for' something.",
+            "synonyms": [
+              "a keen eye",
+              "an eagle eye",
+              "a good eye"
+            ],
+            "antonyms": [
+              "a blind spot"
+            ],
+            "examples": [
+              "You need a sharp eye for detail to work as a copy editor.",
+              "Keep a sharp eye on the kids near the pool."
+            ],
+            "historicalEvolution": "Combines the figurative 'sharp' (keen) with 'eye' meaning perception; similar phrases appear in English from the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃɑrp",
-          "fastIpa": "ʃɑrp",
-          "notes": "单音节；开头 /ʃ/，ar 读 /ɑr/ 带卷舌 r，p 收尾干脆。"
+          "slowIpa": "/ˈʃɑrp/",
+          "fastIpa": "/ʃɑrp/",
+          "carefulSpeakerGuide": "One syllable: SHARP. Round the lips slightly for 'sh', open wide for 'ah', curl the tongue for the American r, then close the lips for a final p.",
+          "fastSpeechFeatures": [
+            "Final p is often unreleased before a consonant: 'sharp mind' /ʃɑrp̚ maɪnd/.",
+            "Before a vowel the p links across: 'sharp as a tack' /ʃɑrp‿əz‿ə tæk/."
+          ],
+          "intonationAndChunking": "In 'She's REALly SHARP↘' the fall lands on SHARP. In 'SHARP as a TACK' stress falls on SHARP and TACK.",
+          "keyDifference": "Pronounce the r and the final p; do not say 'shah' or 'sharpu'."
         },
-        "usageNotes": "海报标音字形失真、读不出 /ʃɑrp/，本卡按美式重标。注意与《触感》主题的 sharp（物品锋利）和《形容疼痛》主题的 sharp（疼痛尖锐）区分：本条指头脑、眼光敏锐。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sharp",
+              "explanation": "Comparative 'sharper', superlative 'sharpest'. In the mental sense it is mostly predicative ('She's sharp') or before 'mind', 'eye', 'wit'. Other senses: cutting (a sharp knife), sudden (a sharp turn), stylish (a sharp suit), harsh (a sharp tone). Adverb 'sharp' also means exactly: 'at six o'clock sharp'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a meeting room, a young analyst leans forward and points at one figure on a printed spreadsheet while two older colleagues look surprised and impressed; medium shot, natural office daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/ʃɑrp/"
       }
     },
     {
       "id": "07",
       "word": "resourceful",
       "chinese": "足智多谋的",
-      "ipa": "rɪˈsɔrsfəl",
+      "ipa": "/rɪˈsɔrsfl̩/",
       "image": "vocab/adaptability/07.webp",
       "analysis": {
-        "sense": "Good at finding clever ways to solve problems with what you have.",
-        "definition": "Able to improvise solutions using whatever is at hand — tools, people, or ideas — instead of giving up when the usual way is blocked.",
-        "examples": [
-          "He's resourceful — he fixed the leak with tape and a bottle cap.",
-          "A resourceful cook can make dinner from almost anything."
-        ],
-        "forms": [
-          "more resourceful",
-          "most resourceful"
-        ],
-        "wordFamily": [
-          {
-            "word": "resource",
-            "pos": "noun",
-            "chinese": "资源"
-          },
-          {
-            "word": "resourcefulness",
-            "pos": "noun",
-            "chinese": "足智多谋；机智应变"
-          }
-        ],
-        "synonyms": [
-          "ingenious",
-          "inventive"
-        ],
-        "antonyms": [
-          "helpless"
-        ],
-        "confusables": [],
-        "history": "由 resource（源自古法语 ressource，来自 resourdre『重新站起』）加 -ful 构成，19 世纪常见；字面是『满身是办法/资源』。",
-        "mnemonic": "resource + ful：脑子里装满 resource（办法资源）的人，就是足智多谋。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'resourceful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏褒，职场和日常夸人会想办法都常用。"
-        },
+        "translation": "足智多谋的；善于随机应变的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国简历与推荐信里 resourceful 是经典褒义词。",
+          "explanation": "Yes — 'resourceful' is the standard American word for someone who finds clever ways to solve problems with whatever is available.",
           "evidence": [
-            "美国推荐信高频词 resourceful problem-solver",
-            "日常夸人 she's so resourceful"
+            "Common in American job interviews, recommendation letters, and reality-TV survival shows.",
+            "Often paired with limited means: 'resourceful on a tight budget'.",
+            "Casual equivalents include 'scrappy' and 'handy'; 'MacGyver it' is American slang for improvising a fix.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "resourceful",
+            "chinese": "足智多谋的；会想办法的",
+            "ipa": "/rɪˈsɔrsfəl/",
+            "originalMeaning": "Good at finding quick, clever ways to overcome difficulties, especially by making use of limited means. Positive and neutral in register.",
+            "synonyms": [
+              "inventive",
+              "ingenious",
+              "enterprising",
+              "scrappy"
+            ],
+            "antonyms": [
+              "helpless",
+              "unimaginative",
+              "hapless"
+            ],
+            "examples": [
+              "When the power went out, our resourceful neighbor rigged up a camp stove so everyone could have coffee.",
+              "Teachers in underfunded schools have to be incredibly resourceful."
+            ],
+            "historicalEvolution": "From 'resource' (from French 'ressource', ultimately Latin 'resurgere', to rise again) plus '-ful'. It is recorded from the mid-1800s in the sense of full of practical ingenuity."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈsɔrs fəl",
-          "fastIpa": "rɪˈsɔrsfəl",
-          "notes": "三音节，重音在第二音节 sɔrs；our 读 /ɔr/，词尾 -ful 弱化成 /fəl/，别读成『瑞搜斯福』。"
+          "slowIpa": "/rɪ.ˈsɔrs.fəl/",
+          "fastIpa": "/rɪˈsɔrsfl̩/",
+          "carefulSpeakerGuide": "Three syllables: rih-SORS-ful, stress on the second. Say the r-colored 'or' clearly. Many Americans voice the s as z (rih-ZORS-ful); both are standard.",
+          "fastSpeechFeatures": [
+            "The suffix '-ful' reduces to a syllabic l: /-fl̩/.",
+            "The s and f run together with no vowel between them."
+          ],
+          "intonationAndChunking": "In 'reALly reSOURCEful↘' the stress and fall land on SORS.",
+          "keyDifference": "Do not add a vowel between s and f ('re-sor-si-ful'); keep '-sful' tight."
         },
-        "usageNotes": "海报标音把 /ɔr/ 写成长 o，本卡按美式重标 rɪˈsɔrsfəl。resourceful 强调『没条件也能想出办法』，比单纯 smart 更具体。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "resourceful",
+              "explanation": "'very resourceful', 'more resourceful'. Used for people and their actions, rarely for objects. Word family: resource (noun), resourcefulness (noun), resourcefully (adverb). Not the same as 'rich in resources', which is 'resource-rich'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a campsite at dusk, a man fixes a broken tent pole with duct tape and a stick while his friends hold flashlights and watch; medium shot, warm lantern light against a blue evening sky. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪˈsɔrsfl̩/"
       }
     },
     {
       "id": "08",
       "word": "ready",
       "chinese": "准备好的",
-      "ipa": "ˈrɛdi",
+      "ipa": "/ˈrɛɾi/",
       "image": "vocab/adaptability/08.webp",
       "analysis": {
-        "sense": "Prepared and able to start or be used right away.",
-        "definition": "In a state where nothing more needs to be done before acting; also willing and quick to do something, as in ready to help.",
-        "examples": [
-          "Are you ready to order?",
-          "Dinner is ready — come and eat."
-        ],
-        "forms": [
-          "readier",
-          "readiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "readiness",
-            "pos": "noun",
-            "chinese": "准备就绪"
-          },
-          {
-            "word": "readily",
-            "pos": "adverb",
-            "chinese": "乐意地；容易地"
-          }
-        ],
-        "synonyms": [
-          "prepared",
-          "set"
-        ],
-        "antonyms": [
-          "unprepared"
-        ],
-        "confusables": [
-          "already"
-        ],
-        "history": "源自古英语 rǣde（准备好的），与 ride 同源于日耳曼语『备好出发』的画面；本义就是整装待发。",
-        "mnemonic": "ready 像出发前系好鞋带：一切就绪，随时能走。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'ready' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语最高频词之一，ready to go / ready for 是固定框架。"
-        },
+        "translation": "准备好的；乐意的；随时可用的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常 ready when you are 是随口就说的话。",
+          "explanation": "Yes — 'ready' is a basic, high-frequency word in American English for being prepared to act or be used.",
           "evidence": [
-            "美国日常 ready to go",
-            "餐厅服务员问 Are you ready to order?"
+            "Everyday American phrases include 'Are you ready?', 'ready to go', and 'Dinner's ready'.",
+            "'Ready for anything' is a common way to praise adaptability in job ads and sports talk.",
+            "Shared with all varieties of English."
           ]
         },
+        "terms": [
+          {
+            "term": "ready",
+            "chinese": "准备好的",
+            "ipa": "/ˈrɛdi/",
+            "originalMeaning": "Fully prepared for an activity or situation, with nothing more needed before acting; also willing or quick to do something. Neutral, all registers.",
+            "synonyms": [
+              "prepared",
+              "set",
+              "willing",
+              "all set"
+            ],
+            "antonyms": [
+              "unprepared",
+              "unready",
+              "reluctant"
+            ],
+            "examples": [
+              "Give me five minutes and I'll be ready.",
+              "She's always ready to help when someone on the team gets swamped."
+            ],
+            "historicalEvolution": "From Old English 'rǣde' (prepared, prompt), related to 'ride' in the sense of being equipped for a journey; the '-y' ending came later. The core sense of prepared has been stable since Old English."
+          },
+          {
+            "term": "ready for anything",
+            "chinese": "随时应对任何情况",
+            "ipa": "/ˈrɛdi fɚ ˈɛniˌθɪŋ/",
+            "originalMeaning": "Prepared to handle whatever situation arises, including unexpected ones; used to praise adaptability.",
+            "synonyms": [
+              "prepared for anything",
+              "game for anything",
+              "up for anything"
+            ],
+            "antonyms": [
+              "caught off guard",
+              "unprepared"
+            ],
+            "examples": [
+              "After ten years as an ER nurse, she's ready for anything.",
+              "Pack layers so you're ready for anything the mountain weather throws at you."
+            ],
+            "historicalEvolution": "A natural combination of 'ready for' and 'anything'; it became a common slogan in military, scouting, and advertising language in the 20th century."
+          },
+          {
+            "term": "ready to go",
+            "chinese": "准备就绪；可以出发了",
+            "ipa": "/ˈrɛdi tə ˈɡoʊ/",
+            "originalMeaning": "Completely prepared to start, leave, or be used immediately.",
+            "synonyms": [
+              "all set",
+              "good to go",
+              "set"
+            ],
+            "antonyms": [
+              "not ready yet",
+              "still getting ready"
+            ],
+            "examples": [
+              "The car's packed and the kids are buckled in, so we're ready to go.",
+              "The new software is installed and ready to go."
+            ],
+            "historicalEvolution": "Built from 'ready' plus an infinitive of purpose; very common in 20th-century American speech, along with 'good to go'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛ di",
-          "fastIpa": "ˈrɛdi",
-          "notes": "两音节，重音在第一音节；ea 读 /ɛ/，词尾 y 读 /i/，别读成『瑞迪』的长音。"
+          "slowIpa": "/ˈrɛ.di/",
+          "fastIpa": "/ˈrɛɾi/",
+          "carefulSpeakerGuide": "Two syllables: RED-ee, stress on the first. Start with an American r with no lip-rounded w sound. The first vowel is short /ɛ/ as in 'bed'.",
+          "fastSpeechFeatures": [
+            "The d between vowels becomes a quick flap: /ˈrɛɾi/.",
+            "In 'ready to go' the 'to' reduces: /ˈrɛɾi tə ˈɡoʊ/, often /ˈrɛɾiɾə ˈɡoʊ/."
+          ],
+          "intonationAndChunking": "'Are you READy?↗' rises; 'READy to GO↘' falls on GO.",
+          "keyDifference": "Keep the vowel short /ɛ/; avoid lengthening it to 'ray-dee' or rounding the r into 'w'."
         },
-        "usageNotes": "海报标音方向对，本卡按美式把元音标准为 ˈrɛdi。注意与 already（已经）区分：ready 是『准备好』，already 是『已经』，听力里别混。"
+        "grammar": {
+          "structure": "Adjective (gradable), mostly predicative",
+          "points": [
+            {
+              "label": "Predicative adjective",
+              "excerpt": "ready",
+              "explanation": "Usually after 'be' or 'get': 'I'm ready', 'Get ready'. Patterns: 'ready for + noun' ('ready for school'), 'ready to + verb' ('ready to leave'). Comparative 'readier' exists but 'more ready' is more common. Before nouns it means quick or available: 'a ready answer', 'ready cash'. Word family: readily, readiness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a firefighter fully suited up stands beside a fire truck in an open station bay, helmet on, waiting for the call; medium-wide shot, daylight streaming through the open bay door. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛɾi/"
       }
     },
     {
       "id": "09",
       "word": "alert",
       "chinese": "警觉的；机敏的",
-      "ipa": "əˈlɝt",
+      "ipa": "/əˈlɝt/",
       "image": "vocab/adaptability/09.webp",
       "analysis": {
-        "sense": "Watchful and quick to notice what is happening around you.",
-        "definition": "Awake, attentive, and ready to react; an alert driver notices danger early, and staying alert means keeping your guard up.",
-        "examples": [
-          "Stay alert when you cross the street.",
-          "The guard was alert and spotted the problem right away."
-        ],
-        "forms": [
-          "more alert",
-          "most alert"
-        ],
-        "wordFamily": [
-          {
-            "word": "alertly",
-            "pos": "adverb",
-            "chinese": "警觉地"
-          },
-          {
-            "word": "alertness",
-            "pos": "noun",
-            "chinese": "警觉；机敏"
-          }
-        ],
-        "synonyms": [
-          "watchful",
-          "vigilant"
-        ],
-        "antonyms": [
-          "drowsy",
-          "inattentive"
-        ],
-        "confusables": [
-          "alarm"
-        ],
-        "history": "源自意大利语 all'erta（上哨塔瞭望），经法语 alerte 进入英语，本是军事口令『上岗警戒』；形容词义就是哨兵那种警觉状态。",
-        "mnemonic": "alert 是哨兵站在高处：眼睛睁大、随时反应，就是警觉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'alert' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性常用词；stay alert 是美国安全提示的固定说法。"
-        },
+        "translation": "警觉的；机敏的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法第二音节是卷舌元音 /ɝ/。",
+          "explanation": "Yes — 'alert' is the normal American word for being watchful and ready to react; it appears in safety messages, medical talk, and daily speech.",
           "evidence": [
-            "美国安全提示 stay alert",
-            "日常夸人 an alert student"
+            "Highway signs and public-safety campaigns say 'Stay alert'; transit announcements urge riders to be alert.",
+            "Medical staff describe a patient as 'awake and alert'.",
+            "As a noun, 'alert' is everywhere in American life: phone alerts, Amber Alerts, weather alerts.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "alert",
+            "chinese": "警觉的；机敏的",
+            "ipa": "/əˈlɝt/",
+            "originalMeaning": "Fully awake, attentive, and quick to notice and respond to what is happening, especially to danger or change. Neutral register.",
+            "synonyms": [
+              "watchful",
+              "attentive",
+              "vigilant",
+              "awake",
+              "on guard"
+            ],
+            "antonyms": [
+              "drowsy",
+              "inattentive",
+              "oblivious"
+            ],
+            "examples": [
+              "Two cups of coffee kept him alert for the late shift.",
+              "An alert cashier noticed the fake bill and called her manager."
+            ],
+            "historicalEvolution": "From French 'alerte', from Italian 'all'erta' (on the lookout, literally 'to the height', from a watchtower). It entered English in the late 1500s as a military call and adjective."
+          },
+          {
+            "term": "stay alert",
+            "chinese": "保持警觉",
+            "ipa": "/ˈsteɪ əˈlɝt/",
+            "originalMeaning": "To keep paying close attention over time, especially when tired or in a risky situation.",
+            "synonyms": [
+              "stay sharp",
+              "keep your eyes open",
+              "stay on guard"
+            ],
+            "antonyms": [
+              "zone out",
+              "let your guard down"
+            ],
+            "examples": [
+              "Pull over and rest if you can't stay alert behind the wheel.",
+              "Lifeguards rotate every hour so they can stay alert."
+            ],
+            "historicalEvolution": "A modern collocation of 'stay' as a linking verb with 'alert'; it is standard in American safety campaigns from the 20th century."
+          },
+          {
+            "term": "on high alert",
+            "chinese": "高度戒备",
+            "ipa": "/ɑn ˈhaɪ əˈlɝt/",
+            "originalMeaning": "In a state of heightened readiness because danger or trouble is expected; uses 'alert' as a noun.",
+            "synonyms": [
+              "on alert",
+              "on standby",
+              "on guard"
+            ],
+            "antonyms": [
+              "off guard",
+              "at ease"
+            ],
+            "examples": [
+              "Police were on high alert during the parade.",
+              "With a toddler in the house, I'm on high alert around anything sharp."
+            ],
+            "historicalEvolution": "From the military noun 'alert' (a warning or state of readiness), recorded from the 1700s; 'high alert' became common in news language in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈlɝt",
-          "fastIpa": "əˈlɝt",
-          "notes": "两音节，重音在第二音节；该音节是卷舌元音 /ɝ/，别读成不卷舌的长音。"
+          "slowIpa": "/ə.ˈlɝt/",
+          "fastIpa": "/əˈlɝt/",
+          "carefulSpeakerGuide": "Two syllables: uh-LURT, stress on the second. The stressed vowel is the r-colored 'ur' of 'bird'. Keep a clean l, not an n.",
+          "fastSpeechFeatures": [
+            "Final t is unreleased or glottalized: /əˈlɝʔ/.",
+            "Before a vowel the t flaps: 'alert and awake' /əˈlɝɾ ən əˈweɪk/."
+          ],
+          "intonationAndChunking": "'Stay aLERT↘' falls on LURT. In 'on HIGH aLERT' both HIGH and LURT are stressed.",
+          "keyDifference": "Say the r-colored vowel /ɝ/; avoid 'a-let' or 'a-lai-te'."
         },
-        "usageNotes": "⚠️ 海报 gloss『敏捷的』不准确，本卡订正为『警觉的；机敏的』——alert 强调警惕注意，动作敏捷是 agile。海报标音把卷舌元音写成长 a，本卡按美式重标 əˈlɝt。注意与《诈骗》主题的 alert 区分：那里是名词『警报』和动词『提醒』（alert sb to sth，提醒某人注意某事），本条是形容词『警觉的』；alert 作动词的『提醒』义与本条形容词义靠词性区分。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a noun and verb",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "alert",
+              "explanation": "'very alert', 'more alert'. Used after linking verbs ('stay alert', 'look alert') or before nouns ('an alert driver'). Pattern: 'alert to + danger/possibility'. The same word is a countable noun ('a weather alert') and a verb ('alert someone to a problem'). Noun for the quality: alertness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a lifeguard sitting upright in a tall chair at a crowded beach scans the water intently, whistle in hand; medium shot from the side, bright midday sun, ocean and swimmers in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈlɝt/"
       }
     },
     {
       "id": "10",
       "word": "innovative",
       "chinese": "创新的",
-      "ipa": "ˈɪnəˌveɪtɪv",
+      "ipa": "/ˈɪnəˌveɪɾɪv/",
       "image": "vocab/adaptability/10.webp",
       "analysis": {
-        "sense": "Introducing new ideas, methods, or products.",
-        "definition": "Doing something in a fresh way that did not exist before; used for people, companies, and designs that break from the usual approach.",
-        "examples": [
-          "The startup is known for its innovative design.",
-          "She came up with an innovative way to save water."
-        ],
-        "forms": [
-          "more innovative",
-          "most innovative"
-        ],
-        "wordFamily": [
-          {
-            "word": "innovate",
-            "pos": "verb",
-            "chinese": "创新"
-          },
-          {
-            "word": "innovation",
-            "pos": "noun",
-            "chinese": "创新；新方法"
-          },
-          {
-            "word": "innovator",
-            "pos": "noun",
-            "chinese": "创新者"
-          }
-        ],
-        "synonyms": [
-          "original",
-          "inventive"
-        ],
-        "antonyms": [
-          "conventional",
-          "traditional"
-        ],
-        "confusables": [],
-        "history": "源自拉丁语 innovare（更新、革新），in- 加 novus（新的）；字面就是『把新东西带进来』。",
-        "mnemonic": "innovative 里藏着 nova（新星）：带来新东西，就是创新。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'innovative' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式，商业与科技语境高频，夸公司和产品常用。"
-        },
+        "translation": "创新的；富有创意的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国科技与商业报道里 innovative 是核心褒义词。",
+          "explanation": "Yes — 'innovative' is standard in American business, tech, and education language for new ideas, products, or methods.",
           "evidence": [
-            "美国商业报道 innovative company",
-            "产品宣传 innovative design"
+            "American companies and universities describe themselves as 'innovative' in mission statements and ads.",
+            "Common collocations: 'innovative solution', 'innovative approach', 'innovative company'.",
+            "Heavily used in corporate speech, so it can sound like a buzzword; in casual talk people say 'new', 'fresh', or 'creative'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "innovative",
+            "chinese": "创新的",
+            "ipa": "/ˈɪnəˌveɪtɪv/",
+            "originalMeaning": "Introducing or using new ideas, methods, or products; original and forward-looking. Somewhat formal, typical of business and media.",
+            "synonyms": [
+              "creative",
+              "original",
+              "groundbreaking",
+              "inventive"
+            ],
+            "antonyms": [
+              "conventional",
+              "traditional",
+              "derivative"
+            ],
+            "examples": [
+              "The school uses an innovative program that pairs high schoolers with local startups.",
+              "Her innovative fix saved the factory thousands of dollars a month."
+            ],
+            "historicalEvolution": "From 'innovate' (Latin 'innovare', to renew, from 'novus', new) plus '-ive'. 'Innovative' is recorded from the early 1600s but became common only in the 20th century with business and technology talk."
+          },
+          {
+            "term": "innovative approach",
+            "chinese": "创新的方法",
+            "ipa": "/ˈɪnəˌveɪtɪv əˈproʊtʃ/",
+            "originalMeaning": "A new and original way of dealing with a problem or task.",
+            "synonyms": [
+              "fresh approach",
+              "novel method",
+              "new angle"
+            ],
+            "antonyms": [
+              "standard approach",
+              "conventional method"
+            ],
+            "examples": [
+              "The clinic took an innovative approach and sent nurses to patients' homes.",
+              "Investors liked the startup's innovative approach to recycling."
+            ],
+            "historicalEvolution": "A common modern collocation, especially frequent in American grant writing, business reports, and journalism since the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪ nə ˌveɪ tɪv",
-          "fastIpa": "ˈɪnəˌveɪtɪv",
-          "notes": "四音节，主重音在第一音节、次重音在第三音节 veɪ；第二音节弱化成 /ə/，别逐字读。"
+          "slowIpa": "/ˈɪ.nə.ˌveɪ.tɪv/",
+          "fastIpa": "/ˈɪnəˌveɪɾɪv/",
+          "carefulSpeakerGuide": "Four syllables: IN-uh-vay-tiv, main stress on the first, secondary on 'vay'. The second syllable is a weak schwa. End with a voiced v.",
+          "fastSpeechFeatures": [
+            "The t flaps between vowels: /ˈɪnəˌveɪɾɪv/.",
+            "Some speakers drop to three syllables, /ˈɪnəvəɾɪv/; both are standard."
+          ],
+          "intonationAndChunking": "In 'an INnovative apPROACH' the main peak is on PROACH, with a strong beat on IN.",
+          "keyDifference": "Put the main stress on IN, not on 'NO' or 'VAY'; Chinese speakers often say 'in-NO-va-tive'."
         },
-        "usageNotes": "海报标音多处字形失真，本卡按美式重标 ˈɪnəˌveɪtɪv。innovative 强调『方法/产品新』，形容人点子多也可说 inventive。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "innovative",
+              "explanation": "'highly innovative', 'more innovative', 'most innovative'. Used for people, companies, products, and methods. Word family: innovate (verb), innovation (noun), innovator (noun). Note the double n in the spelling."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small team of engineers in a bright workshop gathers around a prototype of a folding electric scooter, one of them demonstrating how it unfolds; medium shot, natural daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪnəˌveɪɾɪv/"
       }
     },
     {
       "id": "11",
       "word": "responsive",
       "chinese": "反应灵敏的；积极回应的",
-      "ipa": "rɪˈspɑnsɪv",
+      "ipa": "/rɪˈspɑnsɪv/",
       "image": "vocab/adaptability/11.webp",
       "analysis": {
-        "sense": "Reacting quickly and positively to people, needs, or changes.",
-        "definition": "Quick to answer or act when something happens; a responsive team replies fast, and a responsive screen reacts the moment you touch it.",
-        "examples": [
-          "Our landlord is responsive — he replies within an hour.",
-          "The new phone feels fast and responsive."
-        ],
-        "forms": [
-          "more responsive",
-          "most responsive"
-        ],
-        "wordFamily": [
-          {
-            "word": "respond",
-            "pos": "verb",
-            "chinese": "回应；反应"
-          },
-          {
-            "word": "response",
-            "pos": "noun",
-            "chinese": "回应；反应"
-          },
-          {
-            "word": "responsiveness",
-            "pos": "noun",
-            "chinese": "反应灵敏度"
-          }
-        ],
-        "synonyms": [
-          "reactive"
-        ],
-        "antonyms": [
-          "unresponsive"
-        ],
-        "confusables": [
-          "responsible"
-        ],
-        "history": "源自拉丁语 respondere（回答、回应），re- 加 spondere（承诺）；本义是『回话』，引申为对刺激反应快。",
-        "mnemonic": "responsive 里有 respond（回应）：一有动静就回应，就是反应灵敏。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'responsive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性常用词，客服、团队协作、电子产品语境都高频。"
-        },
+        "translation": "反应迅速的；积极回应的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场夸人 responsive 是指回消息、处理需求快。",
+          "explanation": "Yes — Americans use 'responsive' for people who reply or act quickly and for devices or websites that react smoothly; it is common at work, in customer service, and in tech.",
           "evidence": [
-            "美国职场 a responsive team",
-            "电子产品评测 a responsive touchscreen"
+            "Performance reviews and client feedback praise a 'responsive' colleague or vendor who answers emails fast.",
+            "Tech speech uses it for screens, controls, and 'responsive design' (websites that fit any screen).",
+            "Medical speech uses 'unresponsive' for a patient who does not react.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "responsive",
+            "chinese": "反应迅速的；积极回应的",
+            "ipa": "/rɪˈspɑnsɪv/",
+            "originalMeaning": "Reacting quickly and positively to people, requests, or changes; of a device, reacting immediately to input. Neutral and professional.",
+            "synonyms": [
+              "quick to respond",
+              "attentive",
+              "receptive",
+              "prompt"
+            ],
+            "antonyms": [
+              "unresponsive",
+              "slow",
+              "sluggish"
+            ],
+            "examples": [
+              "Our landlord is really responsive; he fixed the leak the same day.",
+              "The steering on this car feels light and responsive."
+            ],
+            "historicalEvolution": "From Late Latin 'responsivus', from 'respondere' (to answer). It appeared in English in the 1400s meaning answering; the sense of reacting readily became common in the 19th and 20th centuries."
+          },
+          {
+            "term": "responsive to",
+            "chinese": "对……反应积极的",
+            "ipa": "/rɪˈspɑnsɪv tu/",
+            "originalMeaning": "Ready to react to or take account of something, such as needs, feedback, or treatment.",
+            "synonyms": [
+              "receptive to",
+              "sensitive to",
+              "open to"
+            ],
+            "antonyms": [
+              "indifferent to",
+              "deaf to"
+            ],
+            "examples": [
+              "A good company is responsive to customer feedback.",
+              "The infection was responsive to the second antibiotic."
+            ],
+            "historicalEvolution": "Follows the verb pattern 'respond to'; widely used in business, politics, and medicine since the 20th century."
+          },
+          {
+            "term": "unresponsive",
+            "chinese": "无反应的；不回应的",
+            "ipa": "/ˌʌnrɪˈspɑnsɪv/",
+            "originalMeaning": "Not reacting or replying; medically, not reacting to voice or touch; of a device, frozen.",
+            "synonyms": [
+              "unconscious",
+              "frozen",
+              "silent"
+            ],
+            "antonyms": [
+              "responsive",
+              "alert"
+            ],
+            "examples": [
+              "The man was unresponsive when paramedics arrived.",
+              "My laptop went unresponsive in the middle of the presentation."
+            ],
+            "historicalEvolution": "Formed with 'un-' plus 'responsive' in the 1600s; its medical and computing uses are 20th-century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈspɑn sɪv",
-          "fastIpa": "rɪˈspɑnsɪv",
-          "notes": "三音节，重音在第二音节 spɑn；o 读 /ɑ/，别读成长 o。"
+          "slowIpa": "/rɪ.ˈspɑn.sɪv/",
+          "fastIpa": "/rɪˈspɑnsɪv/",
+          "carefulSpeakerGuide": "Three syllables: rih-SPAHN-siv, stress on the second. The p after s is unaspirated. The stressed vowel is open 'ah'. End with voiced v.",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick /rɪ/ or /rə/.",
+            "The n and s blend; a tiny t can creep in: /-ˈspɑntsɪv/."
+          ],
+          "intonationAndChunking": "In 'REALly reSPONsive↘' the fall lands on SPAHN. In 'reSPONsive to FEEDback' the noun carries the main stress.",
+          "keyDifference": "Keep 'sp' unaspirated and the vowel open /ɑ/; avoid 'ri-SPON-see-fu'."
         },
-        "usageNotes": "⚠️ 海报 gloss『反应积极的』只说对一半，本卡订正为『反应灵敏的；积极回应的』。海报标音把 /ɑ/ 写成长 o，本卡按美式重标 rɪˈspɑnsɪv。注意与 responsible（负责的）区分，只差词尾。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "responsive",
+              "explanation": "'very responsive', 'more responsive'. Pattern: 'responsive to + noun'. Word family: respond (verb), response (noun), responsiveness (noun), unresponsive (opposite). Do not confuse with 'responsible' (in charge, accountable)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a customer support agent wearing a headset smiles while quickly typing a reply, a satisfied customer visible on a video call on her monitor; medium shot, bright modern office, natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/rɪˈspɑnsɪv/"
       }
     },
     {
       "id": "12",
       "word": "tactful",
       "chinese": "得体的；圆通的",
-      "ipa": "ˈtæktfəl",
+      "ipa": "/ˈtæk(t)fl̩/",
       "image": "vocab/adaptability/12.webp",
       "analysis": {
-        "sense": "Careful not to offend people when saying or doing something tricky.",
-        "definition": "Handling sensitive situations with good judgment about what to say and how to say it, so nobody feels embarrassed or hurt.",
-        "examples": [
-          "She was tactful and changed the subject before it got awkward.",
-          "A tactful manager gives criticism in private."
-        ],
-        "forms": [
-          "more tactful",
-          "most tactful"
-        ],
-        "wordFamily": [
-          {
-            "word": "tact",
-            "pos": "noun",
-            "chinese": "得体；圆通"
-          },
-          {
-            "word": "tactfully",
-            "pos": "adverb",
-            "chinese": "得体地"
-          }
-        ],
-        "synonyms": [
-          "diplomatic",
-          "discreet"
-        ],
-        "antonyms": [
-          "blunt",
-          "tactless"
-        ],
-        "confusables": [
-          "tactical"
-        ],
-        "history": "由 tact（源自拉丁语 tactus『触摸』，引申为『分寸感』）加 -ful 构成；本义是『手上有分寸』，说话不伤人。",
-        "mnemonic": "tact 是触摸的分寸：话说得轻重刚好，就是得体圆通。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'tactful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式，职场沟通语境常用，夸人会说话、有分寸。"
-        },
+        "translation": "得体的；圆通的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场反馈文化里 tactful 是经典褒义词。",
+          "explanation": "Yes — 'tactful' is the standard word for saying difficult things without offending people; it is somewhat formal, and in casual speech Americans often say 'diplomatic' or 'nice about it'.",
           "evidence": [
-            "美国职场 a tactful way to say no",
-            "日常夸人 she handled it tactfully"
+            "Common in American workplace advice: 'Is there a tactful way to tell my boss…?'",
+            "The opposite 'tactless' is frequently used for blunt remarks.",
+            "In everyday talk Americans also say 'diplomatic' or 'handle it gracefully'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "tactful",
+            "chinese": "得体的；圆通的",
+            "ipa": "/ˈtæktfəl/",
+            "originalMeaning": "Showing sensitivity and good judgment in dealing with others or difficult issues, so as to avoid offending or embarrassing anyone. Neutral to slightly formal.",
+            "synonyms": [
+              "diplomatic",
+              "discreet",
+              "considerate",
+              "gracious"
+            ],
+            "antonyms": [
+              "tactless",
+              "blunt",
+              "insensitive"
+            ],
+            "examples": [
+              "She found a tactful way to tell him the joke had offended some people.",
+              "Be tactful when you ask about the divorce; they're still upset."
+            ],
+            "historicalEvolution": "From 'tact' (from French, originally Latin 'tactus', sense of touch) plus '-ful'. 'Tact' came to mean social sensitivity in the late 1700s, and 'tactful' followed in the mid-1800s."
+          },
+          {
+            "term": "a tactful way to",
+            "chinese": "……的委婉说法或做法",
+            "ipa": "/ə ˈtæktfəl ˈweɪ tu/",
+            "originalMeaning": "A considerate method of saying or doing something sensitive without hurting feelings; usually followed by a verb such as tell, ask, or decline.",
+            "synonyms": [
+              "a diplomatic way to",
+              "a gentle way to",
+              "a nice way to"
+            ],
+            "antonyms": [
+              "a blunt way to",
+              "a rude way to"
+            ],
+            "examples": [
+              "Is there a tactful way to ask a guest to leave?",
+              "I'm looking for a tactful way to turn down his invitation."
+            ],
+            "historicalEvolution": "A common modern collocation, frequent in American advice columns and online forums; 'way of' + -ing ('a tactful way of putting it') is also used."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtækt fəl",
-          "fastIpa": "ˈtæktfəl",
-          "notes": "两音节，重音在第一音节；ct 连读 /kt/ 干脆，词尾 -ful 弱化成 /fəl/。"
+          "slowIpa": "/ˈtækt.fəl/",
+          "fastIpa": "/ˈtæk(t)fl̩/",
+          "carefulSpeakerGuide": "Two syllables: TAKT-ful, stress on the first. Use the 'a' of 'cat'. The k and t are both there in careful speech, then a light f.",
+          "fastSpeechFeatures": [
+            "The t between k and f is often dropped in fast speech: /ˈtækfl̩/.",
+            "'-ful' reduces to a syllabic dark l."
+          ],
+          "intonationAndChunking": "In 'be TACTful about it' stress falls on TACT; in 'a TACTful WAY to SAY it' the content words get beats.",
+          "keyDifference": "Do not add vowels to the cluster ('tak-tuh-ful'); keep it to two syllables."
         },
-        "usageNotes": "⚠️ 海报 gloss『机智的』不准确，本卡订正为『得体的；圆通的』——tactful 是说话有分寸不伤人，不是脑子聪明。海报标音方向对，本卡按美式标 ˈtæktfəl。注意与 tactical（战术的）区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "tactful",
+              "explanation": "'very tactful', 'more tactful'. Pattern: 'tactful about / in + noun or -ing'. Word family: tact (uncountable noun: 'She has tact'), tactfully (adverb), tactless (opposite). Do not confuse with 'tactical' (related to tactics)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a manager sits beside an employee on a couch in a quiet office corner, speaking gently with an open hand gesture while the employee listens and nods; medium shot, soft natural light, calm private atmosphere. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtæk(t)fl̩/"
       }
     },
     {
       "id": "13",
       "word": "dynamic",
       "chinese": "有活力的",
-      "ipa": "daɪˈnæmɪk",
+      "ipa": "/daɪˈnæmɪk/",
       "image": "vocab/adaptability/13.webp",
       "analysis": {
-        "sense": "Full of energy, activity, and constant change.",
-        "definition": "Describing a person, team, or place that is lively and always moving forward; also used for systems that keep changing rather than staying fixed.",
-        "examples": [
-          "She's a dynamic speaker who keeps the room awake.",
-          "The city has a dynamic food scene."
-        ],
-        "forms": [
-          "more dynamic",
-          "most dynamic"
-        ],
-        "wordFamily": [
-          {
-            "word": "dynamics",
-            "pos": "noun",
-            "chinese": "动力学；动态"
-          },
-          {
-            "word": "dynamically",
-            "pos": "adverb",
-            "chinese": "动态地"
-          }
-        ],
-        "synonyms": [
-          "energetic",
-          "lively"
-        ],
-        "antonyms": [
-          "static",
-          "dull"
-        ],
-        "confusables": [
-          "dynamite"
-        ],
-        "history": "源自希腊语 dynamikos（有力量的），来自 dynamis（力量）；本义是『充满力量』，引申为有活力、不断变化。",
-        "mnemonic": "dynamic 和 dynamite 同源于『力量』：能量满格，就是有活力。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'dynamic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性常用词，夸人、团队、城市氛围都常用；技术语境指『动态的』。"
-        },
+        "translation": "有活力的；动态的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场与媒体里 a dynamic leader 是固定褒义搭配。",
+          "explanation": "Yes — 'dynamic' is common in American English for an energetic person or team and for anything that keeps changing; it is especially frequent in business and media language.",
           "evidence": [
-            "美国媒体 a dynamic leader",
-            "技术语境 dynamic pricing"
+            "American job ads seek 'a dynamic team player' or describe 'a fast-paced, dynamic environment'.",
+            "'Dynamic duo' is an established American phrase, popularized by Batman and Robin.",
+            "As a noun, 'the dynamic between them' or 'group dynamics' is common in everyday talk about relationships.",
+            "Shared with British English; can sound like corporate filler when overused."
           ]
         },
+        "terms": [
+          {
+            "term": "dynamic",
+            "chinese": "有活力的；不断变化的",
+            "ipa": "/daɪˈnæmɪk/",
+            "originalMeaning": "Full of energy, new ideas, and drive; also constantly changing or developing rather than fixed. Positive, common in professional language.",
+            "synonyms": [
+              "energetic",
+              "vibrant",
+              "lively",
+              "ever-changing"
+            ],
+            "antonyms": [
+              "static",
+              "dull",
+              "stagnant"
+            ],
+            "examples": [
+              "Our new principal is young and dynamic, and the whole school feels different.",
+              "Prices in this market are dynamic, so check again before you book."
+            ],
+            "historicalEvolution": "From French 'dynamique', from Greek 'dynamikos' (powerful), from 'dynamis' (power). It entered English in the early 1800s as a physics term about force; the sense of energetic and forceful in personality followed later in the century."
+          },
+          {
+            "term": "dynamic duo",
+            "chinese": "黄金搭档",
+            "ipa": "/daɪˈnæmɪk ˈduoʊ/",
+            "originalMeaning": "Two people who work together especially well and effectively; informal and often playful.",
+            "synonyms": [
+              "power couple",
+              "great team",
+              "perfect pair"
+            ],
+            "antonyms": [
+              "mismatched pair"
+            ],
+            "examples": [
+              "The two detectives became a dynamic duo, closing case after case.",
+              "My sister and I are a dynamic duo in the kitchen at Thanksgiving."
+            ],
+            "historicalEvolution": "Popularized as a nickname for Batman and Robin in American comics and the 1960s TV series; it then spread to any effective pair."
+          },
+          {
+            "term": "group dynamic",
+            "chinese": "团队关系；群体互动",
+            "ipa": "/ˈɡrup daɪˈnæmɪk/",
+            "originalMeaning": "The pattern of relationships, influence, and interaction within a group; also often plural 'group dynamics'.",
+            "synonyms": [
+              "team chemistry",
+              "interpersonal dynamics",
+              "the vibe"
+            ],
+            "antonyms": [
+              "individual behavior"
+            ],
+            "examples": [
+              "Adding one more person to the project totally changed the group dynamic.",
+              "The trip went fine, but the group dynamic was a little tense."
+            ],
+            "historicalEvolution": "'Group dynamics' was coined in American social psychology by Kurt Lewin in the 1940s; the singular 'dynamic' as a noun for relational patterns became common later in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "daɪ ˈnæ mɪk",
-          "fastIpa": "daɪˈnæmɪk",
-          "notes": "三音节，重音在第二音节 næ；首音节 dy 读 /daɪ/，别读成『代纳米克』逐字音。"
+          "slowIpa": "/daɪ.ˈnæ.mɪk/",
+          "fastIpa": "/daɪˈnæmɪk/",
+          "carefulSpeakerGuide": "Three syllables: dye-NAM-ik, stress on the second. First syllable 'dye' with a full diphthong; the stressed vowel is the 'a' of 'cat'. End with a clear k.",
+          "fastSpeechFeatures": [
+            "The first syllable may shorten slightly but keeps /aɪ/: /daɪˈnæmɪk/.",
+            "Final k is unreleased before a consonant: 'dynamic duo' /daɪˈnæmɪk̚ ˈduoʊ/."
+          ],
+          "intonationAndChunking": "In 'a dyNAMic TEAM' the noun takes the main stress. In 'the dyNAMic beTWEEN them' the stress stays on NAM.",
+          "keyDifference": "Stress NAM, not DY; and use /æ/, not /ɑ/ ('dai-NAH-mik')."
         },
-        "usageNotes": "海报标音元音字形失真，本卡按美式重标 daɪˈnæmɪk。dynamic 形容人是有活力，形容价格/系统是『动态变化的』，靠主语区分。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a countable noun",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "dynamic",
+              "explanation": "'very dynamic', 'more dynamic'. Used for people, places, markets, and systems. As a countable noun it means the pattern of interaction between people: 'the dynamic between them', 'family dynamics'. Word family: dynamically (adverb), dynamism (noun, energy)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an energetic young team leader stands at a whiteboard mid-gesture while five colleagues around a table laugh and jump in with ideas; medium-wide shot, bright open-plan office, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/daɪˈnæmɪk/"
       }
     },
     {
       "id": "14",
       "word": "shrewd",
       "chinese": "精明的",
-      "ipa": "ʃrud",
+      "ipa": "/ʃrud/",
       "image": "vocab/adaptability/14.webp",
       "analysis": {
+        "translation": "精明的；敏锐老练的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；本卡按美式读法 ʃrud 收录，海报标音漏掉了词头的 ʃ 音。",
+          "explanation": "Yes — Americans use 'shrewd' for someone with sharp practical judgment, especially in business or negotiation; it is slightly formal and can hint at calculation.",
           "evidence": [
-            "美国职场与商业报道的高频词，如 a shrewd investor、a shrewd negotiator",
-            "美式发音词头是 /ʃr/ 连读，美式词典标 ʃrud"
+            "Frequent in American business journalism: 'a shrewd investor', 'a shrewd negotiator', 'a shrewd move'.",
+            "It is usually admiring but can suggest self-interest, unlike neutral 'smart'.",
+            "In casual speech Americans may say 'savvy' or 'smart' instead.",
+            "Shared with British English."
           ]
         },
-        "antonyms": [
-          "naive",
-          "gullible",
-          "dull"
-        ],
-        "confusables": [
-          "screwed"
-        ],
-        "definition": "Having sharp judgment about people and situations, and using that judgment skillfully — often to gain an advantage over others.",
-        "examples": [
-          "He's a shrewd negotiator who never shows his hand too early.",
-          "That was a shrewd move — she sold the stock right before it dropped."
-        ],
-        "forms": [
-          "shrewder",
-          "shrewdest"
-        ],
-        "history": "来自中古英语 shrew（鼩鼱，也指泼妇、危险人物），shrewd 最早是『危险的、恶毒的』，后来语义软化为『精明的』——从『不好惹』变成『脑子快、会算计』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'shrewd' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "shrewd 里有个 shrew（鼩鼱）：小动物看着不起眼，却机灵又不好惹——精明的人就是这种『不好惹的机灵』。",
-        "pronunciation": {
-          "slowIpa": "ʃrud",
-          "fastIpa": "ʃrud",
-          "notes": "只有一个音节；词头 ʃr 连读，别读成『什鲁德』两个音节；海报标音漏了开头的 ʃ。"
-        },
-        "register": {
-          "explanation": "中性偏褒的常用词，职场和商业语境里夸人精明能干时很常见；是否带贬义看上下文。",
-          "level": "中性"
-        },
-        "sense": "Sharp, clever, and good at judging situations — with a hint of calculating self-interest underneath.",
-        "synonyms": [
-          "astute",
-          "savvy"
-        ],
-        "usageNotes": "⚠️ 海报 gloss 印作「敏锐的」不准，本卡已订正为「精明的」——shrewd 指判断精明、会算计，不只是感官敏锐。海报标音漏了开头的 /ʃ/，本卡按美式重标 ʃrud。shrewd 在日常美语里多为褒义（精明干练，如 a shrewd businessman），是否带『会算计』的贬义要靠上下文。",
-        "wordFamily": [
+        "terms": [
           {
-            "word": "shrewdness",
-            "pos": "noun",
-            "chinese": "精明"
+            "term": "shrewd",
+            "chinese": "精明的；有眼光的",
+            "ipa": "/ʃrud/",
+            "originalMeaning": "Having sharp practical judgment about people and situations, and using it effectively, often to one's own advantage. Slightly formal; generally admiring.",
+            "synonyms": [
+              "astute",
+              "savvy",
+              "canny",
+              "sharp"
+            ],
+            "antonyms": [
+              "naive",
+              "gullible",
+              "foolish"
+            ],
+            "examples": [
+              "She's a shrewd negotiator and never accepts the first offer.",
+              "Buying the building before the neighborhood took off was a shrewd move."
+            ],
+            "historicalEvolution": "From Middle English 'shrewed' (wicked, malicious), from 'shrew' (a malicious person). The meaning softened over centuries, through 'cunning' to the current 'clever and astute' by the 1500s and 1600s."
           },
           {
-            "word": "shrewdly",
-            "pos": "adverb",
-            "chinese": "精明地"
+            "term": "a shrewd move",
+            "chinese": "高明的一招",
+            "ipa": "/ə ˈʃrud ˈmuv/",
+            "originalMeaning": "A clever, well-judged action that brings an advantage, especially in business, politics, or games.",
+            "synonyms": [
+              "a smart move",
+              "a savvy decision",
+              "a clever play"
+            ],
+            "antonyms": [
+              "a blunder",
+              "a bad call"
+            ],
+            "examples": [
+              "Locking in the price before the shortage was a shrewd move.",
+              "Signing the young pitcher early turned out to be a shrewd move."
+            ],
+            "historicalEvolution": "Combines 'shrewd' with 'move' in its sense of an action in a game or strategy, common in 20th-century American sports and business writing."
+          },
+          {
+            "term": "a shrewd judge of character",
+            "chinese": "善于识人的人",
+            "ipa": "/ə ˈʃrud ˈdʒʌdʒ əv ˈkɛrəktɚ/",
+            "originalMeaning": "A person who is good at quickly sizing up what other people are really like.",
+            "synonyms": [
+              "a good judge of character",
+              "perceptive",
+              "people-smart"
+            ],
+            "antonyms": [
+              "a poor judge of character",
+              "easily fooled"
+            ],
+            "examples": [
+              "My grandmother was a shrewd judge of character and never trusted that guy.",
+              "Good recruiters are shrewd judges of character."
+            ],
+            "historicalEvolution": "Builds on 'a good judge of character', a set phrase from the 1800s; 'shrewd' adds the idea of sharp, unsentimental insight."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈʃrud/",
+          "fastIpa": "/ʃrud/",
+          "carefulSpeakerGuide": "One syllable: SHROOD. Go straight from 'sh' to the American r without a vowel between them, use the long 'oo' of 'food', and voice the final d.",
+          "fastSpeechFeatures": [
+            "Final d is unreleased before a consonant: 'shrewd move' /ʃrud̚ muv/.",
+            "The vowel is slightly longer before the voiced d."
+          ],
+          "intonationAndChunking": "In 'a SHREWD MOVE' both words are stressed, with the fall on MOVE. Alone: SHREWD↘.",
+          "keyDifference": "No vowel between sh and r ('shu-rood'), and do not devoice the d into t."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "shrewd",
+              "explanation": "Comparative 'shrewder', superlative 'shrewdest'. Used for people ('a shrewd lawyer') and their decisions ('a shrewd investment'). Word family: shrewdly (adverb), shrewdness (noun). Unrelated in modern meaning to 'shrew' (a small animal, or an old insult for a bad-tempered woman)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a confident older businesswoman across a negotiating table watches her counterpart closely with a faint knowing smile, fingers steepled, papers between them; medium close shot, warm boardroom lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/ʃrud/"
       }
     },
     {
       "id": "15",
       "word": "agile",
       "chinese": "敏捷的",
-      "ipa": "ˈædʒəl",
+      "ipa": "/ˈædʒl̩/",
       "image": "vocab/adaptability/15.webp",
       "analysis": {
-        "sense": "Able to move quickly and easily, or to change direction fast.",
-        "definition": "Quick and light in movement; in business it also describes teams that adapt fast and work in short cycles instead of one big plan.",
-        "examples": [
-          "The cat is agile and lands on its feet every time.",
-          "An agile team can change direction in a week."
-        ],
-        "forms": [
-          "more agile",
-          "most agile"
-        ],
-        "wordFamily": [
-          {
-            "word": "agility",
-            "pos": "noun",
-            "chinese": "敏捷；灵活性"
-          },
-          {
-            "word": "agilely",
-            "pos": "adverb",
-            "chinese": "敏捷地"
-          }
-        ],
-        "synonyms": [
-          "nimble",
-          "quick"
-        ],
-        "antonyms": [
-          "clumsy",
-          "slow"
-        ],
-        "confusables": [
-          "fragile"
-        ],
-        "history": "源自拉丁语 agilis（敏捷的、易动的），来自 agere（做、驱动）；本义是『动得快』。",
-        "mnemonic": "agile 里有 age 的影子却一点不老：动得快，就是敏捷。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'agile' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性常用词；运动语境指身手敏捷，软件行业 agile 是『敏捷开发』的固定术语。"
-        },
+        "translation": "敏捷的；灵活的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国软件行业 Agile 是方法论专名，日常也说 agile athlete。",
+          "explanation": "Yes — Americans use 'agile' for quick, light movement and, very often in business and tech, for teams that adapt fast; the American pronunciation rhymes with 'fragile' in GA, /ˈædʒəl/, unlike British /ˈædʒaɪl/.",
           "evidence": [
-            "美国软件行业 Agile development",
-            "体育语境 an agile player"
+            "Sports coverage praises an 'agile' athlete; pet owners talk about 'dog agility' courses.",
+            "In American tech companies 'Agile' (capitalized) names a software development method with sprints and stand-ups.",
+            "Business writing calls companies 'agile' when they pivot quickly.",
+            "Pronunciation differs: GA /ˈædʒəl/ versus British /ˈædʒaɪl/."
           ]
         },
+        "terms": [
+          {
+            "term": "agile",
+            "chinese": "敏捷的；灵活应变的",
+            "ipa": "/ˈædʒəl/",
+            "originalMeaning": "Able to move quickly and easily; of a mind or organization, able to think or adapt quickly to change. Neutral; common in sports and business.",
+            "synonyms": [
+              "nimble",
+              "quick",
+              "nimble-footed",
+              "adaptable"
+            ],
+            "antonyms": [
+              "clumsy",
+              "sluggish",
+              "rigid"
+            ],
+            "examples": [
+              "The goalie is surprisingly agile for someone his size.",
+              "Smaller companies tend to be more agile than big corporations."
+            ],
+            "historicalEvolution": "From French 'agile', from Latin 'agilis' (nimble), from 'agere' (to do, drive). It entered English in the late 1500s; the business sense spread after the 2001 'Agile Manifesto' for software development."
+          },
+          {
+            "term": "an agile mind",
+            "chinese": "思维敏捷",
+            "ipa": "/ən ˈædʒəl ˈmaɪnd/",
+            "originalMeaning": "A mind that thinks quickly and shifts easily between ideas or approaches.",
+            "synonyms": [
+              "a quick mind",
+              "a nimble mind",
+              "quick wits"
+            ],
+            "antonyms": [
+              "a slow mind",
+              "a rigid mind"
+            ],
+            "examples": [
+              "Debate team rewards an agile mind more than a big vocabulary.",
+              "Even at eighty, he has an agile mind and loves crossword puzzles."
+            ],
+            "historicalEvolution": "A figurative extension of physical agility, found in English since the 1600s and common in modern praise of quick thinkers."
+          },
+          {
+            "term": "Agile development",
+            "chinese": "敏捷开发",
+            "ipa": "/ˈædʒəl dɪˈvɛləpmənt/",
+            "originalMeaning": "A software development method that delivers work in short cycles called sprints, with frequent feedback and adjustment instead of one long fixed plan.",
+            "synonyms": [
+              "Scrum",
+              "iterative development"
+            ],
+            "antonyms": [
+              "waterfall development"
+            ],
+            "examples": [
+              "Our team switched to Agile development, so now we ship updates every two weeks.",
+              "In Agile development, the daily stand-up meeting keeps everyone in sync."
+            ],
+            "historicalEvolution": "Named in the 'Manifesto for Agile Software Development', written by seventeen developers in Utah in 2001; it became standard vocabulary in American tech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæ dʒəl",
-          "fastIpa": "ˈædʒəl",
-          "notes": "两音节，重音在第一音节；g 读 /dʒ/，词尾弱化成 /əl/，别读成『阿吉尔』。"
+          "slowIpa": "/ˈæ.dʒəl/",
+          "fastIpa": "/ˈædʒl̩/",
+          "carefulSpeakerGuide": "Two syllables: AJ-ul, stress on the first. Use the 'a' of 'cat'. In American English the second syllable is a weak 'ul', not 'aisle'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a syllabic dark l: /ˈædʒl̩/.",
+            "The British variant /ˈædʒaɪl/ is heard in some American tech settings but /ˈædʒəl/ is standard GA."
+          ],
+          "intonationAndChunking": "In 'surPRISingly AGile↘' the fall lands on AG. In 'an AGile MIND' MIND carries the main stress.",
+          "keyDifference": "Say /ˈædʒəl/ like 'fragile', not 'a-JAIL' or 'AH-jile'."
         },
-        "usageNotes": "海报标音漏了词尾弱化元音，本卡按美式重标 ˈædʒəl。agile 是动作/反应敏捷，与 alert（警觉注意）分工不同。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "agile",
+              "explanation": "'very agile', 'more agile'. Used for bodies, minds, teams, and companies. Capitalized 'Agile' is a proper noun or adjective for the software method ('an Agile team'). Word family: agility (noun), agilely (adverb, rare)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young soccer player changes direction sharply, cutting past a defender on a grass field, body low and balanced; medium action shot, late-afternoon sunlight, slight motion blur on the ball. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈædʒl̩/"
       }
     },
     {
       "id": "16",
       "word": "spontaneous",
       "chinese": "自发的；自然随性的",
-      "ipa": "spɑnˈteɪniəs",
+      "ipa": "/spɑnˈteɪnjəs/",
       "image": "vocab/adaptability/16.webp",
       "analysis": {
-        "sense": "Happening naturally, without planning or being forced.",
-        "definition": "Done on the spur of the moment because you feel like it, not because it was scheduled; also describing a person who is natural and unforced.",
-        "examples": [
-          "We took a spontaneous road trip on Saturday.",
-          "Her spontaneous laugh made everyone relax."
-        ],
-        "forms": [
-          "more spontaneous",
-          "most spontaneous"
-        ],
-        "wordFamily": [
-          {
-            "word": "spontaneity",
-            "pos": "noun",
-            "chinese": "自发性；自然随性"
-          },
-          {
-            "word": "spontaneously",
-            "pos": "adverb",
-            "chinese": "自发地；自然地"
-          }
-        ],
-        "synonyms": [
-          "impulsive",
-          "unplanned"
-        ],
-        "antonyms": [
-          "planned",
-          "forced"
-        ],
-        "confusables": [
-          "simultaneous"
-        ],
-        "history": "源自拉丁语 spontaneus（自愿的），来自 sponte（自愿地）；本义是『出于自愿』，引申为没计划、自然发生。",
-        "mnemonic": "spontaneous 像没排练的即兴：想到就做，自然不做作。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'spontaneous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性常用词，日常夸人随性、形容临时起意的活动都常用。"
-        },
+        "translation": "自发的；随性的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常 a spontaneous trip / spontaneous decision 是固定搭配。",
+          "explanation": "Yes — Americans use 'spontaneous' for unplanned actions and for people who like acting on impulse; it is common in conversation and dating profiles.",
           "evidence": [
-            "美国日常 a spontaneous road trip",
-            "夸人 she's fun and spontaneous"
+            "Everyday phrases: 'a spontaneous road trip', 'Let's be spontaneous', 'I'm not very spontaneous'.",
+            "Dating profiles and personality descriptions list 'spontaneous' as a positive trait.",
+            "Formal uses include 'spontaneous applause' and medical 'spontaneous recovery'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "spontaneous",
+            "chinese": "自发的；随性的",
+            "ipa": "/spɑnˈteɪniəs/",
+            "originalMeaning": "Happening or done naturally on impulse, without planning or outside prompting; of a person, inclined to act this way. Neutral to positive.",
+            "synonyms": [
+              "impulsive",
+              "unplanned",
+              "impromptu",
+              "spur-of-the-moment"
+            ],
+            "antonyms": [
+              "planned",
+              "calculated",
+              "premeditated"
+            ],
+            "examples": [
+              "We made a spontaneous decision to drive to the coast for the weekend.",
+              "He's not very spontaneous; he likes every vacation planned to the hour."
+            ],
+            "historicalEvolution": "From Late Latin 'spontaneus' (willing, of one's own accord), from 'sponte' (voluntarily). It entered English in the mid-1600s; describing a person as impulsive and fun is a later, especially 20th-century, use."
+          },
+          {
+            "term": "spontaneity",
+            "chinese": "自发性；随性",
+            "ipa": "/ˌspɑntəˈneɪəti/",
+            "originalMeaning": "The quality of acting naturally and on impulse rather than following a plan.",
+            "synonyms": [
+              "impulsiveness",
+              "naturalness",
+              "freedom"
+            ],
+            "antonyms": [
+              "rigidity",
+              "predictability",
+              "calculation"
+            ],
+            "examples": [
+              "Having kids took a lot of the spontaneity out of our weekends.",
+              "The best part of improv is its spontaneity."
+            ],
+            "historicalEvolution": "Formed in English in the 1600s from 'spontaneous' on the model of words like 'simultaneity'; the pronunciation /-ˈneɪəti/ and /-ˈniəti/ are both used in America."
+          },
+          {
+            "term": "spontaneous applause",
+            "chinese": "自发的掌声",
+            "ipa": "/spɑnˈteɪniəs əˈplɔz/",
+            "originalMeaning": "Clapping that breaks out naturally, without being prompted or planned.",
+            "synonyms": [
+              "unprompted applause",
+              "an ovation"
+            ],
+            "antonyms": [
+              "polite applause",
+              "prompted applause"
+            ],
+            "examples": [
+              "When the soldier walked into the gym, the crowd burst into spontaneous applause.",
+              "The line drew spontaneous applause in the middle of the speech."
+            ],
+            "historicalEvolution": "A standard collocation in English reporting since the 1800s, using 'spontaneous' in its original sense of arising of its own accord."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "spɑn ˈteɪ ni əs",
-          "fastIpa": "spɑnˈteɪniəs",
-          "notes": "四音节，重音在第二音节 teɪ；首音节 spon 读 /spɑn/，词尾 -eous 弱化成 /iəs/。"
+          "slowIpa": "/spɑn.ˈteɪ.ni.əs/",
+          "fastIpa": "/spɑnˈteɪnjəs/",
+          "carefulSpeakerGuide": "Four syllables: spahn-TAY-nee-us, stress on the second. The p after s is unaspirated. The stressed vowel is 'ay' as in 'day'.",
+          "fastSpeechFeatures": [
+            "The last two syllables merge: /-niəs/ becomes /-njəs/.",
+            "The t after n is fully pronounced here because it begins the stressed syllable."
+          ],
+          "intonationAndChunking": "In 'a sponTANeous TRIP' the noun takes the main stress, with a strong beat on TAY.",
+          "keyDifference": "Stress TAY, not SPON; avoid 'SPON-ta-nus'."
         },
-        "usageNotes": "⚠️ 海报 gloss『临场反应自然的』只覆盖一个侧面，本卡订正为『自发的；自然随性的』。海报标音元音字形失真，本卡按美式重标 spɑnˈteɪniəs。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "spontaneous",
+              "explanation": "'very spontaneous', 'more spontaneous'. Used for events ('spontaneous applause') and people ('She's spontaneous'). Word family: spontaneously (adverb), spontaneity (noun). Common error: spelling it 'spontanious'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young couple laughs as they pull over on a coastal highway and run toward the beach with their shoes in hand, the car doors left open; wide shot, golden-hour sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/spɑnˈteɪnjəs/"
       }
     },
     {
       "id": "17",
       "word": "perceptive",
       "chinese": "感知力强有洞察力的",
-      "ipa": "pɚˈsɛptɪv",
+      "ipa": "/pɚˈsɛptɪv/",
       "image": "vocab/adaptability/17.webp",
       "analysis": {
-        "sense": "Quick to notice and understand things that others miss.",
-        "definition": "Having sharp insight into people and situations; a perceptive comment shows you understood what was really going on beneath the surface.",
-        "examples": [
-          "She's perceptive — she noticed he was upset before he said a word.",
-          "That was a perceptive question."
-        ],
-        "forms": [
-          "more perceptive",
-          "most perceptive"
-        ],
-        "wordFamily": [
-          {
-            "word": "perceive",
-            "pos": "verb",
-            "chinese": "察觉；理解"
-          },
-          {
-            "word": "perception",
-            "pos": "noun",
-            "chinese": "感知；洞察"
-          }
-        ],
-        "synonyms": [
-          "insightful"
-        ],
-        "antonyms": [
-          "unperceptive",
-          "oblivious"
-        ],
-        "confusables": [],
-        "history": "由 perceive（源自拉丁语 percipere『完全抓住、领会』）加 -ive 构成；本义是『抓得住细节』，引申为有洞察力。",
-        "mnemonic": "perceptive 是 per（完全）+ ceive（抓住）：细节全抓住，就是洞察力强。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'perceptive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式，夸人洞察力、评论见解独到时常用。"
-        },
+        "translation": "有洞察力的；感觉敏锐的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国书评与职场反馈里 a perceptive analysis 是固定褒义搭配。",
+          "explanation": "Yes — Americans use 'perceptive' for someone who notices and understands things others miss, especially feelings and hidden meanings; it is slightly formal praise.",
           "evidence": [
-            "美国书评 a perceptive analysis",
-            "日常夸人 she's very perceptive"
+            "Common in American reviews and teacher comments: 'a perceptive essay', 'a perceptive question'.",
+            "Used about emotional insight: 'Kids are very perceptive; they know when something's wrong.'",
+            "In casual speech Americans may say 'picks up on things' or 'reads people well'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "perceptive",
+            "chinese": "有洞察力的；敏锐的",
+            "ipa": "/pɚˈsɛptɪv/",
+            "originalMeaning": "Quick to notice and understand things, especially people's feelings or the deeper meaning of a situation. Slightly formal, positive.",
+            "synonyms": [
+              "insightful",
+              "astute",
+              "observant",
+              "intuitive"
+            ],
+            "antonyms": [
+              "oblivious",
+              "obtuse",
+              "imperceptive"
+            ],
+            "examples": [
+              "Kids are more perceptive than adults think; my daughter knew we were worried.",
+              "That was a really perceptive question about the company's real motives."
+            ],
+            "historicalEvolution": "From Latin 'perceptus', past participle of 'percipere' (to seize, understand), plus '-ive'. It is recorded from the 1600s; the sense of having keen insight became the main one in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɚ ˈsɛp tɪv",
-          "fastIpa": "pɚˈsɛptɪv",
-          "notes": "三音节，重音在第二音节 sɛp；首音节 per 弱化成卷舌的 /pɚ/，别读成『珀赛普提五』。"
+          "slowIpa": "/pɚ.ˈsɛp.tɪv/",
+          "fastIpa": "/pɚˈsɛptɪv/",
+          "carefulSpeakerGuide": "Three syllables: per-SEP-tiv, stress on the second. The first syllable is a weak r-colored 'per'. Pronounce both p and t in 'pt', and voice the final v.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /pɚ/.",
+            "The p before t is unreleased: /pɚˈsɛp̚tɪv/."
+          ],
+          "intonationAndChunking": "In 'a REALly perCEPtive QUEStion' QUESTION takes the main stress and SEP a strong beat.",
+          "keyDifference": "Stress SEP and keep 'per' short; avoid 'PUR-sep-tif'."
         },
-        "usageNotes": "海报标音把首音节写成 per 的近似形，本卡按美式重标 pɚˈsɛptɪv。perceptive 强调看透本质，比 observant（观察仔细）更进一层。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "perceptive",
+              "explanation": "'very perceptive', 'more perceptive'. Used for people and their remarks ('a perceptive comment'). Pattern: 'perceptive about + noun' or 'It was perceptive of you to notice'. Word family: perceive (verb), perception (noun), perceptively (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a family dinner table, a young girl looks closely at her quietly upset mother and gently puts a hand on her arm while others keep chatting; medium shot, warm evening indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pɚˈsɛptɪv/"
       }
     },
     {
       "id": "18",
       "word": "observant",
       "chinese": "观察敏锐的",
-      "ipa": "əbˈzɝvənt",
+      "ipa": "/əbˈzɝvənt/",
       "image": "vocab/adaptability/18.webp",
       "analysis": {
-        "sense": "Good at noticing details and what is happening around you.",
-        "definition": "Watching carefully and picking up small signs others overlook; an observant person remembers faces, changes, and little clues.",
-        "examples": [
-          "He's observant — he noticed the new painting right away.",
-          "An observant driver sees the cyclist early."
-        ],
-        "forms": [
-          "more observant",
-          "most observant"
-        ],
-        "wordFamily": [
-          {
-            "word": "observe",
-            "pos": "verb",
-            "chinese": "观察；注意到"
-          },
-          {
-            "word": "observation",
-            "pos": "noun",
-            "chinese": "观察；观察结果"
-          }
-        ],
-        "synonyms": [
-          "attentive",
-          "watchful"
-        ],
-        "antonyms": [
-          "inattentive"
-        ],
-        "confusables": [],
-        "history": "由 observe（源自拉丁语 observare『守着看、留意』）加 -ant 构成；本义是『一直盯着看』，引申为观察敏锐。",
-        "mnemonic": "observant 里有 observe（观察）：眼睛一直在工作，就是观察敏锐。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'observant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性常用词，夸人细心、眼尖时常用；也可指遵守宗教习俗，靠语境区分。"
-        },
+        "translation": "观察敏锐的；善于观察的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常夸孩子 observant 是指观察力强。",
+          "explanation": "Yes — 'observant' is the normal American word for someone who notices details; note it also means strictly following religious practice, as in 'an observant Jew'.",
           "evidence": [
-            "美国日常 an observant child",
-            "驾驶安全语境 an observant driver"
+            "Common praise in American speech: 'You're very observant' when someone notices a haircut or a small change.",
+            "Detective shows and parenting talk use it for people who pick up small clues.",
+            "In religious contexts it means practicing the rules faithfully, a common sense in American news.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "observant",
+            "chinese": "观察敏锐的",
+            "ipa": "/əbˈzɝvənt/",
+            "originalMeaning": "Quick to notice details and changes in one's surroundings; separately, carefully following the rules of a religion. Neutral, positive.",
+            "synonyms": [
+              "attentive",
+              "perceptive",
+              "watchful",
+              "eagle-eyed"
+            ],
+            "antonyms": [
+              "unobservant",
+              "oblivious",
+              "inattentive"
+            ],
+            "examples": [
+              "You're so observant; nobody else noticed I'd painted the door.",
+              "An observant passenger spotted smoke and alerted the flight attendant."
+            ],
+            "historicalEvolution": "From French 'observant', from Latin 'observare' (to watch, heed). In the 1400s it meant diligent in observing rules or rites; the sense of quick to notice details became common by the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "əb ˈzɝ vənt",
-          "fastIpa": "əbˈzɝvənt",
-          "notes": "三音节，重音在第二音节 zɝ，是卷舌元音；首尾元音都弱化成 /ə/。"
+          "slowIpa": "/əb.ˈzɝ.vənt/",
+          "fastIpa": "/əbˈzɝvənt/",
+          "carefulSpeakerGuide": "Three syllables: ub-ZUR-vunt, stress on the second. The s is a z sound. Use the r-colored 'ur' of 'bird', then a voiced v, not w.",
+          "fastSpeechFeatures": [
+            "Final t is often glottalized or dropped after n: /əbˈzɝvən(t)/.",
+            "The first syllable is a weak /əb/."
+          ],
+          "intonationAndChunking": "'You're so obSERVant↘' falls on ZUR.",
+          "keyDifference": "Use z and v: 'ob-ZUR-vunt', not 'ob-SER-wunt'."
         },
-        "usageNotes": "海报标音首尾元音字形失真，本卡按美式重标 əbˈzɝvənt。observant 也可指『遵守宗教习俗的』（observant Jew），本条取观察敏锐义。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "observant",
+              "explanation": "'very observant', 'more observant'. Mostly predicative ('She's observant') or before people nouns. Pattern: 'observant of + noun' is formal. Word family: observe (verb), observation (noun), observer (noun), observance (noun, religious practice)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a boy crouches on a park path studying a line of ants carrying crumbs while his distracted father looks at his phone behind him; close-medium shot at child height, soft afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əbˈzɝvənt/"
       }
     },
     {
       "id": "19",
       "word": "composed",
       "chinese": "镇静的",
-      "ipa": "kəmˈpoʊzd",
+      "ipa": "/kəmˈpoʊzd/",
       "image": "vocab/adaptability/19.webp",
       "analysis": {
-        "sense": "Calm and in control of your feelings, even under pressure.",
-        "definition": "Showing a steady, collected manner when things go wrong; a composed speaker does not panic, rush, or lose their train of thought.",
-        "examples": [
-          "She stayed composed during the emergency.",
-          "He gave a composed answer to a tough question."
-        ],
-        "forms": [
-          "more composed",
-          "most composed"
-        ],
-        "wordFamily": [
-          {
-            "word": "compose",
-            "pos": "verb",
-            "chinese": "组成；使镇静"
-          },
-          {
-            "word": "composure",
-            "pos": "noun",
-            "chinese": "镇静；沉着"
-          }
-        ],
-        "synonyms": [
-          "calm",
-          "collected"
-        ],
-        "antonyms": [
-          "flustered",
-          "panicky"
-        ],
-        "confusables": [
-          "compost"
-        ],
-        "history": "源自拉丁语 componere（把东西放在一起、整理好）；『整理好自己』引申为镇静沉着，名词 composure 同源。",
-        "mnemonic": "composed 是把自己 compose（整理）好了：心里不乱，就是镇静。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about adaptability showing the English word 'composed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式，形容临场表现、演讲状态时常用。"
-        },
+        "translation": "镇静的；沉着的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻与职场语境 stay composed 是固定说法。",
+          "explanation": "Yes — Americans use 'composed' for someone who stays calm and controlled under pressure; it is slightly formal, and casual speech prefers 'calm', 'cool', or 'keeping it together'.",
           "evidence": [
-            "美国新闻 stay composed under pressure",
-            "演讲评价 a composed speaker"
+            "Common in American sports and news writing: 'She looked composed at the free-throw line', 'a composed statement'.",
+            "The set phrase 'calm, cool, and collected' covers the same idea in casual American speech.",
+            "The verb phrase 'compose yourself' is a standard way to say regain calm.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "composed",
+            "chinese": "镇静的；沉着的",
+            "ipa": "/kəmˈpoʊzd/",
+            "originalMeaning": "Calm and in control of one's feelings and behavior, especially in a stressful situation. Slightly formal; often used in sports and news reporting.",
+            "synonyms": [
+              "calm",
+              "collected",
+              "poised",
+              "self-possessed"
+            ],
+            "antonyms": [
+              "flustered",
+              "rattled",
+              "agitated"
+            ],
+            "examples": [
+              "Despite the hostile questions, the senator stayed composed throughout the hearing.",
+              "The rookie quarterback looked composed in the final two minutes."
+            ],
+            "historicalEvolution": "Past participle of 'compose', from French 'composer' (to put together), influenced by Latin 'componere'. The sense of being calm, literally 'put together, settled', dates from the early 1600s."
+          },
+          {
+            "term": "compose yourself",
+            "chinese": "使自己镇定下来",
+            "ipa": "/kəmˈpoʊz jɚˈsɛlf/",
+            "originalMeaning": "To regain control of your emotions after being upset, shocked, or overexcited.",
+            "synonyms": [
+              "pull yourself together",
+              "collect yourself",
+              "calm down"
+            ],
+            "antonyms": [
+              "fall apart",
+              "lose it",
+              "break down"
+            ],
+            "examples": [
+              "She took a deep breath to compose herself before walking on stage.",
+              "Give me a minute to compose myself; that news caught me off guard."
+            ],
+            "historicalEvolution": "The reflexive use of 'compose' meaning to calm or settle oneself is recorded from the 1600s and remains standard in formal and written American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kəm ˈpoʊzd",
-          "fastIpa": "kəmˈpoʊzd",
-          "notes": "两音节，重音在第二音节 poʊzd；o 读双元音 /oʊ/，词尾 -ed 读 /d/ 并入音节。"
+          "slowIpa": "/kəm.ˈpoʊzd/",
+          "fastIpa": "/kəmˈpoʊzd/",
+          "carefulSpeakerGuide": "Two syllables: kum-POHZD, stress on the second. The first syllable is a weak 'kum'. The stressed vowel is the diphthong 'oh', and the ending is a voiced z plus d.",
+          "fastSpeechFeatures": [
+            "The final d is often weak or unreleased: /kəmˈpoʊz(d)/.",
+            "Before a consonant, as in 'composed throughout', the d may be barely audible."
+          ],
+          "intonationAndChunking": "In 'she STAYED comPOSED↘' the fall lands on POHZ. In 'calm and comPOSED' the last word carries the focus.",
+          "keyDifference": "Use a voiced z and keep the final d: 'com-POZED', not 'com-POST'."
         },
-        "usageNotes": "海报标音首音节元音字形失真、双元音写成 o，本卡按美式重标 kəmˈpoʊzd。composed 强调压力下不乱，比 calm 多一层『控制得住』。"
+        "grammar": {
+          "structure": "Adjective (past-participle form, gradable)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "composed",
+              "explanation": "Formed from the past participle of 'compose' but used as an adjective: 'stay / remain / look composed'. Gradable: 'very composed', 'more composed'. Do not confuse with 'composed of' (made up of), a separate verb use. Word family: composure (noun), compose oneself (verb phrase)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young pilot in uniform sits calmly in the cockpit with steady hands on the controls during heavy turbulence, warning lights glowing softly, face focused and relaxed; medium close shot, dim cockpit light with stormy clouds through the windshield. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or legible text.",
+        "naturalSpeechIpa": "/kəmˈpoʊzd/"
       }
     }
   ]

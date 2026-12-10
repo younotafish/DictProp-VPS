@@ -10,1245 +10,2000 @@
   "words": [
     {
       "analysis": {
+        "translation": "不可能；没门儿；不会吧",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'No way!' is one of the most common spoken reactions in American English, used both for disbelief and for flat refusal; it is shared with British English but especially frequent in the US.",
           "evidence": [
-            "美剧和好莱坞电影中的高频感叹",
-            "源自美国青年口语并全球流行的典型例子"
-          ],
-          "explanation": "独立感叹句的 No way! 是美式口语的标志用法，后传遍世界；美国人听到好消息或坏消息都会脱口而出。",
-          "status": "american"
+            "As disbelief it reacts to surprising news and is often paired with 'Seriously?' or 'Are you kidding?'.",
+            "As refusal it is blunt and informal; in a meeting or with a customer Americans soften it to 'I'm afraid that won't work.'",
+            "'There's no way (that)…' is the standard full-sentence form for saying something is impossible."
+          ]
         },
-        "antonyms": [
-          "definitely",
-          "absolutely",
-          "of course"
+        "terms": [
+          {
+            "term": "no way",
+            "chinese": "不可能；没门儿；不会吧",
+            "ipa": "/ˌnoʊ ˈweɪ/",
+            "originalMeaning": "An exclamation meaning 'that cannot be true' (surprise, often pleased) or 'absolutely not' (refusal). Informal; tone decides which.",
+            "synonyms": [
+              "you're kidding",
+              "seriously?",
+              "absolutely not",
+              "not a chance"
+            ],
+            "antonyms": [
+              "sure",
+              "of course",
+              "definitely"
+            ],
+            "examples": [
+              "You got tickets to the finals? No way!",
+              "He asked if he could borrow my car for the weekend, and I said no way."
+            ],
+            "historicalEvolution": "Built from 'no' and 'way' in the old sense 'means, manner'; 'by no way' meant 'by no means' in Middle English. The short exclamation 'No way!' became common in American speech in the 1960s–70s."
+          },
+          {
+            "term": "there's no way",
+            "chinese": "绝不可能",
+            "ipa": "/ˌðɛrz ˌnoʊ ˈweɪ/",
+            "originalMeaning": "Used before a clause to say that something is impossible or will certainly not happen: 'There's no way we'll finish by Friday.'",
+            "synonyms": [
+              "it's impossible that",
+              "there's no chance"
+            ],
+            "antonyms": [
+              "there's a good chance"
+            ],
+            "examples": [
+              "There's no way I'm getting up at five on a Saturday.",
+              "There's no way this couch fits through that door."
+            ],
+            "historicalEvolution": "An extension of 'no way' meaning 'no means, no possible route'; the pattern 'there is no way to…' is centuries old, while the casual 'there's no way + clause' grew in twentieth-century speech."
+          },
+          {
+            "term": "no way, José",
+            "chinese": "没门儿；想都别想",
+            "ipa": "/ˌnoʊ ˈweɪ hoʊˈzeɪ/",
+            "originalMeaning": "A playful, rhyming way of saying 'absolutely not.' Jokey and a little dated; mostly used with kids or among friends.",
+            "synonyms": [
+              "not a chance",
+              "forget it"
+            ],
+            "antonyms": [
+              "you bet"
+            ],
+            "examples": [
+              "Candy before dinner? No way, José.",
+              "My brother wanted me to drive him to the airport at 4 a.m., and I told him no way, José."
+            ],
+            "historicalEvolution": "An American rhyming expansion of 'no way,' recorded from the late 1970s; 'José' adds only the rhyme and refers to no one."
+          }
         ],
-        "confusables": [
-          "noway"
-        ],
-        "definition": "Used to express disbelief ('I can't believe it!') or emphatic refusal ('under no circumstances'), depending on tone and context.",
-        "examples": [
-          "No way! You actually met her in person?",
-          "There's no way I'm working another weekend."
-        ],
-        "forms": [],
-        "history": "no way 字面是『没有路、没有办法』；作独立感叹句的『不可能！』在 20 世纪后半叶的美国口语里流行起来，80–90 年代经影视和青年文化传遍全球。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'no way' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "把 no way 想成一堵墙：『没门儿』——路被堵死，就是不可能；惊讶和拒绝都是这堵墙。",
         "pronunciation": {
-          "fastIpa": "noʊ ˈweɪ",
-          "notes": "两个词都重读，语调上扬表示惊讶、下降表示拒绝；way 的尾音别吞。",
-          "slowIpa": "noʊ ˈweɪ"
+          "slowIpa": "/ˌnoʊ ˈweɪ/",
+          "fastIpa": "/noʊ ˈweɪ/",
+          "carefulSpeakerGuide": "no-WAY: two syllables, stress on WAY. Both vowels are gliding diphthongs: 'no' ends in an oh-oo glide, 'way' in an eh-ee glide. Start 'way' with rounded lips (w), not with teeth on the lip (v).",
+          "fastSpeechFeatures": [
+            "'no' links straight into 'way' with no break; the oʊ glide flows into the w.",
+            "In disbelief the vowel of 'way' is often stretched on a rising-falling pitch."
+          ],
+          "intonationAndChunking": "One chunk with the peak on WAY. Disbelief: a high rise-fall, often drawn out (no WAAAY!). Refusal: short, flat and falling (no WAY.).",
+          "keyDifference": "Make 'way' a true w with rounded lips and a full eh-ee glide; a v sound or a flat 'weh' sounds foreign."
         },
-        "register": {
-          "explanation": "纯口语感叹，语气强烈；正式场合应换用 That's impossible 或 I can't believe it。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Fixed interjection phrase (determiner + noun); also 'there's no way + clause'.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "no way",
+              "explanation": "Used alone as a complete reply. To make a full sentence, use 'There's no way (that) + clause' or 'No way am I…' (with inversion after the negative). Not 'It's no way'."
+            }
+          ]
         },
-        "sense": "A strong exclamation of disbelief or refusal: 'that's impossible!' or 'absolutely not!'",
-        "synonyms": [
-          "impossible",
-          "no chance",
-          "not a chance"
-        ],
-        "usageNotes": "同一个 No way! 靠语气分褒贬：升调是『不会吧！』（惊讶），降调加摇头是『想都别想』（拒绝）；There's no way 加从句是更完整的说法。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman on a couch staring at her phone, mouth open and one hand pressed to her cheek in happy disbelief, while a friend beside her grins; medium shot, warm evening lamplight. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/noʊ ˈweɪ/"
       },
       "chinese": "不可能",
       "id": "01",
       "image": "vocab/everyday-fillers/01.webp",
-      "ipa": "noʊ ˈweɪ",
+      "ipa": "/noʊ ˈweɪ/",
       "word": "no way"
     },
     {
       "analysis": {
+        "translation": "快点；得了吧；加油",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'Come on' is an everyday American phrase for urging (hurry up, try), encouraging, and protesting ('you can't be serious'); the meaning lives in the tone.",
           "evidence": [
-            "美国日常对话中的高频催促语",
-            "体育比赛现场给选手加油的常用喊法"
-          ],
-          "explanation": "美英通用，但使用频率在美国口语里尤其高，是最典型的日常催促语之一。",
-          "status": "shared"
+            "Urging: 'Come on, we're going to be late.'",
+            "Encouragement in sports and games: 'Come on, you got this!'",
+            "Protest or disbelief: 'Oh, come on — that's not fair.'",
+            "It is often spoken almost as one word, 'c'mon,' and spelled that way in texts."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "come in"
-        ],
-        "definition": "Used to urge someone to hurry, make an effort, start something, or to express impatience or disbelief ('you can't be serious').",
-        "examples": [
-          "Come on, we're going to be late!",
-          "Oh, come on — you don't really believe that, do you?"
-        ],
-        "forms": [],
-        "history": "come on 作催促语源于 19 世纪美国口语，由 come（来）的移动画面引申为『跟上、行动起来』；后又长出『别闹了』的抱怨义，全靠语气区分。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'come on' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "come on 的画面是招手让人『过来、跟上』：催人、打气、催进度，都是这一个招手动作。",
-        "pronunciation": {
-          "fastIpa": "kʌm ˈɑn",
-          "notes": "口语里常连读；抱怨语气时 on 拉长、音调下压。",
-          "slowIpa": "kʌm ˈɑn"
-        },
-        "register": {
-          "explanation": "纯口语短语，美国人一天能说很多次；语气可亲可躁，全看语调。",
-          "level": "日常口语"
-        },
-        "sense": "An all-purpose urging phrase: 'hurry up', 'try harder', 'don't be ridiculous', or encouragement, depending on tone.",
-        "synonyms": [
-          "hurry up",
-          "let's go",
-          "give me a break"
-        ],
-        "usageNotes": "Come on 一词多用：催促（快点）、鼓励（加油）、抱怨（拜托，别闹了）——学美国人用它，关键是学语气而不是字面。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "来",
-            "pos": "verb",
-            "word": "come"
+            "term": "come on",
+            "chinese": "快点；加油；得了吧",
+            "ipa": "/kʌm ˈɑn/",
+            "originalMeaning": "An exclamation used to urge someone to hurry, try harder, or join in, or to protest that something is unfair or unbelievable. Informal.",
+            "synonyms": [
+              "hurry up",
+              "let's go",
+              "you can do it",
+              "give me a break"
+            ],
+            "antonyms": [
+              "take your time",
+              "never mind"
+            ],
+            "examples": [
+              "Come on, the movie starts in ten minutes!",
+              "Oh, come on, you didn't really eat the whole pizza."
+            ],
+            "historicalEvolution": "From the verb phrase 'come on' meaning 'advance, move forward,' used since Middle English. As a command it shifted from 'move forward' to 'hurry' and 'try harder,' and by the twentieth century to a protest meaning 'be reasonable.'"
+          },
+          {
+            "term": "come on in",
+            "chinese": "快请进",
+            "ipa": "/ˌkʌm ɑn ˈɪn/",
+            "originalMeaning": "A warm, informal invitation to enter a room or home; friendlier than 'come in.'",
+            "synonyms": [
+              "come in",
+              "welcome"
+            ],
+            "antonyms": [
+              "stay out"
+            ],
+            "examples": [
+              "Hey, you made it! Come on in, everybody's in the kitchen.",
+              "The door's open, so come on in and grab a seat."
+            ],
+            "historicalEvolution": "'Come in' with the encouraging 'on' added, a pattern common in American hospitality speech in the twentieth century."
+          },
+          {
+            "term": "come on, man",
+            "chinese": "拜托，哥们儿；你不是吧",
+            "ipa": "/kʌm ˈɑn ˈmæn/",
+            "originalMeaning": "A casual protest meaning 'that's unfair' or 'you can't be serious,' said to a friend; very informal.",
+            "synonyms": [
+              "give me a break",
+              "seriously?"
+            ],
+            "antonyms": [
+              "fair enough"
+            ],
+            "examples": [
+              "Come on, man, you said you'd help me move today.",
+              "The ref called a foul on that? Come on, man!"
+            ],
+            "historicalEvolution": "'Come on' plus the address term 'man,' long used in American speech; widely popularized as a catchphrase on sports TV in the 2000s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/kʌm ˈɑn/",
+          "fastIpa": "/kəˈmɑn/",
+          "carefulSpeakerGuide": "come-ON, stress on ON. 'On' has the open American 'ah' vowel, not 'awn' with rounded lips. Hold the m and let it carry into 'on.'",
+          "fastSpeechFeatures": [
+            "'come on' resyllabifies to 'kuh-MAHN': the m of 'come' starts the stressed syllable.",
+            "The vowel of 'come' reduces to a schwa, giving 'c'mon.'"
+          ],
+          "intonationAndChunking": "One chunk, focus on ON. Urging: quick and rising (c'MON!). Protest: drawn out with a fall (oh, c'mooon).",
+          "keyDifference": "Say it as one word, 'kuh-MAHN,' with stress on the second syllable; two separate words 'come. on.' sound robotic."
+        },
+        "grammar": {
+          "structure": "Phrasal verb in the imperative used as an interjection.",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "come on",
+              "explanation": "Intransitive phrasal verb used as an imperative; the stress falls on the particle 'on.' The same phrasal verb has other senses: 'The lights came on' (start), 'come on to someone' (flirt aggressively)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a father at the open front door of a suburban house, waving impatiently with car keys in hand at a teenager still tying his shoes in the hallway; medium shot from the porch, soft morning light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/kəˈmɑn/"
       },
       "chinese": "来吧",
       "id": "02",
       "image": "vocab/everyday-fillers/02.webp",
-      "ipa": "kʌm ˈɑn",
+      "ipa": "/kəˈmɑn/",
       "word": "come on"
     },
     {
       "analysis": {
+        "translation": "哥们儿；老兄；伙计",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'dude' is an American word, used as a casual name for a guy, as a term of address between friends, and on its own ('Dude!') to show surprise or dismay.",
           "evidence": [
-            "美国青年口语中的标志性称呼词",
-            "海报给的英式读法 djuːd 在美国不常用，美国人读 dud（不带 j 音）"
-          ],
-          "explanation": "地道的美式俚语：源自 19 世纪美国，20 世纪经冲浪文化定型为万能称呼语。",
-          "status": "american"
+            "It began in US slang and is closely tied to California and surf and skater culture, though it is now used nationwide.",
+            "As address it is most common among young and middle-aged men, but many women use it with friends of any gender.",
+            "Too casual for work emails, elders, or strangers in formal settings."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "dud"
+        "terms": [
+          {
+            "term": "dude",
+            "chinese": "哥们儿；老兄；家伙",
+            "ipa": "/dud/",
+            "originalMeaning": "A man or guy; used to address a friend casually, or alone as an exclamation of surprise, admiration or disapproval. Very informal.",
+            "synonyms": [
+              "man",
+              "buddy",
+              "guy",
+              "bro"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Dude, you have to try this taco place.",
+              "Some dude in a Lakers jersey was asking for you."
+            ],
+            "historicalEvolution": "Of uncertain origin; it first appeared in the 1880s in American slang for an overly fashionable city man. It later meant a city visitor to the West ('dude ranch'), then by the mid-twentieth century just 'guy,' and in the 1980s became the all-purpose address term."
+          }
         ],
-        "definition": "Informal word for a man; used as a casual address term among friends and, on its own, as an exclamation ('Dude!').",
-        "examples": [
-          "Dude, you won't believe what happened today.",
-          "That dude over there just won the lottery."
-        ],
-        "forms": [
-          "dudes"
-        ],
-        "history": "19 世纪 80 年代出现在美国俚语里，最初指衣着夸张的纨绔子弟，后在冲浪与滑板文化里变成万能称呼语，是美式俚语的活化石。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'dude' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "dude 的画面是加州海滩上的冲浪手互相打招呼：一个词喊遍所有哥们儿。",
         "pronunciation": {
-          "fastIpa": "dud",
-          "notes": "美式读法是 /dud/，开头的 d 后面没有 /j/ 音；海报的 [djuːd] 是英式读法，已订正。",
-          "slowIpa": "dud"
+          "slowIpa": "/dud/",
+          "fastIpa": "/dud/",
+          "carefulSpeakerGuide": "DOOD: one syllable with a long 'oo' vowel, not 'dyood.' End with a real d; do not drop it or add a vowel after it ('doo-duh').",
+          "fastSpeechFeatures": [
+            "As an exclamation the vowel is often stretched long on a falling or rising-falling pitch.",
+            "Before a vowel ('dude, it's…') the final d links into the next word."
+          ],
+          "intonationAndChunking": "Address: low and quick at the start of a sentence (dude, / check this out). Exclamation: stretched, with rise-fall for amazement (DUUUDE) or a flat fall for disapproval (dude.).",
+          "keyDifference": "Keep it 'dood,' not British-style 'dyood,' and finish with a voiced d."
         },
-        "register": {
-          "explanation": "非常随意的口语词，只用于朋友之间；对长辈、上级和正式场合绝不能用。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Countable noun; also used as a vocative and an interjection.",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dude",
+              "explanation": "Plural 'dudes.' As a noun it takes articles ('a dude,' 'this dude'); as address it stands alone, usually at the start of a sentence ('Dude, wait'). The informal adjective 'dudely' is rare; avoid it."
+            }
+          ]
         },
-        "sense": "A man or guy; also a friendly way to address someone, and an exclamation of surprise or emphasis.",
-        "synonyms": [
-          "guy",
-          "man",
-          "bro"
-        ],
-        "usageNotes": "dude 也可以喊女性朋友（中性化用法在美国年轻人里很常见）；单独一句 Dude! 可表示惊讶、无语或赞叹，全看语气。本帖词云里 dude 出现两次（gloss 分别为哥们儿、老兄），是同一个词，本卡合并为一条。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo: two young men at a beach parking lot, one with a surfboard under his arm, greeting each other with a grin and a bro handshake; medium shot, warm late-afternoon California light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/dud/"
       },
       "chinese": "哥们儿",
       "id": "03",
       "image": "vocab/everyday-fillers/03.webp",
-      "ipa": "dud",
+      "ipa": "/dud/",
       "word": "dude"
     },
     {
       "analysis": {
+        "translation": "兄弟；哥们儿",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'bro' is everyday casual American slang for a male friend and a term of address among young men; it is also used in the UK and Australia.",
           "evidence": [
-            "美国校园与社交媒体上的高频称呼",
-            "海报 IPA 有误，bro 读 broʊ，已订正"
-          ],
-          "explanation": "美式青年俚语的代表词，由 brother 缩略而来，在美国校园与网络文化中无处不在。",
-          "status": "american"
+            "Most common among teens and young men; older speakers use it jokingly.",
+            "'Bro' can also mean a stereotyped young man into sports, beer and the gym ('a frat bro,' 'tech bro'), often mildly mocking.",
+            "Too casual for work writing or formal settings."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "bra",
-          "brow"
-        ],
-        "definition": "Short for brother; used informally to address a male friend, and as a noun for a close male friend.",
-        "examples": [
-          "Thanks for the ride, bro.",
-          "He's not just my roommate — he's my bro."
-        ],
-        "forms": [
-          "bros"
-        ],
-        "history": "brother 的缩略形式，20 世纪在美国口语里先流行于非裔美国人英语，后进入主流青年文化；2010 年代后成为美国年轻人最常用的称呼语之一。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'bro' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "bro 就是 brother 砍掉一半：关系铁到连称呼都可以偷懒——越短越亲。",
-        "pronunciation": {
-          "fastIpa": "broʊ",
-          "notes": "单音节，o 读双元音 /oʊ/；不要按海报的错误标音读成『布绕』。",
-          "slowIpa": "broʊ"
-        },
-        "register": {
-          "explanation": "极随意的口语词，同辈朋友之间使用；正式场合和对长辈禁用。",
-          "level": "日常口语"
-        },
-        "sense": "A brother or close male friend; a very casual address term among young men.",
-        "synonyms": [
-          "dude",
-          "buddy",
-          "man"
-        ],
-        "usageNotes": "bro 的语气比 dude 还随意；在美国健身房文化里 bro 还衍生出『健身老铁』的群体标签（gym bro）。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "兄弟",
-            "pos": "noun",
-            "word": "brother"
+            "term": "bro",
+            "chinese": "兄弟；哥们儿",
+            "ipa": "/broʊ/",
+            "originalMeaning": "Short for 'brother'; a close male friend, or a casual way to address one. Very informal.",
+            "synonyms": [
+              "dude",
+              "buddy",
+              "man",
+              "pal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thanks for the ride, bro, I owe you one.",
+              "He's been my bro since middle school."
+            ],
+            "historicalEvolution": "A clipping of 'brother,' recorded since the 1600s as an abbreviation. Its use for a close friend spread through African American English in the twentieth century and became mainstream youth slang by the 2000s."
+          },
+          {
+            "term": "bro code",
+            "chinese": "兄弟准则",
+            "ipa": "/ˈbroʊ ˌkoʊd/",
+            "originalMeaning": "The unwritten rules of loyalty between male friends, such as not dating a friend's ex. Informal and usually joking.",
+            "synonyms": [
+              "guy code"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Asking out your best friend's ex breaks the bro code.",
+              "He covered for me with my parents, and that's just bro code."
+            ],
+            "historicalEvolution": "Popularized in the late 2000s, especially by the TV sitcom 'How I Met Your Mother' and a 2008 humor book of the same name."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/broʊ/",
+          "fastIpa": "/broʊ/",
+          "carefulSpeakerGuide": "BROH: one syllable. The American r is made with the tongue pulled back and not touching anything, then a full oh-oo glide. Don't turn it into 'blow' or a flat 'bro' like the vowel in 'boss.'",
+          "fastSpeechFeatures": [
+            "The oʊ glide is clear even in fast speech; at the end of a sentence it is often lengthened."
+          ],
+          "intonationAndChunking": "As address it is unstressed and tacked on the end (thanks, bro); as an exclamation it takes a fall (bro.) or a rise-fall of disbelief (BROO).",
+          "keyDifference": "Make a clean American r, not an l, and end with a real oh-oo glide."
+        },
+        "grammar": {
+          "structure": "Countable noun; also a vocative.",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bro",
+              "explanation": "Plural 'bros.' Used with articles as a noun ('my bro,' 'a bunch of bros') or alone as address at the end of a sentence. It also forms blends like 'bromance.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two young men in a college dorm room laughing and fist-bumping after one helps the other carry a heavy box; medium shot, daylight from a window. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/broʊ/"
       },
       "chinese": "兄弟",
       "id": "04",
       "image": "vocab/everyday-fillers/04.webp",
-      "ipa": "broʊ",
+      "ipa": "/broʊ/",
       "word": "bro"
     },
     {
       "analysis": {
+        "translation": "嘿；喂",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'hey' is the default casual greeting in the US, more common than 'hi' among friends and coworkers, and it is also used to get attention or object to something.",
           "evidence": [
-            "美国人日常打招呼的第一选择",
-            "短信与聊天软件里最常见的开场词"
-          ],
-          "explanation": "美英通用，但在美国日常打招呼中的使用频率最高，是默认的非正式招呼。",
-          "status": "shared"
+            "Americans greet friends, coworkers and even cashiers with 'Hey' or 'Hey, how's it going?'.",
+            "To get attention: 'Hey, you dropped your wallet.'",
+            "To protest: 'Hey! I was in line first.'",
+            "In formal emails it reads as casual; 'Hi' or 'Hello' is safer for a first contact."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "hay"
+        "terms": [
+          {
+            "term": "hey",
+            "chinese": "嘿；喂",
+            "ipa": "/heɪ/",
+            "originalMeaning": "An informal greeting, a call for someone's attention, or an expression of surprise or protest.",
+            "synonyms": [
+              "hi",
+              "hello",
+              "yo"
+            ],
+            "antonyms": [
+              "bye"
+            ],
+            "examples": [
+              "Hey, are you coming to lunch with us?",
+              "Hey! Somebody took my parking spot."
+            ],
+            "historicalEvolution": "A natural call recorded since Middle English as 'hei' for getting attention. Its use as an ordinary greeting, once considered rude, became standard in American speech during the twentieth century."
+          },
+          {
+            "term": "hey there",
+            "chinese": "嗨，你好",
+            "ipa": "/heɪ ˈðɛr/",
+            "originalMeaning": "A friendly, slightly playful greeting, often to someone you see regularly or to a child.",
+            "synonyms": [
+              "hi there",
+              "hello there"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hey there, I haven't seen you at the gym in a while.",
+              "She knelt down and said, 'Hey there, buddy,' to the little boy."
+            ],
+            "historicalEvolution": "'Hey' plus 'there,' used as a vague term of address, parallel to the older 'hello there'; common in American speech since the mid-twentieth century."
+          }
         ],
-        "definition": "Used to greet someone informally, attract attention, or express surprise or mild protest.",
-        "examples": [
-          "Hey! Long time no see.",
-          "Hey, that's my seat."
-        ],
-        "forms": [],
-        "history": "源自中古英语 hei，是模仿呼喊声的感叹词，历史超过八百年；20 世纪在美国口语里成为最随意的打招呼方式之一。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'hey' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "hey 就是一声短促的呼喊：先喊出声把人叫住，招呼和提醒都是它。",
         "pronunciation": {
-          "fastIpa": "heɪ",
-          "notes": "单音节；拖长音的 Heyyy 是更亲热的招呼，短促的 Hey! 则是提醒或抗议。",
-          "slowIpa": "heɪ"
+          "slowIpa": "/heɪ/",
+          "fastIpa": "/heɪ/",
+          "carefulSpeakerGuide": "HAY: one syllable with an eh-ee glide. Use a soft breathy h from the throat, not the rough Chinese h made at the back of the mouth.",
+          "fastSpeechFeatures": [
+            "As a greeting it is often drawn out on a rise-fall (heyyy); as a protest it is short and sharp."
+          ],
+          "intonationAndChunking": "Greeting: rise-fall or gentle rise (hey!). Attention-getting: high and short, followed by a pause. Protest: sharp fall (HEY!).",
+          "keyDifference": "Keep the h light and breathy and finish the vowel's glide to 'ee'; a harsh throat sound makes it sound angry."
         },
-        "register": {
-          "explanation": "最随意的招呼语，朋友同事之间通用；对陌生人和正式场合要用 hello 或 good morning。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Interjection.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "hey",
+              "explanation": "Stands alone or starts a sentence, followed by a comma: 'Hey, what's up?' It has no forms. 'Hay' is a different word (dried grass)."
+            }
+          ]
         },
-        "sense": "A casual greeting ('hi') and an attention-getter ('hey, look at this').",
-        "synonyms": [
-          "hi",
-          "hello",
-          "yo"
-        ],
-        "usageNotes": "Hey there 是更温和的版本；对陌生人问路，美国人更常用 Excuse me 而不是 Hey（后者会显得没礼貌）。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling young woman raising a hand to greet a coworker walking into a bright modern office kitchen; medium shot, natural daylight. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/heɪ/"
       },
       "chinese": "嘿",
       "id": "05",
       "image": "vocab/everyday-fillers/05.webp",
-      "ipa": "heɪ",
+      "ipa": "/heɪ/",
       "word": "hey"
     },
     {
       "analysis": {
+        "translation": "是啊；对；嗯",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'yeah' is the normal spoken 'yes' in casual American conversation; most Americans say 'yeah' far more often than 'yes.'",
           "evidence": [
-            "美国日常对话中最高频的肯定回应",
-            "海报的标音偏英式，本卡按美式习惯标 jɛə"
-          ],
-          "explanation": "yeah 是美式口语的默认肯定词，美国人日常对话里 yeah 的出现频率远高于 yes。",
-          "status": "american"
+            "Used to agree, answer yes-no questions, and show you are listening ('yeah… yeah…').",
+            "'Yes' sounds more formal or emphatic; 'yeah' is fine with coworkers but less so in formal writing.",
+            "Combinations carry special meanings: 'oh yeah' (excitement or remembering), 'yeah, right' (sarcastic disbelief), 'yeah, no' (polite no)."
+          ]
         },
-        "antonyms": [
-          "nope",
-          "nah",
-          "no"
-        ],
-        "confusables": [
-          "year",
-          "yay"
-        ],
-        "definition": "Informal yes; used to agree, confirm, respond while listening, or show excitement (especially doubled or with 'oh').",
-        "examples": [
-          "Yeah, I'll be there at seven.",
-          "Oh yeah? Prove it."
-        ],
-        "forms": [],
-        "history": "yes 的口语变体，20 世纪初在美国口语里定型，现已成为英语世界最常用的肯定回应之一。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'yeah' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "yeah 是 yes 的『家居服版本』：在家和朋友间穿它，出门正式场合换回 yes。",
-        "pronunciation": {
-          "fastIpa": "jɛə",
-          "notes": "音调决定意思：平调是『嗯，对』，升调 Yeah? 是『真的吗？』，Oh yeah! 是兴奋。",
-          "slowIpa": "jɛə"
-        },
-        "register": {
-          "explanation": "纯口语肯定词；正式书面语和庄重场合要用 yes。",
-          "level": "日常口语"
-        },
-        "sense": "The casual spoken form of 'yes'; also used to show you're listening or to express enthusiasm.",
-        "synonyms": [
-          "yep",
-          "yup",
-          "yes"
-        ],
-        "usageNotes": "连说的 yeah, yeah, yeah 可能表示不耐烦；Yeah, right 带讽刺意味（『我才不信』），别当成真同意。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "是的",
-            "pos": "adverb",
-            "word": "yes"
+            "term": "yeah",
+            "chinese": "是啊；对；嗯",
+            "ipa": "/jɛə/",
+            "originalMeaning": "Informal 'yes,' used to agree, confirm, show you are listening, or express excitement.",
+            "synonyms": [
+              "yes",
+              "yep",
+              "uh-huh",
+              "sure"
+            ],
+            "antonyms": [
+              "no",
+              "nope",
+              "nah"
+            ],
+            "examples": [
+              "Yeah, I can pick you up after work.",
+              "'Did you watch the game last night?' 'Yeah, what a finish!'"
+            ],
+            "historicalEvolution": "A casual spoken variant of 'yes' (or of the older 'yea'), recorded in writing from the early twentieth century, first mainly in American sources."
+          },
+          {
+            "term": "yeah, right",
+            "chinese": "是啊，才怪呢",
+            "ipa": "/ˌjɛə ˈraɪt/",
+            "originalMeaning": "Sarcastic: 'I don't believe that at all.' The tone, slow and flat, reverses the literal meaning.",
+            "synonyms": [
+              "sure you did",
+              "as if"
+            ],
+            "antonyms": [
+              "I believe you"
+            ],
+            "examples": [
+              "'I'll start my diet tomorrow.' 'Yeah, right.'",
+              "He says he's never late. Yeah, right."
+            ],
+            "historicalEvolution": "Two agreement words combined as an ironic double positive, widespread in American speech from the late twentieth century."
+          },
+          {
+            "term": "yeah, no",
+            "chinese": "嗯，不行；对，不过……",
+            "ipa": "/ˈjɛə ˈnoʊ/",
+            "originalMeaning": "A casual, softened 'no': 'yeah' acknowledges the other person, then 'no' gives the real answer.",
+            "synonyms": [
+              "not really",
+              "I don't think so"
+            ],
+            "antonyms": [
+              "yeah, sure"
+            ],
+            "examples": [
+              "'Want to run a marathon with me?' 'Yeah, no. I'll cheer from the sidelines.'",
+              "Yeah, no, that restaurant closed last year."
+            ],
+            "historicalEvolution": "A discourse pattern noted by linguists from the early 2000s in American, Australian and British speech."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/jɛə/",
+          "fastIpa": "/jæ/",
+          "carefulSpeakerGuide": "YEAH: one syllable that starts with a y glide and opens to a vowel between 'eh' and the a in 'cat,' often with a slight glide. There is no h sound at the end.",
+          "fastSpeechFeatures": [
+            "In quick replies the vowel shortens to a single open æ, close to 'ya.'",
+            "Repeated while listening ('yeah, yeah') it becomes short and low."
+          ],
+          "intonationAndChunking": "Agreement: fall (yeah.). Excitement: high rise-fall (YEAH!). Listening: low, short and repeated. A rise (yeah?) asks 'really?' or 'and then?'.",
+          "keyDifference": "Open the vowel wide like the a in 'cat'; a tight 'yeh' or 'yay' changes the word."
+        },
+        "grammar": {
+          "structure": "Interjection; response word.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "yeah",
+              "explanation": "A complete reply by itself. Do not use it in formal writing. When answering a negative question, English 'yeah' agrees with the fact, not the question: 'You didn't go?' 'Yeah, I did' means you went."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two coworkers chatting at a coffee shop counter, one nodding enthusiastically in agreement while holding a cup; medium close-up, warm morning light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/jæ/"
       },
       "chinese": "是啊",
       "id": "06",
       "image": "vocab/everyday-fillers/06.webp",
-      "ipa": "jɛə",
+      "ipa": "/jæ/",
       "word": "yeah"
     },
     {
       "analysis": {
+        "translation": "请；拜托",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'please' is the standard polite word in requests in American English, and on its own it can plead ('Please!') or, with a scornful tone, dismiss ('Oh, please').",
           "evidence": [
-            "美国餐厅、商店点单时的标配礼貌词",
-            "美国儿童教育中最早教的礼貌词之一（the magic word）"
-          ],
-          "explanation": "美英完全通用，是英语礼貌体系的基础词。",
-          "status": "shared"
+            "Americans use it constantly with service staff: 'Can I get a coffee, please?'.",
+            "'Yes, please' is the normal polite acceptance of an offer.",
+            "'Oh, please' with a falling, sarcastic tone means 'don't be ridiculous.'"
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "pleas"
-        ],
-        "definition": "Used to make a request polite; also used alone or repeated to beg or plead.",
-        "examples": [
-          "Could I have the check, please?",
-          "Please don't leave me alone with him."
-        ],
-        "forms": [],
-        "history": "源自中古英语短语 if it please you（如果您乐意），是动词 please（使高兴，源自拉丁语 placere）的缩略礼貌式；字面逻辑是『如果这让您高兴的话』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'please' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "please 的老祖宗是『如果您乐意』：把请求包装成对方的乐意，礼貌就到位了。",
-        "pronunciation": {
-          "fastIpa": "pliz",
-          "notes": "单音节长音 /i/；句尾 please 音调微升才显得礼貌，平调会像命令。",
-          "slowIpa": "pliz"
-        },
-        "register": {
-          "explanation": "礼貌请求的标配词，任何场合都适用；语气拉长时变成恳求。",
-          "level": "日常口语"
-        },
-        "sense": "The polite word added to requests; also a pleading tone word ('please, just this once').",
-        "synonyms": [],
-        "usageNotes": "美国人教孩子说 please 时称它 the magic word；请求句里 please 放句尾最自然，放句首（Please sit down）语气更正式。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "高兴的；满意的",
-            "pos": "adjective",
-            "word": "pleased"
+            "term": "please",
+            "chinese": "请；拜托",
+            "ipa": "/pliz/",
+            "originalMeaning": "Used to make a request or command polite, or alone to beg or urge someone.",
+            "synonyms": [
+              "kindly",
+              "if you don't mind"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could you please send me the file by noon?",
+              "Please, Mom, can I stay up just one more hour?"
+            ],
+            "historicalEvolution": "Shortened from 'if it please you' and 'please you,' where 'please' was the verb meaning 'to be agreeable to' (from Old French 'plaisir,' Latin 'placere'). The short form became a politeness marker in the 1600s–1700s."
           },
           {
-            "chinese": "令人愉快的",
-            "pos": "adjective",
-            "word": "pleasant"
+            "term": "yes, please",
+            "chinese": "好的，谢谢",
+            "ipa": "/ˈjɛs ˈpliz/",
+            "originalMeaning": "The standard polite way to accept something offered.",
+            "synonyms": [
+              "sure, thanks",
+              "that would be great"
+            ],
+            "antonyms": [
+              "no, thank you"
+            ],
+            "examples": [
+              "'Would you like some more coffee?' 'Yes, please.'",
+              "'Want me to grab you a sandwich?' 'Oh, yes, please!'"
+            ],
+            "historicalEvolution": "'Yes' plus the politeness marker 'please,' fixed as an offer reply from the nineteenth century."
+          },
+          {
+            "term": "oh, please",
+            "chinese": "得了吧；少来了",
+            "ipa": "/ˌoʊ ˈpliz/",
+            "originalMeaning": "A scornful reply meaning 'that's ridiculous' or 'stop exaggerating.' Informal and slightly rude.",
+            "synonyms": [
+              "give me a break",
+              "come on"
+            ],
+            "antonyms": [],
+            "examples": [
+              "'I'm the best cook in this family.' 'Oh, please.'",
+              "Oh, please, you knew exactly what you were doing."
+            ],
+            "historicalEvolution": "An ironic use of the pleading 'please,' as if begging the speaker to stop; common in American speech since the mid-twentieth century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/pliz/",
+          "fastIpa": "/pliz/",
+          "carefulSpeakerGuide": "PLEEZ: one syllable, a long 'ee,' and a final buzzing z, not s. Keep p and l together with no vowel between them (not 'puh-leez,' unless you are deliberately whining).",
+          "fastSpeechFeatures": [
+            "The final z is voiced but partly devoiced at the end of a sentence; it still must not become a clear s.",
+            "Pleading 'puh-leeze' is a deliberate, exaggerated stretch."
+          ],
+          "intonationAndChunking": "In requests it is unstressed and tacked on at the end (a coffee, please). Begging: high rise-fall, stretched (PLEEEASE). Scornful 'oh, please': low fall.",
+          "keyDifference": "End with a buzzing z; 'pleece' with an s sounds clipped and foreign."
+        },
+        "grammar": {
+          "structure": "Adverb used as a politeness marker; also an interjection.",
+          "points": [
+            {
+              "label": "Adverb",
+              "excerpt": "please",
+              "explanation": "Goes at the start ('Please sit down'), before the main verb ('Could you please…'), or at the end after a comma ('Two tickets, please'). The related verb 'please' means 'make happy' ('hard to please'); the adjective is 'pleased.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young girl with clasped hands looking up pleadingly at her mother in a grocery store aisle, asking for a box of cookies; medium shot, bright store lighting. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/pliz/"
       },
       "chinese": "请",
       "id": "07",
       "image": "vocab/everyday-fillers/07.webp",
-      "ipa": "pliz",
+      "ipa": "/pliz/",
       "word": "please"
     },
     {
       "analysis": {
+        "translation": "不；没有",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'nope' is a very common, casual American 'no,' light and final in tone.",
           "evidence": [
-            "美国日常对话中的高频短答",
-            "与 yep 同为 19 世纪末美国口语的产物"
-          ],
-          "explanation": "美式口语的标志性否定词，与 yep 成对，是美国人日常问答的默认短答。",
-          "status": "american"
+            "Used as a complete reply among friends and coworkers: 'Nope, haven't seen it.'",
+            "It sounds friendly and casual, not rude, but is too informal for formal situations.",
+            "Online, 'Nope' alone humorously means 'I refuse to deal with this' (a spider, a scary video)."
+          ]
         },
-        "antonyms": [
-          "yep",
-          "yeah",
-          "yes"
-        ],
-        "confusables": [
-          "dope"
-        ],
-        "definition": "Informal no; used to decline or deny something casually, often as a complete one-word answer.",
-        "examples": [
-          "Nope, I haven't seen it.",
-          "Want some coffee? — Nope, I'm good."
-        ],
-        "forms": [],
-        "history": "no 的口语变体，19 世纪末出现在美国口语记录里，词尾的 p 是闭口音，让否定回答更干脆；与 yep 是天生一对。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'nope' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "nope 词尾的 p 像给门上锁：『啪』地关上——不行，没商量，但语气不冲。",
-        "pronunciation": {
-          "fastIpa": "noʊp",
-          "notes": "说完立刻闭唇收尾的 p 是它的灵魂；拖长的 Nooope 带调侃味。",
-          "slowIpa": "noʊp"
-        },
-        "register": {
-          "explanation": "纯口语否定词，语气轻松干脆；正式场合用 no 或更完整的句子。",
-          "level": "日常口语"
-        },
-        "sense": "The casual spoken form of 'no', often with a light, final tone.",
-        "synonyms": [
-          "no",
-          "nah",
-          "not really"
-        ],
-        "usageNotes": "nope 比 no 更轻松随意，但对长辈和正式场合仍显随便；美国人拒绝好意时常说 Nope, I'm good，两句一起用更礼貌。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "不",
-            "pos": "adverb",
-            "word": "no"
+            "term": "nope",
+            "chinese": "不；没有",
+            "ipa": "/noʊp/",
+            "originalMeaning": "Informal 'no,' used as a quick, casual answer or refusal.",
+            "synonyms": [
+              "no",
+              "nah",
+              "uh-uh"
+            ],
+            "antonyms": [
+              "yep",
+              "yeah",
+              "yes"
+            ],
+            "examples": [
+              "'Did anyone call while I was out?' 'Nope.'",
+              "I looked in every drawer, and nope, the charger isn't here."
+            ],
+            "historicalEvolution": "Formed from 'no' with a final p, from the lips closing at the end of the word; first recorded in American English in the late 1800s, like 'yep.'"
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/noʊp/",
+          "fastIpa": "/noʊp̚/",
+          "carefulSpeakerGuide": "NOHP: one syllable with an oh-oo glide, ending with the lips closed for p. The p is often unreleased: close the lips and stop, without a puff of air or an extra vowel.",
+          "fastSpeechFeatures": [
+            "The final p is usually unreleased: the lips close and the sound stops."
+          ],
+          "intonationAndChunking": "One stressed syllable with a short, firm fall (NOPE.). A stretched, sing-song 'no-ope' is playful.",
+          "keyDifference": "Close the lips at the end without adding a vowel; 'no-puh' sounds unnatural."
+        },
+        "grammar": {
+          "structure": "Interjection; response word.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "nope",
+              "explanation": "A complete reply by itself; it does not replace 'no' as a determiner ('no money,' never 'nope money'). As with 'no,' it answers the fact: 'You're not coming?' 'Nope' means you are not coming."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a kitchen calmly shaking his head and stepping back from an open cabinet where a large spider sits on the shelf; medium shot, soft daylight. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/noʊp̚/"
       },
       "chinese": "不",
       "id": "08",
       "image": "vocab/everyday-fillers/08.webp",
-      "ipa": "noʊp",
+      "ipa": "/noʊp̚/",
       "word": "nope"
     },
     {
       "analysis": {
+        "translation": "打扰一下；借过；对不起；你说什么",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'excuse me' is the standard American phrase for getting a stranger's attention, asking to get past, apologizing for a small slip, and, with a sharp rising tone, objecting to rudeness.",
           "evidence": [
-            "美国问路与求助的标准开场白",
-            "美国餐厅里叫服务员的礼貌说法"
-          ],
-          "explanation": "美英通用；在美国的使用场景更广，连表示质疑的『你说什么？』也可以用它（带重音）。",
-          "status": "shared"
+            "Attention: 'Excuse me, do you know where Gate 12 is?'.",
+            "Getting past someone in a crowd or aisle: 'Excuse me' (Americans rarely say 'sorry' here, unlike the British).",
+            "After a burp or sneeze, or bumping someone lightly.",
+            "'Excuse me?' with a rising tone means either 'please repeat that' or 'how dare you,' depending on the face and pitch."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "excuse us"
-        ],
-        "definition": "Used to politely get someone's attention, ask to pass, apologize for a small interruption, or (with stress) express indignation.",
-        "examples": [
-          "Excuse me, could you tell me where the restroom is?",
-          "Excuse me, I need to get through."
-        ],
-        "forms": [],
-        "history": "excuse 源自拉丁语 excusare（免除责任），excuse me 字面是『请原谅我（的打扰）』；19 世纪起固定为英语世界的标准礼貌开场。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'excuse me' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "excuse me 就是先替自己的打扰道歉：把『原谅我』说在前面，后面的请求就顺理成章。",
-        "pronunciation": {
-          "fastIpa": "ɪkˈskjuz mi",
-          "notes": "口语里常弱化成近似 scuse me；表示质疑时重音落在 me 上并升调。",
-          "slowIpa": "ɪk ˈskjuz mi"
-        },
-        "register": {
-          "explanation": "最稳妥的礼貌用语，问路、插话、借过都适用，任何场合都不失礼。",
-          "level": "日常口语"
-        },
-        "sense": "The standard polite phrase to get attention, pass by, apologize lightly, or express disbelief.",
-        "synonyms": [
-          "pardon me",
-          "sorry"
-        ],
-        "usageNotes": "美国人打喷嚏、打嗝后也要说 Excuse me；与 sorry 的分工：excuse me 用于『即将打扰或刚打扰』，sorry 用于『已经造成冒犯』。另注意：excuse 本身作名词是『借口』，见《表达道歉》主题（apologizing）第 14 条 excuse；本条 excuse me 是固定礼貌用语，与该名词义无关，勿混。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "借口；理由",
-            "pos": "noun",
-            "word": "excuse"
+            "term": "excuse me",
+            "chinese": "打扰一下；借过；对不起",
+            "ipa": "/ɪkˈskjuz mi/",
+            "originalMeaning": "A polite phrase used to get attention, ask to pass, apologize for a minor offense, or ask someone to repeat something; with indignant stress it challenges a rude remark.",
+            "synonyms": [
+              "pardon me",
+              "sorry",
+              "I beg your pardon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Excuse me, is this seat taken?",
+              "Excuse me, I need to get off at this stop."
+            ],
+            "historicalEvolution": "From the verb 'excuse,' Old French 'escuser,' Latin 'excusare' 'free from blame' (ex- 'out of' + causa 'accusation'). 'Excuse me' as a polite formula is recorded since the 1500s."
+          },
+          {
+            "term": "if you'll excuse me",
+            "chinese": "失陪了；恕我先走一步",
+            "ipa": "/ɪf jul ɪkˈskjuz mi/",
+            "originalMeaning": "A polite way to announce that you are leaving a conversation or room. Somewhat formal.",
+            "synonyms": [
+              "I have to go",
+              "pardon me"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you'll excuse me, I have a call at three.",
+              "Now, if you'll excuse me, I need to check on the kids."
+            ],
+            "historicalEvolution": "A conditional request for permission to leave, used in polite English since at least the nineteenth century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪk.ˈskjuz ˌmi/",
+          "fastIpa": "/skjuz mi/",
+          "carefulSpeakerGuide": "ik-SKYOOZ me: stress on SKYOOZ. The verb 'excuse' ends in a buzzing z, not s (the noun 'an excuse' ends in s). Keep the 'ky' together: 'skyooz,' not 'sky-oo-suh.'",
+          "fastSpeechFeatures": [
+            "The first syllable often shrinks or drops: 'scuse me.'",
+            "The z of 'excuse' links into 'me' with no gap."
+          ],
+          "intonationAndChunking": "One chunk, peak on SKYOOZ. Attention: gentle rise (excuse me?). Getting past: soft fall. Indignant: a high, sharp rise on ME or a long rise-fall (ex-CUSE me?!).",
+          "keyDifference": "Use z, not s, at the end of 'excuse,' and stress the second syllable."
+        },
+        "grammar": {
+          "structure": "Imperative verb + object pronoun, used as a fixed formula.",
+          "points": [
+            {
+              "label": "Imperative",
+              "excerpt": "excuse me",
+              "explanation": "The verb 'excuse' in the imperative with the object 'me.' For a group, say 'excuse us.' Also 'excuse me for interrupting' (+ for + -ing). The verb is pronounced with z; the noun 'excuse' (a reason) with s."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man on a crowded subway train gently raising a hand and leaning past standing passengers toward the doors as they open; medium shot, cool fluorescent light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/skjuz mi/"
       },
       "chinese": "打扰一下",
       "id": "09",
       "image": "vocab/everyday-fillers/09.webp",
-      "ipa": "ɪkˈskjuz mi",
+      "ipa": "/skjuz mi/",
       "word": "excuse me"
     },
     {
       "analysis": {
+        "translation": "是的；对",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'yep' is a casual, upbeat American 'yes,' used as a quick complete answer.",
           "evidence": [
-            "美国日常问答中的高频短答",
-            "与 yeah 同源的美式口语变体"
-          ],
-          "explanation": "美式口语的标志性短答，与 nope 成对出现，是美国人日常确认的默认词。",
-          "status": "american"
+            "Shorter and more clipped than 'yeah'; it sounds brisk and friendly.",
+            "Common in speech and text messages; too informal for formal writing.",
+            "Pairs with 'nope' as its opposite."
+          ]
         },
-        "antonyms": [
-          "nope",
-          "no",
-          "nah"
-        ],
-        "confusables": [
-          "yup",
-          "yelp"
-        ],
-        "definition": "Informal yes; a quick, friendly confirmation, often used as a complete answer.",
-        "examples": [
-          "Yep, that's me.",
-          "Did you lock the door? — Yep."
-        ],
-        "forms": [],
-        "history": "yes 的口语变体，20 世纪初见于美国口语记录；词尾 p 与 nope 同理，让肯定回答干脆利落。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'yep' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "yep 和 nope 是对门邻居：一个开门（好），一个关门（不），词尾的 p 都是门轴声。",
-        "pronunciation": {
-          "fastIpa": "jɛp",
-          "notes": "短促干脆；连说 Yep, yep 是催促对方继续，或表示『知道了知道了』。",
-          "slowIpa": "jɛp"
-        },
-        "register": {
-          "explanation": "纯口语肯定词，语气轻快；正式场合用 yes。",
-          "level": "日常口语"
-        },
-        "sense": "The casual spoken form of 'yes', short and upbeat.",
-        "synonyms": [
-          "yeah",
-          "yup",
-          "yes"
-        ],
-        "usageNotes": "yep 回答问题非常自然，但对严肃问题（如面试）只回 yep 会显得敷衍，需要补完整的句子。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "是的",
-            "pos": "adverb",
-            "word": "yes"
+            "term": "yep",
+            "chinese": "是的；对",
+            "ipa": "/jɛp/",
+            "originalMeaning": "Informal 'yes,' used as a quick, friendly confirmation.",
+            "synonyms": [
+              "yeah",
+              "yes",
+              "uh-huh",
+              "yup"
+            ],
+            "antonyms": [
+              "nope",
+              "no"
+            ],
+            "examples": [
+              "'Are you ready to go?' 'Yep, just grabbing my keys.'",
+              "Yep, that's the right address."
+            ],
+            "historicalEvolution": "A clipped form of 'yes' with the lips closing at the end, first recorded in American English in the late 1800s; 'yup' is a variant."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/jɛp/",
+          "fastIpa": "/jɛp̚/",
+          "carefulSpeakerGuide": "YEP: one syllable, a short 'eh' vowel, then close the lips for p. Don't add a vowel after the p.",
+          "fastSpeechFeatures": [
+            "The final p is usually unreleased: the lips close and the sound stops."
+          ],
+          "intonationAndChunking": "A short, bright fall (YEP.). A rising 'yep?' is used to answer a call or someone saying your name.",
+          "keyDifference": "Keep the vowel short and close the lips at the end without a puff or an extra vowel."
+        },
+        "grammar": {
+          "structure": "Interjection; response word.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "yep",
+              "explanation": "A complete reply by itself; it never modifies other words. Like 'yes,' it confirms the fact: 'You haven't eaten?' 'Yep' is ambiguous, so add a clause ('Yep, I already ate')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a delivery driver at a front door giving a quick thumbs-up and nod to a homeowner holding a package; medium shot, bright midday light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/jɛp̚/"
       },
       "chinese": "是的",
       "id": "10",
       "image": "vocab/everyday-fillers/10.webp",
-      "ipa": "jɛp",
+      "ipa": "/jɛp̚/",
       "word": "yep"
     },
     {
       "analysis": {
+        "translation": "对不起；抱歉；不好意思",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'sorry' is the basic American apology, also used for sympathy and, with a rising tone, to ask someone to repeat something; Americans use it somewhat less automatically than the British.",
           "evidence": [
-            "美国日常道歉的默认词",
-            "美式发音中 or 读 /ɑr/ 而非英式 /ɒ/"
-          ],
-          "explanation": "美英通用；美式读法是 ˈsɑri，海报的英式 ɒ 音已按美式订正。",
-          "status": "shared"
+            "Apology: 'Sorry I'm late.' 'I'm sorry' is fuller and more sincere than bare 'Sorry.'",
+            "Sympathy: 'I'm sorry for your loss,' 'I'm sorry to hear that' — not an admission of fault.",
+            "'Sorry?' with a rise means 'pardon?'; many Americans say 'What?' or 'Sorry, what?'.",
+            "To get past someone, Americans more often say 'Excuse me' than 'Sorry.'"
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "sorrow"
-        ],
-        "definition": "Used to apologize, express sympathy or regret, or politely ask someone to repeat something.",
-        "examples": [
-          "Sorry I'm late — the traffic was terrible.",
-          "I'm so sorry to hear about your dog."
-        ],
-        "forms": [],
-        "history": "源自古英语 sarig（悲伤的、痛苦的），与 sore（疼痛）同源；本义是『心里难受』，道歉的逻辑是『我为此感到难受』，后固定为道歉词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'sorry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "sorry 的老祖宗是『心疼』：说对不起时先让自己的心疼一下，歉意就真诚了。",
-        "pronunciation": {
-          "fastIpa": "ˈsɑri",
-          "notes": "美式读 /ˈsɑri/；加拿大读法接近 /ˈsɔri/，在美国听到也不奇怪。",
-          "slowIpa": "ˈsɑ ri"
-        },
-        "register": {
-          "explanation": "最基础的道歉词，任何场合可用；正式书面道歉要用 apologize 或 my apologies。",
-          "level": "日常口语"
-        },
-        "sense": "The basic apology word; also used for sympathy ('I'm sorry for your loss') and to ask for repetition.",
-        "synonyms": [
-          "my apologies",
-          "pardon me",
-          "excuse me"
-        ],
-        "usageNotes": "美国人说 sorry 的频率非常高，连没责任的小事也说；Sorry? 升调等于『你说什么？』，是礼貌的请求重复。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "悲伤",
-            "pos": "noun",
-            "word": "sorrow"
+            "term": "sorry",
+            "chinese": "对不起；抱歉；遗憾",
+            "ipa": "/ˈsɑri/",
+            "originalMeaning": "Used to apologize, to express sympathy or regret, or (with a rising tone) to ask someone to repeat what they said.",
+            "synonyms": [
+              "my apologies",
+              "my bad",
+              "pardon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sorry, I didn't mean to cut you off.",
+              "Sorry, could you say that again? The line is bad."
+            ],
+            "historicalEvolution": "From Old English 'sārig' 'pained, sad,' related to 'sore,' not to 'sorrow.' The sense 'regretful' led to its use as a short apology by the 1800s."
+          },
+          {
+            "term": "sorry about that",
+            "chinese": "抱歉啊",
+            "ipa": "/ˈsɑri əˈbaʊt ˌðæt/",
+            "originalMeaning": "A light, casual apology for a small mistake or inconvenience you just caused.",
+            "synonyms": [
+              "my bad",
+              "my mistake"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oops, I sent you the wrong link. Sorry about that.",
+              "The wait was longer than usual tonight, sorry about that."
+            ],
+            "historicalEvolution": "The adjective 'sorry' with 'about,' naming the cause; a common American service and everyday formula since the twentieth century."
+          },
+          {
+            "term": "sorry to hear that",
+            "chinese": "听到这个消息很难过",
+            "ipa": "/ˈsɑri tə ˈhɪr ˌðæt/",
+            "originalMeaning": "The standard reply to someone's bad news, expressing sympathy rather than apology.",
+            "synonyms": [
+              "that's too bad",
+              "that must be hard"
+            ],
+            "antonyms": [
+              "glad to hear that"
+            ],
+            "examples": [
+              "'My dad's in the hospital.' 'Oh no, I'm so sorry to hear that.'",
+              "Sorry to hear that your flight got canceled."
+            ],
+            "historicalEvolution": "'Sorry' in its older sense 'sad, grieved' plus an infinitive of cause; long-standing in English."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɑr.i/",
+          "fastIpa": "/ˈsɑri/",
+          "carefulSpeakerGuide": "SAH-ree: stress on the first syllable. Most Americans use the open 'ah' vowel (some say 'SOR-ee'). The r is American, tongue pulled back; the final vowel is a short, light 'ee.'",
+          "fastSpeechFeatures": [
+            "The r joins the two syllables smoothly (sah-ree), never trilled or tapped."
+          ],
+          "intonationAndChunking": "Apology: falling (SORry.). Asking for repetition: rising (sorry?). Sympathy: low and soft, often stretched (I'm so SOrry).",
+          "keyDifference": "Use a clear American r between the vowels, not an l or a tapped r."
+        },
+        "grammar": {
+          "structure": "Adjective, used predicatively and as an interjection.",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sorry",
+              "explanation": "Comparative 'sorrier,' superlative 'sorriest.' Patterns: 'sorry for/about + noun,' 'sorry (that) + clause,' 'sorry to + verb,' 'feel sorry for someone' (pity). Before a noun it means 'pathetic': 'a sorry excuse.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man at a cafe table apologizing to a friend with an embarrassed expression, hand on his chest, after knocking over her coffee; medium shot, soft window light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈsɑri/"
       },
       "chinese": "对不起",
       "id": "11",
       "image": "vocab/everyday-fillers/11.webp",
-      "ipa": "ˈsɑri",
+      "ipa": "/ˈsɑri/",
       "word": "sorry"
     },
     {
       "analysis": {
+        "translation": "哦；噢；啊",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'oh' is the universal English reaction word, and Americans use it constantly to signal surprise, realization, disappointment, or a new piece of information.",
           "evidence": [
-            "美国日常对话中最高频的反应词之一",
-            "Oh no / Oh my God 是美式口语的固定搭配"
-          ],
-          "explanation": "美英通用；美式读法是单音 oʊ，海报的英式双元音 əʊ 已按美式订正。",
-          "status": "shared"
+            "Realization: 'Oh, now I get it.'",
+            "Disappointment: a falling 'Oh.' after bad news.",
+            "Starting a reply that changes the topic: 'Oh, by the way…'.",
+            "Spelled 'oh'; 'O' alone is a poetic vocative ('O Lord')."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "owe"
+        "terms": [
+          {
+            "term": "oh",
+            "chinese": "哦；噢；啊",
+            "ipa": "/oʊ/",
+            "originalMeaning": "An interjection expressing surprise, realization, disappointment, pain, or acknowledgment; tone carries the meaning.",
+            "synonyms": [
+              "ah",
+              "wow",
+              "huh"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oh, I didn't know you two were related.",
+              "Oh, no, I left my laptop on the train."
+            ],
+            "historicalEvolution": "A natural exclamation found in Latin and Greek as 'o'; written 'oh' in English from the 1500s, while 'O' was kept for formal address."
+          },
+          {
+            "term": "oh well",
+            "chinese": "算了；那好吧",
+            "ipa": "/oʊ ˈwɛl/",
+            "originalMeaning": "Used to accept a disappointing situation that cannot be changed.",
+            "synonyms": [
+              "never mind",
+              "it is what it is",
+              "whatever"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The concert sold out. Oh well, maybe next time.",
+              "I missed the bus again, but oh well, it's a nice day for a walk."
+            ],
+            "historicalEvolution": "'Oh' plus the discourse marker 'well,' used together as a resigned sigh since at least the nineteenth century."
+          },
+          {
+            "term": "oh my gosh",
+            "chinese": "我的天哪",
+            "ipa": "/ˌoʊ maɪ ˈɡɑʃ/",
+            "originalMeaning": "A strong exclamation of surprise, excitement or shock; a softened substitute for 'oh my God.'",
+            "synonyms": [
+              "oh my God",
+              "wow",
+              "no way"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oh my gosh, is that your new puppy?",
+              "Oh my gosh, I completely forgot about the meeting."
+            ],
+            "historicalEvolution": "'Gosh' is a euphemism for 'God,' recorded since the mid-1700s. 'Oh my gosh' is especially common in American speech, and its texting form 'OMG' spread in the 2000s."
+          }
         ],
-        "definition": "An interjection expressing reactions such as surprise, understanding, disappointment, or pain, with meaning carried almost entirely by tone.",
-        "examples": [
-          "Oh! I didn't see you there.",
-          "Oh no, I left my keys inside."
-        ],
-        "forms": [],
-        "history": "oh 是英语里最古老的感叹词之一，源自中古英语 o，模仿人吃惊时的自然发声；几百年来拼写和用法几乎没变，是跨语言通用的情绪声音。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'oh' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "oh 就是嘴巴张成一个 O 形发出的声音：惊讶时长什么样，它就读什么样。",
         "pronunciation": {
-          "fastIpa": "oʊ",
-          "notes": "全靠语调：升调是惊讶，降调是失望，拉长的 Ohhh 是『原来如此』。",
-          "slowIpa": "oʊ"
+          "slowIpa": "/oʊ/",
+          "fastIpa": "/oʊ/",
+          "carefulSpeakerGuide": "OH: a single gliding vowel, from 'o' to a slight 'oo.' Don't make it a flat, pure 'o' or the Chinese 哦 with a short, closed sound.",
+          "fastSpeechFeatures": [
+            "Before a vowel it links with a light w sound: 'oh, I see' sounds like 'oh-wi see.'"
+          ],
+          "intonationAndChunking": "Realization: rise-fall (OH, I see). Disappointment: low fall (oh.). Surprise: high and sharp (oh!). It is usually its own chunk followed by a pause.",
+          "keyDifference": "Let the vowel glide toward 'oo' and let the pitch, not extra words, carry the meaning."
         },
-        "register": {
-          "explanation": "纯口语感叹词，书面语中只出现在对话和非正式文本里。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Interjection.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "oh",
+              "explanation": "Stands alone or at the start of a sentence, usually followed by a comma. Common combinations: 'oh no,' 'oh well,' 'oh really?' 'Oh' can also introduce an afterthought: 'Oh, and bring a jacket.'"
+            }
+          ]
         },
-        "sense": "The universal reaction sound: surprise, realization, disappointment, or a simple acknowledgment.",
-        "synonyms": [
-          "ah",
-          "wow",
-          "oops"
-        ],
-        "usageNotes": "Oh 是美国人对话里的万能反应键：oh really（真的吗）、oh well（算了）、oh no（糟了）都是固定搭配，先掌握这三个。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at her kitchen table looking up from a letter with raised eyebrows and a small, surprised smile of realization; close-up, soft morning light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/oʊ/"
       },
       "chinese": "哦",
       "id": "12",
       "image": "vocab/everyday-fillers/12.webp",
-      "ipa": "oʊ",
+      "ipa": "/oʊ/",
       "word": "oh"
     },
     {
       "analysis": {
+        "translation": "该死；可恶；真是的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'damn' is a common, mild American swear word for frustration or surprise, and an intensifier for good or bad ('damn good,' 'damn traffic'); it is fine among friends but not in polite or formal company.",
           "evidence": [
-            "美国日常口语中最常见的轻度粗口",
-            "海报 IPA 有误，damn 读 dæm，n 不发音，已订正"
-          ],
-          "explanation": "美英通用；美国口语里 damn 的使用频率极高，还派生出避讳说法 darn/dang。",
-          "status": "shared"
+            "Frustration: 'Damn, I missed the turn.'",
+            "Admiration: 'Damn, that's a nice car.'",
+            "Intensifier before adjectives: 'a damn good burger.'",
+            "Milder than 'shit' or the f-word, but still bleeped on some broadcast TV and avoided around children."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "dam"
-        ],
-        "definition": "Used to express anger or frustration; as an intensifier it can be negative (damn traffic) or positive (damn good).",
-        "examples": [
-          "Damn, I missed the bus again.",
-          "That was a damn good movie."
-        ],
-        "forms": [
-          "damned"
-        ],
-        "history": "源自拉丁语 damnare（判罪、诅咒），经古法语进入英语；本是神学词『打入地狱』，口语化后变成最常见的轻度粗口，美国人还发明了避讳版 darn。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'damn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "damn 里的 n 是哑巴：写出来吓人，读的时候不出声——记住『沉默的 n』就不会读错。",
-        "pronunciation": {
-          "fastIpa": "dæm",
-          "notes": "n 永远不发音；Damn it 常连读成 dammit。",
-          "slowIpa": "dæm"
-        },
-        "register": {
-          "explanation": "轻度粗口：朋友间日常可用，但在职场、课堂和长辈面前要避免，可用 darn 或 dang 代替。",
-          "level": "粗俗"
-        },
-        "sense": "A mild swear word expressing anger, frustration, or (in praise) strong impression: 'damn good'.",
-        "synonyms": [
-          "darn",
-          "goddamn",
-          "shoot"
-        ],
-        "usageNotes": "damn 作加强词时褒贬看后面：damn good 是夸，damn right 是『说得太对了』；在美国职场里对客户和上级绝不能用。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "诅咒；下地狱",
-            "pos": "noun",
-            "word": "damnation"
+            "term": "damn",
+            "chinese": "该死；可恶；真……",
+            "ipa": "/dæm/",
+            "originalMeaning": "A mild oath expressing anger, frustration or surprise; as an intensifier, 'very.' Literally, to condemn to hell. Informal and mildly profane.",
+            "synonyms": [
+              "darn",
+              "dang",
+              "shoot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Damn, the store closed five minutes ago.",
+              "That was a damn good game last night."
+            ],
+            "historicalEvolution": "From Old French 'damner,' Latin 'damnare' 'condemn.' The religious sense 'condemn to hell' made it an oath; it weakened into a general exclamation and intensifier over the eighteenth and nineteenth centuries."
+          },
+          {
+            "term": "damn it",
+            "chinese": "该死；可恶",
+            "ipa": "/ˈdæm ɪt/",
+            "originalMeaning": "An exclamation of anger or frustration, especially at a mistake or bad luck. Mildly profane.",
+            "synonyms": [
+              "darn it",
+              "dang it",
+              "shoot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Damn it, I locked my keys in the car.",
+              "The printer jammed again, damn it."
+            ],
+            "historicalEvolution": "Short for 'God damn it'; recorded since the eighteenth century and also written 'dammit.'"
+          },
+          {
+            "term": "not give a damn",
+            "chinese": "根本不在乎",
+            "ipa": "/nɑt ˌɡɪv ə ˈdæm/",
+            "originalMeaning": "To not care at all about something. Informal and blunt.",
+            "synonyms": [
+              "not care at all",
+              "couldn't care less"
+            ],
+            "antonyms": [
+              "care deeply"
+            ],
+            "examples": [
+              "He doesn't give a damn what the neighbors think.",
+              "Honestly, I don't give a damn who wins the award."
+            ],
+            "historicalEvolution": "'Damn' used as a noun meaning 'the smallest amount,' attested since the eighteenth century; made famous by the closing line of the 1939 film 'Gone with the Wind.'"
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/dæm/",
+          "fastIpa": "/dæm/",
+          "carefulSpeakerGuide": "DAM: one syllable with the open a of 'cat,' and the n is silent. In American speech the vowel before m is often slightly drawn out and nasal.",
+          "fastSpeechFeatures": [
+            "As an exclamation the vowel is often stretched on a falling pitch (daaamn).",
+            "In 'damn it' the m links straight into 'it': 'DAM-it.'"
+          ],
+          "intonationAndChunking": "Frustration: sharp fall (DAMN.). Admiration: long rise-fall (daaamn). As an intensifier it is stressed together with the adjective (a DAMN GOOD burger).",
+          "keyDifference": "Use the open 'cat' vowel and do not pronounce the n; 'dem' or 'damn-n' sounds wrong."
+        },
+        "grammar": {
+          "structure": "Interjection; also adjective/adverb intensifier, verb and noun.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "damn",
+              "explanation": "Used alone or with 'it.' As an informal intensifier it goes before adjectives and nouns ('damn good,' 'damn phone'); 'damned' is the older adjective form. As a verb it means 'condemn' (damned, damning)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a parking lot clutching his forehead in frustration as he sees a parking ticket tucked under his windshield wiper; medium shot, overcast daylight. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/dæm/"
       },
       "chinese": "该死的",
       "id": "13",
       "image": "vocab/everyday-fillers/13.webp",
-      "ipa": "dæm",
+      "ipa": "/dæm/",
       "word": "damn"
     },
     {
       "analysis": {
+        "translation": "哇；哇塞",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'wow' is the standard American exclamation of amazement or admiration, and with a flat tone it can show sarcasm or disapproval.",
           "evidence": [
-            "美国人表达惊叹的默认词",
-            "产品发布与广告中的高频感叹词"
-          ],
-          "explanation": "美英通用，在美国日常对话和媒体里无处不在。",
-          "status": "shared"
+            "Admiration: 'Wow, this view is incredible.'",
+            "Sarcasm or shock at rudeness: a flat 'Wow.' or 'Wow, okay.'",
+            "Used by all ages and in all but formal registers."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "whoa",
-          "vow"
+        "terms": [
+          {
+            "term": "wow",
+            "chinese": "哇；哇塞",
+            "ipa": "/waʊ/",
+            "originalMeaning": "An exclamation of strong surprise, wonder or admiration; said flatly, it can express disapproval.",
+            "synonyms": [
+              "whoa",
+              "amazing",
+              "oh my gosh"
+            ],
+            "antonyms": [
+              "meh"
+            ],
+            "examples": [
+              "Wow, you cut your hair! It looks great.",
+              "Wow, that's the third time he's canceled on us."
+            ],
+            "historicalEvolution": "A natural exclamation first recorded in Scottish English in the early 1500s; it became very common in twentieth-century American speech, and 'to wow' (impress) dates from the 1920s."
+          },
+          {
+            "term": "wow factor",
+            "chinese": "惊艳之处",
+            "ipa": "/ˈwaʊ ˌfæktɚ/",
+            "originalMeaning": "The quality of something that immediately impresses or amazes people.",
+            "synonyms": [
+              "appeal",
+              "impact",
+              "dazzle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The house is nice, but the kitchen is what gives it the wow factor.",
+              "Their presentation was accurate but lacked any wow factor."
+            ],
+            "historicalEvolution": "A compound of 'wow' and 'factor,' recorded from the 1980s in marketing and design talk."
+          }
         ],
-        "definition": "Used to express strong surprise, pleasure, or admiration, often as a complete reaction by itself.",
-        "examples": [
-          "Wow, this place is huge!",
-          "You finished already? Wow."
-        ],
-        "forms": [],
-        "history": "最早见于 16 世纪苏格兰语，是模仿惊叹声的拟声词；20 世纪在美国大众文化里被彻底普及，成为全世界通用的惊叹词，还派生了动词义『使惊艳』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'wow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "wow 倒过来还是 wow：惊到下巴掉下来，正着反着都是惊叹——回文词，自带记忆点。",
         "pronunciation": {
-          "fastIpa": "waʊ",
-          "notes": "可以拖长成 Wooow 表示更强的惊叹；短促的 Wow 在敷衍语境里可能是反话，要看语气。",
-          "slowIpa": "waʊ"
+          "slowIpa": "/waʊ/",
+          "fastIpa": "/waʊ/",
+          "carefulSpeakerGuide": "WOW: one syllable; start with rounded lips for w, open to 'ah,' then glide back to 'oo.' Don't start with a v sound.",
+          "fastSpeechFeatures": [
+            "In real amazement the vowel is often stretched on a rising-falling pitch (wooow)."
+          ],
+          "intonationAndChunking": "Amazement: high rise-fall, stretched (WOW!). Disapproval: low and flat, short (wow.).",
+          "keyDifference": "Round the lips at the start and finish the 'ow' glide; 'vow' or 'wah' sounds off."
         },
-        "register": {
-          "explanation": "纯口语感叹词，老少皆宜，没有粗俗成分，是最安全的惊叹词。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Interjection; also a verb ('to wow') and noun.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "wow",
+              "explanation": "Used alone or at the start of a sentence with a comma. As a transitive verb, 'wow' means 'impress greatly': 'She wowed the judges' (wowed, wowing)."
+            }
+          ]
         },
-        "sense": "The standard exclamation of amazement and admiration.",
-        "synonyms": [
-          "amazing",
-          "whoa",
-          "oh my"
-        ],
-        "usageNotes": "wow 还能当动词用：The singer wowed the audience（征服全场）；单独一句 Wow 在讽刺语境里可能是『真行啊你』，注意对方表情。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo: a family of hikers standing at a canyon overlook, the young son's mouth wide open in amazement as he takes in the view; wide shot from behind and to the side, golden-hour light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/waʊ/"
       },
       "chinese": "哇",
       "id": "14",
       "image": "vocab/everyday-fillers/14.webp",
-      "ipa": "waʊ",
+      "ipa": "/waʊ/",
       "word": "wow"
     },
     {
       "analysis": {
+        "translation": "妈的；糟了；该死",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'shit' is an extremely common American expletive for mistakes, bad luck, pain and frustration, but it is vulgar: fine among close friends, offensive in polite, professional or family settings.",
           "evidence": [
-            "美国口语固定表达 shit happens（倒霉事难免）",
-            "美剧中最高频的粗口之一"
-          ],
-          "explanation": "美英通用；美国口语里 shit 的构词能力极强（holy shit、shit happens 等固定说法）。",
-          "status": "shared"
+            "It is stronger than 'damn' and is bleeped on broadcast network TV.",
+            "Polite substitutes Americans use: 'shoot,' 'crap' (still mild-vulgar), 'oh no.'",
+            "As slang it also means 'stuff' ('grab your shit') or 'nonsense'; 'the shit' means 'the best.'",
+            "Learners should understand it but use it carefully."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "shoot"
+        "terms": [
+          {
+            "term": "shit",
+            "chinese": "妈的；糟了",
+            "ipa": "/ʃɪt/",
+            "originalMeaning": "A vulgar exclamation of anger, alarm or disappointment; literally, excrement. Taboo in polite speech.",
+            "synonyms": [
+              "crap",
+              "damn",
+              "shoot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Shit, I left my wallet at home.",
+              "Oh shit, the meeting started ten minutes ago."
+            ],
+            "historicalEvolution": "From Old English 'scite' 'dung' and the verb 'scītan.' Taboo since the early modern period; its use as an exclamation is recorded from the early twentieth century."
+          },
+          {
+            "term": "no shit",
+            "chinese": "废话；还用你说",
+            "ipa": "/ˌnoʊ ˈʃɪt/",
+            "originalMeaning": "A sarcastic reply meaning 'that's obvious'; less often, a sincere 'really?'. Vulgar.",
+            "synonyms": [
+              "obviously",
+              "no kidding",
+              "duh"
+            ],
+            "antonyms": [],
+            "examples": [
+              "'It's cold outside.' 'No shit, it's January.'",
+              "'You know he's dating your sister?' 'No shit? Since when?'"
+            ],
+            "historicalEvolution": "American slang from the early twentieth century, originally a sincere 'honestly'; the sarcastic sense became dominant later."
+          },
+          {
+            "term": "shit happens",
+            "chinese": "倒霉事总会发生",
+            "ipa": "/ˈʃɪt ˈhæpənz/",
+            "originalMeaning": "Bad things happen for no reason and you just have to accept them. Vulgar.",
+            "synonyms": [
+              "stuff happens",
+              "it is what it is"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My phone fell in the lake, but shit happens.",
+              "We lost the client. Shit happens; let's move on."
+            ],
+            "historicalEvolution": "An American catchphrase recorded from the early 1980s that spread on bumper stickers; 'stuff happens' is the clean form."
+          }
         ],
-        "definition": "A taboo word used to express anger, pain, or frustration; in slang it can mean things/stuff, and 'the shit' paradoxically means the best.",
-        "examples": [
-          "Oh shit, I sent the email to the wrong person.",
-          "This shit happens every single week."
-        ],
-        "forms": [
-          "shitty"
-        ],
-        "history": "源自古英语 scite，与德语 Scheiße 同源，是日耳曼语的老牌粗口；几百年来一直是英语里最万能的粗口之一，还长出了 the shit（最棒的）这类反转俚语义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'shit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "把 shit 想成粗口界的瑞士军刀：感叹、指物、骂街全能——但刀再好用，也不能在正式场合掏出来。",
         "pronunciation": {
-          "fastIpa": "ʃɪt",
-          "notes": "sh 读 /ʃ/，i 是短音 /ɪ/；别和 sheet（床单）混，后者是长音 /ʃit/。",
-          "slowIpa": "ʃɪt"
+          "slowIpa": "/ʃɪt/",
+          "fastIpa": "/ʃɪʔ/",
+          "carefulSpeakerGuide": "SHIT: one syllable with a short, relaxed 'ih' vowel, not a long 'ee' (which gives 'sheet'). The t is often a glottal stop or unreleased.",
+          "fastSpeechFeatures": [
+            "The final t is commonly a glottal stop or unreleased.",
+            "Before a vowel ('oh shit, I…') the t may flap to a quick d-like sound."
+          ],
+          "intonationAndChunking": "Usually a single sharp falling chunk (SHIT.). Alarm is high and quick; resignation is low and drawn out.",
+          "keyDifference": "Keep the vowel short and lax, 'ih'; a long 'ee' changes the word to 'sheet.'"
         },
-        "register": {
-          "explanation": "标准粗口：朋友间极其常见，但任何正式场合、职场和长辈面前都不能用，可用 shoot 或 crap 代替。",
-          "level": "粗俗"
+        "grammar": {
+          "structure": "Interjection; also uncountable noun and irregular verb.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "shit",
+              "explanation": "Used alone or with 'oh.' As a vulgar uncountable noun it means 'stuff' or 'nonsense.' The verb is irregular: past 'shit' or 'shat.' Adjective forms: 'shitty' (very bad)."
+            }
+          ]
         },
-        "sense": "A vulgar all-purpose exclamation for bad luck, mistakes, and frustration; also slang for 'stuff' or, with 'the', the best.",
-        "synonyms": [
-          "damn",
-          "crap",
-          "shoot"
-        ],
-        "usageNotes": "这是本主题里最需要克制的一个词：能听懂、会识别即可，在美国职场和公共场合主动使用风险很高；委婉版 shoot/crap 安全得多。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman standing beside a car with a flat tire on a rural roadside, hands on her head in dismay; medium-wide shot, overcast afternoon light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ʃɪʔ/"
       },
       "chinese": "该死",
       "id": "15",
       "image": "vocab/everyday-fillers/15.webp",
-      "ipa": "ʃɪt",
+      "ipa": "/ʃɪʔ/",
       "word": "shit"
     },
     {
       "analysis": {
+        "translation": "哎呀；糟糕",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'oops' is the standard light American exclamation when you make or notice a small mistake.",
           "evidence": [
-            "美国人打翻东西、发错消息时最常见的反应词",
-            "流行文化中 Oops! 的高频出现"
-          ],
-          "explanation": "美英通用，在美国日常口语里是小失误的第一反应词。",
-          "status": "shared"
+            "Used for spills, drops and slips of the tongue: 'Oops, wrong button.'",
+            "Its lightness makes a minor error less awkward; for serious errors it sounds flippant.",
+            "Variants: 'whoops' (similar), 'oopsie' (childish or cute), 'oops-a-daisy' (to a child who falls)."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "whoops"
+        "terms": [
+          {
+            "term": "oops",
+            "chinese": "哎呀；糟糕",
+            "ipa": "/ʊps/",
+            "originalMeaning": "An exclamation used when you make a small mistake or have a minor accident, or notice someone else's.",
+            "synonyms": [
+              "whoops",
+              "my bad",
+              "uh-oh"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oops, I just spilled coffee on your notes.",
+              "Oops, I meant to say Tuesday, not Thursday."
+            ],
+            "historicalEvolution": "A natural exclamation of uncertain origin, possibly influenced by the older 'upsy-daisy' said when lifting a child; recorded from the 1920s–30s in American English."
+          }
         ],
-        "definition": "Used when you make a small mistake or accident, or notice someone else's; softens the moment with humor.",
-        "examples": [
-          "Oops, I spilled a little coffee.",
-          "Oops — wrong room, sorry!"
-        ],
-        "forms": [],
-        "history": "20 世纪初出现在美国口语里，是模仿失手时自然发声的拟声词（与 whoops 变体同源）；后成为英语世界通用的『小失误专用词』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'oops' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "oops 的画面是手一滑、东西一掉，嘴里自动蹦出的声音——小失误配小声音。",
         "pronunciation": {
-          "fastIpa": "ʊps",
-          "notes": "oo 读短音 /ʊ/ 不是长音 /u/；海报标长音偏正式，本卡按常见美式读法标 ʊps。",
-          "slowIpa": "ʊps"
+          "slowIpa": "/ʊps/",
+          "fastIpa": "/ʊps/",
+          "carefulSpeakerGuide": "OOPS: one syllable. Most Americans use the short vowel of 'book' (some use the 'oo' of 'boot'). End with p and s together, with no vowel between them.",
+          "fastSpeechFeatures": [
+            "The p and s form a tight cluster; the p is barely released before the s."
+          ],
+          "intonationAndChunking": "A quick fall, often a bit higher in pitch (OOPS.). A sing-song 'oop-sie' is playful.",
+          "keyDifference": "Say the 'ps' together at the end; 'oo-puh-s' with an added vowel sounds unnatural."
         },
-        "register": {
-          "explanation": "纯口语感叹词，语气轻松幽默，适合小失误；重大事故面前用它会显得轻浮。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Interjection.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "oops",
+              "explanation": "Used alone or followed by a comment: 'Oops, sorry.' It does not change form and is not used as a noun in standard speech, though 'an oops' (a small mistake) appears jokingly."
+            }
+          ]
         },
-        "sense": "The light exclamation for a small mistake: spilling, dropping, or saying the wrong thing.",
-        "synonyms": [
-          "whoops",
-          "uh-oh",
-          "my bad"
-        ],
-        "usageNotes": "Oopsie 是更可爱、孩子气的变体；美国人发错消息后补一句 Oops, wrong person 是标准救场句。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in a bright kitchen grimacing playfully as a few eggs slip from a carton and crack on the floor; medium shot, natural daylight. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ʊps/"
       },
       "chinese": "哎呀",
       "id": "16",
       "image": "vocab/everyday-fillers/16.webp",
-      "ipa": "ʊps",
+      "ipa": "/ʊps/",
       "word": "oops"
     },
     {
       "analysis": {
+        "translation": "太棒了；了不起",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'awesome' as an all-purpose word for 'great' is a hallmark of American speech, used for everything from a vacation to a quick 'Awesome, thanks!'",
           "evidence": [
-            "Awesome! 是美国人脱口而出的赞美感叹",
-            "源自美国冲浪与滑板青年文化的俚语用法"
-          ],
-          "explanation": "赞美义是地道的美式用法：20 世纪 80 年代从美国青年俚语扩散到全世界，如今是美式口语的招牌词。",
-          "status": "american"
+            "Americans use 'Awesome!' as a cheerful acknowledgment: 'Your order will be ready in five minutes.' 'Awesome.'",
+            "British speakers more often say 'brilliant' or 'lovely' in the same slot.",
+            "In formal writing it keeps its older sense, 'inspiring awe' ('the awesome power of the storm')."
+          ]
         },
-        "antonyms": [
-          "awful",
-          "terrible",
-          "lame"
-        ],
-        "confusables": [
-          "awful",
-          "awe"
-        ],
-        "definition": "Originally 'inspiring awe'; in everyday American English it simply means excellent or impressive and is used for almost anything positive.",
-        "examples": [
-          "Awesome! I can't believe you got the tickets.",
-          "The concert last night was totally awesome."
-        ],
-        "forms": [
-          "awesomely"
-        ],
-        "history": "由 awe（敬畏）加后缀 -some 构成，16 世纪末出现时指『令人敬畏的』；20 世纪 80 年代在美国青年俚语（冲浪、滑板文化）里被彻底口语化，变成万能赞美词，是美式英语向外输出的代表词之一。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Awesome' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "awesome 和 awful 是 awe 的一对反义后代：一个『敬畏到叫好』、一个『敬畏到发抖』——记住 awe 这个根，两个词一起拿下。",
-        "pronunciation": {
-          "fastIpa": "ˈɔsəm",
-          "notes": "只有两个音节；美式发音里 aw 读 /ɔ/，部分美国人读 /ɑ/，两种都正常。",
-          "slowIpa": "ˈɔ səm"
-        },
-        "register": {
-          "explanation": "美式口语的标志性赞美词，语气随意亲切；正式写作中应换用 impressive 或 excellent。",
-          "level": "日常口语"
-        },
-        "sense": "Extremely good or impressive; in casual American speech, the all-purpose word for 'great!'",
-        "synonyms": [
-          "amazing",
-          "great",
-          "fantastic"
-        ],
-        "usageNotes": "单独成句 Awesome! 是最典型的美式回应；但语气偏随意，长辈或正式场合面前夸人建议用 wonderful 或 impressive 更稳妥。本词在《老外口头禅》主题中同义复用本条内容。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "敬畏、惊叹",
-            "pos": "noun",
-            "word": "awe"
+            "term": "awesome",
+            "chinese": "太棒了；极好的",
+            "ipa": "/ˈɔsəm/",
+            "originalMeaning": "Informal: extremely good or impressive. Original sense: inspiring awe, a mix of wonder and fear.",
+            "synonyms": [
+              "great",
+              "amazing",
+              "fantastic",
+              "terrific"
+            ],
+            "antonyms": [
+              "terrible",
+              "lame",
+              "awful"
+            ],
+            "examples": [
+              "We had an awesome time at the lake this weekend.",
+              "'I saved you a seat.' 'Awesome, thanks!'"
+            ],
+            "historicalEvolution": "From 'awe' + '-some,' recorded from the late 1500s meaning 'full of awe' and then 'inspiring awe.' The weakened slang sense 'excellent' spread in American youth speech in the 1970s–80s."
           },
           {
-            "chinese": "糟糕的；可怕的",
-            "pos": "adjective",
-            "word": "awful"
+            "term": "that's awesome",
+            "chinese": "太棒了",
+            "ipa": "/ˌðæts ˈɔsəm/",
+            "originalMeaning": "An enthusiastic reaction to good news or something impressive.",
+            "synonyms": [
+              "that's great",
+              "that's amazing"
+            ],
+            "antonyms": [
+              "that's terrible",
+              "that's too bad"
+            ],
+            "examples": [
+              "You got the job? That's awesome!",
+              "That's awesome that your grandma is learning to code."
+            ],
+            "historicalEvolution": "A natural sentence frame with the slang 'awesome,' common in American conversation since the 1980s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɔ.səm/",
+          "fastIpa": "/ˈɑsəm/",
+          "carefulSpeakerGuide": "AW-sum: stress on the first syllable; the second is a weak 'sum' with a schwa. The s is a plain s, never z. Many Americans say the first vowel as an open 'ah' (AH-sum).",
+          "fastSpeechFeatures": [
+            "Speakers with the cot-caught merger say /ˈɑsəm/.",
+            "The second syllable reduces to a schwa: 'sum,' not 'some' with a full vowel."
+          ],
+          "intonationAndChunking": "Stress the first syllable with a rise-fall (AWesome!). In 'that's awesome' the peak falls on AW.",
+          "keyDifference": "Put all the stress on the first syllable and reduce the second to 'sum.'"
+        },
+        "grammar": {
+          "structure": "Adjective (gradable); also used alone as an interjection.",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "awesome",
+              "explanation": "Usually takes 'so,' 'really,' 'totally' rather than 'very' in casual speech; 'more awesome' and 'most awesome' are the comparative forms. Adverb 'awesomely'; noun 'awesomeness' (informal). Do not confuse with 'awful' (very bad)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage girl jumping and cheering with both arms raised as she opens a birthday present containing a new skateboard, friends laughing around her in a backyard; medium shot, bright afternoon light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈɑsəm/"
       },
       "chinese": "太棒了",
       "id": "17",
       "image": "vocab/everyday-fillers/17.webp",
-      "ipa": "ˈɔsəm",
+      "ipa": "/ˈɑsəm/",
       "word": "awesome"
     },
     {
       "analysis": {
+        "translation": "嗯；这个嘛；好吧",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'well' is one of the most common American discourse markers: it buys time, softens a disagreement or bad news, signals a shift, or shows surprise.",
           "evidence": [
-            "美国日常对话中最高频的句首词之一",
-            "Oh well（算了）是美式固定说法"
-          ],
-          "explanation": "美英通用；美国人对话里 well 的出现频率极高，是组织语言的天然缓冲。",
-          "status": "shared"
+            "Softening: 'Well, I'm not sure that's true.'",
+            "Thinking time: 'Well… let me check my calendar.'",
+            "Resignation: 'Oh well.'",
+            "Surprise or emphasis: 'Well, look who's here!'"
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "will"
-        ],
-        "definition": "Used at the start of a sentence to pause, qualify, or soften what follows; also expresses resignation ('oh well') or surprise.",
-        "examples": [
-          "Well, I guess you're right.",
-          "Well, what do you think?"
-        ],
-        "forms": [],
-        "history": "well 本义是副词『好地』（源自古英语 wel）；作句首语气词的用法在中古英语时期就已出现，原理是把『好吧』放在句首给后面的话垫一层缓冲。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'well' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "well 是对话的『缓冲垫』：话不好直接说时先垫一个 well，后面什么都好开口了。",
-        "pronunciation": {
-          "fastIpa": "wɛl",
-          "notes": "拖长的 Well... 表示犹豫或欲言又止；短促的 Well! 带惊讶。",
-          "slowIpa": "wɛl"
-        },
-        "register": {
-          "explanation": "最常用的句首填充词之一，老少皆宜；写正式文章时应删去。",
-          "level": "日常口语"
-        },
-        "sense": "As a discourse marker: a pause word that introduces a reply, softens disagreement, or signals 'let me think'.",
-        "synonyms": [
-          "so",
-          "um",
-          "hmm"
-        ],
-        "usageNotes": "well 作口头禅时与『好』无关，纯粹是语气缓冲；海报 gloss『好吧』抓的正是这个用法。Oh well 是认命句：事情已发生，算了。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "健康的；身体好的（本义）",
-            "pos": "adjective",
-            "word": "well"
+            "term": "well",
+            "chinese": "嗯；这个嘛；好吧",
+            "ipa": "/wɛl/",
+            "originalMeaning": "A discourse marker used at the start of an utterance to pause, hesitate, soften what follows, change the topic, or express surprise.",
+            "synonyms": [
+              "so",
+              "um",
+              "now"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Well, I guess we could try the other restaurant.",
+              "Well, that didn't go the way I planned."
+            ],
+            "historicalEvolution": "From the Old English adverb 'wel' 'in a good way.' Its use as an introductory word in speech is recorded since Old English, growing into today's hesitation and softening marker."
+          },
+          {
+            "term": "well, well, well",
+            "chinese": "哟，瞧瞧这是谁",
+            "ipa": "/ˈwɛl ˈwɛl ˈwɛl/",
+            "originalMeaning": "A playful or smug expression of surprise, often on catching someone or meeting them unexpectedly.",
+            "synonyms": [
+              "look who it is",
+              "what do we have here"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Well, well, well, look who finally showed up.",
+              "Well, well, well, so you're the one eating my snacks."
+            ],
+            "historicalEvolution": "The tripled discourse marker, used for emphasis since at least the nineteenth century and a stock line in detective stories and films."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/wɛl/",
+          "fastIpa": "/wɛɫ/",
+          "carefulSpeakerGuide": "WELL: one syllable with a round-lipped w, short 'eh,' and a dark l at the end, made with the tongue tip up and the back of the tongue raised. Don't drop the l or turn it into 'weh-oo' with a vowel.",
+          "fastSpeechFeatures": [
+            "The final l is dark (velarized), giving a hollow sound.",
+            "As a hesitation marker it is often stretched: 'we-e-ell…'."
+          ],
+          "intonationAndChunking": "Usually its own chunk followed by a pause. Hesitation: level or slightly falling and drawn out. Surprise: rise-fall (WELL!).",
+          "keyDifference": "Finish with a real dark l, tongue tip touching behind the teeth; ending on a vowel sounds like 'weo.'"
+        },
+        "grammar": {
+          "structure": "Discourse marker (interjection); also adverb, adjective and noun.",
+          "points": [
+            {
+              "label": "Discourse marker",
+              "excerpt": "well",
+              "explanation": "At the start of a turn, followed by a comma or pause. As an adverb, 'well' is the adverb of 'good' ('She sings well'), comparative 'better,' superlative 'best.' As an adjective it means 'healthy' ('I'm not well')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man at an office desk pausing thoughtfully with his hand on his chin before answering a colleague's question; medium close-up, soft daylight from a window. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/wɛɫ/"
       },
       "chinese": "好吧",
       "id": "18",
       "image": "vocab/everyday-fillers/18.webp",
-      "ipa": "wɛl",
+      "ipa": "/wɛɫ/",
       "word": "well"
     },
     {
       "analysis": {
+        "translation": "酷；好的；没问题",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'cool' is a core American slang word meaning 'great' or 'stylish,' and as a reply it means 'okay, fine with me'; it has stayed current since the mid-twentieth century.",
           "evidence": [
-            "cool jazz 是 40 年代美国音乐流派",
-            "中文网络词『酷』直接音译自 cool 的美式俚语义"
-          ],
-          "explanation": "『酷』这个义项是地道的美国创造：源自爵士时代的非裔美国人俚语，后成为全球青年文化的通用词，中文『酷』就是它的音译。",
-          "status": "american"
+            "Agreement: 'I'll meet you at eight.' 'Cool.'",
+            "Approval: 'That's a cool jacket.'",
+            "'Be cool with something' means accept it: 'Are you cool with pizza?'.",
+            "'Keep your cool' / 'lose your cool' refer to staying calm."
+          ]
         },
-        "antonyms": [
-          "lame",
-          "uncool",
-          "dorky"
-        ],
-        "confusables": [
-          "cold",
-          "coal"
-        ],
-        "definition": "Informal word meaning stylish or excellent; also used to agree ('Cool, see you at eight') and to describe a calm, unemotional manner.",
-        "examples": [
-          "That's a really cool jacket.",
-          "Cool — I'll pick you up at seven."
-        ],
-        "forms": [
-          "cooler",
-          "coolest"
-        ],
-        "history": "cool 的『酷』义来自 20 世纪 30–40 年代美国非裔爵士乐手的俚语（cool jazz 冷爵士），由『冷静、不动声色』的态度美学引申为『有型、很棒』，是美式俚语输出全球的代表作。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'cool' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "cool 的起点是『冷』：爵士乐手越冷静越有型——记住『冷到发酷』这条线，词义就顺了。",
-        "pronunciation": {
-          "fastIpa": "kul",
-          "notes": "单音节长音 /u/；拖长 Coooool 是更兴奋的夸法。",
-          "slowIpa": "kul"
-        },
-        "register": {
-          "explanation": "最万能的随意赞美词之一，年轻人到中年人都用；正式场合换用 impressive。",
-          "level": "日常口语"
-        },
-        "sense": "Fashionable, impressive, or generally good; also 'fine with me' and calm-tempered.",
-        "synonyms": [
-          "awesome",
-          "great",
-          "stylish"
-        ],
-        "usageNotes": "cool 还可以表示『我没意见』（I'm cool with that）；夸人穿搭、想法、东西都百搭，是本主题里最安全好用的赞美词之一。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "使冷却",
-            "pos": "verb",
-            "word": "cool"
+            "term": "cool",
+            "chinese": "酷；好的；没问题",
+            "ipa": "/kul/",
+            "originalMeaning": "Informal: very good, stylish or impressive; also used as a reply meaning 'okay.' Literal sense: fairly cold.",
+            "synonyms": [
+              "great",
+              "awesome",
+              "okay",
+              "fine"
+            ],
+            "antonyms": [
+              "lame",
+              "uncool"
+            ],
+            "examples": [
+              "Your new apartment is really cool.",
+              "'Can we push the call to three?' 'Sure, cool.'"
+            ],
+            "historicalEvolution": "From Old English 'cōl' 'moderately cold.' 'Calm, unexcited' dates from Old English times; the slang sense 'excellent, fashionable' arose in African American jazz culture in the 1930s–40s and spread widely."
           },
           {
-            "chinese": "冷静；酷劲儿",
-            "pos": "noun",
-            "word": "coolness"
+            "term": "be cool with",
+            "chinese": "能接受；对……没意见",
+            "ipa": "/bi ˈkul wɪð/",
+            "originalMeaning": "To be fine with or accept something or someone. Informal.",
+            "synonyms": [
+              "be okay with",
+              "be fine with"
+            ],
+            "antonyms": [
+              "be against",
+              "object to"
+            ],
+            "examples": [
+              "Are you cool with me bringing a friend?",
+              "My boss is cool with remote work on Fridays."
+            ],
+            "historicalEvolution": "From the slang 'cool' meaning 'acceptable,' recorded in American English from the 1960s–70s."
+          },
+          {
+            "term": "lose your cool",
+            "chinese": "失去冷静；发火",
+            "ipa": "/ˌluz jɚ ˈkul/",
+            "originalMeaning": "To stop being calm and become angry or upset; 'keep your cool' is the opposite.",
+            "synonyms": [
+              "lose your temper",
+              "flip out"
+            ],
+            "antonyms": [
+              "keep your cool",
+              "stay calm"
+            ],
+            "examples": [
+              "He lost his cool when the referee ignored the foul.",
+              "Try not to lose your cool in the interview, even if they push you."
+            ],
+            "historicalEvolution": "'Cool' used as a noun meaning 'composure,' American slang from the 1960s."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/kul/",
+          "fastIpa": "/kuɫ/",
+          "carefulSpeakerGuide": "KOOL: one syllable, a long 'oo,' and a dark l at the end with the tongue tip raised. Don't drop the l ('koo') or add a vowel ('koo-luh').",
+          "fastSpeechFeatures": [
+            "The final l is dark and may make the vowel sound slightly like 'oo-uh.'",
+            "As a lukewarm reply ('cool, cool') it is short and low."
+          ],
+          "intonationAndChunking": "Agreement: short fall (cool.). Enthusiasm: rise-fall (COOL!). A level 'cool…' can sound unenthusiastic.",
+          "keyDifference": "Finish with a real dark l; Chinese speakers often drop it, which makes 'cool' sound like 'coo.'"
+        },
+        "grammar": {
+          "structure": "Adjective (gradable); also interjection, verb and noun.",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "cool",
+              "explanation": "Comparative 'cooler,' superlative 'coolest.' 'Cool with + noun/-ing' = fine with. As a verb, 'cool (down/off)' means become cooler or calmer. As a noun in 'keep/lose your cool' it means composure."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two college students outside a campus building, one showing the other a vintage film camera, the friend nodding with an impressed smile; medium shot, late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/kuɫ/"
       },
       "chinese": "酷",
       "id": "19",
       "image": "vocab/everyday-fillers/19.webp",
-      "ipa": "kul",
+      "ipa": "/kuɫ/",
       "word": "cool"
     },
     {
       "analysis": {
+        "translation": "就是；那个；好像",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — filler 'like' is a signature of casual American speech, especially among younger speakers; it fills pauses, hedges a number or description, and introduces quoted thoughts ('I was like, \"no way\"').",
           "evidence": [
-            "be like 引语用法是美式口语的典型特征",
-            "海报 gloss『像』是 like 的本义，本卡重点收录其口头禅用法"
-          ],
-          "explanation": "填充词 like 是美式口语的标志现象：源自 80 年代加州青年文化，现已传遍英语世界。",
-          "status": "american"
+            "Hedging: 'It took, like, two hours' means 'about two hours.'",
+            "Quotative 'be like' reports speech or reaction: 'She was like, \"Are you serious?\"'.",
+            "Heavy use can sound immature in interviews or presentations, so educated speakers cut it back there.",
+            "Its standard senses, 'similar to' and 'enjoy,' are unaffected."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "likely",
-          "alike"
-        ],
-        "definition": "As a discourse marker, like fills pauses, introduces examples or quotes, and softens statements; its dictionary senses are 'similar to' and 'to enjoy'.",
-        "examples": [
-          "It was, like, the biggest dog I've ever seen.",
-          "She was like, 'no way,' and I was like, 'way.'"
-        ],
-        "forms": [
-          "liked",
-          "liking"
-        ],
-        "history": "like 本义『相似』（源自古英语 gelic）；作填充词的用法在 20 世纪 80 年代从美国加州 Valley Girl 文化爆发流行，一度被批评，如今已是英语口语的自然组成部分，语言学界称之为引语 like（quotative like）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'like' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "like 是大脑的『缓冲气泡』：话还没想好时先冒一个 like 占位——美国年轻人一句话能塞三个。",
-        "pronunciation": {
-          "fastIpa": "laɪk",
-          "notes": "作填充词时读得轻而快，常弱化到几乎听不见；引语 be like 后面常配表情和语气模仿。",
-          "slowIpa": "laɪk"
-        },
-        "register": {
-          "explanation": "纯口语填充词，年轻人口语中频率极高；正式写作和演讲中要控制用量。",
-          "level": "日常口语"
-        },
-        "sense": "As a filler: the famous conversational pause word ('it was, like, huge'); in its core senses, 'similar to' and 'enjoy'.",
-        "synonyms": [
-          "kind of",
-          "sort of",
-          "you know"
-        ],
-        "usageNotes": "海报只给了本义『像』，但作为口头禅，like 的核心价值是填充与引语（She was like, '...' = 她当时就说……）；学美式口语绕不开它，但自己说话时别滥用。 另注意区分：like 在《社交媒体》主题中另有一条『点赞』义项的条目（动词），与本条的填充词/口头禅用法完全不同，不要混淆。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "可能的",
-            "pos": "adjective",
-            "word": "likely"
+            "term": "like",
+            "chinese": "就是；那个；大概",
+            "ipa": "/laɪk/",
+            "originalMeaning": "As a filler: a word used to pause, hedge, approximate ('about'), or highlight what follows. Core senses: 'similar to' and 'enjoy.' Informal.",
+            "synonyms": [
+              "um",
+              "you know",
+              "about",
+              "kind of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The line was, like, around the block.",
+              "I'll be there in, like, five minutes."
+            ],
+            "historicalEvolution": "From Old English 'gelīc' 'similar.' Hedging 'like' is recorded in the 1800s; it spread through beatnik and Valley Girl speech in the mid- and late twentieth century, and quotative 'be like' emerged in the 1980s."
           },
           {
-            "chinese": "相似的",
-            "pos": "adjective",
-            "word": "alike"
+            "term": "be like",
+            "chinese": "说；心想",
+            "ipa": "/bi ˈlaɪk/",
+            "originalMeaning": "Used to report what someone said, thought or how they reacted, often acting it out. Informal.",
+            "synonyms": [
+              "say",
+              "go",
+              "think"
+            ],
+            "antonyms": [],
+            "examples": [
+              "When I told him the price, he was like, 'Are you kidding me?'",
+              "I'm like, why didn't anyone tell me the party was canceled?"
+            ],
+            "historicalEvolution": "A quotative pattern first noted in American youth speech in the early 1980s; it has since spread across age groups and other English-speaking countries."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/laɪk/",
+          "fastIpa": "/laɪk/",
+          "carefulSpeakerGuide": "LIKE: one syllable with a clear l, the 'ah-ee' glide, and a final k. As a filler it is unstressed, quick and set off by short pauses: 'it was, like, huge.'",
+          "fastSpeechFeatures": [
+            "As a filler it is short and low in pitch, sometimes with the k barely released.",
+            "Before a vowel the k links: 'like, a lot' sounds like 'li-ka lot.'"
+          ],
+          "intonationAndChunking": "Filler 'like' is unstressed and sits between small pauses; the stress goes on the word after it (it was, like, HUGE). In 'I was like…' the stress jumps to the quoted words.",
+          "keyDifference": "Keep filler 'like' unstressed and quick; stressing it turns it back into the verb or preposition."
+        },
+        "grammar": {
+          "structure": "Discourse marker; also preposition, verb and quotative.",
+          "points": [
+            {
+              "label": "Discourse marker",
+              "excerpt": "like",
+              "explanation": "As a filler it can go almost anywhere and adds no grammar. Quotative 'be like' takes a quote or acted-out reaction. In standard use 'like' is a preposition ('like a bird') or a regular verb (liked, liking); formal writing uses 'as' or 'as if' before a clause."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two teenage girls sitting on a park bench, one telling an animated story with wide eyes and expressive hand gestures, the other laughing; medium shot, warm afternoon light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/laɪk/"
       },
       "chinese": "像",
       "id": "20",
       "image": "vocab/everyday-fillers/20.webp",
-      "ipa": "laɪk",
+      "ipa": "/laɪk/",
       "word": "like"
     },
     {
       "analysis": {
+        "translation": "好的；行；还行",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'okay' (OK) is an American invention and the most common way Americans agree, accept, confirm understanding, move to a new topic, or say something is 'fine but not great.'",
           "evidence": [
-            "OK 起源于 1839 年美国报纸的缩略玩笑",
-            "海报拼作 okay，是 OK 的完整拼写形式"
-          ],
-          "explanation": "OK 是美式英语送给全世界的第一大礼：1839 年诞生于波士顿，如今是全球通用词。",
-          "status": "american"
+            "Agreement: 'Let's leave at six.' 'Okay.'",
+            "Checking understanding: 'Turn left at the light, okay?'.",
+            "Transition: 'Okay, let's get started.'",
+            "'It was okay' means average, not good; the tone matters."
+          ]
         },
-        "antonyms": [
-          "no way",
-          "not okay"
+        "terms": [
+          {
+            "term": "okay",
+            "chinese": "好的；行；还行",
+            "ipa": "/ˌoʊˈkeɪ/",
+            "originalMeaning": "Used to agree, accept or confirm; as an adjective, acceptable or satisfactory but not excellent. Also spelled OK.",
+            "synonyms": [
+              "all right",
+              "sure",
+              "fine"
+            ],
+            "antonyms": [
+              "no way",
+              "not okay"
+            ],
+            "examples": [
+              "Okay, I'll call you back after lunch.",
+              "The food was okay, but the service was great."
+            ],
+            "historicalEvolution": "First recorded in Boston newspapers in 1839 as 'O.K.,' a jokey abbreviation of 'oll korrect' (a misspelling of 'all correct'); it was boosted by the 1840 'Old Kinderhook' presidential campaign and spread worldwide."
+          },
+          {
+            "term": "be okay with",
+            "chinese": "能接受；觉得……可以",
+            "ipa": "/bi ˌoʊˈkeɪ wɪð/",
+            "originalMeaning": "To accept or not mind something.",
+            "synonyms": [
+              "be fine with",
+              "be cool with"
+            ],
+            "antonyms": [
+              "object to",
+              "mind"
+            ],
+            "examples": [
+              "Are you okay with sitting on the patio?",
+              "I'm not okay with you reading my messages."
+            ],
+            "historicalEvolution": "An extension of 'okay' meaning 'acceptable,' common in American speech since the mid-twentieth century."
+          },
+          {
+            "term": "is it okay if",
+            "chinese": "……可以吗",
+            "ipa": "/ɪz ɪt ˌoʊˈkeɪ ɪf/",
+            "originalMeaning": "A polite, informal way to ask permission, followed by a clause.",
+            "synonyms": [
+              "do you mind if",
+              "can I",
+              "would it be all right if"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Is it okay if I open the window?",
+              "Is it okay if we reschedule for Thursday?"
+            ],
+            "historicalEvolution": "A permission frame built on 'okay' meaning 'acceptable,' widespread in American English since the twentieth century."
+          }
         ],
-        "confusables": [
-          "okie"
-        ],
-        "definition": "Used to agree, accept, confirm, ask if things are understood, or signal a transition; spelled OK, okay, or O.K.",
-        "examples": [
-          "Okay, let's get started.",
-          "I'll be there at six, okay?"
-        ],
-        "forms": [],
-        "history": "OK 诞生于 1839 年的波士顿报纸，是当时流行的拼写玩笑 oll korrect（all correct 的故意错拼）的缩略；后经范布伦总统竞选（Old Kinderhook）传遍美国，是公认的『最美国』的词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'okay' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "OK 的老祖宗是个错别字玩笑：oll korrect——故意把 all correct 拼错，缩成 OK 后红了快两百年。",
         "pronunciation": {
-          "fastIpa": "oʊˈkeɪ",
-          "notes": "语调决定功能：降调是『好，就这么定』，升调 Okay? 是『听懂了吗？』",
-          "slowIpa": "oʊ ˈkeɪ"
+          "slowIpa": "/ˌoʊ.ˈkeɪ/",
+          "fastIpa": "/oʊˈkeɪ/",
+          "carefulSpeakerGuide": "oh-KAY: two syllables, stress on KAY. Both vowels glide: 'oh-oo,' then 'eh-ee.' The k is aspirated, with a small puff of air.",
+          "fastSpeechFeatures": [
+            "The first syllable often shortens or drops: 'kay.'",
+            "Repeated 'okay, okay' can mean 'I get it, stop.'"
+          ],
+          "intonationAndChunking": "Agreement: falling on KAY (o-KAY.). Checking understanding: rising (okay?). Topic shift: high and drawn out (o-KAAY, so…).",
+          "keyDifference": "Stress the second syllable and keep both diphthongs; 'O-keh' with stress on the first part sounds foreign."
         },
-        "register": {
-          "explanation": "万能中性词，口语里全能；正式书面语中避免全大写连用显得随意。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Interjection; also adjective, adverb, noun and verb.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "okay",
+              "explanation": "Used alone or at the start of a sentence. As an adjective, 'okay' is predicative ('Are you okay?'). As a noun, 'get the okay' means get approval; as a verb, 'okay a plan' (okayed, okaying)."
+            }
+          ]
         },
-        "sense": "The all-purpose OK: agreement, acceptance, checking understanding, and starting a topic.",
-        "synonyms": [
-          "all right",
-          "sure",
-          "fine"
-        ],
-        "usageNotes": "okay 作形容词表示『还行、不错』（The food was okay = 还凑合），语气比 good 弱一档；夸人时别用 okay，会显得勉强。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo: a team leader standing by a whiteboard in a meeting room giving an OK hand sign to a colleague who has just finished explaining a plan; medium shot, soft overhead office light. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/oʊˈkeɪ/"
       },
       "chinese": "好的",
       "id": "21",
       "image": "vocab/everyday-fillers/21.webp",
-      "ipa": "oʊˈkeɪ",
+      "ipa": "/oʊˈkeɪ/",
       "word": "okay"
     },
     {
       "analysis": {
+        "translation": "对；没错；是吧",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'right' is used constantly in American conversation to agree, to show you are following, and as a tag question ('…, right?') seeking agreement.",
           "evidence": [
-            "美国会议与课堂中常见的接话词",
-            "句尾 ..., right? 是美式确认句的常用形式"
-          ],
-          "explanation": "美英通用；美国人开会和对话里用 Right 打头接话非常典型。",
-          "status": "shared"
+            "Agreement: 'It's supposed to rain.' 'Right, I saw that.'",
+            "Tag question: 'You're coming tonight, right?' — very common in American speech, where British English might use 'aren't you?' or 'yeah?'.",
+            "Sarcasm: 'Right…' said slowly shows disbelief.",
+            "British 'Right then' to start an action is less common in American speech, which prefers 'Okay.'"
+          ]
         },
-        "antonyms": [
-          "wrong",
-          "nope"
-        ],
-        "confusables": [
-          "write",
-          "rite"
-        ],
-        "definition": "Beyond its core senses (correct; direction), right works in conversation as an agreement token, a tag checking agreement, and a listening response.",
-        "examples": [
-          "Right, let's move on to the next item.",
-          "You locked the door, right?"
-        ],
-        "forms": [],
-        "history": "right 源自古英语 riht（正直的、正确的），与拉丁语 rectus 同源；作对话回应词的用法是其『正确』义的自然延伸：先肯定对方，再接自己的话。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'right' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "right 的口头禅用法就是不停点头说『对』：对话里它负责确认和接话，和点头是一个动作。",
-        "pronunciation": {
-          "fastIpa": "raɪt",
-          "notes": "句尾 right? 要升调才是确认；平调的 Right. 是干脆的肯定，常带一点『就这么定了』。",
-          "slowIpa": "raɪt"
-        },
-        "register": {
-          "explanation": "对话中的高频回应词，任何非正式场合都自然；正式写作中不用作填充。",
-          "level": "日常口语"
-        },
-        "sense": "As a discourse marker: agreement ('right'), confirmation-seeking ('..., right?'), and acknowledgment while listening.",
-        "synonyms": [
-          "yeah",
-          "exactly",
-          "uh-huh"
-        ],
-        "usageNotes": "海报 gloss『对』抓的是回应义；Right? 加在句尾等于中文的『对吧？』。Right now 则是『立刻』，别和回应义混淆。 right 在《位置和方向》主题里是方向义『右』，与本条回应义『对』靠语境区分。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "权利；右边（本义）",
-            "pos": "noun",
-            "word": "right"
+            "term": "right",
+            "chinese": "对；没错；是吧",
+            "ipa": "/raɪt/",
+            "originalMeaning": "Used to agree, to confirm you understand, or at the end of a statement to check that the listener agrees. Core sense: correct.",
+            "synonyms": [
+              "exactly",
+              "correct",
+              "yeah",
+              "true"
+            ],
+            "antonyms": [
+              "wrong",
+              "no"
+            ],
+            "examples": [
+              "'So we meet at the north entrance?' 'Right.'",
+              "You've been to Chicago before, right?"
+            ],
+            "historicalEvolution": "From Old English 'riht' 'straight, just, correct.' Its use as a reply meaning 'agreed' and as a tag question developed in modern spoken English."
+          },
+          {
+            "term": "all right",
+            "chinese": "好吧；还行；没事",
+            "ipa": "/ɔl ˈraɪt/",
+            "originalMeaning": "Okay; used to agree, to say something is acceptable, to ask if someone is unhurt, or to start an action.",
+            "synonyms": [
+              "okay",
+              "fine",
+              "sure"
+            ],
+            "antonyms": [
+              "not okay"
+            ],
+            "examples": [
+              "All right, everybody, let's take our seats.",
+              "Are you all right? That looked like a hard fall."
+            ],
+            "historicalEvolution": "Literally 'entirely correct'; used to mean 'satisfactory' since the 1800s. The spelling 'alright' is common but still considered informal by many editors."
+          },
+          {
+            "term": "that's right",
+            "chinese": "没错；对的",
+            "ipa": "/ˌðæts ˈraɪt/",
+            "originalMeaning": "A clear confirmation that what someone said is correct.",
+            "synonyms": [
+              "exactly",
+              "correct",
+              "you got it"
+            ],
+            "antonyms": [
+              "that's wrong",
+              "not quite"
+            ],
+            "examples": [
+              "'Your flight leaves at 7:40?' 'That's right.'",
+              "That's right, the store opens an hour later on Sundays."
+            ],
+            "historicalEvolution": "A plain sentence with 'right' meaning 'correct,' long fixed as a confirmation formula."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/raɪt/",
+          "fastIpa": "/raɪʔ/",
+          "carefulSpeakerGuide": "RIGHT: one syllable. Start with the American r (lips slightly rounded, tongue pulled back, not touching), glide 'ah-ee,' end with t. Don't make it 'light' or 'wight.'",
+          "fastSpeechFeatures": [
+            "The final t is usually a glottal stop or unreleased: 'righ'.'",
+            "Before a vowel ('right, and…') the t flaps to a quick d-like sound."
+          ],
+          "intonationAndChunking": "Agreement: fall (RIGHT.). Tag question: rise at the end (you're coming, RIGHT?). Listening response: low and short.",
+          "keyDifference": "Make a clear American r, not an l, and stop the t sharply with no added vowel."
+        },
+        "grammar": {
+          "structure": "Discourse marker; also adjective, adverb and noun.",
+          "points": [
+            {
+              "label": "Tag question",
+              "excerpt": "right",
+              "explanation": "Added after a statement with a comma and a rise ('It's Friday, right?') to ask for agreement; unlike 'isn't it?' it never changes form. As an adjective it means 'correct' or the direction opposite left; as an adverb, 'exactly' ('right here')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two colleagues walking down an office corridor, one nodding firmly in agreement while the other explains something with an open hand; medium shot, natural light from glass walls. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/raɪʔ/"
       },
       "chinese": "对",
       "id": "22",
       "image": "vocab/everyday-fillers/22.webp",
-      "ipa": "raɪt",
+      "ipa": "/raɪʔ/",
       "word": "right"
     },
     {
       "analysis": {
+        "translation": "真的；确实；真的吗",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'really' is a basic American intensifier ('really good') and, on its own, the classic reaction of surprise, interest or skepticism ('Really?').",
           "evidence": [
-            "美国日常对话中最高频的加强词之一",
-            "Really? 是美剧对话的经典反应句"
-          ],
-          "explanation": "美英通用；海报 IPA 明显有误，really 读 ˈrɪli，已订正。",
-          "status": "shared"
+            "Intensifier: Americans say 'really good' far more than 'very good' in conversation.",
+            "'Really?' with a rise shows surprise; with a flat fall, annoyance ('Really? You ate my lunch?').",
+            "'Not really' is a soft, polite 'no.'"
+          ]
         },
-        "antonyms": [
-          "barely",
-          "hardly"
-        ],
-        "confusables": [
-          "real"
-        ],
-        "definition": "Used to emphasize truth or degree ('really good'), and on its own to express surprise, interest, or doubt.",
-        "examples": [
-          "I'm really sorry about that.",
-          "You won the award? Really?"
-        ],
-        "forms": [],
-        "history": "由 real（真实的，源自拉丁语 res『事物』）加 -ly 构成，15 世纪出现；作独立感叹的 Really? 是英语对话里最经典的反应句之一，语气全在音调里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'really' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "really 是 real（真）加 ly：给任何话盖上一个『真的』印章——加强、惊讶、怀疑都用这一个章。",
-        "pronunciation": {
-          "fastIpa": "ˈrɪli",
-          "notes": "美式口语常读成两音节 ˈrɪli；Really? 升调是惊讶，降调带讽刺（『呵呵，是吗』）。",
-          "slowIpa": "ˈrɪ li"
-        },
-        "register": {
-          "explanation": "日常口语万能加强词；正式写作中可保留但别滥用。",
-          "level": "日常口语"
-        },
-        "sense": "Very/truly; also the classic one-word reaction of surprise or skepticism: 'Really?'",
-        "synonyms": [
-          "truly",
-          "seriously",
-          "actually"
-        ],
-        "usageNotes": "really 放在形容词前是加强（really good），单独成句 Really? 靠语气分惊讶与怀疑；Not really 是温和否定（『也不完全是』），非常实用。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "真实的",
-            "pos": "adjective",
-            "word": "real"
+            "term": "really",
+            "chinese": "真的；确实；非常",
+            "ipa": "/ˈriəli/",
+            "originalMeaning": "In fact, truly; also 'very.' Alone, it expresses surprise, interest or doubt.",
+            "synonyms": [
+              "truly",
+              "seriously",
+              "very",
+              "actually"
+            ],
+            "antonyms": [
+              "barely",
+              "hardly"
+            ],
+            "examples": [
+              "That was a really good movie.",
+              "'They're moving to Alaska.' 'Really? Since when?'"
+            ],
+            "historicalEvolution": "From 'real' + '-ly'; 'real' comes from Latin 'realis' 'actual,' via Old French. 'Really' meant 'in reality' from the 1400s; its use as an intensifier and as a reaction word followed in later centuries."
+          },
+          {
+            "term": "not really",
+            "chinese": "不太；其实没有",
+            "ipa": "/ˌnɑt ˈriəli/",
+            "originalMeaning": "A soft, polite 'no' or 'not very much.'",
+            "synonyms": [
+              "not much",
+              "not exactly",
+              "not especially"
+            ],
+            "antonyms": [
+              "definitely",
+              "absolutely"
+            ],
+            "examples": [
+              "'Are you hungry?' 'Not really, I had a big lunch.'",
+              "I'm not really into horror movies."
+            ],
+            "historicalEvolution": "'Not' plus 'really' as a hedge; common in English since the nineteenth century."
+          },
+          {
+            "term": "oh, really?",
+            "chinese": "哦，是吗？",
+            "ipa": "/oʊ ˈriəli/",
+            "originalMeaning": "A reply showing interest or surprise; with a flat or falling tone it can sound skeptical or sarcastic.",
+            "synonyms": [
+              "is that so?",
+              "seriously?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "'I used to live in Tokyo.' 'Oh, really? For how long?'",
+              "'I'm always on time.' 'Oh, really? What about last Friday?'"
+            ],
+            "historicalEvolution": "The interjection 'oh' plus 'really,' a standard reaction pair in modern conversational English."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈri.ə.li/",
+          "fastIpa": "/ˈrɪli/",
+          "carefulSpeakerGuide": "REE-uh-lee or RIL-ee: stress on the first syllable. Start with the American r, tongue not touching the roof of the mouth, then a clear l in the middle. Chinese speakers often swap r and l or blur them; keep them distinct.",
+          "fastSpeechFeatures": [
+            "In fast speech it often shrinks to two syllables, /ˈrɪli/.",
+            "As an intensifier it is often unstressed and quick: 'a really good one.'"
+          ],
+          "intonationAndChunking": "Surprise: high rise (REALly?). Skepticism: rise-fall (REAL-ly). Intensifier: stress goes mainly on the adjective after it (really GOOD).",
+          "keyDifference": "Make the r with the tongue pulled back and the l with the tongue tip up; mixing them is the biggest issue in this word."
+        },
+        "grammar": {
+          "structure": "Adverb; also used alone as an interjection.",
+          "points": [
+            {
+              "label": "Adverb",
+              "excerpt": "really",
+              "explanation": "Position changes meaning: 'I don't really like it' (a soft 'not much') vs 'I really don't like it' (strong dislike). Before adjectives and adverbs it means 'very' ('really fast'). In casual American speech 'real' is also used ('real good'), but that is nonstandard in writing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man at a lunch table leaning back with raised eyebrows and a skeptical half-smile as his friend tells an unlikely story; medium close-up, bright cafeteria daylight. No illustration, animation, 3D render, collage, split screen, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈrɪli/"
       },
       "chinese": "真的",
       "id": "23",
       "image": "vocab/everyday-fillers/23.webp",
-      "ipa": "ˈrɪli",
+      "ipa": "/ˈrɪli/",
       "word": "really"
     }
   ]

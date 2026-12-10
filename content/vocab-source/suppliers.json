@@ -13,1104 +13,1951 @@
       "id": "01",
       "word": "agent",
       "chinese": "代理商",
-      "ipa": "ˈeɪdʒənt",
+      "ipa": "/ˈeɪdʒənt/",
       "image": "vocab/suppliers/01.webp",
       "analysis": {
-        "sense": "A person or company authorized to act or sell on behalf of another business.",
-        "definition": "A person or firm that represents a company and sells its products or handles its business in a territory, usually for a commission.",
-        "examples": [
-          "Our agent in Ohio handles all local sales.",
-          "They appointed an agent to sell the machines overseas."
-        ],
-        "forms": [
-          "agents"
-        ],
-        "wordFamily": [
-          {
-            "word": "agency",
-            "pos": "noun",
-            "chinese": "代理机构；经纪公司"
-          }
-        ],
-        "synonyms": [
-          "representative"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 agens（做事的人），是 agere『做、行动』的现在分词：agent 本义就是『替人办事的人』，代理商、特工、化学试剂都是这个画面。",
-        "mnemonic": "agent = 替人 act（办事）的人：替厂家卖货，就是代理商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'agent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "商务合同与销售渠道用语；日常也指房产经纪（real estate agent）、特工，靠语境区分。"
-        },
+        "translation": "代理商；代理人",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'agent' is standard American English for a person or firm authorized to act or sell for another business, though for selling goods Americans often say 'sales rep' or 'representative'.",
           "evidence": [
-            "美国房产经纪固定叫 real estate agent",
-            "sales agent 是美国销售行业的标准职位名"
+            "Everyday American compounds: 'real estate agent', 'insurance agent', 'travel agent', 'talent agent'.",
+            "In manufacturing and trade, 'manufacturer's rep' or 'sales agent' is common for someone selling on commission.",
+            "Contracts use 'agent' for anyone legally acting on another's behalf ('authorized agent').",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "agent",
+            "chinese": "代理商；代理人",
+            "ipa": "/ˈeɪdʒənt/",
+            "originalMeaning": "A person or company authorized to act for another, especially to sell its products or negotiate deals in a territory, usually for a commission and without owning the goods.",
+            "synonyms": [
+              "representative",
+              "rep",
+              "intermediary"
+            ],
+            "antonyms": [
+              "principal"
+            ],
+            "examples": [
+              "The company works through a local agent in Mexico who finds new buyers.",
+              "Our insurance agent called to walk us through the new policy."
+            ],
+            "historicalEvolution": "From Latin 'agens', 'agent-', present participle of 'agere' (to do, drive). In English from the 1400s for something that acts; the sense of a person acting for another is recorded from the late 1500s."
+          },
+          {
+            "term": "sales agent",
+            "chinese": "销售代理",
+            "ipa": "/ˈseɪlz ˌeɪdʒənt/",
+            "originalMeaning": "A person or firm that sells a company's products to customers for a commission, without buying or stocking them.",
+            "synonyms": [
+              "sales rep",
+              "manufacturer's representative",
+              "commission agent"
+            ],
+            "antonyms": [
+              "distributor"
+            ],
+            "examples": [
+              "We hired a sales agent to handle accounts on the West Coast.",
+              "Unlike a distributor, a sales agent never takes ownership of the inventory."
+            ],
+            "historicalEvolution": "A 19th-century commercial compound; in American business it overlaps heavily with 'sales representative'."
+          },
+          {
+            "term": "act as an agent for",
+            "chinese": "作为……的代理",
+            "ipa": "/ˈækt æz ən ˈeɪdʒənt fɚ/",
+            "originalMeaning": "To represent a person or company officially, making deals or decisions on their behalf.",
+            "synonyms": [
+              "represent",
+              "act on behalf of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The firm acts as an agent for several Italian furniture makers.",
+              "Her lawyer will act as her agent during the sale."
+            ],
+            "historicalEvolution": "A standard legal and commercial phrase since at least the 18th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈeɪ dʒənt",
-          "fastIpa": "ˈeɪdʒənt",
-          "notes": "两个音节，重音在第一音节；中间是 /dʒ/，词尾弱读 /dʒənt/。"
+          "slowIpa": "/ˈeɪ.dʒənt/",
+          "fastIpa": "/ˈeɪdʒənt/",
+          "carefulSpeakerGuide": "Two syllables: AY-junt, stress on AY. The second syllable is a weak schwa, not 'gent'. End with n plus a light t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or dropped before a consonant: 'agent fees' /ˈeɪdʒən ˈfiz/.",
+            "The second vowel is a schwa: /dʒənt/."
+          ],
+          "intonationAndChunking": "'our local AGent' with the fall on A. In 'a SALES agent' the stress moves to SALES.",
+          "keyDifference": "Reduce the second syllable: AY-junt, not AY-jent with a full e."
         },
-        "usageNotes": "海报标音 ['eidgant] 把 /dʒ/ 写成了 g、元音也写错，本卡按美式重标 ˈeɪdʒənt。agent 强调『受托代表』：代理商通常不买断货物，靠佣金赚钱，这点和经销商 dealer 不同。agent 还指特工（如 FBI agent）和房产经纪（real estate agent）；代理机构是 agency。"
+        "grammar": {
+          "structure": "Countable noun (person or company)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "agent",
+              "explanation": "Plural 'agents'. Patterns: 'an agent for a company', 'act as (an) agent', 'through an agent'. Word family: 'agency' (the agent's firm or the relationship), 'act' (verb). Often in compounds: 'sales agent', 'shipping agent', 'purchasing agent'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a sales agent in a blazer shows product samples to a shop owner across a small office desk, a laptop and catalogs between them; medium shot from the side, natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈeɪdʒənt/"
       }
     },
     {
       "id": "02",
       "word": "broker",
       "chinese": "经纪人",
-      "ipa": "ˈbroʊkɚ",
+      "ipa": "/ˈbroʊkɚ/",
       "image": "vocab/suppliers/02.webp",
       "analysis": {
-        "sense": "A person who arranges deals between buyers and sellers, usually for a commission.",
-        "definition": "An intermediary who brings buyers and sellers together and negotiates a deal for them, without owning the goods or assets traded.",
-        "examples": [
-          "A broker helped us find a buyer for the warehouse.",
-          "Stock brokers earn a commission on every trade."
-        ],
-        "forms": [
-          "brokers"
-        ],
-        "wordFamily": [
-          {
-            "word": "brokerage",
-            "pos": "noun",
-            "chinese": "经纪业务；经纪公司"
-          },
-          {
-            "word": "broker",
-            "pos": "verb",
-            "chinese": "促成（交易）；斡旋"
-          }
-        ],
-        "synonyms": [
-          "intermediary"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "broke"
-        ],
-        "history": "源自古法语 brocour（葡萄酒零售商），后来泛指在买卖双方之间撮合、抽佣金的人；具体语源细节学界说法不一。",
-        "mnemonic": "broker 在买卖双方中间牵线搭桥，自己不囤货，只抽佣金。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'broker' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "金融、房产、保险行业的标准称呼；日常口语也常用。"
-        },
+        "translation": "经纪人；中间商",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'broker' is the standard American word for an intermediary who arranges deals between buyers and sellers for a fee or commission.",
           "evidence": [
-            "美国证券经纪固定叫 stockbroker",
-            "mortgage broker（贷款经纪）是美国买房流程里的常见角色"
+            "Common American compounds: 'stockbroker', 'real estate broker', 'insurance broker', 'freight broker', 'customs broker'.",
+            "News uses the verb: 'The U.S. helped broker a ceasefire.'",
+            "In American real estate, a 'broker' is licensed at a higher level than an 'agent'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "broker",
+            "chinese": "经纪人；中间商",
+            "ipa": "/ˈbroʊkɚ/",
+            "originalMeaning": "A person or firm that brings buyers and sellers together and negotiates deals for them, earning a fee or commission without owning what is traded.",
+            "synonyms": [
+              "middleman",
+              "intermediary",
+              "agent"
+            ],
+            "antonyms": [
+              "principal",
+              "direct seller"
+            ],
+            "examples": [
+              "We use a freight broker to find trucks for our shipments.",
+              "His broker told him to sell the stock before the earnings report."
+            ],
+            "historicalEvolution": "From Anglo-French 'brocour', a small trader, perhaps related to 'broach' (to tap a cask), first used for wine retailers. By the 1300s it meant a middleman in trade."
+          },
+          {
+            "term": "broker a deal",
+            "chinese": "促成交易；斡旋达成协议",
+            "ipa": "/ˈbroʊkɚ ə ˈdil/",
+            "originalMeaning": "To arrange or negotiate an agreement between two other parties.",
+            "synonyms": [
+              "negotiate",
+              "mediate",
+              "arrange"
+            ],
+            "antonyms": [
+              "derail"
+            ],
+            "examples": [
+              "A local bank brokered the deal between the two companies.",
+              "The mayor's office helped broker a deal to keep the factory open."
+            ],
+            "historicalEvolution": "The verb 'broker' (to act as a broker) dates from the 1600s; its use for negotiating political or business agreements became common in 20th-century journalism."
+          },
+          {
+            "term": "customs broker",
+            "chinese": "报关行；报关代理",
+            "ipa": "/ˈkʌstəmz ˌbroʊkɚ/",
+            "originalMeaning": "A licensed agent who handles paperwork and duties so imported goods can clear customs.",
+            "synonyms": [
+              "customs agent",
+              "clearing agent"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our customs broker caught a mistake in the shipping documents.",
+              "Small importers usually hire a customs broker instead of filing entries themselves."
+            ],
+            "historicalEvolution": "In the United States, customs brokers have been licensed by the federal government since 1910."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbroʊ kɚ",
-          "fastIpa": "ˈbroʊkɚ",
-          "notes": "两个音节，重音在第一音节；元音是双元音 /oʊ/，词尾儿化 /kɚ/。"
+          "slowIpa": "/ˈbroʊ.kɚ/",
+          "fastIpa": "/ˈbroʊkɚ/",
+          "carefulSpeakerGuide": "Two syllables: BROH-ker, stress on BROH. Start with a tight br cluster; end with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The second syllable is a weak /kɚ/, not 'kah'.",
+            "In 'broker a deal' the r links into 'a': /ˈbroʊkɚ‿ə ˈdil/."
+          ],
+          "intonationAndChunking": "'Call your BROKer' with the fall on BRO. 'They BROkered a DEAL' with the main fall on DEAL.",
+          "keyDifference": "No vowel between b and r: BROH-ker, not 'bu-ro-ker'."
         },
-        "usageNotes": "海报标音 ['brooker] 把双元音 /oʊ/ 写成 oo，本卡按美式重标 ˈbroʊkɚ。broker 只撮合不持有货物；和 agent 的区别是 broker 通常同时服务买卖双方撮合交易。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "broker",
+              "explanation": "Plural 'brokers'. Usually in compounds naming the market: 'stockbroker' (one word), 'real estate broker', 'freight broker'. Word family: 'brokerage' (the firm or its fee)."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "broker",
+              "explanation": "Past 'brokered', -ing 'brokering'. Transitive: 'broker a deal/agreement/truce'. 'Brokered' also forms adjectives such as 'a brokered convention'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a broker sits between two businesspeople at a conference table, gesturing as they shake hands across her over a signed contract; medium shot, soft office daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbroʊkɚ/"
       }
     },
     {
       "id": "03",
       "word": "supplier",
       "chinese": "供应商",
-      "ipa": "səˈplaɪɚ",
+      "ipa": "/səˈplaɪɚ/",
       "image": "vocab/suppliers/03.webp",
       "analysis": {
-        "sense": "A company or person that provides goods or services to another business.",
-        "definition": "A business that sells and delivers products, parts, or services that another company needs, often under a long-term contract.",
-        "examples": [
-          "We switched to a cheaper supplier for packaging.",
-          "The factory depends on three main suppliers."
-        ],
-        "forms": [
-          "suppliers"
-        ],
-        "wordFamily": [
-          {
-            "word": "supply",
-            "pos": "verb",
-            "chinese": "供应；提供"
-          },
-          {
-            "word": "supply",
-            "pos": "noun",
-            "chinese": "供应量；存货"
-          },
-          {
-            "word": "supply chain",
-            "pos": "noun",
-            "chinese": "供应链"
-          }
-        ],
-        "synonyms": [
-          "vendor"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 supply（供应）加 -er（做事的人）构成；supply 源自拉丁语 supplere『补满、补足』——把对方缺的东西填满的人，就是 supplier。",
-        "mnemonic": "supply（供应）+ -er = 供应的人或公司，供应商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'supplier' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "采购、供应链语境的常用词；日常口语也通用。"
-        },
+        "translation": "供应商；供货商",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'supplier' is the standard American word for a company that provides goods or parts to another business.",
           "evidence": [
-            "supply chain（供应链）是美国商务新闻的高频词",
-            "美国公司采购部门固定说法 approved supplier（合格供应商）"
+            "Automakers talk about 'auto parts suppliers' and 'tier-one suppliers'.",
+            "News on shortages refers to 'suppliers' and 'supply chains'.",
+            "In American tech and corporate purchasing, 'vendor' is often used for the same idea.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "supplier",
+            "chinese": "供应商；供货商",
+            "ipa": "/səˈplaɪɚ/",
+            "originalMeaning": "A person or company that provides goods, materials, or parts that another business needs, usually on an ongoing basis.",
+            "synonyms": [
+              "vendor",
+              "provider",
+              "source"
+            ],
+            "antonyms": [
+              "customer",
+              "buyer"
+            ],
+            "examples": [
+              "We had to find a new supplier when our old one raised prices.",
+              "The restaurant's produce supplier delivers every morning at six."
+            ],
+            "historicalEvolution": "From 'supply' plus '-er'. 'Supply' comes from Old French 'soupleier', from Latin 'supplere' (to fill up, make complete). 'Supplier' is recorded from the 1500s."
+          },
+          {
+            "term": "switch suppliers",
+            "chinese": "更换供应商",
+            "ipa": "/ˈswɪtʃ səˈplaɪɚz/",
+            "originalMeaning": "To stop buying from one supplier and start buying from another.",
+            "synonyms": [
+              "change vendors",
+              "find a new supplier"
+            ],
+            "antonyms": [
+              "stick with a supplier"
+            ],
+            "examples": [
+              "After three late shipments, we decided to switch suppliers.",
+              "Switching suppliers can save money but takes months of testing."
+            ],
+            "historicalEvolution": "'Switch' in the sense of change or exchange is 19th-century American usage; the phrase is standard business English."
+          },
+          {
+            "term": "sole supplier",
+            "chinese": "独家供应商",
+            "ipa": "/ˈsoʊl səˈplaɪɚ/",
+            "originalMeaning": "The only company that supplies a particular product or part to a customer or market.",
+            "synonyms": [
+              "single source",
+              "exclusive supplier"
+            ],
+            "antonyms": [
+              "one of many suppliers"
+            ],
+            "examples": [
+              "Relying on a sole supplier is risky if their factory shuts down.",
+              "The company is the sole supplier of the chip for that phone."
+            ],
+            "historicalEvolution": "'Sole' (only) comes from Latin 'solus'; the phrase is a common term in procurement and contracts."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sə ˈplaɪ ɚ",
-          "fastIpa": "səˈplaɪɚ",
-          "notes": "三个音节，重音在第二音节 /plaɪ/；首音节弱读 /sə/，词尾儿化 /ɚ/。"
+          "slowIpa": "/sə.ˈplaɪ.ɚ/",
+          "fastIpa": "/səˈplaɪɚ/",
+          "carefulSpeakerGuide": "Three syllables: suh-PLY-er, stress on PLY. The first syllable is a quick schwa. End with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The first syllable is reduced to /sə/.",
+            "The 'eye' and the final r glide together, sounding almost like two syllables: /səˈplaɪɚ/."
+          ],
+          "intonationAndChunking": "'our main supPLIer' with the fall on PLI. In 'switch supPLIers' both SWITCH and PLI carry stress.",
+          "keyDifference": "Stress the second syllable and keep the first weak: suh-PLY-er, not SUP-lee-er."
         },
-        "usageNotes": "海报标音 [se'player] 把弱读元音写成 e、双元音写成 ay，本卡按美式重标 səˈplaɪɚ。supplier 偏长期供货关系；vendor 更泛指卖方，provider 多指服务提供方。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "supplier",
+              "explanation": "Plural 'suppliers'. Patterns: 'a supplier of steel', 'a supplier to the auto industry', 'our supplier'. Word family: 'supply' (verb and noun), 'supply chain'. Note 'supply someone with something' or 'supply something to someone', not 'supply someone something'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a supplier's delivery driver wheels stacked boxes on a hand truck into the back door of a restaurant kitchen while the chef checks them; medium shot, early morning natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈplaɪɚ/"
       }
     },
     {
       "id": "04",
       "word": "vendor",
       "chinese": "供应商",
-      "ipa": "ˈvɛndɚ",
+      "ipa": "/ˈvɛndɚ/",
       "image": "vocab/suppliers/04.webp",
       "analysis": {
-        "sense": "A company or person that sells goods or services, especially to other businesses.",
-        "definition": "A seller of products or services; in business, a company you buy from, and in everyday life also a street seller.",
-        "examples": [
-          "Please add the new vendor to our payment system.",
-          "A hot dog vendor parks outside the stadium."
-        ],
-        "forms": [
-          "vendors"
-        ],
-        "wordFamily": [
-          {
-            "word": "vend",
-            "pos": "verb",
-            "chinese": "出售（尤指自动售货）"
-          },
-          {
-            "word": "vending machine",
-            "pos": "noun",
-            "chinese": "自动售货机"
-          }
-        ],
-        "synonyms": [
-          "supplier",
-          "seller"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 vendere『卖』，经法语进入英语；vending machine（自动售货机）里的 vend 是同一个『卖』。",
-        "mnemonic": "vendor 和 vending machine 一家：都是『卖东西的』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'vendor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "企业采购系统里指一切卖方；街头小贩也叫 vendor，是美国日常词。"
-        },
+        "translation": "供应商；卖主；摊贩",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "status": "american",
+          "explanation": "Yes — in American business 'vendor' is the everyday word for a company you buy goods or services from, and it also means a street or event seller.",
           "evidence": [
-            "street vendor（街头小贩）是美国城市法规里的固定说法",
-            "美国公司财务系统里 vendor 是付款对象的标准类别名"
+            "American companies have 'vendor management', 'vendor contracts', and 'approved vendor lists'.",
+            "IT departments call software and service companies 'vendors' ('third-party vendor').",
+            "Street and stadium sellers are 'vendors': 'hot dog vendor', 'food vendor'.",
+            "British English uses it too, but more often 'supplier'; in British property sales 'vendor' means the seller of a house."
           ]
         },
+        "terms": [
+          {
+            "term": "vendor",
+            "chinese": "供应商；卖主；摊贩",
+            "ipa": "/ˈvɛndɚ/",
+            "originalMeaning": "A company or person that sells goods or services, especially a business's outside supplier; also someone who sells things from a stall, cart, or at an event.",
+            "synonyms": [
+              "supplier",
+              "seller",
+              "provider"
+            ],
+            "antonyms": [
+              "buyer",
+              "customer",
+              "purchaser"
+            ],
+            "examples": [
+              "IT is evaluating three vendors for the new payroll system.",
+              "We bought tacos from a street vendor outside the stadium."
+            ],
+            "historicalEvolution": "From Anglo-French 'vendour', from Latin 'venditor', from 'vendere' (to sell). In English from the late 1500s, long used in legal language for a seller of property."
+          },
+          {
+            "term": "street vendor",
+            "chinese": "街头小贩",
+            "ipa": "/ˈstrit ˌvɛndɚ/",
+            "originalMeaning": "A person who sells food or goods from a cart, stand, or table on the street.",
+            "synonyms": [
+              "street seller",
+              "peddler",
+              "hawker"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The best tamales in town come from a street vendor near the bus stop.",
+              "The city now requires street vendors to get a permit."
+            ],
+            "historicalEvolution": "A 19th-century compound that became the neutral modern term, replacing older words like 'peddler' and 'hawker' in news and city regulations."
+          },
+          {
+            "term": "third-party vendor",
+            "chinese": "第三方供应商",
+            "ipa": "/ˌθɝd ˈpɑrti ˈvɛndɚ/",
+            "originalMeaning": "An outside company that provides products or services to an organization, as opposed to work done in-house.",
+            "synonyms": [
+              "outside vendor",
+              "contractor",
+              "service provider"
+            ],
+            "antonyms": [
+              "in-house team"
+            ],
+            "examples": [
+              "The data breach came through a third-party vendor, not the bank itself.",
+              "We use a third-party vendor for our customer support calls."
+            ],
+            "historicalEvolution": "'Third party' (someone outside a two-party relationship) is old legal language; this compound spread in American corporate and IT use from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɛn dɚ",
-          "fastIpa": "ˈvɛndɚ",
-          "notes": "两个音节，重音在第一音节；元音 /ɛ/ 短促，词尾儿化 /dɚ/。"
+          "slowIpa": "/ˈvɛn.dɚ/",
+          "fastIpa": "/ˈvɛndɚ/",
+          "carefulSpeakerGuide": "Two syllables: VEN-der, stress on VEN. Start with a voiced v, top teeth on the lower lip, not a w. End with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The d stays clear after n: /ˈvɛndɚ/; some speakers weaken it slightly in fast speech.",
+            "The final syllable is a weak /dɚ/."
+          ],
+          "intonationAndChunking": "'a new VENdor' with the fall on VEN. In 'a STREET vendor' the compound stress moves to STREET.",
+          "keyDifference": "Use a real v: VEN-der, not 'wen-der' or 'fen-der'."
         },
-        "usageNotes": "海报标音 ['vendor] 方向对，本卡按美式把词尾写成儿化音 ˈvɛndɚ。⚠️ vendor 不只指供应商：街边卖热狗的也是 vendor，核心义是『卖方』。拼写变体 vender 较少见，日常用 vendor。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vendor",
+              "explanation": "Plural 'vendors'. Patterns: 'a vendor of', 'vendor for', 'work with a vendor'. Common compounds: 'vendor contract', 'vending machine' (from the verb 'vend'). American spelling 'vendor'; 'vender' is a rare variant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a street vendor hands a hot dog to a customer from a steaming metal cart on a busy city sidewalk; medium shot from the side, late afternoon natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɛndɚ/"
       }
     },
     {
       "id": "05",
       "word": "provider",
       "chinese": "提供者",
-      "ipa": "prəˈvaɪdɚ",
+      "ipa": "/prəˈvaɪɾɚ/",
       "image": "vocab/suppliers/05.webp",
       "analysis": {
-        "sense": "A company or person that supplies a service or something that is needed.",
-        "definition": "An organization or person that provides a service, such as internet, health care, or child care, to customers.",
-        "examples": [
-          "We changed our internet provider last month.",
-          "The clinic is a provider of low-cost health care."
-        ],
-        "forms": [
-          "providers"
-        ],
-        "wordFamily": [
-          {
-            "word": "provide",
-            "pos": "verb",
-            "chinese": "提供；供给"
-          },
-          {
-            "word": "provision",
-            "pos": "noun",
-            "chinese": "供应；条款"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 provide（提供）加 -er 构成；provide 源自拉丁语 providere『预先看见、预先准备』——提前备好再给出去，就是提供。",
-        "mnemonic": "provide（提供）+ -er = 提供者，尤指提供服务的一方。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'provider' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "服务行业常用词：网络、医疗、保险、托育都用 provider 指服务方。"
-        },
+        "translation": "提供者；服务提供商",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'provider' is standard American English for a company or person that supplies a service, especially in telecom, health care, and child care.",
           "evidence": [
-            "internet service provider（ISP）是美国固定说法",
-            "health care provider 是美国医保文件里的标准称呼"
+            "Americans say 'internet provider', 'cell phone provider', and 'service provider'.",
+            "'Health care provider' and 'provider network' are everyday terms in the American insurance system.",
+            "For physical goods, 'supplier' or 'vendor' is more natural than 'provider'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "provider",
+            "chinese": "提供者；服务提供商",
+            "ipa": "/prəˈvaɪdɚ/",
+            "originalMeaning": "A company, organization, or person that supplies a service or something people need; in a family, the person who earns the money.",
+            "synonyms": [
+              "supplier",
+              "carrier",
+              "vendor"
+            ],
+            "antonyms": [
+              "customer",
+              "client",
+              "user"
+            ],
+            "examples": [
+              "We switched internet providers because the speed kept dropping.",
+              "Check whether the clinic is in your insurance provider's network."
+            ],
+            "historicalEvolution": "From 'provide' plus '-er'; 'provide' comes from Latin 'providere' (to see ahead, prepare). 'Provider' is recorded from the 1500s; the service-industry sense grew in the late 20th century."
+          },
+          {
+            "term": "service provider",
+            "chinese": "服务提供商",
+            "ipa": "/ˈsɝvɪs prəˌvaɪdɚ/",
+            "originalMeaning": "A company that supplies a particular service, such as internet, phone, cloud computing, or payroll, to customers or businesses.",
+            "synonyms": [
+              "provider",
+              "carrier",
+              "vendor"
+            ],
+            "antonyms": [
+              "customer",
+              "subscriber"
+            ],
+            "examples": [
+              "Call your service provider if the outage lasts more than an hour.",
+              "The bank outsources its payroll to a service provider."
+            ],
+            "historicalEvolution": "Spread in the 1980s and 1990s with telecom deregulation and 'internet service providers' (ISPs)."
+          },
+          {
+            "term": "health care provider",
+            "chinese": "医疗服务提供者",
+            "ipa": "/ˈhɛlθ ˌkɛr prəˌvaɪdɚ/",
+            "originalMeaning": "A doctor, nurse, clinic, hospital, or other licensed professional or facility that gives medical care; a common American term in insurance and public health.",
+            "synonyms": [
+              "doctor",
+              "clinician",
+              "medical provider"
+            ],
+            "antonyms": [
+              "patient"
+            ],
+            "examples": [
+              "Talk to your health care provider before starting a new medication.",
+              "Many health care providers now offer video appointments."
+            ],
+            "historicalEvolution": "Became standard in American insurance and government language from the 1970s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prə ˈvaɪ dɚ",
-          "fastIpa": "prəˈvaɪdɚ",
-          "notes": "三个音节，重音在第二音节 /vaɪ/；首音节弱读 /prə/，词尾儿化 /dɚ/。"
+          "slowIpa": "/prə.ˈvaɪ.dɚ/",
+          "fastIpa": "/prəˈvaɪɾɚ/",
+          "carefulSpeakerGuide": "Three syllables: pruh-VY-der, stress on VY. Use a voiced v, not w. The first syllable is a quick schwa.",
+          "fastSpeechFeatures": [
+            "The d between vowels is often flapped: /prəˈvaɪɾɚ/.",
+            "The first syllable reduces to /prə/."
+          ],
+          "intonationAndChunking": "'my internet proVIDer' with the fall on VI. In 'SERvice provider' the compound stress moves to SER.",
+          "keyDifference": "Stress VI and keep the v voiced: pruh-VY-der, not PRO-wai-der."
         },
-        "usageNotes": "海报标音 [pre'vaider] 把弱读元音写成 e，本卡按美式重标 prəˈvaɪdɚ。provider 多指服务提供方，supplier 多指货物供应商，分工记牢。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "provider",
+              "explanation": "Plural 'providers'. Patterns: 'a provider of services', 'an internet provider', 'switch providers'. Word family: 'provide' (verb: 'provide something to/for someone', 'provide someone with something'), 'provision'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an internet provider's technician in a work shirt installs a router in a family's living room while the homeowner watches; medium shot, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prəˈvaɪɾɚ/"
       }
     },
     {
       "id": "06",
       "word": "distributor",
       "chinese": "分销商",
-      "ipa": "dɪˈstrɪbjətɚ",
+      "ipa": "/dɪˈstrɪbjəɾɚ/",
       "image": "vocab/suppliers/06.webp",
       "analysis": {
-        "sense": "A company that buys products from a manufacturer and sells them on to stores or dealers.",
-        "definition": "A business that distributes a manufacturer's products to retailers or dealers in a region, handling storage and delivery.",
-        "examples": [
-          "The distributor ships our drinks to stores across Texas.",
-          "They signed a distributor for the European market."
-        ],
-        "forms": [
-          "distributors"
-        ],
-        "wordFamily": [
-          {
-            "word": "distribute",
-            "pos": "verb",
-            "chinese": "分发；配送"
-          },
-          {
-            "word": "distribution",
-            "pos": "noun",
-            "chinese": "分销；配送"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 distribute（分发）加 -or 构成；distribute 源自拉丁语 distribuere『分开派发』——把厂家的货分派到各个销售点的，就是分销商。",
-        "mnemonic": "distribute（分发）+ -or = 把货分发下去的人，分销商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'distributor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "渠道与供应链术语；日常口语很少用。"
-        },
+        "translation": "分销商；经销商",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'distributor' is the standard American word for a company that buys from manufacturers and resells to stores, dealers, or other businesses.",
           "evidence": [
-            "美国饮料、啤酒行业靠 regional distributor 铺货是标准模式",
-            "authorized distributor 是美国产品保修条款里的固定说法"
+            "American trade press refers to 'food distributors', 'beer distributors', and 'pharmaceutical distributors'.",
+            "In the U.S. alcohol system, producers must legally sell through a distributor in most states.",
+            "Film studios work with 'distributors' to get movies into theaters.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "distributor",
+            "chinese": "分销商；经销商",
+            "ipa": "/dɪˈstrɪbjətɚ/",
+            "originalMeaning": "A company that buys goods from manufacturers, stores them, and sells and delivers them to retailers or other businesses in a region.",
+            "synonyms": [
+              "wholesaler",
+              "supplier",
+              "middleman"
+            ],
+            "antonyms": [
+              "manufacturer",
+              "retailer"
+            ],
+            "examples": [
+              "The brewery signed with a distributor that covers the whole state.",
+              "Independent bookstores order most titles from a national distributor."
+            ],
+            "historicalEvolution": "From 'distribute' plus '-or'; 'distribute' comes from Latin 'distribuere' (to divide, deal out). The commercial sense of a wholesale intermediary became common in the late 19th and 20th centuries."
+          },
+          {
+            "term": "exclusive distributor",
+            "chinese": "独家分销商",
+            "ipa": "/ɪkˈsklusɪv dɪˈstrɪbjətɚ/",
+            "originalMeaning": "The only company allowed to distribute a manufacturer's products in a certain area.",
+            "synonyms": [
+              "sole distributor",
+              "authorized distributor"
+            ],
+            "antonyms": [
+              "nonexclusive distributor"
+            ],
+            "examples": [
+              "They're the exclusive distributor of the brand in Canada.",
+              "Becoming an exclusive distributor usually means meeting minimum sales targets."
+            ],
+            "historicalEvolution": "A common contract term in 20th-century international trade."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈstrɪb jə tɚ",
-          "fastIpa": "dɪˈstrɪbjətɚ",
-          "notes": "四个音节，重音在第二音节 /strɪb/；第三音节弱读 /jə/，词尾儿化 /tɚ/。"
+          "slowIpa": "/dɪ.ˈstrɪ.bjə.tɚ/",
+          "fastIpa": "/dɪˈstrɪbjəɾɚ/",
+          "carefulSpeakerGuide": "Four syllables: di-STRIB-yuh-ter, stress on STRIB. Hold the str cluster together without vowels. The b is followed by a y sound.",
+          "fastSpeechFeatures": [
+            "The t before the final -or is flapped: /dɪˈstrɪbjəɾɚ/.",
+            "After s, the t in 'str' has no puff of air."
+          ],
+          "intonationAndChunking": "'a national diSTRIButor' with the fall on STRIB. In 'an exCLUsive diSTRIButor' both CLU and STRIB are strong.",
+          "keyDifference": "Stress STRIB, not the first or last syllable: di-STRIB-yuh-der."
         },
-        "usageNotes": "海报标音 [di'stribjater] 把弱读元音写成 a，本卡按美式重标 dɪˈstrɪbjətɚ。distributor 通常买断货物再转卖给零售商，处在厂家和零售商之间。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "distributor",
+              "explanation": "Plural 'distributors'. Patterns: 'a distributor of medical supplies', 'a distributor for a brand', 'sell through a distributor'. Spelled with '-or', not '-er'. Word family: 'distribute', 'distribution', 'distribution center'. Also a car engine part, a different sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: inside a large distributor's warehouse, workers load pallets of boxed goods onto a truck at a loading dock, forklift in the foreground; wide shot, bright industrial lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪˈstrɪbjəɾɚ/"
       }
     },
     {
       "id": "07",
       "word": "manufacturer",
       "chinese": "制造商",
-      "ipa": "ˌmænjəˈfæktʃərɚ",
+      "ipa": "/ˌmænjəˈfæktʃɚɚ/",
       "image": "vocab/suppliers/07.webp",
       "analysis": {
-        "sense": "A company that makes products in a factory.",
-        "definition": "A business that produces goods in large quantities using machinery, and sells them to distributors, retailers, or other companies.",
-        "examples": [
-          "The manufacturer recalled two million phones.",
-          "Car manufacturers are investing in electric models."
-        ],
-        "forms": [
-          "manufacturers"
-        ],
-        "wordFamily": [
-          {
-            "word": "manufacture",
-            "pos": "verb",
-            "chinese": "制造；生产"
-          },
-          {
-            "word": "manufacturing",
-            "pos": "noun",
-            "chinese": "制造业"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 manu（用手）加 facere（做）：manufacture 本义『手工制作』，工业革命后才指机器大批量生产，manufacturer 就是制造的一方。",
-        "mnemonic": "manu（手）+ facture（做）= 亲手做出来的厂家，制造商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'manufacturer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "工业与商业报道常用词；产品标签上也常见。"
-        },
+        "translation": "制造商；生产厂家",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'manufacturer' is the standard American word for a company that makes goods, used on labels, in news, and in warranties.",
           "evidence": [
-            "manufacturer's suggested retail price（MSRP）是美国零售的固定说法",
-            "美国产品召回新闻里 manufacturer 是标准称呼"
+            "American prices are compared with the 'MSRP', the 'manufacturer's suggested retail price'.",
+            "Warranty and recall notices say 'contact the manufacturer'.",
+            "'Automaker' and 'drugmaker' are common American headline words for specific manufacturers.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "manufacturer",
+            "chinese": "制造商；生产厂家",
+            "ipa": "/ˌmænjəˈfæktʃərɚ/",
+            "originalMeaning": "A company that makes goods in large quantities, usually in factories with machinery, and sells them to distributors, retailers, or other businesses.",
+            "synonyms": [
+              "maker",
+              "producer",
+              "factory"
+            ],
+            "antonyms": [
+              "consumer",
+              "retailer"
+            ],
+            "examples": [
+              "The manufacturer recalled the car seats after reports of broken buckles.",
+              "Check the manufacturer's website for the user manual."
+            ],
+            "historicalEvolution": "From 'manufacture', from French, from Medieval Latin 'manufactura', literally 'making by hand' (Latin 'manu', by hand, plus 'factura', making). The meaning shifted to machine production during the Industrial Revolution."
+          },
+          {
+            "term": "contract manufacturer",
+            "chinese": "代工厂；合同制造商",
+            "ipa": "/ˈkɑnˌtrækt ˌmænjəˈfæktʃərɚ/",
+            "originalMeaning": "A company that makes products for another company to sell under that company's brand.",
+            "synonyms": [
+              "OEM",
+              "private-label manufacturer",
+              "co-packer"
+            ],
+            "antonyms": [
+              "in-house production"
+            ],
+            "examples": [
+              "Most phone brands use a contract manufacturer to assemble their devices.",
+              "The startup found a contract manufacturer to produce its skin cream."
+            ],
+            "historicalEvolution": "The term spread with outsourced production in electronics and consumer goods from the 1980s."
+          },
+          {
+            "term": "manufacturer's suggested retail price",
+            "chinese": "厂商建议零售价",
+            "ipa": "/ˌmænjəˈfæktʃərɚz səˈdʒɛstɪd ˈriˌteɪl ˌpraɪs/",
+            "originalMeaning": "The price a manufacturer recommends that stores charge; abbreviated MSRP, an American term common for cars and electronics.",
+            "synonyms": [
+              "MSRP",
+              "list price",
+              "sticker price"
+            ],
+            "antonyms": [
+              "sale price",
+              "street price"
+            ],
+            "examples": [
+              "The dealer offered the car for two thousand below the manufacturer's suggested retail price.",
+              "Online, the TV sells well under the manufacturer's suggested retail price."
+            ],
+            "historicalEvolution": "The abbreviation MSRP became standard in American car sales after a 1958 federal law required a price sticker on new cars."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌmæn jə ˈfæk tʃər ɚ",
-          "fastIpa": "ˌmænjəˈfæktʃərɚ",
-          "notes": "五个音节，主重音在第三音节 /fæk/，第一音节次重音；最后两个音节读 /tʃər-ɚ/，别吞掉词尾。"
+          "slowIpa": "/ˌmæn.jə.ˈfæk.tʃə.rɚ/",
+          "fastIpa": "/ˌmænjəˈfæktʃɚɚ/",
+          "carefulSpeakerGuide": "Five syllables in careful speech: man-yuh-FAK-chur-er, main stress on FAK, lighter stress on MAN. 'fac' uses the open 'a' of 'cat'.",
+          "fastSpeechFeatures": [
+            "The two r-colored syllables at the end blend: /ˈfæktʃɚɚ/, sounding like 'FAK-cher-er'.",
+            "The k before ch is often unreleased: /ˈfæk̚tʃɚ/."
+          ],
+          "intonationAndChunking": "'Contact the manuFACturer' with the fall on FAC.",
+          "keyDifference": "Keep the main stress on FAC; don't stress the first syllable or the end."
         },
-        "usageNotes": "海报标音 [,manuə'faktʃerer] 方向大致对，本卡按美式重标 ˌmænjəˈfæktʃərɚ。manufacturer 强调『造』，producer 更泛指生产方，supplier 强调『供』。maker 是口语泛称（如 car maker），manufacturer 更正式、强调工厂生产。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "manufacturer",
+              "explanation": "Plural 'manufacturers'. Patterns: 'a manufacturer of auto parts', 'the world's largest manufacturer'. Possessive 'the manufacturer's warranty'. Word family: 'manufacture' (verb and noun), 'manufacturing' (the industry)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: workers in safety glasses assemble appliances on a factory production line, robotic arms in the background; wide shot down the line, bright industrial lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌmænjəˈfæktʃɚɚ/"
       }
     },
     {
       "id": "08",
       "word": "producer",
       "chinese": "生产商",
-      "ipa": "prəˈdusɚ",
+      "ipa": "/prəˈdusɚ/",
       "image": "vocab/suppliers/08.webp",
       "analysis": {
-        "sense": "A company or person that makes or grows something for sale.",
-        "definition": "A business or person that produces goods, food, or energy; in entertainment, the person who oversees making a film or show.",
-        "examples": [
-          "Local producers sell cheese at the farmers market.",
-          "The country is a major oil producer."
-        ],
-        "forms": [
-          "producers"
-        ],
-        "wordFamily": [
-          {
-            "word": "produce",
-            "pos": "verb",
-            "chinese": "生产；出产"
-          },
-          {
-            "word": "product",
-            "pos": "noun",
-            "chinese": "产品"
-          },
-          {
-            "word": "production",
-            "pos": "noun",
-            "chinese": "生产；产量"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 produce（生产）加 -er 构成；produce 源自拉丁语 producere『向前带出』——把东西带到世上来的，就是生产者。",
-        "mnemonic": "produce（生产）+ -er = 生产商；produce 作名词还指农产品。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'producer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "农业、能源、影视都用；影视制片人也叫 producer，靠语境区分。"
-        },
+        "translation": "生产商；生产者",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'producer' is standard American English for a company, country, or farmer that makes or grows something for sale, especially food, energy, and raw materials.",
           "evidence": [
-            "oil producer 是美国能源新闻的固定说法",
-            "美国电影片头 producer 是制片人的标准署名"
+            "News refers to 'oil producers', 'egg producers', and 'dairy producers'.",
+            "'The largest producer of corn' is a typical phrasing; 'manufacturer' is preferred for factory-made goods.",
+            "In entertainment, a 'producer' oversees a film, show, or record, a different sense.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "producer",
+            "chinese": "生产商；生产者",
+            "ipa": "/prəˈdusɚ/",
+            "originalMeaning": "A company, farm, country, or person that makes or grows goods for sale, especially food, energy, or raw materials.",
+            "synonyms": [
+              "maker",
+              "grower",
+              "manufacturer"
+            ],
+            "antonyms": [
+              "consumer"
+            ],
+            "examples": [
+              "The winery is a small producer that sells mostly to local restaurants.",
+              "Texas is the country's biggest oil producer."
+            ],
+            "historicalEvolution": "From 'produce' plus '-er'; 'produce' comes from Latin 'producere' (to bring forth). Used for a maker of goods from the 1500s; the economic contrast 'producer' versus 'consumer' dates from the 18th century."
+          },
+          {
+            "term": "leading producer",
+            "chinese": "主要生产商；最大产地",
+            "ipa": "/ˈlidɪŋ prəˈdusɚ/",
+            "originalMeaning": "One of the biggest or most important makers of a product in a market or the world.",
+            "synonyms": [
+              "top producer",
+              "major producer"
+            ],
+            "antonyms": [
+              "minor producer"
+            ],
+            "examples": [
+              "California is the leading producer of almonds in the U.S.",
+              "The company became a leading producer of solar panels within a decade."
+            ],
+            "historicalEvolution": "A fixed phrase in economic and news writing since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prə ˈdus ɚ",
-          "fastIpa": "prəˈdusɚ",
-          "notes": "三个音节，重音在第二音节 /dus/；美式读 /du/ 不带 /j/，词尾儿化 /sɚ/。"
+          "slowIpa": "/prə.ˈdu.sɚ/",
+          "fastIpa": "/prəˈdusɚ/",
+          "carefulSpeakerGuide": "Three syllables: pruh-DOO-ser, stress on DOO. American English has no y after d: 'doo', not 'dyoo'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /prə/.",
+            "The s stays voiceless: /prəˈdusɚ/, not 'pro-doo-zer'."
+          ],
+          "intonationAndChunking": "'the world's biggest proDUcer' with the fall on DU. In 'a LEADing proDUcer' both LEAD and DU are strong.",
+          "keyDifference": "Stress DU and keep the s voiceless: pruh-DOO-ser."
         },
-        "usageNotes": "海报标音 [pra'du:ser] 把弱读元音写成 a，本卡按美式重标 prəˈdusɚ。⚠️ producer 在影视语境是『制片人』，不是生产商。producer 泛指生产方，manufacturer 强调工厂制造，maker 是口语泛称。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "producer",
+              "explanation": "Plural 'producers'. Patterns: 'a producer of wheat', 'a coffee producer', 'oil-producing countries'. Word family: 'produce' (verb proDUCE; noun PROduce for fruits and vegetables), 'product', 'production', 'productive'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small dairy producer in work boots checks cheese wheels aging on wooden shelves in a cool farm cellar; medium shot, soft natural light from a doorway. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prəˈdusɚ/"
       }
     },
     {
       "id": "09",
       "word": "contractor",
       "chinese": "承包商",
-      "ipa": "ˈkɑnˌtræktɚ",
+      "ipa": "/ˈkɑnˌtræktɚ/",
       "image": "vocab/suppliers/09.webp",
       "analysis": {
-        "sense": "A company or person hired to do a specific job, especially building work, under a contract.",
-        "definition": "A business or worker hired under a contract to complete a project or service, rather than being a permanent employee.",
-        "examples": [
-          "The contractor finished the kitchen remodel in six weeks.",
-          "We hired an independent contractor to design the logo."
-        ],
-        "forms": [
-          "contractors"
-        ],
-        "wordFamily": [
-          {
-            "word": "contract",
-            "pos": "noun",
-            "chinese": "合同"
-          },
-          {
-            "word": "subcontractor",
-            "pos": "noun",
-            "chinese": "分包商"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 contract（合同）加 -or 构成：靠签合同接活、按项目干活的一方，就是承包商；contract 源自拉丁语 contrahere『拉到一起、订约』。",
-        "mnemonic": "contract（合同）+ -or = 签合同接活的人，承包商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'contractor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "建筑装修与自由职业语境常用词；independent contractor 是美国税务身份说法。"
-        },
+        "translation": "承包商；承包人",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "status": "american",
+          "explanation": "Yes — 'contractor' is the everyday American word for a company or worker hired to do a job under contract, especially building and renovation work, and for a non-employee worker.",
           "evidence": [
-            "general contractor（总包）是美国装修行业的固定说法",
-            "independent contractor 与 employee 的区分是美国劳动法常见议题"
+            "American homeowners 'hire a contractor' to remodel a kitchen; British speakers more often say 'builder'.",
+            "'General contractor' runs a building project and hires 'subcontractors'.",
+            "'Independent contractor' is a U.S. tax and labor category, separate from an employee.",
+            "'Defense contractor' and 'government contractor' are common in American news."
           ]
         },
+        "terms": [
+          {
+            "term": "contractor",
+            "chinese": "承包商；承包人",
+            "ipa": "/ˈkɑnˌtræktɚ/",
+            "originalMeaning": "A person or company hired under a contract to do a specific job or supply services, especially construction work, rather than working as a regular employee.",
+            "synonyms": [
+              "builder",
+              "subcontractor",
+              "freelancer"
+            ],
+            "antonyms": [
+              "employee",
+              "client"
+            ],
+            "examples": [
+              "We got three bids from contractors before redoing the bathroom.",
+              "She left her full-time job and now works as a contractor for two tech companies."
+            ],
+            "historicalEvolution": "From 'contract' plus '-or'; 'contract' comes from Latin 'contractus', from 'contrahere' (to draw together). 'Contractor' meant a party to a contract from the 1500s and a builder working under contract from the 1700s."
+          },
+          {
+            "term": "general contractor",
+            "chinese": "总承包商",
+            "ipa": "/ˈdʒɛnərəl ˈkɑnˌtræktɚ/",
+            "originalMeaning": "The main contractor responsible for a whole building project, who hires and manages the subcontractors; often shortened to 'GC'.",
+            "synonyms": [
+              "builder",
+              "prime contractor"
+            ],
+            "antonyms": [
+              "subcontractor"
+            ],
+            "examples": [
+              "Our general contractor handled the permits and scheduled the electrician.",
+              "If the general contractor goes over budget, who pays the difference?"
+            ],
+            "historicalEvolution": "An American construction term in use since the 19th century."
+          },
+          {
+            "term": "independent contractor",
+            "chinese": "独立承包人；自由职业者",
+            "ipa": "/ˌɪndəˈpɛndənt ˈkɑnˌtræktɚ/",
+            "originalMeaning": "A self-employed person who does work for a company under contract and is not legally its employee, so the company does not withhold taxes or provide benefits.",
+            "synonyms": [
+              "freelancer",
+              "1099 worker",
+              "consultant"
+            ],
+            "antonyms": [
+              "employee",
+              "W-2 employee"
+            ],
+            "examples": [
+              "Rideshare drivers are classified as independent contractors, not employees.",
+              "As an independent contractor, he has to pay his own taxes every quarter."
+            ],
+            "historicalEvolution": "A long-standing legal term in American law that became widely discussed with the rise of gig-economy apps in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑn ˌtrækt ɚ",
-          "fastIpa": "ˈkɑnˌtræktɚ",
-          "notes": "三个音节，主重音在第一音节、第二音节次重音 ˈkɑnˌtræktɚ；元音 /ɑ/ 开口大，词尾儿化 /tɚ/。"
+          "slowIpa": "/ˈkɑn.ˌtræk.tɚ/",
+          "fastIpa": "/ˈkɑnˌtræktɚ/",
+          "carefulSpeakerGuide": "Three syllables: KAHN-trak-ter, main stress on KAHN. The middle syllable uses the open 'a' of 'cat'. Keep the k and t together.",
+          "fastSpeechFeatures": [
+            "The k before t is unreleased: /ˈkɑnˌtræk̚tɚ/.",
+            "The final syllable is a weak /tɚ/."
+          ],
+          "intonationAndChunking": "'We hired a CONtractor' with the fall on CON. In 'GENeral CONtractor' both GEN and CON are strong.",
+          "keyDifference": "Put the stress on the first syllable: CON-trac-tor, not con-TRAC-tor."
         },
-        "usageNotes": "海报标音 ['ko:ntrackter] 把元音写成长 o，本卡按美式重标 ˈkɑnˌtræktɚ。注意名词 contractor 重音在前；动词 contract（收缩、订约）重音常在后。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "contractor",
+              "explanation": "Plural 'contractors'. Patterns: 'hire a contractor', 'a contractor for the project', 'work as a contractor'. Word family: 'contract' (noun CONtract; verb conTRACT, also 'contract out' work), 'subcontractor', 'subcontract'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a contractor in a tool belt reviews blueprints with a homeowner in a half-renovated kitchen with exposed studs and new cabinets; medium shot, natural daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑnˌtræktɚ/"
       }
     },
     {
       "id": "10",
       "word": "seller",
       "chinese": "销售商",
-      "ipa": "ˈsɛlɚ",
+      "ipa": "/ˈsɛlɚ/",
       "image": "vocab/suppliers/10.webp",
       "analysis": {
-        "sense": "A person or company that sells something.",
-        "definition": "Someone who sells goods or property; in a transaction, the party on the selling side, opposite the buyer.",
-        "examples": [
-          "The seller accepted our offer on the house.",
-          "Online sellers must collect sales tax in most states."
-        ],
-        "forms": [
-          "sellers"
-        ],
-        "wordFamily": [
-          {
-            "word": "sell",
-            "pos": "verb",
-            "chinese": "卖；销售"
-          },
-          {
-            "word": "bestseller",
-            "pos": "noun",
-            "chinese": "畅销书"
-          }
-        ],
-        "synonyms": [
-          "vendor"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cellar",
-          "sailor"
-        ],
-        "history": "由 sell（卖）加 -er 构成，sell 源自古英语 sellan，本义『交付、给予』，后来专指收钱交付，也就是卖。",
-        "mnemonic": "sell（卖）+ -er = 卖东西的一方，销售商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'seller' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "买卖双方对照时的标准说法；电商平台也用 seller 指卖家。"
-        },
+        "translation": "卖方；销售者",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'seller' is the plain American word for the party that sells something, used in real estate, online marketplaces, and contracts.",
           "evidence": [
-            "seller's market（卖方市场）是美国房产报道的固定说法",
-            "Amazon 把第三方卖家称作 sellers"
+            "Amazon and eBay refer to 'sellers' and 'third-party sellers'.",
+            "In American real estate, 'buyer' and 'seller' are the standard terms; 'vendor' for a home seller is British.",
+            "'Best seller' (often 'bestseller') means a top-selling product, a different sense.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "seller",
+            "chinese": "卖方；销售者",
+            "ipa": "/ˈsɛlɚ/",
+            "originalMeaning": "A person or company that sells something; in a transaction, the side that hands over goods or property in exchange for money.",
+            "synonyms": [
+              "vendor",
+              "merchant",
+              "dealer"
+            ],
+            "antonyms": [
+              "buyer",
+              "purchaser"
+            ],
+            "examples": [
+              "The seller agreed to fix the roof before closing.",
+              "Check a seller's ratings before you order from them online."
+            ],
+            "historicalEvolution": "From 'sell' plus '-er'. 'Sell' comes from Old English 'sellan', which first meant 'to give'; the sense of giving in exchange for money became standard in Middle English."
+          },
+          {
+            "term": "seller's market",
+            "chinese": "卖方市场",
+            "ipa": "/ˈsɛlɚz ˈmɑrkɪt/",
+            "originalMeaning": "A market where demand is higher than supply, so sellers can set high prices and terms.",
+            "synonyms": [
+              "hot market",
+              "tight market"
+            ],
+            "antonyms": [
+              "buyer's market"
+            ],
+            "examples": [
+              "It's a seller's market, so houses get multiple offers in a weekend.",
+              "In a seller's market, don't expect the dealer to negotiate."
+            ],
+            "historicalEvolution": "Recorded from the 1920s in American business writing, paired with 'buyer's market'."
+          },
+          {
+            "term": "third-party seller",
+            "chinese": "第三方卖家",
+            "ipa": "/ˌθɝd ˈpɑrti ˈsɛlɚ/",
+            "originalMeaning": "An independent business that sells through an online marketplace such as Amazon rather than the marketplace selling the item itself.",
+            "synonyms": [
+              "marketplace seller",
+              "independent seller"
+            ],
+            "antonyms": [
+              "first-party retailer"
+            ],
+            "examples": [
+              "The charger was cheap because it came from a third-party seller.",
+              "Returns work differently when you buy from a third-party seller."
+            ],
+            "historicalEvolution": "Spread in the 2000s as Amazon and other platforms opened their sites to outside merchants."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛl ɚ",
-          "fastIpa": "ˈsɛlɚ",
-          "notes": "两个音节，重音在第一音节；元音 /ɛ/，词尾儿化 /lɚ/，别读成 sailor。"
+          "slowIpa": "/ˈsɛ.lɚ/",
+          "fastIpa": "/ˈsɛlɚ/",
+          "carefulSpeakerGuide": "Two syllables: SEL-er, stress on SEL. Short e as in 'bed'. The l runs into an r-colored schwa. Sounds the same as 'cellar'.",
+          "fastSpeechFeatures": [
+            "The l and r glide together: /ˈsɛlɚ/.",
+            "In 'seller's market' the s of 'seller's' is voiced: /ˈsɛlɚz/."
+          ],
+          "intonationAndChunking": "'Ask the SELLer' with the fall on SEL. 'It's a SELLer's market' with the main stress on SEL.",
+          "keyDifference": "Make the l clear before the r: SEL-er, not 'seh-er' or 'sai-ler'."
         },
-        "usageNotes": "海报标音 ['selar] 把词尾写成 ar，本卡按美式重标 ˈsɛlɚ。seller 与 buyer 成对出现；和 cellar（地窖）读音接近，靠语境分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "seller",
+              "explanation": "Plural 'sellers'. Patterns: 'the seller of the house', 'a seller on eBay'. Word family: 'sell' (irregular verb: sold, sold), 'sale', 'salesperson'. 'Bestseller' (one word, often) is a top-selling book or product."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a kitchen table, a home seller and a young couple sign papers while a real estate agent points to a signature line, house keys on the table; medium shot, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛlɚ/"
       }
     },
     {
       "id": "11",
       "word": "dealer",
       "chinese": "经销商",
-      "ipa": "ˈdilɚ",
+      "ipa": "/ˈdilɚ/",
       "image": "vocab/suppliers/11.webp",
       "analysis": {
-        "sense": "A business that buys and sells a particular brand of product, such as cars.",
-        "definition": "A company or person authorized to sell a brand's products in an area, buying them wholesale and selling to customers.",
-        "examples": [
-          "We bought the car from a local Toyota dealer.",
-          "The art dealer sold the painting for a million dollars."
-        ],
-        "forms": [
-          "dealers"
-        ],
-        "wordFamily": [
-          {
-            "word": "deal",
-            "pos": "noun",
-            "chinese": "交易；买卖"
-          },
-          {
-            "word": "dealership",
-            "pos": "noun",
-            "chinese": "经销店（尤指汽车）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 deal（交易）加 -er 构成：专门做某种品牌买卖的人。deal 源自古英语 dǣlan『分配、份额』，交易就是把份额分清。",
-        "mnemonic": "deal（交易）+ -er = 专门经销某品牌的人，经销商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'dealer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "汽车行业最常用；艺术品、古董行也用 dealer。"
-        },
+        "translation": "经销商；交易商",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "status": "american",
+          "explanation": "Yes — Americans use 'dealer' for a business licensed to sell a brand's products, above all cars, and 'dealership' for the car lot itself.",
           "evidence": [
-            "car dealer / dealership 是美国买车语境的固定说法",
-            "authorized dealer 是美国品牌保修条款里的标准称呼"
+            "'Car dealer' and 'dealership' are the everyday American words for where you buy a new car.",
+            "Manufacturers list 'authorized dealers' on their websites for repairs and warranty work.",
+            "Other uses: 'antique dealer', 'art dealer'; in slang, 'dealer' alone often means a drug dealer.",
+            "Used in British English too, but the car 'dealership' sense is especially central in American life."
           ]
         },
+        "terms": [
+          {
+            "term": "dealer",
+            "chinese": "经销商；交易商",
+            "ipa": "/ˈdilɚ/",
+            "originalMeaning": "A business or person that buys a particular kind of goods and resells them, especially one authorized to sell a brand's products, such as cars, in an area.",
+            "synonyms": [
+              "dealership",
+              "retailer",
+              "seller"
+            ],
+            "antonyms": [
+              "buyer",
+              "manufacturer"
+            ],
+            "examples": [
+              "The dealer offered us zero percent financing for five years.",
+              "Take it back to the dealer; the repair should be under warranty."
+            ],
+            "historicalEvolution": "From 'deal' plus '-er'; 'deal' comes from Old English 'dǣlan' (to divide, share out). 'Dealer' meant a trader from the 1500s; it also names the person who deals cards."
+          },
+          {
+            "term": "car dealership",
+            "chinese": "汽车经销店；4S店",
+            "ipa": "/ˈkɑr ˌdilɚʃɪp/",
+            "originalMeaning": "A business, with a showroom and lot, that sells new or used cars, usually as a franchise of one or more brands.",
+            "synonyms": [
+              "car dealer",
+              "dealership",
+              "car lot"
+            ],
+            "antonyms": [
+              "private sale"
+            ],
+            "examples": [
+              "We spent four hours at the car dealership just doing paperwork.",
+              "Her uncle owns a car dealership outside Detroit."
+            ],
+            "historicalEvolution": "'Dealership' (the right or business of a dealer) is 20th-century American usage, tied to franchise car sales from the 1910s on."
+          },
+          {
+            "term": "authorized dealer",
+            "chinese": "授权经销商",
+            "ipa": "/ˈɔθəˌraɪzd ˈdilɚ/",
+            "originalMeaning": "A dealer with official permission from a manufacturer to sell and service its products, often required for warranty coverage.",
+            "synonyms": [
+              "official dealer",
+              "franchised dealer"
+            ],
+            "antonyms": [
+              "gray-market seller",
+              "unauthorized reseller"
+            ],
+            "examples": [
+              "The warranty is only valid if you buy from an authorized dealer.",
+              "Find an authorized dealer near you on the company's website."
+            ],
+            "historicalEvolution": "A standard phrase in American warranties and advertising since the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdi lɚ",
-          "fastIpa": "ˈdilɚ",
-          "notes": "两个音节，重音在第一音节；元音 /i/ 拉长，词尾儿化 /lɚ/。"
+          "slowIpa": "/ˈdi.lɚ/",
+          "fastIpa": "/ˈdilɚ/",
+          "carefulSpeakerGuide": "Two syllables: DEE-ler, stress on DEE. Long 'ee', then l, then an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The l runs smoothly into the r-colored ending: /ˈdilɚ/.",
+            "In 'dealership' the stress stays on DEE: /ˈdilɚʃɪp/."
+          ],
+          "intonationAndChunking": "'Take it to the DEALer' with the fall on DEAL. In 'a CAR dealership' the compound stress is on CAR.",
+          "keyDifference": "Keep the l before the r: DEE-ler, not 'dee-er'."
         },
-        "usageNotes": "海报标音 ['di:ler] 方向对，本卡按美式去掉长音符号写 ˈdilɚ。dealer 通常买断库存再卖给终端客户；⚠️ dealer 还有『毒贩、发牌员』义，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dealer",
+              "explanation": "Plural 'dealers'. Patterns: 'a car dealer', 'a dealer in antiques', 'buy from a dealer'. Word family: 'deal' (irregular verb: dealt, dealt; 'deal in' goods means trade in them), 'dealership'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a car dealer hands keys to a smiling couple beside a new sedan in a bright showroom with large glass windows; medium shot, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdilɚ/"
       }
     },
     {
       "id": "12",
       "word": "retailer",
       "chinese": "零售商",
-      "ipa": "ˈriteɪlɚ",
+      "ipa": "/ˈriˌteɪlɚ/",
       "image": "vocab/suppliers/12.webp",
       "analysis": {
-        "sense": "A business that sells goods directly to the public in small quantities.",
-        "definition": "A company or store that buys products wholesale and sells them to individual customers, rather than to other businesses.",
-        "examples": [
-          "The retailer offers free returns within 30 days.",
-          "Online retailers now outsell many mall stores."
-        ],
-        "forms": [
-          "retailers"
-        ],
-        "wordFamily": [
-          {
-            "word": "retail",
-            "pos": "noun",
-            "chinese": "零售"
-          },
-          {
-            "word": "retail",
-            "pos": "verb",
-            "chinese": "零售；以……价格出售"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 retail（零售）加 -er 构成；retail 源自古法语 retailler『再切一刀』——把大批货物切成小份卖给个人，就是零售。",
-        "mnemonic": "retail 是『切成小份卖』：直接卖给消费者的就是零售商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'retailer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "商业报道常用词；与 wholesaler（批发商）相对。"
-        },
+        "translation": "零售商",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'retailer' is standard American English for a business that sells goods directly to consumers, used in business news and corporate speech.",
           "evidence": [
-            "retailer 是美国商业新闻里对 Target、Walmart 等商家的标准称呼",
-            "retail price（零售价）是美国价签上的固定说法"
+            "News covers 'retailers' such as Walmart and Target and their holiday sales.",
+            "American phrases include 'big-box retailer' and 'online retailer'.",
+            "In casual talk Americans say 'store' or 'stores' rather than 'retailers'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "retailer",
+            "chinese": "零售商",
+            "ipa": "/ˈriˌteɪlɚ/",
+            "originalMeaning": "A business that sells goods to the public in small quantities for their own use, usually buying them from manufacturers or wholesalers.",
+            "synonyms": [
+              "store",
+              "merchant",
+              "seller"
+            ],
+            "antonyms": [
+              "wholesaler",
+              "manufacturer"
+            ],
+            "examples": [
+              "Several big retailers are cutting prices to clear out inventory.",
+              "The brand used to sell only through retailers, but now it has its own website."
+            ],
+            "historicalEvolution": "From 'retail' plus '-er'. 'Retail' comes from Old French 'retaillier' (to cut off a piece), since a retailer sold goods in small cut-off amounts rather than in bulk."
+          },
+          {
+            "term": "online retailer",
+            "chinese": "网络零售商；电商",
+            "ipa": "/ˌɑnˈlaɪn ˈriˌteɪlɚ/",
+            "originalMeaning": "A business that sells products to consumers over the internet.",
+            "synonyms": [
+              "e-commerce company",
+              "e-tailer",
+              "online store"
+            ],
+            "antonyms": [
+              "brick-and-mortar store"
+            ],
+            "examples": [
+              "The online retailer offers free returns within thirty days.",
+              "Many shoppers compare prices across online retailers before buying."
+            ],
+            "historicalEvolution": "Common since the late 1990s with the growth of internet shopping."
+          },
+          {
+            "term": "big-box retailer",
+            "chinese": "大型零售商；大卖场",
+            "ipa": "/ˌbɪɡ ˈbɑks ˈriˌteɪlɚ/",
+            "originalMeaning": "A chain that runs very large, warehouse-like stores, often on the edge of town, such as Walmart, Target, or Home Depot; an American term.",
+            "synonyms": [
+              "big-box store",
+              "superstore"
+            ],
+            "antonyms": [
+              "mom-and-pop store",
+              "boutique"
+            ],
+            "examples": [
+              "Locals worried the big-box retailer would drive the small hardware store out of business.",
+              "Big-box retailers usually stock everything from groceries to TVs."
+            ],
+            "historicalEvolution": "'Big box' refers to the plain, box-shaped buildings; the term arose in American retail in the late 1980s and 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈri teɪl ɚ",
-          "fastIpa": "ˈriteɪlɚ",
-          "notes": "三个音节，重音在第一音节 /ri/；第二音节 /teɪl/ 双元音滑开，词尾儿化。"
+          "slowIpa": "/ˈri.ˌteɪ.lɚ/",
+          "fastIpa": "/ˈriˌteɪlɚ/",
+          "carefulSpeakerGuide": "Three syllables: REE-tay-ler, main stress on REE. The middle 'ay' is a full diphthong. End with l plus an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The t is not flapped here because the next syllable is stressed: /ˈriˌteɪlɚ/.",
+            "The l glides into the r-colored ending."
+          ],
+          "intonationAndChunking": "'a major REtailer' with the fall on RE. In 'an ONline REtailer' both ON and RE are strong.",
+          "keyDifference": "Stress REE: REE-tay-ler, not re-TAI-ler."
         },
-        "usageNotes": "海报标音 ['ri:teɪler] 方向对，本卡按美式重标 ˈriteɪlɚ。retailer 卖给个人消费者，wholesaler 卖给商家，两者成对记。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "retailer",
+              "explanation": "Plural 'retailers'. Patterns: 'a retailer of sporting goods', 'major retailers'. Word family: 'retail' (noun: 'work in retail'; adjective: 'retail price'; verb: 'retails for $20'), 'wholesale' (the opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: shoppers push carts past tall shelves of home goods inside a large big-box store, employees restocking an endcap; wide shot from an aisle end, bright overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈriˌteɪlɚ/"
       }
     },
     {
       "id": "13",
       "word": "merchant",
       "chinese": "商人",
-      "ipa": "ˈmɝtʃənt",
+      "ipa": "/ˈmɝtʃənt/",
       "image": "vocab/suppliers/13.webp",
       "analysis": {
-        "sense": "A person or business that buys and sells goods, especially in large quantities or as a trade.",
-        "definition": "A merchant is a person or company whose business is buying and selling goods; in everyday speech it can also mean the seller or store you bought from.",
-        "examples": [
-          "She is a wine merchant with shops in three cities.",
-          "Local merchants support the farmers market."
-        ],
-        "forms": [
-          "merchants"
-        ],
-        "wordFamily": [
-          {
-            "word": "merchandise",
-            "pos": "noun",
-            "chinese": "商品；货品"
-          },
-          {
-            "word": "merchant services",
-            "pos": "noun",
-            "chinese": "商户（支付）服务"
-          }
-        ],
-        "synonyms": [
-          "seller",
-          "vendor"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "merchant 来自中古英语 marchant，经盎格鲁-法语来自俗拉丁语 *mercatant-（动词 mercatare『做买卖』的现在分词），再往上是拉丁语 mercari『交易』、merx『货物』——和 market、merchandise 是同一个『买卖』家族。",
-        "mnemonic": "merchant 和 market 是亲戚：都是拉丁语『买卖（merx 货物）』家族里的人——在 market 里卖货的人就是 merchant。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'merchant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "偏商务和书面用语：指以买卖为业的人或商家；日常口语里指具体店铺更常说 the store，指卖家说 seller。"
-        },
+        "translation": "商人；商家",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国支付行业固定说法 merchant account（商户账户），日常指一般商人时也可用 merchant。",
+          "explanation": "Yes — Americans use 'merchant' mainly in payments and banking (the business accepting your card) and for historical traders; for an ordinary shop they say 'store' or 'business'.",
           "evidence": [
-            "merchant account 是美国支付行业的固定说法",
-            "merchant services 指面向商家的支付服务"
+            "Credit card terms speak of 'merchants', 'merchant fees', and 'merchant accounts'.",
+            "Local news mentions 'downtown merchants' or 'local merchants' when discussing small businesses.",
+            "'Merchant' for a trader in goods sounds historical in America; British English still uses it in names like 'wine merchant' and 'builders' merchant'.",
+            "Neutral to formal register."
           ]
         },
+        "terms": [
+          {
+            "term": "merchant",
+            "chinese": "商人；商家",
+            "ipa": "/ˈmɝtʃənt/",
+            "originalMeaning": "A person or business that buys and sells goods for profit; in modern payments, the business that accepts a customer's card.",
+            "synonyms": [
+              "trader",
+              "seller",
+              "retailer"
+            ],
+            "antonyms": [
+              "customer",
+              "buyer",
+              "consumer"
+            ],
+            "examples": [
+              "If the charge looks wrong, contact the merchant before disputing it with your bank.",
+              "Venice grew rich on its merchants who traded spices and silk."
+            ],
+            "historicalEvolution": "From Old French 'marcheant', from Vulgar Latin 'mercatant-', based on Latin 'mercari' (to trade), the root of 'market' and 'commerce'. In English since the 1200s."
+          },
+          {
+            "term": "local merchants",
+            "chinese": "本地商家",
+            "ipa": "/ˈloʊkəl ˈmɝtʃənts/",
+            "originalMeaning": "The small businesses and shops in a town or neighborhood, considered as a group.",
+            "synonyms": [
+              "local businesses",
+              "small businesses",
+              "shop owners"
+            ],
+            "antonyms": [
+              "national chains"
+            ],
+            "examples": [
+              "Local merchants say the road construction has cut their sales in half.",
+              "The festival is sponsored by local merchants."
+            ],
+            "historicalEvolution": "A long-standing phrase in American local news and civic groups such as merchants' associations."
+          },
+          {
+            "term": "merchant account",
+            "chinese": "商户账户",
+            "ipa": "/ˈmɝtʃənt əˌkaʊnt/",
+            "originalMeaning": "A bank account that lets a business accept credit and debit card payments.",
+            "synonyms": [
+              "payment processing account"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You'll need a merchant account before you can take cards at your food truck.",
+              "The bank froze his merchant account after a spike in chargebacks."
+            ],
+            "historicalEvolution": "Arose with credit card processing in the second half of the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɝ tʃənt",
-          "fastIpa": "ˈmɝtʃənt",
-          "notes": "重音在第一音节；ɝ 卷舌；中间 tʃ 是『吃』的近似音，不要读成 mɝkənt。"
+          "slowIpa": "/ˈmɝ.tʃənt/",
+          "fastIpa": "/ˈmɝtʃənt/",
+          "carefulSpeakerGuide": "Two syllables: MUR-chunt, stress on MUR. The first vowel is the r-colored 'er' of 'bird'. The second syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped or unreleased: /ˈmɝtʃən/.",
+            "The second vowel is a schwa, not 'chant'."
+          ],
+          "intonationAndChunking": "'Contact the MERchant' with the fall on MER. In 'LOcal MERchants' both LO and MER are strong.",
+          "keyDifference": "Use the r-colored vowel of 'bird': MUR-chunt, not 'MAH-chant'."
         },
-        "usageNotes": "海报标音 ['ma:rtʃent] 把元音写成 a:、弱读元音写成 e，本卡按美式重标 ˈmɝtʃənt。语境提示：merchant 偏正式、书面，日常说『商人、店主』美国人更常说 seller / store owner；支付语境里 merchant account 指商户账户。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "merchant",
+              "explanation": "Plural 'merchants'. Patterns: 'a merchant of', 'local merchants'. As a modifier: 'merchant ship', 'merchant marine' (a nation's commercial shipping fleet), 'merchant bank'. Word family: 'merchandise', 'merchandising'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small-shop owner behind a wooden counter takes a card payment from a customer on a card reader in a cozy neighborhood store; medium shot, warm window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɝtʃənt/"
       }
     },
     {
       "id": "14",
       "word": "trader",
       "chinese": "交易商",
-      "ipa": "ˈtreɪdɚ",
+      "ipa": "/ˈtreɪɾɚ/",
       "image": "vocab/suppliers/14.webp",
       "analysis": {
-        "sense": "A person who buys and sells goods, stocks, or currencies for profit.",
-        "definition": "Someone whose job is trading in markets, such as stocks, commodities, or foreign exchange, or buying and selling goods as a business.",
-        "examples": [
-          "Day traders watch the market from the opening bell.",
-          "The grain trader shipped wheat to three countries."
-        ],
-        "forms": [
-          "traders"
-        ],
-        "wordFamily": [
-          {
-            "word": "trade",
-            "pos": "verb",
-            "chinese": "交易；买卖"
-          },
-          {
-            "word": "trade",
-            "pos": "noun",
-            "chinese": "贸易；行业"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "traitor",
-          "trailer"
-        ],
-        "history": "由 trade（交易）加 -er 构成；trade 源自中古低地德语 trade『足迹、轨道』，引申为来往经商的路，再变成交易本身。",
-        "mnemonic": "trade（交易）+ -er = 做交易的人，交易商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'trader' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "金融市场常用词；历史语境里也指行商、贸易商。"
-        },
+        "translation": "交易商；贸易商；交易员",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — in American English 'trader' most often means someone who buys and sells stocks, commodities, or currencies; for goods it is more common in historical or international-trade contexts.",
           "evidence": [
-            "day trader（日内交易者）是美国财经媒体的固定说法",
-            "Wall Street trader 是美国新闻里的标准称呼"
+            "Financial news refers to 'traders' on Wall Street and 'oil traders'.",
+            "'Day trader' is a common American term for someone trading stocks within a day.",
+            "Historical American usage: 'fur trader'; in British English 'trader' also means a small shopkeeper or market seller.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "trader",
+            "chinese": "交易商；贸易商；交易员",
+            "ipa": "/ˈtreɪdɚ/",
+            "originalMeaning": "A person or company that buys and sells goods, stocks, commodities, or currencies for profit.",
+            "synonyms": [
+              "dealer",
+              "merchant",
+              "broker"
+            ],
+            "antonyms": [
+              "long-term investor",
+              "consumer"
+            ],
+            "examples": [
+              "Traders sold off tech stocks after the interest rate announcement.",
+              "The company started as a coffee trader importing beans from Colombia."
+            ],
+            "historicalEvolution": "From 'trade' plus '-er'. 'Trade' comes from Middle Low German 'trade' (track, course), and first meant a path or way of life; the sense of commerce developed in the 1500s."
+          },
+          {
+            "term": "day trader",
+            "chinese": "日内交易者；炒股的",
+            "ipa": "/ˈdeɪ ˌtreɪdɚ/",
+            "originalMeaning": "Someone who buys and sells stocks or other assets within the same day, trying to profit from small price moves.",
+            "synonyms": [
+              "active trader",
+              "speculator"
+            ],
+            "antonyms": [
+              "buy-and-hold investor"
+            ],
+            "examples": [
+              "He quit his job to become a day trader and lost his savings in a year.",
+              "Day traders piled into the stock after it went viral online."
+            ],
+            "historicalEvolution": "Became common in the United States in the late 1990s, when online brokers made fast, cheap trading possible."
+          },
+          {
+            "term": "commodities trader",
+            "chinese": "大宗商品交易员",
+            "ipa": "/kəˈmɑdətiz ˌtreɪdɚ/",
+            "originalMeaning": "A trader who buys and sells raw materials such as oil, metals, grain, or coffee, or contracts based on them.",
+            "synonyms": [
+              "futures trader",
+              "commodity broker"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Commodities traders are watching the weather in Brazil because of the coffee crop.",
+              "She worked as a commodities trader in Chicago before going to business school."
+            ],
+            "historicalEvolution": "Tied to organized commodity exchanges such as the Chicago Board of Trade, founded in 1848."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtreɪ dɚ",
-          "fastIpa": "ˈtreɪdɚ",
-          "notes": "两个音节，重音在第一音节；双元音 /eɪ/ 滑开，词尾儿化 /dɚ/。"
+          "slowIpa": "/ˈtreɪ.dɚ/",
+          "fastIpa": "/ˈtreɪɾɚ/",
+          "carefulSpeakerGuide": "Two syllables: TRAY-der, stress on TRAY. Start with a tight tr cluster, which sounds close to 'chr'. End with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The d between vowels is flapped: /ˈtreɪɾɚ/.",
+            "The tr cluster is affricated, close to /tʃr/."
+          ],
+          "intonationAndChunking": "'Wall Street TRADers' with the fall on TRA. In 'a DAY trader' the compound stress is on DAY.",
+          "keyDifference": "No vowel between t and r: TRAY-der, not 'te-ray-der'."
         },
-        "usageNotes": "海报标音 ['treɪder] 方向对，本卡按美式重标 ˈtreɪdɚ。trader 与 traitor（叛徒）读音接近，拼写和意思完全不同，别混。trader 偏指市场交易者，dealer 偏指经销某个品牌的商家。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "trader",
+              "explanation": "Plural 'traders'. Patterns: 'a trader in grain', 'an oil trader', 'a stock trader'. Word family: 'trade' (verb: 'trade in' goods, 'trade stocks'; noun: 'international trade'), 'trading'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a trader in a dress shirt watches several glowing monitors of abstract price charts at a busy trading desk, phone to his ear; medium shot from the side, cool screen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtreɪɾɚ/"
       }
     },
     {
       "id": "15",
       "word": "purveyor",
       "chinese": "供应商",
-      "ipa": "pɚˈveɪɚ",
+      "ipa": "/pɚˈveɪɚ/",
       "image": "vocab/suppliers/15.webp",
       "analysis": {
-        "sense": "A business that supplies goods, especially food, or information, in a formal sense.",
-        "definition": "A formal word for a supplier, often of food and drink to restaurants or institutions, or of news and ideas.",
-        "examples": [
-          "The hotel buys cheese from a local purveyor.",
-          "He is a purveyor of fine wines to top restaurants."
-        ],
-        "forms": [
-          "purveyors"
-        ],
-        "wordFamily": [
-          {
-            "word": "purvey",
-            "pos": "verb",
-            "chinese": "供应；提供（正式）"
-          }
-        ],
-        "synonyms": [
-          "supplier",
-          "provider"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 porveeor『预先备办的人』，来自拉丁语 providere『预先看见、准备』，和 provider 同源，只是 purveyor 更正式、更书面。",
-        "mnemonic": "purveyor 和 provider 同源：purveyor 是穿西装的 provider，正式版供应商。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'purveyor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "书面正式词，常见于高端餐饮、机构采购；日常口语几乎不用。"
-        },
+        "translation": "供应商；承办商",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'purveyor' is understood in American English but is formal or old-fashioned; it appears mostly in marketing for food and drink ('purveyors of fine meats') and in mock-formal phrases like 'purveyor of fake news'.",
           "evidence": [
-            "美国高端餐厅菜单上 purveyor 指食材供应商是常见写法",
-            "purveyor of news 是美国报刊评论里的固定搭配"
+            "Specialty food businesses and restaurants use it in names and slogans to sound traditional or upscale.",
+            "In ordinary business talk Americans say 'supplier' or 'vendor'.",
+            "Journalists use it ironically: 'a purveyor of conspiracy theories'.",
+            "Shared with British English, where 'purveyor to the Royal Household' is an official title."
           ]
         },
+        "terms": [
+          {
+            "term": "purveyor",
+            "chinese": "供应商；承办商",
+            "ipa": "/pɚˈveɪɚ/",
+            "originalMeaning": "A person or business that supplies goods, especially food and drink, to customers or other businesses; a formal word, also used for someone who spreads ideas or information.",
+            "synonyms": [
+              "supplier",
+              "provider",
+              "vendor"
+            ],
+            "antonyms": [
+              "consumer",
+              "customer"
+            ],
+            "examples": [
+              "The restaurant buys its oysters from a seafood purveyor in Maine.",
+              "The shop calls itself a purveyor of handmade chocolates."
+            ],
+            "historicalEvolution": "From Anglo-French 'purveiour', from 'purveier' (to provide, foresee), from Latin 'providere'. It first named an officer who bought provisions for a royal household in the 1200s and later any supplier."
+          },
+          {
+            "term": "purveyor of",
+            "chinese": "……的供应商；……的传播者",
+            "ipa": "/pɚˈveɪɚ əv/",
+            "originalMeaning": "The usual pattern naming what is supplied: of goods ('a purveyor of fine wines') or, often critically, of ideas ('a purveyor of misinformation').",
+            "synonyms": [
+              "supplier of",
+              "peddler of",
+              "source of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bakery has been a purveyor of rye bread to the neighborhood since 1920.",
+              "Critics called the website a purveyor of misinformation."
+            ],
+            "historicalEvolution": "The figurative use for spreading ideas or gossip developed from the 17th century and is now common in journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɚ ˈveɪ ɚ",
-          "fastIpa": "pɚˈveɪɚ",
-          "notes": "三个音节，重音在第二音节 /veɪ/；首音节儿化弱读 /pɚ/，词尾儿化 /ɚ/。"
+          "slowIpa": "/pɚ.ˈveɪ.ɚ/",
+          "fastIpa": "/pɚˈveɪɚ/",
+          "carefulSpeakerGuide": "Three syllables: per-VAY-er, stress on VAY. The first syllable is a weak r-colored 'per'. Use a voiced v, not w. End with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The 'ay' and the final r glide together, sounding almost like two syllables: /pɚˈveɪɚ/.",
+            "The first syllable is reduced to /pɚ/."
+          ],
+          "intonationAndChunking": "'a purVEYor of fine WINES' with stress on VEY and the main fall on WINES.",
+          "keyDifference": "Stress VAY and use a real v: per-VAY-er, not PUR-way-er."
         },
-        "usageNotes": "海报标音 [per'verer] 把儿化音写成 er，本卡按美式重标 pɚˈveɪɚ。⚠️ purveyor 是正式书面词，日常采购对话里说 supplier 就够了。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "purveyor",
+              "explanation": "Plural 'purveyors'. Almost always followed by 'of' plus what is supplied. Formal or marketing register. Word family: 'purvey' (verb, formal: 'purvey goods'), 'purveyance'. American spelling ends in '-or'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a specialty meat purveyor in a striped apron arranges cuts of aged beef in a glass case of an old-fashioned butcher shop; medium shot, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pɚˈveɪɚ/"
       }
     },
     {
       "id": "16",
       "word": "source",
       "chinese": "来源",
-      "ipa": "sɔrs",
+      "ipa": "/sɔrs/",
       "image": "vocab/suppliers/16.webp",
       "analysis": {
-        "sense": "The place, person, or thing that something comes from.",
-        "definition": "Where something originates or is obtained from, such as a supply source, an information source, or a source of income.",
-        "examples": [
-          "We need a reliable source of clean water.",
-          "Please cite your sources in the report."
-        ],
-        "forms": [
-          "sources"
-        ],
-        "wordFamily": [
-          {
-            "word": "source",
-            "pos": "verb",
-            "chinese": "采购；寻找货源"
-          },
-          {
-            "word": "sourcing",
-            "pos": "noun",
-            "chinese": "采购；寻源"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sauce"
-        ],
-        "history": "源自古法语 sourse『涌出的泉』，来自拉丁语 surgere『升起、涌出』——东西从哪里涌出来，哪里就是 source。",
-        "mnemonic": "source 本义是泉眼：水从哪儿涌出，货从哪儿来，都是来源。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'source' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与商务都高频；采购语境 source 还作动词『寻源采购』。"
-        },
+        "translation": "来源；货源",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'source' is standard American English for where goods or supplies come from, and in business it is also a common verb ('source materials from').",
           "evidence": [
-            "source of income 是美国报税文件里的固定说法",
-            "美国采购行业 sourcing 是标准术语"
+            "Companies talk about 'sourcing' parts and 'sourcing from' overseas factories.",
+            "Food marketing uses 'locally sourced' and 'responsibly sourced'.",
+            "'Source' also means where information comes from: 'a reliable source'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "source",
+            "chinese": "来源；货源",
+            "ipa": "/sɔrs/",
+            "originalMeaning": "The place, company, or person that something comes from or can be obtained from, such as a supplier of goods or materials.",
+            "synonyms": [
+              "supplier",
+              "origin",
+              "provider"
+            ],
+            "antonyms": [
+              "destination",
+              "end user"
+            ],
+            "examples": [
+              "We need a second source for this part in case the main supplier runs out.",
+              "Beans are the restaurant's main source of protein on the vegan menu."
+            ],
+            "historicalEvolution": "From Old French 'sourse', past participle of 'sourdre' (to rise, spring up), from Latin 'surgere'. It first meant the spring where a river begins (1300s), then any origin; the business verb 'to source' is 20th century."
+          },
+          {
+            "term": "source from",
+            "chinese": "从……采购",
+            "ipa": "/ˈsɔrs frəm/",
+            "originalMeaning": "To obtain goods, materials, or parts from a particular supplier or place.",
+            "synonyms": [
+              "buy from",
+              "procure from",
+              "get from"
+            ],
+            "antonyms": [
+              "make in-house"
+            ],
+            "examples": [
+              "We source our cotton from farms in Texas.",
+              "The brand stopped sourcing from that factory after the safety report."
+            ],
+            "historicalEvolution": "The verb 'source' in its procurement sense spread in business English from the 1970s."
+          },
+          {
+            "term": "locally sourced",
+            "chinese": "本地采购的；本地出产的",
+            "ipa": "/ˈloʊkəli ˈsɔrst/",
+            "originalMeaning": "Bought from producers in the same area, especially food served in restaurants or sold in stores.",
+            "synonyms": [
+              "local",
+              "farm-to-table"
+            ],
+            "antonyms": [
+              "imported"
+            ],
+            "examples": [
+              "All the vegetables on the menu are locally sourced.",
+              "Locally sourced honey costs more, but I like supporting nearby farms."
+            ],
+            "historicalEvolution": "Became a popular American menu phrase in the 2000s with the farm-to-table movement."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɔrs",
-          "fastIpa": "sɔrs",
-          "notes": "单音节；元音 /ɔr/ 带儿化色彩，词尾 /s/ 清晰，别读成 sauce。"
+          "slowIpa": "/sɔrs/",
+          "fastIpa": "/sɔrs/",
+          "carefulSpeakerGuide": "One syllable: SORS, like 'sauce' with an r. Round the lips for the vowel, add a full American r, end in a voiceless s.",
+          "fastSpeechFeatures": [
+            "The r is fully pronounced, so 'source' and 'sauce' differ in American English.",
+            "In 'sourced' the ending is /st/: /sɔrst/."
+          ],
+          "intonationAndChunking": "'a reliable SOURCE' with the fall on SOURCE. 'LOcally SOURCED' with stress on LO and SOURCED.",
+          "keyDifference": "Keep the r: 'source' is SORS, not 'sauce'."
         },
-        "usageNotes": "海报标音 [so:rs] 把元音写成长 o，本卡按美式重标 sɔrs。source 与 sauce（酱汁）读音接近；采购里 source 作动词指寻找并确定货源。origin 强调最初的起点，source 强调从哪里取得。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "source",
+              "explanation": "Plural 'sources'. Patterns: 'a source of income/energy/protein', 'a source for parts', 'at the source'. In journalism, 'sources say' means unnamed informants."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "source",
+              "explanation": "Past 'sourced', -ing 'sourcing'. Transitive: 'source materials', 'source something from a supplier'. Often passive in adjectives: 'ethically sourced coffee'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a restaurant buyer inspects a crate of fresh tomatoes with a farmer at the edge of a field, pickup truck behind them; medium shot, warm morning sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɔrs/"
       }
     },
     {
       "id": "17",
       "word": "origin",
       "chinese": "起源",
-      "ipa": "ˈɔrɪdʒɪn",
+      "ipa": "/ˈɔrədʒɪn/",
       "image": "vocab/suppliers/17.webp",
       "analysis": {
-        "sense": "The point or place where something begins or comes from.",
-        "definition": "The beginning or source of something, or the country or background a person or product comes from.",
-        "examples": [
-          "The origin of the word is Latin.",
-          "They check the country of origin on every label."
-        ],
-        "forms": [
-          "origins"
-        ],
-        "wordFamily": [
-          {
-            "word": "original",
-            "pos": "adjective",
-            "chinese": "最初的；原创的"
-          },
-          {
-            "word": "originate",
-            "pos": "verb",
-            "chinese": "起源于；发源"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 origo『开端、源头』，来自 oriri『升起、出现』——太阳升起的地方，就是起源。",
-        "mnemonic": "origin 和 original 一家：最初的那个点，就是起源。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'origin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与正式语境都通用；country of origin 是贸易标签术语。"
-        },
+        "translation": "原产地；来源；起源",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'origin' is standard American English for where something begins or comes from; with products it appears mostly in 'country of origin' on labels and customs forms.",
           "evidence": [
-            "country of origin 是美国海关与商品标签的固定说法",
-            "certificate of origin（原产地证书）是美国进口文件标准名"
+            "American labeling and customs law use 'country of origin', and stores print 'Product of' on packaging.",
+            "Coffee and wine marketing mention 'single-origin' beans.",
+            "For people, 'of Mexican origin' is formal; in speech Americans say 'background' or 'where they're from'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "origin",
+            "chinese": "原产地；来源；起源",
+            "ipa": "/ˈɔrədʒɪn/",
+            "originalMeaning": "The place or point where something begins or comes from, such as the country where a product was made or grown.",
+            "synonyms": [
+              "source",
+              "provenance",
+              "beginning"
+            ],
+            "antonyms": [
+              "destination",
+              "end"
+            ],
+            "examples": [
+              "The label lists the origin of every ingredient.",
+              "Nobody knows the exact origin of the rumor."
+            ],
+            "historicalEvolution": "From Latin 'origo', 'origin-' (rise, beginning), from 'oriri' (to rise), through French 'origine'. In English from the late 1300s for ancestry, then for any beginning."
+          },
+          {
+            "term": "country of origin",
+            "chinese": "原产国",
+            "ipa": "/ˈkʌntri əv ˈɔrədʒɪn/",
+            "originalMeaning": "The country where a product was made, grown, or substantially processed, as stated for labels, customs, and trade rules.",
+            "synonyms": [
+              "place of origin",
+              "provenance"
+            ],
+            "antonyms": [
+              "destination country"
+            ],
+            "examples": [
+              "Customs wants the country of origin listed for every item in the shipment.",
+              "Meat in U.S. stores used to carry country-of-origin labels."
+            ],
+            "historicalEvolution": "A customs term from the late 19th century; U.S. law has required country-of-origin marking on most imports since the Tariff Act of 1930."
+          },
+          {
+            "term": "single-origin",
+            "chinese": "单一产地的",
+            "ipa": "/ˌsɪŋɡəl ˈɔrədʒɪn/",
+            "originalMeaning": "Coming from one farm, region, or country rather than blended from several, used especially of coffee, chocolate, and tea.",
+            "synonyms": [
+              "single-estate",
+              "unblended"
+            ],
+            "antonyms": [
+              "blended"
+            ],
+            "examples": [
+              "The café sells single-origin coffee from Ethiopia and Guatemala.",
+              "Single-origin chocolate tends to taste fruitier."
+            ],
+            "historicalEvolution": "Spread in American specialty coffee marketing from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔr ɪ dʒɪn",
-          "fastIpa": "ˈɔrɪdʒɪn",
-          "notes": "三个音节，重音在第一音节；中间 /ɪdʒ/ 连读，词尾 /dʒɪn/ 弱读。"
+          "slowIpa": "/ˈɔ.rə.dʒɪn/",
+          "fastIpa": "/ˈɔrədʒɪn/",
+          "carefulSpeakerGuide": "Three syllables: OR-uh-jin, stress on OR. Many Americans say AHR-uh-jin. The middle vowel is a schwa; end with a clear n.",
+          "fastSpeechFeatures": [
+            "The middle vowel is a quick schwa: /ˈɔrədʒɪn/.",
+            "Note the stress shift in 'original' (uh-RIJ-uh-nul)."
+          ],
+          "intonationAndChunking": "'the country of ORigin' with the fall on OR.",
+          "keyDifference": "Stress the first syllable for 'origin', unlike 'original', which stresses the second."
         },
-        "usageNotes": "海报标音 ['o:ridgin] 把 /dʒ/ 写成 dg、本卡按美式重标 ˈɔrɪdʒɪn。origin 强调『最初的起点』，source 强调『从哪里取得』。"
+        "grammar": {
+          "structure": "Noun (countable; also uncountable for ancestry)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "origin",
+              "explanation": "Plural 'origins', often plural for the beginnings of something ('the origins of jazz'). Patterns: 'the origin of', 'of Italian origin', 'have its origin(s) in'. Word family: 'original', 'originate (in/from)', 'originally'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a customs officer inspects an open shipping crate of coffee sacks on a port dock, holding a clipboard, stacked containers behind; medium shot, natural overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔrədʒɪn/"
       }
     },
     {
       "id": "18",
       "word": "fountainhead",
       "chinese": "源头",
-      "ipa": "ˈfaʊntənˌhɛd",
+      "ipa": "/ˈfaʊʔn̩ˌhɛd/",
       "image": "vocab/suppliers/18.webp",
       "analysis": {
-        "sense": "The original source from which something flows or develops, in a formal sense.",
-        "definition": "A formal, literary word for the primary source of a stream, idea, or movement, from which everything else flows.",
-        "examples": [
-          "The university is a fountainhead of new research.",
-          "They traced the river to its fountainhead in the hills."
-        ],
-        "forms": [
-          "fountainheads"
-        ],
-        "wordFamily": [
-          {
-            "word": "fountain",
-            "pos": "noun",
-            "chinese": "喷泉；源泉"
-          }
-        ],
-        "synonyms": [
-          "source",
-          "origin"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 fountain（泉）加 head（头、源头）构成，16 世纪左右成词：泉水涌出的那个源头，引申为思想、运动的发源地。",
-        "mnemonic": "fountain（泉）+ head（头）= 泉的源头，引申为一切的源头。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'fountainhead' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "书面文学词，日常口语几乎不用；说『源头』日常用 source。"
-        },
+        "translation": "源头；根源",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'fountainhead' is understood by educated Americans but is literary and rare; most know it from Ayn Rand's novel 'The Fountainhead', and in everyday speech they say 'source' or 'origin'.",
           "evidence": [
-            "美国书评与社论里 fountainhead of ideas 是常见书面搭配",
-            "日常美式口语表达源头用 source，不用 fountainhead"
+            "It appears mainly in formal writing about ideas, movements, or institutions ('the fountainhead of American democracy').",
+            "Its use in business talk about suppliers would sound odd; 'source' is the natural word.",
+            "Ayn Rand's 1943 novel made the word widely known in the United States.",
+            "Shared with British English, equally literary."
           ]
         },
+        "terms": [
+          {
+            "term": "fountainhead",
+            "chinese": "源头；根源",
+            "ipa": "/ˈfaʊntənˌhɛd/",
+            "originalMeaning": "The original or main source from which something, such as an idea or movement, develops; literally, the spring where a stream begins. Literary register.",
+            "synonyms": [
+              "source",
+              "wellspring",
+              "origin"
+            ],
+            "antonyms": [
+              "outcome",
+              "offshoot",
+              "end result"
+            ],
+            "examples": [
+              "The small lab became the fountainhead of the town's tech industry.",
+              "Many historians see the Enlightenment as the fountainhead of modern human rights."
+            ],
+            "historicalEvolution": "From 'fountain' (a spring, from Old French 'fontaine', Latin 'fons') and 'head' (source). It meant the spring at the head of a stream in the 1500s and was soon used figuratively for any primary source."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfaʊn tən ˌhɛd",
-          "fastIpa": "ˈfaʊntənˌhɛd",
-          "notes": "三个音节，主重音在第一音节，第三音节次重音；中间弱读 /tən/。"
+          "slowIpa": "/ˈfaʊn.tən.ˌhɛd/",
+          "fastIpa": "/ˈfaʊʔn̩ˌhɛd/",
+          "carefulSpeakerGuide": "Three syllables: FOWN-tun-hed, main stress on FOWN, lighter stress on HEAD. The 'ow' is as in 'cow'. Pronounce the h in 'head'.",
+          "fastSpeechFeatures": [
+            "The t before the weak syllable becomes a glottal stop with a syllabic n: 'fountain' /ˈfaʊʔn̩/.",
+            "The final d is often unreleased."
+          ],
+          "intonationAndChunking": "'the FOUNtainhead of the movement' with the fall on FOUN.",
+          "keyDifference": "Stress FOUN, keep 'tain' weak (glottal stop plus n), and don't drop the h of 'head'."
         },
-        "usageNotes": "海报标音 ['fauntənhed] 方向大致对，本卡按美式重标 ˈfaʊntənˌhɛd。⚠️ fountainhead 是正式书面词，日常对话里用 source 更自然。"
+        "grammar": {
+          "structure": "Countable noun (usually singular with 'the')",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fountainhead",
+              "explanation": "Usually 'the fountainhead of something'; plural 'fountainheads' is rare. Written as one word. Literary register: in ordinary writing prefer 'source' or 'origin'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a clear mountain spring bubbles out from mossy rocks and begins a small stream that winds downhill through a forest; low wide shot near the water, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfaʊʔn̩ˌhɛd/"
       }
     },
     {
       "id": "19",
       "word": "outlet",
       "chinese": "销售点",
-      "ipa": "ˈaʊtˌlɛt",
+      "ipa": "/ˈaʊʔˌlɛt/",
       "image": "vocab/suppliers/19.webp",
       "analysis": {
-        "sense": "A store or place where a company's products are sold.",
-        "definition": "A shop or distribution point through which products reach customers, including factory outlet stores that sell at a discount.",
-        "examples": [
-          "The brand opened its first outlet in Chicago.",
-          "Factory outlets sell last season's shoes at half price."
-        ],
-        "forms": [
-          "outlets"
-        ],
-        "wordFamily": [
-          {
-            "word": "outlet mall",
-            "pos": "noun",
-            "chinese": "奥特莱斯购物中心"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "outset"
-        ],
-        "history": "由 out（向外）加 let（放行）构成，本义『出口、排放口』：货物向外流出的口子，就是销售点；电插座也是电流的出口。",
-        "mnemonic": "out + let = 向外放行的口子：货物的出口是销售点，电流的出口是插座。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'outlet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "零售与渠道用语；美国人最熟的是 factory outlet（工厂折扣店）。"
-        },
+        "translation": "销售点；门店；商店",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'outlet' is standard American English for a store or point of sale, in business writing ('retail outlets') and in 'outlet store' and 'outlet mall'; Americans also use it for an electrical socket.",
           "evidence": [
-            "factory outlet / outlet mall 是美国购物语境的固定说法",
-            "electrical outlet（电源插座）是美国日常词"
+            "'Outlet mall' and 'factory outlet' are common American shopping terms for discount stores.",
+            "Business news says a product is sold 'in 5,000 retail outlets'.",
+            "In American homes 'outlet' also means a wall socket (British: 'socket' or 'power point').",
+            "'Media outlet' is a common American term for a news organization."
           ]
         },
+        "terms": [
+          {
+            "term": "outlet",
+            "chinese": "销售点；门店；商店",
+            "ipa": "/ˈaʊtˌlɛt/",
+            "originalMeaning": "A store or other place through which a company's products are sold to the public; also a store selling a brand's goods at a discount.",
+            "synonyms": [
+              "store",
+              "point of sale",
+              "shop"
+            ],
+            "antonyms": [
+              "supplier",
+              "warehouse"
+            ],
+            "examples": [
+              "The company sells its sauces through grocery stores and online outlets.",
+              "I bought these sneakers at the outlet for half price."
+            ],
+            "historicalEvolution": "From 'out' plus 'let' (to allow out), first meaning an opening for water to escape (1200s). The sense of a market for goods dates from the 1800s and 'factory outlet' from the 20th century."
+          },
+          {
+            "term": "retail outlet",
+            "chinese": "零售点；零售店",
+            "ipa": "/ˈriˌteɪl ˈaʊtˌlɛt/",
+            "originalMeaning": "A store or location where products are sold directly to consumers; a business-writing term.",
+            "synonyms": [
+              "store",
+              "point of sale",
+              "retail location"
+            ],
+            "antonyms": [
+              "wholesale outlet"
+            ],
+            "examples": [
+              "The drink is now available at over ten thousand retail outlets nationwide.",
+              "The brand plans to open its own retail outlets next year."
+            ],
+            "historicalEvolution": "A 20th-century business compound, common in trade and financial reporting."
+          },
+          {
+            "term": "outlet mall",
+            "chinese": "奥特莱斯；名品折扣购物中心",
+            "ipa": "/ˈaʊtˌlɛt ˌmɔl/",
+            "originalMeaning": "A shopping center made up of brand-name stores selling goods at discounted prices; an American term.",
+            "synonyms": [
+              "outlet center",
+              "outlets"
+            ],
+            "antonyms": [
+              "full-price mall"
+            ],
+            "examples": [
+              "We stopped at the outlet mall on the way back from the beach.",
+              "Some brands make cheaper lines just for outlet malls."
+            ],
+            "historicalEvolution": "Outlet malls spread across the United States from the 1970s and 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaʊt ˌlɛt",
-          "fastIpa": "ˈaʊtˌlɛt",
-          "notes": "两个音节，主重音在第一音节，第二音节次重音；双元音 /aʊ/ 滑开。"
+          "slowIpa": "/ˈaʊt.ˌlɛt/",
+          "fastIpa": "/ˈaʊʔˌlɛt/",
+          "carefulSpeakerGuide": "Two syllables: OUT-let, stress on OUT. The 'ou' is as in 'cow'. Don't add a vowel between t and l.",
+          "fastSpeechFeatures": [
+            "The t of 'out' before l becomes a glottal stop: /ˈaʊʔˌlɛt/.",
+            "The final t is often unreleased."
+          ],
+          "intonationAndChunking": "'at the OUTlet' with the fall on OUT. In 'an OUTlet mall' the compound stress stays on OUT.",
+          "keyDifference": "Stress OUT and stop the t without a vowel: OUT-let, not 'ow-te-let'."
         },
-        "usageNotes": "海报标音 ['autlet] 把双元音写成 au，本卡按美式重标 ˈaʊtˌlɛt。⚠️ outlet 在美国日常还指『电源插座』和『折扣店』，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "outlet",
+              "explanation": "Plural 'outlets'. Patterns: 'a retail outlet', 'an outlet for products', 'at the outlets' (the outlet mall). Other senses: an electrical outlet ('plug it into the outlet'), a media outlet, and 'an outlet for' feelings or energy."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: shoppers carrying bags walk along an open-air outlet mall with rows of storefronts and blank awnings on a sunny weekend; wide shot at eye level, bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaʊʔˌlɛt/"
       }
     },
     {
       "id": "20",
       "word": "channel",
       "chinese": "渠道",
-      "ipa": "ˈtʃænəl",
+      "ipa": "/ˈtʃænl̩/",
       "image": "vocab/suppliers/20.webp",
       "analysis": {
-        "sense": "A route or system through which products, money, or information reach people.",
-        "definition": "A way of distributing or communicating something, such as sales channels, marketing channels, or a TV channel.",
-        "examples": [
-          "We sell through online channels only.",
-          "Email is still their main channel for support."
-        ],
-        "forms": [
-          "channels"
-        ],
-        "wordFamily": [
-          {
-            "word": "channel",
-            "pos": "verb",
-            "chinese": "引导；输送"
-          },
-          {
-            "word": "sales channel",
-            "pos": "noun",
-            "chinese": "销售渠道"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "Chanel"
-        ],
-        "history": "源自拉丁语 canalis『水管、水道』，经古法语进入英语：水流的通道，引申为货物、信息流通的渠道，电视频道也是信号的通道。",
-        "mnemonic": "channel 本义是水道：水走水道，货走渠道，节目走频道。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about suppliers showing the English word 'channel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "商务与媒体都高频；sales channel、marketing channel 是固定搭配。"
-        },
+        "translation": "渠道；途径",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "explanation": "Yes — 'channel' is standard American business English for the route through which products reach customers ('sales channels', 'distribution channels').",
           "evidence": [
-            "sales channel 是美国商务会议的高频词",
-            "TV channel 是美国日常词，遥控器上就这么标"
+            "Marketing and sales teams talk about 'channels', 'channel partners', and 'omnichannel' retail.",
+            "'Go through the proper channels' is a common phrase for using official procedures.",
+            "In everyday speech 'channel' most often means a TV channel or a YouTube channel.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "channel",
+            "chinese": "渠道；途径",
+            "ipa": "/ˈtʃænəl/",
+            "originalMeaning": "A route or system through which goods, information, or money pass to reach people, such as stores, websites, or distributors used to sell a product.",
+            "synonyms": [
+              "route",
+              "avenue",
+              "outlet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Online sales are now our biggest channel.",
+              "The company uses three channels to reach customers: stores, its app, and resellers."
+            ],
+            "historicalEvolution": "From Old French 'chanel', from Latin 'canalis' (pipe, groove), the same source as 'canal'. It first meant a riverbed or watercourse (1300s); the figurative sense of a route for information or goods developed from the 1500s."
+          },
+          {
+            "term": "distribution channel",
+            "chinese": "分销渠道",
+            "ipa": "/ˌdɪstrəˈbjuʃən ˌtʃænəl/",
+            "originalMeaning": "The chain of businesses, such as wholesalers, distributors, and retailers, through which a product passes from the maker to the buyer.",
+            "synonyms": [
+              "supply chain",
+              "sales channel",
+              "route to market"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Selling direct to consumers cut out two layers of the distribution channel.",
+              "The startup's biggest challenge was finding a distribution channel for its drinks."
+            ],
+            "historicalEvolution": "A marketing term from the mid-20th century, part of standard business-school vocabulary."
+          },
+          {
+            "term": "go through the proper channels",
+            "chinese": "走正规渠道；按正式程序办理",
+            "ipa": "/ˈɡoʊ θru ðə ˈprɑpɚ ˈtʃænəlz/",
+            "originalMeaning": "To use the official, approved process or chain of authority to do something or get permission.",
+            "synonyms": [
+              "follow procedure",
+              "go by the book"
+            ],
+            "antonyms": [
+              "go around someone",
+              "cut corners"
+            ],
+            "examples": [
+              "If you want a refund, you'll have to go through the proper channels and file a claim.",
+              "He skipped his manager and didn't go through the proper channels."
+            ],
+            "historicalEvolution": "'Channels' for official routes of communication in organizations dates from the 19th century, especially in government and the military."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃæn əl",
-          "fastIpa": "ˈtʃænəl",
-          "notes": "两个音节，重音在第一音节；元音 /æ/ 开口，词尾弱读 /nəl/。"
+          "slowIpa": "/ˈtʃæ.nəl/",
+          "fastIpa": "/ˈtʃænl̩/",
+          "carefulSpeakerGuide": "Two syllables: CHAN-ul, stress on CHAN. The 'a' is the open vowel of 'cat'. The ending is a dark syllabic l, not 'nel' with a full e.",
+          "fastSpeechFeatures": [
+            "The second syllable becomes a syllabic dark l: /ˈtʃænl̩/.",
+            "In 'sales channels' the s of 'sales' blends into ch."
+          ],
+          "intonationAndChunking": "'our biggest CHANnel' with the fall on CHAN. In 'distriBUtion channel' the main stress falls on BU.",
+          "keyDifference": "End with a dark syllabic l: CHAN-l, not 'chan-NEL' or 'chan-nou'."
         },
-        "usageNotes": "海报标音 ['tʃæanl] 元音字形混乱，本卡按美式重标 ˈtʃænəl。channel 还指电视频道和海峡；和品牌 Chanel 读音不同，别混。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "channel",
+              "explanation": "Plural 'channels'. Patterns: 'a channel for', 'through a channel', 'sales/marketing/distribution channel'. Common compounds: 'channel partner', 'omnichannel', 'multichannel'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "channel",
+              "explanation": "Past 'channeled', -ing 'channeling' in American spelling (British doubles to 'channelled'). Transitive: 'channel money into research', 'channel products through distributors'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a marketing team gathers around a whiteboard covered with hand-drawn arrows and empty boxes, no writing, mapping how a product reaches stores and online customers, one person pointing; medium shot, natural office daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃænl̩/"
       }
     }
   ]

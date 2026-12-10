@@ -13,1029 +13,1835 @@
       "id": "01",
       "word": "weekday",
       "chinese": "工作日",
-      "ipa": "ˈwikˌdeɪ",
+      "ipa": "/ˈwik̚deɪ/",
       "image": "vocab/time-expressions/01.webp",
       "analysis": {
-        "sense": "Any day of the week except Saturday and Sunday.",
-        "definition": "A noun for Monday through Friday, the normal working days; it contrasts with the weekend.",
-        "examples": [
-          "The library is open on weekdays until nine.",
-          "I rarely cook on weekdays."
-        ],
-        "forms": [
-          "weekdays"
-        ],
-        "wordFamily": [
-          {
-            "word": "week",
-            "pos": "noun",
-            "chinese": "周"
-          },
-          {
-            "word": "weekend",
-            "pos": "noun",
-            "chinese": "周末"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "weekend"
-        ],
-        "confusables": [],
-        "history": "weekday 由 week（周）+ day（天）拼成，字面是『一周里的日子』，后来专指除周末外的工作日。",
-        "mnemonic": "week + day：一周里要上班的日子，就是『工作日』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'weekday' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "排班、营业时间、通勤语境的高频词；on weekdays 表示在工作日（习惯性）。"
-        },
+        "translation": "工作日；平日",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国公交和商店告示里 weekday / weekend 是标准对照。",
+          "status": "american",
+          "explanation": "Yes — 'weekday' is the normal American word for Monday through Friday, and Americans also use the plural as an adverb, as in 'I work weekdays', which sounds distinctly American.",
           "evidence": [
-            "美国公交时刻表分 weekday 和 weekend 两种",
-            "on weekdays 表示每个工作日"
+            "US store hours and transit schedules say 'weekdays 9–5' and 'weekday service'.",
+            "The adverbial plural without a preposition ('She works weekdays') is typical of American English; British speakers more often say 'on weekdays'.",
+            "Americans say 'weekday' for the calendar idea; 'workday' or 'business day' is used when the point is working.",
+            "'Weeknight' is a common American partner word for the evenings of those days."
           ]
         },
+        "terms": [
+          {
+            "term": "weekday",
+            "chinese": "工作日；平日",
+            "ipa": "/ˈwikˌdeɪ/",
+            "originalMeaning": "Any day of the week except Saturday and Sunday; one of the usual working or school days.",
+            "synonyms": [
+              "workday",
+              "business day",
+              "working day"
+            ],
+            "antonyms": [
+              "weekend",
+              "weekend day"
+            ],
+            "examples": [
+              "The gym is packed on weekday mornings but empty on Saturdays.",
+              "Our pharmacy closes at six on weekdays and at noon on weekends."
+            ],
+            "historicalEvolution": "Old English 'wīcdæg' meant any day of the week; by the 1600s 'weekday' was used for days other than Sunday, and later for days other than Saturday and Sunday as the two-day weekend spread in the 20th century."
+          },
+          {
+            "term": "on weekdays",
+            "chinese": "在工作日",
+            "ipa": "/ɑn ˈwikˌdeɪz/",
+            "originalMeaning": "Regularly on the days from Monday to Friday; Americans often drop 'on' and just say 'weekdays'.",
+            "synonyms": [
+              "during the week",
+              "Monday through Friday"
+            ],
+            "antonyms": [
+              "on weekends"
+            ],
+            "examples": [
+              "I take the train on weekdays and drive on weekends.",
+              "The museum is free on weekdays after four."
+            ],
+            "historicalEvolution": "A regular use of 'on' with days, as in 'on Monday'; the bare plural 'weekdays' as an adverb developed in American English in the 20th century, parallel to 'nights' and 'Sundays'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwik ˌdeɪ",
-          "fastIpa": "ˈwikˌdeɪ",
-          "notes": "两音节，主重音在第一音节，次重音在第二音节；ee 读长音 /i/，别读成『威克得』。"
+          "slowIpa": "/ˈwik.ˌdeɪ/",
+          "fastIpa": "/ˈwik̚deɪ/",
+          "carefulSpeakerGuide": "Two syllables: WEEK-day, main stress on WEEK. Round the lips for w, not v, hold a long ee, and glide on 'day'.",
+          "fastSpeechFeatures": [
+            "The k is unreleased before d, so it is barely heard: /ˈwik̚ˌdeɪ/.",
+            "The plural adds a voiced z: 'weekdays' /ˈwikˌdeɪz/."
+          ],
+          "intonationAndChunking": "Alone: WEEK↘-day. In 'on WEEKdays' and 'WEEKday MORNings' the stress stays on WEEK, with MORN- also stressed.",
+          "keyDifference": "Start with a rounded w, not v ('veek-day'), and keep the stress on the first syllable."
         },
-        "usageNotes": "海报标音 ['wi:kder] 把 day 写成了 der 的字形，本卡按美式重标 ˈwikˌdeɪ。weekday 是周一到周五，weekend 是周六周日，别混。"
+        "grammar": {
+          "structure": "Countable noun (plural used adverbially)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "weekday",
+              "explanation": "Plural 'weekdays'. Use 'on' with it: 'on weekdays', 'on a weekday'. In American English the bare plural works as an adverb: 'He works weekdays.' Also a modifier: 'weekday mornings', 'weekday traffic'. Do not say 'in weekdays'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a busy city subway platform at 8 a.m. crowded with commuters in office clothes holding coffee cups and briefcases, a train pulling in; wide shot, cool morning light through station skylights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwik̚deɪ/"
       }
     },
     {
       "id": "02",
       "word": "time",
       "chinese": "时间",
-      "ipa": "taɪm",
+      "ipa": "/taɪm/",
       "image": "vocab/time-expressions/02.webp",
       "analysis": {
-        "sense": "Time itself; the passing of hours, days, and years, or a particular moment.",
-        "definition": "A noun for time in general, and also for a specific point or occasion, as in what time is it or three times a day.",
-        "examples": [
-          "What time does the movie start?",
-          "We had a great time at the park."
-        ],
-        "forms": [
-          "times"
-        ],
-        "wordFamily": [
-          {
-            "word": "timely",
-            "pos": "adjective",
-            "chinese": "及时的"
-          },
-          {
-            "word": "timer",
-            "pos": "noun",
-            "chinese": "计时器"
-          },
-          {
-            "word": "overtime",
-            "pos": "noun",
-            "chinese": "加班；加时"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "time 源自古英语 tīma（一段时间），和 tide（潮汐）同源——古人用潮汐涨落来感知时间流逝。",
-        "mnemonic": "time 和 tide 同源：潮起潮落，就是时间在走。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'time' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的时间词；What time…? 问几点，have a good time 是『玩得开心』。"
-        },
+        "translation": "时间；时刻；次",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常问时间、约时间都离不开 time。",
+          "explanation": "Yes — 'time' is the basic word for time in every variety of English; Americans use it constantly in fixed phrases like 'on time', 'take your time' and 'What time is it?'",
           "evidence": [
-            "美国人常问 What time is it?",
-            "on time 表示准时，in time 表示及时"
+            "American speakers ask 'What time is it?' or 'Do you have the time?'; 'What's the time?' sounds more British.",
+            "'On time' (punctual) and 'in time' (early enough) are both standard and often confused by learners.",
+            "Shared with British English; differences lie only in a few phrases, such as American 'a quarter after' versus British 'a quarter past'."
           ]
         },
+        "terms": [
+          {
+            "term": "time",
+            "chinese": "时间；时刻",
+            "ipa": "/taɪm/",
+            "originalMeaning": "The continuing passage of minutes, hours, days and years; also a particular point shown on a clock, or an occasion when something happens.",
+            "synonyms": [
+              "moment",
+              "hour",
+              "occasion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I don't have time to cook tonight, so let's order pizza.",
+              "What time does the movie start?"
+            ],
+            "historicalEvolution": "From Old English 'tīma', a period or season, from a Germanic root also behind 'tide'. The sense of the hour on a clock developed in the late Middle Ages, and 'times' for occasions also dates from Middle English."
+          },
+          {
+            "term": "on time",
+            "chinese": "准时；按时",
+            "ipa": "/ɑn ˈtaɪm/",
+            "originalMeaning": "At the planned or expected time, neither late nor early; compare 'in time', meaning early enough.",
+            "synonyms": [
+              "punctually",
+              "on schedule",
+              "on the dot"
+            ],
+            "antonyms": [
+              "late",
+              "behind schedule"
+            ],
+            "examples": [
+              "The flight actually left on time for once.",
+              "If you pay the bill on time, there's no late fee."
+            ],
+            "historicalEvolution": "Recorded from the 19th century, especially with railroad schedules; it is a fixed phrase in both American and British English."
+          },
+          {
+            "term": "take your time",
+            "chinese": "慢慢来；不着急",
+            "ipa": "/ˈteɪk jɚ ˈtaɪm/",
+            "originalMeaning": "Do something slowly and carefully, without hurrying; often said kindly to reassure someone.",
+            "synonyms": [
+              "no rush",
+              "there's no hurry",
+              "go at your own pace"
+            ],
+            "antonyms": [
+              "hurry up",
+              "make it quick"
+            ],
+            "examples": [
+              "Take your time with the form; we're not closing for another hour.",
+              "She took her time deciding which college to attend."
+            ],
+            "historicalEvolution": "Uses 'take' in the sense of using up an amount of time, recorded from the 1500s; the reassuring imperative is common in modern speech."
+          },
+          {
+            "term": "kill time",
+            "chinese": "消磨时间；打发时间",
+            "ipa": "/ˌkɪl ˈtaɪm/",
+            "originalMeaning": "To do something unimportant to make the time pass while you wait for something else.",
+            "synonyms": [
+              "pass the time",
+              "while away the time"
+            ],
+            "antonyms": [
+              "make good use of time"
+            ],
+            "examples": [
+              "We killed time at the airport bookstore before boarding.",
+              "I scroll through my phone to kill time on the bus."
+            ],
+            "historicalEvolution": "Recorded from the 1700s; the image is of time as something you can get rid of when it hangs heavy."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "taɪm",
-          "fastIpa": "taɪm",
-          "notes": "单音节，元音是双元音 /aɪ/，别读成『太姆』式拖长尾音。"
+          "slowIpa": "/ˈtaɪm/",
+          "fastIpa": "/taɪm/",
+          "carefulSpeakerGuide": "One syllable: TIME. Start with an aspirated t, glide through 'eye', and close the lips firmly for m.",
+          "fastSpeechFeatures": [
+            "In 'on time' the n and t join smoothly: /ɑn ˈtaɪm/.",
+            "In 'What time is it?' the t of 'what' is often unreleased and the m links to 'is': /wʌt̚ ˈtaɪmɪzɪt/."
+          ],
+          "intonationAndChunking": "In 'What TIME is it?' the main stress falls on TIME; in 'take your TIME' and 'on TIME' it falls on TIME as well.",
+          "keyDifference": "Aspirate the t and finish with a clear m; do not add a vowel after it ('tie-muh')."
         },
-        "usageNotes": "海报标音 [taım] 把双元音写成了 aı 的字形，本卡按美式写 taɪm。time 还可数『次数』（three times 三次），和不可数的『时间』靠语境区分。"
+        "grammar": {
+          "structure": "Noun (uncountable and countable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "time",
+              "explanation": "Uncountable for time in general: 'I don't have much time' (not 'many times'). Countable for occasions and periods: 'three times a day', 'We had a great time', 'in ancient times'. Prepositions: 'at that time', 'in time', 'on time'. Also a verb: 'time a race'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a busy train station glances at his wristwatch while a large analog station clock hangs above the crowd behind him; medium shot, bright daylight through a glass roof. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/taɪm/"
       }
     },
     {
       "id": "03",
       "word": "second",
       "chinese": "秒",
-      "ipa": "ˈsɛkənd",
+      "ipa": "/ˈsɛkən(d)/",
       "image": "vocab/time-expressions/03.webp",
       "analysis": {
-        "sense": "A second: one sixtieth of a minute, the basic small unit of time.",
-        "definition": "A noun for the smallest everyday unit of time, one sixtieth of a minute; also used loosely for a very short moment, as in wait a second.",
-        "examples": [
-          "The race was decided by one second.",
-          "Wait a second, I will grab my coat."
-        ],
-        "forms": [
-          "seconds"
-        ],
-        "wordFamily": [
-          {
-            "word": "second",
-            "pos": "adjective",
-            "chinese": "第二的"
-          },
-          {
-            "word": "second hand",
-            "pos": "noun",
-            "chinese": "秒针"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "second 源自拉丁语 secundus（第二的）：小时先分一次得 minute（分），再分第二次得 second（秒），名字就来自『第二次分割』。",
-        "mnemonic": "second 是『第二』也是『秒』：第二次分割出来的，就是秒。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'second' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "计时和口语『等一下』都用它；Wait a second 是美国口语的『稍等』。"
-        },
+        "translation": "秒",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 a second 常泛指一小会儿。",
+          "explanation": "Yes — 'second' is the standard word for one sixtieth of a minute, and Americans use it constantly for a short moment, as in 'Wait a second' or the casual 'Just a sec'.",
           "evidence": [
-            "美国人常说 Just a second 表示稍等",
-            "per second 表示每秒"
+            "'Hang on a second' and 'Give me a sec' are everyday American phrases for a short wait.",
+            "'Split second' is common in sports and news for an extremely short time.",
+            "The same spelling is the ordinal 'second' (2nd), a separate sense the learner must keep apart."
           ]
         },
+        "terms": [
+          {
+            "term": "second",
+            "chinese": "秒；片刻",
+            "ipa": "/ˈsɛkənd/",
+            "originalMeaning": "A unit of time equal to one sixtieth of a minute; in speech, also a very short moment.",
+            "synonyms": [
+              "moment",
+              "instant",
+              "sec"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The microwave beeped after thirty seconds.",
+              "Can you hold my coffee for a second while I find my keys?"
+            ],
+            "historicalEvolution": "From Medieval Latin 'secunda minuta', the 'second small part' of an hour, the first being the minute. It entered English in the late 1300s and is unrelated in meaning to, though the same word as, the ordinal 'second'."
+          },
+          {
+            "term": "wait a second",
+            "chinese": "等一下；稍等",
+            "ipa": "/ˈweɪt ə ˈsɛkənd/",
+            "originalMeaning": "Please wait briefly; also used to interrupt when you notice something wrong or surprising.",
+            "synonyms": [
+              "hold on",
+              "just a moment",
+              "hang on"
+            ],
+            "antonyms": [
+              "go ahead"
+            ],
+            "examples": [
+              "Wait a second, I think I left the stove on.",
+              "Wait a second while I grab my jacket."
+            ],
+            "historicalEvolution": "An informal phrase from the 20th century, built on the loose sense of 'second' as a moment; the clipped 'just a sec' is recorded from the mid-1900s."
+          },
+          {
+            "term": "split second",
+            "chinese": "一刹那；瞬间",
+            "ipa": "/ˌsplɪt ˈsɛkənd/",
+            "originalMeaning": "An extremely short moment, much less than a second; used with a hyphen as an adjective, as in 'a split-second decision'.",
+            "synonyms": [
+              "instant",
+              "flash",
+              "heartbeat"
+            ],
+            "antonyms": [
+              "eternity",
+              "ages"
+            ],
+            "examples": [
+              "For a split second I thought I'd lost my wallet.",
+              "Goalies have to make split-second decisions."
+            ],
+            "historicalEvolution": "From stopwatches that could 'split' a second into fractions; the phrase is recorded from the early 20th century, first in American sports writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛ kənd",
-          "fastIpa": "ˈsɛkənd",
-          "notes": "两音节，重音在第一音节；词尾弱读 /kənd/，别读成『塞肯德』。"
+          "slowIpa": "/ˈsɛ.kənd/",
+          "fastIpa": "/ˈsɛkən(d)/",
+          "carefulSpeakerGuide": "Two syllables: SEK-und, stress on the first. The second vowel is a weak schwa, and the word ends in nd.",
+          "fastSpeechFeatures": [
+            "The final d often drops before a consonant: 'a second later' /ə ˈsɛkən ˈleɪɾɚ/.",
+            "In 'wait a second', the t of 'wait' flaps: /ˈweɪɾə ˈsɛkənd/."
+          ],
+          "intonationAndChunking": "In 'wait a SECond' the main stress falls on SEC-; in 'a SPLIT SECond' both words are stressed with the strongest beat on SEC-.",
+          "keyDifference": "Reduce the second syllable to /kənd/ rather than 'cond' with a full o."
         },
-        "usageNotes": "海报标音 ['sskend] 首音节元音缺失，本卡按美式重标 ˈsɛkənd。second 作形容词是『第二』，作名词是『秒』，读音相同靠语境分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "second",
+              "explanation": "Plural 'seconds'. Patterns: 'for a second', 'in a second' (very soon), 'thirty seconds', 'a second later'. Abbreviated 'sec' in speech and 's' or 'sec' in writing. The same spelling is also the ordinal number and the verb 'second' (support a motion)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a sprinter bursting across a finish line as a coach in the foreground clicks a stopwatch, the runner's body blurred with motion; medium shot, bright midday sunlight on a track. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛkən(d)/"
       }
     },
     {
       "id": "04",
       "word": "minute",
       "chinese": "分钟",
-      "ipa": "ˈmɪnɪt",
+      "ipa": "/ˈmɪnɪt/",
       "image": "vocab/time-expressions/04.webp",
       "analysis": {
-        "sense": "A minute: sixty seconds, one sixtieth of an hour.",
-        "definition": "A noun for sixty seconds; in speech it also means a short while, as in give me a minute.",
-        "examples": [
-          "The bus comes every ten minutes.",
-          "Give me a minute to finish this email."
-        ],
-        "forms": [
-          "minutes"
-        ],
-        "wordFamily": [
-          {
-            "word": "minute",
-            "pos": "adjective",
-            "chinese": "微小的（读 maɪˈnut）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "minute 源自拉丁语 minūtus（变小的）：把小时切小得到的第一份就是 minute（分），和 minus（减）同源。",
-        "mnemonic": "minute 是『切小的一份』：小时切小，就是分钟。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'minute' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "报时和口语『等一会儿』都高频；in a minute 是『马上』。"
-        },
+        "translation": "分钟；一会儿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 a minute 常泛指一小会儿，不精确计时。",
+          "explanation": "Yes — 'minute' is the standard word for sixty seconds, and Americans use it loosely for a short while, as in 'Give me a minute' or 'I'll be there in a minute'.",
           "evidence": [
-            "美国人常说 In a minute 表示马上就来",
-            "per minute 表示每分钟"
+            "'Last-minute' is common in American travel and shopping ('last-minute deals').",
+            "'Got a minute?' is a standard American way to ask for a quick talk.",
+            "Do not confuse it with the adjective 'minute' (tiny), spelled the same but pronounced my-NOOT."
           ]
         },
+        "terms": [
+          {
+            "term": "minute",
+            "chinese": "分钟；一会儿",
+            "ipa": "/ˈmɪnɪt/",
+            "originalMeaning": "A unit of time equal to sixty seconds or one sixtieth of an hour; in speech, also a short time.",
+            "synonyms": [
+              "moment",
+              "sec",
+              "little while"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bus comes every ten minutes during rush hour.",
+              "Give me a minute to finish this email and I'll be right with you."
+            ],
+            "historicalEvolution": "From Medieval Latin 'pars minuta prima', the 'first small part' of an hour, via Old French. It entered English in the late 1300s; the tiny-sized adjective comes from the same Latin 'minutus'."
+          },
+          {
+            "term": "last-minute",
+            "chinese": "最后一刻的；临时的",
+            "ipa": "/ˌlæstˈmɪnɪt/",
+            "originalMeaning": "Done or happening at the latest possible time, just before a deadline or event; without the hyphen, 'at the last minute'.",
+            "synonyms": [
+              "eleventh-hour",
+              "last-ditch",
+              "late"
+            ],
+            "antonyms": [
+              "advance",
+              "planned ahead"
+            ],
+            "examples": [
+              "We found a last-minute flight to Denver for half the price.",
+              "He always finishes his papers at the last minute."
+            ],
+            "historicalEvolution": "'At the last minute' is recorded from the 1800s; the hyphenated adjective became common in the 20th century, especially in travel advertising."
+          },
+          {
+            "term": "in a minute",
+            "chinese": "马上；一会儿就",
+            "ipa": "/ɪn ə ˈmɪnɪt/",
+            "originalMeaning": "Very soon, in a short time; not literally sixty seconds. Often a parent's or partner's vague promise.",
+            "synonyms": [
+              "in a sec",
+              "shortly",
+              "right away"
+            ],
+            "antonyms": [
+              "later",
+              "eventually"
+            ],
+            "examples": [
+              "I'll be down in a minute; I'm just getting dressed.",
+              "Dinner will be ready in a minute, so wash your hands."
+            ],
+            "historicalEvolution": "A natural extension of 'minute' as a short time, recorded from the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɪ nɪt",
-          "fastIpa": "ˈmɪnɪt",
-          "notes": "两音节，重音在第一音节，两个元音都是短 /ɪ/；别读成『米尼特』。"
+          "slowIpa": "/ˈmɪ.nɪt/",
+          "fastIpa": "/ˈmɪnɪt/",
+          "carefulSpeakerGuide": "Two syllables: MIN-it, stress on the first. Both vowels are short i sounds, and the ending is a t, not 'nute'.",
+          "fastSpeechFeatures": [
+            "The final t is often glottal or unreleased: /ˈmɪnɪʔ/.",
+            "Before a vowel it flaps: 'a minute ago' /ə ˈmɪnɪɾ əˈɡoʊ/."
+          ],
+          "intonationAndChunking": "In 'give me a MINute' the stress falls on MIN-; in 'a last-MINute DEAL' the stress falls on MIN- and DEAL.",
+          "keyDifference": "Say MIN-it with short vowels; 'my-NOOT' is a different word meaning tiny."
         },
-        "usageNotes": "海报标音 ['mınıt] 把元音写成了 ı 的字形，本卡按美式写 ˈmɪnɪt。⚠️ minute 作形容词『微小的』读 maɪˈnut，重音和元音全变，日常谈时间只用 ˈmɪnɪt。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "minute",
+              "explanation": "Plural 'minutes'. Patterns: 'for a minute', 'in a minute', 'ten minutes ago', 'a five-minute walk' (singular inside a hyphenated modifier). The plural 'minutes' also means the written record of a meeting. The adjective 'minute' /maɪˈnut/ means tiny."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a kitchen stove glances at a kitchen timer counting down while pasta boils, steam rising, her phone in her other hand; medium shot, warm evening kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɪnɪt/"
       }
     },
     {
       "id": "05",
       "word": "hour",
       "chinese": "小时",
-      "ipa": "aʊɚ",
+      "ipa": "/aʊɚ/",
       "image": "vocab/time-expressions/05.webp",
       "analysis": {
-        "sense": "An hour: sixty minutes.",
-        "definition": "A noun for sixty minutes; used for durations and for clock times, as in rush hour or opening hours.",
-        "examples": [
-          "The drive takes about two hours.",
-          "The store's hours are nine to five."
-        ],
-        "forms": [
-          "hours"
-        ],
-        "wordFamily": [
-          {
-            "word": "hourly",
-            "pos": "adjective",
-            "chinese": "每小时的"
-          },
-          {
-            "word": "rush hour",
-            "pos": "noun",
-            "chinese": "高峰时段"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "our"
-        ],
-        "history": "hour 经古法语源自拉丁语 hōra（时辰），h 在英语里不发音，所以 an hour 前面用 an。",
-        "mnemonic": "hour 的 h 不发音：an hour，记住用 an 不用 a。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'hour' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "时长和营业时间都用它；opening hours 是『营业时间』的固定说法。"
-        },
+        "translation": "小时；钟点",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国告示里 store hours 表示营业时间。",
+          "explanation": "Yes — 'hour' is the standard word for sixty minutes; Americans also use it in very common compounds like 'rush hour', 'happy hour' and 'business hours'.",
           "evidence": [
-            "美国商店门上常写 Store Hours",
-            "rush hour 表示通勤高峰"
+            "'Happy hour' (discounted drinks after work) is a strongly American institution and phrase.",
+            "'Rush hour' and 'office hours' (a professor's open time) are everyday American uses.",
+            "The h is silent, so Americans and Britons alike say 'an hour'."
           ]
         },
+        "terms": [
+          {
+            "term": "hour",
+            "chinese": "小时；钟点",
+            "ipa": "/ˈaʊɚ/",
+            "originalMeaning": "A period of sixty minutes, one twenty-fourth of a day; also the time when something regularly happens, as in 'opening hours'.",
+            "synonyms": [
+              "sixty minutes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The drive to the airport takes about an hour without traffic.",
+              "She bills her clients by the hour."
+            ],
+            "historicalEvolution": "From Old French 'hore', from Latin 'hora' and Greek 'hōra', a season or time of day. It replaced Old English 'tīd' and 'stund' in the 1200s; the h was never pronounced in English."
+          },
+          {
+            "term": "rush hour",
+            "chinese": "高峰时间；上下班高峰",
+            "ipa": "/ˈrʌʃ ˌaʊɚ/",
+            "originalMeaning": "The time of day, usually morning and late afternoon, when traffic and public transportation are most crowded because people are traveling to and from work.",
+            "synonyms": [
+              "peak hours",
+              "commute time"
+            ],
+            "antonyms": [
+              "off-peak hours"
+            ],
+            "examples": [
+              "Don't take the freeway at rush hour; it's a parking lot.",
+              "The subway runs every three minutes during rush hour."
+            ],
+            "historicalEvolution": "Recorded in the US from the 1890s, when crowds rushed to streetcars and trains at the same times each day."
+          },
+          {
+            "term": "happy hour",
+            "chinese": "（酒吧）优惠时段",
+            "ipa": "/ˈhæpi ˌaʊɚ/",
+            "originalMeaning": "A period, usually late afternoon, when a bar or restaurant sells drinks and snacks at lower prices; also an after-work social gathering.",
+            "synonyms": [
+              "drink specials"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A few of us are going to happy hour after work; want to come?",
+              "Their happy hour has half-price tacos until six."
+            ],
+            "historicalEvolution": "Used in the US Navy in the 1910s for scheduled entertainment periods; it took on the bar-discount meaning in American English by the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "aʊɚ",
-          "fastIpa": "aʊɚ",
-          "notes": "单音节，双元音 /aʊ/ 后带弱读卷舌 /ɚ/；h 完全不发音，和 our 同音。"
+          "slowIpa": "/ˈaʊ.ɚ/",
+          "fastIpa": "/aʊɚ/",
+          "carefulSpeakerGuide": "Sounds like 'our': OW-er, one or two syllables. The h is silent. Glide from 'ow' into an American r-colored vowel.",
+          "fastSpeechFeatures": [
+            "In fast speech it often shrinks to one syllable, /aʊr/ or /ɑr/, the same as 'our'.",
+            "Because it starts with a vowel, 'an hour' links: /ə ˈnaʊɚ/."
+          ],
+          "intonationAndChunking": "In compounds the first word carries the stress: RUSH hour, HAPPY hour, OFFICE hours. In 'about an HOUR' the stress falls on HOUR.",
+          "keyDifference": "Do not pronounce the h; 'hour' sounds exactly like 'our'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 aʊɚ。⚠️ hour 的 h 不发音，前面用 an：an hour，不要说 a hour。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hour",
+              "explanation": "Plural 'hours'. Use 'an', not 'a': 'an hour', 'an hour and a half', 'a two-hour meeting' (singular in the hyphenated modifier). 'Hours' can mean the schedule: 'business hours', 'after hours'. Adjective and adverb: 'hourly'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a freeway at dusk jammed with cars in rush hour traffic, red taillights stretching into the distance under an orange sky; wide shot from an overpass, golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aʊɚ/"
       }
     },
     {
       "id": "06",
       "word": "day",
       "chinese": "天",
-      "ipa": "deɪ",
+      "ipa": "/deɪ/",
       "image": "vocab/time-expressions/06.webp",
       "analysis": {
-        "sense": "A day: twenty-four hours, or the daylight part of it.",
-        "definition": "A noun for a twenty-four-hour period, and also for daytime as opposed to night; the basic unit for dates and daily routines.",
-        "examples": [
-          "We stayed three days in the mountains.",
-          "Have a nice day!"
-        ],
-        "forms": [
-          "days"
-        ],
-        "wordFamily": [
-          {
-            "word": "daily",
-            "pos": "adjective",
-            "chinese": "每日的"
-          },
-          {
-            "word": "daytime",
-            "pos": "noun",
-            "chinese": "白天"
-          },
-          {
-            "word": "today",
-            "pos": "noun",
-            "chinese": "今天"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "night"
-        ],
-        "confusables": [],
-        "history": "day 源自古英语 dæg（白天、一天），和 dawn（黎明）同源，本义就是天亮的那段时间。",
-        "mnemonic": "day 和 dawn 同源：天亮了，就是新的一天。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'day' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的时间单位；Have a nice day 是美国服务业的标志性告别语。"
-        },
+        "translation": "天；日；白天",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人告别常说 Have a great day。",
+          "explanation": "Yes — 'day' is the basic word in all English; Americans use it in many everyday phrases such as 'day off', 'call it a day' and 'these days'.",
           "evidence": [
-            "美国收银员常说 Have a nice day",
-            "every day 表示每天，everyday 是形容词『日常的』"
+            "'Have a nice day' and 'Have a good one' are standard American goodbyes in shops.",
+            "'Call it a day' and 'day off' are everyday workplace phrases.",
+            "Shared with British English; Americans say 'vacation day' where Britons say 'holiday'."
           ]
         },
+        "terms": [
+          {
+            "term": "day",
+            "chinese": "天；日；白天",
+            "ipa": "/deɪ/",
+            "originalMeaning": "A period of twenty-four hours, from midnight to midnight; also the time of daylight between sunrise and sunset, as opposed to night.",
+            "synonyms": [
+              "twenty-four hours",
+              "daytime"
+            ],
+            "antonyms": [
+              "night"
+            ],
+            "examples": [
+              "I've been working on this report for three days.",
+              "It was so hot during the day that we waited until evening to hike."
+            ],
+            "historicalEvolution": "From Old English 'dæg', a Germanic word related to German 'Tag'. It is not related to Latin 'dies' despite the similar meaning."
+          },
+          {
+            "term": "call it a day",
+            "chinese": "收工；今天就到这儿",
+            "ipa": "/ˈkɔl ɪt ə ˈdeɪ/",
+            "originalMeaning": "To stop working on something for now, usually because you have done enough or are tired.",
+            "synonyms": [
+              "wrap it up",
+              "knock off",
+              "call it quits"
+            ],
+            "antonyms": [
+              "keep going",
+              "push on"
+            ],
+            "examples": [
+              "It's almost eight; let's call it a day and finish tomorrow.",
+              "After painting two rooms, we called it a day."
+            ],
+            "historicalEvolution": "Earlier 'call it half a day' (stop at midday) is recorded from the 1830s; the shorter 'call it a day' appears by the early 20th century."
+          },
+          {
+            "term": "day off",
+            "chinese": "休息日；假日",
+            "ipa": "/ˌdeɪ ˈɔf/",
+            "originalMeaning": "A day when you do not have to go to work or school.",
+            "synonyms": [
+              "day of rest",
+              "personal day",
+              "vacation day"
+            ],
+            "antonyms": [
+              "workday"
+            ],
+            "examples": [
+              "I took a day off to move into my new apartment.",
+              "Tuesday is her day off, so she does her grocery shopping then."
+            ],
+            "historicalEvolution": "Formed with 'off' in the sense of free from work, recorded from the 19th century."
+          },
+          {
+            "term": "these days",
+            "chinese": "如今；最近",
+            "ipa": "/ˈðiz ˌdeɪz/",
+            "originalMeaning": "At the present time, as compared with the past; used with the present tense.",
+            "synonyms": [
+              "nowadays",
+              "lately",
+              "currently"
+            ],
+            "antonyms": [
+              "back then",
+              "in the old days"
+            ],
+            "examples": [
+              "Everyone pays with their phone these days.",
+              "What are you up to these days?"
+            ],
+            "historicalEvolution": "A long-standing phrase in English, comparable to 'in these days' recorded from Middle English; the short form is now the common one."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "deɪ",
-          "fastIpa": "deɪ",
-          "notes": "单音节，双元音 /eɪ/，别读成『得』式短音。"
+          "slowIpa": "/ˈdeɪ/",
+          "fastIpa": "/deɪ/",
+          "carefulSpeakerGuide": "One syllable: DAY. Glide from 'eh' to 'ee' so it is not a flat 'deh'.",
+          "fastSpeechFeatures": [
+            "In 'day off' a y-glide links the words: /ˌdeɪ‿jˈɔf/.",
+            "In 'today' and 'Monday' the vowel stays a full diphthong, though in 'Monday' it may weaken toward /di/."
+          ],
+          "intonationAndChunking": "In 'call it a DAY' the main stress falls on DAY; in 'day OFF' the stronger beat is on OFF.",
+          "keyDifference": "Glide the vowel fully into 'ee' (DAY), so it does not sound like 'deh' or 'dee'."
         },
-        "usageNotes": "海报标音 [der] 把双元音写成了 er 的字形，本卡按美式重标 deɪ。⚠️ every day（每天，两词）和 everyday（日常的，一词形容词）别写混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "day",
+              "explanation": "Plural 'days'. Prepositions: 'on Monday', 'on the day of', 'during the day', 'by day', 'in a day'. Without a preposition: 'every day', 'one day', 'the other day'. As a modifier: 'a three-day weekend'. Note 'every day' (adverb) versus 'everyday' (adjective, ordinary)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman closing her laptop at a desk by a window as the late-afternoon sun sets over the city, stretching her arms after a long workday; medium shot, warm golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/deɪ/"
       }
     },
     {
       "id": "07",
       "word": "week",
       "chinese": "周",
-      "ipa": "wik",
+      "ipa": "/wik/",
       "image": "vocab/time-expressions/07.webp",
       "analysis": {
-        "sense": "A week: seven days.",
-        "definition": "A noun for seven days, the standard unit for schedules, pay periods, and routines.",
-        "examples": [
-          "I go to the gym three times a week.",
-          "See you next week."
-        ],
-        "forms": [
-          "weeks"
-        ],
-        "wordFamily": [
-          {
-            "word": "weekly",
-            "pos": "adjective",
-            "chinese": "每周的"
-          },
-          {
-            "word": "weekday",
-            "pos": "noun",
-            "chinese": "工作日"
-          },
-          {
-            "word": "weekend",
-            "pos": "noun",
-            "chinese": "周末"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "weak"
-        ],
-        "history": "week 源自古英语 wice（轮转、顺序），一周就是日子轮转一圈，和拉丁语的『轮换』概念同源。",
-        "mnemonic": "week 是日子轮转一圈：七天一轮，就是一周。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'week' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "排期和习惯频率都用它；a week from today 是『一周后的今天』。"
-        },
+        "translation": "周；星期；礼拜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国工资和课程安排都以 week 为单位。",
+          "explanation": "Yes — 'week' is the standard word everywhere; Americans say 'a week from Friday' where Britons say 'Friday week', and they use 'weeknight' and 'workweek' freely.",
           "evidence": [
-            "美国人常说 twice a week 表示每周两次",
-            "last week / next week 是上周/下周"
+            "American 'a week from today' or 'a week from Monday' versus British 'a week today' or 'Monday week'.",
+            "'Two weeks' is the normal American phrase; 'fortnight' is British and rare in the US.",
+            "'Workweek' and 'weeknight' are common American compounds."
           ]
         },
+        "terms": [
+          {
+            "term": "week",
+            "chinese": "周；星期",
+            "ipa": "/wik/",
+            "originalMeaning": "A period of seven days, usually from Sunday or Monday; also the working days of that period, as in 'during the week'.",
+            "synonyms": [
+              "seven days",
+              "workweek"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I go grocery shopping once a week, usually on Sundays.",
+              "We're flying to Chicago next week for my cousin's wedding."
+            ],
+            "historicalEvolution": "From Old English 'wice', a Germanic word whose original sense was probably 'a turn' or 'succession', related to German 'Woche'."
+          },
+          {
+            "term": "a week from",
+            "chinese": "从…算起一周后",
+            "ipa": "/ə ˈwik frʌm/",
+            "originalMeaning": "Seven days after a named day; American usage, as in 'a week from Friday' or 'a week from today'.",
+            "synonyms": [
+              "in a week",
+              "seven days from"
+            ],
+            "antonyms": [
+              "a week ago"
+            ],
+            "examples": [
+              "The project is due a week from Friday.",
+              "Let's meet again a week from today."
+            ],
+            "historicalEvolution": "An American pattern; British English more often uses 'a week today' or 'Friday week'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "wik",
-          "fastIpa": "wik",
-          "notes": "单音节，ee 读长音 /i/；和 weak（弱的）同音，靠语境区分。"
+          "slowIpa": "/ˈwik/",
+          "fastIpa": "/wik/",
+          "carefulSpeakerGuide": "One syllable: WEEK. Round the lips for w (not v), hold a long ee, and finish with a clear k.",
+          "fastSpeechFeatures": [
+            "The k is often unreleased before a consonant: 'next week' /ˈnɛks ˈwik/ with the t of 'next' dropped.",
+            "In 'a week from' the k runs into f without a vowel."
+          ],
+          "intonationAndChunking": "In 'next WEEK' and 'once a WEEK' the stress falls on WEEK; in 'a week from FRIday' it shifts to FRI-.",
+          "keyDifference": "Start with a rounded w, not v ('veek'), and keep the vowel long so it is not 'wick'."
         },
-        "usageNotes": "海报标音 [wiık] 多了一个 ı 字形，本卡按美式重标 wik。week 和 weak 同音，听力里靠上下文分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "week",
+              "explanation": "Plural 'weeks'. No preposition with 'next', 'last' or 'this': 'next week' (not 'in next week'). Patterns: 'once a week', 'for two weeks', 'a two-week vacation' (singular in hyphenated modifiers). Possessive: 'a week's pay', 'two weeks' notice'. Adjective and adverb: 'weekly'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person's hand writing plans into a paper weekly planner open on a desk beside a coffee mug and a phone, the seven day columns clearly blocked out with colored highlights but no readable writing; overhead close-up, soft morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wik/"
       }
     },
     {
       "id": "08",
       "word": "month",
       "chinese": "月",
-      "ipa": "mʌnθ",
+      "ipa": "/mʌnθ/",
       "image": "vocab/time-expressions/08.webp",
       "analysis": {
-        "sense": "A month: one of the twelve parts of a year, about thirty days.",
-        "definition": "A noun for one of the twelve divisions of the year, roughly thirty days; used for rent, bills, and ages of babies.",
-        "examples": [
-          "Rent is due at the start of the month.",
-          "The baby is six months old."
-        ],
-        "forms": [
-          "months"
-        ],
-        "wordFamily": [
-          {
-            "word": "monthly",
-            "pos": "adjective",
-            "chinese": "每月的"
-          },
-          {
-            "word": "moon",
-            "pos": "noun",
-            "chinese": "月亮"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "moth"
-        ],
-        "history": "month 源自古英语 mōnaþ，和 moon（月亮）同源——一个月就是月亮圆缺一轮的时间。",
-        "mnemonic": "month 里藏着 moon：月亮圆缺一轮，就是一个月。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'month' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "账单、房租、宝宝月龄都用它；once a month 是『每月一次』。"
-        },
+        "translation": "月；月份",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国房租和订阅都按 month 计费。",
+          "explanation": "Yes — 'month' is the standard word everywhere; Americans also use 'month-to-month' for rentals and phone plans with no long-term contract.",
           "evidence": [
-            "美国人常说 per month 表示每月",
-            "last month / next month 是上个月/下个月"
+            "US leases and phone plans are described as 'month-to-month'.",
+            "Americans give babies' ages in months ('She's eighteen months') well past the first year.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "month",
+            "chinese": "月；月份",
+            "ipa": "/mʌnθ/",
+            "originalMeaning": "One of the twelve named periods of the year, each about thirty days long; also any period of about four weeks.",
+            "synonyms": [
+              "four weeks",
+              "thirty days"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Rent is due on the first of the month.",
+              "It took me three months to find a new job."
+            ],
+            "historicalEvolution": "From Old English 'mōnath', closely related to 'mōna', moon, because months were originally measured by the moon's cycle."
+          },
+          {
+            "term": "month-to-month",
+            "chinese": "按月的；逐月续约的",
+            "ipa": "/ˌmʌnθ tə ˈmʌnθ/",
+            "originalMeaning": "Of a lease, plan or arrangement: renewed one month at a time with no long-term contract, so it can end with short notice.",
+            "synonyms": [
+              "monthly",
+              "no-contract"
+            ],
+            "antonyms": [
+              "long-term",
+              "annual",
+              "fixed-term"
+            ],
+            "examples": [
+              "After the first year, our lease went month-to-month.",
+              "I pay a bit more for a month-to-month gym membership so I can cancel any time."
+            ],
+            "historicalEvolution": "A legal and business phrase in American English, used in rental law from the 19th century and common in consumer contracts today."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mʌnθ",
-          "fastIpa": "mʌnθ",
-          "notes": "单音节，词尾是 /nθ/ 连读，舌尖要伸到齿间发 θ，别读成『芒斯』。"
+          "slowIpa": "/ˈmʌnθ/",
+          "fastIpa": "/mʌnθ/",
+          "carefulSpeakerGuide": "One syllable: MUNTH. The vowel is the short 'uh' of 'sun', then n, then a voiceless th with the tongue between the teeth.",
+          "fastSpeechFeatures": [
+            "The plural 'months' /mʌnθs/ is hard; many native speakers simplify it to /mʌns/ or /mʌnts/.",
+            "In 'month-to-month' the 'to' reduces to /tə/."
+          ],
+          "intonationAndChunking": "In 'next MONTH' the stress falls on MONTH; in 'month-to-MONTH' the final word carries the strongest beat.",
+          "keyDifference": "End with a real th (tongue between the teeth), not s or f: MUNTH, not 'muns' or 'munf'."
         },
-        "usageNotes": "海报标音 [mʌnθ] 方向对，本卡按美式写 mʌnθ。month 和 moth（飞蛾）只差一个 n，词尾 θ 要发清。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "month",
+              "explanation": "Plural 'months'. No preposition with 'next', 'last' or 'this': 'next month'. Use 'in' with named months ('in May') and 'on' with dates ('on May 5'). Patterns: 'once a month', 'a six-month contract' (singular in hyphenated modifiers), 'a month's rent'. Adjective and adverb: 'monthly'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young couple sitting on the floor of an empty new apartment surrounded by moving boxes, one holding a set of keys, a wall calendar visible but unreadable behind them; medium shot, bright natural daylight from large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mʌnθ/"
       }
     },
     {
       "id": "09",
       "word": "year",
       "chinese": "年",
-      "ipa": "jɪr",
+      "ipa": "/jɪr/",
       "image": "vocab/time-expressions/09.webp",
       "analysis": {
-        "sense": "A year: twelve months, the time Earth takes to go around the sun.",
-        "definition": "A noun for twelve months; used for ages, school grades, and long-term plans.",
-        "examples": [
-          "She is ten years old.",
-          "We moved here last year."
-        ],
-        "forms": [
-          "years"
-        ],
-        "wordFamily": [
-          {
-            "word": "yearly",
-            "pos": "adjective",
-            "chinese": "每年的"
-          },
-          {
-            "word": "yearbook",
-            "pos": "noun",
-            "chinese": "年鉴；毕业纪念册"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "ear"
-        ],
-        "history": "year 源自古英语 gēar（年、季节），和德语 Jahr 同源，本义和季节轮转有关。",
-        "mnemonic": "year 是季节轮转一圈：春夏秋冬走完，就是一年。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'year' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "年龄和年份都用它；years old 说年龄，New Year 是新年。"
-        },
+        "translation": "年；岁",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国学校按 school year 划分学年。",
+          "explanation": "Yes — 'year' is the standard word everywhere; Americans say 'school year' and refer to grades or class years ('a junior') rather than British 'Year 9'.",
           "evidence": [
-            "美国人常说 ten years old 表示十岁",
-            "Happy New Year 是新年祝福"
+            "Americans say 'the school year' and 'freshman, sophomore, junior, senior year', while British schools number years ('Year 10').",
+            "'Year-round' (all year) is common in American travel and business.",
+            "Ages use 'years old': 'She's six years old' or simply 'She's six'."
           ]
         },
+        "terms": [
+          {
+            "term": "year",
+            "chinese": "年；岁",
+            "ipa": "/jɪr/",
+            "originalMeaning": "A period of twelve months, the time Earth takes to travel once around the sun; also a twelve-month period used for school, business or age.",
+            "synonyms": [
+              "twelve months",
+              "annum"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We've lived in Seattle for five years.",
+              "My son just turned seven years old."
+            ],
+            "historicalEvolution": "From Old English 'gēar', related to German 'Jahr'. It comes from an old Indo-European root meaning season or year."
+          },
+          {
+            "term": "year-round",
+            "chinese": "全年的；一年到头",
+            "ipa": "/ˌjɪrˈraʊnd/",
+            "originalMeaning": "Happening, open or available through the whole year, not just in one season.",
+            "synonyms": [
+              "all year",
+              "all-season",
+              "year-long"
+            ],
+            "antonyms": [
+              "seasonal"
+            ],
+            "examples": [
+              "San Diego has year-round sunshine.",
+              "The farmers market is open year-round, even in winter."
+            ],
+            "historicalEvolution": "From 'all the year round', recorded from the 1600s; the shortened 'year-round' is especially common in 20th-century American English."
+          },
+          {
+            "term": "school year",
+            "chinese": "学年",
+            "ipa": "/ˈskul ˌjɪr/",
+            "originalMeaning": "The months of the year when schools are in session, in the US usually from late August or September to May or June.",
+            "synonyms": [
+              "academic year"
+            ],
+            "antonyms": [
+              "summer vacation",
+              "summer break"
+            ],
+            "examples": [
+              "The school year starts the week after Labor Day in our district.",
+              "She's studying in Spain for the whole school year."
+            ],
+            "historicalEvolution": "Recorded from the 19th century as public schooling standardized its calendar; American English uses it more than British, which prefers 'academic year' at universities."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jɪr",
-          "fastIpa": "jɪr",
-          "notes": "单音节，y 读 /j/ 后接 /ɪr/，别读成『耶尔』两音节。"
+          "slowIpa": "/ˈjɪr/",
+          "fastIpa": "/jɪr/",
+          "carefulSpeakerGuide": "One syllable: YEER. Start with a clear y glide, then a short i plus the American r. Without the y, it becomes 'ear'.",
+          "fastSpeechFeatures": [
+            "In 'this year' the s and y blend into a 'sh' sound: /ðɪˈʃɪr/.",
+            "In 'last year' the t often merges into the y, giving 'las-cher': /læsˈtʃɪr/."
+          ],
+          "intonationAndChunking": "In 'next YEAR' and 'five YEARS' the stress falls on YEAR; in 'SCHOOL year' the first word carries it.",
+          "keyDifference": "Make the y glide clearly at the start so 'year' does not sound like 'ear'."
         },
-        "usageNotes": "海报标音 [jıer] 多标了元音，本卡按美式重标 jɪr。year 和 ear（耳朵）只差词首的 y，听力里注意区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "year",
+              "explanation": "Plural 'years'. No preposition with 'next', 'last' or 'this': 'next year'. Use 'in' with numbered years ('in 2019'). For age: 'ten years old', 'a ten-year-old' (singular in the hyphenated form). Possessive: 'a year's salary'. Adjective and adverb: 'yearly', 'annual'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family at a backyard birthday party as a young child blows out seven candles on a cake while relatives clap; medium shot, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɪr/"
       }
     },
     {
       "id": "10",
       "word": "today",
       "chinese": "今天",
-      "ipa": "təˈdeɪ",
+      "ipa": "/təˈdeɪ/",
       "image": "vocab/time-expressions/10.webp",
       "analysis": {
-        "sense": "Today: this present day.",
-        "definition": "A noun and adverb for the current day; used for schedules, news, and anything happening now.",
-        "examples": [
-          "Today is my day off.",
-          "The package arrives today."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "day",
-            "pos": "noun",
-            "chinese": "天"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "today 由 to + day 拼成，古英语 tōdæg 字面是『到这一天』，后来固定指今天。",
-        "mnemonic": "to + day：就是『这一天』，今天。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'today' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日期词；today's news、today's special 都是日常搭配。"
-        },
+        "translation": "今天；当今",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐厅菜单上 today's special 是今日特餐。",
+          "explanation": "Yes — 'today' is the standard word everywhere for this day, and also for the present era, as in 'teenagers today'.",
           "evidence": [
-            "美国菜单常写 Today's Special",
-            "as of today 表示截至今天"
+            "Americans use 'today' both for this day and for the modern age ('the world today').",
+            "Formal 'as of today' is common in American business announcements.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "today",
+            "chinese": "今天；当今",
+            "ipa": "/təˈdeɪ/",
+            "originalMeaning": "On or during this present day; also, in the present period of history, as opposed to the past.",
+            "synonyms": [
+              "this day",
+              "nowadays",
+              "these days"
+            ],
+            "antonyms": [
+              "yesterday",
+              "tomorrow"
+            ],
+            "examples": [
+              "I can't come to the gym today because I have a dentist appointment.",
+              "Kids today grow up with smartphones in their hands."
+            ],
+            "historicalEvolution": "From Old English 'tō dæg', literally 'on (this) day'. It was often written 'to-day' with a hyphen until the early 20th century."
+          },
+          {
+            "term": "as of today",
+            "chinese": "从今天起；截至今天",
+            "ipa": "/ˌæz əv təˈdeɪ/",
+            "originalMeaning": "Starting from today, or measured up to today; common in announcements and business writing.",
+            "synonyms": [
+              "starting today",
+              "effective today",
+              "from today"
+            ],
+            "antonyms": [
+              "as of yesterday"
+            ],
+            "examples": [
+              "As of today, the office will close at five on Fridays.",
+              "As of today, we've raised about half of our goal."
+            ],
+            "historicalEvolution": "'As of' with a date is an American business usage from the early 20th century, now widely used."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tə ˈdeɪ",
-          "fastIpa": "təˈdeɪ",
-          "notes": "两音节，重音在第二音节；词首弱读 /tə/，别读成『图得』式重读首音节。"
+          "slowIpa": "/tə.ˈdeɪ/",
+          "fastIpa": "/təˈdeɪ/",
+          "carefulSpeakerGuide": "Two syllables: tuh-DAY, stress on the second. The first vowel is a weak schwa, not 'too'.",
+          "fastSpeechFeatures": [
+            "The first syllable is very short, almost /tə/ or /tɪ/.",
+            "The t is never flapped here, because the syllable after it is stressed; it stays a clear t before the schwa."
+          ],
+          "intonationAndChunking": "Alone: to-DAY↘. At the end of a sentence it often takes the main stress: 'I can't come toDAY.'",
+          "keyDifference": "Reduce the first syllable to tuh and stress DAY; do not say 'TOO-day'."
         },
-        "usageNotes": "海报标音 [te'deı] 把弱读元音写成了 e、词尾写成了 eı 的字形，本卡按美式重标 təˈdeɪ。today 既可作名词也可作副词，位置灵活。"
+        "grammar": {
+          "structure": "Adverb and noun",
+          "points": [
+            {
+              "label": "Adverb",
+              "excerpt": "today",
+              "explanation": "Usually an adverb with no preposition: 'I'm busy today' (not 'in today'). As a noun: 'Today is my birthday', 'today's news'. Also means 'nowadays': 'Music today is very different.' Written as one word; the old hyphenated 'to-day' is obsolete."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in pajamas opening bedroom curtains to bright morning sunlight, stretching with a smile as she starts her day; medium shot, warm early-morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/təˈdeɪ/"
       }
     },
     {
       "id": "11",
       "word": "tomorrow",
       "chinese": "明天",
-      "ipa": "təˈmɑroʊ",
+      "ipa": "/təˈmɑroʊ/",
       "image": "vocab/time-expressions/11.webp",
       "analysis": {
-        "sense": "Tomorrow: the day after today.",
-        "definition": "A noun and adverb for the day after today; used for plans, deadlines, and promises.",
-        "examples": [
-          "See you tomorrow morning.",
-          "The report is due tomorrow."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "morrow",
-            "pos": "noun",
-            "chinese": "次日（古语）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "tomorrow 由 to + morrow（次日清晨）拼成，morrow 源自古英语 morgen（早晨），字面是『到明早』。",
-        "mnemonic": "to + morrow（明早）：到明早，就是明天。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'tomorrow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "约时间和定截止日都高频；tomorrow morning/afternoon/evening 细分时段。"
-        },
+        "translation": "明天；未来",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人约见面常说 See you tomorrow。",
+          "explanation": "Yes — 'tomorrow' is the standard word everywhere for the day after today, and in writing it can also mean the future, as in 'the cars of tomorrow'.",
           "evidence": [
-            "美国人常说 See you tomorrow",
-            "due tomorrow 表示明天截止"
+            "Everyday American phrases include 'See you tomorrow', 'first thing tomorrow' and 'the day after tomorrow'.",
+            "The figurative 'of tomorrow' (the future) appears in ads and headlines.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "tomorrow",
+            "chinese": "明天",
+            "ipa": "/təˈmɑroʊ/",
+            "originalMeaning": "On or during the day after today; figuratively, the near future.",
+            "synonyms": [
+              "the next day",
+              "the following day"
+            ],
+            "antonyms": [
+              "yesterday"
+            ],
+            "examples": [
+              "I have a job interview tomorrow at ten.",
+              "Tomorrow is supposed to be rainy, so let's go to the beach today."
+            ],
+            "historicalEvolution": "From Middle English 'to morwen', literally 'on (the) morning', from Old English 'morgen'. Because 'morrow' meant the next morning and then the next day, the phrase came to mean the following day."
+          },
+          {
+            "term": "the day after tomorrow",
+            "chinese": "后天",
+            "ipa": "/ðə ˈdeɪ ˌæftɚ təˈmɑroʊ/",
+            "originalMeaning": "Two days from today. English has no single everyday word for this.",
+            "synonyms": [
+              "in two days",
+              "two days from now"
+            ],
+            "antonyms": [
+              "the day before yesterday"
+            ],
+            "examples": [
+              "My parents are flying in the day after tomorrow.",
+              "The package should arrive the day after tomorrow at the latest."
+            ],
+            "historicalEvolution": "A descriptive phrase used for centuries; English lost the old word 'overmorrow' that once filled this gap."
+          },
+          {
+            "term": "first thing tomorrow",
+            "chinese": "明天一早",
+            "ipa": "/ˌfɝst ˌθɪŋ təˈmɑroʊ/",
+            "originalMeaning": "As the very first task tomorrow morning; often a promise to deal with something early.",
+            "synonyms": [
+              "first thing in the morning",
+              "bright and early"
+            ],
+            "antonyms": [
+              "at the end of the day"
+            ],
+            "examples": [
+              "I'll send you the contract first thing tomorrow.",
+              "Call the landlord first thing tomorrow about the leak."
+            ],
+            "historicalEvolution": "Built from the idiom 'first thing', meaning before anything else, recorded from the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tə ˈmɑ roʊ",
-          "fastIpa": "təˈmɑroʊ",
-          "notes": "三音节，重音在第二音节；词尾 ow 读 /oʊ/，别读成『特摩若』式逐音节重读。"
+          "slowIpa": "/tə.ˈmɑ.roʊ/",
+          "fastIpa": "/təˈmɑroʊ/",
+          "carefulSpeakerGuide": "Three syllables: tuh-MAH-roh, stress on the middle. Weak schwa first, an open 'ah' in the stressed syllable, and a rounded 'oh' at the end.",
+          "fastSpeechFeatures": [
+            "The first syllable is very short: /tə/ or /tɚ/ in fast speech.",
+            "In 'see you tomorrow', 'you' reduces to /jə/: /ˈsi jə təˈmɑroʊ/."
+          ],
+          "intonationAndChunking": "Alone: to-MOR↘-row. In 'see you toMORrow' the main stress falls on MOR-.",
+          "keyDifference": "Stress the middle syllable and use the American 'ah' vowel: tuh-MAH-roh, not 'TOO-mor-row'."
         },
-        "usageNotes": "海报标音 [te'mɔroo] 把弱读元音和词尾双元音都写失真了，本卡按美式重标 təˈmɑroʊ。拼写注意只有一个 m 开头段：to-mor-row。"
+        "grammar": {
+          "structure": "Adverb and noun",
+          "points": [
+            {
+              "label": "Adverb",
+              "excerpt": "tomorrow",
+              "explanation": "Usually an adverb with no preposition: 'I'll call you tomorrow' (not 'in tomorrow'). Combines with parts of the day: 'tomorrow morning', 'tomorrow night'. As a noun: 'Tomorrow is Friday', 'tomorrow's meeting'. Used with future forms or present for schedules: 'The store opens tomorrow at nine.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman laying out work clothes and packing a bag on her bed at night, an alarm clock on the nightstand beside her as she prepares for the next morning; medium shot, warm lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/təˈmɑroʊ/"
       }
     },
     {
       "id": "12",
       "word": "yesterday",
       "chinese": "昨天",
-      "ipa": "ˈjɛstɚˌdeɪ",
+      "ipa": "/ˈjɛstɚdi/",
       "image": "vocab/time-expressions/12.webp",
       "analysis": {
-        "sense": "Yesterday: the day before today.",
-        "definition": "A noun and adverb for the day before today; used with past-tense verbs to talk about what already happened.",
-        "examples": [
-          "We arrived yesterday evening.",
-          "Yesterday was a long day."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "day",
-            "pos": "noun",
-            "chinese": "天"
-          },
-          {
-            "word": "yesteryear",
-            "pos": "noun",
-            "chinese": "往昔岁月"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "yesterday 由 yester-（昨日的）+ day 拼成，yester- 源自古英语 giestra（昨天），和德语 gestern 同源。",
-        "mnemonic": "yester + day：昨天的那一天，就是昨天。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'yesterday' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "讲过去的事必用；和过去时动词搭配，不能和现在完成时连用。"
-        },
+        "translation": "昨天",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人复述日程常以 Yesterday 开头。",
+          "explanation": "Yes — 'yesterday' is the standard word everywhere for the day before today; Americans also use the idiom 'I wasn't born yesterday' to say they are not naive.",
           "evidence": [
-            "美国人常说 Yesterday I went…",
-            "yesterday morning 是昨天上午"
+            "It is used with past-tense verbs: 'I saw her yesterday.'",
+            "'Yesterday's news' means something no longer interesting.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "yesterday",
+            "chinese": "昨天",
+            "ipa": "/ˈjɛstɚˌdeɪ/",
+            "originalMeaning": "On or during the day before today; figuratively, the recent past.",
+            "synonyms": [
+              "the day before",
+              "the previous day"
+            ],
+            "antonyms": [
+              "tomorrow"
+            ],
+            "examples": [
+              "I ran into my old roommate at the grocery store yesterday.",
+              "Yesterday was so hot that we stayed inside all afternoon."
+            ],
+            "historicalEvolution": "From Old English 'geostran dæg', from 'geostra', the day before, related to German 'gestern' and Latin 'hesternus'."
+          },
+          {
+            "term": "the day before yesterday",
+            "chinese": "前天",
+            "ipa": "/ðə ˈdeɪ bɪˌfɔr ˈjɛstɚˌdeɪ/",
+            "originalMeaning": "Two days ago. English has no single everyday word for this.",
+            "synonyms": [
+              "two days ago"
+            ],
+            "antonyms": [
+              "the day after tomorrow"
+            ],
+            "examples": [
+              "I mailed the check the day before yesterday.",
+              "She got back from Japan the day before yesterday and she's still jet-lagged."
+            ],
+            "historicalEvolution": "A descriptive phrase long used in English; the rare older word 'ereyesterday' has disappeared."
+          },
+          {
+            "term": "I wasn't born yesterday",
+            "chinese": "我可不是三岁小孩；别想骗我",
+            "ipa": "/aɪ ˈwʌzənt ˌbɔrn ˈjɛstɚˌdeɪ/",
+            "originalMeaning": "I am not naive or easily fooled; said when someone tries to trick you.",
+            "synonyms": [
+              "I know better",
+              "I'm not that gullible"
+            ],
+            "antonyms": [
+              "I'm easily fooled"
+            ],
+            "examples": [
+              "A free cruise just for answering a survey? I wasn't born yesterday.",
+              "Don't tell me the dog ate your homework; I wasn't born yesterday."
+            ],
+            "historicalEvolution": "Recorded from the 1700s; it plays on the idea that a newborn knows nothing about the world."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈjɛs tɚ ˌdeɪ",
-          "fastIpa": "ˈjɛstɚˌdeɪ",
-          "notes": "三音节，主重音在第一音节，次重音在第三音节；中间弱读 /tɚ/ 带卷舌。"
+          "slowIpa": "/ˈjɛs.tɚ.ˌdeɪ/",
+          "fastIpa": "/ˈjɛstɚdi/",
+          "carefulSpeakerGuide": "Three syllables: YES-ter-day, main stress on the first. Start with a clear y glide (not 'es'), a weak r-colored middle syllable, and a lighter 'day'.",
+          "fastSpeechFeatures": [
+            "Many Americans weaken the last syllable toward 'dee': /ˈjɛstɚdi/.",
+            "The middle syllable is a quick /tɚ/, not 'tur' with a full vowel."
+          ],
+          "intonationAndChunking": "Alone: YES↘-ter-day. In 'I SAW her YESterday' the stress falls on SAW and YES-.",
+          "keyDifference": "Begin with a clear y glide and stress the first syllable: YES-ter-day, not 'es-TER-day'."
         },
-        "usageNotes": "海报标音 ['jesterdeı] 把词尾写成了 eı 的字形，本卡按美式重标 ˈjɛstɚˌdeɪ。⚠️ yesterday 要配过去时：I saw him yesterday，不能说 I have seen him yesterday。"
+        "grammar": {
+          "structure": "Adverb and noun",
+          "points": [
+            {
+              "label": "Adverb",
+              "excerpt": "yesterday",
+              "explanation": "Usually an adverb with no preposition and with the simple past: 'I called yesterday' (not 'have called yesterday'). Combines with parts of the day: 'yesterday morning', but 'last night', not 'yesterday night'. As a noun: 'yesterday's paper'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends at a café table laughing as one shows the other photos on her phone from the previous day's outing, coffee cups between them; medium shot, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛstɚdi/"
       }
     },
     {
       "id": "13",
       "word": "now",
       "chinese": "现在",
-      "ipa": "naʊ",
+      "ipa": "/naʊ/",
       "image": "vocab/time-expressions/13.webp",
       "analysis": {
-        "sense": "Now: at the present moment.",
-        "definition": "An adverb for the present moment; also used to get attention or start a new point in speech, as in now, listen.",
-        "examples": [
-          "I need to leave now.",
-          "Right now, the store is closed."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "nowadays",
-            "pos": "adverb",
-            "chinese": "如今"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "then"
-        ],
-        "confusables": [
-          "know"
-        ],
-        "history": "now 源自古英语 nū（现在），和拉丁语 nunc、希腊语 nyn 同源，是印欧语里最古老的时间词之一。",
-        "mnemonic": "now 就是此刻：right now 是『就在现在』，加强版。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'now' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的『现在』；right now 强调立刻，from now on 是『从今往后』。"
-        },
+        "translation": "现在；此刻",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 right now 出现频率极高。",
+          "explanation": "Yes — 'now' is the basic word everywhere; Americans use 'right now' very heavily, both for 'at this moment' and 'immediately'.",
           "evidence": [
-            "美国人常说 right now 表示就在现在",
-            "from now on 表示从今往后"
+            "'Right now' is extremely common in American speech; British speakers may use 'right now' or 'at the moment'.",
+            "'For now' (temporarily) and 'every now and then' (sometimes) are everyday phrases.",
+            "As a discourse marker, 'Now, ...' introduces a new point in speeches and explanations."
           ]
         },
+        "terms": [
+          {
+            "term": "now",
+            "chinese": "现在；此刻",
+            "ipa": "/naʊ/",
+            "originalMeaning": "At the present time or moment; also immediately, or used at the start of a sentence to introduce a new point.",
+            "synonyms": [
+              "at present",
+              "currently",
+              "at the moment"
+            ],
+            "antonyms": [
+              "then",
+              "later"
+            ],
+            "examples": [
+              "My sister lives in Austin now.",
+              "We need to leave now or we'll miss the train."
+            ],
+            "historicalEvolution": "From Old English 'nū', an ancient word shared with German 'nun' and Latin 'nunc'."
+          },
+          {
+            "term": "right now",
+            "chinese": "现在；马上",
+            "ipa": "/ˌraɪt ˈnaʊ/",
+            "originalMeaning": "At this exact moment, or immediately; very common in American speech.",
+            "synonyms": [
+              "at the moment",
+              "immediately",
+              "this minute"
+            ],
+            "antonyms": [
+              "later",
+              "some other time"
+            ],
+            "examples": [
+              "I can't talk right now; I'm driving.",
+              "Clean your room right now, please."
+            ],
+            "historicalEvolution": "'Right' as an intensifier meaning 'exactly' is old in English; 'right now' is a long-standing American colloquialism, now common internationally."
+          },
+          {
+            "term": "for now",
+            "chinese": "暂时；目前",
+            "ipa": "/fɚ ˈnaʊ/",
+            "originalMeaning": "For the present time, but probably not permanently.",
+            "synonyms": [
+              "for the time being",
+              "temporarily",
+              "for the moment"
+            ],
+            "antonyms": [
+              "for good",
+              "permanently"
+            ],
+            "examples": [
+              "Let's just use the old laptop for now.",
+              "That's all for now; I'll update you next week."
+            ],
+            "historicalEvolution": "A long-standing English phrase; 'bye for now' became a common sign-off in the 20th century."
+          },
+          {
+            "term": "every now and then",
+            "chinese": "时不时；偶尔",
+            "ipa": "/ˈɛvri ˌnaʊ ən ˈðɛn/",
+            "originalMeaning": "Sometimes, but not regularly or often.",
+            "synonyms": [
+              "occasionally",
+              "from time to time",
+              "once in a while"
+            ],
+            "antonyms": [
+              "constantly",
+              "all the time"
+            ],
+            "examples": [
+              "Every now and then I treat myself to a nice dinner out.",
+              "The dog barks every now and then, but mostly he's quiet."
+            ],
+            "historicalEvolution": "'Now and then' is recorded from the 1500s; adding 'every' for emphasis is common in modern English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "naʊ",
-          "fastIpa": "naʊ",
-          "notes": "单音节，双元音 /aʊ/；注意和 know /noʊ/ 元音不同：now 是 /aʊ/（像 how），know 是 /oʊ/（像 no），别读混。"
+          "slowIpa": "/ˈnaʊ/",
+          "fastIpa": "/naʊ/",
+          "carefulSpeakerGuide": "One syllable: NOW, rhymes with 'how'. Glide from an open 'ah' to a rounded 'oo'.",
+          "fastSpeechFeatures": [
+            "In 'right now' the t is unreleased or glottal before n: /ˌraɪʔ ˈnaʊ/.",
+            "In 'every now and then', 'and' reduces to /ən/ or /n/."
+          ],
+          "intonationAndChunking": "In 'right NOW' and 'for NOW' the main stress falls on NOW; in 'NOW, let's MOVE on' it is a separate chunk with a slight fall.",
+          "keyDifference": "Make the full 'ow' glide so it does not sound like 'no' or 'nah'."
         },
-        "usageNotes": "海报标音 [naσ] 字形失真，本卡按美式重标 naʊ。now 还可作话语标记（Now, let's begin 好，我们开始），不译成『现在』。"
+        "grammar": {
+          "structure": "Adverb (also conjunction and noun)",
+          "points": [
+            {
+              "label": "Adverb",
+              "excerpt": "now",
+              "explanation": "Mostly an adverb of time, at the end or start of a clause: 'I'm busy now.' Also a conjunction in 'now that': 'Now that you're here, we can start.' As a noun after a preposition: 'by now', 'until now', 'from now on'. Often used with the present progressive: 'She's working now.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man at a crosswalk tapping his phone and looking up as the walk signal changes, pedestrians starting to move around him on a busy downtown street; medium shot, bright midday light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/naʊ/"
       }
     },
     {
       "id": "14",
       "word": "past",
       "chinese": "过去",
-      "ipa": "pæst",
+      "ipa": "/pæs(t)/",
       "image": "vocab/time-expressions/14.webp",
       "analysis": {
-        "sense": "The past: the time that has already gone by.",
-        "definition": "A noun for time already gone, and an adjective meaning former or previous; also used in telling time, as in half past six.",
-        "examples": [
-          "In the past, people wrote letters by hand.",
-          "It's half past six."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pass",
-            "pos": "verb",
-            "chinese": "经过；通过"
-          },
-          {
-            "word": "pastime",
-            "pos": "noun",
-            "chinese": "消遣"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "future"
-        ],
-        "confusables": [
-          "passed"
-        ],
-        "history": "past 是 pass（经过）的旧式过去分词，字面是『已经经过的』，后来名词化指过去的时间。",
-        "mnemonic": "past 就是 pass 过了：已经过去的，就是过去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'past' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "in the past 是『过去』的固定说法；报时 half past 是『过半』。"
-        },
+        "translation": "过去；往事",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人报时常用 half past 和 quarter past。",
+          "explanation": "Yes — 'the past' is the standard word everywhere; Americans also use 'past due' for overdue bills and say 'ten after six' more often than 'ten past six' for clock times.",
           "evidence": [
-            "美国人报时说 half past six 表示六点半",
-            "in the past 表示在过去"
+            "US bills say 'past due' for overdue payments.",
+            "For clock times Americans often prefer 'after' ('a quarter after five'), while 'half past' is still common.",
+            "Learners often confuse 'past' with 'passed', the past tense of 'pass'."
           ]
         },
+        "terms": [
+          {
+            "term": "past",
+            "chinese": "过去；以往",
+            "ipa": "/pæst/",
+            "originalMeaning": "The time before the present and the events in it; as an adjective, former or just gone by, as in 'the past week'.",
+            "synonyms": [
+              "history",
+              "bygone days",
+              "yesteryear"
+            ],
+            "antonyms": [
+              "future",
+              "present"
+            ],
+            "examples": [
+              "She doesn't like to talk about her past.",
+              "Gas prices have gone up a lot over the past year."
+            ],
+            "historicalEvolution": "Originally a variant spelling of 'passed', the past participle of 'pass', in Middle English. It became a separate noun, adjective and preposition by the 1500s."
+          },
+          {
+            "term": "in the past",
+            "chinese": "过去；以前",
+            "ipa": "/ɪn ðə ˈpæst/",
+            "originalMeaning": "At an earlier time, before now; often contrasted with how things are today.",
+            "synonyms": [
+              "previously",
+              "formerly",
+              "back then"
+            ],
+            "antonyms": [
+              "nowadays",
+              "in the future"
+            ],
+            "examples": [
+              "In the past, people had to wait weeks for a letter.",
+              "I've made that mistake in the past, so I double-check now."
+            ],
+            "historicalEvolution": "A standard phrase in modern English, using 'the past' as a noun from the 1500s onward."
+          },
+          {
+            "term": "past due",
+            "chinese": "逾期的；过期未付的",
+            "ipa": "/ˌpæst ˈdu/",
+            "originalMeaning": "Of a bill or payment: not paid by the date it was due; also used jokingly of anything late.",
+            "synonyms": [
+              "overdue",
+              "late",
+              "delinquent"
+            ],
+            "antonyms": [
+              "paid up",
+              "on time"
+            ],
+            "examples": [
+              "The electric company sent a notice that our bill was past due.",
+              "That library book is two weeks past due."
+            ],
+            "historicalEvolution": "A standard American banking and billing term from the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pæst",
-          "fastIpa": "pæst",
-          "notes": "单音节，元音 /æ/；和 passed 同音，拼写靠词性区分。"
+          "slowIpa": "/ˈpæst/",
+          "fastIpa": "/pæs(t)/",
+          "carefulSpeakerGuide": "One syllable: PAST. Use the American open æ vowel as in 'cat', not 'ah', and finish with st.",
+          "fastSpeechFeatures": [
+            "The final t often drops before a consonant: 'past week' /ˈpæs ˈwik/.",
+            "'Past' and 'passed' sound the same: /pæst/."
+          ],
+          "intonationAndChunking": "In 'in the PAST' the stress falls on PAST; in 'the past YEAR' it falls on YEAR; in 'PAST DUE' both words are stressed, with DUE stronger.",
+          "keyDifference": "Use the American æ vowel (PAST as in 'cat'), not the British 'pahst'."
         },
-        "usageNotes": "海报标音 [pæst] 本对，本卡按美式写 pæst。⚠️ past 是名词/形容词/介词，passed 是动词过去式：He passed the test，但 in the past。"
+        "grammar": {
+          "structure": "Noun (also adjective, preposition and adverb)",
+          "points": [
+            {
+              "label": "Noun",
+              "excerpt": "past",
+              "explanation": "As a noun it takes 'the': 'in the past'. As an adjective: 'the past few days', 'past experience'. As a preposition: 'half past six', 'walk past the bank'. Do not confuse it with 'passed', the verb: 'Time passed quickly' versus 'in the past'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elderly woman and her granddaughter sitting on a couch looking through an old photo album with faded black-and-white pictures; close-up over their shoulders, soft warm lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pæs(t)/"
       }
     },
     {
       "id": "15",
       "word": "future",
       "chinese": "未来",
-      "ipa": "ˈfjutʃɚ",
+      "ipa": "/ˈfjutʃɚ/",
       "image": "vocab/time-expressions/15.webp",
       "analysis": {
-        "sense": "The future: the time that is yet to come.",
-        "definition": "A noun for time yet to come, and an adjective meaning upcoming; used for plans, hopes, and predictions.",
-        "examples": [
-          "No one knows what the future holds.",
-          "In the future, I want to travel more."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "futuristic",
-            "pos": "adjective",
-            "chinese": "未来感的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "past"
-        ],
-        "confusables": [
-          "feature"
-        ],
-        "history": "future 源自拉丁语 futūrus（将要存在的），是 esse（存在）的将来分词——将要存在的时间，就是未来。",
-        "mnemonic": "future 是『将要来的』：in the future 就是『将来』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'future' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "in the future 是『将来』的固定说法；near future 是『不久的将来』。"
-        },
+        "translation": "未来；将来",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人谈计划常说 in the near future。",
+          "status": "american",
+          "explanation": "Yes — 'the future' is the standard word everywhere, and Americans say 'in the future' where British English can also say 'in future' to mean 'from now on'.",
           "evidence": [
-            "美国人常说 in the future 表示将来",
-            "future plans 表示未来计划"
+            "American English uses 'in the future' for both 'at some later time' and 'from now on'; 'in future' without 'the' sounds British.",
+            "'In the near future' and 'for the foreseeable future' are common in American business and news.",
+            "As an adjective: 'future plans', 'my future wife'."
           ]
         },
+        "terms": [
+          {
+            "term": "future",
+            "chinese": "未来；将来",
+            "ipa": "/ˈfjutʃɚ/",
+            "originalMeaning": "The time that has not yet come and what will happen then; as an adjective, coming later.",
+            "synonyms": [
+              "time to come",
+              "tomorrow",
+              "days ahead"
+            ],
+            "antonyms": [
+              "past"
+            ],
+            "examples": [
+              "Nobody knows what the future holds.",
+              "They're saving money for their kids' future."
+            ],
+            "historicalEvolution": "From Latin 'futurus', 'about to be', the future participle of 'esse', to be, through Old French. It entered English in the late 1300s."
+          },
+          {
+            "term": "in the future",
+            "chinese": "将来；今后",
+            "ipa": "/ɪn ðə ˈfjutʃɚ/",
+            "originalMeaning": "At some time after now; in American English also 'from now on', as in a polite correction.",
+            "synonyms": [
+              "down the road",
+              "from now on",
+              "later on"
+            ],
+            "antonyms": [
+              "in the past"
+            ],
+            "examples": [
+              "In the future, please let me know before you borrow my car.",
+              "Self-driving cars may be common in the future."
+            ],
+            "historicalEvolution": "A standard phrase in English; British English also developed 'in future' without the article for 'from now on'."
+          },
+          {
+            "term": "in the near future",
+            "chinese": "在不久的将来",
+            "ipa": "/ɪn ðə ˌnɪr ˈfjutʃɚ/",
+            "originalMeaning": "Soon, at a time not far from now; common in formal and business language.",
+            "synonyms": [
+              "soon",
+              "shortly",
+              "before long"
+            ],
+            "antonyms": [
+              "in the distant future",
+              "far off"
+            ],
+            "examples": [
+              "The company plans to open a store in Denver in the near future.",
+              "I don't see myself moving in the near future."
+            ],
+            "historicalEvolution": "A common collocation from the 19th century, using 'near' in its sense of close in time."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfju tʃɚ",
-          "fastIpa": "ˈfjutʃɚ",
-          "notes": "两音节，重音在第一音节；tu 连读成 /tʃ/，别读成『弗尤特』。"
+          "slowIpa": "/ˈfju.tʃɚ/",
+          "fastIpa": "/ˈfjutʃɚ/",
+          "carefulSpeakerGuide": "Two syllables: FYOO-cher, stress on the first. Include the y glide after f, then a clear ch, and end with an American r-colored vowel.",
+          "fastSpeechFeatures": [
+            "The second syllable is a weak /tʃɚ/, not 'chure' with a full vowel.",
+            "In 'in the future', 'the' reduces to /ðə/ and links: /ɪnðə ˈfjutʃɚ/."
+          ],
+          "intonationAndChunking": "Alone: FU↘-ture. In 'in the NEAR FUture' the main stress usually falls on FU-, with NEAR also stressed.",
+          "keyDifference": "Keep the y glide (FYOO, not 'foo') and end with an r-colored vowel, not 'fu-cha'."
         },
-        "usageNotes": "海报标音 ['fju:tier] 把 /tʃ/ 写成了 ti 类字形，本卡按美式重标 ˈfjutʃɚ。future 和 feature（特点）形近，读音和意思都不同，别混。"
+        "grammar": {
+          "structure": "Noun (also adjective)",
+          "points": [
+            {
+              "label": "Noun",
+              "excerpt": "future",
+              "explanation": "Usually 'the future' as a singular noun: 'plan for the future'. It is countable for a person's prospects: 'a bright future', 'their futures'. As an adjective before a noun: 'future plans', 'a future date'. Plural 'futures' also means a financial contract."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young graduate in a cap and gown stands on a hill looking out over a city skyline at sunrise, holding a rolled diploma; wide shot from behind, warm dawn light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfjutʃɚ/"
       }
     },
     {
       "id": "16",
       "word": "moment",
       "chinese": "瞬间",
-      "ipa": "ˈmoʊmənt",
+      "ipa": "/ˈmoʊmən(t)/",
       "image": "vocab/time-expressions/16.webp",
       "analysis": {
-        "sense": "A moment: a very short period of time.",
-        "definition": "A noun for a very short time, shorter and vaguer than a minute; used in phrases like at the moment and just a moment.",
-        "examples": [
-          "Wait a moment, please.",
-          "At the moment, we are fully booked."
-        ],
-        "forms": [
-          "moments"
-        ],
-        "wordFamily": [
-          {
-            "word": "momentary",
-            "pos": "adjective",
-            "chinese": "瞬间的"
-          },
-          {
-            "word": "momentum",
-            "pos": "noun",
-            "chinese": "势头；动量"
-          }
-        ],
-        "synonyms": [
-          "instant"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "moment 源自拉丁语 mōmentum（运动、推动），本义是天平微微一动的瞬间，后来专指极短的时间。",
-        "mnemonic": "moment 是天平一动的瞬间：短到一闪，就是瞬间。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'moment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "at the moment 是『目前』，just a moment 是『稍等』，都是高频搭配。"
-        },
+        "translation": "片刻；时刻；瞬间",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国客服常说 One moment, please 表示请稍等。",
+          "explanation": "Yes — 'moment' is the standard word everywhere for a very short time or a particular point in time; in speech Americans often use 'second' or 'minute' for the same short wait.",
           "evidence": [
-            "美国客服常说 One moment, please",
-            "at the moment 表示目前"
+            "'Just a moment' and 'One moment, please' are polite American phrases in customer service.",
+            "In casual speech 'Just a sec' or 'Give me a minute' is more common than 'a moment'.",
+            "'At the moment' means 'right now' and is common in both varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "moment",
+            "chinese": "片刻；时刻；瞬间",
+            "ipa": "/ˈmoʊmənt/",
+            "originalMeaning": "A very short period of time; also a particular point in time, especially an important one.",
+            "synonyms": [
+              "instant",
+              "second",
+              "minute"
+            ],
+            "antonyms": [
+              "eternity",
+              "ages"
+            ],
+            "examples": [
+              "He paused for a moment before answering the question.",
+              "Winning the championship was the best moment of her career."
+            ],
+            "historicalEvolution": "From Latin 'momentum', movement or a moment of time, through Old French, recorded in English from the 1300s. The same Latin word gives 'momentum'."
+          },
+          {
+            "term": "at the moment",
+            "chinese": "目前；此刻",
+            "ipa": "/æt ðə ˈmoʊmənt/",
+            "originalMeaning": "Now, at the present time; often used to say something is temporary.",
+            "synonyms": [
+              "right now",
+              "currently",
+              "at present"
+            ],
+            "antonyms": [
+              "in the future",
+              "later"
+            ],
+            "examples": [
+              "I'm between jobs at the moment.",
+              "She's on another call at the moment; can I take a message?"
+            ],
+            "historicalEvolution": "A long-standing phrase in English, found from the 1700s."
+          },
+          {
+            "term": "just a moment",
+            "chinese": "稍等一下",
+            "ipa": "/ˈdʒʌst ə ˈmoʊmənt/",
+            "originalMeaning": "Please wait a short time; a polite request often used in service or on the phone.",
+            "synonyms": [
+              "one moment",
+              "hold on",
+              "just a second"
+            ],
+            "antonyms": [
+              "go ahead"
+            ],
+            "examples": [
+              "Just a moment, I'll check if we have that in your size.",
+              "Just a moment, sir, your table is almost ready."
+            ],
+            "historicalEvolution": "A polite formula from the 19th and 20th centuries; 'one moment, please' became standard in telephone service."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmoʊ mənt",
-          "fastIpa": "ˈmoʊmənt",
-          "notes": "两音节，重音在第一音节；o 读双元音 /oʊ/，词尾弱读 /mənt/。"
+          "slowIpa": "/ˈmoʊ.mənt/",
+          "fastIpa": "/ˈmoʊmən(t)/",
+          "carefulSpeakerGuide": "Two syllables: MOH-ment, stress on the first. The first vowel is the glide 'oh', and the second is a quick schwa.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped or glottal: /ˈmoʊmən/.",
+            "In 'just a moment', the t of 'just' links to 'a': /ˈdʒʌstə ˈmoʊmənt/."
+          ],
+          "intonationAndChunking": "In 'just a MOment' and 'at the MOment' the main stress falls on MO-.",
+          "keyDifference": "Use the glide 'oh' in the first syllable and reduce the second to schwa: MOH-mint, not 'mo-MENT'."
         },
-        "usageNotes": "海报标音 ['mooment] 把双元音写成了 oo，本卡按美式重标 ˈmoʊmənt。moment 比 minute 更虚：a moment 是『一小会儿』，不精确计时。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "moment",
+              "explanation": "Plural 'moments'. Patterns: 'for a moment', 'at the moment', 'at that moment', 'the moment (that)' as a conjunction meaning 'as soon as': 'Call me the moment you land.' Adjectives: 'momentary' (brief) and 'momentous' (very important), which learners often confuse."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a father catching his toddler's first wobbly steps in a sunlit living room, the mother in the background capturing the moment with her phone; medium shot, warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmoʊmən(t)/"
       }
     },
     {
       "id": "17",
       "word": "period",
       "chinese": "时期",
-      "ipa": "ˈpɪriəd",
+      "ipa": "/ˈpɪriəd/",
       "image": "vocab/time-expressions/17.webp",
       "analysis": {
-        "sense": "A period: a length of time, such as a historical era or a class session.",
-        "definition": "A noun for a span of time with a start and an end, from a historical period to a school class period; in American English it also means a full stop in punctuation.",
-        "examples": [
-          "The store was closed for a period of two weeks.",
-          "History is my third period class."
-        ],
-        "forms": [
-          "periods"
-        ],
-        "wordFamily": [
-          {
-            "word": "periodic",
-            "pos": "adjective",
-            "chinese": "周期性的"
-          },
-          {
-            "word": "periodically",
-            "pos": "adverb",
-            "chinese": "定期地"
-          }
-        ],
-        "synonyms": [
-          "span"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "period 源自希腊语 periodos（绕行一周、循环），由 peri-（周围）加 hodos（道路）构成——绕一圈的时间段，就是时期。",
-        "mnemonic": "period 是『绕一圈』：一圈的时间，就是一个时期。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'period' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "a period of time 是正式说法；美国学校里 period 还指一节课的时段。"
-        },
+        "translation": "时期；一段时间；课时",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国学校课表按 period 排课，句号在美国也叫 period。",
+          "status": "american",
+          "explanation": "Yes — 'period' for a span of time is standard everywhere, and American English uses it in two extra ways: a class session in school ('third period') and the punctuation mark Britons call a 'full stop'.",
           "evidence": [
-            "美国学生说 third period 表示第三节课",
-            "句号在美国叫 period，英国叫 full stop"
+            "US high schools divide the day into 'periods': 'I have chemistry fifth period.'",
+            "Americans call the dot at the end of a sentence a 'period'; British English says 'full stop'.",
+            "Emphatic 'Period.' at the end of a statement ('You're not going, period.') is especially American.",
+            "Common in contracts and business: 'trial period', 'grace period'."
           ]
         },
+        "terms": [
+          {
+            "term": "period",
+            "chinese": "时期；一段时间；课时",
+            "ipa": "/ˈpɪriəd/",
+            "originalMeaning": "A length of time with a beginning and an end, such as a stage of history, a part of a school day, or a span set by an agreement.",
+            "synonyms": [
+              "span",
+              "stretch",
+              "era",
+              "phase"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There was a short period last year when I worked from home full-time.",
+              "We have math second period and lunch right after."
+            ],
+            "historicalEvolution": "From Greek 'periodos', a going around or cycle, through Latin and French, recorded in English from the 1400s. The punctuation sense, from the idea of a complete sentence, dates from the 1600s."
+          },
+          {
+            "term": "trial period",
+            "chinese": "试用期",
+            "ipa": "/ˈtraɪəl ˌpɪriəd/",
+            "originalMeaning": "A set time during which someone tests a product, service or new employee before deciding whether to continue.",
+            "synonyms": [
+              "probation",
+              "free trial",
+              "probationary period"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The streaming service has a thirty-day free trial period.",
+              "New hires have a ninety-day trial period before they get full benefits."
+            ],
+            "historicalEvolution": "A combination of 'trial' (a test) and 'period', common in business and employment from the 20th century."
+          },
+          {
+            "term": "grace period",
+            "chinese": "宽限期",
+            "ipa": "/ˈɡreɪs ˌpɪriəd/",
+            "originalMeaning": "Extra time allowed after a deadline, especially for a payment, before a penalty is charged.",
+            "synonyms": [
+              "extension",
+              "leeway",
+              "window"
+            ],
+            "antonyms": [
+              "deadline"
+            ],
+            "examples": [
+              "My credit card has a 25-day grace period before interest kicks in.",
+              "There's a ten-minute grace period for late arrivals at the parking garage."
+            ],
+            "historicalEvolution": "From 'days of grace', a legal and banking term for extra days allowed to pay, recorded from the 1700s; 'grace period' is common in 20th-century American finance."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɪ ri əd",
-          "fastIpa": "ˈpɪriəd",
-          "notes": "三音节，重音在第一音节；中间弱读 /riə/ 连读，别读成『皮尔奥德』。"
+          "slowIpa": "/ˈpɪ.ri.əd/",
+          "fastIpa": "/ˈpɪriəd/",
+          "carefulSpeakerGuide": "Three syllables: PEER-ee-ud, stress on the first. The first syllable has a short i plus American r, then a quick ee and a schwa, ending in d.",
+          "fastSpeechFeatures": [
+            "The last two syllables often merge into /jəd/: /ˈpɪrjəd/.",
+            "In 'grace period' the s runs straight into p: /ˈɡreɪs ˌpɪriəd/."
+          ],
+          "intonationAndChunking": "Alone: PE↘-ri-od. In compounds the first word is stressed: TRIal period, GRACE period; in 'fifth PERiod' the stress falls on PER-.",
+          "keyDifference": "Stress the first syllable and keep the r: PEER-ee-ud, not 'pe-RI-od'."
         },
-        "usageNotes": "海报标音 ['pırıed] 尾音节失真，本卡按美式重标 ˈpɪriəd。同词不同义提醒：《月经》主题里的 period 指经期；本卡的 period 是『时期』，另有『句号、一节课』义，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "period",
+              "explanation": "Plural 'periods'. Patterns: 'for a period of six months', 'over a period of time', 'during this period', 'the Victorian period'. School use: 'first period' with no article. As an adjective: 'period costumes' (from a historical era). Adjective: 'periodic'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: high school students with backpacks streaming out of classrooms into a crowded hallway with lockers between class periods; wide shot, bright fluorescent and window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɪriəd/"
       }
     },
     {
       "id": "18",
       "word": "century",
       "chinese": "世纪",
-      "ipa": "ˈsɛntʃəri",
+      "ipa": "/ˈsɛntʃri/",
       "image": "vocab/time-expressions/18.webp",
       "analysis": {
-        "sense": "A century: one hundred years.",
-        "definition": "A noun for a hundred years; used for history and for numbered eras, as in the twenty-first century.",
-        "examples": [
-          "The building is a century old.",
-          "We live in the twenty-first century."
-        ],
-        "forms": [
-          "centuries"
-        ],
-        "wordFamily": [
-          {
-            "word": "centennial",
-            "pos": "noun",
-            "chinese": "百年纪念"
-          },
-          {
-            "word": "percent",
-            "pos": "noun",
-            "chinese": "百分之…"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "century 源自拉丁语 centuria（一百人队），centum 就是一百——一百年，就是一个世纪。",
-        "mnemonic": "cent- 是一百：century 是一百年，percent 是百分之。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'century' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "历史和年代语境的高频词；the 21st century 读作 the twenty-first century。"
-        },
+        "translation": "世纪；百年",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国历史课和新闻里 century 是标准年代单位。",
+          "explanation": "Yes — 'century' is the standard word everywhere for one hundred years and for numbered eras such as 'the twenty-first century'.",
           "evidence": [
-            "美国新闻常说 twenty-first century",
-            "a century ago 表示一个世纪前"
+            "Americans say 'the 1800s' or 'the nineteenth century'; both are common.",
+            "'Turn of the century' usually means around 1900 or 2000, depending on context.",
+            "Shared with British English; the cricket sense (100 runs) is British."
           ]
         },
+        "terms": [
+          {
+            "term": "century",
+            "chinese": "世纪；百年",
+            "ipa": "/ˈsɛntʃəri/",
+            "originalMeaning": "A period of one hundred years; also one of the numbered hundred-year periods counted from the year 1, such as the twentieth century (1901–2000).",
+            "synonyms": [
+              "hundred years"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The church was built in the twelfth century.",
+              "This house has been in our family for almost a century."
+            ],
+            "historicalEvolution": "From Latin 'centuria', a group of one hundred, originally a unit of a hundred Roman soldiers. The meaning 'a hundred years' appears in English in the 1600s."
+          },
+          {
+            "term": "turn of the century",
+            "chinese": "世纪之交",
+            "ipa": "/ˈtɝn əv ðə ˈsɛntʃəri/",
+            "originalMeaning": "The years around the start of a new century, especially around 1900 or 2000; used with a hyphen as an adjective: 'turn-of-the-century houses'.",
+            "synonyms": [
+              "start of the century",
+              "the new millennium"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My great-grandparents came to New York around the turn of the century.",
+              "The neighborhood is full of turn-of-the-century brick row houses."
+            ],
+            "historicalEvolution": "Recorded from the late 1800s as people anticipated the year 1900; it now usually needs context to show which century is meant."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛn tʃə ri",
-          "fastIpa": "ˈsɛntʃəri",
-          "notes": "三音节，重音在第一音节；tu 连读成 /tʃ/，词尾弱读 /ri/，别读成『森图里』。"
+          "slowIpa": "/ˈsɛn.tʃə.ri/",
+          "fastIpa": "/ˈsɛntʃri/",
+          "carefulSpeakerGuide": "Three syllables: SEN-chuh-ree, stress on the first. The 't' sounds like ch, and the middle vowel is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The middle schwa often disappears, giving two syllables: /ˈsɛntʃri/.",
+            "In 'twenty-first century' the t of 'first' is often dropped: /ˈfɝs ˈsɛntʃri/."
+          ],
+          "intonationAndChunking": "Alone: CEN↘-tu-ry. In 'the twenty-FIRST CENtury' both FIRST and CEN- are stressed, with a fall on CEN-.",
+          "keyDifference": "Say the 't' as ch (SEN-chree), not 'sen-tu-ree' with a clear t."
         },
-        "usageNotes": "海报标音 ['sentien] 尾部字形失真且多了 n，本卡按美式重标 ˈsɛntʃəri。世纪序数要加一：1900 年代是 the twentieth century（20 世纪）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "century",
+              "explanation": "Plural 'centuries'. Use 'in the' with numbered centuries: 'in the eighteenth century' (ordinal number, with 'the'). Adjective forms with hyphens: 'a nineteenth-century novel'. Note that 'the 1900s' is the twentieth century, a common learner confusion."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: tourists walking through the arched doorway of a weathered medieval stone cathedral, its worn steps and carved facade showing centuries of age; wide shot, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛntʃri/"
       }
     },
     {
       "id": "19",
       "word": "decade",
       "chinese": "十年",
-      "ipa": "ˈdɛkeɪd",
+      "ipa": "/ˈdɛkeɪd/",
       "image": "vocab/time-expressions/19.webp",
       "analysis": {
-        "sense": "A decade: ten years.",
-        "definition": "A noun for ten years; used to talk about eras and long stretches, as in over the past decade.",
-        "examples": [
-          "The town has grown a lot in the past decade.",
-          "She worked there for over a decade."
-        ],
-        "forms": [
-          "decades"
-        ],
-        "wordFamily": [
-          {
-            "word": "decathlon",
-            "pos": "noun",
-            "chinese": "十项全能"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "decay"
-        ],
-        "history": "decade 源自希腊语 dekas（十个一组），deka 就是十——十年一组，就是一个 decade。",
-        "mnemonic": "dec- 是十：decade 是十年，December 原本是第十个月。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'decade' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻和回顾语境的高频词；over the past decade 是『过去十年里』的固定说法。"
-        },
+        "translation": "十年",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻回顾常用 over the past decade。",
+          "explanation": "Yes — 'decade' is the standard word everywhere for ten years; Americans use it often in news and conversation, as in 'over the past decade' or 'decades-old'.",
           "evidence": [
-            "美国新闻常写 over the past decade",
-            "decades ago 表示几十年前"
+            "US news uses 'the past decade', 'decades-long' and 'decades-old' frequently.",
+            "Americans also name decades by number: 'the '90s', 'the 2010s'.",
+            "The pronunciation DECK-ade is standard; de-KADE is a less common variant."
           ]
         },
+        "terms": [
+          {
+            "term": "decade",
+            "chinese": "十年",
+            "ipa": "/ˈdɛkeɪd/",
+            "originalMeaning": "A period of ten years; also one of the named ten-year periods such as the 1980s.",
+            "synonyms": [
+              "ten years"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Housing prices in our city have doubled over the last decade.",
+              "Her favorite decade for music is definitely the '80s."
+            ],
+            "historicalEvolution": "From Greek 'dekas', a group of ten, through Latin and French. In English from the 1400s for any group of ten; the meaning 'ten years' became the main one by the 1600s."
+          },
+          {
+            "term": "decades-old",
+            "chinese": "几十年的；有数十年历史的",
+            "ipa": "/ˌdɛkeɪdzˈoʊld/",
+            "originalMeaning": "Having existed for several decades; common in news for buildings, cases or traditions.",
+            "synonyms": [
+              "long-standing",
+              "aging",
+              "old"
+            ],
+            "antonyms": [
+              "brand-new",
+              "recent"
+            ],
+            "examples": [
+              "Police finally solved a decades-old murder case using DNA.",
+              "The city is replacing decades-old water pipes downtown."
+            ],
+            "historicalEvolution": "A compound adjective following the pattern of 'years-old' and 'centuries-old', common in 20th-century American journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɛ keɪd",
-          "fastIpa": "ˈdɛkeɪd",
-          "notes": "两音节，重音在第一音节；词尾 ade 读 /eɪd/，别读成『迪卡德』。"
+          "slowIpa": "/ˈdɛ.keɪd/",
+          "fastIpa": "/ˈdɛkeɪd/",
+          "carefulSpeakerGuide": "Two syllables: DECK-ade, stress on the first. A short e, then the 'ay' glide, and a final d.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased before a consonant: 'decade later' /ˈdɛkeɪd̚ ˈleɪɾɚ/.",
+            "The plural 'decades' ends in /dz/: /ˈdɛkeɪdz/."
+          ],
+          "intonationAndChunking": "In 'over the past DECade' the main stress falls on DEC-; in 'a decades-OLD CASE' the stress moves to OLD and CASE.",
+          "keyDifference": "Stress the first syllable and keep the final d: DECK-ade."
         },
-        "usageNotes": "海报标音 ['dekerd] 把词尾写成了 erd 的字形，本卡按美式重标 ˈdɛkeɪd。decade 和 decay（衰败）形近，读音重音不同，别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "decade",
+              "explanation": "Plural 'decades'. Patterns: 'for a decade', 'over the past decade', 'a decade ago', 'for decades' (a long time). Compound adjectives: 'a decade-long war', 'decades-old'. Use 'the' with named decades: 'the 1990s', 'the '90s'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man holding an old printed photo of himself as a teenager next to his face, comparing it with his present adult look in a bright living room; close-up, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɛkeɪd/"
       }
     }
   ]

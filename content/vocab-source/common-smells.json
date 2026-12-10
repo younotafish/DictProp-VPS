@@ -12,1096 +12,1535 @@
       "id": "01",
       "word": "ammonia",
       "chinese": "氨；氨气味",
-      "ipa": "əˈmoʊniə",
+      "ipa": "/əˈmoʊnjə/",
       "image": "vocab/common-smells/01.webp",
       "analysis": {
-        "sense": "A colorless gas or liquid chemical with a sharp, choking smell, used in cleaners and fertilizer.",
-        "definition": "A strong-smelling chemical compound found in cleaning products and cat litter; its odor is sharp enough to sting the eyes and nose.",
-        "examples": [
-          "The ammonia smell from the cleaner made my eyes water.",
-          "Old cat litter gives off a strong ammonia odor."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ammonium",
-            "pos": "noun",
-            "chinese": "铵"
-          },
-          {
-            "word": "ammoniacal",
-            "pos": "adjective",
-            "chinese": "氨的；氨味的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "amnesia"
-        ],
-        "history": "ammonia 的名字据传来自古埃及阿蒙神庙附近出产的铵盐（sal ammoniac），经拉丁语、法语进入英语；一种清洁剂化学品，名字却挂着神庙。",
-        "mnemonic": "a-mmo-nia 三段读：清洁剂一开盖，刺鼻氨味直冲——ammonia。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'ammonia' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "化学与清洁用品的专业词，日常说气味时用 ammonia smell 人人能懂。"
-        },
+        "translation": "氨；氨水味",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国清洁剂标签和安全说明里 ammonia 是标准成分名。",
+          "explanation": "Yes — 'ammonia' is the standard American word for the chemical and its sharp smell; Americans often say something 'smells like ammonia' or 'reeks of ammonia'.",
           "evidence": [
-            "美国清洁剂成分表常列 ammonia",
-            "宠物用品说明用 ammonia odor 指猫砂味"
+            "US cleaning products are labeled 'ammonia-free' or 'with ammonia', and the word is familiar from household cleaners.",
+            "Americans describe a dirty litter box or a stale bathroom as smelling 'like ammonia'.",
+            "Doctors note that an ammonia smell in urine can signal dehydration, a common health-site topic."
           ]
         },
+        "terms": [
+          {
+            "term": "ammonia",
+            "chinese": "氨；氨水",
+            "ipa": "/əˈmoʊnjə/",
+            "originalMeaning": "A colorless gas, and its solution in water, with a sharp, choking smell; used in household cleaners and fertilizer, and the smell of stale urine.",
+            "synonyms": [
+              "ammonia smell",
+              "household ammonia"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The cat's litter box smells like ammonia; it's time to change it.",
+              "Never mix bleach and ammonia, because the fumes are toxic."
+            ],
+            "historicalEvolution": "Coined in the late 18th century from 'sal ammoniac', Latin sal ammoniacus 'salt of Ammon', a salt said to have come from near the temple of the god Ammon in Libya. The Swedish chemist Torbern Bergman is credited with the modern name."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈmoʊ ni ə",
-          "fastIpa": "əˈmoʊniə",
-          "notes": "重音在第二音节，共四音节；mo 读双元音 /moʊ/。海报标音把双元音写成了 ɔ 一类字形，本卡按美式订正。"
+          "slowIpa": "/ə.ˈmoʊ.njə/",
+          "fastIpa": "/əˈmoʊnjə/",
+          "carefulSpeakerGuide": "a-MO-nya: three syllables, stress on the second. A weak schwa first, then 'MOH' with oʊ as in 'go', then 'nya' with a y glide. Do not stress the first syllable.",
+          "fastSpeechFeatures": [
+            "The first schwa is very short and can link to 'smells like': 'smells-like-uh-MOH-nya'.",
+            "The n and y blend into one sound close to Spanish ñ."
+          ],
+          "intonationAndChunking": "It SMELLS like aMMOnia ↘, with the main fall on MO.",
+          "keyDifference": "Put the stress on MO with a full oʊ; 'AM-mo-nia' with first-syllable stress sounds foreign."
         },
-        "usageNotes": "⚠️ 海报 gloss『氨味的』把名词标成了形容词：ammonia 是名词『氨』，说氨味用 ammonia smell 或 smell of ammonia，本卡 gloss 已订正。安全提醒：含氨清洁剂绝不能与漂白水混用，会产生有毒气体。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ammonia",
+              "explanation": "Uncountable: 'ammonia', 'a strong smell of ammonia', never 'an ammonia'. It works as a noun modifier: 'ammonia smell', 'ammonia-based cleaner'. Typical pattern for smells: 'smell of ammonia', 'smell like ammonia'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman in a laundry room recoiling slightly and turning her face away while opening a bottle of household cleaner, wrinkling her nose, a bucket and rubber gloves nearby, natural window light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈmoʊnjə/"
       }
     },
     {
       "id": "02",
       "word": "fragrant",
       "chinese": "芳香的",
-      "ipa": "ˈfreɪɡrənt",
+      "ipa": "/ˈfreɪɡrənt/",
       "image": "vocab/common-smells/02.webp",
       "analysis": {
-        "sense": "Having a pleasant, sweet smell.",
-        "definition": "Giving off a sweet, pleasing scent, as flowers, ripe fruit, or freshly cooked rice do.",
-        "examples": [
-          "The garden was fragrant with jasmine after the rain.",
-          "She served fragrant jasmine rice with the curry."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "fragrance",
-            "pos": "noun",
-            "chinese": "芳香；香氛"
-          },
-          {
-            "word": "fragrantly",
-            "pos": "adverb",
-            "chinese": "芳香地"
-          }
-        ],
-        "synonyms": [
-          "sweet-smelling",
-          "aromatic"
-        ],
-        "antonyms": [
-          "foul-smelling"
-        ],
-        "confusables": [
-          "flagrant"
-        ],
-        "history": "源自拉丁语 fragrare（散发香气），经法语进入英语；它的亲戚 fragrance 就是香水柜台的『香氛』，一家人都管好闻的味道。",
-        "mnemonic": "fragrant 和 fragrance 是一家：闻到 fragrance 的地方，空气就是 fragrant。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'fragrant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏书面一点的褒义词，夸花香、米饭香、茶香都自然；口语里也可直接说 smells great。"
-        },
+        "translation": "芳香的；香气扑鼻的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市的 jasmine rice 包装和花店文案里 fragrant 是高频褒义词。",
+          "explanation": "Yes — 'fragrant' is natural American English, but it is slightly literary or descriptive; in everyday speech Americans more often say something 'smells good' or 'smells nice'.",
           "evidence": [
-            "美国米袋上常印 fragrant jasmine rice",
-            "花店介绍里 fragrant flowers 是固定搭配"
+            "Menus, recipes and garden catalogs use it often: 'fragrant jasmine rice', 'fragrant herbs', 'a fragrant rose'.",
+            "'Fragrance' is the standard US retail word for perfume and scented products.",
+            "Using 'fragrant' for something bad-smelling is a common ironic joke."
           ]
         },
+        "terms": [
+          {
+            "term": "fragrant",
+            "chinese": "芳香的；香的",
+            "ipa": "/ˈfreɪɡrənt/",
+            "originalMeaning": "Having a pleasant, sweet smell, especially from flowers, herbs, spices or cooking. Positive and somewhat descriptive in register.",
+            "synonyms": [
+              "sweet-smelling",
+              "aromatic",
+              "scented",
+              "perfumed"
+            ],
+            "antonyms": [
+              "smelly",
+              "stinky",
+              "foul-smelling"
+            ],
+            "examples": [
+              "The whole kitchen was fragrant with garlic and fresh basil.",
+              "We planted fragrant lilacs right by the front porch."
+            ],
+            "historicalEvolution": "Late Middle English, from Latin fragrant-, present participle of fragrare 'to smell sweet'. The noun 'fragrance' followed in the 17th century."
+          },
+          {
+            "term": "fragrant with",
+            "chinese": "弥漫着……的香气",
+            "ipa": "/ˈfreɪɡrənt wɪθ/",
+            "originalMeaning": "Filled with the pleasant smell of something; the source of the smell follows 'with'.",
+            "synonyms": [
+              "scented with",
+              "smelling of",
+              "redolent of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The air was fragrant with pine after the rain.",
+              "Her apartment was fragrant with cinnamon from the cookies in the oven."
+            ],
+            "historicalEvolution": "A standard adjective-plus-preposition pattern, like 'thick with smoke' or 'alive with sound', used for describing smells in writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfreɪ ɡrənt",
-          "fastIpa": "ˈfreɪɡrənt",
-          "notes": "重音在第一音节；fra 读 /freɪ/ 双元音，grant 弱读 /ɡrənt/，别把第二个音节读满。海报标音基本正确，本卡规范重音符号。"
+          "slowIpa": "/ˈfreɪ.ɡrənt/",
+          "fastIpa": "/ˈfreɪɡrənt/",
+          "carefulSpeakerGuide": "FRA-grant: two syllables, stress on the first. 'Fray' with eɪ as in 'day', then a weak 'grunt' with a schwa. The f is upper teeth on lower lip; both r's are American.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to /ɡrənt/.",
+            "Final t is often unreleased or glottalized: 'fray-grun'."
+          ],
+          "intonationAndChunking": "The AIR was FRAgrant with PINE ↘, with the main fall on the source of the smell.",
+          "keyDifference": "Stress the first syllable and reduce the second; 'fra-GRANT' with a full æ sounds unnatural."
         },
-        "usageNotes": "fragrant 只夸好闻：中性的『气味』用 odor / smell，臭的用 stinky。注意别和 flagrant（公然的、明目张胆的）混，拼写只差一个字母，意思毫不相干。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "fragrant",
+              "explanation": "Gradable: 'very fragrant', 'more fragrant', 'the most fragrant'. Used before a noun ('fragrant rice') or after a linking verb ('The roses are fragrant'). Pattern: 'fragrant with + source'. Noun: 'fragrance'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman in a sunny garden leaning in to smell a cluster of purple lilac blossoms with her eyes closed and a relaxed smile, soft morning light, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfreɪɡrənt/"
       }
     },
     {
       "id": "03",
       "word": "stinky",
       "chinese": "臭的",
-      "ipa": "ˈstɪŋki",
+      "ipa": "/ˈstɪŋki/",
       "image": "vocab/common-smells/03.webp",
       "analysis": {
-        "sense": "Having a strong, unpleasant smell.",
-        "definition": "Smelling bad in a strong, obvious way — the everyday word for socks, garbage, or strong cheese that offend the nose.",
-        "examples": [
-          "His gym socks are seriously stinky.",
-          "Stinky tofu is an acquired taste, but fans love it."
-        ],
-        "forms": [
-          "stinkier",
-          "stinkiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "stink",
-            "pos": "verb",
-            "chinese": "发臭"
-          },
-          {
-            "word": "stink",
-            "pos": "noun",
-            "chinese": "臭气"
-          },
-          {
-            "word": "stinkiness",
-            "pos": "noun",
-            "chinese": "臭味程度"
-          }
-        ],
-        "synonyms": [
-          "smelly",
-          "foul-smelling"
-        ],
-        "antonyms": [
-          "fragrant",
-          "sweet-smelling"
-        ],
-        "confusables": [
-          "sticky"
-        ],
-        "history": "stinky 由 stink 加 -y 构成；stink 来自古英语 stincan，原本只是中性的『散发气味』，后来词义一路贬降，专指难闻的臭味。",
-        "mnemonic": "stink（臭）加 y：臭气都『立』起来了，就是 stinky。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'stinky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语贬义词，语气直白带点嫌弃；正式场合说 unpleasant odor 更客气。"
-        },
+        "translation": "臭的；难闻的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国中餐馆菜单上的 stinky tofu（臭豆腐）就是它最出名的招牌用法。",
+          "status": "american",
+          "explanation": "Yes — 'stinky' is a very common casual American word for something that smells bad; it sounds childlike or playful, so in neutral speech adults also say 'smelly' or 'it stinks'.",
           "evidence": [
-            "美国中餐馆把臭豆腐译作 stinky tofu",
-            "日常口语 stinky socks / stinky garbage 高频出现"
+            "Parents and kids use it constantly: 'stinky feet', 'stinky diaper', 'stinky socks'.",
+            "'Stinky cheese' is a playful but common American phrase for strong cheeses.",
+            "In formal writing it would be replaced by 'foul-smelling' or 'malodorous'."
           ]
         },
+        "terms": [
+          {
+            "term": "stinky",
+            "chinese": "臭的",
+            "ipa": "/ˈstɪŋki/",
+            "originalMeaning": "Smelling strongly and unpleasantly. Informal and often childlike or playful; stronger than 'smelly' in feeling but lighter in tone than 'disgusting'.",
+            "synonyms": [
+              "smelly",
+              "funky",
+              "rank",
+              "foul-smelling"
+            ],
+            "antonyms": [
+              "fragrant",
+              "sweet-smelling",
+              "fresh"
+            ],
+            "examples": [
+              "Take your stinky gym clothes out of the car, please.",
+              "The baby's diaper is stinky again."
+            ],
+            "historicalEvolution": "Formed from 'stink' plus the adjective suffix -y. 'Stink' comes from Old English stincan, which originally meant simply 'to give off a smell', good or bad, before narrowing to bad smells."
+          },
+          {
+            "term": "stinky tofu",
+            "chinese": "臭豆腐",
+            "ipa": "/ˈstɪŋki ˈtoʊfu/",
+            "originalMeaning": "Fermented tofu with a famously strong smell, a street food in China and Taiwan. The standard English name on American menus and food shows.",
+            "synonyms": [
+              "fermented tofu"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can smell the stinky tofu stand from half a block away.",
+              "My friends dared me to try stinky tofu at the night market."
+            ],
+            "historicalEvolution": "A direct English rendering of the Chinese name, popularized in the US by travel and food television in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstɪŋ ki",
-          "fastIpa": "ˈstɪŋki",
-          "notes": "重音在第一音节；中间是 /ŋk/，舌根先顶住再放开，别读成『斯汀基』逐字拼。海报标音正确，本卡规范重音符号。"
+          "slowIpa": "/ˈstɪŋ.ki/",
+          "fastIpa": "/ˈstɪŋki/",
+          "carefulSpeakerGuide": "STINK-y: two syllables, stress on the first. Short ɪ as in 'sit', n becomes ŋ before k, and a clear final i. The t after s is unaspirated.",
+          "fastSpeechFeatures": [
+            "After s, t has no puff, so 'st-' sounds soft.",
+            "The ŋ and k flow together: 'sting-kee'."
+          ],
+          "intonationAndChunking": "STINky SOCKS ↘; STINky TOfu ↘.",
+          "keyDifference": "Use short ɪ (not 'steen-kee') and make the nasal ŋ before k."
         },
-        "usageNotes": "程度分工：smelly 泛指有味儿（多偏贬），stinky 明确说臭，reeking 是臭气熏天。海报 gloss『臭的』准确，本卡照收。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "stinky",
+              "explanation": "Gradable: stinkier, stinkiest (y becomes i). Before a noun ('stinky shoes') or after a linking verb ('His feet are stinky'). Related forms: the verb 'stink' (stink, stank, stunk) and the noun 'stench' for a strong bad smell."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a teenage boy in a hallway at home holding a pair of sweaty sneakers at arm's length and pinching his nose with a disgusted expression, natural evening indoor light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈstɪŋki/"
       }
     },
     {
       "id": "04",
       "word": "musty",
       "chinese": "霉臭的；发霉味的",
-      "ipa": "ˈmʌsti",
+      "ipa": "/ˈmʌsti/",
       "image": "vocab/common-smells/04.webp",
       "analysis": {
-        "sense": "Smelling damp, stale, and unpleasant, like an old room, old books, or food that has sat too long.",
-        "definition": "Having a stale, damp smell from age, moisture, or lack of fresh air — used for rooms, basements, clothes, and old food.",
-        "examples": [
-          "The basement had a musty smell after the flood.",
-          "These crackers taste musty — they've been open too long."
-        ],
-        "forms": [
-          "mustier",
-          "mustiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "mustiness",
-            "pos": "noun",
-            "chinese": "霉味；陈腐味"
-          }
-        ],
-        "synonyms": [
-          "moldy",
-          "stale",
-          "dank"
-        ],
-        "antonyms": [
-          "fresh",
-          "clean"
-        ],
-        "confusables": [
-          "musky"
-        ],
-        "history": "musty 的词源不完全确定，一般认为与 moist（潮湿）有关：东西受潮久置、没新鲜空气，味道就 musty——霉味本质上是潮气闷出来的。",
-        "mnemonic": "musty 记成『闷潮味』：受潮（moist）又闷久了，打开就是一股 musty 霉臭。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'musty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；形容老房子、地下室、旧衣柜的霉味最贴切，食物语境指放陈了的味道。"
-        },
+        "translation": "霉味的；发霉的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人形容老屋常用 a musty smell。",
+          "explanation": "Yes — 'musty' is the everyday American word for the damp, stale smell of basements, old books and closed-up rooms.",
           "evidence": [
-            "美国房产与家居内容里 musty basement 是常见说法",
-            "美式读法 ˈmʌsti，第一音节 /ʌ/ 短促"
+            "Home-repair and real-estate advice often mentions a 'musty smell' as a sign of mold or moisture.",
+            "Americans say 'musty basement', 'musty old books', 'musty towels'.",
+            "'Mildewy' is a close American near-synonym for damp fabric."
           ]
         },
+        "terms": [
+          {
+            "term": "musty",
+            "chinese": "霉味的；陈腐的",
+            "ipa": "/ˈmʌsti/",
+            "originalMeaning": "Smelling damp, stale and slightly moldy, from age, moisture or lack of fresh air. Figuratively, old-fashioned or stale ideas.",
+            "synonyms": [
+              "moldy",
+              "mildewy",
+              "stale",
+              "damp"
+            ],
+            "antonyms": [
+              "fresh",
+              "airy"
+            ],
+            "examples": [
+              "The cabin smelled musty after being closed up all winter.",
+              "I love the musty smell of old books in used bookstores."
+            ],
+            "historicalEvolution": "Recorded from the early 16th century; perhaps an alteration of 'moisty' (damp), possibly influenced by 'must', an old word for mold. The exact origin is uncertain."
+          },
+          {
+            "term": "musty smell",
+            "chinese": "霉味",
+            "ipa": "/ˈmʌsti ˈsmɛl/",
+            "originalMeaning": "The damp, stale odor typical of mold or mildew in a poorly ventilated space.",
+            "synonyms": [
+              "mildew smell",
+              "damp smell",
+              "stale smell"
+            ],
+            "antonyms": [
+              "fresh smell"
+            ],
+            "examples": [
+              "A musty smell in the basement usually means there's moisture somewhere.",
+              "Vinegar in the wash gets the musty smell out of towels."
+            ],
+            "historicalEvolution": "A common collocation; English often pairs a descriptive adjective with 'smell' or 'odor' rather than using a special noun."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmʌs ti",
-          "fastIpa": "ˈmʌsti",
-          "notes": "重音在第一音节；mus 读 /mʌs/，元音短而松，别读成『马斯提』的长音。"
+          "slowIpa": "/ˈmʌs.ti/",
+          "fastIpa": "/ˈmʌsti/",
+          "carefulSpeakerGuide": "MUS-ty: two syllables, stress on the first. Use ʌ as in 'cup' (not 'moos-tee' or 'mahs-tee'). The t after s is unaspirated and is not flapped.",
+          "fastSpeechFeatures": [
+            "The t stays a real t after s; it does not become a flap.",
+            "In 'musty smell', the final i links smoothly into s."
+          ],
+          "intonationAndChunking": "It smells MUSty in HERE ↘; a MUSty BASEment ↘.",
+          "keyDifference": "Use the vowel of 'cup'; 'mostly'-like or 'moose'-like vowels change the word."
         },
-        "usageNotes": "⚠️ 海报 gloss『发霉的』不够准：musty 强调闻起来有霉味、陈腐味，未必真的长霉，本卡 gloss 已订正为『霉臭的；发霉味的』；表面真长了霉用 moldy。与 musky（麝香味）拼写相近、意思相反，别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "musty",
+              "explanation": "Gradable: mustier, mustiest. Common after 'smell' and 'be': 'It smells musty', 'The room is musty.' After the verb 'smell', use the adjective, not the adverb ('smells musty', not 'smells mustily')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of a dim unfinished basement with damp concrete walls, old cardboard boxes and a dehumidifier, a man on the stairs wrinkling his nose as he looks around, a beam of weak daylight from a small window. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmʌsti/"
       }
     },
     {
       "id": "05",
       "word": "smoky",
       "chinese": "烟熏的",
-      "ipa": "ˈsmoʊki",
+      "ipa": "/ˈsmoʊki/",
       "image": "vocab/common-smells/05.webp",
       "analysis": {
-        "sense": "Tasting or smelling of wood smoke — the deep, warm flavor of smoked bacon, barbecue, and lapsang tea.",
-        "definition": "Having the flavor or aroma of smoke, from food cooked or cured over wood fire, or from ingredients that imitate that taste.",
-        "examples": [
-          "The barbecue ribs have a deep smoky flavor.",
-          "Smoky bacon makes the soup taste amazing."
-        ],
-        "forms": [
-          "smokier",
-          "smokiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "smoke",
-            "pos": "noun/verb",
-            "chinese": "烟；熏制"
-          },
-          {
-            "word": "smoked",
-            "pos": "adjective",
-            "chinese": "烟熏制的"
-          }
-        ],
-        "synonyms": [
-          "wood-fired",
-          "campfire-like"
-        ],
-        "antonyms": [
-          "fresh",
-          "clean-tasting"
-        ],
-        "confusables": [],
-        "history": "smoky 由 smoke 加 -y 构成；smoke 来自古英语 smoca，与德语 schmauchen 等日耳曼词同源。smoky 的味道义随着烟熏保存食物的传统而来：先有『被烟熏过』，再有『有烟熏味』。注意美式拼写是 smoky，smokey 是常见误拼。",
-        "mnemonic": "smoke 后面加 y：篝火的烟飘进烤肉里，咬一口满嘴木头烟香，就是 smoky。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'smoky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "烧烤、培根、威士忌和正山小种茶描述的日常词；拼写上注意词尾是 -y 不是 -ey。"
-        },
+        "translation": "烟熏味的；烟味的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式读法第一音节是双元音 oʊ。海报标音的双元音字形失真，本卡按美式规范重标。",
+          "explanation": "Yes — 'smoky' is standard American English for food, drinks or air that taste or smell of smoke; it is very common in barbecue and whiskey talk. The spelling 'smokey' appears in names like Smokey Bear.",
           "evidence": [
-            "美国烧烤菜单常用 smoky ribs / smoky flavor",
-            "Merriam-Webster 以 smoky 为标准拼写"
+            "American menus and product labels use 'smoky flavor', 'smoky chipotle' and 'smoky barbecue sauce'.",
+            "Whiskey and tea reviews call peaty Scotch or lapsang souchong 'smoky'.",
+            "It also describes rooms and air: 'a smoky bar', 'smoky skies from the wildfires'."
           ]
         },
+        "terms": [
+          {
+            "term": "smoky",
+            "chinese": "烟熏味的；烟雾弥漫的",
+            "ipa": "/ˈsmoʊki/",
+            "originalMeaning": "Having the smell or taste of smoke, especially wood smoke from grilling or curing; also, full of smoke.",
+            "synonyms": [
+              "smoked",
+              "charred",
+              "woodsy"
+            ],
+            "antonyms": [
+              "clean",
+              "fresh"
+            ],
+            "examples": [
+              "The ribs have a deep smoky flavor from twelve hours over hickory.",
+              "My jacket still smells smoky from last night's campfire."
+            ],
+            "historicalEvolution": "From 'smoke', Old English smoca, plus the suffix -y, recorded from late Middle English. Its use as a flavor word grew with American barbecue and food writing."
+          },
+          {
+            "term": "smoky flavor",
+            "chinese": "烟熏风味",
+            "ipa": "/ˈsmoʊki ˈfleɪvɚ/",
+            "originalMeaning": "A taste reminiscent of smoke, from smoking, grilling or ingredients such as smoked paprika or liquid smoke.",
+            "synonyms": [
+              "smokiness",
+              "char"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A pinch of smoked paprika gives the chili a nice smoky flavor.",
+              "This mezcal has a smoky flavor that tequila doesn't."
+            ],
+            "historicalEvolution": "A common food-writing collocation using American spelling 'flavor' (British 'flavour')."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsmoʊ ki",
-          "fastIpa": "ˈsmoʊki",
-          "notes": "重音在第一音节；oʊ 是双元音，从 o 滑到 ʊ，别读成单个长音 o。海报标音把双元音写成了 ə 一类字形，本卡已订正。"
+          "slowIpa": "/ˈsmoʊ.ki/",
+          "fastIpa": "/ˈsmoʊki/",
+          "carefulSpeakerGuide": "SMO-ky: two syllables, stress on the first. The vowel is the glide oʊ as in 'go'; do not flatten it to a pure o. Start with a tight s-m cluster with no vowel between.",
+          "fastSpeechFeatures": [
+            "The oʊ glides clearly toward ʊ before k.",
+            "In 'smoky flavor', the two words keep separate stresses with no pause."
+          ],
+          "intonationAndChunking": "a DEEP SMOky FLAvor ↘; it SMELLS SMOky ↘.",
+          "keyDifference": "Glide the vowel (oʊ) as Americans do; a flat 'o' sounds clipped and foreign."
         },
-        "usageNotes": "smoky（气味/风味）与 smoked（做法）分开：smoked salmon 是『熏制三文鱼』这道菜，smells smoky 是说它闻起来有烟熏味。海报 gloss『烟熏的』准确。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "smoky",
+              "explanation": "Gradable: smokier, smokiest. Before a noun ('a smoky flavor') or after 'smell', 'taste', 'be' ('It tastes smoky'). Do not confuse it with 'smoked', which means actually cured or cooked in smoke ('smoked salmon')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a pitmaster opening a backyard barbecue smoker as wood smoke curls up around racks of dark glazed ribs, golden late-afternoon light, natural outdoor setting. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsmoʊki/"
       }
     },
     {
       "id": "06",
       "word": "fishy",
       "chinese": "鱼腥的",
-      "ipa": "ˈfɪʃi",
+      "ipa": "/ˈfɪʃi/",
       "image": "vocab/common-smells/06.webp",
       "analysis": {
-        "sense": "Smelling or tasting like fish, especially fish that is no longer fresh.",
-        "definition": "Having the smell or flavor of fish; fresh fish barely smells, so a fishy odor usually means it has sat too long.",
-        "examples": [
-          "There's a fishy smell coming from the fridge.",
-          "The sauce was too fishy for the kids."
-        ],
-        "forms": [
-          "fishier",
-          "fishiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "fish",
-            "pos": "noun",
-            "chinese": "鱼"
-          },
-          {
-            "word": "fishiness",
-            "pos": "noun",
-            "chinese": "鱼腥味；可疑之处"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "fishy 由 fish（古英语 fisc）加 -y 构成；『可疑』义据传源于 19 世纪水手俚语——鱼放久了的味道和事情不对劲的感觉，被装进了同一个词。",
-        "mnemonic": "fish（鱼）加 y：冰箱一开鱼腥扑面，就是 fishy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'fishy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语词，本义带贬义；俚语义『可疑的』在日常对话里同样高频。"
-        },
+        "translation": "鱼腥味的；腥的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；something fishy（有猫腻）是美式口语的标志性说法，本义 fishy smell 也日常。",
+          "explanation": "Yes — 'fishy' is the normal American word for a fish-like smell or taste, usually a bad one; it is also very common in the figurative sense of 'suspicious'.",
           "evidence": [
-            "美国口语 something fishy 指事情可疑",
-            "日常抱怨冰箱味用 fishy smell"
+            "Americans say fresh fish should not smell 'fishy', a standard grocery-store tip.",
+            "Fish-oil supplements advertise 'no fishy aftertaste'.",
+            "'Something fishy is going on' is an everyday idiom for suspicion."
           ]
         },
+        "terms": [
+          {
+            "term": "fishy",
+            "chinese": "鱼腥味的；腥的",
+            "ipa": "/ˈfɪʃi/",
+            "originalMeaning": "Smelling or tasting of fish, usually in an unpleasant way that suggests it is not fresh. Informal; also used figuratively for 'suspicious'.",
+            "synonyms": [
+              "briny",
+              "off",
+              "rank"
+            ],
+            "antonyms": [
+              "fresh",
+              "clean-tasting"
+            ],
+            "examples": [
+              "If the salmon smells fishy, don't buy it.",
+              "The whole apartment smelled fishy after he cooked mackerel."
+            ],
+            "historicalEvolution": "From 'fish' plus -y, recorded from the 16th century in the literal sense. The figurative sense of 'dubious' arose in the 19th century."
+          },
+          {
+            "term": "something fishy",
+            "chinese": "可疑的事；有猫腻",
+            "ipa": "/ˈsʌmθɪŋ ˈfɪʃi/",
+            "originalMeaning": "Something suspicious or not quite honest. Built on the idea that fish that smells is no longer good.",
+            "synonyms": [
+              "something suspicious",
+              "something shady",
+              "something off"
+            ],
+            "antonyms": [
+              "aboveboard"
+            ],
+            "examples": [
+              "There's something fishy about that too-good-to-be-true rental listing.",
+              "The accountant noticed something fishy in last quarter's numbers."
+            ],
+            "historicalEvolution": "Extends the figurative 'fishy', attested from the 19th century; 'something fishy going on' is a standard American and British idiom."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɪ ʃi",
-          "fastIpa": "ˈfɪʃi",
-          "notes": "重音在第一音节；fi 读 /fɪ/ 短促，shy 读 /ʃi/ 不是『害羞』的读法。海报标音的 ʃ 字形失真，本卡按美式规范。"
+          "slowIpa": "/ˈfɪʃ.i/",
+          "fastIpa": "/ˈfɪʃi/",
+          "carefulSpeakerGuide": "FISH-y: two syllables, stress on the first. Short ɪ as in 'sit' (not 'feeshy'), then ʃ with rounded lips and a clear i.",
+          "fastSpeechFeatures": [
+            "The ʃ links straight into the final i.",
+            "In 'something fishy', 'something' often reduces to 'sumpthin'."
+          ],
+          "intonationAndChunking": "It SMELLS FISHy ↘; there's SOMEthing FISHy ↗ about it ↘.",
+          "keyDifference": "Keep ɪ short; a long 'ee' sounds like a different word."
         },
-        "usageNotes": "新鲜的鱼不该 fishy：鱼腥味重往往说明不新鲜。俚语 something fishy 是『有猫腻』，与气味无关，靠语境区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "fishy",
+              "explanation": "Gradable: fishier, fishiest. Common after 'smell', 'taste' and 'be': 'It smells fishy.' In the idiom it follows 'something' or 'nothing': 'something fishy', not 'a fishy something'. The figurative sense also appears as 'sound fishy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a shopper at a supermarket seafood counter leaning toward a salmon fillet and wrinkling her nose with a doubtful expression, crushed ice and fish on display, bright store lighting. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfɪʃi/"
       }
     },
     {
       "id": "07",
       "word": "floral",
       "chinese": "花香的",
-      "ipa": "ˈflɔrəl",
+      "ipa": "/ˈflɔrəɫ/",
       "image": "vocab/common-smells/07.webp",
       "analysis": {
-        "sense": "Smelling like flowers — sweet, soft, and powdery, like roses or jasmine.",
-        "definition": "Having the scent of flowers, a standard category in perfumes, teas, and wines; also describing flower patterns.",
-        "examples": [
-          "This perfume opens with a soft floral scent.",
-          "The tea has delicate floral notes."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "flower",
-            "pos": "noun",
-            "chinese": "花"
-          },
-          {
-            "word": "florist",
-            "pos": "noun",
-            "chinese": "花店；花艺师"
-          }
-        ],
-        "synonyms": [
-          "flowery"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 flos（花，属格 floris）加 -al；florist（花艺师）、flora（植物群）都是这一家的，核心都是『花』。",
-        "mnemonic": "flor 是拉丁语的『花』：floral 就是『花香的、花纹的』，闻到花园味先想它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'floral' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "香水、茶、葡萄酒品鉴的标准类别词，日常形容花香也自然。"
-        },
+        "translation": "花香的；有花香味的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国香水与茶饮文案里 floral notes 是固定品鉴用语。",
+          "explanation": "Yes — 'floral' is the standard American word for a flower-like scent, especially in perfume, tea, wine and candle descriptions.",
           "evidence": [
-            "美国香水分类里 floral 是最大香调家族",
-            "茶饮介绍常用 floral aroma"
+            "Perfume counters and candle shops sort scents into 'floral', 'woody', 'fresh' and 'citrus'.",
+            "Wine and coffee tasting notes use 'floral notes'.",
+            "It also means 'with a flower pattern': 'a floral dress'."
           ]
         },
+        "terms": [
+          {
+            "term": "floral",
+            "chinese": "花香的；花的",
+            "ipa": "/ˈflɔrəl/",
+            "originalMeaning": "Smelling like flowers, such as rose, jasmine or lilac; a standard scent category. Also describes a flower pattern on fabric.",
+            "synonyms": [
+              "flowery",
+              "perfumed",
+              "sweet"
+            ],
+            "antonyms": [
+              "musky",
+              "woody",
+              "earthy"
+            ],
+            "examples": [
+              "She prefers light floral perfumes to heavy musky ones.",
+              "This green tea has a soft floral aroma."
+            ],
+            "historicalEvolution": "Recorded from the mid-17th century, from Latin flos, floris 'flower' (and Flora, the goddess of flowers). The scent-category sense is modern perfumery usage."
+          },
+          {
+            "term": "floral notes",
+            "chinese": "花香调",
+            "ipa": "/ˈflɔrəl ˈnoʊts/",
+            "originalMeaning": "Flower-like aromas detected within a perfume, wine, coffee or tea. Tasting and perfume vocabulary.",
+            "synonyms": [
+              "floral hints",
+              "floral undertones"
+            ],
+            "antonyms": [],
+            "examples": [
+              "This Ethiopian coffee has bright floral notes and a hint of lemon.",
+              "The perfume opens with citrus and settles into floral notes."
+            ],
+            "historicalEvolution": "Uses 'note' in its perfumery sense of a single element of a scent, borrowed from music and common in English since the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈflɔ rəl",
-          "fastIpa": "ˈflɔrəl",
-          "notes": "重音在第一音节；flo 读 /flɔ/ 后带卷舌色彩，词尾 -ral 弱读 /rəl/。海报标音带长音符号，本卡按美式规范。"
+          "slowIpa": "/ˈflɔr.əl/",
+          "fastIpa": "/ˈflɔrəɫ/",
+          "carefulSpeakerGuide": "FLOR-al: two syllables, stress on the first. Start with clear f-l, then ɔr as in 'four', a schwa, and a dark l at the end. Keep l and r distinct.",
+          "fastSpeechFeatures": [
+            "The final l is dark and may sound almost like a vowel ('flor-uhw').",
+            "Some Americans say /ˈflɔrəl/, others /ˈflorəl/; both are standard."
+          ],
+          "intonationAndChunking": "a LIGHT FLOral SCENT ↘; FLOral NOTES ↘.",
+          "keyDifference": "The word has an l, then an r, then an l: keep them distinct, ending with the tongue tip up for the final l."
         },
-        "usageNotes": "⚠️ 海报 gloss『花的』省掉了气味义：floral 讲气味是『花香的』，本卡 gloss 已订正；讲图案时 floral 才是『花卉纹样的』（a floral dress，碎花裙），靠名词区分。"
+        "grammar": {
+          "structure": "Adjective (usually non-gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "floral",
+              "explanation": "Usually used before a noun ('a floral scent', 'floral notes'); after a verb, 'It smells floral' is fine. It is rarely compared, though 'more floral' is acceptable in tasting notes. 'Flowery' is a near-synonym that can also mean overly ornate language."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman at a department store perfume counter smelling a paper test strip, with fresh roses and jasmine in a vase beside glass bottles, soft warm lighting, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈflɔrəɫ/"
       }
     },
     {
       "id": "08",
       "word": "earthy",
       "chinese": "泥土的",
-      "ipa": "ˈɝθi",
+      "ipa": "/ˈɝθi/",
       "image": "vocab/common-smells/08.webp",
       "analysis": {
-        "sense": "Tasting or smelling like soil, mushrooms, or the forest floor — deep, damp, and natural rather than bright or sweet.",
-        "definition": "Having the flavor or aroma of earth and soil, typical of mushrooms, beets, truffles, and some red wines.",
-        "examples": [
-          "Mushrooms give the soup an earthy depth.",
-          "Beets have a sweet but earthy flavor."
-        ],
-        "forms": [
-          "earthier",
-          "earthiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "earth",
-            "pos": "noun",
-            "chinese": "泥土；地球"
-          },
-          {
-            "word": "earthiness",
-            "pos": "noun",
-            "chinese": "泥土气息"
-          }
-        ],
-        "synonyms": [
-          "soil-like"
-        ],
-        "antonyms": [
-          "bright"
-        ],
-        "confusables": [
-          "earthly"
-        ],
-        "history": "earthy 由 earth（古英语 eorþe，源自原始日耳曼语 *ertho）加 -y 构成，本义『泥土的、土制的』；用于食物风味是近现代品鉴语言的发展，专指蘑菇、甜菜、松露一类贴近土地的气息，在葡萄酒品鉴里成为固定风味词。",
-        "mnemonic": "earth 加 y：雨后森林里湿土和蘑菇的味道，就是 earthy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'earthy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "品酒、咖啡和美食写作里的标准风味词，日常口语里也能自然使用，多为中性偏褒义（有深度），少数语境下可指土腥味。"
-        },
+        "translation": "泥土味的；带土腥气的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式读法第一音节是重读卷舌音 ɝ。",
+          "explanation": "Yes — 'earthy' is standard American English for a soil-like smell or taste, very common in food, wine, coffee and candle descriptions.",
           "evidence": [
-            "美国品酒词表里 earthy 是基础风味类别",
-            "美式发音第一音节是重读卷舌音 ɝ"
+            "Cooks call mushrooms, beets and truffles 'earthy'.",
+            "Wine and coffee reviewers use 'earthy notes' as a standard tasting term.",
+            "About people, it means natural and unpretentious, or frank about bodily matters."
           ]
         },
+        "terms": [
+          {
+            "term": "earthy",
+            "chinese": "泥土味的；土腥味的",
+            "ipa": "/ˈɝθi/",
+            "originalMeaning": "Smelling or tasting like soil, mushrooms or the forest floor; deep and damp rather than sweet. Of people, natural and down-to-earth or frank.",
+            "synonyms": [
+              "loamy",
+              "musky",
+              "woodsy"
+            ],
+            "antonyms": [
+              "floral",
+              "bright",
+              "fruity"
+            ],
+            "examples": [
+              "Roasted beets have a sweet, earthy taste.",
+              "The forest smelled earthy after the heavy rain."
+            ],
+            "historicalEvolution": "From 'earth', Old English eorþe, plus -y, recorded from late Middle English. The tasting-note use became common in wine and food writing in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɝ θi",
-          "fastIpa": "ˈɝθi",
-          "notes": "重音在第一音节，ɝ 是重读卷舌元音，一口气卷到底；θ 是咬舌音，舌尖轻触上齿。海报标音带长音符号，本卡按美式规范。"
+          "slowIpa": "/ˈɝ.θi/",
+          "fastIpa": "/ˈɝθi/",
+          "carefulSpeakerGuide": "EAR-thy: two syllables, stress on the first. Start with the r-colored ɝ of 'her' (no 'eh' before it), then θ with the tongue between the teeth, not s or f.",
+          "fastSpeechFeatures": [
+            "The ɝ is one smooth r-colored vowel.",
+            "θ stays voiceless and dental even in fast speech."
+          ],
+          "intonationAndChunking": "a SWEET, EARthy TASTE ↘; it smells EARthy ↘.",
+          "keyDifference": "Put the tongue between the teeth for θ; 'ersy' or 'erfy' are common substitutions."
         },
-        "usageNotes": "earthy 在品鉴里多是褒义（气息有泥土的深度），但形容没洗净的蔬菜时也可能指土腥味，靠语境判断。注意别和 earthly 混：earthly 是『尘世的、世俗的』，讲的是世界，不是泥土味。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "earthy",
+              "explanation": "Gradable: earthier, earthiest. Used before nouns ('an earthy flavor') or after 'smell', 'taste' and 'be'. Do not confuse with 'earthly' (worldly, as in 'no earthly reason') or 'earthen' (made of earth, as in 'earthen pots')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a chef's hands at a wooden counter brushing soil off freshly harvested mushrooms and beets, a dirt-dusted cutting board in soft window light, rustic kitchen. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɝθi/"
       }
     },
     {
       "id": "09",
       "word": "rotten",
       "chinese": "腐烂的",
-      "ipa": "ˈrɑtən",
+      "ipa": "/ˈrɑʔn̩/",
       "image": "vocab/common-smells/09.webp",
       "analysis": {
-        "sense": "Decayed to the point of being soft, smelly, and inedible — fruit gone mushy and meat that bacteria have broken down.",
-        "definition": "Badly decayed and no longer eatable; also used figuratively for anything thoroughly bad, like a rotten day or a rotten deal.",
-        "examples": [
-          "The apples at the bottom of the bag were rotten.",
-          "A rotten egg smell filled the kitchen."
-        ],
-        "forms": [
-          "rottener",
-          "rottenest"
-        ],
-        "wordFamily": [
-          {
-            "word": "rot",
-            "pos": "verb",
-            "chinese": "腐烂"
-          },
-          {
-            "word": "rot",
-            "pos": "noun",
-            "chinese": "腐烂；腐败"
-          }
-        ],
-        "synonyms": [
-          "decayed",
-          "spoiled",
-          "putrid"
-        ],
-        "antonyms": [
-          "fresh",
-          "ripe",
-          "sound"
-        ],
-        "confusables": [
-          "written"
-        ],
-        "history": "源自古诺斯语 rotinn（腐烂的），与 rot 同根，经中古英语进入日常语汇；它是最古老、最直白的『烂』，后来引申到运气、天气、人的品行——烂到底的通用骂法。",
-        "mnemonic": "rot 是『烂』的动作，rotten 是烂完的状态：果子 rot 透了，就是 rotten。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'rotten' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，语气比 decayed 直白；rotten egg（臭鸡蛋）是标志性搭配。"
-        },
+        "translation": "腐烂的；腐臭的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音词尾是弱化的 /tən/，t 常读成闪音。",
+          "explanation": "Yes — 'rotten' is the everyday American word for decayed food and its smell; Americans also say 'spoiled' for food that has gone bad, and 'rotten' figuratively for anything awful.",
           "evidence": [
-            "美国人骂运气差说 rotten luck",
-            "儿童口语里 rotten egg 指最后一个跳进水里的人（游戏说法）"
+            "'Rotten eggs' is the standard comparison for the sulfur smell of a gas leak.",
+            "Americans say 'spoiled milk' rather than 'rotten milk', but 'rotten' for fruit, eggs and meat.",
+            "Figurative uses are common: 'a rotten day', 'spoiled rotten'."
           ]
         },
+        "terms": [
+          {
+            "term": "rotten",
+            "chinese": "腐烂的；腐臭的",
+            "ipa": "/ˈrɑtn̩/",
+            "originalMeaning": "Decayed by bacteria or fungi until soft, smelly and inedible. Informally, very bad or unpleasant.",
+            "synonyms": [
+              "spoiled",
+              "decayed",
+              "putrid",
+              "rancid"
+            ],
+            "antonyms": [
+              "fresh",
+              "ripe"
+            ],
+            "examples": [
+              "Throw out those potatoes; a couple of them are rotten.",
+              "Something in the fridge smells rotten."
+            ],
+            "historicalEvolution": "Middle English, from Old Norse rotinn 'decayed', related to the Old English verb rotian 'to rot'. The figurative sense of 'very bad' developed by the 16th century."
+          },
+          {
+            "term": "rotten egg smell",
+            "chinese": "臭鸡蛋味",
+            "ipa": "/ˈrɑtn̩ ˈɛɡ ˌsmɛl/",
+            "originalMeaning": "The sulfur odor of hydrogen sulfide; in American homes, a sign of a natural-gas leak because the gas company adds that smell.",
+            "synonyms": [
+              "sulfur smell"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you notice a rotten egg smell, leave the house and call the gas company.",
+              "The hot springs had a strong rotten egg smell."
+            ],
+            "historicalEvolution": "A common descriptive phrase; utilities add mercaptan, which smells like rotten eggs, to natural gas so leaks are noticed."
+          },
+          {
+            "term": "spoiled rotten",
+            "chinese": "被宠坏的",
+            "ipa": "/ˈspɔɪld ˈrɑtn̩/",
+            "originalMeaning": "Extremely spoiled by too much indulgence, said of children or pets. Here 'rotten' is an intensifier.",
+            "synonyms": [
+              "overindulged",
+              "pampered"
+            ],
+            "antonyms": [
+              "neglected"
+            ],
+            "examples": [
+              "Their grandkids are spoiled rotten.",
+              "Our dog is spoiled rotten; he sleeps on the couch with a heated blanket."
+            ],
+            "historicalEvolution": "Puns on the food sense of 'spoiled' and uses 'rotten' as an intensifier; it is a long-established informal phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɑ tən",
-          "fastIpa": "ˈrɑtən",
-          "notes": "重音在第一音节；ro 读 /rɑ/ 大口音，词尾 -ten 弱读 /tən/，t 在美式口语里常读成闪音。海报标音的元音字形失真，本卡已订正。"
+          "slowIpa": "/ˈrɑt.n̩/",
+          "fastIpa": "/ˈrɑʔn̩/",
+          "carefulSpeakerGuide": "ROT-ten: two syllables, stress on the first, with ɑ as in 'father'. The second syllable is a syllabic n: release the t straight into n through the nose, with no vowel between ('rah-tn', not 'rah-ten').",
+          "fastSpeechFeatures": [
+            "The t before syllabic n is usually a glottal stop: 'rah-ʔn'.",
+            "No vowel is pronounced in the second syllable."
+          ],
+          "intonationAndChunking": "It smells ROTten ↘; SPOILED ROTten ↘, with stress on both words.",
+          "keyDifference": "Use a glottal stop plus syllabic n; adding a full 'ten' sounds overly careful and foreign."
         },
-        "usageNotes": "rotten 是日常说『烂了』的主力词，水果、鸡蛋、肉都适用，rotten egg smell 就是臭鸡蛋味；它还可骂人品行差（a rotten person）和运气差（rotten luck）。海报标音把元音写成了 ɒ，本卡按美式 ɑ 订正。"
+        "grammar": {
+          "structure": "Adjective (gradable; past participle form)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "rotten",
+              "explanation": "Gradable: 'completely rotten', 'more rotten'. Before a noun or after 'be', 'go', 'smell': 'The apples went rotten.' The verb is 'rot' (rot, rotted, rotting); 'rotted' is the verb form, 'rotten' the adjective."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a person's hand holding a bruised, moldy, collapsing apple over a kitchen trash can, other spoiled fruit in a bowl nearby, natural daylight, realistic detail. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈrɑʔn̩/"
       }
     },
     {
       "id": "10",
       "word": "salty",
       "chinese": "咸的",
-      "ipa": "ˈsɔlti",
+      "ipa": "/ˈsɑɫti/",
       "image": "vocab/common-smells/10.webp",
       "analysis": {
-        "sense": "Tasting of salt.",
-        "definition": "Tasting of salt or containing a lot of salt.",
-        "examples": [
-          "The fries are way too salty — I need a glass of water.",
-          "The salty ocean air hit us as soon as we got out of the car."
-        ],
-        "forms": [
-          "saltier",
-          "saltiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "salt",
-            "pos": "noun",
-            "chinese": "盐"
-          },
-          {
-            "word": "saltiness",
-            "pos": "noun",
-            "chinese": "咸味"
-          },
-          {
-            "word": "salted",
-            "pos": "adjective",
-            "chinese": "加盐的；盐腌的"
-          }
-        ],
-        "synonyms": [
-          "briny"
-        ],
-        "antonyms": [
-          "bland",
-          "unsalted"
-        ],
-        "confusables": [
-          "savory"
-        ],
-        "history": "salty 就是 salt 加形容词后缀 -y：salt 来自古英语 sealt，源自原始日耳曼语 *saltom，与拉丁语 sal 同源（salary『薪水』、salad『沙拉』都和盐有关：古罗马士兵有买盐的津贴，沙拉本义是『加了盐的菜』）。salty 的字面义在 15 世纪中叶已见记载。",
-        "mnemonic": "salt 加个 y 尾巴：往菜里撒把盐，咸味立刻『立起来』——salty。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'salty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "餐桌上的日常词；但要注意它还有一个美式俚语义『输了不服气、气鼓鼓的』，说食物时靠语境区分。"
-        },
+        "translation": "咸的；带咸味的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "字面的『咸』义英美完全通用；它的俚语义『不服气』源自美国，但本卡只取字面义。",
+          "explanation": "Yes — 'salty' is the standard American word for tasting or smelling of salt, as in 'salty air' at the beach; in current slang it also means bitter or annoyed.",
           "evidence": [
-            "英美都说 too salty 形容菜太咸",
-            "俚语义 He's salty 是美式用法，不属本卡义项"
+            "Americans talk about 'salty sea air' and 'salty snacks'.",
+            "Restaurant reviews complain food is 'too salty'.",
+            "Slang 'salty' (annoyed, bitter), as in 'Why are you so salty?', is common among younger Americans and online."
           ]
         },
+        "terms": [
+          {
+            "term": "salty",
+            "chinese": "咸的；咸味的",
+            "ipa": "/ˈsɔlti/",
+            "originalMeaning": "Tasting or smelling of salt, or containing a lot of salt. In current casual slang, resentful or irritated, especially over something small.",
+            "synonyms": [
+              "briny",
+              "salted",
+              "savory"
+            ],
+            "antonyms": [
+              "sweet",
+              "unsalted",
+              "bland"
+            ],
+            "examples": [
+              "I love the salty smell of the ocean when we get to the beach.",
+              "These fries are way too salty."
+            ],
+            "historicalEvolution": "From 'salt', Old English sealt, plus -y, recorded from late Middle English. A sense of 'angry' appeared in 20th-century American slang, and the 'bitter, resentful' sense spread widely online in the 2010s."
+          },
+          {
+            "term": "salty air",
+            "chinese": "带咸味的海风",
+            "ipa": "/ˈsɔlti ˈɛr/",
+            "originalMeaning": "Air near the ocean that smells and feels of salt.",
+            "synonyms": [
+              "sea air",
+              "ocean breeze"
+            ],
+            "antonyms": [
+              "mountain air"
+            ],
+            "examples": [
+              "The salty air made my hair curly all weekend.",
+              "Bikes rust fast in the salty air near the coast."
+            ],
+            "historicalEvolution": "A common descriptive collocation; 'sea air' is an equally common alternative."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɔl ti",
-          "fastIpa": "ˈsɔlti",
-          "notes": "重音在第一音节；ɔ 是开口的『奥』音，美式里后面紧跟 l。海报标音带长音符号，本卡已规范。"
+          "slowIpa": "/ˈsɔl.ti/",
+          "fastIpa": "/ˈsɑɫti/",
+          "carefulSpeakerGuide": "SAL-ty: two syllables, stress on the first. The vowel is ɔ as in 'all' (or ɑ for speakers who merge them), then a dark l and a real t. Do not drop the l.",
+          "fastSpeechFeatures": [
+            "The l is dark before t.",
+            "The t after l is usually a real t, not a full flap, though some speakers soften it.",
+            "Merged speakers say /ˈsɑlti/."
+          ],
+          "intonationAndChunking": "WAY too SALty ↘; the SALty AIR ↘.",
+          "keyDifference": "Keep the dark l before t; 'saw-tee' without the l is a common error."
         },
-        "usageNotes": "区分 salty（咸，盐多的）和 savory（咸香/不甜，风味类别）：甜点之外的菜都可以叫 savory，但只有盐多的才叫 salty。气味语境里 salty smell 常指海边带盐味的空气。海报标音带长音符号，本卡按美式规范为 ˈsɔlti。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "salty",
+              "explanation": "Gradable: saltier, saltiest. Common with 'too' and after 'taste', 'smell', 'be'. In the slang sense it is predicative and often followed by 'about': 'He's still salty about losing.' 'Salted' means salt was added ('salted butter')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of a woman standing on a breezy beach boardwalk at sunrise, eyes closed, breathing in the sea air, waves and sea spray behind her, warm natural light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsɑɫti/"
       }
     },
     {
       "id": "11",
       "word": "minty",
       "chinese": "薄荷的",
-      "ipa": "ˈmɪnti",
+      "ipa": "/ˈmɪni/",
       "image": "vocab/common-smells/11.webp",
       "analysis": {
-        "sense": "Smelling or tasting like mint — cool, fresh, and clean.",
-        "definition": "Having the cool, fresh flavor or scent of mint leaves, as in toothpaste, gum, or mint tea.",
-        "examples": [
-          "The toothpaste leaves a minty taste for hours.",
-          "She sipped minty iced tea on the porch."
-        ],
-        "forms": [
-          "mintier",
-          "mintiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "mint",
-            "pos": "noun",
-            "chinese": "薄荷"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "minty 由 mint 加 -y 构成；mint 经古法语、拉丁语 mentha 来自希腊语 mínthē，薄荷在地中海沿岸用了几千年，清凉感一直是它的名片。",
-        "mnemonic": "mint（薄荷）加 y：嚼一片薄荷叶，嘴里凉丝丝——minty。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'minty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词，牙膏、口香糖、茶饮广告里到处是它，语气清爽正面。"
-        },
+        "translation": "薄荷味的；清凉的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国牙膏广告的 minty fresh 是家喻户晓的固定说法。",
+          "status": "american",
+          "explanation": "Yes — 'minty' is the usual casual American word for a mint smell or taste, and 'minty fresh' is a familiar advertising phrase for toothpaste and gum.",
           "evidence": [
-            "美国牙膏文案常用 minty fresh",
-            "口香糖包装常标 minty flavor"
+            "Toothpaste and gum ads in the US describe 'minty fresh breath'.",
+            "Americans say 'minty' for a smell or flavor and 'mint' as a noun modifier ('mint chocolate chip').",
+            "Collectors' slang 'mint condition' is a different sense of 'mint' (coin factory)."
           ]
         },
+        "terms": [
+          {
+            "term": "minty",
+            "chinese": "薄荷味的",
+            "ipa": "/ˈmɪnti/",
+            "originalMeaning": "Smelling or tasting of mint, with its cool, clean, fresh sensation. Informal and positive.",
+            "synonyms": [
+              "pepperminty",
+              "cool",
+              "fresh"
+            ],
+            "antonyms": [
+              "stale"
+            ],
+            "examples": [
+              "This lip balm has a nice minty tingle.",
+              "The tea smelled so minty it cleared my sinuses."
+            ],
+            "historicalEvolution": "From 'mint', Old English minte, from Latin mentha and Greek minthē, plus -y. The adjective is mainly a 20th-century formation."
+          },
+          {
+            "term": "minty fresh",
+            "chinese": "薄荷般清新的",
+            "ipa": "/ˈmɪnti ˈfrɛʃ/",
+            "originalMeaning": "Clean and fresh with the cool taste or smell of mint, typically of breath. A familiar phrase from toothpaste and gum advertising, often used jokingly.",
+            "synonyms": [
+              "fresh",
+              "clean-smelling"
+            ],
+            "antonyms": [
+              "stale",
+              "garlicky"
+            ],
+            "examples": [
+              "Chew this gum and your breath will be minty fresh.",
+              "After brushing my teeth I felt minty fresh and ready for the interview."
+            ],
+            "historicalEvolution": "Popularized by 20th-century American toothpaste and chewing-gum advertising, which paired 'minty' with 'fresh' as a selling point."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɪn ti",
-          "fastIpa": "ˈmɪnti",
-          "notes": "重音在第一音节；t 在美式口语里常弱化成闪音，听起来接近 /ˈmɪndi/，但标音仍写 t。海报标音正确。"
+          "slowIpa": "/ˈmɪn.ti/",
+          "fastIpa": "/ˈmɪni/",
+          "carefulSpeakerGuide": "MIN-ty: two syllables, stress on the first. Short ɪ as in 'sit', then n and t. Carefully, the t is clear; in casual American speech it often disappears after n.",
+          "fastSpeechFeatures": [
+            "After n, t is often dropped in casual speech: 'minty' sounds like 'minny', as in 'twenty' → 'twenny'.",
+            "In 'minty fresh', both words are stressed with no pause."
+          ],
+          "intonationAndChunking": "MINty FRESH ↘, with level stress on both and a fall at the end.",
+          "keyDifference": "Keep ɪ short; you can drop the t in casual speech, but never lengthen the vowel to 'meen-tee'."
         },
-        "usageNotes": "minty 强调薄荷的清凉感，不等于『甜的』：minty gum 可以无糖。海报 gloss 与本卡一致，气味和味道都适用。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "minty",
+              "explanation": "Gradable: mintier, mintiest. Before nouns ('a minty taste') or after 'smell', 'taste' ('It tastes minty'). For a flavor name, Americans use the noun 'mint' instead: 'mint ice cream', 'mint tea', not 'minty tea' as a product name."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young man in a bright bathroom smiling after brushing his teeth, holding a toothbrush, with a pot of fresh mint leaves on the sink counter, clean morning window light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmɪni/"
       }
     },
     {
       "id": "12",
       "word": "vanilla",
       "chinese": "香草味的",
-      "ipa": "vəˈnɪlə",
+      "ipa": "/vəˈnɪlə/",
       "image": "vocab/common-smells/12.webp",
       "analysis": {
-        "sense": "The sweet, warm flavor and scent from vanilla beans, used in desserts, coffee, and perfume.",
-        "definition": "A flavoring made from the pods of a tropical orchid; as an adjective it means flavored with vanilla, and in slang, plain and ordinary.",
-        "examples": [
-          "Add a teaspoon of vanilla extract to the batter.",
-          "She ordered a vanilla latte with oat milk."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "vanillin",
-            "pos": "noun",
-            "chinese": "香兰素"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "manila"
-        ],
-        "history": "vanilla 源自西班牙语 vainilla，字面是『小豆荚』，是 vaina（豆荚、刀鞘）的指小形式——香草荚细长如小鞘，名字就这么来的。",
-        "mnemonic": "va-nilla 小豆荚：甜暖的香草香，就是 vanilla。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'vanilla' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词，食物饮品里高频；俚语义『平平无奇』也常见于口语。"
-        },
+        "translation": "香草；香草味",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；vanilla extract 和 vanilla latte 是美国超市与咖啡馆的日常说法。",
+          "explanation": "Yes — 'vanilla' is the standard American word for the flavor and scent from vanilla beans, and here it means the bean flavor, not herbs in general. In slang it also means plain or conventional.",
           "evidence": [
-            "美国超市烘焙区常备 vanilla extract",
-            "咖啡馆菜单 vanilla latte 是经典款"
+            "Vanilla is a top-selling ice cream flavor in the US, and candles, lotions and coffee drinks are sold in 'vanilla'.",
+            "Recipes call for 'vanilla extract' (often just 'vanilla').",
+            "Slang 'vanilla' (ordinary, unadventurous) is common in tech and everyday talk: 'vanilla JavaScript'."
           ]
         },
+        "terms": [
+          {
+            "term": "vanilla",
+            "chinese": "香草；香草味的",
+            "ipa": "/vəˈnɪlə/",
+            "originalMeaning": "The sweet, warm flavor and scent from the cured pods of a tropical orchid; as an adjective, flavored or scented with it. Slang: plain, standard.",
+            "synonyms": [
+              "vanilla bean",
+              "vanilla-scented"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The whole house smells like vanilla when she bakes sugar cookies.",
+              "I'll have a vanilla latte with oat milk."
+            ],
+            "historicalEvolution": "From Spanish vainilla 'little pod', a diminutive of vaina 'sheath', from Latin vagina 'sheath'. It entered English in the 17th century; the 'plain, ordinary' sense arose in the late 20th century."
+          },
+          {
+            "term": "vanilla extract",
+            "chinese": "香草精",
+            "ipa": "/vəˈnɪlə ˈɛkˌstrækt/",
+            "originalMeaning": "A liquid flavoring made by soaking vanilla beans in alcohol, a staple of American baking. 'Imitation vanilla' is the cheaper synthetic version.",
+            "synonyms": [
+              "vanilla essence",
+              "vanilla flavoring"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add a teaspoon of vanilla extract to the batter.",
+              "Pure vanilla extract costs more, but it tastes noticeably better."
+            ],
+            "historicalEvolution": "'Extract' as a noun for a concentrated preparation dates from the 17th century. 'Vanilla essence' is the more British term."
+          },
+          {
+            "term": "plain vanilla",
+            "chinese": "普通的；最基本的",
+            "ipa": "/ˌpleɪn vəˈnɪlə/",
+            "originalMeaning": "Ordinary and basic, without extra features or anything special. Figurative, from vanilla being the default ice cream flavor.",
+            "synonyms": [
+              "basic",
+              "standard",
+              "no-frills"
+            ],
+            "antonyms": [
+              "fancy",
+              "customized",
+              "exotic"
+            ],
+            "examples": [
+              "We went with a plain vanilla checking account with no fees.",
+              "The phone is pretty plain vanilla, but it does everything I need."
+            ],
+            "historicalEvolution": "American usage from the late 20th century, based on vanilla being the most basic ice cream flavor; widely used in finance and tech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "və ˈnɪ lə",
-          "fastIpa": "vəˈnɪlə",
-          "notes": "重音在第二音节；va 弱读 /və/，nilla 读 /nɪlə/。海报标音正确，本卡规范重音符号。"
+          "slowIpa": "/və.ˈnɪl.ə/",
+          "fastIpa": "/vəˈnɪlə/",
+          "carefulSpeakerGuide": "va-NIL-la: three syllables, stress on the second. Start with v (upper teeth on lower lip, not w), a weak schwa, then 'NIL' with short ɪ and a clear l, and a final schwa.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a quick /və/.",
+            "The final a is a weak schwa, not 'ah'."
+          ],
+          "intonationAndChunking": "a vaNILla LATte ↘; PLAIN vaNILla ↘.",
+          "keyDifference": "Use a real v and stress the middle syllable; 'WAH-nee-la' with w and first-syllable stress is a common error."
         },
-        "usageNotes": "vanilla 作形容词是『香草味的』；俚语 plain vanilla 指平平无奇、没花样。⚠️ 海报 gloss 印作「香草的」，本卡已订正为「香草味的」。"
+        "grammar": {
+          "structure": "Uncountable noun (also an attributive adjective)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "vanilla",
+              "explanation": "Uncountable for the flavor ('a hint of vanilla'), but countable when ordering ('two vanillas, please'). As a modifier before a noun: 'vanilla ice cream', 'vanilla candle'. The slang adjective is usually predicative: 'Their wedding was pretty vanilla.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up on a kitchen counter of a baker splitting a dark vanilla bean pod with a knife beside a bowl of cookie dough and a small bottle of extract, warm golden window light, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/vəˈnɪlə/"
       }
     },
     {
       "id": "13",
       "word": "rubbery",
       "chinese": "橡胶味的",
-      "ipa": "ˈrʌbɚi",
+      "ipa": "/ˈrʌbri/",
       "image": "vocab/common-smells/13.webp",
       "analysis": {
-        "sense": "Smelling, tasting, or feeling like rubber — like new tires, or eggs cooked until they bounce.",
-        "definition": "Like rubber in odor, flavor, or texture; overcooked eggs, squid, and cheese are called rubbery when they turn tough and elastic.",
-        "examples": [
-          "New tires give the garage a rubbery smell.",
-          "Don't overcook the eggs or they'll turn rubbery."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "rubber",
-            "pos": "noun",
-            "chinese": "橡胶"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "robbery"
-        ],
-        "history": "rubbery 由 rubber 加 -y 构成；rubber 本义是『擦子』——天然橡胶最初是用来擦铅笔字迹的，后来才成为这种材料的总名。",
-        "mnemonic": "rubber（橡胶）加 y：新轮胎的味道、老鸡蛋的口感，都是 rubbery。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'rubbery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语词，说气味和食物口感都直白好懂，带一点嫌弃语气。"
-        },
+        "translation": "橡胶味的；有橡胶感的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食谱警告鸡蛋过火时常用 rubbery eggs。",
+          "explanation": "Yes — 'rubbery' is natural American English, but it is used more often for texture (tough, chewy, bouncy food) than for smell; for odor Americans usually say something 'smells like rubber' or 'like burning rubber'.",
           "evidence": [
-            "美国食谱常用 rubbery 形容过火的鸡蛋和鱿鱼",
-            "汽车用品文案用 rubbery smell 指新胎味"
+            "Food complaints often use it for texture: 'rubbery chicken', 'rubbery eggs', 'rubbery calamari'.",
+            "For smell, 'a rubbery smell' or 'it smells like new tires' are both heard, especially of new shoes, mats or toys.",
+            "Wine tasters occasionally use 'rubbery' as a fault note."
           ]
         },
+        "terms": [
+          {
+            "term": "rubbery",
+            "chinese": "橡胶味的；像橡胶的",
+            "ipa": "/ˈrʌbəri/",
+            "originalMeaning": "Like rubber in smell, taste or texture; of food, tough and elastic from overcooking. Usually a complaint.",
+            "synonyms": [
+              "chewy",
+              "tough",
+              "elastic"
+            ],
+            "antonyms": [
+              "tender",
+              "crisp"
+            ],
+            "examples": [
+              "The new yoga mat had a strong rubbery smell for the first week.",
+              "The shrimp turned rubbery because I left them in the pan too long."
+            ],
+            "historicalEvolution": "From 'rubber' plus -y. 'Rubber' was named in the 18th century because the material could rub out pencil marks, a use credited to Joseph Priestley in 1770."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrʌ bɚ i",
-          "fastIpa": "ˈrʌbɚi",
-          "notes": "重音在第一音节；词尾 -bery 读 /bɚi/，中间是儿化弱音 ɚ。海报标音把 ɚ 写成了 ər，本卡按美式规范。"
+          "slowIpa": "/ˈrʌb.ə.ri/",
+          "fastIpa": "/ˈrʌbri/",
+          "carefulSpeakerGuide": "RUB-ber-y: three syllables carefully, stress on the first. Start with an American r (lips rounded, tongue not touching), ʌ as in 'cup', then a weak syllable and a final i.",
+          "fastSpeechFeatures": [
+            "The middle syllable often collapses: 'rubbery' becomes two syllables, /ˈrʌbri/.",
+            "The b is voiced and lightly released into the r."
+          ],
+          "intonationAndChunking": "a STRONG RUBbery SMELL ↘; the SHRIMP turned RUBbery ↘.",
+          "keyDifference": "Start with a real American r, not l: 'lubbery' is a frequent Chinese-speaker slip."
         },
-        "usageNotes": "rubbery 两头用：气味像新轮胎，口感像橡皮筋一样老韧。别和 robbery（抢劫）混，读音相近意思无关。海报 gloss『橡胶味的』准确。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "rubbery",
+              "explanation": "Gradable: 'a bit rubbery', 'more rubbery'. Common after 'turn', 'get', 'be' for food ('The eggs got rubbery'). For smell, the noun phrase 'smell like rubber' is often more natural than 'smell rubbery'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman in a bright living room unrolling a brand-new black yoga mat and leaning back with a slightly wrinkled nose, as if noticing its smell, soft daylight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈrʌbri/"
       }
     },
     {
       "id": "14",
       "word": "metallic",
       "chinese": "金属味的",
-      "ipa": "məˈtælɪk",
+      "ipa": "/məˈtælɪk/",
       "image": "vocab/common-smells/14.webp",
       "analysis": {
-        "sense": "Having a smell or taste like metal — like coins, blood, or water from old pipes.",
-        "definition": "Like metal in flavor or odor: a sharp, tinny taste in the mouth or a coin-like smell on the hands.",
-        "examples": [
-          "After the dentist visit, I had a metallic taste in my mouth.",
-          "The water from the old pipes smelled metallic."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "metal",
-            "pos": "noun",
-            "chinese": "金属"
-          }
-        ],
-        "synonyms": [
-          "tinny"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "metallic 由 metal 加 -ic 构成；metal 经法语、拉丁语来自希腊语 métallon（矿、金属），本义是『从矿里挖出来的东西』。",
-        "mnemonic": "metal（金属）加 ic：嘴里像含了硬币的味道，就是 metallic。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'metallic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，水质说明、医疗问诊、品酒里都用；日常说硬币味、血腥味也靠它。"
-        },
+        "translation": "金属味的；有金属气味的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国医疗与水质资料里 metallic taste 是标准症状说法。",
+          "explanation": "Yes — 'metallic' is the standard American word for a smell or taste like metal, as in 'a metallic taste in my mouth'.",
           "evidence": [
-            "美国诊所问诊常问 metallic taste",
-            "水质报告用 metallic odor 描述管道味"
+            "Health sites discuss a 'metallic taste in the mouth' as a side effect of medication or pregnancy.",
+            "Americans say blood and old coins smell 'metallic'.",
+            "It also describes color and sound: 'metallic silver paint', 'a metallic clang'."
           ]
         },
+        "terms": [
+          {
+            "term": "metallic",
+            "chinese": "金属味的；金属的",
+            "ipa": "/məˈtælɪk/",
+            "originalMeaning": "Having a smell or taste like metal, such as coins, blood or water from old pipes. Also of metal, or shiny like metal.",
+            "synonyms": [
+              "tinny",
+              "coppery",
+              "iron-like"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The tap water has a slightly metallic taste in this old building.",
+              "My hands smelled metallic after counting all those coins."
+            ],
+            "historicalEvolution": "Late Middle English, via Latin metallicus from Greek metallikos, from metallon 'mine, metal'."
+          },
+          {
+            "term": "metallic taste",
+            "chinese": "金属味（口中）",
+            "ipa": "/məˈtælɪk ˈteɪst/",
+            "originalMeaning": "A sour, coin-like taste in the mouth, often a side effect of medicine, illness or pregnancy.",
+            "synonyms": [
+              "coppery taste",
+              "bitter taste"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The antibiotics left a metallic taste in my mouth for days.",
+              "Some people notice a metallic taste early in pregnancy."
+            ],
+            "historicalEvolution": "A standard medical and everyday collocation; the medical name for altered taste is 'dysgeusia'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mə ˈtæ lɪk",
-          "fastIpa": "məˈtælɪk",
-          "notes": "重音在第二音节；me 弱读 /mə/，tal 读 /tæl/ 嘴巴张开。海报标音正确，本卡规范重音符号。"
+          "slowIpa": "/mə.ˈtæl.ɪk/",
+          "fastIpa": "/məˈtælɪk/",
+          "carefulSpeakerGuide": "me-TAL-lic: three syllables, stress on the second. Weak schwa first, then 'TAL' with æ of 'cat' and an aspirated t, then a short 'ik'. Do not stress the first syllable like 'metal'.",
+          "fastSpeechFeatures": [
+            "The t is not flapped here because it begins the stressed syllable.",
+            "The first syllable is a quick /mə/."
+          ],
+          "intonationAndChunking": "a meTALlic TASTE ↘ in my MOUTH ↘.",
+          "keyDifference": "Move the stress from 'METal' to 'meTALlic'; learners often keep the stress of the root word."
         },
-        "usageNotes": "《触感》主题另有 metallic，取『金属般的』触感与光泽义；本卡取气味与味觉义『金属味的』，两条靠语境区分。海报 gloss 与本卡一致。"
+        "grammar": {
+          "structure": "Adjective (mostly non-gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "metallic",
+              "explanation": "Used before nouns ('a metallic smell') or after 'smell', 'taste', 'be'. Can be softened with 'slightly' or 'a bit'. Spelled with double l; derived from 'metal', whose stress moves in this form."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a man in an old apartment kitchen sipping a glass of tap water and grimacing slightly, an older chrome faucet behind him, natural afternoon window light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/məˈtælɪk/"
       }
     },
     {
       "id": "15",
       "word": "pungent",
       "chinese": "刺鼻的",
-      "ipa": "ˈpʌndʒənt",
+      "ipa": "/ˈpʌndʒənt/",
       "image": "vocab/common-smells/15.webp",
       "analysis": {
-        "sense": "Having a strong, sharp smell or taste that stings the nose.",
-        "definition": "Strong and sharp in smell or flavor, like raw onion, garlic, or aged cheese — powerful enough to make your eyes water.",
-        "examples": [
-          "Chopping onions releases a pungent smell.",
-          "The pungent cheese divided the whole table."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pungency",
-            "pos": "noun",
-            "chinese": "辛辣刺鼻的程度"
-          }
-        ],
-        "synonyms": [
-          "sharp",
-          "strong-smelling"
-        ],
-        "antonyms": [
-          "mild",
-          "faint"
-        ],
-        "confusables": [
-          "poignant"
-        ],
-        "history": "源自拉丁语 pungere（刺、扎），和 puncture（刺穿）同根；pungent 的气味就是能『扎』鼻子的那种。",
-        "mnemonic": "pungent 里藏着『刺』：洋葱一切开，气味直扎鼻子——pungent。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'pungent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式，比 strong-smelling 更书面；食品和新闻描写里都常见。"
-        },
+        "translation": "刺鼻的；辛辣的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美食写作里 pungent aroma / pungent cheese 是标准说法。",
+          "explanation": "Yes — 'pungent' is standard American English, slightly formal or descriptive, for a strong sharp smell or taste; casual speech uses 'strong' or 'really strong-smelling'.",
           "evidence": [
-            "美国食谱常用 pungent 形容洋葱大蒜",
-            "奶酪介绍里 pungent 是强度等级词"
+            "Food writers describe garlic, onions, kimchi and blue cheese as 'pungent'.",
+            "News reports describe 'a pungent odor' from chemical spills or skunks.",
+            "It is not always negative; cooks use it neutrally for strong flavors."
           ]
         },
+        "terms": [
+          {
+            "term": "pungent",
+            "chinese": "刺鼻的；辛辣的",
+            "ipa": "/ˈpʌndʒənt/",
+            "originalMeaning": "Having a strong, sharp smell or taste that stings the nose or tongue, like raw garlic, onion or vinegar. Figuratively, sharply biting in criticism or wit.",
+            "synonyms": [
+              "strong",
+              "sharp",
+              "acrid",
+              "tangy"
+            ],
+            "antonyms": [
+              "mild",
+              "bland",
+              "faint"
+            ],
+            "examples": [
+              "The pungent smell of kimchi filled the whole fridge.",
+              "Blue cheese is too pungent for some kids."
+            ],
+            "historicalEvolution": "Late 16th century, from Latin pungent-, 'pricking', present participle of pungere 'to prick', the same root as 'puncture' and 'point'."
+          },
+          {
+            "term": "pungent odor",
+            "chinese": "刺鼻的气味",
+            "ipa": "/ˈpʌndʒənt ˈoʊdɚ/",
+            "originalMeaning": "A strong, sharp smell, often from chemicals, animals or strong food. Typical of news and descriptive writing.",
+            "synonyms": [
+              "strong smell",
+              "acrid smell",
+              "stench"
+            ],
+            "antonyms": [
+              "faint smell"
+            ],
+            "examples": [
+              "Residents reported a pungent odor coming from the factory.",
+              "A skunk sprayed under the porch, and the pungent odor lasted for days."
+            ],
+            "historicalEvolution": "A frequent collocation using American spelling 'odor' (British 'odour')."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpʌn dʒənt",
-          "fastIpa": "ˈpʌndʒənt",
-          "notes": "重音在第一音节；pun 读 /pʌn/，gent 弱读 /dʒənt/，中间是 /dʒ/ 不是 /ɡ/。海报标音正确，本卡规范重音符号。"
+          "slowIpa": "/ˈpʌn.dʒənt/",
+          "fastIpa": "/ˈpʌndʒənt/",
+          "carefulSpeakerGuide": "PUN-gent: two syllables, stress on the first. ʌ as in 'cup', then dʒ as in 'jam' (the g is soft), a weak schwa and a final t. Do not say 'pun-gant' with a hard g.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to /dʒənt/.",
+            "Final t is often unreleased: 'pun-jun'."
+          ],
+          "intonationAndChunking": "the PUNgent SMELL of KIMchi ↘.",
+          "keyDifference": "Use the soft g (dʒ); a hard g turns it into a non-word."
         },
-        "usageNotes": "pungent 不等于臭：它强调刺鼻、辛辣的强度，洋葱和好奶酪都 pungent。与 spicy 分开：spicy 多指辣味，pungent 多指气味冲击。别和 poignant（令人心酸的）混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "pungent",
+              "explanation": "Gradable: 'very pungent', 'more pungent'. Before nouns ('a pungent cheese') or after 'be', 'smell'. Noun: 'pungency'. It describes the smell or the thing, not the person smelling it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a home cook chopping raw garlic and red onion on a wooden cutting board, eyes squinting and watering slightly, warm kitchen light, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpʌndʒənt/"
       }
     },
     {
       "id": "16",
       "word": "fresh",
       "chinese": "新鲜的",
-      "ipa": "frɛʃ",
+      "ipa": "/frɛʃ/",
       "image": "vocab/common-smells/16.webp",
       "analysis": {
-        "sense": "Recently picked, made, or prepared; not spoiled, with a clean, natural taste.",
-        "definition": "Recently made, picked or prepared; not stale, spoiled or preserved, and still full of natural flavor.",
-        "examples": [
-          "We bought fresh vegetables at the farmers market this morning.",
-          "Nothing beats the smell of fresh bread out of the oven."
-        ],
-        "forms": [
-          "fresher",
-          "freshest"
-        ],
-        "wordFamily": [
-          {
-            "word": "freshness",
-            "pos": "noun",
-            "chinese": "新鲜度"
-          },
-          {
-            "word": "freshen",
-            "pos": "verb",
-            "chinese": "使新鲜； freshen up 洗漱一番"
-          },
-          {
-            "word": "freshly",
-            "pos": "adverb",
-            "chinese": "刚刚……地"
-          }
-        ],
-        "synonyms": [
-          "freshly picked",
-          "just-made"
-        ],
-        "antonyms": [
-          "stale",
-          "spoiled",
-          "rotten"
-        ],
-        "confusables": [
-          "refresh"
-        ],
-        "history": "fresh 来自古英语 fersc，本义指水『不咸的、纯净的』，源自原始日耳曼语 *friskaz（词形经历过音位换位）；它和意大利语、西班牙语的 fresco 同源。『新鲜』义由『纯净未掺杂』一步步扩展到食物刚采摘、空气清新等用法。",
-        "mnemonic": "fresh 的 fr 像清晨的风一吹：刚摘的菜叶上还挂着水珠，就是 fresh。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'fresh' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "买菜、点餐、夸食材的日常高频词；口语里还有『没大没小』的俚语义（Don't get fresh with me），靠语境区分。"
-        },
+        "translation": "清新的；新鲜的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式发音的元音是 ɛ，拼写英美一致。",
+          "explanation": "Yes — 'fresh' is the everyday American word for a clean, pleasant smell (fresh laundry, fresh air) and for food that is recently made or picked.",
           "evidence": [
-            "英美都说 fresh produce（新鲜农产品）",
-            "freshman 等派生词英美拼写一致"
+            "Detergents and air fresheners advertise a 'fresh scent' or 'fresh linen' smell.",
+            "Bakeries and menus use 'fresh-baked' and 'fresh out of the oven'.",
+            "'Fresh air' is the standard phrase for clean outdoor air."
           ]
         },
+        "terms": [
+          {
+            "term": "fresh",
+            "chinese": "清新的；新鲜的",
+            "ipa": "/frɛʃ/",
+            "originalMeaning": "Smelling clean and pleasant, like clean laundry or outdoor air; of food, recently made, picked or prepared and not stale or spoiled.",
+            "synonyms": [
+              "clean",
+              "crisp",
+              "just-made"
+            ],
+            "antonyms": [
+              "stale",
+              "musty",
+              "rotten"
+            ],
+            "examples": [
+              "I love how the sheets smell fresh right out of the dryer.",
+              "Nothing beats fresh bread from the bakery down the street."
+            ],
+            "historicalEvolution": "Old English fersc meant 'not salty' (of water) and 'not preserved', later reinforced by Old French freis, fresche. The clean-smell sense grew from the idea of 'new, not stale'."
+          },
+          {
+            "term": "fresh air",
+            "chinese": "新鲜空气",
+            "ipa": "/ˈfrɛʃ ˈɛr/",
+            "originalMeaning": "Clean, cool outdoor air, as opposed to stuffy indoor air. Often used in 'get some fresh air'.",
+            "synonyms": [
+              "clean air",
+              "the outdoors"
+            ],
+            "antonyms": [
+              "stale air",
+              "stuffy air"
+            ],
+            "examples": [
+              "Let's open a window and get some fresh air in here.",
+              "The kids need fresh air, so let's go to the park."
+            ],
+            "historicalEvolution": "An old collocation in English; 'a breath of fresh air' later became a figurative phrase for a welcome change."
+          },
+          {
+            "term": "fresh-baked",
+            "chinese": "刚出炉的",
+            "ipa": "/ˈfrɛʃ ˈbeɪkt/",
+            "originalMeaning": "Recently baked and still warm or at its best; used of bread, cookies and pastries. Common on American menus and signs.",
+            "synonyms": [
+              "freshly baked",
+              "warm from the oven",
+              "fresh out of the oven"
+            ],
+            "antonyms": [
+              "day-old",
+              "stale"
+            ],
+            "examples": [
+              "The whole office smelled like fresh-baked cookies.",
+              "They sell fresh-baked croissants every morning until ten."
+            ],
+            "historicalEvolution": "A compound adjective using 'fresh' as an adverb, a pattern also seen in 'fresh-cut flowers'; 'freshly baked' is the more formal equivalent."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "frɛʃ",
-          "fastIpa": "frɛʃ",
-          "notes": "单音节；ɛ 是开口的『埃』音，不要读成长音；结尾 ʃ 是『嘘』音，舌尖不要碰上齿。海报标音漏掉了词尾的 ʃ 且把 ɛ 写成了 e，本卡已按美式 frɛʃ 订正。"
+          "slowIpa": "/ˈfrɛʃ/",
+          "fastIpa": "/frɛʃ/",
+          "carefulSpeakerGuide": "FRESH: one syllable, f-r cluster with no vowel between, the e of 'bed', and a long ʃ at the end with rounded lips.",
+          "fastSpeechFeatures": [
+            "In 'fresh air', the ʃ links into the vowel: 'fre-shair'.",
+            "In 'fresh-baked', the -ed is /t/: 'fresh-bakt'."
+          ],
+          "intonationAndChunking": "get some FRESH AIR ↘; FRESH-baked COOKies ↘.",
+          "keyDifference": "Start with an f-r cluster without an extra vowel, and keep ʃ (rounded lips), not s."
         },
-        "usageNotes": "搭配：fresh produce、fresh out of the oven；反义要分清：面包不新鲜是 stale，牛奶肉类变质是 spoiled/rotten，别都说成 not fresh。《礼貌骂人》主题另有 fresh 的俚语义『没大没小的、放肆的』（Don't get fresh with me），与本条的新鲜义不同，两条不要互相替换。注意别和 refresh（提神；刷新）混，词形相近但意思不同。⚠️ 海报标音漏了词尾音，本卡已订正，fresh 读 frɛʃ。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "fresh",
+              "explanation": "Gradable: fresher, freshest. Before nouns or after 'smell', 'taste', 'be', 'stay', 'keep': 'This keeps bread fresh.' The adverb 'freshly' goes before participles ('freshly cut grass'), while 'fresh' alone forms compounds ('fresh-squeezed')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman pulling warm white sheets out of a dryer and holding them up to her face with a contented smile, bright laundry room with sunlight through a window. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/frɛʃ/"
       }
     },
     {
       "id": "17",
       "word": "yeasty",
       "chinese": "酵母味的",
-      "ipa": "ˈjisti",
+      "ipa": "/ˈjisti/",
       "image": "vocab/common-smells/17.webp",
       "analysis": {
-        "sense": "Smelling or tasting like yeast — warm, bready, and fermented, like rising dough or beer.",
-        "definition": "Having the aroma or flavor of yeast, as in fresh bread, pizza dough, or certain beers.",
-        "examples": [
-          "The bakery air was warm and yeasty.",
-          "This ale has a yeasty, bready finish."
-        ],
-        "forms": [
-          "yeastier",
-          "yeastiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "yeast",
-            "pos": "noun",
-            "chinese": "酵母"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "yeasty 由 yeast 加 -y 构成；yeast 来自古英语 gist，本义是『泡沫』——发酵时冒泡的样子，就是酵母得名的由来。",
-        "mnemonic": "yeast（酵母）加 y：面团发酵冒泡的暖香，就是 yeasty。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'yeasty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "烘焙与酿酒的中性品鉴词，日常说面包香也能用，多为褒义。"
-        },
+        "translation": "酵母味的；发酵味的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国精酿啤酒品鉴里 yeasty aroma 是标准描述词。",
+          "explanation": "Yes — 'yeasty' is natural American English for the warm, bready, slightly sour smell of yeast; it is common in baking and beer talk.",
           "evidence": [
-            "美国酒厂介绍常用 yeasty 形容比利时风格啤酒",
-            "烘焙食谱用 yeasty smell 判断发酵状态"
+            "Home bakers describe rising dough as smelling 'yeasty'.",
+            "Beer and champagne reviews use 'yeasty' or 'bready' as tasting notes.",
+            "Too much yeast can make bread taste unpleasantly 'yeasty', a common baking complaint."
           ]
         },
+        "terms": [
+          {
+            "term": "yeasty",
+            "chinese": "酵母味的",
+            "ipa": "/ˈjisti/",
+            "originalMeaning": "Smelling or tasting of yeast: warm, bready and slightly sour, like rising dough or some beers. Neutral or positive in baking; negative if too strong.",
+            "synonyms": [
+              "bready",
+              "doughy",
+              "fermented"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kitchen smelled warm and yeasty while the dough was rising.",
+              "This bread tastes too yeasty; I think I used double the yeast."
+            ],
+            "historicalEvolution": "From 'yeast', Old English gist, plus -y. In the 19th century it could also mean frothy or unsettled; the smell and taste sense is the one used today."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈji sti",
-          "fastIpa": "ˈjisti",
-          "notes": "重音在第一音节；yea 读 /ji/ 长音一滑到底。海报标音带长音符号，本卡按美式去掉。"
+          "slowIpa": "/ˈjis.ti/",
+          "fastIpa": "/ˈjisti/",
+          "carefulSpeakerGuide": "YEAS-ty: two syllables, stress on the first. Start with a firm y glide (j) before the long 'ee'; do not drop it, or it sounds like 'east-y'. The t after s is a real unaspirated t.",
+          "fastSpeechFeatures": [
+            "The t stays a t after s; it is not flapped.",
+            "The initial j is short but must be heard."
+          ],
+          "intonationAndChunking": "WARM and YEASty ↘; it TASTES too YEASty ↘.",
+          "keyDifference": "Pronounce the initial y clearly; 'yeast' versus 'east' is a real contrast."
         },
-        "usageNotes": "yeasty 多是发酵的暖香，褒义居多；过重则像面团没发好。与 sourdough 的酸味分开：yeasty 是酵母香，不是酸。海报 gloss『酵母味的』准确。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "yeasty",
+              "explanation": "Gradable: yeastier, yeastiest. Used after 'smell', 'taste', 'be' or before nouns ('a yeasty aroma'). Related nouns: 'yeast' (uncountable for baking yeast) and 'yeastiness'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a home baker's floured hands lifting a cloth off a bowl of puffy risen bread dough on a wooden counter, warm morning light through a kitchen window, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈjisti/"
       }
     },
     {
       "id": "18",
       "word": "woody",
       "chinese": "木质的",
-      "ipa": "ˈwʊdi",
+      "ipa": "/ˈwʊɾi/",
       "image": "vocab/common-smells/18.webp",
       "analysis": {
-        "sense": "Smelling like wood — cedar, sandalwood, or a forest after rain.",
-        "definition": "Having the warm, dry aroma of wood, a classic note in colognes, perfumes, and oak-aged wines.",
-        "examples": [
-          "He wears a woody cologne with cedar and vetiver.",
-          "The wine picked up woody notes from the oak barrel."
-        ],
-        "forms": [
-          "woodier",
-          "woodiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "wood",
-            "pos": "noun",
-            "chinese": "木头；木材"
-          },
-          {
-            "word": "woodiness",
-            "pos": "noun",
-            "chinese": "木质气息"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "wooly"
-        ],
-        "history": "woody 由 wood（古英语 wudu）加 -y 构成；从『多树的』引申到『木头气息的』，是香水业把森林装进瓶子后的用法。",
-        "mnemonic": "wood（木头）加 y：雪松檀香的沉稳木香，就是 woody。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'woody' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "香水、葡萄酒品鉴的标准类别词；日常形容地貌时指多树的。"
-        },
+        "translation": "木质香的；木头味的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国香水文案里 woody notes / woody cologne 是固定分类说法。",
+          "explanation": "Yes — 'woody' is the standard American term for a wood-like scent, especially in cologne, candles and wine; for the outdoors, Americans also say 'woodsy'.",
           "evidence": [
-            "美国香水分类把 woody 列为主要香调",
-            "葡萄酒品鉴常用 woody 形容橡木桶气息"
+            "Fragrance counters classify scents as 'woody' (cedar, sandalwood, vetiver).",
+            "Wine writers describe oak-aged wines as having 'woody notes'.",
+            "'Woodsy' is the more casual American word for a forest-like smell or setting."
           ]
         },
+        "terms": [
+          {
+            "term": "woody",
+            "chinese": "木质香的；木头味的",
+            "ipa": "/ˈwʊdi/",
+            "originalMeaning": "Having the warm, dry smell of wood such as cedar or sandalwood; a standard perfume and wine term. Of plants, having a hard, woody stem.",
+            "synonyms": [
+              "woodsy",
+              "cedary",
+              "earthy"
+            ],
+            "antonyms": [
+              "floral",
+              "fruity",
+              "citrusy"
+            ],
+            "examples": [
+              "He wears a woody cologne with notes of cedar and leather.",
+              "This candle has a cozy, woody scent that's perfect for winter."
+            ],
+            "historicalEvolution": "From 'wood', Old English wudu, plus -y, recorded from late Middle English, first meaning wooded or covered with trees. The fragrance sense is modern perfumery usage."
+          },
+          {
+            "term": "woody notes",
+            "chinese": "木质调",
+            "ipa": "/ˈwʊdi ˈnoʊts/",
+            "originalMeaning": "Wood-like elements within a perfume, wine or whiskey, such as cedar, oak or sandalwood.",
+            "synonyms": [
+              "woody undertones",
+              "oaky notes"
+            ],
+            "antonyms": [
+              "floral notes"
+            ],
+            "examples": [
+              "The bourbon has caramel and woody notes from the charred barrels.",
+              "Fall perfumes tend to have warmer, woody notes."
+            ],
+            "historicalEvolution": "Uses 'note' in its perfumery and tasting sense of a single element of a scent; standard in fragrance marketing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwʊ di",
-          "fastIpa": "ˈwʊdi",
-          "notes": "重音在第一音节；元音是短促的 /ʊ/，不是长音 u。海报标音把元音写成了 o 一类字形，本卡按美式订正为 ˈwʊdi。"
+          "slowIpa": "/ˈwʊd.i/",
+          "fastIpa": "/ˈwʊɾi/",
+          "carefulSpeakerGuide": "WOOD-y: two syllables, stress on the first. Round the lips for w (not v), use the short ʊ of 'book', not the long u of 'food'.",
+          "fastSpeechFeatures": [
+            "The d between vowels is flapped: 'WUH-dee' with a quick tap, sounding like 'wuddy'."
+          ],
+          "intonationAndChunking": "a WOODy CoLOGNE ↘; WOODy NOTES ↘.",
+          "keyDifference": "Use short ʊ (book) and a rounded w; 'woo-dee' with a long vowel or 'voody' with v sounds foreign."
         },
-        "usageNotes": "woody 讲气味多是褒义的沉稳木香；讲地貌是『多树木的』（a woody hillside）。别和 wooly（毛茸茸的）混，拼写只差一个字母。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "woody",
+              "explanation": "Gradable: woodier, woodiest. Usually before nouns in fragrance language ('a woody scent', 'woody notes'), also after 'smell': 'It smells woody.' Compare 'wooden' (made of wood) and 'woodsy' (like a forest, casual)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a man at a wooden shelf in a cozy cabin lifting a lit candle in a glass jar to his nose, cedar logs stacked behind him, warm amber lamplight, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈwʊɾi/"
       }
     },
     {
       "id": "19",
       "word": "greasy",
       "chinese": "油腻的",
-      "ipa": "ˈɡrisi",
+      "ipa": "/ˈɡrisi/",
       "image": "vocab/common-smells/19.webp",
       "analysis": {
-        "sense": "Covered in or full of grease; about a person, unpleasantly smooth and insincere, like a pushy salesman.",
-        "definition": "Covered with grease or oil, or containing a lot of it; used about a person, it means smooth-talking and insincere in a way that feels unpleasantly slick.",
-        "examples": [
-          "The greasy smell of fried food hung in the air outside the diner.",
-          "The pizza was so greasy it soaked through the box."
-        ],
-        "forms": [
-          "greasier",
-          "greasiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "grease",
-            "pos": "noun/verb",
-            "chinese": "油脂；涂油"
-          },
-          {
-            "word": "greasiness",
-            "pos": "noun",
-            "chinese": "油腻"
-          }
-        ],
-        "synonyms": [
-          "oily",
-          "slimy",
-          "slick"
-        ],
-        "antonyms": [
-          "dry",
-          "genuine",
-          "upfront"
-        ],
-        "confusables": [
-          "easy"
-        ],
-        "history": "由 grease（油脂，源自古法语 graisse、拉丁语 crassus『肥厚的』）加 -y 构成；油脂的滑腻感引申到人身上，就是油滑、不真诚。",
-        "mnemonic": "greasy 的人满身 grease（油）：头发油、话也油，滑得让人想躲。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common smells showing the English word 'greasy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，本义说食物和头发油腻；形容人时是明确的贬义，指油滑讨好。"
-        },
+        "translation": "油腻的；油乎乎的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式读法以 ˈɡrisi 为标准，部分美国地区口语把 s 读成 z（ˈɡrizi），两种都听得懂。",
+          "explanation": "Yes — 'greasy' is the everyday American word for food, hair, skin or surfaces covered in or heavy with oil or fat; in this smell theme it covers the heavy smell of frying oil.",
           "evidence": [
-            "美国快餐评论里 greasy fries / greasy pizza 是固定说法",
-            "Merriam-Webster 主标音为 ˈɡrisi，并收录地区变体 ˈɡrizi"
+            "Americans say 'greasy fries', 'greasy pizza' and 'greasy fast food'.",
+            "'Greasy spoon' is the classic American slang for a cheap diner.",
+            "About people, 'greasy' means slick and insincere, e.g. 'a greasy salesman'."
           ]
         },
+        "terms": [
+          {
+            "term": "greasy",
+            "chinese": "油腻的",
+            "ipa": "/ˈɡrisi/",
+            "originalMeaning": "Covered with, full of or smelling of grease or oil, especially fried food. Of a person, unpleasantly smooth and insincere.",
+            "synonyms": [
+              "oily",
+              "fatty",
+              "slick"
+            ],
+            "antonyms": [
+              "light",
+              "lean",
+              "dry"
+            ],
+            "examples": [
+              "My clothes smell greasy after working a shift at the fry station.",
+              "The burger was so greasy it soaked through the paper wrapper."
+            ],
+            "historicalEvolution": "From 'grease' plus -y, recorded from the early 16th century. 'Grease' comes via Old French craisse from Latin crassus 'thick, fat'."
+          },
+          {
+            "term": "greasy spoon",
+            "chinese": "廉价小餐馆",
+            "ipa": "/ˈɡrisi ˈspun/",
+            "originalMeaning": "A small, cheap, informal diner serving fried breakfast and short-order food. Affectionate or mildly disparaging American slang.",
+            "synonyms": [
+              "diner",
+              "hole-in-the-wall",
+              "dive"
+            ],
+            "antonyms": [
+              "fine-dining restaurant"
+            ],
+            "examples": [
+              "We grabbed pancakes and bacon at a greasy spoon off the highway.",
+              "That greasy spoon makes the best hash browns in town."
+            ],
+            "historicalEvolution": "American slang recorded from the early 20th century, implying the cutlery itself is greasy; later adopted in British English too."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡri si",
-          "fastIpa": "ˈɡrisi",
-          "notes": "重音在第一音节；i 是长音一滑到底，别读成两个音节；词尾 -sy 读 si（部分地区读 zi）。海报标音带长音符号，本卡按美式规范。"
+          "slowIpa": "/ˈɡri.si/",
+          "fastIpa": "/ˈɡrisi/",
+          "carefulSpeakerGuide": "GREA-sy: two syllables, stress on the first. g-r cluster with no vowel between, the long 'ee', then s and a final 'ee'. Many Americans, especially in the South and Midland, say /ˈɡrizi/ with z; both are correct.",
+          "fastSpeechFeatures": [
+            "Regional variation: s in the North, often z in the South.",
+            "In 'greasy spoon', the two words keep separate stresses."
+          ],
+          "intonationAndChunking": "GREAsy FRIES ↘; a GREAsy SPOON ↘ off the HIGHway ↘.",
+          "keyDifference": "Make the g-r cluster tight and the American r clear; 'gu-ree-see' with an extra vowel sounds foreign."
         },
-        "usageNotes": "在气味语境里 greasy smell 指油炸食物的油腻气味（the greasy smell of a burger joint）；说食物油大发腻也用 greasy，只说表面有油光可用 oily。它在《形容猥琐》主题里还延伸到形容人油滑谄媚，与本卡的油腻义靠语境区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "greasy",
+              "explanation": "Gradable: greasier, greasiest. Before nouns ('greasy food') or after 'be', 'feel', 'smell', 'get' ('My hair gets greasy'). Noun: 'grease' (uncountable). 'Oily' is the neutral near-synonym; 'greasy' is more negative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a classic American roadside diner counter with a cook flipping bacon and hash browns on a shiny griddle, steam and oil sheen visible, a customer eating fries nearby, warm fluorescent and window light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɡrisi/"
       }
     }
   ]

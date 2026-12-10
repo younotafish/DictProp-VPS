@@ -18,7 +18,7 @@ export interface SentenceUnderReview {
    */
   examplePreview: boolean;
   /** Where Back returns to. */
-  sentenceExitLabel: 'Essays' | 'Real Life' | 'RedNote' | 'Vocabulary' | 'Word' | 'Sentences';
+  sentenceExitLabel: 'Essays' | 'Real Life' | 'RedNote' | 'Word Topics' | 'Word' | 'Sentences';
 }
 
 /**
@@ -56,7 +56,7 @@ export function resolveSentenceUnderReview(
   // A caller's preview, an unsaved catalog sentence, or an example under a preview id.
   const isSentencePreview = !savedCopy && !!snapshot && (previewOnly || catalogSentencePreview || isPreviewId);
   const sentenceExitLabel = catalogSentencePreview
-    ? catalogPreviewKind === 'essay' ? 'Essays' : catalogPreviewKind === 'rednote' ? 'RedNote' : catalogPreviewKind === 'vocab' ? 'Vocabulary' : 'Real Life'
+    ? catalogPreviewKind === 'essay' ? 'Essays' : catalogPreviewKind === 'rednote' ? 'RedNote' : catalogPreviewKind === 'vocab' ? 'Word Topics' : 'Real Life'
     : isSentencePreview
       ? 'Word'
       : 'Sentences';

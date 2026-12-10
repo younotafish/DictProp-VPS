@@ -13,1099 +13,1647 @@
       "id": "01",
       "word": "jerky",
       "chinese": "肉干",
-      "ipa": "ˈdʒɝki",
+      "ipa": "/ˈdʒɝki/",
       "image": "vocab/meats/01.webp",
       "analysis": {
-        "sense": "The dried, seasoned meat sold in strips or pieces as a chewy, portable snack — most famously beef jerky in the US.",
-        "definition": "Dried meat cut into strips and seasoned or smoked so it keeps without refrigeration; a classic American road-trip and hiking snack.",
-        "examples": [
-          "Beef jerky is a staple snack on American road trips.",
-          "He packed some jerky and trail mix for the hike."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "jerky",
-            "pos": "adjective",
-            "chinese": "急动的；不平稳的"
-          }
-        ],
-        "synonyms": [
-          "dried meat",
-          "meat snack"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "jerk"
-        ],
-        "history": "源自西班牙语 charqui（干肉条），又上溯到克丘亚语 ch'arki（晒干的肉）；西班牙殖民者把这种南美干肉带到北美，英语把 charqui 读成了 jerky，成了美国西部拓荒者的标志性干粮。",
-        "mnemonic": "jerky 的画面是『嚼不烂、扯不断』：一根干肉条要使劲 jerk（猛扯）才咬得动，扯着扯着就记住 jerky 是肉干。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Jerky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市零食区和加油站的高频词，点名时多说 beef jerky / turkey jerky；另作形容词时指动作一顿一顿的（如 jerky movements）。"
-        },
+        "translation": "肉干",
         "americanEnglish": {
           "status": "american",
-          "explanation": "肉干这种零食形态与 jerky 这个词都是美国饮食文化的代表：beef jerky 是美国公路旅行、露营的国民零食。",
+          "explanation": "Yes — 'jerky' is the American word for dried, seasoned strips of meat, above all 'beef jerky', sold at every gas station and convenience store.",
           "evidence": [
-            "美国加油站和超市里 beef jerky 是独立货架品类",
-            "奥斯卡颁奖礼段子、露营清单里 jerky 高频出现"
+            "Gas stations and grocery checkout aisles stock 'beef jerky', 'turkey jerky', and 'teriyaki jerky'.",
+            "Associated in the US with road trips, hiking, and camping as a high-protein snack.",
+            "British and South African equivalents are less common terms like 'biltong'; 'jerky' itself is mainly North American."
           ]
         },
+        "terms": [
+          {
+            "term": "jerky",
+            "chinese": "肉干",
+            "ipa": "/ˈdʒɝki/",
+            "originalMeaning": "Lean meat cut into strips, seasoned or marinated, and dried or smoked so it keeps without refrigeration; eaten as a chewy snack. Uncountable.",
+            "synonyms": [
+              "dried meat",
+              "meat snack",
+              "biltong"
+            ],
+            "antonyms": [
+              "fresh meat"
+            ],
+            "examples": [
+              "We stocked up on jerky and trail mix before the long drive to Utah.",
+              "This turkey jerky has way less fat than the beef kind."
+            ],
+            "historicalEvolution": "From American Spanish 'charqui', from Quechua 'ch'arki' (dried meat). English speakers in the Americas borrowed it in the 1700s and reshaped it to 'jerk' and then 'jerky'; it is unrelated to the verb 'jerk'."
+          },
+          {
+            "term": "beef jerky",
+            "chinese": "牛肉干",
+            "ipa": "/ˈbif ˌdʒɝki/",
+            "originalMeaning": "Jerky made from lean beef, the most common and best-known kind in the US.",
+            "synonyms": [
+              "dried beef",
+              "beef sticks"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He always grabs a bag of beef jerky when he stops for gas.",
+              "Beef jerky is a popular snack among backpackers because it's light and high in protein."
+            ],
+            "historicalEvolution": "Dried beef was a staple for Native peoples and later for cowboys and settlers; packaged beef jerky became a mass-market American snack in the second half of the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒɝ ki",
-          "fastIpa": "ˈdʒɝki",
-          "notes": "重音在第一音节；中间是重读儿化元音 /ɝ/，嘴唇微收、舌尖上卷，一口气读成『哲尔-ki』。"
+          "slowIpa": "/ˈdʒɝ.ki/",
+          "fastIpa": "/ˈdʒɝki/",
+          "carefulSpeakerGuide": "Two syllables: JER-kee. Stress the first syllable, which is the 'j' sound plus the r-colored vowel /ɝ/ as in 'her'; the ending is a light 'kee'.",
+          "fastSpeechFeatures": [
+            "In 'beef jerky' the f runs straight into j with no pause: /ˈbifˌdʒɝki/.",
+            "The r-vowel stays fully r-colored even in fast speech."
+          ],
+          "intonationAndChunking": "In 'BEEF jerky' the compound stress falls on 'beef'; alone, JERky↘ falls from the first syllable.",
+          "keyDifference": "Say /ɝ/ as one r-colored vowel ('jer'), not 'jah-key' or 'jeh-key'."
         },
-        "usageNotes": "海报标音用了英式长音符号，本卡按美式 ˈdʒɝki 重标。jerky 既是名词『肉干』，也是形容词『（动作）一顿一顿的』，靠词性区分；最常见的搭配是 beef jerky（牛肉干）。注意 jerk（猛拉）与肉干 jerky 无关。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "jerky",
+              "explanation": "Normally uncountable: 'some jerky', 'a bag of jerky', 'a piece/strip of jerky'. Kinds are named before it: 'beef jerky', 'salmon jerky'. Not to be confused with the adjective 'jerky' (moving in sudden starts and stops), which is a different word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hiker resting on a granite boulder pulls a strip of beef jerky from a resealable bag, mountain trail and pine trees behind; medium close-up, bright clear afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒɝki/"
       }
     },
     {
       "id": "02",
       "word": "roast",
       "chinese": "烤肉",
-      "ipa": "roʊst",
+      "ipa": "/roʊs/",
       "image": "vocab/meats/02.webp",
       "analysis": {
-        "sense": "Meat cooked in an oven or over a fire; also a large cut of meat meant for that kind of cooking, and the cooking method itself.",
-        "definition": "To cook meat or vegetables in dry oven heat; as a noun, a roasted joint of meat or the cut bought for roasting, like a beef roast.",
-        "examples": [
-          "We're having roast beef for Sunday dinner.",
-          "She bought a pork roast to cook low and slow."
-        ],
-        "forms": [
-          "roasts",
-          "roasted",
-          "roasting"
-        ],
-        "wordFamily": [
-          {
-            "word": "roast",
-            "pos": "verb",
-            "chinese": "烤；烘"
-          },
-          {
-            "word": "roasted",
-            "pos": "adjective",
-            "chinese": "烤过的；烘焙的"
-          },
-          {
-            "word": "roaster",
-            "pos": "noun",
-            "chinese": "烤炉；烘焙机"
-          }
-        ],
-        "synonyms": [
-          "oven-cooked meat"
-        ],
-        "antonyms": [
-          "raw meat"
-        ],
-        "confusables": [
-          "toast",
-          "boast"
-        ],
-        "history": "源自古法语 rostir（烤），再上溯到日耳曼语源，本义与『架在火上烤』有关；英语里 roast 自中世纪就是烤大块肉的核心词，后来才引申出咖啡烘焙、吐槽大会（roast）等用法。",
-        "mnemonic": "roast 和 toast 只差一个字母：toast 是把面包片烤黄，roast 是把大块肉烤香——火大一点、块大一点，就是 roast。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Roast' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "家庭餐桌与超市肉柜都通用；Sunday roast 是经典搭配。注意 roast 在美式口语里还有『公开吐槽（某人）』的幽默义。"
-        },
+        "translation": "烤肉；适合烘烤的大块肉",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国超市肉柜把待烤的大块肉直接标作 roast（如 chuck roast），是日常购物词。",
+          "status": "american",
+          "explanation": "Yes — Americans call a large cut of meat for oven cooking 'a roast' ('a beef roast', 'a pork roast', 'a pot roast'); British English more often calls this a 'joint'.",
           "evidence": [
-            "美国超市标签 pot roast / chuck roast",
-            "感恩节 roast turkey 是美国家庭标配"
+            "US meat counters label cuts 'chuck roast', 'rump roast', 'pork shoulder roast'.",
+            "'Sunday roast' exists in both countries, but Americans rarely say 'joint of beef'.",
+            "'Pot roast' is a classic American family dinner."
           ]
         },
+        "terms": [
+          {
+            "term": "roast",
+            "chinese": "烤肉；烤肉用的大块肉",
+            "ipa": "/roʊst/",
+            "originalMeaning": "A large piece of meat cooked, or meant to be cooked, by dry heat in an oven; also the verb for cooking food that way. Countable noun.",
+            "synonyms": [
+              "joint",
+              "roasted meat",
+              "cut of meat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My mom always made a roast with potatoes and carrots on Sundays.",
+              "The butcher recommended a three-pound roast for six people."
+            ],
+            "historicalEvolution": "From Old French 'rostir' (to roast), of Germanic origin. The verb came first in Middle English; the noun for a piece of roasted meat appears in the 1700s. The American 'roast' as a comic tribute is a twentieth-century extension."
+          },
+          {
+            "term": "pot roast",
+            "chinese": "炖牛肉；焖烧肉",
+            "ipa": "/ˈpɑt ˌroʊst/",
+            "originalMeaning": "A tough cut of beef browned and then cooked slowly in a covered pot with a little liquid and vegetables until tender; classic American home cooking.",
+            "synonyms": [
+              "braised beef",
+              "beef stew"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pot roast has been in the slow cooker since this morning.",
+              "Grandma's pot roast falls apart if you just touch it with a fork."
+            ],
+            "historicalEvolution": "Named in the 1800s for meat 'roasted' in a pot, though the technique is actually braising. It became a staple of American family dinners in the twentieth century."
+          },
+          {
+            "term": "roast beef",
+            "chinese": "烤牛肉",
+            "ipa": "/ˌroʊst ˈbif/",
+            "originalMeaning": "Beef that has been roasted; in the US especially thin-sliced cold roasted beef sold at delis for sandwiches.",
+            "synonyms": [
+              "roasted beef",
+              "deli beef"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll have a roast beef sandwich with horseradish on rye.",
+              "They served roast beef and Yorkshire pudding at the holiday party."
+            ],
+            "historicalEvolution": "Long a symbol of English cooking since the 1700s; in America it became a deli and sandwich-chain staple."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "roʊst",
-          "fastIpa": "roʊst",
-          "notes": "只有一个音节：/oʊ/ 是双元音，从『欧』滑到『乌』，别按海报标音读成带弱元音的两个音节。"
+          "slowIpa": "/roʊst/",
+          "fastIpa": "/roʊs/",
+          "carefulSpeakerGuide": "One syllable: ROHST. American r, the gliding vowel /oʊ/ as in 'go', then the cluster st.",
+          "fastSpeechFeatures": [
+            "Before a consonant the t often drops: 'roast beef' sounds like 'roas beef' /ˌroʊs ˈbif/.",
+            "Before a vowel the t is kept and links: 'roast it' /ˈroʊstɪt/."
+          ],
+          "intonationAndChunking": "In 'POT roast' the stress is on 'pot'; in 'roast BEEF' it is on 'beef'. Alone, ROAST↘ with a simple fall.",
+          "keyDifference": "Make the vowel a real glide /oʊ/ and do not split the word into 'ro-a-st'; it is one syllable."
         },
-        "usageNotes": "海报标音 [roəst] 把双元音 /oʊ/ 误写成弱元音，本卡已订正。roast 作名词指『烤肉/待烤的大块肉』，作动词是『烤』；与 grill（明火烧烤架）、bake（烤面点）分工不同。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "roast",
+              "explanation": "As a cut or dish it is countable: 'a roast', 'two roasts'. Often preceded by the animal or cut: 'a beef roast', 'a chuck roast'. As an adjective-like modifier it means roasted: 'roast chicken', 'roast turkey'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "roast",
+              "explanation": "Forms: roast, roasts, roasted, roasting. 'Roast the vegetables at 425 degrees.' The past participle is 'roasted' ('roasted vegetables'), while 'roast' is the fixed form in older compounds like 'roast beef'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family dinner table where a father carves a browned beef roast on a wooden board, surrounded by roasted potatoes and carrots; medium shot, warm evening dining-room light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/roʊs/"
       }
     },
     {
       "id": "03",
       "word": "beef",
       "chinese": "牛肉",
-      "ipa": "bif",
+      "ipa": "/bif/",
       "image": "vocab/meats/03.webp",
       "analysis": {
-        "sense": "The meat of a cow, bull, or steer, eaten as food — steaks, burgers, and roasts all come from beef.",
-        "definition": "Meat from cattle, the most common red meat in the American diet; also used informally to mean a complaint or a grudge.",
-        "examples": [
-          "The burgers are made with 100% beef.",
-          "Ground beef is on sale this week."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "beefy",
-            "pos": "adjective",
-            "chinese": "壮实的；牛肉味浓的"
-          },
-          {
-            "word": "beef up",
-            "pos": "phrasal verb",
-            "chinese": "加强；充实"
-          }
-        ],
-        "synonyms": [
-          "cattle meat"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 boef（牛），来自拉丁语 bos/bovis（牛）；诺曼征服后法语词 beef 专指餐桌上的牛肉，而干活的活牛保留了盎格鲁-撒克逊词 cow——这就是英语里『活物一个词、肉一个词』的著名来源。",
-        "mnemonic": "记住一对：牛在农场叫 cow，上了餐桌叫 beef——两个词的分工就是 beef 的词源故事。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Beef' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与超市标签都高频；口语里 beef 还可指『过节、抱怨』（have a beef with someone），是美式俚语常见义。"
-        },
+        "translation": "牛肉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国是牛肉消费大国，ground beef（牛肉馅）是美国家庭最日常的肉类词之一。",
+          "explanation": "Yes — 'beef' is the only everyday word for cattle meat in American English; informally, 'beef' also means a grudge or conflict.",
           "evidence": [
-            "美式快餐菜单的 beef burger",
-            "超市标签 ground beef / beef steak"
+            "US labels and menus use 'beef' and 'ground beef', where British English says 'mince'.",
+            "'Where's the beef?' (a 1984 Wendy's ad) is a well-known American catchphrase.",
+            "Slang 'have beef with someone' is common in American speech and hip-hop."
           ]
         },
+        "terms": [
+          {
+            "term": "beef",
+            "chinese": "牛肉",
+            "ipa": "/bif/",
+            "originalMeaning": "The meat of cattle (cows, steers, bulls) used as food; uncountable.",
+            "synonyms": [
+              "cattle meat",
+              "red meat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're trying to eat less beef and more chicken and fish.",
+              "This chili uses beef, beans, and a lot of cumin."
+            ],
+            "historicalEvolution": "From Anglo-French 'boef', from Latin 'bos, bovis' (ox). After the Norman Conquest, French-derived 'beef' became the word for the meat while English 'cow' and 'ox' stayed the names of the animals."
+          },
+          {
+            "term": "ground beef",
+            "chinese": "牛肉末；绞牛肉",
+            "ipa": "/ˌɡraʊnd ˈbif/",
+            "originalMeaning": "Beef that has been finely chopped by a grinder, used for burgers, meatballs, and tacos; the American term for what the British call 'minced beef' or 'mince'.",
+            "synonyms": [
+              "hamburger meat",
+              "minced beef"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Brown a pound of ground beef for the tacos.",
+              "This ground beef is eighty percent lean."
+            ],
+            "historicalEvolution": "'Ground' is the past participle of 'grind'. Meat grinders were common in American kitchens by the late 1800s, and 'ground beef' became the standard US term with the rise of the hamburger."
+          },
+          {
+            "term": "have beef with",
+            "chinese": "跟某人有过节；有矛盾",
+            "ipa": "/hæv ˈbif wɪθ/",
+            "originalMeaning": "Slang: to have a grudge, complaint, or ongoing conflict with someone; informal and current, especially among younger speakers.",
+            "synonyms": [
+              "have a problem with",
+              "have a grudge against",
+              "be at odds with"
+            ],
+            "antonyms": [
+              "get along with",
+              "be on good terms with"
+            ],
+            "examples": [
+              "I don't know why he has beef with me; I barely know the guy.",
+              "The two rappers have had beef with each other for years."
+            ],
+            "historicalEvolution": "'Beef' meaning a complaint is American slang from the late 1800s, from the verb 'beef' (to grumble). The 'feud' sense became prominent through hip-hop culture from the 1980s on."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bif",
-          "fastIpa": "bif",
-          "notes": "只有一个音节，长元音 /i/ 要读饱满，嘴角向两侧咧开，别读成短促的『比夫』。"
+          "slowIpa": "/bif/",
+          "fastIpa": "/bif/",
+          "carefulSpeakerGuide": "One syllable: BEEF. A long, tense 'ee' /i/ and a clear final f made with the top teeth on the lower lip.",
+          "fastSpeechFeatures": [
+            "In 'ground beef' the d often drops: /ˌɡraʊn ˈbif/.",
+            "Before a vowel the f links: 'beef and broccoli' /ˈbifən ˈbrɑkəli/."
+          ],
+          "intonationAndChunking": "In 'ground BEEF' and 'roast BEEF' the main stress falls on 'beef'; in 'BEEF jerky' it moves to 'beef' as the first part of a compound.",
+          "keyDifference": "Keep the vowel long and tense /i/; a short /ɪ/ makes it sound like 'biff'."
         },
-        "usageNotes": "beef 是不可数名词（指肉时不加 s）。与 pork、lamb 一样，beef 是『肉专用词』，活牛说 cow/cattle，别混用。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "beef",
+              "explanation": "As meat it is uncountable: 'some beef', 'a pound of beef', never 'a beef'. In slang it becomes countable: 'a beef', 'their beef'. The verb 'beef' (informal, to complain) and phrasal verb 'beef up' (to strengthen) are also common: 'beef up security'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a butcher at a supermarket meat counter lifts a tray of bright red ground beef and steaks for a customer to see; medium shot, clean bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bif/"
       }
     },
     {
       "id": "04",
       "word": "pork",
       "chinese": "猪肉",
-      "ipa": "pɔrk",
+      "ipa": "/pɔrk/",
       "image": "vocab/meats/04.webp",
       "analysis": {
-        "sense": "The meat of a pig, eaten as food — chops, roasts, ham, and bacon all come from pork.",
-        "definition": "Meat from pigs; the general word covering fresh cuts like chops and roasts, as distinct from cured products like ham and bacon.",
-        "examples": [
-          "These pork chops only need ten minutes on the grill.",
-          "She doesn't eat pork, so we ordered chicken instead."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "porky",
-            "pos": "adjective",
-            "chinese": "胖乎乎的（口语）"
-          },
-          {
-            "word": "pork chop",
-            "pos": "noun",
-            "chinese": "猪排"
-          }
-        ],
-        "synonyms": [
-          "pig meat"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fork"
-        ],
-        "history": "源自古法语 porc（猪），来自拉丁语 porcus（猪）；与 beef 同理，诺曼统治时期法语词 pork 专指餐桌上的猪肉，活猪则保留了本土词 pig。",
-        "mnemonic": "和 beef 一对记：猪在圈里叫 pig，上了餐桌叫 pork；两个词都是『法语管吃、本土语管养』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Pork' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市与餐厅菜单的日常词；政治语境里 pork 还指『政治分肥』（pork-barrel spending），看新闻时别误读成猪肉。"
-        },
+        "translation": "猪肉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市把新鲜猪肉统一标 pork，加工品才分 ham、bacon、sausage。",
+          "explanation": "Yes — 'pork' is the standard American word for pig meat; specific cured products have their own names (ham, bacon, sausage).",
           "evidence": [
-            "美国超市标签 pork chops / pork loin",
-            "菜单上的 pulled pork（手撕猪肉）是美式烧烤名菜"
+            "US menus list 'pork chops', 'pulled pork', 'pork belly', 'pork tenderloin'.",
+            "Americans would not say 'pig meat'; 'pork' is the food word.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "pork",
+            "chinese": "猪肉",
+            "ipa": "/pɔrk/",
+            "originalMeaning": "The meat of a pig used as food, especially fresh (not cured) meat; uncountable.",
+            "synonyms": [
+              "pig meat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "These dumplings are filled with pork and cabbage.",
+              "Pork is cheaper than beef at our grocery store this week."
+            ],
+            "historicalEvolution": "From Old French 'porc', from Latin 'porcus' (pig). Like 'beef', it entered English after the Norman Conquest as the word for the meat, while English 'swine' and later 'pig' named the animal."
+          },
+          {
+            "term": "pork chop",
+            "chinese": "猪排",
+            "ipa": "/ˈpɔrk ˌtʃɑp/",
+            "originalMeaning": "A slice of pork cut across the loin, usually containing a rib or other bone; pan-fried, grilled, or baked.",
+            "synonyms": [
+              "pork cutlet",
+              "loin chop"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We had pork chops and applesauce for dinner.",
+              "Don't overcook the pork chops or they'll dry out."
+            ],
+            "historicalEvolution": "'Chop' meaning a slice of meat with a bone dates from the 1600s, from the verb 'chop' (to cut)."
+          },
+          {
+            "term": "pulled pork",
+            "chinese": "手撕猪肉",
+            "ipa": "/ˌpʊld ˈpɔrk/",
+            "originalMeaning": "Pork shoulder slow-smoked or slow-cooked until it can be pulled apart into shreds, usually served with barbecue sauce on a bun; Southern American barbecue.",
+            "synonyms": [
+              "shredded pork",
+              "barbecue pork"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The food truck's pulled pork sandwich comes with coleslaw on top.",
+              "He smoked a pork shoulder for twelve hours to make pulled pork."
+            ],
+            "historicalEvolution": "Rooted in the barbecue traditions of the American South, especially the Carolinas; the term 'pulled pork' spread nationally in the late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɔrk",
-          "fastIpa": "pɔrk",
-          "notes": "只有一个音节，带 r 音：/pɔrk/ 舌尖上卷收尾，别读成不带 r 的英式音。"
+          "slowIpa": "/pɔrk/",
+          "fastIpa": "/pɔrk/",
+          "carefulSpeakerGuide": "One syllable: PORK. Aspirated p, the vowel of 'or', a strong American r, and a final k.",
+          "fastSpeechFeatures": [
+            "In 'pork chop' the k is usually unreleased before ch: /ˈpɔrk̚ ˌtʃɑp/.",
+            "Before a vowel the k links: 'pork and beans' /ˈpɔrkən ˈbinz/."
+          ],
+          "intonationAndChunking": "'PORK chop' and 'PORK belly' stress 'pork'; 'pulled PORK' stresses 'pork' at the end.",
+          "keyDifference": "Keep the r clear; without it 'pork' sounds like 'pawk'. Don't add a vowel after k."
         },
-        "usageNotes": "pork 指猪肉总称（尤指新鲜猪肉）；ham、bacon、sausage 都是 pork 的加工形态。指肉时 pork 是不可数名词。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pork",
+              "explanation": "Uncountable: 'some pork', 'a pound of pork', not 'a pork'. Count with cuts: 'a pork chop', 'a slice of pork'. It also modifies other nouns: 'pork belly', 'pork buns'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a backyard cookout, a man in an apron pulls apart a smoked pork shoulder with two forks on a cutting board while guests wait with buns; medium shot, warm late-afternoon sunlight with a little smoke. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pɔrk/"
       }
     },
     {
       "id": "05",
       "word": "chicken",
       "chinese": "鸡肉",
-      "ipa": "ˈtʃɪkɪn",
+      "ipa": "/ˈtʃɪkn̩/",
       "image": "vocab/meats/05.webp",
       "analysis": {
-        "sense": "The meat of a chicken, the most widely eaten poultry in the US; also the bird itself.",
-        "definition": "Meat from a chicken, sold whole or in cuts like breast, thigh, wing, and drumstick; also the farm bird that lays eggs.",
-        "examples": [
-          "We're having grilled chicken for dinner.",
-          "She ordered a chicken sandwich and fries."
-        ],
-        "forms": [
-          "chickens",
-          "chickened",
-          "chickening"
-        ],
-        "wordFamily": [
-          {
-            "word": "chick",
-            "pos": "noun",
-            "chinese": "小鸡；雏鸟"
-          },
-          {
-            "word": "chicken out",
-            "pos": "phrasal verb",
-            "chinese": "临阵退缩（口语）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "kitchen"
-        ],
-        "history": "源自古英语 cicen（小鸡），本是幼鸟的称呼，后来扩展为整个物种及其肉；chick（小鸡）与 chicken 同源，是它的『小个子亲戚』。",
-        "mnemonic": "chicken 和 kitchen 只差几个字母、读音相近：厨房（kitchen）里最常做的肉就是 chicken（鸡肉），把两个词绑在一起记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Chicken' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的肉类词，没有之一；口语里 chicken 还可作形容词指『胆小的』，chicken out 是临阵退缩。"
-        },
+        "translation": "鸡肉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；鸡肉是美国消费量第一的肉类，chicken breast、chicken wing 都是美式餐桌标配词。",
+          "explanation": "Yes — 'chicken' is the one word Americans use for both the bird and its meat; chicken is the most eaten meat in the US.",
           "evidence": [
-            "美国人均鸡肉消费量居各肉类之首",
-            "快餐菜单的 chicken sandwich / chicken tenders"
+            "Menus and stores: 'fried chicken', 'rotisserie chicken', 'chicken breasts'.",
+            "Unlike beef and pork, there is no separate French-derived meat word in everyday use.",
+            "Slang 'chicken' (coward) and 'chicken out' are common in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "chicken",
+            "chinese": "鸡肉",
+            "ipa": "/ˈtʃɪkən/",
+            "originalMeaning": "The meat of a domestic fowl eaten as food, uncountable in this sense; also the bird itself, countable.",
+            "synonyms": [
+              "poultry",
+              "fowl"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Is there chicken in this salad, or is it vegetarian?",
+              "We're grilling chicken and corn for dinner tonight."
+            ],
+            "historicalEvolution": "From Old English 'cicen' (young fowl), related to 'cock'. It first meant a young bird and gradually became the general word for the bird and its meat."
+          },
+          {
+            "term": "rotisserie chicken",
+            "chinese": "烤全鸡；旋转烤鸡",
+            "ipa": "/roʊˈtɪsəri ˈtʃɪkən/",
+            "originalMeaning": "A whole chicken roasted on a slowly turning spit; sold hot and ready to eat in most American supermarkets.",
+            "synonyms": [
+              "roast chicken",
+              "spit-roasted chicken"
+            ],
+            "antonyms": [],
+            "examples": [
+              "On busy nights we just pick up a rotisserie chicken at Costco.",
+              "Shred leftover rotisserie chicken for quick tacos."
+            ],
+            "historicalEvolution": "'Rotisserie' is French, from 'rôtir' (to roast). Ready-to-eat rotisserie chickens became an American supermarket staple from the 1990s."
+          },
+          {
+            "term": "chicken out",
+            "chinese": "临阵退缩；因害怕而放弃",
+            "ipa": "/ˌtʃɪkən ˈaʊt/",
+            "originalMeaning": "Informal: to decide not to do something because you are afraid; from 'chicken' meaning a coward.",
+            "synonyms": [
+              "back out",
+              "lose your nerve",
+              "get cold feet"
+            ],
+            "antonyms": [
+              "go through with it",
+              "take the plunge"
+            ],
+            "examples": [
+              "I was going to ask her out, but I chickened out at the last second.",
+              "He chickened out of the bungee jump."
+            ],
+            "historicalEvolution": "'Chicken' as a word for a timid person dates from the 1600s; the phrasal verb 'chicken out' is American, recorded from the 1940s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɪ kɪn",
-          "fastIpa": "ˈtʃɪkɪn",
-          "notes": "重音在第一音节；两个 i 都读短音 /ɪ/，别把第二个音节读成『肯』的重音。"
+          "slowIpa": "/ˈtʃɪk.ən/",
+          "fastIpa": "/ˈtʃɪkn̩/",
+          "carefulSpeakerGuide": "Two syllables: CHICK-un. Stress the first syllable with a short /ɪ/; the second is a weak schwa or a syllabic n.",
+          "fastSpeechFeatures": [
+            "The second syllable often becomes a syllabic n: 'chick-n'.",
+            "In 'chicken out', n links into 'out': /ˌtʃɪkəˈnaʊt/."
+          ],
+          "intonationAndChunking": "In 'FRIED chicken' both words are stressed with the fall on 'chicken'; 'CHICKen breast' stresses 'chicken' as a compound.",
+          "keyDifference": "Use a short, lax /ɪ/; with a long 'ee' it sounds like 'cheek-en'. Keep the second syllable weak, not 'ken'."
         },
-        "usageNotes": "chicken 一词兼指活鸡与鸡肉，靠语境区分；指肉时不可数。注意与 kitchen（厨房）拼写、读音都相近，是经典易混对。"
+        "grammar": {
+          "structure": "Uncountable noun (meat); countable noun (bird)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "chicken",
+              "explanation": "As food, uncountable: 'some chicken', 'I had chicken for lunch'. As the bird, countable: 'They keep six chickens.' 'A chicken' can also mean one whole bird bought for cooking: 'roast a chicken'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family at a kitchen table shares a golden rotisserie chicken and salad on a weeknight, a parent pulling off a drumstick for a child; medium shot, warm overhead kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɪkn̩/"
       }
     },
     {
       "id": "06",
       "word": "meatball",
       "chinese": "肉丸",
-      "ipa": "ˈmitˌbɔl",
+      "ipa": "/ˈmiʔˌbɔl/",
       "image": "vocab/meats/06.webp",
       "analysis": {
-        "sense": "A small round ball of ground meat, seasoned and cooked, served in sauce, soup, or on a sub sandwich.",
-        "definition": "A ball made of ground meat mixed with breadcrumbs and seasoning, then fried, baked, or simmered — famous in Italian-American cooking with spaghetti.",
-        "examples": [
-          "Spaghetti and meatballs is her favorite dinner.",
-          "He ordered a meatball sub with melted cheese."
-        ],
-        "forms": [
-          "meatballs"
-        ],
-        "wordFamily": [
-          {
-            "word": "meat",
-            "pos": "noun",
-            "chinese": "肉"
-          },
-          {
-            "word": "meatloaf",
-            "pos": "noun",
-            "chinese": "肉糕；烘肉卷"
-          }
-        ],
-        "synonyms": [
-          "meat dumpling (近似)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "meatloaf"
-        ],
-        "history": "复合词：meat（肉）加 ball（球），字面就是『肉做的球』；19 世纪意大利移民把 polpette 带到美国，meatball 随意大利美式餐厅（spaghetti and meatballs）走红全美。",
-        "mnemonic": "meat + ball：肉（meat）捏成球（ball），画面直接成词——肉丸就是 meatball。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Meatball' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家庭餐桌与意式餐厅的日常词；美式经典组合是 spaghetti and meatballs，瑞典餐桌的 Swedish meatballs 也很有名。"
-        },
+        "translation": "肉丸",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；『意面配肉丸』是意大利裔美国人带火的国民菜，meatball sub 是美国熟食店标配。",
+          "explanation": "Yes — 'meatball' is the standard American word, strongly tied to Italian-American dishes like spaghetti and meatballs and meatball subs.",
           "evidence": [
-            "美国餐厅菜单的 spaghetti and meatballs",
-            "熟食店的 meatball sub（三明治）"
+            "Italian-American restaurants serve 'spaghetti and meatballs' and 'meatball subs'.",
+            "Supermarkets sell frozen 'Italian-style meatballs' and 'Swedish meatballs'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "meatball",
+            "chinese": "肉丸",
+            "ipa": "/ˈmitˌbɔl/",
+            "originalMeaning": "A small ball of ground meat mixed with breadcrumbs, egg, and seasoning, then fried, baked, or simmered in sauce.",
+            "synonyms": [
+              "ball of ground meat",
+              "kofta",
+              "rissole"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandmother's meatballs simmer in tomato sauce for hours.",
+              "The party had a slow cooker full of meatballs in grape jelly sauce."
+            ],
+            "historicalEvolution": "A simple English compound of 'meat' and 'ball', recorded from the 1700s. It became strongly associated with Italian-American cooking in the twentieth century, when spaghetti and meatballs became a US staple."
+          },
+          {
+            "term": "spaghetti and meatballs",
+            "chinese": "肉丸意面",
+            "ipa": "/spəˈɡɛɾi ən ˈmitˌbɔlz/",
+            "originalMeaning": "An Italian-American dish of spaghetti with meatballs in tomato sauce; an iconic American comfort food rather than a traditional dish in Italy.",
+            "synonyms": [
+              "meatball spaghetti"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Spaghetti and meatballs is the only dinner all three kids will eat.",
+              "The old diner still serves spaghetti and meatballs every Wednesday."
+            ],
+            "historicalEvolution": "Created by Italian immigrants in the US in the early 1900s, who combined pasta with more meat than they could afford in Italy; it became a national dish by mid-century."
+          },
+          {
+            "term": "meatball sub",
+            "chinese": "肉丸潜艇三明治",
+            "ipa": "/ˈmitˌbɔl ˌsʌb/",
+            "originalMeaning": "A long sandwich roll filled with meatballs, tomato sauce, and melted cheese; 'sub' (submarine) is the American word for this kind of sandwich.",
+            "synonyms": [
+              "meatball hero",
+              "meatball hoagie",
+              "meatball grinder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I ordered a meatball sub with extra provolone.",
+              "That deli makes the best meatball sub in the city."
+            ],
+            "historicalEvolution": "'Submarine sandwich', named for its long shape, appears in the US in the 1940s. Regional names include 'hero' in New York, 'hoagie' in Philadelphia, and 'grinder' in New England."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmit ˌbɔl",
-          "fastIpa": "ˈmitˌbɔl",
-          "notes": "重音在第一音节；ball 的元音是 /ɔ/，嘴巴张开收圆，别读成『包』。"
+          "slowIpa": "/ˈmit.ˌbɔl/",
+          "fastIpa": "/ˈmiʔˌbɔl/",
+          "carefulSpeakerGuide": "Two syllables: MEET-ball. Main stress on 'meat' with a long /i/; secondary stress on 'ball', which ends in a dark l.",
+          "fastSpeechFeatures": [
+            "The t before b is usually a glottal stop or unreleased: 'mee'-ball'.",
+            "Many Americans say 'ball' with /ɑ/ ('bahl') because of the cot–caught merger."
+          ],
+          "intonationAndChunking": "Compound stress on the first part: MEATball. In 'spaghetti and MEATballs' the final word carries the main stress.",
+          "keyDifference": "Stress the first syllable (MEAT-ball), not both equally, and finish 'ball' with a dark l rather than dropping it."
         },
-        "usageNotes": "meatball 是可数名词，一颗一颗数（two meatballs）。与 meatloaf（整条烘烤的肉糕）区分：一个是丸子，一个是长条肉卷。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "meatball",
+              "explanation": "Written as one word; countable: 'a meatball', 'six meatballs'. Used as a modifier in the singular: 'a meatball sub', 'meatball soup'. Informally, 'meatball' can also be a mild insult for a clumsy, dim person."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a plate of spaghetti and meatballs in red sauce topped with grated Parmesan on a checkered tablecloth at a family-style Italian-American restaurant, a hand twirling pasta with a fork; close-up, warm restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmiʔˌbɔl/"
       }
     },
     {
       "id": "07",
       "word": "lamb",
       "chinese": "羊肉",
-      "ipa": "læm",
+      "ipa": "/læm/",
       "image": "vocab/meats/07.webp",
       "analysis": {
-        "sense": "The meat of a young sheep, tender and mild; also the young sheep itself.",
-        "definition": "Meat from a young sheep, prized for being tender; the same word names the animal, while meat from an adult sheep is called mutton.",
-        "examples": [
-          "Roast lamb is traditional at Easter dinner.",
-          "The lamb chops were grilled with rosemary."
-        ],
-        "forms": [
-          "lambs"
-        ],
-        "wordFamily": [
-          {
-            "word": "lamb chop",
-            "pos": "noun",
-            "chinese": "羊排"
-          },
-          {
-            "word": "mutton",
-            "pos": "noun",
-            "chinese": "成年羊肉"
-          }
-        ],
-        "synonyms": [
-          "young sheep meat"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "lamp"
-        ],
-        "history": "源自古英语 lamb（羔羊），是英语里最古老的词之一，几千年来拼写几乎没变；词尾的 b 在古英语里是发音的，后来在 m 后逐渐脱落，今天只留在拼写里、不发音。",
-        "mnemonic": "lamb 里的 b 是哑巴：灯 lamp 要读出 p，羔羊 lamb 把 b 吞掉——看见 lamb，嘴里只读 læm。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Lamb' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "超市与餐厅通用；节日大餐（复活节烤羊腿）语境常见。语气比 mutton 年轻鲜嫩，菜单上多见 lamb chops。"
-        },
+        "translation": "羊肉；羔羊肉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国菜单上羊排、羊腿统一用 lamb，成年羊肉 mutton 在美国反而少见。",
+          "explanation": "Yes — Americans call sheep meat 'lamb' almost regardless of the animal's exact age; 'mutton' (meat from adult sheep) is rare in American stores and restaurants.",
           "evidence": [
-            "美国餐厅菜单的 rack of lamb（法式羊排）",
-            "超市标签 lamb chops / ground lamb"
+            "US menus: 'lamb chops', 'rack of lamb', 'lamb shank', 'leg of lamb'.",
+            "Lamb is eaten far less in the US than beef, pork, or chicken, but is standard for Easter dinner in many families.",
+            "'Mutton' is much more common in British, Indian, and Australian English."
           ]
         },
+        "terms": [
+          {
+            "term": "lamb",
+            "chinese": "羊肉；羔羊肉",
+            "ipa": "/læm/",
+            "originalMeaning": "The meat of a young sheep, typically under a year old, valued for being tender and milder than mutton; also the young animal itself.",
+            "synonyms": [
+              "mutton",
+              "sheep meat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're having roast lamb with rosemary for Easter.",
+              "The Greek place on the corner makes great lamb gyros."
+            ],
+            "historicalEvolution": "From Old English 'lamb', a word shared by Germanic languages. Unlike 'beef' and 'pork', the meat kept the English animal name, while the French-derived 'mutton' was used for adult sheep."
+          },
+          {
+            "term": "rack of lamb",
+            "chinese": "羊排；法式羊排",
+            "ipa": "/ˌræk əv ˈlæm/",
+            "originalMeaning": "A cut of lamb consisting of a row of connected rib chops, usually roasted whole and sliced; an upscale restaurant dish.",
+            "synonyms": [
+              "lamb rib roast",
+              "frenched rack"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He ordered the rack of lamb, cooked medium-rare.",
+              "A rack of lamb looks impressive but only takes twenty minutes to roast."
+            ],
+            "historicalEvolution": "'Rack' for a set of ribs dates from the 1500s. 'Rack of lamb' became a fixture of fine-dining menus in the twentieth century."
+          },
+          {
+            "term": "lamb chop",
+            "chinese": "羊排；羊扒",
+            "ipa": "/ˈlæm ˌtʃɑp/",
+            "originalMeaning": "A single slice of lamb, usually including a rib or loin bone, grilled or pan-seared.",
+            "synonyms": [
+              "lamb cutlet",
+              "rib chop"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The lamb chops come with mint sauce and mashed potatoes.",
+              "Pick up the lamb chop by the bone; nobody minds."
+            ],
+            "historicalEvolution": "'Chop' meaning a slice of meat on the bone dates from the 1600s, from the verb 'chop'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "læm",
-          "fastIpa": "læm",
-          "notes": "只有一个音节；词尾 b 不发音，千万别读出『布』的尾音。"
+          "slowIpa": "/læm/",
+          "fastIpa": "/læm/",
+          "carefulSpeakerGuide": "One syllable: LAM. A clear l, the American /æ/ as in 'cat', and a final m. The b is silent.",
+          "fastSpeechFeatures": [
+            "In 'rack of lamb', 'of' reduces to /ə/: /ˌrækəˈlæm/.",
+            "In American speech /æ/ before m is often slightly raised, sounding a bit like 'lee-am'."
+          ],
+          "intonationAndChunking": "'rack of LAMB', 'leg of LAMB' stress 'lamb'; 'LAMB chop' and 'LAMB shank' stress 'lamb' as the first part of a compound.",
+          "keyDifference": "Never pronounce the b; 'lamb' sounds exactly like the name 'Lam' with /æ/."
         },
-        "usageNotes": "⚠️ 海报标音 [læem] 把元音误写成双音，本卡按 læm 收录。lamb 专指羔羊（肉），成年羊肉是 mutton；词尾 b 不发音，与 lamp（灯）只差一个字母、读音也不同，别混。"
+        "grammar": {
+          "structure": "Uncountable noun (meat); countable noun (animal)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "lamb",
+              "explanation": "As meat it is uncountable: 'I don't eat lamb', 'a pound of lamb'. As the animal it is countable: 'two lambs in the field'. Silent final b, as in 'comb', 'climb', and 'thumb'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an Easter dinner table where a woman slices a roasted rack of lamb with rosemary into chops, family members holding out plates; medium shot, soft spring daylight from a dining-room window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/læm/"
       }
     },
     {
       "id": "08",
       "word": "drumstick",
       "chinese": "鸡腿",
-      "ipa": "ˈdrʌmˌstɪk",
+      "ipa": "/ˈdrʌmˌstɪk/",
       "image": "vocab/meats/08.webp",
       "analysis": {
-        "sense": "The lower part of a chicken or turkey leg, shaped like a stick with a knob of meat at one end; also the stick used to hit a drum.",
-        "definition": "The meaty lower leg of a cooked chicken or turkey, held by the bone like a handle; the word comes from its resemblance to a drumstick.",
-        "examples": [
-          "The kids all fought over the drumsticks.",
-          "He grabbed a turkey drumstick at the fair."
-        ],
-        "forms": [
-          "drumsticks"
-        ],
-        "wordFamily": [
-          {
-            "word": "drum",
-            "pos": "noun",
-            "chinese": "鼓"
-          },
-          {
-            "word": "stick",
-            "pos": "noun",
-            "chinese": "棍；棒"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "drum"
-        ],
-        "history": "复合词：drum（鼓）加 stick（棍）——18 世纪英国人觉得煮熟的鸡小腿一头粗一头细、活像敲鼓的鼓槌，于是管它叫 drumstick；乐器义与食物义同源。",
-        "mnemonic": "鸡腿的形状就是答案：细骨头当棍、粗肉头当槌头，像敲鼓的 drumstick（鼓槌），所以鸡腿也叫 drumstick。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Drumstick' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家庭餐桌与快餐店日常词；美国州集市（state fair）上的巨型 turkey drumstick 是标志性小吃。"
-        },
+        "translation": "鸡腿；禽类小腿",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国炸鸡拼盘里 drumstick 是标准部位名，快餐菜单直接写 drumsticks。",
+          "status": "american",
+          "explanation": "Yes — 'drumstick' is the standard American term for the lower leg of a chicken or turkey, used on packaging, menus, and at Thanksgiving.",
           "evidence": [
-            "美国快餐炸鸡菜单的 drumsticks 部位选项",
-            "州集市名吃 turkey drumstick"
+            "US grocery packages are labeled 'chicken drumsticks' and 'leg quarters'.",
+            "At Thanksgiving, kids famously fight over the turkey drumsticks.",
+            "British English uses 'drumstick' too, but 'chicken leg' is more common there."
           ]
         },
+        "terms": [
+          {
+            "term": "drumstick",
+            "chinese": "鸡腿；禽类小腿",
+            "ipa": "/ˈdrʌmˌstɪk/",
+            "originalMeaning": "The lower, meaty part of the leg of a cooked chicken, turkey, or other bird, eaten by holding the bone; also a stick used to play a drum.",
+            "synonyms": [
+              "chicken leg",
+              "lower leg"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Drumsticks are the cheapest cut of chicken at our store.",
+              "The kids each got a drumstick and fought over the last one."
+            ],
+            "historicalEvolution": "A compound of 'drum' and 'stick'; the original sense, a stick for beating a drum, dates from the 1580s. The poultry sense, from the leg's resemblance to that stick, appears in the 1700s."
+          },
+          {
+            "term": "turkey drumstick",
+            "chinese": "火鸡腿",
+            "ipa": "/ˈtɝki ˈdrʌmˌstɪk/",
+            "originalMeaning": "The large lower leg of a roasted turkey, a fixture of Thanksgiving dinners and a famous snack at American fairs and theme parks.",
+            "synonyms": [
+              "turkey leg"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My uncle always claims a turkey drumstick at Thanksgiving.",
+              "We ate giant smoked turkey drumsticks at the state fair."
+            ],
+            "historicalEvolution": "Roast turkey became the centerpiece of American Thanksgiving in the 1800s; giant smoked 'turkey legs' became a fair and theme-park snack in the late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdrʌm ˌstɪk",
-          "fastIpa": "ˈdrʌmˌstɪk",
-          "notes": "重音在第一音节；开头 dr 连读成一个滑音，别读成『朱』；stick 的 i 是短音 /ɪ/。"
+          "slowIpa": "/ˈdrʌm.ˌstɪk/",
+          "fastIpa": "/ˈdrʌmˌstɪk/",
+          "carefulSpeakerGuide": "Two syllables: DRUM-stick. Main stress on 'drum' with the short /ʌ/ of 'up'; secondary stress on 'stick'.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated: 'stick' sounds closer to 'sdick'.",
+            "The final k is often unreleased before another consonant: 'drumstick bones'."
+          ],
+          "intonationAndChunking": "Compound stress: DRUMstick. In 'chicken DRUMsticks' the main stress stays on 'drum'.",
+          "keyDifference": "Keep the dr- cluster tight (no vowel between d and r) and use /ʌ/, not 'drahm' or 'droom'."
         },
-        "usageNotes": "drumstick 严格指鸡的『小腿』部位（带骨棒状）；整条鸡腿（大腿+小腿）在美国常说 chicken leg。海报 gloss『鸡腿』按日常说法收，点餐时心里有数即可。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "drumstick",
+              "explanation": "Written as one word; countable: 'a drumstick', 'a pack of drumsticks'. Usually preceded by the bird: 'chicken drumsticks', 'turkey drumstick'. The 'leg' of a chicken includes both the drumstick and the thigh."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a Thanksgiving table, a child holds up a roasted turkey drumstick with both hands, grinning, while relatives laugh; medium shot, warm golden indoor light in autumn. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdrʌmˌstɪk/"
       }
     },
     {
       "id": "09",
       "word": "bacon",
       "chinese": "培根",
-      "ipa": "ˈbeɪkən",
+      "ipa": "/ˈbeɪkn̩/",
       "image": "vocab/meats/09.webp",
       "analysis": {
-        "sense": "Thin strips of salted, smoked pork, usually from the belly, fried crisp for breakfast or added to sandwiches and burgers.",
-        "definition": "Cured and smoked pork sliced into strips; American bacon comes from the pork belly and fries up crisp, a breakfast staple.",
-        "examples": [
-          "He had eggs and bacon for breakfast.",
-          "The BLT is just bacon, lettuce, and tomato."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "bacon bit",
-            "pos": "noun",
-            "chinese": "培根碎"
-          },
-          {
-            "word": "Canadian bacon",
-            "pos": "noun",
-            "chinese": "加拿大培根（背肉制）"
-          }
-        ],
-        "synonyms": [
-          "cured pork strips"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "beacon"
-        ],
-        "history": "源自古法语 bacon（咸猪肉），再上溯到日耳曼语源 bakkon（背肉）；词源本是猪背肉，但美国培根改用猪腹肉（pork belly），所以美式 bacon 是条纹分明的『五花培根』。",
-        "mnemonic": "bacon 和 beacon（灯塔）只差一个字母：早餐盘里滋滋作响的是 bacon，别把培根读成灯塔。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Bacon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "早餐语境的国民词；美国人爱培根爱到把它做成口头禅，bacon 还出现在大量美式俚语和菜单创新菜里。"
-        },
+        "translation": "培根；烟熏咸肉",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "词本身美英通用，但实物有别：美式 bacon 是腹肉条纹培根、煎得酥脆；英式多为背肉培根。在美国点 bacon，上的就是条纹腹肉版。",
+          "status": "american",
+          "explanation": "Yes — in American English 'bacon' means thin strips of cured, smoked pork belly fried crisp; British 'back bacon' is a different cut that Americans call 'Canadian bacon' when it is the round, ham-like kind.",
           "evidence": [
-            "美式早餐标配 eggs and bacon",
-            "经典三明治 BLT 以 bacon 打头"
+            "American breakfast menus: 'bacon and eggs', 'a side of bacon', 'BLT' (bacon, lettuce, and tomato).",
+            "British 'rasher of bacon' is American 'strip' or 'slice of bacon'.",
+            "'Canadian bacon' is the American name for round slices of cured pork loin."
           ]
         },
+        "terms": [
+          {
+            "term": "bacon",
+            "chinese": "培根；烟熏咸肉",
+            "ipa": "/ˈbeɪkən/",
+            "originalMeaning": "Cured and usually smoked meat from the belly (in the US) or back of a pig, sold in thin strips and fried; uncountable.",
+            "synonyms": [
+              "streaky bacon",
+              "side pork"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The smell of bacon frying got everyone out of bed.",
+              "Can I get extra bacon on my burger?"
+            ],
+            "historicalEvolution": "From Old French 'bacon', of Germanic origin and related to 'back'. It meant pork in general in Middle English and narrowed to cured pork side by the 1600s."
+          },
+          {
+            "term": "bring home the bacon",
+            "chinese": "挣钱养家；赢得成功",
+            "ipa": "/ˈbrɪŋ ˌhoʊm ðə ˈbeɪkən/",
+            "originalMeaning": "To earn the money that supports a household; also, less often, to succeed or win. Informal.",
+            "synonyms": [
+              "be the breadwinner",
+              "earn a living",
+              "put food on the table"
+            ],
+            "antonyms": [
+              "live off someone",
+              "be unemployed"
+            ],
+            "examples": [
+              "She works two jobs to bring home the bacon.",
+              "In their house, he's the one who brings home the bacon while she runs the business side."
+            ],
+            "historicalEvolution": "Of uncertain origin; it is often linked to old English and American contests where the winner took home a pig. The phrase became popular in American English in the early 1900s."
+          },
+          {
+            "term": "a strip of bacon",
+            "chinese": "一片培根",
+            "ipa": "/ə ˈstrɪp əv ˈbeɪkən/",
+            "originalMeaning": "One long thin slice of bacon; the usual American way to count it, where British English says 'a rasher'.",
+            "synonyms": [
+              "a slice of bacon",
+              "a rasher of bacon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Each sandwich gets three strips of bacon.",
+              "The dog stole a strip of bacon off my plate."
+            ],
+            "historicalEvolution": "'Strip' for a long narrow piece dates from the 1400s; 'strip of bacon' is the everyday American counting phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbeɪ kən",
-          "fastIpa": "ˈbeɪkən",
-          "notes": "重音在第一音节；ba 读 /beɪ/ 双元音滑到位，词尾 con 弱读成 /kən/。"
+          "slowIpa": "/ˈbeɪ.kən/",
+          "fastIpa": "/ˈbeɪkn̩/",
+          "carefulSpeakerGuide": "Two syllables: BAY-kun. Stress the first syllable with the diphthong /eɪ/; the second is a weak schwa or a syllabic n.",
+          "fastSpeechFeatures": [
+            "The second syllable often becomes a syllabic n: 'bay-kn'.",
+            "In 'bacon and eggs', 'and' shrinks to /n̩/: /ˈbeɪkənəˈnɛɡz/."
+          ],
+          "intonationAndChunking": "'BAcon and EGGS' — two stresses with the fall on 'eggs'; 'bring home the BAcon' puts the main stress on 'ba-'.",
+          "keyDifference": "Keep the first vowel a full /eɪ/ ('bay'), not 'beh' or 'bah', and the second syllable weak, not 'con'."
         },
-        "usageNotes": "bacon 指肉时不可数（two strips of bacon）。与 beacon（灯塔、信标）拼写只差一字母，是经典易混词；与 ham 的区别是 bacon 多为腹肉切片、烟熏味重。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "bacon",
+              "explanation": "Uncountable: 'some bacon', 'a pound of bacon', not 'a bacon' or 'bacons'. Count with 'strip' or 'slice': 'two strips of bacon'. It modifies other nouns freely: 'bacon cheeseburger', 'bacon bits'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: strips of bacon sizzling in a cast-iron skillet beside fried eggs on a home stove, a person lifting one crisp strip with tongs; close-up, warm morning kitchen light with a little steam. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbeɪkn̩/"
       }
     },
     {
       "id": "10",
       "word": "breast",
       "chinese": "胸肉",
-      "ipa": "brɛst",
+      "ipa": "/brɛs/",
       "image": "vocab/meats/10.webp",
       "analysis": {
-        "sense": "The meaty front part of a chicken or turkey, often sold boneless and skinless (also bone-in, skin-on) as a lean, white-meat cut.",
-        "definition": "The chest meat of poultry — a thick, lean cut, sold boneless and skinless or bone-in with skin, and the most popular part of the chicken in the US.",
-        "examples": [
-          "Grilled chicken breast is a go-to healthy dinner.",
-          "She sliced the turkey breast for sandwiches."
-        ],
-        "forms": [
-          "breasts"
-        ],
-        "wordFamily": [
-          {
-            "word": "breastbone",
-            "pos": "noun",
-            "chinese": "胸骨"
-          },
-          {
-            "word": "boneless breast",
-            "pos": "noun",
-            "chinese": "去骨胸肉"
-          }
-        ],
-        "synonyms": [
-          "chest meat"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 breost（胸），是日耳曼语族的古老词；用在禽类身上专指胸脯肉——鸡胸肉脂肪低、蛋白高，是美国健身餐的第一主角。",
-        "mnemonic": "breast 就是『胸口的肉』：鸡把胸脯挺在最前面，那块最厚最瘦的白肉就是 breast。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Breast' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "超市与健身饮食语境高频；点名时多说全称 chicken breast / turkey breast，单说 breast 也都懂。"
-        },
+        "translation": "胸肉；鸡胸肉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；boneless skinless chicken breast（去骨去皮鸡胸）是美国超市销量最高的肉类单品之一。",
+          "explanation": "Yes — in a food context Americans say 'breast' for the chest meat of poultry, nearly always with the bird named: 'chicken breast', 'turkey breast'.",
           "evidence": [
-            "美国超市标签 boneless skinless chicken breast",
-            "健身餐单里的 grilled chicken breast"
+            "Packaging reads 'boneless skinless chicken breasts', the best-selling US chicken cut.",
+            "Delis sell 'oven-roasted turkey breast' for sandwiches.",
+            "Shared with British English; on its own 'breast' can feel awkward, so the bird is usually named."
           ]
         },
+        "terms": [
+          {
+            "term": "breast",
+            "chinese": "胸肉",
+            "ipa": "/brɛst/",
+            "originalMeaning": "The meat from the chest of a bird, especially a chicken or turkey; lean white meat sold whole, halved, or boneless.",
+            "synonyms": [
+              "white meat",
+              "breast meat"
+            ],
+            "antonyms": [
+              "dark meat"
+            ],
+            "examples": [
+              "Pound the breasts thin so they cook evenly.",
+              "Do you want white meat or dark meat? The breast is a little dry."
+            ],
+            "historicalEvolution": "From Old English 'brēost' (chest, breast), a Germanic word. Its use for the chest meat of poultry dates from at least the 1500s."
+          },
+          {
+            "term": "chicken breast",
+            "chinese": "鸡胸肉",
+            "ipa": "/ˈtʃɪkən ˌbrɛst/",
+            "originalMeaning": "The breast meat of a chicken, often sold boneless and skinless; the most popular cut of chicken in the US, valued as lean protein.",
+            "synonyms": [
+              "chicken breast fillet",
+              "white meat"
+            ],
+            "antonyms": [
+              "chicken thigh"
+            ],
+            "examples": [
+              "He meal-preps grilled chicken breast and rice for the whole week.",
+              "Boneless skinless chicken breasts are on sale this week."
+            ],
+            "historicalEvolution": "Boneless chicken breast became a mass-market American product from the 1980s, driven by low-fat diet trends and industrial poultry processing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "brɛst",
-          "fastIpa": "brɛst",
-          "notes": "只有一个音节；元音是短音 /ɛ/，嘴巴半开，别读成长音。"
+          "slowIpa": "/brɛst/",
+          "fastIpa": "/brɛs/",
+          "carefulSpeakerGuide": "One syllable: BREST. The vowel is short /ɛ/ as in 'bed', not 'ee'. Start with a tight br- cluster and end with st.",
+          "fastSpeechFeatures": [
+            "Before a consonant the t often drops: 'breast meat' sounds like 'bres meat' /ˈbrɛs ˌmit/.",
+            "Plural 'breasts' is often simplified to /brɛss/ or /brɛs/ in fast speech."
+          ],
+          "intonationAndChunking": "Compound stress on the bird: 'CHICKen breast', 'TURkey breast'.",
+          "keyDifference": "Say /ɛ/ as in 'best', never 'breest'; and do not add a vowel between b and r."
         },
-        "usageNotes": "海报 gloss『胸肉』在本帖语境里指禽类胸脯肉，最常见的是鸡胸肉。与 beast（野兽）只差一个字母，拼写当心。禽类分 white meat（胸、翅）与 dark meat（腿），breast 是白肉代表。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "breast",
+              "explanation": "Countable as a cut: 'two chicken breasts'. Used uncountably for the meat in general: 'sliced turkey breast'. Common modifiers come first: 'boneless skinless chicken breast', 'bone-in breast'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a home cook slices a grilled chicken breast on a cutting board next to bowls of rice and broccoli for meal prep; medium close-up, bright natural kitchen daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/brɛs/"
       }
     },
     {
       "id": "11",
       "word": "ham",
       "chinese": "火腿",
-      "ipa": "hæm",
+      "ipa": "/hæm/",
       "image": "vocab/meats/11.webp",
       "analysis": {
-        "sense": "Cured meat from the upper part of a pig's leg, sold sliced for sandwiches or whole for holiday dinners.",
-        "definition": "Pork leg that has been cured, smoked, or both; eaten cold in slices, baked as a holiday centerpiece, or diced into soups and eggs.",
-        "examples": [
-          "She made a ham and cheese sandwich.",
-          "A baked ham is the centerpiece of their Easter table."
-        ],
-        "forms": [
-          "hams",
-          "hammed",
-          "hamming"
-        ],
-        "wordFamily": [
-          {
-            "word": "ham hock",
-            "pos": "noun",
-            "chinese": "猪肘；火腿蹄髈"
-          },
-          {
-            "word": "hamstring",
-            "pos": "noun",
-            "chinese": "腿筋；腘绳肌"
-          }
-        ],
-        "synonyms": [
-          "cured pork leg"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "yam"
-        ],
-        "history": "源自古英语 hamm（腿弯、后腿），本义是猪后腿的部位名；因为火腿正是用猪后腿腌制而成，部位名就变成了肉名——ham 是『以部位命名的肉』。",
-        "mnemonic": "ham 的老家是『腿弯』：猪后腿弯处的那块肉腌起来，就是 ham（火腿）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Ham' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "三明治与节庆大餐的日常词；口语里 ham 还可指『演技浮夸的演员』，是另一个常见义，看语境区分。"
-        },
+        "translation": "火腿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国火腿分 city ham（湿腌）与 country ham（干腌咸火腿），后者是南方名产。",
+          "explanation": "Yes — 'ham' is the standard American word for cured pork leg, eaten as sliced deli meat or baked whole for holidays like Easter and Christmas.",
           "evidence": [
-            "美国熟食店的 ham and cheese sandwich",
-            "节日大餐 honey-glazed ham（蜜汁火腿）"
+            "Deli counters sell 'Black Forest ham', 'honey ham', 'smoked ham'.",
+            "A glazed 'spiral ham' is a common American Easter and Christmas centerpiece.",
+            "Shared with British English; informal 'ham' (overacting performer) is also used in both."
           ]
         },
+        "terms": [
+          {
+            "term": "ham",
+            "chinese": "火腿",
+            "ipa": "/hæm/",
+            "originalMeaning": "Meat from the upper part of a pig's hind leg, preserved by curing with salt and often smoked; uncountable as food, countable for a whole one.",
+            "synonyms": [
+              "cured pork",
+              "gammon",
+              "prosciutto"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll take a ham and Swiss on rye.",
+              "We bought a ten-pound ham for Easter dinner."
+            ],
+            "historicalEvolution": "From Old English 'hamm', meaning the back of the knee or the thigh. By the 1500s it meant the thigh of a pig cut and cured as meat."
+          },
+          {
+            "term": "glazed ham",
+            "chinese": "蜜汁火腿",
+            "ipa": "/ˌɡleɪzd ˈhæm/",
+            "originalMeaning": "A whole cooked ham brushed with a sweet glaze, such as honey or brown sugar, and baked; a traditional American holiday main dish.",
+            "synonyms": [
+              "honey-baked ham",
+              "spiral ham",
+              "holiday ham"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Mom's brown-sugar glazed ham is the star of every Easter dinner.",
+              "We had leftover glazed ham sandwiches for days."
+            ],
+            "historicalEvolution": "Baking a whole ham with a sweet glaze has long been a holiday tradition in the American South and Midwest; pre-sliced spiral hams spread nationally in the late twentieth century."
+          },
+          {
+            "term": "ham it up",
+            "chinese": "做作地表演；故意夸张搞笑",
+            "ipa": "/ˈhæm ɪt ˌʌp/",
+            "originalMeaning": "To act in an exaggerated, theatrical way to get attention or laughs; from a separate sense of 'ham', a showy actor. Informal.",
+            "synonyms": [
+              "overact",
+              "clown around",
+              "show off"
+            ],
+            "antonyms": [
+              "play it straight",
+              "underplay"
+            ],
+            "examples": [
+              "He loves to ham it up whenever there's a camera around.",
+              "The kids hammed it up for the family photo."
+            ],
+            "historicalEvolution": "'Ham' for a showy, unskilled actor is American slang from the 1880s, possibly from 'hamfatter', a minstrel-show term; its exact origin is uncertain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hæm",
-          "fastIpa": "hæm",
-          "notes": "只有一个音节；元音 /æ/ 要张大嘴读，像羊叫的『咩』音，别读成『海姆』。"
+          "slowIpa": "/hæm/",
+          "fastIpa": "/hæm/",
+          "carefulSpeakerGuide": "One syllable: HAM. A clear h, the American /æ/ as in 'cat', and a closed m with the lips together.",
+          "fastSpeechFeatures": [
+            "In 'ham and cheese', 'and' shrinks to /n̩/: /ˈhæmən ˈtʃiz/.",
+            "In 'ham it up' the words link: /ˈhæmɪˈɾʌp/, with the t flapped."
+          ],
+          "intonationAndChunking": "'HAM and CHEESE' — two stresses, falling on 'cheese'; 'glazed HAM' stresses 'ham'.",
+          "keyDifference": "Pronounce the h and close the lips for m; without h it becomes 'am', and an open ending sounds like 'han'."
         },
-        "usageNotes": "⚠️ 海报标音 [hæem] 把元音误写成双音，本卡按 hæm 收录。ham 是猪后腿腌肉；与同为猪肉加工品的 bacon（腹肉条）部位不同。与 yam（红薯）读音相近，听力里靠语境分。"
+        "grammar": {
+          "structure": "Uncountable noun (food); countable noun (a whole ham)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ham",
+              "explanation": "As meat it is uncountable: 'a slice of ham', 'some ham'. A whole cured leg is countable: 'a ham', 'two hams'. The verb 'ham' appears only in 'ham it up' (hammed, hamming)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a holiday dinner table with a brown-sugar glazed spiral ham on a platter as a grandmother slices it for family members; medium shot, warm evening light with soft candle glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hæm/"
       }
     },
     {
       "id": "12",
       "word": "thigh",
       "chinese": "大腿",
-      "ipa": "θaɪ",
+      "ipa": "/θaɪ/",
       "image": "vocab/meats/12.webp",
       "analysis": {
-        "sense": "The upper part of a chicken's leg, a juicy dark-meat cut sold with the bone in or boneless.",
-        "definition": "The thick upper leg of a chicken or turkey; in cooking, chicken thighs are the flavorful dark-meat cut cooks love for staying juicy.",
-        "examples": [
-          "Chicken thighs stay juicy even if you overcook them a little.",
-          "Boneless thighs are great for stir-fry."
-        ],
-        "forms": [
-          "thighs"
-        ],
-        "wordFamily": [
-          {
-            "word": "thigh bone",
-            "pos": "noun",
-            "chinese": "股骨（口语说法）"
-          },
-          {
-            "word": "drumstick",
-            "pos": "noun",
-            "chinese": "（鸡）小腿"
-          }
-        ],
-        "synonyms": [
-          "upper leg meat"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 theoh（大腿），是人体与动物共用的古老部位词；拼写里的 gh 早已不发音，只留下 thai 式的读音轮廓——thigh 的读音其实就藏在拼写后半截。",
-        "mnemonic": "thigh 读作 θaɪ：把 high 前面换上咬舌的 th，就是 thigh（大腿）——读音= th + high。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Thigh' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "超市与烹饪语境常用；鸡大腿是美国家庭餐桌上性价比最高的部位，食谱里出现频率极高。"
-        },
+        "translation": "大腿肉；鸡腿肉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市标签 chicken thighs 是标准品名，boneless skinless thighs 常见于食谱。",
+          "explanation": "Yes — Americans call the upper leg of a chicken or turkey the 'thigh', and 'chicken thighs' are a popular, cheaper dark-meat cut.",
           "evidence": [
-            "美国超市标签 chicken thighs",
-            "食谱高频句 chicken thighs, bone-in"
+            "Packaging: 'boneless skinless chicken thighs', 'bone-in thighs'.",
+            "American cooks praise thighs as juicier and harder to overcook than breast.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "thigh",
+            "chinese": "大腿；腿肉",
+            "ipa": "/θaɪ/",
+            "originalMeaning": "The upper part of a bird's leg, above the drumstick, eaten as dark meat; more generally, the part of the leg between hip and knee.",
+            "synonyms": [
+              "upper leg",
+              "dark meat"
+            ],
+            "antonyms": [
+              "breast"
+            ],
+            "examples": [
+              "Thighs stay juicy even if you leave them on the grill a little too long.",
+              "I prefer the thigh; the breast is too dry for me."
+            ],
+            "historicalEvolution": "From Old English 'þēoh', a Germanic word for the upper leg. Its use for poultry cuts follows the general body-part meaning."
+          },
+          {
+            "term": "chicken thigh",
+            "chinese": "鸡腿肉；鸡大腿",
+            "ipa": "/ˈtʃɪkən ˌθaɪ/",
+            "originalMeaning": "The thigh of a chicken sold as a cut, with or without bone and skin; prized for flavor and moistness and usually cheaper than breast.",
+            "synonyms": [
+              "thigh meat",
+              "boneless thigh"
+            ],
+            "antonyms": [
+              "chicken breast"
+            ],
+            "examples": [
+              "These soy-garlic chicken thighs are ready in thirty minutes.",
+              "Bone-in chicken thighs are the cheapest protein in the meat case."
+            ],
+            "historicalEvolution": "Sold as a separate cut once supermarkets began selling chicken in parts rather than whole birds in the mid-twentieth century; boneless thighs became widely popular in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "θaɪ",
-          "fastIpa": "θaɪ",
-          "notes": "只有一个音节；开头 th 是清辅音 /θ/，舌尖轻咬再送气，别读成『赛』。"
+          "slowIpa": "/θaɪ/",
+          "fastIpa": "/θaɪ/",
+          "carefulSpeakerGuide": "One syllable: THIGH. Start with the voiceless th /θ/ (tongue tip lightly between the teeth, air flowing), then the 'eye' diphthong. The gh is silent.",
+          "fastSpeechFeatures": [
+            "In 'chicken thighs' the n flows into th; keep the tongue forward so it does not become 's' or 'f'.",
+            "Plural 'thighs' ends in a voiced /z/: /θaɪz/."
+          ],
+          "intonationAndChunking": "Compound stress on the bird: 'CHICKen thighs'. In contrasts, stress shifts: 'I like THIGHS, not breasts.'",
+          "keyDifference": "Use a real /θ/; 'sigh', 'tie', or 'fie' are the common mistakes."
         },
-        "usageNotes": "海报 gloss『大腿』在本帖指鸡大腿肉：鸡腿分两段——上段 thigh（大腿）、下段 drumstick（小腿）。thigh 与 high 只差开头辅音，读音结构相同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "thigh",
+              "explanation": "Countable: 'a thigh', 'six chicken thighs'. Plural adds -s, pronounced /z/. Common modifiers: 'boneless skinless', 'bone-in, skin-on'. Silent gh, as in 'high' and 'sigh'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: golden, crispy-skinned chicken thighs in a cast-iron pan just out of the oven, a cook spooning pan juices over them; close-up, warm kitchen light with steam rising. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/θaɪ/"
       }
     },
     {
       "id": "13",
       "word": "sausage",
       "chinese": "香肠",
-      "ipa": "ˈsɔsɪdʒ",
+      "ipa": "/ˈsɔsɪdʒ/",
       "image": "vocab/meats/13.webp",
       "analysis": {
-        "sense": "Ground meat mixed with spices, stuffed into a casing, and sold in links — grilled, fried, or sliced into dishes.",
-        "definition": "Seasoned ground meat packed into a tube-shaped casing; American cookouts feature Italian sausage, bratwurst, and breakfast sausage.",
-        "examples": [
-          "He grilled sausages for the cookout.",
-          "Breakfast sausage goes with eggs and toast."
-        ],
-        "forms": [
-          "sausages"
-        ],
-        "wordFamily": [
-          {
-            "word": "sausage link",
-            "pos": "noun",
-            "chinese": "一节香肠"
-          },
-          {
-            "word": "sausage patty",
-            "pos": "noun",
-            "chinese": "香肠肉饼"
-          }
-        ],
-        "synonyms": [
-          "seasoned meat links"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "massage"
-        ],
-        "history": "源自古法语 saussiche，来自拉丁语 salsus（加盐的）——香肠的词根就是『盐』：没有冰箱的年代，盐腌加灌肠是保存肉的办法，sausage 字面就是『盐渍肉』。",
-        "mnemonic": "sausage 的词根是『盐』（salsus）：盐渍的肉灌进肠衣，就是 sausage——记住盐，就记住香肠的来历。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Sausage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "烧烤与早餐语境高频；美国超市按风味分 Italian sausage、bratwurst、breakfast sausage 等多个品类。"
-        },
+        "translation": "香肠",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式语境里 sausage 多指生鲜灌肠（需煎烤熟），与中式腊肠的干制形态不同，买时看标签。",
+          "explanation": "Yes — 'sausage' is the standard American word; Americans distinguish breakfast sausage, Italian sausage, bratwurst, and hot dogs, and count sausages in 'links' or 'patties'.",
           "evidence": [
-            "美式烧烤标配 grilled sausages",
-            "早餐菜单的 sausage and eggs"
+            "Breakfast menus offer 'sausage links or patties'.",
+            "Grocery stores sell 'Italian sausage, mild or hot' and 'smoked sausage'.",
+            "British 'bangers' is not used in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "sausage",
+            "chinese": "香肠",
+            "ipa": "/ˈsɔsɪdʒ/",
+            "originalMeaning": "Seasoned ground meat, usually pork, stuffed into a tubular casing or shaped into patties, then cooked, cured, or smoked.",
+            "synonyms": [
+              "link",
+              "bratwurst",
+              "wiener"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We grilled Italian sausages with peppers and onions.",
+              "I'll have scrambled eggs, toast, and a side of sausage."
+            ],
+            "historicalEvolution": "From Old North French 'saussiche', from Late Latin 'salsicia', from 'salsus' (salted). It entered English in the 1400s."
+          },
+          {
+            "term": "breakfast sausage",
+            "chinese": "早餐香肠",
+            "ipa": "/ˈbrɛkfəst ˌsɔsɪdʒ/",
+            "originalMeaning": "Mildly spiced fresh pork sausage, often with sage, served as small links or flat patties at American breakfasts.",
+            "synonyms": [
+              "sausage links",
+              "sausage patties"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The diner's breakfast sausage is made in-house.",
+              "Do you want bacon or breakfast sausage with your pancakes?"
+            ],
+            "historicalEvolution": "Fresh country pork sausage seasoned with sage was a farm tradition in the US; packaged breakfast sausage links and patties became supermarket staples in the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɔ sɪdʒ",
-          "fastIpa": "ˈsɔsɪdʒ",
-          "notes": "重音在第一音节；结尾 -age 读 /ɪdʒ/，别读成『萨塞奇』式的两段重音。海报标音把结尾误写成 [ds]，本卡已订正。"
+          "slowIpa": "/ˈsɔ.sɪdʒ/",
+          "fastIpa": "/ˈsɔsɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: SAW-sij. Stress the first syllable; the second syllable is a short 'ij', not 'age'. Many Americans say the first vowel as 'ah' (SAH-sij).",
+          "fastSpeechFeatures": [
+            "The second vowel reduces toward /ə/: /ˈsɔsədʒ/.",
+            "Plural 'sausages' adds a syllable: /ˈsɔsədʒəz/."
+          ],
+          "intonationAndChunking": "'iTALian SAUsage' — main stress on 'sau-'; 'BREAKfast sausage' stresses 'break-' as a compound.",
+          "keyDifference": "End with a short /ɪdʒ/ ('sij'), not 'saw-SAGE' with stress or a full 'age' vowel."
         },
-        "usageNotes": "sausage 是『调味肉馅灌肠』的总称，可数（two sausages 两根）。与 massage（按摩）拼写神似，是经典看错词。与 bacon、ham 并列美式早餐三大件。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "sausage",
+              "explanation": "Countable for individual pieces ('two sausages', 'a sausage link') and uncountable for the meat in general ('a pound of sausage', 'pizza with sausage'). Units: 'link', 'patty', 'slice'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a backyard grill, a man turns Italian sausages next to sizzling peppers and onions with tongs while friends hold buns; medium close-up, warm late-afternoon sunlight and light smoke. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɔsɪdʒ/"
       }
     },
     {
       "id": "14",
       "word": "wing",
       "chinese": "翅膀",
-      "ipa": "wɪŋ",
+      "ipa": "/wɪŋ/",
       "image": "vocab/meats/14.webp",
       "analysis": {
-        "sense": "The wing of a chicken, cooked and sauced as a snack — Buffalo wings are the famous American version.",
-        "definition": "The whole wing of a chicken (or other bird) — as food, usually fried and tossed in sauce, as in Buffalo wings; also the body part a bird uses to fly.",
-        "examples": [
-          "We ordered twenty wings for the game.",
-          "Buffalo wings come with celery and blue cheese dip."
-        ],
-        "forms": [
-          "wings",
-          "winged",
-          "winging"
-        ],
-        "wordFamily": [
-          {
-            "word": "wing sauce",
-            "pos": "noun",
-            "chinese": "鸡翅酱"
-          },
-          {
-            "word": "chicken wing",
-            "pos": "noun",
-            "chinese": "鸡翅"
-          }
-        ],
-        "synonyms": [
-          "chicken wing"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "win"
-        ],
-        "history": "源自古诺尔斯语 vængr（翅膀），维京人把这个词带进英语；本义是鸟的飞行器官，用在餐桌上专指鸡翅——美国水牛城酒吧把它做成国民小吃后，wing 单独出现多半就是鸡翅。",
-        "mnemonic": "wing 的结尾是后鼻音 ŋ：舌根顶住、鼻子出声，读成 wɪŋ 而不是 wɪn——多个『nɡ 的尾巴』就是翅膀。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Wing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "体育酒吧与外卖菜单的国民词；看球配 wings 是美式经典场景，点单直接说数量加口味。"
-        },
+        "translation": "鸡翅；翅膀",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "wing 本身美英通用；鸡翅小吃文化以美国为中心：Buffalo wings 1964 年诞生于纽约州水牛城酒吧，如今是超级碗期间消费量最大的食物之一。",
+          "status": "american",
+          "explanation": "Yes — as food, Americans say 'wings' for chicken wings, especially Buffalo wings, ordered by the dozen or pound at sports bars; 'wings' alone almost always means chicken wings on a menu.",
           "evidence": [
-            "超级碗周末全美吃掉十亿级鸡翅",
-            "酒吧菜单的 wing night（鸡翅特价夜）"
+            "Sports bars advertise 'wing night' and sell wings by the pound with a choice of sauces.",
+            "Super Bowl Sunday is the peak day for American wing sales.",
+            "Buffalo wings originated in Buffalo, New York."
           ]
         },
+        "terms": [
+          {
+            "term": "wing",
+            "chinese": "鸡翅；翅膀",
+            "ipa": "/wɪŋ/",
+            "originalMeaning": "The wing of a chicken or other bird as a cut of meat, usually split into a flat and a drumette; also the limb a bird uses to fly.",
+            "synonyms": [
+              "chicken wing",
+              "flat",
+              "drumette"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We ordered fifty wings for the Super Bowl party.",
+              "Do you want your wings mild, hot, or extra hot?"
+            ],
+            "historicalEvolution": "From Old Norse 'vængr', which replaced Old English 'feþra' around the 1200s. The food sense is the ordinary body-part meaning applied to poultry."
+          },
+          {
+            "term": "Buffalo wings",
+            "chinese": "水牛城辣鸡翅",
+            "ipa": "/ˈbʌfəˌloʊ ˈwɪŋz/",
+            "originalMeaning": "Deep-fried chicken wings tossed in a spicy sauce of hot sauce and butter, served with celery and blue cheese or ranch dressing.",
+            "synonyms": [
+              "hot wings",
+              "spicy wings"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Buffalo wings are the go-to snack at our game nights.",
+              "These Buffalo wings are so hot I need a glass of milk."
+            ],
+            "historicalEvolution": "Named after Buffalo, New York, where the Anchor Bar is credited with inventing them in 1964. They spread nationwide in the 1980s with sports bars and chains."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "wɪŋ",
-          "fastIpa": "wɪŋ",
-          "notes": "只有一个音节；结尾 /ŋ/ 是后鼻音，舌面后部抬起，别读成 /n/——海报标音 [wɪn] 读出来是 win（赢），本卡已订正。"
+          "slowIpa": "/wɪŋ/",
+          "fastIpa": "/wɪŋ/",
+          "carefulSpeakerGuide": "One syllable: WING. Round your lips for w (not v), use a short /ɪ/, and end with the back nasal /ŋ/ with no hard g after it.",
+          "fastSpeechFeatures": [
+            "Plural 'wings' ends in /ŋz/: /wɪŋz/, with no g sound.",
+            "In 'hot wings' the t is unreleased or glottal: /ˈhɑʔ ˌwɪŋz/."
+          ],
+          "intonationAndChunking": "'BUFfalo wings' and 'HOT wings' stress the first word; 'chicken WINGS' often stresses 'wings'.",
+          "keyDifference": "Start with w, not v, and end on /ŋ/ without adding a 'g' or a vowel ('wing-guh')."
         },
-        "usageNotes": "⚠️ 海报标音 [wɪn] 是 win 的读音，wing 的结尾是后鼻音 /ŋ/，本卡已订正。餐桌上 wing 默认指鸡翅；整只鸡翅分 drumette、flat、tip 三节，菜单上最常见的是前两节。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "wing",
+              "explanation": "Countable: 'a wing', 'a dozen wings', 'a pound of wings'. On menus the plural is the norm. Common compounds: 'wing sauce', 'wing night', 'wingspan'. 'Wing it' (improvise) is an unrelated idiom."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: friends at a sports bar booth reach for saucy Buffalo wings piled on a platter with celery sticks and blue cheese dip, a game blurred on a TV behind them; medium shot, warm bar lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɪŋ/"
       }
     },
     {
       "id": "15",
       "word": "steak",
       "chinese": "牛排",
-      "ipa": "steɪk",
+      "ipa": "/steɪk/",
       "image": "vocab/meats/15.webp",
       "analysis": {
-        "sense": "A thick slice of quality beef cut for grilling or frying — ribeye, sirloin, and filet mignon are famous steak cuts.",
-        "definition": "A flat, thick cut of meat, usually beef, cooked quickly over high heat and served by doneness — rare, medium, or well done.",
-        "examples": [
-          "He ordered a ribeye steak, medium rare.",
-          "This steakhouse is known for its dry-aged steaks."
-        ],
-        "forms": [
-          "steaks"
-        ],
-        "wordFamily": [
-          {
-            "word": "steakhouse",
-            "pos": "noun",
-            "chinese": "牛排馆"
-          },
-          {
-            "word": "steak knife",
-            "pos": "noun",
-            "chinese": "牛排刀"
-          }
-        ],
-        "synonyms": [
-          "beef cut"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "stake"
-        ],
-        "history": "源自古诺尔斯语 steik（烤肉块），与 steikja（架在叉上烤）有关；维京词进入英语后专指『厚切待煎烤的肉块』，如今默认就是牛排，也可扩展到其他肉（salmon steak 三文鱼排）。",
-        "mnemonic": "steak 和 stake（木桩）同音：把厚肉块像木桩一样『钉』在烤架上煎——同音词一起记，拼写靠画面分。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Steak' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "餐厅点单核心词；点牛排必被问 How would you like it cooked?（要几分熟），是美国餐厅的固定对话。"
-        },
+        "translation": "牛排",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国牛排文化全球知名，ribeye、New York strip 等部位名都是美式切法体系。",
+          "explanation": "Yes — 'steak' is the everyday American word, and on its own it means beef steak; other kinds are named ('salmon steak', 'tuna steak'). Americans order it by doneness.",
           "evidence": [
-            "美国牛排馆菜单的 ribeye / filet mignon",
-            "点单固定问句 How would you like it cooked?"
+            "Steakhouse menus list cuts like 'ribeye', 'New York strip', 'filet mignon', and 'T-bone'.",
+            "Servers ask 'How would you like your steak?' expecting 'rare', 'medium-rare', 'medium', or 'well-done'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "steak",
+            "chinese": "牛排",
+            "ipa": "/steɪk/",
+            "originalMeaning": "A thick slice of high-quality meat, especially beef, cut across the muscle and cooked quickly by grilling, broiling, or pan-searing.",
+            "synonyms": [
+              "beefsteak",
+              "cut of beef"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He grilled two steaks for our anniversary dinner.",
+              "I like my steak medium-rare with a little salt."
+            ],
+            "historicalEvolution": "From Old Norse 'steik' (a piece of meat roasted on a stick), related to 'stick'. It entered English in the 1400s."
+          },
+          {
+            "term": "medium-rare",
+            "chinese": "三分熟；五分熟偏生",
+            "ipa": "/ˌmidiəm ˈrɛr/",
+            "originalMeaning": "Cooked so the center is warm and red-pink, between rare and medium; the most commonly recommended doneness for American steak.",
+            "synonyms": [
+              "pink in the middle"
+            ],
+            "antonyms": [
+              "well-done"
+            ],
+            "examples": [
+              "I'll have the ribeye, medium-rare, please.",
+              "Chefs usually recommend medium-rare for a good cut of steak."
+            ],
+            "historicalEvolution": "'Rare' meaning lightly cooked comes from Old English 'hrēr' (lightly boiled), unrelated to 'rare' (uncommon). 'Medium-rare' joined the doneness scale in the twentieth century."
+          },
+          {
+            "term": "steakhouse",
+            "chinese": "牛排馆",
+            "ipa": "/ˈsteɪkˌhaʊs/",
+            "originalMeaning": "A restaurant specializing in steaks, often upscale with large portions and sides like baked potatoes and creamed spinach.",
+            "synonyms": [
+              "chophouse",
+              "grill"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We took the clients to a steakhouse downtown.",
+              "That steakhouse dry-ages its beef for forty-five days."
+            ],
+            "historicalEvolution": "Steakhouses grew out of nineteenth-century American chophouses and became a classic American restaurant type, especially in cities like New York and Chicago."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "steɪk",
-          "fastIpa": "steɪk",
-          "notes": "只有一个音节；ea 读双元音 /eɪ/，别读成『斯迪克』。"
+          "slowIpa": "/steɪk/",
+          "fastIpa": "/steɪk/",
+          "carefulSpeakerGuide": "One syllable: STAKE. It rhymes with 'make' and sounds exactly like 'stake', not like 'steek'. The t after s is unaspirated.",
+          "fastSpeechFeatures": [
+            "The t after s sounds close to d: /steɪk/ is heard as 'sdake'.",
+            "The final k is often unreleased before a consonant: 'steak knife' /ˈsteɪk̚ ˌnaɪf/."
+          ],
+          "intonationAndChunking": "'a RIBeye STEAK' — stress on both; in 'STEAK knife' and 'STEAKhouse' the stress is on 'steak'.",
+          "keyDifference": "Read 'ea' here as /eɪ/ like 'break' and 'great', not /i/ like 'speak'."
         },
-        "usageNotes": "steak 与 stake（木桩；赌注）同音不同义，是经典同音词。点牛排的熟度词要成套记：rare / medium rare / medium / medium well / well done。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "steak",
+              "explanation": "Countable for individual pieces ('two steaks') and uncountable for the food in general ('I don't eat much steak'). Doneness follows the noun or the verb: 'a steak, medium', 'cook it medium-rare'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a chef at a steakhouse slices a grilled ribeye steak on a wooden board, revealing a pink medium-rare center, a diner watching from the counter; close-up, warm low restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/steɪk/"
       }
     },
     {
       "id": "16",
       "word": "trotter",
       "chinese": "猪蹄",
-      "ipa": "ˈtrɑtɚ",
+      "ipa": "/ˈtrɑɾɚ/",
       "image": "vocab/meats/16.webp",
       "analysis": {
-        "sense": "A pig's foot, sold as a cheap, gelatin-rich cut that turns silky after long, slow cooking.",
-        "definition": "The foot of a pig, with skin, bone, and lots of collagen; in the US it is also widely called a pig's foot and shows up in soul food and barbecue joints.",
-        "examples": [
-          "Pig trotters need hours of braising to get tender.",
-          "The menu lists smoked trotters with collard greens."
-        ],
-        "forms": [
-          "trotters"
-        ],
-        "wordFamily": [
-          {
-            "word": "trot",
-            "pos": "verb",
-            "chinese": "小跑"
-          },
-          {
-            "word": "pig's foot",
-            "pos": "noun",
-            "chinese": "猪蹄（美式常用说法）"
-          }
-        ],
-        "synonyms": [
-          "pig's foot"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "trot"
-        ],
-        "history": "由 trot（小跑）加 -er（……的东西）构成：trotter 字面是『用来小跑的家伙』——猪靠四只蹄子 trot，蹄子就叫 trotter；这个构词和 runner（跑者）是同一套逻辑。",
-        "mnemonic": "trotter = trot（小跑）+ er：猪蹄就是猪『用来小跑的工具』，动作加工具，词就成了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Trotter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "屠宰与烹饪语境用词；美国日常口语里更常说 pig's feet，trotter 多见于菜单、肉铺和美食写作，语气略专业。"
-        },
+        "translation": "猪蹄；猪脚",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英都用；美国南方灵魂食物与烧烤店菜单上 pig trotters 常见，只是日常口头更爱说 pig's feet，两说并存。",
+          "status": "not_american",
+          "explanation": "No — 'trotter' is chiefly British; most Americans say 'pig's feet' (or 'pork feet' on Asian and Latin market labels), and 'trotters' appears mainly on upscale restaurant menus.",
           "evidence": [
-            "美国南方餐厅菜单的 pig trotters",
-            "肉铺标签 pork trotters"
+            "Southern and soul food menus list 'pig's feet', often 'pickled pig's feet'.",
+            "US Asian supermarkets label packages 'pork feet' or 'pork hock'.",
+            "'Trotters' is the normal butcher's term in Britain; in the US it reads as chef talk."
           ]
         },
+        "terms": [
+          {
+            "term": "trotter",
+            "chinese": "猪蹄",
+            "ipa": "/ˈtrɑtɚ/",
+            "originalMeaning": "A pig's foot used as food, rich in skin, tendon, and collagen and cooked slowly until gelatinous; chiefly British, usually plural.",
+            "synonyms": [
+              "pig's foot",
+              "pork foot",
+              "pork hock"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The chef braises pig trotters for the restaurant's signature terrine.",
+              "Trotters make a rich, sticky stock."
+            ],
+            "historicalEvolution": "From the verb 'trot', which comes from Old French 'troter' (to trot), of Germanic origin. 'Trotter' meant an animal that trots, then by the 1400s the foot of a pig or sheep eaten as food."
+          },
+          {
+            "term": "pig's feet",
+            "chinese": "猪蹄；猪脚",
+            "ipa": "/ˈpɪɡz ˌfit/",
+            "originalMeaning": "The usual American term for pigs' feet as food, common in soul food, Southern, Mexican, and Asian cooking; often pickled, stewed, or braised.",
+            "synonyms": [
+              "pork feet",
+              "trotters"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandfather kept a jar of pickled pig's feet in the fridge.",
+              "The Asian market sells pig's feet already split for braising."
+            ],
+            "historicalEvolution": "A plain descriptive phrase, in American use since at least the 1800s; pig's feet became a staple of Southern and African American cooking, which made the most of inexpensive cuts."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtrɑ tɚ",
-          "fastIpa": "ˈtrɑtɚ",
-          "notes": "重音在第一音节；词尾 -er 是非重读儿化 /ɚ/，轻轻带过，别读成重音的『特尔』。"
+          "slowIpa": "/ˈtrɑ.tɚ/",
+          "fastIpa": "/ˈtrɑɾɚ/",
+          "carefulSpeakerGuide": "Two syllables: TRAH-ter. Stress the first syllable with an open 'ah'; the second is the r-colored schwa /ɚ/.",
+          "fastSpeechFeatures": [
+            "The double t becomes a flap: 'TRAH-der'.",
+            "The ending is a single r-colored vowel /ɚ/, not 'ter-uh'."
+          ],
+          "intonationAndChunking": "'pig TROTters' — main stress on 'trot-'. In 'PIG'S feet' the stress falls on 'pig's'.",
+          "keyDifference": "Use American flap and r ('TRAH-der'), not British 'TROT-uh' with a rounded vowel and no r."
         },
-        "usageNotes": "trotter 单数指一只猪蹄，菜单上多用复数 trotters。美国口语里 pig's feet 是更土、更常见的同义说法，两个都认得才不抓瞎。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "trotter",
+              "explanation": "Countable and usually plural: 'pig trotters', 'four trotters'. The American equivalent has an irregular plural: 'a pig's foot', 'pig's feet'. A 'trotter' is also a horse bred for harness racing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a home kitchen, a cook lifts glossy, slow-braised pig's feet from a dark soy braise in a clay pot with a ladle; close-up, warm kitchen light with steam. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtrɑɾɚ/"
       }
     },
     {
       "id": "17",
       "word": "tripe",
       "chinese": "牛肚",
-      "ipa": "traɪp",
+      "ipa": "/traɪp/",
       "image": "vocab/meats/17.webp",
       "analysis": {
-        "sense": "The edible lining of a cow's stomach, a chewy offal used in soups and stews around the world, including Mexican menudo.",
-        "definition": "Stomach lining of cattle sold as food; honeycomb tripe is the common cut in US markets, used in menudo, pho, and Italian-American trippa dishes.",
-        "examples": [
-          "Menudo is a Mexican soup made with tripe.",
-          "She added tripe to the hot pot order."
-        ],
-        "forms": [
-          "tripes"
-        ],
-        "wordFamily": [
-          {
-            "word": "honeycomb tripe",
-            "pos": "noun",
-            "chinese": "金钱肚（蜂窝肚）"
-          },
-          {
-            "word": "offal",
-            "pos": "noun",
-            "chinese": "（食用）下水；内脏杂碎"
-          }
-        ],
-        "synonyms": [
-          "stomach offal"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tribe"
-        ],
-        "history": "源自古法语 tripe（内脏），来源更早已不可考，可能与『一团、一簇』的画面有关；这个词还有个俚语义『废话、胡扯』（That's tripe!），是 20 世纪美国口语留下的引申。",
-        "mnemonic": "tripe 和 tribe 只差一个字母：一个是牛肚、一个是部落——把 p 想成锅（pot）的把手，端着一锅牛肚汤，就是 tripe。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Tripe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "食材词，语气中性；作为俚语指『废话』时语气贬损，多见于老派美式口语，本帖只取食材义。"
-        },
+        "translation": "牛肚；肚",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国的墨西哥社区、越南粉店和意大利老移民餐厅都常备 tripe，是多元饮食里的常见食材。",
+          "explanation": "Yes — 'tripe' is the standard American word for edible stomach lining, usually beef; it is a niche food in the US, best known through Mexican menudo, Vietnamese pho, and dim sum.",
           "evidence": [
-            "美国墨西哥餐厅的 menudo（牛肚汤）",
-            "越南粉配料表里的 tripe"
+            "US supermarkets sell 'honeycomb tripe' in the meat case, especially in Latino neighborhoods.",
+            "Pho menus list 'tripe' as an optional topping.",
+            "Figurative 'tripe' (nonsense, worthless writing) is old-fashioned in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "tripe",
+            "chinese": "牛肚；肚",
+            "ipa": "/traɪp/",
+            "originalMeaning": "The stomach lining of cattle or other ruminants used as food, chewy and usually simmered for a long time; uncountable. Figuratively, worthless nonsense (dated).",
+            "synonyms": [
+              "beef stomach",
+              "offal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pho place lets you add tripe and tendon to your bowl.",
+              "Menudo is a spicy Mexican soup made with beef tripe."
+            ],
+            "historicalEvolution": "From Old French 'tripe', of uncertain origin. It meant animal intestines or stomach as food from the 1300s; the sense 'nonsense' dates from the late 1500s."
+          },
+          {
+            "term": "honeycomb tripe",
+            "chinese": "牛蜂巢肚；金钱肚",
+            "ipa": "/ˈhʌniˌkoʊm ˈtraɪp/",
+            "originalMeaning": "Tripe from the second stomach (reticulum) of a cow, named for its honeycomb pattern; the most common and tender kind sold in the US.",
+            "synonyms": [
+              "reticulum tripe",
+              "beef honeycomb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Simmer the honeycomb tripe for three hours before adding it to the soup.",
+              "The dim sum cart had steamed honeycomb tripe with ginger."
+            ],
+            "historicalEvolution": "A descriptive butcher's term, from the cell-like texture of the reticulum lining that resembles a beehive's honeycomb."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "traɪp",
-          "fastIpa": "traɪp",
-          "notes": "只有一个音节；tri 读 /traɪ/，像 try 的音，别读成『特里普』两拍。"
+          "slowIpa": "/traɪp/",
+          "fastIpa": "/traɪp/",
+          "carefulSpeakerGuide": "One syllable: TRIPE, rhyming with 'ripe' and 'type'. A tight tr- cluster (it sounds close to 'chr'), the 'eye' diphthong, and a final p.",
+          "fastSpeechFeatures": [
+            "American tr- is often affricated, sounding like 'chripe' /tʃraɪp/.",
+            "The final p is often unreleased before a consonant: 'tripe soup' /ˈtraɪp̚ ˌsup/."
+          ],
+          "intonationAndChunking": "'HONeycomb TRIPE' — stress on both words with the fall on 'tripe'; 'BEEF tripe' stresses 'beef'.",
+          "keyDifference": "Keep it one syllable with /aɪ/; do not say 'trip' (short i) or add a vowel after p ('tri-puh')."
         },
-        "usageNotes": "海报 gloss『牛肚』准确：tripe 是牛（等反刍动物）的胃壁。注意它还有俚语义『废话』，读到 That's tripe! 时别理解成牛肚。与 tribe（部落）拼写只差一个字母，当心看错。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "tripe",
+              "explanation": "Uncountable: 'some tripe', 'a pound of tripe'. Kinds are named before it: 'beef tripe', 'honeycomb tripe', 'blanket tripe'. In the dated figurative sense: 'That movie was absolute tripe.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a steaming bowl of red Mexican menudo with pieces of honeycomb tripe, lime wedges, and chopped onion on a diner table, a customer squeezing lime over it; close-up, warm morning light through a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/traɪp/"
       }
     },
     {
       "id": "18",
       "word": "shank",
       "chinese": "小腿肉",
-      "ipa": "ʃæŋk",
+      "ipa": "/ʃæŋk/",
       "image": "vocab/meats/18.webp",
       "analysis": {
-        "sense": "A cut of meat from the lower leg of an animal, tough but flavorful, made tender by long braising.",
-        "definition": "The lower part of the leg — lamb shank and beef shank are classic slow-cooked dishes; the same word also names a person's shin in old-fashioned use.",
-        "examples": [
-          "Braised lamb shank is the house special.",
-          "Beef shank is perfect for a rich, slow soup."
-        ],
-        "forms": [
-          "shanks"
-        ],
-        "wordFamily": [
-          {
-            "word": "lamb shank",
-            "pos": "noun",
-            "chinese": "羊小腿；羊腱"
-          },
-          {
-            "word": "beef shank",
-            "pos": "noun",
-            "chinese": "牛腱；牛小腿肉"
-          }
-        ],
-        "synonyms": [
-          "leg cut"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 sceanca（小腿、腿骨），本义就是『小腿』；屠宰术语把动物小腿段的肉沿用此名——shank 从身体部位名直接变成了肉名，和 ham 是同一套命名法。",
-        "mnemonic": "shank 的老家是『小腿』本身：人或动物的小腿段，连骨带肉切下来炖，就是 shank（小腿肉）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Shank' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "菜单与食谱用词；lamb shank 是西餐厅的招牌级菜名，beef shank 则是中式牛腱的对应说法。"
-        },
+        "translation": "腱子肉；小腿肉",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐厅菜单上 braised lamb shank 是经典主菜，超市肉柜有 beef shank 切片出售。",
+          "explanation": "Yes — 'shank' is the standard American butcher's and menu term for the lower leg cut, as in 'lamb shank' and 'beef shank'; veal shank appears in 'osso buco'.",
           "evidence": [
-            "美国餐厅菜单的 braised lamb shank",
-            "超市标签 beef shank cross cut"
+            "Restaurant menus: 'braised lamb shank'.",
+            "US meat cases label 'beef shank, cross-cut' for soups and braises.",
+            "Shared with British English; slang 'shank' (a homemade knife) is a separate, prison-related meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "shank",
+            "chinese": "腱子肉；小腿肉",
+            "ipa": "/ʃæŋk/",
+            "originalMeaning": "A cut of meat from the lower leg of an animal, tough and full of connective tissue, which becomes tender with long, slow braising.",
+            "synonyms": [
+              "shin",
+              "hock",
+              "foreshank"
+            ],
+            "antonyms": [
+              "tenderloin"
+            ],
+            "examples": [
+              "Beef shank makes a deeply flavorful soup if you simmer it all afternoon.",
+              "The restaurant serves a lamb shank so tender it falls off the bone."
+            ],
+            "historicalEvolution": "From Old English 'sceanca' (leg, shinbone), of Germanic origin. Its use as a butcher's term for the lower leg dates back centuries; 'Longshanks' was a nickname of King Edward I for his long legs."
+          },
+          {
+            "term": "lamb shank",
+            "chinese": "羊腱子；羊小腿",
+            "ipa": "/ˈlæm ˌʃæŋk/",
+            "originalMeaning": "The lower leg of a lamb, usually braised whole in wine or stock until the meat pulls away from the bone; a common restaurant main course.",
+            "synonyms": [
+              "braised lamb leg"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I ordered the braised lamb shank with polenta.",
+              "Lamb shanks need about three hours in the oven."
+            ],
+            "historicalEvolution": "Once an inexpensive cut, lamb shank became a fashionable bistro dish on American menus in the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃæŋk",
-          "fastIpa": "ʃæŋk",
-          "notes": "只有一个音节；开头 sh 读 /ʃ/，舌尖后卷轻吹气，别按海报标音读成 f 开头。"
+          "slowIpa": "/ʃæŋk/",
+          "fastIpa": "/ʃæŋk/",
+          "carefulSpeakerGuide": "One syllable: SHANK. Start with 'sh', use the American /æ/, then the back nasal /ŋ/ and a final k.",
+          "fastSpeechFeatures": [
+            "Before /ŋ/, American /æ/ is often raised toward 'ay': 'shaynk'.",
+            "The n is pronounced at the back of the mouth as /ŋ/ because k follows."
+          ],
+          "intonationAndChunking": "'LAMB shank' and 'BEEF shank' stress the animal as the first part of a compound.",
+          "keyDifference": "Say 'sh' clearly (not 's'), and keep the nasal /ŋk/ as in 'thank', not 'shan-k' with a front n."
         },
-        "usageNotes": "海报标音首字母形近 f，本卡按 ʃæŋk 收录。shank 是『小腿段的肉』：羊小腿 lamb shank、牛腱 beef shank 都属此类；特点是筋多、要久炖。与 trotter（蹄）区分：shank 在蹄的上方。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "shank",
+              "explanation": "Countable: 'a lamb shank', 'four shanks'. Usually preceded by the animal. Also a verb in slang (to stab) and in golf (to hit the ball off the club's hosel); neither is used in cooking."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a restaurant plate with a braised lamb shank, bone upright, on creamy polenta with glossy sauce, a server setting it in front of a diner; close-up, warm dim restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃæŋk/"
       }
     },
     {
       "id": "19",
       "word": "ribs",
       "chinese": "排骨",
-      "ipa": "rɪbz",
+      "ipa": "/rɪbz/",
       "image": "vocab/meats/19.webp",
       "analysis": {
-        "sense": "Cuts of pork or beef taken from the rib cage, usually cooked as a rack — baby back ribs and spare ribs are barbecue classics.",
-        "definition": "Meat on the rib bones, sold by the rack or slab; American barbecue is built on pork ribs — baby backs and spare ribs — smoked low and slow.",
-        "examples": [
-          "We smoked two racks of ribs all afternoon.",
-          "Baby back ribs are smaller and more tender than spare ribs."
-        ],
-        "forms": [
-          "rib"
-        ],
-        "wordFamily": [
-          {
-            "word": "rib",
-            "pos": "noun",
-            "chinese": "肋骨；一根排骨"
-          },
-          {
-            "word": "spare ribs",
-            "pos": "noun",
-            "chinese": "猪肋排"
-          },
-          {
-            "word": "baby back ribs",
-            "pos": "noun",
-            "chinese": "小排；背肋排"
-          }
-        ],
-        "synonyms": [
-          "rib cuts"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "crib"
-        ],
-        "history": "源自古英语 ribb（肋骨），是人体解剖的古老词；烧烤文化把『带肋骨的肉』直接叫 ribs——在美国，ribs 默认是整扇慢烤的猪排骨，是 BBQ 的灵魂单品。",
-        "mnemonic": "ribs 就是 rib（肋骨）的复数：一根根肋骨排成扇，刷上酱慢烤，就是美式烧烤的 ribs。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about meats showing the English word 'Ribs' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "烧烤店与超市的国民词；点单时直接说 a rack of ribs（一整扇），份量单位都现成。"
-        },
+        "translation": "排骨；肋排",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "词本身美英通用；但『ribs = 慢烤排骨』的国民地位是美国 BBQ 文化给的，堪萨斯城、孟菲斯都是 ribs 圣地。",
+          "status": "american",
+          "explanation": "Yes — Americans say 'ribs' for pork or beef rib meat, especially barbecued, sold by the rack or slab; 'baby back ribs' and 'spare ribs' are standard terms in American barbecue.",
           "evidence": [
-            "美式烧烤菜单的 baby back ribs / spare ribs",
-            "超市标签 pork ribs"
+            "Barbecue joints sell 'a full rack' or 'half rack of ribs'.",
+            "Fourth of July cookouts and barbecue competitions center on smoked pork ribs.",
+            "Chinese-American takeout menus list 'barbecue spare ribs'."
           ]
         },
+        "terms": [
+          {
+            "term": "ribs",
+            "chinese": "排骨；肋排",
+            "ipa": "/rɪbz/",
+            "originalMeaning": "Cuts of meat, usually pork or beef, consisting of rib bones with the meat attached; typically smoked, grilled, or braised and eaten off the bone.",
+            "synonyms": [
+              "spare ribs",
+              "baby back ribs",
+              "short ribs"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We smoked two racks of ribs for the Fourth of July.",
+              "These ribs are so tender the meat slides right off the bone."
+            ],
+            "historicalEvolution": "From Old English 'ribb', a Germanic word for the curved bones of the chest. Ribs as a cut of meat became central to American barbecue in the Southern states during the nineteenth century."
+          },
+          {
+            "term": "a rack of ribs",
+            "chinese": "一整扇排骨",
+            "ipa": "/ə ˈræk əv ˈrɪbz/",
+            "originalMeaning": "A whole connected section of ribs cooked and served in one piece; restaurants offer a full rack or a half rack.",
+            "synonyms": [
+              "a slab of ribs",
+              "a full rack"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He ate a whole rack of ribs by himself.",
+              "Get a half rack of ribs if you want to save room for dessert."
+            ],
+            "historicalEvolution": "'Rack' for a set of ribs dates from the 1500s, from the meaning of a framework of bars; 'rack of ribs' became standard barbecue-menu wording in the US."
+          },
+          {
+            "term": "baby back ribs",
+            "chinese": "猪小排；猪背肋排",
+            "ipa": "/ˈbeɪbi ˌbæk ˈrɪbz/",
+            "originalMeaning": "Short, curved pork ribs cut from the top of the rib cage near the backbone, leaner and more tender than spare ribs.",
+            "synonyms": [
+              "back ribs",
+              "loin back ribs"
+            ],
+            "antonyms": [
+              "spare ribs"
+            ],
+            "examples": [
+              "The menu offers baby back ribs with a choice of dry rub or sauce.",
+              "Baby back ribs cook faster than spare ribs because they're smaller."
+            ],
+            "historicalEvolution": "'Baby' refers to their small size, not the pig's age; the term spread widely in the US in the 1980s and 1990s through restaurant chains and advertising jingles."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪbz",
-          "fastIpa": "rɪbz",
-          "notes": "只有一个音节；元音是短音 /ɪ/，结尾 bs 读 /bz/ 浊音收尾，别读成『瑞布斯』。"
+          "slowIpa": "/rɪbz/",
+          "fastIpa": "/rɪbz/",
+          "carefulSpeakerGuide": "One syllable: RIBZ. American r with rounded lips, a short /ɪ/, then voiced b and voiced z.",
+          "fastSpeechFeatures": [
+            "The ending is a voiced /bz/ cluster; both sounds are kept.",
+            "In 'a rack of ribs', 'of' reduces to /ə/: /əˈrækəˈrɪbz/."
+          ],
+          "intonationAndChunking": "'a RACK of RIBS' — two stresses, falling on 'ribs'; 'BABy back RIBS' stresses 'ba-' and 'ribs'.",
+          "keyDifference": "Voice the ending: /bz/, not /ps/ ('rips'), and use a short /ɪ/ so it doesn't sound like 'reebs'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『肋骨』，那是解剖说法；作为肉食，ribs 就是『排骨』，本卡已订正。海报标音把元音印得形近 n，本卡按 rɪbz 收录。单数 rib 是一根，整扇说 a rack of ribs。"
+        "grammar": {
+          "structure": "Plural countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ribs",
+              "explanation": "Plural of 'rib', used in the plural for the dish: 'ribs are on the menu', 'a rack of ribs'. A single bone with meat is 'a rib'. Compounds keep the singular: 'rib meat', 'rib rub', 'rib eye'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pitmaster at a Texas barbecue joint lifts a smoky, sauce-glazed rack of pork ribs from a smoker onto a butcher-paper-lined tray; medium shot, warm natural light with drifting smoke. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪbz/"
       }
     }
   ]

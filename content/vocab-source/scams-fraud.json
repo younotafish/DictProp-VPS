@@ -1,1402 +1,1853 @@
 {
- "id": "scams-fraud",
- "theme": "诈骗",
- "themeEn": "Scams & Fraud",
- "title": "词汇量暴涨|分类记单词|诈骗的英语词汇",
- "accent": "indigo",
- "sourceKind": "video",
- "sourceLabel": "分类记单词 · 小红书",
- "sourceUrl": "https://www.rednote.com/discovery/item/6adc0f47000000002c035b9d?type=video&xsec_token=ABrI1iDQ6HKO9YjTXgAoYIR9U4Cj2HjVN3Cv0b5BDIwxE=&xsec_source=pc_share",
- "words": [
-  {
-   "id": "01",
-   "word": "forgery",
-   "chinese": "伪造",
-   "ipa": "ˈfɔrdʒəri",
-   "image": "vocab/scams-fraud/01.webp",
-   "analysis": {
-    "sense": "The crime of falsely making or altering a document, signature, or work of art; also the fake item itself.",
-    "definition": "The crime of making a false copy of something — a signature, a document, a painting, or money — and passing it off as real; it also means the fake item itself.",
-    "forms": [
-     "forgeries"
-    ],
-    "wordFamily": [
-     {
-      "word": "forge",
-      "pos": "verb",
-      "chinese": "伪造、假冒"
-     },
-     {
-      "word": "forged",
-      "pos": "adjective",
-      "chinese": "伪造的、假冒的"
-     },
-     {
-      "word": "forger",
-      "pos": "noun",
-      "chinese": "伪造者"
-     }
-    ],
-    "synonyms": [
-     "counterfeiting",
-     "falsification",
-     "fake"
-    ],
-    "antonyms": [
-     "authenticity",
-     "original"
-    ],
-    "confusables": [
-     "counterfeit",
-     "forfeit"
-    ],
-    "examples": [
-     "The bank spotted the forgery because the signature didn't match the one on file.",
-     "He was arrested for forgery after trying to cash a check with his boss's signature on it."
-    ],
-    "history": "源自古法语 forgier（打造、制作），本是铁匠在锻炉里打制金属的中性词；进入英语后先指『制造』，16 世纪起专指以欺骗为目的的假造，词义从手艺活滑向了犯罪。",
-    "mnemonic": "forge 是铁匠的锻炉：forgery 就是在锻炉里『打造』出一份假文件——记住打造假货这条线，词义就不会忘。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'forgery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "法律与新闻用语，日常口语里说假文件更常直接说 a fake；但在银行、法院语境里 forgery 是标准词。"
+  "id": "scams-fraud",
+  "theme": "诈骗",
+  "themeEn": "Scams & Fraud",
+  "title": "词汇量暴涨|分类记单词|诈骗的英语词汇",
+  "accent": "indigo",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6adc0f47000000002c035b9d?type=video&xsec_token=ABrI1iDQ6HKO9YjTXgAoYIR9U4Cj2HjVN3Cv0b5BDIwxE=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "forgery",
+      "chinese": "伪造",
+      "ipa": "/ˈfɔrdʒri/",
+      "image": "vocab/scams-fraud/01.webp",
+      "analysis": {
+        "translation": "伪造罪；伪造品；赝品",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'forgery' is the standard word on both sides of the Atlantic for faking a signature, document or artwork, and for the fake itself.",
+          "evidence": [
+            "It is the formal legal name of the crime in US state codes, alongside the separate charge of 'uttering' or 'possessing a forged instrument'.",
+            "American news uses it for art fakes ('a Rothko forgery') and for faked checks, where the US spelling 'check' replaces British 'cheque'.",
+            "In casual speech Americans often say 'fake' for the object, keeping 'forgery' for the crime or for art and documents."
+          ]
+        },
+        "terms": [
+          {
+            "term": "forgery",
+            "chinese": "伪造罪；伪造品",
+            "ipa": "/ˈfɔrdʒəri/",
+            "originalMeaning": "The crime of making or altering a document, signature, banknote or artwork so it passes as genuine; also the counterfeit item itself. Formal and legal in tone.",
+            "synonyms": [
+              "counterfeiting",
+              "falsification",
+              "fake",
+              "counterfeit"
+            ],
+            "antonyms": [
+              "original",
+              "genuine article"
+            ],
+            "examples": [
+              "The bank flagged the check for forgery because the signature didn't match the one on file.",
+              "Experts spent months deciding whether the painting was a lost Vermeer or a clever forgery."
+            ],
+            "historicalEvolution": "From 'forge', borrowed from Old French 'forgier' (Latin 'fabricare', to make), first meaning to shape metal. The sense 'to make a fraudulent copy' developed in Middle English, and the noun 'forgery' for the crime appears in the late 16th century."
+          },
+          {
+            "term": "forge a signature",
+            "chinese": "伪造签名",
+            "ipa": "/ˈfɔrdʒ ə ˈsɪɡnətʃɚ/",
+            "originalMeaning": "To write someone else's signature yourself so a document looks as if that person signed it; the most common everyday form of forgery.",
+            "synonyms": [
+              "fake a signature",
+              "counterfeit a signature"
+            ],
+            "antonyms": [
+              "sign in person"
+            ],
+            "examples": [
+              "In middle school I tried to forge my mom's signature on a bad report card and got caught immediately.",
+              "The former manager admitted he had forged a client's signature to move money out of her account."
+            ],
+            "historicalEvolution": "Combines the verb 'forge' in its counterfeit sense, current since Middle English, with 'signature', from Medieval Latin 'signatura'. The collocation has been standard legal and everyday English since at least the 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfɔr.dʒə.ri/",
+          "fastIpa": "/ˈfɔrdʒri/",
+          "carefulSpeakerGuide": "FOR-juh-ree: three syllables, stress on the first. Keep a real American r after 'fo' (FOR, not 'faw'), then a soft 'j' sound, not 'g' as in 'go'. The middle vowel is a quick schwa.",
+          "fastSpeechFeatures": [
+            "The middle schwa in 'forgery' often drops, so it sounds like FORJ-ree in quick speech.",
+            "In 'art forgery' the t of 'art' is usually held back, unreleased, before f."
+          ],
+          "intonationAndChunking": "Stress falls on FOR: a FORgery / ART forgery (compound stress on 'art') / charged with FORgery ↘.",
+          "keyDifference": "Pronounce 'g' as the soft /dʒ/ of 'judge', and keep the r-colored first syllable: FOR-juh-ree, not 'faw-guh-ree'."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable for the crime; countable for a fake item)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "forgery",
+              "explanation": "Uncountable for the crime ('convicted of forgery'); countable for a fake object ('two forgeries'; plural 'forgeries'). Word family: forge (verb), forger (person), forged (adjective: 'a forged passport'). Do not say 'a fake forgery'; the word already means fake."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a dim study: a man's hand carefully traces a signature on an official-looking blank document with a fountain pen, a second signed original beside it under a magnifying lamp, warm desk-lamp light, shallow depth of field; no legible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfɔrdʒri/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用法律词，美国联邦和各州刑法里 forgery 都是正式罪名。",
-     "evidence": [
-      "美国银行与法院文件中的常见罪名，如 charged with forgery",
-      "美剧律政剧里高频出现的指控用语"
-     ]
+    {
+      "id": "02",
+      "word": "bait",
+      "chinese": "诱饵",
+      "ipa": "/beɪt/",
+      "image": "vocab/scams-fraud/02.webp",
+      "analysis": {
+        "translation": "诱饵",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'bait' is the ordinary word in American English both for fishing bait and, figuratively, for a tempting offer used to lure a victim.",
+          "evidence": [
+            "Scam warnings from the FTC and banks describe fake prizes or deals as 'bait' and use 'bait-and-switch' for a classic retail trick.",
+            "'Clickbait' is a common American word for headlines designed to lure clicks.",
+            "The verb 'to take the bait' is everyday idiom in news and conversation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "bait",
+            "chinese": "诱饵",
+            "ipa": "/beɪt/",
+            "originalMeaning": "Something tempting offered to lure a person into a trap or a bad decision; literally, food put on a hook or in a trap to catch fish or animals.",
+            "synonyms": [
+              "lure",
+              "decoy",
+              "hook",
+              "enticement"
+            ],
+            "antonyms": [
+              "deterrent"
+            ],
+            "examples": [
+              "The 'free cruise' text was just bait to get people to hand over their credit card numbers.",
+              "We bought worms for bait at the gas station before heading out to the lake."
+            ],
+            "historicalEvolution": "From Old Norse 'beita', food used to catch fish or animals, related to the verb 'bite'. It entered Middle English around 1300; the figurative sense of an enticement or trap came soon after."
+          },
+          {
+            "term": "take the bait",
+            "chinese": "上钩；中圈套",
+            "ipa": "/ˈteɪk ðə ˈbeɪt/",
+            "originalMeaning": "To be tricked into doing what someone wants, especially by reacting to a temptation or provocation; literally, of a fish, to bite the baited hook.",
+            "synonyms": [
+              "fall for it",
+              "swallow the bait",
+              "get hooked"
+            ],
+            "antonyms": [
+              "see through it",
+              "not fall for it"
+            ],
+            "examples": [
+              "My grandpa almost took the bait when a caller claimed his grandson was in jail and needed bail money.",
+              "He kept making snide comments at dinner, but I refused to take the bait."
+            ],
+            "historicalEvolution": "A direct extension of the fishing image; 'take' or 'swallow the bait' has been used figuratively for being deceived since at least the 17th century."
+          },
+          {
+            "term": "bait-and-switch",
+            "chinese": "诱售法；挂羊头卖狗肉",
+            "ipa": "/ˌbeɪt ən ˈswɪtʃ/",
+            "originalMeaning": "A deceptive sales tactic in which a cheap or attractive offer lures customers, who are then pushed toward something more expensive or worse; illegal advertising practice in the US.",
+            "synonyms": [
+              "con",
+              "switcheroo",
+              "deceptive advertising"
+            ],
+            "antonyms": [
+              "honest advertising"
+            ],
+            "examples": [
+              "The apartment in the listing was 'just rented,' but they had a pricier one available, which was a classic bait-and-switch.",
+              "Customers accused the airline of a bait-and-switch when the advertised fare vanished at checkout."
+            ],
+            "historicalEvolution": "An American coinage from mid-20th-century retail advertising; the Federal Trade Commission issued guides against 'bait advertising' in 1959, and the phrase spread to politics and everyday use."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/beɪt/",
+          "fastIpa": "/beɪt/",
+          "carefulSpeakerGuide": "BAYT: one syllable with the gliding vowel of 'day', ending in a light t. Don't add a vowel after the t ('bai-tuh').",
+          "fastSpeechFeatures": [
+            "In 'take the bait' the final t is often unreleased or glottalized: /ðə ˈbeɪʔ/.",
+            "In 'bait-and-switch', 'and' reduces to /ən/ and the t becomes a flap: /ˌbeɪɾən ˈswɪtʃ/."
+          ],
+          "intonationAndChunking": "In 'take the BAIT ↘' the stress falls on the noun; in 'bait-and-SWITCH' the main stress moves to 'switch'.",
+          "keyDifference": "Make the vowel a full glide /eɪ/, not the short /ɛ/ of 'bet'; 'bait' and 'bet' are different words."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable); also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "bait",
+              "explanation": "Usually uncountable: 'use bait', 'some bait', not 'a bait' or 'baits'. As a regular verb (bait, baited, baiting) it means to put bait on a hook or trap, or to provoke someone on purpose ('He was baiting me'). Related compounds: clickbait, bait-and-switch."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of an older man at a kitchen table holding a smartphone, eyebrows raised with excitement, while his adult daughter beside him gently puts a hand on his arm with a skeptical, warning expression; soft morning window light, phone screen glowing but unreadable; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/beɪt/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈfɔr dʒə ri",
-     "fastIpa": "ˈfɔrdʒəri",
-     "notes": "重音在第一音节；中间的 dʒ 是『知』的浊化音，别拆成两个音节读。"
-    },
-    "usageNotes": "forgery 强调『造假件本身或造假行为』，counterfeit 更常指假币和假冒商品；口头说某样东西是假的，用 fake 最自然。"
-   }
-  },
-  {
-   "id": "02",
-   "word": "bait",
-   "chinese": "诱饵",
-   "ipa": "beɪt",
-   "image": "vocab/scams-fraud/02.webp",
-   "analysis": {
-    "sense": "Something used to lure a person or animal into a trap; in scams, an attractive offer used to hook a victim.",
-    "definition": "Food or an object used to attract fish or animals so they can be caught; by extension, anything tempting — a prize, a deal, a message — used to lure someone into a trap.",
-    "forms": [
-     "baits",
-     "baited",
-     "baiting"
-    ],
-    "wordFamily": [
-     {
-      "word": "bait and switch",
-      "pos": "noun phrase",
-      "chinese": "诱饵调包（广告骗术）"
-     },
-     {
-      "word": "clickbait",
-      "pos": "noun",
-      "chinese": "标题党、点击诱饵"
-     },
-     {
-      "word": "take the bait",
-      "pos": "verb phrase",
-      "chinese": "上钩、上当"
-     }
-    ],
-    "synonyms": [
-     "lure",
-     "trap",
-     "decoy"
-    ],
-    "antonyms": [
-     "warning",
-     "deterrent"
-    ],
-    "confusables": [
-     "bate",
-     "byte"
-    ],
-    "examples": [
-     "That text about a free iPhone is just bait — don't click the link.",
-     "The scammer used a fake job posting as bait to collect people's personal information."
-    ],
-    "history": "源自古诺斯语 beita（使咬、放牧），和 bite（咬）同根；本义是让猎物去咬的诱饵，后来引申为一切让人『咬钩』的诱惑，网络时代又派生出 clickbait（标题党）。",
-    "mnemonic": "bait 和 bite 同根：鱼去 bite（咬）bait（诱饵）就上了钩——骗局里的 bait 就是等你去咬的那口好处。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'bait' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "本义和比喻义都常用；网络语境里 clickbait、take the bait 都是美国日常高频搭配。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用词，比喻用法在两地新闻和口语里都常见。",
-     "evidence": [
-      "美国新闻报道网络诈骗时常用 bait 和 take the bait",
-      "FTC 防诈骗宣传里的常见词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "beɪt",
-     "fastIpa": "beɪt",
-     "notes": "单音节词，和 bate 同音；元音是双元音 /eɪ/，别读成中文的『贝特』两拍。"
-    },
-    "usageNotes": "⚠️ 原帖把 bait 首字母大写成 Bait，卡面已规范为小写 bait。固定搭配 take the bait = 上钩上当；商家先用低价引你进门再换贵货叫 bait and switch，是美国消费者保护里点名的骗术。"
-   }
-  },
-  {
-   "id": "03",
-   "word": "scam",
-   "chinese": "诈骗",
-   "ipa": "skæm",
-   "image": "vocab/scams-fraud/03.webp",
-   "analysis": {
-    "sense": "A dishonest scheme designed to cheat people out of money or personal information.",
-    "definition": "An illegal or dishonest plan for making money at other people's expense — fake prizes, bogus investments, phony tech support — or the act of running such a scheme.",
-    "forms": [
-     "scams",
-     "scammed",
-     "scamming"
-    ],
-    "wordFamily": [
-     {
-      "word": "scammer",
-      "pos": "noun",
-      "chinese": "骗子、诈骗者"
-     },
-     {
-      "word": "scam artist",
-      "pos": "noun",
-      "chinese": "骗术老手、职业骗子"
-     }
-    ],
-    "synonyms": [
-     "fraud",
-     "swindle",
-     "con"
-    ],
-    "antonyms": [
-     "legit deal",
-     "honest business"
-    ],
-    "confusables": [
-     "scan",
-     "scum"
-    ],
-    "examples": [
-     "That email about winning a lottery you never entered is a total scam.",
-     "She lost $500 to a phone scam where someone pretended to be from her bank."
-    ],
-    "history": "来源不完全确定，20 世纪 60 年代在美国俚语中流行起来，可能与监狱和狂欢节骗术黑话有关；起初是美国口头俚语，后来因为网络诈骗泛滥而变成全球通用词。",
-    "mnemonic": "scam 读起来短促有力，就像骗局得手后骗子跑得飞快——美国人一句 It's a scam! 就是最直接的拆穿。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'scam' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语和新闻里都高频，语气直接；正式法律文件里更常用 fraud，日常拆穿骗局首选 scam。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "起源于美国俚语，如今是美式日常拆穿骗局的第一词，美英虽通用但美式色彩最浓。",
-     "evidence": [
-      "美国人日常高频句 It's a scam!",
-      "FTC 和美国媒体报道骗局的标准用词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "skæm",
-     "fastIpa": "skæm",
-     "notes": "单音节；æ 是张大嘴的『哎』音，舌尖抵下齿，别读成 /e/。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 写成 [skæem]，多了一个 e 音，标准美式为 /skæm/ 单音节。scam 是口语总称（可数名词，也可作动词），fraud 更正式、指欺诈行为或罪名；说『这是诈骗』日常就说 It's a scam。"
-   }
-  },
-  {
-   "id": "04",
-   "word": "fraud",
-   "chinese": "欺诈",
-   "ipa": "frɔd",
-   "image": "vocab/scams-fraud/04.webp",
-   "analysis": {
-    "sense": "Wrongful deception intended to result in financial or personal gain; a crime and also the person who commits it.",
-    "definition": "The crime of cheating someone out of money or property by lying or hiding the truth; it can also mean a person or thing that is not what it claims to be.",
-    "forms": [
-     "frauds"
-    ],
-    "wordFamily": [
-     {
-      "word": "fraudulent",
-      "pos": "adjective",
-      "chinese": "欺诈的、诈骗的"
-     },
-     {
-      "word": "defraud",
-      "pos": "verb",
-      "chinese": "诈骗、骗取（钱财）"
-     },
-     {
-      "word": "fraudster",
-      "pos": "noun",
-      "chinese": "诈骗犯"
-     }
-    ],
-    "synonyms": [
-     "scam",
-     "deception",
-     "cheating"
-    ],
-    "antonyms": [
-     "honesty",
-     "integrity"
-    ],
-    "confusables": [
-     "fraudulent",
-     "broad"
-    ],
-    "examples": [
-     "The company was charged with fraud after it faked its sales numbers.",
-     "Credit card fraud is one of the most common crimes in the US."
-    ],
-    "history": "源自拉丁语 fraus（欺骗、伤害），经古法语 fraude 进入英语；从中世纪起就是法律词，指以欺骗手段谋取利益，美国法典中 wire fraud（电汇诈骗）、mail fraud（邮件诈骗）都是重罪名目。",
-    "mnemonic": "fraud 里的 au 读 /ɔ/，和『诈』的收尾感呼应：凡是上了法庭、进了新闻标题的欺骗，大多叫 fraud。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'fraud' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "正式、法律色彩强，是起诉书和新闻标题的标准词；日常口头拆穿小骗局更常用 scam。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用法律词，美国司法语境里 wire fraud、bank fraud 都是高频罪名。",
-     "evidence": [
-      "美国联邦罪名 wire fraud / mail fraud",
-      "银行 App 里的 Fraud Alert（欺诈提醒）"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "frɔd",
-     "fastIpa": "frɔd",
-     "notes": "单音节；ɔ 是圆唇的长音，结尾 d 要轻轻送出，别吞掉。"
-    },
-    "usageNotes": "fraud 和 scam 的分工：scam 是口语里的『骗局』（一个具体的局），fraud 是正式的『欺诈』行为或罪名；信用卡被盗刷在美国固定叫 credit card fraud。"
-   }
-  },
-  {
-   "id": "05",
-   "word": "phishing",
-   "chinese": "网络钓鱼",
-   "ipa": "ˈfɪʃɪŋ",
-   "image": "vocab/scams-fraud/05.webp",
-   "analysis": {
-    "sense": "The fraudulent practice of sending fake emails or messages that look official to steal passwords and personal data.",
-    "definition": "A cybercrime in which attackers send messages that imitate a bank, a company, or an official agency in order to trick people into giving up passwords, card numbers, or other private data.",
-    "forms": [
-     "phishes",
-     "phished",
-     "phishing attacks"
-    ],
-    "wordFamily": [
-     {
-      "word": "phisher",
-      "pos": "noun",
-      "chinese": "钓鱼诈骗者"
-     },
-     {
-      "word": "spear phishing",
-      "pos": "noun",
-      "chinese": "鱼叉式钓鱼（针对特定人的钓鱼）"
-     },
-     {
-      "word": "phish",
-      "pos": "verb",
-      "chinese": "实施网络钓鱼"
-     }
-    ],
-    "synonyms": [
-     "scam",
-     "spoofing",
-     "fraud"
-    ],
-    "antonyms": [
-     "legitimate email",
-     "security alert"
-    ],
-    "confusables": [
-     "fishing",
-     "phasing"
-    ],
-    "examples": [
-     "I almost fell for a phishing email that looked exactly like a message from my bank.",
-     "Our IT department warned us about a phishing text pretending to be from the delivery company."
-    ],
-    "history": "1990 年代中期在美国黑客圈诞生：把 fishing（钓鱼）里的 f 换成黑客圈惯用的 ph（源自 phone phreaking 电话飞客），字面就是在网上撒饵钓鱼，等受害者自己咬钩交出密码。",
-    "mnemonic": "phishing 就是 fishing 的黑客拼法：骗子在网上钓鱼，你的密码和卡号就是他要钓的鱼。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'phishing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "网络安全领域的标准词，美国银行、学校、公司的安全培训里天天出现，属日常必备词。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英及全球网络安全语境通用，词源是美国黑客文化。",
-     "evidence": [
-      "美国银行和 IT 部门安全提醒的标配词 phishing email",
-      "FTC 网站的防钓鱼指南"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈfɪ ʃɪŋ",
-     "fastIpa": "ˈfɪʃɪŋ",
-     "notes": "重音在第一音节；开头是 /f/，ʃ 是『嘘』音，结尾 ŋ 只用鼻音收尾，别加 g。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 写成 [ishin]，丢了开头的 /f/ 和 /ʃ/、/ŋ/，标准美式为 /ˈfɪʃɪŋ/。phishing 专指冒充可信机构骗取账号密码等敏感信息；泛指的垃圾信息是 spam，冒充来电显示等身份伪装还可用 spoofing。"
-   }
-  },
-  {
-   "id": "06",
-   "word": "identity theft",
-   "chinese": "身份盗窃",
-   "ipa": "aɪˈdɛntəti θɛft",
-   "image": "vocab/scams-fraud/06.webp",
-   "analysis": {
-    "sense": "The crime of stealing someone's personal information and pretending to be that person to open accounts or spend money.",
-    "definition": "A crime in which someone uses another person's name, Social Security number, or other personal details without permission, usually to open credit cards, take out loans, or drain accounts.",
-    "forms": [
-     "identity thefts"
-    ],
-    "wordFamily": [
-     {
-      "word": "identity thief",
-      "pos": "noun",
-      "chinese": "身份盗窃者"
-     },
-     {
-      "word": "steal someone's identity",
-      "pos": "verb phrase",
-      "chinese": "盗用某人身份"
-     }
-    ],
-    "synonyms": [
-     "identity fraud",
-     "impersonation"
-    ],
-    "antonyms": [
-     "identity protection"
-    ],
-    "confusables": [
-     "identify theft (wrong form)"
-    ],
-    "examples": [
-     "After the identity theft, someone opened three credit cards in her name.",
-     "Freezing your credit is one of the best ways to protect yourself from identity theft."
-    ],
-    "history": "identity 源自拉丁语 idem（相同的），theft 是古英语的『偷窃』；这个组合词随着信用卡和社保号体系在美国普及而流行，美国联邦贸易委员会每年发布大量 identity theft 数据，它是美国语境里定义最明确的犯罪类别之一。",
-    "mnemonic": "把 identity（你是谁的全部证明）和 theft（偷窃）拼起来：偷走的不是钱包，而是『你这个人』本身。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'identity theft' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "新闻、银行和政府机构的标准说法，美国人谈信用冻结、信用报告时必用这个词组。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，但在美国因社保号和信用体系而尤其高频，是 FTC 的官方分类词。",
-     "evidence": [
-      "FTC 年度报告类别 identity theft reports",
-      "美国银行提供的 identity theft protection 服务"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "aɪ ˈdɛn tə ti θɛft",
-     "fastIpa": "aɪˈdɛntəti θɛft",
-     "notes": "identity 重音在第二音节 den；theft 的 th 是清齿擦音，舌尖轻触上齿送气。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 中 [dentäi] 的 äi 拼写混乱，标准为 /ˈdɛntəti/。注意别误说成 identify theft；发现身份被盗用在美国要去 IdentityTheft.gov 报案，这是官方固定说法。"
-   }
-  },
-  {
-   "id": "07",
-   "word": "hacker",
-   "chinese": "黑客",
-   "ipa": "ˈhækɚ",
-   "image": "vocab/scams-fraud/07.webp",
-   "analysis": {
-    "sense": "A person who uses computer skills to break into systems or accounts, often illegally; originally also a skilled programmer.",
-    "definition": "Someone who gains unauthorized access to computer systems or accounts, usually to steal data or cause damage; in tech culture it can also neutrally mean a very skilled, inventive programmer.",
-    "forms": [
-     "hackers"
-    ],
-    "wordFamily": [
-     {
-      "word": "hack",
-      "pos": "verb",
-      "chinese": "黑入、入侵；巧妙解决"
-     },
-     {
-      "word": "hacking",
-      "pos": "noun",
-      "chinese": "黑客行为、入侵"
-     },
-     {
-      "word": "hackathon",
-      "pos": "noun",
-      "chinese": "黑客松（编程马拉松）"
-     }
-    ],
-    "synonyms": [
-     "cybercriminal",
-     "intruder"
-    ],
-    "antonyms": [
-     "security expert",
-     "developer"
-    ],
-    "confusables": [
-     "hiker",
-     "hacking"
-    ],
-    "examples": [
-     "A hacker got into the company's database and stole thousands of passwords.",
-     "The hacker demanded payment in Bitcoin to unlock the hospital's computers."
-    ],
-    "history": "hack 本义是『砍、劈』；20 世纪 50 年代美国 MIT 的学生把钻研技术难题叫 hack，hacker 先是褒义的『技术高手』，80 年代随着入侵事件见报才染上贬义，新闻里如今基本指网络入侵者。",
-    "mnemonic": "hack 是砍：hacker 就像拿斧头劈开系统大门的人——在新闻里见到它，先按入侵者理解。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'hacker' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "新闻和日常里指入侵者；科技圈内部偶尔仍作褒义（技术高手），看语境区分。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，源自美国校园科技文化，全球科技新闻通用。",
-     "evidence": [
-      "美国科技新闻的日常词，如 hackers stole data",
-      "硅谷文化里的 hackathon 一词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈhæ kɚ",
-     "fastIpa": "ˈhækɚ",
-     "notes": "重音在第一音节；结尾 er 读卷舌的 /ɚ/，是典型美式发音。"
-    },
-    "usageNotes": "新闻里的 hacker ≈ 网络入侵者；但硅谷语境里 a good hacker 可以是夸人技术强。防入侵的正面角色通常叫 security researcher 或 ethical hacker（白帽黑客）。"
-   }
-  },
-  {
-   "id": "08",
-   "word": "alert",
-   "chinese": "警报",
-   "ipa": "əˈlɝt",
-   "image": "vocab/scams-fraud/08.webp",
-   "analysis": {
-    "sense": "A warning about danger or a problem; also to warn someone, and being quick to notice things.",
-    "definition": "As a noun, a warning message about possible danger or fraud; as a verb, to warn someone about it; as an adjective, awake and quick to notice what is happening.",
-    "forms": [
-     "alerts",
-     "alerted",
-     "alerting"
-    ],
-    "wordFamily": [
-     {
-      "word": "fraud alert",
-      "pos": "noun phrase",
-      "chinese": "欺诈警报（银行提醒）"
-     },
-     {
-      "word": "alertly",
-      "pos": "adverb",
-      "chinese": "警觉地"
-     }
-    ],
-    "synonyms": [
-     "warning",
-     "notification",
-     "alarm"
-    ],
-    "antonyms": [
-     "all-clear",
-     "silence"
-    ],
-    "confusables": [
-     "alarm",
-     "allergy"
-    ],
-    "examples": [
-     "My bank sent me an alert about a charge I didn't make.",
-     "Please alert us right away if you get a suspicious text asking for your password."
-    ],
-    "history": "源自意大利语 all'erta（上哨塔瞭望），经法语 alerte 进入英语，本是军事口令『上岗警戒』；现在从天气预警到银行的欺诈提醒，凡是需要你立刻注意的警告都叫 alert。",
-    "mnemonic": "alert 里有个 lert 的紧绷感：哨兵站在高处喊警戒——手机弹出的 fraud alert 就是数字版哨兵。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'alert' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "名词、动词、形容词三用，新闻、App 通知和日常对话里都高频，非常实用。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，美国手机和银行 App 的通知体系里 alert 是核心词。",
-     "evidence": [
-      "银行 App 的 fraud alert / transaction alert",
-      "美国天气预警 weather alert"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ə ˈlɝt",
-     "fastIpa": "əˈlɝt",
-     "notes": "重音在第二音节；该音节是卷舌元音 /ɝ/，别读成英式的 /ɜː/ 不卷舌。"
-    },
-    "usageNotes": "海报 gloss『警报』对应名词义；在美国最常见的搭配是 fraud alert（银行欺诈提醒）和 stay alert（保持警惕，形容词义）。alarm 更偏警铃声和闹钟，alert 更偏『提醒你注意』的消息。 注意与《应变能力》主题的 alert 区分：那里是形容词『警觉的』；本条是名词『警报』，动词义为『提醒』。"
-   }
-  },
-  {
-   "id": "09",
-   "word": "pop-up",
-   "chinese": "弹窗",
-   "ipa": "ˈpɑpˌʌp",
-   "image": "vocab/scams-fraud/09.webp",
-   "analysis": {
-    "sense": "A window or ad that suddenly appears on a screen, often used by scam sites to push fake warnings or prizes.",
-    "definition": "As a noun, a small window or advertisement that appears suddenly over the content on a screen; scam pop-ups often claim your device has a virus or that you have won a prize.",
-    "forms": [
-     "pop-ups"
-    ],
-    "wordFamily": [
-     {
-      "word": "pop-up ad",
-      "pos": "noun phrase",
-      "chinese": "弹窗广告"
-     },
-     {
-      "word": "pop-up store",
-      "pos": "noun phrase",
-      "chinese": "快闪店"
-     }
-    ],
-    "synonyms": [
-     "banner ad (related)",
-     "overlay"
-    ],
-    "antonyms": [
-     "main window"
-    ],
-    "confusables": [
-     "popup (one-word variant)"
-    ],
-    "examples": [
-     "A pop-up claimed my computer had a virus and told me to call a number — it was fake.",
-     "Close any pop-up that asks you to enter your bank password."
-    ],
-    "history": "pop 是拟声词，表示突然蹦出；pop-up 就是『突然蹦出来的东西』，90 年代网页弹窗广告兴起后成为固定词，如今美国人一听 scam pop-up 就知道是那种假病毒警告窗口。",
-    "mnemonic": "pop 是『砰』地一声蹦出来：pop-up 就是砰地跳到你脸上的小窗，越是吓唬你的越可能是骗局。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'pop-up' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "科技日常词，作名词和定语都带连字符；动词形式写 pop up（不带连字符）。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用网络词，美国客服和防骗指南里高频出现。",
-     "evidence": [
-      "美国防骗指南常说 never call the number in a pop-up",
-      "浏览器设置里的 block pop-ups 选项"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈpɑp ˌʌp",
-     "fastIpa": "ˈpɑpˌʌp",
-     "notes": "两个音节都有重音感，第一个更重；美式 pop 的元音是 /ɑ/，嘴巴张大，别读英式的 /ɒ/。"
-    },
-    "usageNotes": "作名词/定语要带连字符 pop-up；动词是 pop up。另一个高频义是 pop-up store（快闪店），和诈骗无关，看语境区分。假『你的电脑有病毒』弹窗在美国叫 tech support scam 的入口。"
-   }
-  },
-  {
-   "id": "10",
-   "word": "malware",
-   "chinese": "恶意软件",
-   "ipa": "ˈmælwɛr",
-   "image": "vocab/scams-fraud/10.webp",
-   "analysis": {
-    "sense": "Software designed to harm a computer or steal data, such as viruses, ransomware, and spyware.",
-    "definition": "Short for malicious software: any program secretly installed to damage a system, spy on the user, lock files for ransom, or steal information.",
-    "forms": [
-     "malware (usually uncountable)"
-    ],
-    "wordFamily": [
-     {
-      "word": "malicious",
-      "pos": "adjective",
-      "chinese": "恶意的"
-     },
-     {
-      "word": "ransomware",
-      "pos": "noun",
-      "chinese": "勒索软件"
-     },
-     {
-      "word": "spyware",
-      "pos": "noun",
-      "chinese": "间谍软件"
-     }
-    ],
-    "synonyms": [
-     "virus (everyday word)",
-     "harmful software"
-    ],
-    "antonyms": [
-     "antivirus software",
-     "clean app"
-    ],
-    "confusables": [
-     "software",
-     "mall wear"
-    ],
-    "examples": [
-     "Clicking that attachment installed malware that stole his passwords.",
-     "The free download turned out to be malware, so we wiped the whole laptop."
-    ],
-    "history": "由 malicious（恶意的）和 software（软件）在 1990 年代拼合而成，是网络安全行业的标准总称；virus、worm、ransomware 都是它的子类，美国 IT 和新闻报道统一用 malware 做伞形词。",
-    "mnemonic": "malware = malicious + software，把两个词各砍一半拼起来：恶意软件四个字正好对上它的构词。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'malware' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "科技与新闻标准词；日常口语里普通人也常直接说 virus，但准确总称是 malware。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英及全球网络安全行业通用术语。",
-     "evidence": [
-      "美国网络安全公司报告的标配词 malware attack",
-      "系统安全软件里的 malware protection"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈmæl wɛr",
-     "fastIpa": "ˈmælwɛr",
-     "notes": "重音在第一音节；ware 读 /wɛr/ 卷舌收尾，别读成『威尔』。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 写成 ['mælweer]，eer 对应的是 /ɪr/，标准美式为 /ˈmælwɛr/。malware 是不可数总称：别说 a malware，要说 a piece of malware 或直接用具体类别 virus / ransomware。"
-   }
-  },
-  {
-   "id": "11",
-   "word": "blacklist",
-   "chinese": "黑名单",
-   "ipa": "ˈblæklɪst",
-   "image": "vocab/scams-fraud/11.webp",
-   "analysis": {
-    "sense": "A list of people, companies, or addresses that are blocked or not trusted; also to put someone on such a list.",
-    "definition": "As a noun, an official or informal list of people, businesses, emails, or devices that are banned, blocked, or distrusted; as a verb, to add someone to that list.",
-    "forms": [
-     "blacklists",
-     "blacklisted",
-     "blacklisting"
-    ],
-    "wordFamily": [
-     {
-      "word": "blacklisted",
-      "pos": "adjective",
-      "chinese": "被列入黑名单的"
-     },
-     {
-      "word": "blocklist",
-      "pos": "noun",
-      "chinese": "屏蔽名单（较新的替代说法）"
-     }
-    ],
-    "synonyms": [
-     "ban list",
-     "blocklist"
-    ],
-    "antonyms": [
-     "whitelist",
-     "allowlist"
-    ],
-    "confusables": [
-     "black list (two words, less standard)"
-    ],
-    "examples": [
-     "His email address ended up on a blacklist, so his messages went straight to spam.",
-     "If a scammer calls you, block the number and add it to your blacklist."
-    ],
-    "history": "black 在英语里长期有『不祥、非法』的联想，17 世纪英国已出现 black list 指不受信任者名单；数字时代它变成邮箱、账号、设备的封禁名单，美国科技公司近年也常用 blocklist 作替代词，但 blacklist 仍是日常最常见的说法。",
-    "mnemonic": "black + list，一张『黑色的名单』：上了这张名单的号码、邮箱、账号，统统拒之门外。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'blacklist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "日常和职场都常用；部分美国公司出于用词规范改用 blocklist / denylist，但理解和使用 blacklist 仍然必须。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用日常词，美国日常封禁号码、邮箱时最常用。",
-     "evidence": [
-      "美国用户日常说法 put them on a blacklist",
-      "邮箱服务里的 blacklist / blocklist 设置"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈblæk lɪst",
-     "fastIpa": "ˈblæklɪst",
-     "notes": "重音在第一音节；list 的 i 是短音 /ɪ/，别读成『赖斯特』。"
-    },
-    "usageNotes": "名词和动词同形。注意新趋势：不少美国科技公司改说 blocklist / allowlist，但新闻和日常口语里 blacklist 依然占主流，两个都要认识。"
-   }
-  },
-  {
-   "id": "12",
-   "word": "transfer",
-   "chinese": "转账",
-   "ipa": "trænsˈfɝ",
-   "image": "vocab/scams-fraud/12.webp",
-   "analysis": {
-    "sense": "To move money from one account to another; in scam warnings, often the irreversible payment victims are tricked into making.",
-    "definition": "As a verb, to move money, property, or a person from one place or account to another; as a noun, the act of moving it — bank transfers are a favorite target of scammers because they are hard to reverse.",
-    "forms": [
-     "transfers",
-     "transferred",
-     "transferring"
-    ],
-    "wordFamily": [
-     {
-      "word": "wire transfer",
-      "pos": "noun phrase",
-      "chinese": "电汇"
-     },
-     {
-      "word": "transferable",
-      "pos": "adjective",
-      "chinese": "可转让的、可转移的"
-     }
-    ],
-    "synonyms": [
-     "send",
-     "move",
-     "wire"
-    ],
-    "antonyms": [
-     "receive",
-     "keep"
-    ],
-    "confusables": [
-     "transplant",
-     "translate"
-    ],
-    "examples": [
-     "The scammer told her to transfer the money to a 'safe account' — there is no such thing.",
-     "I transferred $200 to my brother through my banking app."
-    ],
-    "history": "源自拉丁语 transferre（搬过去），trans-（跨越）加 ferre（携带）；银行语境里 transfer 是最基础的动词，美国防骗宣传反复强调：一旦 transfer 到骗子账户，钱几乎追不回来。",
-    "mnemonic": "trans- 是『跨过去』，fer 是『搬』：transfer 就是把钱搬过一道边界——搬给骗子就搬不回来了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'transfer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "银行和日常 App 操作的基础词，Zelle、Venmo 等美国支付场景里天天见。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用银行词，美国银行 App 里的 Transfer 是核心功能键。",
-     "evidence": [
-      "美国银行 App 的 Transfer Money 功能",
-      "防骗口号 never transfer money to a stranger"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "træns ˈfɝ",
-     "fastIpa": "trænsˈfɝ",
-     "notes": "动词重音在第二音节 -fer；名词 transfer 重音移到第一音节 /ˈtrænsfɝ/，注意区分。"
-    },
-    "usageNotes": "转账在美国分场景：银行间电汇是 wire transfer，App 里点给朋友是 send / pay，transfer 更正式、偏账户间移动。骗子最爱让你 wire / transfer，因为不可撤销。"
-   }
-  },
-  {
-   "id": "13",
-   "word": "scammer",
-   "chinese": "骗子",
-   "ipa": "ˈskæmɚ",
-   "image": "vocab/scams-fraud/13.webp",
-   "analysis": {
-    "sense": "A person who runs scams and cheats people out of money or information.",
-    "definition": "A person who makes money by tricking others — running fake lotteries, romance scams, phony sales, or impersonation schemes online or over the phone.",
-    "forms": [
-     "scammers"
-    ],
-    "wordFamily": [
-     {
+    {
+      "id": "03",
       "word": "scam",
-      "pos": "noun/verb",
-      "chinese": "诈骗；行骗"
-     },
-     {
-      "word": "con artist",
-      "pos": "noun",
-      "chinese": "骗术高手、老千"
-     }
-    ],
-    "synonyms": [
-     "fraudster",
-     "con artist",
-     "swindler"
-    ],
-    "antonyms": [
-     "honest seller",
-     "victim"
-    ],
-    "confusables": [
-     "scanner",
-     "scammer vs spammer"
-    ],
-    "examples": [
-     "The 'prince' who emailed asking for money was obviously a scammer.",
-     "Scammers are now using AI voices to pretend to be your family members."
-    ],
-    "history": "由 scam 加表示人的后缀 -er 构成，20 世纪末随网络诈骗新闻普及；比 fraudster 更口语，是美国新闻标题和日常对话里指『骗子』的第一选择。",
-    "mnemonic": "scam（骗局）加 -er（做事的人）就是 scammer：专门设局的人，构词和 teacher、driver 一个套路。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'scammer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常和新闻高频，语气直接；正式报道里也常用 fraudster，但口头骂骗子都说 scammer。"
+      "chinese": "诈骗",
+      "ipa": "/skæm/",
+      "image": "vocab/scams-fraud/03.webp",
+      "analysis": {
+        "translation": "骗局；诈骗",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'scam' is the everyday American word for a dishonest money-making scheme; it began as American slang and is now standard in news and government warnings.",
+          "evidence": [
+            "The FTC, the FBI and US banks use 'scam' throughout their consumer warnings ('romance scams', 'tech support scams').",
+            "It is informal but fully acceptable in news writing; legal documents prefer 'fraud' or 'scheme to defraud'.",
+            "Americans also use it loosely for anything overpriced: 'That parking fee is a total scam.'"
+          ]
+        },
+        "terms": [
+          {
+            "term": "scam",
+            "chinese": "骗局；诈骗",
+            "ipa": "/skæm/",
+            "originalMeaning": "A dishonest scheme for cheating people out of money or personal information; as a verb, to cheat someone this way. Informal but standard.",
+            "synonyms": [
+              "con",
+              "swindle",
+              "racket",
+              "fraud",
+              "rip-off"
+            ],
+            "antonyms": [
+              "legitimate deal",
+              "honest business"
+            ],
+            "examples": [
+              "If someone asks you to pay with gift cards, it's a scam, no exceptions.",
+              "A guy on Craigslist scammed my roommate out of four hundred dollars for concert tickets that didn't exist."
+            ],
+            "historicalEvolution": "American slang first recorded in the early 1960s, of uncertain origin; a link to carnival slang is often suggested but unproven. It moved from underworld and carnival talk into mainstream news by the 1970s."
+          },
+          {
+            "term": "fall for a scam",
+            "chinese": "上当受骗",
+            "ipa": "/ˈfɔl fɚ ə ˈskæm/",
+            "originalMeaning": "To be fooled by a scam and act on it, usually by paying money or giving away information.",
+            "synonyms": [
+              "get scammed",
+              "be taken in",
+              "get conned"
+            ],
+            "antonyms": [
+              "spot a scam",
+              "see through a scam"
+            ],
+            "examples": [
+              "Even tech-savvy people fall for scams when they're rushed or stressed.",
+              "She almost fell for a scam that used her boss's name to ask for gift cards."
+            ],
+            "historicalEvolution": "Uses 'fall for' in its sense 'be deceived by', an American colloquialism from the early 20th century, combined with 'scam' once that word became mainstream."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/skæm/",
+          "fastIpa": "/skæm/",
+          "carefulSpeakerGuide": "SKAM: one syllable. The k after s is unaspirated (no puff of air), and the vowel is the wide, open /æ/ of 'cat', held a bit long before m.",
+          "fastSpeechFeatures": [
+            "Before a nasal, American /æ/ is raised and lengthened, so 'scam' sounds close to 'ske-am'.",
+            "In 'it's a scam', 'it's a' links into /ɪtsə/."
+          ],
+          "intonationAndChunking": "It's a SCAM ↘: the noun takes the sentence's main stress; in 'phone scam' the stress falls on 'phone'.",
+          "keyDifference": "Open the mouth for /æ/; a Chinese speaker's tendency toward /ɛ/ or /ʌ/ makes it sound like 'skem' or 'scum'."
+        },
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scam",
+              "explanation": "Countable: 'a scam', 'phone scams'. Common pattern: 'a scam to get your password'. As a regular verb it doubles the m: scam, scammed, scamming, usually 'scam someone out of something'. Word family: scammer, scammy (informal adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a worried young woman in her apartment staring at her laptop while holding a stack of store gift cards, her phone pressed to her ear, late-afternoon light through blinds; screens and cards show no readable text; no letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/skæm/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，词根 scam 源自美国俚语，美国媒体使用频率最高。",
-     "evidence": [
-      "美国新闻标题如 scammers target seniors",
-      "日常句 Don't trust him, he's a scammer"
-     ]
+    {
+      "id": "04",
+      "word": "fraud",
+      "chinese": "欺诈",
+      "ipa": "/frɑd/",
+      "image": "vocab/scams-fraud/04.webp",
+      "analysis": {
+        "translation": "欺诈；骗子",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'fraud' is the standard legal and everyday word in American English for deception aimed at gain, and also for a person who is a fake.",
+          "evidence": [
+            "US law and news use it constantly: 'wire fraud', 'credit card fraud', 'insurance fraud'.",
+            "Banks call their departments 'fraud protection' and send 'fraud alerts'.",
+            "Calling a person 'a fraud' is common and strong: it means they are not what they claim to be."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fraud",
+            "chinese": "欺诈；诈骗罪；骗子",
+            "ipa": "/frɔd/",
+            "originalMeaning": "Wrongful or criminal deception meant to gain money or advantage; countably, a person or thing that falsely claims to be something.",
+            "synonyms": [
+              "deception",
+              "deceit",
+              "swindling",
+              "impostor"
+            ],
+            "antonyms": [
+              "honesty",
+              "integrity"
+            ],
+            "examples": [
+              "Call your bank right away if you see charges you don't recognize; they'll open a fraud claim.",
+              "Once the lab results came out, everyone realized the celebrity doctor was a fraud."
+            ],
+            "historicalEvolution": "From Old French 'fraude', from Latin 'fraus, fraudis' (deceit, injury). It entered English in the 14th century as a term for criminal deception; the sense 'a person who is a fake' developed in the 19th century."
+          },
+          {
+            "term": "credit card fraud",
+            "chinese": "信用卡诈骗",
+            "ipa": "/ˈkrɛdət ˌkɑrd ˈfrɔd/",
+            "originalMeaning": "Using someone's credit card or card number without permission to buy things or get cash.",
+            "synonyms": [
+              "card fraud",
+              "unauthorized charges"
+            ],
+            "antonyms": [
+              "authorized purchase"
+            ],
+            "examples": [
+              "My card got frozen for suspected credit card fraud after someone tried to buy a TV in another state.",
+              "Skimmers at gas pumps are a common source of credit card fraud."
+            ],
+            "historicalEvolution": "A compound that spread with mass credit cards in the US from the 1950s onward, and grew with online shopping from the 1990s."
+          },
+          {
+            "term": "wire fraud",
+            "chinese": "电信诈骗；电汇诈骗",
+            "ipa": "/ˈwaɪɚ ˌfrɔd/",
+            "originalMeaning": "A US federal crime: a scheme to defraud carried out using phone, email, internet or other electronic communications across state lines.",
+            "synonyms": [
+              "telecommunications fraud",
+              "electronic fraud"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The founder was indicted on six counts of wire fraud for lying to investors over email.",
+              "Sending fake invoices to companies can count as wire fraud."
+            ],
+            "historicalEvolution": "Named after the US federal wire fraud statute of 1952, which extended the older mail fraud law to 'wire, radio, or television' communications; 'wire' here means telegraph and phone lines."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/frɔd/",
+          "fastIpa": "/frɑd/",
+          "carefulSpeakerGuide": "FRAWD: one syllable, f then a clear American r, an open back vowel, and a final d that you actually voice. Many Americans say it with the vowel of 'father' (FRAHD).",
+          "fastSpeechFeatures": [
+            "For speakers with the cot-caught merger, the vowel is /ɑ/: /frɑd/.",
+            "In 'fraud alert', the final d links into the vowel: /frɔ dəˈlɝt/."
+          ],
+          "intonationAndChunking": "Compounds put stress on the first noun in many cases (CREDit card fraud is often said with stress also on 'fraud'); in 'He's a FRAUD ↘' the noun is the focus.",
+          "keyDifference": "Don't drop or devoice the final d; 'fraud' must not sound like 'fraught' or 'fro'."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable for the crime; countable for a person or fake)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "fraud",
+              "explanation": "Uncountable for the crime: 'commit fraud', 'charged with fraud', 'tax fraud'. Countable for a person or thing: 'He's a fraud', 'frauds'. Word family: fraudulent (adjective), fraudster (person, more British), defraud (verb: 'defraud investors'). Don't say 'fraud someone'; use 'defraud' or 'scam'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a bank fraud investigator at a desk reviewing a printed card statement with several lines highlighted, a frozen debit card and a phone beside it, an anxious customer seated across the desk, neutral office daylight; no readable text, numbers, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/frɑd/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈskæ mɚ",
-     "fastIpa": "ˈskæmɚ",
-     "notes": "重音在第一音节；结尾 -er 读卷舌 /ɚ/；注意双写 m，别和 scanner（扫描仪）混读。"
+    {
+      "id": "05",
+      "word": "phishing",
+      "chinese": "网络钓鱼",
+      "ipa": "/ˈfɪʃɪŋ/",
+      "image": "vocab/scams-fraud/05.webp",
+      "analysis": {
+        "translation": "网络钓鱼",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'phishing' is the standard term in American English, used by IT departments, banks and news, for fake messages that trick people into revealing data.",
+          "evidence": [
+            "US companies run mandatory 'phishing training' and 'phishing simulations' for employees.",
+            "Related terms are standard too: 'spear phishing' (targeted), 'smishing' (by text) and 'vishing' (by phone call).",
+            "Everyday speech uses it as a noun and adjective: 'a phishing email', 'a phishing link'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "phishing",
+            "chinese": "网络钓鱼",
+            "ipa": "/ˈfɪʃɪŋ/",
+            "originalMeaning": "Sending messages that pretend to come from a trusted company, agency or person in order to trick people into giving passwords, card numbers or other private data, or clicking a harmful link.",
+            "synonyms": [
+              "credential theft",
+              "online fraud"
+            ],
+            "antonyms": [],
+            "examples": [
+              "IT warned us that a phishing email pretending to be from HR was going around.",
+              "The text said my package was held at customs, but the link went to a phishing site."
+            ],
+            "historicalEvolution": "Hacker slang from the mid-1990s, first noted among people stealing AOL accounts. It respells 'fishing', with 'ph' borrowed from 'phreaking', earlier slang for hacking telephone systems."
+          },
+          {
+            "term": "phishing email",
+            "chinese": "钓鱼邮件",
+            "ipa": "/ˈfɪʃɪŋ ˌiˌmeɪl/",
+            "originalMeaning": "An email designed to look legitimate that tries to get the reader to click a link, open an attachment or reveal sensitive information.",
+            "synonyms": [
+              "scam email",
+              "fake email"
+            ],
+            "antonyms": [
+              "legitimate email"
+            ],
+            "examples": [
+              "Hover over the sender's address; phishing emails often come from a domain that's one letter off.",
+              "Our company sends fake phishing emails every quarter to see who clicks."
+            ],
+            "historicalEvolution": "A compound that became common in the early 2000s as phishing attacks moved from AOL chat to mass email."
+          },
+          {
+            "term": "spear phishing",
+            "chinese": "鱼叉式网络钓鱼",
+            "ipa": "/ˈspɪr ˌfɪʃɪŋ/",
+            "originalMeaning": "Phishing aimed at one specific person or organization, using personal details to make the message convincing.",
+            "synonyms": [
+              "targeted phishing"
+            ],
+            "antonyms": [
+              "mass phishing"
+            ],
+            "examples": [
+              "The hackers used spear phishing, sending the CFO an email that seemed to come from the CEO.",
+              "Spear phishing works because the message mentions real coworkers and real projects."
+            ],
+            "historicalEvolution": "Coined in the mid-2000s by security experts, contrasting a spear aimed at one fish with a net cast at many."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfɪʃ.ɪŋ/",
+          "fastIpa": "/ˈfɪʃɪŋ/",
+          "carefulSpeakerGuide": "FISH-ing: exactly like 'fishing'. Short /ɪ/ in both syllables, the 'sh' sound, and a final -ng with no hard g after it.",
+          "fastSpeechFeatures": [
+            "Casual speech may reduce the ending to /ɪn/ (FISH-in), though /ɪŋ/ is standard in careful speech.",
+            "In 'a phishing link', the -ng runs straight into l without a pause."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: PHISHing email / SPEAR phishing / it's a PHISHing scam ↘.",
+          "keyDifference": "Use /f/ (top teeth on lower lip), not /h/ or /p/, and a short /ɪ/, not 'fee-shing'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (gerund); also used before nouns",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "phishing",
+              "explanation": "Uncountable: 'phishing is on the rise', not 'a phishing'. Very often a noun modifier: 'phishing attack', 'phishing site'. The verb 'phish' exists ('They tried to phish my password'), and a single message is 'a phish' in security jargon."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 over-the-shoulder shot of an office worker hesitating with a mouse cursor over an email on a monitor, a coworker leaning in and pointing at the screen in warning, cool office daylight; the screen content is blurred and unreadable; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfɪʃɪŋ/"
+      }
     },
-    "usageNotes": "⚠️ 海报 IPA 写成 ['skaamer]，aa 对应的音不对，标准美式为 /ˈskæmɚ/。易混词：spammer 是发垃圾信息的人，scanner 是扫描仪，scammer 才是骗子。"
-   }
-  },
-  {
-   "id": "14",
-   "word": "information",
-   "chinese": "信息",
-   "ipa": "ˌɪnfɚˈmeɪʃən",
-   "image": "vocab/scams-fraud/14.webp",
-   "analysis": {
-    "sense": "Facts or details about someone or something; in fraud contexts, the personal data scammers try to collect.",
-    "definition": "Facts, details, or data that tell you something; personal information — names, addresses, passwords, bank details — is exactly what phishing and identity theft are designed to steal.",
-    "forms": [
-     "information (uncountable)"
-    ],
-    "wordFamily": [
-     {
-      "word": "inform",
-      "pos": "verb",
-      "chinese": "通知、告知"
-     },
-     {
-      "word": "informative",
-      "pos": "adjective",
-      "chinese": "信息量大的、有帮助的"
-     },
-     {
-      "word": "personal information",
-      "pos": "noun phrase",
-      "chinese": "个人信息"
-     }
-    ],
-    "synonyms": [
-     "data",
-     "details",
-     "facts"
-    ],
-    "antonyms": [
-     "misinformation",
-     "ignorance"
-    ],
-    "confusables": [
-     "formation",
-     "information vs informations (wrong)"
-    ],
-    "examples": [
-     "Never share personal information with someone who called you out of the blue.",
-     "The fake website was designed to steal users' information."
-    ],
-    "history": "源自拉丁语 informare（赋予形状、塑造心智），经法语进入英语；信息时代它成了最核心的名词之一，在防骗语境里 personal information 特指能用来冒充你或盗刷你的那些数据。",
-    "mnemonic": "in-form-ation：把形状（form）装进脑子里就是信息；骗子要偷的正是你脑子外面的那份『形状』——你的个人数据。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'information' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "最基础的通用词，任何场合都适用；在诈骗主题里关键搭配是 personal information。"
+    {
+      "id": "06",
+      "word": "identity theft",
+      "chinese": "身份盗窃",
+      "ipa": "/aɪˈdɛnəɾi ˈθɛft/",
+      "image": "vocab/scams-fraud/06.webp",
+      "analysis": {
+        "translation": "身份盗用；身份盗窃",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'identity theft' is the standard American legal and everyday term; it is especially common in the US because so much depends on Social Security numbers and credit reports.",
+          "evidence": [
+            "It is named in federal law (the Identity Theft and Assumption Deterrence Act of 1998) and the FTC runs IdentityTheft.gov.",
+            "Americans talk about 'freezing your credit' and 'identity theft protection' services in the same breath.",
+            "British English uses 'identity theft' and 'identity fraud' about equally; American English strongly prefers 'identity theft'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "identity theft",
+            "chinese": "身份盗用",
+            "ipa": "/aɪˈdɛntəti ˌθɛft/",
+            "originalMeaning": "The crime of obtaining another person's personal information, such as a Social Security number, and using it without permission, usually to open accounts, borrow money or file false claims.",
+            "synonyms": [
+              "identity fraud"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the data breach, the company offered everyone a year of free identity theft protection.",
+              "She found out about the identity theft when a collection agency called about a car loan she never took out."
+            ],
+            "historicalEvolution": "A compound of 'identity' (Late Latin 'identitas', sameness) and 'theft' (Old English 'thiefth'). It appears sporadically from the 1960s and became a household term in the US in the late 1990s with online commerce and the 1998 federal law."
+          },
+          {
+            "term": "freeze your credit",
+            "chinese": "冻结信用记录",
+            "ipa": "/ˈfriz jɚ ˈkrɛdət/",
+            "originalMeaning": "To ask the credit bureaus to block access to your credit report so no one can open new accounts in your name; the main US defense against identity theft.",
+            "synonyms": [
+              "place a credit freeze",
+              "lock your credit"
+            ],
+            "antonyms": [
+              "unfreeze your credit",
+              "lift a credit freeze"
+            ],
+            "examples": [
+              "If your Social Security number was leaked, freeze your credit with all three bureaus.",
+              "I had to unfreeze my credit for a day so the landlord could run a background check."
+            ],
+            "historicalEvolution": "Credit freezes began under state laws in the 2000s; a 2018 federal law made them free nationwide, and the phrase became common after the 2017 Equifax breach."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ.ˈdɛn.tə.ti ˈθɛft/",
+          "fastIpa": "/aɪˈdɛnəɾi ˈθɛft/",
+          "carefulSpeakerGuide": "eye-DEN-tuh-tee THEFT: stress on DEN, with a second strong beat on THEFT. 'Theft' starts with /θ/ (tongue between the teeth), not s or f, and ends with two consonants, f and t.",
+          "fastSpeechFeatures": [
+            "In 'identity', the t after n often drops and the second t flaps: /aɪˈdɛnəɾi/ (eye-DEN-uh-dee).",
+            "The final -ft in 'theft' is often shortened before a consonant, but the f stays."
+          ],
+          "intonationAndChunking": "a victim of iDENtity theft ↘: the phrase is a compound, so the stronger stress usually goes on 'identity', with 'theft' still clearly said.",
+          "keyDifference": "Say 'theft' with a real /θ/; 'seft' or 'feft' is the most noticeable error here."
+        },
+        "grammar": {
+          "structure": "Compound noun (uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "identity theft",
+              "explanation": "Uncountable compound: 'a victim of identity theft', 'identity theft is rising', not 'an identity theft'. It is often a modifier: 'identity theft protection', 'an identity theft report'. The person is an 'identity thief' (plural 'identity thieves')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a stunned woman at her dining table opening mail, holding a credit card statement and a collection notice, her laptop open beside a pile of envelopes, warm evening lamplight; documents show no readable text; no letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/aɪˈdɛnəɾi ˈθɛft/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，无地域差异。",
-     "evidence": [
-      "美国防骗宣传标配句 never share personal information",
-      "隐私政策里的 personal information 一词"
-     ]
+    {
+      "id": "07",
+      "word": "hacker",
+      "chinese": "黑客",
+      "ipa": "/ˈhækɚ/",
+      "image": "vocab/scams-fraud/07.webp",
+      "analysis": {
+        "translation": "黑客",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'hacker' is the standard word in American English for someone who breaks into computer systems; in tech culture it can also mean a skilled, inventive programmer.",
+          "evidence": [
+            "News reports use it for criminals: 'hackers stole millions of customer records'.",
+            "In Silicon Valley it is often positive: 'hackathon', 'Hacker News', 'a real hacker'.",
+            "Security professionals distinguish 'white-hat hackers' (ethical testers) from 'black-hat hackers' (criminals)."
+          ]
+        },
+        "terms": [
+          {
+            "term": "hacker",
+            "chinese": "黑客",
+            "ipa": "/ˈhækɚ/",
+            "originalMeaning": "A person who gains unauthorized access to computer systems or accounts, usually to steal data or cause harm; in tech culture also a clever, skilled programmer.",
+            "synonyms": [
+              "cybercriminal",
+              "intruder",
+              "attacker"
+            ],
+            "antonyms": [
+              "security expert",
+              "defender"
+            ],
+            "examples": [
+              "Hackers got into the hospital's network and locked every computer until a ransom was paid.",
+              "He calls himself a hacker, but he means he loves building weird little apps on weekends."
+            ],
+            "historicalEvolution": "From 'hack' (to cut roughly). At MIT in the late 1950s and 1960s, a 'hack' was a clever technical trick and a 'hacker' an enthusiastic programmer; the criminal sense spread in the press in the late 1970s and 1980s."
+          },
+          {
+            "term": "white-hat hacker",
+            "chinese": "白帽黑客",
+            "ipa": "/ˈwaɪt ˌhæt ˈhækɚ/",
+            "originalMeaning": "A security expert who hacks into systems with permission to find and fix weaknesses before criminals can exploit them.",
+            "synonyms": [
+              "ethical hacker",
+              "penetration tester"
+            ],
+            "antonyms": [
+              "black-hat hacker"
+            ],
+            "examples": [
+              "The bank hired white-hat hackers to try to break into its app.",
+              "A white-hat hacker reported the bug and got a twenty-thousand-dollar reward."
+            ],
+            "historicalEvolution": "Borrowed from old American Western films, in which heroes often wore white hats and villains black ones; applied to hackers from the 1990s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhæk.ɚ/",
+          "fastIpa": "/ˈhækɚ/",
+          "carefulSpeakerGuide": "HACK-er: two syllables, stress on the first. Open /æ/ as in 'cat', and end with an r-colored schwa, not 'ah'.",
+          "fastSpeechFeatures": [
+            "The ending -er is a single r-colored vowel /ɚ/, never a separate 'uh-r'.",
+            "In 'hackers got in', the plural z links into the next word: /ˈhækɚz ɡɑt ˈɪn/."
+          ],
+          "intonationAndChunking": "HACKer ↘ on its own; in 'white-hat HACKer' the noun carries the main stress, with 'white-hat' as a stressed modifier.",
+          "keyDifference": "Keep the /h/ and the open /æ/: 'hacker', not 'hecker' or 'acker', and finish with American r."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hacker",
+              "explanation": "Countable: 'a hacker', 'hackers'. Agent noun from the verb 'hack' ('hack into a system', 'my account got hacked'). Word family: hack (noun: 'a data hack'; also 'a clever trick', as in 'life hack'), hacking (uncountable)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man in a hoodie in a dark room lit only by several monitors filled with blurred code, his face partly lit in cool blue, intense focus, cinematic low-key lighting; the screens are unreadable; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈhækɚ/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˌɪn fɚ ˈmeɪ ʃən",
-     "fastIpa": "ˌɪnfɚˈmeɪʃən",
-     "notes": "主重音在第三音节 -ma-；-tion 读 /ʃən/，别逐字读成『提翁』。"
+    {
+      "id": "08",
+      "word": "alert",
+      "chinese": "警报",
+      "ipa": "/əˈlɝt/",
+      "image": "vocab/scams-fraud/08.webp",
+      "analysis": {
+        "translation": "警报；警示；提醒",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'alert' is the normal American word for a warning message, from bank 'fraud alerts' to phone 'emergency alerts'.",
+          "evidence": [
+            "US banks send 'fraud alerts' and let you 'set up alerts' for every transaction.",
+            "Phones receive 'Amber Alerts' and government 'emergency alerts'.",
+            "A 'fraud alert' is also a formal note you place on your credit report with the US credit bureaus."
+          ]
+        },
+        "terms": [
+          {
+            "term": "alert",
+            "chinese": "警报；提醒",
+            "ipa": "/əˈlɝt/",
+            "originalMeaning": "A message or signal warning of danger, a problem or something needing attention; as a verb, to warn someone; as an adjective, watchful and quick to notice.",
+            "synonyms": [
+              "warning",
+              "notification",
+              "alarm",
+              "heads-up"
+            ],
+            "antonyms": [
+              "all-clear"
+            ],
+            "examples": [
+              "I got an alert from my bank about a nine-hundred-dollar purchase in Miami, so I called them right away.",
+              "Neighbors were alerted after someone tried to open car doors on our street last night."
+            ],
+            "historicalEvolution": "From French 'alerte', from Italian 'all'erta', 'on the lookout' (erta, a lookout post on high ground). It entered English in the late 16th century as a military adjective and call; the noun 'warning signal' and the verb followed later."
+          },
+          {
+            "term": "fraud alert",
+            "chinese": "欺诈警报；防欺诈提示",
+            "ipa": "/ˈfrɔd əˌlɝt/",
+            "originalMeaning": "A bank's warning about a possibly fraudulent transaction; in the US also a note on your credit report telling lenders to verify your identity before opening credit.",
+            "synonyms": [
+              "fraud warning",
+              "security alert"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My card was declined at the hotel because of a fraud alert, so I had to text YES to confirm it was me.",
+              "After my wallet was stolen, I put a fraud alert on my credit report."
+            ],
+            "historicalEvolution": "An American compound from the banking and credit industry; the credit-report fraud alert was set up in federal law by the Fair and Accurate Credit Transactions Act of 2003."
+          },
+          {
+            "term": "on high alert",
+            "chinese": "高度戒备",
+            "ipa": "/ɑn ˈhaɪ əˌlɝt/",
+            "originalMeaning": "Extremely watchful and ready to respond to danger; used of people, police or systems expecting trouble.",
+            "synonyms": [
+              "on guard",
+              "on the lookout",
+              "on edge"
+            ],
+            "antonyms": [
+              "off guard",
+              "relaxed"
+            ],
+            "examples": [
+              "Retailers are on high alert for gift card scams during the holidays.",
+              "After two break-ins, the whole building was on high alert."
+            ],
+            "historicalEvolution": "Comes from military and police use of 'alert' for a state of readiness, as in 'on alert', in the 20th century; 'high alert' became a stock news phrase."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈlɝt/",
+          "fastIpa": "/əˈlɝt/",
+          "carefulSpeakerGuide": "uh-LURT: stress on the second syllable. The first syllable is a weak schwa; the second has the r-colored vowel of 'hurt' and ends with t.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased or glottal: /əˈlɝʔ/.",
+            "Before a vowel the t flaps: 'alert us' /əˈlɝɾəs/."
+          ],
+          "intonationAndChunking": "Compounds take first-word stress: FRAUD alert, AMBer alert; alone, a-LERT ↘ with stress on the second syllable.",
+          "keyDifference": "Put the stress on the second syllable and make the vowel /ɝ/ as in 'hurt', not 'a-LEHT' or 'A-lert'."
+        },
+        "grammar": {
+          "structure": "Countable noun; also a regular verb and an adjective",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "alert",
+              "explanation": "Noun: 'an alert', 'set up alerts', 'on alert'. Verb (regular): 'alert someone to a danger' or 'alert the police'. Adjective: 'stay alert', 'alert to the risks'. Note the preposition 'to': 'alert someone to something', not 'alert someone about' in careful writing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a man in a coffee shop looking at his smartphone with a sudden frown as a red-tinted notification banner lights up the screen, his card still in his other hand, soft natural window light; the notification is unreadable; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈlɝt/"
+      }
     },
-    "usageNotes": "⚠️ 海报 IPA 拼写混乱（infəneàshjn），标准美式为 /ˌɪnfɚˈmeɪʃən/。information 不可数：没有 informations，一条信息是 a piece of information。"
-   }
-  },
-  {
-   "id": "15",
-   "word": "victim",
-   "chinese": "受害者",
-   "ipa": "ˈvɪktɪm",
-   "image": "vocab/scams-fraud/15.webp",
-   "analysis": {
-    "sense": "A person who is harmed, cheated, or killed by a crime, accident, or scam.",
-    "definition": "Someone who suffers because of a crime, an accident, or someone else's actions; in fraud reporting, the person whose money or identity was taken.",
-    "forms": [
-     "victims"
-    ],
-    "wordFamily": [
-     {
-      "word": "victimize",
-      "pos": "verb",
-      "chinese": "使受害、迫害"
-     },
-     {
-      "word": "fall victim to",
-      "pos": "verb phrase",
-      "chinese": "成为……的受害者、上当受骗"
-     }
-    ],
-    "synonyms": [
-     "target",
-     "sufferer"
-    ],
-    "antonyms": [
-     "scammer",
-     "perpetrator"
-    ],
-    "confusables": [
-     "victory (look-alike)"
-    ],
-    "examples": [
-     "The victim lost her life savings to a romance scam.",
-     "Police are asking other victims of the phone scam to come forward."
-    ],
-    "history": "源自拉丁语 victima（祭祀用的牺牲），本指献祭的牲畜；词义逐渐扩大为一切『因外力而遭殃的人』，现代新闻里 victim 是犯罪和事故受害者的标准称呼。",
-    "mnemonic": "victim 的老祖宗是祭坛上的牺牲——记住这份『无辜遭殃』的底色，就能分清它和自愿冒险者的区别。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'victim' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "新闻、警方通报和日常的标准词，无感情色彩偏移，陈述事实时用它最稳妥。"
+    {
+      "id": "09",
+      "word": "pop-up",
+      "chinese": "弹窗",
+      "ipa": "/ˈpɑpʌp/",
+      "image": "vocab/scams-fraud/09.webp",
+      "analysis": {
+        "translation": "弹窗；弹出式广告",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'pop-up' is the standard American word for a window or ad that suddenly appears on a screen; Americans also use it for temporary shops ('a pop-up store').",
+          "evidence": [
+            "Browsers have a 'pop-up blocker' setting, and tech support scams are known for fake virus 'pop-ups'.",
+            "Spelling varies: 'pop-up' is the most common in edited American writing; 'popup' appears in software interfaces.",
+            "The verb is two words: 'a window popped up'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "pop-up",
+            "chinese": "弹窗",
+            "ipa": "/ˈpɑpˌʌp/",
+            "originalMeaning": "A small window, message or advertisement that suddenly appears on top of what you are viewing on a screen, often without being requested.",
+            "synonyms": [
+              "pop-up window",
+              "pop-up ad",
+              "popup"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A pop-up claimed my laptop had five viruses and told me to call a toll-free number.",
+              "This recipe site has so many pop-ups that I can't even find the ingredient list."
+            ],
+            "historicalEvolution": "From the phrasal verb 'pop up' (appear suddenly). Pop-up books date from the mid-20th century; in computing 'pop-up menu' appears in the 1980s, and pop-up ads spread on the web in the late 1990s."
+          },
+          {
+            "term": "pop-up blocker",
+            "chinese": "弹窗拦截器",
+            "ipa": "/ˈpɑpˌʌp ˌblɑkɚ/",
+            "originalMeaning": "A browser feature or add-on that stops websites from opening pop-up windows automatically.",
+            "synonyms": [
+              "ad blocker"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The payment page didn't open because my pop-up blocker was on.",
+              "Turn your pop-up blocker back on after you finish downloading the form."
+            ],
+            "historicalEvolution": "A compound from the early 2000s, when browsers began building in pop-up blocking in response to the flood of pop-up advertising."
+          },
+          {
+            "term": "pop up",
+            "chinese": "突然出现；冒出来",
+            "ipa": "/ˌpɑp ˈʌp/",
+            "originalMeaning": "Phrasal verb: to appear suddenly or unexpectedly, on a screen or in real life.",
+            "synonyms": [
+              "appear",
+              "show up",
+              "crop up"
+            ],
+            "antonyms": [
+              "disappear",
+              "vanish"
+            ],
+            "examples": [
+              "A message popped up asking me to update my password.",
+              "Taco trucks seem to pop up on every corner downtown at lunchtime."
+            ],
+            "historicalEvolution": "'Pop' imitates a short, sharp sound and has meant 'move or appear suddenly' since late Middle English; 'pop up' in this sense is attested by the 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpɑp.ˌʌp/",
+          "fastIpa": "/ˈpɑpʌp/",
+          "carefulSpeakerGuide": "POP-up: noun stress on the first part. The o is the open 'ah' of 'father'. For the verb, stress shifts: pop UP.",
+          "fastSpeechFeatures": [
+            "The p links straight into 'up' with no pause: POP-pup.",
+            "The final p of 'up' is often unreleased before a consonant, as in 'pop-up blocker'."
+          ],
+          "intonationAndChunking": "Noun: a POP-up ↘; verb: it popped UP ↘. The stress shift tells listeners which one you mean.",
+          "keyDifference": "Use noun stress (POP-up) for the window and verb stress (pop UP) for the action."
+        },
+        "grammar": {
+          "structure": "Countable noun (compound); also used before nouns",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pop-up",
+              "explanation": "Countable: 'a pop-up', 'pop-ups'. Also an adjective before nouns: 'pop-up ad', 'pop-up shop'. The hyphenated form is the noun or adjective; the verb is the separate phrasal verb 'pop up' ('A window popped up')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 over-the-shoulder shot of an elderly woman at a home desk recoiling slightly from her laptop as a bright, alarming red warning window covers the screen, her hand hovering near the phone, soft afternoon light; the screen content is unreadable; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpɑpʌp/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，警方和媒体报道诈骗案的标准用词。",
-     "evidence": [
-      "美国警方通报 scam victims come forward",
-      "新闻句 victims lost millions"
-     ]
+    {
+      "id": "10",
+      "word": "malware",
+      "chinese": "恶意软件",
+      "ipa": "/ˈmælwɛr/",
+      "image": "vocab/scams-fraud/10.webp",
+      "analysis": {
+        "translation": "恶意软件",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'malware' is the standard umbrella term in American English for viruses, ransomware, spyware and other harmful software.",
+          "evidence": [
+            "Antivirus companies and US government agencies such as CISA use 'malware' as the general term.",
+            "In everyday speech Americans still often say 'virus' for any malware, which is technically loose.",
+            "Specific types are common words too: 'ransomware', 'spyware', 'adware'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "malware",
+            "chinese": "恶意软件",
+            "ipa": "/ˈmælˌwɛr/",
+            "originalMeaning": "Software deliberately designed to damage a computer, spy on its user, steal data or lock files for ransom; an umbrella term for viruses, worms, spyware and similar programs.",
+            "synonyms": [
+              "malicious software",
+              "virus",
+              "malicious code"
+            ],
+            "antonyms": [],
+            "examples": [
+              "That free movie site is loaded with malware, so don't download anything from it.",
+              "The malware hid in an email attachment that looked like an invoice."
+            ],
+            "historicalEvolution": "A blend of 'malicious' and 'software', coined around 1990 by computer security researchers. It replaced the looser 'virus' as the technical umbrella term during the 1990s and 2000s."
+          },
+          {
+            "term": "ransomware",
+            "chinese": "勒索软件",
+            "ipa": "/ˈrænsəmˌwɛr/",
+            "originalMeaning": "Malware that encrypts or locks a victim's files or systems and demands payment, usually in cryptocurrency, to unlock them.",
+            "synonyms": [
+              "crypto-ransomware",
+              "extortion software"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A ransomware attack shut down the city's 911 dispatch system for two days.",
+              "Back up your files, because paying a ransomware gang doesn't guarantee you'll get them back."
+            ],
+            "historicalEvolution": "From 'ransom' (Old French 'rançon', from Latin 'redemptio') plus '-ware' from 'software'. Ransom-demanding programs date to 1989, but the word 'ransomware' became common around 2005 and widespread after the 2017 WannaCry attack."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmæl.ˌwɛr/",
+          "fastIpa": "/ˈmælwɛr/",
+          "carefulSpeakerGuide": "MAL-wair: main stress on MAL, secondary on WARE. The l is a dark l before w, and 'ware' ends with a clear American r, rhyming with 'care'.",
+          "fastSpeechFeatures": [
+            "The l before w is dark (velarized) and may sound like a quick 'o'-colored glide.",
+            "The secondary stress on '-ware' weakens in fast speech but the vowel stays full."
+          ],
+          "intonationAndChunking": "MALware ↘; in 'a malware attack' the main stress usually lands on MAL with 'attack' also stressed.",
+          "keyDifference": "Keep /w/ rounded and distinct from /v/: 'mal-WARE', not 'mal-vare'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "malware",
+              "explanation": "Uncountable: 'some malware', 'a piece of malware', 'infected with malware'; not 'a malware' or 'malwares'. The same is true of other '-ware' words: software, spyware, ransomware, hardware."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of an IT technician in a small office unplugging a laptop whose screen shows a locked, red-tinted warning, a worried employee standing behind her, cool fluorescent light; the screen content is unreadable; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmælwɛr/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈvɪk tɪm",
-     "fastIpa": "ˈvɪktɪm",
-     "notes": "重音在第一音节；两个 i 都是短音 /ɪ/，别读成长音。"
+    {
+      "id": "11",
+      "word": "blacklist",
+      "chinese": "黑名单",
+      "ipa": "/ˈblæklɪst/",
+      "image": "vocab/scams-fraud/11.webp",
+      "analysis": {
+        "translation": "黑名单；列入黑名单",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'blacklist' is long-standing American English, famous from the Hollywood blacklist; in tech, many US companies now prefer 'blocklist' or 'denylist'.",
+          "evidence": [
+            "'The Hollywood blacklist' of the 1940s and 1950s is a well-known chapter of American history.",
+            "Since about 2020, Google, Apple and others have replaced 'blacklist' with 'blocklist' or 'denylist' in software.",
+            "In everyday talk, 'block' is what Americans actually say for phones and email: 'I blocked that number'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "blacklist",
+            "chinese": "黑名单",
+            "ipa": "/ˈblækˌlɪst/",
+            "originalMeaning": "A list of people, companies, phone numbers or addresses that are banned, distrusted or automatically blocked; as a verb, to put someone on such a list.",
+            "synonyms": [
+              "blocklist",
+              "denylist",
+              "ban list"
+            ],
+            "antonyms": [
+              "whitelist",
+              "allowlist"
+            ],
+            "examples": [
+              "The scam number was added to the carrier's blacklist after hundreds of complaints.",
+              "He claimed the industry blacklisted him after he testified against his former employer."
+            ],
+            "historicalEvolution": "Recorded from the early 17th century for a list of people under suspicion or to be punished. It became prominent in US labor disputes in the late 19th century and in the anti-Communist Hollywood blacklist of the late 1940s and 1950s."
+          },
+          {
+            "term": "block a number",
+            "chinese": "拉黑号码",
+            "ipa": "/ˈblɑk ə ˈnʌmbɚ/",
+            "originalMeaning": "To set your phone so calls and texts from a certain number are rejected; the everyday American way to say you blacklisted a caller.",
+            "synonyms": [
+              "blacklist a number"
+            ],
+            "antonyms": [
+              "unblock a number"
+            ],
+            "examples": [
+              "I block a number every time a fake toll-road text comes in, but they just use a new one.",
+              "You can block a number right from your recent calls list."
+            ],
+            "historicalEvolution": "'Block' meaning to obstruct goes back to the 16th century; the phone sense spread with caller ID and smartphones from the late 1990s and 2000s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈblæk.ˌlɪst/",
+          "fastIpa": "/ˈblæklɪst/",
+          "carefulSpeakerGuide": "BLACK-list: compound stress on BLACK. Open /æ/ in 'black', short /ɪ/ in 'list', and keep the final st.",
+          "fastSpeechFeatures": [
+            "The k of 'black' is unreleased before l: /ˈblæk̚lɪst/.",
+            "Past tense 'blacklisted' ends in /ɪd/: /ˈblæklɪstɪd/."
+          ],
+          "intonationAndChunking": "BLACKlist ↘ as one word: stress the first part, not 'black LIST' (which would mean a list that is black).",
+          "keyDifference": "Use compound stress on BLACK; stressing 'list' changes it into an ordinary adjective-plus-noun phrase."
+        },
+        "grammar": {
+          "structure": "Countable noun; also a regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "blacklist",
+              "explanation": "Noun: 'on a blacklist', 'put someone on the blacklist'. Regular verb: 'blacklist someone', 'blacklisted', usually passive: 'He was blacklisted'. Opposite: whitelist (now often 'allowlist' in tech)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman's thumb tapping to block an incoming unknown caller on her smartphone while she sits on a couch, the phone screen glowing in a dim living room with warm lamp light; screen content is blurred and unreadable; no visible text, letters, numbers, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈblæklɪst/"
+      }
     },
-    "usageNotes": "固定搭配 fall victim to a scam = 成为骗局的受害者、上当。victim 指受害一方，与 scammer / perpetrator（作案者）相对；别和 victory（胜利）看混。"
-   }
-  },
-  {
-   "id": "16",
-   "word": "spam",
-   "chinese": "垃圾邮件",
-   "ipa": "spæm",
-   "image": "vocab/scams-fraud/16.webp",
-   "analysis": {
-    "sense": "Unwanted bulk messages — emails, texts, or comments — usually advertising something or carrying a scam.",
-    "definition": "As a noun, junk messages sent in bulk, usually ads or scam attempts; as a verb, to send such messages repeatedly. The word also names a canned meat brand, which is where the joke started.",
-    "forms": [
-     "spams",
-     "spammed",
-     "spamming"
-    ],
-    "wordFamily": [
-     {
-      "word": "spammer",
-      "pos": "noun",
-      "chinese": "垃圾信息发送者"
-     },
-     {
-      "word": "spam folder",
-      "pos": "noun phrase",
-      "chinese": "垃圾邮件文件夹"
-     }
-    ],
-    "synonyms": [
-     "junk mail",
-     "junk messages"
-    ],
-    "antonyms": [
-     "real mail",
-     "wanted message"
-    ],
-    "confusables": [
-     "span",
-     "spam vs scam"
-    ],
-    "examples": [
-     "That prize text is spam — just delete it and block the number.",
-     "My inbox filters out most spam automatically."
-    ],
-    "history": "SPAM 本是美国 Hormel 公司 1937 年推出的午餐肉商标；英国喜剧团体 Monty Python 有个著名小品里 spam 一词被疯狂重复，早期网民借它形容刷屏的垃圾信息，从此 spam 成了垃圾邮件的代名词。",
-    "mnemonic": "一家美国午餐肉的名字，因为一个喜剧小品里被念了上百遍，变成了全世界『刷屏垃圾』的代号——spam 的词源本身就是个段子。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'spam' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常网络词；现在不止指邮件，垃圾短信、垃圾评论都叫 spam。"
+    {
+      "id": "12",
+      "word": "transfer",
+      "chinese": "转账",
+      "ipa": "/ˈtrænsfɚ/",
+      "image": "vocab/scams-fraud/12.webp",
+      "analysis": {
+        "translation": "转账；汇款",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'transfer' is standard for moving money between accounts; Americans also say 'wire', 'send money' or name the app ('Zelle me').",
+          "evidence": [
+            "US banking apps say 'Transfer' for moving money between your own accounts and 'Send' or 'Zelle' for paying people.",
+            "'Wire transfer' or just 'wire' is the common term for a large bank-to-bank payment, a favorite of scammers because it's hard to reverse.",
+            "Scam warnings say 'never transfer money to someone you've only met online'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "transfer",
+            "chinese": "转账；转移",
+            "ipa": "/ˈtrænsfɚ/ (noun); /trænsˈfɝ/ (verb)",
+            "originalMeaning": "As a verb, to move money from one account to another; as a noun, an instance of moving money this way. More generally, to move someone or something to another place.",
+            "synonyms": [
+              "send",
+              "move",
+              "wire",
+              "remit"
+            ],
+            "antonyms": [
+              "withdraw"
+            ],
+            "examples": [
+              "Could you transfer me fifty bucks for the concert tickets?",
+              "The bank stopped the transfer because it was going to an account flagged for fraud."
+            ],
+            "historicalEvolution": "From Latin 'transferre', 'to carry across' (trans- 'across' + ferre 'to carry'), via Old French. It entered Middle English in the 14th century; the money and banking sense developed by the 17th and 18th centuries."
+          },
+          {
+            "term": "wire transfer",
+            "chinese": "电汇",
+            "ipa": "/ˈwaɪɚ ˌtrænsfɚ/",
+            "originalMeaning": "An electronic bank-to-bank payment, usually fast and very hard to reverse once sent.",
+            "synonyms": [
+              "wire",
+              "bank transfer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We paid the down payment on the house by wire transfer.",
+              "Scammers love wire transfers because the money is gone before you realize what happened."
+            ],
+            "historicalEvolution": "'Wire' meant telegraph from the mid-19th century, and Western Union offered money sent by telegraph from 1871; the term carried over to electronic bank transfers."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈtræns.fɚ/",
+          "fastIpa": "/ˈtrænsfɚ/",
+          "carefulSpeakerGuide": "Noun: TRANS-fer, stress first. Verb: trans-FER, stress second. Open /æ/ in 'trans', and end with an American r-colored vowel.",
+          "fastSpeechFeatures": [
+            "The n before s often nasalizes the vowel, and some speakers say /z/: /ˈtrænzfɚ/.",
+            "In 'transfer it', the r links to the next vowel: /trænsˈfɝ ɪt/."
+          ],
+          "intonationAndChunking": "a WIRE transfer / I'll trans-FER it tonight ↘: the noun stresses the first syllable, the verb the second.",
+          "keyDifference": "Shift the stress: TRANS-fer as a noun, trans-FER as a verb; Chinese speakers often use one stress for both."
+        },
+        "grammar": {
+          "structure": "Regular verb (transitive); also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "transfer",
+              "explanation": "Verb forms double the r: transfer, transferred, transferring. Patterns: 'transfer money to someone', 'transfer money from savings to checking', 'transfer someone money'. Noun: 'a transfer', 'make a transfer'. Related: transferable, transference (more technical)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a nervous woman in her car holding her phone with a banking app open, thumb hovering over a send button, a stranger's message pressure implied by her tense face, overcast daylight through the windshield; the screen is unreadable; no visible text, letters, numbers, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈtrænsfɚ/"
+      }
     },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "源自美国品牌和美国早期互联网文化，是地道的美式造词，后传遍全球。",
-     "evidence": [
-      "美国品牌 SPAM 午餐肉（1937 年上市）",
-      "美国人日常句 That text is spam"
-     ]
+    {
+      "id": "13",
+      "word": "scammer",
+      "chinese": "骗子",
+      "ipa": "/ˈskæmɚ/",
+      "image": "vocab/scams-fraud/13.webp",
+      "analysis": {
+        "translation": "骗子；诈骗犯",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'scammer' is the everyday American word for someone who runs scams, used in news, police warnings and casual speech.",
+          "evidence": [
+            "US news and the FTC use it for phone, text and online fraudsters: 'scammers are posing as the IRS'.",
+            "'Con artist' and 'con man' are older, more storytelling terms; 'fraudster' is more British and journalistic.",
+            "It is informal but neutral enough for local news and bank warnings."
+          ]
+        },
+        "terms": [
+          {
+            "term": "scammer",
+            "chinese": "骗子",
+            "ipa": "/ˈskæmɚ/",
+            "originalMeaning": "A person who cheats others out of money or information through dishonest schemes, especially by phone, text or online.",
+            "synonyms": [
+              "con artist",
+              "fraudster",
+              "swindler",
+              "crook"
+            ],
+            "antonyms": [
+              "honest dealer"
+            ],
+            "examples": [
+              "Scammers are calling people and pretending to be from the county sheriff's office.",
+              "I wasted the scammer's time for twenty minutes before telling him I knew it was fake."
+            ],
+            "historicalEvolution": "Formed from 'scam' plus the agent suffix '-er' after 'scam' appeared in American slang in the 1960s; it became especially common with internet and phone scams from the 1990s."
+          },
+          {
+            "term": "con artist",
+            "chinese": "骗子；老千",
+            "ipa": "/ˈkɑn ˌɑrtəst/",
+            "originalMeaning": "A person who wins someone's trust in order to cheat them, usually through charm and a convincing story.",
+            "synonyms": [
+              "con man",
+              "grifter",
+              "hustler"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The con artist posed as a wealthy investor and got three families to hand over their savings.",
+              "My uncle can sell anything; if he weren't honest, he'd make a great con artist."
+            ],
+            "historicalEvolution": "'Con' is short for 'confidence', from 'confidence man', a term the American press popularized in 1849 for a swindler who asked strangers to trust him with their watches; 'con artist' is attested from the 1930s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈskæm.ɚ/",
+          "fastIpa": "/ˈskæmɚ/",
+          "carefulSpeakerGuide": "SKAM-er: two syllables, stress on the first. Open /æ/ as in 'cat', and end in an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "Before the m, the /æ/ is raised and slightly lengthened in American speech: 'ske-am-er'.",
+            "The ending is one r-colored vowel: /ɚ/."
+          ],
+          "intonationAndChunking": "SCAMmer ↘; in 'phone scammers', compound stress often falls on 'phone'.",
+          "keyDifference": "Keep the American r at the end; 'scamma' without r sounds British or unclear."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scammer",
+              "explanation": "Countable: 'a scammer', 'scammers'. Agent noun from 'scam' with the m doubled. Typical verbs: 'scammers pose as / target / impersonate'. A related adjective is informal 'scammy' ('that site looks scammy')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a man in a cramped, dim room wearing a headset and reading from a script while talking on the phone, several cheap phones lined up on the desk, harsh overhead light; nothing on paper or screens is readable; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈskæmɚ/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "spæm",
-     "fastIpa": "spæm",
-     "notes": "单音节；æ 张大嘴发音，和 scam 只差中间的辅音 p / k，听力中要分清。"
+    {
+      "id": "14",
+      "word": "information",
+      "chinese": "信息",
+      "ipa": "/ˌɪnfɚˈmeɪʃn̩/",
+      "image": "vocab/scams-fraud/14.webp",
+      "analysis": {
+        "translation": "信息；资料",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'information' is the standard word everywhere; in fraud contexts Americans constantly talk about 'personal information' and shorten it to 'info' in casual speech.",
+          "evidence": [
+            "Scam warnings say 'never give out your personal information over the phone'.",
+            "US privacy and security language uses 'personally identifiable information', abbreviated PII.",
+            "Casual American speech often says 'info': 'Send me the info'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "information",
+            "chinese": "信息；资料",
+            "ipa": "/ˌɪnfɚˈmeɪʃən/",
+            "originalMeaning": "Facts or details about someone or something; in security contexts, especially private data such as names, addresses, account numbers and passwords.",
+            "synonyms": [
+              "data",
+              "details",
+              "info",
+              "facts"
+            ],
+            "antonyms": [
+              "misinformation"
+            ],
+            "examples": [
+              "The caller already had some of my information, which is why he sounded so convincing.",
+              "For more information about the recall, check the manufacturer's website."
+            ],
+            "historicalEvolution": "From Old French 'informacion', from Latin 'informatio', 'a forming, an idea', from 'informare', 'to shape'. It entered English in the late 14th century meaning instruction or knowledge passed on."
+          },
+          {
+            "term": "personal information",
+            "chinese": "个人信息",
+            "ipa": "/ˈpɝsənəl ˌɪnfɚˈmeɪʃən/",
+            "originalMeaning": "Details that identify a specific person, such as name, birthday, address, Social Security number and account numbers, which scammers try to collect.",
+            "synonyms": [
+              "personal data",
+              "personal details",
+              "PII"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Legit companies won't text you asking for personal information.",
+              "The breach exposed the personal information of nearly three million customers."
+            ],
+            "historicalEvolution": "An ordinary combination that became a fixed term in privacy laws and corporate policies from the late 20th century, especially with online data collection."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌɪn.fɚ.ˈmeɪ.ʃən/",
+          "fastIpa": "/ˌɪnfɚˈmeɪʃn̩/",
+          "carefulSpeakerGuide": "in-fer-MAY-shun: four syllables, main stress on MAY. The second syllable is an r-colored schwa ('fer'), not 'for'; the last is a weak 'shun'.",
+          "fastSpeechFeatures": [
+            "The final '-tion' becomes a syllabic n: /ʃn̩/.",
+            "The second syllable reduces to /fɚ/, so it does not sound like 'in-FOR-mation'."
+          ],
+          "intonationAndChunking": "your perSONal infor-MAtion ↘: stress MAY; in the collocation, both words carry stress, with the last on MAY.",
+          "keyDifference": "Put the main stress on the third syllable (-MA-) and reduce the second to 'fer'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "information",
+              "explanation": "Uncountable: 'some information', 'a piece of information', 'much information'; never 'an information' or 'informations' (a very common learner error). Takes a singular verb: 'This information is wrong'. Common prepositions: 'information about/on something'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man sitting at a kitchen counter reading a credit card number aloud into his phone while a family member across the counter shakes her head urgently, warm evening light; card and phone show no readable numbers or text; no letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌɪnfɚˈmeɪʃn̩/"
+      }
     },
-    "usageNotes": "最易混的一对：spam 是垃圾信息（量大、讨厌），scam 是骗局（要骗你钱）。一封邮件可以既是 spam 又是 scam。刷屏发广告的人是 spammer，不是 scammer。"
-   }
-  },
-  {
-   "id": "17",
-   "word": "suspicious",
-   "chinese": "可疑的",
-   "ipa": "səˈspɪʃəs",
-   "image": "vocab/scams-fraud/17.webp",
-   "analysis": {
-    "sense": "Making you feel that something is wrong, dishonest, or dangerous; also feeling doubt about something.",
-    "definition": "Having a feeling that something is wrong or someone is lying; also describing a person, package, or message that looks wrong and makes others feel that way.",
-    "forms": [
-     "more suspicious",
-     "most suspicious"
-    ],
-    "wordFamily": [
-     {
-      "word": "suspicion",
-      "pos": "noun",
-      "chinese": "怀疑、嫌疑"
-     },
-     {
-      "word": "suspect",
-      "pos": "verb/noun",
-      "chinese": "怀疑；嫌疑人"
-     },
-     {
-      "word": "suspiciously",
-      "pos": "adverb",
-      "chinese": "可疑地"
-     }
-    ],
-    "synonyms": [
-     "fishy",
-     "doubtful",
-     "shady"
-    ],
-    "antonyms": [
-     "trustworthy",
-     "normal"
-    ],
-    "confusables": [
-     "suspicion",
-     "delicious (rhyme look-alike)"
-    ],
-    "examples": [
-     "If a deal looks suspicious, trust your gut and walk away.",
-     "Report any suspicious activity around your account to the bank right away."
-    ],
-    "history": "源自拉丁语 suspicere（偷偷往上看、不信任地打量），sus-（在下面）加 spicere（看）；这个『暗中打量』的画面正是 suspicious 的核心：觉得不对劲，忍不住多看两眼。",
-    "mnemonic": "sus-picious 的老祖宗是『从下面偷偷打量』：觉得可疑时你正是这样眯着眼多看两眼的。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'suspicious' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "形容词，日常和正式场合都通用；银行和警方防骗宣传里出现频率极高。"
+    {
+      "id": "15",
+      "word": "victim",
+      "chinese": "受害者",
+      "ipa": "/ˈvɪktəm/",
+      "image": "vocab/scams-fraud/15.webp",
+      "analysis": {
+        "translation": "受害者",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'victim' is the standard word for someone harmed by a crime or scam; in some contexts Americans prefer 'survivor' or 'target' to avoid sounding passive.",
+          "evidence": [
+            "US police and the FBI's Internet Crime Complaint Center speak of 'fraud victims' and 'victims of identity theft'.",
+            "Fixed phrases are very common: 'fall victim to', 'victim of a scam'.",
+            "Advocates sometimes use 'survivor' for violent crime, but for fraud 'victim' is normal."
+          ]
+        },
+        "terms": [
+          {
+            "term": "victim",
+            "chinese": "受害者",
+            "ipa": "/ˈvɪktəm/",
+            "originalMeaning": "A person who is harmed, cheated or killed as a result of a crime, accident, scam or someone else's actions.",
+            "synonyms": [
+              "target",
+              "casualty",
+              "sufferer"
+            ],
+            "antonyms": [
+              "perpetrator",
+              "offender"
+            ],
+            "examples": [
+              "Most victims of the scam were retirees who trusted the caller's fake badge number.",
+              "She was the victim of a hit-and-run but walked away with only a broken wrist."
+            ],
+            "historicalEvolution": "From Latin 'victima', an animal offered as a sacrifice. It entered English in the late 15th century in that religious sense; by the 17th century it meant anyone harmed or killed, and by the 18th, someone cheated or duped."
+          },
+          {
+            "term": "fall victim to",
+            "chinese": "成为……的受害者；遭受",
+            "ipa": "/ˈfɔl ˈvɪktəm tu/",
+            "originalMeaning": "To be harmed, cheated or affected by something bad, such as a scam, crime or illness.",
+            "synonyms": [
+              "fall prey to",
+              "be taken in by",
+              "succumb to"
+            ],
+            "antonyms": [
+              "avoid",
+              "escape"
+            ],
+            "examples": [
+              "Thousands of people fall victim to rental scams every year.",
+              "The old theater fell victim to rising rents and closed last spring."
+            ],
+            "historicalEvolution": "A fixed phrase with 'fall' meaning 'come into a state', as in 'fall ill'; attested from the 18th century and now standard in news writing."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈvɪk.təm/",
+          "fastIpa": "/ˈvɪktəm/",
+          "carefulSpeakerGuide": "VIK-tum: two syllables, stress on the first. Start with a real /v/ (teeth on lower lip, voiced), and reduce the second vowel to a schwa.",
+          "fastSpeechFeatures": [
+            "The k is unreleased before t: /ˈvɪk̚təm/.",
+            "In 'fall victim to', 'to' reduces to /tə/: /ˈfɔl ˈvɪktəm tə/."
+          ],
+          "intonationAndChunking": "fell VICtim to a SCAM ↘: stress the noun and the final content word.",
+          "keyDifference": "Say a voiced /v/, not /w/ or /f/: 'victim', not 'wictim'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "victim",
+              "explanation": "Countable: 'a victim', 'victims'. Patterns: 'a victim of fraud', 'scam victims', 'fall victim to'. In 'fall victim to', there is no article ('fall victim', not 'fall a victim' in modern use). Word family: victimize, victimization."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of an elderly man sitting on a couch with his head in one hand, holding a phone in the other, while a police officer kneels beside him taking notes, soft daylight from a window; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈvɪktəm/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，美国防骗宣传标配词 suspicious activity / suspicious link。",
-     "evidence": [
-      "银行提醒 report suspicious activity",
-      "日常口语口头禅 That looks suspicious"
-     ]
+    {
+      "id": "16",
+      "word": "spam",
+      "chinese": "垃圾邮件",
+      "ipa": "/spæm/",
+      "image": "vocab/scams-fraud/16.webp",
+      "analysis": {
+        "translation": "垃圾邮件；垃圾信息",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'spam' is the universal word in American English for unwanted bulk messages, and also a verb; capitalized 'SPAM' is still a well-known American canned meat.",
+          "evidence": [
+            "Email apps have a 'spam folder' and a 'Report spam' button.",
+            "Americans say 'spam calls' and 'spam texts', and phones label calls 'Spam Risk'.",
+            "The verb is common online: 'Stop spamming the group chat'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "spam",
+            "chinese": "垃圾邮件；垃圾信息",
+            "ipa": "/spæm/",
+            "originalMeaning": "Unwanted messages sent in bulk, by email, text, phone or comments, usually ads or scams; as a verb, to send such messages, or to post something repeatedly.",
+            "synonyms": [
+              "junk mail",
+              "junk email",
+              "robocalls"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Check your spam folder; the confirmation email might have ended up there.",
+              "Someone keeps spamming the comments with links to a crypto giveaway."
+            ],
+            "historicalEvolution": "From SPAM, the canned meat Hormel launched in 1937. A 1970 Monty Python sketch in which 'Spam' drowns out every other word inspired 1980s online users to call floods of repeated messages 'spam'; mass commercial Usenet postings in 1994 fixed the sense."
+          },
+          {
+            "term": "spam call",
+            "chinese": "骚扰电话；诈骗电话",
+            "ipa": "/ˈspæm ˌkɔl/",
+            "originalMeaning": "An unwanted call, often automated or from a scammer, made to many people at once.",
+            "synonyms": [
+              "robocall",
+              "junk call",
+              "telemarketing call"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I get so many spam calls that I don't pick up unless the number is saved.",
+              "My phone flagged it as a spam call, but it turned out to be my dentist."
+            ],
+            "historicalEvolution": "Extends 'spam' from email to phone calls in the 2010s, as robocalls surged and carriers began labeling them 'Spam Risk' or 'Spam Likely'."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/spæm/",
+          "fastIpa": "/spæm/",
+          "carefulSpeakerGuide": "SPAM: one syllable. The p after s has no puff of air, and the vowel is the wide /æ/ of 'cat', held slightly before m.",
+          "fastSpeechFeatures": [
+            "Before m, /æ/ is raised and lengthened in American speech: 'spe-am'.",
+            "In 'spam folder', compound stress falls on 'spam'."
+          ],
+          "intonationAndChunking": "SPAM folder / SPAM call / it went to SPAM ↘: the word usually carries the stress in compounds.",
+          "keyDifference": "Make /æ/ open and distinct from /ɛ/; 'spem' sounds wrong to Americans."
+        },
+        "grammar": {
+          "structure": "Uncountable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "spam",
+              "explanation": "Uncountable: 'a lot of spam', 'a piece of spam', not 'spams'. Countable only in compounds: 'spam calls', 'spam texts'. Regular verb with a doubled m: spam, spammed, spamming; 'spam someone with messages'. Person: spammer."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman lying on a couch, rolling her eyes as her phone buzzes with yet another incoming unknown call, a stack of junk mail envelopes on the coffee table beside her, soft evening lamp light; the screen is unreadable; no visible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/spæm/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "sə ˈspɪ ʃəs",
-     "fastIpa": "səˈspɪʃəs",
-     "notes": "重音在第二音节；-cious 读 /ʃəs/，别读成『皮舍斯』四拍。"
+    {
+      "id": "17",
+      "word": "suspicious",
+      "chinese": "可疑的",
+      "ipa": "/səˈspɪʃəs/",
+      "image": "vocab/scams-fraud/17.webp",
+      "analysis": {
+        "translation": "可疑的；怀疑的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'suspicious' is the standard word in American English both for something that looks wrong and for a person who feels doubt; casual speech also uses 'sketchy' and 'sus'.",
+          "evidence": [
+            "Banks and the FTC say 'report suspicious activity' and 'suspicious links'.",
+            "Airports and transit systems in the US repeat 'If you see something, say something' about suspicious packages.",
+            "Younger speakers use 'sketchy' or the slang 'sus' (from 'suspicious') in casual talk."
+          ]
+        },
+        "terms": [
+          {
+            "term": "suspicious",
+            "chinese": "可疑的；怀疑的",
+            "ipa": "/səˈspɪʃəs/",
+            "originalMeaning": "Making people think something is wrong, illegal or dishonest; also, of a person, feeling that something is wrong or someone is lying.",
+            "synonyms": [
+              "fishy",
+              "questionable",
+              "dubious",
+              "sketchy"
+            ],
+            "antonyms": [
+              "trustworthy",
+              "unsuspicious",
+              "trusting"
+            ],
+            "examples": [
+              "The email looked suspicious because the sender's address was a random string of letters.",
+              "I got suspicious when the 'bank' asked me to read back the code they'd just texted me."
+            ],
+            "historicalEvolution": "From Latin 'suspiciosus', via Old French, from 'suspicere', 'to look up at' and so 'to look at with distrust'. It entered English in the 14th century."
+          },
+          {
+            "term": "suspicious activity",
+            "chinese": "可疑活动",
+            "ipa": "/səˈspɪʃəs ækˈtɪvəti/",
+            "originalMeaning": "Actions on an account or in a place that suggest fraud, crime or a security breach; a stock phrase in banking and security messages.",
+            "synonyms": [
+              "unusual activity",
+              "red flags"
+            ],
+            "antonyms": [
+              "normal activity"
+            ],
+            "examples": [
+              "We've detected suspicious activity on your account, so please reset your password.",
+              "Call the non-emergency line to report suspicious activity in the neighborhood."
+            ],
+            "historicalEvolution": "A set phrase in police, banking and IT language; US banks file 'Suspicious Activity Reports' under federal rules adopted in 1996, which helped fix the collocation."
+          },
+          {
+            "term": "be suspicious of",
+            "chinese": "对……起疑；怀疑",
+            "ipa": "/bi səˈspɪʃəs əv/",
+            "originalMeaning": "To distrust someone or something, believing they may be dishonest or harmful.",
+            "synonyms": [
+              "distrust",
+              "be wary of",
+              "doubt"
+            ],
+            "antonyms": [
+              "trust",
+              "believe in"
+            ],
+            "examples": [
+              "Be suspicious of any job offer that asks you to pay for training up front.",
+              "My cat is suspicious of anyone who wears a hat."
+            ],
+            "historicalEvolution": "The pattern 'suspicious of' meaning 'distrustful of' has been standard since at least the 16th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/sə.ˈspɪ.ʃəs/",
+          "fastIpa": "/səˈspɪʃəs/",
+          "carefulSpeakerGuide": "suh-SPISH-us: three syllables, stress on the second. Both s and sh sounds appear: /s/ at the start, /ʃ/ in the middle, /s/ at the end.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to a quick schwa, almost 's-SPISH-us'.",
+            "The p after s is unaspirated."
+          ],
+          "intonationAndChunking": "it looks su-SPIcious ↘ / suSPIcious ACtivity: stress on SPI.",
+          "keyDifference": "Keep the /s/ vs /ʃ/ contrast: s-SPISH-us, not 'shu-SPIS-us'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "suspicious",
+              "explanation": "Two senses: 'causing suspicion' ('a suspicious package') and 'feeling suspicion' ('I'm suspicious of him'). Preposition: 'suspicious of', not 'suspicious about' in careful usage. Comparative 'more suspicious'. Word family: suspect (verb and noun), suspicion (noun), suspiciously (adverb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a middle-aged man at his front door frowning skeptically at an unmarked package left on the step, holding his phone as if about to call someone, overcast suburban daylight; no visible text, labels, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/səˈspɪʃəs/"
+      }
     },
-    "usageNotes": "⚠️ 海报 IPA [se'spihʃəs] 中 e 和 ih 拼写不规范，标准美式为 /səˈspɪʃəs/。双重身份：a suspicious package 是『可疑的包裹』（让人起疑），a suspicious look 是『怀疑的目光』（心怀怀疑），看主语区分。口语里同义的还有 fishy、shady。"
-   }
-  },
-  {
-   "id": "18",
-   "word": "impersonate",
-   "chinese": "冒充",
-   "ipa": "ɪmˈpɝsəˌneɪt",
-   "image": "vocab/scams-fraud/18.webp",
-   "analysis": {
-    "sense": "To pretend to be another person, especially an official or a family member, in order to deceive people.",
-    "definition": "To copy someone's voice, identity, or role and present yourself as that person — scammers impersonate police officers, bank staff, and even grandchildren to win trust and steal money.",
-    "forms": [
-     "impersonates",
-     "impersonated",
-     "impersonating"
-    ],
-    "wordFamily": [
-     {
-      "word": "impersonation",
-      "pos": "noun",
-      "chinese": "冒充、假冒行为"
-     },
-     {
-      "word": "impersonator",
-      "pos": "noun",
-      "chinese": "冒充者；模仿秀演员"
-     }
-    ],
-    "synonyms": [
-     "pose as",
-     "pretend to be",
-     "imitate"
-    ],
-    "antonyms": [
-     "be yourself"
-    ],
-    "confusables": [
-     "impersonate vs personate"
-    ],
-    "examples": [
-     "Scammers called my grandma impersonating me and begging for bail money.",
-     "It is a crime to impersonate a police officer."
-    ],
-    "history": "由 im-（进入）加 person（人）再加动词后缀构成，字面就是『进入另一个人的身份里』；19 世纪起用于舞台模仿，后来在法律上专指冒充官员等欺诈行为，美国多州有专门的 impersonation 罪名。",
-    "mnemonic": "im-person-ate：钻进（im）另一个人（person）里去——冒充就是字面意义上的『变成别人』。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'impersonate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "动词，新闻和法律里常用；日常口语也常说 pretend to be 或 pose as。"
+    {
+      "id": "18",
+      "word": "impersonate",
+      "chinese": "冒充",
+      "ipa": "/ɪmˈpɝsəneɪt/",
+      "image": "vocab/scams-fraud/18.webp",
+      "analysis": {
+        "translation": "冒充；假扮",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'impersonate' is the standard American word for pretending to be another person to deceive, and it is the legal term for crimes like impersonating an officer.",
+          "evidence": [
+            "US law has offenses such as 'impersonating a police officer' and 'impersonating a federal official'.",
+            "FTC warnings describe scammers who 'impersonate the IRS, Social Security or Amazon'.",
+            "In entertainment it also means doing an impression: 'He impersonates presidents on late-night TV'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "impersonate",
+            "chinese": "冒充；假扮",
+            "ipa": "/ɪmˈpɝsəˌneɪt/",
+            "originalMeaning": "To pretend to be another person, especially an official or someone the victim trusts, in order to deceive; also to imitate someone's voice and manner for entertainment.",
+            "synonyms": [
+              "pose as",
+              "pass yourself off as",
+              "masquerade as"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Scammers often impersonate utility companies and threaten to shut off your power within the hour.",
+              "My little brother can impersonate our dad's voice perfectly on the phone."
+            ],
+            "historicalEvolution": "Formed in English in the early 17th century from 'in-' plus Latin 'persona' (mask, character), first meaning 'to embody, personify'. The sense 'to pretend to be someone' became common in the 18th and 19th centuries."
+          },
+          {
+            "term": "pose as",
+            "chinese": "冒充；假装是",
+            "ipa": "/ˈpoʊz æz/",
+            "originalMeaning": "To pretend to be a certain kind of person, such as a police officer or bank employee, in order to fool people.",
+            "synonyms": [
+              "impersonate",
+              "masquerade as",
+              "pretend to be"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The thief posed as a delivery driver to get into the building.",
+              "Scammers posing as tech support asked for remote access to her computer."
+            ],
+            "historicalEvolution": "'Pose' comes from French 'poser', 'to place'; the sense 'to present oneself falsely as' developed in English in the 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪm.ˈpɝ.sə.ˌneɪt/",
+          "fastIpa": "/ɪmˈpɝsəneɪt/",
+          "carefulSpeakerGuide": "im-PUR-suh-nayt: four syllables, main stress on PUR, a lighter beat on -nate. The stressed vowel is the r-colored /ɝ/ of 'person'.",
+          "fastSpeechFeatures": [
+            "Final t is usually unreleased or glottalized: /ɪmˈpɝsəneɪʔ/.",
+            "In 'impersonating', the t flaps: /ɪmˈpɝsəneɪɾɪŋ/."
+          ],
+          "intonationAndChunking": "imPERsonating a POlice officer ↘: stress PER, then the object's main stress.",
+          "keyDifference": "Stress the second syllable (im-PER-) and keep the r-colored /ɝ/; don't stress the last syllable."
+        },
+        "grammar": {
+          "structure": "Regular transitive verb",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "impersonate",
+              "explanation": "Takes a direct object with no preposition: 'impersonate a police officer', not 'impersonate as'. Forms: impersonated, impersonating. Noun: impersonation ('identity impersonation'); person: impersonator ('an Elvis impersonator')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot through a front-door peephole angle of a man in a generic dark uniform holding up a badge-like wallet to an elderly woman who hesitates behind a door chain, overcast daylight on a suburban porch; no visible text, insignia, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪmˈpɝsəneɪt/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，美国语境里 impersonating an officer 是明确罪名，AI 换声诈骗新闻里高频。",
-     "evidence": [
-      "美国新闻 AI voice scams impersonate family members",
-      "罪名 impersonating a police officer"
-     ]
+    {
+      "id": "19",
+      "word": "verification code",
+      "chinese": "验证码",
+      "ipa": "/ˌvɛrəfəˈkeɪʃn̩ ˈkoʊd/",
+      "image": "vocab/scams-fraud/19.webp",
+      "analysis": {
+        "translation": "验证码",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'verification code' is common in American apps and scam warnings; Americans also say 'security code', 'one-time code' or just 'the code they texted me'.",
+          "evidence": [
+            "US services send texts like 'Your verification code is…', and the 'Google Voice verification code' scam is widely reported.",
+            "Tech writing also uses 'one-time passcode' or 'OTP' and 'two-factor code'.",
+            "In speech people usually say 'the code': 'Never give anyone the code.'"
+          ]
+        },
+        "terms": [
+          {
+            "term": "verification code",
+            "chinese": "验证码",
+            "ipa": "/ˌvɛrəfəˈkeɪʃən ˌkoʊd/",
+            "originalMeaning": "A short, one-time string of digits or characters sent by text, email or app to confirm that you are the real account holder when signing in or making a payment.",
+            "synonyms": [
+              "one-time code",
+              "security code",
+              "passcode",
+              "authentication code"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Never read a verification code to someone who calls you, even if they say they're from your bank.",
+              "The verification code expired before I could type it in, so I had to request a new one."
+            ],
+            "historicalEvolution": "'Verification' comes from Medieval Latin 'verificare', 'to make true' (from 'verus', true), and entered English in the 16th century. The compound became everyday vocabulary with two-factor authentication by text message in the 2000s and 2010s."
+          },
+          {
+            "term": "two-factor authentication",
+            "chinese": "双重验证；双因素认证",
+            "ipa": "/ˈtu ˌfæktɚ əˌθɛntəˈkeɪʃən/",
+            "originalMeaning": "A login method that requires two kinds of proof, usually a password plus a code sent to your phone, so a stolen password alone isn't enough.",
+            "synonyms": [
+              "2FA",
+              "two-step verification",
+              "multi-factor authentication"
+            ],
+            "antonyms": [
+              "single-factor authentication"
+            ],
+            "examples": [
+              "Turn on two-factor authentication for your email; it's the account that resets all your others.",
+              "The hacker had my password but couldn't get in because of two-factor authentication."
+            ],
+            "historicalEvolution": "A security-industry term from the late 20th century; it became mainstream in the 2010s as major tech companies offered it to ordinary users."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌvɛr.ə.fə.ˈkeɪ.ʃən ˈkoʊd/",
+          "fastIpa": "/ˌvɛrəfəˈkeɪʃn̩ ˈkoʊd/",
+          "carefulSpeakerGuide": "ver-uh-fuh-KAY-shun CODE: main stress on KAY, another strong beat on CODE. Start with /v/, not /w/; 'code' has the gliding vowel /oʊ/ and a voiced final d.",
+          "fastSpeechFeatures": [
+            "'-tion' becomes a syllabic n before 'code': /ʃn̩ ˈkoʊd/.",
+            "The unstressed vowels in 'verifi-' reduce to schwas: /vɛrəfə/."
+          ],
+          "intonationAndChunking": "a verifiCAtion code ↘: as a compound, the first element (KAY) usually takes the main stress, with 'code' clearly said.",
+          "keyDifference": "Voice the final d in 'code' and glide /oʊ/; 'coat' or 'cot' changes the word."
+        },
+        "grammar": {
+          "structure": "Compound noun (countable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "verification code",
+              "explanation": "Countable: 'a verification code', 'two verification codes'. Usual verbs: 'send / receive / enter / request a verification code'. 'Verification' is the noun of 'verify' (verify, verified, verifying)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman holding her smartphone showing an incoming text with a large blurred number while a separate phone call is on speaker on the table, her hand raised in a stop gesture, warm kitchen light; all screen content is unreadable; no visible text, numbers, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌvɛrəfəˈkeɪʃn̩ ˈkoʊd/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ɪm ˈpɝ sə ˌneɪt",
-     "fastIpa": "ɪmˈpɝsəˌneɪt",
-     "notes": "主重音在第二音节，带卷舌 /ɝ/；词尾 -nate 读 /neɪt/，别弱读掉。"
+    {
+      "id": "20",
+      "word": "password",
+      "chinese": "密码",
+      "ipa": "/ˈpæswɚd/",
+      "image": "vocab/scams-fraud/20.webp",
+      "analysis": {
+        "translation": "密码",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'password' is the standard word everywhere; for a number-only code Americans say 'PIN' or 'passcode' instead.",
+          "evidence": [
+            "Logins say 'Forgot password?' and security advice centers on 'strong passwords' and 'password managers'.",
+            "A four-digit bank-card code is a 'PIN', not a password; a phone unlock code is a 'passcode'.",
+            "Chinese uses one word for all three, so learners often say 'password' where Americans would say 'PIN'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "password",
+            "chinese": "密码",
+            "ipa": "/ˈpæsˌwɝd/",
+            "originalMeaning": "A secret word or string of characters that proves your identity and lets you into an account, device or system.",
+            "synonyms": [
+              "passcode",
+              "login",
+              "passphrase"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't use the same password for your bank and your streaming accounts.",
+              "I reset my password three times this month because I keep forgetting it."
+            ],
+            "historicalEvolution": "From 'pass' plus 'word', recorded in the early 19th century for a military watchword that let someone pass a guard. Computer passwords date from early time-sharing systems around 1960."
+          },
+          {
+            "term": "password manager",
+            "chinese": "密码管理器",
+            "ipa": "/ˈpæsˌwɝd ˌmænədʒɚ/",
+            "originalMeaning": "An app that creates, stores and fills in strong, unique passwords for all your accounts behind one master password.",
+            "synonyms": [
+              "password vault",
+              "password keeper"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My password manager generates a random password for every new site I sign up for.",
+              "If you use a password manager, make its master password long and unique."
+            ],
+            "historicalEvolution": "A compound from the late 1990s and 2000s, as people accumulated dozens of online accounts."
+          },
+          {
+            "term": "PIN",
+            "chinese": "个人识别码；数字密码",
+            "ipa": "/pɪn/",
+            "originalMeaning": "A short numeric code, usually four to six digits, used with a debit card, ATM or phone; Americans say 'PIN' rather than 'password' for it.",
+            "synonyms": [
+              "PIN number",
+              "passcode"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Cover the keypad with your hand when you type your PIN at the ATM.",
+              "The scammer asked for her debit card PIN, which no real bank would ever do."
+            ],
+            "historicalEvolution": "An acronym of 'personal identification number', introduced with cash machines in the late 1960s and 1970s. The redundant 'PIN number' is common in American speech, though editors avoid it."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpæs.ˌwɝd/",
+          "fastIpa": "/ˈpæswɚd/",
+          "carefulSpeakerGuide": "PASS-wurd: stress on PASS. The w is silent in 'sword' but NOT here: say it, a rounded /w/. The second syllable has an r-colored vowel and a voiced final d.",
+          "fastSpeechFeatures": [
+            "The second syllable weakens to /wɚd/ in fluent speech.",
+            "The final d is often unreleased before a consonant: 'password manager'."
+          ],
+          "intonationAndChunking": "PASSword ↘ / reSET your PASSword / PASSword manager: compound stress on PASS.",
+          "keyDifference": "Keep the second syllable r-colored (wurd), not 'pass-what' or 'pass-wuh'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "password",
+              "explanation": "Countable: 'a password', 'passwords'. Common verbs: 'enter / type in / change / reset / create a password'; 'password-protected' is the adjective ('a password-protected file'). Use 'PIN' for numeric card codes and 'passcode' for a phone unlock code."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a man typing on a laptop at a café table, a sticky note stuck to the screen bezel, a friend beside him pointing at the note with a disapproving grin, soft daylight; the note and screen are blank or blurred with no readable text; no letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpæswɚd/"
+      }
     },
-    "usageNotes": "impersonate 后面直接接人：impersonate a police officer。娱乐语境里 impersonator 可以是褒义的模仿秀演员；诈骗语境里则是犯罪。近义的 pose as 更口语。"
-   }
-  },
-  {
-   "id": "19",
-   "word": "verification code",
-   "chinese": "验证码",
-   "ipa": "ˌvɛrəfəˈkeɪʃən koʊd",
-   "image": "vocab/scams-fraud/19.webp",
-   "analysis": {
-    "sense": "A short number or set of characters sent to your phone or email to prove it is really you signing in.",
-    "definition": "A one-time code — usually four to eight digits — sent by text, email, or an app to confirm your identity during sign-in or a payment; legitimate companies never ask you to read it out to a caller.",
-    "forms": [
-     "verification codes"
-    ],
-    "wordFamily": [
-     {
-      "word": "verify",
-      "pos": "verb",
-      "chinese": "验证、核实"
-     },
-     {
-      "word": "two-factor authentication",
-      "pos": "noun phrase",
-      "chinese": "双重验证（2FA）"
-     },
-     {
-      "word": "one-time code",
-      "pos": "noun phrase",
-      "chinese": "一次性验证码"
-     }
-    ],
-    "synonyms": [
-     "one-time code",
-     "security code",
-     "passcode"
-    ],
-    "antonyms": [
-     "password (different thing)"
-    ],
-    "confusables": [
-     "verification",
-     "notification code"
-    ],
-    "examples": [
-     "The app sent a six-digit verification code to my phone.",
-     "Never share your verification code — the bank will never call and ask for it."
-    ],
-    "history": "verify 源自拉丁语 verus（真的）加 facere（做），即『证实为真』；短信验证码是智能手机时代才普及的产物，美国银行和科技公司统一叫 verification code 或 one-time code，它是双重验证的核心环节。",
-    "mnemonic": "verification 是『验明真伪』，code 是『密码数字』：这串数字只证明『手机在你手上』，一旦告诉别人，等于把钥匙递出去。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'verification code' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "数字生活的基础词，美国任何登录、支付、开户流程都会遇到，属必备生存词汇。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，美国银行、Google、Apple 的登录流程标配用词。",
-     "evidence": [
-      "美国服务短信开头 Your verification code is...",
-      "防骗宣传 never share your verification code"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˌvɛ rə fə ˈkeɪ ʃən koʊd",
-     "fastIpa": "ˌvɛrəfəˈkeɪʃən koʊd",
-     "notes": "verification 主重音在 -ca-；code 的 o 读双元音 /oʊ/，是典型美式读法。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 把 -cation 写成 kech、code 写成 kōoed，均不规范，标准为 /ˌvɛrəfəˈkeɪʃən koʊd/。铁律：验证码只能自己输入，任何『客服』来电索要验证码都是诈骗——这是美国防骗宣传的第一条。"
-   }
-  },
-  {
-   "id": "20",
-   "word": "password",
-   "chinese": "密码",
-   "ipa": "ˈpæswɝd",
-   "image": "vocab/scams-fraud/20.webp",
-   "analysis": {
-    "sense": "A secret word or string of characters used to prove who you are and gain access to an account or device.",
-    "definition": "A secret combination of letters, numbers, and symbols that you type to unlock an account, phone, or computer; anyone who gets your password can pretend to be you online.",
-    "forms": [
-     "passwords"
-    ],
-    "wordFamily": [
-     {
-      "word": "passcode",
-      "pos": "noun",
-      "chinese": "（设备）解锁密码、数字密码"
-     },
-     {
-      "word": "password manager",
-      "pos": "noun phrase",
-      "chinese": "密码管理器"
-     }
-    ],
-    "synonyms": [
-     "secret code",
-     "login credential"
-    ],
-    "antonyms": [
-     "username",
-     "verification code"
-    ],
-    "confusables": [
-     "passport (look-alike)"
-    ],
-    "examples": [
-     "Use a different password for every account, and make each one long.",
-     "The scammer asked for her password, which is always a red flag."
-    ],
-    "history": "由 pass（通过）加 word（词）构成，最早是军队哨兵盘查用的『通行口令』，答对了才放行；计算机时代它变成登录的口令，构词逻辑几百年来没变：说对暗号才准进。",
-    "mnemonic": "password 就是 pass（通过）的 word（口令）：古代哨兵问口令，今天服务器问密码，问的都是同一件事。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'password' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "数字生活最基础的词之一，任何场合通用；手机数字锁屏密码在美国更常叫 passcode。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，美国账户安全语境的核心词。",
-     "evidence": [
-      "美国网站标配字段 Password",
-      "安全建议 use a strong, unique password"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈpæs wɝd",
-     "fastIpa": "ˈpæswɝd",
-     "notes": "重音在第一音节；word 部分读 /wɝd/ 带卷舌，别读成『沃德』。"
-    },
-    "usageNotes": "⚠️ 海报 IPA [părswer:rd] 拼写混乱、多出一个 r 音，标准美式为 /ˈpæswɝd/。区分：password 是账户密码（可含字母符号），passcode 多指手机的数字解锁码，PIN 是银行的数字密码。"
-   }
-  },
-  {
-   "id": "21",
-   "word": "shill",
-   "chinese": "托儿",
-   "ipa": "ʃɪl",
-   "image": "vocab/scams-fraud/21.webp",
-   "analysis": {
-    "sense": "A person who pretends to be an enthusiastic customer to trick real customers into buying or bidding.",
-    "definition": "Someone secretly working for a seller or a scammer who pretends to be a happy customer — praising the product, placing fake bids, or writing glowing reviews — so that real buyers are fooled into spending money.",
-    "forms": [
-     "shills",
-     "shilled",
-     "shilling"
-    ],
-    "wordFamily": [
-     {
-      "word": "shill bidding",
-      "pos": "noun phrase",
-      "chinese": "托儿竞价、假竞拍"
-     },
-     {
-      "word": "plant (informal)",
-      "pos": "noun",
-      "chinese": "安排好的托儿"
-     }
-    ],
-    "synonyms": [
-     "decoy",
-     "plant",
-     "fake customer"
-    ],
-    "antonyms": [
-     "real customer",
-     "honest reviewer"
-    ],
-    "confusables": [
-     "shell",
-     "chill"
-    ],
-    "examples": [
-     "Those five-star reviews were written by shills paid by the seller.",
-     "At the auction, a shill kept bidding just to drive the price up."
-    ],
-    "history": "20 世纪初美国狂欢节和赌场黑话，可能由 shillaber（假扮顾客的同伙）缩略而来；托儿在集市上假装赢钱、中奖，引诱路人下场——这个词从诞生起就和美国市井骗术绑在一起。",
-    "mnemonic": "拍卖场里喊价最凶的那个『顾客』可能就是 shill：记住『卖家安排的假顾客』这个画面，词义一秒锁定。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'shill' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语和评论报道里常用，略带黑话色彩；正式场合可解释为 a fake customer planted by the seller。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "源自美国狂欢节与赌场黑话，是典型的美式造词，美国拍卖和电商语境里仍常用。",
-     "evidence": [
-      "美国拍卖骗术 shill bidding 是 eBay 明文禁止的行为",
-      "美式口语来源 carnival slang"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ʃɪl",
-     "fastIpa": "ʃɪl",
-     "notes": "单音节；开头 ʃ 是『嘘』音，结尾 l 要读出来，别读成『希』就收尾。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 只写了 [ʃi]，丢了结尾的 /l/，且 i 应为短音 /ɪ/，标准美式为 /ʃɪl/。shill 是名词也是动词；中文『托儿』是精准对应——直播间、拍卖、评论区里的假顾客都叫 shill。"
-   }
-  }
- ]
+    {
+      "id": "21",
+      "word": "shill",
+      "chinese": "托儿",
+      "ipa": "/ʃɪɫ/",
+      "image": "vocab/scams-fraud/21.webp",
+      "analysis": {
+        "translation": "托儿；医托；水军",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'shill' is the American word for a seller's secret accomplice who poses as a satisfied customer, and in modern use for anyone who promotes something while hiding that they are paid.",
+          "evidence": [
+            "eBay and auction houses ban 'shill bidding', placing fake bids to push prices up.",
+            "Online, Americans accuse influencers of 'shilling' products without disclosing sponsorship; the FTC requires such disclosure.",
+            "It is informal and always negative; neutral terms are 'paid promoter' or 'plant'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "shill",
+            "chinese": "托儿；水军",
+            "ipa": "/ʃɪl/",
+            "originalMeaning": "A person secretly working with a seller, scammer or gambler who poses as an ordinary customer or fan to lure others in; as a verb, to promote something deceptively.",
+            "synonyms": [
+              "plant",
+              "decoy",
+              "stooge"
+            ],
+            "antonyms": [
+              "genuine customer",
+              "independent reviewer"
+            ],
+            "examples": [
+              "The guy who 'won' at the street card game was obviously a shill.",
+              "That YouTuber spent ten minutes shilling a crypto coin without saying he was paid."
+            ],
+            "historicalEvolution": "American carnival and gambling slang first recorded around 1914–1916, possibly short for 'shillaber', a word of unknown origin for a carnival barker's accomplice. The verb 'to shill' followed, and the online sense of paid promotion grew from the 2000s."
+          },
+          {
+            "term": "shill bidding",
+            "chinese": "虚假竞价；托儿抬价",
+            "ipa": "/ˈʃɪl ˌbɪdɪŋ/",
+            "originalMeaning": "Placing fake bids at an auction, by the seller or an accomplice, to drive up the price that real bidders pay.",
+            "synonyms": [
+              "fake bidding",
+              "bid rigging"
+            ],
+            "antonyms": [
+              "genuine bidding"
+            ],
+            "examples": [
+              "The seller was banned from eBay for shill bidding on his own listings with a second account.",
+              "Shill bidding pushed the final price of the vintage guitar way above its real value."
+            ],
+            "historicalEvolution": "Applies the carnival sense of 'shill' to auctions; the term became widely used with online auctions in the late 1990s and is banned under eBay's rules."
+          },
+          {
+            "term": "fake review",
+            "chinese": "虚假评论；刷好评",
+            "ipa": "/ˈfeɪk rɪˈvju/",
+            "originalMeaning": "A customer review written by someone paid by the seller, or by the seller, posing as a real buyer.",
+            "synonyms": [
+              "paid review",
+              "astroturfed review"
+            ],
+            "antonyms": [
+              "genuine review",
+              "verified review"
+            ],
+            "examples": [
+              "Two hundred five-star reviews posted in one week is a sign of fake reviews.",
+              "The FTC finalized a rule in 2024 banning fake reviews and paid testimonials."
+            ],
+            "historicalEvolution": "A plain compound that became a common term with online shopping platforms in the 2000s and 2010s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ʃɪl/",
+          "fastIpa": "/ʃɪɫ/",
+          "carefulSpeakerGuide": "SHILL: one syllable with 'sh', a short /ɪ/ as in 'sit', and a dark final l made with the back of the tongue raised.",
+          "fastSpeechFeatures": [
+            "Final l is dark /ɫ/ and can sound almost like a short 'oo' glide.",
+            "In 'shilling', the l is clear and the -ing is often /ɪn/ in casual speech."
+          ],
+          "intonationAndChunking": "he's a SHILL ↘ / SHILL bidding: the word takes compound stress.",
+          "keyDifference": "Use a short /ɪ/ (not 'sheel') and finish with a real dark l, not an 'o' or nothing."
+        },
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "shill",
+              "explanation": "Countable: 'a shill', 'shills'; often 'a shill for someone' ('a shill for the company'). Regular verb: shill, shilled, shilling; 'shill for a company' or transitive 'shill a product'. Always negative in tone."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium-wide shot at a street market: a man in a small crowd enthusiastically waves cash and praises a vendor's product while exchanging a subtle knowing glance with the vendor, other shoppers leaning in curiously, warm late-afternoon light; no visible text, signs, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ʃɪɫ/"
+      }
+    }
+  ]
 }

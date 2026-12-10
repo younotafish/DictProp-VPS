@@ -1,16 +1,17 @@
-import type { StoredItem } from '../types';
+import type { SentenceData, StoredItem } from '../types';
 import { SRSAlgorithm } from './srsAlgorithm';
 import type { VocabWord } from './vocabCatalog';
+import { vocabWordSource } from './vocabFavorites';
 import { catalogProgressItemId } from './catalogProgressIdentity';
 import { catalogStudyItems, indexCatalogProgress, type CatalogProgressIndex } from './catalogProgress';
 
+
 /**
- * A new progress record for a themed-vocabulary word, as it stands before its first review. Like a RedNote
- * line, a vocab word carries its detailed analysis and its picture in the catalog itself, so the record is
- * born with both: the word card opens on the catalog's analysis (WordAnalysisView) and shows the picture
- * beside the word. The record is a sentence item by the catalog machinery's rule, but it holds no sentence:
- * its text is the word itself, and its analysis rides in `wordAnalysis`, never in `analysis`, so no sentence
- * surface ever mistakes it for a line.
+ * A new progress record for a themed-vocabulary word, as it stands before its first review. A word opens in
+ * the same lesson as a RedNote line (views/detail/SentenceReviewView), so its record is a RedNote record's
+ * twin: its text is the word, and it is born with the catalog's detailed analysis (the sentence-lesson
+ * contract, in `analysis`) and the word's picture, so the lesson shows both and the enrichment pool is never
+ * asked for either.
  */
 export function createVocabProgressItem(
   word: VocabWord,
@@ -23,12 +24,13 @@ export function createVocabProgressItem(
       id,
       text: word.word,
       sourceWord: word.word,
-      sourceSense: word.themeTitle,
+      sourceSense: vocabWordSource(word.themeName),
       catalogKind: 'vocab',
       catalogSentenceId: word.id,
       catalogCollectionId: word.themeId,
       catalogTitle: word.themeTitle,
-      wordAnalysis: word.analysis,
+      analysis: word.analysis,
+      ...(word.analysisRev ? { catalogAnalysisRev: word.analysisRev } : {}),
       imageUrl: `/${word.image}`,
     },
     savedAt,
@@ -47,4 +49,26 @@ export function buildVocabStudyItems(
   savedAt: number = Date.now(),
 ): StoredItem[] {
   return catalogStudyItems(words, index, word => createVocabProgressItem(word, savedAt));
+}
+
+/**
+ * The copy of a word's progress record with the word's current catalog analysis, or null when it already has
+ * it (or isn't one, or its word is gone or deleted). Records born before words opened in the sentence lesson
+ * carry the old word-card analysis in `wordAnalysis` and the theme's title as their source; this copy drops
+ * the one and puts the word's source in place of the other. The schedule and everything else stay as they are.
+ */
+export function withCurrentVocabAnalysis(
+  item: StoredItem,
+  wordsById: ReadonlyMap<string, VocabWord>,
+): StoredItem | null {
+  if (item.type !== 'sentence' || item.isDeleted) return null;
+  const data = item.data as SentenceData & { wordAnalysis?: unknown };
+  if (data.catalogKind !== 'vocab' || data.catalogDeleted || !data.catalogSentenceId) return null;
+  const word = wordsById.get(data.catalogSentenceId);
+  if (!word?.analysisRev || (data.catalogAnalysisRev === word.analysisRev && !('wordAnalysis' in data))) return null;
+  const { wordAnalysis: _old, ...rest } = data;
+  return {
+    ...item,
+    data: { ...rest, analysis: word.analysis, catalogAnalysisRev: word.analysisRev, sourceSense: vocabWordSource(word.themeName) },
+  };
 }

@@ -13,1054 +13,1471 @@
       "id": "01",
       "word": "stay up late",
       "chinese": "熬夜",
-      "ipa": "steɪ ʌp leɪt",
+      "ipa": "/ˌsteɪjʌpˈleɪt/",
       "image": "vocab/staying-up-late/01.webp",
       "analysis": {
-        "sense": "To go to bed much later than usual, or to stay awake well into the night, whether for work, study, or fun.",
-        "definition": "To remain awake past your normal bedtime — staying out of bed late at night to work, study, game, or hang out.",
-        "examples": [
-          "I stayed up late finishing my report, so I'm exhausted today.",
-          "Kids love staying up late on New Year's Eve."
-        ],
-        "forms": [
-          "stays up late",
-          "stayed up late",
-          "staying up late"
-        ],
-        "wordFamily": [
-          {
-            "word": "stay up",
-            "pos": "verb phrase",
-            "chinese": "熬夜；不睡"
-          },
-          {
-            "word": "night owl",
-            "pos": "noun",
-            "chinese": "夜猫子"
-          }
-        ],
-        "synonyms": [
-          "stay up",
-          "burn the midnight oil",
-          "pull an all-nighter"
-        ],
-        "antonyms": [
-          "go to bed early",
-          "turn in early",
-          "sleep early"
-        ],
-        "confusables": [
-          "stay out late"
-        ],
-        "history": "stay up 是古英语 starian（站立、停留）与 up 组成的短语动词，字面是『一直待着不躺下』；加上 late 后在 19 世纪起固定为『熬夜』的日常说法，是英语里说熬夜最基础的表达。",
-        "mnemonic": "stay up late 就是『一直待着（stay up）到很晚（late）』：人不躺下、灯不熄灭，画面一想就记住。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'stay up late' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国人说熬夜的第一选择，口语里频率极高；stay up 后面常接动词 -ing 说明熬夜在干什么。"
-        },
+        "translation": "熬夜；很晚才睡",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是英语世界说『熬夜』最基础的短语动词。",
+          "explanation": "Yes — 'stay up late' is the everyday American way to say you went to bed much later than usual; it is neutral and fits any conversation.",
           "evidence": [
-            "美国人常说 I stayed up late last night",
-            "与 pull an all-nighter 相比，stay up late 只说晚睡、不强调通宵"
+            "Americans say 'I stayed up late finishing the report' or 'Don't stay up too late.'",
+            "Staying awake the entire night is 'stay up all night' or 'pull an all-nighter'.",
+            "A person who habitually stays up late is a 'night owl'."
           ]
         },
+        "terms": [
+          {
+            "term": "stay up late",
+            "chinese": "熬夜；晚睡",
+            "ipa": "/ˌsteɪ ʌp ˈleɪt/",
+            "originalMeaning": "To remain awake and out of bed until well past your usual bedtime, for work, study, entertainment or worry; neutral and very common.",
+            "synonyms": [
+              "burn the midnight oil",
+              "be up late"
+            ],
+            "antonyms": [
+              "go to bed early",
+              "turn in early"
+            ],
+            "examples": [
+              "I stayed up late binge-watching that new series, and now I can barely keep my eyes open.",
+              "The kids are allowed to stay up late on New Year's Eve."
+            ],
+            "historicalEvolution": "'Stay' comes via Old French from Latin 'stare', to stand. 'Stay up', meaning to remain out of bed, is long established in English, and 'stay up late' is a fixed everyday combination of it with the adverb 'late'."
+          },
+          {
+            "term": "stay up all night",
+            "chinese": "通宵不睡",
+            "ipa": "/ˌsteɪ ʌp ˌɔl ˈnaɪt/",
+            "originalMeaning": "To not go to sleep at all during the night, usually because of work, a deadline, worry or a party.",
+            "synonyms": [
+              "pull an all-nighter"
+            ],
+            "antonyms": [
+              "get a good night's sleep"
+            ],
+            "examples": [
+              "We stayed up all night talking on our first trip together.",
+              "The baby was teething, so we basically stayed up all night."
+            ],
+            "historicalEvolution": "A natural combination of 'stay up' with 'all night'; the informal 'pull an all-nighter' is the more slangy American equivalent."
+          },
+          {
+            "term": "stay up past your bedtime",
+            "chinese": "过了睡觉时间还不睡",
+            "ipa": "/ˌsteɪ ʌp ˌpæst jɚ ˈbɛdˌtaɪm/",
+            "originalMeaning": "To stay awake later than your usual or assigned time to sleep; said of children, or of adults humorously.",
+            "synonyms": [
+              "stay up late"
+            ],
+            "antonyms": [
+              "go to bed on time"
+            ],
+            "examples": [
+              "My son begged to stay up past his bedtime to watch the fireworks.",
+              "It's ten-thirty, and I'm already up past my bedtime."
+            ],
+            "historicalEvolution": "'Bedtime' is recorded from the 13th century; the phrase with 'stay up past' became common in family talk in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "steɪ ʌp leɪt",
-          "fastIpa": "steɪ ʌp leɪt",
-          "notes": "三个词重音落在 late 上；stay 的 ay 读 /eɪ/ 双元音滑到位，up 弱读 /ʌp/。"
+          "slowIpa": "/ˈsteɪ | ˈʌp | ˈleɪt/",
+          "fastIpa": "/ˌsteɪjʌpˈleɪt/",
+          "carefulSpeakerGuide": "Three words, one chunk: stay-up-LATE, main stress on LATE. 'Stay' has the long a of 'day', 'up' has the vowel of 'cup', and 'late' ends with a closed t. Use a clear l in late, not n or r.",
+          "fastSpeechFeatures": [
+            "A y glide links 'stay' and 'up': stay-yup.",
+            "The p of 'up' is unreleased before l, and the final t of late is often a glottal stop."
+          ],
+          "intonationAndChunking": "I stayed up LATE↘ / finishing the REport↘. In 'stay up all night', the strongest accent falls on NIGHT; with a contrast, it can move: I didn't stay up LATE, I stayed up ALL night.",
+          "keyDifference": "Link the words into one unit (stay-yup-LATE) and stress late; saying three separate equal words sounds stiff."
         },
-        "usageNotes": "stay up late 只表示『晚睡』，不一定是通宵；通宵不睡要用 pull an all-nighter。注意与 stay out late（在外面玩到很晚才回家）区分。"
+        "grammar": {
+          "structure": "Phrasal verb (intransitive) + adverb",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "stay up",
+              "explanation": "'Stay up' is intransitive: it takes no object. Forms: stays up, stayed up, staying up. Time phrases follow it: 'stay up late', 'stay up until two', 'stay up all night'. Purpose is added with an -ing clause or 'to': 'stayed up studying', 'stayed up to watch the game'."
+            },
+            {
+              "label": "Adverb of time",
+              "excerpt": "late",
+              "explanation": "'Late' here is an adverb meaning 'until late at night', not 'lately'. Intensify it with 'really', 'way' or 'too': 'stay up way too late'. Common error: 'stay up lately'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a young man sitting up in bed in a dark bedroom at night, his face lit by a laptop screen, an alarm clock on the nightstand and an empty mug beside it; cool blue screen glow as the only light, natural shadows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌsteɪjʌpˈleɪt/"
       }
     },
     {
       "id": "02",
       "word": "insomnia",
       "chinese": "失眠",
-      "ipa": "ɪnˈsɑmniə",
+      "ipa": "/ɪnˈsɑmnjə/",
       "image": "vocab/staying-up-late/02.webp",
       "analysis": {
-        "sense": "The condition of being unable to fall asleep or stay asleep, night after night, even when you are tired and in bed.",
-        "definition": "A sleep disorder in which a person regularly has trouble falling asleep or staying asleep through the night.",
-        "examples": [
-          "His insomnia got worse during the stressful months at work.",
-          "She treats her insomnia with a strict bedtime routine."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "insomniac",
-            "pos": "noun",
-            "chinese": "失眠者"
-          },
-          {
-            "word": "sleepless",
-            "pos": "adjective",
-            "chinese": "失眠的；不眠的"
-          }
-        ],
-        "synonyms": [
-          "sleeplessness",
-          "chronic sleeplessness"
-        ],
-        "antonyms": [
-          "sound sleep",
-          "deep sleep"
-        ],
-        "confusables": [
-          "amnesia"
-        ],
-        "history": "源自拉丁语 insomnia（无眠），由 in-（不）加 somnus（睡眠）构成，与 somber、somnolent 同根；字面就是『没有睡眠』，17 世纪起进入英语医学词汇，后成为日常词。",
-        "mnemonic": "insomnia 拆开是 in-（没有）+ somn（睡眠）：躺在床上却一点睡意都没有，就是失眠。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'insomnia' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，带一点医学色彩；日常抱怨睡不着美国人也常直接说 I couldn't sleep，但 insomnia 是标准名词。"
-        },
+        "translation": "失眠；失眠症",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国睡眠医学与日常健康内容里 insomnia 都是标准术语。",
+          "explanation": "Yes — 'insomnia' is the standard word in American English, used by doctors and in everyday conversation for ongoing trouble falling or staying asleep.",
           "evidence": [
-            "美国药店货架上的 insomnia relief（助眠产品）",
-            "医生问诊常问 Do you suffer from insomnia?"
+            "People say 'I have insomnia' or 'my insomnia is acting up'; for one bad night they say 'I couldn't sleep.'",
+            "US doctors and drug ads distinguish 'chronic insomnia' from short-term sleep problems.",
+            "A person with insomnia is an 'insomniac', a common informal label."
           ]
         },
+        "terms": [
+          {
+            "term": "insomnia",
+            "chinese": "失眠",
+            "ipa": "/ɪnˈsɑmniə/",
+            "originalMeaning": "A persistent inability to fall asleep or stay asleep long enough to feel rested, even when you have the chance to sleep; used both medically and in everyday speech.",
+            "synonyms": [
+              "sleeplessness",
+              "trouble sleeping"
+            ],
+            "antonyms": [
+              "sound sleep"
+            ],
+            "examples": [
+              "Ever since I started the new job, my insomnia has gotten worse.",
+              "Her doctor suggested cutting caffeine after noon to help with the insomnia."
+            ],
+            "historicalEvolution": "Borrowed in the 17th century from Latin 'insomnia', from 'insomnis', sleepless, from 'in-' (not) and 'somnus' (sleep). It became the normal medical and everyday term in the 19th century."
+          },
+          {
+            "term": "suffer from insomnia",
+            "chinese": "患有失眠",
+            "ipa": "/ˈsʌfɚ frəm ɪnˈsɑmniə/",
+            "originalMeaning": "To have ongoing insomnia as a condition; slightly formal, common in health writing. In conversation people more often say 'have insomnia'.",
+            "synonyms": [
+              "have insomnia",
+              "struggle with sleep"
+            ],
+            "antonyms": [
+              "sleep well"
+            ],
+            "examples": [
+              "About one in three adults suffer from insomnia at some point.",
+              "He's suffered from insomnia since college and finally saw a sleep specialist."
+            ],
+            "historicalEvolution": "'Suffer from' a condition is a standard English medical collocation; with 'insomnia' it has been common since the 19th century."
+          },
+          {
+            "term": "insomniac",
+            "chinese": "失眠者",
+            "ipa": "/ɪnˈsɑmniˌæk/",
+            "originalMeaning": "A person who regularly has trouble sleeping; informal and sometimes used loosely or jokingly for anyone who is often awake late.",
+            "synonyms": [
+              "poor sleeper",
+              "night owl"
+            ],
+            "antonyms": [
+              "sound sleeper",
+              "heavy sleeper"
+            ],
+            "examples": [
+              "As a lifelong insomniac, I know every late-night radio host by name.",
+              "The podcast is aimed at insomniacs who need something calm to fall asleep to."
+            ],
+            "historicalEvolution": "Formed in English from 'insomnia' with the suffix '-ac', on the model of 'maniac'; recorded from the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈsɑm ni ə",
-          "fastIpa": "ɪnˈsɑmniə",
-          "notes": "重音在第二音节；som 读 /sɑm/，结尾 -ia 读 /iə/ 连起来滑过。"
+          "slowIpa": "/ɪn.ˈsɑm.ni.ə/",
+          "fastIpa": "/ɪnˈsɑmnjə/",
+          "carefulSpeakerGuide": "Four syllables: in-SOM-nee-uh, main stress on SOM. In American English, SOM has the open vowel of 'father'. Keep both m and n distinct: close the lips for m, then the tongue tip for n.",
+          "fastSpeechFeatures": [
+            "The last two syllables merge into a y glide: in-SOM-nyuh.",
+            "The first syllable is short and light: n-SOM-nyuh."
+          ],
+          "intonationAndChunking": "I've had inSOMnia↘ / for YEARS↘. In 'chronic insomnia', the accent falls on CHRONic when contrasting with short-term insomnia.",
+          "keyDifference": "Stress SOM, not the first or last syllable, and keep m before n; 'in-so-mi-nia' with an extra vowel is a typical error."
         },
-        "usageNotes": "insomnia 指长期、成习惯的睡不着，是可数性弱的病症名；偶尔一晚没睡好别用它，用 I didn't sleep well 就够了。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "insomnia",
+              "explanation": "No plural and no 'a' in general use: 'have insomnia', 'suffer from insomnia', 'a bout of insomnia'. Adjective: 'insomniac' (also a noun for the person). Common error: 'I insomnia last night'; say 'I couldn't sleep last night' for one night."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a woman lying awake in bed at night, eyes open, staring at the ceiling, her phone glowing face-down on the nightstand and a partner asleep beside her; dim moonlight through blinds casting stripes, cool tones. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈsɑmnjə/"
       }
     },
     {
       "id": "03",
       "word": "tiredness",
       "chinese": "疲倦",
-      "ipa": "ˈtaɪɚdnəs",
+      "ipa": "/ˈtaɪɚnəs/",
       "image": "vocab/staying-up-late/03.webp",
       "analysis": {
-        "sense": "The feeling of needing rest or sleep; physical or mental weariness after effort, work, or lack of sleep.",
-        "definition": "The state of feeling tired — your body and mind are worn out and need rest; the everyday noun form of tired.",
-        "examples": [
-          "A wave of tiredness hit her after the long flight.",
-          "Tiredness from staying up late builds up over the week."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "tired",
-            "pos": "adjective",
-            "chinese": "疲倦的"
-          },
-          {
-            "word": "tire",
-            "pos": "verb",
-            "chinese": "使疲劳；厌倦"
-          }
-        ],
-        "synonyms": [
-          "fatigue",
-          "weariness",
-          "exhaustion"
-        ],
-        "antonyms": [
-          "energy",
-          "alertness",
-          "freshness"
-        ],
-        "confusables": [
-          "tired（词性勿混）"
-        ],
-        "history": "由 tired（疲倦的，源自古英语 teorian，耗尽、衰弱）加名词后缀 -ness 构成；-ness 是英语里把形容词变状态名词的老牌后缀，如 darkness、kindness。",
-        "mnemonic": "tiredness = tired + -ness（状态）：累的这种『状态』本身，就是疲倦。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'tiredness' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；日常聊天里美国人更多直接说 I'm tired，tiredness 多用于描述这种状态本身时。"
-        },
+        "translation": "疲倦；困乏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音中 tired 带明显的 r 音 /taɪɚd/。",
+          "explanation": "Yes — 'tiredness' is correct American English, but in conversation Americans usually use the adjective ('I'm so tired', 'I'm exhausted'); the noun appears mainly in writing and health contexts.",
           "evidence": [
-            "健康科普里常写 signs of tiredness",
-            "美式读法 TAɪ-erd-ness，第一音节带 r 音"
+            "Health articles say 'tiredness and headaches'; doctors more often say 'fatigue'.",
+            "In speech, 'I'm tired', 'I'm exhausted' or 'I'm wiped out' are far more common than 'I feel tiredness'.",
+            "It is neutral in register, less clinical than 'fatigue'."
           ]
         },
+        "terms": [
+          {
+            "term": "tiredness",
+            "chinese": "疲倦",
+            "ipa": "/ˈtaɪɚdnəs/",
+            "originalMeaning": "The state of feeling that you need rest or sleep, in body or mind, after effort or too little sleep; ordinary weariness rather than a medical symptom.",
+            "synonyms": [
+              "weariness",
+              "sleepiness",
+              "exhaustion"
+            ],
+            "antonyms": [
+              "energy",
+              "alertness"
+            ],
+            "examples": [
+              "A wave of tiredness hit me halfway through the afternoon meeting.",
+              "If the tiredness doesn't go away after a good night's sleep, talk to your doctor."
+            ],
+            "historicalEvolution": "Formed from 'tired', the past participle of 'tire' (Old English 'tēorian', to fail or become weary), plus the noun suffix '-ness'. Recorded from the 16th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtaɪ ɚd nəs",
-          "fastIpa": "ˈtaɪɚdnəs",
-          "notes": "重音在第一音节；tired 在美式里读 /taɪɚd/ 带 r 音，别读成两拍的『泰尔德』。"
+          "slowIpa": "/ˈtaɪɚd.nəs/",
+          "fastIpa": "/ˈtaɪɚnəs/",
+          "carefulSpeakerGuide": "Two or three beats: TIRED-ness, stress on TIRE. 'Tired' has the diphthong of 'eye' followed by an American r; many speakers make it nearly two syllables, TY-erd. The -ness is weak: nuhs.",
+          "fastSpeechFeatures": [
+            "The d is often dropped between r and n: TIRE-ness.",
+            "The suffix -ness reduces to a schwa: [nəs]."
+          ],
+          "intonationAndChunking": "A WAVE of TIREDness↘ / HIT me↘. As a noun phrase, stress stays on TIRE: extreme TIREDness↘.",
+          "keyDifference": "Pronounce the r in 'tired' (TY-erd), not 'tie-d' or 'tai-er-de-ness' with extra vowels."
         },
-        "usageNotes": "tiredness 是一般性的『累』，程度比 exhaustion（精疲力竭）轻；与 fatigue 的区别：fatigue 更正式、更偏持续的深度疲劳。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "tiredness",
+              "explanation": "No plural or 'a': 'feel tiredness', 'a wave of tiredness', 'signs of tiredness'. It is the noun of the adjective 'tired'; the verb is 'tire' ('tire easily'). In speech the adjective is usually more natural: 'I'm tired' rather than 'I have tiredness'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of an office worker at her desk in the late afternoon, rubbing her eyes with one hand, shoulders slumped, a half-finished coffee and a laptop in front of her; warm low sunlight through the window, soft shadows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtaɪɚnəs/"
       }
     },
     {
       "id": "04",
       "word": "fatigue",
       "chinese": "疲劳",
-      "ipa": "fəˈtiɡ",
+      "ipa": "/fəˈtiɡ/",
       "image": "vocab/staying-up-late/04.webp",
       "analysis": {
+        "translation": "疲劳；乏力",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'fatigue' is standard American English for deep, lasting tiredness; it sounds more serious and more medical than 'tiredness', and is common in health contexts and news.",
           "evidence": [
-            "美国 CDC 症状列表里的 fatigue",
-            "健康报道中的 chronic fatigue（慢性疲劳）"
-          ],
-          "explanation": "美英通用；美国健康媒体列流感症状时 fatigue 是标准用词。",
-          "status": "shared"
+            "Drug labels and doctors list 'fatigue' as a symptom: 'side effects include fatigue and nausea'.",
+            "It forms many set phrases: 'chronic fatigue', 'driver fatigue', 'Zoom fatigue', 'decision fatigue'.",
+            "In casual speech Americans more often say 'exhausted' or 'wiped out'."
+          ]
         },
-        "antonyms": [
-          "energy",
-          "alertness",
-          "vigor"
-        ],
-        "confusables": [
-          "tiredness"
-        ],
-        "definition": "A deep, lingering exhaustion of body or mind — as a flu symptom it is the heavy, wiped-out feeling that makes even small tasks feel hard.",
-        "examples": [
-          "Fatigue is one of the main symptoms of the flu.",
-          "Even after ten hours of sleep, the fatigue didn't lift."
-        ],
-        "forms": [],
-        "history": "源自法语 fatigue，来自拉丁语 fatigare（使疲惫、累垮）；17 世纪进入英语，先用于军队（fatigue duty 杂务勤务），后成为医学描述『病理性疲惫』的标准词，比 tired 分量重得多。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'fatigue' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "fatigue 比 tired 重一档：tired 是『累了想睡』，fatigue 是『睡了还累』——病里的累用它。",
-        "pronunciation": {
-          "fastIpa": "fəˈtiɡ",
-          "notes": "重音在第二音节；首音节弱读 /fə/，-tigue 读 /tiɡ/，别按海报的 [fe'tiig] 把每个音节读满。",
-          "slowIpa": "fə ˈtiɡ"
-        },
-        "register": {
-          "explanation": "口语书面通用，但语气比 tired 正式、医学味更浓；症状清单和健康报道里用 fatigue，日常聊天说累多用 tired/exhausted。",
-          "level": "中性"
-        },
-        "sense": "Extreme tiredness that rest does not quickly fix, often a symptom of illness; more serious and medical than everyday 'tired.'",
-        "synonyms": [
-          "exhaustion",
-          "weariness",
-          "lethargy"
-        ],
-        "usageNotes": "⚠️ 海报 IPA [fe'tiig] 首音节与末尾均失真，已重标。选词分寸：普通累用 tired，病中那种沉重无力用 fatigue，累到极限用 exhausted。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "疲惫不堪的",
-            "pos": "adjective",
-            "word": "fatigued"
+            "term": "fatigue",
+            "chinese": "疲劳",
+            "ipa": "/fəˈtiɡ/",
+            "originalMeaning": "Extreme and often lasting tiredness of body or mind that rest does not quickly fix, often a symptom of illness, overwork or lack of sleep; more formal and clinical than 'tiredness'.",
+            "synonyms": [
+              "exhaustion",
+              "weariness",
+              "lethargy"
+            ],
+            "antonyms": [
+              "energy",
+              "vigor"
+            ],
+            "examples": [
+              "Fatigue is one of the most common symptoms people report after COVID.",
+              "Truck drivers have strict limits on hours to prevent fatigue on the road."
+            ],
+            "historicalEvolution": "Borrowed in the 17th century from French 'fatigue', from 'fatiguer', from Latin 'fatigare', to tire out. Later senses include 'metal fatigue' (19th century) and military 'fatigues', work clothes."
           },
           {
-            "chinese": "累的（日常说法）",
-            "pos": "adjective",
-            "word": "tired"
+            "term": "chronic fatigue",
+            "chinese": "慢性疲劳",
+            "ipa": "/ˌkrɑnɪk fəˈtiɡ/",
+            "originalMeaning": "Long-lasting, unexplained exhaustion that persists for months and is not relieved by rest; also short for chronic fatigue syndrome (ME/CFS).",
+            "synonyms": [
+              "ME/CFS"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She has dealt with chronic fatigue since a bad case of mono in college.",
+              "Chronic fatigue can make even a short grocery trip feel overwhelming."
+            ],
+            "historicalEvolution": "The phrase was used in medicine for decades, and 'chronic fatigue syndrome' became the US medical name for the illness in the late 1980s."
+          },
+          {
+            "term": "decision fatigue",
+            "chinese": "决策疲劳",
+            "ipa": "/dɪˈsɪʒən fəˌtiɡ/",
+            "originalMeaning": "The worn-out feeling and worse choices that come after making many decisions in a row; a psychology term now common in everyday American speech.",
+            "synonyms": [
+              "mental exhaustion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "By the end of wedding planning I had serious decision fatigue.",
+              "I wear the same outfit every day to avoid decision fatigue."
+            ],
+            "historicalEvolution": "Coined in psychology research in the 2000s and popularized in American media from around 2011, especially through journalist John Tierney's writing."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/fə.ˈtiɡ/",
+          "fastIpa": "/fəˈtiɡ/",
+          "carefulSpeakerGuide": "Two syllables: fuh-TEEG, stress on TEEG. The first syllable is a weak schwa; the second has a long ee and ends with a hard, voiced g. The -ue at the end is silent.",
+          "fastSpeechFeatures": [
+            "The first syllable can shrink to a quick 'f'': f'TEEG.",
+            "The final g is often unreleased at the end of a phrase."
+          ],
+          "intonationAndChunking": "I'm dealing with a LOT of faTIGUE↘. In 'chronic fatigue' the main accent falls on faTIGUE; in 'decision fatigue' it falls on deCIsion.",
+          "keyDifference": "Stress the second syllable and say a long ee with a hard g: fuh-TEEG, not 'FA-tig' or 'fa-ti-gu'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (also a verb, usually passive)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "fatigue",
+              "explanation": "No 'a' or plural for the condition: 'suffer from fatigue', 'symptoms include fatigue', 'a sense of fatigue'. The plural 'fatigues' means military work clothes. The verb 'fatigue' is formal and usually passive: 'easily fatigued'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a middle-aged man sitting on the edge of his bed in the morning, elbows on knees and head in his hands, too drained to get up, work clothes laid out untouched beside him; flat gray morning light through curtains, muted tones. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fəˈtiɡ/"
       }
     },
     {
       "id": "05",
       "word": "dark circle",
       "chinese": "黑眼圈",
-      "ipa": "ˈdɑrk ˈsɝkəl",
+      "ipa": "/ˌdɑrk ˈsɝkl̩/",
       "image": "vocab/staying-up-late/05.webp",
       "analysis": {
-        "sense": "A dark, shadowy ring under the eye, usually from lack of sleep, tiredness, or aging — in everyday speech almost always plural: dark circles.",
-        "definition": "Darkened skin under the eyes that makes a person look tired; the classic visible sign of staying up too late.",
-        "examples": [
-          "She had dark circles under her eyes after a week of late nights.",
-          "Concealer helps cover up dark circles before a meeting."
-        ],
-        "forms": [
-          "dark circles"
-        ],
-        "wordFamily": [
-          {
-            "word": "dark",
-            "pos": "adjective",
-            "chinese": "深色的；黑暗的"
-          },
-          {
-            "word": "circle",
-            "pos": "noun",
-            "chinese": "圆圈"
-          }
-        ],
-        "synonyms": [
-          "bags under the eyes",
-          "under-eye shadows"
-        ],
-        "antonyms": [
-          "bright eyes",
-          "fresh look"
-        ],
-        "confusables": [],
-        "history": "dark（古英语 deorc，深色、无光）加 circle（源自拉丁语 circulus，小圆环）；把熬夜熬出的眼下阴影比作一圈深色的环，形象说法在 20 世纪化妆与健康写作里流行开来。",
-        "mnemonic": "dark circle 就是眼睛下面那一圈『深色的圈』：熬夜熬一晚，圈就深一分。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'dark circle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与美容护肤话题的高频说法；谈护肤品时 dark circles 几乎是固定搭配。"
-        },
+        "translation": "黑眼圈",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 用了英式无 r 音标法，本卡按美式 ˈdɑrk ˈsɝkəl 收录（带 r 音）。",
+          "explanation": "Yes — Americans say 'dark circles' for this, almost always in the plural and usually with 'under your eyes'; the singular 'dark circle' appears mainly in product labels or when talking about one eye.",
           "evidence": [
-            "美国护肤品广告里的 dark circle corrector",
-            "美式发音 dark 与 circle 都带 r 音"
+            "Everyday phrasing is 'I have dark circles under my eyes' or 'my dark circles are so bad today'.",
+            "US skincare and makeup products advertise 'concealer for dark circles' and 'under-eye creams'.",
+            "'Bags under your eyes' means puffiness, a different but often co-occurring sign of tiredness."
           ]
         },
+        "terms": [
+          {
+            "term": "dark circle",
+            "chinese": "黑眼圈",
+            "ipa": "/ˌdɑrk ˈsɝkəl/",
+            "originalMeaning": "A shadowy, darkened area of skin under the eye, often from lack of sleep, aging, allergies or genetics; nearly always used in the plural, 'dark circles'.",
+            "synonyms": [
+              "under-eye circles",
+              "shadows under the eyes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I put on extra concealer to hide my dark circles before the interview.",
+              "Dark circles can run in families, so sleep isn't always the fix."
+            ],
+            "historicalEvolution": "A descriptive phrase combining 'dark' (Old English 'deorc') and 'circle' (from Latin 'circulus', a small ring). The plural is the fixed everyday form in American English."
+          },
+          {
+            "term": "dark circles under your eyes",
+            "chinese": "眼睛下面的黑眼圈",
+            "ipa": "/ˌdɑrk ˈsɝkəlz ˌʌndɚ jɚ ˈaɪz/",
+            "originalMeaning": "The full everyday phrase for visible shadows below the eyes, often taken as a sign of exhaustion or a late night.",
+            "synonyms": [
+              "bags under your eyes",
+              "raccoon eyes"
+            ],
+            "antonyms": [
+              "bright-eyed"
+            ],
+            "examples": [
+              "You've got dark circles under your eyes; did you sleep at all last night?",
+              "New parents joke that dark circles under your eyes are part of the uniform."
+            ],
+            "historicalEvolution": "The phrase has been standard English for describing a tired face since at least the 19th century and is now common in beauty marketing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɑrk ˈsɝ kəl",
-          "fastIpa": "ˈdɑrk ˈsɝkəl",
-          "notes": "dark 的 ar 读 /ɑr/ 带 r 音；circle 的 cir 读 /sɝ/，是儿化的中元音，别读成『赛口』。"
+          "slowIpa": "/ˈdɑrk | ˈsɝ.kəl/",
+          "fastIpa": "/ˌdɑrk ˈsɝkl̩/",
+          "carefulSpeakerGuide": "Three syllables: dark SIR-cul. 'Dark' has the vowel of 'car' with a strong r. 'Circle' starts with s, then the American r-colored vowel of 'bird', and ends with a dark syllabic l, with no vowel after it.",
+          "fastSpeechFeatures": [
+            "The k of dark is unreleased before s: DAR'-SIR-cul.",
+            "The final -cle is a syllabic dark l [kl̩], and in the plural it ends with z: [kl̩z]."
+          ],
+          "intonationAndChunking": "In the plural phrase: dark CIRcles / under my EYES↘. The noun 'circles' carries more stress than 'dark' in the compound.",
+          "keyDifference": "Use the r-colored vowel in 'circle' (SIR-), not 'see-kuh'; and end with a dark l, not 'cir-co'."
         },
-        "usageNotes": "⚠️ 海报 gloss 误写为『黑眼图』，正确说法是『黑眼圈』，本卡已订正。实际使用中几乎总是复数 dark circles，因为黑眼圈通常两只眼睛都有。"
+        "grammar": {
+          "structure": "Countable noun phrase (adjective + noun), usually plural",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dark circle",
+              "explanation": "Almost always plural: 'dark circles under my eyes', 'get rid of dark circles'. Typical verbs: have, get, hide, cover, reduce. The singular is used for one eye or in product names. Common error: 'black eye', which means a bruise from a hit, not tiredness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a tired young woman in a bathroom mirror in the morning, gently dabbing concealer onto the shadowy dark circles under her eyes; soft cool natural light from a small window, realistic skin texture. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdɑrk ˈsɝkl̩/"
       }
     },
     {
       "id": "06",
       "word": "night shift",
       "chinese": "夜班",
-      "ipa": "ˈnaɪt ˌʃɪft",
+      "ipa": "/ˈnaɪʔʃɪft/",
       "image": "vocab/staying-up-late/06.webp",
       "analysis": {
-        "sense": "A work shift that takes place during the night, or the group of workers who work it; the opposite of the day shift.",
-        "definition": "A period of work scheduled at night — common in hospitals, factories, and 24-hour services — instead of during the day.",
-        "examples": [
-          "Nurses on the night shift get extra pay.",
-          "Working the night shift makes it hard to sleep during the day."
-        ],
-        "forms": [
-          "night shifts"
-        ],
-        "wordFamily": [
-          {
-            "word": "shift",
-            "pos": "noun",
-            "chinese": "轮班；班次"
-          },
-          {
-            "word": "day shift",
-            "pos": "noun",
-            "chinese": "白班"
-          },
-          {
-            "word": "graveyard shift",
-            "pos": "noun",
-            "chinese": "大夜班（午夜班）"
-          }
-        ],
-        "synonyms": [
-          "overnight shift",
-          "graveyard shift"
-        ],
-        "antonyms": [
-          "day shift",
-          "nine-to-five"
-        ],
-        "confusables": [
-          "night school"
-        ],
-        "history": "shift 源自古英语 sciftan（安排、轮换），本义是『轮换的一班』；night shift 作为工业时代的固定说法普及开来，指工厂与医院里夜里运转的那一班人马。",
-        "mnemonic": "night shift = night（夜里）+ shift（轮班）：轮到你在夜里上的那一班，就是夜班。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'night shift' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；美国医院、工厂、便利店语境里 work the night shift 是标准说法。"
-        },
+        "translation": "夜班",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国还把最深夜的班次口语叫 graveyard shift（大夜班）。",
+          "explanation": "Yes — 'night shift' is the standard American term for a work period scheduled overnight; Americans also use 'graveyard shift' informally for the late-night shift.",
           "evidence": [
-            "美国人常说 I'm on the night shift this week",
-            "24 小时营业场所的 night shift 告示"
+            "People say 'I work the night shift' or 'I'm on nights this week'.",
+            "Hospitals, factories, police and 24-hour stores schedule 'day shift', 'swing shift' and 'night shift'.",
+            "'Night shift' can also mean the group of workers on that shift: 'the night shift is coming in'."
           ]
         },
+        "terms": [
+          {
+            "term": "night shift",
+            "chinese": "夜班",
+            "ipa": "/ˈnaɪt ˌʃɪft/",
+            "originalMeaning": "A scheduled period of work during the night, often from about 11 p.m. to 7 a.m., or the group of workers who work it; common in hospitals, factories and 24-hour services.",
+            "synonyms": [
+              "graveyard shift",
+              "overnight shift"
+            ],
+            "antonyms": [
+              "day shift"
+            ],
+            "examples": [
+              "My sister is a nurse, and she's been on the night shift for three years.",
+              "The night shift found the leak and called maintenance at 4 a.m."
+            ],
+            "historicalEvolution": "'Shift' in the sense of a work period developed in the 19th century from the older meaning 'a change' or 'a turn'. 'Night shift' spread with round-the-clock factory work during industrialization."
+          },
+          {
+            "term": "work the night shift",
+            "chinese": "上夜班",
+            "ipa": "/ˈwɝk ðə ˈnaɪt ˌʃɪft/",
+            "originalMeaning": "To have a job or assignment that requires working through the night; the usual verb phrase with 'night shift'.",
+            "synonyms": [
+              "work nights",
+              "be on nights"
+            ],
+            "antonyms": [
+              "work days"
+            ],
+            "examples": [
+              "When you work the night shift, blackout curtains are a lifesaver.",
+              "He works the night shift at the warehouse and sleeps until two in the afternoon."
+            ],
+            "historicalEvolution": "'Work' with a shift name ('work the day shift', 'work the night shift') is the established English pattern; 'work nights' is the shorter informal equivalent."
+          },
+          {
+            "term": "graveyard shift",
+            "chinese": "大夜班；凌晨班",
+            "ipa": "/ˈɡreɪvˌjɑrd ˌʃɪft/",
+            "originalMeaning": "Informal American term for the late-night work shift, roughly midnight to 8 a.m., when the workplace feels quiet and deserted.",
+            "synonyms": [
+              "night shift",
+              "overnight shift"
+            ],
+            "antonyms": [
+              "day shift"
+            ],
+            "examples": [
+              "I worked the graveyard shift at a gas station during college.",
+              "The graveyard shift at the hospital is short-staffed again."
+            ],
+            "historicalEvolution": "Recorded in American English from the early 20th century, probably from the quiet, deathly feel of the hours after midnight. Stories linking it to people buried alive are popular myths."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnaɪt ʃɪft",
-          "fastIpa": "ˈnaɪt ˌʃɪft",
-          "notes": "night 的 t 在连读里常轻读；shift 读 /ʃɪft/，开头是 ʃ 不是 s，别读成『西福特』。"
+          "slowIpa": "/ˈnaɪt | ˌʃɪft/",
+          "fastIpa": "/ˈnaɪʔʃɪft/",
+          "carefulSpeakerGuide": "Two words, stress on NIGHT: NIGHT shift. 'Night' has the diphthong of 'eye'; 'shift' starts with sh (lips rounded) and has a short i, ending in ft.",
+          "fastSpeechFeatures": [
+            "The t of night becomes a glottal stop before sh: NIGH'-shift.",
+            "The final t of shift is often dropped before a consonant: 'night shift nurse' sounds like NIGHT-shif-nurse."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: NIGHT shift↘. In 'work the night shift' the accent falls on NIGHT: I work the NIGHT shift↘.",
+          "keyDifference": "Put the stress on NIGHT, not shift, and keep 'shift' short (not 'sheeft')."
         },
-        "usageNotes": "上夜班的固定搭配是 work the night shift 或 be on the night shift；其中最熬人的午夜到清晨班在美国口语里叫 graveyard shift。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "night shift",
+              "explanation": "Usually with 'the': 'work the night shift', 'be on the night shift'. Countable for single shifts: 'three night shifts this week'. As a modifier: 'night-shift workers' (hyphenated before a noun). It can also be a collective noun for the workers: 'The night shift has arrived.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a nurse in scrubs at a hospital nurses' station at night, writing on a chart under a desk lamp while the corridor behind her is dim and empty, a wall clock showing about 3 a.m.; cool fluorescent and lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnaɪʔʃɪft/"
       }
     },
     {
       "id": "07",
       "word": "melatonin",
       "chinese": "褪黑素",
-      "ipa": "ˌmɛləˈtoʊnɪn",
+      "ipa": "/ˌmɛləˈtoʊnən/",
       "image": "vocab/staying-up-late/07.webp",
       "analysis": {
-        "sense": "A hormone the brain makes at night that tells the body it is time to sleep; also sold as a supplement to help with sleep and jet lag.",
-        "definition": "The body's natural sleep hormone, released in darkness to regulate the sleep-wake cycle; in the US it is widely sold over the counter as a sleep aid.",
-        "examples": [
-          "Your brain releases melatonin when it gets dark.",
-          "He takes melatonin to fall asleep on long flights."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "melatonin supplement",
-            "pos": "noun",
-            "chinese": "褪黑素补充剂"
-          }
-        ],
-        "synonyms": [
-          "sleep hormone"
-        ],
-        "antonyms": [
-          "caffeine（作用相反）"
-        ],
-        "confusables": [
-          "melanin"
-        ],
-        "history": "1958 年由美国皮肤科医生 Aaron Lerner 团队从牛松果体中分离命名，词根来自希腊语 melas（黑色）加 serotonin 的词尾 -tonin，因它能使两栖动物皮肤变浅而得名；后被证实是调节昼夜节律的关键激素。",
-        "mnemonic": "melatonin 是身体在天黑（melas 是『黑』）后分泌的『天黑信号』：天一黑它就上来催你睡觉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'melatonin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "源于医学与生物学词汇，如今因保健品而进入日常；美国超市药店随处可见 melatonin 软糖与片剂。"
-        },
+        "translation": "褪黑素；褪黑激素",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国 melatonin 作为膳食补充剂无需处方即可买到，是它在美国语境的高频出现方式。",
+          "explanation": "Yes — 'melatonin' is the standard name in American English, and it is a familiar household word because melatonin is sold over the counter as a sleep aid in the US.",
           "evidence": [
-            "美国药店货架上的 melatonin gummies（褪黑素软糖）",
-            "倒时差建议里常说 take melatonin before bed"
+            "US drugstores sell 'melatonin gummies' and tablets in the vitamin and supplement aisle.",
+            "People say 'I took a melatonin' or 'I took some melatonin' for jet lag or trouble sleeping.",
+            "In many other countries it requires a prescription, so the casual American usage is distinctive."
           ]
         },
+        "terms": [
+          {
+            "term": "melatonin",
+            "chinese": "褪黑素",
+            "ipa": "/ˌmɛləˈtoʊnən/",
+            "originalMeaning": "A hormone made by the pineal gland in darkness that helps regulate the body's sleep-wake cycle; also a synthetic version sold as a sleep supplement.",
+            "synonyms": [
+              "sleep hormone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I take a little melatonin on long flights to help with jet lag.",
+              "Bright screens at night can suppress your body's melatonin."
+            ],
+            "historicalEvolution": "Named in 1958 by American dermatologist Aaron Lerner, who isolated it from cow pineal glands. The name combines Greek 'melas' (black), because it lightens skin pigment cells in frogs, with 'serotonin', the chemical it is made from."
+          },
+          {
+            "term": "melatonin gummies",
+            "chinese": "褪黑素软糖",
+            "ipa": "/ˌmɛləˈtoʊnən ˈɡʌmiz/",
+            "originalMeaning": "Chewable candy-like supplements containing melatonin, sold over the counter in the US as a sleep aid.",
+            "synonyms": [
+              "sleep gummies"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Keep the melatonin gummies out of reach, because the kids think they're candy.",
+              "I bought melatonin gummies before my trip to Tokyo."
+            ],
+            "historicalEvolution": "Gummy supplements became a big US market in the 2010s, and melatonin gummies quickly became one of the best-selling kinds."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌmɛ lə ˈtoʊ nɪn",
-          "fastIpa": "ˌmɛləˈtoʊnɪn",
-          "notes": "主重音在第三音节 -to-；开头 me 读 /mɛ/，结尾 -nin 读 /nɪn/ 弱收尾。"
+          "slowIpa": "/ˌmɛl.ə.ˈtoʊ.nən/",
+          "fastIpa": "/ˌmɛləˈtoʊnən/",
+          "carefulSpeakerGuide": "Four syllables: mel-uh-TOE-nin, main stress on TOE, lighter stress on MEL. The second and fourth syllables are weak. Say a clear l, not n, in mel.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to schwa: MEL-uh-TOE-nin.",
+            "The last syllable is very weak, close to [nn̩]: mel-uh-TOE-nn."
+          ],
+          "intonationAndChunking": "I took some melaTOnin↘ / around TEN↘. In 'melatonin gummies', the main accent shifts to GUMmies, with secondary stress on TO.",
+          "keyDifference": "Stress TOE, the third syllable; 'MEL-a-to-nin' with first-syllable stress is wrong."
         },
-        "usageNotes": "⚠️ 海报 IPA 尾部误写成 toonm 一类，已按标准美式 ˌmɛləˈtoʊnɪn 重标。注意与 melanin（黑色素）拼写相近但完全不同：melatonin 管睡眠，melanin 管肤色。"
+        "grammar": {
+          "structure": "Uncountable noun (informally countable for one pill)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "melatonin",
+              "explanation": "Usually uncountable: 'take melatonin', 'produce melatonin', '3 milligrams of melatonin'. Informally countable for a single pill or gummy: 'I took a melatonin.' As a modifier: 'melatonin levels', 'melatonin supplements'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's hand on a bedroom nightstand taking a small gummy from an unlabeled amber supplement bottle, a glass of water and a reading lamp beside it, her bed with turned-down covers softly out of focus; warm dim evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌmɛləˈtoʊnən/"
       }
     },
     {
       "id": "08",
       "word": "memory loss",
       "chinese": "记忆力减退",
-      "ipa": "ˈmɛməri lɔs",
+      "ipa": "/ˈmɛmri ˌlɔs/",
       "image": "vocab/staying-up-late/08.webp",
       "analysis": {
-        "sense": "A weakening of the ability to remember things — forgetting names, tasks, or recent events more than usual.",
-        "definition": "The loss or decline of memory power; trouble remembering things, which can follow lack of sleep, stress, aging, or illness.",
-        "examples": [
-          "Lack of sleep can cause short-term memory loss.",
-          "He noticed some memory loss after months of staying up late."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "memory",
-            "pos": "noun",
-            "chinese": "记忆；记忆力"
-          },
-          {
-            "word": "memorable",
-            "pos": "adjective",
-            "chinese": "难忘的"
-          },
-          {
-            "word": "memorize",
-            "pos": "verb",
-            "chinese": "记住；背诵"
-          }
-        ],
-        "synonyms": [
-          "forgetfulness",
-          "memory problems"
-        ],
-        "antonyms": [
-          "sharp memory",
-          "good recall"
-        ],
-        "confusables": [
-          "memory lapse"
-        ],
-        "history": "memory 源自拉丁语 memoria（记忆），与 remember 同根；loss 源自古英语 los（丧失、毁坏）。memory loss 作为固定搭配在现代医学与健康写作里普及，指记忆功能的减退而非单次忘事。",
-        "mnemonic": "memory loss = memory（记忆）+ loss（丢失）：记忆像水一样漏掉、留不住，就是记忆力减退。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'memory loss' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，健康话题里高频；单次忘事美国人更爱说 I blanked 或 a senior moment（自嘲说法）。"
-        },
+        "translation": "记忆力减退；失忆",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国健康科普里 memory loss 是标准说法。",
+          "explanation": "Yes — 'memory loss' is standard American English, but it sounds medical and fairly serious, suggesting a condition like dementia or an injury; for everyday forgetfulness after a late night, Americans say 'I'm so forgetful' or 'brain fog'.",
           "evidence": [
-            "美国健康网站常写 sleep and memory loss",
-            "医生问诊中的 memory problems / memory loss"
+            "News and health sites use 'memory loss' for dementia, concussions and medication side effects.",
+            "'Short-term memory loss' is a common, sometimes jokey, expression for forgetting recent things.",
+            "Casual alternatives for sleep-related forgetfulness are 'brain fog', 'my brain isn't working' or 'I'm all over the place'."
           ]
         },
+        "terms": [
+          {
+            "term": "memory loss",
+            "chinese": "记忆力减退；失忆",
+            "ipa": "/ˈmɛməri ˌlɔs/",
+            "originalMeaning": "A partial or complete loss of the ability to remember, temporary or lasting, caused by illness, injury, aging, stress or severe lack of sleep; neutral but medical-sounding.",
+            "synonyms": [
+              "forgetfulness",
+              "amnesia"
+            ],
+            "antonyms": [
+              "good memory",
+              "recall"
+            ],
+            "examples": [
+              "Chronic sleep deprivation can cause problems with focus and even memory loss.",
+              "Her doctor ran some tests after she mentioned occasional memory loss."
+            ],
+            "historicalEvolution": "'Memory' comes via Old French from Latin 'memoria'; 'loss' from Old English 'los', ruin. The compound became the usual plain-English medical term in the 20th century, alongside the technical 'amnesia'."
+          },
+          {
+            "term": "short-term memory loss",
+            "chinese": "短期记忆丧失",
+            "ipa": "/ˌʃɔrtˌtɝm ˈmɛməri ˌlɔs/",
+            "originalMeaning": "Trouble remembering things from the last few minutes, hours or days while older memories stay intact; a medical phrase that Americans also use jokingly for absent-mindedness.",
+            "synonyms": [
+              "forgetfulness"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the concussion he had some short-term memory loss for a few weeks.",
+              "I walked into the kitchen and forgot why; my short-term memory loss is real today."
+            ],
+            "historicalEvolution": "Based on 'short-term memory', a psychology term from the mid-20th century; the jokey everyday use spread through movies and TV."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɛ mə ri ˈlɔs",
-          "fastIpa": "ˈmɛməri lɔs",
-          "notes": "memory 三音节读快了常缩成两拍 /ˈmɛmri/；loss 读 /lɔs/，元音是 /ɔ/ 不是 /oʊ/。"
+          "slowIpa": "/ˈmɛm.ə.ri | ˌlɔs/",
+          "fastIpa": "/ˈmɛmri ˌlɔs/",
+          "carefulSpeakerGuide": "MEM-uh-ree LOSS, main stress on MEM. 'Memory' has the short e of 'bed' and an American r; 'loss' has the vowel of 'law' (many Americans say 'lahss') and a voiceless s.",
+          "fastSpeechFeatures": [
+            "The middle vowel of memory is often dropped: MEM-ree.",
+            "The y-like end of memory links into loss: MEM-ree-loss."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: MEMory loss↘. In 'short-term memory loss', the main accent is on SHORT-term in contrast with long-term.",
+          "keyDifference": "Stress MEM and keep 'loss' with an s, not 'lose' with a z or 'lost'."
         },
-        "usageNotes": "memory loss 指持续性的记忆减退，偏健康问题；偶尔想不起一个词是 memory lapse 或 brain fog，别轻易上升到 memory loss。"
+        "grammar": {
+          "structure": "Uncountable noun (compound)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "memory loss",
+              "explanation": "No 'a' or plural in general use: 'cause memory loss', 'suffer from memory loss', 'signs of memory loss'. 'Loss' is the noun; the verb is 'lose' ('lose your memory'). Common error: 'memory lost'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a tired man standing in an open-plan kitchen in the morning, hand on his forehead, looking at an open refrigerator as if he has forgotten what he came for, keys left on the counter behind him; soft natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɛmri ˌlɔs/"
       }
     },
     {
       "id": "09",
       "word": "sleepless",
       "chinese": "失眠的",
-      "ipa": "ˈslipləs",
+      "ipa": "/ˈslipləs/",
       "image": "vocab/staying-up-late/09.webp",
       "analysis": {
-        "sense": "Unable to sleep, or without sleep — used for nights spent awake and for people who cannot get to sleep.",
-        "definition": "Not able to sleep, or having no sleep at all; most often in the phrase 'a sleepless night.'",
-        "examples": [
-          "After three sleepless nights, he finally crashed on the weekend.",
-          "She spent a sleepless night worrying about the exam."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sleep",
-            "pos": "noun",
-            "chinese": "睡眠"
-          },
-          {
-            "word": "sleeplessness",
-            "pos": "noun",
-            "chinese": "失眠；无眠"
-          }
-        ],
-        "synonyms": [
-          "insomniac",
-          "wakeful",
-          "restless"
-        ],
-        "antonyms": [
-          "sleepy",
-          "well-rested"
-        ],
-        "confusables": [
-          "sleepy"
-        ],
-        "history": "由 sleep（睡眠，古英语 slæp）加后缀 -less（没有）构成；-less 是古英语 -leas（缺乏）演变来的构词后缀，如 homeless、hopeless，sleepless 就是『没有睡眠的』。",
-        "mnemonic": "sleepless = sleep + -less（没有）：整夜没有睡眠，就是失眠的、不眠的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'sleepless' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，最常见的搭配是 a sleepless night（不眠之夜）；形容人长期睡不着时也可直接用。"
-        },
+        "translation": "失眠的；不眠的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 sleep 部分误写成 sti: 一类，本卡按美式 ˈslipləs 收录。",
+          "explanation": "Yes — 'sleepless' is natural American English, but it is used almost only in the fixed phrase 'a sleepless night' or in somewhat literary writing; in conversation Americans say 'I couldn't sleep'.",
           "evidence": [
-            "美国人常说 a sleepless night before the big day",
-            "电影名 Sleepless in Seattle（《西雅图不眠夜》）"
+            "The overwhelmingly common pattern is 'a sleepless night' or 'sleepless nights'.",
+            "Describing a person as 'sleepless' sounds written or poetic, as in the movie title 'Sleepless in Seattle'.",
+            "For the condition, Americans use 'insomnia'; for one night, 'I didn't sleep at all'."
           ]
         },
+        "terms": [
+          {
+            "term": "sleepless",
+            "chinese": "失眠的；无眠的",
+            "ipa": "/ˈslipləs/",
+            "originalMeaning": "Without sleep or unable to sleep; used mainly for a night spent awake, and more rarely for a person.",
+            "synonyms": [
+              "wakeful",
+              "restless"
+            ],
+            "antonyms": [
+              "restful"
+            ],
+            "examples": [
+              "The new parents looked sleepless and happy at the same time.",
+              "After weeks of sleepless worry, she finally heard back from the hospital."
+            ],
+            "historicalEvolution": "Formed from 'sleep' (Old English 'slǣp') plus the suffix '-less' (Old English '-lēas', without). Recorded in Middle English, and long used in poetry for watchful or troubled nights."
+          },
+          {
+            "term": "a sleepless night",
+            "chinese": "一个不眠之夜",
+            "ipa": "/ə ˈslipləs ˈnaɪt/",
+            "originalMeaning": "A night during which you could not sleep or slept very little, usually because of worry, pain, noise or excitement.",
+            "synonyms": [
+              "a restless night",
+              "a rough night"
+            ],
+            "antonyms": [
+              "a good night's sleep"
+            ],
+            "examples": [
+              "I spent a sleepless night worrying about the presentation.",
+              "The thunderstorm gave the whole neighborhood a sleepless night."
+            ],
+            "historicalEvolution": "A long-standing English collocation; it remains the most common way 'sleepless' is used today."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslip ləs",
-          "fastIpa": "ˈslipləs",
-          "notes": "sleep 读 /slip/ 长元音；i 后面的 less 弱读 /ləs/，别读成『莱斯』。"
+          "slowIpa": "/ˈslip.ləs/",
+          "fastIpa": "/ˈslipləs/",
+          "carefulSpeakerGuide": "Two syllables: SLEEP-luss, stress on SLEEP with a long ee. The suffix -less is weak: luss, not 'less' with a full e. Close the lips for p before l.",
+          "fastSpeechFeatures": [
+            "The p is unreleased before l, so SLEEP and -less join smoothly.",
+            "The suffix vowel reduces to schwa: [ləs]."
+          ],
+          "intonationAndChunking": "In 'a sleepless night' both words carry weight, with the main accent usually on NIGHT unless contrasting: a SLEEPless NIGHT↘.",
+          "keyDifference": "Weaken -less to 'luss' and keep the ee long; 'slip-less' with a short i means something different."
         },
-        "usageNotes": "⚠️ 海报 IPA [ˈsti:ples] 首音节失真，已重标。sleepless 是『睡不着』，sleepy 是『困了想睡』，意思几乎相反，别混用。"
+        "grammar": {
+          "structure": "Adjective (mostly before a noun)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sleepless",
+              "explanation": "Mostly attributive: 'a sleepless night', 'sleepless weeks'. Predicative use ('I was sleepless') is possible but formal. Noun: 'sleeplessness'. It is not gradable in normal use: avoid 'very sleepless'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a man sitting on the edge of his bed in the dark, staring out a window at a city skyline at night, a glowing bedside clock and rumpled sheets showing a sleepless night; cool blue moonlight and distant city glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈslipləs/"
       }
     },
     {
       "id": "10",
       "word": "irritability",
       "chinese": "易怒",
-      "ipa": "ˌɪrətəˈbɪləti",
+      "ipa": "/ˌɪrəɾəˈbɪləɾi/",
       "image": "vocab/staying-up-late/10.webp",
       "analysis": {
-        "sense": "The tendency to become annoyed or angry easily and quickly, often when tired, stressed, or short on sleep.",
-        "definition": "The quality of getting irritated by small things — a short fuse that shows up after sleepless nights, hunger, or stress.",
-        "examples": [
-          "Lack of sleep is a common cause of irritability.",
-          "His irritability faded after a full night's rest."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "irritable",
-            "pos": "adjective",
-            "chinese": "易怒的"
-          },
-          {
-            "word": "irritate",
-            "pos": "verb",
-            "chinese": "使烦躁；激怒"
-          },
-          {
-            "word": "irritation",
-            "pos": "noun",
-            "chinese": "恼怒；刺激"
-          }
-        ],
-        "synonyms": [
-          "grumpiness",
-          "short temper",
-          "testiness"
-        ],
-        "antonyms": [
-          "patience",
-          "calm",
-          "good humor"
-        ],
-        "confusables": [
-          "irritation"
-        ],
-        "history": "源自拉丁语 irritare（激怒、刺激）加名词后缀 -bility；irritare 本有『擦、磨』的意味，引申为情绪上被磨得冒火，18 世纪起 irritability 固定为心理学与医学描述的性情词。",
-        "mnemonic": "irritability 是 irritable（易怒的）的名词版：一碰就着的状态被装进一个名词，就是『易怒』这件事本身。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'irritability' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，健康与心理话题里是标准词；日常骂人脾气差更常用 grumpy 或 short-tempered。"
-        },
+        "translation": "易怒；烦躁",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 首音节误标为 ɪntə 一类，本卡按美式 ˌɪrətəˈbɪləti 重标。",
+          "explanation": "Yes — 'irritability' is standard American English, but it is a fairly formal or clinical word; in conversation Americans say 'cranky', 'grumpy' or 'on edge'.",
           "evidence": [
-            "美国健康文章常写 irritability and lack of sleep",
-            "育儿内容里的 signs of irritability"
+            "Health articles list 'irritability, trouble concentrating and fatigue' as effects of poor sleep.",
+            "Everyday equivalents are 'I'm so cranky today' or 'I'm on edge'.",
+            "The adjective 'irritable' is more common in speech than the noun."
           ]
         },
+        "terms": [
+          {
+            "term": "irritability",
+            "chinese": "易怒；烦躁",
+            "ipa": "/ˌɪrətəˈbɪləti/",
+            "originalMeaning": "The tendency to become annoyed, impatient or angry easily and over small things, often as a result of tiredness, stress, hunger or illness; formal or clinical in tone.",
+            "synonyms": [
+              "crankiness",
+              "grumpiness",
+              "short temper"
+            ],
+            "antonyms": [
+              "patience",
+              "calmness"
+            ],
+            "examples": [
+              "Lack of sleep can show up as irritability before you even notice you're tired.",
+              "The doctor asked whether the medication was causing any irritability or mood changes."
+            ],
+            "historicalEvolution": "From Latin 'irritabilis', from 'irritare', to excite or provoke. 'Irritability' first appeared in 18th-century physiology for tissue's response to stimuli and later came to mean being easily annoyed."
+          },
+          {
+            "term": "irritable",
+            "chinese": "易怒的；烦躁的",
+            "ipa": "/ˈɪrətəbəl/",
+            "originalMeaning": "Easily annoyed or made angry; the common adjective related to 'irritability', neutral and frequent in everyday speech.",
+            "synonyms": [
+              "cranky",
+              "grumpy",
+              "touchy"
+            ],
+            "antonyms": [
+              "easygoing",
+              "even-tempered"
+            ],
+            "examples": [
+              "I get irritable if I skip lunch, so don't take it personally.",
+              "The toddler was irritable all afternoon because he missed his nap."
+            ],
+            "historicalEvolution": "From Latin 'irritabilis', recorded in English from the 17th century; the mood sense became the dominant one by the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɪ rə tə ˈbɪ lə ti",
-          "fastIpa": "ˌɪrətəˈbɪləti",
-          "notes": "主重音在第四音节 -bil-；开头 ir- 是儿化弱读 /ɪrə/，节奏是轻-轻-轻-重-轻-轻。"
+          "slowIpa": "/ˌɪr.ə.tə.ˈbɪl.ə.ti/",
+          "fastIpa": "/ˌɪrəɾəˈbɪləɾi/",
+          "carefulSpeakerGuide": "Six syllables: ir-uh-tuh-BIL-uh-tee, main stress on BIL, light secondary stress on IR. All other vowels are weak schwas. Use an American r after the first i, not l.",
+          "fastSpeechFeatures": [
+            "Both t's are flapped: ir-uh-duh-BIL-uh-dee [ɪrəɾəˈbɪləɾi].",
+            "The weak middle syllables shrink, so the word sounds like a quick 'irr-duh-BIL-uh-dee'."
+          ],
+          "intonationAndChunking": "Lack of SLEEP↗ / can cause irritaBILity↘. The main accent falls on BIL. Compare 'IRritable', stressed on IR, with 'irritaBILity'.",
+          "keyDifference": "The stress moves from IR in 'irritable' to BIL in 'irritability'; keep the other syllables weak and flap the t's."
         },
-        "usageNotes": "irritability 是名词（易怒这种状态/倾向），irritable 是形容词（易怒的人）；它常被列为缺觉的典型副作用之一。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "irritability",
+              "explanation": "No 'a' or plural: 'cause irritability', 'signs of irritability', 'increased irritability'. Word family: irritate (verb), irritated (feeling annoyed now), irritable (easily annoyed), irritating (causing annoyance)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot in a kitchen in the morning, a visibly tired young man with messy hair snaps at a roommate over a coffee maker, frowning with his arms crossed while the roommate raises her hands; harsh flat morning light, realistic home setting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɪrəɾəˈbɪləɾi/"
       }
     },
     {
       "id": "11",
       "word": "drowsy",
       "chinese": "困倦的",
-      "ipa": "ˈdraʊzi",
+      "ipa": "/ˈdraʊzi/",
       "image": "vocab/staying-up-late/11.webp",
       "analysis": {
-        "sense": "Feeling sleepy and heavy-eyed, close to falling asleep; not fully alert.",
-        "definition": "Sleepy and sluggish, with eyelids drooping — the heavy feeling after lunch, on a long drive, or after a night of poor sleep.",
-        "examples": [
-          "The warm room made everyone feel drowsy.",
-          "Drowsy driving is as dangerous as drunk driving."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "drowsiness",
-            "pos": "noun",
-            "chinese": "困倦；睡意"
-          },
-          {
-            "word": "doze",
-            "pos": "verb",
-            "chinese": "打盹"
-          }
-        ],
-        "synonyms": [
-          "sleepy",
-          "groggy",
-          "lethargic"
-        ],
-        "antonyms": [
-          "alert",
-          "awake",
-          "energetic"
-        ],
-        "confusables": [
-          "sleepy"
-        ],
-        "history": "源自古英语 drusian（迟钝、衰弱）的词根，与 drowse（打盹）同源，中古英语起写作 drowsy；词根画面是『动作变迟钝』——人困的时候反应就是慢半拍。",
-        "mnemonic": "drowsy 里的 drow 和 drowse（打盹）是一家：眼皮往下沉、快要盹过去，就是困倦的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'drowsy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；药品说明书上 may cause drowsiness（可能致困倦）是美国人最熟悉它的场景之一。"
-        },
+        "translation": "困倦的；昏昏欲睡的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国药品与交通安全语境里 drowsy 是标准词。",
+          "explanation": "Yes — 'drowsy' is natural American English for feeling heavy-eyed and close to sleep; it is common on drug labels and in safety warnings, while in conversation 'sleepy' is a bit more frequent.",
           "evidence": [
-            "美国药盒警告 may cause drowsiness",
-            "交通安全宣传语 drowsy driving（疲劳驾驶）"
+            "US medicine labels warn 'may cause drowsiness'; 'non-drowsy' is a standard marketing term for allergy pills.",
+            "Road safety campaigns talk about 'drowsy driving'.",
+            "In casual speech people also say 'I'm so sleepy' or 'I'm nodding off'."
           ]
         },
+        "terms": [
+          {
+            "term": "drowsy",
+            "chinese": "困倦的",
+            "ipa": "/ˈdraʊzi/",
+            "originalMeaning": "Sleepy and sluggish, with heavy eyelids and reduced alertness, as after a big meal, medication or too little sleep.",
+            "synonyms": [
+              "sleepy",
+              "groggy",
+              "heavy-eyed"
+            ],
+            "antonyms": [
+              "alert",
+              "wide awake"
+            ],
+            "examples": [
+              "This allergy medicine makes me drowsy, so I only take it at night.",
+              "I always get drowsy around three in the afternoon."
+            ],
+            "historicalEvolution": "Recorded from the early 16th century, probably related to Old English 'drūsian', to be sluggish; the exact derivation is uncertain. The verb 'drowse' appears around the same time."
+          },
+          {
+            "term": "drowsy driving",
+            "chinese": "疲劳驾驶",
+            "ipa": "/ˈdraʊzi ˈdraɪvɪŋ/",
+            "originalMeaning": "Operating a vehicle while too sleepy to be fully alert; a standard American road-safety term.",
+            "synonyms": [
+              "driving while tired",
+              "fatigued driving"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Drowsy driving causes thousands of crashes every year.",
+              "If you catch yourself nodding off, pull over; drowsy driving is as dangerous as drunk driving."
+            ],
+            "historicalEvolution": "Promoted by US traffic safety agencies from the 1990s, modeled on 'drunk driving'."
+          },
+          {
+            "term": "may cause drowsiness",
+            "chinese": "可能引起嗜睡",
+            "ipa": "/ˌmeɪ ˈkɔz ˈdraʊzinəs/",
+            "originalMeaning": "A standard warning on medicine labels meaning the product can make you sleepy; quoted in everyday speech when explaining why a pill knocked you out.",
+            "synonyms": [
+              "may make you sleepy"
+            ],
+            "antonyms": [
+              "non-drowsy"
+            ],
+            "examples": [
+              "The label says it may cause drowsiness, so don't drive after taking it.",
+              "Cold medicines that may cause drowsiness are usually labeled for nighttime use."
+            ],
+            "historicalEvolution": "A fixed regulatory-style phrase on American over-the-counter labels since the mid-20th century; 'non-drowsy' became a marketing contrast in the 1980s and 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdraʊ zi",
-          "fastIpa": "ˈdraʊzi",
-          "notes": "重音在第一音节；drow 的 ow 读 /aʊ/ 双元音，从『啊』滑到『乌』。"
+          "slowIpa": "/ˈdraʊ.zi/",
+          "fastIpa": "/ˈdraʊzi/",
+          "carefulSpeakerGuide": "Two syllables: DROW-zee, stress on DROW, which rhymes with 'cow', not 'grow'. The s is a voiced z. Blend d and r tightly.",
+          "fastSpeechFeatures": [
+            "The dr cluster sounds close to 'jr' because the d is pronounced with the tongue pulled back: JROW-zee.",
+            "In 'drowsy driving' the two dr- onsets repeat with stress on both: DROW-zee DRI-ving."
+          ],
+          "intonationAndChunking": "This medicine makes me DROWsy↘. In 'non-drowsy', stress shifts to the first part in contrast: NON-drowsy.",
+          "keyDifference": "Rhyme DROW with 'cow' and voice the z; 'dro-see' with the vowel of 'go' and an s is a common error."
         },
-        "usageNotes": "drowsy 强调『困得睁不开眼』的状态，比 sleepy 更重、更接近要睡着；开车语境的固定说法是 drowsy driving（疲劳驾驶）。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "drowsy",
+              "explanation": "Gradable: drowsier, drowsiest, 'a little drowsy', 'very drowsy'. Used after linking verbs ('feel drowsy', 'get drowsy', 'make someone drowsy') and before nouns ('a drowsy afternoon'). Noun: drowsiness; verb: drowse; adverb: drowsily."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a college student at a library table in the afternoon, chin propped on one hand, eyelids half closed and head starting to nod over an open textbook; warm sunlight through tall windows, quiet blurred background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdraʊzi/"
       }
     },
     {
       "id": "12",
       "word": "immunity",
       "chinese": "免疫力",
-      "ipa": "ɪˈmjunəti",
+      "ipa": "/ɪˈmjunəɾi/",
       "image": "vocab/staying-up-late/12.webp",
       "analysis": {
-        "sense": "The body's ability to resist infections and disease; also, in law, protection from being punished or sued.",
-        "definition": "The strength of the immune system — how well your body fights off viruses and bacteria; poor sleep is known to weaken it.",
-        "examples": [
-          "Sleep helps keep your immunity strong.",
-          "His immunity dropped after weeks of late nights and stress."
-        ],
-        "forms": [
-          "immunities"
-        ],
-        "wordFamily": [
-          {
-            "word": "immune",
-            "pos": "adjective",
-            "chinese": "免疫的"
-          },
-          {
-            "word": "immune system",
-            "pos": "noun",
-            "chinese": "免疫系统"
-          }
-        ],
-        "synonyms": [
-          "resistance",
-          "immune defense"
-        ],
-        "antonyms": [
-          "vulnerability",
-          "weak immune system"
-        ],
-        "confusables": [
-          "community"
-        ],
-        "history": "源自拉丁语 immunitas（免除义务），由 in-（不）加 munus（职责、税负）构成，本义是『免税、免役』；19 世纪医学借它指身体『免于疾病』的能力，免疫义由此而来，法律上的『豁免权』是其本义的保留。",
-        "mnemonic": "immunity 的原义是『免除』：身体能把病毒的『入侵义务』免掉，法律上能把责任免掉，都是同一种『免』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'immunity' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，健康话题里高频；本帖取健康义『免疫力』，新闻里的 immunity 多指法律豁免，靠语境区分。"
-        },
+        "translation": "免疫力",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 尾音节误写为 nati 一类，本卡按美式 ɪˈmjunəti 重标。",
+          "explanation": "Yes — 'immunity' is standard American English, but for the general idea of the body's overall resistance, Americans more often talk about the 'immune system' ('lack of sleep weakens your immune system'); 'immunity' is more common for protection against a specific disease.",
           "evidence": [
-            "美国健康内容常写 boost your immunity",
-            "新闻里的 legal immunity（法律豁免）是同一词的另一义"
+            "Typical American phrasing: 'boost your immune system', 'a weakened immune system'.",
+            "'Immunity' is used for specific protection: 'immunity to measles', 'herd immunity', 'natural immunity'.",
+            "Supplement marketing does use 'immunity support', so the general sense is understood."
           ]
         },
+        "terms": [
+          {
+            "term": "immunity",
+            "chinese": "免疫力",
+            "ipa": "/ɪˈmjunəti/",
+            "originalMeaning": "The body's ability to resist infection and disease, either generally or against a particular illness through infection or vaccination; in law, also protection from prosecution.",
+            "synonyms": [
+              "resistance",
+              "immune defenses"
+            ],
+            "antonyms": [
+              "susceptibility",
+              "vulnerability"
+            ],
+            "examples": [
+              "Constant late nights can lower your immunity, so you catch every cold going around.",
+              "One dose of the vaccine gives strong immunity for years."
+            ],
+            "historicalEvolution": "From Latin 'immunitas', exemption from public duties, from 'immunis', exempt. It meant legal or tax exemption in English from the 14th century, and the medical sense of resistance to disease developed in the late 19th century."
+          },
+          {
+            "term": "immune system",
+            "chinese": "免疫系统",
+            "ipa": "/ɪˈmjun ˌsɪstəm/",
+            "originalMeaning": "The network of cells, tissues and organs that defends the body against germs; the phrase Americans most often use when talking about general resistance to illness.",
+            "synonyms": [
+              "immune defenses",
+              "body's defenses"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sleep is one of the best things you can do for your immune system.",
+              "Her immune system is weakened by chemotherapy, so we wear masks around her."
+            ],
+            "historicalEvolution": "The term spread in medicine in the mid-20th century and became everyday American vocabulary in the 1980s and 1990s."
+          },
+          {
+            "term": "herd immunity",
+            "chinese": "群体免疫",
+            "ipa": "/ˈhɝd ɪˌmjunəti/",
+            "originalMeaning": "Protection of a whole population from an infectious disease once enough people are immune, which slows its spread and shields those who are not immune.",
+            "synonyms": [
+              "community immunity",
+              "population immunity"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Measles needs about 95 percent vaccination coverage to keep herd immunity.",
+              "Herd immunity protects newborns who are too young to be vaccinated."
+            ],
+            "historicalEvolution": "Used in veterinary and epidemiology writing from the early 20th century, and widely known to the American public during the COVID-19 pandemic."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈmju nə ti",
-          "fastIpa": "ɪˈmjunəti",
-          "notes": "重音在第二音节；mu 读 /mju/ 带 y 音滑入，别读成『木』；结尾 -ty 读 /ti/。"
+          "slowIpa": "/ɪ.ˈmju.nə.ti/",
+          "fastIpa": "/ɪˈmjunəɾi/",
+          "carefulSpeakerGuide": "Four syllables: ih-MYOO-nuh-tee, stress on MYOO. Note the y sound after m: it is 'myoo', not 'moo'. The third syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The t is flapped: ih-MYOO-nuh-dee [ɪˈmjunəɾi].",
+            "The first syllable is very weak and can sound like a quick 'uh'."
+          ],
+          "intonationAndChunking": "Lack of SLEEP↗ / can lower your imMUnity↘. In 'herd immunity', the main accent is on HERD.",
+          "keyDifference": "Keep the y glide (MYOO) and flap the t; 'im-mu-ni-ty' with even syllables and no y sounds foreign."
         },
-        "usageNotes": "本帖语境里 immunity = 免疫力，搭配是 strong/weak immunity、boost immunity；它还有法律义『豁免（权）』，读新闻时别混淆。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for specific legal exemptions)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "immunity",
+              "explanation": "Usually uncountable: 'build immunity', 'boost immunity', 'lose immunity'. Prepositions: 'immunity to/against a disease', 'immunity from prosecution'. Adjective: 'immune' ('immune to the flu'). Common error: 'immunity of the flu'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a sniffling young office worker wrapped in a scarf, holding a tissue at her desk late in the evening while coworkers' empty desks surround her and a mug of tea steams beside her laptop; dim office lights, warm desk lamp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪˈmjunəɾi/"
       }
     },
     {
       "id": "13",
       "word": "all-nighter",
       "chinese": "通宵",
-      "ipa": "ˌɔlˈnaɪtɚ",
+      "ipa": "/ˌɔlˈnaɪɾɚ/",
       "image": "vocab/staying-up-late/13.webp",
       "analysis": {
-        "sense": "A night spent awake the whole time, usually studying or working to meet a deadline — as in 'pull an all-nighter.'",
-        "definition": "Staying up all night without sleeping, typically to cram for an exam or finish work; a classic college and deadline word.",
-        "examples": [
-          "We pulled an all-nighter to finish the project on time.",
-          "One all-nighter before the exam left her wrecked the next day."
-        ],
-        "forms": [
-          "all-nighters"
-        ],
-        "wordFamily": [
-          {
-            "word": "all-night",
-            "pos": "adjective",
-            "chinese": "通宵的；整夜营业的"
-          }
-        ],
-        "synonyms": [
-          "cram session",
-          "overnight marathon"
-        ],
-        "antonyms": [
-          "early night",
-          "full night's sleep"
-        ],
-        "confusables": [
-          "night owl"
-        ],
-        "history": "all-nighter 是 19 世纪末美国校园里出现的俚语，由 all night（整夜）加 -er 构成，最初指通宵备考的夜晚，后扩展到通宵工作、赶工；动词搭配 pull（硬撑着完成）也源于同一校园文化。",
-        "mnemonic": "all-nighter = all night + -er：把一整夜『熬成一件事』，这件事就叫一个 all-nighter。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'all-nighter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国校园与职场口语的标志性词，语气轻松带自嘲；正式写作里会改用 stay up all night。"
-        },
+        "translation": "通宵；熬通宵",
         "americanEnglish": {
           "status": "american",
-          "explanation": "源自美国校园俚语，是地道的美式口语词；海报 IPA 把 nighter 部分误写成 nattər 一类，本卡按美式 ˌɔlˈnaɪtɚ 重标。",
+          "explanation": "Yes — 'all-nighter' is a very common informal American word, especially among students and office workers, almost always in 'pull an all-nighter'.",
           "evidence": [
-            "美国大学生常说 pull an all-nighter",
-            "考试周的 all-nighter 是美国校园文化符号"
+            "The fixed verb is 'pull': 'I pulled an all-nighter for my chem final.'",
+            "It is casual but fine in most spoken settings and in informal writing; it is current, not dated.",
+            "It can also mean an event or business that runs all night, but the study-or-work sense dominates."
           ]
         },
+        "terms": [
+          {
+            "term": "all-nighter",
+            "chinese": "通宵",
+            "ipa": "/ˌɔlˈnaɪtɚ/",
+            "originalMeaning": "A whole night spent awake, usually studying or working to meet a deadline; informal.",
+            "synonyms": [
+              "sleepless night"
+            ],
+            "antonyms": [
+              "full night's sleep"
+            ],
+            "examples": [
+              "I'm too old for all-nighters; I need a week to recover.",
+              "Two all-nighters in one week, and I could barely form a sentence."
+            ],
+            "historicalEvolution": "Formed from 'all night' plus the suffix '-er', like 'one-liner'. It is recorded from the late 19th and early 20th centuries and became student slang in mid-20th-century America."
+          },
+          {
+            "term": "pull an all-nighter",
+            "chinese": "开夜车；熬通宵",
+            "ipa": "/ˈpʊl ən ˌɔlˈnaɪtɚ/",
+            "originalMeaning": "To stay awake all night to study, work or finish something; the standard informal American verb phrase.",
+            "synonyms": [
+              "stay up all night",
+              "burn the midnight oil"
+            ],
+            "antonyms": [
+              "get a good night's sleep"
+            ],
+            "examples": [
+              "Half the class pulled an all-nighter before the final.",
+              "We pulled an all-nighter to get the website live before launch day."
+            ],
+            "historicalEvolution": "'Pull' in the sense of carrying out a task or shift ('pull a double shift', 'pull guard duty') was paired with 'all-nighter' in American college slang by the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɔl ˈnaɪ tɚ",
-          "fastIpa": "ˌɔlˈnaɪtɚ",
-          "notes": "主重音在 night 上；结尾 -er 美式读儿化 /ɚ/，night 的 t 要读出来，别吞掉。"
+          "slowIpa": "/ˌɔl.ˈnaɪ.tɚ/",
+          "fastIpa": "/ˌɔlˈnaɪɾɚ/",
+          "carefulSpeakerGuide": "Three syllables: all-NIGHT-er, main stress on NIGHT. 'All' has the vowel of 'law' with a dark l. The last syllable is a weak r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The t is flapped: all-NIGH-der [ˌɔlˈnaɪɾɚ].",
+            "In 'pull an all-nighter', 'an' links: PULL-a-nall-NIGH-der."
+          ],
+          "intonationAndChunking": "I had to PULL an all-NIGHTer↘. The main accent falls on NIGHT; 'pull' takes secondary stress.",
+          "keyDifference": "Flap the t and end with an American -er; 'all-nigh-ter' with a hard t and 'ah' ending sounds unnatural."
         },
-        "usageNotes": "固定搭配是 pull an all-nighter（熬一个通宵）；它与 stay up late 的区别：all-nighter 是整夜不睡，stay up late 只是睡得晚。"
+        "grammar": {
+          "structure": "Countable noun (informal)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "all-nighter",
+              "explanation": "Takes 'an' and a plural: 'an all-nighter', 'two all-nighters'. Almost always with 'pull': pulled, pulling an all-nighter. Hyphenated in standard spelling. Common error: 'do an all-nighter' (understood, but 'pull' is idiomatic)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of two college students in a cluttered dorm room at dawn, one asleep on a pile of notes and the other still typing on a laptop, energy drink cans and coffee cups on the desk, pale blue dawn light coming through the window mixing with a desk lamp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɔlˈnaɪɾɚ/"
       }
     },
     {
       "id": "14",
       "word": "headache",
       "chinese": "头痛",
-      "ipa": "ˈhɛdeɪk",
+      "ipa": "/ˈhɛdeɪk/",
       "image": "vocab/staying-up-late/14.webp",
       "analysis": {
+        "translation": "头痛；头疼",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'headache' is the standard everyday word in American and British English, and Americans also use it figuratively for a troublesome problem.",
           "evidence": [
-            "日常对话里的 I have a headache",
-            "止痛药广告针对的 headache relief"
-          ],
-          "explanation": "美英完全通用；a splitting headache（头痛欲裂）是两地共同的夸张说法。",
-          "status": "shared"
+            "People say 'I have a headache', 'I've got a splitting headache', 'take something for your headache'.",
+            "Figurative use is common at work: 'Dealing with insurance is a huge headache.'",
+            "Doctors distinguish 'tension headache', 'migraine' and 'sinus headache'."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "migraine"
-        ],
-        "definition": "Pain in the head of any kind — dull, throbbing, or sharp — a common symptom of colds, flu, stress, and lack of sleep; figuratively, anything that causes persistent trouble.",
-        "examples": [
-          "I have a splitting headache — I need to lie down.",
-          "This cold gave me a headache and a sore throat."
-        ],
-        "forms": [
-          "headaches"
-        ],
-        "history": "head（头）加 ache（持续性疼痛）的复合词，古英语时代就已成形；ache 家族还有 toothache、stomachache、backache——英语表达『哪儿疼』的经典公式就是部位加 ache。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'headache' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "head + ache（疼）= 头痛；学会这个公式，toothache、stomachache 一串全通。",
-        "pronunciation": {
-          "fastIpa": "ˈhɛdeɪk",
-          "notes": "重音在第一音节；-ache 读 /eɪk/，别按海报的 ['hederk] 把 /eɪ/ 读成 r 音节。",
-          "slowIpa": "ˈhɛ deɪk"
-        },
-        "register": {
-          "explanation": "日常口语核心词；have a headache 是最基本的身体不适表达之一。",
-          "level": "日常口语"
-        },
-        "sense": "A continuous pain in the head; also used figuratively for a person or problem that causes a lot of trouble.",
-        "synonyms": [
-          "head pain",
-          "migraine (severe, one-sided)"
-        ],
-        "usageNotes": "⚠️ 海报 IPA ['hederk] 严重失真，已重标。区分 headache（普通头痛）与 migraine（偏头痛，常伴恶心、怕光）——别把所有头痛都说成 migraine。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "头",
-            "pos": "noun",
-            "word": "head"
+            "term": "headache",
+            "chinese": "头痛",
+            "ipa": "/ˈhɛdˌeɪk/",
+            "originalMeaning": "A continuous pain in the head, dull, throbbing or sharp; figuratively, a person or problem that causes a lot of trouble or annoyance.",
+            "synonyms": [
+              "migraine",
+              "pain"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I always get a headache if I stay up too late and skip breakfast.",
+              "Moving apartments in the middle of finals was a total headache."
+            ],
+            "historicalEvolution": "From Old English 'hēafodece', from 'hēafod' (head) and 'ece' (ache). The figurative sense of a troublesome problem developed in the 20th century, especially in American usage."
           },
           {
-            "chinese": "疼痛（持续性的）",
-            "pos": "noun",
-            "word": "ache"
+            "term": "splitting headache",
+            "chinese": "剧烈头痛",
+            "ipa": "/ˈsplɪtɪŋ ˈhɛdˌeɪk/",
+            "originalMeaning": "A very severe headache that feels as if your head might split; informal and common.",
+            "synonyms": [
+              "pounding headache",
+              "throbbing headache"
+            ],
+            "antonyms": [
+              "mild headache"
+            ],
+            "examples": [
+              "I woke up with a splitting headache after only three hours of sleep.",
+              "The noise from the construction gave me a splitting headache."
+            ],
+            "historicalEvolution": "'Splitting' as an intensifier for head pain is recorded from the 19th century and remains the most common such collocation."
           },
           {
-            "chinese": "偏头痛",
-            "pos": "noun",
-            "word": "migraine"
+            "term": "give someone a headache",
+            "chinese": "让某人头疼",
+            "ipa": "/ˈɡɪv ˌsʌmwən ə ˈhɛdˌeɪk/",
+            "originalMeaning": "To cause someone physical head pain, or figuratively to cause someone a lot of stress or trouble.",
+            "synonyms": [
+              "be a pain",
+              "drive someone crazy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Staring at spreadsheets all day gives me a headache.",
+              "This new tax form is giving everyone in accounting a headache."
+            ],
+            "historicalEvolution": "A natural English pattern with 'give' and an illness noun ('give someone a cold'); the figurative reading grew with the figurative sense of 'headache' in the 20th century."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhɛd.ˌeɪk/",
+          "fastIpa": "/ˈhɛdeɪk/",
+          "carefulSpeakerGuide": "Two syllables: HED-ake, main stress on HED. 'Ache' is pronounced 'ake' with a k sound, not 'ch'. The d links straight into the vowel.",
+          "fastSpeechFeatures": [
+            "The d links into 'ache': HE-dake, with no pause between the parts.",
+            "The final k is often unreleased before another consonant."
+          ],
+          "intonationAndChunking": "I have a HEADache↘. In 'splitting headache', the main accent stays on HEAD: a SPLITting HEADache↘.",
+          "keyDifference": "Say 'ache' as AKE with k, never 'atch', and keep the stress on HEAD."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "headache",
+              "explanation": "Takes 'a' and a plural: 'have a headache', 'get headaches', 'a bad headache'. Unlike some pain words, it cannot be uncountable: say 'I have a headache', not 'I have headache'. Figuratively also countable: 'a logistical headache'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium close-up of a tired young man at his desk in the morning, eyes shut, pressing his fingers to his temples, a laptop and an open bottle of pain reliever tablets beside a glass of water; harsh bright morning light through blinds. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhɛdeɪk/"
       }
     },
     {
       "id": "15",
       "word": "circadian rhythm",
       "chinese": "昼夜节律",
-      "ipa": "sɚˈkeɪdiən ˈrɪðəm",
+      "ipa": "/sɚˈkeɪdiən ˈrɪðm̩/",
       "image": "vocab/staying-up-late/15.webp",
       "analysis": {
-        "sense": "The body's internal 24-hour clock that controls when you feel sleepy and awake, along with hormones, temperature, and other daily cycles.",
-        "definition": "The natural daily cycle of the body — the built-in rhythm that makes you alert by day and sleepy by night, and that late nights and jet lag throw off.",
-        "examples": [
-          "Staying up late throws off your circadian rhythm.",
-          "Morning sunlight helps reset your circadian rhythm."
-        ],
-        "forms": [
-          "circadian rhythms"
-        ],
-        "wordFamily": [
-          {
-            "word": "circadian",
-            "pos": "adjective",
-            "chinese": "昼夜节律的"
-          },
-          {
-            "word": "rhythm",
-            "pos": "noun",
-            "chinese": "节奏；节律"
-          },
-          {
-            "word": "biological clock",
-            "pos": "noun",
-            "chinese": "生物钟"
-          }
-        ],
-        "synonyms": [
-          "biological clock",
-          "sleep-wake cycle"
-        ],
-        "antonyms": [
-          "jet lag（节律被打乱的结果）"
-        ],
-        "confusables": [
-          "biological clock"
-        ],
-        "history": "circadian 是 1959 年由生物学家 Franz Halberg 造的词，来自拉丁语 circa（大约）加 diem（一天），字面是『大约一天』；rhythm 源自希腊语 rhythmos（有规律的流动）。合起来就是身体里那个约 24 小时一圈的节律。",
-        "mnemonic": "circa（大约）+ diem（一天）= circadian：大约一天转一圈的身体时钟，就是昼夜节律。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'circadian rhythm' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "源于生物学与睡眠医学，如今健康科普里非常常见；日常口语里美国人更爱说 body clock 或 biological clock。"
-        },
+        "translation": "昼夜节律；生物钟",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 circadian 部分误写成 kerdien 一类，本卡按美式 sɚˈkeɪdiən ˈrɪðəm 重标。",
+          "explanation": "Yes — 'circadian rhythm' is the standard scientific term in American English and is common in health news; in everyday speech Americans often say 'body clock' or 'internal clock'.",
           "evidence": [
-            "美国健康科普常写 support your circadian rhythm",
-            "倒时差话题里的 circadian rhythm disruption"
+            "Health articles say late-night screens 'disrupt your circadian rhythm'.",
+            "Casual alternatives are 'my body clock is off' or 'my internal clock is messed up'.",
+            "Doctors and researchers often use just the adjective: 'circadian disruption', 'circadian health'."
           ]
         },
+        "terms": [
+          {
+            "term": "circadian rhythm",
+            "chinese": "昼夜节律",
+            "ipa": "/sɚˈkeɪdiən ˈrɪðəm/",
+            "originalMeaning": "The body's roughly 24-hour internal cycle that regulates sleepiness and alertness, hormones, body temperature and other daily processes, set mainly by light and darkness.",
+            "synonyms": [
+              "body clock",
+              "internal clock",
+              "sleep-wake cycle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Working nights for years really messed with my circadian rhythm.",
+              "Getting sunlight first thing in the morning helps reset your circadian rhythm."
+            ],
+            "historicalEvolution": "'Circadian' was coined in 1959 by American scientist Franz Halberg from Latin 'circa' (about) and 'dies' (day). 'Rhythm' comes via Latin from Greek 'rhythmos', measured flow."
+          },
+          {
+            "term": "disrupt your circadian rhythm",
+            "chinese": "打乱生物钟",
+            "ipa": "/dɪsˈrʌpt jɚ sɚˈkeɪdiən ˈrɪðəm/",
+            "originalMeaning": "To throw off the body's daily cycle, for example by late nights, shift work, jet lag or bright light at night.",
+            "synonyms": [
+              "throw off your body clock",
+              "mess up your sleep schedule"
+            ],
+            "antonyms": [
+              "reset your circadian rhythm"
+            ],
+            "examples": [
+              "Scrolling on your phone in bed can disrupt your circadian rhythm.",
+              "Flying across the Pacific always disrupts my circadian rhythm for a week."
+            ],
+            "historicalEvolution": "A standard collocation in health and science writing since the late 20th century, when sleep science reached popular media."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɚ ˈkeɪ di ən ˈrɪ ðəm",
-          "fastIpa": "sɚˈkeɪdiən ˈrɪðəm",
-          "notes": "circadian 的重音在第二音节 -ca-，读 /keɪ/；rhythm 没有元音字母，th 读 /ð/，读作两拍 ˈrɪ-ðəm。"
+          "slowIpa": "/sɚ.ˈkeɪ.di.ən | ˈrɪð.əm/",
+          "fastIpa": "/sɚˈkeɪdiən ˈrɪðm̩/",
+          "carefulSpeakerGuide": "sir-KAY-dee-un RITH-um. In circadian the stress is on KAY, and the first syllable has an American r-colored vowel. In rhythm, the h is silent and 'th' is the voiced ð of 'this'; the second syllable is barely a vowel.",
+          "fastSpeechFeatures": [
+            "The -ian ending runs together: sir-KAY-dyun.",
+            "Rhythm ends in a syllabic m: [ˈrɪðm̩], RITH-m."
+          ],
+          "intonationAndChunking": "It throws off your cirCAdian RHYTHM↘. Main accent on RHYTHM, with strong secondary stress on KAY.",
+          "keyDifference": "Use the voiced th /ð/ in rhythm (not 'ri-zum' or 'ri-sum') and stress KAY in circadian."
         },
-        "usageNotes": "circadian rhythm 就是『生物钟』的学名；口语里说生物钟用 body clock 更随意。rhythm 拼写没有元音，是英语里出了名的难拼词，记住 rhy-thm 两段即可。"
+        "grammar": {
+          "structure": "Countable noun phrase (adjective + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "circadian rhythm",
+              "explanation": "Usually singular with a possessive: 'your circadian rhythm'; plural 'circadian rhythms' in science writing. Common verbs: disrupt, reset, regulate, throw off. 'Circadian' is only used before a noun: 'circadian cycle', 'circadian clock'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium shot of a woman opening bedroom curtains at sunrise, squinting as bright golden morning light floods in over an unmade bed, her phone face-down on the nightstand; warm natural dawn light contrasting with the cool dark room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɚˈkeɪdiən ˈrɪðm̩/"
       }
     },
     {
       "id": "16",
       "word": "puffy eyes",
       "chinese": "眼睛浮肿",
-      "ipa": "ˈpʌfi aɪz",
+      "ipa": "/ˌpʌfiˈjaɪz/",
       "image": "vocab/staying-up-late/16.webp",
       "analysis": {
-        "sense": "Eyes that look swollen and slightly bulging, usually after crying, allergies, or a night of too little sleep.",
-        "definition": "Swollen-looking eyes and eyelids — the morning-after look that gives away a late night.",
-        "examples": [
-          "She woke up with puffy eyes after crying during the movie.",
-          "Cold spoons can help reduce puffy eyes in the morning."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "puffy",
-            "pos": "adjective",
-            "chinese": "浮肿的；蓬松的"
-          },
-          {
-            "word": "puffiness",
-            "pos": "noun",
-            "chinese": "浮肿"
-          }
-        ],
-        "synonyms": [
-          "swollen eyes",
-          "bags under the eyes"
-        ],
-        "antonyms": [
-          "bright eyes",
-          "fresh eyes"
-        ],
-        "confusables": [
-          "dark circles"
-        ],
-        "history": "puffy 来自 puff（古英语 pyff，一股气），本义是『被气吹鼓起来』；puffy eyes 就是眼皮像被吹鼓了一样肿起来，18 世纪起用于形容哭后或睡醒的浮肿眼。",
-        "mnemonic": "puffy 是『被吹鼓起来』的样子：眼皮被熬夜熬得鼓鼓囊囊，就是 puffy eyes。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'puffy eyes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与美容话题高频；puffy 还能形容脸肿（puffy face）和蓬松的衣服袖子。"
-        },
+        "translation": "眼睛浮肿；眼皮肿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美容与健康内容里 puffy eyes 是标准说法。",
+          "explanation": "Yes — 'puffy eyes' is the everyday American way to describe swollen-looking eyes or eyelids, common in conversation and in skincare marketing.",
           "evidence": [
-            "美国护肤内容常写 how to get rid of puffy eyes",
-            "熬夜后的 morning puffy eyes"
+            "People say 'my eyes are so puffy this morning' or 'I woke up with puffy eyes'.",
+            "US beauty products advertise 'eye gel for puffiness' and 'de-puffing' eye patches.",
+            "'Bags under your eyes' is the near-synonym for the swollen area below the eyes."
           ]
         },
+        "terms": [
+          {
+            "term": "puffy eyes",
+            "chinese": "眼睛浮肿",
+            "ipa": "/ˌpʌfi ˈaɪz/",
+            "originalMeaning": "Eyes, especially eyelids and the skin below them, that look swollen, usually after crying, allergies, salty food or a night of too little sleep.",
+            "synonyms": [
+              "swollen eyes",
+              "bags under your eyes"
+            ],
+            "antonyms": [
+              "bright eyes"
+            ],
+            "examples": [
+              "I put cold spoons on my eyes to get rid of my puffy eyes before work.",
+              "Everyone could tell she'd been crying from her puffy eyes."
+            ],
+            "historicalEvolution": "'Puffy' comes from 'puff', an imitative word for a short blow of air, in Old English 'pyffan'; the adjective meaning swollen is recorded from the 17th century."
+          },
+          {
+            "term": "bags under your eyes",
+            "chinese": "眼袋",
+            "ipa": "/ˈbæɡz ˌʌndɚ jɚ ˈaɪz/",
+            "originalMeaning": "Slightly swollen, saggy skin below the eyes that makes a person look tired or older; informal and very common.",
+            "synonyms": [
+              "under-eye bags",
+              "puffy eyes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Three nights of bad sleep and I've got bags under my eyes.",
+              "No amount of concealer can hide the bags under your eyes after a red-eye flight."
+            ],
+            "historicalEvolution": "A figurative use of 'bag' for loose, pouch-like skin, recorded from the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpʌ fi ˈaɪz",
-          "fastIpa": "ˈpʌfi aɪz",
-          "notes": "puffy 的 pu 读 /pʌ/ 短促有力；eyes 读 /aɪz/，结尾是浊音 /z/ 不是 /s/。"
+          "slowIpa": "/ˈpʌf.i | ˈaɪz/",
+          "fastIpa": "/ˌpʌfiˈjaɪz/",
+          "carefulSpeakerGuide": "PUF-ee EYES, with the main accent on EYES. 'Puffy' has the vowel of 'cup' and a clear f made with the top teeth on the lower lip. 'Eyes' ends with a voiced z, not s.",
+          "fastSpeechFeatures": [
+            "A y glide links 'puffy' and 'eyes': puffy-YEYES.",
+            "The final z of eyes is lightly voiced at the end of a phrase."
+          ],
+          "intonationAndChunking": "I woke up with PUFfy EYES↘. Both words are accented, the stronger fall on EYES; contrast moves it: PUFfy eyes, not RED eyes.",
+          "keyDifference": "Use the vowel of 'cup' (PUF-ee, not 'poo-fee') and end eyes with z."
         },
-        "usageNotes": "puffy eyes 是『肿』，dark circles 是『黑』：熬夜的人常两个一起出现，但一个是浮肿、一个是眼下发黑，别混为一谈。"
+        "grammar": {
+          "structure": "Noun phrase: adjective + plural noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "puffy",
+              "explanation": "Gradable: puffier, puffiest, 'a little puffy'. Used before a noun ('puffy eyes', 'a puffy jacket') or after a linking verb ('My eyes look puffy'). Noun: puffiness. Verb phrase: 'de-puff' in beauty language."
+            },
+            {
+              "label": "Plural noun",
+              "excerpt": "eyes",
+              "explanation": "Plural because both eyes are usually affected: 'puffy eyes', 'my eyes are puffy'. With one eye, say 'a puffy eye' or 'my left eye is puffy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a sleepy young woman in a bathroom in the morning holding a cold spoon under one swollen, puffy eye, hair tied up, a toothbrush cup on the sink; soft cool daylight from a frosted window, realistic skin texture. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌpʌfiˈjaɪz/"
       }
     },
     {
       "id": "17",
       "word": "eyestrain",
       "chinese": "眼疲劳",
-      "ipa": "ˈaɪˌstreɪn",
+      "ipa": "/ˈaɪstreɪn/",
       "image": "vocab/staying-up-late/17.webp",
       "analysis": {
-        "sense": "Tired, sore, or aching eyes caused by using them intensely for a long time, especially on screens or while reading.",
-        "definition": "Eye fatigue from long screen time, reading, or driving — eyes feel dry, sore, and hard to focus.",
-        "examples": [
-          "Hours of coding gave him serious eyestrain.",
-          "Taking breaks helps prevent eyestrain when you work on a computer all day."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "strain",
-            "pos": "verb",
-            "chinese": "使疲劳；拉伤"
-          },
-          {
-            "word": "eye strain",
-            "pos": "noun",
-            "chinese": "眼疲劳（分写形式）"
-          }
-        ],
-        "synonyms": [
-          "eye fatigue",
-          "tired eyes"
-        ],
-        "antonyms": [
-          "rested eyes",
-          "20-20-20 rule"
-        ],
-        "confusables": [
-          "strain（普通拉伤义）"
-        ],
-        "history": "由 eye（眼睛）加 strain（源自拉丁语 stringere，拉紧）构成的复合词；strain 本义是『拉得太紧』，眼睛长时间紧盯屏幕就像被拉紧的弦，19 世纪阅读普及后 eyestrain 成为常见健康词。",
-        "mnemonic": "eye + strain（拉紧）：眼睛被屏幕『拉紧』了一整天，酸胀疲劳，就是 eyestrain。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about staying up late showing the English word 'eyestrain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，健康与办公话题高频；也可分写为 eye strain，两种写法都成立，本卡按海报的连写形式收录。"
-        },
+        "translation": "眼疲劳；视疲劳",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 结尾误写成 -trem，已按标准美式 ˈaɪˌstreɪn 订正（尾音是 /n/）。",
+          "explanation": "Yes — 'eyestrain' (also spelled 'eye strain') is standard American English for tired, sore eyes from long focusing, especially on screens; eye doctors also call it 'digital eye strain'.",
           "evidence": [
-            "美国眼科科普常写 digital eyestrain（数字眼疲劳）",
-            "护眼建议里的 the 20-20-20 rule for eyestrain"
+            "People say 'staring at my screen all day gives me eyestrain'.",
+            "Optometrists and glasses retailers market 'blue light glasses' for 'digital eye strain'.",
+            "The verb phrase 'strain your eyes' is even more common in conversation."
           ]
         },
+        "terms": [
+          {
+            "term": "eyestrain",
+            "chinese": "眼疲劳",
+            "ipa": "/ˈaɪˌstreɪn/",
+            "originalMeaning": "Tiredness, soreness or discomfort of the eyes caused by using them intensely for a long time, such as reading, driving or looking at screens.",
+            "synonyms": [
+              "eye fatigue",
+              "tired eyes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Turning down the screen brightness at night really helped my eyestrain.",
+              "Long drives in the dark always give me eyestrain."
+            ],
+            "historicalEvolution": "A compound of 'eye' and 'strain' (from Old French 'estreindre', to bind tight, from Latin 'stringere'). It is recorded from the late 19th century, when reading under artificial light was a common complaint."
+          },
+          {
+            "term": "strain your eyes",
+            "chinese": "使眼睛疲劳；费力看",
+            "ipa": "/ˈstreɪn jɚ ˈaɪz/",
+            "originalMeaning": "To tire or overwork your eyes, or to look very hard at something difficult to see.",
+            "synonyms": [
+              "squint",
+              "overwork your eyes"
+            ],
+            "antonyms": [
+              "rest your eyes"
+            ],
+            "examples": [
+              "Turn on a light; you'll strain your eyes reading in the dark.",
+              "I had to strain my eyes to read the tiny print on the receipt."
+            ],
+            "historicalEvolution": "'Strain' as a verb meaning to stretch or overexert dates from Middle English; with 'eyes' it has been a common collocation for centuries."
+          },
+          {
+            "term": "digital eye strain",
+            "chinese": "数码视疲劳",
+            "ipa": "/ˈdɪdʒətəl ˈaɪ ˌstreɪn/",
+            "originalMeaning": "Eye discomfort, dryness, blurred vision and headaches caused by long use of computers, phones and other screens; a term used by optometrists.",
+            "synonyms": [
+              "computer vision syndrome"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The 20-20-20 rule can help prevent digital eye strain.",
+              "My optometrist said my headaches were probably digital eye strain."
+            ],
+            "historicalEvolution": "Promoted by the American Optometric Association and the eyewear industry in the 2010s, replacing the earlier 'computer vision syndrome'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ ˌstreɪn",
-          "fastIpa": "ˈaɪˌstreɪn",
-          "notes": "strain 读 /streɪn/ 一拍收尾，结尾是 /n/ 不是 /m/；重音在第一音节 eye 上。"
+          "slowIpa": "/ˈaɪ.ˌstreɪn/",
+          "fastIpa": "/ˈaɪstreɪn/",
+          "carefulSpeakerGuide": "Two syllables: EYE-strain, main stress on EYE. Strain has a three-consonant cluster s-t-r with no vowels between, then the long a of 'rain' and a final n.",
+          "fastSpeechFeatures": [
+            "The t in str is pronounced with the tongue pulled back, sounding close to 'shtrain' for many speakers.",
+            "The t after s is not aspirated: s-train, not s-thrain."
+          ],
+          "intonationAndChunking": "Screens give me EYEstrain↘. In 'digital eye strain', the main accent is on DIGital or EYE depending on contrast.",
+          "keyDifference": "Say str as one cluster ('strain', not 'si-train' or 'su-train') and stress EYE."
         },
-        "usageNotes": "eyestrain 是眼睛用过度的疲劳感，不是视力下降本身；长时间看屏幕引起的在美国健康写作里常称 digital eyestrain。"
+        "grammar": {
+          "structure": "Uncountable noun (compound)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "eyestrain",
+              "explanation": "No 'a' or plural: 'cause eyestrain', 'reduce eyestrain', 'suffer from eyestrain'. Spelled as one word or two ('eye strain'); both are standard in American English. The verb pattern is 'strain your eyes'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: medium close-up of a man at a computer late at night, glasses pushed up on his forehead, rubbing his closed eyes with his fingers, the monitor's bright glow on his face in an otherwise dark home office; cool screen light and a faint warm desk lamp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaɪstreɪn/"
       }
     }
   ]

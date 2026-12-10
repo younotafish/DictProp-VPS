@@ -12,1301 +12,1722 @@
       "id": "01",
       "word": "bumpy",
       "chinese": "凹凸不平的",
-      "ipa": "ˈbʌmpi",
+      "ipa": "/ˈbʌmpi/",
       "image": "vocab/sense-of-touch/01.webp",
       "analysis": {
-        "sense": "Covered with small raised bumps and dips, so the surface does not feel flat or even under your hand.",
-        "definition": "Having a surface with many small lumps and uneven spots; the opposite of smooth, like a gravel road or a cobblestone street.",
-        "examples": [
-          "The bumpy road made the whole car shake.",
-          "Her skin felt bumpy after the allergic reaction."
-        ],
-        "forms": [
-          "bumpier",
-          "bumpiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "bump",
-            "pos": "noun",
-            "chinese": "隆起；肿块"
-          },
-          {
-            "word": "bump",
-            "pos": "verb",
-            "chinese": "碰撞；颠簸"
-          }
-        ],
-        "synonyms": [
-          "uneven",
-          "lumpy",
-          "rough"
-        ],
-        "antonyms": [
-          "smooth",
-          "flat",
-          "even"
-        ],
-        "confusables": [
-          "lumpy"
-        ],
-        "history": "源自 bump（隆起、碰撞，本是拟声词，模仿重物撞击的闷响）加 -y；bump 先指鼓起的包，后来 bumpy 专指表面一包一包、坐车走路都颠的触感。",
-        "mnemonic": "bumpy 里有个 bump（鼓包）：手摸过去一包一包、车开过去一颠一颠，就是 bumpy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Bumpy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "形容路况和皮肤触感的日常词，美国人说 a bumpy ride 还引申为『一波三折的经历』。"
-        },
+        "translation": "凹凸不平的；颠簸的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 a bumpy ride 是高频说法，字面与引申义都常用。",
+          "explanation": "Yes — 'bumpy' is the everyday American word for a surface with lumps or for a ride that jolts; it is also common figuratively for a period with problems.",
           "evidence": [
-            "美国人常说 a bumpy flight / a bumpy road",
-            "引申说法 a bumpy ride 表示过程不顺"
+            "Pilots announce 'it may get a little bumpy' before turbulence.",
+            "People describe skin, roads, and textured walls as 'bumpy'; 'a bumpy rash' is common in doctor's-office talk.",
+            "'A bumpy start' and 'a bumpy road ahead' are frequent in news and business writing."
           ]
         },
+        "terms": [
+          {
+            "term": "bumpy",
+            "chinese": "凹凸不平的；颠簸的",
+            "ipa": "/ˈbʌmpi/",
+            "originalMeaning": "Having a surface covered with small raised lumps and dips, so it feels uneven under the hand or jolts a vehicle moving over it. Informal-neutral.",
+            "synonyms": [
+              "uneven",
+              "lumpy",
+              "rough"
+            ],
+            "antonyms": [
+              "smooth",
+              "even",
+              "flat"
+            ],
+            "examples": [
+              "The back road to the cabin is so bumpy that my coffee spilled twice.",
+              "Her arms got red and bumpy after she touched the poison ivy."
+            ],
+            "historicalEvolution": "Formed from 'bump' plus the adjective suffix '-y' in the 1800s. 'Bump' itself, from the 1500s, probably imitates the sound of a dull blow."
+          },
+          {
+            "term": "bumpy ride",
+            "chinese": "颠簸的旅程；坎坷的经历",
+            "ipa": "/ˈbʌmpi ˈraɪd/",
+            "originalMeaning": "Literally a journey with jolts and shaking; figuratively a period full of difficulties or sudden ups and downs, as in markets or a project.",
+            "synonyms": [
+              "rocky road",
+              "rough ride",
+              "roller coaster"
+            ],
+            "antonyms": [
+              "smooth sailing",
+              "smooth ride"
+            ],
+            "examples": [
+              "Buckle up; the pilot says it's going to be a bumpy ride over the mountains.",
+              "Investors are in for a bumpy ride if interest rates keep climbing."
+            ],
+            "historicalEvolution": "The figurative use was popularized by Bette Davis's line 'Fasten your seatbelts, it's going to be a bumpy night' in the 1950 film 'All About Eve'; 'bumpy ride' is now a stock phrase in news writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌm pi",
-          "fastIpa": "ˈbʌmpi",
-          "notes": "重音在第一音节；bump 的 p 要送气到位，-y 读轻快的 /i/。"
+          "slowIpa": "/ˈbʌm.pi/",
+          "fastIpa": "/ˈbʌmpi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: BUM-pee. The vowel is the short 'uh' of 'cup'. Close the lips for m and keep them closed into p, then release.",
+          "fastSpeechFeatures": [
+            "The m and p share one lip closure: /mp/ with no vowel between.",
+            "In 'bumpy ride' the final 'ee' links smoothly into the r."
+          ],
+          "intonationAndChunking": "Alone: BUMpy↘. In 'a bumpy RIDE' the noun takes the main stress.",
+          "keyDifference": "Use 'uh', not 'ah' or 'oo', and do not insert a vowel between m and p."
         },
-        "usageNotes": "bumpy 的反义是 smooth；说路不平最自然的搭配是 a bumpy road / a bumpy ride，引申指事情不顺时也用它。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "bumpy",
+              "explanation": "Comparative 'bumpier', superlative 'bumpiest' (y changes to i). Used before nouns ('a bumpy road') and after linking verbs ('The flight got bumpy'). Noun: 'bump'; adverb 'bumpily' is rare."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pickup truck jolts along a rutted gravel country road full of potholes and bumps, dust kicking up behind the tires; wide shot from a low angle at roadside, bright midday sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌmpi/"
       }
     },
     {
       "id": "02",
       "word": "smooth",
       "chinese": "光滑的",
-      "ipa": "smuð",
+      "ipa": "/smuð/",
       "image": "vocab/sense-of-touch/02.webp",
       "analysis": {
-        "sense": "Even and flat to the touch, with no bumps, roughness, or friction when your hand slides over it.",
-        "definition": "Having a perfectly even surface that feels pleasant to touch; also used for things that go without problems, like a smooth flight.",
-        "examples": [
-          "The baby's skin is so smooth.",
-          "Run your hand over the table — it's perfectly smooth."
-        ],
-        "forms": [
-          "smoother",
-          "smoothest"
-        ],
-        "wordFamily": [
-          {
-            "word": "smooth",
-            "pos": "verb",
-            "chinese": "抹平；使光滑"
-          },
-          {
-            "word": "smoothly",
-            "pos": "adverb",
-            "chinese": "顺利地；平稳地"
-          },
-          {
-            "word": "smoothness",
-            "pos": "noun",
-            "chinese": "光滑；顺滑"
-          }
-        ],
-        "synonyms": [
-          "silky",
-          "sleek",
-          "even"
-        ],
-        "antonyms": [
-          "rough",
-          "bumpy",
-          "coarse"
-        ],
-        "confusables": [
-          "soothe"
-        ],
-        "history": "源自古英语 smoth（光滑的、平坦的），与古高地德语同源；本义就是表面平得没有阻力，后来才引申出『顺利、平稳』的一系列用法。",
-        "mnemonic": "smooth 的 th 是浊音：手掌一滑到底、毫无阻力，就像这个音一送到底不断开。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Smooth' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的触感词之一，口语书面都高频；smooth 还常引申指顺利（a smooth trip）和圆滑（a smooth talker）。"
-        },
+        "translation": "光滑的；平滑的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [smu:ð] 带英式长音记号，本卡按美式 smuð 收录（不拖长）。",
+          "explanation": "Yes — 'smooth' is the basic everyday word for an even surface with no bumps, and Americans use it very widely for drinks, voices, processes, and smooth-talking people.",
           "evidence": [
-            "美国人夸皮肤常说 smooth skin",
-            "固定搭配 smooth surface / smooth ride"
+            "Skin-care and razor ads promise 'smooth skin'; peanut butter comes 'creamy' or 'smooth' versus 'crunchy'.",
+            "'Smooth sailing' and 'a smooth transition' are frequent in workplace talk.",
+            "Slang 'smooth' for a suave person ('He's so smooth') is common and current."
           ]
         },
+        "terms": [
+          {
+            "term": "smooth",
+            "chinese": "光滑的；平滑的",
+            "ipa": "/smuð/",
+            "originalMeaning": "Having an even, regular surface with no lumps, bumps, or roughness, so a hand slides over it easily. Neutral.",
+            "synonyms": [
+              "even",
+              "sleek",
+              "silky",
+              "polished"
+            ],
+            "antonyms": [
+              "rough",
+              "bumpy",
+              "coarse"
+            ],
+            "examples": [
+              "Sand the table until the wood feels completely smooth.",
+              "The river stones were worn smooth by the current."
+            ],
+            "historicalEvolution": "From Old English 'smoth', of uncertain further origin. Figurative senses such as pleasant, easy, and suave developed from the Middle Ages on."
+          },
+          {
+            "term": "smooth sailing",
+            "chinese": "一帆风顺",
+            "ipa": "/ˈsmuð ˈseɪlɪŋ/",
+            "originalMeaning": "A situation or process that goes easily without problems; from calm-water sailing. 'Plain sailing' is the British form.",
+            "synonyms": [
+              "clear sailing",
+              "a breeze",
+              "easy going"
+            ],
+            "antonyms": [
+              "a bumpy ride",
+              "rough going"
+            ],
+            "examples": [
+              "Once we got past the security line, it was smooth sailing.",
+              "Don't expect smooth sailing for the first month at a new job."
+            ],
+            "historicalEvolution": "A nautical metaphor; 'smooth sailing' became the usual American form in the 20th century, while British English kept 'plain sailing'."
+          },
+          {
+            "term": "smooth out",
+            "chinese": "抚平；消除",
+            "ipa": "/ˈsmuð ˈaʊt/",
+            "originalMeaning": "To make a surface flat by pressing or rubbing out wrinkles and bumps; figuratively, to remove small problems or differences.",
+            "synonyms": [
+              "flatten",
+              "iron out",
+              "even out"
+            ],
+            "antonyms": [
+              "crumple",
+              "wrinkle"
+            ],
+            "examples": [
+              "She smoothed out the tablecloth before the guests arrived.",
+              "We still need to smooth out a few details in the contract."
+            ],
+            "historicalEvolution": "A phrasal verb from the verb 'smooth' plus 'out' (completely, evenly); the figurative sense of resolving difficulties is common from the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "s m u ð",
-          "fastIpa": "smuð",
-          "notes": "单音节；结尾 th 是浊音 /ð/，舌尖轻触上齿、声带振动，别读成 /θ/ 或 /s/。"
+          "slowIpa": "/smuð/",
+          "fastIpa": "/smuð/",
+          "carefulSpeakerGuide": "One syllable: SMOOTH. Start s-m together with no vowel between, use a long 'oo', and end with the voiced 'th' of 'this', tongue tip lightly between the teeth with the voice on.",
+          "fastSpeechFeatures": [
+            "The final /ð/ is voiced; before a vowel it links: 'smooth out' sounds like 'smoo-thout'.",
+            "Before a consonant the /ð/ is short but still voiced, not replaced by z or d."
+          ],
+          "intonationAndChunking": "In 'smooth SAILing' the noun takes the stress; in 'smooth it OUT' the particle carries it.",
+          "keyDifference": "End with voiced /ð/, not s, z, or a voiceless 'th'; Chinese speakers often say 'smooz' or 'smoos'."
         },
-        "usageNotes": "⚠️ 海报标音带长音记号且 th 容易被误读，本卡按美式 smuð 收录。smooth 与 rough 是触感里最基础的一对反义词；夸丝绸般顺滑时可升级用 silky。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "smooth",
+              "explanation": "Comparative 'smoother', superlative 'smoothest'. Attributive ('a smooth surface') and predicative ('It feels smooth'). Adverb 'smoothly' ('The meeting went smoothly'). Noun 'smoothness'. Also a regular verb: 'smooth', 'smoothed', 'smoothing'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woodworker runs her palm across a freshly sanded, flawless maple tabletop in a sunlit workshop, fine sawdust on the bench; close-up of the hand gliding over the wood, soft side light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/smuð/"
       }
     },
     {
       "id": "03",
       "word": "rough",
       "chinese": "粗糙的",
-      "ipa": "rʌf",
+      "ipa": "/rʌf/",
       "image": "vocab/sense-of-touch/03.webp",
       "analysis": {
-        "sense": "Having an uneven, coarse surface that feels scratchy or harsh when you touch or rub it.",
-        "definition": "Not smooth; having a surface with coarse texture, like sandpaper, tree bark, or unshaven skin; also used for hard or difficult situations.",
-        "examples": [
-          "The tree bark feels rough to the touch.",
-          "His hands are rough from years of manual work."
-        ],
-        "forms": [
-          "rougher",
-          "roughest"
-        ],
-        "wordFamily": [
-          {
-            "word": "roughly",
-            "pos": "adverb",
-            "chinese": "大约；粗略地"
-          },
-          {
-            "word": "roughness",
-            "pos": "noun",
-            "chinese": "粗糙"
-          }
-        ],
-        "synonyms": [
-          "coarse",
-          "scratchy",
-          "uneven"
-        ],
-        "antonyms": [
-          "smooth",
-          "silky",
-          "soft"
-        ],
-        "confusables": [
-          "tough"
-        ],
-        "history": "源自古英语 ruh（粗糙的、毛茸茸的），本义是表面带毛刺、不平整；从触感出发，后来引申出『粗略的』（a rough estimate）和『艰难的』（a rough day）。",
-        "mnemonic": "rough 的 ough 读 ʌf：想象砂纸擦过手心的『呲啦』感，短促又带摩擦，就是这个音。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Rough' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词，触感义最基本；a rough day、roughly（大约）都是它引申出去的常用义。"
-        },
+        "translation": "粗糙的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法中 r 卷舌明显，ʌ 短促。",
+          "explanation": "Yes — 'rough' is the basic American word for a coarse, uneven surface, and it is just as common figuratively for a hard time or a tough place.",
           "evidence": [
-            "美国人常说 rough hands / a rough surface",
-            "引申高频词 roughly 表示『大约』"
+            "People say 'my hands are so rough' in winter and buy lotion for 'rough, dry skin'.",
+            "'I had a rough day' and 'a rough patch' are extremely common in everyday conversation.",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "rough",
+            "chinese": "粗糙的",
+            "ipa": "/rʌf/",
+            "originalMeaning": "Having an uneven, coarse surface that feels scratchy or harsh when touched, like sandpaper or bark. Neutral; figuratively, difficult or unpleasant.",
+            "synonyms": [
+              "coarse",
+              "scratchy",
+              "uneven"
+            ],
+            "antonyms": [
+              "smooth",
+              "soft",
+              "silky"
+            ],
+            "examples": [
+              "His hands were rough from years of construction work.",
+              "This towel is so rough it feels like sandpaper."
+            ],
+            "historicalEvolution": "From Old English 'ruh', related to Dutch 'ruig'. The spelling '-gh' once stood for a throat sound that later became f. Figurative senses such as violent or harsh date from the Middle Ages."
+          },
+          {
+            "term": "rough patch",
+            "chinese": "艰难时期",
+            "ipa": "/ˈrʌf ˈpætʃ/",
+            "originalMeaning": "A temporary period of difficulty, especially in a relationship, career, or business.",
+            "synonyms": [
+              "hard time",
+              "bad stretch",
+              "difficult period"
+            ],
+            "antonyms": [
+              "good run",
+              "winning streak"
+            ],
+            "examples": [
+              "They went through a rough patch after the baby was born, but they're doing great now.",
+              "The company hit a rough patch when its biggest client left."
+            ],
+            "historicalEvolution": "Originally a stretch of rough ground or water; the figurative sense of a difficult period is common from the mid-20th century."
+          },
+          {
+            "term": "rough around the edges",
+            "chinese": "略显粗糙；不够精致",
+            "ipa": "/ˈrʌf əˌraʊnd ði ˈɛdʒɪz/",
+            "originalMeaning": "Basically good but unpolished or lacking refinement; said of people, work, or places. Usually mild and affectionate.",
+            "synonyms": [
+              "unpolished",
+              "unrefined",
+              "a bit raw"
+            ],
+            "antonyms": [
+              "polished",
+              "refined"
+            ],
+            "examples": [
+              "He's a little rough around the edges, but he's the most loyal friend I have.",
+              "The demo is still rough around the edges, but the idea is clear."
+            ],
+            "historicalEvolution": "A metaphor from unfinished carpentry or stonework whose edges have not been smoothed; it became a common idiom in 20th-century American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "r ʌ f",
-          "fastIpa": "rʌf",
-          "notes": "单音节；拼写 ough 只读 /ʌf/，别按字母猜成『肉夫』；开头 r 卷舌到位。"
+          "slowIpa": "/rʌf/",
+          "fastIpa": "/rʌf/",
+          "carefulSpeakerGuide": "One syllable: RUF. Start with American r (lips slightly rounded, tongue not touching the roof), use the short 'uh' of 'cup', end with f (top teeth on lower lip). The 'ough' spelling is pronounced 'uff'.",
+          "fastSpeechFeatures": [
+            "Before a vowel the f links: 'rough around' sounds like 'ruh-faround'.",
+            "In 'rough patch' the f runs straight into p with no vowel between."
+          ],
+          "intonationAndChunking": "In 'a rough PATCH' and 'a rough DAY' the noun takes the stress; in 'It's ROUGH' the adjective carries the fall.",
+          "keyDifference": "Say 'ruff' with r, not 'luff', and do not read 'ough' as 'oo' or 'ow'."
         },
-        "usageNotes": "rough 与 tough 拼写像、读音不同（rʌf vs tʌf）：rough 是表面粗糙，tough 是硬韧难嚼/艰难，别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "rough",
+              "explanation": "Comparative 'rougher', superlative 'roughest'. Attributive ('rough skin') and predicative ('It feels rough'). Adverb 'roughly' (also 'approximately'). Noun 'roughness'. 'Rough to the touch' is a common pattern."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of an older construction worker's weathered, calloused hand resting on a rough brick wall, the coarse texture of both clearly visible; macro-style close shot, low raking afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rʌf/"
       }
     },
     {
       "id": "04",
       "word": "soft",
       "chinese": "柔软的",
-      "ipa": "sɔft",
+      "ipa": "/sɔf/",
       "image": "vocab/sense-of-touch/04.webp",
       "analysis": {
-        "sense": "Easy to press or squeeze, giving way gently under your fingers instead of pushing back; the opposite of hard.",
-        "definition": "Not hard or firm; pleasant and gentle to touch, like a pillow, a sponge, or a baby blanket; also used for gentle sounds and light.",
-        "examples": [
-          "This pillow is soft and comfortable.",
-          "The kitten's fur is incredibly soft."
-        ],
-        "forms": [
-          "softer",
-          "softest"
-        ],
-        "wordFamily": [
-          {
-            "word": "soften",
-            "pos": "verb",
-            "chinese": "使变软；软化"
-          },
-          {
-            "word": "softness",
-            "pos": "noun",
-            "chinese": "柔软"
-          },
-          {
-            "word": "softly",
-            "pos": "adverb",
-            "chinese": "轻柔地"
-          }
-        ],
-        "synonyms": [
-          "gentle",
-          "squishy",
-          "plush"
-        ],
-        "antonyms": [
-          "hard",
-          "firm",
-          "rigid"
-        ],
-        "confusables": [
-          "tender"
-        ],
-        "history": "源自古英语 softe，本义是『舒适的、令人愉快的』，源自原始日耳曼语，与德语 sanft 同源；它先形容感觉舒服，后来定型为质地上的『不硬、柔软』。",
-        "mnemonic": "soft 的 s 像指尖按进棉花糖：轻轻一按就陷下去，松开又慢慢弹回来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Soft' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的触感词，日常口语高频；soft drink（汽水）、soft serve（软冰淇淋）都是固定说法里的 soft。"
-        },
+        "translation": "柔软的；软的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音用了不规范的 ö 字符，本卡按美式 sɔft 收录。",
+          "explanation": "Yes — 'soft' is the basic American word for something that gives under pressure or feels gentle to touch; Americans also use 'soft' for gentle sounds, drinks without alcohol, and a 'soft' launch.",
           "evidence": [
-            "美国人常说 soft pillow / soft skin",
-            "固定说法 soft serve ice cream"
+            "Product ads stress 'soft' towels, toilet paper, and blankets; 'super soft' is a common label.",
+            "'Soft drink' is standard US English for soda.",
+            "'Soft to the touch' is a stock phrase in product descriptions."
           ]
         },
+        "terms": [
+          {
+            "term": "soft",
+            "chinese": "柔软的；软的",
+            "ipa": "/sɔft/",
+            "originalMeaning": "Giving way easily when pressed and pleasant and gentle to touch, not hard or rough. Neutral.",
+            "synonyms": [
+              "squishy",
+              "plush",
+              "cushiony",
+              "tender"
+            ],
+            "antonyms": [
+              "hard",
+              "firm",
+              "rough"
+            ],
+            "examples": [
+              "This hotel pillow is way too soft for me.",
+              "The puppy's ears are unbelievably soft."
+            ],
+            "historicalEvolution": "From Old English 'softe', 'gentle, agreeable', related to German 'sanft'. The physical sense of yielding to pressure became central in Middle English."
+          },
+          {
+            "term": "soft to the touch",
+            "chinese": "摸起来柔软",
+            "ipa": "/ˈsɔft tə ðə ˈtʌtʃ/",
+            "originalMeaning": "Feeling soft when handled; a fixed phrase common in product descriptions and recipes ('bake until the centers are soft to the touch').",
+            "synonyms": [
+              "soft to the feel",
+              "silky to the touch"
+            ],
+            "antonyms": [
+              "rough to the touch",
+              "hard to the touch"
+            ],
+            "examples": [
+              "The new fleece is warm and soft to the touch.",
+              "Take the cookies out while the middles are still soft to the touch."
+            ],
+            "historicalEvolution": "Follows the English pattern 'adjective + to the touch', recorded from the 1600s; it is now standard in marketing copy."
+          },
+          {
+            "term": "have a soft spot for",
+            "chinese": "对……情有独钟",
+            "ipa": "/ˈhæv ə ˈsɔft ˌspɑt fɚ/",
+            "originalMeaning": "To feel special fondness or affection for someone or something, often unreasonably.",
+            "synonyms": [
+              "be fond of",
+              "have a weakness for"
+            ],
+            "antonyms": [
+              "can't stand",
+              "have no time for"
+            ],
+            "examples": [
+              "My dad has a soft spot for old Westerns.",
+              "She's tough on everyone, but she has a soft spot for the new interns."
+            ],
+            "historicalEvolution": "'Soft spot' for a tender, vulnerable point is recorded from the 1800s; the sense of fondness grew from it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "s ɔ f t",
-          "fastIpa": "sɔft",
-          "notes": "单音节；ɔ 是开口『奥』音，美式不拖成长音；结尾 ft 连读，t 轻收即可。"
+          "slowIpa": "/sɔft/",
+          "fastIpa": "/sɔf/",
+          "carefulSpeakerGuide": "One syllable: SOFT. Use the open 'aw' vowel (many Americans say 'ah' instead), then f and t together. Do not add a vowel after the t.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped before a consonant: 'sof' drink', 'sof' spot'.",
+            "With the cot-caught merger many Americans say /sɑft/."
+          ],
+          "intonationAndChunking": "In 'soft to the TOUCH' the final noun takes the main stress; in 'a SOFT spot' the adjective is stressed because the phrase is a fixed compound.",
+          "keyDifference": "Keep the f-t cluster without an extra vowel; Chinese speakers often say 'sof-tuh' or drop the f."
         },
-        "usageNotes": "⚠️ 海报标音字符不规范（ö），本卡已按美式 sɔft 重标。本条是触感语境的 soft（枕头、毛发、皮肤的柔软）；《味道与质地》主题另有一条 soft，专指食物口感的软，两条语境不同，不要互相替换。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "soft",
+              "explanation": "Comparative 'softer', superlative 'softest'. Attributive and predicative. Verb 'soften' ('soften the butter'), adverb 'softly', noun 'softness'. Pattern: 'soft to the touch', 'soft on someone' (lenient)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young child presses her cheek against a fluffy white blanket on a bed, eyes closed and smiling; close-up, warm soft window light, shallow depth of field emphasizing the plush texture. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɔf/"
       }
     },
     {
       "id": "05",
       "word": "plastic",
       "chinese": "塑料的",
-      "ipa": "ˈplæstɪk",
+      "ipa": "/ˈplæstɪk/",
       "image": "vocab/sense-of-touch/05.webp",
       "analysis": {
-        "sense": "Made of plastic, or feeling like plastic — smooth, light, and artificial, with a slightly cheap, synthetic touch.",
-        "definition": "Describing something made of the synthetic material plastic, or a surface that has that smooth, artificial, molded feel.",
-        "examples": [
-          "The toy is made of cheap plastic material.",
-          "The fake leather feels like plastic."
-        ],
-        "forms": [
-          "plastics"
-        ],
-        "wordFamily": [
-          {
-            "word": "plastic",
-            "pos": "noun",
-            "chinese": "塑料"
-          },
-          {
-            "word": "plasticity",
-            "pos": "noun",
-            "chinese": "可塑性"
-          }
-        ],
-        "synonyms": [
-          "synthetic",
-          "artificial",
-          "molded"
-        ],
-        "antonyms": [
-          "natural",
-          "genuine",
-          "real"
-        ],
-        "confusables": [
-          "elastic"
-        ],
-        "history": "源自希腊语 plastikos（可塑造的），来自 plassein（捏塑）；本义是『能被捏成形』，20 世纪合成材料普及后，plastic 定型为『塑料』及其质感形容词。",
-        "mnemonic": "plastic 的根是『可捏塑』：像橡皮泥一样被模具压成形、表面滑溜溜的合成感，就是 plastic 的触感。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Plastic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词，名词形容词同形；美式口语里 plastic 还引申指『假、不真诚』（a plastic smile）。"
-        },
+        "translation": "塑料的；有塑料感的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报第二音节标作 i，本卡按标准美式 ˈplæstɪk 收录（ɪ）。",
+          "explanation": "Yes — Americans use 'plastic' as an adjective for things made of plastic, but to describe the cheap, artificial feel of a surface they usually say 'plasticky' or 'feels cheap'.",
           "evidence": [
-            "美国人常说 plastic bag / plastic bottle",
-            "引申说法 plastic smile 表示假笑"
+            "Product reviews say 'the case feels plasticky' or 'cheap plastic feel'.",
+            "'Plastic' before a noun is neutral: 'plastic bag', 'plastic wrap', 'plastic cup'.",
+            "Figuratively 'plastic' means fake ('a plastic smile'), and in slang 'plastic' means credit cards ('Do you take plastic?')."
           ]
         },
+        "terms": [
+          {
+            "term": "plastic",
+            "chinese": "塑料的；有塑料感的",
+            "ipa": "/ˈplæstɪk/",
+            "originalMeaning": "Made of plastic, or having the smooth, light, artificial feel of plastic; figuratively, fake or insincere. Neutral as a material word.",
+            "synonyms": [
+              "synthetic",
+              "artificial",
+              "plasticky"
+            ],
+            "antonyms": [
+              "natural",
+              "genuine"
+            ],
+            "examples": [
+              "The steering wheel looks like leather, but it's actually hard plastic.",
+              "Bring your own bags; the store charges ten cents for plastic ones."
+            ],
+            "historicalEvolution": "From Greek 'plastikos', 'fit for molding', via Latin. In English it first meant 'capable of being shaped' (1600s); the synthetic material sense dates from the early 1900s with Bakelite."
+          },
+          {
+            "term": "plasticky",
+            "chinese": "塑料感强的；廉价的",
+            "ipa": "/ˈplæstɪki/",
+            "originalMeaning": "Informal: looking, feeling, or tasting like cheap plastic; almost always negative, used in reviews of products, food, and finishes.",
+            "synonyms": [
+              "cheap-feeling",
+              "flimsy",
+              "artificial"
+            ],
+            "antonyms": [
+              "high-quality",
+              "solid",
+              "premium"
+            ],
+            "examples": [
+              "The phone is fast, but the back feels kind of plasticky.",
+              "That cheese has a weird, plasticky texture."
+            ],
+            "historicalEvolution": "Formed from 'plastic' plus '-y' in the mid-20th century; it spread with consumer product reviews in the internet era."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈplæs tɪk",
-          "fastIpa": "ˈplæstɪk",
-          "notes": "重音在第一音节；第二音节 tic 读 /tɪk/ 短促，别读成『提克』的长音。"
+          "slowIpa": "/ˈplæs.tɪk/",
+          "fastIpa": "/ˈplæstɪk/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: PLAS-tik. Start pl together with no vowel between, use the open 'a' of 'cat', and end with a short 'ih' and a clear k.",
+          "fastSpeechFeatures": [
+            "After s the t is unaspirated: it sounds close to 'PLAS-dik'.",
+            "The final k is often unreleased before a consonant: 'plastic bag'."
+          ],
+          "intonationAndChunking": "In 'a plastic BAG' the noun is stressed; in 'It feels PLAStic' the adjective takes the fall.",
+          "keyDifference": "Do not insert a vowel in 'pl' ('pu-las-tik'), and open the mouth for the 'a' of 'cat'."
         },
-        "usageNotes": "⚠️ 海报标音第二音节不准，本卡已重标。注意 plastic 作触感形容词时常带一点贬义：摸起来假、廉价，和真材实料相对。"
+        "grammar": {
+          "structure": "Adjective (mostly non-gradable); also a noun",
+          "points": [
+            {
+              "label": "Classifying adjective",
+              "excerpt": "plastic",
+              "explanation": "Usually before a noun to name the material: 'a plastic chair', 'plastic wrap'. Not normally graded ('very plastic' is odd) except in the figurative 'fake' sense. For texture use 'plasticky' or 'feels like plastic'. As a noun it is uncountable ('made of plastic'), with 'plastics' for kinds."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shopper in an electronics store squeezes a cheap glossy plastic phone case between her fingers with a skeptical expression, shelves softly blurred behind; medium close-up, bright even store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈplæstɪk/"
       }
     },
     {
       "id": "06",
       "word": "hard",
       "chinese": "坚硬的",
-      "ipa": "hɑrd",
+      "ipa": "/hɑrd/",
       "image": "vocab/sense-of-touch/06.webp",
       "analysis": {
-        "sense": "Firm and solid to the touch; it does not give way or change shape when you press on it.",
-        "definition": "Solid and firm, resisting pressure, like rock, metal, or a hardcover book; the basic opposite of soft, and also used for 'difficult.'",
-        "examples": [
-          "The floor is too hard to sleep on.",
-          "This bread has gone hard overnight."
-        ],
-        "forms": [
-          "harder",
-          "hardest"
-        ],
-        "wordFamily": [
-          {
-            "word": "harden",
-            "pos": "verb",
-            "chinese": "变硬；使坚硬"
-          },
-          {
-            "word": "hardness",
-            "pos": "noun",
-            "chinese": "硬度"
-          }
-        ],
-        "synonyms": [
-          "firm",
-          "solid",
-          "rigid"
-        ],
-        "antonyms": [
-          "soft",
-          "spongy",
-          "flexible"
-        ],
-        "confusables": [
-          "card"
-        ],
-        "history": "源自古英语 heard（坚硬的、坚强的），源自原始日耳曼语 *harduz；从质地上的硬，引申出『用力的』（work hard）和『困难的』（a hard problem）等核心义。",
-        "mnemonic": "hard 的 r 要卷舌：像敲一块石头，声音短促结实、一点不让步，就是 hard 的质地和读音。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Hard' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的触感词之一；注意 hard 作副词是『努力地』，别和 hardly（几乎不）混淆。"
-        },
+        "translation": "坚硬的；硬的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [hɑ:d] 是英式无 r 读法，本卡按美式 hɑrd 收录。",
+          "explanation": "Yes — 'hard' is the basic everyday word for something firm that does not give under pressure; it is equally common for 'difficult'.",
           "evidence": [
-            "美国人常说 hard surface / hard as a rock",
-            "hard 和 soft 是触感最基础的反义对"
+            "People say 'this bed is too hard' or 'the bread's gone hard'.",
+            "'Hard' and 'soft' are the standard pair in everyday description, like 'hard-boiled eggs' and 'hardwood floors'.",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "hard",
+            "chinese": "坚硬的；硬的",
+            "ipa": "/hɑrd/",
+            "originalMeaning": "Firm and solid to the touch, not giving way or changing shape when pressed. Neutral; also very common for 'difficult'.",
+            "synonyms": [
+              "firm",
+              "solid",
+              "rigid",
+              "stiff"
+            ],
+            "antonyms": [
+              "soft",
+              "tender"
+            ],
+            "examples": [
+              "Sitting on these hard plastic chairs for three hours killed my back.",
+              "Leave the bread out overnight and it'll be hard by morning."
+            ],
+            "historicalEvolution": "From Old English 'heard', related to German 'hart'. The 'difficult' sense developed alongside the physical one in Old and Middle English."
+          },
+          {
+            "term": "hard as a rock",
+            "chinese": "坚硬如石",
+            "ipa": "/ˈhɑrd əz ə ˈrɑk/",
+            "originalMeaning": "Extremely hard; an informal simile used for food, ground, muscles, or furniture. 'Rock-hard' is the compound form.",
+            "synonyms": [
+              "rock-hard",
+              "rock solid",
+              "hard as stone"
+            ],
+            "antonyms": [
+              "soft as butter",
+              "mushy"
+            ],
+            "examples": [
+              "These leftover bagels are hard as a rock.",
+              "After the freeze, the ground was hard as a rock and we couldn't dig."
+            ],
+            "historicalEvolution": "Similes of hardness with stone go back to Old English; 'hard as a rock' is the usual modern American form."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "h ɑ r d",
-          "fastIpa": "hɑrd",
-          "notes": "单音节；美式读法带卷舌 r 音 /ɑr/，别学英式读成无 r 的 [hɑ:d]。"
+          "slowIpa": "/hɑrd/",
+          "fastIpa": "/hɑrd/",
+          "carefulSpeakerGuide": "One syllable: HARD. Breathe a clear h, use the open 'ah' vowel, add a full American r, and finish with a d. Do not let it sound like 'had' or 'hod'.",
+          "fastSpeechFeatures": [
+            "Before a vowel the d links: 'hard as a rock' sounds like 'har-dasa-rock'.",
+            "The final d is often unreleased before a consonant: 'hard bread'."
+          ],
+          "intonationAndChunking": "In 'hard as a ROCK' the final noun takes the main stress; in 'It's too HARD' the adjective carries the fall.",
+          "keyDifference": "Pronounce the r and finish with a voiced d; Chinese speakers often say 'hah' with no r or a final t."
         },
-        "usageNotes": "⚠️ 海报标音为英式读法，已按美式重标。hard 既是 soft 的反义，也是 rigid 的近亲：hard 强调压不下去，rigid 强调弯不动。"
+        "grammar": {
+          "structure": "Adjective (gradable); also an adverb",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "hard",
+              "explanation": "Comparative 'harder', superlative 'hardest'. Attributive and predicative. Verb 'harden', noun 'hardness'. 'Hard' is also an adverb ('work hard'); 'hardly' means 'barely', not 'in a hard way'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man tries to bite a stale bagel at a kitchen counter and winces because it is rock hard, other dried-out bagels in a paper bag beside him; medium close-up, natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɑrd/"
       }
     },
     {
       "id": "07",
       "word": "woolly",
       "chinese": "羊毛般的",
-      "ipa": "ˈwʊli",
+      "ipa": "/ˈwʊli/",
       "image": "vocab/sense-of-touch/07.webp",
       "analysis": {
-        "sense": "Soft, thick, and fluffy like sheep's wool; warm and slightly fuzzy to the touch.",
-        "definition": "Having the soft, thick, fuzzy texture of wool, whether or not the thing is actually made of wool; also used for vague, unclear thinking.",
-        "examples": [
-          "She wore a thick woolly sweater.",
-          "The puppy has a soft, woolly coat."
-        ],
-        "forms": [
-          "woollier",
-          "woolliest"
-        ],
-        "wordFamily": [
-          {
-            "word": "wool",
-            "pos": "noun",
-            "chinese": "羊毛"
-          },
-          {
-            "word": "woolly",
-            "pos": "noun",
-            "chinese": "毛衣（英式口语）"
-          }
-        ],
-        "synonyms": [
-          "woolen",
-          "fuzzy",
-          "fluffy"
-        ],
-        "antonyms": [
-          "smooth",
-          "sleek",
-          "bald"
-        ],
-        "confusables": [
-          "wooly（同词异写）"
-        ],
-        "history": "由 wool（羊毛，源自古英语 wull）加 -y 构成；羊毛的蓬松保暖是最早的触感原型，后来 woolly 还引申指思路『毛茸茸的不清楚』（woolly thinking）。",
-        "mnemonic": "woolly 就是 wool 加 -y：想象把手埋进一团蓬松羊毛里，暖、软、带点毛糙，就是 woolly。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Woolly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词，多形容毛衣、帽子等织物；美式拼写以 woolly 为主，wooly 是可接受的变体拼法。"
-        },
+        "translation": "毛茸茸的；羊毛般的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式以 woolly 为标准拼写（wooly 为变体），海报把 ʊ 简写成 o，本卡按 ˈwʊli 收录。",
+          "explanation": "Yes, but it is less everyday than in Britain — Americans understand 'woolly' (also spelled 'wooly'), yet for texture they more often say 'fuzzy' or 'fluffy'; 'woolly mammoth' and 'woolly sweater' are the common uses.",
           "evidence": [
-            "美国人常说 woolly sweater / woolly hat",
-            "美式词典以 woolly 为主词条、wooly 为变体"
+            "'Woolly mammoth' is the standard term in American schools and museums.",
+            "Merriam-Webster lists both 'woolly' and 'wooly'; the one-l spelling is more common in the US than in Britain.",
+            "For a soft, slightly hairy feel, Americans usually reach for 'fuzzy'.",
+            "The figurative 'woolly thinking' (vague) is more British."
           ]
         },
+        "terms": [
+          {
+            "term": "woolly",
+            "chinese": "毛茸茸的；羊毛般的",
+            "ipa": "/ˈwʊli/",
+            "originalMeaning": "Made of wool, or having the thick, soft, slightly fuzzy texture of wool. Neutral but a little less common in American speech than 'fuzzy'.",
+            "synonyms": [
+              "fuzzy",
+              "fleecy",
+              "fluffy"
+            ],
+            "antonyms": [
+              "smooth",
+              "sleek",
+              "bald"
+            ],
+            "examples": [
+              "She pulled on a thick woolly hat before heading out into the snow.",
+              "Alpacas have a woolly coat that feels surprisingly soft."
+            ],
+            "historicalEvolution": "Formed from 'wool' plus '-y' in the 1500s; 'wool' comes from Old English 'wull'. The sense 'vague, confused' appeared in the 1800s."
+          },
+          {
+            "term": "woolly mammoth",
+            "chinese": "猛犸象",
+            "ipa": "/ˈwʊli ˈmæməθ/",
+            "originalMeaning": "An extinct Ice Age elephant covered in long shaggy hair; the most common context where Americans meet 'woolly'.",
+            "synonyms": [
+              "mammoth"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The museum has a full woolly mammoth skeleton in the main hall.",
+              "Scientists keep talking about bringing back the woolly mammoth with gene editing."
+            ],
+            "historicalEvolution": "'Mammoth' comes from an old Russian word, possibly of Siberian origin, borrowed in the early 1700s; 'woolly mammoth' became the standard name in the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwʊ li",
-          "fastIpa": "ˈwʊli",
-          "notes": "重音在第一音节；woo 读短音 /wʊ/，别读成长音 /wuː/。"
+          "slowIpa": "/ˈwʊl.i/",
+          "fastIpa": "/ˈwʊli/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: WUL-ee. Round the lips for w, then use the short 'oo' of 'book', not the long 'oo' of 'food'. The l is light before 'ee'.",
+          "fastSpeechFeatures": [
+            "The vowel is short and lax /ʊ/: it rhymes with 'bully', not with 'coolie'.",
+            "In 'woolly mammoth' the 'ee' runs straight into m."
+          ],
+          "intonationAndChunking": "In 'a woolly HAT' the noun is stressed; in 'woolly MAMmoth' the main beat falls on MAM.",
+          "keyDifference": "Use the short 'oo' of 'book'; Chinese speakers often say 'woo-lee' with a long vowel."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『羊毛的』，本帖讲触感，本卡订正为『羊毛般的』：重点是像羊毛一样蓬松柔软的质地，不限于真羊毛材质。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "woolly",
+              "explanation": "Comparative 'woollier', superlative 'woolliest' (US also 'woolier', 'wooliest'). Mostly attributive ('a woolly sweater'). Related: 'wool' (noun), 'woolen' (made of wool, US spelling; British 'woollen')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a farmer runs his fingers deep into the thick, woolly fleece of a sheep in a barn pen, the dense curly fibers clearly visible; close-up of hand and fleece, soft daylight from an open barn door. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʊli/"
       }
     },
     {
       "id": "08",
       "word": "silky",
       "chinese": "丝滑的",
-      "ipa": "ˈsɪlki",
+      "ipa": "/ˈsɪɫki/",
       "image": "vocab/sense-of-touch/08.webp",
       "analysis": {
-        "sense": "Extremely smooth and soft, sliding under your fingers with almost no friction, like real silk.",
-        "definition": "Smooth, soft, and glossy like silk fabric; used for hair, skin, fabrics, and even a smooth voice or texture in food.",
-        "examples": [
-          "Her hair is long, black, and silky.",
-          "The sheets feel silky against your skin."
-        ],
-        "forms": [
-          "silkier",
-          "silkiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "silk",
-            "pos": "noun",
-            "chinese": "丝绸"
-          },
-          {
-            "word": "silken",
-            "pos": "adjective",
-            "chinese": "丝绸般的（书面）"
-          }
-        ],
-        "synonyms": [
-          "smooth",
-          "sleek",
-          "glossy"
-        ],
-        "antonyms": [
-          "rough",
-          "coarse",
-          "frizzy"
-        ],
-        "confusables": [
-          "silty"
-        ],
-        "history": "由 silk（丝绸，源自古英语 seolc，最终可追溯到中国丝绸经丝绸之路传入的词源链）加 -y 构成；丝绸的光滑凉爽是最顶级的顺滑触感原型。",
-        "mnemonic": "silky 就是 silk 加 -y：手指划过真丝睡衣，一滑到底、凉凉亮亮的，就是 silky。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Silky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词，洗发水和护肤品广告的最爱；夸头发顺滑用 silky 最地道。"
-        },
+        "translation": "丝滑的；柔滑的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式广告语境里 silky smooth 是固定搭配。",
+          "explanation": "Yes — 'silky' is the common American word for very smooth, soft surfaces like hair, fabric, and skin, and also for smooth food textures and voices.",
           "evidence": [
-            "美国护发广告高频词 silky smooth hair",
-            "固定搭配 silky skin / silky sheets"
+            "Shampoo and conditioner ads promise 'silky, shiny hair'.",
+            "Food writers and menus describe sauces and custards as 'silky'.",
+            "'Silky smooth' is a stock collocation in American ads."
           ]
         },
+        "terms": [
+          {
+            "term": "silky",
+            "chinese": "丝滑的；柔滑的",
+            "ipa": "/ˈsɪlki/",
+            "originalMeaning": "Extremely soft, smooth, and often glossy, like silk; sliding under the fingers with almost no friction. Positive.",
+            "synonyms": [
+              "satiny",
+              "sleek",
+              "velvety",
+              "smooth"
+            ],
+            "antonyms": [
+              "coarse",
+              "rough",
+              "scratchy"
+            ],
+            "examples": [
+              "Her dog's ears are so silky I can't stop petting them.",
+              "Blend the soup until it's completely silky."
+            ],
+            "historicalEvolution": "From 'silk' plus '-y', recorded from the early 1600s. 'Silk' comes from Old English 'sioloc', ultimately linked to Greek and Latin words for the silk-producing people of the East."
+          },
+          {
+            "term": "silky smooth",
+            "chinese": "如丝般顺滑",
+            "ipa": "/ˈsɪlki ˈsmuð/",
+            "originalMeaning": "Exceptionally smooth; an intensified compound used for skin, hair, sauces, engines, and even performances.",
+            "synonyms": [
+              "smooth as silk",
+              "buttery smooth"
+            ],
+            "antonyms": [
+              "rough",
+              "gritty",
+              "choppy"
+            ],
+            "examples": [
+              "After the hair mask, my hair felt silky smooth for days.",
+              "The new update makes scrolling silky smooth."
+            ],
+            "historicalEvolution": "A modern intensifying pattern (compare 'crystal clear', 'brand new'), heavily used in 20th-century American advertising."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɪl ki",
-          "fastIpa": "ˈsɪlki",
-          "notes": "重音在第一音节；sil 读 /sɪl/ 短音，别读成『赛欧』。"
+          "slowIpa": "/ˈsɪl.ki/",
+          "fastIpa": "/ˈsɪɫki/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SIL-kee. Short 'ih' as in 'sit', then a dark l with the back of the tongue raised, then k. Do not insert a vowel between l and k.",
+          "fastSpeechFeatures": [
+            "The l before k is dark /ɫ/.",
+            "In 'silky smooth' the final 'ee' links directly into sm."
+          ],
+          "intonationAndChunking": "In 'silky SMOOTH' the second word takes the main stress; in 'SILky hair' the adjective is often stressed when contrastive.",
+          "keyDifference": "Keep the l before k; Chinese speakers often drop it ('sik-ee') or add a vowel ('si-lu-kee')."
         },
-        "usageNotes": "silky 是 smooth 的升级版：smooth 只是平滑，silky 还带光泽和凉滑感；说头发、皮肤、织物时优先用 silky。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "silky",
+              "explanation": "Comparative 'silkier', superlative 'silkiest'. Attributive ('silky hair') and predicative ('Her hair is silky'). Noun 'silkiness'. Compare 'silken', which is literary or means 'made of silk'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman runs her fingers through her long, glossy, silky black hair as it falls smoothly over her shoulder, standing by a bright window; close-up from the side, soft natural backlight making the hair shine. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪɫki/"
       }
     },
     {
       "id": "09",
       "word": "glassy",
       "chinese": "玻璃般的",
-      "ipa": "ˈɡlæsi",
+      "ipa": "/ˈɡlæsi/",
       "image": "vocab/sense-of-touch/09.webp",
       "analysis": {
-        "sense": "Smooth, shiny, and hard like a sheet of glass; flat and reflective, with a cold, slippery feel.",
-        "definition": "Resembling glass in being smooth, glossy, and transparent or reflective; also used for a blank, unfocused stare (glassy eyes).",
-        "examples": [
-          "The frozen lake had a glassy surface.",
-          "The tabletop is glassy and cool to the touch."
-        ],
-        "forms": [
-          "glassier",
-          "glassiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "glass",
-            "pos": "noun",
-            "chinese": "玻璃"
-          },
-          {
-            "word": "glassy-eyed",
-            "pos": "adjective",
-            "chinese": "目光呆滞的"
-          }
-        ],
-        "synonyms": [
-          "glossy",
-          "smooth",
-          "shiny"
-        ],
-        "antonyms": [
-          "matte",
-          "rough",
-          "dull"
-        ],
-        "confusables": [
-          "classy"
-        ],
-        "history": "由 glass（玻璃，源自古英语 glæs，与『闪光』的词根相关）加 -y 构成；玻璃的平滑、透亮、凉硬是最典型的『玻璃般』触感来源。",
-        "mnemonic": "glassy 就是 glass 加 -y：指尖划过冰面或镜面，平、亮、凉、滑，就是 glassy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Glassy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；形容湖面、眼神、表面光泽时常见，glassy eyes（目光呆滞）是其高频引申用法。"
-        },
+        "translation": "光滑如镜的；玻璃般的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [ˈɡlɑ:si] 是英式读法，本卡按美式 ˈɡlæsi 收录。",
+          "explanation": "Yes — 'glassy' is understood and used in American English, mostly for a smooth, shiny surface like calm water or a glaze, and for 'glassy eyes'; it is a descriptive, slightly literary word rather than a very frequent one.",
           "evidence": [
-            "美国人常说 a glassy lake / glassy eyes",
-            "美式读法中 glass 的 a 是 /æ/"
+            "Surfers and boaters call calm, smooth water 'glassy': 'the lake was glassy this morning'.",
+            "'Glassy-eyed' is common for someone who looks dazed, tired, drunk, or bored.",
+            "In everyday speech about texture, Americans more often say 'smooth as glass' or 'glossy'."
           ]
         },
+        "terms": [
+          {
+            "term": "glassy",
+            "chinese": "光滑如镜的；玻璃般的",
+            "ipa": "/ˈɡlæsi/",
+            "originalMeaning": "Smooth, hard, and shiny like glass, often reflective; said of water, ice, glazes, and surfaces. Of eyes, dull and unfocused.",
+            "synonyms": [
+              "glossy",
+              "mirrorlike",
+              "slick"
+            ],
+            "antonyms": [
+              "matte",
+              "rough",
+              "choppy"
+            ],
+            "examples": [
+              "We paddled out at sunrise when the lake was still glassy.",
+              "The pottery came out of the kiln with a glassy blue glaze."
+            ],
+            "historicalEvolution": "From 'glass' plus '-y', recorded from the 1300s. 'Glass' comes from Old English 'glaes', related to words for shining. The 'expressionless eyes' sense developed by the 1700s."
+          },
+          {
+            "term": "glassy-eyed",
+            "chinese": "目光呆滞的",
+            "ipa": "/ˈɡlæsiˌaɪd/",
+            "originalMeaning": "Having a dull, fixed, unfocused stare, from tiredness, boredom, illness, or alcohol.",
+            "synonyms": [
+              "glazed",
+              "dazed",
+              "bleary-eyed"
+            ],
+            "antonyms": [
+              "alert",
+              "bright-eyed"
+            ],
+            "examples": [
+              "By the fourth hour of the training, everyone was glassy-eyed.",
+              "He stumbled in at 2 a.m., glassy-eyed and slurring his words."
+            ],
+            "historicalEvolution": "A compound of 'glassy' and '-eyed' recorded from the 19th century; common in American journalism and fiction."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡlæ si",
-          "fastIpa": "ˈɡlæsi",
-          "notes": "重音在第一音节；美式 gla 读 /ɡlæ/，嘴巴张开，别学英式读成 /ɡlɑː/。"
+          "slowIpa": "/ˈɡlæs.i/",
+          "fastIpa": "/ˈɡlæsi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: GLASS-ee. Start gl together with no vowel between, use the open American 'a' of 'cat' (not British 'ah'), and keep the s sharp.",
+          "fastSpeechFeatures": [
+            "The 'a' before s is the flat American /æ/, not /ɑ/.",
+            "In 'glassy-eyed' the 'ee' glides straight into 'eyed': 'GLASS-ee-yide'."
+          ],
+          "intonationAndChunking": "In 'a GLASSy LAKE' both words can carry beats, with the main fall on LAKE. In 'GLASSy-eyed' the stress stays on GLASS.",
+          "keyDifference": "Keep 'gl' as one cluster and use /æ/; Chinese speakers often say 'ge-la-see'."
         },
-        "usageNotes": "⚠️ 海报标音为英式，已按美式重标。glassy 形容眼神时指呆滞无神（glassy stare），与触感义靠语境区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "glassy",
+              "explanation": "Comparative 'glassier', superlative 'glassiest'. Attributive ('glassy water') and predicative ('The lake was glassy'). Compare 'glass' as a modifier ('a glass bowl', made of glass) and 'glossy' (shiny, of paint or paper)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a lone kayaker glides across a perfectly calm, glassy mountain lake at dawn, the pine trees and sky mirrored in the still water; wide shot from the shore at water level, soft pastel early light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡlæsi/"
       }
     },
     {
       "id": "10",
       "word": "furry",
       "chinese": "毛茸茸的",
-      "ipa": "ˈfɝi",
+      "ipa": "/ˈfɝi/",
       "image": "vocab/sense-of-touch/10.webp",
       "analysis": {
-        "sense": "Covered with thick, soft fur or hair, so it feels warm and fluffy when you pet or touch it.",
-        "definition": "Having a thick coat of soft hair or fur, like a cat, a teddy bear, or a furry winter coat; warm and fluffy to touch.",
-        "examples": [
-          "The cat has a warm, furry belly.",
-          "Kids love this furry stuffed animal."
-        ],
-        "forms": [
-          "furrier",
-          "furriest"
-        ],
-        "wordFamily": [
-          {
-            "word": "fur",
-            "pos": "noun",
-            "chinese": "毛皮；皮毛"
-          }
-        ],
-        "synonyms": [
-          "fluffy",
-          "fuzzy",
-          "hairy"
-        ],
-        "antonyms": [
-          "smooth",
-          "bald",
-          "sleek"
-        ],
-        "confusables": [
-          "furor"
-        ],
-        "history": "由 fur（毛皮，源自古法语 fuerre，衬里、鞘）加 -y 构成；动物的厚毛皮是最直观的『毛茸茸』原型，后扩展到一切带厚软毛的表面。",
-        "mnemonic": "furry 就是 fur 加 -y：把手埋进小猫的肚皮毛里，暖、厚、软乎乎，就是 furry。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Furry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词，形容宠物和毛绒玩具最高频；网络文化里 furry 还指『兽人』亚文化群体，日常触感语境不涉及。"
-        },
+        "translation": "毛茸茸的；毛皮覆盖的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [ˈfə:ri] 是英式无 r 读法，本卡按美式 ˈfɝi 收录。",
+          "explanation": "Yes — 'furry' is the everyday American word for something covered in thick soft fur, especially animals and fur-lined clothing; 'furry friend' is a stock phrase for a pet.",
           "evidence": [
-            "美国人常说 a furry friend 指宠物",
-            "美式读法中 fur 带明显儿化音"
+            "Pet stores and vet ads say 'your furry friend' or 'furry family members'.",
+            "Kids' toys and slippers are described as 'furry'.",
+            "'Furry' as a noun also names a fan subculture; context keeps the meanings apart."
           ]
         },
+        "terms": [
+          {
+            "term": "furry",
+            "chinese": "毛茸茸的；毛皮覆盖的",
+            "ipa": "/ˈfɝi/",
+            "originalMeaning": "Covered with thick, soft fur or hair, or made to look and feel like fur; warm and fluffy to touch.",
+            "synonyms": [
+              "fluffy",
+              "fuzzy",
+              "hairy",
+              "shaggy"
+            ],
+            "antonyms": [
+              "hairless",
+              "bald",
+              "smooth"
+            ],
+            "examples": [
+              "The kitten curled up into a little furry ball on my lap.",
+              "She wore furry boots that looked like they came from the 2000s."
+            ],
+            "historicalEvolution": "From 'fur' plus '-y', recorded from the 1600s. 'Fur' comes from Old French 'forrer' (to line a garment), first meaning trimming on clothes and only later an animal's coat."
+          },
+          {
+            "term": "furry friend",
+            "chinese": "毛孩子；宠物",
+            "ipa": "/ˈfɝi ˈfrɛnd/",
+            "originalMeaning": "An affectionate name for a pet, especially a dog or cat; common in American ads and social media, slightly cute in tone.",
+            "synonyms": [
+              "pet",
+              "fur baby",
+              "four-legged friend"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The hotel is pet-friendly, so you can bring your furry friend.",
+              "Don't forget to keep your furry friends inside during the fireworks."
+            ],
+            "historicalEvolution": "An alliterative phrase that became a marketing cliché in American pet-industry advertising in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɝ i",
-          "fastIpa": "ˈfɝi",
-          "notes": "重音在第一音节；美式 fur 读儿化音 /fɝ/，舌尖卷起，别读成英式的 [fə:]。"
+          "slowIpa": "/ˈfɝ.i/",
+          "fastIpa": "/ˈfɝi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: FUR-ee. Start with f (teeth on lip), then the r-colored vowel of 'her', held with the tongue bunched, then 'ee'. It rhymes with 'hurry' and 'worry'.",
+          "fastSpeechFeatures": [
+            "The first syllable is one r-colored vowel /ɝ/ with no separate 'u' sound.",
+            "In 'furry friend' the two f's alliterate and the 'ee' links into fr."
+          ],
+          "intonationAndChunking": "In 'a furry FRIEND' the noun is stressed; in 'so FURry' the adjective carries the fall.",
+          "keyDifference": "Make the 'er' vowel with a strong American r; Chinese speakers often say 'fu-lee' or 'fah-ree'."
         },
-        "usageNotes": "⚠️ 海报标音为英式，已按美式重标。furry 强调毛厚而密（猫、泰迪熊），fuzzy 强调毛短而蓬、边界不清，woolly 偏羊毛感，三者别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "furry",
+              "explanation": "Comparative 'furrier', superlative 'furriest'. Attributive ('a furry coat') and predicative ('The puppy is so furry'). Related noun 'fur' (uncountable for the material, countable for a coat: 'a fur')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a child's hands sink into the thick, fluffy fur of a golden retriever lying on a living room rug, the dog relaxed and content; close-up of hands and fur, warm afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɝi/"
       }
     },
     {
       "id": "11",
       "word": "metallic",
       "chinese": "金属般的",
-      "ipa": "məˈtælɪk",
+      "ipa": "/məˈtælɪk/",
       "image": "vocab/sense-of-touch/11.webp",
       "analysis": {
-        "sense": "Like metal in feel and look: hard, cold, and smooth, often with a shiny finish and a ringing sound when tapped.",
-        "definition": "Having the properties of metal — cold, hard, and shiny to the touch; also used for a sharp, chemical taste or a harsh, ringing sound.",
-        "examples": [
-          "The railing feels cold and metallic.",
-          "She wore a dress with a metallic shine."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "metal",
-            "pos": "noun",
-            "chinese": "金属"
-          },
-          {
-            "word": "metallurgy",
-            "pos": "noun",
-            "chinese": "冶金学"
-          }
-        ],
-        "synonyms": [
-          "metal",
-          "shiny",
-          "glossy"
-        ],
-        "antonyms": [
-          "matte",
-          "plastic",
-          "wooden"
-        ],
-        "confusables": [
-          "metal"
-        ],
-        "history": "源自拉丁语 metallicus，经希腊语 metallon（金属、矿）而来；金属的凉、硬、亮是最典型的『金属般』感官原型，后扩展到声音和味道。",
-        "mnemonic": "metallic 的画面是冬天的金属扶手：手一碰，凉、硬、亮，还带一声脆响——全齐了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Metallic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，形容材质、光泽、声音都行；美妆语境里 metallic 指金属光泽（metallic lipstick）。"
-        },
+        "translation": "金属般的；金属质感的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报结尾标作 ik，本卡按标准美式 məˈtælɪk 收录（ɪ）。",
+          "explanation": "Yes — 'metallic' is the standard American word for a metal-like look, feel, taste, or sound; it is especially common for finishes, paint, and tastes.",
           "evidence": [
-            "美国人常说 metallic taste / metallic sound",
-            "美妆标签 metallic finish 表示金属光泽"
+            "Car dealers list colors like 'metallic gray' or 'silver metallic'.",
+            "People describe a strange taste in their mouth or in tap water as 'metallic'.",
+            "Fashion uses 'metallic' for shiny gold and silver fabrics."
           ]
         },
+        "terms": [
+          {
+            "term": "metallic",
+            "chinese": "金属般的；金属质感的",
+            "ipa": "/məˈtælɪk/",
+            "originalMeaning": "Made of metal or resembling it: hard, cool, and smooth to the touch, often shiny; also used for a sharp metal-like taste or a ringing sound.",
+            "synonyms": [
+              "metal",
+              "steely",
+              "shiny",
+              "brassy"
+            ],
+            "antonyms": [
+              "matte",
+              "organic",
+              "wooden"
+            ],
+            "examples": [
+              "The new laptop has a cool, metallic finish that shows fingerprints.",
+              "The water from the old pipes had a faint metallic taste."
+            ],
+            "historicalEvolution": "From Latin 'metallicus', from Greek 'metallikos', from 'metallon' (mine, metal). It entered English in the late 1500s."
+          },
+          {
+            "term": "metallic taste",
+            "chinese": "金属味",
+            "ipa": "/məˈtælɪk ˈteɪst/",
+            "originalMeaning": "A sour, coin-like taste in the mouth, often caused by medication, pregnancy, illness, or water from old pipes.",
+            "synonyms": [
+              "tinny taste",
+              "coppery taste"
+            ],
+            "antonyms": [],
+            "examples": [
+              "One side effect of the antibiotic is a metallic taste in your mouth.",
+              "Canned soup sometimes has a slightly metallic taste."
+            ],
+            "historicalEvolution": "A descriptive collocation used in medicine and food writing since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mə ˈtæ lɪk",
-          "fastIpa": "məˈtælɪk",
-          "notes": "重音在第二音节；开头 me 弱读 /mə/，结尾 lic 读 /lɪk/ 短促。"
+          "slowIpa": "/mə.ˈtæl.ɪk/",
+          "fastIpa": "/məˈtælɪk/",
+          "carefulSpeakerGuide": "Three syllables: muh-TAL-ik, stress on the second. The first syllable is a weak schwa. TAL has the open 'a' of 'cat' and an aspirated t. End with a short 'ih' and a crisp k.",
+          "fastSpeechFeatures": [
+            "The t is aspirated, not flapped, because it starts the stressed syllable.",
+            "The first vowel reduces to schwa: /mə/."
+          ],
+          "intonationAndChunking": "In 'a metallic FINish' the noun takes the main stress; in 'It tastes meTALlic' the adjective carries the fall on TAL.",
+          "keyDifference": "Stress the second syllable, not the first; Chinese speakers often say 'ME-ta-lik', confusing it with 'metal'."
         },
-        "usageNotes": "⚠️ 海报标音结尾不准，本卡已重标。metallic 与 metal 的区别：metal 是名词『金属』，metallic 是形容词『金属般的』，形容触感、光泽、声音、味道都用 metallic。本卡 gloss 按本帖触感语境作『金属般的』（海报作『金属的』，义近）。 《各种气味》主题另有 metallic，取『金属味的』气味义，与本条触感、光泽义靠语境区分。"
+        "grammar": {
+          "structure": "Adjective (gradable in descriptive use)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "metallic",
+              "explanation": "Graded with 'more' and 'very' ('a very metallic taste'), not with -er. Attributive and predicative. Noun 'metal'; compare 'metal' as a modifier ('a metal box' = made of metal) with 'metallic' (like metal, or a metal-like finish)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hand rests on the cool, shiny metallic hood of a silver car, reflections of clouds visible in the polished paint, in a dealership lot; close-up of the hand and surface, bright overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/məˈtælɪk/"
       }
     },
     {
       "id": "12",
       "word": "sharp",
       "chinese": "锋利的",
-      "ipa": "ʃɑrp",
+      "ipa": "/ʃɑrp/",
       "image": "vocab/sense-of-touch/12.webp",
       "analysis": {
-        "sense": "Having a thin edge or a fine point that can cut or pierce; dangerous to touch carelessly.",
-        "definition": "Able to cut or pierce easily because of a thin edge or pointed end, like a knife, a needle, or a thorn; the opposite of dull.",
-        "examples": [
-          "Be careful — that knife is really sharp.",
-          "The puppy has small, sharp teeth."
-        ],
-        "forms": [
-          "sharper",
-          "sharpest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sharpen",
-            "pos": "verb",
-            "chinese": "磨快；使锋利"
-          },
-          {
-            "word": "sharpness",
-            "pos": "noun",
-            "chinese": "锋利度；清晰度"
-          }
-        ],
-        "synonyms": [
-          "pointed",
-          "keen",
-          "razor-sharp"
-        ],
-        "antonyms": [
-          "dull",
-          "blunt",
-          "rounded"
-        ],
-        "confusables": [
-          "shark"
-        ],
-        "history": "源自古英语 scearp（锋利的、敏锐的），源自原始日耳曼语 *skarpaz；从刀刃的锋利出发，引申出『敏锐的』（a sharp mind）和『剧烈的』（a sharp pain）等义。",
-        "mnemonic": "sharp 的 sh 一出口就像刀刃划开空气：薄、快、危险，碰之前先收手。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Sharp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词，触感义最基本；sharp 还表示准点（at seven sharp）和敏锐，都是高频引申义。"
-        },
+        "translation": "锋利的；尖锐的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [[ɑ:p] 既缺 /ʃ/ 又是英式无 r 读法、括号还多打了一个，本卡按美式 ʃɑrp 收录。",
+          "explanation": "Yes — 'sharp' is the basic American word for an edge that cuts or a point that pierces, and it is equally common for smart, stylish, or sudden.",
           "evidence": [
-            "美国人常说 a sharp knife / sharp teeth",
-            "固定说法 at seven o'clock sharp 表示准点"
+            "Kitchen-store staff say 'keep your knives sharp' and sell 'knife sharpeners'.",
+            "Warning labels and parents say 'careful, that's sharp'.",
+            "'You look sharp' (well dressed) and 'a sharp turn' are common American uses."
           ]
         },
+        "terms": [
+          {
+            "term": "sharp",
+            "chinese": "锋利的；尖锐的",
+            "ipa": "/ʃɑrp/",
+            "originalMeaning": "Having a thin edge or fine point that can cut or pierce easily; dangerous to touch carelessly. Neutral.",
+            "synonyms": [
+              "keen",
+              "pointed",
+              "razor-edged"
+            ],
+            "antonyms": [
+              "dull",
+              "blunt"
+            ],
+            "examples": [
+              "Be careful, that new knife is really sharp.",
+              "The cat's claws are sharp enough to tear the couch."
+            ],
+            "historicalEvolution": "From Old English 'scearp', related to German 'scharf'. Figurative senses such as clever, sudden, and stylish developed from the physical one over the centuries."
+          },
+          {
+            "term": "razor-sharp",
+            "chinese": "极其锋利的；敏锐的",
+            "ipa": "/ˈreɪzɚ ˈʃɑrp/",
+            "originalMeaning": "As sharp as a razor; extremely sharp. Figuratively, extremely quick and precise, of a mind, wit, or focus.",
+            "synonyms": [
+              "keen-edged",
+              "needle-sharp"
+            ],
+            "antonyms": [
+              "dull",
+              "blunt"
+            ],
+            "examples": [
+              "Sushi chefs keep their knives razor-sharp.",
+              "At ninety, my grandmother still has a razor-sharp memory."
+            ],
+            "historicalEvolution": "A compound simile recorded from the 1800s; the figurative use for minds and wit became common in 20th-century journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃ ɑ r p",
-          "fastIpa": "ʃɑrp",
-          "notes": "单音节；开头是 /ʃ/ 不是 /s/，美式带卷舌 r 音，别读成英式的 [ɑ:p]。"
+          "slowIpa": "/ʃɑrp/",
+          "fastIpa": "/ʃɑrp/",
+          "carefulSpeakerGuide": "One syllable: SHARP. Round the lips slightly for sh, use the open 'ah', add a full American r, and close the lips for p. Do not add a vowel after p.",
+          "fastSpeechFeatures": [
+            "The final p is often unreleased before a consonant: 'sharp knife'.",
+            "The r strongly colors the vowel: /ɑr/."
+          ],
+          "intonationAndChunking": "In 'a sharp KNIFE' the noun takes the stress; in 'RAzor-sharp' the first element is stressed.",
+          "keyDifference": "Keep the r and end on p without 'puh'; Chinese speakers often say 'sha-pu'."
         },
-        "usageNotes": "⚠️ 海报标音错误最明显的一个：漏了开头的 /ʃ/。sharp 与 dull 是刀刃触感的正反一对：能切能刺是 sharp，切不动、扎不进是 dull。 与《形容疼痛》主题的 sharp（尖锐刺痛）区分：本条是触感义，指刃口薄、尖端细，能割能刺。 另与《应变能力》主题的 sharp（头脑、眼光敏锐）区分。"
+        "grammar": {
+          "structure": "Adjective (gradable); also an adverb",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sharp",
+              "explanation": "Comparative 'sharper', superlative 'sharpest'. Attributive and predicative. Verb 'sharpen', noun 'sharpness', adverb 'sharply'. As an adverb, 'at nine o'clock sharp' means exactly on time."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a chef slices a ripe tomato with a gleaming chef's knife, the blade gliding cleanly through the skin without squashing it, on a wooden cutting board; close-up at board level, bright natural kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃɑrp/"
       }
     },
     {
       "id": "13",
       "word": "leathery",
       "chinese": "皮革般的",
-      "ipa": "ˈlɛðəri",
+      "ipa": "/ˈlɛðri/",
       "image": "vocab/sense-of-touch/13.webp",
       "analysis": {
-        "sense": "Tough, thick, and slightly rough like animal leather; flexible but hard to tear, with a dry, firm feel.",
-        "definition": "Resembling leather in texture — thick, tough, and a little rough; used for skin dried by the sun, old book covers, or overcooked meat.",
-        "examples": [
-          "Years in the sun gave him leathery skin.",
-          "The old wallet has a leathery texture."
-        ],
-        "forms": [
-          "leatherier",
-          "leatheriest"
-        ],
-        "wordFamily": [
-          {
-            "word": "leather",
-            "pos": "noun",
-            "chinese": "皮革"
-          }
-        ],
-        "synonyms": [
-          "tough",
-          "thick",
-          "weathered"
-        ],
-        "antonyms": [
-          "soft",
-          "silky",
-          "delicate"
-        ],
-        "confusables": [
-          "leather"
-        ],
-        "history": "由 leather（皮革，源自古英语 lether，与『轻』无关，专指鞣制过的兽皮）加 -y 构成；鞣制皮革的厚、韧、干是最典型的『皮革般』触感原型。",
-        "mnemonic": "leathery 就是 leather 加 -y：摸一把旧皮夹克，厚、韧、干、带点粗糙，就是 leathery。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Leathery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，常带一点负面色彩：leathery skin 多指被晒得粗糙的皮肤，leathery meat 指嚼不烂的老肉。"
-        },
+        "translation": "皮革般的；坚韧粗糙的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法中 -ther- 的 th 为浊音 /ð/，与 leather 一致。",
+          "explanation": "Yes — 'leathery' is the normal American word for something tough, thick, and dry like leather, often critically for sun-damaged skin or overcooked meat.",
           "evidence": [
-            "美国人常说 leathery skin 形容晒伤的皮肤",
-            "牛排老了会被说成 leathery"
+            "Dermatologists warn that years of tanning leave skin 'leathery'.",
+            "Home cooks complain that overcooked steak or jerky turned 'leathery'.",
+            "Gardeners and field guides describe thick plant leaves as 'leathery'."
           ]
         },
+        "terms": [
+          {
+            "term": "leathery",
+            "chinese": "皮革般的；坚韧粗糙的",
+            "ipa": "/ˈlɛðəri/",
+            "originalMeaning": "Tough, thick, and somewhat dry or rough, like leather; hard to tear or chew. Often negative for skin and food.",
+            "synonyms": [
+              "tough",
+              "hide-like",
+              "weathered"
+            ],
+            "antonyms": [
+              "tender",
+              "supple",
+              "soft"
+            ],
+            "examples": [
+              "After thirty summers on the fishing boat, his face was tan and leathery.",
+              "I left the chicken in too long and it came out dry and leathery."
+            ],
+            "historicalEvolution": "From 'leather' plus '-y', recorded from the 1500s. 'Leather' comes from Old English 'lether', from a Germanic root."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɛ ðə ri",
-          "fastIpa": "ˈlɛðəri",
-          "notes": "重音在第一音节；中间 th 是浊音 /ð/，别读成 /d/ 或 /θ/；海报用了一个形近的特殊字符代 ð，本卡按标准 IPA 收录。"
+          "slowIpa": "/ˈlɛð.ə.ri/",
+          "fastIpa": "/ˈlɛðri/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: LETH-uh-ree. Use a clear l, the 'eh' of 'bed', then the voiced 'th' of 'this' (tongue tip between the teeth, voice on), then 'er-ee'.",
+          "fastSpeechFeatures": [
+            "The middle vowel often drops: /ˈlɛðri/, two syllables.",
+            "The th is voiced /ð/, not /θ/ and not z or d."
+          ],
+          "intonationAndChunking": "In 'LEATHery SKIN' both words carry beats with the fall on SKIN.",
+          "keyDifference": "Use voiced /ð/ in the middle; Chinese speakers often say 'le-za-ree' or 'le-de-ree'."
         },
-        "usageNotes": "leathery 作食物评价是贬义（肉老得像皮革，近 tough）；形容皮肤时指粗糙厚实。leather 是名词，leathery 才是形容触感的形容词。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "leathery",
+              "explanation": "Graded with 'more/most' or rarely 'leatherier'. Attributive ('leathery skin') and predicative ('The meat was leathery'). Compare 'leather' as a modifier ('a leather jacket' = made of leather) with 'leathery' (feeling like leather)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: portrait of an elderly fisherman with deeply tanned, wrinkled, leathery skin, squinting into the sun on a wooden dock; close-up head and shoulders, strong late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛðri/"
       }
     },
     {
       "id": "14",
       "word": "dull",
       "chinese": "钝的",
-      "ipa": "dʌl",
+      "ipa": "/dʌɫ/",
       "image": "vocab/sense-of-touch/14.webp",
       "analysis": {
-        "sense": "Not sharp; having a thick, rounded edge or point that cannot cut or pierce well.",
-        "definition": "Blunt, without a sharp edge or point, like an old knife that needs sharpening; dull also means boring or not bright in other senses.",
-        "examples": [
-          "This knife is too dull to cut tomatoes.",
-          "The needle was dull and wouldn't go through."
-        ],
-        "forms": [
-          "duller",
-          "dullest"
-        ],
-        "wordFamily": [
-          {
-            "word": "dull",
-            "pos": "verb",
-            "chinese": "使变钝；使迟钝"
-          },
-          {
-            "word": "dully",
-            "pos": "adverb",
-            "chinese": "迟钝地；沉闷地"
-          }
-        ],
-        "synonyms": [
-          "blunt",
-          "rounded",
-          "unsharpened"
-        ],
-        "antonyms": [
-          "sharp",
-          "pointed",
-          "keen"
-        ],
-        "confusables": [
-          "doll"
-        ],
-        "history": "源自古英语 dol（愚钝的、迟钝的），本义是头脑不灵光；刀刃的『钝』是它的感官引申——不锋利、不灵光，两个义共享同一个核心画面。",
-        "mnemonic": "dull 的 ʌ 短促沉闷：像钝刀切番茄，闷闷地压下去、切不开，就是 dull。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Dull' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词，本帖取刀刃义；dull 的『无聊的、暗淡的』义（a dull movie、dull colors）同样高频，靠语境区分。"
-        },
+        "translation": "钝的；不锋利的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；触感义上美英无差异。",
+          "explanation": "Yes — Americans say a knife or blade is 'dull' when it no longer cuts well; 'blunt' is also used, more for objects without a point, and 'dull' is also very common for 'boring'.",
           "evidence": [
-            "美国人常说 a dull knife / a dull blade",
-            "反义搭配 sharp vs dull 是厨房高频对子"
+            "Home cooks say 'this knife is so dull it can't cut a tomato'.",
+            "'A dull ache' and 'a dull pain' are standard in doctor's-office descriptions.",
+            "For blades Americans favor 'dull'; 'blunt' is more typical of British usage for knives."
           ]
         },
+        "terms": [
+          {
+            "term": "dull",
+            "chinese": "钝的；不锋利的",
+            "ipa": "/dʌl/",
+            "originalMeaning": "Not sharp; having an edge or point that no longer cuts or pierces well. Neutral; other senses are boring, not bright, and slow-witted.",
+            "synonyms": [
+              "blunt",
+              "unsharpened",
+              "worn"
+            ],
+            "antonyms": [
+              "sharp",
+              "keen"
+            ],
+            "examples": [
+              "A dull knife is actually more dangerous because it slips.",
+              "The scissors are so dull they just fold the paper instead of cutting it."
+            ],
+            "historicalEvolution": "From Old English 'dol' (foolish), related to German 'toll'. The sense 'blunt, not sharp' developed in Middle English from the idea of slowness."
+          },
+          {
+            "term": "dull ache",
+            "chinese": "隐隐作痛",
+            "ipa": "/ˈdʌl ˈeɪk/",
+            "originalMeaning": "A steady, low-level pain that is not sharp or stabbing; common when describing symptoms to a doctor.",
+            "synonyms": [
+              "dull pain",
+              "throbbing",
+              "soreness"
+            ],
+            "antonyms": [
+              "sharp pain",
+              "stabbing pain"
+            ],
+            "examples": [
+              "I've had a dull ache in my lower back all week.",
+              "Is it a sharp pain or more of a dull ache?"
+            ],
+            "historicalEvolution": "Extends the 'blunt' sense of 'dull' to sensations; recorded from the 1700s and now standard in medical description."
+          },
+          {
+            "term": "never a dull moment",
+            "chinese": "从不乏味",
+            "ipa": "/ˈnɛvɚ ə ˈdʌl ˈmoʊmənt/",
+            "originalMeaning": "Something is always happening; said of a busy, lively, or chaotic place or life, often ironically.",
+            "synonyms": [
+              "always something going on",
+              "never boring"
+            ],
+            "antonyms": [
+              "nothing ever happens"
+            ],
+            "examples": [
+              "With three kids and two dogs, there's never a dull moment in our house.",
+              "Never a dull moment in this office; now the printer's on fire."
+            ],
+            "historicalEvolution": "Uses the 'boring' sense of 'dull', which dates from the 1400s; 'never a dull moment' is recorded as a set phrase from the late 19th century and is common in modern conversation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "d ʌ l",
-          "fastIpa": "dʌl",
-          "notes": "单音节；ʌ 是短促的『啊』音，结尾 l 发音时舌尖抵上齿龈。"
+          "slowIpa": "/dʌl/",
+          "fastIpa": "/dʌɫ/",
+          "carefulSpeakerGuide": "One syllable: DULL, rhyming with 'gull'. Use the short 'uh' of 'cup', not 'oo' (that would be 'doll' or 'dool'). Finish with a dark l, raising the back of the tongue.",
+          "fastSpeechFeatures": [
+            "The final l is dark /ɫ/.",
+            "Before a vowel it links: 'dull ache' sounds like 'duh-lake'."
+          ],
+          "intonationAndChunking": "In 'a dull ACHE' the noun is stressed; in 'never a DULL moment' the adjective takes the main beat.",
+          "keyDifference": "Keep the 'uh' vowel and the final dark l; Chinese speakers often confuse it with 'doll' or drop the l."
         },
-        "usageNotes": "本帖只取刀刃触感义：dull 是 sharp 的反义。听到 a dull pain 是『隐隐的钝痛』，a dull movie 是『无聊的电影』，都不是刀刃义。 与《形容疼痛》主题的 dull（钝痛）区分：本条是触感/刃口义，指刀口不锋利、边缘厚钝。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "dull",
+              "explanation": "Comparative 'duller', superlative 'dullest'. Attributive and predicative. Verb 'dull' ('dull the pain'), noun 'dullness', adverb 'dully'. For knives 'dull' is the usual American word; 'blunt' also means direct in speech ('a blunt answer')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a frustrated home cook presses an old kitchen knife into a ripe tomato that squashes instead of being cut, juice spreading on the cutting board; close-up at board level, natural kitchen daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʌɫ/"
       }
     },
     {
       "id": "15",
       "word": "feathery",
       "chinese": "羽毛般的",
-      "ipa": "ˈfɛðəri",
+      "ipa": "/ˈfɛðri/",
       "image": "vocab/sense-of-touch/15.webp",
       "analysis": {
-        "sense": "Extremely light, soft, and delicate, like a bird's feather brushing against your skin.",
-        "definition": "Light and soft like feathers; so delicate it barely has weight, used for touches, fabrics, pastries, and snowfall.",
-        "examples": [
-          "The baby bird has soft, feathery down.",
-          "She felt a feathery touch on her arm."
-        ],
-        "forms": [
-          "featherier",
-          "featheriest"
-        ],
-        "wordFamily": [
-          {
-            "word": "feather",
-            "pos": "noun",
-            "chinese": "羽毛"
-          },
-          {
-            "word": "featherlight",
-            "pos": "adjective",
-            "chinese": "轻如羽毛的"
-          }
-        ],
-        "synonyms": [
-          "light",
-          "downy",
-          "delicate"
-        ],
-        "antonyms": [
-          "heavy",
-          "leathery",
-          "coarse"
-        ],
-        "confusables": [
-          "feather"
-        ],
-        "history": "由 feather（羽毛，源自古英语 fether，与德语 Feder 同源）加 -y 构成；羽毛的极轻、极软、带细绒是最典型的『羽毛般』触感原型。",
-        "mnemonic": "feathery 就是 feather 加 -y：一根羽毛飘落到手背上，轻得几乎没重量、软得痒痒的，就是 feathery。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Feathery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气轻柔、略带文学感，形容触感、雪花、糕点层次时常见；日常夸轻软可用 light as a feather 替换。"
-        },
+        "translation": "羽毛般轻柔的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报用特殊字符代 ð 且首音节标作 fe，本卡按标准美式 ˈfɛðəri 收录。",
+          "explanation": "Yes — 'feathery' is understood and used in American English, mostly in descriptive writing for light, delicate things like fern leaves, snow, haircuts, or a light touch; in conversation 'light as a feather' is more common.",
           "evidence": [
-            "美国人常说 light as a feather",
-            "固定搭配 feathery touch 表示轻柔的触碰"
+            "Gardening guides describe dill, ferns, and asparagus fern as having 'feathery leaves'.",
+            "Hair stylists talk about 'feathery layers' and 'feathered bangs'.",
+            "Everyday speech prefers the simile 'light as a feather'."
           ]
         },
+        "terms": [
+          {
+            "term": "feathery",
+            "chinese": "羽毛般轻柔的",
+            "ipa": "/ˈfɛðəri/",
+            "originalMeaning": "Very light, soft, and delicate, like a feather; also covered with or shaped like feathers. Mostly descriptive or written.",
+            "synonyms": [
+              "wispy",
+              "airy",
+              "downy",
+              "delicate"
+            ],
+            "antonyms": [
+              "heavy",
+              "coarse",
+              "dense"
+            ],
+            "examples": [
+              "Fresh dill has soft, feathery leaves that wilt quickly.",
+              "The first snow came down in big, feathery flakes."
+            ],
+            "historicalEvolution": "From 'feather' plus '-y', recorded from the late 1500s. 'Feather' comes from Old English 'fether', from an ancient root also behind Latin 'penna' (feather)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɛ ðə ri",
-          "fastIpa": "ˈfɛðəri",
-          "notes": "重音在第一音节；开头 fea 读 /fɛ/，别读成『菲尔』；中间 th 是浊音 /ð/。"
+          "slowIpa": "/ˈfɛð.ə.ri/",
+          "fastIpa": "/ˈfɛðri/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: FETH-uh-ree. Start with f (teeth on lip), the 'eh' of 'bed', then the voiced 'th' of 'this', then 'er-ee'.",
+          "fastSpeechFeatures": [
+            "The middle vowel often drops: /ˈfɛðri/.",
+            "The th is voiced /ð/, never z, d, or v."
+          ],
+          "intonationAndChunking": "In 'FEATHery LEAVES' both words get beats with the fall on LEAVES.",
+          "keyDifference": "Use voiced /ð/ after 'feh'; Chinese speakers often say 'fe-ze-ree'."
         },
-        "usageNotes": "feathery 与 leathery 正好成对照组：一个轻软如羽，一个厚韧如皮。注意拼写：feather 加 -y 是 feathery，不是 featherly。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "feathery",
+              "explanation": "Graded with 'more/most' or 'featherier'. Mostly attributive ('feathery leaves', 'a feathery touch'). Related: 'feather' (noun and verb), 'feathered' (having feathers: 'feathered friends'), 'feather-light'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a gardener gently brushes her fingertips across the soft, feathery fronds of a green fern in a shaded backyard garden; close-up of hand and fronds, soft dappled morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɛðri/"
       }
     },
     {
       "id": "16",
       "word": "prickly",
       "chinese": "多刺的",
-      "ipa": "ˈprɪkli",
+      "ipa": "/ˈprɪkli/",
       "image": "vocab/sense-of-touch/16.webp",
       "analysis": {
-        "sense": "Covered with small, sharp points or thorns that sting or scratch when you touch them.",
-        "definition": "Having many small sharp thorns or points, like a cactus or a rose stem; also used for a person who is easily offended (a prickly personality).",
-        "examples": [
-          "Don't touch the cactus — it's prickly.",
-          "The prickly bushes scratched her arms."
-        ],
-        "forms": [
-          "pricklier",
-          "prickliest"
-        ],
-        "wordFamily": [
-          {
-            "word": "prickle",
-            "pos": "noun",
-            "chinese": "刺；棘刺"
-          },
-          {
-            "word": "prick",
-            "pos": "verb",
-            "chinese": "刺；扎"
-          }
-        ],
-        "synonyms": [
-          "thorny",
-          "spiky",
-          "barbed"
-        ],
-        "antonyms": [
-          "smooth",
-          "soft",
-          "silky"
-        ],
-        "confusables": [
-          "prick"
-        ],
-        "history": "由 prickle（小刺，源自古英语 pricel，刺、尖点）加 -y 构成；仙人掌和玫瑰茎上的密刺是最典型的『多刺』触感原型，后引申指人『难相处、易被冒犯』。",
-        "mnemonic": "prickly 里有个 prick（扎）：指尖刚碰上去就被扎得一缩手，就是 prickly。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Prickly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词，形容植物最高频；a prickly issue/person 指棘手的问题、难搞的人，是高频引申义。"
-        },
+        "translation": "多刺的；扎人的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 prickly heat 是痱子的常用说法。",
+          "explanation": "Yes — 'prickly' is the everyday American word for something covered in small sharp points that sting or scratch, and it is common figuratively for an easily irritated person.",
           "evidence": [
-            "美国人常说 prickly pear（仙人掌果）",
-            "引申说法 a prickly person 表示难相处"
+            "People describe cacti, thistles, and burrs as 'prickly'.",
+            "A scratchy sweater or stubble can feel 'prickly' against the skin.",
+            "'He's a bit prickly' is a common way to describe a touchy person; 'prickly pear' is a well-known cactus and fruit in the Southwest."
           ]
         },
+        "terms": [
+          {
+            "term": "prickly",
+            "chinese": "多刺的；扎人的",
+            "ipa": "/ˈprɪkli/",
+            "originalMeaning": "Covered with small sharp points or spines that sting or scratch when touched; also causing a tingling, stinging feeling. Figuratively, easily offended.",
+            "synonyms": [
+              "spiny",
+              "thorny",
+              "scratchy",
+              "bristly"
+            ],
+            "antonyms": [
+              "smooth",
+              "soft"
+            ],
+            "examples": [
+              "Wear gloves when you pull those weeds; the stems are prickly.",
+              "This wool sweater feels prickly on my neck."
+            ],
+            "historicalEvolution": "From 'prickle' plus '-y', recorded from the late 1500s. 'Prick' comes from Old English 'prica' (a point, puncture). The 'touchy' sense appeared in the 19th century."
+          },
+          {
+            "term": "prickly pear",
+            "chinese": "仙人掌果；刺梨",
+            "ipa": "/ˈprɪkli ˈpɛr/",
+            "originalMeaning": "A cactus with flat, spiny pads, and its edible egg-shaped fruit; common in the American Southwest and Mexican cooking.",
+            "synonyms": [
+              "cactus pear",
+              "tuna",
+              "nopal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Prickly pear grows wild all over the hills outside Tucson.",
+              "The bar makes a bright pink margarita with prickly pear syrup."
+            ],
+            "historicalEvolution": "Named in English in the early 1600s for its spiny skin and pear-like shape."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɪk li",
-          "fastIpa": "ˈprɪkli",
-          "notes": "重音在第一音节；prick 的 i 是短音 /ɪ/，别读成『普瑞克』。"
+          "slowIpa": "/ˈprɪk.li/",
+          "fastIpa": "/ˈprɪkli/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: PRICK-lee. Start pr together with no vowel between, use the short 'ih' of 'sit', then k and a light l directly together.",
+          "fastSpeechFeatures": [
+            "The k is released straight into l with no vowel between: /kl/.",
+            "In 'prickly pear', the 'ee' glides into p with a light break."
+          ],
+          "intonationAndChunking": "In 'PRICKly PEAR' the fall comes on PEAR; in 'It's PRICKly' the adjective takes it.",
+          "keyDifference": "Do not insert vowels in 'pr' and 'kl' ('pu-ri-ke-li'); keep both clusters tight."
         },
-        "usageNotes": "prickly 强调刺多而密、碰到就扎；sharp 强调单点或刃口锋利。形容人时 prickly 是『一碰就炸毛』，别和 touchy 混为一谈——两者义近，prickly 更形象。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "prickly",
+              "explanation": "Comparative 'pricklier', superlative 'prickliest'. Attributive and predicative. Noun 'prickliness'. Related: 'prickle' (noun: a small spine; verb: to tingle), 'prick' (to pierce lightly)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hiker carefully touches the spiny pad of a prickly pear cactus with one fingertip in a sunlit Arizona desert, red fruit on the cactus and dry hills behind; close-up of hand and spines, bright midday sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɪkli/"
       }
     },
     {
       "id": "17",
       "word": "flexible",
       "chinese": "易弯曲的",
-      "ipa": "ˈflɛksəbəl",
+      "ipa": "/ˈflɛksəbl̩/",
       "image": "vocab/sense-of-touch/17.webp",
       "analysis": {
-        "sense": "Able to bend easily without breaking; soft enough to curve, twist, or fold and then go back.",
-        "definition": "Bending easily without snapping, like a rubber hose, a yoga mat, or a plastic ruler; also used for schedules and plans that can change.",
-        "examples": [
-          "The hose is flexible and easy to coil.",
-          "Use a flexible straw for the drink."
-        ],
-        "forms": [
-          "more flexible",
-          "most flexible"
-        ],
-        "wordFamily": [
-          {
-            "word": "flex",
-            "pos": "verb",
-            "chinese": "弯曲；屈伸"
-          },
-          {
-            "word": "flexibility",
-            "pos": "noun",
-            "chinese": "灵活性；柔韧性"
-          }
-        ],
-        "synonyms": [
-          "bendable",
-          "pliable",
-          "supple"
-        ],
-        "antonyms": [
-          "rigid",
-          "stiff",
-          "brittle"
-        ],
-        "confusables": [
-          "flex"
-        ],
-        "history": "源自拉丁语 flexibilis（可弯曲的），来自 flectere（弯曲）；本义是材料弯而不折，后来引申到时间、计划、人性格的『灵活变通』，是它在现代美式口语里的高频义。",
-        "mnemonic": "flexible 的根是 flex（弯）：一根软管弯成圈也不折断，就是 flexible；计划能变通，也是同一个画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Flexible' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词，材料义与『时间灵活』义都常用；招聘启事里的 flexible schedule 就是引申义。"
-        },
+        "translation": "易弯曲的；有弹性的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音把弱化元音写成 a，本卡按标准美式 ˈflɛksəbəl 收录。",
+          "explanation": "Yes — 'flexible' is the standard American word for something that bends easily without breaking, and it is extremely common for adaptable schedules and plans.",
           "evidence": [
-            "美国职场高频词 flexible schedule",
-            "材料语境 flexible hose / flexible plastic"
+            "Product listings advertise 'flexible' phone cases, hoses, and straws.",
+            "Job postings promise 'flexible hours' and 'a flexible schedule'.",
+            "In casual talk about bodies, Americans also say 'bendy' or 'limber'."
           ]
         },
+        "terms": [
+          {
+            "term": "flexible",
+            "chinese": "易弯曲的；有弹性的",
+            "ipa": "/ˈflɛksəbəl/",
+            "originalMeaning": "Able to bend easily without breaking and return to shape; also willing or able to change to suit circumstances. Neutral.",
+            "synonyms": [
+              "bendable",
+              "pliable",
+              "supple",
+              "bendy"
+            ],
+            "antonyms": [
+              "rigid",
+              "stiff",
+              "inflexible"
+            ],
+            "examples": [
+              "Kids' glasses come with flexible frames so they don't snap.",
+              "Gymnasts are incredibly flexible; she can touch her toes to her head."
+            ],
+            "historicalEvolution": "From Latin 'flexibilis', from 'flectere' (to bend). It entered English in the 1400s for physical bending; the sense 'adaptable' developed by the 1600s."
+          },
+          {
+            "term": "flexible schedule",
+            "chinese": "弹性工作时间",
+            "ipa": "/ˈflɛksəbəl ˈskɛdʒul/",
+            "originalMeaning": "A work arrangement in which people can choose or change their hours; a common job perk in the US.",
+            "synonyms": [
+              "flexible hours",
+              "flextime"
+            ],
+            "antonyms": [
+              "fixed schedule",
+              "set hours"
+            ],
+            "examples": [
+              "I took the job mainly because of the flexible schedule.",
+              "Freelancing gives you a flexible schedule, but no paid vacation."
+            ],
+            "historicalEvolution": "Spread with the 'flextime' movement of the 1970s and became a standard American workplace phrase after remote work grew in the 2020s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈflɛk sə bəl",
-          "fastIpa": "ˈflɛksəbəl",
-          "notes": "重音在第一音节；flex 读 /flɛks/ 一气呵成，中间 -i- 弱化成 /ə/，别逐字读成『塞』。"
+          "slowIpa": "/ˈflɛk.sə.bəl/",
+          "fastIpa": "/ˈflɛksəbl̩/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: FLEK-suh-bul. Start fl together, use the 'eh' of 'bed', then the x as k-s. The last two syllables are weak, ending in a syllabic dark l.",
+          "fastSpeechFeatures": [
+            "The final '-ble' is a syllabic l /bl̩/ with no full vowel.",
+            "The middle vowel is a quick schwa: 'FLEK-suh-bl'."
+          ],
+          "intonationAndChunking": "In 'a flexible SCHEDule' the noun is stressed; in 'very FLEXible' the adjective carries the fall on FLEX.",
+          "keyDifference": "Stress only the first syllable and reduce '-ible'; Chinese speakers often say 'fle-ki-si-bo' with even stress."
         },
-        "usageNotes": "⚠️ 海报标音弱化元音不准，本卡已重标。flexible 是 rigid 的反义：能弯不断是 flexible，弯都弯不动是 rigid；夸人身体柔韧也用 flexible。 注意与《应变能力》主题的 flexible 区分：那里指人或计划灵活变通；本条指材料易弯曲。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "flexible",
+              "explanation": "Graded with 'more/most' and 'very'. Attributive and predicative. Noun 'flexibility', adverb 'flexibly', opposite 'inflexible'. Pattern: 'flexible about' (dates, details), 'flexible with' (a person or rules)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person bends a thin transparent silicone phone case into a U shape between their hands at a desk, showing it flexing without breaking; close-up of hands and case, bright natural office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈflɛksəbl̩/"
       }
     },
     {
       "id": "18",
       "word": "rigid",
       "chinese": "僵硬的",
-      "ipa": "ˈrɪdʒɪd",
+      "ipa": "/ˈrɪdʒɪd/",
       "image": "vocab/sense-of-touch/18.webp",
       "analysis": {
-        "sense": "Stiff and unbending; it holds its shape firmly and will snap rather than curve if you force it.",
-        "definition": "Not flexible at all; stiff, firm, and impossible to bend, like a steel bar or a rigid plastic case; also used for strict, unchanging rules.",
-        "examples": [
-          "The suitcase has a rigid shell.",
-          "The board is rigid and won't bend."
-        ],
-        "forms": [
-          "more rigid",
-          "most rigid"
-        ],
-        "wordFamily": [
-          {
-            "word": "rigidity",
-            "pos": "noun",
-            "chinese": "僵硬；硬度"
-          },
-          {
-            "word": "rigidly",
-            "pos": "adverb",
-            "chinese": "僵硬地；严格地"
-          }
-        ],
-        "synonyms": [
-          "stiff",
-          "inflexible",
-          "hard"
-        ],
-        "antonyms": [
-          "flexible",
-          "bendable",
-          "spongy"
-        ],
-        "confusables": [
-          "frigid"
-        ],
-        "history": "源自拉丁语 rigidus（僵硬的、不弯的），来自 rigere（僵直）；与 rigor（严谨）同根——材料弯不动、规则不通融，共享同一个『硬邦邦』的核心画面。",
-        "mnemonic": "rigid 和 rigor 同根（rig- 是『僵直』）：一根铁条掰都掰不动，就是 rigid。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Rigid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，材料义与规则义（rigid rules）都常见，语气比 stiff 更正式一点。"
-        },
+        "translation": "坚硬不弯的；刚性的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式工程与产品语境里 rigid 是标准词（rigid case、rigid foam）。",
+          "explanation": "Yes — 'rigid' is standard American English for something stiff that will not bend, used in technical, product, and medical contexts; in casual speech people often say 'stiff'. It is also common for strict rules and inflexible people.",
           "evidence": [
-            "美国人常说 rigid rules / a rigid shell",
-            "产品标签 rigid case 表示硬壳"
+            "Product listings contrast 'rigid' and 'soft' cases, coolers, and luggage.",
+            "Medical writing describes a 'rigid' abdomen or neck as a warning sign.",
+            "'Rigid rules' and 'a rigid schedule' are common in workplace and parenting talk."
           ]
         },
+        "terms": [
+          {
+            "term": "rigid",
+            "chinese": "坚硬不弯的；刚性的",
+            "ipa": "/ˈrɪdʒɪd/",
+            "originalMeaning": "Stiff and unable to bend or be forced out of shape without breaking; figuratively, strict and unwilling to change. Neutral to slightly formal.",
+            "synonyms": [
+              "stiff",
+              "inflexible",
+              "unbending",
+              "hard"
+            ],
+            "antonyms": [
+              "flexible",
+              "pliable",
+              "soft"
+            ],
+            "examples": [
+              "Pack the laptop in a rigid case so it doesn't get crushed.",
+              "The new mattress has a rigid frame that doesn't sag."
+            ],
+            "historicalEvolution": "From Latin 'rigidus', from 'rigere' (to be stiff). It entered English in the 1500s; the figurative 'strict' sense followed in the 1600s."
+          },
+          {
+            "term": "rigid rules",
+            "chinese": "死板的规定",
+            "ipa": "/ˈrɪdʒɪd ˈrulz/",
+            "originalMeaning": "Rules applied strictly with no exceptions or room for judgment; usually critical in tone.",
+            "synonyms": [
+              "strict rules",
+              "hard-and-fast rules"
+            ],
+            "antonyms": [
+              "flexible guidelines",
+              "loose rules"
+            ],
+            "examples": [
+              "The school's rigid rules about dress code drove the students crazy.",
+              "Some kids do better with rigid rules; others need more freedom."
+            ],
+            "historicalEvolution": "A frequent collocation applying the figurative 'strict' sense of 'rigid'; common in modern discussions of schools, bureaucracy, and parenting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɪ dʒɪd",
-          "fastIpa": "ˈrɪdʒɪd",
-          "notes": "重音在第一音节；gi 读 /dʒ/，别读成 /ɡ/；两音节都是短音，干脆利落。"
+          "slowIpa": "/ˈrɪdʒ.ɪd/",
+          "fastIpa": "/ˈrɪdʒɪd/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: RIJ-id. Start with American r, short 'ih' as in 'sit', then the 'j' of 'judge', then another short 'ih' and a final d.",
+          "fastSpeechFeatures": [
+            "The second vowel reduces toward schwa: /ˈrɪdʒəd/.",
+            "The final d is often unreleased before a consonant: 'rigid case'."
+          ],
+          "intonationAndChunking": "In 'a rigid CASE' and 'rigid RULES' the noun takes the main stress.",
+          "keyDifference": "Begin with r, not l, and end with a voiced d; Chinese speakers often say 'li-ji-de'."
         },
-        "usageNotes": "rigid 是 flexible 的反义，也是 hard 的近亲：hard 管压不压得下去，rigid 管弯不弯得动。rigid 与 frigid（严寒的）只差一个字母，别读混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "rigid",
+              "explanation": "Graded with 'more/most' and 'very'. Attributive and predicative. Noun 'rigidity', adverb 'rigidly'. Pattern: 'rigid with fear' (frozen stiff). Compare 'stiff', the more casual everyday word for the physical sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler packs a laptop into a hard-shell, rigid protective case on a hotel bed, pressing on the solid lid to show it does not flex; medium close-up, soft natural room light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɪdʒɪd/"
       }
     },
     {
       "id": "19",
       "word": "spongy",
       "chinese": "海绵状的",
-      "ipa": "ˈspʌndʒi",
+      "ipa": "/ˈspʌndʒi/",
       "image": "vocab/sense-of-touch/19.webp",
       "analysis": {
-        "sense": "Soft, light, and full of tiny holes like a sponge; it squashes down when pressed and springs back.",
-        "definition": "Like a sponge or a piece of cake: soft, springy, and absorbent, full of small air pockets that compress under pressure.",
-        "examples": [
-          "The cake has a light, spongy texture.",
-          "The wet ground felt spongy under our feet."
-        ],
-        "forms": [
-          "spongier",
-          "spongiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sponge",
-            "pos": "noun",
-            "chinese": "海绵"
-          },
-          {
-            "word": "sponge",
-            "pos": "verb",
-            "chinese": "用海绵擦；揩拭"
-          }
-        ],
-        "synonyms": [
-          "springy",
-          "squishy",
-          "absorbent"
-        ],
-        "antonyms": [
-          "hard",
-          "rigid",
-          "dense"
-        ],
-        "confusables": [
-          "sponge"
-        ],
-        "history": "由 sponge（海绵，源自拉丁语 spongia，最终来自希腊语 spongos，海绵）加 -y 构成；海绵的多孔、吸水、压下弹回是最典型的『海绵状』触感原型。",
-        "mnemonic": "spongy 就是 sponge 加 -y：手指按进海绵蛋糕，陷下去、松手又弹回来，就是 spongy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Spongy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词，形容蛋糕、地面、土壤质地最高频；spongy ground 指雨后松软的地面。"
-        },
+        "translation": "海绵状的；松软有弹性的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式烘焙语境里 spongy 是夸蛋糕松软的标准词（sponge cake 海绵蛋糕）。",
+          "explanation": "Yes — 'spongy' is the everyday American word for something soft, springy, and full of small holes, like cake, moss, or wet ground; Americans also say 'squishy' in casual speech.",
           "evidence": [
-            "美国人常说 sponge cake（海绵蛋糕）",
-            "固定搭配 spongy texture / spongy ground"
+            "Bakers describe a good cake crumb as 'light and spongy'.",
+            "People complain that brakes feel 'spongy', meaning soft and less responsive.",
+            "Hikers describe wet ground or moss as 'spongy'."
           ]
         },
+        "terms": [
+          {
+            "term": "spongy",
+            "chinese": "海绵状的；松软有弹性的",
+            "ipa": "/ˈspʌndʒi/",
+            "originalMeaning": "Soft, light, and springy like a sponge, full of small air holes, squashing when pressed and springing back; sometimes absorbent or soggy. Neutral.",
+            "synonyms": [
+              "squishy",
+              "springy",
+              "porous",
+              "airy"
+            ],
+            "antonyms": [
+              "firm",
+              "hard",
+              "dense"
+            ],
+            "examples": [
+              "The cake came out light and spongy, just like my grandma's.",
+              "The ground was spongy after a week of rain."
+            ],
+            "historicalEvolution": "From 'sponge' plus '-y', recorded from the 1500s. 'Sponge' comes through Latin from Greek 'spongia'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈspʌn dʒi",
-          "fastIpa": "ˈspʌndʒi",
-          "notes": "重音在第一音节；spon 读 /spʌn/ 短促，-gy 读 /dʒi/，别读成『斯庞基』的长音。"
+          "slowIpa": "/ˈspʌn.dʒi/",
+          "fastIpa": "/ˈspʌndʒi/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SPUN-jee. Start sp together, then the short 'uh' of 'cup' (the 'o' is not 'oh'), then n and the 'j' of 'judge'.",
+          "fastSpeechFeatures": [
+            "After s the p is unaspirated: it sounds close to 'sbun-jee'.",
+            "The n and j blend into /ndʒ/ with no vowel between."
+          ],
+          "intonationAndChunking": "In 'light and SPONGy' the adjective takes the final fall; in 'a spongy CAKE' the noun does.",
+          "keyDifference": "Say 'SPUN-jee', not 'SPONG-gee'; Chinese speakers often read the 'o' as 'ong'."
         },
-        "usageNotes": "spongy 与 soft 的区别：soft 只是软，spongy 还必须多孔、能吸水、按压后回弹——蛋糕和海绵是它的标准像。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "spongy",
+              "explanation": "Comparative 'spongier', superlative 'spongiest'. Attributive and predicative. Noun 'sponginess'. Related: 'sponge' (noun; also 'sponge cake'), 'sponge' (verb: to clean with a sponge, or to live off others)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a baker presses a finger gently into the top of a freshly baked golden sponge cake on a cooling rack, the surface springing back, in a home kitchen; close-up of finger and cake, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspʌndʒi/"
       }
     },
     {
       "id": "20",
       "word": "sticky",
       "chinese": "黏黏的",
-      "ipa": "ˈstɪki",
+      "ipa": "/ˈstɪki/",
       "image": "vocab/sense-of-touch/20.webp",
       "analysis": {
-        "sense": "Having a surface that sticks to your fingers or to other things, like glue, honey, or tape.",
-        "definition": "Tending to stick to whatever touches it; covered with a glue-like substance, like a sticky note, spilled soda, or candy on your hands.",
-        "examples": [
-          "My fingers are sticky from the honey.",
-          "The floor is sticky where the soda spilled."
-        ],
-        "forms": [
-          "stickier",
-          "stickiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "stick",
-            "pos": "verb",
-            "chinese": "粘；粘贴"
-          },
-          {
-            "word": "sticker",
-            "pos": "noun",
-            "chinese": "贴纸"
-          },
-          {
-            "word": "stickiness",
-            "pos": "noun",
-            "chinese": "黏性"
-          }
-        ],
-        "synonyms": [
-          "gooey",
-          "tacky",
-          "gluey"
-        ],
-        "antonyms": [
-          "smooth",
-          "dry",
-          "slippery"
-        ],
-        "confusables": [
-          "stick"
-        ],
-        "history": "由 stick（粘住，源自古英语 stician，刺入、固定）加 -y 构成；东西一旦粘住就拔不开，是 sticky 的核心画面，后来才有 sticky note（便利贴）这类名词化用法。",
-        "mnemonic": "sticky 里有个 stick（粘住）：手指碰到蜂蜜被『粘住拔不开』，就是 sticky。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about sense of touch showing the English word 'Sticky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；sticky note 是便利贴的通用叫法，a sticky situation 指棘手的局面。"
-        },
+        "translation": "黏的；黏糊糊的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式日常里 sticky note 几乎是便利贴的代名词。",
+          "explanation": "Yes — 'sticky' is the basic everyday American word for something that sticks to whatever touches it; it is also common for hot, humid weather and for awkward situations.",
           "evidence": [
-            "美国人常说 sticky note（便利贴）",
-            "引申说法 a sticky situation 表示棘手局面"
+            "Parents say 'don't touch anything, your hands are sticky' after candy or popsicles.",
+            "'Sticky note' is the usual generic term for a Post-it in US offices.",
+            "Weather talk calls humid summer days 'hot and sticky'."
           ]
         },
+        "terms": [
+          {
+            "term": "sticky",
+            "chinese": "黏的；黏糊糊的",
+            "ipa": "/ˈstɪki/",
+            "originalMeaning": "Covered with or made of a substance that sticks to anything it touches, like glue, honey, or syrup. Neutral; also humid, or awkward and hard to handle.",
+            "synonyms": [
+              "tacky",
+              "gooey",
+              "gummy",
+              "adhesive"
+            ],
+            "antonyms": [
+              "smooth",
+              "dry",
+              "non-stick"
+            ],
+            "examples": [
+              "Wash your hands; they're all sticky from the popsicle.",
+              "The movie theater floor was so sticky my shoes made noise."
+            ],
+            "historicalEvolution": "From 'stick' (to adhere) plus '-y', recorded from the early 1700s. 'Stick' comes from Old English 'stician' (to pierce, to remain fixed)."
+          },
+          {
+            "term": "sticky note",
+            "chinese": "便利贴",
+            "ipa": "/ˈstɪki ˌnoʊt/",
+            "originalMeaning": "A small square of paper with a strip of light adhesive on the back, used for reminders; the generic American term for a Post-it.",
+            "synonyms": [
+              "Post-it",
+              "Post-it note"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She covers her monitor with sticky notes so she won't forget anything.",
+              "I left a sticky note on the fridge asking him to buy milk."
+            ],
+            "historicalEvolution": "3M launched Post-it Notes in 1980; 'sticky note' became the brand-neutral term, later also the name of computer note apps."
+          },
+          {
+            "term": "sticky situation",
+            "chinese": "棘手的局面",
+            "ipa": "/ˈstɪki ˌsɪtʃuˈeɪʃən/",
+            "originalMeaning": "Informal: an awkward, delicate, or difficult situation that is hard to get out of.",
+            "synonyms": [
+              "tricky situation",
+              "bind",
+              "jam"
+            ],
+            "antonyms": [
+              "easy situation"
+            ],
+            "examples": [
+              "Being asked to choose between two friends put me in a sticky situation.",
+              "The CEO handled a sticky situation with the press pretty well."
+            ],
+            "historicalEvolution": "'Sticky' for awkward or difficult dates from the early 20th century, as in British 'come to a sticky end'; 'sticky situation' is a common modern collocation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstɪ ki",
-          "fastIpa": "ˈstɪki",
-          "notes": "重音在第一音节；sti 读 /stɪ/ 短音，别读成『斯提』的长音。"
+          "slowIpa": "/ˈstɪk.i/",
+          "fastIpa": "/ˈstɪki/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: STICK-ee. Start st together with no vowel between, short 'ih' as in 'sit', then k and 'ee'.",
+          "fastSpeechFeatures": [
+            "After s the t is unaspirated: close to 'sdick-ee'.",
+            "In 'sticky note' the 'ee' links straight into n."
+          ],
+          "intonationAndChunking": "Compound 'STICKy note' stresses STICK; in 'a sticky SITuation' the noun takes the main beat.",
+          "keyDifference": "Keep 'st' together and the short 'ih'; Chinese speakers often say 'si-ti-kee' or use a long 'ee' in the first syllable."
         },
-        "usageNotes": "sticky 强调粘得住、扯不开（蜂蜜、胶带）；gooey 更偏半液体的一摊黏糊（融化的奶酪），tacky 指半干的微粘，三者程度不同。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sticky",
+              "explanation": "Comparative 'stickier', superlative 'stickiest'. Attributive ('sticky fingers') and predicative ('The table is sticky'). Noun 'stickiness'. Verb 'stick' is irregular: stick, stuck, stuck."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a laughing young child holds up both hands smeared with melted red popsicle, fingers slightly stuck together, on a sunny backyard porch; close-up of child and hands, bright summer afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈstɪki/"
       }
     }
   ]

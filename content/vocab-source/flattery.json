@@ -1,1203 +1,1662 @@
 {
- "id": "flattery",
- "theme": "拍马屁",
- "themeEn": "Flattery & Buttering Up",
- "title": "词汇量暴涨|分类记单词|拍马屁的英语词汇",
- "accent": "amber",
- "sourceKind": "video",
- "sourceLabel": "分类记单词 · 小红书",
- "sourceUrl": "https://www.rednote.com/discovery/item/6adc0f1b000000003300cce9?type=video&xsec_token=ABrI1iDQ6HKO9YjTXgAoYIR60Znmb5pY438zr8zUBadjY=&xsec_source=pc_share",
- "words": [
-  {
-   "id": "01",
-   "word": "truckle",
-   "chinese": "屈从",
-   "ipa": "ˈtrʌkəl",
-   "image": "vocab/flattery/01.webp",
-   "analysis": {
-    "sense": "To submit or agree too eagerly to someone more powerful; to give in in a weak, servile way.",
-    "definition": "To behave in an overly obedient or submissive way toward someone in power, agreeing to their demands instead of standing your ground.",
-    "forms": [
-     "truckles",
-     "truckled",
-     "truckling"
-    ],
-    "wordFamily": [
-     {
-      "word": "truckle bed",
-      "pos": "noun",
-      "chinese": "可推进床下的小轮床"
-     }
-    ],
-    "synonyms": [
-     "submit",
-     "give in",
-     "bow to"
-    ],
-    "antonyms": [
-     "resist",
-     "defy",
-     "stand up to"
-    ],
-    "confusables": [
-     "buckle",
-     "trickle"
-    ],
-    "examples": [
-     "The committee refused to truckle to pressure from the advertisers.",
-     "He was tired of truckling to a boss who never listened."
-    ],
-    "history": "来自 truckle bed（床下带小轮的矮床，旧时仆人睡的床）：睡这种床的人地位最低，于是 truckle 在 17 世纪引申出『像仆人一样卑下地顺从』，是地位隐喻变成动词的典型。",
-    "mnemonic": "truckle 的画面是仆人睡的床下小床：睡在别人床底下的人，只能低头听话——屈从就是这么来的。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Truckle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "偏正式、略带书面和老派色彩，日常口语里美国人更常说 give in 或 cave；用 truckle 时多半带着批评语气。"
+  "id": "flattery",
+  "theme": "拍马屁",
+  "themeEn": "Flattery & Buttering Up",
+  "title": "词汇量暴涨|分类记单词|拍马屁的英语词汇",
+  "accent": "amber",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6adc0f1b000000003300cce9?type=video&xsec_token=ABrI1iDQ6HKO9YjTXgAoYIR60Znmb5pY438zr8zUBadjY=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "truckle",
+      "chinese": "屈从",
+      "ipa": "/ˈtʃrʌkl̩/",
+      "image": "vocab/flattery/01.webp",
+      "analysis": {
+        "translation": "卑躬屈膝；屈从；奴颜婢膝地顺从",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes, but only in formal or literary writing — truckle (almost always \"truckle to\") is understood by educated Americans but is rare; in everyday speech Americans say cave to, kowtow to, cater to or suck up to.",
+          "evidence": [
+            "Appears mainly in editorials, political commentary and older literature: \"truckling to special interests.\"",
+            "Very low frequency in conversation; many Americans would not use it actively.",
+            "Common spoken equivalents: cave to, bow to, kowtow to, suck up to.",
+            "Its other meaning, a truckle bed (a low bed on casters), is British and dated; Americans say trundle bed."
+          ]
+        },
+        "terms": [
+          {
+            "term": "truckle",
+            "chinese": "屈从；卑躬屈膝",
+            "ipa": "/ˈtrʌkəl/",
+            "originalMeaning": "To submit or give in weakly and servilely to someone more powerful, usually to win favor or avoid trouble. Formal and literary, and always disapproving.",
+            "synonyms": [
+              "kowtow",
+              "cave",
+              "grovel",
+              "toady",
+              "knuckle under"
+            ],
+            "antonyms": [
+              "defy",
+              "stand up to",
+              "resist"
+            ],
+            "examples": [
+              "The senator refused to truckle to the donors who had funded her campaign.",
+              "Critics accused the studio of truckling to foreign censors to protect box-office sales."
+            ],
+            "historicalEvolution": "From truckle bed, a low bed on small wheels (from Latin trochlea, \"pulley, small wheel\") that was stored under a higher bed and used by a servant or pupil. Sleeping in the truckle bed implied inferior status, and by the 1660s truckle meant \"to take a subordinate position, to submit.\""
+          },
+          {
+            "term": "truckle to",
+            "chinese": "向……卑躬屈膝",
+            "ipa": "/ˈtrʌkəl tu/",
+            "originalMeaning": "To submit to or obey a person, group, or pressure in a weak, servile way. This prepositional pattern is how the verb is nearly always used.",
+            "synonyms": [
+              "cave to",
+              "kowtow to",
+              "bow to",
+              "pander to"
+            ],
+            "antonyms": [
+              "stand up to",
+              "defy"
+            ],
+            "examples": [
+              "A good editor doesn't truckle to advertisers.",
+              "He was too proud to truckle to a boss he didn't respect."
+            ],
+            "historicalEvolution": "The preposition to has marked the person or power submitted to since the verb's first use in the 1600s, parallel to bow to and yield to."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈtrʌ.kəl/",
+          "fastIpa": "/ˈtʃrʌkl̩/",
+          "carefulSpeakerGuide": "Two syllables: TRUCK-ul, stress on the first. Tr is one cluster with no vowel between t and r. The vowel is the short u of \"cup.\" End with a dark l, tongue back, not a vowel like \"truck-o.\"",
+          "fastSpeechFeatures": [
+            "The /tr/ cluster is affricated, sounding close to \"chruck.\"",
+            "The ending is a syllabic dark l: /kl̩/."
+          ],
+          "intonationAndChunking": "Stress TRUCK. In \"refused to TRUCKle to DOnors,\" truckle and the object both carry stress, while to stays weak.",
+          "keyDifference": "End with a dark syllabic l, TRUCK-l; do not add an o or w sound."
+        },
+        "grammar": {
+          "structure": "Intransitive verb, regular; used with to",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "truckle",
+              "explanation": "Regular: truckle, truckled, truckling. It takes no direct object; the person or power comes after to (truckle to the board). Noun for the person: truckler (rare). Often in the gerund after verbs of refusal or criticism: \"accused of truckling to...\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a wood-paneled executive office: a middle-aged man in a suit bows slightly and nods eagerly while a stern older executive behind a large desk lays down demands with a raised finger, cool overcast window light. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈtʃrʌkl̩/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用的正式动词，两地书面语里都用它批评『向强者低头』，不是英式专有词。",
-     "evidence": [
-      "美国新闻评论中批评政客向利益集团低头的用词，如 truckle to lobbyists",
-      "Merriam-Webster 收录该顺从义，无英式标记"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈtrʌ kəl",
-     "fastIpa": "ˈtrʌkəl",
-     "notes": "重音在第一音节；u 读短音 /ʌ/，词尾 -kle 读 /kəl/，别逐字硬读。"
-    },
-    "usageNotes": "truckle 常与 to 搭配（truckle to someone）；语气是贬义的『软骨头式屈从』，夸人听话千万别用它。"
-   }
-  },
-  {
-   "id": "02",
-   "word": "flatter",
-   "chinese": "奉承",
-   "ipa": "ˈflætɚ",
-   "image": "vocab/flattery/02.webp",
-   "analysis": {
-    "sense": "To praise someone, often more than they deserve, usually to gain an advantage or make them like you.",
-    "definition": "To praise someone excessively or insincerely, especially in order to get something from them; it can also mean to make someone look more attractive than usual.",
-    "forms": [
-     "flatters",
-     "flattered",
-     "flattering"
-    ],
-    "wordFamily": [
-     {
-      "word": "flattery",
-      "pos": "noun",
-      "chinese": "奉承话"
-     },
-     {
-      "word": "flattering",
-      "pos": "adjective",
-      "chinese": "奉承的；衬人的"
-     }
-    ],
-    "synonyms": [
-     "butter up",
-     "suck up to",
-     "praise"
-    ],
-    "antonyms": [
-     "insult",
-     "criticize",
-     "belittle"
-    ],
-    "confusables": [
-     "flattery",
-     "flatten"
-    ],
-    "examples": [
-     "He tried to flatter the interviewer, but she saw right through it.",
-     "That color really flatters you — it makes your eyes stand out."
-    ],
-    "history": "源自古法语 flater（抚摸、轻拍），本义是像拍小狗一样轻拍讨好；13 世纪进入英语后，『轻拍讨好』的动作逐渐固定成『用话讨好』，即奉承。",
-    "mnemonic": "flatter 和 flat（平的）同源画面：把人『拍平、哄顺』——手掌轻轻拍着说好话，就是 flatter。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Flatter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语和书面语都常用，是『奉承』最中性的基本词，褒贬靠语境：真心夸奖和虚伪讨好都用它。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地共同的『奉承』核心动词；美式发音带儿化音 /ɚ/。",
-     "evidence": [
-      "美国日常对话高频词，如 Stop flattering me",
-      "That dress flatters you 是美国人夸穿搭的常用句"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈflæ tɚ",
-     "fastIpa": "ˈflætɚ",
-     "notes": "重音在第一音节；美式读法中 t 常闪音化，听感接近『弗莱德尔』，词尾带儿化音 /ɚ/。"
-    },
-    "usageNotes": "flatter 有两个高频义：①奉承（多带贬义或调侃）；②『衬、显好看』（That jacket flatters you，纯褒义）。被夸时回一句 You're flattering me 是地道的谦虚回应。"
-   }
-  },
-  {
-   "id": "03",
-   "word": "bootlick",
-   "chinese": "谄媚",
-   "ipa": "ˈbutˌlɪk",
-   "image": "vocab/flattery/03.webp",
-   "analysis": {
-    "sense": "To flatter or serve someone in power in a humiliating, overly eager way in order to gain favor.",
-    "definition": "To act with exaggerated servility toward someone powerful — literally as if licking their boots — in hopes of winning favor or avoiding trouble.",
-    "forms": [
-     "bootlicks",
-     "bootlicked",
-     "bootlicking"
-    ],
-    "wordFamily": [
-     {
-      "word": "bootlicker",
-      "pos": "noun",
-      "chinese": "马屁精；谄媚者"
-     },
-     {
-      "word": "bootlicking",
-      "pos": "noun",
-      "chinese": "谄媚（行为）"
-     }
-    ],
-    "synonyms": [
-     "suck up",
-     "grovel",
-     "fawn"
-    ],
-    "antonyms": [
-     "stand up to",
-     "defy"
-    ],
-    "confusables": [
-     "bootleg",
-     "bootstrap"
-    ],
-    "examples": [
-     "He got promoted by bootlicking the regional manager at every meeting.",
-     "Stop bootlicking — just tell the director what you really think."
-    ],
-    "history": "由 boot（靴子）加 lick（舔）合成，字面『舔靴子』：19 世纪美国政治语境里流行起来，画面是卑微到趴在地上舔权贵靴子上的灰，是英语里最具羞辱感的谄媚词之一。",
-    "mnemonic": "boot 加 lick：舔靴子——为了讨好权贵，连靴子都肯舔，这个画面一辈子忘不掉。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Bootlick' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语贬义词，语气强烈带羞辱感，常用于政治评论和同事间的私下吐槽；正式场合和对人当面使用都很不礼貌。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "19 世纪在美国政治话语中成型的词，至今是美式政治评论和日常吐槽里的高频贬义词。",
-     "evidence": [
-      "美国政治新闻与评论中常见 bootlicker 一词骂谄媚政客",
-      "源自美国 19 世纪的政治俚语用法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈbut ˌlɪk",
-     "fastIpa": "ˈbutˌlɪk",
-     "notes": "复合词，重音在第一音节，次重音在 lick；oo 读长音 /u/，别读成短音。"
-    },
-    "usageNotes": "名词 bootlicker（马屁精）比动词 bootlick 更常见；这个词侮辱性很强，只能私下吐槽或评论公众人物，不能当面形容同事。"
-   }
-  },
-  {
-   "id": "04",
-   "word": "grovel",
-   "chinese": "卑躬屈膝",
-   "ipa": "ˈɡrɑvəl",
-   "image": "vocab/flattery/04.webp",
-   "analysis": {
-    "sense": "To behave toward someone in power with extreme humility and eagerness to please, as if crawling on the ground.",
-    "definition": "To act in an extremely humble, submissive way toward someone, especially to beg forgiveness or win favor; literally, to lie or crawl face-down on the ground.",
-    "forms": [
-     "grovels",
-     "groveled",
-     "groveling"
-    ],
-    "wordFamily": [
-     {
-      "word": "groveling",
-      "pos": "adjective",
-      "chinese": "卑躬屈膝的"
-     }
-    ],
-    "synonyms": [
-     "beg",
-     "fawn",
-     "suck up"
-    ],
-    "antonyms": [
-     "stand tall",
-     "refuse",
-     "demand"
-    ],
-    "confusables": [
-     "gravel",
-     "gavel"
-    ],
-    "examples": [
-     "He had to grovel to get his job back after the argument.",
-     "I'm not going to grovel for a raise I already earned."
-    ],
-    "history": "源自中古英语 grovelinge（脸朝下地），来自古诺斯语 grūfa（俯伏）：本义是『脸贴着地趴着』，引申为在人面前把姿态放到尘土里——卑躬屈膝的字面画面就是它。",
-    "mnemonic": "grovel 的画面是脸贴着地面：把脸都贴到土里求人，姿态低到不能再低，就是卑躬屈膝。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Grovel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语和书面都常见，语气贬义，强调『姿态低到丢人』；常与道歉、求人场景连用（grovel for forgiveness）。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报给的 IPA 用英式短音 ɒ，美式读法是 /ɑ/（ˈɡrɑvəl），本卡按美式收录。",
-     "evidence": [
-      "美国日常口语常见说法，如 He groveled for forgiveness",
-      "美式词典标注读音为 /ˈɡrɑvəl/，元音与英式 ɒ 不同"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈɡrɑ vəl",
-     "fastIpa": "ˈɡrɑvəl",
-     "notes": "重音在第一音节；美式 o 读 /ɑ/，不要读成英式的圆唇短音；词尾 -el 轻读 /əl/。"
-    },
-    "usageNotes": "grovel 常接 to/for：grovel to the boss、grovel for mercy；它强调的是『丢脸地低姿态』，普通礼貌道歉别用 grovel，会把对方说得像暴君。"
-   }
-  },
-  {
-   "id": "05",
-   "word": "flattery",
-   "chinese": "奉承话",
-   "ipa": "ˈflætəri",
-   "image": "vocab/flattery/05.webp",
-   "analysis": {
-    "sense": "Praise that is stronger than someone deserves, given to please them or get something from them.",
-    "definition": "Excessive or insincere praise, especially praise offered to win favor, soften someone up, or get them to do what you want.",
-    "forms": [
-     "flatteries"
-    ],
-    "wordFamily": [
-     {
+    {
+      "id": "02",
       "word": "flatter",
-      "pos": "verb",
-      "chinese": "奉承"
-     },
-     {
-      "word": "flattering",
-      "pos": "adjective",
-      "chinese": "奉承的；讨人喜欢的"
-     }
-    ],
-    "synonyms": [
-     "sweet talk",
-     "blandishment",
-     "praise"
-    ],
-    "antonyms": [
-     "criticism",
-     "insult",
-     "honesty"
-    ],
-    "confusables": [
-     "flatter",
-     "battery"
-    ],
-    "examples": [
-     "Flattery will get you nowhere with this professor.",
-     "She smiled at the flattery but didn't believe a word of it."
-    ],
-    "history": "由动词 flatter（奉承，源自古法语 flater『轻拍讨好』）加名词后缀构成，14 世纪起固定表示『奉承的话语』本身，是英语谚语 Flattery will get you nowhere 的主角。",
-    "mnemonic": "flattery 是 flatter 产出的『话』：拍着马屁说出去的那一串好话，集合起来就叫 flattery。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Flattery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语常用名词；固定说法 Flattery will get you nowhere（拍马屁没用）是美国人常挂在嘴边的谚语。"
+      "chinese": "奉承",
+      "ipa": "/ˈflæɾɚ/",
+      "image": "vocab/flattery/02.webp",
+      "analysis": {
+        "translation": "奉承；恭维；使显得更好看",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — flatter is the standard American verb for praising someone too much or insincerely, and it is also very common in fixed polite phrases (\"I'm flattered\") and for clothes or light that make someone look good.",
+          "evidence": [
+            "\"I'm flattered\" is a standard polite response to a compliment or offer, often before a refusal.",
+            "\"Don't flatter yourself\" is a common put-down meaning \"you're not as important as you think.\"",
+            "Fashion use: \"That cut really flatters you.\"",
+            "Neutral register; not slang."
+          ]
+        },
+        "terms": [
+          {
+            "term": "flatter",
+            "chinese": "奉承；恭维",
+            "ipa": "/ˈflætɚ/",
+            "originalMeaning": "To praise someone more than is sincere or deserved, often to please them or gain something. Also, of clothes, light, or a photo, to make someone look more attractive than usual.",
+            "synonyms": [
+              "compliment",
+              "butter up",
+              "sweet-talk",
+              "fawn over",
+              "praise"
+            ],
+            "antonyms": [
+              "insult",
+              "criticize",
+              "belittle"
+            ],
+            "examples": [
+              "He flattered the hiring manager so much that it started to sound fake.",
+              "That shade of green really flatters your skin tone."
+            ],
+            "historicalEvolution": "From Middle English flateren, probably from Old French flater, \"to stroke, caress, fawn on,\" ultimately of Germanic origin and related to flat (stroking with the flat of the hand). Recorded from about 1300 in the sense of insincere praise."
+          },
+          {
+            "term": "I'm flattered",
+            "chinese": "过奖了；受宠若惊",
+            "ipa": "/aɪm ˈflætɚd/",
+            "originalMeaning": "A polite response showing pleasure at a compliment, invitation, or offer. Very often a gentle prelude to declining it.",
+            "synonyms": [
+              "that's very kind of you",
+              "thank you, that means a lot",
+              "I'm honored"
+            ],
+            "antonyms": [
+              "I'm insulted",
+              "I'm offended"
+            ],
+            "examples": [
+              "\"We'd love you to lead the new team.\" \"I'm flattered, but I need to think about it.\"",
+              "I'm flattered you asked me out, but I'm actually seeing someone."
+            ],
+            "historicalEvolution": "Uses the passive of flatter in its milder sense \"to please with praise\"; as a fixed polite reply it became common in 20th-century speech."
+          },
+          {
+            "term": "don't flatter yourself",
+            "chinese": "别自作多情；别太自以为是",
+            "ipa": "/ˈdoʊnt ˈflætɚ jɚˈsɛlf/",
+            "originalMeaning": "A blunt informal retort meaning \"don't assume you are so important or attractive that this is about you.\" Rude or teasing depending on tone.",
+            "synonyms": [
+              "get over yourself",
+              "don't kid yourself",
+              "it's not about you"
+            ],
+            "antonyms": [
+              "you should be proud",
+              "give yourself some credit"
+            ],
+            "examples": [
+              "\"Did you dress up for me?\" \"Don't flatter yourself; I have a meeting.\"",
+              "Don't flatter yourself; she left early because she was tired, not because of you."
+            ],
+            "historicalEvolution": "Flatter oneself, \"to hold an unjustifiably good opinion of oneself,\" dates from the 1500s; the imperative put-down became a stock phrase in modern informal speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈflæ.tɚ/",
+          "fastIpa": "/ˈflæɾɚ/",
+          "carefulSpeakerGuide": "Two syllables: FLAT-er, stress on the first. Fl is one cluster with no vowel between. Use the open \"cat\" vowel. The ending is an r-colored schwa, er, tongue pulled back.",
+          "fastSpeechFeatures": [
+            "The /t/ between vowels is flapped: \"FLA-der\" /ˈflæɾɚ/.",
+            "In \"I'm flattered,\" the flap appears again: /aɪm ˈflæɾɚd/."
+          ],
+          "intonationAndChunking": "Stress FLAT. \"I'm FLATtered, BUT...\" puts a fall-rise on flattered, signaling a coming refusal; in \"Don't FLATter yourSELF,\" both flatter and self are stressed.",
+          "keyDifference": "Flap the t, FLA-der; a hard British t sounds formal or foreign in American speech."
+        },
+        "grammar": {
+          "structure": "Transitive verb, regular",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "flatter",
+              "explanation": "Regular: flatter, flattered, flattering. Takes a person as object (flatter the boss). Passive be flattered means \"feel pleased and honored\" (I was flattered by the offer). Reflexive flatter oneself (that) means \"believe, perhaps wrongly, something good about oneself.\" Adjective flattering (a flattering photo); noun flattery."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a corporate cocktail party: a young man leans in with an exaggerated smile, hand on heart, complimenting a senior executive who looks mildly amused and skeptical, holding a wine glass, warm indoor evening lighting. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈflæɾɚ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是『奉承话』的标准名词，两地日常对话里都高频出现。",
-     "evidence": [
-      "美式谚语 Flattery will get you nowhere 在美国影视和日常对话中常见",
-      "美国职场语境里辨别 flattery 与真诚反馈是常见话题"
-     ]
+    {
+      "id": "03",
+      "word": "bootlick",
+      "chinese": "谄媚",
+      "ipa": "/ˈbuʔˌlɪk/",
+      "image": "vocab/flattery/03.webp",
+      "analysis": {
+        "translation": "谄媚；拍马屁；舔靴子",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — bootlick is understood in American English and strongly insulting, but the verb is less common than the noun bootlicker and the adjective or noun bootlicking; since about 2020 bootlicker has been widespread online in political arguments about deference to police and power.",
+          "evidence": [
+            "Bootlicker and bootlicking appear far more often than the bare verb bootlick.",
+            "Online political slang: \"bootlicker\" for someone seen as defending authority uncritically.",
+            "Contemptuous, informal register; not for polite workplace complaints, where suck up or kiss up is milder.",
+            "Shared with British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "bootlick",
+            "chinese": "谄媚；拍马屁",
+            "ipa": "/ˈbutˌlɪk/",
+            "originalMeaning": "To flatter and serve someone in power in a humiliating, servile way to gain favor or avoid trouble. Informal and contemptuous; the image is literally licking someone's boots.",
+            "synonyms": [
+              "toady",
+              "grovel",
+              "kiss up",
+              "suck up",
+              "fawn"
+            ],
+            "antonyms": [
+              "defy",
+              "stand up to",
+              "challenge"
+            ],
+            "examples": [
+              "I'm not going to bootlick the new director just to keep my parking spot.",
+              "Half the staff spent the meeting bootlicking, nodding at every bad idea."
+            ],
+            "historicalEvolution": "Formed in American English in the 1840s from boot plus lick, from the older image of licking a superior's boots as a sign of total submission. The noun bootlicker is recorded from the same decade and has always been the more frequent form."
+          },
+          {
+            "term": "bootlicker",
+            "chinese": "马屁精；奴才",
+            "ipa": "/ˈbutˌlɪkɚ/",
+            "originalMeaning": "A person who flatters and obeys powerful people in a servile way. Strong insult; in recent online political use, someone who defends authority, especially the police or the government, uncritically.",
+            "synonyms": [
+              "toady",
+              "sycophant",
+              "suck-up",
+              "lackey",
+              "yes-man"
+            ],
+            "antonyms": [
+              "rebel",
+              "dissenter",
+              "critic"
+            ],
+            "examples": [
+              "He's a total bootlicker; he agrees with whatever the owner says.",
+              "In the comments, anyone who defended the decision got called a bootlicker."
+            ],
+            "historicalEvolution": "Recorded in American English from the 1840s. It surged in social-media political arguments around 2020, when it became a common insult for people seen as siding with police or state power."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈbut.ˌlɪk/",
+          "fastIpa": "/ˈbuʔˌlɪk/",
+          "carefulSpeakerGuide": "Two syllables: BOOT-lick, main stress on BOOT, lighter stress on lick. BOOT has a long oo; lick has short i. Keep both t and k; do not add a vowel after k.",
+          "fastSpeechFeatures": [
+            "The /t/ before /l/ is often glottalized or unreleased: \"boo'-lick.\"",
+            "The final /k/ is unreleased at the end of a phrase."
+          ],
+          "intonationAndChunking": "Compound stress on the first part: BOOTlick, BOOTlicker. In \"a total BOOTlicker,\" boot carries the focus.",
+          "keyDifference": "Contrast the long oo in BOOT with the short i in lick; do not make both vowels the same length."
+        },
+        "grammar": {
+          "structure": "Verb, regular (transitive or intransitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "bootlick",
+              "explanation": "Forms: bootlick, bootlicked, bootlicking. Can take an object (bootlick the boss) or stand alone (stop bootlicking). Family: bootlicker (person, countable noun), bootlicking (noun or adjective: bootlicking behavior). Usually written solid, without a hyphen."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in an open-plan office: an employee hurries to hold the door and carry a coffee for a smug manager, bowing his head with an eager grin, while two coworkers at desks exchange eye-rolls, bright fluorescent office light. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈbuʔˌlɪk/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈflæ tə ri",
-     "fastIpa": "ˈflætəri",
-     "notes": "三音节，重音在第一音节；美式口语中 t 闪音化，整体听感接近『弗莱特瑞』。"
+    {
+      "id": "04",
+      "word": "grovel",
+      "chinese": "卑躬屈膝",
+      "ipa": "/ˈɡrɑvl̩/",
+      "image": "vocab/flattery/04.webp",
+      "analysis": {
+        "translation": "卑躬屈膝；低声下气地哀求",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — grovel is common in American English for acting extremely humble to beg forgiveness or win favor, often used humorously about apologizing to a partner or boss (\"I had to grovel\").",
+          "evidence": [
+            "Common jokey use: \"I'm going to have to grovel\" after forgetting an anniversary.",
+            "In politics and news: \"groveling apology\" is a standard critical phrase.",
+            "American spelling doubles nothing: groveled, groveling (British grovelled, grovelling).",
+            "Neutral to informal register, always implying loss of dignity."
+          ]
+        },
+        "terms": [
+          {
+            "term": "grovel",
+            "chinese": "卑躬屈膝；低声下气",
+            "ipa": "/ˈɡrɑvəl/",
+            "originalMeaning": "To behave with extreme humility toward someone, apologizing or flattering excessively to win forgiveness or favor. Literally, to lie or crawl face down on the ground.",
+            "synonyms": [
+              "kowtow",
+              "beg",
+              "crawl",
+              "abase oneself",
+              "fawn"
+            ],
+            "antonyms": [
+              "stand tall",
+              "defy",
+              "hold one's head high"
+            ],
+            "examples": [
+              "I forgot her birthday, so I spent the whole weekend groveling.",
+              "The CEO issued a groveling apology after the data leak."
+            ],
+            "historicalEvolution": "A back-formation from the adverb groveling, \"face down, prone\" (Middle English on grufe, from Old Norse a grúfu, \"face downward\"), which was misread as a present participle. Shakespeare-era writers used grovel literally; the figurative \"abase oneself\" sense followed in the 1600s."
+          },
+          {
+            "term": "grovel for forgiveness",
+            "chinese": "低声下气地求原谅",
+            "ipa": "/ˈɡrɑvəl fɚ fɚˈɡɪvnəs/",
+            "originalMeaning": "To beg very humbly to be forgiven, often more than seems dignified. Often humorous in everyday speech.",
+            "synonyms": [
+              "beg for forgiveness",
+              "eat humble pie",
+              "plead for mercy"
+            ],
+            "antonyms": [
+              "refuse to apologize",
+              "double down"
+            ],
+            "examples": [
+              "He showed up with flowers to grovel for forgiveness after missing the dinner.",
+              "I'm not going to grovel for forgiveness when I didn't do anything wrong."
+            ],
+            "historicalEvolution": "A modern collocation using grovel's figurative sense with for to mark what is sought; grovel to (a person) is the matching pattern for whom one abases oneself before."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡrɑ.vəl/",
+          "fastIpa": "/ˈɡrɑvl̩/",
+          "carefulSpeakerGuide": "Two syllables: GRAH-vul, stress on the first. Gr is one cluster, no vowel between g and r. Most Americans use the \"father\" vowel (some say GRUH-vul, which is also standard). Make a voiced v with teeth on lip, then a dark l.",
+          "fastSpeechFeatures": [
+            "The ending is a syllabic dark l: /vl̩/.",
+            "In \"groveling,\" the schwa often drops: /ˈɡrɑvlɪŋ/."
+          ],
+          "intonationAndChunking": "Stress GRAH. In \"I had to GROVel,\" grovel carries the focus with a fall; in \"a groveling aPOLogy,\" the noun takes the final stress.",
+          "keyDifference": "Use a real v, not w or b: GRAH-vul, not \"grah-wul.\""
+        },
+        "grammar": {
+          "structure": "Intransitive verb, regular",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "grovel",
+              "explanation": "No direct object: you grovel to a person, before a person, or for something (grovel to the judge; grovel for a second chance). American forms: groveled, groveling; British double the l. The -ing form is common as an adjective: a groveling letter."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a living room at night: a young man kneels by the couch holding a bouquet of flowers and clasping his hands in a pleading gesture while his girlfriend sits with arms crossed, trying not to smile, warm lamp light. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈɡrɑvl̩/"
+      }
     },
-    "usageNotes": "flattery 以不可数名词为主，指『奉承话』整体；注意和真诚的 compliment（赞美）区分：flattery 暗示夸得过头、别有用心。"
-   }
-  },
-  {
-   "id": "06",
-   "word": "fawn",
-   "chinese": "讨好",
-   "ipa": "fɔn",
-   "image": "vocab/flattery/06.webp",
-   "analysis": {
-    "sense": "To try hard to win someone's approval or affection by praising and serving them eagerly, often in an obvious way.",
-    "definition": "To seek favor or attention through exaggerated praise, admiration, or attentiveness — the way an excited dog crowds around its owner.",
-    "forms": [
-     "fawns",
-     "fawned",
-     "fawning"
-    ],
-    "wordFamily": [
-     {
-      "word": "fawning",
-      "pos": "adjective",
-      "chinese": "奉承的"
-     }
-    ],
-    "synonyms": [
-     "flatter",
-     "grovel",
-     "suck up"
-    ],
-    "antonyms": [
-     "ignore",
-     "snub",
-     "challenge"
-    ],
-    "confusables": [
-     "faun",
-     "yawn"
-    ],
-    "examples": [
-     "Reporters fawned over the celebrity as she left the hotel.",
-     "He fawns over the boss every morning with coffee and compliments."
-    ],
-    "history": "源自古英语 fagnian（欢喜、摇尾欢迎），本义是狗见到主人时兴奋地凑上去摇尾巴；14 世纪起用于人，表示『像狗讨好主人一样围着人转』，讨好的画面感来自狗。",
-    "mnemonic": "fawn 的画面是一只狗围着主人摇尾巴打转：人像狗一样围着权贵转着讨好，就是 fawn。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fawn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语和新闻报道都常用，几乎总与 over 连用（fawn over）；语气带贬义，暗示讨好得太明显、没骨气。"
+    {
+      "id": "05",
+      "word": "flattery",
+      "chinese": "奉承话",
+      "ipa": "/ˈflæɾəri/",
+      "image": "vocab/flattery/05.webp",
+      "analysis": {
+        "translation": "奉承；恭维话；阿谀之词",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — flattery is the standard American noun for insincere or excessive praise, common in everyday speech and in well-known fixed sayings such as \"Flattery will get you nowhere.\"",
+          "evidence": [
+            "Stock teasing reply to a compliment: \"Flattery will get you nowhere.\"",
+            "Proverb: \"Imitation is the sincerest form of flattery.\"",
+            "Neutral register; always implies some insincerity or self-interest.",
+            "Uncountable: \"a lot of flattery,\" not \"a flattery.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "flattery",
+            "chinese": "奉承；恭维话",
+            "ipa": "/ˈflætəri/",
+            "originalMeaning": "Excessive or insincere praise, especially praise given to please someone or to get something from them. Neutral register, mildly disapproving.",
+            "synonyms": [
+              "adulation",
+              "sweet talk",
+              "blandishments",
+              "fawning",
+              "buttering up"
+            ],
+            "antonyms": [
+              "criticism",
+              "insult",
+              "honesty"
+            ],
+            "examples": [
+              "She saw through his flattery and asked what he really wanted.",
+              "A little flattery goes a long way when you're asking for a favor."
+            ],
+            "historicalEvolution": "From Old French flaterie, from flater, \"to flatter, caress,\" probably of Germanic origin. Recorded in English from the 1300s, with the same meaning of insincere praise it has today."
+          },
+          {
+            "term": "flattery will get you nowhere",
+            "chinese": "拍马屁没用的",
+            "ipa": "/ˈflætəri wɪl ˈɡɛt ju ˈnoʊˌwɛr/",
+            "originalMeaning": "A teasing reply to a compliment, meaning \"praising me won't make me give you what you want.\" Usually playful; the joking variant \"Flattery will get you everywhere\" means the opposite.",
+            "synonyms": [
+              "nice try",
+              "sweet-talking won't work"
+            ],
+            "antonyms": [
+              "flattery will get you everywhere"
+            ],
+            "examples": [
+              "\"You're the best cook in the family.\" \"Flattery will get you nowhere; you're still doing the dishes.\"",
+              "Flattery will get you nowhere, but I'll think about lending you the car."
+            ],
+            "historicalEvolution": "A 20th-century American catchphrase, popular in films and sitcoms from the mid-1900s; the reversed joke \"Flattery will get you everywhere\" arose alongside it."
+          },
+          {
+            "term": "imitation is the sincerest form of flattery",
+            "chinese": "模仿是最真诚的恭维",
+            "ipa": "/ˌɪməˈteɪʃən ɪz ðə sɪnˈsɪrəst ˈfɔrm əv ˈflætəri/",
+            "originalMeaning": "A proverb: copying someone shows that you genuinely admire them. Often said with a smile when someone's idea or style has been copied.",
+            "synonyms": [
+              "copying is a compliment"
+            ],
+            "antonyms": [
+              "originality"
+            ],
+            "examples": [
+              "My little sister copied my whole outfit, but imitation is the sincerest form of flattery.",
+              "When a rival chain launched the same sandwich, the owner joked that imitation is the sincerest form of flattery."
+            ],
+            "historicalEvolution": "Usually traced to the English writer Charles Caleb Colton, who wrote in 1820 that \"imitation is the sincerest of flattery\"; the wording with \"form\" became the standard version later in the 1800s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈflæ.tə.ri/",
+          "fastIpa": "/ˈflæɾəri/",
+          "carefulSpeakerGuide": "Three syllables: FLAT-uh-ree, stress on the first. Use the open \"cat\" vowel. The middle is a weak schwa; the r is American, not a tap. End with a clear ee.",
+          "fastSpeechFeatures": [
+            "The /t/ is flapped: \"FLA-duh-ree\" /ˈflæɾəri/.",
+            "The middle schwa often merges with the r: /ˈflæɾɚi/."
+          ],
+          "intonationAndChunking": "Stress FLAT. \"FLATtery will get you NOwhere\" has peaks on flattery and nowhere, with a firm fall at the end.",
+          "keyDifference": "Flap the t and keep the middle syllable tiny; three equal syllables sound stiff."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "flattery",
+              "explanation": "No plural and no a: \"a lot of flattery,\" \"a little flattery,\" \"His flattery didn't work.\" To count individual remarks, say a compliment or a flattering remark. Family: flatter (verb), flatterer (person), flattering (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a family kitchen: a teenage boy with a big charming grin hugs his mother from the side while she, holding car keys out of his reach, gives him a knowing, skeptical smile, warm natural daylight. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈflæɾəri/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报 IPA 标了英式长音 fɔːn，美式读法不拖长，作 fɔn 收录。",
-     "evidence": [
-      "美国娱乐新闻常用 fans fawning over 明星的表述",
-      "美式发音为 /fɔn/，无英式长音拖尾"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "fɔn",
-     "fastIpa": "fɔn",
-     "notes": "单音节；aw 读 /ɔ/，口型张开，别读成汉语拼音式的『方』。"
-    },
-    "usageNotes": "固定搭配 fawn over someone（围着某人讨好）；fawn 另有『小鹿、浅黄褐色』的名词义，靠语境区分，本卡只收讨好义。"
-   }
-  },
-  {
-   "id": "07",
-   "word": "wheedle",
-   "chinese": "用甜言蜜语骗取",
-   "ipa": "ˈwidəl",
-   "image": "vocab/flattery/07.webp",
-   "analysis": {
-    "sense": "To persuade someone to give you something or do what you want by using soft, flattering, coaxing words.",
-    "definition": "To coax or persuade someone through gentle flattery and sweet talk, often to extract a favor, money, information, or permission they would not otherwise give.",
-    "forms": [
-     "wheedles",
-     "wheedled",
-     "wheedling"
-    ],
-    "wordFamily": [
-     {
-      "word": "wheedling",
-      "pos": "adjective",
-      "chinese": "哄骗的；软磨硬泡的"
-     }
-    ],
-    "synonyms": [
-     "cajole",
-     "coax",
-     "sweet-talk"
-    ],
-    "antonyms": [
-     "demand",
-     "order",
-     "force"
-    ],
-    "confusables": [
-     "needle",
-     "weed"
-    ],
-    "examples": [
-     "She wheedled an extra day off out of her manager.",
-     "The kids wheedled their dad into buying ice cream."
-    ],
-    "history": "来源不确定，可能来自德语 wedeln（摇尾巴讨好）：17 世纪进入英语后专指『用软话把东西从别人口袋里哄出来』，从一开始就带着『甜言蜜语有所图』的意味。",
-    "mnemonic": "wheedle 听起来像『软磨』：不吵不闹，用蜜糖一样的话慢慢磨，直到把想要的东西磨到手。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Wheedle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语里带点幽默感的动词，常用于孩子哄父母、员工哄上司的场景；语气多为调侃而非严厉指责。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，是两地口语里『哄骗到手』的常用词，美国日常对话和小说里都很常见。",
-     "evidence": [
-      "美国日常说法，如 wheedle money out of someone",
-      "美剧中孩子哄家长的场景常用 wheedle 描述"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈwi dəl",
-     "fastIpa": "ˈwidəl",
-     "notes": "重音在第一音节；wh 美式多读 /w/；-dle 读 /dəl/，别在 d 后加元音硬读。"
-    },
-    "usageNotes": "经典句型 wheedle something out of someone（从某人那里哄出某物）和 wheedle someone into doing something（哄得某人做某事）；重点在『骗取到手』，不只是夸两句。"
-   }
-  },
-  {
-   "id": "08",
-   "word": "sycophant",
-   "chinese": "马屁精",
-   "ipa": "ˈsɪkəfənt",
-   "image": "vocab/flattery/08.webp",
-   "analysis": {
-    "sense": "A person who flatters powerful people in an obvious, self-serving way to gain advantage — a professional-grade suck-up.",
-    "definition": "Someone who acts excessively obedient and flattering toward important people in order to gain advantage; the noun for the person, not the act.",
-    "forms": [
-     "sycophants"
-    ],
-    "wordFamily": [
-     {
-      "word": "sycophancy",
-      "pos": "noun",
-      "chinese": "阿谀奉承"
-     },
-     {
-      "word": "sycophantic",
-      "pos": "adjective",
-      "chinese": "阿谀奉承的"
-     }
-    ],
-    "synonyms": [
-     "bootlicker",
-     "toady",
-     "yes-man"
-    ],
-    "antonyms": [
-     "critic",
-     "straight shooter"
-    ],
-    "confusables": [
-     "psychopath",
-     "elephant"
-    ],
-    "examples": [
-     "The CEO surrounded himself with sycophants who never disagreed.",
-     "Don't be such a sycophant — the manager can tell it's fake."
-    ],
-    "history": "源自希腊语 sykophantēs（告密者、诬告者），经拉丁语和法语进入英语；16 世纪后词义从『告密者』滑向『靠奉承权贵吃饭的人』，如今是『马屁精』最书面的说法。",
-    "mnemonic": "sycophant 是『职业级马屁精』的学名：syco- 记成『赛过』——拍马屁赛过所有人的那个人。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sycophant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "偏正式、书面色彩强，常出现在新闻评论和严肃讨论里；日常口语里美国人更常说 suck-up 或 bootlicker。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用名词；海报 IPA 把尾音节误标为 fænt，标准美式读法是 ˈsɪkəfənt（尾音节轻读 ə），本卡已订正。",
-     "evidence": [
-      "美国政治评论中常用 sycophants 形容围着领导转的人",
-      "Merriam-Webster 标注读音 /ˈsɪkəfənt/，尾音节为弱读 ə"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈsɪ kə fənt",
-     "fastIpa": "ˈsɪkəfənt",
-     "notes": "重音在第一音节；ph 读 /f/；后两个音节都弱读成 ə，别按海报标音读成重读的 fænt。"
-    },
-    "usageNotes": "sycophant 指『人』（马屁精本人），形容词是 sycophantic；语气比 suck-up 正式、比 bootlicker 文雅，写评论时用它最得体。"
-   }
-  },
-  {
-   "id": "09",
-   "word": "cajole",
-   "chinese": "哄骗",
-   "ipa": "kəˈdʒoʊl",
-   "image": "vocab/flattery/09.webp",
-   "analysis": {
-    "sense": "To gently persuade someone to do something by talking to them in a friendly, flattering, coaxing way.",
-    "definition": "To persuade someone through gentle urging, praise, or promises — talking them into something they were at first unwilling to do.",
-    "forms": [
-     "cajoles",
-     "cajoled",
-     "cajoling"
-    ],
-    "wordFamily": [
-     {
-      "word": "cajolery",
-      "pos": "noun",
-      "chinese": "哄骗；甜言蜜语"
-     }
-    ],
-    "synonyms": [
-     "wheedle",
-     "coax",
-     "persuade"
-    ],
-    "antonyms": [
-     "force",
-     "threaten",
-     "command"
-    ],
-    "confusables": [
-     "console",
-     "enjoy"
-    ],
-    "examples": [
-     "She cajoled her brother into driving her to the airport.",
-     "It took an hour of cajoling, but the toddler finally ate her vegetables."
-    ],
-    "history": "源自法语 cajoler（哄、逗弄，原指学鸟叫逗鸟）：17 世纪进入英语，字面画面是『像逗笼中鸟一样软声细语』，引申为用好话把人哄得答应要求。",
-    "mnemonic": "cajole 的画面是逗鸟：拿着好话一点点逗、一句句哄，最后让对方心甘情愿点头。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cajole' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语书面都通用，语气比 wheedle 中性：可以是善意的软磨，也可以是带目的的哄骗，靠语境判断。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报 IPA 用英式双元音 əʊ，美式读法是 oʊ（kəˈdʒoʊl），本卡按美式订正。",
-     "evidence": [
-      "美国日常口语常见句型 cajole someone into doing something",
-      "美式词典标注读音为 /kəˈdʒoʊl/"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "kə ˈdʒoʊl",
-     "fastIpa": "kəˈdʒoʊl",
-     "notes": "重音在第二音节；j 读 /dʒ/；词尾 -ole 美式读 /oʊl/，不要读成英式的 /əʊl/。"
-    },
-    "usageNotes": "高频句型 cajole someone into/out of doing something；和 wheedle 的区别：cajole 强调『哄得答应』，wheedle 更强调『把东西哄到手』。"
-   }
-  },
-  {
-   "id": "10",
-   "word": "toady",
-   "chinese": "阿谀奉承者",
-   "ipa": "ˈtoʊdi",
-   "image": "vocab/flattery/10.webp",
-   "analysis": {
-    "sense": "A person who flatters and serves someone powerful in a servile way, hoping to be rewarded — a lackey.",
-    "definition": "Someone who behaves in an excessively friendly, obedient way toward a powerful person in order to gain favor; also used as a verb meaning to act that way.",
-    "forms": [
-     "toadies",
-     "toadied",
-     "toadying"
-    ],
-    "wordFamily": [
-     {
-      "word": "toadyism",
-      "pos": "noun",
-      "chinese": "阿谀奉承（风气）"
-     }
-    ],
-    "synonyms": [
-     "sycophant",
-     "bootlicker",
-     "lackey"
-    ],
-    "antonyms": [
-     "critic",
-     "rebel"
-    ],
-    "confusables": [
-     "today",
-     "toad"
-    ],
-    "examples": [
-     "He surrounded himself with toadies who laughed at all his jokes.",
-     "She refused to toady to the new director just to keep her position."
-    ],
-    "history": "是 toad-eater（吃蟾蜍的人）的缩略：旧时江湖郎中的跟班要当众假装吃下有毒蟾蜍来证明药效，这种『为主子什么都肯干』的跟班，就成了阿谀奉承者的代称。",
-    "mnemonic": "toady 来自 toad（蟾蜍）：连蟾蜍都肯替主子吃的人，奉承到了没有底线的地步。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Toady' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语和评论里常见的贬义名词，比 sycophant 更口语、更带画面感；也可以作动词（toady to someone）。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报 IPA 用英式 əʊ，美式读法是 ˈtoʊdi，本卡按美式订正。",
-     "evidence": [
-      "美国职场与政治评论中常用 toadies 形容领导身边的奉承者",
-      "美式词典标注读音为 /ˈtoʊdi/"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈtoʊ di",
-     "fastIpa": "ˈtoʊdi",
-     "notes": "重音在第一音节；oa 美式读 /oʊ/ 的双元音，别按英式 /əʊ/ 的起点读。"
-    },
-    "usageNotes": "toady 既是名词（奉承者本人）也能作动词（toady to the boss）；和 sycophant 同义，但 toady 更口语、侮辱感更直接。"
-   }
-  },
-  {
-   "id": "11",
-   "word": "blandish",
-   "chinese": "甜言蜜语哄骗",
-   "ipa": "ˈblændɪʃ",
-   "image": "vocab/flattery/11.webp",
-   "analysis": {
-    "sense": "To coax or persuade someone with gentle flattery and kind-sounding words.",
-    "definition": "To persuade someone by using flattering, soothing words — winning them over with sweet talk rather than arguments or pressure.",
-    "forms": [
-     "blandishes",
-     "blandished",
-     "blandishing"
-    ],
-    "wordFamily": [
-     {
-      "word": "blandishment",
-      "pos": "noun",
-      "chinese": "甜言蜜语；哄骗"
-     },
-     {
-      "word": "bland",
-      "pos": "adjective",
-      "chinese": "平淡的；温和的"
-     }
-    ],
-    "synonyms": [
-     "wheedle",
-     "cajole",
-     "flatter"
-    ],
-    "antonyms": [
-     "threaten",
-     "bully",
-     "order"
-    ],
-    "confusables": [
-     "bland",
-     "brandish"
-    ],
-    "examples": [
-     "He tried to blandish the guard into letting him through.",
-     "No amount of blandishing could change her mind."
-    ],
-    "history": "源自拉丁语 blandus（温柔的、讨好的）经古法语 blandir 进入英语，本义『用温柔的话抚平对方』；名词 blandishments（甜言蜜语）比动词本身更常见，是古典修辞里的奉承术。",
-    "mnemonic": "blandish 和 bland（温和）同根：用最温和、最顺耳的话把人哄软——甜言蜜语就是它的武器。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English words 'Blandish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "偏正式、书面色彩较强的动词，日常口语里美国人更常用 sweet-talk 或 cajole；blandish 多见于小说和评论。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用的书面动词；海报把这个动词 gloss 成名词短语『甜言蜜语』，本卡卡面订正为动词义『甜言蜜语哄骗』。",
-     "evidence": [
-      "美国文学与新闻评论中可见 blandishments 指奉承话术",
-      "Merriam-Webster 收录该动词义，无英式标记"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈblæn dɪʃ",
-     "fastIpa": "ˈblændɪʃ",
-     "notes": "重音在第一音节；结尾 -ish 读 /ɪʃ/，轻轻带过即可。"
-    },
-    "usageNotes": "动词 blandish 日常少用，名词复数 blandishments（甜言蜜语）更常见：She ignored his blandishments. 注意别和 brandish（挥舞武器）拼混。"
-   }
-  },
-  {
-   "id": "12",
-   "word": "adulatory",
-   "chinese": "阿谀的",
-   "ipa": "ˈædʒələˌtɔri",
-   "image": "vocab/flattery/12.webp",
-   "analysis": {
-    "sense": "Full of excessive, insincere praise; flattering in an over-the-top way.",
-    "definition": "Expressing admiration that is exaggerated and not sincere — used for praise, reviews, crowds, or coverage that goes far beyond what is deserved.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "adulation",
-      "pos": "noun",
-      "chinese": "阿谀；过度吹捧"
-     },
-     {
-      "word": "adulate",
-      "pos": "verb",
-      "chinese": "阿谀奉承"
-     }
-    ],
-    "synonyms": [
-     "fawning",
-     "flattering",
-     "sycophantic"
-    ],
-    "antonyms": [
-     "critical",
-     "honest",
-     "blunt"
-    ],
-    "confusables": [
-     "adultery",
-     "adulatory vs flattering"
-    ],
-    "examples": [
-     "The biography is so adulatory that it reads like an ad.",
-     "He soaked up the adulatory cheers of the crowd."
-    ],
-    "history": "源自拉丁语 adulari（像狗一样摇尾讨好主人）：罗马人用这个词形容狗对主人的谄媚，后来专指人过度的吹捧；adulatory 是它的形容词形式，常用于批评无原则的吹捧报道。",
-    "mnemonic": "adulatory 的老祖宗是『狗摇尾巴讨好主人』：吹捧得像摇尾巴一样卖力，就是阿谀的。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English words 'Adulatory' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "正式书面形容词，常见于书评、影评和政治评论，用来批评『吹得过头』的赞美；日常口语很少用。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报 IPA 拼写混乱（ædʒʊleɪtəri），标准美式读法是 ˈædʒələˌtɔri，本卡已订正。",
-     "evidence": [
-      "美国媒体评论中常用 adulatory coverage 批评一边倒的吹捧报道",
-      "Merriam-Webster 标注读音 /ˈædʒələˌtɔri/"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈæ dʒə lə ˌtɔ ri",
-     "fastIpa": "ˈædʒələˌtɔri",
-     "notes": "主重音在第一音节，次重音在 tor；中间两个音节都弱读 ə，连起来别逐字顿开。"
-    },
-    "usageNotes": "adulatory 修饰 praise / reviews / crowds / coverage 这类『吹捧性内容』；千万别和 adultery（通奸）拼混——只差几个字母，意思天差地别。"
-   }
-  },
-  {
-   "id": "13",
-   "word": "butter up",
-   "chinese": "巴结",
-   "ipa": "ˈbʌtɚ ʌp",
-   "image": "vocab/flattery/13.webp",
-   "analysis": {
-    "sense": "To flatter someone a lot, usually because you want them to do something for you.",
-    "definition": "To praise or be extra nice to someone in a calculated way, softening them up so they will say yes to a favor, request, or deal.",
-    "forms": [
-     "butters up",
-     "buttered up",
-     "buttering up"
-    ],
-    "wordFamily": [
-     {
-      "word": "butter-up",
-      "pos": "noun",
-      "chinese": "巴结；讨好（行为）"
-     }
-    ],
-    "synonyms": [
-     "flatter",
-     "suck up to",
-     "sweet-talk"
-    ],
-    "antonyms": [
-     "insult",
-     "confront",
-     "criticize"
-    ],
-    "confusables": [
-     "butter",
-     "batter up"
-    ],
-    "examples": [
-     "He buttered up the boss all week before asking for a raise.",
-     "Are you buttering me up because you need a favor?"
-    ],
-    "history": "一种说法来自印度宗教习俗：向神像涂抹酥油以示讨好；英语里 19 世纪起用 butter up 形容『像抹黄油一样把人抹顺、抹软』，黄油的滑腻感正对应奉承的油滑。",
-    "mnemonic": "butter up 的画面是抹黄油：把好话像黄油一样厚厚抹上去，人就被抹软、抹滑，答应你的请求。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English words 'Butter up' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "地道的美式口语短语动词，语气轻松带调侃，是日常对话里说『巴结讨好』的首选说法之一。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "美式日常口语的代表性奉承短语，美国人在家庭和职场对话里高频使用，语气亲切随意。",
-     "evidence": [
-      "美国日常对话高频句，如 He's just buttering you up",
-      "美剧和情景喜剧中求人办事前讨好的经典说法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈbʌ tɚ ʌp",
-     "fastIpa": "ˈbʌtɚ ʌp",
-     "notes": "butter 的 t 美式读闪音，听感像『巴德尔』；up 单独重读，两个词连读时不要吞掉 p。"
-    },
-    "usageNotes": "butter someone up 是可分短语：butter the boss up / butter him up 都可以；它暗示『先讨好、后求人』，对方常半开玩笑地戳穿：You're just buttering me up."
-   }
-  },
-  {
-   "id": "14",
-   "word": "servile",
-   "chinese": "奴性的",
-   "ipa": "ˈsɝvəl",
-   "image": "vocab/flattery/14.webp",
-   "analysis": {
-    "sense": "Too eager to serve and please others, like a slave; lacking any independence or dignity.",
-    "definition": "Behaving in an extremely submissive way, always ready to obey and please, as if one had the status and mindset of a servant or slave.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "servility",
-      "pos": "noun",
-      "chinese": "奴性；卑屈"
-     },
-     {
-      "word": "serve",
-      "pos": "verb",
-      "chinese": "服务；服侍"
-     }
-    ],
-    "synonyms": [
-     "obsequious",
-     "submissive",
-     "slavish"
-    ],
-    "antonyms": [
-     "assertive",
-     "independent",
-     "proud"
-    ],
-    "confusables": [
-     "service",
-     "civil"
-    ],
-    "examples": [
-     "The staff were trained to be polite, not servile.",
-     "He hated the servile way the aides jumped at every order."
-    ],
-    "history": "源自拉丁语 servus（奴隶）：servile 字面就是『奴隶式的』，16 世纪进入英语后专指那种把自己当奴仆、毫无骨气的顺从，是英语里批判奴性最重的词之一。",
-    "mnemonic": "servile 里藏着 serve（服务）加奴隶根 servus：服务到把自己当奴隶，就是奴性的。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English words 'Servile' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "偏正式的贬义形容词，多用于评论和书面批评；日常口语里形容人没骨气更常用 spineless 或直接描述行为。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报给的是英式读法 ˈsɜːvaɪl，美式标准读法是 ˈsɝvəl（带儿化音），本卡按美式订正。",
-     "evidence": [
-      "Merriam-Webster 首选读音为 /ˈsɝvəl/，带美式儿化元音",
-      "美国评论写作中 servile 是常见的批评用词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈsɝ vəl",
-     "fastIpa": "ˈsɝvəl",
-     "notes": "重音在第一音节；美式 er 读儿化音 /ɝ/，舌尖轻卷；别按海报的英式标音读成长音。"
-    },
-    "usageNotes": "servile 是很重的指责（等于骂人奴性），只能用于批评现象或行为，绝不能用来形容服务人员的礼貌——那不是描述，是侮辱。"
-   }
-  },
-  {
-   "id": "15",
-   "word": "curry favor",
-   "chinese": "讨好",
-   "ipa": "ˈkɝi ˈfeɪvɚ",
-   "image": "vocab/flattery/15.webp",
-   "analysis": {
-    "sense": "To try to win someone's approval or special treatment through flattery or helpful acts.",
-    "definition": "To seek favor or advantage by flattering someone in power or doing things calculated to please them, usually for selfish reasons.",
-    "forms": [
-     "curries favor",
-     "curried favor",
-     "currying favor"
-    ],
-    "wordFamily": [
-     {
-      "word": "favor",
-      "pos": "noun",
-      "chinese": "恩惠；好感"
-     }
-    ],
-    "synonyms": [
-     "suck up",
-     "butter up",
-     "ingratiate"
-    ],
-    "antonyms": [
-     "alienate",
-     "offend",
-     "stand up to"
-    ],
-    "confusables": [
-     "curry (the dish)",
-     "carry favor"
-    ],
-    "examples": [
-     "He's clearly currying favor with the new manager.",
-     "Politicians curry favor with voters before every election."
-    ],
-    "history": "和咖喱无关：curry 原义是『梳刷马匹』，源自一首中世纪寓言里名为 Fauvel 的马（象征虚伪），人们『给 Fauvel 刷毛』就是讨好权贵；后来 Fauvel 被误听成 favor，固定成 curry favor。",
-    "mnemonic": "curry favor 不是『咖喱恩惠』：画面是给权贵的马刷毛献殷勤——刷马刷得越勤，讨好得越露骨。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English words 'Curry favor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语和新闻里都常见的固定短语，总带贬义，指责人『刻意讨好有所图』；几乎总以 currying favor 的进行式面貌出现。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用习语；海报用的正是美式拼写 favor（英式为 favour），本卡按美式拼写收录。",
-     "evidence": [
-      "美国政治新闻常用 curry favor with voters/donors 的表述",
-      "帖中拼写 favor 为美式拼法（英式作 favour）"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈkɝ i ˈfeɪ vɚ",
-     "fastIpa": "ˈkɝi ˈfeɪvɚ",
-     "notes": "curry 的 ur 美式读儿化音 /ɝ/；favor 两音节都带 -or 的儿化尾音 /ɚ/。"
-    },
-    "usageNotes": "完整句型是 curry favor with someone；记住它和咖喱（curry the dish）毫无关系，词源是『刷马讨好』，别被拼写带偏。"
-   }
-  },
-  {
-   "id": "16",
-   "word": "obsequious",
-   "chinese": "谄媚的",
-   "ipa": "əbˈsikwiəs",
-   "image": "vocab/flattery/16.webp",
-   "analysis": {
-    "sense": "Excessively eager to please and obey, in a way that feels fake and lacking in dignity.",
-    "definition": "Showing an exaggerated willingness to serve, praise, and obey — the kind of attentiveness that makes observers uncomfortable because it is so clearly performed.",
-    "forms": [
-     "obsequiously"
-    ],
-    "wordFamily": [
-     {
-      "word": "obsequiousness",
-      "pos": "noun",
-      "chinese": "谄媚；卑屈"
-     }
-    ],
-    "synonyms": [
-     "servile",
-     "fawning",
-     "sycophantic"
-    ],
-    "antonyms": [
-     "assertive",
-     "dignified",
-     "straightforward"
-    ],
-    "confusables": [
-     "obsequious vs obedient",
-     "subsequent"
-    ],
-    "examples": [
-     "The waiter was so obsequious that it made us uncomfortable.",
-     "He gave an obsequious smile and agreed with everything the client said."
-    ],
-    "history": "源自拉丁语 obsequiosus（顺从的），由 obsequi（顺服、跟随）派生，本义『跟在人身后亦步亦趋』；进入英语后专指那种殷勤过头、让人起鸡皮疙瘩的奉承态度。",
-    "mnemonic": "obsequious 记成『跟屁虫式殷勤』：紧跟在人身后点头哈腰，勤快到让人不舒服，就是谄媚的。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English words 'Obsequious' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "正式书面形容词，常见于小说和评论；日常口语里美国人会用更直白的说法，但 obsequious 在 B2–C1 阅读中很常见。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报把 see 标成长音 siː，标准美式读法是短音 ˈsi（əbˈsikwiəs），本卡已订正。",
-     "evidence": [
-      "美国小说与评论中描写谄媚态度的常用词",
-      "美式词典标注读音为 /əbˈsikwiəs/，重读音节为短 i"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "əb ˈsi kwi əs",
-     "fastIpa": "əbˈsikwiəs",
-     "notes": "重音在第二音节；开头 əb 轻读；qui 读 /kwi/ 连贯滑过，四音节别拖长。"
-    },
-    "usageNotes": "obsequious 形容态度和人都可以（an obsequious assistant）；它比 polite 高出好几个量级且带贬义，夸人服务好请用 attentive，不要用 obsequious。"
-   }
-  },
-  {
-   "id": "17",
-   "word": "suck up",
-   "chinese": "拍马屁",
-   "ipa": "sʌk ʌp",
-   "image": "vocab/flattery/17.webp",
-   "analysis": {
-    "sense": "To flatter or be extra nice to someone in authority because you want them to like you or help you.",
-    "definition": "To behave in an obsequiously nice, flattering way toward a teacher, boss, or other authority figure in order to gain favor — the classic everyday American term for flattery with an agenda.",
-    "forms": [
-     "sucks up",
-     "sucked up",
-     "sucking up"
-    ],
-    "wordFamily": [
-     {
-      "word": "suck-up",
-      "pos": "noun",
-      "chinese": "马屁精"
-     }
-    ],
-    "synonyms": [
-     "butter up",
-     "brown-nose",
-     "kiss up to"
-    ],
-    "antonyms": [
-     "talk back",
-     "stand up to",
-     "ignore"
-    ],
-    "confusables": [
-     "suck",
-     "soak up"
-    ],
-    "examples": [
-     "He's always sucking up to the teacher before grades come out.",
-     "Stop sucking up — the boss knows exactly what you're doing."
-    ],
-    "history": "20 世纪中期在美国口语中流行：suck 本义『吸』，这里的画面是卑微地凑上去讨好；名词 suck-up（马屁精）随之固定，成为美国校园和职场里最日常的『拍马屁』说法。",
-    "mnemonic": "suck up 就是『凑上去吸好感』：围着老师和老板转、把好话一口口喂过去——美国版拍马屁的招牌动作。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English words 'Suck up' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "最地道的美式口语说法，校园和职场吐槽里天天出现；语气随意带调侃，正式写作中应换用 flatter 或 ingratiate。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "地道的美式口语短语，是美国人说『拍马屁』时最先想到的词；名词 suck-up 也是美式校园与职场常用词。",
-     "evidence": [
-      "美国校园口语中 He's such a suck-up 是高频吐槽",
-      "美式职场对话里 suck up to the boss 随处可见"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "sʌk ʌp",
-     "fastIpa": "sʌk ʌp",
-     "notes": "两个词都读短音 /ʌ/；连读时 suck 的 k 与 up 连成一个轻爆破，别在中间停顿。"
-    },
-    "usageNotes": "句型是 suck up to someone（对某人拍马屁），to 不能省；名词 suck-up 指马屁精本人。同义的 brown-nose、kiss up 也是美式说法，可互相替换。"
-   }
-  },
-  {
-   "id": "18",
-   "word": "fawning",
-   "chinese": "奉承的",
-   "ipa": "ˈfɔnɪŋ",
-   "image": "vocab/flattery/18.webp",
-   "analysis": {
-    "sense": "Showing exaggerated praise, admiration, or affection in order to please someone — obviously flattering.",
-    "definition": "Marked by excessive, eager praise or attention meant to win favor; used for compliments, coverage, crowds, and behavior that tries too hard to please.",
-    "forms": [],
-    "wordFamily": [
-     {
+    {
+      "id": "06",
       "word": "fawn",
-      "pos": "verb",
-      "chinese": "讨好"
-     },
-     {
-      "word": "fawningly",
-      "pos": "adverb",
-      "chinese": "奉承地"
-     }
-    ],
-    "synonyms": [
-     "adulatory",
-     "obsequious",
-     "flattering"
-    ],
-    "antonyms": [
-     "critical",
-     "indifferent",
-     "hostile"
-    ],
-    "confusables": [
-     "fawn (young deer)",
-     "yawning"
-    ],
-    "examples": [
-     "The article was full of fawning praise for the billionaire.",
-     "He hated the fawning attention of the local press."
-    ],
-    "history": "来自动词 fawn（像狗摇尾讨好主人，源自古英语 fagnian『欢喜』）：fawning 是它的形容词化形式，19 世纪起常被评论家用来形容『谄媚式吹捧』的报道和人群。",
-    "mnemonic": "fawning 是 fawn 的形容词版：画面里一群人像摇尾巴的狗一样围着名人转着夸——那就是奉承的。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English words 'Fawning' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语和媒体评论都常用，尤其爱修饰 praise / coverage / article 这类名词，指出『夸得谄媚』；语气明确贬义。"
+      "chinese": "讨好",
+      "ipa": "/fɑn/",
+      "image": "vocab/flattery/06.webp",
+      "analysis": {
+        "translation": "奉承；讨好；巴结",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — fawn as a verb is standard American English, nearly always in \"fawn over\" (or the more formal \"fawn on\"); it describes excessive, eager admiration or attention and is common in journalism and everyday commentary.",
+          "evidence": [
+            "Typical pattern: \"Reporters fawned over the new star.\"",
+            "The adjective fawning is very common: \"fawning coverage.\"",
+            "Homograph: fawn also means a baby deer and a light tan color; context makes the difference clear.",
+            "Neutral to formal register, always disapproving."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fawn",
+            "chinese": "奉承；讨好",
+            "ipa": "/fɔn/",
+            "originalMeaning": "To try to win favor by excessive praise, admiration, or attention; to act overly eager to please. Disapproving. The image is of a dog showing affection by wagging and crouching.",
+            "synonyms": [
+              "grovel",
+              "toady",
+              "gush",
+              "dote",
+              "kowtow"
+            ],
+            "antonyms": [
+              "snub",
+              "ignore",
+              "criticize"
+            ],
+            "examples": [
+              "The waiters fawned all evening because they recognized the actor.",
+              "I hate watching people fawn just because someone has money."
+            ],
+            "historicalEvolution": "From Old English fagnian, \"to rejoice, be glad,\" related to fain, \"glad.\" In Middle English it described a dog showing delight by wagging and crouching, then people seeking favor servilely. It is unrelated to fawn \"young deer,\" which comes from Old French faon."
+          },
+          {
+            "term": "fawn over",
+            "chinese": "对……百般讨好；对……大献殷勤",
+            "ipa": "/ˈfɔn ˌoʊvɚ/",
+            "originalMeaning": "To give someone or something excessive, gushing admiration or attention, usually to win favor. The most common way the verb is used.",
+            "synonyms": [
+              "gush over",
+              "dote on",
+              "make a fuss over",
+              "suck up to"
+            ],
+            "antonyms": [
+              "snub",
+              "ignore",
+              "give the cold shoulder"
+            ],
+            "examples": [
+              "Everyone at the party fawned over the senator's daughter.",
+              "My parents fawn over the new puppy more than they ever did over me."
+            ],
+            "historicalEvolution": "Fawn on or upon is the older pattern, from Middle English; fawn over became the more frequent American form in the 20th century, parallel to gush over and fuss over."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/fɔn/",
+          "fastIpa": "/fɑn/",
+          "carefulSpeakerGuide": "One syllable: FAWN, with an open aw vowel and a clear n. Many Americans pronounce it exactly like \"fon\" (rhymes with \"on\"). Do not add a w glide or round the lips heavily.",
+          "fastSpeechFeatures": [
+            "Speakers with the cot-caught merger say /fɑn/, so fawn and the start of \"fond\" sound alike.",
+            "In \"fawn over,\" the /n/ links to the vowel: /ˈfɔnoʊvɚ/."
+          ],
+          "intonationAndChunking": "In \"FAWN over,\" fawn takes the stress and over is lighter; in \"fawned over the NEW STAR,\" the object takes the final stress.",
+          "keyDifference": "Keep it one clean syllable with an open vowel; avoid \"fown\" or \"foan.\""
+        },
+        "grammar": {
+          "structure": "Intransitive verb, regular; used with over or on",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "fawn",
+              "explanation": "Forms: fawn, fawned, fawning. Normally followed by over or on (fawn over a celebrity); it rarely takes a direct object. The -ing form is a common adjective: fawning praise. As a noun, fawn means a young deer (countable) or a light tan color, which are separate words."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a red-carpet style charity gala: a cluster of guests crowd around a famous-looking man in a tuxedo, smiling too widely and reaching to shake his hand, while he looks slightly overwhelmed, warm event lighting with soft bokeh. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/fɑn/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用形容词；海报 IPA 沿用英式长音标记，美式读法 ˈfɔnɪŋ 不拖长，本卡按美式收录。",
-     "evidence": [
-      "美国媒体常用 fawning coverage 批评谄媚报道",
-      "美式发音为 /ˈfɔnɪŋ/"
-     ]
+    {
+      "id": "07",
+      "word": "wheedle",
+      "chinese": "用甜言蜜语骗取",
+      "ipa": "/ˈwiɾl̩/",
+      "image": "vocab/flattery/07.webp",
+      "analysis": {
+        "translation": "用甜言蜜语骗取；哄诱",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — wheedle is understood by educated Americans and used in writing and somewhat literary speech, typically in \"wheedle something out of someone\"; in casual talk Americans more often say sweet-talk or talk someone into it.",
+          "evidence": [
+            "Common pattern: \"wheedle money out of her parents,\" \"wheedle information out of him.\"",
+            "Frequent in journalism and fiction; less frequent in everyday conversation.",
+            "Casual equivalents: sweet-talk, butter up, talk someone into.",
+            "Suggests manipulation with charm, mildly disapproving or affectionate when used about children."
+          ]
+        },
+        "terms": [
+          {
+            "term": "wheedle",
+            "chinese": "用甜言蜜语骗取；哄诱",
+            "ipa": "/ˈwidəl/",
+            "originalMeaning": "To persuade someone to do or give something by coaxing, flattery, and charm rather than argument. Mildly disapproving; often used of children or manipulators.",
+            "synonyms": [
+              "coax",
+              "cajole",
+              "sweet-talk",
+              "inveigle",
+              "blandish"
+            ],
+            "antonyms": [
+              "force",
+              "demand",
+              "coerce"
+            ],
+            "examples": [
+              "The kids tried to wheedle their dad into buying ice cream before dinner.",
+              "She wheedled her way into the VIP area by chatting up the bouncer."
+            ],
+            "historicalEvolution": "First recorded in the 1660s; of uncertain origin. It may come from German wedeln, \"to wag the tail, fawn,\" from Wedel, \"tail, fan,\" but the link is not proven."
+          },
+          {
+            "term": "wheedle something out of someone",
+            "chinese": "从某人那里哄出某物",
+            "ipa": "/ˈwidəl ˈsʌmθɪŋ ˈaʊt əv ˈsʌmˌwʌn/",
+            "originalMeaning": "To get money, information, or a promise from someone by flattery and coaxing. The most common construction with wheedle.",
+            "synonyms": [
+              "coax something out of someone",
+              "worm something out of someone",
+              "sweet-talk someone into giving"
+            ],
+            "antonyms": [
+              "extort",
+              "force out of"
+            ],
+            "examples": [
+              "My niece always manages to wheedle a few extra dollars out of her grandma.",
+              "The reporter wheedled the name of the buyer out of a real-estate agent."
+            ],
+            "historicalEvolution": "The out of pattern, marking the source of what is obtained, has accompanied wheedle since the 1700s, parallel to coax out of and worm out of."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwi.dəl/",
+          "fastIpa": "/ˈwiɾl̩/",
+          "carefulSpeakerGuide": "Two syllables: WEE-dl, stress on the first. Most Americans start with a plain w (the old hw is rare today). The ee is long and tense. End with a dark syllabic l right after the d.",
+          "fastSpeechFeatures": [
+            "The /d/ between the vowel and l is flapped: /ˈwiɾl̩/.",
+            "The ending is a syllabic dark l; there is no clear vowel between d and l."
+          ],
+          "intonationAndChunking": "Stress WEE. In \"wheedle a few DOLlars out of her GRANDma,\" the object and source take the main stresses, and wheedle a lighter one.",
+          "keyDifference": "Start with w, not v, and keep the ee long; \"veedle\" or \"widdle\" changes the word."
+        },
+        "grammar": {
+          "structure": "Transitive verb, regular",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "wheedle",
+              "explanation": "Forms: wheedle, wheedled, wheedling. Patterns: wheedle someone into doing something; wheedle something out of someone; wheedle one's way into or out of something. The -ing form serves as an adjective (a wheedling voice)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a grocery store checkout line: a small girl tugs at her father's sleeve and looks up with big pleading eyes and a sweet smile, pointing toward a candy rack, while he hesitates with a half-smile, bright store lighting with packaging blurred and unreadable. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈwiɾl̩/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈfɔ nɪŋ",
-     "fastIpa": "ˈfɔnɪŋ",
-     "notes": "重音在第一音节；aw 读 /ɔ/；-ning 的 ng 是鼻音 /ŋ/，别读出 g 的爆破。"
+    {
+      "id": "08",
+      "word": "sycophant",
+      "chinese": "马屁精",
+      "ipa": "/ˈsɪkəfn̩t/",
+      "image": "vocab/flattery/08.webp",
+      "analysis": {
+        "translation": "马屁精；谄媚者",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — sycophant is the standard educated American word for a self-serving flatterer of powerful people, common in political journalism and commentary; the related sycophantic and sycophancy are also current, including for AI chatbots that tell users what they want to hear.",
+          "evidence": [
+            "Political writing: \"surrounded by sycophants,\" \"sycophantic cabinet meetings.\"",
+            "Tech usage since the mid-2020s: chatbot \"sycophancy\" means agreeing with users or flattering them.",
+            "Formal or educated register; casual equivalents are suck-up, kiss-up and yes-man.",
+            "Countable noun for the person; the behavior is sycophancy."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sycophant",
+            "chinese": "马屁精；谄媚者",
+            "ipa": "/ˈsɪkəfənt/",
+            "originalMeaning": "A person who flatters and obeys influential people in an obvious, self-serving way to gain advantage. Formal and disapproving.",
+            "synonyms": [
+              "toady",
+              "flatterer",
+              "yes-man",
+              "suck-up",
+              "lackey"
+            ],
+            "antonyms": [
+              "critic",
+              "dissenter",
+              "maverick"
+            ],
+            "examples": [
+              "The founder fired anyone who disagreed and ended up surrounded by sycophants.",
+              "He's not a friend; he's a sycophant who wants an invitation to the lake house."
+            ],
+            "historicalEvolution": "From Latin sycophanta, from Greek sykophantes, \"slanderer, false accuser,\" literally \"fig-shower,\" from sykon, \"fig,\" plus phainein, \"to show\"; the reason for the fig image is uncertain. It meant \"informer, slanderer\" in 16th-century English, and the sense \"servile flatterer\" became standard by the 1570s."
+          },
+          {
+            "term": "sycophantic",
+            "chinese": "谄媚的；阿谀奉承的",
+            "ipa": "/ˌsɪkəˈfæntɪk/",
+            "originalMeaning": "Behaving or speaking in an obsequiously flattering way toward the powerful. Also used of chatbots that agree with or flatter users instead of being accurate.",
+            "synonyms": [
+              "obsequious",
+              "fawning",
+              "servile",
+              "toadying",
+              "adulatory"
+            ],
+            "antonyms": [
+              "critical",
+              "candid",
+              "independent"
+            ],
+            "examples": [
+              "The interview was so sycophantic that it barely asked a real question.",
+              "Users complained that the chatbot had become sycophantic, praising every idea they typed."
+            ],
+            "historicalEvolution": "Formed in the 1670s from sycophant plus -ic; its noun sycophancy gained a new technical life in the 2020s in discussions of AI models trained to please users."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɪ.kə.fənt/",
+          "fastIpa": "/ˈsɪkəfn̩t/",
+          "carefulSpeakerGuide": "Three syllables: SICK-uh-funt, stress on the first. The y is a short i, as in \"sick,\" not \"sigh.\" Ph is f. The last two syllables are weak schwas.",
+          "fastSpeechFeatures": [
+            "The ending often has a syllabic n: /fn̩t/.",
+            "In sycophantic, stress moves to FAN: /ˌsɪkəˈfæntɪk/."
+          ],
+          "intonationAndChunking": "Stress SICK. In \"surrounded by SYCophants,\" the word carries the final focus with a fall; in \"a sycoPHANtic INterview,\" stress falls on FAN and the noun.",
+          "keyDifference": "Say SICK, not SIGH, for the first syllable; \"sigh-co-fant\" is a frequent learner error."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sycophant",
+              "explanation": "Plural sycophants; usually for a person (a sycophant, surrounded by sycophants). Family: sycophantic (adjective), sycophantically (adverb), sycophancy (uncountable noun for the behavior). Do not use sycophant for the act itself."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium-wide shot in a corporate boardroom: a powerful CEO at the head of the table speaks while several aides on both sides lean toward him, nodding and smiling eagerly in unison, one already starting to applaud, cool overcast light through glass walls. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈsɪkəfn̩t/"
+      }
     },
-    "usageNotes": "fawning 最常修饰 praise/coverage/interview 这类名词（fawning praise = 谄媚的吹捧）；它和 fawn 是同族：fawn 是动词『讨好』，fawning 是形容词『奉承的』。"
-   }
-  },
-  {
-   "id": "19",
-   "word": "kowtow",
-   "chinese": "叩头（谄媚）",
-   "ipa": "ˈkaʊˌtaʊ",
-   "image": "vocab/flattery/19.webp",
-   "analysis": {
-    "sense": "To show excessive respect or submission to someone powerful; to give in to their demands too easily.",
-    "definition": "To act in an extremely submissive, deferential way toward authority — from the literal act of kneeling and touching the forehead to the ground, now mostly used figuratively for giving in to power.",
-    "forms": [
-     "kowtows",
-     "kowtowed",
-     "kowtowing"
-    ],
-    "wordFamily": [],
-    "synonyms": [
-     "grovel",
-     "bow to",
-     "submit"
-    ],
-    "antonyms": [
-     "stand up to",
-     "defy",
-     "push back"
-    ],
-    "confusables": [
-     "bow",
-     "kowtow vs bow down"
-    ],
-    "examples": [
-     "The studio refused to kowtow to pressure from the censors.",
-     "Critics accused the company of kowtowing to the government."
-    ],
-    "history": "直接音译自汉语『叩头』（粤语发音 kau tau）：19 世纪西方使节访华时围绕『跪不跪、叩不叩头』的外交礼仪之争让这个词进入英语，后来泛指『向权力低头屈从』，在美国政治评论里非常活跃。",
-    "mnemonic": "kowtow 就是『叩头』的音译本人：磕头磕到额头触地——记住中文原词，英文拼读自然就对了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English words 'Kowtow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语和新闻评论里都常见，尤其用于政治、商业语境批评『向强权低头』；字面叩头义如今基本只在历史语境出现。"
+    {
+      "id": "09",
+      "word": "cajole",
+      "chinese": "哄骗",
+      "ipa": "/kəˈdʒoʊɫ/",
+      "image": "vocab/flattery/09.webp",
+      "analysis": {
+        "translation": "哄骗；劝诱；连哄带劝",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — cajole is standard educated American English, common in news and business writing for persuading someone gently through coaxing, praise or promises (\"cajole lawmakers into supporting the bill\").",
+          "evidence": [
+            "News usage: \"The coach cajoled him out of retirement.\"",
+            "Often paired with other persuasion verbs: \"cajole and coax,\" \"cajole, plead and threaten.\"",
+            "Neutral to formal register; casual speech prefers talk into or sweet-talk.",
+            "Less negative than wheedle; it can describe patient, good-natured persuasion."
+          ]
+        },
+        "terms": [
+          {
+            "term": "cajole",
+            "chinese": "哄骗；劝诱",
+            "ipa": "/kəˈdʒoʊl/",
+            "originalMeaning": "To persuade someone to do something, especially something they were reluctant to do, by gentle coaxing, flattery, or promises. Neutral to formal.",
+            "synonyms": [
+              "coax",
+              "wheedle",
+              "sweet-talk",
+              "persuade",
+              "inveigle"
+            ],
+            "antonyms": [
+              "coerce",
+              "force",
+              "bully"
+            ],
+            "examples": [
+              "We finally cajoled Grandpa into trying the new video-call app.",
+              "Party leaders spent the weekend cajoling holdouts to vote for the budget."
+            ],
+            "historicalEvolution": "From French cajoler, \"to coax, wheedle\" (earlier \"to chatter like a jay\"), of uncertain origin, possibly a blend of cage and an imitative word for bird chatter. Recorded in English from the 1640s."
+          },
+          {
+            "term": "cajole someone into",
+            "chinese": "哄某人做某事",
+            "ipa": "/kəˈdʒoʊl ˌsʌmˌwʌn ˈɪntu/",
+            "originalMeaning": "To persuade someone, through coaxing and flattery, to do something: cajole + person + into + -ing form or noun.",
+            "synonyms": [
+              "talk someone into",
+              "coax someone into",
+              "sweet-talk someone into"
+            ],
+            "antonyms": [
+              "talk someone out of",
+              "dissuade"
+            ],
+            "examples": [
+              "She cajoled her shy brother into singing at the wedding.",
+              "The manager cajoled the team into one more late night before launch."
+            ],
+            "historicalEvolution": "The into + -ing pattern, shared with persuade-type verbs like talk and coax, has been standard with cajole since the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kə.ˈdʒoʊl/",
+          "fastIpa": "/kəˈdʒoʊɫ/",
+          "carefulSpeakerGuide": "Two syllables: kuh-JOLE, stress on the second. The first syllable is a weak kuh. The j is a voiced j as in \"jump,\" not y or zh. JOLE has the gliding long o of \"goal\" and ends in a dark l.",
+          "fastSpeechFeatures": [
+            "The final l is dark, with the tongue back: /oʊɫ/.",
+            "In \"cajoled into,\" the /d/ links to the vowel: /kəˈdʒoʊldɪntu/."
+          ],
+          "intonationAndChunking": "Stress JOLE. In \"caJOLED her into SINGing,\" the verb and the action both carry stress, with the main fall on singing.",
+          "keyDifference": "Stress the second syllable and use a j sound: kuh-JOLE, not \"CA-jole\" or \"ka-yole.\""
+        },
+        "grammar": {
+          "structure": "Transitive verb, regular",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "cajole",
+              "explanation": "Forms: cajole, cajoled, cajoling. Patterns: cajole someone into doing something; cajole someone to do something; cajole something out of someone. Noun: cajolery (uncountable)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a lively wedding reception: a smiling bride gently pulls her shy older brother by both hands toward a small stage with a microphone, while he laughs and half-resists, guests cheering at round tables, warm string-light glow. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/kəˈdʒoʊɫ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "源自中文、经外交史进入英语的国际通用词，在美国媒体和日常评论中使用频率很高，并非英式专有表达。",
-     "evidence": [
-      "美国政治新闻常用 kowtow to Beijing / kowtow to pressure 的表述",
-      "美国日常评论中 kowtowing to the boss 是常见说法"
-     ]
+    {
+      "id": "10",
+      "word": "toady",
+      "chinese": "阿谀奉承者",
+      "ipa": "/ˈtoʊɾi/",
+      "image": "vocab/flattery/10.webp",
+      "analysis": {
+        "translation": "马屁精；谄媚者；奉承",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — toady is understood in educated American English as a noun for a servile flatterer and a verb meaning to act that way (\"toady to\"); it sounds bookish or old-fashioned, and casual speech uses suck-up, kiss-up or yes-man.",
+          "evidence": [
+            "Appears in political and literary writing: \"a corporate toady.\"",
+            "Verb pattern: \"toady to the boss.\"",
+            "Everyday American equivalents: suck-up, kiss-up, brown-noser, yes-man.",
+            "Slightly old-fashioned but still current in commentary."
+          ]
+        },
+        "terms": [
+          {
+            "term": "toady",
+            "chinese": "马屁精；谄媚者",
+            "ipa": "/ˈtoʊdi/",
+            "originalMeaning": "A person who flatters and obeys a powerful person in a servile way to gain favor. As a verb, to behave like this. Disapproving and somewhat literary.",
+            "synonyms": [
+              "sycophant",
+              "lackey",
+              "suck-up",
+              "yes-man",
+              "bootlicker"
+            ],
+            "antonyms": [
+              "critic",
+              "rebel",
+              "independent"
+            ],
+            "examples": [
+              "The mayor filled the commission with toadies who never questioned him.",
+              "He was a toady in meetings, laughing at every one of the boss's jokes."
+            ],
+            "historicalEvolution": "Short for toadeater, a 17th-century term for a charlatan's assistant who pretended to eat a toad, believed poisonous, so his master could appear to cure him. The assistant's servile role made toadeater mean a fawning dependent, and toady emerged in the early 1800s."
+          },
+          {
+            "term": "toady to",
+            "chinese": "向……献媚",
+            "ipa": "/ˈtoʊdi tu/",
+            "originalMeaning": "To flatter and obey someone in a servile way. Verb use of toady, always with to before the person.",
+            "synonyms": [
+              "suck up to",
+              "kowtow to",
+              "fawn over",
+              "kiss up to"
+            ],
+            "antonyms": [
+              "stand up to",
+              "defy"
+            ],
+            "examples": [
+              "I refuse to toady to clients who treat my staff badly.",
+              "The paper was accused of toadying to the governor in its coverage."
+            ],
+            "historicalEvolution": "The verb toady, \"to act as a toady,\" appeared in the 1820s, soon after the noun, with to marking the person flattered."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈtoʊ.di/",
+          "fastIpa": "/ˈtoʊɾi/",
+          "carefulSpeakerGuide": "Two syllables: TOE-dee, stress on the first. TOE has the gliding long o. End with a short ee. Do not confuse it with \"today\" (tuh-DAY), which has stress on the second syllable.",
+          "fastSpeechFeatures": [
+            "The /d/ between vowels is flapped: /ˈtoʊɾi/.",
+            "In \"toady to,\" to reduces: /ˈtoʊɾi tə/."
+          ],
+          "intonationAndChunking": "Stress TOE. In \"a corporate TOAdy,\" the noun takes the final fall; in \"toadying to the GOVernor,\" the object carries the main stress.",
+          "keyDifference": "Stress the first syllable; TOE-dee is not \"to-DAY.\""
+        },
+        "grammar": {
+          "structure": "Countable noun; also an intransitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toady",
+              "explanation": "Noun plural: toadies. Verb forms: toady, toadies, toadied, toadying, used with to (toady to the boss). Adjective form: toadying (toadying remarks). Related: toadyism (rare)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a city council chamber: a mayor in a dark suit laughs at his own remark while an aide beside him laughs too hard, leaning in and clapping, and other officials look on expressionless, warm overhead indoor light. No text, letters, logos, nameplates or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈtoʊɾi/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈkaʊ ˌtaʊ",
-     "fastIpa": "ˈkaʊˌtaʊ",
-     "notes": "两个音节都是 ow 双元音 /aʊ/，像汉语『考套』的连读；重音在第一音节，海报标成重音在后，本卡按标准读法订正。"
+    {
+      "id": "11",
+      "word": "blandish",
+      "chinese": "甜言蜜语哄骗",
+      "ipa": "/ˈblændɪʃ/",
+      "image": "vocab/flattery/11.webp",
+      "analysis": {
+        "translation": "甜言蜜语地哄骗；奉承",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "No — the verb blandish is rare and literary in American English; the noun blandishments (flattering persuasion, enticements) is the form educated Americans actually use, and everyday speech says sweet-talk or coax.",
+          "evidence": [
+            "Blandishments appears in news and essays: \"resisted the blandishments of rival teams.\"",
+            "The bare verb blandish sounds archaic to most Americans.",
+            "Everyday equivalents: sweet-talk, coax, butter up.",
+            "Same status in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "blandish",
+            "chinese": "甜言蜜语地哄骗；奉承",
+            "ipa": "/ˈblændɪʃ/",
+            "originalMeaning": "To coax or persuade someone with flattering, soothing words and attention. Rare and literary; the noun blandishments is far more common.",
+            "synonyms": [
+              "coax",
+              "cajole",
+              "wheedle",
+              "sweet-talk",
+              "flatter"
+            ],
+            "antonyms": [
+              "threaten",
+              "coerce",
+              "browbeat"
+            ],
+            "examples": [
+              "The novel's villain blandishes the young heiress with gifts and poetry.",
+              "No amount of blandishing could persuade the old farmer to sell his land."
+            ],
+            "historicalEvolution": "From Old French blandiss-, stem of blandir, \"to flatter,\" from Latin blandiri, \"to flatter, caress,\" from blandus, \"smooth-tongued, mild.\" Recorded from the 1300s; bland, \"mild,\" comes from the same Latin root."
+          },
+          {
+            "term": "blandishments",
+            "chinese": "甜言蜜语；诱惑",
+            "ipa": "/ˈblændɪʃmənts/",
+            "originalMeaning": "Flattering words, offers, or attentions used to persuade someone, usually plural. Formal; common in journalism about recruiting, lobbying, or temptation.",
+            "synonyms": [
+              "enticements",
+              "inducements",
+              "sweet talk",
+              "cajolery",
+              "flattery"
+            ],
+            "antonyms": [
+              "threats",
+              "pressure",
+              "coercion"
+            ],
+            "examples": [
+              "The quarterback ignored the blandishments of three rival teams and re-signed.",
+              "Despite the blandishments of real-estate developers, the town kept its farmland."
+            ],
+            "historicalEvolution": "Formed in the 1590s from blandish plus -ment; the plural soon became the usual form, referring to a series of coaxing words or offers."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈblæn.dɪʃ/",
+          "fastIpa": "/ˈblændɪʃ/",
+          "carefulSpeakerGuide": "Two syllables: BLAN-dish, stress on the first. Bl is one cluster. Use the open \"cat\" vowel in BLAN. End with sh, lips slightly rounded, not s.",
+          "fastSpeechFeatures": [
+            "The /nd/ cluster stays intact: BLAN-dish, not \"blan-ish.\"",
+            "In blandishments, the middle is compressed: /ˈblændɪʃmən(t)s/."
+          ],
+          "intonationAndChunking": "Stress BLAN. In \"the BLANdishments of RIval TEAMS,\" blandishments takes a strong first-syllable stress and the phrase ends with a fall on teams.",
+          "keyDifference": "End clearly in sh; ending in s makes it sound like a different word."
+        },
+        "grammar": {
+          "structure": "Transitive verb, regular",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "blandish",
+              "explanation": "Forms: blandish, blandishes, blandished, blandishing. Takes a person as object (blandish a client). In practice use the noun blandishments, usually plural with of or from (the blandishments of advertisers)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot on a farmhouse porch: a smartly dressed developer smiles warmly and holds out a folder and a gift basket to an elderly farmer in overalls, who stands with arms folded and an unconvinced look, soft late-afternoon country light. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈblændɪʃ/"
+      }
     },
-    "usageNotes": "现代用法几乎都是比喻义：kowtow to someone/something（向……低头屈从）；用于外交和公司批评时语气很重，日常小事用它会显得夸张。"
-   }
-  }
- ]
+    {
+      "id": "12",
+      "word": "adulatory",
+      "chinese": "阿谀的",
+      "ipa": "/ˈædʒələˌtɔri/",
+      "image": "vocab/flattery/12.webp",
+      "analysis": {
+        "translation": "奉承的；吹捧的；过分赞美的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes, in formal writing — adulatory is an educated, written word in American English for excessive, worshipful praise, used mainly in reviews and journalism (\"adulatory coverage\"); speech uses glowing or gushing instead.",
+          "evidence": [
+            "Typical in reviews and media criticism: \"an adulatory biography,\" \"adulatory press.\"",
+            "The noun adulation (\"the adulation of fans\") is more common than the adjective.",
+            "Spoken equivalents: gushing, glowing, over-the-top.",
+            "Usually implies the praise is uncritical, though it need not be insincere."
+          ]
+        },
+        "terms": [
+          {
+            "term": "adulatory",
+            "chinese": "奉承的；吹捧的",
+            "ipa": "/ˈædʒələˌtɔri/",
+            "originalMeaning": "Expressing excessive, uncritical admiration or praise. Formal and mostly written; often used of reviews, biographies, or media coverage.",
+            "synonyms": [
+              "fawning",
+              "gushing",
+              "sycophantic",
+              "worshipful",
+              "glowing"
+            ],
+            "antonyms": [
+              "critical",
+              "scathing",
+              "disparaging"
+            ],
+            "examples": [
+              "The documentary is so adulatory that it never mentions the scandals.",
+              "Early reviews of the album were almost uniformly adulatory."
+            ],
+            "historicalEvolution": "From Latin adulatorius, from adulari, \"to fawn upon, flatter,\" originally said of dogs wagging their tails. Recorded in English from the 1600s alongside adulation and adulate."
+          },
+          {
+            "term": "adulation",
+            "chinese": "奉承；狂热崇拜",
+            "ipa": "/ˌædʒəˈleɪʃən/",
+            "originalMeaning": "Excessive admiration or praise, often from fans or the public. Uncountable and somewhat formal.",
+            "synonyms": [
+              "worship",
+              "idolization",
+              "admiration",
+              "hero worship",
+              "flattery"
+            ],
+            "antonyms": [
+              "contempt",
+              "scorn",
+              "criticism"
+            ],
+            "examples": [
+              "The young pitcher wasn't ready for the adulation of a whole city.",
+              "After years of adulation, the singer found it hard to take criticism."
+            ],
+            "historicalEvolution": "From Old French adulation, from Latin adulatio, from adulari, \"to flatter\"; recorded in English from the 1400s, and now more common than the adjective."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈæ.dʒə.lə.ˌtɔ.ri/",
+          "fastIpa": "/ˈædʒələˌtɔri/",
+          "carefulSpeakerGuide": "Five syllables: AJ-uh-luh-tor-ee, main stress on the first, secondary stress on tor. The d before u is pronounced as j. Use the open \"cat\" vowel in AJ. The American ending -tory has a full or and is not reduced to \"-tree\" as in British.",
+          "fastSpeechFeatures": [
+            "The /dj/ coalesces to /dʒ/: \"AJ-uh-luh-tor-ee.\"",
+            "American -tory keeps a secondary stress and full vowel: /ˌtɔri/."
+          ],
+          "intonationAndChunking": "Main stress AJ, secondary TOR. In \"an ADulatory BIography,\" the noun carries the final focus; in adulation, stress moves to LAY.",
+          "keyDifference": "Keep the American secondary stress on -tor-; a British-style \"AD-yu-luh-tree\" sounds foreign in the US."
+        },
+        "grammar": {
+          "structure": "Adjective (non-gradable in form, usually attributive)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "adulatory",
+              "explanation": "Usually before a noun (adulatory reviews, an adulatory profile); less often after a linking verb (The coverage was adulatory). Family: adulation (uncountable noun), adulate (rare verb). Not to be confused with adult or adultery, which are unrelated."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium-wide shot at an outdoor stadium exit: a crowd of screaming fans with outstretched hands and phones surrounds a young pop star in sunglasses walking past security barriers, bright daylight; screens and signs are blank. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈædʒələˌtɔri/"
+      }
+    },
+    {
+      "id": "13",
+      "word": "butter up",
+      "chinese": "巴结",
+      "ipa": "/ˌbʌɾɚˈʌp/",
+      "image": "vocab/flattery/13.webp",
+      "analysis": {
+        "translation": "巴结；讨好；拍马屁",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — butter up is a very natural, everyday American phrasal verb for flattering someone or being extra nice to them before asking for something; it is informal and playful rather than harsh.",
+          "evidence": [
+            "Common in family and workplace talk: \"He's buttering up the boss before asking for Friday off.\"",
+            "Lighter and more humorous than suck up or kiss up.",
+            "The object usually goes in the middle: \"butter her up.\"",
+            "Also used in British English, but especially common in American speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "butter up",
+            "chinese": "巴结；讨好",
+            "ipa": "/ˌbʌtɚ ˈʌp/",
+            "originalMeaning": "To flatter someone or be especially nice to them because you want them to do something for you. Informal and often lighthearted.",
+            "synonyms": [
+              "sweet-talk",
+              "flatter",
+              "suck up to",
+              "soften up",
+              "schmooze"
+            ],
+            "antonyms": [
+              "insult",
+              "antagonize",
+              "put down"
+            ],
+            "examples": [
+              "The kids are buttering me up because they want a puppy.",
+              "She brought donuts to the meeting to butter up the client before the price increase."
+            ],
+            "historicalEvolution": "Butter has meant \"to flatter lavishly\" since the 1700s, from the idea of spreading smooth, rich praise on someone, as butter is spread on bread. The phrasal verb butter up was recorded by the early 1800s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈbʌ.tɚ ˈʌp/",
+          "fastIpa": "/ˌbʌɾɚˈʌp/",
+          "carefulSpeakerGuide": "Three syllables: BUT-er UP, with the main stress on UP as a phrasal verb. The t in butter is a flap, sounding like a quick d. Both u's are the short \"cup\" vowel. The er is a strong American r.",
+          "fastSpeechFeatures": [
+            "Flap t: \"BUH-der\" /ˈbʌɾɚ/.",
+            "The r links into up: \"budder-rup\" /ˌbʌɾɚˈʌp/.",
+            "With a pronoun object, the pronoun is weak: \"butter him up\" /ˌbʌɾɚ ɪm ˈʌp/."
+          ],
+          "intonationAndChunking": "Phrasal-verb stress on the particle: butter UP. In \"BUTtering me UP,\" butter and up are stressed and me is weak.",
+          "keyDifference": "Flap the t and link the r to up; a hard t and a pause before up sound robotic."
+        },
+        "grammar": {
+          "structure": "Phrasal verb (separable, transitive)",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "butter up",
+              "explanation": "Separable: butter up the boss or butter the boss up; a pronoun must go in the middle (butter him up, not butter up him). Forms: buttered up, buttering up. Often followed by before or so that to show the goal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a sunny living room: two young children sit on either side of their father on the couch, one rubbing his shoulders and the other offering him a plate of cookies with an exaggerated sweet smile, while he raises an eyebrow suspiciously, warm natural light. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˌbʌɾɚˈʌp/"
+      }
+    },
+    {
+      "id": "14",
+      "word": "servile",
+      "chinese": "奴性的",
+      "ipa": "/ˈsɝvl̩/",
+      "image": "vocab/flattery/14.webp",
+      "analysis": {
+        "translation": "奴性的；卑躬屈膝的；百依百顺的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — servile is standard educated American English for excessively submissive, eager-to-obey behavior; it is formal and strongly disapproving, common in writing about politics, service and power.",
+          "evidence": [
+            "Typical collocations: \"servile attitude,\" \"servile obedience,\" \"servile press.\"",
+            "Formal register; casual speech would say spineless or a doormat.",
+            "American pronunciation is usually /ˈsɝvəl/, while British usually says /ˈsɜːvaɪl/.",
+            "Noun: servility."
+          ]
+        },
+        "terms": [
+          {
+            "term": "servile",
+            "chinese": "奴性的；卑躬屈膝的",
+            "ipa": "/ˈsɝvəl/",
+            "originalMeaning": "Too eager to serve, obey, or please others, in a way that lacks dignity or independence. Formal and disapproving. Literally, relating to slaves or servants.",
+            "synonyms": [
+              "obsequious",
+              "subservient",
+              "sycophantic",
+              "submissive",
+              "slavish"
+            ],
+            "antonyms": [
+              "independent",
+              "assertive",
+              "defiant"
+            ],
+            "examples": [
+              "The board's servile attitude let the CEO make every decision alone.",
+              "Good service is attentive without being servile."
+            ],
+            "historicalEvolution": "From Latin servilis, \"of a slave,\" from servus, \"slave.\" In Middle English it meant \"suitable for a servant or slave\" (servile work); the sense \"cringing, overly submissive\" developed by the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɝ.vəl/",
+          "fastIpa": "/ˈsɝvl̩/",
+          "carefulSpeakerGuide": "Two syllables: SUR-vul, stress on the first. SUR is the r-colored vowel of \"bird,\" tongue bunched. The v is voiced, teeth on lip. The second syllable is weak, ending in a dark l. Some Americans say SUR-vile, also acceptable.",
+          "fastSpeechFeatures": [
+            "The ending is usually a syllabic dark l: /vl̩/.",
+            "A less common American variant keeps a full vowel: /ˈsɝˌvaɪl/."
+          ],
+          "intonationAndChunking": "Stress SUR. In \"a SERvile atTItude,\" the noun carries the final stress; in \"attentive but not SERvile,\" servile takes the contrastive focus.",
+          "keyDifference": "Use the American r-colored SUR and a reduced ending, SUR-vul; a British \"SUH-vile\" stands out."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "servile",
+              "explanation": "Before nouns (servile flattery) and after linking verbs (He became servile around his boss). Sometimes followed by to (servile to the regime). Family: servility (uncountable noun), servilely (adverb, rare). Related: serve, servant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a luxurious dining room: a waiter in a crisp uniform bows deeply and hovers anxiously over a wealthy diner who ignores him while reading a menu, soft warm chandelier light, shallow depth of field. No text, letters, logos or captions; menu pages blank; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈsɝvl̩/"
+      }
+    },
+    {
+      "id": "15",
+      "word": "curry favor",
+      "chinese": "讨好",
+      "ipa": "/ˌkɝiˈfeɪvɚ/",
+      "image": "vocab/flattery/15.webp",
+      "analysis": {
+        "translation": "讨好；拍马屁；巴结",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — curry favor (American spelling; British curry favour) is a standard idiom in American English, common in news and educated speech for trying to win someone's approval through flattery or calculated favors.",
+          "evidence": [
+            "Typical news use: \"lobbyists trying to curry favor with lawmakers.\"",
+            "Usually followed by with plus the person or group.",
+            "Neutral to formal register; casual speech uses suck up to or butter up.",
+            "Spelled favor in the US, favour in the UK."
+          ]
+        },
+        "terms": [
+          {
+            "term": "curry favor",
+            "chinese": "讨好；巴结",
+            "ipa": "/ˌkɝi ˈfeɪvɚ/",
+            "originalMeaning": "To try to win someone's approval or special treatment through flattery or calculated acts, usually for selfish reasons. Disapproving; nearly always followed by with.",
+            "synonyms": [
+              "ingratiate oneself",
+              "suck up",
+              "butter up",
+              "court favor",
+              "kowtow"
+            ],
+            "antonyms": [
+              "alienate",
+              "antagonize",
+              "offend"
+            ],
+            "examples": [
+              "He volunteered for every weekend shift to curry favor with the new manager.",
+              "The company donated to both campaigns to curry favor with whoever won."
+            ],
+            "historicalEvolution": "An alteration of Middle English curry favel, from Old French correier Fauvel, \"to groom Fauvel,\" the chestnut horse in the 14th-century French satire Roman de Fauvel, who stood for vanity and deceit. Grooming (currying) Fauvel meant flattering the powerful; English speakers later reshaped favel into the familiar word favor."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkɝ.i ˈfeɪ.vɚ/",
+          "fastIpa": "/ˌkɝiˈfeɪvɚ/",
+          "carefulSpeakerGuide": "Four syllables: KUR-ee FAY-ver, main stress on FAY. Curry uses the r-colored vowel of \"bird,\" so it rhymes with \"hurry\" (American, not British \"KUH-ree\"). Favor has a gliding ay, a voiced v, and an American r-colored ending.",
+          "fastSpeechFeatures": [
+            "Curry's ending links straight into favor: /ˌkɝiˈfeɪvɚ/.",
+            "With with, the phrase runs together: \"curry favor with\" /ˌkɝiˈfeɪvɚ wɪθ/, with often /wɪð/."
+          ],
+          "intonationAndChunking": "Stress FAY: curry FAVor with the BOSS. Curry gets a lighter stress, and the final noun takes the closing fall.",
+          "keyDifference": "Make curry rhyme with \"hurry\" using the American ur sound, and put the main stress on FAY."
+        },
+        "grammar": {
+          "structure": "Verb idiom (verb + object noun), usually followed by with",
+          "points": [
+            {
+              "label": "Verb phrase idiom",
+              "excerpt": "curry favor",
+              "explanation": "Fixed object: curry favor, not curry favors or curry someone's favor. The person goes after with (curry favor with the judge). Forms: curried favor, currying favor. Curry here is a separate verb meaning \"to groom a horse,\" unrelated to the food."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in an office break room: an eager employee presents a gift-wrapped coffee mug and a pastry box to a new manager with a big smile, while a coworker in the background raises an eyebrow, bright natural daylight. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˌkɝiˈfeɪvɚ/"
+      }
+    },
+    {
+      "id": "16",
+      "word": "obsequious",
+      "chinese": "谄媚的",
+      "ipa": "/əbˈsikwiəs/",
+      "image": "vocab/flattery/16.webp",
+      "analysis": {
+        "translation": "谄媚的；奴颜婢膝的；过分殷勤的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — obsequious is standard educated American English for fawning, overly eager-to-please behavior that feels fake; it is common in journalism and literary writing and well known as an SAT-style vocabulary word.",
+          "evidence": [
+            "Typical collocations: \"obsequious waiter,\" \"obsequious manner,\" \"obsequious praise.\"",
+            "Formal register; casual speech says suck-up or kiss-up.",
+            "Describes the behavior and manner, not just words of praise.",
+            "Noun forms: obsequiousness; the adverb obsequiously is common in fiction."
+          ]
+        },
+        "terms": [
+          {
+            "term": "obsequious",
+            "chinese": "谄媚的；奴颜婢膝的",
+            "ipa": "/əbˈsikwiəs/",
+            "originalMeaning": "Excessively eager to please or obey, in a fawning way that seems insincere and undignified. Formal and disapproving.",
+            "synonyms": [
+              "servile",
+              "sycophantic",
+              "fawning",
+              "unctuous",
+              "ingratiating"
+            ],
+            "antonyms": [
+              "assertive",
+              "independent",
+              "brusque"
+            ],
+            "examples": [
+              "The hotel manager was so obsequious that it made us uncomfortable.",
+              "His obsequious emails to the CEO were the talk of the office."
+            ],
+            "historicalEvolution": "From Latin obsequiosus, \"compliant, obedient,\" from obsequium, \"compliance,\" from obsequi, \"to comply with,\" from ob-, \"toward,\" plus sequi, \"to follow.\" It meant simply \"dutiful\" in the 1400s; the negative sense \"fawning\" became dominant by the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/əb.ˈsi.kwi.əs/",
+          "fastIpa": "/əbˈsikwiəs/",
+          "carefulSpeakerGuide": "Four syllables: ub-SEE-kwee-us, stress on the second. Start with a weak schwa plus b. SEE has a long ee. Qu is kw. End with a weak schwa and s.",
+          "fastSpeechFeatures": [
+            "The /b/ before /s/ is often unreleased: /əb̚ˈsikwiəs/.",
+            "The last two syllables may blend into /kwjəs/ in quick speech."
+          ],
+          "intonationAndChunking": "Stress SEE. In \"an obSEquious WAITer,\" the noun takes the final stress; in \"so obSEquious,\" SEE carries the focus.",
+          "keyDifference": "Put the stress on SEE, not on the first syllable; \"OB-se-quious\" is a common error."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "obsequious",
+              "explanation": "Before nouns (an obsequious assistant) and after linking verbs (He was obsequious toward investors). Often followed by to or toward. Family: obsequiously (adverb), obsequiousness (uncountable noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in an upscale hotel lobby: a hotel manager bows low, hands clasped and smiling too widely, as he greets a couple who look slightly uncomfortable and lean back, warm elegant lobby lighting. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/əbˈsikwiəs/"
+      }
+    },
+    {
+      "id": "17",
+      "word": "suck up",
+      "chinese": "拍马屁",
+      "ipa": "/ˌsʌˈkʌp/",
+      "image": "vocab/flattery/17.webp",
+      "analysis": {
+        "translation": "拍马屁；巴结",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — suck up (usually suck up to someone) is the everyday American phrasal verb for flattering a teacher, boss or other authority to gain favor; the noun suck-up names the person. It is informal and mildly rude.",
+          "evidence": [
+            "Classic school and office talk: \"Stop sucking up to the teacher.\"",
+            "Noun: \"He's such a suck-up.\"",
+            "Informal and slightly crude; fine among friends, avoided in formal writing.",
+            "Close American equivalents: kiss up to, brown-nose."
+          ]
+        },
+        "terms": [
+          {
+            "term": "suck up",
+            "chinese": "拍马屁；巴结",
+            "ipa": "/ˌsʌk ˈʌp/",
+            "originalMeaning": "To flatter or be overly nice to someone in authority to gain favor; usually suck up to someone. Informal and disapproving.",
+            "synonyms": [
+              "kiss up",
+              "brown-nose",
+              "butter up",
+              "fawn",
+              "bootlick"
+            ],
+            "antonyms": [
+              "stand up to",
+              "talk back",
+              "defy"
+            ],
+            "examples": [
+              "He's always sucking up to the coach so he gets more playing time.",
+              "I'm not going to suck up to anyone just to get a promotion."
+            ],
+            "historicalEvolution": "Recorded as schoolboy slang from the mid-1800s, from suck in the sense of currying favor (perhaps from the image of a nursing infant). Suck up to became standard informal American usage in the 20th century."
+          },
+          {
+            "term": "suck-up",
+            "chinese": "马屁精",
+            "ipa": "/ˈsʌkˌʌp/",
+            "originalMeaning": "A person who flatters people in authority to gain favor. Informal countable noun, hyphenated, stressed on the first part.",
+            "synonyms": [
+              "kiss-up",
+              "brown-noser",
+              "teacher's pet",
+              "toady",
+              "yes-man"
+            ],
+            "antonyms": [
+              "rebel",
+              "troublemaker"
+            ],
+            "examples": [
+              "Don't be such a suck-up; the boss isn't even listening.",
+              "Everyone thinks the new intern is a suck-up because he laughs at every joke."
+            ],
+            "historicalEvolution": "Formed from the phrasal verb in 20th-century American slang; like many compound nouns from phrasal verbs, it shifts stress to the first element."
+          },
+          {
+            "term": "suck it up",
+            "chinese": "忍着点；咬牙坚持",
+            "ipa": "/ˌsʌk ɪt ˈʌp/",
+            "originalMeaning": "A different idiom: to accept something unpleasant without complaining. Informal and blunt. Learners should not confuse it with suck up to, which is about flattery.",
+            "synonyms": [
+              "deal with it",
+              "tough it out",
+              "grin and bear it",
+              "man up"
+            ],
+            "antonyms": [
+              "complain",
+              "whine",
+              "give up"
+            ],
+            "examples": [
+              "The flight's delayed three hours, so we'll just have to suck it up.",
+              "Coach told us to suck it up and finish the last two laps."
+            ],
+            "historicalEvolution": "American slang from the mid-20th century, possibly from military use (sucking in the gut to stand straight); widespread in sports and everyday speech since the 1980s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsʌk ˈʌp/",
+          "fastIpa": "/ˌsʌˈkʌp/",
+          "carefulSpeakerGuide": "Two syllables: suck UP, main stress on UP as a phrasal verb. Both vowels are the short \"cup\" vowel. The k of suck links into up. The noun suck-up is stressed on SUCK instead.",
+          "fastSpeechFeatures": [
+            "The /k/ links to the vowel of up: \"suh-KUP\" /ˌsʌˈkʌp/.",
+            "In \"suck up to,\" to reduces: /ˌsʌˈkʌp tə/.",
+            "The final /p/ is often unreleased before a consonant."
+          ],
+          "intonationAndChunking": "Verb: suck UP to the TEACHer, with stress on up and the object. Noun: such a SUCK-up, with stress on suck.",
+          "keyDifference": "Move the stress with the part of speech: verb suck UP, noun SUCK-up."
+        },
+        "grammar": {
+          "structure": "Phrasal verb (intransitive), usually with to",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "suck up",
+              "explanation": "Inseparable in this sense and used with to before the person: suck up to the boss (not suck the boss up). Forms: sucked up, sucking up. Noun: a suck-up. Separable suck up (suck up the water, suck it up) has literal or other meanings."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a high-school classroom: a student in the front row eagerly hands the teacher a shiny red apple with a wide grin while classmates behind him roll their eyes and exchange looks, bright natural daylight. No text, letters, logos or captions; boards blank; not an illustration or render.",
+        "naturalSpeechIpa": "/ˌsʌˈkʌp/"
+      }
+    },
+    {
+      "id": "18",
+      "word": "fawning",
+      "chinese": "奉承的",
+      "ipa": "/ˈfɑnɪŋ/",
+      "image": "vocab/flattery/18.webp",
+      "analysis": {
+        "translation": "奉承的；谄媚的；过分恭维的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — fawning is standard American English for excessive, eager admiration meant to please, very common in journalism and reviews (\"fawning coverage,\" \"a fawning interview\").",
+          "evidence": [
+            "Media criticism staple: \"fawning press coverage.\"",
+            "Also for behavior: \"fawning fans,\" \"fawning attention.\"",
+            "Neutral to formal register, always disapproving.",
+            "Participial adjective from the verb fawn."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fawning",
+            "chinese": "奉承的；谄媚的",
+            "ipa": "/ˈfɔnɪŋ/",
+            "originalMeaning": "Showing exaggerated, eager praise, admiration, or attention to win favor; obviously flattering. Disapproving.",
+            "synonyms": [
+              "obsequious",
+              "sycophantic",
+              "adulatory",
+              "gushing",
+              "servile"
+            ],
+            "antonyms": [
+              "critical",
+              "cool",
+              "dismissive"
+            ],
+            "examples": [
+              "The fawning interview never asked about the company's layoffs.",
+              "She was tired of fawning fans who only cared about her money."
+            ],
+            "historicalEvolution": "Present participle of fawn, from Old English fagnian, \"to rejoice,\" later \"to show delight like a dog, seek favor servilely.\" Used as an adjective since the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfɔ.nɪŋ/",
+          "fastIpa": "/ˈfɑnɪŋ/",
+          "carefulSpeakerGuide": "Two syllables: FAW-ning, stress on the first. Open aw vowel (or \"ah\" for many Americans). End with ng at the back of the mouth, no g or k added.",
+          "fastSpeechFeatures": [
+            "Cot-caught merger speakers say /ˈfɑnɪŋ/.",
+            "The /n/ links into the second syllable without a break."
+          ],
+          "intonationAndChunking": "Stress FAW. In \"FAWning COVerage,\" both words carry stress, with the main fall on coverage.",
+          "keyDifference": "Keep the first vowel open and unrounded enough; it should not sound like \"phone-ing.\""
+        },
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "fawning",
+              "explanation": "Usually before a noun (fawning praise, fawning reporters); it can follow a linking verb (The review was fawning). Comes from the verb fawn (fawn over). Adverb: fawningly (rare)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a TV studio: a talk-show host leans forward with clasped hands and an adoring smile toward a celebrity guest on the couch, nodding eagerly, bright studio lighting and cameras in soft focus. No text, letters, logos or captions; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈfɑnɪŋ/"
+      }
+    },
+    {
+      "id": "19",
+      "word": "kowtow",
+      "chinese": "叩头（谄媚）",
+      "ipa": "/ˈkaʊˌtaʊ/",
+      "image": "vocab/flattery/19.webp",
+      "analysis": {
+        "translation": "卑躬屈膝；屈从；叩头",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — kowtow is common in American English, almost always figuratively in \"kowtow to,\" meaning to defer or give in too easily to power; it is frequent in political and business commentary.",
+          "evidence": [
+            "News usage: \"kowtowing to Beijing,\" \"kowtow to shareholders.\"",
+            "Neutral to formal register, always critical.",
+            "The literal ceremonial bow is mainly discussed in historical contexts.",
+            "Shared with British English; sometimes spelled kotow in older texts."
+          ]
+        },
+        "terms": [
+          {
+            "term": "kowtow",
+            "chinese": "卑躬屈膝；叩头",
+            "ipa": "/ˌkaʊˈtaʊ/",
+            "originalMeaning": "To act in an excessively submissive or deferential way toward authority; to give in to demands too easily. Literally, to kneel and touch the forehead to the ground in respect, as in imperial China.",
+            "synonyms": [
+              "grovel",
+              "truckle",
+              "bow",
+              "defer",
+              "toady"
+            ],
+            "antonyms": [
+              "defy",
+              "stand up to",
+              "resist"
+            ],
+            "examples": [
+              "The league was accused of kowtowing to its biggest sponsor.",
+              "I won't kowtow to a landlord who ignores the building code."
+            ],
+            "historicalEvolution": "From Chinese kòutóu (Cantonese kau tau), literally \"knock head,\" the ritual prostration before the emperor. English writers recorded it in the early 1800s in accounts of Western embassies; the figurative sense \"to act obsequiously\" developed by the 1820s."
+          },
+          {
+            "term": "kowtow to",
+            "chinese": "向……卑躬屈膝",
+            "ipa": "/ˌkaʊˈtaʊ tu/",
+            "originalMeaning": "To defer to or obey a person, group, or pressure excessively. The usual figurative pattern.",
+            "synonyms": [
+              "bow to",
+              "cave to",
+              "truckle to",
+              "suck up to"
+            ],
+            "antonyms": [
+              "stand up to",
+              "push back against"
+            ],
+            "examples": [
+              "Politicians in both parties kowtow to the farm lobby.",
+              "She refused to kowtow to critics and kept the design as it was."
+            ],
+            "historicalEvolution": "Kowtow to became the standard figurative construction in the 1800s, parallel to bow to, with to marking the authority deferred to."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌkaʊ.ˈtaʊ/",
+          "fastIpa": "/ˈkaʊˌtaʊ/",
+          "carefulSpeakerGuide": "Two syllables: kow-TOW, both with the ow of \"cow.\" Dictionaries allow stress on either syllable; many Americans stress the second when the word stands alone and the first in \"KOW-tow to.\" Aspirate both k and t.",
+          "fastSpeechFeatures": [
+            "Before to, stress often shifts to the first syllable: \"KOWtow to.\"",
+            "To reduces to /tə/ after it."
+          ],
+          "intonationAndChunking": "In \"refused to KOWtow to CRITics,\" kowtow and the object carry stress, while to stays weak.",
+          "keyDifference": "Use the English ow diphthong in both syllables, aspirated; avoid a Mandarin-style \"koh-toh\" with tones."
+        },
+        "grammar": {
+          "structure": "Intransitive verb, regular; usually with to",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "kowtow",
+              "explanation": "Forms: kowtow, kowtowed, kowtowing. Normally followed by to plus the person or power (kowtow to investors); no direct object. Also a countable noun for the ritual bow (perform a kowtow), mainly in historical contexts."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a modern glass-walled corporate office: a businessman bows deeply with hands pressed together before a seated, unsmiling investor who barely looks up from his papers, cool overcast daylight. No text, letters, logos or captions; papers blank; not an illustration or render.",
+        "naturalSpeechIpa": "/ˈkaʊˌtaʊ/"
+      }
+    }
+  ]
 }

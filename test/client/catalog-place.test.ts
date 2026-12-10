@@ -9,7 +9,6 @@ import {
 } from '../../services/catalogPlace.ts';
 import { sourceFoldSummary } from '../../views/reading/RedNoteIndex.tsx';
 import { agoLabel } from '../../views/reading/catalogListParts.tsx';
-import { nextReviewLabel } from '../../views/reading/VocabWordReviewView.tsx';
 
 // Where the learner left off in a catalog (services/catalogPlace): this device's visits merged with every
 // line's last review, and the line a collection picks up at.
@@ -203,7 +202,4 @@ test('times read at a glance', () => {
   assert.equal(agoLabel(NOW - 3 * 3_600_000, NOW), '3 h ago');
   assert.equal(agoLabel(NOW - DAY, NOW), 'yesterday');
   assert.equal(agoLabel(NOW - 4 * DAY, NOW), '4 days ago');
-  assert.equal(nextReviewLabel(NOW + 10 * 60_000, NOW), 'in 10 min');
-  assert.equal(nextReviewLabel(NOW + DAY, NOW), 'tomorrow');
-  assert.equal(nextReviewLabel(NOW + 4 * DAY, NOW), 'in 4 days');
 });

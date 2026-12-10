@@ -15,169 +15,254 @@
       "ipa": "/ˈspɔɪlɚ/",
       "image": "vocab/tv-movie-slang/01.webp",
       "analysis": {
-        "sense": "noun: information that reveals a story's plot twist or ending in advance",
-        "definition": "A piece of information that gives away an important plot development or the ending of a show, movie, book or game before someone has seen it.",
-        "forms": [
-          "spoilers"
-        ],
-        "wordFamily": [
-          {
-            "word": "spoil",
-            "pos": "verb",
-            "chinese": "剧透；破坏"
-          },
-          {
-            "word": "spoiler alert",
-            "pos": "phrase",
-            "chinese": "剧透预警"
-          },
-          {
-            "word": "spoiler-free",
-            "pos": "adjective",
-            "chinese": "无剧透的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "teaser — a short preview meant to build interest, not reveal the ending",
-          "trailer — an official preview of a movie, which may hint at but shouldn't spoil the plot",
-          "spoiler (politics or cars) — a candidate who splits the vote, or a wing on the back of a car"
-        ],
-        "examples": [
-          "No spoilers, please — I'm only on episode three!",
-          "Someone posted a huge spoiler in the group chat and now I know who dies."
-        ],
-        "history": "From the verb spoil, 'to ruin,' which goes back through Old French to Latin spoliare, 'to strip, plunder.' A 1971 National Lampoon piece titled 'Spoilers,' which gave away famous endings, is often cited as an early use, and online fan forums in the 1980s and 90s made 'spoiler warning' and later 'spoiler alert' standard.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "Extremely common in conversation and online, used by everyone who watches shows or movies."
-        },
+        "translation": "剧透；剧透内容",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — Americans say spoiler, and the verb 'spoil' is just as common: 'Don't spoil it for me.'",
+          "explanation": "Yes — 'spoiler' is the everyday American word for information that gives away a plot, used in conversation, reviews, and online alike.",
           "evidence": [
-            "'Spoiler alert' is so common it's used jokingly about real life: 'Spoiler alert: I didn't get the job.'",
-            "Reddit and review sites mark 'spoilers' and offer 'spoiler-free' reviews.",
-            "Using 'spoiler' for the person who reveals the plot is uncommon; Americans say 'Don't spoil it' or call the person a 'spoiler' only jokingly."
+            "American reviews and streaming coverage routinely flag 'spoilers ahead' or label a review 'spoiler-free'.",
+            "'Spoiler alert' is so common in American speech that people use it jokingly about real life ('Spoiler alert: I didn't get the job').",
+            "Used the same way in British English; there is no regional competitor."
           ]
         },
-        "mnemonic": "A spoiler spoils the story, like milk that spoils: once the ending is out, the fresh surprise has gone bad.",
+        "terms": [
+          {
+            "term": "spoiler",
+            "chinese": "剧透",
+            "ipa": "/ˈspɔɪlɚ/",
+            "originalMeaning": "A piece of information that reveals an important plot development or the ending of a movie, show, book, or game before someone has experienced it. Neutral and very common.",
+            "synonyms": [
+              "plot reveal",
+              "giveaway"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't read the comments under the trailer; they're full of spoilers.",
+              "I muted the group chat until I could watch the finale, because I knew someone would post a spoiler."
+            ],
+            "historicalEvolution": "From the verb 'spoil' (via Old French from Latin 'spoliare', to strip or plunder), and earlier simply 'someone or something that spoils'. The plot-revealing sense appeared in American humor writing in the early 1970s and spread through online discussion groups in the 1980s and 1990s."
+          },
+          {
+            "term": "spoiler alert",
+            "chinese": "前方剧透；剧透预警",
+            "ipa": "/ˈspɔɪlɚ əˌlɝt/",
+            "originalMeaning": "A warning said or written just before revealing plot details; also used humorously before revealing any outcome in everyday life.",
+            "synonyms": [
+              "spoiler warning",
+              "heads-up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Spoiler alert: the dog survives, so you can stop worrying.",
+              "Spoiler alert, I didn't end up running the marathon."
+            ],
+            "historicalEvolution": "Grew out of online forums and early websites, where posters marked messages containing plot details. By the 2000s it had moved into ordinary speech and jokey use about real-life outcomes."
+          },
+          {
+            "term": "spoiler-free",
+            "chinese": "无剧透的",
+            "ipa": "/ˈspɔɪlɚ ˌfri/",
+            "originalMeaning": "Containing no plot details that would ruin the experience for someone who hasn't seen or read the work yet.",
+            "synonyms": [
+              "no spoilers",
+              "spoiler-safe"
+            ],
+            "antonyms": [
+              "spoiler-heavy",
+              "full of spoilers"
+            ],
+            "examples": [
+              "Here's my spoiler-free review of the new season.",
+              "Can you give me a spoiler-free answer: is the ending worth it?"
+            ],
+            "historicalEvolution": "Formed with the productive suffix '-free' (as in 'sugar-free'), it became standard in online reviews and video titles in the 2000s and 2010s."
+          }
+        ],
         "pronunciation": {
           "slowIpa": "/ˈspɔɪ.lɚ/",
           "fastIpa": "/ˈspɔɪlɚ/",
-          "notes": "Stress the first syllable: SPOY-ler. The 'oi' is a glide from 'aw' to 'ee,' as in 'boy.' The p after s isn't puffed. End with an American r-colored 'er.'"
+          "carefulSpeakerGuide": "Two syllables, SPOY-ler, stress on the first. Keep 'sp' unaspirated (no puff after p), glide fully from 'aw' to 'ee' in 'oy', and end with an American r-colored schwa, not 'luh'.",
+          "fastSpeechFeatures": [
+            "The final syllable is a single r-colored vowel /ɚ/: 'spoil-er' runs together as /ˈspɔɪlɚ/.",
+            "In 'spoiler alert' the r links straight into the next vowel: /ˈspɔɪlɚ‿əˈlɝt/."
+          ],
+          "intonationAndChunking": "Alone: SPOIL-er↘. In 'SPOIL-er a-LERT', both words carry stress with the strongest beat on LERT; in 'SPOIL-er-free review' the main beat stays on SPOIL.",
+          "keyDifference": "Don't drop the l or replace it with a vowel ('spoi-er'); touch the tongue tip to the ridge behind the teeth before the final r-colored vowel."
         },
-        "usageNotes": "Countable: 'a spoiler,' 'major spoilers.' Common phrases: no spoilers, spoiler alert, spoiler warning, spoiler-free review, spoil the ending (for someone), avoid spoilers.",
-        "imagePrompt": "Photorealistic photo of a young woman on a couch covering her ears and squeezing her eyes shut while a friend beside her excitedly talks and points at a TV screen, cozy living room at night"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "spoiler",
+              "explanation": "Plural 'spoilers'. Common patterns: 'a spoiler for the finale', 'contain spoilers', 'no spoilers, please'. The related verb is 'spoil': 'Don't spoil it for me' / 'I got spoiled on the ending'. Note that 'spoiler' also means an aerodynamic wing on a car and a candidate who splits the vote in an election."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a living room at night, a young woman on a couch clamps her hands over her ears and squeezes her eyes shut while a grinning friend beside her leans in, eager to tell her something, a TV glowing softly behind them with a blank dark screen; medium shot, warm lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspɔɪlɚ/"
       }
     },
     {
       "id": "02",
       "word": "Easter egg",
       "chinese": "彩蛋",
-      "ipa": "/ˈistɚ ˌɛɡ/",
+      "ipa": "/ˈistɚ‿ɛɡ/",
       "image": "vocab/tv-movie-slang/02.webp",
       "analysis": {
-        "sense": "noun: a hidden joke, reference or feature planted in a movie, show, game or software",
-        "definition": "A hidden joke, message, reference or feature deliberately placed in a movie, show, video game or piece of software for fans to discover.",
-        "forms": [
-          "Easter eggs"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "hidden reference",
-          "nod"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "post-credits scene — an extra scene after the credits; Chinese calls it by the same word as Easter egg, but in English it's a separate term",
-          "callback — a deliberate reference to an earlier moment in the same work, often not hidden",
-          "cameo — a brief appearance by a famous person, which can be an Easter egg but usually isn't hidden"
-        ],
-        "examples": [
-          "There's an Easter egg in the background of that scene that ties back to the first movie.",
-          "Fans spent weeks finding all the Easter eggs Taylor Swift hid in the music video."
-        ],
-        "history": "Named after the children's Easter egg hunt, where decorated eggs are hidden for kids to find. The modern sense comes from the Atari game Adventure (1980), where designer Warren Robinett secretly hid his name; Atari called such hidden surprises Easter eggs. The term spread from games to software, movies and TV.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "Very common among fans, reviewers and gamers; widely understood by general audiences too."
-        },
+        "translation": "彩蛋",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — Americans use Easter egg for hidden references, but note: the scene after the credits is a 'post-credits scene' or 'end-credits scene,' not an Easter egg.",
+          "explanation": "Yes — 'Easter egg' is the standard American term for a hidden reference or feature in a movie, show, game, or app, and the sense began in the American video game industry.",
           "evidence": [
-            "Entertainment sites run '15 Easter Eggs You Missed' articles after every Marvel or Pixar release.",
-            "Google famously hides Easter eggs in its search results and games.",
-            "The Chinese word for Easter egg also covers post-credits scenes, but American English calls those 'post-credits' or 'stinger' scenes."
+            "American entertainment sites publish lists like 'every Easter egg in the new Marvel movie'.",
+            "Common among gamers, software users, and casual fans alike; not niche jargon anymore.",
+            "Narrower than the Chinese term: a scene after the credits is usually called a 'post-credits scene' or 'end-credits scene', not an Easter egg.",
+            "Also used in British English, but the term originated in the US."
           ]
         },
-        "mnemonic": "Picture an Easter egg hunt: the creators hide eggs in their work, and fans hunt for them.",
+        "terms": [
+          {
+            "term": "Easter egg",
+            "chinese": "彩蛋；隐藏的小细节",
+            "ipa": "/ˈistɚ ˌɛɡ/",
+            "originalMeaning": "A hidden joke, message, reference, or feature deliberately placed in a movie, show, game, or piece of software for attentive fans to find. Literally, a decorated egg hidden for children at Easter.",
+            "synonyms": [
+              "hidden reference",
+              "in-joke",
+              "nod"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you pause during the diner scene, there's an Easter egg referencing the director's first film.",
+              "Type a certain phrase into the search bar and you'll find a little Easter egg the developers left."
+            ],
+            "historicalEvolution": "The literal Easter egg dates back centuries in Christian custom. In 1979–80, Atari programmer Warren Robinett secretly hid his name in the game 'Adventure', and when it was discovered Atari staff compared it to an Easter egg hunt; the term then spread to software and later to film and TV."
+          },
+          {
+            "term": "post-credits scene",
+            "chinese": "片尾彩蛋；字幕后彩蛋",
+            "ipa": "/ˌpoʊstˈkrɛdɪts ˌsin/",
+            "originalMeaning": "A short scene shown after a movie's end credits, often teasing a sequel; Americans also say 'end-credits scene' or 'stinger'.",
+            "synonyms": [
+              "end-credits scene",
+              "stinger",
+              "mid-credits scene"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Stay in your seat, because there's a post-credits scene.",
+              "Half the theater left before the post-credits scene and missed the big reveal."
+            ],
+            "historicalEvolution": "Occasional in films since the 1960s and 1980s, the device became an expected feature of American superhero films after 'Iron Man' (2008) used one to tease a shared universe."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "/ˈis.tɚ ˈɛɡ/",
-          "fastIpa": "/ˈistɚ ˌɛɡ/",
-          "notes": "Stress 'Easter' more: EE-ster egg. 'Easter' has a long 'ee' and an American r-colored ending. 'Egg' has the short 'e' of 'bed,' and the final g is voiced, not 'k.' Capitalize Easter."
+          "slowIpa": "/ˈis.tɚ ˌɛɡ/",
+          "fastIpa": "/ˈistɚ‿ɛɡ/",
+          "carefulSpeakerGuide": "EE-ster egg, with the main stress on EAS-. 'Eas' has a long tense 'ee', the second syllable is an r-colored schwa, and 'egg' has the short 'e' of 'bed' with a voiced g at the end.",
+          "fastSpeechFeatures": [
+            "The r of 'Easter' links directly into 'egg': /ˈistɚ‿ɛɡ/.",
+            "Final g is often lightly released or unreleased at the end of a phrase."
+          ],
+          "intonationAndChunking": "A compound noun with stress on the first word: EASTER egg↘. In 'an EASTER egg in the TRAILer', the beats fall on EAS- and TRAIL-.",
+          "keyDifference": "Keep 'egg' short and voiced, /ɛɡ/, not 'ache' /eɪk/ and not with an extra vowel after g ('eg-uh')."
         },
-        "usageNotes": "Countable: 'an Easter egg,' 'tons of Easter eggs.' Common phrases: hide an Easter egg, spot/find an Easter egg, packed with Easter eggs, an Easter egg for fans.",
-        "imagePrompt": "Photorealistic photo of a group of friends gathered close around a laptop on a coffee table, one pointing excitedly at a paused movie scene, surprised delighted faces, warm evening lamp light"
+        "grammar": {
+          "structure": "Countable compound noun (proper noun 'Easter' as modifier)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "Easter egg",
+              "explanation": "Plural 'Easter eggs'; 'Easter' stays capitalized because it names the holiday. Typical verbs: 'hide/plant/leave an Easter egg', 'find/spot/catch an Easter egg'. Prepositions: 'an Easter egg in the film', 'an Easter egg for longtime fans', 'an Easter egg referencing the original'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends on a couch, one pointing excitedly at a paused movie on a large TV while the other leans forward squinting at a tiny detail in the background of the frame, the screen showing a blurred diner scene with no readable text; medium shot over their shoulders, evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈistɚ‿ɛɡ/"
       }
     },
     {
       "id": "03",
       "word": "spin-off",
       "chinese": "衍生剧；衍生作品",
-      "ipa": "/ˈspɪnˌɔf/",
+      "ipa": "/ˈspɪnɔf/",
       "image": "vocab/tv-movie-slang/03.webp",
       "analysis": {
-        "sense": "noun: a new show, film or work built from a character or element of an existing one",
-        "definition": "A new TV show, movie, book or game developed from an existing one, usually focusing on a supporting character or part of its world.",
-        "forms": [
-          "spin-offs",
-          "spinoff"
-        ],
-        "wordFamily": [
-          {
-            "word": "spin off",
-            "pos": "verb",
-            "chinese": "衍生出；派生出"
-          }
-        ],
-        "synonyms": [
-          "spinoff"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "sequel — continues the original story; a spin-off follows a different focus",
-          "reboot — retells the same story from the start, often with a new cast",
-          "side story — a smaller extra tale told inside the same series, not a separate show"
-        ],
-        "examples": [
-          "Better Call Saul is honestly one of the best spin-offs ever made.",
-          "They're making a spin-off about the villain, which nobody really asked for."
-        ],
-        "history": "From the phrasal verb spin off, 'to throw off by spinning.' By the mid-20th century it meant a by-product or a company split off from a larger one, and it was then applied to TV shows built from other shows.",
-        "register": {
-          "level": "中性",
-          "explanation": "Standard in everyday talk, entertainment news and business; not slang."
-        },
+        "translation": "衍生剧；衍生作品",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — Americans say spin-off, often spelled 'spinoff' in US news writing.",
+          "explanation": "Yes — Americans call a show or movie built from an existing one a 'spin-off', often written 'spinoff' in American publications.",
           "evidence": [
-            "US entertainment news says things like 'a Game of Thrones spinoff.'",
-            "Frasier, a spin-off of Cheers, and Better Call Saul from Breaking Bad are classic American examples.",
-            "'Spin off' is also used in business: 'The company spun off its cloud division.'"
+            "AP style and many American newspapers spell it as one word, 'spinoff'; 'spin-off' is also common.",
+            "Standard in American TV coverage: 'a spinoff of Breaking Bad', 'the Grey's Anatomy spinoff'.",
+            "In American business news it also means a company split off from a parent company."
           ]
         },
-        "mnemonic": "Picture a spinning top throwing off a smaller top: a spin-off is a new show that spins off from the original.",
+        "terms": [
+          {
+            "term": "spin-off",
+            "chinese": "衍生剧；衍生作品",
+            "ipa": "/ˈspɪnˌɔf/ also /ˈspɪnˌɑf/",
+            "originalMeaning": "A new TV series, movie, book, or game developed from an existing one, usually centered on a supporting character or part of its world; by extension, any by-product or offshoot.",
+            "synonyms": [
+              "offshoot",
+              "derivative work",
+              "side story"
+            ],
+            "antonyms": [
+              "original series"
+            ],
+            "examples": [
+              "The bartender was so popular that the network gave him his own spin-off.",
+              "The company announced a spin-off of its cloud business as a separate firm."
+            ],
+            "historicalEvolution": "From the phrasal verb 'spin off' (to throw off by spinning). American business English used the noun by about 1950 for a by-product or a company split from its parent, and by the 1960s and 1970s it was standard for new TV series drawn from existing ones."
+          },
+          {
+            "term": "spin off",
+            "chinese": "衍生出；分拆出",
+            "ipa": "/ˌspɪn ˈɔf/",
+            "originalMeaning": "Phrasal verb: to create a new show, product, or company out of an existing one; past 'spun off'.",
+            "synonyms": [
+              "branch off",
+              "split off",
+              "derive"
+            ],
+            "antonyms": [
+              "merge",
+              "fold into"
+            ],
+            "examples": [
+              "The studio plans to spin off the villain into her own movie.",
+              "They spun off the gaming division last year."
+            ],
+            "historicalEvolution": "The literal sense, to throw something off by spinning, is old; the figurative business and entertainment senses developed in mid-20th-century American English alongside the noun."
+          }
+        ],
         "pronunciation": {
           "slowIpa": "/ˈspɪn.ˌɔf/",
-          "fastIpa": "/ˈspɪnˌɔf/",
-          "notes": "Stress the first part: SPIN-off. The i is short, as in 'sit.' 'Off' is 'awf' (many Americans say 'ahf'). Link the n smoothly into 'off.'"
+          "fastIpa": "/ˈspɪnɔf/",
+          "carefulSpeakerGuide": "SPIN-off, stress on SPIN. Short 'i' as in 'sit', not 'ee'. Many Americans say the second syllable as 'awf'; in the cot-caught merger areas it sounds like 'ahf'. Keep the final f clear.",
+          "fastSpeechFeatures": [
+            "The n links into the vowel of 'off': /ˈspɪn‿ɔf/.",
+            "The noun stresses SPIN; the phrasal verb stresses OFF: 'to spin OFF a show'."
+          ],
+          "intonationAndChunking": "Noun: a SPIN-off↘ of the ORiginal. Verb: they spun OFF the CHARacter↘.",
+          "keyDifference": "Shift the stress: noun SPIN-off, verb spin OFF; Chinese speakers often stress both the same way."
         },
-        "usageNotes": "Countable: 'a spin-off,' 'a spin-off series.' Common phrases: a spin-off of/from, a spin-off series, get a spin-off, prequel spin-off. As a verb it's two words: 'The show was spun off from Cheers.'",
-        "imagePrompt": "Photorealistic photo of a streaming service home screen on a living room TV showing a row of series thumbnails, a person holding a remote on a couch in the foreground, evening ambient light"
+        "grammar": {
+          "structure": "Countable compound noun (from a phrasal verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "spin-off",
+              "explanation": "Plural 'spin-offs' (or 'spinoffs'). Patterns: 'a spin-off of/from X', 'a spin-off series/movie' (attributive). The noun comes from the separable phrasal verb 'spin off' (spin, spun, spun): 'spin off a series' or 'spin a series off'. Stress moves from OFF in the verb to SPIN in the noun."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a writers' room in a TV studio office, a team gathered around a table covered with index cards and script pages, one writer pinning a single character photo apart from a large board of cast photos to start a new cluster; medium-wide shot, soft daylight from windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspɪnɔf/"
       }
     },
     {
@@ -187,47 +272,75 @@
       "ipa": "/ˈprikwəl/",
       "image": "vocab/tv-movie-slang/04.webp",
       "analysis": {
-        "sense": "noun: a work made later that tells events before the original story",
-        "definition": "A movie, book or show made after an existing work but set earlier, telling what happened before the original story.",
-        "forms": [
-          "prequels"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [
-          "sequel"
-        ],
-        "confusables": [
-          "sequel — continues the story after the original",
-          "origin story — tells how a hero or villain began; often, but not always, a prequel",
-          "flashback — a scene inside a work that jumps back in time, not a separate work"
-        ],
-        "examples": [
-          "The prequel finally explains how the villain lost his hand.",
-          "I liked the prequel, but it kind of ruined the mystery of the original."
-        ],
-        "history": "A blend of pre- ('before') and sequel, first recorded in the late 1950s. It became widely familiar with the Star Wars prequel trilogy (1999–2005), and is now standard in film and TV talk.",
-        "register": {
-          "level": "中性",
-          "explanation": "Standard in everyday speech and entertainment journalism."
-        },
+        "translation": "前传",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — Americans say prequel, and Hollywood uses it constantly in marketing and press.",
+          "explanation": "Yes — 'prequel' is the normal American word for a work made later but set before the original story.",
           "evidence": [
-            "The 'Star Wars prequels' is the usual American name for Episodes I–III.",
-            "US entertainment headlines like 'House of the Dragon, the Game of Thrones prequel' use it routinely.",
-            "It's in all major American dictionaries as a standard word."
+            "Widely used in American film coverage, especially since the 'Star Wars' prequel trilogy (1999–2005).",
+            "Common in everyday talk: 'Is it a prequel or a sequel?'",
+            "Used the same way in British English."
           ]
         },
-        "mnemonic": "Built from its parts: pre- ('before') + sequel. A sequel comes after; a prequel comes before.",
+        "terms": [
+          {
+            "term": "prequel",
+            "chinese": "前传",
+            "ipa": "/ˈprikwəl/",
+            "originalMeaning": "A movie, book, show, or game made after an existing work but set earlier in its story, showing what happened before the original.",
+            "synonyms": [
+              "origin story",
+              "backstory film"
+            ],
+            "antonyms": [
+              "sequel"
+            ],
+            "examples": [
+              "The prequel explains how the two brothers first became enemies.",
+              "I liked the prequel better than the original, which almost never happens."
+            ],
+            "historicalEvolution": "A blend of 'pre-' (before) and 'sequel', first recorded in the late 1950s. It stayed uncommon until big franchises began telling backstories, and the 'Star Wars' prequels made it an everyday word."
+          },
+          {
+            "term": "origin story",
+            "chinese": "起源故事",
+            "ipa": "/ˈɔrədʒɪn ˌstɔri/",
+            "originalMeaning": "A story explaining how a character, especially a superhero, came to be who they are; prequels are often origin stories.",
+            "synonyms": [
+              "backstory",
+              "beginnings"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We don't need another origin story; everyone knows how he got his powers.",
+              "Her origin story as a founder starts in a dorm room with a borrowed laptop."
+            ],
+            "historicalEvolution": "Comic-book fans and writers used the phrase for issues explaining a hero's beginnings; it entered general American usage with the superhero film boom of the 2000s and is now used for people and companies too."
+          }
+        ],
         "pronunciation": {
           "slowIpa": "/ˈpri.kwəl/",
           "fastIpa": "/ˈprikwəl/",
-          "notes": "Stress the first syllable: PREE-kwul. 'Qu' is 'kw.' The second syllable is a weak 'kwul' with a dark l; don't say 'kwell.'"
+          "carefulSpeakerGuide": "Two syllables, PREE-kwul, stress on the first. Round the lips for 'kw' and finish with a dark l after a weak schwa; don't say 'kwell' with a full 'e'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to /kwəl/, almost a syllabic dark l: /ˈprikwl̩/.",
+            "Final dark l: the back of the tongue rises; it should not turn into 'o'."
+          ],
+          "intonationAndChunking": "In 'the PREquel to the ORiginal', main beats on PRE- and OR-. Contrasting: 'not the SEquel, the PREquel↘'.",
+          "keyDifference": "Reduce the second vowel to a quick schwa and keep the dark l; 'pree-kwell' sounds foreign."
         },
-        "usageNotes": "Countable: 'a prequel to the original.' Common phrases: a prequel to, prequel series, prequel trilogy, set as a prequel.",
-        "imagePrompt": "Photorealistic photo of a movie theater lobby with large posters on the wall, two friends holding popcorn looking up at the posters, evening, warm cinema lighting"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "prequel",
+              "explanation": "Plural 'prequels'. Takes 'to': 'a prequel to the original film', or a possessive: 'the series' prequel'. Also attributive: 'a prequel trilogy', 'prequel series'. It is not used as a verb in standard English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a film set dressed as a 1970s street, with a young actor in period clothes being made up while an older actor, clearly playing the same character decades later, watches from a director's chair beside him; medium shot, warm late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprikwəl/"
       }
     },
     {
@@ -237,55 +350,82 @@
       "ipa": "/ˈsikwəl/",
       "image": "vocab/tv-movie-slang/05.webp",
       "analysis": {
-        "sense": "noun: a later work that continues an earlier story",
-        "definition": "A movie, book, show or game that continues the story of an earlier one, usually with the same characters.",
-        "forms": [
-          "sequels"
-        ],
-        "wordFamily": [
-          {
-            "word": "sequence",
-            "pos": "noun",
-            "chinese": "顺序；序列"
-          }
-        ],
-        "synonyms": [
-          "follow-up"
-        ],
-        "antonyms": [
-          "prequel"
-        ],
-        "confusables": [
-          "prequel — set before the original, not after",
-          "spin-off — builds a new story around a different character or part of the world",
-          "season — the next set of episodes of the same TV series, not called a sequel"
-        ],
-        "examples": [
-          "The sequel was so much better than the first movie, which almost never happens.",
-          "They left it on a cliffhanger, so there's definitely a sequel coming."
-        ],
-        "history": "From Latin sequela, 'that which follows,' from sequi, 'to follow' — the root of 'sequence' and 'consequence.' In English it first meant a consequence or result, and from the 18th century a book continuing an earlier one.",
-        "register": {
-          "level": "中性",
-          "explanation": "Standard everyday word; also used figuratively for any follow-up event."
-        },
+        "translation": "续集；续篇",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — Americans say sequel for a movie or book that continues the story; for TV they say the next 'season' instead.",
+          "explanation": "Yes — 'sequel' is the standard American word for a movie, book, show, or game that continues an earlier one.",
           "evidence": [
-            "Hollywood numbers sequels: Toy Story 2, Toy Story 3.",
-            "US film press talks about 'sequel fatigue' and 'the sequel is never as good.'",
-            "It's used figuratively: 'a sequel to last year's protests.'"
+            "Everyday in American speech and box office reporting: 'the sequel made more than the first one'.",
+            "Also used for real-life follow-ups: 'a sequel to last year's summit'.",
+            "Note that for TV, Americans usually say 'a new season' rather than 'a sequel'.",
+            "Used the same way in British English."
           ]
         },
-        "mnemonic": "Sequel shares its root with 'sequence': Latin sequi, 'to follow.' A sequel is what follows next in the sequence.",
+        "terms": [
+          {
+            "term": "sequel",
+            "chinese": "续集；续篇",
+            "ipa": "/ˈsikwəl/",
+            "originalMeaning": "A movie, book, show, or game that continues the story of an earlier one, usually with the same characters; more broadly, something that follows from an earlier event.",
+            "synonyms": [
+              "follow-up",
+              "continuation",
+              "part two"
+            ],
+            "antonyms": [
+              "prequel",
+              "original"
+            ],
+            "examples": [
+              "The sequel picks up five years after the first movie ends.",
+              "Her first novel was such a hit that her publisher wanted a sequel within a year."
+            ],
+            "historicalEvolution": "From Latin 'sequela' (what follows), from 'sequi' (to follow). In late Middle English it meant a train of followers or a consequence; the sense of a literary work continuing an earlier one developed in the following centuries and was later applied to films."
+          },
+          {
+            "term": "direct sequel",
+            "chinese": "正统续集；直接续集",
+            "ipa": "/dəˌrɛkt ˈsikwəl/",
+            "originalMeaning": "A sequel that continues the same storyline right after the previous work, as opposed to a loosely connected follow-up.",
+            "synonyms": [
+              "true sequel",
+              "continuation"
+            ],
+            "antonyms": [
+              "standalone",
+              "spiritual successor",
+              "reboot"
+            ],
+            "examples": [
+              "It's a direct sequel, so you should watch the first one before you see it.",
+              "Fans wanted a direct sequel, but the studio made a standalone story instead."
+            ],
+            "historicalEvolution": "A descriptive phrase that became common in film and game criticism once franchises began producing reboots, soft sequels, and spin-offs and needed to tell them apart."
+          }
+        ],
         "pronunciation": {
           "slowIpa": "/ˈsi.kwəl/",
           "fastIpa": "/ˈsikwəl/",
-          "notes": "Stress the first syllable: SEE-kwul. Long 'ee,' then 'kw.' The ending is a weak 'kwul' with a dark l. Don't confuse with SQL, which some say 'sequel' too."
+          "carefulSpeakerGuide": "Two syllables, SEE-kwul, stress on the first. Start with a clear s (not 'sh'), use a long tense 'ee', round the lips for 'kw', and finish with a weak schwa plus dark l.",
+          "fastSpeechFeatures": [
+            "The second syllable shrinks to /kwəl/ or a syllabic /kwl̩/.",
+            "In 'a sequel to', the dark l runs into the flapped or reduced 'to': /ˈsikwəl tə/."
+          ],
+          "intonationAndChunking": "In 'the SEquel to the FIRST one', beats on SE- and FIRST. In 'a DIrect SEquel', the stronger beat is on SE-.",
+          "keyDifference": "Don't pronounce it 'see-kwell' with a full e; the second vowel is a quick schwa before a dark l."
         },
-        "usageNotes": "Countable: 'a sequel to the first film.' Common phrases: a sequel to, the long-awaited sequel, sequels are never as good, set up a sequel, direct-to-video sequel.",
-        "imagePrompt": "Photorealistic photo of a stack of DVDs and Blu-ray cases of a numbered movie series on a shelf at home, a hand pulling out the second one, cozy living room with soft lamplight"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sequel",
+              "explanation": "Plural 'sequels'. Takes 'to': 'the sequel to Top Gun', not 'of'. Phrases: 'make/release a sequel', 'a long-awaited sequel', 'sequel rights'. Related forms: the adjective 'sequential' and the medical noun 'sequela' (an aftereffect of disease), which are distinct in meaning."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a crowded movie theater lobby on opening night, excited fans in matching franchise-style T-shirts with no printing lining up with popcorn, one holding two ticket stubs side by side as if comparing the first film and its follow-up; medium-wide shot, warm lobby lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsikwəl/"
       }
     },
     {
@@ -295,351 +435,564 @@
       "ipa": "/ˈklɪfˌhæŋɚ/",
       "image": "vocab/tv-movie-slang/06.webp",
       "analysis": {
-        "sense": "noun: an episode or story ending at a moment of high suspense",
-        "definition": "An ending that stops at a moment of suspense or danger, leaving the outcome unresolved so the audience has to wait for the next part.",
-        "forms": [
-          "cliffhangers"
-        ],
-        "wordFamily": [
-          {
-            "word": "cliffhanging",
-            "pos": "adjective",
-            "chinese": "扣人心弦的；悬念迭起的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "plot twist — a surprising turn anywhere in a story; a cliffhanger is about leaving it unresolved at the end",
-          "open ending — leaves things unresolved for good, with no next part promised",
-          "nail-biter — a very tense close game or contest, often used for sports and elections"
-        ],
-        "examples": [
-          "The season ended on a huge cliffhanger, and now we have to wait a whole year.",
-          "The election was a real cliffhanger — they didn't call it until two in the morning."
-        ],
-        "history": "From the 1930s, applied to film serials whose episodes ended with a character in peril, sometimes literally hanging from a cliff, to bring audiences back the next week. It later spread to TV season finales and to any tense situation with an uncertain outcome.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "Common in everyday talk and media about shows, books, games and close contests."
-        },
+        "translation": "悬念结尾；吊胃口的结局",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — Americans say cliffhanger for suspenseful endings, and also for close games or elections.",
+          "explanation": "Yes — 'cliffhanger' is the everyday American word for an episode or story that stops at a moment of unresolved suspense.",
           "evidence": [
-            "US TV press writes about 'season finale cliffhangers,' like Dallas's 'Who shot J.R.?' in 1980.",
-            "Sports and election coverage call close contests 'cliffhangers.'",
-            "'End on a cliffhanger' is a standard phrase in book and TV reviews."
+            "Standard in American TV talk: 'The season ended on a cliffhanger.'",
+            "News writers also use it for close contests: 'a cliffhanger election' or 'a cliffhanger finish'.",
+            "Used the same way in British English."
           ]
         },
-        "mnemonic": "Picture the hero literally hanging from a cliff as the episode cuts to black: you have to come back to see if they fall.",
+        "terms": [
+          {
+            "term": "cliffhanger",
+            "chinese": "悬念结尾；扣人心弦的结局",
+            "ipa": "/ˈklɪfˌhæŋɚ/",
+            "originalMeaning": "An ending of an episode, chapter, or installment that stops at a moment of suspense, leaving the outcome unresolved so the audience must wait for the next part; also a contest whose result is uncertain until the end.",
+            "synonyms": [
+              "suspenseful ending",
+              "nail-biter",
+              "teaser ending"
+            ],
+            "antonyms": [
+              "resolution",
+              "closure",
+              "tidy ending"
+            ],
+            "examples": [
+              "The season finale was a cliffhanger, and now we have to wait a year to find out who survived.",
+              "The election turned into a cliffhanger that wasn't decided until the next morning."
+            ],
+            "historicalEvolution": "Literally 'someone hanging from a cliff'. Early 20th-century American film serials often ended installments with the hero in mortal danger, sometimes literally dangling from a cliff, and the word for such an ending is recorded from the 1930s."
+          },
+          {
+            "term": "end on a cliffhanger",
+            "chinese": "以悬念收尾",
+            "ipa": "/ˈɛnd ɑn ə ˈklɪfˌhæŋɚ/",
+            "originalMeaning": "Of an episode, season, or book: to stop at a suspenseful, unresolved moment.",
+            "synonyms": [
+              "leave you hanging",
+              "end on a high note of suspense"
+            ],
+            "antonyms": [
+              "wrap everything up",
+              "tie up loose ends"
+            ],
+            "examples": [
+              "Every chapter ends on a cliffhanger, so I stayed up until two finishing it.",
+              "They ended the show on a cliffhanger and then it got canceled."
+            ],
+            "historicalEvolution": "A natural collocation formed from 'end on' plus the noun; common in American TV journalism since serial dramas made season-ending cliffhangers a standard tactic in the late 1970s and 1980s."
+          },
+          {
+            "term": "leave someone hanging",
+            "chinese": "吊着某人；让人悬着不知结果",
+            "ipa": "/ˈliv ˌsʌmwʌn ˈhæŋɪŋ/",
+            "originalMeaning": "To leave someone waiting without an answer, resolution, or expected response; informal.",
+            "synonyms": [
+              "keep someone in suspense",
+              "leave someone in the dark"
+            ],
+            "antonyms": [
+              "get back to someone",
+              "fill someone in"
+            ],
+            "examples": [
+              "The finale left us hanging with no idea whether she took the job.",
+              "He said he'd text me back about Saturday and then just left me hanging."
+            ],
+            "historicalEvolution": "Built on the figurative 'hanging' meaning undecided or unresolved; in casual American speech it also describes ignoring a high-five or an unanswered message."
+          }
+        ],
         "pronunciation": {
           "slowIpa": "/ˈklɪf.ˌhæŋ.ɚ/",
           "fastIpa": "/ˈklɪfˌhæŋɚ/",
-          "notes": "Stress the first part: CLIFF-hang-er. No vowel between k and l. 'Hang' has the 'a' of 'cat' plus 'ng' — no hard g sound after it. End with an American 'er.'"
+          "carefulSpeakerGuide": "CLIFF-hang-er, main stress on CLIFF. Short 'i' in cliff, the 'a' of 'cat' in hang, then 'ng' with no hard g sound, and a final r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The 'ng' goes straight into the final vowel: /ˈhæŋɚ/, not /ˈhæŋɡɚ/.",
+            "In General American, /æ/ before /ŋ/ is often raised toward 'ey': [ˈheɪŋɚ]."
+          ],
+          "intonationAndChunking": "In 'it ENDED on a CLIFFhanger↘', beats on END- and CLIFF-, with the fall on CLIFF.",
+          "keyDifference": "Don't insert a g after the ng: say 'hang-er', not 'hang-ger' or 'han-jer'."
         },
-        "usageNotes": "Countable: 'a cliffhanger.' Common phrases: end on a cliffhanger, leave someone on a cliffhanger, a cliffhanger ending, a season-finale cliffhanger, a real cliffhanger (close contest).",
-        "imagePrompt": "Photorealistic photo of a couple on a couch at night reacting in shock to a TV screen that has just gone dark, one with hands on head, the other with mouth open, dim living room lit by the TV"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cliffhanger",
+              "explanation": "Plural 'cliffhangers'; written as one word. Common patterns: 'end on a cliffhanger', 'leave the audience on a cliffhanger', and attributive use: 'a cliffhanger ending/finish/vote'. Related adjective (informal): 'cliffhanging'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple on a couch at night, both leaning forward frozen in shock, one with hands on her head and the other with his mouth open, staring at a TV whose screen has just gone black; medium shot from the side, cool blue TV glow mixed with a dim warm lamp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈklɪfˌhæŋɚ/"
       }
     },
     {
       "id": "07",
       "word": "jump the shark",
       "chinese": "（剧集）开始走下坡路；剧情开始离谱",
-      "ipa": "/ˌdʒʌmp ðə ˈʃɑrk/",
+      "ipa": "/ˌdʒʌmpðəˈʃɑrk/",
       "image": "vocab/tv-movie-slang/07.webp",
       "analysis": {
-        "sense": "idiom: (of a TV show or anything popular) to pass its peak by resorting to an absurd gimmick",
-        "definition": "Of a TV series or anything once popular, to start declining in quality, usually marked by an absurd, desperate attempt to keep attention.",
-        "forms": [
-          "jumps the shark",
-          "jumped the shark",
-          "jumping the shark"
-        ],
-        "wordFamily": [
-          {
-            "word": "shark-jumping",
-            "pos": "noun",
-            "chinese": "（剧集）走下坡路的转折点"
-          }
-        ],
-        "synonyms": [
-          "go downhill",
-          "lose the plot",
-          "go off the rails"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ending — a show can jump the shark seasons before its ending; 'a bad ending' is a different complaint",
-          "nuke the fridge — a later movie version of the same idea, from an Indiana Jones scene; much less common",
-          "flop — a failure from the start, while jumping the shark means falling after success"
-        ],
-        "examples": [
-          "Honestly, the show jumped the shark when they brought the dead guy back as his own twin.",
-          "I think the franchise jumped the shark around movie five — it's all explosions now."
-        ],
-        "history": "From a 1977 episode of the American sitcom Happy Days in which the character Fonzie water-skis over a shark — a stunt seen as a sign the show had run out of ideas. Jon Hein coined the phrase in the 1980s and popularized it with his website jumptheshark.com in 1997.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "Well known informal pop-culture idiom, now slightly dated but still used, especially by people over thirty."
-        },
+        "translation": "开始走下坡路；剧情开始离谱",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — it's an American idiom from American TV; it means 'started going downhill,' which is not the same as a show having a bad ending.",
+          "explanation": "Yes — 'jump the shark' is an American idiom from American TV; it is widely understood, though it now sounds a bit 2000s and many younger speakers say 'fell off' or 'went downhill' instead.",
           "evidence": [
-            "It comes from Happy Days, an American sitcom, and is widely recognized in the US.",
-            "Critics apply it beyond TV, to brands, bands and politicians: 'Has the iPhone jumped the shark?'",
-            "Younger Americans may say a show 'fell off' instead; 'jump the shark' can sound a little dated."
+            "It comes from a 1977 episode of the American sitcom 'Happy Days' in which Fonzie water-skis over a shark.",
+            "Still used by American critics and in casual talk about shows, brands, and trends: 'The franchise jumped the shark years ago.'",
+            "Peaked in the 2000s; younger Americans more often say 'it fell off' or 'it went downhill'.",
+            "Known in British English, but it is an American coinage."
           ]
         },
-        "mnemonic": "Picture Fonzie in his leather jacket on water skis, flying over a shark: the moment a show tries a stunt that crazy, it's past its best.",
+        "terms": [
+          {
+            "term": "jump the shark",
+            "chinese": "开始走下坡路；为博眼球而变得离谱",
+            "ipa": "/ˌdʒʌmp ðə ˈʃɑrk/",
+            "originalMeaning": "Of a TV show or anything once popular: to pass its peak and start declining, usually marked by an absurd, desperate gimmick to keep attention. Informal.",
+            "synonyms": [
+              "go downhill",
+              "fall off",
+              "lose the plot",
+              "go off the rails"
+            ],
+            "antonyms": [
+              "hit its stride",
+              "get better with age"
+            ],
+            "examples": [
+              "The show jumped the shark when the main character woke up and it had all been a dream.",
+              "That restaurant chain jumped the shark when it started selling pizza-flavored donuts."
+            ],
+            "historicalEvolution": "From a 1977 'Happy Days' episode in which Fonzie jumps over a shark on water skis, seen in hindsight as the start of the show's decline. Jon Hein and a college friend coined the phrase in the mid-1980s, and his website jumptheshark.com spread it in the late 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "/ˈdʒʌmp ðə ˈʃɑrk/",
-          "fastIpa": "/ˌdʒʌmp ðə ˈʃɑrk/",
-          "notes": "Strongest stress on 'shark.' 'The' is weak, with a voiced 'th' (tongue between the teeth, not d or z). 'Shark' has the open 'ah' plus an American r. 'Jump' has the 'uh' of 'cup' with a light p."
+          "slowIpa": "/ˈdʒʌmp | ðə | ˈʃɑrk/",
+          "fastIpa": "/ˌdʒʌmpðəˈʃɑrk/",
+          "carefulSpeakerGuide": "jump-the-SHARK, with the strongest stress on SHARK. 'Jump' has the short 'uh' vowel, 'the' is a weak 'thuh' with the tongue between the teeth, and 'shark' has an American 'ar' with a clear r and a final k.",
+          "fastSpeechFeatures": [
+            "'The' reduces to /ðə/, and the p of 'jump' is often unreleased before it: /dʒʌmp̚ ðə/.",
+            "The final k of 'shark' is often unreleased at the end of a phrase."
+          ],
+          "intonationAndChunking": "One chunk: the SHOW / JUMPED the SHARK↘ in SEAson FIVE. The fall lands on SHARK.",
+          "keyDifference": "Say 'the' with /ð/, not 'de' or 'ze', and keep it weak; don't stress all three words equally."
         },
-        "usageNotes": "Usually past tense: 'The show jumped the shark in season four.' Also as a noun: 'That was the shark-jumping moment.' Used for TV, film franchises, bands, brands and trends. Don't use it for a show that was bad from the start.",
-        "imagePrompt": "Photorealistic photo of a water-skier in a leather jacket mid-air over a ramp on a sunny lake, a shark fin visible in the water below, retro 1970s look, dramatic spray, bright daylight"
+        "grammar": {
+          "structure": "Idiom (verb phrase: verb + object)",
+          "points": [
+            {
+              "label": "Idiom",
+              "excerpt": "jump the shark",
+              "explanation": "Fixed verb phrase; only 'jump' changes: 'jumped the shark', 'has jumped the shark', 'jumping the shark'. It is intransitive in meaning (the subject declines; nothing is jumped over). Usually past or present perfect, since you judge the decline in hindsight: 'The show had jumped the shark by season six.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: three friends on a couch reacting with disbelief and groaning laughter to an absurd stunt on a TV out of focus in the foreground, one covering her face with her hand, another throwing popcorn in exasperation; medium shot, warm living-room evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌdʒʌmpðəˈʃɑrk/"
       }
     },
     {
       "id": "08",
       "word": "start strong, finish weak",
       "chinese": "高开低走；虎头蛇尾",
-      "ipa": "/ˌstɑrt ˈstrɔŋ ˌfɪnɪʃ ˈwik/",
+      "ipa": "/ˌstɑrtˈstrɔŋ | ˌfɪnɪʃˈwik/",
       "image": "vocab/tv-movie-slang/08.webp",
       "analysis": {
-        "sense": "phrase: to begin impressively and fade by the end",
-        "definition": "Of a show, season, movie or effort: to begin impressively but lose quality or energy and end disappointingly.",
-        "forms": [
-          "started strong, finished weak",
-          "starts strong, finishes weak"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "fizzle out",
-          "run out of steam",
-          "fall off",
-          "lose steam"
-        ],
-        "antonyms": [
-          "start slow, finish strong",
-          "save the best for last"
-        ],
-        "confusables": [
-          "jump the shark — names the moment of decline and the absurd stunt behind it",
-          "cliffhanger — an ending that leaves you in suspense, not a weak ending",
-          "anticlimax — a disappointing payoff after a big buildup; the closest single noun"
-        ],
-        "examples": [
-          "That show started strong but finished weak — the last season felt totally rushed.",
-          "My essay started strong, but honestly the conclusion was weak because I ran out of time."
-        ],
-        "history": "A plain descriptive phrase, not a fixed idiom, so it has no special origin; learners often use it to translate a Chinese stock-market expression about opening high and closing low. Native speakers more often build it into a sentence: 'It started strong but…'",
-        "register": {
-          "level": "中性",
-          "explanation": "Understood by everyone, but it sounds like a description rather than a set expression; it's common in sports and reviews."
-        },
+        "translation": "高开低走；虎头蛇尾",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Americans understand it, but it isn't a set phrase; they usually say a show 'started strong but fizzled out,' 'ran out of steam' or 'fell off.'",
+          "explanation": "Yes, as plain description — Americans would understand it and 'start strong' and 'finish strong' are common phrases, but 'start strong, finish weak' is not a set idiom; about a show they more often say it 'started strong but fizzled out' or 'ran out of steam'.",
           "evidence": [
-            "Reviewers write 'started strong but lost steam' or 'the back half was weak' about TV seasons.",
-            "Sports commentators say a team 'started strong but faded' late in the game.",
-            "The reverse phrase 'finish strong' is a common American coaching and business saying."
+            "'Finish strong' is a very common American sports and workplace phrase, so the contrast is easy to grasp.",
+            "In TV reviews, the usual wording is 'the season started strong but fizzled out' or 'it lost steam in the back half'.",
+            "Fans often say a show 'fell off' or 'fell apart at the end'.",
+            "As a two-part slogan with a comma, it reads like a translation of a four-character expression rather than something Americans say as a unit."
           ]
         },
-        "mnemonic": "The phrase follows its own shape: two strong opening words ('start strong'), then two that trail off ('finish weak').",
+        "terms": [
+          {
+            "term": "start strong, finish weak",
+            "chinese": "高开低走；虎头蛇尾",
+            "ipa": "/ˈstɑrt ˈstrɔŋ | ˈfɪnɪʃ ˈwik/",
+            "originalMeaning": "Of a show, season, movie, or effort: to begin impressively but lose quality or energy and end disappointingly. A descriptive phrase, not a fixed idiom.",
+            "synonyms": [
+              "fizzle out",
+              "run out of steam",
+              "fall off",
+              "peter out"
+            ],
+            "antonyms": [
+              "finish strong",
+              "get better and better"
+            ],
+            "examples": [
+              "A lot of thrillers start strong and finish weak, and this one was no exception.",
+              "Our team tends to start strong and finish weak, so the coach is focusing on fourth-quarter conditioning."
+            ],
+            "historicalEvolution": "A plain contrast built on the common uses 'start strong' and 'finish strong', where 'strong' and 'weak' describe how something is done. It is a modern descriptive phrasing rather than a traditional idiom."
+          },
+          {
+            "term": "finish strong",
+            "chinese": "强势收官；坚持到最后",
+            "ipa": "/ˈfɪnɪʃ ˈstrɔŋ/",
+            "originalMeaning": "To end a race, season, project, or story with full energy and quality; a common American motivational phrase.",
+            "synonyms": [
+              "end on a high note",
+              "go out with a bang"
+            ],
+            "antonyms": [
+              "fizzle out",
+              "finish weak"
+            ],
+            "examples": [
+              "We're behind in the standings, but we can still finish strong.",
+              "The final season finished strong and gave every character a proper goodbye."
+            ],
+            "historicalEvolution": "Long used in American sports coaching and running; since the late 20th century it has become a stock phrase in workplaces, schools, and reviews."
+          },
+          {
+            "term": "fizzle out",
+            "chinese": "虎头蛇尾地结束；逐渐泡汤",
+            "ipa": "/ˌfɪzəl ˈaʊt/",
+            "originalMeaning": "Phrasal verb: to end weakly or disappointingly after a promising start; literally, of a firework or fuse, to hiss and die without exploding.",
+            "synonyms": [
+              "peter out",
+              "run out of steam",
+              "die down"
+            ],
+            "antonyms": [
+              "take off",
+              "build to a climax"
+            ],
+            "examples": [
+              "The show had a great first season, but the story fizzled out by the end.",
+              "Their plan to start a band fizzled out after two practices."
+            ],
+            "historicalEvolution": "'Fizzle' first meant to break wind quietly, then to hiss weakly. The figurative sense of failing after a promising start arose in 19th-century American college slang, from fireworks or damp powder that hissed instead of exploding."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "/ˈstɑrt ˈstrɔŋ ˈfɪ.nɪʃ ˈwik/",
-          "fastIpa": "/ˌstɑrt ˈstrɔŋ ˌfɪnɪʃ ˈwik/",
-          "notes": "Stress the contrast words: start STRONG, finish WEAK. Don't insert vowels in 'st' and 'str.' 'Strong' ends in 'ng' with no g sound. 'Weak' has a long 'ee.' Pause slightly at the comma."
+          "slowIpa": "/ˈstɑrt ˈstrɔŋ | ˈfɪnɪʃ ˈwik/",
+          "fastIpa": "/ˌstɑrtˈstrɔŋ | ˌfɪnɪʃˈwik/",
+          "carefulSpeakerGuide": "start STRONG / finish WEAK. Two matching chunks with the main stress on the contrasting words STRONG and WEAK. 'Strong' has a 'str' cluster with no added vowel and an 'aw' vowel ending in ng; 'weak' starts with rounded lips for w, not v.",
+          "fastSpeechFeatures": [
+            "The t of 'start' is unreleased before 'strong': /stɑrt̚ strɔŋ/.",
+            "In 'finish weak', 'sh' runs straight into the w: /ˈfɪnɪʃ‿wik/."
+          ],
+          "intonationAndChunking": "start STRONG↗ / finish WEAK↘. A slight rise on STRONG sets up the contrast; the fall on WEAK completes it.",
+          "keyDifference": "Don't split 'str' into 'suh-tuh-rong'; and say w in 'weak' with rounded lips and no teeth on the lip."
         },
-        "usageNotes": "Most natural with 'but': 'It started strong but finished weak.' Often reworded as 'started strong and then fizzled out.' Used for shows, seasons, games, speeches, projects and careers.",
-        "imagePrompt": "Photorealistic photo of a marathon runner at the finish line visibly exhausted and slowing, while earlier in the background crowds cheer at the start banner, outdoor race, bright midday light"
+        "grammar": {
+          "structure": "Two coordinated verb phrases (asyndetic, joined by a comma), each verb followed by an adjective used adverbially",
+          "points": [
+            {
+              "label": "Flat adverb",
+              "excerpt": "start strong",
+              "explanation": "'Strong' here describes how the subject starts; American English allows the adjective form after verbs like 'start', 'finish', 'come on', and 'end' ('finish strong', 'come on strong'). 'Start strongly' is also correct but sounds more formal. In a full sentence: 'The show started strong but finished weak.'"
+            },
+            {
+              "label": "Asyndetic coordination",
+              "excerpt": "finish weak",
+              "explanation": "The second verb phrase is joined to the first by a comma instead of 'but', giving a compact, headline-like contrast. In ordinary sentences, add 'but' or 'and': 'started strong and finished weak'. 'Finish weakly' is the more formal alternative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a high school track meet, a runner who clearly led early now trails the pack near the finish line, slowing with hands on his hips and head down, as other runners surge past him; wide shot from the side of the track, bright afternoon sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌstɑrtˈstrɔŋ | ˌfɪnɪʃˈwik/"
       }
     },
     {
       "id": "09",
       "word": "box office bomb",
       "chinese": "票房惨败的电影；票房毒药",
-      "ipa": "/ˈbɑks ˌɔfɪs ˌbɑm/",
+      "ipa": "/ˌbɑksɔfɪsˈbɑm/",
       "image": "vocab/tv-movie-slang/09.webp",
       "analysis": {
-        "sense": "noun: a movie that loses a lot of money in theaters",
-        "definition": "A movie that earns far less in theaters than it cost to make and market, losing its studio a lot of money.",
-        "forms": [
-          "box office bombs",
-          "box-office bomb"
-        ],
-        "wordFamily": [
-          {
-            "word": "bomb",
-            "pos": "verb",
-            "chinese": "（演出、电影）惨败"
-          },
-          {
-            "word": "box office",
-            "pos": "noun",
-            "chinese": "票房；售票处"
-          }
-        ],
-        "synonyms": [
-          "flop",
-          "box office flop",
-          "dud",
-          "turkey"
-        ],
-        "antonyms": [
-          "blockbuster",
-          "box office hit",
-          "smash hit"
-        ],
-        "confusables": [
-          "blockbuster — a huge hit, the opposite of a bomb",
-          "go down a bomb (British) — means a big success in Britain, the reverse of the American 'bomb'",
-          "sleeper hit — a movie that starts quietly but becomes successful"
-        ],
-        "examples": [
-          "It cost two hundred million dollars and turned out to be a total box office bomb.",
-          "I actually liked that movie, even though it was a box office bomb."
-        ],
-        "history": "Bomb meaning 'a failure' grew out of American theater slang in the mid-20th century ('the show bombed'). 'Box office' itself first meant the theater's ticket booth and came to mean ticket sales. In British English 'go down a bomb' means the opposite: a great success.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "Common in entertainment news and casual talk; 'flop' is even more everyday."
-        },
+        "translation": "票房惨败的电影；票房炸弹",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — it's American usage; Americans also say 'flop' even more often. Don't read 'bomb' as a sensation: in American English a box office bomb is always a failure.",
+          "explanation": "Yes — 'box office bomb' is standard American entertainment-news wording, and 'bomb' meaning a total failure is chiefly American.",
           "evidence": [
-            "US trade press like Variety and The Hollywood Reporter describe failures as 'bombs' and 'flops.'",
-            "The verb is common too: 'The movie bombed at the box office.'",
-            "In British English 'it went down a bomb' means it was very popular, so the two dialects are opposite."
+            "American trade press and entertainment news use it constantly: 'one of the biggest box office bombs of all time'.",
+            "In British English the idiom 'go down a bomb' or 'go like a bomb' means to be a great success, the opposite of the American sense.",
+            "Americans also say 'box office flop' or 'the movie bombed'; 'flop' is the slightly milder, more neutral word.",
+            "Often hyphenated before a noun: 'a box-office bomb'."
           ]
         },
-        "mnemonic": "Picture a bomb going off at the box office and blowing up the studio's money: a bomb destroys, it doesn't make a hit.",
+        "terms": [
+          {
+            "term": "box office bomb",
+            "chinese": "票房惨败的电影",
+            "ipa": "/ˈbɑks ˌɔfɪs ˈbɑm/",
+            "originalMeaning": "A movie that earns far less in theaters than it cost to make and market, losing its studio a lot of money. Informal but standard in entertainment journalism.",
+            "synonyms": [
+              "flop",
+              "box office flop",
+              "box office disaster",
+              "dud"
+            ],
+            "antonyms": [
+              "box office hit",
+              "blockbuster",
+              "box office smash"
+            ],
+            "examples": [
+              "The movie cost two hundred million dollars and became the biggest box office bomb of the year.",
+              "Some films that were box office bombs later became cult classics on streaming."
+            ],
+            "historicalEvolution": "'Box office' (the ticket booth, later a film's ticket sales) dates from the 1700s theater. 'Bomb' for a theatrical failure is American show-business slang from the mid-20th century; the combination is standard in modern film reporting."
+          },
+          {
+            "term": "bomb at the box office",
+            "chinese": "票房惨败",
+            "ipa": "/ˈbɑm ət ðə ˈbɑks ˌɔfɪs/",
+            "originalMeaning": "Of a movie: to fail badly in ticket sales. 'Bomb' is an intransitive verb here.",
+            "synonyms": [
+              "flop",
+              "tank",
+              "crash and burn"
+            ],
+            "antonyms": [
+              "clean up at the box office",
+              "be a smash hit"
+            ],
+            "examples": [
+              "The sequel bombed at the box office, so the studio canceled the third film.",
+              "Nobody expected a movie with that cast to bomb at the box office."
+            ],
+            "historicalEvolution": "The verb 'bomb' meaning to fail completely developed in American show-business slang in the mid-20th century; comedians also say a joke 'bombed' when nobody laughed."
+          },
+          {
+            "term": "box office hit",
+            "chinese": "票房大卖的电影",
+            "ipa": "/ˈbɑks ˌɔfɪs ˈhɪt/",
+            "originalMeaning": "A movie that earns a lot of money in theaters; the opposite of a box office bomb.",
+            "synonyms": [
+              "blockbuster",
+              "smash hit",
+              "box office smash"
+            ],
+            "antonyms": [
+              "box office bomb",
+              "flop"
+            ],
+            "examples": [
+              "The low-budget horror movie turned into a surprise box office hit.",
+              "Studios keep remaking old box office hits instead of trying new ideas."
+            ],
+            "historicalEvolution": "'Hit' for a popular success dates from the early 1800s; paired with 'box office', it became standard in 20th-century American film reporting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "/ˈbɑks ˈɔ.fɪs ˈbɑm/",
-          "fastIpa": "/ˈbɑks ˌɔfɪs ˌbɑm/",
-          "notes": "Main stress on 'box': BOX-office bomb. 'Box' and 'bomb' both have the open 'ah' of 'father.' The b at the end of 'bomb' is silent: say 'bahm.' 'Office' is 'AW-fis' (or 'AH-fis')."
+          "slowIpa": "/ˈbɑks ˌɔ.fɪs ˈbɑm/",
+          "fastIpa": "/ˌbɑksɔfɪsˈbɑm/",
+          "carefulSpeakerGuide": "BOX office BOMB. 'Box' and 'bomb' both use the open American 'ah' vowel. The b in 'bomb' at the end is silent: it rhymes with 'mom'. 'Office' is AW-fis, with a weak second syllable.",
+          "fastSpeechFeatures": [
+            "'Box office' links: the s of 'box' runs into the vowel of 'office': /ˈbɑks‿ɔfɪs/.",
+            "'Bomb' ends in /m/ with no b sound."
+          ],
+          "intonationAndChunking": "a BOX office BOMB↘. 'Box office' is a compound with stress on BOX; the final fall lands on BOMB.",
+          "keyDifference": "Never pronounce the final b in 'bomb'; and use the American open 'ah' in both 'box' and 'bomb', not a rounded British 'o'."
         },
-        "usageNotes": "Countable: 'a box office bomb.' Common phrases: a total/massive box office bomb, bomb at the box office, flop at the box office, be a box office disappointment (softer).",
-        "imagePrompt": "Photorealistic photo of a nearly empty movie theater on opening night, rows of red seats with only two people watching, screen glow lighting the dim auditorium"
+        "grammar": {
+          "structure": "Countable compound noun (noun modifier 'box office' + head noun 'bomb')",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "box office bomb",
+              "explanation": "Plural 'box office bombs'. 'Box office' works as a noun modifier and is often hyphenated: 'a box-office bomb'. 'Bomb' is also a verb: 'The film bombed (at the box office)'. Note the countable 'a bomb' (a failed movie) versus the uncountable 'the box office' (ticket sales overall): 'It did poorly at the box office.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a nearly empty movie theater on opening night, rows of red seats with only two or three scattered viewers, one man slumped with his chin in his hand, the screen glowing softly off-frame; wide shot from the back row, dim theater lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌbɑksɔfɪsˈbɑm/"
       }
     },
     {
       "id": "10",
       "word": "plot twist",
       "chinese": "剧情反转",
-      "ipa": "/ˈplɑt ˌtwɪst/",
+      "ipa": "/ˈplɑʔˌtwɪst/",
       "image": "vocab/tv-movie-slang/10.webp",
       "analysis": {
-        "sense": "noun: a sudden, surprising change in the direction of a story",
-        "definition": "An unexpected development in a story that changes what the audience thought was happening, often revealing a hidden truth.",
-        "forms": [
-          "plot twists"
-        ],
-        "wordFamily": [
-          {
-            "word": "twist ending",
-            "pos": "noun",
-            "chinese": "反转结局"
-          },
-          {
-            "word": "twisty",
-            "pos": "adjective",
-            "chinese": "曲折离奇的"
-          }
-        ],
-        "synonyms": [
-          "twist",
-          "twist ending",
-          "reveal"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "plot hole — a logical gap in a story, not a surprise",
-          "cliffhanger — a suspenseful ending that leaves the outcome open",
-          "red herring — a false clue that misleads the audience, often setting up a twist"
-        ],
-        "examples": [
-          "I did not see that plot twist coming — I literally screamed at the TV.",
-          "Plot twist: the restaurant we drove an hour to was closed."
-        ],
-        "history": "A plain compound of plot, 'the storyline,' and twist, 'an unexpected turn,' used for surprise developments in fiction. Online, people also use 'Plot twist:' jokingly to introduce a surprising event in real life.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "Very common in casual talk, reviews and social media."
-        },
+        "translation": "剧情反转",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — Americans say plot twist, or just 'twist,' as in 'the twist at the end.'",
+          "explanation": "Yes — 'plot twist' is the everyday American term for a sudden, surprising turn in a story, and it is also used jokingly about real life.",
           "evidence": [
-            "Movies like The Sixth Sense and Gone Girl are famous in the US for their plot twists.",
-            "'Plot twist:' is a common joke opener on American social media for real-life surprises.",
-            "Reviewers say 'I won't spoil the twist' rather than repeating the full phrase."
+            "Standard in American reviews and conversation: 'I did not see that plot twist coming.'",
+            "Online, Americans write 'Plot twist:' before a surprising real-life update.",
+            "Critics also say 'twist' or 'twist ending' alone.",
+            "Used the same way in British English."
           ]
         },
-        "mnemonic": "The plot is a road, and a twist is a sudden sharp turn you didn't see coming.",
+        "terms": [
+          {
+            "term": "plot twist",
+            "chinese": "剧情反转",
+            "ipa": "/ˈplɑt ˌtwɪst/",
+            "originalMeaning": "An unexpected development in a story that changes what the audience thought was happening, often revealing a hidden truth; jokingly, any surprising turn of events in real life.",
+            "synonyms": [
+              "twist",
+              "surprise turn",
+              "reversal",
+              "curveball"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The plot twist in the last ten minutes made me want to rewatch the whole thing.",
+              "Plot twist: the guy I was nervous about meeting turned out to be my new manager's brother."
+            ],
+            "historicalEvolution": "'Plot' for the plan of events in a story dates from the 1600s, and 'twist' for an unexpected turn from the 19th century. 'Plot twist' became the common critical term in the 20th century, and its jokey real-life use spread on social media in the 2010s."
+          },
+          {
+            "term": "twist ending",
+            "chinese": "反转结局",
+            "ipa": "/ˈtwɪst ˌɛndɪŋ/",
+            "originalMeaning": "An ending that suddenly reverses or reinterprets everything before it.",
+            "synonyms": [
+              "surprise ending",
+              "twist"
+            ],
+            "antonyms": [
+              "predictable ending"
+            ],
+            "examples": [
+              "I love a good twist ending, as long as it actually makes sense.",
+              "The book is famous for its twist ending, so don't let anyone spoil it."
+            ],
+            "historicalEvolution": "Associated in American culture with short-story writer O. Henry and later with TV's 'The Twilight Zone' and filmmaker M. Night Shyamalan."
+          },
+          {
+            "term": "didn't see that coming",
+            "chinese": "完全没想到",
+            "ipa": "/ˈdɪdənt ˈsi ðæt ˈkʌmɪŋ/",
+            "originalMeaning": "Informal reaction to a surprising development, in a story or in real life.",
+            "synonyms": [
+              "that was unexpected",
+              "that came out of nowhere"
+            ],
+            "antonyms": [
+              "saw that coming",
+              "called it"
+            ],
+            "examples": [
+              "Wait, she was the narrator's mother the whole time? Didn't see that coming.",
+              "He quit to become a chef? I honestly didn't see that coming."
+            ],
+            "historicalEvolution": "Built on 'see something coming' (to anticipate it), a long-standing English expression; the short reaction form became a stock phrase in casual American speech and online comments."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "/ˈplɑt ˈtwɪst/",
-          "fastIpa": "/ˈplɑt ˌtwɪst/",
-          "notes": "Stress 'plot' slightly more. 'Plot' has the open 'ah'; its t is often unreleased before 'twist.' 'Twist' has rounded lips for w and ends in 'st' — don't add a vowel after it."
+          "slowIpa": "/ˈplɑt ˌtwɪst/",
+          "fastIpa": "/ˈplɑʔˌtwɪst/",
+          "carefulSpeakerGuide": "PLOT twist, compound stress on PLOT. 'Plot' has the open American 'ah' vowel; 'twist' starts with rounded lips for 'tw' and ends in the cluster 'st', which must be fully pronounced.",
+          "fastSpeechFeatures": [
+            "The t of 'plot' before another consonant is often glottalized or unreleased: [ˈplɑʔ ˌtwɪst].",
+            "The final t of 'twist' may be dropped before a consonant ('twist ending' keeps it before a vowel)."
+          ],
+          "intonationAndChunking": "Compound: PLOT twist↘. In 'I didn't SEE that PLOT twist COMing', beats on SEE, PLOT, and COM-.",
+          "keyDifference": "Say 'twist' as one syllable with rounded 'tw' and a full 'st', not 'tuh-wis' or 'twis-tuh'."
         },
-        "usageNotes": "Countable: 'a plot twist,' 'a lot of plot twists.' Common phrases: a major/huge plot twist, didn't see the plot twist coming, a twist ending, 'Plot twist:' (joking opener).",
-        "imagePrompt": "Photorealistic photo of a woman on a couch at night with both hands over her mouth in shock, staring at a glowing TV screen off-camera, popcorn bowl spilled on her lap, dim living room"
+        "grammar": {
+          "structure": "Countable compound noun (noun + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "plot twist",
+              "explanation": "Plural 'plot twists'. The first noun modifies the second and carries the stress. Common verbs: 'see a plot twist coming', 'a plot twist reveals that...', 'throw in a plot twist'. Informal headline-like use: 'Plot twist: ...' introducing a surprise. Related: 'twisty' (full of twists) and 'twist' as a verb: 'the story twists halfway through'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage girl on a bed with a tablet, jaw dropped and one hand flying to her mouth in total surprise as she watches something on the screen, which faces away from the camera; close-medium shot, soft bedside lamp light at night. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈplɑʔˌtwɪst/"
       }
     },
     {
       "id": "11",
       "word": "plot hole",
       "chinese": "剧情漏洞；逻辑漏洞",
-      "ipa": "/ˈplɑt ˌhoʊl/",
+      "ipa": "/ˈplɑʔˌhoʊl/",
       "image": "vocab/tv-movie-slang/11.webp",
       "analysis": {
-        "sense": "noun: a gap or contradiction in a story's logic",
-        "definition": "A gap or inconsistency in a story that contradicts its own logic or earlier facts, making events impossible or unexplained.",
-        "forms": [
-          "plot holes"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "continuity error",
-          "inconsistency"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "plot twist — a deliberate surprise, not a mistake",
-          "continuity error — a production slip, like a cup that moves between shots; a plot hole is a story-logic problem",
-          "loophole — a gap in rules or a law that someone can exploit"
-        ],
-        "examples": [
-          "Why didn't they just fly the eagles to Mordor? That's a classic plot hole.",
-          "The movie was fun, but the plot holes got harder to ignore the more I thought about it."
-        ],
-        "history": "A plain compound of plot and hole, a 'gap' in the storyline. It has become standard in film criticism and especially in online fan discussions, where viewers debate whether something is truly a plot hole or is explained.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "Common in casual conversation, reviews and online discussions about movies and shows."
-        },
+        "translation": "剧情漏洞；逻辑漏洞",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — Americans say plot hole, especially when picking apart a movie with friends or online.",
+          "explanation": "Yes — 'plot hole' is the standard American term for a gap or contradiction in a story's logic.",
           "evidence": [
-            "YouTube channels and Reddit threads about 'plot holes' in famous films are hugely popular in the US.",
-            "Reviewers write 'riddled with plot holes' or 'plot holes you could drive a truck through.'",
-            "It's used for stories only; for a law or rule, Americans say 'loophole.'"
+            "Common in American reviews, fan forums, and YouTube video essays: 'the biggest plot holes in the franchise'.",
+            "Used in casual talk too: 'That movie had so many plot holes.'",
+            "Used the same way in British English."
           ]
         },
-        "mnemonic": "The plot is a story fabric, and a plot hole is a hole in it: once you see it, everything leaks through.",
+        "terms": [
+          {
+            "term": "plot hole",
+            "chinese": "剧情漏洞",
+            "ipa": "/ˈplɑt ˌhoʊl/",
+            "originalMeaning": "A gap or inconsistency in a story that contradicts its own logic or earlier facts, leaving events impossible or unexplained.",
+            "synonyms": [
+              "inconsistency",
+              "continuity error",
+              "logic gap"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If she could teleport the whole time, why did she take the train? That's a huge plot hole.",
+              "The writers patched the plot hole with one line of dialogue in the next season."
+            ],
+            "historicalEvolution": "Combines 'plot' (the sequence of events in a story) with the figurative 'hole' (a flaw, as in 'a hole in your argument'). It became common in film criticism and fan discussion in the late 20th century and especially online."
+          },
+          {
+            "term": "poke holes in",
+            "chinese": "挑毛病；找出漏洞",
+            "ipa": "/ˈpoʊk ˈhoʊlz ɪn/",
+            "originalMeaning": "To find flaws or weaknesses in a story, argument, theory, or plan.",
+            "synonyms": [
+              "pick apart",
+              "find fault with",
+              "nitpick"
+            ],
+            "antonyms": [
+              "back up",
+              "support"
+            ],
+            "examples": [
+              "My brother loves to poke holes in every movie we watch together.",
+              "The lawyer poked holes in the witness's story during cross-examination."
+            ],
+            "historicalEvolution": "An extension of the literal 'poke a hole in' something, by analogy with a flaw as a hole; established in American usage for criticizing arguments and stories."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "/ˈplɑt ˈhoʊl/",
-          "fastIpa": "/ˈplɑt ˌhoʊl/",
-          "notes": "Stress 'plot' slightly more. The t of 'plot' is often unreleased before h. 'Hole' has the 'oh' diphthong and a dark l at the end — don't drop the l or say 'ho.'"
+          "slowIpa": "/ˈplɑt ˌhoʊl/",
+          "fastIpa": "/ˈplɑʔˌhoʊl/",
+          "carefulSpeakerGuide": "PLOT hole, compound stress on PLOT. 'Plot' has the open 'ah'; 'hole' is a gliding 'oh' plus a dark l (sounds like 'whole'). Make sure the final l is there.",
+          "fastSpeechFeatures": [
+            "The t of 'plot' before h is usually glottalized or unreleased: [ˈplɑʔ ˌhoʊl].",
+            "Final dark l in 'hole' makes the vowel sound longer and darker; it must not become 'ho'."
+          ],
+          "intonationAndChunking": "Compound: PLOT hole↘. In 'a HUGE PLOT hole', beats on HUGE and PLOT.",
+          "keyDifference": "Finish 'hole' with a dark l (back of the tongue raised) instead of dropping it, and keep the stress on PLOT."
         },
-        "usageNotes": "Countable: 'a plot hole,' 'full of plot holes.' Common phrases: a huge/glaring plot hole, riddled with plot holes, fix a plot hole, plot holes you could drive a truck through.",
-        "imagePrompt": "Photorealistic photo of two friends at a diner table arguing playfully about a movie, one counting points on fingers, a phone showing a movie poster between them, warm casual lighting"
+        "grammar": {
+          "structure": "Countable compound noun (noun + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "plot hole",
+              "explanation": "Plural 'plot holes'. Patterns: 'a plot hole in the movie', 'full of plot holes', 'fix/patch/explain a plot hole', 'the plot hole where...'. The stress falls on the first noun, as in most noun-noun compounds."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends at a diner booth after a movie, one counting points on her fingers with a skeptical expression while the other shrugs, half laughing, two milkshakes between them; medium shot, warm neon-tinged evening light with no readable signs. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈplɑʔˌhoʊl/"
       }
     },
     {
@@ -649,64 +1002,81 @@
       "ipa": "/ˈkæmioʊ/",
       "image": "vocab/tv-movie-slang/12.webp",
       "analysis": {
-        "sense": "noun: a brief appearance by a well-known person or character",
-        "definition": "A brief appearance by a famous person or familiar character in a movie, show or other work, usually in a very small role.",
-        "forms": [
-          "cameos",
-          "cameoed",
-          "cameoing"
-        ],
-        "wordFamily": [
-          {
-            "word": "cameo role",
-            "pos": "noun",
-            "chinese": "客串角色"
-          },
-          {
-            "word": "cameo appearance",
-            "pos": "noun",
-            "chinese": "客串露面"
-          }
-        ],
-        "synonyms": [
-          "cameo appearance",
-          "walk-on"
-        ],
-        "antonyms": [
-          "starring role",
-          "lead role"
-        ],
-        "confusables": [
-          "guest star — a significant role in one episode of a TV show, bigger than a cameo",
-          "extra — an unnamed background actor, usually not famous",
-          "cameo (jewelry) — a carved brooch with a raised profile, the word's original meaning"
-        ],
-        "examples": [
-          "Did you catch Stan Lee's cameo? He's in literally every Marvel movie.",
-          "My favorite part was the surprise cameo from the original cast at the end."
-        ],
-        "history": "From Italian cammeo, a carved gem or brooch with a small raised profile, a word of uncertain origin. By the late 19th century 'cameo' also meant a short, vivid piece of writing or acting, and in film it came to mean a brief appearance by a star. Directors like Alfred Hitchcock made cameos famous.",
-        "register": {
-          "level": "中性",
-          "explanation": "Standard and widely used in conversation and entertainment news."
-        },
+        "translation": "客串；客串演出",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — Americans say cameo for a famous person's brief appearance; for a bigger single-episode role they say 'guest star.'",
+          "explanation": "Yes — 'cameo' is the standard American word for a brief appearance by a famous person or familiar character in a movie or show.",
           "evidence": [
-            "Stan Lee's Marvel cameos and Hitchcock's walk-ons are famous examples in the US.",
-            "Headlines often say 'makes a surprise cameo' about celebrities.",
-            "It's also used as a verb in entertainment news: 'He cameoed in the finale.'"
+            "Everyday American usage: 'Did you catch his cameo?', 'a cameo appearance'.",
+            "Often used for Stan Lee's brief appearances in Marvel films, which made the word familiar to younger audiences.",
+            "A longer recurring part on a TV show is a 'guest role' or 'guest spot', not a cameo.",
+            "Used the same way in British English."
           ]
         },
-        "mnemonic": "A cameo brooch shows a tiny portrait of a face — a cameo role is a tiny glimpse of a famous face.",
+        "terms": [
+          {
+            "term": "cameo",
+            "chinese": "客串演出",
+            "ipa": "/ˈkæmiˌoʊ/",
+            "originalMeaning": "A brief appearance by a well-known person or familiar character in a movie, show, or other work, usually in a very small role. Literally, a carved gem or shell with a raised profile portrait.",
+            "synonyms": [
+              "walk-on",
+              "bit part",
+              "guest appearance"
+            ],
+            "antonyms": [
+              "lead role",
+              "starring role"
+            ],
+            "examples": [
+              "The author has a cameo as a waiter in the film adaptation of her book.",
+              "We kept pausing the movie to spot all the celebrity cameos at the wedding scene."
+            ],
+            "historicalEvolution": "From Italian 'cammeo', of uncertain origin, a carved gem with a small raised portrait. By the 19th century it also meant a short, vivid literary sketch, and in the 20th century it came to mean a small but memorable acting role, then a brief celebrity appearance."
+          },
+          {
+            "term": "make a cameo",
+            "chinese": "客串出镜",
+            "ipa": "/ˈmeɪk ə ˈkæmiˌoʊ/",
+            "originalMeaning": "To appear briefly in a movie or show; also 'make a cameo appearance' or, informally, to show up somewhere briefly.",
+            "synonyms": [
+              "make a brief appearance",
+              "pop up",
+              "show up"
+            ],
+            "antonyms": [
+              "star in"
+            ],
+            "examples": [
+              "Several of the original cast members make a cameo in the reboot.",
+              "My dad made a quick cameo at the party to say hi and then went back upstairs."
+            ],
+            "historicalEvolution": "A standard collocation built on the film sense of 'cameo'; the joking use for briefly showing up at an event is common in casual American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "/ˈkæ.mi.oʊ/",
+          "slowIpa": "/ˈkæ.mi.ˌoʊ/",
           "fastIpa": "/ˈkæmioʊ/",
-          "notes": "Stress the first syllable: KAM-ee-oh. The first vowel is the 'a' of 'cat,' not 'came.' Three syllables, ending in the 'oh' diphthong."
+          "carefulSpeakerGuide": "Three syllables, CAM-ee-oh, stress on the first. Use the flat 'a' of 'cat' in CAM, a short 'ee', and a gliding 'oh' at the end. Don't say 'cay-mee-oh' or 'ka-MEE-oh'.",
+          "fastSpeechFeatures": [
+            "The middle 'ee' often glides into the final vowel: [ˈkæmjoʊ].",
+            "In 'a cameo appearance', the final 'oh' links into 'appearance' with a slight w glide: /ˈkæmioʊ‿wəˈpɪrəns/."
+          ],
+          "intonationAndChunking": "In 'a CAMeo apPEARance', beats on CAM- and -PEAR-; in 'she had a CAMeo↘', the fall comes on CAM-.",
+          "keyDifference": "Put the stress on the first syllable and use /æ/ as in 'cat'; Chinese speakers often stress the middle syllable."
         },
-        "usageNotes": "Countable: 'a cameo.' Common phrases: make a cameo, a surprise cameo, a cameo appearance, a cameo role, a cameo in/on (a show). Also a verb: 'She cameoed in the movie.'",
-        "imagePrompt": "Photorealistic photo of a movie set with a famous-looking older actor in sunglasses briefly walking through a street scene past main actors, film crew and camera visible, daylight"
+        "grammar": {
+          "structure": "Countable noun (also attributive)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cameo",
+              "explanation": "Plural 'cameos'. Patterns: 'make/have a cameo (in a film)', 'a cameo by/from someone', 'cameo appearance/role' (attributive). Informally used as a verb in entertainment news ('she cameos in episode three'), but 'makes a cameo' is the safer, standard form."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a busy film set dressed as a coffee shop, a silver-haired famous-looking man in a barista apron smiles and hands a cup to the young lead actress while crew members behind the camera grin knowingly; medium shot, bright soft studio lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkæmioʊ/"
       }
     }
   ]

@@ -13,1317 +13,1884 @@
       "id": "01",
       "word": "contaminate",
       "chinese": "污染",
-      "ipa": "kənˈtæməˌneɪt",
+      "ipa": "/kənˈtæməˌneɪt/",
       "image": "vocab/food-gone-bad/01.webp",
       "analysis": {
-        "sense": "To make food, water, or another substance dirty or unsafe by letting harmful germs, chemicals, or dirt get into it.",
-        "definition": "To pollute or infect something by contact with a harmful substance, so that it is no longer safe or clean, especially food and water.",
-        "examples": [
-          "Wash your hands so you don't contaminate the food.",
-          "The peanut butter was recalled because it was contaminated with salmonella."
-        ],
-        "forms": [
-          "contaminates",
-          "contaminated",
-          "contaminating"
-        ],
-        "wordFamily": [
-          {
-            "word": "contamination",
-            "pos": "noun",
-            "chinese": "污染"
-          },
-          {
-            "word": "contaminated",
-            "pos": "adjective",
-            "chinese": "被污染的"
-          }
-        ],
-        "synonyms": [
-          "pollute",
-          "taint",
-          "infect"
-        ],
-        "antonyms": [
-          "purify",
-          "clean",
-          "disinfect"
-        ],
-        "confusables": [
-          "dominate"
-        ],
-        "history": "源自拉丁语 contaminare（玷污、弄脏），由 con-（一起）加 tangere（接触）构成，字面是『一接触就被带脏』——污染往往就是一次不干净的接触造成的。",
-        "mnemonic": "contaminate 里有 contact 的影子（con- + tangere 接触）：脏手一碰，食物就被污染。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Contaminate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，食品安全新闻里 contaminated food 是固定说法，语气比 dirty 正式、准确。"
-        },
+        "translation": "污染；弄脏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食品安全报道里 contaminate / contaminated 是标准用词。",
+          "explanation": "Yes — 'contaminate' is the standard American word for making food or water unsafe, used by the FDA, restaurant inspectors and news reports alike.",
           "evidence": [
-            "美国召回新闻常写 contaminated with salmonella",
-            "美式发音词尾 -nate 读 /ˌneɪt/，带次重音"
+            "US food-safety guidance constantly warns against 'cross-contamination' between raw meat and other foods.",
+            "News recalls say products 'may be contaminated with Listeria' or 'E. coli'.",
+            "It is neutral to formal; in casual talk people may say 'get germs on' or 'go bad' instead."
           ]
         },
+        "terms": [
+          {
+            "term": "contaminate",
+            "chinese": "污染；弄脏",
+            "ipa": "/kənˈtæməˌneɪt/",
+            "originalMeaning": "To make something impure or unsafe by allowing harmful bacteria, chemicals or dirt to get into or onto it, especially food, water or soil.",
+            "synonyms": [
+              "pollute",
+              "taint",
+              "infect",
+              "adulterate"
+            ],
+            "antonyms": [
+              "purify",
+              "sterilize",
+              "decontaminate",
+              "sanitize"
+            ],
+            "examples": [
+              "Raw chicken juice can contaminate everything else on the cutting board.",
+              "The city warned residents that floodwater had contaminated the wells."
+            ],
+            "historicalEvolution": "From Latin contaminare 'to defile, mix with something impure', related to contamen 'contact' and tangere 'to touch'. It entered English in the 15th century with a broad sense of corrupting, then narrowed toward physical impurity."
+          },
+          {
+            "term": "cross-contamination",
+            "chinese": "交叉污染",
+            "ipa": "/ˌkrɔs kənˌtæməˈneɪʃən/",
+            "originalMeaning": "The transfer of harmful bacteria or allergens from one food, surface or utensil to another, a central idea in American kitchen hygiene.",
+            "synonyms": [
+              "cross-transfer",
+              "spread of germs"
+            ],
+            "antonyms": [
+              "safe food handling"
+            ],
+            "examples": [
+              "Use separate cutting boards for meat and vegetables to avoid cross-contamination.",
+              "The menu warns that items are made in a kitchen where cross-contamination with peanuts is possible."
+            ],
+            "historicalEvolution": "Formed from 'cross-' and 'contamination' in the 20th century, first in laboratory and medical settings and then in food-safety guidance."
+          },
+          {
+            "term": "contaminated with",
+            "chinese": "被……污染",
+            "ipa": "/kənˈtæməˌneɪtəd wɪð/",
+            "originalMeaning": "Containing an unwanted harmful substance; the passive pattern used to name what the pollutant is.",
+            "synonyms": [
+              "tainted with",
+              "polluted with",
+              "infected with"
+            ],
+            "antonyms": [
+              "free of",
+              "clean of"
+            ],
+            "examples": [
+              "The lettuce was recalled because it may be contaminated with E. coli.",
+              "Tests showed the soil was contaminated with lead."
+            ],
+            "historicalEvolution": "The passive construction 'contaminated with' followed the verb into English and became the standard pattern in scientific and public-health writing in modern times."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈtæ mə ˌneɪt",
-          "fastIpa": "kənˈtæməˌneɪt",
-          "notes": "重音在第二音节；词尾 -nate 读 /ˌneɪt/ 有次重音，不要弱读成『内特』一带而过。"
+          "slowIpa": "/kən.ˈtæ.mə.ˌneɪt/",
+          "fastIpa": "/kənˈtæməˌneɪt/",
+          "carefulSpeakerGuide": "con-TAM-i-nate: four syllables, main stress on TAM, secondary on nate. The first syllable is a weak 'kən', the third is a schwa, and the last rhymes with 'late'.",
+          "fastSpeechFeatures": [
+            "The unstressed first and third syllables reduce to schwa.",
+            "In 'contaminated', the t of '-nated' becomes a flap: 'con-TAM-i-nay-did'.",
+            "Final t in 'contaminate' is often a glottal stop before a consonant."
+          ],
+          "intonationAndChunking": "Main stress on the second syllable: conTAMinate. In the phrase: 'conTAMinated with E. COli ↘', the focus falls on what contaminates.",
+          "keyDifference": "Put the stress on TAM and reduce the other unstressed syllables; giving every syllable equal weight sounds robotic."
         },
-        "usageNotes": "海报标音把词尾写得失真，本卡已按标准美式重标。contaminate 强调外来有害物『进去』使之不安全，常与 with 搭配：contaminated with bacteria。"
+        "grammar": {
+          "structure": "Transitive verb (regular)",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "contaminate",
+              "explanation": "Forms: contaminate, contaminated, contaminating. Takes a direct object ('contaminate the water'); the passive with 'with' or 'by' names the pollutant ('contaminated with bacteria', 'contaminated by runoff'). Noun: contamination; adjective: contaminated; opposite verb: decontaminate."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a home kitchen counter where raw chicken on a wooden cutting board sits right next to sliced vegetables, a cook reaching for the same knife, bright overhead light, medium close-up showing the risk of cross-contamination. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kənˈtæməˌneɪt/"
       }
     },
     {
       "id": "02",
       "word": "taint",
       "chinese": "污染；使变质",
-      "ipa": "teɪnt",
+      "ipa": "/teɪnt/",
       "image": "vocab/food-gone-bad/02.webp",
       "analysis": {
-        "sense": "To spoil or damage something slightly with a bad substance, taste, or influence, so it is no longer good or trustworthy.",
-        "definition": "To contaminate or spoil food or water with a small amount of something bad; more broadly, to damage a reputation or quality.",
-        "examples": [
-          "The meat was tainted with bacteria and had to be thrown out.",
-          "One scandal can taint a restaurant's reputation."
-        ],
-        "forms": [
-          "taints",
-          "tainted",
-          "tainting"
-        ],
-        "wordFamily": [
-          {
-            "word": "tainted",
-            "pos": "adjective",
-            "chinese": "被污染的；变质的"
-          }
-        ],
-        "synonyms": [
-          "contaminate",
-          "spoil",
-          "pollute"
-        ],
-        "antonyms": [
-          "purify",
-          "cleanse"
-        ],
-        "confusables": [
-          "paint"
-        ],
-        "history": "源自古法语 teint（染过的颜色），来自拉丁语 tingere（染色）；本义是『染上别的颜色』，引申为食物染上异味或病菌、名声染上污点。",
-        "mnemonic": "taint 和 paint 只差一笔：像被劣质油漆染过一样，食物染上脏东西就变质了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Taint' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；美国新闻里 tainted meat / tainted food 是食品安全事件的高频词。"
-        },
+        "translation": "污染；使变质；玷污",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国食品安全语境里 tainted 是最常见的说法之一。",
+          "explanation": "Yes — 'taint' is used in American English, but most often as the adjective 'tainted', for food ('tainted meat') and figuratively for reputations or money.",
           "evidence": [
-            "美国新闻标题常写 tainted meat recalled",
-            "搭配 tainted with 是英美共用句型"
+            "US news reports describe recalls of 'tainted lettuce' or 'tainted baby formula'.",
+            "'Tainted' is also common in politics and sports: 'a tainted election', 'a tainted championship'.",
+            "The verb is slightly formal; in everyday talk people say 'contaminated' or 'went bad' for food."
           ]
         },
+        "terms": [
+          {
+            "term": "taint",
+            "chinese": "污染；使变质；玷污",
+            "ipa": "/teɪnt/",
+            "originalMeaning": "To spoil food or water by adding a small amount of something harmful; figuratively, to damage the quality or reputation of something. As a noun, a trace of something bad.",
+            "synonyms": [
+              "contaminate",
+              "spoil",
+              "tarnish",
+              "sully"
+            ],
+            "antonyms": [
+              "purify",
+              "clean",
+              "clear"
+            ],
+            "examples": [
+              "A single leaking container can taint an entire shipment of grain.",
+              "The doping scandal tainted his whole career."
+            ],
+            "historicalEvolution": "Formed in the late 16th century from a blend of Middle English 'attaint' (to convict, disgrace), from Old French ataindre, and Old French teint 'dyed, colored', from Latin tingere. Both physical and moral senses were present early."
+          },
+          {
+            "term": "tainted",
+            "chinese": "受污染的；变质的；有污点的",
+            "ipa": "/ˈteɪntəd/",
+            "originalMeaning": "Contaminated or spoiled, usually by something that makes it unsafe; figuratively, damaged by association with wrongdoing.",
+            "synonyms": [
+              "contaminated",
+              "spoiled",
+              "compromised",
+              "tarnished"
+            ],
+            "antonyms": [
+              "pure",
+              "clean",
+              "untainted",
+              "unblemished"
+            ],
+            "examples": [
+              "Dozens of people got sick after eating tainted oysters at the festival.",
+              "Critics say the win is tainted because the team broke salary-cap rules."
+            ],
+            "historicalEvolution": "The past participle of 'taint' used as an adjective, common since the 17th century; its figurative use for victories, money and elections is especially frequent in modern American journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "teɪnt",
-          "fastIpa": "teɪnt",
-          "notes": "单音节，读 /teɪnt/ 一气呵成，词尾 nt 收干净。"
+          "slowIpa": "/teɪnt/",
+          "fastIpa": "/teɪnt/",
+          "carefulSpeakerGuide": "TAINT: one syllable, aspirated t, the diphthong eɪ as in 'day', then nt. Make sure the n is followed by a real t closure.",
+          "fastSpeechFeatures": [
+            "In 'tainted', the t after n often disappears, so it sounds like 'TAIN-ed': /ˈteɪnəd/.",
+            "Final t in 'taint' is often a glottal stop before a consonant."
+          ],
+          "intonationAndChunking": "Stress the content words: 'TAINted MEAT ↘'; 'it TAINted his CAreer ↘'.",
+          "keyDifference": "Use the gliding eɪ; a flat e makes 'taint' sound like 'tent'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『玷污』，那是名声义；在食物语境里 taint 指被病菌或异物污染而变质，本卡 gloss 已订正。tainted 比 contaminated 略带『已经坏了、不能吃了』的判断。"
+        "grammar": {
+          "structure": "Transitive verb (regular); also a noun",
+          "points": [
+            {
+              "label": "Transitive verb",
+              "excerpt": "taint",
+              "explanation": "Forms: taint, tainted, tainting. Usually passive or adjectival: 'The water was tainted with chemicals', 'tainted beef'. As a noun it is often uncountable or singular: 'the taint of scandal'. Negative adjective: untainted."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a grocery store worker in gloves pulling bags of packaged spinach off a refrigerated shelf during a food recall, shoppers watching, bright fluorescent store lighting, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/teɪnt/"
       }
     },
     {
       "id": "03",
       "word": "spoil",
       "chinese": "变质",
-      "ipa": "spɔɪl",
+      "ipa": "/spɔɪɫ/",
       "image": "vocab/food-gone-bad/03.webp",
       "analysis": {
-        "sense": "Of food, to become bad and unsafe to eat; also, to ruin something more generally, like a plan or a surprise.",
-        "definition": "To go bad through age, heat, or bacteria, so food can no longer be eaten; also to ruin or damage something enjoyable.",
-        "examples": [
-          "The milk will spoil if you leave it out overnight.",
-          "Don't leave the leftovers in a hot car — they'll spoil."
-        ],
-        "forms": [
-          "spoils",
-          "spoiled",
-          "spoiling"
-        ],
-        "wordFamily": [
-          {
-            "word": "spoilage",
-            "pos": "noun",
-            "chinese": "变质；腐败"
-          },
-          {
-            "word": "spoiled",
-            "pos": "adjective",
-            "chinese": "变质的；被宠坏的"
-          }
-        ],
-        "synonyms": [
-          "rot",
-          "go bad",
-          "sour"
-        ],
-        "antonyms": [
-          "preserve",
-          "keep fresh"
-        ],
-        "confusables": [
-          "soil"
-        ],
-        "history": "源自拉丁语 spoliare（剥夺、抢掠），经古法语进入英语；战利品 spoils 是同源词——东西被『糟蹋、夺走价值』，就是 spoil 的核心画面。",
-        "mnemonic": "spoil 和 soil 只差一个 p：食物 spoil 了，就跟沾了 soil（泥土）一样不能吃了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Spoil' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；说食物坏掉美国人最常说 go bad 或 spoil，spoilage 是超市与食品工业的正式词。"
-        },
+        "translation": "变质；变坏；腐坏",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式日常说法 Don't let the milk spoil 非常普遍。",
+          "status": "american",
+          "explanation": "Yes — 'spoil' is the standard American verb for food going bad, and Americans use the regular past form 'spoiled' ('spoiled milk'), where British English often has 'spoilt'.",
           "evidence": [
-            "美国人口语常说 food spoils quickly in the heat",
-            "spoiled milk 是固定搭配"
+            "Americans say 'The milk spoiled' or 'spoiled milk'; 'spoilt' sounds British.",
+            "In casual speech 'go bad' is even more common: 'The chicken went bad.'",
+            "US food-safety writing uses 'spoilage' for food that has deteriorated, separate from food that causes illness."
           ]
         },
+        "terms": [
+          {
+            "term": "spoil",
+            "chinese": "变质；变坏；腐坏",
+            "ipa": "/spɔɪl/",
+            "originalMeaning": "Of food, to become bad and unfit to eat through age, warmth or bacteria; more generally, to ruin something good.",
+            "synonyms": [
+              "go bad",
+              "go off",
+              "rot",
+              "turn"
+            ],
+            "antonyms": [
+              "keep",
+              "stay fresh",
+              "preserve"
+            ],
+            "examples": [
+              "Put the leftovers in the fridge or they'll spoil overnight.",
+              "The power was out for two days, and everything in the freezer spoiled."
+            ],
+            "historicalEvolution": "From Old French espoillier, from Latin spoliare 'to strip, plunder' (spolium 'booty'). It first meant to rob; the sense of ruining followed, and by the late 17th century it was used of food going bad."
+          },
+          {
+            "term": "spoilage",
+            "chinese": "变质；腐坏损耗",
+            "ipa": "/ˈspɔɪlɪdʒ/",
+            "originalMeaning": "The process or result of food going bad, or the amount of food lost that way; used in food science, retail and restaurant business.",
+            "synonyms": [
+              "decay",
+              "deterioration",
+              "waste"
+            ],
+            "antonyms": [
+              "preservation",
+              "freshness"
+            ],
+            "examples": [
+              "Better refrigeration has cut spoilage at the store by almost half.",
+              "Vacuum sealing slows spoilage, but it doesn't stop it."
+            ],
+            "historicalEvolution": "Formed from 'spoil' and '-age' in the late 16th century, first meaning plundering; its use for decayed goods became the main sense in modern commercial English."
+          },
+          {
+            "term": "spoil your appetite",
+            "chinese": "倒胃口；影响食欲",
+            "ipa": "/ˌspɔɪl jɚ ˈæpəˌtaɪt/",
+            "originalMeaning": "To make you less hungry for a meal, usually by eating a snack too close to it; a classic American parent phrase.",
+            "synonyms": [
+              "ruin your appetite",
+              "fill up",
+              "kill your appetite"
+            ],
+            "antonyms": [
+              "work up an appetite",
+              "whet your appetite"
+            ],
+            "examples": [
+              "No cookies now; you'll spoil your appetite for dinner.",
+              "I had a big latte at four, and it totally spoiled my appetite."
+            ],
+            "historicalEvolution": "Uses the 'ruin' sense of 'spoil'; the phrase has been an everyday household expression since at least the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "spɔɪl",
-          "fastIpa": "spɔɪl",
-          "notes": "单音节，双元音 /ɔɪ/ 要滑到位，从『哦』滑到『衣』。"
+          "slowIpa": "/spɔɪl/",
+          "fastIpa": "/spɔɪɫ/",
+          "carefulSpeakerGuide": "SPOIL: one syllable, unaspirated p after s, the diphthong ɔɪ as in 'boy', then a dark l. Do not add a vowel before or after: not 'si-poil' or 'spoi-o'.",
+          "fastSpeechFeatures": [
+            "After s, the p has no puff of air, so it sounds close to b.",
+            "Final l is dark (ɫ), produced with the back of the tongue raised.",
+            "'Spoiled' is usually /spɔɪld/ in American speech, one syllable."
+          ],
+          "intonationAndChunking": "In a clause, stress the verb: 'the MILK SPOILED ↘'. In the phrase: 'you'll SPOIL your APpetite ↘'.",
+          "keyDifference": "Finish with a real tongue-tip l after the ɔɪ glide; many learners stop at 'spoi', which sounds incomplete."
         },
-        "usageNotes": "spoil 一词两面：食物 spoil 是变质，孩子被 spoil 是宠坏；海报标音用 ı 代替 ɪ，本卡已按标准美式重标。"
+        "grammar": {
+          "structure": "Intransitive and transitive verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "spoil",
+              "explanation": "American forms: spoil, spoiled, spoiling (British also 'spoilt'). Intransitive for food going bad ('The fish spoiled'); transitive for ruining something ('Don't spoil the ending') or overindulging a child ('They spoil their kids'). Noun: spoilage; spoiler means a revealed plot detail."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman in a dim kitchen during a power outage, opening a warm refrigerator and sniffing a carton of milk with a grimace, flashlight on the counter, soft window light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/spɔɪɫ/"
       }
     },
     {
       "id": "04",
       "word": "rot",
       "chinese": "腐烂",
-      "ipa": "rɑt",
+      "ipa": "/rɑʔ/",
       "image": "vocab/food-gone-bad/04.webp",
       "analysis": {
-        "sense": "To decay slowly through bacteria or fungi until something becomes soft, dark, and bad-smelling; the decay itself.",
-        "definition": "To break down and go bad naturally, especially food, wood, or teeth; as a noun, the rotting material or the process itself.",
-        "examples": [
-          "The apples started to rot in the warm garage.",
-          "Throw out any potatoes that smell like rot."
-        ],
-        "forms": [
-          "rots",
-          "rotted",
-          "rotting"
-        ],
-        "wordFamily": [
-          {
-            "word": "rotten",
-            "pos": "adjective",
-            "chinese": "腐烂的"
-          },
-          {
-            "word": "rotting",
-            "pos": "adjective",
-            "chinese": "正在腐烂的"
-          }
-        ],
-        "synonyms": [
-          "decay",
-          "decompose",
-          "spoil"
-        ],
-        "antonyms": [
-          "preserve"
-        ],
-        "confusables": [
-          "rod"
-        ],
-        "history": "源自古英语 rotian（腐烂），是日耳曼语老词，与 rotten 同根；英语里说烂掉的本能词就是 rot，画面直接、毫不文雅修饰。",
-        "mnemonic": "rot 短得像烂果子落地的一声：r-o-t，东西放久了就 rot。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Rot' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，语气直接甚至有点粗；形容词 rotten 还可骂人或形容糟糕（a rotten day）。"
-        },
+        "translation": "腐烂；腐坏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 rotten 是高频形容词。",
+          "explanation": "Yes — 'rot' and especially the adjective 'rotten' are everyday American words for decayed food, wood and teeth.",
           "evidence": [
-            "美国人常说 rotten eggs（臭鸡蛋）",
-            "美国口语里 rotten luck / rotten day 是高频说法"
+            "Americans say 'rotten eggs', 'rotten bananas' and 'That smells like something rotted in there.'",
+            "'Rot' is also a noun: 'dry rot' in houses, 'root rot' in plants.",
+            "The British exclamation 'Rot!' meaning nonsense is not used in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "rot",
+            "chinese": "腐烂；腐坏",
+            "ipa": "/rɑt/",
+            "originalMeaning": "To decay slowly through the action of bacteria or fungi until soft, discolored and foul-smelling; as a noun, decay or the rotten material itself.",
+            "synonyms": [
+              "decay",
+              "decompose",
+              "putrefy",
+              "spoil"
+            ],
+            "antonyms": [
+              "keep",
+              "stay fresh"
+            ],
+            "examples": [
+              "The pumpkins on the porch started to rot a week after Halloween.",
+              "Sugary drinks will rot your teeth."
+            ],
+            "historicalEvolution": "From Old English rotian, a Germanic verb related to Dutch rotten. The adjective 'rotten' was borrowed in Middle English from Old Norse rotinn."
+          },
+          {
+            "term": "rotten",
+            "chinese": "腐烂的；变质的",
+            "ipa": "/ˈrɑtn̩/",
+            "originalMeaning": "Decayed and unfit to eat or use; informally, very bad or unpleasant ('a rotten day').",
+            "synonyms": [
+              "spoiled",
+              "decayed",
+              "putrid",
+              "moldy"
+            ],
+            "antonyms": [
+              "fresh",
+              "sound",
+              "ripe"
+            ],
+            "examples": [
+              "Throw out that rotten tomato before the fruit flies find it.",
+              "The whole hallway smelled like rotten eggs."
+            ],
+            "historicalEvolution": "Borrowed in the 13th century from Old Norse rotinn, the past participle of a verb meaning to rot; its informal sense of 'nasty, bad' dates from the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɑt",
-          "fastIpa": "rɑt",
-          "notes": "单音节，美式读 /rɑt/，元音是张大嘴的 /ɑ/，不要读成英式的 /rɒt/ 短音含混版。"
+          "slowIpa": "/rɑt/",
+          "fastIpa": "/rɑʔ/",
+          "carefulSpeakerGuide": "ROT: one syllable, a strong American r (lips slightly rounded, tongue not touching the roof), the open ɑ of 'father', and a final t. Make the r clearly different from l.",
+          "fastSpeechFeatures": [
+            "Final t often becomes a glottal stop: 'rot' sounds like 'rah' with a sudden stop.",
+            "In 'rotten', the t becomes a glottal stop before a syllabic n: /ˈrɑʔn̩/.",
+            "Between vowels, the t is a flap: 'rotting' sounds like 'RAH-ding'."
+          ],
+          "intonationAndChunking": "Stress the verb or adjective: 'it'll ROT ↘'; 'ROTten EGGS ↘'.",
+          "keyDifference": "Say 'rotten' as 'RAH-ʔn' with a glottal catch, not 'ro-ten' with a full t and full second vowel."
         },
-        "usageNotes": "⚠️ 海报标音完全失真（印成 [mt]），本卡已按标准美式重标为 rɑt。rot 偏『烂成一团』的过程，rotten 是最常用的形容词形式。"
+        "grammar": {
+          "structure": "Intransitive and transitive verb (regular); also an uncountable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "rot",
+              "explanation": "Forms: rot, rotted, rotting (double the t). Intransitive for decaying ('The wood rotted'), transitive for causing decay ('Soda rots your teeth'). Adjective: rotten (not 'rotted' before a noun in everyday speech). Phrasal verb: rot away."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a carved pumpkin on a suburban front porch collapsing inward and covered in patches of mold weeks after Halloween, dry leaves around it, overcast daylight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/rɑʔ/"
       }
     },
     {
       "id": "05",
       "word": "decay",
       "chinese": "腐朽",
-      "ipa": "dɪˈkeɪ",
+      "ipa": "/dəˈkeɪ/",
       "image": "vocab/food-gone-bad/05.webp",
       "analysis": {
-        "sense": "The slow process of breaking down and becoming worse through natural causes; to undergo that process.",
-        "definition": "Gradual destruction by natural processes — bacteria, moisture, and time — affecting food, teeth, wood, or buildings; to rot or decline.",
-        "examples": [
-          "Warm, damp air makes food decay faster.",
-          "Sugar left on your teeth leads to decay."
-        ],
-        "forms": [
-          "decays",
-          "decayed",
-          "decaying"
-        ],
-        "wordFamily": [
-          {
-            "word": "decayed",
-            "pos": "adjective",
-            "chinese": "腐烂的"
-          },
-          {
-            "word": "decaying",
-            "pos": "adjective",
-            "chinese": "正在腐朽的"
-          }
-        ],
-        "synonyms": [
-          "rot",
-          "decompose",
-          "deteriorate"
-        ],
-        "antonyms": [
-          "preserve",
-          "grow"
-        ],
-        "confusables": [
-          "delay"
-        ],
-        "history": "源自拉丁语 decidere（落下、衰落），经古法语 decair 进入英语；字面是『往下掉』——从完好状态一路往下垮，就是 decay。",
-        "mnemonic": "decay 和 delay 只差一个字母：东西 delay（拖）得越久，越容易 decay（腐朽）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Decay' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，比 rot 稍正式；tooth decay（蛀牙）是美国牙科的高频词。"
-        },
+        "translation": "腐烂；腐朽；衰败",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国牙科与食品科学里 decay 是标准词。",
+          "explanation": "Yes — 'decay' is standard American English, a bit more formal or scientific than 'rot', and the usual word in 'tooth decay'.",
           "evidence": [
-            "美国牙医常说 prevent tooth decay",
-            "美式读法第二音节重读 dɪˈkeɪ"
+            "American dentists and toothpaste ads talk about 'tooth decay' and 'preventing decay'.",
+            "Science and news writing use it for natural breakdown ('the body begins to decay') and for cities ('urban decay').",
+            "For spoiled food in kitchen talk, Americans more often say 'rot' or 'go bad'."
           ]
         },
+        "terms": [
+          {
+            "term": "decay",
+            "chinese": "腐烂；腐朽；衰败",
+            "ipa": "/dɪˈkeɪ/",
+            "originalMeaning": "Gradual breakdown of organic matter through bacteria, fungi and time; to undergo that breakdown. Figuratively, slow decline in condition or strength.",
+            "synonyms": [
+              "rot",
+              "decomposition",
+              "deterioration",
+              "decline"
+            ],
+            "antonyms": [
+              "growth",
+              "renewal",
+              "preservation"
+            ],
+            "examples": [
+              "Fallen leaves decay into rich soil over the winter.",
+              "The old mill has been left to decay since the factory closed."
+            ],
+            "historicalEvolution": "From Old Northern French decair, from Late Latin decadere 'to fall away' (de- 'down' + cadere 'to fall'). It entered English in the late 15th century meaning to decline, and was applied to rotting matter by the 16th."
+          },
+          {
+            "term": "tooth decay",
+            "chinese": "蛀牙；龋齿",
+            "ipa": "/ˈtuθ dɪˌkeɪ/",
+            "originalMeaning": "Damage to a tooth caused by acid from bacteria breaking down sugars, which can lead to cavities; the everyday name for dental caries.",
+            "synonyms": [
+              "cavities",
+              "dental caries"
+            ],
+            "antonyms": [
+              "healthy teeth"
+            ],
+            "examples": [
+              "Fluoride in tap water has greatly reduced tooth decay in children.",
+              "Sipping soda all day is one of the fastest ways to get tooth decay."
+            ],
+            "historicalEvolution": "A plain compound of 'tooth' and 'decay', used in English since at least the 19th century and standard in modern American dental health campaigns."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈkeɪ",
-          "fastIpa": "dɪˈkeɪ",
-          "notes": "重音在第二音节；第一音节弱读 /dɪ/，不要读成『迪』的重音。"
+          "slowIpa": "/dɪ.ˈkeɪ/",
+          "fastIpa": "/dəˈkeɪ/",
+          "carefulSpeakerGuide": "de-CAY: two syllables, stress on the second, which rhymes with 'say'. The first syllable is short and weak, dɪ or də. Aspirate the k.",
+          "fastSpeechFeatures": [
+            "The first syllable often reduces to də.",
+            "The k is aspirated because it starts the stressed syllable: dəˈkʰeɪ."
+          ],
+          "intonationAndChunking": "Stress the second syllable: deCAY. In the compound 'TOOTH decay', the main stress moves to 'tooth'.",
+          "keyDifference": "Put the stress on CAY, not on DE; 'DEE-kay' is a common mistake."
         },
-        "usageNotes": "decay 与 rot 近义：rot 更口语、更画面化（烂果子），decay 更强调缓慢的整体性衰败过程，也用于牙齿与建筑。"
+        "grammar": {
+          "structure": "Uncountable noun; also an intransitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "decay",
+              "explanation": "As a noun it is usually uncountable: 'signs of decay', 'tooth decay' (not 'a decay'). As a verb it is regular and mostly intransitive: decay, decayed, decaying ('a decaying log'). Phrases: 'fall into decay', 'in a state of decay'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a fallen tree trunk on a damp forest floor, its bark crumbling and covered with moss and small mushrooms, soft diffused light filtering through the canopy. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/dəˈkeɪ/"
       }
     },
     {
       "id": "06",
       "word": "rancid",
       "chinese": "（油脂）酸败的；有哈喇味的",
-      "ipa": "ˈrænsɪd",
+      "ipa": "/ˈrænsəd/",
       "image": "vocab/food-gone-bad/06.webp",
       "analysis": {
-        "sense": "Oils, butter, and nuts that have oxidized and developed a sharp, stale, unpleasant smell and taste — the specific spoilage of fats.",
-        "definition": "Describes fatty foods that have gone bad through oxidation: rancid oil, butter, or nuts smell sharp and paint-like and taste bitter and stale.",
-        "examples": [
-          "The olive oil smells rancid — don't cook with it.",
-          "Rancid nuts ruined the whole batch of cookies."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "rancidity",
-            "pos": "noun",
-            "chinese": "酸败；哈喇味"
-          }
-        ],
-        "synonyms": [
-          "oxidized",
-          "stale",
-          "spoiled"
-        ],
-        "antonyms": [
-          "fresh",
-          "clean-tasting"
-        ],
-        "confusables": [
-          "rapid"
-        ],
-        "history": "源自拉丁语 rancidus（发臭的、酸败的），来自 rancere（变臭）；它从一开始就专指油脂变坏的那种刺鼻哈喇味，是食品科学沿用至今的专词。",
-        "mnemonic": "rancid 专攻油脂：油、坚果放久了冒出的『哈喇味』，就是 rancid 的名片味道。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Rancid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语与食品专业都用；日常说食用油、坚果坏了，rancid 是最准确的词。"
-        },
+        "translation": "酸败的；有哈喇味的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国烹饪节目里 rancid oil 是常见警告。",
+          "explanation": "Yes — 'rancid' is the standard American word for fats and oils that have gone bad, used by cooks and food scientists; it is also used loosely for any very foul smell.",
           "evidence": [
-            "美国食谱常提醒 check if the oil smells rancid",
-            "美式读法第一音节重读 ˈræn"
+            "American cooks say nuts, olive oil, butter and whole-grain flour 'go rancid'.",
+            "Food writing distinguishes rancid fat (oxidized) from moldy or soured food.",
+            "Informally Americans use it for any disgusting odor: 'rancid gym socks'."
           ]
         },
+        "terms": [
+          {
+            "term": "rancid",
+            "chinese": "酸败的；有哈喇味的",
+            "ipa": "/ˈrænsɪd/",
+            "originalMeaning": "Of oils, butter, nuts or other fatty foods, having gone bad through oxidation, with a sharp, stale, paint-like smell and bitter taste; loosely, smelling very unpleasant.",
+            "synonyms": [
+              "spoiled",
+              "off",
+              "stale",
+              "rank"
+            ],
+            "antonyms": [
+              "fresh"
+            ],
+            "examples": [
+              "These walnuts taste bitter; I think they've gone rancid.",
+              "Store your olive oil away from the stove or it will turn rancid faster."
+            ],
+            "historicalEvolution": "From Latin rancidus 'stinking', from rancere 'to be rotten'. It entered English in the 17th century, and its use became tied mainly to spoiled fats."
+          },
+          {
+            "term": "go rancid",
+            "chinese": "变哈喇；油脂酸败",
+            "ipa": "/ˌɡoʊ ˈrænsɪd/",
+            "originalMeaning": "Of a fatty food, to become rancid over time, especially when exposed to heat, light or air.",
+            "synonyms": [
+              "turn rancid",
+              "go bad",
+              "go off"
+            ],
+            "antonyms": [
+              "stay fresh",
+              "keep"
+            ],
+            "examples": [
+              "Whole-wheat flour can go rancid in a few months, so keep it in the freezer.",
+              "The butter went rancid because someone left it out all week."
+            ],
+            "historicalEvolution": "Follows the common English pattern 'go + adjective' for a change for the worse (go bad, go stale, go sour)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈræn sɪd",
-          "fastIpa": "ˈrænsɪd",
-          "notes": "重音在第一音节；cid 读 /sɪd/，不要读成『赛德』。"
+          "slowIpa": "/ˈræn.sɪd/",
+          "fastIpa": "/ˈrænsəd/",
+          "carefulSpeakerGuide": "RAN-cid: two syllables, stress on the first, which has the open æ of 'cat'. The c is an s sound, and the word ends with a d.",
+          "fastSpeechFeatures": [
+            "The second vowel often reduces toward schwa: 'RAN-səd'.",
+            "Before n, American æ is often raised and nasal, sounding a little like 'reh-an'."
+          ],
+          "intonationAndChunking": "Stress the first syllable: RANcid. In the phrase: 'it's gone RANcid ↘'.",
+          "keyDifference": "Open the mouth for æ and use a real r; 'lan-sid' or 'ren-sid' will not be understood."
         },
-        "usageNotes": "⚠️ 海报 gloss『腐臭的』过宽：rancid 专指油脂氧化酸败的哈喇味，肉烂了用 rotten / putrid，油和坚果坏了才用 rancid，本卡 gloss 已订正。"
+        "grammar": {
+          "structure": "Adjective",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "rancid",
+              "explanation": "Used before nouns ('rancid oil') and after linking verbs ('The oil is rancid', 'went rancid', 'turned rancid', 'smells rancid'). Not normally gradable with -er/-est; use 'slightly rancid' or 'completely rancid'. Noun: rancidity."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a home cook in a kitchen pantry holding an open bag of walnuts near her nose and wrinkling her face at the smell, an old bottle of cooking oil on the shelf beside her, warm natural light, medium close-up. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈrænsəd/"
       }
     },
     {
       "id": "07",
       "word": "moldy",
       "chinese": "发霉的",
-      "ipa": "ˈmoʊldi",
+      "ipa": "/ˈmoʊɫdi/",
       "image": "vocab/food-gone-bad/07.webp",
       "analysis": {
-        "sense": "Covered with mold — the green, white, or black fuzzy growth that appears on old bread, cheese, and fruit.",
-        "definition": "Having mold growing on it; moldy food shows visible fuzzy patches and usually smells musty, and most of it should be thrown away whole.",
-        "examples": [
-          "The bread is moldy — throw the whole loaf out.",
-          "Moldy cheese smells strong and sour."
-        ],
-        "forms": [
-          "moldier",
-          "moldiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "mold",
-            "pos": "noun",
-            "chinese": "霉菌；模具"
-          },
-          {
-            "word": "mold",
-            "pos": "verb",
-            "chinese": "发霉；塑造"
-          }
-        ],
-        "synonyms": [
-          "mildewed"
-        ],
-        "antonyms": [
-          "fresh",
-          "clean"
-        ],
-        "confusables": [
-          "mildly"
-        ],
-        "history": "mold（霉菌）与 mold（泥土、松土）同源，都来自古英语 molde（土）；模具义的 mold 则源自拉丁语 modulus（模子），是同形异源词——发霉义的 moldy 专指长霉这一件事。",
-        "mnemonic": "mold 是霉菌本体：食物表面被 mold 占领，就是 moldy 发霉了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Moldy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，食品安全内容里是标准说法。"
-        },
+        "translation": "发霉的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写是美式：美国写 mold / moldy，英国写 mould / mouldy；本词按美式拼写收录。",
+          "explanation": "Yes — 'moldy' is the American spelling; British English writes 'mouldy'. It is the everyday word for food with visible mold.",
           "evidence": [
-            "美国食品标签与科普都写 mold",
-            "美式发音 ˈmoʊldi，第一个音节是双元音 /oʊ/"
+            "American spelling drops the u: 'mold', 'moldy' versus British 'mould', 'mouldy'.",
+            "Everyday US kitchen talk: 'moldy bread', 'moldy cheese', 'The strawberries got moldy.'",
+            "USDA food-safety pages are titled with 'mold' and discuss which moldy foods to discard."
           ]
         },
+        "terms": [
+          {
+            "term": "moldy",
+            "chinese": "发霉的",
+            "ipa": "/ˈmoʊldi/",
+            "originalMeaning": "Covered with mold, the fuzzy green, white, blue or black fungal growth that forms on old or damp food and surfaces.",
+            "synonyms": [
+              "mildewed",
+              "fuzzy",
+              "spoiled"
+            ],
+            "antonyms": [
+              "fresh"
+            ],
+            "examples": [
+              "I went to make a sandwich, but the bread was moldy.",
+              "Throw out the whole container if the berries on top are moldy."
+            ],
+            "historicalEvolution": "From the noun 'mold' in its fungus sense, which appears in late Middle English, probably from an older verb 'moulen' (to grow moldy) of Scandinavian origin. The American spelling without u was standardized in the 19th century."
+          },
+          {
+            "term": "mold",
+            "chinese": "霉；霉菌",
+            "ipa": "/moʊld/",
+            "originalMeaning": "A fuzzy fungal growth that develops on food or damp surfaces, spreading by spores; also the fungus itself.",
+            "synonyms": [
+              "mildew",
+              "fungus"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's mold growing on the cheese, so cut off at least an inch around it.",
+              "The landlord finally paid someone to remove the black mold in the bathroom."
+            ],
+            "historicalEvolution": "Recorded in late Middle English for fungal growth, likely from an earlier verb meaning to grow moldy; it is a different word from 'mold' meaning a shaping container, which comes from Old French modle."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmoʊl di",
-          "fastIpa": "ˈmoʊldi",
-          "notes": "重音在第一音节；mold 读 /moʊld/ 双元音滑到位，别读成单个 /u/。"
+          "slowIpa": "/ˈmoʊl.di/",
+          "fastIpa": "/ˈmoʊɫdi/",
+          "carefulSpeakerGuide": "MOL-dy: two syllables, stress on the first, which has the glide oʊ followed by a dark l. Keep the l clearly before the d: 'MOLE-dee'.",
+          "fastSpeechFeatures": [
+            "The l is dark (ɫ) before d.",
+            "Some speakers nearly vocalize the l, but in clear GA it should be heard."
+          ],
+          "intonationAndChunking": "Stress the first syllable: MOLDy. In a phrase: 'the BREAD is MOLDy ↘'.",
+          "keyDifference": "Keep the l; dropping it makes 'moldy' sound like 'mody'."
         },
-        "usageNotes": "⚠️ 美式拼写提示：写 moldy 不要写 mouldy（英式）。海报标音用 oo 代替 oʊ，本卡已按标准美式重标。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "moldy",
+              "explanation": "Comparative 'moldier', superlative 'moldiest'. Used before a noun ('moldy cheese') or after linking verbs ('The bread is moldy', 'got moldy', 'went moldy'). From the noun 'mold' plus -y."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a slice of bread with fuzzy green and white mold spots, held up by a hand over a kitchen trash can, the bread bag on the counter in soft focus, natural morning light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmoʊɫdi/"
       }
     },
     {
       "id": "08",
       "word": "musty",
       "chinese": "霉臭的",
-      "ipa": "ˈmʌsti",
+      "ipa": "/ˈmʌsti/",
       "image": "vocab/food-gone-bad/08.webp",
       "analysis": {
-        "sense": "Smelling damp, stale, and unpleasant, like an old room, old books, or food that has sat too long.",
-        "definition": "Having a stale, damp smell from age, moisture, or lack of fresh air — used for rooms, basements, clothes, and old food.",
-        "examples": [
-          "The basement had a musty smell after the flood.",
-          "These crackers taste musty — they've been open too long."
-        ],
-        "forms": [
-          "mustier",
-          "mustiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "mustiness",
-            "pos": "noun",
-            "chinese": "霉味；陈腐味"
-          }
-        ],
-        "synonyms": [
-          "moldy",
-          "stale",
-          "dank"
-        ],
-        "antonyms": [
-          "fresh",
-          "clean"
-        ],
-        "confusables": [
-          "musky"
-        ],
-        "history": "musty 的词源不完全确定，一般认为与 moist（潮湿）有关：东西受潮久置、没新鲜空气，味道就 musty——霉味本质上是潮气闷出来的。",
-        "mnemonic": "musty 记成『闷潮味』：受潮（moist）又闷久了，打开就是一股 musty 霉臭。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Musty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；形容老房子、地下室、旧衣柜的霉味最贴切，食物语境指放陈了的味道。"
-        },
+        "translation": "发霉味的；霉臭的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人形容老屋常用 a musty smell。",
+          "explanation": "Yes — 'musty' is the everyday American word for the stale, damp smell of basements, old books and stored food.",
           "evidence": [
-            "美国房产与家居内容里 musty basement 是常见说法",
-            "美式读法 ˈmʌsti，第一音节 /ʌ/ 短促"
+            "Americans say 'a musty basement', 'musty old books', 'a musty smell'.",
+            "For food it describes stale, damp-smelling items like old grain, coffee or wine with cork taint.",
+            "It describes smell (and taste), not visible mold; for visible growth Americans say 'moldy'."
           ]
         },
+        "terms": [
+          {
+            "term": "musty",
+            "chinese": "发霉味的；霉臭的",
+            "ipa": "/ˈmʌsti/",
+            "originalMeaning": "Having a stale, damp, moldy smell or taste caused by age, moisture or lack of fresh air.",
+            "synonyms": [
+              "stale",
+              "damp",
+              "fusty",
+              "moldy-smelling"
+            ],
+            "antonyms": [
+              "fresh",
+              "airy"
+            ],
+            "examples": [
+              "The cabin smelled musty after being closed up all winter.",
+              "This rice has a musty taste, so I think it's been in the cupboard too long."
+            ],
+            "historicalEvolution": "Recorded from the early 16th century; it may be an altered form of an older word 'moisty' (moist), but its origin is uncertain."
+          },
+          {
+            "term": "musty smell",
+            "chinese": "霉味",
+            "ipa": "/ˌmʌsti ˈsmɛl/",
+            "originalMeaning": "The damp, stale odor typical of basements, closed rooms or things stored in humid conditions; often a sign of hidden mold.",
+            "synonyms": [
+              "musty odor",
+              "mildew smell",
+              "damp smell"
+            ],
+            "antonyms": [
+              "fresh smell"
+            ],
+            "examples": [
+              "If your washing machine has a musty smell, run it empty with vinegar.",
+              "The house inspector said the musty smell meant there was probably a leak."
+            ],
+            "historicalEvolution": "A natural collocation of 'musty' and 'smell' that has been standard since 'musty' entered the language."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmʌs ti",
-          "fastIpa": "ˈmʌsti",
-          "notes": "重音在第一音节；mus 读 /mʌs/，元音短而松，别读成『马斯提』的长音。"
+          "slowIpa": "/ˈmʌs.ti/",
+          "fastIpa": "/ˈmʌsti/",
+          "carefulSpeakerGuide": "MUS-ty: two syllables, stress on the first, which has the short ʌ of 'cup'. The st cluster stays together: 'MUS-tee'.",
+          "fastSpeechFeatures": [
+            "The t after s is not flapped; it stays a clear but unaspirated t.",
+            "The final vowel is a short, light i."
+          ],
+          "intonationAndChunking": "Stress the first syllable: MUSty. In the phrase: 'a MUSty SMELL ↘'.",
+          "keyDifference": "Use ʌ, not u; 'musty' should not sound like 'moosty'."
         },
-        "usageNotes": "musty 与 moldy 区别：moldy 是表面真的长了霉，musty 只强调闻起来有霉味、陈腐味，未必看得见霉。与 musky（麝香味）拼写相近、意思相反，别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "musty",
+              "explanation": "Comparative 'mustier', superlative 'mustiest'. Used before a noun ('musty basement') or after linking verbs like 'smell', 'taste', 'be' ('It smells musty'). Noun: mustiness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man opening an old cardboard box in a dim, damp basement and pulling back from the smell, water-stained walls and a small dehumidifier in the background, light from a single bare bulb. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmʌsti/"
       }
     },
     {
       "id": "09",
       "word": "sour",
       "chinese": "酸腐的",
-      "ipa": "ˈsaʊɚ",
+      "ipa": "/saʊɚ/",
       "image": "vocab/food-gone-bad/09.webp",
       "analysis": {
-        "sense": "A sharp, acidic taste like lemon or vinegar; also, of food or milk, gone bad through fermentation.",
-        "definition": "Having a sharp, acidic taste like lemon juice or vinegar; also, of food or milk, having gone bad through fermentation.",
-        "examples": [
-          "These grapes are still sour — they are not ripe yet.",
-          "The milk smells sour, so I poured it down the sink."
-        ],
-        "forms": [
-          "sourer",
-          "sourest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sourness",
-            "pos": "noun",
-            "chinese": "酸味"
-          },
-          {
-            "word": "sour cream",
-            "pos": "noun",
-            "chinese": "酸奶油"
-          }
-        ],
-        "synonyms": [
-          "tart",
-          "acidic"
-        ],
-        "antonyms": [
-          "sweet"
-        ],
-        "confusables": [
-          "tart"
-        ],
-        "history": "sour 来自古英语 sur『尖酸的、发酵的』，源自原始日耳曼语 *sura-，印欧语根 *suro- 本义就兼含『酸的、咸的、苦的』；同根词还有立陶宛语 suras『咸的』和酸菜 sauerkraut 里的 sauer。后来它又引申出『脾气坏、脸色难看』，如 sour face。",
-        "mnemonic": "咬一口柠檬，嘴型先张大 aʊ 再收圆——sour 的双元音就是被酸到的表情。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Sour' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "五味基础词，口语里还常说食物『馊了』（gone sour）和态度『酸溜溜』；正式写作里描述味道多用 acidic 或 tart 细分。"
-        },
+        "translation": "变酸的；酸腐的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用，无拼写差异；美式发音词尾带 r 音，海报标音把双元音写得含混，本卡按美式规范收录。",
+          "explanation": "Yes — 'sour' is the everyday word for spoiled milk and for an acid taste; Americans say milk 'went sour' or 'turned sour', though 'spoiled' or 'bad' is even more common for milk.",
           "evidence": [
-            "美式读 ˈsaʊɚ，词尾 r 要卷舌",
-            "sour cream、sweet and sour 都是英美共用搭配"
+            "'The milk smells sour' and 'The milk went bad' are both everyday American kitchen phrases.",
+            "Sour can be good or bad: lemons and sour candy are meant to be sour, while soured milk usually is not.",
+            "Figurative 'go sour' / 'turn sour' is common for relationships and deals."
           ]
         },
+        "terms": [
+          {
+            "term": "sour",
+            "chinese": "变酸的；酸腐的",
+            "ipa": "/ˈsaʊɚ/",
+            "originalMeaning": "Having a sharp, acidic taste like lemon or vinegar; of milk or other food, gone bad because bacteria have produced acid.",
+            "synonyms": [
+              "acidic",
+              "tart",
+              "spoiled",
+              "off"
+            ],
+            "antonyms": [
+              "sweet",
+              "fresh"
+            ],
+            "examples": [
+              "Smell the milk before you pour it; it might be sour.",
+              "These green apples are way too sour to eat raw."
+            ],
+            "historicalEvolution": "From Old English sur, related to German sauer. It has described both acid taste and milk that has turned since Old English times; the figurative sense of bad-tempered followed in Middle English."
+          },
+          {
+            "term": "go sour",
+            "chinese": "变酸；变糟",
+            "ipa": "/ˌɡoʊ ˈsaʊɚ/",
+            "originalMeaning": "Of milk or food, to become sour and spoiled; figuratively, of a relationship or deal, to go wrong after starting well. Also 'turn sour'.",
+            "synonyms": [
+              "turn sour",
+              "go bad",
+              "go south",
+              "sour"
+            ],
+            "antonyms": [
+              "improve",
+              "stay fresh"
+            ],
+            "examples": [
+              "Milk left in a hot car will go sour within hours.",
+              "Their partnership went sour after an argument about money."
+            ],
+            "historicalEvolution": "Follows the 'go + adjective' pattern for change for the worse; the figurative use for plans and relationships became common in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsaʊ ɚ",
-          "fastIpa": "ˈsaʊɚ",
-          "notes": "aʊ 是双元音，从 a 滑到 ʊ；词尾 ɚ 是卷舌的弱读音节，美式发音不要吞掉 r。"
+          "slowIpa": "/ˈsaʊ.ɚ/",
+          "fastIpa": "/saʊɚ/",
+          "carefulSpeakerGuide": "SOUR: said as one long syllable or two short ones ('SOW-er'), starting with aʊ as in 'now' and ending with the r-colored schwa ɚ. Rhymes with 'power' and 'hour'.",
+          "fastSpeechFeatures": [
+            "In fast speech the two parts merge into one syllable: /saʊɚ/ or even /sɑɚ/.",
+            "The verb 'soured' adds a d: /ˈsaʊɚd/."
+          ],
+          "intonationAndChunking": "Stress the adjective: 'the MILK went SOUR ↘'; 'it TURNED SOUR ↘'.",
+          "keyDifference": "Include the aʊ glide and the American r; 'sour' is not 'sore' or 'soo-er'."
         },
-        "usageNotes": "本帖取变质义：牛奶 gone sour 是发酸变馊，要倒掉；sour 也有天然酸味义（柠檬、酸奶油），靠语境区分，不要一看到 sour 就以为是坏了。与 tart 的区别：tart 是清爽明快的酸（多为褒义，常形容水果），sour 是酸的泛称，也可指食物变质发酸。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a verb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sour",
+              "explanation": "Comparative 'sourer', superlative 'sourest'. Used before a noun ('sour milk') and after linking verbs ('taste sour', 'go sour', 'turn sour'). Also a regular verb, transitive or intransitive: 'The milk soured', 'The scandal soured relations.' Note 'sour cream' is a normal product, not spoiled cream."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young man at an open refrigerator holding a milk carton at arm's length with a disgusted face after sniffing it, a cereal bowl waiting on the counter, morning kitchen light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/saʊɚ/"
       }
     },
     {
       "id": "10",
       "word": "putrid",
       "chinese": "腐败的",
-      "ipa": "ˈpjutrɪd",
+      "ipa": "/ˈpjutrəd/",
       "image": "vocab/food-gone-bad/10.webp",
       "analysis": {
-        "sense": "Rotting and stinking at the worst level — meat or eggs so decayed they produce a powerful, nauseating smell.",
-        "definition": "Decomposed and giving off a terrible smell; the strongest common word for rotten food, beyond spoiled or even rotten.",
-        "examples": [
-          "A putrid smell came from the forgotten eggs.",
-          "The putrid meat had to be sealed and thrown out."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "putrefy",
-            "pos": "verb",
-            "chinese": "腐烂；化脓"
-          },
-          {
-            "word": "putrefaction",
-            "pos": "noun",
-            "chinese": "腐烂；腐败"
-          }
-        ],
-        "synonyms": [
-          "rotting",
-          "foul",
-          "stinking"
-        ],
-        "antonyms": [
-          "fresh",
-          "fragrant",
-          "clean"
-        ],
-        "confusables": [
-          "put"
-        ],
-        "history": "源自拉丁语 putridus（腐烂的），来自 putere（发臭、腐烂），与 pus（脓）同源；从词源起它就是『烂到发臭』的极端档，强度高于一般的 rotten。",
-        "mnemonic": "putrid 是 rotten 的加强版：烂透了、臭气冲天，才配叫 putrid。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Putrid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都用，语气强烈而略带书面感；日常口语里说臭鸡蛋、臭肉时很自然。"
-        },
+        "translation": "腐败发臭的；腐臭的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻描写卫生事件时 putrid 是常见词。",
+          "explanation": "Yes — 'putrid' is used in American English for severely rotten, stinking matter, but it is a stronger, more literary word than 'rotten'; people say it for dramatic effect.",
           "evidence": [
-            "美国报道里常写 a putrid smell",
-            "美式读法 ˈpjutrɪd，开头有 /ju/ 滑音"
+            "It usually appears in phrases like 'a putrid smell' or 'putrid meat'.",
+            "Everyday conversation prefers 'rotten', 'nasty' or 'disgusting'; 'putrid' sounds vivid or formal.",
+            "Medical and forensic writing uses 'putrid' and 'putrefaction' for decomposition."
           ]
         },
+        "terms": [
+          {
+            "term": "putrid",
+            "chinese": "腐败发臭的；腐臭的",
+            "ipa": "/ˈpjutrɪd/",
+            "originalMeaning": "Decaying and giving off a powerful, sickening smell, especially of rotting meat, eggs or other animal matter. Strong and somewhat formal.",
+            "synonyms": [
+              "rotten",
+              "putrefied",
+              "decomposing",
+              "fetid"
+            ],
+            "antonyms": [
+              "fresh",
+              "wholesome"
+            ],
+            "examples": [
+              "When we opened the cooler after the camping trip, the fish inside was putrid.",
+              "A putrid smell was coming from the dumpster behind the restaurant."
+            ],
+            "historicalEvolution": "From Latin putridus, from putrere 'to rot' and puter 'rotten'. It entered English in the early 15th century and is related to 'putrefy' and 'putrefaction'."
+          },
+          {
+            "term": "putrid smell",
+            "chinese": "腐臭味",
+            "ipa": "/ˌpjutrɪd ˈsmɛl/",
+            "originalMeaning": "The nauseating odor of decomposing organic matter, especially flesh; much stronger than 'a bad smell'.",
+            "synonyms": [
+              "stench",
+              "reek",
+              "stink",
+              "foul odor"
+            ],
+            "antonyms": [
+              "fragrance",
+              "aroma"
+            ],
+            "examples": [
+              "Neighbors called the police about a putrid smell coming from the empty apartment.",
+              "The putrid smell of the dead mouse in the wall lasted for days."
+            ],
+            "historicalEvolution": "A standard collocation since 'putrid' entered English; it now appears often in news reporting and descriptive writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpju trɪd",
-          "fastIpa": "ˈpjutrɪd",
-          "notes": "重音在第一音节；pu 读 /pju/ 带滑音，别读成『普』。"
+          "slowIpa": "/ˈpju.trɪd/",
+          "fastIpa": "/ˈpjutrəd/",
+          "carefulSpeakerGuide": "PU-trid: two syllables, stress on the first, said 'PYOO' with a y-glide after p. Then tr as a cluster and a short, weak second vowel ending in d.",
+          "fastSpeechFeatures": [
+            "tr is affricated, sounding close to 'chr': 'PYOO-chrid'.",
+            "The second vowel often reduces to schwa."
+          ],
+          "intonationAndChunking": "Stress the first syllable: PUtrid. In the phrase: 'a PUtrid SMELL ↘'.",
+          "keyDifference": "Remember the y in 'pyoo'; 'POO-trid' is a common error."
         },
-        "usageNotes": "putrid 是腐臭词里的『重型』：普通变质用 spoiled / rotten，烂到恶臭冲鼻才用 putrid。与 rancid 区分：rancid 只指油脂哈喇味。海报标音带英式长音，本卡已按美式重标。"
+        "grammar": {
+          "structure": "Adjective",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "putrid",
+              "explanation": "Used before nouns ('putrid meat') or after linking verbs ('The meat was putrid', 'smelled putrid'). Generally not compared with -er/-est. Related: putrefy (verb), putrefaction (noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a camper on a lakeshore opening a cooler and recoiling with one hand over his nose and mouth, a friend grimacing behind him, tents and pine trees in soft focus, bright midday light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpjutrəd/"
       }
     },
     {
       "id": "11",
       "word": "foul",
       "chinese": "恶臭的",
-      "ipa": "faʊl",
+      "ipa": "/faʊɫ/",
       "image": "vocab/food-gone-bad/11.webp",
       "analysis": {
-        "sense": "Smelling or tasting extremely bad — the strong, disgusting stink of food that has rotted badly.",
-        "definition": "Offensive to the senses, especially smell; foul food or air smells so bad it makes you step back.",
-        "examples": [
-          "A foul smell came from the trash can.",
-          "The foul taste made him spit the milk out."
-        ],
-        "forms": [
-          "fouler",
-          "foulest"
-        ],
-        "wordFamily": [
-          {
-            "word": "foul",
-            "pos": "noun",
-            "chinese": "（体育）犯规（同词另一义）"
-          }
-        ],
-        "synonyms": [
-          "stinking",
-          "putrid",
-          "disgusting"
-        ],
-        "antonyms": [
-          "fresh",
-          "pleasant",
-          "fragrant"
-        ],
-        "confusables": [
-          "fowl"
-        ],
-        "history": "源自古英语 fūl（腐烂的、肮脏的），与拉丁语 pus（脓）和希腊语同源词都指向『腐坏发臭』；体育里的 foul（犯规）是同一词『脏、越界』义的引申。",
-        "mnemonic": "foul 和 fowl（鸡）同音：想象一只坏掉的鸡散发的味道，就是 foul 的恶臭。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Foul' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，语气强烈；foul smell 是形容变质恶臭的固定搭配，比 bad smell 重得多。"
-        },
+        "translation": "恶臭的；难闻的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人口语里 a foul smell 非常常见。",
+          "explanation": "Yes — 'foul' is used in American English for very bad smells and tastes, especially in writing and in set phrases like 'a foul odor' and 'foul-smelling'.",
           "evidence": [
-            "美国人常说 It smells foul",
-            "同音词 fowl（家禽）是美式拼写辨析点"
+            "News reports and product labels use 'foul odor' and 'foul-smelling'.",
+            "In conversation Americans more often say 'gross', 'nasty' or 'disgusting'.",
+            "Americans also know 'foul' from sports (a foul ball, a personal foul), a separate sense."
           ]
         },
+        "terms": [
+          {
+            "term": "foul",
+            "chinese": "恶臭的；难闻的",
+            "ipa": "/faʊl/",
+            "originalMeaning": "Extremely unpleasant to smell or taste, often because of rot or dirt; more broadly, offensive or wicked.",
+            "synonyms": [
+              "rank",
+              "fetid",
+              "putrid",
+              "nasty"
+            ],
+            "antonyms": [
+              "fresh",
+              "pleasant",
+              "fragrant"
+            ],
+            "examples": [
+              "The fridge gave off a foul smell after we came back from vacation.",
+              "The water from the old well tasted foul."
+            ],
+            "historicalEvolution": "From Old English ful 'rotten, filthy', a Germanic word related to Latin pus and putere 'to stink'. The sports sense of a rule violation developed in the 18th and 19th centuries."
+          },
+          {
+            "term": "foul-smelling",
+            "chinese": "散发恶臭的",
+            "ipa": "/ˈfaʊlˌsmɛlɪŋ/",
+            "originalMeaning": "Giving off a very unpleasant smell; a common, slightly formal compound adjective in descriptions and reports.",
+            "synonyms": [
+              "smelly",
+              "stinky",
+              "malodorous",
+              "reeking"
+            ],
+            "antonyms": [
+              "sweet-smelling",
+              "fragrant",
+              "odorless"
+            ],
+            "examples": [
+              "A foul-smelling liquid was leaking from the bottom of the trash bag.",
+              "The doctor said the foul-smelling discharge meant an infection."
+            ],
+            "historicalEvolution": "A compound of 'foul' and 'smelling' formed in early modern English on the same model as 'sweet-smelling'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "faʊl",
-          "fastIpa": "faʊl",
-          "notes": "单音节，双元音 /aʊ/ 从『啊』滑到『乌』，与 howl 的元音相同。"
+          "slowIpa": "/faʊl/",
+          "fastIpa": "/faʊɫ/",
+          "carefulSpeakerGuide": "FOUL: one syllable, sounds exactly like 'fowl'. The diphthong aʊ as in 'how', then a dark l. Do not drop the l or turn it into a vowel.",
+          "fastSpeechFeatures": [
+            "Final l is dark (ɫ), and a small schwa-like glide may be heard between aʊ and l: 'FOW-əl'.",
+            "In 'foul-smelling', the dark l runs straight into sm."
+          ],
+          "intonationAndChunking": "Stress both adjective and noun in 'a FOUL SMELL ↘'; the compound is front-stressed: 'FOUL-smelling'.",
+          "keyDifference": "Finish with a tongue-tip l; 'foul' without l sounds like 'fow' or 'four'."
         },
-        "usageNotes": "foul 与 fowl 是同音词：说臭味用 foul，说鸡鸭用 fowl，靠拼写区分。海报标音把 ʊ 写成 o，本卡已按标准美式重标。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a noun and verb in other senses",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "foul",
+              "explanation": "Comparative 'fouler', superlative 'foulest'. Used before nouns ('foul odor') and after linking verbs ('It smells foul'). Other senses: noun 'a foul' in sports; verb 'foul up' meaning to mess up. Phrases: 'foul language', 'foul mood', 'foul play'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a family returning from vacation, the mother opening the refrigerator and turning away pinching her nose, kids behind her covering their faces, suitcases on the kitchen floor, natural afternoon light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/faʊɫ/"
       }
     },
     {
       "id": "12",
       "word": "stench",
       "chinese": "恶臭",
-      "ipa": "stɛntʃ",
+      "ipa": "/stɛntʃ/",
       "image": "vocab/food-gone-bad/12.webp",
       "analysis": {
-        "sense": "A very strong, unpleasant smell, especially from rotting food, garbage, or something decaying.",
-        "definition": "A powerful bad smell that fills the air — the smell of rot, garbage, or decay, much stronger than a plain odor.",
-        "examples": [
-          "The stench of rotten eggs filled the kitchen.",
-          "I opened the dumpster and the stench hit me."
-        ],
-        "forms": [
-          "stenches"
-        ],
-        "wordFamily": [
-          {
-            "word": "stink",
-            "pos": "verb",
-            "chinese": "散发恶臭"
-          }
-        ],
-        "synonyms": [
-          "stink",
-          "reek"
-        ],
-        "antonyms": [
-          "fragrance",
-          "aroma"
-        ],
-        "confusables": [
-          "drench"
-        ],
-        "history": "源自古英语 stenc，本义只是『气味』（好坏都可），与 stink 同根；后来词义收窄，专指难闻的恶臭——语言自己也『变质』了一次。",
-        "mnemonic": "stench 是 stink 的名词加强版：一开冰箱门扑面而来的那股劲，就是 stench。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Stench' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，语气比 smell / odor 强得多；美国人夸张形容臭气时常用 the stench of …。"
-        },
+        "translation": "恶臭；臭气",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻与日常口语里 stench 都常见。",
+          "explanation": "Yes — 'stench' is used in American English for a strong, disgusting smell, but it is more vivid and written than 'stink' or 'smell', which dominate conversation.",
           "evidence": [
-            "美国人常说 the stench of rotten food",
-            "美式读法 stɛntʃ，词尾是 /tʃ/"
+            "News writing uses it for garbage strikes, dead animals and sewage: 'the stench of rotting trash'.",
+            "In speech Americans usually say 'It stinks' or 'It smells awful'.",
+            "Figuratively it means a strong sense of corruption: 'the stench of scandal'."
           ]
         },
+        "terms": [
+          {
+            "term": "stench",
+            "chinese": "恶臭；臭气",
+            "ipa": "/stɛntʃ/",
+            "originalMeaning": "A strong and very unpleasant smell, such as that of rot, garbage or sewage; figuratively, an obvious sense of something corrupt.",
+            "synonyms": [
+              "stink",
+              "reek",
+              "foul odor"
+            ],
+            "antonyms": [
+              "fragrance",
+              "aroma",
+              "scent"
+            ],
+            "examples": [
+              "The stench from the overflowing dumpster hit us as soon as we turned the corner.",
+              "After the flood, the stench of mildew filled the whole house."
+            ],
+            "historicalEvolution": "From Old English stenc, which meant any smell, pleasant or unpleasant, and is related to 'stink'. By Middle English it had narrowed to a bad smell."
+          },
+          {
+            "term": "the stench of",
+            "chinese": "……的恶臭；……的气息",
+            "ipa": "/ðə ˈstɛntʃ əv/",
+            "originalMeaning": "The pattern naming the source of a strong bad smell; also used figuratively for corruption, fear or failure.",
+            "synonyms": [
+              "the reek of",
+              "the stink of",
+              "the smell of"
+            ],
+            "antonyms": [
+              "the scent of",
+              "the aroma of"
+            ],
+            "examples": [
+              "The stench of rotting fish drifted up from the docks.",
+              "The investigation left the stench of corruption over city hall."
+            ],
+            "historicalEvolution": "The 'stench of X' pattern has been used since Middle English; its figurative use for moral corruption is common in modern journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "stɛntʃ",
-          "fastIpa": "stɛntʃ",
-          "notes": "单音节；词尾 -nch 读 /ntʃ/，要带出『吃』的收尾，别读成 /nt/。"
+          "slowIpa": "/stɛntʃ/",
+          "fastIpa": "/stɛntʃ/",
+          "carefulSpeakerGuide": "STENCH: one syllable, an unaspirated t after s, the short ɛ of 'bed', and the cluster ntʃ at the end ('n' + 'ch'). Do not add a vowel after ch.",
+          "fastSpeechFeatures": [
+            "After s, the t has no puff of air.",
+            "The ending ntʃ is sometimes heard as just nʃ in fast speech."
+          ],
+          "intonationAndChunking": "Stress 'stench' and the source noun: 'the STENCH of rotting GARbage ↘'.",
+          "keyDifference": "Use the short ɛ ('bed'), not eɪ; and stop at ch without adding 'chuh'."
         },
-        "usageNotes": "⚠️ 海报标音词尾失真（tʃ 写成 t），本卡已订正为 stɛntʃ。stench 是名词，指恶臭本身；动词『发臭』用 stink。"
+        "grammar": {
+          "structure": "Countable noun, usually singular",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "stench",
+              "explanation": "Usually singular with 'a' or 'the': 'a terrible stench', 'the stench of garbage'. The plural 'stenches' is rare. The source follows 'of' or 'from': 'the stench from the sewer'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of two pedestrians on a summer city sidewalk walking past an overflowing dumpster, both covering their noses with their sleeves and grimacing, heat haze, bright afternoon light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/stɛntʃ/"
       }
     },
     {
       "id": "13",
       "word": "odor",
       "chinese": "气味",
-      "ipa": "ˈoʊdɚ",
+      "ipa": "/ˈoʊɾɚ/",
       "image": "vocab/food-gone-bad/13.webp",
       "analysis": {
-        "sense": "A smell of any kind, good or bad — the general word for what the nose picks up.",
-        "definition": "A smell, especially a strong or distinctive one; the word itself is neutral, so a bad one is called a foul odor or an unpleasant odor.",
-        "examples": [
-          "The fridge had a strange odor, so we cleaned it out.",
-          "This cleaner removes odors without leaving a scent of its own."
-        ],
-        "forms": [
-          "odors"
-        ],
-        "wordFamily": [
-          {
-            "word": "odorless",
-            "pos": "adjective",
-            "chinese": "无气味的"
-          },
-          {
-            "word": "odorous",
-            "pos": "adjective",
-            "chinese": "有气味的"
-          }
-        ],
-        "synonyms": [
-          "smell",
-          "scent"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "order"
-        ],
-        "history": "源自拉丁语 odor（气味、香气），经古法语进入英语；在拉丁语里它好坏都可指，英语里保留了这份中性，褒贬全靠前面的形容词决定。",
-        "mnemonic": "odor 和 order 只差一个字母：闻到 odor，先别急着 order（下单）那份食物。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Odor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "比 smell 稍正式，产品说明与新闻里常见（body odor、odor remover）；日常口语美国人更常直接说 smell。"
-        },
+        "translation": "气味；异味",
         "americanEnglish": {
           "status": "american",
-          "explanation": "拼写是美式：美国写 odor，英国写 odour；本词按美式拼写收录。",
+          "explanation": "Yes — 'odor' is the American spelling of British 'odour'; it is a slightly formal word, often implying an unpleasant smell, used on labels and in reports.",
           "evidence": [
-            "美国产品标签常写 odor eliminator",
-            "美式发音词尾 -or 读儿化 /ɚ/"
+            "American spelling drops the u, as in color and flavor: 'odor', 'odorless'.",
+            "US product labels advertise 'odor control', 'odor eliminator' and 'odor-free'.",
+            "In speech Americans more often say 'smell'; 'odor' sounds formal or clinical, and alone often means a bad smell."
           ]
         },
+        "terms": [
+          {
+            "term": "odor",
+            "chinese": "气味；异味",
+            "ipa": "/ˈoʊdɚ/",
+            "originalMeaning": "A smell, especially a distinct or unpleasant one; neutral in form but often negative in use. Somewhat formal compared with 'smell'.",
+            "synonyms": [
+              "smell",
+              "scent",
+              "whiff",
+              "stink"
+            ],
+            "antonyms": [
+              "fragrance",
+              "odorlessness"
+            ],
+            "examples": [
+              "Baking soda helps absorb odors in the fridge.",
+              "There's a strange odor coming from the garbage disposal."
+            ],
+            "historicalEvolution": "From Anglo-French odour, from Latin odor 'smell'. It entered English around 1300; Noah Webster's dictionaries in the early 1800s helped fix the American '-or' spelling."
+          },
+          {
+            "term": "body odor",
+            "chinese": "体味；狐臭",
+            "ipa": "/ˈbɑdi ˌoʊdɚ/",
+            "originalMeaning": "The unpleasant smell of a person's sweat; often abbreviated BO in casual American speech.",
+            "synonyms": [
+              "BO",
+              "sweat smell"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The subway car in August smelled like body odor.",
+              "Deodorant ads in the 1920s made Americans worry about body odor."
+            ],
+            "historicalEvolution": "The phrase and its abbreviation 'BO' were popularized by American soap advertising in the early 20th century, notably Lifebuoy soap campaigns."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ dɚ",
-          "fastIpa": "ˈoʊdɚ",
-          "notes": "重音在第一音节；词尾 -or 美式读儿化弱音 /ɚ/，别读成『多尔』。"
+          "slowIpa": "/ˈoʊ.dɚ/",
+          "fastIpa": "/ˈoʊɾɚ/",
+          "carefulSpeakerGuide": "O-dor: two syllables, stress on the first, which is the glide oʊ. The second syllable is a weak r-colored schwa: 'OH-der', not 'oh-DOOR'.",
+          "fastSpeechFeatures": [
+            "The d between vowels is often a flap: 'OH-ɾer'.",
+            "The second syllable is fully reduced to ɚ."
+          ],
+          "intonationAndChunking": "Stress the first syllable: Odor. In the compound: 'BOdy odor ↘', front-stressed.",
+          "keyDifference": "Reduce the second syllable to ɚ; a full 'or' vowel with stress sounds foreign."
         },
-        "usageNotes": "⚠️ odor 本身是中性词，不等于臭：说臭要加 foul / bad / unpleasant。本词用美式拼写 odor，不写 odour；海报标音词尾失真，本卡已重标。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "odor",
+              "explanation": "Countable for particular smells ('a strange odor', 'kitchen odors'), uncountable in general statements ('controls odor'). Adjectives: odorless, odorous; verb: deodorize. Common collocations: 'strong odor', 'foul odor', 'give off an odor'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman placing an open box of baking soda on a refrigerator shelf next to leftover containers, sniffing the air cautiously, clean bright kitchen light, medium close-up. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈoʊɾɚ/"
       }
     },
     {
       "id": "14",
       "word": "expire",
       "chinese": "过期",
-      "ipa": "ɪkˈspaɪɚ",
+      "ipa": "/ɪkˈspaɪɚ/",
       "image": "vocab/food-gone-bad/14.webp",
       "analysis": {
-        "sense": "Of food, a ticket, or a document, to reach the end of the period when it is still good or valid, and stop being usable.",
-        "definition": "To come to the end of an official or safe period — food passes its date, a coupon or passport is no longer valid after it expires.",
-        "examples": [
-          "This yogurt expires tomorrow, so eat it today.",
-          "My coupon expired last week and the store wouldn't take it."
-        ],
-        "forms": [
-          "expires",
-          "expired",
-          "expiring"
-        ],
-        "wordFamily": [
-          {
-            "word": "expiration",
-            "pos": "noun",
-            "chinese": "到期；过期"
-          }
-        ],
-        "synonyms": [
-          "lapse",
-          "run out",
-          "end"
-        ],
-        "antonyms": [
-          "begin",
-          "renew"
-        ],
-        "confusables": [
-          "inspire"
-        ],
-        "history": "源自拉丁语 expirare（呼出最后一口气），由 ex-（出）加 spirare（呼吸）构成；本义是『咽气』，引申为期限『到头』——日期像生命一样走到了终点。",
-        "mnemonic": "expire 里藏着 spire（呼吸）：期限呼出最后一口气，就 expire 过期了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Expire' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；食品包装上的 expiration date（保质期截止日）是它在美国超市最高频的出现方式。"
-        },
+        "translation": "过期；到期；失效",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国食品标签统一用 expiration date，美式名词更常用 expiration，expiry 偏英式。",
+          "status": "american",
+          "explanation": "Yes — 'expire' is standard in American English for food, coupons and documents; the American noun is 'expiration date', where British English says 'expiry date'.",
           "evidence": [
-            "美国超市标签印 expiration date",
-            "美式说法 This milk has expired"
+            "Americans say 'The milk expired yesterday' and check the 'expiration date'.",
+            "US food labels actually print 'Best if used by', 'Sell by' or 'Use by'; people still call them expiration dates.",
+            "'Expiry date' sounds British or Canadian to most Americans."
           ]
         },
+        "terms": [
+          {
+            "term": "expire",
+            "chinese": "过期；到期；失效",
+            "ipa": "/ɪkˈspaɪɚ/",
+            "originalMeaning": "To reach the end of the period during which something is valid, usable or safe; of food, to pass its labeled date. Literally and formally, to breathe out or to die.",
+            "synonyms": [
+              "run out",
+              "lapse",
+              "end"
+            ],
+            "antonyms": [
+              "renew",
+              "extend"
+            ],
+            "examples": [
+              "This yogurt expired last week, but it still smells fine.",
+              "My passport expires in March, so I need to renew it before the trip."
+            ],
+            "historicalEvolution": "From Latin exspirare 'to breathe out', via Old French. In late Middle English it meant to die (to breathe one's last), and soon after to come to an end; its use for food dates followed in the 20th century."
+          },
+          {
+            "term": "expiration date",
+            "chinese": "保质期；到期日",
+            "ipa": "/ˌɛkspəˈreɪʃən ˌdeɪt/",
+            "originalMeaning": "The date after which a product, document or offer should no longer be used or is no longer valid; the American term.",
+            "synonyms": [
+              "use-by date",
+              "best-by date",
+              "sell-by date"
+            ],
+            "antonyms": [
+              "manufacture date"
+            ],
+            "examples": [
+              "Always check the expiration date on baby formula.",
+              "The coupon's expiration date was yesterday, so the cashier couldn't take it."
+            ],
+            "historicalEvolution": "The phrase became common in American English in the 20th century as packaged foods, medicines and credit cards carried printed dates."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈspaɪ ɚ",
-          "fastIpa": "ɪkˈspaɪɚ",
-          "notes": "重音在第二音节；-spire 读 /spaɪɚ/，先滑 /aɪ/ 再带卷舌收尾。"
+          "slowIpa": "/ɪk.ˈspaɪ.ɚ/",
+          "fastIpa": "/ɪkˈspaɪɚ/",
+          "carefulSpeakerGuide": "ex-PIRE: two syllables (often heard as three: ex-PI-er), stress on the second. 'ex' is ɪk, then an unaspirated p after s, the diphthong aɪ, and an American r ending.",
+          "fastSpeechFeatures": [
+            "The p after s has no puff of air.",
+            "'Expired' adds a d: /ɪkˈspaɪɚd/.",
+            "In 'expiration', the stress moves to 'RA' and 'pi' becomes a schwa: /ˌɛkspəˈreɪʃən/."
+          ],
+          "intonationAndChunking": "Stress the second syllable: exPIRE. In the compound 'expiRAtion date', main stress is on 'ra', and 'date' is lighter.",
+          "keyDifference": "Notice the stress shift: exPIRE but expiRAtion; keeping the stress on 'pi' in 'expiration' is a common mistake."
         },
-        "usageNotes": "海报标音严重失真，本卡已按标准美式重标。注意：食物过期说 the milk expired / is expired，不要说成 the milk died；expiry 是偏英式的名词，美国日常用 expiration。"
+        "grammar": {
+          "structure": "Intransitive verb (regular)",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "expire",
+              "explanation": "Forms: expire, expired, expiring. It takes no object: 'The milk expired', not 'expired the milk'. 'Expired' is common as an adjective ('expired coupons'). American noun: expiration ('expiration date'); British: expiry."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a shopper's hand in a supermarket dairy aisle turning a yogurt cup to check the date stamped on its lid, other cups lined up behind in soft focus, bright store lighting. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɪkˈspaɪɚ/"
       }
     },
     {
       "id": "15",
       "word": "perishable",
       "chinese": "易腐的",
-      "ipa": "ˈpɛrɪʃəbəl",
+      "ipa": "/ˈpɛrəʃəbɫ̩/",
       "image": "vocab/food-gone-bad/15.webp",
       "analysis": {
-        "sense": "Of food, likely to go bad quickly if not kept cold or used soon — milk, meat, and fresh produce are perishable.",
-        "definition": "Describing food that spoils quickly and needs refrigeration or fast use; as a noun, perishables are those foods themselves.",
-        "examples": [
-          "Perishable foods like milk and eggs must be refrigerated.",
-          "Don't pack perishables for a long road trip without plenty of ice."
-        ],
-        "forms": [
-          "perishables"
-        ],
-        "wordFamily": [
-          {
-            "word": "perish",
-            "pos": "verb",
-            "chinese": "消亡；腐坏"
-          },
-          {
-            "word": "perishables",
-            "pos": "noun",
-            "chinese": "易腐食品"
-          }
-        ],
-        "synonyms": [
-          "short-lived",
-          "easily spoiled"
-        ],
-        "antonyms": [
-          "nonperishable",
-          "shelf-stable"
-        ],
-        "confusables": [
-          "cherish"
-        ],
-        "history": "源自拉丁语 perire（消亡、走完），由 per-（彻底）加 ire（走）构成；perishable 字面是『会走完、会消亡的』——这类食物天生保质期短，必须抢时间。",
-        "mnemonic": "perishable 的反面记法最好用：罐头是 nonperishable（不会坏），鲜奶是 perishable（会坏）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Perishable' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，超市与物流语境的标准词；美国超市有专门的 perishables 区域（生鲜区）。"
-        },
+        "translation": "易腐的；易变质的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市与食品安全指南里 perishable 是标准术语。",
+          "explanation": "Yes — 'perishable' is the standard American word for food that spoils quickly, used on shipping labels, grocery signs and food-safety advice.",
           "evidence": [
-            "美国食品安全指南常写 refrigerate perishable food",
-            "美式读法第一音节重读 ˈpɛr"
+            "US shipping boxes are stamped 'Perishable — Keep Refrigerated'.",
+            "Food-safety advice says to refrigerate 'perishable food' within two hours.",
+            "The plural noun 'perishables' is common in grocery and food-bank talk."
           ]
         },
+        "terms": [
+          {
+            "term": "perishable",
+            "chinese": "易腐的；易变质的",
+            "ipa": "/ˈpɛrɪʃəbəl/",
+            "originalMeaning": "Of food or other goods, likely to spoil or decay quickly unless kept cold or used soon.",
+            "synonyms": [
+              "short-lived",
+              "spoilable"
+            ],
+            "antonyms": [
+              "nonperishable",
+              "shelf-stable",
+              "long-lasting"
+            ],
+            "examples": [
+              "Put the perishable groceries away first and leave the cereal for later.",
+              "Fresh fish is so perishable that it has to be flown in overnight."
+            ],
+            "historicalEvolution": "From 'perish' (via Old French periss-, from Latin perire 'to pass away, be lost') plus -able. It appeared in the early modern period meaning liable to die or decay, and its main modern use is for food."
+          },
+          {
+            "term": "perishables",
+            "chinese": "易腐食品",
+            "ipa": "/ˈpɛrɪʃəbəlz/",
+            "originalMeaning": "Foods that spoil quickly, such as dairy, meat, eggs and fresh produce; a plural noun used in retail and logistics.",
+            "synonyms": [
+              "fresh food",
+              "perishable goods"
+            ],
+            "antonyms": [
+              "nonperishables",
+              "canned goods",
+              "dry goods"
+            ],
+            "examples": [
+              "The food bank accepts canned goods, but perishables have to be dropped off before noon.",
+              "We lost all our perishables when the power went out."
+            ],
+            "historicalEvolution": "The adjective used as a plural noun is recorded from the 20th century, especially in trade and shipping; 'nonperishables' followed by contrast."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɛ rɪ ʃə bəl",
-          "fastIpa": "ˈpɛrɪʃəbəl",
-          "notes": "重音在第一音节；-shable 读 /ʃəbəl/ 弱化收尾，别逐字读满。"
+          "slowIpa": "/ˈpɛ.rɪ.ʃə.bəl/",
+          "fastIpa": "/ˈpɛrəʃəbɫ̩/",
+          "carefulSpeakerGuide": "PER-ish-a-ble: four syllables, stress on the first, which has the short ɛ of 'bed'. The rest are weak; '-able' becomes 'ə-bl', not 'ay-bul'.",
+          "fastSpeechFeatures": [
+            "The ending '-able' reduces to əbɫ̩ with a syllabic dark l.",
+            "The second vowel often reduces: 'PER-ə-shə-bl'."
+          ],
+          "intonationAndChunking": "Stress the first syllable: PERishable. In a phrase: 'PERishable FOOD ↘'.",
+          "keyDifference": "Stress PER and reduce '-able'; saying 'per-ISH-ay-bull' sounds very foreign."
         },
-        "usageNotes": "⚠️ 海报标音失真（双 r、无 ʃ 与 ə），本卡已重标。perishable 常作名词复数 perishables 指易腐食品；反义 nonperishable / shelf-stable 是囤货时的关键词。"
+        "grammar": {
+          "structure": "Adjective; also a plural noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "perishable",
+              "explanation": "Usually before a noun ('perishable food', 'perishable items') or after 'be' ('Milk is perishable'). Gradable with 'highly' or 'very': 'highly perishable'. Opposite: 'nonperishable' (US, usually one word). Noun use is plural: 'perishables'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a delivery driver handing a cardboard box with an ice-pack insulated liner to a woman at her front door, inside the open box are fresh fish fillets and ice packs, bright daylight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpɛrəʃəbɫ̩/"
       }
     },
     {
       "id": "16",
       "word": "stale",
       "chinese": "不新鲜的",
-      "ipa": "steɪl",
+      "ipa": "/steɪɫ/",
       "image": "vocab/food-gone-bad/16.webp",
       "analysis": {
-        "sense": "Food, especially bread, that is no longer fresh and has become dry, hard, or flat-tasting from sitting out.",
-        "definition": "No longer fresh — bread and baked goods that have dried out, chips that have gone soft, or drinks that have lost their fizz.",
-        "examples": [
-          "This bread is stale — let's toast it instead.",
-          "The chips went stale after the bag was left open."
-        ],
-        "forms": [
-          "staler",
-          "stalest"
-        ],
-        "wordFamily": [
-          {
-            "word": "staleness",
-            "pos": "noun",
-            "chinese": "不新鲜；陈腐"
-          }
-        ],
-        "synonyms": [
-          "old",
-          "day-old",
-          "hard"
-        ],
-        "antonyms": [
-          "fresh",
-          "crisp"
-        ],
-        "confusables": [
-          "state"
-        ],
-        "history": "源自中古英语 stale，可能来自古法语 estal（停留、静止的位置）：放着不动、放久了的东西，自然就 stale 了——词源本身就是『放陈了』。",
-        "mnemonic": "stale 和 stay 是邻居感觉：面包在柜台上 stay 太久，就 stale 了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Stale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；对象主要是面包、薯片、啤酒等『走气、变陈』的食物，不是腐烂发臭。"
-        },
+        "translation": "不新鲜的；走味的；变硬的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 go stale 是固定说法。",
+          "explanation": "Yes — 'stale' is the everyday American word for bread, chips, crackers or drinks that have lost their freshness without becoming unsafe.",
           "evidence": [
-            "美国人常说 The bread went stale",
-            "stale air 形容闷浊的空气"
+            "Americans say 'stale bread', 'stale chips', 'stale cereal' and 'stale beer'.",
+            "Stale food is usually dry, hard, soft or flat, not moldy or dangerous; 'spoiled' is for unsafe food.",
+            "Figurative 'stale' is common for jokes, ideas and air: 'stale air in the office'."
           ]
         },
+        "terms": [
+          {
+            "term": "stale",
+            "chinese": "不新鲜的；走味的；变硬的",
+            "ipa": "/steɪl/",
+            "originalMeaning": "No longer fresh: of bread and baked goods, dry and hard; of chips, soft; of drinks, flat; of air, not fresh. Figuratively, overused and dull.",
+            "synonyms": [
+              "old",
+              "dry",
+              "hard",
+              "flat"
+            ],
+            "antonyms": [
+              "fresh",
+              "crisp"
+            ],
+            "examples": [
+              "These crackers are stale; somebody left the box open.",
+              "Don't throw out stale bread; it's perfect for French toast or croutons."
+            ],
+            "historicalEvolution": "In Middle English 'stale' described ale or wine that had stood long enough to clear and become strong, a good quality; it may come from Old French. By the 16th century it had turned negative, meaning no longer fresh."
+          },
+          {
+            "term": "go stale",
+            "chinese": "变得不新鲜；变硬；受潮",
+            "ipa": "/ˌɡoʊ ˈsteɪl/",
+            "originalMeaning": "To lose freshness over time, especially when left open to the air; also figuratively of skills, jokes or relationships.",
+            "synonyms": [
+              "get stale",
+              "lose freshness",
+              "dry out"
+            ],
+            "antonyms": [
+              "stay fresh",
+              "keep"
+            ],
+            "examples": [
+              "Clip the bag shut or the chips will go stale.",
+              "If you stop practicing, your piano skills go stale pretty fast."
+            ],
+            "historicalEvolution": "The common 'go + adjective' pattern for change for the worse, as in go bad or go sour; the figurative use is modern."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "steɪl",
-          "fastIpa": "steɪl",
-          "notes": "单音节，读 /steɪl/，双元音 /eɪ/ 滑到位，词尾 l 收干净。"
+          "slowIpa": "/steɪl/",
+          "fastIpa": "/steɪɫ/",
+          "carefulSpeakerGuide": "STALE: one syllable, s plus an unaspirated t, the diphthong eɪ as in 'day', and a dark l. Rhymes with 'mail'.",
+          "fastSpeechFeatures": [
+            "After s, the t has no puff, so it sounds close to d.",
+            "Final l is dark, with a slight schwa glide after eɪ: 'STAY-əl'."
+          ],
+          "intonationAndChunking": "Stress the adjective: 'the BREAD is STALE ↘'; 'it'll go STALE ↘'.",
+          "keyDifference": "Use the full eɪ glide and finish with l; 'stale' without l sounds like 'stay', and a short e sounds like 'stell'."
         },
-        "usageNotes": "stale 与 stable / steal 拼写相近，注意区分。stale 专指『新鲜劲儿没了』，未必发霉变臭；已经长霉要用 moldy。海报标音用 ı 代 ɪ，本卡已重标。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "stale",
+              "explanation": "Comparative 'staler', superlative 'stalest'. Used before nouns ('stale bread') and after linking verbs ('get stale', 'go stale', 'taste stale'). Noun: staleness. Do not use 'stale' for meat or milk that is unsafe; use 'spoiled' or 'bad'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in a kitchen trying to bite into a hard, dried-out half baguette left uncovered on a cutting board, frowning, an open bread bag beside it, warm morning light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/steɪɫ/"
       }
     },
     {
       "id": "17",
       "word": "deteriorate",
       "chinese": "恶化",
-      "ipa": "dɪˈtɪriəˌreɪt",
+      "ipa": "/dəˈtɪriəˌreɪt/",
       "image": "vocab/food-gone-bad/17.webp",
       "analysis": {
-        "sense": "To become worse in quality or condition over time, as food, health, or a situation gradually does.",
-        "definition": "To grow worse step by step — food quality, eyesight, weather, or relations declining from a better state to a worse one.",
-        "examples": [
-          "Food quality deteriorates quickly in hot weather.",
-          "The fruit deteriorated during the long trip without refrigeration."
-        ],
-        "forms": [
-          "deteriorates",
-          "deteriorated",
-          "deteriorating"
-        ],
-        "wordFamily": [
-          {
-            "word": "deterioration",
-            "pos": "noun",
-            "chinese": "恶化；变质"
-          }
-        ],
-        "synonyms": [
-          "worsen",
-          "decline",
-          "decay"
-        ],
-        "antonyms": [
-          "improve",
-          "recover"
-        ],
-        "confusables": [
-          "deter"
-        ],
-        "history": "源自拉丁语 deterior（更坏的）——deterior 本身就是比较级形式；词根里就写着答案——deteriorate 的每一步都是在往『更坏』的方向走。",
-        "mnemonic": "deteriorate 的核心是 worse 的拉丁亲戚：记住『一步步变更坏』，长词就不难了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Deteriorate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式，新闻、医学与官方语境高频（condition deteriorated）；日常口语说变坏更常用 get worse。"
-        },
+        "translation": "变质；恶化；变坏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻里 deteriorate 是标准正式词。",
+          "explanation": "Yes — 'deteriorate' is standard American English, somewhat formal; for food, Americans use it in labels and science writing, while casual talk says 'go bad'.",
           "evidence": [
-            "美国新闻常写 his condition deteriorated",
-            "食品安全报告里 quality deterioration"
+            "Food-science and storage guidance says quality 'deteriorates' over time or with heat.",
+            "News and medical writing use it for health and situations: 'His condition deteriorated overnight.'",
+            "In everyday kitchen talk 'go bad' or 'get worse' replaces it."
           ]
         },
+        "terms": [
+          {
+            "term": "deteriorate",
+            "chinese": "变质；恶化；变坏",
+            "ipa": "/dɪˈtɪriəˌreɪt/",
+            "originalMeaning": "To become gradually worse in quality, condition or value over time, as food, buildings, health or relationships can.",
+            "synonyms": [
+              "worsen",
+              "decline",
+              "degrade",
+              "go downhill"
+            ],
+            "antonyms": [
+              "improve",
+              "recover"
+            ],
+            "examples": [
+              "Frozen food doesn't spoil, but its texture deteriorates after a few months.",
+              "The weather deteriorated quickly, so we turned back before the summit."
+            ],
+            "historicalEvolution": "From Late Latin deteriorare 'to make worse', from deterior 'worse'. It entered English in the late 16th century, first in the sense of making something worse, then of becoming worse."
+          },
+          {
+            "term": "deterioration",
+            "chinese": "恶化；变质；退化",
+            "ipa": "/dɪˌtɪriəˈreɪʃən/",
+            "originalMeaning": "The process of becoming worse; in food, the gradual loss of quality, flavor, texture or safety.",
+            "synonyms": [
+              "decline",
+              "degradation",
+              "decay",
+              "spoilage"
+            ],
+            "antonyms": [
+              "improvement",
+              "recovery"
+            ],
+            "examples": [
+              "Light causes deterioration in olive oil, so buy it in dark bottles.",
+              "The inspector noted serious deterioration in the bridge's concrete."
+            ],
+            "historicalEvolution": "Formed from the verb in the mid-17th century, following the Latin pattern of nouns in -ation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈtɪ ri ə ˌreɪt",
-          "fastIpa": "dɪˈtɪriəˌreɪt",
-          "notes": "主重音在第二音节，词尾 -rate 有次重音 /ˌreɪt/；开头弱读 /dɪ/ 别读重。"
+          "slowIpa": "/dɪ.ˈtɪ.ri.ə.ˌreɪt/",
+          "fastIpa": "/dəˈtɪriəˌreɪt/",
+          "carefulSpeakerGuide": "de-TEER-ee-uh-rate: five syllables, main stress on TEER, secondary on rate. The r sounds come twice: after 'tee' and in 'rate'. Keep the schwa in the middle short.",
+          "fastSpeechFeatures": [
+            "Many speakers drop a syllable: 'de-TEER-ee-ate' or 'de-TEER-uh-rate'.",
+            "The first syllable reduces to də.",
+            "In 'deteriorated', the t of '-rated' becomes a flap: 'de-TEER-ee-uh-ray-did'."
+          ],
+          "intonationAndChunking": "Main stress on TEER: deTERiorate. In the noun, the stress moves: deteriORAtion. In a clause: 'his HEALTH deTERiorated ↘'.",
+          "keyDifference": "Stress TEER, not RATE; 'de-te-ri-o-RATE' with the stress at the end is a typical error."
         },
-        "usageNotes": "⚠️ 海报标音严重失真，本卡已按标准美式重标。deteriorate 是『万能变坏』词：食物、健康、天气、关系都能用，但语气正式，日常闲聊说 get worse 更自然。"
+        "grammar": {
+          "structure": "Intransitive verb (regular)",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "deteriorate",
+              "explanation": "Forms: deteriorate, deteriorated, deteriorating. Usually intransitive: 'The food deteriorated', not 'The heat deteriorated the food' (use 'damaged' or 'degraded'). Often with adverbs: 'rapidly', 'steadily', 'further'. Phrase: 'deteriorate into' (chaos, violence)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an open freezer drawer in a home kitchen, a hand holding up a bag of frozen berries crusted with frost and ice crystals, freezer burn visible on the fruit, cool blue light from the freezer. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/dəˈtɪriəˌreɪt/"
       }
     },
     {
       "id": "18",
       "word": "ferment",
       "chinese": "发酵",
-      "ipa": "fɚˈmɛnt",
+      "ipa": "/fɚˈmɛnt/",
       "image": "vocab/food-gone-bad/18.webp",
       "analysis": {
-        "sense": "To change chemically through the action of yeast or bacteria, producing bubbles, alcohol, or acids — as dough, grapes, or cabbage do.",
-        "definition": "To undergo fermentation, a natural process in which microbes break down sugars; it can spoil food or deliberately make yogurt, kimchi, beer, and bread.",
-        "examples": [
-          "The cabbage will ferment for a few weeks to make sauerkraut.",
-          "Warmth makes the dough ferment faster, so it rises sooner."
-        ],
-        "forms": [
-          "ferments",
-          "fermented",
-          "fermenting"
-        ],
-        "wordFamily": [
-          {
-            "word": "fermentation",
-            "pos": "noun",
-            "chinese": "发酵"
-          },
-          {
-            "word": "fermented",
-            "pos": "adjective",
-            "chinese": "发酵的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "foment"
-        ],
-        "history": "源自拉丁语 fermentum（酵母、发酵剂），来自 fervere（沸腾、冒泡）；发酵时液体冒泡翻腾像在沸腾，词源抓住了这个最直观的画面。",
-        "mnemonic": "ferment 的画面是冒泡：面团、酸菜坛子里咕嘟冒泡，就是在 ferment。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Ferment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，烹饪与健康饮食内容里高频（fermented foods 发酵食品在美国很流行）。"
-        },
+        "translation": "发酵",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国饮食内容里 fermented foods 是热门词。",
+          "explanation": "Yes — 'ferment' is the standard American word, used both for spoilage (fruit juice that has started to ferment) and for intentional processes like making yogurt, kombucha, kimchi and beer.",
           "evidence": [
-            "美国超市里 fermented foods 专区常见",
-            "美式动词读法重音在后 fɚˈmɛnt"
+            "American health and food media heavily promote 'fermented foods' like kimchi, sauerkraut and kombucha.",
+            "Home cooks warn that old juice or fruit 'has started to ferment' when it fizzes and smells of alcohol.",
+            "Note the stress difference: the verb is ferMENT, the noun (political unrest) is FERment."
           ]
         },
+        "terms": [
+          {
+            "term": "ferment",
+            "chinese": "发酵",
+            "ipa": "/fɚˈmɛnt/",
+            "originalMeaning": "Of food or drink, to undergo a chemical change in which yeast or bacteria break down sugars into alcohol, acids or gas; or to cause this change on purpose.",
+            "synonyms": [
+              "brew",
+              "culture",
+              "sour",
+              "leaven"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The apple juice in the back of the fridge started to ferment and taste fizzy.",
+              "She ferments her own hot sauce in mason jars on the counter."
+            ],
+            "historicalEvolution": "From Latin fermentum 'leaven, yeast', related to fervere 'to boil, bubble'. The noun came into English in late Middle English and the verb around 1400; the scientific understanding of fermentation came with Pasteur in the 19th century."
+          },
+          {
+            "term": "fermented foods",
+            "chinese": "发酵食品",
+            "ipa": "/fɚˌmɛntəd ˈfudz/",
+            "originalMeaning": "Foods made by deliberate fermentation, such as yogurt, sauerkraut, kimchi, miso and kombucha, often promoted in the US for gut health.",
+            "synonyms": [
+              "cultured foods",
+              "probiotic foods"
+            ],
+            "antonyms": [
+              "fresh foods"
+            ],
+            "examples": [
+              "My doctor suggested adding more fermented foods to my diet.",
+              "The restaurant makes all its pickles and other fermented foods in-house."
+            ],
+            "historicalEvolution": "The practice is ancient, but the phrase 'fermented foods' became a popular American health term in the early 21st century with interest in probiotics and the gut microbiome."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fɚ ˈmɛnt",
-          "fastIpa": "fɚˈmɛnt",
-          "notes": "动词重音在第二音节，第一音节弱读儿化 /fɚ/；作名词时重音改在第一音节，读 /ˈfɝmənt/。"
+          "slowIpa": "/fɚ.ˈmɛnt/",
+          "fastIpa": "/fɚˈmɛnt/",
+          "carefulSpeakerGuide": "fer-MENT (verb): two syllables, stress on the second. The first is a weak r-colored ɚ; the second has the short ɛ of 'bed' and ends with nt. The noun meaning unrest is FER-ment, stressed on the first syllable.",
+          "fastSpeechFeatures": [
+            "In 'fermented', the t after n often drops: 'fer-MEN-ed' /fɚˈmɛnəd/.",
+            "Final t in 'ferment' is often a glottal stop."
+          ],
+          "intonationAndChunking": "Verb: ferMENT ↘. In the phrase: 'ferMENted FOODS ↘', with the main stress on 'foods'.",
+          "keyDifference": "Stress the second syllable for the verb; 'FER-ment' is the noun, and saying it for the verb confuses listeners."
         },
-        "usageNotes": "发酵不等于变坏：酸奶、泡菜、酸菜都是可控发酵的成果；失控发酵让食物发酸发臭才是变质。ferment 与 foment（煽动）拼写相近，别混。海报标音按动词义重标。"
+        "grammar": {
+          "structure": "Intransitive and transitive verb (regular)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "ferment",
+              "explanation": "Forms: ferment, fermented, fermenting. Intransitive ('The dough is fermenting') or transitive ('They ferment the cabbage for weeks'). Noun: fermentation. 'Fermented' is common as an adjective ('fermented tea'). Do not confuse with 'foment' (to stir up trouble)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of glass jars of homemade sauerkraut and kimchi bubbling slightly on a sunny kitchen counter, a woman pressing the cabbage down in one jar with a wooden tamper, natural window light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/fɚˈmɛnt/"
       }
     },
     {
       "id": "19",
       "word": "bacteria",
       "chinese": "细菌",
-      "ipa": "bækˈtɪriə",
+      "ipa": "/bækˈtɪriə/",
       "image": "vocab/food-gone-bad/19.webp",
       "analysis": {
-        "sense": "Tiny single-celled living organisms, found almost everywhere; some are harmless or helpful, and some cause disease. This is the plural form.",
-        "definition": "Microscopic single-celled organisms that can live in soil, water, and the human body; a few kinds cause infections, while most are harmless or even helpful.",
-        "examples": [
-          "Good bacteria in your gut help you digest food.",
-          "The doctor said bacteria were growing in the wound, so she prescribed antibiotics."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "bacterium",
-            "pos": "noun",
-            "chinese": "细菌（单数）"
-          },
-          {
-            "word": "bacterial",
-            "pos": "adjective",
-            "chinese": "细菌的；细菌性的"
-          }
-        ],
-        "synonyms": [
-          "microbes",
-          "germs"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "virus"
-        ],
-        "history": "源自希腊语 bakterion（小棍子），因为最早在显微镜下看到的细菌多呈杆状；bacteria 本是复数形式，单数是 bacterium，19 世纪才随微生物学进入日常英语。",
-        "mnemonic": "bacteria 是一群『小棍子』（杆菌的杆）：记住它是复数，一群细菌才叫 bacteria。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Bacteria' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，健康科普里最高频的微生物词之一；口语里美国人也常笼统说 germs。"
-        },
+        "translation": "细菌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国健康科普与新闻里 bacteria 是标准说法。",
+          "explanation": "Yes — 'bacteria' is the standard word everywhere; in casual American speech people also say 'germs', and many treat 'bacteria' as singular, though careful usage keeps it plural.",
           "evidence": [
-            "美国媒体健康报道的常词 harmful bacteria",
-            "美式发音中 -teria 读 /ˈtɪriə/，带清晰的 r 音"
+            "Formal and scientific writing uses 'bacterium' for one and 'bacteria' for more than one.",
+            "Casual speech often says 'a bacteria', which editors and scientists consider an error.",
+            "Food-safety messages warn that 'bacteria grow fastest between 40°F and 140°F' (the danger zone)."
           ]
         },
+        "terms": [
+          {
+            "term": "bacteria",
+            "chinese": "细菌",
+            "ipa": "/bækˈtɪriə/",
+            "originalMeaning": "Microscopic single-celled organisms found almost everywhere; some cause disease or food spoilage, while many are harmless or helpful. Plural of 'bacterium'.",
+            "synonyms": [
+              "germs",
+              "microbes",
+              "microorganisms",
+              "bugs"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bacteria multiply quickly in food left out on the counter.",
+              "Yogurt contains live bacteria that are good for digestion."
+            ],
+            "historicalEvolution": "Modern Latin plural of bacterium, from Greek bakterion 'small staff, rod', because the first ones seen under the microscope were rod-shaped. The term was coined in German science in the 1830s and appeared in English in the 1840s."
+          },
+          {
+            "term": "harmful bacteria",
+            "chinese": "有害细菌",
+            "ipa": "/ˌhɑrmfəl bækˈtɪriə/",
+            "originalMeaning": "Bacteria that can cause illness or food poisoning, such as Salmonella, Listeria or E. coli; the usual phrasing in food-safety messages.",
+            "synonyms": [
+              "pathogens",
+              "germs",
+              "disease-causing bacteria"
+            ],
+            "antonyms": [
+              "good bacteria",
+              "beneficial bacteria",
+              "probiotics"
+            ],
+            "examples": [
+              "Cooking chicken to 165°F kills harmful bacteria.",
+              "Washing your hands before cooking keeps harmful bacteria out of the food."
+            ],
+            "historicalEvolution": "A plain descriptive phrase that became standard in 20th-century public-health and food-safety writing as germ theory became common knowledge."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bæk ˈtɪ ri ə",
-          "fastIpa": "bækˈtɪriə",
-          "notes": "重音在第二音节；开头的 bac 读 /bæk/，别读成『巴克特』一字一顿。"
+          "slowIpa": "/bæk.ˈtɪ.ri.ə/",
+          "fastIpa": "/bækˈtɪriə/",
+          "carefulSpeakerGuide": "bac-TEER-ee-a: four syllables, stress on TEER. The first syllable has the open æ of 'cat'; the k is quick before t. End with a soft schwa.",
+          "fastSpeechFeatures": [
+            "The k before t is unreleased, so 'bac-' runs into 'TEER'.",
+            "The last two syllables often merge: 'bac-TEER-ya'."
+          ],
+          "intonationAndChunking": "Stress TEER: bacTERia. In the phrase: 'HARMful bacTERia ↘'.",
+          "keyDifference": "Put the stress on TEER, not on BAC; 'BAC-te-ri-a' with the first syllable stressed sounds wrong."
         },
-        "usageNotes": "⚠️ bacteria 是复数：一个细菌是 a bacterium，一群才是 bacteria。口语里说『一种细菌』要用 a type of bacteria，别说 a bacteria。本帖 gloss 为『细菌』，单复数靠词形本身区分；食物变坏多由 bacteria 增殖引起。"
+        "grammar": {
+          "structure": "Plural noun",
+          "points": [
+            {
+              "label": "Irregular plural",
+              "excerpt": "bacteria",
+              "explanation": "Plural of 'bacterium', so it takes plural verbs: 'Bacteria grow', 'These bacteria are'. For one, say 'a bacterium' or 'a type of bacteria'; 'a bacteria' is common in speech but considered wrong. Adjective: bacterial ('bacterial infection')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a microbiology lab technician in gloves holding up a petri dish with colonies of bacteria growing on red agar, a microscope in the background, cool laboratory lighting, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/bækˈtɪriə/"
       }
     },
     {
       "id": "20",
       "word": "fungus",
       "chinese": "真菌",
-      "ipa": "ˈfʌŋɡəs",
+      "ipa": "/ˈfʌŋɡəs/",
       "image": "vocab/food-gone-bad/20.webp",
       "analysis": {
-        "sense": "A living organism that grows on damp, decaying matter — molds, mildews, and mushrooms are all fungi.",
-        "definition": "Any of a group of organisms that feed on decaying material and reproduce by spores, including the mold that grows on spoiled food.",
-        "examples": [
-          "A green fungus was growing on the old oranges.",
-          "Some fungus in the soil actually helps plants grow."
-        ],
-        "forms": [
-          "fungi",
-          "funguses"
-        ],
-        "wordFamily": [
-          {
-            "word": "fungal",
-            "pos": "adjective",
-            "chinese": "真菌的"
-          },
-          {
-            "word": "fungi",
-            "pos": "noun",
-            "chinese": "真菌（复数）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "bacteria"
-        ],
-        "history": "源自拉丁语 fungus（蘑菇），可能与希腊语 sphongos（海绵）有关——菌类吸水膨大的样子像海绵；英语用它统称霉菌、酵母与蘑菇这一大类生物。",
-        "mnemonic": "fungus 记成『会自己长的一类』：霉菌、蘑菇、酵母全是 fungus 家的人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Fungus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，科普与日常都常见；复数 fungi 读 /ˈfʌndʒaɪ/ 要特别记。"
-        },
+        "translation": "真菌；霉菌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国科普里 fungus / fungi 是标准词。",
+          "explanation": "Yes — 'fungus' is the standard word in American English, covering molds, mildews, yeasts and mushrooms; in kitchen talk Americans usually say 'mold' for the growth on food.",
           "evidence": [
-            "美国食品科普常写 a fungus grows on bread",
-            "美式读法 ˈfʌŋɡəs，重音在第一音节"
+            "Science classes and food-safety writing say mold is a type of fungus.",
+            "Americans also use it for skin infections: 'foot fungus', 'nail fungus'.",
+            "Both plurals occur: 'fungi' (more formal, scientific) and 'funguses' (informal)."
           ]
         },
+        "terms": [
+          {
+            "term": "fungus",
+            "chinese": "真菌；霉菌",
+            "ipa": "/ˈfʌŋɡəs/",
+            "originalMeaning": "Any of a large group of organisms, including molds, yeasts and mushrooms, that feed on living or decaying matter and reproduce by spores.",
+            "synonyms": [
+              "mold",
+              "mildew",
+              "mushroom",
+              "yeast"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The white fuzz on that orange is a fungus, so don't eat it.",
+              "Wear sandals in the gym shower so you don't pick up a fungus."
+            ],
+            "historicalEvolution": "From Latin fungus 'mushroom', possibly related to Greek spongos 'sponge'. It entered English in the early 16th century, and its scientific use for the whole group came with modern biology."
+          },
+          {
+            "term": "fungi",
+            "chinese": "真菌（复数）；菌类",
+            "ipa": "/ˈfʌnˌdʒaɪ/",
+            "originalMeaning": "The plural of fungus, used especially in scientific or formal writing; also the name of the biological kingdom.",
+            "synonyms": [
+              "funguses",
+              "molds",
+              "mushrooms"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Fungi break down dead leaves and return nutrients to the soil.",
+              "Some fungi produce toxins that make moldy food dangerous."
+            ],
+            "historicalEvolution": "The Latin plural of 'fungus', kept in English since the 16th century; American speakers pronounce it either /ˈfʌnˌdʒaɪ/ or /ˈfʌŋˌɡaɪ/."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfʌŋ ɡəs",
-          "fastIpa": "ˈfʌŋɡəs",
-          "notes": "重音在第一音节；gus 读 /ɡəs/，g 要发音，别学海报标音写成 q 的样子含混过去。"
+          "slowIpa": "/ˈfʌŋ.ɡəs/",
+          "fastIpa": "/ˈfʌŋɡəs/",
+          "carefulSpeakerGuide": "FUN-gus: two syllables, stress on the first, which has the short ʌ of 'cup' and ends in the velar nasal ŋ. The g is pronounced. The second syllable is a weak 'gəs'.",
+          "fastSpeechFeatures": [
+            "n becomes ŋ before g: /ˈfʌŋɡəs/, like 'fun' + 'gus' with the tongue at the back.",
+            "The second vowel is a schwa."
+          ],
+          "intonationAndChunking": "Stress the first syllable: FUNgus. In a phrase: 'NAIL fungus ↘', with stress on the first noun.",
+          "keyDifference": "Use ʌ, not u or ɑ: 'FUN-gus', not 'FOON-goose'."
         },
-        "usageNotes": "⚠️ 海报标音把 ɡ 写成 q 状字符，本卡已订正。fungus 与 bacteria 都能让食物变坏，但 fungus 是真菌（霉菌、酵母），bacteria 是细菌，两类生物不要混为一谈。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Irregular plural",
+              "excerpt": "fungus",
+              "explanation": "Plural 'fungi' (formal, scientific) or 'funguses' (informal). Countable for kinds ('a fungus that grows on bread'), uncountable for the growth ('There's fungus on the wall'). Adjective: fungal ('fungal infection')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of an orange in a fruit bowl with a patch of white and blue-green fungus spreading over its peel, neighboring fruit in soft focus, natural kitchen light from a window. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfʌŋɡəs/"
       }
     },
     {
       "id": "21",
       "word": "mildew",
       "chinese": "霉菌；霉斑",
-      "ipa": "ˈmɪlˌdu",
+      "ipa": "/ˈmɪɫdu/",
       "image": "vocab/food-gone-bad/21.webp",
       "analysis": {
-        "sense": "A thin, usually white or gray layer of mold that grows on damp surfaces, plants, and sometimes food.",
-        "definition": "A surface mold that forms pale patches in damp, warm places — on bathroom walls, stored clothes, cheese, and other food left too long.",
-        "examples": [
-          "Mildew grew on the cheese in the damp corner of the fridge.",
-          "The bathroom walls had spots of mildew near the shower."
-        ],
-        "forms": [
-          "mildews",
-          "mildewed",
-          "mildewing"
-        ],
-        "wordFamily": [
-          {
-            "word": "mildewy",
-            "pos": "adjective",
-            "chinese": "发霉的；有霉味的"
-          }
-        ],
-        "synonyms": [
-          "mold",
-          "fungus"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "mold"
-        ],
-        "history": "源自古英语 meledeaw，本义『蜜露』，原指植物叶面黏甜的分泌物，后来转指长在上面的霉层；词义从甜的分泌物滑向霉斑，是一次有趣的语义转移。",
-        "mnemonic": "mildew 记成『薄薄一层白霉』：不像 mold 那么厚重，它是贴在表面的一层灰白霉斑。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Mildew' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用；美国人说浴室、地下室墙面发霉最常用 mildew，比 mold 更具体指表面薄层霉斑。"
-        },
+        "translation": "霉；霉斑",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国家居清洁产品常写 removes mildew。",
+          "explanation": "Yes — 'mildew' is used in American English for thin, powdery mold on damp surfaces, fabrics and plants; it is common in the pair 'mold and mildew'.",
           "evidence": [
-            "美国清洁剂标签常写 mold and mildew remover",
-            "美式读法 ˈmɪlˌdu，词尾带次重音"
+            "US cleaning products advertise that they remove 'mold and mildew'.",
+            "Americans say towels or shower curtains 'smell like mildew' or are 'mildewed'.",
+            "For food, Americans usually say 'mold'; 'mildew' is mainly for bathrooms, fabrics and plants."
           ]
         },
+        "terms": [
+          {
+            "term": "mildew",
+            "chinese": "霉；霉斑",
+            "ipa": "/ˈmɪlˌdu/",
+            "originalMeaning": "A thin, often white or gray fungal growth that forms on damp surfaces, fabrics, paper and plants in warm, humid conditions.",
+            "synonyms": [
+              "mold",
+              "fungus",
+              "blight"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you leave wet towels in the gym bag, they'll smell like mildew.",
+              "Powdery mildew has covered the leaves of my zucchini plants."
+            ],
+            "historicalEvolution": "From Old English mildeaw, literally 'honeydew' (an element related to Latin mel 'honey' plus 'dew'), the sticky coating on plants. It later came to mean plant blight and then any thin mold on damp things."
+          },
+          {
+            "term": "mold and mildew",
+            "chinese": "霉菌和霉斑",
+            "ipa": "/ˌmoʊld ən ˈmɪlˌdu/",
+            "originalMeaning": "A fixed pairing for the fungal growth that forms in damp places, used constantly on American cleaning products and in home-maintenance advice.",
+            "synonyms": [
+              "mildew",
+              "fungal growth",
+              "dampness"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Run the bathroom fan after showering to prevent mold and mildew.",
+              "This spray kills mold and mildew on tile and grout."
+            ],
+            "historicalEvolution": "The pairing became standard in 20th-century American product labeling and home-care writing, joining the two everyday names for household fungi."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɪl ˌdu",
-          "fastIpa": "ˈmɪlˌdu",
-          "notes": "重音在第一音节，词尾 -dew 读 /ˌdu/ 带次重音，不要读成英式的 /djuː/。"
+          "slowIpa": "/ˈmɪl.ˌdu/",
+          "fastIpa": "/ˈmɪɫdu/",
+          "carefulSpeakerGuide": "MIL-dew: two syllables, stress on the first, which has the short ɪ of 'milk' and a dark l. The second syllable is 'doo' in American English, not British 'dyoo'.",
+          "fastSpeechFeatures": [
+            "The l before d is dark (ɫ).",
+            "Americans drop the y-glide: /du/ rather than /dju/."
+          ],
+          "intonationAndChunking": "Stress the first syllable: MILdew. In the pair: 'MOLD and MILdew ↘'.",
+          "keyDifference": "Say the second syllable 'doo' and keep the l; 'mi-dew' without l is a frequent error."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『霉』，过简：mildew 指潮湿表面那层薄薄的霉菌与霉斑，本卡 gloss 已订正。与 mold 的区别：mold 泛指霉菌且可长得厚，mildew 专指表面薄层霉斑。"
+        "grammar": {
+          "structure": "Uncountable noun; also a verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "mildew",
+              "explanation": "Normally uncountable: 'There's mildew on the curtain', not 'a mildew'. Also a regular intransitive verb: 'The books mildewed in the basement.' Adjective: mildewed or mildewy. Compound: 'powdery mildew' for the plant disease."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a white bathroom shower curtain with spots of gray-black mildew along its lower edge, droplets of water on the tub, a hand in a rubber glove starting to scrub it, soft diffused bathroom light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmɪɫdu/"
       }
     },
     {
       "id": "22",
       "word": "spore",
       "chinese": "孢子",
-      "ipa": "spɔr",
+      "ipa": "/spɔr/",
       "image": "vocab/food-gone-bad/22.webp",
       "analysis": {
-        "sense": "A tiny reproductive cell made by fungi, bacteria, and some plants, which can float through the air and grow into a new organism.",
-        "definition": "A microscopic seed-like cell released by mold and other fungi; spores survive in air and dust and start new mold growth wherever they land on food.",
-        "examples": [
-          "Mold spores float through the air and land on food.",
-          "Wipe the counter well to remove spores before they grow."
-        ],
-        "forms": [
-          "spores"
-        ],
-        "wordFamily": [
-          {
-            "word": "sporulate",
-            "pos": "verb",
-            "chinese": "产生孢子"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "pore"
-        ],
-        "history": "源自希腊语 spora（播种、种子），来自 speirein（播撒）；孢子就是真菌的『种子』，被风播撒到哪里，就在哪里生根发霉。",
-        "mnemonic": "spore 是真菌的种子（seed）：看不见地飘在空气里，落到面包上就发芽长霉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food gone bad showing the English word 'Spore' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "科普与日常健康内容里通用；过敏季节美国人常说 mold spores（霉菌孢子）。"
-        },
+        "translation": "孢子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国过敏与食品科普里 spore 是标准词。",
+          "explanation": "Yes — 'spore' is the standard term in American English, used in science, medicine and home talk about mold, especially 'mold spores'.",
           "evidence": [
-            "美国过敏预报常提 mold spore counts",
-            "美式读法 spɔr，带清晰的 r 音"
+            "Allergy reports and weather apps in the US list 'mold spore' counts.",
+            "Food-safety advice explains that mold spores spread through the air to other food.",
+            "It is technical but widely understood; there is no common everyday substitute."
           ]
         },
+        "terms": [
+          {
+            "term": "spore",
+            "chinese": "孢子",
+            "ipa": "/spɔr/",
+            "originalMeaning": "A tiny reproductive cell produced by fungi, some bacteria and some plants, which can survive harsh conditions and grow into a new organism when it lands somewhere suitable.",
+            "synonyms": [
+              "seed",
+              "germ cell",
+              "reproductive cell"
+            ],
+            "antonyms": [],
+            "examples": [
+              "One moldy strawberry releases spores that can spread to the whole box.",
+              "Ferns reproduce with spores instead of seeds."
+            ],
+            "historicalEvolution": "From Modern Latin spora, from Greek spora 'a sowing, seed', related to speirein 'to sow'. It entered English in botanical writing in the 1830s."
+          },
+          {
+            "term": "mold spores",
+            "chinese": "霉菌孢子",
+            "ipa": "/ˈmoʊld ˌspɔrz/",
+            "originalMeaning": "The microscopic airborne cells released by mold, which spread mold growth to new food or surfaces and can trigger allergies.",
+            "synonyms": [
+              "fungal spores",
+              "airborne mold"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Mold spores are everywhere in the air, but they only grow where it's damp.",
+              "Her allergies flare up in the fall when mold spores are high."
+            ],
+            "historicalEvolution": "A modern compound used in American allergy, medical and home-care writing from the 20th century, using the American spelling 'mold'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "spɔr",
-          "fastIpa": "spɔr",
-          "notes": "单音节，美式读 /spɔr/ 带 r 音，别读成英式无 r 的 /spɔː/。"
+          "slowIpa": "/spɔr/",
+          "fastIpa": "/spɔr/",
+          "carefulSpeakerGuide": "SPORE: one syllable, sounds like 'spore' and 'sport' without the t. An unaspirated p after s, the vowel ɔ, and a strong American r at the end.",
+          "fastSpeechFeatures": [
+            "After s, the p has no puff, so it sounds close to b.",
+            "The plural 'spores' ends in z: /spɔrz/."
+          ],
+          "intonationAndChunking": "In the compound, stress the first noun: 'MOLD spores ↘'.",
+          "keyDifference": "Finish with an American r; British-style 'spaw' or adding a vowel after r sounds unnatural."
         },
-        "usageNotes": "海报标音用了英式长音标记，本卡已按美式重标。spore 与 pore（毛孔）只差一个 s，拼写别混；面包发霉的源头往往就是落在上面的 spores。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "spore",
+              "explanation": "Plural 'spores', the usual form since spores occur in huge numbers: 'release spores', 'spores spread'. Common modifiers: mold spores, fungal spores, bacterial spores. Related: sporulate (formal verb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro photo of fuzzy gray-green mold on a strawberry in a plastic clamshell, a faint cloud of fine dust drifting from it in a beam of sunlight, other berries in soft focus. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/spɔr/"
       }
     }
   ]

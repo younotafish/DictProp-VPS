@@ -13,1278 +13,1922 @@
       "id": "01",
       "word": "brute",
       "chinese": "畜生",
-      "ipa": "brut",
+      "ipa": "/brut/",
       "image": "vocab/anger-words/01.webp",
       "analysis": {
-        "sense": "A cruel, violent person who behaves like an animal; also the animal itself in literary use.",
-        "definition": "A person who is cruel, rough, and violent, with no kindness or self-control; calling someone a brute compares them to a wild animal.",
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "brutal",
-            "pos": "adjective",
-            "chinese": "残暴的"
-          },
-          {
-            "word": "brutality",
-            "pos": "noun",
-            "chinese": "暴行；残暴"
-          }
-        ],
-        "synonyms": [
-          "savage",
-          "monster",
-          "beast"
-        ],
-        "antonyms": [
-          "gentleman",
-          "saint"
-        ],
-        "confusables": [
-          "brutal",
-          "brutish"
-        ],
-        "examples": [
-          "Stay away from him — he's a brute when he's drunk.",
-          "The dictator was remembered as a brute who jailed anyone who disagreed."
-        ],
-        "history": "源自拉丁语 brutus（沉重的、迟钝的），经法语进入英语，本指『没有理性的野兽』；后来转到人身上，专指粗暴残忍、行事像野兽一样的人，是英语里骂人『不是人』的经典词。",
-        "mnemonic": "brute 和 bruise 只差几个字母：被 brute 打过，就会留下 bruise（淤青）——粗暴的人制造淤青，这样记最牢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Brute' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "不是脏话，但侮辱性很强，多见于叙事和评论；日常口头吵架里美国人更常用 jerk 或 psycho。"
-        },
+        "translation": "畜生；残暴的人",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是两地都有的老牌贬义词，没有英式专有色彩。",
+          "explanation": "Yes — Americans understand and use 'brute' for a cruel, violent, or crudely physical person, though it sounds a little bookish next to everyday insults like 'animal' or 'thug'.",
           "evidence": [
-            "美国新闻和小说里形容施暴者的常用词，如 a drunken brute",
-            "美式发音为单音节 /brut/，与海报标音一致"
+            "Common in American journalism, novels, and film reviews ('a hulking brute', 'brute of a man') rather than in heated face-to-face arguments.",
+            "In speech Americans more often say 'He's an animal' or 'What a thug' for the same idea.",
+            "The adjective use 'brute force' / 'brute strength' is far more frequent in American English than the noun insult.",
+            "Shared with British English; no regional difference in meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "brute",
+            "chinese": "畜生；粗暴残忍的人",
+            "ipa": "/brut/",
+            "originalMeaning": "A person who is savagely cruel, violent, or coarse, acting with no restraint or sensitivity; also, in literary use, an animal as opposed to a human. Slightly formal or literary as an insult.",
+            "synonyms": [
+              "thug",
+              "savage",
+              "beast",
+              "animal",
+              "monster"
+            ],
+            "antonyms": [
+              "gentleman",
+              "softie"
+            ],
+            "examples": [
+              "The bouncer was a six-foot-five brute who barely said a word all night.",
+              "Only a brute would kick a dog for barking at him."
+            ],
+            "historicalEvolution": "From Latin 'brutus' (heavy, dull, stupid) via French 'brut' (rough, raw). It entered English in the 1400s as an adjective meaning 'lacking reason, animal-like'; by the 1600s the noun meant a beast and then a cruel, beastlike person."
+          },
+          {
+            "term": "brute force",
+            "chinese": "蛮力；暴力手段",
+            "ipa": "/ˌbrut ˈfɔrs/",
+            "originalMeaning": "Sheer physical strength or crude power used instead of skill, cleverness, or efficiency; in computing, trying every possibility until one works.",
+            "synonyms": [
+              "sheer strength",
+              "raw power",
+              "muscle"
+            ],
+            "antonyms": [
+              "finesse",
+              "subtlety"
+            ],
+            "examples": [
+              "They couldn't find the key, so they opened the shed with brute force and a crowbar.",
+              "A brute-force attack guesses millions of passwords until one of them works."
+            ],
+            "historicalEvolution": "Built from the old adjective sense of 'brute' (animal-like, unreasoning) plus 'force'; the phrase is recorded from the 1600s. The computing sense of exhaustive trial dates from the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "brut",
-          "fastIpa": "brut",
-          "notes": "只有一个音节；u 读长音 /u/，别读成短音。"
+          "slowIpa": "/ˈbrut/",
+          "fastIpa": "/brut/",
+          "carefulSpeakerGuide": "One syllable: BROOT. Start with a clear 'br' cluster with no vowel slipped between b and r, hold a long tense 'oo' as in 'boot', and finish with a real t.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased or glottalized before a consonant: 'brute force' sounds like /brut̚ fɔrs/.",
+            "Before a vowel the t can flap: 'a brute of a man' sounds like /ə ˈbruɾ əv ə mæn/."
+          ],
+          "intonationAndChunking": "Alone it falls: BRUTE↘. In 'a BRUTE of a MAN' both content words carry stress; in 'BRUTE FORCE' the stress is roughly even with the stronger beat on FORCE.",
+          "keyDifference": "Do not add a vowel after b ('buh-root') or after the final t ('broo-tuh'); keep it a single tight syllable ending in t."
         },
-        "usageNotes": "brute 强调『残暴、没人性』，比 jerk 重得多；形容词 brutal 更常见，如 a brutal attack。"
+        "grammar": {
+          "structure": "Countable noun (also an attributive adjective in fixed phrases like 'brute force')",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "brute",
+              "explanation": "Plural 'brutes'. Usually with an article: 'a brute', 'you brute'. The pattern 'a brute of a man / a brute of a car' emphasizes size and roughness. Related words: 'brutal' (adjective), 'brutality' (noun), 'brutish' (adjective, animal-like and crude). Before nouns it works like an adjective only in set phrases: 'brute force', 'brute strength', 'brute fact'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a dim bar at night, a huge, scowling man in a tight T-shirt shoves a smaller man against the wall while other patrons recoil; medium shot, warm low tungsten light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/brut/"
       }
     },
     {
       "id": "02",
       "word": "damn",
       "chinese": "该死",
-      "ipa": "dæm",
+      "ipa": "/dæm/",
       "image": "vocab/anger-words/02.webp",
       "analysis": {
+        "translation": "该死；见鬼",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'Damn!' is one of the most common mild swear words in American speech, used for frustration, anger, or surprise; it is casual and mildly profane, fine among friends but avoided in formal or professional settings.",
           "evidence": [
-            "美国日常口语中最常见的轻度粗口",
-            "海报 IPA 有误，damn 读 dæm，n 不发音，已订正"
-          ],
-          "explanation": "美英通用；美国口语里 damn 的使用频率极高，还派生出避讳说法 darn/dang。",
-          "status": "shared"
+            "Heard constantly in American TV, movies, and casual talk; broadcast TV usually allows it, unlike stronger profanity.",
+            "As an intensifier it can be negative ('damn traffic') or positive ('damn good coffee').",
+            "Euphemisms like 'darn' and 'dang' are used around children or by speakers who avoid swearing.",
+            "Fixed expressions such as 'I don't give a damn' and 'damn it' are core American informal English."
+          ]
         },
-        "antonyms": [],
-        "confusables": [
-          "dam"
-        ],
-        "definition": "Used to express anger or frustration; as an intensifier it can be negative (damn traffic) or positive (damn good).",
-        "examples": [
-          "Damn, I missed the bus again.",
-          "That was a damn good movie."
-        ],
-        "forms": [
-          "damned"
-        ],
-        "history": "源自拉丁语 damnare（判罪、诅咒），经古法语进入英语；本是神学词『打入地狱』，口语化后变成最常见的轻度粗口，美国人还发明了避讳版 darn。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'damn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "damn 里的 n 是哑巴：写出来吓人，读的时候不出声——记住『沉默的 n』就不会读错。",
-        "pronunciation": {
-          "fastIpa": "dæm",
-          "notes": "n 永远不发音；Damn it 常连读成 dammit。",
-          "slowIpa": "dæm"
-        },
-        "register": {
-          "explanation": "轻度粗口：朋友间日常可用，但在职场、课堂和长辈面前要避免，可用 darn 或 dang 代替。",
-          "level": "粗俗"
-        },
-        "sense": "A mild swear word expressing anger, frustration, or (in praise) strong impression: 'damn good'.",
-        "synonyms": [
-          "darn",
-          "goddamn",
-          "shoot"
-        ],
-        "usageNotes": "damn 作加强词时褒贬看后面：damn good 是夸，damn right 是『说得太对了』；在美国职场里对客户和上级绝不能用。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "诅咒；下地狱",
-            "pos": "noun",
-            "word": "damnation"
+            "term": "damn",
+            "chinese": "该死；见鬼（表示恼怒、惊讶）",
+            "ipa": "/dæm/",
+            "originalMeaning": "An exclamation of anger, annoyance, or surprise; also an intensifying adjective or adverb meaning 'cursed' or 'very'. Literally, to condemn someone to eternal punishment. Mildly profane and informal.",
+            "synonyms": [
+              "darn",
+              "dang",
+              "shoot",
+              "dammit"
+            ],
+            "antonyms": [
+              "thank God",
+              "phew"
+            ],
+            "examples": [
+              "Damn, I left my phone charger at the hotel.",
+              "That was a damn good burger for an airport restaurant."
+            ],
+            "historicalEvolution": "From Old French 'dam(p)ner', from Latin 'damnare' (to condemn, to inflict a penalty). It meant 'to condemn' in Middle English and took on the theological sense 'condemn to hell'; its use as an oath grew from the 1500s, and as a casual intensifier by the 1700s."
+          },
+          {
+            "term": "damn it",
+            "chinese": "该死；可恶",
+            "ipa": "/ˈdæm ɪt/",
+            "originalMeaning": "An exclamation of sudden anger or frustration, often when something goes wrong; also spelled 'dammit'. Mildly profane.",
+            "synonyms": [
+              "dammit",
+              "darn it",
+              "shoot",
+              "crap"
+            ],
+            "antonyms": [
+              "yes!",
+              "nice"
+            ],
+            "examples": [
+              "Damn it, the printer jammed again right before my meeting.",
+              "He missed the last train and muttered, 'Damn it,' under his breath."
+            ],
+            "historicalEvolution": "A shortened oath along the lines of 'God damn it', calling down condemnation on the thing that caused trouble; the clipped form became standard in the 19th and 20th centuries."
+          },
+          {
+            "term": "not give a damn",
+            "chinese": "毫不在乎",
+            "ipa": "/nɑt ˈɡɪv ə ˈdæm/",
+            "originalMeaning": "To not care at all about something or someone; blunt and mildly profane. Usually 'I don't give a damn (about/what…)'.",
+            "synonyms": [
+              "not care at all",
+              "couldn't care less",
+              "not give a hoot"
+            ],
+            "antonyms": [
+              "care deeply",
+              "be invested in"
+            ],
+            "examples": [
+              "Honestly, I don't give a damn what the neighbors think of our lawn.",
+              "She didn't give a damn about the dress code and wore sneakers to the gala."
+            ],
+            "historicalEvolution": "Here 'damn' is used as a noun meaning something worthless; 'not worth a damn' is recorded from the 18th century. The line 'Frankly, my dear, I don't give a damn' from Gone with the Wind (1939) made the phrase famous in America."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdæm/",
+          "fastIpa": "/dæm/",
+          "carefulSpeakerGuide": "One syllable: DAM. The n is silent. Use the open, slightly drawn-out American 'a' of 'cat', which before m often sounds almost like 'dee-am'.",
+          "fastSpeechFeatures": [
+            "In 'damn it' the m links straight into the vowel: /ˈdæmɪt/, often with a flapped or glottal final t.",
+            "The vowel is nasalized and lengthened before m: /dæ̃ːm/ in emphatic use."
+          ],
+          "intonationAndChunking": "As an exclamation it takes a sharp fall: DAMN↘. In 'a DAMN good IDEA' it carries strong stress as an intensifier; in 'I don't GIVE a DAMN' the final DAMN is the focus.",
+          "keyDifference": "Do not pronounce the n, and do not shorten the vowel to 'dem'; it is a long, open 'aa' closed by m."
+        },
+        "grammar": {
+          "structure": "Interjection; also adjective/adverb intensifier, transitive verb, and noun in fixed phrases",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "damn",
+              "explanation": "Stands alone as an exclamation ('Damn!') or with 'it' ('Damn it!'). As an intensifier it goes before an adjective or noun ('damn good', 'the damn car'); 'damned' is the more formal adjective form. As a verb: 'damn, damned, damning' ('damning evidence' means strongly incriminating). Silent n: 'damn' but 'damnation' /dæmˈneɪʃən/ pronounces it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a frustrated young man in a parking lot clutches his head while staring at a flat tire on his car, coffee cup on the roof; medium shot, overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dæm/"
       }
     },
     {
       "id": "03",
       "word": "bastard",
       "chinese": "混蛋",
-      "ipa": "ˈbæstɚd",
+      "ipa": "/ˈbæstɚd/",
       "image": "vocab/anger-words/03.webp",
       "analysis": {
-        "sense": "A strong insult for a man you think is nasty, cruel, or completely unfair.",
-        "definition": "An offensive word for an unpleasant, selfish, or cruel person, usually a man; it is one of the classic angry insults in American English.",
-        "forms": [
-          "bastards"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "jerk",
-          "scumbag",
-          "creep"
-        ],
-        "antonyms": [
-          "sweetheart",
-          "gentleman"
-        ],
-        "confusables": [
-          "bustard"
-        ],
-        "examples": [
-          "You lied to the whole team, you bastard!",
-          "The bastard never paid me back the money he owed."
-        ],
-        "history": "本义是『私生子』，源自古法语 bastard；在中世纪这是极大的身份羞辱，所以很早就转成了骂人的话，现代美国人用它时多半只是在骂对方混蛋，已经不涉及出身义，单独说时要注意场合。",
-        "mnemonic": "bastard 的词头 bas- 可以联想『卑劣』的 base（卑鄙的）：卑劣到极点的人就是 bastard——先记 base，再记这个重骂。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Bastard' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "粗俗",
-          "explanation": "强烈的骂人话，愤怒时冲口而出；对陌生人、上级或在正式场合说可能引发正面冲突，影视里常见、现实里慎用。"
-        },
+        "translation": "混蛋；王八蛋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音词尾带 r 音 /ˈbæstɚd/，海报标音多写了一个 a 且是英式无 r 读法，本卡已按美式订正。",
+          "explanation": "Yes — 'bastard' is a common strong insult in American English for a mean, cruel, or unfair person, usually a man; it is vulgar and offensive, but milder than the strongest American swear words.",
           "evidence": [
-            "美剧和好莱坞电影里愤怒对峙场景的高频骂词",
-            "美国日常口语中也作感叹性的强化说法，如 lucky bastard（带羡慕的玩笑）"
+            "Common in American movies and TV ('that lying bastard'); usually bleeped or avoided on network TV in prime time only in its harshest uses.",
+            "The literal meaning 'child born outside marriage' is now old-fashioned and offensive; the insult sense dominates.",
+            "Both British and American speakers use it; the friendly or pitying use ('lucky bastard', 'poor bastard') is more typical of British and Australian English but also heard in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "bastard",
+            "chinese": "混蛋；杂种",
+            "ipa": "/ˈbæstɚd/",
+            "originalMeaning": "An offensive word for an unpleasant, cruel, or contemptible person, usually a man. Literally, a child born to unmarried parents, a sense now dated and offensive. Vulgar.",
+            "synonyms": [
+              "jerk",
+              "son of a bitch",
+              "scumbag",
+              "creep"
+            ],
+            "antonyms": [
+              "sweetheart",
+              "saint"
+            ],
+            "examples": [
+              "Some bastard keyed my car in the grocery store parking lot.",
+              "He fired half the staff by email on Christmas Eve, the heartless bastard."
+            ],
+            "historicalEvolution": "From Old French 'bastard', probably from 'fils de bast' (child of a packsaddle, conceived on the road rather than in the marriage bed). It meant an illegitimate child from the 1200s; its use as a general term of abuse for a nasty person grew strong by the 1800s."
+          },
+          {
+            "term": "lucky bastard",
+            "chinese": "走运的家伙",
+            "ipa": "/ˈlʌki ˈbæstɚd/",
+            "originalMeaning": "A rough, half-joking way to describe someone who has had very good luck, with envy rather than real hostility. Vulgar but often friendly.",
+            "synonyms": [
+              "lucky dog",
+              "lucky devil"
+            ],
+            "antonyms": [
+              "poor guy",
+              "poor soul"
+            ],
+            "examples": [
+              "You won two tickets to the Super Bowl? You lucky bastard.",
+              "That lucky bastard found a parking spot right in front of the stadium."
+            ],
+            "historicalEvolution": "Part of a pattern in which 'bastard' loses its hostile force and simply means 'guy', as in 'poor bastard'; this softened use spread in the 20th century, especially in British and Australian English, and is common in casual American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbæs tɚd",
-          "fastIpa": "ˈbæstɚd",
-          "notes": "重音在第一音节；词尾 -tard 美式读弱化的 /tɚd/，带 r 音。"
+          "slowIpa": "/ˈbæs.tɚd/",
+          "fastIpa": "/ˈbæstɚd/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: BAS-terd. Use the open 'a' of 'cat', then an r-colored schwa in the second syllable, and end with a voiced d.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a short r-colored vowel /tɚd/; it is never 'tard' with a full 'ah'.",
+            "The final d is often unreleased in angry speech: /ˈbæstɚd̚/."
+          ],
+          "intonationAndChunking": "Heavy stress on BAS with a sharp fall: 'you BAStard↘'. In 'that LYing BAStard', both adjective and noun carry stress, with the final fall on BAS.",
+          "keyDifference": "Keep the American vowel: 'BAS' as in 'cat', not British 'BAHS', and make the second syllable a quick 'terd', not a full 'tard'."
         },
-        "usageNotes": "⚠️ 海报 IPA 误写为 ['bæastard]（多一个 a、且无 r 音），本卡订正为美式 ˈbæstɚd。bastard 偶尔也能开玩笑地说（You lucky bastard!），但只限非常熟的朋友之间。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bastard",
+              "explanation": "Plural 'bastards'. Typically with a modifier: 'a lying bastard', 'a lucky bastard', 'you bastard'. It usually refers to men; for women other insults are used. The adjective 'bastardized' (corrupted, debased version) is neutral and formal: 'a bastardized version of the recipe'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a furious woman in a parking garage points at a long fresh scratch keyed along the side of her car door; medium close shot, cool fluorescent light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbæstɚd/"
       }
     },
     {
       "id": "04",
       "word": "idiot",
       "chinese": "白痴",
-      "ipa": "ˈɪdiət",
+      "ipa": "/ˈɪdiət/",
       "image": "vocab/anger-words/04.webp",
       "analysis": {
-        "sense": "A stupid or foolish person; a strong insult for someone who has done something thoughtless.",
-        "definition": "A very stupid person, or someone who has just done something extremely foolish; one of the most common general insults in English.",
-        "forms": [
-          "idiots"
-        ],
-        "wordFamily": [
-          {
-            "word": "idiotic",
-            "pos": "adjective",
-            "chinese": "白痴般的；愚蠢的"
-          },
-          {
-            "word": "idiocy",
-            "pos": "noun",
-            "chinese": "愚蠢；白痴行为"
-          }
-        ],
-        "synonyms": [
-          "fool",
-          "moron",
-          "dummy"
-        ],
-        "antonyms": [
-          "genius",
-          "thinker"
-        ],
-        "confusables": [
-          "idiom",
-          "idiot savant"
-        ],
-        "examples": [
-          "I locked my keys in the car — I felt like a complete idiot.",
-          "Only an idiot would drive that fast on an icy road."
-        ],
-        "history": "源自希腊语 idiōtēs，本义是『普通平民、不担任公职的人』，经拉丁语 idiota（无学识的人）进入英语；因为『不懂公共事务』被引申为愚蠢，近代还曾被旧医学分类用作智力障碍的标签，这也是它今天冒犯性强的原因。",
-        "mnemonic": "idiot 和 idiom 只差一个字母结尾：一个是『白痴』、一个是『习语』——考试写错一个字母，意思就全反了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-        "register": {
-          "level": "粗俗",
-          "explanation": "强烈的侮辱词，且历史上与智力障碍标签有关；气头上朋友间偶尔脱口而出，但对陌生人、同事或孩子说都非常伤人，正式场合绝对禁用。"
-        },
+        "translation": "白痴；蠢货",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地最常见的通用骂人词之一，没有地区差异。",
+          "explanation": "Yes — 'idiot' is one of the most common everyday insults in American English for someone who has done something stupid; it is rude but not profane, so it is usable on TV and among family.",
           "evidence": [
-            "美国日常对话中 idiot 是高频通用辱骂词",
-            "影视和新闻转述里都直接用 idiot 骂愚蠢行为"
+            "Very frequent in American speech: 'What an idiot', 'I'm such an idiot', 'some idiot cut me off'.",
+            "Often aimed at oneself after a mistake, which softens it.",
+            "Its old clinical meaning has been abandoned; today it is purely an insult.",
+            "Shared across English varieties; Americans also say 'moron' and 'dumbass' (more vulgar)."
           ]
         },
+        "terms": [
+          {
+            "term": "idiot",
+            "chinese": "白痴；傻瓜",
+            "ipa": "/ˈɪdiət/",
+            "originalMeaning": "A very stupid person, or someone who has just done something thoughtless or foolish. Rude but not vulgar; formerly a clinical term for severe intellectual disability, a use now obsolete and offensive.",
+            "synonyms": [
+              "moron",
+              "fool",
+              "dummy",
+              "imbecile"
+            ],
+            "antonyms": [
+              "genius",
+              "brain"
+            ],
+            "examples": [
+              "Some idiot parked across two spaces at the gym again.",
+              "I'm such an idiot — I put the milk in the pantry and the cereal in the fridge."
+            ],
+            "historicalEvolution": "From Greek 'idiōtēs' (a private person, a layman without skill), via Latin 'idiota' (ignorant person) and Old French. In Middle English it meant an uneducated person, then a person of very low intelligence; it was a legal and medical category until the 20th century, and survives today only as an insult."
+          },
+          {
+            "term": "idiot-proof",
+            "chinese": "傻瓜式的；不会用错的",
+            "ipa": "/ˈɪdiət ˌpruf/",
+            "originalMeaning": "Designed so simply that nobody can use it wrongly or break it. Informal; 'foolproof' is the more neutral word.",
+            "synonyms": [
+              "foolproof",
+              "user-friendly",
+              "goof-proof"
+            ],
+            "antonyms": [
+              "error-prone",
+              "complicated"
+            ],
+            "examples": [
+              "The new coffee machine is idiot-proof: one button, one cup.",
+              "We tried to make the sign-up form idiot-proof, but people still typed their email wrong."
+            ],
+            "historicalEvolution": "Formed on the model of 'foolproof' (late 1800s) and 'waterproof', with the '-proof' meaning 'resistant to'; 'idiot-proof' is recorded from the mid-20th century in engineering and computing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪ di ət",
-          "fastIpa": "ˈɪdiət",
-          "notes": "重音在第一音节；中间 di 轻读，三音节别拖成『伊迪奥特』。"
+          "slowIpa": "/ˈɪd.i.ət/",
+          "fastIpa": "/ˈɪdiət/",
+          "carefulSpeakerGuide": "Three syllables, stress on the first: ID-ee-ut. The first vowel is short 'i' as in 'sit', not 'ee'; the last syllable is a weak schwa plus t.",
+          "fastSpeechFeatures": [
+            "Often squeezed toward two syllables: /ˈɪdjət/.",
+            "Before a vowel the final t may flap: 'idiot of a…' /ˈɪdiəɾ əv ə/; before a pause it is often a glottal stop."
+          ],
+          "intonationAndChunking": "In 'what an IDiot↘' the stress and fall land on ID. In 'I'm SUCH an IDiot' the focus can move to SUCH for emphasis.",
+          "keyDifference": "Start with short 'ih', not 'ee' ('EE-dee-ot' is wrong), and keep the last syllable a quick weak 'ut', not 'ot'."
         },
-        "usageNotes": "骂具体行为时美国人更常说 That was idiotic / an idiot move，比直接指着人骂 idiot 稍缓和；但本质仍是侮辱词，职场和课堂禁用。⚠️ 海报 IPA 与美式读法基本一致。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "idiot",
+              "explanation": "Plural 'idiots'. Common patterns: 'an idiot', 'what an idiot', 'some idiot (did X)', 'I felt like an idiot'. Word family: 'idiotic' (adjective, very stupid), 'idiocy' (noun). Do not use it for people with real intellectual disabilities; that use is obsolete and offensive."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man stands in a kitchen holding an open refrigerator, staring in disbelief at a box of cereal on the shelf while a milk carton sits in the pantry beside him, slapping his forehead; medium shot, morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪdiət/"
       }
     },
     {
       "id": "05",
       "word": "moron",
       "chinese": "傻瓜",
-      "ipa": "ˈmɔrɑn",
+      "ipa": "/ˈmɔrɑn/",
       "image": "vocab/anger-words/05.webp",
       "analysis": {
-        "sense": "A very stupid person; a harsh insult, stronger and ruder than fool.",
-        "definition": "A stupid person; originally a clinical label, now a common but harsh insult for someone acting with very poor judgment.",
-        "forms": [
-          "morons"
-        ],
-        "wordFamily": [
-          {
-            "word": "moronic",
-            "pos": "adjective",
-            "chinese": "蠢得离谱的"
-          }
-        ],
-        "synonyms": [
-          "idiot",
-          "imbecile",
-          "dimwit"
-        ],
-        "antonyms": [
-          "genius",
-          "brain"
-        ],
-        "confusables": [
-          "moron (Welsh surname)",
-          "moronic"
-        ],
-        "examples": [
-          "Some moron left the freezer door open all night.",
-          "The plan was so moronic that nobody took it seriously."
-        ],
-        "history": "moron 是 1910 年美国心理学家 Henry Goddard 造出来的词，借希腊语 mōros（愚钝的），用作旧智力分级里的一个等级名；等级制度废弃后，词留在了日常语言里变成骂人话，所以它和 idiot、imbecile 一样带着旧医学标签的冒犯底色。",
-        "mnemonic": "moron 里的 mor- 和 mortal 的『钝重感』无关，记画面就行：1910 年美国实验室里被钉在分级表上的标签词——来历越正式，今天骂人越扎人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-        "register": {
-          "level": "粗俗",
-          "explanation": "强烈的侮辱词，且源于旧智力障碍分级；朋友间发火时偶见，但对任何人都属于人身攻击，正式和职场场合禁用。"
-        },
+        "translation": "蠢货；傻瓜",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "虽由美国学者造词，但早已是美英通用的日常辱骂词，两地都常用。",
+          "status": "american",
+          "explanation": "Yes — 'moron' is a very common American insult for someone acting stupidly; it is harsher than 'fool' and slightly sharper than 'idiot', but not profane.",
           "evidence": [
-            "美国日常骂人话里 moron 频率很高",
-            "英美影视中都直接用 moron 骂蠢行"
+            "Coined by an American psychologist in 1910 and especially frequent in American speech and media.",
+            "Typical uses: 'You moron!', 'some moron on the highway', and the adjective 'moronic'.",
+            "Its original clinical meaning is obsolete; using it about people with disabilities is offensive."
           ]
         },
+        "terms": [
+          {
+            "term": "moron",
+            "chinese": "蠢货；笨蛋",
+            "ipa": "/ˈmɔrɑn/",
+            "originalMeaning": "A very stupid person, or someone acting with very poor judgment; a harsh but non-vulgar insult. Originally a clinical label for mild intellectual disability, a sense long abandoned.",
+            "synonyms": [
+              "idiot",
+              "imbecile",
+              "dimwit",
+              "dumbass"
+            ],
+            "antonyms": [
+              "genius",
+              "whiz"
+            ],
+            "examples": [
+              "Some moron tried to pass me on the shoulder during rush hour.",
+              "I felt like a moron when I realized the door said 'push', not 'pull'."
+            ],
+            "historicalEvolution": "Coined in 1910 by the American psychologist Henry H. Goddard from Greek 'mōros' (foolish, dull) as a technical term for a level of intellectual disability. The clinical term was dropped by mid-century, and the word survived only as a general insult."
+          },
+          {
+            "term": "moronic",
+            "chinese": "愚蠢至极的",
+            "ipa": "/məˈrɑnɪk/",
+            "originalMeaning": "Extremely stupid or foolish; used for ideas, decisions, or behavior more often than for people. Informal and harsh.",
+            "synonyms": [
+              "idiotic",
+              "asinine",
+              "brainless",
+              "dumb"
+            ],
+            "antonyms": [
+              "intelligent",
+              "smart",
+              "sensible"
+            ],
+            "examples": [
+              "Cutting the safety budget right before inspection season was a moronic decision.",
+              "The comments section was full of moronic conspiracy theories."
+            ],
+            "historicalEvolution": "Formed from 'moron' with the adjective suffix '-ic' soon after the noun was coined; recorded from the 1910s and now more common than the noun in writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɔ rɑn",
-          "fastIpa": "ˈmɔrɑn",
-          "notes": "重音在第一音节；美式读法第一音节是 /mɔr/ 带 r 音，别按海报的长音标法拖长。"
+          "slowIpa": "/ˈmɔr.ɑn/",
+          "fastIpa": "/ˈmɔrɑn/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: MOR-ahn. Round the lips for 'or', make a clear American r, then an open 'ah' with n. In 'moronic' the stress shifts: muh-RAH-nik.",
+          "fastSpeechFeatures": [
+            "The first syllable is r-colored: /mɔr/ with no break between o and r.",
+            "In rapid speech the second vowel may weaken slightly: /ˈmɔrən/."
+          ],
+          "intonationAndChunking": "In 'you MOron↘' the stress and fall are on MOR. In 'some MOron on the HIGHway' the stress pattern alternates, ending on HIGH.",
+          "keyDifference": "Pronounce a real American r after 'mo' and stress the first syllable; 'mo-RON' with stress on the end is wrong."
         },
-        "usageNotes": "⚠️ 海报 IPA 写成 ['mo:rɑ:n]，带长音标记，本卡按标准美式读法订正为 ˈmɔrɑn。形容词 moronic 常用来骂方案、言论：a moronic idea。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "moron",
+              "explanation": "Plural 'morons'. Used with articles and quantifiers: 'a moron', 'what a moron', 'a bunch of morons'. The adjective is 'moronic' (stress moves to the second syllable). As an insult it targets intelligence, while 'jerk' targets behavior."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: from inside a car on a busy highway, a driver throws up a hand in exasperation as another car swerves dangerously across lanes in front of him; medium shot over the driver's shoulder, bright afternoon daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɔrɑn/"
       }
     },
     {
       "id": "06",
       "word": "fool",
       "chinese": "蠢人",
-      "ipa": "fuːl",
+      "ipa": "/fuɫ/",
       "image": "vocab/anger-words/06.webp",
       "analysis": {
-        "sense": "A person who acts unwisely or is easily tricked; also a verb meaning to trick someone.",
-        "definition": "Someone who behaves in a silly or unwise way, or who is easily deceived; as a verb, to fool someone is to trick them.",
-        "forms": [
-          "fools",
-          "fooled",
-          "fooling"
-        ],
-        "wordFamily": [
-          {
-            "word": "foolish",
-            "pos": "adjective",
-            "chinese": "愚蠢的"
-          },
-          {
-            "word": "foolproof",
-            "pos": "adjective",
-            "chinese": "万无一失的；傻瓜也不会用错的"
-          }
-        ],
-        "synonyms": [
-          "idiot",
-          "simpleton",
-          "dummy"
-        ],
-        "antonyms": [
-          "sage",
-          "wise person"
-        ],
-        "confusables": [
-          "full",
-          "foul"
-        ],
-        "examples": [
-          "Don't make a fool of yourself in front of everyone.",
-          "He fooled me into thinking the meeting was canceled."
-        ],
-        "history": "源自拉丁语 follis（风箱、皮囊），经古法语 fol 进入英语——脑袋像空皮囊一样空空的，就是 fool 最早的画面；中世纪宫廷里还有专职的 fool（弄臣），靠装傻逗乐，所以这个词天然带一点戏谑色彩。",
-        "mnemonic": "fool 的画面是宫廷小丑：帽子叮当响、专门出洋相——记住那个装傻逗乐的人，fool 就不会忘。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最温和的『傻瓜』类词之一，语气可轻可重；April Fool 是愚人节固定说法，make a fool of yourself 是高频搭配。"
-        },
+        "translation": "蠢人；傻瓜",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，从日常口语到谚语（A fool and his money are soon parted）两地都在用。",
+          "explanation": "Yes — 'fool' is fully natural in American English, but as an insult it sounds milder and somewhat old-fashioned compared with 'idiot' or 'moron'; it is very common in fixed phrases and as a verb ('fool someone').",
           "evidence": [
-            "April Fools' Day 是美英共同的节日说法",
-            "美国口语里 Don't fool around 高频出现"
+            "Phrases like 'make a fool of yourself', 'don't be a fool', and 'April Fools' Day' are everyday American English.",
+            "The verb is extremely common: 'You can't fool me', 'Who are you trying to fool?'.",
+            "As a direct insult ('You fool!') it can sound theatrical or dated; in some African American English it survives as an everyday term ('that fool')."
           ]
         },
+        "terms": [
+          {
+            "term": "fool",
+            "chinese": "蠢人；傻瓜",
+            "ipa": "/ful/",
+            "originalMeaning": "A person who acts unwisely or lacks good sense, or who is easily tricked. As a verb, to deceive or trick someone. Milder than 'idiot' as an insult.",
+            "synonyms": [
+              "idiot",
+              "dope",
+              "sucker",
+              "dupe"
+            ],
+            "antonyms": [
+              "sage",
+              "wise person"
+            ],
+            "examples": [
+              "Only a fool would hike that trail in flip-flops.",
+              "The fake reviews didn't fool anyone who read them closely."
+            ],
+            "historicalEvolution": "From Old French 'fol' (madman, jester), from Latin 'follis' (bellows, windbag), probably mocking an empty-headed person full of air. In medieval times it also meant a court jester; the verb 'to fool' (to trick) appeared in the 1500s."
+          },
+          {
+            "term": "make a fool of yourself",
+            "chinese": "出洋相；出丑",
+            "ipa": "/ˈmeɪk ə ˈful əv jɚˈsɛlf/",
+            "originalMeaning": "To behave in a way that makes you look silly or embarrassing in front of others.",
+            "synonyms": [
+              "embarrass yourself",
+              "look ridiculous",
+              "make a spectacle of yourself"
+            ],
+            "antonyms": [
+              "keep your dignity",
+              "save face"
+            ],
+            "examples": [
+              "I made a fool of myself trying to dance salsa at my cousin's wedding.",
+              "Don't make a fool of yourself by arguing with the referee on camera."
+            ],
+            "historicalEvolution": "'Make a fool of' (someone) has meant 'to make someone look foolish or deceive them' since the 1600s; the reflexive form for embarrassing oneself became common in the 1800s."
+          },
+          {
+            "term": "fool around",
+            "chinese": "胡闹；鬼混",
+            "ipa": "/ˌful əˈraʊnd/",
+            "originalMeaning": "To behave in a silly, playful, or unserious way, or to waste time; informally, also to have a casual sexual relationship, often an affair.",
+            "synonyms": [
+              "goof off",
+              "mess around",
+              "horse around"
+            ],
+            "antonyms": [
+              "get serious",
+              "buckle down"
+            ],
+            "examples": [
+              "Stop fooling around and finish your homework before dinner.",
+              "The kids were fooling around in the pool when the lifeguard blew his whistle."
+            ],
+            "historicalEvolution": "An American phrasal verb from the 19th century built on 'fool' in the sense 'act like a fool'; the sexual sense developed in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "f uː l",
-          "fastIpa": "fuːl",
-          "notes": "只有一个音节；uː 是长音，和 food 的 oo 一样，别读成短音的『富尔』。"
+          "slowIpa": "/ˈful/",
+          "fastIpa": "/fuɫ/",
+          "carefulSpeakerGuide": "One syllable: FOOL. Long tense 'oo' as in 'food', then a dark l made with the back of the tongue raised; keep the l at the end.",
+          "fastSpeechFeatures": [
+            "Final l is dark: /fuɫ/, often sounding almost like 'foo-wl'.",
+            "In 'fool around' the l links to the next vowel: /fu.lə.ˈraʊnd/."
+          ],
+          "intonationAndChunking": "In 'don't be a FOOL↘' the fall lands on FOOL. In 'make a FOOL of yourSELF' the main stress is on FOOL with a secondary beat on SELF.",
+          "keyDifference": "Keep the vowel long ('fool', not 'full') and do not drop or replace the final l; a missing l turns it into 'foo'."
         },
-        "usageNotes": "fool 作动词是『愚弄』：You fooled me! 是『你骗到我了』，带玩笑语气；fool around 是鬼混/瞎闹，别按字面理解。"
+        "grammar": {
+          "structure": "Countable noun; also transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fool",
+              "explanation": "Plural 'fools'. Patterns: 'a fool', 'what a fool', 'only a fool would…', 'make a fool of someone'. Adjective 'foolish'; 'foolproof' means impossible to get wrong."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "fool",
+              "explanation": "Transitive: 'fool someone (into doing something)': 'They fooled me into paying twice.' Forms: fool, fooled, fooling. Phrasal verbs: 'fool around' (be playful or unserious), 'fool with' (tamper with)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a wedding reception, a man in a suit attempts an awkward, flailing dance move on the dance floor while laughing guests film on their phones; medium-wide shot, warm string lights in the evening. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fuɫ/"
       }
     },
     {
       "id": "07",
       "word": "jerk",
       "chinese": "混蛋",
-      "ipa": "dʒɝk",
+      "ipa": "/dʒɝk/",
       "image": "vocab/anger-words/07.webp",
       "analysis": {
-        "sense": "A rude, selfish, or annoying person; the go-to American insult for bad behavior rather than low intelligence.",
-        "definition": "An unlikable person who behaves rudely or selfishly; in American English it criticizes how someone acts, not how smart they are.",
-        "forms": [
-          "jerks"
-        ],
-        "wordFamily": [
-          {
-            "word": "jerky",
-            "pos": "adjective",
-            "chinese": "一顿一顿的；抽动的（与骂人义无关）"
-          }
-        ],
-        "synonyms": [
-          "creep",
-          "jerk-off (vulgar)",
-          "brat"
-        ],
-        "antonyms": [
-          "gentleman",
-          "sweetheart"
-        ],
-        "confusables": [
-          "jerk (sudden pull)",
-          "beef jerky"
-        ],
-        "examples": [
-          "He cut in line and laughed about it — what a jerk.",
-          "Stop being a jerk and just apologize to her."
-        ],
-        "history": "jerk 本义是『猛地一拉、急抽』，来自动作词；20 世纪美国俚语先拿它指无足轻重的小人物，后来固定为『讨人厌的混蛋』——骂的是人品和行为，不是智商，这是它和 idiot 一类词最大的分工。",
-        "mnemonic": "jerk 原本是『猛拽一下』：混蛋就是那种突然拽你一下、把气氛弄坏的人——动作感就是记忆点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation printed beneath it.",
-        "register": {
-          "level": "粗俗",
-          "explanation": "美式日常高频骂人词，强度中等：朋友间半开玩笑可用，对同事、上司或陌生人说就是明确的人身攻击，职场慎用。"
-        },
+        "translation": "混蛋；讨厌鬼",
         "americanEnglish": {
           "status": "american",
-          "explanation": "指『讨厌的人』是典型的美式用法，美国口语里骂行为差的人第一时间想到的就是 jerk。",
+          "explanation": "Yes — 'jerk' is the go-to everyday American insult for someone rude, selfish, or inconsiderate; it criticizes behavior rather than intelligence and is mild enough for the workplace or family conversations.",
           "evidence": [
-            "美国人骂插队、抢功劳的人最常用 jerk",
-            "美剧里 What a jerk! 是标志性台词"
+            "Extremely frequent in American speech: 'Don't be a jerk', 'He's kind of a jerk'.",
+            "Not profane; it is the polite-company alternative to 'asshole'.",
+            "Much more American than British; British speakers tend to say 'git', 'prat', or 'idiot' instead."
           ]
         },
+        "terms": [
+          {
+            "term": "jerk",
+            "chinese": "混蛋；讨厌鬼",
+            "ipa": "/dʒɝk/",
+            "originalMeaning": "A rude, selfish, or obnoxious person; an informal, non-vulgar insult aimed at how someone treats others. Literally, a sudden sharp pull or movement.",
+            "synonyms": [
+              "creep",
+              "idiot",
+              "asshole",
+              "pig"
+            ],
+            "antonyms": [
+              "sweetheart",
+              "gentleman",
+              "nice guy"
+            ],
+            "examples": [
+              "Some jerk took my seat while I was getting a drink.",
+              "I'm sorry I was such a jerk to you yesterday — I was stressed about work."
+            ],
+            "historicalEvolution": "'Jerk' meant a sharp tug or blow from the 1500s, probably imitative of the motion. American slang used 'jerk' for a dull or contemptible person by the 1930s, possibly from 'jerkwater town' (a backwater where trains stopped to take on water); it soon became the standard mild insult."
+          },
+          {
+            "term": "jerk someone around",
+            "chinese": "耍弄某人；折腾某人",
+            "ipa": "/ˈdʒɝk ˌsʌmwʌn əˈraʊnd/",
+            "originalMeaning": "To treat someone unfairly by wasting their time, giving them false promises, or changing plans repeatedly. Informal American.",
+            "synonyms": [
+              "string along",
+              "mess with",
+              "give someone the runaround"
+            ],
+            "antonyms": [
+              "be straight with",
+              "level with"
+            ],
+            "examples": [
+              "The landlord kept jerking us around about when the repairs would be done.",
+              "Stop jerking me around and tell me whether I got the job."
+            ],
+            "historicalEvolution": "An American phrasal verb from the mid-20th century, built on the literal 'jerk' (pull sharply), suggesting someone being yanked back and forth."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dʒ ɝ k",
-          "fastIpa": "dʒɝk",
-          "notes": "只有一个音节；中间是儿化元音 /ɝ/，带 r 音，别按海报的英式写法读成不带 r 的长音。"
+          "slowIpa": "/ˈdʒɝk/",
+          "fastIpa": "/dʒɝk/",
+          "carefulSpeakerGuide": "One syllable: JERK. Start with the 'j' of 'judge', then the stressed r-colored vowel of 'bird' with the tongue bunched, and finish with a clear k.",
+          "fastSpeechFeatures": [
+            "Final k is often unreleased: 'such a jerk' /sʌtʃ ə dʒɝk̚/.",
+            "'a jerk' links smoothly: /əˈdʒɝk/."
+          ],
+          "intonationAndChunking": "In 'don't be a JERK↘' the fall lands on JERK. In 'he's KIND of a jerk' the stress moves to KIND, which softens the insult.",
+          "keyDifference": "Make the vowel a full r-colored 'er' as in 'her', not 'jek' or 'jar-k'."
         },
-        "usageNotes": "⚠️ 海报 IPA 写成 [dʒə:rk]，偏英式标法，本卡按美式儿化音订正为 dʒɝk。jerk 还可指牛肉干（beef jerky）和猛拉动作，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun; also regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "jerk",
+              "explanation": "Plural 'jerks'. Patterns: 'a jerk', 'such a jerk', 'kind of a jerk', 'be a jerk to someone'. As a verb (jerk, jerked, jerking) it means to pull sharply ('She jerked the door open'); 'jerk someone around' means to treat them unfairly. 'Knee-jerk reaction' means an automatic, unthinking response."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a crowded coffee shop, a man in a suit cuts in front of a line of waiting customers while a woman behind him stares at him in disbelief; medium shot, natural daylight through windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒɝk/"
       }
     },
     {
       "id": "08",
       "word": "asshole",
       "chinese": "混蛋",
-      "ipa": "ˈæshoʊl",
+      "ipa": "/ˈæsoʊɫ/",
       "image": "vocab/anger-words/08.webp",
       "analysis": {
-        "sense": "A very rude, mean, or selfish person; one of the strongest everyday insults in American English.",
-        "definition": "A vulgar insult for a person who is deliberately mean, arrogant, or inconsiderate; in American English it targets bad character, not intelligence.",
-        "forms": [
-          "assholes"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "jerk",
-          "scumbag",
-          "bastard"
-        ],
-        "antonyms": [
-          "sweetheart",
-          "decent person"
-        ],
-        "confusables": [
-          "asswhole（错误拼写）"
-        ],
-        "examples": [
-          "He cut in line and laughed about it — what an asshole.",
-          "My old boss was an asshole to everyone on the team."
-        ],
-        "history": "由 ass（屁股；驴）加 hole（洞）组成的复合词，字面指身体部位，20 世纪中叶在美国口语里固定为骂人话，专指人品恶劣、待人刻薄的人；它走红靠的正是美式口语，美式拼写 asshole 也与英式 arsehole 分道扬镳。",
-        "mnemonic": "asshole = ass（驴/屁股）+ hole（洞）：把最难听的两个画面拼在一起，就是这个词的强度——拼写本身就是记忆点，美式写 ass 不写 arse。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Asshole' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "粗俗",
-          "explanation": "真正的脏话级别：愤怒时杀伤力强，绝不能对上级、客户、长辈使用；朋友间玩笑也要看关系。"
-        },
+        "translation": "混蛋；王八蛋",
         "americanEnglish": {
           "status": "american",
-          "explanation": "词形和拼写都是美式：美国人写 asshole、读 /ˈæshoʊl/；英国对应词是 arsehole，本卡收美式形。",
+          "explanation": "Yes — 'asshole' is the standard strong American insult for a person who is deliberately mean, arrogant, or inconsiderate; it is vulgar, so it is avoided at work, in front of children, and on broadcast TV.",
           "evidence": [
-            "美国日常吵架和影视对白里的高频脏话",
-            "海报标音 ['axshool] 系乱码式误写，已按美式读法订正"
+            "The American spelling; British English uses 'arsehole' and pronounces it differently.",
+            "It targets character and behavior (selfish, nasty), not intelligence; the mild equivalent is 'jerk'.",
+            "Bleeped on network television but very common in movies, cable TV, and casual speech."
           ]
         },
+        "terms": [
+          {
+            "term": "asshole",
+            "chinese": "混蛋；王八蛋",
+            "ipa": "/ˈæsˌhoʊl/",
+            "originalMeaning": "A vulgar insult for a person who is deliberately mean, arrogant, selfish, or inconsiderate. Literally, the anus. Strongly offensive; a much ruder version of 'jerk'.",
+            "synonyms": [
+              "jerk",
+              "jackass",
+              "prick",
+              "bastard"
+            ],
+            "antonyms": [
+              "sweetheart",
+              "nice guy"
+            ],
+            "examples": [
+              "The guy who parked in the handicapped spot without a permit was a total asshole about it.",
+              "I was an asshole to my brother last night, so I'm going to call and apologize."
+            ],
+            "historicalEvolution": "Formed from 'ass' (American form of 'arse', the buttocks) plus 'hole'. The anatomical sense is old; the use as a term of contempt for a person spread in American slang from around the mid-20th century, notably in military speech during World War II."
+          },
+          {
+            "term": "act like an asshole",
+            "chinese": "表现得像个混蛋",
+            "ipa": "/ˈækt laɪk ən ˈæsˌhoʊl/",
+            "originalMeaning": "To behave in a rude, selfish, or obnoxious way, often temporarily; it criticizes the behavior rather than labeling the whole person. Vulgar.",
+            "synonyms": [
+              "be a jerk",
+              "act out",
+              "behave badly"
+            ],
+            "antonyms": [
+              "be decent",
+              "behave yourself"
+            ],
+            "examples": [
+              "He's usually fine, but he acts like an asshole when he's been drinking.",
+              "Stop acting like an asshole and let her finish her sentence."
+            ],
+            "historicalEvolution": "A natural combination of 'act like' plus the insult, common in American speech from the late 20th century; it lets speakers condemn conduct while leaving room for the person to change."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæs hoʊl",
-          "fastIpa": "ˈæshoʊl",
-          "notes": "重音在第一音节；hole 的 h 要发出来，o 读双元音 /oʊ/。"
+          "slowIpa": "/ˈæs.hoʊl/",
+          "fastIpa": "/ˈæsoʊɫ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: ASS-hole. Open 'a' as in 'cat', then 'hole' with the long 'oh' glide and a dark l.",
+          "fastSpeechFeatures": [
+            "The h is often weakened or dropped in fast angry speech: /ˈæsoʊɫ/.",
+            "Final l is dark, often with the 'oh' vowel sliding into it: /hoʊɫ/."
+          ],
+          "intonationAndChunking": "In 'what an ASShole↘' the stress and fall are on ASS. In 'a toTAL ASShole' both TO and ASS are strong, with the fall on ASS.",
+          "keyDifference": "Use the American 'a' as in 'cat' (not British 'ah'), and make the second syllable a full 'hole' ending in a dark l."
         },
-        "usageNotes": "⚠️ 海报 IPA 误写 ['axshool]（x、shool 均为乱写），本卡订正为 ˈæshoʊl。asshole 比 jerk 重一个量级：jerk 是『讨厌鬼』，asshole 是『人品烂』，对人当面说基本等于宣战。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "asshole",
+              "explanation": "Plural 'assholes'. Patterns: 'an asshole', 'a total/complete asshole', 'be an asshole to someone', 'act like an asshole'. Adjective (slang): 'assholish'. Written as one word in American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a busy supermarket parking lot, a man in sunglasses leans on his sports car parked across two spaces while a woman with a loaded shopping cart and a toddler glares at him; medium-wide shot, bright midday sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈæsoʊɫ/"
       }
     },
     {
       "id": "09",
       "word": "bitch",
       "chinese": "婊子",
-      "ipa": "bɪtʃ",
+      "ipa": "/bɪtʃ/",
       "image": "vocab/anger-words/09.webp",
       "analysis": {
-        "sense": "A highly offensive word for a woman, or (verb) to complain a lot; one of the most sensitive insults in American English.",
-        "definition": "An offensive term for a woman considered mean or difficult; it is also used as a verb meaning 'to complain'. Because of its history, it can start a serious fight.",
-        "forms": [
-          "bitches"
-        ],
-        "wordFamily": [
-          {
-            "word": "bitchy",
-            "pos": "adjective",
-            "chinese": "尖酸刻薄的"
-          },
-          {
-            "word": "bitching",
-            "pos": "noun/adjective",
-            "chinese": "抱怨；极好的（俚语，旧）"
-          }
-        ],
-        "synonyms": [
-          "witch（押韵的委婉替代）",
-          "shrew"
-        ],
-        "antonyms": [
-          "angel",
-          "sweetheart"
-        ],
-        "confusables": [
-          "beach",
-          "pitch"
-        ],
-        "examples": [
-          "Stop bitching about the weather and just drive.",
-          "She called her coworker a bitch behind her back."
-        ],
-        "history": "源自古英语 bicce（母狗），骂人用法有上千年历史：把女性比作母狗；20 世纪后它在美国口语里又发展出动词义『不停抱怨』和一些亚文化中的自嘲用法，但针对女性的名词义始终是最具攻击性的骂法之一。",
-        "mnemonic": "bitch 和 beach 只差一个元音：把 beach 的长音 /iː/ 压成短促的 /ɪ/，度假感立刻变骂人——发音对比就是这个词的记忆点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Bitch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "粗俗",
-          "explanation": "性别指向最强的脏话之一，对女性使用极易引发冲突；职场、学校里使用可能构成骚扰，务必慎用甚至不用。"
-        },
+        "translation": "婊子；贱人",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；动词『抱怨』义和各类派生用法在美国口语里尤其活跃，本卡按美式日常用法收录。",
+          "status": "american",
+          "explanation": "Yes — 'bitch' is a very common but highly offensive American insult, mostly for a woman seen as mean or difficult; it is one of the most charged words to use, and as a verb ('to bitch') it means to complain.",
           "evidence": [
-            "美国口语中作动词的用法非常常见，如 stop bitching",
-            "海报标音 [bth] 漏掉了元音，属明显误写，已订正为 /bɪtʃ/"
+            "Aimed at a woman, it is considered sexist and can start a serious fight; at work it can be grounds for discipline.",
+            "The verb 'bitch (about something)' (complain) and the noun phrase 'a bitch' (something very difficult: 'Parking here is a bitch') are common informal American uses.",
+            "Among some friends it is used jokingly or reclaimed, but a learner should not try this.",
+            "The literal meaning, a female dog, is still standard among dog breeders."
           ]
         },
+        "terms": [
+          {
+            "term": "bitch",
+            "chinese": "婊子；贱人",
+            "ipa": "/bɪtʃ/",
+            "originalMeaning": "A highly offensive word for a woman regarded as mean, spiteful, or difficult; also used to insult a man as weak. Literally, a female dog. Vulgar and sexist.",
+            "synonyms": [
+              "witch",
+              "shrew",
+              "harpy"
+            ],
+            "antonyms": [
+              "sweetheart",
+              "angel"
+            ],
+            "examples": [
+              "In the movie, the villain calls the heroine a bitch, and the whole theater gasps.",
+              "Our breeder said the bitch had a litter of six healthy puppies."
+            ],
+            "historicalEvolution": "From Old English 'bicce' (female dog). It has been used as a term of contempt for a woman since about the 1400s; the verb meaning 'complain' arose in American slang in the 20th century, and 'a bitch' meaning 'something difficult' dates from the early 1800s."
+          },
+          {
+            "term": "bitch about",
+            "chinese": "抱怨；发牢骚",
+            "ipa": "/ˈbɪtʃ əˌbaʊt/",
+            "originalMeaning": "To complain repeatedly and irritably about something or someone. Vulgar slang, though common among friends.",
+            "synonyms": [
+              "complain about",
+              "gripe about",
+              "whine about",
+              "moan about"
+            ],
+            "antonyms": [
+              "praise",
+              "be content with"
+            ],
+            "examples": [
+              "We spent the whole lunch bitching about the new parking policy.",
+              "Quit bitching about the weather and grab an umbrella."
+            ],
+            "historicalEvolution": "The verb 'to bitch' meaning 'to complain' appeared in American slang in the early 20th century, popularized in the military; the noun 'bitching session' or 'bitch session' followed."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bɪtʃ",
-          "fastIpa": "bɪtʃ",
-          "notes": "只有一个音节；i 读短音 /ɪ/，词尾 tch 读 /tʃ/，干脆利落。"
+          "slowIpa": "/ˈbɪtʃ/",
+          "fastIpa": "/bɪtʃ/",
+          "carefulSpeakerGuide": "One syllable: BITCH. Short lax 'i' as in 'sit', then the 'ch' of 'church'. Do not lengthen the vowel, or it becomes 'beach'.",
+          "fastSpeechFeatures": [
+            "In 'bitching about' the ch links to the vowel: /ˈbɪtʃɪŋ əˈbaʊt/, with 'about' reduced to /əˈbaʊt/.",
+            "The vowel is very short and clipped before voiceless ch."
+          ],
+          "intonationAndChunking": "As an insult it takes heavy stress and a sharp fall: BITCH↘. In 'STOP BITCHing about it' both STOP and BITCH carry stress.",
+          "keyDifference": "The short 'ih' vs long 'ee' contrast is critical: 'bitch' /bɪtʃ/ is an insult, 'beach' /bitʃ/ is the seaside. Keep the vowel short and relaxed."
         },
-        "usageNotes": "⚠️ 海报 IPA 误写 [bth]（没有元音，无法发音），本卡订正为 bɪtʃ。本卡是『认识这个词』用的：听懂别人在骂什么即可，自己开口时优先用 mean、rude 等中性词替代。"
+        "grammar": {
+          "structure": "Countable noun; also intransitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bitch",
+              "explanation": "Plural 'bitches'. Insult patterns: 'a bitch', 'such a bitch'. Idiomatic: 'something is a bitch' (very hard or unpleasant). Adjective 'bitchy' (spiteful, catty) is milder but still rude."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "bitch",
+              "explanation": "Intransitive, usually with 'about': 'bitch about the boss'. Forms: bitch, bitched, bitching. Informal and vulgar; the neutral alternatives are 'complain' and 'gripe'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two office coworkers huddle by a break-room coffee machine, one rolling her eyes and gesturing as she complains while the other nods; medium shot, soft fluorescent light, blurred office background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bɪtʃ/"
       }
     },
     {
       "id": "10",
       "word": "scumbag",
       "chinese": "人渣",
-      "ipa": "ˈskʌmbæɡ",
+      "ipa": "/ˈskʌmbæɡ/",
       "image": "vocab/anger-words/10.webp",
       "analysis": {
-        "sense": "A worthless, dishonest, or disgusting person — the word for someone who does something truly low.",
-        "definition": "A slang insult for a person who is dishonest, immoral, or disgusting in behavior; it suggests the person is the lowest of the low.",
-        "forms": [
-          "scumbags"
-        ],
-        "wordFamily": [
-          {
-            "word": "scum",
-            "pos": "noun",
-            "chinese": "渣滓；败类"
-          },
-          {
-            "word": "scummy",
-            "pos": "adjective",
-            "chinese": "卑劣的；肮脏的"
-          }
-        ],
-        "synonyms": [
-          "sleazebag",
-          "dirtbag",
-          "low-life"
-        ],
-        "antonyms": [
-          "hero",
-          "stand-up guy"
-        ],
-        "confusables": [
-          "scum",
-          "sunbag（误听）"
-        ],
-        "examples": [
-          "The scumbag sold fake tickets to a bunch of kids.",
-          "Only a scumbag would steal from his own grandmother."
-        ],
-        "history": "scum 本指液体表面那层浮渣、渣滓，源自中古荷兰语 schume（泡沫）；scumbag 是 20 世纪六七十年代在美国俚语里成型的骂法，把人比作『装满渣滓的袋子』，dirtbag、sleazebag 都是同一构词家族的成员。",
-        "mnemonic": "scum（渣滓）+ bag（袋子）：一个人整袋都是渣滓，没有一点好东西——画面越恶心，词义记得越牢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scumbag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "粗俗",
-          "explanation": "美式俚语里的重骂，语气鄙夷；不是最脏的脏话，但当面说等于彻底翻脸，正式场合禁用。"
-        },
+        "translation": "人渣；卑鄙小人",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美国俚语出身：20 世纪下半叶在美国口语中流行并定型，是典型的美式骂人新词。",
+          "explanation": "Yes — 'scumbag' is a common informal American insult for a dishonest, immoral, or despicable person; it is rude but generally not counted as profanity, so it is heard on TV and in news commentary.",
           "evidence": [
-            "美国新闻报道形容诈骗犯、劣迹者时常用 scumbag",
-            "美式口语里同家族的 dirtbag 也很常见"
+            "Frequent in American crime dramas and talk radio for criminals, con men, and cheaters.",
+            "Stronger than 'jerk' and suggests moral rottenness, not just rudeness.",
+            "Its origin (slang for a condom) is largely forgotten by most speakers."
           ]
         },
+        "terms": [
+          {
+            "term": "scumbag",
+            "chinese": "人渣；卑鄙小人",
+            "ipa": "/ˈskʌmˌbæɡ/",
+            "originalMeaning": "A despicable, dishonest, or morally disgusting person, such as a con artist or abuser. Informal and insulting; somewhat crude because of its slang origin.",
+            "synonyms": [
+              "lowlife",
+              "sleazebag",
+              "creep",
+              "dirtbag"
+            ],
+            "antonyms": [
+              "saint",
+              "upstanding citizen"
+            ],
+            "examples": [
+              "Some scumbag stole packages off every porch on our block.",
+              "The detective swore he'd put the scumbag who robbed the elderly couple behind bars."
+            ],
+            "historicalEvolution": "From 'scum' (froth or filth on a liquid; figuratively, worthless people) plus 'bag'. American slang used 'scumbag' for a condom in the mid-20th century; by the 1960s–70s it meant a contemptible person, and that sense now dominates."
+          },
+          {
+            "term": "the scum of the earth",
+            "chinese": "社会渣滓；败类",
+            "ipa": "/ðə ˈskʌm əv ði ˈɝθ/",
+            "originalMeaning": "The most worthless and despicable people imaginable; an emphatic expression of contempt.",
+            "synonyms": [
+              "lowlifes",
+              "dregs of society",
+              "vermin"
+            ],
+            "antonyms": [
+              "salt of the earth",
+              "pillars of the community"
+            ],
+            "examples": [
+              "People who scam veterans out of their benefits are the scum of the earth.",
+              "The movie's villains are portrayed as the scum of the earth, with no redeeming qualities."
+            ],
+            "historicalEvolution": "'Scum' meaning the lowest class of people dates from the 1500s. The phrase 'the scum of the earth' was famously used by the Duke of Wellington about his own soldiers in 1813 and has been a fixed expression since."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskʌm bæɡ",
-          "fastIpa": "ˈskʌmbæɡ",
-          "notes": "重音在第一音节；scum 的 u 读 /ʌ/，海报误写成 u 音，本卡已订正。"
+          "slowIpa": "/ˈskʌm.bæɡ/",
+          "fastIpa": "/ˈskʌmbæɡ/",
+          "carefulSpeakerGuide": "Two syllables, main stress on the first: SKUM-bag. 'Scum' has the short 'uh' of 'cup'; 'bag' has the open 'a' of 'cat' and a voiced g at the end.",
+          "fastSpeechFeatures": [
+            "The m and b link without a gap since both are lip sounds: /ˈskʌmbæɡ/.",
+            "Final g is often unreleased: /ˈskʌmbæɡ̚/."
+          ],
+          "intonationAndChunking": "In 'that SCUMbag↘' the stress and fall are on SCUM, with 'bag' lower. In 'the SCUM of the EARTH' the two content words get the beats, and EARTH carries the final fall.",
+          "keyDifference": "Stress the first syllable, not 'bag', and keep the 'u' short like 'cup', not 'skoom'."
         },
-        "usageNotes": "⚠️ 海报 IPA 误写 ['skumbæɡ]，scum 应读 /skʌm/。scumbag 强调『道德败坏、做事下作』，常用来骂骗子、施暴者这类做了具体坏事的人，比 jerk 严重得多。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scumbag",
+              "explanation": "Plural 'scumbags'. Written as one word. Patterns: 'a scumbag', 'some scumbag', 'a total scumbag'. Related: 'scum' (uncountable, worthless people: 'They're scum'), 'scummy' (adjective, dirty or dishonest)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a doorbell-camera-style view from a suburban porch shows a hooded man sneaking away with a delivered package while looking over his shoulder; slightly high angle, late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskʌmbæɡ/"
       }
     },
     {
       "id": "11",
       "word": "wretch",
       "chinese": "可怜虫",
-      "ipa": "rɛtʃ",
+      "ipa": "/rɛtʃ/",
       "image": "vocab/anger-words/11.webp",
       "analysis": {
-        "sense": "An unfortunate, miserable person — or a despicable one; a somewhat old-fashioned word with pity and contempt mixed together.",
-        "definition": "Someone who is very unhappy or unfortunate; it can also mean a person you despise. Modern American use is mostly humorous or literary.",
-        "forms": [
-          "wretches"
-        ],
-        "wordFamily": [
-          {
-            "word": "wretched",
-            "pos": "adjective",
-            "chinese": "可怜的；糟糕透顶的"
-          }
-        ],
-        "synonyms": [
-          "poor thing",
-          "miserable creature",
-          "scoundrel（鄙夷义时）"
-        ],
-        "antonyms": [
-          "hero",
-          "lucky one"
-        ],
-        "confusables": [
-          "retch（呕吐）",
-          "wrench（扳手）"
-        ],
-        "examples": [
-          "The poor wretch hadn't eaten in two days.",
-          "You ungrateful wretch — after all she's done for you!"
-        ],
-        "history": "源自古英语 wrecca（流亡者、被放逐的人），本义是『无家可归的可怜人』；词义里一直同时带着怜悯和轻蔑两面：可以是同情的『可怜虫』，也可以是斥责的『可恶的家伙』，语气全看上下文。",
-        "mnemonic": "wretch 的 w 不发音，和 write、wrong 一样是『沉默的 w』家族：记住这组词的共同点，wretch 的拼读一次拿下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Wretch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气偏书面和古典，现代日常口语里多半带戏谑或夸张色彩；真吵架时美国人很少用它。"
-        },
+        "translation": "可怜虫；卑鄙的家伙",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是共有古典词；现代美国口语中频率不高，多出现在叙事、影视台词和半开玩笑的语境里。",
+          "explanation": "No — Americans recognize 'wretch' but rarely say it in everyday speech; it sounds literary or old-fashioned, and today it appears mainly in older books, hymns ('a wretch like me' in 'Amazing Grace'), or humorous exaggeration.",
           "evidence": [
-            "美国文学和影视台词里常见的古典骂词",
-            "形容词 wretched 在美国口语里反而更常见，如 wretched weather"
+            "In modern speech Americans would say 'poor thing' or 'poor guy' for pity, or 'creep' or 'jerk' for contempt.",
+            "Best known to Americans from the hymn 'Amazing Grace' ('that saved a wretch like me').",
+            "The adjective 'wretched' (miserable, very bad) is more common than the noun: 'a wretched cold'."
           ]
         },
+        "terms": [
+          {
+            "term": "wretch",
+            "chinese": "可怜虫；卑鄙的人",
+            "ipa": "/rɛtʃ/",
+            "originalMeaning": "A deeply unfortunate or miserable person, or, with contempt, a despicable one. Literary or old-fashioned; in modern use often humorous.",
+            "synonyms": [
+              "poor soul",
+              "poor devil",
+              "scoundrel",
+              "villain"
+            ],
+            "antonyms": [
+              "hero",
+              "lucky dog"
+            ],
+            "examples": [
+              "The stray kitten we found under the porch was a soaked, shivering little wretch.",
+              "In the novel, the miser is a heartless wretch who evicts a widow on Christmas Eve."
+            ],
+            "historicalEvolution": "From Old English 'wrecca' (exile, outcast), related to 'wrecan' (to drive out, to avenge). An exile was unfortunate, so the word came to mean a miserable person, and by Middle English also a vile, despicable one."
+          },
+          {
+            "term": "wretched",
+            "chinese": "悲惨的；糟透的",
+            "ipa": "/ˈrɛtʃɪd/",
+            "originalMeaning": "Very unhappy or unwell, or of very poor quality; also used to express annoyance at something ('this wretched printer'). Somewhat formal.",
+            "synonyms": [
+              "miserable",
+              "awful",
+              "dreadful",
+              "pitiful"
+            ],
+            "antonyms": [
+              "cheerful",
+              "excellent",
+              "content"
+            ],
+            "examples": [
+              "I felt wretched all weekend with a fever and a sore throat.",
+              "The refugees were living in wretched conditions with no clean water."
+            ],
+            "historicalEvolution": "Formed in Middle English from 'wretch' plus the adjective ending '-ed', on the pattern of 'crooked'; that is why the ending is pronounced as a separate syllable."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɛtʃ",
-          "fastIpa": "rɛtʃ",
-          "notes": "只有一个音节；开头的 w 完全不发音，直接读 /rɛtʃ/。"
+          "slowIpa": "/ˈrɛtʃ/",
+          "fastIpa": "/rɛtʃ/",
+          "carefulSpeakerGuide": "One syllable: RETCH. The w is silent. Start with a rounded American r, use the short 'e' of 'bed', and end with 'ch'. It sounds exactly like 'retch' (to almost vomit).",
+          "fastSpeechFeatures": [
+            "Initial r is lip-rounded, so it can sound like a faint 'wr': /ʷɹɛtʃ/.",
+            "In 'wretched' the ending is a full syllable: /ˈrɛtʃɪd/, never 'retcht'."
+          ],
+          "intonationAndChunking": "In 'the poor WRETCH↘' the stress and fall are on WRETCH. In 'a WRETCH like ME' the hymn line stresses WRETCH and ME.",
+          "keyDifference": "Do not pronounce the w, and do not replace r with l: say 'retch', not 'w-retch' or 'letch'."
         },
-        "usageNotes": "⚠️ 海报 IPA 误写 [retl]（词尾乱码），本卡订正为 rɛtʃ。注意 retch（干呕）与 wretch 只差一个 w，拼写别混；wretched（糟糕透顶的）是它更实用的形容词形式。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "wretch",
+              "explanation": "Plural 'wretches'. Usually with an adjective that shows pity or contempt: 'poor wretch', 'miserable wretch', 'ungrateful wretch'. Word family: 'wretched' (adjective, two syllables), 'wretchedly', 'wretchedness'. Homophone of 'retch' (to gag)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a soaked, shivering stray kitten huddles under a wooden porch step in the rain, looking up at the camera; low close-up, gray rainy daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɛtʃ/"
       }
     },
     {
       "id": "12",
       "word": "coward",
       "chinese": "懦夫",
-      "ipa": "ˈkaʊɚd",
+      "ipa": "/ˈkaʊɚd/",
       "image": "vocab/anger-words/12.webp",
       "analysis": {
-        "sense": "A person who is too afraid to do what is right or needed; calling someone a coward attacks their courage.",
-        "definition": "Someone who lacks courage and avoids danger or responsibility out of fear; as an insult it shames a person for running away.",
-        "forms": [
-          "cowards"
-        ],
-        "wordFamily": [
-          {
-            "word": "cowardly",
-            "pos": "adjective/adverb",
-            "chinese": "胆小的；怯懦地"
-          },
-          {
-            "word": "cowardice",
-            "pos": "noun",
-            "chinese": "怯懦"
-          }
-        ],
-        "synonyms": [
-          "chicken（口语）",
-          "wimp",
-          "scaredy-cat（儿童口语）"
-        ],
-        "antonyms": [
-          "hero",
-          "braveheart"
-        ],
-        "confusables": [
-          "cowherd（牧牛人）",
-          "coward vs cowered"
-        ],
-        "examples": [
-          "He was a coward who let his friends take the blame.",
-          "Don't be a coward — tell her the truth yourself."
-        ],
-        "history": "源自古法语 coart，由 coe（尾巴）派生：像夹着尾巴逃跑的狗一样的人就是懦夫；这个『夹尾巴』的画面从中世纪一直活到现在，coward 也成了英语里质疑一个人勇气时最直接的词。",
-        "mnemonic": "coward 里藏着 cow（牛）：想象一头吓得夹着尾巴逃跑的 cow——胆小鬼的画面一下就立住了（词源里确实是『尾巴』的意象）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Coward' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "不是脏话，但直接质疑对方的勇气，挑衅意味强；在美国文化里对男性说 coward 尤其伤自尊。"
-        },
+        "translation": "懦夫；胆小鬼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美式发音词尾带 r 音 /ˈkaʊɚd/，海报标音系乱码误写，本卡已订正。",
+          "explanation": "Yes — 'coward' is the standard American word for someone who lacks courage, and calling someone a coward is a serious insult; it is natural in both everyday and formal English.",
           "evidence": [
-            "美国日常口语和影视里质疑勇气的标准词",
-            "口语里更轻松的同义说法是 chicken，如 Don't be such a chicken"
+            "Common in American political and news commentary: 'a cowardly attack', 'too cowardly to say it to my face'.",
+            "Everyday insults with similar meaning include 'chicken' and 'wimp', which are more casual.",
+            "Shared across English varieties with no difference in meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "coward",
+            "chinese": "懦夫；胆小鬼",
+            "ipa": "/ˈkaʊɚd/",
+            "originalMeaning": "A person who lacks courage and avoids danger, difficulty, or responsibility out of fear, especially when they should act. A serious insult.",
+            "synonyms": [
+              "chicken",
+              "wimp",
+              "scaredy-cat",
+              "weakling"
+            ],
+            "antonyms": [
+              "hero",
+              "brave person"
+            ],
+            "examples": [
+              "He broke up with her by text because he was too much of a coward to call.",
+              "Don't be a coward — tell your boss the deadline isn't realistic."
+            ],
+            "historicalEvolution": "From Old French 'couard', from 'coue' (tail) plus the pejorative suffix '-ard', probably picturing a frightened animal with its tail between its legs. It entered English around 1300."
+          },
+          {
+            "term": "cowardly",
+            "chinese": "懦弱的；卑怯的",
+            "ipa": "/ˈkaʊɚdli/",
+            "originalMeaning": "Lacking courage, or done in a way that avoids facing someone directly; often used for attacks on defenseless people.",
+            "synonyms": [
+              "spineless",
+              "gutless",
+              "craven",
+              "chicken"
+            ],
+            "antonyms": [
+              "brave",
+              "courageous",
+              "bold"
+            ],
+            "examples": [
+              "Posting anonymous threats online is a cowardly thing to do.",
+              "The mayor condemned the cowardly attack on the night-shift workers."
+            ],
+            "historicalEvolution": "Formed from 'coward' plus '-ly' in the 1500s; it is an adjective even though it ends in '-ly', which often confuses learners."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkaʊ ɚd",
-          "fastIpa": "ˈkaʊɚd",
-          "notes": "重音在第一音节；cow 读双元音 /aʊ/，词尾 -ard 读弱化的 /ɚd/。"
+          "slowIpa": "/ˈkaʊ.ɚd/",
+          "fastIpa": "/ˈkaʊɚd/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: COW-erd. 'Cow' with the 'ow' glide of 'now', then a weak r-colored schwa and a d. It sounds the same as 'cowered'.",
+          "fastSpeechFeatures": [
+            "Often compressed toward one syllable: /kaʊrd/.",
+            "The final d is often unreleased: /ˈkaʊɚd̚/."
+          ],
+          "intonationAndChunking": "In 'you COWard↘' the stress and fall are on COW. In 'too much of a COWard to CALL' both COW and CALL carry stress.",
+          "keyDifference": "Make the second syllable a weak 'erd' with a real American r; do not say 'cow-ARD' with a full stressed second vowel."
         },
-        "usageNotes": "⚠️ 海报 IPA 误写 ['kaɡard]（混入了 g 音），本卡订正为 ˈkaʊɚd。日常口语里想语气轻一点，可以用 chicken 或 scared；coward 留给真正严肃的指责。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "coward",
+              "explanation": "Plural 'cowards'. Patterns: 'a coward', 'too much of a coward to (do something)', 'call someone a coward'. Word family: 'cowardly' (adjective, not adverb), 'cowardice' /ˈkaʊɚdɪs/ (noun: 'an act of cowardice'). Not related to 'cower' in origin, though they sound alike."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man hides behind a hallway corner, peeking out nervously as an angry coworker searches the office for him; medium shot, cool office lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkaʊɚd/"
       }
     },
     {
       "id": "13",
       "word": "snob",
       "chinese": "势利眼",
-      "ipa": "snɑb",
+      "ipa": "/snɑb/",
       "image": "vocab/anger-words/13.webp",
       "analysis": {
-        "sense": "A person who looks down on others they think are poorer, less educated, or lower in status.",
-        "definition": "Someone who respects only people with money, status, or 'good taste' and treats everyone else as beneath them.",
-        "forms": [
-          "snobs"
-        ],
-        "wordFamily": [
-          {
-            "word": "snobbish",
-            "pos": "adjective",
-            "chinese": "势利的"
-          },
-          {
-            "word": "snobbery",
-            "pos": "noun",
-            "chinese": "势利行为"
-          }
-        ],
-        "synonyms": [
-          "elitist",
-          "name-dropper"
-        ],
-        "antonyms": [
-          "down-to-earth person"
-        ],
-        "confusables": [
-          "snub（冷落）",
-          "snob vs snobbish"
-        ],
-        "examples": [
-          "He's such a snob — he only talks to people from famous schools.",
-          "Don't be a wine snob; just drink what you like."
-        ],
-        "history": "词源有争议，一说源自剑桥大学旧时登记册上拉丁语 s.nob.（sine nobilitate，无贵族身份）的缩写，指平民学生；后来词义反转，专指『拼命仰望上层、看不起普通人』的人，19 世纪在英语里定型。",
-        "mnemonic": "snob 的故事就藏在 s.nob.（没有贵族身份）里：越是没有身份的人越装腔作势看不起人——这个反讽的出身故事就是最好的记忆钩子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Snob' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "贬义词但不粗俗，可以用在日常吐槽里（a coffee snob 甚至带点自嘲）；指着人说 snob 仍带批评意味。"
-        },
+        "translation": "势利眼；自命不凡的人",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音 o 读 /ɑ/，海报用 a 记音不准确，本卡按美式订正为 /snɑb/。",
+          "explanation": "Yes — 'snob' is the normal American word for someone who looks down on people of lower status or with less refined taste; it is common and only mildly insulting.",
           "evidence": [
-            "美国口语里可修饰任何领域，如 a music snob、a coffee snob",
-            "美式发音中 snob 与 job 押韵"
+            "Very common in compounds: 'coffee snob', 'wine snob', 'food snob', often self-applied humorously.",
+            "The adjective 'snobby' is the everyday American form; 'snobbish' and 'snooty' are also common.",
+            "Shared with British English, where class-based snobbery is a more traditional theme."
           ]
         },
+        "terms": [
+          {
+            "term": "snob",
+            "chinese": "势利眼；自命不凡的人",
+            "ipa": "/snɑb/",
+            "originalMeaning": "A person who looks down on others they consider lower in social class, wealth, education, or taste, and admires those they see as superior. Mildly insulting.",
+            "synonyms": [
+              "elitist",
+              "social climber",
+              "highbrow",
+              "snoot"
+            ],
+            "antonyms": [
+              "down-to-earth person",
+              "regular guy"
+            ],
+            "examples": [
+              "My uncle is such a snob that he won't eat at any restaurant without a sommelier.",
+              "I'll admit I'm a coffee snob — I grind my beans fresh every morning."
+            ],
+            "historicalEvolution": "Of uncertain origin. It first meant a shoemaker in the late 1700s, then a person of low status, then (by the 1830s and Thackeray's 'Book of Snobs', 1848) someone who imitates and fawns over those of higher rank and despises those below."
+          },
+          {
+            "term": "coffee snob",
+            "chinese": "咖啡讲究控",
+            "ipa": "/ˈkɔfi ˌsnɑb/",
+            "originalMeaning": "A person with very high or fussy standards about coffee who looks down on ordinary coffee; often used self-mockingly. The same pattern works with 'wine', 'food', 'music', and so on.",
+            "synonyms": [
+              "coffee connoisseur",
+              "coffee aficionado"
+            ],
+            "antonyms": [
+              "casual coffee drinker"
+            ],
+            "examples": [
+              "As a coffee snob, she refuses to drink anything from a gas station.",
+              "The café's pour-over menu is designed for coffee snobs."
+            ],
+            "historicalEvolution": "Part of a modern pattern of 'X snob' for anyone with elitist taste in one area; 'wine snob' and 'music snob' spread in the mid-20th century, and 'coffee snob' boomed with American specialty coffee culture from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "snɑb",
-          "fastIpa": "snɑb",
-          "notes": "只有一个音节；o 读 /ɑ/，不要读成英式的短 /ɒ/ 也不要读成 /æ/。"
+          "slowIpa": "/ˈsnɑb/",
+          "fastIpa": "/snɑb/",
+          "carefulSpeakerGuide": "One syllable: SNAHB. Start with 'sn' with no vowel between s and n, use the open American 'ah' of 'father', and end with a voiced b.",
+          "fastSpeechFeatures": [
+            "Final b is often unreleased: 'a snob' /ə snɑb̚/.",
+            "In 'snobby' the b links to the next vowel: /ˈsnɑbi/."
+          ],
+          "intonationAndChunking": "In 'such a SNOB↘' the fall is on SNOB. In compound 'COFFee snob' the main stress shifts to the first word.",
+          "keyDifference": "Use the American open 'ah', not British 'snob' with rounded 'o', and do not insert a vowel: 'snob', not 'sih-nob'."
         },
-        "usageNotes": "⚠️ 海报 IPA 写 [snab]，a 不是英语元音，本卡订正为 snɑb。snob 常和领域词连用（wine snob、film snob），这种用法语气较轻，甚至可以自嘲；单说人是 snob 则明确是批评势利。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "snob",
+              "explanation": "Plural 'snobs'. Often in noun compounds with stress on the first word: 'wine snob', 'grammar snob'. Word family: 'snobby' (most common adjective in American speech), 'snobbish', 'snobbery' (uncountable noun), 'snobbishness'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an upscale restaurant, a well-dressed man raises his chin and wrinkles his nose at a glass of wine a waiter has just poured, while his companion looks embarrassed; medium shot, warm candlelight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/snɑb/"
       }
     },
     {
       "id": "14",
       "word": "liar",
       "chinese": "说谎者",
-      "ipa": "ˈlaɪɚ",
+      "ipa": "/ˈlaɪɚ/",
       "image": "vocab/anger-words/14.webp",
       "analysis": {
-        "sense": "A person who tells lies — someone you cannot trust to tell the truth.",
-        "definition": "A person who habitually tells lies; liar attacks someone's honesty directly and is a serious accusation in any setting.",
-        "forms": [
-          "liars"
-        ],
-        "wordFamily": [
-          {
-            "word": "lie",
-            "pos": "verb/noun",
-            "chinese": "说谎；谎言"
-          },
-          {
-            "word": "lying",
-            "pos": "noun/adjective",
-            "chinese": "说谎（行为）"
-          }
-        ],
-        "synonyms": [
-          "fibber（小谎者，语气轻）",
-          "deceiver"
-        ],
-        "antonyms": [
-          "truth-teller",
-          "honest person"
-        ],
-        "confusables": [
-          "liar vs lyre（里拉琴）",
-          "liar vs lawyer（近音误听）"
-        ],
-        "examples": [
-          "He's a liar — don't believe a word he says.",
-          "She called him a liar to his face in front of everyone."
-        ],
-        "history": "源自古英语 leogere，由动词 leogan（说谎）派生，是英语里最古老的『说谎者』一词；一千多年来词形几乎没变，因为指控别人说谎这件事，从古至今都是最伤信任的指控之一。",
-        "mnemonic": "liar 的核心是 lie（谎言）加 -ar：满嘴 lie 的人就是 liar——注意结尾是 -ar 不是 -er，这是它最容易拼错的地方，记住『说谎者的结尾与众不同』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Liar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "不是脏话，但属于严肃指控：当面说 You're a liar 等于公开宣战，职场和法庭语境里都可能引发严重后果。"
-        },
+        "translation": "骗子；说谎的人",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美式发音词尾是儿化弱音 /ˈlaɪɚ/，海报标音用的是英式式写法，本卡已按美式订正。",
+          "explanation": "Yes — 'liar' is the plain American word for someone who tells lies; calling someone a liar to their face is a serious accusation in any setting.",
           "evidence": [
-            "美国口语里 Liar, liar, pants on fire 是儿童押韵嘲谑语",
-            "政治和新闻语境里 liar 是高频指控词"
+            "Common in American speech and political reporting, though newspapers often avoid calling politicians 'liars' outright and say 'falsely claimed' instead.",
+            "The childhood taunt 'Liar, liar, pants on fire!' is well known to Americans.",
+            "Shared across English varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "liar",
+            "chinese": "说谎的人；骗子",
+            "ipa": "/ˈlaɪɚ/",
+            "originalMeaning": "A person who tells lies, especially habitually; calling someone a liar directly attacks their honesty.",
+            "synonyms": [
+              "fibber",
+              "fraud",
+              "deceiver",
+              "bullshitter"
+            ],
+            "antonyms": [
+              "truth-teller",
+              "honest person"
+            ],
+            "examples": [
+              "He said he'd paid the rent, but the landlord called him a liar.",
+              "I don't trust her — she's a smooth liar who can look you in the eye."
+            ],
+            "historicalEvolution": "From Old English 'lēogere', from 'lēogan' (to lie). The '-ar' spelling (rather than '-er') settled in the 1500s, perhaps by analogy with 'beggar'."
+          },
+          {
+            "term": "pathological liar",
+            "chinese": "病态说谎者",
+            "ipa": "/ˌpæθəˈlɑdʒɪkəl ˈlaɪɚ/",
+            "originalMeaning": "A person who lies constantly and compulsively, often for no obvious reason; used both loosely and in a clinical sense.",
+            "synonyms": [
+              "compulsive liar",
+              "habitual liar"
+            ],
+            "antonyms": [
+              "honest person"
+            ],
+            "examples": [
+              "Her ex was a pathological liar who even lied about what he ate for lunch.",
+              "The documentary profiles a pathological liar who faked a medical degree."
+            ],
+            "historicalEvolution": "'Pathological lying' was described by German psychiatrist Anton Delbrück in 1891 and named in English in the early 1900s; 'pathological liar' is now an everyday American phrase as well as a clinical one."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlaɪ ɚ",
-          "fastIpa": "ˈlaɪɚ",
-          "notes": "重音在第一音节；li- 读双元音 /aɪ/，词尾弱化带 r 音。"
+          "slowIpa": "/ˈlaɪ.ɚ/",
+          "fastIpa": "/ˈlaɪɚ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: LIE-er. A clear light l, the 'eye' glide, then a short r-colored schwa. It sounds the same as 'lyre'.",
+          "fastSpeechFeatures": [
+            "Often smoothed toward one syllable: /laɪr/ or /laɚ/.",
+            "No consonant between the syllables; the glide links them: /ˈlaɪjɚ/."
+          ],
+          "intonationAndChunking": "In 'you're a LIar↘' the fall is on LI. In 'LIar, LIar, PANTS on FIRE' each content word takes a beat.",
+          "keyDifference": "Start with a real l (tongue tip up), not r, and finish with an American r-colored vowel, not 'lie-ah'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『骗子』，不准确：骗子更接近 cheat/con artist（骗取财物），liar 只指『说谎的人』，本卡 chinese 订正为『说谎者』，IPA 亦按美式重标为 ˈlaɪɚ。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "liar",
+              "explanation": "Plural 'liars'. Spelled with '-ar', not '-er'. Patterns: 'a liar', 'call someone a liar', 'a good/bad liar', 'a compulsive liar'. Related verb: 'lie, lied, lying' (tell untruths) — not to be confused with 'lie, lay, lain' (recline)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage boy with crossed fingers hidden behind his back insists something to his skeptical mother in a kitchen, her arms folded; medium shot from slightly behind the boy so the crossed fingers are visible, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlaɪɚ/"
       }
     },
     {
       "id": "15",
       "word": "cheat",
       "chinese": "作弊者",
-      "ipa": "tʃit",
+      "ipa": "/tʃit/",
       "image": "vocab/anger-words/15.webp",
       "analysis": {
-        "sense": "A person who cheats — who breaks the rules in a game, exam, or relationship to gain an unfair advantage.",
-        "definition": "As a noun, a person who acts dishonestly to win or gain something; as a verb, to break rules or be unfaithful in a relationship.",
-        "forms": [
-          "cheats"
-        ],
-        "wordFamily": [
-          {
-            "word": "cheater",
-            "pos": "noun",
-            "chinese": "作弊者（美式口语更常用）"
-          },
-          {
-            "word": "cheating",
-            "pos": "noun",
-            "chinese": "作弊；出轨"
-          }
-        ],
-        "synonyms": [
-          "cheater",
-          "fraud",
-          "con artist（骗财时）"
-        ],
-        "antonyms": [
-          "fair player",
-          "honest person"
-        ],
-        "confusables": [
-          "cheat vs cheap",
-          "sheet（床单，近音）"
-        ],
-        "examples": [
-          "Nobody plays cards with him anymore — he's a cheat.",
-          "She found out he was cheating on her and left."
-        ],
-        "history": "源自中古英语 cheten，与 escheat（无主财产充公）同源，本是法律词，指财产被没收；因为经手充公财产的官员常被怀疑从中渔利，cheat 逐渐沾上『不诚实』义，17 世纪后固定为『作弊（者）』。",
-        "mnemonic": "cheat 和 eat 只差一个 ch：考试时偷偷『吃』小抄的人就是 cheat——把『偷吃答案』的画面和这个词绑在一起。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cheat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性贬义词，学校、比赛、感情语境都常用；指控作弊是严肃指控，说出口前要有把握。"
-        },
+        "translation": "骗子；作弊者",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；提醒一句：指『作弊的人』时美国口语更常说 cheater，cheat 作名词指人在美式日常对话里稍少，但完全能懂、考试作弊语境里很常见。",
+          "explanation": "Yes — 'cheat' as a noun for a dishonest person is understood in American English, but Americans more often say 'cheater', especially for someone unfaithful in a relationship or someone who cheats at games and exams; the verb 'cheat' is extremely common.",
           "evidence": [
-            "美国校园语境里 cheat sheet 是合法的『小抄（备忘单）』，与作弊义要分清",
-            "美式口语里 cheat on someone 是『感情出轨』的高频说法"
+            "American speakers strongly prefer 'cheater' for the person ('He's a cheater'); 'a cheat' sounds slightly British or old-fashioned in the US.",
+            "The verb is everyday American English: 'cheat on a test', 'cheat on your wife', 'cheat at cards'.",
+            "'Cheat sheet' and 'cheat day' (a planned day off a diet) are common American compounds."
           ]
         },
+        "terms": [
+          {
+            "term": "cheat",
+            "chinese": "作弊者；骗子",
+            "ipa": "/tʃit/",
+            "originalMeaning": "A person who acts dishonestly to gain an advantage, especially by breaking rules in a game, exam, or relationship; as a verb, to act this way. Americans usually say 'cheater' for the person.",
+            "synonyms": [
+              "cheater",
+              "fraud",
+              "swindler",
+              "con artist"
+            ],
+            "antonyms": [
+              "honest player",
+              "good sport"
+            ],
+            "examples": [
+              "Nobody wants to play poker with him anymore because he's a known cheat.",
+              "Three students were caught cheating on the chemistry final."
+            ],
+            "historicalEvolution": "A shortening of 'escheat', the legal reversion of property to a lord or the crown. Officials who handled escheats had a reputation for fraud, so by the 1500s 'cheat' meant to defraud, and the noun came to mean a fraudster."
+          },
+          {
+            "term": "cheat on",
+            "chinese": "对……不忠；出轨",
+            "ipa": "/ˈtʃit ɑn/",
+            "originalMeaning": "To be sexually or romantically unfaithful to a partner; also, to act dishonestly on a test or task ('cheat on an exam').",
+            "synonyms": [
+              "be unfaithful to",
+              "two-time",
+              "step out on"
+            ],
+            "antonyms": [
+              "be faithful to",
+              "stay loyal to"
+            ],
+            "examples": [
+              "She found out her boyfriend had been cheating on her for months.",
+              "If you cheat on the quiz, you'll only hurt yourself on the final."
+            ],
+            "historicalEvolution": "The relationship sense of 'cheat on' is American in origin and dates from the 1920s–30s; it is now standard throughout English."
+          },
+          {
+            "term": "cheat sheet",
+            "chinese": "小抄；速查表",
+            "ipa": "/ˈtʃit ˌʃit/",
+            "originalMeaning": "A small piece of paper with notes hidden for cheating on a test; now usually a short reference guide summarizing key facts or commands, with no dishonesty implied.",
+            "synonyms": [
+              "crib sheet",
+              "quick reference",
+              "crib notes"
+            ],
+            "antonyms": [
+              "full manual"
+            ],
+            "examples": [
+              "The teacher found a cheat sheet tucked inside the student's calculator case.",
+              "I keep a cheat sheet of keyboard shortcuts taped next to my monitor."
+            ],
+            "historicalEvolution": "An American compound from the mid-20th century; the innocent sense of a handy summary sheet spread with computing manuals in the 1980s and 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʃit",
-          "fastIpa": "tʃit",
-          "notes": "只有一个音节；开头 ch 读 /tʃ/，海报的 tj 写法是自创记音，本卡按标准 IPA 重标。"
+          "slowIpa": "/ˈtʃit/",
+          "fastIpa": "/tʃit/",
+          "carefulSpeakerGuide": "One syllable: CHEET. 'Ch' as in 'church', a long tense 'ee', and a crisp final t. Keep the vowel long to separate it from 'chit'.",
+          "fastSpeechFeatures": [
+            "In 'cheat on' the t flaps between vowels: /ˈtʃiɾ ɑn/, sounding like 'cheedon'.",
+            "In 'cheating' the t flaps too: /ˈtʃiɾɪŋ/."
+          ],
+          "intonationAndChunking": "In 'he's a CHEAT↘' the fall lands on CHEAT. In 'she CHEATed on him' the stress is on CHEAT, with 'on him' unstressed.",
+          "keyDifference": "Use the American flap in 'cheating' and 'cheat on' (a quick d-like tap), rather than a hard t, and keep the vowel long."
         },
-        "usageNotes": "⚠️ 海报 IPA 写 [tjiːt] 为自创标音，本卡订正为 tʃit。cheat 的三个高频义要分清：考试作弊（cheat on a test）、游戏作弊（cheat in a game）、感情出轨（cheat on your partner）。"
+        "grammar": {
+          "structure": "Countable noun; also regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cheat",
+              "explanation": "Plural 'cheats'. In American English the agent noun 'cheater' is more common for a person; 'cheat' also appears in gaming for a code that gives an advantage ('a cheat code')."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "cheat",
+              "explanation": "Forms: cheat, cheated, cheating. Patterns: 'cheat at (cards, a game)', 'cheat on (a test, a partner)', 'cheat someone out of (money)': 'They cheated him out of his savings.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a quiet exam hall, a student glances down at a small folded note hidden in his palm while a teacher in the aisle behind him starts to notice; medium shot, soft daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tʃit/"
       }
     },
     {
       "id": "16",
       "word": "slob",
       "chinese": "邋遢鬼",
-      "ipa": "slɑb",
+      "ipa": "/slɑb/",
       "image": "vocab/anger-words/16.webp",
       "analysis": {
-        "sense": "A person who is messy, dirty, and lazy about their appearance or living space.",
-        "definition": "An informal word for someone who is untidy and lazy — clothes everywhere, dishes in the sink, no effort with how they look.",
-        "forms": [
-          "slobs"
-        ],
-        "wordFamily": [
-          {
-            "word": "sloppy",
-            "pos": "adjective",
-            "chinese": "邋遢的；草率的"
-          },
-          {
-            "word": "slovenly",
-            "pos": "adjective",
-            "chinese": "邋遢的（较正式）"
-          }
-        ],
-        "synonyms": [
-          "slacker",
-          "pig（邋遢义时）",
-          "mess"
-        ],
-        "antonyms": [
-          "neat freak（有洁癖的人）",
-          "tidy person"
-        ],
-        "confusables": [
-          "slab（厚板）",
-          "slob vs snob（只差一个字母，意思相反方向）"
-        ],
-        "examples": [
-          "My roommate is a total slob — his socks are everywhere.",
-          "Don't dress like a slob for the interview."
-        ],
-        "history": "源自爱尔兰语 slab（泥浆），经爱尔兰移民带进美国英语，先指泥泞之地，后转指『像陷在泥里一样邋遢懒散的人』；19 世纪末在美国口语里定型，是移民词汇融入美式英语的典型例子。",
-        "mnemonic": "slob 和 snob 只差一个字母 n：一个邋遢（slob）、一个势利（snob）——把这对『一字之差』放在一起记，两个词都不会忘。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Slob' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语吐槽词，语气中等，常用来吐槽室友、家人；对自己说 I'm such a slob 是常见的自嘲。"
-        },
+        "translation": "邋遢鬼；懒散邋遢的人",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，但词源经爱尔兰移民进入美国英语、在美式口语里扎根更深；美式发音 o 读 /ɑ/，海报用 a 记音不准确，已订正。",
+          "status": "american",
+          "explanation": "Yes — 'slob' is the everyday American word for someone messy and lazy about their appearance or living space; it is informal and mildly insulting, often used jokingly about roommates or oneself.",
           "evidence": [
-            "美国口语里吐槽室友和家人的常用词",
-            "美式发音 slob 与 job 押韵，读 /slɑb/"
+            "Common in American sitcoms and casual talk: 'Don't be such a slob', 'my slob of a roommate'.",
+            "The adjective 'slobby' and the phrasal verb 'slob around' are informal.",
+            "British speakers also use it, but it feels especially at home in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "slob",
+            "chinese": "邋遢鬼；懒散的人",
+            "ipa": "/slɑb/",
+            "originalMeaning": "A lazy, untidy person who does not care about keeping themselves or their home clean or neat. Informal and mildly insulting.",
+            "synonyms": [
+              "pig",
+              "slacker",
+              "couch potato",
+              "sloven"
+            ],
+            "antonyms": [
+              "neat freak",
+              "clean freak"
+            ],
+            "examples": [
+              "My roommate is a total slob — there are pizza boxes all over the living room.",
+              "I'm a bit of a slob on weekends: sweatpants, no shaving, video games all day."
+            ],
+            "historicalEvolution": "From Irish 'slab' (mud, mire), probably via Anglo-Irish; in the 1700s it meant mud, and by the 1860s a clumsy, slovenly person. It became especially common in American slang in the 20th century."
+          },
+          {
+            "term": "slob around",
+            "chinese": "懒洋洋地闲荡",
+            "ipa": "/ˌslɑb əˈraʊnd/",
+            "originalMeaning": "To spend time lazily and sloppily, doing nothing productive and not bothering about appearance. Informal.",
+            "synonyms": [
+              "lounge around",
+              "veg out",
+              "laze around"
+            ],
+            "antonyms": [
+              "get busy",
+              "spruce up"
+            ],
+            "examples": [
+              "I just want to slob around the house in my pajamas this Sunday.",
+              "He slobbed around all summer instead of looking for a job."
+            ],
+            "historicalEvolution": "A 20th-century phrasal verb formed from the noun 'slob' plus 'around', on the pattern of 'lounge around' and 'mess around'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "slɑb",
-          "fastIpa": "slɑb",
-          "notes": "只有一个音节；o 读 /ɑ/，不要读成 /æ/。"
+          "slowIpa": "/ˈslɑb/",
+          "fastIpa": "/slɑb/",
+          "carefulSpeakerGuide": "One syllable: SLAHB. Begin with 'sl' with no vowel inserted, use the American open 'ah' of 'father', and close with a voiced b.",
+          "fastSpeechFeatures": [
+            "In 'slob around' the b links to the vowel: /slɑ.bə.ˈraʊnd/.",
+            "Before a consonant the b is unreleased: 'slob like' /slɑb̚ laɪk/."
+          ],
+          "intonationAndChunking": "In 'such a SLOB↘' the fall is on SLOB. In 'my SLOB of a ROOMmate' the stresses fall on SLOB and ROOM.",
+          "keyDifference": "Keep the l clear after s, not 'sr' or 'su-lob', and use the open American 'ah'."
         },
-        "usageNotes": "⚠️ 海报 IPA 写 [slab]，a 不是标准元音记号，本卡订正为 slɑb。slob 只管『邋遢懒散』，不管人品：说人是 slob 是嫌他乱，说人是 pig 则更重一层。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "slob",
+              "explanation": "Plural 'slobs'. Patterns: 'a slob', 'a total slob', 'a bit of a slob', 'my slob of a brother'. Related: 'slobby' (adjective), 'slob around' (phrasal verb). Not related to 'slobber' (to drool), though they sound similar."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in a stained T-shirt lounges on a couch surrounded by empty pizza boxes, soda cans, and piles of laundry in a messy apartment living room, eating chips; medium-wide shot, dim late-afternoon light from blinds. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/slɑb/"
       }
     },
     {
       "id": "17",
       "word": "pig",
       "chinese": "猪",
-      "ipa": "pɪɡ",
+      "ipa": "/pɪɡ/",
       "image": "vocab/anger-words/17.webp",
       "analysis": {
-        "sense": "As an insult: a greedy, dirty, or rude person who eats too much or behaves disgustingly; literally, the farm animal.",
-        "definition": "Used about a person, pig means someone greedy, messy, or disgusting in their habits; the literal animal sense is the same word.",
-        "forms": [
-          "pigs"
-        ],
-        "wordFamily": [
-          {
-            "word": "piggy",
-            "pos": "noun/adjective",
-            "chinese": "小猪；小猪存钱罐"
-          },
-          {
-            "word": "pig out",
-            "pos": "phrasal verb",
-            "chinese": "大吃特吃（口语）"
-          }
-        ],
-        "synonyms": [
-          "slob",
-          "hog（同样骂人义）"
-        ],
-        "antonyms": [
-          "clean freak"
-        ],
-        "confusables": [
-          "pig vs pick",
-          "big"
-        ],
-        "examples": [
-          "He ate the whole pizza by himself — what a pig.",
-          "Stop being a pig and clean up your side of the room."
-        ],
-        "history": "源自古英语 picg，本指小猪；把人比作猪的骂法在英语里有几百年历史，利用的是猪『贪吃、脏乱』的刻板印象；20 世纪六七十年代美国街头俚语还曾用 pigs 专指警察，那一义带有强烈的时代和政治色彩，现已少用。",
-        "mnemonic": "pig 的记忆点就是画面本身：拱食、贪吃、弄得一团糟——骂人时说的就是这三样，不用额外联想。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Pig' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "骂人时属中等强度，多用于熟人间的吐槽（贪吃、邋遢）；对陌生人说仍是明确的侮辱。"
-        },
+        "translation": "猪；贪吃邋遢的人",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [pig] 用 i 记短音 /ɪ/，本卡按标准 IPA 写为 pɪɡ，读音本身无英美差异。",
+          "explanation": "Yes — Americans use 'pig' as an insult for someone greedy, messy, gluttonous, or sexist ('a sexist pig'); it is rude but not profane. 'Pig' as slang for police is dated and offensive.",
           "evidence": [
-            "美国口语短语 pig out（大吃一顿）非常高频",
-            "美剧里吐槽贪吃室友的经典说法 What a pig"
+            "Common patterns: 'eat like a pig', 'You pig!' (to someone who took all the food), 'male chauvinist pig'.",
+            "'Pig out' (eat a lot) is everyday American slang and is playful, not insulting.",
+            "'Pigs' for police was 1960s–70s protest slang and is now hostile and dated."
           ]
         },
+        "terms": [
+          {
+            "term": "pig",
+            "chinese": "猪；贪吃或邋遢的人",
+            "ipa": "/pɪɡ/",
+            "originalMeaning": "Used of a person, someone greedy, gluttonous, dirty, or disgustingly rude, including a man who treats women with contempt. Literally, the farm animal. Rude, informal.",
+            "synonyms": [
+              "glutton",
+              "slob",
+              "hog",
+              "boor"
+            ],
+            "antonyms": [
+              "gentleman",
+              "neat freak"
+            ],
+            "examples": [
+              "Who ate all the cookies? You pig — you didn't even leave me one!",
+              "He made crude comments about the waitress, the sexist pig."
+            ],
+            "historicalEvolution": "Middle English 'pigge', of uncertain origin; at first it meant a young pig, while 'swine' was the general word. Using 'pig' for a greedy or dirty person dates from the 1500s; 'male chauvinist pig' came from the American feminist movement around 1970."
+          },
+          {
+            "term": "pig out",
+            "chinese": "大吃大喝；狼吞虎咽",
+            "ipa": "/ˌpɪɡ ˈaʊt/",
+            "originalMeaning": "To eat a very large amount of food, usually happily and without restraint. Informal American, playful rather than insulting.",
+            "synonyms": [
+              "stuff yourself",
+              "binge",
+              "gorge",
+              "chow down"
+            ],
+            "antonyms": [
+              "eat lightly",
+              "diet"
+            ],
+            "examples": [
+              "We pigged out on wings and nachos during the game.",
+              "I always pig out at Thanksgiving and regret it later."
+            ],
+            "historicalEvolution": "American slang from the late 1970s, built on the image of a pig eating greedily; it quickly became mainstream informal English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɪɡ",
-          "fastIpa": "pɪɡ",
-          "notes": "只有一个音节；i 读短音 /ɪ/，不要读成长音 /i/。"
+          "slowIpa": "/ˈpɪɡ/",
+          "fastIpa": "/pɪɡ/",
+          "carefulSpeakerGuide": "One syllable: PIG. An aspirated p (a puff of air), a short lax 'i' as in 'sit', and a voiced g at the end.",
+          "fastSpeechFeatures": [
+            "In 'pig out' the g links to the vowel: /pɪˈɡaʊt/.",
+            "Final g before a pause is often unreleased: /pɪɡ̚/."
+          ],
+          "intonationAndChunking": "As an insult: 'you PIG↘'. In 'let's PIG OUT' the stress falls more heavily on OUT, as with most phrasal verbs.",
+          "keyDifference": "Keep the final g voiced and the vowel short; 'pig' must not sound like 'pick' or 'peeg'."
         },
-        "usageNotes": "海报 gloss 只给字面义『猪』：在生气骂人的语境里，pig 指『贪吃、邋遢、讨人厌的人』，本卡 sense 已补全骂人义；另外 pig out 是地道美式短语，值得顺带记住。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pig",
+              "explanation": "Plural 'pigs'. Patterns: 'you pig', 'eat like a pig', 'a sexist pig'. Phrasal verb 'pig out (on something)'. Related: 'piggy' (childish or affectionate), 'pigheaded' (stubborn), 'pigsty' (very messy room)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a family picnic table, a man stuffs a whole slice of pizza into his mouth while holding two more, as relatives look on with disgust and amusement; medium shot, bright summer daylight in a park. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pɪɡ/"
       }
     },
     {
       "id": "18",
       "word": "rat",
       "chinese": "告密者；卑鄙小人",
-      "ipa": "ræt",
+      "ipa": "/ræt/",
       "image": "vocab/anger-words/18.webp",
       "analysis": {
-        "sense": "As an insult: a person who betrays others by telling secrets to the police or the boss; also any despicable person.",
-        "definition": "In American slang, a rat is someone who informs on others — the lowest thing you can be in prison, mafia, and street culture.",
-        "forms": [
-          "rats"
-        ],
-        "wordFamily": [
-          {
-            "word": "rat on",
-            "pos": "phrasal verb",
-            "chinese": "告密；出卖（某人）"
-          },
-          {
-            "word": "rat out",
-            "pos": "phrasal verb",
-            "chinese": "告发；揭发"
-          }
-        ],
-        "synonyms": [
-          "snitch",
-          "informer",
-          "traitor"
-        ],
-        "antonyms": [
-          "stand-up guy",
-          "loyal friend"
-        ],
-        "confusables": [
-          "rat vs rate",
-          "bat"
-        ],
-        "examples": [
-          "Nobody talks to him anymore — he's a rat who told the boss everything.",
-          "He ratted on his own friends to save himself."
-        ],
-        "history": "源自古英语 ræt，本指啮齿动物；因为老鼠与瘟疫、肮脏和背叛的意象绑定，19 世纪起在美国俚语里 rat 先指『叛徒、变节者』，20 世纪又固定出『向警方/上级告密的人』这一核心骂义，黑帮电影里出现率极高。",
-        "mnemonic": "rat 的画面是阴沟里的老鼠：偷偷摸摸、告密求生——把『老鼠=告密者』的黑帮电影画面记住，rat on 这个短语也一起拿下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Rat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "俚语骂词，在涉及忠诚的圈子里（街头、监狱、团队）分量极重；日常玩笑里说 You rat! 则多半是半开玩笑的『你个叛徒』。"
-        },
+        "translation": "告密者；卑鄙小人",
         "americanEnglish": {
           "status": "american",
-          "explanation": "『告密者』这一骂义是在美国俚语（工会、黑帮、监狱文化）里定型的，是 rat 最具美式色彩的义项，本卡重点收此义。",
+          "explanation": "Yes — in American slang 'rat' is the classic insult for someone who informs on friends to the police, a boss, or a teacher, and more generally for a disloyal, despicable person; it is informal and not profane.",
           "evidence": [
-            "美国黑帮与犯罪题材影视里 rat 是最重的指控之一",
-            "短语 rat on / rat out 是美式口语高频搭配"
+            "Central to American crime films and TV ('Nobody likes a rat'); the verb 'rat someone out' is everyday American slang.",
+            "Similar American words: 'snitch' (very common, especially among young people), 'informant' (neutral).",
+            "The broader sense 'despicable person' ('You dirty rat') is famous from 1930s gangster films but now sounds dated."
           ]
         },
+        "terms": [
+          {
+            "term": "rat",
+            "chinese": "告密者；卑鄙小人",
+            "ipa": "/ræt/",
+            "originalMeaning": "A person who betrays friends or associates, especially by informing on them to authorities; more broadly, a sneaky, disloyal, or contemptible person. Literally, the rodent. Informal.",
+            "synonyms": [
+              "snitch",
+              "informer",
+              "traitor",
+              "fink"
+            ],
+            "antonyms": [
+              "loyal friend",
+              "ally"
+            ],
+            "examples": [
+              "Somebody told the manager we left early, and I know who the rat is.",
+              "In the mob movie, the rat ends up in witness protection."
+            ],
+            "historicalEvolution": "Old English 'ræt', of uncertain origin. Because rats desert sinking ships, 'rat' meant a deserter or traitor by the 1600s; the American criminal sense of 'informer' was established by the early 1900s."
+          },
+          {
+            "term": "rat someone out",
+            "chinese": "出卖某人；告发某人",
+            "ipa": "/ˈræt ˌsʌmwʌn ˈaʊt/",
+            "originalMeaning": "To betray someone by telling an authority about their wrongdoing. Informal American; 'snitch on' is similar.",
+            "synonyms": [
+              "snitch on",
+              "tell on",
+              "turn in",
+              "inform on"
+            ],
+            "antonyms": [
+              "cover for",
+              "protect"
+            ],
+            "examples": [
+              "My little sister ratted me out for sneaking out after curfew.",
+              "He refused to rat out his partners, even for a lighter sentence."
+            ],
+            "historicalEvolution": "American slang from the 1930s onward; the particle 'out' was added in the late 20th century on the model of 'call out' and 'sell out'."
+          },
+          {
+            "term": "smell a rat",
+            "chinese": "觉得有诈；起疑心",
+            "ipa": "/ˈsmɛl ə ˈræt/",
+            "originalMeaning": "To suspect that something dishonest or wrong is going on, although you cannot yet prove it.",
+            "synonyms": [
+              "suspect foul play",
+              "sense a trick",
+              "have a hunch"
+            ],
+            "antonyms": [
+              "take at face value",
+              "trust completely"
+            ],
+            "examples": [
+              "When the seller insisted on cash only and no inspection, I smelled a rat.",
+              "The auditor smelled a rat as soon as she saw the round numbers."
+            ],
+            "historicalEvolution": "From the image of a cat or dog sensing a hidden rat; the figurative phrase is recorded from the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ræt",
-          "fastIpa": "ræt",
-          "notes": "只有一个音节；a 读 /æ/，海报误写双 r 的 [rrat]，已订正。"
+          "slowIpa": "/ˈræt/",
+          "fastIpa": "/ræt/",
+          "carefulSpeakerGuide": "One syllable: RAT. A rounded American r with the tongue tip not touching, the open 'a' of 'cat', and a final t.",
+          "fastSpeechFeatures": [
+            "In 'rat out' and 'ratted' the t flaps: /ˈræɾ aʊt/, /ˈræɾɪd/.",
+            "Final t before a consonant is often a glottal stop: 'rat bastard' /ræʔ ˈbæstɚd/."
+          ],
+          "intonationAndChunking": "In 'he's a RAT↘' the fall is on RAT. In 'she RATted me OUT' the main stress falls on OUT, with secondary stress on RAT.",
+          "keyDifference": "Do not turn r into l ('lat'); round the lips and keep the tongue tip off the roof of the mouth."
         },
-        "usageNotes": "⚠️ 海报 gloss 只给字面义『老鼠』，在本帖的骂人主题下不完整：本卡 chinese 订正为『告密者；卑鄙小人』，字面义保留在 sense 中。海报 IPA [rrat] 亦属误写，已订正为 ræt。"
+        "grammar": {
+          "structure": "Countable noun; also regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "rat",
+              "explanation": "Plural 'rats'. Patterns: 'a rat', 'you dirty rat', 'smell a rat'. Related: 'ratty' (shabby), 'rat race' (exhausting competitive routine), 'rat on someone' (inform)."
+            },
+            {
+              "label": "Phrasal verb",
+              "excerpt": "rat",
+              "explanation": "As a verb (rat, ratted, ratting; t doubles before endings): 'rat on someone' or separable 'rat someone out' / 'rat out someone'; with a pronoun the object goes in the middle: 'rat him out'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a high school hallway, a student whispers to the principal while pointing down the hall at a group of classmates who glare back at him; medium shot, fluorescent school lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ræt/"
       }
     },
     {
       "id": "19",
       "word": "weasel",
       "chinese": "狡猾的人",
-      "ipa": "ˈwizəl",
+      "ipa": "/ˈwizl̩/",
       "image": "vocab/anger-words/19.webp",
       "analysis": {
-        "sense": "A sneaky, dishonest person who avoids responsibility and slips out of trouble with clever words.",
-        "definition": "Someone who is sly and untrustworthy, especially a person who escapes blame or promises by twisting words.",
-        "forms": [
-          "weasels"
-        ],
-        "wordFamily": [
-          {
-            "word": "weasel out of",
-            "pos": "phrasal verb",
-            "chinese": "耍滑头逃脱（责任）"
-          },
-          {
-            "word": "weasel words",
-            "pos": "noun",
-            "chinese": "模棱两可的遁词"
-          }
-        ],
-        "synonyms": [
-          "snake",
-          "sneak",
-          "rat"
-        ],
-        "antonyms": [
-          "straight shooter（直来直去的人）"
-        ],
-        "confusables": [
-          "weasel vs measles",
-          "easel（画架）"
-        ],
-        "examples": [
-          "The weasel promised to help, then blamed everyone else when it failed.",
-          "Don't try to weasel out of your share of the work."
-        ],
-        "history": "weasel 本指黄鼠狼（鼬），源自古英语 wesle；黄鼠狼身形细长、能钻进鸡舍偷蛋又溜走，英语因此用它比喻『滑溜、不可信的人』；派生短语 weasel words（遁词）据说由西奥多·罗斯福推广，专指把话说得像吸干蛋壳一样空洞的措辞。",
-        "mnemonic": "weasel 的画面是黄鼠狼钻洞：滑、快、抓不住——狡猾的人就像它一样，总能从责任的缝里钻出去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Weasel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "贬义词但不粗俗，书面和口语都可用；语气带鄙夷，指出对方『滑头不可信』。"
-        },
+        "translation": "狡猾的人；奸诈小人",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式发音为 /ˈwizəl/，海报标音缺少弱化元音，本卡已订正为带 /ə/ 的标准标音。",
+          "status": "american",
+          "explanation": "Yes — 'weasel' is a common American insult for a sneaky, untrustworthy person who dodges responsibility; the phrasal verb 'weasel out of' and the noun 'weasel words' are also everyday American English.",
           "evidence": [
-            "美国政治评论里 weasel words 是常用批评用语",
-            "短语 weasel out of 是美式口语高频搭配"
+            "Common in American political talk and workplace complaints: 'a weasel of a lawyer', 'He weaseled out of it'.",
+            "'Weasel words' (deliberately vague language) originated in American English.",
+            "Informal but not vulgar."
           ]
         },
+        "terms": [
+          {
+            "term": "weasel",
+            "chinese": "狡猾的人；奸诈小人",
+            "ipa": "/ˈwizəl/",
+            "originalMeaning": "A sly, sneaky, untrustworthy person, especially one who escapes blame or commitments by evasive words. Literally, a small slender carnivorous mammal. Informal.",
+            "synonyms": [
+              "sneak",
+              "snake",
+              "rat",
+              "slimeball"
+            ],
+            "antonyms": [
+              "straight shooter",
+              "honest person"
+            ],
+            "examples": [
+              "The salesman was a weasel who promised free delivery and then charged us for it.",
+              "Don't trust Kevin; he's a weasel who'll take credit for your work."
+            ],
+            "historicalEvolution": "From Old English 'weosule', the name of the animal. Because the weasel was seen as sly and quick to slip away, its name was applied to sneaky people by the 1500s; the American verb 'weasel' (to evade) followed in the 1920s."
+          },
+          {
+            "term": "weasel out of",
+            "chinese": "逃避；推卸（责任、承诺）",
+            "ipa": "/ˈwizəl ˈaʊt əv/",
+            "originalMeaning": "To avoid a duty, promise, or responsibility in a sneaky or dishonest way.",
+            "synonyms": [
+              "wriggle out of",
+              "worm out of",
+              "duck",
+              "dodge"
+            ],
+            "antonyms": [
+              "follow through on",
+              "own up to"
+            ],
+            "examples": [
+              "He always weasels out of doing the dishes by claiming he has a work call.",
+              "The company tried to weasel out of paying the refund."
+            ],
+            "historicalEvolution": "American slang recorded from the mid-20th century, from the image of a weasel slipping through a small gap to escape."
+          },
+          {
+            "term": "weasel words",
+            "chinese": "含糊其辞的话",
+            "ipa": "/ˈwizəl ˌwɝdz/",
+            "originalMeaning": "Words or phrases that sound meaningful but are deliberately vague or misleading, used to avoid making a clear claim or commitment.",
+            "synonyms": [
+              "doublespeak",
+              "hedging",
+              "equivocation",
+              "spin"
+            ],
+            "antonyms": [
+              "plain talk",
+              "straight answer"
+            ],
+            "examples": [
+              "The ad's claim that it 'helps fight' wrinkles is classic weasel words.",
+              "The senator's apology was full of weasel words like 'mistakes were made'."
+            ],
+            "historicalEvolution": "Popularized in the US by Stewart Chaplin in a 1900 magazine story and by Theodore Roosevelt in 1916, from the belief that a weasel sucks the contents out of an egg and leaves the shell looking whole."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwi zəl",
-          "fastIpa": "ˈwizəl",
-          "notes": "重音在第一音节；第二音节是弱化的 /zəl/，不要逐字读成『佐』。"
+          "slowIpa": "/ˈwi.zəl/",
+          "fastIpa": "/ˈwizl̩/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: WEE-zul. Round the lips for w (not v), use a long 'ee', a voiced z (not s), and end with a dark l.",
+          "fastSpeechFeatures": [
+            "The second syllable becomes a syllabic l: /ˈwizl̩/, with almost no vowel.",
+            "In 'weasel out of' everything links: /ˈwizlaʊɾəv/, with a flapped t."
+          ],
+          "intonationAndChunking": "In 'what a WEAsel↘' the fall is on WEA. In 'he WEAseled OUT of it' the stresses fall on WEA and OUT.",
+          "keyDifference": "Start with rounded w, not v ('veasel'), and voice the middle z; 'weasel' rhymes with 'easel'."
         },
-        "usageNotes": "⚠️ 海报 IPA 写 ['wiːzl]，漏了弱化元音，本卡订正为 ˈwizəl。weasel 最实用的不是名词本身，而是短语 weasel out of（耍赖脱身）和 weasel words（遁词），职场和新闻里都很常见。"
+        "grammar": {
+          "structure": "Countable noun; also regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "weasel",
+              "explanation": "Plural 'weasels'. Patterns: 'a weasel', 'a little weasel', 'a weasel of a man'. Adjective: 'weaselly' (sneaky). Compound: 'weasel words'."
+            },
+            {
+              "label": "Phrasal verb",
+              "excerpt": "weasel",
+              "explanation": "Verb forms: weasel, weaseled, weaseling (American spelling with one l; British doubles it). Usually 'weasel out of (something / doing something)'; also 'weasel one's way into'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an office meeting room, a man in a slick suit with a sly half-smile points at a colleague as if shifting blame, while the colleague and the boss look at him with suspicion; medium shot, neutral office daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwizl̩/"
       }
     },
     {
       "id": "20",
       "word": "vermin",
       "chinese": "害虫",
-      "ipa": "ˈvɝmɪn",
+      "ipa": "/ˈvɝmən/",
       "image": "vocab/anger-words/20.webp",
       "analysis": {
-        "sense": "Small animals and insects that spread disease and damage things; used about people, it means despicable human pests.",
-        "definition": "Animals or insects considered harmful — rats, lice, cockroaches; calling people vermin compares them to pests and is a strongly dehumanizing insult.",
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "verminous",
-            "pos": "adjective",
-            "chinese": "害虫丛生的；卑劣的"
-          }
-        ],
-        "synonyms": [
-          "pests",
-          "scum（指人时）"
-        ],
-        "antonyms": [
-          "wildlife",
-          "pets"
-        ],
-        "confusables": [
-          "vermin vs vermilion（朱红色）"
-        ],
-        "examples": [
-          "The old building was full of vermin, so the city shut it down.",
-          "He treats the homeless like vermin, and it makes my blood boil."
-        ],
-        "history": "源自拉丁语 vermis（虫子），经古法语 vermine 进入英语，本指一切有害的小动物和寄生虫；因为『害虫』的意象太强，它很早就被借去骂人，把人比作应当被清除的害虫——这也是它用作骂词时格外危险的原因。",
-        "mnemonic": "vermin 和 vermis（虫）同根：先记『虫害』本义，再记骂人义——把人叫作虫子，就是这个词的全部逻辑。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Vermin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "本义是中性农业/卫生词；指人时是非常重的去人性化侮辱，历史上常出现在仇恨言论里，务必只用于『听懂』，不要用来称呼任何群体。"
-        },
+        "translation": "害虫；害兽；人渣",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音带儿化音 /ˈvɝmɪn/，海报标音是英式长音式写法，本卡已按美式订正。",
+          "explanation": "Yes — 'vermin' is standard in American English for pests such as rats, mice, and cockroaches, especially in health codes and pest-control contexts; used of people, it is an extremely harsh, dehumanizing insult with ugly historical associations.",
           "evidence": [
-            "美国城市卫生语境里 vermin 指鼠、蟑螂等害虫，如 vermin control",
-            "美式发音第一音节是儿化元音 /ɝ/"
+            "Common in American health inspections, landlord disputes, and pest-control ads ('free of vermin').",
+            "Applied to groups of people, it echoes propaganda used to justify persecution, so public figures who use it draw strong criticism.",
+            "Formal or literary in tone; everyday speech says 'pests' or 'rats and roaches'."
           ]
         },
+        "terms": [
+          {
+            "term": "vermin",
+            "chinese": "害虫；害兽；人渣",
+            "ipa": "/ˈvɝmɪn/",
+            "originalMeaning": "Small animals or insects that are harmful, carry disease, or damage food and crops, such as rats, mice, and lice; used of people, those regarded as utterly worthless and harmful. Plural in sense.",
+            "synonyms": [
+              "pests",
+              "rodents",
+              "lowlifes",
+              "scum"
+            ],
+            "antonyms": [
+              "livestock",
+              "pets"
+            ],
+            "examples": [
+              "The restaurant was shut down after inspectors found signs of vermin in the kitchen.",
+              "The old farmhouse needed new screens to keep vermin out of the pantry."
+            ],
+            "historicalEvolution": "From Old French 'vermin', from Latin 'vermis' (worm). In Middle English it covered noxious animals and insects generally; the figurative use for despised people dates from the 1500s."
+          },
+          {
+            "term": "vermin-infested",
+            "chinese": "害虫成灾的",
+            "ipa": "/ˈvɝmɪn ɪnˌfɛstɪd/",
+            "originalMeaning": "Overrun with pests such as rats, mice, or insects; used of buildings, ships, or areas.",
+            "synonyms": [
+              "rat-infested",
+              "pest-ridden",
+              "overrun"
+            ],
+            "antonyms": [
+              "pest-free",
+              "sanitary"
+            ],
+            "examples": [
+              "Tenants sued the landlord over the vermin-infested basement apartments.",
+              "The abandoned warehouse was vermin-infested and had to be fumigated."
+            ],
+            "historicalEvolution": "A compound adjective formed with 'infested' (from Latin 'infestare', to attack), common since the 19th century in reports on housing and sanitation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɝ mɪn",
-          "fastIpa": "ˈvɝmɪn",
-          "notes": "重音在第一音节；ver- 读儿化的 /vɝ/，不要读成英式的长音 /ɜː/。"
+          "slowIpa": "/ˈvɝ.mɪn/",
+          "fastIpa": "/ˈvɝmən/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: VER-min. Start with v (top teeth on lower lip, voiced), then the r-colored 'er' of 'her', and a short weak 'min'.",
+          "fastSpeechFeatures": [
+            "The second vowel reduces toward schwa: /ˈvɝmən/.",
+            "The 'er' is one r-colored vowel, not 'veh-r'."
+          ],
+          "intonationAndChunking": "In 'signs of VERmin↘' the fall is on VER. In 'keep VERmin OUT' the stresses fall on VER and OUT.",
+          "keyDifference": "Make a true v with teeth on lip, not w or f ('wermin' is a common error), and keep the full r-colored vowel."
         },
-        "usageNotes": "⚠️ 海报 IPA 写 ['vəːrmin] 为英式式标音，本卡订正为美式 ˈvɝmɪn。vermin 是集合名词，没有复数形式（不说 vermins）；指人时分量极重，本卡只要求能听懂、能识别。"
+        "grammar": {
+          "structure": "Plural noun (no -s form)",
+          "points": [
+            {
+              "label": "Plural noun",
+              "excerpt": "vermin",
+              "explanation": "Takes a plural verb and has no plural ending: 'Vermin were found', not 'vermins'. Not used with 'a'; for one animal say 'a pest'. Adjective: 'verminous' (formal, infested or disgusting)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pest-control worker in coveralls shines a flashlight into a grimy restaurant storeroom, revealing gnawed flour sacks and a rat scurrying along the baseboard; medium shot, harsh flashlight beam in a dark room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɝmən/"
       }
     },
     {
       "id": "21",
       "word": "toad",
       "chinese": "癞蛤蟆",
-      "ipa": "toʊd",
+      "ipa": "/toʊd/",
       "image": "vocab/anger-words/21.webp",
       "analysis": {
-        "sense": "A fat, ugly frog-like animal; as an insult (old-fashioned), a disgusting or obnoxious person.",
-        "definition": "Literally a warty, frog-like animal; calling a person a toad is an old-fashioned way to say they are repulsive or contemptible.",
-        "forms": [
-          "toads"
-        ],
-        "wordFamily": [
-          {
-            "word": "toady",
-            "pos": "noun/adjective",
-            "chinese": "马屁精；谄媚的"
-          },
-          {
-            "word": "toadstool",
-            "pos": "noun",
-            "chinese": "毒蘑菇"
-          }
-        ],
-        "synonyms": [
-          "creep（现代口语里更常用）",
-          "reptile（骂人时）"
-        ],
-        "antonyms": [
-          "prince（童话梗：亲吻蟾蜍变王子）"
-        ],
-        "confusables": [
-          "toad vs towed（同音）",
-          "toad vs frog（青蛙）"
-        ],
-        "examples": [
-          "A fat toad sat on the rock by the pond.",
-          "In the old novel, the villain is described as a repulsive toad of a man."
-        ],
-        "history": "源自古英语 tadige，本指蟾蜍；蟾蜍在欧洲民间传说里与毒液、丑陋和巫术绑定（莎士比亚《麦克白》的女巫就往锅里扔蟾蜍），所以 toad 很早就成了『丑陋可憎之人』的古典骂法，现代口语里已被 creep 等词取代。",
-        "mnemonic": "toad 和童话梗一起记：公主亲吻的那只丑家伙就是 toad——丑、毒、招人嫌，三样意象全在童话里现成摆着。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Toad' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "现代日常口语里已经过时，多见于文学、影视和玩笑式夸张；真生气时美国人不会用 toad 骂人。"
-        },
+        "translation": "癞蛤蟆；讨厌鬼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是共有古典词；美式发音为 /toʊd/，海报标音 [tood] 把双元音误写成长音，本卡已订正。",
+          "explanation": "No — as an insult, 'toad' sounds old-fashioned or British to most Americans; they know it from books and films (Mr. Toad, 'you toad'), but in everyday speech they would say 'creep', 'jerk', or 'slimeball'. The literal animal word is ordinary American English.",
           "evidence": [
-            "美国文学和经典影视里仍能见到 toad 作骂词",
-            "派生词 toady（马屁精）在现代美式口语里反而更实用"
+            "The animal sense is everyday: 'a toad in the garden', 'toads and frogs'.",
+            "The insult is more frequent in British and literary English; Americans more naturally say 'creep'.",
+            "'Toady' (a flatterer who serves someone powerful) is a related word used in formal American writing."
           ]
         },
+        "terms": [
+          {
+            "term": "toad",
+            "chinese": "癞蛤蟆；讨厌鬼",
+            "ipa": "/toʊd/",
+            "originalMeaning": "A tailless amphibian like a frog but with drier, warty skin that lives mostly on land; as an insult, a repulsive or contemptible person. The insult is dated or literary in American English.",
+            "synonyms": [
+              "creep",
+              "slimeball",
+              "worm",
+              "louse"
+            ],
+            "antonyms": [
+              "prince",
+              "charmer"
+            ],
+            "examples": [
+              "After the rain, a fat brown toad was sitting on our front steps.",
+              "In the old novel, the heroine calls her greedy cousin a loathsome toad."
+            ],
+            "historicalEvolution": "From Old English 'tādige', of uncertain origin. Toads were long believed to be poisonous and ugly, so the name was applied to repulsive people from the 1500s."
+          },
+          {
+            "term": "toady",
+            "chinese": "马屁精；谄媚者",
+            "ipa": "/ˈtoʊdi/",
+            "originalMeaning": "A person who flatters and serves someone powerful to win favor; also, as a verb, to behave this way ('toady to the boss'). Formal or literary.",
+            "synonyms": [
+              "suck-up",
+              "bootlicker",
+              "sycophant",
+              "yes-man"
+            ],
+            "antonyms": [
+              "critic",
+              "rebel"
+            ],
+            "examples": [
+              "The CEO surrounded himself with toadies who never questioned his decisions.",
+              "Everyone could see him toadying to the new manager in meetings."
+            ],
+            "historicalEvolution": "Short for 'toad-eater', a charlatan's assistant who pretended to eat a (supposedly poisonous) toad so his master could 'cure' him; by the 1700s it meant a servile flatterer, and 'toady' followed in the 1820s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "toʊd",
-          "fastIpa": "toʊd",
-          "notes": "只有一个音节；o 读双元音 /oʊ/，从 /o/ 滑到 /ʊ/，不要读成 /u/。"
+          "slowIpa": "/ˈtoʊd/",
+          "fastIpa": "/toʊd/",
+          "carefulSpeakerGuide": "One syllable: TOHD. An aspirated t, the 'oh' glide of 'go' (lips rounding at the end), and a voiced d.",
+          "fastSpeechFeatures": [
+            "Final d before a consonant is often unreleased: 'toad hall' /toʊd̚ hɔl/.",
+            "The vowel lengthens before voiced d: /toʊːd/ compared with 'tote'."
+          ],
+          "intonationAndChunking": "In 'you TOAD↘' the fall is on TOAD. In 'a LOATHsome TOAD' the stresses fall on LOATH and TOAD.",
+          "keyDifference": "Use the gliding 'oh' /oʊ/, not a flat 'o', and keep the final d voiced so it does not become 'tote'."
         },
-        "usageNotes": "⚠️ 海报 IPA 误写 [tood]，本卡订正为 toʊd。现代更实用的亲戚是 toady（马屁精），如 He's such a toady。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toad",
+              "explanation": "Plural 'toads'. As an insult often with an adjective: 'a slimy toad', 'a loathsome toad'. Related: 'toady' (flatterer; verb 'toady to someone'), 'toadstool' (a poisonous-looking mushroom)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a fat brown warty toad sits on a wet stone garden step after rain, with dewy grass around it; low close-up at the toad's eye level, soft overcast light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/toʊd/"
       }
     }
   ]

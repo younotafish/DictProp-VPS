@@ -1,1356 +1,2109 @@
 {
- "id": "hobbies",
- "theme": "兴趣爱好",
- "themeEn": "Hobbies & Interests",
- "title": "词汇量暴涨|分类记单词|兴趣爱好的英语词汇",
- "accent": "sky",
- "sourceKind": "video",
- "sourceLabel": "分类记单词 · 小红书",
- "sourceUrl": "https://www.rednote.com/discovery/item/6adea6f10000000009003dad?type=video&xsec_token=ABhITcNv9ZSmEiYp2fD7D0CVi_gkBufG6E9LBuoDfscnI=&xsec_source=pc_share",
- "words": [
-  {
-   "id": "01",
-   "word": "cooking",
-   "chinese": "烹饪",
-   "ipa": "ˈkʊkɪŋ",
-   "image": "vocab/hobbies/01.webp",
-   "analysis": {
-    "sense": "The activity of preparing and making food; also used as a general word for someone's style of food.",
-    "definition": "The act or practice of preparing food, from everyday home meals to a particular style or cuisine.",
-    "forms": [
-     "cook"
-    ],
-    "wordFamily": [
-     {
-      "word": "cook",
-      "pos": "verb",
-      "chinese": "烹饪；做饭"
-     },
-     {
-      "word": "cook",
-      "pos": "noun",
-      "chinese": "厨师"
-     },
-     {
-      "word": "cooker",
-      "pos": "noun",
-      "chinese": "炊具（英式）；炉灶"
-     }
-    ],
-    "synonyms": [
-     "food preparation",
-     "cuisine"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "cook",
-     "baking",
-     "grilling"
-    ],
-    "examples": [
-     "Cooking is my favorite way to relax after work.",
-     "She took a Thai cooking class last summer."
-    ],
-    "history": "源自古英语 coc（厨师），再上溯拉丁语 coquus / coquere（煮、做饭）；cooking 是动词 cook 的 -ing 形式，14 世纪起固定表示『做饭这件事』，后来也引申指某个地方或某人的『菜式、风味』，如 home cooking 就是家常菜的感觉。",
-    "mnemonic": "cook 是『做饭的人或动作』，加 -ing 变成『做饭这门爱好』：想到厨房里正在冒热气的锅，cooking 这件事就记住了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cooking' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语和食谱、课程介绍里都最常用，是美国人说『喜欢做饭』时的默认词：Cooking is my hobby."
+  "id": "hobbies",
+  "theme": "兴趣爱好",
+  "themeEn": "Hobbies & Interests",
+  "title": "词汇量暴涨|分类记单词|兴趣爱好的英语词汇",
+  "accent": "sky",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6adea6f10000000009003dad?type=video&xsec_token=ABhITcNv9ZSmEiYp2fD7D0CVi_gkBufG6E9LBuoDfscnI=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "cooking",
+      "chinese": "烹饪",
+      "ipa": "/ˈkʊkɪŋ/",
+      "image": "vocab/hobbies/01.webp",
+      "analysis": {
+        "translation": "烹饪；做饭",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'cooking' is the everyday American word for making food as a hobby or chore, shared with British English; 'I love cooking' and 'I do the cooking' are both standard.",
+          "evidence": [
+            "Americans list it as a hobby exactly this way: 'My hobbies are cooking and hiking.'",
+            "Also names a style of food: 'Southern cooking', 'home cooking', 'Mom's cooking'.",
+            "'Cuisine' is the more formal or restaurant word; 'cooking' is the plain, conversational one."
+          ]
+        },
+        "terms": [
+          {
+            "term": "cooking",
+            "chinese": "烹饪；做饭",
+            "ipa": "/ˈkʊkɪŋ/",
+            "originalMeaning": "The activity of preparing food by heating or combining ingredients; also the food or style of food a person or region produces. Neutral, everyday register.",
+            "synonyms": [
+              "cookery",
+              "food preparation",
+              "cuisine"
+            ],
+            "antonyms": [
+              "eating out",
+              "takeout"
+            ],
+            "examples": [
+              "I got really into cooking during the pandemic and now I make bread every weekend.",
+              "Who's doing the cooking for Thanksgiving this year?"
+            ],
+            "historicalEvolution": "From the verb 'cook', Old English 'cōc' (a cook), borrowed from Latin 'coquus' and 'coquere' (to cook). The -ing noun for the activity is recorded from late Middle English."
+          },
+          {
+            "term": "home cooking",
+            "chinese": "家常菜；家里做的饭",
+            "ipa": "/ˌhoʊm ˈkʊkɪŋ/",
+            "originalMeaning": "Simple, familiar food made at home rather than in a restaurant, often associated with comfort and family.",
+            "synonyms": [
+              "home-cooked meals",
+              "comfort food",
+              "home-style food"
+            ],
+            "antonyms": [
+              "restaurant food",
+              "fast food"
+            ],
+            "examples": [
+              "After two weeks of hotel food, I'm craving some real home cooking.",
+              "The diner on Main Street advertises good old-fashioned home cooking."
+            ],
+            "historicalEvolution": "A transparent compound of 'home' and 'cooking' in use since the 19th century; diners and restaurants made 'home cooking' a common American advertising phrase in the 20th century."
+          },
+          {
+            "term": "cook from scratch",
+            "chinese": "从头做起；用原材料亲手做饭",
+            "ipa": "/ˈkʊk frəm ˈskrætʃ/",
+            "originalMeaning": "To make a dish from basic raw ingredients rather than from a mix, a kit, or premade food.",
+            "synonyms": [
+              "make from scratch",
+              "cook from raw ingredients"
+            ],
+            "antonyms": [
+              "use a mix",
+              "heat up",
+              "microwave"
+            ],
+            "examples": [
+              "She cooks from scratch almost every night, even on weekdays.",
+              "Cooking from scratch takes longer, but you know exactly what's in your food."
+            ],
+            "historicalEvolution": "'From scratch' comes from sports, where a 'scratch' line marked the starting point for a runner with no head start; by the 20th century it meant 'from the very beginning' and attached naturally to cooking and baking."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkʊk.ɪŋ/",
+          "fastIpa": "/ˈkʊkɪŋ/",
+          "carefulSpeakerGuide": "COOK-ing: two syllables, stress on the first. The vowel is the short 'oo' of 'book', not the long 'oo' of 'food'; finish with a soft nasal 'ng' and do not add a hard 'g'.",
+          "fastSpeechFeatures": [
+            "In 'home cooking', 'home' links straight into 'cooking' with no pause, and the final m is held lightly before the k.",
+            "Casual speech may soften -ing to an 'in' sound, as in 'cookin'', but educated speakers mostly keep the 'ng'."
+          ],
+          "intonationAndChunking": "Alone: COOKing ↘. In phrases the main stress usually falls on 'cooking': home COOKing ↘ / I love COOKing ↘; in 'cooking class' the stress shifts to the first word: COOKing class.",
+          "keyDifference": "Keep the vowel short and lax as in 'book' (ʊ), not 'food' (u); 'kooking' with a long vowel sounds foreign."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (gerund of 'cook')",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "cooking",
+              "explanation": "As an activity it has no plural and takes no article: 'I enjoy cooking', not 'a cooking'. Use 'the cooking' for a specific household task ('I do the cooking') and possessives for someone's food ('her cooking'). Related forms: cook (verb and noun for the person), cooker (British for a stove; Americans say 'stove' or 'range'), cookery (mainly British). A common error is 'cooker' for the person: the person is a 'cook'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a man in his thirties stirring vegetables in a skillet at a home kitchen stove, a cutting board with chopped herbs and garlic on the counter beside him, warm late-afternoon window light, steam rising, relaxed focused expression. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkʊkɪŋ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；美式口语里谈爱好时 cooking 是默认说法，没有英式专有色彩。",
-     "evidence": [
-      "美国人介绍爱好时最常说 Cooking is my hobby",
-      "美式食谱和烹饪节目通用的核心词，如 a cooking show"
-     ]
+    {
+      "id": "02",
+      "word": "hobby",
+      "chinese": "爱好",
+      "ipa": "/ˈhɑbi/",
+      "image": "vocab/hobbies/02.webp",
+      "analysis": {
+        "translation": "爱好；业余爱好",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'hobby' is the standard American word for an activity done regularly for pleasure in free time, shared with British English.",
+          "evidence": [
+            "'What are your hobbies?' is a common small-talk and job-interview question in the US.",
+            "It implies something active or skill-based (knitting, woodworking, collecting); watching TV is rarely called a hobby.",
+            "In speech Americans also say 'what are you into?' or 'what do you do for fun?' as softer alternatives."
+          ]
+        },
+        "terms": [
+          {
+            "term": "hobby",
+            "chinese": "爱好；业余爱好",
+            "ipa": "/ˈhɑbi/",
+            "originalMeaning": "An activity done regularly in one's free time for pleasure rather than for pay, usually involving some skill or effort.",
+            "synonyms": [
+              "pastime",
+              "interest",
+              "pursuit",
+              "avocation"
+            ],
+            "antonyms": [
+              "job",
+              "occupation",
+              "profession"
+            ],
+            "examples": [
+              "My dad's hobby is restoring old motorcycles in the garage.",
+              "What started as a hobby turned into a small Etsy business for her."
+            ],
+            "historicalEvolution": "Short for 'hobby horse', a toy horse on a stick; 'hobby' originally meant a small horse in Middle English, possibly from a pet form of the name Robin. By the early 19th century a 'hobby horse' and then 'hobby' meant a favorite pastime one 'rides'."
+          },
+          {
+            "term": "take up a hobby",
+            "chinese": "开始培养一项爱好",
+            "ipa": "/ˈteɪk ˌʌp ə ˈhɑbi/",
+            "originalMeaning": "To start doing a new activity regularly for pleasure.",
+            "synonyms": [
+              "pick up a hobby",
+              "get into"
+            ],
+            "antonyms": [
+              "give up a hobby",
+              "drop"
+            ],
+            "examples": [
+              "After he retired, he took up woodworking as a hobby.",
+              "My therapist suggested I take up a hobby that keeps me off my phone."
+            ],
+            "historicalEvolution": "'Take up' meaning 'begin to engage in' dates from the 16th century; pairing it with 'hobby' became common once 'hobby' settled into the free-time sense in the 19th century."
+          },
+          {
+            "term": "hobbyist",
+            "chinese": "业余爱好者",
+            "ipa": "/ˈhɑbiɪst/",
+            "originalMeaning": "A person who pursues an activity seriously as a hobby rather than as a profession.",
+            "synonyms": [
+              "amateur",
+              "enthusiast"
+            ],
+            "antonyms": [
+              "professional",
+              "pro"
+            ],
+            "examples": [
+              "The forum is full of hobbyists who build their own keyboards.",
+              "The camera is aimed at hobbyists rather than working photographers."
+            ],
+            "historicalEvolution": "Formed from 'hobby' plus the agent suffix '-ist', recorded from the early 20th century and especially common in American writing about electronics, model building, and crafts."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhɑ.bi/",
+          "fastIpa": "/ˈhɑbi/",
+          "carefulSpeakerGuide": "HAH-bee: stress on the first syllable. American English uses an open 'ah' vowel (ɑ), as in 'father', not the rounded British 'o'. End with a clear, short 'ee'.",
+          "fastSpeechFeatures": [
+            "In 'take up a hobby', 'take up a' links into one stream: 'tay-kuh-puh HAH-bee'.",
+            "The 'a' before 'hobby' reduces to a quick schwa."
+          ],
+          "intonationAndChunking": "Alone: HOBby ↘. In a question: what are your HOBbies ↗? In 'take up a HOBby ↘' the focus falls on 'hobby'.",
+          "keyDifference": "Open the mouth for the American 'ah' (ɑ); a rounded 'haw' or a Chinese 'huo' sound makes it sound British or foreign."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hobby",
+              "explanation": "Plural 'hobbies' (y becomes ies). Takes an article or possessive: 'a hobby', 'my hobby'. Common patterns: 'have a hobby', 'as a hobby', 'X is my hobby', 'my hobby is + -ing' ('My hobby is painting'). Avoid 'my hobby is to paint'; the -ing form or a noun is far more natural. Word family: hobbyist, hobby shop."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up: a retired woman at a garage workbench carefully painting a small wooden birdhouse she built, hand tools and wood shavings around her, soft daylight from an open garage door, absorbed contented expression. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈhɑbi/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈkʊ kɪŋ",
-     "fastIpa": "ˈkʊkɪŋ",
-     "notes": "重音在第一音节；oo 读短音 /ʊ/，不是长音 /u/；-king 读 /kɪŋ/，g 不单独发音。"
+    {
+      "id": "03",
+      "word": "interest",
+      "chinese": "兴趣",
+      "ipa": "/ˈɪntrɪst/",
+      "image": "vocab/hobbies/03.webp",
+      "analysis": {
+        "translation": "兴趣；爱好",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'interest' in the sense of a thing you enjoy or a feeling of curiosity is standard American and British English.",
+          "evidence": [
+            "Common on résumés and dating profiles: 'Interests: hiking, jazz, cooking'.",
+            "Very frequent in the patterns 'interest in' and 'have an interest in', and in the adjective 'interested'.",
+            "More general than 'hobby': you can have an interest in history without doing anything active."
+          ]
+        },
+        "terms": [
+          {
+            "term": "interest",
+            "chinese": "兴趣；爱好",
+            "ipa": "/ˈɪntrəst/",
+            "originalMeaning": "A feeling of wanting to know about or take part in something; also a subject or activity that someone enjoys and spends time on. Other senses (money paid on a loan, a stake, advantage) are separate.",
+            "synonyms": [
+              "curiosity",
+              "passion",
+              "hobby",
+              "pursuit"
+            ],
+            "antonyms": [
+              "indifference",
+              "boredom",
+              "apathy"
+            ],
+            "examples": [
+              "She's had an interest in astronomy since she was a little kid.",
+              "We matched on the app because we have a lot of the same interests."
+            ],
+            "historicalEvolution": "From Latin 'interest' (it concerns, it matters), from 'interesse' (to be between, to concern). It entered English in late Middle English in legal and financial senses; the sense of curiosity or concern developed in the 18th century."
+          },
+          {
+            "term": "take an interest in",
+            "chinese": "对……产生兴趣；关心",
+            "ipa": "/ˈteɪk ən ˈɪntrəst ɪn/",
+            "originalMeaning": "To become curious about something or start paying attention to it; also to show concern for a person.",
+            "synonyms": [
+              "get into",
+              "become interested in",
+              "show interest in"
+            ],
+            "antonyms": [
+              "lose interest in",
+              "ignore"
+            ],
+            "examples": [
+              "My son has started taking an interest in cooking, which is great for me.",
+              "Her manager takes a real interest in her career."
+            ],
+            "historicalEvolution": "'Take an interest' is recorded from the 18th century, when 'interest' was acquiring its sense of concern or curiosity."
+          },
+          {
+            "term": "lose interest",
+            "chinese": "失去兴趣",
+            "ipa": "/ˈluz ˈɪntrəst/",
+            "originalMeaning": "To stop feeling curious about or enthusiastic about something or someone.",
+            "synonyms": [
+              "get bored",
+              "lose enthusiasm",
+              "go off (British)"
+            ],
+            "antonyms": [
+              "take an interest",
+              "get hooked"
+            ],
+            "examples": [
+              "I lost interest in the show after the second season.",
+              "Kids lose interest fast if the activity is too easy."
+            ],
+            "historicalEvolution": "A straightforward combination of 'lose' and the curiosity sense of 'interest', common since the 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɪn.trəst/",
+          "fastIpa": "/ˈɪntrɪst/",
+          "carefulSpeakerGuide": "IN-trest: usually two syllables in American speech, stress on the first. A three-syllable IN-ter-est is also correct but more careful. Keep the first vowel short (ɪ), not 'een'.",
+          "fastSpeechFeatures": [
+            "The middle vowel drops: 'in-ter-est' becomes 'IN-trist'.",
+            "In 'interest in', the final t often weakens and links: 'IN-tris-tin'.",
+            "Final t before a consonant may be unreleased: 'interest rate' sounds like 'IN-tris(t) rate'."
+          ],
+          "intonationAndChunking": "Alone: INterest ↘. In 'take an INterest in it ↘' the stress falls on 'interest'; 'lose INterest ↘' likewise.",
+          "keyDifference": "Put the stress firmly on the first syllable and say it in two syllables; Chinese speakers often stress 'in-ter-EST' or give every syllable equal weight."
+        },
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "interest",
+              "explanation": "Uncountable for the feeling ('She showed no interest'), countable for a particular thing you enjoy ('My interests include chess and soccer'). Takes 'in': 'an interest in art', never 'interest on art' (except money: 'interest on a loan'). Word family: interested (feeling: 'I'm interested in art'), interesting (causing the feeling: 'Art is interesting'). Mixing these up ('I'm interesting in art') is a classic learner error."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a teenage girl leaning close to a museum display case of meteorite fragments, eyes wide with curiosity, a parent standing behind her smiling, soft gallery lighting. No text, letters, logos, captions, signage or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɪntrɪst/"
+      }
     },
-    "usageNotes": "问爱好直接说 My hobby is cooking 或 I love cooking；注意 cook 作名词是『厨师』，别把 I am a cooking 说出口——那是病句，要说 I love cooking。海报 IPA 用简化标音，本卡按标准美式 IPA 重标。"
-   }
-  },
-  {
-   "id": "02",
-   "word": "hobby",
-   "chinese": "爱好",
-   "ipa": "ˈhɑbi",
-   "image": "vocab/hobbies/02.webp",
-   "analysis": {
-    "sense": "An activity you do regularly in your free time because you enjoy it, not because it is your job.",
-    "definition": "A regular leisure activity done for pleasure in your free time, such as collecting, gardening, or playing an instrument.",
-    "forms": [
-     "hobbies"
-    ],
-    "wordFamily": [
-     {
-      "word": "hobbyist",
-      "pos": "noun",
-      "chinese": "业余爱好者；发烧友"
-     }
-    ],
-    "synonyms": [
-     "pastime",
-     "interest",
-     "passion"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "job",
-     "career",
-     "habit"
-    ],
-    "examples": [
-     "What's your hobby? — I collect vinyl records.",
-     "Photography started as a hobby and turned into her job."
-    ],
-    "history": "源自中古英语 hobyn（小马、玩具马），和人名 Robert 的昵称 Hob 有关；hobbyhorse 先指玩具木马、孩子骑着玩的假马，后来引申为『大人像孩子玩木马一样沉迷的小玩意儿』，18 世纪后固定为『业余爱好』，玩具马的影子还留在短语 ride a hobbyhorse 里。",
-    "mnemonic": "hobby 最早是孩子的玩具木马：大人抱着不放、玩得开心的那件『玩具』，就是今天的爱好——画面感很强。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Hobby' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "介绍自己和面试、相亲、闲聊的万能词，语气中性亲切，任何场合问爱好都先想到它。"
+    {
+      "id": "04",
+      "word": "pastime",
+      "chinese": "消遣",
+      "ipa": "/ˈpæstaɪm/",
+      "image": "vocab/hobbies/04.webp",
+      "analysis": {
+        "translation": "消遣；娱乐",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'pastime' is natural American English, a little more formal or written than 'hobby'; Americans know it best from 'America's national pastime', baseball.",
+          "evidence": [
+            "'Baseball is America's national pastime' is a fixed American cliché.",
+            "Suggests something light and relaxing (fishing, puzzles, people-watching) rather than a serious skill.",
+            "In casual speech 'hobby' or 'something I do for fun' is more common."
+          ]
+        },
+        "terms": [
+          {
+            "term": "pastime",
+            "chinese": "消遣；娱乐",
+            "ipa": "/ˈpæsˌtaɪm/",
+            "originalMeaning": "An activity done for enjoyment to pass free time pleasantly, usually relaxing rather than demanding. Slightly more formal than 'hobby'.",
+            "synonyms": [
+              "hobby",
+              "diversion",
+              "recreation",
+              "leisure activity"
+            ],
+            "antonyms": [
+              "work",
+              "chore",
+              "duty"
+            ],
+            "examples": [
+              "Doing the Sunday crossword is my grandmother's favorite pastime.",
+              "People-watching at the airport is a surprisingly good pastime."
+            ],
+            "historicalEvolution": "Formed in the late 15th century from 'pass' plus 'time', modeled on French 'passe-temps'. It is spelled with one s, a common misspelling being 'pasttime'."
+          },
+          {
+            "term": "national pastime",
+            "chinese": "国民消遣；国民运动",
+            "ipa": "/ˈnæʃənəl ˈpæsˌtaɪm/",
+            "originalMeaning": "An activity, especially a sport, regarded as typical of and widely loved in a country; in the US it traditionally means baseball.",
+            "synonyms": [
+              "national sport",
+              "national obsession"
+            ],
+            "antonyms": [
+              "niche hobby"
+            ],
+            "examples": [
+              "Baseball used to be called the national pastime, but football draws far bigger TV audiences now.",
+              "Complaining about the weather is practically a national pastime."
+            ],
+            "historicalEvolution": "Applied to baseball in American newspapers from the mid-19th century; the phrase is now also used humorously for any widespread habit."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpæs.ˌtaɪm/",
+          "fastIpa": "/ˈpæstaɪm/",
+          "carefulSpeakerGuide": "PASS-time: stress on the first syllable, secondary stress on 'time'. The first vowel is the American 'a' of 'cat' (æ), not 'ah'. There is only one s sound and no separate 't' between the parts.",
+          "fastSpeechFeatures": [
+            "The s glides straight into the aspirated t of 'time': 'PAS-time' with no pause.",
+            "In 'national pastime', 'national' reduces to 'NASH-nul'."
+          ],
+          "intonationAndChunking": "Alone: PAStime ↘. In 'the national PAStime ↘' the main stress falls on 'pastime'; 'my favorite PAStime ↘'.",
+          "keyDifference": "Use the flat American 'æ' in the first syllable and put the stress there, not on 'time'."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pastime",
+              "explanation": "Plural 'pastimes'. Usually with a possessive or adjective: 'a favorite pastime', 'a popular pastime', 'my pastime'. Often follows 'as a pastime' or 'is a pastime'. Spelling: one s, one t ('pastime', not 'pasttime')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: an older man fishing alone from a wooden dock on a calm lake at early morning, thermos beside him, mist on the water, soft golden light, peaceful unhurried mood. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpæstaɪm/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地问『你的爱好是什么』时的共同默认词。",
-     "evidence": [
-      "美国学校和职场破冰时最常问 What are your hobbies?",
-      "美式英语词典把它列为爱好的首选词"
-     ]
+    {
+      "id": "05",
+      "word": "writing",
+      "chinese": "写作",
+      "ipa": "/ˈraɪɾɪŋ/",
+      "image": "vocab/hobbies/05.webp",
+      "analysis": {
+        "translation": "写作",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'writing' for the activity of composing stories, essays, or journals is standard American and British English.",
+          "evidence": [
+            "Americans say 'I'm into writing' or 'I do some creative writing' when listing hobbies.",
+            "US colleges offer 'creative writing' majors and 'writing centers'.",
+            "The same word also means handwriting and written work ('the writing on the board'), so context decides."
+          ]
+        },
+        "terms": [
+          {
+            "term": "writing",
+            "chinese": "写作",
+            "ipa": "/ˈraɪtɪŋ/",
+            "originalMeaning": "The activity or skill of composing texts such as stories, poems, essays, or articles; also written work itself and handwriting.",
+            "synonyms": [
+              "composition",
+              "authorship",
+              "creative writing"
+            ],
+            "antonyms": [
+              "reading"
+            ],
+            "examples": [
+              "I've been doing a lot of writing lately, mostly short stories.",
+              "Her writing is clear and funny, which is rare in academic papers."
+            ],
+            "historicalEvolution": "From the verb 'write', Old English 'wrītan', which originally meant to scratch or carve runes; the sense shifted to putting words on a surface with ink."
+          },
+          {
+            "term": "creative writing",
+            "chinese": "创意写作；文学创作",
+            "ipa": "/kriˈeɪtɪv ˈraɪtɪŋ/",
+            "originalMeaning": "Writing of fiction, poetry, or other imaginative work, as opposed to academic, technical, or journalistic writing; also a school subject.",
+            "synonyms": [
+              "fiction writing",
+              "imaginative writing"
+            ],
+            "antonyms": [
+              "technical writing",
+              "academic writing"
+            ],
+            "examples": [
+              "She's getting an MFA in creative writing.",
+              "I took a creative writing class at the community college just for fun."
+            ],
+            "historicalEvolution": "The phrase spread through American universities in the 1920s and 1930s, when workshops such as the Iowa Writers' Workshop made it an academic field."
+          },
+          {
+            "term": "the writing is on the wall",
+            "chinese": "不祥之兆已现；结局已很明显",
+            "ipa": "/ðə ˈraɪtɪŋ ɪz ɑn ðə ˈwɔl/",
+            "originalMeaning": "There are clear signs that something bad, such as failure or job loss, is going to happen. Literally, a message written on a wall.",
+            "synonyms": [
+              "the handwriting is on the wall",
+              "the signs are clear"
+            ],
+            "antonyms": [
+              "out of the blue"
+            ],
+            "examples": [
+              "When they stopped funding the project, the writing was on the wall.",
+              "He saw the writing on the wall and started job hunting before the layoffs."
+            ],
+            "historicalEvolution": "From the Book of Daniel, where a mysterious hand writes a message on the palace wall foretelling King Belshazzar's downfall. American English also uses 'the handwriting on the wall'."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈraɪ.tɪŋ/",
+          "fastIpa": "/ˈraɪɾɪŋ/",
+          "carefulSpeakerGuide": "WRY-ting: stress on the first syllable; the w is silent. In American speech the t between vowels becomes a quick flap like a light d: 'WRY-ding'.",
+          "fastSpeechFeatures": [
+            "The t in 'writing' is flapped (ɾ), so it sounds close to 'riding' except the vowel in 'writing' is slightly shorter.",
+            "In 'creative writing', the t of 'creative' is also flapped: 'cree-AY-div WRY-ding'."
+          ],
+          "intonationAndChunking": "Alone: WRITing ↘. In 'creative WRITing ↘' the main stress falls on 'writing'; 'I've been doing some WRITing ↘'.",
+          "keyDifference": "Flap the t; a hard, aspirated t in the middle ('rai-Ting') sounds British or overly careful, and remember the w is silent."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (also countable 'writings')",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "writing",
+              "explanation": "As an activity or skill it is uncountable: 'I enjoy writing', 'her writing has improved'. The plural 'writings' means a person's collected works ('the writings of Thoreau'). Spelling: drop the e of 'write' and keep one t ('writing'), unlike 'written', which doubles it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young woman writing in a notebook at a café window table, pen in hand, cup of coffee and a laptop closed beside her, soft overcast daylight, thoughtful expression. Keep the notebook pages unreadable and blurred. No legible text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈraɪɾɪŋ/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈhɑ bi",
-     "fastIpa": "ˈhɑbi",
-     "notes": "重音在第一音节；o 在美式发音里读 /ɑ/，不要读成英式的 /ɒ/ 再加长音；词尾 by 读 /bi/。"
+    {
+      "id": "06",
+      "word": "leisure",
+      "chinese": "闲暇",
+      "ipa": "/ˈliʒɚ/",
+      "image": "vocab/hobbies/06.webp",
+      "analysis": {
+        "translation": "闲暇；空闲时间",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — Americans use 'leisure' in a somewhat formal register ('leisure time', 'leisure activities') and pronounce it LEE-zher, unlike the British LEZH-uh; in casual talk 'free time' or 'downtime' is more common.",
+          "evidence": [
+            "American pronunciation /ˈliʒɚ/ rhymes roughly with 'seizure'; British usually says /ˈleʒə/.",
+            "Common in written or official American phrasing: 'leisure travel', 'leisure activities', 'at your leisure'.",
+            "In conversation Americans usually say 'free time' or 'downtime' instead."
+          ]
+        },
+        "terms": [
+          {
+            "term": "leisure",
+            "chinese": "闲暇；空闲时间",
+            "ipa": "/ˈliʒɚ/",
+            "originalMeaning": "Time free from work and obligations, spent resting or doing enjoyable things. Somewhat formal; casual speech prefers 'free time'.",
+            "synonyms": [
+              "free time",
+              "spare time",
+              "downtime",
+              "relaxation"
+            ],
+            "antonyms": [
+              "work",
+              "labor",
+              "toil"
+            ],
+            "examples": [
+              "The hotel caters mostly to leisure travelers, not business people.",
+              "Retirement finally gave him the leisure to read all the books he'd bought."
+            ],
+            "historicalEvolution": "From Old French 'leisir' (to be permitted), from Latin 'licere' (to be allowed). In Middle English it meant freedom or opportunity to do something, then specifically free time."
+          },
+          {
+            "term": "at your leisure",
+            "chinese": "在你方便的时候；从容地",
+            "ipa": "/æt jɚ ˈliʒɚ/",
+            "originalMeaning": "When it is convenient for you, without hurrying; a polite, somewhat formal phrase.",
+            "synonyms": [
+              "when convenient",
+              "whenever you get a chance",
+              "at your convenience"
+            ],
+            "antonyms": [
+              "right away",
+              "ASAP",
+              "immediately"
+            ],
+            "examples": [
+              "I've attached the report; take a look at your leisure.",
+              "We spent the afternoon wandering the old town at our leisure."
+            ],
+            "historicalEvolution": "'At leisure' meaning unhurried dates from Middle English; the possessive form 'at your leisure' became a fixed polite formula in letters and later in emails."
+          },
+          {
+            "term": "leisure time",
+            "chinese": "闲暇时间；业余时间",
+            "ipa": "/ˈliʒɚ ˌtaɪm/",
+            "originalMeaning": "The hours someone has free from work, school, and chores.",
+            "synonyms": [
+              "free time",
+              "spare time",
+              "time off"
+            ],
+            "antonyms": [
+              "working hours",
+              "work time"
+            ],
+            "examples": [
+              "Americans spend much of their leisure time watching screens.",
+              "The survey asked how parents use their limited leisure time."
+            ],
+            "historicalEvolution": "A common compound since the 19th century, popularized in discussions of shorter workweeks and industrial labor."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈli.ʒɚ/",
+          "fastIpa": "/ˈliʒɚ/",
+          "carefulSpeakerGuide": "LEE-zher: stress on the first syllable. The middle sound is ʒ, the soft 'zh' in 'measure', not 'z' or 'sh'. End with an r-colored schwa (ɚ), not a full 'er' vowel plus separate r.",
+          "fastSpeechFeatures": [
+            "In 'at your leisure', 'your' reduces to 'yer' (jɚ): 'at-yer-LEE-zher'.",
+            "The t of 'at' is unreleased or linked before 'your', sometimes producing 'atcher'."
+          ],
+          "intonationAndChunking": "Alone: LEIsure ↘. In 'at your LEIsure ↘' and 'LEIsure time' the stress stays on the first syllable of 'leisure'.",
+          "keyDifference": "Say the voiced 'zh' (ʒ) in the middle; Chinese speakers often substitute 'r' or 'sh', and the American first vowel is 'ee', not 'eh'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (also used before nouns)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "leisure",
+              "explanation": "No plural and no 'a': 'a lot of leisure', not 'a leisure'. Often used like an adjective before nouns: 'leisure time', 'leisure activities', 'leisure center' (British) or 'rec center' (American). Related: leisurely (adjective and adverb, 'a leisurely stroll'). Common error: 'leisures' or 'have a leisure'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a middle-aged couple relaxing in hammocks strung between trees in a backyard on a summer afternoon, one reading a paperback, the other with eyes closed, dappled sunlight, lemonade on a small table. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈliʒɚ/"
+      }
     },
-    "usageNotes": "hobby 强调『长期、规律去做』的活动；一次性的消遣用 pastime 更贴。复数是 hobbies（y 变 i 加 es），别写成 hobbys。海报 IPA 的 a: 是英式长音读法，本卡按美式 /ˈhɑbi/ 收录。"
-   }
-  },
-  {
-   "id": "03",
-   "word": "interest",
-   "chinese": "兴趣",
-   "ipa": "ˈɪntrəst",
-   "image": "vocab/hobbies/03.webp",
-   "analysis": {
-    "sense": "A feeling of wanting to learn about or do something; also, the thing itself that holds your attention.",
-    "definition": "Curiosity and attention toward a subject or activity; by extension, the activity or subject you enjoy learning about.",
-    "forms": [
-     "interests",
-     "interested",
-     "interesting"
-    ],
-    "wordFamily": [
-     {
-      "word": "interested",
-      "pos": "adjective",
-      "chinese": "感兴趣的"
-     },
-     {
-      "word": "interesting",
-      "pos": "adjective",
-      "chinese": "有趣的；令人感兴趣的"
-     }
-    ],
-    "synonyms": [
-     "curiosity",
-     "passion",
-     "enthusiasm"
-    ],
-    "antonyms": [
-     "boredom",
-     "disinterest"
-    ],
-    "confusables": [
-     "interests",
-     "interesting"
-    ],
-    "examples": [
-     "Music is one of my main interests.",
-     "She showed a real interest in learning Spanish."
-    ],
-    "history": "源自拉丁语 interesse（身处其中、与……有关），由 inter（在……之间）加 esse（存在）构成；本义是『和你有关系、你在其中有一份』，先用于法律和金钱上的『权益、利息』，后引申为心理上的『关切、兴趣』——两个义项其实同源：你在意的东西，就是你『有一份』的东西。",
-    "mnemonic": "interest 里藏着 inter（在中间）：你站到一件事中间、身在其中，才会对它有兴趣——『人在其中』就是兴趣。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Interest' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都通用；填简历、申请表时 Hobbies and Interests 是固定栏目用语，语气比 hobby 稍正式。"
+    {
+      "id": "07",
+      "word": "reading",
+      "chinese": "阅读",
+      "ipa": "/ˈriɾɪŋ/",
+      "image": "vocab/hobbies/07.webp",
+      "analysis": {
+        "translation": "阅读；读书",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'reading' as a hobby is standard American and British English: 'I love reading', 'my hobbies are reading and running'.",
+          "evidence": [
+            "Very common answer to 'What do you do for fun?' in the US.",
+            "Also means the material itself ('beach reading', 'required reading') and a public event ('a poetry reading').",
+            "American book culture adds 'a good read' and 'a beach read' for books suited to casual reading."
+          ]
+        },
+        "terms": [
+          {
+            "term": "reading",
+            "chinese": "阅读；读书",
+            "ipa": "/ˈridɪŋ/",
+            "originalMeaning": "The activity of looking at and understanding written material, especially books, for pleasure or learning; also the material read and a public event where an author reads aloud.",
+            "synonyms": [
+              "perusal",
+              "browsing",
+              "studying"
+            ],
+            "antonyms": [
+              "writing"
+            ],
+            "examples": [
+              "I do most of my reading on the train to work.",
+              "There's a reading at the bookstore tonight with the author of that memoir."
+            ],
+            "historicalEvolution": "From the verb 'read', Old English 'rǣdan', which first meant to advise, interpret, or explain; the sense of understanding written words developed in Old English and became the main one."
+          },
+          {
+            "term": "light reading",
+            "chinese": "轻松读物",
+            "ipa": "/ˈlaɪt ˈridɪŋ/",
+            "originalMeaning": "Books or articles that are easy and entertaining to read rather than serious or demanding.",
+            "synonyms": [
+              "easy read",
+              "beach read",
+              "page-turner"
+            ],
+            "antonyms": [
+              "heavy reading",
+              "dense reading"
+            ],
+            "examples": [
+              "I brought some light reading for the flight.",
+              "This tax guide is not exactly light reading."
+            ],
+            "historicalEvolution": "Uses 'light' in its sense of 'not serious', common since the 18th century; often used ironically for difficult texts."
+          },
+          {
+            "term": "required reading",
+            "chinese": "必读书目；必读材料",
+            "ipa": "/rɪˈkwaɪɚd ˈridɪŋ/",
+            "originalMeaning": "Texts that a class or course assigns and students must read; figuratively, anything everyone in a field ought to read.",
+            "synonyms": [
+              "assigned reading",
+              "must-read"
+            ],
+            "antonyms": [
+              "optional reading",
+              "suggested reading"
+            ],
+            "examples": [
+              "The Great Gatsby was required reading in my high school English class.",
+              "This article should be required reading for anyone starting a business."
+            ],
+            "historicalEvolution": "A school and university phrase from the late 19th century, extended in the 20th century to the figurative 'essential for everyone' sense."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈri.dɪŋ/",
+          "fastIpa": "/ˈriɾɪŋ/",
+          "carefulSpeakerGuide": "REE-ding: stress on the first syllable, long 'ee' vowel. The d between vowels is a quick flap, a light tap of the tongue.",
+          "fastSpeechFeatures": [
+            "The d is flapped (ɾ), a very quick tap, so 'reading' sounds smooth: 'REE-ding'.",
+            "In 'light reading', the t of 'light' is unreleased before r."
+          ],
+          "intonationAndChunking": "Alone: READing ↘. In 'light READing ↘' and 'required READing ↘' the main stress falls on 'reading'; in 'reading list' it falls on the first word: READing list.",
+          "keyDifference": "Keep the American r strong and the first vowel long; Chinese speakers sometimes make the r too light, so it sounds like 'leading'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (countable for an event or interpretation)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "reading",
+              "explanation": "As an activity it is uncountable: 'I enjoy reading', 'do some reading'. Countable when it means an event ('two readings this week'), a measurement ('a temperature reading'), or an interpretation ('a close reading of the poem'). Pattern: 'reading + noun' for purpose ('reading glasses', 'reading list'). Note the past tense of 'read' is spelled the same but pronounced 'red'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young man curled up in an armchair by a living room window, absorbed in a thick paperback novel, blanket over his legs, rain on the glass, warm lamp light. No legible text on the book, no letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈriɾɪŋ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；本卡收的是『兴趣』义，它还有『利息、权益』义，美英用法一致靠语境区分。",
-     "evidence": [
-      "美国大学申请和简历栏目常用 Interests 一栏",
-      "日常对话里 a keen interest in ... 是地道说法"
-     ]
+    {
+      "id": "08",
+      "word": "recreation",
+      "chinese": "娱乐",
+      "ipa": "/ˌrɛkriˈeɪʃən/",
+      "image": "vocab/hobbies/08.webp",
+      "analysis": {
+        "translation": "娱乐；消遣；休闲活动",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'recreation' is very American in official and community contexts ('parks and recreation', 'recreation center', 'outdoor recreation'), and in speech it is often clipped to 'rec'.",
+          "evidence": [
+            "US city governments run 'Parks and Recreation' departments, and towns have a 'rec center'.",
+            "'Outdoor recreation' and 'recreational vehicle' (RV) are standard American terms.",
+            "'Recreational' also appears in 'recreational marijuana', meaning legal for non-medical use.",
+            "In everyday talk about one's own hobbies, people say 'for fun' rather than 'for recreation'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "recreation",
+            "chinese": "娱乐；消遣；休闲活动",
+            "ipa": "/ˌrɛkriˈeɪʃən/",
+            "originalMeaning": "Activities done for enjoyment and refreshment when not working, especially organized, physical, or outdoor ones. Somewhat formal or institutional.",
+            "synonyms": [
+              "leisure",
+              "relaxation",
+              "play",
+              "fun"
+            ],
+            "antonyms": [
+              "work",
+              "labor"
+            ],
+            "examples": [
+              "The lake is popular for recreation, especially kayaking and fishing.",
+              "Our company gives employees an hour a week for recreation."
+            ],
+            "historicalEvolution": "From Latin 'recreatio' (restoration, recovery), from 'recreare' (to create again, refresh). In late Middle English it meant refreshment of body or mind; the leisure-activity sense followed."
+          },
+          {
+            "term": "rec center",
+            "chinese": "社区娱乐中心；康乐中心",
+            "ipa": "/ˈrɛk ˌsɛntɚ/",
+            "originalMeaning": "A public building with a gym, pool, courts, and classes for community recreation; informal American short for 'recreation center'.",
+            "synonyms": [
+              "community center",
+              "recreation center",
+              "YMCA"
+            ],
+            "antonyms": [
+              "private gym"
+            ],
+            "examples": [
+              "The kids take swim lessons at the rec center on Saturdays.",
+              "They play pickup basketball at the rec center after work."
+            ],
+            "historicalEvolution": "The clipping 'rec' for 'recreation' is American, recorded from the early 20th century; 'rec room' and 'rec center' became common after World War II."
+          },
+          {
+            "term": "recreational",
+            "chinese": "娱乐性的；消遣的",
+            "ipa": "/ˌrɛkriˈeɪʃənəl/",
+            "originalMeaning": "Done for enjoyment rather than for work, competition, or medical reasons.",
+            "synonyms": [
+              "leisure",
+              "casual",
+              "amateur"
+            ],
+            "antonyms": [
+              "professional",
+              "competitive",
+              "medical"
+            ],
+            "examples": [
+              "He plays in a recreational soccer league on Sunday mornings.",
+              "Recreational use of cannabis is legal in many states now."
+            ],
+            "historicalEvolution": "Adjective formed from 'recreation' in the 17th century; its use for drugs ('recreational drugs') dates from the mid-20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌrɛk.riˈeɪ.ʃən/",
+          "fastIpa": "/ˌrɛkriˈeɪʃən/",
+          "carefulSpeakerGuide": "rek-ree-AY-shun: four syllables, primary stress on the third ('AY'), lighter stress on the first. The last syllable reduces to a weak 'shun' (ʃən).",
+          "fastSpeechFeatures": [
+            "The final syllable reduces to a syllabic n: 'AY-shn'.",
+            "In 'rec center', the stress jumps to 'rec' and the t of 'center' is often dropped: 'REK-sen-er'."
+          ],
+          "intonationAndChunking": "Alone: recreAtion ↘. In 'parks and recreAtion ↘' and 'outdoor recreAtion ↘' the main stress stays on 'AY'.",
+          "keyDifference": "Put the main stress on 'AY', not on the first syllable; and do not confuse it with 're-creation' (making again), which is stressed differently: REE-cree-AY-shun."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "recreation",
+              "explanation": "No plural or 'a' in standard use: 'for recreation', 'a place for recreation'. Common pre-noun uses: 'recreation center', 'recreation area', 'recreation department'. Adjective: recreational. Verb 'recreate' (REK-ree-ate) exists in US park-service jargon but is rare; 're-create' with a hyphen means to make again."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a sunny public park on a weekend with families kayaking on a small lake, a few people biking on a path and kids on a playground in the distance, bright natural light, cheerful busy atmosphere. No text, letters, logos, signs, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌrɛkriˈeɪʃən/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈɪn trəst",
-     "fastIpa": "ˈɪntrəst",
-     "notes": "自然语速里常读成两音节 /ˈɪntrəst/，中间的 e 弱化消失；重音在第一音节。"
+    {
+      "id": "09",
+      "word": "photography",
+      "chinese": "摄影",
+      "ipa": "/fəˈtɑɡrəfi/",
+      "image": "vocab/hobbies/09.webp",
+      "analysis": {
+        "translation": "摄影",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'photography' is the standard word in American and British English for taking photographs as an art, hobby, or job.",
+          "evidence": [
+            "Americans say 'I'm into photography' or 'I do some photography on the side'.",
+            "The person is a 'photographer'; the picture is a 'photograph', 'photo', or 'picture'.",
+            "Note the stress shift: PHO-to-graph, pho-TOG-ra-phy, pho-to-GRAPH-ic."
+          ]
+        },
+        "terms": [
+          {
+            "term": "photography",
+            "chinese": "摄影",
+            "ipa": "/fəˈtɑɡrəfi/",
+            "originalMeaning": "The art, hobby, or profession of taking photographs with a camera or phone.",
+            "synonyms": [
+              "picture-taking",
+              "camerawork",
+              "shooting"
+            ],
+            "antonyms": [
+              "painting",
+              "drawing"
+            ],
+            "examples": [
+              "He got into photography after buying a used camera on eBay.",
+              "No flash photography is allowed inside the museum."
+            ],
+            "historicalEvolution": "Coined in 1839 from Greek 'phōs, phōtos' (light) and '-graphia' (writing, drawing), so 'drawing with light'. The term was popularized by the astronomer Sir John Herschel."
+          },
+          {
+            "term": "street photography",
+            "chinese": "街头摄影；街拍",
+            "ipa": "/ˈstrit fəˌtɑɡrəfi/",
+            "originalMeaning": "Candid photography of ordinary people and everyday life in public places.",
+            "synonyms": [
+              "candid photography",
+              "documentary photography"
+            ],
+            "antonyms": [
+              "studio photography",
+              "portrait photography"
+            ],
+            "examples": [
+              "She does street photography in Chicago on weekends.",
+              "Street photography raises tricky questions about people's privacy."
+            ],
+            "historicalEvolution": "The genre grew in the early 20th century with small handheld cameras; the label became common in the mid-20th century."
+          },
+          {
+            "term": "photographer",
+            "chinese": "摄影师",
+            "ipa": "/fəˈtɑɡrəfɚ/",
+            "originalMeaning": "A person who takes photographs, either as a job or as a hobby.",
+            "synonyms": [
+              "photog (informal)",
+              "shooter (informal)"
+            ],
+            "antonyms": [
+              "subject",
+              "model"
+            ],
+            "examples": [
+              "We hired a photographer for the wedding.",
+              "He's an amateur photographer who mostly shoots birds."
+            ],
+            "historicalEvolution": "Formed from 'photograph' with the agent suffix '-er', in use since the 1840s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/fə.ˈtɑ.ɡrə.fi/",
+          "fastIpa": "/fəˈtɑɡrəfi/",
+          "carefulSpeakerGuide": "fuh-TAH-gruh-fee: four syllables, stress on the second. The first syllable is a weak schwa (fə), and the stressed vowel is the open American 'ah' (ɑ).",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a quick 'fuh'.",
+            "The t is aspirated because it begins the stressed syllable, so it is a clear t, not a flap."
+          ],
+          "intonationAndChunking": "Alone: phoTOgraphy ↘. In 'street phoTOgraphy ↘' the stress stays on 'TOG'; compare PHOtograph and photoGRAPHic.",
+          "keyDifference": "Move the stress to the second syllable; Chinese speakers often keep the stress of 'PHO-to' from 'photo' and say 'PHO-to-gra-phy'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "photography",
+              "explanation": "No plural and no 'a': 'I love photography', 'a career in photography'. The countable thing is a 'photograph' or 'photo'. Word family with shifting stress: photograph (noun/verb), photographer (person), photographic (adjective), photogenic (looks good in photos). Common error: calling the picture 'a photography'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young woman crouching on a city sidewalk at golden hour, holding a mirrorless camera to her eye and photographing a street scene, soft warm backlight, shallow depth of field. No text, letters, logos, signs, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/fəˈtɑɡrəfi/"
+      }
     },
-    "usageNotes": "说『对……感兴趣』要用 be interested in，别说 I am interest；形容东西有趣用 interesting。填表时 interests 常和 hobbies 并列，范围比 hobby 更宽，可以是话题和领域，不必是动手做的活动。海报 IPA 缺弱化元音，本卡按自然美式读法 /ˈɪntrəst/ 收录。"
-   }
-  },
-  {
-   "id": "04",
-   "word": "pastime",
-   "chinese": "消遣",
-   "ipa": "ˈpæstaɪm",
-   "image": "vocab/hobbies/04.webp",
-   "analysis": {
-    "sense": "Something you do in your free time to relax and enjoy yourself; a light, pleasant way to pass the time.",
-    "definition": "An activity done for pleasure during free time, typically relaxing and not demanding, like puzzles, fishing, or watching games.",
-    "forms": [
-     "pastimes"
-    ],
-    "wordFamily": [
-     {
-      "word": "pass",
-      "pos": "verb",
-      "chinese": "消磨；经过"
-     },
-     {
-      "word": "time",
-      "pos": "noun",
-      "chinese": "时间"
-     }
-    ],
-    "synonyms": [
-     "hobby",
-     "leisure activity",
-     "diversion"
-    ],
-    "antonyms": [
-     "work",
-     "chore"
-    ],
-    "confusables": [
-     "pastime",
-     "past time"
-    ],
-    "examples": [
-     "Baseball is often called America's favorite pastime.",
-     "Gardening is a relaxing pastime for a lot of retirees."
-    ],
-    "history": "由 pass（消磨、经过）加 time（时间）在 15 世纪拼合而成，字面就是『让时间过去的办法』；它从一开始就带着轻松感：不是正经事业，只是把闲暇过得愉快，所以 baseball 才会被美国人叫作 national pastime——国民消遣。",
-    "mnemonic": "pastime 就是 pass time 拼起来的：能把时间愉快地『pass 掉』的事，就是消遣——词形本身就是词义。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Pastime' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都可用，语气比 hobby 稍文气一点；美国人说 America's favorite pastime 时是非常地道的固定说法。"
+    {
+      "id": "10",
+      "word": "entertainment",
+      "chinese": "娱乐活动",
+      "ipa": "/ˌɛnɚˈteɪnmənt/",
+      "image": "vocab/hobbies/10.webp",
+      "analysis": {
+        "translation": "娱乐；娱乐活动",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'entertainment' is standard American and British English for shows, music, games, and other things done or watched for enjoyment; it is especially common in American media talk ('the entertainment industry').",
+          "evidence": [
+            "Common American phrases: 'the entertainment industry', 'entertainment news', 'home entertainment system'.",
+            "Usually refers to things provided for an audience, not personal hobbies such as knitting.",
+            "'For entertainment' and 'for fun' overlap, but 'for fun' is more conversational."
+          ]
+        },
+        "terms": [
+          {
+            "term": "entertainment",
+            "chinese": "娱乐；娱乐活动",
+            "ipa": "/ˌɛntɚˈteɪnmənt/",
+            "originalMeaning": "Performances, media, games, or activities that give people enjoyment, especially those provided for an audience; also the enjoyment itself.",
+            "synonyms": [
+              "amusement",
+              "fun",
+              "diversion",
+              "recreation"
+            ],
+            "antonyms": [
+              "boredom",
+              "work"
+            ],
+            "examples": [
+              "There's live entertainment at the bar every Friday night.",
+              "For entertainment on the road trip, we downloaded a bunch of podcasts."
+            ],
+            "historicalEvolution": "From 'entertain', borrowed from French 'entretenir' (to hold together, maintain), from Latin 'inter' (among) and 'tenere' (to hold). It first meant keeping or supporting someone, then receiving guests, then amusing an audience."
+          },
+          {
+            "term": "entertainment industry",
+            "chinese": "娱乐业；娱乐圈",
+            "ipa": "/ˌɛntɚˈteɪnmənt ˌɪndəstri/",
+            "originalMeaning": "The businesses that produce films, TV, music, games, and live shows.",
+            "synonyms": [
+              "show business",
+              "showbiz",
+              "Hollywood"
+            ],
+            "antonyms": [
+              "the corporate world"
+            ],
+            "examples": [
+              "She's worked in the entertainment industry for twenty years, mostly in casting.",
+              "The strike shut down much of the entertainment industry for months."
+            ],
+            "historicalEvolution": "Common from the early 20th century with the rise of film and radio; in the US 'Hollywood' is often used as shorthand for it."
+          },
+          {
+            "term": "for entertainment purposes only",
+            "chinese": "仅供娱乐",
+            "ipa": "/fɚ ˌɛntɚˈteɪnmənt ˈpɝpəsəz ˈoʊnli/",
+            "originalMeaning": "A disclaimer saying something should not be taken as serious advice or fact.",
+            "synonyms": [
+              "just for fun",
+              "not to be taken seriously"
+            ],
+            "antonyms": [
+              "for professional use"
+            ],
+            "examples": [
+              "The horoscope app says it's for entertainment purposes only.",
+              "These betting tips are for entertainment purposes only."
+            ],
+            "historicalEvolution": "A legal disclaimer common in American advertising for psychics, games, and betting from the late 20th century, now often used jokingly."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌɛn.tɚˈteɪn.mənt/",
+          "fastIpa": "/ˌɛnɚˈteɪnmənt/",
+          "carefulSpeakerGuide": "en-ter-TAIN-ment: four syllables, main stress on 'TAIN', lighter stress on 'en'. The last syllable is a weak 'ment' (mənt).",
+          "fastSpeechFeatures": [
+            "After n, the t of 'enter' is often dropped in American speech: 'en-er-TAIN-ment'.",
+            "The final t is often unreleased or glottalized before a pause."
+          ],
+          "intonationAndChunking": "Alone: enterTAINment ↘. In 'live enterTAINment ↘' and 'the enterTAINment industry' the stress stays on 'TAIN'.",
+          "keyDifference": "Put the main stress on 'TAIN' and reduce the rest; giving each syllable equal weight makes the word sound robotic."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (occasionally countable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "entertainment",
+              "explanation": "Usually uncountable: 'a lot of entertainment', 'for entertainment', not 'entertainments' in ordinary use (the plural exists in formal or old-fashioned writing for individual shows). Before nouns: 'entertainment system', 'entertainment value'. Word family: entertain (verb), entertainer (person), entertaining (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a crowd of friends at an outdoor summer concert cheering toward a lit stage with a band performing, string lights overhead, dusk sky, joyful energy. No text, letters, logos, banners, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌɛnɚˈteɪnmənt/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；『国民消遣』这一固定搭配在美国棒球语境里尤其高频。",
-     "evidence": [
-      "Baseball is America's national pastime 是美式文化固定说法",
-      "美国报刊描写休闲活动时的常用词"
-     ]
+    {
+      "id": "11",
+      "word": "drawing",
+      "chinese": "绘画；素描",
+      "ipa": "/ˈdrɔɪŋ/",
+      "image": "vocab/hobbies/11.webp",
+      "analysis": {
+        "translation": "绘画；素描",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'drawing' for making pictures with pencil, pen, or charcoal is standard American and British English.",
+          "evidence": [
+            "Americans distinguish 'drawing' (lines, pencil, pen) from 'painting' (paint and brushes).",
+            "Also the picture itself: 'a drawing of a horse'.",
+            "'Sketching' is the lighter, quicker version; 'doodling' is aimless drawing."
+          ]
+        },
+        "terms": [
+          {
+            "term": "drawing",
+            "chinese": "绘画；素描",
+            "ipa": "/ˈdrɔɪŋ/",
+            "originalMeaning": "The art or activity of making pictures with lines, using a pencil, pen, charcoal, or similar tool; also a picture made this way.",
+            "synonyms": [
+              "sketching",
+              "illustration",
+              "sketch"
+            ],
+            "antonyms": [
+              "painting"
+            ],
+            "examples": [
+              "My daughter spends hours drawing animals in her sketchbook.",
+              "He framed a drawing his grandfather made during the war."
+            ],
+            "historicalEvolution": "From the verb 'draw', Old English 'dragan' (to drag, pull). The sense of making a picture comes from 'drawing' a pen or pencil across a surface, recorded from Middle English."
+          },
+          {
+            "term": "back to the drawing board",
+            "chinese": "从头再来；重新规划",
+            "ipa": "/ˈbæk tə ðə ˈdrɔɪŋ ˌbɔrd/",
+            "originalMeaning": "Used when a plan has failed and you must start over with a new design or idea. Literally, the board an architect or engineer drafts plans on.",
+            "synonyms": [
+              "start over",
+              "start from scratch",
+              "rethink"
+            ],
+            "antonyms": [
+              "full steam ahead"
+            ],
+            "examples": [
+              "The client hated all three logos, so it's back to the drawing board.",
+              "When the prototype failed the test, the engineers went back to the drawing board."
+            ],
+            "historicalEvolution": "Popularized by a 1941 Peter Arno cartoon in The New Yorker showing an engineer walking away from a crashed plane, saying 'Well, back to the old drawing board.'"
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdrɔ.ɪŋ/",
+          "fastIpa": "/ˈdrɔɪŋ/",
+          "carefulSpeakerGuide": "DRAW-ing: two syllables, stress on the first. Many Americans use an 'ah' vowel (ˈdrɑɪŋ). Go straight from the vowel to 'ing' with no r sound: avoid 'draw-ring'.",
+          "fastSpeechFeatures": [
+            "The two vowels glide together so it can sound like one and a half syllables: 'DRAW-ing'.",
+            "In 'drawing board', the stress falls on 'drawing' and 'board' has a clear American r."
+          ],
+          "intonationAndChunking": "Alone: DRAWing ↘. In 'back to the DRAWing board ↘' the main stress falls on 'drawing'.",
+          "keyDifference": "Do not insert an r between 'draw' and '-ing'; 'drawring' is a British non-rhotic habit, not American."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (activity) and countable noun (picture)",
+          "points": [
+            {
+              "label": "Uncountable and countable noun",
+              "excerpt": "drawing",
+              "explanation": "Uncountable as an activity ('I'm good at drawing'), countable as a picture ('two drawings'). The verb is irregular: draw, drew, drawn. Pattern: 'a drawing of + subject'. Other senses of 'drawing' (a lottery 'drawing', mainly American for 'draw') are separate."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up from slightly above: a teenage boy's hand sketching a pencil portrait in a sketchbook at a wooden desk, eraser crumbs and pencils scattered around, soft window light. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈdrɔɪŋ/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈpæs taɪm",
-     "fastIpa": "ˈpæstaɪm",
-     "notes": "重音在第一音节；a 读 /æ/，不是海报标的长音 /iː/；pass + time 连读时 s 和 t 分属两个音节。"
+    {
+      "id": "12",
+      "word": "amusement",
+      "chinese": "娱乐",
+      "ipa": "/əˈmjuzmənt/",
+      "image": "vocab/hobbies/12.webp",
+      "analysis": {
+        "translation": "娱乐；消遣；觉得好笑",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'amusement' is natural American and British English, but it is a bit formal for the hobby sense; Americans mainly meet it in 'amusement park' and in the feeling of finding something funny.",
+          "evidence": [
+            "'Amusement park' is the standard American term; British also says 'theme park' or 'funfair'.",
+            "The feeling sense is common in writing: 'to everyone's amusement'.",
+            "For hobbies, Americans say 'for fun' rather than 'for amusement'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "amusement",
+            "chinese": "娱乐；消遣；好笑",
+            "ipa": "/əˈmjuzmənt/",
+            "originalMeaning": "The feeling of finding something funny or entertaining; also an activity or thing that gives light enjoyment.",
+            "synonyms": [
+              "entertainment",
+              "fun",
+              "enjoyment",
+              "mirth"
+            ],
+            "antonyms": [
+              "boredom",
+              "annoyance"
+            ],
+            "examples": [
+              "The kids watched the puppy chase its tail with great amusement.",
+              "Card games were the main amusement at the cabin, since there was no Wi-Fi."
+            ],
+            "historicalEvolution": "From 'amuse', borrowed from French 'amuser' (to divert, distract, make stare stupidly), from 'à' and 'muser' (to stare, gape). It first meant distraction or deception before shifting to pleasant entertainment in the 17th century."
+          },
+          {
+            "term": "amusement park",
+            "chinese": "游乐园",
+            "ipa": "/əˈmjuzmənt ˌpɑrk/",
+            "originalMeaning": "A large outdoor place with rides, games, and food stands for entertainment.",
+            "synonyms": [
+              "theme park",
+              "fair",
+              "carnival"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We spent the whole day at the amusement park riding roller coasters.",
+              "The amusement park closes for the season after Labor Day."
+            ],
+            "historicalEvolution": "An American term from the late 19th century, when parks such as Coney Island opened; 'theme park' came in with Disneyland in 1955."
+          },
+          {
+            "term": "much to someone's amusement",
+            "chinese": "令某人觉得非常好笑的是",
+            "ipa": "/ˈmʌtʃ tə ˈsʌmwʌnz əˈmjuzmənt/",
+            "originalMeaning": "In a way that made someone find the situation funny.",
+            "synonyms": [
+              "to someone's delight",
+              "making someone laugh"
+            ],
+            "antonyms": [
+              "much to someone's annoyance",
+              "to someone's dismay"
+            ],
+            "examples": [
+              "Much to my amusement, my dad tried to dance at the wedding.",
+              "The dog stole a sandwich, much to the kids' amusement."
+            ],
+            "historicalEvolution": "Follows the older pattern 'to someone's surprise/delight', which uses 'to' plus a feeling noun to report a reaction."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈmjuz.mənt/",
+          "fastIpa": "/əˈmjuzmənt/",
+          "carefulSpeakerGuide": "uh-MYOOZ-ment: three syllables, stress on the second. The first syllable is a weak schwa. The middle consonant is a voiced z, not s.",
+          "fastSpeechFeatures": [
+            "The z is voiced and runs straight into m: 'MYOOZ-m'nt'.",
+            "In 'amusement park', the t is dropped or unreleased before p: 'uh-MYOOZ-men park'."
+          ],
+          "intonationAndChunking": "Alone: aMUSEment ↘. In 'aMUSEment park' the main stress falls on 'MUSE'; 'much to my aMUSEment ↘'.",
+          "keyDifference": "Voice the z (muse, not 'myoos'); a voiceless s is a common Chinese-speaker substitution."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (countable for an activity)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "amusement",
+              "explanation": "Uncountable for the feeling ('in amusement', 'with amusement'); countable for an activity or attraction ('the amusements on the pier'). Pattern: 'to someone's amusement', 'for amusement'. Word family: amuse (verb), amused (feeling: 'I wasn't amused'), amusing (causing it: 'an amusing story')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a lively amusement park on a summer evening, a lit Ferris wheel and roller coaster in the background, families with cotton candy walking in the foreground, warm sunset light. No text, letters, logos, signs, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈmjuzmənt/"
+      }
     },
-    "usageNotes": "⚠️ 海报 IPA 把首元音误标成长音 iː，本卡订正为 /ˈpæstaɪm/。pastime 强调『轻松打发时间』，投入感不如 hobby 强；拼写是一个词 pastime，别和 past time（过去的时间）混。"
-   }
-  },
-  {
-   "id": "05",
-   "word": "writing",
-   "chinese": "写作",
-   "ipa": "ˈraɪtɪŋ",
-   "image": "vocab/hobbies/05.webp",
-   "analysis": {
-    "sense": "The activity of writing books, stories, essays, or other texts; also, written work or handwriting in other uses.",
-    "definition": "The practice of putting ideas into written words, whether creative writing, journaling, or professional writing.",
-    "forms": [
-     "writings"
-    ],
-    "wordFamily": [
-     {
-      "word": "write",
-      "pos": "verb",
-      "chinese": "写；写作"
-     },
-     {
-      "word": "writer",
-      "pos": "noun",
-      "chinese": "作家；写作者"
-     },
-     {
-      "word": "written",
-      "pos": "adjective",
-      "chinese": "书面的"
-     }
-    ],
-    "synonyms": [
-     "authorship",
-     "composition"
-    ],
-    "antonyms": [
-     "reading"
-    ],
-    "confusables": [
-     "writing",
-     "righting"
-    ],
-    "examples": [
-     "She does a lot of creative writing in her free time.",
-     "His job involves a lot of technical writing."
-    ],
-    "history": "源自古英语 writan，本义是『刻、划』——在没有纸笔的年代，写字就是在木头或石头上刻痕；writing 加 -ing 后表示『写作这件事、写出来的东西』，还保留了一个老义项：笔迹（handwriting 的近义说法 your writing）。",
-    "mnemonic": "writing 的祖先是『刻痕』：古人拿刀刻字，今天我们拿笔和键盘——工具变了，『留下文字』没变。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Writing' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "谈爱好和职业都常用；creative writing（创意写作）是美国学校和社区课里的固定说法。"
+    {
+      "id": "13",
+      "word": "painting",
+      "chinese": "绘画；油画",
+      "ipa": "/ˈpeɪnɪŋ/",
+      "image": "vocab/hobbies/13.webp",
+      "analysis": {
+        "translation": "绘画；油画",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'painting' for making pictures with paint, and for the finished picture, is standard American and British English.",
+          "evidence": [
+            "Americans contrast 'painting' with 'drawing': paint and brushes versus pencil or pen.",
+            "Also used for decorating walls: 'We're painting the bedroom this weekend'.",
+            "Kinds: 'oil painting', 'watercolor' (American spelling), 'acrylic painting'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "painting",
+            "chinese": "绘画；油画",
+            "ipa": "/ˈpeɪntɪŋ/",
+            "originalMeaning": "The art or activity of making pictures with paint on canvas, paper, or other surfaces; also a picture made with paint.",
+            "synonyms": [
+              "artwork",
+              "canvas",
+              "picture"
+            ],
+            "antonyms": [
+              "drawing",
+              "sculpture"
+            ],
+            "examples": [
+              "She took up painting after she retired and now sells a few pieces a year.",
+              "There's a huge painting of the ocean in their living room."
+            ],
+            "historicalEvolution": "From the verb 'paint', from Old French 'peint', past participle of 'peindre', from Latin 'pingere' (to paint, embroider). Used in English for pictures from the 13th century."
+          },
+          {
+            "term": "oil painting",
+            "chinese": "油画",
+            "ipa": "/ˈɔɪl ˌpeɪntɪŋ/",
+            "originalMeaning": "A picture painted with oil-based paints, or the technique of painting with them.",
+            "synonyms": [
+              "oil on canvas",
+              "oils"
+            ],
+            "antonyms": [
+              "watercolor"
+            ],
+            "examples": [
+              "The museum's new oil painting is by a 17th-century Dutch artist.",
+              "Oil painting takes patience because the paint dries slowly."
+            ],
+            "historicalEvolution": "Oil painting became dominant in European art in the 15th century; the English term dates from the 16th-17th centuries."
+          },
+          {
+            "term": "paint-by-numbers",
+            "chinese": "数字油画；按部就班的",
+            "ipa": "/ˌpeɪnt baɪ ˈnʌmbɚz/",
+            "originalMeaning": "A hobby kit in which numbered areas are filled with matching colors; figuratively, done mechanically by following a formula.",
+            "synonyms": [
+              "formulaic",
+              "by-the-book"
+            ],
+            "antonyms": [
+              "original",
+              "creative",
+              "freeform"
+            ],
+            "examples": [
+              "My grandma loves doing paint-by-numbers kits in the evening.",
+              "The movie felt like a paint-by-numbers romantic comedy."
+            ],
+            "historicalEvolution": "Paint-by-number kits were marketed in the US from 1950 by the Palmer Paint Company and became a 1950s craze; the figurative sense followed."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpeɪn.tɪŋ/",
+          "fastIpa": "/ˈpeɪnɪŋ/",
+          "carefulSpeakerGuide": "PAINT-ing: two syllables, stress on the first. The vowel is the 'ay' diphthong (eɪ). In careful speech the t is said; in relaxed American speech it often disappears after n.",
+          "fastSpeechFeatures": [
+            "After n, American speakers often drop the t: 'painting' sounds like 'PAY-ning'.",
+            "In 'oil painting', 'oil' has a dark l that runs straight into p."
+          ],
+          "intonationAndChunking": "Alone: PAINTing ↘. In 'OIL painting' the stress falls on 'oil'; in 'a beautiful PAINTing ↘' it falls on 'painting'.",
+          "keyDifference": "Make the 'ay' a full glide (peɪ), not a flat 'pen'; dropping the t after n is natural but optional, so do not overstress it as 'pain-TING'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (activity) and countable noun (picture)",
+          "points": [
+            {
+              "label": "Uncountable and countable noun",
+              "excerpt": "painting",
+              "explanation": "Uncountable as an activity ('I love painting'), countable as an object ('three paintings by Monet'). Patterns: 'a painting of + subject', 'a painting by + artist'. Word family: paint (verb and uncountable noun), painter (artist or house painter), paintbrush."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a woman in a paint-spattered apron painting a landscape on a canvas at an easel in a sunlit studio, palette in her other hand, brushes in jars on a table, soft north light. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpeɪnɪŋ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；注意首字母 w 不发音这一点美英一致。",
-     "evidence": [
-      "美国大学热门课程名 Creative Writing",
-      "日常说法 writing a journal / writing poetry 美英通用"
-     ]
+    {
+      "id": "14",
+      "word": "diversion",
+      "chinese": "消遣",
+      "ipa": "/dɪˈvɝʒn̩/",
+      "image": "vocab/hobbies/14.webp",
+      "analysis": {
+        "translation": "消遣；娱乐",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — in the sense of a pleasant distraction, 'diversion' is natural American English but literary or formal; in traffic, Americans say 'detour', where British English says 'diversion'.",
+          "evidence": [
+            "Common in writing in fixed phrases: 'a welcome diversion', 'a pleasant diversion'.",
+            "For road closures Americans use 'detour'; a 'diversion' sign is British.",
+            "Also means a deliberate distraction ('create a diversion') and redirecting resources ('diversion of funds')."
+          ]
+        },
+        "terms": [
+          {
+            "term": "diversion",
+            "chinese": "消遣；娱乐",
+            "ipa": "/dɪˈvɝʒən/",
+            "originalMeaning": "An activity that takes your mind off work or worries and gives light enjoyment. Formal or literary; also means a distraction or a change of direction.",
+            "synonyms": [
+              "pastime",
+              "distraction",
+              "amusement",
+              "escape"
+            ],
+            "antonyms": [
+              "chore",
+              "work",
+              "duty"
+            ],
+            "examples": [
+              "The board games were a welcome diversion during the long snowstorm.",
+              "For a busy surgeon, gardening is a pleasant diversion from the hospital."
+            ],
+            "historicalEvolution": "From Medieval Latin 'diversio', from Latin 'divertere' (to turn aside). In English from the 15th century meaning a turning aside; the sense of amusement, something that turns the mind aside from care, developed in the 17th century."
+          },
+          {
+            "term": "a welcome diversion",
+            "chinese": "受欢迎的消遣；令人愉快的调剂",
+            "ipa": "/ə ˈwɛlkəm dɪˈvɝʒən/",
+            "originalMeaning": "Something that pleasantly distracts people from stress, boredom, or difficulty.",
+            "synonyms": [
+              "a nice break",
+              "a pleasant distraction",
+              "a breath of fresh air"
+            ],
+            "antonyms": [
+              "an unwelcome distraction"
+            ],
+            "examples": [
+              "The office trivia night was a welcome diversion from year-end deadlines.",
+              "The puppy proved a welcome diversion for the kids after the move."
+            ],
+            "historicalEvolution": "A frequent collocation in English prose since the 19th century, combining 'welcome' as an adjective with the amusement sense of 'diversion'."
+          },
+          {
+            "term": "create a diversion",
+            "chinese": "制造混乱以转移注意力",
+            "ipa": "/kriˈeɪt ə dɪˈvɝʒən/",
+            "originalMeaning": "To do something that draws attention away from what you or others are really doing.",
+            "synonyms": [
+              "create a distraction",
+              "draw attention away"
+            ],
+            "antonyms": [
+              "draw attention to"
+            ],
+            "examples": [
+              "While his brother created a diversion, he grabbed the last cookie.",
+              "The thieves set off a car alarm to create a diversion."
+            ],
+            "historicalEvolution": "From military usage, where a diversion is an attack meant to draw the enemy away from the main objective, recorded from the 18th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dɪ.ˈvɝ.ʒən/",
+          "fastIpa": "/dɪˈvɝʒn̩/",
+          "carefulSpeakerGuide": "dih-VER-zhun: three syllables, stress on the second. Some Americans say 'dye-VER-zhun' (daɪ). The stressed vowel is an r-colored 'er' (ɝ), and the next sound is the voiced 'zh' of 'measure'.",
+          "fastSpeechFeatures": [
+            "The last syllable reduces to a syllabic n: 'VER-zhn'.",
+            "In 'welcome diversion', 'welcome' reduces to 'WEL-kum' and the stress falls on 'VER'."
+          ],
+          "intonationAndChunking": "Alone: diVERsion ↘. In 'a WELcome diVERsion ↘' both words carry stress, with the strongest on 'VER'.",
+          "keyDifference": "Use a voiced 'zh' (ʒ), not 'sh'; 'di-VER-shun' is the common Chinese-speaker and British-leaning variant, but American speech uses ʒ."
+        },
+        "grammar": {
+          "structure": "Countable noun (also uncountable for the act of diverting)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "diversion",
+              "explanation": "Plural 'diversions'. Usually with an article and adjective: 'a welcome diversion', 'a pleasant diversion'. Pattern: 'a diversion from + noun'. Uncountable for redirecting something ('diversion of water'). Verb: divert (to turn aside, to amuse: 'a diverting book'). Do not confuse with 'diversity'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a family of four playing a board game by candlelight in a cozy living room while snow falls heavily outside the window, laughing together, warm soft light. No text, letters, logos, captions or watermarks on the game or anywhere; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/dɪˈvɝʒn̩/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈraɪ tɪŋ",
-     "fastIpa": "ˈraɪtɪŋ",
-     "notes": "w 不发音，只读 /raɪtɪŋ/；t 在自然语速里接近闪音，但慢读时保持 /t/。"
+    {
+      "id": "15",
+      "word": "art",
+      "chinese": "艺术",
+      "ipa": "/ɑrt̚/",
+      "image": "vocab/hobbies/15.webp",
+      "analysis": {
+        "translation": "艺术；美术",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'art' for paintings, drawings, sculpture, and other creative work is standard American and British English.",
+          "evidence": [
+            "Americans say 'I'm into art', 'art class', 'art museum', 'arts and crafts'.",
+            "'Art' alone usually means visual art; 'the arts' covers music, theater, and dance too.",
+            "Also means a skill: 'the art of negotiation'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "art",
+            "chinese": "艺术；美术",
+            "ipa": "/ɑrt/",
+            "originalMeaning": "The creation of visual works such as paintings, drawings, and sculpture to express ideas or beauty; also such works collectively, and skill in any activity.",
+            "synonyms": [
+              "artwork",
+              "fine art",
+              "creative work",
+              "craft"
+            ],
+            "antonyms": [
+              "science"
+            ],
+            "examples": [
+              "My son wants to study art in college, and I'm trying to be supportive.",
+              "They hung local art all over the walls of the coffee shop."
+            ],
+            "historicalEvolution": "From Old French 'art', from Latin 'ars, artis' (skill, craft). In Middle English it meant any skill or learning (as in 'liberal arts'); the narrower sense of visual creative work became common from the 17th century."
+          },
+          {
+            "term": "arts and crafts",
+            "chinese": "手工艺；手工制作",
+            "ipa": "/ˈɑrts ən ˈkræfts/",
+            "originalMeaning": "Making decorative or useful things by hand, such as pottery, jewelry, or paper crafts; in the US often a children's or summer-camp activity.",
+            "synonyms": [
+              "crafts",
+              "handicrafts",
+              "DIY"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids did arts and crafts at summer camp and came home covered in glitter.",
+              "She runs an arts and crafts table at the farmers market."
+            ],
+            "historicalEvolution": "From the Arts and Crafts movement in late 19th-century Britain, led by William Morris; in American English the phrase now mainly means hands-on craft activities."
+          },
+          {
+            "term": "work of art",
+            "chinese": "艺术品；杰作",
+            "ipa": "/ˈwɝk əv ˈɑrt/",
+            "originalMeaning": "A painting, sculpture, or other creative object of artistic value; figuratively, anything made with great skill or beauty.",
+            "synonyms": [
+              "masterpiece",
+              "artwork",
+              "piece"
+            ],
+            "antonyms": [
+              "eyesore"
+            ],
+            "examples": [
+              "The museum's newest work of art is a huge bronze sculpture.",
+              "That wedding cake was a real work of art."
+            ],
+            "historicalEvolution": "A calque-like phrase in English since the 18th century, parallel to French 'œuvre d'art'; the figurative praise sense is common in everyday American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɑrt/",
+          "fastIpa": "/ɑrt̚/",
+          "carefulSpeakerGuide": "ART: one syllable, an open 'ah' (ɑ) followed by a strong American r and a light t. Do not drop the r as in British 'aht'.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased before a consonant: 'art class' sounds like 'ar(t) class'.",
+            "Between vowels the t flaps: 'art is' sounds like 'ar-diz'.",
+            "'Arts and crafts' reduces 'and' to 'n': 'ARTS-n-CRAFTS'."
+          ],
+          "intonationAndChunking": "Alone: ART ↘. In 'arts and CRAFTS ↘' the last word carries the main stress; 'a WORK of ART ↘' stresses both nouns.",
+          "keyDifference": "Pronounce the r clearly; Chinese speakers often say a long 'ah' with no r, which sounds British, or add a vowel after the t ('ar-tuh')."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (countable for a skill)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "art",
+              "explanation": "As creative work it is uncountable: 'I love art', 'a piece of art', not 'an art' or 'arts' for one painting. 'The arts' (plural with 'the') means creative fields broadly. Countable for a skill or field: 'the martial arts', 'a lost art'. Word family: artist, artistic, artwork, artsy (American, informal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: visitors in a bright modern art museum gallery looking at large colorful abstract paintings on white walls, one woman standing close and studying a canvas, soft even skylight. No text, letters, logos, labels, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɑrt̚/"
+      }
     },
-    "usageNotes": "作爱好讲时常加限定：creative writing、writing poems；单说 writing 也可以，但加上对象更自然。别和 right（对的）同音混淆——两者同读 /raɪt/ 系同音词家族，靠语境区分。"
-   }
-  },
-  {
-   "id": "06",
-   "word": "leisure",
-   "chinese": "闲暇",
-   "ipa": "ˈliʒɚ",
-   "image": "vocab/hobbies/06.webp",
-   "analysis": {
-    "sense": "Free time when you are not working, used for rest and activities you enjoy.",
-    "definition": "Time free from work and duties, spent resting or doing enjoyable activities; also used in phrases like leisure activities.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "leisurely",
-      "pos": "adjective",
-      "chinese": "悠闲的"
-     },
-     {
-      "word": "leisurely",
-      "pos": "adverb",
-      "chinese": "悠闲地"
-     }
-    ],
-    "synonyms": [
-     "free time",
-     "downtime",
-     "relaxation"
-    ],
-    "antonyms": [
-     "work",
-     "business"
-    ],
-    "confusables": [
-     "leisure",
-     "pleasure"
-    ],
-    "examples": [
-     "In my leisure time, I like to hike and take photos.",
-     "The town built a new leisure center with a pool and a gym."
-    ],
-    "history": "源自古法语 leisir（许可、空闲），再上溯拉丁语 licere（被允许）；字面是『被允许停下来的时间』——不用干活、可以自由支配的那段时光，这个『许可感』正是 leisure 和普通的 time 的区别。",
-    "mnemonic": "leisure 是『被生活许可休息』的时间：忙完正事后那段谁也不欠的时间，就是你的 leisure。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Leisure' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "比 free time 稍正式，旅游、酒店和市政语境里高频（leisure travel、leisure center）；日常闲聊说 free time 更口语。"
+    {
+      "id": "16",
+      "word": "avocation",
+      "chinese": "业余爱好",
+      "ipa": "/ˌævəˈkeɪʃn̩/",
+      "image": "vocab/hobbies/16.webp",
+      "analysis": {
+        "translation": "业余爱好；副业",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'avocation' is used in American English, but only in formal or written registers such as biographies, obituaries, and essays; in conversation Americans just say 'hobby' or 'side passion'.",
+          "evidence": [
+            "Merriam-Webster's main sense is 'a subordinate occupation pursued in addition to one's vocation, especially for enjoyment'.",
+            "Typical in obituaries and profiles: 'a lawyer by profession and a birder by avocation'.",
+            "Many Americans confuse it with 'vocation'; saying it in casual talk can sound stiff."
+          ]
+        },
+        "terms": [
+          {
+            "term": "avocation",
+            "chinese": "业余爱好；副业",
+            "ipa": "/ˌævoʊˈkeɪʃən/",
+            "originalMeaning": "An activity pursued regularly for pleasure alongside one's main occupation; a formal word for a serious hobby.",
+            "synonyms": [
+              "hobby",
+              "pastime",
+              "sideline",
+              "pursuit"
+            ],
+            "antonyms": [
+              "vocation",
+              "occupation",
+              "profession"
+            ],
+            "examples": [
+              "A dentist by trade, he made astronomy his lifelong avocation.",
+              "Her avocation as a jazz pianist eventually became more famous than her legal career."
+            ],
+            "historicalEvolution": "From Latin 'avocatio' (a calling away, distraction), from 'avocare' (to call away). In 17th-century English it meant a distraction from one's work, then a minor occupation, and by the 19th century a hobby. Some older writers used it to mean 'vocation', a usage now considered an error."
+          },
+          {
+            "term": "by avocation",
+            "chinese": "作为业余爱好",
+            "ipa": "/baɪ ˌævoʊˈkeɪʃən/",
+            "originalMeaning": "As a hobby, usually contrasted with 'by profession' or 'by trade' to describe what someone does outside work.",
+            "synonyms": [
+              "as a hobby",
+              "on the side",
+              "in one's spare time"
+            ],
+            "antonyms": [
+              "by profession",
+              "by trade"
+            ],
+            "examples": [
+              "She's an accountant by profession and a potter by avocation.",
+              "The museum's founder was a banker by trade and a historian by avocation."
+            ],
+            "historicalEvolution": "Modeled on the older formula 'by profession / by trade', used in American biographical writing since the 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌæv.oʊˈkeɪ.ʃən/",
+          "fastIpa": "/ˌævəˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "av-oh-KAY-shun: four syllables, main stress on 'KAY', lighter stress on 'av'. The first vowel is the flat 'a' of 'cat' (æ), and the v is a real v with teeth on the lip.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces from 'oh' to a schwa: 'av-uh-KAY-shn'.",
+            "The final syllable becomes a syllabic n: 'KAY-shn'."
+          ],
+          "intonationAndChunking": "Alone: avoCAtion ↘. In 'a potter by avoCAtion ↘' the main stress falls on 'CA'.",
+          "keyDifference": "Make the v with your teeth on your lower lip; Chinese speakers often produce a w ('a-wo-KAY-shun')."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "avocation",
+              "explanation": "Plural 'avocations'. Often with a possessive ('his avocation') or in 'by avocation'. Do not confuse with 'vocation' (one's calling or main career) or 'advocacy'. Adjective: avocational ('avocational archaeologists'), mainly in American academic writing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a middle-aged man in a dress shirt with rolled sleeves, a tie loosened, adjusting a telescope on his suburban backyard deck at dusk, briefcase set down beside a patio chair, deep blue sky with first stars. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌævəˈkeɪʃn̩/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "词本身美英通用，但读音有别：美式多读 /ˈliʒɚ/，英式常读 /ˈlɛʒə/；海报标的是英式无 r 读法，本卡按美式儿化读法收录。",
-     "evidence": [
-      "美国旅游业固定说法 leisure travel（休闲旅游）",
-      "美式发音词典标注的首选读法为 LEE-zher"
-     ]
+    {
+      "id": "17",
+      "word": "music",
+      "chinese": "音乐",
+      "ipa": "/ˈmjuzɪk/",
+      "image": "vocab/hobbies/17.webp",
+      "analysis": {
+        "translation": "音乐",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'music' is the standard word everywhere, used for listening, playing, and making music as a hobby.",
+          "evidence": [
+            "Americans say 'I'm into music', 'listen to music', 'play music', 'make music'.",
+            "Genres are named as adjectives: 'country music', 'classical music', 'hip-hop'.",
+            "'Music' as a hobby can mean listening or performing, so Americans often specify which."
+          ]
+        },
+        "terms": [
+          {
+            "term": "music",
+            "chinese": "音乐",
+            "ipa": "/ˈmjuzɪk/",
+            "originalMeaning": "Vocal or instrumental sounds arranged in time to produce harmony, melody, and rhythm; also the art of making such sounds and written notation for them.",
+            "synonyms": [
+              "tunes (informal)",
+              "songs",
+              "melody"
+            ],
+            "antonyms": [
+              "silence",
+              "noise"
+            ],
+            "examples": [
+              "I always listen to music when I run.",
+              "He plays music in a local band on weekends."
+            ],
+            "historicalEvolution": "From Old French 'musique', from Latin 'musica', from Greek 'mousikē (tekhnē)', the art of the Muses, the goddesses of poetry and the arts."
+          },
+          {
+            "term": "face the music",
+            "chinese": "承担后果；接受惩罚",
+            "ipa": "/ˈfeɪs ðə ˈmjuzɪk/",
+            "originalMeaning": "To accept the unpleasant consequences of something you did.",
+            "synonyms": [
+              "take the consequences",
+              "own up",
+              "pay the price"
+            ],
+            "antonyms": [
+              "get away with it",
+              "dodge"
+            ],
+            "examples": [
+              "He missed the deadline and had to face the music in front of his boss.",
+              "Sooner or later you'll have to face the music and tell your parents."
+            ],
+            "historicalEvolution": "Recorded in American English from the 1830s; its origin is uncertain. Suggested sources include a performer facing the orchestra pit and a disgraced soldier being drummed out of the army."
+          },
+          {
+            "term": "music to my ears",
+            "chinese": "正中下怀的好消息；悦耳之言",
+            "ipa": "/ˈmjuzɪk tə maɪ ˈɪrz/",
+            "originalMeaning": "Information or words that you are very happy to hear.",
+            "synonyms": [
+              "great news",
+              "just what I wanted to hear"
+            ],
+            "antonyms": [
+              "bad news"
+            ],
+            "examples": [
+              "'Dinner's on me tonight.' 'That's music to my ears.'",
+              "Hearing that the flight was on time was music to my ears."
+            ],
+            "historicalEvolution": "The image of welcome words sounding like music goes back centuries in English; the fixed form 'music to my ears' became common in the 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmju.zɪk/",
+          "fastIpa": "/ˈmjuzɪk/",
+          "carefulSpeakerGuide": "MYOO-zik: two syllables, stress on the first. Begin with 'myoo' (m plus y plus long u). The middle consonant is a voiced z, and the final k is clear but short.",
+          "fastSpeechFeatures": [
+            "The final k links into a following vowel: 'music is' sounds like 'MYOO-zi-kiz'.",
+            "In 'face the music', 'the' reduces to 'thuh' (ðə)."
+          ],
+          "intonationAndChunking": "Alone: MUsic ↘. In 'face the MUsic ↘' and 'MUsic to my EARS ↘' the stress falls on the content words.",
+          "keyDifference": "Voice the z; 'myoo-sik' with an s is a common substitution, and do not add a vowel after the final k."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "music",
+              "explanation": "No plural and no 'a': 'I love music', 'a piece of music', 'a song', not 'a music' or 'musics'. Patterns: 'listen to music' (always 'to'), 'play music', 'make music'. Word family: musical (adjective and noun for a stage show), musician (person). Common error: 'listen music' without 'to'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young man sitting on a couch playing an acoustic guitar, a friend beside him singing along, cozy apartment living room with warm evening lamplight, relaxed happy expressions. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈmjuzɪk/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈli ʒɚ",
-     "fastIpa": "ˈliʒɚ",
-     "notes": "美式首选读法 /ˈliʒɚ/（LEE-zher）；词尾 -sure 读儿化的 /ʒɚ/，不要按英式读成不带 r 的长音。"
+    {
+      "id": "18",
+      "word": "game",
+      "chinese": "游戏",
+      "ipa": "/ɡeɪm/",
+      "image": "vocab/hobbies/18.webp",
+      "analysis": {
+        "translation": "游戏；比赛",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'game' for an activity with rules played for fun is standard everywhere; Americans also use it for a single sports match ('the game tonight'), where British English often says 'match'.",
+          "evidence": [
+            "Americans say 'a basketball game', 'a baseball game'; British usage favors 'a football match'.",
+            "Common American leisure phrases: 'game night', 'board games', 'video games'.",
+            "'Are you game?' (willing to try) is a common informal use."
+          ]
+        },
+        "terms": [
+          {
+            "term": "game",
+            "chinese": "游戏；比赛",
+            "ipa": "/ɡeɪm/",
+            "originalMeaning": "An activity with rules that people play for fun or competition, such as a board, card, video, or sports game; also one match of a sport.",
+            "synonyms": [
+              "match",
+              "contest",
+              "pastime",
+              "play"
+            ],
+            "antonyms": [
+              "work"
+            ],
+            "examples": [
+              "We play a card game called Spades every Thanksgiving.",
+              "Are you going to the game on Saturday?"
+            ],
+            "historicalEvolution": "From Old English 'gamen' (joy, fun, amusement), a Germanic word. It came to mean contests with rules in Middle English; the sense of hunted animals ('game') developed from hunting as sport."
+          },
+          {
+            "term": "board game",
+            "chinese": "桌游；棋盘游戏",
+            "ipa": "/ˈbɔrd ˌɡeɪm/",
+            "originalMeaning": "A game played by moving pieces on a printed board, such as chess, Monopoly, or Catan.",
+            "synonyms": [
+              "tabletop game"
+            ],
+            "antonyms": [
+              "video game"
+            ],
+            "examples": [
+              "We have a closet full of board games for rainy days.",
+              "Board games have made a big comeback with adults."
+            ],
+            "historicalEvolution": "A compound in use since the 19th century, though board games themselves are thousands of years old."
+          },
+          {
+            "term": "game night",
+            "chinese": "游戏之夜；桌游聚会",
+            "ipa": "/ˈɡeɪm ˌnaɪt/",
+            "originalMeaning": "An evening when friends or family meet to play board, card, or party games; also the evening of a big sports game.",
+            "synonyms": [
+              "board game night",
+              "game party"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're having a game night on Friday if you want to come.",
+              "Game night at our house usually ends with someone accusing someone else of cheating."
+            ],
+            "historicalEvolution": "A late 20th-century American phrase that became widespread with the board game revival of the 2000s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɡeɪm/",
+          "fastIpa": "/ɡeɪm/",
+          "carefulSpeakerGuide": "GAME: one syllable, hard g, the full 'ay' glide (eɪ), and a closed m with lips together at the end.",
+          "fastSpeechFeatures": [
+            "In 'board game', the d of 'board' is often unreleased before g: 'BOR(d) game'.",
+            "The final m links smoothly into a following vowel: 'game on' sounds like 'gay-mon'."
+          ],
+          "intonationAndChunking": "Alone: GAME ↘. In compounds the first word takes the stress: BOARD game, VIDeo game, GAME night.",
+          "keyDifference": "Close the lips fully on the final m; Chinese speakers sometimes end with an n or a nasal vowel, making it sound like 'gain'."
+        },
+        "grammar": {
+          "structure": "Countable noun (also adjective 'game' meaning willing)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "game",
+              "explanation": "Plural 'games'. 'Play a game', 'win/lose a game', 'go to the game'. Note American usage: 'a game' for one sports event, 'a season' for the whole series. Separate uncountable sense: wild animals hunted for food ('game birds'). Informal adjective: 'I'm game' (willing to try)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: four adult friends around a coffee table playing a board game, one rolling dice while the others laugh, snacks and drinks on the table, warm evening living room light. No text, letters, logos, captions or watermarks on the board or anywhere; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɡeɪm/"
+      }
     },
-    "usageNotes": "最实用的搭配是 in my leisure time 和 leisure activities；形容词 leisurely 表示『不慌不忙的』。拼写里的 ei 别写反，记住 leisure 里先 e 后 i。"
-   }
-  },
-  {
-   "id": "07",
-   "word": "reading",
-   "chinese": "阅读",
-   "ipa": "ˈridɪŋ",
-   "image": "vocab/hobbies/07.webp",
-   "analysis": {
-    "sense": "The activity of reading books, articles, or other written material, often as a hobby or for learning.",
-    "definition": "The act of looking at and understanding written words; as a hobby, enjoying books, magazines, or online articles.",
-    "forms": [
-     "readings"
-    ],
-    "wordFamily": [
-     {
-      "word": "read",
-      "pos": "verb",
-      "chinese": "阅读；读"
-     },
-     {
-      "word": "reader",
-      "pos": "noun",
-      "chinese": "读者"
-     },
-     {
-      "word": "readable",
-      "pos": "adjective",
-      "chinese": "易读的；可读的"
-     }
-    ],
-    "synonyms": [
-     "studying",
-     "perusing"
-    ],
-    "antonyms": [
-     "writing"
-    ],
-    "confusables": [
-     "reading",
-     "ridding"
-    ],
-    "examples": [
-     "Reading is still my number one hobby.",
-     "She spends an hour reading before bed every night."
-    ],
-    "history": "源自古英语 rædan，本义是『解读、劝告、弄明白』——读的本质从一开始就是『解开符号背后的意思』，不只是眼睛扫过字；reading 是它的 -ing 形式，既指阅读这个活动，也可指朗诵会或仪表读数等引申义。",
-    "mnemonic": "read 的老本义是『解谜』：每一页都是一道谜，读懂了就是 reading——把阅读想成解谜就记住了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Reading' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "谈爱好时最直接的说法之一；美国人常具体说 reading novels / reading for fun 来区分消遣读和功课读。"
+    {
+      "id": "19",
+      "word": "sport",
+      "chinese": "运动",
+      "ipa": "/spɔrt̚/",
+      "image": "vocab/hobbies/19.webp",
+      "analysis": {
+        "translation": "体育运动；运动项目",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes for countable 'a sport' (soccer is a sport); No for uncountable 'sport' as a general activity, which is British — Americans say 'sports': 'I love sports', not 'I love sport'.",
+          "evidence": [
+            "American: 'Do you play any sports?', 'sports news', 'sports bar'; British: 'Do you play sport?', 'sport news'.",
+            "Americans say 'a sports car', 'sports fan', 'sports drink' with the plural as a modifier.",
+            "'Be a good sport' (accept losing or teasing well) is common American informal usage."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sport",
+            "chinese": "体育运动；运动项目",
+            "ipa": "/spɔrt/",
+            "originalMeaning": "A physical activity or game with rules in which people compete or exercise, such as soccer, tennis, or swimming.",
+            "synonyms": [
+              "athletic activity",
+              "game",
+              "athletics"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hockey is the most popular sport in that part of Minnesota.",
+              "Swimming is a great sport for people with bad knees."
+            ],
+            "historicalEvolution": "Shortened from 'disport' (to amuse oneself), from Old French 'desporter' (to divert, amuse), from Latin 'portare' (to carry) with 'des-' (away). It first meant any pastime or amusement; the athletic sense became dominant in the 19th century."
+          },
+          {
+            "term": "play sports",
+            "chinese": "做运动；参加体育运动",
+            "ipa": "/ˈpleɪ ˈspɔrts/",
+            "originalMeaning": "To take part in athletic games regularly, often on a team; the usual American phrasing.",
+            "synonyms": [
+              "do sports",
+              "be athletic"
+            ],
+            "antonyms": [
+              "sit on the sidelines"
+            ],
+            "examples": [
+              "Did you play any sports in high school?",
+              "Our kids play sports almost every day after school."
+            ],
+            "historicalEvolution": "American English settled on the plural 'sports' as a general noun in the early 20th century, while British English kept uncountable 'sport'."
+          },
+          {
+            "term": "be a good sport",
+            "chinese": "输得起；大度地接受玩笑或失败",
+            "ipa": "/bi ə ˈɡʊd ˈspɔrt/",
+            "originalMeaning": "To accept losing, teasing, or an unpleasant task cheerfully and without complaint.",
+            "synonyms": [
+              "be a good loser",
+              "take it in stride",
+              "play along"
+            ],
+            "antonyms": [
+              "be a sore loser",
+              "be a poor sport"
+            ],
+            "examples": [
+              "Thanks for being a good sport about the surprise party prank.",
+              "Come on, be a good sport and help me move this couch."
+            ],
+            "historicalEvolution": "'Sport' for a fair-minded person comes from the ideal of sportsmanship in 19th-century games; 'good sport' is recorded from the early 20th century and is especially common in American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/spɔrt/",
+          "fastIpa": "/spɔrt̚/",
+          "carefulSpeakerGuide": "SPORT: one syllable. The p after s has no puff of air, so it sounds a little like 'b'. Then 'or' with a strong American r, and a light final t.",
+          "fastSpeechFeatures": [
+            "The p after s is unaspirated: 'sport' never has a puff after p.",
+            "The final t is often unreleased before a consonant: 'sports bar' sounds like 'SPOR(t)s bar'.",
+            "In 'good sport', the d is unreleased before s."
+          ],
+          "intonationAndChunking": "Alone: SPORT ↘. In 'be a GOOD SPORT ↘' both words carry stress; in compounds the first word leads: SPORTS car, SPORTS bar.",
+          "keyDifference": "Do not add a vowel between s and p ('suh-port') or after the t; keep it one tight syllable with a strong r."
+        },
+        "grammar": {
+          "structure": "Countable noun (uncountable in British English)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sport",
+              "explanation": "In American English 'sport' is countable: 'a sport', 'two sports'. The general idea uses the plural: 'I love sports', 'sports are good for kids'. As a modifier Americans use 'sports': 'sports team', 'sports news', 'sportswear'. British English also uses uncountable 'sport' ('I love sport'), which sounds British in the US."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a youth soccer game on a suburban field on a sunny Saturday morning, kids in two colored jerseys chasing the ball, parents cheering from folding chairs on the sideline. No text, letters, numbers, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/spɔrt̚/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地爱好清单里的共同高频词。",
-     "evidence": [
-      "美国人回答爱好时高频说 I love reading",
-      "reading for pleasure 是美英学校通用的说法"
-     ]
+    {
+      "id": "20",
+      "word": "activity",
+      "chinese": "活动",
+      "ipa": "/ækˈtɪvəɾi/",
+      "image": "vocab/hobbies/20.webp",
+      "analysis": {
+        "translation": "活动",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'activity' is standard American and British English for something people do, especially organized or regular leisure pursuits.",
+          "evidence": [
+            "US schools talk about 'extracurricular activities' and 'after-school activities'.",
+            "Travel and parks use 'outdoor activities', 'family-friendly activities'.",
+            "Countable here: 'activities'; uncountable for general movement or busyness ('a lot of activity')."
+          ]
+        },
+        "terms": [
+          {
+            "term": "activity",
+            "chinese": "活动",
+            "ipa": "/ækˈtɪvəti/",
+            "originalMeaning": "A particular thing people do, especially for enjoyment, learning, or a purpose; uncountably, a state of lively action or movement.",
+            "synonyms": [
+              "pursuit",
+              "pastime",
+              "hobby",
+              "event"
+            ],
+            "antonyms": [
+              "inactivity",
+              "idleness"
+            ],
+            "examples": [
+              "Hiking is our favorite family activity in the fall.",
+              "The camp offers activities like archery, canoeing, and rock climbing."
+            ],
+            "historicalEvolution": "From Medieval Latin 'activitas', from Latin 'activus' (active), from 'agere' (to do, drive). In English from the 16th century; the countable sense of a specific pursuit spread in the 19th and 20th centuries."
+          },
+          {
+            "term": "extracurricular activities",
+            "chinese": "课外活动",
+            "ipa": "/ˌɛkstrəkəˈrɪkjəlɚ ækˈtɪvətiz/",
+            "originalMeaning": "Activities such as sports, clubs, and music that students do outside regular classes.",
+            "synonyms": [
+              "after-school activities",
+              "extracurriculars"
+            ],
+            "antonyms": [
+              "coursework",
+              "classes"
+            ],
+            "examples": [
+              "Colleges look at your grades and your extracurricular activities.",
+              "Between soccer, piano, and debate, her extracurricular activities fill every afternoon."
+            ],
+            "historicalEvolution": "'Extracurricular' (outside the curriculum) is recorded in American education from the 1920s; the noun 'extracurriculars' is a later informal shortening."
+          },
+          {
+            "term": "outdoor activities",
+            "chinese": "户外活动",
+            "ipa": "/ˈaʊtˌdɔr ækˈtɪvətiz/",
+            "originalMeaning": "Leisure activities done outside, such as hiking, camping, fishing, or biking.",
+            "synonyms": [
+              "outdoor recreation",
+              "outdoor pursuits"
+            ],
+            "antonyms": [
+              "indoor activities"
+            ],
+            "examples": [
+              "Colorado is great if you like outdoor activities.",
+              "Rain canceled most of the outdoor activities at the festival."
+            ],
+            "historicalEvolution": "A common modern collocation from the 20th century, especially in American travel and parks writing."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/æk.ˈtɪv.ə.ti/",
+          "fastIpa": "/ækˈtɪvəɾi/",
+          "carefulSpeakerGuide": "ak-TIV-uh-tee: four syllables, stress on the second. The first vowel is the flat 'a' of 'cat'; the third syllable is a weak schwa. Use a real v (teeth on lip).",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: 'ac-TIV-uh-dee'.",
+            "The k of the first syllable is unreleased before the aspirated t: 'a(k)-TIV'."
+          ],
+          "intonationAndChunking": "Alone: acTIVity ↘. In 'outdoor acTIVities ↘' and 'extracurricular acTIVities ↘' the stress stays on 'TIV'.",
+          "keyDifference": "Stress the second syllable and pronounce v, not w; 'AC-ti-wi-ty' with first-syllable stress and a w is a common Chinese-speaker pattern."
+        },
+        "grammar": {
+          "structure": "Countable noun (uncountable for general action)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "activity",
+              "explanation": "Countable for specific pursuits ('two activities', 'a fun activity'); uncountable for general busyness or movement ('a lot of activity downtown', 'physical activity'). Plural: activities. Word family: act, active, actively, activist, inactivity. Learners often overuse 'activity' for a single event; Americans also say 'event' or 'thing to do'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a group of children at a summer camp lakeside, some paddling canoes and others doing archery on the shore, counselors supervising, bright clear morning light, pine trees around. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ækˈtɪvəɾi/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈri dɪŋ",
-     "fastIpa": "ˈridɪŋ",
-     "notes": "重音在第一音节；ea 读长音 /i/；词尾 -ding 读 /dɪŋ/。"
-    },
-    "usageNotes": "注意 read 的过去式也拼 read，但读 /rɛd/，别读错；作爱好回答时 My hobby is reading 完全地道，想更具体就加书的类型。海报标音基本正确，本卡按标准美式 IPA 规范重音与符号。"
-   }
-  },
-  {
-   "id": "08",
-   "word": "recreation",
-   "chinese": "娱乐",
-   "ipa": "ˌrɛkriˈeɪʃən",
-   "image": "vocab/hobbies/08.webp",
-   "analysis": {
-    "sense": "Activities people do for fun and relaxation in their free time, especially outdoor and group activities.",
-    "definition": "Enjoyable activities done in free time to refresh the body and mind, often organized, outdoor, or community-based.",
-    "forms": [
-     "recreations",
-     "recreational"
-    ],
-    "wordFamily": [
-     {
-      "word": "recreate",
-      "pos": "verb",
-      "chinese": "再现；重建（另一义）"
-     },
-     {
-      "word": "recreational",
-      "pos": "adjective",
-      "chinese": "娱乐的；休闲的"
-     }
-    ],
-    "synonyms": [
-     "leisure",
-     "entertainment",
-     "pastime"
-    ],
-    "antonyms": [
-     "work",
-     "labor"
-    ],
-    "confusables": [
-     "recreation",
-     "re-creation"
-    ],
-    "examples": [
-     "The park offers recreation for kids of all ages.",
-     "Outdoor recreation is a big part of life in Colorado."
-    ],
-    "history": "源自拉丁语 recreare（使恢复、重新创造），由 re-（重新）加 creare（创造）构成；本义是『把耗尽的精力重新造回来』——娱乐在词源里就是『给身心充电』，这也是它常和户外、运动、社区活动连用的原因。",
-    "mnemonic": "recreation = re（重新）+ creation（创造）：玩一趟把自己『重新创造』一遍，精力满格——充电就是它的本义。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Recreation' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "稍偏正式和机构用语：美国城市的 Parks and Recreation（公园与休闲局）是家喻户晓的部门名；日常闲聊说 fun 或 things I do for fun 更口语。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美国语境里 parks and recreation 是市政固定名称，美剧《公园与游憩》用的就是这个词。",
-     "evidence": [
-      "美国各地市政府部门名 Parks and Recreation",
-      "outdoor recreation 是美国户外产业的固定说法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˌrɛ kri ˈeɪ ʃən",
-     "fastIpa": "ˌrɛkriˈeɪʃən",
-     "notes": "重音在第三音节 -a- 上；开头 re- 读 /rɛ/，不是 /ri/；-tion 读 /ʃən/。"
-    },
-    "usageNotes": "recreation 强调『恢复精力』的集体或户外活动，和 entertainment（看表演式的娱乐）侧重不同；形容词 recreational 还要注意它在 recreational drugs 里是『消遣性（毒品）』的固定搭配，语境敏感。"
-   }
-  },
-  {
-   "id": "09",
-   "word": "photography",
-   "chinese": "摄影",
-   "ipa": "fəˈtɑɡrəfi",
-   "image": "vocab/hobbies/09.webp",
-   "analysis": {
-    "sense": "The art or practice of taking photographs, as a hobby, a profession, or an art form.",
-    "definition": "Taking, developing, and enjoying photographs with a camera or phone, from casual snapshots to serious art photography.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "photograph",
-      "pos": "noun",
-      "chinese": "照片"
-     },
-     {
-      "word": "photograph",
-      "pos": "verb",
-      "chinese": "拍摄"
-     },
-     {
-      "word": "photographer",
-      "pos": "noun",
-      "chinese": "摄影师"
-     }
-    ],
-    "synonyms": [
-     "photo-taking",
-     "shooting (informal)"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "photography",
-     "bibliography"
-    ],
-    "examples": [
-     "He got into photography after buying his first camera.",
-     "Street photography is her favorite weekend pursuit."
-    ],
-    "history": "源自希腊语 phos（光）加 graphia（书写、描绘），字面是『用光作画』；19 世纪照相术诞生时，人们借这两个希腊词根造出 photography——不用颜料、只用光来『画画』，这个词本身就是摄影的定义。",
-    "mnemonic": "photo 是『光』、graphy 是『画』：photography 就是『用光画画』——记住这幅画面，词根全通了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Photography' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "爱好、职业、课程名里都通用；口语里美国年轻人也常直接说 I do photography 或 I'm into photography。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报 IPA 的 a: 是英式长音，本卡按美式 /fəˈtɑɡrəfi/（tɑ 带 /ɑ/）收录。",
-     "evidence": [
-      "美国社区大学课程名 Photography 101",
-      "爱好介绍固定说法 I'm into photography"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "fə ˈtɑ ɡrə fi",
-     "fastIpa": "fəˈtɑɡrəfi",
-     "notes": "重音在第二音节；ph 读 /f/；美式里 ta 读 /tɑ/，带开口的 a，不要读成英式的长音。"
-    },
-    "usageNotes": "注意重音位置：photography 重音在第二音节，而 photograph 重音在第一音节，photographer 又回到第二音节——这一家子的重音跳来跳去，是中国学习者最容易读错的一组词，务必按卡片慢读版练。"
-   }
-  },
-  {
-   "id": "10",
-   "word": "entertainment",
-   "chinese": "娱乐活动",
-   "ipa": "ˌɛntɚˈteɪnmənt",
-   "image": "vocab/hobbies/10.webp",
-   "analysis": {
-    "sense": "Shows, movies, music, games, and other activities that people enjoy watching or taking part in.",
-    "definition": "Forms of amusement provided for an audience — performances, media, events, and activities designed to entertain people.",
-    "forms": [
-     "entertainments"
-    ],
-    "wordFamily": [
-     {
-      "word": "entertain",
-      "pos": "verb",
-      "chinese": "娱乐；招待"
-     },
-     {
-      "word": "entertaining",
-      "pos": "adjective",
-      "chinese": "有趣的；令人愉快的"
-     },
-     {
-      "word": "entertainer",
-      "pos": "noun",
-      "chinese": "艺人；表演者"
-     }
-    ],
-    "synonyms": [
-     "amusement",
-     "recreation",
-     "show business"
-    ],
-    "antonyms": [
-     "boredom"
-    ],
-    "confusables": [
-     "entertainment",
-     "entertaining"
-    ],
-    "examples": [
-     "The hotel provides nightly entertainment for guests.",
-     "Streaming is now the main form of home entertainment."
-    ],
-    "history": "源自古法语 entretenir（维持、招待），由 entre（在……之间）加 tenir（握住、保持）构成；本义是『把客人留住、招待好』，先指宴请招待，17 世纪后转指『让观众看得入迷的表演』——核心始终是『抓住别人的注意力并让对方开心』。",
-    "mnemonic": "entertain 是『把人留住』：entertainment 就是能把观众牢牢留在座位上的那些节目——留住人，就是娱乐。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Entertainment' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面通用；entertainment industry（娱乐业）是固定说法，语气比 fun 正式，比 amusement 更强调『供给观众的节目产业』。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；美式发音中中间的 ter 要儿化，本卡已按美式读法标注。",
-     "evidence": [
-      "美国行业固定名称 entertainment industry",
-      "酒店与邮轮介绍里的 nightly entertainment 说法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˌɛn tɚ ˈteɪn mənt",
-     "fastIpa": "ˌɛntɚˈteɪnmənt",
-     "notes": "重音在第三音节 -tain-；ter 在美式里儿化读 /tɚ/；-ment 轻读 /mənt/。"
-    },
-    "usageNotes": "entertainment 多为不可数名词，指整体概念；说一场具体的娱乐活动时才偶尔可数。区分近义词：entertainment 强调『被供给的节目』，amusement 强调『觉得好玩的感受』，recreation 强调『活动本身恢复精力』。"
-   }
-  },
-  {
-   "id": "11",
-   "word": "drawing",
-   "chinese": "绘画；素描",
-   "ipa": "ˈdrɔɪŋ",
-   "image": "vocab/hobbies/11.webp",
-   "analysis": {
-    "sense": "The art of making pictures with a pencil, pen, or similar tool; also, a picture made in this way.",
-    "definition": "Creating pictures by making lines on paper, most often with pencil or pen; includes sketching as well as finished drawings.",
-    "forms": [
-     "drawings"
-    ],
-    "wordFamily": [
-     {
-      "word": "draw",
-      "pos": "verb",
-      "chinese": "画；拉；吸引"
-     },
-     {
-      "word": "drawer",
-      "pos": "noun",
-      "chinese": "抽屉（同形词）"
-     }
-    ],
-    "synonyms": [
-     "sketching",
-     "illustration"
-    ],
-    "antonyms": [
-     "painting"
-    ],
-    "confusables": [
-     "drawing",
-     "drawer"
-    ],
-    "examples": [
-     "She's really good at drawing portraits.",
-     "Drawing is a cheap and relaxing hobby — all you need is a pencil."
-    ],
-    "history": "源自古英语 dragan（拖、拉），draw 的本义是『拉』：拉犁、拉弓、拔剑都是它，后来『拉着笔在纸上拖出线条』这一支发展成了『画画』；drawing 就是这个动作的名词，所以它天生偏向线条画——铅笔素描、速写，而不是上色的油画。",
-    "mnemonic": "draw 是『拉』：拉着铅笔在纸上拖出线条，就是 drawing——记住『拖线成画』，它和 painting 的分工也通了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Drawing' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "谈爱好时高频；美国孩子和成人都说 I like drawing，具体工具常加 with pencils / on my iPad。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；线条画这一核心义两地一致。",
-     "evidence": [
-      "美国日常说法 good at drawing",
-      "美术课里 drawing and painting 并列的固定搭配"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈdrɔ ɪŋ",
-     "fastIpa": "ˈdrɔɪŋ",
-     "notes": "重音在第一音节；aw 读 /ɔ/；词尾 -wing 实际只读 /ɪŋ/，w 已融进前面的元音里。"
-    },
-    "usageNotes": "⚠️ 海报 gloss 只写『素描』过窄：drawing 泛指用铅笔、钢笔等作的线条画，素描只是其中一种（sketch 更接近素描/速写），本卡订正为『绘画；素描』。和 painting 的分工：drawing 重线条，painting 重涂色。同形词 drawer（抽屉）读音完全不同，别混。"
-   }
-  },
-  {
-   "id": "12",
-   "word": "amusement",
-   "chinese": "娱乐",
-   "ipa": "əˈmjuzmənt",
-   "image": "vocab/hobbies/12.webp",
-   "analysis": {
-    "sense": "The feeling of being entertained or finding something funny; also, activities that give people this feeling.",
-    "definition": "Pleasure and enjoyment, especially light-hearted fun; also used for attractions and games, as in an amusement park.",
-    "forms": [
-     "amusements"
-    ],
-    "wordFamily": [
-     {
-      "word": "amuse",
-      "pos": "verb",
-      "chinese": "逗乐；使娱乐"
-     },
-     {
-      "word": "amused",
-      "pos": "adjective",
-      "chinese": "被逗乐的"
-     },
-     {
-      "word": "amusing",
-      "pos": "adjective",
-      "chinese": "有趣的；好笑的"
-     }
-    ],
-    "synonyms": [
-     "entertainment",
-     "fun",
-     "enjoyment"
-    ],
-    "antonyms": [
-     "boredom",
-     "displeasure"
-    ],
-    "confusables": [
-     "amusement",
-     "amazement"
-    ],
-    "examples": [
-     "The kids played the game with great amusement.",
-     "An amusement park just opened outside the city."
-    ],
-    "history": "源自古法语 amuser（使消遣、逗乐），再往上和 muse（沉思、缪斯）有关——本义带一点『让人分心、把注意力引开』的味道；amusement 因此强调的是那种轻松、被逗开心的『感受』，不一定是有组织的节目。",
-    "mnemonic": "amuse 是『逗你开心』，加 -ment 变成名词：amusement 就是被逗乐的那种轻松愉快——想想游乐园里孩子的笑声。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Amusement' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "书面和口语都可用，但日常闲聊里美国人更常说 fun；amusement 最出圈的搭配是 amusement park（游乐园），人人都用。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；amusement park 是美国休闲文化的标志性搭配。",
-     "evidence": [
-      "美国固定搭配 amusement park（游乐园）",
-      "报刊里 with amusement（带着好笑的心情）是常见写法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ə ˈmjuz mənt",
-     "fastIpa": "əˈmjuzmənt",
-     "notes": "重音在第二音节；开头的 a 弱读 /ə/；-ment 轻读 /mənt/，不要逐字重读。"
-    },
-    "usageNotes": "区分 amusement 与 entertainment：前者是『觉得好玩的感受和消遣』，后者是『供给观众的节目产业』。amusement park 是必背搭配；to my amusement 是书面小品里『令我好笑的是』的地道说法。"
-   }
-  },
-  {
-   "id": "13",
-   "word": "painting",
-   "chinese": "绘画；油画",
-   "ipa": "ˈpeɪntɪŋ",
-   "image": "vocab/hobbies/13.webp",
-   "analysis": {
-    "sense": "The art of making pictures with paint; also, a picture produced with paint, such as an oil painting.",
-    "definition": "Creating art with paints and brushes (or other tools) on paper, canvas, or walls; also the finished work itself.",
-    "forms": [
-     "paintings"
-    ],
-    "wordFamily": [
-     {
-      "word": "paint",
-      "pos": "verb",
-      "chinese": "画；油漆"
-     },
-     {
-      "word": "paint",
-      "pos": "noun",
-      "chinese": "油漆；颜料"
-     },
-     {
-      "word": "painter",
-      "pos": "noun",
-      "chinese": "画家；油漆工"
-     }
-    ],
-    "synonyms": [
-     "drawing (line-based)",
-     "artwork"
-    ],
-    "antonyms": [
-     "drawing"
-    ],
-    "confusables": [
-     "painting",
-     "printing"
-    ],
-    "examples": [
-     "She took up oil painting after she retired.",
-     "There's a beautiful painting of the coast above the fireplace."
-    ],
-    "history": "源自拉丁语 pingere（画、描绘），经古法语进入英语；paint 先指颜料和涂抹的动作，painting 则是『用颜料作画』这门艺术和它的成品——和 drawing 的线条不同，painting 的灵魂是色彩与涂抹，所以中文里它常对应『绘画、油画』。",
-    "mnemonic": "paint 是颜料：painting 就是『玩颜料的画』——有颜色、要涂抹，和 drawing 的铅笔线条正好成一对。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Painting' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "谈爱好时高频，常具体说 oil painting（油画）、watercolor painting（水彩画）；注意它和刷墙的 painting 是同一个词，靠语境分。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；作爱好讲时两地都常用 oil / watercolor 加在前面说清画种。",
-     "evidence": [
-      "美国社区课常见课名 Oil Painting for Beginners",
-      "日常说法 take up painting（开始学画画）"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈpeɪn tɪŋ",
-     "fastIpa": "ˈpeɪntɪŋ",
-     "notes": "重音在第一音节；ai 读 /eɪ/；t 在自然语速里常弱化，但慢读保持 /t/。"
-    },
-    "usageNotes": "和 drawing 的分工务必记清：drawing 是线条（铅笔、钢笔），painting 是颜料涂抹（油画、水彩）。作名词指『一幅画』时是可数的 a painting；指这门活动时不可数。海报 gloss『绘画』正确，本卡补上『油画』以便和 drawing 区分。"
-   }
-  },
-  {
-   "id": "14",
-   "word": "diversion",
-   "chinese": "消遣",
-   "ipa": "dɪˈvɝʒən",
-   "image": "vocab/hobbies/14.webp",
-   "analysis": {
-    "sense": "An enjoyable activity that takes your mind off work or worries; also, a change of direction or a distraction in other uses.",
-    "definition": "Something done for pleasure that distracts you from routine or stress; a pleasant escape, often a light pastime.",
-    "forms": [
-     "diversions"
-    ],
-    "wordFamily": [
-     {
-      "word": "divert",
-      "pos": "verb",
-      "chinese": "转移；使转向"
-     },
-     {
-      "word": "diverse",
-      "pos": "adjective",
-      "chinese": "多样的"
-     }
-    ],
-    "synonyms": [
-     "pastime",
-     "distraction",
-     "recreation"
-    ],
-    "antonyms": [
-     "routine",
-     "work"
-    ],
-    "confusables": [
-     "diversion",
-     "division"
-    ],
-    "examples": [
-     "Chess is a nice diversion after a long day at the office.",
-     "The little town offers few diversions in winter."
-    ],
-    "history": "源自拉丁语 divertere（转向、岔开），由 di-（分开）加 vertere（转）构成；本义是『把路线或注意力转开』，军事上指佯攻、交通上指绕行，引申到生活里就是『把心思从正事上岔开的消遣』——消遣的本质就是一次愉快的分心。",
-    "mnemonic": "diversion 是『转个弯』：把脑子从正事上转开一会儿，就是消遣——转向，就是它的记忆钩子。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Diversion' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "正式",
-     "explanation": "语气比 pastime 文气、略正式，日常口语里美国人更常说 a fun distraction 或 just for fun；读书面和评论时更常见。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "词本身美英通用，但读音不同：美式带儿化 /dɪˈvɝʒən/，海报标的是英式无 r 读法，本卡按美式收录。",
-     "evidence": [
-      "美国报刊评论里 a welcome diversion（令人愉快的消遣）是常见搭配",
-      "美式词典标注的儿化读法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "dɪ ˈvɝ ʒən",
-     "fastIpa": "dɪˈvɝʒən",
-     "notes": "重音在第二音节；美式读法里 ver 带儿化音 /vɝ/，不要按海报的英式标音读成不带 r 的长音；-sion 读 /ʒən/。"
-    },
-    "usageNotes": "diversion 的『消遣』义偏书面，日常对话慎用以免显得端着；它还有『绕行、转移』义，如 traffic diversion（交通改道），读新闻时靠语境判断。海报 gloss『消遣』正确，但 IPA 为英式，本卡已订正为美式儿化读法。"
-   }
-  },
-  {
-   "id": "15",
-   "word": "art",
-   "chinese": "艺术",
-   "ipa": "ɑrt",
-   "image": "vocab/hobbies/15.webp",
-   "analysis": {
-    "sense": "Paintings, drawings, music, and other creative works; also, the skill of creating such works.",
-    "definition": "Creative expression through visual works, performance, or craft; also used broadly for a skill done with great ability.",
-    "forms": [
-     "arts"
-    ],
-    "wordFamily": [
-     {
-      "word": "artist",
-      "pos": "noun",
-      "chinese": "艺术家"
-     },
-     {
-      "word": "artistic",
-      "pos": "adjective",
-      "chinese": "艺术的；有艺术感的"
-     },
-     {
-      "word": "artwork",
-      "pos": "noun",
-      "chinese": "艺术作品"
-     }
-    ],
-    "synonyms": [
-     "fine art",
-     "creativity"
-    ],
-    "antonyms": [
-     "science (contrast in school subjects)"
-    ],
-    "confusables": [
-     "art",
-     "heart"
-    ],
-    "examples": [
-     "Art is her favorite subject at school.",
-     "He collects modern art from local artists."
-    ],
-    "history": "源自拉丁语 ars（技艺、技能），本义宽泛到包括一切『做得精巧的本事』；所以 art 既指绘画雕塑等艺术，也保留在 the art of cooking（烹饪的艺术）这类说法里——技艺练到极致，就是艺术，这是这个词两千年来没变过的核心。",
-    "mnemonic": "art 的老本义是『手艺到家』：任何事做到极致都叫 art——记住 the art of ... 这个句型，这个词就活了。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Art' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "学校科目、爱好、职业语境都通用；the arts 指文艺门类整体，art 单数更偏视觉艺术和这门课。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "词本身美英通用，但读音必须用美式儿化 /ɑrt/；海报标的 a:rt 是英式无 r 读法，本卡已按美式订正。",
-     "evidence": [
-      "美国学校课程名 Art 是固定科目名",
-      "美式固定说法 state-of-the-art（最先进的）人人会用"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ɑrt",
-     "fastIpa": "ɑrt",
-     "notes": "只有一个音节；美式读法带 r 音 /ɑrt/，不要按海报的英式长音读成没有 r 的 /aːt/。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 为英式读法，本卡订正为美式 /ɑrt/。实用句型：the art of + 名词/动名词，如 the art of negotiation；形容人有天赋说 She's a true artist。注意 art 作科目时不加冠词：I love art class."
-   }
-  },
-  {
-   "id": "16",
-   "word": "avocation",
-   "chinese": "业余爱好",
-   "ipa": "ˌævəˈkeɪʃən",
-   "image": "vocab/hobbies/16.webp",
-   "analysis": {
-    "sense": "A hobby or activity you do in addition to your main job, purely because you enjoy it.",
-    "definition": "Something you regularly do for pleasure outside your main occupation; a formal word for a hobby or sideline pursuit.",
-    "forms": [
-     "avocations"
-    ],
-    "wordFamily": [
-     {
-      "word": "vocation",
-      "pos": "noun",
-      "chinese": "职业；使命感的工作"
-     }
-    ],
-    "synonyms": [
-     "hobby",
-     "pastime",
-     "sideline"
-    ],
-    "antonyms": [
-     "vocation",
-     "profession"
-    ],
-    "confusables": [
-     "avocation",
-     "vacation"
-    ],
-    "examples": [
-     "Music is his avocation — his day job is accounting.",
-     "She turned her avocation into a small business."
-    ],
-    "history": "源自拉丁语 avocatio（把注意力叫开、岔开），由 a-（离开）加 vocare（呼唤）构成；字面是『把你从正职里叫开的那件事』——17 世纪它先指副业，后来重心移到『工余真正热爱的事』，和 vocation（天职、正业）正好成一对反义词。",
-    "mnemonic": "a- 是『离开』，vocation 是『正职的召唤』：avocation 就是把你从正职里『叫走』的那个爱好——一对词一起记。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Avocation' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "正式",
-     "explanation": "明显偏正式和书面，日常口语里美国人几乎都说 hobby； avocation 多出现在人物报道、正式简历和文学作品里，认识它主要是为了读懂。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用但都偏书面；读音按美式标准标注，海报标音中 -cation 一段明显错乱，本卡已重标。",
-     "evidence": [
-      "美国人物特稿里常见的正式用词，如 His avocation is ...",
-      "正式词典把它列为 hobby 的正式同义词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˌæ və ˈkeɪ ʃən",
-     "fastIpa": "ˌævəˈkeɪʃən",
-     "notes": "重音在第三音节 -ca-；开头 a 读 /æ/；-tion 读 /ʃən/，海报标音把这一段写乱了，本卡按标准美式读法重标。"
-    },
-    "usageNotes": "⚠️ 海报 gloss 写『副业；业余爱好』容易误导：现代英语里 avocation 的核心义是业余爱好，『副业赚钱』要用 side job / side hustle（美式口语），本卡卡面订正为『业余爱好』。日常说话别用它装正式，说 hobby 就好；它最大的价值是和 vocation 成对出现在阅读里。别和 vacation（假期）拼混，只差一个字母位置。"
-   }
-  },
-  {
-   "id": "17",
-   "word": "music",
-   "chinese": "音乐",
-   "ipa": "ˈmjuzɪk",
-   "image": "vocab/hobbies/17.webp",
-   "analysis": {
-    "sense": "Sounds made by voices or instruments in a pleasing pattern; also, the art and business of creating such sounds.",
-    "definition": "Instrumental or vocal sounds combined in a structured, enjoyable way; as a hobby it covers listening to, playing, and making music.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "musical",
-      "pos": "adjective",
-      "chinese": "音乐的；有音乐天赋的"
-     },
-     {
-      "word": "musical",
-      "pos": "noun",
-      "chinese": "音乐剧"
-     },
-     {
-      "word": "musician",
-      "pos": "noun",
-      "chinese": "音乐家；乐手"
-     }
-    ],
-    "synonyms": [
-     "tunes (informal)",
-     "melody"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "music",
-     "magic"
-    ],
-    "examples": [
-     "Music is a huge part of my life — I play guitar every day.",
-     "What kind of music do you listen to?"
-    ],
-    "history": "源自希腊语 mousike（缪斯女神的艺术），缪斯是掌管文艺的九位女神；music 因此天生带着『艺术』的光环。经拉丁语和古法语进入英语后，它既指具体的乐曲，也指音乐这门艺术和整个音乐产业。",
-    "mnemonic": "music 的词源是缪斯女神 Mousa：音乐就是女神管的艺术——想到缪斯，music 和 musical、musician 一串全记住。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Music' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "最高频的基础词之一，谈爱好必用；问喜好时 What kind of music ...? 是美国人最自然的开场白之一。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，没有读音和用法的地区差异。",
-     "evidence": [
-      "美国日常对话高频问句 What kind of music do you like?",
-      "爱好回答固定说法 I love music / I play music"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈmju zɪk",
-     "fastIpa": "ˈmjuzɪk",
-     "notes": "重音在第一音节；开头 mu- 读 /mju/，带一个小小的 y 音；s 在这里读 /z/，不要读成 /s/。"
-    },
-    "usageNotes": "music 是不可数名词，不能说 a music，要说 a piece of music / a song；『听音乐』是 listen to music（别漏 to），『弹/演奏』乐器用 play。海报标音基本正确，本卡按标准美式 IPA 规范符号。"
-   }
-  },
-  {
-   "id": "18",
-   "word": "game",
-   "chinese": "游戏",
-   "ipa": "ɡeɪm",
-   "image": "vocab/hobbies/18.webp",
-   "analysis": {
-    "sense": "An activity or sport with rules that people play for fun, competing or cooperating with others; also, one match of a sport.",
-    "definition": "A structured play activity with rules, played for enjoyment or competition — board games, video games, card games, or sports matches.",
-    "forms": [
-     "games"
-    ],
-    "wordFamily": [
-     {
-      "word": "gamer",
-      "pos": "noun",
-      "chinese": "游戏玩家"
-     },
-     {
-      "word": "gaming",
-      "pos": "noun",
-      "chinese": "玩游戏；游戏产业"
-     }
-    ],
-    "synonyms": [
-     "match (for sports)",
-     "play"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "game",
-     "fame"
-    ],
-    "examples": [
-     "We played a board game after dinner.",
-     "Are you going to watch the game on Sunday?"
-    ],
-    "history": "源自古英语 gamen（欢乐、嬉戏），和『人一起开心』的古义有关；它先指一切嬉戏，后来固定为『有规则的游戏或比赛』。美国人说 the game 还常常默认指当下最受关注的那场球赛——语境决定它是哪一场。",
-    "mnemonic": "game 的祖先就是『一群人一起乐』：有规则、有人一起玩，才成一场 game——记住这个热闹画面。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Game' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语高频词；video game、board game、card game 是三大固定分类，美国孩子和成人都天天说。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；注意美国人说 watch the game 多指美式足球、篮球等赛事直播，是地道的日常说法。",
-     "evidence": [
-      "美国日常说法 watch the game（看球赛直播）",
-      "固定分类词 video game / board game 美英通用"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ɡeɪm",
-     "fastIpa": "ɡeɪm",
-     "notes": "只有一个音节；a 读双元音 /eɪ/，从 /e/ 滑向 /ɪ/，不要读成单个长音。"
-    },
-    "usageNotes": "game 既是『游戏』也是『一场比赛』：a football game 是一场球赛，不是电子游戏。作爱好讲要具体：video games、board games。另注意 game 还有『猎物』义（big game 大型猎物），阅读时靠语境分。"
-   }
-  },
-  {
-   "id": "19",
-   "word": "sport",
-   "chinese": "运动",
-   "ipa": "spɔrt",
-   "image": "vocab/hobbies/19.webp",
-   "analysis": {
-    "sense": "Physical activities and games with rules, played for fun, exercise, or competition, such as soccer, tennis, or swimming.",
-    "definition": "Organized physical activity with rules and usually competition, done for enjoyment, fitness, or professionally.",
-    "forms": [
-     "sports"
-    ],
-    "wordFamily": [
-     {
-      "word": "sporty",
-      "pos": "adjective",
-      "chinese": "爱运动的；运动风的"
-     },
-     {
-      "word": "sportsman",
-      "pos": "noun",
-      "chinese": "运动员（旧称）"
-     }
-    ],
-    "synonyms": [
-     "athletics",
-     "exercise"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "sport",
-     "support"
-    ],
-    "examples": [
-     "Sport is a great way to stay healthy and make friends.",
-     "What's your favorite sport to watch?"
-    ],
-    "history": "源自古法语 desport（消遣、娱乐），再上溯拉丁语 deportare（带走、岔开）——和 diversion 同源同理：运动最初就是『把人从劳作里带开的消遣』；进入英语后词头脱落成 sport，义项收窄到有规则的身体竞技，但英国英语至今还保留一点『玩笑、消遣』的老影子。",
-    "mnemonic": "sport 和 diversion 是亲戚：都是『把人从正事里带开』——一个用身体、一个用心思，消遣的一家子。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sport' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面通用；注意美式英语谈整体体育活动时更常说 sports（复数），单数 sport 多指某一项运动或较正式的统称。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "词本身美英通用，但用法有细微差别：美式日常说 play sports（复数），英式说 do sport 更常见；读音上美式带 r 音，海报标的是英式无 r 长音，本卡按美式 /spɔrt/ 收录。",
-     "evidence": [
-      "美国人日常固定说法 play sports / sports bar / sports news",
-      "美式问法 What's your favorite sport?"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "spɔrt",
-     "fastIpa": "spɔrt",
-     "notes": "只有一个音节；美式读法带 r 音 /spɔrt/，不要按海报标音读成英式的长音无 r 版。"
-    },
-    "usageNotes": "⚠️ 海报 IPA 为英式读法，本卡订正为美式儿化 /spɔrt/。在美国说『我喜欢运动』最地道的是 I love sports（复数）；问单项才用单数：My favorite sport is tennis。别把 support（支持）读混，两词只差一个音节的重音位置。"
-   }
-  },
-  {
-   "id": "20",
-   "word": "activity",
-   "chinese": "活动",
-   "ipa": "ækˈtɪvəti",
-   "image": "vocab/hobbies/20.webp",
-   "analysis": {
-    "sense": "Something you do for work, fun, or a purpose; in the hobby context, a thing you do in your free time.",
-    "definition": "A specific thing that people do, especially something organized or done regularly — from outdoor activities to classroom activities.",
-    "forms": [
-     "activities"
-    ],
-    "wordFamily": [
-     {
-      "word": "active",
-      "pos": "adjective",
-      "chinese": "活跃的；积极的"
-     },
-     {
-      "word": "actively",
-      "pos": "adverb",
-      "chinese": "积极地"
-     },
-     {
-      "word": "action",
-      "pos": "noun",
-      "chinese": "行动"
-     }
-    ],
-    "synonyms": [
-     "pastime (for leisure)",
-     "event"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "activity",
-     "act"
-    ],
-    "examples": [
-     "Hiking is my favorite outdoor activity.",
-     "The camp offers activities like swimming and archery."
-    ],
-    "history": "源自拉丁语 activus（行动的），由 agere（做、驱动）派生；activity 的核心就是『动起来做的事』，所以它范围极广：课堂活动、户外活动、商业活动都能用——在本主题里，它是把 hobby 具体化时最万能的那个词。",
-    "mnemonic": "act 是『做』：activity 就是『在做的事』本身——范围最大的活动词，记不住具体词时先想到它。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Activity' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "中性",
-     "explanation": "万能中性词，学校、旅游、活动介绍里高频；日常口语里美国人列爱好时常说 outdoor activities、weekend activities。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；海报标音错乱严重（把 æ 写成 ee、丢了音节），本卡按标准美式 /ækˈtɪvəti/ 完全重标。",
-     "evidence": [
-      "美国旅游与学校语境固定说法 outdoor activities",
-      "日常说法 weekend activities 美英通用"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "æk ˈtɪ və ti",
-     "fastIpa": "ækˈtɪvəti",
-     "notes": "重音在第二音节；开头 a 读 /æ/；美式自然语速里第二个 t 常读成闪音，听感接近 ak-TIV-uh-dee。"
-    },
-    "usageNotes": "⚠️ 海报 IPA『eek'trvati』多处错误，本卡已订正。activity 是可数名词，列举爱好时多用复数 activities；它本身不带『爱好』义，必须靠 outdoor / leisure / weekend 等词或语境点明是休闲活动。"
-   }
-  },
-  {
-   "id": "21",
-   "word": "pursuit",
-   "chinese": "追求；业余爱好",
-   "ipa": "pɚˈsut",
-   "image": "vocab/hobbies/21.webp",
-   "analysis": {
-    "sense": "An activity you spend time on, especially a hobby or intellectual interest; also, the act of chasing or seeking something.",
-    "definition": "A hobby or interest pursued over time (in phrases like leisure pursuits); more generally, the act of pursuing a goal or a person.",
-    "forms": [
-     "pursuits"
-    ],
-    "wordFamily": [
-     {
-      "word": "pursue",
-      "pos": "verb",
-      "chinese": "追求；从事"
-     },
-     {
-      "word": "pursuer",
-      "pos": "noun",
-      "chinese": "追求者"
-     }
-    ],
-    "synonyms": [
-     "hobby (informal)",
-     "pastime",
-     "interest"
-    ],
-    "antonyms": [
-     "neglect"
-    ],
-    "confusables": [
-     "pursuit",
-     "suit"
-    ],
-    "examples": [
-     "Reading and gardening are her favorite pursuits.",
-     "He moved to New York in pursuit of a music career."
-    ],
-    "history": "源自古法语 poursuite（追赶），再上溯拉丁语 prosequi（跟随到底）；本义是『一路追下去』，所以它既指警察追捕、追求目标，也引申为『长期投入去做的爱好』——爱好在它眼里不是随便玩玩，而是值得一直追下去的事，这正是它语气偏正式的原因。",
-    "mnemonic": "pursuit 是『追到底』：把爱好当成值得长期追下去的事——这个『追』字就是它比 hobby 更认真、更文气的原因。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Pursuit' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the theme of hobbies and interests.",
-    "register": {
-     "level": "正式",
-     "explanation": "『业余爱好』义偏正式和书面，固定搭配是 leisure pursuits / outdoor pursuits；日常口语说爱好用 hobby，pursuit 更多出现在文章和正式介绍里。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；『爱好』义两地都偏书面，美式日常口语中更常见的是它『追求、追赶』的义项，如 in pursuit of happiness（追求幸福，美国独立宣言名句）。",
-     "evidence": [
-      "美国《独立宣言》名句 the pursuit of happiness",
-      "正式文章固定搭配 leisure pursuits"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "pɚ ˈsut",
-     "fastIpa": "pɚˈsut",
-     "notes": "重音在第二音节；开头 pur- 在美式里弱读成儿化的 /pɚ/；suit 在这里读 /sut/，不要读成西装 suit 的慢读拼法误导。"
-    },
-    "usageNotes": "海报 gloss『追求；爱好』两个义项都在，但要注意分工：日常说『我的爱好』别用 pursuit 装正式，用 hobby；pursuit 的爱好义只在 leisure pursuits 这类固定搭配里自然。它最出圈的用法是 in pursuit of + 目标。"
-   }
-  }
- ]
+    {
+      "id": "21",
+      "word": "pursuit",
+      "chinese": "追求；业余爱好",
+      "ipa": "/pɚˈsut̚/",
+      "image": "vocab/hobbies/21.webp",
+      "analysis": {
+        "translation": "爱好；消遣；追求",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'pursuit' meaning an activity one spends time on is natural American and British English, but it is formal or written; it is most common in 'leisure pursuits' and 'outdoor pursuits'.",
+          "evidence": [
+            "Typical in writing: 'leisure pursuits', 'intellectual pursuits', 'artistic pursuits'.",
+            "In speech Americans usually say 'hobby' or 'interest' instead.",
+            "The other main sense, chasing or seeking, appears in 'in pursuit of' and 'the pursuit of happiness' from the Declaration of Independence."
+          ]
+        },
+        "terms": [
+          {
+            "term": "pursuit",
+            "chinese": "爱好；消遣；追求",
+            "ipa": "/pɚˈsut/",
+            "originalMeaning": "An activity that someone spends time and effort on, especially for pleasure; more generally, the act of chasing or seeking something. Formal or written register.",
+            "synonyms": [
+              "hobby",
+              "pastime",
+              "interest",
+              "activity"
+            ],
+            "antonyms": [
+              "obligation",
+              "chore"
+            ],
+            "examples": [
+              "Her weekends are filled with outdoor pursuits like rock climbing and trail running.",
+              "He gave up intellectual pursuits for a while to focus on his startup."
+            ],
+            "historicalEvolution": "From Anglo-Norman 'purseute', from Old French 'poursuite', related to 'pursue' and ultimately to Latin 'prosequi' (to follow). It first meant persecution or chasing in Middle English; the sense of an occupation or hobby developed from the 16th century."
+          },
+          {
+            "term": "leisure pursuits",
+            "chinese": "休闲活动；业余爱好",
+            "ipa": "/ˈliʒɚ pɚˌsuts/",
+            "originalMeaning": "Activities done for enjoyment in free time; a formal collocation found in surveys, travel writing, and journalism.",
+            "synonyms": [
+              "hobbies",
+              "pastimes",
+              "leisure activities"
+            ],
+            "antonyms": [
+              "work responsibilities"
+            ],
+            "examples": [
+              "The survey asked retirees about their favorite leisure pursuits.",
+              "The town markets itself to people with outdoor leisure pursuits like skiing and fishing."
+            ],
+            "historicalEvolution": "A collocation common in British and American formal writing since the 19th century."
+          },
+          {
+            "term": "in pursuit of",
+            "chinese": "追求；追赶",
+            "ipa": "/ɪn pɚˈsut əv/",
+            "originalMeaning": "Trying to get or achieve something, or chasing someone.",
+            "synonyms": [
+              "seeking",
+              "chasing",
+              "going after"
+            ],
+            "antonyms": [
+              "giving up on"
+            ],
+            "examples": [
+              "She moved to Los Angeles in pursuit of an acting career.",
+              "Two police cars sped past in pursuit of the stolen truck."
+            ],
+            "historicalEvolution": "Recorded since the 16th century; 'the pursuit of happiness' in the US Declaration of Independence (1776) made the word's seeking sense especially resonant in American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/pɚ.ˈsut/",
+          "fastIpa": "/pɚˈsut̚/",
+          "carefulSpeakerGuide": "per-SOOT: two syllables, stress on the second. The first syllable is a weak r-colored schwa (pɚ), not 'pur' with a full vowel. The u is long 'oo' as in 'suit', and the i is silent.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to a quick 'pr': 'pr-SOOT'.",
+            "In 'in pursuit of', the t flaps before the vowel: 'in pr-SOO-dəv'."
+          ],
+          "intonationAndChunking": "Alone: purSUIT ↘. In 'LEIsure purSUITS ↘' both words carry stress, with the main focus on 'SUITS'; 'in purSUIT of a CAreer ↘'.",
+          "keyDifference": "Stress the second syllable and keep the first one weak; Chinese speakers often stress 'PUR-suit' or pronounce the silent i."
+        },
+        "grammar": {
+          "structure": "Countable noun (uncountable for the act of chasing)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pursuit",
+              "explanation": "Countable for an activity, usually plural with an adjective: 'leisure pursuits', 'artistic pursuits'. Uncountable for chasing or seeking: 'in pursuit of', 'the pursuit of knowledge'. Verb: pursue (to chase, to follow a career or hobby: 'pursue photography'). Spelling: -suit, as in 'suit'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a woman rock climbing on a sunlit sandstone cliff with a rope and harness, a partner belaying from below, desert scrub and blue sky around, clear afternoon light. No text, letters, logos, captions or watermarks; not an illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/pɚˈsut̚/"
+      }
+    }
+  ]
 }

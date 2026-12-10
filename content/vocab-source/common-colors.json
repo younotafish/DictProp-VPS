@@ -12,1195 +12,1939 @@
       "id": "01",
       "word": "magenta",
       "chinese": "洋红色",
-      "ipa": "məˈdʒɛntə",
+      "ipa": "/məˈdʒɛnə/",
       "image": "vocab/common-colors/01.webp",
       "analysis": {
-        "sense": "A vivid purplish-red color, between pink and purple, used as one of the basic printing inks.",
-        "definition": "A bright, saturated color that mixes red with a strong hint of purple; with cyan, yellow, and black it forms the CMYK printing set.",
-        "examples": [
-          "The printer ran out of magenta ink.",
-          "She wore a magenta scarf with a black coat."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "pink",
-          "purple"
-        ],
-        "history": "1860 年前后得名于意大利 Magenta 战役（1859 年法撒联军在此击败奥军），新合成的苯胺染料借战役名走红，颜色名就此固定。",
-        "mnemonic": "magenta 是印刷四色里的『洋红』，比 pink 艳、比 purple 红。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'magenta' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常口语里不如 pink 常用，多见于印刷、设计和颜料语境；说衣服颜色时美国人也直接用。"
-        },
+        "translation": "洋红色；品红色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国打印店和设计软件里 magenta 是标准术语。",
+          "explanation": "Yes — 'magenta' is the standard name in American and British English for this vivid purplish red, though in casual talk Americans often say 'hot pink' or 'fuchsia' for similar shades.",
           "evidence": [
-            "美国打印机墨盒标 CMYK，M 就是 magenta",
-            "设计软件色板里 magenta 是固定色名"
+            "It is the technical name of the M in CMYK printer ink, so it is common in printing, design and photography.",
+            "In fashion and casual speech, 'hot pink' or 'fuchsia' is often used for nearly the same color.",
+            "Neutral register; slightly more technical than 'pink' or 'purple'."
           ]
         },
+        "terms": [
+          {
+            "term": "magenta",
+            "chinese": "洋红色；品红色",
+            "ipa": "/məˈdʒɛntə/",
+            "originalMeaning": "A bright, saturated purplish-red color between pink and purple; one of the three primary inks in color printing.",
+            "synonyms": [
+              "fuchsia",
+              "hot pink",
+              "purplish red"
+            ],
+            "antonyms": [
+              "green"
+            ],
+            "examples": [
+              "The printer is out of magenta ink, so all the photos look green.",
+              "She dyed the tips of her hair magenta for the summer."
+            ],
+            "historicalEvolution": "Named after the town of Magenta in northern Italy, site of an 1859 battle; a new aniline dye of this color was introduced the same year and named in its honor."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mə ˈdʒɛn tə",
-          "fastIpa": "məˈdʒɛntə",
-          "notes": "三音节，重音在第二音节：mə-JEN-tə；首音节弱读 /mə/，别读成『马金塔』。"
+          "slowIpa": "/mə.ˈdʒɛn.tə/",
+          "fastIpa": "/məˈdʒɛnə/",
+          "carefulSpeakerGuide": "Three syllables: muh-JEN-tuh. Stress the middle syllable; the first and last are weak schwas. The g is soft, like j in 'jam'.",
+          "fastSpeechFeatures": [
+            "After n, the t is often dropped in casual speech: /məˈdʒɛnə/.",
+            "Both unstressed vowels reduce to schwa."
+          ],
+          "intonationAndChunking": "In 'maGENta INK' both 'gen' and 'ink' are stressed, with the main fall on 'ink'.",
+          "keyDifference": "Stress the middle syllable and use a soft g: muh-JEN-tuh, not MA-gen-ta with a hard g."
         },
-        "usageNotes": "海报标音把弱读元音写成了 e，本卡按美式重标 məˈdʒɛntə。magenta 比 pink 更艳更偏紫，日常说粉色衣服多用 pink。"
+        "grammar": {
+          "structure": "Adjective and uncountable noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "magenta",
+              "explanation": "Used before a noun ('a magenta scarf') or after a linking verb ('The sky turned magenta'). As a noun it is usually uncountable ('a splash of magenta'). Comparison uses 'more magenta', not '-er'. Shades are described with compounds such as 'deep magenta'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a field of vivid magenta bougainvillea flowers spilling over a white stucco wall in bright sunlight; medium-wide shot, saturated natural color, clear blue sky above. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/məˈdʒɛnə/"
       }
     },
     {
       "id": "02",
       "word": "apricot",
       "chinese": "杏色",
-      "ipa": "ˈæprɪˌkɑt",
+      "ipa": "/ˈæprɪkɑʔ/",
       "image": "vocab/common-colors/02.webp",
       "analysis": {
-        "sense": "A pale orange-yellow color like the skin of a ripe apricot.",
-        "definition": "A soft, light orange with a yellow tint, named after the apricot fruit; used for paint, fabric, and clothing colors.",
-        "examples": [
-          "The bedroom walls are a pale apricot.",
-          "She chose an apricot dress for the spring party."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "apricot",
-            "pos": "noun",
-            "chinese": "杏子（同词另一义）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "peach",
-          "orange"
-        ],
-        "history": "apricot 源自拉丁语 praecoquum（早熟的），经阿拉伯语、法语进入英语；先指果子，后来借果皮颜色指杏色。",
-        "mnemonic": "杏子 apricot 的皮是什么色，apricot 色就是什么色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'apricot' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "颜色义多见于涂料、服装和家居描述，日常口语说浅橙色也可用 light orange。"
-        },
+        "translation": "杏色；杏黄色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国涂料色卡上 apricot 是常见色名。",
+          "explanation": "Yes — 'apricot' is used for this pale orange in American English, mainly in fashion, paint and decorating; in everyday talk Americans more often say 'peach'.",
           "evidence": [
-            "美国涂料店色卡常用 apricot 命名浅橙色",
-            "服装电商用 apricot 标注浅橙色款"
+            "Common on clothing, paint chips and dog-breed color descriptions (an apricot poodle).",
+            "In casual conversation 'peach' or 'light orange' is far more frequent for this shade.",
+            "Americans pronounce it both /ˈæprɪkɑt/ and /ˈeɪprɪkɑt/; both are standard."
           ]
         },
+        "terms": [
+          {
+            "term": "apricot",
+            "chinese": "杏色；杏黄色",
+            "ipa": "/ˈæprɪˌkɑt/ or /ˈeɪprɪˌkɑt/",
+            "originalMeaning": "A soft, pale orange color with a yellow or pinkish tint, like the flesh of a ripe apricot. Mostly used in fashion, paint and design.",
+            "synonyms": [
+              "peach",
+              "light orange",
+              "salmon"
+            ],
+            "antonyms": [
+              "teal"
+            ],
+            "examples": [
+              "The bridesmaids wore apricot dresses for the fall wedding.",
+              "We painted the nursery a soft apricot."
+            ],
+            "historicalEvolution": "The fruit name came into English in the 1500s via French and Spanish from Arabic 'al-barqūq', ultimately from Latin 'praecoquum' (early-ripening). Its use as a color name dates from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæ prɪ ˌkɑt",
-          "fastIpa": "ˈæprɪˌkɑt",
-          "notes": "三音节，重音在第一音节；美国也有 ˈeɪprɪˌkɑt 的读法，两种都可接受。"
+          "slowIpa": "/ˈæp.rɪ.ˌkɑt/",
+          "fastIpa": "/ˈæprɪkɑʔ/",
+          "carefulSpeakerGuide": "Three syllables: AP-ri-cot (or AY-pri-cot). Main stress on the first syllable; the last syllable has a full 'ah' vowel with lighter stress. Both first-syllable vowels are accepted in American English.",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop: /ˈæprɪkɑʔ/.",
+            "The middle vowel is short and quick."
+          ],
+          "intonationAndChunking": "In 'an APricot DRESS' both 'ap' and 'dress' are stressed, the main fall on 'dress'.",
+          "keyDifference": "Stress the first syllable, not 'a-PRI-cot', and keep the last vowel 'ah', not 'oh'."
         },
-        "usageNotes": "海报标音把词尾写成长音，本卡按美式重标 ˈæprɪˌkɑt。⚠️ 本词在《各种水果》里是『杏子』（果实），这里是借果皮颜色指『杏色』，同词不同义。"
+        "grammar": {
+          "structure": "Adjective and noun (also the countable noun for the fruit)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "apricot",
+              "explanation": "As a color it works like an adjective ('apricot walls') or an uncountable noun ('a shade of apricot'). Comparison uses 'more apricot'. As the fruit it is a countable noun ('two apricots')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cozy bedroom with soft apricot-colored walls and matching linen bedding, a bowl of fresh apricots on the nightstand; medium-wide interior shot, gentle morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈæprɪkɑʔ/"
       }
     },
     {
       "id": "03",
       "word": "red",
       "chinese": "红色",
-      "ipa": "rɛd",
+      "ipa": "/rɛd/",
       "image": "vocab/common-colors/03.webp",
       "analysis": {
-        "sense": "The color of blood and ripe strawberries, the warmest of the basic colors.",
-        "definition": "The color at the long-wavelength end of the visible spectrum, like blood, fire trucks, and ripe tomatoes.",
-        "examples": [
-          "She painted her nails bright red.",
-          "The red light means stop."
-        ],
-        "forms": [
-          "redder",
-          "reddest"
-        ],
-        "wordFamily": [
-          {
-            "word": "reddish",
-            "pos": "adjective",
-            "chinese": "略带红色的"
-          },
-          {
-            "word": "redness",
-            "pos": "noun",
-            "chinese": "红色；发红"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "pink",
-          "orange"
-        ],
-        "history": "源自古英语 rēad，是英语最古老的颜色词之一，与德语 rot、拉丁语 ruber 同源，都来自印欧语『红』的词根。",
-        "mnemonic": "red 就是血和红灯的红，最基础的暖色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'red' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的颜色词，日常、交通、节庆语境无处不在。"
-        },
+        "translation": "红色；红的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，拼写读音完全一致。",
+          "explanation": "Yes — 'red' is the basic color word in all English; American English also uses it in political talk, where 'red states' lean Republican.",
           "evidence": [
-            "美国红绿灯 red light 表示停",
-            "美国国旗 red, white, and blue 是固定说法"
+            "'Red state' and 'blue state' are specifically American political shorthand.",
+            "Idioms like 'see red', 'red flag' and 'in the red' are everyday American speech.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "red",
+            "chinese": "红色；红的",
+            "ipa": "/rɛd/",
+            "originalMeaning": "The color of blood, ripe tomatoes and stop signs, at the long-wavelength end of the visible spectrum.",
+            "synonyms": [
+              "scarlet",
+              "crimson",
+              "ruby",
+              "cherry"
+            ],
+            "antonyms": [
+              "green"
+            ],
+            "examples": [
+              "She showed up in a bright red coat.",
+              "His face turned red when they started singing to him."
+            ],
+            "historicalEvolution": "From Old English 'rēad', one of the oldest Indo-European color words, related to German 'rot' and Latin 'ruber'."
+          },
+          {
+            "term": "see red",
+            "chinese": "大怒；火冒三丈",
+            "ipa": "/ˌsi ˈrɛd/",
+            "originalMeaning": "To become suddenly very angry. Informal.",
+            "synonyms": [
+              "lose your temper",
+              "blow up",
+              "fly into a rage"
+            ],
+            "antonyms": [
+              "stay calm",
+              "keep your cool"
+            ],
+            "examples": [
+              "I saw red when he blamed me for his mistake.",
+              "She sees red whenever someone cuts in line."
+            ],
+            "historicalEvolution": "Often linked to the belief that a red cape enrages a bull; recorded from the early 1900s."
+          },
+          {
+            "term": "red flag",
+            "chinese": "危险信号；警示",
+            "ipa": "/ˌrɛd ˈflæɡ/",
+            "originalMeaning": "A warning sign that something is wrong or dangerous; very common in dating and workplace talk.",
+            "synonyms": [
+              "warning sign",
+              "alarm bell",
+              "danger sign"
+            ],
+            "antonyms": [
+              "green flag",
+              "good sign"
+            ],
+            "examples": [
+              "Him refusing to meet my friends was a huge red flag.",
+              "Unexplained charges on the account are a red flag for fraud."
+            ],
+            "historicalEvolution": "Red flags have long signaled danger or battle, for example on beaches and railways; the figurative 'warning sign' sense became common in the 1900s and exploded in online dating talk in the 2010s."
+          },
+          {
+            "term": "in the red",
+            "chinese": "亏损；负债",
+            "ipa": "/ˌɪn ðə ˈrɛd/",
+            "originalMeaning": "Losing money or owing more than you have. Common in business and personal finance.",
+            "synonyms": [
+              "losing money",
+              "in debt",
+              "overdrawn"
+            ],
+            "antonyms": [
+              "in the black",
+              "profitable"
+            ],
+            "examples": [
+              "The restaurant was in the red for its first two years.",
+              "My checking account is in the red again."
+            ],
+            "historicalEvolution": "From the bookkeeping practice of writing losses and debts in red ink; in use since the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɛd",
-          "fastIpa": "rɛd",
-          "notes": "单音节 /rɛd/，元音是短促的 /ɛ/，结尾 d 要读出来，别拖成长音。"
+          "slowIpa": "/rɛd/",
+          "fastIpa": "/rɛd/",
+          "carefulSpeakerGuide": "One syllable: RED. Start with an American r (lips slightly rounded, tongue not touching the roof of the mouth), the short 'eh' vowel, and a light d.",
+          "fastSpeechFeatures": [
+            "The d is often unreleased before a consonant: 'red flag' /ˌrɛd̚ ˈflæɡ/.",
+            "'redder' has a flap: /ˈrɛɾɚ/."
+          ],
+          "intonationAndChunking": "In 'red FLAG' and 'in the RED' the last word takes the main stress.",
+          "keyDifference": "Start with a true American r, not an l or a Chinese-style 'r', and keep the vowel /ɛ/, not 'rad'."
         },
-        "usageNotes": "海报标音 [red] 本来就对，本卡写标准 IPA rɛd。red 还可指『赤字、亏损』，如 in the red。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "red",
+              "explanation": "Before a noun ('a red car') or after a linking verb ('Her eyes were red'). Comparative and superlative: redder, reddest (double d). As a noun: 'dressed in red', 'a deep red'. Related: 'reddish' (somewhat red), 'redden' (become red)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bright red vintage pickup truck parked on a quiet country road beside a golden wheat field; medium-wide shot, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɛd/"
       }
     },
     {
       "id": "04",
       "word": "orange",
       "chinese": "橙色",
-      "ipa": "ˈɔrɪndʒ",
+      "ipa": "/ˈɔrndʒ/",
       "image": "vocab/common-colors/04.webp",
       "analysis": {
-        "sense": "The color between red and yellow, like the peel of an orange.",
-        "definition": "A bright warm color midway between red and yellow, named after the orange fruit; also the fruit itself.",
-        "examples": [
-          "He wore an orange jacket so drivers could see him.",
-          "The sky turned orange at sunset."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "orange",
-            "pos": "noun",
-            "chinese": "橙子；橘子（同词另一义）"
-          },
-          {
-            "word": "orangey",
-            "pos": "adjective",
-            "chinese": "带橙色的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "amber"
-        ],
-        "history": "源自梵语 nāraṅga（橙树），经波斯语、阿拉伯语、法语进入英语；先有果子名，颜色名是借果皮来的。",
-        "mnemonic": "橙子 orange 的皮色就是 orange 色，果子和颜色同名。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'orange' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；交通锥、救生衣的醒目橙在美国随处可见。"
-        },
+        "translation": "橙色；橘色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公路施工区的 orange cones 是日常景象。",
+          "explanation": "Yes — 'orange' is the basic color word in all English for the color between red and yellow.",
           "evidence": [
-            "美国施工区路锥叫 orange cones",
-            "万圣节 orange and black 是固定配色"
+            "Common in American life for traffic cones, safety vests and Halloween decorations.",
+            "'Burnt orange' is a well-known American shade, the color of the University of Texas.",
+            "Pronounced /ˈɔrɪndʒ/ by most Americans, /ˈɑrɪndʒ/ in parts of the Northeast; both are standard."
           ]
         },
+        "terms": [
+          {
+            "term": "orange",
+            "chinese": "橙色；橘色",
+            "ipa": "/ˈɔrɪndʒ/",
+            "originalMeaning": "The bright warm color between red and yellow, like the peel of an orange or a pumpkin.",
+            "synonyms": [
+              "tangerine",
+              "amber",
+              "pumpkin"
+            ],
+            "antonyms": [
+              "blue"
+            ],
+            "examples": [
+              "Road crews wear orange vests so drivers can see them.",
+              "The leaves turn orange and red in October."
+            ],
+            "historicalEvolution": "The fruit name came from Old French 'orenge', via Arabic 'nāranj' from Sanskrit; the n was lost when 'a norange' was heard as 'an orange'. It became a color name in the 1500s; before that English had no separate word for it."
+          },
+          {
+            "term": "burnt orange",
+            "chinese": "焦橙色；深橙色",
+            "ipa": "/ˌbɝnt ˈɔrɪndʒ/",
+            "originalMeaning": "A deep, brownish orange color, popular in fall fashion and decor.",
+            "synonyms": [
+              "rust",
+              "copper",
+              "terracotta"
+            ],
+            "antonyms": [
+              "pastel orange"
+            ],
+            "examples": [
+              "Burnt orange throw pillows make the couch feel warmer.",
+              "Texas fans showed up in burnt orange."
+            ],
+            "historicalEvolution": "Formed like 'burnt sienna', a painter's term for a pigment darkened by heating; used as a color name since the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔr ɪndʒ",
-          "fastIpa": "ˈɔrɪndʒ",
-          "notes": "两音节，重音在第一音节；词尾是 /ndʒ/，别读成『奥润吉』把尾音拆开。"
+          "slowIpa": "/ˈɔr.ɪndʒ/",
+          "fastIpa": "/ˈɔrndʒ/",
+          "carefulSpeakerGuide": "Two syllables: OR-inj. Stress the first syllable, a full American r, then a weak 'ih' and a soft 'j' sound at the end, not 'g'.",
+          "fastSpeechFeatures": [
+            "Many Americans squeeze it into one syllable: /ˈɔrndʒ/.",
+            "In 'orange juice' the two j sounds run together: /ˈɔrɪndʒ ˌdʒus/."
+          ],
+          "intonationAndChunking": "In 'ORange JUICE' and 'burnt ORange' the stress falls on the first syllable of 'orange' and on the following noun.",
+          "keyDifference": "End with /ndʒ/ and reduce the second syllable: OR-inj, not 'o-RANGE' or 'or-an-gee'."
         },
-        "usageNotes": "海报标音把首元音写成长音，本卡按美式重标 ˈɔrɪndʒ。orange 既是橙色也是橙子，靠上下文区分。"
+        "grammar": {
+          "structure": "Adjective and noun (also the countable noun for the fruit)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "orange",
+              "explanation": "Before a noun ('an orange cone') or after a linking verb ('The sky turned orange'). Comparison usually 'more orange'; 'oranger' exists but is rare. 'Orangey' or 'orangish' means somewhat orange. As the fruit it is countable ('three oranges')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pumpkin patch on a farm in autumn, rows of bright orange pumpkins on dry vines with a red barn in the background; wide shot, warm low sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔrndʒ/"
       }
     },
     {
       "id": "05",
       "word": "yellow",
       "chinese": "黄色",
-      "ipa": "ˈjɛloʊ",
+      "ipa": "/ˈjɛlə/",
       "image": "vocab/common-colors/05.webp",
       "analysis": {
-        "sense": "The bright color of lemons and ripe bananas.",
-        "definition": "The color between green and orange in the spectrum, like lemons, sunflowers, and school buses in the US.",
-        "examples": [
-          "The taxi was painted bright yellow.",
-          "Yellow leaves covered the sidewalk."
-        ],
-        "forms": [
-          "yellower",
-          "yellowest"
-        ],
-        "wordFamily": [
-          {
-            "word": "yellowish",
-            "pos": "adjective",
-            "chinese": "略带黄色的"
-          },
-          {
-            "word": "yellowness",
-            "pos": "noun",
-            "chinese": "黄色；发黄"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "gold"
-        ],
-        "history": "源自古英语 geolu，与德语 gelb 同源，是日耳曼语里古老的颜色词，和『金』的词根也有亲缘。",
-        "mnemonic": "yellow 是柠檬和美国校车的黄，亮得一眼就能认。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'yellow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；美国校车、出租车、警戒线的黄都是日常参照。"
-        },
+        "translation": "黄色；黄的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，拼写读音一致。",
+          "explanation": "Yes — 'yellow' is the basic color word in all English; Americans also call the amber traffic signal a 'yellow light'.",
           "evidence": [
-            "美国校车是标志性的 school bus yellow",
-            "纽约出租车 yellow cab 是固定说法"
+            "Americans say 'yellow light' where British speakers say 'amber'.",
+            "Yellow school buses and taxis are iconic in American life.",
+            "'Yellow' meaning cowardly is dated and now sounds old-fashioned."
           ]
         },
+        "terms": [
+          {
+            "term": "yellow",
+            "chinese": "黄色；黄的",
+            "ipa": "/ˈjɛloʊ/",
+            "originalMeaning": "The bright color of lemons, ripe bananas and egg yolks, between green and orange in the spectrum.",
+            "synonyms": [
+              "golden",
+              "lemon",
+              "canary",
+              "mustard"
+            ],
+            "antonyms": [
+              "purple"
+            ],
+            "examples": [
+              "The kids waited for the yellow school bus at the corner.",
+              "She planted yellow tulips along the front walk."
+            ],
+            "historicalEvolution": "From Old English 'geolu', related to German 'gelb' and to 'gold' and 'gall'; all come from an Indo-European root for bright, yellowish colors."
+          },
+          {
+            "term": "yellow light",
+            "chinese": "黄灯",
+            "ipa": "/ˌjɛloʊ ˈlaɪt/",
+            "originalMeaning": "The middle traffic signal that warns drivers the light is about to turn red. The American term; British English says 'amber'.",
+            "synonyms": [
+              "amber light",
+              "caution light"
+            ],
+            "antonyms": [
+              "green light"
+            ],
+            "examples": [
+              "He sped up at the yellow light instead of stopping.",
+              "Don't run a yellow light in a school zone."
+            ],
+            "historicalEvolution": "Three-color traffic signals appeared in American cities in the 1920s; 'yellow light' became the everyday US name, while Britain adopted 'amber'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈjɛ loʊ",
-          "fastIpa": "ˈjɛloʊ",
-          "notes": "两音节，重音在第一音节；第二个音节是双元音 /oʊ/，别读成短促的『耶喽』。"
+          "slowIpa": "/ˈjɛl.oʊ/",
+          "fastIpa": "/ˈjɛlə/",
+          "carefulSpeakerGuide": "Two syllables: YEL-oh. Start with a y glide (as in 'yes'), stress the first syllable with 'eh', and end with a gliding 'oh'.",
+          "fastSpeechFeatures": [
+            "In very casual speech the end can reduce to schwa: /ˈjɛlə/.",
+            "'yellow light' keeps a clear light l in both words."
+          ],
+          "intonationAndChunking": "In 'YELlow LIGHT' the stress falls on 'yel' and 'light', the main fall on 'light'.",
+          "keyDifference": "Begin with a clear y glide (not 'jello' or 'ee-yellow') and keep the light l."
         },
-        "usageNotes": "海报标音把双元音写成了 oo，本卡按美式重标 ˈjɛloʊ。yellow 还可形容人『胆小』，是带贬义的旧用法，慎用。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "yellow",
+              "explanation": "Before a noun ('a yellow raincoat') or after a linking verb ('The paper had turned yellow'). Comparative and superlative: yellower, yellowest. 'Yellowish' means somewhat yellow. As a verb, 'yellow' means to become yellow with age ('yellowed pages')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a field of tall yellow sunflowers under a clear summer sky, the nearest blooms sharp and the rows fading into soft focus; wide shot, bright midday sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛlə/"
       }
     },
     {
       "id": "06",
       "word": "green",
       "chinese": "绿色",
-      "ipa": "ɡrin",
+      "ipa": "/ɡrin/",
       "image": "vocab/common-colors/06.webp",
       "analysis": {
-        "sense": "The color of grass and leaves.",
-        "definition": "The color between blue and yellow in the spectrum, like growing grass and tree leaves; also a symbol of nature and environmental causes.",
-        "examples": [
-          "The light turned green, so we drove on.",
-          "She has green eyes."
-        ],
-        "forms": [
-          "greener",
-          "greenest"
-        ],
-        "wordFamily": [
-          {
-            "word": "greenish",
-            "pos": "adjective",
-            "chinese": "略带绿色的"
-          },
-          {
-            "word": "greenery",
-            "pos": "noun",
-            "chinese": "绿植；绿叶"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 grēne，与 grow（生长）同根——草木生长的颜色就是 green。",
-        "mnemonic": "green 和 grow 同根：草长出来的颜色就是绿色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'green' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；环保语境里 green 还表示『环保的』，美国日常高频。"
-        },
+        "translation": "绿色；绿的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市 green products 指环保产品。",
+          "explanation": "Yes — 'green' is the basic color word in all English; it also means environmentally friendly or inexperienced.",
           "evidence": [
-            "美国交通灯 green light 表示通行",
-            "go green 在美国指走环保路线"
+            "Americans use 'green' for eco-friendly products and policies ('go green').",
+            "'Green light' (approval) and 'green with envy' are common idioms.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "green",
+            "chinese": "绿色；绿的",
+            "ipa": "/ɡrin/",
+            "originalMeaning": "The color of growing grass and leaves, between blue and yellow in the spectrum.",
+            "synonyms": [
+              "emerald",
+              "lime",
+              "olive",
+              "leafy"
+            ],
+            "antonyms": [
+              "red"
+            ],
+            "examples": [
+              "The hills turn green after the winter rains.",
+              "He painted the front door dark green."
+            ],
+            "historicalEvolution": "From Old English 'grēne', related to 'grow' and 'grass', reflecting the color of living plants."
+          },
+          {
+            "term": "green light",
+            "chinese": "开绿灯；批准",
+            "ipa": "/ˌɡrin ˈlaɪt/",
+            "originalMeaning": "Permission to begin a project or plan; literally, the traffic signal that means go.",
+            "synonyms": [
+              "go-ahead",
+              "approval",
+              "OK",
+              "thumbs-up"
+            ],
+            "antonyms": [
+              "red light",
+              "rejection"
+            ],
+            "examples": [
+              "The studio gave the movie the green light.",
+              "We're waiting for a green light from legal."
+            ],
+            "historicalEvolution": "From traffic and railroad signals; the figurative 'permission' sense dates from the 1930s, and the verb 'greenlight' is Hollywood usage."
+          },
+          {
+            "term": "green with envy",
+            "chinese": "非常嫉妒；眼红",
+            "ipa": "/ˌɡrin wɪð ˈɛnvi/",
+            "originalMeaning": "Very jealous of what someone else has.",
+            "synonyms": [
+              "envious",
+              "jealous",
+              "covetous"
+            ],
+            "antonyms": [
+              "content",
+              "happy for someone"
+            ],
+            "examples": [
+              "Her vacation photos had us all green with envy.",
+              "He was green with envy when his brother got a new truck."
+            ],
+            "historicalEvolution": "Shakespeare called jealousy 'the green-eyed monster' in 'Othello'; green had long been linked to sickness and bile, and 'green with envy' was established by the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡrin",
-          "fastIpa": "ɡrin",
-          "notes": "单音节 /ɡrin/，元音是长音 /i/，词尾 n 清楚收尾。"
+          "slowIpa": "/ɡrin/",
+          "fastIpa": "/ɡrin/",
+          "carefulSpeakerGuide": "One syllable: GREEN. Blend g and r with no vowel between them, hold a long 'ee', and end with n.",
+          "fastSpeechFeatures": [
+            "In 'green light' the n stays clear before l.",
+            "Before b or p, n can become m: 'green paint' /ˌɡrim ˈpeɪnt/."
+          ],
+          "intonationAndChunking": "In 'green LIGHT' and 'green with ENvy' the final content word takes the main stress.",
+          "keyDifference": "Don't put a vowel between g and r ('guh-reen'), and keep the long /i/."
         },
-        "usageNotes": "海报标音把长元音写成 i:，本卡按美式写 ɡrin。⚠️ 本词在《茶》里指 green tea『绿茶』，这里是纯颜色『绿色』，同词不同义。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "green",
+              "explanation": "Before a noun ('green tea') or after a linking verb ('The lawn is green'). Comparative and superlative: greener, greenest. Extra senses: eco-friendly ('green energy') and inexperienced ('a green recruit'). Noun: 'greens' (leafy vegetables; a golf green)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: rolling green hills of a pasture after rain, fresh grass glowing and a lone oak tree in the middle distance; wide landscape shot, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡrin/"
       }
     },
     {
       "id": "07",
       "word": "blue",
       "chinese": "蓝色",
-      "ipa": "blu",
+      "ipa": "/blu/",
       "image": "vocab/common-colors/07.webp",
       "analysis": {
-        "sense": "The color of the clear sky and the deep sea.",
-        "definition": "The color between green and violet in the spectrum, like a clear daytime sky; also used for feeling sad.",
-        "examples": [
-          "The sky was a deep blue all afternoon.",
-          "She wore a blue sweater to work."
-        ],
-        "forms": [
-          "bluer",
-          "bluest"
-        ],
-        "wordFamily": [
-          {
-            "word": "bluish",
-            "pos": "adjective",
-            "chinese": "略带蓝色的"
-          },
-          {
-            "word": "blueness",
-            "pos": "noun",
-            "chinese": "蓝色"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 bleu，经法语进入英语，取代了古英语里指蓝的词；源头可追溯到日耳曼语的『发亮、苍白』一类词。",
-        "mnemonic": "blue 是晴空和大海的蓝；心情 blue 则是忧郁。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'blue' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；feel blue（感到忧郁）是美国日常口语高频表达。"
-        },
+        "translation": "蓝色；蓝的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 feel blue、blue jeans 都是日常说法。",
+          "explanation": "Yes — 'blue' is the basic color word in all English; it also means sad, and in American politics 'blue states' lean Democratic.",
           "evidence": [
-            "美国人说 feel blue 表示心情低落",
-            "blue jeans 是美国牛仔裤的固定叫法"
+            "'Blue state' and 'red state' are specifically American political shorthand.",
+            "'Feel blue' and 'out of the blue' are everyday American idioms.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "blue",
+            "chinese": "蓝色；蓝的",
+            "ipa": "/blu/",
+            "originalMeaning": "The color of a clear daytime sky and deep water, between green and violet in the spectrum; informally, also sad.",
+            "synonyms": [
+              "navy",
+              "azure",
+              "sky blue",
+              "cobalt"
+            ],
+            "antonyms": [
+              "orange"
+            ],
+            "examples": [
+              "The lake was a deep blue that afternoon.",
+              "He's wearing his blue suit to the interview."
+            ],
+            "historicalEvolution": "From Old French 'bleu', of Germanic origin; it replaced Old English words for the color in the 1300s. The sense 'sad' dates from the late 1300s, and 'the blues' (sadness, then the music) from the 1700s and 1900s."
+          },
+          {
+            "term": "out of the blue",
+            "chinese": "突然；出乎意料地",
+            "ipa": "/ˌaʊt əv ðə ˈblu/",
+            "originalMeaning": "Completely unexpectedly, without warning. Informal.",
+            "synonyms": [
+              "unexpectedly",
+              "out of nowhere",
+              "suddenly"
+            ],
+            "antonyms": [
+              "as expected",
+              "predictably"
+            ],
+            "examples": [
+              "My old college roommate called me out of the blue last week.",
+              "The offer came out of the blue."
+            ],
+            "historicalEvolution": "Short for 'a bolt from the blue', a lightning strike from a clear blue sky; recorded from the early 1900s."
+          },
+          {
+            "term": "feel blue",
+            "chinese": "情绪低落；忧郁",
+            "ipa": "/ˌfil ˈblu/",
+            "originalMeaning": "To feel sad or a little depressed. Informal, mild.",
+            "synonyms": [
+              "feel down",
+              "be bummed",
+              "feel low"
+            ],
+            "antonyms": [
+              "feel great",
+              "be upbeat"
+            ],
+            "examples": [
+              "I always feel a little blue when summer ends.",
+              "If you're feeling blue, call me."
+            ],
+            "historicalEvolution": "'Blue' meaning gloomy is recorded in Chaucer's time; 'the blue devils' (depression) in the 1700s led to 'the blues' and 'feel blue'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "blu",
-          "fastIpa": "blu",
-          "notes": "单音节 /blu/，元音是长音 /u/，别读成短促的『布鲁』。"
+          "slowIpa": "/blu/",
+          "fastIpa": "/blu/",
+          "carefulSpeakerGuide": "One syllable: BLUE. Blend b and l, use a clear light l, and finish with a long 'oo' as in 'food'. It sounds the same as 'blew'.",
+          "fastSpeechFeatures": [
+            "'out of the blue' reduces 'of the': /ˌaʊɾəðə ˈblu/.",
+            "Before a vowel a w glide appears: 'blue eyes' /ˌbluw ˈaɪz/."
+          ],
+          "intonationAndChunking": "In 'out of the BLUE' and 'feel BLUE' the color word takes the main stress.",
+          "keyDifference": "Make a clear l after b ('blue', not 'brue' or 'buh-lue')."
         },
-        "usageNotes": "海报标音把长元音写成 u:，本卡按美式写 blu。blue 还可指『忧郁的』，如 feeling blue。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "blue",
+              "explanation": "Before a noun ('blue jeans') or after a linking verb ('Her lips were blue'). Comparative and superlative: bluer, bluest (drop the e). Also predicate-only 'blue' meaning sad ('I'm feeling blue'). 'Bluish' means somewhat blue. Noun: 'navy blue', 'the blues'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a calm deep-blue mountain lake under a clear blue sky, pine trees along the shore and a small wooden rowboat at the edge; wide landscape shot, crisp midday light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/blu/"
       }
     },
     {
       "id": "08",
       "word": "purple",
       "chinese": "紫色",
-      "ipa": "ˈpɝpəl",
+      "ipa": "/ˈpɝpl̩/",
       "image": "vocab/common-colors/08.webp",
       "analysis": {
-        "sense": "The color between red and blue, like grapes and lavender flowers.",
-        "definition": "A color mixing red and blue, ranging from reddish violet to bluish violet; historically linked with royalty because purple dye was costly.",
-        "examples": [
-          "She dyed her hair purple.",
-          "Purple grapes were on sale at the market."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "purplish",
-            "pos": "adjective",
-            "chinese": "略带紫色的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "violet",
-          "magenta"
-        ],
-        "history": "源自拉丁语 purpura（骨螺紫染料），古时这种染料极贵，只有王室用得起，紫色因此成了皇家色。",
-        "mnemonic": "purple 是红加蓝调出的紫，古代贵到只有王室穿得起。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'purple' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；美国大学、球队队色里 purple 很常见。"
-        },
+        "translation": "紫色；紫的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国葡萄汁、球队队服常用 purple 命名。",
+          "explanation": "Yes — 'purple' is the everyday word in American English for the whole range of red-blue colors; 'violet' is more technical or poetic.",
           "evidence": [
-            "美国超市 grape juice 常标 purple",
-            "紫色在美国也是阿尔茨海默病宣传的标志色"
+            "Americans call grapes, eggplants and lilacs 'purple', rarely 'violet'.",
+            "The 'Purple Heart' is a US military medal, and 'purple states' are political swing states.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "purple",
+            "chinese": "紫色；紫的",
+            "ipa": "/ˈpɝpəl/",
+            "originalMeaning": "A color between red and blue, ranging from reddish to bluish shades, like grapes, eggplants and lilacs.",
+            "synonyms": [
+              "violet",
+              "plum",
+              "lavender",
+              "mauve"
+            ],
+            "antonyms": [
+              "yellow"
+            ],
+            "examples": [
+              "Her favorite color is purple, so the whole party was purple.",
+              "The bruise on my shin turned purple overnight."
+            ],
+            "historicalEvolution": "From Old English 'purpul(e)', from Latin 'purpura', from Greek 'porphyra', a shellfish that produced a rare, costly dye; because only the rich could afford it, purple became the color of royalty."
+          },
+          {
+            "term": "purple prose",
+            "chinese": "华而不实的文字；辞藻堆砌",
+            "ipa": "/ˌpɝpəl ˈproʊz/",
+            "originalMeaning": "Writing that is too elaborate, flowery or emotional. Used by editors and critics.",
+            "synonyms": [
+              "flowery writing",
+              "overwriting",
+              "bombast"
+            ],
+            "antonyms": [
+              "plain prose",
+              "spare writing"
+            ],
+            "examples": [
+              "The editor cut most of the purple prose from her first chapter.",
+              "His love letters were full of purple prose."
+            ],
+            "historicalEvolution": "From the Roman poet Horace, who mocked showy 'purple patches' sewn onto a plain text; 'purple prose' became a standard English term in the 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɝ pəl",
-          "fastIpa": "ˈpɝpəl",
-          "notes": "两音节，重音在第一音节；首元音是带 r 色彩的 /ɝ/，词尾是弱读 /pəl/。"
+          "slowIpa": "/ˈpɝ.pəl/",
+          "fastIpa": "/ˈpɝpl̩/",
+          "carefulSpeakerGuide": "Two syllables: PUR-pul. Stress the first syllable, which is an r-colored vowel as in 'bird'. The second syllable is a weak schwa plus dark l.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic dark l: /ˈpɝpl̩/.",
+            "Both p sounds are aspirated at the start of the word but softer in the middle."
+          ],
+          "intonationAndChunking": "In 'PURple PROSE' and 'a PURple DRESS' the stress falls on 'pur' and on the noun.",
+          "keyDifference": "Use the r-colored vowel /ɝ/ (not 'pa-pel' or 'poo-pul') and end with a dark l."
         },
-        "usageNotes": "海报标音把首元音写成长 a，本卡按美式重标 ˈpɝpəl。purple 是红蓝之间的泛称紫，violet 更偏蓝、更具体。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "purple",
+              "explanation": "Before a noun ('a purple scarf') or after a linking verb ('His face went purple'). Comparison: purpler, purplest exist but 'more purple' is more common. 'Purplish' means somewhat purple. As a noun: 'dressed in purple'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a close-up of bunches of ripe purple grapes hanging on a vine in a vineyard, a dusty bloom on the skins; shallow depth of field, warm late-summer sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɝpl̩/"
       }
     },
     {
       "id": "09",
       "word": "pink",
       "chinese": "粉色",
-      "ipa": "pɪŋk",
+      "ipa": "/pɪŋk/",
       "image": "vocab/common-colors/09.webp",
       "analysis": {
-        "sense": "A pale red color, like cherry blossoms.",
-        "definition": "A light, soft shade of red, like the inside of a watermelon near the rind or cherry blossoms in spring.",
-        "examples": [
-          "She wore a pink dress to the party.",
-          "The sky turned pink before sunrise."
-        ],
-        "forms": [
-          "pinker",
-          "pinkest"
-        ],
-        "wordFamily": [
-          {
-            "word": "pinkish",
-            "pos": "adjective",
-            "chinese": "略带粉色的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "magenta"
-        ],
-        "history": "pink 原本是一种石竹花的名字（花瓣边缘呈锯齿状），16 世纪起借花色指这种浅红色。",
-        "mnemonic": "pink 先是石竹花，后是花那种浅浅的粉红色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'pink' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；美国乳腺癌宣传的粉红丝带让 pink 家喻户晓。"
-        },
+        "translation": "粉色；粉红色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 pink ribbon 是乳腺癌防治标志。",
+          "explanation": "Yes — 'pink' is the basic word in all English for pale red; American English also has the idiom 'pink slip' for a layoff notice.",
           "evidence": [
-            "美国十月到处是 pink ribbon 粉红丝带",
-            "in the pink 在美国口语里指身体很健康"
+            "'Pink slip' (a notice of being fired or laid off) is specifically American.",
+            "'Hot pink' and 'baby pink' are common American shade names.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "pink",
+            "chinese": "粉色；粉红色",
+            "ipa": "/pɪŋk/",
+            "originalMeaning": "A pale or light red color, like cherry blossoms or cotton candy.",
+            "synonyms": [
+              "rose",
+              "blush",
+              "salmon",
+              "coral"
+            ],
+            "antonyms": [
+              "green"
+            ],
+            "examples": [
+              "She painted her daughter's room light pink.",
+              "The sky turned pink just before sunset."
+            ],
+            "historicalEvolution": "Originally the name of a flower (the garden pink, a carnation), possibly named for its frilled 'pinked' petal edges; it became a color word in the late 1600s."
+          },
+          {
+            "term": "pink slip",
+            "chinese": "解雇通知",
+            "ipa": "/ˈpɪŋk ˌslɪp/",
+            "originalMeaning": "A notice telling an employee they have been fired or laid off; 'get a pink slip' means to lose your job. American, informal.",
+            "synonyms": [
+              "layoff notice",
+              "termination notice",
+              "walking papers"
+            ],
+            "antonyms": [
+              "promotion",
+              "job offer"
+            ],
+            "examples": [
+              "Half the department got pink slips after the merger.",
+              "He got his pink slip on a Friday afternoon."
+            ],
+            "historicalEvolution": "American, from the early 1900s, said to come from pink-colored forms used for termination notices."
+          },
+          {
+            "term": "tickled pink",
+            "chinese": "非常高兴；乐坏了",
+            "ipa": "/ˌtɪkəld ˈpɪŋk/",
+            "originalMeaning": "Very pleased and delighted. Informal and a little old-fashioned, but warm and widely used.",
+            "synonyms": [
+              "thrilled",
+              "delighted",
+              "over the moon"
+            ],
+            "antonyms": [
+              "disappointed",
+              "upset"
+            ],
+            "examples": [
+              "Grandma was tickled pink with the flowers.",
+              "I'm tickled pink that you could make it."
+            ],
+            "historicalEvolution": "From the idea of being tickled until your face turns pink with laughter; recorded in the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɪŋk",
-          "fastIpa": "pɪŋk",
-          "notes": "单音节 /pɪŋk/，元音短促，词尾 /ŋk/ 连读，别加元音读成『平克』。"
+          "slowIpa": "/pɪŋk/",
+          "fastIpa": "/pɪŋk/",
+          "carefulSpeakerGuide": "One syllable: PINK. Aspirated p, short 'ih', then the back-of-tongue 'ng' flowing into k.",
+          "fastSpeechFeatures": [
+            "The n is /ŋ/ before k: /pɪŋk/, never a separate n.",
+            "In 'pink slip' the k is often unreleased: /ˈpɪŋk̚ slɪp/."
+          ],
+          "intonationAndChunking": "In the compound 'PINK slip' the first word is stressed; in 'tickled PINK' the color word takes the main stress.",
+          "keyDifference": "Use /ŋ/ before k and keep the vowel short: PINK, not 'peen-k'."
         },
-        "usageNotes": "海报标音用 ı 代替 ɪ，本卡按美式重标 pɪŋk。pink 是浅红，magenta 是艳紫红，别混。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "pink",
+              "explanation": "Before a noun ('a pink dress') or after a linking verb ('Her cheeks turned pink'). Comparative and superlative: pinker, pinkest. 'Pinkish' means somewhat pink. As a noun: 'dressed in pink', 'hot pink'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a street lined with cherry trees in full pink bloom, petals drifting onto the sidewalk; wide shot at eye level, soft spring morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pɪŋk/"
       }
     },
     {
       "id": "10",
       "word": "black",
       "chinese": "黑色",
-      "ipa": "blæk",
+      "ipa": "/blæk/",
       "image": "vocab/common-colors/10.webp",
       "analysis": {
-        "sense": "The darkest color, like coal and a moonless night.",
-        "definition": "The color of coal and the night sky, absorbing nearly all light; the opposite of white.",
-        "examples": [
-          "He wore a black suit to the interview.",
-          "Black coffee has no milk or sugar."
-        ],
-        "forms": [
-          "blacker",
-          "blackest"
-        ],
-        "wordFamily": [
-          {
-            "word": "blackish",
-            "pos": "adjective",
-            "chinese": "略带黑色的"
-          },
-          {
-            "word": "blackness",
-            "pos": "noun",
-            "chinese": "黑色；黑暗"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "white"
-        ],
-        "confusables": [],
-        "history": "源自古英语 blæc，与『燃烧、墨水』的词根有关，是英语最古老的基础颜色词之一。",
-        "mnemonic": "black 是煤和午夜的黑，和 white 正好相对。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'black' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；black coffee（黑咖啡）在美国点单高频。"
-        },
+        "translation": "黑色；黑的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国咖啡店 black coffee 指不加奶糖。",
+          "explanation": "Yes — 'black' is the basic color word in all English; in the US it is also the standard term for people of African descent, usually capitalized as Black.",
           "evidence": [
-            "美国点咖啡说 black 就是不加奶不加糖",
-            "Black Friday 是美国感恩节后的购物日"
+            "Most American news outlets capitalize Black when referring to people, a change made around 2020.",
+            "'In the black' (profitable) and 'black out' are common American phrases.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "black",
+            "chinese": "黑色；黑的",
+            "ipa": "/blæk/",
+            "originalMeaning": "The darkest color, like coal or a night with no moon, which absorbs nearly all light.",
+            "synonyms": [
+              "jet-black",
+              "ebony",
+              "pitch-black",
+              "inky"
+            ],
+            "antonyms": [
+              "white"
+            ],
+            "examples": [
+              "He always wears a black T-shirt and jeans.",
+              "I take my coffee black, no cream or sugar."
+            ],
+            "historicalEvolution": "From Old English 'blæc', possibly related to a root meaning to burn, as in soot left by fire."
+          },
+          {
+            "term": "in the black",
+            "chinese": "盈利；有盈余",
+            "ipa": "/ˌɪn ðə ˈblæk/",
+            "originalMeaning": "Making a profit or having more money than you owe. The opposite of 'in the red'.",
+            "synonyms": [
+              "profitable",
+              "in the green",
+              "solvent"
+            ],
+            "antonyms": [
+              "in the red",
+              "losing money"
+            ],
+            "examples": [
+              "The store finally got back in the black last quarter.",
+              "Retailers count on the holidays to stay in the black."
+            ],
+            "historicalEvolution": "From bookkeeping, where profits were written in black ink and losses in red; in use since the early 1900s."
+          },
+          {
+            "term": "black out",
+            "chinese": "昏过去；断电",
+            "ipa": "/ˌblæk ˈaʊt/",
+            "originalMeaning": "To lose consciousness suddenly; also for an area to lose electric power. The noun is 'blackout'.",
+            "synonyms": [
+              "pass out",
+              "faint",
+              "lose power"
+            ],
+            "antonyms": [
+              "come to",
+              "wake up"
+            ],
+            "examples": [
+              "He stood up too fast and nearly blacked out.",
+              "The storm blacked out half the city."
+            ],
+            "historicalEvolution": "From theater, where lights were 'blacked out' at the end of a scene; the fainting sense dates from the 1930s, and wartime blackouts spread the noun."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "blæk",
-          "fastIpa": "blæk",
-          "notes": "单音节 /blæk/，元音 /æ/ 嘴张大，别读成『布莱克』。"
+          "slowIpa": "/blæk/",
+          "fastIpa": "/blæk/",
+          "carefulSpeakerGuide": "One syllable: BLACK. Blend b and l, use the flat 'a' of 'cat' (open the mouth wide), and end with a crisp k.",
+          "fastSpeechFeatures": [
+            "In 'black out' the k links: /ˌblæˈkaʊt/.",
+            "Before another consonant the k is often unreleased: 'black coffee' /ˌblæk̚ ˈkɔfi/."
+          ],
+          "intonationAndChunking": "In 'in the BLACK' the color word takes the stress; in 'black OUT' the particle does.",
+          "keyDifference": "Use /æ/ (wide mouth), not /ɛ/ ('bleck'), and make a clear l after b."
         },
-        "usageNotes": "海报标音 [blæk] 本来就对。⚠️ 本词在《茶》里指 black tea『红茶』（茶汤红褐，中文叫红茶），这里是纯颜色『黑色』，同词不同义。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "black",
+              "explanation": "Before a noun ('a black cat') or after a linking verb ('The sky went black'). Comparative and superlative: blacker, blackest. 'Blacken' means to make or become black. Coffee 'black' means without milk. When describing people, American style capitalizes it: 'Black Americans'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a sleek black cat sitting on a windowsill at night, glossy fur and green eyes catching soft lamplight from inside; close-medium shot, dark moody interior lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/blæk/"
       }
     },
     {
       "id": "11",
       "word": "white",
       "chinese": "白色",
-      "ipa": "waɪt",
+      "ipa": "/waɪʔ/",
       "image": "vocab/common-colors/11.webp",
       "analysis": {
-        "sense": "The color of snow and milk.",
-        "definition": "The color of snow, milk, and fresh paper, reflecting nearly all light; the opposite of black.",
-        "examples": [
-          "She wore a white shirt and jeans.",
-          "The mountains were white with snow."
-        ],
-        "forms": [
-          "whiter",
-          "whitest"
-        ],
-        "wordFamily": [
-          {
-            "word": "whitish",
-            "pos": "adjective",
-            "chinese": "略带白色的"
-          },
-          {
-            "word": "whiteness",
-            "pos": "noun",
-            "chinese": "白色；洁白"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "black"
-        ],
-        "confusables": [],
-        "history": "源自古英语 hwīt，与德语 weiß 同源，词根义是『发亮』——白就是亮到反光的颜色。",
-        "mnemonic": "white 是雪和牛奶的白，词根义就是『发亮』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'white' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；white lie（善意的谎言）是美国日常表达。"
-        },
+        "translation": "白色；白的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 white lie、white noise 都是日常词。",
+          "explanation": "Yes — 'white' is the basic color word in all English.",
           "evidence": [
-            "美国人说 white lie 指善意的谎言",
-            "white noise 白噪音在美国助眠产品里常见"
+            "'White lie' and 'white-collar' are common in American speech.",
+            "Americans say 'off-white' or 'eggshell' for warm whites in paint and decorating.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "white",
+            "chinese": "白色；白的",
+            "ipa": "/waɪt/",
+            "originalMeaning": "The color of fresh snow and milk, which reflects nearly all light; the opposite of black.",
+            "synonyms": [
+              "snow-white",
+              "ivory",
+              "pearl",
+              "pale"
+            ],
+            "antonyms": [
+              "black"
+            ],
+            "examples": [
+              "The kitchen has white cabinets and gray countertops.",
+              "Everything was white after the overnight snow."
+            ],
+            "historicalEvolution": "From Old English 'hwīt', related to German 'weiß'; the old 'hw' spelling survives as 'wh', though most Americans now pronounce it simply /w/."
+          },
+          {
+            "term": "white lie",
+            "chinese": "善意的谎言",
+            "ipa": "/ˌwaɪt ˈlaɪ/",
+            "originalMeaning": "A small, harmless lie told to be polite or to avoid hurting someone's feelings.",
+            "synonyms": [
+              "fib",
+              "polite lie",
+              "little lie"
+            ],
+            "antonyms": [
+              "the honest truth",
+              "big lie"
+            ],
+            "examples": [
+              "I told a white lie and said I loved the sweater.",
+              "Saying you're 'five minutes away' is a classic white lie."
+            ],
+            "historicalEvolution": "From the old association of white with innocence; 'white lie' is recorded since the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "waɪt",
-          "fastIpa": "waɪt",
-          "notes": "单音节 /waɪt/，双元音 /aɪ/ 从 a 滑向 ɪ，词尾 t 清楚。"
+          "slowIpa": "/waɪt/",
+          "fastIpa": "/waɪʔ/",
+          "carefulSpeakerGuide": "One syllable: WHITE. Start with rounded lips for w (not v), then the 'eye' diphthong and a final t. Most Americans say it the same as 'wight', with no h sound.",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop: 'white lie' /ˌwaɪʔ ˈlaɪ/.",
+            "Between vowels it flaps: 'white-ish' /ˈwaɪɾɪʃ/."
+          ],
+          "intonationAndChunking": "In 'white LIE' the noun is stressed; in the compound 'the WHITE House' the first word is.",
+          "keyDifference": "Round the lips for /w/ and don't touch the teeth with the lip: 'white', not 'vite'."
         },
-        "usageNotes": "海报标音用 aı 拼双元音，本卡按美式重标 waɪt。⚠️ 本词在《茶》里指 white tea『白茶』，这里是纯颜色『白色』，同词不同义。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "white",
+              "explanation": "Before a noun ('a white shirt') or after a linking verb ('Her face went white'). Comparative and superlative: whiter, whitest. 'Whitish' means somewhat white; 'whiten' means to make white. Noun: 'egg white', 'dressed in white'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a snow-covered village street after a fresh snowfall, white rooftops and white fences under a pale sky, a single person walking in the distance; wide shot, soft diffuse winter light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/waɪʔ/"
       }
     },
     {
       "id": "12",
       "word": "gray",
       "chinese": "灰色",
-      "ipa": "ɡreɪ",
+      "ipa": "/ɡreɪ/",
       "image": "vocab/common-colors/12.webp",
       "analysis": {
-        "sense": "The color between black and white, like ashes and rain clouds.",
-        "definition": "A neutral color between black and white, like stone, ashes, and an overcast sky.",
-        "examples": [
-          "The sky was gray all morning.",
-          "His hair is turning gray."
-        ],
-        "forms": [
-          "grayer",
-          "grayest"
-        ],
-        "wordFamily": [
-          {
-            "word": "grayish",
-            "pos": "adjective",
-            "chinese": "略带灰色的"
-          },
-          {
-            "word": "grayness",
-            "pos": "noun",
-            "chinese": "灰色；灰暗"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 grǣg，是日耳曼语古老颜色词；美国拼 gray，英国拼 grey，读音相同。",
-        "mnemonic": "gray 是黑白之间的灰；美国拼 a，英国拼 e。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'gray' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；gray area（灰色地带）是美国日常和新闻高频表达。"
-        },
+        "translation": "灰色；灰的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "gray 是美式拼写，英式拼 grey；美国书报、色卡一律用 gray。",
+          "explanation": "Yes — 'gray' is the American spelling of this basic color word; British English spells it 'grey'. The pronunciation is the same.",
           "evidence": [
-            "美国涂料色卡拼 gray 不拼 grey",
-            "gray area 是美国新闻里的高频说法"
+            "US newspapers, dictionaries and stores use 'gray'; 'grey' looks British to most Americans.",
+            "'Gray area' and 'gray hair' are the standard American spellings of common phrases.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "gray",
+            "chinese": "灰色；灰的",
+            "ipa": "/ɡreɪ/",
+            "originalMeaning": "A neutral color between black and white, like ashes, rain clouds or stone. American spelling of 'grey'.",
+            "synonyms": [
+              "ashen",
+              "slate",
+              "charcoal",
+              "silver"
+            ],
+            "antonyms": [
+              "colorful",
+              "bright"
+            ],
+            "examples": [
+              "It's been gray and rainy all week.",
+              "My dad started going gray in his thirties."
+            ],
+            "historicalEvolution": "From Old English 'grǣg', related to German 'grau'. Both spellings were used for centuries; Noah Webster's dictionaries helped settle 'gray' as the American form in the 1800s."
+          },
+          {
+            "term": "gray area",
+            "chinese": "灰色地带",
+            "ipa": "/ˌɡreɪ ˈɛriə/",
+            "originalMeaning": "A situation or topic that is unclear and doesn't fit neatly into a rule or category, especially legal or moral.",
+            "synonyms": [
+              "ambiguous area",
+              "murky territory",
+              "no man's land"
+            ],
+            "antonyms": [
+              "clear-cut case",
+              "black and white"
+            ],
+            "examples": [
+              "Using company laptops for side projects is a gray area.",
+              "Tipping rules for takeout are a bit of a gray area."
+            ],
+            "historicalEvolution": "Gray sits between black and white, which stand for clear right and wrong; 'gray area' became common in the mid-1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡreɪ",
-          "fastIpa": "ɡreɪ",
-          "notes": "单音节 /ɡreɪ/，双元音 /eɪ/，和 great 的元音相同。"
+          "slowIpa": "/ɡreɪ/",
+          "fastIpa": "/ɡreɪ/",
+          "carefulSpeakerGuide": "One syllable: GRAY. Blend g and r with no vowel between them, then the gliding 'ay' as in 'day'.",
+          "fastSpeechFeatures": [
+            "Before a vowel a y glide appears: 'gray area' /ˌɡreɪjˈɛriə/."
+          ],
+          "intonationAndChunking": "In 'gray Area' the noun takes the main stress; 'going GRAY' stresses the color.",
+          "keyDifference": "Keep 'gr' as one cluster and use the full glide /eɪ/: GRAY, not 'guh-ray' or 'gre'."
         },
-        "usageNotes": "海报标音用 eı 拼双元音，本卡按美式重标 ɡreɪ。⚠️ 拼写注意：美国拼 gray，英国拼 grey，读音一样，在美国写作请用 gray。"
+        "grammar": {
+          "structure": "Adjective and noun; also a verb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "gray",
+              "explanation": "Before a noun ('a gray sweater') or after a linking verb ('The sky is gray'). Comparative and superlative: grayer, grayest. 'Grayish' means somewhat gray. Verb: 'go gray' / 'gray' (of hair, to turn gray). Spell it 'gray' in American English and 'grey' in British."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a city skyline under heavy gray rain clouds, wet gray streets reflecting the overcast sky, people with umbrellas crossing below; wide shot, flat diffuse light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡreɪ/"
       }
     },
     {
       "id": "13",
       "word": "brown",
       "chinese": "棕色",
-      "ipa": "braʊn",
+      "ipa": "/braʊn/",
       "image": "vocab/common-colors/13.webp",
       "analysis": {
-        "sense": "The color of earth, wood, and coffee.",
-        "definition": "A dark warm color like soil, tree bark, and roasted coffee beans, made by mixing red, yellow, and black.",
-        "examples": [
-          "She has brown eyes and brown hair.",
-          "The leaves turned brown in late fall."
-        ],
-        "forms": [
-          "browner",
-          "brownest"
-        ],
-        "wordFamily": [
-          {
-            "word": "brownish",
-            "pos": "adjective",
-            "chinese": "略带棕色的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 brūn，与德语 braun 同源，词根义与『发亮、烧焦』有关，是古老的基础颜色词。",
-        "mnemonic": "brown 是泥土、树皮和咖啡豆的棕。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'brown' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础颜色词；brown rice、brown sugar 在美国超市是固定品类名。"
-        },
+        "translation": "棕色；褐色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市 brown rice 指糙米。",
+          "explanation": "Yes — 'brown' is the basic color word in all English for the color of soil, wood and coffee.",
           "evidence": [
-            "美国超市 brown rice 是糙米、brown sugar 是红糖",
-            "UPS 在美国自称 the brown truck"
+            "Americans use 'brown' for hair and eyes ('brown hair', 'brown eyes'); 'brunette' is a more descriptive word for a woman with brown hair.",
+            "'Brown-bag' (bring lunch from home) is an American expression.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "brown",
+            "chinese": "棕色；褐色",
+            "ipa": "/braʊn/",
+            "originalMeaning": "The dark warm color of soil, tree bark, chocolate and coffee.",
+            "synonyms": [
+              "tan",
+              "chocolate",
+              "chestnut",
+              "tawny"
+            ],
+            "antonyms": [
+              "pale"
+            ],
+            "examples": [
+              "She has dark brown hair and green eyes.",
+              "The lawn turned brown during the drought."
+            ],
+            "historicalEvolution": "From Old English 'brūn', meaning dark or dusky, related to German 'braun'; the word 'bear' may come from the same root, as 'the brown one'."
+          },
+          {
+            "term": "brown-bag",
+            "chinese": "自带午餐（的）",
+            "ipa": "/ˈbraʊn ˌbæɡ/",
+            "originalMeaning": "To bring your own lunch from home, traditionally in a brown paper bag; as an adjective, an informal lunchtime meeting where people bring food. American.",
+            "synonyms": [
+              "pack a lunch",
+              "bring your own lunch"
+            ],
+            "antonyms": [
+              "eat out",
+              "buy lunch"
+            ],
+            "examples": [
+              "I've been brown-bagging it to save money.",
+              "The team holds a brown-bag session every Thursday."
+            ],
+            "historicalEvolution": "American, from the mid-1900s, from the plain brown paper bags used to carry packed lunches to school and work."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "braʊn",
-          "fastIpa": "braʊn",
-          "notes": "单音节 /braʊn/，双元音 /aʊ/ 从 a 滑向 ʊ，词尾 n 收尾。"
+          "slowIpa": "/braʊn/",
+          "fastIpa": "/braʊn/",
+          "carefulSpeakerGuide": "One syllable: BROWN. Blend b and r, then the 'ow' of 'cow', and end with n. It rhymes with 'town'.",
+          "fastSpeechFeatures": [
+            "Before b or p, n can become m: 'brown bag' /ˈbraʊm ˌbæɡ/."
+          ],
+          "intonationAndChunking": "In 'dark BROWN hair' the main stress falls on 'brown' or 'hair' depending on contrast; the compound 'BROWN-bag' stresses the first word.",
+          "keyDifference": "Use the full /aʊ/ glide and a clear r: BROWN, not 'blown' or 'bron'."
         },
-        "usageNotes": "海报标音方向对，本卡按美式写 braʊn。brown 还可作动词『煎黄、晒黑』，如 brown the meat。"
+        "grammar": {
+          "structure": "Adjective and noun; also a verb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "brown",
+              "explanation": "Before a noun ('brown shoes') or after a linking verb ('The bread is brown'). Comparative and superlative: browner, brownest. 'Brownish' means somewhat brown. Verb: 'brown the onions' (cook until brown)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a barista pouring rich brown coffee into a white cup on a wooden counter, roasted coffee beans scattered beside it; close-medium shot, warm café light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/braʊn/"
       }
     },
     {
       "id": "14",
       "word": "gold",
       "chinese": "金色",
-      "ipa": "ɡoʊld",
+      "ipa": "/ɡoʊɫd/",
       "image": "vocab/common-colors/14.webp",
       "analysis": {
-        "sense": "A shiny yellow color like the metal gold.",
-        "definition": "A bright, metallic yellow color resembling polished gold, used for jewelry, trophies, and festive decoration.",
-        "examples": [
-          "She wore a gold necklace to the dinner.",
-          "The sunset turned the water gold."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "golden",
-            "pos": "adjective",
-            "chinese": "金色的；金黄的"
-          },
-          {
-            "word": "gold",
-            "pos": "noun",
-            "chinese": "黄金（同词另一义）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "yellow"
-        ],
-        "history": "源自古英语 gold，与德语 Gold 同源，词根义是『发黄、发亮』；先指金属，后借金属光泽指金色。",
-        "mnemonic": "gold 先是黄金，后是黄金那种亮黄色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'gold' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "颜色义在首饰、奖牌、节日装饰语境高频；gold medal 是固定说法。"
-        },
+        "translation": "金色；金黄色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国奥运会报道 gold medal 指金牌。",
+          "explanation": "Yes — 'gold' is the standard word in all English for the shiny yellow color of the metal; 'golden' is the more descriptive or poetic adjective.",
           "evidence": [
-            "美国奥运报道 gold medal 是金牌",
-            "gold rush 指美国淘金热"
+            "Americans say 'gold' for metallic items (gold earrings, a gold medal) and 'golden' for natural glow (golden hour, golden retriever).",
+            "'Gold standard' is a common American phrase for the best example of something.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "gold",
+            "chinese": "金色；金黄色",
+            "ipa": "/ɡoʊld/",
+            "originalMeaning": "A bright, metallic yellow color like polished gold; also the metal itself.",
+            "synonyms": [
+              "golden",
+              "gilt",
+              "metallic yellow"
+            ],
+            "antonyms": [
+              "silver"
+            ],
+            "examples": [
+              "She wore gold earrings with a black dress.",
+              "The invitations had gold lettering on cream paper."
+            ],
+            "historicalEvolution": "From Old English 'gold', a Germanic word related to 'yellow'; the color sense comes directly from the metal."
+          },
+          {
+            "term": "gold standard",
+            "chinese": "最高标准；黄金标准",
+            "ipa": "/ˌɡoʊld ˈstændɚd/",
+            "originalMeaning": "The best example of something, against which others are judged; originally a monetary system tied to the value of gold.",
+            "synonyms": [
+              "benchmark",
+              "best in class",
+              "yardstick"
+            ],
+            "antonyms": [
+              "worst example"
+            ],
+            "examples": [
+              "This study is considered the gold standard in the field.",
+              "Their customer service is the gold standard for the industry."
+            ],
+            "historicalEvolution": "From the 19th-century monetary system that tied currency to gold; the figurative 'best benchmark' sense became common in the late 1900s, especially in medicine and research."
+          },
+          {
+            "term": "heart of gold",
+            "chinese": "金子般的心；心地善良",
+            "ipa": "/ˌhɑrt əv ˈɡoʊld/",
+            "originalMeaning": "A very kind and generous nature, often in someone who seems rough on the outside.",
+            "synonyms": [
+              "kind heart",
+              "generous nature"
+            ],
+            "antonyms": [
+              "heart of stone"
+            ],
+            "examples": [
+              "He looks tough, but he has a heart of gold.",
+              "Our neighbor has a heart of gold; she cooks for everyone."
+            ],
+            "historicalEvolution": "Shakespeare uses 'a heart of gold' in 'Henry V' (1599); gold stands for something pure and precious."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡoʊld",
-          "fastIpa": "ɡoʊld",
-          "notes": "单音节 /ɡoʊld/，双元音 /oʊ/ 后接 /ld/，别把 d 吞掉。"
+          "slowIpa": "/ɡoʊld/",
+          "fastIpa": "/ɡoʊɫd/",
+          "carefulSpeakerGuide": "One syllable: GOLD. Gliding 'oh', then a dark l and a light d. Don't drop the l ('goad') or the d ('goal').",
+          "fastSpeechFeatures": [
+            "The l is dark: /ɡoʊɫd/.",
+            "Before a consonant the d may be unreleased: 'gold medal' /ˌɡoʊɫd̚ ˈmɛdl̩/."
+          ],
+          "intonationAndChunking": "In 'gold MEDal' and 'gold STANDard' the noun takes the main stress.",
+          "keyDifference": "Keep both the dark l and the final d: GOLD, not 'goal' or 'go'."
         },
-        "usageNotes": "海报标音把双元音写得不规范，本卡按美式重标 ɡoʊld。⚠️ 本词在《各种饰品》里是『黄金』（金属），这里是『金色』（颜色），同词不同义；形容金黄色头发、夕阳多用 golden。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "gold",
+              "explanation": "As a color or material it goes before a noun ('a gold ring'); it has no comparative form. 'Golden' is the more descriptive adjective ('golden light', 'golden hair'). As a noun, 'gold' is uncountable ('made of gold'); 'a gold' means a gold medal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a close-up of an athlete's hands holding a shiny gold medal on a ribbon, stadium lights blurred in the background; shallow depth of field, warm glowing light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡoʊɫd/"
       }
     },
     {
       "id": "15",
       "word": "silver",
       "chinese": "银色",
-      "ipa": "ˈsɪlvɚ",
+      "ipa": "/ˈsɪɫvɚ/",
       "image": "vocab/common-colors/15.webp",
       "analysis": {
-        "sense": "A shiny gray-white color like the metal silver.",
-        "definition": "A bright, metallic gray-white color resembling polished silver, used for jewelry, cars, and kitchenware.",
-        "examples": [
-          "He drives a silver car.",
-          "She wore silver earrings with a black dress."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "silvery",
-            "pos": "adjective",
-            "chinese": "银色的；银亮的"
-          },
-          {
-            "word": "silver",
-            "pos": "noun",
-            "chinese": "银；银器（同词另一义）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "gray"
-        ],
-        "history": "源自古英语 seolfor，与德语 Silber 同源，是日耳曼语里指白银的古老词，后借金属光泽指银色。",
-        "mnemonic": "silver 先是白银，后是白银那种亮灰色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'silver' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "颜色义在汽车、首饰、家电语境高频，美国银色车满街都是。"
-        },
+        "translation": "银色；银白色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 silver medal 指银牌。",
+          "explanation": "Yes — 'silver' is the standard word in all English for the shiny gray-white color of the metal.",
           "evidence": [
-            "美国奥运报道 silver medal 是银牌",
-            "银色是美国最常见的汽车颜色之一"
+            "Silver is one of the most common car colors in the US.",
+            "'Silver lining' is a familiar American idiom for a hidden benefit.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "silver",
+            "chinese": "银色；银白色",
+            "ipa": "/ˈsɪlvɚ/",
+            "originalMeaning": "A shiny, metallic gray-white color like polished silver; also the metal itself.",
+            "synonyms": [
+              "silvery",
+              "metallic gray",
+              "platinum"
+            ],
+            "antonyms": [
+              "gold"
+            ],
+            "examples": [
+              "They bought a silver SUV because it hides dirt.",
+              "His hair has gone silver at the temples."
+            ],
+            "historicalEvolution": "From Old English 'seolfor', a Germanic word of uncertain, possibly non-Indo-European, origin; the color sense comes from the metal."
+          },
+          {
+            "term": "silver lining",
+            "chinese": "（坏事中的）一线希望；好的一面",
+            "ipa": "/ˌsɪlvɚ ˈlaɪnɪŋ/",
+            "originalMeaning": "A hopeful or good side of a bad situation. From the saying 'Every cloud has a silver lining.'",
+            "synonyms": [
+              "bright side",
+              "upside",
+              "consolation"
+            ],
+            "antonyms": [
+              "downside",
+              "drawback"
+            ],
+            "examples": [
+              "The silver lining of the layoff was more time with my kids.",
+              "If there's a silver lining, it's that nobody got hurt."
+            ],
+            "historicalEvolution": "From John Milton's poem 'Comus' (1634), which describes a cloud turning forth its 'silver lining'; the proverb developed in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɪl vɚ",
-          "fastIpa": "ˈsɪlvɚ",
-          "notes": "两音节，重音在第一音节；词尾是带 r 色彩的弱读 /vɚ/。"
+          "slowIpa": "/ˈsɪl.vɚ/",
+          "fastIpa": "/ˈsɪɫvɚ/",
+          "carefulSpeakerGuide": "Two syllables: SIL-ver. Stress the first syllable with the short 'ih'; a dark l, then v (upper teeth on lower lip) and an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The l before v is dark: /ˈsɪɫvɚ/.",
+            "The final syllable is a single r-colored schwa /ɚ/."
+          ],
+          "intonationAndChunking": "In 'silver LINing' the main stress falls on 'lin'; in 'a SILver CAR' both are stressed with the fall on 'car'.",
+          "keyDifference": "Make a real v (teeth on lip), not w, and end with American /ɚ/: SIL-ver, not 'sil-wuh'."
         },
-        "usageNotes": "海报标音用 ı 代替 ɪ、词尾写成 er，本卡按美式重标 ˈsɪlvɚ。⚠️ 本词在《各种饰品》里是『银』（金属），这里是『银色』（颜色），同词不同义。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "silver",
+              "explanation": "Before a noun ('a silver necklace') or after a linking verb ('Her hair is silver'). Usually no comparative; use 'more silvery'. 'Silvery' describes a soft shine. As a noun, 'silver' is uncountable (the metal; also 'silverware', forks and spoons)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a silver sedan parked by a lake at dawn, its metallic paint reflecting the pale sky and mist over the water; medium-wide shot, cool soft light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪɫvɚ/"
       }
     },
     {
       "id": "16",
       "word": "beige",
       "chinese": "米色",
-      "ipa": "beɪʒ",
+      "ipa": "/beɪʒ/",
       "image": "vocab/common-colors/16.webp",
       "analysis": {
-        "sense": "A pale sandy color between cream and light brown.",
-        "definition": "A light, neutral tan color like unbleached wool or sand, popular for walls, carpets, and clothing.",
-        "examples": [
-          "The apartment has beige walls and carpet.",
-          "She wore a beige coat over a white dress."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cream",
-          "tan"
-        ],
-        "history": "源自法语 beige，原指未漂白的羊毛本色，19 世纪进入英语后泛指这种浅沙色。",
-        "mnemonic": "beige 是未漂白羊毛的本色：浅浅的沙米色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'beige' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "多见于家居、服装和涂料描述；美国租房广告里 beige carpet 是经典说法。"
-        },
+        "translation": "米色；浅褐色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公寓 beige walls、beige carpet 极常见。",
+          "explanation": "Yes — 'beige' is standard American English for a pale sandy color; Americans also say 'tan' or 'khaki' for similar shades, and 'beige' can mean bland.",
           "evidence": [
-            "美国租房房源常写 beige carpet",
-            "涂料色卡上 beige 是基础中性色"
+            "Common in paint, carpet and car interior descriptions in the US.",
+            "'Tan' is used for slightly darker shades, especially for clothing and leather.",
+            "Figurative 'beige' (dull, boring) is a common informal use."
           ]
         },
+        "terms": [
+          {
+            "term": "beige",
+            "chinese": "米色；浅褐色",
+            "ipa": "/beɪʒ/",
+            "originalMeaning": "A pale, sandy color between cream and light brown. Informally, also dull or unexciting.",
+            "synonyms": [
+              "tan",
+              "khaki",
+              "sand",
+              "taupe"
+            ],
+            "antonyms": [
+              "bold",
+              "vivid"
+            ],
+            "examples": [
+              "The apartment had beige walls and beige carpet.",
+              "He wore a beige trench coat."
+            ],
+            "historicalEvolution": "Borrowed from French 'beige' in the mid-1800s, where it described undyed, natural wool; its earlier origin is unknown."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "beɪʒ",
-          "fastIpa": "beɪʒ",
-          "notes": "单音节 /beɪʒ/，词尾是 /ʒ/（measure 中间的音），别读成『贝吉』。"
+          "slowIpa": "/beɪʒ/",
+          "fastIpa": "/beɪʒ/",
+          "carefulSpeakerGuide": "One syllable: BAYZH. The gliding 'ay' of 'day', then the soft 'zh' sound in 'measure', not 'j' or 'sh'.",
+          "fastSpeechFeatures": [
+            "The final /ʒ/ is voiced throughout; it is the sound in 'garage' and 'measure'."
+          ],
+          "intonationAndChunking": "In 'BEIGE WALLS' both words are stressed with the fall on 'walls'.",
+          "keyDifference": "End with /ʒ/ (as in 'measure'), not /dʒ/ ('baydge') or /ʃ/."
         },
-        "usageNotes": "海报标音用 eı 拼双元音，本卡按美式重标 beɪʒ。beige 比 cream 深一点、偏沙色，cream 更偏奶白。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "beige",
+              "explanation": "Before a noun ('a beige sofa') or after a linking verb ('The walls are beige'). Comparison: 'more beige'. As a noun, usually uncountable ('a lot of beige'). Informal figurative use: 'a beige personality' (boring)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a minimalist living room with a beige linen sofa, beige wool rug and pale wooden floor, a single green plant in the corner; wide interior shot, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/beɪʒ/"
       }
     },
     {
       "id": "17",
       "word": "cream",
       "chinese": "奶油色",
-      "ipa": "krim",
+      "ipa": "/krim/",
       "image": "vocab/common-colors/17.webp",
       "analysis": {
-        "sense": "A pale yellow-white color like fresh cream.",
-        "definition": "A soft off-white color with a hint of yellow, like the cream on top of milk, used for walls, paper, and clothing.",
-        "examples": [
-          "The invitations were printed on cream paper.",
-          "She wore a cream sweater with jeans."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "creamy",
-            "pos": "adjective",
-            "chinese": "奶油色的；奶油般的"
-          },
-          {
-            "word": "cream",
-            "pos": "noun",
-            "chinese": "奶油；乳膏（同词另一义）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "beige",
-          "ivory"
-        ],
-        "history": "cream 源自古法语 cresme，与拉丁语 chrisma（膏油）有关；先指牛奶表面的奶油，后借其颜色指奶油色。",
-        "mnemonic": "cream 先是奶油，后是奶油那种柔和的奶白色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'cream' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "颜色义多见于服装、家居、婚礼用品描述，美国电商色卡常用。"
-        },
+        "translation": "奶油色；米白色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国服装电商 cream 是固定色名。",
+          "explanation": "Yes — 'cream' is a standard color name in American English for a warm off-white, used mostly for paint, fabric and paper.",
           "evidence": [
-            "美国婚礼请柬常用 cream 色纸",
-            "服装网站把奶白色标为 cream"
+            "Common in American fashion, home decor and stationery descriptions.",
+            "'Off-white', 'ivory' and 'eggshell' are close neighbors in American paint and fabric names.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "cream",
+            "chinese": "奶油色；米白色",
+            "ipa": "/krim/",
+            "originalMeaning": "A soft off-white color with a slight yellow tint, like the cream on top of milk.",
+            "synonyms": [
+              "off-white",
+              "ivory",
+              "eggshell",
+              "ecru"
+            ],
+            "antonyms": [
+              "black"
+            ],
+            "examples": [
+              "The wedding invitations were printed on cream card stock.",
+              "She bought a cream cable-knit sweater for winter."
+            ],
+            "historicalEvolution": "From Old French 'cresme', from Late Latin 'crama' (cream), influenced by Church Latin 'chrisma' (holy oil); the color sense dates from the 1500s."
+          },
+          {
+            "term": "cream of the crop",
+            "chinese": "精华；佼佼者",
+            "ipa": "/ˌkrim əv ðə ˈkrɑp/",
+            "originalMeaning": "The best people or things in a group. Literally, cream is the richest part of milk, which rises to the top.",
+            "synonyms": [
+              "the best of the best",
+              "the elite",
+              "top tier"
+            ],
+            "antonyms": [
+              "the bottom of the barrel"
+            ],
+            "examples": [
+              "The program only admits the cream of the crop.",
+              "These apples are the cream of the crop this season."
+            ],
+            "historicalEvolution": "'Cream' meaning the best part dates from the 1500s; the rhyming phrase 'cream of the crop' became common in the 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "krim",
-          "fastIpa": "krim",
-          "notes": "单音节 /krim/，元音是长音 /i/，词尾 m 闭口收尾。"
+          "slowIpa": "/krim/",
+          "fastIpa": "/krim/",
+          "carefulSpeakerGuide": "One syllable: CREAM. Blend k and r without a vowel between them, hold a long 'ee', and close the lips for m.",
+          "fastSpeechFeatures": [
+            "The k is aspirated even before r, so the r starts partly voiceless.",
+            "'cream of the crop' reduces 'of the': /ˌkriməðə ˈkrɑp/."
+          ],
+          "intonationAndChunking": "In 'cream of the CROP' the last noun takes the main stress.",
+          "keyDifference": "Keep the 'kr' cluster tight and the vowel long: CREAM, not 'ke-ream' or 'crim'."
         },
-        "usageNotes": "海报标音把长元音写成 i:，本卡按美式写 krim。⚠️ 本词在《药店》里是『乳膏』（涂皮肤的膏），这里是『奶油色』，同词不同义；cream 比 beige 更浅更偏奶白。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "cream",
+              "explanation": "As a color it goes before a noun ('cream curtains') or after a linking verb ('The paper is cream'). Compounds: 'cream-colored'. Comparison: 'creamier' refers to texture, not color. As a dairy noun it is uncountable ('coffee with cream')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cream-colored knit sweater folded on a bed with cream linen sheets beside a steaming mug, a soft winter morning; close-medium shot, gentle diffuse window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/krim/"
       }
     },
     {
       "id": "18",
       "word": "scarlet",
       "chinese": "猩红色",
-      "ipa": "ˈskɑrlət",
+      "ipa": "/ˈskɑrləʔ/",
       "image": "vocab/common-colors/18.webp",
       "analysis": {
-        "sense": "A bright, vivid red color with a hint of orange.",
-        "definition": "A brilliant red leaning slightly orange, like a ripe tomato or a cardinal's feathers; brighter and warmer than crimson.",
-        "examples": [
-          "She wore a scarlet dress to the gala.",
-          "His face turned scarlet with embarrassment."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "crimson",
-          "red"
-        ],
-        "history": "源自古法语 escarlate，原指一种昂贵的红色呢绒，后来借布料颜色指这种鲜亮的红。",
-        "mnemonic": "scarlet 是亮到发橙的红，比 crimson 更鲜更暖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'scarlet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏书面和时尚语境；日常说鲜红美国人也常用 bright red。"
-        },
+        "translation": "猩红色；鲜红色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国大学队色、红衣主教服饰都用 scarlet 命名。",
+          "explanation": "Yes — 'scarlet' is standard but more literary or descriptive than 'red'; in everyday American speech people say 'bright red'.",
           "evidence": [
-            "俄亥俄州立大学队色是 scarlet and gray",
-            "scarlet fever 是猩红热的医学名"
+            "Common as a school color (Ohio State's scarlet and gray) and in literature.",
+            "In casual conversation 'bright red' is far more frequent.",
+            "'The Scarlet Letter', Hawthorne's novel, is standard reading in American high schools."
           ]
         },
+        "terms": [
+          {
+            "term": "scarlet",
+            "chinese": "猩红色；鲜红色",
+            "ipa": "/ˈskɑrlət/",
+            "originalMeaning": "A brilliant, vivid red with a slight orange tint, brighter than crimson. Somewhat literary.",
+            "synonyms": [
+              "bright red",
+              "vermilion",
+              "cherry red"
+            ],
+            "antonyms": [
+              "pale",
+              "pastel"
+            ],
+            "examples": [
+              "A scarlet cardinal landed on the snowy fence.",
+              "Her cheeks turned scarlet when everyone looked at her."
+            ],
+            "historicalEvolution": "From Old French 'escarlate', from Medieval Latin 'scarlata', possibly from Persian 'saqirlat'; it first named a costly cloth, often dyed bright red, and then the color itself."
+          },
+          {
+            "term": "scarlet letter",
+            "chinese": "红字；耻辱的标记",
+            "ipa": "/ˌskɑrlət ˈlɛɾɚ/",
+            "originalMeaning": "A mark of public shame or disgrace attached to someone. An allusion to Hawthorne's novel 'The Scarlet Letter' (1850).",
+            "synonyms": [
+              "badge of shame",
+              "stigma",
+              "black mark"
+            ],
+            "antonyms": [
+              "badge of honor"
+            ],
+            "examples": [
+              "A criminal record can feel like a scarlet letter when you apply for jobs.",
+              "He didn't want the bankruptcy to become a scarlet letter."
+            ],
+            "historicalEvolution": "From Nathaniel Hawthorne's novel, in which Hester Prynne must wear a red letter A for adultery in Puritan Boston; the allusion became a general American expression for public shaming."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskɑr lət",
-          "fastIpa": "ˈskɑrlət",
-          "notes": "两音节，重音在第一音节；第二音节弱读 /lət/，别读成『斯卡莱特』。"
+          "slowIpa": "/ˈskɑr.lət/",
+          "fastIpa": "/ˈskɑrləʔ/",
+          "carefulSpeakerGuide": "Two syllables: SCAR-lit. Stress the first syllable, a clear 'sk' cluster, the 'ar' of 'car' with an American r, then a weak schwa and t.",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop: /ˈskɑrləʔ/.",
+            "The second vowel reduces to schwa."
+          ],
+          "intonationAndChunking": "In 'SCARlet LETter' both words are stressed, with the main fall on 'let'.",
+          "keyDifference": "Don't put a vowel before 'sk' ('e-scarlet') and reduce the second syllable: SCAR-lit."
         },
-        "usageNotes": "海报标音把首元音写成长音、词尾写成 ʊt，本卡按美式重标 ˈskɑrlət。scarlet 偏橙亮红，crimson 偏紫深红，两者别混。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "scarlet",
+              "explanation": "Before a noun ('a scarlet dress') or after a linking verb ('His face went scarlet'). Comparison: 'more scarlet'. As a noun, usually uncountable ('dressed in scarlet'). Related: 'scarlet fever' (a disease named for its red rash)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bright scarlet cardinal perched on a snow-covered branch against a soft white winter background; close-up with shallow depth of field, crisp cool daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskɑrləʔ/"
       }
     },
     {
       "id": "19",
       "word": "crimson",
       "chinese": "深红色",
-      "ipa": "ˈkrɪmzən",
+      "ipa": "/ˈkrɪmzn̩/",
       "image": "vocab/common-colors/19.webp",
       "analysis": {
-        "sense": "A deep, rich red color with a hint of purple.",
-        "definition": "A strong, deep red leaning slightly purple, like fresh blood or Harvard's school color; darker and cooler than scarlet.",
-        "examples": [
-          "The crimson curtains matched the rug.",
-          "Maple leaves turned crimson in October."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "scarlet",
-          "maroon"
-        ],
-        "history": "crimson 源自阿拉伯语 qirmiz（胭脂虫），这种昆虫制成的深红染料经法语、西班牙语进入英语，词形几经变化成 crimson。",
-        "mnemonic": "crimson 的染料来自胭脂虫，颜色是带紫调的深红。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'crimson' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏书面、校色和时尚语境；哈佛大学的 crimson 是美国人熟知的例子。"
-        },
+        "translation": "深红色；绯红色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；哈佛校色 crimson 在美国家喻户晓。",
+          "explanation": "Yes — 'crimson' is standard but more descriptive or literary than 'red'; in American life it is best known as a school color.",
           "evidence": [
-            "哈佛大学校色就是 crimson",
-            "阿拉巴马大学队呼 Roll Tide，队色 crimson"
+            "Harvard and the University of Alabama ('the Crimson Tide') use crimson as their color.",
+            "In everyday speech Americans more often say 'deep red' or 'dark red'.",
+            "Used in writing for blushing and blood ('turned crimson')."
           ]
         },
+        "terms": [
+          {
+            "term": "crimson",
+            "chinese": "深红色；绯红色",
+            "ipa": "/ˈkrɪmzən/",
+            "originalMeaning": "A strong, deep red with a slight purple or blue tint, darker than scarlet. Somewhat literary.",
+            "synonyms": [
+              "deep red",
+              "ruby",
+              "burgundy",
+              "blood-red"
+            ],
+            "antonyms": [
+              "pale",
+              "pastel"
+            ],
+            "examples": [
+              "The maple leaves turned a deep crimson in late October.",
+              "He turned crimson when his mom showed his baby photos."
+            ],
+            "historicalEvolution": "From Old Spanish 'cremesín' and Medieval Latin 'cremesinus', from Arabic 'qirmiz', the kermes insect from which a red dye was made; it entered English around 1400."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkrɪm zən",
-          "fastIpa": "ˈkrɪmzən",
-          "notes": "两音节，重音在第一音节；中间是 /mz/ 连读，词尾弱读 /zən/。"
+          "slowIpa": "/ˈkrɪm.zən/",
+          "fastIpa": "/ˈkrɪmzn̩/",
+          "carefulSpeakerGuide": "Two syllables: CRIM-zun. Stress the first syllable with a short 'ih'; the s is pronounced z, and the last syllable is weak.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic n: /ˈkrɪmzn̩/.",
+            "The s is voiced as /z/ between m and the vowel."
+          ],
+          "intonationAndChunking": "In 'deep CRIMson' and 'the Crimson TIDE' the stress falls on 'crim' and on the following noun.",
+          "keyDifference": "Say /z/, not /s/: CRIM-zun, not 'crim-son'."
         },
-        "usageNotes": "海报标音用 ı 代替 ɪ、词尾写成 zen，本卡按美式重标 ˈkrɪmzən。crimson 偏紫深红，scarlet 偏橙亮红。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "crimson",
+              "explanation": "Before a noun ('crimson velvet') or after a linking verb ('Her face went crimson'). Comparison: 'more crimson' or 'deeper crimson'. As a noun, usually uncountable. Rarely a verb meaning to blush ('crimsoned')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a close-up of deep crimson maple leaves on a branch in autumn, backlit so the veins glow; shallow depth of field, warm low sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkrɪmzn̩/"
       }
     },
     {
       "id": "20",
       "word": "navy",
       "chinese": "海军蓝",
-      "ipa": "ˈneɪvi",
+      "ipa": "/ˈneɪvi/",
       "image": "vocab/common-colors/20.webp",
       "analysis": {
-        "sense": "A very dark blue color, like a naval officer's uniform.",
-        "definition": "A deep, dark blue almost approaching black, named after the uniforms of naval officers; a staple color for suits and uniforms.",
-        "examples": [
-          "He wore a navy suit to the interview.",
-          "The team colors are navy and white."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "navy blue",
-            "pos": "noun",
-            "chinese": "海军蓝（全称）"
-          },
-          {
-            "word": "navy",
-            "pos": "noun",
-            "chinese": "海军（同词另一义）"
-          }
-        ],
-        "synonyms": [
-          "navy blue"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "navy 源自拉丁语 navis（船），指海军；海军军官制服的深蓝因此叫 navy，后来也说 navy blue。",
-        "mnemonic": "navy 是海军制服的深蓝，蓝到接近黑。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'navy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "服装语境高频；美国西装、校服、球队队色里 navy 是基础色。"
-        },
+        "translation": "海军蓝；藏青色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国海军制服和西装都用 navy 命名深蓝。",
+          "explanation": "Yes — 'navy' (short for 'navy blue') is standard in all English for very dark blue; Americans use 'navy' alone constantly for clothing.",
           "evidence": [
-            "美国男士西装 navy suit 是标配",
-            "纽约洋基队队色是 navy and white"
+            "Store tags and catalogs list 'navy' as a color for suits, sweaters and uniforms.",
+            "'Navy blue' is the full form and equally common.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "navy",
+            "chinese": "海军蓝；藏青色",
+            "ipa": "/ˈneɪvi/",
+            "originalMeaning": "A very dark blue, close to black, like traditional naval uniforms. Short for 'navy blue'.",
+            "synonyms": [
+              "navy blue",
+              "dark blue",
+              "midnight blue",
+              "indigo"
+            ],
+            "antonyms": [
+              "light blue",
+              "pastel"
+            ],
+            "examples": [
+              "He wore a navy suit with a white shirt.",
+              "Do you have this sweater in navy?"
+            ],
+            "historicalEvolution": "The noun 'navy' (fleet) comes from Old French 'navie', from Latin 'navis' (ship). 'Navy blue' comes from the dark blue uniforms of the British Royal Navy, adopted in the 1700s; it was used as a color name by the 1840s."
+          },
+          {
+            "term": "navy blue",
+            "chinese": "海军蓝；藏青色",
+            "ipa": "/ˌneɪvi ˈblu/",
+            "originalMeaning": "The full name of the dark blue color; the same as 'navy'.",
+            "synonyms": [
+              "navy",
+              "dark blue",
+              "midnight blue"
+            ],
+            "antonyms": [
+              "sky blue",
+              "baby blue"
+            ],
+            "examples": [
+              "The school uniform is a navy blue blazer and khakis.",
+              "We painted the front door navy blue."
+            ],
+            "historicalEvolution": "From the dark blue of naval officers' uniforms; the shortened 'navy' became common in fashion in the 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈneɪ vi",
-          "fastIpa": "ˈneɪvi",
-          "notes": "两音节，重音在第一音节；首音节双元音 /eɪ/，词尾 /vi/ 轻读。"
+          "slowIpa": "/ˈneɪ.vi/",
+          "fastIpa": "/ˈneɪvi/",
+          "carefulSpeakerGuide": "Two syllables: NAY-vee. Stress the first syllable with the gliding 'ay'; the second is a light 'vee' with a real v (teeth on lip).",
+          "fastSpeechFeatures": [
+            "The final vowel is short and unstressed: /vi/.",
+            "In 'navy blue' the main stress shifts to 'blue': /ˌneɪvi ˈblu/."
+          ],
+          "intonationAndChunking": "In 'a NAvy SUIT' both words are stressed; in 'navy BLUE' the main stress is on 'blue'.",
+          "keyDifference": "Use a real /v/, not w ('nay-wee'), and the full /eɪ/ glide."
         },
-        "usageNotes": "海报标音用 eı 拼双元音，本卡按美式重标 ˈneɪvi。navy 单独用就是海军蓝，全称 navy blue；它也指『海军』本身，靠上下文区分。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "navy",
+              "explanation": "As a color it goes before a noun ('a navy jacket') or after a linking verb ('The car is navy'). No comparative form. As a noun: 'in navy'. Capitalized 'the Navy' means the US Navy, the military branch."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a tailored navy suit and white shirt standing by a large office window, city buildings blurred behind; medium shot, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈneɪvi/"
       }
     },
     {
       "id": "21",
       "word": "turquoise",
       "chinese": "青绿色",
-      "ipa": "ˈtɝˌkwɔɪz",
+      "ipa": "/ˈtɝkɔɪz/",
       "image": "vocab/common-colors/21.webp",
       "analysis": {
-        "sense": "A blue-green color like the gemstone turquoise.",
-        "definition": "A bright color between blue and green, named after the turquoise gemstone, popular in jewelry and summer clothing.",
-        "examples": [
-          "She wore turquoise earrings with a white dress.",
-          "The lake was a clear turquoise blue."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "turquoise",
-            "pos": "noun",
-            "chinese": "绿松石（同词另一义）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "teal",
-          "cyan"
-        ],
-        "history": "turquoise 源自古法语 turqueise，意为『土耳其的（石头）』，绿松石经土耳其传入欧洲，颜色名借宝石而来。",
-        "mnemonic": "turquoise 先是绿松石，后是宝石那种蓝绿交界的青色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'turquoise' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "多见于首饰、服装和旅行描述；美国西南部银饰配绿松石是经典搭配。"
-        },
+        "translation": "绿松石色；青绿色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国西南部 turquoise jewelry 很有名。",
+          "explanation": "Yes — 'turquoise' is the standard word in all English for this bright blue-green; Americans also say 'teal' for darker versions.",
           "evidence": [
-            "美国西南部银饰常镶 turquoise",
-            "加勒比海水常被形容为 turquoise"
+            "Turquoise jewelry is iconic in the American Southwest, especially Navajo and Zuni silverwork.",
+            "'Teal' is used for deeper, darker blue-greens; 'aqua' for lighter ones.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "turquoise",
+            "chinese": "绿松石色；青绿色",
+            "ipa": "/ˈtɝkwɔɪz/",
+            "originalMeaning": "A bright greenish-blue color, like the gemstone turquoise or shallow tropical water.",
+            "synonyms": [
+              "aqua",
+              "teal",
+              "cyan",
+              "aquamarine"
+            ],
+            "antonyms": [
+              "coral"
+            ],
+            "examples": [
+              "The water in the bay was a clear turquoise.",
+              "She wore a turquoise necklace she bought in Santa Fe."
+            ],
+            "historicalEvolution": "From Old French 'turqueise', meaning Turkish stone, because the gem reached Europe through Turkish lands; it became a color name in the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɝ ˌkwɔɪz",
-          "fastIpa": "ˈtɝˌkwɔɪz",
-          "notes": "两音节，重音在第一音节、次重音在第二音节；首元音带 r 色彩 /ɝ/，词尾 /kwɔɪz/ 别拆开读。"
+          "slowIpa": "/ˈtɝ.kwɔɪz/",
+          "fastIpa": "/ˈtɝkɔɪz/",
+          "carefulSpeakerGuide": "Two syllables: TUR-kwoyz. Stress the first syllable with the r-colored 'ur' of 'turn'; the second has the 'oy' of 'boy' and ends in z.",
+          "fastSpeechFeatures": [
+            "Many Americans drop the w: /ˈtɝkɔɪz/; both are standard.",
+            "The final s is pronounced /z/."
+          ],
+          "intonationAndChunking": "In 'TURquoise WAter' both words are stressed with the main fall on 'water'.",
+          "keyDifference": "Stress the first syllable and use /ɝ/: TUR-kwoyz, not 'tur-QUOISE' or 'tour-kwah'."
         },
-        "usageNotes": "海报标音把首元音写成长 a、词尾写成 worz，本卡按美式重标 ˈtɝˌkwɔɪz。turquoise 比 teal 更亮更偏蓝，teal 更深更偏绿。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "turquoise",
+              "explanation": "Before a noun ('a turquoise dress') or after a linking verb ('The water was turquoise'). Comparison: 'more turquoise'. As a noun: uncountable for the color, countable for stones ('a turquoise' = a turquoise gem)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shallow turquoise lagoon lapping a white sand beach, a few palm trees leaning over the water; wide shot from a slight elevation, bright tropical midday sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɝkɔɪz/"
       }
     },
     {
       "id": "22",
       "word": "olive",
       "chinese": "橄榄色",
-      "ipa": "ˈɑlɪv",
+      "ipa": "/ˈɑləv/",
       "image": "vocab/common-colors/22.webp",
       "analysis": {
-        "sense": "A dull yellow-green color like unripe olives.",
-        "definition": "A muted, grayish green with a yellow tint, like green olives; common in military uniforms and casual clothing.",
-        "examples": [
-          "He wore an olive jacket and brown boots.",
-          "Olive green is popular for cargo pants."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "olive",
-            "pos": "noun",
-            "chinese": "橄榄；橄榄树（同词另一义）"
-          },
-          {
-            "word": "olive green",
-            "pos": "noun",
-            "chinese": "橄榄绿（全称）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "olive 源自拉丁语 oliva（橄榄树），经古法语进入英语；颜色义借未熟橄榄的灰绿色而来。",
-        "mnemonic": "olive 先是橄榄，后是橄榄那种灰黄的绿。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'olive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "服装和军装语境常见；美国户外、工装品牌常用 olive 命名颜色。"
-        },
+        "translation": "橄榄色；橄榄绿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国军装和户外服 olive drab 是经典色。",
+          "explanation": "Yes — 'olive' is standard in all English for this muted yellow-green; 'olive green' is equally common, and 'olive skin' describes a light brownish complexion.",
           "evidence": [
-            "美国户外品牌常用 olive 标注军绿款",
-            "olive oil 橄榄油在美国超市是固定品类"
+            "Common in American clothing catalogs and military surplus ('olive drab').",
+            "'Olive skin' is a standard American description of a warm, medium complexion.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "olive",
+            "chinese": "橄榄色；橄榄绿",
+            "ipa": "/ˈɑlɪv/",
+            "originalMeaning": "A dull, grayish yellow-green color like unripe olives; of skin, a light brownish or greenish tone.",
+            "synonyms": [
+              "olive green",
+              "khaki green",
+              "army green",
+              "sage"
+            ],
+            "antonyms": [
+              "bright green"
+            ],
+            "examples": [
+              "He bought an olive jacket for fall.",
+              "She has olive skin that tans easily."
+            ],
+            "historicalEvolution": "From Old French 'olive', from Latin 'oliva', from Greek 'elaia' (olive tree). It came into English around 1200 for the fruit; the color sense dates from the 1600s."
+          },
+          {
+            "term": "olive green",
+            "chinese": "橄榄绿",
+            "ipa": "/ˌɑlɪv ˈɡrin/",
+            "originalMeaning": "The full name of the muted yellow-green color; the same as 'olive'.",
+            "synonyms": [
+              "olive",
+              "army green",
+              "moss green"
+            ],
+            "antonyms": [
+              "neon green"
+            ],
+            "examples": [
+              "The tents were olive green to blend into the woods.",
+              "Olive green looks great with cream and brown."
+            ],
+            "historicalEvolution": "Used as a color name since the 1700s; military 'olive drab' uniforms in the 1900s made the shade widely familiar in the US."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɑ lɪv",
-          "fastIpa": "ˈɑlɪv",
-          "notes": "两音节，重音在第一音节；首元音是 /ɑ/，别读成长音。"
+          "slowIpa": "/ˈɑl.ɪv/",
+          "fastIpa": "/ˈɑləv/",
+          "carefulSpeakerGuide": "Two syllables: AH-liv. Stress the first syllable with an open 'ah'; the second is short and ends in a real v.",
+          "fastSpeechFeatures": [
+            "The second vowel often reduces to schwa: /ˈɑləv/.",
+            "In 'olive oil' the v links to the vowel: /ˌɑlɪˈvɔɪl/."
+          ],
+          "intonationAndChunking": "In 'olive GREEN' and 'olive OIL' the second word takes the main stress.",
+          "keyDifference": "Use the American 'ah' (not British 'o') and end with /v/, not /f/ or 'olive-uh'."
         },
-        "usageNotes": "海报标音把首元音写成长音，本卡按美式重标 ˈɑlɪv。olive 也指橄榄果和橄榄油，颜色义常说 olive green 更明确。"
+        "grammar": {
+          "structure": "Adjective and noun (also the countable noun for the fruit)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "olive",
+              "explanation": "As a color it goes before a noun ('olive pants', 'olive skin') or after a linking verb. No comparative form. As the fruit it is countable ('a jar of olives'); 'olive oil' is uncountable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an olive green canvas jacket hanging on a wooden peg beside a bowl of green olives on a rustic table; medium shot, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɑləv/"
       }
     },
     {
       "id": "23",
       "word": "lavender",
       "chinese": "薰衣草色",
-      "ipa": "ˈlævəndɚ",
+      "ipa": "/ˈlævndɚ/",
       "image": "vocab/common-colors/23.webp",
       "analysis": {
-        "sense": "A pale, soft purple color like lavender flowers.",
-        "definition": "A light, grayish purple resembling lavender blossoms, used for clothing, bedrooms, and wedding palettes.",
-        "examples": [
-          "She painted the nursery a soft lavender.",
-          "A lavender dress hung in the shop window."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "lavender",
-            "pos": "noun",
-            "chinese": "薰衣草（同词另一义）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "lilac",
-          "purple"
-        ],
-        "history": "lavender 源自拉丁语 lavare（洗涤），古罗马人把薰衣草放进洗澡水增香；颜色义借花色而来。",
-        "mnemonic": "lavender 先是薰衣草，后是花那种浅浅的灰紫色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common colors showing the English word 'lavender' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "多见于服装、家居和婚礼配色；日常口语说浅紫也可用 light purple。"
-        },
+        "translation": "薰衣草色；淡紫色",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国婚礼、婴儿房配色常用 lavender。",
+          "explanation": "Yes — 'lavender' is a standard American color name for a pale, soft purple; in everyday talk people may also say 'light purple' or 'lilac'.",
           "evidence": [
-            "美国婚礼配色板上 lavender 是常见色",
-            "薰衣草精油在美国常标 lavender"
+            "Common in American paint, clothing and wedding descriptions.",
+            "'Light purple' and 'lilac' are frequent everyday alternatives.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "lavender",
+            "chinese": "薰衣草色；淡紫色",
+            "ipa": "/ˈlævəndɚ/",
+            "originalMeaning": "A pale, slightly grayish purple, like the flowers of the lavender plant.",
+            "synonyms": [
+              "lilac",
+              "light purple",
+              "mauve",
+              "pale violet"
+            ],
+            "antonyms": [
+              "dark purple"
+            ],
+            "examples": [
+              "The bridesmaids wore lavender dresses.",
+              "We painted the bathroom a pale lavender."
+            ],
+            "historicalEvolution": "From Anglo-French 'lavendre', from Medieval Latin 'lavandula', of uncertain origin; it is often linked to Latin 'lavare' (to wash), since the plant scented bathwater and laundry. The color sense dates from the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlæ vən dɚ",
-          "fastIpa": "ˈlævəndɚ",
-          "notes": "三音节，重音在第一音节；后两音节弱读，词尾是带 r 色彩的 /dɚ/。"
+          "slowIpa": "/ˈlæv.ən.dɚ/",
+          "fastIpa": "/ˈlævndɚ/",
+          "carefulSpeakerGuide": "Three syllables: LAV-en-der. Stress the first syllable with the flat 'a' of 'cat'; the middle is a weak schwa and the end is an r-colored 'der'.",
+          "fastSpeechFeatures": [
+            "The middle vowel often disappears: /ˈlævndɚ/.",
+            "The final syllable is a single r-colored schwa."
+          ],
+          "intonationAndChunking": "In 'LAVender FIELDS' both words are stressed, the main fall on 'fields'.",
+          "keyDifference": "Stress the first syllable and use /æ/ with a real v: LAV-en-der, not 'la-VEN-der' or 'la-wen-da'."
         },
-        "usageNotes": "⚠️ 海报标音把首元音写成 æe、词尾写成 der，本卡按美式重标 ˈlævəndɚ。lavender 是浅灰紫，比 purple 淡得多，和 lilac 接近但更偏灰。⚠️ lavender 本义是薰衣草（见《常见花卉》花卉义），本卡收颜色义，别混。"
+        "grammar": {
+          "structure": "Adjective and noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "lavender",
+              "explanation": "As a color it goes before a noun ('a lavender sweater') or after a linking verb ('The walls are lavender'). Comparison: 'more lavender'. As a noun it is uncountable for the color and the plant ('a bunch of lavender')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: rows of blooming lavender in a field stretching toward a farmhouse, soft pale-purple flowers in the foreground; wide shot, warm golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlævndɚ/"
       }
     }
   ]

@@ -12,1258 +12,1690 @@
       "id": "01",
       "word": "propriety",
       "chinese": "得体",
-      "ipa": "prəˈpraɪəti",
+      "ipa": "/prəˈpraɪəɾi/",
       "image": "vocab/temperament-poise/01.webp",
       "analysis": {
-        "sense": "Behavior that is correct, polite, and appropriate for the situation; knowing what is proper.",
-        "definition": "The quality of behaving in a socially correct and appropriate way; also used in the plural for the rules of polite social behavior.",
-        "examples": [
-          "She handled the complaint with complete propriety — calm, fair, and professional.",
-          "At a formal dinner, propriety matters more than most guests realize."
-        ],
-        "forms": [
-          "proprieties"
-        ],
-        "wordFamily": [
-          {
-            "word": "proper",
-            "pos": "adjective",
-            "chinese": "恰当的；得体的"
-          },
-          {
-            "word": "properly",
-            "pos": "adverb",
-            "chinese": "恰当地"
-          }
-        ],
-        "synonyms": [
-          "decorum",
-          "appropriateness",
-          "etiquette"
-        ],
-        "antonyms": [
-          "impropriety",
-          "rudeness",
-          "indecency"
-        ],
-        "confusables": [
-          "property",
-          "proprietary"
-        ],
-        "history": "源自拉丁语 proprietas（所有权、特性），经法语 propriete 进入英语；从『事物的固有属性』引申为『合乎身份与场合的言行』，18 世纪后固定为礼仪得体之义。",
-        "mnemonic": "propriety 和 property 只差一个字母：记住『得体就是守住自己言行的边界，像守住自己的 property 一样』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式，多用于评价言行是否合乎礼仪；日常口头表达『这样做合适吗』美国人更常说 Is that appropriate?"
-        },
+        "translation": "得体；合乎礼仪；规矩",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是两地正式语境里评价言行得体的标准词。",
+          "explanation": "Yes — 'propriety' is standard but formal American English for correct, socially acceptable behavior; it appears in journalism, law and ethics ('questions of propriety') more than in casual talk.",
           "evidence": [
-            "美国职场与正式场合评价言行的常用词，如 with propriety",
-            "美式发音第二音节 prai 带双元音 /aɪ/"
+            "Common in American news about officials: 'the propriety of the judge's ruling', 'raised questions of propriety'.",
+            "'Appearance of impropriety' is a standard phrase in American legal and government ethics.",
+            "In conversation Americans say 'what's appropriate' or 'good manners' instead.",
+            "Plural 'the proprieties' (the rules of polite behavior) sounds old-fashioned."
           ]
         },
+        "terms": [
+          {
+            "term": "propriety",
+            "chinese": "得体；合乎礼仪",
+            "ipa": "/prəˈpraɪəti/",
+            "originalMeaning": "The quality of behaving in a way that is socially or morally correct and appropriate; also whether an action is proper or acceptable. Formal.",
+            "synonyms": [
+              "decorum",
+              "decency",
+              "correctness",
+              "appropriateness"
+            ],
+            "antonyms": [
+              "impropriety",
+              "indecency"
+            ],
+            "examples": [
+              "Ethics experts questioned the propriety of the senator accepting free flights from a lobbyist.",
+              "She handled the awkward dinner with perfect propriety, never letting her anger show."
+            ],
+            "historicalEvolution": "From Latin 'proprietas' (a peculiarity, ownership), from 'proprius' (one's own), via Old French. In Middle English it meant ownership or a distinctive quality, the sense now carried by 'property'; the meaning 'conformity to good manners' developed in the 1700s."
+          },
+          {
+            "term": "sense of propriety",
+            "chinese": "分寸感；礼仪意识",
+            "ipa": "/ˌsɛns əv prəˈpraɪəti/",
+            "originalMeaning": "An inner feeling for what behavior is proper and acceptable in a given situation.",
+            "synonyms": [
+              "sense of decorum",
+              "tact",
+              "discretion"
+            ],
+            "antonyms": [
+              "tactlessness"
+            ],
+            "examples": [
+              "His sense of propriety kept him from mentioning the divorce at the funeral.",
+              "Reality TV seems to have no sense of propriety at all."
+            ],
+            "historicalEvolution": "Pairs 'sense' (an ability to judge) with 'propriety'; the phrase has been in use since the 1700s, when the word took on its social meaning."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prə ˈpraɪ ə ti",
-          "fastIpa": "prəˈpraɪəti",
-          "notes": "重音在第二音节；注意和 property 区分：propriety 是 prə-PRAI-ə-tee，property 只有三个音节。"
+          "slowIpa": "/prə.ˈpraɪ.ə.ti/",
+          "fastIpa": "/prəˈpraɪəɾi/",
+          "carefulSpeakerGuide": "Four syllables: pruh-PRY-uh-tee. Stress the second. The first syllable is a weak 'pruh'; both r's are American r's after p. Do not confuse it with 'property'.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: '-ety' sounds like 'uh-dee', /əɾi/.",
+            "The first syllable reduces to /prə/."
+          ],
+          "intonationAndChunking": "Alone: pro↘PRI-ety, with the main stress on PRI. In 'questions of proPRIety' and 'a SENSE of proPRIety' the fall lands on PRI.",
+          "keyDifference": "Stress PRI (the second syllable) and flap the t; 'PRO-pri-ety' or a sharp t sounds unnatural."
         },
-        "usageNotes": "⚠️ 海报 IPA『pre prareti』拼写混乱，本卡按标准美式 prəˈpraɪəti 重标。propriety 是名词，别和形容词 proper 混用；复数 proprieties 特指一整套社交礼仪规范。"
+        "grammar": {
+          "structure": "Uncountable noun (formal); plural 'the proprieties' for rules of behavior",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "propriety",
+              "explanation": "Usually uncountable: 'with propriety', 'the propriety of something'. 'The proprieties' (plural) means the accepted rules of polite behavior: 'observe the proprieties'. Opposite noun 'impropriety' is countable for specific improper acts. Adjective 'proper'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a formal reception, a composed woman in a navy dress listens politely to a loudly complaining guest, hands folded, expression calm, while others watch; medium shot, soft warm chandelier light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prəˈpraɪəɾi/"
       }
     },
     {
       "id": "02",
       "word": "graceful",
       "chinese": "优雅的",
-      "ipa": "ˈɡreɪsfəl",
+      "ipa": "/ˈɡreɪsfl̩/",
       "image": "vocab/temperament-poise/02.webp",
       "analysis": {
-        "sense": "Moving or behaving in a smooth, beautiful, and controlled way; also tactful and kind in a difficult moment.",
-        "definition": "Pleasingly smooth and elegant in movement or manner; by extension, showing kindness and dignity under pressure.",
-        "examples": [
-          "The dancer was so graceful that the whole room went quiet.",
-          "He was graceful in defeat and congratulated the winner right away."
-        ],
-        "forms": [
-          "gracefully",
-          "gracefulness"
-        ],
-        "wordFamily": [
-          {
-            "word": "grace",
-            "pos": "noun",
-            "chinese": "优雅；恩典"
-          },
-          {
-            "word": "grace",
-            "pos": "verb",
-            "chinese": "使增光；优雅地移动"
-          }
-        ],
-        "synonyms": [
-          "elegant",
-          "poised",
-          "fluid"
-        ],
-        "antonyms": [
-          "clumsy",
-          "awkward",
-          "graceless"
-        ],
-        "confusables": [
-          "grateful",
-          "gracious"
-        ],
-        "history": "源自 grace（优雅、恩典，来自拉丁语 gratia『恩惠、魅力』）加后缀 -ful；本义『充满 grace』，16 世纪起用于形容动作与举止的优美流畅。",
-        "mnemonic": "graceful = full of grace：身体里装满了 grace，动作自然就流畅优美——ful 就是『装满』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，既夸动作体态，也夸待人接物的风度，没有语域风险。"
-        },
+        "translation": "优雅的；得体的；大方的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是美国人夸体态和风度时最常用的词之一。",
+          "explanation": "Yes — 'graceful' is everyday American English for smooth, elegant movement, and also for handling a difficult moment with tact and dignity, as in 'a graceful exit'.",
           "evidence": [
-            "美国日常对话夸舞姿、体态的高频词，如 a graceful dancer",
-            "体育解说中形容动作流畅的常用词"
+            "Common for dancers, athletes and animals: 'a graceful swan', 'graceful on the ice'.",
+            "Used for behavior: 'a graceful concession speech', 'handled it gracefully'.",
+            "Do not confuse with 'gracious' (kind and courteous to others), a related but different word.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "graceful",
+            "chinese": "优雅的；得体的",
+            "ipa": "/ˈɡreɪsfəl/",
+            "originalMeaning": "Moving in a smooth, controlled and attractive way; also behaving with tact, dignity and good manners, especially in an awkward or difficult situation.",
+            "synonyms": [
+              "elegant",
+              "poised",
+              "fluid",
+              "dignified"
+            ],
+            "antonyms": [
+              "clumsy",
+              "awkward",
+              "graceless"
+            ],
+            "examples": [
+              "The ballet dancer made even the hardest leap look graceful and effortless.",
+              "She gave a graceful speech congratulating the candidate who beat her."
+            ],
+            "historicalEvolution": "Formed in the 1400s from 'grace' plus '-ful'. 'Grace' came through Old French from Latin 'gratia' (favor, charm, thanks), so the word first meant 'full of divine grace' before settling on charm of movement and manner."
+          },
+          {
+            "term": "graceful exit",
+            "chinese": "体面地退出",
+            "ipa": "/ˌɡreɪsfəl ˈɛɡzɪt/",
+            "originalMeaning": "A way of leaving a job, role or situation with dignity, without embarrassment or conflict.",
+            "synonyms": [
+              "dignified departure",
+              "bowing out gracefully"
+            ],
+            "antonyms": [
+              "ugly exit",
+              "messy departure"
+            ],
+            "examples": [
+              "The CEO negotiated a graceful exit before the scandal became public.",
+              "Saying you have an early meeting is a graceful exit from a party that's dragging on."
+            ],
+            "historicalEvolution": "A 20th-century collocation pairing 'graceful' in its sense of tactful and dignified with 'exit', borrowed from the theater's stage direction for leaving the stage."
+          },
+          {
+            "term": "age gracefully",
+            "chinese": "优雅地老去",
+            "ipa": "/ˌeɪdʒ ˈɡreɪsfəli/",
+            "originalMeaning": "To grow older while keeping one's dignity, attractiveness and good health in a natural way, without fighting the signs of age.",
+            "synonyms": [
+              "grow old gracefully",
+              "age well"
+            ],
+            "antonyms": [
+              "let yourself go"
+            ],
+            "examples": [
+              "My grandmother aged gracefully and never once colored her silver hair.",
+              "Some old buildings age gracefully, while others just look run-down."
+            ],
+            "historicalEvolution": "Uses the adverb 'gracefully' with 'age' or 'grow old'; 'grow old gracefully' is the older form from the 1800s, and 'age gracefully' became common in 20th-century American beauty and lifestyle writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡreɪs fəl",
-          "fastIpa": "ˈɡreɪsfəl",
-          "notes": "重音在第一音节；-ful 弱读成 /fəl/，别读成『full』的重音。"
+          "slowIpa": "/ˈɡreɪs.fəl/",
+          "fastIpa": "/ˈɡreɪsfl̩/",
+          "carefulSpeakerGuide": "Two syllables: GRACE-ful. Stress the first, with the 'ay' glide of 'day'. The second syllable is weak: 'ful' with a schwa, not 'full'.",
+          "fastSpeechFeatures": [
+            "The suffix '-ful' reduces to a syllabic l: /fl̩/.",
+            "In 'gracefully' the adverb has three syllables: /ˈɡreɪsfəli/."
+          ],
+          "intonationAndChunking": "Alone: GRACE↘ful. In 'a GRACEful EXit' both content words are stressed, with the fall on EX; in 'AGE GRACEfully' the fall lands on GRACE.",
+          "keyDifference": "Reduce '-ful' to a light 'fl'; giving it a full 'fool' vowel sounds foreign."
         },
-        "usageNotes": "graceful 强调动作的流畅感，elegant 强调品味与格调：同一个人可以 graceful in movement, elegant in style。本词与 elegant 在本主题内互相参照。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "graceful",
+              "explanation": "'More graceful', 'most graceful'. Used before nouns ('a graceful dancer') and after linking verbs ('She looked graceful'). Adverb 'gracefully', noun 'gracefulness'. Distinguish from 'gracious' (kind, courteous: 'a gracious host')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a ballet dancer in a simple white leotard mid-leap across an empty rehearsal studio, arms extended, reflected in the wall mirror; wide shot, soft natural light streaming through tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡreɪsfl̩/"
       }
     },
     {
       "id": "03",
       "word": "elegant",
       "chinese": "高雅的",
-      "ipa": "ˈɛlɪɡənt",
+      "ipa": "/ˈɛləɡənt/",
       "image": "vocab/temperament-poise/03.webp",
       "analysis": {
-        "sense": "Graceful and stylish in appearance or manner, with simple, refined good taste.",
-        "definition": "A compliment for someone whose look or manner is polished, tasteful, and understated rather than flashy; it praises taste as much as beauty.",
-        "examples": [
-          "She looked elegant in a simple black dress.",
-          "He has an elegant way of speaking."
-        ],
-        "forms": [
-          "elegantly"
-        ],
-        "wordFamily": [
-          {
-            "word": "elegance",
-            "pos": "noun",
-            "chinese": "优雅；高雅"
-          }
-        ],
-        "synonyms": [
-          "graceful",
-          "refined",
-          "stylish"
-        ],
-        "antonyms": [
-          "clumsy",
-          "gaudy",
-          "awkward"
-        ],
-        "confusables": [
-          "eloquent"
-        ],
-        "history": "源自拉丁语 elegans（讲究的、精选的），与 eligere（挑选）同源；本义是『会挑、挑得好』，引申为品味出众的优雅——优雅的底子是选择力。",
-        "mnemonic": "elegant 的核心是『会挑』：不堆砌、只留最对的几样——记住『精选感』，就抓住了优雅和浮夸的区别。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Elegant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气稳重、带品味感，正式与日常都合适；夸穿搭、举止、谈吐都自然，是很得体的赞美词。"
-        },
+        "translation": "优雅的；高雅的；简洁精妙的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是两地共同的标准赞美词。",
+          "explanation": "Yes — 'elegant' is standard American English for refined, tasteful style in a person, outfit or setting, and also for a solution or design that is simple and clever.",
           "evidence": [
-            "美国时尚评论里 elegant 是夸造型品味的高频词",
-            "夸人举止时说 elegant manners 很常见"
+            "Common in fashion, restaurant and real-estate language: 'an elegant dinner', 'elegant black dress'.",
+            "In science, math and tech, 'an elegant solution' means one that is simple and effective.",
+            "Praises understated taste, not flashiness.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "elegant",
+            "chinese": "优雅的；高雅的",
+            "ipa": "/ˈɛləɡənt/",
+            "originalMeaning": "Graceful and stylish in appearance or manner, showing refined, understated good taste; of ideas or designs, pleasingly simple and clever.",
+            "synonyms": [
+              "stylish",
+              "refined",
+              "graceful",
+              "chic"
+            ],
+            "antonyms": [
+              "tacky",
+              "inelegant",
+              "gaudy"
+            ],
+            "examples": [
+              "She wore an elegant black dress with a single strand of pearls.",
+              "The restaurant is elegant but relaxed, with white tablecloths and soft jazz."
+            ],
+            "historicalEvolution": "From Latin 'elegans' (choice, fine, tasteful), related to 'eligere' (to choose), through French. It entered English around 1500, first for refined speech and taste, then for appearance and, later, for neat intellectual solutions."
+          },
+          {
+            "term": "elegant solution",
+            "chinese": "巧妙简洁的解决方案",
+            "ipa": "/ˌɛləɡənt səˈluʃən/",
+            "originalMeaning": "A way of solving a problem that is simple, efficient and clever rather than complicated or forced.",
+            "synonyms": [
+              "neat solution",
+              "clever fix",
+              "simple answer"
+            ],
+            "antonyms": [
+              "kludge",
+              "clumsy workaround"
+            ],
+            "examples": [
+              "Using a shared calendar was an elegant solution to our scheduling chaos.",
+              "The engineer found an elegant solution that removed half the parts from the design."
+            ],
+            "historicalEvolution": "From mathematics and science in the 1800s, where 'elegant' came to mean a proof or method notable for simplicity; the phrase spread to engineering, business and everyday speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛ lɪ ɡənt",
-          "fastIpa": "ˈɛlɪɡənt",
-          "notes": "重音在第一音节；g 要轻轻发出来，别吞成『艾利恩特』。"
+          "slowIpa": "/ˈɛl.ə.ɡənt/",
+          "fastIpa": "/ˈɛləɡənt/",
+          "carefulSpeakerGuide": "Three syllables: EL-uh-gunt. Stress the first, with the short 'e' of 'bed'. The last two syllables are weak schwas; do not say 'e-LE-gant'.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased or glottalized: /ˈɛləɡən(ʔ)/.",
+            "The middle syllable is a very short schwa: /ləɡ/."
+          ],
+          "intonationAndChunking": "Alone: EL↘egant. In 'an ELegant DRESS' the fall lands on DRESS; in 'that's ELegant↘' it lands on EL.",
+          "keyDifference": "Stress only the first syllable and reduce the rest; 'e-LE-gant' or full 'gant' sounds non-native."
         },
-        "usageNotes": "elegant 夸的是品味与分寸，不是浓艳；它也能形容方案、设计（an elegant solution 是『优雅的解法』），在科技语境里是明确的褒义。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "elegant",
+              "explanation": "'More elegant', 'most elegant'. Works before nouns and after linking verbs ('The room looks elegant'). Adverb 'elegantly' ('elegantly dressed'), noun 'elegance'. Opposite 'inelegant'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a simple black dress and pearl necklace sits at a white-tablecloth restaurant table, lifting a wine glass with poised posture; medium shot, soft candlelight and warm ambient glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛləɡənt/"
       }
     },
     {
       "id": "04",
       "word": "cultured",
       "chinese": "有教养的",
-      "ipa": "ˈkʌltʃɚd",
+      "ipa": "/ˈkʌltʃɚd/",
       "image": "vocab/temperament-poise/04.webp",
       "analysis": {
-        "sense": "Well-educated and refined, with knowledge and appreciation of art, music, literature, and good manners.",
-        "definition": "Having good taste, education, and manners gained from exposure to the arts and learning; refined.",
-        "examples": [
-          "She's a cultured woman who speaks three languages and plays the piano.",
-          "He enjoys cultured evenings at the symphony and the theater."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "culture",
-            "pos": "noun",
-            "chinese": "文化；教养"
-          }
-        ],
-        "synonyms": [
-          "refined",
-          "educated",
-          "cultivated"
-        ],
-        "antonyms": [
-          "uncultured",
-          "boorish",
-          "crude"
-        ],
-        "confusables": [
-          "cultured",
-          "cultural"
-        ],
-        "history": "源自 culture（文化、教养），再上溯拉丁语 cultura（耕作、培育），来自 colere（耕种）；cultured 的字面是『被文化培育过的人』——教养和种地一样，是慢慢养出来的。",
-        "mnemonic": "culture 的原义是『耕作』：cultured 的人就像被精心耕耘过的土地——教养是养出来的，记住这幅画面就够了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cultured' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；注意 cultured 还有生物学义『培养的』（cultured pearls 养殖珍珠、cultured cells 培养细胞）。"
-        },
+        "translation": "有教养的；有文化修养的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 词尾未标儿化，本卡按美式读法订正为儿化音 ˈkʌltʃɚd。",
+          "explanation": "Yes — 'cultured' is understood and used in American English for someone educated and refined in the arts and manners, though it sounds a bit formal; Americans also say 'well-read', 'cultivated' or 'sophisticated'.",
           "evidence": [
-            "美国日常对话中形容人有教养的高频词",
-            "美国媒体形容艺术修养与品位的常用词"
+            "Typical of descriptions like 'a cultured, well-traveled woman'.",
+            "Can sound slightly elitist or old-fashioned in casual American speech.",
+            "Do not confuse with 'cultured pearls' or 'cultured dairy', which mean grown or fermented.",
+            "Same meaning in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "cultured",
+            "chinese": "有教养的；有文化修养的",
+            "ipa": "/ˈkʌltʃɚd/",
+            "originalMeaning": "Well educated and refined, with knowledge and appreciation of art, music, literature and good manners. Somewhat formal; in other contexts it means grown artificially, as in 'cultured pearls'.",
+            "synonyms": [
+              "cultivated",
+              "refined",
+              "sophisticated",
+              "well-read"
+            ],
+            "antonyms": [
+              "uncultured",
+              "boorish",
+              "philistine"
+            ],
+            "examples": [
+              "Her grandfather was a cultured man who quoted Shakespeare at breakfast.",
+              "The city wants to attract cultured tourists with new museums and concert halls."
+            ],
+            "historicalEvolution": "From 'culture', which came through French from Latin 'cultura' (tilling, cultivation). The idea of cultivating the mind as one cultivates a field led to the sense 'refined by education' in the 1700s–1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʌl tʃɚd",
-          "fastIpa": "ˈkʌltʃɚd",
-          "notes": "重音在第一音节；-tured 美式读 /tʃɚd/，带 r 音，别读成不带 r 的英式音。"
+          "slowIpa": "/ˈkʌl.tʃɚd/",
+          "fastIpa": "/ˈkʌltʃɚd/",
+          "carefulSpeakerGuide": "Two syllables: KUL-cherd. Stress the first. The l is dark; the second syllable is an r-colored 'er' plus d.",
+          "fastSpeechFeatures": [
+            "The dark l before ch is strongly velarized: /ˈkʌɫtʃɚd/.",
+            "Final d is often unreleased."
+          ],
+          "intonationAndChunking": "Alone: CUL↘tured. In 'a CULtured MAN' the fall lands on MAN.",
+          "keyDifference": "Say 'cher' with ch, not 'chure' or 'ture', and keep the dark l."
         },
-        "usageNotes": "cultured 与 genteel 都译『有教养的』：cultured 强调文化修养（读书、艺术），genteel 强调礼仪做派；夸人学识品位用 cultured 更准。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "cultured",
+              "explanation": "'More cultured', 'most cultured', 'highly cultured'. Usually describes people, voices or tastes ('a cultured voice'). Opposite 'uncultured'. Related: 'cultivated' (adjective), 'culture' (noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elderly gentleman in a tweed jacket stands in an art museum gallery, quietly explaining a large oil painting to his attentive granddaughter; medium shot, soft diffuse gallery lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʌltʃɚd/"
       }
     },
     {
       "id": "05",
       "word": "temperance",
       "chinese": "节制",
-      "ipa": "ˈtɛmpərəns",
+      "ipa": "/ˈtɛmprəns/",
       "image": "vocab/temperament-poise/05.webp",
       "analysis": {
-        "sense": "Self-control in behavior, especially not drinking too much alcohol; moderation in all appetites.",
-        "definition": "Moderation and self-restraint, historically tied to drinking alcohol; more broadly, keeping every desire and habit within healthy limits.",
-        "examples": [
-          "He practiced temperance and stopped drinking entirely.",
-          "Temperance in spending keeps the family budget healthy."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "temperate",
-            "pos": "adjective",
-            "chinese": "节制的；温和的"
-          },
-          {
-            "word": "temper",
-            "pos": "noun",
-            "chinese": "脾气；情绪"
-          }
-        ],
-        "synonyms": [
-          "moderation",
-          "restraint",
-          "abstinence"
-        ],
-        "antonyms": [
-          "excess",
-          "intemperance",
-          "indulgence"
-        ],
-        "confusables": [
-          "temperance",
-          "temperature"
-        ],
-        "history": "源自拉丁语 temperantia（节制、适度），来自 temperare（调和、使适中），与 temperature 同源；核心画面是『调和到不高不低』——节制就是给欲望调温。",
-        "mnemonic": "temperance 和 temperature 同根：像调温度一样把欲望调到不高不低，就是节制。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about self-discipline showing the English word 'Temperance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式且略带历史感（美国禁酒运动 Temperance Movement）；现代日常说节制更常用 moderation，temperance 多见于书面与美德讨论。"
-        },
+        "translation": "节制；自制；戒酒",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国历史语境里特指禁酒运动，是理解美国近代史的关键词。",
+          "explanation": "Yes — Americans understand 'temperance', but it sounds formal and historical, strongly tied to the 19th-century movement against alcohol; for everyday self-control people say 'moderation' or 'self-control'.",
           "evidence": [
-            "美国历史课里的 Temperance Movement（禁酒运动）",
-            "古典美德牌与美德清单中的 temperance"
+            "Best known from the American temperance movement that led to Prohibition (1920–1933).",
+            "Still appears in names like the Woman's Christian Temperance Union and in discussions of the classical virtues.",
+            "In everyday speech 'moderation' is the natural word: 'Everything in moderation'.",
+            "Same formal register in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "temperance",
+            "chinese": "节制；自制",
+            "ipa": "/ˈtɛmpərəns/",
+            "originalMeaning": "Moderation and self-restraint in behavior, especially in eating and drinking; historically, abstaining from alcohol. Formal or historical.",
+            "synonyms": [
+              "moderation",
+              "self-restraint",
+              "self-control",
+              "abstinence"
+            ],
+            "antonyms": [
+              "excess",
+              "indulgence",
+              "intemperance"
+            ],
+            "examples": [
+              "The philosopher praised temperance as the virtue that keeps desire in check.",
+              "My great-grandmother signed a temperance pledge and never touched a drop of alcohol."
+            ],
+            "historicalEvolution": "From Latin 'temperantia' (moderation), from 'temperare' (to mix in proper proportion, restrain), via Anglo-French. In English since the 1300s as one of the classical virtues; from the 1800s it was used especially for abstaining from alcohol."
+          },
+          {
+            "term": "temperance movement",
+            "chinese": "禁酒运动",
+            "ipa": "/ˈtɛmpərəns ˌmuvmənt/",
+            "originalMeaning": "The 19th- and early 20th-century social campaign, strong in the US and Britain, to limit or ban the drinking of alcohol.",
+            "synonyms": [
+              "anti-alcohol movement",
+              "Prohibition movement"
+            ],
+            "antonyms": [
+              "anti-Prohibition movement"
+            ],
+            "examples": [
+              "The temperance movement helped bring about Prohibition in the 1920s.",
+              "Many women gained their first political experience in the temperance movement."
+            ],
+            "historicalEvolution": "Named in the early 1800s as reform societies urged moderation and later total abstinence; in the US it culminated in the 18th Amendment, which banned alcohol from 1920 until its repeal in 1933."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɛm pə rəns",
-          "fastIpa": "ˈtɛmpərəns",
-          "notes": "重音在第一音节；三音节后两节都弱化，别把每个音节读满。"
+          "slowIpa": "/ˈtɛm.pər.əns/",
+          "fastIpa": "/ˈtɛmprəns/",
+          "carefulSpeakerGuide": "Three syllables carefully, TEM-per-unce, often two in speech: TEM-prunce. Stress the first. Use the short 'e' of 'bed' and end in a soft s sound.",
+          "fastSpeechFeatures": [
+            "The middle vowel usually drops: /ˈtɛmprəns/.",
+            "The final '-ance' is a weak /əns/, never 'ANCE'."
+          ],
+          "intonationAndChunking": "Alone: TEM↘perance. In 'the TEMperance MOVEment' the fall lands on MOVE.",
+          "keyDifference": "Stress only TEM and reduce the rest; avoid a full 'ance' ending."
         },
-        "usageNotes": "temperance 是古典『四枢德』之一，语气比 moderation 庄重；在美国语境看到大写 Temperance，多半指禁酒运动。"
+        "grammar": {
+          "structure": "Uncountable noun (formal)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "temperance",
+              "explanation": "Uncountable: no plural, no 'a'. Patterns: 'practice temperance', 'temperance in all things'. Often used before nouns: 'a temperance pledge', 'the temperance movement'. Related adjective 'temperate' (moderate; mild in climate); opposite noun 'intemperance'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a lively dinner party, a calm middle-aged man smiles and places his hand over his glass, declining a refill of wine that a host is offering; medium shot, warm candlelit room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɛmprəns/"
       }
     },
     {
       "id": "06",
       "word": "polished",
       "chinese": "文雅的",
-      "ipa": "ˈpɑlɪʃt",
+      "ipa": "/ˈpɑlɪʃt/",
       "image": "vocab/temperament-poise/06.webp",
       "analysis": {
-        "sense": "Refined and confident in manner; also, finished to a high standard, smooth and shining.",
-        "definition": "For a person, having refined, confident, and well-practiced manners or skills; for a thing, rubbed until smooth and shiny, or completed to a high standard.",
-        "examples": [
-          "Her polished presentation impressed the whole leadership team.",
-          "He's a polished speaker who never seems nervous on stage."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "polish",
-            "pos": "verb",
-            "chinese": "擦亮；润色"
-          },
-          {
-            "word": "polish",
-            "pos": "noun",
-            "chinese": "光泽；擦亮剂"
-          }
-        ],
-        "synonyms": [
-          "refined",
-          "sophisticated",
-          "accomplished"
-        ],
-        "antonyms": [
-          "rough",
-          "unpolished",
-          "awkward"
-        ],
-        "confusables": [
-          "published",
-          "punished"
-        ],
-        "history": "源自拉丁语 polire（磨光、擦亮），经古法语 polir 进入英语；本义是把表面磨到发亮，引申为把举止、技能打磨到圆熟无瑕。",
-        "mnemonic": "polished 的画面是『磨亮的皮鞋』：一个人的举止像被反复擦亮一样光洁得体，就是 polished。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场语境高频，尤其夸演讲、简历、表现『打磨到位』；夸人举止时是稳妥的褒义。"
-        },
+        "translation": "文雅的；老练的；精湛的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场里 a polished presentation / a polished professional 是标准褒义说法。",
+          "explanation": "Yes — 'polished' is everyday American English for someone with refined, confident, well-practiced manners or skills, and for work finished to a high standard.",
           "evidence": [
-            "美国职场评价演讲与专业形象的高频词",
-            "简历与面试语境中形容表现成熟的常用词"
+            "Very common in hiring and reviews: 'a polished speaker', 'a polished presentation'.",
+            "Implies practiced smoothness; sometimes 'too polished' suggests something rehearsed or insincere.",
+            "The literal sense (shiny from rubbing) is equally common: 'polished floors'.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "polished",
+            "chinese": "文雅的；老练的",
+            "ipa": "/ˈpɑlɪʃt/",
+            "originalMeaning": "Of a person, refined, confident and smooth in manner or skill from practice; of work, finished to a high standard. Literally, made smooth and shiny by rubbing.",
+            "synonyms": [
+              "refined",
+              "accomplished",
+              "sophisticated",
+              "smooth"
+            ],
+            "antonyms": [
+              "rough",
+              "unpolished",
+              "crude"
+            ],
+            "examples": [
+              "After two years of debate club, she's a polished public speaker.",
+              "The final version of the app looked much more polished than the beta."
+            ],
+            "historicalEvolution": "Past participle of 'polish', from Old French 'poliss-' and Latin 'polire' (to smooth, make bright). The figurative sense of refined manners and style appeared in English by the 1500s, alongside the literal one."
+          },
+          {
+            "term": "polish up",
+            "chinese": "润色；提高；温习",
+            "ipa": "/ˌpɑlɪʃ ˈʌp/",
+            "originalMeaning": "To improve a skill or piece of work by practicing or refining it, so it reaches a higher standard.",
+            "synonyms": [
+              "brush up",
+              "refine",
+              "touch up",
+              "hone"
+            ],
+            "antonyms": [
+              "neglect",
+              "let slide"
+            ],
+            "examples": [
+              "I need to polish up my Spanish before the trip to Mexico City.",
+              "Let's polish up the slides before we send them to the client."
+            ],
+            "historicalEvolution": "Combines 'polish' with 'up' meaning 'to completion or improvement'; the literal 'polish up the silver' extended to skills and writing in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɑ lɪʃt",
-          "fastIpa": "ˈpɑlɪʃt",
-          "notes": "美式读法开头 po- 读 /pɑ/；海报标音『po:uʃt』把音节压缩错了，本卡按两音节 ˈpɑlɪʃt 重标。"
+          "slowIpa": "/ˈpɑ.lɪʃt/",
+          "fastIpa": "/ˈpɑlɪʃt/",
+          "carefulSpeakerGuide": "Two syllables: PAH-lisht. Stress the first, with the open 'ah' of 'father'. The ending is -ed after sh, so it sounds like t: 'lisht', with no extra syllable.",
+          "fastSpeechFeatures": [
+            "The -ed is pronounced /t/ after the voiceless sh: /ʃt/.",
+            "Before a consonant the final t may be unreleased: 'polished speaker' /ˈpɑlɪʃt̚ ˈspikɚ/."
+          ],
+          "intonationAndChunking": "Alone: POL↘ished. In 'a POLished SPEAKer' the fall lands on SPEAK; in 'POLish UP' the stress moves to UP.",
+          "keyDifference": "Do not add a syllable ('pol-ish-ed'); and do not confuse it with 'Polish' (from Poland), pronounced POH-lish."
         },
-        "usageNotes": "⚠️ 海报 IPA『po:lɪʃt』音节与元音均有误，已订正。polished 夸人时重点是『经过打磨的成熟感』，和 refined（天生般的精致品味）略有侧重不同。"
+        "grammar": {
+          "structure": "Adjective (gradable, participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "polished",
+              "explanation": "From the past participle of 'polish'. Gradable: 'more polished', 'highly polished'. Used before nouns ('a polished performer') and after linking verbs ('Her manner was polished'). Opposite 'unpolished'. As a verb: 'polish, polished, polishing'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a confident young woman in a tailored blazer delivers a presentation to a boardroom, gesturing calmly while executives listen intently; medium shot, clean daylight from floor-to-ceiling windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑlɪʃt/"
       }
     },
     {
       "id": "07",
       "word": "composure",
       "chinese": "沉着",
-      "ipa": "kəmˈpoʊʒɚ",
+      "ipa": "/kəmˈpoʊʒɚ/",
       "image": "vocab/temperament-poise/07.webp",
       "analysis": {
-        "sense": "A calm and steady state of mind, especially when something difficult or surprising happens.",
-        "definition": "The state of being calm, confident, and in control of your feelings, especially in a stressful or surprising situation.",
-        "examples": [
-          "She kept her composure during the tough interview questions.",
-          "He lost his composure for a second, then took a deep breath and continued."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "compose",
-            "pos": "verb",
-            "chinese": "使平静；创作；构成"
-          },
-          {
-            "word": "composed",
-            "pos": "adjective",
-            "chinese": "镇定的"
-          }
-        ],
-        "synonyms": [
-          "calmness",
-          "poise",
-          "self-possession"
-        ],
-        "antonyms": [
-          "panic",
-          "agitation",
-          "nervousness"
-        ],
-        "confusables": [
-          "composer",
-          "composition"
-        ],
-        "history": "源自法语 composer（组合、安放），再上溯拉丁语 componere（放在一起）；composure 字面是『把散乱的情绪重新拼放整齐』，17 世纪起固定为镇定之义。",
-        "mnemonic": "compose 是『拼放整齐』：composure 就是出事时能把情绪一块块重新拼好、不散架的状态。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，常与 keep / lose / regain 搭配，是美国职场夸人抗压的常用名词。"
-        },
+        "translation": "沉着；镇定；泰然自若",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；keep your composure 是两地都地道的固定搭配。",
+          "explanation": "Yes — 'composure' is standard American English for staying calm and in control under stress, very common in sports, news and courtroom reporting, especially in 'keep' or 'lose your composure'.",
           "evidence": [
-            "美国职场与新闻报道中的高频搭配 keep / lose one's composure",
-            "面试与危机处理语境的常用词"
+            "Sportscasters often praise a player's composure under pressure.",
+            "News reports describe witnesses or officials who 'kept their composure' or 'lost their composure'.",
+            "Slightly more formal than everyday 'stay calm' or 'keep it together'.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "composure",
+            "chinese": "沉着；镇定",
+            "ipa": "/kəmˈpoʊʒɚ/",
+            "originalMeaning": "The state of being calm and in control of your feelings and behavior, especially in a stressful, embarrassing or surprising situation.",
+            "synonyms": [
+              "calm",
+              "poise",
+              "self-possession",
+              "equanimity"
+            ],
+            "antonyms": [
+              "agitation",
+              "panic",
+              "nervousness"
+            ],
+            "examples": [
+              "The young quarterback showed remarkable composure in the final two minutes.",
+              "She took a deep breath to recover her composure before answering the reporter."
+            ],
+            "historicalEvolution": "Formed around 1600 from 'compose' plus '-ure', at first meaning composition or arrangement. By the 1660s it meant a calm, settled state of mind, like the verb's sense 'compose yourself'."
+          },
+          {
+            "term": "keep your composure",
+            "chinese": "保持镇定",
+            "ipa": "/ˌkip jɚ kəmˈpoʊʒɚ/",
+            "originalMeaning": "To stay calm and controlled instead of showing anger, fear or distress; also 'maintain' or 'regain' your composure.",
+            "synonyms": [
+              "keep your cool",
+              "stay calm",
+              "keep it together"
+            ],
+            "antonyms": [
+              "lose your composure",
+              "lose it",
+              "fall apart"
+            ],
+            "examples": [
+              "It's hard to keep your composure when a customer is yelling at you.",
+              "He kept his composure through the whole eulogy and broke down only afterward."
+            ],
+            "historicalEvolution": "Pairs 'keep' with 'composure' on the model of 'keep your temper'; common since the 1800s, with 'lose your composure' as its standard opposite."
+          },
+          {
+            "term": "lose your composure",
+            "chinese": "失去镇定；失态",
+            "ipa": "/ˌluz jɚ kəmˈpoʊʒɚ/",
+            "originalMeaning": "To suddenly become visibly upset, angry, nervous or tearful after trying to stay calm.",
+            "synonyms": [
+              "lose your cool",
+              "come unglued",
+              "lose it"
+            ],
+            "antonyms": [
+              "keep your composure",
+              "stay cool"
+            ],
+            "examples": [
+              "The witness lost her composure when the defense attorney showed the photo.",
+              "I almost lost my composure when the interviewer mispronounced my name for the third time."
+            ],
+            "historicalEvolution": "The negative counterpart of 'keep your composure', formed with 'lose' as in 'lose your temper'; in steady use since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kəm ˈpoʊ ʒɚ",
-          "fastIpa": "kəmˈpoʊʒɚ",
-          "notes": "重音在第二音节；美式读法词尾 -sure 读 /ʒɚ/ 带儿化音，海报标音为英式无 r 读法，已按美式订正。"
+          "slowIpa": "/kəm.ˈpoʊ.ʒɚ/",
+          "fastIpa": "/kəmˈpoʊʒɚ/",
+          "carefulSpeakerGuide": "Three syllables: kum-POH-zher. Stress the second. The middle consonant is the 'zh' of 'measure', not 'sh' or 'z'. End with an American r-colored 'er'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /kəm/.",
+            "In 'keep your composure', 'your' weakens to /jɚ/."
+          ],
+          "intonationAndChunking": "Alone: com↘PO-sure, with the fall on PO. In 'KEEP your comPOsure' and 'LOST her comPOsure' the fall lands on PO.",
+          "keyDifference": "Use the voiced 'zh' of 'measure'; 'com-PO-shur' or 'com-PO-zur' is the common mistake."
         },
-        "usageNotes": "composure 是名词：keep/regain your composure；形容词形式是 composed（a composed speaker）。它和 poised 义近，poised 更强调随时待发的平衡姿态。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "composure",
+              "explanation": "Uncountable: no plural, usually without 'a'. Typical verbs: 'keep/maintain/regain/recover/lose your composure'. Often with a possessive. Related: 'composed' (adjective, calm), 'compose yourself' (verb phrase)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young basketball player stands calmly at the free-throw line in a packed arena, eyes focused, while opposing fans behind the basket wave and shout; medium shot, bright arena lights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəmˈpoʊʒɚ/"
       }
     },
     {
       "id": "08",
       "word": "refined",
       "chinese": "举止优雅的",
-      "ipa": "rɪˈfaɪnd",
+      "ipa": "/rɪˈfaɪnd/",
       "image": "vocab/temperament-poise/08.webp",
       "analysis": {
-        "sense": "Polished in manners and taste; free of roughness or vulgarity, in a quiet, well-bred way.",
-        "definition": "Having polished manners, sensitive feelings, and good taste; also, for a substance or method, purified or improved by removing unwanted elements.",
-        "examples": [
-          "Her refined manners made every guest feel comfortable.",
-          "He has a refined sense of humor — clever, never crude."
-        ],
-        "forms": [
-          "refinedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "refine",
-            "pos": "verb",
-            "chinese": "提炼；使优雅"
-          },
-          {
-            "word": "refinement",
-            "pos": "noun",
-            "chinese": "优雅；精炼"
-          }
-        ],
-        "synonyms": [
-          "polished",
-          "cultured",
-          "elegant"
-        ],
-        "antonyms": [
-          "crude",
-          "vulgar",
-          "unrefined"
-        ],
-        "confusables": [
-          "defined",
-          "confined"
-        ],
-        "history": "源自 refine（再加工、提纯），由 re- 加 fine（精细的）构成；本义是把杂质去掉、只留精华——举止的 refined 就是『去掉了粗糙的那部分』。",
-        "mnemonic": "refined = fine 了又 fine：像精炼油一样滤掉杂质，剩下的举止和品味自然纯净讲究。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气正面、略偏正式；夸人品味与举止时很稳妥，也用于食物、方法的『精制』义。"
-        },
+        "translation": "举止优雅的；高雅的；有教养的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国人夸品味与教养时的常用词。",
+          "explanation": "Yes — 'refined' is standard American English for polished, well-bred manners and good taste; it is a little formal and can sound upper-class, but it is common in describing people, food and design.",
           "evidence": [
-            "美国日常夸品味的说法，如 refined taste",
-            "食品与工艺语境的 refined（精制的）为共有义项"
+            "Common in descriptions like 'refined taste', 'a refined palate', 'refined manners'.",
+            "Also the technical sense of purified: 'refined sugar', 'refined oil'.",
+            "Can imply a quiet, understated style rather than flashiness.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "refined",
+            "chinese": "举止优雅的；高雅的",
+            "ipa": "/rɪˈfaɪnd/",
+            "originalMeaning": "Having polished manners, cultivated taste and a gentle, well-bred style free of crudeness. Also, of substances, purified by removing unwanted elements.",
+            "synonyms": [
+              "cultivated",
+              "polished",
+              "elegant",
+              "genteel"
+            ],
+            "antonyms": [
+              "crude",
+              "coarse",
+              "vulgar"
+            ],
+            "examples": [
+              "Her refined manners made her a favorite with the older members of the club.",
+              "The restaurant's menu is aimed at diners with refined tastes and big budgets."
+            ],
+            "historicalEvolution": "Past participle of 'refine' (late 1500s), from 're-' plus 'fine' in the sense 'make pure', modeled on French 'raffiner'. The sense moved from purifying metals and sugar to polishing manners and language by the late 1500s."
+          },
+          {
+            "term": "refined taste",
+            "chinese": "高雅的品味",
+            "ipa": "/rɪˌfaɪnd ˈteɪst/",
+            "originalMeaning": "A cultivated ability to recognize and appreciate high quality in food, art, fashion or design.",
+            "synonyms": [
+              "discerning taste",
+              "good taste",
+              "sophisticated palate"
+            ],
+            "antonyms": [
+              "bad taste",
+              "tacky taste"
+            ],
+            "examples": [
+              "The apartment's decor shows refined taste: simple furniture, good art, nothing flashy.",
+              "You don't need refined taste to tell that this coffee is burnt."
+            ],
+            "historicalEvolution": "A collocation in use since the 1700s, when 'taste' came to mean aesthetic judgment and 'refined' its cultivated quality."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈfaɪnd",
-          "fastIpa": "rɪˈfaɪnd",
-          "notes": "重音在第二音节；海报标音『n farnd』丢了第一个音节，本卡按 rɪˈfaɪnd 完整重标。"
+          "slowIpa": "/rɪ.ˈfaɪnd/",
+          "fastIpa": "/rɪˈfaɪnd/",
+          "carefulSpeakerGuide": "Two syllables: ri-FIND. Stress the second, with the 'eye' sound of 'fine'. Start with an American r; the -ed is d after n, so no extra syllable.",
+          "fastSpeechFeatures": [
+            "The first vowel is short and weak: /rɪ/ or /rə/.",
+            "Before a consonant the final d may be unreleased: 'refined taste' /rɪˈfaɪn(d) ˈteɪst/."
+          ],
+          "intonationAndChunking": "Alone: re↘FINED, falling on the second syllable. In 'reFINED TASTE' the fall lands on TASTE.",
+          "keyDifference": "Stress the second syllable and do not add 'ed' as a separate syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 残缺（漏首音节），已订正。refined 既可夸人（举止优雅），也可指物（refined sugar 精制糖），两个义项都来自『提纯』这条线。"
+        "grammar": {
+          "structure": "Adjective (gradable, participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "refined",
+              "explanation": "From the past participle of 'refine'. Gradable: 'more refined', 'highly refined'. Before nouns ('a refined woman') and after linking verbs ('Her style is refined'). Related: 'refinement' (noun), 'unrefined' (opposite; also unprocessed, as in 'unrefined sugar')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an older woman with silver hair, pearls and a cashmere sweater pours tea from a porcelain teapot for a guest in a quiet, tastefully furnished sitting room; medium shot, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪˈfaɪnd/"
       }
     },
     {
       "id": "09",
       "word": "civility",
       "chinese": "礼貌",
-      "ipa": "sɪˈvɪlɪti",
+      "ipa": "/səˈvɪləɾi/",
       "image": "vocab/temperament-poise/09.webp",
       "analysis": {
-        "sense": "Polite and respectful behavior toward other people, especially in public or in disagreement.",
-        "definition": "Formal politeness and courtesy in behavior and speech; the basic respect people show each other in everyday public life and discussion.",
-        "examples": [
-          "A little civility goes a long way in a crowded workplace.",
-          "They disagreed strongly but treated each other with civility."
-        ],
-        "forms": [
-          "civilities"
-        ],
-        "wordFamily": [
-          {
-            "word": "civil",
-            "pos": "adjective",
-            "chinese": "礼貌的；民用的"
-          },
-          {
-            "word": "civilized",
-            "pos": "adjective",
-            "chinese": "文明的；有教养的"
-          }
-        ],
-        "synonyms": [
-          "courtesy",
-          "politeness",
-          "respect"
-        ],
-        "antonyms": [
-          "rudeness",
-          "incivility",
-          "discourtesy"
-        ],
-        "confusables": [
-          "civil",
-          "civilian"
-        ],
-        "history": "源自拉丁语 civilitas（公民身份、公民的举止），由 civis（公民）派生；civility 的底层逻辑是『像一个合格公民那样对待他人』，16 世纪起固定为礼貌之义。",
-        "mnemonic": "civility 的词根是 civis（公民）：礼貌的本质，是把陌生人当作共同生活在这个社会里的公民来尊重。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式，美国公共讨论里常说 call for civility（呼吁文明礼貌）；日常小事夸礼貌更常用 politeness。"
-        },
+        "translation": "礼貌；文明礼让；客气",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国公共话语里频率很高，如 civility in politics / online civility。",
+          "explanation": "Yes — 'civility' is standard American English for basic politeness and respect, especially in public life and in disagreement; calls for 'civility in politics' are a familiar part of American discourse.",
           "evidence": [
-            "美国新闻与公共讨论的高频词，如 a call for civility",
-            "职场行为规范中表示基本礼貌的正式词"
+            "Very common in American news and op-eds about political polarization and online behavior.",
+            "Means a minimum of courtesy, not warmth: you can be civil to someone you dislike.",
+            "More formal than everyday 'being polite' or 'being nice'.",
+            "Same meaning in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "civility",
+            "chinese": "礼貌；文明礼让",
+            "ipa": "/səˈvɪləti/",
+            "originalMeaning": "Formal, basic politeness and respect in behavior and speech, especially toward people one disagrees with or does not know. The plural 'civilities' means polite remarks or gestures.",
+            "synonyms": [
+              "courtesy",
+              "politeness",
+              "respect",
+              "decorum"
+            ],
+            "antonyms": [
+              "incivility",
+              "rudeness",
+              "hostility"
+            ],
+            "examples": [
+              "The town hall meeting ran smoothly because the moderator insisted on civility.",
+              "After the divorce, they managed a cool civility for the sake of the kids."
+            ],
+            "historicalEvolution": "From Latin 'civilitas' (the art of government, courtesy), from 'civis' (citizen), via Old French. In English from the 1300s it meant citizenship or good government; the sense 'politeness' developed in the 1500s, tying good manners to life in a community."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪ ˈvɪ lɪ ti",
-          "fastIpa": "sɪˈvɪlɪti",
-          "notes": "重音在第二音节，四音节；海报标音开头『st』明显错误，本卡按 sɪˈvɪlɪti 重标。"
+          "slowIpa": "/sə.ˈvɪl.ə.ti/",
+          "fastIpa": "/səˈvɪləɾi/",
+          "carefulSpeakerGuide": "Four syllables: suh-VIL-uh-tee. Stress the second. The v is made with teeth on lip, not w. The t is flapped in American English, so '-ity' sounds like 'uh-dee'.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: /ləɾi/.",
+            "The first syllable reduces to /sə/."
+          ],
+          "intonationAndChunking": "Alone: ci↘VIL-ity, with the fall on VIL. In 'a reTURN to ciVILity' the fall lands on VIL.",
+          "keyDifference": "Stress VIL, say a true v, and flap the t; 'CI-vi-li-ty' with first-syllable stress is wrong."
         },
-        "usageNotes": "⚠️ 海报 IPA『st vɪlɪti』首音节错误，已订正。civility 是名词，对应形容词 civil 在夸人时要小心：civil 还可表示『民用的』（civil law），夸礼貌时 with civility 更明确。"
+        "grammar": {
+          "structure": "Uncountable noun (countable plural 'civilities' for polite acts)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "civility",
+              "explanation": "Usually uncountable: 'show civility', 'with civility', 'a lack of civility'. 'Civilities' (plural) are polite exchanges: 'After a few civilities, they got down to business.' Adjective 'civil', opposite 'incivility'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a community town hall meeting, two neighbors on opposite sides of a debate shake hands politely after speaking, while seated residents look on; medium shot, even fluorescent hall lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈvɪləɾi/"
       }
     },
     {
       "id": "10",
       "word": "dignified",
       "chinese": "端庄的",
-      "ipa": "ˈdɪɡnɪˌfaɪd",
+      "ipa": "/ˈdɪɡnəfaɪd/",
       "image": "vocab/temperament-poise/10.webp",
       "analysis": {
-        "sense": "Calm, serious, and deserving respect; behaving in a way that shows self-control and quiet self-respect.",
-        "definition": "Having or showing dignity; calm, controlled, and worthy of respect, especially in difficult situations.",
-        "examples": [
-          "She gave a dignified response and walked away without arguing.",
-          "The retired judge still carries himself in a dignified way."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "dignify",
-            "pos": "verb",
-            "chinese": "使显得庄严"
-          },
-          {
-            "word": "dignity",
-            "pos": "noun",
-            "chinese": "尊严"
-          }
-        ],
-        "synonyms": [
-          "stately",
-          "noble",
-          "composed"
-        ],
-        "antonyms": [
-          "undignified",
-          "frivolous",
-          "silly"
-        ],
-        "confusables": [
-          "dignified",
-          "dignify"
-        ],
-        "history": "由 dignity（尊严）派生，dignity 源自拉丁语 dignitas（价值、尊严），来自 dignus（值得的）；dignified 的字面就是『举止配得上被尊重』。",
-        "mnemonic": "dignified 的核心是 dignity（尊严）：不慌不闹、沉得住气——尊严感就是这么来的，先记名词再记形容词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dignified' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，语气庄重；夸长辈、领导或逆境中的体面表现时尤其贴切。"
-        },
+        "translation": "端庄的；庄重的；有尊严的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国正式与日常语境里形容庄重体面的标准词。",
+          "explanation": "Yes — 'dignified' is common American English for calm, serious behavior that earns respect, often used for older people, leaders and the way someone handles loss or defeat.",
           "evidence": [
-            "美国新闻报道形容公众人物表现的常用词，如 a dignified response",
-            "美国职场与悼念场合形容举止的标准用词"
+            "Frequent in news: 'a dignified response', 'a dignified exit', 'dignified in defeat'.",
+            "Also for things: 'a dignified old building', 'a dignified ceremony'.",
+            "More formal than 'classy', which Americans use in speech for a similar idea.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "dignified",
+            "chinese": "端庄的；有尊严的",
+            "ipa": "/ˈdɪɡnəˌfaɪd/",
+            "originalMeaning": "Calm, serious and controlled in a way that shows self-respect and earns others' respect, especially in a difficult situation.",
+            "synonyms": [
+              "stately",
+              "composed",
+              "poised",
+              "noble"
+            ],
+            "antonyms": [
+              "undignified",
+              "unseemly",
+              "silly"
+            ],
+            "examples": [
+              "The widow remained dignified throughout the long funeral service.",
+              "He gave a dignified statement instead of attacking the people who fired him."
+            ],
+            "historicalEvolution": "Past participle of 'dignify', from Old French 'dignefier' and Late Latin 'dignificare' (to make worthy), from Latin 'dignus' (worthy). The adjective sense 'showing dignity' was common by the late 1600s."
+          },
+          {
+            "term": "dignified silence",
+            "chinese": "庄重的沉默；不屑回应",
+            "ipa": "/ˌdɪɡnəˌfaɪd ˈsaɪləns/",
+            "originalMeaning": "A deliberate choice not to respond to criticism, insults or gossip, in order to keep one's self-respect.",
+            "synonyms": [
+              "stoic silence",
+              "restraint"
+            ],
+            "antonyms": [
+              "angry outburst",
+              "public feud"
+            ],
+            "examples": [
+              "She maintained a dignified silence while the tabloids printed rumors about her.",
+              "The coach's dignified silence after the bad call said more than any rant would have."
+            ],
+            "historicalEvolution": "A stock collocation since the 1800s, pairing 'dignified' with 'silence' to describe restraint as a mark of self-respect."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɪɡ nɪ ˌfaɪd",
-          "fastIpa": "ˈdɪɡnɪˌfaɪd",
-          "notes": "主重音在第一音节；中间的 g 要轻轻带出，别读成『迪尼法伊德』。"
+          "slowIpa": "/ˈdɪɡ.nə.ˌfaɪd/",
+          "fastIpa": "/ˈdɪɡnəfaɪd/",
+          "carefulSpeakerGuide": "Three syllables: DIG-nuh-fide. Main stress on the first, lighter stress on the last. The g and n are separate sounds: 'dig' then 'nuh'. The -ed is d after the vowel.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to a short schwa: /nə/.",
+            "The g before n is often unreleased: /ˈdɪɡ̚nə/."
+          ],
+          "intonationAndChunking": "Alone: DIG↘nified. In 'a DIGnified SIlence' the fall lands on SI; in 'stayed DIGnified↘' it lands on DIG.",
+          "keyDifference": "Pronounce the g ('dig-'), not 'di-ni-fied', and stress the first syllable."
         },
-        "usageNotes": "dignified 夸的是『沉稳体面、赢得尊重』的气质，不指外貌华丽；常见搭配 a dignified silence（有尊严的沉默）、a dignified response。"
+        "grammar": {
+          "structure": "Adjective (gradable, participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "dignified",
+              "explanation": "From the past participle of 'dignify'. Gradable: 'more dignified', 'very dignified'. Before nouns ('a dignified man') and after linking verbs ('She remained dignified'). Noun 'dignity'; opposite 'undignified'. The verb 'dignify' often appears negatively: 'I won't dignify that with a response.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an elderly woman in a black coat stands upright and composed beside a flag-draped coffin at a cemetery, chin raised, as mourners stand behind her; medium shot, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɪɡnəfaɪd/"
       }
     },
     {
       "id": "11",
       "word": "urbanity",
       "chinese": "文雅",
-      "ipa": "ɚˈbænɪti",
+      "ipa": "/ɚˈbænəɾi/",
       "image": "vocab/temperament-poise/11.webp",
       "analysis": {
-        "sense": "Refined, polite, and sophisticated manners, traditionally associated with polished city life.",
-        "definition": "Courteous and refined behavior in social life; sophistication and polish of manner, from the word's long association with city culture.",
-        "examples": [
-          "His urbanity made him a favorite host at embassy dinners.",
-          "She handled the awkward introduction with perfect urbanity."
-        ],
-        "forms": [
-          "urbanities"
-        ],
-        "wordFamily": [
-          {
-            "word": "urbane",
-            "pos": "adjective",
-            "chinese": "文雅的；举止得体的"
-          },
-          {
-            "word": "urban",
-            "pos": "adjective",
-            "chinese": "城市的"
-          }
-        ],
-        "synonyms": [
-          "sophistication",
-          "refinement",
-          "suavity"
-        ],
-        "antonyms": [
-          "boorishness",
-          "crudeness",
-          "rusticity"
-        ],
-        "confusables": [
-          "urban",
-          "suburban"
-        ],
-        "history": "源自拉丁语 urbanitas（城市气质、文雅），由 urbs（城市）派生；在罗马人眼里文雅举止是城市文明的产物，urbanity 因此从『城市味』变成了『文雅』本身。",
-        "mnemonic": "urbanity 里藏着 urban（城市）：古人认为城里人见多识广、举止文雅——记住『城市练出的文雅』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式且略显文雅书面，日常口语中美国人很少用；更常见的是它的形容词形式 urbane。"
-        },
+        "translation": "文雅；温文尔雅；彬彬有礼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用但都偏书面；本卡收名词 urbanity，美国读者在正式写作中能见到，口语里以 urbane 更常见。",
+          "explanation": "Yes — Americans use 'urbanity' in educated writing for smooth, sophisticated courtesy, but it is a literary word; in speech people say 'sophistication', 'polish' or 'suave manners'.",
           "evidence": [
-            "美国正式写作与人物描写中出现的词，如 with urbanity",
-            "词典标注为正式用词，无英式专有标记"
+            "Appears in book reviews, profiles and obituaries ('his wit and urbanity').",
+            "The adjective 'urbane' is more common than the noun.",
+            "Do not confuse with 'urban' (relating to cities), which has no sense of manners.",
+            "Same literary register in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "urbanity",
+            "chinese": "文雅；温文尔雅",
+            "ipa": "/ɚˈbænəti/",
+            "originalMeaning": "Smooth, polished and courteous sophistication of manner, especially in conversation. Literary or formal.",
+            "synonyms": [
+              "suaveness",
+              "sophistication",
+              "polish",
+              "refinement"
+            ],
+            "antonyms": [
+              "boorishness",
+              "crudeness",
+              "gaucheness"
+            ],
+            "examples": [
+              "The ambassador's urbanity calmed a tense meeting that could have turned ugly.",
+              "Critics admired the novel's urbanity and its dry, understated humor."
+            ],
+            "historicalEvolution": "From Latin 'urbanitas' (city life, refinement, wit), from 'urbs' (city), via French. In English since the 1500s; Romans contrasted polished city manners with rustic ones, and the word kept that sense of sophistication."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɚ ˈbæ nɪ ti",
-          "fastIpa": "ɚˈbænɪti",
-          "notes": "重音在第二音节；美式读法首音节是儿化音 /ɚ/，海报标音『s:r beeniti』完全错位，已按美式重标。"
+          "slowIpa": "/ɚ.ˈbæn.ə.ti/",
+          "fastIpa": "/ɚˈbænəɾi/",
+          "carefulSpeakerGuide": "Four syllables: er-BAN-uh-tee. Stress the second, with the wide 'a' of 'cat'. The first syllable is an unstressed r-colored 'er'; the t is flapped.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: '-ity' sounds like /əɾi/.",
+            "The first syllable is a weak r-colored vowel: /ɚ/."
+          ],
+          "intonationAndChunking": "Alone: ur↘BAN-ity, with the fall on BAN. In 'his WIT and urBANity' the fall lands on BAN.",
+          "keyDifference": "Stress BAN with æ and flap the t; 'UR-ba-ni-ty' with first-syllable stress is wrong."
         },
-        "usageNotes": "⚠️ 海报 IPA 与拼读严重错位，已订正；海报词头为 Urbanity（名词），其形容词是 urbane。日常对话想表达『文雅得体』，说 urbane 或 polished 更自然。"
+        "grammar": {
+          "structure": "Uncountable noun (formal)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "urbanity",
+              "explanation": "Uncountable: 'his urbanity', 'with urbanity'. Adjective 'urbane' (smoothly courteous and sophisticated: 'an urbane host'). 'Urban' means 'of a city' and is a separate word in modern use."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a silver-haired diplomat in a tailored suit smiles and gestures gracefully while talking with guests at an elegant embassy reception, champagne glass in hand; medium shot, warm chandelier light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚˈbænəɾi/"
       }
     },
     {
       "id": "12",
       "word": "sophisticated",
       "chinese": "老练的；品味成熟的",
-      "ipa": "səˈfɪstɪˌkeɪtɪd",
+      "ipa": "/səˈfɪstəkeɪɾɪd/",
       "image": "vocab/temperament-poise/12.webp",
       "analysis": {
-        "sense": "Having wide experience, knowledge, and refined taste; able to understand complex things and people.",
-        "definition": "Having or showing a lot of experience, knowledge, and good judgment about culture, people, and complex matters; also used for advanced, complex systems.",
-        "examples": [
-          "She's a sophisticated reader who notices every detail in a novel.",
-          "New York made him more sophisticated about art and food."
-        ],
-        "forms": [
-          "sophisticatedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "sophistication",
-            "pos": "noun",
-            "chinese": "老练；精密；涵养"
-          },
-          {
-            "word": "sophisticate",
-            "pos": "noun",
-            "chinese": "老于世故的人"
-          }
-        ],
-        "synonyms": [
-          "worldly",
-          "cultured",
-          "refined"
-        ],
-        "antonyms": [
-          "naive",
-          "unsophisticated",
-          "simple"
-        ],
-        "confusables": [
-          "sophistication",
-          "sophist"
-        ],
-        "history": "源自希腊语 sophistes（智者、诡辩家），经拉丁语 sophisticare（掺杂、使复杂）进入英语；词义从『被世故浸染』逐渐转为正面的『见多识广、品味老练』。",
-        "mnemonic": "sophisticated 的远祖是希腊的『智者』：见过世面、懂复杂门道的人，就是 sophisticated。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，在美国还高频用于科技产品『先进、精密』之义，如 sophisticated software。"
-        },
+        "translation": "老练的；见多识广的；有品位的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；科技义『精密先进的』在美国产品与技术语境里尤其高频。",
+          "explanation": "Yes — 'sophisticated' is very common American English for people with worldly experience and refined taste, and also for complex, advanced technology or ideas.",
           "evidence": [
-            "美国科技报道形容系统先进的常用词，如 sophisticated AI",
-            "日常夸人见识与品味的常用词"
+            "Common in fashion, dining and travel writing: 'a sophisticated look', 'a sophisticated crowd'.",
+            "Equally common for complexity: 'sophisticated software', 'sophisticated analysis'.",
+            "Can imply worldliness as opposed to naivety ('a sophisticated investor').",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "sophisticated",
+            "chinese": "老练的；品味成熟的",
+            "ipa": "/səˈfɪstəˌkeɪtɪd/",
+            "originalMeaning": "Having wide experience of the world and refined taste in culture, fashion and social life; of machines or ideas, highly developed and complex.",
+            "synonyms": [
+              "worldly",
+              "cultured",
+              "refined",
+              "urbane"
+            ],
+            "antonyms": [
+              "naive",
+              "unsophisticated",
+              "provincial"
+            ],
+            "examples": [
+              "After a year in Paris, she came home with a more sophisticated sense of style.",
+              "The museum's audience is sophisticated enough to handle a challenging exhibit."
+            ],
+            "historicalEvolution": "From Medieval Latin 'sophisticare' (to tamper with), from 'sophisticus', related to the Greek sophists, who were accused of clever but misleading arguments. In the 1600s 'sophisticated' meant adulterated or not genuine; by the 1890s it meant worldly-wise, and by the 1940s technically advanced."
+          },
+          {
+            "term": "sophisticated palate",
+            "chinese": "讲究的口味",
+            "ipa": "/səˌfɪstəˌkeɪtɪd ˈpælət/",
+            "originalMeaning": "An experienced and discerning sense of taste in food or drink that can appreciate subtle or complex flavors.",
+            "synonyms": [
+              "refined palate",
+              "discerning taste"
+            ],
+            "antonyms": [
+              "unadventurous taste",
+              "picky eating"
+            ],
+            "examples": [
+              "You don't need a sophisticated palate to enjoy this wine.",
+              "The chef's tasting menu is designed for diners with sophisticated palates."
+            ],
+            "historicalEvolution": "Combines 'sophisticated' in its 20th-century sense of worldly and refined with 'palate', the roof of the mouth used since the 1500s to mean the sense of taste."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sə ˈfɪ stɪ ˌkeɪ tɪd",
-          "fastIpa": "səˈfɪstɪˌkeɪtɪd",
-          "notes": "重音在第二音节；海报标音『fistikeitid』把音节顺序与元音都标错，本卡按标准美式重标。"
+          "slowIpa": "/sə.ˈfɪs.tə.ˌkeɪ.tɪd/",
+          "fastIpa": "/səˈfɪstəkeɪɾɪd/",
+          "carefulSpeakerGuide": "Five syllables: suh-FIS-tuh-kay-tid. Main stress on the second, lighter stress on 'kay'. The t in '-ted' flaps in American English, so it sounds like 'kay-did'.",
+          "fastSpeechFeatures": [
+            "The t in '-cated' flaps: /keɪɾɪd/.",
+            "The first and third syllables reduce to schwa: /sə/ and /tə/."
+          ],
+          "intonationAndChunking": "Alone: so↘PHIS-ticated, falling on PHIS. In 'a soPHISticated LOOK' the fall lands on LOOK.",
+          "keyDifference": "Put the main stress on PHIS, the second syllable; first-syllable stress 'SO-phis-ti-ca-ted' is a common error."
         },
-        "usageNotes": "⚠️ 海报 gloss『有涵养的』只覆盖一面：sophisticated 夸人时更准确是『老练、有见识、品味成熟』，涵养只是其中一部分，本卡 sense 已补全；海报 IPA 亦已订正。⚠️ sophisticated 另有器物义『精致精密』（指产品、设计、技术），收于《形容高级》主题，与本条夸人义不要混用。"
+        "grammar": {
+          "structure": "Adjective (gradable, participial)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "sophisticated",
+              "explanation": "'More sophisticated', 'most sophisticated', 'highly sophisticated'. Used for people, tastes and systems. Noun 'sophistication', opposite 'unsophisticated'. A 'sophisticate' (noun) is a sophisticated person."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a stylish woman in a tailored camel coat sits at a Parisian café terrace, reading a newspaper with an espresso in front of her; medium shot, soft golden morning light on the street. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈfɪstəkeɪɾɪd/"
       }
     },
     {
       "id": "13",
       "word": "gravitas",
       "chinese": "庄严",
-      "ipa": "ˈɡrɑvɪˌtɑs",
+      "ipa": "/ˈɡrævətɑs/",
       "image": "vocab/temperament-poise/13.webp",
       "analysis": {
-        "sense": "A serious and dignified quality that makes people listen to and respect you.",
-        "definition": "Seriousness of manner and a sense of weight and dignity, especially in a leader or public figure, that naturally commands respect and attention.",
-        "examples": [
-          "The new CEO has the gravitas to lead the company through a crisis.",
-          "Her voice carries real gravitas — the room listens when she speaks."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "grave",
-            "pos": "adjective",
-            "chinese": "严肃的；严重的"
-          },
-          {
-            "word": "gravity",
-            "pos": "noun",
-            "chinese": "重力；严肃"
-          }
-        ],
-        "synonyms": [
-          "dignity",
-          "seriousness",
-          "weight"
-        ],
-        "antonyms": [
-          "frivolity",
-          "lightness",
-          "flippancy"
-        ],
-        "confusables": [
-          "gravity",
-          "gratitude"
-        ],
-        "history": "直接借自拉丁语 gravitas（重量、庄重），由 gravis（重的）派生；20 世纪后半叶在英美政治与媒体话语中流行，成为评价领袖分量的关键词。",
-        "mnemonic": "gravitas 和 gravity 同根，都是『重』：一个人说话有分量、压得住场，靠的就是这份『重量感』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式，是美国政治、商业报道评价领袖人物的关键词；日常聊天用它会显得很隆重。"
-        },
+        "translation": "庄重；威严；分量",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国总统政治与企业领袖报道中出现频率很高。",
+          "explanation": "Yes — 'gravitas' is common in educated American English, especially in politics and business, for the serious, weighty presence that makes people take someone seriously; it often appears in the negative, 'lacks gravitas'.",
           "evidence": [
-            "美国政治报道评价领袖的高频词，如 presidential gravitas",
-            "商业新闻形容高管分量的常用词"
+            "A favorite of American political commentary: 'Does the candidate have the gravitas to be president?'.",
+            "Also used in hiring and leadership talk ('executive gravitas').",
+            "A Latin borrowing, so it sounds educated rather than casual.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "gravitas",
+            "chinese": "庄重；威严",
+            "ipa": "/ˈɡrævəˌtɑs/",
+            "originalMeaning": "A serious, dignified manner and sense of weight that makes people respect someone and take them seriously, especially a leader. Formal.",
+            "synonyms": [
+              "dignity",
+              "seriousness",
+              "authority",
+              "presence"
+            ],
+            "antonyms": [
+              "frivolity",
+              "levity",
+              "flippancy"
+            ],
+            "examples": [
+              "The veteran news anchor brought gravitas to the network's election coverage.",
+              "Wearing a suit won't give you gravitas if you can't answer basic questions."
+            ],
+            "historicalEvolution": "Borrowed directly from Latin 'gravitas' (weight, seriousness), from 'gravis' (heavy), one of the virtues Romans expected of public figures. It came into English use in the early 1900s and became common in political commentary later in the century."
+          },
+          {
+            "term": "lack gravitas",
+            "chinese": "缺乏威严；不够稳重",
+            "ipa": "/ˌlæk ˈɡrævəˌtɑs/",
+            "originalMeaning": "To seem too light, young or unserious to be taken seriously in an important role.",
+            "synonyms": [
+              "seem lightweight",
+              "lack authority"
+            ],
+            "antonyms": [
+              "have gravitas",
+              "command respect"
+            ],
+            "examples": [
+              "Critics said the young senator lacked gravitas on foreign policy.",
+              "He was smart and likable but lacked the gravitas to lead the company through a crisis."
+            ],
+            "historicalEvolution": "A common late-20th-century collocation, especially in American political journalism, where the question of a candidate's gravitas became a recurring theme."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡrɑ vɪ ˌtɑs",
-          "fastIpa": "ˈɡrɑvɪˌtɑs",
-          "notes": "重音在第一音节；美式读法两个 a 都读 /ɑ/，海报标音『greevituss』元音全错，已订正。"
+          "slowIpa": "/ˈɡræv.ə.ˌtɑs/",
+          "fastIpa": "/ˈɡrævətɑs/",
+          "carefulSpeakerGuide": "Three syllables: GRAV-uh-tahss. Main stress on the first, with the wide 'a' of 'cat'. The middle is a weak schwa; the last syllable has the 'ah' of 'father' and ends in s. Make the v with teeth on lip.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to a quick schwa: /ˈɡrævə-/.",
+            "Some Americans flap or soften the t, but /t/ is usual because it begins a stressed-ish syllable."
+          ],
+          "intonationAndChunking": "Alone: GRAV↘itas. In 'lacks GRAVitas↘' and 'brought GRAVitas to the ROLE' the stress stays on GRAV.",
+          "keyDifference": "Use a real v and the æ of 'cat'; 'GRA-wee-tas' with a w sound is a common error."
         },
-        "usageNotes": "⚠️ 海报 IPA 元音严重错误，已订正。gravitas 是不可数名词，没有复数；它夸的是『分量感』，比 dignified 更强调让全场安静下来听你说话的那种重量。"
+        "grammar": {
+          "structure": "Uncountable noun (formal)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "gravitas",
+              "explanation": "Uncountable: no plural, no 'a'. Common verbs: 'have/lack/bring/lend gravitas', 'add gravitas to something'. Related English words from the same root: 'grave' (serious), 'gravity' (seriousness; the physical force)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a gray-haired woman in a dark suit stands at a podium in a wood-paneled chamber, speaking with a steady, serious expression while a packed room listens in silence; medium shot, soft overhead light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡrævətɑs/"
       }
     },
     {
       "id": "14",
       "word": "courteous",
       "chinese": "彬彬有礼的",
-      "ipa": "ˈkɝtiəs",
+      "ipa": "/ˈkɝɾiəs/",
       "image": "vocab/temperament-poise/14.webp",
       "analysis": {
-        "sense": "Polite and respectful toward other people, in a warm and considerate way.",
-        "definition": "Showing good manners and respect for others; polite in a way that also feels warm, helpful, and considerate.",
-        "examples": [
-          "The staff were courteous to every customer, even the rude ones.",
-          "He sent a courteous reply the same day."
-        ],
-        "forms": [
-          "courteously"
-        ],
-        "wordFamily": [
-          {
-            "word": "courtesy",
-            "pos": "noun",
-            "chinese": "礼貌；好意"
-          }
-        ],
-        "synonyms": [
-          "polite",
-          "respectful",
-          "well-mannered"
-        ],
-        "antonyms": [
-          "rude",
-          "discourteous",
-          "impolite"
-        ],
-        "confusables": [
-          "curious",
-          "court"
-        ],
-        "history": "源自古法语 corteis（宫廷的、有宫廷礼仪的），由 cort（宫廷）派生；courteous 字面是『像宫廷里的人那样懂礼』，中世纪起固定为彬彬有礼之义。",
-        "mnemonic": "courteous 来自 court（宫廷）：把每个人都当宫廷宾客那样礼待，就是彬彬有礼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，是美国服务业与职场夸礼貌的标准词，如 courteous service。"
-        },
+        "translation": "彬彬有礼的；谦恭的；客气的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法首音节是儿化音 /kɝ/，与英式无 r 读法不同，本卡按美式收录。",
+          "explanation": "Yes — 'courteous' is standard American English for polite, considerate behavior, especially common in customer service and public settings; in speech Americans often just say 'polite'.",
           "evidence": [
-            "美国客服与职场语境的高频词，如 courteous staff",
-            "美式发音带 r 音 /ˈkɝtiəs/，区别于英式读法"
+            "Frequent in service contexts: 'courteous staff', 'please be courteous to other passengers'.",
+            "A shade warmer and more considerate than plain 'polite'.",
+            "Signs and announcements use 'courtesy' phrases like 'courtesy phone' and 'as a courtesy'.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "courteous",
+            "chinese": "彬彬有礼的；谦恭的",
+            "ipa": "/ˈkɝtiəs/",
+            "originalMeaning": "Polite, respectful and considerate toward others in a warm, well-mannered way. Slightly formal.",
+            "synonyms": [
+              "polite",
+              "civil",
+              "respectful",
+              "gracious"
+            ],
+            "antonyms": [
+              "rude",
+              "discourteous",
+              "impolite"
+            ],
+            "examples": [
+              "The hotel staff were courteous even when the guests were demanding.",
+              "Please be courteous and silence your phone during the performance."
+            ],
+            "historicalEvolution": "From Old French 'corteis' (courtly), from 'cort' (court), ultimately Latin 'cohors' (enclosure). In English since about 1300, it first meant behaving with the manners expected at a royal court, then simply polite."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɝ ti əs",
-          "fastIpa": "ˈkɝtiəs",
-          "notes": "美式读法带儿化音 /ɝ/；海报标音『ke:rties』为英式长音读法，本卡按美式 ˈkɝtiəs 收录。"
+          "slowIpa": "/ˈkɝ.ti.əs/",
+          "fastIpa": "/ˈkɝɾiəs/",
+          "carefulSpeakerGuide": "Three syllables: KUR-tee-us. Stress the first, with the r-colored vowel of 'her' (ɝ). The t often flaps in American speech, and the ending is a weak 'ee-us'.",
+          "fastSpeechFeatures": [
+            "The t after r and before a vowel often flaps: /ˈkɝɾiəs/.",
+            "The last two syllables may blend to /tʃəs/ for some speakers: 'KUR-chus'."
+          ],
+          "intonationAndChunking": "Alone: COUR↘teous. In 'COURteous STAFF' the fall lands on STAFF; in 'be COURteous↘' it lands on COUR.",
+          "keyDifference": "The first syllable is the 'er' of 'her', not 'core' or 'court'."
         },
-        "usageNotes": "courteous 是形容词，名词是 courtesy（common courtesy 基本礼貌）。它和 civility 义近：courteous 更具体到对人的态度，civility 更偏公共场合的文明规范。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "courteous",
+              "explanation": "'More courteous', 'most courteous'. Patterns: 'courteous to/toward someone', 'a courteous reply'. Adverb 'courteously', noun 'courtesy', opposite 'discourteous'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a hotel front desk, a smiling receptionist in a neat uniform hands a room key to a tired traveler with luggage, leaning forward attentively; medium shot, warm lobby lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɝɾiəs/"
       }
     },
     {
       "id": "15",
       "word": "magnetic",
       "chinese": "有吸引力的",
-      "ipa": "mæɡˈnɛtɪk",
+      "ipa": "/mæɡˈnɛɾɪk/",
       "image": "vocab/temperament-poise/15.webp",
       "analysis": {
-        "sense": "Having a powerful charm or appeal that draws people in, like a magnet pulls metal.",
-        "definition": "Describes a person whose personality, smile, or presence attracts others strongly and naturally, without any physical magnetism being involved.",
-        "examples": [
-          "She has a magnetic personality — people just want to be around her.",
-          "His magnetic smile made the whole room relax."
-        ],
-        "forms": [
-          "magnetically"
-        ],
-        "wordFamily": [
-          {
-            "word": "magnet",
-            "pos": "noun",
-            "chinese": "磁铁；有吸引力的人"
-          },
-          {
-            "word": "magnetism",
-            "pos": "noun",
-            "chinese": "磁力；魅力"
-          }
-        ],
-        "synonyms": [
-          "charismatic",
-          "captivating",
-          "alluring"
-        ],
-        "antonyms": [
-          "repellent",
-          "unappealing",
-          "off-putting"
-        ],
-        "confusables": [
-          "magnetic (physics sense)",
-          "magnificent"
-        ],
-        "history": "源自希腊语 magnētis（马格尼西亚的石头，当地出产天然磁石），经拉丁语进入英语；17 世纪起由物理义『有磁性的』引申出『有魅力的』，夸人时用的正是这个引申义。",
-        "mnemonic": "magnetic 里藏着 magnet（磁铁）：夸人 magnetic，就是说这个人像磁铁一样，走过路过都把目光吸过去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Magnetic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "夸人的 magnetic 是口语里很有分量的褒义词，多夸气场、性格和笑容，语气比 attractive 更强调『拉人靠近』的劲儿。"
-        },
+        "translation": "有吸引力的；富有魅力的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；夸人魅力的引申义在美国口语和人物报道里都非常常见。",
+          "explanation": "Yes — Americans commonly use 'magnetic' for a person whose personality or presence draws people in, especially in 'magnetic personality'; the literal scientific sense is also everyday.",
           "evidence": [
-            "美国人物报道常用 magnetic personality 形容有号召力的人",
-            "日常对话里夸人气场时常说 She is magnetic"
+            "'A magnetic personality' and 'magnetic presence' are standard in profiles and reviews.",
+            "Often used for performers and leaders who naturally attract attention.",
+            "Close in meaning to 'charismatic', but more about attraction than inspiring followers.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "magnetic",
+            "chinese": "有吸引力的；富有魅力的",
+            "ipa": "/mæɡˈnɛtɪk/",
+            "originalMeaning": "Of a person, having a powerful, attractive charm or presence that draws others in. Literally, having the properties of a magnet.",
+            "synonyms": [
+              "charismatic",
+              "captivating",
+              "alluring",
+              "compelling"
+            ],
+            "antonyms": [
+              "off-putting",
+              "dull",
+              "repellent"
+            ],
+            "examples": [
+              "The lead singer had a magnetic stage presence that held the crowd all night.",
+              "She's not loud, but there's something magnetic about the way she listens."
+            ],
+            "historicalEvolution": "From Latin 'magneticus', from 'magnes' (lodestone), from Greek 'Magnēs lithos', stone of Magnesia, a region where natural magnets were found. 'Magnetic' appeared in the 1600s in science, and the figurative sense of personal attraction followed by the 1700s–1800s."
+          },
+          {
+            "term": "magnetic personality",
+            "chinese": "富有魅力的个性",
+            "ipa": "/mæɡˌnɛtɪk ˌpɝsəˈnæləti/",
+            "originalMeaning": "A character so charming and engaging that people are naturally drawn to the person.",
+            "synonyms": [
+              "charismatic personality",
+              "winning personality"
+            ],
+            "antonyms": [
+              "abrasive personality",
+              "dull personality"
+            ],
+            "examples": [
+              "With his magnetic personality, he made friends at every new school.",
+              "A magnetic personality helps in sales, but so does knowing the product."
+            ],
+            "historicalEvolution": "A 19th-century phrase linked to popular ideas about 'animal magnetism', a supposed invisible force between people; the phrase outlived the theory as a plain compliment."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mæɡ ˈnɛ tɪk",
-          "fastIpa": "mæɡˈnɛtɪk",
-          "notes": "重音在第二音节；g 要发出来，别吞掉；词尾 -tic 读 /tɪk/。"
+          "slowIpa": "/mæɡ.ˈnɛ.tɪk/",
+          "fastIpa": "/mæɡˈnɛɾɪk/",
+          "carefulSpeakerGuide": "Three syllables: mag-NET-ik. Stress the second. The g and n are separate: 'mag' then 'NET'. In American English the t flaps, so it sounds like 'mag-NED-ik'.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: /ˈnɛɾɪk/.",
+            "The g before n is often unreleased: /mæɡ̚ˈnɛɾɪk/."
+          ],
+          "intonationAndChunking": "Alone: mag↘NET-ic, with the fall on NET. In 'a magNETic PERsonALity' the fall lands on NAL.",
+          "keyDifference": "Stress NET, not MAG, and flap the t; 'MAG-ne-tic' sounds unnatural."
         },
-        "usageNotes": "⚠️ 本帖 IPA 把首音节标成『meeg』（应为 mæɡ），本卡已订正为 mæɡˈnɛtɪk。本帖 gloss『有吸引力的』取的是夸人义：magnetic 本义『有磁性的』，夸人时指『有魅力的』。说 a magnetic personality 是最地道的搭配。"
+        "grammar": {
+          "structure": "Adjective (gradable when figurative)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "magnetic",
+              "explanation": "Figuratively gradable: 'more magnetic', 'utterly magnetic'. Used before nouns ('a magnetic smile') and after linking verbs ('She's magnetic on stage'). In the literal sense it is usually non-gradable ('a magnetic field'). Related: 'magnetism' (noun, also used for personal charm), 'magnet'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a charismatic young woman laughs while telling a story at a crowded house party, and everyone around her leans in, smiling and attentive; medium shot, warm string lights and soft evening glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mæɡˈnɛɾɪk/"
       }
     },
     {
       "id": "16",
       "word": "decorous",
       "chinese": "端庄的",
-      "ipa": "ˈdɛkərəs",
+      "ipa": "/ˈdɛkrəs/",
       "image": "vocab/temperament-poise/16.webp",
       "analysis": {
-        "sense": "Behaving in a proper, dignified, and socially acceptable way; calm and well-mannered.",
-        "definition": "Marked by good taste and propriety in behavior and dress; polite, restrained, and appropriate for formal or serious settings.",
-        "examples": [
-          "The guests were decorous throughout the formal ceremony.",
-          "She gave a decorous nod and said nothing more."
-        ],
-        "forms": [
-          "decorously",
-          "decorousness"
-        ],
-        "wordFamily": [
-          {
-            "word": "decorum",
-            "pos": "noun",
-            "chinese": "礼仪；得体"
-          }
-        ],
-        "synonyms": [
-          "proper",
-          "dignified",
-          "seemly"
-        ],
-        "antonyms": [
-          "indecorous",
-          "rowdy",
-          "unruly"
-        ],
-        "confusables": [
-          "decorum",
-          "decorate"
-        ],
-        "history": "源自拉丁语 decorus（得体的、优美的），由 decor（美、得体）派生，与 decorum 同根；decorous 的核心始终是『在正式场合不出格』。",
-        "mnemonic": "decorous 和 decorum 是一家人：守 decorum（礼仪）的人，举止自然 decorous（端庄得体）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式、略偏书面，美国日常口语中不常用；描写正式仪式与场合时很贴切。"
-        },
+        "translation": "端庄的；得体的；合乎礼节的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用但都偏正式书面；本卡按共有词收录，并注明其口语低频。",
+          "explanation": "Yes — 'decorous' exists in American English but is formal and literary; people more often say 'proper', 'dignified' or 'appropriate', while the noun 'decorum' is more familiar.",
           "evidence": [
-            "美国正式报道描写仪式场合的用词",
-            "词典标注为正式用词，无英式专有标记"
+            "Mostly found in writing: histories, reviews, descriptions of formal events.",
+            "'Decorum' (in courtrooms, legislatures, schools) is far more common than 'decorous'.",
+            "It can sound slightly stiff or ironic in casual speech.",
+            "Same register in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "decorous",
+            "chinese": "端庄的；得体的",
+            "ipa": "/ˈdɛkərəs/",
+            "originalMeaning": "Behaving in a way that is proper, polite and restrained, in keeping with good taste and the seriousness of the occasion. Formal.",
+            "synonyms": [
+              "proper",
+              "seemly",
+              "dignified",
+              "decent"
+            ],
+            "antonyms": [
+              "indecorous",
+              "unseemly",
+              "rowdy"
+            ],
+            "examples": [
+              "The reception was decorous until the groom's college friends arrived.",
+              "Students were expected to keep a decorous silence in the reading room."
+            ],
+            "historicalEvolution": "From Latin 'decorus' (fitting, proper, becoming), from 'decor' (beauty, grace), related to 'decere' (to be fitting). It entered English in the 1600s, when it was usually stressed on the second syllable; first-syllable stress is now usual in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɛ kə rəs",
-          "fastIpa": "ˈdɛkərəs",
-          "notes": "重音在第一音节；美式读法中间带 r 音色彩，海报标音『dekeres』元音含混，已按 ˈdɛkərəs 重标。"
+          "slowIpa": "/ˈdɛk.ər.əs/",
+          "fastIpa": "/ˈdɛkrəs/",
+          "carefulSpeakerGuide": "Three syllables: DEK-er-us, stressed on the first. The middle vowel is weak and often dropped. A less common variant stresses the second syllable: di-KOR-us.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: /ˈdɛkrəs/.",
+            "The ending '-ous' is a weak /əs/."
+          ],
+          "intonationAndChunking": "Alone: DEC↘orous. In 'a DECorous SIlence' the fall lands on SI.",
+          "keyDifference": "Stress DEC with the short 'e' of 'bed' and keep the ending weak; avoid 'de-CO-rous' unless you are deliberately using the older variant."
         },
-        "usageNotes": "decorous 与 dignified 本帖同译『端庄的』：decorous 侧重『行为合乎礼节、不出格』，dignified 侧重『庄重而赢得尊重』；名词形式 decorum 更常见。"
+        "grammar": {
+          "structure": "Adjective (gradable, formal)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "decorous",
+              "explanation": "'More decorous', 'most decorous'. Before nouns ('a decorous gathering') and after linking verbs ('The ceremony was decorous'). Adverb 'decorously', noun 'decorum', opposite 'indecorous'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: guests in formal attire stand quietly in a grand library reception, speaking in low voices with drinks held politely, everyone upright and restrained; medium-wide shot, warm lamplight on wood shelves. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɛkrəs/"
       }
     },
     {
       "id": "17",
       "word": "charismatic",
       "chinese": "有魅力的",
-      "ipa": "ˌkærɪzˈmætɪk",
+      "ipa": "/ˌkɛrɪzˈmæɾɪk/",
       "image": "vocab/temperament-poise/17.webp",
       "analysis": {
-        "sense": "Having a natural charm and presence that inspires enthusiasm and loyalty in other people; the classic word for leaders and public speakers.",
-        "definition": "Possessing a powerful charm and personal appeal that attracts and influences others, often used for leaders, speakers, and performers.",
-        "examples": [
-          "She's a charismatic leader — the whole team trusts her judgment.",
-          "The charismatic founder could sell his vision to any investor in the room."
-        ],
-        "forms": [
-          "charismatically"
-        ],
-        "wordFamily": [
-          {
-            "word": "charisma",
-            "pos": "noun",
-            "chinese": "个人魅力；感召力"
-          }
-        ],
-        "synonyms": [
-          "magnetic",
-          "captivating",
-          "charming"
-        ],
-        "antonyms": [
-          "dull",
-          "uncharismatic",
-          "awkward"
-        ],
-        "confusables": [
-          "charismatic",
-          "characteristic"
-        ],
-        "history": "源自希腊语 kharisma（神赐的恩宠），由 kharis（恩典、魅力）派生；这个词最初是宗教用语，指『上天赐予的天赋』，20 世纪被社会学家韦伯借去形容领袖的感召力后进入日常英语。",
-        "mnemonic": "charisma 是『老天赏的魅力』：charismatic 的人一开口，人就愿意听——记住『天赐感召力』这层出处，词义就稳了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Charismatic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，职场语境里夸领导力、演讲感染力时非常常用。"
-        },
+        "translation": "有魅力的；有感召力的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国职场与媒体形容领袖魅力的标准词。",
+          "explanation": "Yes — 'charismatic' is very common American English for a person with a powerful personal charm that attracts and inspires others, especially leaders, speakers and performers.",
           "evidence": [
-            "美国职场评价领导力的高频词，如 a charismatic leader",
-            "美国新闻报道形容政客与创始人的常用词"
+            "A standard word in American political and business coverage: 'a charismatic leader', 'a charismatic CEO'.",
+            "Also names a Christian movement emphasizing spiritual gifts ('charismatic churches').",
+            "Stronger than 'charming': it implies the power to influence people.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "charismatic",
+            "chinese": "有魅力的；有感召力的",
+            "ipa": "/ˌkærɪzˈmætɪk/",
+            "originalMeaning": "Having a compelling personal charm and presence that attracts, inspires and influences other people. In religion, relating to spiritual gifts such as healing or speaking in tongues.",
+            "synonyms": [
+              "magnetic",
+              "charming",
+              "compelling",
+              "inspiring"
+            ],
+            "antonyms": [
+              "uninspiring",
+              "dull",
+              "colorless"
+            ],
+            "examples": [
+              "The new pastor is so charismatic that the church has doubled in size.",
+              "Being charismatic helped him win the election, but governing was harder."
+            ],
+            "historicalEvolution": "From Greek 'kharisma' (gift of grace), from 'kharis' (grace, favor), used in early Christianity for gifts granted by God. The German sociologist Max Weber applied 'charisma' to leaders' personal authority in the early 1900s, and 'charismatic' in this sense became common from the mid-20th century."
+          },
+          {
+            "term": "charismatic leader",
+            "chinese": "有感召力的领袖",
+            "ipa": "/ˌkærɪzˌmætɪk ˈlidɚ/",
+            "originalMeaning": "A leader whose authority comes mainly from personal magnetism and the devotion they inspire rather than from rules or office.",
+            "synonyms": [
+              "inspiring leader",
+              "magnetic leader"
+            ],
+            "antonyms": [
+              "bureaucrat",
+              "figurehead"
+            ],
+            "examples": [
+              "The movement fell apart after its charismatic leader died.",
+              "A charismatic leader can rally a team, but systems keep it running."
+            ],
+            "historicalEvolution": "A direct use of Weber's idea of charismatic authority, popularized in English-language sociology and journalism after the 1940s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌkæ rɪz ˈmæ tɪk",
-          "fastIpa": "ˌkærɪzˈmætɪk",
-          "notes": "主重音在第三音节 -mat-；开头的 ch 读 /k/ 不读 /tʃ/；美式读法中 car 带 r 音。"
+          "slowIpa": "/ˌkær.ɪz.ˈmæ.tɪk/",
+          "fastIpa": "/ˌkɛrɪzˈmæɾɪk/",
+          "carefulSpeakerGuide": "Four syllables: kar-iz-MAT-ik. Main stress on the third, lighter stress on the first. The 'ch' is a k sound. The t flaps in American English, so it sounds like 'MAD-ik'.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: /ˈmæɾɪk/.",
+            "Many Americans merge the first vowel with 'air': /kɛr-/."
+          ],
+          "intonationAndChunking": "Alone: charis↘MAT-ic, falling on MAT. In 'a charisMATic LEADer' the fall lands on LEAD.",
+          "keyDifference": "Start with k, not 'ch', and stress MAT; 'cha-RIS-ma-tic' with stress on RIS is a mix-up with 'charisma'."
         },
-        "usageNotes": "charismatic 强调『感召力、让人愿意追随』，比 charming 更有分量，多用于领导者、演讲者、公众人物；夸朋友亲切可爱用 charming 更轻。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "charismatic",
+              "explanation": "'More charismatic', 'most charismatic'. Before nouns ('a charismatic speaker') and after linking verbs ('He's charismatic'). Noun 'charisma' (stress on RIS: /kəˈrɪzmə/); note the stress shift between noun and adjective."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman speaks passionately from a stage to a large audience, one hand raised, while people in the front rows lean forward, some smiling and nodding; medium-wide shot from the side of the stage, warm spotlight and soft audience glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌkɛrɪzˈmæɾɪk/"
       }
     },
     {
       "id": "18",
       "word": "virtuous",
       "chinese": "品行端正的",
-      "ipa": "ˈvɝtʃuəs",
+      "ipa": "/ˈvɝtʃwəs/",
       "image": "vocab/temperament-poise/18.webp",
       "analysis": {
-        "sense": "Behaving in a morally good and honest way; showing high moral standards in daily life.",
-        "definition": "Having or showing high moral standards; honest, kind, and self-controlled in behavior, and traditionally used for a life lived by strong principles.",
-        "examples": [
-          "She's a virtuous manager who never takes credit for others' work.",
-          "He led a simple, virtuous life and helped his neighbors for decades."
-        ],
-        "forms": [
-          "virtuously"
-        ],
-        "wordFamily": [
-          {
-            "word": "virtue",
-            "pos": "noun",
-            "chinese": "美德；优点"
-          }
-        ],
-        "synonyms": [
-          "moral",
-          "upright",
-          "honorable"
-        ],
-        "antonyms": [
-          "corrupt",
-          "wicked",
-          "immoral"
-        ],
-        "confusables": [
-          "virtual",
-          "virtuoso"
-        ],
-        "history": "源自拉丁语 virtus（勇气、美德、男子气概），由 vir（男人）派生；词义从古代的『勇武』演变为泛指一切道德优点，virtuous 即『有美德的』。",
-        "mnemonic": "virtue（美德）加 -ous 就是 virtuous：记词先记 virtue 这个名词，形容词自然跟上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式、略带道德评价色彩；日常夸人诚实可靠，美国人更常说 honest / a good person。"
-        },
+        "translation": "品行端正的；有德行的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法首音节是儿化音 /vɝ/，海报标音为英式无 r 读法，本卡按美式收录。",
+          "explanation": "Yes — Americans understand 'virtuous' as morally good and principled, but it sounds formal or old-fashioned and is often used with irony ('feeling virtuous after a salad'); in plain praise people say 'good', 'decent' or 'principled'.",
           "evidence": [
-            "美国正式写作中形容品德的常用词",
-            "美式发音带儿化音 /ˈvɝtʃuəs/"
+            "Sincere use is common in religious, historical or philosophical writing.",
+            "Very often used humorously for small acts of self-discipline: 'I feel so virtuous for going to the gym'.",
+            "'Virtuous circle' is used in American economics and business, alongside 'vicious circle'.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "virtuous",
+            "chinese": "品行端正的；有德行的",
+            "ipa": "/ˈvɝtʃuəs/",
+            "originalMeaning": "Having or showing high moral standards, such as honesty, kindness and self-control. Formal; often used humorously for feeling good about a small healthy or disciplined act.",
+            "synonyms": [
+              "moral",
+              "principled",
+              "upright",
+              "righteous"
+            ],
+            "antonyms": [
+              "wicked",
+              "immoral",
+              "corrupt"
+            ],
+            "examples": [
+              "I felt very virtuous after biking to work instead of driving.",
+              "The novel's heroine is so virtuous that readers find her a bit boring."
+            ],
+            "historicalEvolution": "From Old French 'vertuos', from Late Latin 'virtuosus', from Latin 'virtus' (manliness, courage, excellence), from 'vir' (man). In English since about 1300, it shifted from courage and power toward moral goodness."
+          },
+          {
+            "term": "virtuous circle",
+            "chinese": "良性循环",
+            "ipa": "/ˌvɝtʃuəs ˈsɝkəl/",
+            "originalMeaning": "A chain of events in which each good result leads to another good result; the opposite of a vicious circle.",
+            "synonyms": [
+              "positive feedback loop",
+              "upward spiral"
+            ],
+            "antonyms": [
+              "vicious circle",
+              "downward spiral"
+            ],
+            "examples": [
+              "Better sleep gave her more energy to exercise, which improved her sleep: a virtuous circle.",
+              "Good reviews brought more customers, creating a virtuous circle for the small bakery."
+            ],
+            "historicalEvolution": "Coined in the mid-20th century as a deliberate reversal of 'vicious circle', a term from logic for circular reasoning that came to mean a self-reinforcing bad situation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɝ tʃu əs",
-          "fastIpa": "ˈvɝtʃuəs",
-          "notes": "美式读法带儿化音 /ɝ/；海报标音『va:rtʃues』为英式长音，已按美式订正。注意别和 virtual 混读。"
+          "slowIpa": "/ˈvɝ.tʃu.əs/",
+          "fastIpa": "/ˈvɝtʃwəs/",
+          "carefulSpeakerGuide": "Three syllables: VUR-choo-us. Stress the first, with a real v (teeth on lip) and the r-colored vowel of 'her'. The 't' sounds like 'ch' before 'u'.",
+          "fastSpeechFeatures": [
+            "The t plus u blends into ch: /tʃ/.",
+            "The last two syllables often merge: /tʃwəs/, sounding like 'VUR-chwus'."
+          ],
+          "intonationAndChunking": "Alone: VIR↘tuous. In 'a VIRtuous CIRcle' both are stressed, with the fall on CIR.",
+          "keyDifference": "Say a true v and 'ch' in the middle; 'wer-tu-ous' with a w and a plain t is the typical error."
         },
-        "usageNotes": "virtuous 语气偏重、带道德分量，夸同事时用 ethical / principled 更职场化；另外 virtuous cycle 是『良性循环』的固定说法，与品行义同源。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "virtuous",
+              "explanation": "'More virtuous', 'most virtuous'. Before nouns ('a virtuous life') and after linking verbs ('I feel virtuous'). Noun 'virtue', adverb 'virtuously'. Do not confuse with 'virtuoso' (a highly skilled performer)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in a suit returns a lost wallet to an elderly woman on a city sidewalk, who presses her hand to her chest in grateful surprise; medium shot, soft morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɝtʃwəs/"
       }
     },
     {
       "id": "19",
       "word": "noble",
       "chinese": "高尚的",
-      "ipa": "ˈnoʊbəl",
+      "ipa": "/ˈnoʊbl̩/",
       "image": "vocab/temperament-poise/19.webp",
       "analysis": {
-        "sense": "Showing fine moral qualities and a generous, unselfish character; also, belonging to the aristocracy.",
-        "definition": "Having high moral principles and a generous, dignified character; in its older sense, belonging to a family of high social rank.",
-        "examples": [
-          "It was a noble gesture to donate the prize money to the shelter.",
-          "She comes from a noble family, but she treats everyone equally."
-        ],
-        "forms": [
-          "nobly",
-          "nobleness"
-        ],
-        "wordFamily": [
-          {
-            "word": "nobility",
-            "pos": "noun",
-            "chinese": "贵族；高尚"
-          },
-          {
-            "word": "nobleman",
-            "pos": "noun",
-            "chinese": "贵族男子"
-          }
-        ],
-        "synonyms": [
-          "honorable",
-          "dignified",
-          "virtuous"
-        ],
-        "antonyms": [
-          "base",
-          "ignoble",
-          "selfish"
-        ],
-        "confusables": [
-          "noble",
-          "novel"
-        ],
-        "history": "源自拉丁语 nobilis（知名的、高贵的），由 noscere（认识）派生，本义『有名望的』；词义始终在『出身高贵』与『品格高尚』两条线之间并行。",
-        "mnemonic": "noble 的古义是『有名望』：真正 noble 的人，出身之外更靠品格让人记住。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，品格义在美国日常与正式语境都自然；贵族义多见于历史与新闻。"
-        },
+        "translation": "高尚的；崇高的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国没有世袭贵族制度，日常使用以品格义为主。",
+          "explanation": "Yes — 'noble' is standard American English for fine moral character and unselfish actions ('a noble cause', 'a noble gesture'); the aristocratic sense is understood but mostly refers to other countries' history.",
           "evidence": [
-            "美国日常夸品格的用法，如 a noble cause / gesture",
-            "历史语境的贵族义为共有义项"
+            "Common in speeches, journalism and everyday praise: 'That's a noble goal'.",
+            "Sometimes used with mild irony for idealistic efforts: 'a noble but doomed attempt'.",
+            "The US has no nobility, so the rank sense appears mainly in history and fiction.",
+            "Same meanings in British English, where the aristocratic sense is more current."
           ]
         },
+        "terms": [
+          {
+            "term": "noble",
+            "chinese": "高尚的；崇高的",
+            "ipa": "/ˈnoʊbəl/",
+            "originalMeaning": "Having or showing fine personal qualities, high moral principles and generosity, especially in putting others first. Also belonging to the aristocracy, or impressive in size and appearance.",
+            "synonyms": [
+              "honorable",
+              "high-minded",
+              "selfless",
+              "magnanimous"
+            ],
+            "antonyms": [
+              "base",
+              "ignoble",
+              "selfish"
+            ],
+            "examples": [
+              "Volunteering every weekend at the shelter is a noble way to spend your free time.",
+              "It was noble of him to take the blame for his team's mistake."
+            ],
+            "historicalEvolution": "From Old French 'noble', from Latin 'nobilis' (well known, famous, of high birth), from the root of 'noscere' (to know). In English since about 1200 for high rank, it quickly extended to the qualities expected of the nobility, such as honor and generosity."
+          },
+          {
+            "term": "noble cause",
+            "chinese": "崇高的事业",
+            "ipa": "/ˌnoʊbəl ˈkɔz/",
+            "originalMeaning": "A goal or campaign that is morally admirable and unselfish, such as helping the poor or protecting rights.",
+            "synonyms": [
+              "worthy cause",
+              "good cause",
+              "just cause"
+            ],
+            "antonyms": [
+              "lost cause",
+              "selfish aim"
+            ],
+            "examples": [
+              "All proceeds from the concert go to a noble cause: clean water for rural villages.",
+              "He spent his life fighting for the noble cause of civil rights."
+            ],
+            "historicalEvolution": "A long-standing collocation pairing 'noble' in its moral sense with 'cause' (a principle or movement to support), common since the 1700s."
+          },
+          {
+            "term": "noble gesture",
+            "chinese": "高尚的举动",
+            "ipa": "/ˌnoʊbəl ˈdʒɛstʃɚ/",
+            "originalMeaning": "An action done to show generosity, honor or self-sacrifice, often at some personal cost, and sometimes more symbolic than effective.",
+            "synonyms": [
+              "generous act",
+              "grand gesture",
+              "selfless act"
+            ],
+            "antonyms": [
+              "petty move",
+              "selfish act"
+            ],
+            "examples": [
+              "Giving up his first-class seat to the injured soldier was a noble gesture.",
+              "Refusing the bonus was a noble gesture, but it didn't save anyone's job."
+            ],
+            "historicalEvolution": "Combines 'noble' with 'gesture' in its sense of an act meant to show an attitude, a sense 'gesture' gained in the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnoʊ bəl",
-          "fastIpa": "ˈnoʊbəl",
-          "notes": "只有两个音节，词尾 -ble 读 /bəl/；海报标音中出现异常字符『6』，已按 ˈnoʊbəl 重标。"
+          "slowIpa": "/ˈnoʊ.bəl/",
+          "fastIpa": "/ˈnoʊbl̩/",
+          "carefulSpeakerGuide": "Two syllables: NOH-bul. Stress the first, with the gliding 'oh' of 'go'. The second syllable is a syllabic dark l; do not say 'no-BLE' or 'no-bo'.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic l: /bl̩/.",
+            "In 'noble cause' the dark l runs straight into k: /ˈnoʊbl̩ ˈkɔz/."
+          ],
+          "intonationAndChunking": "Alone: NO↘ble. In 'a NOble CAUSE' and 'a NOble GESture' the fall lands on the noun.",
+          "keyDifference": "End with a dark syllabic l; turning the ending into 'bo' or 'bu' is the common error."
         },
-        "usageNotes": "⚠️ 海报 IPA 含乱码字符，已订正。noble gesture / noble cause 是美国口语里很自然的搭配；指『贵族』时是历史义，现代美国语境别默认此义。"
+        "grammar": {
+          "structure": "Adjective (gradable); also a countable noun for an aristocrat",
+          "points": [
+            {
+              "label": "Gradable adjective",
+              "excerpt": "noble",
+              "explanation": "'Nobler, noblest' or 'more noble, most noble'. Patterns: 'a noble cause', 'It was noble of you to...'. Noun 'nobility', adverb 'nobly', opposite 'ignoble'. As a countable noun, 'a noble' means an aristocrat."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an airport gate area, a businessman stands and offers his boarding pass to a uniformed soldier on crutches, while nearby travelers watch and smile; medium shot, bright terminal daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊbl̩/"
       }
     },
     {
       "id": "20",
       "word": "poised",
       "chinese": "镇定的",
-      "ipa": "pɔɪzd",
+      "ipa": "/pɔɪzd/",
       "image": "vocab/temperament-poise/20.webp",
       "analysis": {
-        "sense": "Calm, confident, and in control of yourself, especially in a difficult or public situation.",
-        "definition": "Composed, self-assured, and gracefully balanced in manner, ready to act or speak without nervousness or hurry.",
-        "examples": [
-          "She stayed poised throughout the press conference.",
-          "He's a poised young manager who thinks before he speaks."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "poise",
-            "pos": "noun",
-            "chinese": "镇定；平衡"
-          },
-          {
-            "word": "poise",
-            "pos": "verb",
-            "chinese": "保持平衡；做好准备"
-          }
-        ],
-        "synonyms": [
-          "composed",
-          "confident",
-          "collected"
-        ],
-        "antonyms": [
-          "flustered",
-          "awkward",
-          "nervous"
-        ],
-        "confusables": [
-          "poison",
-          "posed"
-        ],
-        "history": "源自古法语 pois（重量），经 poise（平衡、砝码）派生；poised 字面是『像天平一样稳稳平衡着』，引申为人在压力下不慌不乱的姿态。",
-        "mnemonic": "poise 本是『平衡』：poised 的人像站稳了的天平，外界再晃，心里那杆秤不动。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about temperament and poise.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，是美国职场夸人临场稳重、自信得体的高频词，如 a poised speaker。"
-        },
+        "translation": "镇定的；沉着自信的；仪态端庄的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国面试与职场评价中 poised 是很受欢迎的褒义词。",
+          "explanation": "Yes — 'poised' is common American English for calm, confident and graceful self-control, often in public settings like interviews, stages and pageants; 'poised to' also means ready to do something.",
           "evidence": [
-            "美国职场评价临场表现的常用词，如 poised under pressure",
-            "演讲与面试语境的高频褒义词"
+            "Frequent in praise of young performers, athletes and speakers: 'remarkably poised for a 17-year-old'.",
+            "'Poised to' (about to, ready to) is extremely common in American news: 'poised to win'.",
+            "Sounds a little more formal than 'calm and confident'.",
+            "Same use in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "poised",
+            "chinese": "镇定的；沉着自信的",
+            "ipa": "/pɔɪzd/",
+            "originalMeaning": "Calm, self-assured and graceful in manner, without nervousness, especially in public or under pressure.",
+            "synonyms": [
+              "composed",
+              "self-assured",
+              "collected",
+              "graceful"
+            ],
+            "antonyms": [
+              "flustered",
+              "awkward",
+              "nervous"
+            ],
+            "examples": [
+              "She was poised and articulate in the job interview, even when the questions got tough.",
+              "The young pianist looked poised as she walked onto the stage."
+            ],
+            "historicalEvolution": "Past participle of 'poise', from Old French 'peser'/'poiser' (to weigh), from Latin 'pensare'. 'Poise' first meant weight or balance; 'poised' came to mean evenly balanced, then, by the 1900s, balanced and composed in manner."
+          },
+          {
+            "term": "poised to",
+            "chinese": "准备好要；即将",
+            "ipa": "/ˈpɔɪzd tu/",
+            "originalMeaning": "Ready and in position to do something, or likely to happen very soon; common in news writing.",
+            "synonyms": [
+              "set to",
+              "about to",
+              "ready to",
+              "on the verge of"
+            ],
+            "antonyms": [
+              "unlikely to",
+              "unready to"
+            ],
+            "examples": [
+              "The company is poised to become the biggest employer in the state.",
+              "With two games left, the team is poised to make the playoffs."
+            ],
+            "historicalEvolution": "Extends the balance sense of 'poised': something held in balance is ready to move in either direction at any moment. The 'ready to act' sense became common in the 20th century, especially in journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɔɪzd",
-          "fastIpa": "pɔɪzd",
-          "notes": "只有一个音节，oi 读双元音 /ɔɪ/；海报此词标音基本正确，仅补标准写法。"
+          "slowIpa": "/ˈpɔɪzd/",
+          "fastIpa": "/pɔɪzd/",
+          "carefulSpeakerGuide": "One syllable: POYZD. Glide from 'aw' to 'ee' (ɔɪ, as in 'boy'), then a buzzing z and a d. The -ed is d after z, not a separate syllable.",
+          "fastSpeechFeatures": [
+            "Before 'to', the d is often dropped or merges: 'poised to' sounds like /ˈpɔɪz tə/.",
+            "The z stays voiced; it should not turn into s."
+          ],
+          "intonationAndChunking": "Alone it falls: POISED↘. In 'POISED and CONfident' both are stressed; in 'POISED to WIN' the fall lands on WIN.",
+          "keyDifference": "Keep the z voiced and do not add a syllable; 'poi-sed' or 'poist' are the usual errors."
         },
-        "usageNotes": "poised 与 composure 义近：poised 是形容词、强调『随时待发的稳』，composure 是名词、强调『不失控的状态』；be poised to do sth 还可表示『随时准备做某事』。"
+        "grammar": {
+          "structure": "Adjective (gradable, participial); also 'poised to' + verb",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "poised",
+              "explanation": "From the past participle of 'poise'. Gradable in the 'composed' sense: 'very poised', 'remarkably poised'. Used mainly after linking verbs ('She seemed poised') or before nouns ('a poised young woman'). Followed by 'to' + verb or 'for' + noun when it means ready: 'poised to strike', 'poised for success'. Noun 'poise'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a crisp blazer sits upright at a conference table, answering an interview panel calmly with relaxed hands and a steady smile; medium shot, clean natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pɔɪzd/"
       }
     }
   ]

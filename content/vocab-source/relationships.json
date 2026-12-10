@@ -1,1315 +1,2079 @@
 {
- "id": "relationships",
- "theme": "两性关系",
- "themeEn": "Relationships & Dating",
- "title": "词汇量暴涨|分类记单词|两性关系的英语词汇",
- "accent": "rose",
- "sourceKind": "video",
- "sourceLabel": "分类记单词 · 小红书",
- "sourceUrl": "https://www.rednote.com/discovery/item/6afdb686000000002b037e7a?type=video&xsec_token=ABiQfrSal661uEOVDz4zQ8vy6bp1Wzn2qp2-LAZScUwAo=&xsec_source=pc_share",
- "words": [
-  {
-   "id": "01",
-   "word": "relationship",
-   "chinese": "关系",
-   "ipa": "rɪˈleɪʃənʃɪp",
-   "image": "vocab/relationships/01.webp",
-   "analysis": {
-    "sense": "The connection between two people, especially a romantic one; also any connection between people, groups, or things.",
-    "definition": "The way two or more people are connected and behave toward each other; in dating contexts, a romantic partnership between two people.",
-    "forms": [
-     "relationships"
-    ],
-    "wordFamily": [
-     {
-      "word": "relate",
-      "pos": "verb",
-      "chinese": "与……相关；讲述"
-     },
-     {
-      "word": "relative",
-      "pos": "noun",
-      "chinese": "亲戚"
-     }
-    ],
-    "synonyms": [
-     "connection",
-     "bond",
-     "partnership"
-    ],
-    "antonyms": [
-     "isolation",
-     "estrangement"
-    ],
-    "confusables": [
-     "relation",
-     "relative"
-    ],
-    "examples": [
-     "They've been in a relationship for three years.",
-     "Good communication is the key to a healthy relationship."
-    ],
-    "history": "由 relate（关联、讲述，源自拉丁语 referre『带回、报告』）加名词后缀 -ship 构成；-ship 表示『状态、身份』，如 friendship、membership——relationship 就是『处于关联之中的状态』。",
-    "mnemonic": "relation 加 ship：一艘船（ship）把两个人载在一起，船上的状态就是 relationship。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Relationship' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "最基础的关系类词汇，口语书面都通用；说恋爱关系时常说 be in a relationship。"
+  "id": "relationships",
+  "theme": "两性关系",
+  "themeEn": "Relationships & Dating",
+  "title": "词汇量暴涨|分类记单词|两性关系的英语词汇",
+  "accent": "rose",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6afdb686000000002b037e7a?type=video&xsec_token=ABiQfrSal661uEOVDz4zQ8vy6bp1Wzn2qp2-LAZScUwAo=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "relationship",
+      "chinese": "关系",
+      "ipa": "/rəˈleɪʃn̩ʃɪp/",
+      "image": "vocab/relationships/01.webp",
+      "analysis": {
+        "translation": "关系；恋爱关系",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — relationship is the everyday American word for a romantic partnership as well as any connection between people; in dating talk it usually means a committed couple.",
+          "evidence": [
+            "Everyday American phrases include 'in a relationship', 'I'm not looking for a relationship', and 'long-distance relationship'.",
+            "Used on its own, 'a relationship' in casual speech typically implies romance and commitment, beyond casual dating.",
+            "Also standard for work, family, and international ties: 'a good relationship with my boss'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "relationship",
+            "chinese": "关系；恋爱关系",
+            "ipa": "/rɪˈleɪʃənˌʃɪp/",
+            "originalMeaning": "The way two or more people are connected and behave toward each other; in dating contexts, a committed romantic partnership between two people. Neutral, everyday register.",
+            "synonyms": [
+              "partnership",
+              "romance",
+              "bond",
+              "connection"
+            ],
+            "antonyms": [
+              "breakup",
+              "estrangement"
+            ],
+            "examples": [
+              "We dated for a few months before we decided to make it an official relationship.",
+              "She has a great relationship with her stepdad."
+            ],
+            "historicalEvolution": "Formed in the 1640s from 'relation' and -ship, first meaning the state of being related, often by kinship. The specific sense of a romantic partnership is a 20th-century development that is now the most common meaning in casual speech."
+          },
+          {
+            "term": "in a relationship",
+            "chinese": "在恋爱中；有对象",
+            "ipa": "/ɪn ə rɪˈleɪʃənˌʃɪp/",
+            "originalMeaning": "Currently in a committed romantic partnership; the standard American way to say someone is not single.",
+            "synonyms": [
+              "seeing someone",
+              "taken",
+              "with someone"
+            ],
+            "antonyms": [
+              "single",
+              "unattached"
+            ],
+            "examples": [
+              "Sorry, I'm flattered, but I'm in a relationship.",
+              "He's been in a relationship with his college girlfriend for six years."
+            ],
+            "historicalEvolution": "A late 20th-century phrase that became even more fixed after social-media profiles offered 'In a relationship' as a status option in the 2000s."
+          },
+          {
+            "term": "long-distance relationship",
+            "chinese": "异地恋",
+            "ipa": "/ˌlɔŋˈdɪstəns rɪˈleɪʃənˌʃɪp/",
+            "originalMeaning": "A romantic relationship between partners who live far apart, often in different cities or countries; informally abbreviated LDR.",
+            "synonyms": [
+              "LDR"
+            ],
+            "antonyms": [
+              "living together"
+            ],
+            "examples": [
+              "We did a long-distance relationship for two years while she finished grad school.",
+              "Video calls make a long-distance relationship a lot easier than it used to be."
+            ],
+            "historicalEvolution": "'Long-distance' was first used for telephone calls in the late 1800s; its application to relationships became common in American English in the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/rɪ.ˈleɪ.ʃən.ˌʃɪp/",
+          "fastIpa": "/rəˈleɪʃn̩ʃɪp/",
+          "carefulSpeakerGuide": "ri-LAY-shun-ship: four syllables, main stress on LAY. Start with a clear American r, not an l. 'shun' and 'ship' both begin with 'sh'; keep 'ship' short with the vowel of 'sit'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /rə/.",
+            "'-tion' becomes syllabic n before 'ship': /ʃn̩ʃɪp/.",
+            "The final p is often unreleased."
+          ],
+          "intonationAndChunking": "In 'I'm IN a reLAtionship' contrastive stress can fall on IN; normally, in 'a long-DIStance reLAtionship', the fall lands on LAY.",
+          "keyDifference": "Separate the r at the start from the l in LAY, and keep the stress on LAY."
+        },
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "relationship",
+              "explanation": "Takes 'a/the' and has the plural 'relationships'. Common patterns: 'a relationship with someone', 'a relationship between two people', 'be in a relationship'. Learners sometimes say 'a relationship to her' for people; 'with' is the natural choice."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young couple in their late twenties cooking dinner together in a small apartment kitchen, laughing as one feeds the other a taste from a wooden spoon; medium shot, warm evening light, relaxed domestic intimacy; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/rəˈleɪʃn̩ʃɪp/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地谈论人际与恋爱关系的默认词。",
-     "evidence": [
-      "美国人确立恋爱关系时说 We're in a relationship",
-      "美剧和日常对话里描述人际关系的高频词"
-     ]
+    {
+      "id": "02",
+      "word": "intimacy",
+      "chinese": "亲密",
+      "ipa": "/ˈɪnəməsi/",
+      "image": "vocab/relationships/02.webp",
+      "analysis": {
+        "translation": "亲密；亲密关系",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — intimacy is standard American English for close emotional or physical connection; in some contexts it is also a polite euphemism for sex.",
+          "evidence": [
+            "American therapists and advice writers commonly say 'emotional intimacy', 'physical intimacy', and 'fear of intimacy'.",
+            "Used alone in a romantic context, it can hint at sex ('they hadn't been intimate in months').",
+            "Somewhat formal or therapeutic in tone; in casual talk Americans may say 'closeness'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "intimacy",
+            "chinese": "亲密；亲密感",
+            "ipa": "/ˈɪntəməsi/",
+            "originalMeaning": "A state of close personal connection marked by trust, openness, and affection, emotional or physical; also used as a polite euphemism for sexual relations. Neutral to formal.",
+            "synonyms": [
+              "closeness",
+              "familiarity",
+              "rapport",
+              "affection"
+            ],
+            "antonyms": [
+              "distance",
+              "detachment",
+              "coldness"
+            ],
+            "examples": [
+              "After the baby came, they had to work at keeping some intimacy in their marriage.",
+              "The small theater gives the show a real sense of intimacy."
+            ],
+            "historicalEvolution": "Formed in the 1640s from 'intimate' and -acy. 'Intimate' goes back to Latin intimus 'innermost'; the noun first meant close familiarity and later also came to imply sexual relations."
+          },
+          {
+            "term": "emotional intimacy",
+            "chinese": "情感上的亲密",
+            "ipa": "/ɪˈmoʊʃənəl ˈɪntəməsi/",
+            "originalMeaning": "Closeness built on sharing feelings, fears, and personal thoughts openly and feeling understood; distinguished from physical intimacy.",
+            "synonyms": [
+              "emotional closeness",
+              "deep connection"
+            ],
+            "antonyms": [
+              "emotional distance"
+            ],
+            "examples": [
+              "Emotional intimacy grows when both partners feel safe being vulnerable.",
+              "They had plenty of chemistry but very little emotional intimacy."
+            ],
+            "historicalEvolution": "A term from 20th-century psychology and couples therapy that became common in American self-help writing from the 1980s."
+          },
+          {
+            "term": "fear of intimacy",
+            "chinese": "亲密恐惧",
+            "ipa": "/ˈfɪr əv ˈɪntəməsi/",
+            "originalMeaning": "Anxiety about getting emotionally or physically close to someone, often leading a person to pull away when a relationship deepens.",
+            "synonyms": [
+              "commitment phobia",
+              "avoidance"
+            ],
+            "antonyms": [
+              "openness"
+            ],
+            "examples": [
+              "His therapist thinks his fear of intimacy goes back to his parents' divorce.",
+              "She jokes that her fear of intimacy is why she has twelve houseplants and no boyfriend."
+            ],
+            "historicalEvolution": "A psychology phrase from the mid-20th century that spread through American popular culture and advice columns."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɪn.tə.mə.si/",
+          "fastIpa": "/ˈɪnəməsi/",
+          "carefulSpeakerGuide": "IN-tuh-muh-see: four syllables, strong stress on IN, and the next two syllables are weak schwas. The last syllable is 's', never 'sh' or 'z'.",
+          "fastSpeechFeatures": [
+            "Many Americans drop the t after n: /ˈɪnəməsi/, 'IN-uh-muh-see'.",
+            "Both middle vowels reduce to schwa.",
+            "The final vowel is a light /i/."
+          ],
+          "intonationAndChunking": "In 'eMOtional INtimacy' both words carry stress, with the fall on IN.",
+          "keyDifference": "Put the stress on IN and reduce the rest; avoid 'in-TI-ma-cy'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "intimacy",
+              "explanation": "Usually without 'a' ('a lack of intimacy'). The countable plural 'intimacies' exists but means private remarks or acts and is formal. Adjective: intimate (/ˈɪntəmət/); the verb 'intimate' (/ˈɪntəˌmeɪt/, 'hint') is a different word with a different pronunciation."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a middle-aged couple sitting close together on a porch swing at dusk, foreheads almost touching as they talk quietly, one holding the other's hand; medium close-up, soft golden-hour light; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈɪnəməsi/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "rɪ ˈleɪ ʃən ʃɪp",
-     "fastIpa": "rɪˈleɪʃənʃɪp",
-     "notes": "重音在第二音节；-tion 读 /ʃən/，四音节不要拖长，中间 ʃənʃɪp 连读要轻快。"
+    {
+      "id": "03",
+      "word": "flirting",
+      "chinese": "调情",
+      "ipa": "/ˈflɝɾɪŋ/",
+      "image": "vocab/relationships/03.webp",
+      "analysis": {
+        "translation": "调情；打情骂俏",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — flirting is the everyday American word for playful behavior that signals romantic interest, used in both casual and neutral registers.",
+          "evidence": [
+            "Common American phrases: 'Are you flirting with me?', 'harmless flirting', 'a big flirt'.",
+            "Used for both in-person and texting behavior ('flirty texts').",
+            "No regional alternative competes; British English uses it the same way."
+          ]
+        },
+        "terms": [
+          {
+            "term": "flirting",
+            "chinese": "调情",
+            "ipa": "/ˈflɝtɪŋ/",
+            "originalMeaning": "Playful behavior such as teasing talk, lingering eye contact, and light compliments that signals romantic or sexual interest in someone, usually without serious commitment. Informal to neutral.",
+            "synonyms": [
+              "coquetry",
+              "teasing",
+              "hitting on someone",
+              "chatting up"
+            ],
+            "antonyms": [
+              "ignoring",
+              "rebuffing"
+            ],
+            "examples": [
+              "Was the barista flirting with you, or is she just friendly to everyone?",
+              "They spent the whole wedding reception flirting by the dessert table."
+            ],
+            "historicalEvolution": "From the verb 'flirt', recorded in the 1500s meaning to flick or toss something with a quick movement, probably imitative in origin. By the 1700s it meant to play at courtship, and 'flirting' became the noun for that behavior."
+          },
+          {
+            "term": "flirt with",
+            "chinese": "和……调情；对……若即若离",
+            "ipa": "/ˈflɝt wɪð/",
+            "originalMeaning": "To behave flirtatiously toward someone; figuratively, to consider an idea or risk briefly without committing ('flirt with the idea of moving').",
+            "synonyms": [
+              "hit on",
+              "toy with"
+            ],
+            "antonyms": [
+              "commit to"
+            ],
+            "examples": [
+              "He was flirting with the bartender all night.",
+              "I've been flirting with the idea of going back to school."
+            ],
+            "historicalEvolution": "The figurative sense of toying with an idea or danger developed from the romantic sense in the 1800s."
+          },
+          {
+            "term": "harmless flirting",
+            "chinese": "无伤大雅的调情",
+            "ipa": "/ˈhɑrmləs ˈflɝtɪŋ/",
+            "originalMeaning": "Light, playful flirting not meant to lead anywhere; often used defensively when a partner objects.",
+            "synonyms": [
+              "innocent flirting",
+              "playful banter"
+            ],
+            "antonyms": [
+              "cheating"
+            ],
+            "examples": [
+              "He insists it was just harmless flirting, but his wife didn't see it that way.",
+              "A little harmless flirting at the office party is how they first got to know each other."
+            ],
+            "historicalEvolution": "A common modern collocation, often used in American advice columns debating where flirting ends and cheating begins."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈflɝ.tɪŋ/",
+          "fastIpa": "/ˈflɝɾɪŋ/",
+          "carefulSpeakerGuide": "FLUR-ting: two syllables, stress on FLUR. The first syllable is an r-colored vowel with no separate 'e' or 'a' sound, and it begins with a clear l. End with the nasal 'ng', not 'n' or 'ng-g'.",
+          "fastSpeechFeatures": [
+            "The t between the r-colored vowel and the ending is flapped: /ˈflɝɾɪŋ/, 'FLUR-ding'.",
+            "Casual speech often uses /ɪn/ for '-ing': 'flirtin''.",
+            "In 'flirt with' the t is often unreleased or glottalized before w: /ˈflɝʔ wɪð/."
+          ],
+          "intonationAndChunking": "In 'Are you FLIRTing with me?' the question rises at the end, with stress on FLIRT; in 'HARMless FLIRTing' the fall lands on FLIRT.",
+          "keyDifference": "Keep the l clear and the r-colored vowel solid: FLUR, not 'fler' or 'frirt'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (gerund of the verb flirt)",
+          "points": [
+            {
+              "label": "Gerund",
+              "excerpt": "flirting",
+              "explanation": "The -ing form of the regular verb 'flirt' used as an uncountable noun ('Flirting is fun'). The verb takes 'with' + person ('flirt with someone'), never a direct object. Related: flirt (noun, a person who flirts often), flirtatious, flirty (informal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young man and woman leaning on a bar counter in a lively neighborhood bar, she laughing and touching his arm while he grins, their eye contact clearly playful; medium shot, warm low ambient light with soft bokeh; no text, letters, bottle labels, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈflɝɾɪŋ/"
+      }
     },
-    "usageNotes": "relationship 既可指恋爱关系也可泛指任何关系（a working relationship 工作关系）；问『你们在一起了吗』地道说法是 Are you two in a relationship?"
-   }
-  },
-  {
-   "id": "02",
-   "word": "intimacy",
-   "chinese": "亲密",
-   "ipa": "ˈɪntəməsi",
-   "image": "vocab/relationships/02.webp",
-   "analysis": {
-    "sense": "A close, familiar, and trusting closeness between people, emotionally and sometimes physically.",
-    "definition": "A state of close personal connection marked by trust, openness, and affection; it can be emotional closeness or physical closeness in a romantic relationship.",
-    "forms": [
-     "intimacies"
-    ],
-    "wordFamily": [
-     {
-      "word": "intimate",
-      "pos": "adjective",
-      "chinese": "亲密的；私密的"
-     },
-     {
-      "word": "intimately",
-      "pos": "adverb",
-      "chinese": "亲密地；密切地"
-     }
-    ],
-    "synonyms": [
-     "closeness",
-     "affection",
-     "warmth"
-    ],
-    "antonyms": [
-     "distance",
-     "coldness",
-     "estrangement"
-    ],
-    "confusables": [
-     "intimate",
-     "immediacy"
-    ],
-    "examples": [
-     "Real intimacy takes time and trust to build.",
-     "They share an intimacy that comes from twenty years together."
-    ],
-    "history": "源自拉丁语 intimus（最里面的、最深处的），是 interior 的最高级——intimacy 字面就是『进入一个人最里面那一层』的 closeness，所以它比普通友好深得多。",
-    "mnemonic": "intimacy 里藏着 in（进入内心）：能走进对方最里面的人，才配叫亲密。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Intimacy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都可用，语气认真、偏情感深度；谈性亲密时是委婉得体的说法。"
+    {
+      "id": "04",
+      "word": "chemistry",
+      "chinese": "化学反应（来电感）",
+      "ipa": "/ˈkɛməstri/",
+      "image": "vocab/relationships/04.webp",
+      "analysis": {
+        "translation": "来电的感觉；默契；化学吸引",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — chemistry is the everyday American word for the natural spark of attraction and ease between two people, in dating and also between actors or teammates.",
+          "evidence": [
+            "Very common in dating talk: 'We just didn't have any chemistry', 'There was instant chemistry'.",
+            "Also used for actors on screen and for teams: 'the leads have great chemistry', 'team chemistry'.",
+            "Uncountable in this sense; Americans say 'have chemistry', not 'have a chemistry'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "chemistry",
+            "chinese": "来电感；默契",
+            "ipa": "/ˈkɛməstri/",
+            "originalMeaning": "The instinctive mutual attraction and easy connection between two people that makes them click; the literal meaning is the science of substances and how they react. Informal to neutral in the relationship sense.",
+            "synonyms": [
+              "spark",
+              "connection",
+              "rapport",
+              "attraction"
+            ],
+            "antonyms": [
+              "awkwardness",
+              "incompatibility"
+            ],
+            "examples": [
+              "He was nice and good-looking, but there was zero chemistry on our date.",
+              "The two leads have such great chemistry that fans want a sequel."
+            ],
+            "historicalEvolution": "Formed in the 1600s from 'chemist' plus -ry; 'chemist' was shortened from 'alchemist', ultimately from Arabic al-kimiya. The figurative sense of attraction between people, comparing them to substances reacting, became common in the 20th century."
+          },
+          {
+            "term": "have chemistry",
+            "chinese": "有感觉；彼此来电",
+            "ipa": "/ˈhæv ˈkɛməstri/",
+            "originalMeaning": "To feel a natural mutual attraction or ease with someone; often negated ('We don't have chemistry').",
+            "synonyms": [
+              "click",
+              "hit it off"
+            ],
+            "antonyms": [
+              "not click"
+            ],
+            "examples": [
+              "We have chemistry, but we want completely different things in life.",
+              "You can't fake it: either you have chemistry or you don't."
+            ],
+            "historicalEvolution": "A 20th-century American usage pattern built on the figurative sense of 'chemistry'."
+          },
+          {
+            "term": "instant chemistry",
+            "chinese": "一见如故；瞬间来电",
+            "ipa": "/ˈɪnstənt ˈkɛməstri/",
+            "originalMeaning": "Strong attraction or rapport felt immediately on meeting someone.",
+            "synonyms": [
+              "love at first sight",
+              "an instant connection"
+            ],
+            "antonyms": [
+              "a slow burn"
+            ],
+            "examples": [
+              "There was instant chemistry when they met at a friend's barbecue.",
+              "The new point guard had instant chemistry with the rest of the team."
+            ],
+            "historicalEvolution": "A common modern collocation in American dating and sports talk."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkɛm.ə.stri/",
+          "fastIpa": "/ˈkɛməstri/",
+          "carefulSpeakerGuide": "KEM-uh-stree: three syllables, stress on KEM. The 'ch' is a k sound. The middle vowel is a weak schwa, and 'str' is one smooth cluster with no vowel inserted.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to schwa or nearly disappears: /ˈkɛmstri/.",
+            "'str' is often affricated, close to /ʃtʃr/: 'KEM-uh-shtree'.",
+            "The initial k is aspirated."
+          ],
+          "intonationAndChunking": "In 'There was NO CHEMistry' the main fall usually lands on NO or KEM, depending on emphasis.",
+          "keyDifference": "Start with k, not 'ch', and keep 'str' together without adding vowels: KEM-uh-stree."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "chemistry",
+              "explanation": "No 'a' and no plural in this sense ('They have great chemistry'). Typically used with 'have', 'there is', 'between', or 'with' ('chemistry between them', 'chemistry with her co-star'). Related: chemical (adjective), as in 'a chemical attraction'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a man and woman on a first date at a small café table, both leaning in and laughing at the same moment, coffee cups forgotten between them; medium close-up, soft natural window light; no text, letters, menus, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈkɛməstri/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，是两地心理学、两性话题里的标准词。",
-     "evidence": [
-      "美国情感类文章和播客里 emotional intimacy 是固定搭配",
-      "美式发音中 -cy 结尾轻读为 /si/"
-     ]
+    {
+      "id": "05",
+      "word": "monogamy",
+      "chinese": "一夫一妻制",
+      "ipa": "/məˈnɑɡəmi/",
+      "image": "vocab/relationships/05.webp",
+      "analysis": {
+        "translation": "一夫一妻制；单偶制",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — monogamy is standard American English for having only one romantic or sexual partner at a time, used in both everyday talk and social science.",
+          "evidence": [
+            "In US dating talk it often means sexual exclusivity in an ongoing relationship, not only marriage.",
+            "Common contrasts include 'open relationship', 'polyamory', and 'serial monogamy'.",
+            "The adjective 'monogamous' is very common ('a monogamous relationship')."
+          ]
+        },
+        "terms": [
+          {
+            "term": "monogamy",
+            "chinese": "一夫一妻制；单偶制",
+            "ipa": "/məˈnɑɡəmi/",
+            "originalMeaning": "The practice or state of having only one spouse or one romantic and sexual partner at a time; in biology, mating with a single partner. Neutral to formal.",
+            "synonyms": [
+              "exclusivity",
+              "fidelity",
+              "faithfulness"
+            ],
+            "antonyms": [
+              "polygamy",
+              "polyamory",
+              "nonmonogamy"
+            ],
+            "examples": [
+              "They talked honestly about whether monogamy was what they both wanted.",
+              "Some birds, like swans, are famous for lifelong monogamy."
+            ],
+            "historicalEvolution": "From French monogamie, via Late Latin from Greek monogamia, from monos 'single' and gamos 'marriage'. In the 1600s it often meant marrying only once in a lifetime; the sense of one partner at a time became dominant later."
+          },
+          {
+            "term": "monogamous",
+            "chinese": "一夫一妻的；专一的",
+            "ipa": "/məˈnɑɡəməs/",
+            "originalMeaning": "Having only one partner at a time; used of relationships, people, and animals.",
+            "synonyms": [
+              "exclusive",
+              "faithful"
+            ],
+            "antonyms": [
+              "polygamous",
+              "open"
+            ],
+            "examples": [
+              "They've been in a monogamous relationship for ten years.",
+              "Wolves are generally monogamous and mate for life."
+            ],
+            "historicalEvolution": "Formed in English in the late 1700s from 'monogamy' with the adjective suffix -ous."
+          },
+          {
+            "term": "serial monogamy",
+            "chinese": "连续单偶制",
+            "ipa": "/ˈsɪriəl məˈnɑɡəmi/",
+            "originalMeaning": "A pattern of having a series of committed, exclusive relationships one after another; often used with mild humor about someone who always has a partner.",
+            "synonyms": [
+              "one relationship after another"
+            ],
+            "antonyms": [
+              "lifelong monogamy"
+            ],
+            "examples": [
+              "She jokes that her twenties were a decade of serial monogamy.",
+              "Researchers say serial monogamy is now the most common pattern among American adults."
+            ],
+            "historicalEvolution": "A sociology term from the mid-20th century that passed into everyday American speech, often lightly ironic."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/mə.ˈnɑ.ɡə.mi/",
+          "fastIpa": "/məˈnɑɡəmi/",
+          "carefulSpeakerGuide": "muh-NAH-guh-mee: four syllables, stress on NAH. The first and third syllables are weak schwas. The stressed vowel is the open 'ah' of 'father', not 'oh' or 'aw'.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /mə/, so it does not sound like 'mono'.",
+            "The g is voiced and not aspirated.",
+            "The final /i/ is light and short."
+          ],
+          "intonationAndChunking": "In 'SErial moNOGamy' both words are stressed, with the fall on NAH.",
+          "keyDifference": "Stress the second syllable, NAH, and weaken the first; saying 'MO-no-ga-my' with equal beats is a common error."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "monogamy",
+              "explanation": "Used without 'a' and without a plural ('They believe in monogamy'). Word family: monogamous (adjective), monogamously, and the opposite terms polygamy, nonmonogamy, and polyamory."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an elderly couple walking hand in hand along a quiet beach at sunset, matching worn wedding rings visible on their joined hands; medium-wide shot from slightly behind, warm golden natural light; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/məˈnɑɡəmi/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈɪn tə mə si",
-     "fastIpa": "ˈɪntəməsi",
-     "notes": "重音在第一音节；四个音节里只有第一个重读，后面全部弱化成 /ə/。"
+    {
+      "id": "06",
+      "word": "infatuation",
+      "chinese": "迷恋",
+      "ipa": "/ɪnˌfætʃəˈweɪʃn̩/",
+      "image": "vocab/relationships/06.webp",
+      "analysis": {
+        "translation": "迷恋；痴迷",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — infatuation is natural American English for an intense, usually short-lived attraction, often used to contrast with real love; the adjective 'infatuated' is even more common.",
+          "evidence": [
+            "Common American framing: 'Is it love or just infatuation?'",
+            "'Infatuated with' is frequent in conversation and also used for fads and things ('infatuated with AI').",
+            "In casual speech Americans may say 'a crush' or 'obsessed with' instead."
+          ]
+        },
+        "terms": [
+          {
+            "term": "infatuation",
+            "chinese": "迷恋；痴迷",
+            "ipa": "/ɪnˌfætʃuˈeɪʃən/",
+            "originalMeaning": "An intense, often irrational and short-lived passion or admiration for someone, usually not based on really knowing them; distinguished from mature love. Neutral to slightly formal.",
+            "synonyms": [
+              "crush",
+              "obsession",
+              "passion",
+              "fixation"
+            ],
+            "antonyms": [
+              "indifference",
+              "disenchantment"
+            ],
+            "examples": [
+              "What she thought was love turned out to be a summer infatuation.",
+              "His infatuation with the new hire was obvious to the whole office."
+            ],
+            "historicalEvolution": "From Latin infatuare 'to make a fool of', from in- and fatuus 'foolish'. In the mid-1600s it meant the act of making someone foolish; the sense of foolish or extravagant passion for a person followed."
+          },
+          {
+            "term": "infatuated with",
+            "chinese": "迷恋……；被……迷住",
+            "ipa": "/ɪnˈfætʃuˌeɪtɪd wɪð/",
+            "originalMeaning": "Feeling an intense, often unreasonable attraction or fascination toward someone or something.",
+            "synonyms": [
+              "smitten with",
+              "obsessed with",
+              "crazy about"
+            ],
+            "antonyms": [
+              "indifferent to",
+              "over"
+            ],
+            "examples": [
+              "He was completely infatuated with a girl he'd only talked to twice.",
+              "For a while, the whole country was infatuated with sourdough baking."
+            ],
+            "historicalEvolution": "The adjective from the verb 'infatuate', used since the 1600s; the pattern with 'with' became standard in modern English."
+          },
+          {
+            "term": "a passing infatuation",
+            "chinese": "一时的迷恋",
+            "ipa": "/ə ˈpæsɪŋ ɪnˌfætʃuˈeɪʃən/",
+            "originalMeaning": "A brief attraction or enthusiasm that is not expected to last.",
+            "synonyms": [
+              "a passing fancy",
+              "a fling",
+              "a phase"
+            ],
+            "antonyms": [
+              "a lasting love"
+            ],
+            "examples": [
+              "Her parents hoped her interest in the drummer was a passing infatuation.",
+              "He worried his love of golf was just a passing infatuation, but it stuck."
+            ],
+            "historicalEvolution": "Uses 'passing' in its old sense of 'brief, transitory', as in 'a passing fancy', a pattern found since early modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪn.ˌfæ.tʃu.ˈeɪ.ʃən/",
+          "fastIpa": "/ɪnˌfætʃəˈweɪʃn̩/",
+          "carefulSpeakerGuide": "in-fa-choo-AY-shun: five syllables, main stress on AY, secondary on FA. The 'tu' is pronounced 'choo', and FA has the open a of 'cat'.",
+          "fastSpeechFeatures": [
+            "The 'u' before 'a' develops a linking w: /tʃəˈweɪ/, 'cha-WAY'.",
+            "'-tion' becomes syllabic n: /ʃn̩/.",
+            "In 'infatuated' the t is flapped: /ɪnˈfætʃuˌeɪɾɪd/."
+          ],
+          "intonationAndChunking": "In 'Is it LOVE or just infatuAtion?' the first part rises on LOVE and the second falls on AY.",
+          "keyDifference": "Put the main stress on AY near the end and use 'ch' for the 't': in-fa-choo-AY-shun."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable for the feeling; countable for a particular case)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "infatuation",
+              "explanation": "Uncountable for the feeling in general ('mistake infatuation for love'), countable for one instance ('a teenage infatuation'). Takes 'with' or 'for' ('his infatuation with her'). Adjective: infatuated (with); the verb 'infatuate' is rare outside the passive."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a teenage boy at a school library table, chin in hand, gazing dreamily across the room at a girl reading, his open textbook ignored; medium shot with shallow depth of field, soft afternoon window light; no text, letters, readable book pages, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ɪnˌfætʃəˈweɪʃn̩/"
+      }
     },
-    "usageNotes": "intimacy 不等于 sex：emotional intimacy（情感亲密）是美式两性话题的高频搭配；intimate 作形容词还可表示『私密的』，如 intimate details。"
-   }
-  },
-  {
-   "id": "03",
-   "word": "flirting",
-   "chinese": "调情",
-   "ipa": "ˈflɝtɪŋ",
-   "image": "vocab/relationships/03.webp",
-   "analysis": {
-    "sense": "Behaving toward someone in a playful way that shows romantic or sexual attraction, without serious commitment.",
-    "definition": "Playful behavior — teasing talk, eye contact, light compliments — that signals romantic interest in someone, usually in a fun, not-yet-serious way.",
-    "forms": [
-     "flirt",
-     "flirted",
-     "flirting"
-    ],
-    "wordFamily": [
-     {
-      "word": "flirt",
-      "pos": "verb",
-      "chinese": "调情；卖弄风情"
-     },
-     {
-      "word": "flirty",
-      "pos": "adjective",
-      "chinese": "爱调情的；挑逗的"
-     }
-    ],
-    "synonyms": [
-     "teasing",
-     "chatting up",
-     "playful banter"
-    ],
-    "antonyms": [
-     "ignoring",
-     "coldness"
-    ],
-    "confusables": [
-     "flirtation",
-     "flirt"
-    ],
-    "examples": [
-     "He was flirting with the bartender all night.",
-     "Flirting over text is half the fun of a new crush."
-    ],
-    "history": "flirt 词源不确定，16 世纪先表示『轻弹、嘲弄』的动作，可能源自法语 fleureter（拈花、说甜言蜜语，字面『数花瓣』）；由『轻飘飘的举动』引申为不认真的调情，正合它玩笑式的语气。",
-    "mnemonic": "flirt 的画面是拈花微笑说甜话：轻、俏、不当真——flirting 就是这种轻飘飘的挑逗。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Flirting' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "美式日常口语高频词，语气轻松带玩笑；正式场合谈此话题可用 romantic interest 替代。"
+    {
+      "id": "07",
+      "word": "empathy",
+      "chinese": "共情",
+      "ipa": "/ˈɛmpəθi/",
+      "image": "vocab/relationships/07.webp",
+      "analysis": {
+        "translation": "共情；同理心",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — empathy is the standard American word for understanding and sharing another person's feelings, extremely common in therapy, parenting, education, and workplace language.",
+          "evidence": [
+            "Common phrases: 'show empathy', 'a lack of empathy', 'empathy for others'.",
+            "Americans distinguish it from 'sympathy': empathy is feeling with someone, sympathy is feeling sorry for them.",
+            "The verb 'empathize (with)' and the adjective 'empathetic' are both common."
+          ]
+        },
+        "terms": [
+          {
+            "term": "empathy",
+            "chinese": "共情；同理心",
+            "ipa": "/ˈɛmpəθi/",
+            "originalMeaning": "The ability to understand and share another person's feelings by imagining yourself in their situation. Neutral; differs from sympathy, which is pity or concern from the outside.",
+            "synonyms": [
+              "understanding",
+              "compassion",
+              "fellow feeling",
+              "sensitivity"
+            ],
+            "antonyms": [
+              "indifference",
+              "callousness",
+              "apathy"
+            ],
+            "examples": [
+              "A good nurse combines medical skill with real empathy for her patients.",
+              "Instead of fixing the problem right away, try showing a little empathy first."
+            ],
+            "historicalEvolution": "Coined in English around 1908 by psychologists, notably Edward Titchener, to translate the German Einfühlung 'feeling into', modeled on Greek empatheia. It spread from aesthetics and psychology into everyday speech during the 20th century."
+          },
+          {
+            "term": "empathy for",
+            "chinese": "对……的同理心",
+            "ipa": "/ˈɛmpəθi fɚ/",
+            "originalMeaning": "The usual pattern naming the person or group whose feelings you understand; 'empathy with' is also used.",
+            "synonyms": [
+              "compassion for",
+              "understanding of"
+            ],
+            "antonyms": [
+              "indifference to"
+            ],
+            "examples": [
+              "Volunteering at the shelter gave him more empathy for people struggling with addiction.",
+              "She has a lot of empathy for first-generation college students because she was one."
+            ],
+            "historicalEvolution": "Both 'for' and 'with' have been used since the word entered general English; 'empathy for' is now the more frequent choice in American usage."
+          },
+          {
+            "term": "empathize with",
+            "chinese": "与……共情；体谅",
+            "ipa": "/ˈɛmpəˌθaɪz wɪð/",
+            "originalMeaning": "To understand and share someone's feelings; the verb form of empathy, always with 'with'.",
+            "synonyms": [
+              "relate to",
+              "identify with",
+              "sympathize with"
+            ],
+            "antonyms": [
+              "dismiss"
+            ],
+            "examples": [
+              "I can totally empathize with you; I bombed my first presentation too.",
+              "It's hard to empathize with characters who never show any doubt."
+            ],
+            "historicalEvolution": "Formed from 'empathy' in the 1920s on the model of 'sympathize'."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛm.pə.θi/",
+          "fastIpa": "/ˈɛmpəθi/",
+          "carefulSpeakerGuide": "EM-puh-thee: three syllables, stress on EM. The 'th' is the voiceless th of 'think', with the tongue between the teeth, not s or f. The middle syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to schwa: /pə/.",
+            "The m and p join smoothly, both made with the lips.",
+            "In 'empathetic' the stress moves: /ˌɛmpəˈθɛɾɪk/, with a flapped t."
+          ],
+          "intonationAndChunking": "In 'SHOW some EMpathy' the fall lands on EM; in 'a LACK of EMpathy' the main stress goes to LACK or EM depending on focus.",
+          "keyDifference": "Make a true voiceless th: EM-puh-thee, not 'EM-puh-see'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "empathy",
+              "explanation": "No 'a' and no plural ('She has a lot of empathy', not 'an empathy'). Followed by 'for' or 'with'. Word family: empathize (with), empathetic and empathic (adjectives); 'empathetic' is more common in American speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman sitting on a couch listening intently to her tearful friend, leaning toward her with a hand gently on her shoulder and a concerned, attentive expression; medium close-up, soft natural window light in a living room; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈɛmpəθi/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；flirt 在美国日常对话、约会文化里都是高频词。",
-     "evidence": [
-      "美国约会语境里 He's flirting with you 是最常见的点破说法",
-      "美式发音中 flirt 的 ir 是儿化元音 /ɝ/"
-     ]
+    {
+      "id": "08",
+      "word": "compatibility",
+      "chinese": "契合度",
+      "ipa": "/kəmˌpæɾəˈbɪləɾi/",
+      "image": "vocab/relationships/08.webp",
+      "analysis": {
+        "translation": "契合度；相容性",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — compatibility is standard American English for how well two people fit together, and also for whether devices or software work together.",
+          "evidence": [
+            "Common in American dating talk and apps: 'compatibility score', 'we just weren't compatible'.",
+            "Equally common in tech: 'compatibility with iOS', 'backward compatibility'.",
+            "In conversation Americans more often use the adjective: 'We're really compatible'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "compatibility",
+            "chinese": "契合度；合得来",
+            "ipa": "/kəmˌpætəˈbɪləti/",
+            "originalMeaning": "The quality of being able to exist or work together without conflict; between partners, how well their personalities, values, and habits fit together. Neutral register.",
+            "synonyms": [
+              "harmony",
+              "fit",
+              "rapport",
+              "like-mindedness"
+            ],
+            "antonyms": [
+              "incompatibility",
+              "mismatch",
+              "friction"
+            ],
+            "examples": [
+              "Chemistry got them together, but compatibility is what kept them together.",
+              "Check the charger's compatibility before you buy it."
+            ],
+            "historicalEvolution": "Formed in the 1600s from 'compatible', which came through French from Medieval Latin compatibilis, from compati 'to suffer with'. It moved from a sense of things coexisting to its modern uses for people and machines."
+          },
+          {
+            "term": "compatible",
+            "chinese": "合得来的；兼容的",
+            "ipa": "/kəmˈpætəbəl/",
+            "originalMeaning": "Able to live, work, or exist together without conflict; of devices and software, able to work together. Usually followed by 'with'.",
+            "synonyms": [
+              "well-matched",
+              "suited",
+              "in sync"
+            ],
+            "antonyms": [
+              "incompatible",
+              "mismatched"
+            ],
+            "examples": [
+              "We love each other, but we're just not compatible as roommates.",
+              "Is this game compatible with the older console?"
+            ],
+            "historicalEvolution": "Borrowed from French compatible in the 1400s; the computing sense developed in the mid-20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kəm.ˌpæ.tə.ˈbɪ.lə.ti/",
+          "fastIpa": "/kəmˌpæɾəˈbɪləɾi/",
+          "carefulSpeakerGuide": "kum-pa-tuh-BIL-uh-tee: six syllables, main stress on BIL, secondary on PA. The first syllable is a weak 'kum'. Both t sounds between vowels are flapped in natural speech.",
+          "fastSpeechFeatures": [
+            "Both intervocalic t's are flapped: /pæɾə/ and /ləɾi/.",
+            "The first syllable reduces to /kəm/.",
+            "In 'compatible' stress falls on PA: /kəmˈpæɾəbəl/."
+          ],
+          "intonationAndChunking": "In 'It's about compatiBILity, not CHEMistry' the two contrasted words both get strong stress, rising on BIL and falling on KEM.",
+          "keyDifference": "Put the strongest stress on BIL, and move it to PA in 'compatible'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "compatibility",
+              "explanation": "Normally used without 'a' ('a lot of compatibility', 'compatibility with'). Followed by 'with' or 'between' ('compatibility between partners'). Adjective: compatible; opposite: incompatible, incompatibility."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a couple in their thirties assembling furniture together in a new apartment, one reading instructions while the other hands over the right tool without being asked, both smiling; medium-wide shot, bright natural daylight; no text, letters, readable instructions, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/kəmˌpæɾəˈbɪləɾi/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈflɝ tɪŋ",
-     "fastIpa": "ˈflɝtɪŋ",
-     "notes": "美式读法带明显的 r 音 /ɝ/；-ting 里的 t 在口语中常轻读，但词典音仍标 /tɪŋ/。"
+    {
+      "id": "09",
+      "word": "communication",
+      "chinese": "沟通",
+      "ipa": "/kəˌmjunəˈkeɪʃn̩/",
+      "image": "vocab/relationships/09.webp",
+      "analysis": {
+        "translation": "沟通；交流",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — communication is the standard American word for sharing thoughts and feelings; in relationship talk it means honest talking and listening, often named as the key to a healthy relationship.",
+          "evidence": [
+            "Common American advice phrases: 'communication is key', 'open communication', 'communication issues'.",
+            "In speech Americans also use the verb: 'We need to communicate better'.",
+            "The plural 'communications' usually refers to a field or department ('the communications team')."
+          ]
+        },
+        "terms": [
+          {
+            "term": "communication",
+            "chinese": "沟通；交流",
+            "ipa": "/kəˌmjunəˈkeɪʃən/",
+            "originalMeaning": "The sharing of information, thoughts, and feelings between people; in relationships, expressing needs clearly and listening without shutting down. Neutral register.",
+            "synonyms": [
+              "dialogue",
+              "exchange",
+              "interaction",
+              "contact"
+            ],
+            "antonyms": [
+              "silence",
+              "miscommunication",
+              "stonewalling"
+            ],
+            "examples": [
+              "Most of our fights come down to poor communication about money.",
+              "The company improved communication by holding a short team meeting every morning."
+            ],
+            "historicalEvolution": "From Old French comunicacion and Latin communicatio, from communicare 'to share, make common', from communis 'common'. It entered English in the late 1300s; its focus on emotional honesty in relationships is a 20th-century development."
+          },
+          {
+            "term": "open communication",
+            "chinese": "坦诚的沟通",
+            "ipa": "/ˈoʊpən kəˌmjunəˈkeɪʃən/",
+            "originalMeaning": "Honest, direct sharing of thoughts and feelings without hiding things or fearing a bad reaction.",
+            "synonyms": [
+              "honest communication",
+              "transparency"
+            ],
+            "antonyms": [
+              "secrecy",
+              "stonewalling"
+            ],
+            "examples": [
+              "Open communication is the only reason our long-distance relationship worked.",
+              "The new manager encourages open communication, even about mistakes."
+            ],
+            "historicalEvolution": "A collocation that became a staple of American workplace and relationship advice in the late 20th century."
+          },
+          {
+            "term": "communication breakdown",
+            "chinese": "沟通破裂",
+            "ipa": "/kəˌmjunəˈkeɪʃən ˈbreɪkˌdaʊn/",
+            "originalMeaning": "A failure of communication in which people stop understanding or talking to each other, causing problems or conflict.",
+            "synonyms": [
+              "miscommunication",
+              "breakdown in communication"
+            ],
+            "antonyms": [
+              "mutual understanding"
+            ],
+            "examples": [
+              "The missed deadline was the result of a communication breakdown between the two teams.",
+              "Their marriage counselor said the real issue was a communication breakdown, not money."
+            ],
+            "historicalEvolution": "A 20th-century compound, popularized in part by organizational studies and by the 1969 Led Zeppelin song title."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kə.ˌmju.nə.ˈkeɪ.ʃən/",
+          "fastIpa": "/kəˌmjunəˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "kuh-myoo-nuh-KAY-shun: five syllables, main stress on KAY, secondary on MYOO. The first syllable is a weak 'kuh'; 'mu' is pronounced 'myoo' with a y sound.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /kə/.",
+            "The third syllable reduces to schwa: /nə/.",
+            "'-tion' becomes syllabic n: /ʃn̩/."
+          ],
+          "intonationAndChunking": "In 'communiCAtion is KEY' the word takes its beat on KAY and the main fall goes to KEY.",
+          "keyDifference": "Include the y glide in 'myoo' and put the strongest stress on KAY."
+        },
+        "grammar": {
+          "structure": "Noun (mostly uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "communication",
+              "explanation": "Uncountable for the process ('We need better communication'). Countable 'a communication' means a formal message, and plural 'communications' means systems or a professional field. Takes 'with' and 'between'. Verb: communicate; adjective: communicative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a couple sitting facing each other at a kitchen table, one speaking earnestly with open hands while the other listens with full attention, phones face-down beside their mugs; medium shot, soft morning daylight; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/kəˌmjunəˈkeɪʃn̩/"
+      }
     },
-    "usageNotes": "flirting 是 flirt 的动名词/现在分词，卡面按原帖词形收录；指责伴侣时说 Stop flirting with her 语气很重，朋友间打趣时则多是玩笑语气——对方已有伴侣时用这词容易引发误会，注意分寸。"
-   }
-  },
-  {
-   "id": "04",
-   "word": "chemistry",
-   "chinese": "化学反应（来电感）",
-   "ipa": "ˈkɛmɪstri",
-   "image": "vocab/relationships/04.webp",
-   "analysis": {
-    "sense": "In dating, the natural spark of attraction and ease two people feel together; also the science of substances.",
-    "definition": "The science that studies substances and how they react; in relationships, the instinctive mutual attraction and comfortable connection between two people — the feeling that they just click.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "chemical",
-      "pos": "adjective",
-      "chinese": "化学的"
-     },
-     {
-      "word": "chemist",
-      "pos": "noun",
-      "chinese": "化学家；药剂师"
-     }
-    ],
-    "synonyms": [
-     "spark",
-     "connection",
-     "click"
-    ],
-    "antonyms": [
-     "awkwardness",
-     "mismatch"
-    ],
-    "confusables": [
-     "alchemy",
-     "chemistry set"
-    ],
-    "examples": [
-     "There's real chemistry between them — you can feel it.",
-     "The first date was fine, but there was no chemistry."
-    ],
-    "history": "源自炼金术一脉：经阿拉伯语 al-kīmiyāʾ 和中世纪拉丁语进入英语，本指炼金术，后固定为化学学科名；20 世纪起美国人把『两种物质一碰就起反应』借来比喻两个人一见面的火花。",
-    "mnemonic": "两种试剂一混合就冒泡——chemistry 在约会里就是两个人一碰面就『起反应』的来电感。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Chemistry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "科学义是中性学科词；『来电感』义是日常口语和约会话题里的高频比喻说法。"
+    {
+      "id": "10",
+      "word": "trust",
+      "chinese": "信任",
+      "ipa": "/trʌs/",
+      "image": "vocab/relationships/10.webp",
+      "analysis": {
+        "translation": "信任；信赖",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — trust is the core everyday American word, as a noun and a verb, for believing someone is honest and reliable.",
+          "evidence": [
+            "Very common American phrases: 'trust issues', 'earn someone's trust', 'break someone's trust'.",
+            "'Trust me' is an everyday conversational phrase; 'I trust you' carries emotional weight in relationships.",
+            "Also used in finance and law ('a trust fund', 'a trust'), a separate sense."
+          ]
+        },
+        "terms": [
+          {
+            "term": "trust",
+            "chinese": "信任",
+            "ipa": "/trʌst/",
+            "originalMeaning": "Firm belief that someone is honest, reliable, and will not hurt or betray you; as a verb, to have that belief in someone. Neutral, everyday register.",
+            "synonyms": [
+              "confidence",
+              "faith",
+              "reliance",
+              "belief"
+            ],
+            "antonyms": [
+              "distrust",
+              "mistrust",
+              "suspicion"
+            ],
+            "examples": [
+              "After he lied about the money, it took her a long time to rebuild her trust in him.",
+              "Do you trust the new babysitter with the kids overnight?"
+            ],
+            "historicalEvolution": "Borrowed around 1200 from Old Norse traust 'help, confidence'; the verb comes from the related Old Norse treysta. Both go back to a Germanic root meaning firmness, related to 'true'."
+          },
+          {
+            "term": "trust issues",
+            "chinese": "信任问题；难以信任他人",
+            "ipa": "/ˈtrʌst ˌɪʃuz/",
+            "originalMeaning": "Difficulty trusting other people, usually because of past betrayal; an informal, therapy-influenced phrase very common in American speech.",
+            "synonyms": [
+              "insecurity",
+              "fear of betrayal"
+            ],
+            "antonyms": [
+              "security",
+              "trustfulness"
+            ],
+            "examples": [
+              "After her last boyfriend cheated, she admits she has some trust issues.",
+              "He checks my phone all the time; he clearly has trust issues."
+            ],
+            "historicalEvolution": "A late 20th-century American phrase built on the therapy-talk use of 'issues' for personal emotional problems."
+          },
+          {
+            "term": "earn someone's trust",
+            "chinese": "赢得某人的信任",
+            "ipa": "/ˈɝn ˈsʌmwʌnz ˈtrʌst/",
+            "originalMeaning": "To make someone trust you through consistent honest behavior over time; the opposite of breaking or betraying trust.",
+            "synonyms": [
+              "gain someone's trust",
+              "win someone's confidence"
+            ],
+            "antonyms": [
+              "break someone's trust",
+              "betray someone's trust"
+            ],
+            "examples": [
+              "As a new manager, you have to earn your team's trust before you can push them.",
+              "The rescue dog was nervous at first, but we slowly earned her trust."
+            ],
+            "historicalEvolution": "A natural collocation reflecting the idea that trust is something deserved, common in modern American speech and business writing."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/trʌst/",
+          "fastIpa": "/trʌs/",
+          "carefulSpeakerGuide": "TRUST: one syllable. 'tr' is one cluster, often sounding like 'chr'. The vowel is the short 'u' of 'cup', and the word ends in s plus t; do not add a vowel after the t ('trust-uh').",
+          "fastSpeechFeatures": [
+            "'tr' is affricated, close to /tʃr/: 'chrust'.",
+            "The final t is often dropped before a consonant: 'trus' me' /ˈtrʌs mi/.",
+            "Before a vowel, the t links: 'trust issues' /ˈtrʌstɪʃuz/."
+          ],
+          "intonationAndChunking": "In 'I TRUST you' the stress falls on TRUST; in 'TRUST issues' the compound stress falls on TRUST.",
+          "keyDifference": "End cleanly with s-t and no added vowel, and keep the short 'cup' vowel."
+        },
+        "grammar": {
+          "structure": "Uncountable noun; also a transitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "trust",
+              "explanation": "In this sense used without 'a' ('Trust takes time'). Takes 'in' for the person ('trust in him') and 'between' for a pair. Countable only in the legal/financial sense ('a trust'). Adjectives: trustworthy (deserving trust), trusting (ready to trust)."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "trust",
+              "explanation": "Regular verb (trusted, trusting). Patterns: 'trust someone', 'trust someone with something', 'trust someone to do something'. Avoid 'trust on' or 'believe in' when you mean 'trust' a specific person's honesty."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a woman doing a trust fall backward into her partner's arms at a sunny park, both laughing, her eyes closed and arms crossed over her chest; medium-wide shot, bright natural daylight on green grass; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/trʌs/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；『两人之间的火花』这一比喻义在美国约会文化里尤其高频。",
-     "evidence": [
-      "美国约会节目和相亲语境里 We have chemistry 是经典台词",
-      "美式口语里否定式 no chemistry 表示完全不来电"
-     ]
+    {
+      "id": "11",
+      "word": "passion",
+      "chinese": "激情",
+      "ipa": "/ˈpæʃn̩/",
+      "image": "vocab/relationships/11.webp",
+      "analysis": {
+        "translation": "激情；热情",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — passion is natural American English both for intense romantic desire and, even more often, for strong enthusiasm about an activity or cause.",
+          "evidence": [
+            "In relationships: 'the passion faded', 'a night of passion'.",
+            "In everyday American speech it often means a strong interest: 'follow your passion', 'my passion is cooking'.",
+            "The adjective 'passionate' is very common in job interviews and résumés."
+          ]
+        },
+        "terms": [
+          {
+            "term": "passion",
+            "chinese": "激情；热情",
+            "ipa": "/ˈpæʃən/",
+            "originalMeaning": "A very strong feeling, especially intense romantic or sexual desire; also powerful enthusiasm for an activity or cause. Its oldest English meaning is suffering, as in the suffering of Christ.",
+            "synonyms": [
+              "desire",
+              "ardor",
+              "fervor",
+              "lust"
+            ],
+            "antonyms": [
+              "indifference",
+              "apathy",
+              "coldness"
+            ],
+            "examples": [
+              "After fifteen years of marriage, they're working to bring some passion back.",
+              "His passion for teaching shows in how much time he spends with struggling students."
+            ],
+            "historicalEvolution": "From Old French passion and Late Latin passio 'suffering', from pati 'to suffer'. It entered English around 1200 for the suffering of Christ, came to mean any strong emotion by the late 1300s, and later took on the senses of sexual desire and keen enthusiasm."
+          },
+          {
+            "term": "passionate",
+            "chinese": "充满激情的；热情的",
+            "ipa": "/ˈpæʃənət/",
+            "originalMeaning": "Showing or driven by strong feeling, whether romantic desire or deep enthusiasm; usually followed by 'about' for interests.",
+            "synonyms": [
+              "ardent",
+              "fervent",
+              "intense",
+              "enthusiastic"
+            ],
+            "antonyms": [
+              "indifferent",
+              "lukewarm",
+              "dispassionate"
+            ],
+            "examples": [
+              "They shared a passionate kiss at the airport gate.",
+              "She's passionate about getting more girls into coding."
+            ],
+            "historicalEvolution": "From Medieval Latin passionatus; recorded in English from the 1400s, first meaning easily angered and later broadening to any intense feeling."
+          },
+          {
+            "term": "crime of passion",
+            "chinese": "激情犯罪",
+            "ipa": "/ˈkraɪm əv ˈpæʃən/",
+            "originalMeaning": "A crime, usually violent, committed in a sudden fit of strong emotion such as jealousy or rage rather than planned in advance.",
+            "synonyms": [
+              "heat-of-the-moment crime"
+            ],
+            "antonyms": [
+              "premeditated crime"
+            ],
+            "examples": [
+              "The defense argued it was a crime of passion after he found the text messages.",
+              "True-crime podcasts love a story that looks like a crime of passion."
+            ],
+            "historicalEvolution": "A translation of the French crime passionnel, used in English since the early 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpæ.ʃən/",
+          "fastIpa": "/ˈpæʃn̩/",
+          "carefulSpeakerGuide": "PASH-un: two syllables, stress on the first. The vowel is the open a of 'cat', and 'ss' is pronounced 'sh'. The second syllable is weak.",
+          "fastSpeechFeatures": [
+            "'-sion' becomes syllabic n: /ʃn̩/.",
+            "The initial p is aspirated.",
+            "In 'passion for' the n links into f: /ˈpæʃn̩ fɚ/."
+          ],
+          "intonationAndChunking": "In 'FOLlow your PASsion' the fall lands on PASH; in 'a PASsion for TEACHing' the main fall usually goes to TEACH.",
+          "keyDifference": "Use the open 'cat' vowel, PASH, not 'pesh' or 'pah-sion'."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable for the feeling; countable for an interest)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "passion",
+              "explanation": "Uncountable for strong feeling in general ('There's no passion left'), countable for a particular interest ('Photography is one of my passions'). Takes 'for' ('a passion for music'). Adjective: passionate (about); adverb: passionately."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a couple dancing tango closely in a dim, warm-lit dance hall, the man dipping the woman, their faces intense and inches apart; medium shot, dramatic but natural warm light; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈpæʃn̩/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈkɛ mɪ stri",
-     "fastIpa": "ˈkɛmɪstri",
-     "notes": "ch 读 /k/ 不读 /tʃ/；重音在第一音节，三音节轻快带过。"
+    {
+      "id": "12",
+      "word": "love",
+      "chinese": "爱",
+      "ipa": "/lʌv/",
+      "image": "vocab/relationships/12.webp",
+      "analysis": {
+        "translation": "爱；爱情",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — love is the universal English word for deep affection and attachment, used constantly in American speech for romance, family, and things people enjoy.",
+          "evidence": [
+            "Americans use it very broadly: 'I love you', 'I love this song', 'love you, bye' at the end of family phone calls.",
+            "'I love you' between partners is a major relationship milestone in American dating culture.",
+            "Unlike British English, Americans rarely use 'love' as a casual address to strangers."
+          ]
+        },
+        "terms": [
+          {
+            "term": "love",
+            "chinese": "爱；爱情",
+            "ipa": "/lʌv/",
+            "originalMeaning": "A strong feeling of affection, care, and attachment for another person, especially romantic and sexual attraction combined with deep caring; as a verb, to feel this. Neutral, universal.",
+            "synonyms": [
+              "affection",
+              "devotion",
+              "adoration",
+              "fondness"
+            ],
+            "antonyms": [
+              "hate",
+              "hatred",
+              "indifference"
+            ],
+            "examples": [
+              "They said 'I love you' for the first time on a road trip.",
+              "Her love for her grandmother shows in how often she visits."
+            ],
+            "historicalEvolution": "From Old English lufu, from a Germanic root shared with German Liebe, going back to an Indo-European root meaning 'to care, desire', which also underlies 'believe' and 'lief'."
+          },
+          {
+            "term": "fall in love",
+            "chinese": "坠入爱河；爱上",
+            "ipa": "/ˈfɔl ɪn ˈlʌv/",
+            "originalMeaning": "To begin to feel romantic love for someone; followed by 'with' for the person. Also used for things ('fall in love with Paris').",
+            "synonyms": [
+              "fall for",
+              "lose your heart to"
+            ],
+            "antonyms": [
+              "fall out of love"
+            ],
+            "examples": [
+              "They fell in love during their semester abroad in Spain.",
+              "I fell in love with this neighborhood the first time I visited."
+            ],
+            "historicalEvolution": "Recorded since the 1400s; the image of 'falling' into love suggests something that happens to you rather than something you choose."
+          },
+          {
+            "term": "love at first sight",
+            "chinese": "一见钟情",
+            "ipa": "/ˈlʌv ət ˈfɝst ˈsaɪt/",
+            "originalMeaning": "Romantic attraction felt the moment you first see someone.",
+            "synonyms": [
+              "instant attraction",
+              "a coup de foudre"
+            ],
+            "antonyms": [
+              "a slow-burn romance"
+            ],
+            "examples": [
+              "My dad swears it was love at first sight when he saw my mom at the county fair.",
+              "I don't believe in love at first sight, but I do believe in a great first impression."
+            ],
+            "historicalEvolution": "An old phrase found in English since at least the 1500s, made famous by Christopher Marlowe's line 'Who ever loved, that loved not at first sight?'"
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/lʌv/",
+          "fastIpa": "/lʌv/",
+          "carefulSpeakerGuide": "LUV: one syllable. Start with a clear l, use the short 'cup' vowel, and end with a true voiced v, teeth on the lower lip. Do not end with f, w, or an added vowel ('lov-uh').",
+          "fastSpeechFeatures": [
+            "In 'love you' the v links directly into y: /ˈlʌv jə/.",
+            "In 'fall in love' the words run together: /ˈfɔlɪnˈlʌv/.",
+            "The final v is partly devoiced before a pause but still made with teeth and lip."
+          ],
+          "intonationAndChunking": "In 'I LOVE you' the main stress falls on LOVE; in 'love at first SIGHT' the main fall lands on SIGHT.",
+          "keyDifference": "Finish with a voiced v, not f or w, and keep the 'cup' vowel."
+        },
+        "grammar": {
+          "structure": "Uncountable noun; also a transitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "love",
+              "explanation": "Usually uncountable ('Love takes work'), but countable for a person or a passion ('the love of my life', 'her first love'). Takes 'for' ('love for her kids'). Phrases: be in love (with), fall in love (with)."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "love",
+              "explanation": "Regular verb (loved, loving), normally stative: 'I love you', not 'I am loving you'. 'I'm loving this weather' is an informal exception for current enjoyment. Can take -ing or to-infinitive: 'I love cooking', 'I'd love to come'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young father lifting his laughing toddler high in the air in a sunlit backyard while the mother watches smiling from the porch steps; medium-wide shot, warm late-afternoon natural light; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/lʌv/"
+      }
     },
-    "usageNotes": "⚠️ 原帖 gloss『化学反应（男女间的吸引）』指的是约会义，本卡已把卡面 gloss 明确为来电感。have chemistry between A and B 是固定说法；它不只限男女，朋友、队友之间也可以说 chemistry 指默契。"
-   }
-  },
-  {
-   "id": "05",
-   "word": "monogamy",
-   "chinese": "一夫一妻制",
-   "ipa": "məˈnɑɡəmi",
-   "image": "vocab/relationships/05.webp",
-   "analysis": {
-    "sense": "The practice of being married to or in a committed relationship with only one person at a time.",
-    "definition": "The state or practice of having only one spouse or one committed romantic partner at a time; also used in biology for animals that mate with one partner.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "monogamous",
-      "pos": "adjective",
-      "chinese": "一夫一妻制的；单配的"
-     },
-     {
-      "word": "monogamist",
-      "pos": "noun",
-      "chinese": "实行一夫一妻制的人"
-     }
-    ],
-    "synonyms": [
-     "fidelity",
-     "commitment",
-     "exclusivity"
-    ],
-    "antonyms": [
-     "polygamy",
-     "infidelity",
-     "open relationship"
-    ],
-    "confusables": [
-     "monopoly",
-     "monologue"
-    ],
-    "examples": [
-     "Monogamy works for them — they've been exclusive for a decade.",
-     "Not everyone believes monogamy is natural."
-    ],
-    "history": "源自希腊语 monos（单一的）加 gamos（婚姻），字面『一次只结一次婚』；与 polygamy（多配偶制，poly 是『多』）正好成一对反义词。",
-    "mnemonic": "mono 是『一』（monopoly 垄断同根）：monogamy 就是婚姻里只有一个人，没有第二个。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Monogamy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "社会学、两性话题里的标准术语，口语里谈关系模式时也常用，语气中立不带评判。"
+    {
+      "id": "13",
+      "word": "marriage",
+      "chinese": "婚姻",
+      "ipa": "/ˈmɛrɪdʒ/",
+      "image": "vocab/relationships/13.webp",
+      "analysis": {
+        "translation": "婚姻",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — marriage is the standard American word for the legal and social union of spouses and the state of being married, though in conversation Americans often use the verb phrase 'get married'.",
+          "evidence": [
+            "Common American phrases: 'a happy marriage', 'marriage counseling', 'same-sex marriage'.",
+            "For the event itself, Americans say 'wedding'; 'marriage' is the relationship or institution.",
+            "'Get married' is the everyday verb phrase: 'They got married in June'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "marriage",
+            "chinese": "婚姻",
+            "ipa": "/ˈmɛrɪdʒ/",
+            "originalMeaning": "The legally and socially recognized union of two people as spouses, and the relationship or state of being married. Neutral register; the ceremony is a 'wedding'.",
+            "synonyms": [
+              "matrimony",
+              "wedlock",
+              "union",
+              "partnership"
+            ],
+            "antonyms": [
+              "divorce",
+              "separation",
+              "singlehood"
+            ],
+            "examples": [
+              "Their marriage survived two cross-country moves and three kids.",
+              "She has two kids from her first marriage."
+            ],
+            "historicalEvolution": "From Old French mariage, from marier 'to marry', from Latin maritare, from maritus 'husband'. It entered English around 1300."
+          },
+          {
+            "term": "arranged marriage",
+            "chinese": "包办婚姻；相亲婚姻",
+            "ipa": "/əˈreɪndʒd ˈmɛrɪdʒ/",
+            "originalMeaning": "A marriage in which the partners are chosen or introduced mainly by their families rather than by the couple themselves.",
+            "synonyms": [
+              "matchmade marriage"
+            ],
+            "antonyms": [
+              "love match",
+              "love marriage"
+            ],
+            "examples": [
+              "Her parents had an arranged marriage and have been happy for forty years.",
+              "The show follows couples in arranged marriages getting to know each other."
+            ],
+            "historicalEvolution": "A descriptive phrase used in English since the 1800s, especially for marriage customs in South Asia and other cultures; 'love marriage' is its common contrast."
+          },
+          {
+            "term": "marriage counseling",
+            "chinese": "婚姻咨询",
+            "ipa": "/ˈmɛrɪdʒ ˈkaʊnsəlɪŋ/",
+            "originalMeaning": "Therapy in which a married couple works with a professional to resolve conflicts and improve their relationship; American spelling with one l, also called couples therapy.",
+            "synonyms": [
+              "couples therapy",
+              "couples counseling"
+            ],
+            "antonyms": [
+              "divorce proceedings"
+            ],
+            "examples": [
+              "They started marriage counseling after a year of constant arguing.",
+              "Marriage counseling helped them learn how to fight fair."
+            ],
+            "historicalEvolution": "Marriage counseling developed as a profession in the United States from the 1930s, and the term became common in mid-20th-century American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmɛr.ɪdʒ/",
+          "fastIpa": "/ˈmɛrɪdʒ/",
+          "carefulSpeakerGuide": "MAIR-ij: two syllables, stress on the first. Most Americans say the first vowel like 'merry'. The second syllable is a short 'ij', not 'age' and not 'ridge' with a long vowel.",
+          "fastSpeechFeatures": [
+            "With the common merger, 'marriage' starts like 'merry': /ˈmɛr-/.",
+            "The second vowel is a reduced /ɪ/ or /ə/.",
+            "In 'marriage counseling' the final 'dge' runs into k: /ˈmɛrɪdʒ ˈkaʊn-/."
+          ],
+          "intonationAndChunking": "In 'a HAPpy MARriage' both words are stressed, with the fall on MAIR; in 'MARriage counseling' the compound stress falls on MAIR.",
+          "keyDifference": "Reduce the second syllable to a short 'ij': MAIR-ij, not 'mar-RAGE'."
+        },
+        "grammar": {
+          "structure": "Noun (countable for a particular marriage; uncountable for the institution)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "marriage",
+              "explanation": "Countable for a specific relationship ('a long marriage', 'her second marriage'), uncountable for the institution ('views on marriage'). Takes 'to' for the spouse ('his marriage to Ana'). Verb: marry (no 'with': 'marry someone'), get married (to)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an older married couple in their seventies sharing breakfast at a sunny kitchen table, the husband pouring coffee for his wife as she reads, both wearing wedding rings; medium shot, soft natural morning light; no text, letters, readable newspaper, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈmɛrɪdʒ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，是两地讨论婚姻制度与关系模式的标准词。",
-     "evidence": [
-      "美国两性播客里 monogamous relationship 是固定说法",
-      "美式发音第二音节 a 读 /ɑ/，带口音差异但词本身通用"
-     ]
+    {
+      "id": "14",
+      "word": "romance",
+      "chinese": "浪漫",
+      "ipa": "/ˈroʊmæns/",
+      "image": "vocab/relationships/14.webp",
+      "analysis": {
+        "translation": "浪漫；恋情；爱情故事",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — romance is standard American English for the excitement and gestures of love, for a love affair, and for a genre of novels and films.",
+          "evidence": [
+            "Common phrases: 'keep the romance alive', 'a whirlwind romance', 'an office romance'.",
+            "'Romance novel' is the standard US term for the fiction genre.",
+            "Americans also use the adjective constantly: 'That's so romantic'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "romance",
+            "chinese": "浪漫；恋情",
+            "ipa": "/ˈroʊˌmæns/",
+            "originalMeaning": "The excitement, tenderness, and gestures connected with love; also a love affair, or a novel or film about love. Its original meaning was a medieval tale of chivalry.",
+            "synonyms": [
+              "love affair",
+              "courtship",
+              "relationship",
+              "love"
+            ],
+            "antonyms": [
+              "indifference",
+              "routine"
+            ],
+            "examples": [
+              "They try to keep the romance alive with a date night every Friday.",
+              "Their romance started on a delayed flight to Denver."
+            ],
+            "historicalEvolution": "From Old French romanz, a story told in the vernacular rather than Latin, ultimately from Latin Romanicus 'Roman'. In English from around 1300 it meant a tale of chivalry, and later it came to mean adventures of love and then love affairs themselves."
+          },
+          {
+            "term": "whirlwind romance",
+            "chinese": "闪电恋情",
+            "ipa": "/ˈwɝlˌwɪnd ˈroʊˌmæns/",
+            "originalMeaning": "A love affair that develops very quickly and intensely, often leading to engagement or marriage in a short time.",
+            "synonyms": [
+              "fast-moving relationship",
+              "head-over-heels romance"
+            ],
+            "antonyms": [
+              "slow-burn relationship"
+            ],
+            "examples": [
+              "After a whirlwind romance, they got engaged three months after meeting.",
+              "The tabloids covered the actors' whirlwind romance and quick breakup."
+            ],
+            "historicalEvolution": "Uses 'whirlwind' in its figurative sense of something very fast, a sense found since the 1600s; the phrase became a journalistic cliché in the 20th century."
+          },
+          {
+            "term": "office romance",
+            "chinese": "办公室恋情",
+            "ipa": "/ˈɔfəs ˈroʊˌmæns/",
+            "originalMeaning": "A romantic relationship between coworkers; often discussed in terms of workplace rules and complications.",
+            "synonyms": [
+              "workplace romance",
+              "office fling"
+            ],
+            "antonyms": [
+              "purely professional relationship"
+            ],
+            "examples": [
+              "Their office romance was the worst-kept secret on the fourth floor.",
+              "Some companies require employees to disclose an office romance to HR."
+            ],
+            "historicalEvolution": "A 20th-century American phrase reflecting the rise of mixed-gender office work."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈroʊ.ˌmæns/",
+          "fastIpa": "/ˈroʊmæns/",
+          "carefulSpeakerGuide": "ROH-mance or roh-MANCE: both stress patterns are standard American; many speakers use ROH-mance for the noun. Start with a clear r, use the full 'oh' diphthong, and the a of 'cat' in the second syllable.",
+          "fastSpeechFeatures": [
+            "Many speakers add a slight t between n and s: /ˈroʊmænts/.",
+            "With second-syllable stress, the first vowel can shorten: /roʊˈmæns/ or /rəˈmæns/.",
+            "In 'romantic' stress is always on the second syllable and the t is flapped or glottalized: /roʊˈmænɪk/ or /roʊˈmæntɪk/."
+          ],
+          "intonationAndChunking": "In 'keep the ROmance aLIVE' the main fall goes to LIVE; in 'a WHIRLwind ROmance' both words carry stress, falling on the noun.",
+          "keyDifference": "Use a clear American r at the start and the open 'cat' vowel in the second syllable."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable for the feeling; countable for an affair or a story)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "romance",
+              "explanation": "Uncountable for the quality ('There's no romance anymore'), countable for an affair or a book or film ('a summer romance', 'romance novels'). Adjective: romantic; verb 'romance' (formal or humorous, 'to woo'). Learners sometimes say 'very romance'; the adjective is 'very romantic'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young couple sharing a candlelit dinner on a rooftop terrace at dusk, string lights overhead, one reaching across the table to hold the other's hand; medium shot, warm candlelight and blue-hour sky; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈroʊmæns/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "mə ˈnɑ ɡə mi",
-     "fastIpa": "məˈnɑɡəmi",
-     "notes": "重音在第二音节；首尾音节都弱化成 /ə/，别把每个音节都读满。"
+    {
+      "id": "15",
+      "word": "affection",
+      "chinese": "喜爱",
+      "ipa": "/əˈfɛkʃn̩/",
+      "image": "vocab/relationships/15.webp",
+      "analysis": {
+        "translation": "喜爱；关爱；感情",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — affection is standard American English for warm, gentle fondness; it is a little more formal than 'liking' and sounds quieter than 'love' or 'passion'.",
+          "evidence": [
+            "Common phrases: 'show affection', 'a sign of affection', 'public displays of affection' (often shortened to PDA in American speech).",
+            "'Affectionate' is the common adjective for people and pets ('an affectionate dog').",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "affection",
+            "chinese": "喜爱；关爱",
+            "ipa": "/əˈfɛkʃən/",
+            "originalMeaning": "A gentle feeling of fondness and care for someone, shown in warm words, hugs, and small gestures; quieter and steadier than passion. Neutral register.",
+            "synonyms": [
+              "fondness",
+              "tenderness",
+              "warmth",
+              "care"
+            ],
+            "antonyms": [
+              "dislike",
+              "coldness",
+              "indifference"
+            ],
+            "examples": [
+              "My grandfather wasn't big on words, but he showed affection by fixing things for us.",
+              "Cats show affection by rubbing their heads against you."
+            ],
+            "historicalEvolution": "From Old French affection and Latin affectio 'disposition, state of mind', from afficere 'to act on, influence'. In English from around 1200 it meant an emotion or mental state, and by the late 1300s it had narrowed to warm fondness."
+          },
+          {
+            "term": "public displays of affection",
+            "chinese": "公开秀恩爱",
+            "ipa": "/ˈpʌblɪk dɪˈspleɪz əv əˈfɛkʃən/",
+            "originalMeaning": "Kissing, hugging, or other affectionate touching in front of other people; usually shortened to PDA in American speech, often with mild disapproval.",
+            "synonyms": [
+              "PDA",
+              "making out in public"
+            ],
+            "antonyms": [
+              "keeping it private"
+            ],
+            "examples": [
+              "The school has a strict rule against public displays of affection in the hallways.",
+              "My parents are big on public displays of affection, which embarrassed me as a teenager."
+            ],
+            "historicalEvolution": "An American phrase from the mid-20th century, popularized by high-school rules; the abbreviation PDA became widespread from the 1980s."
+          },
+          {
+            "term": "affectionate",
+            "chinese": "深情的；亲热的",
+            "ipa": "/əˈfɛkʃənət/",
+            "originalMeaning": "Readily showing fondness and warmth, through touch, words, or gestures; used for people, animals, and gestures.",
+            "synonyms": [
+              "loving",
+              "warm",
+              "tender",
+              "cuddly"
+            ],
+            "antonyms": [
+              "cold",
+              "aloof",
+              "distant"
+            ],
+            "examples": [
+              "He's not very affectionate in public, but he's sweet at home.",
+              "She gave her brother an affectionate punch on the arm."
+            ],
+            "historicalEvolution": "From 'affection' with the suffix -ate, recorded from the 1500s; its modern sense of openly loving became settled by the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈfɛk.ʃən/",
+          "fastIpa": "/əˈfɛkʃn̩/",
+          "carefulSpeakerGuide": "uh-FEK-shun: three syllables, stress on FEK. Start with a weak schwa, make a real f, and close the k before 'shun' without adding a vowel.",
+          "fastSpeechFeatures": [
+            "The k is unreleased before 'sh'.",
+            "'-tion' becomes syllabic n: /ʃn̩/.",
+            "In 'show affection' the w of 'show' links into the schwa: /ˈʃoʊwəˈfɛkʃn̩/."
+          ],
+          "intonationAndChunking": "In 'a SIGN of afFECtion' the main fall typically goes to FEK; in 'PUBlic disPLAYS of afFECtion' each content word gets a beat, falling on FEK.",
+          "keyDifference": "Stress FEK and do not insert a vowel between k and sh: uh-FEK-shun, not 'a-fe-ke-shun'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "affection",
+              "explanation": "Usually without 'a' ('She showed him affection'). Takes 'for' ('affection for her students'). The plural 'affections' is literary ('won her affections'). Do not confuse with 'affectation', which means a fake, showy manner."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an elderly man gently tucking a blanket around his wife's shoulders as she dozes in an armchair by a window, his hand resting tenderly on her shoulder; medium shot, soft late-afternoon light; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/əˈfɛkʃn̩/"
+      }
     },
-    "usageNotes": "谈个人关系时更常说形容词 monogamous：a monogamous relationship（排他性关系）；它的反面讨论里常出现 open relationship / polyamory，注意语境中立使用。"
-   }
-  },
-  {
-   "id": "06",
-   "word": "infatuation",
-   "chinese": "迷恋",
-   "ipa": "ɪnˌfætʃuˈeɪʃən",
-   "image": "vocab/relationships/06.webp",
-   "analysis": {
-    "sense": "An intense but short-lived passion or admiration for someone, stronger than reason and often not yet real love.",
-    "definition": "A powerful, obsessive feeling of attraction or admiration that is usually brief and not based on really knowing the person; the heady early stage people distinguish from mature love.",
-    "forms": [
-     "infatuations"
-    ],
-    "wordFamily": [
-     {
-      "word": "infatuated",
-      "pos": "adjective",
-      "chinese": "迷恋的；痴迷的"
-     },
-     {
-      "word": "infatuate",
-      "pos": "verb",
-      "chinese": "使迷恋；使痴迷"
-     }
-    ],
-    "synonyms": [
-     "crush",
-     "obsession",
-     "puppy love"
-    ],
-    "antonyms": [
-     "indifference",
-     "mature love"
-    ],
-    "confusables": [
-     "infatuated",
-     "infuriation"
-    ],
-    "examples": [
-     "His infatuation faded after a few months.",
-     "Teenage infatuation can feel like the end of the world."
-    ],
-    "history": "源自拉丁语 infatuare（使变愚蠢），由 in- 加 fatuus（愚蠢的）构成——词源本身就在提醒：infatuation 是『爱到犯傻』，热烈但不理智，与深思熟虑的 love 相对。",
-    "mnemonic": "infatuation 的词根是 fatuus『愚蠢』：迷恋就是热烈到犯傻，退烧之后才见真心。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Infatuation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都可用，语气带一点『不理性、短暂』的评判色彩，常与 love 对比使用。"
+    {
+      "id": "16",
+      "word": "attraction",
+      "chinese": "吸引力",
+      "ipa": "/əˈtrækʃn̩/",
+      "image": "vocab/relationships/16.webp",
+      "analysis": {
+        "translation": "吸引；吸引力",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — attraction is standard American English for the pull people feel toward someone, physically or emotionally, and also for something that draws visitors.",
+          "evidence": [
+            "Common dating phrases: 'physical attraction', 'mutual attraction', 'I just don't feel any attraction'.",
+            "Americans use 'be attracted to' for romantic interest much more than the noun in casual talk.",
+            "A separate everyday sense is a tourist site: 'the city's top attractions'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "attraction",
+            "chinese": "吸引；吸引力",
+            "ipa": "/əˈtrækʃən/",
+            "originalMeaning": "The feeling of being drawn to someone physically, emotionally, or intellectually; also a quality or thing that draws interest. Literally, the force that pulls objects toward each other.",
+            "synonyms": [
+              "chemistry",
+              "appeal",
+              "allure",
+              "pull"
+            ],
+            "antonyms": [
+              "repulsion",
+              "aversion",
+              "indifference"
+            ],
+            "examples": [
+              "There was an obvious attraction between them from the first day of class.",
+              "The free breakfast is a big part of the hotel's attraction."
+            ],
+            "historicalEvolution": "From Latin attractio, from attrahere 'to draw toward', from ad 'to' and trahere 'to pull'. It entered English in the 1400s for physical drawing or pulling, and later came to mean the pull of charm and romantic interest."
+          },
+          {
+            "term": "attracted to",
+            "chinese": "被……吸引",
+            "ipa": "/əˈtræktɪd tu/",
+            "originalMeaning": "Feeling romantic or sexual interest in someone; the most common way Americans talk about attraction in conversation.",
+            "synonyms": [
+              "drawn to",
+              "into (informal)",
+              "interested in"
+            ],
+            "antonyms": [
+              "turned off by",
+              "not into"
+            ],
+            "examples": [
+              "I like him as a friend, but I'm just not attracted to him.",
+              "She's always been attracted to people who make her laugh."
+            ],
+            "historicalEvolution": "The passive of the verb 'attract', which has had the sense of drawing someone's interest since the 1600s."
+          },
+          {
+            "term": "physical attraction",
+            "chinese": "生理吸引；外貌吸引",
+            "ipa": "/ˈfɪzɪkəl əˈtrækʃən/",
+            "originalMeaning": "Attraction based on someone's looks or body, as distinct from emotional or intellectual connection.",
+            "synonyms": [
+              "sexual attraction",
+              "chemistry"
+            ],
+            "antonyms": [
+              "emotional connection"
+            ],
+            "examples": [
+              "Physical attraction might start a relationship, but it won't keep one going.",
+              "They had plenty of physical attraction but nothing to talk about."
+            ],
+            "historicalEvolution": "A long-standing collocation, now common in American dating advice contrasting it with emotional or intellectual attraction."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈtræk.ʃən/",
+          "fastIpa": "/əˈtrækʃn̩/",
+          "carefulSpeakerGuide": "uh-TRAK-shun: three syllables, stress on TRAK. 'tr' is one cluster, often sounding like 'chr'. TRAK has the open a of 'cat'. Close the k before 'shun' without an extra vowel.",
+          "fastSpeechFeatures": [
+            "'tr' is affricated: /tʃr/, 'uh-CHRAK-shun'.",
+            "The k is unreleased before 'sh'.",
+            "'-tion' becomes syllabic n: /ʃn̩/."
+          ],
+          "intonationAndChunking": "In 'There was an inSTANT atTRACtion' the fall lands on TRAK; in 'I'm not atTRACted to him' the fall usually lands on TRAK as well.",
+          "keyDifference": "Keep 'tr' as one sound and the 'cat' vowel: uh-TRAK-shun."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable for the feeling; countable for a tourist site or appealing feature)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "attraction",
+              "explanation": "Uncountable for the feeling ('There's no attraction'), countable for a specific pull or place ('a strong attraction', 'tourist attractions'). Takes 'to' ('her attraction to him') and 'between'. Verb: attract; adjective: attractive; passive: be attracted to."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a man and woman across a crowded art gallery catching each other's eye and smiling, the other visitors softly blurred between them; medium-wide shot with shallow depth of field, natural gallery light; no text, letters, readable artwork labels, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/əˈtrækʃn̩/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，是两地情感话题里区分『迷恋』与『真爱』的标准词。",
-     "evidence": [
-      "美国情感专栏常用 infatuation vs. love 的对比框架",
-      "be infatuated with 是美国口语里说痴迷某人的固定搭配"
-     ]
+    {
+      "id": "17",
+      "word": "commitment",
+      "chinese": "承诺",
+      "ipa": "/kəˈmɪʔmənt/",
+      "image": "vocab/relationships/17.webp",
+      "analysis": {
+        "translation": "承诺；投入；忠诚",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — commitment is standard American English for the decision to stay dedicated to a partner and build a future together, and also for any firm pledge or obligation.",
+          "evidence": [
+            "Very common American relationship phrases: 'fear of commitment', 'commitment issues', 'not ready for a commitment'.",
+            "In general use: 'a commitment to quality', 'I have a prior commitment' (a polite way to decline).",
+            "Spelled with one t before -ment; 'committment' is a common misspelling."
+          ]
+        },
+        "terms": [
+          {
+            "term": "commitment",
+            "chinese": "承诺；投入",
+            "ipa": "/kəˈmɪtmənt/",
+            "originalMeaning": "A serious promise to devote yourself to a person, relationship, or cause; in relationships, the decision to stay faithful and build a future together. Neutral register.",
+            "synonyms": [
+              "dedication",
+              "devotion",
+              "pledge",
+              "loyalty"
+            ],
+            "antonyms": [
+              "ambivalence",
+              "indifference"
+            ],
+            "examples": [
+              "Moving in together felt like a big commitment for both of us.",
+              "Sorry, I can't make it Saturday; I have a prior commitment."
+            ],
+            "historicalEvolution": "Formed in the early 1600s from 'commit' and -ment; 'commit' comes from Latin committere 'to join, entrust'. Early senses included committing someone to prison; the sense of a pledge developed later, and the relationship sense is a 20th-century development."
+          },
+          {
+            "term": "fear of commitment",
+            "chinese": "恐惧承诺；恐婚",
+            "ipa": "/ˈfɪr əv kəˈmɪtmənt/",
+            "originalMeaning": "Reluctance or anxiety about settling into a serious, long-term relationship; also called 'commitment issues' or, informally, being 'commitment-phobic'.",
+            "synonyms": [
+              "commitment issues",
+              "commitment phobia"
+            ],
+            "antonyms": [
+              "readiness to settle down"
+            ],
+            "examples": [
+              "Her friends think his fear of commitment is why he never dates anyone longer than six months.",
+              "He finally admitted that his fear of commitment came from watching his parents' messy divorce."
+            ],
+            "historicalEvolution": "A phrase popularized by American self-help books in the 1980s, which also spread 'commitment-phobe'."
+          },
+          {
+            "term": "make a commitment",
+            "chinese": "做出承诺",
+            "ipa": "/ˈmeɪk ə kəˈmɪtmənt/",
+            "originalMeaning": "To promise firmly to do something or to stay devoted to someone.",
+            "synonyms": [
+              "pledge",
+              "commit",
+              "promise"
+            ],
+            "antonyms": [
+              "back out",
+              "keep your options open"
+            ],
+            "examples": [
+              "Adopting a dog means making a commitment for the next fifteen years.",
+              "The city made a commitment to plant ten thousand trees."
+            ],
+            "historicalEvolution": "A standard verb-noun collocation in modern English; the verb 'commit (to)' expresses the same idea more briefly."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kə.ˈmɪt.mənt/",
+          "fastIpa": "/kəˈmɪʔmənt/",
+          "carefulSpeakerGuide": "kuh-MIT-ment: three syllables, stress on MIT. The first syllable is a weak 'kuh', and MIT has the short i of 'sit'. The t before m is usually a glottal stop in natural speech.",
+          "fastSpeechFeatures": [
+            "The t before m becomes a glottal stop: /kəˈmɪʔmənt/.",
+            "'-ment' is weak: /mənt/.",
+            "Before a consonant, the final t may be unreleased."
+          ],
+          "intonationAndChunking": "In 'FEAR of comMITment' the fall lands on MIT; in 'a BIG comMITment' the stress usually lands on BIG and MIT.",
+          "keyDifference": "Stress MIT, weaken 'kuh' and '-ment', and use a glottal stop for the middle t rather than a full released t."
+        },
+        "grammar": {
+          "structure": "Noun (uncountable for dedication; countable for a specific promise or obligation)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "commitment",
+              "explanation": "Uncountable for dedication ('He lacks commitment'), countable for a specific promise or obligation ('family commitments'). Takes 'to' + noun or -ing: 'a commitment to exercising', not 'to exercise'. Verb: commit (to); adjective: committed."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young couple standing in the doorway of their first apartment, holding keys and a moving box between them, smiling at each other with quiet resolve; medium shot, warm natural hallway light; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/kəˈmɪʔmənt/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ɪn ˌfætʃ u ˈeɪ ʃən",
-     "fastIpa": "ɪnˌfætʃuˈeɪʃən",
-     "notes": "重音在第四音节 -a-；tchu 连读成 /tʃu/，不要逐字拆读。"
+    {
+      "id": "18",
+      "word": "partnership",
+      "chinese": "伴侣关系",
+      "ipa": "/ˈpɑrʔnɚʃɪp/",
+      "image": "vocab/relationships/18.webp",
+      "analysis": {
+        "translation": "伴侣关系；合伙关系",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — partnership is standard American English for a relationship of equals sharing responsibilities, used for couples, business, and organizations.",
+          "evidence": [
+            "In relationship talk Americans say 'marriage is a partnership' or 'a true partnership'.",
+            "'Domestic partnership' is a US legal status for unmarried couples in some states and employers.",
+            "Equally common in business: 'a law partnership', 'in partnership with'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "partnership",
+            "chinese": "伴侣关系；合伙关系",
+            "ipa": "/ˈpɑrtnɚˌʃɪp/",
+            "originalMeaning": "A relationship in which two or more people share responsibilities, decisions, and benefits as equals; in a romantic context, a committed relationship built on teamwork. Neutral register.",
+            "synonyms": [
+              "relationship",
+              "alliance",
+              "union",
+              "collaboration"
+            ],
+            "antonyms": [
+              "rivalry",
+              "separation"
+            ],
+            "examples": [
+              "Their marriage works because it's a real partnership; they split everything, including the boring stuff.",
+              "The two brothers ran the restaurant as a partnership for thirty years."
+            ],
+            "historicalEvolution": "Formed in the 1570s from 'partner' and -ship. 'Partner' itself is an alteration of Middle English parcener 'joint heir', influenced by 'part'."
+          },
+          {
+            "term": "domestic partnership",
+            "chinese": "同居伴侣关系；民事伴侣关系",
+            "ipa": "/dəˈmɛstɪk ˈpɑrtnɚˌʃɪp/",
+            "originalMeaning": "A legally or institutionally recognized relationship between two unmarried people who live together, giving some rights similar to marriage; a mainly American legal term.",
+            "synonyms": [
+              "civil union",
+              "registered partnership"
+            ],
+            "antonyms": [
+              "marriage"
+            ],
+            "examples": [
+              "They registered a domestic partnership so she could be on his health insurance.",
+              "Some employers still offer benefits for domestic partnerships."
+            ],
+            "historicalEvolution": "Emerged in American cities and companies in the 1980s, largely to give benefits to same-sex couples before same-sex marriage was legal nationwide."
+          },
+          {
+            "term": "in partnership with",
+            "chinese": "与……合作",
+            "ipa": "/ɪn ˈpɑrtnɚˌʃɪp wɪð/",
+            "originalMeaning": "Working together with another person or organization on equal or shared terms.",
+            "synonyms": [
+              "in collaboration with",
+              "together with",
+              "jointly with"
+            ],
+            "antonyms": [
+              "independently of",
+              "in competition with"
+            ],
+            "examples": [
+              "The museum created the exhibit in partnership with local schools.",
+              "She opened the bakery in partnership with her college roommate."
+            ],
+            "historicalEvolution": "A long-standing phrase from business usage, now common in American press releases and announcements."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpɑrt.nɚ.ˌʃɪp/",
+          "fastIpa": "/ˈpɑrʔnɚʃɪp/",
+          "carefulSpeakerGuide": "PART-ner-ship: three syllables, main stress on PART. Use the open 'ah' vowel with a full r, then an r-colored 'ner' and a short 'ship'.",
+          "fastSpeechFeatures": [
+            "The t before n is a glottal stop: /ˈpɑrʔnɚ/.",
+            "'ner' is a single r-colored weak vowel /ɚ/.",
+            "The final p is often unreleased."
+          ],
+          "intonationAndChunking": "In 'It's a real PARTnership' the fall lands on PART; in 'doMEStic PARTnership' both words are stressed, falling on PART.",
+          "keyDifference": "Pronounce both r sounds and use a glottal stop for the t, a brief catch in the throat before ner."
+        },
+        "grammar": {
+          "structure": "Noun (countable for a specific partnership; uncountable for the state)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "partnership",
+              "explanation": "Countable for a specific relationship or firm ('a business partnership'), uncountable for the state ('in partnership'). Takes 'with' and 'between' ('a partnership between the city and the university'). Related: partner (noun and verb, 'partner with')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a couple in their forties working side by side in their community garden, one holding a seedling while the other digs the hole, both focused and relaxed; medium-wide shot, bright natural morning light; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈpɑrʔnɚʃɪp/"
+      }
     },
-    "usageNotes": "最常用的是形容词结构 be infatuated with someone；infatuation 强调『短暂、不理智』，夸人关系稳定时别用它，用 love / devotion 才对。"
-   }
-  },
-  {
-   "id": "07",
-   "word": "empathy",
-   "chinese": "共情",
-   "ipa": "ˈɛmpəθi",
-   "image": "vocab/relationships/07.webp",
-   "analysis": {
-    "sense": "The ability to understand and share another person's feelings by imagining yourself in their place.",
-    "definition": "The capacity to sense what another person is feeling and respond with care; in relationships it is the skill of truly hearing a partner instead of just reacting.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "empathize",
-      "pos": "verb",
-      "chinese": "产生共情；理解他人的感受"
-     },
-     {
-      "word": "empathetic",
-      "pos": "adjective",
-      "chinese": "有同理心的；共情的"
-     }
-    ],
-    "synonyms": [
-     "compassion",
-     "understanding",
-     "sensitivity"
-    ],
-    "antonyms": [
-     "apathy",
-     "indifference",
-     "coldness"
-    ],
-    "confusables": [
-     "sympathy",
-     "apathy"
-    ],
-    "examples": [
-     "Empathy is what makes him such a good listener.",
-     "A little empathy goes a long way in a marriage."
-    ],
-    "history": "20 世纪初由心理学家仿希腊语 empatheia（感情投入，en『进入』加 pathos『感受、痛苦』）造出，用来翻译德语 Einfühlung『感同身受』——字面就是『走进对方的感受里』。",
-    "mnemonic": "empathy 是 en（进入）加 pathos（感受）：走进对方心里去感受，就是共情。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Empathy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "现代情感、心理与职场话题的高频词，语气积极正面，口语书面都自然。"
+    {
+      "id": "19",
+      "word": "courtship",
+      "chinese": "求爱",
+      "ipa": "/ˈkɔrʃɪp/",
+      "image": "vocab/relationships/19.webp",
+      "analysis": {
+        "translation": "求爱；求偶；追求期",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — courtship is understood and used in American English, but for modern human dating it sounds old-fashioned or formal; Americans normally say 'dating' and use courtship for earlier eras, formal traditions, or animal behavior.",
+          "evidence": [
+            "Common contexts: historical novels, religious communities that practice formal courtship, and nature documentaries ('courtship displays').",
+            "For ordinary modern romance, 'dating' or 'when we were dating' is the natural choice.",
+            "The verb 'court' ('He courted her for a year') is similarly dated, though still used in business: 'court investors'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "courtship",
+            "chinese": "求爱；求偶",
+            "ipa": "/ˈkɔrtʃɪp/",
+            "originalMeaning": "The period during which a couple develops a romantic relationship, traditionally with a view to marriage, or the behavior of trying to win someone's love; in animals, behavior that leads to mating. Somewhat old-fashioned for humans.",
+            "synonyms": [
+              "wooing",
+              "dating",
+              "romance",
+              "pursuit"
+            ],
+            "antonyms": [
+              "rejection",
+              "breakup"
+            ],
+            "examples": [
+              "My great-grandparents' courtship consisted mostly of letters and Sunday walks.",
+              "The documentary shows the elaborate courtship of birds of paradise."
+            ],
+            "historicalEvolution": "Formed in the late 1500s from 'court' and -ship, first meaning courtly behavior or the manners of a royal court. It soon came to mean paying romantic attention to someone, from the verb 'court' in the sense of seeking favor."
+          },
+          {
+            "term": "court",
+            "chinese": "追求；讨好",
+            "ipa": "/kɔrt/",
+            "originalMeaning": "As a verb, to try to win someone's love, traditionally with marriage in mind; in modern use more often to try to win someone's support or favor ('court voters'). Dated for romance.",
+            "synonyms": [
+              "woo",
+              "pursue",
+              "romance"
+            ],
+            "antonyms": [
+              "reject",
+              "spurn"
+            ],
+            "examples": [
+              "In the 1940s, my grandfather courted my grandmother by bringing flowers every Sunday.",
+              "Both campaigns are courting suburban voters this fall."
+            ],
+            "historicalEvolution": "The verb developed in the 1500s from the noun 'court', the household of a ruler where people sought favor, so to court was first to seek someone's favor and then to seek their love."
+          },
+          {
+            "term": "courtship display",
+            "chinese": "求偶炫耀；求偶表演",
+            "ipa": "/ˈkɔrtʃɪp dɪˌspleɪ/",
+            "originalMeaning": "A set of behaviors, such as dancing, singing, or showing off feathers, that an animal performs to attract a mate; a biology term.",
+            "synonyms": [
+              "mating display",
+              "courtship ritual"
+            ],
+            "antonyms": [
+              "threat display"
+            ],
+            "examples": [
+              "The male peacock's courtship display involves fanning his tail and shaking it.",
+              "Researchers filmed the courtship display of a rare spider."
+            ],
+            "historicalEvolution": "A 20th-century term from ethology, the scientific study of animal behavior."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkɔrt.ʃɪp/",
+          "fastIpa": "/ˈkɔrʃɪp/",
+          "carefulSpeakerGuide": "KORT-ship: two syllables, stress on the first. KORT has the vowel of 'four' with a full r. The t and 'sh' sit side by side and often blend.",
+          "fastSpeechFeatures": [
+            "The t is often absorbed into the following 'sh': /ˈkɔrʃɪp/, or blends as /tʃ/.",
+            "The second syllable is short and unstressed.",
+            "The final p is often unreleased."
+          ],
+          "intonationAndChunking": "In 'a long COURTship' the fall lands on KORT; in 'COURTship display' the compound stress falls on KORT.",
+          "keyDifference": "Keep the r in KORT and stress the first syllable; avoid 'co-ship' without the r."
+        },
+        "grammar": {
+          "structure": "Noun (countable for a particular courtship; uncountable for the practice)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "courtship",
+              "explanation": "Countable for a specific relationship ('a brief courtship'), uncountable for the practice ('courtship rituals', 'during courtship'). Related verb: court (regular: courted, courting); 'courting' is also an old-fashioned adjective ('a courting couple')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young man in a 1940s suit holding a bouquet of flowers at the front door of a modest house while a young woman in a vintage dress opens the door with a shy smile; medium shot, soft natural afternoon light; no text, letters, house numbers, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈkɔrʃɪp/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，是当代美国情感教育与关系话题的核心词。",
-     "evidence": [
-      "美国关系咨询里 empathy 是被反复强调的第一技能",
-      "have empathy for someone 是固定搭配"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈɛm pə θi",
-     "fastIpa": "ˈɛmpəθi",
-     "notes": "重音在第一音节；th 读清辅音 /θ/，舌尖轻触上齿。⚠️ 原帖 IPA 写作 ['empath] 漏掉了词尾的 /i/，本卡已订正。"
-    },
-    "usageNotes": "empathy 与 sympathy 的区别是美式情感话题的经典考点：sympathy 是站在外面同情，empathy 是走进去感同身受；关系里夸人多用 empathy。"
-   }
-  },
-  {
-   "id": "08",
-   "word": "compatibility",
-   "chinese": "契合度",
-   "ipa": "kəmˌpætəˈbɪləti",
-   "image": "vocab/relationships/08.webp",
-   "analysis": {
-    "sense": "How well two people fit together in values, habits, and lifestyle so that a relationship can work long-term.",
-    "definition": "The quality of being able to exist or work together without conflict; between partners, how well their personalities, values, and daily habits match.",
-    "forms": [
-     "compatibilities"
-    ],
-    "wordFamily": [
-     {
-      "word": "compatible",
-      "pos": "adjective",
-      "chinese": "契合的；兼容的"
-     },
-     {
-      "word": "compatibly",
-      "pos": "adverb",
-      "chinese": "和谐地；兼容地"
-     }
-    ],
-    "synonyms": [
-     "chemistry",
-     "harmony",
-     "fit"
-    ],
-    "antonyms": [
-     "incompatibility",
-     "conflict",
-     "mismatch"
-    ],
-    "confusables": [
-     "capability",
-     "compatibility"
-    ],
-    "examples": [
-     "Compatibility matters more than sparks in the long run.",
-     "They split up over a basic lack of compatibility."
-    ],
-    "history": "源自拉丁语 compati（共同承受），由 com-（一起）加 pati（忍受、经受）构成——字面是『能一起扛事』；先用于技术系统能否共存，后扩展到两个人能否长久相处。",
-    "mnemonic": "compatibility 的底子是『能一起扛』：价值观、习惯都扛得住，两个人就契合。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Compatibility' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面通用；技术语境指兼容性，关系语境指契合度，本卡按两性主题取关系义。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；关系义在美国婚恋讨论里是标准说法。",
-     "evidence": [
-      "美国婚恋文章里 long-term compatibility 是高频短语",
-      "形容词 compatible with 是固定搭配"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "kəm ˌpæt ə ˈbɪ lə ti",
-     "fastIpa": "kəmˌpætəˈbɪləti",
-     "notes": "重音在 -bil- 一节；一共六个音节，弱读音节多，别逐字重读。⚠️ 原帖 IPA 中段写作 paata 属排版混乱，本卡已按标准美式读法订正。"
-    },
-    "usageNotes": "⚠️ 原帖 gloss『兼容性』是技术味译法，关系语境里 compatibility 指两个人是否合得来，本卡卡面订正为『契合度』。谈伴侣时常与 chemistry 对照：chemistry 是火花，compatibility 是能不能过日子。"
-   }
-  },
-  {
-   "id": "09",
-   "word": "communication",
-   "chinese": "沟通",
-   "ipa": "kəˌmjunəˈkeɪʃən",
-   "image": "vocab/relationships/09.webp",
-   "analysis": {
-    "sense": "The exchange of thoughts and feelings between people; in a relationship, honestly talking and listening.",
-    "definition": "The act of sharing information, thoughts, and feelings with others; in relationships it means expressing needs clearly and listening without shutting down.",
-    "forms": [
-     "communications"
-    ],
-    "wordFamily": [
-     {
-      "word": "communicate",
-      "pos": "verb",
-      "chinese": "沟通；交流"
-     },
-     {
-      "word": "communicative",
-      "pos": "adjective",
-      "chinese": "善于沟通的；健谈的"
-     }
-    ],
-    "synonyms": [
-     "dialogue",
-     "conversation",
-     "openness"
-    ],
-    "antonyms": [
-     "silence",
-     "miscommunication",
-     "stonewalling"
-    ],
-    "confusables": [
-     "communion",
-     "communication"
-    ],
-    "examples": [
-     "Most of their fights come down to poor communication.",
-     "Open communication saved their marriage."
-    ],
-    "history": "源自拉丁语 communicare（分享、使共同），来自 communis（共同的）——communication 的本义是『把想法变成两个人共有的东西』，所以它从来不只是说话，还包括让对方真正收到。",
-    "mnemonic": "commun- 是『共同』：communication 就是把心里话变成两个人共同知道的事。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Communication' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "最基础的交流类词汇，任何语域都通用；关系话题里几乎必出现。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地关系建议里出现频率最高的词之一。",
-     "evidence": [
-      "美国关系咨询的名言 Communication is key 尽人皆知",
-      "形容词 communicative 在美式口语里指人健谈、愿意说"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "kə ˌmju nə ˈkeɪ ʃən",
-     "fastIpa": "kəˌmjunəˈkeɪʃən",
-     "notes": "重音在 -ca- 一节；开头 commu- 弱读，别读成『康缪』的重音。⚠️ 原帖 IPA 把中段误排为 nɪ，本卡已订正为 nə。"
-    },
-    "usageNotes": "关系语境里 communication 常指『好好说话、把需求说清楚』这整套能力；a communication breakdown 是『沟通破裂』的固定说法。"
-   }
-  },
-  {
-   "id": "10",
-   "word": "trust",
-   "chinese": "信任",
-   "ipa": "trʌst",
-   "image": "vocab/relationships/10.webp",
-   "analysis": {
-    "sense": "The firm belief that someone is honest and reliable and will not hurt or betray you.",
-    "definition": "Confidence in someone's honesty and reliability; as a verb, to believe someone will do what they promise and not betray you. In relationships it is the foundation everything else rests on.",
-    "forms": [
-     "trusts",
-     "trusted",
-     "trusting"
-    ],
-    "wordFamily": [
-     {
-      "word": "trustworthy",
-      "pos": "adjective",
-      "chinese": "值得信任的"
-     },
-     {
-      "word": "trusting",
-      "pos": "adjective",
-      "chinese": "容易信任他人的；轻信的"
-     },
-     {
-      "word": "distrust",
-      "pos": "noun",
-      "chinese": "不信任"
-     }
-    ],
-    "synonyms": [
-     "faith",
-     "confidence",
-     "reliance"
-    ],
-    "antonyms": [
-     "distrust",
-     "suspicion",
-     "betrayal"
-    ],
-    "confusables": [
-     "thrust",
-     "trust fund"
-    ],
-    "examples": [
-     "Trust takes years to build and seconds to break.",
-     "I trust him completely — he's never lied to me."
-    ],
-    "history": "源自古诺尔斯语 traust（信心、依靠），与 true（真实的）同源于印欧语词根『坚固』之义——trust 的底层画面是『像靠在一棵结实的树上一样靠着一个人』。",
-    "mnemonic": "trust 和 true 同根：你信的人，是你觉得『实』的人——靠得住，才敢靠。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Trust' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "名词动词都高频，语气朴素直接；是关系话题里最核心的词之一。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，美式口语里 trust me 是极高频的口头表达。",
-     "evidence": [
-      "美国人强调时说 Trust me 是日常口头禅",
-      "rebuild trust 是关系修复话题的固定说法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "trʌst",
-     "fastIpa": "trʌst",
-     "notes": "单音节；tr 连读时接近 /tʃr/ 的听感，但词典音仍写作 /trʌst/，u 读短音 /ʌ/。"
-    },
-    "usageNotes": "trust 既是名词也是动词：trust issues 指『信任障碍』，是美式口语高频说法；注意 trust fund 是『信托基金』，与情感无关，靠语境区分。"
-   }
-  },
-  {
-   "id": "11",
-   "word": "passion",
-   "chinese": "激情",
-   "ipa": "ˈpæʃən",
-   "image": "vocab/relationships/11.webp",
-   "analysis": {
-    "sense": "A very strong feeling of love, desire, or enthusiasm that drives you intensely.",
-    "definition": "An intense emotion — romantic desire and love in a relationship, or powerful enthusiasm for an activity or cause in everyday use.",
-    "forms": [
-     "passions"
-    ],
-    "wordFamily": [
-     {
-      "word": "passionate",
-      "pos": "adjective",
-      "chinese": "充满激情的；热烈的"
-     },
-     {
-      "word": "passionately",
-      "pos": "adverb",
-      "chinese": "热情地；热烈地"
-     }
-    ],
-    "synonyms": [
-     "desire",
-     "fire",
-     "intensity"
-    ],
-    "antonyms": [
-     "apathy",
-     "indifference"
-    ],
-    "confusables": [
-     "compassion",
-     "fashion"
-    ],
-    "examples": [
-     "The passion faded, but the friendship remained.",
-     "She has a real passion for photography."
-    ],
-    "history": "源自拉丁语 passio（承受、受难），来自 pati（忍受）——passion 最初指基督受难，后引申为『强烈到身不由己的情感』；它和 compassion（同情，com- 加 passion『一起承受』）是同根亲戚。",
-    "mnemonic": "passion 的老底子是『受难』：激情就是强烈到身不由己、甘愿承受的感情。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Passion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面通用；关系里指欲望与热烈的爱，日常还可指对事业爱好的热情。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；passion for something 是美国人谈爱好与职业热情的标准说法。",
-     "evidence": [
-      "美国求职与访谈里 What's your passion? 是经典问题",
-      "关系语境里 keep the passion alive 是固定表达"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈpæ ʃən",
-     "fastIpa": "ˈpæʃən",
-     "notes": "重音在第一音节；-sion 读 /ʃən/，不要读成独立的『申』重音。"
-    },
-    "usageNotes": "passion 有两大义项：关系里的『激情、欲望』和对事物的『热爱』（a passion for music）；原帖取前者，日常美式口语里后者出现频率同样很高。"
-   }
-  },
-  {
-   "id": "12",
-   "word": "love",
-   "chinese": "爱",
-   "ipa": "lʌv",
-   "image": "vocab/relationships/12.webp",
-   "analysis": {
-    "sense": "The deep, warm feeling of affection and attachment toward someone, and the word you say to express it.",
-    "definition": "A strong feeling of affection, care, and attachment for another person; as a verb, to feel that deep affection. It ranges from romantic love to family love to loving an activity.",
-    "forms": [
-     "loves",
-     "loved",
-     "loving"
-    ],
-    "wordFamily": [
-     {
-      "word": "lovely",
-      "pos": "adjective",
-      "chinese": "可爱的；美好的"
-     },
-     {
-      "word": "lover",
-      "pos": "noun",
-      "chinese": "情人；爱好者"
-     },
-     {
-      "word": "loving",
-      "pos": "adjective",
-      "chinese": "充满爱的；体贴的"
-     }
-    ],
-    "synonyms": [
-     "affection",
-     "devotion",
-     "adore"
-    ],
-    "antonyms": [
-     "hate",
-     "indifference"
-    ],
-    "confusables": [
-     "glove",
-     "live"
-    ],
-    "examples": [
-     "I love you — and I mean it more every year.",
-     "She's the love of my life."
-    ],
-    "history": "源自古英语 lufu（爱、喜爱），与德语 Liebe 同源，再上溯印欧语词根 leubh-『珍视、渴望』，和 believe（相信）里的 -lieve 也是远亲——爱与珍视从词源起就绑在一起。",
-    "mnemonic": "love 和 believe 是远亲：爱一个人，底层是珍视加相信——记住这条根，两个词一起记。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Love' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "人类情感最核心的词，任何语域都可用；美式口语里还弱化作『很喜欢』。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；美式口语里 love 还高频地表示对事物的强烈喜欢。",
-     "evidence": [
-      "美国人说 I love this song! 只是表示非常喜欢",
-      "fall in love 是两地共同的经典短语"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "lʌv",
-     "fastIpa": "lʌv",
-     "notes": "单音节；u 读 /ʌ/，词尾 v 要咬下唇发出来，别吞掉。"
-    },
-    "usageNotes": "love 的强度分层是美式口语常识：like < love < adore；对食物、歌曲说 love 只是『超喜欢』，对人说 I love you 则是正式表白，别混淆语境。"
-   }
-  },
-  {
-   "id": "13",
-   "word": "marriage",
-   "chinese": "婚姻",
-   "ipa": "ˈmærɪdʒ",
-   "image": "vocab/relationships/13.webp",
-   "analysis": {
-    "sense": "The legal and social union of two people as partners, and the state of being married.",
-    "definition": "The legally recognized relationship between two people who are married, and the institution or state of being a husband and wife or partners for life.",
-    "forms": [
-     "marriages"
-    ],
-    "wordFamily": [
-     {
-      "word": "marry",
-      "pos": "verb",
-      "chinese": "结婚；嫁；娶"
-     },
-     {
-      "word": "married",
-      "pos": "adjective",
-      "chinese": "已婚的"
-     },
-     {
-      "word": "marital",
-      "pos": "adjective",
-      "chinese": "婚姻的"
-     }
-    ],
-    "synonyms": [
-     "wedlock",
-     "union",
-     "matrimony"
-    ],
-    "antonyms": [
-     "divorce",
-     "separation",
-     "single life"
-    ],
-    "confusables": [
-     "carriage",
-     "mirage"
-    ],
-    "examples": [
-     "Their marriage has lasted forty years.",
-     "Marriage takes work from both sides."
-    ],
-    "history": "源自古法语 mariage，由 marier（结婚）加名词后缀 -age 构成，再上溯拉丁语 maritus（丈夫、配偶）——marriage 字面就是『成为配偶这件事』。",
-    "mnemonic": "marry 加 -age（事情、状态）：marriage 就是『结婚这件事』本身——后缀 -age 在这里表状态。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Marriage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "正式与日常都通用，是法律、社会与关系话题的标准词。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式发音带 r 音，与原帖的英式写法不同，本卡已按美式收录。",
-     "evidence": [
-      "美国人谈婚姻常用 a happy marriage / a strong marriage",
-      "marriage license 是美国结婚登记的官方文件名称"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈmæ rɪdʒ",
-     "fastIpa": "ˈmærɪdʒ",
-     "notes": "重音在第一音节；美式读法带 r 音 /mær-/。⚠️ 原帖 IPA ['meəridʒ] 是英式不带 r 的读法，本卡已按美式订正。"
-    },
-    "usageNotes": "marriage 指制度与状态，wedding 指婚礼仪式那一天，别混用：a wedding ceremony 是仪式，a happy marriage 是几十年的状态。"
-   }
-  },
-  {
-   "id": "14",
-   "word": "romance",
-   "chinese": "浪漫",
-   "ipa": "ˈroʊmæns",
-   "image": "vocab/relationships/14.webp",
-   "analysis": {
-    "sense": "The feeling of excitement and mystery around love, and a love affair or love story itself.",
-    "definition": "The feelings and behavior connected with love — excitement, tenderness, and gestures that keep love feeling special; also a love affair, or a novel or movie about love.",
-    "forms": [
-     "romances",
-     "romanced",
-     "romancing"
-    ],
-    "wordFamily": [
-     {
-      "word": "romantic",
-      "pos": "adjective",
-      "chinese": "浪漫的"
-     },
-     {
-      "word": "romantically",
-      "pos": "adverb",
-      "chinese": "浪漫地"
-     }
-    ],
-    "synonyms": [
-     "love affair",
-     "passion",
-     "courtship"
-    ],
-    "antonyms": [
-     "routine",
-     "platonic friendship"
-    ],
-    "confusables": [
-     "romance novel",
-     "romantic"
-    ],
-    "examples": [
-     "Their office romance turned into a marriage.",
-     "A little romance keeps a long relationship fresh."
-    ],
-    "history": "源自古法语 romanz，原指『用罗曼语（通俗拉丁语）写成的传奇故事』——中世纪骑士爱情传奇就是 romance，小说体裁与『浪漫』之义都由此而来，romance novel（言情小说）至今保留这层文学血统。",
-    "mnemonic": "romance 本是『骑士爱情传奇』的名字：浪漫一词天生带着故事感——像小说一样的心动。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Romance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "口语里指恋情与浪漫氛围都自然；形容词 romantic 的使用频率比名词更高。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；名词重音在第一音节是美式标准读法，原帖把重音标在第二音节，本卡已订正。",
-     "evidence": [
-      "美国人说 a summer romance 指一段夏日恋情",
-      "romantic comedy（rom-com）是美国电影分类的高频词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈroʊ mæns",
-     "fastIpa": "ˈroʊmæns",
-     "notes": "名词重音在第一音节 /ˈroʊmæns/；作动词『追求、渲染』时重音可后移。⚠️ 原帖 IPA [roʊ'mæns] 把名词重音标错，本卡已订正。"
-    },
-    "usageNotes": "romance 作名词可数时指『一段恋情』（a whirlwind romance 旋风式恋情）；夸氛围、举动时更常用形容词 romantic：a romantic dinner。"
-   }
-  },
-  {
-   "id": "15",
-   "word": "affection",
-   "chinese": "喜爱",
-   "ipa": "əˈfɛkʃən",
-   "image": "vocab/relationships/15.webp",
-   "analysis": {
-    "sense": "A gentle, warm feeling of liking and caring for someone, shown in kind words and small gestures.",
-    "definition": "A tender feeling of fondness and care toward someone; it is quieter and steadier than passion, and it shows in hugs, kind words, and everyday warmth.",
-    "forms": [
-     "affections"
-    ],
-    "wordFamily": [
-     {
-      "word": "affectionate",
-      "pos": "adjective",
-      "chinese": "充满爱意的；亲昵的"
-     },
-     {
-      "word": "affectionately",
-      "pos": "adverb",
-      "chinese": "亲切地；深情地"
-     }
-    ],
-    "synonyms": [
-     "fondness",
-     "tenderness",
-     "warmth"
-    ],
-    "antonyms": [
-     "coldness",
-     "dislike",
-     "hostility"
-    ],
-    "confusables": [
-     "affection",
-     "affectation"
-    ],
-    "examples": [
-     "She shows her affection with little notes in his lunchbox.",
-     "He has a deep affection for his grandmother."
-    ],
-    "history": "源自拉丁语 affectio（心境、好感），来自 afficere（影响、触动）——affection 的画面是『心里被对方触动后留下的温柔』，所以它天生比 passion 安静、比 liking 温暖。",
-    "mnemonic": "affection 是 affect（触动）留下的痕迹：心里被触动过，才有这份温柔的好感。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Affection' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "语气温柔稳重，书面口语都可用；夸亲昵举动时常用形容词 affectionate。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，是两地描述温和爱意的标准词。",
-     "evidence": [
-      "美国人用 public displays of affection（PDA）指公开秀恩爱",
-      "have affection for 是固定搭配"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ə ˈfɛk ʃən",
-     "fastIpa": "əˈfɛkʃən",
-     "notes": "重音在第二音节；开头弱读 /ə/，-tion 读 /ʃən/。"
-    },
-    "usageNotes": "原帖 gloss『喜爱』大方向正确，但 affection 比普通 liking 多一层温柔与亲近，更接近『爱意、柔情』；它通常不可与 passion 互换——affection 是细水长流的那一种。"
-   }
-  },
-  {
-   "id": "16",
-   "word": "attraction",
-   "chinese": "吸引力",
-   "ipa": "əˈtrækʃən",
-   "image": "vocab/relationships/16.webp",
-   "analysis": {
-    "sense": "The pull you feel toward someone that makes you want to be near them; also anything that draws interest.",
-    "definition": "A quality that makes someone or something appealing and draws others toward it; between people, the feeling of being drawn to someone physically, emotionally, or intellectually.",
-    "forms": [
-     "attractions"
-    ],
-    "wordFamily": [
-     {
-      "word": "attract",
-      "pos": "verb",
-      "chinese": "吸引"
-     },
-     {
-      "word": "attractive",
-      "pos": "adjective",
-      "chinese": "有吸引力的；迷人的"
-     }
-    ],
-    "synonyms": [
-     "appeal",
-     "chemistry",
-     "magnetism"
-    ],
-    "antonyms": [
-     "repulsion",
-     "aversion"
-    ],
-    "confusables": [
-     "traction",
-     "distraction"
-    ],
-    "examples": [
-     "The attraction was instant — they talked for five hours.",
-     "Mutual attraction is only the first step, though."
-    ],
-    "history": "源自拉丁语 attrahere（拉向自己），由 ad-（向）加 trahere（拉）构成，与 tractor（拖拉机）、trace 同根——attraction 字面就是一股『把人往这边拉』的力量。",
-    "mnemonic": "attraction 里藏着 tractor 的『拉』：吸引力就是一股看不见的拉力，把人往你这边拽。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Attraction' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面通用；指景点时是『名胜』，关系语境里指人与人之间的吸引力。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；feel an attraction to someone 是两地共同的说法。",
-     "evidence": [
-      "美国约会话题里 physical attraction / emotional attraction 是常用区分",
-      "tourist attraction 是它的另一个高频义项"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ə ˈtræk ʃən",
-     "fastIpa": "əˈtrækʃən",
-     "notes": "重音在第二音节；tr 在美式口语里听感接近 /tʃr/，词典音仍写作 /tr/。"
-    },
-    "usageNotes": "attraction 后接介词有讲究：attraction to someone（对某人的吸引），attraction between them（两人之间的吸引）；别和 attention（注意力）混写。"
-   }
-  },
-  {
-   "id": "17",
-   "word": "commitment",
-   "chinese": "承诺",
-   "ipa": "kəˈmɪtmənt",
-   "image": "vocab/relationships/17.webp",
-   "analysis": {
-    "sense": "A serious promise to stay dedicated to a person or relationship and to follow through over time.",
-    "definition": "A pledge or promise to devote yourself to something or someone; in relationships, the decision to stay, be faithful, and build a future together rather than keeping options open.",
-    "forms": [
-     "commitments"
-    ],
-    "wordFamily": [
-     {
-      "word": "commit",
-      "pos": "verb",
-      "chinese": "承诺；致力于"
-     },
-     {
-      "word": "committed",
-      "pos": "adjective",
-      "chinese": "坚定投入的；忠诚的"
-     }
-    ],
-    "synonyms": [
-     "dedication",
-     "loyalty",
-     "devotion"
-    ],
-    "antonyms": [
-     "avoidance",
-     "noncommitment",
-     "betrayal"
-    ],
-    "confusables": [
-     "commitment",
-     "comment"
-    ],
-    "examples": [
-     "He's not afraid of commitment — he proposed last spring.",
-     "A committed relationship takes honesty from both people."
-    ],
-    "history": "源自拉丁语 committere（交托、连结），由 com-（一起）加 mittere（送出）构成——commitment 字面是『把自己交托出去』，所以它比随口的 promise 更重：是把自己押进去的承诺。",
-    "mnemonic": "commit 是『把自己送出去』：commitment 不是嘴上说说，是把自己交托给这段关系。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Commitment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都常用；美式口语里 commitment issues（承诺恐惧）是非常高频的恋爱话题说法。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；fear of commitment 的讨论在美国约会文化里尤其常见。",
-     "evidence": [
-      "美国人说 He has commitment issues 指他怕确立认真关系",
-      "make a commitment 是固定搭配"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "kə ˈmɪt mənt",
-     "fastIpa": "kəˈmɪtmənt",
-     "notes": "重音在第二音节；双 t 只发一个 /t/ 音，别读成两个音节的停顿。"
-    },
-    "usageNotes": "commitment 在关系里特指『愿意定下来、排他且长期投入』；commitment issues / commitment-phobe（恐婚、怕承诺的人）是美式口语里调侃约会对象的常用说法。"
-   }
-  },
-  {
-   "id": "18",
-   "word": "partnership",
-   "chinese": "伴侣关系",
-   "ipa": "ˈpɑrtnɚʃɪp",
-   "image": "vocab/relationships/18.webp",
-   "analysis": {
-    "sense": "A relationship in which two people share life, decisions, and responsibilities as equals.",
-    "definition": "The state of being partners; in a romantic context, a committed relationship built on equality and teamwork, and in business, a company owned by partners.",
-    "forms": [
-     "partnerships"
-    ],
-    "wordFamily": [
-     {
-      "word": "partner",
-      "pos": "noun",
-      "chinese": "伴侣；合伙人"
-     },
-     {
-      "word": "partner",
-      "pos": "verb",
-      "chinese": "与……合作；结伴"
-     }
-    ],
-    "synonyms": [
-     "teamwork",
-     "union",
-     "collaboration"
-    ],
-    "antonyms": [
-     "domination",
-     "rivalry"
-    ],
-    "confusables": [
-     "partner"
-    ],
-    "examples": [
-     "A good marriage is a partnership, not a competition.",
-     "They treat their relationship as an equal partnership."
-    ],
-    "history": "partner 源自古法语 parçonier（分份的人），经中古英语演变，partnership 由 partner 加 -ship（状态）构成——核心画面是『两个人分担一份人生』，分担正是伴侣关系的关键词。",
-    "mnemonic": "partner 是『分份的人』：partnership 就是两个人把日子分成两份、一起扛的状态。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Partnership' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "关系语境里强调平等与协作，语气现代、平权；商业语境里是『合伙制』的正式术语。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；用 partnership 描述伴侣关系是当代美国很常见的说法。",
-     "evidence": [
-      "美国人介绍对象时常用 my partner 一词，不限婚姻状态",
-      "equal partnership 是关系建议里的高频短语"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈpɑrt nɚ ʃɪp",
-     "fastIpa": "ˈpɑrtnɚʃɪp",
-     "notes": "重音在第一音节；美式读法带 r 音，-ner 读儿化的 /nɚ/。⚠️ 原帖 IPA 排版混乱且无 r 音标示，本卡已按美式订正。"
-    },
-    "usageNotes": "⚠️ 原帖 gloss『伙伴关系』偏商业；在两性语境里 partnership 指平等分担的伴侣关系，本卡卡面订正为『伴侣关系』。partner 如今是美国人称呼对象最中性的词，不预设性别与婚姻状态。同词在《商务沟通》主题里是商务义『合伙关系』，靠语境区分。"
-   }
-  },
-  {
-   "id": "19",
-   "word": "courtship",
-   "chinese": "求爱",
-   "ipa": "ˈkɔrtʃɪp",
-   "image": "vocab/relationships/19.webp",
-   "analysis": {
-    "sense": "The period when two people develop a romantic relationship before marriage, or the behavior of trying to win someone's love.",
-    "definition": "The traditional process of pursuing and wooing someone with the intention of marriage; today it sounds somewhat old-fashioned and is mostly used for earlier eras, formal dating cultures, or animal mating behavior.",
-    "forms": [
-     "courtships"
-    ],
-    "wordFamily": [
-     {
-      "word": "court",
-      "pos": "verb",
-      "chinese": "求爱；追求"
-     },
-     {
-      "word": "courting",
-      "pos": "adjective",
-      "chinese": "求爱中的"
-     }
-    ],
-    "synonyms": [
-     "wooing",
-     "dating",
-     "pursuit"
-    ],
-    "antonyms": [
-     "indifference",
-     "rejection"
-    ],
-    "confusables": [
-     "court",
-     "courtesy"
-    ],
-    "examples": [
-     "Their courtship lasted two years before he proposed.",
-     "In that era, courtship followed strict rules."
-    ],
-    "history": "源自 court（宫廷）：中世纪骑士在宫廷里按礼仪追求贵妇人，courtship 就是『按宫廷礼数追求爱情』；它和 courtesy（礼貌）同根，所以这个词天生带着正式、守礼的旧时代气息。",
-    "mnemonic": "courtship 出自 court（宫廷）：像宫廷骑士一样守着礼数追求对方——正式，所以略显老派。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Courtship' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "语气正式且略带古典色彩；现代美国人日常约会几乎不用它，多见于历史、文学与动物行为描写。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用但都偏书面、偏旧式；它不是英式专有词，只是现代口语里被 dating 取代。",
-     "evidence": [
-      "美国历史与文学作品里 courtship 是标准用词",
-      "动物纪录片里 courtship behavior 指求偶行为"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈkɔrt ʃɪp",
-     "fastIpa": "ˈkɔrtʃɪp",
-     "notes": "重音在第一音节；美式读法带 r 音 /kɔrt-/，-ship 轻读。"
-    },
-    "usageNotes": "现代美式口语说约会用 dating，不用 courtship；courtship 适合描述旧时代、保守文化里的正式追求，或带幽默感地调侃『老派求爱』。原帖 gloss『求爱』准确。"
-   }
-  },
-  {
-   "id": "20",
-   "word": "dating",
-   "chinese": "约会",
-   "ipa": "ˈdeɪtɪŋ",
-   "image": "vocab/relationships/20.webp",
-   "analysis": {
-    "sense": "The stage of meeting someone romantically — going on dates to see whether a relationship will develop.",
-    "definition": "The activity of going out with someone in a romantic way, usually before a committed relationship; also the period when two people are seeing each other romantically.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "date",
-      "pos": "noun",
-      "chinese": "约会；约会对象"
-     },
-     {
-      "word": "date",
-      "pos": "verb",
-      "chinese": "与……约会"
-     }
-    ],
-    "synonyms": [
-     "seeing someone",
-     "going out",
-     "courtship"
-    ],
-    "antonyms": [
-     "being single",
-     "breakup"
-    ],
-    "confusables": [
-     "dating",
-     "data"
-    ],
-    "examples": [
-     "They've been dating for six months.",
-     "Dating in a big city can be exhausting."
-    ],
-    "history": "date（日期）源自拉丁语 data（给出的日子），约会义来自『约好某个日子见面』：先有约定的日子，才有 date 这个人——dating 就是『一次次约着见面』的那段时期。",
-    "mnemonic": "date 先是『约好的日子』：日子约上了，人也就约上了——dating 就是那段互相考察期。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about relationships showing the English word 'Dating' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "现代美式约会话题的核心词，语气日常随意；dating app 是当代生活的高频搭配。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "现代『约会文化』义是美式英语的典型用法：dating apps、dating scene 等说法都从美国流行文化扩散开来。",
-     "evidence": [
-      "美国人说 We're dating 表示正在恋爱考察期",
-      "dating app / online dating 是美国日常高频词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈdeɪ tɪŋ",
-     "fastIpa": "ˈdeɪtɪŋ",
-     "notes": "重音在第一音节；美式口语里 t 常弱化成闪音，听感接近 day-ding，但词典音标仍写作 /ˈdeɪtɪŋ/。⚠️ 原帖 IPA ['detim] 把尾音误写为 m，本卡已订正。"
-    },
-    "usageNotes": "dating 的阶段感要分清：going on dates（在约会）→ dating exclusively（排他约会）→ in a relationship（正式在一起）；美式口语里 Are you dating anyone? 是问『你有对象吗』的自然说法。"
-   }
-  }
- ]
+    {
+      "id": "20",
+      "word": "dating",
+      "chinese": "约会",
+      "ipa": "/ˈdeɪɾɪŋ/",
+      "image": "vocab/relationships/20.webp",
+      "analysis": {
+        "translation": "约会；谈恋爱",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — dating is the everyday American word for going out with someone romantically, and the concept itself is strongly associated with American culture; it is now used worldwide.",
+          "evidence": [
+            "The romantic sense of 'date' arose in American English around 1900.",
+            "Everyday American phrases include 'Are you two dating?', 'online dating', 'dating app', and 'back in the dating scene'.",
+            "In American usage 'dating' can mean early casual meetings or an established couple ('They've been dating for two years')."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dating",
+            "chinese": "约会；谈恋爱",
+            "ipa": "/ˈdeɪtɪŋ/",
+            "originalMeaning": "The activity of going out with someone romantically to see whether a relationship will develop; also the period when two people are seeing each other as a couple. Neutral, everyday register.",
+            "synonyms": [
+              "going out",
+              "seeing someone",
+              "courtship",
+              "romance"
+            ],
+            "antonyms": [
+              "being single",
+              "breaking up"
+            ],
+            "examples": [
+              "Dating in your forties is a lot different from dating in college.",
+              "Wait, are you two dating? Since when?"
+            ],
+            "historicalEvolution": "From 'date' in the sense of an appointment, which ultimately comes from Latin data 'given', used at the head of letters with the time and place. The sense of a romantic appointment arose in American English around 1900, and the verb 'to date someone' and the noun 'dating' followed in the early 20th century."
+          },
+          {
+            "term": "online dating",
+            "chinese": "网恋；网络交友",
+            "ipa": "/ˌɑnˈlaɪn ˈdeɪtɪŋ/",
+            "originalMeaning": "Finding and meeting romantic partners through websites or apps; now one of the most common ways American couples meet.",
+            "synonyms": [
+              "internet dating",
+              "app dating"
+            ],
+            "antonyms": [
+              "meeting in person"
+            ],
+            "examples": [
+              "After her divorce, her friends talked her into trying online dating.",
+              "Online dating makes it easy to meet people, but hard to find someone serious."
+            ],
+            "historicalEvolution": "Coined in the 1990s with the first dating websites, and boosted by smartphone dating apps in the 2010s."
+          },
+          {
+            "term": "dating app",
+            "chinese": "约会软件；交友软件",
+            "ipa": "/ˈdeɪtɪŋ ˌæp/",
+            "originalMeaning": "A smartphone application for finding romantic or sexual partners, typically by viewing profiles and matching with people who are mutually interested.",
+            "synonyms": [
+              "dating site",
+              "matchmaking app"
+            ],
+            "antonyms": [
+              "blind date"
+            ],
+            "examples": [
+              "They met on a dating app and had their first date at a taco truck.",
+              "He deleted every dating app after he met someone at a friend's wedding."
+            ],
+            "historicalEvolution": "A 2010s compound that spread with the rise of smartphone apps; 'app' is short for 'application'."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdeɪ.tɪŋ/",
+          "fastIpa": "/ˈdeɪɾɪŋ/",
+          "carefulSpeakerGuide": "DAY-ting: two syllables, stress on DAY. Use the full 'ay' diphthong. In natural American speech the t becomes a flap, a quick d-like tap: 'DAY-ding'. End with 'ng', not 'n' plus g.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: /ˈdeɪɾɪŋ/.",
+            "Casual speech often reduces '-ing' to /ɪn/: 'datin''.",
+            "In 'dating app' the ng links into the vowel: /ˈdeɪɾɪŋæp/."
+          ],
+          "intonationAndChunking": "In 'Are you two DATing?' the question rises on DAY; in 'ONline DATing' both words are stressed, with the fall on DAY; in 'DATing app' the compound stress falls on DAY.",
+          "keyDifference": "Flap the t, DAY-ding, to sound natural; a hard released t sounds stiff or British."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (gerund of the verb date)",
+          "points": [
+            {
+              "label": "Gerund",
+              "excerpt": "dating",
+              "explanation": "The -ing form of the regular verb 'date' used as an uncountable noun ('Dating is exhausting'). The verb takes a direct object with no preposition: 'She's dating a musician', not 'dating with'. Related: date (a romantic meeting or the person), go on a date, go out (with)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a man and woman in their late twenties on a first date at an outdoor taco truck, standing at a small high table laughing as they share food under string lights; medium shot, warm evening light; no text, letters, menus, signs, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈdeɪɾɪŋ/"
+      }
+    }
+  ]
 }

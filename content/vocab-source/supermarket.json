@@ -12,949 +12,1678 @@
       "id": "01",
       "word": "self-checkout",
       "chinese": "自助结账",
-      "ipa": "ˌsɛlf ˈtʃɛkˌaʊt",
+      "ipa": "/ˌsɛlfˈtʃɛkaʊt/",
       "image": "vocab/supermarket/01.webp",
       "analysis": {
-        "sense": "A checkout where shoppers scan and pay for their own items at a machine, without a cashier.",
-        "definition": "Self-checkout is the area in a store where customers scan, bag, and pay for their purchases themselves at automated registers.",
-        "examples": [
-          "The self-checkout line moves faster for a few items.",
-          "She scanned her groceries at self-checkout."
-        ],
-        "forms": [
-          "self-checkouts"
-        ],
-        "wordFamily": [
-          {
-            "word": "checkout",
-            "pos": "noun",
-            "chinese": "结账台；结账"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "self-checkout 是 self（自己）加 checkout（结账）的透明组合，20 世纪 90 年代自助收银机普及后在美国零售业定型。",
-        "mnemonic": "self（自己）+ checkout（结账）：自己扫码自己付，就是自助结账。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'self-checkout' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国超市日常词，self-checkout lane 指自助结账通道。"
-        },
+        "translation": "自助结账；自助收银台",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国超市自助区标 Self-Checkout，英式也常用 self-checkout 或 self-service checkout。",
+          "status": "american",
+          "explanation": "Yes — 'self-checkout' is the standard American word for the machines where you scan and pay yourself, used by stores, news reports, and shoppers alike.",
           "evidence": [
-            "美国超市入口指示牌写 Self-Checkout",
-            "英式超市同样设 self-checkout 区"
+            "Overhead signs at Walmart, Target, and Kroger read 'Self-Checkout'.",
+            "Americans say 'I'll just use the self-checkout' or 'go through self-checkout', often without an article.",
+            "British shops call the same thing 'self-service tills' or 'self-checkouts'; 'till' is not used in American stores.",
+            "Neutral register; fine in speech, news, and business writing."
           ]
         },
+        "terms": [
+          {
+            "term": "self-checkout",
+            "chinese": "自助结账；自助收银台",
+            "ipa": "/ˌsɛlf ˈtʃɛkˌaʊt/",
+            "originalMeaning": "A checkout area where customers scan, bag, and pay for their own purchases at automated machines instead of going through a cashier; also the system itself.",
+            "synonyms": [
+              "self-service checkout",
+              "self-checkout lane",
+              "self-scan"
+            ],
+            "antonyms": [
+              "staffed checkout",
+              "full-service lane"
+            ],
+            "examples": [
+              "I only had three things, so I went through self-checkout instead of waiting in line.",
+              "The library added a self-checkout kiosk, so you can borrow books without talking to anyone."
+            ],
+            "historicalEvolution": "Formed from 'self-' (by oneself) and 'checkout'. Automated self-checkout machines were tested in American supermarkets in the late 1980s and early 1990s and became widespread in the 2000s, bringing the word into everyday use."
+          },
+          {
+            "term": "self-checkout lane",
+            "chinese": "自助结账通道",
+            "ipa": "/ˌsɛlf ˈtʃɛkˌaʊt ˌleɪn/",
+            "originalMeaning": "The row or area of a store set aside for self-checkout machines; 'lane' is the usual American word for a checkout row.",
+            "synonyms": [
+              "self-checkout",
+              "self-checkout area"
+            ],
+            "antonyms": [
+              "cashier lane",
+              "staffed lane"
+            ],
+            "examples": [
+              "The self-checkout lanes were packed, so I just waited for a cashier.",
+              "An employee stands near the self-checkout lanes to help when a machine freezes."
+            ],
+            "historicalEvolution": "'Lane' for a checkout row comes from mid-20th-century American supermarkets, where registers were laid out like traffic lanes; 'self-checkout lane' followed once the machines arrived."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌsɛlf ˈtʃɛk ˌaʊt",
-          "fastIpa": "ˌsɛlf ˈtʃɛkˌaʊt",
-          "notes": "主重音在 checkout 的 check 上，self 和 out 带次重音；check 的 /tʃ/ 要读清。"
+          "slowIpa": "/ˌsɛlf.ˈtʃɛk.ˌaʊt/",
+          "fastIpa": "/ˌsɛlfˈtʃɛkaʊt/",
+          "carefulSpeakerGuide": "Three syllables: self-CHECK-out, main stress on CHECK, lighter stress on self. Keep the dark l in 'self' and the f before ch; end 'out' with a short, unreleased t.",
+          "fastSpeechFeatures": [
+            "The k links straight into 'out': 'check-out' sounds like 'che-kout'.",
+            "The final t is usually unreleased or a glottal stop: /ˈtʃɛkaʊʔ/.",
+            "The l in 'self' is dark, with the tongue back, not a clear Chinese l."
+          ],
+          "intonationAndChunking": "'I'll use the self-CHECKout' with the fall on CHECK. In 'the self-CHECKout lane' the stress stays on CHECK and 'lane' is lighter.",
+          "keyDifference": "Don't drop the l and f in 'self' or add a vowel after them; say 'selfCHECK', not 'se-fu-check'."
         },
-        "usageNotes": "海报标音 [self 'tʃekaʊt] 方向对，本卡按词组重音写 ˌsɛlf ˈtʃɛkˌaʊt。件数少走 self-checkout，件数多或买酒类通常要走人工通道。"
+        "grammar": {
+          "structure": "Noun (countable or used without an article for the system); also attributive",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "self-checkout",
+              "explanation": "Plural 'self-checkouts'. Often used without an article for the service ('use self-checkout', 'go through self-checkout') and as a modifier ('self-checkout machine', 'self-checkout lane'). Written with a hyphen; the verb phrase is 'check out yourself', never 'self-check out'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man scans a carton of eggs at a supermarket self-checkout machine, bagging area beside him, a row of similar machines behind; medium shot from the side, bright even store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌsɛlfˈtʃɛkaʊt/"
       }
     },
     {
       "id": "02",
       "word": "supermarket",
       "chinese": "超市",
-      "ipa": "ˈsupɚˌmɑrkɪt",
+      "ipa": "/ˈsupɚˌmɑrkɪt/",
       "image": "vocab/supermarket/02.webp",
       "analysis": {
-        "sense": "A large store that sells food and household goods, where shoppers serve themselves from shelves.",
-        "definition": "A supermarket is a large self-service store selling groceries, produce, meat, dairy, and household supplies, organized in aisles.",
-        "examples": [
-          "We do our weekly shopping at the supermarket.",
-          "The supermarket closes at eleven."
-        ],
-        "forms": [
-          "supermarkets"
-        ],
-        "wordFamily": [
-          {
-            "word": "market",
-            "pos": "noun",
-            "chinese": "市场"
-          }
-        ],
-        "synonyms": [
-          "grocery store"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "supermarket 是 super（超级）加 market（市场），20 世纪 30 年代在美国随自助式大卖场兴起而流行，字面就是『超级市场』。",
-        "mnemonic": "super（超级）+ market（市场）：放大版的市场，就是超市。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'supermarket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词；美国口语里 grocery store 和 supermarket 常互换，前者更口语。"
-        },
+        "translation": "超市",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常更常说 grocery store，supermarket 偏正式或指大型卖场，英式 supermarket 是日常首选。",
+          "explanation": "Yes — Americans know and use 'supermarket', but in everyday talk they more often call it the 'grocery store' or just 'the store'.",
           "evidence": [
-            "美国连锁超市自称 supermarket",
-            "英式日常就说 go to the supermarket"
+            "'I need to run to the grocery store' is more typical American speech than 'the supermarket'.",
+            "'Supermarket' is common in news, business writing, and phrases like 'supermarket chain' and 'supermarket tabloid'.",
+            "British speakers use 'supermarket' as the default everyday word.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "supermarket",
+            "chinese": "超市",
+            "ipa": "/ˈsupɚˌmɑrkɪt/",
+            "originalMeaning": "A large self-service store selling food, drinks, and household goods, arranged in aisles, where shoppers pick items themselves and pay at checkout.",
+            "synonyms": [
+              "grocery store",
+              "grocery",
+              "market"
+            ],
+            "antonyms": [
+              "corner store",
+              "convenience store"
+            ],
+            "examples": [
+              "The supermarket near my apartment stays open until midnight.",
+              "She works the night shift stocking shelves at a supermarket."
+            ],
+            "historicalEvolution": "From 'super-' (above, larger) and 'market'. The word appeared in the United States in the 1930s for the large self-service food stores that replaced counter-service grocers, and spread worldwide after World War II."
+          },
+          {
+            "term": "supermarket chain",
+            "chinese": "连锁超市",
+            "ipa": "/ˈsupɚˌmɑrkɪt ˌtʃeɪn/",
+            "originalMeaning": "A company that owns and runs many supermarkets under one name.",
+            "synonyms": [
+              "grocery chain",
+              "grocer"
+            ],
+            "antonyms": [
+              "independent grocer"
+            ],
+            "examples": [
+              "The supermarket chain is closing a dozen stores in the Midwest.",
+              "Most supermarket chains now offer curbside pickup."
+            ],
+            "historicalEvolution": "'Chain' for a group of stores under one owner dates from early 20th-century America ('chain store'); 'supermarket chain' followed as supermarkets took over grocery retail."
+          },
+          {
+            "term": "supermarket tabloid",
+            "chinese": "超市小报",
+            "ipa": "/ˈsupɚˌmɑrkɪt ˈtæbˌlɔɪd/",
+            "originalMeaning": "A sensational celebrity-gossip paper sold on racks by supermarket checkouts; an American term, often used dismissively.",
+            "synonyms": [
+              "tabloid",
+              "gossip rag"
+            ],
+            "antonyms": [
+              "newspaper of record"
+            ],
+            "examples": [
+              "The story sounded like something out of a supermarket tabloid.",
+              "While we waited in line, my mom read the supermarket tabloid headlines out loud."
+            ],
+            "historicalEvolution": "Weekly gossip papers such as the National Enquirer moved onto American checkout racks in the 1960s and 1970s, giving rise to the phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsu pɚ ˌmɑr kɪt",
-          "fastIpa": "ˈsupɚˌmɑrkɪt",
-          "notes": "主重音在首音节 su-，market 的 mar 带次重音；第二音节弱读带卷舌 /pɚ/。"
+          "slowIpa": "/ˈsu.pɚ.ˌmɑr.kɪt/",
+          "fastIpa": "/ˈsupɚˌmɑrkɪt/",
+          "carefulSpeakerGuide": "Four syllables: SOO-per-mar-kit, main stress on SOO, lighter stress on MAR. 'Super' has an r-colored schwa, not 'soo-pah'; 'market' has a full American r.",
+          "fastSpeechFeatures": [
+            "The two r-colored vowels run together smoothly: 'super-mar' /ˈsupɚˌmɑr/.",
+            "The final t is often unreleased: /ˈsupɚˌmɑrkɪʔ/.",
+            "Not 'syoo-per': American English has no y sound after s here."
+          ],
+          "intonationAndChunking": "'I'm going to the SUpermarket' with the fall on SU. In 'a SUpermarket chain' the stress stays on SU.",
+          "keyDifference": "Put the main stress on SU and pronounce both r's: SOO-per-mar-kit, not su-PER-mar-KET."
         },
-        "usageNotes": "海报标音 ['su:pərmɑ:rkɪt] 把元音写成长音，本卡按美式写 ˈsupɚˌmɑrkɪt。在美国跟朋友说去买菜，常说 I'm going to the grocery store。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "supermarket",
+              "explanation": "Plural 'supermarkets'. Used with 'the' for one's usual store ('go to the supermarket') and 'at' or 'in' for location ('at the supermarket'). Also attributive: 'supermarket shelves', 'supermarket prices'. One word, never 'super market'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a long supermarket aisle with stocked shelves of cereal boxes on both sides, a woman pushing a cart away from the camera; wide shot at eye level, bright overhead fluorescent light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsupɚˌmɑrkɪt/"
       }
     },
     {
       "id": "03",
       "word": "cart",
       "chinese": "购物车",
-      "ipa": "kɑrt",
+      "ipa": "/kɑrʔ/",
       "image": "vocab/supermarket/03.webp",
       "analysis": {
-        "sense": "A large wheeled basket shoppers push around a supermarket to carry their groceries.",
-        "definition": "A cart, short for shopping cart, is the big wire basket on wheels that shoppers push through a supermarket and load with groceries.",
-        "examples": [
-          "Grab a cart — we're buying a lot today.",
-          "He left his cart in the parking lot."
-        ],
-        "forms": [
-          "carts"
-        ],
-        "wordFamily": [
-          {
-            "word": "shopping cart",
-            "pos": "noun",
-            "chinese": "购物车"
-          },
-          {
-            "word": "cart",
-            "pos": "verb",
-            "chinese": "用车运送"
-          }
-        ],
-        "synonyms": [
-          "shopping cart"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "card"
-        ],
-        "history": "cart 来自古诺尔斯语 kartr『两轮车』，中世纪指运货的车；超市购物车是 20 世纪 30 年代在美国发明的，cart 就顺势成了它的简称。",
-        "mnemonic": "cart 本是『运货的车』：超市里推着运菜的，就是购物车。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'cart' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国超市日常词，口头几乎都简称 cart，完整说法 shopping cart。"
-        },
+        "translation": "购物车",
         "americanEnglish": {
           "status": "american",
-          "explanation": "购物车义的 cart 是美式说法；英式超市里叫 trolley，美国人说的 trolley 是有轨电车。",
+          "explanation": "Yes — 'cart' or 'shopping cart' is the American word; British English says 'trolley' or 'shopping trolley'.",
           "evidence": [
-            "美国超市门口标 Carts，推车就叫 cart",
-            "英式对应词是 trolley"
+            "American stores have 'cart return' corrals in the parking lot; British car parks have trolley bays.",
+            "Online stores use 'Add to cart', which grew out of the American term.",
+            "Americans would not understand 'trolley' as a shopping cart; to them a trolley is a streetcar.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "cart",
+            "chinese": "购物车；推车",
+            "ipa": "/kɑrt/",
+            "originalMeaning": "A large wire or plastic basket on four wheels that shoppers push through a store to carry what they plan to buy; short for 'shopping cart'.",
+            "synonyms": [
+              "shopping cart",
+              "grocery cart",
+              "buggy"
+            ],
+            "antonyms": [
+              "basket",
+              "handbasket"
+            ],
+            "examples": [
+              "Grab a cart; we're buying for the whole week.",
+              "Someone left a cart in the middle of the parking lot and it rolled into my car."
+            ],
+            "historicalEvolution": "From Old Norse 'kartr', a wagon, borrowed into Middle English for a two-wheeled vehicle pulled by an animal. The folding shopping cart was invented in Oklahoma in 1937, and 'cart' became the American name for it."
+          },
+          {
+            "term": "shopping cart",
+            "chinese": "购物车",
+            "ipa": "/ˈʃɑpɪŋ ˌkɑrt/",
+            "originalMeaning": "The full name for a store's wheeled basket; online, the list of items a customer has chosen to buy.",
+            "synonyms": [
+              "cart",
+              "grocery cart",
+              "trolley"
+            ],
+            "antonyms": [
+              "handbasket"
+            ],
+            "examples": [
+              "The kids took turns riding in the shopping cart.",
+              "I had forty dollars of stuff in my online shopping cart and then forgot about it."
+            ],
+            "historicalEvolution": "Recorded from the late 1930s in the United States; the online sense dates from the e-commerce boom of the mid-1990s."
+          },
+          {
+            "term": "put the cart before the horse",
+            "chinese": "本末倒置",
+            "ipa": "/ˈpʊt ðə ˈkɑrt bɪˌfɔr ðə ˈhɔrs/",
+            "originalMeaning": "To do things in the wrong order, dealing with a later step before the one it depends on; literally, harnessing a cart in front of the horse that pulls it.",
+            "synonyms": [
+              "get ahead of yourself",
+              "jump the gun"
+            ],
+            "antonyms": [
+              "first things first"
+            ],
+            "examples": [
+              "Planning the launch party before the product works is putting the cart before the horse.",
+              "Don't put the cart before the horse; get the job offer before you start apartment hunting."
+            ],
+            "historicalEvolution": "The image goes back to ancient Greek and Latin proverbs and appears in English from the 1500s; here 'cart' keeps its original sense of a horse-drawn wagon."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kɑrt",
-          "fastIpa": "kɑrt",
-          "notes": "单音节，元音 /ɑr/ 带卷舌，词尾 t 轻收。"
+          "slowIpa": "/kɑrt/",
+          "fastIpa": "/kɑrʔ/",
+          "carefulSpeakerGuide": "One syllable: KART. Open 'ah' vowel followed by a full American r, then a clear final t. Don't make it 'kaht' or add a vowel at the end.",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop or unreleased: 'grab a cart' /ˌɡræb ə ˈkɑrʔ/.",
+            "Before a vowel the t flaps: 'cart is full' /ˈkɑrɾɪz ˈfʊl/."
+          ],
+          "intonationAndChunking": "'Grab a CART' with the fall on CART. In 'SHOPping cart', a compound, the stress moves to SHOP.",
+          "keyDifference": "Keep the r: 'cart' rhymes with 'heart', and it must not sound like 'cat' or 'cot'."
         },
-        "usageNotes": "海报标音 [kɑ:rt] 把元音写成长音，本卡按美式写 kɑrt。⚠️ 在美国超市推的车叫 cart，不要说 trolley——那会被理解成有轨电车。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cart",
+              "explanation": "Plural 'carts'. Usual verbs: 'push', 'grab', 'load', 'return' a cart. Prepositions: 'in the cart', 'put it in your cart'. Also a verb, 'cart something off/away' (haul it away), unrelated to shopping."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a father pushes a half-full shopping cart through a supermarket produce section while his toddler sits in the cart's child seat; medium shot from the front, bright natural store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kɑrʔ/"
       }
     },
     {
       "id": "04",
       "word": "checkout",
       "chinese": "结账台",
-      "ipa": "ˈtʃɛkˌaʊt",
+      "ipa": "/ˈtʃɛkaʊʔ/",
       "image": "vocab/supermarket/04.webp",
       "analysis": {
-        "sense": "The place in a store where you pay for your shopping; also the act of paying.",
-        "definition": "Checkout is the counter or lane where a cashier scans your items and you pay, and by extension the process of paying itself.",
-        "examples": [
-          "There was a long line at checkout.",
-          "Checkout took only a minute."
-        ],
-        "forms": [
-          "checkouts"
-        ],
-        "wordFamily": [
-          {
-            "word": "check out",
-            "pos": "verb phrase",
-            "chinese": "结账；查看"
-          },
-          {
-            "word": "checkout lane",
-            "pos": "noun",
-            "chinese": "结账通道"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "checkout 来自短语 check out『核对后离开』，20 世纪在零售业名词化，指『核对商品、付款离开』的那一站。",
-        "mnemonic": "check out 是『核对完走人』：核对付款的那一站就是结账台。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'checkout' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市和网购都高频；网购结账页也叫 checkout。"
-        },
+        "translation": "收银台；结账",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市结账通道标 Checkout，网购结账按钮同样写 Checkout。",
+          "explanation": "Yes — 'checkout' is the everyday American word for the place where you pay and for the paying step itself, in stores and online.",
           "evidence": [
-            "美国超市通道上方挂 Checkout 牌",
-            "英式超市同样用 checkout"
+            "Americans 'wait in the checkout line' (British: 'queue at the till').",
+            "Websites have a 'Checkout' button and talk about 'checkout' as the payment step.",
+            "Hotels use 'checkout' for leaving: 'Checkout is at 11.'",
+            "Shared with British English; the noun is one word, the verb is 'check out'."
           ]
         },
+        "terms": [
+          {
+            "term": "checkout",
+            "chinese": "收银台；结账",
+            "ipa": "/ˈtʃɛkˌaʊt/",
+            "originalMeaning": "The counter or lane in a store where purchases are scanned and paid for; also the act or stage of paying, in a store or online.",
+            "synonyms": [
+              "register",
+              "checkout counter",
+              "checkout lane"
+            ],
+            "antonyms": [
+              "entrance"
+            ],
+            "examples": [
+              "There was only one checkout open, so the line went all the way back to the frozen foods.",
+              "The site crashed right at checkout and I lost my order."
+            ],
+            "historicalEvolution": "A noun made from the phrasal verb 'check out', first used in American English in the early 20th century for leaving a hotel; the store sense came with self-service supermarkets in the 1930s and 1940s."
+          },
+          {
+            "term": "checkout line",
+            "chinese": "结账队伍",
+            "ipa": "/ˈtʃɛkˌaʊt ˌlaɪn/",
+            "originalMeaning": "The line of customers waiting to pay at a checkout; American usage, where British English says 'queue'.",
+            "synonyms": [
+              "line",
+              "checkout lane"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I ran into my old teacher in the checkout line.",
+              "Stores put candy by the checkout line so kids beg for it."
+            ],
+            "historicalEvolution": "Combines 'checkout' with 'line', the standard American word for people waiting one behind another; recorded from the mid-20th century."
+          },
+          {
+            "term": "check out",
+            "chinese": "结账；付款离开",
+            "ipa": "/ˌtʃɛk ˈaʊt/",
+            "originalMeaning": "Phrasal verb: to pay for your items at a store or online, or to pay and leave a hotel; informally also 'to look at something'.",
+            "synonyms": [
+              "pay",
+              "ring up"
+            ],
+            "antonyms": [
+              "check in"
+            ],
+            "examples": [
+              "I'm going to check out now before the line gets long.",
+              "We have to check out of the hotel by noon."
+            ],
+            "historicalEvolution": "From 'check' (to mark off on a list) plus 'out'; recorded in American English from the late 1800s for leaving a hotel after settling the bill."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɛk ˌaʊt",
-          "fastIpa": "ˈtʃɛkˌaʊt",
-          "notes": "重音在 check，out 带次重音；双元音 /aʊ/ 要滑开。"
+          "slowIpa": "/ˈtʃɛk.ˌaʊt/",
+          "fastIpa": "/ˈtʃɛkaʊʔ/",
+          "carefulSpeakerGuide": "Two syllables: CHECK-out, stress on CHECK. Short e as in 'bed'. Contrast the noun CHECKout with the verb check OUT.",
+          "fastSpeechFeatures": [
+            "The k links into 'out': /ˈtʃɛkaʊt/, with no pause between.",
+            "The final t is usually a glottal stop or unreleased.",
+            "In 'checkout line' the final t is not released before l: /ˈtʃɛkaʊʔ ˌlaɪn/."
+          ],
+          "intonationAndChunking": "Noun: 'at the CHECKout' with the fall on CHECK. Verb: 'I'm ready to check OUT' with the fall on OUT.",
+          "keyDifference": "Stress tells noun from verb: CHECKout (the place) versus check OUT (the action)."
         },
-        "usageNotes": "海报标音 ['tʃekaʊt] 方向对，本卡按词组重音写 ˈtʃɛkˌaʊt。排队结账说 in line at checkout；人工通道与 self-checkout 相对。"
+        "grammar": {
+          "structure": "Noun (countable for the place, uncountable for the process)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "checkout",
+              "explanation": "Plural 'checkouts' for the counters ('Only two checkouts were open'). Without an article for the step ('at checkout', 'proceed to checkout'). Written as one word; the verb is two words, 'check out', and a common error is writing 'check out' for the noun or 'checkout' for the verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cashier scans groceries on a conveyor belt at a supermarket checkout while a woman unloads her cart and two people wait behind her; medium wide shot from the end of the lane, bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɛkaʊʔ/"
       }
     },
     {
       "id": "05",
       "word": "price tag",
       "chinese": "价格标签",
-      "ipa": "ˈpraɪs ˌtæɡ",
+      "ipa": "/ˈpraɪsˌtæɡ/",
       "image": "vocab/supermarket/05.webp",
       "analysis": {
-        "sense": "A small label attached to an item showing how much it costs.",
-        "definition": "A price tag is the small label on a product or shelf that shows its price, often with a barcode for scanning.",
-        "examples": [
-          "Check the price tag before you put it in the cart.",
-          "The price tag says three ninety-nine."
-        ],
-        "forms": [
-          "price tags"
-        ],
-        "wordFamily": [
-          {
-            "word": "price",
-            "pos": "noun",
-            "chinese": "价格"
-          },
-          {
-            "word": "tag",
-            "pos": "noun",
-            "chinese": "标签；吊牌"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "price 来自拉丁语 pretium『价值、价钱』，tag 是『小标签』的老词；price tag 就是『标价的小牌』，零售业的透明组合。",
-        "mnemonic": "price（价钱）+ tag（小牌）：写着价钱的小牌就是价格标签。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'price tag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物日常词；货架边标价的也常叫 shelf tag。"
-        },
+        "translation": "价格标签；价签",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商店 price tag 是固定说法，英式同样用 price tag。",
+          "explanation": "Yes — 'price tag' is the normal American word for the label showing an item's price, and it is also common in news for the cost of anything big.",
           "evidence": [
-            "美国服装吊牌就是 price tag",
-            "英式商店同样用 price tag"
+            "Shoppers say 'There's no price tag on this' or 'Check the price tag.'",
+            "News reports speak of 'a $2 billion price tag' for a project.",
+            "Supermarket shelf labels are also called 'price tags' or 'shelf tags'; 'price sticker' is used for stuck-on labels.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "price tag",
+            "chinese": "价格标签；价签",
+            "ipa": "/ˈpraɪs ˌtæɡ/",
+            "originalMeaning": "A small label attached to a product or its shelf showing how much it costs.",
+            "synonyms": [
+              "price label",
+              "price sticker",
+              "shelf tag"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I flipped over the price tag and put the jacket right back.",
+              "Cut the price tag off before you wrap the gift."
+            ],
+            "historicalEvolution": "From 'price' and 'tag', a small attached label; recorded from the late 19th century in the United States as fixed prices replaced haggling in stores."
+          },
+          {
+            "term": "a hefty price tag",
+            "chinese": "高昂的价格",
+            "ipa": "/ə ˈhɛfti ˈpraɪs ˌtæɡ/",
+            "originalMeaning": "A high cost; 'price tag' used figuratively for the total cost of a purchase, project, or decision.",
+            "synonyms": [
+              "a steep price",
+              "a high cost"
+            ],
+            "antonyms": [
+              "a bargain",
+              "a low price"
+            ],
+            "examples": [
+              "The new stadium comes with a hefty price tag for taxpayers.",
+              "Those noise-canceling headphones are great, but they carry a hefty price tag."
+            ],
+            "historicalEvolution": "The figurative use of 'price tag' for the cost of a policy or project spread in American journalism in the mid-20th century; 'hefty' (heavy) is its most common partner."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpraɪs ˌtæɡ",
-          "fastIpa": "ˈpraɪs ˌtæɡ",
-          "notes": "主重音在 price，tag 带次重音；price 双元音 /aɪ/ 要滑开，tag 元音 /æ/ 张大嘴。"
+          "slowIpa": "/ˈpraɪs.ˌtæɡ/",
+          "fastIpa": "/ˈpraɪsˌtæɡ/",
+          "carefulSpeakerGuide": "Two words, stress on PRICE: PRICE-tag. 'Price' ends in a clear s, not z. 'Tag' has the open 'a' of 'cat' and ends in a voiced g.",
+          "fastSpeechFeatures": [
+            "The s of 'price' runs straight into the t of 'tag' with no vowel between.",
+            "The final g is often unreleased but still voiced, keeping the vowel slightly longer than in 'tack'."
+          ],
+          "intonationAndChunking": "'Check the PRICE tag' with the fall on PRICE. In 'a HEFty PRICE tag' both HEF and PRICE are strong, and 'tag' stays light.",
+          "keyDifference": "Stress PRICE, not tag, and end with g, not k: 'tag', not 'tack'."
         },
-        "usageNotes": "海报标音 [praɪs tæɡ] 方向对，本卡按词组重音写 ˈpraɪs ˌtæɡ。看价说 check the price tag；货架标价与商品吊牌都可这样叫。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "price tag",
+              "explanation": "Written as two words; plural 'price tags'. Stress on the first word, as in most noun compounds. Figuratively it takes 'carry', 'come with', or 'have' and an amount: 'a project with a $10 million price tag'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's hand turning over a small blank paper price tag hanging by a string from a sweater sleeve in a store; shallow depth of field, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpraɪsˌtæɡ/"
       }
     },
     {
       "id": "06",
       "word": "cashier",
       "chinese": "收银员",
-      "ipa": "kæˈʃɪr",
+      "ipa": "/kəˈʃɪr/",
       "image": "vocab/supermarket/06.webp",
       "analysis": {
-        "sense": "The person at a store checkout who scans items and takes payment.",
-        "definition": "A cashier is the employee who operates the register at checkout, scanning purchases, taking payment, and giving change or receipts.",
-        "examples": [
-          "The cashier asked if I wanted a bag.",
-          "She works as a cashier on weekends."
-        ],
-        "forms": [
-          "cashiers"
-        ],
-        "wordFamily": [
-          {
-            "word": "cash",
-            "pos": "noun",
-            "chinese": "现金"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "cashier 来自法语 caissier『管钱箱的人』（caisse『钱箱』），16 世纪进入英语，指专门经手现金的人，后来固定为收银员。",
-        "mnemonic": "cash（现金）加职业后缀：经手现金的人就是收银员。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'cashier' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市、餐厅日常词；自助结账普及后人工通道的才是 cashier。"
-        },
+        "translation": "收银员",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市人工通道的员工就叫 cashier，英式同样用 cashier。",
+          "explanation": "Yes — 'cashier' is the standard American word for the store employee who rings up your purchases and takes payment.",
           "evidence": [
-            "美国超市招聘广告招 cashiers",
-            "英式同样用 cashier 指收银员"
+            "American job listings say 'cashier' for grocery and retail register work.",
+            "Shoppers say 'The cashier double-charged me.'",
+            "British English also uses 'checkout operator' or 'checkout assistant'; Americans use 'cashier' or, informally, 'checker'.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "cashier",
+            "chinese": "收银员",
+            "ipa": "/kæˈʃɪr/",
+            "originalMeaning": "A person whose job is to take payments from customers, especially at a store register, scanning items and giving change and receipts.",
+            "synonyms": [
+              "checker",
+              "clerk",
+              "teller"
+            ],
+            "antonyms": [
+              "customer"
+            ],
+            "examples": [
+              "The cashier asked if I wanted my receipt in the bag.",
+              "My first job was as a cashier at a pharmacy."
+            ],
+            "historicalEvolution": "From French 'caissier', from 'caisse' (cash box), borrowed into English in the late 1500s for an officer in charge of a bank's or firm's money; the store-register sense became common in the 20th century."
+          },
+          {
+            "term": "cashier's check",
+            "chinese": "银行本票",
+            "ipa": "/kæˈʃɪrz ˌtʃɛk/",
+            "originalMeaning": "A check guaranteed by a bank and drawn on the bank's own funds, often required for large payments such as a security deposit or a car; American term and spelling.",
+            "synonyms": [
+              "bank check",
+              "certified check"
+            ],
+            "antonyms": [
+              "personal check"
+            ],
+            "examples": [
+              "The landlord wanted the deposit as a cashier's check, not a personal check.",
+              "Bring a cashier's check to the closing."
+            ],
+            "historicalEvolution": "Named for the bank officer, the 'cashier', who signed such checks; in use in the United States since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kæ ˈʃɪr",
-          "fastIpa": "kæˈʃɪr",
-          "notes": "重音在第二音节 -shier，读 /ʃɪr/ 带卷舌；首音节 /kæ/ 张大嘴，不要读成 cash 的重音位置。"
+          "slowIpa": "/kæ.ˈʃɪr/",
+          "fastIpa": "/kəˈʃɪr/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: ka-SHEER. The second syllable is 'sh' plus the vowel of 'ear', ending in a full r.",
+          "fastSpeechFeatures": [
+            "The first vowel often reduces to schwa: /kəˈʃɪr/.",
+            "The final r is fully pronounced; don't end with 'shee-uh'."
+          ],
+          "intonationAndChunking": "'Ask the caSHIER' with the fall on SHIER. In 'a caSHIER's check' the stress stays on SHIER and 'check' is lighter.",
+          "keyDifference": "Stress the second syllable: ka-SHEER, not KA-shee-er."
         },
-        "usageNotes": "海报标音 [kæ'ʃɪr] 与美式一致。结账时 cashier 常问 Paper or plastic? 和 Did you find everything okay?，听懂这两句就够用。"
+        "grammar": {
+          "structure": "Countable noun (person)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cashier",
+              "explanation": "Plural 'cashiers'. Typical patterns: 'work as a cashier', 'pay the cashier', 'the cashier at register 4'. Related words: 'cash' (money; also the verb 'cash a check'), 'cash register'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling supermarket cashier in a store apron hands a receipt across the counter to a customer, register and bagged groceries between them; medium shot from the customer side, warm store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəˈʃɪr/"
       }
     },
     {
       "id": "07",
       "word": "produce",
       "chinese": "农产品",
-      "ipa": "ˈproʊˌdus",
+      "ipa": "/ˈproʊdus/",
       "image": "vocab/supermarket/07.webp",
       "analysis": {
-        "sense": "Fresh fruits and vegetables sold in a supermarket.",
-        "definition": "Produce is fresh farm food — fruits and vegetables — sold in the produce section of a supermarket, usually by weight or by the piece.",
-        "examples": [
-          "The produce section is by the entrance.",
-          "Buy the produce last so it stays fresh."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "produce",
-            "pos": "verb",
-            "chinese": "生产；出产"
-          },
-          {
-            "word": "produce section",
-            "pos": "noun",
-            "chinese": "生鲜蔬果区"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "produce 来自拉丁语 producere『带出来、产出』；动词义 15 世纪进入英语，名词义『农产品』（土地产出的东西）17 世纪末定型；作名词时重音前移，和动词区分。",
-        "mnemonic": "produce 是『土地产出的东西』：蔬果区卖的就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'produce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市日常词，produce section（蔬果区）是美国超市固定分区名。"
-        },
+        "translation": "农产品；新鲜蔬果",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国超市蔬果区上方大字标 Produce，英式同样用 produce 指农产品。",
+          "status": "american",
+          "explanation": "Yes — 'produce' is the standard American word for fresh fruits and vegetables in a store; British speakers more often say 'fruit and veg'.",
           "evidence": [
-            "美国超市分区牌 Produce",
-            "英式市场同样用 produce"
+            "Every American supermarket has a 'produce section' or 'produce aisle'.",
+            "Recalls and health news speak of 'fresh produce'.",
+            "Store jobs include 'produce clerk' or 'produce manager'.",
+            "British supermarkets use 'fruit and vegetables' on signs; 'produce' there sounds more formal or agricultural."
           ]
         },
+        "terms": [
+          {
+            "term": "produce",
+            "chinese": "农产品；新鲜蔬果",
+            "ipa": "/ˈproʊdus/",
+            "originalMeaning": "Fresh fruits and vegetables, and sometimes herbs, sold as food; in American stores, the section where they are sold.",
+            "synonyms": [
+              "fruits and vegetables",
+              "fresh fruit and vegetables",
+              "greens"
+            ],
+            "antonyms": [
+              "packaged food",
+              "processed food"
+            ],
+            "examples": [
+              "The produce here is always fresher than at the big chain store.",
+              "Wash all produce before you eat it, even if it says it's organic."
+            ],
+            "historicalEvolution": "From the verb 'produce' (Latin 'producere', to bring forth). The noun meant anything produced from the late 1600s; the narrower American sense of fresh farm crops became established in the 19th and 20th centuries."
+          },
+          {
+            "term": "produce section",
+            "chinese": "蔬果区",
+            "ipa": "/ˈproʊdus ˌsɛkʃən/",
+            "originalMeaning": "The part of a supermarket where fresh fruits and vegetables are displayed; also called the 'produce aisle' or 'produce department'.",
+            "synonyms": [
+              "produce aisle",
+              "produce department"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The misters in the produce section came on and sprayed my arm.",
+              "Meet me by the bananas in the produce section."
+            ],
+            "historicalEvolution": "Follows the layout of mid-20th-century American supermarkets, which grouped goods into named departments."
+          },
+          {
+            "term": "fresh produce",
+            "chinese": "新鲜蔬果",
+            "ipa": "/ˈfrɛʃ ˈproʊdus/",
+            "originalMeaning": "Fruits and vegetables that are raw and not frozen, canned, or processed.",
+            "synonyms": [
+              "fresh fruits and vegetables"
+            ],
+            "antonyms": [
+              "canned goods",
+              "frozen vegetables"
+            ],
+            "examples": [
+              "Food banks are trying to give out more fresh produce, not just canned goods.",
+              "Fresh produce prices jump every winter."
+            ],
+            "historicalEvolution": "A common pairing since produce began to be shipped long distances by refrigerated rail and truck in early 20th-century America."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈproʊ ˌdus",
-          "fastIpa": "ˈproʊˌdus",
-          "notes": "名词重音在首音节，第二个音节带次重音读 /dus/；不要按动词的后重音读。"
+          "slowIpa": "/ˈproʊ.dus/",
+          "fastIpa": "/ˈproʊdus/",
+          "carefulSpeakerGuide": "Noun: PRO-doos, stress on the first syllable, with the 'oh' diphthong. The verb is pro-DOOS, stress on the second. Many Americans also say PRAH-doos for the noun.",
+          "fastSpeechFeatures": [
+            "The final s stays voiceless: /ˈproʊdus/, not 'proh-dooz'.",
+            "In 'produce section' the s of 'produce' blends into the s of 'section'."
+          ],
+          "intonationAndChunking": "'in the PROduce section' with the fall on PRO. Compare the verb: 'They proDUCE a lot of corn.'",
+          "keyDifference": "Stress the first syllable for the food (PRO-duce); stressing the second makes it the verb."
         },
-        "usageNotes": "⚠️ 海报标音 ['proʊdu:s] 把词尾写成长音，本卡按美式写 ˈproʊˌdus。注意 produce 作动词『生产』重音在后（prəˈdus），作名词『农产品』重音在前，靠重音分义。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "produce",
+              "explanation": "No plural and no 'a': say 'fresh produce' or 'a piece of produce', never 'a produce' or 'produces'. Takes a singular verb ('The produce is fresh'). Stress shift marks the part of speech: noun PROduce, verb proDUCE; related nouns 'product' and 'production'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman picks a bell pepper from a supermarket produce section piled with colorful fruits and vegetables, misters glistening on leafy greens; medium shot at eye level, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈproʊdus/"
       }
     },
     {
       "id": "08",
       "word": "plastic bag",
       "chinese": "塑料袋",
-      "ipa": "ˈplæstɪk ˌbæɡ",
+      "ipa": "/ˌplæstɪk ˈbæɡ/",
       "image": "vocab/supermarket/08.webp",
       "analysis": {
-        "sense": "A thin bag made of plastic, used to carry groceries or other purchases.",
-        "definition": "A plastic bag is a lightweight bag made of thin plastic film, handed out at stores to carry purchases.",
-        "examples": [
-          "The groceries were packed in a plastic bag.",
-          "Do you need a plastic bag, or did you bring your own?"
-        ],
-        "forms": [
-          "plastic bags"
-        ],
-        "wordFamily": [
-          {
-            "word": "plastic",
-            "pos": "noun/adjective",
-            "chinese": "塑料；塑料的"
-          },
-          {
-            "word": "bag",
-            "pos": "noun",
-            "chinese": "袋子"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "plastic 来自希腊语 plastikos『可塑的』，20 世纪指可塑的合成材料；bag 是古诺尔斯语老词。plastic bag 是塑料袋普及后才有的透明组合说法。",
-        "mnemonic": "plastic（塑料）+ bag（袋子）：塑料做的袋子，一目了然。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'plastic bag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市和商店日常词；美国不少城市对塑料袋收费或禁用，结账常被问要不要袋子。"
-        },
+        "translation": "塑料袋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市结账固定问 Paper or plastic?（纸袋还是塑料袋）。",
+          "explanation": "Yes — 'plastic bag' is the normal American term; cashiers often shorten it to 'plastic', as in 'Paper or plastic?'",
           "evidence": [
-            "美国超市结账问 Paper or plastic?",
-            "英式同样用 plastic bag"
+            "News and laws refer to 'plastic bag bans' and 'plastic bag fees' in states such as California and New York.",
+            "The grocery-store question 'Paper or plastic?' is a well-known American phrase.",
+            "Americans rarely say 'carrier bag', the British term.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "plastic bag",
+            "chinese": "塑料袋",
+            "ipa": "/ˌplæstɪk ˈbæɡ/",
+            "originalMeaning": "A thin, lightweight bag made of plastic film, given out by stores to carry purchases or used for storing and throwing things away.",
+            "synonyms": [
+              "grocery bag",
+              "shopping bag",
+              "carrier bag"
+            ],
+            "antonyms": [
+              "paper bag",
+              "reusable bag"
+            ],
+            "examples": [
+              "We keep a drawer full of plastic bags to line the small trash cans.",
+              "The city now charges ten cents for every plastic bag at checkout."
+            ],
+            "historicalEvolution": "Polyethylene shopping bags were developed in the 1960s and reached American supermarkets in the late 1970s and 1980s, gradually replacing paper bags."
+          },
+          {
+            "term": "paper or plastic",
+            "chinese": "要纸袋还是塑料袋",
+            "ipa": "/ˈpeɪpɚ ɚ ˈplæstɪk/",
+            "originalMeaning": "The question an American cashier or bagger asks to find out which kind of bag a customer wants.",
+            "synonyms": [
+              "what kind of bag"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bagger asked, 'Paper or plastic?', and I held up my tote bag.",
+              "Nobody asks 'paper or plastic' anymore in states that banned plastic bags."
+            ],
+            "historicalEvolution": "Became a stock phrase in the 1980s, when American supermarkets offered both kinds of bags; it is now sometimes used jokingly for any trivial choice."
+          },
+          {
+            "term": "reusable bag",
+            "chinese": "可重复使用的购物袋；环保袋",
+            "ipa": "/riˈjuzəbəl ˈbæɡ/",
+            "originalMeaning": "A sturdy bag of cloth or thick plastic meant to be used for many shopping trips instead of single-use plastic bags.",
+            "synonyms": [
+              "tote bag",
+              "shopping bag"
+            ],
+            "antonyms": [
+              "single-use bag",
+              "plastic bag"
+            ],
+            "examples": [
+              "I always forget my reusable bags in the trunk.",
+              "The store gives a five-cent credit for each reusable bag you bring."
+            ],
+            "historicalEvolution": "The term spread in the 2000s and 2010s with campaigns and laws against single-use plastic bags."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈplæs tɪk ˌbæɡ",
-          "fastIpa": "ˈplæstɪk ˌbæɡ",
-          "notes": "主重音在 plastic 首音节，bag 带次重音；plastic 第二音节弱读 /tɪk/。"
+          "slowIpa": "/ˌplæs.tɪk.ˈbæɡ/",
+          "fastIpa": "/ˌplæstɪk ˈbæɡ/",
+          "carefulSpeakerGuide": "PLAS-tik BAG, with the main stress on BAG. Both words use the open 'a' of 'cat'. Keep the s and t together in 'plastic' without an extra vowel.",
+          "fastSpeechFeatures": [
+            "The k of 'plastic' is often unreleased before b: /ˌplæstɪk̚ ˈbæɡ/.",
+            "In 'paper or plastic', 'or' reduces to /ɚ/: /ˈpeɪpɚ ɚ ˈplæstɪk/."
+          ],
+          "intonationAndChunking": "'a plastic BAG' with the fall on BAG. In 'PAper or PLAStic?' the voice rises on PAper and falls on PLAStic.",
+          "keyDifference": "Say 'plastic' with two syllables, PLAS-tik, not 'pu-la-si-tik'."
         },
-        "usageNotes": "海报标音 ['plæstɪk bæɡ] 方向对，本卡按词组重音写 ˈplæstɪk ˌbæɡ。结账时收银员常问 Paper or plastic?，自带购物袋可以说 I brought my own bag。"
+        "grammar": {
+          "structure": "Adjective + countable noun (fixed phrase)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "plastic bag",
+              "explanation": "Plural 'plastic bags'. 'Plastic' is a noun used as a modifier (material), so it is not compared. In speech 'plastic' alone can stand for 'a plastic bag' ('Paper or plastic?'). As a separate noun, 'plastic' is uncountable ('made of plastic') and also slang for credit cards ('pay with plastic')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cashier places groceries into a white plastic bag hanging on a rack at a supermarket checkout, a customer's hand reaching for another full bag; close medium shot, bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌplæstɪk ˈbæɡ/"
       }
     },
     {
       "id": "09",
       "word": "dairy",
       "chinese": "乳制品",
-      "ipa": "ˈdɛri",
+      "ipa": "/ˈdɛri/",
       "image": "vocab/supermarket/09.webp",
       "analysis": {
-        "sense": "Milk products such as milk, cheese, yogurt, and butter; also the supermarket section that sells them.",
-        "definition": "Dairy refers to milk and foods made from milk, and to the refrigerated section of a supermarket where milk, cheese, and yogurt are sold.",
-        "examples": [
-          "Milk and cheese are in the dairy section.",
-          "She avoids dairy because of an allergy."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "dairy farm",
-            "pos": "noun",
-            "chinese": "奶牛场"
-          },
-          {
-            "word": "dairy-free",
-            "pos": "adjective",
-            "chinese": "不含乳制品的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "diary"
-        ],
-        "history": "dairy 来自中古英语 deierie『挤奶的场所』（deie『女仆、挤奶工』），本义是奶场，后来扩大为一切乳制品和超市的乳品区。",
-        "mnemonic": "dairy 的老家是『挤奶的地方』：奶和奶做的东西都归它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'dairy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市分区和饮食日常词，dairy section、dairy-free 都高频。"
-        },
+        "translation": "乳制品；乳制品区",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市冷藏区标 Dairy，英式同样用 dairy 指乳制品。",
+          "explanation": "Yes — Americans say 'dairy' for milk products and for the supermarket section that sells them ('It's in dairy').",
           "evidence": [
-            "美国超市分区牌 Dairy",
-            "英式同样用 dairy"
+            "Store signs read 'Dairy', and employees say 'Check the dairy aisle.'",
+            "Food labels and menus say 'dairy-free' and ask about 'dairy allergies'.",
+            "In American usage eggs are often shelved in dairy though they are not milk products.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "dairy",
+            "chinese": "乳制品；乳制品区",
+            "ipa": "/ˈdɛri/",
+            "originalMeaning": "Milk and foods made from milk, such as cheese, yogurt, butter, and cream; also the store section that sells them.",
+            "synonyms": [
+              "dairy products",
+              "milk products"
+            ],
+            "antonyms": [
+              "nondairy"
+            ],
+            "examples": [
+              "I've cut back on dairy, so I put oat milk in my coffee.",
+              "The yogurt's in dairy, at the back of the store."
+            ],
+            "historicalEvolution": "From Middle English 'deierie', a room where milk was kept and made into butter and cheese, from 'deie', a female servant who milked. The sense of milk products as a food group is 20th century."
+          },
+          {
+            "term": "dairy aisle",
+            "chinese": "乳制品货架区",
+            "ipa": "/ˈdɛri ˌaɪl/",
+            "originalMeaning": "The refrigerated aisle or wall of a supermarket where milk, cheese, yogurt, and butter are sold.",
+            "synonyms": [
+              "dairy section",
+              "dairy case"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The dairy aisle is always freezing, so I shop it last.",
+              "There's a whole shelf of plant-based milks in the dairy aisle now."
+            ],
+            "historicalEvolution": "Follows American supermarket layouts with refrigerated cases, standard from the mid-20th century."
+          },
+          {
+            "term": "dairy-free",
+            "chinese": "不含乳制品的",
+            "ipa": "/ˌdɛri ˈfri/",
+            "originalMeaning": "Containing no milk or milk products; common on labels and menus for people with allergies, lactose intolerance, or vegan diets.",
+            "synonyms": [
+              "nondairy",
+              "milk-free",
+              "vegan"
+            ],
+            "antonyms": [
+              "contains milk"
+            ],
+            "examples": [
+              "Do you have any dairy-free desserts?",
+              "This ice cream is dairy-free; it's made with coconut milk."
+            ],
+            "historicalEvolution": "Formed with the suffix '-free' (without); it spread on American food labels from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɛr i",
-          "fastIpa": "ˈdɛri",
-          "notes": "重音在首音节，元音 /ɛr/ 带卷舌色彩，词尾读 /i/。"
+          "slowIpa": "/ˈdɛ.ri/",
+          "fastIpa": "/ˈdɛri/",
+          "carefulSpeakerGuide": "Two syllables: DAIR-ee, stress on the first. Most Americans say it like 'Mary' or 'very'. Don't confuse it with 'diary' (DY-uh-ree), which has three syllables.",
+          "fastSpeechFeatures": [
+            "The r links the two syllables smoothly: /ˈdɛri/.",
+            "In 'dairy aisle' the final ee glides into the vowel of 'aisle' with a light y sound: /ˈdɛri jaɪl/."
+          ],
+          "intonationAndChunking": "'It's in DAIRy' with the fall on DAI. In 'the DAIRy aisle' the stress stays on DAI.",
+          "keyDifference": "Keep it two syllables, DAIR-ee; three syllables turns it into 'diary'."
         },
-        "usageNotes": "海报标音 ['deri] 把首元音写成了 e，本卡按美式订正为 ˈdɛri。注意和 diary（日记）只差字母顺序，读音也不同。"
+        "grammar": {
+          "structure": "Uncountable noun; also used attributively",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dairy",
+              "explanation": "For the food group it has no plural and no article: 'I don't eat dairy.' As a modifier: 'dairy products', 'dairy farm', 'dairy cow'. Countable 'a dairy' (plural 'dairies') means a dairy farm or a milk-processing company."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man reaches into a supermarket's refrigerated dairy case lined with milk jugs, yogurt cups, and blocks of cheese, cool light spilling from the case; medium shot from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɛri/"
       }
     },
     {
       "id": "10",
       "word": "scale",
       "chinese": "秤",
-      "ipa": "skeɪl",
+      "ipa": "/skeɪɫ/",
       "image": "vocab/supermarket/10.webp",
       "analysis": {
-        "sense": "A machine used to weigh food, such as produce, in a supermarket.",
-        "definition": "A scale is a weighing machine; in a supermarket you put produce on the scale to find its weight and print a price label.",
-        "examples": [
-          "Put the apples on the scale to weigh them.",
-          "The scale printed a sticker with the price."
-        ],
-        "forms": [
-          "scales"
-        ],
-        "wordFamily": [
-          {
-            "word": "bathroom scale",
-            "pos": "noun",
-            "chinese": "体重秤"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "scale 来自古诺尔斯语 skál『碗』，天平的两个托盘像两只碗，词义就从『碗』转到『天平、秤』；今天超市的电子秤仍沿用这个名字。",
-        "mnemonic": "scale 本是天平的『托盘碗』：称重的东西都叫 scale。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'scale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市和家庭日常词；称体重的叫 bathroom scale。"
-        },
+        "translation": "秤；磅秤",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国超市蔬果区自助称重的机器就叫 scale，英式同样用 scale。",
+          "status": "american",
+          "explanation": "Yes — Americans say 'a scale' in the singular for a weighing machine; British English often uses the plural 'scales'.",
           "evidence": [
-            "美国超市蔬果区设 scale 自助称重",
-            "英式同样用 scale 指秤"
+            "Americans say 'Put it on the scale' and 'step on the scale'; British speakers often say 'the scales'.",
+            "Supermarket produce sections have hanging or digital 'scales', and self-checkouts have a built-in scale.",
+            "'Bathroom scale' and 'kitchen scale' are the standard American terms.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "scale",
+            "chinese": "秤；磅秤",
+            "ipa": "/skeɪl/",
+            "originalMeaning": "A device for weighing people or things, such as the platform or hanging scale used to weigh produce in a store.",
+            "synonyms": [
+              "weighing scale",
+              "balance",
+              "scales"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put the apples on the scale so you know how much they'll cost.",
+              "I stopped stepping on the scale every morning."
+            ],
+            "historicalEvolution": "From Old Norse 'skál', a bowl, through Middle English, first meaning the pan of a balance; the plural 'scales' meant the whole balance. American English later settled on the singular for the whole device."
+          },
+          {
+            "term": "tip the scales",
+            "chinese": "使局势倾斜；起决定性作用",
+            "ipa": "/ˈtɪp ðə ˈskeɪlz/",
+            "originalMeaning": "To be the factor that decides an outcome; literally, to make one side of a balance go down. 'Tip the scales at' also means to weigh a stated amount.",
+            "synonyms": [
+              "swing it",
+              "be the deciding factor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The shorter commute tipped the scales in favor of the second job offer.",
+              "The winning pumpkin tipped the scales at over a thousand pounds."
+            ],
+            "historicalEvolution": "From the old two-pan balance, where adding a little weight to one pan tipped it down; the figurative use is recorded from the 17th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skeɪl",
-          "fastIpa": "skeɪl",
-          "notes": "单音节，双元音 /eɪ/ 要滑开，词尾 l 舌尖顶上颚。"
+          "slowIpa": "/skeɪl/",
+          "fastIpa": "/skeɪɫ/",
+          "carefulSpeakerGuide": "One syllable: SKALE, rhyming with 'mail'. The k after s is not aspirated, so it sounds close to a g. End with a dark l, tongue tip touching the ridge behind the teeth.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /skeɪɫ/.",
+            "After s, k has no puff of air, so 'scale' can sound like 'sgale' to Chinese ears; that is correct."
+          ],
+          "intonationAndChunking": "'Put it on the SCALE' with the fall on SCALE. In 'tip the SCALES' the fall is on SCALES.",
+          "keyDifference": "Finish the l: don't drop it ('skay') or add a vowel ('ska-le')."
         },
-        "usageNotes": "海报标音 [skeɪl] 与美式一致。⚠️ 同形词在《音乐基础》里是『音阶』（major scale），这里是超市称重的秤；机场称行李的秤见《机场值机》：weigh it on the scale。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scale",
+              "explanation": "Plural 'scales'. American English normally uses the singular for one device ('a kitchen scale'); 'scales' (plural for one device) sounds British or old-fashioned in the US, except in the idiom 'tip the scales'. Prepositions: 'on the scale'. Unrelated homonyms: fish 'scales', a musical 'scale', and 'scale' meaning size or extent."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shopper places a bag of tomatoes on a stainless-steel digital scale in a supermarket produce section, its blank display glowing; close medium shot, bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skeɪɫ/"
       }
     },
     {
       "id": "11",
       "word": "seafood",
       "chinese": "海鲜",
-      "ipa": "ˈsiˌfud",
+      "ipa": "/ˈsifud/",
       "image": "vocab/supermarket/11.webp",
       "analysis": {
-        "sense": "Fish and shellfish eaten as food, sold fresh or frozen in a supermarket.",
-        "definition": "Seafood is fish and shellfish — shrimp, crab, salmon, and the like — sold as food, usually at a seafood counter or in the frozen aisle.",
-        "examples": [
-          "The seafood counter sells fresh shrimp.",
-          "We bought seafood for dinner."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sea",
-            "pos": "noun",
-            "chinese": "海"
-          },
-          {
-            "word": "food",
-            "pos": "noun",
-            "chinese": "食物"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "seafood 是 sea（海）加 food（食物）的透明组合，19 世纪在美国餐饮业流行，把鱼虾蟹贝统称『海里的食物』。",
-        "mnemonic": "sea（海）+ food（食物）：海里来的吃食就是海鲜。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'seafood' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "超市分区和菜单日常词，seafood counter 指海鲜柜台。"
-        },
+        "translation": "海鲜；水产",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市海鲜柜台标 Seafood，菜单上 seafood 是固定分类。",
+          "explanation": "Yes — 'seafood' is the normal American word for fish and shellfish eaten as food, on menus, store signs, and in speech.",
           "evidence": [
-            "美国超市柜台牌 Seafood",
-            "英式菜单同样用 seafood"
+            "American supermarkets have a 'seafood counter' or 'seafood department'.",
+            "Restaurants are called 'seafood restaurants' or 'seafood places'.",
+            "Allergy questions ask about 'shellfish' specifically, since 'seafood' includes fish too.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "seafood",
+            "chinese": "海鲜；水产",
+            "ipa": "/ˈsiˌfud/",
+            "originalMeaning": "Fish and shellfish, such as shrimp, crab, clams, and salmon, eaten as food; in loose use it can include freshwater fish.",
+            "synonyms": [
+              "fish and shellfish",
+              "fruits of the sea"
+            ],
+            "antonyms": [
+              "meat",
+              "poultry"
+            ],
+            "examples": [
+              "We drove to the coast just to get fresh seafood.",
+              "I can eat fish, but I'm allergic to some seafood, like shrimp."
+            ],
+            "historicalEvolution": "A compound of 'sea' and 'food', recorded in American English from the early 19th century and common from the late 1800s."
+          },
+          {
+            "term": "seafood counter",
+            "chinese": "海鲜柜台",
+            "ipa": "/ˈsifud ˌkaʊntɚ/",
+            "originalMeaning": "The staffed counter in a supermarket where fresh fish and shellfish are displayed on ice and sold by weight.",
+            "synonyms": [
+              "fish counter",
+              "seafood department"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The guy at the seafood counter will clean and fillet the fish for you.",
+              "Ask at the seafood counter whether the salmon was frozen."
+            ],
+            "historicalEvolution": "Full-service counters inside supermarkets spread in America from the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsi ˌfud",
-          "fastIpa": "ˈsiˌfud",
-          "notes": "重音在 sea，food 带次重音；两个元音都是 /i/ 和 /u/，不要读成长音符号式拖腔。"
+          "slowIpa": "/ˈsi.ˌfud/",
+          "fastIpa": "/ˈsifud/",
+          "carefulSpeakerGuide": "Two syllables: SEE-food, stress on SEE. The vowel in 'food' is a long 'oo', and the final d is voiced.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased: /ˈsifud̚/.",
+            "In 'seafood counter' the d stops just before the k with no extra vowel."
+          ],
+          "intonationAndChunking": "'I love SEAfood' with the fall on SEA. In 'the SEAfood counter' the stress stays on SEA.",
+          "keyDifference": "Stress SEA, not food, and make 'food' end in d, not t."
         },
-        "usageNotes": "海报标音 ['si:fu:d] 把元音写成长音，本卡按美式写 ˈsiˌfud。买海鲜常按磅计价，说 a pound of shrimp 即可。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "seafood",
+              "explanation": "No plural in normal use: 'I love seafood', not 'seafoods' (the plural appears only in trade talk about types). One word. As a modifier: 'seafood pasta', 'seafood restaurant', 'seafood allergy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a supermarket seafood counter with shrimp, salmon fillets, and crab legs on crushed ice, a worker in an apron weighing fish for a customer; medium shot from the customer side, cool bright lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsifud/"
       }
     },
     {
       "id": "12",
       "word": "barcode",
       "chinese": "条形码",
-      "ipa": "ˈbɑrˌkoʊd",
+      "ipa": "/ˈbɑrkoʊd/",
       "image": "vocab/supermarket/12.webp",
       "analysis": {
-        "sense": "The pattern of black lines and numbers on a product that a scanner reads to get its price.",
-        "definition": "A barcode is the printed pattern of vertical black bars and digits on packaging that a checkout scanner reads to identify the product and its price.",
-        "examples": [
-          "The cashier scanned the barcode.",
-          "The barcode wouldn't scan, so she typed the number in."
-        ],
-        "forms": [
-          "barcodes"
-        ],
-        "wordFamily": [
-          {
-            "word": "bar",
-            "pos": "noun",
-            "chinese": "条；棒"
-          },
-          {
-            "word": "code",
-            "pos": "noun",
-            "chinese": "编码"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "barcode 是 bar（条）加 code（编码），20 世纪 70 年代条形码在美国超市普及后定型：用粗细不一的黑条把商品信息编成码。",
-        "mnemonic": "bar（黑条）+ code（编码）：黑条编的码就是条形码。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'barcode' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物日常词，scan the barcode 是结账固定说法。"
-        },
+        "translation": "条形码",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市结账扫 barcode 是日常动作，英式同样用 barcode。",
+          "explanation": "Yes — 'barcode' is the everyday American word; in retail jargon the code on American products is also called a 'UPC'.",
           "evidence": [
-            "美国结账固定动作 scan the barcode",
-            "英式同样用 barcode"
+            "Self-checkout screens tell you to 'scan the barcode'.",
+            "Retail and shipping staff say 'UPC' or 'UPC code' for product barcodes.",
+            "Spelled 'barcode' or 'bar code'; the one-word form is now more common.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "barcode",
+            "chinese": "条形码",
+            "ipa": "/ˈbɑrˌkoʊd/",
+            "originalMeaning": "A printed pattern of black bars and spaces, usually with numbers below, that a scanner reads to identify a product, package, or document.",
+            "synonyms": [
+              "bar code",
+              "UPC",
+              "UPC code"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The barcode was smudged, so the cashier had to type in the number.",
+              "Your boarding pass has a barcode the gate agent will scan."
+            ],
+            "historicalEvolution": "From 'bar' and 'code'. Barcodes were patented in 1952, and the first product scanned with a Universal Product Code was a pack of gum in an Ohio supermarket in 1974."
+          },
+          {
+            "term": "scan the barcode",
+            "chinese": "扫描条形码",
+            "ipa": "/ˈskæn ðə ˈbɑrˌkoʊd/",
+            "originalMeaning": "To pass a barcode under or in front of a scanner so a machine can read it.",
+            "synonyms": [
+              "ring up",
+              "scan"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Scan the barcode on the back of the box, then place it in the bagging area.",
+              "Just scan the barcode with your phone to see the reviews."
+            ],
+            "historicalEvolution": "The verb 'scan' in its machine-reading sense dates from the mid-20th century; the phrase became everyday with checkout scanners in the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɑr ˌkoʊd",
-          "fastIpa": "ˈbɑrˌkoʊd",
-          "notes": "重音在 bar，code 带次重音；bar 元音 /ɑr/ 带卷舌，code 双元音 /oʊ/ 要滑开。"
+          "slowIpa": "/ˈbɑr.ˌkoʊd/",
+          "fastIpa": "/ˈbɑrkoʊd/",
+          "carefulSpeakerGuide": "Two syllables: BAR-code, stress on BAR. 'Bar' has the open 'ah' plus a full American r; 'code' has the 'oh' diphthong and a voiced d.",
+          "fastSpeechFeatures": [
+            "The r of 'bar' runs straight into k: /ˈbɑrkoʊd/.",
+            "The final d is often unreleased but keeps the vowel long."
+          ],
+          "intonationAndChunking": "'Scan the BARcode' with the fall on BAR.",
+          "keyDifference": "Keep the r in 'bar' and end with d: BAR-code, not 'bah-coat'."
         },
-        "usageNotes": "海报标音 ['bɑ:rkoʊd] 把 bar 元音写成长音，本卡按美式写 ˈbɑrˌkoʊd。扫不出来时收银员会手动输入条码下的数字。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "barcode",
+              "explanation": "Plural 'barcodes'. Usual verbs: 'scan', 'read', 'print' a barcode. Prepositions: 'the barcode on the package'. Also a verb, 'to barcode' items (label them with barcodes), mainly in warehouse talk. A 'QR code' is a square two-dimensional code, not usually called a barcode in everyday speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: extreme close-up of a red laser line from a handheld scanner crossing the black bars of a barcode on a plain cardboard box at a checkout; shallow depth of field, store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɑrkoʊd/"
       }
     },
     {
       "id": "13",
       "word": "bakery",
       "chinese": "面包房",
-      "ipa": "ˈbeɪkɚi",
+      "ipa": "/ˈbeɪkri/",
       "image": "vocab/supermarket/13.webp",
       "analysis": {
-        "sense": "A shop that bakes and sells bread, cakes, and pastries; also the section of a supermarket that does the same.",
-        "definition": "A bakery is a shop that bakes and sells bread, rolls, cakes, and pastries; supermarkets often have an in-store bakery section as well.",
-        "examples": [
-          "The bakery sells fresh croissants in the morning.",
-          "Pick up a loaf of bread from the bakery."
-        ],
-        "forms": [
-          "bakeries"
-        ],
-        "wordFamily": [
-          {
-            "word": "bake",
-            "pos": "verb",
-            "chinese": "烘烤"
-          },
-          {
-            "word": "baker",
-            "pos": "noun",
-            "chinese": "面包师"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "bakery 是 bake（烘烤）加场所后缀 -ery，16 世纪指『烤面包的地方』，后来既指独立面包房，也指超市里的烘焙区。",
-        "mnemonic": "bake（烤）加 -ery（场所）：烤面包的地方就是 bakery。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'bakery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "街边店和超市分区日常词；独立面包店和 in-store bakery（超市内烘焙区）都叫 bakery。"
-        },
+        "translation": "面包房；烘焙区",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市烘焙区标 Bakery，独立面包店也叫 bakery。",
+          "explanation": "Yes — 'bakery' is the normal American word for a bread and pastry shop and for a supermarket's baking section.",
           "evidence": [
-            "美国超市分区牌 Bakery",
-            "英式同样用 bakery"
+            "American supermarkets have an 'in-store bakery' that sells bread, donuts, and decorated cakes.",
+            "Shoppers say 'I'll grab a cake from the bakery.'",
+            "British speakers may also say 'the baker's' for a shop; Americans rarely do.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "bakery",
+            "chinese": "面包房；烘焙区",
+            "ipa": "/ˈbeɪkəri/",
+            "originalMeaning": "A shop or business that bakes and sells bread, cakes, and pastries; also the section of a supermarket that does this.",
+            "synonyms": [
+              "bakeshop",
+              "patisserie",
+              "bake shop"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a little bakery on the corner that sells out of croissants by nine.",
+              "I ordered her birthday cake from the grocery store bakery."
+            ],
+            "historicalEvolution": "From 'baker' plus '-y', a place of work, recorded from the early 19th century; it replaced the older 'bakehouse'. 'Bake' goes back to Old English 'bacan'."
+          },
+          {
+            "term": "bakery section",
+            "chinese": "烘焙区",
+            "ipa": "/ˈbeɪkəri ˌsɛkʃən/",
+            "originalMeaning": "The area of a supermarket where bread, rolls, cakes, and pastries baked on site are sold; also called the 'bakery department'.",
+            "synonyms": [
+              "in-store bakery",
+              "bakery department"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bakery section marks down day-old bread every evening.",
+              "You can smell the bakery section from the parking lot."
+            ],
+            "historicalEvolution": "In-store bakeries became standard in American supermarkets in the 1970s and 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbeɪ kɚ i",
-          "fastIpa": "ˈbeɪkɚi",
-          "notes": "重音在首音节 bake-，中间音节弱读带卷舌 /kɚ/，词尾读 /i/。"
+          "slowIpa": "/ˈbeɪ.kə.ri/",
+          "fastIpa": "/ˈbeɪkri/",
+          "carefulSpeakerGuide": "Three syllables in careful speech: BAY-kuh-ree, stress on BAY. The middle syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: /ˈbeɪkri/, two syllables.",
+            "The 'ay' diphthong in BAY is full and long."
+          ],
+          "intonationAndChunking": "'from the BAKery' with the fall on BA. In 'the BAKery section' the stress stays on BA.",
+          "keyDifference": "Don't give the middle syllable a full vowel: BAY-kree or BAY-kuh-ree, not BAY-ker-REE."
         },
-        "usageNotes": "海报标音 ['beɪkəri] 方向对，本卡按美式把中间音节写成卷舌的 ˈbeɪkɚi。超市里的 bakery 是烘焙区，独立面包店也叫 bakery，面包常有出炉时间牌，趁新鲜买。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bakery",
+              "explanation": "Plural 'bakeries'. 'At the bakery' for location. As a modifier: 'bakery items', 'bakery case'. Word family: 'bake' (verb), 'baker' (person), 'baked goods' (the products)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a baker in a white apron slides fresh loaves onto wooden shelves in a supermarket bakery, glass case of pastries in the foreground; medium shot, warm golden lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbeɪkri/"
       }
     },
     {
       "id": "14",
       "word": "coupon",
       "chinese": "优惠券",
-      "ipa": "ˈkuˌpɑn",
+      "ipa": "/ˈkupɑn/",
       "image": "vocab/supermarket/14.webp",
       "analysis": {
-        "sense": "A ticket or code that gives you a discount or a free item when you buy something.",
-        "definition": "A coupon is a printed or digital ticket or code you present or enter at checkout to pay less, get a free item, or unlock a deal.",
-        "examples": [
-          "I used a coupon and saved five dollars.",
-          "Do you have any coupons for this store?"
-        ],
-        "forms": [
-          "coupons"
-        ],
-        "wordFamily": [
-          {
-            "word": "coupon code",
-            "pos": "noun",
-            "chinese": "优惠码"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "coupon 来自法语 coupon『剪下的一段』（couper『剪』），19 世纪指债券上剪下来兑息的票根，后来引申为一切『剪下来抵钱』的券；今天电子券不用剪，名字留了下来。",
-        "mnemonic": "coupon 本是『剪下来的一段』：把券剪下来抵钱，就是优惠券。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'coupon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物日常词；超市、电商结账都用，电子券常说 digital coupon、coupon code。"
-        },
+        "translation": "优惠券；折扣券",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国超市里 coupon、coupon code 是固定说法，英式同样用 coupon。",
+          "status": "american",
+          "explanation": "Yes — 'coupon' is the everyday American word for a discount ticket or code; British English more often says 'voucher' or 'money-off voucher'.",
           "evidence": [
-            "美国超市结账问 Any coupons today?",
-            "超市 app 里 clip a digital coupon（领取电子券）"
+            "Clipping coupons from Sunday newspaper inserts is a long-standing American habit.",
+            "Store apps offer 'digital coupons' you 'clip' onto your loyalty card.",
+            "Online, 'coupon code' and 'promo code' are both standard.",
+            "In Britain 'coupon' is understood but 'voucher' is the usual retail word."
           ]
         },
+        "terms": [
+          {
+            "term": "coupon",
+            "chinese": "优惠券；折扣券",
+            "ipa": "/ˈkuˌpɑn/",
+            "originalMeaning": "A printed or digital ticket that lets you buy something at a lower price or get something free when you show or enter it at checkout.",
+            "synonyms": [
+              "voucher",
+              "promo code",
+              "discount code"
+            ],
+            "antonyms": [
+              "full price"
+            ],
+            "examples": [
+              "I have a coupon for two dollars off any box of cereal.",
+              "Check the app for coupons before you check out."
+            ],
+            "historicalEvolution": "From French 'coupon', a piece cut off, from 'couper' (to cut). It first meant a detachable slip on a bond; Coca-Cola's free-drink coupons of the 1880s helped start the discount sense in America."
+          },
+          {
+            "term": "clip coupons",
+            "chinese": "剪优惠券",
+            "ipa": "/ˈklɪp ˈkuˌpɑnz/",
+            "originalMeaning": "To cut discount coupons out of newspapers or flyers, or to add digital coupons to a store account; the habit of saving money this way.",
+            "synonyms": [
+              "coupon",
+              "use coupons"
+            ],
+            "antonyms": [
+              "pay full price"
+            ],
+            "examples": [
+              "My grandma clipped coupons every Sunday and saved a fortune.",
+              "You can clip coupons in the app and they apply automatically."
+            ],
+            "historicalEvolution": "Common in American English through the 20th century as newspaper inserts spread; the verb 'coupon' and the noun 'couponing' (heavy coupon use) came later."
+          },
+          {
+            "term": "coupon code",
+            "chinese": "优惠码",
+            "ipa": "/ˈkuˌpɑn ˌkoʊd/",
+            "originalMeaning": "A short string of letters and numbers entered at an online checkout to get a discount.",
+            "synonyms": [
+              "promo code",
+              "discount code"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The podcast host gave a coupon code for fifteen percent off.",
+              "I searched for a coupon code before placing the order."
+            ],
+            "historicalEvolution": "Arose with online shopping in the late 1990s and 2000s, carrying the paper coupon into e-commerce."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈku ˌpɑn",
-          "fastIpa": "ˈkuˌpɑn",
-          "notes": "重音在首音节，第二个音节带次重音读 /pɑn/；也有人读 ˈkjuˌpɑn，两种都通行。"
+          "slowIpa": "/ˈku.ˌpɑn/",
+          "fastIpa": "/ˈkupɑn/",
+          "carefulSpeakerGuide": "Two syllables: KOO-pahn, stress on KOO. Many Americans also say KYOO-pahn; both are standard. The second syllable has the open 'ah' vowel, not 'pong'.",
+          "fastSpeechFeatures": [
+            "The second vowel can lighten: /ˈkupɑn/ or /ˈkjupɑn/.",
+            "The final n is clear and not followed by g."
+          ],
+          "intonationAndChunking": "'I have a COUpon' with the fall on COU. In 'a COUpon code' the stress stays on COU.",
+          "keyDifference": "Stress the first syllable and end in n: KOO-pahn, not koo-PONG."
         },
-        "usageNotes": "海报标音 ['ku:po:n] 把两个音节都写成长音，本卡按美式写 ˈkuˌpɑn。coupon 是抵扣券或优惠码，结账时输入或出示；voucher 偏英式或正式抵扣凭证，美国日常购物先说 coupon。和按比例打折的 discount 分工不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "coupon",
+              "explanation": "Plural 'coupons'. Patterns: 'a coupon for $1 off', 'a coupon for a free drink', 'use/redeem a coupon', 'the coupon expires'. Related: 'couponing' (saving money with coupons), 'couponer'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a kitchen table cuts paper coupons from a newspaper insert with scissors, a small stack of clipped coupons beside her coffee mug; close medium shot, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkupɑn/"
       }
     },
     {
       "id": "15",
       "word": "discount",
       "chinese": "折扣",
-      "ipa": "ˈdɪskaʊnt",
+      "ipa": "/ˈdɪskaʊnt/",
       "image": "vocab/supermarket/15.webp",
       "analysis": {
-        "sense": "A reduction in the price of something, often shown as a percentage or an amount taken off.",
-        "definition": "A reduction in the usual price of something; the amount taken off the original price.",
-        "examples": [
-          "Students get a ten percent discount at this store.",
-          "The store gave me a discount on my first purchase."
-        ],
-        "forms": [
-          "discounts",
-          "discounted",
-          "discounting"
-        ],
-        "wordFamily": [
-          {
-            "word": "discount code",
-            "pos": "noun",
-            "chinese": "折扣码"
-          }
-        ],
-        "synonyms": [
-          "price cut"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "discount 一般认为来自中世纪拉丁语 discomputare『从账目中扣除』（dis-『除去』加 computare『计算』），经古法语 desconter / 意大利语 scontare 进入英语：本义就是『从总价里算掉一块』，后来逐渐成为零售业表示减价的标准词。",
-        "mnemonic": "dis-（拿掉）加 count（计算）：从要算的钱里拿掉一块，就是 discount。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'discount' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "购物和商务场合全通用，是『打折』最标准的说法，美国人问折扣就问 Is there a discount?"
-        },
+        "translation": "折扣；优惠",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式说法 a 20% discount / 20% off 两者都常见，off 的口语感更强。",
+          "explanation": "Yes — 'discount' is the standard American word for a reduction in price, used by stores, ads, and shoppers.",
           "evidence": [
-            "美国结账页固定栏目 discount code",
-            "英式英语同样用 discount，无变体"
+            "Americans ask 'Do you have a student discount?' or 'Is there a military discount?'",
+            "Stores advertise 'discounts' and 'markdowns'; 'on sale' is the more casual way to say an item is discounted.",
+            "'Discount store' means a store with low everyday prices.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "discount",
+            "chinese": "折扣；优惠",
+            "ipa": "/ˈdɪsˌkaʊnt/",
+            "originalMeaning": "An amount or percentage taken off the usual price of something.",
+            "synonyms": [
+              "markdown",
+              "price cut",
+              "reduction"
+            ],
+            "antonyms": [
+              "markup",
+              "surcharge",
+              "price increase"
+            ],
+            "examples": [
+              "Employees get a twenty percent discount on everything in the store.",
+              "If you buy a case of water, you get a small discount."
+            ],
+            "historicalEvolution": "From Old French 'desconter' (to count off), from Medieval Latin 'discomputare'. Used in English from the 1600s for a deduction from a sum, especially in banking and trade."
+          },
+          {
+            "term": "at a discount",
+            "chinese": "打折地；以低于原价",
+            "ipa": "/æt ə ˈdɪsˌkaʊnt/",
+            "originalMeaning": "For less than the usual price or face value.",
+            "synonyms": [
+              "on sale",
+              "cut-rate",
+              "marked down"
+            ],
+            "antonyms": [
+              "at full price",
+              "at a premium"
+            ],
+            "examples": [
+              "Outlet stores sell last season's clothes at a discount.",
+              "Shares of the company traded at a discount after the bad news."
+            ],
+            "historicalEvolution": "A trade and banking phrase from the 1700s, originally for bills and shares sold below face value."
+          },
+          {
+            "term": "student discount",
+            "chinese": "学生优惠",
+            "ipa": "/ˈstudənt ˈdɪsˌkaʊnt/",
+            "originalMeaning": "A lower price offered to people who show a student ID; similar patterns include 'senior discount' and 'military discount'.",
+            "synonyms": [
+              "student rate",
+              "student price"
+            ],
+            "antonyms": [
+              "full price"
+            ],
+            "examples": [
+              "Always ask if the museum has a student discount.",
+              "The software company gives a big student discount if you sign up with a school email."
+            ],
+            "historicalEvolution": "Common in American English since the mid-20th century; 'senior discount' and 'military discount' follow the same pattern."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɪs kaʊnt",
-          "fastIpa": "ˈdɪskaʊnt",
-          "notes": "重音在第一音节（名词）；aʊ 双元音要滑开；作动词时重音可后移，但购物语境里它几乎总是名词。"
+          "slowIpa": "/ˈdɪs.ˌkaʊnt/",
+          "fastIpa": "/ˈdɪskaʊnt/",
+          "carefulSpeakerGuide": "Noun: DIS-count, stress on DIS. The k after s has no puff of air. End with n plus t.",
+          "fastSpeechFeatures": [
+            "The final t after n is often dropped or unreleased: /ˈdɪskaʊn/.",
+            "In 'at a discount', 'at a' becomes /æɾə/ with a flap."
+          ],
+          "intonationAndChunking": "'Do you have a STUdent DIScount?' with a rise on DIS. 'They sold it at a DIScount' with the fall on DIS.",
+          "keyDifference": "Stress DIS for the noun. The verb meaning 'to ignore as unimportant' is often stressed dis-COUNT."
         },
-        "usageNotes": "海报标音 ['dɪskaʊnt] 与美式一致。搭配：get a discount、a discount on groceries、discount code。口语里五十个百分点的折扣更常说 fifty percent off：discount 是名词说法，off 是副词说法，意思相同。口语里 a good deal 指划算的交易，不是折扣本身；voucher 是凭券抵扣的凭证，和按比例减价的 discount 不同。"
+        "grammar": {
+          "structure": "Countable noun; also a verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "discount",
+              "explanation": "Plural 'discounts'. Patterns: 'a 10% discount on shoes', 'get/give/offer a discount', 'at a discount'. As a verb, 'discount' means to reduce a price ('discounted items') or to dismiss something as unimportant ('Don't discount his advice'). Attributive: 'discount store', 'discount code'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a store employee sticks a bright blank discount sticker onto a packaged item on a supermarket shelf as a shopper looks on; medium close shot, bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɪskaʊnt/"
       }
     },
     {
       "id": "16",
       "word": "grocery",
       "chinese": "食品杂货",
-      "ipa": "ˈɡroʊsɚi",
+      "ipa": "/ˈɡroʊsri/",
       "image": "vocab/supermarket/16.webp",
       "analysis": {
-        "sense": "Food and household goods bought at a supermarket; in everyday speech usually the plural, groceries.",
-        "definition": "Grocery relates to food and everyday household goods sold in a supermarket; the things you buy are usually called groceries, and the store is a grocery store.",
-        "examples": [
-          "I need to pick up some groceries after work.",
-          "The grocery store is open until midnight."
-        ],
-        "forms": [
-          "groceries"
-        ],
-        "wordFamily": [
-          {
-            "word": "grocery store",
-            "pos": "noun",
-            "chinese": "食品杂货店；超市"
-          },
-          {
-            "word": "grocery list",
-            "pos": "noun",
-            "chinese": "购物清单"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "grocery 来自古法语 grosserie『批发买卖』（gros『大宗的』），本义是食品杂货的买卖，后来指这类商品本身；今天日常多用复数 groceries 指买回家的吃食日用。",
-        "mnemonic": "grocery 的老家是『大宗买卖』：买回家的吃食日用就是 groceries。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'grocery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；指买的东西用复数 groceries，grocery 多作定语如 grocery store、grocery list。"
-        },
+        "translation": "食品杂货；杂货店",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国日常说 buy groceries、grocery store，英式同样用 groceries 指食品杂货。",
+          "status": "american",
+          "explanation": "Yes — Americans use 'groceries' for the food they buy and 'grocery' as a modifier ('grocery store', 'grocery shopping'); 'a grocery' alone for a store is now dated.",
           "evidence": [
-            "美国人说 pick up groceries",
-            "英式同样说 do the grocery shopping"
+            "'I need to pick up groceries' and 'go grocery shopping' are everyday American speech.",
+            "'Grocery store' is the most common American name for a supermarket.",
+            "British English says 'the shopping' for the goods and 'the grocer's' for a shop.",
+            "'The grocery bill' and 'grocery prices' are common in news about inflation."
           ]
         },
+        "terms": [
+          {
+            "term": "grocery",
+            "chinese": "食品杂货；杂货店",
+            "ipa": "/ˈɡroʊsəri/",
+            "originalMeaning": "Relating to the food and household goods sold in a supermarket; used mostly before another noun, or in the plural 'groceries' for the goods themselves.",
+            "synonyms": [
+              "food",
+              "supermarket"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our grocery bill has gone up a lot this year.",
+              "She works in the grocery department of a big-box store."
+            ],
+            "historicalEvolution": "From Old French 'grosserie', the trade of a 'grossier', a wholesale dealer selling 'in gross' (in bulk). By the 1600s a grocer sold spices, sugar, and dried goods; American English extended 'grocery' to the store and its goods."
+          },
+          {
+            "term": "groceries",
+            "chinese": "买的食品杂货",
+            "ipa": "/ˈɡroʊsəriz/",
+            "originalMeaning": "The food and household supplies you buy at a supermarket.",
+            "synonyms": [
+              "food shopping",
+              "provisions"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you help me carry the groceries in from the car?",
+              "We get our groceries delivered on Sundays."
+            ],
+            "historicalEvolution": "The plural for goods sold by a grocer is recorded from the 1600s and has been everyday American usage since the 19th century."
+          },
+          {
+            "term": "grocery store",
+            "chinese": "食品杂货店；超市",
+            "ipa": "/ˈɡroʊsəri ˌstɔr/",
+            "originalMeaning": "A store that sells food and household goods; the usual everyday American name for a supermarket.",
+            "synonyms": [
+              "supermarket",
+              "market"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Is there a grocery store near the hotel?",
+              "I ran into my neighbor at the grocery store."
+            ],
+            "historicalEvolution": "American usage from the 19th century, when 'store' was already the American word for any shop."
+          },
+          {
+            "term": "grocery shopping",
+            "chinese": "买菜；采购食品",
+            "ipa": "/ˈɡroʊsəri ˌʃɑpɪŋ/",
+            "originalMeaning": "The regular task of buying food and household supplies, usually as 'go grocery shopping' or 'do the grocery shopping'.",
+            "synonyms": [
+              "food shopping",
+              "doing the shopping"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We usually go grocery shopping on Saturday mornings.",
+              "He does all the grocery shopping because he's the one who cooks."
+            ],
+            "historicalEvolution": "Common in American English from the mid-20th century as weekly supermarket trips became the norm."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡroʊ sɚ i",
-          "fastIpa": "ˈɡroʊsɚi",
-          "notes": "重音在首音节，中间音节弱读带卷舌 /sɚ/，词尾读 /i/；c 读 /s/ 不读 /k/。"
+          "slowIpa": "/ˈɡroʊ.sə.ri/",
+          "fastIpa": "/ˈɡroʊsri/",
+          "carefulSpeakerGuide": "GROH-suh-ree, stress on GROH. The s is a plain s; many Americans say GROHSH-ree with an sh sound in fast speech. Start with a clear gr cluster.",
+          "fastSpeechFeatures": [
+            "The middle schwa drops: /ˈɡroʊsri/, and many speakers turn sr into shr: /ˈɡroʊʃri/.",
+            "'Groceries' often sounds like GROHSH-reez."
+          ],
+          "intonationAndChunking": "'go GROcery shopping' with the stress on GRO. 'the GROcery store' with the fall on GRO and 'store' lighter.",
+          "keyDifference": "Put the stress on GRO and keep the gr cluster tight, with no vowel between g and r."
         },
-        "usageNotes": "海报标音 ['ɡroʊsəri] 方向对，本卡按美式写 ˈɡroʊsɚi。⚠️ 海报 gloss『食品杂货』对应的日常说法是复数 groceries：说 I bought groceries，不要说 a grocery 指一堆食品。"
+        "grammar": {
+          "structure": "Noun, mainly attributive; plural 'groceries' for the goods",
+          "points": [
+            {
+              "label": "Attributive noun",
+              "excerpt": "grocery",
+              "explanation": "Mostly used before another noun: 'grocery store', 'grocery list', 'grocery bag'. For the things you buy, use the plural 'groceries' ('buy groceries'), not 'grocery' or 'a grocery'. Countable 'a grocery' for a store survives in some regions but sounds old-fashioned. Word family: 'grocer' (shopkeeper)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple unloads paper grocery bags full of vegetables, bread, and milk onto a kitchen counter after shopping; medium shot, warm natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡroʊsri/"
       }
     },
     {
       "id": "17",
       "word": "snack",
       "chinese": "零食",
-      "ipa": "snæk",
+      "ipa": "/snæk/",
       "image": "vocab/supermarket/17.webp",
       "analysis": {
-        "sense": "A small amount of food eaten between regular meals; also, to eat that kind of food.",
-        "definition": "Any small, casual food eaten between meals — chips, nuts, fruit, or a granola bar — and the act of eating it.",
-        "examples": [
-          "I grabbed a quick snack before the meeting.",
-          "Kids usually have a snack after school."
-        ],
-        "forms": [
-          "snacks",
-          "snacked",
-          "snacking"
-        ],
-        "wordFamily": [
-          {
-            "word": "snack bar",
-            "pos": "noun",
-            "chinese": "小吃店；零食棒（语境不同）"
-          },
-          {
-            "word": "snacky",
-            "pos": "adjective",
-            "chinese": "想吃零食的（口语）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "snake"
-        ],
-        "history": "源自中古荷兰语 snacken（猛咬、抓取），本义是『快速咬一口』；零食的本质就是正餐之外快速抓来吃的一小口，这个动作感至今还在词里。",
-        "mnemonic": "snack 和 snake 只差一个字母：蛇（snake）不会吃零食，snack 才是你下午三点抓的那包薯片。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'snack' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，名词动词都常用。"
-        },
+        "translation": "零食；小吃",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "零食义的 snack 由美国休闲文化发扬光大，snack time、snack bar 都是美国校园与职场日常说法；词本身美英通用。",
+          "explanation": "Yes — 'snack' is the everyday American word for a small amount of food between meals, and for packaged foods like chips and crackers sold for that purpose.",
           "evidence": [
-            "美国学校的 snack time",
-            "超市货架标的 snack-size（零食装）"
+            "American supermarkets have a 'snack aisle' for chips, pretzels, and crackers.",
+            "Parents talk about 'after-school snacks' and packing 'snacks' for kids.",
+            "Also a verb: 'I've been snacking all day.'",
+            "Shared with British English, where packaged 'crisps' fill the same role."
           ]
         },
+        "terms": [
+          {
+            "term": "snack",
+            "chinese": "零食；小吃",
+            "ipa": "/snæk/",
+            "originalMeaning": "A small amount of food eaten between regular meals, or a packaged food sold for eating that way, such as chips, nuts, or granola bars.",
+            "synonyms": [
+              "bite",
+              "nibble",
+              "treat"
+            ],
+            "antonyms": [
+              "meal",
+              "full meal"
+            ],
+            "examples": [
+              "I always keep a snack in my bag in case my flight gets delayed.",
+              "The snack aisle is the most dangerous part of the store for me."
+            ],
+            "historicalEvolution": "From Middle Dutch 'snacken', to snap or bite. In English 'snack' first meant a snap or bite (1400s), then a share or portion, and by the 1750s a light bite of food."
+          },
+          {
+            "term": "snack on",
+            "chinese": "吃零食；吃点心",
+            "ipa": "/ˈsnæk ˌɑn/",
+            "originalMeaning": "Phrasal verb: to eat small amounts of a particular food between meals.",
+            "synonyms": [
+              "nibble on",
+              "munch on",
+              "graze on"
+            ],
+            "antonyms": [
+              "fast"
+            ],
+            "examples": [
+              "I snack on almonds instead of chips when I'm working.",
+              "The kids snacked on grapes during the movie."
+            ],
+            "historicalEvolution": "The verb 'snack' (to eat a snack) dates from the early 1800s; 'snack on' followed in 20th-century American English."
+          },
+          {
+            "term": "grab a snack",
+            "chinese": "随便吃点东西",
+            "ipa": "/ˈɡræb ə ˈsnæk/",
+            "originalMeaning": "To get something small to eat quickly and casually.",
+            "synonyms": [
+              "grab a bite",
+              "get something to eat"
+            ],
+            "antonyms": [
+              "sit down for a meal"
+            ],
+            "examples": [
+              "Let's grab a snack before the game starts.",
+              "I'll grab a snack from the vending machine on my break."
+            ],
+            "historicalEvolution": "'Grab' in the casual sense of getting something quickly is 20th-century American usage, now widespread."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "snæk",
-          "fastIpa": "snæk",
-          "notes": "单音节，一口气读完；sn- 开头别加元音读成『斯奈克』。"
+          "slowIpa": "/snæk/",
+          "fastIpa": "/snæk/",
+          "carefulSpeakerGuide": "One syllable: SNACK. Use the wide-open 'a' of 'cat', not the 'e' of 'neck'. End with a crisp k and no added vowel.",
+          "fastSpeechFeatures": [
+            "The final k is often unreleased before a consonant: 'snack bar' /ˈsnæk̚ ˌbɑr/.",
+            "In 'grab a snack', 'grab a' links into one beat: /ˈɡræbə ˈsnæk/."
+          ],
+          "intonationAndChunking": "'Let's grab a SNACK' with the fall on SNACK. In 'SNACK on' the stress stays on SNACK.",
+          "keyDifference": "Open the mouth wide for the 'a': 'snack', not 'sneck'."
         },
-        "usageNotes": "海报标音 [snæk] 与美式一致。a snack 指一小份零食；想吃零食的状态口语说 feel snacky。超市买零食常说 grab some snacks。超市里 snack aisle 是零食货架通道。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "snack",
+              "explanation": "Plural 'snacks'. Patterns: 'have a snack', 'a healthy snack', 'snack food', 'snack bar'. Uncountable use appears in 'snack food' contexts but the noun itself counts."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "snack",
+              "explanation": "Past 'snacked', -ing 'snacking'. Intransitive, or with 'on' for the food: 'Stop snacking', 'snack on carrots'. 'Snacking' is also used as a noun: 'late-night snacking'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenager sits on a couch after school eating chips and apple slices from a plate, backpack on the floor; medium shot, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/snæk/"
       }
     },
     {
       "id": "18",
       "word": "beverage",
       "chinese": "饮料",
-      "ipa": "ˈbɛvɚɪdʒ",
+      "ipa": "/ˈbɛvrɪdʒ/",
       "image": "vocab/supermarket/18.webp",
       "analysis": {
-        "sense": "A formal general word for drinks, including tea, coffee, juice, and alcoholic drinks.",
-        "definition": "A drink of any kind; a formal or industry word for drinks such as tea, coffee, juice, soda or alcohol, usually not including plain water.",
-        "examples": [
-          "The menu lists a wide range of beverages, from fresh juice to craft soda.",
-          "Alcoholic beverages are served only to guests over 21."
-        ],
-        "forms": [
-          "beverages"
-        ],
-        "wordFamily": [
-          {
-            "word": "imbibe",
-            "pos": "verb",
-            "chinese": "饮用（正式，与 beverage 同根）"
-          }
-        ],
-        "synonyms": [
-          "drink"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "beverage 13 世纪中叶经盎格鲁-法语 beverage、古法语 bevrage 进入英语，来自古法语 boivre（喝），最终源自拉丁语 bibere（饮、喝下去），词根与 imbibe（吸收、饮用）相同——它天生就是个从法语借来的『书面体』词，这也是它比日耳曼语出身的 drink 显得正式的原因。",
-        "mnemonic": "把 beverage 想成穿西装的 drink：同样是喝的，写在菜单和文件里的那位穿正装，叫 beverage；口头喊的那位穿 T 恤，叫 drink。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'beverage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "菜单、价目牌、行业文件（food and beverage）和法规（alcoholic beverages）里的用词；朋友间聊天说 beverage 会显得端着，日常点单都用 drink。"
-        },
+        "translation": "饮料；饮品",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "词本身英美通用，但语域相同：在美国日常口语里同样偏正式，服务员问的是 What would you like to drink?，beverage 主要活在菜单栏目、酒店餐饮部门名（Food & Beverage）和酒类法规里，英美皆然。",
+          "explanation": "Yes — Americans use 'beverage' on menus, signs, and in business, but in conversation they almost always say 'drink'.",
           "evidence": [
-            "美式菜单和酒店部门名写作 Food & Beverage，但服务员口头问 What can I get you to drink?",
-            "美国酒类法规固定用语 alcoholic beverages"
+            "Menus and store signs read 'Beverages'; flight attendants offer 'beverage service'.",
+            "'The beverage industry' and 'alcoholic beverages' appear in news and law.",
+            "In speech, 'Can I get you a drink?' is natural, while 'Can I get you a beverage?' sounds formal or playful.",
+            "Shared with British English, where it is equally formal."
           ]
         },
+        "terms": [
+          {
+            "term": "beverage",
+            "chinese": "饮料；饮品",
+            "ipa": "/ˈbɛvərɪdʒ/",
+            "originalMeaning": "Any drink other than plain water, such as coffee, tea, juice, soda, or alcohol; a formal or commercial word.",
+            "synonyms": [
+              "drink",
+              "refreshment"
+            ],
+            "antonyms": [
+              "food"
+            ],
+            "examples": [
+              "The price of the meal includes one nonalcoholic beverage.",
+              "Beverages are in the last aisle, next to the chips."
+            ],
+            "historicalEvolution": "From Old French 'bevrage', from 'beivre' (to drink), from Latin 'bibere'. In English since the 1300s, it has kept a formal, slightly technical tone compared with 'drink'."
+          },
+          {
+            "term": "alcoholic beverage",
+            "chinese": "含酒精饮料；酒类",
+            "ipa": "/ˌælkəˈhɔlɪk ˈbɛvərɪdʒ/",
+            "originalMeaning": "A drink containing alcohol, such as beer, wine, or liquor; the term used on signs, laws, and labels.",
+            "synonyms": [
+              "alcohol",
+              "liquor",
+              "adult beverage"
+            ],
+            "antonyms": [
+              "nonalcoholic beverage",
+              "soft drink"
+            ],
+            "examples": [
+              "No alcoholic beverages are allowed in the park.",
+              "You must be twenty-one to buy alcoholic beverages in the United States."
+            ],
+            "historicalEvolution": "A standard legal and regulatory phrase in American English, especially since the end of Prohibition in 1933."
+          },
+          {
+            "term": "beverage aisle",
+            "chinese": "饮料区",
+            "ipa": "/ˈbɛvərɪdʒ ˌaɪl/",
+            "originalMeaning": "The supermarket aisle where bottled and canned drinks, such as soda, juice, and water, are sold.",
+            "synonyms": [
+              "drinks aisle",
+              "soda aisle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The beverage aisle has a whole wall of sparkling water now.",
+              "Cases of soda are stacked at the end of the beverage aisle."
+            ],
+            "historicalEvolution": "Follows the department layout of American supermarkets in the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɛv ɚ ɪdʒ",
-          "fastIpa": "ˈbɛvɚɪdʒ",
-          "notes": "重音在第一音节；中间 vɚ 弱读带卷舌；结尾 -age 读 ɪdʒ，不要按法语读成『阿日』。"
+          "slowIpa": "/ˈbɛv.ə.rɪdʒ/",
+          "fastIpa": "/ˈbɛvrɪdʒ/",
+          "carefulSpeakerGuide": "BEV-uh-ridge, stress on BEV. The v is voiced with the top teeth on the lower lip, not a w. End with the 'dge' of 'bridge'.",
+          "fastSpeechFeatures": [
+            "The middle schwa usually drops: /ˈbɛvrɪdʒ/, two syllables.",
+            "The final dʒ is voiced; don't turn it into 'ch'."
+          ],
+          "intonationAndChunking": "'food and BEVerages' with the fall on BEV. In 'an alcoHOLic BEVerage' both HOL and BEV are strong.",
+          "keyDifference": "Use a real v, not w, and stress BEV: BEV-ridge, not 'be-WAR-ridge'."
         },
-        "usageNotes": "海报标音 ['beverɪdʒ] 方向对，本卡按美式把中间音节写成卷舌的 ˈbɛvɚɪdʒ。超市货架和菜单上 beverage 是饮料栏的正式总称；开口说话时换成 drink 更自然：What drinks do you have? beverage 通常不含白水，water 单独列。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "beverage",
+              "explanation": "Plural 'beverages'. Often plural on signs and menus ('Beverages'). Formal: prefer 'drink' in conversation. Common modifiers: 'hot beverage', 'alcoholic beverage', 'beverage industry', 'beverage cart'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a supermarket beverage aisle lined with glass-door coolers of bottled juice, soda, and sparkling water, a shopper opening one door; wide shot at eye level, cool bright lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɛvrɪdʒ/"
       }
     }
   ]

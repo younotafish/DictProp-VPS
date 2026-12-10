@@ -1,1162 +1,1803 @@
 {
- "id": "apologizing",
- "theme": "表达道歉",
- "themeEn": "Apologizing",
- "title": "词汇量暴涨|分类记单词|表达道歉的英语词汇",
- "accent": "emerald",
- "sourceKind": "video",
- "sourceLabel": "分类记单词 · 小红书",
- "sourceUrl": "https://www.rednote.com/discovery/item/6b136709000000000901cec0?type=video&xsec_token=ABYDxUZQNAXuAB9qcR-ZVBpsTC6M-5CGsV9HFc9zdAlXY=&xsec_source=pc_share",
- "words": [
-  {
-   "id": "01",
-   "word": "mollify",
-   "chinese": "安抚",
-   "ipa": "ˈmɑləfaɪ",
-   "image": "vocab/apologizing/01.webp",
-   "analysis": {
-    "sense": "To calm someone down and make them less angry, often by apologizing or giving them something they want.",
-    "definition": "To appease an angry or upset person and restore calm, typically by conceding, apologizing, or offering comfort.",
-    "forms": [
-     "mollified",
-     "mollifies",
-     "mollifying"
-    ],
-    "wordFamily": [
-     {
-      "word": "mollification",
-      "pos": "noun",
-      "chinese": "安抚；平息"
-     }
-    ],
-    "synonyms": [
-     "appease",
-     "placate",
-     "pacify"
-    ],
-    "antonyms": [
-     "anger",
-     "provoke",
-     "enrage"
-    ],
-    "confusables": [
-     "modify",
-     "nullify"
-    ],
-    "examples": [
-     "She apologized again and again, trying to mollify the furious customer.",
-     "A small refund helped mollify the angry passengers."
-    ],
-    "history": "源自拉丁语 mollis（柔软的）加 -ficare（使……变成），字面是『使变软』；15 世纪进入英语后专指把人的怒气『揉软』，所以 mollify 的安抚重点永远是先平息怒火，而不是简单地说好话。",
-    "mnemonic": "mollify 的核心画面是『把硬的揉软』：对方的怒气像一块硬疙瘩，你道歉、让步，把它一点点揉软——记住 mollis『软』这个根。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Mollify' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "语气偏正式，多见于新闻和书面叙述；日常口语里美国人更常说 calm someone down 或 smooth things over。"
+  "id": "apologizing",
+  "theme": "表达道歉",
+  "themeEn": "Apologizing",
+  "title": "词汇量暴涨|分类记单词|表达道歉的英语词汇",
+  "accent": "emerald",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b136709000000000901cec0?type=video&xsec_token=ABYDxUZQNAXuAB9qcR-ZVBpsTC6M-5CGsV9HFc9zdAlXY=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "mollify",
+      "chinese": "安抚",
+      "ipa": "/ˈmɑləfaɪ/",
+      "image": "vocab/apologizing/01.webp",
+      "analysis": {
+        "translation": "安抚；平息怒气",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'mollify' is correct American English but formal; it appears mostly in journalism, business writing, and literature, while in conversation Americans say 'calm down', 'smooth things over', or 'appease'.",
+          "evidence": [
+            "Typical in American news reporting: 'The company offered refunds to mollify angry customers.'",
+            "Rare in casual speech; saying 'I tried to mollify her' sounds bookish compared with 'I tried to calm her down'.",
+            "No difference between American and British usage."
+          ]
+        },
+        "terms": [
+          {
+            "term": "mollify",
+            "chinese": "安抚；平息（怒气）",
+            "ipa": "/ˈmɑləˌfaɪ/",
+            "originalMeaning": "To make someone who is angry or upset calmer and less hostile, often by giving them something they want or apologizing. Formal.",
+            "synonyms": [
+              "appease",
+              "placate",
+              "pacify",
+              "soothe"
+            ],
+            "antonyms": [
+              "anger",
+              "provoke",
+              "inflame"
+            ],
+            "examples": [
+              "The airline tried to mollify stranded passengers with meal vouchers and free hotel rooms.",
+              "Nothing he said could mollify his sister after he forgot her birthday."
+            ],
+            "historicalEvolution": "From Old French 'mollifier', from Late Latin 'mollificare' (to soften), from 'mollis' (soft). In the 1400s it meant to make something physically soft; the sense 'to soften someone's anger' followed in the 1500s."
+          },
+          {
+            "term": "mollify critics",
+            "chinese": "平息批评",
+            "ipa": "/ˈmɑləˌfaɪ ˈkrɪtɪks/",
+            "originalMeaning": "To reduce opposition or complaints from critics by making concessions; a common collocation in news and business writing.",
+            "synonyms": [
+              "placate critics",
+              "appease opponents",
+              "win over skeptics"
+            ],
+            "antonyms": [
+              "antagonize critics",
+              "fuel criticism"
+            ],
+            "examples": [
+              "The city added more bike lanes to mollify critics of the highway expansion.",
+              "The tech company published its safety data in an effort to mollify critics."
+            ],
+            "historicalEvolution": "A modern collocation that reflects how 'mollify' is now used mostly in public and institutional contexts, with groups such as critics, investors, or voters as the object."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmɑl.ə.ˌfaɪ/",
+          "fastIpa": "/ˈmɑləfaɪ/",
+          "carefulSpeakerGuide": "Three syllables: MAH-luh-fy. Main stress on the first syllable with the open American 'ah', a weak schwa in the middle, and a secondary stress on the final 'fy' with the 'eye' glide.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to a quick schwa: /ˈmɑləfaɪ/.",
+            "In 'mollified' the ending is /faɪd/: /ˈmɑləfaɪd/."
+          ],
+          "intonationAndChunking": "In 'to MOLlify CUStomers' the stresses fall on MOL and CUS. Alone: MOLlify↘ with the fall starting on the first syllable.",
+          "keyDifference": "Put the main stress on the first syllable, not 'mol-LI-fy', and use American 'ah', not 'moh'."
+        },
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "mollify",
+              "explanation": "Transitive: 'mollify someone (with something)'. Forms: mollify, mollifies, mollified, mollifying (y changes to i before -es and -ed). The object is a person or group, not the anger itself: 'mollify the customer', not 'mollify the anger'. Noun: 'mollification' (rare)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airport gate counter, an apologetic airline agent hands a meal voucher to an irritated traveler whose expression is starting to soften; medium shot, cool terminal lighting with large windows behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɑləfaɪ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用词，没有地区拼写或读音差异；本卡按美式读法 ˈmɑləfaɪ 收录。",
-     "evidence": [
-      "美国新闻报道中安抚选民、客户时的常用动词，如 mollify voters",
-      "美式发音首音节读 /mɑ/，带典型的美式元音"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈmɑ lə faɪ",
-     "fastIpa": "ˈmɑləfaɪ",
-     "notes": "重音在第一音节；中间的 li 弱读成 /lə/，词尾 -fy 读 /faɪ/。"
-    },
-    "usageNotes": "mollify 和『道歉』是近亲而非同义：它强调结果——把生气的人哄平，手段可以是道歉、赔偿或让步；对象通常是愤怒的人，不能说 mollify a mistake。"
-   }
-  },
-  {
-   "id": "02",
-   "word": "apologize",
-   "chinese": "道歉",
-   "ipa": "əˈpɑlədʒaɪz",
-   "image": "vocab/apologizing/02.webp",
-   "analysis": {
-    "sense": "To say sorry and admit you did something wrong; the standard verb for making an apology.",
-    "definition": "To formally or sincerely say you are sorry for a mistake, offense, or failure, usually followed by 'for' plus the reason.",
-    "forms": [
-     "apologized",
-     "apologizing",
-     "apologizes"
-    ],
-    "wordFamily": [
-     {
-      "word": "apology",
-      "pos": "noun",
-      "chinese": "道歉；歉意"
-     },
-     {
-      "word": "apologetic",
-      "pos": "adjective",
-      "chinese": "道歉的；愧疚的"
-     }
-    ],
-    "synonyms": [
-     "say sorry",
-     "express regret"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "apology",
-     "apologetic"
-    ],
-    "examples": [
-     "I need to apologize for being late this morning.",
-     "He apologized to his sister for losing his temper."
-    ],
-    "history": "源自希腊语 apologia（辩护、申辩），本义是在法庭上为自己辩白；词义一路漂移：从『为自己辩护』变成『承认过错并请求原谅』，到 16 世纪末固定为今天的『道歉』，辩护的味道几乎消失。",
-    "mnemonic": "apologize 里藏着 logo-（言语）：道歉就是用『言语』把过错说清楚——不是低头不语，而是开口承认。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Apologize' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "最标准的道歉动词，口语、邮件、正式声明都适用；正式书面道歉里它就是默认选择。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "词本身美英通用，但拼写是美式的：美国拼 apologize（z），英国多拼 apologise（s）；本卡用美式拼法。",
-     "evidence": [
-      "美国学校和职场邮件中的标准道歉动词，如 I apologize for the delay",
-      "美式拼写 -ize 是美国出版物的统一规范"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ə ˈpɑ lə dʒaɪz",
-     "fastIpa": "əˈpɑlədʒaɪz",
-     "notes": "重音在第二音节；-gize 读 /dʒaɪz/，不要把 g 读成硬音。海报标音把首元音和词尾都写错了，本卡已按标准美式读法重标。"
-    },
-    "usageNotes": "结构要记牢：apologize to someone for something；它是不及物动词，不能说 apologize someone。正式程度高于口语化的 say sorry。"
-   }
-  },
-  {
-   "id": "03",
-   "word": "sorry",
-   "chinese": "对不起",
-   "ipa": "ˈsɑri",
-   "image": "vocab/apologizing/03.webp",
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "美国日常道歉的默认词",
-      "美式发音中 or 读 /ɑr/ 而非英式 /ɒ/"
-     ],
-     "explanation": "美英通用；美式读法是 ˈsɑri，海报的英式 ɒ 音已按美式订正。",
-     "status": "shared"
-    },
-    "antonyms": [],
-    "confusables": [
-     "sorrow"
-    ],
-    "definition": "Used to apologize, express sympathy or regret, or politely ask someone to repeat something.",
-    "examples": [
-     "Sorry I'm late — the traffic was terrible.",
-     "I'm so sorry to hear about your dog."
-    ],
-    "forms": [],
-    "history": "源自古英语 sarig（悲伤的、痛苦的），与 sore（疼痛）同源；本义是『心里难受』，道歉的逻辑是『我为此感到难受』，后固定为道歉词。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'sorry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "mnemonic": "sorry 的老祖宗是『心疼』：说对不起时先让自己的心疼一下，歉意就真诚了。",
-    "pronunciation": {
-     "fastIpa": "ˈsɑri",
-     "notes": "美式读 /ˈsɑri/；加拿大读法接近 /ˈsɔri/，在美国听到也不奇怪。",
-     "slowIpa": "ˈsɑ ri"
-    },
-    "register": {
-     "explanation": "最基础的道歉词，任何场合可用；正式书面道歉要用 apologize 或 my apologies。",
-     "level": "日常口语"
-    },
-    "sense": "The basic apology word; also used for sympathy ('I'm sorry for your loss') and to ask for repetition.",
-    "synonyms": [
-     "my apologies",
-     "pardon me",
-     "excuse me"
-    ],
-    "usageNotes": "美国人说 sorry 的频率非常高，连没责任的小事也说；Sorry? 升调等于『你说什么？』，是礼貌的请求重复。",
-    "wordFamily": [
-     {
-      "chinese": "悲伤",
-      "pos": "noun",
-      "word": "sorrow"
-     }
-    ]
-   }
-  },
-  {
-   "id": "04",
-   "word": "regret",
-   "chinese": "后悔",
-   "ipa": "rɪˈɡrɛt",
-   "image": "vocab/apologizing/04.webp",
-   "analysis": {
-    "sense": "To feel sorry and wish you had not done something; also used politely to deliver bad news.",
-    "definition": "To feel remorse or disappointment about something you did or failed to do, wishing the outcome had been different.",
-    "forms": [
-     "regretted",
-     "regretting",
-     "regrets"
-    ],
-    "wordFamily": [
-     {
-      "word": "regretful",
-      "pos": "adjective",
-      "chinese": "后悔的；懊悔的"
-     },
-     {
-      "word": "regrettable",
-      "pos": "adjective",
-      "chinese": "令人遗憾的"
-     }
-    ],
-    "synonyms": [
-     "rue",
-     "lament",
-     "be sorry for"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "regretful",
-     "regrettable"
-    ],
-    "examples": [
-     "I regret telling her the secret — now everyone knows.",
-     "You'll regret it if you quit without a plan."
-    ],
-    "history": "源自古法语 regreter（哀叹、为死者哭泣），再上溯日耳曼语源的『哭泣』词根；本义是为失去的东西流泪，引申为对已发生之事的懊悔——后悔的底层情绪一直是『心痛』。",
-    "mnemonic": "regret 的老本义是『为失去而哭』：后悔就是心里在为一件事掉眼泪——痛感越强，词就记得越牢。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Regret' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都通用；另外在 We regret to inform you... 里是正式通知坏消息的礼貌套语。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地共同的表达后悔的核心词。",
-     "evidence": [
-      "美国商务邮件的固定套语 We regret to inform you",
-      "日常口语高频句型 I regret it / You'll regret it"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "rɪ ˈɡrɛt",
-     "fastIpa": "rɪˈɡrɛt",
-     "notes": "重音在第二音节；词尾 -et 读 /ɛt/，t 要送气清楚。"
-    },
-    "usageNotes": "regret 后接动名词表示后悔做过的事（regret doing），接不定式多用于正式告知坏消息（regret to inform/say）；名词 regret 还可作『遗憾』，如 my biggest regret。"
-   }
-  },
-  {
-   "id": "05",
-   "word": "expiate",
-   "chinese": "赎罪",
-   "ipa": "ˈɛkspieɪt",
-   "image": "vocab/apologizing/05.webp",
-   "analysis": {
-    "sense": "To make amends for a serious wrong or sin, usually by suffering, sacrifice, or good deeds.",
-    "definition": "To atone for guilt or wrongdoing, traditionally through punishment, penance, or acts that cancel out the offense.",
-    "forms": [
-     "expiated",
-     "expiating",
-     "expiates"
-    ],
-    "wordFamily": [
-     {
-      "word": "expiation",
-      "pos": "noun",
-      "chinese": "赎罪"
-     },
-     {
-      "word": "expiatory",
-      "pos": "adjective",
-      "chinese": "赎罪的"
-     }
-    ],
-    "synonyms": [
-     "atone for",
-     "make amends for",
-     "redeem"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "expatriate",
-     "explicate"
-    ],
-    "examples": [
-     "He tried to expiate his guilt by volunteering every weekend for years.",
-     "In the novel, the character seeks to expiate his sins through sacrifice."
-    ],
-    "history": "源自拉丁语 expiare（彻底赎清），由 ex-（完全）加 piare（安抚神灵、履行宗教义务）构成；在宗教语境里指通过苦行或献祭把罪『洗干净』，世俗化后保留『以重大代价抵消重罪』的分量。",
-    "mnemonic": "expiate 和 expatriate（移居国外）只差几个字母：一个是『把罪赎掉』，一个是『把人搬走』——记词先记 expi- 这截是『赎』。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Expiate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "非常正式、带宗教与文学色彩；日常小过错绝不用它，美国人平时说 sorry 或 make up for 就够了。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，但两地都只出现在正式、宗教或文学语境里；本卡按美式读法收录。",
-     "evidence": [
-      "美国文学与宗教文本中赎罪主题的常用词",
-      "词典标注为通用正式词，无英式专有标记"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈɛk spi eɪt",
-     "fastIpa": "ˈɛkspieɪt",
-     "notes": "重音在第一音节；-piate 读 /pieɪt/，是三个音的连读，别读成两截。"
-    },
-    "usageNotes": "expiate 的对象是 guilt/sins/crimes 这类重罪，且通常要付出真实代价；它比 atone 更强调『受罚赎清』，语气最重的一档。"
-   }
-  },
-  {
-   "id": "06",
-   "word": "remorse",
-   "chinese": "悔恨",
-   "ipa": "rɪˈmɔrs",
-   "image": "vocab/apologizing/06.webp",
-   "analysis": {
-    "sense": "A deep, painful feeling of guilt and regret for something wrong you have done.",
-    "definition": "Deep regret and guilt that keeps troubling your conscience after you realize the harm you caused.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "remorseful",
-      "pos": "adjective",
-      "chinese": "悔恨的"
-     },
-     {
-      "word": "remorseless",
-      "pos": "adjective",
-      "chinese": "无悔意的；无情的"
-     }
-    ],
-    "synonyms": [
-     "regret",
-     "guilt",
-     "contrition"
-    ],
-    "antonyms": [
-     "pride",
-     "satisfaction"
-    ],
-    "confusables": [
-     "remorseful",
-     "remorseless"
-    ],
-    "examples": [
-     "He showed no remorse for what he had done.",
-     "Filled with remorse, she wrote a long letter of apology."
-    ],
-    "history": "源自拉丁语 remordere（反复咬），由 re-（反复）加 mordere（咬）构成；字面是良心『一口一口地反咬你』——悔恨之所以用这个词，就是因为它像被自己的良心啃噬。",
-    "mnemonic": "remorse 的画面最狠：良心长了牙，反反复复咬你——睡不着、放不下，就是 remorse 在咬人。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Remorse' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "语气较重，多用于新闻、法庭和书面叙述（show no remorse 是报道罪犯的固定说法）；日常小事用 guilt 或 regret 更自然。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报给的是英式读法（无 r 音的 /mɔːs/），本卡按美式儿化读法 rɪˈmɔrs 收录。",
-     "evidence": [
-      "美国犯罪新闻的高频句式 The defendant showed no remorse",
-      "美式发音带 r 音 /mɔrs/，区别于英式长音"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "rɪ ˈmɔrs",
-     "fastIpa": "rɪˈmɔrs",
-     "notes": "重音在第二音节；美式读法里 or 带 r 音 /ɔr/，词尾 s 清音别浊化。"
-    },
-    "usageNotes": "remorse 是不可数名词，常与 show/feel/filled with 搭配；它比 regret 深一层：regret 可以只是遗憾，remorse 一定带着道德上的自责。"
-   }
-  },
-  {
-   "id": "07",
-   "word": "penance",
-   "chinese": "赎罪；自罚",
-   "ipa": "ˈpɛnəns",
-   "image": "vocab/apologizing/07.webp",
-   "analysis": {
-    "sense": "An act you do, or suffering you accept, to show you are sorry and make up for something wrong.",
-    "definition": "A voluntary act of self-punishment or devotion performed to express sorrow for sins and earn forgiveness, originally in a religious setting.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "penitent",
-      "pos": "adjective",
-      "chinese": "忏悔的"
-     },
-     {
-      "word": "penitence",
-      "pos": "noun",
-      "chinese": "忏悔；悔改"
-     }
-    ],
-    "synonyms": [
-     "atonement",
-     "repentance"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "penalty",
-     "penance vs repentance"
-    ],
-    "examples": [
-     "He did penance for his mistakes by working at the shelter every Sunday.",
-     "In the old tradition, fasting was a common form of penance."
-    ],
-    "history": "源自拉丁语 paenitentia（后悔、忏悔），与 pain（痛苦）同源家族；在天主教传统里 penance 是告解后神父指定的赎罪功课（祈祷、斋戒、善行），后泛指一切『用受苦来赎错』的行为。",
-    "mnemonic": "penance 和 pain 是亲戚：主动让自己『痛一下』来赎错——受苦就是它的记忆点。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Penance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "带宗教色彩的正式词；日常口语里多以比喻义出现（把苦差事说成 penance）。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，宗教来源相同；注意海报把 gloss 写成『苦修』，那是 ascetic practice 的概念，penance 的准确含义是为赎罪而做的自罚或功课，本卡已订正为『赎罪；自罚』。",
-     "evidence": [
-      "美国日常比喻用法，如报表工作被戏称为 penance",
-      "天主教语境在美国同样使用 do penance 的说法"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈpɛ nəns",
-     "fastIpa": "ˈpɛnəns",
-     "notes": "重音在第一音节；两音节，中间弱读成 /ə/，别读成三音节。"
-    },
-    "usageNotes": "最常见搭配是 do penance (for something)；它强调『做出来的赎罪行为』，而 repentance/penitence 强调内心的忏悔状态，两者别混。"
-   }
-  },
-  {
-   "id": "08",
-   "word": "contrite",
-   "chinese": "悔悟的",
-   "ipa": "kənˈtraɪt",
-   "image": "vocab/apologizing/08.webp",
-   "analysis": {
-    "sense": "Feeling and showing deep regret and guilt for something wrong, and genuinely wanting to make up for it.",
-    "definition": "Deeply sorry and humbled by guilt, in a way that shows real repentance rather than a forced apology.",
-    "forms": [
-     "contritely"
-    ],
-    "wordFamily": [
-     {
-      "word": "contrition",
-      "pos": "noun",
-      "chinese": "悔悟；痛悔"
-     }
-    ],
-    "synonyms": [
-     "remorseful",
-     "penitent",
-     "repentant"
-    ],
-    "antonyms": [
-     "unrepentant",
-     "defiant",
-     "shameless"
-    ],
-    "confusables": [
-     "contrive"
-    ],
-    "examples": [
-     "He sounded truly contrite when he apologized to the whole team.",
-     "The CEO gave a contrite apology after the scandal broke."
-    ],
-    "history": "源自拉丁语 contritus（磨碎的、压碎的），是 conterere（彻底碾碎）的过去分词；神学里指罪人的心被『碾碎』般痛悔——contrite 的画面是心碎成粉末的悔意，分量比 sorry 重得多。",
-    "mnemonic": "contrite 的本义是『被碾碎』：真心悔悟的人，心像被磨成了粉——记住这个破碎感，就记住它的分量。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Contrite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "正式而略带文学/宗教色彩，多用来形容道歉的态度（a contrite apology）；日常口语里说 genuinely sorry 更常见。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用正式词，无地区差异；本卡按美式读法 kənˈtraɪt 收录。",
-     "evidence": [
-      "美国新闻形容公开道歉态度的常用词，如 a contrite statement",
-      "词典标注为通用正式形容词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "kən ˈtraɪt",
-     "fastIpa": "kənˈtraɪt",
-     "notes": "重音在第二音节；首音节弱读 /kən/，-trite 读 /traɪt/，和 right 同韵。"
-    },
-    "usageNotes": "contrite 修饰人或道歉的态度，强调『发自内心的痛悔』；公关式的假道歉正好相反，报道里常用 not contrite enough 来批评诚意不足。"
-   }
-  },
-  {
-   "id": "09",
-   "word": "sorrow",
-   "chinese": "悲伤",
-   "ipa": "ˈsɑroʊ",
-   "image": "vocab/apologizing/09.webp",
-   "analysis": {
-    "sense": "A deep feeling of sadness and distress, often caused by loss, disappointment, or regret.",
-    "definition": "Deep sadness or mental suffering, especially over loss or misfortune; in older or formal use, it can also carry regret.",
-    "forms": [
-     "sorrows"
-    ],
-    "wordFamily": [
-     {
-      "word": "sorrowful",
-      "pos": "adjective",
-      "chinese": "悲伤的"
-     },
-     {
-      "word": "sorry",
-      "pos": "adjective",
-      "chinese": "对不起的；难过的"
-     }
-    ],
-    "synonyms": [
-     "grief",
-     "sadness",
-     "anguish"
-    ],
-    "antonyms": [
-     "joy",
-     "delight"
-    ],
-    "confusables": [
-     "sorry",
-     "sorrowful"
-    ],
-    "examples": [
-     "She expressed her sorrow over the loss of her old friend.",
-     "His eyes were full of sorrow when he talked about the past."
-    ],
-    "history": "源自古英语 sorg（悲伤、忧虑），与德语 Sorge（担忧）同源；sorry 正是它的同族后代——道歉词 sorry 的老本义就是『心里悲伤难受』，sorrow 保留了这份最原始的痛感。",
-    "mnemonic": "sorrow 和 sorry 是一家人：心里装满 sorrow 的状态，就是说 sorry 时的那种难受——两个词一起记。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sorrow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都可用，但语气比 sadness 深沉、略带文学感；日常小事说 sad 就够了，大事（丧亲、灾难）才用 sorrow。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报标音拼写混乱，本卡按美式读法 ˈsɑroʊ（首元音 /ɑ/、词尾 /oʊ/）重标。",
-     "evidence": [
-      "美国悼念与慰问用语，如 express sorrow / deep sorrow",
-      "美式发音词尾 -ow 读 /oʊ/"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈsɑ roʊ",
-     "fastIpa": "ˈsɑroʊ",
-     "notes": "重音在第一音节；词尾 -ow 读双元音 /oʊ/，不要读成单音节的长音。"
-    },
-    "usageNotes": "在本主题里 sorrow 对应的是『因过错或损失而悲伤』的一面；它本身不是道歉词，正式慰问里 express one's sorrow 是向对方致哀、致歉意的固定说法。"
-   }
-  },
-  {
-   "id": "10",
-   "word": "forgive",
-   "chinese": "原谅",
-   "ipa": "fɚˈɡɪv",
-   "image": "vocab/apologizing/10.webp",
-   "analysis": {
-    "sense": "To stop being angry or resentful toward someone who hurt or offended you, and let go of the blame.",
-    "definition": "To pardon someone for a mistake or offense and stop holding it against them; the response an apology hopes to earn.",
-    "forms": [
-     "forgave",
-     "forgiven",
-     "forgiving"
-    ],
-    "wordFamily": [
-     {
-      "word": "forgiveness",
-      "pos": "noun",
-      "chinese": "原谅；宽恕"
-     },
-     {
-      "word": "forgiving",
-      "pos": "adjective",
-      "chinese": "宽容的"
-     }
-    ],
-    "synonyms": [
-     "pardon",
-     "excuse",
-     "let go"
-    ],
-    "antonyms": [
-     "blame",
-     "resent",
-     "punish"
-    ],
-    "confusables": [
-     "forgive vs forget"
-    ],
-    "examples": [
-     "Please forgive me — I didn't mean to hurt you.",
-     "It took her months to forgive him for lying."
-    ],
-    "history": "源自古英语 forgiefan（完全给予、放弃追究），由 for-（完全）加 giefan（给）构成；字面是『把对方欠你的那笔账一笔勾销地送掉』——原谅的本质就是放弃索偿。",
-    "mnemonic": "forgive = for（完全）+ give（给）：把对方欠你的道歉账『完全送掉』、不再追讨，就是原谅。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Forgive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "日常与正式场合都通用；Forgive me 是略正式的请求原谅说法，口语里接在道歉后面非常自然。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；本卡按美式弱读读法 fɚˈɡɪv 收录（首音节儿化弱读）。",
-     "evidence": [
-      "美国日常高频句 Forgive me for asking / Please forgive me",
-      "美式口语中首音节常弱读为 /fɚ/"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "fɚ ˈɡɪv",
-     "fastIpa": "fɚˈɡɪv",
-     "notes": "重音在第二音节；首音节在美式口语里弱读成儿化的 /fɚ/，别读得太重。"
-    },
-    "usageNotes": "结构是 forgive someone for something；Forgive me for... 是打扰或冒昧提问前的礼貌开场。注意 forgive and forget 是固定搭配，意为既往不咎。"
-   }
-  },
-  {
-   "id": "11",
-   "word": "guilty",
-   "chinese": "内疚的",
-   "ipa": "ˈɡɪlti",
-   "image": "vocab/apologizing/11.webp",
-   "analysis": {
-    "sense": "Feeling ashamed and sorry because you know you did something wrong; also, legally responsible for a crime.",
-    "definition": "Feeling regret and self-blame for a wrong you committed; in law, having been proven responsible for an offense.",
-    "forms": [
-     "guiltily",
-     "guiltier",
-     "guiltiest"
-    ],
-    "wordFamily": [
-     {
-      "word": "guilt",
-      "pos": "noun",
-      "chinese": "内疚；罪责"
-     },
-     {
-      "word": "guilt-trip",
-      "pos": "verb",
-      "chinese": "使（某人）内疚"
-     }
-    ],
-    "synonyms": [
-     "ashamed",
-     "remorseful",
-     "sorry"
-    ],
-    "antonyms": [
-     "innocent",
-     "proud"
-    ],
-    "confusables": [
-     "guilt vs guilty"
-    ],
-    "examples": [
-     "I feel guilty about forgetting her birthday.",
-     "He felt so guilty that he confessed everything."
-    ],
-    "history": "源自古英语 gylt（罪行、债务），guilty 就是『带着 gylt 的状态』；这个词从一开始就同时管着法律上的『有罪』和良心上的『有愧』，两种含义靠语境区分，至今未分家。",
-    "mnemonic": "guilty 的根是 guilt（罪责感）：心里背着一笔 guilt，走路都抬不起头——那种沉重感就是 guilty。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Guilty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语高频词（feel guilty）；在法庭语境里它同时是正式法律词（plead guilty / not guilty）。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，法律义与内疚义两地相同。",
-     "evidence": [
-      "美国日常说法 feel guilty about... 是表达内疚的默认句型",
-      "法庭用语 plead not guilty 在美国影视中极常见"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈɡɪl ti",
-     "fastIpa": "ˈɡɪlti",
-     "notes": "重音在第一音节；u 不发音，别读成『古一提』；-ty 读 /ti/。"
-    },
-    "usageNotes": "feel guilty about/for... 表内疚；guilty pleasure（罪恶的快乐）是美国口语热词，指明知不该却忍不住喜欢的东西，别按字面理解成道歉。"
-   }
-  },
-  {
-   "id": "12",
-   "word": "pardon",
-   "chinese": "宽恕",
-   "ipa": "ˈpɑrdən",
-   "image": "vocab/apologizing/12.webp",
-   "analysis": {
-    "sense": "To forgive someone for an offense; as a noun, official forgiveness, including a legal pardon that frees someone from punishment.",
-    "definition": "To forgive or excuse an offense; also an official act — by a president or governor — that releases someone from legal punishment.",
-    "forms": [
-     "pardoned",
-     "pardoning",
-     "pardons"
-    ],
-    "wordFamily": [
-     {
-      "word": "pardonable",
-      "pos": "adjective",
-      "chinese": "可原谅的"
-     },
-     {
-      "word": "unpardonable",
-      "pos": "adjective",
-      "chinese": "不可原谅的"
-     }
-    ],
-    "synonyms": [
-     "forgive",
-     "excuse",
-     "overlook"
-    ],
-    "antonyms": [
-     "punish",
-     "blame"
-    ],
-    "confusables": [
-     "pardon vs forgive"
-    ],
-    "examples": [
-     "Pardon me for interrupting, but we need to leave now.",
-     "The governor granted him a full pardon."
-    ],
-    "history": "源自拉丁语 perdonare（完全赠予、免除），经古法语 pardon 进入英语；本义与 forgive 殊途同归——都是『把罪账一笔赠销』，后来 pardon 多分到了官方、法律的那一半。",
-    "mnemonic": "pardon 的画面是盖着官印的赦免令：连总统都能签 pardon 免人刑罚——记住它的『官方分量』。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Pardon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "Pardon me 是日常礼貌语；作名词指特赦时是正式法律词。语气整体比 forgive 正式一档。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报给的是英式读法（无 r 音），本卡按美式读法 ˈpɑrdən 收录。总统特赦（presidential pardon）是美国语境里的高频用法。",
-     "evidence": [
-      "美国总统特赦 presidential pardon 是新闻高频词",
-      "日常礼貌语 Pardon me / I beg your pardon 在美国通用"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈpɑr dən",
-     "fastIpa": "ˈpɑrdən",
-     "notes": "重音在第一音节；美式读法带 r 音 /pɑr-/，词尾弱读 /dən/，d 要发出来。"
-    },
-    "usageNotes": "I beg your pardon 在美国既可作郑重道歉，也可（升调）表示『你说什么？』或不满，语气靠语调区分；法律义的 pardon 只能由官方授予。"
-   }
-  },
-  {
-   "id": "13",
-   "word": "apologetic",
-   "chinese": "道歉的",
-   "ipa": "əˌpɑləˈdʒɛtɪk",
-   "image": "vocab/apologizing/13.webp",
-   "analysis": {
-    "sense": "Showing that you are sorry, through your words, tone, or behavior; full of regret for something you did.",
-    "definition": "Expressing apology or regret; used for a person's tone, look, letter, or manner when they acknowledge a fault.",
-    "forms": [
-     "apologetically"
-    ],
-    "wordFamily": [
-     {
+    {
+      "id": "02",
       "word": "apologize",
-      "pos": "verb",
-      "chinese": "道歉"
-     },
-     {
-      "word": "apology",
-      "pos": "noun",
-      "chinese": "道歉；歉意"
-     }
-    ],
-    "synonyms": [
-     "sorry",
-     "remorseful",
-     "contrite"
-    ],
-    "antonyms": [
-     "unapologetic",
-     "defiant"
-    ],
-    "confusables": [
-     "apologetic vs apologist"
-    ],
-    "examples": [
-     "She gave me an apologetic smile and handed back the book.",
-     "He was very apologetic about the mix-up."
-    ],
-    "history": "与 apologize 同源（希腊语 apologia）；apologetic 在 17 世纪先作『辩护的』，19 世纪后随 apologize 一起漂移成『道歉的』——注意 apologist（辩护者）保留了老含义，两词今天分工明确。",
-    "mnemonic": "apologetic 就是 apologize 的形容词脸：一个人满脸歉意、语气发软的样子，就是 apologetic。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Apologetic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都通用，形容语气、表情、信件都很自然；正式程度居中。"
+      "chinese": "道歉",
+      "ipa": "/əˈpɑləˌdʒaɪz/",
+      "image": "vocab/apologizing/02.webp",
+      "analysis": {
+        "translation": "道歉；致歉",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'apologize' is the standard American verb for saying sorry, with the American '-ize' spelling; in casual speech people often just say 'I'm sorry', while 'I apologize' sounds more formal and serious.",
+          "evidence": [
+            "American spelling is 'apologize'; British English often writes 'apologise'.",
+            "'I apologize for the inconvenience' is a fixed phrase in American customer service.",
+            "'Apologize to someone for something' is the standard pattern."
+          ]
+        },
+        "terms": [
+          {
+            "term": "apologize",
+            "chinese": "道歉；致歉",
+            "ipa": "/əˈpɑləˌdʒaɪz/",
+            "originalMeaning": "To say that you are sorry for something wrong you did or for a problem you caused. More formal than simply saying 'sorry'.",
+            "synonyms": [
+              "say sorry",
+              "express regret",
+              "make amends"
+            ],
+            "antonyms": [
+              "refuse to apologize",
+              "justify",
+              "defend"
+            ],
+            "examples": [
+              "I apologize for missing your call — I was in a meeting.",
+              "He finally apologized to his neighbor for the loud party."
+            ],
+            "historicalEvolution": "From 'apology', from Greek 'apologia' (a speech in defense). In the late 1500s 'apologize' meant to defend or justify oneself in speech or writing; by the 1700s it had shifted to the modern sense of expressing regret."
+          },
+          {
+            "term": "apologize for the inconvenience",
+            "chinese": "对造成的不便深表歉意",
+            "ipa": "/əˈpɑləˌdʒaɪz fɚ ði ˌɪnkənˈvinjəns/",
+            "originalMeaning": "A standard polite formula used by businesses and officials to say sorry for a delay, disruption, or problem. Formal and often formulaic.",
+            "synonyms": [
+              "sorry for the trouble",
+              "regret any inconvenience"
+            ],
+            "antonyms": [
+              "thank you for your patience"
+            ],
+            "examples": [
+              "We apologize for the inconvenience while the elevator is under repair.",
+              "The pilot apologized for the inconvenience and promised to make up time in the air."
+            ],
+            "historicalEvolution": "A 20th-century business and public-notice formula; it is so common in American customer service that it can sound insincere if overused."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈpɑl.ə.ˌdʒaɪz/",
+          "fastIpa": "/əˈpɑləˌdʒaɪz/",
+          "carefulSpeakerGuide": "Four syllables: uh-PAH-luh-jize. Main stress on the second syllable with American open 'ah'; the first and third vowels are weak schwas; the last syllable has 'eye' and a voiced z.",
+          "fastSpeechFeatures": [
+            "The first syllable is a very short schwa: /əˈpɑl/.",
+            "In 'I apologize' the two vowels link: /aɪ‿əˈpɑlədʒaɪz/."
+          ],
+          "intonationAndChunking": "In 'I aPOLogize for the DElay' the stresses fall on POL and DE, with the final fall on DE.",
+          "keyDifference": "Stress the second syllable (a-POL-o-gize), keep the other vowels weak, and voice the final z instead of 's'."
+        },
+        "grammar": {
+          "structure": "Intransitive verb with prepositional complements",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "apologize",
+              "explanation": "Intransitive: 'apologize to someone for something / for doing something'. Never takes a direct object: 'apologize to her', not 'apologize her'. Forms: apologize, apologized, apologizing. Word family: 'apology' (noun: 'make/offer an apology'), 'apologetic' (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man stands on his neighbor's front porch in the morning, hand on his chest and head slightly bowed, apologizing to an older woman holding a coffee mug; medium shot, soft morning sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈpɑləˌdʒaɪz/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报标音把重音和元音都标乱了，本卡按标准美式读法 əˌpɑləˈdʒɛtɪk 重标。",
-     "evidence": [
-      "美国客服与职场语境常用词，如 an apologetic email",
-      "美式发音主重音在第四音节 -get- 上"
-     ]
+    {
+      "id": "03",
+      "word": "sorry",
+      "chinese": "对不起",
+      "ipa": "/ˈsɑri/",
+      "image": "vocab/apologizing/03.webp",
+      "analysis": {
+        "translation": "对不起；抱歉",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — 'sorry' is the core American apology word, used for apologies, sympathy, and polite interruptions; Americans say 'Sorry?' or 'Excuse me?' less than 'What?' or 'Sorry, what was that?' to ask someone to repeat.",
+          "evidence": [
+            "'I'm sorry' is the natural full apology; 'Sorry!' alone is quick and casual.",
+            "'I'm sorry for your loss' is the standard American condolence.",
+            "Americans say 'sorry' less reflexively than British speakers; 'Excuse me' is often used for bumping past someone."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sorry",
+            "chinese": "对不起；抱歉；遗憾的",
+            "ipa": "/ˈsɑri/",
+            "originalMeaning": "Feeling regret for something you did, or sympathy for someone else's misfortune; also used as a quick apology or to ask someone to repeat something.",
+            "synonyms": [
+              "apologetic",
+              "regretful",
+              "remorseful",
+              "my bad"
+            ],
+            "antonyms": [
+              "unapologetic",
+              "unrepentant"
+            ],
+            "examples": [
+              "Sorry I'm late — the subway was stuck between stations.",
+              "I was so sorry to hear about your grandfather."
+            ],
+            "historicalEvolution": "From Old English 'sārig' (distressed, grieved), from 'sār' (sore, pain). Despite the similar spelling, it is not related to 'sorrow'. The use as a short apology developed in the 1800s."
+          },
+          {
+            "term": "feel sorry for",
+            "chinese": "同情；可怜",
+            "ipa": "/ˈfil ˈsɑri fɚ/",
+            "originalMeaning": "To feel sympathy or pity for someone in a bad situation; 'feel sorry for yourself' means to wallow in self-pity.",
+            "synonyms": [
+              "pity",
+              "sympathize with",
+              "feel bad for"
+            ],
+            "antonyms": [
+              "envy",
+              "resent"
+            ],
+            "examples": [
+              "I felt sorry for the new kid eating lunch alone.",
+              "Stop feeling sorry for yourself and call your friends."
+            ],
+            "historicalEvolution": "A combination of 'feel' and 'sorry' in its sympathy sense, common since the 1700s."
+          },
+          {
+            "term": "sorry for your loss",
+            "chinese": "节哀顺变",
+            "ipa": "/ˈsɑri fɚ jɚ ˈlɔs/",
+            "originalMeaning": "The standard formula for expressing sympathy to someone whose relative or friend has died; usually 'I'm sorry for your loss'.",
+            "synonyms": [
+              "my condolences",
+              "my deepest sympathy"
+            ],
+            "antonyms": [
+              "congratulations"
+            ],
+            "examples": [
+              "At the funeral, she hugged the widow and said, 'I'm so sorry for your loss.'",
+              "The nurse told the family she was sorry for their loss."
+            ],
+            "historicalEvolution": "A 20th-century condolence formula in American English, now so widespread that some feel it sounds routine."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɑr.i/",
+          "fastIpa": "/ˈsɑri/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SAH-ree. American English uses the open 'ah' of 'father' (many Americans also say 'SOR-ee'); then a clear r and a short 'ee'.",
+          "fastSpeechFeatures": [
+            "'I'm sorry' links: /aɪm ˈsɑri/, often with 'I'm' reduced to /əm/.",
+            "Some Americans say /ˈsɔri/, rhyming with 'story'; both are standard."
+          ],
+          "intonationAndChunking": "As an apology: 'I'm SORry↘' (falling). To ask for repetition: 'SORry↗?' (rising). In 'I'm SO SORry' the extra stress on SO intensifies it.",
+          "keyDifference": "Avoid British 'SOR-ee' with a rounded short o; use American 'SAH-ree' and a real r. Use a rising tone only when asking someone to repeat."
+        },
+        "grammar": {
+          "structure": "Adjective (predicative); also interjection",
+          "points": [
+            {
+              "label": "Predicative adjective",
+              "excerpt": "sorry",
+              "explanation": "Used after a linking verb: 'I'm sorry', 'feel sorry'. Patterns: 'sorry for/about something', 'sorry (that) + clause', 'sorry to + verb' ('sorry to bother you'), 'feel sorry for someone' (pity). Before a noun it means pathetic or poor: 'a sorry state', 'a sorry excuse'. Forms: sorrier, sorriest."
+            },
+            {
+              "label": "Interjection",
+              "excerpt": "sorry",
+              "explanation": "On its own, 'Sorry!' is a quick apology; 'Sorry?' with rising tone asks someone to repeat. It is not an adverb; do not say 'I sorry'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman on a busy city sidewalk winces apologetically, hands raised, after accidentally bumping a man and making him spill his coffee; medium shot, bright morning street light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑri/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ə ˌpɑ lə ˈdʒɛ tɪk",
-     "fastIpa": "əˌpɑləˈdʒɛtɪk",
-     "notes": "五音节，主重音在 -get-（/dʒɛt/）；开头的 ə 弱读，别逐个音节平均用力。"
+    {
+      "id": "04",
+      "word": "regret",
+      "chinese": "后悔",
+      "ipa": "/rəˈɡrɛt/",
+      "image": "vocab/apologizing/04.webp",
+      "analysis": {
+        "translation": "后悔；遗憾",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'regret' is natural in American English as a verb and noun; in everyday speech it describes wishing you had acted differently, and in formal writing 'We regret to inform you' is a polite way to deliver bad news.",
+          "evidence": [
+            "Everyday: 'I regret not going', 'No regrets'.",
+            "Formal business letters and notices: 'We regret to inform you that…'.",
+            "Public statements often use 'regret' to express sorrow without a full apology: 'The company regrets any confusion.'"
+          ]
+        },
+        "terms": [
+          {
+            "term": "regret",
+            "chinese": "后悔；遗憾",
+            "ipa": "/rɪˈɡrɛt/",
+            "originalMeaning": "To feel sorry or disappointed about something you did or failed to do and wish it had been different; also, formally, to be sorry to have to say something unwelcome.",
+            "synonyms": [
+              "rue",
+              "be sorry about",
+              "lament",
+              "repent"
+            ],
+            "antonyms": [
+              "be glad about",
+              "celebrate",
+              "be proud of"
+            ],
+            "examples": [
+              "I regret not studying abroad when I had the chance.",
+              "We regret to inform you that the concert has been canceled."
+            ],
+            "historicalEvolution": "From Old French 'regreter' (to lament, to mourn the dead), of uncertain origin, perhaps from a Germanic root related to 'greet' in the old sense 'weep'. It entered English in the 1300s."
+          },
+          {
+            "term": "regret doing something",
+            "chinese": "后悔做了某事",
+            "ipa": "/rɪˈɡrɛt ˈduɪŋ ˌsʌmθɪŋ/",
+            "originalMeaning": "To wish you had not done something in the past. Contrast 'regret to do', which means to be sorry about what you are about to say.",
+            "synonyms": [
+              "wish you hadn't done",
+              "kick yourself for doing"
+            ],
+            "antonyms": [
+              "be glad you did"
+            ],
+            "examples": [
+              "She regrets quitting piano lessons when she was twelve.",
+              "You'll regret skipping breakfast once we're halfway up the mountain."
+            ],
+            "historicalEvolution": "The verb-plus-gerund pattern became the standard way to refer to past actions in modern English, while 'regret to' plus infinitive became the formal announcement pattern."
+          },
+          {
+            "term": "no regrets",
+            "chinese": "无怨无悔",
+            "ipa": "/ˈnoʊ rɪˈɡrɛts/",
+            "originalMeaning": "A statement that you are not sorry about a decision or experience, even if it turned out badly; a common motto.",
+            "synonyms": [
+              "no second thoughts",
+              "I'd do it again"
+            ],
+            "antonyms": [
+              "second thoughts",
+              "buyer's remorse"
+            ],
+            "examples": [
+              "I spent my savings on that trip, and I have no regrets.",
+              "He left his corporate job to open a bakery — no regrets."
+            ],
+            "historicalEvolution": "A set phrase built on the noun 'regret'; it became a popular motto in the 20th century, helped by the French song 'Non, je ne regrette rien' (1960)."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/rɪ.ˈɡrɛt/",
+          "fastIpa": "/rəˈɡrɛt/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: rih-GRET. The first syllable is weak; the second has 'gr' and the short 'e' of 'bed', ending in t.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /rəˈɡrɛt/.",
+            "In 'regretted' and 'regret it' the t flaps: /rəˈɡrɛɾɪd/, /rəˈɡrɛɾ ɪt/."
+          ],
+          "intonationAndChunking": "In 'I reGRET it↘' the fall is on GRET. In 'NO reGRETS' both NO and GRETS are stressed.",
+          "keyDifference": "Stress the second syllable; 'REE-gret' with first-syllable stress is wrong."
+        },
+        "grammar": {
+          "structure": "Transitive verb; also countable or uncountable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "regret",
+              "explanation": "Forms: regret, regretted, regretting (t doubles). Patterns: 'regret + noun', 'regret + -ing' (a past action: 'I regret saying that'), 'regret + that-clause', 'regret to + verb' (formal announcement: 'We regret to inform you'). The meaning changes between '-ing' and 'to'."
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "regret",
+              "explanation": "Countable: 'one of my biggest regrets', 'no regrets'. Uncountable for the feeling: 'with deep regret'. Adjectives: 'regretful' (feeling regret) vs. 'regrettable' (deserving regret: 'a regrettable mistake')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a middle-aged man sits alone on a park bench at dusk holding an old photograph, staring into the distance with a wistful, regretful expression; medium shot, warm low evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈɡrɛt/"
+      }
     },
-    "usageNotes": "最常见搭配 be apologetic about/for something 和 an apologetic tone/letter；它的反义词 unapologetic（毫无歉意、理直气壮）在美国媒体里同样高频。"
-   }
-  },
-  {
-   "id": "14",
-   "word": "excuse",
-   "chinese": "借口",
-   "ipa": "ɪkˈskjus",
-   "image": "vocab/apologizing/14.webp",
-   "analysis": {
-    "sense": "As a noun: a reason given to explain a fault or absence, often one that is not fully true. The verb form means to forgive or justify.",
-    "definition": "A stated reason for doing something wrong or failing to do something, often weak or invented; the related verb (pronounced differently) means to pardon or release from duty.",
-    "forms": [
-     "excuses",
-     "excused",
-     "excusing"
-    ],
-    "wordFamily": [
-     {
-      "word": "excusable",
-      "pos": "adjective",
-      "chinese": "可原谅的"
-     },
-     {
-      "word": "inexcusable",
-      "pos": "adjective",
-      "chinese": "不可原谅的"
-     }
-    ],
-    "synonyms": [
-     "pretext",
-     "justification",
-     "alibi"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "excuse vs reason",
-     "excuse me"
-    ],
-    "examples": [
-     "That's no excuse for being rude to her.",
-     "He made up an excuse about the traffic."
-    ],
-    "history": "源自拉丁语 excusare（免除指控），由 ex-（出）加 causa（指控、案由）构成；字面是『把指控从身上摘掉』——借口的功能从词源时代起就是脱罪，难怪它常带贬义。",
-    "mnemonic": "excuse 的词根 causa 是『案由』：拿 excuse 就是想把身上的『案子』摘掉——所以它天生有点心虚。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Excuse' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "名词『借口』是日常高频词，略带贬义；动词 excuse 语气中性，Excuse me 则是万能礼貌语。"
+    {
+      "id": "05",
+      "word": "expiate",
+      "chinese": "赎罪",
+      "ipa": "/ˈɛkspieɪt/",
+      "image": "vocab/apologizing/05.webp",
+      "analysis": {
+        "translation": "赎罪；抵偿罪过",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'expiate' is correct but very formal and literary in American English; it appears in religious writing, history, and serious journalism, while everyday speech uses 'make up for' or 'atone for'.",
+          "evidence": [
+            "Rare in conversation; even in formal writing 'atone for' is far more common.",
+            "Mostly found in religious or literary contexts: 'expiate one's sins', 'expiate a crime'.",
+            "No difference between American and British usage."
+          ]
+        },
+        "terms": [
+          {
+            "term": "expiate",
+            "chinese": "赎罪；抵偿（罪过）",
+            "ipa": "/ˈɛkspiˌeɪt/",
+            "originalMeaning": "To make amends for guilt or wrongdoing, especially through punishment, suffering, or acts of penance that cancel out the offense. Very formal or literary.",
+            "synonyms": [
+              "atone for",
+              "make amends for",
+              "redeem",
+              "make up for"
+            ],
+            "antonyms": [
+              "compound",
+              "aggravate"
+            ],
+            "examples": [
+              "He spent the rest of his life volunteering at the shelter, as if to expiate the harm he had caused.",
+              "In the novel, the captain tries to expiate his cowardice by leading the final rescue."
+            ],
+            "historicalEvolution": "From Latin 'expiare' (to make amends, to purify by sacred rites), from 'ex-' (completely) plus 'piare' (to appease, purify), related to 'pius' (devout). It entered English in the late 1500s."
+          },
+          {
+            "term": "expiate one's sins",
+            "chinese": "赎清罪孽",
+            "ipa": "/ˈɛkspiˌeɪt wʌnz ˈsɪnz/",
+            "originalMeaning": "To pay for or cleanse oneself of sins, especially through religious penance or sacrifice; the most common collocation of 'expiate'.",
+            "synonyms": [
+              "atone for one's sins",
+              "do penance"
+            ],
+            "antonyms": [
+              "persist in sin"
+            ],
+            "examples": [
+              "Medieval pilgrims walked hundreds of miles to expiate their sins.",
+              "The film's hero believes only sacrifice can expiate his sins."
+            ],
+            "historicalEvolution": "A collocation rooted in the word's original Latin religious sense of purification through ritual; it has been standard in English religious writing since the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛk.spi.ˌeɪt/",
+          "fastIpa": "/ˈɛkspieɪt/",
+          "carefulSpeakerGuide": "Three syllables: EK-spee-ate. Main stress on the first syllable, a light 'ee' in the middle, and a secondary stress on 'ate' at the end.",
+          "fastSpeechFeatures": [
+            "A glide links the middle vowels: /ˈɛkspijeɪt/.",
+            "In 'expiated' the final t flaps: /ˈɛkspieɪɾɪd/."
+          ],
+          "intonationAndChunking": "In 'to EXpiate his SINS' the stresses fall on EX and SINS, with the final fall on SINS.",
+          "keyDifference": "Stress the first syllable (EX-pi-ate), and do not confuse it with 'expatriate' or 'expire'."
+        },
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "expiate",
+              "explanation": "Transitive, with the wrong as its object: 'expiate a crime / one's guilt / one's sins'. No preposition: not 'expiate for'. Forms: expiate, expiated, expiating. Noun: 'expiation' ('in expiation of his crimes'); adjective: 'expiatory'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a weathered pilgrim in simple clothes walks alone along a long dusty road toward a distant stone monastery, head bowed in penitence; wide shot, golden early-morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛkspieɪt/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；本卡按海报给的名词义『借口』收录，美式名词读法 ɪkˈskjus（词尾清音 s）。",
-     "evidence": [
-      "美国日常说法 That's no excuse / make up an excuse",
-      "礼貌语 Excuse me 是美国人借过、打断、道歉的默认开场"
-     ]
+    {
+      "id": "06",
+      "word": "remorse",
+      "chinese": "悔恨",
+      "ipa": "/rəˈmɔrs/",
+      "image": "vocab/apologizing/06.webp",
+      "analysis": {
+        "translation": "悔恨；懊悔",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'remorse' is the standard American word for deep guilt and regret over a wrong; it is common in courtroom reporting and serious conversation, slightly formal for casual chat.",
+          "evidence": [
+            "Frequent in American legal news: 'The defendant showed no remorse', 'expressed remorse at sentencing'.",
+            "'Buyer's remorse' (regret after a purchase) is a common American phrase.",
+            "In casual talk Americans more often say 'feel terrible' or 'feel really bad about it'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "remorse",
+            "chinese": "悔恨；懊悔",
+            "ipa": "/rɪˈmɔrs/",
+            "originalMeaning": "A deep, painful feeling of guilt and regret for a wrong one has done, especially when it continues to trouble one's conscience. Uncountable.",
+            "synonyms": [
+              "contrition",
+              "guilt",
+              "regret",
+              "repentance"
+            ],
+            "antonyms": [
+              "indifference",
+              "callousness",
+              "pride"
+            ],
+            "examples": [
+              "The judge noted that the driver showed no remorse for the crash.",
+              "She felt a wave of remorse after snapping at her son."
+            ],
+            "historicalEvolution": "From Old French 'remors', from Medieval Latin 'remorsum', from Latin 'remordere' (to bite again, to torment), from 're-' (again) plus 'mordere' (to bite). The image is of guilt that keeps biting the conscience."
+          },
+          {
+            "term": "buyer's remorse",
+            "chinese": "买后后悔",
+            "ipa": "/ˈbaɪɚz rɪˈmɔrs/",
+            "originalMeaning": "The feeling of regret after buying something, especially something expensive, wondering whether it was a mistake.",
+            "synonyms": [
+              "post-purchase regret",
+              "second thoughts"
+            ],
+            "antonyms": [
+              "satisfaction",
+              "no regrets"
+            ],
+            "examples": [
+              "I had serious buyer's remorse the day after I bought the sports car.",
+              "Some stores offer easy returns to reduce buyer's remorse."
+            ],
+            "historicalEvolution": "An American phrase from real-estate and sales language in the mid-20th century; it now applies loosely to any decision one regrets right after making it."
+          },
+          {
+            "term": "show no remorse",
+            "chinese": "毫无悔意",
+            "ipa": "/ˈʃoʊ ˈnoʊ rɪˈmɔrs/",
+            "originalMeaning": "To give no sign of feeling guilty or sorry for a wrong; common in court and crime reporting.",
+            "synonyms": [
+              "be unrepentant",
+              "be unapologetic"
+            ],
+            "antonyms": [
+              "express remorse",
+              "show contrition"
+            ],
+            "examples": [
+              "The prosecutor said the defendant showed no remorse during the trial.",
+              "He showed no remorse after spreading rumors about his coworker."
+            ],
+            "historicalEvolution": "A collocation that grew common in legal reporting, where a defendant's remorse can affect sentencing."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/rɪ.ˈmɔrs/",
+          "fastIpa": "/rəˈmɔrs/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: rih-MORSE. The second syllable sounds like 'Morse' (as in Morse code): rounded 'or' with a clear American r and a final s.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /rəˈmɔrs/.",
+            "Many Americans pronounce the stressed vowel slightly closer: /rəˈmoʊrs/."
+          ],
+          "intonationAndChunking": "In 'he showed NO reMORSE↘' the strongest stress and fall are on MORSE, with NO also prominent.",
+          "keyDifference": "Stress the second syllable and pronounce both r sounds; the end is 's', not 'z'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "remorse",
+              "explanation": "No plural and no 'a': 'He felt remorse', not 'a remorse'. Common verbs: 'feel / show / express remorse'. Preposition: 'remorse for/over something'. Adjectives: 'remorseful' (feeling remorse), 'remorseless' (cruel and without pity)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man sits on the edge of his bed with his head in his hands next to a broken framed family photo on the floor, looking guilty and miserable; medium shot, dim gray morning light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈmɔrs/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ɪk ˈskjus",
-     "fastIpa": "ɪkˈskjus",
-     "notes": "名词读 /s/ 结尾（skjus），动词读 /z/ 结尾（skjuz）——同形不同音，这是本词最容易错的一点；海报标的是名词读法。"
+    {
+      "id": "07",
+      "word": "penance",
+      "chinese": "赎罪；自罚",
+      "ipa": "/ˈpɛnn̩s/",
+      "image": "vocab/apologizing/07.webp",
+      "analysis": {
+        "translation": "赎罪；补过的苦行",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'penance' is standard American English: technical in Catholic contexts and used figuratively, often humorously, for any unpleasant task done to make up for something ('As penance, I did the dishes all week').",
+          "evidence": [
+            "In Catholicism it names a sacrament and the prayers or acts a priest assigns after confession.",
+            "Figurative and humorous uses are common: 'Running five miles is my penance for last night's pizza.'",
+            "The fixed phrase is 'do penance (for something)'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "penance",
+            "chinese": "赎罪；苦行；补过",
+            "ipa": "/ˈpɛnəns/",
+            "originalMeaning": "An act of self-punishment or a hardship accepted voluntarily to show sorrow for a wrong and seek forgiveness; in Catholicism, the sacrament of confession or the acts assigned after it.",
+            "synonyms": [
+              "atonement",
+              "amends",
+              "self-punishment",
+              "reparation"
+            ],
+            "antonyms": [
+              "reward",
+              "indulgence"
+            ],
+            "examples": [
+              "As penance for forgetting our anniversary, he cooked dinner every night for a week.",
+              "The priest gave her ten Hail Marys as penance."
+            ],
+            "historicalEvolution": "From Old French 'penance', from Latin 'paenitentia' (repentance), from 'paenitere' (to regret). It shares its source with 'penitence' and 'penitentiary' and entered English around 1300 in a religious sense."
+          },
+          {
+            "term": "do penance",
+            "chinese": "赎罪；悔过受罚",
+            "ipa": "/ˈdu ˈpɛnəns/",
+            "originalMeaning": "To perform acts of self-punishment or hardship to make up for a sin or wrong; also used jokingly for any tedious chore done to make up for something.",
+            "synonyms": [
+              "atone",
+              "make amends",
+              "pay for it"
+            ],
+            "antonyms": [
+              "get away with it"
+            ],
+            "examples": [
+              "Medieval kings sometimes did penance barefoot in public.",
+              "I'm doing penance for skipping the gym by taking the stairs all week."
+            ],
+            "historicalEvolution": "The standard verb-noun pairing since Middle English, first in church teaching and later in everyday, often humorous, speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpɛn.əns/",
+          "fastIpa": "/ˈpɛnn̩s/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: PEN-unce. The short 'e' of 'pen', then a weak schwa plus 'ns'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a syllabic n: /ˈpɛnn̩s/.",
+            "A small t-like sound often appears between n and s: /ˈpɛnənts/."
+          ],
+          "intonationAndChunking": "In 'as PENance↘' the fall is on PEN. In 'DO PENance for it' the stresses fall on DO and PEN.",
+          "keyDifference": "Stress the first syllable and keep the second weak; do not say 'pe-NANCE' or 'peh-nance' with a full second vowel."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (occasionally countable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "penance",
+              "explanation": "Usually uncountable: 'do penance', 'as penance for something', 'an act of penance'. Countable when it means a specific assigned act: 'a heavy penance'. Related words: 'penitent' (adjective/noun), 'penitence' (the feeling of regret), 'penitentiary' (an American word for a prison)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a husband in an apron scrubs a large stack of dishes at the kitchen sink while his wife watches from the doorway with folded arms and a slight smile; medium shot, warm evening kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɛnn̩s/"
+      }
     },
-    "usageNotes": "必须分清：名词 excuse /ɪkˈskjus/ 是借口（常带贬义，中性的『理由』用 reason）；动词 excuse /ɪkˈskjuz/ 是原谅、准许离开。Excuse me 已在《老外口头禅》主题单独收录，本条只管『借口』这一义，互相参照。"
-   }
-  },
-  {
-   "id": "15",
-   "word": "repent",
-   "chinese": "忏悔",
-   "ipa": "rɪˈpɛnt",
-   "image": "vocab/apologizing/15.webp",
-   "analysis": {
-    "sense": "To feel deep regret for your sins or wrongdoing and decide to change your behavior.",
-    "definition": "To sincerely regret a wrong or sin and turn away from it; stronger than regret because it includes the resolve to change.",
-    "forms": [
-     "repented",
-     "repenting",
-     "repents"
-    ],
-    "wordFamily": [
-     {
-      "word": "repentance",
-      "pos": "noun",
-      "chinese": "忏悔；悔改"
-     },
-     {
-      "word": "repentant",
-      "pos": "adjective",
-      "chinese": "忏悔的"
-     }
-    ],
-    "synonyms": [
-     "regret",
-     "atone",
-     "confess"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "repent vs regret"
-    ],
-    "examples": [
-     "He repented of his greed and gave the money back.",
-     "Repent and change your ways, the preacher said."
-    ],
-    "history": "源自古法语 repentir，再上溯拉丁语 paenitere（后悔、使痛苦）的变体；与 penance、pain 同属『痛』的家族——忏悔在词源里就是让良心先痛起来，再谈改变。",
-    "mnemonic": "repent 和 penance、pain 都是『痛』家族：先痛，才会改——记住『痛改前非』四个字，就记住 repent。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Repent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "带宗教色彩的正式词，布道与文学中常见；日常口语里美国人说 regret 或 feel bad 就够了，很少动用 repent。"
+    {
+      "id": "08",
+      "word": "contrite",
+      "chinese": "悔悟的",
+      "ipa": "/kənˈtraɪt/",
+      "image": "vocab/apologizing/08.webp",
+      "analysis": {
+        "translation": "悔悟的；痛悔的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'contrite' is correct American English but formal; it appears in journalism and writing ('a contrite statement'), while in speech people say 'really sorry' or 'apologetic'.",
+          "evidence": [
+            "Common in American news coverage of public apologies: 'a contrite CEO', 'He appeared contrite.'",
+            "Rare in casual talk; it can sound bookish in everyday conversation.",
+            "Shared across English varieties with no difference in meaning."
+          ]
+        },
+        "terms": [
+          {
+            "term": "contrite",
+            "chinese": "悔悟的；痛悔的",
+            "ipa": "/kənˈtraɪt/",
+            "originalMeaning": "Feeling or showing sincere remorse and guilt for a wrong, with a humble wish to make up for it. Formal.",
+            "synonyms": [
+              "remorseful",
+              "penitent",
+              "repentant",
+              "apologetic"
+            ],
+            "antonyms": [
+              "unrepentant",
+              "defiant",
+              "unapologetic"
+            ],
+            "examples": [
+              "The senator looked contrite as he admitted to misusing campaign funds.",
+              "After breaking the vase, the boy came to his mother with a contrite face."
+            ],
+            "historicalEvolution": "From Old French 'contrit', from Latin 'contritus' (crushed, worn down), past participle of 'conterere' (to grind). The image is of a heart crushed by guilt; it entered English around 1300 in a religious sense."
+          },
+          {
+            "term": "contrition",
+            "chinese": "悔悟；痛悔",
+            "ipa": "/kənˈtrɪʃən/",
+            "originalMeaning": "Sincere remorse for a wrong, together with a desire to make amends; in Catholic teaching, sorrow for sin with a firm intention not to sin again.",
+            "synonyms": [
+              "remorse",
+              "penitence",
+              "repentance",
+              "regret"
+            ],
+            "antonyms": [
+              "defiance",
+              "impenitence",
+              "pride"
+            ],
+            "examples": [
+              "His tearful apology seemed to come from real contrition.",
+              "The company's statement lacked any sign of contrition."
+            ],
+            "historicalEvolution": "From Latin 'contritio' (a grinding), via Old French, the noun to 'contrite'; it has been a key term in Christian teaching on confession since the Middle Ages."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kən.ˈtraɪt/",
+          "fastIpa": "/kənˈtraɪt/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: kun-TRITE. The first syllable is a weak schwa; the second has 'tr' (sounding almost like 'chr') and the 'eye' glide, ending in t.",
+          "fastSpeechFeatures": [
+            "The 'tr' cluster is affricated: /kənˈtʃraɪt/.",
+            "The final t is often unreleased or glottalized before a consonant: 'contrite tone' /kənˈtraɪʔ toʊn/."
+          ],
+          "intonationAndChunking": "In 'he looked conTRITE↘' the fall is on TRITE. In 'a conTRITE apOLogy' the stresses fall on TRITE and POL.",
+          "keyDifference": "Stress the second syllable and keep the first weak ('kun', not 'KON'); note that 'contrition' changes the vowel to short 'ih'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "contrite",
+              "explanation": "Both attributive ('a contrite apology') and predicative ('She seemed contrite'). Usually compared with 'more/most contrite'. Adverb: 'contritely'; noun: 'contrition'. Typically describes people, faces, tones, or statements."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young boy stands in a living room beside a shattered vase on the floor, looking up at his mother with a guilty, contrite expression and hands clasped; medium shot, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənˈtraɪt/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，宗教用法两地相同；本卡按美式读法收录。",
-     "evidence": [
-      "美国宗教布道与文学中的固定用词 repent of one's sins",
-      "日常新闻中偶见于名人悔过报道"
-     ]
+    {
+      "id": "09",
+      "word": "sorrow",
+      "chinese": "悲伤",
+      "ipa": "/ˈsɑroʊ/",
+      "image": "vocab/apologizing/09.webp",
+      "analysis": {
+        "translation": "悲伤；悲痛",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'sorrow' is correct American English but sounds formal or literary; Americans use it in condolences, speeches, and writing, while in conversation they say 'sadness' or 'grief'.",
+          "evidence": [
+            "Typical in formal condolence messages: 'We share in your sorrow.'",
+            "In everyday speech 'sad', 'sadness', or 'grief' are far more common.",
+            "Unlike 'sorry', 'sorrow' is rarely used for apology; it mainly expresses deep sadness."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sorrow",
+            "chinese": "悲伤；悲痛",
+            "ipa": "/ˈsɑroʊ/",
+            "originalMeaning": "A deep feeling of sadness or distress, especially caused by loss, disappointment, or regret. Formal or literary.",
+            "synonyms": [
+              "grief",
+              "sadness",
+              "heartache",
+              "anguish"
+            ],
+            "antonyms": [
+              "joy",
+              "happiness",
+              "delight"
+            ],
+            "examples": [
+              "The town gathered in sorrow after the fire at the elementary school.",
+              "She expressed her sorrow at the news of her mentor's death."
+            ],
+            "historicalEvolution": "From Old English 'sorg' (care, anxiety, grief), from a Germanic root. Despite similar spelling, it is not related to 'sorry', though the two words influenced each other over the centuries."
+          },
+          {
+            "term": "drown your sorrows",
+            "chinese": "借酒消愁",
+            "ipa": "/ˈdraʊn jɚ ˈsɑroʊz/",
+            "originalMeaning": "To drink alcohol in order to forget your problems or unhappiness. Informal and often humorous.",
+            "synonyms": [
+              "drink to forget",
+              "hit the bottle"
+            ],
+            "antonyms": [
+              "celebrate",
+              "face your problems"
+            ],
+            "examples": [
+              "After his team lost the playoffs, he went to a bar to drown his sorrows.",
+              "We drowned our sorrows in milkshakes after failing the driving test."
+            ],
+            "historicalEvolution": "The figurative image of drowning sorrows in drink dates back centuries in English; the fixed phrase has been common since the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɑr.oʊ/",
+          "fastIpa": "/ˈsɑroʊ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: SAR-oh. Open 'ah' plus American r, then the 'oh' glide; some Americans say 'SOR-oh'. The final syllable is a full 'oh', not a schwa.",
+          "fastSpeechFeatures": [
+            "Some speakers use /ˈsɔroʊ/ (rhymes with 'borrow' for them); both are standard.",
+            "In 'sorrows' the ending is a voiced z: /ˈsɑroʊz/."
+          ],
+          "intonationAndChunking": "In 'deep SORrow↘' the fall is on SOR. In 'DROWN his SORrows' the stresses fall on DROWN and SOR.",
+          "keyDifference": "Keep the 'oh' glide at the end (SAR-oh), and do not confuse it with 'sorry' (SAR-ee)."
+        },
+        "grammar": {
+          "structure": "Uncountable noun; also countable in the plural",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sorrow",
+              "explanation": "Usually uncountable for the feeling: 'deep sorrow', 'in sorrow', 'sorrow at/over something'. Countable for specific troubles: 'the joys and sorrows of parenthood', 'drown your sorrows'. Adjective: 'sorrowful'; adverb: 'sorrowfully'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: mourners in dark coats hold candles at an outdoor memorial of flowers and photos, one woman wiping tears; medium shot at dusk, warm candlelight against cool blue sky. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑroʊ/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "rɪ ˈpɛnt",
-     "fastIpa": "rɪˈpɛnt",
-     "notes": "重音在第二音节；首音节读 /rɪ/，不要读成海报标音里的双 r 效果。"
+    {
+      "id": "10",
+      "word": "forgive",
+      "chinese": "原谅",
+      "ipa": "/fɚˈɡɪv/",
+      "image": "vocab/apologizing/10.webp",
+      "analysis": {
+        "translation": "原谅；宽恕",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'forgive' is the standard American verb for pardoning someone and letting go of resentment; it is common in everyday and formal speech, and 'forgive me' doubles as a polite softener ('Forgive me, but I think you're wrong').",
+          "evidence": [
+            "Everyday: 'I forgive you', 'I'll never forgive myself.'",
+            "Common in American finance and politics: 'forgive a loan', 'student loan forgiveness'.",
+            "'Forgive and forget' is a common proverb."
+          ]
+        },
+        "terms": [
+          {
+            "term": "forgive",
+            "chinese": "原谅；宽恕",
+            "ipa": "/fɚˈɡɪv/",
+            "originalMeaning": "To stop being angry with or blaming someone for a wrong they did; also, to cancel a debt or obligation.",
+            "synonyms": [
+              "pardon",
+              "excuse",
+              "let go",
+              "absolve"
+            ],
+            "antonyms": [
+              "blame",
+              "resent",
+              "hold a grudge"
+            ],
+            "examples": [
+              "It took her years to forgive her father for missing her graduation.",
+              "The bank agreed to forgive part of the farm's debt after the drought."
+            ],
+            "historicalEvolution": "From Old English 'forgiefan' (to give, grant, pardon), from 'for-' (completely) plus 'giefan' (to give), possibly a loan-translation of Latin 'perdonare'. The sense 'to give up resentment' was present from Old English."
+          },
+          {
+            "term": "forgive and forget",
+            "chinese": "既往不咎",
+            "ipa": "/fɚˈɡɪv ən fɚˈɡɛt/",
+            "originalMeaning": "To pardon someone and also stop thinking about what they did, so the relationship can return to normal.",
+            "synonyms": [
+              "let bygones be bygones",
+              "bury the hatchet",
+              "move on"
+            ],
+            "antonyms": [
+              "hold a grudge",
+              "bear a grudge"
+            ],
+            "examples": [
+              "Let's forgive and forget — life's too short to stay angry.",
+              "I can forgive him, but I don't think I can forgive and forget."
+            ],
+            "historicalEvolution": "A proverb recorded in English from the 1500s and famously used in Shakespeare's 'King Lear' ('Pray you now, forget and forgive')."
+          },
+          {
+            "term": "forgive me",
+            "chinese": "请原谅",
+            "ipa": "/fɚˈɡɪv mi/",
+            "originalMeaning": "A request for pardon; also used as a polite formula before saying something that might offend or interrupt ('Forgive me for asking, but…').",
+            "synonyms": [
+              "excuse me",
+              "pardon me",
+              "I'm sorry"
+            ],
+            "antonyms": [
+              "I'm not sorry"
+            ],
+            "examples": [
+              "Forgive me for asking, but are you two related?",
+              "Please forgive me — I completely forgot about our lunch."
+            ],
+            "historicalEvolution": "An imperative formula used in prayers and personal apologies for centuries; the use as a softener before a blunt remark became common in modern polite speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/fɚ.ˈɡɪv/",
+          "fastIpa": "/fɚˈɡɪv/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: fer-GIV. The first syllable is a weak r-colored 'fer'; the second has a short 'i' as in 'give' and ends with a voiced v.",
+          "fastSpeechFeatures": [
+            "The first syllable is reduced to /fɚ/ or even /fə/ in fast speech.",
+            "In 'forgive me' the v links to m: /fɚˈɡɪv mi/, with the v kept voiced."
+          ],
+          "intonationAndChunking": "In 'I forGIVE you↘' the stress and fall are on GIV. In 'forGIVE and forGET' both GIV and GET are stressed, with the fall on GET.",
+          "keyDifference": "Keep the final v voiced (teeth on lip), not f or w, and keep the vowel short like 'give'."
+        },
+        "grammar": {
+          "structure": "Irregular transitive verb",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "forgive",
+              "explanation": "Forms: forgive, forgave, forgiven, forgiving. Patterns: 'forgive someone', 'forgive someone for (doing) something', 'forgive a debt'. Do not say 'forgive to someone'. Nouns: 'forgiveness'; adjectives: 'forgiving' (willing to forgive), 'forgivable', 'unforgivable'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two adult sisters embrace tearfully on a front porch after a long estrangement, one patting the other's back; medium shot, soft late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fɚˈɡɪv/"
+      }
     },
-    "usageNotes": "repent 比 regret 多一层『决心改过』：regret 只是后悔，repent 是后悔加转向。搭配 repent of/for one's sins；日常会话里用它会显得过于隆重。"
-   }
-  },
-  {
-   "id": "16",
-   "word": "compensate",
-   "chinese": "补偿",
-   "ipa": "ˈkɑmpənseɪt",
-   "image": "vocab/apologizing/16.webp",
-   "analysis": {
-    "sense": "To give someone money or something else to make up for loss, damage, or suffering; also, to counterbalance a weakness.",
-    "definition": "To pay or give something of value to make up for loss or injury; in American workplaces it also connects to pay and benefits (compensation).",
-    "forms": [
-     "compensated",
-     "compensating",
-     "compensates"
-    ],
-    "wordFamily": [
-     {
-      "word": "compensation",
-      "pos": "noun",
-      "chinese": "补偿；赔偿；（美）薪酬"
-     }
-    ],
-    "synonyms": [
-     "make up for"
-    ],
-    "antonyms": [],
-    "confusables": [],
-    "examples": [
-     "The airline compensated us for the lost luggage.",
-     "Nothing can compensate for the time we lost."
-    ],
-    "history": "源自拉丁语 compensare（称量抵平），由 com-（一起）加 pensare（称重）构成；本义是把天平两端称到一样平——补偿的本质就是『把亏掉的那一边补到平衡』。",
-    "mnemonic": "compensate 的画面是一杆天平：亏多少，就往另一边添多少，直到两边一样平——补平就是补偿。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Compensate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都通用；美国职场里 compensation 更是『薪酬总包』的固定说法，与本词同根。"
+    {
+      "id": "11",
+      "word": "guilty",
+      "chinese": "内疚的",
+      "ipa": "/ˈɡɪɫti/",
+      "image": "vocab/apologizing/11.webp",
+      "analysis": {
+        "translation": "内疚的；有罪的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'guilty' is the everyday American word both for feeling bad about a wrong ('I feel guilty') and for legal responsibility ('found guilty'); both senses are common.",
+          "evidence": [
+            "Everyday: 'I feel guilty about leaving early', 'a guilty conscience'.",
+            "Legal: 'plead guilty', 'not guilty', 'guilty verdict' are standard in American courts.",
+            "'Guilty pleasure' (something you enjoy but are slightly ashamed of) is a very common American phrase."
+          ]
+        },
+        "terms": [
+          {
+            "term": "guilty",
+            "chinese": "内疚的；有罪的",
+            "ipa": "/ˈɡɪlti/",
+            "originalMeaning": "Feeling bad or ashamed because you believe you did something wrong; in law, having committed or been found responsible for a crime.",
+            "synonyms": [
+              "remorseful",
+              "ashamed",
+              "culpable",
+              "at fault"
+            ],
+            "antonyms": [
+              "innocent",
+              "blameless",
+              "guilt-free"
+            ],
+            "examples": [
+              "I feel guilty that I haven't called my grandmother in weeks.",
+              "The jury found him guilty of fraud after two days of deliberation."
+            ],
+            "historicalEvolution": "From Old English 'gyltig' (offending, deserving punishment), from 'gylt' (crime, sin), of uncertain further origin. The emotional sense of 'feeling guilt' is later, common from the 1600s onward."
+          },
+          {
+            "term": "feel guilty about",
+            "chinese": "对……感到内疚",
+            "ipa": "/ˈfil ˈɡɪlti əˌbaʊt/",
+            "originalMeaning": "To feel bad or ashamed about something you did or failed to do.",
+            "synonyms": [
+              "feel bad about",
+              "regret",
+              "be ashamed of"
+            ],
+            "antonyms": [
+              "feel good about",
+              "be proud of"
+            ],
+            "examples": [
+              "She feels guilty about eating the last slice of cake.",
+              "Don't feel guilty about taking a sick day when you're actually sick."
+            ],
+            "historicalEvolution": "A modern collocation pairing the linking verb 'feel' with the emotional sense of 'guilty'; it became standard in the 19th and 20th centuries."
+          },
+          {
+            "term": "plead guilty",
+            "chinese": "认罪",
+            "ipa": "/ˈplid ˈɡɪlti/",
+            "originalMeaning": "To formally admit in court that you committed the crime you are charged with; the opposite is 'plead not guilty'.",
+            "synonyms": [
+              "admit guilt",
+              "confess",
+              "own up"
+            ],
+            "antonyms": [
+              "plead not guilty",
+              "deny the charges"
+            ],
+            "examples": [
+              "The driver pleaded guilty to reckless driving and paid a fine.",
+              "He agreed to plead guilty in exchange for a shorter sentence."
+            ],
+            "historicalEvolution": "A legal formula from English common law, used in American courts since colonial times; in American English both 'pleaded' and 'pled' occur as the past tense."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡɪl.ti/",
+          "fastIpa": "/ˈɡɪɫti/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: GIL-tee. The u is silent: it sounds like 'gilt' plus 'ee'. Short 'i' as in 'sit', a dark l, then a clear t.",
+          "fastSpeechFeatures": [
+            "The l before t is dark: /ˈɡɪɫti/.",
+            "The t after l is not flapped; it stays a clear t, though it may be lightly released."
+          ],
+          "intonationAndChunking": "In 'I feel GUILty↘' the stress and fall are on GUIL. In 'NOT GUILty' both words are stressed, with the fall on GUIL.",
+          "keyDifference": "Do not pronounce the u ('gwil-ty'), and do not drop the l; say 'GIL-tee'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "guilty",
+              "explanation": "Patterns: 'feel guilty about/for (doing) something', 'guilty of (a crime / doing something)', 'plead guilty (to a charge)'. Comparative 'guiltier' or 'more guilty'. Noun: 'guilt' ('a sense of guilt'); adverb: 'guiltily'. Note the preposition change: 'feel guilty about' but 'guilty of'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dog sits beside a torn-open couch cushion with stuffing everywhere, ears back and eyes looking up guiltily at its owner in the doorway; medium shot, warm living-room daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɪɫti/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用动词；注意名词 compensation 在美国职场专指薪酬福利，这是美式语境的高频义，本卡读音按美式 ˈkɑmpənseɪt。海报标音词尾多出一个 r 音，已订正。",
-     "evidence": [
-      "美国航空、酒店理赔场景的常用动词，如 compensated for the delay",
-      "职场词 workers' compensation（工伤赔偿）在美国通用"
-     ]
+    {
+      "id": "12",
+      "word": "pardon",
+      "chinese": "宽恕",
+      "ipa": "/ˈpɑrdn̩/",
+      "image": "vocab/apologizing/12.webp",
+      "analysis": {
+        "translation": "宽恕；赦免",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — in American English 'pardon' most often refers to an official act by a president or governor that frees someone from punishment; 'pardon me' and 'I beg your pardon' are polite but sound formal or slightly old-fashioned next to 'excuse me' or 'sorry'.",
+          "evidence": [
+            "Presidential pardons are a regular American news topic; the annual 'turkey pardon' at Thanksgiving is a well-known ritual.",
+            "'Pardon me?' or 'Pardon?' to ask for repetition is used, but 'Sorry?' or 'Excuse me?' is more common in the US.",
+            "'Pardon my French' is a humorous apology for swearing, common in America."
+          ]
+        },
+        "terms": [
+          {
+            "term": "pardon",
+            "chinese": "宽恕；赦免",
+            "ipa": "/ˈpɑrdn̩/",
+            "originalMeaning": "To forgive someone for an offense; especially, an official act by a head of state or governor that releases a person from legal punishment for a crime. Also a noun for this act.",
+            "synonyms": [
+              "forgive",
+              "excuse",
+              "absolve",
+              "grant clemency to"
+            ],
+            "antonyms": [
+              "condemn",
+              "punish",
+              "convict"
+            ],
+            "examples": [
+              "The governor pardoned a man who had been wrongly convicted thirty years earlier.",
+              "Every November, the president pardons a turkey at the White House."
+            ],
+            "historicalEvolution": "From Old French 'pardoner', from Medieval Latin 'perdonare' (to grant, forgive), from 'per-' (completely) plus 'donare' (to give). It entered English around 1300 with both the general and the legal sense."
+          },
+          {
+            "term": "pardon me",
+            "chinese": "对不起；请再说一遍",
+            "ipa": "/ˈpɑrdn̩ mi/",
+            "originalMeaning": "A polite phrase used to apologize for a small mistake, to get past someone, to interrupt, or to ask someone to repeat. More formal than 'excuse me' in American English.",
+            "synonyms": [
+              "excuse me",
+              "sorry",
+              "I beg your pardon"
+            ],
+            "antonyms": [
+              "no apology"
+            ],
+            "examples": [
+              "Pardon me, could I squeeze past you to get to my seat?",
+              "'Pardon me?' the old man said, cupping his hand to his ear."
+            ],
+            "historicalEvolution": "A shortening of 'I ask (or beg) your pardon', used since the 1500s; it is still common but feels a bit genteel in the US."
+          },
+          {
+            "term": "pardon my French",
+            "chinese": "原谅我说粗话",
+            "ipa": "/ˈpɑrdn̩ maɪ ˈfrɛntʃ/",
+            "originalMeaning": "A humorous phrase said before or after using a swear word, as a light apology for rude language.",
+            "synonyms": [
+              "excuse my language",
+              "sorry for swearing"
+            ],
+            "antonyms": [
+              "no apology"
+            ],
+            "examples": [
+              "That was a damn good game, pardon my French.",
+              "Pardon my French, but that contractor is a crook."
+            ],
+            "historicalEvolution": "Originally a 19th-century British apology for using actual French words in conversation; by the 20th century it was used jokingly to excuse profanity, and it is now especially common in America."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpɑr.dn̩/",
+          "fastIpa": "/ˈpɑrdn̩/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: PAR-dn. Open 'ah' with American r, then the d releases straight into n through the nose with almost no vowel between them.",
+          "fastSpeechFeatures": [
+            "Nasal release: the d opens into a syllabic n, /dn̩/, with no audible schwa.",
+            "In 'pardon me' the n links smoothly to m: /ˈpɑrdn̩ mi/."
+          ],
+          "intonationAndChunking": "As a request to repeat: 'PARdon↗?' or 'PARdon ME↗?'. Legal sense: 'a presidential PARdon↘'.",
+          "keyDifference": "Do not add a full vowel between d and n ('par-DON'); let the d release through the nose into n, and pronounce the American r."
+        },
+        "grammar": {
+          "structure": "Transitive verb; also countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "pardon",
+              "explanation": "Forms: pardon, pardoned, pardoning. Patterns: 'pardon someone (for something)', 'pardon me', 'pardon the interruption'. In law: 'The president pardoned him.'"
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "pardon",
+              "explanation": "'grant/issue a pardon', 'a presidential pardon', 'receive a pardon'. Fixed phrases: 'I beg your pardon' (formal apology, or indignant 'excuse me?'). Adjective: 'pardonable' (forgivable)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a stately government office, a governor in a suit signs an official document at a wooden desk while an older man and his family watch with relieved, tearful expressions; medium shot, warm natural light from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑrdn̩/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈkɑm pən seɪt",
-     "fastIpa": "ˈkɑmpənseɪt",
-     "notes": "重音在第一音节；-sate 读 /seɪt/，别按海报标音读出词尾的 r。"
+    {
+      "id": "13",
+      "word": "apologetic",
+      "chinese": "道歉的",
+      "ipa": "/əˌpɑləˈdʒɛɾɪk/",
+      "image": "vocab/apologizing/13.webp",
+      "analysis": {
+        "translation": "道歉的；歉疚的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'apologetic' is normal American English for showing that you are sorry, used for people, tones, looks, and messages; 'unapologetic' (not sorry, proudly so) is also very common.",
+          "evidence": [
+            "Common collocations: 'an apologetic smile', 'very apologetic', 'apologetic about the delay'.",
+            "'Unapologetic' and 'unapologetically' are popular in American media for confident self-expression.",
+            "Same in British and American English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "apologetic",
+            "chinese": "道歉的；歉疚的",
+            "ipa": "/əˌpɑləˈdʒɛtɪk/",
+            "originalMeaning": "Showing or expressing that you are sorry for something, through words, tone, facial expression, or behavior.",
+            "synonyms": [
+              "sorry",
+              "regretful",
+              "contrite",
+              "remorseful"
+            ],
+            "antonyms": [
+              "unapologetic",
+              "defiant",
+              "unrepentant"
+            ],
+            "examples": [
+              "The waiter was very apologetic about the forty-minute wait.",
+              "She gave me an apologetic smile as she took the last seat."
+            ],
+            "historicalEvolution": "From Greek 'apologētikos' (fit for a defense), from 'apologia' (defense speech). Like 'apology', it first meant 'defending' (as in 'apologetic writings' of early Christians) and shifted to 'expressing regret' in the 1800s."
+          },
+          {
+            "term": "unapologetic",
+            "chinese": "毫无歉意的；理直气壮的",
+            "ipa": "/ˌʌnəˌpɑləˈdʒɛtɪk/",
+            "originalMeaning": "Not sorry for something, often in a proud or defiant way; in modern use frequently positive, meaning confidently true to oneself.",
+            "synonyms": [
+              "unrepentant",
+              "defiant",
+              "unabashed",
+              "bold"
+            ],
+            "antonyms": [
+              "apologetic",
+              "contrite"
+            ],
+            "examples": [
+              "The chef is unapologetic about using lots of butter.",
+              "He remained unapologetic about the controversial tweet."
+            ],
+            "historicalEvolution": "Formed with the prefix 'un-' in the 1800s; its positive sense ('unapologetically yourself') spread in American media in the 2010s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˌpɑl.ə.ˈdʒɛt.ɪk/",
+          "fastIpa": "/əˌpɑləˈdʒɛɾɪk/",
+          "carefulSpeakerGuide": "Five syllables: uh-pah-luh-JET-ik. Main stress on the fourth syllable 'JET', secondary on 'pah'. The first and third vowels are weak schwas.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: /ˈdʒɛɾɪk/, sounding like 'jedik'.",
+            "The opening schwa is very short and may nearly disappear: /əˌpɑl/."
+          ],
+          "intonationAndChunking": "In 'he was VEry apoloGEtic↘' the strongest stress and fall land on GET. In 'an apoloGEtic SMILE', GET and SMILE carry the beats.",
+          "keyDifference": "The stress moves from 'a-POL-o-gize' to 'a-pol-o-GET-ic'; put the main beat on 'JET' and flap the t."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "apologetic",
+              "explanation": "Attributive ('an apologetic email') or predicative ('He was apologetic'). Pattern: 'apologetic about/for something'. Adverb: 'apologetically'. Opposite: 'unapologetic(ally)'. Related noun 'apologetics' (formal defense of a religious doctrine) is a different, technical sense."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a busy restaurant, a waiter bends slightly toward a seated couple with an apologetic expression and one hand on his chest as he sets down their late dishes; medium shot, warm ambient restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˌpɑləˈdʒɛɾɪk/"
+      }
     },
-    "usageNotes": "搭配 compensate someone for something；道歉场景里它管的是『用钱或行动补亏』，和口头道歉是两回事——先道歉、再补偿，才是完整的弥补。"
-   }
-  },
-  {
-   "id": "17",
-   "word": "amends",
-   "chinese": "弥补；赔偿",
-   "ipa": "əˈmɛndz",
-   "image": "vocab/apologizing/17.webp",
-   "analysis": {
-    "sense": "Something you do to make up for harm you caused; almost always used in the phrase 'make amends'.",
-    "definition": "Actions taken to correct a wrong and repair the damage, typically in the fixed phrase 'make amends (for something / to someone)'.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "amend",
-      "pos": "verb",
-      "chinese": "修正；改进"
-     },
-     {
-      "word": "amendment",
-      "pos": "noun",
-      "chinese": "修正案"
-     }
-    ],
-    "synonyms": [
-     "compensation",
-     "reparation"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "amends vs amend"
-    ],
-    "examples": [
-     "He tried to make amends for lying to his parents.",
-     "She made amends by paying for the damage herself."
-    ],
-    "history": "源自古法语 amender（修正、改进），再上溯拉丁语 emendare（去掉错误）；amend 本是『把错改对』，amends 则是把这个动作名词化——用行动把错处一点点改回来、补回去。",
-    "mnemonic": "amends 和 amend（修正）同根：把做错的地方『改回来』就是 make amends——改，就是补。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Amends' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "固定短语 make amends 口语书面都常用，语气真诚；单用 amends 作主语时略正式。"
+    {
+      "id": "14",
+      "word": "excuse",
+      "chinese": "借口",
+      "ipa": "/ɪkˈskjus/",
+      "image": "vocab/apologizing/14.webp",
+      "analysis": {
+        "translation": "借口；理由",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'excuse' as a noun is the everyday American word for a reason given to justify a fault, often a weak one; the verb (pronounced with a z) means to forgive or release someone, and 'Excuse me' is the most common polite phrase in American English.",
+          "evidence": [
+            "Common noun patterns: 'make excuses', 'no excuse for', 'a lame excuse'.",
+            "The noun ends in an s sound /ɪkˈskjus/; the verb ends in a z sound /ɪkˈskjuz/.",
+            "'Excuse me' is used in the US for apologizing, getting attention, and passing someone, where British speakers often say 'sorry'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "excuse",
+            "chinese": "借口；理由",
+            "ipa": "/ɪkˈskjus/",
+            "originalMeaning": "A reason given to explain or justify a mistake, failure, or absence, especially one that is not fully true or convincing. Also, a note explaining an absence. Noun ends in /s/; the verb, with /z/, means to forgive or release.",
+            "synonyms": [
+              "justification",
+              "explanation",
+              "pretext",
+              "alibi"
+            ],
+            "antonyms": [
+              "admission",
+              "confession"
+            ],
+            "examples": [
+              "His excuse for missing the deadline was that his cat sat on his keyboard.",
+              "There's no excuse for yelling at a waiter."
+            ],
+            "historicalEvolution": "From Old French 'escuser', from Latin 'excusare' (to free from blame), from 'ex-' (out of) plus 'causa' (accusation, lawsuit). The verb came into English around 1300 and the noun in the 1400s."
+          },
+          {
+            "term": "make excuses",
+            "chinese": "找借口",
+            "ipa": "/ˈmeɪk ɪkˈskjusɪz/",
+            "originalMeaning": "To give reasons, often weak or false, to avoid blame or responsibility instead of admitting a fault.",
+            "synonyms": [
+              "rationalize",
+              "pass the buck",
+              "cop out"
+            ],
+            "antonyms": [
+              "own up",
+              "take responsibility"
+            ],
+            "examples": [
+              "Stop making excuses and just tell me what happened.",
+              "He always makes excuses for why he can't help move."
+            ],
+            "historicalEvolution": "A fixed verb-noun pairing in English since at least the 1500s; in American workplace talk it now commonly contrasts with 'taking ownership'."
+          },
+          {
+            "term": "a lame excuse",
+            "chinese": "站不住脚的借口",
+            "ipa": "/ə ˈleɪm ɪkˈskjus/",
+            "originalMeaning": "A weak, unconvincing reason that nobody believes. Informal.",
+            "synonyms": [
+              "a feeble excuse",
+              "a flimsy excuse",
+              "a poor excuse"
+            ],
+            "antonyms": [
+              "a valid reason",
+              "a good reason"
+            ],
+            "examples": [
+              "'The dog ate my homework' is the classic lame excuse.",
+              "Saying you were too busy to text back is a lame excuse."
+            ],
+            "historicalEvolution": "'Lame' meaning weak or unconvincing dates from the 1500s ('a lame excuse' appears in Elizabethan English); the phrase remains very common in American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪk.ˈskjus/",
+          "fastIpa": "/ɪkˈskjus/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: ik-SKYOOS. The noun ends in a voiceless s; the verb 'to excuse' ends in a voiced z (ik-SKYOOZ). Keep the 'y' glide after k: 'skyoo', not 'skoo'.",
+          "fastSpeechFeatures": [
+            "The first vowel often reduces: /əkˈskjus/.",
+            "In 'excuse me' (verb) the z links to m: /ɪkˈskjuz mi/, often reduced to 'scuse me' /ˈskjuz mi/ in casual speech."
+          ],
+          "intonationAndChunking": "In 'that's a LAME exCUSE↘' the stresses fall on LAME and CUSE. In 'NO exCUSE for it' both NO and CUSE are strong.",
+          "keyDifference": "Keep the noun's final sound voiceless /s/; saying /z/ turns it into the verb."
+        },
+        "grammar": {
+          "structure": "Countable noun; also regular verb (different pronunciation)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "excuse",
+              "explanation": "Plural 'excuses'. Patterns: 'an excuse for (doing) something', 'an excuse to + verb', 'make excuses', 'There's no excuse for…'. 'Excuse' plus 'for' gives the fault; 'excuse to' gives the pretext ('an excuse to leave early')."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "excuse",
+              "explanation": "Verb pronounced with /z/: 'excuse someone (for something)', 'excuse someone from (a duty)', 'Excuse me'. Forms: excuse, excused, excusing. Adjectives: 'excusable', 'inexcusable'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a sheepish office worker gestures and explains to his skeptical manager, who leans back in her chair with raised eyebrows and folded arms; medium shot, bright office daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈskjus/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；本卡 gloss 在海报『赔偿』基础上补上『弥补』，因为 make amends 的核心是弥补过错，不限于赔钱。",
-     "evidence": [
-      "美国日常高频短语 make amends 是道歉后行动的标准说法",
-      "影视与新闻中道歉和解场景的常用表达"
-     ]
+    {
+      "id": "15",
+      "word": "repent",
+      "chinese": "忏悔",
+      "ipa": "/rəˈpɛnt/",
+      "image": "vocab/apologizing/15.webp",
+      "analysis": {
+        "translation": "忏悔；悔改",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'repent' is standard American English but mostly religious or formal; Americans hear it in sermons ('Repent of your sins'), while in everyday talk they say 'regret' or 'be sorry and change'.",
+          "evidence": [
+            "Strongly associated with Christian preaching in the US; street preachers' signs saying 'Repent' are a familiar image.",
+            "Outside religion it often sounds dramatic or humorous: 'He'll repent of that decision.'",
+            "'Repentant' and 'unrepentant' are common in journalism."
+          ]
+        },
+        "terms": [
+          {
+            "term": "repent",
+            "chinese": "忏悔；悔改",
+            "ipa": "/rɪˈpɛnt/",
+            "originalMeaning": "To feel sincere regret for a sin or wrongdoing and resolve to change your behavior; stronger than 'regret' because it includes turning away from the wrong. Mainly religious or formal.",
+            "synonyms": [
+              "atone",
+              "be contrite",
+              "regret",
+              "reform"
+            ],
+            "antonyms": [
+              "persist",
+              "be unrepentant"
+            ],
+            "examples": [
+              "The preacher urged the crowd to repent before it was too late.",
+              "He repented of his harsh words and called to apologize the next morning."
+            ],
+            "historicalEvolution": "From Old French 'repentir', from 're-' (again) plus Latin 'paenitere' (to regret). It entered English around 1300, mainly in a religious sense, and has kept a strong religious flavor."
+          },
+          {
+            "term": "unrepentant",
+            "chinese": "不知悔改的",
+            "ipa": "/ˌʌnrɪˈpɛntənt/",
+            "originalMeaning": "Showing no regret for something wrong you have done, and having no intention of changing.",
+            "synonyms": [
+              "unapologetic",
+              "defiant",
+              "remorseless",
+              "impenitent"
+            ],
+            "antonyms": [
+              "repentant",
+              "contrite",
+              "remorseful"
+            ],
+            "examples": [
+              "The hacker remained unrepentant, saying he had exposed a real security flaw.",
+              "She's an unrepentant chocoholic who keeps candy in every drawer."
+            ],
+            "historicalEvolution": "Formed from 'un-' plus 'repentant' in the 1500s; in modern use it is often humorous about harmless habits."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/rɪ.ˈpɛnt/",
+          "fastIpa": "/rəˈpɛnt/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: rih-PENT. A weak first syllable, then 'pent' with the short 'e' of 'pen', n, and a final t.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to schwa: /rəˈpɛnt/.",
+            "In 'repentant' the t after n is often dropped in casual speech: /rəˈpɛnənt/."
+          ],
+          "intonationAndChunking": "In 'you must rePENT↘' the fall is on PENT. In 'rePENT of your SINS' the stresses fall on PENT and SINS.",
+          "keyDifference": "Stress the second syllable and keep the final 'nt' cluster; do not drop the t at the end of the bare verb."
+        },
+        "grammar": {
+          "structure": "Intransitive verb (also transitive in formal use)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "repent",
+              "explanation": "Usually intransitive: 'He repented', 'repent of (one's sins / doing something)'. Formal transitive use: 'repent one's sins'. Forms: repent, repented, repenting. Word family: 'repentance' (noun), 'repentant' (adjective), 'unrepentant'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man kneels in a quiet, empty church pew with his head bowed and hands clasped in prayer, light streaming through stained-glass windows onto him; medium shot from the side, warm colored daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈpɛnt/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ə ˈmɛndz",
-     "fastIpa": "əˈmɛndz",
-     "notes": "只有复数形式（词尾永远带 s）；重音在第二音节，首音节弱读 /ə/。"
+    {
+      "id": "16",
+      "word": "compensate",
+      "chinese": "补偿",
+      "ipa": "/ˈkɑmpənseɪt/",
+      "image": "vocab/apologizing/16.webp",
+      "analysis": {
+        "translation": "补偿；赔偿",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'compensate' is standard American English, especially in business, law, and HR: 'compensate victims', 'be compensated for overtime'; it also means to make up for a weakness ('compensate for a lack of experience').",
+          "evidence": [
+            "In American workplaces 'compensation' means salary and benefits: 'a compensation package'.",
+            "Legal and insurance contexts: 'compensate for damages', 'workers' compensation'.",
+            "In casual speech Americans often say 'make up for' or 'pay someone back'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "compensate",
+            "chinese": "补偿；赔偿",
+            "ipa": "/ˈkɑmpənˌseɪt/",
+            "originalMeaning": "To pay or give someone something to make up for loss, injury, or work done; also, to balance or offset a weakness or bad effect with something good.",
+            "synonyms": [
+              "reimburse",
+              "repay",
+              "make up for",
+              "offset"
+            ],
+            "antonyms": [
+              "deprive",
+              "penalize"
+            ],
+            "examples": [
+              "The airline compensated passengers with travel credits after the canceled flight.",
+              "She compensates for her short height with a powerful jump on the volleyball court."
+            ],
+            "historicalEvolution": "From Latin 'compensare' (to weigh one thing against another), from 'com-' (together) plus 'pensare' (to weigh). It entered English in the 1600s in the sense of counterbalancing; the payment sense followed."
+          },
+          {
+            "term": "compensate for",
+            "chinese": "弥补；抵消",
+            "ipa": "/ˈkɑmpənˌseɪt fɚ/",
+            "originalMeaning": "To make up for a loss, weakness, or problem by providing something that balances it out.",
+            "synonyms": [
+              "make up for",
+              "offset",
+              "counterbalance",
+              "atone for"
+            ],
+            "antonyms": [
+              "worsen",
+              "compound"
+            ],
+            "examples": [
+              "Nothing can compensate for the time I lost with my kids while working overseas.",
+              "The restaurant's great service compensates for its small menu."
+            ],
+            "historicalEvolution": "The intransitive use with 'for' developed in the 18th and 19th centuries alongside the transitive 'compensate someone'."
+          },
+          {
+            "term": "overcompensate",
+            "chinese": "过度补偿",
+            "ipa": "/ˌoʊvɚˈkɑmpənˌseɪt/",
+            "originalMeaning": "To do too much in trying to correct a weakness or mistake, often in a way that seems unnatural or creates a new problem.",
+            "synonyms": [
+              "overcorrect",
+              "go overboard",
+              "try too hard"
+            ],
+            "antonyms": [
+              "undercompensate"
+            ],
+            "examples": [
+              "He's overcompensating for being shy by talking loudly at parties.",
+              "When the car skidded, she overcompensated and spun into the ditch."
+            ],
+            "historicalEvolution": "Formed in the early 20th century, popularized by psychologist Alfred Adler's theory of compensation for feelings of inferiority; now common everyday American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkɑm.pən.ˌseɪt/",
+          "fastIpa": "/ˈkɑmpənseɪt/",
+          "carefulSpeakerGuide": "Three syllables: KAHM-pun-sate. Main stress on the first syllable with American 'ah', a weak schwa in the middle, and secondary stress on 'sate'.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to schwa or syllabic n: /ˈkɑmpn̩seɪt/.",
+            "In 'compensated' the final t flaps: /ˈkɑmpənseɪɾɪd/."
+          ],
+          "intonationAndChunking": "In 'to COMpensate for the LOSS↘' the stresses fall on COM and LOSS. In the noun 'compenSAtion' the main stress moves to SA.",
+          "keyDifference": "Stress the first syllable (COM-pen-sate), not the second; note the stress shift in 'compensation'."
+        },
+        "grammar": {
+          "structure": "Regular verb (transitive and intransitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "compensate",
+              "explanation": "Transitive: 'compensate someone (for something)': 'They compensated her for the damage.' Intransitive: 'compensate for something': 'compensate for a weakness'. Forms: compensate, compensated, compensating. Noun: 'compensation' (uncountable, often salary in American business); adjective: 'compensatory'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an insurance adjuster shakes hands with a homeowner standing beside a fallen tree that crushed part of a fence, handing over a check in an envelope; medium shot, bright suburban daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑmpənseɪt/"
+      }
     },
-    "usageNotes": "amends 几乎只活在 make amends 里，后接 for（事情）或 to（人）；不要把它当普通可数名词单用。它和 amend（修正文件）同根但分工不同，见 confusables。"
-   }
-  },
-  {
-   "id": "18",
-   "word": "atone",
-   "chinese": "弥补",
-   "ipa": "əˈtoʊn",
-   "image": "vocab/apologizing/18.webp",
-   "analysis": {
-    "sense": "To do something to show you are sorry and repair the harm caused by a wrong you committed.",
-    "definition": "To make amends for a wrong or sin, through apology, suffering, or good deeds that restore balance.",
-    "forms": [
-     "atoned",
-     "atoning",
-     "atones"
-    ],
-    "wordFamily": [
-     {
-      "word": "atonement",
-      "pos": "noun",
-      "chinese": "赎罪；弥补"
-     }
-    ],
-    "synonyms": [
-     "make amends",
-     "expiate",
-     "make up for"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "atone vs apologize"
-    ],
-    "examples": [
-     "He worked for years to atone for his mistakes.",
-     "No apology alone could atone for the damage done."
-    ],
-    "history": "atone 是英语自己造的词：由短语 at one（合而为一、和解）合成，16 世纪把『使破裂的关系重新合一』压缩成一个动词——弥补的终点不是付钱，而是关系重新完整。",
-    "mnemonic": "atone = at + one：把撕裂的关系重新『合而为一』——记住这个合一的画面，就懂它为什么比赔钱更深。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Atone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "正式而略带宗教/文学色彩；日常小事说 make up for 或 say sorry 即可，atone 留给真正的过错。"
+    {
+      "id": "17",
+      "word": "amends",
+      "chinese": "弥补；赔偿",
+      "ipa": "/əˈmɛnz/",
+      "image": "vocab/apologizing/17.webp",
+      "analysis": {
+        "translation": "弥补；赔罪",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'amends' is standard American English but is used almost only in the fixed phrase 'make amends (for something / to someone)'; it is familiar from Alcoholics Anonymous's steps about making amends.",
+          "evidence": [
+            "Practically always 'make amends'; 'amends' alone is rare.",
+            "Widely known in the US through the Twelve Steps of Alcoholics Anonymous.",
+            "Slightly formal; in casual speech Americans also say 'make it up to someone'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "amends",
+            "chinese": "弥补；赔罪",
+            "ipa": "/əˈmɛndz/",
+            "originalMeaning": "Something you do or give to make up for a wrong or harm you caused; used almost exclusively in the phrase 'make amends'. Plural in form.",
+            "synonyms": [
+              "reparation",
+              "atonement",
+              "restitution",
+              "redress"
+            ],
+            "antonyms": [
+              "offense",
+              "injury"
+            ],
+            "examples": [
+              "He tried to make amends for missing the wedding by throwing the couple a dinner party.",
+              "Part of her recovery was making amends to the people she had hurt."
+            ],
+            "historicalEvolution": "From Old French 'amendes', plural of 'amende' (a fine, reparation), from 'amender' (to correct), from Latin 'emendare' (to free from fault). It came into English around 1300 and is related to 'amend' and 'amendment'."
+          },
+          {
+            "term": "make amends",
+            "chinese": "弥补过错；赔罪",
+            "ipa": "/ˈmeɪk əˈmɛndz/",
+            "originalMeaning": "To do something to correct a wrong you did or to repair a relationship you damaged; used with 'for' (the wrong) and 'to' (the person).",
+            "synonyms": [
+              "make it up to someone",
+              "atone",
+              "set things right",
+              "make up for"
+            ],
+            "antonyms": [
+              "add insult to injury"
+            ],
+            "examples": [
+              "I forgot your birthday, so let me make amends by taking you to dinner.",
+              "The company made amends to customers with full refunds and a public apology."
+            ],
+            "historicalEvolution": "The standard phrasing since Middle English; its use for personal reconciliation was strengthened in American culture by the Twelve Steps of Alcoholics Anonymous (1939)."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈmɛndz/",
+          "fastIpa": "/əˈmɛnz/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: uh-MENDZ. A weak schwa, then 'mendz' with the short 'e' of 'bed' and a final 'dz' cluster.",
+          "fastSpeechFeatures": [
+            "The d in 'ndz' is often dropped in casual speech: /əˈmɛnz/.",
+            "In 'make amends' the k links to the schwa: /ˈmeɪkəˈmɛndz/."
+          ],
+          "intonationAndChunking": "In 'MAKE aMENDS↘' the stresses fall on MAKE and MENDS, with the fall on MENDS. In 'make aMENDS to HER' the focus can shift to HER.",
+          "keyDifference": "End with a voiced 'dz' or 'nz', not 's'; and keep the first syllable a weak schwa, not 'AY'."
+        },
+        "grammar": {
+          "structure": "Plural noun used in a fixed phrase",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "amends",
+              "explanation": "Has no singular form in this sense: not 'an amend'. Used almost only in 'make amends (to someone) (for something)'. Related verb 'amend' (to change or correct, as in 'amend a law') and noun 'amendment' have different meanings."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man holds out a bouquet of flowers and a small gift to a woman at her apartment door, his expression apologetic and hopeful while she hesitates with a faint smile; medium shot, warm hallway light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈmɛnz/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报用的是英式元音标法（əʊ），本卡按美式读法 əˈtoʊn（oʊ）收录。",
-     "evidence": [
-      "美国文学与正式报道中弥补罪过的常用动词",
-      "词典标注为通用正式词，无地区限制"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ə ˈtoʊn",
-     "fastIpa": "əˈtoʊn",
-     "notes": "重音在第二音节；美式元音是 /oʊ/ 双元音，首音节弱读 /ə/。"
-    },
-    "usageNotes": "atone 永远带 for：atone for one's sins/mistakes；它比 apologize 重得多——apologize 是开口认错，atone 是用后续行动把伤害补回来。"
-   }
-  },
-  {
-   "id": "19",
-   "word": "atonement",
-   "chinese": "赎罪",
-   "ipa": "əˈtoʊnmənt",
-   "image": "vocab/apologizing/19.webp",
-   "analysis": {
-    "sense": "The act of making amends for a wrong or sin, so that forgiveness and reconciliation become possible.",
-    "definition": "The process or act of atoning — repairing a wrong through apology, sacrifice, or good deeds; a key religious concept in Christianity and Judaism.",
-    "forms": [],
-    "wordFamily": [
-     {
+    {
+      "id": "18",
       "word": "atone",
-      "pos": "verb",
-      "chinese": "弥补；赎罪"
-     }
-    ],
-    "synonyms": [
-     "atoning",
-     "reparation",
-     "expiation"
-    ],
-    "antonyms": [],
-    "confusables": [
-     "atonement vs atone"
-    ],
-    "examples": [
-     "He saw the donation as atonement for years of neglect.",
-     "The Day of Atonement is the holiest day in Judaism."
-    ],
-    "history": "由 atone 加名词后缀 -ment 构成，词根仍是 at one（合而为一）；在宗教里 Atonement 大写时是专有概念——犹太教的赎罪日（Yom Kippur，英文 Day of Atonement）和基督教的赎罪教义都用这个词。",
-    "mnemonic": "atonement 是 atone 的名词版：把『合而为一』的过程叫出来——赎罪日 Day of Atonement 是它最有名的出场。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Atonement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "正式",
-     "explanation": "正式、宗教色彩浓；日常语境多以比喻义出现（把补偿行为称为 atonement）。"
+      "chinese": "弥补",
+      "ipa": "/əˈtoʊn/",
+      "image": "vocab/apologizing/18.webp",
+      "analysis": {
+        "translation": "弥补；赎罪",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'atone' is correct American English but formal; it appears in serious writing, religious contexts, and public apologies, usually as 'atone for (something)', while everyday speech says 'make up for'.",
+          "evidence": [
+            "Typical in American journalism and speeches: 'atone for past mistakes', 'atone for the nation's sins'.",
+            "Closely associated with the Jewish holiday Yom Kippur (the Day of Atonement).",
+            "Rare in casual conversation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "atone",
+            "chinese": "弥补；赎罪",
+            "ipa": "/əˈtoʊn/",
+            "originalMeaning": "To do something to make amends for a wrong, sin, or failure, showing you are sorry and restoring balance. Formal; usually followed by 'for'.",
+            "synonyms": [
+              "make amends",
+              "expiate",
+              "make up for",
+              "redeem oneself"
+            ],
+            "antonyms": [
+              "offend",
+              "transgress"
+            ],
+            "examples": [
+              "The team's captain wanted to atone for his costly fumble in the last game.",
+              "The university created a scholarship fund to atone for its role in historical injustices."
+            ],
+            "historicalEvolution": "Formed from the phrase 'at one' (in harmony): to 'atone' was originally to bring people into agreement, around 1500. By the late 1600s it meant to make amends so as to be reconciled, especially with God."
+          },
+          {
+            "term": "atone for",
+            "chinese": "为……赎罪；弥补……",
+            "ipa": "/əˈtoʊn fɚ/",
+            "originalMeaning": "To make up for a specific wrong or mistake through actions, apology, or sacrifice.",
+            "synonyms": [
+              "make amends for",
+              "pay for",
+              "make up for",
+              "expiate"
+            ],
+            "antonyms": [
+              "repeat",
+              "get away with"
+            ],
+            "examples": [
+              "He volunteered every weekend to atone for the damage he'd done to the park.",
+              "No apology can fully atone for years of neglect."
+            ],
+            "historicalEvolution": "The prepositional pattern with 'for' became standard by the 1700s; the transitive use ('atone a sin') is now archaic."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈtoʊn/",
+          "fastIpa": "/əˈtoʊn/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: uh-TONE. A weak schwa, then 'tone' with an aspirated t and the 'oh' glide, ending in n.",
+          "fastSpeechFeatures": [
+            "'Atone for' links: /əˈtoʊn fɚ/, with 'for' reduced to /fɚ/.",
+            "The t is aspirated because it starts the stressed syllable: /əˈtʰoʊn/."
+          ],
+          "intonationAndChunking": "In 'to aTONE for his MIStakes' the stresses fall on TONE and MIS, with the final fall on MIS.",
+          "keyDifference": "Keep the gliding 'oh' /oʊ/ and stress the second syllable; it sounds like 'a tone', not 'AT-one'."
+        },
+        "grammar": {
+          "structure": "Intransitive verb + for",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "atone",
+              "explanation": "Intransitive, normally with 'for': 'atone for a mistake / one's sins'. Forms: atone, atoned, atoning. Noun: 'atonement'. Do not say 'atone a mistake' in modern English; the transitive use is archaic."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in work gloves plants a tree in a city park beside a newly repaired bench, as a park ranger watches approvingly; medium shot, fresh morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈtoʊn/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用宗教词；海报用英式元音标法，本卡按美式读法 əˈtoʊnmənt 收录。",
-     "evidence": [
-      "美国宗教与文化语境中的 Day of Atonement（赎罪日）是固定译名",
-      "新闻中名人以善行赎形象时常用 atonement 一词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ə ˈtoʊn mənt",
-     "fastIpa": "əˈtoʊnmənt",
-     "notes": "重音在第二音节；-ment 弱读 /mənt/，全词三音节别拖长。"
-    },
-    "usageNotes": "atonement 是 atone 的名词形式，不可数居多；大写 Atonement 指宗教专有概念。语气比 amends 隆重，日常道歉场景用 make amends 更自然。"
-   }
-  }
- ]
+    {
+      "id": "19",
+      "word": "atonement",
+      "chinese": "赎罪",
+      "ipa": "/əˈtoʊnmənt/",
+      "image": "vocab/apologizing/19.webp",
+      "analysis": {
+        "translation": "赎罪；弥补",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'atonement' is standard American English in religious and formal contexts; Americans know it best from 'the Day of Atonement' (Yom Kippur), Christian theology, and serious discussions of making amends for past wrongs.",
+          "evidence": [
+            "Yom Kippur is widely called 'the Day of Atonement' in American media.",
+            "In Christian theology 'the Atonement' refers to Christ's death as reconciliation between God and humanity.",
+            "Formal; in everyday speech Americans say 'making up for it' or 'making amends'."
+          ]
+        },
+        "terms": [
+          {
+            "term": "atonement",
+            "chinese": "赎罪；弥补",
+            "ipa": "/əˈtoʊnmənt/",
+            "originalMeaning": "The act of making amends for a wrong or sin so that forgiveness and reconciliation become possible; in theology, the reconciliation of God and humans. Formal.",
+            "synonyms": [
+              "amends",
+              "expiation",
+              "penance",
+              "reparation"
+            ],
+            "antonyms": [
+              "offense",
+              "transgression",
+              "sin"
+            ],
+            "examples": [
+              "As an act of atonement, he donated his bonus to the families affected by the layoffs.",
+              "Many people fast on Yom Kippur, the Day of Atonement."
+            ],
+            "historicalEvolution": "Formed in the early 1500s from 'atone' plus '-ment', originally meaning 'being at one' (harmony, reconciliation); William Tyndale's English Bible translations helped give it its religious sense of reconciliation with God through amends."
+          },
+          {
+            "term": "Day of Atonement",
+            "chinese": "赎罪日",
+            "ipa": "/ˈdeɪ əv əˈtoʊnmənt/",
+            "originalMeaning": "Yom Kippur, the holiest day of the Jewish year, observed with fasting, prayer, and repentance.",
+            "synonyms": [
+              "Yom Kippur"
+            ],
+            "antonyms": [
+              "feast day"
+            ],
+            "examples": [
+              "Many Jewish families attend synagogue and fast on the Day of Atonement.",
+              "The office scheduled the meeting around the Day of Atonement so everyone could attend."
+            ],
+            "historicalEvolution": "An English translation of Hebrew 'Yom Kippur', used in English Bibles since the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə.ˈtoʊn.mənt/",
+          "fastIpa": "/əˈtoʊnmənt/",
+          "carefulSpeakerGuide": "Three syllables, stress on the second: uh-TONE-munt. A weak first schwa, a strong 'tone', and a weak 'munt' ending in t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottalized: /əˈtoʊnmənʔ/.",
+            "The ending reduces to /mn̩t/ in fast speech."
+          ],
+          "intonationAndChunking": "In 'an ACT of aTONEment↘' the stresses fall on ACT and TONE. In 'the DAY of aTONEment', TONE carries the final fall.",
+          "keyDifference": "Keep the stress on 'TONE' and the ending weak; do not stress '-ment'."
+        },
+        "grammar": {
+          "structure": "Uncountable noun (countable in some uses)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "atonement",
+              "explanation": "Usually uncountable: 'an act of atonement', 'atonement for (one's sins / past wrongs)', 'in atonement for'. With a capital A, 'the Atonement' is a theological term. Verb: 'atone (for)'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: worshippers in white prayer shawls stand in a softly lit synagogue during a solemn service, heads bowed in reflection; wide shot from the back of the room, warm gentle interior light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈtoʊnmənt/"
+      }
+    }
+  ]
 }

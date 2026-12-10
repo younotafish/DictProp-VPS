@@ -12,1331 +12,2213 @@
       "id": "01",
       "word": "foot",
       "chinese": "脚",
-      "ipa": "fʊt",
+      "ipa": "/fʊt̚/",
       "image": "vocab/body-parts/01.webp",
       "analysis": {
-        "sense": "The part of the body at the end of the leg, used for standing and walking; also a unit of length equal to 12 inches.",
-        "definition": "The flat part at the end of your leg that you stand and walk on, below the ankle; in the US it is also the everyday unit of length, twelve inches.",
-        "examples": [
-          "My feet hurt after walking around the city all day.",
-          "He is six feet tall."
-        ],
-        "forms": [
-          "feet"
-        ],
-        "wordFamily": [
-          {
-            "word": "footed",
-            "pos": "adjective",
-            "chinese": "有脚的；有底座的"
-          },
-          {
-            "word": "footing",
-            "pos": "noun",
-            "chinese": "立足点；基础"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "feet（复数勿混）"
-        ],
-        "history": "源自古英语 fot（脚），与德语 Fuß 同源，是日耳曼语族最核心的身体词之一；作长度单位的 foot 来自以脚长计量的古老习惯，后固定为 12 英寸。",
-        "mnemonic": "foot 的复数是 feet：一只 foot、两只 feet，oo 变 ee 是古英语留下的不规则变化，记住『换元音换单复数』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Foot' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的身体词，口语书面天天用；量身高时美国人只说 feet 和 inches，不用公制。"
-        },
+        "translation": "脚；足",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国是少数日常用 feet 量身高、量距离的国家，foot 的单位义在美式生活里尤其高频。",
+          "explanation": "Yes — 'foot' is the only everyday word for this body part in American and British English alike; Americans also use it daily as the unit of length.",
           "evidence": [
-            "美国人报身高说 six feet tall",
-            "美式食谱与装修里 foot/feet 是默认长度单位"
+            "Used by doctors, shoe stores and everyday speech alike ('foot pain', 'my left foot').",
+            "Plural is always 'feet'; 'foots' is an error.",
+            "Unlike most English speakers, Americans measure height and distance in feet ('six feet tall'), so the unit sense is constant in US speech."
           ]
         },
+        "terms": [
+          {
+            "term": "foot",
+            "chinese": "脚；英尺",
+            "ipa": "/fʊt/",
+            "originalMeaning": "The part of the leg below the ankle, on which a person stands and walks; also a unit of length equal to 12 inches (about 30.5 cm).",
+            "synonyms": [
+              "tootsie (informal, to children)",
+              "dogs (slang, plural)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I stepped on a Lego in the dark and my foot still hurts.",
+              "The ceiling in the basement is barely seven feet high."
+            ],
+            "historicalEvolution": "From Old English 'fōt', plural 'fēt', from Proto-Germanic and ultimately the Indo-European root that also gives Latin 'pes, pedis' (as in 'pedal'). The length sense, based on the length of a man's foot, is already found in Old English."
+          },
+          {
+            "term": "on foot",
+            "chinese": "步行",
+            "ipa": "/ɑn ˈfʊt/",
+            "originalMeaning": "Walking rather than riding in a vehicle or on an animal.",
+            "synonyms": [
+              "walking",
+              "by foot"
+            ],
+            "antonyms": [
+              "by car",
+              "on wheels"
+            ],
+            "examples": [
+              "The museum is only ten minutes from the hotel on foot.",
+              "Police chased the suspect on foot through the parking lot."
+            ],
+            "historicalEvolution": "A fixed prepositional phrase since Middle English, built on 'foot' as the means of travel, parallel to 'on horseback'."
+          },
+          {
+            "term": "put your foot down",
+            "chinese": "坚决反对；态度强硬",
+            "ipa": "/ˌpʊt jɚ ˈfʊt ˈdaʊn/",
+            "originalMeaning": "To use your authority firmly to stop something or insist on something; literally, to plant your foot on the ground.",
+            "synonyms": [
+              "take a stand",
+              "lay down the law",
+              "draw the line"
+            ],
+            "antonyms": [
+              "give in",
+              "back down"
+            ],
+            "examples": [
+              "When the kids started asking for phones at age eight, their mom put her foot down.",
+              "The manager finally put his foot down about people showing up late to standups."
+            ],
+            "historicalEvolution": "Recorded from the 19th century, from the image of planting a foot firmly to stand your ground. In British English it can also mean to speed up while driving, but Americans use it almost only for firmness."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fʊt",
-          "fastIpa": "fʊt",
-          "notes": "单音节；oo 读短音 /ʊ/，不是 /uː/，别读成『富特』拖长。"
+          "slowIpa": "/ˈfʊt/",
+          "fastIpa": "/fʊt̚/",
+          "carefulSpeakerGuide": "One syllable: FOOT, with the short, relaxed vowel of 'book' and 'good', not the long 'oo' of 'food'. End with a real t.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased before a consonant: 'foot pain' /fʊt̚ peɪn/.",
+            "Before a vowel the t can flap: 'foot of the bed' /ˈfʊɾ əv ðə ˈbɛd/."
+          ],
+          "intonationAndChunking": "In 'on FOOT' the stress falls on FOOT; in 'put your FOOT DOWN' both FOOT and DOWN are stressed, DOWN most strongly.",
+          "keyDifference": "Keep the vowel short and lax /ʊ/ so 'foot' does not sound like 'food' /fud/."
         },
-        "usageNotes": "复数是 feet 不是 foots。量词义固定搭配：six feet tall（身高六英尺）；at the foot of the mountain 是『山脚』的引申义。"
+        "grammar": {
+          "structure": "Countable noun with an irregular plural (feet)",
+          "points": [
+            {
+              "label": "Irregular plural noun",
+              "excerpt": "foot",
+              "explanation": "Plural 'feet' (vowel change, like 'tooth/teeth'). As a unit before a noun, the singular is used in compound adjectives: 'a six-foot fence', but 'the fence is six feet tall'. In casual speech 'six foot two' is common for height. Related: 'footstep', 'footprint', 'barefoot'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's bare foot stepping onto warm sand at the edge of the surf, toes slightly spread, soft late-afternoon sunlight, low camera angle at ground level, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fʊt̚/"
       }
     },
     {
       "id": "02",
       "word": "toe",
       "chinese": "脚趾",
-      "ipa": "toʊ",
+      "ipa": "/toʊ/",
       "image": "vocab/body-parts/02.webp",
       "analysis": {
-        "sense": "One of the five small parts at the end of your foot; the big one is the big toe and the smallest is the little toe.",
-        "definition": "Any of the five digits at the front end of the foot, used for balance and pushing off the ground when you walk or run.",
-        "examples": [
-          "She stubbed her toe on the table leg.",
-          "The baby can already grab things with her toes."
-        ],
-        "forms": [
-          "toes",
-          "toed",
-          "toeing"
-        ],
-        "wordFamily": [
-          {
-            "word": "tiptoe",
-            "pos": "noun",
-            "chinese": "脚尖"
-          },
-          {
-            "word": "toenail",
-            "pos": "noun",
-            "chinese": "脚趾甲"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tow（同音勿混）"
-        ],
-        "history": "源自古英语 ta（脚趾），与德语 Zehe 同源；英语里手指有专名 finger、脚趾有专名 toe，两个词从古英语起就分工明确，从不混用。",
-        "mnemonic": "toe 和 tow 同音不同义：toe 是脚趾，tow 是拖车——脚趾被拖车拖走，画面荒唐但记得牢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Toe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；踢到家具时 stub your toe 是美国人最常挂在嘴边的说法之一。"
-        },
+        "translation": "脚趾",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 dip your toe in（试试水）是常见的涉足新领域说法。",
+          "explanation": "Yes — 'toe' is the standard word in all varieties of English; Americans name them 'big toe', 'pinky toe' or 'little toe'.",
           "evidence": [
-            "美国人常说 stub my toe（脚趾踢到了）",
-            "习语 dip a toe in the water 在美国职场很常见"
+            "Americans say 'pinky toe' casually and 'little toe' more neutrally; 'big toe' is universal.",
+            "English uses two separate words, 'finger' and 'toe', so 'foot finger' is never said.",
+            "Common in everyday compounds: 'toenail', 'stub your toe', 'tiptoe'."
           ]
         },
+        "terms": [
+          {
+            "term": "toe",
+            "chinese": "脚趾",
+            "ipa": "/toʊ/",
+            "originalMeaning": "Any of the five digits at the front end of the foot; also the front part of a shoe or sock.",
+            "synonyms": [
+              "digit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I stubbed my toe on the coffee table on the way to the kitchen.",
+              "These sneakers are too narrow in the toe for my feet."
+            ],
+            "historicalEvolution": "From Old English 'tā' (plural 'tān'), from Proto-Germanic. In Old English the word could cover fingers as well; the spelling 'toe' settled in the 1600s and the plural became 'toes'."
+          },
+          {
+            "term": "toe the line",
+            "chinese": "循规蹈矩；服从规定",
+            "ipa": "/ˌtoʊ ðə ˈlaɪn/",
+            "originalMeaning": "To obey the rules or follow the official position, often reluctantly; literally, to stand with your toes at a marked line, as at the start of a race.",
+            "synonyms": [
+              "fall in line",
+              "follow the rules",
+              "conform"
+            ],
+            "antonyms": [
+              "break ranks",
+              "rebel"
+            ],
+            "examples": [
+              "New senators are expected to toe the party line on big votes.",
+              "If you want to keep this internship, you'd better toe the line."
+            ],
+            "historicalEvolution": "From the early 1800s, from runners or sailors placing their toes on a mark. It is often misspelled 'tow the line' even in American media."
+          },
+          {
+            "term": "on your toes",
+            "chinese": "保持警觉",
+            "ipa": "/ɑn jɚ ˈtoʊz/",
+            "originalMeaning": "Alert and ready to react quickly; often in 'keep someone on their toes'.",
+            "synonyms": [
+              "alert",
+              "on guard",
+              "sharp"
+            ],
+            "antonyms": [
+              "off guard",
+              "complacent"
+            ],
+            "examples": [
+              "Pop quizzes keep the students on their toes.",
+              "Stay on your toes; the client might change the deadline again."
+            ],
+            "historicalEvolution": "From the image of an athlete balanced on the balls of the feet, ready to move; the figurative phrase is common from the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "toʊ",
-          "fastIpa": "toʊ",
-          "notes": "单音节；oe 读 /oʊ/ 双元音，嘴唇从开到合滑过去。"
+          "slowIpa": "/ˈtoʊ/",
+          "fastIpa": "/toʊ/",
+          "carefulSpeakerGuide": "One syllable: TOE, rhyming with 'go'. Glide the vowel from o toward a slight 'w' at the end; aspirate the t with a puff of air.",
+          "fastSpeechFeatures": [
+            "In 'big toe' the t stays aspirated because it begins a stressed syllable: /ˌbɪɡ ˈtʰoʊ/.",
+            "In 'tiptoe' the first t is unreleased: /ˈtɪp̚ˌtoʊ/."
+          ],
+          "intonationAndChunking": "In 'stub your TOE' and 'big TOE' the stress falls on TOE; in 'TOEnail' the stress is on the first part.",
+          "keyDifference": "Make the vowel a real diphthong /oʊ/, not a flat 'o', so it does not sound like 'taw' or 'tuh'."
         },
-        "usageNotes": "大脚趾是 big toe，最小的叫 little toe（不用 small toe 为主）。toe the line 是习语『守规矩』，别误拼成 tow。"
+        "grammar": {
+          "structure": "Countable noun (also a verb in 'toe the line')",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toe",
+              "explanation": "Regular plural 'toes'. Named with modifiers: 'big toe', 'second toe', 'little toe / pinky toe'. Common verb collocations: 'stub your toe', 'wiggle your toes', 'stand on tiptoe'. As a verb it is regular: 'toe, toed, toeing' (note 'toeing', which keeps the e)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a person sitting on a bed wincing and holding their foot, big toe red after hitting the bedframe, morning light from a window, medium close-up focused on the foot and hands. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/toʊ/"
       }
     },
     {
       "id": "03",
       "word": "bone",
       "chinese": "骨头",
-      "ipa": "boʊn",
+      "ipa": "/boʊn/",
       "image": "vocab/body-parts/03.webp",
       "analysis": {
-        "sense": "One of the hard parts inside the body that form the skeleton and hold the body up.",
-        "definition": "Any of the hard, rigid pieces that make up the skeleton of a person or animal, protecting organs and supporting movement.",
-        "examples": [
-          "The X-ray showed a broken bone in his arm.",
-          "Dogs love chewing on a bone."
-        ],
-        "forms": [
-          "bones",
-          "boned",
-          "boning"
-        ],
-        "wordFamily": [
-          {
-            "word": "bony",
-            "pos": "adjective",
-            "chinese": "骨瘦的；多骨的"
-          },
-          {
-            "word": "boneless",
-            "pos": "adjective",
-            "chinese": "无骨的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "born（读音相近勿混）"
-        ],
-        "history": "源自古英语 ban（骨头），与德语 Bein 同源（德语里该词后来转指腿）；英语 bone 自古专指骨头本身，是解剖与日常共用的基础词。",
-        "mnemonic": "bone 里有 one：全身二百多块骨头，每一块都是独一份的『one』，合起来撑起整个人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Bone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语书面通用；点菜时 bone-in（带骨）与 boneless（无骨）是美国菜单上的高频标注。"
-        },
+        "translation": "骨头；骨",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国菜单与超市肉柜台的 bone-in / boneless 标注天天可见。",
+          "explanation": "Yes — 'bone' is the ordinary word for the hard parts of the skeleton everywhere English is spoken.",
           "evidence": [
-            "美国菜单高频标注 bone-in chicken",
-            "习语 make no bones about it（直言不讳）"
+            "Used in medicine ('broken bone', 'bone density') and in the kitchen ('bone-in chicken', 'T-bone steak').",
+            "American menus say 'bone-in' and 'boneless' wings; 'boneless' is the common US menu word.",
+            "'Bone' as a slang verb for sex is vulgar in American English, so avoid the bare verb in polite talk."
           ]
         },
+        "terms": [
+          {
+            "term": "bone",
+            "chinese": "骨头",
+            "ipa": "/boʊn/",
+            "originalMeaning": "Any of the hard, rigid pieces that make up the skeleton of a person or animal; also the hard material they are made of.",
+            "synonyms": [
+              "os (anatomy)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She broke a bone in her wrist when she fell off her bike.",
+              "Save the chicken bones; I'll use them to make broth."
+            ],
+            "historicalEvolution": "From Old English 'bān', from Proto-Germanic; it is related to German 'Bein', which now means 'leg'. The spelling with o reflects the regular Middle English shift of long a to long o, as in 'stone' from 'stān'."
+          },
+          {
+            "term": "have a bone to pick with someone",
+            "chinese": "跟某人有账要算；对某人有意见",
+            "ipa": "/hæv ə ˈboʊn tə ˈpɪk wɪð ˌsʌmwʌn/",
+            "originalMeaning": "To have a complaint or disagreement you want to discuss with someone; usually said half-playfully.",
+            "synonyms": [
+              "have an issue with",
+              "have a beef with"
+            ],
+            "antonyms": [
+              "be on good terms with"
+            ],
+            "examples": [
+              "I have a bone to pick with you: who ate the last slice of my birthday cake?",
+              "Fans had a bone to pick with the director over the ending."
+            ],
+            "historicalEvolution": "From the 1500s, from the image of dogs gnawing over a bone; the older form was 'a bone to pick' meaning a problem to work at."
+          },
+          {
+            "term": "funny bone",
+            "chinese": "肘部麻筋",
+            "ipa": "/ˈfʌni ˌboʊn/",
+            "originalMeaning": "The spot at the back of the elbow where a nerve passes close to the skin, causing a tingling pain when hit; it is a nerve, not a bone.",
+            "synonyms": [
+              "ulnar nerve (medical)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I hit my funny bone on the door frame and my whole arm went numb.",
+              "Hitting your funny bone is not funny at all."
+            ],
+            "historicalEvolution": "Recorded from the 1800s; often explained as a pun on 'humerus', the upper arm bone, sounding like 'humorous', though that origin is not certain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "boʊn",
-          "fastIpa": "boʊn",
-          "notes": "单音节；o 读 /oʊ/ 双元音，别按字母读成单个 /o/。"
+          "slowIpa": "/ˈboʊn/",
+          "fastIpa": "/boʊn/",
+          "carefulSpeakerGuide": "One syllable: BONE, rhyming with 'phone'. Use the gliding vowel /oʊ/ and close with a clear n, tongue touching the ridge behind the teeth.",
+          "fastSpeechFeatures": [
+            "In 'broken bone' the final n links to a following vowel: 'bone in' /boʊ nɪn/.",
+            "Before b or p the n may assimilate toward m: 'bone pain' /boʊm peɪn/."
+          ],
+          "intonationAndChunking": "In 'a BROKen BONE' both words are stressed, BONE most strongly; in 'FUNny bone' the main stress is on FUNNY.",
+          "keyDifference": "Finish with a full /n/; do not drop it or nasalize the vowel into 'boh'."
         },
-        "usageNotes": "可数名词：一块骨头 a bone。习语 a bone to pick（有笔账要算）、throw someone a bone（给点甜头）都很美式。"
+        "grammar": {
+          "structure": "Countable noun (uncountable for the material)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bone",
+              "explanation": "Countable for individual bones ('206 bones in the body'), uncountable for the substance ('made of bone'). Adjectives: 'bony' (thin, with bones showing), 'boneless', 'bone-in'. As a regular verb, 'bone a fish' means to remove its bones."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a doctor in a clinic pointing at an X-ray of a forearm on a lightbox, showing a fractured bone, while a patient with a sling looks on; medium shot, cool clinical lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/boʊn/"
       }
     },
     {
       "id": "04",
       "word": "head",
       "chinese": "头",
-      "ipa": "hɛd",
+      "ipa": "/hɛd̚/",
       "image": "vocab/body-parts/04.webp",
       "analysis": {
-        "sense": "The top part of the body, above the neck, containing the brain, eyes, ears, nose and mouth.",
-        "definition": "The uppermost part of the human body, sitting on the neck and holding the brain and the main sense organs; also used for the leader of a group.",
-        "examples": [
-          "He bumped his head on the low doorway.",
-          "Keep your head up when you ride a bike."
-        ],
-        "forms": [
-          "heads",
-          "headed",
-          "heading"
-        ],
-        "wordFamily": [
-          {
-            "word": "headache",
-            "pos": "noun",
-            "chinese": "头痛"
-          },
-          {
-            "word": "forehead",
-            "pos": "noun",
-            "chinese": "额头"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "had（读音相近勿混）"
-        ],
-        "history": "源自古英语 heafod（头、顶部），与德语 Haupt 同源；由『身体的顶部』自然引申出『首领、负责人』义，department head（部门负责人）即由此而来。",
-        "mnemonic": "head 里有 he + ad：he（他）的广告牌总挂在最高处——头就是身体的最高点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Head' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的身体词之一；head 作动词『前往』（head home 回家）是美式口语的超高频用法。"
-        },
+        "translation": "头；脑袋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 head out / head home 表『出发、动身前往』极其常见。",
+          "explanation": "Yes — 'head' is the basic word for this body part in all English; Americans also use it constantly in figurative phrases and as a verb meaning 'to go'.",
           "evidence": [
-            "美国人说 I'm heading home（我正往家走）",
-            "head of the department 是标准职场说法"
+            "Everyday medical and casual use: 'headache', 'hit my head'.",
+            "Very common American verb use: 'I'm heading home', 'Let's head out'.",
+            "Informal synonyms like 'noggin' are jokey; 'head' is neutral in every register."
           ]
         },
+        "terms": [
+          {
+            "term": "head",
+            "chinese": "头；脑袋",
+            "ipa": "/hɛd/",
+            "originalMeaning": "The top part of the body, above the neck, containing the brain, eyes, ears, nose and mouth; by extension, the mind.",
+            "synonyms": [
+              "skull",
+              "noggin (informal)"
+            ],
+            "antonyms": [
+              "foot (of a bed or table)"
+            ],
+            "examples": [
+              "Duck your head; the ceiling is low in this attic.",
+              "I can't do this math in my head; let me grab a calculator."
+            ],
+            "historicalEvolution": "From Old English 'hēafod', from Proto-Germanic; it is related to German 'Haupt'. The middle consonant wore away in Middle English, giving 'heved' and then 'hed', while the spelling kept 'ea'."
+          },
+          {
+            "term": "head out",
+            "chinese": "出发；动身离开",
+            "ipa": "/ˌhɛd ˈaʊt/",
+            "originalMeaning": "To leave a place to go somewhere; informal and very common in American speech.",
+            "synonyms": [
+              "take off",
+              "leave",
+              "set out"
+            ],
+            "antonyms": [
+              "stay",
+              "arrive"
+            ],
+            "examples": [
+              "It's getting late, so I'm going to head out.",
+              "We head out for the lake at six tomorrow morning."
+            ],
+            "historicalEvolution": "From the verb 'head' meaning to move in a direction, recorded from the 1800s; 'head out' became a staple of casual American English in the 20th century."
+          },
+          {
+            "term": "off the top of my head",
+            "chinese": "不假思索地说；凭印象",
+            "ipa": "/ˌɔf ðə ˈtɑp əv maɪ ˈhɛd/",
+            "originalMeaning": "Without checking or thinking carefully; from memory, so possibly not exact.",
+            "synonyms": [
+              "offhand",
+              "roughly",
+              "from memory"
+            ],
+            "antonyms": [
+              "after checking",
+              "precisely"
+            ],
+            "examples": [
+              "Off the top of my head, I'd say the repair will cost about two hundred dollars.",
+              "I can't remember his number off the top of my head."
+            ],
+            "historicalEvolution": "An American expression recorded from the mid-20th century, picturing an answer taken from the surface of the mind rather than its depths."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hɛd",
-          "fastIpa": "hɛd",
-          "notes": "单音节；ea 读短音 /ɛ/，和 bed 的元音一样，别读成 /iː/。"
+          "slowIpa": "/ˈhɛd/",
+          "fastIpa": "/hɛd̚/",
+          "carefulSpeakerGuide": "One syllable: HED, rhyming with 'bed'. Breathe out a clear h, use the short vowel /ɛ/, and end with a voiced d without adding a vowel after it.",
+          "fastSpeechFeatures": [
+            "In 'head out' the d links into the vowel and often flaps: /hɛɾ ˈaʊt/.",
+            "Before a consonant the d is unreleased: 'head start' /hɛd̚ ˈstɑrt/."
+          ],
+          "intonationAndChunking": "In 'head OUT' the particle carries the stress; in 'off the TOP of my HEAD' TOP and HEAD are stressed, HEAD falling.",
+          "keyDifference": "Keep the vowel short /ɛ/ and end with a voiced d, so it is not 'hate' or 'heh'."
         },
-        "usageNotes": "head 既是名词『头』，也是动词『前往』；身体义下注意搭配：shake your head（摇头）、nod your head（点头）。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb meaning 'go toward'",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "head",
+              "explanation": "Plural 'heads'. Also means a leader ('head of the department') and a person counted ('$20 a head'). As a verb: 'head, headed, heading', usually with a direction: 'head home', 'head to the store', 'head for the exit', 'head out'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tall man ducking his head to walk under a low wooden beam in a cozy cabin, warm lamplight, medium shot from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɛd̚/"
       }
     },
     {
       "id": "05",
       "word": "face",
       "chinese": "脸",
-      "ipa": "feɪs",
+      "ipa": "/feɪs/",
       "image": "vocab/body-parts/05.webp",
       "analysis": {
-        "sense": "The front part of the head, from the forehead to the chin, including the eyes, nose and mouth.",
-        "definition": "The front surface of the head where the eyes, nose and mouth are; also a verb meaning to look toward something or to deal with a problem bravely.",
-        "examples": [
-          "She washed her face with cold water.",
-          "There was a big smile on his face."
-        ],
-        "forms": [
-          "faces",
-          "faced",
-          "facing"
-        ],
-        "wordFamily": [
-          {
-            "word": "facial",
-            "pos": "adjective",
-            "chinese": "面部的"
-          },
-          {
-            "word": "surface",
-            "pos": "noun",
-            "chinese": "表面"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "phase（读音相近勿混）"
-        ],
-        "history": "源自拉丁语 facies（外貌、面容），经古法语进入英语；本义就是『给人看的那一面』，所以既指人脸，也引申为事物的表面与颜面。",
-        "mnemonic": "face 里藏着 ace：脸就是每个人亮出来的第一张『王牌』，第一印象全靠它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Face' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础词，口语书面都高频；face the music（承担后果）是地道的美式习语。"
-        },
+        "translation": "脸；面孔",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 face it（面对现实吧）与 save face（保全面子）都常用。",
+          "explanation": "Yes — 'face' is the everyday word in American and British English; it is also a common verb meaning to deal with something or to look toward it.",
           "evidence": [
-            "美式习语 face the music",
-            "口头禅 Let's face it（说实话吧）"
+            "Neutral in every register: 'wash your face', 'face mask', 'facial'.",
+            "'Countenance' is literary and 'mug' is slang; 'face' is the default.",
+            "The verb is very frequent in American news: 'face charges', 'face the music'."
           ]
         },
+        "terms": [
+          {
+            "term": "face",
+            "chinese": "脸；面孔",
+            "ipa": "/feɪs/",
+            "originalMeaning": "The front part of the head, from the forehead to the chin, including the eyes, nose, mouth and cheeks; also the expression on it.",
+            "synonyms": [
+              "features",
+              "countenance (literary)",
+              "mug (slang)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She splashed cold water on her face to wake up.",
+              "You should have seen his face when they called his name."
+            ],
+            "historicalEvolution": "Borrowed around 1300 from Old French 'face', from Latin 'facies' (form, appearance). It gradually replaced the native Old English words for the face, such as 'andwlita'."
+          },
+          {
+            "term": "face up to",
+            "chinese": "勇敢面对；正视",
+            "ipa": "/ˌfeɪs ˈʌp tu/",
+            "originalMeaning": "To accept and deal with a difficult fact or situation instead of avoiding it.",
+            "synonyms": [
+              "confront",
+              "come to terms with",
+              "own up to"
+            ],
+            "antonyms": [
+              "avoid",
+              "dodge",
+              "ignore"
+            ],
+            "examples": [
+              "At some point you have to face up to the fact that the business isn't working.",
+              "He finally faced up to his drinking problem and joined a program."
+            ],
+            "historicalEvolution": "From the verb 'face' (to confront, recorded from the 1400s) plus 'up to'; the phrasal verb is common from the 20th century."
+          },
+          {
+            "term": "keep a straight face",
+            "chinese": "忍住不笑；板着脸",
+            "ipa": "/ˌkip ə ˌstreɪt ˈfeɪs/",
+            "originalMeaning": "To keep from laughing or showing your feelings, usually when something is funny.",
+            "synonyms": [
+              "not crack a smile",
+              "hold it together"
+            ],
+            "antonyms": [
+              "crack up",
+              "burst out laughing"
+            ],
+            "examples": [
+              "I could barely keep a straight face when my boss's dog walked into the Zoom call.",
+              "Try to keep a straight face while you tell him the prank."
+            ],
+            "historicalEvolution": "'Straight' here means not twisted by a smile; the phrase is recorded from the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "feɪs",
-          "fastIpa": "feɪs",
-          "notes": "单音节；a 读 /eɪ/ 双元音，ce 收 /s/ 音，干净利落。"
+          "slowIpa": "/ˈfeɪs/",
+          "fastIpa": "/feɪs/",
+          "carefulSpeakerGuide": "One syllable: FACE, rhyming with 'place'. The vowel glides from e to i; end with a clear voiceless s, not z or 'sh'.",
+          "fastSpeechFeatures": [
+            "Final s links to a following vowel: 'face it' /feɪ sɪt/.",
+            "Before 'sh' the s can blend: 'face shield' /feɪʃ ʃild/."
+          ],
+          "intonationAndChunking": "In 'keep a straight FACE' and 'FACE up to' the stress patterns differ: the noun phrase ends strongly on FACE, while in the phrasal verb UP takes strong stress: 'face UP to it'.",
+          "keyDifference": "Use the full diphthong /eɪ/ and a sharp final /s/; don't flatten it into 'fes'."
         },
-        "usageNotes": "海报 IPA 误加了 r 音标成 [fers]，标准美式是 feɪs，没有 r。make a face 是『做鬼脸』，face to face 是『面对面』。"
+        "grammar": {
+          "structure": "Countable noun; also a regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "face",
+              "explanation": "Plural 'faces'. Adjective 'facial' ('facial hair'). As a verb ('face, faced, facing') it takes a direct object with no preposition: 'face the wall', 'face a problem' (not 'face to a problem'). 'Be faced with' is common for problems: 'We're faced with a tough choice'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close portrait of a young woman's face lit by soft window light as she smiles slightly, eyes, nose and mouth clearly visible, neutral background, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/feɪs/"
       }
     },
     {
       "id": "06",
       "word": "eye",
       "chinese": "眼睛",
-      "ipa": "aɪ",
+      "ipa": "/aɪ/",
       "image": "vocab/body-parts/06.webp",
       "analysis": {
-        "sense": "The organ you see with; also used in many everyday phrases about looking, attention, and judgment.",
-        "definition": "One of the two organs of sight on the face; as a verb, to look at something closely or with interest.",
-        "examples": [
-          "She has dark brown eyes and long lashes.",
-          "He eyed the last slice of pizza but didn't take it."
-        ],
-        "forms": [
-          "eyes",
-          "eyed",
-          "eyeing"
-        ],
-        "wordFamily": [
-          {
-            "word": "eyeball",
-            "pos": "noun",
-            "chinese": "眼球"
-          },
-          {
-            "word": "eyelid",
-            "pos": "noun",
-            "chinese": "眼皮；眼睑"
-          },
-          {
-            "word": "eyebrow",
-            "pos": "noun",
-            "chinese": "眉毛"
-          }
-        ],
-        "synonyms": [
-          "sight organ"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "I"
-        ],
-        "history": "源自古英语 eage，与德语 Auge 同源，是英语里最古老的核心词之一；因为眼睛是观察的中心，后来引申出『注目、鉴别力』等大量短语，如 keep an eye on。",
-        "mnemonic": "eye 和 I 同音：『我』用眼睛看世界——记住这对同音词，eye 就是眼睛。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Eye' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词，口语书面都高频；动词义 eye（盯着看）也常见于日常叙述。"
-        },
+        "translation": "眼睛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，发音与用法无差异。",
+          "explanation": "Yes — 'eye' is the standard word everywhere; Americans also use it in many idioms about watching and judgment.",
           "evidence": [
-            "美国口语高频短语 keep an eye on it",
-            "eye contact（眼神交流）是美国社交礼仪常用词"
+            "Neutral in all registers: 'eye doctor', 'eye drops', 'black eye'.",
+            "Very common idioms in American speech: 'keep an eye on', 'see eye to eye', 'an eye for detail'.",
+            "As a verb ('eye someone') it suggests looking with suspicion or desire."
           ]
         },
+        "terms": [
+          {
+            "term": "eye",
+            "chinese": "眼睛",
+            "ipa": "/aɪ/",
+            "originalMeaning": "One of the two organs of sight in the face; by extension, the ability to notice or judge something well.",
+            "synonyms": [
+              "eyeball",
+              "peeper (informal)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got something in my eye and it won't stop watering.",
+              "She has a great eye for vintage furniture."
+            ],
+            "historicalEvolution": "From Old English 'ēage', from Proto-Germanic; it shares an Indo-European root with Latin 'oculus'. The modern spelling keeps traces of older forms, while the sound became /aɪ/ through the Great Vowel Shift."
+          },
+          {
+            "term": "keep an eye on",
+            "chinese": "照看；留意",
+            "ipa": "/ˌkip ən ˈaɪ ɑn/",
+            "originalMeaning": "To watch someone or something to make sure it is safe or to notice changes.",
+            "synonyms": [
+              "watch",
+              "look after",
+              "keep tabs on"
+            ],
+            "antonyms": [
+              "neglect",
+              "ignore"
+            ],
+            "examples": [
+              "Can you keep an eye on my laptop while I grab a coffee?",
+              "Keep an eye on the weather; they're saying it might snow."
+            ],
+            "historicalEvolution": "A fixed phrase from the 1600s or earlier, using 'eye' for attention or watchfulness."
+          },
+          {
+            "term": "see eye to eye",
+            "chinese": "看法一致",
+            "ipa": "/ˌsi ˌaɪ tə ˈaɪ/",
+            "originalMeaning": "To agree completely with someone; very often used in the negative.",
+            "synonyms": [
+              "agree",
+              "be on the same page"
+            ],
+            "antonyms": [
+              "disagree",
+              "clash"
+            ],
+            "examples": [
+              "My brother and I don't see eye to eye on politics.",
+              "The two founders never really saw eye to eye about growth."
+            ],
+            "historicalEvolution": "From the King James Bible (Isaiah 52:8), where it meant to see face to face; the modern sense of agreeing developed by the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "aɪ",
-          "fastIpa": "aɪ",
-          "notes": "只有一个音 /aɪ/，与代词 I 完全同音，靠语境区分。"
+          "slowIpa": "/ˈaɪ/",
+          "fastIpa": "/aɪ/",
+          "carefulSpeakerGuide": "One syllable: EYE, identical to the pronoun 'I'. Start with an open 'ah' and glide up toward 'ee'.",
+          "fastSpeechFeatures": [
+            "After a word ending in n it links: 'an eye' /ə ˈnaɪ/.",
+            "In 'eye to eye' the t flaps or reduces: /ˌaɪ ɾə ˈaɪ/."
+          ],
+          "intonationAndChunking": "In 'keep an EYE on it' the stress falls on EYE; in 'see EYE to EYE' both eyes are stressed, the second falling.",
+          "keyDifference": "Link 'an eye' smoothly into 'a-nye' instead of separating the words with a stop."
         },
-        "usageNotes": "eye 是整个器官的统称；指眼球本体用 eyeball，指有色部分用 iris，黑眼珠中心用 pupil。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "eye",
+              "explanation": "Plural 'eyes'. Adjective forms: 'blue-eyed', 'wide-eyed'. As a verb ('eye, eyed, eyeing' or 'eying') it means to look at closely: 'He eyed the last cookie.' Note 'have an eye for' (a talent) vs 'keep an eye on' (watch)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: extreme close-up of a man's eye with green iris and visible eyelashes, natural daylight reflecting in the pupil, sharp focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ/"
       }
     },
     {
       "id": "07",
       "word": "ear",
       "chinese": "耳朵",
-      "ipa": "ɪr",
+      "ipa": "/ɪɚ/",
       "image": "vocab/body-parts/07.webp",
       "analysis": {
-        "sense": "The organ you hear with, on each side of the head; also the outer part you can see.",
-        "definition": "One of the two organs of hearing on the sides of the head, including the visible outer part and the inner structures.",
-        "examples": [
-          "She tucked her hair behind her ear.",
-          "He has a good ear for music and picks up songs fast."
-        ],
-        "forms": [
-          "ears"
-        ],
-        "wordFamily": [
-          {
-            "word": "eardrum",
-            "pos": "noun",
-            "chinese": "耳膜；鼓膜"
-          },
-          {
-            "word": "earlobe",
-            "pos": "noun",
-            "chinese": "耳垂"
-          },
-          {
-            "word": "earring",
-            "pos": "noun",
-            "chinese": "耳环；耳钉"
-          }
-        ],
-        "synonyms": [
-          "hearing organ"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ere"
-        ],
-        "history": "源自古英语 eare，与拉丁语 auris（耳朵）同出一个印欧词根；因为听与辨音都靠耳朵，引申出 an ear for music（音乐鉴赏力）这类说法。",
-        "mnemonic": "ear 藏在 hear（听）里面：拿掉 h，听声音的器官就是 ear。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Ear' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；play by ear（随机应变）等习语在美国口语里也很常见。"
-        },
+        "translation": "耳朵",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音带明显的 r 音 /ɪr/。",
+          "explanation": "Yes — 'ear' is the standard word in all English for the organ of hearing and its outer part.",
           "evidence": [
-            "美国口语习语 play by ear",
-            "美式读法 ear 带 r 音，与海报标音方向一致"
+            "Used in medicine ('ear infection', 'ear, nose and throat doctor') and in daily speech.",
+            "American idioms such as 'play it by ear' and 'I'm all ears' are very common.",
+            "'Earlobe' and 'earring' are the usual compounds; no regional variation."
           ]
         },
+        "terms": [
+          {
+            "term": "ear",
+            "chinese": "耳朵",
+            "ipa": "/ɪr/",
+            "originalMeaning": "Either of the two organs of hearing on the sides of the head, including the visible outer part; also the ability to hear differences, as in music.",
+            "synonyms": [
+              "auricle (anatomy)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My ears pop every time the plane starts to land.",
+              "She has a good ear for accents."
+            ],
+            "historicalEvolution": "From Old English 'ēare', from Proto-Germanic; it shares an Indo-European root with Latin 'auris'. The unrelated 'ear' of corn comes from a different Old English word."
+          },
+          {
+            "term": "play it by ear",
+            "chinese": "见机行事；随机应变",
+            "ipa": "/ˌpleɪ ɪt baɪ ˈɪr/",
+            "originalMeaning": "To decide what to do as things happen rather than planning ahead; literally, to play music by listening rather than reading notes.",
+            "synonyms": [
+              "improvise",
+              "wing it",
+              "go with the flow"
+            ],
+            "antonyms": [
+              "plan ahead",
+              "stick to the script"
+            ],
+            "examples": [
+              "We don't have a set plan for Saturday; let's just play it by ear.",
+              "If the weather turns bad, we'll play it by ear."
+            ],
+            "historicalEvolution": "'Play by ear' for music is from the 1600s; the figurative 'play it by ear' became common in the mid-20th century."
+          },
+          {
+            "term": "all ears",
+            "chinese": "洗耳恭听",
+            "ipa": "/ˌɔl ˈɪrz/",
+            "originalMeaning": "Listening eagerly and with full attention; usually 'I'm all ears'.",
+            "synonyms": [
+              "listening",
+              "attentive"
+            ],
+            "antonyms": [
+              "distracted",
+              "tuned out"
+            ],
+            "examples": [
+              "You have a better idea? I'm all ears.",
+              "The kids were all ears when Grandpa started talking about the war."
+            ],
+            "historicalEvolution": "Recorded from the late 1700s, from the image of a person who has become nothing but ears."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪr",
-          "fastIpa": "ɪr",
-          "notes": "单音节，美式读 /ɪr/ 带 r 音，别读成英式的 /ɪə/。"
+          "slowIpa": "/ˈɪr/",
+          "fastIpa": "/ɪɚ/",
+          "carefulSpeakerGuide": "One syllable: EAR, rhyming with 'here'. Start with the short 'i' of 'sit' and move into a strong American r; do not end on an open 'ah'.",
+          "fastSpeechFeatures": [
+            "The r links into a following vowel: 'ear infection' /ɪ rɪnˈfɛkʃən/.",
+            "Many speakers glide through a schwa before the r: /ɪɚ/."
+          ],
+          "intonationAndChunking": "In 'play it by EAR' and 'I'm all EARS' the final word carries the stress and the fall.",
+          "keyDifference": "Pronounce the r fully; 'ear' without r sounds like 'ee-ah' and can be confused with 'year' if you add a y."
         },
-        "usageNotes": "ear 是统称；软软的下端是 earlobe（耳垂），里面的薄膜是 eardrum（耳膜）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ear",
+              "explanation": "Plural 'ears'. Compounds: 'earlobe', 'earring', 'earache', 'earbuds', 'earwax'. 'An ear for' means a talent for hearing something. Do not add y: 'ear' /ɪr/ vs 'year' /jɪr/."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman cupping her hand behind her ear to listen in a noisy street, close-up from the side, natural daylight, blurred background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪɚ/"
       }
     },
     {
       "id": "08",
       "word": "nose",
       "chinese": "鼻子",
-      "ipa": "noʊz",
+      "ipa": "/noʊz/",
       "image": "vocab/body-parts/08.webp",
       "analysis": {
-        "sense": "The part of the face between the eyes and the mouth that you breathe and smell with.",
-        "definition": "The facial organ used for breathing and smelling; also, by extension, a sense of smell or the front tip of something, like a plane.",
-        "examples": [
-          "She wrinkled her nose at the bad smell.",
-          "The dog's nose is always wet and cold."
-        ],
-        "forms": [
-          "noses",
-          "nosed",
-          "nosing"
-        ],
-        "wordFamily": [
-          {
-            "word": "nostril",
-            "pos": "noun",
-            "chinese": "鼻孔"
-          },
-          {
-            "word": "nasal",
-            "pos": "adjective",
-            "chinese": "鼻的；鼻腔的"
-          }
-        ],
-        "synonyms": [
-          "snout（多指动物）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "knows"
-        ],
-        "history": "源自古英语 nosu，与德语 Nase 同源；因为鼻子总在最前面探路，英语里 poke your nose into（多管闲事）、follow your nose（凭直觉走）都由它而来。",
-        "mnemonic": "nose 和 knows 同音：鼻子最『知道』味道——闻一闻就 knows（知道）是什么。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Nose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词，口语书面都高频。"
-        },
+        "translation": "鼻子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语 nosy（爱打听）由 nose 派生，是形容人的高频词。",
+          "explanation": "Yes — 'nose' is the standard word everywhere; Americans also use it in idioms about meddling and about things right in front of you.",
           "evidence": [
-            "美国人说 I have a runny nose",
-            "习语 under your nose（就在眼皮底下）"
+            "Neutral in all registers: 'runny nose', 'nosebleed', 'blow your nose'.",
+            "'Schnoz' and 'snout' are jokey slang; 'nose' is the default.",
+            "The adjective 'nosy' (prying) is very common in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "nose",
+            "chinese": "鼻子",
+            "ipa": "/noʊz/",
+            "originalMeaning": "The part of the face above the mouth through which you breathe and smell; also the front end of a plane or car.",
+            "synonyms": [
+              "schnoz (slang)",
+              "snout (joking)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've had a stuffy nose all week.",
+              "The puppy pressed its nose against the window."
+            ],
+            "historicalEvolution": "From Old English 'nosu', from Proto-Germanic; it is related to Latin 'nasus' (as in 'nasal'). The sense 'sense of smell' and 'front end of something' developed from the 1500s on."
+          },
+          {
+            "term": "turn your nose up at",
+            "chinese": "瞧不起；嗤之以鼻",
+            "ipa": "/ˌtɝn jɚ ˈnoʊz ˌʌp æt/",
+            "originalMeaning": "To refuse or look down on something because you think it is not good enough.",
+            "synonyms": [
+              "sniff at",
+              "look down on",
+              "scorn"
+            ],
+            "antonyms": [
+              "welcome",
+              "jump at"
+            ],
+            "examples": [
+              "My son turns his nose up at anything green on his plate.",
+              "Don't turn your nose up at a starter job; it can lead somewhere."
+            ],
+            "historicalEvolution": "From the facial gesture of raising the nose in disdain, recorded from the 1800s."
+          },
+          {
+            "term": "under someone's nose",
+            "chinese": "就在眼皮底下",
+            "ipa": "/ˌʌndɚ ˌsʌmwʌnz ˈnoʊz/",
+            "originalMeaning": "Very close to someone, yet unnoticed by them; often 'right under my nose'.",
+            "synonyms": [
+              "in plain sight",
+              "right in front of you"
+            ],
+            "antonyms": [
+              "out of sight"
+            ],
+            "examples": [
+              "I spent ten minutes looking for my keys, and they were right under my nose.",
+              "The thieves stole the painting from under the guards' noses."
+            ],
+            "historicalEvolution": "An old figurative phrase, from the 1500s, picturing something placed directly below the face."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "noʊz",
-          "fastIpa": "noʊz",
-          "notes": "单音节；no 读双元音 /oʊ/ 再滑到 /z/，别读成单个长音 /u/。"
+          "slowIpa": "/ˈnoʊz/",
+          "fastIpa": "/noʊz/",
+          "carefulSpeakerGuide": "One syllable: NOZE, rhyming with 'rose'. Glide the vowel o toward w, and end with a buzzing z, not s.",
+          "fastSpeechFeatures": [
+            "The final z is partly devoiced at the end of a phrase but still keeps the vowel long.",
+            "Before a vowel it links: 'nose up' /noʊ ˈzʌp/."
+          ],
+          "intonationAndChunking": "In 'right under my NOSE' the stress lands on NOSE; in 'blow your NOSE' too.",
+          "keyDifference": "End with a voiced /z/ and a long vowel; 'nos' with an s sounds clipped and foreign."
         },
-        "usageNotes": "海报把词尾误标成清音收尾，标准美式是 noʊz，尾音要振动声带。follow your nose 是『凭直觉走』。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb in 'nose around'",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "nose",
+              "explanation": "Plural 'noses'. Adjectives: 'nasal' (formal or medical), 'nosy' (prying). Verb uses: 'nose around' (snoop), 'nose out' (narrowly beat). Collocations: 'blow your nose', 'runny nose', 'stuffy nose'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man leaning over a mug of fresh coffee, eyes closed, breathing in the aroma through his nose, steam rising, warm kitchen morning light, close-up side profile. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊz/"
       }
     },
     {
       "id": "09",
       "word": "mouth",
       "chinese": "嘴巴",
-      "ipa": "maʊθ",
+      "ipa": "/maʊθ/",
       "image": "vocab/body-parts/09.webp",
       "analysis": {
-        "sense": "The opening in the face used for eating, speaking, and breathing; the lips and the space inside them.",
-        "definition": "The part of the face below the nose used to eat, drink, speak, and smile; as a verb (pronounced differently) it means to form words silently with the lips.",
-        "examples": [
-          "Open your mouth and say 'ahh,' the dentist said.",
-          "She covered her mouth when she laughed."
-        ],
-        "forms": [
-          "mouths",
-          "mouthed",
-          "mouthing"
-        ],
-        "wordFamily": [
-          {
-            "word": "lip",
-            "pos": "noun",
-            "chinese": "嘴唇"
-          },
-          {
-            "word": "tongue",
-            "pos": "noun",
-            "chinese": "舌头"
-          },
-          {
-            "word": "tooth",
-            "pos": "noun",
-            "chinese": "牙齿"
-          }
-        ],
-        "synonyms": [
-          "lips（侧重唇部）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "mouse"
-        ],
-        "history": "源自古英语 muþ，与德语 Mund 同源；因为嘴是河流与洞口的『出口』，英语里河口、瓶口也都叫 mouth，核心画面始终是『开口』。",
-        "mnemonic": "mouth 里的 ou 发 /aʊ/：张大嘴喊一声『凹』，嘴型正好就是发这个音的样子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Mouth' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；名词读 /maʊθ/，动词读 /maʊð/，是美国课堂爱讲的发音区别。"
-        },
+        "translation": "嘴；嘴巴",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；名词 /θ/、动词 /ð/ 的读音区别两地一致。",
+          "explanation": "Yes — 'mouth' is the standard word in all English; 'mouth off' and 'word of mouth' are common in American speech.",
           "evidence": [
-            "美国牙科常用句 Open your mouth, please",
-            "动词 mouth the words（对口型）在美国口语里常见"
+            "Neutral in all registers: 'open your mouth', 'mouthwash', 'dry mouth'.",
+            "The verb 'mouth' (to form words silently) changes the final sound to /ð/.",
+            "'Mouth off' (talk back rudely) is informal and especially American."
           ]
         },
+        "terms": [
+          {
+            "term": "mouth",
+            "chinese": "嘴；口",
+            "ipa": "/maʊθ/",
+            "originalMeaning": "The opening in the lower face, with the lips and the space inside, used for eating, drinking, speaking and breathing.",
+            "synonyms": [
+              "trap (slang)",
+              "lips"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't talk with your mouth full.",
+              "The dentist asked me to open my mouth wider."
+            ],
+            "historicalEvolution": "From Old English 'mūþ', from Proto-Germanic; it is related to German 'Mund'. The n of the Germanic form was lost in English, a regular change also seen in 'tooth' and 'other'."
+          },
+          {
+            "term": "mouth off",
+            "chinese": "顶嘴；出言不逊",
+            "ipa": "/ˌmaʊð ˈɔf/",
+            "originalMeaning": "To speak rudely or disrespectfully, especially to someone in authority; informal.",
+            "synonyms": [
+              "talk back",
+              "sass",
+              "back-talk"
+            ],
+            "antonyms": [
+              "hold your tongue"
+            ],
+            "examples": [
+              "He got detention for mouthing off to the substitute teacher.",
+              "Don't mouth off to the cop; just answer his questions."
+            ],
+            "historicalEvolution": "From the verb 'mouth' (to declaim, speak pompously), recorded from the 1500s; 'mouth off' is mid-20th-century American slang."
+          },
+          {
+            "term": "word of mouth",
+            "chinese": "口碑；口口相传",
+            "ipa": "/ˌwɝd əv ˈmaʊθ/",
+            "originalMeaning": "Information passed from person to person by talking, rather than through ads or media.",
+            "synonyms": [
+              "buzz",
+              "referrals"
+            ],
+            "antonyms": [
+              "advertising"
+            ],
+            "examples": [
+              "The restaurant has never advertised; it grew entirely by word of mouth.",
+              "We found our babysitter through word of mouth."
+            ],
+            "historicalEvolution": "Recorded from the 1500s, meaning spoken rather than written; the marketing sense spread in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "maʊθ",
-          "fastIpa": "maʊθ",
-          "notes": "单音节；ou 读 /aʊ/，词尾 th 读清音 /θ/，舌尖轻触上齿。"
+          "slowIpa": "/ˈmaʊθ/",
+          "fastIpa": "/maʊθ/",
+          "carefulSpeakerGuide": "One syllable: MOWTH, rhyming with 'south'. Glide from 'ah' to 'oo' and finish with th: put the tongue tip between the teeth and blow, not s or f.",
+          "fastSpeechFeatures": [
+            "In 'mouth off' the verb has voiced /ð/ that links: /ˌmaʊ ˈðɔf/.",
+            "Before s, th and s can blend: 'mouthwash' keeps /θ/ but 'mouth's' sounds /maʊθs/."
+          ],
+          "intonationAndChunking": "In 'word of MOUTH' the stress falls on MOUTH; in 'mouth OFF' the particle is stressed.",
+          "keyDifference": "End the noun with /θ/ (tongue between teeth), not /s/ or /f/; 'mous' or 'mouf' is a common error."
         },
-        "usageNotes": "⚠️ 名词 mouth 读 maʊθ，动词 mouth（对口型）读 maʊð，别读混。嘴唇专指 lip。"
+        "grammar": {
+          "structure": "Countable noun; also a verb with a different final sound",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mouth",
+              "explanation": "Plural 'mouths', said /maʊðz/ with a voiced th. The verb 'mouth' (/maʊð/: 'mouth, mouthed, mouthing') means to form words silently: 'She mouthed \"thank you\" across the room.' Related: 'mouthful', 'mouthwash'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a child at a dentist's office opening her mouth wide while the dentist examines her teeth with a small mirror, bright clinic light, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maʊθ/"
       }
     },
     {
       "id": "10",
       "word": "tooth",
       "chinese": "牙齿",
-      "ipa": "tuθ",
+      "ipa": "/tuθ/",
       "image": "vocab/body-parts/10.webp",
       "analysis": {
-        "sense": "One of the hard white structures in the mouth used for biting and chewing food.",
-        "definition": "A hard, bony structure rooted in the jaw, used to bite and grind food; adults normally have 32 teeth. The plural, teeth, is irregular.",
-        "examples": [
-          "The baby is cutting his first tooth.",
-          "She chipped a tooth on the hard candy."
-        ],
-        "forms": [
-          "teeth（复数）"
-        ],
-        "wordFamily": [
-          {
-            "word": "teeth",
-            "pos": "noun",
-            "chinese": "牙齿（复数）"
-          },
-          {
-            "word": "toothache",
-            "pos": "noun",
-            "chinese": "牙痛"
-          },
-          {
-            "word": "toothbrush",
-            "pos": "noun",
-            "chinese": "牙刷"
-          }
-        ],
-        "synonyms": [
-          "fang（指尖牙/兽牙）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "truth"
-        ],
-        "history": "源自古英语 toþ，与德语 Zahn 同源；它的复数 teeth 来自古英语元音变化，所以不是加 -s，而是换元音——这是小学英语最先学的特殊复数之一。",
-        "mnemonic": "一颗 tooth，两颗 teeth：复数换了元音——把这个『不规则』本身当记忆点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Tooth' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；sweet tooth（爱吃甜食）是美国口语里的高频习语。"
-        },
+        "translation": "牙齿；牙",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国儿童习俗 tooth fairy 与看牙标配说法 toothache 都以 tooth 为核心词。",
+          "explanation": "Yes — 'tooth' (plural 'teeth') is the standard word everywhere; 'sweet tooth' is a common American way to talk about loving sugar.",
           "evidence": [
-            "美国习俗 tooth fairy（牙仙子）",
-            "牙科高频词 sweet tooth（爱吃甜食）"
+            "Neutral in all registers: 'brush your teeth', 'wisdom tooth', 'baby tooth'.",
+            "American children's culture: 'the Tooth Fairy' leaves money for a lost baby tooth.",
+            "The irregular plural 'teeth' is required; 'tooths' is an error."
           ]
         },
+        "terms": [
+          {
+            "term": "tooth",
+            "chinese": "牙齿",
+            "ipa": "/tuθ/",
+            "originalMeaning": "One of the hard, white, bony structures set in the jaws, used for biting and chewing; also a point on a comb, saw or gear.",
+            "synonyms": [
+              "chopper (informal)",
+              "fang (of an animal)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I chipped a tooth on a popcorn kernel last night.",
+              "My daughter lost her first tooth today."
+            ],
+            "historicalEvolution": "From Old English 'tōþ', plural 'tēþ', from Proto-Germanic; it shares an Indo-European root with Latin 'dens, dentis' (as in 'dentist'). The vowel change in the plural is an ancient pattern, also seen in 'foot/feet'."
+          },
+          {
+            "term": "sweet tooth",
+            "chinese": "爱吃甜食",
+            "ipa": "/ˌswit ˈtuθ/",
+            "originalMeaning": "A strong liking for sweet food; used in 'have a sweet tooth'.",
+            "synonyms": [
+              "craving for sweets"
+            ],
+            "antonyms": [
+              "savory palate"
+            ],
+            "examples": [
+              "I have a serious sweet tooth, so I keep chocolate in my desk.",
+              "This cake is for anyone with a sweet tooth."
+            ],
+            "historicalEvolution": "From the 1300s, when 'tooth' could mean taste or liking; 'sweet tooth' is the main survivor of that sense."
+          },
+          {
+            "term": "by the skin of your teeth",
+            "chinese": "侥幸地；险些没",
+            "ipa": "/baɪ ðə ˈskɪn əv jɚ ˈtiθ/",
+            "originalMeaning": "Only just; by a very narrow margin.",
+            "synonyms": [
+              "barely",
+              "just barely",
+              "narrowly"
+            ],
+            "antonyms": [
+              "easily",
+              "comfortably"
+            ],
+            "examples": [
+              "I passed the final by the skin of my teeth.",
+              "We caught the last train by the skin of our teeth."
+            ],
+            "historicalEvolution": "From the Book of Job in English Bible translations of the 1500s, a literal rendering of a Hebrew phrase; the idiom of narrow escape spread from there."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tuθ",
-          "fastIpa": "tuθ",
-          "notes": "单音节；结尾 /θ/ 舌尖轻触上齿送气，别读成 /s/。"
+          "slowIpa": "/ˈtuθ/",
+          "fastIpa": "/tuθ/",
+          "carefulSpeakerGuide": "One syllable: TOOTH, with the long 'oo' of 'food' and a final th: tongue tip lightly between the teeth, blow air. Plural TEETH has the long 'ee'.",
+          "fastSpeechFeatures": [
+            "Initial t is aspirated: /tʰuθ/.",
+            "In 'tooth fairy' the th blends into f with no added vowel: /ˈtuθ ˌfɛri/."
+          ],
+          "intonationAndChunking": "In 'sweet TOOTH' the stress falls on TOOTH; in 'WISdom tooth' it falls on WISDOM.",
+          "keyDifference": "Finish with /θ/, not /s/ or /f/; 'toos' and 'toof' are the typical mistakes."
         },
-        "usageNotes": "单数 tooth、复数 teeth，千万别说 tooths。sweet tooth 不是一颗牙，指『爱吃甜食的嗜好』。"
+        "grammar": {
+          "structure": "Countable noun with an irregular plural (teeth)",
+          "points": [
+            {
+              "label": "Irregular plural noun",
+              "excerpt": "tooth",
+              "explanation": "Plural 'teeth' /tiθ/. Compounds use the singular: 'toothbrush', 'toothpaste', 'toothache'. Verb collocations: 'brush/floss your teeth', 'pull a tooth', 'grit your teeth'. Adjective 'toothy' ('a toothy grin')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling six-year-old girl showing a gap where her front tooth fell out, holding the tiny tooth between her fingers, bright natural home lighting, close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tuθ/"
       }
     },
     {
       "id": "11",
       "word": "tongue",
       "chinese": "舌头",
-      "ipa": "tʌŋ",
+      "ipa": "/tʌŋ/",
       "image": "vocab/body-parts/11.webp",
       "analysis": {
-        "sense": "The soft muscle inside the mouth used for tasting, speaking, eating, and licking.",
-        "definition": "The movable muscular organ in the mouth that handles taste, speech, chewing, and swallowing; also a word for a language, as in mother tongue.",
-        "examples": [
-          "Stick out your tongue, the doctor said.",
-          "The hot soup burned his tongue."
-        ],
-        "forms": [
-          "tongues"
-        ],
-        "wordFamily": [
-          {
-            "word": "taste bud",
-            "pos": "noun",
-            "chinese": "味蕾"
-          },
-          {
-            "word": "mouth",
-            "pos": "noun",
-            "chinese": "嘴巴"
-          }
-        ],
-        "synonyms": [
-          "lingua（拉丁正式）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tong"
-        ],
-        "history": "源自古英语 tunge，与德语 Zunge 同源；因为舌头决定说话，英语里 tongue 引申为『语言』，mother tongue 就是母语，这是它最重要的引申义。",
-        "mnemonic": "tongue 的 ng 收在鼻腔里：发音时舌头抵住上颚——用舌头本身记住 tongue。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Tongue' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的日常词；tongue-tied（张口结舌）、hold your tongue（别说了）都是美国口语习语。"
-        },
+        "translation": "舌头",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读 /tʌŋ/，词尾只有鼻音、没有 /g/ 音。",
+          "explanation": "Yes — 'tongue' is the standard word everywhere; its idioms about speaking ('tongue-tied', 'bite your tongue') are very common in American speech.",
           "evidence": [
-            "美国习语 hold your tongue",
-            "mother tongue（母语）是美英共同说法"
+            "Neutral in all registers: 'burn your tongue', 'stick out your tongue'.",
+            "'Mother tongue' (native language) is understood but sounds a bit formal; Americans more often say 'native language'.",
+            "Spelling is irregular: '-gue' is silent."
           ]
         },
+        "terms": [
+          {
+            "term": "tongue",
+            "chinese": "舌头",
+            "ipa": "/tʌŋ/",
+            "originalMeaning": "The soft, movable muscle in the mouth used for tasting, chewing, swallowing and forming speech sounds; also, formally, a language.",
+            "synonyms": [
+              "lingua (anatomy)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I burned my tongue on the hot soup.",
+              "The kid stuck his tongue out at his sister."
+            ],
+            "historicalEvolution": "From Old English 'tunge', from Proto-Germanic; it is related to German 'Zunge'. The odd '-gue' spelling appeared in Middle English, probably by analogy with French spellings, while the sound stayed /tʌŋ/."
+          },
+          {
+            "term": "tongue-tied",
+            "chinese": "张口结舌；说不出话",
+            "ipa": "/ˈtʌŋ ˌtaɪd/",
+            "originalMeaning": "Unable to speak easily because you are nervous, shy or surprised.",
+            "synonyms": [
+              "speechless",
+              "at a loss for words"
+            ],
+            "antonyms": [
+              "articulate",
+              "chatty"
+            ],
+            "examples": [
+              "I always get tongue-tied when I talk to my boss's boss.",
+              "He was so tongue-tied on the date that she did most of the talking."
+            ],
+            "historicalEvolution": "Literally a medical condition in which a short band under the tongue limits its movement, recorded from the 1500s; the figurative sense followed soon after."
+          },
+          {
+            "term": "bite your tongue",
+            "chinese": "忍住不说",
+            "ipa": "/ˌbaɪt jɚ ˈtʌŋ/",
+            "originalMeaning": "To stop yourself from saying something you want to say, often to avoid conflict.",
+            "synonyms": [
+              "hold your tongue",
+              "keep quiet"
+            ],
+            "antonyms": [
+              "speak up",
+              "mouth off"
+            ],
+            "examples": [
+              "I had to bite my tongue when my aunt criticized my cooking.",
+              "Bite your tongue until the meeting is over."
+            ],
+            "historicalEvolution": "From the physical image of biting the tongue to keep words in; recorded from the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʌŋ",
-          "fastIpa": "tʌŋ",
-          "notes": "单音节；结尾 /ŋ/ 是鼻音，不要再补一个 /g/ 读成『汤哥』。"
+          "slowIpa": "/ˈtʌŋ/",
+          "fastIpa": "/tʌŋ/",
+          "carefulSpeakerGuide": "One syllable: TUNG, rhyming with 'young'. Short 'uh' vowel, ending in the 'ng' sound of 'sing' with no g or k released after it. The '-gue' is silent.",
+          "fastSpeechFeatures": [
+            "In 'tongue-tied' the ng runs straight into t: /ˈtʌŋ ˌtaɪd/ with no vowel between.",
+            "Before a vowel the ng links without adding g: 'tongue out' /tʌŋ ˈaʊt/."
+          ],
+          "intonationAndChunking": "In 'bite your TONGUE' the stress is on TONGUE; in 'TONGUE-tied' the first part is stronger.",
+          "keyDifference": "Do not pronounce it like 'tong' /tɔŋ/ or add a 'g' sound; it is /tʌŋ/, with the vowel of 'sun'."
         },
-        "usageNotes": "tongue 还有『语言』义（mother tongue 母语）；说舌头本体时就是本卡的解剖义。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tongue",
+              "explanation": "Plural 'tongues'. Collocations: 'stick out your tongue', 'burn your tongue', 'slip of the tongue' (a small speaking error), 'on the tip of my tongue' (almost remembered). Adjective compounds: 'tongue-tied', 'tongue-in-cheek' (joking)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a little boy playfully sticking out his tongue at his older sister across a kitchen table, bright daylight, medium shot, natural expressions. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tʌŋ/"
       }
     },
     {
       "id": "12",
       "word": "neck",
       "chinese": "脖子",
-      "ipa": "nɛk",
+      "ipa": "/nɛk̚/",
       "image": "vocab/body-parts/12.webp",
       "analysis": {
-        "sense": "The part of the body that connects the head to the shoulders and holds the head up.",
-        "definition": "The narrow part between the head and the rest of the body, containing the throat and the top of the spine, letting the head turn.",
-        "examples": [
-          "She wore a scarf around her neck.",
-          "He turned his neck to look behind him."
-        ],
-        "forms": [
-          "necks"
-        ],
-        "wordFamily": [
-          {
-            "word": "necklace",
-            "pos": "noun",
-            "chinese": "项链"
-          },
-          {
-            "word": "neckline",
-            "pos": "noun",
-            "chinese": "领口"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "next（读音相近勿混）"
-        ],
-        "history": "源自古英语 hnecca（颈背、脖子），本指脖子的后部，后来泛指整个颈部；与德语 Nacken（颈背）同源，英语里词义扩大到全颈。",
-        "mnemonic": "neck 是连接件：头和身体靠它『接』起来——记住 neck 是身体的接头，head 就掉不下来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Neck' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；a pain in the neck 在美式口语里双关『脖子痛』与『烦人的人或事』。"
-        },
+        "translation": "脖子；颈部",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式习语 a pain in the neck、neck and neck（并驾齐驱）都非常常用。",
+          "explanation": "Yes — 'neck' is the standard word everywhere for the part between the head and the shoulders.",
           "evidence": [
-            "美式习语 a pain in the neck（烦人的事）",
-            "赛马说法 neck and neck"
+            "Neutral in all registers: 'stiff neck', 'neck pain', 'turtleneck'.",
+            "American idioms 'neck and neck' and 'stick your neck out' are common in news and sports.",
+            "'Neck' as a verb (to kiss and cuddle) is dated American slang."
           ]
         },
+        "terms": [
+          {
+            "term": "neck",
+            "chinese": "脖子",
+            "ipa": "/nɛk/",
+            "originalMeaning": "The part of the body that connects the head to the shoulders; also the narrow part of a bottle or a guitar.",
+            "synonyms": [
+              "nape (back of the neck)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I slept on the couch and woke up with a stiff neck.",
+              "She wore a thin gold chain around her neck."
+            ],
+            "historicalEvolution": "From Old English 'hnecca' (the back of the neck), from Proto-Germanic; related to Dutch 'nek'. It replaced the older word 'hals', which survives in German."
+          },
+          {
+            "term": "neck and neck",
+            "chinese": "并驾齐驱；不相上下",
+            "ipa": "/ˌnɛk ən ˈnɛk/",
+            "originalMeaning": "Exactly level in a race or competition, so that either side could win.",
+            "synonyms": [
+              "tied",
+              "even",
+              "too close to call"
+            ],
+            "antonyms": [
+              "way ahead",
+              "lopsided"
+            ],
+            "examples": [
+              "The two candidates are neck and neck in the latest polls.",
+              "The runners were neck and neck until the final ten meters."
+            ],
+            "historicalEvolution": "From horse racing in the early 1800s, where two horses running with their necks side by side are level."
+          },
+          {
+            "term": "stick your neck out",
+            "chinese": "冒风险；出头",
+            "ipa": "/ˌstɪk jɚ ˈnɛk ˈaʊt/",
+            "originalMeaning": "To take a risk by saying or doing something that others might criticize.",
+            "synonyms": [
+              "go out on a limb",
+              "take a risk"
+            ],
+            "antonyms": [
+              "play it safe"
+            ],
+            "examples": [
+              "She stuck her neck out to get me this job, so I don't want to let her down.",
+              "No one wanted to stick their neck out and question the CEO's plan."
+            ],
+            "historicalEvolution": "American slang from the early 20th century, probably from a chicken stretching its neck out before slaughter."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "nɛk",
-          "fastIpa": "nɛk",
-          "notes": "单音节；e 读短音 /ɛ/，开头是 /n/ 不是 /h/。"
+          "slowIpa": "/ˈnɛk/",
+          "fastIpa": "/nɛk̚/",
+          "carefulSpeakerGuide": "One syllable: NECK, rhyming with 'check'. Short vowel /ɛ/, and finish with a clear k without adding 'uh'.",
+          "fastSpeechFeatures": [
+            "The final k is often unreleased before a consonant: 'neck pain' /nɛk̚ peɪn/.",
+            "In 'neck and neck', 'and' reduces to /ən/: /ˌnɛk ən ˈnɛk/."
+          ],
+          "intonationAndChunking": "In 'neck and NECK' the second NECK takes the main stress; in 'stick your NECK OUT' NECK and OUT are both stressed.",
+          "keyDifference": "Keep the vowel short /ɛ/; don't lengthen it into 'nake' /neɪk/."
         },
-        "usageNotes": "⚠️ 海报 IPA 把首字母误印成 [hek]，正确读音以 n 开头：nɛk。neck of the bottle 是『瓶颈』的引申义。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "neck",
+              "explanation": "Plural 'necks'. Compounds: 'necklace', 'neckline', 'turtleneck', 'V-neck', 'bottleneck'. Collocations: 'a stiff neck', 'crane your neck' (stretch to see), 'a pain in the neck' (an annoying person or task)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an office worker at a desk rubbing the back of her stiff neck with one hand, laptop in front of her, soft overhead office lighting, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nɛk̚/"
       }
     },
     {
       "id": "13",
       "word": "shoulder",
       "chinese": "肩膀",
-      "ipa": "ˈʃoʊldɚ",
+      "ipa": "/ˈʃoʊɫdɚ/",
       "image": "vocab/body-parts/13.webp",
       "analysis": {
-        "sense": "One of the two parts at the top of the back and arms, between the neck and the upper arm, where an arm joins the body.",
-        "definition": "Either of the two broad parts at the top of the torso, on each side of the neck, where the arm connects and which carries bags and loads.",
-        "examples": [
-          "He carried the box on his shoulder.",
-          "She shrugged her shoulders and walked away."
-        ],
-        "forms": [
-          "shoulders",
-          "shouldered",
-          "shouldering"
-        ],
-        "wordFamily": [
-          {
-            "word": "shoulder bag",
-            "pos": "noun",
-            "chinese": "单肩包"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "soldier"
-        ],
-        "history": "源自古英语 sculdor（肩膀），与德语 Schulter 同源；英语里 shoulder 还被借去指道路的『路肩』和山体的侧坡，都是取其『侧边承托』的画面。",
-        "mnemonic": "shoulder 里有 should：该扛的就扛在肩上——should（应该）担的责任，全落在 shoulder 上。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Shoulder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；shrug your shoulders（耸肩）是美国人表达『不知道、不在乎』的标志动作。"
-        },
+        "translation": "肩膀；肩",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式道路术语 shoulder 特指公路路肩，开车时天天会看到这个词。",
+          "explanation": "Yes — 'shoulder' is the standard word everywhere; on American highways it also means the paved strip beside the road.",
           "evidence": [
-            "美国公路标志里的 shoulder（路肩）",
-            "动作短语 shrug your shoulders"
+            "Neutral in all registers: 'shoulder pain', 'shrug your shoulders', 'shoulder bag'.",
+            "Common American idioms: 'a shoulder to cry on', 'give someone the cold shoulder'.",
+            "On US roads 'pull over onto the shoulder' is everyday usage (British English says 'hard shoulder')."
           ]
         },
+        "terms": [
+          {
+            "term": "shoulder",
+            "chinese": "肩膀",
+            "ipa": "/ˈʃoʊldɚ/",
+            "originalMeaning": "Either of the two parts at the top of the body on each side of the neck, where the arm joins the trunk.",
+            "synonyms": [
+              "shoulder joint"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She threw her backpack over one shoulder and ran for the bus.",
+              "I hurt my shoulder lifting weights at the gym."
+            ],
+            "historicalEvolution": "From Old English 'sculdor', a West Germanic word related to German 'Schulter'; its origin further back is uncertain. The verb sense 'to carry a burden' dates from the 1500s."
+          },
+          {
+            "term": "a shoulder to cry on",
+            "chinese": "可以倾诉的人；精神依靠",
+            "ipa": "/ə ˈʃoʊldɚ tə ˈkraɪ ɑn/",
+            "originalMeaning": "A person who listens kindly and gives comfort when you are upset.",
+            "synonyms": [
+              "confidant",
+              "source of support"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the breakup, my roommate was always a shoulder to cry on.",
+              "Sometimes people don't need advice; they just need a shoulder to cry on."
+            ],
+            "historicalEvolution": "From the gesture of resting your head on a friend's shoulder while crying; the idiom is common from the 20th century."
+          },
+          {
+            "term": "give someone the cold shoulder",
+            "chinese": "冷落某人；对某人冷淡",
+            "ipa": "/ˌɡɪv ˌsʌmwʌn ðə ˌkoʊld ˈʃoʊldɚ/",
+            "originalMeaning": "To treat someone in an unfriendly way on purpose, by ignoring them.",
+            "synonyms": [
+              "snub",
+              "ignore",
+              "freeze out"
+            ],
+            "antonyms": [
+              "welcome",
+              "warm up to"
+            ],
+            "examples": [
+              "Ever since I forgot her birthday, she's been giving me the cold shoulder.",
+              "The new guy got the cold shoulder from the rest of the team at first."
+            ],
+            "historicalEvolution": "Recorded from the early 1800s, notably in Walter Scott's novels; it is often linked to turning a shoulder away, though a popular story about serving cold mutton is unproven."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃoʊl dɚ",
-          "fastIpa": "ˈʃoʊldɚ",
-          "notes": "重音在第一音节；sh 读 /ʃ/，词尾 -der 美式读儿化 /dɚ/。"
+          "slowIpa": "/ˈʃoʊl.dɚ/",
+          "fastIpa": "/ˈʃoʊɫdɚ/",
+          "carefulSpeakerGuide": "Two syllables: SHOUL-der, stress on the first. Start with 'sh', glide the vowel o-w, then a dark l before d, and end with an unstressed r-colored 'er'.",
+          "fastSpeechFeatures": [
+            "The l before d is dark, made with the back of the tongue raised: /ʃoʊɫdɚ/.",
+            "The final syllable is a weak /dɚ/, not 'da'."
+          ],
+          "intonationAndChunking": "In 'the cold SHOULder' the stress falls on SHOUL-; in 'a SHOULder to CRY on' SHOUL- and CRY are stressed.",
+          "keyDifference": "Keep the l before d; dropping it makes 'shoulder' sound like 'shoder'."
         },
-        "usageNotes": "shrug 是耸肩的专用动词，常与 shoulders 连用。a cold shoulder 是习语『冷淡对待』。与 soldier 读音相近勿混。同词在《高速公路》主题里指『路肩』（pull onto the shoulder 靠边停车），靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun; also a regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "shoulder",
+              "explanation": "Plural 'shoulders'. Collocations: 'shrug your shoulders', 'look over your shoulder', 'shoulder to shoulder' (side by side). As a verb ('shoulder, shouldered, shouldering') it means to accept a burden: 'shoulder the blame', 'shoulder the cost'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends on a park bench, one resting her head on the other's shoulder as she gets comforted, autumn leaves, soft overcast daylight, medium shot from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃoʊɫdɚ/"
       }
     },
     {
       "id": "14",
       "word": "arm",
       "chinese": "手臂",
-      "ipa": "ɑrm",
+      "ipa": "/ɑrm/",
       "image": "vocab/body-parts/14.webp",
       "analysis": {
-        "sense": "One of the two long parts of the body from the shoulder to the hand, used for lifting, carrying and hugging.",
-        "definition": "Either of the two upper limbs of the body, running from the shoulder down through the elbow and wrist to the hand.",
-        "examples": [
-          "She broke her arm playing soccer.",
-          "He carried the baby in his arms."
-        ],
-        "forms": [
-          "arms",
-          "armed",
-          "arming"
-        ],
-        "wordFamily": [
-          {
-            "word": "armpit",
-            "pos": "noun",
-            "chinese": "腋窝"
-          },
-          {
-            "word": "forearm",
-            "pos": "noun",
-            "chinese": "前臂"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "alm（勿漏 r 音）"
-        ],
-        "history": "源自古英语 earm（手臂），与德语 Arm 完全同源同形；arm 的『武器』义来自拉丁语 arma，是同形异源的另一条线，靠语境与身体义区分。",
-        "mnemonic": "arm 的 r 要卷舌：手臂伸出去够东西时舌头也卷起来，/ɑrm/ 一气呵成。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Arm' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；张开双臂欢迎的 open arms 是美国口语里的温暖说法。"
-        },
+        "translation": "手臂；胳膊",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 /ɑrm/ 带强 r 音，是典型的美式儿化卷舌词。",
+          "explanation": "Yes — 'arm' is the standard word everywhere for the limb from the shoulder to the hand.",
           "evidence": [
-            "习语 with open arms（热烈欢迎）",
-            "健身房高频词 arm day（手臂训练日）"
+            "Neutral in all registers: 'broken arm', 'arm workout', 'armpit'.",
+            "Common American idioms: 'cost an arm and a leg', 'twist someone's arm'.",
+            "In everyday speech 'arm' usually includes the forearm; 'upper arm' and 'forearm' are used for precision."
           ]
         },
+        "terms": [
+          {
+            "term": "arm",
+            "chinese": "手臂；胳膊",
+            "ipa": "/ɑrm/",
+            "originalMeaning": "Either of the two upper limbs of the body, from the shoulder to the hand; also the side part of a chair.",
+            "synonyms": [
+              "limb",
+              "upper limb (medical)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He broke his arm skateboarding and had a cast for six weeks.",
+              "She put her arm around her little brother."
+            ],
+            "historicalEvolution": "From Old English 'earm', from Proto-Germanic; it comes from an Indo-European root meaning 'to fit together'. 'Arms' meaning weapons is a separate word, from Latin 'arma' through French."
+          },
+          {
+            "term": "cost an arm and a leg",
+            "chinese": "极其昂贵",
+            "ipa": "/ˌkɔst ən ˈɑrm ən ə ˈlɛɡ/",
+            "originalMeaning": "To be extremely expensive.",
+            "synonyms": [
+              "cost a fortune",
+              "be pricey"
+            ],
+            "antonyms": [
+              "be dirt cheap",
+              "cost next to nothing"
+            ],
+            "examples": [
+              "Concert tickets cost an arm and a leg these days.",
+              "Fixing the transmission is going to cost an arm and a leg."
+            ],
+            "historicalEvolution": "Recorded in American English from the mid-20th century; the exact origin is uncertain, though it pictures a price paid with parts of your body."
+          },
+          {
+            "term": "twist someone's arm",
+            "chinese": "硬劝某人；说服某人",
+            "ipa": "/ˌtwɪst ˌsʌmwʌnz ˈɑrm/",
+            "originalMeaning": "To persuade or pressure someone to do something; often said jokingly when agreeing to something you wanted anyway.",
+            "synonyms": [
+              "persuade",
+              "talk someone into",
+              "pressure"
+            ],
+            "antonyms": [
+              "talk someone out of"
+            ],
+            "examples": [
+              "Another slice of pie? Well, if you twist my arm.",
+              "My sister had to twist my arm to get me to run the marathon."
+            ],
+            "historicalEvolution": "From the physical act of forcing someone by twisting their arm behind them; the figurative sense is common from the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɑrm",
-          "fastIpa": "ɑrm",
-          "notes": "单音节；a 读 /ɑ/，r 卷舌收尾，别读成英式的 /ɑːm/。"
+          "slowIpa": "/ˈɑrm/",
+          "fastIpa": "/ɑrm/",
+          "carefulSpeakerGuide": "One syllable: ARM, an open 'ah' followed by a strong American r and a closed m. Do not let it become 'ahm'.",
+          "fastSpeechFeatures": [
+            "In 'arm and a leg' the m links into 'and': /ˈɑr mən ə ˈlɛɡ/.",
+            "'Someone's arm' links the z into the vowel: /ˌsʌmwʌn ˈzɑrm/."
+          ],
+          "intonationAndChunking": "In 'cost an ARM and a LEG' both ARM and LEG are stressed, LEG falling; in 'twist my ARM' the stress lands on ARM.",
+          "keyDifference": "Pronounce the r before m; without it, 'arm' sounds British or like 'ahm'."
         },
-        "usageNotes": "arm 兼指整条上肢（含手），与 hand（手掌部分）分工不同：wave your hand、raise your arm。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "arm",
+              "explanation": "Plural 'arms'. Parts: 'upper arm', 'elbow', 'forearm', 'wrist'. Collocations: 'arm in arm' (with arms linked), 'at arm's length' (keeping distance), 'with open arms' (warmly). Do not confuse with 'arms' (weapons) or the verb 'arm' (to supply weapons)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a father carrying his young daughter in his arms through a sunny park, her arms wrapped around his neck, golden afternoon light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑrm/"
       }
     },
     {
       "id": "15",
       "word": "hand",
       "chinese": "手",
-      "ipa": "hænd",
+      "ipa": "/hæn/",
       "image": "vocab/body-parts/15.webp",
       "analysis": {
-        "sense": "The part at the end of the arm, with four fingers and a thumb, used for holding and touching things.",
-        "definition": "The end part of the arm below the wrist, including the palm, four fingers and thumb, used to grip, hold, write and gesture.",
-        "examples": [
-          "Wash your hands before dinner.",
-          "She held the cup in both hands."
-        ],
-        "forms": [
-          "hands",
-          "handed",
-          "handing"
-        ],
-        "wordFamily": [
-          {
-            "word": "handful",
-            "pos": "noun",
-            "chinese": "一把；少数"
-          },
-          {
-            "word": "handshake",
-            "pos": "noun",
-            "chinese": "握手"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "handle（相关勿混）"
-        ],
-        "history": "源自古英语 hand（手），与德语 Hand 完全同源；由『手』引申出的用法极多：时钟的指针叫 hands，帮忙叫 give a hand，都是手的画面延伸。",
-        "mnemonic": "hand 里有 and：手总是成对帮忙——一只手 and 另一只手，一起才能干活。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Hand' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；give me a hand（帮我一下）是美国人求助时的第一句话。"
-        },
+        "translation": "手",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语 on hand（手头有）、hands down（毫无疑问）都是高频说法。",
+          "explanation": "Yes — 'hand' is the standard word everywhere; Americans use it in very common phrases like 'give me a hand' and 'on the other hand'.",
           "evidence": [
-            "求助说法 Give me a hand",
-            "习语 hands down（绝对地）"
+            "Neutral in all registers: 'wash your hands', 'left hand', 'handshake'.",
+            "Very frequent American phrases: 'give someone a hand', 'hands down' (easily), 'on the other hand'.",
+            "'Mitt' and 'paw' are jokey slang; 'hand' is the default."
           ]
         },
+        "terms": [
+          {
+            "term": "hand",
+            "chinese": "手",
+            "ipa": "/hænd/",
+            "originalMeaning": "The part of the body at the end of the arm, below the wrist, including the palm, four fingers and thumb, used for holding and touching.",
+            "synonyms": [
+              "mitt (slang)",
+              "paw (informal)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wash your hands before dinner.",
+              "She raised her hand to ask a question."
+            ],
+            "historicalEvolution": "From Old English 'hand' or 'hond', from Proto-Germanic; it is the same word in German, Dutch and Swedish, but its origin before Germanic is uncertain. Senses like 'help' and 'worker' (as in 'farmhand') developed in Middle English."
+          },
+          {
+            "term": "give someone a hand",
+            "chinese": "帮某人一把",
+            "ipa": "/ˌɡɪv ˌsʌmwʌn ə ˈhænd/",
+            "originalMeaning": "To help someone, especially with a physical task; also, to applaud someone.",
+            "synonyms": [
+              "help out",
+              "lend a hand",
+              "pitch in"
+            ],
+            "antonyms": [
+              "leave someone to it"
+            ],
+            "examples": [
+              "Could you give me a hand with these boxes?",
+              "Let's give our speaker a big hand."
+            ],
+            "historicalEvolution": "'Hand' meaning help or assistance is recorded from Middle English; the applause sense, from clapping hands, dates from the 1800s."
+          },
+          {
+            "term": "on the other hand",
+            "chinese": "另一方面",
+            "ipa": "/ɑn ði ˈʌðɚ ˌhænd/",
+            "originalMeaning": "Used to introduce a contrasting point or consideration.",
+            "synonyms": [
+              "however",
+              "then again",
+              "conversely"
+            ],
+            "antonyms": [
+              "likewise",
+              "similarly"
+            ],
+            "examples": [
+              "The city apartment is tiny; on the other hand, it's close to work.",
+              "I'd love to go. On the other hand, I really need to save money."
+            ],
+            "historicalEvolution": "From the image of weighing two things in two hands; 'on the one hand... on the other hand' has been used since the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hænd",
-          "fastIpa": "hænd",
-          "notes": "单音节；a 读 /æ/，嘴巴张大，别读成 /ɛ/。"
+          "slowIpa": "/ˈhænd/",
+          "fastIpa": "/hæn/",
+          "carefulSpeakerGuide": "One syllable: HAND, with the vowel of 'cat', which in American English before n often sounds like 'ay-uh'. Finish with n and a light d.",
+          "fastSpeechFeatures": [
+            "The final d is often dropped before a consonant: 'hand towel' /ˈhæn ˌtaʊəl/.",
+            "Before a vowel the d links clearly: 'hand it' /ˈhæn dɪt/."
+          ],
+          "intonationAndChunking": "In 'give me a HAND' the stress falls on HAND; in 'on the OTHer hand' the stress falls on OTHER, and 'hand' is lower.",
+          "keyDifference": "Open the mouth wide for /æ/; don't use 'eh' (/hɛnd/) or 'ah' (/hɑnd/)."
         },
-        "usageNotes": "hand 指手腕以下的手掌部分，arm 指整条手臂，别混。hand in 是『上交』，老师收作业天天说。"
+        "grammar": {
+          "structure": "Countable noun; also a regular transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hand",
+              "explanation": "Plural 'hands'. Collocations: 'shake hands', 'hold hands', 'by hand' (manually), 'hands-on' (practical). As a verb ('hand, handed, handing') it means to pass something: 'hand me the salt', 'hand in your homework', 'hand out flyers'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two people helping each other lift a heavy couch through a doorway, hands gripping the frame, bright daylight in an apartment hallway, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hæn/"
       }
     },
     {
       "id": "16",
       "word": "finger",
       "chinese": "手指",
-      "ipa": "ˈfɪŋɡɚ",
+      "ipa": "/ˈfɪŋɡɚ/",
       "image": "vocab/body-parts/16.webp",
       "analysis": {
-        "sense": "One of the five long thin parts at the end of the hand, used for pointing, holding and touching; the thumb is counted separately in careful usage.",
-        "definition": "Any of the jointed digits of the hand — index, middle, ring and little finger, with the thumb beside them — used for gripping and fine movements.",
-        "examples": [
-          "He cut his finger while cooking.",
-          "She pointed her finger at the map."
-        ],
-        "forms": [
-          "fingers",
-          "fingered",
-          "fingering"
-        ],
-        "wordFamily": [
-          {
-            "word": "fingernail",
-            "pos": "noun",
-            "chinese": "指甲"
-          },
-          {
-            "word": "fingertip",
-            "pos": "noun",
-            "chinese": "指尖"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "figure（读音相近勿混）"
-        ],
-        "history": "源自古英语 finger（手指），与德语 Finger 完全同源；古英语里这个词本可泛指手与脚的指头，后来英语分工：手指用 finger、脚趾改用 toe。",
-        "mnemonic": "finger 中间的 ng 要读出 /ŋɡ/ 两个音：手指掰着数——fing-ger，中间有个 g，别吞掉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Finger' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；cross your fingers（祈求好运）是美国人人会做的手势加说法。"
-        },
+        "translation": "手指",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式手势文化里 cross your fingers、point a finger 都是日常场景词。",
+          "explanation": "Yes — 'finger' is the standard word everywhere; Americans name them thumb, index finger, middle finger, ring finger and pinky.",
           "evidence": [
-            "习语 cross your fingers（祝好运）",
-            "说法 at your fingertips（唾手可得）"
+            "Americans call the little finger the 'pinky' in everyday speech.",
+            "'The finger' or 'flip someone off' refers to the rude middle-finger gesture in American English.",
+            "Many people do not count the thumb as a finger in careful use, but 'five fingers' is common in casual talk."
           ]
         },
+        "terms": [
+          {
+            "term": "finger",
+            "chinese": "手指",
+            "ipa": "/ˈfɪŋɡɚ/",
+            "originalMeaning": "Any of the long, jointed parts at the end of the hand; in careful use the thumb is counted separately.",
+            "synonyms": [
+              "digit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I cut my finger slicing an onion.",
+              "She wears her grandmother's ring on her right ring finger."
+            ],
+            "historicalEvolution": "From Old English 'finger', from Proto-Germanic; some scholars connect it with the root of 'five', but this is uncertain. The word has kept nearly the same form for over a thousand years."
+          },
+          {
+            "term": "keep your fingers crossed",
+            "chinese": "祈求好运",
+            "ipa": "/ˌkip jɚ ˈfɪŋɡɚz ˈkrɔst/",
+            "originalMeaning": "To hope for good luck or a good result; often shortened to 'fingers crossed'.",
+            "synonyms": [
+              "hope for the best",
+              "knock on wood"
+            ],
+            "antonyms": [
+              "expect the worst"
+            ],
+            "examples": [
+              "I have my interview tomorrow, so keep your fingers crossed.",
+              "Fingers crossed it doesn't rain on our wedding day."
+            ],
+            "historicalEvolution": "From the gesture of crossing the middle finger over the index finger for luck; the phrase is recorded from the early 20th century, and the gesture is older."
+          },
+          {
+            "term": "put your finger on",
+            "chinese": "准确指出；说清楚",
+            "ipa": "/ˌpʊt jɚ ˈfɪŋɡɚ ɑn/",
+            "originalMeaning": "To identify exactly what is wrong or different; usually in 'can't put my finger on it'.",
+            "synonyms": [
+              "pinpoint",
+              "identify",
+              "nail down"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Something's off about this plan, but I can't put my finger on it.",
+              "She put her finger on the real problem: nobody owned the project."
+            ],
+            "historicalEvolution": "From the act of pointing to an exact spot with a finger; the figurative sense is recorded from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɪŋ ɡɚ",
-          "fastIpa": "ˈfɪŋɡɚ",
-          "notes": "重音在第一音节；ng 后面带 /ɡ/ 音，与 singer 的 /ŋ/ 不同，别漏掉 g。"
+          "slowIpa": "/ˈfɪŋ.ɡɚ/",
+          "fastIpa": "/ˈfɪŋɡɚ/",
+          "carefulSpeakerGuide": "Two syllables: FIN-ger, stress on the first. The middle has 'ng' plus a real g (unlike 'singer'), and it ends with an r-colored 'er'.",
+          "fastSpeechFeatures": [
+            "The g after ng is pronounced: /ˈfɪŋɡɚ/, unlike 'singer' /ˈsɪŋɚ/.",
+            "The final syllable is a weak /ɡɚ/ that links into a vowel: 'finger on' /ˈfɪŋɡɚ rɑn/."
+          ],
+          "intonationAndChunking": "In 'FINgers CROSSED' both are stressed, CROSSED falling; in 'put my FINger on it' FINGER carries the focus.",
+          "keyDifference": "Use the short /ɪ/ of 'sit' and the full ng-g cluster; 'fin-ga' without r sounds British."
         },
-        "usageNotes": "大拇指专名 thumb，一般不叫 finger；食指 index finger、中指 middle finger、无名指 ring finger、小指 little finger（美式也叫 pinky）。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "finger",
+              "explanation": "Plural 'fingers'. Named fingers: 'index finger', 'middle finger', 'ring finger', 'little finger / pinky'. Compounds: 'fingernail', 'fingerprint', 'fingertip'. As a verb ('finger, fingered') it means to touch with the fingers or, informally, to identify a suspect."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman outside an office building holding up her hand with fingers crossed, hopeful expression, soft morning light, close-up on her hand with her face slightly blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɪŋɡɚ/"
       }
     },
     {
       "id": "17",
       "word": "chest",
       "chinese": "胸部",
-      "ipa": "tʃɛst",
+      "ipa": "/tʃɛs/",
       "image": "vocab/body-parts/17.webp",
       "analysis": {
-        "sense": "The front upper part of the body, between the neck and the stomach, containing the heart and lungs.",
-        "definition": "The front part of the torso below the neck and above the belly, where the ribs protect the heart and lungs; breathing makes it rise and fall.",
-        "examples": [
-          "He felt a tight pain in his chest.",
-          "She crossed her arms over her chest."
-        ],
-        "forms": [
-          "chests"
-        ],
-        "wordFamily": [
-          {
-            "word": "chesty",
-            "pos": "adjective",
-            "chinese": "胸部不适的；多痰的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "chess（读音相近勿混）"
-        ],
-        "history": "源自古英语 cest（箱子），经拉丁语 cista（箱、匣）而来；胸腔像一只保护心肺的『箱子』，所以 chest 一词兼指身体胸部与家具箱子（a chest of drawers）。",
-        "mnemonic": "chest 本是『箱子』：胸腔就是装着心脏和肺的箱子——记住这个画面，两个义项一起拿下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Chest' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；急诊描述症状时 chest pain（胸痛）是美国医疗场景的关键词组。"
-        },
+        "translation": "胸部；胸口",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国医疗与健身语境里 chest 都是标准说法，如 chest press（卧推）。",
+          "explanation": "Yes — 'chest' is the standard everyday word for the front of the upper body, for men and women alike; 'breast' is used for a woman's breasts or in medical and cooking contexts.",
           "evidence": [
-            "医疗高频词组 chest pain",
-            "健身词 chest press（胸推）"
+            "Neutral in all registers: 'chest pain', 'chest X-ray', 'hairy chest'.",
+            "'Chest pain' is the standard American emergency-room phrase.",
+            "'Get something off your chest' is a common American idiom."
           ]
         },
+        "terms": [
+          {
+            "term": "chest",
+            "chinese": "胸部；胸膛",
+            "ipa": "/tʃɛst/",
+            "originalMeaning": "The front part of the body between the neck and the stomach, enclosed by the ribs and containing the heart and lungs.",
+            "synonyms": [
+              "thorax (anatomy)",
+              "breast (literary)"
+            ],
+            "antonyms": [
+              "back"
+            ],
+            "examples": [
+              "Call 911 if you feel sharp pain in your chest.",
+              "He crossed his arms over his chest and waited."
+            ],
+            "historicalEvolution": "From Old English 'cest' or 'cist', meaning a box, borrowed from Latin 'cista' (basket, box). The body sense, picturing the ribcage as a box, appears in the 1500s and largely replaced 'breast' for this area."
+          },
+          {
+            "term": "get something off your chest",
+            "chinese": "把心里话说出来；一吐为快",
+            "ipa": "/ˌɡɛt ˌsʌmθɪŋ ˌɔf jɚ ˈtʃɛst/",
+            "originalMeaning": "To tell someone about something that has been worrying you, so you feel relieved.",
+            "synonyms": [
+              "come clean",
+              "unburden yourself",
+              "vent"
+            ],
+            "antonyms": [
+              "bottle it up",
+              "keep it in"
+            ],
+            "examples": [
+              "Thanks for listening; I really needed to get that off my chest.",
+              "If something's bothering you, just get it off your chest."
+            ],
+            "historicalEvolution": "From the image of a weight pressing on the chest; the idiom is recorded from the early 20th century, especially in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʃɛst",
-          "fastIpa": "tʃɛst",
-          "notes": "单音节；ch 读 /tʃ/，e 读短音 /ɛ/，开头不是 /tl/。"
+          "slowIpa": "/ˈtʃɛst/",
+          "fastIpa": "/tʃɛs/",
+          "carefulSpeakerGuide": "One syllable: CHEST, starting with 'ch' as in 'church', short vowel /ɛ/, and the cluster st at the end.",
+          "fastSpeechFeatures": [
+            "The final t is often dropped before a consonant: 'chest pain' /tʃɛs peɪn/.",
+            "Before a vowel the t is kept and links: 'chest is' /tʃɛs tɪz/."
+          ],
+          "intonationAndChunking": "In 'CHEST pain' the main stress is on CHEST; in 'get it off your CHEST' the stress lands at the end.",
+          "keyDifference": "Don't add a vowel to the end ('chest-uh') or split the st cluster; keep it one syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 把开头误印成 [tlest]，正确读音以 /tʃ/ 开头：tʃɛst。chest 还可指『箱子』，如 toy chest（玩具箱）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "chest",
+              "explanation": "Plural 'chests'. Also means a large box ('a treasure chest', 'a chest of drawers'). Collocations: 'chest pain', 'chest cold', 'chest hair', 'puff out your chest' (look proud). For women, 'chest' is the neutral word for the area; 'breasts' names the breasts themselves."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a doctor in a clinic pressing a stethoscope to a seated man's chest as he breathes in, natural window light, medium shot from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tʃɛs/"
       }
     },
     {
       "id": "18",
       "word": "back",
       "chinese": "背部",
-      "ipa": "bæk",
+      "ipa": "/bæk̚/",
       "image": "vocab/body-parts/18.webp",
       "analysis": {
-        "sense": "The rear part of the body from the shoulders down to the waist, opposite the chest; you cannot see it yourself.",
-        "definition": "The whole back side of the torso, running from the neck and shoulders down to the hips, supported by the spine in the middle.",
-        "examples": [
-          "He slept on his back all night.",
-          "Carrying heavy bags hurts my back."
-        ],
-        "forms": [
-          "backs",
-          "backed",
-          "backing"
-        ],
-        "wordFamily": [
-          {
-            "word": "backache",
-            "pos": "noun",
-            "chinese": "背痛"
-          },
-          {
-            "word": "backbone",
-            "pos": "noun",
-            "chinese": "脊柱；支柱"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "bag（词尾 k 与 g 勿混）"
-        ],
-        "history": "源自古英语 bæc（背部），与德语已消失的同源词相通；back 由『身体后部』引申为一切事物的背面与『返回、支持』等高频义，是英语里多义最广的词之一。",
-        "mnemonic": "back 的 a 是大口音 /æ/：背要挺直、嘴要张开，bæk 一声干脆，别读成『贝克』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Back' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；back pain / backache 是美国人请假看医生的最常见理由之一。"
-        },
+        "translation": "背；背部",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 back 还作副词表『回来』，如 I'll be right back，天天在用。",
+          "explanation": "Yes — 'back' is the standard word everywhere for the rear of the body from the shoulders to the hips.",
           "evidence": [
-            "口头禅 I'll be right back（我马上回来）",
-            "医疗说法 lower back pain（腰背痛）"
+            "Neutral in all registers: 'back pain', 'lower back', 'back massage'.",
+            "'Lower back pain' is a very common American medical complaint phrase.",
+            "'I've got your back' (I'll support you) is a common informal American phrase."
           ]
         },
+        "terms": [
+          {
+            "term": "back",
+            "chinese": "背；背部",
+            "ipa": "/bæk/",
+            "originalMeaning": "The rear part of the human body from the neck and shoulders down to the hips, with the spine in the middle.",
+            "synonyms": [
+              "dorsum (anatomy)"
+            ],
+            "antonyms": [
+              "front",
+              "chest"
+            ],
+            "examples": [
+              "I threw out my back moving a couch last weekend.",
+              "She lay on her back and looked up at the stars."
+            ],
+            "historicalEvolution": "From Old English 'bæc', from Proto-Germanic; it has no clear relatives outside Germanic. The adverb 'back' (to the rear, returning) developed from the noun in Middle English, from 'aback'."
+          },
+          {
+            "term": "behind someone's back",
+            "chinese": "背着某人；在背后",
+            "ipa": "/bɪˌhaɪnd ˌsʌmwʌnz ˈbæk/",
+            "originalMeaning": "Secretly, without the person knowing, often in an unfair or disloyal way.",
+            "synonyms": [
+              "secretly",
+              "on the sly"
+            ],
+            "antonyms": [
+              "to someone's face",
+              "openly"
+            ],
+            "examples": [
+              "I can't believe he was talking about me behind my back.",
+              "They planned the reorganization behind the manager's back."
+            ],
+            "historicalEvolution": "From the literal sense of doing something out of a person's view; recorded from the 1500s."
+          },
+          {
+            "term": "have someone's back",
+            "chinese": "支持某人；做某人的后盾",
+            "ipa": "/ˌhæv ˌsʌmwʌnz ˈbæk/",
+            "originalMeaning": "To be ready to support or protect someone; informal.",
+            "synonyms": [
+              "support",
+              "stand by",
+              "back up"
+            ],
+            "antonyms": [
+              "betray",
+              "abandon"
+            ],
+            "examples": [
+              "Don't worry about the meeting; I've got your back.",
+              "Good teammates have each other's backs."
+            ],
+            "historicalEvolution": "American slang from the late 20th century, probably from military and police use, where a partner watches the space behind you."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bæk",
-          "fastIpa": "bæk",
-          "notes": "单音节；a 读 /æ/ 大口音，词尾 k 收音干净，不加元音。"
+          "slowIpa": "/ˈbæk/",
+          "fastIpa": "/bæk̚/",
+          "carefulSpeakerGuide": "One syllable: BACK, with the wide 'a' of 'cat' and a clean final k. Don't add a vowel after k.",
+          "fastSpeechFeatures": [
+            "The final k is unreleased before a consonant: 'back pain' /bæk̚ peɪn/.",
+            "Before a vowel it links: 'back up' /bæ ˈkʌp/."
+          ],
+          "intonationAndChunking": "In 'LOWer BACK pain' LOWER and BACK carry stress; in 'I've got your BACK' the stress lands on BACK.",
+          "keyDifference": "Open the mouth wide for /æ/ so 'back' doesn't sound like 'beck' or 'buck'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把这个词误印成 [heek]，与正确读音完全不符，正确读音是 bæk。身体义下 back 对应 front（前面）。"
+        "grammar": {
+          "structure": "Countable noun (also an adverb, adjective and verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "back",
+              "explanation": "Plural 'backs'. Body collocations: 'lower/upper back', 'back pain', 'throw out your back' (injure it), 'pat on the back' (praise). 'Back' is also an adverb ('come back'), adjective ('back door') and verb ('back someone up' = support)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man standing up from a desk chair with one hand pressed to his lower back, grimacing slightly, home office, warm natural light, medium shot from behind and to the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bæk̚/"
       }
     },
     {
       "id": "19",
       "word": "belly",
       "chinese": "肚子",
-      "ipa": "ˈbɛli",
+      "ipa": "/ˈbɛli/",
       "image": "vocab/body-parts/19.webp",
       "analysis": {
-        "sense": "The soft front part of the body below the chest, around the stomach; the everyday, slightly informal word for that area.",
-        "definition": "The rounded front part of the abdomen below the ribs, over the stomach and intestines; the word people use in daily talk, especially for kids and for a stomach that sticks out.",
-        "examples": [
-          "The baby has a round little belly.",
-          "He laughed so hard his belly hurt."
-        ],
-        "forms": [
-          "bellies"
-        ],
-        "wordFamily": [
-          {
-            "word": "belly button",
-            "pos": "noun",
-            "chinese": "肚脐"
-          },
-          {
-            "word": "bellyache",
-            "pos": "noun",
-            "chinese": "腹痛；抱怨"
-          }
-        ],
-        "synonyms": [
-          "stomach",
-          "abdomen",
-          "tummy"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "berry（读音相近勿混）"
-        ],
-        "history": "源自古英语 belig（袋子、囊），本义是『皮袋』；肚子鼓起来像一只装满东西的袋子，词义由此而来，与 bellows（风箱）同源。",
-        "mnemonic": "belly 原是『袋子』：吃饱的肚子圆鼓鼓，正像一只装满的袋子——摸着肚子记这个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Belly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语色彩明显，偏可爱、随意；正式与医疗场合美国人改用 stomach 或 abdomen。"
-        },
+        "translation": "肚子；腹部",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用偏美式日常；美国人说 beer belly（啤酒肚）、belly button（肚脐）都是固定说法。",
+          "explanation": "Yes — 'belly' is natural, informal American English for the front of the abdomen; Americans also say 'stomach' (most neutral) and 'tummy' (with kids).",
           "evidence": [
-            "固定说法 beer belly（啤酒肚）",
-            "儿童口语 belly button（肚脐）"
+            "'Stomach' is the most neutral American word for the area ('I have a stomach ache'), even though it is technically the organ.",
+            "'Belly' is common in casual talk and compounds: 'belly button', 'belly laugh', 'beer belly'.",
+            "'Tummy' is for children or cutesy speech; 'abdomen' is medical."
           ]
         },
+        "terms": [
+          {
+            "term": "belly",
+            "chinese": "肚子",
+            "ipa": "/ˈbɛli/",
+            "originalMeaning": "The front part of the body below the ribs and above the hips, over the stomach and intestines; informal.",
+            "synonyms": [
+              "stomach",
+              "tummy",
+              "gut",
+              "abdomen"
+            ],
+            "antonyms": [
+              "back"
+            ],
+            "examples": [
+              "The baby giggled when I blew raspberries on her belly.",
+              "He's started to get a little belly since he stopped running."
+            ],
+            "historicalEvolution": "From Old English 'belg' or 'bælg', meaning a bag or purse; it is related to 'bellows'. The sense 'abdomen' developed in Middle English, around the 1300s."
+          },
+          {
+            "term": "belly button",
+            "chinese": "肚脐",
+            "ipa": "/ˈbɛli ˌbʌtn̩/",
+            "originalMeaning": "The small hollow or knot in the middle of the belly where the umbilical cord was attached; the everyday word for the navel.",
+            "synonyms": [
+              "navel",
+              "innie or outie (informal)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She got her belly button pierced on her eighteenth birthday.",
+              "Kids love to poke each other's belly buttons."
+            ],
+            "historicalEvolution": "An informal American-origin compound from the late 19th or early 20th century; 'navel' is the older and more formal word."
+          },
+          {
+            "term": "belly laugh",
+            "chinese": "捧腹大笑",
+            "ipa": "/ˈbɛli ˌlæf/",
+            "originalMeaning": "A loud, deep, hearty laugh that seems to come from deep in the body.",
+            "synonyms": [
+              "guffaw",
+              "roar of laughter"
+            ],
+            "antonyms": [
+              "chuckle",
+              "titter"
+            ],
+            "examples": [
+              "The comedian's last joke got a huge belly laugh from the crowd.",
+              "My dad has a belly laugh you can hear from across the house."
+            ],
+            "historicalEvolution": "Recorded in American English from the early 20th century, from the way a hearty laugh shakes the belly."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɛ li",
-          "fastIpa": "ˈbɛli",
-          "notes": "重音在第一音节；e 读 /ɛ/，双 l 只发一个 /l/ 音。"
+          "slowIpa": "/ˈbɛl.i/",
+          "fastIpa": "/ˈbɛli/",
+          "carefulSpeakerGuide": "Two syllables: BEL-ly, stress on the first. Short /ɛ/ as in 'bed', a light l touching the ridge behind the teeth, and a short 'ee' at the end.",
+          "fastSpeechFeatures": [
+            "In 'belly button' the t in 'button' becomes a glottal stop with a syllabic n: /ˈbʌʔn̩/.",
+            "The l is light and quick, never doubled."
+          ],
+          "intonationAndChunking": "In 'BELly button' and 'BELly laugh' the main stress falls on BELLY.",
+          "keyDifference": "Use a clear l, not n or r; 'benny' or 'berry' are common slips."
         },
-        "usageNotes": "belly 是口语词，写病历、做检查时请换 stomach / abdomen。belly button 是『肚脐』的地道口语说法。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "belly",
+              "explanation": "Plural 'bellies'. Collocations: 'beer belly', 'pot belly', 'belly fat', 'on a full/empty belly'. 'Go belly up' means to fail or go bankrupt. Choose 'stomach' for neutral talk, 'tummy' with children, 'abdomen' in medical contexts."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a father lying on a living-room rug blowing a raspberry on his laughing baby's bare belly, soft afternoon light, close-up from above. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɛli/"
       }
     },
     {
       "id": "20",
       "word": "waist",
       "chinese": "腰",
-      "ipa": "weɪst",
+      "ipa": "/weɪs/",
       "image": "vocab/body-parts/20.webp",
       "analysis": {
-        "sense": "The narrow middle part of the body, between the ribs and the hips, where a belt usually sits.",
-        "definition": "The part of the torso between the bottom of the ribs and the top of the hips, usually the narrowest part, around which pants and belts are sized.",
-        "examples": [
-          "She tied a belt around her waist.",
-          "The water came up to his waist."
-        ],
-        "forms": [
-          "waists"
-        ],
-        "wordFamily": [
-          {
-            "word": "waistline",
-            "pos": "noun",
-            "chinese": "腰围；腰线"
-          },
-          {
-            "word": "waistband",
-            "pos": "noun",
-            "chinese": "裤腰；腰带"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "waste（同音勿混）"
-        ],
-        "history": "源自古英语 wæst（生长、体形），与 wax（生长，古义）同根，本指身体中段的形状；服装业以 waist 为裤子尺码的核心量度，waist size 即腰围。",
-        "mnemonic": "waist 和 waste 同音：腰围 waist 量的是尺寸，waste 是浪费——买裤子只认 waist，别写错成 waste。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Waist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词兼服装尺码词；美国买裤子时 waist 是和 inseam 并列的两个必报数字。"
-        },
+        "translation": "腰；腰部",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国服装尺码以英寸报 waist，如 32-inch waist，是购物日常词。",
+          "explanation": "Yes — 'waist' is the standard word everywhere for the narrow part of the body between the ribs and hips; note that it does not cover the lower back, which is where Chinese speakers often feel 'waist' pain.",
           "evidence": [
-            "美国裤子尺码 waist 32（腰围 32 英寸）",
-            "说法 waist-deep water（齐腰深的水）"
+            "Used in US clothing sizes: pants are sized by 'waist' and 'inseam' in inches.",
+            "Pain at the back of the body above the hips is 'lower back pain' in English, never 'waist pain'.",
+            "Homophone 'waste' is a common spelling trap."
           ]
         },
+        "terms": [
+          {
+            "term": "waist",
+            "chinese": "腰；腰围",
+            "ipa": "/weɪst/",
+            "originalMeaning": "The part of the body between the bottom of the ribs and the top of the hips, usually the narrowest part of the trunk; also the part of a garment around it.",
+            "synonyms": [
+              "midsection",
+              "middle",
+              "waistline"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She tied the jacket around her waist when it got warm.",
+              "These jeans are a 32 waist and a 30 length."
+            ],
+            "historicalEvolution": "From Middle English 'wast', probably from an Old English word meaning growth or size, related to 'wax' (to grow); the exact origin is uncertain. The spelling with 'ai' became standard in the 1700s."
+          },
+          {
+            "term": "waistline",
+            "chinese": "腰围；腰身",
+            "ipa": "/ˈweɪstˌlaɪn/",
+            "originalMeaning": "The measurement around the waist, often used to talk about weight; also the place where a garment's waist falls.",
+            "synonyms": [
+              "waist size",
+              "girth"
+            ],
+            "antonyms": [],
+            "examples": [
+              "All these office snacks aren't doing my waistline any favors.",
+              "The dress has a high waistline that sits just under the bust."
+            ],
+            "historicalEvolution": "Formed from 'waist' plus 'line' in the 1800s, first for clothing; the sense of a person's weight became common in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "weɪst",
-          "fastIpa": "weɪst",
-          "notes": "单音节；ai 读 /eɪ/，词中没有 r 音，别读成 worst。"
+          "slowIpa": "/ˈweɪst/",
+          "fastIpa": "/weɪs/",
+          "carefulSpeakerGuide": "One syllable: WAIST, identical to 'waste'. Start with rounded lips for w (not v), glide the vowel e-i, and end with st.",
+          "fastSpeechFeatures": [
+            "The final t often drops before a consonant: 'waistband' /ˈweɪsˌbænd/.",
+            "Before a vowel the t is kept: 'waist and hips' /weɪs tən ˈhɪps/."
+          ],
+          "intonationAndChunking": "In 'around your WAIST' the stress is on WAIST; in 'WAISTline' and 'WAISTband' on the first part.",
+          "keyDifference": "Start with /w/ (rounded lips, no teeth on lip), not /v/; 'vaist' is a typical slip."
         },
-        "usageNotes": "海报 IPA 误加 r 音标成 [werst]，正确读音是 weɪst。注意与 worst（最差的）彻底区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "waist",
+              "explanation": "Plural 'waists'. Collocations: 'around the waist', 'waist-high', 'a small/slim waist', 'waist size'. Compounds: 'waistband', 'waistline'; British 'waistcoat' is 'vest' in American English. Don't confuse with the homophone 'waste'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tailor wrapping a measuring tape around a man's waist in a bright tailoring shop, close-up on the tape and hands at waist height, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/weɪs/"
       }
     },
     {
       "id": "21",
       "word": "hip",
       "chinese": "髋部；胯",
-      "ipa": "hɪp",
+      "ipa": "/hɪp̚/",
       "image": "vocab/body-parts/21.webp",
       "analysis": {
-        "sense": "One of the two parts on the sides of the body where the legs join the torso, below the waist; the bony area you rest your hands on.",
-        "definition": "Either side of the pelvis, where the thigh bone meets the body below the waist; the joint there lets the leg swing, and the area is what jeans measurements wrap around.",
-        "examples": [
-          "She put her hands on her hips.",
-          "He hurt his hip in a fall."
-        ],
-        "forms": [
-          "hips"
-        ],
-        "wordFamily": [
-          {
-            "word": "hip bone",
-            "pos": "noun",
-            "chinese": "髋骨"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "hit（词尾 p 与 t 勿混）"
-        ],
-        "history": "源自古英语 hype（髋部），与德语 Hüfte 同源；老年人骨折新闻里 hip fracture（髋部骨折）是高频词，hip 在英语里始终是解剖与日常共用的词。",
-        "mnemonic": "hip 是『胯』：双手叉腰时手掌压住的骨头就是 hip，动作一做，词就记住。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Hip' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；hands on hips（双手叉腰）是美国人描述姿势的标准说法。"
-        },
+        "translation": "髋部；胯",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国医疗新闻里 hip replacement（髋关节置换）是常见手术词组。",
+          "explanation": "Yes — 'hip' is the standard word everywhere for the side of the body where the leg joins the pelvis; Americans use 'hips' for the area and 'hip' for the joint.",
           "evidence": [
-            "姿势说法 hands on hips",
-            "医疗词组 hip replacement"
+            "Common medical phrases in the US: 'hip replacement', 'broken hip', 'hip flexors'.",
+            "Clothing and fitness talk: 'hip measurement', 'low-rise jeans sit on the hips'.",
+            "'Hip' (trendy) is a separate, somewhat dated slang adjective."
           ]
         },
+        "terms": [
+          {
+            "term": "hip",
+            "chinese": "髋部；胯",
+            "ipa": "/hɪp/",
+            "originalMeaning": "Either side of the body below the waist where the thigh bone joins the pelvis; also the joint itself.",
+            "synonyms": [
+              "haunch",
+              "hip joint"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She stood with her hands on her hips, waiting for an answer.",
+              "My grandmother fell and broke her hip last winter."
+            ],
+            "historicalEvolution": "From Old English 'hype', from Proto-Germanic; related to German 'Hüfte'. The unrelated slang 'hip' (in the know) appears in American English around 1900."
+          },
+          {
+            "term": "shoot from the hip",
+            "chinese": "仓促表态；不假思索地说话行事",
+            "ipa": "/ˌʃut frəm ðə ˈhɪp/",
+            "originalMeaning": "To speak or act quickly and bluntly without careful thought; literally, to fire a gun from the hip without aiming.",
+            "synonyms": [
+              "wing it",
+              "speak off the cuff",
+              "be blunt"
+            ],
+            "antonyms": [
+              "think it through",
+              "weigh your words"
+            ],
+            "examples": [
+              "The senator has a habit of shooting from the hip in interviews.",
+              "I'm not going to shoot from the hip on this; let me look at the numbers first."
+            ],
+            "historicalEvolution": "From the American Western image of gunfighters drawing and firing a revolver without raising it to aim; the figurative sense is common from the mid-20th century."
+          },
+          {
+            "term": "hip replacement",
+            "chinese": "髋关节置换术",
+            "ipa": "/ˈhɪp rɪˌpleɪsmənt/",
+            "originalMeaning": "Surgery in which a damaged hip joint is replaced with an artificial one.",
+            "synonyms": [
+              "hip arthroplasty (medical)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My dad is walking without a cane six weeks after his hip replacement.",
+              "She needs a hip replacement but wants to wait until after the wedding."
+            ],
+            "historicalEvolution": "Modern total hip replacement surgery was developed in the 1960s, and the term spread with it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hɪp",
-          "fastIpa": "hɪp",
-          "notes": "单音节；i 读短音 /ɪ/，词尾 p 爆破收音，不加元音。"
+          "slowIpa": "/ˈhɪp/",
+          "fastIpa": "/hɪp̚/",
+          "carefulSpeakerGuide": "One syllable: HIP, with the short 'i' of 'sit', not the long 'ee' of 'heap'. Close the lips for a quick p.",
+          "fastSpeechFeatures": [
+            "Final p is unreleased before a consonant: 'hip bone' /hɪp̚ boʊn/.",
+            "In 'hips' the p is fully released into s: /hɪps/."
+          ],
+          "intonationAndChunking": "In 'hands on her HIPS' the stress falls on HIPS; in 'HIP replacement' the main stress is on HIP.",
+          "keyDifference": "Keep the vowel short /ɪ/; 'heep' /hip/ is a different word (heap)."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『臀部』不够准：hip 指腰下两侧的髋部/胯，臀部（屁股）的对应词是 butt / buttocks，本卡 gloss 已订正为『髋部；胯』。海报 IPA 词尾误印成元音，正确读音以 /p/ 收尾：hɪp。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hip",
+              "explanation": "Plural 'hips'. Usually plural for the area ('wide hips', 'hands on your hips') and singular for one side or the joint ('a bad hip'). Compounds: 'hipbone', 'hip-hop' (unrelated music sense), 'hip flask'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman standing in a kitchen doorway with both hands on her hips, giving a skeptical look, warm evening light, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɪp̚/"
       }
     },
     {
       "id": "22",
       "word": "leg",
       "chinese": "腿",
-      "ipa": "lɛɡ",
+      "ipa": "/lɛɡ/",
       "image": "vocab/body-parts/22.webp",
       "analysis": {
-        "sense": "One of the two long parts of the body from the hip to the foot, used for standing, walking and running.",
-        "definition": "Either of the two lower limbs, running from the hip through the knee and ankle down to the foot, that support the body and move it around.",
-        "examples": [
-          "She crossed her legs and sat down.",
-          "The table has four legs."
-        ],
-        "forms": [
-          "legs",
-          "legged"
-        ],
-        "wordFamily": [
-          {
-            "word": "legroom",
-            "pos": "noun",
-            "chinese": "腿部空间"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "lag（元音勿混）"
-        ],
-        "history": "源自古诺尔斯语 leggr（腿），是维京时代进入英语的少数基础身体词之一；由人腿引申到桌椅的『腿』与行程的『一段』（a leg of the trip）。",
-        "mnemonic": "leg 的 e 是短音 /ɛ/：和 egg 的元音一样，腿短音、干脆，lɛɡ 一声落地。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Leg' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；坐飞机时 legroom（腿部空间）是美国旅客选座时最在意的词。"
-        },
+        "translation": "腿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式旅行说法 a leg of the flight（一程航班）非常常见。",
+          "explanation": "Yes — 'leg' is the standard word everywhere for the limb from the hip to the foot.",
           "evidence": [
-            "选座高频词 legroom",
-            "习语 pull your leg（开玩笑逗你）"
+            "Neutral in all registers: 'broken leg', 'leg day' (at the gym), 'legroom'.",
+            "Very common American idioms: 'pull someone's leg', 'break a leg', 'cost an arm and a leg'.",
+            "Also used for one part of a trip: 'the first leg of the tour'."
           ]
         },
+        "terms": [
+          {
+            "term": "leg",
+            "chinese": "腿",
+            "ipa": "/lɛɡ/",
+            "originalMeaning": "Either of the two lower limbs of the body, from the hip to the foot, used for standing and walking; also a support of a table or chair.",
+            "synonyms": [
+              "limb",
+              "pins (slang)"
+            ],
+            "antonyms": [
+              "arm"
+            ],
+            "examples": [
+              "My legs are sore from yesterday's hike.",
+              "One leg of this table is shorter than the others."
+            ],
+            "historicalEvolution": "Borrowed around 1300 from Old Norse 'leggr'; it gradually replaced the native Old English word 'shank', which survives for the lower leg."
+          },
+          {
+            "term": "pull someone's leg",
+            "chinese": "开某人玩笑；逗某人",
+            "ipa": "/ˌpʊl ˌsʌmwʌnz ˈlɛɡ/",
+            "originalMeaning": "To tease someone by telling them something untrue as a joke.",
+            "synonyms": [
+              "kid",
+              "joke with",
+              "tease"
+            ],
+            "antonyms": [
+              "level with",
+              "be serious"
+            ],
+            "examples": [
+              "You won the lottery? You're pulling my leg.",
+              "Relax, I'm just pulling your leg; the meeting isn't canceled."
+            ],
+            "historicalEvolution": "Recorded from the late 1800s; its origin is uncertain, though it may come from tripping someone up as a prank."
+          },
+          {
+            "term": "break a leg",
+            "chinese": "祝演出成功",
+            "ipa": "/ˌbreɪk ə ˈlɛɡ/",
+            "originalMeaning": "Good luck; said to a performer before a show, because wishing 'good luck' directly is considered bad luck in the theater.",
+            "synonyms": [
+              "good luck",
+              "knock 'em dead"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Break a leg tonight; you're going to be great.",
+              "Her whole family texted 'break a leg' before the recital."
+            ],
+            "historicalEvolution": "Theater slang recorded in the US from the early 20th century; its exact origin is uncertain, and many popular explanations are unproven."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "lɛɡ",
-          "fastIpa": "lɛɡ",
-          "notes": "单音节；e 读 /ɛ/ 不是 /s/ 后的音，词尾 g 浊音收尾。"
+          "slowIpa": "/ˈlɛɡ/",
+          "fastIpa": "/lɛɡ/",
+          "carefulSpeakerGuide": "One syllable: LEG, rhyming with 'egg'. Clear l with the tongue tip up, short /ɛ/, and a voiced g at the end.",
+          "fastSpeechFeatures": [
+            "Before a vowel the g links: 'leg up' /lɛ ˈɡʌp/.",
+            "Many American speakers raise the vowel slightly before g, close to 'layg'."
+          ],
+          "intonationAndChunking": "In 'pull my LEG' and 'break a LEG' the stress falls on LEG.",
+          "keyDifference": "End with a voiced /ɡ/; 'leck' or 'leh' changes the word."
         },
-        "usageNotes": "⚠️ 海报 IPA 把中间音误印成 [lsg]，正确读音是 lɛɡ。leg 含大腿小腿全程；专指小腿时用 calf。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "leg",
+              "explanation": "Plural 'legs'. Parts: 'thigh', 'knee', 'shin', 'calf', 'ankle'. Collocations: 'cross your legs', 'stretch your legs' (go for a short walk), 'not have a leg to stand on' (have no good argument), 'leg room'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a runner on a park path stretching her leg against a bench before a jog, early-morning golden light, medium shot from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛɡ/"
       }
     },
     {
       "id": "23",
       "word": "knee",
       "chinese": "膝盖",
-      "ipa": "ni",
+      "ipa": "/ni/",
       "image": "vocab/body-parts/23.webp",
       "analysis": {
-        "sense": "The joint in the middle of the leg where it bends, between the thigh above and the lower leg below.",
-        "definition": "The hinged joint at the front middle of the leg, covered by the kneecap, that bends when you sit, squat, kneel or climb stairs.",
-        "examples": [
-          "He fell and scraped his knee.",
-          "Sit with your knees bent."
-        ],
-        "forms": [
-          "knees",
-          "kneed",
-          "kneeing"
-        ],
-        "wordFamily": [
-          {
-            "word": "kneecap",
-            "pos": "noun",
-            "chinese": "膝盖骨；髌骨"
-          },
-          {
-            "word": "kneel",
-            "pos": "verb",
-            "chinese": "跪下"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "need（读音相近勿混）"
-        ],
-        "history": "源自古英语 cneow（膝盖），词头的 c 在中古英语后不再发音，只留下拼写；knee 与 kneel（跪）、德国词 Knie 同源，沉默的 k 是历史的化石。",
-        "mnemonic": "knee 的 k 是哑巴：膝盖弯下去时不声张——kn- 开头的词（knee、knife、know）k 全都不发音。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about body parts showing the English word 'Knee' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "基础身体词；运动医学里 knee injury（膝伤）是美国体育新闻的常驻词组。"
-        },
+        "translation": "膝盖；膝",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式体育与日常说法 knee-high（及膝的）等都以 knee 为核心。",
+          "explanation": "Yes — 'knee' is the standard word everywhere for the joint in the middle of the leg; the k is silent.",
           "evidence": [
-            "体育新闻词组 knee injury",
-            "说法 knee-jerk reaction（下意识反应）"
+            "Neutral in all registers: 'knee injury', 'skinned knee', 'knee surgery'.",
+            "Common American compounds: 'knee-jerk reaction', 'kneecap', 'knee pads'.",
+            "American sports coverage frequently mentions 'ACL' tears in the knee."
           ]
         },
+        "terms": [
+          {
+            "term": "knee",
+            "chinese": "膝盖",
+            "ipa": "/ni/",
+            "originalMeaning": "The joint in the middle of the leg between the thigh and the lower leg, covered at the front by the kneecap; also the area of the leg around it.",
+            "synonyms": [
+              "knee joint"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The toddler fell on the sidewalk and scraped his knee.",
+              "She sat with her laptop balanced on her knees."
+            ],
+            "historicalEvolution": "From Old English 'cnēow', from Proto-Germanic; it shares an Indo-European root with Latin 'genu'. The k was still pronounced into the 1600s and later fell silent, as in 'knife' and 'know'."
+          },
+          {
+            "term": "knee-jerk",
+            "chinese": "下意识的；条件反射式的",
+            "ipa": "/ˈni ˌdʒɝk/",
+            "originalMeaning": "Automatic and unthinking, as a reaction; literally, the reflex of the lower leg when a doctor taps below the knee.",
+            "synonyms": [
+              "reflexive",
+              "automatic",
+              "instinctive"
+            ],
+            "antonyms": [
+              "considered",
+              "thoughtful"
+            ],
+            "examples": [
+              "My knee-jerk reaction was to say no, but then I thought about it.",
+              "Cutting the budget was a knee-jerk response to one bad quarter."
+            ],
+            "historicalEvolution": "The medical term for the patellar reflex dates from the 1870s; the figurative adjective for unthinking reactions became common in American politics in the 20th century."
+          },
+          {
+            "term": "bring someone to their knees",
+            "chinese": "使某人屈服；使陷入瘫痪",
+            "ipa": "/ˌbrɪŋ ˌsʌmwʌn tə ðɛr ˈniz/",
+            "originalMeaning": "To defeat or seriously weaken someone or something, almost destroying it.",
+            "synonyms": [
+              "cripple",
+              "devastate",
+              "crush"
+            ],
+            "antonyms": [
+              "strengthen",
+              "revive"
+            ],
+            "examples": [
+              "The pandemic brought many small restaurants to their knees.",
+              "One cyberattack brought the city's systems to their knees."
+            ],
+            "historicalEvolution": "From the image of a defeated person kneeling before a conqueror; long used in English, with the figurative economic sense common in modern journalism."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ni",
-          "fastIpa": "ni",
-          "notes": "只有一个长音 /niː/ 的效果，美式常写作 /ni/；词头 k 不发音，别读成『克尼』。"
+          "slowIpa": "/ˈni/",
+          "fastIpa": "/ni/",
+          "carefulSpeakerGuide": "One syllable: NEE, exactly like 'knee' rhymes with 'see'. The k is silent; start directly with n.",
+          "fastSpeechFeatures": [
+            "In 'knees' the s is voiced: /niz/.",
+            "In 'knee-jerk' the vowel runs straight into the j sound: /ˈni ˌdʒɝk/."
+          ],
+          "intonationAndChunking": "In 'scraped his KNEE' the stress falls on KNEE; in 'KNEE-jerk REACtion' KNEE and REAC- are stressed.",
+          "keyDifference": "Never pronounce the k; say /ni/, not 'k-nee'."
         },
-        "usageNotes": "海报 IPA 误加 r 音标成 [nir]，正确读音是 ni，k 不发音、也没有 r。kneel 是『跪』，与 knee 同根。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "knee",
+              "explanation": "Plural 'knees'. Verb 'kneel' (past 'knelt' or 'kneeled') means to go down on your knees. Collocations: 'on your knees', 'bend your knees', 'a bad knee', 'skinned knee'. Compounds: 'kneecap', 'knee-deep', 'knee-high'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mother kneeling on a sidewalk putting a bandage on her young son's scraped knee, bicycle lying beside them, bright afternoon sunlight, close-up at knee level. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ni/"
       }
     }
   ]

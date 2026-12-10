@@ -58,8 +58,8 @@ export interface VocabCard {
   /** Where a vocab favorite came from, as its sense label also says it ('主题词汇 · 衣服部件'). */
   vocabFavoriteSource?: string;
   /**
-   * A themed-vocabulary word's detailed analysis, carried by a vocab favorite so its card opens on the same
-   * sections the word card's back shows (components/WordAnalysisView). AI-searched cards never carry one.
+   * The old word-card analysis a vocab favorite saved before themed words opened in the sentence lesson carries
+   * (VocabCard renders it). New favorites never carry one, and neither do AI-searched cards.
    */
   wordAnalysis?: WordAnalysis;
   usageAudit?: UsageAudit;
@@ -89,9 +89,9 @@ export type {
   SentencePronunciationGuide,
 } from './server/src/sentence-analysis';
 
-// The themed vocabulary catalog's word analysis (content/vocab-source fragments, merged by
-// scripts/build-vocab-catalog.mjs and checked against scripts/offline/word-analysis-contract.mjs). It is the
-// catalog's own contract — no server code generates it — so the type lives here with the other client types.
+// The themed vocabulary catalog's old word analysis. Words now carry the sentence-lesson contract (they open in the
+// sentence lesson), but vocab favorites and records saved before then still carry this one, so VocabCard renders it
+// and the type stays here with the other client types.
 export type WordRegisterLevel = '日常口语' | '中性' | '正式' | '医学/专业' | '粗俗';
 export type WordAmericanStatus = 'american' | 'shared' | 'british-leaning';
 
@@ -199,9 +199,9 @@ export interface SentenceData {
   imageUrl?: string; // Attached or prepared image (base64/API URL in memory; IDB/server marker once offloaded)
   analysis?: SentenceAnalysis;
   /**
-   * A themed-vocabulary word's detailed analysis, carried by its catalog progress record (catalogKind
-   * 'vocab', services/vocabProgress.ts) so the word card's back opens on it. A vocab record never carries a
-   * sentence `analysis`; the two never mix.
+   * The old word-card analysis a themed word's progress record (catalogKind 'vocab') carried before words opened
+   * in the sentence lesson. Records now carry the word's sentence-lesson `analysis`; withCurrentVocabAnalysis
+   * (services/vocabProgress.ts) drops this field from an old record as it brings the analysis in.
    */
   wordAnalysis?: WordAnalysis;
   analysisGeneratedAt?: number;

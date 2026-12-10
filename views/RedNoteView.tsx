@@ -2,14 +2,14 @@ import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { ListRestart, Loader2 } from 'lucide-react';
 import type { ItemChangeRequest, ReviewRating, StoredItem } from '../types';
 import { REDNOTE_COLLECTIONS, type RedNoteCollection, type RedNoteSentence, type RedNoteSource } from '../services/rednoteCatalog';
-import { VOCAB_THEMES, type VocabTheme, type VocabWord } from '../services/vocabCatalog';
+import { VOCAB_THEMES, VOCAB_WORDS_BY_ID, type VocabWord } from '../services/vocabCatalog';
 import { buildRedNoteStudyItems, indexRedNoteProgress, withCurrentRedNoteAnalysis } from '../services/rednoteProgress';
 import {
   indexRedNoteDeletions, planRedNoteCollectionDeletion, planRedNoteSentenceDeletion,
   visibleRedNoteCollections,
 } from '../services/rednoteDeletions';
 import { catalogProgressItemId } from '../services/catalogProgressIdentity';
-import { indexVocabProgress } from '../services/vocabProgress';
+import { indexVocabProgress, withCurrentVocabAnalysis } from '../services/vocabProgress';
 import { indexVocabDeletions, visibleVocabThemes } from '../services/vocabDeletions';
 import { summarizeCatalogProgress } from '../services/catalogProgress';
 import {
@@ -47,9 +47,7 @@ interface RedNoteViewProps {
   /** Every word and phrase item of the library; the vocab section's favorites index picks its cards out of them. */
   vocabFavoriteItems: StoredItem[];
   /** Favorites a themed-vocabulary word into the Notebook, or takes its favorite away (App's handler). */
-  onToggleVocabFavorite: (theme: VocabTheme, word: VocabWord) => void;
-  /** Favorites a themed-vocabulary word's first example into the Sentences tab, or takes it away (App's handler). */
-  onToggleVocabExampleFavorite: (theme: VocabTheme, word: VocabWord) => void;
+  onToggleVocabFavorite: (word: VocabWord) => void;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   findSaved?: (term: string) => StoredItem | null;
   onOpenCard?: (item: StoredItem) => void;
@@ -66,7 +64,6 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   onRepairItem,
   vocabFavoriteItems,
   onToggleVocabFavorite,
-  onToggleVocabExampleFavorite,
   onScroll,
   findSaved,
   onOpenCard,
@@ -153,7 +150,8 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   // where the tab's items are: the repaired copy is pushed as any edit is. Repairs are idempotent, so a list
   // that changes again finds nothing left to do.
   // The same pass brings the learner's copies of RedNote analyses (their progress records' and favorites') up to
-  // the catalog's current analysis when it has been rewritten (withCurrentRedNoteAnalysis).
+  // the catalog's current analysis when it has been rewritten (withCurrentRedNoteAnalysis), and the themed words'
+  // records up to theirs (withCurrentVocabAnalysis).
   useEffect(() => {
     if (!onRepairItem) return;
     for (const item of [...progressItems, ...vocabFavoriteItems]) {
@@ -162,6 +160,9 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
     for (const item of progressItems) {
       if (withCurrentRedNoteAnalysis(item, REDNOTE_SENTENCES_BY_ID)) {
         onRepairItem(item.data.id, live => withCurrentRedNoteAnalysis(live, REDNOTE_SENTENCES_BY_ID));
+      }
+      if (withCurrentVocabAnalysis(item, VOCAB_WORDS_BY_ID)) {
+        onRepairItem(item.data.id, live => withCurrentVocabAnalysis(live, VOCAB_WORDS_BY_ID));
       }
     }
   }, [progressItems, vocabFavoriteItems, onRepairItem]);
@@ -189,7 +190,7 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
           progressItems={progressItems}
           favoriteItems={vocabFavoriteItems}
           onToggleVocabFavorite={onToggleVocabFavorite}
-          onToggleVocabExampleFavorite={onToggleVocabExampleFavorite}
+          onOpenSentence={onOpenSentence}
           onUpdateSRS={onUpdateSRS}
           onCommitItemChanges={onCommitItemChanges}
           onScroll={onScroll}

@@ -12,1091 +12,1470 @@
       "id": "01",
       "word": "unfriend",
       "chinese": "删除好友",
-      "ipa": "ʌnˈfrɛnd",
+      "ipa": "/ʌnˈfrɛn/",
       "image": "vocab/wechat-words/01.webp",
       "analysis": {
-        "sense": "To remove someone from your friend list on a social app, so you are no longer connected there.",
-        "definition": "To remove someone from your list of friends on a social networking app or site; the digital way of ending an online connection.",
-        "forms": [
-          "unfriended",
-          "unfriending"
-        ],
-        "wordFamily": [
-          {
-            "word": "friend",
-            "pos": "noun",
-            "chinese": "朋友"
-          },
-          {
-            "word": "friendly",
-            "pos": "adjective",
-            "chinese": "友好的"
-          }
-        ],
-        "synonyms": [
-          "remove",
-          "delete"
-        ],
-        "antonyms": [
-          "add",
-          "friend"
-        ],
-        "confusables": [
-          "defriend",
-          "block"
-        ],
-        "examples": [
-          "I unfriended a bunch of people I hadn't talked to in years.",
-          "She noticed he unfriended her after the argument."
-        ],
-        "history": "由 friend 加否定前缀 un- 构成的现代网络词，随着 Facebook 在美国普及而走红：2009 年 unfriend 被《新牛津美语词典》评为年度词汇，指在社交平台上把某人从好友列表里移除。",
-        "mnemonic": "un- 是『撤销』，friend 是朋友：unfriend 就是把朋友身份一键撤销——删好友，动作和词形一样干脆。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Unfriend' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "社交平台语境的日常词，口语和网络聊天里常用；正式场合会说 remove from my friend list。"
-        },
+        "translation": "删除好友；解除好友关系",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "这个词是伴随美国社交平台 Facebook 兴起的产物：Facebook 的按钮就叫 Unfriend，2009 年还被美国词典评为年度词，是地道的美式网络用语，现已全球通用。",
+          "status": "shared",
+          "explanation": "Yes — 'unfriend' is the standard American verb for removing someone from your friends on a social app; it is informal but fully mainstream, used in speech, news and app help pages.",
           "evidence": [
-            "Facebook 好友页的按钮文字就是 Unfriend",
-            "2009 年《新牛津美语词典》年度词汇即 unfriend"
+            "Popularized by Facebook in the late 2000s and chosen as the New Oxford American Dictionary's Word of the Year in 2009.",
+            "American news and advice columns use it without quotation marks, as in headlines about people unfriending relatives over politics.",
+            "Instagram, TikTok and X use 'unfollow' instead, because those apps have followers rather than friends; Americans pick the verb that matches the app.",
+            "'Defriend' exists but is much rarer in American usage."
           ]
         },
+        "terms": [
+          {
+            "term": "unfriend",
+            "chinese": "删除好友",
+            "ipa": "/ʌnˈfrɛnd/",
+            "originalMeaning": "To remove a person from your list of friends or contacts on a social networking site or messaging app, ending that online connection. Informal but standard.",
+            "synonyms": [
+              "defriend",
+              "remove",
+              "delete",
+              "unfollow"
+            ],
+            "antonyms": [
+              "friend",
+              "add"
+            ],
+            "examples": [
+              "She unfriended her old roommate after one too many political rants on Facebook.",
+              "If you unfriend someone, they don't get a notification, but they might notice eventually."
+            ],
+            "historicalEvolution": "Formed from the prefix 'un-' (reversal) and 'friend' used as a verb. A noun 'unfriend' meaning 'someone who is not a friend' is recorded from the 1600s, but the verb sense of cutting an online tie spread with Facebook around 2007–2009."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌn ˈfrɛnd",
-          "fastIpa": "ʌnˈfrɛnd",
-          "notes": "重音在第二音节；un- 轻读 /ʌn/，结尾 -nd 要收住，别拖成长音。"
+          "slowIpa": "/ʌn.ˈfrɛnd/",
+          "fastIpa": "/ʌnˈfrɛn/",
+          "carefulSpeakerGuide": "Two syllables: un-FRIEND, stress on the second. 'Friend' has the short vowel of 'bed', not 'free'. Keep the final 'nd' cluster; in the past tense, 'unfriended' adds a full syllable: un-FRIEND-ed.",
+          "fastSpeechFeatures": [
+            "The final /d/ is often unreleased or dropped before a consonant: 'unfriend me' sounds like /ʌnˈfrɛn mi/.",
+            "In 'unfriended' the /d/ before -ed stays clear: /ʌnˈfrɛndɪd/."
+          ],
+          "intonationAndChunking": "In 'she un-FRIENDED me' the main stress falls on FRIEND and the object 'me' stays light. Contrastive use shifts stress to the prefix: 'I didn't BLOCK him, I just UN-friended him.'",
+          "keyDifference": "Say 'friend' with the short 'eh' vowel and finish the /nd/ cluster instead of adding a vowel after it ('un-friend-uh')."
         },
-        "usageNotes": "unfriend 只是解除好友关系，对方通常不会收到通知；它比 block（拉黑）温和得多——unfriend 后对方还能搜到你、给你发好友请求，block 则彻底断联。微信里对应的操作，英文界面多用 Remove 一类说法，但日常口头表达删好友，美式说法就是 unfriend。"
+        "grammar": {
+          "structure": "Transitive verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "unfriend",
+              "explanation": "Transitive: 'unfriend someone (on Facebook)'. Forms: unfriend, unfriends, unfriended, unfriending. It always takes a person as its object; the passive 'I got unfriended' is very common. Related: 'friend' as a verb ('she friended me'), 'unfollow', 'block'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman sitting on a couch at home frowns slightly as her thumb hovers over a social media profile on her phone, a decisive look on her face; close-up over-the-shoulder shot with the screen softly blurred, warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌnˈfrɛn/"
       }
     },
     {
       "id": "02",
       "word": "chat",
       "chinese": "聊天",
-      "ipa": "tʃæt",
+      "ipa": "/tʃæʔ/",
       "image": "vocab/wechat-words/02.webp",
       "analysis": {
-        "sense": "To talk informally with someone, in person or through messages in an app.",
-        "definition": "To have a friendly, informal conversation; as a noun, the conversation itself or the messaging window in an app.",
-        "forms": [
-          "chatted",
-          "chatting",
-          "chats"
-        ],
-        "wordFamily": [
-          {
-            "word": "chatty",
-            "pos": "adjective",
-            "chinese": "爱聊天的；健谈的"
-          },
-          {
-            "word": "chitchat",
-            "pos": "noun",
-            "chinese": "闲聊"
-          }
-        ],
-        "synonyms": [
-          "talk",
-          "message",
-          "text"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "chart",
-          "check"
-        ],
-        "examples": [
-          "We chatted on FaceTime for almost an hour last night.",
-          "Open the chat and send her the address."
-        ],
-        "history": "源自中古英语 chatteren（喋喋不休、吱吱喳喳）的缩短形式，本是模仿鸟叫和碎碎念的声音词；互联网时代它又固定成了『在线聊天、聊天窗口』的默认说法。",
-        "mnemonic": "chat 的发音像机关枪式的碎碎念：嘴巴不停、轻松闲聊，就是 chat 的画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Chat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的说法，口语、App 界面、短信里都高频出现；正式写作里可用 conversation 或 discussion 替代泛指的交谈。"
-        },
+        "translation": "聊天；闲聊",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国所有主流聊天 App 的界面里都用 chat 指聊天窗口和聊天功能。",
+          "explanation": "Yes — 'chat' is natural American English for an informal conversation and for an app's messaging window ('the chat', 'group chat'), though for one-on-one phone messages Americans more often say 'text' or 'message'.",
           "evidence": [
-            "WhatsApp 和 iMessage 界面里聊天列表就叫 Chats",
-            "美国人口头约人聊天常说 Let's chat"
+            "'The chat' is everyday American speech for a messaging thread, especially a group thread: 'I'll post it in the chat.'",
+            "Work tools such as Slack, Teams and Zoom label their message panels 'chat', so 'send it in the chat' is common office English.",
+            "For personal phone messaging, 'text me' or 'message me' is more common than 'chat with me'.",
+            "Used equally in American and British English; 'have a chat' sounds slightly more British, while Americans also say 'talk' or 'catch up'."
           ]
         },
+        "terms": [
+          {
+            "term": "chat",
+            "chinese": "聊天",
+            "ipa": "/tʃæt/",
+            "originalMeaning": "To talk in a friendly, informal way, in person or by exchanging messages online; as a noun, such a conversation or the message thread in an app.",
+            "synonyms": [
+              "talk",
+              "message",
+              "catch up",
+              "visit"
+            ],
+            "antonyms": [
+              "keep quiet"
+            ],
+            "examples": [
+              "We chatted for an hour at the coffee shop and lost track of time.",
+              "Customer support has a live chat on the website if you don't want to call."
+            ],
+            "historicalEvolution": "Shortened in the 1400s–1500s from 'chatter', which imitates quick, light talk. The sense of exchanging typed messages online arose with internet 'chat rooms' in the 1980s–1990s and now covers messaging apps."
+          },
+          {
+            "term": "have a chat",
+            "chinese": "聊一聊；谈一谈",
+            "ipa": "/hæv ə ˈtʃæt/",
+            "originalMeaning": "To have a short, informal conversation; said by a boss or parent it can signal a serious talk ('We need to have a chat').",
+            "synonyms": [
+              "have a talk",
+              "catch up",
+              "touch base"
+            ],
+            "antonyms": [
+              "avoid each other"
+            ],
+            "examples": [
+              "Let's have a chat about your schedule before the semester starts.",
+              "My manager asked if we could have a quick chat after the meeting, and I got nervous."
+            ],
+            "historicalEvolution": "Built on the noun 'chat' with the light verb 'have', a pattern like 'have a talk' or 'have a look'. It is common on both sides of the Atlantic, slightly more frequent in British English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʃ æt",
-          "fastIpa": "tʃæt",
-          "notes": "只有一个音节；开头 ch 读 /tʃ/，像汉语『七』的声母但更爆破，结尾 t 要轻轻送气收住。"
+          "slowIpa": "/tʃæt/",
+          "fastIpa": "/tʃæʔ/",
+          "carefulSpeakerGuide": "One syllable: CHAT. Use the wide American 'a' of 'cat', with the jaw open, not the 'eh' of 'chet'. Finish with a clear but quiet t.",
+          "fastSpeechFeatures": [
+            "Final /t/ is often a glottal stop before a consonant: 'chat room' /ˈtʃæʔ rum/.",
+            "Between vowels it becomes a flap: 'chatting' /ˈtʃæɾɪŋ/, 'chat about it' /ˈtʃæɾ əˈbaʊɾ ɪt/."
+          ],
+          "intonationAndChunking": "In 'in the GROUP chat' stress falls on GROUP, the first part of the compound. As a verb: 'we CHATted for a BIT.'",
+          "keyDifference": "Open the mouth wider for /æ/ so 'chat' does not sound like 'chet', and don't add a vowel after the t ('chat-uh')."
         },
-        "usageNotes": "chat 既可作动词也可作名词：chat with someone 是和某人聊天，a group chat 是群聊窗口。注意美国人口头说 text me 往往比 chat 更具体指发短信或消息；chat 更泛指『聊』这个动作本身或 App 里的聊天界面。"
+        "grammar": {
+          "structure": "Verb (intransitive) and countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "chat",
+              "explanation": "Intransitive: 'chat with/to someone', 'chat about something'. Forms: chat, chats, chatted, chatting (double the t). Do not say 'chat someone'; use 'chat with someone' or 'message someone'. As a countable noun: 'a quick chat', 'the group chat', 'live chat'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends in their twenties laughing while chatting at a small café table, coffee cups between them, one leaning forward mid-sentence; medium shot at eye level, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tʃæʔ/"
       }
     },
     {
       "id": "03",
       "word": "message",
       "chinese": "消息",
-      "ipa": "ˈmɛsɪdʒ",
+      "ipa": "/ˈmɛsɪdʒ/",
       "image": "vocab/wechat-words/03.webp",
       "analysis": {
-        "sense": "A piece of information sent to someone, usually as a text in a messaging app; also the verb 'to send one'.",
-        "definition": "A short piece of written or recorded information that you send to or leave for a person, especially through a phone or an app.",
-        "forms": [
-          "messaged",
-          "messaging",
-          "messages"
-        ],
-        "wordFamily": [
-          {
-            "word": "messenger",
-            "pos": "noun",
-            "chinese": "信使；通讯软件"
-          },
-          {
-            "word": "messaging",
-            "pos": "noun",
-            "chinese": "即时通讯"
-          }
-        ],
-        "synonyms": [
-          "text",
-          "note"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "massage",
-          "passage"
-        ],
-        "examples": [
-          "Did you get my message about the meeting time?",
-          "Just message me when you land in Chicago."
-        ],
-        "history": "源自拉丁语 missus（被送出的东西），经古法语 message 进入英语，本义就是『被捎带传递的信息』；手机时代它从『口信』变成了聊天 App 里一条条消息的统称。",
-        "mnemonic": "message 里藏着派送的影子：被『送出去』的一句话，就是一条 message——送不到还会显示未送达。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Message' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，是消息类名词里最中性、最不会出错的一个；App 界面、邮件、日常对话里都用它。"
-        },
+        "translation": "消息；信息",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；苹果的短信 App 本身就叫 Messages，美式口语里 message 还可直接作动词表示『给某人发消息』。",
+          "explanation": "Yes — 'message' is the standard American word for a piece of communication sent through an app, and 'message' as a verb ('I'll message you') is now everyday American usage.",
           "evidence": [
-            "iPhone 自带短信 App 名为 Messages",
-            "美国人常说 Message me when you're free"
+            "Apps used in the US label threads and buttons 'Messages' and 'Message' (Apple Messages, Facebook Messenger, Instagram).",
+            "For SMS or iMessage specifically, Americans usually say 'text': 'I texted you.'",
+            "'DM' (direct message) is the common term for private messages on social media.",
+            "The verb use was once criticized but is now standard in American speech and writing."
           ]
         },
+        "terms": [
+          {
+            "term": "message",
+            "chinese": "消息",
+            "ipa": "/ˈmɛsɪdʒ/",
+            "originalMeaning": "A written, spoken or recorded piece of information sent to someone, today usually through a phone or app; as a verb, to send someone such a communication.",
+            "synonyms": [
+              "text",
+              "note",
+              "DM",
+              "communication"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got a message from my landlord saying the water will be off tomorrow morning.",
+              "Message me when you land so I know you got there safely."
+            ],
+            "historicalEvolution": "From Old French 'message', from Medieval Latin 'missaticum', based on Latin 'mittere' (to send). It entered English around 1300 for a communication carried by a messenger; the verb 'to message someone' became common with email and texting."
+          },
+          {
+            "term": "leave a message",
+            "chinese": "留言",
+            "ipa": "/ˈliv ə ˈmɛsɪdʒ/",
+            "originalMeaning": "To record a spoken message, or write a note, for someone who is not available to answer at the moment.",
+            "synonyms": [
+              "leave a voicemail",
+              "leave a note"
+            ],
+            "antonyms": [
+              "get through"
+            ],
+            "examples": [
+              "He didn't pick up, so I left a message asking him to call me back.",
+              "You've reached the front desk; please leave a message after the tone."
+            ],
+            "historicalEvolution": "Long used for notes left with a servant or receptionist, the phrase moved to answering machines in the 1970s–1980s and to voicemail, where it is part of the standard recorded greeting."
+          },
+          {
+            "term": "direct message",
+            "chinese": "私信",
+            "ipa": "/dəˌrɛkt ˈmɛsɪdʒ/",
+            "originalMeaning": "A private message sent to one person on a social media platform, as opposed to a public post; usually shortened to 'DM', which is also a verb.",
+            "synonyms": [
+              "DM",
+              "private message",
+              "PM"
+            ],
+            "antonyms": [
+              "public post",
+              "comment"
+            ],
+            "examples": [
+              "The bakery said to send a direct message to place a custom cake order.",
+              "Don't reply in the comments; just DM me the details."
+            ],
+            "historicalEvolution": "Named on Twitter in the late 2000s, where 'direct messages' were the private alternative to public tweets; the abbreviation 'DM' and the verb 'to DM' spread to Instagram and other platforms."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɛ sɪdʒ",
-          "fastIpa": "ˈmɛsɪdʒ",
-          "notes": "重音在第一音节；结尾 -age 读 /ɪdʒ/，别读成两个重音节。"
+          "slowIpa": "/ˈmɛs.ɪdʒ/",
+          "fastIpa": "/ˈmɛsɪdʒ/",
+          "carefulSpeakerGuide": "Two syllables: MESS-idge, stress on the first. The second syllable is a short weak 'ih' plus the 'j' sound, not 'age' as in 'page'.",
+          "fastSpeechFeatures": [
+            "The ending is a voiced /dʒ/; before a vowel it links: 'message it' /ˈmɛsɪdʒ ɪt/.",
+            "Plural adds a syllable: 'messages' /ˈmɛsɪdʒɪz/."
+          ],
+          "intonationAndChunking": "In 'I'll MESSage you' and 'leave a MESSage' the stress stays on MES. In 'text MESSage' the main stress usually goes on TEXT.",
+          "keyDifference": "Make the second syllable short and weak (/ɪdʒ/), not a full 'aige' like 'massage' or 'page'."
         },
-        "usageNotes": "message 是统称：文字、语音、图片消息都可叫 message。美国人日常更常把文字消息单叫 text（Send me a text）；message 作动词时直接说 Message me。注意别和 massage（按摩）混淆，两词只差一个字母、读音也不同。"
+        "grammar": {
+          "structure": "Countable noun and regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "message",
+              "explanation": "Countable: 'a message', 'two messages', 'a text message', 'a voice message'. Prepositions: 'a message from/for someone', 'a message about something'. As a verb: 'message someone', 'messaged', 'messaging'. Don't say 'send a message to me' when 'message me' or 'text me' is shorter."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man waiting at a bus stop smiles as he reads a new message on his phone, a backpack on his shoulder; medium close-up, soft overcast morning light with a blurred city street behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɛsɪdʒ/"
       }
     },
     {
       "id": "04",
       "word": "voice message",
       "chinese": "语音消息",
-      "ipa": "vɔɪs ˈmɛsɪdʒ",
+      "ipa": "/ˈvɔɪsˌmɛsɪdʒ/",
       "image": "vocab/wechat-words/04.webp",
       "analysis": {
-        "sense": "A short recorded audio clip you send to someone inside a chat instead of typing.",
-        "definition": "A recorded spoken message sent through a messaging app, which the other person can play back whenever they open the chat.",
-        "forms": [
-          "voice messages"
-        ],
-        "wordFamily": [
-          {
-            "word": "voice",
-            "pos": "noun",
-            "chinese": "声音；嗓音"
-          },
-          {
-            "word": "voicemail",
-            "pos": "noun",
-            "chinese": "语音信箱留言"
-          }
-        ],
-        "synonyms": [
-          "voice note",
-          "audio message"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "voicemail",
-          "voice call"
-        ],
-        "examples": [
-          "She sent me a voice message explaining how to get to her place.",
-          "I was in a meeting, so I listened to his voice messages later."
-        ],
-        "history": "由 voice（声音）加 message（消息）构成的透明复合词，随着 WhatsApp、微信等 App 在 2010 年代把『按住说话』做成标配功能而成为日常高频词，取代了打电话占线的旧留言方式。",
-        "mnemonic": "voice（声音）+ message（消息）：不用打字的消息、直接用声音发出去的，就是 voice message。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Voice Message' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "聊天 App 语境的日常说法，口语里也常缩减成 voice note；正式程度中性偏口语，任何聊天场景都自然。"
-        },
+        "translation": "语音消息",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国，WhatsApp 和 iMessage 里发的语音条都叫 voice message，iMessage 界面里也称 audio message，两者指的是同一样东西。",
+          "explanation": "Yes — 'voice message' is clear, natural American English for a recorded clip sent in a chat; Americans also say 'audio message' (Apple's term) and, from WhatsApp, 'voice note', while 'voicemail' is the message left after an unanswered call.",
           "evidence": [
-            "WhatsApp 帮助中心把语音条称为 voice messages",
-            "iMessage 里同类功能标注为 audio message"
+            "Apple's Messages app calls these 'audio messages'; Facebook Messenger and Instagram call them 'voice messages'.",
+            "'Voice note' is the usual term in British and WhatsApp-heavy communities and is spreading in the US.",
+            "Sending voice messages is less of a habit in the US than in China, where people send them constantly; many Americans text instead."
           ]
         },
+        "terms": [
+          {
+            "term": "voice message",
+            "chinese": "语音消息",
+            "ipa": "/ˈvɔɪs ˌmɛsɪdʒ/",
+            "originalMeaning": "A short audio recording of someone speaking, sent through a messaging app so the recipient can play it back when convenient.",
+            "synonyms": [
+              "audio message",
+              "voice note",
+              "voice memo"
+            ],
+            "antonyms": [
+              "text message"
+            ],
+            "examples": [
+              "My grandma sends voice messages because typing on her phone is too slow for her.",
+              "I can't listen to your voice message right now; I'm in a meeting."
+            ],
+            "historicalEvolution": "A compound of 'voice' and 'message'. It was used for recorded phone messages in the 1980s–1990s and became the name of the in-app audio clip after WeChat, WhatsApp and Messenger added the feature around 2011–2013."
+          },
+          {
+            "term": "voicemail",
+            "chinese": "语音信箱；语音留言",
+            "ipa": "/ˈvɔɪsˌmeɪl/",
+            "originalMeaning": "A system that records a caller's message when a phone call is not answered, or a message left in that system.",
+            "synonyms": [
+              "voice message",
+              "phone message"
+            ],
+            "antonyms": [
+              "live call"
+            ],
+            "examples": [
+              "The call went straight to voicemail, so her phone must be off.",
+              "I have six unheard voicemails, and most of them are probably spam."
+            ],
+            "historicalEvolution": "Coined around 1980 for electronic systems that store spoken messages, modeled on 'email'. In American speech it is the everyday word for a recorded phone message."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "vɔɪs ˈmɛ sɪdʒ",
-          "fastIpa": "vɔɪs ˈmɛsɪdʒ",
-          "notes": "重音落在 message 的第一音节；voice 的 oi 是双元音 /ɔɪ/，要滑满，别读成单音。"
+          "slowIpa": "/ˈvɔɪs ˌmɛs.ɪdʒ/",
+          "fastIpa": "/ˈvɔɪsˌmɛsɪdʒ/",
+          "carefulSpeakerGuide": "VOICE mess-idge: main stress on VOICE, lighter stress on MESS. Start 'voice' with a true v (upper teeth on lower lip), not a w. 'Voice' ends in s, not z.",
+          "fastSpeechFeatures": [
+            "The /s/ of 'voice' links smoothly into the /m/ of 'message' with no extra vowel.",
+            "The second syllable of 'message' reduces to /ɪdʒ/."
+          ],
+          "intonationAndChunking": "As a noun compound, stress the first word: 'a VOICE message', 'send me a VOICE message'. Contrast: 'not a TEXT, a VOICE message.'",
+          "keyDifference": "Bite the lower lip for /v/ so 'voice' does not become 'woice', and stress VOICE rather than giving both words equal weight."
         },
-        "usageNotes": "voice message 是在聊天窗口里发的语音条，对方上线后随时听；它和 voicemail（语音信箱）不同——voicemail 是电话没打通时留在运营商信箱里的留言。在美国用 iMessage 发语音时，对方界面上可能写 audio message，指的是同一种东西。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "voice message",
+              "explanation": "Noun + noun compound; the first noun classifies the second. Countable: 'a voice message', 'voice messages'. Verbs: 'send/leave/listen to/play a voice message'. Prepositions: 'a voice message from my mom'. The plural marks only the head noun: 'voice messages', never 'voices messages'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man walking down a city sidewalk holds his phone near his mouth, speaking into it to record a message, with earbuds in; medium shot from the front, bright afternoon light and blurred storefronts behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɔɪsˌmɛsɪdʒ/"
       }
     },
     {
       "id": "05",
       "word": "video call",
       "chinese": "视频通话",
-      "ipa": "ˈvɪdioʊ kɔl",
+      "ipa": "/ˈvɪdioʊˌkɔl/",
       "image": "vocab/wechat-words/05.webp",
       "analysis": {
-        "sense": "A phone-style call where you can see the other person on screen while you talk.",
-        "definition": "A call made through an app or a phone in which both people can see and hear each other in real time.",
-        "forms": [
-          "video calls",
-          "video-called"
-        ],
-        "wordFamily": [
-          {
-            "word": "video",
-            "pos": "noun",
-            "chinese": "视频"
-          },
-          {
-            "word": "call",
-            "pos": "verb",
-            "chinese": "打电话；呼叫"
-          }
-        ],
-        "synonyms": [
-          "video chat",
-          "FaceTime call"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "voice call",
-          "conference call"
-        ],
-        "examples": [
-          "We had a video call with Grandma on Sunday morning.",
-          "Let's do a quick video call so I can show you the apartment."
-        ],
-        "history": "由 video（视频，源自拉丁语 videre『看』）加 call（呼叫）构成；视频通话概念早在 20 世纪就存在，但直到智能手机和 FaceTime、微信视频在 2010 年代普及，video call 才成为日常词。",
-        "mnemonic": "video 是『看得见』，call 是『打电话』：能互相看得见的电话，就是 video call。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Video Call' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都通用，是视频通话的标准说法；工作场景里也完全自然，不需要换更正式的词。"
-        },
+        "translation": "视频通话",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国人还会直接用平台名转动词，如 FaceTime me 或 Zoom call，特指某个 App 的视频通话。",
+          "explanation": "Yes — 'video call' is the standard American term; Americans also name the app as a verb ('FaceTime me', 'Zoom'), and at work they often say 'video chat' or just 'call' or 'meeting'.",
           "evidence": [
-            "美国人日常说 Let's FaceTime tonight 指视频通话",
-            "Zoom 和 Teams 的界面里都用 video call 指视频通话"
+            "'FaceTime' is a common verb among iPhone users in the US: 'Let's FaceTime tonight.'",
+            "In offices, 'hop on a call' or 'a Zoom' usually means a video call by default.",
+            "'Video chat' is a common, slightly more casual synonym."
           ]
         },
+        "terms": [
+          {
+            "term": "video call",
+            "chinese": "视频通话",
+            "ipa": "/ˈvɪdioʊ ˌkɔl/",
+            "originalMeaning": "A call over the internet or a phone network in which the people can see each other on screen as well as hear each other in real time.",
+            "synonyms": [
+              "video chat",
+              "FaceTime",
+              "Zoom call"
+            ],
+            "antonyms": [
+              "voice call",
+              "audio call"
+            ],
+            "examples": [
+              "We do a video call every Sunday so the kids can see their grandparents.",
+              "The interview was a video call, so I only had to dress nicely from the waist up."
+            ],
+            "historicalEvolution": "A compound of 'video' (Latin 'I see') and 'call'. Video telephones were demonstrated as early as the 1960s, but the term became everyday only with Skype in the 2000s and spread widely during the 2020 pandemic."
+          },
+          {
+            "term": "hop on a video call",
+            "chinese": "开个视频会；视频聊一下",
+            "ipa": "/ˈhɑp ɑn ə ˈvɪdioʊ ˌkɔl/",
+            "originalMeaning": "To join a quick video call, usually for work; 'hop on' makes it sound short and informal. 'Jump on a call' means the same.",
+            "synonyms": [
+              "jump on a call",
+              "get on a Zoom",
+              "join a call"
+            ],
+            "antonyms": [
+              "hang up",
+              "drop off a call"
+            ],
+            "examples": [
+              "Can you hop on a video call for ten minutes so I can share my screen?",
+              "Everyone hopped on a video call to plan the surprise party."
+            ],
+            "historicalEvolution": "'Hop on' meaning 'get on quickly' is long used for vehicles ('hop on a bus'). American office speech extended it to calls and meetings in the 2010s, and it became very common during remote work."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɪ di oʊ kɔl",
-          "fastIpa": "ˈvɪdioʊ kɔl",
-          "notes": "重音在 video 的第一音节；video 的尾音是双元音 /oʊ/，别读成中文式的单音拖长。"
+          "slowIpa": "/ˈvɪd.i.oʊ ˌkɔl/",
+          "fastIpa": "/ˈvɪdioʊˌkɔl/",
+          "carefulSpeakerGuide": "VID-ee-oh call: main stress on VID. Start with a real v. 'Call' has the open 'aw' vowel (many Americans say 'cahl') and ends in a dark l with the tongue back.",
+          "fastSpeechFeatures": [
+            "The /d/ in 'video' stays a real d (it is not flapped like a t).",
+            "Final dark /l/ in 'call' sounds deep, almost like a short 'o' to Chinese ears; keep the tongue tip lightly touching."
+          ],
+          "intonationAndChunking": "Compound stress: 'a VIDeo call', 'jump on a VIDeo call'. Contrastive: 'not a PHONE call, a VIDeo call.'",
+          "keyDifference": "Say 'video' as VID-ee-oh with a short 'ih', not 'wee-dee-oh', and finish 'call' with a dark l instead of dropping it."
         },
-        "usageNotes": "video call 强调『通话』这一通实时连接；泛指视频聊天也可说 video chat。美国语境里一对一视频最常被直接叫 FaceTime，多人工作视频则多说 Zoom call / Teams call。注意它和 voice call 只差一个词：一个开摄像头、一个不开。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "video call",
+              "explanation": "Noun + noun compound: 'a video call', 'video calls'. Typical verbs: 'make/have/be on/join a video call'; 'video-call someone' (hyphenated verb) also occurs. Prepositions: 'on a video call with my team'. Use 'on', not 'in': 'I'm on a call.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman sitting at a kitchen table waves and smiles at a laptop screen during a video call, a mug beside her; medium shot from the side, warm morning sunlight through a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɪdioʊˌkɔl/"
       }
     },
     {
       "id": "06",
       "word": "voice call",
       "chinese": "语音通话",
-      "ipa": "vɔɪs kɔl",
+      "ipa": "/ˈvɔɪsˌkɔl/",
       "image": "vocab/wechat-words/06.webp",
       "analysis": {
-        "sense": "A call where you only hear each other, with no camera or picture — a plain audio call in an app.",
-        "definition": "A phone-style call made over the internet or a phone line in which you hear the other person's voice but cannot see them.",
-        "forms": [
-          "voice calls"
-        ],
-        "wordFamily": [
-          {
-            "word": "voice",
-            "pos": "noun",
-            "chinese": "声音；嗓音"
-          },
-          {
-            "word": "call",
-            "pos": "verb",
-            "chinese": "打电话；呼叫"
-          }
-        ],
-        "synonyms": [
-          "phone call",
-          "audio call"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "video call",
-          "voice message"
-        ],
-        "examples": [
-          "My data was almost gone, so we did a voice call instead of video.",
-          "He started a voice call in the group chat."
-        ],
-        "history": "由 voice（声音）加 call（呼叫）构成；这个说法是视频通话普及之后才需要被单独命名的——以前打电话默认只有声音，有了 video call 做对照，纯声音通话才固定叫 voice call。",
-        "mnemonic": "voice（只有声音）+ call（通话）：看不见人、只听声的通话，就是 voice call。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Voice Call' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "App 界面和日常口语里都通用，多出现在需要和 video call 区分的语境；不区分时美国人直接说 call 就够了。"
-        },
+        "translation": "语音通话",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；WhatsApp 等 App 的英文界面里，语音通话按钮标注的正是 Voice call，与视频通话并列。",
+          "explanation": "Yes — but 'voice call' is mostly app and telecom wording; in conversation Americans just say 'call' or 'phone call', and 'audio call' when they need to contrast it with video.",
           "evidence": [
-            "WhatsApp 通话界面把纯语音通话标注为 voice call",
-            "美国人区分时常说 just a voice call, no video"
+            "App buttons and phone plans say 'voice call' or 'audio call'; people rarely say 'voice call' out loud.",
+            "In speech a plain 'call' means a voice call unless video is mentioned: 'I'll call you later.'",
+            "At work, 'audio only' or 'camera off' describes a call without video."
           ]
         },
+        "terms": [
+          {
+            "term": "voice call",
+            "chinese": "语音通话",
+            "ipa": "/ˈvɔɪs ˌkɔl/",
+            "originalMeaning": "A call in which the people hear each other's voices but do not see each other, made over a phone network or the internet; mainly a technical or app term.",
+            "synonyms": [
+              "phone call",
+              "audio call",
+              "call"
+            ],
+            "antonyms": [
+              "video call"
+            ],
+            "examples": [
+              "The app lets you start a voice call if your connection is too weak for video.",
+              "Our phone plan includes unlimited voice calls but only five gigabytes of data."
+            ],
+            "historicalEvolution": "A compound of 'voice' and 'call' used by telecom companies to separate ordinary calls from data and text services; messaging apps adopted it once they added calling features in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "vɔɪs kɔl",
-          "fastIpa": "vɔɪs kɔl",
-          "notes": "两个词各读一个重拍；voice 的 oi 双元音要滑到位，call 的 a 读 /ɔ/，嘴巴张圆。"
+          "slowIpa": "/ˈvɔɪs ˌkɔl/",
+          "fastIpa": "/ˈvɔɪsˌkɔl/",
+          "carefulSpeakerGuide": "VOICE call: main stress on VOICE. Start with a true v, end 'voice' with s, and finish 'call' with a dark l.",
+          "fastSpeechFeatures": [
+            "The /s/ and /k/ meet without a vowel between them: /ˈvɔɪsˌkɔl/.",
+            "Dark /l/ at the end of 'call', made with the back of the tongue raised."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: 'a VOICE call'. In contrast: 'a VOICE call, not a VIDeo call.'",
+          "keyDifference": "Keep the /s/ and /k/ together ('voice-call', not 'voi-suh-call') and make the /v/ with the lip."
         },
-        "usageNotes": "只有在需要和 video call 对比时才特意说 voice call；日常美国人打网络语音电话通常就说 call 或 give me a call。注意它和 voice message 的区别：voice call 是实时通话，voice message 是录好发过去的语音条。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "voice call",
+              "explanation": "Noun + noun compound: 'a voice call', 'voice calls'. Verbs: 'make/start/receive a voice call'. In everyday speech the modifier is usually dropped: 'I'm on a call.' Use 'call someone', not 'voice call someone'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man standing by a window holds a phone to his ear and talks, the screen dark against his cheek, looking outside; medium shot from the side, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɔɪsˌkɔl/"
       }
     },
     {
       "id": "07",
       "word": "emoji",
       "chinese": "表情符号",
-      "ipa": "ɪˈmoʊdʒi",
+      "ipa": "/ɪˈmoʊdʒi/",
       "image": "vocab/wechat-words/07.webp",
       "analysis": {
-        "sense": "A small digital picture or face used in messages to show a feeling or an idea.",
-        "definition": "One of the small images, faces, or symbols built into phones and apps that people add to messages to express emotions or things.",
-        "forms": [
-          "emojis",
-          "emoji"
-        ],
-        "wordFamily": [
-          {
-            "word": "emoticon",
-            "pos": "noun",
-            "chinese": "颜文字；旧式表情符号"
-          }
-        ],
-        "synonyms": [
-          "smiley"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "emoticon",
-          "sticker"
-        ],
-        "examples": [
-          "She ended the text with a laughing emoji.",
-          "Which emoji should I use for good luck?"
-        ],
-        "history": "来自日语『絵文字』（e 是画，moji 是字），1990 年代末由日本运营商推出；在智能手机时代传遍全球，2010 年被收进 Unicode 标准，成了全世界聊天时的共同语言，英语里直接借用了这个日语词。",
-        "mnemonic": "emoji 是日语『画文字』的音译：用小图画当文字用——记住它和 emotion（情绪）只是长得像，并不同源。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Emoji' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语和网络聊天的高频词，任何非正式场合都自然；正式写作里一般只在讨论这个现象本身时才提它。"
-        },
+        "translation": "表情符号；emoji",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英乃至全球通用，是智能手机时代的标准词；美国人单复数都常用 emoji，写作 emojis 也被广泛接受。",
+          "explanation": "Yes — 'emoji' is the everyday American word for the small pictures in messages; the plural is usually 'emojis' in speech, though 'emoji' as a plural is also correct.",
           "evidence": [
-            "美国手机键盘里这一栏就叫 Emoji",
-            "牛津词典 2015 年把一个 emoji 选为年度词"
+            "Used constantly in American speech and media: 'the skull emoji', 'a heart emoji'.",
+            "Americans name emojis by what they show ('the crying-laughing emoji', 'the eye-roll emoji').",
+            "'Emoticon' refers to older typed faces like :) and now sounds dated."
           ]
         },
+        "terms": [
+          {
+            "term": "emoji",
+            "chinese": "表情符号",
+            "ipa": "/ɪˈmoʊdʒi/",
+            "originalMeaning": "A small standardized digital image, such as a face, object or symbol, inserted into text messages and posts to show emotion or stand for an idea.",
+            "synonyms": [
+              "emoticon",
+              "smiley",
+              "icon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He answered my long message with just a thumbs-up emoji.",
+              "The skull emoji means 'I'm dying of laughter,' not that someone is in danger."
+            ],
+            "historicalEvolution": "Borrowed from Japanese, from 'e' (picture) and 'moji' (written character); it is not related to English 'emotion'. Emoji appeared on Japanese phones in the late 1990s and spread worldwide after Apple added them to the iPhone in 2011."
+          },
+          {
+            "term": "thumbs-up emoji",
+            "chinese": "点赞表情；大拇指表情",
+            "ipa": "/ˌθʌmz ˈʌp ɪˌmoʊdʒi/",
+            "originalMeaning": "The emoji showing a raised thumb, used to mean 'OK' or 'got it'; younger Americans often read it as curt or passive-aggressive.",
+            "synonyms": [
+              "like",
+              "OK"
+            ],
+            "antonyms": [
+              "thumbs-down emoji"
+            ],
+            "examples": [
+              "My boss replies to everything with a thumbs-up emoji, and I can never tell if she's annoyed.",
+              "Just send a thumbs-up emoji so I know you saw the message."
+            ],
+            "historicalEvolution": "From the gesture 'thumbs up', recorded in English since the early 1900s as a sign of approval. Its emoji form was standardized in 2010, and debates about its tone became a common topic in American media in the 2020s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈmoʊ dʒi",
-          "fastIpa": "ɪˈmoʊdʒi",
-          "notes": "重音在第二音节；中间 mo 读双元音 /moʊ/，结尾 ji 读 /dʒi/，别读成三段平读。"
+          "slowIpa": "/ɪ.ˈmoʊ.dʒi/",
+          "fastIpa": "/ɪˈmoʊdʒi/",
+          "carefulSpeakerGuide": "Three syllables: ih-MOH-jee, stress on the middle. The first vowel is a short weak 'ih', the middle is the glide 'oh', and the 'j' is the sound in 'jeep'.",
+          "fastSpeechFeatures": [
+            "The first syllable is very short; it can sound like /əˈmoʊdʒi/.",
+            "Plural 'emojis' ends in /z/: /ɪˈmoʊdʒiz/."
+          ],
+          "intonationAndChunking": "In 'the HEART emoji' or 'the SKULL emoji' the stress usually falls on the describing word, with 'emoji' lower.",
+          "keyDifference": "Stress the middle syllable (ih-MOH-jee), not the first ('EE-mo-jee'), and use the full 'oh' glide."
         },
-        "usageNotes": "海报 gloss 写『表情』，本卡订正为更准确的『表情符号』：emoji 特指键盘里那套标准化小图标（笑脸、点赞等）。它和 emoticon 不同——emoticon 是用标点拼出来的颜文字；也和 sticker 不同——sticker 是 App 里更大、更花哨的贴图。复数说 a few emojis 最稳妥。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "emoji",
+              "explanation": "Countable: 'an emoji', 'two emojis' (or 'two emoji'). Use 'an', because it begins with a vowel sound. Typical patterns: 'send/use/react with an emoji', 'the ___ emoji'. Adjective: 'emoji-filled'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenage girl lying on her bed grins while tapping out a playful reply on her phone, her expression suggesting she is choosing a funny reaction; close-up shot from above, soft afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪˈmoʊdʒi/"
       }
     },
     {
       "id": "08",
       "word": "sticker",
       "chinese": "贴纸",
-      "ipa": "ˈstɪkɚ",
+      "ipa": "/ˈstɪkɚ/",
       "image": "vocab/wechat-words/08.webp",
       "analysis": {
-        "sense": "In chat apps, a big, playful picture you send like an oversized emoji; in daily life, a small sticky label or picture.",
-        "definition": "A small picture with glue on the back that you stick onto something; in messaging apps, a large illustrated image sent in a chat like a jumbo emoji.",
-        "forms": [
-          "stickers"
-        ],
-        "wordFamily": [
-          {
-            "word": "stick",
-            "pos": "verb",
-            "chinese": "粘贴；粘住"
-          },
-          {
-            "word": "sticky",
-            "pos": "adjective",
-            "chinese": "黏的；粘性的"
-          }
-        ],
-        "synonyms": [
-          "label",
-          "decal"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "emoji",
-          "stamp"
-        ],
-        "examples": [
-          "My little cousin sends me cat stickers all day long.",
-          "There's a parking sticker on the windshield."
-        ],
-        "history": "由动词 stick（粘）加 -er 构成，本义是『能粘上去的东西』；实物贴纸在 19 世纪随印刷标签普及，到了聊天 App 时代，这个词又被借去指聊天里的大号贴图——先有『粘』，才有『贴』。",
-        "mnemonic": "stick 是『粘』，加 -er 变名词：能粘上去的那张小图就是 sticker，聊天贴图也是『贴』进对话框的图。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sticker' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，实物和聊天语境都常用；语气轻松随意，正式文本里指实物时可用 label。"
-        },
+        "translation": "表情贴图；贴纸",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人用 iMessage 时，聊天里的大号贴图也叫 stickers，实物贴纸的叫法两地一致。",
+          "explanation": "Yes — 'sticker' is the standard term in American English both for a sticky paper label and for the large illustrated images in chat apps, though Americans send GIFs and memes more often than stickers.",
           "evidence": [
-            "iMessage 界面里贴图功能就叫 Stickers",
-            "美国人给车贴的年检贴常说 registration sticker"
+            "Facebook Messenger, WhatsApp, Telegram and iMessage all call these images 'stickers' in their US versions.",
+            "In everyday American life the paper sense dominates: bumper stickers, price stickers, 'I Voted' stickers.",
+            "What Chinese users call a meme sticker is usually a 'reaction GIF' or 'meme' in American messaging."
           ]
         },
+        "terms": [
+          {
+            "term": "sticker",
+            "chinese": "贴纸；表情贴图",
+            "ipa": "/ˈstɪkɚ/",
+            "originalMeaning": "In messaging apps, a large illustrated image or animation sent on its own in a chat to express a reaction; originally a piece of paper or plastic with adhesive on the back.",
+            "synonyms": [
+              "GIF",
+              "decal",
+              "label"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My cousin replies to every message with a cartoon cat sticker.",
+              "The kids covered their water bottles with stickers from the national parks."
+            ],
+            "historicalEvolution": "From the verb 'stick' plus '-er'. It meant a person or thing that sticks from the 1500s, and an adhesive label from the late 1800s. Chat apps such as LINE in Japan popularized digital stickers in the early 2010s."
+          },
+          {
+            "term": "sticker shock",
+            "chinese": "价格震惊；看到价格吓一跳",
+            "ipa": "/ˈstɪkɚ ˌʃɑk/",
+            "originalMeaning": "The surprise or dismay you feel when you see that something costs much more than you expected. An American idiom.",
+            "synonyms": [
+              "price shock"
+            ],
+            "antonyms": [
+              "pleasant surprise"
+            ],
+            "examples": [
+              "Parents get sticker shock when they see what college tuition costs today.",
+              "We had sticker shock at the grocery store after egg prices doubled."
+            ],
+            "historicalEvolution": "American, from the 1970s, when buyers reacted to the high prices on the window stickers that federal law required on new cars. It soon spread to any unexpectedly high price."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstɪ kɚ",
-          "fastIpa": "ˈstɪkɚ",
-          "notes": "重音在第一音节；结尾 -er 美式读儿化音 /ɚ/，舌尖微微上卷。"
+          "slowIpa": "/ˈstɪk.ɚ/",
+          "fastIpa": "/ˈstɪkɚ/",
+          "carefulSpeakerGuide": "Two syllables: STICK-er, stress on the first. Keep the 's' and 't' together at the start with no vowel between, use a short 'ih', and end with the American r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The /t/ after /s/ is unaspirated, so it sounds closer to a soft 'd': /ˈstɪkɚ/.",
+            "The final syllable is r-colored /ɚ/, not 'uh'."
+          ],
+          "intonationAndChunking": "In compounds the first word takes stress: 'a BUMPer sticker', 'STICKer shock'.",
+          "keyDifference": "Don't insert a vowel in 'st' ('suh-ticker'), and finish with an American /ɚ/ rather than 'ah'."
         },
-        "usageNotes": "海报 gloss『贴纸』是字面义没错，但在微信语境里 sticker 指的是聊天中发送的大号表情贴图，比 emoji 更大、更有设计感，美国 iMessage 里同样叫 stickers。日常生活中 sticker 还指各种实物贴纸：车窗上的年检贴、笔记本上的装饰贴都是它。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sticker",
+              "explanation": "Countable: 'a sticker', 'stickers'. Verbs: 'send a sticker', 'put a sticker on something', 'peel off a sticker'. Prepositions: 'a sticker on the laptop', 'a sticker of a cat'. Related verb: 'stick' (stuck, stuck)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman on a subway seat smiles at her phone as she sends a reaction in a chat, while her laptop bag beside her is covered with colorful stickers; medium close-up, cool fluorescent train lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈstɪkɚ/"
       }
     },
     {
       "id": "09",
       "word": "red packet",
       "chinese": "红包",
-      "ipa": "rɛd ˈpækɪt",
+      "ipa": "/ˌrɛˈpækɪt/",
       "image": "vocab/wechat-words/09.webp",
       "analysis": {
-        "sense": "Money given as a gift in a red envelope for Lunar New Year or celebrations; also the digital version in payment apps.",
-        "definition": "A gift of money placed in a red envelope and given at Lunar New Year, weddings, and other celebrations; in apps like WeChat, the digital version of the same gift.",
-        "forms": [
-          "red packets"
-        ],
-        "wordFamily": [
-          {
-            "word": "packet",
-            "pos": "noun",
-            "chinese": "小包；小袋"
-          },
-          {
-            "word": "envelope",
-            "pos": "noun",
-            "chinese": "信封"
-          }
-        ],
-        "synonyms": [
-          "red envelope",
-          "lucky money"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "red envelope",
-          "hongbao"
-        ],
-        "examples": [
-          "Kids get red packets from their grandparents on Lunar New Year.",
-          "He sent a red packet to the group chat for good luck."
-        ],
-        "history": "这是对中文『红包』的直译：红色在中国文化里象征吉祥避邪，把压岁钱装进红封里送人的习俗由来已久；英语世界报道这一习俗时固定用 red packet 或 red envelope，微信 2014 年推出电子红包后，这个词又多了数字版的新义。",
-        "mnemonic": "red（红色）+ packet（小包）：装着钱的红色小包——画面本身就是红包，不需要翻译腔去背。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Red Packet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "谈论中国节日习俗时的标准说法，新闻报道和日常对话都用；语气中性，不带俚语色彩。"
-        },
+        "translation": "红包",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "这是英语世界谈论华人习俗时的共有说法，并非英式专有词；但要注意，美国媒体和美国人日常更常说 red envelope，指实物红封时尤其如此，red packet 在涉及微信电子红包的报道里更常见。",
+          "status": "not_american",
+          "explanation": "No — Americans say 'red envelope' for this gift of money; 'red packet' is the usual term in Singapore, Malaysia, Hong Kong and British English, and is understood but sounds foreign in the US.",
           "evidence": [
-            "美国媒体报道春节时常用 red envelopes 指红包",
-            "英文报道微信抢红包时普遍写作 red packets"
+            "American news coverage of Lunar New Year writes 'red envelopes', often adding 'hongbao' or 'lai see'.",
+            "US stores sell 'red envelopes' for Lunar New Year, not 'red packets'.",
+            "For the app feature, Chinese Americans usually just say 'a red envelope on WeChat' or 'a hongbao'."
           ]
         },
+        "terms": [
+          {
+            "term": "red packet",
+            "chinese": "红包",
+            "ipa": "/ˌrɛd ˈpækɪt/",
+            "originalMeaning": "A red envelope containing money, given as a gift at Lunar New Year, weddings and other celebrations; also the digital version sent in payment apps. Mainly Southeast Asian and British usage.",
+            "synonyms": [
+              "red envelope",
+              "hongbao",
+              "lucky money"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The office in Singapore hands out red packets to staff before the holiday.",
+              "She sent a red packet to the family group chat right at midnight."
+            ],
+            "historicalEvolution": "A literal translation of Chinese terms for the gift. In British and Commonwealth English 'packet' can mean a small envelope or a sum of money, so 'red packet' became standard in those varieties, while American English chose 'envelope'."
+          },
+          {
+            "term": "red envelope",
+            "chinese": "红包",
+            "ipa": "/ˌrɛd ˈɛnvəˌloʊp/",
+            "originalMeaning": "The usual American term for a red envelope of money given at Lunar New Year and other celebrations, or its digital version in apps.",
+            "synonyms": [
+              "hongbao",
+              "lucky money",
+              "red packet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids lined up to bow to their grandparents and get red envelopes.",
+              "My aunt sent me a red envelope on WeChat for my birthday."
+            ],
+            "historicalEvolution": "A direct translation of the Chinese custom into American English; 'envelope' is the normal American word for a paper sleeve that holds cash or letters, so the phrase became the standard US term."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɛd ˈpæk ɪt",
-          "fastIpa": "rɛd ˈpækɪt",
-          "notes": "重音在 packet 的第一音节；red 的尾音 d 和 packet 连读时可轻轻连上，别把两个词读成完全断开的两截。"
+          "slowIpa": "/ˌrɛd ˈpæk.ɪt/",
+          "fastIpa": "/ˌrɛˈpækɪt/",
+          "carefulSpeakerGuide": "red PACK-it: main stress on PACK. Use the wide 'a' of 'cat' in 'pack', a weak 'ih' in the second syllable, and a quiet final t.",
+          "fastSpeechFeatures": [
+            "The /d/ of 'red' is often unreleased before /p/: /ˌrɛd̚ ˈpækɪt/.",
+            "Final /t/ is often a glottal stop: /ˈpækɪʔ/."
+          ],
+          "intonationAndChunking": "Adjective + noun pattern: stress the noun, 'a red PACKet', 'a red ENvelope'.",
+          "keyDifference": "In the US, swap the phrase itself: say 'red envelope', stressing EN."
         },
-        "usageNotes": "给美国人解释红包时，最稳妥的说法是 red envelope（实物）或解释成 a red packet of lucky money；说微信里发红包、抢红包时用 red packet 对方更容易对上新闻里的说法。直译的 hongbao 也开始出现在英文报道里，但日常对话里还不通用，别默认对方懂。"
+        "grammar": {
+          "structure": "Countable noun phrase (adjective + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "red packet",
+              "explanation": "Countable: 'a red packet', 'red packets'. Verbs: 'give/send/receive/grab a red packet'. Prepositions: 'a red packet from my uncle', 'money in a red packet'. In the US, use 'red envelope' in all the same patterns."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a family Lunar New Year gathering, a smiling grandmother hands a plain red envelope to a young child with both hands, other relatives and a festive dinner table behind them; medium shot, warm indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌrɛˈpækɪt/"
       }
     },
     {
       "id": "10",
       "word": "transfer",
       "chinese": "转账",
-      "ipa": "trænsˈfɝ",
+      "ipa": "/trænsˈfɝ/",
       "image": "vocab/wechat-words/10.webp",
       "analysis": {
-        "sense": "To move money from one account to another; in scam warnings, often the irreversible payment victims are tricked into making.",
-        "definition": "As a verb, to move money, property, or a person from one place or account to another; as a noun, the act of moving it — bank transfers are a favorite target of scammers because they are hard to reverse.",
-        "forms": [
-          "transfers",
-          "transferred",
-          "transferring"
-        ],
-        "wordFamily": [
-          {
-            "word": "wire transfer",
-            "pos": "noun phrase",
-            "chinese": "电汇"
-          },
-          {
-            "word": "transferable",
-            "pos": "adjective",
-            "chinese": "可转让的、可转移的"
-          }
-        ],
-        "synonyms": [
-          "send",
-          "move",
-          "wire"
-        ],
-        "antonyms": [
-          "receive",
-          "keep"
-        ],
-        "confusables": [
-          "transplant",
-          "translate"
-        ],
-        "examples": [
-          "The scammer told her to transfer the money to a 'safe account' — there is no such thing.",
-          "I transferred $200 to my brother through my banking app."
-        ],
-        "history": "源自拉丁语 transferre（搬过去），trans-（跨越）加 ferre（携带）；银行语境里 transfer 是最基础的动词，美国防骗宣传反复强调：一旦 transfer 到骗子账户，钱几乎追不回来。",
-        "mnemonic": "trans- 是『跨过去』，fer 是『搬』：transfer 就是把钱搬过一道边界——搬给骗子就搬不回来了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'transfer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "银行和日常 App 操作的基础词，Zelle、Venmo 等美国支付场景里天天见。"
-        },
+        "translation": "转账",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用银行词，美国银行 App 里的 Transfer 是核心功能键。",
+          "explanation": "Yes — 'transfer' is the normal American word for moving money between accounts, though for paying a friend Americans usually name the app ('Venmo me', 'I'll Zelle you') rather than say 'transfer'.",
           "evidence": [
-            "美国银行 App 的 Transfer Money 功能",
-            "防骗口号 never transfer money to a stranger"
+            "US banks label the feature 'Transfers' and offer 'bank transfers' and 'wire transfers'.",
+            "Between friends, 'Venmo me the twenty' or 'send it on Zelle' is far more common than 'transfer me'.",
+            "Scam warnings from US banks tell customers never to transfer money to someone claiming to be the bank."
           ]
         },
+        "terms": [
+          {
+            "term": "transfer",
+            "chinese": "转账",
+            "ipa": "/trænsˈfɝ/ (verb); /ˈtrænsfɚ/ (noun)",
+            "originalMeaning": "To move money from one account to another, electronically or through a bank; as a noun, a single movement of money like this.",
+            "synonyms": [
+              "send",
+              "wire",
+              "move",
+              "pay"
+            ],
+            "antonyms": [
+              "withdraw",
+              "receive"
+            ],
+            "examples": [
+              "I transferred five hundred dollars from checking to savings.",
+              "The transfer should show up in your account within two business days."
+            ],
+            "historicalEvolution": "From Latin 'transferre', from 'trans-' (across) and 'ferre' (to carry), entering English in the 1300s for moving people or property. The banking sense of moving funds is recorded from the 1600s and is now its most common everyday use."
+          },
+          {
+            "term": "wire transfer",
+            "chinese": "电汇",
+            "ipa": "/ˈwaɪɚ ˌtrænsfɚ/",
+            "originalMeaning": "An electronic transfer of money from one bank to another, usually fast and hard to reverse; often used for large payments and targeted by scammers.",
+            "synonyms": [
+              "bank transfer",
+              "wire"
+            ],
+            "antonyms": [
+              "check payment"
+            ],
+            "examples": [
+              "The title company asked for the down payment by wire transfer.",
+              "Never send a wire transfer to someone who contacts you out of the blue."
+            ],
+            "historicalEvolution": "From 'wire' meaning the telegraph: from the 1870s banks sent money orders by telegraph. The name stayed after the systems became fully electronic."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "træns ˈfɝ",
-          "fastIpa": "trænsˈfɝ",
-          "notes": "动词重音在第二音节 -fer；名词 transfer 重音移到第一音节 /ˈtrænsfɝ/，注意区分。"
+          "slowIpa": "/træns.ˈfɝ/",
+          "fastIpa": "/trænsˈfɝ/",
+          "carefulSpeakerGuide": "The verb is trans-FER, stress on the second syllable; the noun is TRANS-fer, stress on the first. Use the wide 'a' of 'cat' in 'trans' and the r-colored vowel of 'fur'.",
+          "fastSpeechFeatures": [
+            "Stress-shifted noun: 'a bank TRANSfer' /ˈbæŋk ˌtrænsfɚ/ versus verb 'trans-FER the money'.",
+            "Past tense doubles the r and keeps verb stress: 'transferred' /trænsˈfɝd/."
+          ],
+          "intonationAndChunking": "Verb: 'I'll trans-FER it toNIGHT.' Noun: 'the TRANSfer went THROUGH.' In 'WIRE transfer' the first word takes the main stress.",
+          "keyDifference": "Change the stress with the part of speech: verb on the second syllable, noun on the first."
         },
-        "usageNotes": "转账在美国分场景：银行间电汇是 wire transfer，App 里点给朋友是 send / pay，transfer 更正式、偏账户间移动。骗子最爱让你 wire / transfer，因为不可撤销。"
+        "grammar": {
+          "structure": "Regular verb (transitive) and countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "transfer",
+              "explanation": "Transitive: 'transfer money (from A) to B'. Forms: transfer, transfers, transferred, transferring (double the r because the verb is stressed on the final syllable). As a countable noun: 'a transfer', 'make a transfer'. Say 'transfer money to me', not 'transfer me money' in careful usage, though both occur."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a kitchen counter carefully confirms a payment on her banking app, a debit card in her other hand and a cup of coffee nearby; close-up over-the-shoulder shot with the screen blurred, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/trænsˈfɝ/"
       }
     },
     {
       "id": "11",
       "word": "wallet",
       "chinese": "钱包",
-      "ipa": "ˈwɑlɪt",
+      "ipa": "/ˈwɑlɪʔ/",
       "image": "vocab/wechat-words/11.webp",
       "analysis": {
-        "sense": "A small flat case for carrying cash and cards; also the digital wallet in a phone or payment app.",
-        "definition": "A small folding case used for keeping money and cards in a pocket or bag; by extension, the digital wallet feature in a phone or an app that holds payment methods and balances.",
-        "forms": [
-          "wallets"
-        ],
-        "wordFamily": [
-          {
-            "word": "billfold",
-            "pos": "noun",
-            "chinese": "皮夹子；对折钱包"
-          }
-        ],
-        "synonyms": [
-          "billfold",
-          "purse"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "purse",
-          "valet"
-        ],
-        "examples": [
-          "I left my wallet in the car again.",
-          "The money from the sale went straight into my Apple Wallet."
-        ],
-        "history": "源自中古英语 walet，本指旅行时装给养的行囊袋，后来缩小成随身装钱的小皮夹；智能手机时代，Apple Wallet 等产品又把这个词搬进了手机，指代装卡和余额的数字钱包。",
-        "mnemonic": "wallet 的画面是『随身的小袋子』：从古代行囊到皮夹子再到手机里的 Apple Wallet，装的始终是你随身的钱和卡。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Wallet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常口语和书面都通用的基础词，没有语域风险；数字钱包语境里同样直接用 wallet。"
-        },
+        "translation": "钱包；电子钱包",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式英语里 wallet 指男士对折皮夹和数字钱包，美国还有个近义美式词 billfold 专指对折皮夹。",
+          "explanation": "Yes — 'wallet' is the standard American word for a small folding case for cash and cards, and 'digital wallet' or 'mobile wallet' for the phone feature; note that an American 'purse' is a handbag, not a wallet.",
           "evidence": [
-            "苹果的数字钱包产品名就是 Apple Wallet",
-            "美国人出门常说 phone, keys, wallet 作随身三件套"
+            "Apple and Google name their phone payment apps 'Wallet', and Americans say 'add it to my wallet'.",
+            "In American English 'purse' means a woman's handbag; in British English a 'purse' is a small wallet for coins.",
+            "'Billfold' is an older American synonym and now sounds dated."
           ]
         },
+        "terms": [
+          {
+            "term": "wallet",
+            "chinese": "钱包",
+            "ipa": "/ˈwɑlɪt/",
+            "originalMeaning": "A small flat folding case for carrying paper money, cards and ID in a pocket or bag; by extension, the part of a phone or app that stores payment cards and a balance.",
+            "synonyms": [
+              "billfold",
+              "card holder",
+              "digital wallet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I left my wallet in the car, so can you cover lunch?",
+              "You can pay with your phone if your card is saved in the wallet app."
+            ],
+            "historicalEvolution": "First recorded in late Middle English for a bag or knapsack for provisions, of uncertain origin. The sense of a pocket case for paper money developed in the 1800s, and the digital sense followed with phone payments in the 2010s."
+          },
+          {
+            "term": "digital wallet",
+            "chinese": "电子钱包",
+            "ipa": "/ˌdɪdʒɪɾl̩ ˈwɑlɪt/",
+            "originalMeaning": "An app or phone feature that stores payment cards, passes or money so you can pay by phone instead of with a physical card.",
+            "synonyms": [
+              "mobile wallet",
+              "e-wallet"
+            ],
+            "antonyms": [
+              "physical wallet"
+            ],
+            "examples": [
+              "More and more stores take digital wallets, so I rarely carry cards anymore.",
+              "Add your boarding pass to your digital wallet so it's ready at the gate."
+            ],
+            "historicalEvolution": "A 1990s technology term that went mainstream after Apple Pay and Google Wallet launched in the mid-2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɑ lɪt",
-          "fastIpa": "ˈwɑlɪt",
-          "notes": "重音在第一音节；wa 美式读 /wɑ/，嘴巴张开，别读成中文式的『沃』。"
+          "slowIpa": "/ˈwɑl.ɪt/",
+          "fastIpa": "/ˈwɑlɪʔ/",
+          "carefulSpeakerGuide": "Two syllables: WAH-lit, stress on the first. Start with w (rounded lips, not v), use the open American 'ah', and keep the second syllable a short 'ih'.",
+          "fastSpeechFeatures": [
+            "Final /t/ is often a glottal stop: 'my wallet' /maɪ ˈwɑlɪʔ/.",
+            "Before a vowel it flaps: 'wallet and keys' /ˈwɑlɪɾ ən ˈkiz/."
+          ],
+          "intonationAndChunking": "In 'I LOST my WALLet' both content words get stress, with the fall on WAL. In 'DIGital WALLet' the main stress is on WAL.",
+          "keyDifference": "Use the open 'ah' sound (/ɑ/), not the 'oh' of 'whole' or the 'aw' of British 'wallet'."
         },
-        "usageNotes": "在美国，wallet 是男士皮夹的默认词，女士常用的手包叫 purse，别混用。微信钱包这类 App 内钱包，英文直接说 wallet 或 digital wallet 即可；美国对应产品是 Apple Wallet / Google Wallet，装的是卡和凭证，余额转账更多走 Venmo、Zelle 这类独立 App。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "wallet",
+              "explanation": "Countable: 'a wallet', 'wallets'. Prepositions: 'money in my wallet', 'take a card out of your wallet'. Collocations: 'lose/leave/find your wallet', 'a leather wallet'. Figurative: 'vote with your wallet' means choose what to buy as a statement."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a café checkout counter, a man pulls a brown leather wallet from his jacket pocket while the woman behind him pays by holding her phone near the card reader; medium shot, warm indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɑlɪʔ/"
       }
     },
     {
       "id": "12",
       "word": "QR code",
       "chinese": "二维码",
-      "ipa": "kju ˈɑr koʊd",
+      "ipa": "/ˌkjuˈɑrˌkoʊd/",
       "image": "vocab/wechat-words/12.webp",
       "analysis": {
-        "sense": "A square black-and-white pattern that a phone camera scans to open a link, pay, or add a contact.",
-        "definition": "A machine-readable square code made of black and white blocks that stores information such as a web link or payment ID and is read by scanning it with a phone camera.",
-        "forms": [
-          "QR codes"
-        ],
-        "wordFamily": [
-          {
-            "word": "barcode",
-            "pos": "noun",
-            "chinese": "条形码"
-          },
-          {
-            "word": "scan",
-            "pos": "verb",
-            "chinese": "扫描；扫一扫"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "barcode",
-          "zip code"
-        ],
-        "examples": [
-          "Just scan the QR code on the table to see the menu.",
-          "She paid by showing her QR code at the register."
-        ],
-        "history": "QR 是 Quick Response（快速响应）的缩写，1994 年由日本电装公司为追踪汽车零件发明；智能手机普及后它从工厂走进餐厅菜单、移动支付和加好友场景，QR code 成了全世界通用的叫法。",
-        "mnemonic": "QR = Quick Response（快速反应）：手机一扫立刻有反应——『快反码』就是它的发明本意，顺带就记住了全称。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'QR Code' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "科技与日常场景的标准词，口语书面都通用；点餐、支付、加好友的场景里美国人天天在说它。"
-        },
+        "translation": "二维码",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英乃至全球通用，是二维码的唯一标准叫法；美国餐厅近年来大量改用扫码菜单，这个词在美国日常的出现频率大幅上升。",
+          "explanation": "Yes — 'QR code' is the standard American term, now familiar to everyone after restaurants switched to QR menus during the pandemic.",
           "evidence": [
-            "美国餐厅桌面常印有 Scan the QR code for the menu",
-            "美国支付与加好友场景都直接说 QR code"
+            "American restaurants, airlines and events say 'scan the QR code' on signs and in announcements.",
+            "Americans pronounce it letter by letter, 'Q-R code'.",
+            "Unlike in China, QR codes are rarely used for everyday payment in the US, where cards and tap-to-pay dominate."
           ]
         },
+        "terms": [
+          {
+            "term": "QR code",
+            "chinese": "二维码",
+            "ipa": "/ˌkjuˈɑr ˌkoʊd/",
+            "originalMeaning": "A square pattern of black and white modules that stores data, such as a web link or payment details, and is read by pointing a phone camera at it.",
+            "synonyms": [
+              "code",
+              "barcode"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Scan the QR code on the table to see the menu and order.",
+              "The concert tickets come as a QR code that they scan at the door."
+            ],
+            "historicalEvolution": "QR stands for 'Quick Response'. The Japanese company Denso Wave invented the code in 1994 to track car parts; smartphone cameras made it popular for links and payments, especially in China in the 2010s and the US during the 2020 pandemic."
+          },
+          {
+            "term": "scan a QR code",
+            "chinese": "扫二维码",
+            "ipa": "/ˈskæn ə ˌkjuˈɑr ˌkoʊd/",
+            "originalMeaning": "To point a phone camera or scanner at a QR code so that the device reads it and opens the link or information it contains.",
+            "synonyms": [
+              "read the code",
+              "scan the code"
+            ],
+            "antonyms": [
+              "type in the URL"
+            ],
+            "examples": [
+              "To check in, just scan the QR code at the front desk.",
+              "My dad still doesn't know how to scan a QR code without a special app."
+            ],
+            "historicalEvolution": "A natural verb-object collocation that became common in American English around 2020, when contactless menus and check-ins made scanning codes an everyday action."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kju ˈɑr koʊd",
-          "fastIpa": "kju ˈɑr koʊd",
-          "notes": "逐字母读 Q-R，再接 code；R 美式读 /ɑr/ 带卷舌，code 的 o 是双元音 /oʊ/，别读成单音。"
+          "slowIpa": "/ˌkju ˈɑr ˌkoʊd/",
+          "fastIpa": "/ˌkjuˈɑrˌkoʊd/",
+          "carefulSpeakerGuide": "Q-R code: say the letters 'cue' and 'are', then 'code'. Main stress usually on R. 'R' is a strong American r: 'ar', not 'ah'. 'Code' has the 'oh' glide and ends with a voiced d.",
+          "fastSpeechFeatures": [
+            "The letters run together: 'Q-R' /ˌkjuˈɑr/ with the r fully pronounced.",
+            "Final /d/ of 'code' is often unreleased: /koʊd̚/."
+          ],
+          "intonationAndChunking": "'Scan the Q-R code' with stress on R; when contrasting with other codes: 'the Q-R CODE, not the BARcode.'",
+          "keyDifference": "Pronounce the American r in 'R' (/ɑr/) and keep the 'oh' glide in 'code' instead of a short flat 'o'."
         },
-        "usageNotes": "QR code 是可数名词：a QR code / scan a QR code。它和 barcode（条形码，一维的长条）不同，别混称。在美国，扫码点餐、扫码加好友和付款都直接说 scan the QR code；Venmo、Instagram 也有同类个人码，叫法相同。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "QR code",
+              "explanation": "Initialism + noun: 'a QR code', 'QR codes'. Use 'a', not 'an', because 'Q' begins with a consonant sound. Verbs: 'scan/generate/display a QR code'. Prepositions: 'the QR code on the poster', 'pay with a QR code'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a busy restaurant table, a young man holds his phone over a small table stand to scan a square black-and-white code while his friends talk; close-up from slightly above, warm evening restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌkjuˈɑrˌkoʊd/"
       }
     },
     {
       "id": "13",
       "word": "scan",
       "chinese": "扫一扫；扫描",
-      "ipa": "skæn",
+      "ipa": "/skæn/",
       "image": "vocab/wechat-words/13.webp",
       "analysis": {
-        "sense": "To use a phone camera or a machine to read a code or document; also to look over something quickly.",
-        "definition": "To read or capture information with an electronic device, such as scanning a QR code with a phone; also to look through text or a scene quickly.",
-        "forms": [
-          "scanned",
-          "scanning",
-          "scans"
-        ],
-        "wordFamily": [
-          {
-            "word": "scanner",
-            "pos": "noun",
-            "chinese": "扫描仪"
-          },
-          {
-            "word": "scannable",
-            "pos": "adjective",
-            "chinese": "可扫描的"
-          }
-        ],
-        "synonyms": [
-          "read",
-          "check"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scam",
-          "scheme"
-        ],
-        "examples": [
-          "Scan the code with your phone camera to pay.",
-          "I scanned the email quickly before the meeting."
-        ],
-        "history": "源自拉丁语 scandere（攀爬、逐格上升），本指逐行『爬』过诗句的格律；扫描仪发明后，这个『逐行读过去』的画面被借去指机器逐行读取图像，手机扫码时代又简化成了对着二维码一拍的动作。",
-        "mnemonic": "scan 的核心画面是『一行一行爬过去读』：扫描仪逐行读纸、眼睛快速扫读文章、手机扫码，都是同一种『扫』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语和 App 界面的高频动词，扫码场景里是默认说法；语气中性偏日常，任何场景都自然。"
-        },
+        "translation": "扫描；扫一扫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；微信英文界面里『扫一扫』的官方译名就是 Scan，美国所有 App 的扫码入口也都用这个词。",
+          "explanation": "Yes — 'scan' is the standard American word for reading a code or document with a camera or scanner, as in 'scan the code' or 'scan your ID'.",
           "evidence": [
-            "微信英文版扫一扫功能标注为 Scan",
-            "美国支付 App 里扫码按钮普遍写作 Scan"
+            "Self-checkout machines in US stores say 'scan your item'; airports say 'scan your boarding pass'.",
+            "Medical English uses 'scan' as a noun: 'a CT scan', 'an MRI scan'.",
+            "It also means to look over quickly ('scan the headlines') or to search carefully ('scan the crowd'), depending on context."
           ]
         },
+        "terms": [
+          {
+            "term": "scan",
+            "chinese": "扫描；扫一扫",
+            "ipa": "/skæn/",
+            "originalMeaning": "To read or capture information, such as a code, barcode or document, with a phone camera or electronic device; also, to look over something quickly or search it with your eyes.",
+            "synonyms": [
+              "read",
+              "capture",
+              "skim",
+              "survey"
+            ],
+            "antonyms": [
+              "type in",
+              "scrutinize"
+            ],
+            "examples": [
+              "The cashier couldn't scan the barcode, so she typed in the number.",
+              "I scanned the job listing for the salary before reading the rest."
+            ],
+            "historicalEvolution": "From Latin 'scandere' (to climb), which also meant to analyze the meter of verse; English 'scan' first meant analyzing poetry in the 1300s. It developed senses of examining closely and of glancing over, and in the 1900s of passing a beam or sensor across something, which led to the device sense."
+          },
+          {
+            "term": "scan through",
+            "chinese": "快速浏览",
+            "ipa": "/ˈskæn ˌθru/",
+            "originalMeaning": "To read or look through something quickly to get the general idea or find one piece of information.",
+            "synonyms": [
+              "skim",
+              "look over",
+              "flip through",
+              "glance through"
+            ],
+            "antonyms": [
+              "read carefully",
+              "pore over"
+            ],
+            "examples": [
+              "I scanned through the contract to find the cancellation policy.",
+              "She scanned through her old messages looking for his address."
+            ],
+            "historicalEvolution": "Combines 'scan' in its 'glance over' sense, which developed in the 1900s, with 'through', which marks movement across a whole text."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sk æn",
-          "fastIpa": "skæn",
-          "notes": "只有一个音节；开头的 sk 连读要干脆，a 读扁平的 /æ/，嘴巴张大，别读成中文式的发音。"
+          "slowIpa": "/skæn/",
+          "fastIpa": "/skæn/",
+          "carefulSpeakerGuide": "One syllable: SCAN. Keep 's' and 'k' together without a vowel between them, open the mouth wide for the 'a' of 'cat', and end with a clear n.",
+          "fastSpeechFeatures": [
+            "The /k/ after /s/ is unaspirated, so it sounds softer than in 'can'.",
+            "Before a vowel the /n/ links on: 'scan it' /ˈskæn‿ɪt/."
+          ],
+          "intonationAndChunking": "In 'SCAN the CODE' both words carry stress, with the fall on CODE. As a medical noun: 'an MRI scan' with stress on the letters.",
+          "keyDifference": "Don't break the cluster into 'suh-can'; start straight on /sk/ with a wide /æ/."
         },
-        "usageNotes": "扫一扫就是 scan（a QR code）：Scan this code to add me 是加好友时的地道说法。scan 还有一个高频义是『快速浏览』：scan the article 是扫读文章。千万别和 scam（诈骗）混淆——只差一个字母，意思天差地别。"
+        "grammar": {
+          "structure": "Regular verb (transitive) and countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "scan",
+              "explanation": "Transitive: 'scan a code/document/the room'. Forms: scan, scans, scanned, scanning (double the n). Also intransitive with prepositions: 'scan for viruses', 'scan through a list'. Countable noun: 'a scan', 'a brain scan'. Person or device: 'scanner'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a grocery self-checkout, a woman holds a cereal box under the red light of the scanner while her shopping bag waits on the counter; medium shot from the side, bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skæn/"
       }
     },
     {
       "id": "14",
       "word": "add friend",
       "chinese": "添加朋友",
-      "ipa": "æd frɛnd",
+      "ipa": "/ˈæˈfrɛnd/",
       "image": "vocab/wechat-words/14.webp",
       "analysis": {
-        "sense": "The button or action for sending someone a friend request on a social app — 'Add Friend'.",
-        "definition": "A button or command in a social app that sends another person a friend request so you can connect and start chatting.",
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "add",
-            "pos": "verb",
-            "chinese": "添加；增加"
-          },
-          {
-            "word": "friend",
-            "pos": "noun",
-            "chinese": "朋友"
-          }
-        ],
-        "synonyms": [
-          "add",
-          "send a friend request"
-        ],
-        "antonyms": [
-          "unfriend",
-          "remove friend"
-        ],
-        "confusables": [
-          "add to contacts",
-          "follow"
-        ],
-        "examples": [
-          "Tap Add Friend and wait for her to accept.",
-          "A stranger tried to add me as a friend last night."
-        ],
-        "history": "add（添加，源自拉丁语 addere）加 friend 的界面短语，随着 Facebook 在 2000 年代把『Add Friend』做成每个用户主页上的标准按钮而固定下来，成为所有社交 App 加好友动作的通用叫法。",
-        "mnemonic": "add（加）+ friend（朋友）：按钮上两个词就是动作本身——点一下，把这个人『加』成朋友。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Add Friend' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "社交 App 的界面用语和日常口语，谈论加好友时直接用它最自然；正式表达可说 send a friend request。"
-        },
+        "translation": "添加好友",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "这个按钮文案源自美国的 Facebook 并成为全球社交 App 的事实标准；美国人口头也直接说 I'll add you 指加好友。",
+          "status": "shared",
+          "explanation": "Yes — but only as a button label ('Add Friend'); in speech Americans say 'add me', 'add someone on Facebook' or 'send someone a friend request', never the bare phrase 'add friend'.",
           "evidence": [
-            "Facebook 个人主页的按钮就是 Add Friend",
-            "美国人口头常说 Add me on Instagram 指加关注或好友"
+            "Facebook and Snapchat use 'Add Friend' as a button label, where articles are normally dropped.",
+            "In conversation: 'Add me on Instagram' or 'I added her on Snapchat', with a person as the object.",
+            "A bare singular 'friend' without an article ('I add friend') is ungrammatical in a sentence."
           ]
         },
+        "terms": [
+          {
+            "term": "add friend",
+            "chinese": "添加朋友",
+            "ipa": "/ˈæd ˈfrɛnd/",
+            "originalMeaning": "The command or button in a social or messaging app that sends someone a request to connect as friends; a label, not a phrase used in sentences.",
+            "synonyms": [
+              "send a friend request",
+              "connect",
+              "follow"
+            ],
+            "antonyms": [
+              "unfriend",
+              "remove"
+            ],
+            "examples": [
+              "Tap 'Add Friend' on her profile and she'll get a notification.",
+              "The Add Friend button is grayed out because he limited who can contact him."
+            ],
+            "historicalEvolution": "A clipped imperative used on social networks since the mid-2000s; interface labels drop articles to save space, like 'Add Contact' or 'Send Message'."
+          },
+          {
+            "term": "add someone on",
+            "chinese": "在某平台上加某人",
+            "ipa": "/ˈæd ˌsʌmwʌn ɑn/",
+            "originalMeaning": "To connect with a person on a named social or messaging app, as in 'add me on Instagram'; the natural spoken way to describe adding a friend.",
+            "synonyms": [
+              "friend someone",
+              "follow someone",
+              "connect with someone"
+            ],
+            "antonyms": [
+              "unfriend someone",
+              "block someone"
+            ],
+            "examples": [
+              "Add me on Instagram and I'll send you the photos.",
+              "I added my new coworker on LinkedIn after our first meeting."
+            ],
+            "historicalEvolution": "An extension of 'add' meaning 'put on a list', used for contact lists in instant messengers in the 1990s and now standard for every social platform."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "æd frɛnd",
-          "fastIpa": "æd frɛnd",
-          "notes": "add 的 a 读 /æ/，尾音 d 和 friend 连读时几乎融在一起，听起来像一个词组单位，别逐词顿开。"
+          "slowIpa": "/ˈæd ˈfrɛnd/",
+          "fastIpa": "/ˈæˈfrɛnd/",
+          "carefulSpeakerGuide": "ADD FRIEND: both words stressed as a label. 'Add' has the wide 'a' of 'cat'; 'friend' has the short 'eh' of 'bed'. Don't add a vowel after either final d.",
+          "fastSpeechFeatures": [
+            "The /d/ of 'add' is unreleased before /f/: /ˈæd̚ ˈfrɛnd/.",
+            "In 'add me' the d links straight into m: /ˈæd mi/."
+          ],
+          "intonationAndChunking": "Spoken naturally, the object carries the stress: 'ADD me on INstagram', 'I ADDed her'.",
+          "keyDifference": "Use the natural spoken form 'add me / add him on ...' instead of the bare label, and keep final d's quiet rather than 'add-uh'."
         },
-        "usageNotes": "Add Friend 是按钮上的原文，口头表达『加某人为好友』时美国人常说 add someone (as a friend) 或 send someone a friend request。它和 follow 不同：add friend 是双向确认的好友关系，follow 是单向关注。微信加好友需要对方通过验证，美式表达就是 send a friend request and wait for them to accept。"
+        "grammar": {
+          "structure": "Imperative verb + bare noun (interface label)",
+          "points": [
+            {
+              "label": "Imperative",
+              "excerpt": "add friend",
+              "explanation": "A clipped imperative used only as a label; labels drop articles. In a sentence 'add' needs a full object: 'add a friend', 'add me', 'add her on Snapchat'. Forms: add, adds, added, adding. Noun phrase for the request itself: 'a friend request'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two college students standing in a hallway, one holding out her phone so the other can find her profile and connect, both smiling; medium shot at eye level, bright natural daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈæˈfrɛnd/"
       }
     },
     {
       "id": "15",
       "word": "friend request",
       "chinese": "好友请求",
-      "ipa": "frɛnd rɪˈkwɛst",
+      "ipa": "/ˈfrɛn rɪˌkwɛst/",
       "image": "vocab/wechat-words/15.webp",
       "analysis": {
-        "sense": "An invitation someone sends you in an app asking to become connected as friends.",
-        "definition": "A notification or message in a social app asking whether you accept someone as a friend or contact, which you can accept or decline.",
-        "forms": [
-          "friend requests"
-        ],
-        "wordFamily": [
-          {
-            "word": "request",
-            "pos": "noun",
-            "chinese": "请求；要求"
-          },
-          {
-            "word": "friend",
-            "pos": "noun",
-            "chinese": "朋友"
-          }
-        ],
-        "synonyms": [
-          "request",
-          "invite"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "follow request",
-          "connection request"
-        ],
-        "examples": [
-          "I got a friend request from an old classmate.",
-          "She accepted my friend request within a minute."
-        ],
-        "history": "由 friend 加 request（请求，源自拉丁语 requirere『再去寻求』）构成；社交网络出现之前 request 多用于正式申请，Facebook 把『请求加为好友』做成核心机制后，friend request 成了人人日用的固定搭配。",
-        "mnemonic": "friend（朋友）+ request（请求）：想和你做朋友，先发一个『请求』等你点头——friend request 就是待批准的朋友申请。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Friend Request' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "社交 App 语境的日常词，口语里常省略成 request；正式程度中性，在讨论任何平台好友机制时都适用。"
-        },
+        "translation": "好友请求；好友申请",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是所有英语社交平台的统一叫法；职场平台 LinkedIn 上同类动作叫 connection request，机制相同、叫法按平台区分。",
+          "explanation": "Yes — 'friend request' is the standard American term for an invitation to connect on a social app; on platforms with followers Americans say 'follow request' instead.",
           "evidence": [
-            "Facebook 通知里写作 friend request",
-            "美国人常说 I sent you a friend request 指已发送请求"
+            "Facebook made the term standard in the US; 'I got a friend request from my boss' is a typical sentence.",
+            "Private Instagram accounts get 'follow requests', and LinkedIn uses 'connection requests'.",
+            "The verbs that go with it are 'send', 'accept', 'ignore' and 'decline'."
           ]
         },
+        "terms": [
+          {
+            "term": "friend request",
+            "chinese": "好友请求",
+            "ipa": "/ˈfrɛnd rɪˌkwɛst/",
+            "originalMeaning": "An invitation sent through a social or messaging app asking someone to accept you as a friend or contact, which they can accept or decline.",
+            "synonyms": [
+              "follow request",
+              "connection request",
+              "invitation"
+            ],
+            "antonyms": [
+              "block"
+            ],
+            "examples": [
+              "I got a friend request from someone I haven't seen since middle school.",
+              "Don't accept friend requests from accounts with no photos or mutual friends."
+            ],
+            "historicalEvolution": "A compound of 'friend' and 'request' that spread with Facebook from about 2004, where becoming friends required one person to request and the other to confirm."
+          },
+          {
+            "term": "accept a friend request",
+            "chinese": "通过好友请求",
+            "ipa": "/əkˈsɛpt ə ˈfrɛnd rɪˌkwɛst/",
+            "originalMeaning": "To approve someone's invitation to connect on a social app so that you become friends or contacts there.",
+            "synonyms": [
+              "approve a request",
+              "confirm a friend"
+            ],
+            "antonyms": [
+              "decline a friend request",
+              "ignore a friend request"
+            ],
+            "examples": [
+              "She finally accepted my friend request after three weeks.",
+              "I only accept friend requests from people I've actually met."
+            ],
+            "historicalEvolution": "A standard verb-object collocation; Facebook's button originally read 'Confirm', but 'accept' became the usual spoken verb."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "frɛnd rɪ ˈkwɛst",
-          "fastIpa": "frɛnd rɪˈkwɛst",
-          "notes": "重音在 request 的第二音节；friend 的尾音 d 在连读里很轻，别把两个词读得一样重。"
+          "slowIpa": "/ˈfrɛnd rɪ.ˈkwɛst/",
+          "fastIpa": "/ˈfrɛn rɪˌkwɛst/",
+          "carefulSpeakerGuide": "FRIEND re-quest: main stress on FRIEND, secondary on QUEST. 'Request' begins with a weak 'rih' and ends in the cluster 'st'.",
+          "fastSpeechFeatures": [
+            "The /d/ of 'friend' usually drops before /r/: /ˈfrɛn rɪˌkwɛst/.",
+            "Plural 'requests' ends in /sts/, often simplified to a long /s/: /rɪˈkwɛs/."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: 'a FRIEND request', 'I SENT him a FRIEND request.'",
+          "keyDifference": "Put the stress on FRIEND, not on 'request', and keep 'request' starting with a weak /rɪ/, not 'ree'."
         },
-        "usageNotes": "常用搭配：send / accept / decline / ignore a friend request。微信的『好友验证请求』正是 friend request 需要对方 accept 的机制。注意在美国职场语境的 LinkedIn 上不叫 friend request，而叫 connection request，对同事用错会显得不专业。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "friend request",
+              "explanation": "Noun + noun compound: 'a friend request', 'friend requests' (only 'request' takes the plural). Verbs: 'send/accept/decline/ignore a friend request'. Prepositions: 'a friend request from someone', 'send someone a friend request' or 'send a friend request to someone'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man sitting on a park bench looks at his phone with raised eyebrows, surprised by a notification, his thumb hovering over the screen; close-up shot, soft afternoon sunlight filtering through trees. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfrɛn rɪˌkwɛst/"
       }
     },
     {
       "id": "16",
       "word": "group chat",
       "chinese": "群聊",
-      "ipa": "ɡrup tʃæt",
+      "ipa": "/ˈɡrupˌtʃæʔ/",
       "image": "vocab/wechat-words/16.webp",
       "analysis": {
-        "sense": "A chat in an app where three or more people can all send and read messages together.",
-        "definition": "A conversation in a messaging app that includes a group of people, where everyone in the group can post and see all the messages.",
-        "forms": [
-          "group chats"
-        ],
-        "wordFamily": [
-          {
-            "word": "group",
-            "pos": "noun",
-            "chinese": "群；组"
-          },
-          {
-            "word": "chat",
-            "pos": "verb",
-            "chinese": "聊天"
-          }
-        ],
-        "synonyms": [
-          "group message",
-          "group text"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "group call",
-          "chat room"
-        ],
-        "examples": [
-          "The whole family is in one big group chat.",
-          "Add me to the group chat for the trip planning."
-        ],
-        "history": "由 group（群体）加 chat（聊天）构成的现代复合词，2010 年代随着 iMessage、WhatsApp 和微信的群功能普及而成为日常高频词，甚至衍生出『把某事拉到群里说』的社交文化含义。",
-        "mnemonic": "group（一群人）+ chat（聊天）：一群人在同一个窗口里聊，就是 group chat——群的画面就在词里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Group Chat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语里的高频词，年轻人尤其常用；工作语境里也完全自然，是群聊的标准说法。"
-        },
+        "translation": "群聊",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人用 iMessage 拉的群也叫 group chat，短信群发时也叫 group text，两者指的是同一种群聊，只是通道不同。",
+          "status": "american",
+          "explanation": "Yes — 'group chat' is a core part of everyday American speech, often just 'the group chat' or 'the chat', and is widely used for friends, families and coworkers.",
           "evidence": [
-            "iMessage 拉群后美国人普遍称之为 group chat",
-            "美国人口头常说 I'll start a group chat 指建群"
+            "'The group chat' is a common topic in American culture: 'Don't put that in the group chat.'",
+            "Americans also say 'group text' when it is plain SMS or iMessage.",
+            "Younger speakers shorten it to 'GC' in writing."
           ]
         },
+        "terms": [
+          {
+            "term": "group chat",
+            "chinese": "群聊",
+            "ipa": "/ˈɡrup ˌtʃæt/",
+            "originalMeaning": "A conversation in a messaging app that includes three or more people, all of whom can post and read every message.",
+            "synonyms": [
+              "group text",
+              "group thread",
+              "GC"
+            ],
+            "antonyms": [
+              "private chat",
+              "direct message"
+            ],
+            "examples": [
+              "Our family group chat is mostly my mom sending photos of the dog.",
+              "I'll share the address in the group chat so everyone has it."
+            ],
+            "historicalEvolution": "A compound of 'group' and 'chat'; group chat rooms existed in the 1990s, but the phrase became everyday American English in the 2010s with iMessage, WhatsApp and similar apps."
+          },
+          {
+            "term": "mute the group chat",
+            "chinese": "群聊消息免打扰",
+            "ipa": "/ˈmjut ðə ˈɡrup ˌtʃæt/",
+            "originalMeaning": "To turn off notifications from a group chat so new messages arrive silently, without leaving the group.",
+            "synonyms": [
+              "silence notifications",
+              "turn off alerts"
+            ],
+            "antonyms": [
+              "unmute the group chat"
+            ],
+            "examples": [
+              "I had to mute the group chat during finals because it never stopped buzzing.",
+              "If you mute the group chat, nobody can tell, unlike leaving it."
+            ],
+            "historicalEvolution": "'Mute' meaning to silence a sound dates from the 1600s; in apps it took on the sense of silencing notifications in the 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡrup tʃæt",
-          "fastIpa": "ɡrup tʃæt",
-          "notes": "group 的 ou 读 /u/ 长音，尾音 p 要收住；两个词之间不要加多余的停顿，连成一个节奏单位。"
+          "slowIpa": "/ˈɡrup ˌtʃæt/",
+          "fastIpa": "/ˈɡrupˌtʃæʔ/",
+          "carefulSpeakerGuide": "GROUP chat: main stress on GROUP. 'Group' has the long 'oo' of 'soup'; 'chat' has the wide 'a' of 'cat'. Release the p lightly, without adding a vowel.",
+          "fastSpeechFeatures": [
+            "The /p/ of 'group' is unreleased before /tʃ/: /ˈɡrup̚ˌtʃæt/.",
+            "Final /t/ of 'chat' often becomes a glottal stop at the end of a phrase: /tʃæʔ/."
+          ],
+          "intonationAndChunking": "Compound stress: 'in the GROUP chat'. When 'the chat' alone is used: 'put it in the CHAT'.",
+          "keyDifference": "Give GROUP the main stress and the long /u/, and don't add 'uh' between the two words ('group-uh-chat')."
         },
-        "usageNotes": "group chat 既指群这个窗口本身，也指群里的对话。美国人口头还会说 group text（短信群聊）。注意它和 chat room 的区别：chat room 是陌生人聚集的开放聊天室，group chat 是熟人之间的封闭小群——微信群对应的是 group chat。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "group chat",
+              "explanation": "Noun + noun compound: 'a group chat', 'group chats'. Prepositions: 'in the group chat' (not 'on'), 'add someone to the group chat', 'leave the group chat'. Often used with 'the' because speakers mean a specific one."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: three friends in their twenties sitting on separate ends of a living-room couch, each laughing at their own phone as if reacting to the same message; wide medium shot, warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡrupˌtʃæʔ/"
       }
     },
     {
       "id": "17",
       "word": "group owner",
       "chinese": "群主",
-      "ipa": "ɡrup ˈoʊnɚ",
+      "ipa": "/ˈɡrupˌoʊnɚ/",
       "image": "vocab/wechat-words/17.webp",
       "analysis": {
-        "sense": "The person who created a group chat and holds the top control over it — the group's owner.",
-        "definition": "The person who started a group chat or online group and has the highest level of control, such as adding or removing members and handing the group over.",
-        "forms": [
-          "group owners"
-        ],
-        "wordFamily": [
-          {
-            "word": "owner",
-            "pos": "noun",
-            "chinese": "所有者；主人"
-          },
-          {
-            "word": "own",
-            "pos": "verb",
-            "chinese": "拥有"
-          }
-        ],
-        "synonyms": [
-          "group admin",
-          "admin"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "group admin",
-          "moderator"
-        ],
-        "examples": [
-          "Only the group owner can remove members from this chat.",
-          "He transferred the group to a new owner before leaving."
-        ],
-        "history": "由 group 加 owner（所有者，源自动词 own『拥有』）构成；微信英文界面把『群主』正式译作 Group Owner，这个说法随即固定下来，Discord 等平台也用 owner 指服务器的创建者和最高权限者。",
-        "mnemonic": "owner 是『主人、所有者』：群是他建的、归他管，他就是 group owner——记住 own（拥有），群主就是『群的主人』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Group Owner' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "平台界面和日常讨论里都通用，语气中性；谈论群管理权限时是准确说法。"
-        },
+        "translation": "群主",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，但要注意美国主流 App 的叫法差异：WhatsApp 和 Facebook 群组里管事的人叫 admin（管理员），Discord 里最高权限者才叫 owner；group owner 在微信和 Discord 语境里最贴切。",
+          "status": "not_american",
+          "explanation": "No — 'group owner' is WeChat's interface term and is understood, but Americans say 'group admin' or 'the person who made the group', since WhatsApp, Facebook and Discord call that role 'admin' (Discord's top role is 'server owner').",
           "evidence": [
-            "微信英文界面把群主标注为 Group Owner",
-            "Discord 里服务器创建者的角色就叫 Owner"
+            "WhatsApp and Facebook Groups call the people who control a group 'admins'.",
+            "In conversation Americans say 'Who made this group?' or 'Ask the admin to add you.'",
+            "'Owner' appears in some platforms' settings, such as a Discord 'server owner', but rarely in casual talk about chats."
           ]
         },
+        "terms": [
+          {
+            "term": "group owner",
+            "chinese": "群主",
+            "ipa": "/ˈɡrup ˌoʊnɚ/",
+            "originalMeaning": "The person who created a group chat or online group and holds the highest level of control, such as adding or removing members; mainly an app term.",
+            "synonyms": [
+              "group admin",
+              "group creator",
+              "moderator"
+            ],
+            "antonyms": [
+              "group member"
+            ],
+            "examples": [
+              "Only the group owner can change the group's name in this app.",
+              "The group owner left, so the app made the next oldest member the owner."
+            ],
+            "historicalEvolution": "A compound of 'group' and 'owner' used as an interface label by WeChat and some other apps, translating the Chinese role name; it never became the common English term."
+          },
+          {
+            "term": "group admin",
+            "chinese": "群管理员；群主",
+            "ipa": "/ˈɡrup ˌædmɪn/",
+            "originalMeaning": "A person with management powers over a group chat or online group, such as adding, removing or muting members; the usual American term.",
+            "synonyms": [
+              "moderator",
+              "mod",
+              "group owner"
+            ],
+            "antonyms": [
+              "regular member"
+            ],
+            "examples": [
+              "Message the group admin if you want to be added to the neighborhood chat.",
+              "As group admin, she removes anyone who posts ads."
+            ],
+            "historicalEvolution": "'Admin' is a clipping of 'administrator', used in computing since the 1980s for the person who manages a system; social platforms applied it to group managers in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡrup ˈoʊ nɚ",
-          "fastIpa": "ɡrup ˈoʊnɚ",
-          "notes": "重音在 owner 的第一音节；owner 的 ow 读双元音 /oʊ/，结尾 -ner 美式读儿化音 /nɚ/。"
+          "slowIpa": "/ˈɡrup ˌoʊ.nɚ/",
+          "fastIpa": "/ˈɡrupˌoʊnɚ/",
+          "carefulSpeakerGuide": "GROUP own-er: main stress on GROUP. 'Owner' has the 'oh' glide and ends in American r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The /p/ links into the vowel of 'owner': /ˈɡrupˌoʊnɚ/, sounding like 'grou-powner'.",
+            "Final /ɚ/ is r-colored, not 'ah'."
+          ],
+          "intonationAndChunking": "Compound stress: 'the GROUP owner'; in contrast, 'the group OWNER, not just an ADmin.'",
+          "keyDifference": "In American conversation, swap in 'admin' (/ˈædmɪn/, stress on AD) and keep the r at the end of 'owner' if you use it."
         },
-        "usageNotes": "向美国人介绍微信群主时，group owner 能听懂，但更地道的对应说法是 group admin——因为 WhatsApp、Facebook 群里负责拉人、踢人、管群的人都叫 admin。owner 强调『创建者兼最高权限』，admin 强调『管理者』，微信群主两者兼备，日常优先用 admin 更贴近美国人的 App 经验。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "group owner",
+              "explanation": "Noun + noun compound: 'the group owner', 'group owners'. Usually takes 'the' because a group has one owner. Prepositions: 'the owner of the group'. Related: 'own' (verb), 'ownership' (noun), 'transfer ownership of the group'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at her desk confidently manages settings on her phone with a determined look, as if organizing a large community chat, a laptop and notes beside her; medium close-up, soft natural office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡrupˌoʊnɚ/"
       }
     },
     {
       "id": "18",
       "word": "block",
       "chinese": "拉黑；屏蔽",
-      "ipa": "blɑk",
+      "ipa": "/blɑk/",
       "image": "vocab/wechat-words/18.webp",
       "analysis": {
-        "sense": "To stop someone from contacting or seeing you in an app by putting them on a block list.",
-        "definition": "To prevent a person from sending you messages, calling you, or viewing your profile on a phone or social app; also, in everyday use, a solid piece of material or a city block.",
-        "forms": [
-          "blocked",
-          "blocking",
-          "blocks"
-        ],
-        "wordFamily": [
-          {
-            "word": "blocklist",
-            "pos": "noun",
-            "chinese": "黑名单"
-          },
-          {
-            "word": "blocker",
-            "pos": "noun",
-            "chinese": "阻挡者；拦截工具"
-          }
-        ],
-        "synonyms": [
-          "ban",
-          "mute"
-        ],
-        "antonyms": [
-          "unblock",
-          "allow"
-        ],
-        "confusables": [
-          "mute",
-          "report"
-        ],
-        "examples": [
-          "I finally blocked the number that kept spam-calling me.",
-          "He blocked his ex on every app after the breakup."
-        ],
-        "history": "源自古法语 bloc（大块木头、石块），本义是『一大块』；因为大块头能挡路，它引申出『阻挡』的动词义，电话和社交 App 时代又固定为『拉黑』——把人挡在联系之外，就像砌了一堵墙。",
-        "mnemonic": "block 本是『大块石头』：把一块大石头堵在门中间，对方再也进不来——拉黑就是给某人砌墙。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Block' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语和 App 界面的高频词，拉黑语境里是默认说法；语气直接，谈论骚扰、垃圾信息时完全中性可用。"
-        },
+        "translation": "拉黑；屏蔽",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国所有手机系统和社交 App 里拉黑功能都叫 Block，骚扰电话太多，美国人说 block the number 是日常高频表达。",
+          "explanation": "Yes — 'block' is the standard American verb for stopping someone from contacting you or seeing your profile on a phone or app, used in casual speech and in app settings alike.",
           "evidence": [
-            "iPhone 通讯录里拉黑选项写作 Block this Caller",
-            "美国人常说 I blocked him everywhere 指全平台拉黑"
+            "Every major app and phone uses the verb: 'Block this caller', 'Block and report'.",
+            "Very common in American talk about relationships: 'She blocked him everywhere.'",
+            "Not to be confused with 'mute', which hides someone's posts without them knowing, or 'restrict' on Instagram."
           ]
         },
+        "terms": [
+          {
+            "term": "block",
+            "chinese": "拉黑；屏蔽",
+            "ipa": "/blɑk/",
+            "originalMeaning": "To prevent a specific person or number from calling you, messaging you or seeing your profile on a phone or app; from the general sense of obstructing a path.",
+            "synonyms": [
+              "blacklist",
+              "cut off",
+              "shut out"
+            ],
+            "antonyms": [
+              "unblock",
+              "add"
+            ],
+            "examples": [
+              "I blocked the number after it called me five times in one day.",
+              "She blocked her ex on every app so she wouldn't be tempted to check on him."
+            ],
+            "historicalEvolution": "From Middle Dutch 'blok' (log, tree trunk), entering English in the 1300s as a noun for a solid piece of wood. The verb 'to obstruct' developed in the 1600s; the phone and online sense appeared with call blocking and social media in the 1990s–2000s."
+          },
+          {
+            "term": "block and report",
+            "chinese": "拉黑并举报",
+            "ipa": "/ˈblɑk ən rɪˈpɔrt/",
+            "originalMeaning": "To block an account and also flag it to the platform as abusive, fake or spam, so the company can review or remove it.",
+            "synonyms": [
+              "flag",
+              "report"
+            ],
+            "antonyms": [
+              "ignore"
+            ],
+            "examples": [
+              "If a stranger sends you threats, block and report the account right away.",
+              "I blocked and reported the fake profile pretending to be my brother."
+            ],
+            "historicalEvolution": "A fixed pairing that comes from the combined button offered by social apps since the 2010s."
+          },
+          {
+            "term": "unblock",
+            "chinese": "解除拉黑",
+            "ipa": "/ʌnˈblɑk/",
+            "originalMeaning": "To remove a person from your block list so that they can contact you or see your profile again.",
+            "synonyms": [
+              "restore",
+              "allow"
+            ],
+            "antonyms": [
+              "block"
+            ],
+            "examples": [
+              "He apologized, so she unblocked him, but she's still not answering.",
+              "You'll have to unblock the number if you want to get calls from it."
+            ],
+            "historicalEvolution": "Formed from 'un-' and 'block'; long used for clearing a physical obstruction, it took the app sense alongside 'block' in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bl ɑk",
-          "fastIpa": "blɑk",
-          "notes": "只有一个音节；开头的 bl 连读要快，o 美式读 /ɑ/，嘴巴张大，别读成英式的圆唇音。"
+          "slowIpa": "/blɑk/",
+          "fastIpa": "/blɑk/",
+          "carefulSpeakerGuide": "One syllable: BLOCK, with the open American 'ah' vowel (like 'father'). Start with a clear l right after the b, no vowel between, and finish with a crisp k.",
+          "fastSpeechFeatures": [
+            "Past tense 'blocked' ends in /kt/: /blɑkt/, one syllable, not 'block-ed'.",
+            "The /k/ may be unreleased before a consonant: 'block them' /ˈblɑk̚ ðəm/."
+          ],
+          "intonationAndChunking": "In 'she BLOCKED me' the stress falls on BLOCKED; in 'BLOCK and rePORT' both verbs are stressed.",
+          "keyDifference": "Say 'blocked' as one syllable /blɑkt/ and use the open 'ah', not 'bloke' or 'bluck'."
         },
-        "usageNotes": "block 是社交功能里最重的一档：拉黑后对方不能发消息、不能看你的朋友圈、不能打电话。注意梯度区别：mute（静音）只是自己收不到提醒、对方无感；unfriend（删好友）是解除关系但不设防；block 是彻底断联。微信『拉黑』的英文界面用的正是 Block。block 作名词还有『街区』『积木』等常用义，靠语境区分。"
+        "grammar": {
+          "structure": "Regular verb (transitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "block",
+              "explanation": "Transitive: 'block someone (on an app)', 'block a number'. Forms: block, blocks, blocked, blocking; '-ed' is pronounced /t/. Passive is common: 'I got blocked.' Nouns: 'a block' (the action), 'a block list'. Opposite: 'unblock'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman sitting in a parked car stares at her phone with a firm, fed-up expression as she presses her thumb down decisively on the screen; close-up through the side window, soft late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/blɑk/"
       }
     }
   ]

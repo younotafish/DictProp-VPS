@@ -13,1002 +13,1721 @@
       "id": "01",
       "word": "identity",
       "chinese": "身份",
-      "ipa": "aɪˈdɛntəti",
+      "ipa": "/aɪˈdɛnəɾi/",
       "image": "vocab/identity/01.webp",
       "analysis": {
-        "sense": "Who a person is, including their name and personal details.",
-        "definition": "The fact of being a particular person, and the personal details that prove who someone is; also the qualities and background that make a person or group who they are.",
-        "examples": [
-          "Please bring a document that proves your identity.",
-          "She kept her identity secret until the end."
-        ],
-        "forms": [
-          "identities"
-        ],
-        "wordFamily": [
-          {
-            "word": "identify",
-            "pos": "verb",
-            "chinese": "识别；确认身份"
-          },
-          {
-            "word": "identification",
-            "pos": "noun",
-            "chinese": "身份证明；识别"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "identification"
-        ],
-        "history": "源自拉丁语 idem（同一个），经法语 identité 进入英语，本义是『同一个人、同一事物』，后来专指一个人的身份。",
-        "mnemonic": "identity 的根是 idem『同一个』：证明你就是那同一个人，就是身份。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'identity' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "正式和日常都用；proof of identity、identity card 是固定搭配；日常口语里证件常简称 ID。"
-        },
+        "translation": "身份；特性；认同",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国办证件、登机时 proof of identity 是固定说法。",
+          "explanation": "Yes — 'identity' is the standard word in American English both for who a person legally is and for a person's or group's sense of self.",
           "evidence": [
-            "美国机场安检要看 photo ID 证明 identity",
-            "identity theft 是美国新闻高频词"
+            "Banks, the IRS and the TSA speak of 'verifying your identity' and 'proof of identity'.",
+            "'Identity theft' is the everyday American term for someone using your personal information to commit fraud.",
+            "In news and politics it also means group belonging, as in 'cultural identity' or 'identity politics'.",
+            "For the card itself Americans say 'ID', not 'identity card'."
           ]
         },
+        "terms": [
+          {
+            "term": "identity",
+            "chinese": "身份；特性；认同",
+            "ipa": "/aɪˈdɛntəti/",
+            "originalMeaning": "The fact of being a particular person and the details that establish who that person is; also the qualities, beliefs and background that make a person or group distinct.",
+            "synonyms": [
+              "identification",
+              "selfhood",
+              "individuality"
+            ],
+            "antonyms": [
+              "anonymity"
+            ],
+            "examples": [
+              "The bank called to confirm my identity before approving the wire transfer.",
+              "Moving abroad at twelve made him think hard about his identity as a Korean American."
+            ],
+            "historicalEvolution": "From Late Latin identitas 'sameness', built on Latin idem 'the same', entering English in the late 1500s in the sense of being the same. The sense of who a particular person is developed in the 1600s, and the psychological and group sense spread in the mid-20th century."
+          },
+          {
+            "term": "identity theft",
+            "chinese": "身份盗用；冒用身份",
+            "ipa": "/aɪˈdɛntəti ˌθɛft/",
+            "originalMeaning": "The crime of obtaining someone's personal information, such as a Social Security number or card details, and using it to open accounts or make purchases in their name.",
+            "synonyms": [
+              "identity fraud"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the data breach, the company offered every customer a year of identity theft protection.",
+              "She found out about the identity theft when a credit card she never opened showed up on her credit report."
+            ],
+            "historicalEvolution": "A compound of 'identity' and 'theft' that became common in the US in the 1990s as credit fraud moved online. The federal Identity Theft and Assumption Deterrence Act of 1998 made it a federal crime and fixed the term."
+          },
+          {
+            "term": "mistaken identity",
+            "chinese": "认错人；身份误认",
+            "ipa": "/mɪˈsteɪkən aɪˈdɛntəti/",
+            "originalMeaning": "A situation in which one person is wrongly taken to be another, often leading to a wrongful arrest or an awkward mix-up.",
+            "synonyms": [
+              "misidentification",
+              "mix-up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Police released the man after realizing it was a case of mistaken identity.",
+              "I waved at a stranger in the grocery store, a classic case of mistaken identity."
+            ],
+            "historicalEvolution": "A fixed phrase since at least the 1700s, long common in legal reporting and in comedies built on twins and disguises. 'A case of mistaken identity' is the usual frame today."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "aɪ ˈdɛn tə ti",
-          "fastIpa": "aɪˈdɛntəti",
-          "notes": "四音节，重音在第二音节 ˈdɛn；首音节是双元音 /aɪ/，词尾 -ty 弱读 /ti/。"
+          "slowIpa": "/aɪ.ˈdɛn.tə.ti/",
+          "fastIpa": "/aɪˈdɛnəɾi/",
+          "carefulSpeakerGuide": "Four syllables: eye-DEN-tuh-tee, main stress on DEN. Start with a full 'eye' diphthong, make the second vowel a short e as in 'bed', and reduce the third syllable to a weak schwa.",
+          "fastSpeechFeatures": [
+            "The t after n often drops in casual speech: eye-DEN-uh-dee.",
+            "The final t is flapped between vowels, sounding like a light d."
+          ],
+          "intonationAndChunking": "In its common phrases the stress stays on DEN: proof of i-DEN-tity / i-DEN-tity theft↘ / a case of mis-TA-ken i-DEN-tity↘.",
+          "keyDifference": "Put the stress firmly on DEN and weaken the syllables after it; giving all four syllables equal weight sounds foreign."
         },
-        "usageNotes": "海报标音 [ar'dentati] 把双元音 /aɪ/ 写成了 ar，本卡订正为 aɪˈdɛntəti。identity 是『身份』本身；identification 偏指证明身份的证件或识别过程。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "identity",
+              "explanation": "Uncountable for the general idea ('proof of identity', 'a sense of identity'); countable for a particular person's or group's identity ('a new identity', 'multiple identities'). Plural: identities. Word family: identify (verb), identification (noun), identical (adjective). Common pattern: 'verify/confirm/prove someone's identity'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a bank counter, a teller compares the face of a young woman with the small ID card she has just handed over, both seen from the side at medium distance; warm interior light, shallow depth of field so the card is a blur. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪˈdɛnəɾi/"
       }
     },
     {
       "id": "02",
       "word": "identification",
       "chinese": "身份证明；识别",
-      "ipa": "aɪˌdɛntɪfɪˈkeɪʃən",
+      "ipa": "/aɪˌdɛnəfəˈkeɪʃn̩/",
       "image": "vocab/identity/02.webp",
       "analysis": {
-        "sense": "A document that proves who you are, or the act of recognizing who someone is.",
-        "definition": "An official document, such as a driver's license or passport, used to prove who a person is; also the process of recognizing or naming a person or thing.",
-        "examples": [
-          "You need two forms of identification to open the account.",
-          "The identification of the suspect took several days."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "identify",
-            "pos": "verb",
-            "chinese": "识别；确认身份"
-          },
-          {
-            "word": "identity",
-            "pos": "noun",
-            "chinese": "身份"
-          }
-        ],
-        "synonyms": [
-          "ID"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "identity"
-        ],
-        "history": "由 identify 加 -ation 构成；identify 源自拉丁语 idem（同一个）加 facere（做），本义是『确认是同一个』。",
-        "mnemonic": "identification 是 identify 的名词：把人认出来、或拿来认人的证件。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'identification' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "行政和法律用语；日常口语里证件多简称 ID，如 photo ID、valid ID。"
-        },
+        "translation": "身份证明；身份证件；识别",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国办银行账户、买酒时要出示 identification，口语简称 ID。",
+          "explanation": "Yes — 'identification' is the standard formal American word, though in speech Americans almost always shorten it to 'ID'.",
           "evidence": [
-            "美国酒吧门口查 ID",
-            "two forms of identification 是美国办事的固定要求"
+            "Signs and forms read 'valid photo identification required'; people at the counter say 'Can I see your ID?'.",
+            "Police and news reports use it for recognizing a person, as in 'positive identification of the suspect'.",
+            "It also means the act of identifying something in science and medicine, such as 'species identification'."
           ]
         },
+        "terms": [
+          {
+            "term": "identification",
+            "chinese": "身份证明；识别",
+            "ipa": "/aɪˌdɛntəfəˈkeɪʃən/",
+            "originalMeaning": "An official document, such as a driver's license or passport, that proves who someone is; also the act of recognizing and naming a person or thing. Formal; everyday speech uses 'ID'.",
+            "synonyms": [
+              "ID",
+              "proof of identity",
+              "recognition"
+            ],
+            "antonyms": [
+              "misidentification"
+            ],
+            "examples": [
+              "You'll need two forms of identification to open a checking account.",
+              "The witness made a positive identification of the driver from a lineup."
+            ],
+            "historicalEvolution": "From Medieval Latin identificatio, from identificare 'to make the same', recorded in English from the mid-1600s in the sense of treating as identical. The sense of establishing who someone is followed in the 1800s, and the document sense arose in the 20th century."
+          },
+          {
+            "term": "photo identification",
+            "chinese": "带照片的身份证件",
+            "ipa": "/ˈfoʊtoʊ aɪˌdɛntəfəˈkeɪʃən/",
+            "originalMeaning": "A government-issued document with the holder's picture, such as a driver's license, state ID card or passport, required for flying, voting in many states and buying alcohol.",
+            "synonyms": [
+              "photo ID",
+              "picture ID",
+              "government-issued ID"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The polling place asked every voter for photo identification.",
+              "Bring a government-issued photo identification to pick up your package at the post office."
+            ],
+            "historicalEvolution": "A 20th-century compound that spread as US states put photographs on driver's licenses from the late 1950s onward. The shorter 'photo ID' is what most people say."
+          },
+          {
+            "term": "form of identification",
+            "chinese": "一种身份证件",
+            "ipa": "/ˈfɔrm əv aɪˌdɛntəfəˈkeɪʃən/",
+            "originalMeaning": "Any single document accepted as proof of identity; the phrase used in rules that list how many and what kinds of documents a person must show.",
+            "synonyms": [
+              "form of ID",
+              "ID document"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The DMV wants one primary and one secondary form of identification.",
+              "A student card isn't an acceptable form of identification at the airport."
+            ],
+            "historicalEvolution": "A bureaucratic set phrase from the 20th century, built on 'form' in the sense of a kind or type. It appears on US government checklists such as the I-9 employment form."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "aɪ ˌdɛn tɪ fɪ ˈkeɪ ʃən",
-          "fastIpa": "aɪˌdɛntɪfɪˈkeɪʃən",
-          "notes": "六音节，主重音在 ˈkeɪ，ident- 部分带次重音；词尾 -tion 读 /ʃən/。"
+          "slowIpa": "/aɪ.ˌdɛn.tə.fə.ˈkeɪ.ʃən/",
+          "fastIpa": "/aɪˌdɛnəfəˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "Six syllables: eye-DEN-tuh-fuh-KAY-shun. Main stress on KAY, secondary on DEN. The syllables -ti- and -fi- both reduce to schwa, and -tion is a quick 'shun'.",
+          "fastSpeechFeatures": [
+            "The t after n often disappears: eye-den-uh-fuh-KAY-shun.",
+            "The final -tion becomes a syllabic n: KAY-shn."
+          ],
+          "intonationAndChunking": "Stress lands on KAY inside the phrase: two FORMS of i-den-ti-fi-CA-tion↘ / PHO-to i-den-ti-fi-CA-tion↘.",
+          "keyDifference": "Move the main stress to KAY, not to DEN as in 'identity'; the stress shifts when -tion is added."
         },
-        "usageNotes": "⚠️ 海报只译『识别』，本卡扩为『身份证明；识别』：在身份语境里 identification 首先是证明身份的证件。海报标音 [ar,dentifi'katjon] 多处失真，本卡订正为 aɪˌdɛntɪfɪˈkeɪʃən。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "identification",
+              "explanation": "For documents it is usually uncountable: 'Do you have any identification?', not 'an identification'. To count, say 'a form of identification' or 'two pieces of ID'. In the sense of an act it can be countable: 'a positive identification'. Verb: identify; adjective: identifiable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airport security checkpoint, a TSA officer holds a traveler's ID card under a small lamp while the traveler waits with a backpack on one shoulder; medium shot from the side, cool overhead lighting, the card's surface blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪˌdɛnəfəˈkeɪʃn̩/"
       }
     },
     {
       "id": "03",
       "word": "certificate",
       "chinese": "证书",
-      "ipa": "sɚˈtɪfɪkət",
+      "ipa": "/sɚˈtɪfəkət/",
       "image": "vocab/identity/03.webp",
       "analysis": {
-        "sense": "An official document proving you completed a course or passed an exam.",
-        "definition": "An official document that proves a fact or achievement, such as completing training, passing an exam, or being born or married.",
-        "examples": [
-          "She earned a certificate in data analysis.",
-          "Bring your birth certificate to the appointment."
-        ],
-        "forms": [
-          "certificates"
-        ],
-        "wordFamily": [
-          {
-            "word": "certify",
-            "pos": "verb",
-            "chinese": "证明；认证"
-          },
-          {
-            "word": "certification",
-            "pos": "noun",
-            "chinese": "认证；资格证"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 certus（确定的）+ facere（做），本义是『使之确定』的文书，后来专指证明资格或事实的证书。",
-        "mnemonic": "cert（确定）+ ificate：把事情定准的文书，就是 certificate 证书。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'certificate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "行政和教育用语；birth certificate、certificate program 是美国固定说法。"
-        },
+        "translation": "证书；证明书",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国出生证明叫 birth certificate，职业证书叫 certificate。",
+          "explanation": "Yes — 'certificate' is the normal American word for an official document that proves a fact, a qualification or completed training.",
           "evidence": [
-            "美国办护照要 birth certificate",
-            "certificate program 是美国社区大学项目"
+            "Vital records offices issue 'birth certificates', 'marriage certificates' and 'death certificates'.",
+            "Community colleges offer 'certificate programs' that are shorter than a degree.",
+            "Stores sell 'gift certificates', though 'gift card' is now more common."
           ]
         },
+        "terms": [
+          {
+            "term": "certificate",
+            "chinese": "证书；证明书",
+            "ipa": "/sɚˈtɪfɪkət/",
+            "originalMeaning": "An official document stating that a fact is true, such as a birth or marriage, or that a person has completed a course or met a standard.",
+            "synonyms": [
+              "diploma",
+              "license",
+              "credential"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Everyone who finished the CPR class got a certificate in the mail.",
+              "We had to order a certified copy of our marriage certificate for the mortgage application."
+            ],
+            "historicalEvolution": "From Medieval Latin certificatum 'something certified', from certificare 'to make certain', via Old French, recorded in English from the early 1400s. The sense of a document attesting a qualification grew in the 1800s with formal examinations."
+          },
+          {
+            "term": "gift certificate",
+            "chinese": "礼券",
+            "ipa": "/ˈɡɪft sɚˌtɪfɪkət/",
+            "originalMeaning": "A paper voucher worth a set amount that the recipient can spend at a particular store, restaurant or spa; now partly replaced by plastic gift cards.",
+            "synonyms": [
+              "gift card",
+              "voucher"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got my mom a gift certificate for a massage at the spa downtown.",
+              "The restaurant donated a hundred-dollar gift certificate to the school auction."
+            ],
+            "historicalEvolution": "An American compound from the early 20th century, when department stores issued printed certificates. British English prefers 'gift voucher' or 'gift token'."
+          },
+          {
+            "term": "certificate of completion",
+            "chinese": "结业证书",
+            "ipa": "/sɚˈtɪfɪkət əv kəmˈpliʃən/",
+            "originalMeaning": "A document confirming that someone finished a course or training program, often without a grade or formal degree.",
+            "synonyms": [
+              "completion certificate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "HR asked for a certificate of completion after the online harassment training.",
+              "The online coding course emails you a certificate of completion when you pass the final project."
+            ],
+            "historicalEvolution": "A descriptive set phrase in American education and workplace training from the 20th century, now very common with online courses."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɚ ˈtɪ fɪ kət",
-          "fastIpa": "sɚˈtɪfɪkət",
-          "notes": "四音节，重音在第二音节 ˈtɪ；名词词尾读 /kət/，动词 certify 词尾读 /faɪ/，别混。"
+          "slowIpa": "/sɚ.ˈtɪ.fɪ.kət/",
+          "fastIpa": "/sɚˈtɪfəkət/",
+          "carefulSpeakerGuide": "Four syllables: ser-TIF-ih-kit, main stress on TIF. The first syllable is an r-colored 'ser', and the noun ends in a weak -kit, not -kate.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: ser-TIF-ih-ki(t).",
+            "The third syllable reduces to schwa in quick speech."
+          ],
+          "intonationAndChunking": "In compounds the first word takes the stress: BIRTH certificate / GIFT certificate↘; in the longer phrase: cer-TIF-icate of com-PLE-tion↘.",
+          "keyDifference": "End the noun with a weak /kət/; /keɪt/ is the verb 'to certificate' and sounds wrong for the document."
         },
-        "usageNotes": "海报标音 [ser'tıfıkıt] 方向接近，本卡按美式写 sɚˈtɪfɪkət，首音节儿化弱读。certificate 是证书文件本身；certification 偏指认证过程或资格体系，如 PMP certification。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "certificate",
+              "explanation": "Takes an article and a plural: 'a certificate', 'certificates'. Common patterns: 'a certificate of [fact]' and '[type] certificate'; 'earn/get/receive a certificate'; 'issue a certificate'. Related: certify (verb), certified (adjective, as in 'certified copy'), certification (the process or status)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a community center classroom, an instructor hands a framed blank-faced certificate to a smiling middle-aged man while classmates clap in the background; medium shot, soft afternoon window light, the certificate angled so nothing on it is legible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɚˈtɪfəkət/"
       }
     },
     {
       "id": "04",
       "word": "passport",
       "chinese": "护照",
-      "ipa": "ˈpæˌspɔrt",
+      "ipa": "/ˈpæspɔrt/",
       "image": "vocab/identity/04.webp",
       "analysis": {
-        "sense": "The official booklet that proves your identity and nationality when you travel abroad.",
-        "definition": "A passport is a government-issued travel document with your photo and personal details, required for international flights and checked at check-in and border control.",
-        "examples": [
-          "The agent asked for my passport and boarding pass.",
-          "Make sure your passport is valid for at least six months."
-        ],
-        "forms": [
-          "passports"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "由 pass（通过）+ port（港口）构成：中世纪出入港口、关口需要官方许可文书，pass the port 的凭证后来演变成现代护照。",
-        "mnemonic": "pass（通过）+ port（口岸）：能让你通过口岸的那本小册子就是护照。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'passport' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和正式场合都用；出境旅行必备词；美国国内航班不用护照，用驾照等带照片的 ID 即可。"
-        },
+        "translation": "护照",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国国务院签发 U.S. passport，机场查验说法一致。",
+          "explanation": "Yes — 'passport' is the only word Americans use for the government booklet for international travel.",
           "evidence": [
-            "美国机场国际柜台查验 passport",
-            "TSA 接受 passport 作为身份证件"
+            "The State Department issues both a passport book and a cheaper wallet-sized 'passport card'.",
+            "Americans talk about 'renewing' a passport and getting 'passport photos' at a pharmacy.",
+            "Only about half of Americans hold a passport, so 'getting a passport' is a common life step before a first trip abroad."
           ]
         },
+        "terms": [
+          {
+            "term": "passport",
+            "chinese": "护照",
+            "ipa": "/ˈpæsˌpɔrt/",
+            "originalMeaning": "An official booklet issued by a government that proves the holder's identity and citizenship and allows them to leave and reenter the country. Figuratively, a means of achieving something.",
+            "synonyms": [
+              "travel document"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Check that your passport is valid for at least six months before you book the trip to Thailand.",
+              "For a lot of immigrant parents, a college degree was a passport to a better life for their kids."
+            ],
+            "historicalEvolution": "From French passeport, literally 'pass (through the) port', recorded in English from about 1500 as a permit to leave a port or enter a territory. The modern photo booklet became standard after World War I."
+          },
+          {
+            "term": "renew one's passport",
+            "chinese": "续办护照；更新护照",
+            "ipa": "/rɪˈnu wʌnz ˈpæsˌpɔrt/",
+            "originalMeaning": "To apply for a new passport to replace one that has expired or is about to expire.",
+            "synonyms": [
+              "replace one's passport"
+            ],
+            "antonyms": [
+              "let one's passport expire"
+            ],
+            "examples": [
+              "I need to renew my passport before our trip to Mexico in March.",
+              "You can now renew your passport online if your old one isn't damaged."
+            ],
+            "historicalEvolution": "A regular verb-object collocation; 'renew' has meant to extend a license or lease since the 1500s, and US passports have had fixed expiration dates since the 1920s."
+          },
+          {
+            "term": "passport photo",
+            "chinese": "护照照片；证件照",
+            "ipa": "/ˈpæsˌpɔrt ˌfoʊtoʊ/",
+            "originalMeaning": "A small, standardized head-and-shoulders photograph that meets government rules for passports and visas; in the US, a two-by-two-inch picture on a white background.",
+            "synonyms": [
+              "passport picture",
+              "ID photo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "CVS will take your passport photo in about five minutes.",
+              "My passport photo makes me look like I just got arrested."
+            ],
+            "historicalEvolution": "A compound that appeared once photographs became required in passports in the early 20th century. 'Passport photo' is now also a joke label for any unflattering picture."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpæ ˌspɔrt",
-          "fastIpa": "ˈpæˌspɔrt",
-          "notes": "主重音在第一音节、次重音在 port：ˈpæˌspɔrt；第一音节元音 /æ/，port 带儿化 /ɔr/。"
+          "slowIpa": "/ˈpæs.ˌpɔrt/",
+          "fastIpa": "/ˈpæspɔrt/",
+          "carefulSpeakerGuide": "Two syllables: PASS-port, stress on PASS. Use the American short a /æ/ as in 'cat', not 'ah', and keep a clear r in -port.",
+          "fastSpeechFeatures": [
+            "The two s sounds merge across the syllable break: PAS-port.",
+            "The final t is often unreleased before a consonant, as in 'passport photo'."
+          ],
+          "intonationAndChunking": "The noun keeps its stress on PASS in phrases: re-NEW my PASS-port↘ / PASS-port photo↘.",
+          "keyDifference": "Say the first vowel as /æ/ (the vowel in 'cat'); the British 'pahs-port' sounds out of place in America."
         },
-        "usageNotes": "海报标音 ['passpo:rt] 把 /æ/ 写成了 a、元音带长音符号，本卡订正为 ˈpæˌspɔrt。⚠️ 很多国家要求护照有效期在入境时还有六个月以上，订票前先查到期日。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "passport",
+              "explanation": "Takes an article and a plural: 'a passport', 'two passports'. Common verbs: apply for, renew, show, stamp, lose a passport. Prepositions: 'a passport to success' (figurative), 'travel on a US passport'. Error: 'passport card' in the US is a separate wallet-size card, not the book."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airport check-in counter, a traveler slides a closed dark-blue passport across to an agent, close-up on their hands with a rolling suitcase handle and departure-hall bustle blurred behind; bright daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpæspɔrt/"
       }
     },
     {
       "id": "05",
       "word": "document",
       "chinese": "文件",
-      "ipa": "ˈdɑkjəmənt",
+      "ipa": "/ˈdɑkjəmən(t)/",
       "image": "vocab/identity/05.webp",
       "analysis": {
-        "sense": "A written or electronic record that contains information.",
-        "definition": "A piece of writing or an electronic file that records information, such as a contract, a report, or an official form.",
-        "examples": [
-          "Please sign the document and send it back.",
-          "I saved the document to the shared drive."
-        ],
-        "forms": [
-          "documents"
-        ],
-        "wordFamily": [
-          {
-            "word": "documentation",
-            "pos": "noun",
-            "chinese": "文档；证明文件"
-          },
-          {
-            "word": "documentary",
-            "pos": "noun",
-            "chinese": "纪录片"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 documentum（教训、证据），来自 docere（教）；最初是『用来证明、教导的东西』，后来专指文件、文书。",
-        "mnemonic": "doc- 是『教、证明』：能拿来作证的纸面记录，就是 document 文件。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'document' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和行政通用词；sign a document、official document、document file 都是常见搭配。"
-        },
+        "translation": "文件；证件；文档",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国办公室和政府机构都用 document 指文件。",
+          "explanation": "Yes — 'document' is the standard word in American English for a paper or electronic record, including identity papers.",
           "evidence": [
-            "美国入职要签一堆 documents",
-            "Google Docs 在美国日常就叫 document"
+            "Immigration and DMV rules ask for 'documents' such as a passport, birth certificate or utility bill.",
+            "In office life it means a file, as in 'a Word document' or 'a shared Google Doc'.",
+            "'Undocumented' is the common American term for immigrants without legal papers."
           ]
         },
+        "terms": [
+          {
+            "term": "document",
+            "chinese": "文件；证件；文档",
+            "ipa": "/ˈdɑkjəmənt/",
+            "originalMeaning": "A paper or electronic record that gives information or serves as official proof, such as a contract, a form, an ID or a computer file.",
+            "synonyms": [
+              "paper",
+              "record",
+              "file"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sign the document on the last page and initial each page before it.",
+              "I'll drop the slides into the shared document so everyone can comment."
+            ],
+            "historicalEvolution": "From Latin documentum 'lesson, proof', from docere 'to teach', via Old French, first meaning a teaching or warning in English in the 1400s. The sense of a written record serving as evidence dates from the early 1700s, and the computer-file sense from the 1970s."
+          },
+          {
+            "term": "travel documents",
+            "chinese": "旅行证件",
+            "ipa": "/ˈtrævəl ˌdɑkjəmənts/",
+            "originalMeaning": "The passport, visa, boarding pass and similar papers a person needs to cross borders or board a flight.",
+            "synonyms": [
+              "travel papers"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Keep your travel documents in your carry-on, not in your checked bag.",
+              "The airline wouldn't let him board because his travel documents weren't in order."
+            ],
+            "historicalEvolution": "A 20th-century set phrase in airline and immigration usage, usually plural."
+          },
+          {
+            "term": "legal document",
+            "chinese": "法律文件",
+            "ipa": "/ˈliɡəl ˌdɑkjəmənt/",
+            "originalMeaning": "A document with legal effect, such as a will, contract, deed or power of attorney.",
+            "synonyms": [
+              "legal instrument",
+              "contract"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't sign any legal document you haven't read carefully.",
+              "Her lawyer drafted all the legal documents for the house sale."
+            ],
+            "historicalEvolution": "A descriptive collocation in use since the 1800s; lawyers also use the technical term 'instrument'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɑ kjə mənt",
-          "fastIpa": "ˈdɑkjəmənt",
-          "notes": "三音节，重音在第一音节 ˈdɑkjəmənt；cu 读 /kjə/，后两个音节弱读，别读成 /kjuːment/。"
+          "slowIpa": "/ˈdɑ.kjə.mənt/",
+          "fastIpa": "/ˈdɑkjəmən(t)/",
+          "carefulSpeakerGuide": "Three syllables: DOCK-yuh-ment, stress on DOCK. The first vowel is the American open 'ah' /ɑ/, and the second syllable has a y sound: kyuh, not koo.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or dropped: DOCK-yuh-men.",
+            "The last syllable reduces to a schwa: -mənt, not -ment."
+          ],
+          "intonationAndChunking": "In phrases the noun is stressed on DOCK: TRAV-el doc-u-ments / sign the DOC-ument↘.",
+          "keyDifference": "Keep the y glide in 'dock-yuh'; dropping it ('dock-u-ment') and stressing the last syllable both sound foreign."
         },
-        "usageNotes": "海报标音 ['do:kiument] 元音和音节都标错，本卡订正为 ˈdɑkjəmənt。document 既可指纸质文件也可指电子文档；动词 document 是『记录、留档』，如 document the process。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "document",
+              "explanation": "As a noun it takes an article and plural: 'a document', 'documents'; plural 'documents' often means identity papers. As a verb, 'to document' means to record in detail (documented, documenting), with the last syllable slightly stronger: /ˈdɑkjəˌmɛnt/. Related: documentation (uncountable), documentary (a nonfiction film)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a kitchen table sorts a neat stack of printed papers and folders beside an open laptop, overhead three-quarter view, soft morning light; pages turned away or blurred so no writing can be read. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɑkjəmən(t)/"
       }
     },
     {
       "id": "06",
       "word": "driver's license",
       "chinese": "驾照",
-      "ipa": "ˈdraɪvɚz ˌlaɪsəns",
+      "ipa": "/ˈdraɪvɚz laɪsn̩s/",
       "image": "vocab/identity/06.webp",
       "analysis": {
-        "sense": "An official card that allows a person to drive a car legally.",
-        "definition": "A government-issued card with a photo that shows a person has passed the driving test and may legally drive; in the United States it is also the most common photo ID.",
-        "examples": [
-          "The officer asked to see my driver's license.",
-          "Her driver's license expires next month."
-        ],
-        "forms": [
-          "driver's licenses"
-        ],
-        "wordFamily": [
-          {
-            "word": "driver",
-            "pos": "noun",
-            "chinese": "司机；驾驶员"
-          },
-          {
-            "word": "drive",
-            "pos": "verb",
-            "chinese": "驾驶"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "driver（驾驶员）加 license（许可）：license 源自拉丁语 licere（被允许），整词就是『允许驾驶的证件』。",
-        "mnemonic": "driver's license 字面是『驾驶员的许可』：美国人的驾照兼身份证。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'driver's license' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "美国日常和正式场合都用的高频词，口语常简称 license；各州 DMV 负责签发。"
-        },
+        "translation": "驾照；驾驶执照",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式说法和拼写：美国用 driver's license（license 名词动词同拼），英国说 driving licence。",
+          "explanation": "Yes — 'driver's license' is the American term; British English says 'driving licence'.",
           "evidence": [
-            "美国 DMV 签发 driver's license",
-            "美国国内航班用 driver's license 当 photo ID"
+            "State DMVs issue the 'driver's license', and it is the most common photo ID in the US.",
+            "The American spelling is 'license' for the noun; British English writes 'licence'.",
+            "Americans often shorten it to 'license', as in 'license and registration, please'."
           ]
         },
+        "terms": [
+          {
+            "term": "driver's license",
+            "chinese": "驾照；驾驶执照",
+            "ipa": "/ˈdraɪvɚz ˌlaɪsəns/",
+            "originalMeaning": "A card issued by a state that shows a person has passed a driving test and may legally drive; in the US it is also the standard photo ID for everyday purposes.",
+            "synonyms": [
+              "license",
+              "driving license"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bartender checked my driver's license before he'd pour the beer.",
+              "My son just got his driver's license, and now he wants to borrow the car every night."
+            ],
+            "historicalEvolution": "'License' comes via Old French from Latin licentia 'freedom, permission'. US states began requiring licenses for drivers in the early 1900s, and the phrase 'driver's license' became standard American usage over the 20th century."
+          },
+          {
+            "term": "get one's driver's license",
+            "chinese": "考到驾照",
+            "ipa": "/ˈɡɛt wʌnz ˈdraɪvɚz ˌlaɪsəns/",
+            "originalMeaning": "To pass the required tests and be issued a license to drive, a common teenage milestone in the US, usually at sixteen.",
+            "synonyms": [
+              "get one's license",
+              "pass one's driving test"
+            ],
+            "antonyms": [
+              "lose one's license"
+            ],
+            "examples": [
+              "She got her driver's license the day she turned sixteen.",
+              "He didn't get his driver's license until college because he grew up in Manhattan."
+            ],
+            "historicalEvolution": "An everyday verb-object collocation; 'get' is the usual American verb here, more natural than 'obtain' in speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdraɪ vɚz ˌlaɪ səns",
-          "fastIpa": "ˈdraɪvɚz ˌlaɪsəns",
-          "notes": "driver's 两音节、license 两音节，主重音在 ˈdraɪ，license 带次重音；license 的 c 读 /s/。"
+          "slowIpa": "/ˈdraɪ.vɚz ˌlaɪ.səns/",
+          "fastIpa": "/ˈdraɪvɚz laɪsn̩s/",
+          "carefulSpeakerGuide": "DRY-verz LY-sens, main stress on DRY. Make the v a real v with teeth on the lower lip, keep the r-colored -er, and voice the possessive s as z.",
+          "fastSpeechFeatures": [
+            "The -verz ending links straight into license: DRY-verz-LY-sns.",
+            "The second syllable of license reduces: LY-sns."
+          ],
+          "intonationAndChunking": "It is a compound with the main stress on DRIVER'S: show me your DRI-ver's li-cense↘.",
+          "keyDifference": "Stress DRIVER'S, not license, and voice the s as /z/; 'driver-s LI-cense' sounds off."
         },
-        "usageNotes": "海报标音把 license 写成近似 iersens 的字形、漏了 /l/，本卡订正为 ˈdraɪvɚz ˌlaɪsəns。⚠️ 英式拼写是 driving licence，美国文件和表格里一律写 driver's license。"
+        "grammar": {
+          "structure": "Countable noun (compound with possessive)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "driver's license",
+              "explanation": "A compound noun built on the possessive 'driver's'; plural is 'driver's licenses' (the apostrophe stays on the first word). Common verbs: get, renew, show, suspend, revoke a driver's license. Spelling: American 'license' is both noun and verb; do not write 'licence'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at night on a roadside, a police officer leans toward the open window of a sedan as the driver hands over a small license card, shot from slightly behind the officer; red and blue light glow softly on the car, card details out of focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdraɪvɚz laɪsn̩s/"
       }
     },
     {
       "id": "07",
       "word": "credentials",
       "chinese": "凭证",
-      "ipa": "krɪˈdɛnʃəlz",
+      "ipa": "/krəˈdɛnʃl̩z/",
       "image": "vocab/identity/07.webp",
       "analysis": {
-        "sense": "Documents or information that prove who you are or that you are qualified.",
-        "definition": "Proof of a person's identity or qualifications, such as certificates and licenses; in computing, the username and password used to log in.",
-        "examples": [
-          "Please present your credentials at the front desk.",
-          "Never share your login credentials with anyone."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "credential",
-            "pos": "noun",
-            "chinese": "凭证；资格证明"
-          },
-          {
-            "word": "credible",
-            "pos": "adjective",
-            "chinese": "可信的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 credere（相信），credential 本义是『让人相信你的东西』，复数 credentials 指整套证明材料。",
-        "mnemonic": "cred- 是『相信』：能让人相信你身份和资格的，就是 credentials。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'credentials' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "行政和科技用语；login credentials 指登录账号密码，press credentials 指记者证。"
-        },
+        "translation": "资历；资格证明；登录凭证",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公司入职、会议签到都要查 credentials。",
+          "explanation": "Yes — 'credentials' is common American usage for qualifications and for the username and password used to log in.",
           "evidence": [
-            "美国公司前台查访客 credentials",
-            "login credentials 是美国科技产品的固定说法"
+            "Job postings and news profiles speak of someone's 'academic credentials' or 'impressive credentials'.",
+            "IT and security messages say 'enter your credentials' or warn of 'stolen credentials'.",
+            "Reporters at events wear 'press credentials', a badge that grants access."
           ]
         },
+        "terms": [
+          {
+            "term": "credentials",
+            "chinese": "资历；资格证明；登录凭证",
+            "ipa": "/krəˈdɛnʃəlz/",
+            "originalMeaning": "Proof of someone's qualifications, experience or identity, such as degrees, licenses or a badge; in computing, the username and password or key that grants access.",
+            "synonyms": [
+              "qualifications",
+              "certification",
+              "login details"
+            ],
+            "antonyms": [],
+            "examples": [
+              "With her credentials, she could get a job at any hospital in the city.",
+              "Never type your work credentials into a link someone emailed you."
+            ],
+            "historicalEvolution": "From Medieval Latin credentialis 'giving credit or authority', from credentia 'belief', ultimately Latin credere 'to believe'. It first referred to letters of credentials given to ambassadors in the 1600s, then broadened to any proof of qualification in the 1800s; the computing sense dates from the late 20th century."
+          },
+          {
+            "term": "login credentials",
+            "chinese": "登录凭证；账号密码",
+            "ipa": "/ˈlɔɡɪn krəˌdɛnʃəlz/",
+            "originalMeaning": "The username, password and any extra code a person uses to sign in to an account or system.",
+            "synonyms": [
+              "login information",
+              "username and password"
+            ],
+            "antonyms": [],
+            "examples": [
+              "IT will email you your login credentials on your first day.",
+              "The hackers sold millions of stolen login credentials online."
+            ],
+            "historicalEvolution": "A computing compound that spread in the 1990s and 2000s with networked accounts."
+          },
+          {
+            "term": "academic credentials",
+            "chinese": "学历",
+            "ipa": "/ˌækəˈdɛmɪk krəˌdɛnʃəlz/",
+            "originalMeaning": "The degrees and diplomas a person has earned, seen as proof of their education.",
+            "synonyms": [
+              "degrees",
+              "qualifications"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The candidate's academic credentials were strong, but she had little teaching experience.",
+              "Some tech companies care more about your portfolio than your academic credentials."
+            ],
+            "historicalEvolution": "A standard 20th-century collocation in American education and hiring."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "krɪ ˈdɛn ʃəlz",
-          "fastIpa": "krɪˈdɛnʃəlz",
-          "notes": "三音节，重音在第二音节 ˈdɛn；ti 读 /ʃ/，词尾 -als 读 /əlz/。"
+          "slowIpa": "/krə.ˈdɛn.ʃəlz/",
+          "fastIpa": "/krəˈdɛnʃl̩z/",
+          "carefulSpeakerGuide": "Three syllables: kruh-DEN-shulz, stress on DEN. The first vowel is a weak schwa, the middle sound is 'sh', and the word ends in a dark l followed by z.",
+          "fastSpeechFeatures": [
+            "The last syllable becomes a syllabic dark l: DEN-shlz.",
+            "The first syllable shrinks to 'kr': kr-DEN-shlz."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on DEN: your LOG-in cre-den-tials / en-TER your cre-DEN-tials↘.",
+          "keyDifference": "Don't drop the final -lz; Chinese speakers often say 'credensha', losing the l and the plural z."
         },
-        "usageNotes": "海报标音 [kre'denʃalz] 首音节元音标错，本卡订正为 krɪˈdɛnʃəlz。credentials 通常用复数：指证件凭证，也指登录用的账号密码。"
+        "grammar": {
+          "structure": "Plural noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "credentials",
+              "explanation": "Almost always plural and takes a plural verb: 'Her credentials are impressive.' The singular 'credential' exists in education and certification ('a teaching credential' in California) but is less common. Typical phrases: 'have the credentials to/for', 'check someone's credentials', 'enter your credentials'. Adjective: credentialed."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young office worker at a desk types on a laptop showing a blurred sign-in screen while a small security key rests beside the keyboard, medium close-up from the side; cool screen glow mixed with soft daylight, screen contents unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/krəˈdɛnʃl̩z/"
       }
     },
     {
       "id": "08",
       "word": "birth certificate",
       "chinese": "出生证明",
-      "ipa": "ˈbɝθ sɚˌtɪfɪkət",
+      "ipa": "/ˈbɝθ sɚˌtɪfəkət/",
       "image": "vocab/identity/08.webp",
       "analysis": {
-        "sense": "An official document that records when and where a person was born.",
-        "definition": "A government record of a person's birth, showing the date and place of birth and usually the parents' names; it is a basic proof of identity and citizenship.",
-        "examples": [
-          "You need a birth certificate to apply for a passport.",
-          "The hospital issued the baby's birth certificate."
-        ],
-        "forms": [
-          "birth certificates"
-        ],
-        "wordFamily": [
-          {
-            "word": "birth",
-            "pos": "noun",
-            "chinese": "出生"
-          },
-          {
-            "word": "certify",
-            "pos": "verb",
-            "chinese": "证明；认证"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "birth（出生）加 certificate（证书）：certificate 源自拉丁语 certus（确定的）加 facere（做），整词就是『证明出生事实的文书』。",
-        "mnemonic": "birth + certificate：证明你何时何地出生的那张纸。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'birth certificate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "行政用语；美国办护照、入学、领驾照都要出示 certified copy（认证副本）。"
-        },
+        "translation": "出生证明",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国各州 vital records 办公室签发 birth certificate。",
+          "explanation": "Yes — 'birth certificate' is the standard American term for the official record of a person's birth.",
           "evidence": [
-            "美国办护照要交 birth certificate 原件",
-            "certified copy of birth certificate 是固定说法"
+            "State and county vital records offices issue 'certified copies' of birth certificates.",
+            "The US passport and REAL ID processes list a birth certificate as primary proof of citizenship.",
+            "The same term is used in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "birth certificate",
+            "chinese": "出生证明",
+            "ipa": "/ˈbɝθ sɚˌtɪfɪkət/",
+            "originalMeaning": "An official government record of a person's birth, giving the date and place of birth and usually the parents' names; basic proof of age, identity and citizenship.",
+            "synonyms": [
+              "birth record"
+            ],
+            "antonyms": [
+              "death certificate"
+            ],
+            "examples": [
+              "I had to dig out my birth certificate to apply for my first passport.",
+              "The hospital helps parents fill out the paperwork for the baby's birth certificate."
+            ],
+            "historicalEvolution": "A compound of 'birth' and 'certificate' that became common in the 1800s as governments began civil registration of births. In the US, birth registration became universal in the early 20th century."
+          },
+          {
+            "term": "certified copy",
+            "chinese": "经认证的副本",
+            "ipa": "/ˈsɝtəˌfaɪd ˈkɑpi/",
+            "originalMeaning": "A copy of an official record bearing a raised seal or stamp from the issuing office, accepted as legally equivalent to the original.",
+            "synonyms": [
+              "official copy"
+            ],
+            "antonyms": [
+              "photocopy"
+            ],
+            "examples": [
+              "The passport office won't accept a photocopy; it has to be a certified copy of your birth certificate.",
+              "You can order a certified copy online from the county clerk's office."
+            ],
+            "historicalEvolution": "A legal phrase in use since the 1700s; 'certify' comes from Latin certus 'sure' and facere 'to make'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɝθ sɚ ˌtɪ fɪ kət",
-          "fastIpa": "ˈbɝθ sɚˌtɪfɪkət",
-          "notes": "birth 是重读单音节 /bɝθ/，certificate 四音节带次重音在 ˌtɪ；th 读清音 /θ/。"
+          "slowIpa": "/ˈbɝθ sɚ.ˌtɪ.fɪ.kət/",
+          "fastIpa": "/ˈbɝθ sɚˌtɪfəkət/",
+          "carefulSpeakerGuide": "BIRTH ser-TIF-ih-kit, main stress on BIRTH. The vowel in birth is the r-colored /ɝ/, and the word ends in voiceless th /θ/, tongue between the teeth.",
+          "fastSpeechFeatures": [
+            "The th of birth runs straight into the s of certificate; keep both sounds distinct.",
+            "The final t of certificate is often unreleased."
+          ],
+          "intonationAndChunking": "Compound stress falls on the first word: a copy of your BIRTH certificate↘.",
+          "keyDifference": "End 'birth' with /θ/, not /s/ or /f/: 'bus certificate' or 'burf certificate' are the typical errors."
         },
-        "usageNotes": "海报标音把 birth 写成近似 bs:rθ 的失真字形，本卡订正为 ˈbɝθ sɚˌtɪfɪkət。birth certificate 是基础身份文件，美国办事常要求带钢印的 certified copy，复印件不算。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "birth certificate",
+              "explanation": "A noun-noun compound; plural 'birth certificates'. Common phrases: 'a copy of your birth certificate', 'order/request a birth certificate', 'the name on your birth certificate'. Parallel compounds: marriage certificate, death certificate."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a county records office counter, a clerk presses an embossing seal onto a cream-colored official document while a young father holding a newborn in a carrier watches, medium shot; soft fluorescent and window light, document text blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɝθ sɚˌtɪfəkət/"
       }
     },
     {
       "id": "09",
       "word": "authentication",
       "chinese": "认证",
-      "ipa": "ɔˌθɛntɪˈkeɪʃən",
+      "ipa": "/ɑˌθɛnəˈkeɪʃn̩/",
       "image": "vocab/identity/09.webp",
       "analysis": {
-        "sense": "The process of proving that a person or thing is really who or what it claims to be.",
-        "definition": "The process of verifying a user's identity before granting access, for example with a password, a code, or a fingerprint.",
-        "examples": [
-          "Two-factor authentication adds an extra layer of security.",
-          "The app failed authentication and locked the account."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "authenticate",
-            "pos": "verb",
-            "chinese": "认证；鉴定真伪"
-          },
-          {
-            "word": "authentic",
-            "pos": "adjective",
-            "chinese": "真实的；正宗的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "verification"
-        ],
-        "history": "源自希腊语 authentikos（真实的、原创的），经拉丁语进入英语，本义是『鉴定为真』。",
-        "mnemonic": "authentic 是『真的』：authentication 就是验明正身的过程。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'authentication' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "科技和安全用语；two-factor authentication（双重认证）是美国产品界面的固定词。"
-        },
+        "translation": "身份验证；认证；鉴定",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国银行和邮箱登录都用 two-factor authentication。",
+          "explanation": "Yes — 'authentication' is the standard American term in tech and security, and also for proving that art, documents or collectibles are genuine.",
           "evidence": [
-            "美国银行 App 提示 authentication required",
-            "two-factor authentication 缩写 2FA"
+            "Apps and banks prompt users to turn on 'two-factor authentication', often shortened to 2FA.",
+            "Auction houses and sneaker resellers advertise 'authentication' of items.",
+            "In casual talk people say 'log in' or 'verify'; 'authentication' belongs to technical and formal register."
           ]
         },
+        "terms": [
+          {
+            "term": "authentication",
+            "chinese": "身份验证；认证；鉴定",
+            "ipa": "/ɔˌθɛntəˈkeɪʃən/",
+            "originalMeaning": "The process of proving that a user is who they claim to be before granting access, or of confirming that an object or document is genuine.",
+            "synonyms": [
+              "verification",
+              "validation",
+              "confirmation"
+            ],
+            "antonyms": [
+              "forgery"
+            ],
+            "examples": [
+              "The app asks for fingerprint authentication every time you open it.",
+              "The signed baseball was sent off for authentication before the auction."
+            ],
+            "historicalEvolution": "From the verb 'authenticate', from Medieval Latin authenticare, from Greek authentikos 'original, genuine'. The noun appears in the 1780s for proving documents genuine; the computer-security sense became dominant in the late 20th century."
+          },
+          {
+            "term": "two-factor authentication",
+            "chinese": "双重身份验证；双因素认证",
+            "ipa": "/ˈtu ˌfæktɚ ɔˌθɛntəˈkeɪʃən/",
+            "originalMeaning": "A login method that requires two different proofs, usually a password plus a code sent to a phone or produced by an app.",
+            "synonyms": [
+              "2FA",
+              "two-step verification",
+              "multi-factor authentication"
+            ],
+            "antonyms": [
+              "single-factor authentication"
+            ],
+            "examples": [
+              "Turn on two-factor authentication so a stolen password alone won't get anyone into your email.",
+              "I couldn't log in at the hotel because two-factor authentication sent the code to my old phone."
+            ],
+            "historicalEvolution": "A security-industry term from the 1980s and 1990s that reached the general public in the 2010s, when major email and banking services began offering it."
+          },
+          {
+            "term": "authenticate",
+            "chinese": "验证；鉴定",
+            "ipa": "/ɔˈθɛntəˌkeɪt/",
+            "originalMeaning": "To prove or confirm that someone or something is genuine, especially a user's identity or a valuable object.",
+            "synonyms": [
+              "verify",
+              "validate",
+              "confirm"
+            ],
+            "antonyms": [
+              "discredit"
+            ],
+            "examples": [
+              "An expert flew in from New York to authenticate the painting.",
+              "The system authenticates users through the company's single sign-on."
+            ],
+            "historicalEvolution": "Recorded in English from the mid-1600s, from Medieval Latin authenticare, from Greek authentes 'one acting on one's own authority'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɔ ˌθɛn tɪ ˈkeɪ ʃən",
-          "fastIpa": "ɔˌθɛntɪˈkeɪʃən",
-          "notes": "五音节，主重音在 ˈkeɪ，-then- 带次重音；th 读清音 /θ/，首音节 /ɔ/ 不要读成 /ɑ/。"
+          "slowIpa": "/ɔ.ˌθɛn.tə.ˈkeɪ.ʃən/",
+          "fastIpa": "/ɑˌθɛnəˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "Five syllables: aw-THEN-tuh-KAY-shun, main stress on KAY, secondary on THEN. The th is voiceless /θ/, tongue between the teeth; many Americans say the first vowel as 'ah'.",
+          "fastSpeechFeatures": [
+            "The t after n often drops: ah-THEN-uh-KAY-shun.",
+            "The ending -tion becomes a syllabic n: KAY-shn."
+          ],
+          "intonationAndChunking": "Inside the phrase the main stress stays on KAY: TWO-fac-tor au-then-ti-CA-tion↘.",
+          "keyDifference": "Use a real /θ/ in -then-: 'au-SEN-ti-ca-tion' or 'au-ZEN-' is the typical Chinese-speaker error."
         },
-        "usageNotes": "海报标音字形失真，本卡订正为 ɔˌθɛntɪˈkeɪʃən。authentication 回答『你是不是你声称的那个人』；verification 偏核对信息真假，两词常连用但侧重不同。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "authentication",
+              "explanation": "Usually uncountable: 'require authentication', 'authentication failed'. Often used as a modifier: 'authentication code', 'authentication method'. Word family: authenticate (verb), authentic (adjective), authenticity (noun, the quality of being genuine). Do not confuse 'authentication' (the process) with 'authenticity' (the quality)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a man pressing his thumb on a laptop's fingerprint sensor while his phone lies beside it lighting up with a blurred notification, in a dim home office at night; screen glow on his hands, no readable screen content. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑˌθɛnəˈkeɪʃn̩/"
       }
     },
     {
       "id": "10",
       "word": "social security number",
       "chinese": "社会安全号码",
-      "ipa": "ˈsoʊʃəl sɪˌkjʊrəti ˈnʌmbɚ",
+      "ipa": "/ˌsoʊʃl̩ səˈkjʊrəɾi ˌnʌmbɚ/",
       "image": "vocab/identity/10.webp",
       "analysis": {
-        "sense": "The nine-digit number the U.S. government gives each person for work and benefits records.",
-        "definition": "A unique nine-digit number assigned by the U.S. Social Security Administration, used to track earnings and benefits and widely used as an identity number for jobs, banking, and taxes.",
-        "examples": [
-          "Never share your social security number by email.",
-          "The form asks for the last four digits of your social security number."
-        ],
-        "forms": [
-          "social security numbers"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "SSN"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "social security（社会保障制度）加 number（号码）：美国 1935 年《社会保障法》后开始发号，最初只为记录养老金账户。",
-        "mnemonic": "social security number 就是美国社保体系给每个人的九位编号，简称 SSN。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'social security number' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "美国行政和金融用语，口语和表格里常简称 SSN；属高度敏感个人信息。"
-        },
+        "translation": "社会安全号码；社保号",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美国特有制度词：Social Security 是美国联邦社保体系，号码由 SSA 签发。",
+          "explanation": "Yes — 'Social Security number' is a uniquely American term for the nine-digit number issued by the Social Security Administration.",
           "evidence": [
-            "美国入职填 I-9 要 social security number",
-            "表格常只问 SSN 后四位"
+            "Employers, banks, landlords and the IRS ask for it, often shortened to 'SSN' or 'Social'.",
+            "It is normally capitalized as 'Social Security number', since Social Security is the name of the federal program.",
+            "Americans say 'the last four of your Social' when a service checks identity by phone.",
+            "The rough British equivalent is the 'National Insurance number'."
           ]
         },
+        "terms": [
+          {
+            "term": "social security number",
+            "chinese": "社会安全号码；社保号",
+            "ipa": "/ˌsoʊʃəl sɪˈkjʊrəti ˌnʌmbɚ/",
+            "originalMeaning": "A unique nine-digit number the US Social Security Administration assigns to citizens and eligible residents, used to track earnings and benefits and widely used as a personal identifier.",
+            "synonyms": [
+              "SSN",
+              "Social"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new job's paperwork asked for my Social Security number and a copy of my passport.",
+              "Never give your Social Security number to someone who calls you out of the blue."
+            ],
+            "historicalEvolution": "Created under the Social Security Act of 1935; the first numbers were issued in late 1936 to track workers' earnings. Its use spread far beyond pensions, becoming the de facto national identity number by the late 20th century."
+          },
+          {
+            "term": "Social Security card",
+            "chinese": "社会安全卡",
+            "ipa": "/ˌsoʊʃəl sɪˈkjʊrəti ˌkɑrd/",
+            "originalMeaning": "The small paper card the Social Security Administration issues showing a person's name and number; it has no photo and is not a form of photo ID.",
+            "synonyms": [
+              "SSN card"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Keep your Social Security card at home in a safe place, not in your wallet.",
+              "HR accepted my passport, so I didn't need to bring my Social Security card."
+            ],
+            "historicalEvolution": "Issued since 1936 together with the number itself; the card's basic paper design has changed little."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsoʊ ʃəl sɪ ˌkjʊr ə ti ˈnʌm bɚ",
-          "fastIpa": "ˈsoʊʃəl sɪˌkjʊrəti ˈnʌmbɚ",
-          "notes": "三个词连读，security 的次重音在 ˌkjʊr，number 重音在 ˈnʌm；social 的 ci 读 /ʃ/。"
+          "slowIpa": "/ˌsoʊ.ʃəl sɪ.ˈkjʊ.rə.ti ˌnʌm.bɚ/",
+          "fastIpa": "/ˌsoʊʃl̩ səˈkjʊrəɾi ˌnʌmbɚ/",
+          "carefulSpeakerGuide": "SO-shul / sih-KYUR-ih-tee / NUM-ber. The strongest stress is on KYUR, with secondary stress on SO and NUM. Keep the y glide in KYUR and the r-colored ending in number.",
+          "fastSpeechFeatures": [
+            "The t in security is flapped: suh-KYUR-uh-dee.",
+            "Social ends in a syllabic dark l: SO-shl.",
+            "The first syllable of security weakens to 'suh'."
+          ],
+          "intonationAndChunking": "So-cial se-CU-ri-ty num-ber↘; when asked by phone: the LAST four of your SO-cial↘.",
+          "keyDifference": "Flap the t in security and stress KYUR; 'se-cu-ri-TY' with a hard t and even syllables marks a non-native speaker."
         },
-        "usageNotes": "⚠️ 海报译『社会保障号码』，这是通用译法；本卡用『社会安全号码』，因为 Social Security 在美国语境的通行译名是社会安全（局/号）。海报标音把 social、security 都写成英文字母拼读，本卡按美式重标。SSN 泄露可致身份盗窃，不要随意提供。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "social security number",
+              "explanation": "A compound noun; plural 'Social Security numbers'. Capitalize 'Social Security' as the program's name; 'number' stays lowercase. Article: 'a Social Security number' (a consonant sound). In speech 'your Social' is a common clipped form."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman at an HR office desk fills in a paper employment form with a pen while an HR manager points to a blank field, close-up from above at an angle; bright office light, the form's printing blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌsoʊʃl̩ səˈkjʊrəɾi ˌnʌmbɚ/"
       }
     },
     {
       "id": "11",
       "word": "verification",
       "chinese": "验证",
-      "ipa": "ˌvɛrɪfɪˈkeɪʃən",
+      "ipa": "/ˌvɛrəfəˈkeɪʃn̩/",
       "image": "vocab/identity/11.webp",
       "analysis": {
-        "sense": "The process of checking that something is true or correct.",
-        "definition": "The act of confirming that information, a document, or an identity is genuine and accurate, often by checking records or asking for proof.",
-        "examples": [
-          "Identity verification takes about two minutes.",
-          "We sent a verification code to your phone."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "verify",
-            "pos": "verb",
-            "chinese": "核实；验证"
-          },
-          {
-            "word": "verifiable",
-            "pos": "adjective",
-            "chinese": "可核实的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "authentication"
-        ],
-        "history": "源自拉丁语 verus（真实的）加 facere（做），本义是『使之被证实为真』。",
-        "mnemonic": "ver- 是『真』：verification 就是核对真假的验证。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'verification' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "行政和科技通用词；verification code（验证码）、identity verification 都是固定搭配。"
-        },
+        "translation": "验证；核实；核查",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国银行登录、开户都要 identity verification。",
+          "explanation": "Yes — 'verification' is the standard American word for checking that information or an identity is true, used in banking, tech and journalism.",
           "evidence": [
-            "美国银行开户要 identity verification",
-            "verification code 是短信验证码的固定说法"
+            "Apps send a 'verification code' by text and ask for 'identity verification' before payments.",
+            "Employers run 'employment verification' and banks do 'income verification' for loans.",
+            "The everyday verb is 'verify' or simply 'check'."
           ]
         },
+        "terms": [
+          {
+            "term": "verification",
+            "chinese": "验证；核实；核查",
+            "ipa": "/ˌvɛrəfəˈkeɪʃən/",
+            "originalMeaning": "The process of checking that information, a document or an identity is true and accurate, usually by comparing it with records or asking for proof.",
+            "synonyms": [
+              "confirmation",
+              "authentication",
+              "validation"
+            ],
+            "antonyms": [
+              "falsification"
+            ],
+            "examples": [
+              "The bank put a hold on the deposit pending verification.",
+              "The newsroom's verification team confirmed the video was filmed last week."
+            ],
+            "historicalEvolution": "From Medieval Latin verificatio, from verificare 'to make true', from Latin verus 'true'. In English from the early 1500s in the sense of proving something true; the identity-checking sense is common from the 20th century."
+          },
+          {
+            "term": "verification code",
+            "chinese": "验证码",
+            "ipa": "/ˌvɛrəfəˈkeɪʃən ˌkoʊd/",
+            "originalMeaning": "A short, single-use number sent by text or email or produced by an app, entered to prove the person signing in controls that phone or account.",
+            "synonyms": [
+              "one-time code",
+              "security code",
+              "passcode"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Enter the six-digit verification code we just texted you.",
+              "Scammers will pretend to be your bank and ask you to read them the verification code."
+            ],
+            "historicalEvolution": "A 21st-century compound that spread with text-message logins in the 2010s."
+          },
+          {
+            "term": "verify",
+            "chinese": "核实；验证",
+            "ipa": "/ˈvɛrəˌfaɪ/",
+            "originalMeaning": "To check or prove that something is true, accurate or genuine.",
+            "synonyms": [
+              "confirm",
+              "check",
+              "validate"
+            ],
+            "antonyms": [
+              "disprove"
+            ],
+            "examples": [
+              "Can you verify your date of birth for me?",
+              "We couldn't verify the claim, so we didn't run the story."
+            ],
+            "historicalEvolution": "From Old French verifier, from Medieval Latin verificare 'to make true', recorded in English from the late 1300s, originally in legal contexts."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌvɛ rɪ fɪ ˈkeɪ ʃən",
-          "fastIpa": "ˌvɛrɪfɪˈkeɪʃən",
-          "notes": "五音节，主重音在 ˈkeɪ，词首带次重音；v 读浊音 /v/，不要读成 /w/。"
+          "slowIpa": "/ˌvɛ.rə.fə.ˈkeɪ.ʃən/",
+          "fastIpa": "/ˌvɛrəfəˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "Five syllables: ver-uh-fuh-KAY-shun, main stress on KAY, light secondary stress on VER. Start with a real v (teeth on lip), not w, and keep the middle syllables weak.",
+          "fastSpeechFeatures": [
+            "The two middle syllables reduce to schwas: ver-uh-fuh.",
+            "The ending -tion becomes a syllabic n: KAY-shn."
+          ],
+          "intonationAndChunking": "Inside the compound the stress falls on KAY, and CODE gets less: the ver-i-fi-CA-tion code↘.",
+          "keyDifference": "Make the opening v buzz against the lower lip; 'wer-i-fi-ca-tion' with a w is the most noticeable mistake."
         },
-        "usageNotes": "海报标音 [,verift'ketʃən] 把 /fɪ/ 写成了 ft，本卡订正为 ˌvɛrɪfɪˈkeɪʃən。verification 核对信息真假，authentication 验明登录者身份，侧重不同。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "verification",
+              "explanation": "Usually uncountable: 'pending verification', 'for verification purposes', 'verification of income'. Often a modifier: 'verification code', 'verification process'. Verb: verify (verified, verifying); adjective: verifiable. Pattern: 'verification of + noun'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man standing in a coffee shop glances from his phone, which has just lit up with a blurred text message, to his laptop where he is about to type, medium close-up; warm café light, screens unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌvɛrəfəˈkeɪʃn̩/"
       }
     },
     {
       "id": "12",
       "word": "citizenship",
       "chinese": "公民身份",
-      "ipa": "ˈsɪtɪzənˌʃɪp",
+      "ipa": "/ˈsɪɾəzn̩ˌʃɪp/",
       "image": "vocab/identity/12.webp",
       "analysis": {
-        "sense": "The legal status of being a citizen of a country, with its rights and duties.",
-        "definition": "The legal relationship between a person and a country, giving the person rights such as voting and holding that country's passport, and duties such as obeying its laws.",
-        "examples": [
-          "She applied for U.S. citizenship after five years as a resident.",
-          "Citizenship gives you the right to vote."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "citizen",
-            "pos": "noun",
-            "chinese": "公民；市民"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "nationality"
-        ],
-        "history": "citizen（公民）加 -ship（状态、身份）：citizen 源自拉丁语 civis（市民），citizenship 就是『作为公民的身份状态』。",
-        "mnemonic": "citizen + ship：公民这个身份本身，就是 citizenship。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'citizenship' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "法律和行政用语；dual citizenship 指双重国籍，citizenship test 指入籍考试。"
-        },
+        "translation": "公民身份；国籍",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国入籍流程叫 naturalization，拿到的是 U.S. citizenship。",
+          "explanation": "Yes — 'citizenship' is the standard American term for the legal status of belonging to a country, and US forms ask for 'citizenship' more often than 'nationality'.",
           "evidence": [
-            "美国入籍宣誓后获得 citizenship",
-            "dual citizenship 是双重国籍的固定说法"
+            "Immigrants 'apply for citizenship' and take the 'citizenship test' through USCIS.",
+            "'Dual citizenship' and 'birthright citizenship' are common in American news.",
+            "It can also mean behaving as a good member of a community, as in 'good citizenship' on school report cards."
           ]
         },
+        "terms": [
+          {
+            "term": "citizenship",
+            "chinese": "公民身份；国籍",
+            "ipa": "/ˈsɪtəzənˌʃɪp/",
+            "originalMeaning": "The legal status of being a citizen of a country, with rights such as voting and holding its passport and duties such as obeying its laws; also the responsible conduct expected of a community member.",
+            "synonyms": [
+              "nationality",
+              "citizenhood"
+            ],
+            "antonyms": [
+              "statelessness"
+            ],
+            "examples": [
+              "My parents became US citizens last year after waiting nearly a decade for citizenship.",
+              "The elementary school gives out awards for good citizenship every month."
+            ],
+            "historicalEvolution": "Formed in English in the early 1600s from 'citizen' plus '-ship'. 'Citizen' comes via Anglo-French citezein from Latin civitas 'city, community of citizens'."
+          },
+          {
+            "term": "dual citizenship",
+            "chinese": "双重国籍",
+            "ipa": "/ˈduəl ˈsɪtəzənˌʃɪp/",
+            "originalMeaning": "The status of being a legal citizen of two countries at once.",
+            "synonyms": [
+              "dual nationality"
+            ],
+            "antonyms": [
+              "single citizenship"
+            ],
+            "examples": [
+              "She has dual citizenship because her mom is Irish.",
+              "China doesn't recognize dual citizenship, so he had to choose."
+            ],
+            "historicalEvolution": "A 20th-century legal term; 'dual nationality' is the more common British and international form."
+          },
+          {
+            "term": "apply for citizenship",
+            "chinese": "申请入籍",
+            "ipa": "/əˈplaɪ fɚ ˈsɪtəzənˌʃɪp/",
+            "originalMeaning": "To file an official application to become a citizen, in the US usually after several years as a green card holder.",
+            "synonyms": [
+              "apply for naturalization",
+              "become naturalized"
+            ],
+            "antonyms": [
+              "renounce one's citizenship"
+            ],
+            "examples": [
+              "You can apply for citizenship five years after getting your green card.",
+              "He finally applied for citizenship so he could vote."
+            ],
+            "historicalEvolution": "An everyday verb-noun collocation; in US law the process is formally called naturalization."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɪ tɪ zən ˌʃɪp",
-          "fastIpa": "ˈsɪtɪzənˌʃɪp",
-          "notes": "四音节，主重音在首音节 ˈsɪ，-ship 带次重音；z 读浊音 /z/，sh 读 /ʃ/。"
+          "slowIpa": "/ˈsɪ.tə.zən.ˌʃɪp/",
+          "fastIpa": "/ˈsɪɾəzn̩ˌʃɪp/",
+          "carefulSpeakerGuide": "Four syllables: SIT-uh-zen-ship, main stress on SIT. The t is flapped in American speech, the middle sound is a buzzing z, not s, and -ship ends cleanly on p.",
+          "fastSpeechFeatures": [
+            "The t is flapped: SID-uh-zn-ship.",
+            "The -zen syllable becomes a syllabic n: SID-uh-zn-ship."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on SIT: DU-al CIT-i-zen-ship / ap-PLY for CIT-izenship↘.",
+          "keyDifference": "Voice the z: 'sit-i-sen-ship' with an s is the common error, along with stressing ZEN."
         },
-        "usageNotes": "海报标音把 /ʃ/ 写成了 l 字形，本卡订正为 ˈsɪtɪzənˌʃɪp。citizenship 强调公民权利义务的法律身份；nationality 偏指国籍归属，两词常混但侧重不同。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "citizenship",
+              "explanation": "Usually uncountable: 'apply for citizenship', 'proof of citizenship', 'US citizenship'. Countable for separate statuses: 'She holds two citizenships', though 'dual citizenship' is more natural. Preposition: 'citizenship of/in a country', but 'US citizenship' or 'French citizenship' is most common. Related: citizen (person), naturalize (verb)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a naturalization ceremony in a federal courthouse hall, a diverse group of new citizens stand with right hands raised, one woman in the foreground wiping a tear, medium shot with small American flags in their hands; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪɾəzn̩ˌʃɪp/"
       }
     },
     {
       "id": "13",
       "word": "biometrics",
       "chinese": "生物识别",
-      "ipa": "ˌbaɪoʊˈmɛtrɪks",
+      "ipa": "/ˌbaɪəˈmɛtrɪks/",
       "image": "vocab/identity/13.webp",
       "analysis": {
-        "sense": "Measurements of the body, such as fingerprints or face shape, used to identify a person.",
-        "definition": "Technology that identifies people by physical traits such as fingerprints, facial features, or iris patterns, used for unlocking phones and for border and security checks.",
-        "examples": [
-          "The phone uses biometrics to unlock the screen.",
-          "Biometrics are collected at the visa appointment."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "biometric",
-            "pos": "adjective",
-            "chinese": "生物识别的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自希腊语 bios（生命）加 metron（测量），本义是『测量生命特征』，现代专指用身体特征识别身份的技术。",
-        "mnemonic": "bio（生命）+ metrics（测量）：量身体特征来认人，就是 biometrics。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'biometrics' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "科技和安防用语；biometric data 指指纹、面部等生物特征数据。"
-        },
+        "translation": "生物识别技术；生物特征",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国签证和入境流程采集 biometrics（指纹和照片）。",
+          "explanation": "Yes — 'biometrics' is the standard American term for identification by fingerprints, face or iris, used in tech, security and immigration.",
           "evidence": [
-            "美国签证面谈后采集 biometrics",
-            "手机 Face ID 是 biometrics 的日常应用"
+            "USCIS schedules applicants for a 'biometrics appointment' to take fingerprints and a photo.",
+            "Phone makers and banks talk about 'biometric login' such as Face ID and fingerprint unlock.",
+            "In casual talk people name the method instead: 'face unlock', 'fingerprint'."
           ]
         },
+        "terms": [
+          {
+            "term": "biometrics",
+            "chinese": "生物识别技术；生物特征",
+            "ipa": "/ˌbaɪoʊˈmɛtrɪks/",
+            "originalMeaning": "The measurement of a person's unique physical traits, such as fingerprints, face or iris, to identify them; also the data collected this way.",
+            "synonyms": [
+              "biometric identification",
+              "biometric data"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new airport gates use biometrics, so you just look into a camera instead of showing your boarding pass.",
+              "Some privacy groups worry about companies storing customers' biometrics."
+            ],
+            "historicalEvolution": "Built from Greek bios 'life' and metron 'measure'. It first meant the statistical study of biological data in the early 1900s; the identification sense took over from the 1980s with computerized fingerprint and face scanning."
+          },
+          {
+            "term": "biometric",
+            "chinese": "生物识别的",
+            "ipa": "/ˌbaɪoʊˈmɛtrɪk/",
+            "originalMeaning": "Relating to identification by unique physical traits, as in 'biometric data', 'biometric passport' or 'biometric login'.",
+            "synonyms": [
+              "biometrical"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bank app lets you switch on biometric login.",
+              "Illinois has a strict law on how companies collect biometric data."
+            ],
+            "historicalEvolution": "The adjective from the same Greek roots; widespread since the 1990s in security contexts."
+          },
+          {
+            "term": "biometrics appointment",
+            "chinese": "生物信息采集预约",
+            "ipa": "/ˌbaɪoʊˈmɛtrɪks əˌpɔɪntmənt/",
+            "originalMeaning": "In US immigration, a scheduled visit to an application support center where an applicant's fingerprints, photo and signature are taken.",
+            "synonyms": [
+              "biometrics screening",
+              "fingerprint appointment"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My green card biometrics appointment is next Tuesday at eight.",
+              "Don't forget your appointment notice when you go to your biometrics appointment."
+            ],
+            "historicalEvolution": "A US immigration term that became standard in the 2000s after USCIS was created in 2003."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌbaɪ oʊ ˈmɛ trɪks",
-          "fastIpa": "ˌbaɪoʊˈmɛtrɪks",
-          "notes": "四音节，主重音在 ˈmɛ，词首带次重音；bio 读 /baɪoʊ/ 两个音节，不要连成一个。"
+          "slowIpa": "/ˌbaɪ.oʊ.ˈmɛ.trɪks/",
+          "fastIpa": "/ˌbaɪəˈmɛtrɪks/",
+          "carefulSpeakerGuide": "Four syllables: by-oh-MET-ricks, main stress on MET. Make the tr cluster tight, like the tr in 'tree', and end with a clear ks.",
+          "fastSpeechFeatures": [
+            "The -o- often weakens to schwa: by-uh-MET-ricks.",
+            "The t before r is pronounced close to 'ch': MECH-ricks."
+          ],
+          "intonationAndChunking": "In the compound the stress stays on MET: bi-o-MET-rics ap-point-ment↘.",
+          "keyDifference": "Stress MET and keep the final ks; 'bio-me-TRICS' or dropping the s are the common slips."
         },
-        "usageNotes": "海报标音 [,batoo'mstnks] 多处失真，本卡订正为 ˌbaɪoʊˈmɛtrɪks。biometrics 形式上是复数、作学科和技术名时按单数用，如 Biometrics is widely used；指采集的指纹、面部等数据时谓语可用复数，如 Biometrics are collected at the appointment。"
+        "grammar": {
+          "structure": "Noun ending in -s (singular or plural verb)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "biometrics",
+              "explanation": "Like 'physics' or 'statistics', it ends in -s. As the field or technology it often takes a singular verb ('Biometrics is replacing passwords'); as the collected data it takes a plural verb ('Your biometrics are stored securely'). The adjective is 'biometric', not 'biometrics' ('biometric data')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at an airport immigration booth, a traveler looks into a small camera while pressing four fingers on a glowing green scanner, an officer watching from the side, medium shot; cool fluorescent light, no screens or signs legible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌbaɪəˈmɛtrɪks/"
       }
     },
     {
       "id": "14",
       "word": "nationality",
       "chinese": "国籍",
-      "ipa": "ˌnæʃəˈnæləti",
+      "ipa": "/ˌnæʃəˈnæləɾi/",
       "image": "vocab/identity/14.webp",
       "analysis": {
-        "sense": "The country a person legally belongs to.",
-        "definition": "The legal status of belonging to a particular country, usually by birth or naturalization; on forms it asks which country's passport you hold.",
-        "examples": [
-          "Please state your nationality on the form.",
-          "He holds dual nationality."
-        ],
-        "forms": [
-          "nationalities"
-        ],
-        "wordFamily": [
-          {
-            "word": "nation",
-            "pos": "noun",
-            "chinese": "国家；民族"
-          },
-          {
-            "word": "national",
-            "pos": "adjective",
-            "chinese": "国家的；全国的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "citizenship"
-        ],
-        "history": "nation（国家）加 -ality：nation 源自拉丁语 natio（出生、族群），nationality 就是『出生归属的国家』。",
-        "mnemonic": "nationality 问的是『你是哪国人』：填表时写国籍。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'nationality' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "表格和行政用语；美国入境表和签证表都有 nationality 一栏。"
-        },
+        "translation": "国籍；民族",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国官方表格用 nationality 问国籍，日常问法是 Where are you from?",
+          "explanation": "Yes — 'nationality' is understood and used in American English, though US forms usually ask for 'citizenship', and in conversation it often loosely means ethnic background.",
           "evidence": [
-            "美国签证表有 nationality 栏",
-            "dual nationality 指双重国籍"
+            "International forms such as visa applications ask for 'nationality'; American government forms prefer 'country of citizenship'.",
+            "In conversation, 'What nationality are you?' is sometimes used to ask about ethnic heritage, which many find awkward; 'Where's your family from?' is more natural.",
+            "US law distinguishes nationals from citizens, so 'nationality' and 'citizenship' are not always identical."
           ]
         },
+        "terms": [
+          {
+            "term": "nationality",
+            "chinese": "国籍；民族",
+            "ipa": "/ˌnæʃəˈnæləti/",
+            "originalMeaning": "The legal status of belonging to a particular country, usually by birth or naturalization; also, loosely, a group of people sharing a common origin, culture or language.",
+            "synonyms": [
+              "citizenship",
+              "national origin"
+            ],
+            "antonyms": [
+              "statelessness"
+            ],
+            "examples": [
+              "The visa form asks for your nationality and passport number.",
+              "Our team has people of six different nationalities."
+            ],
+            "historicalEvolution": "Formed in English in the late 1600s from 'national' plus '-ity', at first meaning national character. The legal sense of belonging to a state developed in the 1800s with modern passports and naturalization laws."
+          },
+          {
+            "term": "dual nationality",
+            "chinese": "双重国籍",
+            "ipa": "/ˈduəl ˌnæʃəˈnæləti/",
+            "originalMeaning": "The status of being a national of two countries at once; the same idea Americans more often call dual citizenship.",
+            "synonyms": [
+              "dual citizenship"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Because she was born in Canada to American parents, she has dual nationality.",
+              "Check whether your home country allows dual nationality before you naturalize."
+            ],
+            "historicalEvolution": "A legal term from the late 1800s, more frequent in British and international usage than in American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌnæ ʃə ˈnæ lə ti",
-          "fastIpa": "ˌnæʃəˈnæləti",
-          "notes": "五音节，主重音在第三音节 ˈnæ，词首带次重音；ti 读 /ʃ/，词尾 -ty 弱读 /ti/。"
+          "slowIpa": "/ˌnæ.ʃə.ˈnæ.lə.ti/",
+          "fastIpa": "/ˌnæʃəˈnæləɾi/",
+          "carefulSpeakerGuide": "Five syllables: nash-uh-NAL-ih-tee, main stress on NAL. Both stressed vowels are the American /æ/ of 'cat'; the other syllables are weak.",
+          "fastSpeechFeatures": [
+            "The final t is flapped: nash-uh-NAL-uh-dee.",
+            "The second syllable reduces to schwa."
+          ],
+          "intonationAndChunking": "The stress shifts from NA in 'nation' to NAL here: what's your na-tion-AL-i-ty↘ / DU-al na-tion-AL-ity↘.",
+          "keyDifference": "Move the stress to NAL; keeping it on the first syllable as in 'nation' is the common mistake."
         },
-        "usageNotes": "海报标音字形失真，本卡订正为 ˌnæʃəˈnæləti。nationality 是国籍归属，citizenship 是公民法律身份；在美国表格里 nationality 填护照所属国。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "nationality",
+              "explanation": "Uncountable as a status ('proof of nationality'); countable for a particular country or group ('people of many nationalities'). Plural: nationalities. To give your nationality, use an adjective: 'I'm Chinese', not 'My nationality is China'. Related: nation, national, nationalism."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright university common room, a group of international students from several backgrounds sit around a table sharing snacks and laughing, medium-wide shot from eye level; soft daylight from large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌnæʃəˈnæləɾi/"
       }
     },
     {
       "id": "15",
       "word": "photograph",
       "chinese": "照片",
-      "ipa": "ˈfoʊtəˌɡræf",
+      "ipa": "/ˈfoʊɾəɡræf/",
       "image": "vocab/identity/15.webp",
       "analysis": {
-        "sense": "A picture made with a camera.",
-        "definition": "An image recorded by a camera, printed or digital; passport and ID applications require a recent photograph of the face.",
-        "examples": [
-          "Please attach a recent photograph to the form.",
-          "She took a photograph of the mountains."
-        ],
-        "forms": [
-          "photographs"
-        ],
-        "wordFamily": [
-          {
-            "word": "photography",
-            "pos": "noun",
-            "chinese": "摄影"
-          },
-          {
-            "word": "photographer",
-            "pos": "noun",
-            "chinese": "摄影师"
-          },
-          {
-            "word": "photographic",
-            "pos": "adjective",
-            "chinese": "摄影的；照片的"
-          }
-        ],
-        "synonyms": [
-          "photo"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自希腊语 phos（光）加 graphein（描画），19 世纪造词，本义是『用光画出来的图』。",
-        "mnemonic": "photo（光）+ graph（画）：用光画的图，就是 photograph 照片。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'photograph' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和正式场合都用；口语多说简称 photo，正式表格和证件要求里写 photograph。"
-        },
+        "translation": "照片；相片",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国护照申请要求 passport photograph，口语说 passport photo。",
+          "explanation": "Yes — 'photograph' is correct American English, but it is formal; in everyday speech Americans say 'photo' or 'picture'.",
           "evidence": [
-            "美国护照照片规格叫 passport photo",
-            "证件表要求 recent photograph"
+            "Official instructions say 'submit a recent color photograph'; people at the pharmacy ask for a 'passport photo'.",
+            "'Take a picture' is the most common everyday phrase; 'take a photograph' sounds formal or artistic.",
+            "Museums and galleries use 'photograph' for prints as artworks."
           ]
         },
+        "terms": [
+          {
+            "term": "photograph",
+            "chinese": "照片；相片",
+            "ipa": "/ˈfoʊtəˌɡræf/",
+            "originalMeaning": "An image made with a camera, printed or digital. Formal in register; 'photo' and 'picture' are the everyday words.",
+            "synonyms": [
+              "photo",
+              "picture",
+              "snapshot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The application requires a recent photograph taken within the last six months.",
+              "A black-and-white photograph of my grandparents' wedding hangs in the hallway."
+            ],
+            "historicalEvolution": "Coined in 1839 by the English scientist Sir John Herschel from Greek photo- 'light' and -graph 'something written or drawn', literally 'drawing with light'. The short form 'photo' appeared by the 1860s."
+          },
+          {
+            "term": "take a photograph",
+            "chinese": "拍照",
+            "ipa": "/ˈteɪk ə ˈfoʊtəˌɡræf/",
+            "originalMeaning": "To make a photograph with a camera or phone; the formal version of 'take a picture'.",
+            "synonyms": [
+              "take a picture",
+              "snap a photo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Visitors may not take photographs inside the courtroom.",
+              "He took a photograph of the damage for the insurance claim."
+            ],
+            "historicalEvolution": "'Take' has been the standard verb with photographs since the 1840s. Note the collocation: 'take' a photograph, not 'make' or 'shoot' in formal use."
+          },
+          {
+            "term": "photo ID",
+            "chinese": "带照片的身份证件",
+            "ipa": "/ˈfoʊtoʊ ˌaɪˈdi/",
+            "originalMeaning": "Any official identity card that includes the holder's photograph, such as a driver's license or passport.",
+            "synonyms": [
+              "photo identification",
+              "picture ID"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You need a valid photo ID to pick up the tickets.",
+              "The pharmacy asked for photo ID before giving me the prescription."
+            ],
+            "historicalEvolution": "An American abbreviation compound from the 1970s, combining 'photo' with 'ID' for identification."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfoʊ tə ˌɡræf",
-          "fastIpa": "ˈfoʊtəˌɡræf",
-          "notes": "三音节，主重音在首音节 ˈfoʊ，-graph 带次重音；ph 读 /f/，第二音节弱读 /tə/。"
+          "slowIpa": "/ˈfoʊ.tə.ˌɡræf/",
+          "fastIpa": "/ˈfoʊɾəɡræf/",
+          "carefulSpeakerGuide": "Three syllables: FOH-tuh-graf, main stress on FOH, secondary on graf. The t is flapped, the middle syllable is a weak schwa, and graf uses the American /æ/ of 'cat'.",
+          "fastSpeechFeatures": [
+            "The t is flapped: FOH-duh-graf.",
+            "The final f is light but must be heard."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on PHO: take a PHO-to-graph↘ / a re-cent PHO-tograph↘.",
+          "keyDifference": "Stress the first syllable: pho-TO-graph is a mix-up with 'photographer' (pho-TOG-ra-pher) and 'photography'."
         },
-        "usageNotes": "海报标音 ['footegreet] 把元音全标错，本卡订正为 ˈfoʊtəˌɡræf。photograph 是照片，photographer 是摄影师，photography 是摄影这门技艺，别混。"
+        "grammar": {
+          "structure": "Countable noun (also a verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "photograph",
+              "explanation": "Takes an article and plural: 'a photograph', 'photographs'. Preposition: 'a photograph of someone', 'in the photograph'. As a verb ('to photograph someone') it is formal. Stress moves in the family: PHO-to-graph, pho-TOG-ra-pher, pho-to-GRAPH-ic."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a pharmacy photo corner, a young man stands against a plain white backdrop while an employee holds a camera at eye level to take his ID picture, shot from the side at medium distance; even, bright lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfoʊɾəɡræf/"
       }
     },
     {
       "id": "16",
       "word": "residence",
       "chinese": "居住地",
-      "ipa": "ˈrɛzɪdəns",
+      "ipa": "/ˈrɛzədəns/",
       "image": "vocab/identity/16.webp",
       "analysis": {
-        "sense": "The place where a person lives.",
-        "definition": "A person's home or the place where they officially live; on forms, your residence is your home address, and proof of residence shows where you live.",
-        "examples": [
-          "Please list your current residence.",
-          "Proof of residence is required for enrollment."
-        ],
-        "forms": [
-          "residences"
-        ],
-        "wordFamily": [
-          {
-            "word": "resident",
-            "pos": "noun",
-            "chinese": "居民；住户"
-          },
-          {
-            "word": "reside",
-            "pos": "verb",
-            "chinese": "居住"
-          },
-          {
-            "word": "residential",
-            "pos": "adjective",
-            "chinese": "住宅的；居住的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 residere（坐下、停留），re- 加 sedere（坐），本义是『安顿下来住的地方』。",
-        "mnemonic": "residence 是『安顿下来的地方』：正式说法里的居住地、住所。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'residence' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "正式和行政用语，日常说 home 或 address；proof of residence 指居住证明。"
-        },
+        "translation": "住所；居住地；居留",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国学校和 DMV 办事要 proof of residence。",
+          "explanation": "Yes — 'residence' is standard American usage, but formal: forms ask for your 'place of residence' or 'proof of residence', while in speech people say 'home' or 'where I live'.",
           "evidence": [
-            "美国 DMV 要 proof of residence",
-            "表格的 residence 一栏填现住址"
+            "DMVs and schools ask for 'proof of residence', such as a utility bill or lease.",
+            "Real estate and news use it for a home, as in 'a private residence' or 'the governor's residence'.",
+            "In immigration, 'permanent residence' is the status a green card gives."
           ]
         },
+        "terms": [
+          {
+            "term": "residence",
+            "chinese": "住所；居住地；居留",
+            "ipa": "/ˈrɛzədəns/",
+            "originalMeaning": "The place where a person lives, especially as officially recorded; also the fact of living somewhere. Formal register; everyday speech prefers 'home' or 'address'.",
+            "synonyms": [
+              "home",
+              "address",
+              "domicile"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The school district asked for two proofs of residence before enrolling our daughter.",
+              "The fire started in a private residence on Maple Street."
+            ],
+            "historicalEvolution": "From Old French residence, from Medieval Latin residentia, from Latin residere 'to remain behind, settle', recorded in English from the late 1300s. Its official sense in law and on forms has been steady for centuries."
+          },
+          {
+            "term": "proof of residence",
+            "chinese": "居住证明",
+            "ipa": "/ˈpruf əv ˈrɛzədəns/",
+            "originalMeaning": "A document, such as a utility bill, lease or bank statement, that shows where a person lives, required for things like a driver's license or school enrollment.",
+            "synonyms": [
+              "proof of address"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bring a recent electric bill as proof of residence.",
+              "The library card application needs a photo ID and proof of residence."
+            ],
+            "historicalEvolution": "A bureaucratic set phrase common in American administrative usage since the 20th century."
+          },
+          {
+            "term": "permanent residence",
+            "chinese": "永久居留权",
+            "ipa": "/ˈpɝmənənt ˈrɛzədəns/",
+            "originalMeaning": "The legal right to live in a country indefinitely without being a citizen; in the US, the status shown by a green card.",
+            "synonyms": [
+              "green card status",
+              "permanent residency"
+            ],
+            "antonyms": [
+              "temporary residence"
+            ],
+            "examples": [
+              "After five years of permanent residence, she applied for citizenship.",
+              "His employer sponsored him for permanent residence."
+            ],
+            "historicalEvolution": "An immigration-law term; the US 'lawful permanent resident' category dates from the Immigration and Nationality Act of 1952."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛ zɪ dəns",
-          "fastIpa": "ˈrɛzɪdəns",
-          "notes": "三音节，重音在首音节 ˈrɛ；s 读浊音 /z/，词尾 -ence 弱读 /əns/。"
+          "slowIpa": "/ˈrɛ.zə.dəns/",
+          "fastIpa": "/ˈrɛzədəns/",
+          "carefulSpeakerGuide": "Three syllables: REZ-ih-dense, stress on REZ. Use a buzzing z, not s, and reduce the second and third syllables.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to schwa: REZ-uh-dns.",
+            "The last syllable can lose its vowel: REZ-uh-dns."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on RES: PROOF of RES-idence↘ / PER-ma-nent RES-idence↘.",
+          "keyDifference": "Voice the z: 'reh-si-dence' with an s is the usual error."
         },
-        "usageNotes": "海报标音 ['rezıdans] 词尾元音标错，本卡订正为 ˈrɛzɪdəns。此处 residence 是居住地、住所；《签证》主题里 residence 指居留身份，如 permanent residence（永久居留）。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "residence",
+              "explanation": "Countable for a home ('a private residence', 'two residences'); uncountable for the fact or status of living somewhere ('proof of residence', 'take up residence'). Related: reside (formal verb), resident (person), residency (status, and also a doctor's training period). 'In residence' means living or working at a place, as in 'artist in residence'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a DMV service counter, a woman slides a folded utility bill and an apartment lease toward a clerk who checks them, medium shot from the side; flat fluorescent light, all papers blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛzədəns/"
       }
     },
     {
       "id": "17",
       "word": "fingerprint",
       "chinese": "指纹",
-      "ipa": "ˈfɪŋɡɚˌprɪnt",
+      "ipa": "/ˈfɪŋɡɚprɪn(t)/",
       "image": "vocab/identity/17.webp",
       "analysis": {
-        "sense": "The pattern of lines on a fingertip, used to identify a person.",
-        "definition": "The unique pattern of ridges on the tip of a finger, left as a mark on surfaces and recorded by police and border agencies to identify people.",
-        "examples": [
-          "The scanner reads your fingerprint to unlock the door.",
-          "Police found a fingerprint on the glass."
-        ],
-        "forms": [
-          "fingerprints"
-        ],
-        "wordFamily": [
-          {
-            "word": "fingerprint",
-            "pos": "verb",
-            "chinese": "采指纹；按指纹识别"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "finger（手指）加 print（印记）：指尖纹路留下的印记，就是 fingerprint。",
-        "mnemonic": "finger + print：手指留下的印，就是指纹。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'fingerprint' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和安防都用；fingerprint scanner 指指纹扫描仪，动词 fingerprint 指采指纹。"
-        },
+        "translation": "指纹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国签证、入境和背景调查都要采 fingerprints。",
+          "explanation": "Yes — 'fingerprint' is the standard American word for the ridge pattern on a fingertip and the mark it leaves.",
           "evidence": [
-            "美国入境时按 fingerprint",
-            "手机 fingerprint unlock 是日常说法"
+            "Police, immigration and background checks all speak of 'getting fingerprinted'.",
+            "Phones advertise 'fingerprint unlock' and 'fingerprint sensors'.",
+            "Figuratively, 'fingerprints are all over it' means someone's influence is obvious."
           ]
         },
+        "terms": [
+          {
+            "term": "fingerprint",
+            "chinese": "指纹",
+            "ipa": "/ˈfɪŋɡɚˌprɪnt/",
+            "originalMeaning": "The unique pattern of curved ridges on the tip of a finger, or the mark it leaves on a surface, used to identify a person.",
+            "synonyms": [
+              "print",
+              "thumbprint"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I unlock my phone with my fingerprint.",
+              "The detective dusted the window for fingerprints."
+            ],
+            "historicalEvolution": "A compound of 'finger' and 'print' recorded from the 1850s. Fingerprinting as an identification method was developed in the late 1800s by Henry Faulds, Francis Galton and Edward Henry, and US police adopted it in the early 1900s."
+          },
+          {
+            "term": "get fingerprinted",
+            "chinese": "按指纹；采集指纹",
+            "ipa": "/ˈɡɛt ˈfɪŋɡɚˌprɪntɪd/",
+            "originalMeaning": "To have one's fingerprints taken officially, for a background check, a job, immigration or after an arrest.",
+            "synonyms": [
+              "have one's prints taken"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Teachers in our state have to get fingerprinted before they can work with kids.",
+              "He got fingerprinted and photographed at the police station."
+            ],
+            "historicalEvolution": "Uses the verb 'fingerprint', recorded from the early 1900s, with the passive 'get' construction common in American speech."
+          },
+          {
+            "term": "leave fingerprints",
+            "chinese": "留下指纹；留下痕迹",
+            "ipa": "/ˈliv ˈfɪŋɡɚˌprɪnts/",
+            "originalMeaning": "To leave finger marks on a surface; figuratively, to leave clear signs of one's involvement in something.",
+            "synonyms": [
+              "leave traces",
+              "leave marks"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids left fingerprints all over the glass door.",
+              "The new CEO's fingerprints are all over the company's strategy."
+            ],
+            "historicalEvolution": "The literal phrase came with forensic fingerprinting in the early 1900s; the figurative 'fingerprints all over' something became common in political journalism in the later 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɪŋ ɡɚ ˌprɪnt",
-          "fastIpa": "ˈfɪŋɡɚˌprɪnt",
-          "notes": "两部分，主重音在 ˈfɪŋ，print 带次重音；ng 读 /ŋɡ/，ger 儿化成 /ɡɚ/。"
+          "slowIpa": "/ˈfɪŋ.ɡɚ.ˌprɪnt/",
+          "fastIpa": "/ˈfɪŋɡɚprɪn(t)/",
+          "carefulSpeakerGuide": "Three syllables: FING-ger-print, main stress on FING. Say the ng plus a real g (FING-ger, not FING-er), keep the r-colored -er, and finish with nt.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or dropped: FING-ger-prin.",
+            "The plural 'fingerprints' blends to FING-ger-prins in fast speech."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on FIN: get FIN-ger-print-ed / dust for FIN-ger-prints↘.",
+          "keyDifference": "Pronounce the g in 'finger' /ŋɡ/; dropping it makes it sound like 'fing-er' (as in 'singer')."
         },
-        "usageNotes": "海报标音直接把英文字母当音标写，本卡按美式标为 ˈfɪŋɡɚˌprɪnt。每个人的 fingerprint 独一无二，是生物识别里最常用的一种。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fingerprint",
+              "explanation": "Countable: 'a fingerprint', 'fingerprints'. Also a regular verb, usually passive: 'be/get fingerprinted'. Common phrases: 'dust for fingerprints', 'take someone's fingerprints', 'fingerprint scanner'. Clipped plural 'prints' is common in police talk."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: extreme close-up of a forensic technician's gloved hand brushing gray powder over a glass tabletop, revealing a clear whorled fingerprint, shallow depth of field; cool directional light raking across the surface. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɪŋɡɚprɪn(t)/"
       }
     },
     {
       "id": "18",
       "word": "signature",
       "chinese": "签名",
-      "ipa": "ˈsɪɡnətʃɚ",
+      "ipa": "/ˈsɪɡnətʃɚ/",
       "image": "vocab/identity/18.webp",
       "analysis": {
-        "sense": "A person's name written by hand, used to show agreement or identity.",
-        "definition": "The way a person writes their name by hand on a document to show they wrote it or agree with it; banks and officials compare signatures to verify identity.",
-        "examples": [
-          "Please put your signature at the bottom of the form.",
-          "The signature on the check did not match."
-        ],
-        "forms": [
-          "signatures"
-        ],
-        "wordFamily": [
-          {
-            "word": "sign",
-            "pos": "verb",
-            "chinese": "签名；签署"
-          },
-          {
-            "word": "signatory",
-            "pos": "noun",
-            "chinese": "签署人；签约方"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "autograph"
-        ],
-        "history": "源自拉丁语 signare（做标记），sign- 是『记号』，signature 就是亲手写下的身份记号。",
-        "mnemonic": "sign（记号）加 -ature：亲手写的记号，就是 signature 签名。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'signature' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和行政都用；electronic signature（电子签名）在美国具法律效力。"
-        },
+        "translation": "签名；签字",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国银行和合同都认 signature，电子签名叫 e-signature。",
+          "explanation": "Yes — 'signature' is the standard word for a person's handwritten name on a document; Americans also say 'John Hancock' jokingly.",
           "evidence": [
-            "美国合同末尾要 signature 和日期",
-            "e-signature 是电子签名的固定说法"
+            "Forms say 'signature' and 'date' on the bottom lines; clerks say 'sign here' or 'I just need your signature'.",
+            "'Put your John Hancock here' is a playful American idiom, after the large signature on the Declaration of Independence.",
+            "In sports and celebrity culture, an 'autograph' is a signature given to a fan, not on a legal document."
           ]
         },
+        "terms": [
+          {
+            "term": "signature",
+            "chinese": "签名；签字",
+            "ipa": "/ˈsɪɡnətʃɚ/",
+            "originalMeaning": "A person's name written in their own distinctive handwriting on a document to show they wrote it, approve it or agree to it.",
+            "synonyms": [
+              "autograph",
+              "John Hancock"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bank rejected the check because the signature didn't match.",
+              "I need your signature on page three and your initials on page four."
+            ],
+            "historicalEvolution": "From Medieval Latin signatura, from Latin signare 'to mark, sign', from signum 'mark'. It entered English in the 1530s and meant a sign-manual or seal before it settled on a handwritten name."
+          },
+          {
+            "term": "electronic signature",
+            "chinese": "电子签名",
+            "ipa": "/ɪˌlɛkˈtrɑnɪk ˈsɪɡnətʃɚ/",
+            "originalMeaning": "A signature added to a digital document by typing, drawing or clicking, legally valid in the US since the federal ESIGN Act of 2000.",
+            "synonyms": [
+              "e-signature",
+              "digital signature"
+            ],
+            "antonyms": [
+              "wet signature"
+            ],
+            "examples": [
+              "We signed the whole lease with electronic signatures and never met the landlord.",
+              "The form accepts an electronic signature, so you don't need to print it."
+            ],
+            "historicalEvolution": "A legal and tech term from the 1990s; the ESIGN Act of 2000 gave electronic signatures legal force across the US."
+          },
+          {
+            "term": "forge a signature",
+            "chinese": "伪造签名",
+            "ipa": "/ˈfɔrdʒ ə ˈsɪɡnətʃɚ/",
+            "originalMeaning": "To copy another person's signature illegally to deceive, for example on a check or contract.",
+            "synonyms": [
+              "fake a signature"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He forged his mom's signature on the permission slip.",
+              "The lawyer was charged with forging clients' signatures on settlement checks."
+            ],
+            "historicalEvolution": "'Forge' meant to shape metal in Middle English; the sense 'to make a fraudulent copy' developed in the 1300s and has paired with 'signature' since the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɪɡ nə tʃɚ",
-          "fastIpa": "ˈsɪɡnətʃɚ",
-          "notes": "三音节，重音在首音节 ˈsɪɡ；g 要发音，ture 读 /tʃɚ/，不要按 sign 的读音类推丢掉 g。"
+          "slowIpa": "/ˈsɪɡ.nə.tʃɚ/",
+          "fastIpa": "/ˈsɪɡnətʃɚ/",
+          "carefulSpeakerGuide": "Three syllables: SIG-nuh-cher, stress on SIG. Pronounce the g (unlike in 'sign'), reduce the middle syllable to schwa, and end with an r-colored 'cher', not 'chew'.",
+          "fastSpeechFeatures": [
+            "The g is often unreleased before n: SIG-nuh-cher.",
+            "The ending -ture is /tʃɚ/ with the r fully pronounced."
+          ],
+          "intonationAndChunking": "In phrases the stress stays on SIG: I just need your SIG-na-ture↘ / e-LEC-tron-ic SIG-nature↘.",
+          "keyDifference": "Say the g in 'signature' even though 'sign' has a silent g, and finish with /tʃɚ/."
         },
-        "usageNotes": "海报标音 ['siqnatjer] 把 g 写成了 q 字形，本卡订正为 ˈsɪɡnətʃɚ。signature 是文件上的签名；autograph 是名人给粉丝的亲笔签名，别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "signature",
+              "explanation": "Countable: 'a signature', 'signatures'. Typical phrases: 'need/collect signatures', 'put your signature on', 'a petition with 10,000 signatures'. The verb is 'sign' (not 'signature'): 'Please sign here.' As a modifier it means characteristic: 'the chef's signature dish'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a woman's hand signing her name with a blue pen on the bottom line of a printed contract at a wooden desk, a set of house keys beside the paper; warm side light, the printed text blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪɡnətʃɚ/"
       }
     },
     {
       "id": "19",
       "word": "address",
       "chinese": "地址",
-      "ipa": "ˈæˌdrɛs",
+      "ipa": "/ˈædrəs/",
       "image": "vocab/identity/19.webp",
       "analysis": {
-        "sense": "The details of where a building is — street, number, city — used so mail or deliveries can find it.",
-        "definition": "An address is the written location of a home or business, given so that letters or packages can be brought to the right place.",
-        "examples": [
-          "Please double-check your shipping address.",
-          "What's your home address?"
-        ],
-        "forms": [
-          "addresses"
-        ],
-        "wordFamily": [
-          {
-            "word": "address",
-            "pos": "verb",
-            "chinese": "处理；向……讲话"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "address 经古法语来自拉丁语 directus『笔直的、直接的』一系，本义是『把话或东西径直送向某人』，后来专指信件和包裹要送达的地点。",
-        "mnemonic": "address 是『径直送达的去向』：写清地址，信件包裹才送得到。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about identity showing the English word 'address' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和正式场合都用，表单里高频；shipping address（收货地址）、home address（家庭地址）都是固定说法。"
-        },
+        "translation": "地址；住址",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国地址格式为街道、城市、州缩写加 ZIP code。",
+          "explanation": "Yes — 'address' is the universal word for the location where mail and packages are delivered; many Americans stress the first syllable for this noun.",
           "evidence": [
-            "美国结账页的 shipping address 表单",
-            "包裹面单上的 delivery address"
+            "Forms ask for 'mailing address', 'home address' and 'billing address'.",
+            "American usage often stresses AD-dress for the noun and ad-DRESS for the verb, though both stresses occur for the noun.",
+            "'Email address' and 'IP address' extend the word to digital locations."
           ]
         },
+        "terms": [
+          {
+            "term": "address",
+            "chinese": "地址；住址",
+            "ipa": "/ˈædrɛs/ also /əˈdrɛs/",
+            "originalMeaning": "The details of where a building is, including number, street, city and ZIP code, used for mail, deliveries and records; also an email or web location.",
+            "synonyms": [
+              "location",
+              "residence"
+            ],
+            "antonyms": [],
+            "examples": [
+              "What address should I ship the package to?",
+              "Please update your address with the post office before you move."
+            ],
+            "historicalEvolution": "From Old French adresser 'to direct, straighten', from Vulgar Latin addirectiare, related to Latin directus 'straight'. It first meant to direct or aim; the sense of directions written on a letter arose in the 1700s, then the place itself."
+          },
+          {
+            "term": "mailing address",
+            "chinese": "邮寄地址",
+            "ipa": "/ˈmeɪlɪŋ ˌædrɛs/",
+            "originalMeaning": "The address where a person receives mail, which may differ from where they live, such as a PO box.",
+            "synonyms": [
+              "postal address"
+            ],
+            "antonyms": [
+              "physical address"
+            ],
+            "examples": [
+              "My mailing address is a PO box because the mail carrier doesn't come up our road.",
+              "Enter a mailing address if it's different from your home address."
+            ],
+            "historicalEvolution": "An American compound; 'mail' is the usual US word, while British English prefers 'postal address'."
+          },
+          {
+            "term": "forwarding address",
+            "chinese": "转寄地址",
+            "ipa": "/ˈfɔrwɚdɪŋ ˌædrɛs/",
+            "originalMeaning": "A new address left with the post office or a former landlord so mail sent to the old one can be sent on.",
+            "synonyms": [
+              "new address"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't forget to leave a forwarding address when you move out.",
+              "The tenant moved out without leaving a forwarding address."
+            ],
+            "historicalEvolution": "From 'forward' in the sense 'to send on to a further destination', used of mail since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæ ˌdrɛs",
-          "fastIpa": "ˈæˌdrɛs",
-          "notes": "名词重音在首音节 /ˈæ/，第二音节带次重音；不要按动词的后重音读。"
+          "slowIpa": "/ˈæ.drɛs/",
+          "fastIpa": "/ˈædrəs/",
+          "carefulSpeakerGuide": "Two syllables: AD-dress for the noun, stress on AD with the /æ/ of 'cat'; ad-DRESS is also heard for the noun and is the only form for the verb. Make dr a tight cluster, like the start of 'dress'.",
+          "fastSpeechFeatures": [
+            "The second vowel can reduce toward schwa: AD-drus.",
+            "The dr cluster sounds close to 'jr': AD-jress."
+          ],
+          "intonationAndChunking": "In compounds the first word is stressed: MAIL-ing address / for-WARD-ing address↘; alone: what's your AD-dress↗.",
+          "keyDifference": "Use a tight /dr/ cluster without an extra vowel; 'ad-de-ress' with three syllables is a common error."
         },
-        "usageNotes": "海报标音 [e'dres] 首音节元音标错、重音放错，本卡订正为 ˈæˌdrɛs，名词重音在前。⚠️ 美国地址顺序是门牌街道、城市、州、ZIP code，和中文地址从大到小正好相反，填错顺序包裹会寄丢。"
+        "grammar": {
+          "structure": "Countable noun (also a verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "address",
+              "explanation": "Countable: 'an address', 'addresses'. Prepositions: 'at an address' ('I live at 12 Oak Street'), 'send it to my address', 'my address is...'. As a verb it means to write an address on, or to deal with or speak to: 'address a problem', 'address the nation'. Common error: 'my house address' (just 'my address' or 'my home address')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a delivery driver on a suburban sidewalk glances from a parcel in his hands to the house numbers beside a front door, medium shot from the street; late afternoon sun, the parcel label and numbers blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈædrəs/"
       }
     }
   ]

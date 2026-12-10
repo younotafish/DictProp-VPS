@@ -12,1153 +12,1750 @@
       "id": "01",
       "word": "stigma",
       "chinese": "污名",
-      "ipa": "ˈstɪɡmə",
+      "ipa": "/ˈstɪɡmə/",
       "image": "vocab/prejudice-stereotypes/01.webp",
       "analysis": {
-        "sense": "A mark of shame or disapproval attached to a person, a condition, or a group, so that others judge them unfairly.",
-        "definition": "A strong feeling of disapproval in society that unfairly marks a person or group, for example around mental illness, addiction, or a criminal record.",
-        "examples": [
-          "There's still a real stigma around asking for help with depression.",
-          "He worked hard to overcome the stigma of having dropped out of college."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "stigmatize",
-            "pos": "verb",
-            "chinese": "使背负污名"
-          },
-          {
-            "word": "stigmatized",
-            "pos": "adjective",
-            "chinese": "被污名化的"
-          }
-        ],
-        "synonyms": [
-          "shame",
-          "disgrace",
-          "mark of shame"
-        ],
-        "antonyms": [
-          "honor",
-          "respect",
-          "acceptance"
-        ],
-        "confusables": [
-          "stigmata",
-          "enigma"
-        ],
-        "history": "源自希腊语 stigma（刺青、烙印），古代指奴隶或罪犯身上的标记；16 世纪进入英语后由『身上的烙印』引申为『名声上的污点』，社会学里专指让一群人被看低的污名。",
-        "mnemonic": "stigma 就是盖在名声上的一个『烙印』：肉体上没有伤，社会眼光却先给你打了个叉——想到烙印，就记住污名。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'stigma' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "社会议题、心理健康和新闻报道里的常用词，语气严肃中性；日常聊天谈社会偏见时也自然。"
-        },
+        "translation": "污名；耻辱的标记",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国心理健康、公共政策讨论里的高频词。",
+          "explanation": "Yes — stigma is the standard American word for the shame society attaches to a condition or group, used the same way in British English.",
           "evidence": [
-            "美国心理健康倡导中常说 fight the stigma around mental illness",
-            "美式读法尾音是弱化的 /mə/，海报标的 [e] 已按美式订正"
+            "American public-health campaigns and news coverage routinely speak of the stigma of mental illness, addiction, or HIV.",
+            "Common in both everyday and formal registers; 'social stigma' is a fixed pairing in US journalism and academia.",
+            "The everyday plural is 'stigmas'; 'stigmata' is reserved for the religious sense of Christ's wounds."
           ]
         },
+        "terms": [
+          {
+            "term": "stigma",
+            "chinese": "污名；耻辱",
+            "ipa": "/ˈstɪɡmə/",
+            "originalMeaning": "A strong sense of disapproval or shame that society attaches to a particular condition, circumstance, or group, causing people to be judged and excluded. Neutral-to-formal; usually followed by 'of', 'around', or 'attached to'.",
+            "synonyms": [
+              "shame",
+              "disgrace",
+              "taint",
+              "mark of shame"
+            ],
+            "antonyms": [
+              "acceptance",
+              "respectability"
+            ],
+            "examples": [
+              "There's still a lot of stigma around asking for help with depression.",
+              "She worried that a felony record would carry a stigma for the rest of her life."
+            ],
+            "historicalEvolution": "Borrowed in the late 1500s from Latin, from Greek stigma, a mark made by a pointed instrument, from stizein 'to prick'. It first meant a brand burned into the skin of a slave or criminal, and by the early 1600s it had the figurative sense of a mark of disgrace."
+          },
+          {
+            "term": "social stigma",
+            "chinese": "社会污名",
+            "ipa": "/ˌsoʊʃəl ˈstɪɡmə/",
+            "originalMeaning": "Disapproval directed at people by society at large because of a trait or circumstance seen as shameful, such as unemployment, divorce, or a disability.",
+            "synonyms": [
+              "social disgrace",
+              "public shame"
+            ],
+            "antonyms": [
+              "social acceptance"
+            ],
+            "examples": [
+              "Divorce doesn't carry the social stigma it did in our grandparents' day.",
+              "The study looked at how social stigma keeps people from getting tested."
+            ],
+            "historicalEvolution": "A modern combination of 'social' and 'stigma' that spread through 20th-century sociology, especially after Erving Goffman's 1963 book on stigma, and is now standard in news and policy writing."
+          },
+          {
+            "term": "remove the stigma",
+            "chinese": "消除污名",
+            "ipa": "/rɪˈmuv ðə ˈstɪɡmə/",
+            "originalMeaning": "To make a condition or situation no longer seen as shameful; also phrased 'reduce', 'fight', or 'break the stigma'. Common in advocacy and public-health messaging.",
+            "synonyms": [
+              "destigmatize",
+              "normalize"
+            ],
+            "antonyms": [
+              "stigmatize"
+            ],
+            "examples": [
+              "The campaign aims to remove the stigma of talking openly about therapy.",
+              "Athletes sharing their own struggles has helped remove the stigma for younger fans."
+            ],
+            "historicalEvolution": "A natural verb-object combination that became a set phrase in late 20th-century advocacy, alongside the coined verb 'destigmatize'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstɪɡ mə",
-          "fastIpa": "ˈstɪɡmə",
-          "notes": "重音在第一音节；结尾 -ma 弱读成 /mə/，不要读成海报标的 [me]。"
+          "slowIpa": "/ˈstɪɡ.mə/",
+          "fastIpa": "/ˈstɪɡmə/",
+          "carefulSpeakerGuide": "STIG-muh: two syllables, stress on the first. The t after s is not aspirated, so it sounds close to 'sdig'. Keep the short lax i as in 'sit', not a long 'ee', and do not add a vowel between g and m ('sti-ge-ma').",
+          "fastSpeechFeatures": [
+            "The g is unreleased before m, so the two consonants run together: /ɡm/.",
+            "The final vowel reduces to a soft schwa /ə/.",
+            "In 'the stigma of' the final schwa links straight into 'of': /ˈstɪɡməəv/."
+          ],
+          "intonationAndChunking": "In 'the STIGma of MENtal ILLness' the word takes a beat on its first syllable; in 'reMOVE the STIGma' the main fall usually lands on STIG.",
+          "keyDifference": "Keep it two tight syllables, STIG-muh, with no extra vowel inserted between g and m."
         },
-        "usageNotes": "常与 around 连用：the stigma around mental illness；动词是 stigmatize。注意 stigma 的复数在医学/生物学语境可用 stigmata，日常表『污名』一般直接说 stigmas 或用单数集合义。"
+        "grammar": {
+          "structure": "Noun (usually uncountable in the social sense; countable 'a stigma', plural 'stigmas')",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "stigma",
+              "explanation": "Mostly used without an article in general statements ('There is less stigma now'), but countable when one specific stigma is meant ('It carries a stigma'). Takes 'of', 'around', 'surrounding', or 'attached to'. Word family: stigmatize (verb), stigmatized (adjective), destigmatize."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young man sitting alone at the end of a long bench in a bright community clinic waiting room while other people sit noticeably farther away and avoid looking at him; medium-wide shot, soft natural window light, quiet tension; no text, letters, captions, logos, or signs; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈstɪɡmə/"
       }
     },
     {
       "id": "02",
       "word": "prejudice",
       "chinese": "偏见",
-      "ipa": "ˈpredʒədɪs",
+      "ipa": "/ˈprɛdʒədəs/",
       "image": "vocab/prejudice-stereotypes/02.webp",
       "analysis": {
-        "sense": "An unfair opinion formed before knowing the facts, usually against a group of people.",
-        "definition": "A negative judgment about a person or group that is made in advance, without real knowledge or a fair reason, and that often leads to unfair treatment.",
-        "examples": [
-          "The hiring manager tried to set aside her prejudice and judge each résumé on its merits.",
-          "Prejudice against older workers is still a problem in tech."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "prejudiced",
-            "pos": "adjective",
-            "chinese": "有偏见的"
-          },
-          {
-            "word": "prejudicial",
-            "pos": "adjective",
-            "chinese": "有害的；有偏见的"
-          }
-        ],
-        "synonyms": [
-          "bias",
-          "bigotry",
-          "discrimination"
-        ],
-        "antonyms": [
-          "fairness",
-          "open-mindedness",
-          "tolerance"
-        ],
-        "confusables": [
-          "prejudge",
-          "injustice"
-        ],
-        "history": "源自拉丁语 praejudicium（预先的判断），由 prae-（在……之前）加 judicium（审判）构成；字面就是『还没审就先判了』，词义从未偏离这个画面。",
-        "mnemonic": "prejudice = pre（提前）+ judice（法官）：法官还没听证据就先下了判决——这就是偏见。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'prejudice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "正式与日常通用的核心词，谈种族、性别、年龄等社会议题时的标准用词，语气严肃。"
-        },
+        "translation": "偏见；成见",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是美国民权与职场 DEI 语境的基础词。",
+          "explanation": "Yes — prejudice is the standard American word for an unfair negative judgment of a group formed without real knowledge, used identically in British English.",
           "evidence": [
-            "美国职场培训中 prejudice and bias 是成对出现的固定说法",
-            "美式读法中间是弱化的 /də/，海报标的 [a] 已订正"
+            "Standard in American discussions of race, religion, and civil rights: 'racial prejudice', 'prejudice against immigrants'.",
+            "Slightly more formal than 'bias'; in casual talk Americans may say someone is 'prejudiced' rather than use the noun.",
+            "US courts use the older legal sense: a case 'dismissed with prejudice' cannot be refiled."
           ]
         },
+        "terms": [
+          {
+            "term": "prejudice",
+            "chinese": "偏见；成见",
+            "ipa": "/ˈprɛdʒədəs/",
+            "originalMeaning": "An unfavorable opinion or feeling about a person or group formed beforehand, without knowledge or reason, especially one based on race, religion, or other identity. Literally a 'pre-judgment'.",
+            "synonyms": [
+              "bias",
+              "bigotry",
+              "intolerance",
+              "preconception"
+            ],
+            "antonyms": [
+              "tolerance",
+              "open-mindedness",
+              "impartiality"
+            ],
+            "examples": [
+              "He grew up in a small town and had to unlearn a lot of prejudice when he moved to the city.",
+              "The documentary shows how prejudice shaped housing policy for decades."
+            ],
+            "historicalEvolution": "From Old French prejudice, from Latin praejudicium 'prior judgment', from prae 'before' and judicium 'judgment'. It entered English around 1300; an early sense of harm or damage to someone's rights survives in legal phrases, while the sense of an opinion formed beforehand developed in late Middle English."
+          },
+          {
+            "term": "prejudice against",
+            "chinese": "对……的偏见",
+            "ipa": "/ˈprɛdʒədəs əˈɡɛnst/",
+            "originalMeaning": "The usual pattern naming the target of a prejudice; the verb form 'to prejudice someone against something' means to make them biased beforehand.",
+            "synonyms": [
+              "bias against",
+              "hostility toward"
+            ],
+            "antonyms": [
+              "prejudice in favor of"
+            ],
+            "examples": [
+              "Some landlords still have a prejudice against renting to families with kids.",
+              "The defense argued that the photos would prejudice the jury against their client."
+            ],
+            "historicalEvolution": "'Against' has marked the target of prejudice since early modern English; the verb use ('to prejudice someone against') dates from the 1600s."
+          },
+          {
+            "term": "without prejudice",
+            "chinese": "不损害既有权利；可再行起诉",
+            "ipa": "/wɪˈθaʊt ˈprɛdʒədəs/",
+            "originalMeaning": "A legal phrase meaning without harming a party's existing rights; in US courts a case 'dismissed without prejudice' may be brought again, while 'with prejudice' bars refiling. Legal register only.",
+            "synonyms": [
+              "without loss of rights"
+            ],
+            "antonyms": [
+              "with prejudice"
+            ],
+            "examples": [
+              "The judge dismissed the lawsuit without prejudice, so they can file it again.",
+              "Her lawyer explained that a dismissal with prejudice would end the case for good."
+            ],
+            "historicalEvolution": "Preserves the old Middle English sense of prejudice as injury or detriment to someone's legal rights, a meaning that faded in everyday speech but survived in law."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpre dʒə dɪs",
-          "fastIpa": "ˈpredʒədɪs",
-          "notes": "重音在第一音节；-ju- 读 /dʒə/，中间元音弱化，别逐字硬读成『 prej-oo-dice』。"
+          "slowIpa": "/ˈprɛ.dʒə.dəs/",
+          "fastIpa": "/ˈprɛdʒədəs/",
+          "carefulSpeakerGuide": "PREJ-uh-dis: three syllables, strong stress on the first. The first vowel is short e as in 'bed', not 'pree'. The last two syllables are weak, and the ending is an s sound, not 'dice' and not a z.",
+          "fastSpeechFeatures": [
+            "Both unstressed vowels reduce to schwa: /dʒə/ and /dəs/.",
+            "The adjective 'prejudiced' adds only a t sound: /ˈprɛdʒədəst/.",
+            "In 'prejudice against' the final s links into the schwa of 'against': /ˈprɛdʒədəsəˈɡɛnst/."
+          ],
+          "intonationAndChunking": "In 'PREJudice against imMIgrants' the word keeps its first-syllable stress, and the main fall usually lands on the target noun.",
+          "keyDifference": "Say a short 'PREJ' and a weak '-dis' ending; avoid 'pree-JU-dice' with a full vowel and a 'dice' ending."
         },
-        "usageNotes": "prejudice 是『心里的预判』，discrimination 是『行为上的区别对待』，bias 是更宽泛的『倾向』；搭配：prejudice against sb/sth；形容词 prejudiced。"
+        "grammar": {
+          "structure": "Noun (uncountable in general, countable for a particular prejudice); also a transitive verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "prejudice",
+              "explanation": "Used without an article for the attitude in general ('fight prejudice'), countable for a specific one ('old prejudices'). Takes 'against' for the target and occasionally 'in favor of'. Word family: prejudiced (adjective, 'a prejudiced person'), prejudicial (formal or legal, 'harmful')."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "prejudice",
+              "explanation": "As a verb it means to cause someone to form a biased opinion ('prejudice the jury') or, formally, to harm ('prejudice his chances'). Forms: prejudices, prejudiced, prejudicing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a well-dressed shop clerk in a boutique watching a young Black customer with suspicion while ignoring other shoppers; the clerk's narrowed eyes are in sharp focus in the foreground, the customer calmly browsing in the background; medium shot, natural store lighting; no text, letters, captions, logos, or signs; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈprɛdʒədəs/"
       }
     },
     {
       "id": "03",
       "word": "bias",
       "chinese": "偏见",
-      "ipa": "ˈbaɪəs",
+      "ipa": "/ˈbaɪəs/",
       "image": "vocab/prejudice-stereotypes/03.webp",
       "analysis": {
-        "sense": "A tendency to favor or oppose one person, group, or idea unfairly; also a general leaning or inclination.",
-        "definition": "An unfair preference for or against something that prevents neutral judgment; in neutral contexts, simply a tendency or a statistical slant.",
-        "examples": [
-          "We need a process that removes bias from performance reviews.",
-          "The survey has a bias toward younger voters, so take the results with a grain of salt."
-        ],
-        "forms": [
-          "biased",
-          "biases",
-          "biasing"
-        ],
-        "wordFamily": [
-          {
-            "word": "biased",
-            "pos": "adjective",
-            "chinese": "有偏见的"
-          },
-          {
-            "word": "unbiased",
-            "pos": "adjective",
-            "chinese": "无偏见的；公正的"
-          }
-        ],
-        "synonyms": [
-          "prejudice",
-          "partiality",
-          "leaning"
-        ],
-        "antonyms": [
-          "impartiality",
-          "neutrality",
-          "objectivity"
-        ],
-        "confusables": [
-          "biased",
-          "bias cut"
-        ],
-        "history": "源自法语 biais（斜的、偏的），本是滚球游戏里让球走弧线的偏重；16 世纪进入英语后由『物理上的偏斜』引申为『判断上的偏向』，统计学里保留了『系统性偏差』义。",
-        "mnemonic": "bias 的画面是一条『斜线』：天平歪向一边，判断就不再水平——斜，就是偏。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'bias' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常、职场、数据语境都高频；既可指人的偏见（贬义），也可中性指倾向或统计偏差，靠语境分。"
-        },
+        "translation": "偏见；偏向；倾向",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场里 unconscious bias（无意识偏见）是固定说法。",
+          "explanation": "Yes — bias is the everyday and professional American word for an unfair leaning for or against someone, and it is extremely frequent in US news, workplace, and tech contexts.",
           "evidence": [
-            "美国公司培训高频词组 unconscious bias / implicit bias",
-            "美式读法是双元音 /aɪ/ 加弱化尾音，海报标的 [bares] 与标准读法相差很大，已订正为 ˈbaɪəs"
+            "Fixed American phrases include 'media bias', 'implicit bias training', and 'confirmation bias'.",
+            "More neutral and analytical than 'prejudice': it can describe a slant in data or an algorithm, not only a person's attitude.",
+            "American spelling usually keeps one s: 'biased', 'biasing'."
           ]
         },
+        "terms": [
+          {
+            "term": "bias",
+            "chinese": "偏见；偏向",
+            "ipa": "/ˈbaɪəs/",
+            "originalMeaning": "A tendency to favor or oppose a person, group, or idea in a way that is unfair or prevents neutral judgment; in technical use, a systematic slant in data or results. Neutral register.",
+            "synonyms": [
+              "prejudice",
+              "partiality",
+              "slant",
+              "leaning"
+            ],
+            "antonyms": [
+              "impartiality",
+              "neutrality",
+              "objectivity"
+            ],
+            "examples": [
+              "The editor accused the reporter of bias because every source agreed with him.",
+              "The hiring software showed a bias toward applicants from a few big schools."
+            ],
+            "historicalEvolution": "From French biais 'slant, oblique line', of uncertain origin. In the 1500s English used it for a diagonal line and for the weighting that makes a lawn-bowling ball curve, and from there it developed the figurative sense of a mental leaning."
+          },
+          {
+            "term": "implicit bias",
+            "chinese": "隐性偏见",
+            "ipa": "/ɪmˌplɪsɪt ˈbaɪəs/",
+            "originalMeaning": "Attitudes or stereotypes that affect a person's judgments without their conscious awareness; also called 'unconscious bias'. Common in American workplace training and policing debates.",
+            "synonyms": [
+              "unconscious bias",
+              "hidden bias"
+            ],
+            "antonyms": [
+              "explicit bias"
+            ],
+            "examples": [
+              "All managers have to complete implicit bias training before they interview candidates.",
+              "Researchers use reaction-time tests to measure implicit bias."
+            ],
+            "historicalEvolution": "A term from American social psychology of the 1990s, popularized by research on the Implicit Association Test; it entered mainstream US public debate in the 2010s."
+          },
+          {
+            "term": "confirmation bias",
+            "chinese": "确认偏误",
+            "ipa": "/ˌkɑnfɚˈmeɪʃən ˌbaɪəs/",
+            "originalMeaning": "The tendency to notice, seek out, and believe information that supports what you already think while dismissing evidence against it.",
+            "synonyms": [
+              "myside bias",
+              "selective thinking"
+            ],
+            "antonyms": [
+              "open-mindedness"
+            ],
+            "examples": [
+              "That's confirmation bias: you only remember the times your horoscope was right.",
+              "Good investigators work hard to avoid confirmation bias once they have a suspect."
+            ],
+            "historicalEvolution": "A psychology term that grew out of Peter Wason's experiments in the 1960s and later became an everyday phrase in American discussion of news and social media."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbaɪ əs",
-          "fastIpa": "ˈbaɪəs",
-          "notes": "只有两个音节：第一个音节是双元音 /aɪ/，重音在前；千万别按海报的 [bares] 读成三段。"
+          "slowIpa": "/ˈbaɪ.əs/",
+          "fastIpa": "/ˈbaɪəs/",
+          "carefulSpeakerGuide": "BY-us: two syllables, stress on the first. The first part is the full diphthong 'eye'; the second is a quick weak schwa plus a crisp s, never a z.",
+          "fastSpeechFeatures": [
+            "The second vowel reduces to schwa, so it sounds like 'BY-us', not 'BY-ass'.",
+            "In 'biased' the -ed is a t sound with no extra syllable: /ˈbaɪəst/.",
+            "In 'bias against' the s links into the next vowel: /ˈbaɪəsəˈɡɛnst/."
+          ],
+          "intonationAndChunking": "In 'imPLICit BIas' and 'confirMAtion bias', note the stress pattern: in 'confirmation bias' the main stress falls on the first word, as in most noun compounds.",
+          "keyDifference": "Keep the final s voiceless and the second vowel weak: /ˈbaɪəs/, not 'bye-ass' or 'bye-az'."
         },
-        "usageNotes": "bias against/for/toward 都可接；职场里说 call out bias 指当面指出偏见。海报把 bias 和 prejudice 都 gloss 成『偏见』没错，但 bias 更强调『倾向性』，范围比 prejudice 宽，统计里译『偏差』。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable); also a transitive verb",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "bias",
+              "explanation": "Uncountable for the quality ('evidence of bias'), countable for a specific leaning ('a bias toward', plural 'biases'). Takes 'against' or 'toward/in favor of'. The verb 'bias' means to influence unfairly; the adjective is 'biased' ('a biased referee'). Common learner error: 'He is bias' instead of 'He is biased'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a referee at a youth soccer game smiling and patting the back of one team's player while the opposing coach throws up his hands in protest on the sideline; medium-wide shot, late-afternoon natural light on a suburban field; no text, letters, captions, logos, numbers, or signs; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈbaɪəs/"
       }
     },
     {
       "id": "04",
       "word": "stereotype",
       "chinese": "刻板印象",
-      "ipa": "ˈsteriətaɪp",
+      "ipa": "/ˈstɛriəˌtaɪp/",
       "image": "vocab/prejudice-stereotypes/04.webp",
       "analysis": {
-        "sense": "A fixed, oversimplified idea about what people of a certain group are like, applied to everyone in that group.",
-        "definition": "A widely held but oversimplified image or idea of a type of person or group, treated as if it were true of every individual.",
-        "examples": [
-          "The movie plays into the stereotype that all scientists are socially awkward.",
-          "Don't stereotype people based on where they grew up."
-        ],
-        "forms": [
-          "stereotypes",
-          "stereotyped",
-          "stereotyping"
-        ],
-        "wordFamily": [
-          {
-            "word": "stereotypical",
-            "pos": "adjective",
-            "chinese": "刻板印象的；老套的"
-          },
-          {
-            "word": "stereotypically",
-            "pos": "adverb",
-            "chinese": "刻板地"
-          }
-        ],
-        "synonyms": [
-          "generalization",
-          "cliché",
-          "fixed image"
-        ],
-        "antonyms": [
-          "individuality",
-          "nuance"
-        ],
-        "confusables": [
-          "archetype",
-          "prototype"
-        ],
-        "history": "源自印刷术语：法语 stéréotype 指浇铸成型的铅版（希腊语 stereos『坚固的』加 typos『印记』）；因为铅版印什么都一样，19 世纪末引申为『对所有人都套用同一模板』的刻板印象。",
-        "mnemonic": "stereotype 本是印刷的『铅版』：同一块版子印出一模一样的字——拿同一模板套所有人，就是刻板印象。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'stereotype' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "社会议题、媒体评论和日常讨论里的标准词，可作名词也可作动词，语气中性偏批评。"
-        },
+        "translation": "刻板印象；成见",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国校园与职场多元议题讨论的基础词。",
+          "explanation": "Yes — stereotype is the standard American word for an oversimplified idea about a group, common in conversation, news, and education.",
           "evidence": [
-            "美国媒体常说 challenge stereotypes / break stereotypes",
-            "美式读法第一音节是 /ster/ 带 r 音，海报标音缺弱化元音，已订正"
+            "Everyday American phrases include 'gender stereotypes', 'that's such a stereotype', and 'break the stereotype'.",
+            "The adjective 'stereotypical' is very common in casual speech ('a stereotypical tourist').",
+            "Used the same way in British English; no regional alternative competes with it."
           ]
         },
+        "terms": [
+          {
+            "term": "stereotype",
+            "chinese": "刻板印象",
+            "ipa": "/ˈstɛriəˌtaɪp/",
+            "originalMeaning": "A widely held but fixed and oversimplified image or idea of a particular type of person or group, applied to every member regardless of individual differences. Literally a solid metal printing plate that reproduced the same image over and over.",
+            "synonyms": [
+              "cliché",
+              "generalization",
+              "pigeonhole",
+              "caricature"
+            ],
+            "antonyms": [
+              "individuality"
+            ],
+            "examples": [
+              "The movie leans on the old stereotype of the nerdy Asian student.",
+              "She's tired of the stereotype that engineers can't write."
+            ],
+            "historicalEvolution": "From French stéréotype, coined around 1800 for a printing plate cast in one solid piece, from Greek stereos 'solid' and typos 'impression'. The plate repeated the same image unchanged, and in 1922 Walter Lippmann's Public Opinion popularized the figurative sense of a fixed mental picture of a group."
+          },
+          {
+            "term": "gender stereotype",
+            "chinese": "性别刻板印象",
+            "ipa": "/ˈdʒɛndɚ ˌstɛriəˌtaɪp/",
+            "originalMeaning": "A fixed, oversimplified belief about what men or women are like or should do, such as the idea that girls are bad at math.",
+            "synonyms": [
+              "gender cliché",
+              "sex stereotype"
+            ],
+            "antonyms": [
+              "gender equality"
+            ],
+            "examples": [
+              "Toy aisles split into pink and blue reinforce gender stereotypes from an early age.",
+              "He became a nurse partly to push back against gender stereotypes."
+            ],
+            "historicalEvolution": "A combination that became common in American social science and education writing from the 1970s, as research on sex roles expanded."
+          },
+          {
+            "term": "fit the stereotype",
+            "chinese": "符合刻板印象",
+            "ipa": "/ˈfɪt ðə ˈstɛriəˌtaɪp/",
+            "originalMeaning": "To match the oversimplified image people have of a group; the opposite is to 'break' or 'defy the stereotype'. Neutral, conversational.",
+            "synonyms": [
+              "match the cliché",
+              "live up to the image"
+            ],
+            "antonyms": [
+              "break the stereotype",
+              "defy the stereotype"
+            ],
+            "examples": [
+              "He doesn't fit the stereotype of a tech founder at all; he's sixty and wears a cardigan.",
+              "I hate that my road-trip snack haul totally fits the stereotype of a Midwestern mom."
+            ],
+            "historicalEvolution": "A natural verb-noun pairing that became a set phrase in 20th-century American usage once the figurative sense of 'stereotype' was established."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈste ri ə ˌtaɪp",
-          "fastIpa": "ˈsteriətaɪp",
-          "notes": "重音在第一音节，次重音在 -type；美式读法 ster 带 r 音，中间有弱化的 /ə/。"
+          "slowIpa": "/ˈstɛr.i.əˌtaɪp/",
+          "fastIpa": "/ˈstɛriəˌtaɪp/",
+          "carefulSpeakerGuide": "STAIR-ee-uh-type: four syllables, primary stress on the first and a lighter secondary stress on 'type'. The first vowel is short e as in 'stair', and the t after s is unaspirated. Close the final p with the lips.",
+          "fastSpeechFeatures": [
+            "The middle syllables often compress to two quick beats, close to 'STAIR-yuh-type'.",
+            "The final p is often unreleased before a consonant.",
+            "In 'stereotypical' stress moves to the fourth syllable: /ˌstɛriəˈtɪpɪkəl/."
+          ],
+          "intonationAndChunking": "In 'GENder STEreotype' both words are stressed but the fall comes on 'STE-'; in 'break the STEreotype' the fall lands on the first syllable of the noun.",
+          "keyDifference": "Start with 'STAIR', not 'steer' or 'stee', and keep the stress on that first syllable."
         },
-        "usageNotes": "作动词时说 stereotype sb as…；形容词 stereotypical。stereotype 不一定是恶意的，但它的问题在于『以偏概全』——哪怕是『正面』刻板印象（如夸某族裔数学好）在美国语境里也常被指出不妥。"
+        "grammar": {
+          "structure": "Countable noun; also a transitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "stereotype",
+              "explanation": "Takes 'a/the' and has the plural 'stereotypes'. Usually followed by 'of' ('the stereotype of the lazy teenager') or 'that' + clause ('the stereotype that...'). Word family: stereotypical, stereotypically."
+            },
+            {
+              "label": "Transitive verb",
+              "excerpt": "stereotype",
+              "explanation": "As a verb it means to judge someone by a stereotype, often passive: 'She felt stereotyped as the quiet one.' Forms: stereotypes, stereotyped, stereotyping. The verb is regular."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a confident woman mechanic in coveralls explaining an engine repair to a surprised middle-aged male customer in a busy auto shop; medium shot, warm natural light through open garage doors; no text, letters, captions, logos, or signs; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈstɛriəˌtaɪp/"
       }
     },
     {
       "id": "05",
       "word": "discrimination",
       "chinese": "歧视",
-      "ipa": "dɪˌskrɪmɪˈneɪʃən",
+      "ipa": "/dəˌskrɪməˈneɪʃn̩/",
       "image": "vocab/prejudice-stereotypes/05.webp",
       "analysis": {
-        "sense": "Unfair treatment of a person or group based on race, gender, age, or another characteristic, rather than on merit.",
-        "definition": "The practice of treating people unfairly because of who they are — their race, sex, age, religion, or disability — instead of judging them as individuals.",
-        "examples": [
-          "The company was sued for discrimination in its promotion decisions.",
-          "Federal law bans discrimination based on disability."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "discriminate",
-            "pos": "verb",
-            "chinese": "歧视；区分"
-          },
-          {
-            "word": "discriminatory",
-            "pos": "adjective",
-            "chinese": "歧视性的"
-          }
-        ],
-        "synonyms": [
-          "prejudice",
-          "bias",
-          "unfairness"
-        ],
-        "antonyms": [
-          "equality",
-          "fairness",
-          "inclusion"
-        ],
-        "confusables": [
-          "discriminate (distinguish sense)",
-          "discretion"
-        ],
-        "history": "源自拉丁语 discriminare（区分、分开），由 dis-（分开）加 cernere（筛选）构成；本义只是『区分』，20 世纪民权运动后『不公正地区分对待』成为主导义项。",
-        "mnemonic": "discrimination 的根是『分』：把人先分成三六九等再区别对待——分错了标准，就是歧视。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'discrimination' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "法律、职场与新闻语境的标准词，语气正式严肃；指控 discrimination 是很重的说法，需要有事实支撑。"
-        },
+        "translation": "歧视",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国法律语境里是核心术语。",
+          "explanation": "Yes — discrimination is the standard American word, both legal and everyday, for treating people unfairly because of race, sex, age, religion, disability, or similar traits.",
           "evidence": [
-            "美国《民权法案》语境固定说法 discrimination based on race/sex/age",
-            "海报标音 [dt,skrɪmm'neɪʃn] 错漏多处，已按美式标准重标"
+            "US law and HR language are built on it: 'employment discrimination', 'age discrimination', the Equal Employment Opportunity Commission's 'discrimination complaints'.",
+            "In this sense it almost always takes 'against': 'discrimination against women'.",
+            "A neutral older sense, the ability to tell fine differences ('a discriminating palate'), survives but is uncommon in everyday speech."
           ]
         },
+        "terms": [
+          {
+            "term": "discrimination",
+            "chinese": "歧视",
+            "ipa": "/dɪˌskrɪməˈneɪʃən/",
+            "originalMeaning": "The unfair treatment of a person or group because of a characteristic such as race, sex, age, religion, or disability, rather than individual merit. Its earlier, neutral meaning is the act of distinguishing between things.",
+            "synonyms": [
+              "unfair treatment",
+              "bias",
+              "inequity",
+              "segregation"
+            ],
+            "antonyms": [
+              "equality",
+              "fairness",
+              "equal treatment"
+            ],
+            "examples": [
+              "She filed a complaint for pay discrimination after learning what her male coworkers earned.",
+              "The new law bans housing discrimination based on source of income."
+            ],
+            "historicalEvolution": "From Latin discriminatio, from discriminare 'to divide, distinguish', from discrimen 'distinction'. In the 1600s it meant simply telling things apart; the sense of unfair treatment of a group became common in the second half of the 1800s, notably in discussions of race."
+          },
+          {
+            "term": "discrimination against",
+            "chinese": "对……的歧视",
+            "ipa": "/dɪˌskrɪməˈneɪʃən əˈɡɛnst/",
+            "originalMeaning": "The fixed pattern naming the group that is treated unfairly; the verb form is 'discriminate against'.",
+            "synonyms": [
+              "bias against",
+              "prejudice against"
+            ],
+            "antonyms": [
+              "equal treatment of"
+            ],
+            "examples": [
+              "The lawsuit alleges discrimination against older workers during the layoffs.",
+              "It's illegal for a restaurant to discriminate against customers with service dogs."
+            ],
+            "historicalEvolution": "The pattern with 'against' arose with the unfair-treatment sense in the 1800s and is now the only natural way to name the target in this meaning."
+          },
+          {
+            "term": "age discrimination",
+            "chinese": "年龄歧视",
+            "ipa": "/ˈeɪdʒ dɪˌskrɪməˌneɪʃən/",
+            "originalMeaning": "Unfair treatment, especially in hiring and firing, because of a person's age; in US law it usually refers to workers forty and older. Also called 'ageism'.",
+            "synonyms": [
+              "ageism"
+            ],
+            "antonyms": [
+              "age equality"
+            ],
+            "examples": [
+              "He suspected age discrimination when the job went to someone half his age with less experience.",
+              "Federal law protects workers over forty from age discrimination."
+            ],
+            "historicalEvolution": "Became a fixed American legal term with the Age Discrimination in Employment Act of 1967."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˌskrɪ mɪ ˈneɪ ʃən",
-          "fastIpa": "dɪˌskrɪmɪˈneɪʃən",
-          "notes": "重音在第四音节 -na-；开头的 di- 读 /dɪ/，别按海报标的 [dt] 硬拼。"
+          "slowIpa": "/dɪˌskrɪm.əˈneɪ.ʃən/",
+          "fastIpa": "/dəˌskrɪməˈneɪʃn̩/",
+          "carefulSpeakerGuide": "dis-KRIM-uh-NAY-shun: five syllables, main stress on NAY, secondary on KRIM. Keep the k after s unaspirated, the i in KRIM short as in 'him', and the ending a quick 'shun'.",
+          "fastSpeechFeatures": [
+            "The first syllable often reduces to /də/.",
+            "The ending '-tion' becomes a syllabic n: /ʃn̩/.",
+            "The unstressed third syllable is a short schwa, so 'KRIM-uh', not 'kri-mi'."
+          ],
+          "intonationAndChunking": "In 'disCRIMination against WOMen' the word carries stress on NAY, but the information focus and final fall usually go to the group named after 'against'.",
+          "keyDifference": "Put the strongest stress on NAY and keep the other syllables light; Chinese speakers often give every syllable equal weight."
         },
-        "usageNotes": "discrimination 是行为（区别对待），prejudice 是态度（心里的成见）——考试和职场文件里常这样区分。动词 discriminate against sb；discriminate 另有中性义『辨别』（discriminate between flavors），靠 against 判断是否贬义。海报 gloss 把『歧』误写，本卡 chinese 用规范字『歧视』。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "discrimination",
+              "explanation": "Normally used without 'a' and without a plural ('There was discrimination', not 'a discrimination'). Takes 'against' for the target and 'based on' or 'on the basis of' for the reason. Verb: discriminate (against); adjective: discriminatory ('a discriminatory policy')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an older, well-qualified job applicant in a suit sitting across from two young interviewers in a modern office who look at him with polite disinterest, one already glancing at her phone; medium shot, cool natural office light; no text, letters, captions, logos, screens with readable content, or signs; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/dəˌskrɪməˈneɪʃn̩/"
       }
     },
     {
       "id": "06",
       "word": "partiality",
       "chinese": "偏心",
-      "ipa": "ˌpɑrʃiˈæləti",
+      "ipa": "/ˌpɑrʃiˈæləɾi/",
       "image": "vocab/prejudice-stereotypes/06.webp",
       "analysis": {
-        "sense": "An unfair liking for one person or side over others, especially when you are supposed to be neutral.",
-        "definition": "A tendency to favor one person, group, or side unfairly, particularly in situations that call for neutral judgment.",
-        "examples": [
-          "A good manager can't show partiality toward anyone on the team.",
-          "The judge was accused of partiality in the case."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "partial",
-            "pos": "adjective",
-            "chinese": "偏袒的；部分的"
-          },
-          {
-            "word": "impartiality",
-            "pos": "noun",
-            "chinese": "公正无私"
-          }
-        ],
-        "synonyms": [
-          "favoritism",
-          "bias",
-          "preference"
-        ],
-        "antonyms": [
-          "impartiality",
-          "fairness",
-          "neutrality"
-        ],
-        "confusables": [
-          "partial",
-          "partisanship"
-        ],
-        "history": "源自拉丁语 partialis（部分的），来自 pars（部分）；站在『一部分人』那边、不站在全体那边，就是 partiality 的字面画面，15 世纪起固定为『偏袒』义。",
-        "mnemonic": "partial 是『只站一部分人』：partiality 就是只护着自己那一部分人——偏心的字面意思。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'partiality' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气较正式，多见于评价、投诉和管理语境；日常口语说偏心更常用 favoritism 或 bias。"
-        },
+        "translation": "偏袒；偏心；偏爱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，正式程度两地一致。",
+          "explanation": "Yes — partiality is used in American English, but it is formal; in everyday speech Americans more often say 'favoritism', 'bias', or 'playing favorites'.",
           "evidence": [
-            "美国职场与法庭语境常用 show partiality toward…",
-            "海报标音把 -ality 读成 [zeleti]，完全错误，已按美式标准重标为 ˌpɑrʃiˈæləti"
+            "Appears mainly in legal, judicial, and formal writing, as in a judge's duty to avoid partiality.",
+            "Its opposite 'impartiality' is in fact more common than the word itself.",
+            "A second, somewhat literary sense means a fondness: 'a partiality for dark chocolate'."
           ]
         },
+        "terms": [
+          {
+            "term": "partiality",
+            "chinese": "偏袒；偏心",
+            "ipa": "/ˌpɑrʃiˈæləti/",
+            "originalMeaning": "Unfair favoring of one person, side, or group over others, especially by someone who is supposed to be neutral, such as a judge or teacher. Formal; it can also mean a special fondness for something.",
+            "synonyms": [
+              "bias",
+              "favoritism",
+              "one-sidedness",
+              "partisanship"
+            ],
+            "antonyms": [
+              "impartiality",
+              "neutrality",
+              "fairness"
+            ],
+            "examples": [
+              "The lawyer asked the judge to step aside, citing possible partiality toward the defendant's company.",
+              "Parents try not to show partiality, but kids notice who gets the last cookie."
+            ],
+            "historicalEvolution": "From Old French parcialité and Medieval Latin partialitas, from partialis 'relating to a part', from pars 'part'. It entered English in the 1400s with the sense of siding with one part or faction; the milder sense of a fondness developed later."
+          },
+          {
+            "term": "a partiality for",
+            "chinese": "对……的偏好",
+            "ipa": "/ə ˌpɑrʃiˈæləti fɚ/",
+            "originalMeaning": "A special liking for something; a somewhat literary, often lightly humorous way to say you are fond of it.",
+            "synonyms": [
+              "a fondness for",
+              "a weakness for",
+              "a taste for"
+            ],
+            "antonyms": [
+              "an aversion to",
+              "a dislike of"
+            ],
+            "examples": [
+              "My grandfather had a partiality for old Westerns and strong black coffee.",
+              "She admits to a partiality for terrible reality TV."
+            ],
+            "historicalEvolution": "This fondness sense grew out of the idea of leaning toward one side and became established in English by the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌpɑr ʃi ˈæ lə ti",
-          "fastIpa": "ˌpɑrʃiˈæləti",
-          "notes": "重音在第三音节 -al-；美式读法 par 带 r 音 /pɑr/；-ti- 读 /ʃi/，别读成海报标的 [zi]。"
+          "slowIpa": "/ˌpɑr.ʃiˈæl.ə.ti/",
+          "fastIpa": "/ˌpɑrʃiˈæləɾi/",
+          "carefulSpeakerGuide": "par-shee-AL-uh-tee: five syllables, main stress on AL, light secondary stress on PAR. The 'ti' in the spelling is pronounced 'sh'. AL has the open a of 'cat', and the r in PAR is fully pronounced.",
+          "fastSpeechFeatures": [
+            "The t between vowels in '-ity' is flapped: /ləɾi/, sounding like a quick d.",
+            "Some speakers drop the 'ee' and say 'par-SHAL-uh-tee': /ˌpɑrˈʃæləɾi/.",
+            "The syllable after AL reduces to schwa."
+          ],
+          "intonationAndChunking": "In 'without PARtiaLIty' or 'showed partiALity toward his SON', the AL syllable carries the word's beat, and the main fall often goes to the person favored.",
+          "keyDifference": "Move the stress from 'PAR-tial' to 'par-tee-AL-' in this longer word, and flap the t in '-ity'."
         },
-        "usageNotes": "partiality 后接 toward/for；它的反义词 impartiality（公正）反而更常见于正式文件。注意 partial 还有『部分的』义（a partial refund），partiality 只指偏袒这一义。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable; countable in 'a partiality for')",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "partiality",
+              "explanation": "Uncountable in the bias sense ('accused of partiality'), followed by 'toward' or 'to'. Countable with 'a' in the fondness sense ('a partiality for jazz'). Related: partial (biased; also 'partial to' = fond of), impartial, impartiality."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a teacher at the front of an elementary classroom beaming at one raised-hand student in the front row while ignoring several other eager raised hands behind; medium-wide shot from the back of the room, soft daylight from windows; no text, letters, writing on boards, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˌpɑrʃiˈæləɾi/"
       }
     },
     {
       "id": "07",
       "word": "favoritism",
       "chinese": "徇私",
-      "ipa": "ˈfeɪvərɪtɪzəm",
+      "ipa": "/ˈfeɪvrəˌtɪzəm/",
       "image": "vocab/prejudice-stereotypes/07.webp",
       "analysis": {
-        "sense": "The practice of giving unfair advantages to the people you like or are connected to, especially at work.",
-        "definition": "Unfair preferential treatment given to a favored person or group, often by someone in power, at the expense of others who deserve equal treatment.",
-        "examples": [
-          "Employees complained about favoritism in how shifts were assigned.",
-          "Playing favorites at work is a fast way to lose the team's trust."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "favorite",
-            "pos": "noun/adjective",
-            "chinese": "最喜欢的人/物；最喜欢的"
-          },
-          {
-            "word": "favor",
-            "pos": "verb/noun",
-            "chinese": "偏袒；恩惠"
-          }
-        ],
-        "synonyms": [
-          "partiality",
-          "nepotism",
-          "bias"
-        ],
-        "antonyms": [
-          "fairness",
-          "impartiality",
-          "meritocracy"
-        ],
-        "confusables": [
-          "nepotism",
-          "favorite"
-        ],
-        "history": "由 favorite（最受宠的人）派生，favorite 源自意大利语 favorito，再上溯拉丁语 favor（好意、恩宠）；19 世纪起 favoritism 专指掌权者把恩宠变成不公的优待。",
-        "mnemonic": "favoritism = 把 favorite（偏爱的那个人）制度化：喜欢谁就给谁开绿灯——徇私就是这么来的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'favoritism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "职场日常高频词，抱怨排班、晋升、资源分配不公时最常用；语气直接，带明确批评。"
-        },
+        "translation": "偏袒；徇私；任人唯亲",
         "americanEnglish": {
           "status": "american",
-          "explanation": "本词用的是美式拼写 favoritism（无 u）；英式拼 favouritism。词本身美英通用，但卡面拼写是美式的。",
+          "explanation": "Yes — favoritism is the everyday American word for unfairly preferring certain people, and this is the American spelling; British English writes 'favouritism'.",
           "evidence": [
-            "美国出版物与职场文本一律拼 favoritism（单 u 体系，无 our）",
-            "美式读法 -vor- 带弱化音，海报标音 [ferverttizam] 错漏多，已重标"
+            "Common in American workplaces and families: 'There's a lot of favoritism in this office', 'Mom always showed favoritism'.",
+            "American spelling drops the u, as in favor and favorite.",
+            "Casual American speech often uses the idiom 'play favorites' for the same behavior."
           ]
         },
+        "terms": [
+          {
+            "term": "favoritism",
+            "chinese": "偏袒；徇私",
+            "ipa": "/ˈfeɪvərəˌtɪzəm/",
+            "originalMeaning": "The practice of giving unfair advantages or special treatment to a favored person or group, often by someone in power, at the expense of others who deserve equal treatment. Neutral to informal; always critical.",
+            "synonyms": [
+              "partiality",
+              "nepotism",
+              "cronyism",
+              "bias"
+            ],
+            "antonyms": [
+              "fairness",
+              "impartiality",
+              "even-handedness"
+            ],
+            "examples": [
+              "Everyone knew the promotion was favoritism; she golfs with the boss every weekend.",
+              "The coach was accused of favoritism for always starting his nephew."
+            ],
+            "historicalEvolution": "Formed in the 1700s from 'favorite' and the suffix -ism; 'favorite' came through French from Italian favorito 'favored'. Early uses described monarchs who heaped honors on a royal favorite."
+          },
+          {
+            "term": "show favoritism",
+            "chinese": "偏袒；表现出偏心",
+            "ipa": "/ˈʃoʊ ˈfeɪvərəˌtɪzəm/",
+            "originalMeaning": "To treat one person better than others unfairly; the most common verb pairing with 'favoritism'.",
+            "synonyms": [
+              "play favorites",
+              "be partial"
+            ],
+            "antonyms": [
+              "treat everyone equally"
+            ],
+            "examples": [
+              "Good managers try hard not to show favoritism, even toward people they like.",
+              "Grandma insists she doesn't show favoritism, but she only knits sweaters for my brother."
+            ],
+            "historicalEvolution": "A natural collocation that became standard once 'favoritism' was established in the 1800s."
+          },
+          {
+            "term": "play favorites",
+            "chinese": "偏心；厚此薄彼",
+            "ipa": "/ˈpleɪ ˈfeɪvərɪts/",
+            "originalMeaning": "An informal American idiom meaning to treat some people better than others unfairly; often negated ('I don't play favorites').",
+            "synonyms": [
+              "show favoritism",
+              "pick favorites"
+            ],
+            "antonyms": [
+              "treat everyone the same"
+            ],
+            "examples": [
+              "As a parent, I really try not to play favorites.",
+              "The new manager made it clear she wasn't going to play favorites."
+            ],
+            "historicalEvolution": "An American idiom attested from the early 20th century, built on 'favorite' in the sense of a specially preferred person."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfeɪ vər ɪ tɪ zəm",
-          "fastIpa": "ˈfeɪvərɪtɪzəm",
-          "notes": "重音在第一音节；四音节连读要轻快，-rit- 别读重；美式拼写没有 u。"
+          "slowIpa": "/ˈfeɪ.vər.əˌtɪz.əm/",
+          "fastIpa": "/ˈfeɪvrəˌtɪzəm/",
+          "carefulSpeakerGuide": "FAY-vuh-ruh-tiz-um: main stress on FAY. The v is a true v with the upper teeth on the lower lip, not a w. The ending '-ism' has a z sound and a short schwa before m: 'tiz-um'.",
+          "fastSpeechFeatures": [
+            "The second syllable usually drops, giving three beats before -ism: /ˈfeɪvrəˌtɪzəm/.",
+            "The s in '-ism' is voiced to z, and the final m is syllabic, close to /zm̩/.",
+            "In 'play favorites' the final t is often unreleased or glottalized: /ˈfeɪvrɪʔs/."
+          ],
+          "intonationAndChunking": "In 'There's a LOT of FAvoritism here' the word takes a strong first-syllable beat; in 'show FAvoritism' the fall usually lands on FAY.",
+          "keyDifference": "Make the v clearly different from w and keep the stress firmly on FAY."
         },
-        "usageNotes": "职场口头表达更常说 play favorites（动词短语）；favoritism 特指有权力的一方徇私，与 nepotism（任人唯亲、只用亲戚）区分：favoritism 范围更宽，不限亲属。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "favoritism",
+              "explanation": "No 'a' and no plural ('There's favoritism', not 'a favoritism'). Takes 'toward' or 'to' for the person favored ('favoritism toward her son'). Related forms: favor, favorite, favorable. US spelling has no u."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an office manager handing a large gift basket to one smiling employee while two other coworkers at nearby desks exchange annoyed glances; medium shot, natural light in an open-plan office; no text, letters, captions, logos, or readable screens; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈfeɪvrəˌtɪzəm/"
       }
     },
     {
       "id": "08",
       "word": "preconception",
       "chinese": "先入之见",
-      "ipa": "ˌprikənˈsepʃən",
+      "ipa": "/ˌprikənˈsɛpʃn̩/",
       "image": "vocab/prejudice-stereotypes/08.webp",
       "analysis": {
-        "sense": "An opinion or idea formed in advance, before you have real experience or full information.",
-        "definition": "A belief or judgment formed beforehand, without proper knowledge or experience, that colors how you judge people or things later.",
-        "examples": [
-          "Come in without preconceptions and let the data speak for itself.",
-          "My preconceptions about the city changed completely after I lived there."
-        ],
-        "forms": [
-          "preconceptions"
-        ],
-        "wordFamily": [
-          {
-            "word": "preconceived",
-            "pos": "adjective",
-            "chinese": "先入为主的"
-          },
-          {
-            "word": "conception",
-            "pos": "noun",
-            "chinese": "概念；构想"
-          }
-        ],
-        "synonyms": [
-          "prejudice",
-          "assumption",
-          "bias"
-        ],
-        "antonyms": [
-          "open mind",
-          "objectivity"
-        ],
-        "confusables": [
-          "misconception",
-          "conception"
-        ],
-        "history": "由 pre-（预先）加 conception（概念、想法）构成，conception 源自拉丁语 concipere（构想、怀上）；字面是『事先在脑子里怀上的想法』，18 世纪起专指未经检验的先入之见。",
-        "mnemonic": "pre（先）+ conception（想法）：事情还没见着，想法先在脑子里『怀上了』——这就是先入之见。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'preconception' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式、书面化，评论与学术语境常见；日常口语里更常说 preconceived ideas。"
-        },
+        "translation": "先入之见；成见",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，正式语域两地一致。",
+          "explanation": "Yes — preconception is natural American English, though slightly formal; in conversation Americans very often say 'preconceived notions' instead.",
           "evidence": [
-            "美国评论写作常用 drop your preconceptions",
-            "海报标音把 con- 读成 [ken]，已按美式标准订正为 /kən/"
+            "Typical in reviews, essays, and journalism: 'challenge our preconceptions', 'go in without preconceptions'.",
+            "'Preconceived notions' and 'preconceived ideas' are more common in casual speech than the noun itself.",
+            "Usually plural when referring to a set of beliefs."
           ]
         },
+        "terms": [
+          {
+            "term": "preconception",
+            "chinese": "先入之见；成见",
+            "ipa": "/ˌprikənˈsɛpʃən/",
+            "originalMeaning": "An idea or opinion formed beforehand, without enough knowledge or experience, that colors how you later judge a person or thing. Slightly formal; more neutral than 'prejudice'.",
+            "synonyms": [
+              "preconceived notion",
+              "assumption",
+              "presupposition",
+              "bias"
+            ],
+            "antonyms": [
+              "open-mindedness"
+            ],
+            "examples": [
+              "I had a lot of preconceptions about Texas before I actually lived in Austin.",
+              "The best teachers get students to question their preconceptions."
+            ],
+            "historicalEvolution": "Formed in English in the early 1600s from the prefix pre- 'before' and 'conception' in the sense of an idea, on the pattern of the verb 'preconceive'."
+          },
+          {
+            "term": "preconceived notions",
+            "chinese": "先入为主的观念",
+            "ipa": "/ˌprikənˈsivd ˈnoʊʃənz/",
+            "originalMeaning": "Ideas formed in advance about what someone or something will be like, often unfair or inaccurate; the everyday American way to express 'preconceptions'.",
+            "synonyms": [
+              "preconceptions",
+              "assumptions",
+              "preconceived ideas"
+            ],
+            "antonyms": [
+              "firsthand impressions"
+            ],
+            "examples": [
+              "Try to go into the interview without any preconceived notions about the candidate.",
+              "The trip completely changed my preconceived notions about camping."
+            ],
+            "historicalEvolution": "Built on the verb 'preconceive', used since the 1500s; the pairing with 'notions' became a stock phrase in American English during the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌpri kən ˈsep ʃən",
-          "fastIpa": "ˌprikənˈsepʃən",
-          "notes": "重音在第三音节 -cep-；con- 弱读 /kən/，别读成海报标的 [ken]。"
+          "slowIpa": "/ˌpri.kənˈsɛp.ʃən/",
+          "fastIpa": "/ˌprikənˈsɛpʃn̩/",
+          "carefulSpeakerGuide": "pree-kun-SEP-shun: four syllables, main stress on SEP, secondary on PREE. The second syllable is a weak 'kun', not 'con'. Close the p before 'shun' clearly.",
+          "fastSpeechFeatures": [
+            "The 'con' reduces to schwa: /kən/.",
+            "The p before 'sh' is unreleased, so it is felt more than heard.",
+            "The ending '-tion' becomes syllabic n: /ʃn̩/."
+          ],
+          "intonationAndChunking": "In 'CHALlenge our preconCEPtions' the fall lands on SEP; in 'preconCEIVED NOtions' both words are stressed, with the fall on NO.",
+          "keyDifference": "Stress SEP and weaken 'con' to 'kun'; giving 'con' a full vowel makes it sound foreign."
         },
-        "usageNotes": "preconception 强调『在接触事实之前就形成的看法』，比 prejudice 的感情色彩弱、更偏认知层面；常见搭配 preconceived notion/idea。注意与 misconception（错误观念）区分：pre- 是时间在先，mis- 是对错问题。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "preconception",
+              "explanation": "Usually plural ('preconceptions about'), taking 'about' or 'of' and sometimes a 'that' clause ('the preconception that rich people are happy'). Related verb: preconceive, mainly as the adjective 'preconceived'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a tattooed, leather-jacketed young man gently reading a picture book to a group of small children at a public library, while an older woman nearby watches with visible surprise; medium-wide shot, soft natural window light; no text, letters, readable book pages, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˌprikənˈsɛpʃn̩/"
       }
     },
     {
       "id": "09",
       "word": "presumption",
       "chinese": "推定；假定",
-      "ipa": "prɪˈzʌmpʃən",
+      "ipa": "/prəˈzʌmʃn̩/",
       "image": "vocab/prejudice-stereotypes/09.webp",
       "analysis": {
-        "sense": "Something that is believed to be true because it is likely, although it has not been proved.",
-        "definition": "A belief or supposition that something is true, based on probability or convention rather than proof; in law, a fact taken as true until it is disproved.",
-        "examples": [
-          "We shouldn't work on the presumption that the client will renew the contract.",
-          "In the U.S. legal system, there is a presumption of innocence until someone is proved guilty."
-        ],
-        "forms": [
-          "presumptions"
-        ],
-        "wordFamily": [
-          {
-            "word": "presume",
-            "pos": "verb",
-            "chinese": "推定；假定"
-          },
-          {
-            "word": "presumptuous",
-            "pos": "adjective",
-            "chinese": "冒昧的；自以为是的"
-          },
-          {
-            "word": "presumptive",
-            "pos": "adjective",
-            "chinese": "推定的"
-          }
-        ],
-        "synonyms": [
-          "assumption",
-          "supposition",
-          "premise"
-        ],
-        "antonyms": [
-          "proof",
-          "certainty",
-          "fact"
-        ],
-        "confusables": [
-          "assumption",
-          "presumptuous"
-        ],
-        "history": "源自拉丁语 praesumptio（预先取用），由 prae-（预先）加 sumere（取）构成，经古法语进入英语；字面『先把它当作真的拿来用』，法律上的『推定』义由此而来。",
-        "mnemonic": "presumption = pre（先）+ sumption（拿取）：证据还没到，先把一个结论『拿过来当真的用』——推定就是这样。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'presumption' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "正式与法律语境常用词，日常口语里同义的 assumption 更常见；presumption of innocence 是必须认识的固定搭配。"
-        },
+        "translation": "推定；假定；预设",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国法律语境里 presumption of innocence 是宪法级常识搭配。",
+          "explanation": "Yes — presumption is standard American English but formal; in everyday speech Americans usually say 'assumption', and the word is best known from the legal 'presumption of innocence'.",
           "evidence": [
-            "美国法庭与新闻天天出现的 presumption of innocence",
-            "海报标音 [pn'zʌmpʃn] 漏掉首元音，已按美式标准重标"
+            "Strongly associated with law and formal argument: 'presumption of innocence', 'a presumption that the contract is valid'.",
+            "In casual talk 'assumption' is far more common for an unproved belief.",
+            "A second sense, arrogant overconfidence, is also formal ('the sheer presumption of it')."
           ]
         },
+        "terms": [
+          {
+            "term": "presumption",
+            "chinese": "推定；假定",
+            "ipa": "/prɪˈzʌmpʃən/",
+            "originalMeaning": "A belief that something is true because it is probable or customary, though it has not been proved; in law, a fact taken as true unless disproved. Formal; it can also mean disrespectful boldness.",
+            "synonyms": [
+              "assumption",
+              "supposition",
+              "presupposition",
+              "premise"
+            ],
+            "antonyms": [
+              "proof",
+              "certainty"
+            ],
+            "examples": [
+              "The whole policy rests on the presumption that people will read the fine print.",
+              "He spoke with the presumption that everyone in the room agreed with him."
+            ],
+            "historicalEvolution": "From Old French presumpcion and Latin praesumptio 'anticipation, supposition, boldness', from praesumere 'to take beforehand'. In Middle English it first meant overbold behavior, and the sense of a supposition taken for granted developed soon after; law later fixed it as a technical term."
+          },
+          {
+            "term": "presumption of innocence",
+            "chinese": "无罪推定",
+            "ipa": "/prɪˈzʌmpʃən əv ˈɪnəsəns/",
+            "originalMeaning": "The legal principle that a person accused of a crime is treated as innocent until the prosecution proves guilt; widely quoted in American news.",
+            "synonyms": [
+              "innocent until proven guilty"
+            ],
+            "antonyms": [
+              "presumption of guilt"
+            ],
+            "examples": [
+              "Public outrage shouldn't erase the presumption of innocence.",
+              "The judge reminded jurors that the presumption of innocence stays with the defendant throughout the trial."
+            ],
+            "historicalEvolution": "A principle rooted in Roman and English common law; the English phrase became standard in 19th-century Anglo-American legal writing and is central to US criminal law."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prɪ ˈzʌmp ʃən",
-          "fastIpa": "prɪˈzʌmpʃən",
-          "notes": "重音在第二音节；开头 pre- 读 /prɪ/，不是海报标的无元音 [pn]；-tion 读 /ʃən/。"
+          "slowIpa": "/prɪˈzʌmp.ʃən/",
+          "fastIpa": "/prəˈzʌmʃn̩/",
+          "carefulSpeakerGuide": "pri-ZUMP-shun: three syllables, stress on ZUMP. The s is pronounced z, and the stressed vowel is the 'u' of 'cup', not 'zoom'. The p is often barely heard.",
+          "fastSpeechFeatures": [
+            "The p between m and 'sh' is usually dropped or very light: /ˈzʌmʃn̩/.",
+            "The first syllable reduces to /prə/.",
+            "The ending '-tion' becomes syllabic n."
+          ],
+          "intonationAndChunking": "In 'the preSUMPtion of INnocence' the word takes its beat on ZUMP, and the main fall goes to IN.",
+          "keyDifference": "Use a z sound and the short 'cup' vowel: pri-ZUMP-shun, not 'pre-SOOM-shun'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『偏定』，不是规范译法：presumption 的标准中文是『推定、假定』，本卡已订正。它与成见主题的关联在于『未经证实先下结论』。与 assumption 的区别：presumption 更正式、常带法律或概率依据；形容词 presumptuous 是另一个意思『冒昧放肆』，别混。"
+        "grammar": {
+          "structure": "Noun (countable for a specific assumption; uncountable for arrogance)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "presumption",
+              "explanation": "Often followed by 'that' + clause ('the presumption that he was guilty') or 'of' + noun ('a presumption of good faith'). Verb: presume; adjectives: presumptive (legal, 'presumptive nominee') and presumptuous (arrogant). Do not confuse presumptuous with presumptive."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a defendant in a plain suit sitting calmly beside his attorney at the defense table in a wood-paneled American courtroom, a juror in the foreground listening attentively; medium-wide shot, soft natural light from tall windows; no text, letters, seals, flags with legible writing, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/prəˈzʌmʃn̩/"
       }
     },
     {
       "id": "10",
       "word": "bigotry",
       "chinese": "偏执；顽固偏见",
-      "ipa": "ˈbɪɡətri",
+      "ipa": "/ˈbɪɡətri/",
       "image": "vocab/prejudice-stereotypes/10.webp",
       "analysis": {
-        "sense": "Strong, unreasonable intolerance toward people who hold different beliefs or belong to a different group.",
-        "definition": "Stubborn and unfair hatred or intolerance of people because of their race, religion, politics, or other beliefs and identities.",
-        "examples": [
-          "The speech was widely condemned as an appeal to bigotry.",
-          "She spoke out against the bigotry she faced growing up."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "bigot",
-            "pos": "noun",
-            "chinese": "偏执的人"
-          },
-          {
-            "word": "bigoted",
-            "pos": "adjective",
-            "chinese": "偏执的"
-          }
-        ],
-        "synonyms": [
-          "intolerance",
-          "prejudice",
-          "fanaticism"
-        ],
-        "antonyms": [
-          "tolerance",
-          "open-mindedness",
-          "acceptance"
-        ],
-        "confusables": [
-          "bigot",
-          "hypocrisy"
-        ],
-        "history": "源自法语 bigot（宗教伪善者、狂热者），12 世纪起在法语里用作詈词，词源另有一说与古英语誓词有关但未定论；进入英语后泛指对异己的顽固不容忍。",
-        "mnemonic": "bigotry 的核心画面是『捂住耳朵的顽固者』：道理一句听不进，只剩对异己的排斥——记住 bigot 那张堵住耳朵的脸。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'bigotry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气强烈、正式，是公开批评中最重的词之一；指控某人 bigotry 等于指控其顽固仇视，非日常小抱怨用词。"
-        },
+        "translation": "偏执；顽固的偏见",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国公共讨论中谴责种族、宗教偏见的标准词。",
+          "explanation": "Yes — bigotry is standard American English for stubborn, hostile intolerance of people because of race, religion, sexuality, or beliefs; it is a strongly condemning word.",
           "evidence": [
-            "美国新闻与社论谴责偏见时常用 call out bigotry",
-            "海报标音 ['bɪɡatn] 漏掉尾音节，已按美式标准重标为 ˈbɪɡətri"
+            "Common in American political and civil-rights language: 'religious bigotry', 'condemn bigotry'.",
+            "Stronger and more hostile than 'prejudice' or 'bias'; calling someone a 'bigot' is a serious accusation.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "bigotry",
+            "chinese": "偏执；顽固偏见",
+            "ipa": "/ˈbɪɡətri/",
+            "originalMeaning": "Stubborn, unreasonable intolerance or hatred of people who belong to a different group or hold different beliefs, especially regarding race, religion, sexuality, or politics. Strongly condemning.",
+            "synonyms": [
+              "intolerance",
+              "prejudice",
+              "racism",
+              "chauvinism"
+            ],
+            "antonyms": [
+              "tolerance",
+              "open-mindedness",
+              "acceptance"
+            ],
+            "examples": [
+              "The mayor said there's no place for bigotry in our city after the graffiti appeared.",
+              "Her memoir describes the bigotry her family faced when they moved to the suburbs."
+            ],
+            "historicalEvolution": "Formed in the 1600s from 'bigot' plus -ry. 'Bigot' came from French in the late 1500s, where it was a term of abuse; its earlier origin is uncertain, and the popular story deriving it from an oath 'by God' is unproven."
+          },
+          {
+            "term": "religious bigotry",
+            "chinese": "宗教偏执",
+            "ipa": "/rɪˈlɪdʒəs ˈbɪɡətri/",
+            "originalMeaning": "Hostile intolerance toward people because of their religion or lack of it.",
+            "synonyms": [
+              "religious intolerance",
+              "sectarianism"
+            ],
+            "antonyms": [
+              "religious tolerance"
+            ],
+            "examples": [
+              "The bill was criticized as thinly veiled religious bigotry.",
+              "Interfaith groups held a vigil to stand against religious bigotry."
+            ],
+            "historicalEvolution": "A long-standing pairing that reflects the word's first focus, since early uses of 'bigot' and 'bigotry' were mainly about stubborn religious opinions."
+          },
+          {
+            "term": "bigot",
+            "chinese": "偏执的人；心胸狭隘者",
+            "ipa": "/ˈbɪɡət/",
+            "originalMeaning": "A person who is stubbornly intolerant of, and often hostile toward, people of other races, religions, or beliefs; a harsh label.",
+            "synonyms": [
+              "racist",
+              "chauvinist",
+              "zealot"
+            ],
+            "antonyms": [
+              "liberal-minded person"
+            ],
+            "examples": [
+              "He refused to be lectured by someone he considered a bigot.",
+              "Disagreeing with a policy doesn't automatically make someone a bigot."
+            ],
+            "historicalEvolution": "Recorded in English from the late 1500s, borrowed from French bigot; the deeper origin is unknown."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɪ ɡə tri",
-          "fastIpa": "ˈbɪɡətri",
-          "notes": "三音节，重音在第一音节；结尾 -try 读 /tri/，海报标音把这一音节整个漏掉了。"
+          "slowIpa": "/ˈbɪɡ.ə.tri/",
+          "fastIpa": "/ˈbɪɡətri/",
+          "carefulSpeakerGuide": "BIG-uh-tree: three syllables, stress on BIG. The middle vowel is a weak schwa, and 'tr' is one cluster, often sounding close to 'chr'. Do not stress the last syllable.",
+          "fastSpeechFeatures": [
+            "The 'tr' cluster is affricated, close to /tʃr/: 'BIG-uh-chree'.",
+            "The middle vowel is a quick schwa.",
+            "In 'bigot' the final t is often glottalized: /ˈbɪɡəʔ/."
+          ],
+          "intonationAndChunking": "In 'conDEMN BIGotry' or 'reLIGious BIGotry' the main fall usually lands on BIG.",
+          "keyDifference": "Keep the stress on BIG and the middle syllable weak; avoid 'bi-GO-tree'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『顽固』，不完整：bigotry 不只是固执，而是对异己群体的顽固不容忍与仇视，本卡订正为『偏执；顽固偏见』。bigot 指人，bigoted 是形容词；语气比 prejudice 重得多，日常争执里慎用。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "bigotry",
+              "explanation": "Used without 'a' and without a plural ('an act of bigotry', not 'a bigotry'). Often modified by the target ('anti-Muslim bigotry') or the domain ('racial bigotry'). Word family: bigot (person), bigoted (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a diverse group of neighbors standing together holding hands at an evening candlelight vigil outside a small mosque in an American suburb, faces solemn and determined; medium-wide shot, warm candlelight and dusk sky; no text, signs, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈbɪɡətri/"
       }
     },
     {
       "id": "11",
       "word": "misperception",
       "chinese": "误解",
-      "ipa": "ˌmɪspɚˈsepʃən",
+      "ipa": "/ˌmɪspɚˈsɛpʃn̩/",
       "image": "vocab/prejudice-stereotypes/11.webp",
       "analysis": {
-        "sense": "A wrong or mistaken understanding of something, often leading to unfair judgments.",
-        "definition": "An incorrect idea or impression about someone or something, formed from incomplete or misread information.",
-        "examples": [
-          "There's a common misperception that remote workers are less productive.",
-          "The meeting helped clear up a lot of misperceptions about the new policy."
-        ],
-        "forms": [
-          "misperceptions"
-        ],
-        "wordFamily": [
-          {
-            "word": "misperceive",
-            "pos": "verb",
-            "chinese": "误解；看错"
-          },
-          {
-            "word": "perception",
-            "pos": "noun",
-            "chinese": "看法；感知"
-          }
-        ],
-        "synonyms": [
-          "misunderstanding",
-          "misconception",
-          "false impression"
-        ],
-        "antonyms": [
-          "understanding",
-          "clarity",
-          "accurate perception"
-        ],
-        "confusables": [
-          "misconception",
-          "perception"
-        ],
-        "history": "由 mis-（错误地）加 perception（感知、看法）构成，perception 源自拉丁语 percipere（彻底理解、察觉）；字面是『看错了、理解偏了』，20 世纪起在心理与传播学里常用。",
-        "mnemonic": "mis（错）+ perception（看法）：不是立场坏，是『看走了眼』——误解的重点在信息读错了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'misperception' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，语气比 prejudice 温和得多：它指出看法错了，不指控对方恶意，常用于澄清语境。"
-        },
+        "translation": "误解；错误的看法",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，美国职场沟通与调研报告里常见。",
+          "explanation": "Yes — misperception is correct American English, somewhat formal; for a mistaken belief in everyday speech Americans more often say 'misconception'.",
           "evidence": [
-            "美国调研与 HR 沟通中常用 a common misperception that…",
-            "美式读法 -per- 是儿化音 /pɚ/，海报标音无 r 音，已订正"
+            "Common in news, polling, and psychology: 'a common misperception', 'public misperceptions about crime'.",
+            "'Misconception' is more frequent in conversation for a wrong idea; 'misperception' leans toward a wrong impression or reading of a situation.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "misperception",
+            "chinese": "误解；错误认知",
+            "ipa": "/ˌmɪspɚˈsɛpʃən/",
+            "originalMeaning": "A mistaken impression or understanding of someone or something, often formed from incomplete or misread information. Slightly formal; common in research and journalism.",
+            "synonyms": [
+              "misconception",
+              "misunderstanding",
+              "false impression",
+              "misjudgment"
+            ],
+            "antonyms": [
+              "accurate perception",
+              "correct understanding"
+            ],
+            "examples": [
+              "Polls show a widespread misperception that crime is rising when it has actually fallen.",
+              "His silence in meetings created the misperception that he didn't care."
+            ],
+            "historicalEvolution": "Formed in English from the prefix mis- 'wrongly' and 'perception'; it is recorded from the 1600s but became common only in the 20th century, especially in psychology and political science."
+          },
+          {
+            "term": "a common misperception",
+            "chinese": "常见的误解",
+            "ipa": "/ə ˈkɑmən ˌmɪspɚˈsɛpʃən/",
+            "originalMeaning": "A mistaken belief that many people share; a stock phrase used to introduce a correction.",
+            "synonyms": [
+              "a common misconception",
+              "a popular myth"
+            ],
+            "antonyms": [
+              "a well-established fact"
+            ],
+            "examples": [
+              "It's a common misperception that you lose most of your body heat through your head.",
+              "A common misperception about freelancers is that they work less."
+            ],
+            "historicalEvolution": "A modern stock phrase, modeled on the older and still more frequent 'a common misconception'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌmɪs pɚ ˈsep ʃən",
-          "fastIpa": "ˌmɪspɚˈsepʃən",
-          "notes": "重音在第三音节 -cep-；美式读法 per 读儿化的 /pɚ/，别按海报标音读成无 r 的 [pe]。"
+          "slowIpa": "/ˌmɪs.pɚˈsɛp.ʃən/",
+          "fastIpa": "/ˌmɪspɚˈsɛpʃn̩/",
+          "carefulSpeakerGuide": "mis-per-SEP-shun: four syllables, main stress on SEP, light secondary on MIS. The second syllable is an r-colored weak vowel, 'per', with no separate 'e' sound. The p after s is unaspirated.",
+          "fastSpeechFeatures": [
+            "'per' is a reduced r-colored schwa /pɚ/.",
+            "The p before 'sh' is unreleased.",
+            "The ending '-tion' becomes syllabic n: /ʃn̩/."
+          ],
+          "intonationAndChunking": "In 'a COMmon misperCEPtion' both words are stressed, with the final fall on SEP.",
+          "keyDifference": "Keep 'per' short and r-colored and put the strong beat on SEP."
         },
-        "usageNotes": "misperception 与 misconception 近义：前者偏『印象/感知层面的错』，后者偏『概念/知识层面的错』。它和成见的区别也要分清：成见常源于 misperception，但纠正信息就能消除误解，成见往往更顽固。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "misperception",
+              "explanation": "Takes 'a' and has the plural 'misperceptions'. Typically followed by 'of', 'about', or a 'that' clause ('the misperception that...'). Related verb: misperceive (formal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a quiet young man wearing headphones at a busy team meeting table, eyes down at his notebook, while two colleagues across the table glance at him with mild frustration, unaware he is taking detailed notes; medium shot, natural office light; no text, letters, readable writing, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˌmɪspɚˈsɛpʃn̩/"
       }
     },
     {
       "id": "12",
       "word": "predilection",
       "chinese": "偏爱",
-      "ipa": "ˌpredəˈlekʃən",
+      "ipa": "/ˌprɛdl̩ˈɛkʃn̩/",
       "image": "vocab/prejudice-stereotypes/12.webp",
       "analysis": {
-        "sense": "A special liking for something; a preference formed in advance that can color your choices.",
-        "definition": "A tendency to like something more than other things, or to favor it in advance; a pre-existing preference or partiality.",
-        "examples": [
-          "He has a predilection for old jazz records.",
-          "Her predilection for hiring people from her own school raised some eyebrows."
-        ],
-        "forms": [
-          "predilections"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "preference",
-          "liking",
-          "partiality"
-        ],
-        "antonyms": [
-          "aversion",
-          "dislike",
-          "indifference"
-        ],
-        "confusables": [
-          "prediction",
-          "predilection vs preference"
-        ],
-        "history": "源自拉丁语 praediligere（在……之前就喜爱），由 prae-（预先）加 diligere（珍爱、挑选）；字面是『还没比较就先爱上了』，18 世纪经法语进入英语。",
-        "mnemonic": "predilection = pre（先）+ dilection（爱）：还没开始评比，心已经先偏向一边——先入为主的偏爱。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'predilection' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式、略带书卷气，评论与正式写作里用；日常口语表达同样意思更常说 have a thing for 或 prefer。"
-        },
+        "translation": "偏爱；嗜好",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，正式语域两地一致。",
+          "explanation": "Yes — predilection is used in American English, but it is a formal, literary word; in everyday speech Americans say 'a liking for', 'a thing for', or 'a soft spot for'.",
           "evidence": [
-            "美国评论与书评中常见 a predilection for…",
-            "海报标音 [,predl'ekʃn] 漏掉弱化元音，已按美式标准重标"
+            "Found mostly in writing such as reviews, profiles, and essays: 'his predilection for dark humor'.",
+            "Almost always in the pattern 'a predilection for'.",
+            "Neutral or wry in tone; it often hints that the preference is a little unusual."
           ]
         },
+        "terms": [
+          {
+            "term": "predilection",
+            "chinese": "偏爱；嗜好",
+            "ipa": "/ˌprɛdlˈɛkʃən/",
+            "originalMeaning": "A strong, settled liking for something that leads you to choose it over other things; a preference formed in advance. Formal and literary.",
+            "synonyms": [
+              "preference",
+              "fondness",
+              "penchant",
+              "proclivity"
+            ],
+            "antonyms": [
+              "aversion",
+              "dislike",
+              "distaste"
+            ],
+            "examples": [
+              "The director's predilection for long, silent shots isn't for everyone.",
+              "My cat has a predilection for sleeping on whatever I'm trying to read."
+            ],
+            "historicalEvolution": "Borrowed in the mid-1700s from French prédilection, from Medieval Latin praediligere 'to prefer', from prae 'before' and diligere 'to choose, love'."
+          },
+          {
+            "term": "a predilection for",
+            "chinese": "对……的偏爱",
+            "ipa": "/ə ˌprɛdlˈɛkʃən fɚ/",
+            "originalMeaning": "The standard frame for the word, naming what someone particularly likes.",
+            "synonyms": [
+              "a penchant for",
+              "a fondness for",
+              "a soft spot for"
+            ],
+            "antonyms": [
+              "an aversion to"
+            ],
+            "examples": [
+              "She has a predilection for vintage cars and old jazz records.",
+              "Critics noted the author's predilection for unreliable narrators."
+            ],
+            "historicalEvolution": "'For' has marked the object of a predilection since the word entered English in the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌpre də ˈlek ʃən",
-          "fastIpa": "ˌpredəˈlekʃən",
-          "notes": "重音在第三音节 -lec-；中间 -di- 弱读 /də/，别按海报标音硬拼成 [predl]。"
+          "slowIpa": "/ˌprɛd.lˈɛk.ʃən/",
+          "fastIpa": "/ˌprɛdl̩ˈɛkʃn̩/",
+          "carefulSpeakerGuide": "pred-l-EK-shun: four syllables, main stress on EK, secondary on PRED. The second syllable is a syllabic l with almost no vowel. Many Americans also say 'pree-' for the first syllable: /ˌpridlˈɛkʃən/.",
+          "fastSpeechFeatures": [
+            "The d is released laterally into the syllabic l: /dl̩/.",
+            "The k before 'sh' is unreleased.",
+            "The ending '-tion' becomes syllabic n."
+          ],
+          "intonationAndChunking": "In 'a predilECtion for DARK HUmor' the word takes its beat on EK, and the main fall goes to the thing preferred.",
+          "keyDifference": "Put the strongest stress on EK and do not insert a full vowel between d and l."
         },
-        "usageNotes": "predilection 本身中性偏褒（一种口味偏好），但放在成见主题里提醒的是：当 predilection 影响招聘、评审等本该公正的决定时，它就滑向 favoritism。注意拼写：predi- 不是 predict 的 predi-，别和 prediction 混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "predilection",
+              "explanation": "Usually singular with 'a' ('a predilection for'), occasionally plural ('his predilections'). Followed by 'for' + noun or -ing form ('a predilection for traveling alone'). There is no common verb or adjective form."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an older man in a cardigan carefully choosing between rows of vintage vinyl jazz records in a cozy secondhand record store, smiling as he pulls one out; medium shot, warm afternoon light through the shop window; no text, readable album covers, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˌprɛdl̩ˈɛkʃn̩/"
       }
     },
     {
       "id": "13",
       "word": "aversion",
       "chinese": "厌恶",
-      "ipa": "əˈvɝʒən",
+      "ipa": "/əˈvɝʒn̩/",
       "image": "vocab/prejudice-stereotypes/13.webp",
       "analysis": {
-        "sense": "A strong dislike for something, with a desire to avoid it.",
-        "definition": "A deep feeling of dislike or disgust toward something, strong enough that you want to stay away from it.",
-        "examples": [
-          "He has a strong aversion to public speaking.",
-          "My aversion to cilantro is apparently genetic."
-        ],
-        "forms": [
-          "aversions"
-        ],
-        "wordFamily": [
-          {
-            "word": "averse",
-            "pos": "adjective",
-            "chinese": "厌恶的；不情愿的"
-          },
-          {
-            "word": "aversive",
-            "pos": "adjective",
-            "chinese": "令人厌恶的"
-          }
-        ],
-        "synonyms": [
-          "dislike",
-          "distaste",
-          "repulsion"
-        ],
-        "antonyms": [
-          "liking",
-          "attraction",
-          "enthusiasm"
-        ],
-        "confusables": [
-          "averse",
-          "adverse"
-        ],
-        "history": "源自拉丁语 aversio（转身离开），由 a-（离开）加 vertere（转身）构成；字面是『一看到就转身走开』，16 世纪进入英语后固定为强烈厌恶义。",
-        "mnemonic": "aversion 的画面是『转身走开』：avers- 就是 verse（转）的亲戚——讨厌到身体先转过去了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'aversion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，语气比 hate 克制、比 dislike 强；心理学固定词组 risk aversion（风险厌恶）在财经语境高频。"
-        },
+        "translation": "厌恶；反感",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 -ver- 是儿化重读 /vɝ/。",
+          "explanation": "Yes — aversion is natural American English, a little more formal than 'dislike', and it also has a technical life in economics and psychology.",
           "evidence": [
-            "美国财经与心理学语境固定词组 risk aversion / loss aversion",
-            "海报标音 [e'vətrʒn] 音节错乱，已按美式标准重标为 əˈvɝʒən"
+            "Usually in the pattern 'an aversion to': 'an aversion to conflict', 'an aversion to cilantro'.",
+            "Common technical compounds include 'risk aversion' and 'loss aversion' in American finance and behavioral economics.",
+            "In casual speech Americans often say 'can't stand' or 'hate' instead."
           ]
         },
+        "terms": [
+          {
+            "term": "aversion",
+            "chinese": "厌恶；反感",
+            "ipa": "/əˈvɝʒən/",
+            "originalMeaning": "A strong feeling of dislike for something or someone, together with a desire to avoid it. Slightly formal; also used for a learned avoidance in psychology.",
+            "synonyms": [
+              "dislike",
+              "distaste",
+              "antipathy",
+              "repugnance"
+            ],
+            "antonyms": [
+              "liking",
+              "fondness",
+              "predilection",
+              "attraction"
+            ],
+            "examples": [
+              "I've had an aversion to tequila ever since my college roommate's birthday.",
+              "His aversion to conflict means problems at work just pile up."
+            ],
+            "historicalEvolution": "From Latin aversio, from avertere 'to turn away', from ab 'away' and vertere 'to turn'. In the late 1500s it meant the act of turning away, and by the mid-1600s it meant a mental dislike."
+          },
+          {
+            "term": "an aversion to",
+            "chinese": "对……的厌恶",
+            "ipa": "/ən əˈvɝʒən tu/",
+            "originalMeaning": "The standard frame naming what is disliked; 'to' is followed by a noun or an -ing form.",
+            "synonyms": [
+              "a dislike of",
+              "a distaste for"
+            ],
+            "antonyms": [
+              "a fondness for"
+            ],
+            "examples": [
+              "Many toddlers have a strong aversion to anything green on their plate.",
+              "She has a real aversion to talking on the phone."
+            ],
+            "historicalEvolution": "Older English also used 'aversion from' and 'aversion for'; 'aversion to' became the dominant form in modern usage."
+          },
+          {
+            "term": "risk aversion",
+            "chinese": "风险规避；风险厌恶",
+            "ipa": "/ˈrɪsk əˌvɝʒən/",
+            "originalMeaning": "The tendency to prefer a safer, more certain outcome over a riskier one with a possibly higher payoff; a term from economics and finance.",
+            "synonyms": [
+              "caution",
+              "risk avoidance"
+            ],
+            "antonyms": [
+              "risk tolerance",
+              "risk appetite"
+            ],
+            "examples": [
+              "Risk aversion tends to increase as people get closer to retirement.",
+              "The startup's board criticized the CEO's risk aversion."
+            ],
+            "historicalEvolution": "A 20th-century economics term, formalized in the 1960s; the adjective 'risk-averse' is now common in everyday American business speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈvɝ ʒən",
-          "fastIpa": "əˈvɝʒən",
-          "notes": "重音在第二音节；美式读法 ver 是儿化音 /vɝ/，-sion 读 /ʒən/，别读成海报标的 [trʒn]。"
+          "slowIpa": "/ə.ˈvɝ.ʒən/",
+          "fastIpa": "/əˈvɝʒn̩/",
+          "carefulSpeakerGuide": "uh-VUR-zhun: three syllables, stress on VUR. Start with a weak schwa, use a true v, and make the middle sound 'zh' as in 'vision', not 'sh'.",
+          "fastSpeechFeatures": [
+            "The stressed vowel is r-colored /ɝ/, with no separate vowel before the r.",
+            "The ending becomes syllabic n: /ʒn̩/.",
+            "In 'an aversion' the n links into the schwa: /ənəˈvɝʒn̩/."
+          ],
+          "intonationAndChunking": "In 'an aVERsion to CONflict' the word takes a beat on VUR, and the main fall usually lands on the thing disliked.",
+          "keyDifference": "Voice the middle consonant as 'zh' and keep the r-colored VUR; avoid 'a-VER-shun'."
         },
-        "usageNotes": "固定搭配 have an aversion to sth；形容词 averse 常出现在 not averse to（不反对、乐意）的双重否定里。最易混的是 adverse（不利的，形容事）与 averse（厌恶的，形容人）——拼写差一个字母，考试高频。"
+        "grammar": {
+          "structure": "Countable noun (usually singular)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "aversion",
+              "explanation": "Usually 'an aversion to' + noun or -ing ('an aversion to flying'). Also used as an uncountable noun in technical compounds ('loss aversion'). Adjective: averse ('risk-averse', 'not averse to'). Do not confuse 'averse' (unwilling) with 'adverse' (harmful)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young child at a family dinner table pushing a plate of broccoli away with a scrunched, disgusted face while a parent looks on with patient amusement; close-medium shot, warm natural kitchen light; no text, letters, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/əˈvɝʒn̩/"
       }
     },
     {
       "id": "14",
       "word": "unfairness",
       "chinese": "不公平",
-      "ipa": "ʌnˈfernəs",
+      "ipa": "/ənˈfɛrnəs/",
       "image": "vocab/prejudice-stereotypes/14.webp",
       "analysis": {
-        "sense": "The quality of not being fair; treatment or a system that does not give people what they deserve.",
-        "definition": "A lack of fairness or justice in how people are treated or how decisions are made, so that some gain an advantage they have not earned.",
-        "examples": [
-          "Workers protested the unfairness of the new bonus system.",
-          "What bothered him most was the unfairness of being blamed for someone else's mistake."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "unfair",
-            "pos": "adjective",
-            "chinese": "不公平的"
-          },
-          {
-            "word": "fairness",
-            "pos": "noun",
-            "chinese": "公平"
-          }
-        ],
-        "synonyms": [
-          "injustice",
-          "inequity",
-          "bias"
-        ],
-        "antonyms": [
-          "fairness",
-          "justice",
-          "equity"
-        ],
-        "confusables": [
-          "fairness",
-          "inequity vs inequality"
-        ],
-        "history": "由 un-（不）加 fairness（公平）构成，fair 源自古英语 fæger（美好的、令人愉快的），后引申为『公正』；unfairness 是 19 世纪起常用的抽象名词形式。",
-        "mnemonic": "unfairness 拆开就是 un（不）+ fair（公平）+ ness（名词后缀）：构词透明，记住 fair 就记住全家。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'unfairness' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与评论通用，抱怨制度、判罚、分配不公时的直接用词；更正式的法律语境多用 injustice。"
-        },
+        "translation": "不公平；不公正",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，日常高频。",
+          "explanation": "Yes — unfairness is natural American English for the quality of being unjust, though in speech Americans more often use the adjective ('It's so unfair').",
           "evidence": [
-            "美国职场与体育评论中抱怨判罚常说 the unfairness of the call",
-            "海报标音 [,ʌn'feməs] 把 -fair- 读错，已按美式标准重标为 ʌnˈfernəs"
+            "The adjective 'unfair' is far more frequent in conversation than the noun.",
+            "The noun appears in writing and in set expressions such as 'the unfairness of it all'.",
+            "Formal and legal writing often prefers 'injustice' or 'inequity'."
           ]
         },
+        "terms": [
+          {
+            "term": "unfairness",
+            "chinese": "不公平",
+            "ipa": "/ʌnˈfɛrnəs/",
+            "originalMeaning": "The quality of not being fair or just, in how people are treated or how decisions are made, so that some people gain or lose without deserving it. Neutral register.",
+            "synonyms": [
+              "injustice",
+              "inequity",
+              "unjustness",
+              "bias"
+            ],
+            "antonyms": [
+              "fairness",
+              "justice",
+              "equity"
+            ],
+            "examples": [
+              "Fans were furious about the unfairness of the referee's last-minute call.",
+              "The report highlights the unfairness of tying school funding to property taxes."
+            ],
+            "historicalEvolution": "Built from 'unfair' and -ness. Old English 'fæger' meant 'beautiful', and its sense of 'just, honest' developed in Middle English; 'unfair' first meant 'ugly' and shifted to 'unjust' by the 1700s."
+          },
+          {
+            "term": "the unfairness of it all",
+            "chinese": "这一切多么不公平",
+            "ipa": "/ðə ʌnˈfɛrnəs əv ˈɪt ˈɔl/",
+            "originalMeaning": "A set expression of frustration or self-pity about a situation that seems unjust; often used with gentle irony about small complaints.",
+            "synonyms": [
+              "the injustice of it all"
+            ],
+            "antonyms": [
+              "the justice of it"
+            ],
+            "examples": [
+              "My son sighed about the unfairness of it all when bedtime came before the game ended.",
+              "She lay awake thinking about the unfairness of it all after the layoffs."
+            ],
+            "historicalEvolution": "Modeled on older dramatic phrases such as 'the injustice of it all'; the pattern 'the X of it all' became a common, often ironic, English idiom in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌn ˈfer nəs",
-          "fastIpa": "ʌnˈfernəs",
-          "notes": "重音在第二音节 -fair-；美式读法 fair 带 r 音 /fer/，别读成海报标的 [fe] 加 [məs]。"
+          "slowIpa": "/ʌn.ˈfɛr.nəs/",
+          "fastIpa": "/ənˈfɛrnəs/",
+          "carefulSpeakerGuide": "un-FAIR-nis: three syllables, stress on FAIR. Use a real f, a full American r in FAIR, and a weak final syllable ending in s.",
+          "fastSpeechFeatures": [
+            "'un-' often reduces to /ən/.",
+            "The r runs directly into n with no vowel between: /rn/.",
+            "The suffix '-ness' is a weak /nəs/."
+          ],
+          "intonationAndChunking": "In 'the unFAIRness of it ALL' the word takes its beat on FAIR, and the final fall goes to ALL.",
+          "keyDifference": "Pronounce the r in FAIR before the n; dropping it to 'un-FAY-ness' sounds non-American."
         },
-        "usageNotes": "unfairness 是名词，日常表达更常用形容词句 It's not fair / That's unfair；书面抗议里 the unfairness of… 很地道。与 inequity 的区别：inequity 更正式、偏制度性不公，unfairness 更日常、更情绪化。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "unfairness",
+              "explanation": "Normally used without 'a' and without a plural; usually followed by 'of' ('the unfairness of the system'). Formed from the adjective 'unfair' + -ness; adverb 'unfairly'. For a specific unfair act, use 'an injustice'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of two young siblings at a kitchen counter, one holding a huge slice of birthday cake and the other staring with outrage at his tiny slice; close-medium shot, warm natural light, cheerful home setting; no text, letters, candles with numbers, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ənˈfɛrnəs/"
       }
     },
     {
       "id": "15",
       "word": "one-sided",
       "chinese": "片面的",
-      "ipa": "ˌwʌnˈsaɪdɪd",
+      "ipa": "/ˌwʌnˈsaɪɾɪd/",
       "image": "vocab/prejudice-stereotypes/15.webp",
       "analysis": {
-        "sense": "Showing only one side of an argument, story, or relationship; unfairly favoring one side.",
-        "definition": "Presenting or considering only one point of view, so the picture is incomplete or unfair to the other side.",
-        "examples": [
-          "That documentary gives a completely one-sided view of the strike.",
-          "Their friendship felt one-sided — she was always the one reaching out."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "one-sidedly",
-            "pos": "adverb",
-            "chinese": "片面地"
-          },
-          {
-            "word": "one-sidedness",
-            "pos": "noun",
-            "chinese": "片面性"
-          }
-        ],
-        "synonyms": [
-          "biased",
-          "partial",
-          "unbalanced"
-        ],
-        "antonyms": [
-          "balanced",
-          "impartial",
-          "two-sided"
-        ],
-        "confusables": [
-          "one-sided vs single-sided",
-          "lopsided"
-        ],
-        "history": "由 one（一）加 side（边、面）加 -ed 构成的复合形容词，19 世纪起用于形容论述与比赛：只有一边在场，另一边缺席——画面本身就是词义。",
-        "mnemonic": "one-sided 就是『只有一面』：硬币只给你看正面，背面藏着不给看——片面不用背，画面就是定义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'one-sided' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，评价报道、辩论、关系都可用；语气直接，是当面指出对方不公允的常用词。"
-        },
+        "translation": "片面的；一边倒的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；连字符写法 one-sided 两地一致。",
+          "explanation": "Yes — one-sided is everyday American English, used for unfair arguments and coverage, unequal relationships, and lopsided games.",
           "evidence": [
-            "美国新闻自评与评论中常用 a one-sided account/report",
-            "美式读法 -sided 的 d 要轻爆破，海报标音基本可用，已规范为 ˌwʌnˈsaɪdɪd"
+            "Common pairings include 'a one-sided story', 'one-sided coverage', 'a one-sided relationship', and 'a one-sided game'.",
+            "Neutral and conversational; Americans also say 'lopsided' for sports scores.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "one-sided",
+            "chinese": "片面的；一边倒的",
+            "ipa": "/ˌwʌnˈsaɪdɪd/",
+            "originalMeaning": "Presenting or considering only one point of view, so the picture is incomplete or unfair; also, with effort, interest, or strength coming mostly from one side. Neutral, conversational.",
+            "synonyms": [
+              "biased",
+              "partial",
+              "slanted",
+              "lopsided"
+            ],
+            "antonyms": [
+              "balanced",
+              "even-handed",
+              "impartial"
+            ],
+            "examples": [
+              "The article was pretty one-sided; they never even called the other company for comment.",
+              "It was a one-sided game, and we were down by thirty at halftime."
+            ],
+            "historicalEvolution": "A compound of 'one' and 'sided', recorded from the early 1800s; it first described physical shape and was soon used figuratively for partial arguments and unequal contests."
+          },
+          {
+            "term": "one-sided relationship",
+            "chinese": "单方面付出的关系",
+            "ipa": "/ˌwʌnˈsaɪdɪd rɪˈleɪʃənˌʃɪp/",
+            "originalMeaning": "A relationship in which one person gives most of the effort, attention, or emotional support while the other gives little back.",
+            "synonyms": [
+              "unbalanced relationship",
+              "unequal relationship"
+            ],
+            "antonyms": [
+              "mutual relationship",
+              "balanced relationship"
+            ],
+            "examples": [
+              "She realized the friendship had become one-sided when she was always the one reaching out.",
+              "Therapists say a one-sided relationship often leaves the giver exhausted."
+            ],
+            "historicalEvolution": "A 20th-century pairing that became common in American self-help and advice writing from the 1980s on."
+          },
+          {
+            "term": "one-sided story",
+            "chinese": "片面之词",
+            "ipa": "/ˌwʌnˈsaɪdɪd ˈstɔri/",
+            "originalMeaning": "An account that gives only one party's version of events; often heard in 'you're only hearing one side of the story'.",
+            "synonyms": [
+              "partial account",
+              "one side of the story"
+            ],
+            "antonyms": [
+              "the full story",
+              "both sides"
+            ],
+            "examples": [
+              "Before you judge him, remember you're getting a one-sided story from his ex.",
+              "The podcast was accused of telling a one-sided story about the trial."
+            ],
+            "historicalEvolution": "A natural combination that mirrors the older idiom 'there are two sides to every story'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌwʌn ˈsaɪ dɪd",
-          "fastIpa": "ˌwʌnˈsaɪdɪd",
-          "notes": "重音在 -sid- 上，one 有次重音；连读时 one-sided 听起来像一个词，别在中间停顿。"
+          "slowIpa": "/ˌwʌn.ˈsaɪ.dɪd/",
+          "fastIpa": "/ˌwʌnˈsaɪɾɪd/",
+          "carefulSpeakerGuide": "wun-SIGH-did: three syllables, main stress on SIGH. 'One' begins with a w sound, 'wun', not 'own'. Before a noun, many speakers shift the stress forward: 'a WUN-sided GAME'.",
+          "fastSpeechFeatures": [
+            "The d between vowels in '-sided' is flapped: /ˈsaɪɾɪd/.",
+            "The n of 'one' links straight into the s.",
+            "Before a stressed noun the stress often shifts to 'one': /ˈwʌnˌsaɪɾɪd ˈɡeɪm/."
+          ],
+          "intonationAndChunking": "Alone: 'It was pretty one-SIDED.' Before a noun: 'a ONE-sided REL-ationship', where the main fall goes to the noun.",
+          "keyDifference": "Start 'one' with w and flap the middle d: wun-SIGH-rid, not 'one-sai-ded' with full stops."
         },
-        "usageNotes": "one-sided 既可形容报道/论点片面，也可形容比赛一边倒（a one-sided game）和关系单方面付出（a one-sided relationship）。与 lopsided 区分：lopsided 更强调比例失衡的外观，one-sided 强调立场只站一边。"
+        "grammar": {
+          "structure": "Adjective (gradable compound)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "one-sided",
+              "explanation": "Hyphenated both before a noun ('a one-sided debate') and after a verb ('The debate was one-sided'). Gradable: 'very one-sided', 'more one-sided'. Noun: one-sidedness. Usually describes accounts, arguments, contests, and relationships."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a tug-of-war on a sunny summer field where a large team easily drags a much smaller team across the grass, the small team stumbling forward; wide shot, bright natural daylight, energetic motion; no text, letters, jersey numbers, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˌwʌnˈsaɪɾɪd/"
       }
     },
     {
       "id": "16",
       "word": "partisan",
       "chinese": "党派性的",
-      "ipa": "ˈpɑrtəzən",
+      "ipa": "/ˈpɑrɾəzn̩/",
       "image": "vocab/prejudice-stereotypes/16.webp",
       "analysis": {
-        "sense": "Strongly supporting one political party or cause, often without questioning it; also, a loyal supporter.",
-        "definition": "Biased in favor of a particular political party or cause; as a noun, a committed supporter of a party, cause, or person.",
-        "examples": [
-          "The bill passed on a mostly partisan vote.",
-          "He's a lifelong partisan of the teachers' union."
-        ],
-        "forms": [
-          "partisans"
-        ],
-        "wordFamily": [
-          {
-            "word": "partisanship",
-            "pos": "noun",
-            "chinese": "党派之争；党派偏见"
-          },
-          {
-            "word": "bipartisan",
-            "pos": "adjective",
-            "chinese": "两党共同的"
-          },
-          {
-            "word": "nonpartisan",
-            "pos": "adjective",
-            "chinese": "无党派的"
-          }
-        ],
-        "synonyms": [
-          "biased",
-          "factional",
-          "loyal (noun sense)"
-        ],
-        "antonyms": [
-          "impartial",
-          "nonpartisan",
-          "bipartisan"
-        ],
-        "confusables": [
-          "partisan vs bipartisan",
-          "artisan"
-        ],
-        "history": "源自意大利语 partigiano（党派成员），来自 parte（部分、党派），经法语 partisan 进入英语；二战时又添了『游击队员』义，本卡收的是美国政治语境最常用的『党派性的』义。",
-        "mnemonic": "partisan 里藏着 part（一部分）：只认自己那一部分（党派）的立场——党派性就是 part 在作怪。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'partisan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "美国政治新闻的高频词，语气中性但常含批评：说某决定 partisan，等于说它服从党派而非事实。"
-        },
+        "translation": "党派性的；偏袒一方的；党派支持者",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，但美国政治语境使用频率最高；注意美式读法重音在前。",
+          "explanation": "Yes — partisan is used in both varieties, but it is especially prominent in American political language, where 'partisan' and 'bipartisan' appear in news coverage daily.",
           "evidence": [
-            "美国新闻天天出现的 partisan divide / partisan politics",
-            "美式读法是 ˈpɑrtəzən（重音在第一音节），与英式后重音读法不同，海报标音按英式，已按美式订正"
+            "American news constantly uses 'partisan politics', 'partisan divide', 'a partisan vote', and 'bipartisan support'.",
+            "In US usage it usually refers to loyalty to the Democratic or Republican Party and often carries a critical tone.",
+            "A separate historical sense, a guerrilla fighter in occupied territory, is mainly used for World War II."
           ]
         },
+        "terms": [
+          {
+            "term": "partisan",
+            "chinese": "党派性的；偏袒的",
+            "ipa": "/ˈpɑrtəzən/",
+            "originalMeaning": "Strongly and often unthinkingly supporting one political party, cause, or person, so that judgment is biased; as a noun, a committed supporter. Neutral to critical.",
+            "synonyms": [
+              "biased",
+              "one-sided",
+              "factional",
+              "partial"
+            ],
+            "antonyms": [
+              "nonpartisan",
+              "bipartisan",
+              "impartial",
+              "neutral"
+            ],
+            "examples": [
+              "The hearing quickly turned into a partisan shouting match.",
+              "Even die-hard partisans on both sides admitted the debate was a mess."
+            ],
+            "historicalEvolution": "Borrowed in the mid-1500s from French partisan, from Italian partigiano, from parte 'part, faction'. It first meant a devoted adherent of a party; the sense of a guerrilla fighter appeared in the late 1600s, and the political-adjective use became central in modern American English."
+          },
+          {
+            "term": "partisan politics",
+            "chinese": "党派政治；党争",
+            "ipa": "/ˈpɑrtəzən ˈpɑlətɪks/",
+            "originalMeaning": "Political activity driven mainly by loyalty to one's own party rather than by the merits of an issue; usually critical.",
+            "synonyms": [
+              "party politics",
+              "factionalism"
+            ],
+            "antonyms": [
+              "bipartisanship",
+              "cooperation across the aisle"
+            ],
+            "examples": [
+              "Voters are tired of partisan politics holding up disaster relief.",
+              "She ran for school board promising to keep partisan politics out of the classroom."
+            ],
+            "historicalEvolution": "A long-standing combination that became a stock phrase in 20th-century American political journalism."
+          },
+          {
+            "term": "bipartisan",
+            "chinese": "两党的；两党合作的",
+            "ipa": "/baɪˈpɑrtəzən/",
+            "originalMeaning": "Involving or supported by both major political parties, especially Democrats and Republicans in the US; usually a positive word.",
+            "synonyms": [
+              "cross-party",
+              "two-party"
+            ],
+            "antonyms": [
+              "partisan",
+              "party-line"
+            ],
+            "examples": [
+              "The infrastructure bill passed with bipartisan support.",
+              "A bipartisan group of senators wrote the compromise."
+            ],
+            "historicalEvolution": "Formed from bi- 'two' and 'partisan' in early 20th-century American political usage, and now a fixture of US news."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɑr tə zən",
-          "fastIpa": "ˈpɑrtəzən",
-          "notes": "美式读法重音在第一音节，par 带 r 音；中间弱读 /tə/，别用英式的后重音读法。"
+          "slowIpa": "/ˈpɑr.tə.zən/",
+          "fastIpa": "/ˈpɑrɾəzn̩/",
+          "carefulSpeakerGuide": "PAR-tuh-zun: three syllables, stress on PAR. Use the open 'ah' vowel with a full r, then two weak syllables. The s is usually pronounced z, though 'PAR-tuh-sun' is also heard.",
+          "fastSpeechFeatures": [
+            "The t after r and before a weak vowel is often flapped: /ˈpɑrɾəzən/.",
+            "The final syllable reduces to a syllabic n: /zn̩/.",
+            "In 'bipartisan' the stress stays on PAR: /baɪˈpɑrɾəzn̩/."
+          ],
+          "intonationAndChunking": "In 'PARtisan POLitics' both words are stressed with the fall on POL; in 'biPARtisan supPORT' the fall moves to the noun.",
+          "keyDifference": "Keep all stress on PAR and reduce the last two syllables; avoid 'par-ti-SAN' with stress at the end."
         },
-        "usageNotes": "在美国语境里 partisan 几乎默认指两党政治：partisan gridlock（党派僵局）。它的两个『解药词』更高频：bipartisan（两党合作的，正面）和 nonpartisan（无党派的，中立）。海报 gloss『党派性的』准确，本卡收此义；『游击队的』是另一义项，美式日常少用。"
+        "grammar": {
+          "structure": "Adjective; also a countable noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "partisan",
+              "explanation": "Usually before a noun ('partisan gridlock', 'a partisan vote'), but also after a verb ('The debate became very partisan'). Gradable. Related: partisanship (noun), nonpartisan, bipartisan, hyperpartisan."
+            },
+            {
+              "label": "Countable noun",
+              "excerpt": "partisan",
+              "explanation": "As a noun it means a committed supporter of a party or cause ('Republican partisans'), plural 'partisans'; it can also mean a guerrilla fighter in a historical context."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a crowded town hall meeting in an American community center where two groups on opposite sides of the aisle shout and gesture at each other, a frustrated moderator standing between them; wide shot, fluorescent and natural light mix; no text, signs, letters, captions, flags with writing, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈpɑrɾəzn̩/"
       }
     },
     {
       "id": "17",
       "word": "blinkered",
       "chinese": "有成见的",
-      "ipa": "ˈblɪŋkɚd",
+      "ipa": "/ˈblɪŋkɚd/",
       "image": "vocab/prejudice-stereotypes/17.webp",
       "analysis": {
-        "sense": "Having a narrow view and refusing to consider other ideas; narrow-minded and prejudiced in outlook.",
-        "definition": "Limited in outlook and unwilling to accept different ideas or information; used critically for attitudes, approaches, and policies that ignore the bigger picture.",
-        "examples": [
-          "A blinkered focus on quarterly profits cost the company its long-term future.",
-          "Critics called the policy a blinkered response to a complex problem."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "blinkers",
-            "pos": "noun",
-            "chinese": "（马的）眼罩；遮眼物"
-          },
-          {
-            "word": "blinker",
-            "pos": "noun",
-            "chinese": "眼罩；转向灯（美式口语）"
-          }
-        ],
-        "synonyms": [
-          "narrow-minded",
-          "one-sided",
-          "prejudiced"
-        ],
-        "antonyms": [
-          "open-minded",
-          "broad-minded",
-          "unbiased"
-        ],
-        "confusables": [
-          "blinkered vs blinded",
-          "blinker (turn signal)"
-        ],
-        "history": "源自 blinkers（马具眼罩，遮住马的侧方视线使它只看前方），由 blink（眨眼）派生；19 世纪末起用『戴了眼罩的』比喻人视野狭隘、拒绝看别的方向。",
-        "mnemonic": "blinkered 的画面是马戴上眼罩：两边都被挡住，只剩正前方一条缝——视野被罩住，就是有成见。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'blinkered' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "带批评色彩的评价词，多见于评论与社论，日常口语里美国人更常说 narrow-minded 或 tunnel vision。"
-        },
+        "translation": "目光短浅的；思想狭隘的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英共有词：牛津美国英语词典与美国传统词典均收录，美式读法带 r 音；但使用频率英式更高，美国日常口语较少见，本卡按共有词收录并在此注明。",
+          "status": "not_american",
+          "explanation": "No — blinkered is mainly British; Americans understand it in writing but usually say 'narrow-minded', 'close-minded', or that someone 'has blinders on'.",
           "evidence": [
-            "Oxford Advanced American Dictionary 收录 blinkered，美式读法 /ˈblɪŋkərd/",
-            "美国评论写作中可见 a blinkered view/approach 的用法"
+            "The horse's eye flaps it comes from are 'blinkers' in Britain but 'blinders' in the US.",
+            "American speech uses 'wear blinders' or 'have blinders on' for the same idea.",
+            "In US writing 'blinkered' appears mostly in commentary influenced by British style; it is rare in conversation."
           ]
         },
+        "terms": [
+          {
+            "term": "blinkered",
+            "chinese": "目光狭隘的；有成见的",
+            "ipa": "/ˈblɪŋkɚd/",
+            "originalMeaning": "Having a narrow outlook and refusing to consider other ideas or information; used critically for people, attitudes, and policies. Literally, of a horse, wearing eye flaps that block side vision. Chiefly British.",
+            "synonyms": [
+              "narrow-minded",
+              "close-minded",
+              "insular",
+              "shortsighted"
+            ],
+            "antonyms": [
+              "open-minded",
+              "broad-minded",
+              "far-sighted"
+            ],
+            "examples": [
+              "Critics called the committee's report blinkered for ignoring the economic impact.",
+              "The novel's narrator slowly realizes how blinkered his view of his hometown has been."
+            ],
+            "historicalEvolution": "From 'blinker', a horse's eye flap, recorded from the late 1700s and built on 'blink'. The adjective 'blinkered', first literal, came to mean narrow-minded and became common in British English during the 20th century."
+          },
+          {
+            "term": "have blinders on",
+            "chinese": "戴着眼罩；只看一面",
+            "ipa": "/ˈhæv ˈblaɪndɚz ˈɑn/",
+            "originalMeaning": "The American idiom for being narrow in focus or unaware of things outside your own view, from the eye flaps put on a horse; also 'wear blinders'.",
+            "synonyms": [
+              "be narrow-minded",
+              "have tunnel vision"
+            ],
+            "antonyms": [
+              "see the big picture",
+              "keep an open mind"
+            ],
+            "examples": [
+              "He has blinders on when it comes to his own kids' behavior.",
+              "The company had blinders on and missed the shift to streaming completely."
+            ],
+            "historicalEvolution": "'Blinders' has been the American word for a horse's eye flaps since the 1800s, and the figurative idiom grew from it in American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈblɪŋ kɚd",
-          "fastIpa": "ˈblɪŋkɚd",
-          "notes": "重音在第一音节；美式读法结尾是儿化音 /kɚd/；海报标音 ['bʌŋkərd] 首元音错误，已订正为 /ɪ/。"
+          "slowIpa": "/ˈblɪŋ.kɚd/",
+          "fastIpa": "/ˈblɪŋkɚd/",
+          "carefulSpeakerGuide": "BLINK-erd: two syllables, stress on BLINK. Say the ng and k together as in 'think', then an r-colored weak 'erd'. The final d is short and voiced; do not add a vowel after it.",
+          "fastSpeechFeatures": [
+            "The ng assimilates to the k: /ŋk/.",
+            "The second syllable is a single r-colored vowel /ɚ/.",
+            "The final d is often unreleased before a consonant."
+          ],
+          "intonationAndChunking": "In 'a BLINKered APproach' both words are stressed, with the fall on the noun; in 'They have BLINDers on' the fall lands on BLIND.",
+          "keyDifference": "In American English, prefer 'narrow-minded' or 'have blinders on'; if you do say blinkered, keep the r in the second syllable."
         },
-        "usageNotes": "在美国口语里想表达同一意思，更稳妥的高频说法是 narrow-minded 或 have tunnel vision；blinkered 在美国偏书面评论语域。注意美式英语里 blinker 单独作名词常指汽车转向灯，与马的眼罩义靠语境区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "blinkered",
+              "explanation": "A participial adjective used before a noun ('a blinkered view') or after a verb ('Their thinking is blinkered'). Gradable ('rather blinkered'). Usually describes outlooks, approaches, and policies more than people directly."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a carriage horse wearing leather blinders on a city street, its eyes looking straight ahead while busy traffic and pedestrians pass unnoticed on both sides; close-medium side shot, overcast natural light; no text, signs, letters, license plates, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈblɪŋkɚd/"
       }
     },
     {
       "id": "18",
       "word": "dogma",
       "chinese": "教条",
-      "ipa": "ˈdɔɡmə",
+      "ipa": "/ˈdɑɡmə/",
       "image": "vocab/prejudice-stereotypes/18.webp",
       "analysis": {
-        "sense": "A set of beliefs laid down as unquestionably true, which people are expected to accept without doubt.",
-        "definition": "Principles or doctrines presented as absolute truth by an authority, especially a religion or ideology, that followers must not question.",
-        "examples": [
-          "Good science questions dogma instead of just repeating it.",
-          "The team's old dogma — that growth matters more than profit — is finally being reexamined."
-        ],
-        "forms": [
-          "dogmas"
-        ],
-        "wordFamily": [
-          {
-            "word": "dogmatic",
-            "pos": "adjective",
-            "chinese": "教条的；武断的"
-          },
-          {
-            "word": "dogmatically",
-            "pos": "adverb",
-            "chinese": "教条地"
-          }
-        ],
-        "synonyms": [
-          "doctrine",
-          "creed",
-          "orthodoxy"
-        ],
-        "antonyms": [
-          "open inquiry",
-          "flexibility",
-          "skepticism"
-        ],
-        "confusables": [
-          "dogmatic",
-          "doctrine"
-        ],
-        "history": "源自希腊语 dogma（意见、法令），来自 dokein（认为、似乎）；本是哲学与宗教里『被确立的教义』，近代起常带贬义，指不容置疑的僵化信条。",
-        "mnemonic": "dogma 和 doctor、doctrine 同源于『教』：被当成圣旨教下来、不许问为什么的信条，就是教条。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'dogma' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，现代用法多带轻微贬义（僵化、不容质疑）；形容词 dogmatic 在职场里是明确的负面评价。"
-        },
+        "translation": "教条；信条",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法首元音是 /ɔ/（也有人读 /ɑ/）。",
+          "explanation": "Yes — dogma is natural American English for beliefs presented as beyond question, used both for religion and, more critically, for rigid thinking in politics, business, or science.",
           "evidence": [
-            "美国科普与评论中常说 challenge dogma / question dogma",
-            "海报标音 ['do:ɡmə] 是英式长音读法，已按美式订正为 ˈdɔɡmə"
+            "Common in American commentary: 'party dogma', 'challenge the dogma', 'free from dogma'.",
+            "The adjective 'dogmatic' is very common for a rigid person or approach.",
+            "In religious contexts it is neutral; elsewhere it is usually critical."
           ]
         },
+        "terms": [
+          {
+            "term": "dogma",
+            "chinese": "教条；信条",
+            "ipa": "/ˈdɔɡmə/",
+            "originalMeaning": "A belief or set of principles laid down by an authority, such as a church or a political movement, as unquestionably true. Neutral in theology; outside it, usually critical of rigid thinking.",
+            "synonyms": [
+              "doctrine",
+              "creed",
+              "orthodoxy",
+              "tenet"
+            ],
+            "antonyms": [
+              "skepticism",
+              "open inquiry",
+              "heresy"
+            ],
+            "examples": [
+              "The new CEO was willing to question years of company dogma about remote work.",
+              "Good science means testing ideas, not defending dogma."
+            ],
+            "historicalEvolution": "Borrowed in the early 1600s from Late Latin, from Greek dogma 'opinion, decree, that which seems good', from dokein 'to seem, think'. In English it first referred to formal church doctrine and later broadened to any rigidly held belief."
+          },
+          {
+            "term": "dogmatic",
+            "chinese": "教条的；武断的",
+            "ipa": "/dɔɡˈmætɪk/",
+            "originalMeaning": "Insisting that one's beliefs are true and refusing to consider other views or evidence; describes people, attitudes, and approaches. Critical.",
+            "synonyms": [
+              "rigid",
+              "doctrinaire",
+              "inflexible",
+              "opinionated"
+            ],
+            "antonyms": [
+              "open-minded",
+              "flexible",
+              "pragmatic"
+            ],
+            "examples": [
+              "He's pretty dogmatic about his diet, so don't bring up carbs at dinner.",
+              "The best coaches aren't dogmatic; they change the plan when it isn't working."
+            ],
+            "historicalEvolution": "From Late Latin dogmaticus and Greek dogmatikos 'relating to doctrine'; recorded in English from the 1600s, it moved from a neutral 'doctrinal' sense to the critical sense of arrogantly asserting opinions."
+          },
+          {
+            "term": "religious dogma",
+            "chinese": "宗教教条",
+            "ipa": "/rɪˈlɪdʒəs ˈdɔɡmə/",
+            "originalMeaning": "Doctrines a religious body teaches as authoritative and not open to question.",
+            "synonyms": [
+              "church doctrine",
+              "religious doctrine"
+            ],
+            "antonyms": [
+              "free thought"
+            ],
+            "examples": [
+              "The course compares religious dogma with personal spiritual practice.",
+              "She left the church because she couldn't accept its religious dogma about women."
+            ],
+            "historicalEvolution": "Reflects the word's original domain, since dogma in English first meant the formally defined teachings of the church."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɔɡ mə",
-          "fastIpa": "ˈdɔɡmə",
-          "notes": "重音在第一音节；美式读法 do- 读 /dɔ/ 短音，不是海报标的英式长音 [do:]。"
+          "slowIpa": "/ˈdɔɡ.mə/",
+          "fastIpa": "/ˈdɑɡmə/",
+          "carefulSpeakerGuide": "DAWG-muh: two syllables, stress on the first. Many Americans use the 'ah' vowel instead, 'DAHG-muh'; both are standard. Keep the g unreleased before m, and do not add a vowel between them.",
+          "fastSpeechFeatures": [
+            "For speakers with the cot-caught merger, the first vowel is /ɑ/: /ˈdɑɡmə/.",
+            "The g is unreleased before m: /ɡm/.",
+            "In 'dogmatic' stress moves to the second syllable and the t is flapped: /dɔɡˈmæɾɪk/."
+          ],
+          "intonationAndChunking": "In 'PARty DOGma' the fall lands on DOG; in 'Don't be so dogMATic' the fall lands on MAT.",
+          "keyDifference": "Keep it two syllables, DOG-muh, with no extra vowel between g and m, and move the stress to MAT in 'dogmatic'."
         },
-        "usageNotes": "dogma 作名词指信条本身；评价人固执己见、把观点当真理时用形容词 dogmatic（a dogmatic manager 在美国职场是实打实的差评）。与 doctrine 区分：doctrine 更中性（官方学说/主义），dogma 更强调『不容置疑』。"
+        "grammar": {
+          "structure": "Noun (uncountable for belief in general; countable for a specific doctrine)",
+          "points": [
+            {
+              "label": "Uncountable and countable noun",
+              "excerpt": "dogma",
+              "explanation": "Uncountable for rigid belief in general ('resist dogma'), countable for a particular doctrine ('a dogma of the church'), plural 'dogmas' ('dogmata' is rare and very formal). Related: dogmatic, dogmatically, dogmatism."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a stern older professor at a lectern firmly shaking his head while a young student in the lecture hall stands to raise a question, classmates turning to look; medium-wide shot, natural light from tall windows in an old university hall; no text, letters, writing on boards, captions, or logos; not an illustration, 3D render, or collage.",
+        "naturalSpeechIpa": "/ˈdɑɡmə/"
       }
     }
   ]

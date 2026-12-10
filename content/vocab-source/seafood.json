@@ -13,931 +13,1605 @@
       "id": "01",
       "word": "razor clam",
       "chinese": "蛏子",
-      "ipa": "ˈreɪzɚ ˈklæm",
+      "ipa": "/ˈreɪzɚklæm/",
       "image": "vocab/seafood/01.webp",
       "analysis": {
-        "sense": "A long, thin clam with a shell shaped like an old-fashioned straight razor, popular steamed or grilled on the US Pacific coast.",
-        "definition": "An edible burrowing clam with a long narrow shell, named for its resemblance to a straight razor; in the US it is especially associated with Washington and Oregon beaches.",
-        "examples": [
-          "We dug for razor clams at low tide on the Washington coast.",
-          "The seafood shack serves fried razor clams with lemon."
-        ],
-        "forms": [
-          "razor clams"
-        ],
-        "wordFamily": [
-          {
-            "word": "clam",
-            "pos": "noun",
-            "chinese": "蛤蜊"
-          },
-          {
-            "word": "razor",
-            "pos": "noun",
-            "chinese": "剃刀"
-          }
-        ],
-        "synonyms": [
-          "razor shell (British name)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "clamp"
-        ],
-        "history": "因外形细长、像老式直柄剃刀（razor）而得名；clam 源自古英语 clamm（钳夹），指两片壳能像钳子一样夹合的双壳贝类。",
-        "mnemonic": "razor clam = 剃刀（razor）形状的蛤蜊（clam）：壳细长得像一把合起来的剃刀，就是蛏子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'razor clam' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与海鲜市场用词，美国西北太平洋沿岸居民挖蛏子时就用这个词。"
-        },
+        "translation": "蛏子；竹蛏",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英都用 razor clam 指蛏子；美国华盛顿州、俄勒冈州的 Pacific razor clam 是当地著名食材，英国也吃同类蛏子但有时叫 razor shell。",
+          "status": "american",
+          "explanation": "Yes — 'razor clam' is the standard American name for long, narrow clams shaped like a folding straight razor; it is best known on the Pacific Northwest coast and on seafood menus.",
           "evidence": [
-            "美国华盛顿州渔猎部门有专门的 razor clam 挖掘季与许可证",
-            "美式发音中 razor 的词尾带儿化音 /ɚ/"
+            "Washington and Oregon open beaches for 'razor clam digs' each season, announced in local news.",
+            "US restaurants list 'grilled razor clams' or 'razor clams with garlic butter'.",
+            "British English also says 'razor clam' or 'razor shell'; Chinese markets in the US may label the Asian species 'razor clam' as well."
           ]
         },
+        "terms": [
+          {
+            "term": "razor clam",
+            "chinese": "蛏子；竹蛏",
+            "ipa": "/ˈreɪzɚ ˌklæm/",
+            "originalMeaning": "An edible clam with a long, narrow, thin shell that burrows quickly into sand; named for its resemblance to a folding straight razor.",
+            "synonyms": [
+              "jackknife clam",
+              "razor shell"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We drove to the Oregon coast at low tide to dig for razor clams.",
+              "The tapas bar serves razor clams grilled with garlic and parsley."
+            ],
+            "historicalEvolution": "A descriptive English compound of 'razor' and 'clam', recorded from the 1800s, after the shape of an old straight razor in its handle. 'Clam' itself goes back to an older word for a clamp or vise, describing the tightly closing shell."
+          },
+          {
+            "term": "dig for razor clams",
+            "chinese": "挖蛏子",
+            "ipa": "/ˈdɪɡ fɚ ˈreɪzɚ ˌklæmz/",
+            "originalMeaning": "To hunt for razor clams in wet sand at low tide, usually with a shovel or a tube called a clam gun; a popular licensed activity in the Pacific Northwest.",
+            "synonyms": [
+              "go clamming",
+              "clam digging"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thousands of families dig for razor clams at Long Beach every spring.",
+              "You need a shellfish license to dig for razor clams in Washington."
+            ],
+            "historicalEvolution": "'Clamming' and 'clam digging' are recorded in American English from the 1800s; organized razor clam seasons with state limits date from the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈreɪ zɚ ˈklæm",
-          "fastIpa": "ˈreɪzɚ ˈklæm",
-          "notes": "razor 的 -or 美式读儿化 /ɚ/；clam 读 /klæm/，元音是短促的 /æ/，嘴巴张开。"
+          "slowIpa": "/ˈreɪ.zɚ ˌklæm/",
+          "fastIpa": "/ˈreɪzɚklæm/",
+          "carefulSpeakerGuide": "Three syllables: RAY-zer clam. Main stress on RAY. 'Razor' has a buzzing /z/, not /s/, and an r-colored second syllable. 'Clam' has the wide /æ/ of 'cat' and a closed /m/.",
+          "fastSpeechFeatures": [
+            "The r-colored /ɚ/ of 'razor' flows directly into /kl/: [ˈreɪzɚklæm].",
+            "Plural 'clams' ends in /mz/: [klæmz]."
+          ],
+          "intonationAndChunking": "As a compound noun it is stressed on the first word: RAzor clam↘. In a phrase: GRILLED RAzor clams↘.",
+          "keyDifference": "Use /z/ in 'razor' (RAY-zer) and close the lips for final /m/; 'ray-ser clan' is the typical slip."
         },
-        "usageNotes": "在美国说蛏子就用 razor clam；英国菜单上偶尔写 razor shell，指同一种贝。注意别和 clamp（夹钳）拼混。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "razor clam",
+              "explanation": "Noun + noun compound, stressed on the first word. Countable: 'a razor clam', 'razor clams'. On menus the plural is usual. Written as two words."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at low tide on a wide, misty Pacific Northwest beach, a man in rubber boots kneels on wet sand holding up a long, narrow razor clam next to a bucket and a clam shovel; medium shot, soft overcast light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈreɪzɚklæm/"
       }
     },
     {
       "id": "02",
       "word": "shrimp",
       "chinese": "虾",
-      "ipa": "ˈʃrɪmp",
+      "ipa": "/ʃrɪmp/",
       "image": "vocab/seafood/02.webp",
       "analysis": {
-        "sense": "A small shellfish with a curved body and long legs, the most common everyday American word for edible shrimp of any size.",
-        "definition": "A small marine crustacean with a long tail and thin legs, widely eaten in the US; Americans use shrimp as the default word, even for fairly large ones on menus.",
-        "examples": [
-          "We ordered garlic shrimp and a side of fries.",
-          "Shrimp and grits is a classic Southern dish."
-        ],
-        "forms": [
-          "shrimp",
-          "shrimps"
-        ],
-        "wordFamily": [
-          {
-            "word": "shrimpy",
-            "pos": "adjective",
-            "chinese": "矮小的；瘦小的"
-          }
-        ],
-        "synonyms": [
-          "prawn (for larger ones, more British)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "prawn"
-        ],
-        "history": "源自中古英语 shrimpe，本义是『小个子、蜷缩的东西』，与德语 schrumpfen（皱缩）同源，因虾体弯曲蜷缩得名，后来还引申为『矮小的人』。",
-        "mnemonic": "shrimp 的身体总是蜷成一团——蜷缩（shrink 感）的小家伙，就是虾；记住它还能笑称矮个子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'shrimp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语最高频的『虾』，美国菜单、超市、食谱里默认都用 shrimp。"
-        },
+        "translation": "虾",
         "americanEnglish": {
           "status": "american",
-          "explanation": "shrimp 是地道的美式默认词：美国人大小虾都叫 shrimp，菜单上写 jumbo shrimp（大虾）也不奇怪；英国人则更爱用 prawn。",
+          "explanation": "Yes — 'shrimp' is the everyday American word for edible shrimp and prawns of almost any size; Americans use it where British and Australian speakers usually say 'prawn'.",
           "evidence": [
-            "美国菜单常见 shrimp cocktail、jumbo shrimp",
-            "美国谚语式的搭配 shrimp and grits 是南方名菜"
+            "US menus say 'jumbo shrimp', 'shrimp cocktail' and 'shrimp and grits' even for large specimens.",
+            "Grocery stores sell shrimp by count per pound, such as '16/20 shrimp'.",
+            "In Britain 'shrimp' usually means only very small species; 'prawn' is the default there."
           ]
         },
+        "terms": [
+          {
+            "term": "shrimp",
+            "chinese": "虾",
+            "ipa": "/ʃrɪmp/",
+            "originalMeaning": "A small to medium swimming crustacean with a long body, thin legs and a curled tail, widely eaten; in American use, the general word for edible shrimp of any size.",
+            "synonyms": [
+              "prawn"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you pick up a pound of peeled shrimp for the stir-fry?",
+              "The shrimp tacos at that food truck are the best thing on the menu."
+            ],
+            "historicalEvolution": "Recorded in Middle English as 'shrimpe', probably related to Low German words meaning to shrink or wrinkle, suggesting something small. It also meant a puny person from the 1300s, a sense still used as a teasing insult."
+          },
+          {
+            "term": "shrimp cocktail",
+            "chinese": "鲜虾杯（冷盘）",
+            "ipa": "/ˈʃrɪmp ˌkɑkteɪl/",
+            "originalMeaning": "A classic American appetizer of chilled cooked shrimp served around a glass or plate with tangy red cocktail sauce.",
+            "synonyms": [
+              "shrimp appetizer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Every steakhouse in town starts you off with a shrimp cocktail.",
+              "She brought a shrimp cocktail platter to the holiday party."
+            ],
+            "historicalEvolution": "Seafood 'cocktails' served in glasses became fashionable in the US in the early 1900s, especially during Prohibition when cocktail glasses needed new uses; shrimp cocktail was a steakhouse staple by mid-century."
+          },
+          {
+            "term": "jumbo shrimp",
+            "chinese": "大虾；特大号虾",
+            "ipa": "/ˈdʒʌmboʊ ˈʃrɪmp/",
+            "originalMeaning": "Shrimp of a large size grade on US menus and in stores; also a common joke example of a contradictory phrase.",
+            "synonyms": [
+              "colossal shrimp",
+              "large shrimp",
+              "prawns"
+            ],
+            "antonyms": [
+              "salad shrimp",
+              "baby shrimp"
+            ],
+            "examples": [
+              "The seafood counter had jumbo shrimp on sale for twelve dollars a pound.",
+              "Comedians love 'jumbo shrimp' as an example of a phrase that contradicts itself."
+            ],
+            "historicalEvolution": "'Jumbo' comes from the name of a famous giant elephant exhibited by P. T. Barnum in the 1880s, which made the word mean 'extra large' in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃrɪmp",
-          "fastIpa": "ˈʃrɪmp",
-          "notes": "单音节，开头 /ʃr/ 连读别加元音；词尾 -mp 收紧，不要拖长。"
+          "slowIpa": "/ʃrɪmp/",
+          "fastIpa": "/ʃrɪmp/",
+          "carefulSpeakerGuide": "One syllable: SHRIMP. Start with /ʃ/ and move straight into /r/ with no vowel between, then the short /ɪ/ of 'sit', and close with /mp/: lips together for /m/, then release /p/.",
+          "fastSpeechFeatures": [
+            "The /r/ after /ʃ/ is partly devoiced and the lips stay rounded from /ʃ/: [ʃɹ̥ɪmp].",
+            "Before a consonant the /p/ is often unreleased: 'shrimp tacos' [ˈʃrɪmp̚ ˈtɑkoʊz]."
+          ],
+          "intonationAndChunking": "In compounds 'shrimp' takes the main stress: SHRIMP cocktail↘, SHRIMP tacos↘. With 'jumbo', both words are stressed: JUMbo SHRIMP↘.",
+          "keyDifference": "Say /ʃr/ as one tight cluster, not 'shi-rimp' or 'sh-limp', and keep the short /ɪ/, not 'shreemp'."
         },
-        "usageNotes": "在美国点餐、买菜一律先说 shrimp；prawn 在美国多指个头特别大的虾或淡水大虾，日常不如 shrimp 常用。shrimp 作复数时通常仍是 shrimp（a pound of shrimp）。"
+        "grammar": {
+          "structure": "Countable noun (plural usually 'shrimp')",
+          "points": [
+            {
+              "label": "Zero plural noun",
+              "excerpt": "shrimp",
+              "explanation": "The usual American plural is unchanged: 'two pounds of shrimp', 'a dozen shrimp'. 'Shrimps' exists, especially for kinds of shrimp, but sounds less natural in American food talk. As food it is often treated as a mass: 'Do you eat shrimp?'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a cook in a home kitchen tosses pink, curled shrimp in a hot cast-iron skillet with garlic and butter, steam rising; close-medium shot, warm stove-top light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃrɪmp/"
       }
     },
     {
       "id": "03",
       "word": "prawn",
       "chinese": "明虾",
-      "ipa": "ˈprɔn",
+      "ipa": "/prɑn/",
       "image": "vocab/seafood/03.webp",
       "analysis": {
-        "sense": "A large edible shrimp-like shellfish; the usual British word for what Americans mostly call shrimp, used in the US mainly for big or freshwater kinds.",
-        "definition": "A large shrimp, especially one sold as a premium seafood item; in American use it often means very large shrimp or freshwater prawns, while in Britain it is the everyday word for shrimp in general.",
-        "examples": [
-          "The Thai restaurant serves giant river prawns with chili sauce.",
-          "He grilled a few prawns to put on top of the pasta."
-        ],
-        "forms": [
-          "prawns"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "large shrimp"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "shrimp"
-        ],
-        "history": "源自中古英语 prayne，14 世纪起用于指较大的食用虾，词源已不确切；与 shrimp 的分工在后世逐渐形成：按个头与种类区分。",
-        "mnemonic": "prawn 比 shrimp 多一份『排场』：个头大、摆上台面的大虾（明虾）才配叫 prawn。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'prawn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "在英国是日常口语默认词；在美国多出现在餐厅菜单与水产市场，指大个头虾类。"
-        },
+        "translation": "大虾；明虾",
         "americanEnglish": {
-          "status": "british-leaning",
-          "explanation": "这个词在英式英语里明显更常用，是英国人对虾的默认说法；美国人完全能懂、词典也收录，美国菜单和水产市场会用它指个头大的虾或淡水明虾，但日常默认词仍是 shrimp，学的时候认得即可，说的时候优先用 shrimp。",
+          "status": "not_american",
+          "explanation": "No — 'prawn' is the everyday word in Britain, Australia and much of Asia, but in American English the default is 'shrimp'; Americans use 'prawn' mainly for very large shrimp on some menus or for freshwater prawns.",
           "evidence": [
-            "英国菜单高频的 garlic prawns、prawn cocktail",
-            "美国超市里 prawn 多标注在大型虾或淡水虾产品上"
+            "A dish called 'prawn cocktail' or 'garlic prawns' in the UK is 'shrimp cocktail' or 'garlic shrimp' in the US.",
+            "US grocery stores label even large ones 'jumbo' or 'colossal shrimp'; 'prawns' appears mostly on upscale or West Coast menus.",
+            "'Spot prawns' from the Pacific Northwest keep the name in the US as a specific species."
           ]
         },
+        "terms": [
+          {
+            "term": "prawn",
+            "chinese": "大虾；明虾",
+            "ipa": "/prɔn/",
+            "originalMeaning": "A shrimp-like crustacean, especially a large one; in British usage the general word for edible shrimp, in American usage mostly large or freshwater species.",
+            "synonyms": [
+              "shrimp",
+              "jumbo shrimp"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The menu at the Thai place lists them as tiger prawns, but they're just big shrimp.",
+              "Spot prawns are only in season for a few weeks in British Columbia and Washington."
+            ],
+            "historicalEvolution": "Recorded in Middle English as 'prane'; its origin is unknown. In Britain it became the everyday word, while American English kept 'shrimp' as the general term."
+          },
+          {
+            "term": "spot prawn",
+            "chinese": "斑点虾；牡丹虾",
+            "ipa": "/ˈspɑt ˌprɔn/",
+            "originalMeaning": "A large, sweet Pacific shrimp with white spots on its shell, caught off Alaska, British Columbia and the US West Coast and sold under this name in the US.",
+            "synonyms": [
+              "Alaskan spot prawn"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Seattle chefs put spot prawns on the menu as soon as the season opens in May.",
+              "We bought live spot prawns straight from the boat."
+            ],
+            "historicalEvolution": "A descriptive North American market name for the species Pandalus platyceros, named for the white spots on its body; it shows that 'prawn' survives in US English mainly in species names."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɔn",
-          "fastIpa": "ˈprɔn",
-          "notes": "单音节，元音 /ɔ/ 圆唇拉长一点；不要读成 /prɔːn/ 的英式拖长版，美式更短促。"
+          "slowIpa": "/prɔn/",
+          "fastIpa": "/prɑn/",
+          "carefulSpeakerGuide": "One syllable: PRAWN. The vowel is /ɔ/ as in 'law' for many Americans; speakers with the cot-caught merger say /prɑn/, like 'prahn'. Start with a tight /pr/ with no vowel between, and end with /n/ (tongue on the ridge behind the teeth).",
+          "fastSpeechFeatures": [
+            "Many Americans merge /ɔ/ and /ɑ/, giving [prɑn].",
+            "The /r/ after /p/ is partly devoiced: [pɹ̥ɔn]."
+          ],
+          "intonationAndChunking": "TIger PRAWNS↘ / garlic PRAWNS↘ — the main stress usually falls on 'prawns' after an adjective, but on the first word in compounds like SPOT prawn.",
+          "keyDifference": "Don't say 'prown' (rhyming with 'brown'); the vowel is 'aw' or 'ah', and end on /n/, not /ŋ/."
         },
-        "usageNotes": "和 shrimp 的核心区别是使用习惯而非生物学：英国人默认 prawn，美国人默认 shrimp；在美国看到 prawn，通常意味着个头更大、价格更高的大虾或淡水明虾。英国菜单还常见 king prawn，指个头较大的对虾。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "prawn",
+              "explanation": "Regular plural: 'prawns' (unlike American 'shrimp', which usually has no -s). Used as a modifier: 'prawn crackers', 'prawn curry'. In American food talk, switch to 'shrimp' unless the menu or species name says 'prawn'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a white plate of large grilled whole prawns with heads and long antennae, charred shells and lemon wedges, on a seaside restaurant table; close-up at a low angle, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prɑn/"
       }
     },
     {
       "id": "04",
       "word": "crab",
       "chinese": "螃蟹",
-      "ipa": "ˈkræb",
+      "ipa": "/kræb/",
       "image": "vocab/seafood/04.webp",
       "analysis": {
-        "sense": "A sea creature with a flat round shell, eight legs and two big claws, eaten all over the US, from Maryland crab cakes to Dungeness crab on the West Coast.",
-        "definition": "A crustacean with a broad flat body, stalked eyes, eight walking legs and a pair of pincers; its meat is a major US seafood, sold whole, as crab cakes, or picked lump meat.",
-        "examples": [
-          "Maryland is famous for its blue crab and crab cakes.",
-          "We cracked a whole Dungeness crab at the pier."
-        ],
-        "forms": [
-          "crabs"
-        ],
-        "wordFamily": [
-          {
-            "word": "crabby",
-            "pos": "adjective",
-            "chinese": "脾气坏的；易怒的"
-          },
-          {
-            "word": "crab",
-            "pos": "verb",
-            "chinese": "抱怨；捕蟹"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "carp"
-        ],
-        "history": "源自古英语 crabba，与古高地德语 krebiz 同源，可能来自印欧语根 *gerbh-（抓、刮），正合螃蟹横行抓爬的形象。",
-        "mnemonic": "crab 横行霸道、钳子乱抓——脾气像螃蟹一样横的人就是 crabby（易怒的），词根画面一次记两个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'crab' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用词；点餐时常带种类名，如 blue crab、Dungeness crab、king crab。"
-        },
+        "translation": "螃蟹；蟹",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国有浓厚的吃蟹文化，马里兰蓝蟹与西海岸珍宝蟹（Dungeness crab）都是地方标志。",
+          "explanation": "Yes — 'crab' is the standard American word for the animal and its meat; regional US dishes such as Maryland crab cakes, Alaskan king crab legs and Dungeness crab make it very common.",
           "evidence": [
-            "美国名菜 Maryland crab cakes",
-            "旧金山渔人码头的 Dungeness crab 是招牌海鲜"
+            "US menus feature 'crab cakes', 'crab legs', 'soft-shell crab' and 'crab boil'.",
+            "Imitation crab is sold as 'krab' or 'surimi' in US stores.",
+            "'Crab' is also casual slang for a grumpy person ('Don't be such a crab'), related to 'crabby'."
           ]
         },
+        "terms": [
+          {
+            "term": "crab",
+            "chinese": "螃蟹；蟹肉",
+            "ipa": "/kræb/",
+            "originalMeaning": "A crustacean with a broad, flat shell, eight walking legs and two claws, which usually walks sideways; also its meat as food.",
+            "synonyms": [
+              "crabmeat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We spent the afternoon cracking blue crabs on newspaper at a picnic table in Maryland.",
+              "The sushi roll has crab, avocado and cucumber."
+            ],
+            "historicalEvolution": "From Old English 'crabba', related to Old Norse 'krabbi' and German 'Krebs'. The verb 'crab' (to complain) and the adjective 'crabby' come from the idea of the crab's sideways, contrary movement and pinching claws."
+          },
+          {
+            "term": "crab cake",
+            "chinese": "蟹肉饼",
+            "ipa": "/ˈkræb ˌkeɪk/",
+            "originalMeaning": "A patty of crabmeat mixed with breadcrumbs, egg and seasoning, fried or broiled; a signature dish of Maryland and the Chesapeake Bay.",
+            "synonyms": [
+              "crab patty"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Baltimore restaurants compete over who makes the best crab cake.",
+              "I'll have the crab cake sandwich with fries."
+            ],
+            "historicalEvolution": "Recipes for crab patties appear in American cookbooks from the 1800s; the name 'crab cake' is associated with Baltimore and became widespread in the 20th century."
+          },
+          {
+            "term": "crab legs",
+            "chinese": "蟹腿",
+            "ipa": "/ˈkræb ˌlɛɡz/",
+            "originalMeaning": "The long legs of large crabs such as king or snow crab, sold cooked and served with melted butter.",
+            "synonyms": [
+              "king crab legs",
+              "snow crab legs"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The buffet has all-you-can-eat crab legs on Friday nights.",
+              "Use the cracker to open the crab legs and pull the meat out in one piece."
+            ],
+            "historicalEvolution": "A plain descriptive compound that spread with Alaskan king and snow crab fisheries in the mid-20th century, when frozen legs became a US restaurant and buffet item."
+          },
+          {
+            "term": "soft-shell crab",
+            "chinese": "软壳蟹",
+            "ipa": "/ˈsɔftˌʃɛl ˈkræb/",
+            "originalMeaning": "A blue crab caught right after molting, before its new shell hardens, so it can be cooked and eaten whole, shell and all.",
+            "synonyms": [
+              "softshell"
+            ],
+            "antonyms": [
+              "hard-shell crab"
+            ],
+            "examples": [
+              "Soft-shell crab season starts in late spring on the East Coast.",
+              "The sandwich is a whole fried soft-shell crab on a bun."
+            ],
+            "historicalEvolution": "Recorded in American English from the 1800s; the Chesapeake Bay soft-shell industry made the term familiar nationwide."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkræb",
-          "fastIpa": "ˈkræb",
-          "notes": "单音节，/æ/ 嘴巴张大，别读成『克莱布』；词尾 b 轻浊，别吞掉。"
+          "slowIpa": "/kræb/",
+          "fastIpa": "/kræb/",
+          "carefulSpeakerGuide": "One syllable: CRAB. A tight /kr/ cluster with no vowel between, the wide /æ/ of 'cat' (mouth fairly open, tongue low and front), and a final voiced /b/ with the lips closed.",
+          "fastSpeechFeatures": [
+            "The /æ/ before voiced /b/ is longer than in 'crap', which helps listeners hear the /b/.",
+            "Before a consonant, final /b/ is unreleased: 'crab cake' [ˈkræb̚ keɪk]."
+          ],
+          "intonationAndChunking": "In compounds 'crab' carries the stress: CRAB cake↘, CRAB legs↘. In 'soft-shell crab' the stress falls on SOFT and CRAB.",
+          "keyDifference": "Use /æ/, not 'crub' or 'crahb', and finish with a voiced /b/; ending with /p/ produces a rude word."
         },
-        "usageNotes": "crab 除了螃蟹，还可作动词表示『抱怨』，形容词 crabby 表示脾气坏；点餐说 crab meat 是蟹肉，soft-shell crab 是软壳蟹。crustacean 是甲壳类总称（蟹、虾、龙虾都算），不是 crab 的同义词。"
+        "grammar": {
+          "structure": "Countable noun; uncountable as food",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "crab",
+              "explanation": "Countable for the animals: 'two crabs'. Uncountable for the meat: 'a pound of crab', 'Do you like crab?'. 'Crabmeat' is always uncountable. Related words: 'crabby' (grumpy), 'crab' as a verb (to complain)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: friends at an outdoor picnic table covered in brown paper crack open steamed red crabs with wooden mallets, corn on the cob and lemon nearby; medium shot, golden late-afternoon light by the water. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kræb/"
       }
     },
     {
       "id": "05",
       "word": "sea urchin",
       "chinese": "海胆",
-      "ipa": "ˈsi ˈɝtʃɪn",
+      "ipa": "/ˈsiɝtʃɪn/",
       "image": "vocab/seafood/05.webp",
       "analysis": {
-        "sense": "A small round sea animal covered in sharp spines; its orange roe, called uni, is prized in sushi restaurants in the US.",
-        "definition": "A spiny, ball-shaped sea creature found on rocky shores; the edible part inside is its roe, served as uni in Japanese restaurants and increasingly in American seafood spots.",
-        "examples": [
-          "The sushi chef topped the rice with fresh sea urchin.",
-          "Be careful not to step on a sea urchin at the tide pools."
-        ],
-        "forms": [
-          "sea urchins"
-        ],
-        "wordFamily": [
-          {
-            "word": "urchin",
-            "pos": "noun",
-            "chinese": "顽童；海胆"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "urchin 源自古法语 herichon（刺猬），来自拉丁语 ericius（刺猬）；海胆浑身是刺、像一只海里的刺猬，所以叫 sea urchin。",
-        "mnemonic": "sea urchin = 海里的刺猬：圆滚滚满身刺，画面感拉满，海胆就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'sea urchin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与餐厅用词；寿司店里可食用的海胆黄更常直接叫 uni。"
-        },
+        "translation": "海胆",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；加州圣巴巴拉的海胆（Santa Barbara uni）在美国高级餐厅里很有名。",
+          "explanation": "Yes — 'sea urchin' is the standard American name for the spiny sea animal; when it is eaten, especially in sushi, Americans usually call the edible part by its Japanese name, 'uni'.",
           "evidence": [
-            "美国寿司店菜单上的 uni 即海胆黄",
-            "加州海胆是美国西海岸的重要渔获"
+            "US sushi menus list 'uni' rather than 'sea urchin'; some add 'sea urchin' in parentheses for clarity.",
+            "Santa Barbara and Maine supply much of the US sea urchin harvest.",
+            "Beachgoers warn about 'stepping on a sea urchin' in Hawaii and Florida."
           ]
         },
+        "terms": [
+          {
+            "term": "sea urchin",
+            "chinese": "海胆",
+            "ipa": "/ˈsi ˌɝtʃɪn/",
+            "originalMeaning": "A small, round sea animal with a hard shell covered in movable spines, living on rocky sea floors; its orange gonads are eaten as a delicacy.",
+            "synonyms": [
+              "urchin"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wear water shoes on that reef so you don't step on a sea urchin.",
+              "The chef split a live sea urchin and spooned out the bright orange lobes."
+            ],
+            "historicalEvolution": "'Urchin' first meant a hedgehog in Middle English, from Old French 'herichon', from Latin 'ericius' (hedgehog). The spiny sea animal was named 'sea urchin' in the 1500s and 1600s, literally 'sea hedgehog'; the sense 'mischievous child' is a separate later use."
+          },
+          {
+            "term": "uni",
+            "chinese": "海胆（寿司用）；海胆黄",
+            "ipa": "/ˈuni/",
+            "originalMeaning": "The edible orange or yellow gonads of the sea urchin, eaten raw, especially as sushi; the usual menu word in the US.",
+            "synonyms": [
+              "sea urchin roe"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The uni at that counter comes straight from Santa Barbara.",
+              "She ordered uni pasta, rich and briny like the ocean."
+            ],
+            "historicalEvolution": "Borrowed from Japanese 'uni' in the late 20th century as sushi spread in the US; the loanword is now standard on American menus."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsi ˈɝ tʃɪn",
-          "fastIpa": "ˈsi ˈɝtʃɪn",
-          "notes": "urchin 重读在第一音节，元音是重读儿化音 /ɝ/，带明显的 r 色彩；chin 读 /tʃɪn/。"
+          "slowIpa": "/ˈsi ˌɝ.tʃɪn/",
+          "fastIpa": "/ˈsiɝtʃɪn/",
+          "carefulSpeakerGuide": "Three syllables: SEE ER-chin. Main stress on SEE. 'Urchin' starts with the r-colored vowel /ɝ/ as in 'bird', then /tʃ/ as in 'church', then a short 'in'. Don't add a /j/ ('yur-chin').",
+          "fastSpeechFeatures": [
+            "The two vowels glide together with no glottal stop: [ˈsiɝtʃɪn], sometimes with a slight /j/ glide [ˈsijɝtʃɪn].",
+            "'Urchin' ends with a quick, unstressed [ɪn]."
+          ],
+          "intonationAndChunking": "SEA urchin↘ — compound stress on the first word. In a sentence: I stepped on a SEA urchin↘.",
+          "keyDifference": "Make 'ur' one r-colored vowel /ɝ/; 'oo-chin' or 'er-kin' are common errors."
         },
-        "usageNotes": "⚠️ 海报上的标音把 urchin 写错了，本卡已按标准美式 ˈsi ˈɝtʃɪn 重标。urchin 单独用还可指街头顽童，是旧式说法。寿司里的 uni 是海胆黄（生殖腺），不是海胆整只。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "sea urchin",
+              "explanation": "Noun + noun compound, stressed on 'sea'. Countable: 'a sea urchin', 'sea urchins'. As food, 'uni' is uncountable: 'a piece of uni'. Written as two words."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a chef's hands hold a split sea urchin over a bed of ice at a sushi counter, its black spines around bright orange lobes inside; close-up, soft warm counter lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsiɝtʃɪn/"
       }
     },
     {
       "id": "06",
       "word": "lobster",
       "chinese": "龙虾",
-      "ipa": "ˈlɑbstɚ",
+      "ipa": "/ˈlɑbstɚ/",
       "image": "vocab/seafood/06.webp",
       "analysis": {
-        "sense": "A large sea shellfish with a long body, a hard shell and two big claws; in the US it is the star of Maine lobster rolls and seafood boils.",
-        "definition": "A large marine crustacean with ten legs including two big claws, cooked whole or used in dishes like lobster rolls and lobster bisque; American lobster comes mainly from New England waters.",
-        "examples": [
-          "We split a lobster roll at a little shack in Maine.",
-          "The restaurant boils the lobster with corn and potatoes."
-        ],
-        "forms": [
-          "lobsters"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "crawfish"
-        ],
-        "history": "源自古英语 lopustre，借自拉丁语 locusta（蝗虫，也指甲壳类动物），拼写又受古英语 loppe（蜘蛛）影响而变形。",
-        "mnemonic": "lobster 有一对大钳子像拳击手套——缅因州龙虾卷里的主角，就是龙虾。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'lobster' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与菜单高频词；lobster roll（龙虾卷）、lobster bisque（龙虾浓汤）是美国常见菜名。"
-        },
+        "translation": "龙虾",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国缅因州龙虾是国民级食材，lobster roll 是新英格兰的代表小吃。",
+          "explanation": "Yes — 'lobster' is the standard American word for the large clawed crustacean; Maine lobster rolls and lobster tails make it very familiar in the US.",
           "evidence": [
-            "美国名吃 Maine lobster roll",
-            "美式发音词尾 -ter 读儿化 /tɚ/"
+            "New England menus feature 'lobster rolls', 'lobster bisque' and 'lobster boils'.",
+            "The clawless warm-water species is called 'spiny lobster' or, in Florida, 'Florida lobster'; the Chinese term covers both kinds.",
+            "'Lobster' is also used for a badly sunburned person, as in 'red as a lobster'."
           ]
         },
+        "terms": [
+          {
+            "term": "lobster",
+            "chinese": "龙虾",
+            "ipa": "/ˈlɑbstɚ/",
+            "originalMeaning": "A large marine crustacean with a long body, a hard shell and, in the American species, two big claws; its meat is a prized seafood.",
+            "synonyms": [
+              "Maine lobster",
+              "spiny lobster"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We picked out a live lobster from the tank and had it steamed.",
+              "Lobster was once so cheap in New England that it was fed to prisoners."
+            ],
+            "historicalEvolution": "From Old English 'loppestre', an alteration of Latin 'locusta' (locust, also a crustacean), perhaps influenced by 'loppe' (spider). The word has been used in English for the sea animal since about the year 1000."
+          },
+          {
+            "term": "lobster roll",
+            "chinese": "龙虾卷",
+            "ipa": "/ˈlɑbstɚ ˌroʊl/",
+            "originalMeaning": "A New England sandwich of chunks of lobster meat, dressed with mayonnaise or warm butter, in a toasted split-top hot dog bun.",
+            "synonyms": [
+              "lobster sandwich"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can't leave Maine without trying a lobster roll from a roadside shack.",
+              "Connecticut lobster rolls use warm butter instead of mayo."
+            ],
+            "historicalEvolution": "Associated with Connecticut and Maine roadside stands from the 1920s and 1930s; it became a national summer food in the 2000s."
+          },
+          {
+            "term": "lobster tail",
+            "chinese": "龙虾尾",
+            "ipa": "/ˈlɑbstɚ ˌteɪl/",
+            "originalMeaning": "The meaty tail section of a lobster, often from spiny lobsters, sold frozen and broiled or grilled, as in 'surf and turf'.",
+            "synonyms": [
+              "tail meat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "For our anniversary we split a steak and two broiled lobster tails.",
+              "The store had frozen lobster tails on sale for the holidays."
+            ],
+            "historicalEvolution": "A descriptive compound that became common in US steakhouses after World War II with frozen imports of spiny lobster tails."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɑb stɚ",
-          "fastIpa": "ˈlɑbstɚ",
-          "notes": "重音在第一音节；lo 美式读 /lɑ/，不是 /lʊ/；词尾 ster 读 /stɚ/ 带儿化音。"
+          "slowIpa": "/ˈlɑb.stɚ/",
+          "fastIpa": "/ˈlɑbstɚ/",
+          "carefulSpeakerGuide": "Two syllables: LAHB-ster. Stress the first. Use the open American 'ah' /ɑ/, not 'law' or 'loh'. Make the /b/ before /st/, and end with the r-colored vowel /ɚ/ rather than 'stuh'.",
+          "fastSpeechFeatures": [
+            "The /b/ before /s/ is unreleased and partly devoiced: [ˈlɑb̚stɚ].",
+            "The final r-colored vowel stays clear, not dropped."
+          ],
+          "intonationAndChunking": "In compounds 'lobster' takes the main stress: LOBster roll↘, LOBster tail↘.",
+          "keyDifference": "Keep the /b/ (LAHB-ster, not 'lah-ster') and finish with a rhotic /ɚ/."
         },
-        "usageNotes": "⚠️ 海报标音的第一个元音不准，本卡已按美式 ˈlɑbstɚ 重标。注意与 crawfish（小龙虾，淡水）区分：lobster 是海水龙虾，个头大得多。菜单上的 Maine lobster 是美洲螯龙虾这一具体品种。"
+        "grammar": {
+          "structure": "Countable noun; uncountable as food",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "lobster",
+              "explanation": "Countable for the animals: 'two lobsters'. Uncountable for the meat: 'a pound of lobster', 'lobster mac and cheese'. Used as a modifier in many dish names: 'lobster bisque', 'lobster roll'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a weathered picnic table outside a Maine seafood shack, a whole bright red steamed lobster on a paper plate with melted butter and corn, a harbor of lobster boats behind; medium shot, crisp summer daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɑbstɚ/"
       }
     },
     {
       "id": "07",
       "word": "conch",
       "chinese": "海螺",
-      "ipa": "ˈkɑŋk",
+      "ipa": "/kɑŋk/",
       "image": "vocab/seafood/07.webp",
       "analysis": {
-        "sense": "A large sea snail with a big spiral shell, famous in Florida and the Caribbean, where its meat goes into fritters and chowder.",
-        "definition": "A tropical marine snail with a large, spiral, often pink-lined shell; its firm meat is a staple in the Florida Keys and the Bahamas, in dishes like conch fritters and conch chowder.",
-        "examples": [
-          "Key West is famous for conch fritters and conch chowder.",
-          "She held the conch shell up to her ear at the beach shop."
-        ],
-        "forms": [
-          "conchs",
-          "conches"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "whelk"
-        ],
-        "history": "源自拉丁语 concha（贝壳），来自希腊语 konkhē（贝壳、贻贝），经古法语进入英语；在加勒比与佛罗里达尤其指可食用的女王凤凰螺。",
-        "mnemonic": "conch 的壳能『吹号』：把大海螺壳贴在耳边听海声——佛罗里达的 Conch Republic 就以它为名。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'conch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，在佛罗里达与加勒比语境里出现频率最高；基韦斯特居民还自称 Conchs。"
-        },
+        "translation": "海螺；凤螺",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "conch 美英通用，在美国是佛罗里达群岛的标志性食材与文化符号，Key West 甚至自称 Conch Republic；美式读音以 /ˈkɑŋk/（像 conk）最为常见。",
+          "explanation": "Yes — 'conch' is the standard American word for the large tropical sea snail and its spiral shell; it is especially familiar in Florida, where people from the Keys even call themselves 'Conchs'.",
           "evidence": [
-            "佛罗里达名吃 conch fritters、conch chowder",
-            "Key West 的别称 Conch Republic"
+            "Florida Keys and Bahamian restaurants sell 'conch fritters' and 'conch salad'.",
+            "Commercial harvest of queen conch is banned in Florida, so most conch eaten in the US is imported.",
+            "Most Americans say 'konk'; 'konch' is also heard, especially for the shell."
           ]
         },
+        "terms": [
+          {
+            "term": "conch",
+            "chinese": "海螺；凤螺",
+            "ipa": "/kɑŋk/",
+            "originalMeaning": "A large tropical sea snail with a heavy spiral shell, often pink inside; also its firm meat or its shell, which can be blown like a horn.",
+            "synonyms": [
+              "queen conch",
+              "sea snail"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In Key West, we ate conch fritters at a stand by the water.",
+              "She held the big pink conch shell to her ear to hear the ocean."
+            ],
+            "historicalEvolution": "From Latin 'concha' (shellfish, shell), from Greek 'konkhē' (mussel, shell). In English since the 1400s; the pronunciation 'konk' reflects the Latin and Greek hard 'ch', while 'konch' follows the English spelling."
+          },
+          {
+            "term": "conch fritter",
+            "chinese": "海螺肉炸丸",
+            "ipa": "/ˈkɑŋk ˌfrɪtɚ/",
+            "originalMeaning": "A deep-fried ball of batter mixed with chopped conch meat, peppers and onions; a signature snack of the Florida Keys and the Bahamas.",
+            "synonyms": [
+              "conch ball"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Order a basket of conch fritters with the spicy dipping sauce.",
+              "Every beach bar in Nassau claims to have the best conch fritters."
+            ],
+            "historicalEvolution": "A Bahamian and Key West dish; 'fritter' comes from Old French 'friture' (something fried), from Latin 'frigere' (to fry)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑŋk",
-          "fastIpa": "ˈkɑŋk",
-          "notes": "⚠️ 别按拼写读成 /kɒntʃ/：在美国（尤其佛罗里达）conch 通常读 /ˈkɑŋk/，ch 不发音、收尾是鼻音 /ŋk/；海报上的标音是另一种读法，美式日常以本卡读音为准。"
+          "slowIpa": "/kɑŋk/",
+          "fastIpa": "/kɑŋk/",
+          "carefulSpeakerGuide": "One syllable, usually KONK, rhyming with 'honk'. Use the open 'ah' vowel, then the back nasal /ŋ/ as in 'sing', then /k/. The spelling 'ch' is a /k/ here. A less common variant is /kɑntʃ/, KONCH.",
+          "fastSpeechFeatures": [
+            "The /ŋ/ and final /k/ are made at the same place in the back of the mouth: [kɑŋk].",
+            "Before a consonant the final /k/ may be unreleased: 'conch fritters' [ˈkɑŋk̚ ˈfrɪɾɚz]."
+          ],
+          "intonationAndChunking": "CONCH fritters↘ — compound stress on 'conch'.",
+          "keyDifference": "Say KONK; reading the 'ch' as in 'church' is a recognized variant, but most Americans, especially in Florida, say /kɑŋk/."
         },
-        "usageNotes": "conch 既指海螺肉，也指它的大螺旋壳；与 whelk（峨螺）是近亲但不是同一个词，菜单上多见于佛罗里达与加勒比菜。食用海螺中以 queen conch 最为常见。"
+        "grammar": {
+          "structure": "Countable noun; uncountable as food",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "conch",
+              "explanation": "Countable for the animal or shell, with plural 'conchs' /kɑŋks/ (also 'conches' /ˈkɑntʃɪz/ with the other pronunciation). Uncountable as meat: 'chopped conch'. Used as a modifier: 'conch shell', 'conch salad'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a fisherman on a Bahamian dock holds up a large queen conch shell with a glossy pink opening, a pile of conch shells and turquoise water behind him; medium shot, bright tropical sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kɑŋk/"
       }
     },
     {
       "id": "08",
       "word": "oyster",
       "chinese": "牡蛎/生蚝",
-      "ipa": "ˈɔɪstɚ",
+      "ipa": "/ˈɔɪstɚ/",
       "image": "vocab/seafood/08.webp",
       "analysis": {
-        "sense": "A shellfish with a rough shell that lives in seawater and is often eaten raw on the half shell with lemon or hot sauce.",
-        "definition": "A bivalve mollusk with a rough, irregular shell, farmed and gathered along US coasts; commonly served raw on the half shell, grilled, or fried.",
-        "examples": [
-          "We ate a dozen raw oysters with lemon and hot sauce.",
-          "The Gulf Coast is known for its oyster bars."
-        ],
-        "forms": [
-          "oysters"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "mussel"
-        ],
-        "history": "源自古法语 oistre，来自拉丁语 ostrea，源头是希腊语 ostreon（牡蛎），与 osteon（骨头）同根，因其粗硬的壳得名。",
-        "mnemonic": "oyster 里有 oy 的滑音：撬开粗壳、滑溜入口的生蚝，就是 oyster。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'oyster' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与餐厅用词；raw oysters on the half shell 是美国生蚝吧的标准说法。"
-        },
+        "translation": "牡蛎；生蚝",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国墨西哥湾与太平洋西北部都是著名生蚝产区，oyster bar 在美国城市里很常见。",
+          "explanation": "Yes — 'oyster' is the only word Americans use for this shellfish; there is no separate everyday word for the large raw-eating kind, and raw ones are ordered 'on the half shell'.",
           "evidence": [
-            "美国常见的 oyster bar 与 oyster happy hour",
-            "美式发音词尾 -ter 读儿化 /tɚ/，不写 (r)"
+            "US 'oyster bars' and 'happy hour oysters' are common in coastal cities.",
+            "Menus name oysters by origin: 'Blue Points', 'Kumamotos', 'Gulf oysters'.",
+            "The idiom 'the world is your oyster' (from Shakespeare) is common in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "oyster",
+            "chinese": "牡蛎；生蚝",
+            "ipa": "/ˈɔɪstɚ/",
+            "originalMeaning": "A bivalve shellfish with a rough, irregular shell that lives attached to rocks or reefs in salty water; eaten raw, grilled or fried.",
+            "synonyms": [
+              "bivalve"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We split a dozen oysters with lemon and hot sauce before dinner.",
+              "Gulf Coast oysters are big and mild, perfect for frying."
+            ],
+            "historicalEvolution": "From Old French 'oistre', from Latin 'ostrea', from Greek 'ostreon', related to 'osteon' (bone), for the hard shell. In English since the 1300s."
+          },
+          {
+            "term": "on the half shell",
+            "chinese": "半壳生食（生蚝）",
+            "ipa": "/ɑn ðə ˈhæf ˌʃɛl/",
+            "originalMeaning": "Served raw in the deeper half of the opened shell, usually on ice; the standard way to order raw oysters or clams.",
+            "synonyms": [
+              "raw",
+              "freshly shucked"
+            ],
+            "antonyms": [
+              "cooked",
+              "fried"
+            ],
+            "examples": [
+              "The restaurant serves local oysters on the half shell with mignonette.",
+              "I like clams on the half shell more than oysters."
+            ],
+            "historicalEvolution": "An American phrase from 19th-century oyster houses in cities like New York, where oysters were a cheap street food."
+          },
+          {
+            "term": "the world is your oyster",
+            "chinese": "世界任你闯；前途无量",
+            "ipa": "/ðə ˈwɝld ɪz jɚ ˈɔɪstɚ/",
+            "originalMeaning": "You have endless opportunities and the freedom to go after them. Literally, the world is a shell you can open to find its pearl.",
+            "synonyms": [
+              "the sky's the limit",
+              "you can do anything"
+            ],
+            "antonyms": [
+              "the deck is stacked against you"
+            ],
+            "examples": [
+              "You're twenty-two with a degree and no debt; the world is your oyster.",
+              "After the sale of her company, the world was her oyster."
+            ],
+            "historicalEvolution": "From Shakespeare's 'The Merry Wives of Windsor' (about 1600), where Pistol says 'the world's mine oyster, which I with sword will open'. The modern version has lost the sense of force."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔɪ stɚ",
-          "fastIpa": "ˈɔɪstɚ",
-          "notes": "重音在第一音节；oy 读双元音 /ɔɪ/ 一滑到位；词尾美式读 /stɚ/ 带儿化音。"
+          "slowIpa": "/ˈɔɪ.stɚ/",
+          "fastIpa": "/ˈɔɪstɚ/",
+          "carefulSpeakerGuide": "Two syllables: OY-ster. Stress the first. Start with the 'oy' diphthong of 'boy', then /st/ together, then the r-colored /ɚ/. Don't say 'ou-ster' or 'oy-si-ter'.",
+          "fastSpeechFeatures": [
+            "The /t/ after /s/ is unaspirated: [ˈɔɪstɚ], sounding slightly like /d/.",
+            "Plural 'oysters' ends /stɚz/."
+          ],
+          "intonationAndChunking": "A dozen OYsters↘ / on the HALF SHELL↘. Idiom: the WORLD is your OYster↘.",
+          "keyDifference": "Begin with a clear 'oy' glide and end with an American /ɚ/, not 'oy-stuh'."
         },
-        "usageNotes": "oyster 与 mussel（贻贝）都是双壳贝，区别是 oyster 壳粗糙不规则、常生吃，mussel 壳光滑细长、通常煮熟吃。习语 the world is your oyster 意为『世界任你闯、机会都在你手里』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "oyster",
+              "explanation": "Countable: 'a dozen oysters', 'half a dozen oysters'. As food it can also be uncountable in modifiers: 'oyster sauce', 'oyster stew'. The verb for opening them is 'shuck': 'shuck oysters'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a platter of raw oysters on the half shell over crushed ice with lemon wedges, on a marble oyster-bar counter while a shucker works behind it; close-up, soft warm restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔɪstɚ/"
       }
     },
     {
       "id": "09",
       "word": "sea cucumber",
       "chinese": "海参",
-      "ipa": "ˈsi ˈkjukʌmbɚ",
+      "ipa": "/ˈsikjukʌmbɚ/",
       "image": "vocab/seafood/09.webp",
       "analysis": {
-        "sense": "A soft, cucumber-shaped sea animal found on the ocean floor, eaten as a delicacy in Chinese cooking and sold dried in Asian markets in the US.",
-        "definition": "A marine animal with a long, soft, leathery body shaped like a cucumber; prized as a luxury ingredient in Chinese banquets and sold dried or frozen in Asian grocery stores.",
-        "examples": [
-          "My grandmother braises sea cucumber with mushrooms for New Year.",
-          "Dried sea cucumber is sold by the pound at the Asian market."
-        ],
-        "forms": [
-          "sea cucumbers"
-        ],
-        "wordFamily": [
-          {
-            "word": "cucumber",
-            "pos": "noun",
-            "chinese": "黄瓜"
-          }
-        ],
-        "synonyms": [
-          "beche-de-mer (trade name, from French)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cucumber"
-        ],
-        "history": "18 世纪得名：其长条形身体与带刺表皮像一根黄瓜（cucumber），又生活在海底，故称 sea cucumber；cucumber 来自拉丁语 cucumis（黄瓜）。",
-        "mnemonic": "sea cucumber = 海里的黄瓜：长条、软身、躺在海底，形状像黄瓜的海参。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'sea cucumber' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与食材用词；在美国多出现在亚洲超市与中餐宴席语境里。"
-        },
+        "translation": "海参",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；阿拉斯加与缅因等地有海参渔业，产品大量出口，在美国华人超市里 sea cucumber 是标准叫法。",
+          "explanation": "Yes — 'sea cucumber' is the standard American name for this animal; most Americans know it from aquariums and nature shows rather than as food, which they mainly meet in Chinese restaurants and Asian groceries.",
           "evidence": [
-            "美国亚洲超市冷冻柜与干货区的 sea cucumber 标签",
-            "美式发音 cucumber 词尾读儿化 /bɚ/"
+            "US Asian supermarkets sell 'dried sea cucumber' at high prices, often from Alaska or the Pacific Northwest.",
+            "Aquarium touch tanks in the US include sea cucumbers alongside sea stars.",
+            "There is no common American culinary term for it beyond the name itself."
           ]
         },
+        "terms": [
+          {
+            "term": "sea cucumber",
+            "chinese": "海参",
+            "ipa": "/ˈsi ˌkjuˌkʌmbɚ/",
+            "originalMeaning": "A soft-bodied sea animal with a long, leathery, cucumber-shaped body that lives on the sea floor; eaten dried and rehydrated in Chinese cooking.",
+            "synonyms": [
+              "trepang",
+              "bêche-de-mer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids touched a sea cucumber in the aquarium's tide pool exhibit.",
+              "Dried sea cucumber has to soak for days before it's ready to braise."
+            ],
+            "historicalEvolution": "A descriptive English name from the 1600s, after the animal's resemblance to a cucumber; 'cucumber' comes from Latin 'cucumis'. The trade names 'trepang' (from Malay) and 'bêche-de-mer' (French) reflect its history in Asian and Pacific commerce."
+          },
+          {
+            "term": "dried sea cucumber",
+            "chinese": "干海参",
+            "ipa": "/ˈdraɪd ˈsi ˌkjuˌkʌmbɚ/",
+            "originalMeaning": "Sea cucumber that has been boiled and dried for storage, sold in Asian markets and soaked before cooking.",
+            "synonyms": [
+              "trepang"
+            ],
+            "antonyms": [
+              "fresh sea cucumber"
+            ],
+            "examples": [
+              "My aunt keeps a tin of dried sea cucumber for Lunar New Year banquets.",
+              "Dried sea cucumber can cost hundreds of dollars a pound."
+            ],
+            "historicalEvolution": "Drying was how sea cucumbers were traded across Asia and the Pacific for centuries; the English phrase appears in trade reports from the 1800s on."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsi ˈkju kʌm bɚ",
-          "fastIpa": "ˈsi ˈkjukʌmbɚ",
-          "notes": "cucumber 的 cu 读 /kju/，别读成『哭』；词尾 -ber 美式读儿化 /bɚ/，海报标音里的 (r) 已按美式改写。"
+          "slowIpa": "/ˈsi ˌkju.ˌkʌm.bɚ/",
+          "fastIpa": "/ˈsikjukʌmbɚ/",
+          "carefulSpeakerGuide": "Four syllables: SEE KYOO-kum-ber. Main stress on SEE. 'Cucumber' starts with 'kyoo' (with a /j/ glide), then a short 'kum', then an r-colored 'ber'.",
+          "fastSpeechFeatures": [
+            "'Cucumber' often keeps its two strong syllables but the /m/ and /b/ blend: [ˈkjukʌmbɚ].",
+            "The final syllable is r-colored /ɚ/."
+          ],
+          "intonationAndChunking": "SEA cucumber↘ — compound stress on 'sea'. DRIED SEA cucumber↘.",
+          "keyDifference": "Keep the /j/ in 'cu-' (KYOO), not 'koo', and stress SEE rather than 'cucumber'."
         },
-        "usageNotes": "sea cucumber 是动物、不是蔬菜，别和 cucumber（黄瓜）混为一谈；它也完全不是『海里的黄瓜味食物』，而是海参。"
+        "grammar": {
+          "structure": "Countable compound noun; uncountable as food",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "sea cucumber",
+              "explanation": "Noun + noun compound, stressed on 'sea'. Countable for animals: 'two sea cucumbers'. As food it is often uncountable: 'braised sea cucumber'. Written as two words."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dark, bumpy sea cucumber resting on sandy sea floor among rocks and seagrass, shot underwater with sunlight rippling from above; medium close-up, clear blue water. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsikjukʌmbɚ/"
       }
     },
     {
       "id": "10",
       "word": "clam",
       "chinese": "蛤蜊",
-      "ipa": "ˈklæm",
+      "ipa": "/klæm/",
       "image": "vocab/seafood/10.webp",
       "analysis": {
-        "sense": "A shellfish with two shells that close tightly, dug from sand and mud; the star of New England clam chowder and clam bakes.",
-        "definition": "A bivalve mollusk that burrows in sand or mud and has a shell in two hinged halves; in the US it is steamed, fried, or made into chowder, and gathering clams is a classic beach activity.",
-        "examples": [
-          "New England clam chowder is thick, creamy, and full of clams.",
-          "The kids dug for clams at the beach all morning."
-        ],
-        "forms": [
-          "clams"
-        ],
-        "wordFamily": [
-          {
-            "word": "clam",
-            "pos": "verb",
-            "chinese": "（clam up）闭口不谈"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "clamp"
-        ],
-        "history": "源自古英语 clamm（钳、夹具），因双壳能像钳子一样紧紧夹合得名；clamp（夹钳）与它同源。",
-        "mnemonic": "clam 的两片壳像钳子一样『啪』地夹紧——蛤蜊闭壳，clam up 就是人闭口不说话。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'clam' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；clam chowder、fried clams、clam bake 都是美国经典吃法名。"
-        },
+        "translation": "蛤蜊",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；新英格兰的 clam chowder 与 clam bake 是美国代表性海鲜文化，挖蛤蜊（clamming）是常见的海滩活动。",
+          "status": "american",
+          "explanation": "Yes — 'clam' is the everyday American word for these burrowing shellfish, central to New England clam chowder and clambakes; it is used far more in the US than in Britain.",
           "evidence": [
-            "美国名汤 New England clam chowder",
-            "美式习语 clam up（闭口不谈）来自蛤蜊闭壳"
+            "'Clam chowder' (New England or Manhattan style) is a classic American soup.",
+            "US idioms 'clam up' and 'happy as a clam' are common in speech.",
+            "Specific US names include littlenecks, cherrystones and quahogs."
           ]
         },
+        "terms": [
+          {
+            "term": "clam",
+            "chinese": "蛤蜊；蛤",
+            "ipa": "/klæm/",
+            "originalMeaning": "An edible bivalve shellfish that burrows in sand or mud and closes its two hinged shells tightly.",
+            "synonyms": [
+              "bivalve",
+              "quahog"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Toss any clams that don't open after steaming.",
+              "We bought a bag of littleneck clams for linguine with clam sauce."
+            ],
+            "historicalEvolution": "From Old English 'clamm' (a bond, fetter), the same idea as 'clamp'; the shellfish was named in the 1500s for its tightly closing shell."
+          },
+          {
+            "term": "clam chowder",
+            "chinese": "蛤蜊浓汤；蛤蜊巧达汤",
+            "ipa": "/ˈklæm ˈtʃaʊdɚ/",
+            "originalMeaning": "A thick soup of clams, potatoes and onions, either creamy (New England style) or tomato-based (Manhattan style).",
+            "synonyms": [
+              "chowder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "San Francisco is famous for clam chowder served in a sourdough bread bowl.",
+              "New Englanders insist real clam chowder never has tomatoes."
+            ],
+            "historicalEvolution": "'Chowder' probably comes from French 'chaudière' (a cooking pot), brought to New England by French and Breton fishermen; clam chowder recipes appear in American cookbooks by the early 1800s."
+          },
+          {
+            "term": "clam up",
+            "chinese": "闭口不言",
+            "ipa": "/ˌklæm ˈʌp/",
+            "originalMeaning": "To suddenly stop talking or refuse to say anything, often from nervousness or to keep a secret. Informal. Literally, to close up like a clam's shell.",
+            "synonyms": [
+              "shut up",
+              "go quiet",
+              "button your lip"
+            ],
+            "antonyms": [
+              "open up",
+              "spill the beans"
+            ],
+            "examples": [
+              "He clams up whenever I ask about his ex.",
+              "The witness clammed up as soon as the lawyer mentioned the money."
+            ],
+            "historicalEvolution": "American slang from the early 20th century, based on the image of a clam shutting its shell."
+          },
+          {
+            "term": "happy as a clam",
+            "chinese": "非常开心；心满意足",
+            "ipa": "/ˈhæpi əz ə ˈklæm/",
+            "originalMeaning": "Very happy and content. Informal American; it is a shortening of 'happy as a clam at high tide', when clams are safe from diggers.",
+            "synonyms": [
+              "happy as can be",
+              "on cloud nine",
+              "content"
+            ],
+            "antonyms": [
+              "miserable",
+              "down in the dumps"
+            ],
+            "examples": [
+              "Give her a book and a hammock and she's happy as a clam.",
+              "The dog was happy as a clam rolling in the snow."
+            ],
+            "historicalEvolution": "Recorded in American English from the early 1800s in the full form 'as happy as a clam at high water', from New England coastal speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈklæm",
-          "fastIpa": "ˈklæm",
-          "notes": "单音节，/æ/ 嘴巴张开短促收尾；海报标音里 æ 后面多出的字母是印错，本卡已订正为 /klæm/。"
+          "slowIpa": "/klæm/",
+          "fastIpa": "/klæm/",
+          "carefulSpeakerGuide": "One syllable: CLAM. A tight /kl/ with no vowel between, the wide /æ/ of 'cat', and a closed /m/ at the end. Many Americans stretch /æ/ before /m/ so it sounds like 'clee-am'.",
+          "fastSpeechFeatures": [
+            "/æ/ before nasals is raised and lengthened in many American accents: [kleəm].",
+            "In 'clam up', /m/ links into the vowel: [klæˈmʌp]."
+          ],
+          "intonationAndChunking": "clam CHOWder↘ (both words strong, the fall on CHOW); clam UP↘ (phrasal verb, stress on the particle); HAPpy as a CLAM↘.",
+          "keyDifference": "Close the lips for final /m/; 'clan' or 'clang' changes the word."
         },
-        "usageNotes": "习语 clam up 指突然闭口不说话，形象来自蛤蜊闭壳；拼写上别和 clamp（夹钳）混，两词同源但意思不同。"
+        "grammar": {
+          "structure": "Countable noun; 'clam up' is an intransitive phrasal verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "clam",
+              "explanation": "Countable: 'a clam', 'two dozen clams'. As food, uncountable in modifiers: 'clam sauce', 'clam juice'. The verb 'clam' means to dig for clams ('go clamming'); 'clam up' is a separate intransitive phrasal verb (clammed, clamming)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a steaming pot of freshly steamed littleneck clams with opened shells in garlic broth on a rustic wooden table beside crusty bread; close-up, warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/klæm/"
       }
     },
     {
       "id": "11",
       "word": "sardine",
       "chinese": "沙丁鱼",
-      "ipa": "sɑrˈdin",
+      "ipa": "/sɑrˈdin/",
       "image": "vocab/seafood/11.webp",
       "analysis": {
-        "sense": "A small, oily fish that swims in huge schools and is usually sold canned in oil; also the source of the phrase 'packed like sardines.'",
-        "definition": "A small silvery fish of the herring family, caught in large numbers and typically canned in oil or tomato sauce; eaten on toast or crackers as a cheap, nutritious staple.",
-        "examples": [
-          "He keeps a tin of sardines in his desk for a quick lunch.",
-          "The subway car was packed like sardines at rush hour."
-        ],
-        "forms": [
-          "sardines"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "anchovy"
-        ],
-        "history": "15 世纪源自法语 sardine，来自拉丁语 sardina，因盛产于地中海撒丁岛（Sardinia）周边海域而得名。",
-        "mnemonic": "sardine 来自 Sardinia（撒丁岛）：想想挤满罐头的小鱼——packed like sardines 就是挤得像沙丁鱼罐头。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'sardine' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用词，既指鱼本身，也活在习语 packed like sardines（挤得水泄不通）里。"
-        },
+        "translation": "沙丁鱼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；重音在第二个音节的美式读法 sɑrˈdin 是标准读法，缅因州曾是美国沙丁鱼罐头业中心。",
+          "explanation": "Yes — 'sardine' is the standard American word for these small oily fish, which Americans mostly buy canned; the idiom 'packed like sardines' is very common.",
           "evidence": [
-            "美国习语 packed like sardines",
-            "美式发音第一音节带 r 音 /sɑr/"
+            "US grocery stores stock 'sardines in olive oil' and 'sardines in tomato sauce' next to canned tuna.",
+            "'Tinned fish', including sardines, became a trendy food on American social media in the 2020s; Americans otherwise say 'canned', not 'tinned'.",
+            "The idiom 'packed in like sardines' describes crowded subways and concerts."
           ]
         },
+        "terms": [
+          {
+            "term": "sardine",
+            "chinese": "沙丁鱼",
+            "ipa": "/sɑrˈdin/",
+            "originalMeaning": "A small, silvery, oily fish of the herring family that swims in large schools, usually sold canned in oil or sauce.",
+            "synonyms": [
+              "pilchard",
+              "small herring"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandfather ate sardines on crackers for lunch every day.",
+              "Grilled fresh sardines are a summer classic in Portugal."
+            ],
+            "historicalEvolution": "From Latin 'sardina', probably from Greek 'sardinē', often linked to the island of Sardinia, where the fish were plentiful; the link is likely but not certain. In English since the 1400s."
+          },
+          {
+            "term": "packed like sardines",
+            "chinese": "挤得像沙丁鱼罐头",
+            "ipa": "/ˈpækt laɪk sɑrˈdinz/",
+            "originalMeaning": "Crowded so tightly together that no one can move, like fish pressed into a can. Informal.",
+            "synonyms": [
+              "crammed in",
+              "jam-packed",
+              "shoulder to shoulder"
+            ],
+            "antonyms": [
+              "spread out",
+              "half-empty"
+            ],
+            "examples": [
+              "During rush hour we were packed like sardines on the L train.",
+              "Twelve of us were packed like sardines into a tiny Airbnb."
+            ],
+            "historicalEvolution": "Comes from the canning of sardines tightly in tins, an industry that grew in the 1800s; the simile is recorded from the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɑr ˈdin",
-          "fastIpa": "sɑrˈdin",
-          "notes": "重音在第二音节 -dine；第一音节 sar 美式带 r 音 /sɑr/；海报上标了两个重音符号，是标错，本卡已订正。"
+          "slowIpa": "/sɑr.ˈdin/",
+          "fastIpa": "/sɑrˈdin/",
+          "carefulSpeakerGuide": "Two syllables: sar-DEEN. Stress the second. Start with 'sar' with a clear American /r/, then a long 'ee' and /n/.",
+          "fastSpeechFeatures": [
+            "The /r/ links into /d/ smoothly: [sɑɹˈdin].",
+            "Plural 'sardines' ends in /nz/: [sɑrˈdinz]."
+          ],
+          "intonationAndChunking": "a CAN of sarDINES↘ / PACKED like sarDINES↘.",
+          "keyDifference": "Stress the second syllable (sar-DEEN), not 'SAR-deen', and keep the American /r/."
         },
-        "usageNotes": "与 anchovy（鳀鱼）区分：sardine 个头稍大、味道温和，常整条装罐；anchovy 更小、更咸，多做调味。习语 packed like sardines 在美国口语里非常常用。pilchard 指个头更大、更成熟的沙丁鱼，英式说法更常见。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sardine",
+              "explanation": "Countable: 'a can of sardines', 'two sardines'. Usually plural in talk about food. Used as a modifier: 'sardine can'. The idiom is fixed with the plural: 'packed like sardines'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an open tin of glistening sardines in olive oil next to crackers, lemon and a small fork on a wooden board; close-up overhead three-quarter angle, soft daylight, tin unbranded. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɑrˈdin/"
       }
     },
     {
       "id": "12",
       "word": "scallop",
       "chinese": "扇贝",
-      "ipa": "ˈskɑləp",
+      "ipa": "/ˈskæləp/",
       "image": "vocab/seafood/12.webp",
       "analysis": {
-        "sense": "A shellfish with a fan-shaped, ridged shell; the round white muscle inside is seared in butter and served as a premium seafood dish.",
-        "definition": "A bivalve mollusk with a fan-shaped shell with radiating ribs; in US restaurants 'scallops' usually means the tender round adductor muscle, pan-seared or grilled.",
-        "examples": [
-          "The scallops were seared in garlic butter and served over pasta.",
-          "Diver scallops are the most expensive item on the menu."
-        ],
-        "forms": [
-          "scallops"
-        ],
-        "wordFamily": [
-          {
-            "word": "scalloped",
-            "pos": "adjective",
-            "chinese": "扇贝形的；波浪边的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "scallion"
-        ],
-        "history": "源自古法语 escalope（贝壳），可能来自日耳曼语源 *skalja（壳）；其扇形波浪轮廓后来还借给了烹饪与服装里的『扇贝边』说法，如 scalloped potatoes。",
-        "mnemonic": "scallop 的壳像一把展开的小扇子——扇贝的英文名就藏在壳的形状里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'scallop' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与菜单用词；美国餐厅里 scallops 默认指煎扇贝柱，是高价海鲜菜。"
-        },
+        "translation": "扇贝",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，但读音分美英：美式以 ˈskɑləp（像『斯卡勒普』）为主，英式常见 ˈskæləp / ˈskɒləp；海报标音接近英式，本卡按美式收录。",
+          "explanation": "Yes — 'scallop' is the standard American word for this shellfish; on US menus 'scallops' usually means only the round white muscle, not the whole animal in the shell.",
           "evidence": [
-            "美国菜单上的 seared scallops",
-            "美式词典标注的首选读音为 /ˈskɑləp/"
+            "US restaurants serve 'pan-seared scallops' and distinguish 'sea scallops' (large) from 'bay scallops' (small).",
+            "Fish counters sell 'dry-packed' versus 'wet-packed' scallops.",
+            "Pronunciation varies: many Americans say 'SKAL-up', and some say 'SKAH-lup'."
           ]
         },
+        "terms": [
+          {
+            "term": "scallop",
+            "chinese": "扇贝",
+            "ipa": "/ˈskæləp/",
+            "originalMeaning": "A shellfish with a fan-shaped, ridged shell that swims by clapping its shells together; as food, usually its round white adductor muscle.",
+            "synonyms": [
+              "sea scallop",
+              "bay scallop"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Pat the scallops dry so they get a golden crust in the pan.",
+              "The risotto came topped with three seared scallops."
+            ],
+            "historicalEvolution": "From Old French 'escalope' (shell), probably of Germanic origin. In English from the 1300s; the scallop shell was the badge of medieval pilgrims to Santiago de Compostela, and 'scalloped' edges are named after its wavy rim."
+          },
+          {
+            "term": "seared scallops",
+            "chinese": "香煎扇贝",
+            "ipa": "/ˈsɪrd ˈskæləps/",
+            "originalMeaning": "Scallops cooked quickly in a very hot pan so they brown on the outside but stay tender inside; a standard restaurant dish.",
+            "synonyms": [
+              "pan-seared scallops",
+              "pan-fried scallops"
+            ],
+            "antonyms": [
+              "raw scallops"
+            ],
+            "examples": [
+              "For date night I made seared scallops with lemon butter.",
+              "The seared scallops were perfectly caramelized."
+            ],
+            "historicalEvolution": "'Sear' comes from Old English 'sēarian' (to dry up, wither); its cooking sense of browning meat at high heat became fashionable menu language in the late 20th century."
+          },
+          {
+            "term": "sea scallops and bay scallops",
+            "chinese": "大扇贝与小海湾扇贝",
+            "ipa": "/ˈsi ˌskæləps ən ˈbeɪ ˌskæləps/",
+            "originalMeaning": "The two size grades in American markets: sea scallops are large and from deep ocean waters; bay scallops are small, sweet and from shallow bays.",
+            "synonyms": [
+              "large scallops and small scallops"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Use sea scallops for searing and bay scallops for pasta or chowder.",
+              "Nantucket bay scallops are a local winter treat."
+            ],
+            "historicalEvolution": "Both terms come from American fisheries, naming the Atlantic sea scallop and the bay scallop of East Coast estuaries; they are standard in US cooking and retail."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskɑ ləp",
-          "fastIpa": "ˈskɑləp",
-          "notes": "重音在第一音节；美式第一音节读 /skɑ/，别按海报的英式 /skɒ/ 读；第二音节弱读 /ləp/。"
+          "slowIpa": "/ˈskæl.əp/",
+          "fastIpa": "/ˈskæləp/",
+          "carefulSpeakerGuide": "Two syllables: SKAL-up. Stress the first. Start with /sk/, use /æ/ as in 'cat' (or /ɑ/ in a common variant, SKAH-lup), a weak schwa, and a final /p/.",
+          "fastSpeechFeatures": [
+            "Unaspirated /k/ after /s/: [ˈskæləp], sounding a little like 'sgal-up'.",
+            "Final /p/ is often unreleased before a consonant: 'scallop shell' [ˈskæləp̚ ʃɛl]."
+          ],
+          "intonationAndChunking": "SEARED SCALlops↘ / SEA scallops / BAY scallops — in the compounds the first word gets the main stress.",
+          "keyDifference": "Stress the first syllable and keep the second weak: SKAL-up, not 'ska-LOP'."
         },
-        "usageNotes": "拼写别和 scallion（小葱）混，只差两个字母。餐厅里 scallops 通常只指贝柱本身，不带壳上桌。sea scallop 个头大、bay scallop 个头小，是两种扇贝。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scallop",
+              "explanation": "Countable: 'six scallops', 'a pound of scallops'. Usually plural on menus. Derived adjective 'scalloped' means having a wavy edge ('a scalloped hem') or baked in a creamy sauce ('scalloped potatoes'), not containing scallops."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: three golden-brown seared scallops on a white plate with a swirl of butter sauce and microgreens, a chef's hand placing the last one with tweezers; close-up, soft restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskæləp/"
       }
     },
     {
       "id": "13",
       "word": "tuna",
       "chinese": "金枪鱼",
-      "ipa": "ˈtunə",
+      "ipa": "/ˈtunə/",
       "image": "vocab/seafood/13.webp",
       "analysis": {
-        "sense": "A large, fast-swimming ocean fish eaten raw in sushi and canned for sandwiches; one of the most familiar fish names in the US.",
-        "definition": "A large predatory fish of the mackerel family, sold fresh for sushi and steaks and canned in huge quantities; canned tuna is a pantry staple in American homes.",
-        "examples": [
-          "She made a tuna sandwich with the canned tuna from the pantry.",
-          "The sushi platter came with two pieces of fatty tuna."
-        ],
-        "forms": [
-          "tunas",
-          "tuna"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tune"
-        ],
-        "history": "源自西班牙语 atún，经美洲西班牙语进入英语，源头是阿拉伯语 al-tūn 与拉丁语 thunnus（金枪鱼），与希腊语 thynnos 同源。",
-        "mnemonic": "tuna 在美国最日常的画面是罐头：tuna sandwich、tuna salad——记住罐头，就记住金枪鱼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'tuna' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；canned tuna（金枪鱼罐头）是美国家庭储藏柜的标配。"
-        },
+        "translation": "金枪鱼",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，但读音不同：美式读 ˈtunə（tu 直接读 /tu/），英式读 ˈtjuːnə 带 /j/；海报标音是英式，本卡按美式收录。",
+          "status": "american",
+          "explanation": "Yes — 'tuna' is the everyday American word for both the fish and its meat, especially canned tuna, a US pantry staple; British speakers sometimes say 'tuna fish' or 'tunny' in older use.",
           "evidence": [
-            "美国日常食品 tuna sandwich、tuna melt",
-            "美式发音中 tuna 的 tu 不带 /j/ 音"
+            "American classics: 'tuna salad sandwich', 'tuna melt', 'tuna casserole'.",
+            "Sushi menus in the US use 'tuna' alongside Japanese 'maguro' and 'ahi'; 'ahi tuna' is a Hawaiian-derived menu term.",
+            "Americans also say 'tuna fish' for the canned kind, especially in older or casual speech."
           ]
         },
+        "terms": [
+          {
+            "term": "tuna",
+            "chinese": "金枪鱼",
+            "ipa": "/ˈtunə/",
+            "originalMeaning": "A large, fast ocean fish of the mackerel family with dense red or pink flesh, eaten raw, seared or canned.",
+            "synonyms": [
+              "tuna fish",
+              "ahi"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I packed a tuna sandwich and an apple for lunch.",
+              "The poke bowl comes with raw tuna, rice and seaweed salad."
+            ],
+            "historicalEvolution": "American Spanish 'tuna', an alteration of Spanish 'atún', from Arabic 'tūn', from Latin 'thunnus' and Greek 'thynnos'. 'Tuna' entered American English in California in the late 1800s and replaced the older English 'tunny'."
+          },
+          {
+            "term": "tuna salad",
+            "chinese": "金枪鱼沙拉",
+            "ipa": "/ˈtunə ˌsæləd/",
+            "originalMeaning": "Canned tuna mixed with mayonnaise and often celery or onion, eaten in sandwiches or on crackers; an American lunch staple.",
+            "synonyms": [
+              "tuna fish salad"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Mom always added pickles to her tuna salad.",
+              "The deli's tuna salad on rye is their bestseller."
+            ],
+            "historicalEvolution": "Became popular in the early 20th century as canned tuna spread across the US; by mid-century it was a standard school and office lunch."
+          },
+          {
+            "term": "tuna melt",
+            "chinese": "芝士焗金枪鱼三明治",
+            "ipa": "/ˈtunə ˌmɛlt/",
+            "originalMeaning": "A hot sandwich of tuna salad topped with melted cheese, grilled or toasted; a classic American diner order.",
+            "synonyms": [
+              "grilled tuna and cheese"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I ordered a tuna melt and a cup of tomato soup at the diner.",
+              "A tuna melt is the easiest dinner when the fridge is empty."
+            ],
+            "historicalEvolution": "An American diner creation, often traced to a South Carolina lunch counter in the 1960s; the origin story is not well documented."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtu nə",
-          "fastIpa": "ˈtunə",
-          "notes": "美式读 /ˈtunə/：tu 一步到 /tu/，中间不要加 /j/ 读成『踢尤那』；重音在第一音节。"
+          "slowIpa": "/ˈtu.nə/",
+          "fastIpa": "/ˈtunə/",
+          "carefulSpeakerGuide": "Two syllables: TOO-nuh. Stress the first. American English uses 'too', not British 'tyoo'. The second syllable is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The /t/ is strongly aspirated at the start of the stressed syllable: [ˈtʰunə].",
+            "The final schwa is short and light."
+          ],
+          "intonationAndChunking": "TUna salad↘ / a TUna MELT↘ — in compounds the first word usually takes the main stress.",
+          "keyDifference": "Say TOO-nuh with no /j/; 'tyoo-na' sounds British."
         },
-        "usageNotes": "寿司语境里金枪鱼的不同部位还会借用日语名（toro 大腹、chutoro 中腹）；超市买罐头时 tuna in water / in oil 是常见标签。夏威夷菜单上的 ahi 多指黄鳍/大眼金枪鱼。"
+        "grammar": {
+          "structure": "Countable noun; usually uncountable as food",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "tuna",
+              "explanation": "As food it is uncountable: 'a can of tuna', 'some tuna'. For live fish the plural is usually unchanged: 'They caught three tuna'; 'tunas' is used for species. Common in modifiers: 'tuna steak', 'tuna roll'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a fish market, a fishmonger slices a thick, deep-red tuna loin into steaks on a wooden block, ice and whole fish behind; medium close-up, cool bright market lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtunə/"
       }
     },
     {
       "id": "14",
       "word": "salmon",
       "chinese": "三文鱼/鲑鱼",
-      "ipa": "ˈsæmən",
+      "ipa": "/ˈsæmən/",
       "image": "vocab/seafood/14.webp",
       "analysis": {
-        "sense": "A pink-fleshed fish that swims up rivers to spawn, eaten smoked, grilled, or raw; the l in its name is silent.",
-        "definition": "A large fish with silvery skin and orange-pink flesh, born in rivers, living in the ocean, and returning upstream to spawn; a staple of American grills, bagel shops (as lox), and sushi bars.",
-        "examples": [
-          "We grilled salmon with lemon and dill for dinner.",
-          "A bagel with cream cheese and smoked salmon is a New York classic."
-        ],
-        "forms": [
-          "salmons",
-          "salmon"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "salmonella"
-        ],
-        "history": "源自拉丁语 salmo（鲑鱼），经古法语 samoun 进入英语；拼写中的 l 在中世纪按拉丁原形被加回拼写，但读音里从未恢复，所以 l 不发音。",
-        "mnemonic": "salmon 的 l 是『哑巴字母』：拼写有 l、读音没有——记住『三文鱼里藏了一条不说话的 l』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'salmon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；wild salmon（野生）与 farm-raised salmon（养殖）是美国超市标签上的常见区分。"
-        },
+        "translation": "三文鱼；鲑鱼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；阿拉斯加野生三文鱼是美国著名渔产，美式读音 ˈsæmən 中 l 不发音，这一点美英一致。",
+          "explanation": "Yes — 'salmon' is the standard American word for both the fish and its meat; Americans don't split it into two words the way Chinese does, and add species names like sockeye or king when it matters.",
           "evidence": [
-            "美国超市与餐厅的 grilled salmon、smoked salmon",
-            "阿拉斯加 sockeye salmon 是美国名产"
+            "US menus and stores specify 'wild-caught Alaskan sockeye' versus 'Atlantic farmed salmon'.",
+            "Smoked salmon on bagels is called 'lox' in American Jewish deli culture.",
+            "The 'l' is silent: /ˈsæmən/; pronouncing it is a common learner error."
           ]
         },
+        "terms": [
+          {
+            "term": "salmon",
+            "chinese": "三文鱼；鲑鱼",
+            "ipa": "/ˈsæmən/",
+            "originalMeaning": "A large fish with silvery skin and orange-pink flesh that is born in rivers, lives in the ocean and returns upstream to spawn; also its meat.",
+            "synonyms": [
+              "sockeye",
+              "king salmon",
+              "coho"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We grilled salmon on a cedar plank for dinner.",
+              "Bears gather at the falls to catch salmon swimming upstream."
+            ],
+            "historicalEvolution": "From Anglo-French 'saumoun', from Latin 'salmo'. The silent 'l' was inserted in the 1500s to match the Latin spelling, but the traditional pronunciation without /l/ remained."
+          },
+          {
+            "term": "smoked salmon",
+            "chinese": "烟熏三文鱼",
+            "ipa": "/ˈsmoʊkt ˈsæmən/",
+            "originalMeaning": "Salmon cured and smoked, usually sliced thin and eaten cold on bagels, crackers or in salads.",
+            "synonyms": [
+              "lox",
+              "nova"
+            ],
+            "antonyms": [
+              "fresh salmon"
+            ],
+            "examples": [
+              "Brunch was bagels with cream cheese and smoked salmon.",
+              "She topped the deviled eggs with little curls of smoked salmon."
+            ],
+            "historicalEvolution": "Smoking fish for preservation is ancient; in the US, Jewish immigrant delis in New York popularized smoked salmon and lox on bagels in the early 20th century."
+          },
+          {
+            "term": "salmon fillet",
+            "chinese": "三文鱼柳；三文鱼排",
+            "ipa": "/ˈsæmən fɪˈleɪ/",
+            "originalMeaning": "A boneless side or portion of salmon cut along the backbone, the usual form sold in US stores.",
+            "synonyms": [
+              "salmon portion",
+              "side of salmon"
+            ],
+            "antonyms": [
+              "whole salmon",
+              "salmon steak"
+            ],
+            "examples": [
+              "Bake the salmon fillet skin-side down for twelve minutes.",
+              "Costco sells huge salmon fillets for meal prep."
+            ],
+            "historicalEvolution": "'Fillet' comes from French 'filet' (a small thread, then a strip of meat); American English usually pronounces it fi-LAY, following French."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsæ mən",
-          "fastIpa": "ˈsæmən",
-          "notes": "⚠️ l 不发音：读 ˈsæmən，像『赛门』的轻读版，千万别读出 l；海报标音把 æ 多写了一截、又把 ə 写成 a，本卡已订正。"
+          "slowIpa": "/ˈsæm.ən/",
+          "fastIpa": "/ˈsæmən/",
+          "carefulSpeakerGuide": "Two syllables: SAM-un. Stress the first. The 'l' is silent. Use the wide /æ/ of 'cat', then a weak schwa and /n/.",
+          "fastSpeechFeatures": [
+            "Silent 'l': [ˈsæmən], never [ˈsælmən].",
+            "The second syllable can become a syllabic nasal: [ˈsæmn̩]."
+          ],
+          "intonationAndChunking": "SMOKED SALmon↘ / a SALmon filLET↘.",
+          "keyDifference": "Don't pronounce the 'l': SAM-un, not 'sal-mon' or 'sao-men'."
         },
-        "usageNotes": "salmon 既是三文鱼也是鲑鱼的统称，超市里 Atlantic salmon、sockeye salmon 都是它；拼写与 salmonella（沙门氏菌）只差几个字母，别写混。lox 是盐腌（常再烟熏）的三文鱼片、贝果标配，不是 salmon 本身。"
+        "grammar": {
+          "structure": "Countable noun; usually uncountable as food",
+          "points": [
+            {
+              "label": "Zero plural noun",
+              "excerpt": "salmon",
+              "explanation": "The plural is usually unchanged: 'three salmon', 'the salmon are running'. As food it is uncountable: 'a piece of salmon', 'Do you like salmon?'. 'Salmons' is rare except for species. Also an adjective for the color: 'a salmon shirt', 'salmon-pink'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a silver salmon leaping up a rushing waterfall in a forested Alaskan river, spray glowing in the light; mid-distance shot with fast shutter, morning sunlight through trees. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsæmən/"
       }
     },
     {
       "id": "15",
       "word": "mussel",
       "chinese": "贻贝/青口贝",
-      "ipa": "ˈmʌsəl",
+      "ipa": "/ˈmʌsl̩/",
       "image": "vocab/seafood/15.webp",
       "analysis": {
-        "sense": "A small shellfish with a smooth, dark, elongated shell, usually steamed in wine or garlic broth and eaten with bread or fries.",
-        "definition": "A bivalve mollusk with a smooth black or blue-black elongated shell that attaches to rocks and ropes; commonly steamed open in white wine, garlic, or tomato broth in US seafood restaurants.",
-        "examples": [
-          "We shared a pot of mussels steamed in garlic and white wine.",
-          "Mussels and fries is the house special at the Belgian place."
-        ],
-        "forms": [
-          "mussels"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "muscle"
-        ],
-        "history": "源自古英语 muscelle，来自拉丁语 musculus（小老鼠；也指贻贝），与 muscle（肌肉）本是双生词——贻贝的形状与隆起的肌肉都被古罗马人比作小老鼠。",
-        "mnemonic": "mussel 和 muscle 同音同源：贻贝壳下那块闭壳肌像一小块肌肉，音同形近，一次记一对。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'mussel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语与菜单用词；steamed mussels 是美国海鲜馆与比利时餐厅的常见菜。"
-        },
+        "translation": "贻贝；青口",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；缅因与太平洋西北部出产蓝贻贝（blue mussels），在美国餐厅里很常见。",
+          "explanation": "Yes — 'mussel' is the standard American word for these dark-shelled bivalves, served steamed in US seafood and Belgian-style restaurants.",
           "evidence": [
-            "美国餐厅常见菜 steamed mussels",
-            "mussel 与 muscle 在美式英语中同音 /ˈmʌsəl/"
+            "US menus offer 'steamed mussels' or 'PEI mussels', from Prince Edward Island, Canada.",
+            "Belgian 'moules frites' appears on American menus as 'mussels and fries'.",
+            "It sounds exactly like 'muscle', which sometimes causes puns on menus."
           ]
         },
+        "terms": [
+          {
+            "term": "mussel",
+            "chinese": "贻贝；青口",
+            "ipa": "/ˈmʌsəl/",
+            "originalMeaning": "A bivalve shellfish with a smooth, elongated, blue-black shell that attaches to rocks or ropes in clusters; eaten steamed.",
+            "synonyms": [
+              "blue mussel",
+              "bivalve"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Throw out any mussels that are still closed after cooking.",
+              "We dunked crusty bread into the broth left from the mussels."
+            ],
+            "historicalEvolution": "From Old English 'muscle', from Latin 'musculus' (little mouse, also muscle and mussel), probably because the shape suggested a mouse. The spellings 'mussel' for the shellfish and 'muscle' for the body part separated only in the modern period."
+          },
+          {
+            "term": "steamed mussels",
+            "chinese": "清蒸青口；白酒煮青口",
+            "ipa": "/ˈstimd ˈmʌsəlz/",
+            "originalMeaning": "Mussels cooked in a covered pot with a little liquid, such as white wine, garlic or tomato broth, until their shells open.",
+            "synonyms": [
+              "moules",
+              "mussels in white wine"
+            ],
+            "antonyms": [
+              "raw mussels"
+            ],
+            "examples": [
+              "The bistro's steamed mussels come with a side of fries.",
+              "Steamed mussels take less than ten minutes to cook."
+            ],
+            "historicalEvolution": "A traditional preparation along European coasts; in the US it spread with French and Belgian bistro menus in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmʌ səl",
-          "fastIpa": "ˈmʌsəl",
-          "notes": "两音节，词尾是成音节辅音 /əl/，海报标音省去了中间的弱元音，本卡补全为 ˈmʌsəl；与 muscle 完全同音。"
+          "slowIpa": "/ˈmʌs.əl/",
+          "fastIpa": "/ˈmʌsl̩/",
+          "carefulSpeakerGuide": "Two syllables: MUSS-ul. Stress the first. Pronounced exactly like 'muscle'. The vowel is /ʌ/ as in 'cup', and it ends with a dark /l/, the back of the tongue raised.",
+          "fastSpeechFeatures": [
+            "Syllabic dark l: [ˈmʌsɫ̩], with no clear vowel before /l/.",
+            "Plural 'mussels' ends in /lz/: [ˈmʌsɫ̩z]."
+          ],
+          "intonationAndChunking": "STEAMED MUSsels↘ / MUSsels and FRIES↘.",
+          "keyDifference": "End with a real dark /l/; Chinese speakers often say 'mus-so' or drop the /l/."
         },
-        "usageNotes": "mussel 是贻贝的统称，海报 gloss 的『青口贝』特指壳带绿边的 green mussel，只是其中一种。发音与拼写都极易与 muscle（肌肉）混，靠语境区分：菜单上是贻贝，健身房里是肌肉。美国常见的 blue mussel（蓝贻贝）也只是其中一种。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mussel",
+              "explanation": "Countable: 'a pound of mussels', 'a bowl of mussels'. Usually plural when talking about food. Do not confuse the spelling with 'muscle' (body tissue), which sounds identical."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a large black pot of steamed mussels with open blue-black shells in white wine and parsley broth, a basket of fries and crusty bread beside it on a bistro table; close-medium shot, warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmʌsl̩/"
       }
     },
     {
       "id": "16",
       "word": "cuttlefish",
       "chinese": "乌贼/墨鱼",
-      "ipa": "ˈkʌtəlˌfɪʃ",
+      "ipa": "/ˈkʌɾl̩fɪʃ/",
       "image": "vocab/seafood/16.webp",
       "analysis": {
-        "sense": "A sea creature like a wide, flattened squid with eight arms and two tentacles, known for changing color and releasing ink; common in Asian and Mediterranean cooking.",
-        "definition": "A cephalopod mollusk related to squid and octopus, with a broad flat body, a large W-shaped pupil, and an internal shell called a cuttlebone; eaten grilled, stir-fried, or as dried snacks.",
-        "examples": [
-          "The night market stall grills whole cuttlefish on skewers.",
-          "Cuttlefish can change color in a flash to blend with the sand."
-        ],
-        "forms": [
-          "cuttlefish",
-          "cuttlefishes"
-        ],
-        "wordFamily": [
-          {
-            "word": "cuttlebone",
-            "pos": "noun",
-            "chinese": "墨鱼骨；海螵蛸"
-          }
-        ],
-        "synonyms": [
-          "cuttle (short form)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "squid"
-        ],
-        "history": "cuttle 源自古英语 cudele（墨鱼），词源已不确切；名字里虽有 fish，它其实不是鱼，而是与鱿鱼、章鱼同类的头足纲软体动物。",
-        "mnemonic": "cuttlefish 身体宽扁像个小盾牌、还会变色——头足纲里的『变色宽板』就是墨鱼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'cuttlefish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与食材用词；在美国多见于亚洲餐厅、地中海餐厅与水族馆解说。"
-        },
+        "translation": "墨鱼；乌贼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国本土餐桌不如鱿鱼常见，但在亚洲超市与餐厅里 cuttlefish 是标准叫法，美式读音中 tt 浊化成轻快的 /t̬/。",
+          "explanation": "Yes — 'cuttlefish' is the standard American name for this animal, but it is far less familiar in the US than squid or octopus; Americans meet it mainly in aquariums, nature documentaries and Asian or Mediterranean restaurants.",
           "evidence": [
-            "美国亚洲超市冷冻区的 cuttlefish ball（墨鱼丸）",
-            "美式发音的 flap t 现象在 cuttlefish 中很明显"
+            "US menus that serve it often use Italian 'seppia' or describe it as 'cuttlefish' with ink pasta.",
+            "Many Americans would call any small cephalopod on a plate 'squid' or 'calamari'.",
+            "Pet stores sell 'cuttlebone' as a calcium supplement for birds, the most familiar related word."
           ]
         },
+        "terms": [
+          {
+            "term": "cuttlefish",
+            "chinese": "墨鱼；乌贼",
+            "ipa": "/ˈkʌtəlˌfɪʃ/",
+            "originalMeaning": "A sea creature related to squid and octopus, with a broad, flattened body, eight arms, two tentacles, an internal shell and a remarkable ability to change color.",
+            "synonyms": [
+              "sepia",
+              "seppia"
+            ],
+            "antonyms": [],
+            "examples": [
+              "At the aquarium we watched a cuttlefish flash stripes of color across its skin.",
+              "The restaurant makes its black risotto with cuttlefish ink."
+            ],
+            "historicalEvolution": "From Old English 'cudele' (cuttlefish), of uncertain origin, with 'fish' added later even though it is a mollusk, not a fish. The scientific name 'Sepia' is Greek and also gave its name to the brown ink color."
+          },
+          {
+            "term": "cuttlebone",
+            "chinese": "墨鱼骨；海螵蛸",
+            "ipa": "/ˈkʌtəlˌboʊn/",
+            "originalMeaning": "The light, chalky internal shell of a cuttlefish, which washes up on beaches and is sold as a calcium source for pet birds.",
+            "synonyms": [
+              "cuttlefish bone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Clip a cuttlebone to the side of the parakeet's cage.",
+              "We found a white cuttlebone on the beach after the storm."
+            ],
+            "historicalEvolution": "A compound of 'cuttle' and 'bone' recorded from the 1500s; it was once ground into powder for polishing and medicine."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʌ təl ˌfɪʃ",
-          "fastIpa": "ˈkʌtəlˌfɪʃ",
-          "notes": "⚠️ 海报标音多写了 th、又漏了 l，本卡已订正：读 ˈkʌtəlˌfɪʃ，中间是 -tle /təl/，美式口语里 tt 轻读成弹舌感的 /t/。"
+          "slowIpa": "/ˈkʌt.əl.ˌfɪʃ/",
+          "fastIpa": "/ˈkʌɾl̩fɪʃ/",
+          "carefulSpeakerGuide": "Three syllables: CUT-ul-fish. Main stress on CUT, secondary on fish. The first vowel is /ʌ/ as in 'cup'. In natural American speech the /t/ becomes a quick flap, so 'cuttle' sounds like 'cuddle'.",
+          "fastSpeechFeatures": [
+            "Flap t plus syllabic l: 'cuttle' → [ˈkʌɾl̩], like 'cuddle'.",
+            "The final /ʃ/ is a long, clear 'sh'."
+          ],
+          "intonationAndChunking": "CUTtlefish↘ / CUTtlefish INK↘.",
+          "keyDifference": "Flap the t and make 'tle' a syllabic dark l: CUD-l-fish, not 'ka-teh-fish'."
         },
-        "usageNotes": "与 squid（鱿鱼）区分：cuttlefish 身体宽扁、体内有宽大的墨鱼骨；squid 身体细长呈筒形。在美国点餐或买食材时两者标签分得很清楚，不要互换。"
+        "grammar": {
+          "structure": "Countable noun (compound, one word); uncountable as food",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cuttlefish",
+              "explanation": "Written as one word. The plural is usually unchanged ('two cuttlefish'), though 'cuttlefishes' is used for species. As food it is uncountable: 'grilled cuttlefish'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: underwater close-up of a cuttlefish hovering over a coral reef, its rippling side fins and mottled skin shifting color, sunlight filtering through blue water. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʌɾl̩fɪʃ/"
       }
     },
     {
       "id": "17",
       "word": "octopus",
       "chinese": "章鱼",
-      "ipa": "ˈɑktəpʊs",
+      "ipa": "/ˈɑktəpəs/",
       "image": "vocab/seafood/17.webp",
       "analysis": {
-        "sense": "A sea creature with a soft round body and eight long arms, eaten grilled or in sushi and famous for its intelligence.",
-        "definition": "A cephalopod mollusk with eight arms lined with suckers, no shell, and remarkable problem-solving ability; served in the US grilled, in salads, and as tako in sushi restaurants.",
-        "examples": [
-          "The grilled octopus at the Greek restaurant was tender and smoky.",
-          "Octopus is called tako at the sushi bar."
-        ],
-        "forms": [
-          "octopuses"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "tako (in sushi contexts, from Japanese)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "squid"
-        ],
-        "history": "源自希腊语 oktōpous（八足），由 oktō（八）加 pous（足）构成；它来自希腊语而非拉丁语，所以标准复数是 octopuses，所谓 octopi 是误造的复数。",
-        "mnemonic": "octo- 是『八』（想想 October 原是第八个月、octagon 八边形）：八条腿的，就是 octopus。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'octopus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，餐厅与科普语境都常用；寿司店里也常直接叫 tako。"
-        },
+        "translation": "章鱼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读音第一音节为 /ɑ/，复数用 octopuses 是美国词典的标准推荐。",
+          "explanation": "Yes — 'octopus' is the standard American word for this eight-armed animal and its meat; grilled octopus is a common item on upscale US menus.",
           "evidence": [
-            "美国餐厅菜单上的 grilled octopus",
-            "美式词典标注复数 octopuses"
+            "US restaurants list 'grilled octopus' as a Mediterranean-style appetizer; sushi bars call it 'tako'.",
+            "The usual American plural is 'octopuses'; 'octopi' is common in speech but often criticized as a false Latin plural.",
+            "Octopus intelligence is a popular topic in American documentaries and science journalism."
           ]
         },
+        "terms": [
+          {
+            "term": "octopus",
+            "chinese": "章鱼",
+            "ipa": "/ˈɑktəpəs/",
+            "originalMeaning": "A soft-bodied sea animal with a round head and eight arms lined with suckers, no shell, and notable intelligence; also its meat.",
+            "synonyms": [
+              "tako",
+              "devilfish"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The octopus squeezed through a gap no bigger than a coin.",
+              "The grilled octopus with lemon and potatoes is the best appetizer here."
+            ],
+            "historicalEvolution": "From Greek 'oktōpous' (eight-footed), from 'oktō' (eight) and 'pous' (foot), via Modern Latin; in English from the 1750s. Because the word is Greek, the Latin-style plural 'octopi' is etymologically wrong; 'octopodes' is the Greek plural."
+          },
+          {
+            "term": "grilled octopus",
+            "chinese": "烤章鱼",
+            "ipa": "/ˈɡrɪld ˈɑktəpəs/",
+            "originalMeaning": "Octopus that has been tenderized by braising or boiling and then charred on a grill; a Greek, Spanish and Portuguese dish popular in US restaurants.",
+            "synonyms": [
+              "charred octopus"
+            ],
+            "antonyms": [
+              "raw octopus"
+            ],
+            "examples": [
+              "We shared grilled octopus and a bottle of white wine.",
+              "Grilled octopus is tender only if it's simmered first."
+            ],
+            "historicalEvolution": "A traditional Mediterranean preparation that became a fashionable small plate in American restaurants in the 2000s and 2010s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɑk tə pʊs",
-          "fastIpa": "ˈɑktəpʊs",
-          "notes": "重音在第一音节；词尾 -pus 读 /pʊs/，不是 /pes/——海报把尾音标错，本卡已订正。"
+          "slowIpa": "/ˈɑk.tə.pəs/",
+          "fastIpa": "/ˈɑktəpəs/",
+          "carefulSpeakerGuide": "Three syllables: AHK-tuh-pus. Stress the first. American 'ah' /ɑ/ in the first syllable, then two weak schwas. Don't stress the second syllable ('ok-TO-pus').",
+          "fastSpeechFeatures": [
+            "The /k/ before /t/ is unreleased: [ˈɑk̚təpəs].",
+            "Both unstressed vowels reduce to schwa."
+          ],
+          "intonationAndChunking": "GRILLED OCtopus↘ — main stress on the first syllable of 'octopus' after the adjective.",
+          "keyDifference": "Stress the first syllable and reduce the rest: AHK-tuh-pus, not 'ok-to-PUS'."
         },
-        "usageNotes": "复数写 octopuses，不要写 octopi。与 squid（鱿鱼）区分：octopus 是八条腕、身体圆软；squid 是十条腕足、身体细长。"
+        "grammar": {
+          "structure": "Countable noun; uncountable as food",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "octopus",
+              "explanation": "Countable: 'an octopus'. Preferred plural: 'octopuses'; 'octopi' is common but criticized. As food it is uncountable: 'some octopus', 'grilled octopus'. Adjective for things with many reaching parts: 'octopus-like'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a reddish-brown octopus with its arms spread across rocks in a clear tide pool, suckers visible on one curled arm; close-medium shot from just above the water, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɑktəpəs/"
       }
     },
     {
       "id": "18",
       "word": "squid",
       "chinese": "鱿鱼",
-      "ipa": "ˈskwɪd",
+      "ipa": "/skwɪd/",
       "image": "vocab/seafood/18.webp",
       "analysis": {
-        "sense": "A sea creature with a long tube-shaped body and ten arms, best known in the US as fried calamari rings.",
-        "definition": "A cephalopod mollusk with an elongated body, eight arms and two long tentacles; in American restaurants it is most often served as fried calamari, and it is also a common grilled and stir-fried seafood.",
-        "examples": [
-          "We started with fried calamari, which is squid with a lemon dip.",
-          "The squid was grilled whole and sliced into rings."
-        ],
-        "forms": [
-          "squids",
-          "squid"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "calamari (as food, from Italian)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cuttlefish"
-        ],
-        "history": "16 世纪出现于英语，词源不确切，可能与 squirt（喷射）有关——鱿鱼受惊时会喷墨、喷水推进，名字或许正源于这一动作。",
-        "mnemonic": "squid 会 squirt（喷墨）：想到喷墨逃跑的细长筒形家伙，就是鱿鱼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'squid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用词；菜单上做成菜时更常写意大利借词 calamari，指的仍是鱿鱼。"
-        },
+        "translation": "鱿鱼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；罗德岛官方开胃菜就是 calamari（炸鱿鱼圈），squid 在美国菜单与市场里都很常见。",
+          "explanation": "Yes — 'squid' is the standard American word for the animal, but as food Americans usually say 'calamari', especially for fried rings.",
           "evidence": [
-            "美国餐厅高频开胃菜 fried calamari",
-            "罗德岛把 calamari 定为官方开胃菜"
+            "'Fried calamari' is one of the most common appetizers in US Italian-American and casual restaurants.",
+            "Grocery stores sell 'squid tubes and tentacles' or 'cleaned squid'.",
+            "'Squid ink pasta' keeps the English word on menus."
           ]
         },
+        "terms": [
+          {
+            "term": "squid",
+            "chinese": "鱿鱼",
+            "ipa": "/skwɪd/",
+            "originalMeaning": "A fast-swimming sea animal with a long, tube-shaped body, two fins, eight arms and two longer tentacles; also its meat.",
+            "synonyms": [
+              "calamari"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The squid shot away in a cloud of black ink.",
+              "Slice the squid into rings and fry them for just a minute."
+            ],
+            "historicalEvolution": "Recorded in English from the early 1600s; its origin is unknown, though some suggest a link with 'squirt', after its jet of water or ink."
+          },
+          {
+            "term": "squid ink",
+            "chinese": "墨鱼汁；鱿鱼墨",
+            "ipa": "/ˈskwɪd ˌɪŋk/",
+            "originalMeaning": "The dark ink a squid releases to escape predators, used in cooking to color and flavor pasta and rice black.",
+            "synonyms": [
+              "cephalopod ink",
+              "nero di seppia"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The squid ink pasta turned everyone's teeth black.",
+              "A spoonful of squid ink gives the risotto a briny flavor."
+            ],
+            "historicalEvolution": "Cooking with cephalopod ink is a Mediterranean and Japanese tradition; 'squid ink' became familiar on American menus from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskwɪd",
-          "fastIpa": "ˈskwɪd",
-          "notes": "单音节，/skw/ 三个辅音连读别加元音；ui 读短 /ɪ/。"
+          "slowIpa": "/skwɪd/",
+          "fastIpa": "/skwɪd/",
+          "carefulSpeakerGuide": "One syllable: SKWID. Start with /skw/: 's', a 'k' with no puff of air, then rounded lips for /w/. The vowel is the short /ɪ/ of 'sit', not 'skweed'. End with a voiced /d/.",
+          "fastSpeechFeatures": [
+            "The /w/ after /k/ is partly devoiced: [skw̥ɪd].",
+            "Before a vowel, final /d/ links forward: 'squid ink' [ˈskwɪdɪŋk]; before a consonant it is unreleased: 'squid tacos' [ˈskwɪd̚ ˈtɑkoʊz]."
+          ],
+          "intonationAndChunking": "fried SQUID↘ / SQUID ink PASta↘.",
+          "keyDifference": "Keep the short /ɪ/ and pronounce the /w/: SKWID, not 'skid' or 'skweed'."
         },
-        "usageNotes": "菜单上看到 calamari 不要慌，它就是 squid（多指炸鱿鱼圈）。与 cuttlefish（墨鱼）区分：squid 身体细长呈筒形，cuttlefish 身体宽扁。"
+        "grammar": {
+          "structure": "Countable noun; uncountable as food",
+          "points": [
+            {
+              "label": "Zero plural noun",
+              "excerpt": "squid",
+              "explanation": "Plural is usually unchanged: 'a school of squid'; 'squids' is used for species. As food it is uncountable: 'a pound of squid'. 'Calamari' (Italian plural) is the usual food word and takes a plural or singular verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a market stall, a fishmonger lays fresh whole squid with glossy white bodies and purple speckled skin on crushed ice; close-medium shot, bright market daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skwɪd/"
       }
     },
     {
       "id": "19",
       "word": "abalone",
       "chinese": "鲍鱼",
-      "ipa": "ˌæbəˈloʊni",
+      "ipa": "/ˌæbəˈloʊni/",
       "image": "vocab/seafood/19.webp",
       "analysis": {
-        "sense": "A large sea snail with a flat, ear-shaped shell lined with mother-of-pearl, eaten as a luxury seafood on both US and Chinese tables.",
-        "definition": "A marine gastropod with a single flat shell with a row of holes and an iridescent inside; its firm muscle is a delicacy, tightly regulated in California and prized in Chinese banquet cooking.",
-        "examples": [
-          "Dried abalone is one of the most expensive items at the Chinese banquet.",
-          "California strictly limits how many red abalone divers can take."
-        ],
-        "forms": [
-          "abalones"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "baloney"
-        ],
-        "history": "源自加州土著 Rumsen 语 aulun，经西班牙语 abulón 进入英语，19 世纪随加州海岸的采集与渔业流行开来，华工渔民也是早期加州鲍鱼业的重要人群。",
-        "mnemonic": "abalone 的读音尾巴像『乐尼』：ˌæbəˈloʊni——记住尾巴的 loʊni，就不会读错这只加州来的鲍鱼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seafood showing the English word 'abalone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与食材用词；在美国西海岸与中餐宴席语境里都很常见，属高价海鲜。"
-        },
+        "translation": "鲍鱼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "这个词经西班牙语从加州土著语言进入英语，与加州渊源极深；美式读音词尾 -lone 读 /loʊn/ 带 /oʊ/，海报标音用的是英式 /əʊ/，本卡已按美式改写。",
+          "explanation": "Yes — 'abalone' is the standard American word for this sea snail, borrowed via Spanish in California; most Americans know it less as food than as the iridescent shell used in jewelry.",
           "evidence": [
-            "加州渔猎法规中的 red abalone 捕捞限额",
-            "美式发音 abalone 词尾为 /loʊni/"
+            "California closed its recreational red abalone fishery in 2018 because of population collapse, a widely reported story.",
+            "'Abalone shell' inlay is common in American jewelry and guitar decoration.",
+            "As food it appears mainly in Chinese restaurants and high-end seafood places in the US, often farmed or canned."
           ]
         },
+        "terms": [
+          {
+            "term": "abalone",
+            "chinese": "鲍鱼",
+            "ipa": "/ˌæbəˈloʊni/",
+            "originalMeaning": "A large sea snail with a flat, ear-shaped shell with a row of holes and a shiny mother-of-pearl lining; its firm foot muscle is eaten as a delicacy.",
+            "synonyms": [
+              "ormer",
+              "paua"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Divers in Northern California used to free-dive for abalone before the fishery closed.",
+              "The banquet's most expensive dish was braised whole abalone in oyster sauce."
+            ],
+            "historicalEvolution": "From American Spanish 'abulón', borrowed from a Rumsen (Ohlone) word of the Monterey area of California. It entered American English in the mid-1800s; 'ormer' is the British name for a European species and 'paua' the New Zealand Maori name."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæ bə ˈloʊ ni",
-          "fastIpa": "ˌæbəˈloʊni",
-          "notes": "重音在第三音节 -lo-；词尾 -ni 读 /ni/；海报首音节 æ 多写了一截、词尾用了英式 əʊ，本卡已按美式 ˌæbəˈloʊni 订正。"
+          "slowIpa": "/ˌæb.ə.ˈloʊ.ni/",
+          "fastIpa": "/ˌæbəˈloʊni/",
+          "carefulSpeakerGuide": "Four syllables: ab-uh-LOH-nee. Main stress on LOH, secondary on the first syllable. Use /æ/ as in 'cat' for 'ab', a weak schwa, then 'loh' with the /oʊ/ glide, and a final 'nee'. It rhymes with 'baloney'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a quick schwa: [ˌæbəˈloʊni].",
+            "The /l/ is light (clear) before the stressed vowel."
+          ],
+          "intonationAndChunking": "braised abaLOne↘ / an abaLOne SHELL↘.",
+          "keyDifference": "Stress the third syllable (ab-a-LOH-nee) and pronounce the final 'e' as 'ee'; 'A-ba-lone' with two syllables is wrong."
         },
-        "usageNotes": "发音别和 baloney（胡扯；大红肠）混，后者读 /bəˈloʊni/，只差开头一个音节。加州野生鲍鱼受严格保护，市场上多为养殖鲍鱼。"
+        "grammar": {
+          "structure": "Countable noun; uncountable as food",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "abalone",
+              "explanation": "Countable for the animals: 'two abalone' or 'two abalones'; the unchanged plural is more common. As food it is uncountable: 'a slice of abalone'. Used as a modifier: 'abalone shell', 'abalone diver'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a diver's hand holds an abalone shell turned to show its shimmering mother-of-pearl interior beside a live abalone clinging to a kelp-covered rock in a California tide pool; close-up, soft coastal daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæbəˈloʊni/"
       }
     }
   ]

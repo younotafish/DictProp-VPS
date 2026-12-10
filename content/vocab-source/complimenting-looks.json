@@ -12,1242 +12,1735 @@
       "id": "01",
       "word": "magnetic",
       "chinese": "有魅力的",
-      "ipa": "mæɡˈnɛtɪk",
+      "ipa": "/mæɡˈnɛɾɪk/",
       "image": "vocab/complimenting-looks/01.webp",
       "analysis": {
-        "sense": "Having a powerful charm or appeal that draws people in, like a magnet pulls metal.",
-        "definition": "Describes a person whose personality, smile, or presence attracts others strongly and naturally, without any physical magnetism being involved.",
-        "examples": [
-          "She has a magnetic personality — people just want to be around her.",
-          "His magnetic smile made the whole room relax."
-        ],
-        "forms": [
-          "magnetically"
-        ],
-        "wordFamily": [
-          {
-            "word": "magnet",
-            "pos": "noun",
-            "chinese": "磁铁；有吸引力的人"
-          },
-          {
-            "word": "magnetism",
-            "pos": "noun",
-            "chinese": "磁力；魅力"
-          }
-        ],
-        "synonyms": [
-          "charismatic",
-          "captivating",
-          "alluring"
-        ],
-        "antonyms": [
-          "repellent",
-          "unappealing",
-          "off-putting"
-        ],
-        "confusables": [
-          "magnetic (physics sense)",
-          "magnificent"
-        ],
-        "history": "源自希腊语 magnētis（马格尼西亚的石头，当地出产天然磁石），经拉丁语进入英语；17 世纪起由物理义『有磁性的』引申出『有魅力的』，夸人时用的正是这个引申义。",
-        "mnemonic": "magnetic 里藏着 magnet（磁铁）：夸人 magnetic，就是说这个人像磁铁一样，走过路过都把目光吸过去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Magnetic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "夸人的 magnetic 是口语里很有分量的褒义词，多夸气场、性格和笑容，语气比 attractive 更强调『拉人靠近』的劲儿。"
-        },
+        "translation": "有魅力的；吸引人的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；夸人魅力的引申义在美国口语和人物报道里都非常常见。",
+          "explanation": "Yes — Americans call a person 'magnetic' when their presence or personality draws people in; it praises charisma more than facial beauty.",
           "evidence": [
-            "美国人物报道常用 magnetic personality 形容有号召力的人",
-            "日常对话里夸人气场时常说 She is magnetic"
+            "'Magnetic personality' and 'magnetic presence' are stock phrases in American profiles, performance reviews, and dating talk.",
+            "It describes the pull someone has on others, so it suits energy, confidence, and stage presence rather than a pretty face.",
+            "Neutral to slightly elevated register; more common in writing and admiring description than in quick everyday compliments."
           ]
         },
+        "terms": [
+          {
+            "term": "magnetic",
+            "chinese": "有魅力的；吸引人的",
+            "ipa": "/mæɡˈnɛtɪk/",
+            "originalMeaning": "Having a strong power to attract and hold people's attention or liking through presence, energy, or charisma. Literally, having the properties of a magnet.",
+            "synonyms": [
+              "charismatic",
+              "captivating",
+              "compelling",
+              "alluring"
+            ],
+            "antonyms": [
+              "off-putting",
+              "repellent",
+              "unappealing"
+            ],
+            "examples": [
+              "Everyone at the party ended up talking to Dana; she's just magnetic.",
+              "The lead singer had a magnetic stage presence that held the whole stadium."
+            ],
+            "historicalEvolution": "From Late Latin magneticus, from Latin magnes 'lodestone,' from Greek Magnēs lithos 'stone of Magnesia,' a region where lodestone was found. English used it for the physical property from the 1600s, and the figurative sense of personal attraction followed by the late 18th century."
+          },
+          {
+            "term": "magnetic personality",
+            "chinese": "有魅力的个性",
+            "ipa": "/mæɡˈnɛtɪk ˌpɝsəˈnæləti/",
+            "originalMeaning": "A character that naturally draws other people in and makes them want to be around the person; a common, slightly clichéd compliment.",
+            "synonyms": [
+              "charisma",
+              "star quality",
+              "charm"
+            ],
+            "antonyms": [
+              "abrasive personality",
+              "off-putting manner"
+            ],
+            "examples": [
+              "With his magnetic personality, Leo was the obvious choice to run the fundraiser.",
+              "She isn't conventionally beautiful, but she has a magnetic personality that people remember."
+            ],
+            "historicalEvolution": "The phrase grew out of 19th-century talk of 'animal magnetism,' a supposed force of personal influence, and has been a stock compliment in American English since the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mæɡ ˈnɛ tɪk",
-          "fastIpa": "mæɡˈnɛtɪk",
-          "notes": "重音在第二音节；g 要发出来，别吞掉；词尾 -tic 读 /tɪk/。"
+          "slowIpa": "/mæɡ.ˈnɛ.tɪk/",
+          "fastIpa": "/mæɡˈnɛɾɪk/",
+          "carefulSpeakerGuide": "mag-NET-ic: three syllables with the stress on the second. Keep the g of 'mag' audible but unreleased before the n, use the short e of 'net' (not 'nay'), and finish with a crisp k.",
+          "fastSpeechFeatures": [
+            "The t in 'NET-ic' sits between a stressed and an unstressed vowel, so it is flapped: 'mag-NED-ic' /mæɡˈnɛɾɪk/.",
+            "The g in 'mag' is held without a puff of air before the n, so it can sound faint."
+          ],
+          "intonationAndChunking": "Alone, the fall lands on 'NET'. In 'a magNETic perSONality' both words keep their stress, with the main fall on '-SON-'.",
+          "keyDifference": "Stress the second syllable, mag-NET-ic, not the first as in the noun 'MAGnet'."
         },
-        "usageNotes": "⚠️ 海报把 magnetic 的 gloss 写成『有微性的』（应为『有磁性的』），且物理义不贴合夸人语境：夸人时 magnetic 指『有魅力的』，本卡已订正。说 a magnetic personality 是最地道的搭配。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "magnetic",
+              "explanation": "Used before a noun (a magnetic smile) and after linking verbs (She's magnetic). Gradable: 'very magnetic,' 'more magnetic.' Word family: magnet, magnetism (personal charm, as in 'animal magnetism'), magnetically. Do not use 'magnetized' for people; it describes physical magnetism."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in her thirties laughing mid-story at a crowded rooftop party at dusk while five guests lean toward her with rapt, smiling attention; medium-wide shot with her slightly off-center, warm string lights and the last golden light of sunset. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/mæɡˈnɛɾɪk/"
       }
     },
     {
       "id": "02",
       "word": "sleek",
       "chinese": "光亮顺滑的",
-      "ipa": "slik",
+      "ipa": "/slik/",
       "image": "vocab/complimenting-looks/02.webp",
       "analysis": {
-        "sense": "Smooth, shiny, and well-groomed, especially hair or an overall polished appearance.",
-        "definition": "Used for hair, styling, or a whole look that appears smooth, glossy, and carefully put together; it suggests polish rather than natural beauty.",
-        "examples": [
-          "Her sleek hair looked perfect for the photo shoot.",
-          "He showed up with a sleek new haircut."
-        ],
-        "forms": [
-          "sleekly",
-          "sleeker",
-          "sleekest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sleekness",
-            "pos": "noun",
-            "chinese": "光滑；顺亮"
-          }
-        ],
-        "synonyms": [
-          "glossy",
-          "polished",
-          "smooth"
-        ],
-        "antonyms": [
-          "frizzy",
-          "messy",
-          "dull"
-        ],
-        "confusables": [
-          "slick",
-          "sleek (vehicle sense)"
-        ],
-        "history": "源自古诺斯语 slíkr（光滑的），与 slick 同源；本义是『表面光滑无阻力』，用在头发和造型上就是『顺滑发亮、打理得一丝不乱』。",
-        "mnemonic": "sleek 和 slick 是一对：头发顺到能『滑过去』（slick），就是 sleek 的画面——先想一头顺滑发亮的头发。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sleek' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，尤其夸发型和整体造型；也可夸车、设计的线条流畅，但夸人时默认指头发和打扮利落。"
-        },
+        "translation": "光滑亮泽的；时髦利落的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国美发与时尚语境里 sleek hair 是固定说法。",
+          "explanation": "Yes — Americans use 'sleek' for glossy, smooth hair and for a streamlined, polished look; it is everyday beauty and fashion vocabulary.",
           "evidence": [
-            "美国美发产品广告常用 sleek and shiny 形容发质",
-            "日常夸发型时说 sleek haircut 很自然"
+            "Salon and product language uses it constantly: 'a sleek ponytail,' 'a sleek blowout,' 'smooth and sleek.'",
+            "It is also the normal word for streamlined design ('a sleek new laptop,' 'a sleek car'), so the core idea is smooth and streamlined.",
+            "As a compliment on looks it praises grooming and styling rather than natural beauty."
           ]
         },
+        "terms": [
+          {
+            "term": "sleek",
+            "chinese": "光滑亮泽的；线条流畅的",
+            "ipa": "/slik/",
+            "originalMeaning": "Smooth, glossy, and neat, especially of hair or fur; of a look or design, streamlined, polished, and stylish.",
+            "synonyms": [
+              "glossy",
+              "smooth",
+              "polished",
+              "streamlined"
+            ],
+            "antonyms": [
+              "frizzy",
+              "messy",
+              "unkempt"
+            ],
+            "examples": [
+              "She wore her hair in a sleek low bun for the interview.",
+              "The new car has a sleek, minimal dashboard."
+            ],
+            "historicalEvolution": "A variant of 'slick,' from Middle English slike 'smooth, glossy,' recorded from the late 16th century. It first described smooth hair, fur, and skin, and in the 20th century came to describe well-groomed people and streamlined machines."
+          },
+          {
+            "term": "sleek ponytail",
+            "chinese": "光洁的马尾",
+            "ipa": "/ˈslik ˈpoʊniˌteɪl/",
+            "originalMeaning": "A ponytail with the hair brushed or ironed flat and shiny, with no flyaways; a polished, often high-fashion style.",
+            "synonyms": [
+              "slicked-back ponytail",
+              "smooth ponytail"
+            ],
+            "antonyms": [
+              "messy ponytail"
+            ],
+            "examples": [
+              "For the gala she went with a sleek ponytail and gold hoops.",
+              "A sleek ponytail takes a flat iron and a little gel to keep flyaways down."
+            ],
+            "historicalEvolution": "'Ponytail' dates from the 1950s in American English; 'sleek ponytail' became a stock beauty-industry phrase in the 2000s and 2010s through red-carpet styling."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "slik",
-          "fastIpa": "slik",
-          "notes": "只有一个音节，长音 /i/ 要拉满，别读成短音的『斯力克』。"
+          "slowIpa": "/slik/",
+          "fastIpa": "/slik/",
+          "carefulSpeakerGuide": "SLEEK: one syllable with a long ee, held a little, then a crisp k. Start with a clean s-l blend and don't insert a vowel between them ('suh-leek').",
+          "fastSpeechFeatures": [
+            "Before a consonant, as in 'sleek ponytail,' the final k is usually unreleased.",
+            "The l is a clear, light l because a vowel follows it."
+          ],
+          "intonationAndChunking": "In 'a SLEEK PONYtail' both words are stressed, with the main fall on 'PO-'; in 'Her hair looked SLEEK' the fall lands on 'SLEEK'.",
+          "keyDifference": "Keep the vowel long and tense: 'sleek' /slik/, not short 'slick' /slɪk/, which is a different word."
         },
-        "usageNotes": "海报 gloss 作『光滑的』，夸人语境下本卡订正为『光亮顺滑的』：sleek 夸的是打理出来的顺滑光泽，单说人长相时不用它，要接 hair/look 这类词。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sleek",
+              "explanation": "Used before a noun and after linking verbs: 'sleek hair,' 'Her hair looked sleek.' Comparative 'sleeker,' superlative 'sleekest.' Also a verb, 'sleek your hair back,' though 'slick back' is more common. Noun 'sleekness'; adverb 'sleekly.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close side profile of a young woman with glossy dark hair pulled into a smooth high ponytail, window light gleaming along its surface, in a bright minimalist salon as a stylist steps back; shallow depth of field. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/slik/"
       }
     },
     {
       "id": "03",
       "word": "beautiful",
       "chinese": "美丽的",
-      "ipa": "ˈbjutəfəl",
+      "ipa": "/ˈbjuɾəfəl/",
       "image": "vocab/complimenting-looks/03.webp",
       "analysis": {
-        "sense": "Pleasing the senses or the mind; the standard, all-purpose word for great beauty.",
-        "definition": "The most common word for beauty in English, used for people, places, things, and even abstract ideas like music or a moment.",
-        "examples": [
-          "You look beautiful in that dress.",
-          "We spent a beautiful afternoon by the lake."
-        ],
-        "forms": [
-          "beautifully"
-        ],
-        "wordFamily": [
-          {
-            "word": "beauty",
-            "pos": "noun",
-            "chinese": "美；美人"
-          },
-          {
-            "word": "beautify",
-            "pos": "verb",
-            "chinese": "美化"
-          }
-        ],
-        "synonyms": [
-          "lovely",
-          "gorgeous",
-          "pretty"
-        ],
-        "antonyms": [
-          "ugly",
-          "hideous",
-          "plain"
-        ],
-        "confusables": [
-          "beauty (noun)",
-          "beauteous"
-        ],
-        "history": "源自古法语 bel（美的）加后缀演变而来，beauty 在 13 世纪进入英语，beautiful 随后派生；它取代了古英语的 fair，成为英语里最核心的『美』的词。",
-        "mnemonic": "beautiful = beauty（美）加 -ful（充满）：满身都是美，就是 beautiful——词根和名词 beauty 一起记最牢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Beautiful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最万能的夸美词，口语书面都自然；语气真诚直接，是美国人夸人外貌时的默认词之一。"
-        },
+        "translation": "美丽的；漂亮的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，是两地共同的核心词汇，没有任何地域标记。",
+          "explanation": "Yes — 'beautiful' is the standard strong compliment in American English for people, places, and things.",
           "evidence": [
-            "美国人夸人外貌的默认说法 You look beautiful",
-            "婚礼、毕业照等场合的标准赞美词"
+            "It is stronger than 'pretty' and less slangy than 'hot'; it suits a partner, a bride, a baby, or a view.",
+            "'You look beautiful' is the default compliment at weddings, proms, and formal events.",
+            "For adult men Americans more often say 'handsome' or 'good-looking'; 'beautiful' for a man sounds tender or poetic."
           ]
         },
+        "terms": [
+          {
+            "term": "beautiful",
+            "chinese": "美丽的；漂亮的",
+            "ipa": "/ˈbjutəfəl/",
+            "originalMeaning": "Very pleasing to look at, hear, or think about; as a compliment on looks, strongly attractive in a way that seems complete and harmonious.",
+            "synonyms": [
+              "gorgeous",
+              "lovely",
+              "stunning",
+              "attractive"
+            ],
+            "antonyms": [
+              "ugly",
+              "unattractive",
+              "plain"
+            ],
+            "examples": [
+              "You look beautiful in that green dress.",
+              "We drove up the coast on a beautiful fall afternoon."
+            ],
+            "historicalEvolution": "Formed in English in the 1520s from 'beauty' plus '-ful'; 'beauty' came through Anglo-French beute from Latin bellus 'pretty, fine.' It gradually replaced older 'beauteous' and 'fair' as the everyday word."
+          },
+          {
+            "term": "beautiful inside and out",
+            "chinese": "内外兼美",
+            "ipa": "/ˈbjutəfəl ɪnˌsaɪd ən ˈaʊt/",
+            "originalMeaning": "Attractive in looks and also kind and good in character; a warm, common compliment.",
+            "synonyms": [
+              "lovely inside and out",
+              "a beautiful soul"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandmother was beautiful inside and out, and everyone at her funeral said so.",
+              "The award went to a nurse who is truly beautiful inside and out."
+            ],
+            "historicalEvolution": "The idiom 'inside and out' meaning 'completely' is centuries old; its use with 'beautiful' to praise character as well as looks is a widespread modern American compliment."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbju tə fəl",
-          "fastIpa": "ˈbjutəfəl",
-          "notes": "重音在第一音节；开头 beau- 读 /bju/，别读成『比尤特』式的逐字音。"
+          "slowIpa": "/ˈbju.tə.fəl/",
+          "fastIpa": "/ˈbjuɾəfəl/",
+          "carefulSpeakerGuide": "BEAU-ti-ful: three syllables, stress on the first. Start with 'byoo' (b plus a y glide), make the middle a weak 'tuh,' and end on a dark l in a weak 'ful,' not 'fool.'",
+          "fastSpeechFeatures": [
+            "The t between the stressed 'BEAU' and the weak middle syllable is flapped: 'BYOO-duh-ful.'",
+            "The final '-ful' reduces to /fəl/ with a dark l; it is never a full 'full.'"
+          ],
+          "intonationAndChunking": "In 'You look BEAUtiful' the main stress and fall land on 'BEAU-'; in 'beautiful inside and OUT' the fall moves to 'OUT'.",
+          "keyDifference": "Reduce the last two syllables, BYOO-duh-ful, instead of giving all three equal weight."
         },
-        "usageNotes": "beautiful 偏『整体的美』，可以夸人、风景、音乐甚至想法；夸小巧可爱型的长相时 pretty 更贴，beautiful 的分量更重。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "beautiful",
+              "explanation": "Comparative 'more beautiful,' superlative 'most beautiful' (never 'beautifuller'). Adverb 'beautifully'; noun 'beauty'; verb 'beautify.' Spelling: one l at the end."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a sunlit bedroom, a mother adjusts her adult daughter's wedding veil as both look into a full-length mirror, the mother's face showing tearful admiration; medium shot, soft window light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈbjuɾəfəl/"
       }
     },
     {
       "id": "04",
       "word": "pretty",
       "chinese": "漂亮的",
-      "ipa": "ˈprɪti",
+      "ipa": "/ˈprɪɾi/",
       "image": "vocab/complimenting-looks/04.webp",
       "analysis": {
-        "sense": "Attractive in a delicate, pleasing way; often used for girls, women, and charming things.",
-        "definition": "A warm, friendly compliment for someone's looks, especially a fresh, delicate kind of attractiveness; also widely used for objects, colors, and scenes.",
-        "examples": [
-          "She wore a pretty blue dress to the party.",
-          "That's a pretty little town in the mountains."
-        ],
-        "forms": [
-          "prettier",
-          "prettiest",
-          "prettily"
-        ],
-        "wordFamily": [
-          {
-            "word": "prettiness",
-            "pos": "noun",
-            "chinese": "漂亮；秀丽"
-          }
-        ],
-        "synonyms": [
-          "lovely",
-          "cute",
-          "beautiful"
-        ],
-        "antonyms": [
-          "ugly",
-          "plain",
-          "unattractive"
-        ],
-        "confusables": [
-          "pretty (adverb, 'quite')"
-        ],
-        "history": "源自古英语 prættig（狡猾的），词义一路漂移：狡猾→精巧→小巧可爱→漂亮；副词义 pretty（相当）是后起的另一条线，别和形容词义混淆。",
-        "mnemonic": "pretty 的画面是『小巧精致』：不像 beautiful 那么隆重，像小镇、小裙子那样小而美，就是 pretty。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Pretty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，夸女性和小物件时最自然；注意 pretty 作副词时是『相当』（pretty good），不是『漂亮』。"
-        },
+        "translation": "漂亮的；好看的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；副词 pretty 表示『相当』在美国口语里尤其高频。",
+          "explanation": "Yes — 'pretty' is the everyday American word for attractive in a pleasant, delicate way, especially for girls, women, and charming things.",
           "evidence": [
-            "美国口语里 pretty 作为程度副词极常见，如 pretty sure",
-            "夸女孩长相时 pretty 是最日常的词之一"
+            "It is milder than 'beautiful' or 'gorgeous'; 'She's pretty' praises looks without sounding intense.",
+            "Rarely used for adult men; calling a man 'pretty' usually implies he looks delicate or feminine.",
+            "Very frequent in speech, which also uses 'pretty' as an adverb meaning 'fairly' ('pretty good'), a separate sense."
           ]
         },
+        "terms": [
+          {
+            "term": "pretty",
+            "chinese": "漂亮的；秀气的",
+            "ipa": "/ˈprɪti/",
+            "originalMeaning": "Attractive in a delicate, pleasing, or charming way rather than in a striking or grand way; used mainly for women, children, and objects.",
+            "synonyms": [
+              "lovely",
+              "cute",
+              "attractive",
+              "good-looking"
+            ],
+            "antonyms": [
+              "plain",
+              "homely",
+              "ugly"
+            ],
+            "examples": [
+              "Her sister is really pretty, with freckles and big gray eyes.",
+              "We found a pretty little cafe with flower boxes in the windows."
+            ],
+            "historicalEvolution": "From Old English prættig 'crafty, cunning,' from præt 'trick.' The meaning moved through 'clever, skillful' and 'fine, pleasing' to 'attractive in a delicate way' by the 15th century."
+          },
+          {
+            "term": "pretty face",
+            "chinese": "漂亮脸蛋",
+            "ipa": "/ˈprɪti ˈfeɪs/",
+            "originalMeaning": "An attractive face; also used dismissively in 'just a pretty face' for someone valued only for looks.",
+            "synonyms": [
+              "good looks",
+              "lovely face"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She's tired of being treated like just a pretty face.",
+              "Don't let his pretty face fool you; he's a tough negotiator."
+            ],
+            "historicalEvolution": "The phrase is centuries old; the defensive 'not just a pretty face,' meaning someone also has brains or skill, became a common catchphrase in the 20th century."
+          },
+          {
+            "term": "pretty as a picture",
+            "chinese": "美如画",
+            "ipa": "/ˈprɪti æz ə ˈpɪktʃɚ/",
+            "originalMeaning": "Very pretty and charming, especially of a child, a woman, or a scene; a homey, somewhat old-fashioned simile.",
+            "synonyms": [
+              "picture-perfect",
+              "lovely"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Your daughter looked pretty as a picture in her Easter dress.",
+              "The town square was pretty as a picture after the first snow."
+            ],
+            "historicalEvolution": "A traditional simile recorded since the 19th century, comparing a person or place to a painting; it now sounds warm and folksy."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɪ ti",
-          "fastIpa": "ˈprɪti",
-          "notes": "重音在第一音节；美式口语里中间的 tt 常读成闪音，听感接近『普瑞迪』。"
+          "slowIpa": "/ˈprɪ.ti/",
+          "fastIpa": "/ˈprɪɾi/",
+          "carefulSpeakerGuide": "PRET-ty: two syllables, stress on the first. The vowel is the short i of 'sit,' not the e of 'pet,' even though it is spelled with e. Round the lips slightly for the r.",
+          "fastSpeechFeatures": [
+            "The tt between vowels is flapped: 'PRID-dy' /ˈprɪɾi/.",
+            "The final y is a short, light /i/."
+          ],
+          "intonationAndChunking": "In 'She's REALly PRETty' the main fall lands on 'PRET-'; in 'pretty as a PICture' the main stress moves to 'PIC-'.",
+          "keyDifference": "Say the first vowel as in 'sit' (/ɪ/), not as in 'pet': 'PRIT-ee,' not 'PRET-ee.'"
         },
-        "usageNotes": "对成年男性一般不用 pretty 夸长相（会偏向『秀气』）；夸男士用 handsome。pretty 还可作副词：pretty much 是『差不多』，别望文生义。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "pretty",
+              "explanation": "Comparative 'prettier,' superlative 'prettiest' (y changes to i). Noun 'prettiness'; adverb 'prettily.' Keep it apart from the adverb 'pretty' meaning 'fairly' ('pretty good'), which modifies another adjective."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a smiling teenage girl with freckles and a crown of daisies browsing a summer farmers' market stall of fresh flowers; medium shot, soft late-morning sun, blurred shoppers behind her. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈprɪɾi/"
       }
     },
     {
       "analysis": {
+        "translation": "非常漂亮的；极美的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'gorgeous' is one of the most common strong compliments in American speech, used for people of any gender, outfits, scenery, and weather.",
           "evidence": [
-            "美国日常口语夸天气的高频说法，如 a gorgeous day",
-            "时尚与生活语境里夸外貌的常用词"
-          ],
-          "explanation": "美英通用；美国人夸天气时说 a gorgeous day 非常典型。",
-          "status": "shared"
+            "'You look gorgeous' is stronger and more enthusiastic than 'You look pretty.'",
+            "Unlike 'beautiful,' it is freely used for men too: 'He's gorgeous.'",
+            "It is everyday for weather and views as well: 'It's gorgeous out today.'",
+            "The intensified 'drop-dead gorgeous' is informal and very common in American speech."
+          ]
         },
-        "antonyms": [
-          "ugly",
-          "hideous",
-          "plain"
+        "terms": [
+          {
+            "term": "gorgeous",
+            "chinese": "非常漂亮的；极其好看的",
+            "ipa": "/ˈɡɔrdʒəs/",
+            "originalMeaning": "Extremely attractive or beautiful, often in a rich, striking way; in speech also very pleasant, as in gorgeous weather.",
+            "synonyms": [
+              "stunning",
+              "beautiful",
+              "striking",
+              "ravishing"
+            ],
+            "antonyms": [
+              "hideous",
+              "ugly",
+              "unattractive"
+            ],
+            "examples": [
+              "Your wedding photos are gorgeous; who was your photographer?",
+              "It's a gorgeous day, so let's eat outside."
+            ],
+            "historicalEvolution": "From Old French gorgias 'elegant, fashionable,' perhaps from gorge 'throat,' via a showy neck ornament. English borrowed it in the 15th century meaning 'splendid, richly colored'; the casual sense 'very beautiful, very pleasant' grew in the 19th and 20th centuries."
+          },
+          {
+            "term": "drop-dead gorgeous",
+            "chinese": "美得惊人",
+            "ipa": "/ˌdrɑpˈdɛd ˈɡɔrdʒəs/",
+            "originalMeaning": "Strikingly, almost shockingly attractive; informal and emphatic, used mostly for people.",
+            "synonyms": [
+              "stunning",
+              "jaw-dropping",
+              "a knockout"
+            ],
+            "antonyms": [
+              "plain"
+            ],
+            "examples": [
+              "The new lead on the show is drop-dead gorgeous, and she can actually act.",
+              "He showed up to the reunion looking drop-dead gorgeous."
+            ],
+            "historicalEvolution": "'Drop-dead' as an intensifier, as if beauty could make someone fall over from shock, arose in mid-20th-century American slang and attached itself firmly to 'gorgeous.'"
+          }
         ],
-        "confusables": [
-          "gorge",
-          "glorious"
-        ],
-        "definition": "Extremely beautiful or pleasant; commonly used for appearance, scenery, colors, and weather.",
-        "examples": [
-          "It's a gorgeous day — let's eat outside.",
-          "She wore a gorgeous blue dress to the gala."
-        ],
-        "forms": [
-          "gorgeously"
-        ],
-        "history": "源自古法语 gorgias（华丽的、时髦的），可能与 gorge（喉咙；华丽的衣领装饰）有关；16 世纪进入英语，词义从『穿戴华丽』扩展为泛指『极美』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Gorgeous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "gorgeous 的画面感是『盛装』：像穿上最华丽的礼服出场一样美——华丽本身就是记忆点。",
         "pronunciation": {
-          "fastIpa": "ˈɡɔrdʒəs",
-          "notes": "美式读法带 r 音 /ɡɔr-/；-geous 读 /dʒəs/，别逐字硬读。",
-          "slowIpa": "ˈɡɔr dʒəs"
+          "slowIpa": "/ˈɡɔr.dʒəs/",
+          "fastIpa": "/ˈɡɔrdʒəs/",
+          "carefulSpeakerGuide": "GOR-geous: two syllables, stress on the first. 'Gor' rhymes with 'door' with a full American r; then the j sound /dʒ/ and a weak 'us.' The spelling 'eou' is only /ə/.",
+          "fastSpeechFeatures": [
+            "The r colors the first vowel fully: /ɔr/, not 'gaw.'",
+            "The second syllable shrinks to a quick /dʒəs/."
+          ],
+          "intonationAndChunking": "In 'You look GORgeous' the fall is on 'GOR-'; in 'drop-dead GORgeous' the strongest peak is still 'GOR-', after a firm 'DEAD'.",
+          "keyDifference": "Pronounce the r and the j clearly: 'GOR-juss,' not 'GAW-gee-us.'"
         },
-        "register": {
-          "explanation": "日常口语高频词，夸天气、外貌、景色都自然；语气比 beautiful 更热烈。",
-          "level": "日常口语"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "gorgeous",
+              "explanation": "Used before nouns and after 'look,' 'be,' and 'feel.' Comparative 'more gorgeous' is fine, but because the word is already strong, Americans intensify it with 'absolutely' or 'just' rather than 'very.' Adverb 'gorgeously.'"
+            }
+          ]
         },
-        "sense": "Very beautiful and attractive, often in a rich, striking way — used for people, places, weather, and things.",
-        "synonyms": [
-          "stunning",
-          "beautiful",
-          "lovely"
-        ],
-        "usageNotes": "gorgeous 可以夸男性也可以夸女性（多指整体造型与气质）；美国口语里夸天气、景色时它的出现频率甚至高于 beautiful。",
-        "wordFamily": []
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a tailored navy suit stepping out of a brownstone at golden hour while his partner on the sidewalk turns with a delighted, impressed smile; medium-wide shot, warm low sunlight. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈɡɔrdʒəs/"
       },
       "chinese": "华丽的",
       "id": "05",
       "image": "vocab/complimenting-looks/05.webp",
-      "ipa": "ˈɡɔrdʒəs",
+      "ipa": "/ˈɡɔrdʒəs/",
       "word": "gorgeous"
     },
     {
       "analysis": {
+        "translation": "惊艳的；极其漂亮的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — 'stunning' is a common strong compliment in American English for a person's look, an outfit, or a view.",
           "evidence": [
-            "美国旅游与摄影语境里夸景色的高频词，如 a stunning view",
-            "红毯与时尚报道中夸造型的常用词"
-          ],
-          "explanation": "美英通用，是美国人夸景色和外貌时的常用升级词。",
-          "status": "shared"
+            "Red-carpet and wedding coverage use it constantly: 'She looked stunning in red.'",
+            "It implies the beauty hits you immediately, a step above 'beautiful' in intensity.",
+            "It also describes shocking results ('a stunning upset'), a separate sense that context makes clear."
+          ]
         },
-        "antonyms": [
-          "plain",
-          "unimpressive",
-          "ordinary"
-        ],
-        "confusables": [
-          "stunned",
-          "stunting"
-        ],
-        "definition": "So beautiful, impressive, or surprising that it has a powerful effect on you; often used for views, looks, and results.",
-        "examples": [
-          "The bride looked stunning in her dress.",
-          "We watched a stunning sunset over the Pacific."
-        ],
-        "forms": [
-          "stunningly"
-        ],
-        "history": "源自动词 stun（击晕、震住，来自古法语 estoner，再上溯拉丁语 ex + tonare『雷击』）；stunning 字面是『美到把人震住』，19 世纪起固定为赞美词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Stunning' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "stun 是『震晕』：stunning 就是美到把人当场震住——先想雷击般的冲击感，再记这个词。",
-        "pronunciation": {
-          "fastIpa": "ˈstʌnɪŋ",
-          "notes": "重音在第一音节；u 读短音 /ʌ/，整体接近『斯达宁』的连读。",
-          "slowIpa": "ˈstʌ nɪŋ"
-        },
-        "register": {
-          "explanation": "日常口语常用，尤其夸外貌、景色、照片时；语气比 beautiful 更强、更有冲击力。",
-          "level": "日常口语"
-        },
-        "sense": "Extremely impressive or beautiful, in a way that momentarily stops you in your tracks.",
-        "synonyms": [
-          "breathtaking",
-          "gorgeous",
-          "striking"
-        ],
-        "usageNotes": "stunning 多用于外貌、景色、效果这类『视觉冲击』对象；夸人能力时用 brilliant/outstanding 更贴切。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "使震惊；使目瞪口呆",
-            "pos": "verb",
-            "word": "stun"
+            "term": "stunning",
+            "chinese": "惊艳的；令人惊叹的",
+            "ipa": "/ˈstʌnɪŋ/",
+            "originalMeaning": "So strikingly beautiful or impressive that it seems to stop you for a moment; literally, causing someone to be dazed or stunned.",
+            "synonyms": [
+              "striking",
+              "breathtaking",
+              "gorgeous",
+              "dazzling"
+            ],
+            "antonyms": [
+              "plain",
+              "drab",
+              "unremarkable"
+            ],
+            "examples": [
+              "You look stunning; is that dress new?",
+              "The hotel room had a stunning view of the bay."
+            ],
+            "historicalEvolution": "From the verb 'stun,' Middle English stonen, from Old French estoner 'to daze, astonish,' related to 'astonish.' The participle came to mean 'extremely attractive' in the 19th century, and the casual compliment spread in the 20th."
           },
           {
-            "chinese": "目瞪口呆的",
-            "pos": "adjective",
-            "word": "stunned"
+            "term": "absolutely stunning",
+            "chinese": "美极了；美得惊人",
+            "ipa": "/ˌæbsəˈlutli ˈstʌnɪŋ/",
+            "originalMeaning": "A very common emphatic compliment meaning extremely beautiful or striking.",
+            "synonyms": [
+              "breathtaking",
+              "jaw-dropping"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bride looked absolutely stunning as she came down the aisle.",
+              "The sunset over the canyon was absolutely stunning."
+            ],
+            "historicalEvolution": "'Absolutely' as an intensifier for extreme adjectives became common in the 20th century; 'absolutely stunning' is now one of the most frequent compliment phrases in American event and fashion talk."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈstʌ.nɪŋ/",
+          "fastIpa": "/ˈstʌnɪŋ/",
+          "carefulSpeakerGuide": "STUN-ning: two syllables, stress on the first. The vowel is the short u of 'cup,' and the ending is a true /ŋ/ with no hard g.",
+          "fastSpeechFeatures": [
+            "The t after s has no puff of air: the 'st' cluster is unaspirated.",
+            "In relaxed speech the ending can become /ɪn/, 'stunnin'.'"
+          ],
+          "intonationAndChunking": "In 'You look STUNning' the main fall is on 'STUN-'; in 'absoLUTEly STUNning' the voice climbs on '-LUTE-' and falls on 'STUN-'.",
+          "keyDifference": "End with a soft /ŋ/ and no added g or vowel: 'STUN-ning,' not 'STUN-ning-guh.'"
+        },
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "stunning",
+              "explanation": "A present-participle adjective from 'stun.' Used before nouns and after 'look' or 'be.' Usually intensified with 'absolutely' or 'truly' rather than 'very.' Adverb 'stunningly' ('stunningly beautiful'). Contrast 'stunned,' which describes the shocked person."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a deep red evening gown pausing at the top of a grand hotel staircase while guests below look up with surprised admiration; wide shot from the foot of the stairs, warm chandelier light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈstʌnɪŋ/"
       },
       "chinese": "惊艳的",
       "id": "06",
       "image": "vocab/complimenting-looks/06.webp",
-      "ipa": "ˈstʌnɪŋ",
+      "ipa": "/ˈstʌnɪŋ/",
       "word": "stunning"
     },
     {
       "id": "07",
       "word": "attractive",
       "chinese": "有吸引力的",
-      "ipa": "əˈtræktɪv",
+      "ipa": "/əˈtræktɪv/",
       "image": "vocab/complimenting-looks/07.webp",
       "analysis": {
-        "sense": "Having qualities that draw interest or admiration; good-looking in a general, balanced way.",
-        "definition": "A polite, all-round compliment for someone's appearance or qualities; it says someone is pleasant to look at or be around without sounding overly intense.",
-        "examples": [
-          "He's an attractive guy with a great sense of humor.",
-          "She finds the city attractive because of its energy."
-        ],
-        "forms": [
-          "attractively"
-        ],
-        "wordFamily": [
-          {
-            "word": "attract",
-            "pos": "verb",
-            "chinese": "吸引"
-          },
-          {
-            "word": "attraction",
-            "pos": "noun",
-            "chinese": "吸引力；景点"
-          }
-        ],
-        "synonyms": [
-          "appealing",
-          "good-looking",
-          "charming"
-        ],
-        "antonyms": [
-          "unattractive",
-          "repulsive",
-          "plain"
-        ],
-        "confusables": [
-          "attract (verb)",
-          "distractive"
-        ],
-        "history": "源自拉丁语 attrahere（拉向自己），由 ad-（向）加 trahere（拉）构成；attractive 字面就是『能把人拉过来』，和 magnetic 是同一个隐喻家族。",
-        "mnemonic": "attract 是『往自己这边拉』：attractive 的人身上像有根绳子，把别人的注意力轻轻拉过去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Attractive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气稳重得体，口语、职场、相亲资料里都合适；是夸人外貌时最『安全』的词之一，不会显得轻浮。"
-        },
+        "translation": "有吸引力的；好看的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是两地评价外貌与吸引力的标准词。",
+          "explanation": "Yes — 'attractive' is the standard neutral, polite American word for good-looking, used equally for men and women.",
           "evidence": [
-            "美国相亲软件资料里 attractive 是高频自述词",
-            "职场语境夸人形象得体时常用 attractive"
+            "It is safer and more measured than 'hot' or 'gorgeous,' so it suits workplaces, surveys, and descriptions.",
+            "'I find him attractive' is the usual way to state personal attraction.",
+            "It is also common outside looks: 'an attractive salary,' 'an attractive offer.'"
           ]
         },
+        "terms": [
+          {
+            "term": "attractive",
+            "chinese": "有吸引力的；好看的",
+            "ipa": "/əˈtræktɪv/",
+            "originalMeaning": "Pleasing to look at, especially in a way that causes romantic or physical interest; more generally, having qualities that make someone or something appealing.",
+            "synonyms": [
+              "good-looking",
+              "appealing",
+              "handsome",
+              "pretty"
+            ],
+            "antonyms": [
+              "unattractive",
+              "unappealing",
+              "homely"
+            ],
+            "examples": [
+              "He's attractive, but it was his sense of humor that won me over.",
+              "The job came with an attractive benefits package."
+            ],
+            "historicalEvolution": "From Latin attractus, past participle of attrahere 'to draw toward' (ad- 'to' + trahere 'to draw'). It entered English in the 15th century for physical pulling power, as of a magnet; the sense 'pleasing, alluring' followed in the 16th century."
+          },
+          {
+            "term": "physically attractive",
+            "chinese": "外表好看的",
+            "ipa": "/ˈfɪzɪkli əˈtræktɪv/",
+            "originalMeaning": "Good-looking in face and body, as distinct from appealing in personality; common in neutral or research writing.",
+            "synonyms": [
+              "good-looking",
+              "easy on the eyes"
+            ],
+            "antonyms": [
+              "plain"
+            ],
+            "examples": [
+              "Studies suggest physically attractive job candidates are often judged as more competent.",
+              "She didn't find him physically attractive at first, but that changed."
+            ],
+            "historicalEvolution": "A transparent modern combination: the adverb 'physically' narrows 'attractive' to bodily appearance. It is especially common in psychology and survey language."
+          },
+          {
+            "term": "find someone attractive",
+            "chinese": "觉得某人有吸引力",
+            "ipa": "/ˈfaɪnd ˌsʌmwʌn əˈtræktɪv/",
+            "originalMeaning": "To feel drawn to someone because of their looks or personality; the normal, polite way to state attraction.",
+            "synonyms": [
+              "be attracted to someone",
+              "have a thing for someone"
+            ],
+            "antonyms": [
+              "find someone unattractive"
+            ],
+            "examples": [
+              "I've always found confident people attractive.",
+              "Do you think she finds me attractive, or is she just being friendly?"
+            ],
+            "historicalEvolution": "The pattern 'find + object + adjective,' meaning 'perceive as,' is old in English; with 'attractive' it became the standard, polite way to talk about attraction."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈtræk tɪv",
-          "fastIpa": "əˈtræktɪv",
-          "notes": "重音在第二音节；a 读 /æ/，大口张开，别读成 /ə/。"
+          "slowIpa": "/ə.ˈtræk.tɪv/",
+          "fastIpa": "/əˈtræktɪv/",
+          "carefulSpeakerGuide": "a-TRAC-tive: three syllables, stress on the second. Begin with a weak schwa, use the wide a of 'cat' in 'TRAC,' and end with a voiced v, not f.",
+          "fastSpeechFeatures": [
+            "The first syllable is a weak /ə/ that almost disappears.",
+            "The k is unreleased before the t: 'tra(k)-tiv.'",
+            "The final v keeps a light buzz of voicing."
+          ],
+          "intonationAndChunking": "In 'She's very atTRACtive' the main fall is on 'TRAC-'; in 'I find him atTRACtive' it lands on 'TRAC-' as well.",
+          "keyDifference": "Keep the first syllable weak and the final v voiced: uh-TRAK-tiv."
         },
-        "usageNotes": "attractive 是『安全牌』夸法：分量适中、男女皆可；它也能夸事物（an attractive offer 是『诱人的报价』），靠语境分义。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "attractive",
+              "explanation": "Comparative 'more attractive.' Common pattern 'find + object + attractive.' Verb 'attract'; noun 'attraction'; for romance say 'be attracted to someone,' not 'attracted by.' Opposite 'unattractive.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man and a woman on a first date at a cozy candlelit bistro table, she smiles shyly while he laughs, mutual interest clear in their eye contact; medium shot, warm evening light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/əˈtræktɪv/"
       }
     },
     {
       "id": "08",
       "word": "lovely",
       "chinese": "可爱的",
-      "ipa": "ˈlʌvli",
+      "ipa": "/ˈlʌvli/",
       "image": "vocab/complimenting-looks/08.webp",
       "analysis": {
-        "sense": "Beautiful and pleasant in a warm, gentle way; also used as a warm word for a delightful person or experience.",
-        "definition": "A warm compliment for looks, people, and experiences; it feels softer and more affectionate than beautiful, and Americans use it for faces, smiles, and personalities.",
-        "examples": [
-          "She has a lovely smile that lights up the room.",
-          "You look lovely tonight."
-        ],
-        "forms": [
-          "lovelier",
-          "loveliest",
-          "loveliness"
-        ],
-        "wordFamily": [
-          {
-            "word": "love",
-            "pos": "noun",
-            "chinese": "爱"
-          },
-          {
-            "word": "loveliness",
-            "pos": "noun",
-            "chinese": "可爱；美丽"
-          }
-        ],
-        "synonyms": [
-          "beautiful",
-          "pretty",
-          "delightful"
-        ],
-        "antonyms": [
-          "horrible",
-          "ugly",
-          "unpleasant"
-        ],
-        "confusables": [
-          "lovely (noun, dated 'beauty')"
-        ],
-        "history": "由 love 加后缀 -ly 构成，古英语 luflic 本义是『值得爱的』；词义从『可爱』扩展到泛指一切『美好的』，是带温度感的赞美词。",
-        "mnemonic": "lovely 里就藏着 love：值得被爱、看着就心生喜欢的样子，就是 lovely——先想『惹人爱』再记词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Lovely' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，语气温暖亲切；夸女性外貌、笑容和性格时尤其自然，带一点亲昵感。"
-        },
+        "translation": "可爱的；美好的；漂亮的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；英国人用 lovely 泛指『好』的频率更高，但夸人外貌的用法在美国同样日常自然。",
+          "explanation": "Yes — Americans say 'lovely,' especially in warm or slightly polished speech, but it is far more frequent and casual in British English.",
           "evidence": [
-            "美国人夸笑容常说 a lovely smile",
-            "You look lovely 是晚宴等场合的标准赞美"
+            "In the US it sounds warm and gentle: 'You look lovely,' 'What a lovely home.'",
+            "British speakers use 'lovely' as an all-purpose 'great' or 'thanks' ('Lovely, cheers'); Americans would say 'great' or 'perfect' there.",
+            "For looks it is softer than 'beautiful' and especially common among older speakers."
           ]
         },
+        "terms": [
+          {
+            "term": "lovely",
+            "chinese": "可爱的；漂亮的；美好的",
+            "ipa": "/ˈlʌvli/",
+            "originalMeaning": "Beautiful or attractive in a gentle, pleasing way; also very pleasant or kind. As a compliment on looks, warmer and softer than 'beautiful.'",
+            "synonyms": [
+              "beautiful",
+              "pretty",
+              "charming",
+              "delightful"
+            ],
+            "antonyms": [
+              "ugly",
+              "unpleasant",
+              "awful"
+            ],
+            "examples": [
+              "You look lovely tonight; that color really suits you.",
+              "Thanks for having us over; it was a lovely evening."
+            ],
+            "historicalEvolution": "From Old English luflic 'loving, amiable,' from lufu 'love' plus -lic '-ly.' Its meaning shifted from 'loving' to 'worthy of love' and then 'beautiful, delightful' in Middle English."
+          },
+          {
+            "term": "look lovely",
+            "chinese": "看起来很美",
+            "ipa": "/ˈlʊk ˈlʌvli/",
+            "originalMeaning": "To appear beautiful or attractive; a kind, gentle compliment, often about an outfit or someone dressed up.",
+            "synonyms": [
+              "look beautiful",
+              "look pretty"
+            ],
+            "antonyms": [
+              "look awful"
+            ],
+            "examples": [
+              "Your mom looked lovely at the graduation.",
+              "The garden looks lovely this time of year."
+            ],
+            "historicalEvolution": "'Look' as a linking verb with an adjective has been standard since Middle English; 'look lovely' is a warm, polite compliment common at family events."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlʌv li",
-          "fastIpa": "ˈlʌvli",
-          "notes": "重音在第一音节；u 读短音 /ʌ/，别读成长音。"
+          "slowIpa": "/ˈlʌv.li/",
+          "fastIpa": "/ˈlʌvli/",
+          "carefulSpeakerGuide": "LOVE-ly: two syllables, stress on the first. The vowel is the u of 'cup' (/ʌ/), the v is voiced with the upper teeth on the lower lip, and the l starts the second syllable.",
+          "fastSpeechFeatures": [
+            "The v links straight into the l with no vowel between: 'LUV-lee,' not 'luv-uh-lee.'",
+            "The final y is a short /i/."
+          ],
+          "intonationAndChunking": "In 'You look LOVEly' the main fall lands on 'LOVE-'; in 'What a LOVEly HOME' the final fall is on 'HOME'.",
+          "keyDifference": "Make a real v with teeth on the lip; a w-like 'luw-ly' is the most common error."
         },
-        "usageNotes": "lovely 的温度比 beautiful 高、强度比 gorgeous 低；对刚认识的人夸 You look lovely 很得体。注意它在英国口语里还能泛指『太好了』，在美国主要还是『美好的、可爱的』。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "lovely",
+              "explanation": "Despite the '-ly' ending it is an adjective, not an adverb: 'She sings lovely' is wrong; say 'She sings beautifully.' Comparative 'lovelier,' superlative 'loveliest.' Noun 'loveliness.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a backyard garden party, an elderly woman in a pale blue dress and pearl earrings smiles as a friend touches her arm and admires her outfit; medium shot among rose bushes, soft afternoon light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈlʌvli/"
       }
     },
     {
       "id": "09",
       "word": "radiant",
       "chinese": "容光焕发的",
-      "ipa": "ˈreɪdiənt",
+      "ipa": "/ˈreɪdjənt/",
       "image": "vocab/complimenting-looks/09.webp",
       "analysis": {
-        "sense": "Glowing with health, happiness, or beauty, as if shining from within.",
-        "definition": "Used for a face, smile, or whole presence that seems to glow, usually because the person looks happy, healthy, and confident.",
-        "examples": [
-          "The bride looked radiant on her wedding day.",
-          "She gave us a radiant smile."
-        ],
-        "forms": [
-          "radiantly"
-        ],
-        "wordFamily": [
-          {
-            "word": "radiance",
-            "pos": "noun",
-            "chinese": "光辉；容光"
-          },
-          {
-            "word": "radiate",
-            "pos": "verb",
-            "chinese": "散发；辐射"
-          }
-        ],
-        "synonyms": [
-          "glowing",
-          "beaming",
-          "luminous"
-        ],
-        "antonyms": [
-          "dull",
-          "pale",
-          "drawn"
-        ],
-        "confusables": [
-          "radiation",
-          "radio"
-        ],
-        "history": "源自拉丁语 radiare（放射光线），来自 radius（光线、轮辐）；radiant 字面是『向外放光』，夸人时是说人由内而外地发亮。",
-        "mnemonic": "radiant 的画面是『自带光源』：人站在那里像在发光——先想新娘进场时全场看过去的那一幕。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Radiant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气明亮正面，口语和描写性文字都常用；夸孕妇、新娘、康复者时尤其贴切，因为它夸的是气色与状态。"
-        },
+        "translation": "容光焕发的；光彩照人的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国婚礼与健康语境里 radiant 是夸气色的标准词。",
+          "explanation": "Yes — Americans use 'radiant' for someone glowing with happiness or health, especially a bride or an expectant mother.",
           "evidence": [
-            "美国婚礼报道常用 a radiant bride",
-            "夸人气色好时说 You look radiant 很地道"
+            "Stock phrases: 'a radiant bride,' 'a radiant smile,' 'radiant skin.'",
+            "Skincare marketing uses it constantly for a healthy glow.",
+            "It praises a look of joy and health rather than particular features, and is slightly elevated in register."
           ]
         },
+        "terms": [
+          {
+            "term": "radiant",
+            "chinese": "容光焕发的；光彩照人的",
+            "ipa": "/ˈreɪdiənt/",
+            "originalMeaning": "Visibly glowing with happiness, love, or good health, so that the face seems to shine. Literally, sending out rays of light or heat.",
+            "synonyms": [
+              "glowing",
+              "beaming",
+              "luminous",
+              "aglow"
+            ],
+            "antonyms": [
+              "wan",
+              "pale",
+              "haggard",
+              "drawn"
+            ],
+            "examples": [
+              "She looked radiant on her wedding day.",
+              "After a week at the beach, he came back tanned and radiant."
+            ],
+            "historicalEvolution": "From Latin radiant-, present participle of radiare 'to emit rays,' from radius 'ray, spoke.' In English from the 15th century for shining light; the sense of a person glowing with joy or beauty developed by the 17th century."
+          },
+          {
+            "term": "radiant smile",
+            "chinese": "灿烂的笑容",
+            "ipa": "/ˈreɪdiənt ˈsmaɪl/",
+            "originalMeaning": "A wide, warm smile that seems to light up the whole face.",
+            "synonyms": [
+              "beaming smile",
+              "dazzling smile"
+            ],
+            "antonyms": [
+              "weak smile",
+              "wan smile"
+            ],
+            "examples": [
+              "The little girl gave us a radiant smile when she saw the puppy.",
+              "Her radiant smile made the long shift worth it."
+            ],
+            "historicalEvolution": "A long-standing literary pairing that extends 'radiant' from light to facial expression; common in American writing since the 19th century."
+          },
+          {
+            "term": "radiant skin",
+            "chinese": "光泽肌肤",
+            "ipa": "/ˈreɪdiənt ˈskɪn/",
+            "originalMeaning": "Skin that looks clear, healthy, and luminous; a frequent skincare-industry phrase.",
+            "synonyms": [
+              "glowing skin",
+              "dewy skin"
+            ],
+            "antonyms": [
+              "dull skin"
+            ],
+            "examples": [
+              "This serum promises radiant skin in two weeks.",
+              "Sleep and water do more for radiant skin than any cream."
+            ],
+            "historicalEvolution": "Popularized by 20th-century cosmetics advertising, which borrowed the literary sense of 'radiant' to sell creams and foundations."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈreɪ di ənt",
-          "fastIpa": "ˈreɪdiənt",
-          "notes": "重音在第一音节；ra- 读 /reɪ/，双元音要滑开，别读成 /ræ/。"
+          "slowIpa": "/ˈreɪ.di.ənt/",
+          "fastIpa": "/ˈreɪdjənt/",
+          "carefulSpeakerGuide": "RA-di-ant: three syllables, stress on the first. 'Ra' is 'ray' with a long a; then a light 'dee' and a weak 'unt.' Keep the d clear and end on t.",
+          "fastSpeechFeatures": [
+            "In quick speech the middle syllables glide together: 'RAY-dyunt' /ˈreɪdjənt/.",
+            "The final t is often unreleased, especially before a consonant as in 'radiant smile.'"
+          ],
+          "intonationAndChunking": "In 'a RAdiant BRIDE' both words are stressed, with the main fall on 'BRIDE'; in 'She looked RAdiant' the fall lands on 'RA-'.",
+          "keyDifference": "Say 'RAY-dee-unt' with a long a, not 'RAH-dee-ant' or 'RAD-ee-ant.'"
         },
-        "usageNotes": "radiant 夸的是『由内而外的光彩』，重点在气色和状态，不在五官；它也有物理义『辐射的』（radiant heat），靠语境区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "radiant",
+              "explanation": "Common after 'look' and 'be': 'She looked radiant.' Often followed by 'with': 'radiant with joy.' Noun 'radiance' ('her radiance'); adverb 'radiantly.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bride laughing with joy as she walks out of a small white church into bright sunlight, holding her new husband's hand while guests toss petals; medium shot, glowing natural light on her face. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈreɪdjənt/"
       }
     },
     {
       "id": "10",
       "word": "elegant",
       "chinese": "优雅的",
-      "ipa": "ˈɛlɪɡənt",
+      "ipa": "/ˈɛləɡənt/",
       "image": "vocab/complimenting-looks/10.webp",
       "analysis": {
-        "sense": "Graceful and stylish in appearance or manner, with simple, refined good taste.",
-        "definition": "A compliment for someone whose look or manner is polished, tasteful, and understated rather than flashy; it praises taste as much as beauty.",
-        "examples": [
-          "She looked elegant in a simple black dress.",
-          "He has an elegant way of speaking."
-        ],
-        "forms": [
-          "elegantly"
-        ],
-        "wordFamily": [
-          {
-            "word": "elegance",
-            "pos": "noun",
-            "chinese": "优雅；高雅"
-          }
-        ],
-        "synonyms": [
-          "graceful",
-          "refined",
-          "stylish"
-        ],
-        "antonyms": [
-          "clumsy",
-          "gaudy",
-          "awkward"
-        ],
-        "confusables": [
-          "eloquent"
-        ],
-        "history": "源自拉丁语 elegans（讲究的、精选的），与 eligere（挑选）同源；本义是『会挑、挑得好』，引申为品味出众的优雅——优雅的底子是选择力。",
-        "mnemonic": "elegant 的核心是『会挑』：不堆砌、只留最对的几样——记住『精选感』，就抓住了优雅和浮夸的区别。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Elegant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气稳重、带品味感，正式与日常都合适；夸穿搭、举止、谈吐都自然，是很得体的赞美词。"
-        },
+        "translation": "优雅的；高雅的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是两地共同的标准赞美词。",
+          "explanation": "Yes — 'elegant' is the standard American word for a look or manner that is graceful, refined, and tasteful.",
           "evidence": [
-            "美国时尚评论里 elegant 是夸造型品味的高频词",
-            "夸人举止时说 elegant manners 很常见"
+            "Typical uses: 'an elegant black dress,' 'She always looks so elegant.'",
+            "It praises taste and restraint, not flashiness; for flashy, luxurious beauty Americans say 'glamorous.'",
+            "It also describes neat, simple solutions ('an elegant proof'), a separate sense."
           ]
         },
+        "terms": [
+          {
+            "term": "elegant",
+            "chinese": "优雅的；高雅的",
+            "ipa": "/ˈɛləɡənt/",
+            "originalMeaning": "Graceful and stylish in appearance or manner, showing refined, understated good taste.",
+            "synonyms": [
+              "graceful",
+              "refined",
+              "sophisticated",
+              "chic"
+            ],
+            "antonyms": [
+              "inelegant",
+              "clumsy",
+              "tacky",
+              "gaudy"
+            ],
+            "examples": [
+              "She looked elegant in a simple black dress and pearls.",
+              "They booked an elegant old hotel for their anniversary."
+            ],
+            "historicalEvolution": "From French élégant, from Latin elegans 'choice, fine, tasteful,' related to eligere 'to select.' English borrowed it around 1500 for refined style; the sense of a neat, simple solution came later."
+          },
+          {
+            "term": "simple yet elegant",
+            "chinese": "简约而优雅",
+            "ipa": "/ˈsɪmpəl jɛt ˈɛləɡənt/",
+            "originalMeaning": "Plain and uncluttered but still refined and stylish; a common phrase in fashion, design, and wedding planning.",
+            "synonyms": [
+              "understated",
+              "classic",
+              "minimalist"
+            ],
+            "antonyms": [
+              "gaudy",
+              "over-the-top"
+            ],
+            "examples": [
+              "She wanted a simple yet elegant wedding gown with no beading.",
+              "The restaurant is simple yet elegant, with white linen and candles."
+            ],
+            "historicalEvolution": "A modern descriptive formula in which 'yet' marks the contrast between plainness and refinement; it is pervasive in American marketing and event planning."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛ lɪ ɡənt",
-          "fastIpa": "ˈɛlɪɡənt",
-          "notes": "重音在第一音节；g 要轻轻发出来，别吞成『艾利恩特』。"
+          "slowIpa": "/ˈɛ.lə.ɡənt/",
+          "fastIpa": "/ˈɛləɡənt/",
+          "carefulSpeakerGuide": "EL-e-gant: three syllables, stress on the first. Start with the short e of 'bed,' then two weak schwas: 'EL-uh-gunt.' The g is hard, as in 'go,' never 'j.'",
+          "fastSpeechFeatures": [
+            "Both unstressed syllables reduce to schwa /ə/.",
+            "The final t is often unreleased or a glottal stop in casual speech: 'EL-uh-gun(t).'"
+          ],
+          "intonationAndChunking": "In 'She looks so ELegant' the main fall lands on 'EL-'; in 'simple yet ELegant' the final fall stays on 'EL-'.",
+          "keyDifference": "Stress only the first syllable: EL-uh-gunt, not e-LE-gant."
         },
-        "usageNotes": "elegant 夸的是品味与分寸，不是浓艳；它也能形容方案、设计（an elegant solution 是『优雅的解法』），在科技语境里是明确的褒义。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "elegant",
+              "explanation": "Comparative 'more elegant.' Noun 'elegance' ('understated elegance'); adverb 'elegantly' ('elegantly dressed'). Opposite 'inelegant.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in her fifties in a tailored black dress and a single strand of pearls sitting upright with a teacup in a quiet, high-ceilinged hotel lounge; medium shot, soft daylight through tall windows. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈɛləɡənt/"
       }
     },
     {
       "id": "11",
       "word": "charming",
       "chinese": "迷人的",
-      "ipa": "ˈtʃɑrmɪŋ",
+      "ipa": "/ˈtʃɑrmɪŋ/",
       "image": "vocab/complimenting-looks/11.webp",
       "analysis": {
-        "sense": "Pleasant and attractive in a way that delights others, through looks, manner, or personality.",
-        "definition": "A compliment that covers both appearance and personality: a charming person is easy to like, with a smile, voice, or manner that wins people over.",
-        "examples": [
-          "He's a charming speaker who keeps everyone listening.",
-          "She gave him a charming smile."
-        ],
-        "forms": [
-          "charmingly"
-        ],
-        "wordFamily": [
-          {
-            "word": "charm",
-            "pos": "noun",
-            "chinese": "魅力"
-          },
-          {
-            "word": "charm",
-            "pos": "verb",
-            "chinese": "使着迷"
-          }
-        ],
-        "synonyms": [
-          "delightful",
-          "captivating",
-          "enchanting"
-        ],
-        "antonyms": [
-          "repulsive",
-          "obnoxious",
-          "dull"
-        ],
-        "confusables": [
-          "charmed",
-          "arming"
-        ],
-        "history": "源自拉丁语 carmen（歌、咒语），charm 本义是『咒语』；charming 字面是『像施了魔法一样让人着迷』，魔力感就是它的词源底色。",
-        "mnemonic": "charm 的老本行是『咒语』：charming 的人一开口一笑，像中了咒一样让人喜欢——魔法感就是记忆点。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Charming' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，夸性格、谈吐、笑容时最自然；语气亲切，比 sexy 之类的词得体得多。"
-        },
+        "translation": "迷人的；讨人喜欢的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 是不带 r 音的英式读法，本卡按美式读法 ˈtʃɑrmɪŋ 收录。",
+          "explanation": "Yes — Americans use 'charming' for a person whose manner, smile, or personality is delightful, and for quaint places.",
           "evidence": [
-            "美国人夸人谈吐常说 a charming personality",
-            "Prince Charming 是英语文化里的固定形象"
+            "It praises personality and manner as much as looks: 'He's charming and funny.'",
+            "It is the standard word for small towns, inns, and old houses: 'a charming little town.'",
+            "It can carry a hint of suspicion: 'a bit too charming' suggests someone smooth or manipulative."
           ]
         },
+        "terms": [
+          {
+            "term": "charming",
+            "chinese": "迷人的；讨人喜欢的",
+            "ipa": "/ˈtʃɑrmɪŋ/",
+            "originalMeaning": "Very pleasant and attractive in a way that delights people, through manner, voice, smile, or personality rather than looks alone.",
+            "synonyms": [
+              "delightful",
+              "engaging",
+              "endearing",
+              "winsome"
+            ],
+            "antonyms": [
+              "off-putting",
+              "unpleasant",
+              "boorish"
+            ],
+            "examples": [
+              "Her new boyfriend is charming; my parents loved him.",
+              "We stayed at a charming bed-and-breakfast in Vermont."
+            ],
+            "historicalEvolution": "From 'charm,' borrowed from Old French charme 'incantation, spell,' from Latin carmen 'song, verse, magic formula.' 'Charming' first meant 'using magic' and by the 17th century meant 'delightful, pleasing.'"
+          },
+          {
+            "term": "Prince Charming",
+            "chinese": "白马王子",
+            "ipa": "/ˌprɪns ˈtʃɑrmɪŋ/",
+            "originalMeaning": "An ideal romantic partner, handsome and perfect; often used ironically about a man who is anything but.",
+            "synonyms": [
+              "knight in shining armor",
+              "Mr. Right",
+              "dream guy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She's done waiting for Prince Charming to show up.",
+              "Her so-called Prince Charming forgot her birthday twice."
+            ],
+            "historicalEvolution": "From the prince of fairy tales such as 'Cinderella' and 'Sleeping Beauty'; the name became fixed in English in the 19th century and was popularized further by Disney films in the 20th."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɑr mɪŋ",
-          "fastIpa": "ˈtʃɑrmɪŋ",
-          "notes": "重音在第一音节；美式读法带 r 音 /tʃɑr-/，别按英式读成不带 r 的长音。"
+          "slowIpa": "/ˈtʃɑr.mɪŋ/",
+          "fastIpa": "/ˈtʃɑrmɪŋ/",
+          "carefulSpeakerGuide": "CHAR-ming: two syllables, stress on the first. 'Char' is the ch of 'church' plus 'ar' with a full American r; end with /ŋ/ and no g.",
+          "fastSpeechFeatures": [
+            "The r merges with the vowel: /ɑr/.",
+            "In relaxed speech the ending may become /ɪn/, 'charmin'.'"
+          ],
+          "intonationAndChunking": "In 'He's CHARming' the main fall lands on 'CHAR-'; in 'Prince CHARming' the stronger stress is also on 'CHAR-'.",
+          "keyDifference": "Pronounce the r after the vowel: 'CHAR-ming,' not 'CHAH-ming.'"
         },
-        "usageNotes": "charming 夸的是『让人愉快的吸引力』，外貌性格通吃；对不太熟的人用它很安全。注意 Prince Charming 专指『白马王子』，是固定搭配。"
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "charming",
+              "explanation": "From the verb 'charm.' Comparative 'more charming.' Noun 'charm'; adverb 'charmingly.' Contrast 'charmed,' which describes the delighted person: 'I was charmed by her.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man with an easy smile holding a bakery door open and chatting with a delighted elderly couple on a small-town main street; medium shot, soft morning light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈtʃɑrmɪŋ/"
       }
     },
     {
       "id": "12",
       "word": "exquisite",
       "chinese": "精致的",
-      "ipa": "ɪkˈskwɪzɪt",
+      "ipa": "/ɛkˈskwɪzɪt/",
       "image": "vocab/complimenting-looks/12.webp",
       "analysis": {
-        "sense": "Extremely beautiful and delicate, made or done with great care and fine detail.",
-        "definition": "A compliment for beauty that is refined and detailed — features, taste, craftsmanship, or a whole look executed with unusual care.",
-        "examples": [
-          "She has exquisite taste in jewelry.",
-          "The bride wore an exquisite lace gown."
-        ],
-        "forms": [
-          "exquisitely"
-        ],
-        "wordFamily": [
-          {
-            "word": "exquisiteness",
-            "pos": "noun",
-            "chinese": "精致；精美"
-          }
-        ],
-        "synonyms": [
-          "delicate",
-          "refined",
-          "flawless"
-        ],
-        "antonyms": [
-          "crude",
-          "coarse",
-          "rough"
-        ],
-        "confusables": [
-          "exquisite (pain, dated sense)"
-        ],
-        "history": "源自拉丁语 exquisitus（精心搜求的），由 ex- 加 quaerere（寻找）构成；本义是『千挑万选出来的』，精致感来自这份挑剔。",
-        "mnemonic": "exquisite 是『千挑万选』的结果：每一处细节都挑过、筛过——记住『挑剔出来的美』，就不会和普通的 pretty 混。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Exquisite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式、带鉴赏感，多用于品味、手艺、细节的赞美；日常口语里用会显得郑重其事。"
-        },
+        "translation": "精致的；绝美的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把词尾误写成 aɪt，本卡已按标准美式读法 ɪkˈskwɪzɪt 订正。",
+          "explanation": "Yes — Americans use 'exquisite' for beauty that is delicate, refined, and finely detailed; it sounds elevated and slightly formal.",
           "evidence": [
-            "美国评论界常用 exquisite taste 夸品味",
-            "婚纱与珠宝语境里 exquisite 是高频赞美词"
+            "Typical pairings: 'exquisite features,' 'exquisite taste,' 'exquisite craftsmanship.'",
+            "Common in reviews of jewelry, food, and art; in a casual compliment 'gorgeous' is more natural.",
+            "Two pronunciations are standard in the US: ek-SKWIZ-it and EK-skwiz-it."
           ]
         },
+        "terms": [
+          {
+            "term": "exquisite",
+            "chinese": "精致的；绝美的",
+            "ipa": "/ɛkˈskwɪzɪt/",
+            "originalMeaning": "Extremely beautiful and delicate, with fine detail and refinement; also showing very discriminating taste.",
+            "synonyms": [
+              "delicate",
+              "refined",
+              "flawless",
+              "fine"
+            ],
+            "antonyms": [
+              "crude",
+              "coarse",
+              "clumsy"
+            ],
+            "examples": [
+              "The lace on the bride's veil was exquisite.",
+              "The museum has an exquisite collection of Japanese prints."
+            ],
+            "historicalEvolution": "From Latin exquisitus 'carefully sought out,' past participle of exquirere 'to search out' (ex- 'out' + quaerere 'to seek'). In English from the 15th century meaning 'carefully chosen, precise,' it came to mean 'of rare beauty and delicacy' by the 17th century."
+          },
+          {
+            "term": "exquisite taste",
+            "chinese": "品味高雅",
+            "ipa": "/ɛkˈskwɪzɪt ˈteɪst/",
+            "originalMeaning": "Highly refined judgment in style, art, or design.",
+            "synonyms": [
+              "impeccable taste",
+              "a discerning eye"
+            ],
+            "antonyms": [
+              "bad taste",
+              "poor taste"
+            ],
+            "examples": [
+              "Whoever decorated this apartment has exquisite taste.",
+              "Her exquisite taste in jewelry shows in every piece she wears."
+            ],
+            "historicalEvolution": "'Taste' meaning aesthetic judgment dates from the 17th century, and 'exquisite taste' has been a stock compliment since the 18th."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈskwɪ zɪt",
-          "fastIpa": "ɪkˈskwɪzɪt",
-          "notes": "重音在第二音节；ex- 读 /ɪk/，-quisite 读 /skwɪzɪt/，别逐字硬拼。"
+          "slowIpa": "/ɛk.ˈskwɪ.zɪt/",
+          "fastIpa": "/ɛkˈskwɪzɪt/",
+          "carefulSpeakerGuide": "ex-QUIS-ite: three syllables, stress on the second in the most common US form (EX-quis-ite, stressed first, is also correct). The middle is 'skwiz' with a z sound, and the end is a weak 'it,' not 'ite.'",
+          "fastSpeechFeatures": [
+            "The s in '-site' is voiced: /z/.",
+            "The final t is often unreleased."
+          ],
+          "intonationAndChunking": "In 'an exQUISite DRESS' both words are stressed, with the final fall on 'DRESS'; alone, the fall lands on '-QUIS-'.",
+          "keyDifference": "End with a short 'zit,' not 'zite'; the spelling 'ite' misleads many learners."
         },
-        "usageNotes": "exquisite 强调细节与工艺，夸人时多接 taste/features 这类词；单说人长相精致可以说 exquisite features。语气较重，日常闲聊夸人优先用 pretty/beautiful。"
+        "grammar": {
+          "structure": "Adjective",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "exquisite",
+              "explanation": "Already extreme in meaning, so Americans intensify it with 'truly' or 'absolutely' rather than 'very.' Adverb 'exquisitely' ('exquisitely carved'). It can also describe intense sensation: 'exquisite pain.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of a jeweler's hands holding a delicate antique diamond necklace under a soft desk lamp while a woman leans in, her face lit with admiration; shallow depth of field, warm workshop light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ɛkˈskwɪzɪt/"
       }
     },
     {
       "id": "13",
       "word": "breathtaking",
       "chinese": "令人叹为观止的",
-      "ipa": "ˈbrɛθˌteɪkɪŋ",
+      "ipa": "/ˈbrɛθteɪkɪŋ/",
       "image": "vocab/complimenting-looks/13.webp",
       "analysis": {
-        "sense": "So beautiful or impressive that it takes your breath away; stunning to the point of awe.",
-        "definition": "A strong compliment for looks, views, or moments so striking that your reaction is physical — a caught breath — before you find words.",
-        "examples": [
-          "She looked breathtaking in her wedding dress.",
-          "The view from the cliff was breathtaking."
-        ],
-        "forms": [
-          "breathtakingly"
-        ],
-        "wordFamily": [
-          {
-            "word": "breath",
-            "pos": "noun",
-            "chinese": "呼吸"
-          },
-          {
-            "word": "take",
-            "pos": "verb",
-            "chinese": "拿；带走"
-          }
-        ],
-        "synonyms": [
-          "stunning",
-          "spectacular",
-          "awe-inspiring"
-        ],
-        "antonyms": [
-          "ordinary",
-          "unimpressive",
-          "dull"
-        ],
-        "confusables": [
-          "breathless",
-          "taking"
-        ],
-        "history": "由 breath（呼吸）加 taking（夺走）构成的复合词，19 世纪出现；字面就是『美到把呼吸夺走』，是英语里把生理反应写进词里的典型赞美词。",
-        "mnemonic": "breath 加 taking：美到连呼吸都被『拿走』了——先在脑子里体会那一下屏息，词就忘不掉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Breathtaking' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，语气很强，多用于景色、造型、表演等『第一眼冲击』的对象；是 stunning 的同级升级词。"
-        },
+        "translation": "令人叹为观止的；美得令人屏息的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国旅游与婚礼语境里是夸景色和造型的常用词。",
+          "explanation": "Yes — 'breathtaking' is common in American English for views and for beauty so striking it leaves you speechless.",
           "evidence": [
-            "美国国家公园游记里 breathtaking views 是固定说法",
-            "红毯报道常用 breathtaking 形容造型"
+            "Most often used for scenery: 'a breathtaking view.'",
+            "For a person it is a high compliment, stronger than 'beautiful.'",
+            "Written as one word; the hyphenated 'breath-taking' is dated."
           ]
         },
+        "terms": [
+          {
+            "term": "breathtaking",
+            "chinese": "令人叹为观止的",
+            "ipa": "/ˈbrɛθˌteɪkɪŋ/",
+            "originalMeaning": "So beautiful, impressive, or surprising that it seems to take your breath away; extremely striking.",
+            "synonyms": [
+              "stunning",
+              "awe-inspiring",
+              "spectacular",
+              "magnificent"
+            ],
+            "antonyms": [
+              "unremarkable",
+              "ordinary",
+              "dull"
+            ],
+            "examples": [
+              "The view from the top of the trail was breathtaking.",
+              "She looked breathtaking when she walked onstage to accept the award."
+            ],
+            "historicalEvolution": "A compound of 'breath' and 'taking,' recorded from the mid-19th century; it builds on the older idea that wonder or shock makes a person gasp or stop breathing."
+          },
+          {
+            "term": "take someone's breath away",
+            "chinese": "让人惊叹不已",
+            "ipa": "/ˈteɪk ˌsʌmwʌnz ˈbrɛθ əˌweɪ/",
+            "originalMeaning": "To amaze or overwhelm someone with beauty or emotion; idiomatic.",
+            "synonyms": [
+              "bowl someone over",
+              "leave someone speechless",
+              "blow someone away"
+            ],
+            "antonyms": [
+              "leave someone cold"
+            ],
+            "examples": [
+              "The first time I saw the Grand Canyon, it took my breath away.",
+              "When she walked down the aisle, she took his breath away."
+            ],
+            "historicalEvolution": "Recorded since the 19th century; the 1986 hit song 'Take My Breath Away' further fixed it as a romantic phrase in American popular culture."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbrɛθ ˌteɪ kɪŋ",
-          "fastIpa": "ˈbrɛθˌteɪkɪŋ",
-          "notes": "复合词，重音在第一音节，次重音在 take 上；th 读 /θ/，舌尖要轻触齿间。"
+          "slowIpa": "/ˈbrɛθ.ˌteɪ.kɪŋ/",
+          "fastIpa": "/ˈbrɛθteɪkɪŋ/",
+          "carefulSpeakerGuide": "BREATH-tak-ing: three syllables, main stress on the first and a lighter stress on 'tak.' 'Breath' has a short e and ends in the voiceless th /θ/, with the tongue between the teeth, right before the t.",
+          "fastSpeechFeatures": [
+            "The θ moves straight into the t with no vowel between them.",
+            "In relaxed speech the ending may become /ɪn/."
+          ],
+          "intonationAndChunking": "In 'a BREATHtaking VIEW' both words are stressed, with the main fall on 'VIEW'; alone, the fall lands on 'BREATH-'.",
+          "keyDifference": "Make a real θ, not s or f: 'BRETH-tay-king,' not 'bress-' or 'bref-.'"
         },
-        "usageNotes": "breathtaking 的强度高于 beautiful 好几档，日常小事连用会贬值；它和 stunning 可以互换，但 breathtaking 更强调『屏息』的瞬间反应。"
+        "grammar": {
+          "structure": "Adjective (compound)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "breathtaking",
+              "explanation": "Formed from the noun 'breath' plus the participle 'taking.' Usually intensified with 'absolutely' or 'truly,' not 'very.' Adverb 'breathtakingly' ('breathtakingly beautiful')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a gown stepping onto a stage under a spotlight while a man in the front row of the audience stares, lips parted in awe; medium-wide shot from behind the audience, warm stage light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈbrɛθteɪkɪŋ/"
       }
     },
     {
       "id": "14",
       "word": "fetching",
       "chinese": "迷人的",
-      "ipa": "ˈfɛtʃɪŋ",
+      "ipa": "/ˈfɛtʃɪŋ/",
       "image": "vocab/complimenting-looks/14.webp",
       "analysis": {
-        "sense": "Attractive and charming, especially in a fresh, pleasing way; often used for an outfit or a smile.",
-        "definition": "A somewhat old-fashioned but warm compliment, most often for how someone looks in a particular outfit or with a particular smile or hairstyle.",
-        "examples": [
-          "You look fetching in that hat.",
-          "She wore a fetching green dress."
-        ],
-        "forms": [
-          "fetchingly"
-        ],
-        "wordFamily": [
-          {
-            "word": "fetch",
-            "pos": "verb",
-            "chinese": "去取来；吸引（旧义）"
-          }
-        ],
-        "synonyms": [
-          "attractive",
-          "charming",
-          "alluring"
-        ],
-        "antonyms": [
-          "unflattering",
-          "plain",
-          "dowdy"
-        ],
-        "confusables": [
-          "fetch (dog command sense)"
-        ],
-        "history": "源自动词 fetch（去取来）的古义『吸引、迷住』；19 世纪起 fetching 固定为『迷人的』，如今带一点复古味，是老派绅士式的夸法。",
-        "mnemonic": "fetching 的老底子是 fetch 的『吸引』义：好看得把目光『取』过来——带一点复古腔的迷人，就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fetching' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气略带复古和俏皮，现代口语里不算高频；夸穿搭、帽子、发型时用会显得有文采，正式场合慎用。"
-        },
+        "translation": "迷人的；好看的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用但都偏老派；美国人现在多在带点幽默或怀旧的语气里用它夸造型。",
+          "explanation": "Yes — but it is old-fashioned or playful in American speech; younger speakers usually say 'cute' or 'You look great in that.'",
           "evidence": [
-            "美国时尚写作偶尔用 fetching 夸复古造型",
-            "日常对话中年轻人使用频率较低"
+            "It most often describes how someone looks in a particular outfit: 'You look very fetching in that hat.'",
+            "Today it often carries a teasing, mock-formal tone.",
+            "It is far less common than 'cute,' 'pretty,' or 'great.'"
           ]
         },
+        "terms": [
+          {
+            "term": "fetching",
+            "chinese": "迷人的；好看的",
+            "ipa": "/ˈfɛtʃɪŋ/",
+            "originalMeaning": "Attractive in a charming, pleasing way, especially in a particular outfit, hat, or hairstyle; old-fashioned and often playful today.",
+            "synonyms": [
+              "attractive",
+              "becoming",
+              "cute",
+              "appealing"
+            ],
+            "antonyms": [
+              "unbecoming",
+              "unattractive"
+            ],
+            "examples": [
+              "You look rather fetching in that sweater, Grandpa.",
+              "She wore a fetching straw hat to the garden party."
+            ],
+            "historicalEvolution": "From the verb 'fetch,' in an older sense 'to attract, charm,' as in fetching someone's attention. The adjective meaning 'attractive' is recorded from the late 19th century."
+          },
+          {
+            "term": "look fetching in",
+            "chinese": "穿戴某物很好看",
+            "ipa": "/ˈlʊk ˈfɛtʃɪŋ ɪn/",
+            "originalMeaning": "To look attractive wearing a particular item of clothing; a playful or old-fashioned compliment.",
+            "synonyms": [
+              "look good in",
+              "look great in"
+            ],
+            "antonyms": [
+              "look awful in"
+            ],
+            "examples": [
+              "You look very fetching in that bow tie.",
+              "Don't you look fetching in your new raincoat!"
+            ],
+            "historicalEvolution": "Built on the adjective 'fetching' with 'look' as a linking verb; the pattern 'look + adjective + in + clothing' is standard English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɛt tʃɪŋ",
-          "fastIpa": "ˈfɛtʃɪŋ",
-          "notes": "重音在第一音节；tch 读 /tʃ/，别读成两个分开的音。"
+          "slowIpa": "/ˈfɛ.tʃɪŋ/",
+          "fastIpa": "/ˈfɛtʃɪŋ/",
+          "carefulSpeakerGuide": "FETCH-ing: two syllables, stress on the first. The short e of 'bed,' then the ch sound /tʃ/, and a soft /ŋ/ ending.",
+          "fastSpeechFeatures": [
+            "The 'tch' is one sound, /tʃ/; there is no separate t release before it.",
+            "In relaxed speech '-ing' may become /ɪn/."
+          ],
+          "intonationAndChunking": "In 'You look very FETCHing in that HAT' the main stress falls on 'FETCH-' and a lighter final one on 'HAT'.",
+          "keyDifference": "Keep the vowel short /ɛ/: 'FETCH,' not 'FATCH' or 'FEECH.'"
         },
-        "usageNotes": "fetching 现在最常见的搭配是夸衣着造型（a fetching dress/hat）；直接夸人长相时不如 attractive 常用。别和 fetch 的『去把东西取来』本义混淆。"
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "fetching",
+              "explanation": "From the verb 'fetch.' Usually after 'look': 'You look fetching.' Comparative 'more fetching'; adverb 'fetchingly.' Keep it apart from the ordinary verb form ('She's fetching the mail')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an older man trying on a tweed flat cap before a vintage hat shop mirror while his wife, standing behind him, smiles approvingly; medium shot, soft daylight from the shop window. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈfɛtʃɪŋ/"
       }
     },
     {
       "id": "15",
       "word": "glamorous",
       "chinese": "富有魅力的",
-      "ipa": "ˈɡlæmərəs",
+      "ipa": "/ˈɡlæmrəs/",
       "image": "vocab/complimenting-looks/15.webp",
       "analysis": {
-        "sense": "Full of glamour; attractive in a polished, exciting, and often luxurious way.",
-        "definition": "A compliment for a look or lifestyle that is polished, dazzling, and associated with beauty, fashion, and fame rather than everyday prettiness.",
-        "examples": [
-          "She looked glamorous on the red carpet.",
-          "He leads a glamorous life in Los Angeles."
-        ],
-        "forms": [
-          "glamorously"
-        ],
-        "wordFamily": [
-          {
-            "word": "glamour",
-            "pos": "noun",
-            "chinese": "魅力；光彩"
-          }
-        ],
-        "synonyms": [
-          "dazzling",
-          "stunning",
-          "alluring"
-        ],
-        "antonyms": [
-          "dowdy",
-          "plain",
-          "unpolished"
-        ],
-        "confusables": [
-          "glamour（名词，正字带 u）",
-          "grammar"
-        ],
-        "history": "源自苏格兰语 glamour（魔法、魔咒），本是 grammar（文法书→神秘学问）的变体；20 世纪经好莱坞发扬光大，固定为『星光熠熠的魅力』；形容词 glamorous 英美都不带 u，名词 glamour 则以带 u 为标准拼写。",
-        "mnemonic": "glamorous 的老祖宗是『魔法』：红毯上的魅力像施了法一样耀眼——再记住 glamorous 本身不带 u（英美都一样），别写成 glamourous。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Glamorous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，尤其夸红毯造型、名流气质和精致生活；语气带一点奢华和距离感。"
-        },
+        "translation": "光鲜亮丽的；富有魅力的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "词义美英通用；拼写要分清：名词的标准拼写美英都是 glamour（带 u），无 u 的 glamor 只是变体拼写；形容词 glamorous 则两地都不带 u。本卡用标准拼写；海报 IPA 为自创标音，已按美式 ˈɡlæmərəs 重标。",
+          "explanation": "Yes — 'glamorous' is common in American English for a dazzling, polished look associated with fashion, wealth, and celebrity.",
           "evidence": [
-            "美国娱乐报道里 glamorous 是红毯报道的招牌词",
-            "名词 glamour 带 u 是美英共同的标准拼写，glamor 只是变体"
+            "Typical uses: 'a glamorous evening gown,' 'old Hollywood glamour,' 'a glamorous lifestyle.'",
+            "In American spelling the noun is usually 'glamour' (sometimes 'glamor'), but the adjective is always 'glamorous,' with no u before the r.",
+            "It suggests effort and luxury rather than natural, everyday beauty."
           ]
         },
+        "terms": [
+          {
+            "term": "glamorous",
+            "chinese": "光鲜亮丽的；富有魅力的",
+            "ipa": "/ˈɡlæmərəs/",
+            "originalMeaning": "Attractive in a dazzling, polished, often luxurious way associated with fashion, wealth, or fame.",
+            "synonyms": [
+              "dazzling",
+              "chic",
+              "ritzy",
+              "sophisticated"
+            ],
+            "antonyms": [
+              "dowdy",
+              "frumpy",
+              "drab"
+            ],
+            "examples": [
+              "She looked glamorous in a silver gown and red lipstick.",
+              "Flying looked glamorous in the 1960s, with meals on real china."
+            ],
+            "historicalEvolution": "From 'glamour,' a Scots alteration of 'grammar,' which once meant 'learning, occult knowledge' and then 'a magic spell.' Walter Scott popularized 'glamour' in the early 19th century; it came to mean alluring charm, and 'glamorous' followed in the late 19th century."
+          },
+          {
+            "term": "glamorous lifestyle",
+            "chinese": "光鲜的生活方式",
+            "ipa": "/ˈɡlæmərəs ˈlaɪfˌstaɪl/",
+            "originalMeaning": "A way of life that looks exciting, wealthy, and fashionable, often as shown on social media or in celebrity coverage.",
+            "synonyms": [
+              "jet-set lifestyle",
+              "the high life"
+            ],
+            "antonyms": [
+              "humdrum life",
+              "ordinary life"
+            ],
+            "examples": [
+              "Her glamorous lifestyle online hides a lot of credit card debt.",
+              "Pilots don't have as glamorous a lifestyle as people think."
+            ],
+            "historicalEvolution": "'Lifestyle' is a 20th-century coinage; 'glamorous lifestyle' became a stock media phrase with celebrity magazines and later social media."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡlæ mər əs",
-          "fastIpa": "ˈɡlæmərəs",
-          "notes": "重音在第一音节；美式读法中间带 r 音色彩的 /mər/，三音节别拖成四音节。"
+          "slowIpa": "/ˈɡlæ.mə.rəs/",
+          "fastIpa": "/ˈɡlæmrəs/",
+          "carefulSpeakerGuide": "GLAM-or-ous: three syllables, stress on the first, though often said as two. Start with 'glam' using the wide a of 'cat,' then 'uh-rus.' Keep the l and the r distinct.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: 'GLAM-rus' /ˈɡlæmrəs/.",
+            "The r is fully pronounced, not swallowed."
+          ],
+          "intonationAndChunking": "In 'She looked so GLAMorous' the main fall lands on 'GLAM-'; in 'a glamorous LIFEstyle' the final fall is on 'LIFE-'.",
+          "keyDifference": "Separate the l in 'glam' from the r in '-rous': 'GLAM-rus,' not 'GRAM-rus' or 'GLAM-lus.'"
         },
-        "usageNotes": "glamorous 夸的是『星味和奢华感』，日常邻家型的好看用它会过重；夸朋友日常造型说 You look great 更自然，红毯、晚宴造型才轮到 glamorous。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "glamorous",
+              "explanation": "Comparative 'more glamorous.' Spelling: 'glamorous' never keeps the u of 'glamour.' Noun 'glamour' (US also 'glamor'); verb 'glamorize'; adverb 'glamorously.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a sequined gown and long satin gloves stepping out of a vintage black car onto a red carpet at night while photographers' flashes burst around her; wide shot, dramatic evening light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈɡlæmrəs/"
       }
     },
     {
       "id": "16",
       "word": "comely",
       "chinese": "清秀的",
-      "ipa": "ˈkʌmli",
+      "ipa": "/ˈkʌmli/",
       "image": "vocab/complimenting-looks/16.webp",
       "analysis": {
-        "sense": "Pleasant to look at; attractive in a wholesome, modest way, especially a face or figure.",
-        "definition": "An old-fashioned compliment for a fresh, wholesome kind of good looks; it sounds literary today and is more often read than said in modern American speech.",
-        "examples": [
-          "She was a comely young woman with bright eyes.",
-          "The novel describes a comely face."
-        ],
-        "forms": [
-          "comelier",
-          "comeliest",
-          "comeliness"
-        ],
-        "wordFamily": [
-          {
-            "word": "comeliness",
-            "pos": "noun",
-            "chinese": "清秀；端庄"
-          }
-        ],
-        "synonyms": [
-          "good-looking",
-          "lovely",
-          "wholesome"
-        ],
-        "antonyms": [
-          "homely",
-          "plain",
-          "unattractive"
-        ],
-        "confusables": [
-          "homely"
-        ],
-        "history": "源自古英语 cymlic（美丽的、合适的），与 become 的『合宜』义同源；comely 的美是『端正合宜』的美，19 世纪后逐渐退出日常口语，成为书面词。",
-        "mnemonic": "comely 的画面是『端正耐看』：不惊艳、不张扬，五官周正看着舒服——和它的老对手 homely（朴素）只差一个字母，要分清。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Comely' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气书面、略显古雅，现代美国口语里很少当面这样夸人；多见于小说和较正式的描写，当面用会带一点复古幽默感。"
-        },
+        "translation": "清秀的；标致的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用但都偏书面老派，并非英式专有词；本卡按共有书面词收录，并注明其老派语域。",
+          "status": "not_american",
+          "explanation": "No — 'comely' is literary and old-fashioned; Americans today say 'attractive,' 'pretty,' or 'good-looking.'",
           "evidence": [
-            "美国文学作品中 comely 用于描写端庄长相",
-            "现代口语中已基本被 good-looking 取代"
+            "It appears mainly in older novels, historical fiction, and jokey mock-formal writing.",
+            "In everyday speech it would sound archaic or ironic.",
+            "Natural modern equivalents: 'attractive,' 'pretty,' 'good-looking.'"
           ]
         },
+        "terms": [
+          {
+            "term": "comely",
+            "chinese": "清秀的；标致的",
+            "ipa": "/ˈkʌmli/",
+            "originalMeaning": "Pleasant to look at; attractive in a wholesome way, traditionally of a woman. Literary or archaic today.",
+            "synonyms": [
+              "attractive",
+              "pretty",
+              "fair",
+              "good-looking"
+            ],
+            "antonyms": [
+              "homely",
+              "plain",
+              "unattractive"
+            ],
+            "examples": [
+              "The novel opens with a comely farm girl and a stranger on horseback.",
+              "He teased his wife by calling her 'my comely bride' at their anniversary party."
+            ],
+            "historicalEvolution": "From Middle English comly, from Old English cymlic 'lovely, splendid,' probably reshaped by association with 'become' in its sense 'to suit, befit.' It has meant 'pleasing in appearance' since medieval times and has sounded literary since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʌm li",
-          "fastIpa": "ˈkʌmli",
-          "notes": "重音在第一音节；o 读短音 /ʌ/，别按字面读成 /oʊ/。"
+          "slowIpa": "/ˈkʌm.li/",
+          "fastIpa": "/ˈkʌmli/",
+          "carefulSpeakerGuide": "COME-ly: two syllables, stress on the first. The vowel is the u of 'come' and 'cup' (/ʌ/), not the o of 'comb.' Close the lips for m, then go straight to l.",
+          "fastSpeechFeatures": [
+            "The m links directly into the l: 'KUM-lee.'",
+            "The final y is a short /i/."
+          ],
+          "intonationAndChunking": "In 'a COMEly young WOMan' the first stress is on 'COME-' and the main fall on 'WOM-'.",
+          "keyDifference": "Rhyme the first syllable with 'come,' not 'comb': KUM-lee, not KOHM-lee."
         },
-        "usageNotes": "⚠️ comely 和 homely 只有一字之差：comely 是『清秀的』（褒义），homely 在美国是『长相朴素、不出众』（偏贬义），千万别夸错。日常夸人请用 good-looking/lovely 代替。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "comely",
+              "explanation": "Comparative 'comelier,' superlative 'comeliest' (both rare). Noun 'comeliness.' Despite the '-ly' ending it is an adjective, not an adverb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a simple linen dress carrying a basket of apples through a sunlit orchard, smiling shyly toward the camera; medium shot, soft morning light through the leaves. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈkʌmli/"
       }
     },
     {
       "id": "17",
       "word": "dazzling",
       "chinese": "耀眼的",
-      "ipa": "ˈdæzlɪŋ",
+      "ipa": "/ˈdæzlɪŋ/",
       "image": "vocab/complimenting-looks/17.webp",
       "analysis": {
-        "sense": "So bright, beautiful, or impressive that it overwhelms the senses, like a light too strong to look at directly.",
-        "definition": "A compliment for a smile, appearance, or performance that shines so brightly it almost overwhelms you; it mixes visual brilliance with strong admiration.",
-        "examples": [
-          "She flashed a dazzling smile at the cameras.",
-          "His dazzling performance won over the judges."
-        ],
-        "forms": [
-          "dazzlingly"
-        ],
-        "wordFamily": [
-          {
-            "word": "dazzle",
-            "pos": "verb",
-            "chinese": "使目眩；使赞叹"
-          },
-          {
-            "word": "dazzled",
-            "pos": "adjective",
-            "chinese": "目眩的；赞叹的"
-          }
-        ],
-        "synonyms": [
-          "brilliant",
-          "radiant",
-          "stunning"
-        ],
-        "antonyms": [
-          "dull",
-          "dim",
-          "lackluster"
-        ],
-        "confusables": [
-          "dizzy",
-          "dazzle (zebra camouflage sense)"
-        ],
-        "history": "源自中古英语 dasen（发晕）的反复形式，本义是『强光晃得人眼花』；引申到赞美上，就是美或才华亮到让人睁不开眼。",
-        "mnemonic": "dazzling 的画面是正午的阳光：亮到要眯起眼——笑容、表现亮到这个份上，就是 dazzling。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dazzling' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，夸笑容、造型、表现都自然；语气热烈，是带『光感』的赞美词。"
-        },
+        "translation": "耀眼的；光彩夺目的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国娱乐报道里 dazzling smile 是固定搭配。",
+          "explanation": "Yes — Americans use 'dazzling' for a smile, look, or performance so brilliant it almost overwhelms you.",
           "evidence": [
-            "美国红毯报道常用 dazzling smile",
-            "才艺节目评委常用 dazzling performance"
+            "Stock pairings: 'a dazzling smile,' 'a dazzling performance,' 'dazzling jewelry.'",
+            "It mixes visual brightness with admiration, so it suits sparkle, shine, and showmanship.",
+            "Common in reviews and writing; in casual speech 'amazing' is more usual."
           ]
         },
+        "terms": [
+          {
+            "term": "dazzling",
+            "chinese": "耀眼的；光彩夺目的",
+            "ipa": "/ˈdæzlɪŋ/",
+            "originalMeaning": "Extremely bright, beautiful, or impressive, in a way that almost overwhelms the eyes or mind. Literally, so bright it blinds you briefly.",
+            "synonyms": [
+              "brilliant",
+              "sparkling",
+              "stunning",
+              "spectacular"
+            ],
+            "antonyms": [
+              "dull",
+              "drab",
+              "lackluster"
+            ],
+            "examples": [
+              "She flashed a dazzling smile at the camera.",
+              "The skater gave a dazzling performance and won the gold."
+            ],
+            "historicalEvolution": "From the verb 'dazzle,' a 15th-century frequentative of 'daze' 'to stupefy.' 'Dazzle' first meant to have one's sight overpowered by strong light; the figurative sense of overwhelming with brilliance or beauty followed in the 16th century."
+          },
+          {
+            "term": "dazzling smile",
+            "chinese": "灿烂夺目的笑容",
+            "ipa": "/ˈdæzlɪŋ ˈsmaɪl/",
+            "originalMeaning": "A bright, broad smile, often showing white teeth, that makes a strong impression.",
+            "synonyms": [
+              "megawatt smile",
+              "beaming smile",
+              "radiant smile"
+            ],
+            "antonyms": [
+              "faint smile"
+            ],
+            "examples": [
+              "The candidate greeted every voter with the same dazzling smile.",
+              "He won over the room with a dazzling smile and a calm voice."
+            ],
+            "historicalEvolution": "A common pairing since the 19th century; 'megawatt smile' is a later American variant on the same light imagery."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdæz lɪŋ",
-          "fastIpa": "ˈdæzlɪŋ",
-          "notes": "重音在第一音节；zz 读 /z/，别读成 /ts/。"
+          "slowIpa": "/ˈdæz.lɪŋ/",
+          "fastIpa": "/ˈdæzlɪŋ/",
+          "carefulSpeakerGuide": "DAZ-zling: two syllables, stress on the first (some speakers say three, DAZ-uh-ling). The wide a of 'cat,' a buzzing z, then 'ling' with a clear l.",
+          "fastSpeechFeatures": [
+            "In quick speech the z links straight into the l with no added vowel.",
+            "In relaxed speech '-ing' may become /ɪn/."
+          ],
+          "intonationAndChunking": "In 'a DAZzling SMILE' both words are stressed, with the main fall on 'SMILE'.",
+          "keyDifference": "Voice the z fully: 'DAZ-ling,' not 'DASS-ling.'"
         },
-        "usageNotes": "dazzling 的本义与强光有关，所以最自然的搭配是 smile/look/performance 这类『发光』对象；海报 IPA 把 zz 误标，本卡已按 ˈdæzlɪŋ 订正。"
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "dazzling",
+              "explanation": "From the verb 'dazzle.' Usually intensified with 'truly' or 'absolutely.' Adverb 'dazzlingly'; noun 'dazzle.' Contrast 'dazzled,' which describes the viewer: 'We were dazzled by the show.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman with a bright, wide smile at an outdoor evening party, sparkling earrings catching the light from strings of bulbs as friends turn toward her; medium close-up, warm night lighting. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈdæzlɪŋ/"
       }
     },
     {
       "id": "18",
       "word": "ravishing",
       "chinese": "令人陶醉的",
-      "ipa": "ˈrævɪʃɪŋ",
+      "ipa": "/ˈrævɪʃɪŋ/",
       "image": "vocab/complimenting-looks/18.webp",
       "analysis": {
-        "sense": "Extremely beautiful and delightful, in a way that fills you with intense admiration or joy.",
-        "definition": "A strong, slightly literary compliment for beauty so striking it feels almost overwhelming; used for people, outfits, and occasionally food or scenery.",
-        "examples": [
-          "She looked ravishing in the red gown.",
-          "The chef served a ravishing dessert."
-        ],
-        "forms": [
-          "ravishingly"
-        ],
-        "wordFamily": [
-          {
-            "word": "ravish",
-            "pos": "verb",
-            "chinese": "使陶醉；使狂喜"
-          }
-        ],
-        "synonyms": [
-          "stunning",
-          "enchanting",
-          "gorgeous"
-        ],
-        "antonyms": [
-          "plain",
-          "ordinary",
-          "unremarkable"
-        ],
-        "confusables": [
-          "ravaging",
-          "ravenous"
-        ],
-        "history": "源自古法语 ravir（夺走、使狂喜），再上溯拉丁语 rapere（夺取）；ravishing 字面是『美到把人的心夺走』，狂喜义一直保留至今。",
-        "mnemonic": "ravish 是『把心夺走』：ravishing 的美不是静静的好看，是让人心被一把夺走的陶醉感。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Ravishing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气较强、带一点文学色彩，口语里夸隆重造型时常用；日常闲聊用它会显得戏剧化，多见于晚宴、红毯语境。"
-        },
+        "translation": "美艳动人的；令人倾倒的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 gloss 误写『令人陶鲜的』，本卡订正为『令人陶醉的』，IPA 亦已按标准美式 ˈrævɪʃɪŋ 重标。",
+          "explanation": "Yes — but it is a dramatic, slightly old-fashioned compliment; Americans use it mostly for a woman dressed up, often with playful exaggeration.",
           "evidence": [
-            "美国时尚报道常用 ravishing 形容晚礼服造型",
-            "日常口语中多用于较隆重的场合"
+            "It is typical in 'You look ravishing,' said before a formal event or with a wink.",
+            "It is stronger and more theatrical than 'beautiful' or 'gorgeous.'",
+            "Rare in everyday conversation; more common in fashion writing and romance novels."
           ]
         },
+        "terms": [
+          {
+            "term": "ravishing",
+            "chinese": "美艳动人的；令人倾倒的",
+            "ipa": "/ˈrævɪʃɪŋ/",
+            "originalMeaning": "Extremely beautiful, in a way that fills the viewer with delight; usually of a woman's appearance. Originally, 'carrying away' the senses.",
+            "synonyms": [
+              "stunning",
+              "gorgeous",
+              "breathtaking",
+              "alluring"
+            ],
+            "antonyms": [
+              "hideous",
+              "unattractive"
+            ],
+            "examples": [
+              "You look ravishing in that velvet gown.",
+              "The actress arrived at the premiere looking ravishing."
+            ],
+            "historicalEvolution": "From 'ravish,' Middle English, from Old French ravir 'to seize, carry off,' from Latin rapere 'to seize.' 'Ravish' meant both 'to carry off by force' and 'to carry away with joy'; 'ravishing' in the sense 'delightful, entrancing' dates from the 14th century."
+          },
+          {
+            "term": "look ravishing",
+            "chinese": "看起来美艳动人",
+            "ipa": "/ˈlʊk ˈrævɪʃɪŋ/",
+            "originalMeaning": "To appear extremely beautiful, especially when dressed for a special occasion; dramatic and often playful.",
+            "synonyms": [
+              "look stunning",
+              "look gorgeous"
+            ],
+            "antonyms": [
+              "look a mess"
+            ],
+            "examples": [
+              "\"You look ravishing,\" he said as she came down the stairs.",
+              "Everyone at the gala agreed the hostess looked ravishing."
+            ],
+            "historicalEvolution": "Built on 'ravishing' with 'look' as a linking verb; the phrase owes some of its playful tone to classic Hollywood dialogue."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈræ vɪ ʃɪŋ",
-          "fastIpa": "ˈrævɪʃɪŋ",
-          "notes": "重音在第一音节；sh 读 /ʃ/，别读成 /s/。"
+          "slowIpa": "/ˈræ.vɪ.ʃɪŋ/",
+          "fastIpa": "/ˈrævɪʃɪŋ/",
+          "carefulSpeakerGuide": "RAV-ish-ing: three syllables, stress on the first. The wide a of 'cat,' a voiced v, then 'ish' and a soft 'ing.'",
+          "fastSpeechFeatures": [
+            "The unstressed syllables are short and quick: 'RAV-i-shing.'",
+            "In relaxed speech '-ing' may become /ɪn/."
+          ],
+          "intonationAndChunking": "In 'You look RAVishing' the main fall lands on 'RAV-'.",
+          "keyDifference": "Use a v, not w or b, and an English r: 'RAV-ish-ing.'"
         },
-        "usageNotes": "ravishing 的分量比 pretty 重得多，适合隆重造型；注意 ravish 在旧文本里还有负面义，现代赞美语境里只取『使陶醉』义，靠搭配（look/ravishing beauty）锁定褒义。"
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "ravishing",
+              "explanation": "From the verb 'ravish.' Usually after 'look' or 'be.' Adverb 'ravishingly' ('ravishingly beautiful'). Avoid the verb 'ravish' itself in compliments: in older writing it can mean 'to rape.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in an emerald velvet gown descending a curved staircase at a black-tie gala while her partner at the bottom looks up, captivated; wide shot, warm chandelier light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈrævɪʃɪŋ/"
       }
     },
     {
       "id": "19",
       "word": "angelic",
       "chinese": "天使般的",
-      "ipa": "ænˈdʒɛlɪk",
+      "ipa": "/ænˈdʒɛlɪk/",
       "image": "vocab/complimenting-looks/19.webp",
       "analysis": {
-        "sense": "Beautiful in a pure, gentle, innocent way, like an angel; also used for a sweet, kind expression or voice.",
-        "definition": "A compliment for a pure, serene kind of beauty — a face, smile, or voice that seems gentle and innocent rather than glamorous.",
-        "examples": [
-          "The baby has an angelic face.",
-          "She sang with an angelic voice."
-        ],
-        "forms": [
-          "angelically"
-        ],
-        "wordFamily": [
-          {
-            "word": "angel",
-            "pos": "noun",
-            "chinese": "天使"
-          }
-        ],
-        "synonyms": [
-          "heavenly",
-          "serene",
-          "innocent"
-        ],
-        "antonyms": [
-          "devilish",
-          "sinister",
-          "harsh"
-        ],
-        "confusables": [
-          "angelic (religious sense)",
-          "angle"
-        ],
-        "history": "源自希腊语 angelos（信使），经拉丁语 angelus 进入英语；angelic 就是『有天使之貌』，纯洁感来自宗教文化里天使的形象。",
-        "mnemonic": "angelic = angel（天使）加 -ic：长着天使的脸、带着天使的气质——词根 angel 本身就是画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Angelic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气柔和纯净，夸孩子、笑容、歌声时最自然；夸成年人时强调的是纯净气质，不是性感或华丽。"
-        },
+        "translation": "天使般的；纯美的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把首音节误标为 een，本卡按标准美式 ænˈdʒɛlɪk 订正。",
+          "explanation": "Yes — Americans use 'angelic' for a pure, sweet, innocent kind of beauty, especially a child's face or a singing voice.",
           "evidence": [
-            "美国人夸婴儿长相常用 angelic face",
-            "合唱与歌声评论里 angelic voice 是常见说法"
+            "Stock pairings: 'an angelic face,' 'an angelic voice,' 'an angelic smile.'",
+            "It is often ironic about children: 'He looks angelic, but he's a terror.'",
+            "It praises innocence and gentleness rather than glamour."
           ]
         },
+        "terms": [
+          {
+            "term": "angelic",
+            "chinese": "天使般的；纯洁美好的",
+            "ipa": "/ænˈdʒɛlɪk/",
+            "originalMeaning": "Beautiful, pure, and gentle in a way that suggests an angel; also very kind or good. Literally, relating to angels.",
+            "synonyms": [
+              "cherubic",
+              "innocent",
+              "saintly",
+              "heavenly"
+            ],
+            "antonyms": [
+              "devilish",
+              "wicked",
+              "demonic"
+            ],
+            "examples": [
+              "The baby looked angelic, asleep in her car seat.",
+              "The choir soloist had an angelic voice."
+            ],
+            "historicalEvolution": "From Late Latin angelicus, from Greek angelikos, from angelos 'messenger,' the word for God's messengers. It entered English in the 15th century and soon extended to people who seemed angel-like in looks or goodness."
+          },
+          {
+            "term": "angelic face",
+            "chinese": "天使般的面孔",
+            "ipa": "/ænˈdʒɛlɪk ˈfeɪs/",
+            "originalMeaning": "A face that looks sweet, pure, and innocent.",
+            "synonyms": [
+              "baby face",
+              "cherubic face"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't be fooled by that angelic face; he ate all the cookies.",
+              "Her angelic face made her perfect for the role of the young nun."
+            ],
+            "historicalEvolution": "A conventional pairing in English writing, drawn from religious art in which angels have serene, youthful faces."
+          },
+          {
+            "term": "angelic voice",
+            "chinese": "天籁般的嗓音",
+            "ipa": "/ænˈdʒɛlɪk ˈvɔɪs/",
+            "originalMeaning": "A singing or speaking voice that is clear, sweet, and pure.",
+            "synonyms": [
+              "heavenly voice",
+              "voice like an angel"
+            ],
+            "antonyms": [
+              "grating voice"
+            ],
+            "examples": [
+              "The eight-year-old's angelic voice silenced the whole church.",
+              "Everyone talks about her angelic voice, but she plays guitar brilliantly too."
+            ],
+            "historicalEvolution": "From the image of angel choirs in Christian tradition; it is a standard phrase in American reviews of singers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "æn ˈdʒɛ lɪk",
-          "fastIpa": "ænˈdʒɛlɪk",
-          "notes": "重音在第二音节；开头 an- 读 /æn/，海报误标为长音 een，本卡已订正。"
+          "slowIpa": "/æn.ˈdʒɛ.lɪk/",
+          "fastIpa": "/ænˈdʒɛlɪk/",
+          "carefulSpeakerGuide": "an-GEL-ic: three syllables, stress on the second. Unlike 'ANgel,' the stress moves: 'an' is short, and 'GEL' carries the stress with a short e and a j sound.",
+          "fastSpeechFeatures": [
+            "The stress shift from 'ANgel' /ˈeɪndʒəl/ to 'anGELic' also changes the first vowel from 'ay' to the a of 'cat.'",
+            "The final k is crisp."
+          ],
+          "intonationAndChunking": "In 'an anGELic VOICE' both words are stressed, with the main fall on 'VOICE'; alone, the fall lands on '-GEL-'.",
+          "keyDifference": "Move the stress and change the vowel: an-JEL-ik, not AYN-jel-ik."
         },
-        "usageNotes": "angelic 夸的是纯净感，常接 face/smile/voice；它也能形容性格（an angelic temperament 是『天使般的好脾气』），与 glamorous 的华丽路线正好相反。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "angelic",
+              "explanation": "Comparative 'more angelic.' Adverb 'angelically.' Related noun 'angel'; note the stress shift between 'ANgel' and 'anGELic.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young girl with curly blond hair singing in a church choir, eyes lifted, soft window light falling across her face while the adults beside her listen; medium close-up, gentle diffuse light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ænˈdʒɛlɪk/"
       }
     },
     {
       "id": "20",
       "word": "winsome",
       "chinese": "迷人的",
-      "ipa": "ˈwɪnsəm",
+      "ipa": "/ˈwɪnsəm/",
       "image": "vocab/complimenting-looks/20.webp",
       "analysis": {
-        "sense": "Attractive and appealing in a fresh, innocent, and engaging way, especially a smile or manner.",
-        "definition": "A gentle compliment for a fresh, engaging charm — a winsome smile or manner makes people like you quickly and easily.",
-        "examples": [
-          "She gave him a winsome smile.",
-          "He has a winsome way with people."
-        ],
-        "forms": [
-          "winsomely",
-          "winsomeness"
-        ],
-        "wordFamily": [
-          {
-            "word": "winsomeness",
-            "pos": "noun",
-            "chinese": "迷人；讨人喜欢"
-          }
-        ],
-        "synonyms": [
-          "charming",
-          "engaging",
-          "endearing"
-        ],
-        "antonyms": [
-          "repellent",
-          "off-putting",
-          "sullen"
-        ],
-        "confusables": [
-          "wholesome",
-          "winsome (name)"
-        ],
-        "history": "源自古英语 wynsum（愉悦的），由 wynn（喜悦）加 -some 构成，与德语 Wonne（喜悦）同源；winsome 的魅力底色是『带来喜悦感』。",
-        "mnemonic": "winsome 里藏着 win：一个微笑就把人心『赢』过来——讨喜到能赢人心，就是 winsome。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Winsome' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气亲切、略带书卷气，口语里不如 charming 高频，但夸笑容和待人方式时很贴切、显文采。"
-        },
+        "translation": "迷人的；讨人喜欢的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，并非英式专有词；美国书面和日常表达里 winsome smile 都是自然搭配。",
+          "explanation": "Yes — but 'winsome' is literary; Americans meet it in writing ('a winsome smile') more than they say it.",
           "evidence": [
-            "美国小说与报道中 winsome smile 是常见描写",
-            "日常夸人亲和力时可用 winsome"
+            "It appears mostly in reviews, novels, and journalism: 'a winsome performance,' 'a winsome smile.'",
+            "In conversation Americans say 'charming,' 'cute,' or 'endearing.'",
+            "It suggests innocent, engaging charm rather than glamour."
           ]
         },
+        "terms": [
+          {
+            "term": "winsome",
+            "chinese": "迷人的；讨人喜欢的",
+            "ipa": "/ˈwɪnsəm/",
+            "originalMeaning": "Charming and appealing in a fresh, innocent, engaging way that wins people over, especially of a smile, manner, or young person.",
+            "synonyms": [
+              "endearing",
+              "engaging",
+              "charming",
+              "appealing"
+            ],
+            "antonyms": [
+              "off-putting",
+              "unappealing",
+              "sullen"
+            ],
+            "examples": [
+              "The film's winsome young star steals every scene.",
+              "She gave the waiter a winsome smile and somehow got a free dessert."
+            ],
+            "historicalEvolution": "From Old English wynsum 'pleasant, delightful,' from wynn 'joy' plus -sum '-some.' It became rare after the Middle Ages outside northern English and Scots and was revived in literary English in the 19th century."
+          },
+          {
+            "term": "winsome smile",
+            "chinese": "迷人的微笑",
+            "ipa": "/ˈwɪnsəm ˈsmaɪl/",
+            "originalMeaning": "A charming, engaging smile that makes people like you immediately.",
+            "synonyms": [
+              "endearing smile",
+              "disarming smile"
+            ],
+            "antonyms": [
+              "sullen look"
+            ],
+            "examples": [
+              "The little boy's winsome smile earned him an extra cookie.",
+              "Her winsome smile put the interview panel at ease."
+            ],
+            "historicalEvolution": "The most frequent modern pairing of 'winsome,' common in American journalism and fiction."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɪn səm",
-          "fastIpa": "ˈwɪnsəm",
-          "notes": "重音在第一音节；win 读 /wɪn/ 短音，别读成长音。"
+          "slowIpa": "/ˈwɪn.səm/",
+          "fastIpa": "/ˈwɪnsəm/",
+          "carefulSpeakerGuide": "WIN-some: two syllables, stress on the first. Start with a rounded w (not v), use the short i of 'win,' then a weak 'sum' with a schwa.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to /səm/; it is not a full 'some' /sʌm/.",
+            "The n links straight into the s."
+          ],
+          "intonationAndChunking": "In 'a WINsome SMILE' both words are stressed, with the main fall on 'SMILE'.",
+          "keyDifference": "Begin with a true w, lips rounded: 'WIN-sum,' not 'VIN-sum.'"
         },
-        "usageNotes": "winsome 的核心是『讨喜』，重点在笑容和待人方式带来的好感，不在五官本身；日常口语想说同样的意思，charming 更常用。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "winsome",
+              "explanation": "Comparative 'more winsome.' Adverb 'winsomely'; noun 'winsomeness.' Historically it comes from Old English 'wynn' (joy), not from 'win,' though 'win people over' is a handy memory link."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shy six-year-old boy peeking around his mother's legs at a bakery counter and giving the clerk a gap-toothed smile; medium shot at child height, warm morning light. Photorealistic photograph with natural lighting; no illustration, animation, 3D render or collage; no text, letters, captions, logos or watermarks anywhere in the frame.",
+        "naturalSpeechIpa": "/ˈwɪnsəm/"
       }
     }
   ]

@@ -12,1270 +12,1937 @@
       "id": "01",
       "word": "slack-off",
       "chinese": "偷懒",
-      "ipa": "slæk ˈɔf",
+      "ipa": "/slæˈkɔf/",
       "image": "vocab/slacking-off/01.webp",
       "analysis": {
-        "sense": "To stop working as hard as you should; to coast and do the bare minimum at work or school.",
-        "definition": "To reduce your effort and take it easy when you are supposed to be working; the classic verb for quietly doing less on the job.",
-        "examples": [
-          "He got written up for slacking off during his shift.",
-          "I slacked off senior year and my grades showed it."
-        ],
-        "forms": [
-          "slacking off",
-          "slacked off"
-        ],
-        "wordFamily": [
-          {
-            "word": "slacker",
-            "pos": "noun",
-            "chinese": "偷懒的人；磨洋工的人"
-          },
-          {
-            "word": "slack",
-            "pos": "adjective",
-            "chinese": "松懈的"
-          }
-        ],
-        "synonyms": [
-          "goof off",
-          "coast",
-          "take it easy"
-        ],
-        "antonyms": [
-          "work hard",
-          "step up",
-          "push yourself"
-        ],
-        "confusables": [
-          "slacker",
-          "slack"
-        ],
-        "history": "由 slack（松弛的）发展而来：绳子松了就是『不使劲』，19 世纪末美国口语里 slack off 固定为『放慢、偷懒』，是职场里最常用的磨洋工说法。",
-        "mnemonic": "slack 是松垮垮的绳子：绳子一松，人就开始 slack off——画面就是『松掉的那股劲』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'slack-off' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式职场口语里说某人磨洋工的第一选择，语气带批评但不粗俗；正式报告里可换用 underperform。"
-        },
+        "translation": "偷懒；懈怠；摸鱼",
         "americanEnglish": {
           "status": "american",
-          "explanation": "摆烂义是地道的美式职场口语：slack off / slacker 都是美国工作场景的高频词，英式里有但使用频率低得多。",
+          "explanation": "Yes — 'slack off' is an everyday American phrasal verb for easing up on effort at work or school, though as a verb it is written as two words, 'slack off', not with a hyphen.",
           "evidence": [
-            "美国职场口语高频说法，如 He's been slacking off lately",
-            "名词 slacker 是美国文化里经典的『磨洋工人设』标签"
+            "Very common in American offices, schools, and sports: 'Don't slack off just because the boss is out'.",
+            "The person who does this is a 'slacker', a word strongly associated with American 1990s culture.",
+            "The hyphenated 'slack-off' is not standard for the verb; Americans write 'slack off', and the noun form is rare.",
+            "Related casual options: 'goof off', 'coast', 'phone it in', 'quiet quitting'."
           ]
         },
+        "terms": [
+          {
+            "term": "slack-off",
+            "chinese": "偷懒；懈怠",
+            "ipa": "/ˌslæk ˈɔf/",
+            "originalMeaning": "To work less hard or less carefully than you should, especially after a period of effort or when no one is watching. Informal; the verb is normally spelled 'slack off'.",
+            "synonyms": [
+              "goof off",
+              "coast",
+              "ease up",
+              "take it easy",
+              "phone it in"
+            ],
+            "antonyms": [
+              "buckle down",
+              "work hard",
+              "step it up",
+              "hustle"
+            ],
+            "examples": [
+              "A lot of seniors slack off once they get their college acceptance letters.",
+              "If you slack off on your physical therapy, your knee won't heal right."
+            ],
+            "historicalEvolution": "'Slack' comes from Old English 'slæc' (lax, idle, slow). The verb 'slack' (to loosen, reduce effort) dates from the 1500s, and 'slack off' in the sense of easing up is recorded from the 1800s; 'slacker' became a famous label for shirkers in World War I America."
+          },
+          {
+            "term": "slacker",
+            "chinese": "懒散的人；混日子的人",
+            "ipa": "/ˈslækɚ/",
+            "originalMeaning": "A person who avoids work or effort, or who lives without ambition. Informal and mildly insulting, sometimes used affectionately.",
+            "synonyms": [
+              "loafer",
+              "goof-off",
+              "couch potato",
+              "freeloader",
+              "shirker"
+            ],
+            "antonyms": [
+              "go-getter",
+              "workaholic",
+              "overachiever",
+              "hard worker"
+            ],
+            "examples": [
+              "My roommate is a total slacker; he hasn't done the dishes in a week.",
+              "In college I was a slacker until I found a major I actually liked."
+            ],
+            "historicalEvolution": "Formed from 'slack' plus '-er' in the late 1800s. During World War I Americans used it for men avoiding military service, and the 1991 film 'Slacker' made it a label for aimless young people of Generation X."
+          },
+          {
+            "term": "goof off",
+            "chinese": "混日子；游手好闲",
+            "ipa": "/ˌɡuf ˈɔf/",
+            "originalMeaning": "To waste time playfully instead of working or doing what you should. Informal and very American.",
+            "synonyms": [
+              "slack off",
+              "fool around",
+              "mess around",
+              "screw around"
+            ],
+            "antonyms": [
+              "get to work",
+              "buckle down",
+              "focus"
+            ],
+            "examples": [
+              "We goofed off all afternoon and then panicked about the deadline.",
+              "The kids were supposed to clean their rooms, but they goofed off instead."
+            ],
+            "historicalEvolution": "From American slang 'goof' (a silly person, 1910s), of uncertain origin. 'Goof off' is recorded from World War II-era US military slang and spread into everyday speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "slæk ˈɔf",
-          "fastIpa": "slæk ˈɔf",
-          "notes": "连读时 slack off 读作一个节奏组，重音落在 off 上；off 的 ɔ 别读成中文『奥』的短促音。"
+          "slowIpa": "/ˌslæk ˈɔf/",
+          "fastIpa": "/slæˈkɔf/",
+          "carefulSpeakerGuide": "Two syllables: slack-OFF. The particle 'off' takes the main stress. 'Slack' has the short American 'a' of 'cat'. In many US accents 'off' is /ɔf/, in others /ɑf/.",
+          "fastSpeechFeatures": [
+            "Linking: the k of 'slack' moves onto 'off', sounding like 'sla-KOFF'.",
+            "When an object is not present, the particle stays stressed: 'Don't slack OFF'."
+          ],
+          "intonationAndChunking": "In 'don't slack OFF now' the particle OFF carries the main stress; in 'he's a SLACKer' stress falls on the first syllable of the noun.",
+          "keyDifference": "Stress the particle OFF, not 'slack', and use the flat /æ/ of 'cat' rather than 'slek' or 'slahk'."
         },
-        "usageNotes": "⚠️ 标准写法：作动词时是两个词 slack off（无连字符），海报里的 slack-off 是海报的连字符写法；名词『偷懒者』是 slacker。摆烂最贴切的动词就是它。"
+        "grammar": {
+          "structure": "Phrasal verb (intransitive); standard spelling 'slack off'",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "slack-off",
+              "explanation": "As a verb it is written without a hyphen: slack off, slacked off, slacking off. It is intransitive and cannot be separated: 'He slacked off', 'slack off on your homework'. 'On' introduces the task neglected. The noun for the person is 'slacker'; a hyphen appears only in rare noun or adjective uses."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an open-plan office, a young employee leans far back in his chair with his feet on the desk, watching a video on his phone, while coworkers type busily around him; medium-wide shot, cool fluorescent light, screens out of focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/slæˈkɔf/"
       }
     },
     {
       "id": "02",
       "word": "slack",
       "chinese": "松懈的",
-      "ipa": "slæk",
+      "ipa": "/slæk/",
       "image": "vocab/slacking-off/02.webp",
       "analysis": {
-        "sense": "Not tight, not strict, or not busy enough; loose in effort, discipline, or business.",
-        "definition": "Loose or not carefully controlled; also used for a quiet period in business, or for standards that have slipped.",
-        "examples": [
-          "Business is slack in January, so hours get cut.",
-          "Don't let your training go slack before the race."
-        ],
-        "forms": [
-          "slacker",
-          "slackest",
-          "slackly"
-        ],
-        "wordFamily": [
-          {
-            "word": "slacken",
-            "pos": "verb",
-            "chinese": "松弛；放慢"
-          },
-          {
-            "word": "slacker",
-            "pos": "noun",
-            "chinese": "偷懒的人"
-          }
-        ],
-        "synonyms": [
-          "loose",
-          "lax",
-          "slow"
-        ],
-        "antonyms": [
-          "tight",
-          "busy",
-          "strict"
-        ],
-        "confusables": [
-          "slack-off",
-          "slacken"
-        ],
-        "history": "源自古英语 slæc（松的、慢的），本义是绳子不紧；引申到纪律是『松懈』、到生意是『清淡』，核心始终是『紧不起来』。",
-        "mnemonic": "slack 就想一条松掉的绳子：绳子松、生意淡、纪律散——全是『没绷紧』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'slack' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面都可用；形容生意清淡（a slack season）是中性描述，形容人松懈则带轻微批评。"
-        },
+        "translation": "松懈的；懈怠的；松弛的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音 slæk 与英式相同，无拼写差异。",
+          "explanation": "Yes — 'slack' is natural American English for effort, standards, or discipline that have become loose, and it appears in several very common idioms.",
           "evidence": [
-            "美国商业报道常用 a slack labor market / slack demand",
-            "日常口语 slack off 的词根就是它"
+            "As an adjective of effort it is moderately formal: 'slack security', 'slack standards', 'slack discipline'.",
+            "Far more frequent in idioms: 'cut someone some slack' and 'pick up the slack' are everyday American speech.",
+            "Also used for business: 'a slack season' (few customers).",
+            "Same core sense in British English; the idioms are especially common in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "slack",
+            "chinese": "松懈的；松弛的",
+            "ipa": "/slæk/",
+            "originalMeaning": "Not careful, strict, or energetic enough; also, literally, not tight, or describing a period with little business activity.",
+            "synonyms": [
+              "lax",
+              "careless",
+              "negligent",
+              "loose",
+              "sloppy"
+            ],
+            "antonyms": [
+              "strict",
+              "rigorous",
+              "tight",
+              "diligent"
+            ],
+            "examples": [
+              "Security at the event was pretty slack; nobody even checked our bags.",
+              "Business is always slack in January after the holiday rush."
+            ],
+            "historicalEvolution": "From Old English 'slæc' (lax, idle, slow), related to Latin 'laxus' (loose). It has meant both 'not tight' and 'not energetic' since Old English; the sense of a slow business period dates from the 1700s."
+          },
+          {
+            "term": "cut someone some slack",
+            "chinese": "对某人宽容一点；别太苛刻",
+            "ipa": "/ˈkʌt ˈsʌmˌwʌn səm ˈslæk/",
+            "originalMeaning": "To be less critical or strict with someone, especially because they are in a difficult situation. Informal, very American.",
+            "synonyms": [
+              "go easy on",
+              "give someone a break",
+              "make allowances for"
+            ],
+            "antonyms": [
+              "come down hard on",
+              "be strict with"
+            ],
+            "examples": [
+              "Cut her some slack; it's her first week on the job.",
+              "My teacher cut me some slack on the deadline after my grandma died."
+            ],
+            "historicalEvolution": "Probably from sailing or rope work, where giving 'slack' means loosening a line. The idiom is recorded in American English from the mid-1900s and became widespread from the 1970s."
+          },
+          {
+            "term": "pick up the slack",
+            "chinese": "接手别人没做的工作；弥补不足",
+            "ipa": "/ˈpɪk ˈʌp ðə ˈslæk/",
+            "originalMeaning": "To do the extra work that someone else is not doing, or to make up for a shortage. Informal, common at work and in sports.",
+            "synonyms": [
+              "take up the slack",
+              "fill the gap",
+              "step up",
+              "cover for"
+            ],
+            "antonyms": [
+              "slack off",
+              "drop the ball"
+            ],
+            "examples": [
+              "With two people out sick, the rest of us had to pick up the slack.",
+              "When their star was injured, the bench players picked up the slack."
+            ],
+            "historicalEvolution": "From the literal action of pulling in the loose part of a rope to keep it taut. The figurative phrase is recorded in American English from the early 20th century, with 'take up the slack' as a close variant."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "slæk",
-          "fastIpa": "slæk",
-          "notes": "单音节，æ 是大口音，舌尖抵下齿，别读成『斯莱克』的长音。"
+          "slowIpa": "/ˈslæk/",
+          "fastIpa": "/slæk/",
+          "carefulSpeakerGuide": "One syllable: SLACK. Keep s and l together, use the American short 'a' of 'cat' (mouth wide open), and end with a clear k.",
+          "fastSpeechFeatures": [
+            "Final k is unreleased before a consonant: 'slack season' /slæk̚ ˈsizən/.",
+            "In 'cut her some slack' 'some' reduces to /səm/ and 'her' to /ɚ/: 'CUT-er-sum-SLACK'."
+          ],
+          "intonationAndChunking": "In 'CUT her some SLACK' the beats fall on CUT and SLACK; in 'PICK up the SLACK' the main stress is on SLACK at the end.",
+          "keyDifference": "Use the wide American /æ/: 'slack' should not sound like 'sleck' or 'slock'."
         },
-        "usageNotes": "slack 作形容词有三条线：绳子松、生意淡、纪律松懈；说人『摆烂』要用 slack off 或 slacker，单独 slack 修饰人并不常见。"
+        "grammar": {
+          "structure": "Adjective (gradable); also an uncountable noun and a verb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "slack",
+              "explanation": "Gradable: 'slacker', 'slackest', 'pretty slack'. Used before nouns ('slack discipline') and after linking verbs ('security was slack'). Adverb: 'slackly'; noun: 'slackness'."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "slack",
+              "explanation": "As a noun (no plural) it means looseness or unused capacity, and appears mainly in idioms: 'cut someone some slack', 'pick up the slack', 'take up the slack'. The verb 'slack' appears mainly in 'slack off'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a concert entrance, a bored security guard scrolls on his phone while people walk past him with large bags unchecked; medium-wide shot, late-afternoon light, crowd slightly blurred, no readable signs. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/slæk/"
       }
     },
     {
       "id": "03",
       "word": "idle",
       "chinese": "懒散的",
-      "ipa": "ˈaɪdəl",
+      "ipa": "/ˈaɪdl̩/",
       "image": "vocab/slacking-off/03.webp",
       "analysis": {
-        "sense": "Not working or being used; sitting around doing nothing, or (for machines and money) sitting unused.",
-        "definition": "Not active or in use: an idle person avoids activity, an idle machine sits unused, and idle time is time spent doing nothing productive.",
-        "examples": [
-          "He spent an idle Sunday on the couch.",
-          "The factory sat idle during the strike."
-        ],
-        "forms": [
-          "idly",
-          "idleness"
-        ],
-        "wordFamily": [
-          {
-            "word": "idleness",
-            "pos": "noun",
-            "chinese": "闲散；无所事事"
-          },
-          {
-            "word": "idler",
-            "pos": "noun",
-            "chinese": "游手好闲的人"
-          }
-        ],
-        "synonyms": [
-          "inactive",
-          "unoccupied",
-          "lazy"
-        ],
-        "antonyms": [
-          "busy",
-          "active",
-          "employed"
-        ],
-        "confusables": [
-          "idol",
-          "ideal"
-        ],
-        "history": "源自古英语 idel（空的、无用的），本义是『空转』：人空转是懒散，机器空转是闲置，钱空转是闲置资金，一个词根管三件事。",
-        "mnemonic": "idle 里想一个空转的发动机：转着却不前进——人、机器、钱都适用。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'idle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，书面口语都常见；说人时比 lazy 温和，更多是『闲着没事干』而非品格批评。"
-        },
+        "translation": "无所事事的；闲置的；懒散的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意美式习语 idle hands 在谚语里常见，义项两地一致。",
+          "explanation": "Yes — 'idle' is standard American English for people, machines, or money that are not working, though for people it sounds a bit literary next to 'doing nothing' or 'sitting around'.",
           "evidence": [
-            "美国职场说法 idle time 指无活可干的空档期",
-            "谚语 Idle hands are the devil's workshop 在美国广为流传"
+            "Very common for machines and cars: 'leave the engine idling', 'idle factories'.",
+            "For people, conversation prefers 'sitting around' or 'doing nothing'; 'idle' appears in phrases like 'sit idle' or 'idle hands'.",
+            "Fixed expressions are frequent: 'idle threat', 'idle chatter', 'idle curiosity' (meaning without serious purpose).",
+            "Same usage in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "idle",
+            "chinese": "无所事事的；闲置的",
+            "ipa": "/ˈaɪdəl/",
+            "originalMeaning": "Not working or active; for a person, spending time doing nothing useful; for a machine or resource, not in use. Also 'without real purpose or effect', as in 'idle talk'.",
+            "synonyms": [
+              "inactive",
+              "unoccupied",
+              "lazy",
+              "unused",
+              "lounging"
+            ],
+            "antonyms": [
+              "busy",
+              "active",
+              "working",
+              "occupied"
+            ],
+            "examples": [
+              "Half the delivery trucks sat idle during the strike.",
+              "He hates being idle, so he takes on side projects every weekend."
+            ],
+            "historicalEvolution": "From Old English 'idel' (empty, useless, vain). Its early meaning was 'worthless or groundless', as in 'idle words'; the sense of 'not working, lazy' developed in Middle English, and the engine sense ('to idle') dates from the early 1900s."
+          },
+          {
+            "term": "sit idle",
+            "chinese": "闲置；闲坐着无事可做",
+            "ipa": "/ˈsɪt ˈaɪdəl/",
+            "originalMeaning": "To remain unused or inactive, usually when it could or should be doing something; said of people, machines, or money.",
+            "synonyms": [
+              "go unused",
+              "stand idle",
+              "gather dust",
+              "sit around"
+            ],
+            "antonyms": [
+              "be put to work",
+              "stay busy"
+            ],
+            "examples": [
+              "Millions of dollars sat idle in the account instead of earning interest.",
+              "We can't just sit idle while the competition takes our customers."
+            ],
+            "historicalEvolution": "Combines 'sit' (remain in a position) with 'idle' as a predicate adjective; 'stand idle' and 'lie idle' are older variants dating from Middle English."
+          },
+          {
+            "term": "idle threat",
+            "chinese": "空洞的威胁；说说而已的恐吓",
+            "ipa": "/ˈaɪdəl ˈθrɛt/",
+            "originalMeaning": "A threat that the speaker has no real intention or ability to carry out.",
+            "synonyms": [
+              "empty threat",
+              "bluff",
+              "hot air"
+            ],
+            "antonyms": [
+              "real threat",
+              "credible threat"
+            ],
+            "examples": [
+              "When Mom said she'd cancel the trip, we knew it wasn't an idle threat.",
+              "The union's strike warning was no idle threat."
+            ],
+            "historicalEvolution": "Preserves the oldest sense of 'idle': empty, without effect, as in 'idle words' (Old English). The phrase 'idle threat' has been common since the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪ dəl",
-          "fastIpa": "ˈaɪdəl",
-          "notes": "两音节，重音在第一音节；dle 连读成 /dəl/，别逐字读成『爱豆』。"
+          "slowIpa": "/ˈaɪ.dəl/",
+          "fastIpa": "/ˈaɪdl̩/",
+          "carefulSpeakerGuide": "Two syllables: EYE-dl. Stress the first syllable with the diphthong 'eye'. The second syllable is just d plus a syllabic dark l, with almost no vowel. It sounds the same as 'idol'.",
+          "fastSpeechFeatures": [
+            "The ending is a syllabic dark l: /ˈaɪdl̩/; the tongue stays in place from d to l.",
+            "In 'idling' the l stays syllabic or shortens: /ˈaɪdlɪŋ/."
+          ],
+          "intonationAndChunking": "In 'the trucks sat IDle' the adjective takes the final stress; in 'an IDle THREAT' both words carry beats, the stronger on THREAT.",
+          "keyDifference": "Do not add a full vowel ('eye-doh' or 'eye-del'); end with a dark syllabic l."
         },
-        "usageNotes": "idle 不等于 lazy：idle 强调『此刻没在动/没被用』，可以是被迫闲置；lazy 才是品格上的懒。海报 gloss『懒散的』只覆盖了人的一面。"
+        "grammar": {
+          "structure": "Adjective (gradable); also an intransitive verb",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "idle",
+              "explanation": "Used before nouns ('idle hours', 'idle machinery') and after verbs like 'sit', 'stand', 'lie', 'remain' ('the plant stood idle'). Adverb: 'idly' ('stand idly by'). Noun: 'idleness'. Homophone: 'idol' (a worshipped figure)."
+            },
+            {
+              "label": "Intransitive verb",
+              "excerpt": "idle",
+              "explanation": "Regular: idles, idled, idling. Mainly for engines ('the car was idling') or for people passing time ('idle away the afternoon', where 'away' makes it transitive)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a large warehouse yard, a row of identical delivery trucks sits parked and unused, with no drivers around and puddles on the asphalt; wide shot, flat overcast daylight, trucks without logos or lettering. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaɪdl̩/"
       }
     },
     {
       "id": "04",
       "word": "lazy",
       "chinese": "懒惰的",
-      "ipa": "ˈleɪzi",
+      "ipa": "/ˈleɪzi/",
       "image": "vocab/slacking-off/04.webp",
       "analysis": {
-        "sense": "Not wanting to work or be active; avoiding effort even when something needs to be done.",
-        "definition": "Unwilling to put in effort; as a trait it is critical, though Americans also use it lightly for relaxed days and shortcuts.",
-        "examples": [
-          "He's too lazy to cook, so he orders takeout every night.",
-          "We had a lazy Sunday — movies, snacks, and no plans at all."
-        ],
-        "forms": [
-          "lazily"
-        ],
-        "wordFamily": [
-          {
-            "word": "laziness",
-            "pos": "noun",
-            "chinese": "懒惰"
-          }
-        ],
-        "synonyms": [
-          "idle",
-          "inactive",
-          "slothful"
-        ],
-        "antonyms": [
-          "diligent",
-          "hard-working",
-          "energetic"
-        ],
-        "confusables": [
-          "hazy",
-          "crazy (rhyme)"
-        ],
-        "history": "来源不完全确定，可能源自低地德语 lasich（松弛的、无力的）；16 世纪进入英语后固定为『懒惰』，词义画面是整个人松垮下来、不想动弹。",
-        "mnemonic": "lazy 的画面是整个人『松垮瘫着』：lasich 的松弛感就是懒——瘫在沙发上记这个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Lazy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；说人 lazy 是直接批评，但 a lazy afternoon / lazy Sunday 是褒义的『悠闲』，靠语境分。"
-        },
+        "translation": "懒惰的；懒散的；慵懒的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人用 lazy weekend/lazy day 形容悠闲假日是非常典型的日常说法。",
+          "explanation": "Yes — 'lazy' is the basic, everyday American word for unwilling to work or make an effort, and it is also used warmly for relaxed, unhurried time.",
           "evidence": [
-            "美国日常说法 a lazy Sunday afternoon",
-            "口语批评 He's too lazy to..."
+            "Extremely frequent in American speech: 'I'm feeling lazy today', 'Don't be lazy'.",
+            "Used positively for leisure: 'a lazy Sunday', 'a lazy afternoon by the pool'.",
+            "Calling a person lazy is a real criticism in American work culture; 'lazy' work or writing means low-effort.",
+            "No regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "lazy",
+            "chinese": "懒惰的；懒散的",
+            "ipa": "/ˈleɪzi/",
+            "originalMeaning": "Unwilling to work or use energy; also describing time that is relaxed and unhurried, or work done with little effort.",
+            "synonyms": [
+              "idle",
+              "slothful",
+              "unmotivated",
+              "sluggish",
+              "indolent"
+            ],
+            "antonyms": [
+              "hardworking",
+              "industrious",
+              "diligent",
+              "energetic"
+            ],
+            "examples": [
+              "I was too lazy to cook, so we ordered pizza.",
+              "We spent a lazy Saturday reading in the backyard."
+            ],
+            "historicalEvolution": "Of uncertain origin; it appeared in English in the 1540s, possibly from Middle Low German 'lasich' (feeble, tired). Some link it to 'lay' or 'lag', but this is unproven."
+          },
+          {
+            "term": "lazybones",
+            "chinese": "懒骨头；懒虫",
+            "ipa": "/ˈleɪziˌboʊnz/",
+            "originalMeaning": "An affectionate or teasing name for a lazy person, often someone who sleeps late or won't get up. Informal.",
+            "synonyms": [
+              "slacker",
+              "couch potato",
+              "sleepyhead",
+              "loafer"
+            ],
+            "antonyms": [
+              "go-getter",
+              "early bird",
+              "eager beaver"
+            ],
+            "examples": [
+              "Get up, lazybones, it's almost noon!",
+              "Our dog is a total lazybones; he sleeps on the couch all day."
+            ],
+            "historicalEvolution": "Formed from 'lazy' plus 'bones' in the 1590s, with 'bones' standing for the whole body. It has always been playful rather than harsh and is used for both singular and plural."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈleɪ zi",
-          "fastIpa": "ˈleɪzi",
-          "notes": "重音在第一音节；la- 读双元音 /leɪ/，海报标音的 ei 是简化写法，本卡按标准 IPA 写作 ˈleɪzi。"
+          "slowIpa": "/ˈleɪ.zi/",
+          "fastIpa": "/ˈleɪzi/",
+          "carefulSpeakerGuide": "Two syllables: LAY-zee. Stress the first syllable with the diphthong 'ay'. The middle consonant is a voiced z, not s.",
+          "fastSpeechFeatures": [
+            "The z is fully voiced between vowels: /ˈleɪzi/, never /ˈleɪsi/.",
+            "In 'too lazy to', 'to' reduces to /tə/: 'too LAY-zee-tuh'."
+          ],
+          "intonationAndChunking": "In 'I'm too LAZy to COOK' the beats fall on LAZ and COOK; in 'a LAZy SUNday' the stronger beat is on SUN.",
+          "keyDifference": "Voice the z (LAY-zee); an s sound ('lacy') changes the word."
         },
-        "usageNotes": "海报标音『leizi』为简化标音，本卡重标为 ˈleɪzi。注意 lazy 的双面性：形容人多为批评，形容时光（a lazy afternoon）则是舒服悠闲，别误读。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "lazy",
+              "explanation": "Comparative 'lazier', superlative 'laziest'. Used before nouns ('a lazy student', 'lazy writing') and after linking verbs ('I feel lazy'). Common pattern: 'too lazy to do something'. Adverb: 'lazily'; noun: 'laziness'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man lies sprawled on a couch in sweatpants surrounded by snack wrappers and an empty pizza box, half asleep with a TV remote in hand; medium-wide shot, soft afternoon light through closed blinds. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈleɪzi/"
       }
     },
     {
       "id": "05",
       "word": "aimless",
       "chinese": "无目标的",
-      "ipa": "ˈeɪmləs",
+      "ipa": "/ˈeɪmləs/",
       "image": "vocab/slacking-off/05.webp",
       "analysis": {
-        "sense": "Without a clear purpose or direction; drifting from one thing to the next with no goal.",
-        "definition": "Having no aim or plan; used for people, days, scrolling, or careers that wander without heading anywhere in particular.",
-        "examples": [
-          "After graduation he spent an aimless year at home.",
-          "I spent the afternoon in aimless scrolling."
-        ],
-        "forms": [
-          "aimlessly",
-          "aimlessness"
-        ],
-        "wordFamily": [
-          {
-            "word": "aim",
-            "pos": "noun",
-            "chinese": "目标；目的"
-          },
-          {
-            "word": "aim",
-            "pos": "verb",
-            "chinese": "瞄准；力求"
-          }
-        ],
-        "synonyms": [
-          "purposeless",
-          "directionless",
-          "drifting"
-        ],
-        "antonyms": [
-          "purposeful",
-          "focused",
-          "driven"
-        ],
-        "confusables": [
-          "aim",
-          "endless"
-        ],
-        "history": "由 aim（目标、瞄准）加 -less（没有）构成，字面就是『没有靶子』：箭不知道往哪射，人不知道往哪走，19 世纪起固定为『漫无目的』。",
-        "mnemonic": "aim 是靶心，-less 是没有：没有靶心的人，每一步都是 aimless。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'aimless' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏贬，书面口语都可用；形容状态（aimless scrolling）很常见，不一定是骂人品格。"
-        },
+        "translation": "漫无目的的；无目标的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是标准的共有形容词，无英式专有义项。",
+          "explanation": "Yes — 'aimless' is natural American English for a person, activity, or life without purpose or direction; it is often used as the adverb 'aimlessly'.",
           "evidence": [
-            "美国日常说法 aimless scrolling / an aimless afternoon",
-            "词典标注为通用英语，无英式标记"
+            "Common in American speech and writing: 'aimless scrolling', 'I felt aimless after graduation'.",
+            "The adverb is very frequent: 'wander aimlessly', 'drive around aimlessly'.",
+            "In casual speech Americans also say 'drifting' or 'lost'.",
+            "No regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "aimless",
+            "chinese": "漫无目的的；无目标的",
+            "ipa": "/ˈeɪmləs/",
+            "originalMeaning": "Without a clear purpose, goal, or direction; describing a person's life, an activity, or movement that wanders without heading anywhere.",
+            "synonyms": [
+              "directionless",
+              "purposeless",
+              "adrift",
+              "drifting",
+              "unfocused"
+            ],
+            "antonyms": [
+              "purposeful",
+              "focused",
+              "driven",
+              "goal-oriented"
+            ],
+            "examples": [
+              "After he lost his job, he spent a few aimless months playing video games.",
+              "An hour of aimless scrolling left her more tired than before."
+            ],
+            "historicalEvolution": "Formed from 'aim' plus '-less' in the early 1600s. 'Aim' comes from Old French 'esmer' (to estimate), from Latin 'aestimare'; the sense of a target or goal developed in the 1300s."
+          },
+          {
+            "term": "wander aimlessly",
+            "chinese": "漫无目的地闲逛",
+            "ipa": "/ˈwɑndɚ ˈeɪmləsli/",
+            "originalMeaning": "To walk or move around without a destination or plan; also used figuratively for drifting through life or a task.",
+            "synonyms": [
+              "drift",
+              "roam",
+              "meander",
+              "mill around"
+            ],
+            "antonyms": [
+              "head straight for",
+              "make a beeline for"
+            ],
+            "examples": [
+              "We wandered aimlessly around the mall until the movie started.",
+              "Without a plan, the meeting wandered aimlessly for an hour."
+            ],
+            "historicalEvolution": "'Aimlessly' (from 'aimless' plus '-ly') dates from the 1800s. Its pairing with 'wander' became a fixed collocation in modern English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈeɪm ləs",
-          "fastIpa": "ˈeɪmləs",
-          "notes": "重音在第一音节；ml 连读要顺，别在中间加元音读成三音节。"
+          "slowIpa": "/ˈeɪm.ləs/",
+          "fastIpa": "/ˈeɪmləs/",
+          "carefulSpeakerGuide": "Two syllables: AIM-less. Stress the first syllable with the diphthong 'ay'. Keep m and l both clear; the suffix is a weak 'luhs'.",
+          "fastSpeechFeatures": [
+            "The suffix '-less' reduces to /ləs/, not a strong 'less'.",
+            "In 'aimlessly' it becomes /ˈeɪmləsli/ with the stress still on AIM."
+          ],
+          "intonationAndChunking": "In 'a few AIMless MONTHS' beats fall on AIM and MONTHS; in 'WANdered AIMlessly' both stressed syllables carry beats.",
+          "keyDifference": "Make the suffix weak (/ləs/) and keep the m before l audible; do not say 'ame-LESS'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『浑浑噩噩的』，那是 muddled/groggy 的状态；aimless 的核心是『没有目标、漫无方向』，本卡 chinese 已订正为『无目标的』。"
+        "grammar": {
+          "structure": "Adjective (non-gradable in most uses)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "aimless",
+              "explanation": "Used before nouns ('aimless wandering', 'an aimless life') and after linking verbs ('I felt aimless'). Adverb: 'aimlessly'; noun: 'aimlessness'. Formed with '-less' (without), like 'pointless' and 'purposeless'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in a hoodie walks slowly alone through an empty suburban street at dusk, hands in pockets, looking at nothing in particular; wide shot, soft fading light, streetlights just turning on. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈeɪmləs/"
       }
     },
     {
       "id": "06",
       "word": "apathetic",
       "chinese": "无动于衷的",
-      "ipa": "ˌæpəˈθɛtɪk",
+      "ipa": "/ˌæpəˈθɛɾɪk/",
       "image": "vocab/slacking-off/06.webp",
       "analysis": {
-        "sense": "Showing no interest, enthusiasm, or concern about things that most people care about.",
-        "definition": "Feeling or showing little or no emotion or interest; the checked-out attitude of someone who has stopped caring about outcomes.",
-        "examples": [
-          "Voters were apathetic about the local election.",
-          "He gave an apathetic shrug when the project failed."
-        ],
-        "forms": [
-          "apathetically"
-        ],
-        "wordFamily": [
-          {
-            "word": "apathy",
-            "pos": "noun",
-            "chinese": "冷漠；无动于衷"
-          }
-        ],
-        "synonyms": [
-          "indifferent",
-          "uninterested",
-          "checked out"
-        ],
-        "antonyms": [
-          "enthusiastic",
-          "passionate",
-          "concerned"
-        ],
-        "confusables": [
-          "pathetic",
-          "sympathetic"
-        ],
-        "history": "源自希腊语 apatheia（无感受），由 a-（无）加 pathos（情感）构成，和 sympathy、pathetic 同根；字面就是『情感缺席』。",
-        "mnemonic": "apathy 里 a- 是『关掉』，pathos 是『感受』：把感受关掉，就是 apathetic。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'apathetic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气偏正式、略带书面感，新闻和评论里常见；日常口语里美国人更常说 checked out 或 just don't care。"
-        },
+        "translation": "冷漠的；无动于衷的；漠不关心的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 拼写混乱，本卡按标准美式读法 ˌæpəˈθɛtɪk 收录。",
+          "explanation": "Yes — 'apathetic' is common American English for showing no interest or concern, especially about politics, school, or work.",
           "evidence": [
-            "美国新闻里 voter apathy / apathetic voters 是固定搭配",
-            "美式发音中 th 读 /θ/，重音在第三音节"
+            "Frequent in American news about elections: 'apathetic voters', 'voter apathy'.",
+            "Teachers and parents use it for disengaged teenagers: 'He's totally apathetic about school'.",
+            "In casual speech people also say 'checked out' or 'just doesn't care'.",
+            "No regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "apathetic",
+            "chinese": "冷漠的；无动于衷的",
+            "ipa": "/ˌæpəˈθɛtɪk/",
+            "originalMeaning": "Showing little or no interest, enthusiasm, or concern, especially about things others think are important. Neutral to slightly formal.",
+            "synonyms": [
+              "indifferent",
+              "uninterested",
+              "unconcerned",
+              "checked out",
+              "listless"
+            ],
+            "antonyms": [
+              "passionate",
+              "enthusiastic",
+              "engaged",
+              "concerned"
+            ],
+            "examples": [
+              "Young voters are often called apathetic, but turnout has been rising.",
+              "By senior year, he was so apathetic that he stopped turning in homework."
+            ],
+            "historicalEvolution": "Formed in the 1700s from 'apathy', from Greek 'apatheia' (freedom from suffering or emotion), from 'a-' (without) and 'pathos' (feeling). The Stoics prized apatheia as calm; in English it came to mean a lack of interest or concern."
+          },
+          {
+            "term": "apathy",
+            "chinese": "冷漠；无动于衷",
+            "ipa": "/ˈæpəθi/",
+            "originalMeaning": "A lack of interest, enthusiasm, or concern; the state of not caring.",
+            "synonyms": [
+              "indifference",
+              "disinterest",
+              "lethargy",
+              "unconcern"
+            ],
+            "antonyms": [
+              "enthusiasm",
+              "passion",
+              "interest",
+              "concern"
+            ],
+            "examples": [
+              "Voter apathy is a big problem in local elections.",
+              "The team's apathy showed in the fourth quarter."
+            ],
+            "historicalEvolution": "From Greek 'apatheia' through Latin and French, entering English around 1600 with the Stoic sense of freedom from passion; the negative sense of not caring became dominant by the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæ pə ˈθɛ tɪk",
-          "fastIpa": "ˌæpəˈθɛtɪk",
-          "notes": "四音节，重音在第三音节 θɛ；开头的 æ 别弱读没了，th 是咬舌音。"
+          "slowIpa": "/ˌæ.pə.ˈθɛ.tɪk/",
+          "fastIpa": "/ˌæpəˈθɛɾɪk/",
+          "carefulSpeakerGuide": "Four syllables: ap-uh-THET-ik. Main stress on the third syllable, a lighter beat on the first. The 'th' is voiceless /θ/, tongue between the teeth, not s or f. Compare the noun APathy, stressed on the first syllable.",
+          "fastSpeechFeatures": [
+            "Flap t: the t between the stressed vowel and '-ic' becomes /ɾ/: /ˌæpəˈθɛɾɪk/.",
+            "The second syllable reduces to a schwa: 'ap-uh'."
+          ],
+          "intonationAndChunking": "In 'apaTHETic VOTers' beats fall on THET and VOT. Note the stress shift: apaTHETic but APathy.",
+          "keyDifference": "Pronounce a real /θ/ (tongue between teeth), not 's' ('apa-SET-ic'), and stress the third syllable."
         },
-        "usageNotes": "apathetic 和 pathetic 只差一个 a-：pathetic 是『可怜的/差劲的』，千万别混。摆烂语境里 apathetic 指『对结果已经无所谓』。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "apathetic",
+              "explanation": "Gradable: 'very apathetic', 'increasingly apathetic'. Used before nouns ('apathetic students') and after linking verbs ('they seem apathetic'). Takes 'about' or 'toward': 'apathetic about politics'. Noun: 'apathy'; adverb: 'apathetically'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a high school classroom, a teenage student slumps in his chair, chin on his hand, staring blankly out the window while the teacher talks at the front; medium shot, flat daylight, classmates slightly out of focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæpəˈθɛɾɪk/"
       }
     },
     {
       "id": "07",
       "word": "stagnant",
       "chinese": "停滞不前的",
-      "ipa": "ˈstæɡnənt",
+      "ipa": "/ˈstæɡnənt/",
       "image": "vocab/slacking-off/07.webp",
       "analysis": {
-        "sense": "Not growing, developing, or moving forward; stuck at the same level for a long time.",
-        "definition": "Showing no activity or growth: stagnant water sits still and goes bad, and a stagnant career, economy, or routine stays stuck in place.",
-        "examples": [
-          "His career felt stagnant after three years in the same role.",
-          "Stagnant water attracts mosquitoes."
-        ],
-        "forms": [
-          "stagnantly"
-        ],
-        "wordFamily": [
-          {
-            "word": "stagnate",
-            "pos": "verb",
-            "chinese": "停滞；不发展"
-          },
-          {
-            "word": "stagnation",
-            "pos": "noun",
-            "chinese": "停滞；萧条"
-          }
-        ],
-        "synonyms": [
-          "stuck",
-          "flat",
-          "inactive"
-        ],
-        "antonyms": [
-          "growing",
-          "thriving",
-          "dynamic"
-        ],
-        "confusables": [
-          "stagnate",
-          "pregnant"
-        ],
-        "history": "源自拉丁语 stagnum（一潭死水、池塘），stagnant 的原图景就是『不流动的水』；水不流会发臭，事业不流会发霉，隐喻一直没变。",
-        "mnemonic": "先想一潭死水：不流、不动、慢慢发臭——stagnant 的 career 和 economy 都是这幅图。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'stagnant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，经济和职业语境的标准用词；形容人时指『状态停滞』，不是指人品懒惰。"
-        },
+        "translation": "停滞不前的；不流动的；死气沉沉的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；经济报道里的标准词，两地用法一致。",
+          "explanation": "Yes — 'stagnant' is standard American English for water that does not flow and, figuratively, for careers, wages, or economies that are not growing.",
           "evidence": [
-            "美国经济报道高频词 stagnant wages / a stagnant economy",
-            "美式发音 ˈstæɡnənt，g 要发出来"
+            "Very common in American economic news: 'stagnant wages', 'a stagnant economy'.",
+            "Used about careers and personal growth: 'I feel stagnant in my job'.",
+            "Literal use is common in health warnings: 'stagnant water breeds mosquitoes'.",
+            "Same meaning in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "stagnant",
+            "chinese": "停滞不前的；不流动的",
+            "ipa": "/ˈstæɡnənt/",
+            "originalMeaning": "Not moving, growing, or developing; literally, of water or air, still and often stale or foul.",
+            "synonyms": [
+              "stalled",
+              "static",
+              "stuck",
+              "sluggish",
+              "flat"
+            ],
+            "antonyms": [
+              "growing",
+              "thriving",
+              "dynamic",
+              "flowing"
+            ],
+            "examples": [
+              "After five years in the same role, I felt my career had gone stagnant.",
+              "Empty flowerpots full of stagnant water attract mosquitoes."
+            ],
+            "historicalEvolution": "From Latin 'stagnans', present participle of 'stagnare' (to form a pool of standing water), from 'stagnum' (pond). It entered English in the 1660s for still water; the figurative sense of not developing followed in the 1700s."
+          },
+          {
+            "term": "stagnant wages",
+            "chinese": "工资停滞",
+            "ipa": "/ˈstæɡnənt ˈweɪdʒɪz/",
+            "originalMeaning": "Pay that stays the same or barely rises over time, especially when prices are rising; a common phrase in American economic debate.",
+            "synonyms": [
+              "flat wages",
+              "frozen pay",
+              "wage stagnation"
+            ],
+            "antonyms": [
+              "rising wages",
+              "pay raises",
+              "wage growth"
+            ],
+            "examples": [
+              "Stagnant wages and high rent are pushing young people out of the city.",
+              "The report blamed stagnant wages for the drop in consumer spending."
+            ],
+            "historicalEvolution": "A collocation that became frequent in American political and economic writing from the 1980s onward, alongside the noun 'stagnation' and the coinage 'stagflation' (1965)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈstæɡ nənt",
-          "fastIpa": "ˈstæɡnənt",
-          "notes": "重音在第一音节；中间 g 别吞掉，读成『斯泰格嫩特』的连读感。"
+          "slowIpa": "/ˈstæɡ.nənt/",
+          "fastIpa": "/ˈstæɡnənt/",
+          "carefulSpeakerGuide": "Two syllables: STAG-nunt. Stress the first syllable with the wide American 'a' of 'cat'. The g and n are pronounced separately, not as the 'ny' in Spanish. The second syllable is weak 'nunt'.",
+          "fastSpeechFeatures": [
+            "The g is often unreleased before n: /ˈstæɡ̚nənt/.",
+            "Final t is glottal or unreleased before a consonant: 'stagnant wages' /ˈstæɡnənʔ ˈweɪdʒɪz/."
+          ],
+          "intonationAndChunking": "In 'STAGnant WAges' both words carry beats, the stronger on WA; in 'my career went STAGnant' the adjective takes the final fall.",
+          "keyDifference": "Keep the g audible before n (STAG-nunt) and reduce the second vowel to a schwa."
         },
-        "usageNotes": "⚠️ 海报把 stagnant 的 gloss 写成『躺平』，是误译：躺平是 lie flat，stagnant 是『停滞不前』（水、经济、职业生涯），本卡已订正。它描述的是结果状态，不是主动摆烂的态度。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "stagnant",
+              "explanation": "Used before nouns ('stagnant growth', 'stagnant water') and after linking verbs ('sales remained stagnant', 'I feel stagnant'). Verb: 'stagnate' (sales stagnated); noun: 'stagnation'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a dim cubicle office, a middle-aged worker sits motionless at the same cluttered desk, staring at a monitor, with dusty plants and faded decorations around him; medium shot, flat greenish fluorescent light, screen content out of focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈstæɡnənt/"
       }
     },
     {
       "id": "08",
       "word": "demotivated",
       "chinese": "失去动力的",
-      "ipa": "diˈmoʊtɪˌveɪtɪd",
+      "ipa": "/diˈmoʊɾəveɪɾɪd/",
       "image": "vocab/slacking-off/08.webp",
       "analysis": {
-        "sense": "Having lost the drive or enthusiasm to do something you used to care about.",
-        "definition": "Feeling less eager or willing to work or try, usually because of setbacks, boredom, or feeling unappreciated.",
-        "examples": [
-          "After the reorg, half the team felt demotivated.",
-          "Bad feedback handled poorly can leave new hires demotivated."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "motivate",
-            "pos": "verb",
-            "chinese": "激励；调动积极性"
-          },
-          {
-            "word": "motivation",
-            "pos": "noun",
-            "chinese": "动力；积极性"
-          },
-          {
-            "word": "demotivate",
-            "pos": "verb",
-            "chinese": "使失去动力"
-          }
-        ],
-        "synonyms": [
-          "unmotivated",
-          "discouraged",
-          "checked out"
-        ],
-        "antonyms": [
-          "motivated",
-          "driven",
-          "energized"
-        ],
-        "confusables": [
-          "unmotivated",
-          "motivated"
-        ],
-        "history": "由 de-（去掉）加 motivated（有动力的）构成，字面就是『动力被抽走』；是现代职场心理与管理语境里长出来的词，强调状态的变化过程。",
-        "mnemonic": "de- 是『卸掉』：motivated 前面加 de-，动力就像电池被拔掉一样没了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'demotivated' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场语境常用，强调『原本有、后来没了』的过程感；比 unmotivated 多一层『被打击到』的意味。"
-        },
+        "translation": "失去动力的；积极性受挫的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；现代管理与 HR 语境词，两地写法一致。",
+          "explanation": "Yes — 'demotivated' is used in American English, especially in workplace and HR contexts, for someone who has lost drive because of something; in everyday speech Americans often say 'unmotivated' or 'burned out'.",
           "evidence": [
-            "美国职场文章常用 demotivated employees / feel demotivated",
-            "与 unmotivated 的分工在两地英语里一致"
+            "Common in American management and HR writing: 'demotivated employees'.",
+            "In casual speech 'unmotivated', 'burned out', or 'checked out' is more frequent.",
+            "Implies a cause (a setback, poor management), unlike 'unmotivated', which can be a general state.",
+            "Somewhat more frequent in British English, but standard in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "demotivated",
+            "chinese": "失去动力的；积极性受挫的",
+            "ipa": "/diˈmoʊtəˌveɪtɪd/",
+            "originalMeaning": "Having lost enthusiasm or the will to work or try, usually because of something that happened, such as criticism, setbacks, or feeling unappreciated.",
+            "synonyms": [
+              "discouraged",
+              "disheartened",
+              "burned out",
+              "deflated",
+              "checked out"
+            ],
+            "antonyms": [
+              "motivated",
+              "inspired",
+              "energized",
+              "fired up"
+            ],
+            "examples": [
+              "The team got demotivated after the third round of layoffs.",
+              "I felt totally demotivated when my manager rejected my proposal without reading it."
+            ],
+            "historicalEvolution": "Formed in the 20th century from the prefix 'de-' (removing) plus 'motivate' (1863, from 'motive'). 'Demotivate' is recorded from the 1960s, mainly in business and psychology writing."
+          },
+          {
+            "term": "burned out",
+            "chinese": "精疲力竭的；倦怠的",
+            "ipa": "/ˌbɝnd ˈaʊt/",
+            "originalMeaning": "Exhausted and unmotivated, physically and emotionally, from prolonged stress or overwork. Very common in American speech.",
+            "synonyms": [
+              "exhausted",
+              "drained",
+              "fried",
+              "worn out"
+            ],
+            "antonyms": [
+              "refreshed",
+              "energized",
+              "recharged"
+            ],
+            "examples": [
+              "A lot of nurses felt burned out after the pandemic.",
+              "I'm so burned out that I need a real vacation, not just a long weekend."
+            ],
+            "historicalEvolution": "From the literal image of a fire or engine that has used up its fuel. The psychological term 'burnout' was popularized by American psychologist Herbert Freudenberger in 1974; 'burned out' is the usual American spelling, 'burnt out' more British."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "di ˈmoʊ tɪ ˌveɪ tɪd",
-          "fastIpa": "diˈmoʊtɪˌveɪtɪd",
-          "notes": "重音在第二音节 moʊ；美式 o 读 /oʊ/ 双元音，别读成单音。"
+          "slowIpa": "/di.ˈmoʊ.tə.ˌveɪ.tɪd/",
+          "fastIpa": "/diˈmoʊɾəveɪɾɪd/",
+          "carefulSpeakerGuide": "Five syllables: dee-MO-tuh-vay-tid. Main stress on MO, a lighter beat on 'vay'. The 'o' is the diphthong 'oh'. Both t's are usually flapped in natural American speech.",
+          "fastSpeechFeatures": [
+            "Flap t twice: 'mo-DUH-vay-did' /ˈmoʊɾəveɪɾɪd/.",
+            "The '-ed' ending is a full syllable /ɪd/ because the stem ends in t."
+          ],
+          "intonationAndChunking": "In 'the TEAM got deMOtivated' the main beat falls on MO; 'got' is light.",
+          "keyDifference": "Pronounce '-ed' as an extra syllable (-tid/-did), and use the diphthong /oʊ/ in MO, not a flat 'mo'."
         },
-        "usageNotes": "demotivated vs unmotivated：前者是『被弄得没动力』（有外因、有过程），后者是『本来就没动力』（状态）。海报把两词分开列，正是这个区别。"
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "demotivated",
+              "explanation": "A past participle used as an adjective: 'feel demotivated', 'get demotivated', 'demotivated staff'. Verb: 'demotivate' (something demotivates someone); adjective for the cause: 'demotivating' ('a demotivating meeting'). Compare 'unmotivated', a general lack of motivation."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a glass-walled meeting room, a young employee slumps at the table with his head in his hand, a rejected proposal pushed away in front of him, while a manager walks out of the room; medium shot, cool overcast window light, papers blank. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/diˈmoʊɾəveɪɾɪd/"
       }
     },
     {
       "id": "09",
       "word": "sloppy",
       "chinese": "马虎的",
-      "ipa": "ˈslɑpi",
+      "ipa": "/ˈslɑpi/",
       "image": "vocab/slacking-off/09.webp",
       "analysis": {
-        "sense": "Done carelessly and without enough attention to detail; messy and below standard.",
-        "definition": "Careless and untidy in how something is done or presented: sloppy work, a sloppy report, sloppy handwriting.",
-        "examples": [
-          "The report was full of sloppy errors.",
-          "He's a smart engineer but a sloppy tester."
-        ],
-        "forms": [
-          "sloppier",
-          "sloppiest",
-          "sloppily"
-        ],
-        "wordFamily": [
-          {
-            "word": "slop",
-            "pos": "noun",
-            "chinese": "泔水；溢出的液体"
-          }
-        ],
-        "synonyms": [
-          "careless",
-          "messy",
-          "slapdash"
-        ],
-        "antonyms": [
-          "careful",
-          "neat",
-          "meticulous"
-        ],
-        "confusables": [
-          "sloping",
-          "sleepy"
-        ],
-        "history": "源自 slop（泥浆、泔水）加 -y：像泥浆一样糊成一团，就是 sloppy 的画面；18 世纪先指『泥泞的』，后转指做事『糊弄、马虎』。",
-        "mnemonic": "sloppy 的画面是泥浆糊墙：活干得跟糊泥一样，就是马虎。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'sloppy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，语气直接；评价同事工作 sloppy 是明确批评，职场书面里可换用 careless 或 below standard。"
-        },
+        "translation": "马虎的；草率的；邋遢的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式口语里 sloppy work 是极常见的评价搭配。",
+          "explanation": "Yes — 'sloppy' is an everyday American word for careless, messy work or appearance, used constantly at school, work, and in sports.",
           "evidence": [
-            "美国职场日常说法 sloppy work / sloppy code",
-            "美式发音 ˈslɑpi，o 读 /ɑ/"
+            "Very common in American speech: 'sloppy work', 'sloppy handwriting', 'a sloppy game'.",
+            "Sports commentators use it for error-filled play: 'sloppy defense'.",
+            "Also used for loose, untidy clothing or appearance: 'a sloppy sweater'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "sloppy",
+            "chinese": "马虎的；草率的",
+            "ipa": "/ˈslɑpi/",
+            "originalMeaning": "Done carelessly and without attention to detail, resulting in mistakes or mess; also untidy in appearance. Informal but universal.",
+            "synonyms": [
+              "careless",
+              "messy",
+              "slapdash",
+              "slipshod",
+              "shoddy"
+            ],
+            "antonyms": [
+              "careful",
+              "meticulous",
+              "neat",
+              "precise"
+            ],
+            "examples": [
+              "The report was full of sloppy mistakes, like misspelled client names.",
+              "The team played a sloppy first half with three turnovers."
+            ],
+            "historicalEvolution": "From 'slop' (mud, spilled liquid), probably from Old English 'sloppe'. 'Sloppy' first meant 'wet and muddy' in the early 1700s; by the 1800s it also meant careless or untidy."
+          },
+          {
+            "term": "sloppy work",
+            "chinese": "粗制滥造的工作",
+            "ipa": "/ˈslɑpi ˈwɝk/",
+            "originalMeaning": "Work done carelessly, with avoidable errors or poor finish.",
+            "synonyms": [
+              "shoddy work",
+              "careless work",
+              "half-baked work"
+            ],
+            "antonyms": [
+              "careful work",
+              "quality work",
+              "meticulous work"
+            ],
+            "examples": [
+              "The contractor's sloppy work left gaps around every window.",
+              "I'd rather you take an extra day than turn in sloppy work."
+            ],
+            "historicalEvolution": "A common collocation since the early 20th century, based on the 'careless' sense of 'sloppy'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslɑ pi",
-          "fastIpa": "ˈslɑpi",
-          "notes": "重音在第一音节；美式 o 是开大口的 /ɑ/，别读成英式的圆唇音。"
+          "slowIpa": "/ˈslɑ.pi/",
+          "fastIpa": "/ˈslɑpi/",
+          "carefulSpeakerGuide": "Two syllables: SLAH-pee. Stress the first syllable with the open American 'ah' of 'father', not a rounded 'o'. Keep s and l together.",
+          "fastSpeechFeatures": [
+            "The p between vowels is short and unaspirated: /ˈslɑpi/.",
+            "In 'sloppy work' the final /i/ glides into /w/ without a break."
+          ],
+          "intonationAndChunking": "In 'SLOPpy MIStakes' both words carry beats, the stronger on MIS.",
+          "keyDifference": "Use the open American /ɑ/ (SLAH-pee), not a British rounded /ɒ/, and do not split s and l."
         },
-        "usageNotes": "sloppy 还有一义是穿着邋遢（a sloppy outfit）；摆烂语境里取『做事马虎、糊弄』义，和 careless 的区别是 sloppy 更强调成品看得见的粗糙。⚠️ 同词不同侧重（与姊妹帖区分）：《形容邋遢》主题的 sloppy 主收『邋遢的』（外表、穿着不整洁），本条主收『马虎的』（做事糊弄），同一个词两帖各取一面，配合着记。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sloppy",
+              "explanation": "Comparative 'sloppier', superlative 'sloppiest'. Used before nouns ('sloppy writing') and after linking verbs ('your work is getting sloppy'). Adverb: 'sloppily'; noun: 'sloppiness'. Food sense: 'sloppy joe' (a loose ground-beef sandwich)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a close view of a freshly painted wall where the paint has dripped and smeared onto the window frame and outlet cover, a careless worker's brush lying on the floor; medium close shot, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈslɑpi/"
       }
     },
     {
       "id": "10",
       "word": "unmotivated",
       "chinese": "缺乏积极性的",
-      "ipa": "ʌnˈmoʊtɪˌveɪtɪd",
+      "ipa": "/ənˈmoʊɾəveɪɾɪd/",
       "image": "vocab/slacking-off/10.webp",
       "analysis": {
-        "sense": "Not having the interest or drive to do something; lacking motivation in general.",
-        "definition": "Without motivation or enthusiasm for a task or goal; describes a general state rather than a reaction to one setback.",
-        "examples": [
-          "He's smart but totally unmotivated about job hunting.",
-          "An unmotivated team will miss every deadline."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "motivate",
-            "pos": "verb",
-            "chinese": "激励"
-          },
-          {
-            "word": "motivation",
-            "pos": "noun",
-            "chinese": "动力；积极性"
-          }
-        ],
-        "synonyms": [
-          "demotivated",
-          "apathetic",
-          "disengaged"
-        ],
-        "antonyms": [
-          "motivated",
-          "driven",
-          "ambitious"
-        ],
-        "confusables": [
-          "demotivated"
-        ],
-        "history": "由 un-（不）加 motivated（有动力的）构成，直白的否定式构词；与 demotivated 的分工靠前缀：un- 表状态，de- 表『被剥夺』的过程。",
-        "mnemonic": "un- 是红叉，motivated 是动力：动力上打个红叉，就是 unmotivated。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'unmotivated' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性描述词，评价和自述都可用；语气比 lazy 温和，是 HR 和绩效语境里更体面的说法。"
-        },
+        "translation": "缺乏动力的；没有积极性的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，构词与用法两地一致。",
+          "explanation": "Yes — 'unmotivated' is common American English for lacking the drive or interest to do something, used in everyday talk about school, work, and exercise.",
           "evidence": [
-            "美国绩效语境常用 unmotivated employees",
-            "美式发音中 mo 读 /moʊ/"
+            "Frequent in American speech: 'I'm feeling so unmotivated today'.",
+            "Describes a general state, while 'demotivated' implies something caused the loss of drive.",
+            "Also means 'without a reason' in formal or legal use: 'an unmotivated attack'.",
+            "No regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "unmotivated",
+            "chinese": "缺乏动力的；没有积极性的",
+            "ipa": "/ʌnˈmoʊtəˌveɪtɪd/",
+            "originalMeaning": "Lacking the interest, energy, or desire to do something; separately, in formal use, done without an apparent reason.",
+            "synonyms": [
+              "unenthusiastic",
+              "listless",
+              "apathetic",
+              "uninspired",
+              "lazy"
+            ],
+            "antonyms": [
+              "motivated",
+              "driven",
+              "eager",
+              "ambitious"
+            ],
+            "examples": [
+              "I've been so unmotivated to work out since the weather turned cold.",
+              "Some students seem unmotivated until they find a subject they love."
+            ],
+            "historicalEvolution": "Formed from 'un-' plus 'motivated' (from 'motivate', 1863). The sense 'without a motive' appeared first in the early 1900s; the sense 'lacking drive' became common from the mid-20th century."
+          },
+          {
+            "term": "lack motivation",
+            "chinese": "缺乏动力",
+            "ipa": "/ˈlæk ˌmoʊtəˈveɪʃən/",
+            "originalMeaning": "To not have the drive or reason needed to start or keep doing something.",
+            "synonyms": [
+              "have no drive",
+              "feel unmotivated",
+              "lose interest"
+            ],
+            "antonyms": [
+              "be motivated",
+              "be driven"
+            ],
+            "examples": [
+              "Many remote workers say they lack motivation in the afternoon.",
+              "He doesn't lack talent; he lacks motivation."
+            ],
+            "historicalEvolution": "'Motivation' entered English around 1870 and became a core psychology term in the 20th century; 'lack motivation' is its most common verb collocation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌn ˈmoʊ tɪ ˌveɪ tɪd",
-          "fastIpa": "ʌnˈmoʊtɪˌveɪtɪd",
-          "notes": "主重音在第二音节；un- 读 /ʌn/，别读成『安』的轻音一带而过也行，但别丢。"
+          "slowIpa": "/ʌn.ˈmoʊ.tə.ˌveɪ.tɪd/",
+          "fastIpa": "/ənˈmoʊɾəveɪɾɪd/",
+          "carefulSpeakerGuide": "Five syllables: un-MO-tuh-vay-tid. Main stress on MO. Both t's flap in natural American speech, so it sounds like 'un-MO-duh-vay-did'.",
+          "fastSpeechFeatures": [
+            "Flap t twice: /ˈmoʊɾəveɪɾɪd/.",
+            "The prefix 'un-' may weaken to /ən/ in fast speech."
+          ],
+          "intonationAndChunking": "In 'I'm so unMOtivated toDAY' beats fall on MO and DAY, with the strongest on MO in an emphatic complaint.",
+          "keyDifference": "Keep '-ed' as its own syllable (-tid/-did) and stress MO, not 'UN'."
         },
-        "usageNotes": "和 demotivated 的分工见 demotivated 条：unmotivated 是『一直没这股劲』。摆烂自嘲时美国人更常说 I just can't bring myself to care，但写评价时 unmotivated 最稳。"
+        "grammar": {
+          "structure": "Adjective (participial, gradable)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "unmotivated",
+              "explanation": "Used after linking verbs ('feel unmotivated') and before nouns ('unmotivated students'). Common pattern: 'unmotivated to do something'. Gradable: 'very unmotivated', 'completely unmotivated'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in workout clothes sits on her bedroom floor next to an unopened yoga mat and dumbbells, staring at her phone with a bored expression; medium shot, gray morning light through a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ənˈmoʊɾəveɪɾɪd/"
       }
     },
     {
       "id": "11",
       "word": "procrastinate",
       "chinese": "拖延",
-      "ipa": "proʊˈkræstɪˌneɪt",
+      "ipa": "/prəˈkræstəneɪt/",
       "image": "vocab/slacking-off/11.webp",
       "analysis": {
-        "sense": "To keep putting off something you need to do, usually because it feels unpleasant or hard.",
-        "definition": "To delay doing a task until later, often until the last possible moment, even though you know you should start now.",
-        "examples": [
-          "I procrastinated on my taxes until April 14th.",
-          "Stop procrastinating and send the email."
-        ],
-        "forms": [
-          "procrastinated",
-          "procrastinating",
-          "procrastinates"
-        ],
-        "wordFamily": [
-          {
-            "word": "procrastination",
-            "pos": "noun",
-            "chinese": "拖延；拖延症"
-          },
-          {
-            "word": "procrastinator",
-            "pos": "noun",
-            "chinese": "拖延的人"
-          }
-        ],
-        "synonyms": [
-          "put off",
-          "delay",
-          "drag your feet"
-        ],
-        "antonyms": [
-          "get started",
-          "jump in",
-          "tackle"
-        ],
-        "confusables": [
-          "procrastination"
-        ],
-        "history": "源自拉丁语 procrastinare：pro-（向前）加 cras（明天）——字面就是『把事情推到明天』，词源本身就是拖延症的定义。",
-        "mnemonic": "pro- 加 cras（明天）：procrastinate 的词源就是一句『明天再说』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'procrastinate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性动词，自嘲和批评都可用；名词 procrastination 对应中文『拖延症』，是美国人自嘲的高频词。"
-        },
+        "translation": "拖延；耽搁",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；是心理学与效率类内容的标准词，两地无差异。",
+          "explanation": "Yes — 'procrastinate' is the standard American word for putting off tasks, used widely and without sounding formal, especially among students and office workers.",
           "evidence": [
-            "美国效率类内容高频词 chronic procrastination",
-            "美式发音 proʊˈkræstɪˌneɪt，重音在第二音节"
+            "Very common in American conversation: 'I procrastinated all weekend', 'Stop procrastinating'.",
+            "The noun 'procrastination' is everywhere in American self-help and college culture.",
+            "Casual alternatives: 'put off', 'drag my feet', 'leave it to the last minute'.",
+            "No regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "procrastinate",
+            "chinese": "拖延",
+            "ipa": "/prəˈkræstəˌneɪt/",
+            "originalMeaning": "To keep delaying something you should do, usually because it is unpleasant, boring, or hard, often until the last possible moment.",
+            "synonyms": [
+              "put off",
+              "stall",
+              "drag your feet",
+              "dawdle",
+              "delay"
+            ],
+            "antonyms": [
+              "get it done",
+              "act promptly",
+              "get a head start"
+            ],
+            "examples": [
+              "I always procrastinate on my taxes until the week before they're due.",
+              "She procrastinated by reorganizing her entire closet instead of studying."
+            ],
+            "historicalEvolution": "From Latin 'procrastinare' (to put off until tomorrow), from 'pro-' (forward) and 'crastinus' (belonging to tomorrow), from 'cras' (tomorrow). It entered English in the 1580s."
+          },
+          {
+            "term": "put off",
+            "chinese": "推迟；拖延",
+            "ipa": "/ˌpʊt ˈɔf/",
+            "originalMeaning": "To delay doing something until a later time, often without a good reason. Informal and very common.",
+            "synonyms": [
+              "postpone",
+              "procrastinate",
+              "delay",
+              "push back"
+            ],
+            "antonyms": [
+              "get on with",
+              "tackle",
+              "deal with now"
+            ],
+            "examples": [
+              "I keep putting off calling the dentist.",
+              "Don't put it off; just send the email now."
+            ],
+            "historicalEvolution": "'Put off' in the sense of delaying is recorded from the 1500s, built on 'put' plus the adverb 'off' (away). It remains the everyday spoken equivalent of 'procrastinate'."
+          },
+          {
+            "term": "leave it to the last minute",
+            "chinese": "拖到最后一刻",
+            "ipa": "/ˈliv ɪt tə ðə ˈlæst ˈmɪnɪt/",
+            "originalMeaning": "To wait until just before a deadline to do something.",
+            "synonyms": [
+              "cut it close",
+              "wait until the eleventh hour",
+              "cram"
+            ],
+            "antonyms": [
+              "plan ahead",
+              "get a head start"
+            ],
+            "examples": [
+              "I always leave packing to the last minute and forget something.",
+              "If you leave it to the last minute, the flights will be expensive."
+            ],
+            "historicalEvolution": "'Last minute' meaning 'the latest possible time' is recorded from the early 1900s; the adjective form 'last-minute' followed. Americans also say 'wait until the last minute'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "proʊ ˈkræs tɪ ˌneɪt",
-          "fastIpa": "proʊˈkræstɪˌneɪt",
-          "notes": "重音在第二音节；词尾 -nate 读 /neɪt/，别弱读成『内特』的短音。"
+          "slowIpa": "/prə.ˈkræ.stə.ˌneɪt/",
+          "fastIpa": "/prəˈkræstəneɪt/",
+          "carefulSpeakerGuide": "Four syllables: pruh-KRAS-tuh-nate. Main stress on KRAS, a lighter beat on 'nate'. The first syllable is weak (some speakers say 'pro'). Keep the k-r cluster tight.",
+          "fastSpeechFeatures": [
+            "The first and third syllables reduce to schwa: /prəˈkræstəneɪt/.",
+            "In 'procrastinating' the t before '-ing' flaps: /prəˈkræstəneɪɾɪŋ/."
+          ],
+          "intonationAndChunking": "In 'stop proCRAStinating' the main beat falls on CRAS; in 'I keep PUTting it OFF' the particle OFF takes the final stress.",
+          "keyDifference": "Stress the second syllable, KRAS, and keep the first syllable light; do not say 'PRO-crastinate'."
         },
-        "usageNotes": "procrastinate 是不及物动词：procrastinate on something；别说 procrastinate something。摆烂和拖延的区别：拖延是『迟早会做但一直拖』，摆烂是『干脆不打算做』。"
+        "grammar": {
+          "structure": "Intransitive verb",
+          "points": [
+            {
+              "label": "Intransitive verb",
+              "excerpt": "procrastinate",
+              "explanation": "Regular: procrastinates, procrastinated, procrastinating. Usually takes no object; the task is introduced by 'on' ('procrastinate on a project') or the -ing form shows how ('procrastinate by watching videos'). Do not say 'procrastinate my homework'; use 'put off my homework'. Noun: 'procrastination'; person: 'procrastinator'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a college student sits at a desk piled with textbooks and a blank notebook, but is instead absorbed in watching videos on her phone, a wall clock showing late night behind her; medium shot, warm desk-lamp light in a dark dorm room, no readable text. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prəˈkræstəneɪt/"
       }
     },
     {
       "id": "12",
       "word": "careless",
       "chinese": "粗心的",
-      "ipa": "ˈkɛrləs",
+      "ipa": "/ˈkɛrləs/",
       "image": "vocab/slacking-off/12.webp",
       "analysis": {
-        "sense": "Not giving enough attention or thought to what you are doing, so mistakes happen.",
-        "definition": "Not careful enough; making mistakes because you rushed or did not pay attention, rather than because you lack ability.",
-        "examples": [
-          "One careless typo in the contract caused a huge argument.",
-          "He was careless with the customer's data."
-        ],
-        "forms": [
-          "more careless",
-          "most careless",
-          "carelessly"
-        ],
-        "wordFamily": [
-          {
-            "word": "carelessness",
-            "pos": "noun",
-            "chinese": "粗心；疏忽"
-          },
-          {
-            "word": "careful",
-            "pos": "adjective",
-            "chinese": "仔细的"
-          }
-        ],
-        "synonyms": [
-          "sloppy",
-          "negligent",
-          "inattentive"
-        ],
-        "antonyms": [
-          "careful",
-          "attentive",
-          "thorough"
-        ],
-        "confusables": [
-          "carefree",
-          "reckless"
-        ],
-        "history": "由 care（在意）加 -less（没有）构成，字面『不在意』；从中古英语起就是『不小心』，核心从来不是能力问题，而是注意力缺席。",
-        "mnemonic": "care 加 -less：在意被拿掉，错误就进来了——careless 的错都是『没上心』的错。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'careless' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性常用词，学校职场都常见；语气比 sloppy 正式一点，比 negligent 轻，不带法律意味。"
-        },
+        "translation": "粗心的；疏忽的；不小心的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，基础形容词，无地域差异。",
+          "explanation": "Yes — 'careless' is the standard American word for not paying enough attention, leading to mistakes or harm.",
           "evidence": [
-            "美国职场说法 a careless mistake / careless errors",
-            "美式发音 ˈkɛrləs 带 r 音"
+            "Very common in American schools and workplaces: 'a careless mistake', 'careless driving'.",
+            "Neutral and universal; fits speech and writing.",
+            "Milder and more everyday than the legal-sounding 'negligent'.",
+            "No regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "careless",
+            "chinese": "粗心的；疏忽的",
+            "ipa": "/ˈkɛrləs/",
+            "originalMeaning": "Not giving enough attention or thought to what you are doing, so that mistakes, damage, or harm result.",
+            "synonyms": [
+              "sloppy",
+              "negligent",
+              "thoughtless",
+              "inattentive",
+              "reckless"
+            ],
+            "antonyms": [
+              "careful",
+              "attentive",
+              "meticulous",
+              "cautious"
+            ],
+            "examples": [
+              "I lost points on the test for careless mistakes, not because I didn't know the material.",
+              "It was careless of me to leave the car unlocked."
+            ],
+            "historicalEvolution": "From Old English 'carleas' (free from care or anxiety), from 'caru' (care) plus '-leas' (without). The original sense was 'untroubled'; the sense 'not taking care, negligent' developed by the 1500s."
+          },
+          {
+            "term": "careless mistake",
+            "chinese": "粗心造成的错误",
+            "ipa": "/ˈkɛrləs mɪˈsteɪk/",
+            "originalMeaning": "An error caused by lack of attention rather than lack of knowledge or skill.",
+            "synonyms": [
+              "silly mistake",
+              "slip",
+              "oversight",
+              "typo"
+            ],
+            "antonyms": [
+              "deliberate choice"
+            ],
+            "examples": [
+              "Double-check your math to avoid careless mistakes.",
+              "One careless mistake in the code took the website down for an hour."
+            ],
+            "historicalEvolution": "A standard collocation in modern English, especially in schools; recorded with increasing frequency from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɛr ləs",
-          "fastIpa": "ˈkɛrləs",
-          "notes": "重音在第一音节；美式 care 读 /kɛr/ 带 r 音，别按英式读成不带 r 的长音。"
+          "slowIpa": "/ˈkɛr.ləs/",
+          "fastIpa": "/ˈkɛrləs/",
+          "carefulSpeakerGuide": "Two syllables: CARE-luhs. Stress the first syllable, with the 'air' vowel and a full American r. The suffix is a weak 'luhs'.",
+          "fastSpeechFeatures": [
+            "The r and l are both pronounced, in sequence: /ˈkɛrləs/.",
+            "'-less' reduces to /ləs/ with a schwa."
+          ],
+          "intonationAndChunking": "In 'a CAREless misTAKE' beats fall on CARE and TAKE, the stronger on TAKE.",
+          "keyDifference": "Pronounce the r before l clearly, then l; many learners drop the r ('keh-less') or merge the two."
         },
-        "usageNotes": "⚠️ 海报 gloss『敷衍了事的』更接近 perfunctory；careless 的准确义是『粗心的、不仔细的』，本卡已订正。careless 与 carefree 只差一截：carefree 是褒义的『无忧无虑』，别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "careless",
+              "explanation": "Gradable: 'more careless', 'very careless'. Used before nouns ('careless driving') and after linking verbs ('he was careless'). Patterns: 'careless with something' ('careless with money'), 'It was careless of you to…'. Adverb: 'carelessly'; noun: 'carelessness'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a kitchen, a coffee mug left on the very edge of a counter has just tipped over, spilling onto an open laptop, as a man glances back in shock from the doorway; medium shot, bright morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɛrləs/"
       }
     },
     {
       "id": "13",
       "word": "negligent",
       "chinese": "疏忽的",
-      "ipa": "ˈnɛɡlɪdʒənt",
+      "ipa": "/ˈnɛɡlədʒənt/",
       "image": "vocab/slacking-off/13.webp",
       "analysis": {
-        "sense": "Failing to take proper care in a job or duty, in a way that can cause harm or loss.",
-        "definition": "Not giving something the care and attention it deserves, especially when you have a responsibility; stronger and more formal than careless.",
-        "examples": [
-          "The landlord was negligent in maintaining the building.",
-          "Negligent driving caused the accident."
-        ],
-        "forms": [
-          "negligently"
-        ],
-        "wordFamily": [
-          {
-            "word": "negligence",
-            "pos": "noun",
-            "chinese": "疏忽；玩忽职守"
-          },
-          {
-            "word": "neglect",
-            "pos": "verb",
-            "chinese": "疏忽；忽视"
-          }
-        ],
-        "synonyms": [
-          "careless",
-          "neglectful",
-          "remiss"
-        ],
-        "antonyms": [
-          "attentive",
-          "diligent",
-          "responsible"
-        ],
-        "confusables": [
-          "negligible",
-          "intelligent"
-        ],
-        "history": "源自拉丁语 negligere（不拾取、不理会），由 neg-（不）加 legere（拾取）构成；字面是『该捡起来的责任没捡』，后来成为法律上的过失概念。",
-        "mnemonic": "neg- 是『不』，legere 是『拾取』：该拾起的责任视而不见，就是 negligent。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'negligent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "正式词，带法律和职业責任色彩（negligence 是法律术语）；日常小事用它语气过重，用 careless 即可。"
-        },
+        "translation": "疏忽的；失职的；玩忽职守的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；法律义项（negligence 过失）是两地共同的普通法概念。",
+          "explanation": "Yes — 'negligent' is standard American English, especially in legal, medical, and workplace contexts, for failing to take the care one is responsible for.",
           "evidence": [
-            "美国法律与新闻常用 negligent driving / criminal negligence",
-            "美式发音 ˈnɛɡlɪdʒənt，g 后接 /lɪ/ 别吞音"
+            "Central in American law: 'negligent driving', 'negligent homicide', 'gross negligence'.",
+            "Appears in news about lawsuits and malpractice: 'the hospital was negligent'.",
+            "Sounds formal or legal; in casual speech 'careless' is more natural.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "negligent",
+            "chinese": "疏忽的；失职的",
+            "ipa": "/ˈnɛɡlɪdʒənt/",
+            "originalMeaning": "Failing to give proper care or attention to a duty or responsibility, especially in a way that causes harm or loss. Formal; often a legal term.",
+            "synonyms": [
+              "careless",
+              "derelict",
+              "remiss",
+              "irresponsible",
+              "lax"
+            ],
+            "antonyms": [
+              "careful",
+              "responsible",
+              "conscientious",
+              "diligent"
+            ],
+            "examples": [
+              "The landlord was found negligent for ignoring complaints about the broken stairs.",
+              "Leaving a toddler alone near a pool is negligent."
+            ],
+            "historicalEvolution": "From Latin 'negligens', present participle of 'neglegere' (to disregard), from 'nec' (not) and 'legere' (to pick up, choose). It entered English in the late 1300s; the legal sense became central with the growth of tort law in the 1800s."
+          },
+          {
+            "term": "gross negligence",
+            "chinese": "重大过失；严重疏忽",
+            "ipa": "/ˈɡroʊs ˈnɛɡlɪdʒəns/",
+            "originalMeaning": "An extreme failure to take care, showing reckless disregard for others' safety; a legal term for the most serious form of negligence.",
+            "synonyms": [
+              "recklessness",
+              "criminal negligence",
+              "dereliction of duty"
+            ],
+            "antonyms": [
+              "due diligence",
+              "reasonable care"
+            ],
+            "examples": [
+              "The company was accused of gross negligence after the factory explosion.",
+              "Ignoring repeated safety warnings could amount to gross negligence."
+            ],
+            "historicalEvolution": "A term of English and American common law from the 1800s, distinguishing 'gross' (flagrant) negligence from ordinary negligence. It remains standard in American courts and insurance."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnɛɡ lɪ dʒənt",
-          "fastIpa": "ˈnɛɡlɪdʒənt",
-          "notes": "重音在第一音节；-gent 读 /dʒənt/，别读成『金特』。"
+          "slowIpa": "/ˈnɛɡ.lɪ.dʒənt/",
+          "fastIpa": "/ˈnɛɡlədʒənt/",
+          "carefulSpeakerGuide": "Three syllables: NEG-li-junt. Stress the first syllable. The g is hard before l; the second g is soft, the 'j' sound. The last syllable is weak 'junt'.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces: /ˈnɛɡlədʒənt/.",
+            "Final t is often unreleased or glottal: 'negligent driving' /ˈnɛɡlədʒənʔ ˈdraɪvɪŋ/."
+          ],
+          "intonationAndChunking": "In 'found NEGligent' the adjective takes the final fall; in 'GROSS NEGligence' both words are stressed, the heavier beat on NEG.",
+          "keyDifference": "Use a hard /ɡ/ in the first syllable and a soft /dʒ/ in the second: NEG-li-jent."
         },
-        "usageNotes": "⚠️ 海报 gloss『玩忽职守的』对应的是 negligent 的重义面（失职）；日常核心义是『疏忽的』，本卡 chinese 取『疏忽的』。与 careless 的分工：careless 是粗心，negligent 是『有责任而没尽到』，可追责。另注意 negligible 是『微不足道的』，形近义远。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "negligent",
+              "explanation": "Used after linking verbs ('was found negligent') and before nouns ('a negligent driver', 'negligent supervision'). Takes 'in' for the area of failure: 'negligent in his duties'. Noun: 'negligence'; adverb: 'negligently'. Do not confuse with 'negligible' (too small to matter)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an apartment building stairwell, a broken wooden step and a loose railing are marked with tape while a tenant points at them and a landlord shrugs; medium shot, dim yellow stairwell light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɛɡlədʒənt/"
       }
     },
     {
       "id": "14",
       "word": "indifferent",
       "chinese": "漠不关心的",
-      "ipa": "ɪnˈdɪfrənt",
+      "ipa": "/ɪnˈdɪfrənt/",
       "image": "vocab/slacking-off/14.webp",
       "analysis": {
-        "sense": "Not interested in or concerned about something; having no strong feeling either way.",
-        "definition": "Showing no interest, sympathy, or preference; the flat, neutral attitude of someone for whom the outcome simply does not matter.",
-        "examples": [
-          "He was indifferent to the outcome of the game.",
-          "Teens can seem indifferent, but they notice everything."
-        ],
-        "forms": [
-          "indifferently"
-        ],
-        "wordFamily": [
-          {
-            "word": "indifference",
-            "pos": "noun",
-            "chinese": "漠不关心；冷漠"
-          }
-        ],
-        "synonyms": [
-          "apathetic",
-          "unconcerned",
-          "uninterested"
-        ],
-        "antonyms": [
-          "concerned",
-          "passionate",
-          "invested"
-        ],
-        "confusables": [
-          "different",
-          "indifference"
-        ],
-        "history": "源自拉丁语 indifferens（无差别的），由 in-（不）加 differre（有差别）构成：字面『对我来说没差别』——好也行坏也行，就是漠不关心。",
-        "mnemonic": "in- 加 different：『没差别』——结果怎样都没差别，就是 indifferent。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'indifferent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，书面口语通用；形容态度冷淡时比 apathetic 更日常，语气也稍轻。"
-        },
+        "translation": "漠不关心的；冷漠的；无所谓的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 缺重音与音节，本卡按标准美式 ɪnˈdɪfrənt 收录。",
+          "explanation": "Yes — 'indifferent' is natural American English, a little formal, for showing no interest or concern; in casual speech Americans say 'doesn't care' or 'whatever'.",
           "evidence": [
-            "美国日常说法 indifferent to praise / an indifferent shrug",
-            "美式发音重音在第二音节"
+            "Common in American writing and thoughtful speech: 'indifferent to suffering', 'an indifferent shrug'.",
+            "In conversation, 'I don't care either way' or 'I'm not bothered' is more natural.",
+            "It can also mean 'mediocre' in formal writing ('an indifferent performance'), a sense learners should recognize.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "indifferent",
+            "chinese": "漠不关心的；冷漠的",
+            "ipa": "/ɪnˈdɪfərənt/",
+            "originalMeaning": "Having no interest, sympathy, or concern about something; not caring about the outcome. In formal use it can also mean neither good nor bad, mediocre.",
+            "synonyms": [
+              "apathetic",
+              "unconcerned",
+              "uninterested",
+              "detached",
+              "nonchalant"
+            ],
+            "antonyms": [
+              "concerned",
+              "caring",
+              "interested",
+              "passionate"
+            ],
+            "examples": [
+              "The cat seemed completely indifferent to its expensive new bed.",
+              "How can anyone be indifferent to what's happening to their own town?"
+            ],
+            "historicalEvolution": "From Latin 'indifferens' (not making a difference), from 'in-' (not) and 'differre' (to differ). In the 1400s it meant 'impartial, neutral'; the sense of 'not caring' developed by the 1500s."
+          },
+          {
+            "term": "indifferent to",
+            "chinese": "对……漠不关心",
+            "ipa": "/ɪnˈdɪfərənt tu/",
+            "originalMeaning": "Not caring about or affected by a particular thing.",
+            "synonyms": [
+              "unmoved by",
+              "oblivious to",
+              "uninterested in"
+            ],
+            "antonyms": [
+              "concerned about",
+              "sensitive to"
+            ],
+            "examples": [
+              "Many companies seemed indifferent to customer complaints.",
+              "He's indifferent to fashion and wears the same jeans every day."
+            ],
+            "historicalEvolution": "'Indifferent' has taken 'to' to name its object since the 1600s; 'indifferent about' is less common."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈdɪ frənt",
-          "fastIpa": "ɪnˈdɪfrənt",
-          "notes": "重音在第二音节；别按拼写读成四个清楚的音节，口语里常压缩成三音节。"
+          "slowIpa": "/ɪn.ˈdɪ.fə.rənt/",
+          "fastIpa": "/ɪnˈdɪfrənt/",
+          "carefulSpeakerGuide": "Four syllables in careful speech: in-DIF-er-unt; three in normal speech: in-DIF-runt. Stress the second syllable. Use a real f (teeth on lip), not a 'p' or 'h'.",
+          "fastSpeechFeatures": [
+            "The vowel after f usually drops: /ɪnˈdɪfrənt/.",
+            "Final t is often glottal or unreleased: 'indifferent to' /ɪnˈdɪfrənʔ tə/."
+          ],
+          "intonationAndChunking": "In 'completely inDIFferent to it' the main beat falls on DIF; 'to it' is weak.",
+          "keyDifference": "Stress DIF, not 'IN', and compress to three syllables (in-DIF-runt) as Americans do."
         },
-        "usageNotes": "indifferent 还有一个旧义『平庸的』（an indifferent performance），读旧文本时注意；现代日常里默认是『漠不关心』。与 apathetic 的分工：indifferent 偏态度选择，apathetic 偏情感麻木。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "indifferent",
+              "explanation": "Used after linking verbs ('she seemed indifferent') and before nouns ('an indifferent shrug'). Takes 'to' for its object. Noun: 'indifference'; adverb: 'indifferently'. Do not confuse with 'different'; 'indifferent' is not its opposite."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenager sits on a couch scrolling his phone with a blank, unbothered face while his mother stands beside him holding up a report card and talking emphatically; medium shot, warm living-room light, document blank. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈdɪfrənt/"
       }
     },
     {
       "id": "15",
       "word": "half-hearted",
       "chinese": "三心二意的",
-      "ipa": "ˌhæfˈhɑrtɪd",
+      "ipa": "/ˌhæfˈhɑrɾɪd/",
       "image": "vocab/slacking-off/15.webp",
       "analysis": {
-        "sense": "Done without real enthusiasm or effort; only partly committed to what you are doing.",
-        "definition": "Showing little energy, interest, or commitment; a half-hearted attempt, apology, or effort is one where your heart is clearly not in it.",
-        "examples": [
-          "He made a half-hearted attempt to clean the garage.",
-          "She gave a half-hearted apology and walked off."
-        ],
-        "forms": [
-          "half-heartedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "wholehearted",
-            "pos": "adjective",
-            "chinese": "全心全意的"
-          }
-        ],
-        "synonyms": [
-          "lukewarm",
-          "unenthusiastic",
-          "perfunctory"
-        ],
-        "antonyms": [
-          "wholehearted",
-          "enthusiastic",
-          "committed"
-        ],
-        "confusables": [
-          "wholehearted",
-          "halfhearted (spelling)"
-        ],
-        "history": "字面构词一目了然：heart（心）只放了一半（half）进去；18 世纪起固定为『不尽心』，反义词 wholehearted（全心全意）是同一构词法的镜像。",
-        "mnemonic": "heart 只放一半：half-hearted 的画面就是『心只到场了一半』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'half-hearted' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语常用，批评语气柔和，多修饰 attempt / effort / apology 这类名词；是摆烂行为最温和的说法之一。"
-        },
+        "translation": "敷衍的；半心半意的；不热心的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；拼写上连字符 half-hearted 与合写 halfhearted 两地都接受，海报的连字符写法是标准写法之一。",
+          "explanation": "Yes — 'half-hearted' is common American English for an attempt or gesture made without real enthusiasm or effort; American writing often spells it 'halfhearted'.",
           "evidence": [
-            "美国日常搭配 a half-hearted attempt / effort",
-            "美式发音 ˌhæfˈhɑrtɪd，heart 带 r 音"
+            "Very common: 'a half-hearted apology', 'a half-hearted attempt', 'half-hearted applause'.",
+            "Merriam-Webster lists the closed form 'halfhearted'; the hyphenated form is also widely used in the US.",
+            "Everyday spoken alternatives: 'my heart wasn't in it', 'phoning it in'.",
+            "Shared with British English, which favors the hyphen."
           ]
         },
+        "terms": [
+          {
+            "term": "half-hearted",
+            "chinese": "敷衍的；半心半意的",
+            "ipa": "/ˌhæfˈhɑrtɪd/",
+            "originalMeaning": "Done or felt without real enthusiasm, energy, or commitment; showing that one's heart is not in it.",
+            "synonyms": [
+              "lukewarm",
+              "perfunctory",
+              "lackluster",
+              "token",
+              "unenthusiastic"
+            ],
+            "antonyms": [
+              "wholehearted",
+              "enthusiastic",
+              "committed",
+              "all-out"
+            ],
+            "examples": [
+              "He made a half-hearted attempt to clean the kitchen and then gave up.",
+              "Her half-hearted apology only made things worse."
+            ],
+            "historicalEvolution": "Formed from 'half' plus 'hearted' (having a certain kind of heart) in the early 1600s, reflecting the old idea of the heart as the seat of courage and will. Its opposite, 'wholehearted', dates from the 1800s."
+          },
+          {
+            "term": "my heart isn't in it",
+            "chinese": "我对此提不起劲；我没心思做",
+            "ipa": "/maɪ ˈhɑrt ˈɪzənt ɪn ɪt/",
+            "originalMeaning": "A common way to say that you are doing something without real interest or enthusiasm.",
+            "synonyms": [
+              "I'm just going through the motions",
+              "I'm not into it",
+              "I'm phoning it in"
+            ],
+            "antonyms": [
+              "I'm all in",
+              "I'm giving it everything"
+            ],
+            "examples": [
+              "I still go to practice, but my heart isn't in it anymore.",
+              "She tried to finish the novel, but her heart wasn't in it."
+            ],
+            "historicalEvolution": "Based on the long-standing metaphor of 'heart' for desire and will, as in 'put your heart into something'. The negative form is common in modern English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌhæf ˈhɑr tɪd",
-          "fastIpa": "ˌhæfˈhɑrtɪd",
-          "notes": "次重音在 half、主重音在 heart；美式 heart 读 /hɑrt/ 带 r，别读成英式的无 r 长音。"
+          "slowIpa": "/ˌhæf.ˈhɑr.tɪd/",
+          "fastIpa": "/ˌhæfˈhɑrɾɪd/",
+          "carefulSpeakerGuide": "Three syllables: haf-HAR-tid. Main stress on HAR. 'Half' has the American 'a' of 'cat' and a silent l. Pronounce both h sounds and the r.",
+          "fastSpeechFeatures": [
+            "The t after r often flaps in American speech: /ˈhɑrɾɪd/, 'HAR-did'.",
+            "The l in 'half' is silent: /hæf/, never /hɑlf/."
+          ],
+          "intonationAndChunking": "In 'a half-HEARTed atTEMPT' beats fall on HEART and TEMPT, the stronger on TEMPT.",
+          "keyDifference": "Keep both h sounds and the l silent: 'haf-HAR-did', not 'half-art-ed'."
         },
-        "usageNotes": "⚠️ 海报 gloss『漫不经心的』更接近 absent-minded / careless；half-hearted 的核心是『投入不足、三心二意』，本卡已订正。它修饰的是投入程度，不是注意力。"
+        "grammar": {
+          "structure": "Adjective (compound)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "half-hearted",
+              "explanation": "Mostly used before nouns ('a half-hearted effort', 'half-hearted support'), sometimes after linking verbs ('the applause was half-hearted'). Adverb: 'half-heartedly'. American dictionaries also accept 'halfhearted' as one word. Opposite: 'wholehearted'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a messy kitchen, a young man slowly wipes one small spot on a counter with a sponge while staring at his phone in the other hand, dirty dishes piled in the sink beside him; medium shot, soft evening kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌhæfˈhɑrɾɪd/"
       }
     },
     {
       "id": "16",
       "word": "sluggish",
       "chinese": "没精打采的",
-      "ipa": "ˈslʌɡɪʃ",
+      "ipa": "/ˈslʌɡɪʃ/",
       "image": "vocab/slacking-off/16.webp",
       "analysis": {
-        "sense": "Slow, heavy, and low on energy; moving or reacting much more slowly than usual.",
-        "definition": "Lacking energy and speed: a sluggish morning, a sluggish computer, or a sluggish economy all move like they are stuck in mud.",
-        "examples": [
-          "I felt sluggish after the huge lunch.",
-          "Sales were sluggish in the first quarter."
-        ],
-        "forms": [
-          "sluggishly",
-          "sluggishness"
-        ],
-        "wordFamily": [
-          {
-            "word": "slug",
-            "pos": "noun",
-            "chinese": "蛞蝓；子弹"
-          }
-        ],
-        "synonyms": [
-          "lethargic",
-          "slow",
-          "drowsy"
-        ],
-        "antonyms": [
-          "energetic",
-          "lively",
-          "responsive"
-        ],
-        "confusables": [
-          "sluggard",
-          "stylish"
-        ],
-        "history": "源自 slug（蛞蝓，黏黏软软爬得极慢的鼻涕虫）加 -ish：像蛞蝓一样的速度和黏滞感，就是 sluggish；15 世纪起先指人懒散，后扩展到机器和经济。",
-        "mnemonic": "slug 是蛞蝓：爬得慢、黏糊糊——人、电脑、经济像蛞蝓，就是 sluggish。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'sluggish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，人、机器、市场都可用；形容人时多指暂时状态（没睡好、吃太饱），不算是品格定性。"
-        },
+        "translation": "迟缓的；没精打采的；萧条的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；经济报道里 sluggish growth 是两地共同的标准搭配。",
+          "explanation": "Yes — 'sluggish' is common American English for people, machines, or economies that move or respond slowly and without energy.",
           "evidence": [
-            "美国经济报道高频搭配 sluggish growth / sluggish sales",
-            "美式发音 ˈslʌɡɪʃ，u 读短音 /ʌ/"
+            "Common in American speech about energy: 'I feel sluggish after lunch'.",
+            "Frequent in tech talk: 'My laptop is really sluggish'.",
+            "Standard in economic news: 'sluggish growth', 'a sluggish housing market'.",
+            "No regional difference."
           ]
         },
+        "terms": [
+          {
+            "term": "sluggish",
+            "chinese": "迟缓的；没精打采的",
+            "ipa": "/ˈslʌɡɪʃ/",
+            "originalMeaning": "Moving, working, or reacting more slowly than usual and without energy; said of people, devices, traffic, or economic activity.",
+            "synonyms": [
+              "lethargic",
+              "slow",
+              "listless",
+              "torpid",
+              "slow-moving"
+            ],
+            "antonyms": [
+              "energetic",
+              "brisk",
+              "lively",
+              "fast",
+              "peppy"
+            ],
+            "examples": [
+              "I always feel sluggish when I skip my morning coffee.",
+              "The app gets sluggish if you have too many tabs open."
+            ],
+            "historicalEvolution": "From 'slug' in its old sense of a lazy person or sluggard (1400s), probably of Scandinavian origin, plus '-ish'. The slow-moving garden 'slug' got its name from the same idea in the 1700s."
+          },
+          {
+            "term": "sluggish economy",
+            "chinese": "经济低迷",
+            "ipa": "/ˈslʌɡɪʃ ɪˈkɑnəmi/",
+            "originalMeaning": "An economy growing slowly, with weak spending, hiring, or investment.",
+            "synonyms": [
+              "slow economy",
+              "weak economy",
+              "stagnant economy"
+            ],
+            "antonyms": [
+              "booming economy",
+              "strong economy",
+              "robust growth"
+            ],
+            "examples": [
+              "A sluggish economy made it harder for graduates to find jobs.",
+              "The Fed cut rates to boost a sluggish economy."
+            ],
+            "historicalEvolution": "A standard collocation in American financial journalism since the mid-20th century, applying the bodily sense of 'sluggish' to economic activity."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslʌ ɡɪʃ",
-          "fastIpa": "ˈslʌɡɪʃ",
-          "notes": "重音在第一音节；u 是短促的 /ʌ/，别读成『斯拉格』的长音。"
+          "slowIpa": "/ˈslʌ.ɡɪʃ/",
+          "fastIpa": "/ˈslʌɡɪʃ/",
+          "carefulSpeakerGuide": "Two syllables: SLUG-ish. Stress the first syllable with the short 'uh' of 'cup'. Keep s and l together. End with 'sh'.",
+          "fastSpeechFeatures": [
+            "The g is voiced and links into the suffix: 'SLUH-gish'.",
+            "Final /ʃ/ links to a vowel: 'sluggish economy' sounds like 'SLUG-i-shi-KON-uh-mee'."
+          ],
+          "intonationAndChunking": "In 'I feel SLUGgish' the adjective takes the final fall; in 'a SLUGgish eCONomy' the stronger beat is on CON.",
+          "keyDifference": "Use the short /ʌ/ of 'cup', not 'slog' or 'sloog', and keep the g voiced."
         },
-        "usageNotes": "⚠️ 海报 gloss『拖踏』不是规范词形（应为『拖沓』，且那是 sloppy/dilatory 的地盘）；sluggish 的核心是『迟缓、没精打采』，本卡已订正。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "sluggish",
+              "explanation": "Gradable: 'more sluggish', 'a bit sluggish'. Used before nouns ('sluggish sales') and after linking verbs ('the market was sluggish', 'I feel sluggish'). Adverb: 'sluggishly'; noun: 'sluggishness'. Related: 'sluggard' (a lazy person, literary)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tired office worker slumps at her desk after lunch, eyelids heavy, chin propped on one hand, with an empty takeout container beside her keyboard; medium close shot, warm afternoon sunlight through blinds. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈslʌɡɪʃ/"
       }
     },
     {
       "id": "17",
       "word": "unambitious",
       "chinese": "不求上进的",
-      "ipa": "ˌʌnæmˈbɪʃəs",
+      "ipa": "/ˌʌnæmˈbɪʃəs/",
       "image": "vocab/slacking-off/17.webp",
       "analysis": {
-        "sense": "Not having a strong desire to succeed, advance, or achieve big goals.",
-        "definition": "Content with where you are and not driven to climb higher; can sound critical, or simply describe someone who values ease over advancement.",
-        "examples": [
-          "He's unambitious — a steady paycheck is enough for him.",
-          "It was an unambitious plan with no real targets."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ambitious",
-            "pos": "adjective",
-            "chinese": "有抱负的；有进取心的"
-          },
-          {
-            "word": "ambition",
-            "pos": "noun",
-            "chinese": "抱负；野心"
-          }
-        ],
-        "synonyms": [
-          "aimless",
-          "complacent",
-          "laid-back"
-        ],
-        "antonyms": [
-          "ambitious",
-          "driven",
-          "aspiring"
-        ],
-        "confusables": [
-          "ambitious"
-        ],
-        "history": "由 un-（不）加 ambitious（有抱负的）构成；ambitious 再上溯拉丁语 ambitio（四处拉票求官），本义就带着『往上爬』的劲，un- 把这股劲整个否定掉。",
-        "mnemonic": "ambitious 是往上爬的劲，un- 一贴：不求上进四个字全在里面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'unambitious' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏贬，评价人和计划都可用；在美国文化里 ambitious 多为褒义，所以 unambitious 的批评意味比中文『不求上进』还要再重一点。"
-        },
+        "translation": "不求上进的；没有抱负的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，无地域差异；是 ambitious 的标准反义构词。",
+          "explanation": "Yes — 'unambitious' is understood and used in American English, though it is less common than describing someone as 'not very ambitious' or 'lacking drive'.",
           "evidence": [
-            "美国职场评价里 unambitious 是明确的负面标签",
-            "美式发音 ˌʌnæmˈbɪʃəs，重音在第三音节"
+            "In conversation Americans usually say 'not very ambitious' or 'doesn't have much drive'.",
+            "The word appears in reviews and essays for modest projects: 'an unambitious film'.",
+            "Can be neutral or even positive when someone values balance over career climbing.",
+            "Same usage in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "unambitious",
+            "chinese": "不求上进的；没有抱负的",
+            "ipa": "/ˌʌnæmˈbɪʃəs/",
+            "originalMeaning": "Lacking a strong desire to succeed or advance; also, of a plan or project, modest and not aiming high.",
+            "synonyms": [
+              "unmotivated",
+              "unaspiring",
+              "complacent",
+              "content",
+              "modest"
+            ],
+            "antonyms": [
+              "ambitious",
+              "driven",
+              "go-getting",
+              "aspiring"
+            ],
+            "examples": [
+              "He's smart but unambitious; he's happy working the same shift for years.",
+              "Critics called the city's climate plan unambitious."
+            ],
+            "historicalEvolution": "Formed from 'un-' plus 'ambitious' in the 1700s. 'Ambitious' comes from Latin 'ambitiosus', from 'ambitio', originally the act of going around to canvass for votes."
+          },
+          {
+            "term": "lack drive",
+            "chinese": "缺乏干劲",
+            "ipa": "/ˈlæk ˈdraɪv/",
+            "originalMeaning": "To not have the inner energy and determination needed to pursue goals.",
+            "synonyms": [
+              "lack ambition",
+              "lack motivation",
+              "have no fire"
+            ],
+            "antonyms": [
+              "have drive",
+              "be driven",
+              "be a go-getter"
+            ],
+            "examples": [
+              "His coach said he had talent but lacked drive.",
+              "Some managers assume quiet employees lack drive, which isn't fair."
+            ],
+            "historicalEvolution": "'Drive' in the sense of inner energy or determination is recorded in American English from the early 1900s, influenced by psychology's use of 'drive' for basic motivation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌʌn æm ˈbɪ ʃəs",
-          "fastIpa": "ˌʌnæmˈbɪʃəs",
-          "notes": "重音在第三音节 bɪ；-tious 读 /ʃəs/，别逐字硬读。"
+          "slowIpa": "/ˌʌn.æm.ˈbɪ.ʃəs/",
+          "fastIpa": "/ˌʌnæmˈbɪʃəs/",
+          "carefulSpeakerGuide": "Four syllables: un-am-BISH-us. Main stress on BISH, a light beat on 'un'. The 'ti' is pronounced 'sh'. The last syllable is weak 'us'.",
+          "fastSpeechFeatures": [
+            "The n of 'un-' links into 'am': 'uh-nam-BISH-us'.",
+            "'-tious' reduces to /ʃəs/."
+          ],
+          "intonationAndChunking": "In 'smart but unamBItious' the main beat falls on BI near the end of the phrase.",
+          "keyDifference": "Say 'BISH' (/bɪʃ/) for the stressed syllable, not 'bee-tee-us', and stress it."
         },
-        "usageNotes": "在美国职场，unambitious 几乎纯贬义；但自嘲或描述生活选择时，有人会用 content / laid-back 替代——那是同一状态的正面说法，选词即立场。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "unambitious",
+              "explanation": "Used for people ('an unambitious student') and plans or works ('an unambitious budget'). Gradable: 'fairly unambitious'. In speech, 'not very ambitious' is often preferred. Formed with the negative prefix 'un-'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a relaxed middle-aged man in a work vest leans contentedly on the counter of a small hardware store, chatting with a customer, while his younger colleague hurries past carrying boxes; medium-wide shot, warm indoor light, no readable signs. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌʌnæmˈbɪʃəs/"
       }
     },
     {
       "id": "18",
       "word": "resigned",
       "chinese": "听天由命的",
-      "ipa": "rɪˈzaɪnd",
+      "ipa": "/rəˈzaɪnd/",
       "image": "vocab/slacking-off/18.webp",
       "analysis": {
-        "sense": "Accepting something unpleasant without fighting it, because you feel nothing can be done.",
-        "definition": "Having accepted a bad situation quietly and without protest; a resigned sigh or smile says 'fine, whatever happens, happens.'",
-        "examples": [
-          "She gave a resigned sigh and went back to work.",
-          "He sounded resigned to working weekends forever."
-        ],
-        "forms": [
-          "resignedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "resign",
-            "pos": "verb",
-            "chinese": "辞职；顺从接受"
-          },
-          {
-            "word": "resignation",
-            "pos": "noun",
-            "chinese": "辞职；顺从"
-          }
-        ],
-        "synonyms": [
-          "accepting",
-          "fatalistic",
-          "unresisting"
-        ],
-        "antonyms": [
-          "defiant",
-          "hopeful",
-          "resistant"
-        ],
-        "confusables": [
-          "resign (verb)",
-          "designed"
-        ],
-        "history": "源自拉丁语 resignare（解封、放弃），由 re- 加 signare（盖印）构成：把封印解开、把东西交出去——交出去的是职位（辞职），也可以是抗争（认命）。",
-        "mnemonic": "resign 是『交出去』：交出职位是辞职，交出抗争就是 resigned 的认命。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'resigned' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，多与 sigh / smile / shrug 和 be resigned to 搭配；语气是无奈接受，不是积极乐观。"
-        },
+        "translation": "听天由命的；无奈接受的；认命的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；be resigned to something 是两地共同的标准搭配。",
+          "explanation": "Yes — 'resigned' is natural American English for quietly accepting something unpleasant because you feel you cannot change it.",
           "evidence": [
-            "美国日常搭配 a resigned sigh / resigned to the fact that…",
-            "美式发音 rɪˈzaɪnd，s 读 /z/"
+            "Common in American writing and speech: 'a resigned sigh', 'resigned to the fact that…'.",
+            "Often in the pattern 'resigned to + noun/-ing': 'resigned to losing'.",
+            "Do not confuse with the past tense of 'resign' (quit a job), which has the same form.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "resigned",
+            "chinese": "听天由命的；无奈接受的",
+            "ipa": "/rɪˈzaɪnd/",
+            "originalMeaning": "Having accepted something unpleasant that one cannot change, often with a feeling of quiet sadness or defeat rather than protest.",
+            "synonyms": [
+              "accepting",
+              "fatalistic",
+              "defeated",
+              "stoic",
+              "reconciled"
+            ],
+            "antonyms": [
+              "defiant",
+              "resistant",
+              "rebellious",
+              "hopeful"
+            ],
+            "examples": [
+              "She gave a resigned shrug when the flight was delayed again.",
+              "By the fourth quarter, the fans looked resigned and started heading for the exits."
+            ],
+            "historicalEvolution": "The past participle of 'resign', from Latin 'resignare' (to unseal, give up), from 're-' (back) and 'signare' (to mark, seal). The adjective sense 'submissive, accepting one's fate' arose in the 1600s from the idea of resigning oneself to God's will."
+          },
+          {
+            "term": "resigned to",
+            "chinese": "无奈接受……；认命于……",
+            "ipa": "/rɪˈzaɪnd tu/",
+            "originalMeaning": "Having accepted an unwelcome situation or outcome as unavoidable.",
+            "synonyms": [
+              "reconciled to",
+              "accepting of",
+              "used to"
+            ],
+            "antonyms": [
+              "determined to fight",
+              "unwilling to accept"
+            ],
+            "examples": [
+              "I'm resigned to working this weekend; the deadline isn't moving.",
+              "He seemed resigned to the fact that he wouldn't get the promotion."
+            ],
+            "historicalEvolution": "From the reflexive verb 'resign oneself to' (1600s), meaning to submit to something; the adjective keeps the preposition 'to', which is followed by a noun or an -ing form, not a base verb."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈzaɪnd",
-          "fastIpa": "rɪˈzaɪnd",
-          "notes": "重音在第二音节；sign 里的 g 不发音，s 读浊音 /z/，别读成『瑞赛因德』。"
+          "slowIpa": "/rɪ.ˈzaɪnd/",
+          "fastIpa": "/rəˈzaɪnd/",
+          "carefulSpeakerGuide": "Two syllables: ri-ZINED. Stress the second syllable. The s is pronounced z, the g is silent, and it ends in n plus d.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces: /rə-/.",
+            "The final d is often unreleased before 'to': 'resigned to' /rəˈzaɪnd̚ tə/."
+          ],
+          "intonationAndChunking": "In 'a reSIGNED SHRUG' beats fall on SIGNED and SHRUG; in 'I'm reSIGNED to it' the main stress is on SIGNED.",
+          "keyDifference": "Use /z/ and keep the g silent (ri-ZINED); also do not confuse it with 're-signed' (signed again), pronounced /ˌriˈsaɪnd/."
         },
-        "usageNotes": "注意一词两面：resigned 作形容词是『听天由命的』，动词 resign 是『辞职』；说 He's resigned 可能指他认命了，也可能指他已辞职——靠语境区分。摆烂语境取认命义。"
+        "grammar": {
+          "structure": "Adjective (participial)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "resigned",
+              "explanation": "Before nouns ('a resigned smile') and after linking verbs ('he looked resigned'). 'Resigned to' is followed by a noun or -ing form: 'resigned to defeat', 'resigned to waiting', not 'resigned to wait'. Noun: 'resignation' (which also means quitting a job)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in an airport gate area, a businesswoman sits with her rolling suitcase, shoulders dropped and a resigned half-smile, looking out the window at a plane on the rain-soaked tarmac; medium shot, gray rainy daylight, departure screens out of focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈzaɪnd/"
       }
     },
     {
       "id": "19",
       "word": "give-up",
       "chinese": "放弃",
-      "ipa": "ɡɪv ˈʌp",
+      "ipa": "/ɡɪˈvʌp/",
       "image": "vocab/slacking-off/19.webp",
       "analysis": {
-        "sense": "To stop trying to do something because it feels too hard or hopeless; to quit.",
-        "definition": "To stop making an effort or trying to achieve something; also used as give up on someone when you lose faith in them.",
-        "examples": [
-          "Don't give up — you're almost there.",
-          "He gave up on fixing the car and called a mechanic."
-        ],
-        "forms": [
-          "giving up",
-          "gave up",
-          "given up"
-        ],
-        "wordFamily": [
-          {
-            "word": "give up on",
-            "pos": "phrasal verb",
-            "chinese": "对……死心；放弃（某人）"
-          }
-        ],
-        "synonyms": [
-          "quit",
-          "throw in the towel",
-          "surrender"
-        ],
-        "antonyms": [
-          "keep going",
-          "persist",
-          "hang in there"
-        ],
-        "confusables": [
-          "giveaway",
-          "give in"
-        ],
-        "history": "give 加 up 的短语动词：up 在这里是『彻底、到底』的方向感（吃光是 eat up），give up 就是『把努力彻底交出去』；中古英语起就有此用法，现代口语里是『放弃』的第一选择。",
-        "mnemonic": "give 是『给』，up 是『彻底』：把努力彻底交出去，就是 give up。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'give-up' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的『放弃』，鼓励和自嘲都高频；单独一句 Don't give up! 是美国人最常说的鼓励语之一。"
-        },
+        "translation": "放弃；认输",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；短语动词 give up 两地用法一致，无英式专有色彩。",
+          "explanation": "Yes — 'give up' is one of the most common American phrasal verbs for stopping trying or quitting, though as a verb it is written as two words, 'give up', not with a hyphen.",
           "evidence": [
-            "美国日常高频鼓励语 Don't give up!",
-            "give up on someone 是地道的口语搭配"
+            "Extremely frequent: 'Don't give up', 'I give up!', 'never give up'.",
+            "'Give up on someone' (lose faith in them) is common in American speech.",
+            "The hyphenated 'give-up' is not standard for the verb; it appears only in rare noun uses.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "give-up",
+            "chinese": "放弃；认输",
+            "ipa": "/ˌɡɪv ˈʌp/",
+            "originalMeaning": "To stop trying to do something because it seems too hard or hopeless; also to stop a habit or activity. Normally written 'give up' as a verb.",
+            "synonyms": [
+              "quit",
+              "throw in the towel",
+              "call it quits",
+              "abandon",
+              "surrender"
+            ],
+            "antonyms": [
+              "persevere",
+              "keep going",
+              "stick with it",
+              "push through"
+            ],
+            "examples": [
+              "After three failed tries at the puzzle, I gave up and looked at the answer.",
+              "She gave up sugar for a month and felt great."
+            ],
+            "historicalEvolution": "'Give up' meaning to surrender or abandon is recorded from the 1300s, built on 'give' plus the adverb 'up' (completely, away). The sense of quitting a habit and the exclamation 'I give up!' are both well established by the 1800s."
+          },
+          {
+            "term": "give up on",
+            "chinese": "对……失去信心；不再指望",
+            "ipa": "/ˌɡɪv ˈʌp ɑn/",
+            "originalMeaning": "To stop hoping that someone or something will improve or succeed, and stop making an effort for them.",
+            "synonyms": [
+              "lose faith in",
+              "write off",
+              "abandon"
+            ],
+            "antonyms": [
+              "believe in",
+              "stand by",
+              "stick with"
+            ],
+            "examples": [
+              "Her teachers never gave up on her, even when she was failing.",
+              "Don't give up on the show; the second season gets much better."
+            ],
+            "historicalEvolution": "An extension of 'give up' with 'on' marking the person or thing abandoned, common in American English from the early 20th century."
+          },
+          {
+            "term": "throw in the towel",
+            "chinese": "认输；放弃",
+            "ipa": "/ˈθroʊ ɪn ðə ˈtaʊəl/",
+            "originalMeaning": "To admit defeat and stop trying. Informal idiom; the literal origin is a boxer's corner throwing a towel into the ring to concede.",
+            "synonyms": [
+              "give up",
+              "quit",
+              "call it quits",
+              "concede"
+            ],
+            "antonyms": [
+              "fight on",
+              "hang in there",
+              "stick it out"
+            ],
+            "examples": [
+              "After ten years of losses, the owner finally threw in the towel and closed the restaurant.",
+              "I'm not ready to throw in the towel on this project yet."
+            ],
+            "historicalEvolution": "From boxing, where a fighter's trainer threw a towel (earlier a sponge, 'throw up the sponge') into the ring to stop the fight. The figurative use is recorded from the early 1900s, especially in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡɪv ˈʌp",
-          "fastIpa": "ɡɪv ˈʌp",
-          "notes": "两词重音在 up；连读时 give up 读作一个节奏组，别把 up 弱读没了。"
+          "slowIpa": "/ˌɡɪv ˈʌp/",
+          "fastIpa": "/ɡɪˈvʌp/",
+          "carefulSpeakerGuide": "Two syllables: giv-UP. The particle UP carries the main stress. 'Give' has a short 'i' and ends in a voiced v; link it straight into 'up'.",
+          "fastSpeechFeatures": [
+            "Linking: the v moves onto 'up', so it sounds like 'gi-VUP'.",
+            "With a pronoun object the particle still takes the stress: 'give it UP' /ɡɪvɪˈɾʌp/ with a flapped t."
+          ],
+          "intonationAndChunking": "In 'don't give UP' and 'I give UP!' the particle takes the main falling stress; in 'give up on HER' the stress moves to the final content word or pronoun when it is contrastive.",
+          "keyDifference": "Stress UP, not 'give', and voice the v (not 'gif-up' or 'gi-wup')."
         },
-        "usageNotes": "⚠️ 标准形式是动词短语 give up（两词、无连字符），海报的 give-up 写法不规范，名词化时才偶见连字符。另区分 give in（让步、屈服）：give up 是自己停，give in 是向压力低头。"
+        "grammar": {
+          "structure": "Phrasal verb (intransitive or separable transitive); standard spelling 'give up'",
+          "points": [
+            {
+              "label": "Phrasal verb",
+              "excerpt": "give-up",
+              "explanation": "Irregular: give up, gave up, given up, giving up. As a verb it is written without a hyphen. Intransitive ('I give up') or transitive and separable ('give up sugar' / 'give it up'; a pronoun must go between). A following verb takes -ing: 'give up smoking', not 'give up to smoke'. 'Give up on' takes a person or plan."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman sitting at a table tosses her pencil down and leans back with her hands over her face beside a half-finished jigsaw puzzle; medium shot, warm lamp light in a living room at night. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡɪˈvʌp/"
       }
     },
     {
       "id": "20",
       "word": "complacent",
       "chinese": "自满的",
-      "ipa": "kəmˈpleɪsənt",
+      "ipa": "/kəmˈpleɪsn̩t/",
       "image": "vocab/slacking-off/20.webp",
       "analysis": {
-        "sense": "Too satisfied with yourself or a situation, so you stop trying to improve or notice risks.",
-        "definition": "Pleased with how things are to the point of not seeing problems or making any effort; the smug comfort that comes before a fall.",
-        "examples": [
-          "After two easy wins, the team grew complacent.",
-          "Don't get complacent about backups — drives fail."
-        ],
-        "forms": [
-          "complacently"
-        ],
-        "wordFamily": [
-          {
-            "word": "complacency",
-            "pos": "noun",
-            "chinese": "自满；自得"
-          }
-        ],
-        "synonyms": [
-          "smug",
-          "self-satisfied",
-          "unconcerned"
-        ],
-        "antonyms": [
-          "ambitious",
-          "vigilant",
-          "dissatisfied"
-        ],
-        "confusables": [
-          "complaisant",
-          "compliant"
-        ],
-        "history": "源自拉丁语 complacere（使非常愉悦），由 com-（加强）加 placere（取悦）构成；本义『自我感觉太好』，18 世纪起固定为带贬义的『自满』——愉悦过头，就是盲目。",
-        "mnemonic": "placere 是『 pleased 』：对自己 pleased 过了头，就是 complacent。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'complacent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏贬，评论和职场反馈里常见；它指的不是懒，而是『因为满意现状而停止警觉』，语气比 lazy 更『居安不思危』。"
-        },
+        "translation": "自满的；安于现状的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 拼写混乱，本卡按标准美式 kəmˈpleɪsənt 收录。",
+          "explanation": "Yes — 'complacent' is common American English for being so satisfied with how things are that you stop trying or ignore risks, frequent in sports, business, and politics.",
           "evidence": [
-            "美国职场与安全语境常用 Don't get complacent",
-            "美式发音重音在第二音节，pla 读 /pleɪ/"
+            "Coaches and commentators use it constantly: 'We can't get complacent after one win'.",
+            "Common in business and safety talk: 'Complacency is the enemy of safety'.",
+            "Implies a warning: something bad may happen because you relaxed.",
+            "Do not confuse with 'complaisant' (eager to please), a rare word that sounds similar."
           ]
         },
+        "terms": [
+          {
+            "term": "complacent",
+            "chinese": "自满的；安于现状的",
+            "ipa": "/kəmˈpleɪsənt/",
+            "originalMeaning": "Too satisfied with oneself or a situation, so that one stops making an effort or fails to notice dangers or problems.",
+            "synonyms": [
+              "self-satisfied",
+              "smug",
+              "overconfident",
+              "lax",
+              "unambitious"
+            ],
+            "antonyms": [
+              "vigilant",
+              "driven",
+              "alert",
+              "hungry"
+            ],
+            "examples": [
+              "We were ahead by twenty points and got complacent, and they came back to win.",
+              "Don't let the good reviews make you complacent about customer service."
+            ],
+            "historicalEvolution": "From Latin 'complacens', present participle of 'complacere' (to please greatly), from 'com-' (intensive) and 'placere' (to please). It entered English in the 1600s meaning 'pleasant'; the sense 'self-satisfied, uncritically content' became dominant by the 1700s."
+          },
+          {
+            "term": "complacency",
+            "chinese": "自满；安于现状",
+            "ipa": "/kəmˈpleɪsənsi/",
+            "originalMeaning": "A feeling of uncritical satisfaction with oneself or one's situation that leads to carelessness or lack of effort.",
+            "synonyms": [
+              "self-satisfaction",
+              "smugness",
+              "overconfidence"
+            ],
+            "antonyms": [
+              "vigilance",
+              "urgency",
+              "drive"
+            ],
+            "examples": [
+              "Complacency is the biggest danger for a team that's been winning.",
+              "The report blamed the accident on complacency among the safety staff."
+            ],
+            "historicalEvolution": "From Medieval Latin 'complacentia' (pleasure), entering English in the mid-1600s for 'tranquil pleasure'; the negative sense of self-satisfaction became standard in the 1700s."
+          },
+          {
+            "term": "get complacent",
+            "chinese": "变得自满；放松警惕",
+            "ipa": "/ˈɡɛt kəmˈpleɪsənt/",
+            "originalMeaning": "To become too comfortable and start relaxing your effort or attention, usually after success. The most common spoken pattern for the adjective.",
+            "synonyms": [
+              "rest on your laurels",
+              "let your guard down",
+              "coast"
+            ],
+            "antonyms": [
+              "stay hungry",
+              "stay sharp",
+              "keep your guard up"
+            ],
+            "examples": [
+              "Companies that get complacent get passed by startups.",
+              "Even experienced climbers can get complacent on easy routes."
+            ],
+            "historicalEvolution": "Uses 'get' in its common informal sense of 'become' plus the adjective. This pattern became especially frequent in 20th-century American sports and business speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kəm ˈpleɪ sənt",
-          "fastIpa": "kəmˈpleɪsənt",
-          "notes": "重音在第二音节；开头 com- 弱读成 /kəm/，别重读。"
+          "slowIpa": "/kəm.ˈpleɪ.sənt/",
+          "fastIpa": "/kəmˈpleɪsn̩t/",
+          "carefulSpeakerGuide": "Three syllables: kum-PLAY-sunt. Stress the second syllable, with the diphthong 'ay'. The c before e is an s sound. The first syllable is weak 'kum'.",
+          "fastSpeechFeatures": [
+            "The last syllable can become a syllabic n: /-sn̩t/.",
+            "Final t is often glottal or unreleased: 'complacent about' /kəmˈpleɪsn̩ʔ əˈbaʊt/."
+          ],
+          "intonationAndChunking": "In 'we got comPLAcent' the main beat falls on PLA at the end of the phrase; in 'comPLAcency is the ENemy' the beats fall on PLA and EN.",
+          "keyDifference": "Stress PLAY and keep the first syllable weak (kum-PLAY-sunt), not 'COM-pla-cent'."
         },
-        "usageNotes": "complacent 和摆烂只是近亲：摆烂是『不想干』，complacent 是『觉得已经够好、不用再干』——前者缺动力，后者缺危机感。另注意 complaisant（殷勤顺从的）形近义远，别混。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "complacent",
+              "explanation": "Usually after linking verbs ('get/become/grow complacent') and sometimes before nouns ('a complacent attitude'). Takes 'about' for the matter: 'complacent about security'. Noun: 'complacency'; adverb: 'complacently'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: on a basketball court during a game, players in light jerseys jog back lazily and smile at each other while players in dark jerseys sprint past them for an easy layup; wide action shot, bright gym lighting, jerseys without numbers or logos. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəmˈpleɪsn̩t/"
       }
     }
   ]

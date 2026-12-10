@@ -12,1142 +12,1667 @@
       "id": "01",
       "word": "digestion",
       "chinese": "消化",
-      "ipa": "daɪˈdʒɛstʃən",
+      "ipa": "/dəˈdʒɛstʃn̩/",
       "image": "vocab/metabolism/01.webp",
       "analysis": {
-        "sense": "The process by which your body breaks down food into substances it can absorb and use for energy.",
-        "definition": "The body's process of breaking food down in the stomach and intestines so nutrients can be absorbed into the blood; also, figuratively, absorbing information or ideas.",
-        "examples": [
-          "Eating too fast can make digestion harder and leave you bloated.",
-          "A short walk after dinner helps with digestion."
-        ],
-        "forms": [
-          "digestions"
-        ],
-        "wordFamily": [
-          {
-            "word": "digest",
-            "pos": "verb",
-            "chinese": "消化；领会"
-          },
-          {
-            "word": "digestive",
-            "pos": "adjective",
-            "chinese": "消化的"
-          },
-          {
-            "word": "indigestion",
-            "pos": "noun",
-            "chinese": "消化不良"
-          }
-        ],
-        "synonyms": [
-          "absorption",
-          "breakdown of food"
-        ],
-        "antonyms": [
-          "indigestion"
-        ],
-        "confusables": [
-          "congestion"
-        ],
-        "history": "源自拉丁语 digestio（分开、消化），由 dis-（分开）加 gerere（携带）构成，本义是『把食物分开带走』；中世纪医学沿用至今，指食物在体内被分解吸收的全过程。",
-        "mnemonic": "digest 是『消化』动词，加 -ion 变名词：食物被一点点拆开带走的过程，就是 digestion。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Digestion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，健康话题里的基础词；日常还会说 my stomach is upset 来代替正式的 digestion problems。"
-        },
+        "translation": "消化",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音为 daɪˈdʒɛstʃən，gest 读 /dʒɛst/，不要读成英式偏弱的变体。",
+          "explanation": "Yes — 'digestion' is the normal American word for this process, in both medical and everyday talk.",
           "evidence": [
-            "美国健康内容里高频的 improve your digestion",
-            "digestive system 是美国学校生物课的标准术语"
+            "Everyday phrases: 'good for digestion', 'help with digestion', 'digestion problems'.",
+            "Supplement and yogurt marketing in the US promises 'digestive health' and 'support for digestion'.",
+            "Americans also use the verb figuratively: 'Give me a minute to digest that.'"
           ]
         },
+        "terms": [
+          {
+            "term": "digestion",
+            "chinese": "消化",
+            "ipa": "/daɪˈdʒɛstʃən/",
+            "originalMeaning": "The process by which the stomach and intestines break food down into substances the body can absorb and use. Neutral register; also used for one's ability to digest food.",
+            "synonyms": [
+              "digestive process"
+            ],
+            "antonyms": [
+              "indigestion"
+            ],
+            "examples": [
+              "A short walk after dinner really helps my digestion.",
+              "Spicy food has never been kind to my digestion."
+            ],
+            "historicalEvolution": "From Latin 'digestio' (a dissolving, an arranging), from 'digerere' (to separate, distribute, dissolve). It entered English through Old French in the late 1300s with the bodily sense already in place."
+          },
+          {
+            "term": "aid digestion",
+            "chinese": "助消化",
+            "ipa": "/eɪd daɪˈdʒɛstʃən/",
+            "originalMeaning": "To help the body digest food more easily. Common in health advice and product claims.",
+            "synonyms": [
+              "help digestion",
+              "promote digestion"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Ginger tea is supposed to aid digestion after a heavy meal.",
+              "Some people take probiotics to aid digestion."
+            ],
+            "historicalEvolution": "'Aid' in its sense of 'help' plus 'digestion'; a long-standing phrase in medical and advertising language, frequent on American food and supplement labels."
+          },
+          {
+            "term": "digestive system",
+            "chinese": "消化系统",
+            "ipa": "/daɪˈdʒɛstɪv ˌsɪstəm/",
+            "originalMeaning": "The organs that take in, break down and absorb food and remove waste: mouth, esophagus, stomach, intestines, liver and pancreas.",
+            "synonyms": [
+              "digestive tract",
+              "GI tract",
+              "gut"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Fiber keeps your digestive system running smoothly.",
+              "In biology class we traced a bite of food through the whole digestive system."
+            ],
+            "historicalEvolution": "Combines 'digestive' (from Late Latin 'digestivus') with 'system' in its anatomical sense. Standard in textbooks since the nineteenth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "daɪ ˈdʒɛs tʃən",
-          "fastIpa": "daɪˈdʒɛstʃən",
-          "notes": "重音在第二音节；开头的 di 读 /daɪ/，别读成『的』；-tion 读 /tʃən/。"
+          "slowIpa": "/daɪ.ˈdʒɛs.tʃən/",
+          "fastIpa": "/dəˈdʒɛstʃn̩/",
+          "carefulSpeakerGuide": "Three syllables: dy-JES-chun, stress on JES. The -tion after s sounds like chun, not shun. The g is soft, like j.",
+          "fastSpeechFeatures": [
+            "The first syllable often weakens to duh-: duh-JES-chun.",
+            "The ending can become a syllabic n: -chn."
+          ],
+          "intonationAndChunking": "In 'good for diGEStion' the phrase peaks on GES; in 'diGEStive SYStem' both content words carry stress, with the final peak on SYS.",
+          "keyDifference": "Say -stion as s plus chun, not s plus shun: dy-JES-chun."
         },
-        "usageNotes": "⚠️ 海报 IPA 为自创简标（近似 [daɪ'dʒestʃən] 但字符失真），本卡已按标准美式重标。digestive system = 消化系统；反义词 indigestion（消化不良）是日常高频词，值得一起记。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "digestion",
+              "explanation": "No plural; often with a possessive: 'my digestion', 'good for your digestion'. The verb is 'digest' (stress on the second syllable as a verb), the adjective 'digestive'. 'Indigestion' means discomfort after eating, not the absence of digestion."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an older couple taking a slow evening walk on a tree-lined suburban sidewalk after dinner, the man patting his full stomach and smiling, golden-hour light, medium wide shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/dəˈdʒɛstʃn̩/"
       }
     },
     {
       "id": "02",
       "word": "metabolism",
       "chinese": "新陈代谢",
-      "ipa": "məˈtæbəˌlɪzəm",
+      "ipa": "/məˈtæbəlɪzm̩/",
       "image": "vocab/metabolism/02.webp",
       "analysis": {
-        "sense": "All the chemical processes in the body that keep it alive — turning food into energy and building or breaking down substances.",
-        "definition": "The set of life-sustaining chemical reactions in the body, including converting food into energy; in everyday speech, how fast your body burns calories.",
-        "examples": [
-          "Exercise can speed up your metabolism.",
-          "His metabolism slowed down as he got older."
-        ],
-        "forms": [
-          "metabolisms"
-        ],
-        "wordFamily": [
-          {
-            "word": "metabolic",
-            "pos": "adjective",
-            "chinese": "代谢的"
-          },
-          {
-            "word": "metabolize",
-            "pos": "verb",
-            "chinese": "代谢；使新陈代谢"
-          },
-          {
-            "word": "metabolite",
-            "pos": "noun",
-            "chinese": "代谢物"
-          }
-        ],
-        "synonyms": [
-          "metabolic process",
-          "body chemistry"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "metabolite"
-        ],
-        "history": "源自希腊语 metabole（变化），由 meta-（改变）加 ballein（投掷）构成，19 世纪经德语 Stoffwechsel 的翻译进入英语生理学，指体内物质不断『变化转换』的总过程。",
-        "mnemonic": "meta- 是『变』：身体里的物质天天在变来变去、互相转换，这就是 metabolism（新陈代谢）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Metabolism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；健身减脂语境里 fast/slow metabolism（代谢快/慢）是美国人日常说法，医学语境里则指全部生化反应。"
-        },
+        "translation": "新陈代谢；代谢",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法第二音节 /tæb/ 清晰带 æ，词尾 -ism 读 /ɪzəm/。",
+          "explanation": "Yes — 'metabolism' is the normal American word for this in science and in everyday talk, where it usually means how fast someone burns calories.",
           "evidence": [
-            "美国健身内容高频句 boost your metabolism",
-            "医学术语 metabolic syndrome（代谢综合征）在美国临床广泛使用"
+            "Casual phrases: 'She has a fast metabolism', 'my metabolism slowed down after 30'.",
+            "Fitness and diet marketing in the US promises to 'boost your metabolism'.",
+            "In biology and medicine it keeps its full meaning: all the chemical reactions in the body."
           ]
         },
+        "terms": [
+          {
+            "term": "metabolism",
+            "chinese": "新陈代谢；代谢",
+            "ipa": "/məˈtæbəˌlɪzəm/",
+            "originalMeaning": "All the chemical processes in a living body that turn food into energy and build or break down substances; in everyday speech, the rate at which the body burns calories.",
+            "synonyms": [
+              "metabolic rate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He eats like a horse and never gains weight. He must have a crazy fast metabolism.",
+              "Thyroid problems can slow down your metabolism."
+            ],
+            "historicalEvolution": "Coined in German ('Metabolismus') in the 1800s from Greek 'metabolē' (change), from 'meta-' (over, change) and 'ballein' (to throw). English adopted it in the 1870s."
+          },
+          {
+            "term": "fast metabolism",
+            "chinese": "代谢快",
+            "ipa": "/fæst məˈtæbəˌlɪzəm/",
+            "originalMeaning": "A body that burns energy quickly, so the person can eat a lot without gaining weight. Everyday, informal phrase; 'slow metabolism' is the opposite.",
+            "synonyms": [
+              "high metabolism",
+              "high metabolic rate"
+            ],
+            "antonyms": [
+              "slow metabolism"
+            ],
+            "examples": [
+              "Teenagers usually have a fast metabolism, which is why they're always hungry.",
+              "I used to have a fast metabolism, but those days are gone."
+            ],
+            "historicalEvolution": "A twentieth-century everyday extension of the scientific term, reflecting the popular idea that metabolism is a speed."
+          },
+          {
+            "term": "boost one's metabolism",
+            "chinese": "提高新陈代谢",
+            "ipa": "/bust wʌnz məˈtæbəˌlɪzəm/",
+            "originalMeaning": "To make the body burn more calories, a common claim in diet and fitness advice, often exaggerated.",
+            "synonyms": [
+              "rev up one's metabolism",
+              "speed up one's metabolism"
+            ],
+            "antonyms": [
+              "slow down one's metabolism"
+            ],
+            "examples": [
+              "Lifting weights is one of the few proven ways to boost your metabolism.",
+              "That tea claims to boost your metabolism, but I wouldn't count on it."
+            ],
+            "historicalEvolution": "'Boost' (to raise, of uncertain origin, nineteenth-century American) combined with 'metabolism'; the phrase became a staple of American diet marketing from the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mə ˈtæ bə ˌlɪ zəm",
-          "fastIpa": "məˈtæbəˌlɪzəm",
-          "notes": "重音在第二音节；开头 me 弱读 /mə/，别读成『梅』；tab 读 /tæb/ 嘴巴张开。"
+          "slowIpa": "/mə.ˈtæb.ə.ˌlɪz.əm/",
+          "fastIpa": "/məˈtæbəlɪzm̩/",
+          "carefulSpeakerGuide": "Five syllables: muh-TAB-uh-liz-um, main stress on TAB. The first syllable is weak schwa, the stressed a is wide as in 'cat'. The ending -ism is liz-um: a voiced z followed by a weak schwa and m.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic m: -lizm.",
+            "The first and third syllables reduce to quick schwas."
+          ],
+          "intonationAndChunking": "In 'a fast meTABolism' the phrase peaks on TAB; in 'boost your meTABolism' both BOOST and TAB are stressed.",
+          "keyDifference": "Stress TAB, not the first syllable, and voice the z in -ism."
         },
-        "usageNotes": "本主题的总称词：metabolism 包含 anabolism（合成代谢）与 catabolism（分解代谢）两面，产物叫 metabolite（代谢物），三词见本主题其他卡片。日常口语里单说 metabolism 多指『代谢速度』。"
+        "grammar": {
+          "structure": "Uncountable noun (countable in 'a fast metabolism')",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "metabolism",
+              "explanation": "Usually uncountable ('energy metabolism'), but takes 'a' with an adjective: 'a fast metabolism', 'a slow metabolism'. Adjective 'metabolic' ('metabolic rate'); verb 'metabolize' ('the liver metabolizes alcohol'), spelled with z in American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a lanky teenage boy at a kitchen table eating a huge plate of pasta while his parents watch in amused disbelief, warm evening kitchen light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/məˈtæbəlɪzm̩/"
       }
     },
     {
       "id": "03",
       "word": "calorie",
       "chinese": "卡路里",
-      "ipa": "ˈkæləri",
+      "ipa": "/ˈkælri/",
       "image": "vocab/metabolism/03.webp",
       "analysis": {
-        "sense": "A unit for measuring the energy in food and drink, and the energy your body uses.",
-        "definition": "A unit of energy; on US food labels, one Calorie (kilocalorie) is the energy needed to raise one kilogram of water by one degree Celsius — the number you count when dieting.",
-        "examples": [
-          "This salad has about 350 calories.",
-          "He tries to burn more calories than he eats."
-        ],
-        "forms": [
-          "calories"
-        ],
-        "wordFamily": [
-          {
-            "word": "caloric",
-            "pos": "adjective",
-            "chinese": "热量的；卡路里的"
-          },
-          {
-            "word": "calorimeter",
-            "pos": "noun",
-            "chinese": "热量计"
-          }
-        ],
-        "synonyms": [
-          "kilocalorie",
-          "energy unit"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "calcium"
-        ],
-        "history": "源自拉丁语 calor（热），19 世纪法国物理学家以此命名热量单位；食品标签上的 calorie 实际是大卡（kilocalorie），这个『名不副实』的用法在美国沿用至今。",
-        "mnemonic": "calorie 里有 calor（热）：吃下去的食物最后都变成热量，数热量就是数 calorie。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Calorie' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，食品包装、健身和减肥话题必备；count calories（计算卡路里）是最常用搭配。"
-        },
+        "translation": "卡路里；大卡",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国食品标签上的 Calories 指千卡（大卡），首字母大写的 Calorie 在营养学里专指大卡。",
+          "status": "american",
+          "explanation": "Yes — Americans measure food energy in 'calories', and the number on a US food label is always called calories, never kilojoules.",
           "evidence": [
-            "美国 FDA 食品标签的 Calories 一栏",
-            "日常说法 a low-calorie diet（低热量饮食）"
+            "US Nutrition Facts labels print 'Calories' prominently; Europe and Australia also list kilojoules.",
+            "Everyday talk: 'count calories', 'burn calories', 'low-calorie snacks'.",
+            "The food 'calorie' is technically a kilocalorie, but Americans just say 'calorie'."
           ]
         },
+        "terms": [
+          {
+            "term": "calorie",
+            "chinese": "卡路里；大卡",
+            "ipa": "/ˈkæləri/",
+            "originalMeaning": "A unit of energy; in nutrition, the energy needed to raise one kilogram of water one degree Celsius, used for the energy in food and the energy the body burns.",
+            "synonyms": [
+              "kilocalorie",
+              "kcal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "That muffin has more calories than my whole lunch.",
+              "My watch says I burned 400 calories on the run."
+            ],
+            "historicalEvolution": "From French 'calorie', coined in the 1820s from Latin 'calor' (heat). It entered English in the 1860s; American nutrition writers popularized it for food energy around 1900."
+          },
+          {
+            "term": "count calories",
+            "chinese": "计算卡路里；控制热量",
+            "ipa": "/kaʊnt ˈkæləriz/",
+            "originalMeaning": "To keep track of how many calories one eats, usually in order to lose or maintain weight.",
+            "synonyms": [
+              "track calories"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I stopped counting calories and just started eating more vegetables.",
+              "She counts calories with an app on her phone."
+            ],
+            "historicalEvolution": "Popularized by the 1918 American bestseller 'Diet and Health, with Key to the Calories', which urged readers to count them."
+          },
+          {
+            "term": "burn calories",
+            "chinese": "燃烧卡路里；消耗热量",
+            "ipa": "/bɝn ˈkæləriz/",
+            "originalMeaning": "To use up food energy through activity or the body's normal functions.",
+            "synonyms": [
+              "use up calories",
+              "expend energy"
+            ],
+            "antonyms": [
+              "take in calories"
+            ],
+            "examples": [
+              "Taking the stairs instead of the elevator helps you burn a few extra calories.",
+              "You burn calories even while you sleep."
+            ],
+            "historicalEvolution": "Uses 'burn' figuratively, from the early scientific comparison of the body's use of food to combustion. Common in American fitness language since the mid-twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæ lə ri",
-          "fastIpa": "ˈkæləri",
-          "notes": "重音在第一音节；ca 读 /kæ/，别读成『开』；三音节连读成 KAH-luh-ree 的美式节奏。"
+          "slowIpa": "/ˈkæl.ə.ri/",
+          "fastIpa": "/ˈkælri/",
+          "carefulSpeakerGuide": "Three syllables: KAL-uh-ree, stress on KAL. The first vowel is wide American a, as in 'cat'. Keep l and r distinct: tongue tip up for l, then curled back for r.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: KAL-ree.",
+            "In 'burn calories' the n links straight into the k."
+          ],
+          "intonationAndChunking": "In 'COUNT CALories' both words carry stress, peak on CAL; in 'low-CALorie' the stress stays on CAL.",
+          "keyDifference": "Separate the l and the r clearly: KAL-uh-ree, not 'ka-lu-li'."
         },
-        "usageNotes": "注意区分：物理学小卡是 calorie（小写），食品标签的大卡也是 calorie——美国日常语境里说 calorie 默认指大卡，不必纠结。calorie 与 metabolism 连用：burn calories（消耗卡路里）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "calorie",
+              "explanation": "Plural 'calories': '200 calories'. As a modifier it stays singular: 'a low-calorie diet', 'calorie count'. Adjective 'caloric' ('caloric intake'). Avoid 'calory', a misspelling."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman in a grocery aisle turning over a box of granola bars to read the nutrition label on the back, a shopping cart beside her, bright store lighting, medium close shot, label unreadable. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkælri/"
       }
     },
     {
       "id": "04",
       "word": "electrolyte",
       "chinese": "电解质",
-      "ipa": "ɪˈlɛktrəˌlaɪt",
+      "ipa": "/əˈlɛktrəlaɪt/",
       "image": "vocab/metabolism/04.webp",
       "analysis": {
-        "sense": "A mineral in your body fluids, such as sodium or potassium, that carries an electric charge and keeps nerves, muscles, and hydration working.",
-        "definition": "A substance that produces an electrically conducting solution when dissolved; in the body, minerals like sodium, potassium, and calcium that regulate fluids, nerve signals, and muscle function.",
-        "examples": [
-          "After the marathon, she drank a sports drink to replace lost electrolytes.",
-          "Vomiting and diarrhea can throw off your electrolytes."
-        ],
-        "forms": [
-          "electrolytes"
-        ],
-        "wordFamily": [
-          {
-            "word": "electrolytic",
-            "pos": "adjective",
-            "chinese": "电解的"
-          },
-          {
-            "word": "electrolysis",
-            "pos": "noun",
-            "chinese": "电解"
-          }
-        ],
-        "synonyms": [
-          "mineral salts",
-          "ions"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "electricity"
-        ],
-        "history": "由 electro-（电）加希腊语 lytos（可溶解的）构成，19 世纪法拉第造词体系中的一员；本义是『能被电流分解的物质』，后在医学里专指体液中的带电矿物质。",
-        "mnemonic": "electro（电）+ lyte（溶解）：溶在水里能带电跑的矿物质，就是 electrolyte。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Electrolyte' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与运动营养术语，但美国日常也能听到（运动饮料广告高频）；口语里常直接说复数 electrolytes。"
-        },
+        "translation": "电解质",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国运动饮料文化让这个词高度日常化，electrolyte drink 是超市常见品名。",
+          "explanation": "Yes — 'electrolyte' is a standard word in American English, familiar to ordinary people from sports drinks and hydration products, as well as from medicine.",
           "evidence": [
-            "美国运动饮料广告语 replaces electrolytes",
-            "急诊常用语 electrolyte imbalance（电解质紊乱）"
+            "US sports drink and hydration mix ads promise to 'replenish electrolytes'.",
+            "Doctors order an 'electrolyte panel' as part of routine blood work.",
+            "Usually plural in everyday talk: 'electrolytes'."
           ]
         },
+        "terms": [
+          {
+            "term": "electrolyte",
+            "chinese": "电解质",
+            "ipa": "/ɪˈlɛktrəˌlaɪt/",
+            "originalMeaning": "A mineral such as sodium, potassium or chloride that carries an electric charge in body fluids and helps control hydration, nerves and muscles. In chemistry, any substance that conducts electricity when dissolved.",
+            "synonyms": [
+              "mineral salt"
+            ],
+            "antonyms": [
+              "nonelectrolyte"
+            ],
+            "examples": [
+              "After the half marathon I drank something with electrolytes to avoid cramping.",
+              "The ER doctor said her electrolytes were way off from all the vomiting."
+            ],
+            "historicalEvolution": "Coined in the 1830s by Michael Faraday from 'electro-' and Greek 'lytos' (released, loosened). The sense of minerals in body fluids followed in twentieth-century physiology."
+          },
+          {
+            "term": "replenish electrolytes",
+            "chinese": "补充电解质",
+            "ipa": "/rɪˈplɛnɪʃ ɪˈlɛktrəˌlaɪts/",
+            "originalMeaning": "To restore the body's minerals lost through sweat, vomiting or diarrhea, usually with a sports drink or rehydration solution.",
+            "synonyms": [
+              "restore electrolytes",
+              "replace electrolytes"
+            ],
+            "antonyms": [
+              "deplete electrolytes"
+            ],
+            "examples": [
+              "Coconut water is a popular way to replenish electrolytes after a workout.",
+              "Kids with stomach bugs need fluids that replenish electrolytes."
+            ],
+            "historicalEvolution": "'Replenish' (from Old French 'replenir', to fill again) paired with 'electrolytes'; the phrase became familiar through American sports drink advertising from the late 1960s."
+          },
+          {
+            "term": "electrolyte imbalance",
+            "chinese": "电解质紊乱；电解质失衡",
+            "ipa": "/ɪˈlɛktrəˌlaɪt ɪmˈbæləns/",
+            "originalMeaning": "A condition in which levels of minerals such as sodium or potassium in the blood are too high or too low, which can cause weakness, cramps or heart rhythm problems.",
+            "synonyms": [
+              "electrolyte disturbance"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Severe dehydration can lead to a dangerous electrolyte imbalance.",
+              "His muscle cramps turned out to be caused by an electrolyte imbalance."
+            ],
+            "historicalEvolution": "A clinical compound of 'electrolyte' and 'imbalance', common in medical writing since the mid-twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈlɛk trə ˌlaɪt",
-          "fastIpa": "ɪˈlɛktrəˌlaɪt",
-          "notes": "重音在第二音节；词尾 -lyte 读 /laɪt/，和 light 同音，别读成『莱特』的平调。"
+          "slowIpa": "/ɪ.ˈlɛk.trə.ˌlaɪt/",
+          "fastIpa": "/əˈlɛktrəlaɪt/",
+          "carefulSpeakerGuide": "Four syllables: ih-LEK-truh-lite, main stress on LEK, secondary on lite. Keep the -ktr- cluster without an extra vowel. End with a clear t or a held, unreleased t.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to schwa: uh-LEK-truh-lite.",
+            "The final t is often unreleased: -lai(t)."
+          ],
+          "intonationAndChunking": "In 'rePLENish eLECtrolytes' both stresses stand out; in 'eLECtrolyte imBALance' the final peak is on BAL.",
+          "keyDifference": "Stress LEK, not the first or last syllable, and keep -ktr- tight."
         },
-        "usageNotes": "⚠️ 海报 IPA 把首音节标成 [ɪ] 起始的自创简标且漏标次重音，本卡已按标准美式重标。常见搭配：electrolyte imbalance（电解质紊乱）、replace electrolytes（补充电解质）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "electrolyte",
+              "explanation": "Usually plural in health talk: 'electrolytes', 'low on electrolytes'. Singular as a modifier: 'electrolyte drink', 'electrolyte panel'. Adjective 'electrolytic' is mostly chemistry."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a sweaty runner sitting on a park bench after a race, drinking from a plastic sports drink bottle, a medal around her neck, bright morning sunlight, medium shot, bottle unlabeled. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈlɛktrəlaɪt/"
       }
     },
     {
       "id": "05",
       "word": "carbohydrate",
       "chinese": "碳水化合物",
-      "ipa": "ˌkɑrboʊˈhaɪdreɪt",
+      "ipa": "/ˌkɑrbəˈhaɪdreɪt/",
       "image": "vocab/metabolism/05.webp",
       "analysis": {
-        "sense": "A nutrient in foods like bread, rice, and sugar that the body breaks down into glucose for energy; one of the three macronutrients.",
-        "definition": "Any of a class of energy-giving compounds made of carbon, hydrogen, and oxygen — sugars, starches, and fibers — found in grains, potatoes, and sweets.",
-        "examples": [
-          "Runners load up on carbohydrates before a big race.",
-          "She cut back on refined carbohydrates to manage her blood sugar."
-        ],
-        "forms": [
-          "carbohydrates"
-        ],
-        "wordFamily": [
-          {
-            "word": "carb",
-            "pos": "noun",
-            "chinese": "碳水（口语简称）"
-          },
-          {
-            "word": "carbohydrate",
-            "pos": "adjective",
-            "chinese": "碳水化合物的（少见）"
-          }
-        ],
-        "synonyms": [
-          "carbs",
-          "starches and sugars"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "carbon dioxide"
-        ],
-        "history": "由 carbo-（碳）加 hydrate（含水的化合物）构成，19 世纪化学家发现糖类可写成『碳的水合物』通式而得名；中文译名『碳水化合物』即由此直译。",
-        "mnemonic": "carbo（碳）+ hydrate（水合物）：碳穿着水的外衣，就是 carbohydrate（碳水化合物）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Carbohydrate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "完整形式偏书面/营养学；美国日常口语几乎都用简称 carbs（low-carb 低碳水、carb counting 计算碳水）。"
-        },
+        "translation": "碳水化合物",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式读法 car- 带 r 音 /kɑr/，hy- 读 /haɪ/；美国饮食文化里 carbs 是国民级日常词。",
+          "status": "american",
+          "explanation": "Yes — 'carbohydrate' is the standard term, but in everyday American speech people almost always say 'carbs'.",
           "evidence": [
-            "美国流行说法 low-carb diet（低碳水饮食）",
-            "糖尿病管理术语 carb counting"
+            "Food labels list 'Total Carbohydrate'; people talk about 'cutting carbs' and 'low-carb' diets.",
+            "'Carbohydrate' in full sounds textbook-like or clinical in casual conversation.",
+            "Diet culture terms like 'carb-loading' and 'carb-free' are especially American."
           ]
         },
+        "terms": [
+          {
+            "term": "carbohydrate",
+            "chinese": "碳水化合物",
+            "ipa": "/ˌkɑrboʊˈhaɪdreɪt/",
+            "originalMeaning": "A nutrient made of carbon, hydrogen and oxygen, including sugars, starches and fiber, which the body mainly breaks down into glucose for energy. Formal; everyday speech says 'carbs'.",
+            "synonyms": [
+              "carb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Brown rice is a complex carbohydrate that keeps you full longer.",
+              "The dietitian told him to spread his carbohydrates evenly across the day."
+            ],
+            "historicalEvolution": "From French 'carbohydrate' (1860s), formed from 'carbo-' (carbon) and 'hydrate' (combined with water), because these compounds seemed to be carbon plus water. English adopted it in the 1860s."
+          },
+          {
+            "term": "carbs",
+            "chinese": "碳水；碳水化合物",
+            "ipa": "/kɑrbz/",
+            "originalMeaning": "Informal short form for carbohydrates, usually meaning starchy and sugary foods like bread, pasta and rice.",
+            "synonyms": [
+              "carbohydrates",
+              "starches"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm trying to cut back on carbs, so I'll skip the bread basket.",
+              "Runners eat lots of carbs the night before a marathon."
+            ],
+            "historicalEvolution": "A clipping of 'carbohydrates' that spread in American diet talk in the 1970s and became mainstream with low-carb diets in the 1990s and 2000s."
+          },
+          {
+            "term": "low-carb",
+            "chinese": "低碳水的",
+            "ipa": "/ˌloʊ ˈkɑrb/",
+            "originalMeaning": "Containing or allowing few carbohydrates, used of diets and foods.",
+            "synonyms": [
+              "low-carbohydrate",
+              "keto-friendly"
+            ],
+            "antonyms": [
+              "high-carb"
+            ],
+            "examples": [
+              "The restaurant has a low-carb menu with lettuce-wrap burgers.",
+              "She's been on a low-carb diet since January."
+            ],
+            "historicalEvolution": "Formed from 'low' and the clipped 'carb'; it became a household term in the US during the Atkins diet craze of the early 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌkɑr boʊ ˈhaɪ dreɪt",
-          "fastIpa": "ˌkɑrboʊˈhaɪdreɪt",
-          "notes": "主重音在第三音节 hy-；car 读 /kɑr/ 带 r 音，别按英式读成 /kɑː/。"
+          "slowIpa": "/ˌkɑr.boʊ.ˈhaɪ.dreɪt/",
+          "fastIpa": "/ˌkɑrbəˈhaɪdreɪt/",
+          "carefulSpeakerGuide": "Four syllables: kar-bo-HY-drate, main stress on HY, secondary on kar. Make the r in kar American and rhotic. The ending -drate rhymes with 'great'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to schwa: kar-buh-HY-drate.",
+            "The final t is often unreleased at the end of a phrase."
+          ],
+          "intonationAndChunking": "In 'complex carboHYdrates' the phrase peaks on HY; in 'cut back on CARBS' the sentence ends on CARBS.",
+          "keyDifference": "Stress HY, the third syllable, not the first: kar-buh-HY-drate."
         },
-        "usageNotes": "⚠️ 海报 IPA 中段把 /oʊ/ 写成 oo 一类失真字符，本卡已重标。三大宏量营养素：carbohydrate（碳水）、protein（蛋白质）、fat（脂肪），本主题三词齐全；口语优先用 carbs。"
+        "grammar": {
+          "structure": "Countable noun (also uncountable)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "carbohydrate",
+              "explanation": "Countable for kinds ('complex carbohydrates') and uncountable for the nutrient ('high in carbohydrate'). The clipped form is almost always plural: 'carbs'. As a modifier: 'carbohydrate intake', 'low-carb diet'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a rustic wooden table spread with bread loaves, a bowl of pasta, steamed rice, and baked potatoes, a woman's hands reaching for a slice of bread, warm natural window light, overhead three-quarter angle. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌkɑrbəˈhaɪdreɪt/"
       }
     },
     {
       "id": "06",
       "word": "urea",
       "chinese": "尿素",
-      "ipa": "jʊˈriə",
+      "ipa": "/juˈriə/",
       "image": "vocab/metabolism/06.webp",
       "analysis": {
-        "sense": "The main nitrogen waste product made when the body breaks down protein, carried by the blood to the kidneys and removed in urine.",
-        "definition": "A colorless compound formed in the liver from ammonia during protein breakdown, excreted in urine; also widely used in fertilizers and skin creams.",
-        "examples": [
-          "High urea levels in the blood can signal kidney problems.",
-          "Urea cream helps soften very dry skin."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "uremic",
-            "pos": "adjective",
-            "chinese": "尿毒症的"
-          },
-          {
-            "word": "urine",
-            "pos": "noun",
-            "chinese": "尿液"
-          }
-        ],
-        "synonyms": [
-          "carbamide"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "urine"
-        ],
-        "history": "源自希腊语 ouron（尿）加法语化学后缀 -ea，19 世纪初命名；1828 年维勒人工合成尿素，是有机化学史上第一个由无机物合成的有机物，意义重大。",
-        "mnemonic": "urea 和 urine 同根（尿）：蛋白质代谢剩下的氮，最后变成 urea 随尿排出。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Urea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与化工术语，日常对话少见；体检报告里的 BUN（blood urea nitrogen，尿素氮）就是它。"
-        },
+        "translation": "尿素",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 jʊˈriə，两音节，重音在后。",
+          "explanation": "Yes — 'urea' is the standard scientific word in American English; ordinary people meet it mainly in lab results (BUN) and skin cream labels.",
           "evidence": [
-            "美国体检指标 BUN (blood urea nitrogen)",
-            "护肤品成分表上的 urea（尿素）"
+            "American blood tests report 'BUN' (blood urea nitrogen) as a kidney function measure.",
+            "Drugstore lotions advertise 'urea cream' for very dry, cracked skin.",
+            "The term is identical in British and American science."
           ]
         },
+        "terms": [
+          {
+            "term": "urea",
+            "chinese": "尿素",
+            "ipa": "/juˈriə/",
+            "originalMeaning": "A nitrogen-containing waste compound made in the liver when the body breaks down protein, carried in the blood and removed by the kidneys in urine. Also made industrially for fertilizer and creams.",
+            "synonyms": [
+              "carbamide"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kidneys filter urea out of the blood and send it to the bladder.",
+              "My dermatologist recommended a cream with urea for my cracked heels."
+            ],
+            "historicalEvolution": "Modern Latin, from French 'urée', based on Greek 'ouron' (urine). It was named around 1800; its laboratory synthesis by Friedrich Wöhler in 1828 was a landmark in chemistry."
+          },
+          {
+            "term": "blood urea nitrogen",
+            "chinese": "血尿素氮",
+            "ipa": "/ˈblʌd juˈriə ˈnaɪtrədʒən/",
+            "originalMeaning": "A blood test measuring the nitrogen from urea, used to check how well the kidneys are working. Usually abbreviated BUN.",
+            "synonyms": [
+              "BUN"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His blood urea nitrogen was high, so the doctor asked whether he'd been drinking enough water.",
+              "The basic metabolic panel includes blood urea nitrogen and creatinine."
+            ],
+            "historicalEvolution": "A clinical term from early twentieth-century American laboratory medicine, when urea nitrogen became a standard kidney test."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "jʊ ˈri ə",
-          "fastIpa": "jʊˈriə",
-          "notes": "两音节，重音在第二音节；开头读 /jʊ/ 近似『尤』的轻音，别读成三音节。"
+          "slowIpa": "/ju.ˈri.ə/",
+          "fastIpa": "/juˈriə/",
+          "carefulSpeakerGuide": "Three syllables: yoo-REE-uh, stress on REE. Start with a y glide as in 'you'. The r is American, tongue curled without touching the roof of the mouth. End on a weak schwa.",
+          "fastSpeechFeatures": [
+            "The last two syllables can blend: yoo-REE-yuh.",
+            "In BUN, Americans say the letters: B-U-N, or the word 'bun'."
+          ],
+          "intonationAndChunking": "In 'urEa CREAM' both words carry stress, peak on CREAM; in 'blood urEa NItrogen' the phrase peaks on NI.",
+          "keyDifference": "Stress the middle syllable: yoo-REE-uh, not 'YOO-ree-a'."
         },
-        "usageNotes": "⚠️ 海报 IPA [jʊ'ri:ə] 把第二音节元音拉长失真，本卡按美式 jʊˈriə 重标。注意区分 urea（尿素，代谢废物）与 urine（尿液本身），一字之差、所指不同。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "urea",
+              "explanation": "No plural and usually no article: 'high in urea', 'excrete urea'. Common as a modifier: 'urea cream', 'urea levels', 'urea cycle'. Do not confuse with 'uric acid', a different waste product linked to gout."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a hospital laboratory technician in gloves placing a blood sample tube into an analyzer, racks of tubes beside the machine, cool clinical lighting, medium close shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/juˈriə/"
       }
     },
     {
       "id": "07",
       "word": "protein",
       "chinese": "蛋白质",
-      "ipa": "ˈproʊˌtin",
+      "ipa": "/ˈproʊtin/",
       "image": "vocab/metabolism/07.webp",
       "analysis": {
-        "sense": "A nutrient made of amino acids that builds and repairs muscles and tissues; one of the three macronutrients, found in meat, eggs, beans, and dairy.",
-        "definition": "Large molecules made of amino acid chains that build body tissue, enzymes, and hormones; also the food nutrient class supplying them.",
-        "examples": [
-          "Chicken and Greek yogurt are great sources of protein.",
-          "He drinks a protein shake after every workout."
-        ],
-        "forms": [
-          "proteins"
-        ],
-        "wordFamily": [
-          {
-            "word": "protein-rich",
-            "pos": "adjective",
-            "chinese": "富含蛋白质的"
-          },
-          {
-            "word": "protease",
-            "pos": "noun",
-            "chinese": "蛋白酶"
-          }
-        ],
-        "synonyms": [
-          "macronutrient",
-          "building blocks"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "protean"
-        ],
-        "history": "源自希腊语 proteios（首要的），由 protos（第一）构成，1838 年命名时认为它是生命物质中『第一重要』的成分；中文『蛋白质』为后起译名。",
-        "mnemonic": "protein 的词根是『第一』：它是身体的第一建筑材料，肌肉、酶、激素都靠它搭。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Protein' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，健身与饮食话题核心词；protein shake（蛋白奶昔）、high-protein（高蛋白）是美国超市级日常表达。"
-        },
+        "translation": "蛋白质",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式读法 pro- 读 /proʊ/ 双元音，-tein 读 /tin/。",
+          "status": "american",
+          "explanation": "Yes — 'protein' is an everyday American word, extremely common in gym, diet and food-marketing talk as well as in science.",
           "evidence": [
-            "美国健身说法 protein shake / protein powder",
-            "食品标签上的 Protein 一栏"
+            "Phrases like 'get enough protein', 'protein shake' and 'high-protein snacks' are everywhere in US stores.",
+            "American restaurants let you 'add a protein' to a salad, meaning chicken, steak, tofu or shrimp.",
+            "In science it also names the molecules themselves: 'proteins in the cell'."
           ]
         },
+        "terms": [
+          {
+            "term": "protein",
+            "chinese": "蛋白质",
+            "ipa": "/ˈproʊtin/",
+            "originalMeaning": "A nutrient made of chains of amino acids that the body uses to build and repair muscles, organs, enzymes and hormones; found in meat, fish, eggs, dairy, beans and nuts. Also any such molecule.",
+            "synonyms": [
+              "dietary protein"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I try to get some protein at breakfast so I'm not starving by ten.",
+              "Would you like to add a protein to your salad, like grilled chicken or salmon?"
+            ],
+            "historicalEvolution": "From French 'protéine', coined in 1838 by the Dutch chemist Gerardus Mulder at the suggestion of Jöns Jacob Berzelius, from Greek 'prōteios' (primary, of the first rank)."
+          },
+          {
+            "term": "protein shake",
+            "chinese": "蛋白粉奶昔；蛋白饮",
+            "ipa": "/ˈproʊtin ˌʃeɪk/",
+            "originalMeaning": "A drink made by mixing protein powder with milk or water, popular after workouts or as a quick meal.",
+            "synonyms": [
+              "protein smoothie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He chugs a protein shake in the car right after the gym.",
+              "Some protein shakes have as much sugar as a soda."
+            ],
+            "historicalEvolution": "A compound that spread with American bodybuilding culture from the 1950s and became mainstream with gym culture in the 1990s and 2000s."
+          },
+          {
+            "term": "high-protein",
+            "chinese": "高蛋白的",
+            "ipa": "/ˌhaɪ ˈproʊtin/",
+            "originalMeaning": "Containing a large amount of protein; used of foods and diets.",
+            "synonyms": [
+              "protein-rich",
+              "protein-packed"
+            ],
+            "antonyms": [
+              "low-protein"
+            ],
+            "examples": [
+              "Greek yogurt is a cheap high-protein snack.",
+              "Kidney patients are sometimes told to avoid a high-protein diet."
+            ],
+            "historicalEvolution": "Formed from 'high' and 'protein', a pattern common on American packaging and diet books since the mid-twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈproʊ ˌtin",
-          "fastIpa": "ˈproʊˌtin",
-          "notes": "重音在第一音节；tein 读 /tin/ 不是 /teɪn/，别读成『普柔테인』式的拖音。"
+          "slowIpa": "/ˈproʊ.tin/",
+          "fastIpa": "/ˈproʊtin/",
+          "carefulSpeakerGuide": "Two syllables: PRO-teen, stress on PRO. The first vowel glides from o to u. The second is a long ee. Begin the second syllable with a clear t in careful speech, and do not add a vowel after the final n.",
+          "fastSpeechFeatures": [
+            "Many Americans glottalize the t: PRO-ʔeen.",
+            "In 'protein shake' the n links straight into sh."
+          ],
+          "intonationAndChunking": "In 'PROtein shake' the compound stress is on PRO; in 'high-PROtein' the stress falls on PRO, not on high.",
+          "keyDifference": "Stress PRO and use a long ee: PRO-teen, not 'pro-TEIN'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 /oʊ/ 写成 oo 失真，本卡已重标。protein 由 amino acid（氨基酸，本主题第 10 词）构成；代谢后氮废物以 urea（尿素）形式排出——本主题三词正好串成一条代谢链。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for kinds or molecules)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "protein",
+              "explanation": "Uncountable as a nutrient: 'enough protein', 'high in protein'. Countable for specific molecules or kinds: 'plant proteins', 'a protein in the blood'. In American restaurants 'a protein' means a portion of meat or tofu."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in workout clothes in a gym locker room shaking a plastic shaker bottle, a bag of protein powder open on the bench beside his gym bag, bright overhead light, medium shot, packaging unbranded. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈproʊtin/"
       }
     },
     {
       "id": "08",
       "word": "ketone",
       "chinese": "酮；酮体",
-      "ipa": "ˈkiˌtoʊn",
+      "ipa": "/ˈkitoʊn/",
       "image": "vocab/metabolism/08.webp",
       "analysis": {
-        "sense": "A chemical the body makes from fat for fuel when glucose is scarce, as in fasting or a very low-carb diet.",
-        "definition": "An organic compound with a carbonyl group bonded to two carbons; in metabolism, ketone bodies (acetoacetate, beta-hydroxybutyrate, acetone) produced by the liver from fatty acids during fasting or carbohydrate restriction.",
-        "examples": [
-          "On a keto diet, the body burns fat and produces ketones for energy.",
-          "The doctor checked his urine for ketones."
-        ],
-        "forms": [
-          "ketones"
-        ],
-        "wordFamily": [
-          {
-            "word": "ketogenic",
-            "pos": "adjective",
-            "chinese": "生酮的"
-          },
-          {
-            "word": "ketosis",
-            "pos": "noun",
-            "chinese": "酮症"
-          },
-          {
-            "word": "acetone",
-            "pos": "noun",
-            "chinese": "丙酮"
-          }
-        ],
-        "synonyms": [
-          "ketone body"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "keto diet（生酮饮食，相关概念）"
-        ],
-        "history": "源自德语 Keton（19 世纪化学造词，仿 acetone 丙酮而来），由 acetone 的词干加化学后缀构成；20 世纪医学发现禁食时肝脏大量产生酮体，其代谢义由此确立。",
-        "mnemonic": "keto 是美国流行的『生酮饮食』：不吃碳水、逼身体烧脂肪产 ketone 供能——ketone 就是脂肪烧出来的备用燃料。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Ketone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "化学与医学术语；因生酮饮食流行，ketones 在美国健康内容里出现频率大涨，但日常口语仍多说 keto。"
-        },
+        "translation": "酮；酮体",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 keto 饮食文化让 ketone bodies（酮体）成为大众健康词汇。",
+          "explanation": "Yes — 'ketone' is the standard scientific term in American English; ordinary Americans know it, usually in the plural, from keto diets and from diabetes care.",
           "evidence": [
-            "美国流行说法 keto diet（生酮饮食）",
-            "糖尿病管理中的 check for ketones（查酮体）"
+            "Keto dieters talk about being 'in ketosis' and test with 'ketone strips'.",
+            "Diabetes education warns about 'ketones in the urine' and diabetic ketoacidosis.",
+            "The term is identical in British and American English."
           ]
         },
+        "terms": [
+          {
+            "term": "ketone",
+            "chinese": "酮；酮体",
+            "ipa": "/ˈkiˌtoʊn/",
+            "originalMeaning": "In metabolism, a compound the liver makes from fat to fuel the body when glucose is scarce, as during fasting or a very low-carb diet. In chemistry, any compound with a carbonyl group between two carbons.",
+            "synonyms": [
+              "ketone body"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My sister checks her ketones every morning to see if the keto diet is working.",
+              "High ketones in a diabetic patient can be a medical emergency."
+            ],
+            "historicalEvolution": "From German 'Keton', coined in the 1840s by the chemist Leopold Gmelin as a variant of 'Aceton' (acetone). The metabolic sense of 'ketone bodies' developed in the early twentieth century."
+          },
+          {
+            "term": "ketosis",
+            "chinese": "酮症；生酮状态",
+            "ipa": "/kiˈtoʊsɪs/",
+            "originalMeaning": "A metabolic state in which the body burns fat and produces ketones for energy because carbohydrates are very low.",
+            "synonyms": [
+              "nutritional ketosis"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It took me about three days of no carbs to get into ketosis.",
+              "Ketosis is what the keto diet is named after."
+            ],
+            "historicalEvolution": "Formed in the early 1900s from 'ketone' plus '-osis' (condition). It moved into popular American speech with the keto diet trend of the 2010s."
+          },
+          {
+            "term": "ketone strips",
+            "chinese": "酮试纸",
+            "ipa": "/ˈkitoʊn strɪps/",
+            "originalMeaning": "Paper test strips that change color in urine to show the level of ketones.",
+            "synonyms": [
+              "urine ketone strips",
+              "keto strips"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can buy ketone strips at any drugstore near the diabetes supplies.",
+              "The ketone strips turned dark purple, so I knew I was in ketosis."
+            ],
+            "historicalEvolution": "Dip-strip urine tests for ketones were introduced in the mid-twentieth century for diabetes care; keto dieters later adopted them."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈki ˌtoʊn",
-          "fastIpa": "ˈkiˌtoʊn",
-          "notes": "重音在第一音节；ke 读 /ki/ 长音，tone 部分与 tone 同音 /toʊn/。"
+          "slowIpa": "/ˈki.ˌtoʊn/",
+          "fastIpa": "/ˈkitoʊn/",
+          "carefulSpeakerGuide": "Two syllables: KEE-tone, main stress on KEE with a lighter second syllable. The k is a hard k. The second syllable rhymes with 'phone'. In 'ketosis' the stress moves: kee-TOH-sis.",
+          "fastSpeechFeatures": [
+            "The second syllable keeps its full oh because of secondary stress.",
+            "In 'ketone strips' the n and s link smoothly."
+          ],
+          "intonationAndChunking": "In 'KEtone strips' the compound stress is on KE; in 'in keTOsis' the peak is on TO.",
+          "keyDifference": "Stress the first syllable for 'ketone' but the second for 'ketosis'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『酮』，本卡订正补为『酮；酮体』：代谢语境里说的多是 ketone bodies（酮体）。另注意酮体过高可致 ketoacidosis（酮症酸中毒），是糖尿病急症，与营养性 ketosis（酮症）不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ketone",
+              "explanation": "Usually plural in health contexts: 'ketones', 'ketone levels', 'check your ketones'. Related words: 'ketosis' (the state), 'ketogenic' or 'keto' (the diet), 'ketoacidosis' (the dangerous condition)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman in a bathroom holding a color-changing test strip up to compare it with the color chart on a plain bottle, a breakfast plate of eggs and avocado visible through the doorway, morning light, medium close shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈkitoʊn/"
       }
     },
     {
       "id": "09",
       "word": "fat",
       "chinese": "脂肪",
-      "ipa": "fæt",
+      "ipa": "/fæʔ/",
       "image": "vocab/metabolism/09.webp",
       "analysis": {
-        "sense": "The oily substance stored under the skin and around organs that stores energy; also the nutrient in foods like butter and oil, one of the three macronutrients.",
-        "definition": "A natural oily substance in animal and human bodies, stored as an energy reserve and insulation; as a nutrient, the most calorie-dense macronutrient at nine calories per gram.",
-        "examples": [
-          "The body stores extra energy as fat.",
-          "This yogurt is low in fat but high in protein."
-        ],
-        "forms": [
-          "fats",
-          "fatter",
-          "fattest"
-        ],
-        "wordFamily": [
-          {
-            "word": "fatty",
-            "pos": "adjective",
-            "chinese": "脂肪的；油腻的"
-          },
-          {
-            "word": "fatten",
-            "pos": "verb",
-            "chinese": "使长胖；育肥"
-          }
-        ],
-        "synonyms": [
-          "adipose tissue",
-          "lipid"
-        ],
-        "antonyms": [
-          "muscle",
-          "lean tissue"
-        ],
-        "confusables": [
-          "lipid"
-        ],
-        "history": "源自古英语 fætt（肥的、涂油的），是英语本土老词；本义与『油脂丰足』相关，后在营养学中固定为三大宏量营养素之一，与专业词 lipid 并行使用。",
-        "mnemonic": "fat 是最日常的『脂肪』：超市标签上 Total Fat 一栏，人人天天见。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Fat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，食品标签与减肥话题高频；形容人『胖』时 fat 带贬义、较冒犯，日常更委婉说 overweight。"
-        },
+        "translation": "脂肪",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式读法 /fæt/，æ 张口音。美国食品标签的 Total Fat / Saturated Fat 是标准栏目。",
+          "status": "american",
+          "explanation": "Yes — 'fat' is the everyday American word for both body fat and dietary fat; only for people's bodies is it sensitive, where it can sound insulting.",
           "evidence": [
-            "美国食品标签 Total Fat（总脂肪）",
-            "日常说法 low-fat（低脂）、fat-free（脱脂）"
+            "Food labels list 'Total Fat' and 'Saturated Fat'; people say 'low-fat', 'full-fat', 'healthy fats'.",
+            "Fitness talk says 'burn fat', 'body fat percentage', 'belly fat'.",
+            "Calling a person 'fat' is blunt and often rude in the US; polite alternatives include 'heavy' or 'overweight'."
           ]
         },
+        "terms": [
+          {
+            "term": "fat",
+            "chinese": "脂肪",
+            "ipa": "/fæt/",
+            "originalMeaning": "The oily substance stored under the skin and around organs as an energy reserve; also the nutrient in foods like oil, butter and meat, with nine calories per gram.",
+            "synonyms": [
+              "lipid",
+              "adipose tissue"
+            ],
+            "antonyms": [
+              "lean muscle"
+            ],
+            "examples": [
+              "Avocados are high in fat, but it's the healthy kind.",
+              "Trim the fat off the steak before you grill it."
+            ],
+            "historicalEvolution": "From Old English 'fǣtt' (fatted, plump), originally a past participle of a verb meaning to cram or fatten, with Germanic relatives. The noun sense for the oily substance developed in Middle English."
+          },
+          {
+            "term": "body fat",
+            "chinese": "体脂",
+            "ipa": "/ˈbɑdi ˌfæt/",
+            "originalMeaning": "The fat stored in a person's body, often measured as a percentage of total weight.",
+            "synonyms": [
+              "adipose tissue"
+            ],
+            "antonyms": [
+              "lean mass"
+            ],
+            "examples": [
+              "The gym's scale estimates your body fat percentage.",
+              "Losing body fat takes longer than losing water weight."
+            ],
+            "historicalEvolution": "A simple compound of 'body' and 'fat' that became common in American fitness culture in the late twentieth century."
+          },
+          {
+            "term": "burn fat",
+            "chinese": "燃脂；减脂",
+            "ipa": "/bɝn fæt/",
+            "originalMeaning": "To make the body use stored fat for energy, usually through exercise or diet.",
+            "synonyms": [
+              "lose fat",
+              "shed fat"
+            ],
+            "antonyms": [
+              "gain fat",
+              "put on fat"
+            ],
+            "examples": [
+              "Interval training is supposed to burn fat faster than jogging.",
+              "You can't burn fat from just one spot by doing crunches."
+            ],
+            "historicalEvolution": "A figurative use of 'burn' from the comparison of metabolism to combustion; a fixture of American fitness marketing since the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fæt",
-          "fastIpa": "fæt",
-          "notes": "单音节；a 读 /æ/，嘴巴张大，别读成 /fʌt/ 或『费特』。"
+          "slowIpa": "/fæt/",
+          "fastIpa": "/fæʔ/",
+          "carefulSpeakerGuide": "One syllable with the wide American a of 'cat', jaw dropped. Begin with f, top teeth on the lower lip. End with a short t; it should not sound like 'fet' or 'fut'.",
+          "fastSpeechFeatures": [
+            "The final t is often a glottal stop: fa(ʔ).",
+            "In 'fat is', the t flaps: fa-dis."
+          ],
+          "intonationAndChunking": "In 'BOdy fat' the compound stress is on BO; in 'burn FAT' the phrase ends with a fall on FAT.",
+          "keyDifference": "Open the vowel wide to æ so 'fat' does not sound like 'fit' or 'fet'."
         },
-        "usageNotes": "fat 是日常词，lipid（本主题第 12 词）是同指的专业词：标签和聊天用 fat，论文和化验单用 lipid。fat 作形容词说人时不礼貌，描述食物和身体成分则中性。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for kinds); also an adjective",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "fat",
+              "explanation": "Uncountable for the substance ('too much fat'), countable for types ('healthy fats', 'saturated fats'). As an adjective it describes a body ('fat', 'fatter', 'fattest') and is often rude about people. Verb forms: 'fatten', 'fattening'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a butcher at a wooden counter trimming the white fat off a thick raw steak with a knife, a customer watching across the glass case, warm shop lighting, medium close shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/fæʔ/"
       }
     },
     {
       "id": "10",
       "word": "amino acid",
       "chinese": "氨基酸",
-      "ipa": "əˈmiˌnoʊ ˈæsɪd",
+      "ipa": "/əˈminoʊ ˈæsɪd/",
       "image": "vocab/metabolism/10.webp",
       "analysis": {
-        "sense": "One of the small molecules that link together to build proteins; the body can make some, and the rest — the essential ones — must come from food.",
-        "definition": "An organic compound containing an amino group and a carboxyl group; the building blocks of proteins, twenty of which are used by the human body, nine being essential in the diet.",
-        "examples": [
-          "Eggs contain all nine essential amino acids.",
-          "Your body breaks protein down into amino acids during digestion."
-        ],
-        "forms": [
-          "amino acids"
-        ],
-        "wordFamily": [
-          {
-            "word": "amino",
-            "pos": "adjective",
-            "chinese": "氨基的"
-          },
-          {
-            "word": "amine",
-            "pos": "noun",
-            "chinese": "胺"
-          }
-        ],
-        "synonyms": [
-          "protein building blocks"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fatty acid"
-        ],
-        "history": "由 amino（氨基，源自 ammonia 氨）加 acid（酸）构成的复合化学名，19 世纪末随蛋白质化学成形；因分子同时带氨基与羧基（酸）而得名，是少见的『名字即结构』术语。",
-        "mnemonic": "amino（氨基）+ acid（酸）：一头是氨基、一头是酸的积木块，串起来就是 protein（蛋白质）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Amino Acid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生物化学术语；因健身补剂（BCAA 支链氨基酸）流行，美国运动人群对 amino acids 并不陌生。"
-        },
+        "translation": "氨基酸",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 amino 的 mi 读 /mi/，acid 读 /ˈæsɪd/。",
+          "explanation": "Yes — 'amino acid' is the standard scientific term in American English and familiar to non-scientists through nutrition and supplement marketing.",
           "evidence": [
-            "美国补剂标签上的 amino acids / BCAAs",
-            "营养学说法 essential amino acids（必需氨基酸）"
+            "Gym supplements are sold as 'amino acids' or 'BCAAs' (branched-chain amino acids).",
+            "American biology classes teach the '20 amino acids' that make up proteins.",
+            "The term is identical in British and American usage."
           ]
         },
+        "terms": [
+          {
+            "term": "amino acid",
+            "chinese": "氨基酸",
+            "ipa": "/əˈminoʊ ˌæsɪd/",
+            "originalMeaning": "Any of the small organic molecules that link together in chains to form proteins; the body makes some, and the rest must come from food.",
+            "synonyms": [
+              "protein building block"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Your body breaks the protein in a chicken breast down into amino acids.",
+              "Some athletes drink amino acids during long workouts."
+            ],
+            "historicalEvolution": "'Amino' comes from 'amine', a chemical term built from 'ammonia', because these acids contain a nitrogen group derived from ammonia. The phrase 'amino acid' appears in English chemistry in the late 1800s."
+          },
+          {
+            "term": "essential amino acid",
+            "chinese": "必需氨基酸",
+            "ipa": "/ɪˈsɛnʃəl əˈminoʊ ˌæsɪd/",
+            "originalMeaning": "One of the nine amino acids the human body cannot make, so it must get them from food.",
+            "synonyms": [
+              "indispensable amino acid"
+            ],
+            "antonyms": [
+              "nonessential amino acid"
+            ],
+            "examples": [
+              "Quinoa is popular with vegans because it contains all nine essential amino acids.",
+              "The label says each scoop has six grams of essential amino acids."
+            ],
+            "historicalEvolution": "'Essential' here means 'necessary in the diet', a sense fixed by American nutrition research in the 1930s and 1940s, notably the work of William Cumming Rose."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈmi ˌnoʊ ˈæ sɪd",
-          "fastIpa": "əˈmiˌnoʊ ˈæsɪd",
-          "notes": "重音在 mi 和 a- 上；开头 a 弱读 /ə/，别读成『阿米诺』的一字一顿。"
+          "slowIpa": "/ə.ˈmi.noʊ ˈæs.ɪd/",
+          "fastIpa": "/əˈminoʊ ˈæsɪd/",
+          "carefulSpeakerGuide": "Five syllables in two words: uh-MEE-no AS-id, stress on MEE and on AS. The first syllable is a weak schwa. 'Acid' has the wide American a of 'cat' and ends in a clear d.",
+          "fastSpeechFeatures": [
+            "The o of 'amino' links smoothly into 'acid' with a slight w glide: uh-MEE-no-wAS-id.",
+            "The d of 'acid' is often unreleased before the next word."
+          ],
+          "intonationAndChunking": "In 'esSENtial aMIno acids' the main stresses fall on SEN and MI, with 'acids' lower.",
+          "keyDifference": "Stress MEE in 'amino', not the first syllable: uh-MEE-no, not 'A-mi-no'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 /oʊ/ 写成失真的字符，本卡已重标。amino acid 是 protein（本主题第 07 词）的构成单位；九种 essential amino acids（必需氨基酸）人体不能合成，必须靠吃。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "amino acid",
+              "explanation": "Plural 'amino acids'. A noun compound: 'amino' cannot stand alone in careful English, though gym slang says 'aminos'. Common modifiers: 'essential', 'branched-chain'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a high school biology classroom, a teacher at a lab bench linking colorful plastic molecular model pieces into a long chain while students lean in to watch, bright classroom daylight, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈminoʊ ˈæsɪd/"
       }
     },
     {
       "id": "11",
       "word": "glucose",
       "chinese": "葡萄糖",
-      "ipa": "ˈɡluˌkoʊs",
+      "ipa": "/ˈɡlukoʊs/",
       "image": "vocab/metabolism/11.webp",
       "analysis": {
-        "sense": "The main sugar in your blood and the body's primary quick fuel, made by breaking down carbohydrates.",
-        "definition": "A simple sugar (monosaccharide) that is the chief source of energy for cells; blood glucose levels are regulated by insulin and glucagon and monitored closely in diabetes.",
-        "examples": [
-          "The nurse checked his blood glucose before breakfast.",
-          "Carbohydrates are broken down into glucose during digestion."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "glycogen",
-            "pos": "noun",
-            "chinese": "糖原"
-          },
-          {
-            "word": "glucagon",
-            "pos": "noun",
-            "chinese": "胰高血糖素"
-          },
-          {
-            "word": "glycolysis",
-            "pos": "noun",
-            "chinese": "糖酵解"
-          }
-        ],
-        "synonyms": [
-          "blood sugar",
-          "dextrose"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "glycogen"
-        ],
-        "history": "源自希腊语 gleukos（甜酒、葡萄汁），19 世纪初由法语化学家命名；因最初从葡萄汁中分离得到而得名，中文『葡萄糖』即意译其来源。",
-        "mnemonic": "glucose 出自『葡萄』：从葡萄汁里分离出的甜糖，就是血液里跑的燃料葡萄糖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Glucose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语；美国日常口语更常说 blood sugar（血糖），化验单和医生口中则用 glucose。"
-        },
+        "translation": "葡萄糖",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 glu- 读 /ɡlu/，-cose 读 /koʊs/。美国糖尿病管理里 glucose monitor（血糖仪）是日常用品。",
+          "explanation": "Yes — 'glucose' is the standard term in American English; in everyday talk Americans often say 'blood sugar' instead, especially about diabetes.",
           "evidence": [
-            "美国药房常见品 glucose monitor / glucose tablets",
-            "体检项目 fasting glucose（空腹血糖）"
+            "Diabetics use a 'glucose meter' or a 'continuous glucose monitor' (CGM).",
+            "In conversation, 'my blood sugar is low' is more common than 'my glucose is low'.",
+            "Doctors order a 'fasting glucose' test as part of routine blood work."
           ]
         },
+        "terms": [
+          {
+            "term": "glucose",
+            "chinese": "葡萄糖",
+            "ipa": "/ˈɡluˌkoʊs/",
+            "originalMeaning": "A simple sugar that is the main fuel for the body's cells, carried in the blood and produced mainly by digesting carbohydrates.",
+            "synonyms": [
+              "blood sugar",
+              "dextrose"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse pricked my finger to check my glucose.",
+              "During a long run, your muscles burn through their stored glucose."
+            ],
+            "historicalEvolution": "From French 'glucose', coined around 1838 from Greek 'gleukos' (sweet new wine, must), related to 'glykys' (sweet). English adopted it in the 1840s."
+          },
+          {
+            "term": "blood sugar",
+            "chinese": "血糖",
+            "ipa": "/ˈblʌd ˌʃʊɡɚ/",
+            "originalMeaning": "The level of glucose in the blood; the everyday term, especially in talk about diabetes, hunger and energy.",
+            "synonyms": [
+              "blood glucose"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I get cranky when my blood sugar drops.",
+              "He checks his blood sugar before every meal."
+            ],
+            "historicalEvolution": "A plain compound of 'blood' and 'sugar' used since the early twentieth century; it became the standard everyday term in American diabetes care."
+          },
+          {
+            "term": "glucose monitor",
+            "chinese": "血糖仪；血糖监测仪",
+            "ipa": "/ˈɡlukoʊs ˌmɑnɪtɚ/",
+            "originalMeaning": "A device that measures blood glucose, either from a finger prick or continuously through a small sensor worn on the skin.",
+            "synonyms": [
+              "glucose meter",
+              "glucometer",
+              "CGM"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She wears a glucose monitor on the back of her arm.",
+              "His new glucose monitor sends readings straight to his phone."
+            ],
+            "historicalEvolution": "Home glucose meters appeared in the US in the late 1970s; continuous glucose monitors followed in the 2000s and, more recently, became popular with non-diabetic wellness users too."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡlu ˌkoʊs",
-          "fastIpa": "ˈɡluˌkoʊs",
-          "notes": "重音在第一音节；cose 读 /koʊs/ 带双元音滑音，别读成短促的『库斯』。"
+          "slowIpa": "/ˈɡlu.ˌkoʊs/",
+          "fastIpa": "/ˈɡlukoʊs/",
+          "carefulSpeakerGuide": "Two syllables: GLOO-kose, stress on GLOO. Keep gl tight with no vowel between g and l. The ending is usually s in American English, though some say z.",
+          "fastSpeechFeatures": [
+            "The second syllable keeps its full oh vowel.",
+            "In 'glucose monitor' the s links straight into m."
+          ],
+          "intonationAndChunking": "In 'GLUcose monitor' the compound stress is on GLU; in 'my BLOOD sugar' the stress is on BLOOD.",
+          "keyDifference": "Keep the gl cluster tight: GLOO-kose, not 'ge-LU-ko-si'."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 /u/ 拉长写成 u: 且漏标次重音，本卡已重标。glucose 是流通形式，glycogen（本主题第 15 词）是它的仓储形式：血糖低时糖原分解放回 glucose，两词不要混用。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "glucose",
+              "explanation": "No plural and usually no article: 'high glucose', 'glucose levels'. Common as a modifier: 'glucose meter', 'glucose tolerance test'. Related: 'glycemic' ('glycemic index'), 'hypoglycemia' (low blood sugar)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a middle-aged man at a kitchen table pricking his fingertip and touching it to a test strip in a small handheld meter, a plate of breakfast in front of him, soft morning window light, close medium shot, meter screen not visible. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɡlukoʊs/"
       }
     },
     {
       "id": "12",
       "word": "lipid",
       "chinese": "脂质",
-      "ipa": "ˈlɪpɪd",
+      "ipa": "/ˈlɪpɪd/",
       "image": "vocab/metabolism/12.webp",
       "analysis": {
-        "sense": "The scientific name for fats and fat-like substances — oils, waxes, cholesterol, and triglycerides — that store energy and build cell membranes.",
-        "definition": "Any of a group of organic compounds that are fatty acids or their derivatives, insoluble in water; includes triglycerides, phospholipids, and sterols such as cholesterol.",
-        "examples": [
-          "The lab measured her lipid levels, including cholesterol and triglycerides.",
-          "Cell membranes are made of a double layer of lipids."
-        ],
-        "forms": [
-          "lipids"
-        ],
-        "wordFamily": [
-          {
-            "word": "lipid",
-            "pos": "adjective",
-            "chinese": "脂质的"
-          },
-          {
-            "word": "lipase",
-            "pos": "noun",
-            "chinese": "脂肪酶"
-          },
-          {
-            "word": "lipoprotein",
-            "pos": "noun",
-            "chinese": "脂蛋白"
-          }
-        ],
-        "synonyms": [
-          "fats (scientific)",
-          "fatty substances"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fat"
-        ],
-        "history": "源自希腊语 lipos（脂肪）加化学后缀 -id，20 世纪初由国际化学命名体系确立；为涵盖油、蜡、固醇等一大类疏水分子而设的科学总称。",
-        "mnemonic": "lipid 的 lip- 就是『油脂』：实验室里把所有油性物质打包，就叫 lipid（脂质）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Lipid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "专业术语，化验单（lipid panel 血脂全套）与论文用语；日常聊天说脂肪用 fat，不用 lipid。"
-        },
+        "translation": "脂质；脂类",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国体检必查项 lipid panel 让这个词对普通人也不陌生。",
+          "explanation": "Yes — 'lipid' is the standard scientific term in American English; outside science, ordinary Americans meet it mainly in a 'lipid panel' blood test and otherwise just say 'fats' or 'cholesterol'.",
           "evidence": [
-            "美国体检项目 lipid panel（血脂全套）",
-            "医学说法 lipid profile（血脂谱）"
+            "American doctors order a 'lipid panel' or 'lipid profile' to check cholesterol and triglycerides.",
+            "In casual speech people say 'my cholesterol numbers' rather than 'my lipids'.",
+            "The term is shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "lipid",
+            "chinese": "脂质；脂类",
+            "ipa": "/ˈlɪpɪd/",
+            "originalMeaning": "Any of a group of fatty or waxy compounds that do not dissolve in water, including fats, oils, cholesterol and triglycerides, which store energy and build cell membranes. Scientific register.",
+            "synonyms": [
+              "fat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Cell membranes are made mostly of lipids.",
+              "Her doctor wants to recheck her lipids in six months."
+            ],
+            "historicalEvolution": "From French 'lipide', coined in the 1920s from Greek 'lipos' (fat). English chemistry adopted it in the 1920s and 1930s."
+          },
+          {
+            "term": "lipid panel",
+            "chinese": "血脂检查；血脂四项",
+            "ipa": "/ˈlɪpɪd ˌpænəl/",
+            "originalMeaning": "A routine blood test that measures total cholesterol, LDL, HDL and triglycerides. American medical term.",
+            "synonyms": [
+              "lipid profile",
+              "cholesterol test"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't eat anything after midnight before your lipid panel.",
+              "My lipid panel came back better after I cut out fried food."
+            ],
+            "historicalEvolution": "'Panel' in the American medical sense of a group of tests ordered together, plus 'lipid'; standard in US clinics since the late twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɪ pɪd",
-          "fastIpa": "ˈlɪpɪd",
-          "notes": "两音节，重音在第一音节；两个 i 都读短音 /ɪ/，别读成『来皮德』。"
+          "slowIpa": "/ˈlɪp.ɪd/",
+          "fastIpa": "/ˈlɪpɪd/",
+          "carefulSpeakerGuide": "Two syllables: LIP-id, stress on LIP. Both vowels are the short i of 'sit', not the long ee of 'seat'. End with a voiced d.",
+          "fastSpeechFeatures": [
+            "The d is often unreleased before another consonant: 'lipid panel'.",
+            "The second vowel can reduce toward schwa: LIP-ud."
+          ],
+          "intonationAndChunking": "In 'LIPid panel' the compound stress is on LIP; in 'check your LIPids' the peak is on LIP.",
+          "keyDifference": "Use short i in both syllables: LIP-id, not 'LEE-peed'."
         },
-        "usageNotes": "lipid 与 fat（本主题第 09 词）同指而不同场：lipid 是脂质的专业总称（包括胆固醇、甘油三酯等），fat 是日常说法与营养标签用词；化验单上认 lipid，生活里说 fat。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "lipid",
+              "explanation": "Usually plural ('lipids') or as a modifier ('lipid panel', 'lipid levels'). Adjective forms appear in science: 'lipid-lowering drugs'. Related prefix 'lipo-' as in 'liposuction'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a phlebotomist drawing blood from a man's arm in a bright clinic, labeled tubes hidden in a rack, the patient looking away calmly, soft clinical lighting, medium close shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈlɪpɪd/"
       }
     },
     {
       "id": "13",
       "word": "insulin",
       "chinese": "胰岛素",
-      "ipa": "ˈɪnsəlɪn",
+      "ipa": "/ˈɪnsəlɪn/",
       "image": "vocab/metabolism/13.webp",
       "analysis": {
-        "sense": "The hormone made by the pancreas that lets cells take in glucose and keeps blood sugar from going too high.",
-        "definition": "A hormone secreted by the beta cells of the pancreas that lowers blood glucose by enabling cells to absorb it; also the manufactured drug injected to treat diabetes.",
-        "examples": [
-          "People with type 1 diabetes need insulin every day.",
-          "Eating sugar triggers the release of insulin."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "insulin resistance",
-            "pos": "noun",
-            "chinese": "胰岛素抵抗"
-          },
-          {
-            "word": "insular",
-            "pos": "adjective",
-            "chinese": "岛屿的；孤立的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "glucagon"
-        ],
-        "history": "源自拉丁语 insula（岛），因该激素由胰腺中的『胰岛』细胞分泌而得名，1921 年被分离提取；中文『胰岛素』即按其来源直译。",
-        "mnemonic": "insulin 里藏着 insula（岛）：它来自胰腺里一座座『小岛』（胰岛），负责把血糖降下来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Insulin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，但因糖尿病普遍，美国日常对话里出现频率很高（insulin shot 注射胰岛素、insulin prices 胰岛素价格）。"
-        },
+        "translation": "胰岛素",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 /ˈɪnsəlɪn/，中间 su 读 /sə/ 不读 /ʃu/。美国语境里 insulin 还常出现在药价新闻中。",
+          "explanation": "Yes — 'insulin' is the standard word in American English for both the body's hormone and the diabetes medication.",
           "evidence": [
-            "美国新闻高频话题 insulin prices（胰岛素价格）",
-            "日常说法 insulin shot / insulin pump（胰岛素泵）"
+            "Diabetics 'take insulin', 'use an insulin pump' or 'carry an insulin pen'.",
+            "The price of insulin is a long-running US political issue, so the word is common in news.",
+            "Health writing uses 'insulin resistance' and 'insulin spike' for everyday metabolic topics."
           ]
         },
+        "terms": [
+          {
+            "term": "insulin",
+            "chinese": "胰岛素",
+            "ipa": "/ˈɪnsəlɪn/",
+            "originalMeaning": "A hormone made by the pancreas that lets the body's cells take in glucose from the blood and so lowers blood sugar; also the manufactured drug used to treat diabetes.",
+            "synonyms": [
+              "insulin hormone"
+            ],
+            "antonyms": [
+              "glucagon"
+            ],
+            "examples": [
+              "She takes insulin before every meal because she has type 1 diabetes.",
+              "Sugary drinks cause a big spike in insulin."
+            ],
+            "historicalEvolution": "From Latin 'insula' (island), after the islets of Langerhans in the pancreas, plus '-in'. The name was proposed before the hormone's isolation by Banting and Best in Toronto in 1921–1922."
+          },
+          {
+            "term": "insulin resistance",
+            "chinese": "胰岛素抵抗",
+            "ipa": "/ˈɪnsəlɪn rɪˈzɪstəns/",
+            "originalMeaning": "A condition in which the body's cells respond poorly to insulin, so blood sugar stays high; often a step toward type 2 diabetes.",
+            "synonyms": [
+              "insulin insensitivity"
+            ],
+            "antonyms": [
+              "insulin sensitivity"
+            ],
+            "examples": [
+              "Her doctor said she had early signs of insulin resistance.",
+              "Regular exercise can improve insulin resistance."
+            ],
+            "historicalEvolution": "A medical term from the mid-twentieth century; it became a popular health topic in the US in the 2000s with rising rates of type 2 diabetes."
+          },
+          {
+            "term": "insulin pump",
+            "chinese": "胰岛素泵",
+            "ipa": "/ˈɪnsəlɪn ˌpʌmp/",
+            "originalMeaning": "A small wearable device that delivers insulin continuously through a tiny tube under the skin.",
+            "synonyms": [
+              "insulin delivery device"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He clips his insulin pump to his belt like a pager.",
+              "The insulin pump connects to her glucose monitor and adjusts automatically."
+            ],
+            "historicalEvolution": "Wearable insulin pumps were developed in the 1970s and became common for type 1 diabetics in the US from the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɪn sə lɪn",
-          "fastIpa": "ˈɪnsəlɪn",
-          "notes": "重音在第一音节；三音节中间弱化，别吞掉第二音节。"
+          "slowIpa": "/ˈɪn.sə.lɪn/",
+          "fastIpa": "/ˈɪnsəlɪn/",
+          "carefulSpeakerGuide": "Three syllables: IN-suh-lin, stress on IN. The middle syllable is a weak schwa, not 'su' or 'sue'. Both i vowels are short, as in 'in'.",
+          "fastSpeechFeatures": [
+            "The middle schwa is very short: IN-slin in quick speech.",
+            "In 'insulin pump' the final n assimilates toward m before p."
+          ],
+          "intonationAndChunking": "In 'take INsulin' the peak is on IN; in 'insulin reSIStance' the main stress moves to SIS.",
+          "keyDifference": "Stress IN and keep the middle weak: IN-suh-lin, not 'in-SU-lin'."
         },
-        "usageNotes": "⚠️ 海报 IPA 中间音节为失真简标，本卡已重标。insulin 降血糖，与之拮抗的 glucagon（胰高血糖素）升血糖，两者共同调节 glucose（葡萄糖，本主题第 11 词）水平。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "insulin",
+              "explanation": "No plural in normal use and no article: 'take insulin', 'on insulin', 'produce insulin'. As a modifier: 'insulin shot', 'insulin levels'. 'Insulins' appears only for types of the drug."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a teenage girl at a restaurant table using a pen-style injector on her belly through her shirt hem before eating, her friends chatting around her, warm restaurant lighting, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɪnsəlɪn/"
       }
     },
     {
       "id": "14",
       "word": "hormone",
       "chinese": "激素",
-      "ipa": "ˈhɔrˌmoʊn",
+      "ipa": "/ˈhɔrmoʊn/",
       "image": "vocab/metabolism/14.webp",
       "analysis": {
-        "sense": "A chemical messenger made by glands, carried by the blood to organs and tissues, telling them how to work — insulin and thyroid hormone are examples.",
-        "definition": "A regulatory substance produced in the body and transported in tissue fluids such as blood to stimulate specific cells or tissues into action, controlling growth, metabolism, mood, and reproduction.",
-        "examples": [
-          "Insulin is the hormone that controls blood sugar.",
-          "Stress hormones like cortisol can affect your sleep."
-        ],
-        "forms": [
-          "hormones"
-        ],
-        "wordFamily": [
-          {
-            "word": "hormonal",
-            "pos": "adjective",
-            "chinese": "激素的；荷尔蒙的"
-          }
-        ],
-        "synonyms": [
-          "chemical messenger"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pheromone"
-        ],
-        "history": "源自希腊语 hormon（激发、推动），由 horman（启动）构成，1905 年由生理学家斯塔林正式提出；本义是『唤醒行动的信使』，中文译作激素（激发之素）恰好对应。",
-        "mnemonic": "hormone 的希腊本义是『唤醒』：激素就是在血液里跑来跑去、把器官一个个唤醒干活的信使。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Hormone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；日常也借指情绪波动（hormones 指青春期/经期情绪），医学语境则为内分泌信使总称。"
-        },
+        "translation": "激素；荷尔蒙",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美式读法 hor- 带 r 音 /hɔr/，英式无 r 音，本卡按美式收录。",
+          "status": "american",
+          "explanation": "Yes — 'hormone' is the ordinary American word in both medical and everyday speech, often in the plural for mood swings or puberty.",
           "evidence": [
-            "美国日常说法 stress hormone（压力激素，指皮质醇）",
-            "医学说法 hormone levels（激素水平）"
+            "Everyday phrases: 'It's just my hormones', 'teenage hormones', 'raging hormones'.",
+            "Medical phrases: 'thyroid hormone', 'hormone therapy', 'hormone levels'.",
+            "US meat and milk are labeled 'no added hormones', so the word is familiar from grocery shopping too."
           ]
         },
+        "terms": [
+          {
+            "term": "hormone",
+            "chinese": "激素；荷尔蒙",
+            "ipa": "/ˈhɔrˌmoʊn/",
+            "originalMeaning": "A chemical messenger made by a gland and carried in the blood to organs and tissues, where it controls processes such as growth, metabolism, mood and reproduction.",
+            "synonyms": [
+              "chemical messenger"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thyroid hormone controls how fast your body burns energy.",
+              "My doctor wants to check my hormone levels because I've been so tired."
+            ],
+            "historicalEvolution": "Coined in 1905 by British physiologist Ernest Starling from Greek 'hormōn' (setting in motion), the present participle of 'horman' (to urge on)."
+          },
+          {
+            "term": "raging hormones",
+            "chinese": "荷尔蒙旺盛；青春期躁动",
+            "ipa": "/ˈreɪdʒɪŋ ˈhɔrˌmoʊnz/",
+            "originalMeaning": "Strong hormonal changes, especially in teenagers, blamed humorously for moodiness or intense romantic feelings. Informal.",
+            "synonyms": [
+              "teenage hormones"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't take it personally. He's fifteen and full of raging hormones.",
+              "The movie is basically two hours of raging hormones at summer camp."
+            ],
+            "historicalEvolution": "'Raging' (violent, furious) plus 'hormones'; the phrase became a common American cliché about adolescence from the 1970s."
+          },
+          {
+            "term": "hormone therapy",
+            "chinese": "激素疗法；激素替代疗法",
+            "ipa": "/ˈhɔrmoʊn ˌθɛrəpi/",
+            "originalMeaning": "Medical treatment that adds, blocks or replaces hormones, for example to ease menopause symptoms or treat some cancers.",
+            "synonyms": [
+              "hormone replacement therapy",
+              "HRT"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her gynecologist suggested hormone therapy for the hot flashes.",
+              "Some breast cancers are treated with hormone therapy after surgery."
+            ],
+            "historicalEvolution": "A twentieth-century medical phrase; 'hormone replacement therapy' became widely known in the US from the 1960s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhɔr ˌmoʊn",
-          "fastIpa": "ˈhɔrˌmoʊn",
-          "notes": "重音在第一音节；hor 带 r 音 /hɔr/，mone 读 /moʊn/ 与 moan 近同音。"
+          "slowIpa": "/ˈhɔr.ˌmoʊn/",
+          "fastIpa": "/ˈhɔrmoʊn/",
+          "carefulSpeakerGuide": "Two syllables: HOR-mone, stress on HOR. Pronounce the h. The first vowel is American or, with a clear r. The second rhymes with 'phone'.",
+          "fastSpeechFeatures": [
+            "The second syllable keeps a full oh vowel.",
+            "In 'hormone levels' the n links smoothly into l."
+          ],
+          "intonationAndChunking": "In 'RAGing HORmones' both words are stressed; in 'HORmone therapy' the compound stress is on HOR.",
+          "keyDifference": "Sound the h and the r: HOR-mone, not 'or-MENG' or the French-sounding 'he-er-meng'."
         },
-        "usageNotes": "⚠️ 海报 IPA 为自创简标（把 /ɔr/ 写成 a: 一类），本卡已按美式重标。本主题的 insulin（胰岛素）就是 hormone 的一种；台湾与日常口语也常音译作『荷尔蒙』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hormone",
+              "explanation": "Plural 'hormones'. Singular as a modifier: 'hormone levels', 'hormone therapy'. Adjective 'hormonal' ('hormonal changes', informally 'she's hormonal' for moody, which can sound dismissive)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a frustrated teenage boy slamming his bedroom door while his mother stands in the hallway sighing with a laundry basket, soft afternoon light in a suburban home, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈhɔrmoʊn/"
       }
     },
     {
       "id": "15",
       "word": "glycogen",
       "chinese": "糖原",
-      "ipa": "ˈɡlaɪkədʒən",
+      "ipa": "/ˈɡlaɪkədʒn̩/",
       "image": "vocab/metabolism/15.webp",
       "analysis": {
-        "sense": "The stored form of glucose, kept in the liver and muscles and broken back down into glucose whenever the body needs quick energy.",
-        "definition": "A multibranched polysaccharide of glucose that serves as the main short-term energy storage in animals, held chiefly in the liver and skeletal muscle.",
-        "examples": [
-          "After a long run, your glycogen stores are nearly empty.",
-          "The liver releases glucose from glycogen between meals."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "glycogenolysis",
-            "pos": "noun",
-            "chinese": "糖原分解"
-          },
-          {
-            "word": "glycogenesis",
-            "pos": "noun",
-            "chinese": "糖原合成"
-          },
-          {
-            "word": "glucose",
-            "pos": "noun",
-            "chinese": "葡萄糖"
-          }
-        ],
-        "synonyms": [
-          "stored glucose",
-          "animal starch"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "glucose"
-        ],
-        "history": "由 glyco-（糖，源自希腊语 glykys 甜）加 -gen（产生者）构成，19 世纪中叶克洛德·贝尔纳在肝脏中发现它并命名；因它能『生成糖』而得名，中文译作糖原。",
-        "mnemonic": "glyco（糖）+ gen（生成）：能随时变回糖的库存，就是 glycogen（糖原）——身体的糖仓库。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Glycogen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生理学术语；耐力运动圈也常用（glycogen stores 糖原储备、carb loading 补糖原）。"
-        },
+        "translation": "糖原",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 gly- 读 /ɡlaɪ/，-gen 读 /dʒən/。",
+          "explanation": "Yes — 'glycogen' is the standard scientific term in American English, used by biologists, doctors, dietitians and endurance athletes.",
           "evidence": [
-            "美国耐力运动说法 deplete your glycogen stores",
-            "生理学教材术语 glycogen storage（糖原贮存）"
+            "Runners talk about 'glycogen stores' and 'hitting the wall' when they run out.",
+            "Sports nutrition writing explains 'carb-loading' as a way to fill glycogen stores.",
+            "The term is shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "glycogen",
+            "chinese": "糖原",
+            "ipa": "/ˈɡlaɪkədʒən/",
+            "originalMeaning": "The stored form of glucose, kept mainly in the liver and muscles and broken down into glucose when the body needs quick energy.",
+            "synonyms": [
+              "animal starch"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After about 90 minutes of hard running, your muscles start to run low on glycogen.",
+              "The liver releases glycogen as glucose between meals."
+            ],
+            "historicalEvolution": "Coined in the 1850s by French physiologist Claude Bernard from Greek 'glykys' (sweet) and '-gen' (producing), because it produces sugar."
+          },
+          {
+            "term": "glycogen stores",
+            "chinese": "糖原储备",
+            "ipa": "/ˈɡlaɪkədʒən ˌstɔrz/",
+            "originalMeaning": "The total amount of glycogen held in the liver and muscles, which limits how long one can exercise hard.",
+            "synonyms": [
+              "glycogen reserves"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Eating pasta the night before the race helps top off your glycogen stores.",
+              "Fasting overnight lowers your liver's glycogen stores."
+            ],
+            "historicalEvolution": "'Stores' in the sense of reserves combined with 'glycogen'; the phrase spread with sports physiology research in the 1960s."
+          },
+          {
+            "term": "hit the wall",
+            "chinese": "撞墙；体力耗尽",
+            "ipa": "/hɪt ðə ˈwɔl/",
+            "originalMeaning": "In endurance sports, to suddenly run out of energy because glycogen is used up; figuratively, to reach a point where one can't go on.",
+            "synonyms": [
+              "bonk",
+              "run out of steam"
+            ],
+            "antonyms": [
+              "get a second wind"
+            ],
+            "examples": [
+              "I hit the wall at mile 20 and had to walk the rest.",
+              "By Thursday afternoon I'd completely hit the wall at work."
+            ],
+            "historicalEvolution": "A figurative image of running into a barrier; it arose in American marathon slang in the 1970s running boom and spread to general use."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡlaɪ kə dʒən",
-          "fastIpa": "ˈɡlaɪkədʒən",
-          "notes": "重音在第一音节；gen 读 /dʒən/ 带 /dʒ/ 音，别读成 /ɡən/。"
+          "slowIpa": "/ˈɡlaɪ.kə.dʒən/",
+          "fastIpa": "/ˈɡlaɪkədʒn̩/",
+          "carefulSpeakerGuide": "Three syllables: GLY-kuh-jun, stress on GLY. Keep the gl cluster tight. The first vowel is the long i of 'eye'. The second g is soft, like j.",
+          "fastSpeechFeatures": [
+            "The ending can become a syllabic n: -jn.",
+            "The middle syllable is a short schwa: -kuh-."
+          ],
+          "intonationAndChunking": "In 'GLYcogen stores' the compound stress is on GLY; in 'hit the WALL' the stress falls on WALL.",
+          "keyDifference": "Say the first vowel as eye and make the second g soft: GLY-kuh-jun."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 /aɪ/ 写成 aɪ 的失真变体且 gen 部分误写，本卡已重标。与 glucose（本主题第 11 词）的关系：glucose 是单糖流通形式，glycogen 是它在肝和肌肉里的仓储形式，需要时分解放回。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "glycogen",
+              "explanation": "No plural and usually no article: 'store glycogen', 'low on glycogen'. As a modifier: 'glycogen stores', 'glycogen levels'. Related: 'glycogenolysis' (breaking it down), used only in science."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an exhausted marathon runner slowing to a walk with hands on hips at a late stage of a city race, other runners passing, spectators blurred behind barriers, bright overcast light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɡlaɪkədʒn̩/"
       }
     },
     {
       "id": "16",
       "word": "enzyme",
       "chinese": "酶",
-      "ipa": "ˈɛnˌzaɪm",
+      "ipa": "/ˈɛnzaɪm/",
       "image": "vocab/metabolism/16.webp",
       "analysis": {
-        "sense": "A protein made by the body that speeds up a specific chemical reaction — like the ones that digest food — without being used up itself.",
-        "definition": "A biological catalyst, almost always a protein, that accelerates a specific biochemical reaction; digestive enzymes break food down, and metabolic enzymes run the body's chemistry.",
-        "examples": [
-          "Saliva contains an enzyme that starts breaking down starch.",
-          "People who are lactose intolerant lack the enzyme needed to digest milk sugar."
-        ],
-        "forms": [
-          "enzymes"
-        ],
-        "wordFamily": [
-          {
-            "word": "enzymatic",
-            "pos": "adjective",
-            "chinese": "酶的；酶促的"
-          },
-          {
-            "word": "coenzyme",
-            "pos": "noun",
-            "chinese": "辅酶"
-          }
-        ],
-        "synonyms": [
-          "biocatalyst"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "hormone"
-        ],
-        "history": "源自希腊语 enzymos（在酵母中），由 en-（在…中）加 zyme（酵母、发酵）构成，1878 年正式命名；最初指酵母里的发酵因子，后扩展为一切生物催化剂。",
-        "mnemonic": "enzyme 出生在酵母里：让发酵跑起来的幕后推手，就是酶——它催反应、自己不消耗。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Enzyme' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生物学术语；日常也能在保健品广告里见到（digestive enzyme supplements 消化酶补充剂）。"
-        },
+        "translation": "酶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 zyme 读 /zaɪm/，与 rhyme 押韵。",
+          "explanation": "Yes — 'enzyme' is the standard word in American English, in science and in everyday talk about digestion, detergents and lab results.",
           "evidence": [
-            "美国保健品品名 digestive enzymes（消化酶）",
-            "医学说法 enzyme levels（酶水平，肝功能指标）"
+            "Supplements are sold as 'digestive enzymes', and lactose-intolerant people take 'lactase enzyme' pills.",
+            "Doctors mention 'liver enzymes' when reading blood tests.",
+            "Laundry detergent ads promote 'enzyme' formulas that break down stains."
           ]
         },
+        "terms": [
+          {
+            "term": "enzyme",
+            "chinese": "酶",
+            "ipa": "/ˈɛnˌzaɪm/",
+            "originalMeaning": "A protein made by living cells that speeds up a specific chemical reaction, such as breaking down food, without being used up itself.",
+            "synonyms": [
+              "biological catalyst"
+            ],
+            "antonyms": [
+              "inhibitor"
+            ],
+            "examples": [
+              "People who are lactose intolerant lack the enzyme that digests milk sugar.",
+              "Pineapple contains an enzyme that can make your mouth tingle."
+            ],
+            "historicalEvolution": "Coined in German ('Enzym') in 1877 by physiologist Wilhelm Kühne from Greek 'en' (in) and 'zymē' (leaven), because such substances were first studied in yeast."
+          },
+          {
+            "term": "digestive enzymes",
+            "chinese": "消化酶",
+            "ipa": "/daɪˈdʒɛstɪv ˈɛnzaɪmz/",
+            "originalMeaning": "Enzymes made in the mouth, stomach, pancreas and intestines that break food into absorbable molecules; also sold as supplements.",
+            "synonyms": [
+              "digestive juices"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pancreas releases digestive enzymes into the small intestine.",
+              "She takes digestive enzymes with meals to help with bloating."
+            ],
+            "historicalEvolution": "A combination of 'digestive' and 'enzymes' standard in physiology since the early twentieth century; supplement marketing popularized it in the US."
+          },
+          {
+            "term": "liver enzymes",
+            "chinese": "肝酶",
+            "ipa": "/ˈlɪvɚ ˈɛnzaɪmz/",
+            "originalMeaning": "Enzymes such as ALT and AST measured in a blood test; raised levels can signal liver inflammation or damage.",
+            "synonyms": [
+              "liver function tests",
+              "LFTs"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His liver enzymes were elevated, so the doctor asked how much he drinks.",
+              "Some medications can raise your liver enzymes."
+            ],
+            "historicalEvolution": "A clinical phrase that became common with routine blood chemistry panels in the second half of the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛn ˌzaɪm",
-          "fastIpa": "ˈɛnˌzaɪm",
-          "notes": "重音在第一音节；en 读 /ɛn/ 短音，zyme 读 /zaɪm/ 别读成『宰姆』的平调。"
+          "slowIpa": "/ˈɛn.ˌzaɪm/",
+          "fastIpa": "/ˈɛnzaɪm/",
+          "carefulSpeakerGuide": "Two syllables: EN-zime, stress on EN. The z is voiced, not s. The second syllable rhymes with 'time' and ends with closed lips on m.",
+          "fastSpeechFeatures": [
+            "The second syllable keeps its full eye vowel because of secondary stress.",
+            "In 'liver enzymes' the r links into the e: LIV-er-REN-zimes."
+          ],
+          "intonationAndChunking": "In 'diGEStive ENzymes' both words carry stress, with the final peak on EN; in 'elevated LIVer enzymes' the peak is on LIV.",
+          "keyDifference": "Voice the z and close on m: EN-zime, not 'en-sai-mu'."
         },
-        "usageNotes": "⚠️ 海报 IPA [ˈenzam] 把 /aɪ/ 误写成 a，本卡已订正为 ˈɛnˌzaɪm。enzyme 本质多为 protein（蛋白质）；与 hormone（激素）区别：酶是催化剂，激素是信使，两者在代谢里分工不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "enzyme",
+              "explanation": "Plural 'enzymes'. Often after a noun or adjective: 'digestive enzymes', 'liver enzymes'. Adjective 'enzymatic' ('enzymatic reaction'). Enzyme names usually end in '-ase': lactase, amylase, lipase."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a doctor at a desk turning a computer monitor toward a male patient to discuss his blood test, the patient leaning forward with concern, the screen angled away from the camera, soft office light, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɛnzaɪm/"
       }
     },
     {
       "id": "17",
       "word": "metabolite",
       "chinese": "代谢物",
-      "ipa": "məˈtæbəˌlaɪt",
+      "ipa": "/məˈtæbəlaɪt/",
       "image": "vocab/metabolism/17.webp",
       "analysis": {
-        "sense": "Any substance made or changed during metabolism — what a food, drug, or body chemical turns into as the body processes it.",
-        "definition": "A substance produced by or participating in metabolism; often the breakdown product of a drug or nutrient, which labs measure to see how the body processed the original substance.",
-        "examples": [
-          "The drug test looks for metabolites of the substance in urine.",
-          "Caffeine is broken down into several metabolites in the liver."
-        ],
-        "forms": [
-          "metabolites"
-        ],
-        "wordFamily": [
-          {
-            "word": "metabolism",
-            "pos": "noun",
-            "chinese": "新陈代谢"
-          },
-          {
-            "word": "metabolize",
-            "pos": "verb",
-            "chinese": "代谢"
-          },
-          {
-            "word": "metabolic",
-            "pos": "adjective",
-            "chinese": "代谢的"
-          }
-        ],
-        "synonyms": [
-          "breakdown product",
-          "metabolic product"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "metabolism"
-        ],
-        "history": "由 metabolism（代谢）派生，metabol- 词干加化学后缀 -ite（产物），20 世纪随生物化学与药理学发展而普及；字面即『代谢过程的产物』。",
-        "mnemonic": "metabolism 是过程，metabolite 是过程里生出来的东西：词尾 -ite 就像一张『产物标签』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Metabolite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与药理术语，药检、毒理和临床化验语境高频；日常对话几乎不用。"
-        },
+        "translation": "代谢物；代谢产物",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国药检（drug test）报告的标准用词就是 metabolites。",
+          "explanation": "Yes — 'metabolite' is the standard scientific term in American English; it is technical, heard in pharmacology, drug testing and research rather than in casual talk.",
           "evidence": [
-            "美国药检报告用语 drug metabolites",
-            "临床说法 active metabolite（活性代谢物）"
+            "US drug tests detect 'metabolites' of a drug, such as THC metabolites, rather than the drug itself.",
+            "Pharmacy and medical writing describes how a drug is broken down into 'active metabolites'.",
+            "The term is shared with British scientific English."
           ]
         },
+        "terms": [
+          {
+            "term": "metabolite",
+            "chinese": "代谢物；代谢产物",
+            "ipa": "/məˈtæbəˌlaɪt/",
+            "originalMeaning": "Any substance produced or changed during metabolism, especially what a drug or nutrient turns into as the body processes it. Technical register.",
+            "synonyms": [
+              "breakdown product",
+              "metabolic product"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The drug test picked up metabolites from a painkiller he had taken days earlier.",
+              "Codeine works partly because the liver converts it into an active metabolite."
+            ],
+            "historicalEvolution": "Formed in the 1880s from 'metabolism' plus the chemical suffix '-ite'. It became central to pharmacology in the twentieth century."
+          },
+          {
+            "term": "active metabolite",
+            "chinese": "活性代谢物",
+            "ipa": "/ˈæktɪv məˈtæbəˌlaɪt/",
+            "originalMeaning": "A breakdown product of a drug that still has an effect on the body, sometimes stronger than the original drug.",
+            "synonyms": [
+              "pharmacologically active metabolite"
+            ],
+            "antonyms": [
+              "inactive metabolite"
+            ],
+            "examples": [
+              "Some antidepressants have active metabolites that stay in the body for weeks.",
+              "The pharmacist explained that the pill only works once it becomes an active metabolite."
+            ],
+            "historicalEvolution": "A pharmacology term from the mid-twentieth century, when drug breakdown pathways were mapped in detail."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mə ˈtæ bə ˌlaɪt",
-          "fastIpa": "məˈtæbəˌlaɪt",
-          "notes": "重音在第二音节，与 metabolism 同位置；词尾 -lite 读 /laɪt/ 与 light 同音。"
+          "slowIpa": "/mə.ˈtæb.ə.ˌlaɪt/",
+          "fastIpa": "/məˈtæbəlaɪt/",
+          "carefulSpeakerGuide": "Four syllables: muh-TAB-uh-lite, main stress on TAB, secondary on lite. The stressed a is the wide American a of 'cat'. The ending rhymes with 'light'.",
+          "fastSpeechFeatures": [
+            "The first and third syllables reduce to quick schwas.",
+            "The final t is often unreleased or glottalized: -lai(ʔ)."
+          ],
+          "intonationAndChunking": "In 'an ACtive meTABolite' both AC and TAB carry stress, with the final peak on TAB.",
+          "keyDifference": "Stress TAB, the same syllable as in 'metabolism': muh-TAB-uh-lite."
         },
-        "usageNotes": "与 metabolism（本主题第 02 词）同根而不同义：metabolism 是『过程』，metabolite 是过程产生的『物质』。药检查的通常不是原药，而是它在尿里的 metabolites。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "metabolite",
+              "explanation": "Plural 'metabolites', the more frequent form. Typical patterns: 'metabolites of X', 'X is metabolized into Y', 'Y is a metabolite of X'. The verb is 'metabolize' (American spelling with z)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a laboratory scientist in safety glasses loading small vials of urine samples into an analytical instrument, a rack of identical capped vials on the bench, cool lab lighting, medium close shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/məˈtæbəlaɪt/"
       }
     },
     {
       "id": "18",
       "word": "anabolism",
       "chinese": "合成代谢",
-      "ipa": "əˈnæbəˌlɪzəm",
+      "ipa": "/əˈnæbəlɪzm̩/",
       "image": "vocab/metabolism/18.webp",
       "analysis": {
-        "sense": "The building-up half of metabolism: the body uses energy to assemble small molecules into bigger ones, like turning amino acids into muscle protein.",
-        "definition": "The set of metabolic pathways that construct molecules from smaller units, requiring energy (ATP); it builds proteins, glycogen, and tissue, and is promoted by growth and anabolic hormones.",
-        "examples": [
-          "Muscle growth is anabolism in action — the body building new tissue.",
-          "During sleep, anabolism repairs and rebuilds the body."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "anabolic",
-            "pos": "adjective",
-            "chinese": "合成代谢的；促合成的"
-          },
-          {
-            "word": "anabolic steroid",
-            "pos": "noun",
-            "chinese": "合成代谢类固醇"
-          }
-        ],
-        "synonyms": [
-          "constructive metabolism",
-          "biosynthesis"
-        ],
-        "antonyms": [
-          "catabolism"
-        ],
-        "confusables": [
-          "catabolism"
-        ],
-        "history": "由希腊语 ana-（向上）加 ballein（投掷）构成，与 metabolism 同根；19 世纪末生理学家把代谢拆为『向上堆建』的 anabolism 与『向下拆解』的 catabolism 两面。",
-        "mnemonic": "ana- 是『向上』：像盖楼一样把小分子往上垒，就是 anabolism（合成代谢）；健身圈说的 anabolic（促合成）正是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Anabolism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生理学术语；形容词 anabolic 在美国健身与体育新闻里更常见（anabolic steroids 合成类固醇是兴奋剂话题高频词）。"
-        },
+        "translation": "合成代谢；同化作用",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法第二音节 /næb/ 带 æ。美国体育语境里 anabolic steroids 是理解兴奋剂新闻的关键词。",
+          "explanation": "Yes — 'anabolism' is the standard textbook term in American English but is rarely said outside biology; most Americans know only the adjective, from 'anabolic steroids'.",
           "evidence": [
-            "美国体育新闻术语 anabolic steroids（合成代谢类固醇）",
-            "健身说法 anabolic window（合成窗口）"
+            "American biology courses pair it with 'catabolism' as the two halves of metabolism.",
+            "'Anabolic steroids' is a common phrase in US sports news and doping scandals.",
+            "Gym culture uses 'anabolic' loosely for anything that builds muscle."
           ]
         },
+        "terms": [
+          {
+            "term": "anabolism",
+            "chinese": "合成代谢；同化作用",
+            "ipa": "/əˈnæbəˌlɪzəm/",
+            "originalMeaning": "The building-up side of metabolism, in which the body uses energy to assemble small molecules into larger ones such as proteins and glycogen. Technical register.",
+            "synonyms": [
+              "constructive metabolism",
+              "biosynthesis"
+            ],
+            "antonyms": [
+              "catabolism"
+            ],
+            "examples": [
+              "Growth in children depends heavily on anabolism.",
+              "The professor drew anabolism on one side of the board and catabolism on the other."
+            ],
+            "historicalEvolution": "Coined in the 1870s and 1880s from Greek 'anabolē' (a throwing up, ascent), from 'ana-' (up) and 'ballein' (to throw), on the model of 'metabolism'."
+          },
+          {
+            "term": "anabolic steroid",
+            "chinese": "合成代谢类固醇",
+            "ipa": "/ˌænəˈbɑlɪk ˈstɛrɔɪd/",
+            "originalMeaning": "A synthetic drug that mimics testosterone to build muscle, used medically and abused by some athletes.",
+            "synonyms": [
+              "steroids",
+              "roids"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pitcher was suspended for 80 games after testing positive for anabolic steroids.",
+              "Doctors sometimes prescribe anabolic steroids to patients losing muscle from illness."
+            ],
+            "historicalEvolution": "Synthetic anabolic steroids were developed in the 1930s; the phrase became widely known in the US through doping scandals from the 1980s onward."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈnæ bə ˌlɪ zəm",
-          "fastIpa": "əˈnæbəˌlɪzəm",
-          "notes": "重音在第二音节；开头 a 弱读 /ə/；nab 读 /næb/ 嘴巴张开。"
+          "slowIpa": "/ə.ˈnæb.ə.ˌlɪz.əm/",
+          "fastIpa": "/əˈnæbəlɪzm̩/",
+          "carefulSpeakerGuide": "Five syllables: uh-NAB-uh-liz-um, main stress on NAB. Note the adjective shifts the stress: an-uh-BAH-lik. The z in -ism is voiced.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic m: -lizm.",
+            "Unstressed first and third syllables are quick schwas."
+          ],
+          "intonationAndChunking": "In 'aNABolism and caTABolism' the parallel stresses fall on NAB and TAB; in 'anaBOLic STERoids' the peaks are BOL and STER.",
+          "keyDifference": "Stress NAB in the noun but BAH in the adjective 'anabolic'."
         },
-        "usageNotes": "⚠️ 海报 gloss『合成代谢』正确，IPA 为简标，本卡已重标。与 catabolism（本主题第 19 词）是一对反义词：anabolism 负责『建』（耗能），catabolism 负责『拆』（放能），两者合起来才是 metabolism。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "anabolism",
+              "explanation": "No plural and no article: 'promote anabolism', 'during anabolism'. Adjective 'anabolic' is far more common than the noun: 'anabolic state', 'anabolic hormones'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman lifting a heavy barbell in a squat rack at a gym, muscles visibly engaged, a trainer spotting her from behind, bright gym lighting, medium wide shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈnæbəlɪzm̩/"
       }
     },
     {
       "id": "19",
       "word": "catabolism",
       "chinese": "分解代谢",
-      "ipa": "kəˈtæbəˌlɪzəm",
+      "ipa": "/kəˈtæbəlɪzm̩/",
       "image": "vocab/metabolism/19.webp",
       "analysis": {
-        "sense": "The breaking-down half of metabolism: the body splits big molecules like glycogen and fat into smaller ones and releases energy.",
-        "definition": "The set of metabolic pathways that break down molecules — carbohydrates, lipids, and proteins — into smaller units, releasing energy (ATP) that the body can use.",
-        "examples": [
-          "During intense exercise, catabolism breaks down glycogen for quick energy.",
-          "Prolonged fasting increases catabolism of muscle protein."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "catabolic",
-            "pos": "adjective",
-            "chinese": "分解代谢的"
-          },
-          {
-            "word": "catabolize",
-            "pos": "verb",
-            "chinese": "分解代谢"
-          }
-        ],
-        "synonyms": [
-          "destructive metabolism",
-          "breakdown"
-        ],
-        "antonyms": [
-          "anabolism"
-        ],
-        "confusables": [
-          "anabolism"
-        ],
-        "history": "由希腊语 kata-（向下）加 ballein（投掷）构成，19 世纪末与 anabolism 成对提出；『向下拆』的画面与合成代谢的『向上建』正好成镜像。",
-        "mnemonic": "kata- 是『向下』：把大分子往下拆成小分子、顺便放出能量，就是 catabolism（分解代谢）；健身人群最怕的『掉肌肉』就和它过旺有关。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Catabolism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "生理学术语；形容词 catabolic 在美国健身内容里能见到（怕训练过度进入 catabolic state 分解状态）。"
-        },
+        "translation": "分解代谢；异化作用",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法与 anabolism 仅首音节与重音模式不同，注意区分。",
+          "explanation": "Yes — 'catabolism' is the standard textbook term in American English, used in biology, medicine and fitness talk but rarely in ordinary conversation.",
           "evidence": [
-            "美国健身说法 catabolic state（分解状态）",
-            "生理学教材的 catabolic pathways（分解途径）"
+            "American biology textbooks contrast it with 'anabolism'.",
+            "Fitness writing warns about 'muscle catabolism' from overtraining or crash dieting.",
+            "Gym slang uses the adjective 'catabolic' for anything that breaks down muscle."
           ]
         },
+        "terms": [
+          {
+            "term": "catabolism",
+            "chinese": "分解代谢；异化作用",
+            "ipa": "/kəˈtæbəˌlɪzəm/",
+            "originalMeaning": "The breaking-down side of metabolism, in which the body splits large molecules such as glycogen, fat and protein into smaller ones and releases energy. Technical register.",
+            "synonyms": [
+              "destructive metabolism",
+              "breakdown"
+            ],
+            "antonyms": [
+              "anabolism"
+            ],
+            "examples": [
+              "During a long fast, catabolism supplies the energy your body needs.",
+              "Severe illness can push the body into muscle catabolism."
+            ],
+            "historicalEvolution": "Formed in the 1870s from Greek 'katabolē' (a throwing down), from 'kata-' (down) and 'ballein' (to throw), as the opposite of 'anabolism'."
+          },
+          {
+            "term": "catabolic state",
+            "chinese": "分解代谢状态",
+            "ipa": "/ˌkætəˈbɑlɪk ˈsteɪt/",
+            "originalMeaning": "A condition in which the body breaks down more tissue, especially muscle, than it builds, as in starvation, severe stress or illness.",
+            "synonyms": [
+              "catabolism"
+            ],
+            "antonyms": [
+              "anabolic state"
+            ],
+            "examples": [
+              "Burn patients are in a catabolic state and need extra protein.",
+              "Skipping meals for days can put your body in a catabolic state."
+            ],
+            "historicalEvolution": "A clinical phrase from twentieth-century physiology; fitness media later popularized it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kə ˈtæ bə ˌlɪ zəm",
-          "fastIpa": "kəˈtæbəˌlɪzəm",
-          "notes": "重音在第二音节；开头 ca 弱读 /kə/，别读成『凯』；与 anabolism 的差别只在第一个音节。"
+          "slowIpa": "/kə.ˈtæb.ə.ˌlɪz.əm/",
+          "fastIpa": "/kəˈtæbəlɪzm̩/",
+          "carefulSpeakerGuide": "Five syllables: kuh-TAB-uh-liz-um, main stress on TAB. The adjective shifts the stress: kat-uh-BAH-lik. The t in the noun is a clear t because it begins the stressed syllable.",
+          "fastSpeechFeatures": [
+            "The ending becomes a syllabic m: -lizm.",
+            "In the adjective 'catabolic', the t before an unstressed vowel flaps: ka-duh-BAH-lik."
+          ],
+          "intonationAndChunking": "In 'muscle caTABolism' the phrase peaks on TAB; in 'a cataBOLic STATE' the peaks are BOL and STATE.",
+          "keyDifference": "Stress TAB in the noun but BAH in 'catabolic'."
         },
-        "usageNotes": "⚠️ 海报 gloss『分解代谢』正确，IPA 为简标，本卡已重标。与 anabolism（本主题第 18 词）互为反义：catabolism 管『拆』（糖原、脂肪、蛋白质分解放能），anabolism 管『建』，拼写只差首字母一带，最易混，靠 ana-=向上建、kata-=向下拆 区分。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "catabolism",
+              "explanation": "No plural and no article: 'protein catabolism', 'increase catabolism'. Adjective 'catabolic' ('catabolic hormones' such as cortisol). Pairs with 'anabolism' as its opposite."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a hospital room, a thin elderly patient in bed being helped to sit up by a nurse while a dietitian holds a meal tray with a protein drink, soft daylight from a window, medium shot. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kəˈtæbəlɪzm̩/"
       }
     }
   ]

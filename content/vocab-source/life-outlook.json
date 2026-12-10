@@ -12,1240 +12,1826 @@
       "id": "01",
       "word": "responsibility",
       "chinese": "责任",
-      "ipa": "rɪˌspɑnsəˈbɪləti",
+      "ipa": "/rɪˌspɑnsəˈbɪləɾi/",
       "image": "vocab/life-outlook/01.webp",
       "analysis": {
-        "sense": "A duty or obligation; also, being accountable for something or someone in your care.",
-        "definition": "Something you are expected to do or take care of; also the state of being accountable for an outcome, a task, or other people.",
-        "examples": [
-          "Taking care of my parents is my responsibility, not my sister's.",
-          "With the promotion comes a lot more responsibility."
-        ],
-        "forms": [
-          "responsibilities"
-        ],
-        "wordFamily": [
-          {
-            "word": "responsible",
-            "pos": "adjective",
-            "chinese": "负责任的"
-          },
-          {
-            "word": "respond",
-            "pos": "verb",
-            "chinese": "回应；回答"
-          }
-        ],
-        "synonyms": [
-          "duty",
-          "obligation",
-          "accountability"
-        ],
-        "antonyms": [
-          "carelessness",
-          "irresponsibility"
-        ],
-        "confusables": [
-          "response",
-          "sponsor"
-        ],
-        "history": "源自拉丁语 respondere（回应、承诺），经法语进入英语；词根里的 respond 点出了本义：责任就是『对某件事做出回应、给出交代』，后来才固定为职责与担当。",
-        "mnemonic": "responsibility 里藏着 response（回应）：有责任，就是出了事你要站出来『回应和交代』——能回应，才算负责。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Responsibility' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场和日常都高频，简历和面试里是核心词；口语里常说 It's my responsibility 或 take responsibility。"
-        },
+        "translation": "责任；责任感；职责",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国职场文化里的关键词汇。",
+          "explanation": "Yes — responsibility is the standard American word for a duty you carry and for being accountable for an outcome, used identically in British English.",
           "evidence": [
-            "美国职场常用语 take responsibility for your actions",
-            "简历高频词 responsible for managing a team"
+            "Everyday American phrasing is 'take responsibility for', 'a sense of responsibility' and 'it's your responsibility to'.",
+            "Job postings in the US list duties under the heading 'Responsibilities'.",
+            "Common in parenting, workplace and political talk; register is neutral, neither formal nor casual."
           ]
         },
+        "terms": [
+          {
+            "term": "responsibility",
+            "chinese": "责任；职责",
+            "ipa": "/rɪˌspɑnsəˈbɪləti/",
+            "originalMeaning": "A duty you are expected to carry out, or the state of being accountable for a person, task or outcome; countable for specific duties, uncountable for the general quality.",
+            "synonyms": [
+              "duty",
+              "obligation",
+              "accountability"
+            ],
+            "antonyms": [
+              "irresponsibility"
+            ],
+            "examples": [
+              "Feeding the dog every morning is my son's responsibility now.",
+              "She moved into management because she wanted more responsibility."
+            ],
+            "historicalEvolution": "Formed in the late 1700s from 'responsible' plus the noun suffix '-ity'; 'responsible' goes back through French to Latin 'respondere', to answer. The core idea is being the one who must answer for something."
+          },
+          {
+            "term": "take responsibility for",
+            "chinese": "对……负责；承担……的责任",
+            "ipa": "/ˈteɪk rɪˌspɑnsəˈbɪləti fɚ/",
+            "originalMeaning": "To accept that you are accountable for something, especially a mistake or a problem, instead of blaming others.",
+            "synonyms": [
+              "own up to",
+              "be accountable for",
+              "answer for"
+            ],
+            "antonyms": [
+              "pass the buck",
+              "shift the blame"
+            ],
+            "examples": [
+              "The CEO went on TV and took full responsibility for the data breach.",
+              "If you break it, you need to take responsibility for fixing it."
+            ],
+            "historicalEvolution": "A natural combination of 'take' and 'responsibility' that became a fixed phrase in the twentieth century, especially in public apologies and management talk."
+          },
+          {
+            "term": "sense of responsibility",
+            "chinese": "责任感",
+            "ipa": "/ˈsɛns əv rɪˌspɑnsəˈbɪləti/",
+            "originalMeaning": "An inner feeling that you should do your duty and care for people or tasks that depend on you.",
+            "synonyms": [
+              "conscientiousness",
+              "sense of duty"
+            ],
+            "antonyms": [
+              "carelessness",
+              "indifference"
+            ],
+            "examples": [
+              "Having a younger sister gave him a strong sense of responsibility early on.",
+              "We want interns who show a real sense of responsibility, not just talent."
+            ],
+            "historicalEvolution": "Built on the older pattern 'sense of duty'; the phrase spread in the nineteenth and twentieth centuries in writing about character and education."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˌspɑn sə ˈbɪ lə ti",
-          "fastIpa": "rɪˌspɑnsəˈbɪləti",
-          "notes": "重音在第四音节 -bil-；美式读法里 spon 的 o 读 /ɑ/，词尾 -ty 轻读 /ti/。"
+          "slowIpa": "/rɪ.ˌspɑn.sə.ˈbɪl.ə.ti/",
+          "fastIpa": "/rɪˌspɑnsəˈbɪləɾi/",
+          "carefulSpeakerGuide": "re-spon-si-BIL-i-ty: six syllables with main stress on the fourth (BIL) and a lighter stress on 'spon'. 'spon' has the open American 'ah' vowel, not 'oh'. The middle 'si' and the 'i' after BIL reduce to schwa; do not give every syllable equal weight.",
+          "fastSpeechFeatures": [
+            "The final 't' in '-ty' becomes a flap between vowels: 'bil-uh-dee'.",
+            "The unstressed 'si' and 'li' reduce to schwa, so the word sounds like 'ri-SPAHN-suh-BIL-uh-dee'."
+          ],
+          "intonationAndChunking": "In 'take responsibility for it', the phrase stress falls on BIL: take re-spon-si-BIL-i-ty for it. In 'a sense of responsibility', both SENSE and BIL are stressed, with BIL as the peak.",
+          "keyDifference": "Keep the stress on BIL and let the other syllables shrink; Chinese speakers often stress each syllable evenly, which makes the word sound robotic."
         },
-        "usageNotes": "take responsibility for 是固定搭配（为……负责）；推卸责任说 shift the blame，别直译 push responsibility。海报 IPA 为海报简化标音，本卡按标准美式 IPA 重标。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "responsibility",
+              "explanation": "Uncountable for the general quality ('She has a lot of responsibility'); countable for specific duties ('my responsibilities at work'). Plural: responsibilities. Patterns: responsibility for something, responsibility to do something, it is someone's responsibility to do. Word family: responsible (adj.), responsibly (adv.), irresponsible."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young father in a small kitchen buckling his toddler into a high chair while checking a pot on the stove, morning window light, warm and natural, focus on his careful attentive expression; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/rɪˌspɑnsəˈbɪləɾi/"
       }
     },
     {
       "id": "02",
       "word": "outlook",
       "chinese": "展望",
-      "ipa": "ˈaʊtlʊk",
+      "ipa": "/ˈaʊʔˌlʊk/",
       "image": "vocab/life-outlook/02.webp",
       "analysis": {
-        "sense": "Your general attitude toward life or the future; also, a forecast of what is likely to happen.",
-        "definition": "The way you think about the future and what you expect from it; in business, a report or statement about likely future conditions.",
-        "examples": [
-          "She has a positive outlook on life, even after a tough year.",
-          "The economic outlook for next year is improving."
-        ],
-        "forms": [
-          "outlooks"
-        ],
-        "wordFamily": [
-          {
-            "word": "look",
-            "pos": "verb",
-            "chinese": "看"
-          },
-          {
-            "word": "outcome",
-            "pos": "noun",
-            "chinese": "结果"
-          }
-        ],
-        "synonyms": [
-          "perspective",
-          "viewpoint",
-          "forecast"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "output",
-          "overlook"
-        ],
-        "history": "由 out（向外）加 look（看）复合而成，字面是『向外看出去的视野』；19 世纪起从『景色、瞭望』引申为『对未来的看法』，再进入商业语境指前景预测。",
-        "mnemonic": "outlook = out + look：站在这里向外远望，你看到的未来图景就是你的 outlook——看法全在『看』的方向里。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Outlook' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常谈人生观时说 outlook on life；商务新闻里 the economic outlook 是前景预测，两个义项都常用。"
-        },
+        "translation": "人生观；看法；前景",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；人生观义和商业前景义在美国媒体里都高频。",
+          "explanation": "Yes — Americans use outlook both for a person's general attitude ('a positive outlook') and for a forecast ('the economic outlook'); it is shared with British English.",
           "evidence": [
-            "美式商务新闻标题如 The Outlook for Tech Jobs",
-            "日常表达 a positive outlook on life"
+            "'Outlook on life' and 'positive outlook' are everyday American collocations in health and self-help talk.",
+            "US news and business reports routinely say 'the economic outlook' or 'the weather outlook'.",
+            "In ordinary talk it sounds slightly more thoughtful than 'attitude' but is not formal.",
+            "Many Americans also know Outlook as a Microsoft email program; context removes the ambiguity."
           ]
         },
+        "terms": [
+          {
+            "term": "outlook",
+            "chinese": "人生观；看法；前景",
+            "ipa": "/ˈaʊtˌlʊk/",
+            "originalMeaning": "A person's general attitude toward life or the future; also a forecast of likely future conditions. Literally, a view from a high place.",
+            "synonyms": [
+              "attitude",
+              "worldview",
+              "perspective",
+              "prospects"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the surgery, her outlook changed and she stopped sweating the small stuff.",
+              "The job outlook for nurses in the US is strong for the next decade."
+            ],
+            "historicalEvolution": "Formed in the 1600s from 'out' plus 'look', first meaning a place to watch from or the act of looking out. By the 1800s it meant the view in front of you, and from there a mental view of the future."
+          },
+          {
+            "term": "outlook on life",
+            "chinese": "人生观；对人生的看法",
+            "ipa": "/ˈaʊtˌlʊk ɑn ˈlaɪf/",
+            "originalMeaning": "Your overall way of seeing and judging life, such as hopeful, cynical or relaxed.",
+            "synonyms": [
+              "philosophy of life",
+              "worldview",
+              "attitude toward life"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Traveling alone at twenty totally changed my outlook on life.",
+              "Grandpa has such a calm outlook on life; nothing seems to rattle him."
+            ],
+            "historicalEvolution": "A twentieth-century fixed phrase extending the 'mental view' sense of outlook; the preposition 'on' follows the pattern of 'view on' and 'perspective on'."
+          },
+          {
+            "term": "positive outlook",
+            "chinese": "积极的心态；乐观的看法",
+            "ipa": "/ˈpɑzətɪv ˈaʊtˌlʊk/",
+            "originalMeaning": "A hopeful, constructive attitude toward the future or a difficult situation.",
+            "synonyms": [
+              "optimism",
+              "upbeat attitude",
+              "positive mindset"
+            ],
+            "antonyms": [
+              "negative outlook",
+              "pessimism"
+            ],
+            "examples": [
+              "Doctors say a positive outlook can make recovery feel easier.",
+              "Despite the layoffs, the team kept a positive outlook and started job hunting together."
+            ],
+            "historicalEvolution": "Spread in American English with self-help and health writing in the later twentieth century; it parallels 'positive attitude'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaʊt lʊk",
-          "fastIpa": "ˈaʊtlʊk",
-          "notes": "重音在第一音节；look 的 oo 读短音 /ʊ/，海报把此处误写成 o，本卡已订正为 /ˈaʊtlʊk/。"
+          "slowIpa": "/ˈaʊt.ˌlʊk/",
+          "fastIpa": "/ˈaʊʔˌlʊk/",
+          "carefulSpeakerGuide": "OUT-look: a compound noun with main stress on OUT and a secondary beat on 'look'. 'look' has the short vowel of 'book', not the long 'oo' of 'Luke'. Release the final k clearly.",
+          "fastSpeechFeatures": [
+            "The 't' of 'out' before 'l' is usually a glottal stop or unreleased: 'ow'-look'.",
+            "In 'outlook on life', the k links into 'on': 'outloo-kon life'."
+          ],
+          "intonationAndChunking": "In 'outlook on life', the main phrase stress goes on LIFE, with a smaller beat on OUT: OUTlook on LIFE. In 'a positive outlook', stress POS and OUT.",
+          "keyDifference": "Stress OUT, not 'look'; putting stress on the second syllable makes it sound like the verb phrase 'look out'."
         },
-        "usageNotes": "outlook on life 是『人生观』最地道的说法之一；注意 outlook 既指个人态度，也指机构发布的前景报告，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun (usually singular)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "outlook",
+              "explanation": "Usually singular with 'a' or 'the': 'a bright outlook', 'the outlook for the economy'. Prepositions: an outlook on life, the outlook for an industry. Plural 'outlooks' is possible but rare. Do not confuse it with the phrasal verb 'look out' (be careful) or the noun 'lookout' (a guard or watch post)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a middle-aged woman sitting on a rock at the top of a hiking trail at sunrise, looking out over a valley with a relaxed hopeful expression, soft golden light, shot from behind and slightly to the side; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈaʊʔˌlʊk/"
       }
     },
     {
       "id": "03",
       "word": "philosophy",
       "chinese": "哲学",
-      "ipa": "fɪˈlɑsəfi",
+      "ipa": "/fəˈlɑsəfi/",
       "image": "vocab/life-outlook/03.webp",
       "analysis": {
-        "sense": "The study of knowledge, reality, and existence; also, a personal set of principles that guides how you live or work.",
-        "definition": "In everyday speech, your basic beliefs about how to live, work, or do something — as in my philosophy is to keep things simple.",
-        "examples": [
-          "My philosophy is simple: treat people the way you want to be treated.",
-          "He studied philosophy in college but works in tech now."
-        ],
-        "forms": [
-          "philosophies"
-        ],
-        "wordFamily": [
-          {
-            "word": "philosopher",
-            "pos": "noun",
-            "chinese": "哲学家"
-          },
-          {
-            "word": "philosophical",
-            "pos": "adjective",
-            "chinese": "哲学的；豁达的"
-          }
-        ],
-        "synonyms": [
-          "belief system",
-          "worldview",
-          "principles"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "physiology"
-        ],
-        "history": "源自希腊语 philosophia，由 philo-（爱）加 sophia（智慧）构成，字面就是『爱智慧』；古希腊人用它指对世界根本问题的追问，后来日常义扩展为个人的行事原则。",
-        "mnemonic": "philosophy = philo（爱）+ sophy（智慧）：爱智慧的人追问人生，追问久了就沉淀成自己的 philosophy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Philosophy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "学科义偏正式；日常义 my philosophy is... 在美国口语和面试里都很自然，是表达个人原则的常用句式。"
-        },
+        "translation": "人生哲学；理念；哲学",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意美式发音第二音节读 /ɑ/，海报的英式式标音已转美式。",
+          "explanation": "Yes — besides the academic subject, Americans use philosophy all the time for a personal guiding approach: 'my philosophy is…', 'a coaching philosophy'.",
           "evidence": [
-            "美国面试常见问答 What's your philosophy on teamwork?",
-            "日常句式 My philosophy is to keep it simple"
+            "'My philosophy is…' and 'life philosophy' are common in casual and media speech.",
+            "US sports reporting often discusses a coach's 'philosophy' or a company's 'business philosophy'.",
+            "As a university subject it appears in names like 'Department of Philosophy' and the degree 'PhD', Doctor of Philosophy."
           ]
         },
+        "terms": [
+          {
+            "term": "philosophy",
+            "chinese": "人生哲学；理念；哲学",
+            "ipa": "/fəˈlɑsəfi/",
+            "originalMeaning": "The study of fundamental questions about knowledge, reality and how to live; in everyday use, a person's basic principles for living or working.",
+            "synonyms": [
+              "principles",
+              "creed",
+              "approach",
+              "worldview"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My philosophy is simple: if it won't matter in five years, don't stress about it.",
+              "The new coach's philosophy is all about defense and conditioning."
+            ],
+            "historicalEvolution": "From Greek 'philosophia', love of wisdom, via Latin and Old French into Middle English around 1300. The sense of a personal set of guiding beliefs developed by the 1700s."
+          },
+          {
+            "term": "philosophy of life",
+            "chinese": "人生哲学；人生观",
+            "ipa": "/fəˈlɑsəfi əv ˈlaɪf/",
+            "originalMeaning": "The set of beliefs and attitudes a person uses to decide how to live and what matters.",
+            "synonyms": [
+              "life philosophy",
+              "outlook on life",
+              "worldview"
+            ],
+            "antonyms": [],
+            "examples": [
+              "His whole philosophy of life fits on a sticky note: be kind, work hard, call your mom.",
+              "Living in Japan for a year shaped her philosophy of life."
+            ],
+            "historicalEvolution": "Used since at least the 1800s in English, often translating German 'Lebensphilosophie'; today it is ordinary conversational English, also shortened to 'life philosophy'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fɪ ˈlɑ sə fi",
-          "fastIpa": "fɪˈlɑsəfi",
-          "notes": "重音在第二音节；美式读法里 -lo- 读 /lɑ/（带 a 音），不要按英式读成 /lɒ/。"
+          "slowIpa": "/fə.ˈlɑ.sə.fi/",
+          "fastIpa": "/fəˈlɑsəfi/",
+          "carefulSpeakerGuide": "phi-LOS-o-phy: four syllables, stress on the second (LAH). The first syllable is a weak 'fuh', not 'fee'. 'ph' is always /f/. The third syllable is a schwa, and the 's' is a plain /s/, never /z/.",
+          "fastSpeechFeatures": [
+            "The first syllable shrinks to a quick 'f' plus schwa: 'fuh-LAH-suh-fee'.",
+            "In 'my philosophy is', the final /i/ glides into 'is': 'philosophy-y-is'."
+          ],
+          "intonationAndChunking": "In 'my philosophy is simple', stress LAH in philosophy and SIM: my phi-LOS-ophy is SIMple, with a slight pause after 'is' before the explanation.",
+          "keyDifference": "Put the stress on LOS and reduce the first syllable; saying 'FEE-lo-so-fee' with stress on the first syllable is the most common learner error."
         },
-        "usageNotes": "日常口语里 philosophy 多指『人生信条、做事原则』，不必是学术哲学；说 someone's philosophy of life 就是在说他的人生观。"
+        "grammar": {
+          "structure": "Noun (uncountable for the subject; countable for a set of beliefs)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "philosophy",
+              "explanation": "Uncountable as an academic field ('She studied philosophy'); countable for a personal or organizational approach ('different philosophies of parenting'). Plural: philosophies. Patterns: philosophy of/on something, my philosophy is that…. Word family: philosopher, philosophical, philosophically ('take it philosophically', accept a setback calmly)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: an elderly man in a cardigan sitting on a porch swing, talking warmly to his teenage grandson who listens intently, late afternoon sunlight, suburban American front porch, focus on the older man's thoughtful gesture; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/fəˈlɑsəfi/"
       }
     },
     {
       "id": "04",
       "word": "freedom",
       "chinese": "自由",
-      "ipa": "ˈfridəm",
+      "ipa": "/ˈfridəm/",
       "image": "vocab/life-outlook/04.webp",
       "analysis": {
-        "sense": "The power to act, speak, or think without being controlled by others or by unfair rules.",
-        "definition": "The state of being free — not in prison, not controlled, and able to make your own choices; a core value in American public life.",
-        "examples": [
-          "Freedom of speech is protected by the First Amendment.",
-          "After years of debt, she finally felt real freedom."
-        ],
-        "forms": [
-          "freedoms"
-        ],
-        "wordFamily": [
-          {
-            "word": "free",
-            "pos": "adjective",
-            "chinese": "自由的；免费的"
-          },
-          {
-            "word": "freely",
-            "pos": "adverb",
-            "chinese": "自由地；慷慨地"
-          }
-        ],
-        "synonyms": [
-          "liberty",
-          "independence",
-          "autonomy"
-        ],
-        "antonyms": [
-          "oppression",
-          "slavery",
-          "captivity"
-        ],
-        "confusables": [
-          "freelance"
-        ],
-        "history": "源自古英语 freodom，由 free（自由的）加表示状态的后缀 -dom 构成；free 的词根在日耳曼语里本义是『亲爱的、属于自己人的』，与『奴隶』相对，于是有了『不受奴役』的自由义。",
-        "mnemonic": "freedom = free + -dom（状态）：处于 free 的状态就是 freedom；记住 -dom 家族还有 kingdom、wisdom。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Freedom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与正式语境都通用；美国公共话语里的核心价值词，新闻、演讲、日常对话里频率极高。"
-        },
+        "translation": "自由",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，但在美国文化中的分量尤其重，是宪法话语和日常表达的共同核心词。",
+          "explanation": "Yes — freedom is the everyday American word for being free to choose and act, and it carries strong civic weight in US public life.",
           "evidence": [
-            "美国宪法语境 freedom of speech / freedom of the press",
-            "日常表达 financial freedom（财务自由）"
+            "Fixed American civic phrases include 'freedom of speech', 'freedom of religion' and 'the freedom to choose'.",
+            "Americans use 'freedom' and 'liberty' near-interchangeably, but 'liberty' sounds more formal or historical ('Statue of Liberty').",
+            "In casual speech it also means personal independence: 'I love the freedom of working from home'."
           ]
         },
+        "terms": [
+          {
+            "term": "freedom",
+            "chinese": "自由",
+            "ipa": "/ˈfridəm/",
+            "originalMeaning": "The power or right to act, speak, think or choose without being controlled or restricted; also the state of not being imprisoned.",
+            "synonyms": [
+              "liberty",
+              "independence",
+              "autonomy"
+            ],
+            "antonyms": [
+              "captivity",
+              "oppression",
+              "restriction"
+            ],
+            "examples": [
+              "Getting my driver's license felt like total freedom.",
+              "Freelancing gives you freedom, but you also lose the steady paycheck."
+            ],
+            "historicalEvolution": "From Old English 'freodom', 'free' plus the suffix '-dom' (state or condition, as in 'kingdom'). It has meant the state of being free, not enslaved or controlled, since before 1000."
+          },
+          {
+            "term": "freedom of speech",
+            "chinese": "言论自由",
+            "ipa": "/ˈfridəm əv ˈspitʃ/",
+            "originalMeaning": "The right to express opinions without government censorship or punishment, protected in the US by the First Amendment.",
+            "synonyms": [
+              "free speech",
+              "freedom of expression"
+            ],
+            "antonyms": [
+              "censorship"
+            ],
+            "examples": [
+              "Freedom of speech doesn't mean your employer can't fire you for what you post.",
+              "The students organized a debate about freedom of speech on campus."
+            ],
+            "historicalEvolution": "The phrase dates to the 1600s in English political writing and became central in America through the First Amendment, ratified in 1791."
+          },
+          {
+            "term": "the freedom to",
+            "chinese": "做……的自由",
+            "ipa": "/ðə ˈfridəm tu/",
+            "originalMeaning": "The ability or right to do a particular thing, followed by a verb: the freedom to choose, to travel, to make mistakes.",
+            "synonyms": [
+              "the liberty to",
+              "the right to",
+              "the latitude to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Good managers give their team the freedom to try new ideas.",
+              "Kids need the freedom to fail sometimes."
+            ],
+            "historicalEvolution": "A long-standing English pattern of noun plus infinitive; it is now a standard frame in American workplace and parenting talk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfri dəm",
-          "fastIpa": "ˈfridəm",
-          "notes": "只有两个音节，重音在第一音节；free 的 ee 读长音 /i/，-dom 弱化为 /dəm/。"
+          "slowIpa": "/ˈfri.dəm/",
+          "fastIpa": "/ˈfridəm/",
+          "carefulSpeakerGuide": "FREE-dum: two syllables, stress on FREE. 'fr' is a real cluster: start with f and move straight to an American r, with no vowel in between. The second syllable is a weak 'dum' with a schwa, and the final m closes the lips.",
+          "fastSpeechFeatures": [
+            "The second syllable is reduced to a short schwa plus m: 'FREE-d'm'.",
+            "In 'freedom of speech', 'of' weakens to 'uh': 'FREE-dum-uh SPEECH'."
+          ],
+          "intonationAndChunking": "In 'freedom of speech', stress FREE and SPEECH, with SPEECH as the peak and a falling tone: FREEdom of SPEECH.",
+          "keyDifference": "Say 'fr' without an inserted vowel and close with a clear m; 'fu-ree-dom' or a final 'dong' are typical slips."
         },
-        "usageNotes": "freedom 后接 of 或 from：freedom of choice（选择的自由）、freedom from fear（免于恐惧的自由）；它和 liberty 近义，日常口语更常用 freedom。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "freedom",
+              "explanation": "Usually uncountable ('They fought for freedom'); countable for specific rights ('basic freedoms', 'the freedom to vote'). Patterns: freedom of + noun (freedom of speech), freedom to + verb, freedom from + noun (freedom from fear). Related: free (adj., verb), freely (adv.)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: a young woman with her arms stretched out on an open road through grassy plains, a packed car parked behind her, bright midday sky, sense of open space and independence; no text, letters, logos, road signs or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈfridəm/"
       }
     },
     {
       "id": "05",
       "word": "belief",
       "chinese": "信念",
-      "ipa": "bɪˈlif",
+      "ipa": "/bəˈlif/",
       "image": "vocab/life-outlook/05.webp",
       "analysis": {
-        "sense": "Something you accept as true, often without proof; a strong feeling that something exists or is right.",
-        "definition": "An idea you hold to be true — about religion, values, or how the world works — that shapes your decisions and behavior.",
-        "examples": [
-          "It's my belief that hard work beats talent in the long run.",
-          "Her religious beliefs guide how she lives."
-        ],
-        "forms": [
-          "beliefs"
-        ],
-        "wordFamily": [
-          {
-            "word": "believe",
-            "pos": "verb",
-            "chinese": "相信"
-          },
-          {
-            "word": "believer",
-            "pos": "noun",
-            "chinese": "信徒；信奉者"
-          }
-        ],
-        "synonyms": [
-          "faith",
-          "conviction",
-          "opinion"
-        ],
-        "antonyms": [
-          "doubt",
-          "disbelief",
-          "skepticism"
-        ],
-        "confusables": [
-          "relief"
-        ],
-        "history": "源自古英语 geleafa（信仰、信任），与德语 Glaube 同源；词根与 love、believe 同出一系，本义是『心里珍视并信赖的东西』，后固定为信念与信仰。",
-        "mnemonic": "belief 和 believe 只差词尾：believe 是动词『相信』，belief 是名词『所相信的东西』——f 结尾的名词家族还有 relief、grief。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Belief' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和正式语境都可用；谈价值观时 belief system（信念体系）是常见说法。"
-        },
+        "translation": "信念；信仰；看法",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是谈论价值观与宗教时的基础词。",
+          "explanation": "Yes — belief is the standard word for something you hold to be true, from religious faith to everyday opinions, in American and British English alike.",
           "evidence": [
-            "日常表达 It's my belief that...",
-            "固定说法 belief system（信念体系）"
+            "Common American collocations: 'religious beliefs', 'core beliefs', 'a firm belief that…'.",
+            "'Contrary to popular belief' is a stock phrase in US journalism and explainer videos.",
+            "In casual speech Americans often say 'I think' or 'I believe' instead of naming 'my belief'; the noun leans slightly more serious."
           ]
         },
+        "terms": [
+          {
+            "term": "belief",
+            "chinese": "信念；信仰；看法",
+            "ipa": "/bɪˈlif/",
+            "originalMeaning": "An idea you accept as true, or a conviction that something exists or is right, often without full proof.",
+            "synonyms": [
+              "conviction",
+              "faith",
+              "view",
+              "opinion"
+            ],
+            "antonyms": [
+              "disbelief",
+              "doubt"
+            ],
+            "examples": [
+              "It's my belief that everyone deserves a second chance.",
+              "We don't share the same religious beliefs, but we respect each other."
+            ],
+            "historicalEvolution": "From Middle English 'bileve', replacing Old English 'geleafa', faith. The spelling with 'f' arose from the pattern of the verb 'believe'; religious faith was the earliest sense, later widened to any conviction."
+          },
+          {
+            "term": "contrary to popular belief",
+            "chinese": "与普遍看法相反；和大家想的不一样",
+            "ipa": "/ˈkɑntrɛri tə ˈpɑpjəlɚ bɪˈlif/",
+            "originalMeaning": "Used to introduce a fact that goes against what most people assume.",
+            "synonyms": [
+              "despite what people think",
+              "surprisingly"
+            ],
+            "antonyms": [
+              "as everyone knows"
+            ],
+            "examples": [
+              "Contrary to popular belief, cracking your knuckles doesn't cause arthritis.",
+              "Contrary to popular belief, most startups don't fail because of bad ideas."
+            ],
+            "historicalEvolution": "A fixed phrase from the nineteenth century combining 'contrary to' and 'popular belief'; it is now a common opener in American writing and videos."
+          },
+          {
+            "term": "beyond belief",
+            "chinese": "难以置信",
+            "ipa": "/bɪˈjɑnd bɪˈlif/",
+            "originalMeaning": "So extreme, good or bad that it is hard to believe; an intensifier.",
+            "synonyms": [
+              "unbelievable",
+              "incredible",
+              "mind-boggling"
+            ],
+            "antonyms": [
+              "believable",
+              "credible"
+            ],
+            "examples": [
+              "The traffic on the 405 this morning was bad beyond belief.",
+              "Her patience with those kids is beyond belief."
+            ],
+            "historicalEvolution": "Literally 'past the point of belief'; in use since the 1600s and common today as an emphatic phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bɪ ˈlif",
-          "fastIpa": "bɪˈlif",
-          "notes": "重音在第二音节；结尾 f 清晰收音，别读成 believe 的 /v/。"
+          "slowIpa": "/bɪ.ˈlif/",
+          "fastIpa": "/bəˈlif/",
+          "carefulSpeakerGuide": "be-LIEF: two syllables, stress on LIEF. The vowel is a long 'ee', and the word ends with a voiceless f; the verb 'believe' ends with a voiced v. The first syllable is short and weak.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces toward schwa: 'buh-LEEF'.",
+            "In 'belief that', the f runs straight into 'that' with no added vowel."
+          ],
+          "intonationAndChunking": "In 'it's my belief that…', stress LIEF and hold a slight rise before 'that', then deliver the content clause: it's my be-LIEF / that ….",
+          "keyDifference": "End the noun with a crisp voiceless f, not v, to keep 'belief' (noun) distinct from 'believe' (verb)."
         },
-        "usageNotes": "belief 是可数名词（a belief / beliefs）；belief in something 表示对某事物的信念，如 belief in fairness。拼写注意：名词 belief 以 f 结尾，动词 believe 以 ve 结尾。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "belief",
+              "explanation": "Countable for particular ideas ('political beliefs'); uncountable for the act or state ('belief in God'). Plural is 'beliefs', not 'believes', which is a verb form. Patterns: belief in something, belief that + clause. Verb: believe; adjective: believable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close shot: a woman in a quiet church pew with eyes closed and hands folded, soft colored light from a stained-glass window falling across her, calm reverent mood; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/bəˈlif/"
       }
     },
     {
       "id": "06",
       "word": "dignity",
       "chinese": "尊严",
-      "ipa": "ˈdɪɡnəti",
+      "ipa": "/ˈdɪɡnəɾi/",
       "image": "vocab/life-outlook/06.webp",
       "analysis": {
-        "sense": "The quality of being worthy of respect; behaving in a calm, serious way that earns respect.",
-        "definition": "A person's sense of self-worth and the respect they deserve; often used when someone keeps their self-respect in a hard situation.",
-        "examples": [
-          "She handled the layoff with dignity and didn't complain.",
-          "Everyone deserves to be treated with dignity."
-        ],
-        "forms": [
-          "dignities"
-        ],
-        "wordFamily": [
-          {
-            "word": "dignified",
-            "pos": "adjective",
-            "chinese": "庄重的；有尊严的"
-          },
-          {
-            "word": "indignity",
-            "pos": "noun",
-            "chinese": "侮辱；屈辱"
-          }
-        ],
-        "synonyms": [
-          "self-respect",
-          "honor",
-          "grace"
-        ],
-        "antonyms": [
-          "humiliation",
-          "shame",
-          "disgrace"
-        ],
-        "confusables": [
-          "dignify"
-        ],
-        "history": "源自拉丁语 dignitas（价值、尊贵），来自 dignus（值得的）；本义是『一个人应得的敬重』，进入英语后既指内在的体面，也指待人接物时的庄重。",
-        "mnemonic": "dignity 的核心是 dign-（值得）：有尊严，就是『值得被尊重』的状态——先记 dignus『值得』，词义就通了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dignity' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气庄重，职场、医疗、养老等语境里 treat someone with dignity 是标准表达；日常口语也能用。"
-        },
+        "translation": "尊严；庄重",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式职场与医疗语境里 dignity 是高频正式词。",
+          "explanation": "Yes — dignity is the standard word in American English for a person's worth and self-respect, and for a calm, serious manner.",
           "evidence": [
-            "美国职场表达 treat employees with dignity",
-            "医疗语境 die with dignity"
+            "Common US collocations: 'treat people with dignity', 'human dignity', 'die with dignity'.",
+            "It is frequent in healthcare, workplace and human-rights language.",
+            "Register is neutral to serious; in jokes, 'there goes my dignity' marks an embarrassing moment."
           ]
         },
+        "terms": [
+          {
+            "term": "dignity",
+            "chinese": "尊严；庄重",
+            "ipa": "/ˈdɪɡnəti/",
+            "originalMeaning": "The quality of being worthy of respect; also a calm, controlled manner that keeps one's self-respect in a hard situation.",
+            "synonyms": [
+              "self-respect",
+              "honor",
+              "poise",
+              "self-worth"
+            ],
+            "antonyms": [
+              "humiliation",
+              "indignity",
+              "shame"
+            ],
+            "examples": [
+              "Nurses there treat every patient with dignity, no matter their situation.",
+              "He lost the election but conceded with dignity."
+            ],
+            "historicalEvolution": "From Latin 'dignitas', worthiness, from 'dignus', worthy, via Old French into Middle English around 1200. Early senses centered on rank and honor; the sense of inherent human worth grew in modern ethical and legal writing."
+          },
+          {
+            "term": "with dignity",
+            "chinese": "有尊严地；体面地",
+            "ipa": "/wɪð ˈdɪɡnəti/",
+            "originalMeaning": "In a calm, self-respecting way, especially when facing loss, illness or defeat.",
+            "synonyms": [
+              "gracefully",
+              "with grace",
+              "honorably"
+            ],
+            "antonyms": [
+              "shamefully",
+              "disgracefully"
+            ],
+            "examples": [
+              "She handled the layoff with dignity and thanked her team on the way out.",
+              "Many people say they want to grow old with dignity."
+            ],
+            "historicalEvolution": "A long-standing prepositional phrase; 'die with dignity' became a fixed expression in American debates about end-of-life care from the 1970s."
+          },
+          {
+            "term": "beneath your dignity",
+            "chinese": "有失身份；不屑于做",
+            "ipa": "/bɪˈniθ jɚ ˈdɪɡnəti/",
+            "originalMeaning": "Seen by someone as too lowly or embarrassing for them to do; often used ironically about pride.",
+            "synonyms": [
+              "beneath you",
+              "below your station"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He acts like taking out the trash is beneath his dignity.",
+              "No job is beneath your dignity when you're starting out."
+            ],
+            "historicalEvolution": "From the older idea of dignity as rank: something 'beneath' your dignity was below your social position. Today it usually criticizes someone's pride."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɪɡ nə ti",
-          "fastIpa": "ˈdɪɡnəti",
-          "notes": "重音在第一音节；g 要发出来读 /ɡ/，中间音节弱化为 /nə/。"
+          "slowIpa": "/ˈdɪɡ.nə.ti/",
+          "fastIpa": "/ˈdɪɡnəɾi/",
+          "carefulSpeakerGuide": "DIG-ni-ty: three syllables, stress on DIG. The 'g' is a real stop before n; do not drop it or add a vowel after it ('dig-uh-ni-ty'). The middle syllable is a schwa.",
+          "fastSpeechFeatures": [
+            "The 't' between vowels is flapped: 'DIG-nuh-dee'.",
+            "The g is unreleased before n, held briefly rather than exploded."
+          ],
+          "intonationAndChunking": "In 'treat people with dignity', stress TREAT, PEO and DIG, with DIG as the falling peak: treat PEOple with DIGnity.",
+          "keyDifference": "Keep the g-n cluster tight with no extra vowel, and flap the final t so it sounds like 'DIG-nuh-dee'."
         },
-        "usageNotes": "treat someone with dignity 是最常用的搭配；形容词 dignified 指人举止庄重有体面。海报 IPA 为简化标音，本卡按标准美式重标。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dignity",
+              "explanation": "Uncountable: no 'a' and no plural in this sense ('She kept her dignity', not 'a dignity'). Patterns: with dignity, human dignity, someone's dignity, the dignity of work. Related words: dignified (adj., calm and serious), indignity (a humiliating act, countable), dignitary (an important official)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: an elderly woman in a hospital bed sitting upright, neatly dressed, while a nurse kneels beside her at eye level holding her hand and listening respectfully, soft daylight from a window; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈdɪɡnəɾi/"
       }
     },
     {
       "id": "07",
       "word": "value",
       "chinese": "价值",
-      "ipa": "ˈvælju",
+      "ipa": "/ˈvælju/",
       "image": "vocab/life-outlook/07.webp",
       "analysis": {
-        "sense": "The importance or worth of something; as a plural, the principles a person or company lives by.",
-        "definition": "How much something matters or is worth; values (plural) are the core beliefs — like honesty or family — that guide your choices.",
-        "examples": [
-          "Family is the value she puts above everything else.",
-          "Our company's values are printed on the office wall."
-        ],
-        "forms": [
-          "values",
-          "valued",
-          "valuing"
-        ],
-        "wordFamily": [
-          {
-            "word": "valuable",
-            "pos": "adjective",
-            "chinese": "有价值的；贵重的"
-          },
-          {
-            "word": "evaluate",
-            "pos": "verb",
-            "chinese": "评估"
-          }
-        ],
-        "synonyms": [
-          "worth",
-          "principles",
-          "ethics"
-        ],
-        "antonyms": [
-          "worthlessness"
-        ],
-        "confusables": [
-          "valve"
-        ],
-        "history": "源自拉丁语 valere（强壮、有力量、有价值），经古法语 value 进入英语；本义与『力量、健康』相关（valid 同根），后引申为物品的价格与人看重的原则。",
-        "mnemonic": "value 和 valid、valuable 同根 val-（有力量、有分量）：有分量的东西才有 value——价格和原则，重的都是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Value' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和职场都极高频：单数多指价值/价格，复数 values 专指价值观，是面试必问话题。"
-        },
+        "translation": "价值；价值观",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；复数 values 指价值观是美国职场面试的核心话题。",
+          "explanation": "Yes — value is the standard word for worth or importance, and the plural 'values' is the normal American word for a person's or group's guiding principles.",
           "evidence": [
-            "面试高频问 What are your core values?",
-            "日常表达 good value（物有所值）"
+            "In life-outlook talk Americans mostly use the plural: 'family values', 'core values', 'shared values'.",
+            "US companies publish 'core values' on websites and in hiring materials.",
+            "The singular in money talk is everyday too: 'great value', 'value for the money'."
           ]
         },
+        "terms": [
+          {
+            "term": "value",
+            "chinese": "价值；价值观",
+            "ipa": "/ˈvælju/",
+            "originalMeaning": "The importance or worth of something; in the plural, the principles and standards a person or group considers most important.",
+            "synonyms": [
+              "worth",
+              "importance",
+              "principles",
+              "ideals"
+            ],
+            "antonyms": [
+              "worthlessness"
+            ],
+            "examples": [
+              "Honesty is the value my parents cared about most.",
+              "We broke up because our values were just too different."
+            ],
+            "historicalEvolution": "From Old French 'value', worth, from Latin 'valere', to be strong or be worth. It meant monetary worth in Middle English; the plural sense of moral principles is modern, spreading from the early twentieth century."
+          },
+          {
+            "term": "core values",
+            "chinese": "核心价值观",
+            "ipa": "/ˈkɔr ˌvæljuz/",
+            "originalMeaning": "The few most basic principles that guide a person's or organization's decisions.",
+            "synonyms": [
+              "guiding principles",
+              "fundamental beliefs"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Before you take the job, ask whether their core values match yours.",
+              "Write down your three core values and see if your schedule reflects them."
+            ],
+            "historicalEvolution": "Popularized in American business and self-help writing in the 1980s and 1990s; now standard in corporate and personal-growth language."
+          },
+          {
+            "term": "family values",
+            "chinese": "家庭价值观",
+            "ipa": "/ˈfæmli ˌvæljuz/",
+            "originalMeaning": "Principles centered on marriage, raising children and family loyalty; in US politics, often linked to socially conservative positions.",
+            "synonyms": [
+              "traditional values"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ad leaned hard on family values to appeal to suburban voters.",
+              "For my grandparents, family values meant Sunday dinner together, no excuses."
+            ],
+            "historicalEvolution": "Used since the early twentieth century, the phrase became a political slogan in the US in the 1970s to 1990s and still carries that political flavor."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvæl ju",
-          "fastIpa": "ˈvælju",
-          "notes": "重音在第一音节；结尾 -ue 读 /ju/，整体两音节，别读成三音节。"
+          "slowIpa": "/ˈvæl.ju/",
+          "fastIpa": "/ˈvælju/",
+          "carefulSpeakerGuide": "VAL-yoo: two syllables, stress on VAL. Start with a real v, upper teeth on the lower lip, not w. The first vowel is the wide 'a' of 'cat'. The l links into a 'y' glide: 'val-yoo'.",
+          "fastSpeechFeatures": [
+            "In 'values', the final s is voiced: 'VAL-yooz'.",
+            "In 'core values', the r of 'core' is fully pronounced before v in American English."
+          ],
+          "intonationAndChunking": "In 'core values' and 'family values', the first word gets equal or slightly stronger stress: CORE VALues, FAMily VALues.",
+          "keyDifference": "Make the v with your teeth on your lip; 'wal-yoo' is the most noticeable error for Chinese speakers."
         },
-        "usageNotes": "本帖收的是『价值观』义：谈原则时用复数 values（core values 核心价值观）；单数 value 更多指价格或重要性，如 the value of hard work。⚠️ 同词不同词性（与姊妹帖区分）：《评价与态度》主题的 value 是动词『重视』（value your time），本条是名词『价值；价值观』，词性不同、用法不同，别混。"
+        "grammar": {
+          "structure": "Noun (uncountable for worth; countable plural for principles)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "value",
+              "explanation": "Uncountable for worth or importance ('the value of education'); plural 'values' for principles ('strong values'). Patterns: the value of something, of great value, place value on something. It is also a regular verb (value, valued, valuing) meaning to consider important. Adjective: valuable; 'invaluable' means extremely valuable, not worthless."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: three generations of an American family holding hands around a dinner table saying grace before a home-cooked meal, warm lamplight in a modest dining room, natural candid moment; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈvælju/"
       }
     },
     {
       "id": "08",
       "word": "integrity",
       "chinese": "正直",
-      "ipa": "ɪnˈtɛɡrəti",
+      "ipa": "/ɪnˈtɛɡrəɾi/",
       "image": "vocab/life-outlook/08.webp",
       "analysis": {
-        "sense": "Being honest and holding strong moral principles, even when no one is watching.",
-        "definition": "The quality of being honest and consistent — doing the right thing because it is right, not because someone will check.",
-        "examples": [
-          "A leader with integrity admits mistakes instead of hiding them.",
-          "Academic integrity means you never cheat on an exam."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "integral",
-            "pos": "adjective",
-            "chinese": "不可或缺的；完整的"
-          },
-          {
-            "word": "integrate",
-            "pos": "verb",
-            "chinese": "融合；整合"
-          }
-        ],
-        "synonyms": [
-          "honesty",
-          "honor",
-          "uprightness"
-        ],
-        "antonyms": [
-          "dishonesty",
-          "corruption"
-        ],
-        "confusables": [
-          "integer"
-        ],
-        "history": "源自拉丁语 integritas（完整、纯洁），来自 integer（完整的、未被触碰的）；本义是『人格完整无缺』，引申为正直——心里想的和做出来的是一整块，不分裂。",
-        "mnemonic": "integrity = integer（完整）的人格版：表里如一、整块不裂，就是正直；和数学里的 integer 同根，都讲『完整』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Integrity' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "职场评价里的高级褒义词，面试和推荐信高频；academic integrity（学术诚信）是美国校园的固定说法。"
-        },
+        "translation": "正直；诚信；完整性",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场与校园语境里 integrity 是核心品格词。",
+          "explanation": "Yes — integrity is the standard American word for honesty and moral consistency, used constantly in workplace, political and sports contexts.",
           "evidence": [
-            "美国校园固定说法 academic integrity",
-            "职场评价 a person of integrity"
+            "Common collocations: 'a person of integrity', 'academic integrity', 'integrity is doing the right thing when no one is watching'.",
+            "US universities have formal 'academic integrity' policies against cheating.",
+            "Engineers also use it for soundness: 'structural integrity', 'data integrity'.",
+            "Register is serious but not stiff; it is a high compliment."
           ]
         },
+        "terms": [
+          {
+            "term": "integrity",
+            "chinese": "正直；诚信",
+            "ipa": "/ɪnˈtɛɡrəti/",
+            "originalMeaning": "The quality of being honest and sticking to strong moral principles consistently; also the state of being whole and undamaged.",
+            "synonyms": [
+              "honesty",
+              "uprightness",
+              "honor",
+              "principle"
+            ],
+            "antonyms": [
+              "dishonesty",
+              "corruption",
+              "duplicity"
+            ],
+            "examples": [
+              "She turned down the bribe without a second thought; that's integrity.",
+              "The storm damaged the bridge's structural integrity, so it's closed for repairs."
+            ],
+            "historicalEvolution": "From Latin 'integritas', wholeness, from 'integer', whole or untouched, via French in the 1400s. The sense of moral soundness came from the idea of a whole, undivided character."
+          },
+          {
+            "term": "a person of integrity",
+            "chinese": "正直的人；有操守的人",
+            "ipa": "/ə ˈpɝsən əv ɪnˈtɛɡrəti/",
+            "originalMeaning": "Someone known for being honest and doing what is right even when it costs them.",
+            "synonyms": [
+              "a person of principle",
+              "an honest person",
+              "a straight shooter"
+            ],
+            "antonyms": [
+              "a hypocrite"
+            ],
+            "examples": [
+              "We need a treasurer who's a person of integrity, not just good with numbers.",
+              "Everyone at the funeral described him as a man of integrity."
+            ],
+            "historicalEvolution": "Follows the older English pattern 'a man of honor'; the gender-neutral 'person of integrity' is now common alongside 'man' or 'woman of integrity'."
+          },
+          {
+            "term": "academic integrity",
+            "chinese": "学术诚信",
+            "ipa": "/ˌækəˈdɛmɪk ɪnˈtɛɡrəti/",
+            "originalMeaning": "Honesty in schoolwork and research: no cheating, plagiarism or faked data.",
+            "synonyms": [
+              "academic honesty",
+              "scholarly integrity"
+            ],
+            "antonyms": [
+              "academic dishonesty",
+              "plagiarism"
+            ],
+            "examples": [
+              "Using AI to write your essay without permission can violate the academic integrity policy.",
+              "The professor reported the copied lab reports to the academic integrity office."
+            ],
+            "historicalEvolution": "Became a standard American university term in the late twentieth century, gradually replacing the narrower 'honor code' wording at many schools."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈtɛɡ rə ti",
-          "fastIpa": "ɪnˈtɛɡrəti",
-          "notes": "重音在第二音节 -teg-；g 读 /ɡ/，四音节不要吞掉中间的 /rə/。"
+          "slowIpa": "/ɪn.ˈtɛɡ.rə.ti/",
+          "fastIpa": "/ɪnˈtɛɡrəɾi/",
+          "carefulSpeakerGuide": "in-TEG-ri-ty: four syllables, stress on TEG. The first syllable is a short 'in'; 'teg' has the vowel of 'bed'. The 'gr' cluster has no vowel between g and r, and the third syllable is a schwa.",
+          "fastSpeechFeatures": [
+            "The final 't' is flapped between vowels: 'in-TEG-ruh-dee'.",
+            "The g and r merge into one cluster with no vowel between."
+          ],
+          "intonationAndChunking": "In 'a person of integrity', stress PER and TEG, with TEG as the falling peak: a PERson of inTEGrity.",
+          "keyDifference": "Stress TEG, not 'in'; saying 'IN-te-gri-ty' with first-syllable stress sounds foreign."
         },
-        "usageNotes": "海报 gloss『正直』准确；integrity 还常译『诚信』，职场语境两者通用。它没有常用动词形式，夸人说 have integrity 或 a person of integrity。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "integrity",
+              "explanation": "Uncountable: 'He has integrity', not 'an integrity'. Patterns: a person of integrity, lack of integrity, the integrity of something (wholeness: the integrity of the data). Related: integral (essential), integrate (combine), integer (whole number) share the Latin root."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a cashier at a small grocery store running out the door to hand a forgotten wallet back to an elderly customer in the parking lot, bright daylight, candid moment of honesty; no text, letters, logos, signage or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ɪnˈtɛɡrəɾi/"
       }
     },
     {
       "id": "09",
       "word": "principle",
       "chinese": "原则",
-      "ipa": "ˈprɪnsəpəl",
+      "ipa": "/ˈprɪnsəpl̩/",
       "image": "vocab/life-outlook/09.webp",
       "analysis": {
-        "sense": "A basic rule or belief that guides your behavior; also, a fundamental scientific law or truth.",
-        "definition": "A standard you refuse to break — your principles decide what you will and will not do, at work and in life.",
-        "examples": [
-          "On principle, he never lies to customers, even when it costs him.",
-          "The basic principles of economics apply everywhere."
-        ],
-        "forms": [
-          "principles"
-        ],
-        "wordFamily": [
-          {
-            "word": "principal",
-            "pos": "adjective",
-            "chinese": "主要的；校长（名词）"
-          }
-        ],
-        "synonyms": [
-          "rule",
-          "standard",
-          "belief"
-        ],
-        "antonyms": [
-          "lawlessness"
-        ],
-        "confusables": [
-          "principal"
-        ],
-        "history": "源自拉丁语 principium（开端、基础），来自 princeps（第一的、首领的）；本义是『排在第一位的东西』——原则就是你排序时永远放在最前面、不肯让步的那条。",
-        "mnemonic": "principle 是『排第一』的规则：princip- 和 principal、prince 同源，都是『第一』——原则就是你心里排第一的底线。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Principle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和正式语境都常用；on principle（出于原则）是地道口语搭配。"
-        },
+        "translation": "原则；准则；原理",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；拼写与 principal 的区别是美英共同的经典易混点。",
+          "explanation": "Yes — principle is the standard word for a personal moral rule and for a basic law or truth, the same in American and British English.",
           "evidence": [
-            "日常搭配 on principle（出于原则）",
-            "职场说法 a matter of principle"
+            "Everyday US phrases: 'on principle', 'in principle', 'a matter of principle', 'a man of principle'.",
+            "Americans regularly confuse it in writing with 'principal' (a school head, or loan capital); the spelling difference matters.",
+            "In science and business it means a basic law: 'the principle of supply and demand'."
           ]
         },
+        "terms": [
+          {
+            "term": "principle",
+            "chinese": "原则；准则；原理",
+            "ipa": "/ˈprɪnsəpəl/",
+            "originalMeaning": "A basic rule or belief that guides your behavior; also a fundamental truth or law that explains how something works.",
+            "synonyms": [
+              "standard",
+              "rule",
+              "tenet",
+              "value"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I don't lend money to friends; it's a principle I learned the hard way.",
+              "The whole app is built on one principle: fewer taps, less stress."
+            ],
+            "historicalEvolution": "From Latin 'principium', beginning or foundation, via Old French into Middle English in the 1300s. The idea moved from 'origin' to 'basic truth' and then to 'a rule of conduct'."
+          },
+          {
+            "term": "on principle",
+            "chinese": "出于原则；坚持原则",
+            "ipa": "/ɑn ˈprɪnsəpəl/",
+            "originalMeaning": "Because of a moral belief, not for practical reasons or personal gain.",
+            "synonyms": [
+              "as a matter of principle",
+              "out of conviction"
+            ],
+            "antonyms": [
+              "out of convenience",
+              "for practical reasons"
+            ],
+            "examples": [
+              "She refuses to shop there on principle because of how they treat workers.",
+              "He paid the parking ticket, but he's fighting it on principle."
+            ],
+            "historicalEvolution": "Used since the 1700s; 'on' here means 'on the basis of', as in 'on purpose'."
+          },
+          {
+            "term": "in principle",
+            "chinese": "原则上；理论上",
+            "ipa": "/ɪn ˈprɪnsəpəl/",
+            "originalMeaning": "In theory or in general terms, though details or practical problems may still stand in the way.",
+            "synonyms": [
+              "in theory",
+              "basically",
+              "on paper"
+            ],
+            "antonyms": [
+              "in practice"
+            ],
+            "examples": [
+              "The landlord agreed in principle to a pet, but he wants to meet the dog first.",
+              "In principle, anyone can apply, but very few get in."
+            ],
+            "historicalEvolution": "A seventeenth-century phrase from philosophical writing meaning 'as regards the basic principle'; now common in business and negotiation talk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈprɪn sə pəl",
-          "fastIpa": "ˈprɪnsəpəl",
-          "notes": "重音在第一音节；词尾 -ciple 弱化为 /səpəl/，三音节轻快读完。"
+          "slowIpa": "/ˈprɪn.sə.pəl/",
+          "fastIpa": "/ˈprɪnsəpl̩/",
+          "carefulSpeakerGuide": "PRIN-ci-ple: three syllables, stress on PRIN. It sounds exactly like 'principal'. The 'c' is /s/, and the last syllable is a dark l, often with almost no vowel: 'PRIN-suh-puhl'.",
+          "fastSpeechFeatures": [
+            "The final '-ple' becomes a syllabic dark l: 'PRIN-suh-pl'.",
+            "In 'on principle', 'on' links smoothly: 'ahn-PRIN-suh-pl'."
+          ],
+          "intonationAndChunking": "In 'a matter of principle', stress MAT and PRIN, with PRIN falling: a MATter of PRINciple. In 'on principle', stress only PRIN.",
+          "keyDifference": "Finish with a dark l by raising the back of the tongue; Chinese speakers often end with a clear 'po' or drop the l entirely."
         },
-        "usageNotes": "最大坑是拼写：principle（原则，-le 结尾）vs principal（校长/主要的，-al 结尾）发音相同；记『原则 principle 以 le 结尾，像 rule 一样有 le』。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "principle",
+              "explanation": "Countable for specific rules ('basic principles of physics', 'my principles'); uncountable for moral integrity in general ('a woman of principle'). Patterns: the principle of + noun, the principle that + clause, on principle, in principle. Adjective: principled ('a principled stand'). Do not confuse with 'principal'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young professional calmly sliding an envelope of cash back across a conference table toward a businessman, shaking her head politely, neutral office light, tension visible in their posture; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈprɪnsəpl̩/"
       }
     },
     {
       "id": "10",
       "word": "ethics",
       "chinese": "伦理",
-      "ipa": "ˈɛθɪks",
+      "ipa": "/ˈɛθɪks/",
       "image": "vocab/life-outlook/10.webp",
       "analysis": {
-        "sense": "Moral principles that govern behavior; the rules of right and wrong in a profession or society.",
-        "definition": "The study and practice of right and wrong — in daily use, the standards that tell you what you should and should not do.",
-        "examples": [
-          "Medical ethics forbid doctors from sharing patient information.",
-          "The company fired him over an ethics violation."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ethical",
-            "pos": "adjective",
-            "chinese": "合乎伦理的；道德的"
-          },
-          {
-            "word": "ethic",
-            "pos": "noun",
-            "chinese": "伦理观；准则（如 work ethic）"
-          }
-        ],
-        "synonyms": [
-          "morality",
-          "principles",
-          "standards"
-        ],
-        "antonyms": [
-          "corruption",
-          "misconduct"
-        ],
-        "confusables": [
-          "ethnic"
-        ],
-        "history": "源自希腊语 ethikos（与品格有关的），来自 ethos（品格、习俗）；亚里士多德的《尼各马可伦理学》让这个词成为西方道德哲学的核心词，后扩展到各行业的职业规范。",
-        "mnemonic": "ethics 的根是 ethos（品格）：伦理就是『一个群体公认的品格标准』——先想 work ethic（职业品格），再记 ethics。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Ethics' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "偏正式与专业语境：职业伦理、商业伦理、医学伦理；日常聊天谈对错时 morality 更口语。"
-        },
+        "translation": "伦理；道德准则；伦理学",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场合规语境里 ethics training、ethics violation 是固定说法。",
+          "explanation": "Yes — ethics is the standard American word for the rules of right and wrong, especially professional ones, and for the field that studies them.",
           "evidence": [
-            "美国公司固定说法 ethics training（伦理培训）",
-            "校园与职场用语 code of ethics（行为准则）"
+            "Common US collocations: 'business ethics', 'medical ethics', 'code of ethics', 'ethics committee'.",
+            "US government has 'ethics rules' and 'ethics investigations' for officials, frequent in the news.",
+            "Americans tend to say 'ethics' for professional rules and 'morals' for personal conscience."
           ]
         },
+        "terms": [
+          {
+            "term": "ethics",
+            "chinese": "伦理；道德准则",
+            "ipa": "/ˈɛθɪks/",
+            "originalMeaning": "The moral principles that govern how a person or profession should behave; also the branch of philosophy that studies right and wrong.",
+            "synonyms": [
+              "morals",
+              "moral code",
+              "principles",
+              "standards"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Using a client's data without consent raises serious ethics questions.",
+              "She's taking an ethics class as part of her nursing degree."
+            ],
+            "historicalEvolution": "From Greek 'ēthikos', relating to character, from 'ēthos', custom or character, through Latin and French. English used 'ethic' in the 1400s; the plural form 'ethics' for the field became standard by the 1600s."
+          },
+          {
+            "term": "code of ethics",
+            "chinese": "道德规范；职业道德准则",
+            "ipa": "/ˈkoʊd əv ˈɛθɪks/",
+            "originalMeaning": "A written set of rules about honest and fair conduct that members of a profession or organization must follow.",
+            "synonyms": [
+              "code of conduct",
+              "ethical guidelines"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Every journalist at the paper has to sign the code of ethics.",
+              "Accepting gifts from vendors violates our code of ethics."
+            ],
+            "historicalEvolution": "Professional codes of ethics spread in the late 1800s; the American Medical Association adopted one in 1847, and the phrase is now standard across professions."
+          },
+          {
+            "term": "work ethic",
+            "chinese": "职业精神；敬业精神",
+            "ipa": "/ˈwɝk ˌɛθɪk/",
+            "originalMeaning": "A belief in the value of hard work and the habit of working diligently; note the singular 'ethic'.",
+            "synonyms": [
+              "diligence",
+              "industriousness"
+            ],
+            "antonyms": [
+              "laziness"
+            ],
+            "examples": [
+              "She doesn't have the most experience, but her work ethic is incredible.",
+              "Growing up on a farm gave him a strong work ethic."
+            ],
+            "historicalEvolution": "Shortened from 'Protestant work ethic', a phrase associated with Max Weber's 1905 work; 'work ethic' alone became common in American English after the mid-twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛ θɪks",
-          "fastIpa": "ˈɛθɪks",
-          "notes": "重音在第一音节；th 读清辅音 /θ/，舌尖轻触上齿；海报 IPA 漏写元音，本卡订正为 /ˈɛθɪks/。"
+          "slowIpa": "/ˈɛθ.ɪks/",
+          "fastIpa": "/ˈɛθɪks/",
+          "carefulSpeakerGuide": "ETH-ics: two syllables, stress on the first. The 'th' is voiceless /θ/: put your tongue tip lightly between your teeth and blow, not s or f. The ending is 'iks', with a clear k before the s.",
+          "fastSpeechFeatures": [
+            "The final 'cs' cluster is said as /ks/ without dropping the k.",
+            "In 'code of ethics', 'of' weakens and links: 'code-uh-VETH-iks' is a common blend."
+          ],
+          "intonationAndChunking": "In 'business ethics', stress BUS and ETH, with ETH slightly stronger at the end of a sentence: BUSiness ETHics. In 'work ethic', stress WORK more strongly.",
+          "keyDifference": "Make a true θ with the tongue between the teeth; 'EH-siks' or 'EH-fiks' is the typical substitution."
         },
-        "usageNotes": "ethics 以 s 结尾但常作单数概念（Ethics is...）；单数 ethic 指单条准则，如 work ethic（职业道德/工作态度）。与 morality 的区别见 morality 条。"
+        "grammar": {
+          "structure": "Plural-form noun",
+          "points": [
+            {
+              "label": "Plural-form noun",
+              "excerpt": "ethics",
+              "explanation": "As a field of study it takes a singular verb ('Ethics is a branch of philosophy'); as a set of principles it takes a plural verb ('His ethics are questionable'). The singular 'ethic' is used for one principle ('work ethic'). Adjective: ethical; opposite: unethical."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a small hospital ethics committee of doctors and nurses seated around a table in serious discussion, one physician gesturing over an open patient file, soft overhead office light; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈɛθɪks/"
       }
     },
     {
       "id": "11",
       "word": "purpose",
       "chinese": "目的",
-      "ipa": "ˈpɝpəs",
+      "ipa": "/ˈpɝpəs/",
       "image": "vocab/life-outlook/11.webp",
       "analysis": {
-        "sense": "The reason something exists or is done; a strong sense of direction in life.",
-        "definition": "Why you do what you do — in daily speech, a purpose gives your work and life a clear direction and meaning.",
-        "examples": [
-          "She found her purpose in teaching kids from poor neighborhoods.",
-          "What is the purpose of this meeting?"
-        ],
-        "forms": [
-          "purposes"
-        ],
-        "wordFamily": [
-          {
-            "word": "purposeful",
-            "pos": "adjective",
-            "chinese": "有目的的；坚定的"
-          },
-          {
-            "word": "purpose-built",
-            "pos": "adjective",
-            "chinese": "专门建造的"
-          }
-        ],
-        "synonyms": [
-          "goal",
-          "aim",
-          "meaning"
-        ],
-        "antonyms": [
-          "aimlessness"
-        ],
-        "confusables": [
-          "propose"
-        ],
-        "history": "源自古法语 purpos（意图、打算），与 propose（提议）同源，本义是『心里预先摆出的目标』；14 世纪进入英语后，兼指事情的用途与人生的方向感。",
-        "mnemonic": "purpose 和 propose 同根：先在心里『提议』一个目标，再朝它走——目的就是你给自己提的那个案。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Purpose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和职场都高频；sense of purpose（使命感/方向感）是美国励志与职场话语的常用表达。"
-        },
+        "translation": "目标；意义；目的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意美式发音带儿化音 /ɝ/，海报的英式无 r 标音已转美式。",
+          "explanation": "Yes — purpose is the standard word both for the reason something is done and for a sense of direction in life, very common in American speech.",
           "evidence": [
-            "美式常用表达 a sense of purpose",
-            "职场句式 the purpose of this project is..."
+            "Everyday American phrases: 'on purpose', 'a sense of purpose', 'what's the purpose of this?'.",
+            "US self-help, wellness and corporate writing uses 'purpose' heavily ('purpose-driven', 'find your purpose').",
+            "Register is neutral; 'on purpose' is extremely common with children ('You did that on purpose!')."
           ]
         },
+        "terms": [
+          {
+            "term": "purpose",
+            "chinese": "目标；意义；目的",
+            "ipa": "/ˈpɝpəs/",
+            "originalMeaning": "The reason something is done or exists; in life talk, a feeling of direction that makes your actions meaningful.",
+            "synonyms": [
+              "aim",
+              "goal",
+              "reason",
+              "mission"
+            ],
+            "antonyms": [
+              "aimlessness",
+              "pointlessness"
+            ],
+            "examples": [
+              "After he retired, volunteering gave him a new purpose.",
+              "What's the purpose of this meeting? Can it be an email?"
+            ],
+            "historicalEvolution": "From Old French 'porpos', aim or intention, from 'porposer', to plan, which goes back to Latin 'proponere', to put forward. It entered English around 1300 meaning intention, and the 'meaning in life' use grew in the twentieth century."
+          },
+          {
+            "term": "on purpose",
+            "chinese": "故意地；有意地",
+            "ipa": "/ɑn ˈpɝpəs/",
+            "originalMeaning": "Deliberately, with intention, not by accident.",
+            "synonyms": [
+              "deliberately",
+              "intentionally",
+              "purposely"
+            ],
+            "antonyms": [
+              "by accident",
+              "accidentally"
+            ],
+            "examples": [
+              "Sorry, I didn't step on your foot on purpose.",
+              "I think he left the gate open on purpose so the dog could get out."
+            ],
+            "historicalEvolution": "A fixed phrase since the 1500s; it is the most common everyday way to say 'deliberately' in American English."
+          },
+          {
+            "term": "sense of purpose",
+            "chinese": "使命感；目标感",
+            "ipa": "/ˈsɛns əv ˈpɝpəs/",
+            "originalMeaning": "The feeling that your life or work has direction and matters.",
+            "synonyms": [
+              "direction",
+              "drive",
+              "sense of mission"
+            ],
+            "antonyms": [
+              "aimlessness",
+              "emptiness"
+            ],
+            "examples": [
+              "Coaching the kids' soccer team gave her a real sense of purpose.",
+              "A lot of people lose their sense of purpose when they stop working."
+            ],
+            "historicalEvolution": "Common since the mid-twentieth century in psychology and self-help writing, paralleling 'sense of direction'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɝ pəs",
-          "fastIpa": "ˈpɝpəs",
-          "notes": "重音在第一音节；美式读法 pur- 是儿化元音 /ɝ/，不要按英式读成 /pəː/。"
+          "slowIpa": "/ˈpɝ.pəs/",
+          "fastIpa": "/ˈpɝpəs/",
+          "carefulSpeakerGuide": "PUR-pus: two syllables, stress on PUR. The first vowel is the r-colored 'er' of 'her', not 'por'. The second syllable is a weak 'pus' with a schwa and a voiceless s; it does not rhyme with 'pose'.",
+          "fastSpeechFeatures": [
+            "The second syllable is reduced: 'PER-p'ss'.",
+            "In 'on purpose', 'on' links straight into the p: 'ahn-PER-pus'."
+          ],
+          "intonationAndChunking": "In 'You did that on purpose!', stress PUR with a strong fall: you DID that on PURpose. In 'a sense of purpose', stress SENSE and PUR.",
+          "keyDifference": "Say the first syllable like 'per' with a strong American r, and the ending as a quick 'pus', not 'pose' or 'purr-POSE'."
         },
-        "usageNotes": "on purpose 是高频短语，意为『故意地』（He did it on purpose）；谈人生方向时常用 find your purpose / a sense of purpose。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "purpose",
+              "explanation": "Countable for a specific aim ('the purpose of the trip'); uncountable for direction in life ('a life without purpose'). Patterns: the purpose of + noun or -ing, for the purpose of, on purpose, serve a purpose. Adverb: purposely or purposefully (with determination). Avoid 'for purpose' without an article."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a retired man in a volunteer apron handing out boxes at a community food bank, smiling with energy, other volunteers working in the background, bright warehouse daylight; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈpɝpəs/"
       }
     },
     {
       "id": "12",
       "word": "morality",
       "chinese": "道德",
-      "ipa": "məˈræləti",
+      "ipa": "/məˈræləɾi/",
       "image": "vocab/life-outlook/12.webp",
       "analysis": {
-        "sense": "Principles about right and wrong behavior; the goodness or badness of human character and actions.",
-        "definition": "The shared standards of right and wrong in a society or a person — what counts as good behavior and what counts as bad.",
-        "examples": [
-          "The movie raises questions about the morality of war.",
-          "He lectures others about morality but cheats on his taxes."
-        ],
-        "forms": [
-          "moralities"
-        ],
-        "wordFamily": [
-          {
-            "word": "moral",
-            "pos": "adjective",
-            "chinese": "道德的；寓意（名词）"
-          },
-          {
-            "word": "morale",
-            "pos": "noun",
-            "chinese": "士气"
-          }
-        ],
-        "synonyms": [
-          "ethics",
-          "values",
-          "virtue"
-        ],
-        "antonyms": [
-          "immorality",
-          "corruption"
-        ],
-        "confusables": [
-          "morale"
-        ],
-        "history": "源自拉丁语 moralitas，来自 mos（习俗、风尚，复数 mores）；罗马人用它指社会公认的行为风尚，西塞罗造词时就是拿它对应希腊语的伦理概念——道德本就是『大家默认的做法』。",
-        "mnemonic": "morality 的根是 mos（习俗）：道德先是『大家都这么做』的风尚，后来才沉淀成对错标准——记住 mores（风俗）就记住它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Morality' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "比 ethics 更偏日常与社会话题；谈个人品行和社会风气时用 morality，谈行业规范时用 ethics。"
-        },
+        "translation": "道德；道德观；道德性",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是日常讨论社会话题的基础词。",
+          "explanation": "Yes — morality is the standard word for the principles of right and wrong and for how good or bad an action is; Americans use it mostly in serious discussion.",
           "evidence": [
-            "日常表达 public morality（社会公德）",
-            "固定搭配 morality tale（道德寓言）"
+            "Typical contexts: debates about religion, law, politics and philosophy ('the morality of the death penalty').",
+            "In casual speech Americans more often say 'morals' or 'right and wrong'.",
+            "Register is formal-leaning; it rarely appears in small talk."
           ]
         },
+        "terms": [
+          {
+            "term": "morality",
+            "chinese": "道德；道德观",
+            "ipa": "/məˈræləti/",
+            "originalMeaning": "Principles about which behavior is right or wrong, held by a person or society; also the degree to which an action is right or wrong.",
+            "synonyms": [
+              "ethics",
+              "morals",
+              "virtue",
+              "right and wrong"
+            ],
+            "antonyms": [
+              "immorality"
+            ],
+            "examples": [
+              "The documentary questions the morality of keeping orcas in tanks.",
+              "You don't need religion to have a sense of morality."
+            ],
+            "historicalEvolution": "From Late Latin 'moralitas', from Latin 'mos, moris', custom, via Old French in the late 1300s. Cicero coined 'moralis' to translate Greek 'ēthikos', so morality and ethics share a root idea of custom and character."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mə ˈræ lə ti",
-          "fastIpa": "məˈræləti",
-          "notes": "重音在第二音节 -ral-；开头 mo- 弱化为 /mə/，别读成重读的 /mɔ/。"
+          "slowIpa": "/mə.ˈræl.ə.ti/",
+          "fastIpa": "/məˈræləɾi/",
+          "carefulSpeakerGuide": "mo-RAL-i-ty: four syllables, stress on RAL. The first syllable is a weak 'muh'. 'ral' has the wide 'a' of 'cat'. Keep r and l distinct: tongue curled back for r, tongue tip up behind the teeth for l.",
+          "fastSpeechFeatures": [
+            "The final 't' flaps: 'muh-RAL-uh-dee'.",
+            "The first syllable is a quick schwa, almost 'm'RAL-'."
+          ],
+          "intonationAndChunking": "In 'the morality of it', stress RAL and let 'of it' trail off lower: the mo-RAL-ity of it.",
+          "keyDifference": "Keep r and l separate in 'ral'; Chinese speakers often blur them into one sound."
         },
-        "usageNotes": "morality 与 ethics 的分工：morality 偏个人与社会的对错观念，ethics 偏成文的行业规范；名词 moral 还可指故事的『寓意』（the moral of the story）。别和 morale（士气）混。"
+        "grammar": {
+          "structure": "Noun (mostly uncountable)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "morality",
+              "explanation": "Mostly uncountable ('public morality', 'the morality of war'); countable rarely, for a particular system ('different moralities'). Related: moral (adj. and noun: 'the moral of the story'), morals (plural noun, personal standards), immoral (wrong) versus amoral (without any moral sense)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a university seminar where a professor at a whiteboard listens as a student passionately argues a point, other students around a wooden table reacting thoughtfully, soft natural classroom light; no text, writing, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/məˈræləɾi/"
       }
     },
     {
       "id": "13",
       "word": "meaning",
       "chinese": "意义",
-      "ipa": "ˈminɪŋ",
+      "ipa": "/ˈminɪŋ/",
       "image": "vocab/life-outlook/13.webp",
       "analysis": {
-        "sense": "What something represents or is intended to express; also, importance or purpose in life.",
-        "definition": "In a life-outlook context, the sense that your life matters and has a point — people talk about finding meaning in work or family.",
-        "examples": [
-          "After his kids were born, his work took on a whole new meaning.",
-          "What is the meaning of this word?"
-        ],
-        "forms": [
-          "meanings"
-        ],
-        "wordFamily": [
-          {
-            "word": "mean",
-            "pos": "verb",
-            "chinese": "意思是；意味着"
-          },
-          {
-            "word": "meaningful",
-            "pos": "adjective",
-            "chinese": "有意义的"
-          }
-        ],
-        "synonyms": [
-          "significance",
-          "purpose",
-          "sense"
-        ],
-        "antonyms": [
-          "meaninglessness"
-        ],
-        "confusables": [
-          "meaningless"
-        ],
-        "history": "源自古英语 menan（意指、打算），meaning 是其名词化形式；本义是『心里所指的东西』，从词义的『所指』自然扩展到人生的『所指』——活着指向什么，就是人生的意义。",
-        "mnemonic": "meaning 就是 mean（意思是）的名词：一个词 mean 什么叫词义，一个人活着 mean 什么叫意义——同一个问题，两种尺度。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Meaning' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常极高频：既问词义（What's the meaning of...?）也谈人生意义（find meaning in life）。"
-        },
+        "translation": "意义；含义",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，两个义项在美国日常对话里都高频。",
+          "explanation": "Yes — meaning is the standard word for what something signifies and, in life talk, for the sense that life matters; shared with British English.",
           "evidence": [
-            "日常问法 What's the meaning of this?",
-            "人生话题 find meaning in your work"
+            "Common American phrases: 'find meaning in your work', 'the meaning of life', 'a life full of meaning'.",
+            "In everyday speech it most often means a word's definition ('What's the meaning of this word?').",
+            "In life-outlook talk it is neutral and widely used in self-help and psychology."
           ]
         },
+        "terms": [
+          {
+            "term": "meaning",
+            "chinese": "意义；含义",
+            "ipa": "/ˈminɪŋ/",
+            "originalMeaning": "What a word, sign or action expresses; in life-outlook use, the sense that your life or activities are important and worthwhile.",
+            "synonyms": [
+              "significance",
+              "purpose",
+              "point",
+              "sense"
+            ],
+            "antonyms": [
+              "meaninglessness",
+              "emptiness"
+            ],
+            "examples": [
+              "A lot of people find more meaning in family than in their career.",
+              "The word 'literally' has almost lost its original meaning."
+            ],
+            "historicalEvolution": "From the verb 'mean', Old English 'mænan', to intend or signify, plus '-ing'. 'Meaning' has meant significance since the 1300s; the existential sense of meaning in life grew in the twentieth century."
+          },
+          {
+            "term": "the meaning of life",
+            "chinese": "人生的意义",
+            "ipa": "/ðə ˈminɪŋ əv ˈlaɪf/",
+            "originalMeaning": "The ultimate reason or purpose for human existence; often used half-jokingly about deep conversations.",
+            "synonyms": [
+              "the purpose of existence",
+              "the point of it all"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We stayed up till 3 a.m. debating the meaning of life.",
+              "I'm not asking about the meaning of life, just where you parked the car."
+            ],
+            "historicalEvolution": "A nineteenth-century phrase from philosophy that became a cultural catchphrase, helped by Monty Python's 1983 film title."
+          },
+          {
+            "term": "find meaning in",
+            "chinese": "在……中找到意义",
+            "ipa": "/ˈfaɪnd ˈminɪŋ ɪn/",
+            "originalMeaning": "To experience something as worthwhile and important for your life.",
+            "synonyms": [
+              "find purpose in",
+              "find fulfillment in"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Many nurses find meaning in helping patients through their worst days.",
+              "After the divorce, she found meaning in painting again."
+            ],
+            "historicalEvolution": "Popularized by psychology, notably Viktor Frankl's 'Man's Search for Meaning' (English edition 1959); now ordinary American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmi nɪŋ",
-          "fastIpa": "ˈminɪŋ",
-          "notes": "重音在第一音节；结尾 -ing 读 /ɪŋ/，鼻音收尾不要读成 /n/。"
+          "slowIpa": "/ˈmi.nɪŋ/",
+          "fastIpa": "/ˈminɪŋ/",
+          "carefulSpeakerGuide": "MEAN-ing: two syllables, stress on the first. Long 'ee' vowel. End with the 'ng' sound made at the back of the mouth, with no hard g after it and not an 'n'.",
+          "fastSpeechFeatures": [
+            "Some speakers say '-in' in casual speech, but educated speakers keep the 'ng' in this word.",
+            "In 'meaning of life', the ng links into 'of': 'MEAN-ing-uv-LIFE'."
+          ],
+          "intonationAndChunking": "In 'the meaning of life', stress MEAN and LIFE, with LIFE as the falling peak: the MEANing of LIFE.",
+          "keyDifference": "End with a clean back 'ng', not 'meanin' and not 'meaning-g'."
         },
-        "usageNotes": "谈人生观时 meaning 常与 purpose 搭配比较：meaning 偏『价值感、为何重要』，purpose 偏『方向与目标』；形容词 meaningful（有意义的）是夸工作和经历的高频词。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "meaning",
+              "explanation": "Countable for definitions ('This word has two meanings'); uncountable for significance ('a life without meaning'). Patterns: the meaning of something, find meaning in something, give meaning to something. Adjectives: meaningful, meaningless. Verb: mean, meant, meant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a nurse in scrubs sitting by a hospital bed, sharing a quiet smile with a recovering elderly patient who holds her hand in gratitude, warm late-day window light; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈminɪŋ/"
       }
     },
     {
       "id": "14",
       "word": "aspiration",
       "chinese": "渴望",
-      "ipa": "ˌæspəˈreɪʃən",
+      "ipa": "/ˌæspəˈreɪʃən/",
       "image": "vocab/life-outlook/14.webp",
       "analysis": {
-        "sense": "A strong hope or ambition to achieve something, usually something higher than where you are now.",
-        "definition": "Something you strongly want to become or achieve — often used for career and life goals that pull you upward.",
-        "examples": [
-          "Her aspiration is to become the first doctor in her family.",
-          "Young people here share the aspiration of owning a home."
-        ],
-        "forms": [
-          "aspirations"
-        ],
-        "wordFamily": [
-          {
-            "word": "aspire",
-            "pos": "verb",
-            "chinese": "渴望；立志"
-          },
-          {
-            "word": "aspiring",
-            "pos": "adjective",
-            "chinese": "有抱负的；立志成为…的"
-          }
-        ],
-        "synonyms": [
-          "ambition",
-          "goal",
-          "dream"
-        ],
-        "antonyms": [
-          "apathy"
-        ],
-        "confusables": [
-          "inspiration"
-        ],
-        "history": "源自拉丁语 aspirare（向……呼吸、渴望），由 ad-（向）加 spirare（呼吸）构成，与 spirit（精神、呼吸）同根；本义是『朝着目标喘气』——渴望强烈到呼吸都朝那个方向。",
-        "mnemonic": "aspiration 里有 spir（呼吸）：aspire 就是『呼吸都朝着那个目标』；和 inspiration（吸入灵感）是同一口呼吸的两面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Aspiration' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "比 dream 更正式、比 ambition 少一分功利味；教育和职业话题里常用，简历与文书里很得体。"
-        },
+        "translation": "抱负；志向；渴望",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国教育与职业语境里 aspiration 是标准词。",
+          "explanation": "Yes — aspiration is used in American English for a hope or ambition to achieve something, though it sounds more formal than 'goal' or 'dream'.",
           "evidence": [
-            "美式教育表达 college aspirations",
-            "固定用法 aspire to be/become..."
+            "Most common in the plural: 'career aspirations', 'political aspirations', 'presidential aspirations'.",
+            "Common in news, college essays and HR language; in casual talk Americans say 'goals' or 'dreams'.",
+            "In medicine it has a separate sense: breathing in food or liquid into the lungs."
           ]
         },
+        "terms": [
+          {
+            "term": "aspiration",
+            "chinese": "抱负；志向；渴望",
+            "ipa": "/ˌæspəˈreɪʃən/",
+            "originalMeaning": "A strong hope or ambition to achieve something important, usually beyond your present position; somewhat formal.",
+            "synonyms": [
+              "ambition",
+              "goal",
+              "dream",
+              "aim"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She never hid her aspiration to run for governor one day.",
+              "The program supports first-generation students with big aspirations."
+            ],
+            "historicalEvolution": "From Latin 'aspiratio', breathing on, from 'aspirare', to breathe toward. In the 1400s it meant breathing; by the 1600s it meant a strong desire, as if breathing toward a goal."
+          },
+          {
+            "term": "career aspirations",
+            "chinese": "职业抱负；职业志向",
+            "ipa": "/kəˈrɪr ˌæspəˈreɪʃənz/",
+            "originalMeaning": "What a person hopes to achieve in their working life; a standard phrase in interviews and performance reviews.",
+            "synonyms": [
+              "career goals",
+              "professional ambitions"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My manager asked about my career aspirations during my review.",
+              "His career aspirations shifted from law to teaching after college."
+            ],
+            "historicalEvolution": "A twentieth-century collocation common in American business and HR language."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌæs pə ˈreɪ ʃən",
-          "fastIpa": "ˌæspəˈreɪʃən",
-          "notes": "主重音在第三音节 -ra-；开头 as- 轻读带次重音，四音节节奏是弱-弱-强-弱。"
+          "slowIpa": "/ˌæs.pə.ˈreɪ.ʃən/",
+          "fastIpa": "/ˌæspəˈreɪʃən/",
+          "carefulSpeakerGuide": "as-pi-RA-tion: four syllables, main stress on RAY, lighter stress on the first syllable 'as'. The 'p' after s has no puff of air. The 'pi' is a schwa. '-tion' is 'shun' with a weak vowel.",
+          "fastSpeechFeatures": [
+            "'-tion' reduces to a syllabic n: 'RAY-shn'.",
+            "The p after s is unaspirated, sounding close to b: 'as-buh-RAY-shun'."
+          ],
+          "intonationAndChunking": "In 'career aspirations', stress REER and RAY, with RAY as the main peak: caREER aspiRAtions.",
+          "keyDifference": "Put the main stress on RAY; stressing 'AS' or 'PI' blurs the word."
         },
-        "usageNotes": "aspiration 与 ambition 的分工：aspiration 偏『向往、志向』（更理想化），ambition 偏『野心、进取心』（更行动化）；动词搭配是 aspire to do something。"
+        "grammar": {
+          "structure": "Countable noun (often plural)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "aspiration",
+              "explanation": "Usually countable and often plural ('her aspirations'). Patterns: aspiration to + verb (an aspiration to lead), aspiration for something, have aspirations of + -ing. Verb: aspire to; adjective: aspiring ('an aspiring actor'), aspirational ('an aspirational brand')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a teenage girl in a school library looking up from her laptop toward a window with an expression of determined hope, college brochures beside her, soft afternoon light; no visible text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˌæspəˈreɪʃən/"
       }
     },
     {
       "id": "15",
       "word": "ambition",
       "chinese": "抱负",
-      "ipa": "æmˈbɪʃən",
+      "ipa": "/æmˈbɪʃn̩/",
       "image": "vocab/life-outlook/15.webp",
       "analysis": {
-        "sense": "A strong desire to achieve success, power, or fame; the drive that pushes you to do more.",
-        "definition": "The determination to succeed — in American speech it is usually a compliment about drive, though it can hint at wanting power too much.",
-        "examples": [
-          "His ambition is to run his own company by thirty.",
-          "She has the talent and the ambition to go far."
-        ],
-        "forms": [
-          "ambitions"
-        ],
-        "wordFamily": [
-          {
-            "word": "ambitious",
-            "pos": "adjective",
-            "chinese": "有抱负的；雄心勃勃的"
-          }
-        ],
-        "synonyms": [
-          "aspiration",
-          "drive",
-          "goal"
-        ],
-        "antonyms": [
-          "laziness",
-          "complacency"
-        ],
-        "confusables": [
-          "ambience"
-        ],
-        "history": "源自拉丁语 ambitio（四处走动拉票），来自 ambire（绕着走）；古罗马候选人四处走访选民求支持，ambition 因此先带『为权位奔走』的色彩，后泛化为进取心与抱负。",
-        "mnemonic": "ambition 的祖先是罗马政客『挨家挨户拉票』：amb-（绕圈）就是他走的路——抱负从一开始就带着四处奔走的行动感。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Ambition' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "美国文化里基本是褒义词，夸人有上进心；偶尔可带贬义指野心过大，靠语境判断。"
-        },
+        "translation": "抱负；雄心；野心",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国职场文化中 ambition 通常是明确的褒义评价。",
+          "explanation": "Yes — ambition is the normal American word for the drive to succeed; in the US it is usually a compliment, though it can suggest wanting power too much.",
           "evidence": [
-            "职场评价 She has real ambition.",
-            "日常句式 My ambition is to..."
+            "Praise: 'She has a lot of ambition'; criticism: 'naked ambition', 'blind ambition'.",
+            "Its adjective 'ambitious' is a positive word in American job interviews and reviews.",
+            "Shared with British English, where 'ambition' is used the same way but often more cautiously."
           ]
         },
+        "terms": [
+          {
+            "term": "ambition",
+            "chinese": "抱负；雄心；野心",
+            "ipa": "/æmˈbɪʃən/",
+            "originalMeaning": "A strong desire and determination to achieve success, status or a particular goal; also the goal itself.",
+            "synonyms": [
+              "drive",
+              "aspiration",
+              "determination",
+              "goal"
+            ],
+            "antonyms": [
+              "apathy",
+              "complacency"
+            ],
+            "examples": [
+              "Her ambition is to open her own restaurant by thirty.",
+              "He's smart, but he doesn't have much ambition."
+            ],
+            "historicalEvolution": "From Latin 'ambitio', literally 'going around', from candidates in Rome walking around to ask for votes. It entered English in the 1300s with a negative sense of greed for honor; the neutral or positive sense came later."
+          },
+          {
+            "term": "blind ambition",
+            "chinese": "盲目的野心",
+            "ipa": "/ˈblaɪnd æmˈbɪʃən/",
+            "originalMeaning": "A drive for success so strong that a person ignores ethics, relationships or consequences.",
+            "synonyms": [
+              "naked ambition",
+              "ruthlessness"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The show is about a senator destroyed by his own blind ambition.",
+              "Blind ambition cost him every friend he had at the firm."
+            ],
+            "historicalEvolution": "A long-standing collocation that gained wide American currency through the 1976 Watergate memoir 'Blind Ambition' by John Dean."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "æm ˈbɪ ʃən",
-          "fastIpa": "æmˈbɪʃən",
-          "notes": "重音在第二音节；-tion 读 /ʃən/，三音节不要逐字硬读。"
+          "slowIpa": "/æm.ˈbɪ.ʃən/",
+          "fastIpa": "/æmˈbɪʃn̩/",
+          "carefulSpeakerGuide": "am-BI-tion: three syllables, stress on BI. The first vowel is the wide 'a' of 'cat'. 'bi' has a short i as in 'bit'. '-tion' is 'shun'. Close the lips for m and then open for b.",
+          "fastSpeechFeatures": [
+            "'-tion' becomes a syllabic n: 'am-BISH-n'.",
+            "The first syllable is sometimes reduced toward 'em' in fast speech."
+          ],
+          "intonationAndChunking": "In 'a lot of ambition', the peak is on BI: a LOT of amBItion. In 'blind ambition', stress BLIND and BI.",
+          "keyDifference": "Stress the second syllable BI, not 'AM'; and use the short i of 'bit', not 'bee'."
         },
-        "usageNotes": "海报 gloss『抱负』准确；与 aspiration 相比，ambition 更强调行动与成就欲。形容词 ambitious 还可形容计划『宏大』（an ambitious plan）。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "ambition",
+              "explanation": "Uncountable for the quality ('full of ambition'); countable for a particular goal ('Her ambition is to…', 'political ambitions'). Patterns: ambition to + verb, ambition of + -ing, realize/achieve an ambition. Adjective: ambitious ('an ambitious plan')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young chef working intensely alone in a closed restaurant kitchen late at night, plating a dish with total focus, warm pendant lights, empty dining room behind; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/æmˈbɪʃn̩/"
       }
     },
     {
       "id": "16",
       "word": "contentment",
       "chinese": "满足",
-      "ipa": "kənˈtɛntmənt",
+      "ipa": "/kənˈtɛnʔmənt/",
       "image": "vocab/life-outlook/16.webp",
       "analysis": {
-        "sense": "A quiet feeling of happiness and satisfaction with what you have, without wanting more.",
-        "definition": "Not excitement, but peace — being genuinely okay with your life as it is, a key idea in discussions about happiness and enough.",
-        "examples": [
-          "In his sixties, he found contentment in a small house and a garden.",
-          "Contentment is not about having everything; it is about wanting less."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "content",
-            "pos": "adjective",
-            "chinese": "满足的；内容（名词，读音不同）"
-          },
-          {
-            "word": "contented",
-            "pos": "adjective",
-            "chinese": "满足的；知足的"
-          }
-        ],
-        "synonyms": [
-          "satisfaction",
-          "peace",
-          "fulfillment"
-        ],
-        "antonyms": [
-          "greed",
-          "restlessness",
-          "envy"
-        ],
-        "confusables": [
-          "content (内容)"
-        ],
-        "history": "源自拉丁语 contentus（被容纳的、满足的），来自 continere（容纳、包含）；本义是『心里装得下现状』——不溢出来索求更多，就是知足；与 container（容器）同根。",
-        "mnemonic": "contentment 的画面是一个容器：心这个容器装得下现在的生活、不往外溢，就是满足——contain 同根，先想容器再记词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Contentment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气温和书面感稍强；谈幸福观、极简生活时高频，日常口语也常说 a sense of contentment。"
-        },
+        "translation": "满足；知足",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意形容词 content 的重音与名词 content（内容）不同，是经典的读音区分点。",
+          "explanation": "Yes — contentment is the standard word for a calm sense of being satisfied with what you have, though it is a bit literary for everyday American talk.",
           "evidence": [
-            "日常表达 a sense of contentment",
-            "习语类说法 Contentment is not... 类人生格言"
+            "Common in writing on happiness, mindfulness and religion ('a deep sense of contentment').",
+            "In conversation Americans more often use the adjective: 'I'm content', 'happy with what I have'.",
+            "It contrasts with 'excitement' and 'ambition', a contrast frequent in American wellness writing."
           ]
         },
+        "terms": [
+          {
+            "term": "contentment",
+            "chinese": "满足；知足",
+            "ipa": "/kənˈtɛntmənt/",
+            "originalMeaning": "A peaceful feeling of happiness and satisfaction with your situation, without restless desire for more; slightly literary.",
+            "synonyms": [
+              "satisfaction",
+              "fulfillment",
+              "peace of mind",
+              "ease"
+            ],
+            "antonyms": [
+              "discontent",
+              "dissatisfaction",
+              "restlessness"
+            ],
+            "examples": [
+              "Sitting on the porch with a cup of coffee, he felt a rare sense of contentment.",
+              "She traded the big salary for a quieter life and found real contentment."
+            ],
+            "historicalEvolution": "From the verb 'content', to satisfy, which came through French from Latin 'contentus', contained or satisfied. 'Contentment' appears in the 1400s, first meaning payment or satisfaction of a claim, then the feeling."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈtɛnt mənt",
-          "fastIpa": "kənˈtɛntmənt",
-          "notes": "重音在第二音节；注意形容词 content /kənˈtɛnt/（满足的）与名词 content /ˈkɑntɛnt/（内容）重音位置不同。"
+          "slowIpa": "/kən.ˈtɛnt.mənt/",
+          "fastIpa": "/kənˈtɛnʔmənt/",
+          "carefulSpeakerGuide": "con-TENT-ment: three syllables, stress on TENT. The first syllable is a weak 'kun'. The last syllable is a weak 'munt'. Do not put stress on 'CON' as in the noun 'CONtent' (what's in a book).",
+          "fastSpeechFeatures": [
+            "The t before m is a glottal stop or unreleased: 'kun-TEN'-munt'.",
+            "The final t is often unreleased at the end of a phrase."
+          ],
+          "intonationAndChunking": "In 'a sense of contentment', stress SENSE and TENT, with TENT falling: a SENSE of conTENTment.",
+          "keyDifference": "Keep stress on TENT, as in the adjective 'conTENT', not on 'CON'."
         },
-        "usageNotes": "contentment 是 satisfaction 的安静版：前者是『知足的平静』，后者是『需求被满足』；本词无常用动词形式，表达状态用 feel contentment 或 be content。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "contentment",
+              "explanation": "Uncountable: 'She found contentment', not 'a contentment' (though 'a sense of contentment' is fine). Word family: content (adj., 'I'm content with this'), contented (adj., 'a contented sigh'), discontent (noun). Stress: conTENT (adj., satisfied) versus CONtent (noun, material)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: an older man sitting on a wooden porch at dusk with a mug of coffee, his dog asleep at his feet, a relaxed peaceful smile, warm golden light over a quiet backyard; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/kənˈtɛnʔmənt/"
       }
     },
     {
       "id": "17",
       "word": "dream",
       "chinese": "梦想",
-      "ipa": "drim",
+      "ipa": "/drim/",
       "image": "vocab/life-outlook/17.webp",
       "analysis": {
-        "sense": "A hope or wish for the future; something you imagine achieving or becoming someday.",
-        "definition": "In life-outlook talk, your dream is the future you picture for yourself — the American Dream is the most famous example.",
-        "examples": [
-          "Her dream is to open a bakery by the beach.",
-          "He gave up a safe job to follow his dream."
-        ],
-        "forms": [
-          "dreams",
-          "dreamed",
-          "dreaming"
-        ],
-        "wordFamily": [
-          {
-            "word": "dreamer",
-            "pos": "noun",
-            "chinese": "梦想家；做梦者"
-          },
-          {
-            "word": "dreamy",
-            "pos": "adjective",
-            "chinese": "梦幻的；心不在焉的"
-          }
-        ],
-        "synonyms": [
-          "aspiration",
-          "ambition",
-          "wish"
-        ],
-        "antonyms": [
-          "nightmare"
-        ],
-        "confusables": [
-          "cream"
-        ],
-        "history": "源自古英语 dream，本义兼指『欢乐、音乐』与『梦境』，受古诺斯语 draumr 影响固定为梦义；从睡梦引申到清醒时的梦想，是英语里最自然的隐喻延伸之一。",
-        "mnemonic": "dream 一词两头：晚上睡觉做的是梦，白天清醒想的也是梦——记住『醒着做的梦』就是梦想义，两个义项一起拿下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dream' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最口语化的人生目标词，老少皆宜；follow your dream、dream job 是美国日常的高频说法。"
-        },
+        "translation": "梦想；理想",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；但 the American Dream（美国梦）是美国文化专有概念，源自美国语境。",
+          "explanation": "Yes — dream is the everyday American word for a hope you have for your future, and 'the American Dream' makes it central to American culture.",
           "evidence": [
-            "美国文化核心概念 the American Dream",
-            "日常高频词 dream job / dream house"
+            "Common phrases: 'follow your dreams', 'a dream come true', 'my dream job', 'living the dream'.",
+            "'The American Dream' is a fixed cultural term for the hope of success through hard work.",
+            "'Living the dream' is often used sarcastically at work to mean 'things are fine, I guess'."
           ]
         },
+        "terms": [
+          {
+            "term": "dream",
+            "chinese": "梦想；理想",
+            "ipa": "/drim/",
+            "originalMeaning": "A strong hope or goal for the future that you imagine achieving; literally, images and stories experienced during sleep.",
+            "synonyms": [
+              "aspiration",
+              "ambition",
+              "goal",
+              "wish"
+            ],
+            "antonyms": [
+              "nightmare",
+              "reality"
+            ],
+            "examples": [
+              "His dream is to buy a small farm in Vermont.",
+              "Don't give up on your dream just because it's taking longer than planned."
+            ],
+            "historicalEvolution": "Middle English 'dreem'; in sense it matches Old Norse 'draumr' and Old Saxon 'drom', while the Old English word 'dream' meant joy or music. The sense of an ambition, a 'waking' dream, developed by the 1600s."
+          },
+          {
+            "term": "dream come true",
+            "chinese": "梦想成真",
+            "ipa": "/ˈdrim kʌm ˈtru/",
+            "originalMeaning": "Something you have wanted for a long time that has actually happened.",
+            "synonyms": [
+              "wish fulfilled",
+              "answered prayer"
+            ],
+            "antonyms": [
+              "nightmare"
+            ],
+            "examples": [
+              "Playing at Madison Square Garden was a dream come true for the band.",
+              "Getting this apartment is a dream come true; it even has a balcony."
+            ],
+            "historicalEvolution": "A reduced form of 'a dream that has come true'; the phrase was widely popular by the early twentieth century."
+          },
+          {
+            "term": "the American Dream",
+            "chinese": "美国梦",
+            "ipa": "/ði əˈmɛrəkən ˈdrim/",
+            "originalMeaning": "The idea that anyone in the United States can achieve success and a better life through hard work.",
+            "synonyms": [
+              "the land of opportunity",
+              "rags to riches"
+            ],
+            "antonyms": [],
+            "examples": [
+              "For my parents, the American Dream meant owning a home and sending us to college.",
+              "Some economists say the American Dream is harder to reach than it used to be."
+            ],
+            "historicalEvolution": "Popularized by historian James Truslow Adams in his 1931 book 'The Epic of America'; it quickly became a central American phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "drim",
-          "fastIpa": "drim",
-          "notes": "单音节；dr 连读时听感接近 /dʒr/，ee 读长音 /i/，一口气读完。"
+          "slowIpa": "/drim/",
+          "fastIpa": "/drim/",
+          "carefulSpeakerGuide": "DREAM: one syllable. Start with 'dr', where the d and the American r blend, almost 'jr'. Long 'ee' vowel. Close the lips fully for the final m.",
+          "fastSpeechFeatures": [
+            "The 'dr' cluster is affricated, sounding close to 'jream'.",
+            "In 'dream come true', the m links directly into 'come': 'drea-m-come TRUE'."
+          ],
+          "intonationAndChunking": "In 'a dream come true', the main stress falls on TRUE, with a secondary beat on DREAM: a DREAM come TRUE.",
+          "keyDifference": "Do not insert a vowel between d and r ('de-ream'), and make the final m with closed lips."
         },
-        "usageNotes": "dream 既是名词（梦想）也是动词（做梦；梦想），过去式美式多用 dreamed；夸人想法不切实际时 dreamer 可带贬义（空想家），语境决定褒贬。"
+        "grammar": {
+          "structure": "Countable noun (also a verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dream",
+              "explanation": "Countable: 'a dream', 'my dreams'. Patterns: dream of + -ing (her dream of becoming a doctor), dream job/house/car (used like an adjective). As a verb: dream of/about something; past tense dreamed (more common in American English) or dreamt (more British)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: an immigrant family standing proudly in front of the small bakery they just opened, the father holding the keys up as his kids cheer, bright morning street light; no text, letters, logos, shop signs or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/drim/"
       }
     },
     {
       "id": "18",
       "word": "pessimism",
       "chinese": "悲观",
-      "ipa": "ˈpɛsəˌmɪzəm",
+      "ipa": "/ˈpɛsəˌmɪzm̩/",
       "image": "vocab/life-outlook/18.webp",
       "analysis": {
-        "sense": "The tendency to expect the worst and focus on the negative side of things.",
-        "definition": "A way of seeing the world that assumes bad outcomes are more likely — the opposite outlook from optimism.",
-        "examples": [
-          "His pessimism about the economy turned out to be wrong this year.",
-          "There is a lot of pessimism about housing prices right now."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "pessimist",
-            "pos": "noun",
-            "chinese": "悲观主义者"
-          },
-          {
-            "word": "pessimistic",
-            "pos": "adjective",
-            "chinese": "悲观的"
-          }
-        ],
-        "synonyms": [
-          "negativity",
-          "cynicism",
-          "gloom"
-        ],
-        "antonyms": [
-          "optimism",
-          "hopefulness"
-        ],
-        "confusables": [
-          "optimism"
-        ],
-        "history": "源自拉丁语 pessimus（最坏的，是 malus『坏』的最高级），经法语 pessimisme 进入英语；18 世纪末为回应莱布尼茨的乐观主义而造——悲观就是默认『往最坏处想』。",
-        "mnemonic": "pessimism 的根是 pess-（最坏）：悲观的人先把结果想成『最坏的那一档』——记住 pessimus（最坏），词义不用背。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Pessimism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻与日常都用；形容具体态度时 pessimistic about something 是最常用搭配。"
-        },
+        "translation": "悲观；悲观主义",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻里经济与民调话题高频。",
+          "explanation": "Yes — pessimism is the standard word for expecting the worst, used in American news, psychology and everyday talk.",
           "evidence": [
-            "美式新闻表达 pessimism about the economy",
-            "日常说法 Don't be such a pessimist."
+            "Common in American economic news ('consumer pessimism', 'growing pessimism about the economy').",
+            "In conversation Americans more often use the adjective or the person: 'I'm pessimistic', 'Don't be such a pessimist'.",
+            "Neutral register; often paired against 'optimism'."
           ]
         },
+        "terms": [
+          {
+            "term": "pessimism",
+            "chinese": "悲观；悲观主义",
+            "ipa": "/ˈpɛsəˌmɪzəm/",
+            "originalMeaning": "A tendency to expect bad outcomes and to focus on the negative side of situations.",
+            "synonyms": [
+              "negativity",
+              "gloom",
+              "defeatism",
+              "cynicism"
+            ],
+            "antonyms": [
+              "optimism",
+              "hopefulness"
+            ],
+            "examples": [
+              "There's a lot of pessimism about the housing market right now.",
+              "Her pessimism is exhausting; every plan is doomed before we start."
+            ],
+            "historicalEvolution": "Formed in the late 1700s from Latin 'pessimus', worst, plus '-ism', modeled on 'optimism'. It first named the philosophical view that this is the worst possible world, then a general negative outlook."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpɛ sə ˌmɪ zəm",
-          "fastIpa": "ˈpɛsəˌmɪzəm",
-          "notes": "主重音在第一音节，第三音节带次重音；海报标音把元音写乱，本卡按标准美式重标。"
+          "slowIpa": "/ˈpɛs.ə.ˌmɪz.əm/",
+          "fastIpa": "/ˈpɛsəˌmɪzm̩/",
+          "carefulSpeakerGuide": "PES-si-mism: four syllables, main stress on PES, lighter stress on 'miz'. The 'pe' has the vowel of 'bed'. The second syllable is a schwa. '-ism' is 'iz-um', with a voiced z.",
+          "fastSpeechFeatures": [
+            "'-ism' ends in a syllabic m: 'PES-uh-miz-m'.",
+            "The double s is a single /s/ sound."
+          ],
+          "intonationAndChunking": "In 'growing pessimism about the economy', stress GROW, PES and CON: GROWing PESsimism / about the eCONomy.",
+          "keyDifference": "Voice the z in '-ism'; Chinese speakers often say 'is-sum' with an s."
         },
-        "usageNotes": "pessimism 是不可数名词（态度本身）；指人用 pessimist，指性质用 pessimistic。与 optimism 成对记忆。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pessimism",
+              "explanation": "Uncountable: no 'a', no plural ('There's a lot of pessimism'). Pattern: pessimism about/over something. Word family: pessimist (person), pessimistic (adj.), pessimistically (adv.)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a man in a business shirt slumped at a kitchen table under gray window light, staring at bills and a laptop with a doubtful frown, rain on the window behind him; no visible text, numbers, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈpɛsəˌmɪzm̩/"
       }
     },
     {
       "id": "19",
       "word": "optimism",
       "chinese": "乐观",
-      "ipa": "ˈɑptəˌmɪzəm",
+      "ipa": "/ˈɑptəˌmɪzm̩/",
       "image": "vocab/life-outlook/19.webp",
       "analysis": {
-        "sense": "The tendency to expect good outcomes and focus on the positive side of things.",
-        "definition": "A hopeful way of seeing the future — believing things will work out, which research links to better health and persistence.",
-        "examples": [
-          "Her optimism kept the whole team going during the hard months.",
-          "There is growing optimism that rates will come down."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "optimist",
-            "pos": "noun",
-            "chinese": "乐观主义者"
-          },
-          {
-            "word": "optimistic",
-            "pos": "adjective",
-            "chinese": "乐观的"
-          }
-        ],
-        "synonyms": [
-          "hopefulness",
-          "positivity",
-          "confidence"
-        ],
-        "antonyms": [
-          "pessimism",
-          "cynicism"
-        ],
-        "confusables": [
-          "pessimism"
-        ],
-        "history": "源自拉丁语 optimus（最好的，是 bonus『好』的最高级），经法语 optimisme 进入英语；本义是相信『这是最好可能的世界』，后泛化为对未来的积极预期。",
-        "mnemonic": "optimism 的根是 opt-（最好）：乐观的人默认未来会往『最好的那一档』走——和 pessimism 的 pess-（最坏）正好是一对镜像。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Optimism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常与新闻都高频；cautious optimism（谨慎乐观）是美国新闻的标准说法。"
-        },
+        "translation": "乐观；乐观主义",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意美式发音首音节读 /ɑ/，海报的英式式 o 音已转美式。",
+          "explanation": "Yes — optimism is the standard word for expecting good outcomes, and it is often associated with the American character.",
           "evidence": [
-            "美式新闻固定说法 cautious optimism",
-            "日常表达 optimism about the future"
+            "Common in American news and speeches: 'cautious optimism', 'a wave of optimism'.",
+            "In conversation Americans usually say 'I'm optimistic' or 'I'm hopeful' rather than using the noun.",
+            "Neutral register, with positive connotations in US culture."
           ]
         },
+        "terms": [
+          {
+            "term": "optimism",
+            "chinese": "乐观；乐观主义",
+            "ipa": "/ˈɑptəˌmɪzəm/",
+            "originalMeaning": "A tendency to expect good outcomes and to focus on the hopeful side of situations.",
+            "synonyms": [
+              "hopefulness",
+              "positivity",
+              "confidence"
+            ],
+            "antonyms": [
+              "pessimism",
+              "despair"
+            ],
+            "examples": [
+              "Despite the bad news, the coach's optimism kept the team going.",
+              "Investors returned to the market with new optimism this week."
+            ],
+            "historicalEvolution": "From French 'optimisme', coined in 1737 from Latin 'optimum', the best, describing Leibniz's view that this is the best of all possible worlds. Voltaire mocked it in 'Candide' (1759); the general sense of hopefulness followed."
+          },
+          {
+            "term": "cautious optimism",
+            "chinese": "谨慎乐观",
+            "ipa": "/ˈkɔʃəs ˈɑptəˌmɪzəm/",
+            "originalMeaning": "Hopefulness held back by awareness that things could still go wrong.",
+            "synonyms": [
+              "guarded optimism",
+              "measured hope"
+            ],
+            "antonyms": [
+              "blind optimism",
+              "despair"
+            ],
+            "examples": [
+              "Doctors expressed cautious optimism after the second round of treatment.",
+              "There's cautious optimism in the office that the merger will go through."
+            ],
+            "historicalEvolution": "A twentieth-century journalistic collocation, common in American news reports on health, economics and diplomacy."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɑp tə ˌmɪ zəm",
-          "fastIpa": "ˈɑptəˌmɪzəm",
-          "notes": "主重音在第一音节；美式读法 op- 读 /ɑp/，不要按英式读成 /ɒp/。"
+          "slowIpa": "/ˈɑp.tə.ˌmɪz.əm/",
+          "fastIpa": "/ˈɑptəˌmɪzm̩/",
+          "carefulSpeakerGuide": "OP-ti-mism: four syllables, main stress on OP, with the open American 'ah' vowel, not 'oh'. The second syllable is a schwa; '-ism' is 'iz-um' with a voiced z.",
+          "fastSpeechFeatures": [
+            "The p is unreleased before t: 'AHP'-tuh-miz-m'.",
+            "'-ism' ends in a syllabic m."
+          ],
+          "intonationAndChunking": "In 'cautious optimism', stress CAU and OP, with OP slightly stronger: CAUtious OPtimism.",
+          "keyDifference": "Use the American 'ah' in the first syllable ('AHP-tuh-miz-um'), not the rounded British 'o'."
         },
-        "usageNotes": "optimism 不可数；搭配 optimistic about something。cautious optimism 是新闻里『有保留的乐观』的固定表达，职场汇报也常用。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "optimism",
+              "explanation": "Uncountable: 'a lot of optimism', not 'an optimism'. Patterns: optimism about/over something, a sense of optimism, reason for optimism. Word family: optimist (person), optimistic (adj.), optimistically (adv.)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a young woman opening blinds in a bright new apartment full of moving boxes, smiling as morning sunlight floods the room, sense of a fresh start; no text, letters, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/ˈɑptəˌmɪzm̩/"
       }
     },
     {
       "id": "20",
       "word": "hope",
       "chinese": "希望",
-      "ipa": "hoʊp",
+      "ipa": "/hoʊp/",
       "image": "vocab/life-outlook/20.webp",
       "analysis": {
-        "sense": "A feeling that something good you want will actually happen; to want something to be true.",
-        "definition": "As a noun, the expectation of a good outcome; as a verb, the everyday way Americans say they wish for the best.",
-        "examples": [
-          "We never gave up hope of finding a better job.",
-          "I hope the meeting goes well tomorrow."
-        ],
-        "forms": [
-          "hopes",
-          "hoped",
-          "hoping"
-        ],
-        "wordFamily": [
-          {
-            "word": "hopeful",
-            "pos": "adjective",
-            "chinese": "充满希望的"
-          },
-          {
-            "word": "hopeless",
-            "pos": "adjective",
-            "chinese": "绝望的；没希望的"
-          }
-        ],
-        "synonyms": [
-          "wish",
-          "expectation",
-          "optimism"
-        ],
-        "antonyms": [
-          "despair",
-          "hopelessness"
-        ],
-        "confusables": [
-          "hop"
-        ],
-        "history": "源自古英语 hopa（希望、期待），与德语 hoffen 同源；一千多年来词形几乎未变，是英语核心情感词里最古老稳定的一员，名词动词同形也是古英语的遗留。",
-        "mnemonic": "hope 是古英语 hopa 的直系后代，千年没大变样：老词、核心词——名词动词同形，先记 I hope... 这个万能句，词就活了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Hope' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的人生词之一：I hope so / I hope not 是美国口语每天都用的回应。"
-        },
+        "translation": "希望；期望",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；注意美式发音是 /hoʊp/，海报的英式标音 [həʊp] 已转美式。",
+          "explanation": "Yes — hope is the everyday American word, as noun and verb, for wanting and expecting something good to happen.",
           "evidence": [
-            "日常口语 I hope so. / I hope not.",
-            "固定说法 give up hope（放弃希望）"
+            "Extremely common verb uses: 'I hope so', 'I hope you feel better', 'Hope you're doing well'.",
+            "Fixed phrases: 'get your hopes up', 'hope for the best', 'there's still hope'.",
+            "Used in emails and texts as a polite opener: 'Hope all is well'."
           ]
         },
+        "terms": [
+          {
+            "term": "hope",
+            "chinese": "希望；期望",
+            "ipa": "/hoʊp/",
+            "originalMeaning": "As a noun, the feeling that something good you want may happen; as a verb, to want something to happen and think it possible.",
+            "synonyms": [
+              "optimism",
+              "expectation",
+              "wish",
+              "faith"
+            ],
+            "antonyms": [
+              "despair",
+              "hopelessness"
+            ],
+            "examples": [
+              "The new treatment gives a lot of families real hope.",
+              "I hope the rain stops before the game tonight."
+            ],
+            "historicalEvolution": "From Old English 'hopa' (noun) and 'hopian' (verb), related to Dutch 'hopen'; its deeper origin is uncertain. It has meant expectation of good since Old English times."
+          },
+          {
+            "term": "get your hopes up",
+            "chinese": "抱太大希望；寄予厚望",
+            "ipa": "/ˈɡɛt jɚ ˈhoʊps ˈʌp/",
+            "originalMeaning": "To start expecting something good that may not happen; usually used in the negative as a warning.",
+            "synonyms": [
+              "count on it",
+              "get excited"
+            ],
+            "antonyms": [
+              "expect the worst"
+            ],
+            "examples": [
+              "Don't get your hopes up; they usually hire internally.",
+              "I got my hopes up about the concert tickets, and they sold out in a minute."
+            ],
+            "historicalEvolution": "An American-leaning informal idiom from the twentieth century, built on the older phrase 'raise someone's hopes'."
+          },
+          {
+            "term": "hope for the best",
+            "chinese": "抱最好的希望；但愿一切顺利",
+            "ipa": "/ˈhoʊp fɚ ðə ˈbɛst/",
+            "originalMeaning": "To hope things turn out well when you cannot control the result; often paired with 'prepare for the worst'.",
+            "synonyms": [
+              "keep your fingers crossed",
+              "stay hopeful"
+            ],
+            "antonyms": [
+              "expect the worst"
+            ],
+            "examples": [
+              "I studied all I could; now I just have to hope for the best.",
+              "We packed rain jackets and hoped for the best."
+            ],
+            "historicalEvolution": "In use since at least the 1500s; the full proverb 'hope for the best and prepare for the worst' is also old and still common."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hoʊp",
-          "fastIpa": "hoʊp",
-          "notes": "单音节；美式双元音 /oʊ/ 要滑到位，不要读成英式 /əʊ/ 的弱起音。"
+          "slowIpa": "/hoʊp/",
+          "fastIpa": "/hoʊp/",
+          "carefulSpeakerGuide": "HOPE: one syllable. Start with a light breathy h, not a rough throat sound. The vowel is the gliding 'oh-oo' diphthong. End with a clear but quiet p; do not add a vowel after it ('ho-puh').",
+          "fastSpeechFeatures": [
+            "The final p is often unreleased before a consonant: 'I hope so' sounds like 'I hoe-p' so'.",
+            "In 'hope you', the p links into you: 'HOPE-yuh'."
+          ],
+          "intonationAndChunking": "In 'I hope so', stress HOPE with a gentle fall on 'so'. In 'don't get your hopes up', the peak is on UP: don't get your HOPES UP.",
+          "keyDifference": "Use the American diphthong 'oh-oo' and end on a closed p with no extra vowel."
         },
-        "usageNotes": "hope 作动词比 wish 更常用且更现实：hope 后接从句（I hope (that) it works），wish 多用于难以实现的愿望；hope for something 表示期盼某事发生。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable) and regular verb",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "hope",
+              "explanation": "Verb forms: hope, hoped, hoping. Patterns: hope + that-clause (I hope (that) you're right), hope to + verb (I hope to see you), hope for + noun. Use present tense for the future after hope: 'I hope it doesn't rain', not 'won't' (both occur, present is more natural). Short answers: I hope so / I hope not."
+            },
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "hope",
+              "explanation": "Uncountable for the feeling ('There's still hope'); countable for specific wishes ('my hopes for the new year'). Patterns: hope of + -ing, in the hope that. Adjectives: hopeful, hopeless."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close shot: a mother and young daughter at an airport arrivals gate, standing on tiptoe and scanning the crowd with eager hopeful faces, bright terminal light; no text, letters, signs, logos or captions; not an illustration, 3D render or collage.",
+        "naturalSpeechIpa": "/hoʊp/"
       }
     }
   ]

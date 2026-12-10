@@ -12,1101 +12,1567 @@
       "id": "01",
       "word": "cyst",
       "chinese": "囊肿",
-      "ipa": "sɪst",
+      "ipa": "/sɪst/",
       "image": "vocab/gynecology/01.webp",
       "analysis": {
-        "sense": "A closed sac or pocket of tissue filled with fluid, air, or other material, often found in the ovaries in gynecology.",
-        "definition": "An abnormal, fluid-filled sac that forms in or on the body, such as an ovarian cyst; most are harmless, but large or ruptured ones can cause pain.",
-        "examples": [
-          "The ultrasound showed a small cyst on her left ovary.",
-          "Most ovarian cysts go away on their own within a few months."
-        ],
-        "forms": [
-          "cysts"
-        ],
-        "wordFamily": [
-          {
-            "word": "cystic",
-            "pos": "adjective",
-            "chinese": "囊性的；囊肿的"
-          },
-          {
-            "word": "cystectomy",
-            "pos": "noun",
-            "chinese": "囊肿切除术"
-          }
-        ],
-        "synonyms": [
-          "sac",
-          "growth",
-          "lump"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "sister (sound-alike)"
-        ],
-        "history": "源自希腊语 kystis（膀胱、囊袋），因为早期的囊肿被比作一个装着液体的小袋子；这个词根也出现在 cystitis（膀胱炎）里。",
-        "mnemonic": "cyst 读起来像『袋子』的形状词：身体里多出一个装液体的小囊袋，就是 cyst。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Cyst' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，妇科超声报告里高频（ovarian cyst 卵巢囊肿）；日常对话里美国人也会直接说 cyst，不必换成通俗说法。"
-        },
+        "translation": "囊肿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；美式发音为单音节 /sɪst/，海报上的标音用了无点 i 字符，本卡已按标准 IPA 重标。",
+          "explanation": "Yes — 'cyst' is the standard medical and everyday word in American and British English for a closed sac of fluid or other material.",
           "evidence": [
-            "美国妇科常说 ovarian cyst（卵巢囊肿）",
-            "超声报告里的 simple cyst（单纯性囊肿）"
+            "American doctors and patient sites say 'ovarian cyst', 'breast cyst' and 'ganglion cyst'.",
+            "Ordinary speakers use it too: 'I had a cyst removed', 'the cyst burst'.",
+            "Do not confuse it with 'cist' or 'sist'; the spelling with y is the only one."
           ]
         },
+        "terms": [
+          {
+            "term": "cyst",
+            "chinese": "囊肿",
+            "ipa": "/sɪst/",
+            "originalMeaning": "A closed, sac-like pocket of tissue containing fluid, air or semisolid material that forms abnormally in or on the body; most are benign, but some cause pain or need removal.",
+            "synonyms": [
+              "sac",
+              "fluid-filled sac",
+              "growth"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ultrasound showed a small cyst that the doctor said would probably go away on its own.",
+              "He had a cyst on his back drained at the dermatologist's office."
+            ],
+            "historicalEvolution": "From Late Latin 'cystis', from Greek 'kystis', 'bladder, pouch'. It entered English medical writing in the 1700s; the same root appears in 'cystitis', inflammation of the bladder."
+          },
+          {
+            "term": "ovarian cyst",
+            "chinese": "卵巢囊肿",
+            "ipa": "/oʊˈvɛriən ˈsɪst/",
+            "originalMeaning": "A fluid-filled sac in or on an ovary; most are functional cysts that form during the menstrual cycle and disappear without treatment, but a large or twisted one can cause sudden pain.",
+            "synonyms": [
+              "adnexal cyst",
+              "functional cyst"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her sudden pelvic pain turned out to be a ruptured ovarian cyst.",
+              "The gynecologist wants to recheck the ovarian cyst with another ultrasound in six weeks."
+            ],
+            "historicalEvolution": "A standard medical collocation using 'ovarian', the adjective of 'ovary', recorded in English since the early 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪst",
-          "fastIpa": "sɪst",
-          "notes": "单音节，/s/ 开头 /st/ 收尾，一口气读完，别加元音读成『西斯特』。"
+          "slowIpa": "/sɪst/",
+          "fastIpa": "/sɪst/",
+          "carefulSpeakerGuide": "CYST: one syllable, the same as 'sist' in 'insist'. Start with s (the c is soft), use a short ɪ as in 'sit', and finish with the full cluster st. Do not add a vowel at the end ('cyst-uh') and do not drop the t.",
+          "fastSpeechFeatures": [
+            "The plural 'cysts' has a hard sts cluster; in fast speech the middle t often weakens, so it can sound close to 'sis', but careful speakers keep it.",
+            "Before a vowel the t links forward: 'cyst on the ovary' sounds like 'cys-ton the ovary'."
+          ],
+          "intonationAndChunking": "'CYST ↘'. In phrases the specific word often carries more stress: 'oVARian CYST ↘', 'a BENign CYST ↘'.",
+          "keyDifference": "Say a short ɪ and finish the st cluster without an extra vowel: 'sist', not 'seest' or 'sis-te'."
         },
-        "usageNotes": "ovarian cyst（卵巢囊肿）是本词在妇科最高频的搭配；功能性囊肿多可自行消退，报告里看到 cyst 先别慌，结合大小和医生意见判断。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cyst",
+              "explanation": "Countable: 'a cyst', 'two cysts'. Common verbs: 'develop', 'drain', 'remove' a cyst; a cyst can 'rupture' or 'burst'. Adjective: 'cystic' ('cystic acne', 'cystic fibrosis'); 'polycystic' means having many cysts."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a gynecologist in a clinic pointing at an ultrasound monitor while a female patient sitting on the exam table listens, calm and attentive, soft clinical lighting, the screen showing an indistinct grayscale scan. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/sɪst/"
       }
     },
     {
       "id": "02",
       "word": "gynecology",
       "chinese": "妇科学",
-      "ipa": "ˌɡaɪnəˈkɑlədʒi",
+      "ipa": "/ˌɡaɪnəˈkɑlədʒi/",
       "image": "vocab/gynecology/02.webp",
       "analysis": {
-        "sense": "The branch of medicine that deals with the health of the female reproductive system and the diseases treated by a gynecologist.",
-        "definition": "The medical specialty focused on women's reproductive health — the uterus, ovaries, cervix, and vagina — including screening, diagnosis, and surgery.",
-        "examples": [
-          "She has an appointment in gynecology next Tuesday.",
-          "He specialized in gynecology after medical school."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "gynecologist",
-            "pos": "noun",
-            "chinese": "妇科医生"
-          },
-          {
-            "word": "gynecological",
-            "pos": "adjective",
-            "chinese": "妇科的"
-          }
-        ],
-        "synonyms": [
-          "women's health (field)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "obstetrics"
-        ],
-        "history": "源自希腊语 gynē（女人）加 -logia（学问、研究），字面是『研究女性的学问』；与 obstetrics（产科）常合称 OB/GYN，是美国妇产科的固定说法。",
-        "mnemonic": "gyne- 是『女人』：医院里带 gyne- 的科室，管的都是女性健康。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Gynecology' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式医学术语，指学科与科室；美国人口语里更常说去看 the gynecologist 或 the OB/GYN，很少把 gynecology 挂在嘴边。"
-        },
+        "translation": "妇科；妇科学",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式拼写 gynecology（无 a）；英式拼 gynaecology。海报用的是美式拼写，本卡按美式拼写与美式发音收录。",
+          "explanation": "Yes — 'gynecology' is the American spelling; British English writes 'gynaecology'. In daily American speech the specialty is usually called 'OB-GYN'.",
           "evidence": [
-            "美国医院科室名 Department of Gynecology",
-            "美式拼写 gynecology 对比英式 gynaecology"
+            "US hospitals name departments 'Obstetrics and Gynecology', while British hospitals write 'Gynaecology'.",
+            "Americans say 'I have an appointment with my OB-GYN' or 'my gynecologist' far more often than they say 'gynecology'.",
+            "The professional body is the American College of Obstetricians and Gynecologists (ACOG)."
           ]
         },
+        "terms": [
+          {
+            "term": "gynecology",
+            "chinese": "妇科；妇科学",
+            "ipa": "/ˌɡaɪnəˈkɑlədʒi/",
+            "originalMeaning": "The branch of medicine dealing with the health and diseases of the female reproductive system, including the uterus, ovaries, cervix and vagina, and with related screening and surgery.",
+            "synonyms": [
+              "women's health",
+              "OB-GYN"
+            ],
+            "antonyms": [
+              "andrology"
+            ],
+            "examples": [
+              "She's doing her residency in obstetrics and gynecology at a hospital in Boston.",
+              "The clinic is on the fourth floor, next to gynecology."
+            ],
+            "historicalEvolution": "From Greek 'gynē', 'woman' (stem 'gynaik-'), plus '-logy', 'study of'. It appears in English in the mid-1800s; American English simplified the spelling 'gynaecology' to 'gynecology'."
+          },
+          {
+            "term": "gynecologist",
+            "chinese": "妇科医生",
+            "ipa": "/ˌɡaɪnəˈkɑlədʒɪst/",
+            "originalMeaning": "A doctor who specializes in the female reproductive system, doing routine exams, Pap tests, contraception, and diagnosis and surgery of gynecological conditions.",
+            "synonyms": [
+              "OB-GYN",
+              "women's health doctor"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You should see a gynecologist if your periods suddenly become much heavier.",
+              "My gynecologist recommended an IUD instead of the pill."
+            ],
+            "historicalEvolution": "Formed in the 1800s from 'gynecology' with the agent suffix '-ist', as with 'biologist'."
+          },
+          {
+            "term": "OB-GYN",
+            "chinese": "妇产科；妇产科医生",
+            "ipa": "/ˌoʊˌbiˌdʒiˌwaɪˈɛn/",
+            "originalMeaning": "Short for obstetrics and gynecology, or a doctor who practices both, caring for pregnancy and childbirth as well as general reproductive health; the usual American way to name the specialty and the doctor.",
+            "synonyms": [
+              "gynecologist",
+              "obstetrician"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My OB-GYN wants to see me every four weeks until the third trimester.",
+              "She's an OB-GYN, so she delivers babies and does surgery too."
+            ],
+            "historicalEvolution": "An American abbreviation of 'obstetrics' and 'gynecology', spoken letter by letter; it spread in the mid-20th century as the two specialties were combined in US training."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɡaɪ nə ˈkɑ lə dʒi",
-          "fastIpa": "ˌɡaɪnəˈkɑlədʒi",
-          "notes": "重音在第三音节 -col-；开头 gy 读 /ɡaɪ/，别读成『盖』；海报标音中的 /ɒ/ 是英式圆唇音，美式读 /ɑ/，本卡已重标。"
+          "slowIpa": "/ˌɡaɪ.nə.ˈkɑ.lə.dʒi/",
+          "fastIpa": "/ˌɡaɪnəˈkɑlədʒi/",
+          "carefulSpeakerGuide": "guy-nuh-CALL-uh-jee: five syllables, main stress on CALL, secondary on GUY. The g is hard, as in 'guy', not 'j'. The second and fourth syllables reduce to schwa.",
+          "fastSpeechFeatures": [
+            "Unstressed syllables reduce to schwa: 'guy-nə-CALL-ə-jee'.",
+            "The stressed vowel is the open ɑ of 'father'."
+          ],
+          "intonationAndChunking": "gyneCOLogy ↘. In 'obSTETrics and gyneCOLogy ↘' each long word keeps its own stress; 'O-B-G-Y-N' takes the stress on the last letter: 'oh-bee-jee-why-EN'.",
+          "keyDifference": "Hard g as in 'guy' and stress on the third syllable: 'guy-nuh-CALL-uh-jee', not 'jai-NE-co-lo-gy'."
         },
-        "usageNotes": "⚠️ 海报标音带英式 /ɒ/，已按美式重标。记搭配：OB/GYN 是美国人对妇产科医生/科室的日常叫法，gynecology 单指妇科、obstetrics 单指产科。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "gynecology",
+              "explanation": "Uncountable field-of-study noun: 'specialize in gynecology', 'a department of gynecology'; no article or plural. Family: 'gynecologist' (person), 'gynecological' or 'gynecologic' (adjective), as in 'a gynecological exam'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a friendly female gynecologist in a white coat talking with a middle-aged woman patient across a desk in a bright, modern clinic office, an anatomical pelvis model on the desk, soft daylight from a window. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌɡaɪnəˈkɑlədʒi/"
       }
     },
     {
       "id": "03",
       "word": "ovary",
       "chinese": "卵巢",
-      "ipa": "ˈoʊvəri",
+      "ipa": "/ˈoʊvɚi/",
       "image": "vocab/gynecology/03.webp",
       "analysis": {
-        "sense": "One of the two female reproductive organs that produce eggs and the hormones estrogen and progesterone.",
-        "definition": "The small, oval glands on either side of the uterus where eggs are stored and released, and where key female hormones are made.",
-        "examples": [
-          "Each month, one ovary releases an egg.",
-          "The scan showed a cyst on her right ovary."
-        ],
-        "forms": [
-          "ovaries"
-        ],
-        "wordFamily": [
-          {
-            "word": "ovarian",
-            "pos": "adjective",
-            "chinese": "卵巢的"
-          },
-          {
-            "word": "ovulate",
-            "pos": "verb",
-            "chinese": "排卵"
-          }
-        ],
-        "synonyms": [
-          "gonad (technical)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "oval (shape link)"
-        ],
-        "history": "源自拉丁语 ovum（蛋、卵）加后缀，字面是『产卵的地方』；ovary 与 oval、ovum 同源，卵巢的形状也确实接近椭圆。",
-        "mnemonic": "ovary 里有 ov-（卵）：卵巢就是存放和释放『卵』的器官。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Ovary' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖学术语，日常健康对话里也直接使用；复数是 ovaries，形容词是 ovarian。"
-        },
+        "translation": "卵巢",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 /ˈəʊvəri/ 用的是英式双元音 /əʊ/，美式读 /oʊ/，本卡已按美式重标。",
+          "explanation": "Yes — 'ovary' is the standard anatomical and everyday word in American and British English.",
           "evidence": [
-            "美式发音 O-vuh-ree，第一个音节是 /oʊ/",
-            "妇科短语 ovarian cyst / ovarian cancer"
+            "American patient materials say 'ovaries', 'ovarian cancer' and 'polycystic ovary syndrome (PCOS)'.",
+            "Botany uses the same word for the part of a flower that holds the seeds.",
+            "The adjective is 'ovarian', not 'ovary' or 'ovaryal'."
           ]
         },
+        "terms": [
+          {
+            "term": "ovary",
+            "chinese": "卵巢",
+            "ipa": "/ˈoʊvəri/",
+            "originalMeaning": "Either of the two small oval glands on each side of the uterus that store and release eggs and produce the hormones estrogen and progesterone.",
+            "synonyms": [
+              "female gonad",
+              "ovarian gland"
+            ],
+            "antonyms": [
+              "testis"
+            ],
+            "examples": [
+              "Each month one ovary usually releases a single mature egg.",
+              "She had one ovary removed but can still get pregnant."
+            ],
+            "historicalEvolution": "From Modern Latin 'ovarium', from Latin 'ovum', 'egg'. It appears in English in the 1600s, first in anatomy and soon in botany."
+          },
+          {
+            "term": "polycystic ovary syndrome",
+            "chinese": "多囊卵巢综合征",
+            "ipa": "/ˌpɑliˈsɪstɪk ˈoʊvəri ˌsɪndroʊm/",
+            "originalMeaning": "A common hormonal disorder, abbreviated PCOS, marked by irregular periods, high androgen levels and often many small follicles on the ovaries; a leading cause of infertility.",
+            "synonyms": [
+              "PCOS"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She was diagnosed with polycystic ovary syndrome after years of irregular periods.",
+              "Polycystic ovary syndrome often runs in families."
+            ],
+            "historicalEvolution": "Described by the American gynecologists Stein and Leventhal in 1935, and long called Stein-Leventhal syndrome; 'polycystic ovary syndrome' became the standard name later in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ və ri",
-          "fastIpa": "ˈoʊvəri",
-          "notes": "重音在第一音节；美式首音节 /oʊ/ 圆唇滑音，别按英式读成 /əʊ/。"
+          "slowIpa": "/ˈoʊ.və.ri/",
+          "fastIpa": "/ˈoʊvɚi/",
+          "carefulSpeakerGuide": "OH-vuh-ree: three syllables, stress on OH. Start with the gliding vowel oʊ; then a real v (top teeth on lower lip), not w; then a weak 'vuh' and a light 'ree'. The plural is 'ovaries'.",
+          "fastSpeechFeatures": [
+            "The middle schwa often merges with r, so it sounds like 'OHV-ree' or 'OH-vɚ-ee'.",
+            "The plural ends in voiced z: 'OH-vuh-reez'."
+          ],
+          "intonationAndChunking": "OVary ↘. 'poly-CYStic OVary SYNdrome ↘', 'the left OVary ↘'.",
+          "keyDifference": "Use a true v and stress the first syllable: 'OH-vuh-ree', not 'o-WA-ry'."
         },
-        "usageNotes": "⚠️ 海报标音为英式 /əʊ/，已按美式 /oʊ/ 重标。左右各一个卵巢，每月通常一侧排卵；ovarian 是它的形容词形，报告里更常见。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ovary",
+              "explanation": "Countable; plural 'ovaries' (y changes to ies). Usually with 'the' or a possessive: 'the left ovary', 'her ovaries'. Adjective: 'ovarian' ('ovarian cancer', 'ovarian reserve'). Related verb: 'ovulate'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a doctor's hand pointing to the ovary on a detailed anatomical model of the female reproductive system on a clinic desk, a patient blurred in the background, soft natural office light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈoʊvɚi/"
       }
     },
     {
       "id": "04",
       "word": "fibroid",
       "chinese": "子宫肌瘤",
-      "ipa": "ˈfaɪbrɔɪd",
+      "ipa": "/ˈfaɪbɹɔɪd/",
       "image": "vocab/gynecology/04.webp",
       "analysis": {
-        "sense": "A benign (non-cancerous) growth of muscle tissue in or on the wall of the uterus, very common in women of childbearing age.",
-        "definition": "A non-cancerous tumor made of fibrous and muscle tissue that grows in the uterus; often causes heavy periods or pelvic pressure, but many cause no symptoms.",
-        "examples": [
-          "Her heavy periods were caused by a fibroid.",
-          "Many women have fibroids and never know it."
-        ],
-        "forms": [
-          "fibroids"
-        ],
-        "wordFamily": [
-          {
-            "word": "fibrous",
-            "pos": "adjective",
-            "chinese": "纤维的"
-          },
-          {
-            "word": "uterus",
-            "pos": "noun",
-            "chinese": "子宫"
-          }
-        ],
-        "synonyms": [
-          "uterine fibroid",
-          "leiomyoma (technical)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fiber (root link)"
-        ],
-        "history": "由拉丁语 fibra（纤维）加希腊语后缀 -oid（像……的）构成，字面是『像纤维一样（的组织）』；它的医学正式名 leiomyoma 也指同一类子宫平滑肌瘤。",
-        "mnemonic": "fibroid 里有 fibr-（纤维）：一团纤维和肌肉长成的良性团块，就是肌瘤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Fibroid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "妇科常用术语；美国患者和医生日常都直接说 fibroids，正式病历里也可能写 leiomyoma。"
-        },
+        "translation": "子宫肌瘤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音与美式一致，仅为简化标音，本卡按标准美式 IPA 收录。",
+          "explanation": "Yes — 'fibroid' is the everyday and clinical word in American English for a benign uterine growth; doctors also say 'uterine fibroid' or, formally, 'leiomyoma'.",
           "evidence": [
-            "美国医生常说 uterine fibroids（子宫肌瘤）",
-            "患者教育材料里的 fibroid symptoms"
+            "US patient sites and doctors say 'fibroids' or 'uterine fibroids'; 'leiomyoma' appears mainly in pathology reports.",
+            "Common American collocations: 'have fibroids', 'fibroid removal', 'fibroid surgery'.",
+            "In American usage 'fibroid' alone almost always means a uterine fibroid."
           ]
         },
+        "terms": [
+          {
+            "term": "fibroid",
+            "chinese": "子宫肌瘤",
+            "ipa": "/ˈfaɪˌbrɔɪd/",
+            "originalMeaning": "A benign, non-cancerous tumor of smooth muscle and fibrous tissue in or on the wall of the uterus; very common, sometimes causing heavy periods or pelvic pressure, often causing no symptoms.",
+            "synonyms": [
+              "uterine fibroid",
+              "leiomyoma",
+              "myoma"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her heavy periods were caused by a fibroid about the size of a plum.",
+              "Many women have fibroids and never know it."
+            ],
+            "historicalEvolution": "Formed from 'fibro-' (from Latin 'fibra', 'fiber') plus '-oid', 'resembling'. Used in English from the mid-1800s as an adjective, 'fibroid tumor', then as a noun."
+          },
+          {
+            "term": "uterine fibroid",
+            "chinese": "子宫肌瘤",
+            "ipa": "/ˈjutərən ˈfaɪbrɔɪd/",
+            "originalMeaning": "The full form of 'fibroid', naming the organ: a benign smooth-muscle tumor of the uterus.",
+            "synonyms": [
+              "fibroid",
+              "leiomyoma"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Uterine fibroids are more common in women in their thirties and forties.",
+              "The doctor offered a minimally invasive procedure to shrink the uterine fibroid."
+            ],
+            "historicalEvolution": "A standard clinical collocation from the 1900s, using 'uterine', the adjective of 'uterus'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfaɪ brɔɪd",
-          "fastIpa": "ˈfaɪbrɔɪd",
-          "notes": "重音在第一音节；fibr- 读 /faɪbr/，一个滑音带过，别拆成两个音节重读。"
+          "slowIpa": "/ˈfaɪ.ˌbrɔɪd/",
+          "fastIpa": "/ˈfaɪbɹɔɪd/",
+          "carefulSpeakerGuide": "FY-broyd: two syllables, main stress on FY. The first vowel is the long i of 'five'; the second is 'broyd', with the oi of 'boy' and a final d. Use f, not h.",
+          "fastSpeechFeatures": [
+            "The br cluster is said together with no vowel in between.",
+            "The final d is often unreleased before a pause and links to a vowel: 'fibroi-din the uterus'."
+          ],
+          "intonationAndChunking": "FIbroid ↘. 'UTerine FIbroid ↘', 'have FIbroids ↘'.",
+          "keyDifference": "Stress FY and keep the long i: 'FY-broyd', not 'fee-BROYD'."
         },
-        "usageNotes": "fibroid 单用在妇科语境默认指子宫肌瘤（uterine fibroid）；绝大多数是良性，不要一看到 -oid 或『瘤』就联想到癌症，恶性与否要靠病理确认。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fibroid",
+              "explanation": "Countable: 'a fibroid', 'multiple fibroids'; women often 'have fibroids' in the plural. Used before nouns: 'fibroid removal', 'fibroid surgery'. As an adjective it means 'made of fibrous tissue': 'a fibroid tumor'. Surgery to remove them is a 'myomectomy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman in her forties sitting on a couch with a hand pressed to her lower abdomen, looking tired, a heating pad and a glass of water on the coffee table, soft afternoon light in a quiet living room. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfaɪbɹɔɪd/"
       }
     },
     {
       "id": "05",
       "word": "dysmenorrhea",
       "chinese": "痛经",
-      "ipa": "ˌdɪsˌmenəˈriə",
+      "ipa": "/ˌdɪsmɛnəˈɹiə/",
       "image": "vocab/gynecology/05.webp",
       "analysis": {
-        "sense": "Painful menstrual periods — cramping pain in the lower abdomen that comes with menstruation, sometimes severe enough to disrupt daily life.",
-        "definition": "The medical term for painful periods, ranging from mild cramps to pain that interferes with work and school; divided into primary and secondary types.",
-        "examples": [
-          "Her dysmenorrhea kept her home from school every month.",
-          "Severe dysmenorrhea can be a sign of endometriosis."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "menstrual",
-            "pos": "adjective",
-            "chinese": "月经的"
-          },
-          {
-            "word": "menstruation",
-            "pos": "noun",
-            "chinese": "月经"
-          }
-        ],
-        "synonyms": [
-          "period pain",
-          "menstrual cramps"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "amenorrhea"
-        ],
-        "history": "源自希腊语 dys-（困难、异常）加 mēn（月）加 rhein（流），字面是『月月来得痛苦的流』；与 amenorrhea（闭经）同属 -menorrhea 词族，正好是一对：一个痛、一个停。",
-        "mnemonic": "dys- 是『不好』：dysmenorrhea 就是『来得不好的月经』——痛经；对照 amenorrhea（不来）一起记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Dysmenorrhea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式医学术语，病历和文献用它；美国人日常只说 period cramps 或 bad cramps，就诊时说清疼痛程度比用术语更重要。"
-        },
+        "translation": "痛经",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用医学词（英式多拼 dysmenorrhoea）；美式拼写去掉 o，读法以 /ˌdɪsˌmenəˈriə/ 为准，海报标音为简化标音，本卡已规范重标。",
+          "status": "american",
+          "explanation": "Yes — 'dysmenorrhea' is the American medical spelling (British 'dysmenorrhoea'), but it is a clinical word; in ordinary American speech people say 'period cramps' or 'menstrual cramps'.",
           "evidence": [
-            "美式拼写 dysmenorrhea（英式 dysmenorrhoea）",
-            "临床短语 primary dysmenorrhea（原发性痛经）"
+            "American medical guidelines use 'dysmenorrhea', with 'primary' and 'secondary' types.",
+            "Everyday Americans say 'I have bad cramps' or 'period pain'; few would say 'dysmenorrhea' to a friend.",
+            "Ad copy for pain relievers in the US says 'menstrual cramps', not the medical term."
           ]
         },
+        "terms": [
+          {
+            "term": "dysmenorrhea",
+            "chinese": "痛经",
+            "ipa": "/ˌdɪsˌmɛnəˈriə/",
+            "originalMeaning": "The medical term for painful menstruation: cramping pain in the lower abdomen before or during a period, ranging from mild to disabling. Clinical register.",
+            "synonyms": [
+              "period pain",
+              "menstrual cramps",
+              "painful periods"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Primary dysmenorrhea usually improves with ibuprofen and a heating pad.",
+              "Severe dysmenorrhea that gets worse over time can be a sign of endometriosis."
+            ],
+            "historicalEvolution": "Modern Latin, from Greek 'dys-', 'bad, difficult', 'mēn', 'month', and 'rhoia', 'flow'. Recorded in English medical writing from the early 1800s."
+          },
+          {
+            "term": "menstrual cramps",
+            "chinese": "痛经；经期腹痛",
+            "ipa": "/ˈmɛnstruəl ˈkræmps/",
+            "originalMeaning": "Throbbing or cramping pain in the lower belly caused by uterine contractions during a period; the everyday American name for dysmenorrhea, often shortened to 'cramps'.",
+            "synonyms": [
+              "period cramps",
+              "cramps",
+              "period pain"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm staying home today; my menstrual cramps are really bad.",
+              "The commercial claims the pill relieves menstrual cramps in thirty minutes."
+            ],
+            "historicalEvolution": "'Cramp' comes from Old French 'crampe', of Germanic origin, meaning a painful muscle contraction; the phrase 'menstrual cramps' has been common in American English since the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɪs ˌme nə ˈri ə",
-          "fastIpa": "ˌdɪsˌmenəˈriə",
-          "notes": "主重音在 -rhe- 一节；词虽长，按 dys-men-o-RHE-a 五段读就不乱。"
+          "slowIpa": "/ˌdɪs.ˌmɛn.ə.ˈri.ə/",
+          "fastIpa": "/ˌdɪsmɛnəˈɹiə/",
+          "carefulSpeakerGuide": "dis-men-uh-REE-uh: five syllables, main stress on REE. The 'rrh' is just r and the h is silent; the ending '-rhea' is 'REE-uh', as in 'diarrhea'.",
+          "fastSpeechFeatures": [
+            "The unstressed o before rh reduces to schwa: 'men-ə-REE-ə'.",
+            "The final 'ea' is two vowels, ee then schwa, linked by a slight y-glide."
+          ],
+          "intonationAndChunking": "dysmenorRHEa ↘. 'PRIMary dysmenorRHEa ↘'. In ordinary talk: 'I have BAD CRAMPS ↘'.",
+          "keyDifference": "Put the main stress on the fourth syllable, REE, and ignore the silent h."
         },
-        "usageNotes": "日常口头说 period cramps 就够；但疼痛逐月加重、止痛药压不住时要就诊排查继发性原因（如子宫内膜异位症），别把 dysmenorrhea 都当『正常痛经』忍过去。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dysmenorrhea",
+              "explanation": "Uncountable medical noun: 'suffer from dysmenorrhea', 'severe dysmenorrhea', 'primary dysmenorrhea'; no plural. Adjective: 'dysmenorrheic' (rare). The same '-rrhea' ending, meaning 'flow', appears in 'diarrhea' and 'amenorrhea'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman curled up on a bed holding a hot water bottle against her lower abdomen, eyes closed in discomfort, a box of pain reliever and a mug of tea on the nightstand, soft warm lamplight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌdɪsmɛnəˈɹiə/"
       }
     },
     {
       "id": "06",
       "word": "amenorrhea",
       "chinese": "闭经",
-      "ipa": "eɪˌmenəˈriə",
+      "ipa": "/eɪˌmɛnəˈɹiə/",
       "image": "vocab/gynecology/06.webp",
       "analysis": {
-        "sense": "The absence of menstrual periods — when a woman who should be having periods stops having them, or never starts by the expected age.",
-        "definition": "Missing menstrual periods: primary amenorrhea means periods never started; secondary amenorrhea means they stopped for several months in someone who used to have them.",
-        "examples": [
-          "Stress and weight loss can cause amenorrhea.",
-          "She was evaluated for secondary amenorrhea."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "menstrual",
-            "pos": "adjective",
-            "chinese": "月经的"
-          },
-          {
-            "word": "menopause",
-            "pos": "noun",
-            "chinese": "绝经；更年期"
-          }
-        ],
-        "synonyms": [
-          "missed periods",
-          "absent periods"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "dysmenorrhea"
-        ],
-        "history": "源自希腊语 a-（无、没有）加 mēn（月）加 rhein（流），字面是『月经没有流出来』；a- 否定前缀与 dysmenorrhea 的 dys- 相对，一个是『停』，一个是『痛』。",
-        "mnemonic": "a- 是『没有』：amenorrhea 就是『月经没有来』——闭经；和 dysmenorrhea 成对记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Amenorrhea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式医学术语；日常美国人会说 My period stopped 或 I missed my period，就诊时医生才会用 amenorrhea 写病历。"
-        },
+        "translation": "闭经",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用医学词（英式多拼 amenorrhoea）；美式拼写无 o，海报标音为简化标音，本卡按标准美式重标。",
+          "status": "american",
+          "explanation": "Yes — 'amenorrhea' is the American medical spelling (British 'amenorrhoea'), used by doctors; in everyday speech Americans say 'missing periods' or 'not getting my period'.",
           "evidence": [
-            "美式拼写 amenorrhea（英式 amenorrhoea）",
-            "临床短语 secondary amenorrhea（继发性闭经）"
+            "US clinical writing distinguishes 'primary' and 'secondary amenorrhea'.",
+            "Sports medicine discusses amenorrhea in female athletes with low energy intake.",
+            "A patient would more naturally say 'I haven't had a period in four months.'"
           ]
         },
+        "terms": [
+          {
+            "term": "amenorrhea",
+            "chinese": "闭经",
+            "ipa": "/eɪˌmɛnəˈriə/",
+            "originalMeaning": "The medical term for the absence of menstrual periods: periods never starting by the expected age, or stopping for three months or more in someone who had them. Clinical register.",
+            "synonyms": [
+              "absence of menstruation",
+              "missed periods"
+            ],
+            "antonyms": [
+              "menstruation"
+            ],
+            "examples": [
+              "Her amenorrhea was caused by overtraining and not eating enough.",
+              "Pregnancy is the most common cause of secondary amenorrhea."
+            ],
+            "historicalEvolution": "Modern Latin, from Greek 'a-', 'not', 'mēn', 'month', and 'rhoia', 'flow'. Recorded in English medicine from the early 1800s."
+          },
+          {
+            "term": "miss a period",
+            "chinese": "月经没来；停经",
+            "ipa": "/ˈmɪs ə ˈpɪriəd/",
+            "originalMeaning": "To not have a menstrual period when one is expected; the everyday American phrase, often hinting at a possible pregnancy.",
+            "synonyms": [
+              "skip a period",
+              "be late"
+            ],
+            "antonyms": [
+              "get one's period"
+            ],
+            "examples": [
+              "If you miss a period, take a pregnancy test before you worry.",
+              "Stress can make you miss a period now and then."
+            ],
+            "historicalEvolution": "Built on 'period' in its sense 'menstruation', recorded from the 1800s; 'miss' in the sense of failing to have something expected is old, and the phrase is standard in 20th-century American usage."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "eɪ ˌme nə ˈri ə",
-          "fastIpa": "eɪˌmenəˈriə",
-          "notes": "开头 a- 读 /eɪ/，主重音在 -rhe-；别把开头弱读成含糊的『呃』。"
+          "slowIpa": "/eɪ.ˌmɛn.ə.ˈri.ə/",
+          "fastIpa": "/eɪˌmɛnəˈɹiə/",
+          "carefulSpeakerGuide": "ay-men-uh-REE-uh: five syllables, main stress on REE, a lighter beat on MEN. The first a is 'ay', as in 'day'. The h in 'rrh' is silent; the ending sounds like 'diarrhea'.",
+          "fastSpeechFeatures": [
+            "The o before rh reduces to schwa: 'ay-men-ə-REE-ə'.",
+            "The initial 'ay' may weaken to a schwa in rapid speech: 'ə-men-ə-REE-ə'."
+          ],
+          "intonationAndChunking": "amenorRHEa ↘. 'SECondary amenorRHEa ↘'. Everyday: 'I MISSED my PERiod ↘'.",
+          "keyDifference": "Main stress on REE, not on the first syllable, and no h sound."
         },
-        "usageNotes": "闭经 ≠ 绝经：amenorrhea 可发生在育龄期（怀孕、压力、体重骤变、激素问题等），menopause（绝经）是年龄相关的永久停止；育龄期停经先验孕是最实际的第一步。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "amenorrhea",
+              "explanation": "Uncountable: 'have amenorrhea', 'primary amenorrhea', 'cause amenorrhea'; no plural. The prefix 'a-' means 'without', as in 'atypical'. Contrast 'dysmenorrhea' (painful periods) and 'menorrhagia' (heavy periods)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young female athlete in running clothes sitting across from a sports-medicine doctor in a clinic office, the doctor holding a tablet and explaining, both serious and calm, bright natural daylight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/eɪˌmɛnəˈɹiə/"
       }
     },
     {
       "id": "07",
       "word": "progesterone",
       "chinese": "孕激素",
-      "ipa": "proʊˈdʒestəˌroʊn",
+      "ipa": "/pɹəˈdʒɛstəɹoʊn/",
       "image": "vocab/gynecology/07.webp",
       "analysis": {
-        "sense": "A female hormone made mainly by the ovaries after ovulation that prepares the uterus for pregnancy and helps maintain it.",
-        "definition": "The hormone that thickens the uterine lining after ovulation and supports early pregnancy; low or mistimed levels can affect fertility and cycles.",
-        "examples": [
-          "Progesterone rises after ovulation.",
-          "The doctor checked her progesterone level on day 21."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "progestin",
-            "pos": "noun",
-            "chinese": "孕激素类药物；黄体酮类制剂"
-          },
-          {
-            "word": "estrogen",
-            "pos": "noun",
-            "chinese": "雌激素"
-          }
-        ],
-        "synonyms": [
-          "progestogen (class term)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "estrogen"
-        ],
-        "history": "20 世纪命名：pro-（支持）加 gestation（妊娠）加 sterone（甾体激素词尾），字面是『支持妊娠的甾体激素』；它最核心的生理任务正是为受精卵着床做准备。",
-        "mnemonic": "progesterone = pro（支持）+ gestation（怀孕）：名字本身就写着它的工作——保胎的激素。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Progesterone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与生育健康术语；备孕人群口语里也高频，常与 estrogen 成对出现。"
-        },
+        "translation": "孕激素；黄体酮",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音尾部的 /əʊn/ 是英式读法，美式读 /ˌroʊn/，且词首读 proʊ-，本卡已按美式重标。",
+          "explanation": "Yes — 'progesterone' is the standard scientific and everyday word in American and British English.",
           "evidence": [
-            "美式发音 pro-JES-tuh-rohn",
-            "生育检查里的 progesterone level"
+            "American fertility clinics talk about 'progesterone levels', 'progesterone supplements' and 'progesterone shots'.",
+            "Hormonal birth control uses synthetic versions called 'progestins'.",
+            "Patients commonly say 'my progesterone is low'."
           ]
         },
+        "terms": [
+          {
+            "term": "progesterone",
+            "chinese": "孕激素；黄体酮",
+            "ipa": "/proʊˈdʒɛstəˌroʊn/",
+            "originalMeaning": "A steroid hormone made mainly by the ovary after ovulation, and later by the placenta, that thickens the uterine lining for a fertilized egg and helps maintain early pregnancy.",
+            "synonyms": [
+              "progestogen",
+              "luteal hormone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her blood test showed low progesterone a week after ovulation.",
+              "During IVF she had to take progesterone shots every night."
+            ],
+            "historicalEvolution": "Coined in 1935 from 'pro-' (for), 'gestation' (pregnancy), 'sterol' and the chemical suffix '-one', because the hormone supports pregnancy."
+          },
+          {
+            "term": "progesterone levels",
+            "chinese": "孕激素水平；孕酮水平",
+            "ipa": "/proʊˈdʒɛstəroʊn ˌlɛvəlz/",
+            "originalMeaning": "The amount of progesterone measured in the blood, used to confirm ovulation, monitor fertility treatment and check early pregnancy.",
+            "synonyms": [
+              "progesterone count",
+              "serum progesterone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse will call with your progesterone levels tomorrow.",
+              "Progesterone levels rise after ovulation and drop right before a period."
+            ],
+            "historicalEvolution": "A routine clinical collocation; blood tests for progesterone became standard in fertility care in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "proʊ ˈdʒes tə ˌroʊn",
-          "fastIpa": "proʊˈdʒestəˌroʊn",
-          "notes": "重音在第二音节 -ges-；首尾两个 o 美式都读 /oʊ/，别按英式弱读。"
+          "slowIpa": "/proʊ.ˈdʒɛs.tə.ˌroʊn/",
+          "fastIpa": "/pɹəˈdʒɛstəɹoʊn/",
+          "carefulSpeakerGuide": "pro-JES-tuh-rone: four syllables, main stress on JES, secondary on rone. The g is soft, like j. The third syllable is a weak schwa. End with a clear 'rone', as in 'cologne' with r.",
+          "fastSpeechFeatures": [
+            "The first syllable often reduces to 'prə': 'prə-JES-tə-rone'.",
+            "The st cluster stays intact; the following schwa is very short."
+          ],
+          "intonationAndChunking": "proGESterone ↘. 'LOW proGESterone ↘', 'proGESterone LEVels ↘'.",
+          "keyDifference": "Stress the second syllable, JES, with a soft g; 'PRO-ges-TE-rone' with a hard g is the usual error."
         },
-        "usageNotes": "⚠️ 海报标音尾音为英式，已按美式重标。孕激素最常被叫做『黄体酮』（排卵后黄体分泌）；它与 estrogen 是一对搭档：一个负责增生内膜，一个负责让内膜成熟待命。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "progesterone",
+              "explanation": "Uncountable: 'low progesterone', 'take progesterone', 'progesterone levels'; no plural. Related: 'progestin' (synthetic form, countable: 'progestins'), 'progestogen' (umbrella term)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a nurse in a fertility clinic labeling a blood sample tube while a woman sits beside her with a cotton ball taped to her arm, clean white clinic, soft even lighting, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/pɹəˈdʒɛstəɹoʊn/"
       }
     },
     {
       "id": "08",
       "word": "estrogen",
       "chinese": "雌激素",
-      "ipa": "ˈestrədʒən",
+      "ipa": "/ˈɛstɹədʒən/",
       "image": "vocab/gynecology/08.webp",
       "analysis": {
-        "sense": "A group of female sex hormones, made mainly in the ovaries, that control the menstrual cycle, reproduction, and bone and heart health.",
-        "definition": "The primary female hormone family — including estradiol — that drives puberty, regulates periods, and supports pregnancy, bones, and the cardiovascular system.",
-        "examples": [
-          "Estrogen levels drop after menopause.",
-          "The pill contains estrogen and progestin."
-        ],
-        "forms": [
-          "estrogens"
-        ],
-        "wordFamily": [
-          {
-            "word": "estradiol",
-            "pos": "noun",
-            "chinese": "雌二醇"
-          },
-          {
-            "word": "estrogenic",
-            "pos": "adjective",
-            "chinese": "雌激素的；具雌激素活性的"
-          }
-        ],
-        "synonyms": [
-          "female hormone (informal)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "progesterone"
-        ],
-        "history": "源自希腊语 oistros（狂热、发情）加 -gen（产生者），原指让雌性动物进入发情期的物质；美式拼写 estrogen 去掉了英式 oestrogen 的 o，是美国医学出版的标准拼法。",
-        "mnemonic": "estrogen 是美式拼法（无 o）：记住美国医学写作一律 estrogen，不写 oestrogen。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Estrogen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，也是健康新闻里的日常词；美国人谈更年期、避孕药时直接说 estrogen。"
-        },
+        "translation": "雌激素",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式拼写 estrogen；英式拼 oestrogen。海报用的正是美式拼写，但标音把首音节误标为 /iː/，美式实际读 /ˈe/，本卡已订正。",
+          "explanation": "Yes — 'estrogen' is the American spelling; British English writes 'oestrogen'. It is used both clinically and in everyday talk.",
           "evidence": [
-            "美式拼写 estrogen 对比英式 oestrogen",
-            "美国健康报道里的 estrogen levels / low estrogen"
+            "US health writing uses 'estrogen', 'estradiol' and 'low estrogen'.",
+            "Americans speak of 'estrogen levels' and 'estrogen therapy' in menopause discussions.",
+            "British texts spell it 'oestrogen', which looks unfamiliar to Americans."
           ]
         },
+        "terms": [
+          {
+            "term": "estrogen",
+            "chinese": "雌激素",
+            "ipa": "/ˈɛstrədʒən/",
+            "originalMeaning": "Any of a group of steroid hormones, chiefly estradiol, made mainly by the ovaries, that drive female puberty, regulate the menstrual cycle and support bones, the heart and pregnancy.",
+            "synonyms": [
+              "estradiol",
+              "female sex hormone"
+            ],
+            "antonyms": [
+              "testosterone"
+            ],
+            "examples": [
+              "Estrogen levels drop sharply during menopause, which can cause hot flashes.",
+              "Some birth control pills combine estrogen and a progestin."
+            ],
+            "historicalEvolution": "Coined in the 1920s from 'estrus', the fertile period of female mammals (from Greek 'oistros', 'gadfly, frenzy'), plus '-gen', 'producer'. American English dropped the o of British 'oestrogen'."
+          },
+          {
+            "term": "hormone replacement therapy",
+            "chinese": "激素替代疗法",
+            "ipa": "/ˈhɔrmoʊn rɪˈpleɪsmənt ˌθɛrəpi/",
+            "originalMeaning": "Treatment with estrogen, often with progesterone, to relieve menopause symptoms such as hot flashes and bone loss; abbreviated HRT, and now often called 'menopausal hormone therapy'.",
+            "synonyms": [
+              "HRT",
+              "menopausal hormone therapy",
+              "estrogen therapy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Her doctor suggested hormone replacement therapy for her severe hot flashes.",
+              "Views on hormone replacement therapy have changed a lot since the early 2000s."
+            ],
+            "historicalEvolution": "Estrogen treatment for menopause spread in the US from the 1960s; the phrase 'hormone replacement therapy' and the initials HRT became common in the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈes trə dʒən",
-          "fastIpa": "ˈestrədʒən",
-          "notes": "重音在第一音节，首音节读 /es/ 短音，不是海报标的 /iːs/；-gen 读 /dʒən/。"
+          "slowIpa": "/ˈɛs.trə.dʒən/",
+          "fastIpa": "/ˈɛstɹədʒən/",
+          "carefulSpeakerGuide": "ES-truh-jen: three syllables, stress on ES. The first vowel is short ɛ as in 'bed'; the str cluster is said together; the last two syllables are weak, with a soft g like j.",
+          "fastSpeechFeatures": [
+            "The tr in 'str' often sounds like 'chr': 'ES-chrə-jən'.",
+            "Both unstressed vowels reduce to schwa."
+          ],
+          "intonationAndChunking": "ESTrogen ↘. 'LOW ESTrogen ↘', 'ESTrogen LEVels ↘', 'ESTrogen and proGESterone ↘'.",
+          "keyDifference": "Stress the first syllable and keep str as one cluster: 'ES-truh-jen', not 'e-si-TRO-gen'."
         },
-        "usageNotes": "⚠️ 海报标音 [ˈi:strədʒən] 首音节错误，已订正为 ˈestrədʒən。estrogen 不是单一物质而是一组激素（最主要的是 estradiol 雌二醇）；与 progesterone 成对记。"
+        "grammar": {
+          "structure": "Uncountable noun (countable for types)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "estrogen",
+              "explanation": "Usually uncountable: 'low estrogen', 'estrogen levels', 'too much estrogen'. Countable when meaning types: 'the three main estrogens'. Adjective: 'estrogenic'. Collocations: 'estrogen-dominant', 'estrogen receptor', 'estrogen-free birth control'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman in her early fifties in a doctor's office, fanning herself during a hot flash while her female doctor listens and takes notes, warm natural light through blinds. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈɛstɹədʒən/"
       }
     },
     {
       "id": "09",
       "word": "hormone",
       "chinese": "激素",
-      "ipa": "ˈhɔrˌmoʊn",
+      "ipa": "/ˈhɔɹmoʊn/",
       "image": "vocab/gynecology/09.webp",
       "analysis": {
-        "sense": "A chemical messenger made by glands, carried by the blood to organs and tissues, telling them how to work — insulin and thyroid hormone are examples.",
-        "definition": "A regulatory substance produced in the body and transported in tissue fluids such as blood to stimulate specific cells or tissues into action, controlling growth, metabolism, mood, and reproduction.",
-        "examples": [
-          "Insulin is the hormone that controls blood sugar.",
-          "Stress hormones like cortisol can affect your sleep."
-        ],
-        "forms": [
-          "hormones"
-        ],
-        "wordFamily": [
-          {
-            "word": "hormonal",
-            "pos": "adjective",
-            "chinese": "激素的；荷尔蒙的"
-          }
-        ],
-        "synonyms": [
-          "chemical messenger"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pheromone"
-        ],
-        "history": "源自希腊语 hormon（激发、推动），由 horman（启动）构成，1905 年由生理学家斯塔林正式提出；本义是『唤醒行动的信使』，中文译作激素（激发之素）恰好对应。",
-        "mnemonic": "hormone 的希腊本义是『唤醒』：激素就是在血液里跑来跑去、把器官一个个唤醒干活的信使。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Hormone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；日常也借指情绪波动（hormones 指青春期/经期情绪），医学语境则为内分泌信使总称。"
-        },
+        "translation": "激素；荷尔蒙",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读法 hor- 带 r 音 /hɔr/，英式无 r 音，本卡按美式收录。",
+          "explanation": "Yes — 'hormone' is the standard word in American and British English, used in medicine and in casual speech.",
           "evidence": [
-            "美国日常说法 stress hormone（压力激素，指皮质醇）",
-            "医学说法 hormone levels（激素水平）"
+            "Americans casually blame moods on 'hormones': 'It's just my hormones', 'hormonal teenagers'.",
+            "Clinical American usage: 'thyroid hormone', 'growth hormone', 'hormone levels'.",
+            "US food labels say 'no added hormones' for meat and dairy."
           ]
         },
+        "terms": [
+          {
+            "term": "hormone",
+            "chinese": "激素；荷尔蒙",
+            "ipa": "/ˈhɔrˌmoʊn/",
+            "originalMeaning": "A chemical messenger made by a gland and carried in the blood to other organs, where it controls processes such as growth, metabolism, mood and reproduction.",
+            "synonyms": [
+              "chemical messenger",
+              "endocrine signal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Insulin is a hormone that helps your body use sugar.",
+              "Pregnancy hormones can make you feel emotional and exhausted."
+            ],
+            "historicalEvolution": "Coined in 1905 by the British physiologist Ernest Starling from Greek 'hormōn', 'setting in motion', from 'horman', 'to urge on'."
+          },
+          {
+            "term": "hormonal",
+            "chinese": "激素的；情绪波动大的",
+            "ipa": "/hɔrˈmoʊnəl/",
+            "originalMeaning": "Relating to hormones; informally, moody or emotional because of hormone changes, as around a period or in puberty. The informal sense can sound dismissive.",
+            "synonyms": [
+              "endocrine",
+              "moody",
+              "emotional"
+            ],
+            "antonyms": [
+              "even-tempered"
+            ],
+            "examples": [
+              "Her acne is hormonal, so the dermatologist suggested a different treatment.",
+              "Sorry I snapped at you; I'm just really hormonal this week."
+            ],
+            "historicalEvolution": "Formed from 'hormone' plus '-al' in the early 1900s; the informal sense 'moody' spread in American speech in the late 20th century."
+          },
+          {
+            "term": "hormone imbalance",
+            "chinese": "激素失调；内分泌失调",
+            "ipa": "/ˈhɔrmoʊn ɪmˈbæləns/",
+            "originalMeaning": "A condition in which the body has too much or too little of a hormone; used precisely by doctors and loosely in wellness marketing.",
+            "synonyms": [
+              "hormonal imbalance",
+              "endocrine disorder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Irregular periods can be a sign of a hormone imbalance.",
+              "Be skeptical of supplements that promise to fix a hormone imbalance."
+            ],
+            "historicalEvolution": "A 20th-century medical phrase that became a popular American wellness term in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhɔr ˌmoʊn",
-          "fastIpa": "ˈhɔrˌmoʊn",
-          "notes": "重音在第一音节；hor 带 r 音 /hɔr/，mone 读 /moʊn/ 与 moan 近同音。"
+          "slowIpa": "/ˈhɔr.ˌmoʊn/",
+          "fastIpa": "/ˈhɔɹmoʊn/",
+          "carefulSpeakerGuide": "HOR-mone: two syllables, main stress on HOR, secondary on mone. Start with h and the r-colored 'or' of 'more'; 'mone' rhymes with 'phone'. In 'hormonal' the stress moves: hor-MO-nal.",
+          "fastSpeechFeatures": [
+            "The r of 'hor' runs straight into m.",
+            "In 'hormonal', the first vowel reduces: hər-MO-nəl."
+          ],
+          "intonationAndChunking": "HORmone ↘. 'HORmone LEVels ↘', 'GROWTH hormone ↘', 'it's just my HORmones ↘'.",
+          "keyDifference": "Keep the r in HOR and the glide in 'mone': 'HOR-mone', not 'HO-mo' or 'her-MONG'."
         },
-        "usageNotes": "⚠️ 海报 IPA 为自创简标（把 /ɔr/ 写成 a: 一类），本卡已按美式重标。本主题的 insulin（胰岛素）就是 hormone 的一种；台湾与日常口语也常音译作『荷尔蒙』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hormone",
+              "explanation": "Countable: 'a hormone', 'stress hormones'. Often plural for the body's hormones in general: 'my hormones are all over the place'. Before nouns: 'hormone levels', 'hormone therapy'. Adjective 'hormonal' shifts the stress to the second syllable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a teenage girl sitting on her bed looking moody with headphones around her neck while her mother leans in the doorway with a sympathetic smile, soft late-afternoon light in a lived-in bedroom. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈhɔɹmoʊn/"
       }
     },
     {
       "id": "10",
       "word": "uterus",
       "chinese": "子宫",
-      "ipa": "ˈjutərəs",
+      "ipa": "/ˈjuɾəɹəs/",
       "image": "vocab/gynecology/10.webp",
       "analysis": {
-        "sense": "The hollow, muscular organ in a woman's pelvis where a baby develops during pregnancy; also called the womb in everyday language.",
-        "definition": "The pear-shaped organ whose lining is shed each month during menstruation and which holds and nourishes a fetus during pregnancy.",
-        "examples": [
-          "The ultrasound showed a healthy uterus.",
-          "A fetus grows inside the uterus for about nine months."
-        ],
-        "forms": [
-          "uteri",
-          "uteruses"
-        ],
-        "wordFamily": [
-          {
-            "word": "uterine",
-            "pos": "adjective",
-            "chinese": "子宫的"
-          },
-          {
-            "word": "womb",
-            "pos": "noun",
-            "chinese": "子宫（日常说法）"
-          }
-        ],
-        "synonyms": [
-          "womb"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "uterine"
-        ],
-        "history": "源自拉丁语 uterus（子宫、腹部），是解剖学沿用至今的正式名；它的形容词 uterine 来自同根，日常同义词 womb 则来自古英语，两个词在美国英语里分工明确：报告写 uterus，聊天说 womb。",
-        "mnemonic": "uterus 是报告用词，womb 是聊天用词：同一个器官，两种场合。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Uterus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖学正式术语；日常口语美国人多说 womb，但就诊和检查报告一律 uterus / uterine。"
-        },
+        "translation": "子宫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音接近美式但把中间音节标得过重，本卡按标准美式 ˈjutərəs 收录（中间 t 在美式口语里常弱化近 /t̬/）。",
+          "explanation": "Yes — 'uterus' is the standard medical and neutral everyday word in American English; 'womb' is the older, more literary or emotional word.",
           "evidence": [
-            "检查报告里的 uterus / uterine fibroid",
-            "日常说法 in the womb（在子宫里）"
+            "American doctors and patient sites say 'uterus'; 'womb' sounds poetic, biblical or old-fashioned in a clinic.",
+            "Common US collocations: 'lining of the uterus', 'uterine cancer', 'remove the uterus'.",
+            "'Womb' survives in phrases like 'in the womb' and 'from womb to tomb'."
           ]
         },
+        "terms": [
+          {
+            "term": "uterus",
+            "chinese": "子宫",
+            "ipa": "/ˈjutərəs/",
+            "originalMeaning": "The hollow, pear-shaped muscular organ in the female pelvis where a fertilized egg implants and a fetus grows; its lining is shed during menstruation.",
+            "synonyms": [
+              "womb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The ultrasound showed the baby moving around in her uterus.",
+              "A hysterectomy is surgery to remove the uterus."
+            ],
+            "historicalEvolution": "From Latin 'uterus', 'womb, belly', taken directly into English medical writing in the 1600s. It gradually replaced 'womb' as the clinical term."
+          },
+          {
+            "term": "womb",
+            "chinese": "子宫；母腹",
+            "ipa": "/wum/",
+            "originalMeaning": "The uterus, especially as the place where a baby grows before birth; an older, warmer word used in literary, emotional and religious language.",
+            "synonyms": [
+              "uterus"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Babies can hear their mother's voice while they're still in the womb.",
+              "The twins have been inseparable since the womb."
+            ],
+            "historicalEvolution": "From Old English 'wamb', 'belly, womb', related to German 'Wampe', 'paunch'. The b has been silent since Middle English, as in 'tomb' and 'lamb'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈju tə rəs",
-          "fastIpa": "ˈjutərəs",
-          "notes": "重音在第一音节；u 读长音 /ju/，中间音节轻读带过。"
+          "slowIpa": "/ˈju.tə.rəs/",
+          "fastIpa": "/ˈjuɾəɹəs/",
+          "carefulSpeakerGuide": "YOO-tuh-rus: three syllables, stress on YOO. It starts with a y sound, like 'you'. The second and third syllables are weak schwas. The plural is 'uteri' (YOO-tuh-rye) in medicine or 'uteruses' in general use.",
+          "fastSpeechFeatures": [
+            "The t between vowels becomes a flap, so it sounds like 'YOO-duh-rus'.",
+            "Both unstressed vowels reduce to schwa."
+          ],
+          "intonationAndChunking": "UTerus ↘. 'the LINing of the UTerus ↘', 'in the WOMB ↘'.",
+          "keyDifference": "Start with 'you' and flap the t: 'YOO-duh-rus', not 'oo-TE-rus'."
         },
-        "usageNotes": "记搭配：uterine fibroid（子宫肌瘤）、uterine lining（子宫内膜）；uterus 的复数在医学写作里可见 uteri，日常说 uteruses 也可以。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "uterus",
+              "explanation": "Countable; plural 'uteri' (medical) or 'uteruses'. Usually with 'the' or a possessive: 'the uterus', 'her uterus'. Adjective: 'uterine' ('uterine lining', 'uterine fibroids'). Related: 'intrauterine', as in 'intrauterine device (IUD)'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a pregnant woman lying on an exam table while a sonographer moves an ultrasound probe over her belly, both looking at a monitor with a grainy grayscale fetal image, dim exam room with soft monitor glow. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈjuɾəɹəs/"
       }
     },
     {
       "id": "11",
       "word": "cervix",
       "chinese": "宫颈",
-      "ipa": "ˈsɝvɪks",
+      "ipa": "/ˈsɝvɪks/",
       "image": "vocab/gynecology/11.webp",
       "analysis": {
-        "sense": "The narrow lower part of the uterus that opens into the vagina; it is the part screened by a Pap smear.",
-        "definition": "The neck-like passage at the bottom of the uterus connecting it to the vagina, which dilates during childbirth and is checked for cancer with a Pap test.",
-        "examples": [
-          "The Pap smear takes cells from the cervix.",
-          "The cervix dilates to ten centimeters during labor."
-        ],
-        "forms": [
-          "cervixes",
-          "cervices"
-        ],
-        "wordFamily": [
-          {
-            "word": "cervical",
-            "pos": "adjective",
-            "chinese": "宫颈的；颈部的"
-          },
-          {
-            "word": "cervical cancer",
-            "pos": "noun",
-            "chinese": "宫颈癌"
-          }
-        ],
-        "synonyms": [
-          "neck of the uterus"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "cervical"
-        ],
-        "history": "源自拉丁语 cervix（脖子），因为宫颈是子宫细长的『颈部』；同一个词根也用在颈椎（cervical spine）上，所以 cervical 既可指宫颈也可指脖子，靠语境区分。",
-        "mnemonic": "cervix 在拉丁语里就是『脖子』：宫颈就是子宫的脖子，细而关键。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Cervix' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，宫颈癌筛查语境里是核心词；美国女性对 Pap smear 查 cervix 这一语境非常熟悉。"
-        },
+        "translation": "宫颈；子宫颈",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 [ˈsɑ:vɪks] 把首元音标错，美式读 /ˈsɝvɪks/ 带儿化音，本卡已订正。",
+          "explanation": "Yes — 'cervix' is the standard medical and everyday word in American English; there is no common informal alternative.",
           "evidence": [
-            "美国筛查术语 Pap smear / cervical cancer screening",
-            "美式发音 SER-viks，带 r 音"
+            "American screening language: 'Pap smear', 'cervical cancer', 'HPV and the cervix'.",
+            "In childbirth Americans say the cervix is '4 centimeters dilated'.",
+            "The adjective 'cervical' also means 'of the neck' ('cervical spine'), so context decides the meaning."
           ]
         },
+        "terms": [
+          {
+            "term": "cervix",
+            "chinese": "宫颈；子宫颈",
+            "ipa": "/ˈsɝvɪks/",
+            "originalMeaning": "The narrow, neck-like lower end of the uterus that opens into the vagina; it is screened for cancer with a Pap test and widens (dilates) during labor.",
+            "synonyms": [
+              "neck of the uterus",
+              "cervix uteri"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor checked her cervix and said she was five centimeters dilated.",
+              "A Pap test collects a few cells from the cervix to look for early changes."
+            ],
+            "historicalEvolution": "From Latin 'cervix', 'neck'. English used it for the neck in the 1700s, and medicine narrowed it to the neck of the uterus."
+          },
+          {
+            "term": "Pap smear",
+            "chinese": "宫颈涂片检查；巴氏涂片",
+            "ipa": "/ˈpæp ˌsmɪr/",
+            "originalMeaning": "A screening test in which cells are gently scraped from the cervix and examined for precancerous or cancerous changes; also called a 'Pap test'.",
+            "synonyms": [
+              "Pap test",
+              "cervical screening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm due for my Pap smear at my next checkup.",
+              "Her Pap smear came back abnormal, so she needs a follow-up test."
+            ],
+            "historicalEvolution": "Named after the Greek-American doctor George Papanicolaou, who developed the test in the 1920s to 1940s; 'Pap' is a clipping of his surname."
+          },
+          {
+            "term": "cervical cancer",
+            "chinese": "宫颈癌",
+            "ipa": "/ˈsɝvɪkəl ˈkænsɚ/",
+            "originalMeaning": "Cancer that begins in the cells of the cervix, nearly always caused by long-lasting infection with certain types of HPV; largely preventable with vaccination and screening.",
+            "synonyms": [
+              "cancer of the cervix"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The HPV vaccine has sharply reduced cervical cancer rates in young women.",
+              "Regular screening catches cervical cancer early, when it's very treatable."
+            ],
+            "historicalEvolution": "A standard medical collocation; 'cervical' is the adjective of 'cervix', from Latin 'cervicalis'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɝ vɪks",
-          "fastIpa": "ˈsɝvɪks",
-          "notes": "重音在第一音节，首音节儿化读 /sɝ/，不是海报标的 /sɑː/。"
+          "slowIpa": "/ˈsɝ.vɪks/",
+          "fastIpa": "/ˈsɝvɪks/",
+          "carefulSpeakerGuide": "SER-vix: two syllables, stress on SER. The first syllable is the r-colored vowel ɝ of 'her'; then a real v, not w; end with the ks of 'six'. The plural is 'cervixes' or, in medicine, 'cervices'.",
+          "fastSpeechFeatures": [
+            "The r-colored vowel moves directly into v.",
+            "The final x is ks; before a vowel it links: 'cervi-ksis dilated'."
+          ],
+          "intonationAndChunking": "CERvix ↘. 'CERvical CANcer ↘', 'PAP smear ↘', 'the cervix is DIlated ↘'.",
+          "keyDifference": "Use the vowel of 'her' with a full r, and a real v: 'SER-vix', not 'SA-wix'."
         },
-        "usageNotes": "⚠️ 海报标音首元音错误，已订正。cervical 是双面词：cervical cancer 是宫颈癌，cervical spine 是颈椎——看到 cervical 先看它修饰什么。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cervix",
+              "explanation": "Countable, usually with 'the' or a possessive: 'the cervix', 'her cervix'. Plural 'cervixes' or 'cervices'. Adjective: 'cervical' ('cervical cancer', 'cervical mucus'), which can also mean 'of the neck'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman in a hospital gown sitting on an exam table chatting with a female nurse who is preparing a screening kit on a tray, bright, reassuring clinic room with soft daylight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈsɝvɪks/"
       }
     },
     {
       "id": "12",
       "word": "vagina",
       "chinese": "阴道",
-      "ipa": "vəˈdʒaɪnə",
+      "ipa": "/vəˈdʒaɪnə/",
       "image": "vocab/gynecology/12.webp",
       "analysis": {
-        "sense": "The muscular canal in a woman's body that leads from the cervix to the outside of the body; the birth canal.",
-        "definition": "The internal passage connecting the uterus to the outside, involved in menstruation, intercourse, and childbirth; in accurate usage it is internal, unlike the vulva.",
-        "examples": [
-          "The baby passes through the vagina during birth.",
-          "The doctor used a speculum to examine the vagina."
-        ],
-        "forms": [
-          "vaginas",
-          "vaginae"
-        ],
-        "wordFamily": [
-          {
-            "word": "vaginal",
-            "pos": "adjective",
-            "chinese": "阴道的"
-          },
-          {
-            "word": "vulva",
-            "pos": "noun",
-            "chinese": "外阴"
-          }
-        ],
-        "synonyms": [
-          "birth canal"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "vulva"
-        ],
-        "history": "源自拉丁语 vagina（剑鞘），是解剖学家借用的比喻词；形容词 vaginal 在妇科报告里出现频率比名词本身还高，如 vaginal ultrasound（阴道超声）。",
-        "mnemonic": "vagina 的形容词 vaginal 更高频：报告里的 vaginal ultrasound 先认下这个词形。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Vagina' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式解剖学术语；日常美国英语里也用它指代，但口语中常被与 vulva（外阴）混用，医学语境要分清。"
-        },
+        "translation": "阴道",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音把首音节标成 /ve/，标准美式首音节弱读 /və/，本卡已订正。",
+          "explanation": "Yes — 'vagina' is the correct anatomical word in American English, used plainly in medicine and sex education; informally many Americans misuse it for the external genitals, which are properly the 'vulva'.",
           "evidence": [
-            "美式发音 vuh-JY-nuh，首音节弱读",
-            "医学短语 vaginal delivery（顺产；经阴道分娩）"
+            "American doctors and health teachers use 'vagina' as a neutral clinical term.",
+            "Precise usage: the vagina is the internal canal, and the external parts are the 'vulva'.",
+            "In casual speech the word can still feel awkward, and people use euphemisms such as 'down there'."
           ]
         },
+        "terms": [
+          {
+            "term": "vagina",
+            "chinese": "阴道",
+            "ipa": "/vəˈdʒaɪnə/",
+            "originalMeaning": "The muscular canal leading from the cervix of the uterus to the outside of the body; menstrual blood leaves through it, and it serves as the birth canal.",
+            "synonyms": [
+              "birth canal",
+              "vaginal canal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor explained that the vagina is self-cleaning and doesn't need douching.",
+              "During delivery the baby moves through the cervix and the vagina."
+            ],
+            "historicalEvolution": "From Latin 'vagina', 'sheath, scabbard', the case for a sword. Anatomists applied it to the female canal in the late 1600s."
+          },
+          {
+            "term": "vaginal delivery",
+            "chinese": "顺产；阴道分娩",
+            "ipa": "/ˈvædʒənəl dɪˈlɪvəri/",
+            "originalMeaning": "Giving birth through the birth canal rather than by cesarean section; the usual American clinical term for 'natural birth'.",
+            "synonyms": [
+              "vaginal birth",
+              "natural birth"
+            ],
+            "antonyms": [
+              "cesarean section",
+              "C-section"
+            ],
+            "examples": [
+              "She had a C-section with her first baby and a vaginal delivery with her second.",
+              "Recovery after a vaginal delivery is usually faster than after surgery."
+            ],
+            "historicalEvolution": "A clinical collocation that became standard in US obstetrics in the 20th century, mainly to contrast with cesarean delivery."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "və ˈdʒaɪ nə",
-          "fastIpa": "vəˈdʒaɪnə",
-          "notes": "重音在第二音节 -gi-，读 /dʒaɪ/；首音节轻轻带 /və/，别读成 /ve/。"
+          "slowIpa": "/və.ˈdʒaɪ.nə/",
+          "fastIpa": "/vəˈdʒaɪnə/",
+          "carefulSpeakerGuide": "vuh-JY-nuh: three syllables, stress on JY. The g is soft (j), and the stressed vowel is the long i of 'eye'. Start with a true v; first and last syllables are weak. Note the shift in the adjective 'vaginal': VAJ-uh-nul.",
+          "fastSpeechFeatures": [
+            "Both unstressed vowels reduce to schwa.",
+            "In 'vaginal' the stress moves to the first syllable and the long i becomes a schwa: VAJ-ə-nəl."
+          ],
+          "intonationAndChunking": "vaGIna ↘. 'VAGinal deLIVery ↘', 'VAGinal disCHARGE ↘'.",
+          "keyDifference": "Soft g and stress on JY: 'vuh-JY-nuh', not 'va-GEE-na'."
         },
-        "usageNotes": "⚠️ 海报标音首音节有误，已订正。准确用法：vagina 是体内通道，vulva 是外部结构；美国人日常常把两者混叫，写病历和看报告时按解剖区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vagina",
+              "explanation": "Countable; plural 'vaginas' (rare medical 'vaginae'). Usually with 'the' or a possessive. Adjective 'vaginal' moves the stress: 'vaginal birth', 'vaginal infection'. Distinguish from 'vulva', the external genitals."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a female health educator in a bright classroom pointing at a three-dimensional anatomical model of the female pelvis while adult students take notes, natural daylight from tall windows. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/vəˈdʒaɪnə/"
       }
     },
     {
       "id": "13",
       "word": "infertility",
       "chinese": "不孕症",
-      "ipa": "ˌɪnfɚˈtɪləti",
+      "ipa": "/ˌɪnfɚˈtɪləɾi/",
       "image": "vocab/gynecology/13.webp",
       "analysis": {
-        "sense": "The condition of being unable to get pregnant after a year of regular, unprotected sex, or being unable to carry a pregnancy to term.",
-        "definition": "A medical condition — affecting either partner — defined by not conceiving after 12 months of trying (6 months if the woman is over 35), and treated by fertility specialists.",
-        "examples": [
-          "They saw a specialist about infertility after two years of trying.",
-          "Infertility can have causes in either partner."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "fertility",
-            "pos": "noun",
-            "chinese": "生育力"
-          },
-          {
-            "word": "infertile",
-            "pos": "adjective",
-            "chinese": "不育的"
-          },
-          {
-            "word": "fertile",
-            "pos": "adjective",
-            "chinese": "能生育的；肥沃的"
-          }
-        ],
-        "synonyms": [
-          "sterility (stronger, permanent)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fertility"
-        ],
-        "history": "由拉丁语 fertilis（多产的、肥沃的）加否定前缀 in- 和名词后缀 -ity 构成，字面是『不能结果』；fertilis 的本义是土地肥沃，fertile 今天仍可形容土壤，与生育义同源。",
-        "mnemonic": "in-（不）+ fertile（能生）：infertility 就是『怀不上』的状态，与 fertile 成对记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Infertility' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学术语，也是生育话题的日常用词；美国生殖医学界（fertility clinic 生育诊所）围绕这个词展开。"
-        },
+        "translation": "不孕；不孕症；不育",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音把第二音节标为长音 /fɜː/，美式读儿化弱音 /fɚ/，本卡已重标。",
+          "explanation": "Yes — 'infertility' is the standard American clinical and everyday term, applied to women, men or couples.",
           "evidence": [
-            "美式发音 in-fer-TIL-uh-tee，第二音节儿化",
-            "临床定义里的一年（35 岁以上为半年）期限"
+            "US clinics advertise 'infertility treatment', and specialists are 'fertility doctors' or 'reproductive endocrinologists'.",
+            "Americans often frame it positively, saying 'fertility clinic' rather than 'infertility clinic'.",
+            "Common phrases: 'struggle with infertility', 'male-factor infertility', 'unexplained infertility'."
           ]
         },
+        "terms": [
+          {
+            "term": "infertility",
+            "chinese": "不孕；不孕症；不育",
+            "ipa": "/ˌɪnfɚˈtɪləti/",
+            "originalMeaning": "The inability to become pregnant after a year of regular unprotected sex, or six months if the woman is over 35; it can have causes in either partner.",
+            "synonyms": [
+              "sterility",
+              "subfertility"
+            ],
+            "antonyms": [
+              "fertility"
+            ],
+            "examples": [
+              "They struggled with infertility for three years before trying IVF.",
+              "About a third of infertility cases involve the male partner."
+            ],
+            "historicalEvolution": "From 'infertile' (Latin 'in-', 'not', plus 'fertilis', 'fruitful') with the noun suffix '-ity'; recorded in English from the 1500s, with the medical sense becoming central in the 20th century."
+          },
+          {
+            "term": "IVF",
+            "chinese": "试管婴儿；体外受精",
+            "ipa": "/ˌaɪˌviˈɛf/",
+            "originalMeaning": "In vitro fertilization: eggs are removed from the ovaries, fertilized with sperm in a lab and placed in the uterus as embryos; the best-known infertility treatment.",
+            "synonyms": [
+              "in vitro fertilization",
+              "assisted reproduction"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Their twins were conceived through IVF.",
+              "Many American insurance plans don't fully cover IVF."
+            ],
+            "historicalEvolution": "Latin 'in vitro' means 'in glass'. The first IVF baby, Louise Brown, was born in England in 1978, and the initials IVF became household words in the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɪn fɚ ˈtɪ lə ti",
-          "fastIpa": "ˌɪnfɚˈtɪləti",
-          "notes": "主重音在第三音节 -til-；第二音节 fer 儿化弱读，别读成清晰的长音。"
+          "slowIpa": "/ˌɪn.fɚ.ˈtɪl.ə.ti/",
+          "fastIpa": "/ˌɪnfɚˈtɪləɾi/",
+          "carefulSpeakerGuide": "in-fer-TIL-uh-tee: five syllables, main stress on TIL. The 'fer' is weak with the r-colored schwa ɚ. Compare 'INfertile' with front stress, versus 'infer-TIL-ity'.",
+          "fastSpeechFeatures": [
+            "The final t is flapped, so '-ity' sounds like '-uh-dee'.",
+            "The 'fer' syllable reduces to a short r-colored schwa."
+          ],
+          "intonationAndChunking": "inferTILity ↘. 'MALE-factor inferTILity ↘', 'inferTILity TREATment ↘'.",
+          "keyDifference": "Put the stress on TIL and flap the final t: 'in-fer-TIL-uh-dee'."
         },
-        "usageNotes": "⚠️ 海报标音第二音节为英式长音，已按美式重标。infertility 不等于 sterility（永久不育）：多数不孕症有明确原因且可治疗，且约三到四成原因在男方，别默认是女方问题。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "infertility",
+              "explanation": "Uncountable: 'struggle with infertility', 'causes of infertility'; no plural or article in general use. Family: 'infertile' (adjective), 'fertility' (opposite), 'fertile'. A person is 'infertile'; a couple 'has trouble conceiving'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a couple in their thirties holding hands while seated across a desk from a fertility doctor who is gesturing reassuringly, a warm, quiet consultation room with plants and soft window light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌɪnfɚˈtɪləɾi/"
       }
     },
     {
       "id": "14",
       "word": "fallopian tube",
       "chinese": "输卵管",
-      "ipa": "fəˈloʊpiən tub",
+      "ipa": "/fəˈloʊpiən ˌtub/",
       "image": "vocab/gynecology/14.webp",
       "analysis": {
-        "sense": "One of the two tubes that carry an egg from an ovary to the uterus; fertilization usually happens inside this tube.",
-        "definition": "The paired tubes connecting the ovaries to the uterus, where sperm usually meets the egg; a blocked tube is a common cause of infertility, and a pregnancy implanted here is an ectopic emergency.",
-        "examples": [
-          "The egg travels down the fallopian tube.",
-          "A blocked fallopian tube can prevent pregnancy."
-        ],
-        "forms": [
-          "fallopian tubes"
-        ],
-        "wordFamily": [
-          {
-            "word": "oviduct",
-            "pos": "noun",
-            "chinese": "输卵管（解剖学别名）"
-          },
-          {
-            "word": "ectopic pregnancy",
-            "pos": "noun",
-            "chinese": "异位妊娠；宫外孕"
-          }
-        ],
-        "synonyms": [
-          "oviduct"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ovarian tube (nonstandard)"
-        ],
-        "history": "以 16 世纪意大利解剖学家 Gabriele Falloppio 命名，他最早详细描述了这条管道；英语里这类人名词还有 capitalizing 的旧写法 Fallopian，今天美国医学写作多用小写 fallopian。",
-        "mnemonic": "fallopian 是人名：记住 Falloppio 这位解剖学家，输卵管就不会忘。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Fallopian tube' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "解剖学术语，生育与宫外孕语境的核心词；写作时 tube 常复数，因为左右各一条。"
-        },
+        "translation": "输卵管",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音 tube 读 /tjuːb/ 是英式带 /j/ 的读法，美式直接读 /tub/，本卡已重标，fallopian 的 /əʊ/ 也已改美式 /oʊ/。",
+          "explanation": "Yes — 'fallopian tube' is the standard term in American medicine and everyday speech, often shortened to 'tubes'.",
           "evidence": [
-            "美式发音 tuhb，无 /j/ 音：tube 读 /tub/",
-            "临床短语 blocked fallopian tube / ectopic pregnancy"
+            "Americans say 'get your tubes tied' for tubal ligation.",
+            "Clinical American collocations: 'blocked fallopian tube', 'ectopic pregnancy in the fallopian tube'.",
+            "Some anatomists now prefer 'uterine tube', but 'fallopian tube' remains the common term in US clinics."
           ]
         },
+        "terms": [
+          {
+            "term": "fallopian tube",
+            "chinese": "输卵管",
+            "ipa": "/fəˈloʊpiən ˌtub/",
+            "originalMeaning": "Either of the two thin tubes that carry eggs from the ovaries to the uterus; fertilization usually happens inside one of them.",
+            "synonyms": [
+              "uterine tube",
+              "oviduct"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A blocked fallopian tube can stop the egg from reaching the uterus.",
+              "The egg and sperm usually meet in the fallopian tube."
+            ],
+            "historicalEvolution": "Named after the 16th-century Italian anatomist Gabriele Falloppio, who described the tubes; 'fallopian tube' is recorded in English from the 1700s."
+          },
+          {
+            "term": "get one's tubes tied",
+            "chinese": "做输卵管结扎",
+            "ipa": "/ˈɡɛt wʌnz ˈtubz ˌtaɪd/",
+            "originalMeaning": "Informal phrase for having tubal ligation, surgery that cuts, ties or blocks the fallopian tubes as permanent birth control.",
+            "synonyms": [
+              "have tubal ligation",
+              "be sterilized"
+            ],
+            "antonyms": [
+              "get one's tubes untied"
+            ],
+            "examples": [
+              "After her third baby, she decided to get her tubes tied.",
+              "My doctor said I'm too young to get my tubes tied, but I'm sure."
+            ],
+            "historicalEvolution": "An American informal phrase from the mid-20th century, when tubal ligation became a common form of birth control."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fə ˈloʊ pi ən tub",
-          "fastIpa": "fəˈloʊpiən tub",
-          "notes": "fallopian 重音在第二音节 -lo-；tube 美式读 /tub/ 一声到底，不要加 /j/ 读成『替优布』。"
+          "slowIpa": "/fə.ˈloʊ.pi.ən ˈtub/",
+          "fastIpa": "/fəˈloʊpiən ˌtub/",
+          "carefulSpeakerGuide": "fuh-LOH-pee-un TOOB: 'fallopian' has four syllables with stress on LOH. American 'tube' is 'toob', with no y glide. Use f, not h.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to 'fə'.",
+            "The 'pi-an' ending is two quick syllables, pee-ən, sometimes squeezed to 'pyən'."
+          ],
+          "intonationAndChunking": "falLOpian tube ↘ as a compound; 'a BLOCKED falLOpian tube ↘', 'get your TUBES tied ↘'.",
+          "keyDifference": "Stress LOH and say American 'toob', not British 'tyoob'."
         },
-        "usageNotes": "⚠️ 海报 tube 标音为英式 /tjuːb/，已按美式订正。受精通常发生在输卵管里；受精卵若在此着床就是 ectopic pregnancy（宫外孕），是需要急诊的急症。"
+        "grammar": {
+          "structure": "Countable noun phrase (adjective + noun)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fallopian tube",
+              "explanation": "Countable: 'a fallopian tube', 'both fallopian tubes'. 'Fallopian' is often lower-case in US writing, though 'Fallopian' with a capital also appears. Related adjective: 'tubal' ('tubal ligation', 'tubal pregnancy')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a gynecologist's hand tracing the fallopian tube on a detailed anatomical model of the female reproductive organs while a patient leans in to look, soft clinic lighting, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/fəˈloʊpiən ˌtub/"
       }
     },
     {
       "id": "15",
       "word": "menstruation",
       "chinese": "月经",
-      "ipa": "ˌmenstruˈeɪʃən",
+      "ipa": "/ˌmɛnstɹuˈeɪʃən/",
       "image": "vocab/gynecology/15.webp",
       "analysis": {
-        "sense": "The monthly shedding of the lining of the uterus, when blood flows from the uterus through the vagina; commonly called a period.",
-        "definition": "The regular monthly bleeding that is part of the menstrual cycle, lasting a few days and marking the start of each new cycle.",
-        "examples": [
-          "Menstruation usually lasts three to seven days.",
-          "Her first menstruation came at age twelve."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "menstrual",
-            "pos": "adjective",
-            "chinese": "月经的"
-          },
-          {
-            "word": "period",
-            "pos": "noun",
-            "chinese": "月经（日常说法）"
-          },
-          {
-            "word": "menstrual cycle",
-            "pos": "noun",
-            "chinese": "月经周期"
-          }
-        ],
-        "synonyms": [
-          "period",
-          "monthly bleeding"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "menstrual"
-        ],
-        "history": "源自拉丁语 menstruus（每月的），来自 mensis（月），与 month、moon 同属『月』的词族；月经以月为周期，英语的命名和中文的『月经』不约而同都抓住了『月』。",
-        "mnemonic": "menstruation 里藏着 month 的亲戚 mensis（月）：中英文都用『月』给它命名。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Menstruation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "正式书面术语；美国人日常几乎只说 period，没人聊天时说 menstruation，但教材、病历和产品说明都用它。"
-        },
+        "translation": "月经；行经",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音为简化标音且重音位置含混，本卡按标准美式 ˌmenstruˈeɪʃən 重标。",
+          "explanation": "Yes — 'menstruation' is standard but formal and clinical; in everyday American speech people say 'period'.",
           "evidence": [
-            "日常说法 period 对书面 menstruation",
-            "教材术语 menstrual cycle（月经周期）"
+            "Americans say 'I'm on my period' or 'I got my period', not 'I am menstruating', in ordinary talk.",
+            "'Menstruation' and 'menstrual cycle' are used by doctors, schools and health writing.",
+            "US products are labeled 'period underwear' and 'menstrual cups', mixing both registers."
           ]
         },
+        "terms": [
+          {
+            "term": "menstruation",
+            "chinese": "月经；行经",
+            "ipa": "/ˌmɛnstruˈeɪʃən/",
+            "originalMeaning": "The monthly shedding of the uterine lining, when blood flows from the uterus out through the vagina for several days. Formal or clinical; everyday word: 'period'.",
+            "synonyms": [
+              "period",
+              "menses",
+              "menstrual flow"
+            ],
+            "antonyms": [
+              "amenorrhea"
+            ],
+            "examples": [
+              "Some girls start menstruation as early as nine or ten.",
+              "Iron levels can drop if menstruation is very heavy."
+            ],
+            "historicalEvolution": "From Late Latin 'menstruare', 'to menstruate', from 'menstrua', 'monthly flow', from 'mensis', 'month'. Recorded in English from the late 1700s."
+          },
+          {
+            "term": "period",
+            "chinese": "月经；例假",
+            "ipa": "/ˈpɪriəd/",
+            "originalMeaning": "The everyday word for menstruation or one occurrence of it; used in 'get your period', 'be on your period', 'a heavy period'.",
+            "synonyms": [
+              "menstruation",
+              "time of the month"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I can't go swimming today; I just got my period.",
+              "Her period is two weeks late, so she's taking a test."
+            ],
+            "historicalEvolution": "From Greek 'periodos', 'cycle, going round'. The sense 'menstrual flow' develops in the 1800s from the idea of a recurring cycle and became the standard everyday term."
+          },
+          {
+            "term": "menstrual cycle",
+            "chinese": "月经周期",
+            "ipa": "/ˈmɛnstruəl ˌsaɪkəl/",
+            "originalMeaning": "The roughly monthly series of hormonal changes, from the first day of one period to the day before the next, that prepares the body for possible pregnancy.",
+            "synonyms": [
+              "cycle",
+              "monthly cycle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A normal menstrual cycle lasts anywhere from 21 to 35 days.",
+              "She uses an app to track her menstrual cycle."
+            ],
+            "historicalEvolution": "A 20th-century clinical phrase combining 'menstrual', from Latin 'menstrualis', with 'cycle'; Americans often shorten it to 'my cycle'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌmen stru ˈeɪ ʃən",
-          "fastIpa": "ˌmenstruˈeɪʃən",
-          "notes": "主重音在第三音节 -a-；开头 men- 轻读，stru 读 /stru/ 不要拆开。"
+          "slowIpa": "/ˌmɛn.stru.ˈeɪ.ʃən/",
+          "fastIpa": "/ˌmɛnstɹuˈeɪʃən/",
+          "carefulSpeakerGuide": "men-stroo-AY-shun: four syllables, main stress on AY, secondary on MEN. Keep the str cluster together. Some speakers drop a syllable: 'men-STRAY-shun', which is also accepted.",
+          "fastSpeechFeatures": [
+            "The tr in 'str' sounds like 'chr': 'men-schroo-AY-shən'.",
+            "The u and ay are often squeezed into one syllable with a w-glide: 'men-strway-shən'."
+          ],
+          "intonationAndChunking": "menstruAtion ↘. 'MENstrual CYcle ↘', 'I'm on my PERiod ↘'.",
+          "keyDifference": "Stress AY in '-ation', and keep the str cluster: no vowel inserted between s, t and r."
         },
-        "usageNotes": "口语规则：说 period，写 menstruation。衍生词 menstrual 更高频：menstrual cycle（周期）、menstrual cramps（痛经口语）、menstrual leave 等都用形容词形。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "menstruation",
+              "explanation": "Uncountable: 'during menstruation', 'the onset of menstruation'. For one occurrence use the countable 'period': 'a heavy period'. Family: 'menstruate' (verb), 'menstrual' (adjective), 'menses' (formal plural noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman's hands holding a smartphone with a cycle-tracking calendar app blurred out, a box of tampons and a hot water bottle on the bedside table, soft morning light in a bedroom. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌmɛnstɹuˈeɪʃən/"
       }
     },
     {
       "id": "16",
       "word": "ovulation",
       "chinese": "排卵",
-      "ipa": "ˌɑvjuˈleɪʃən",
+      "ipa": "/ˌɑvjəˈleɪʃən/",
       "image": "vocab/gynecology/16.webp",
       "analysis": {
-        "sense": "The release of a mature egg from an ovary, usually around the middle of the menstrual cycle, when pregnancy is most likely.",
-        "definition": "The point in the cycle when an egg leaves the ovary and enters the fallopian tube; the days around ovulation are the fertile window.",
-        "examples": [
-          "Ovulation usually happens about 14 days before the next period.",
-          "She tracks ovulation with test strips."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ovulate",
-            "pos": "verb",
-            "chinese": "排卵"
-          },
-          {
-            "word": "ovulatory",
-            "pos": "adjective",
-            "chinese": "排卵的"
-          }
-        ],
-        "synonyms": [
-          "egg release"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "ovary"
-        ],
-        "history": "源自拉丁语 ovum（卵）加动词后缀，字面是『放出卵』的过程；ovulation kit / ovulation test（排卵试纸）是美国药店的常见商品名，词根 ov- 贯穿 ovary、ovum、ovulate 一整族。",
-        "mnemonic": "ov- 家族一起记：ovary（卵巢）里放出 ovum（卵），这个动作叫 ovulation（排卵）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Ovulation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与备孕日常的交叉词；备孕人群口语高频（track ovulation），医学写作也用同一词。"
-        },
+        "translation": "排卵",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音首音节 /ɒ/ 是英式短圆唇音，美式读 /ɑ/，本卡已重标。",
+          "explanation": "Yes — 'ovulation' is the standard term in American English, used by doctors and by people trying to conceive.",
           "evidence": [
-            "美式发音 ahv-yuh-LAY-shun，首音节读 /ɑ/",
-            "药店商品 ovulation test strips（排卵试纸）"
+            "US drugstores sell 'ovulation tests' and 'ovulation predictor kits'.",
+            "Fertility apps and forums say 'I'm ovulating' or 'I ovulated early this month'.",
+            "Doctors talk about the 'fertile window' around ovulation."
           ]
         },
+        "terms": [
+          {
+            "term": "ovulation",
+            "chinese": "排卵",
+            "ipa": "/ˌɑvjəˈleɪʃən/",
+            "originalMeaning": "The release of a mature egg from an ovary, usually around the middle of the menstrual cycle; pregnancy is most likely in the few days around it.",
+            "synonyms": [
+              "egg release"
+            ],
+            "antonyms": [
+              "anovulation"
+            ],
+            "examples": [
+              "Ovulation usually happens about two weeks before your next period.",
+              "Some women feel a twinge of pain on one side at ovulation."
+            ],
+            "historicalEvolution": "From Modern Latin 'ovulum', 'little egg', a diminutive of 'ovum', with the suffix '-ation'. Recorded in English in the mid-1800s."
+          },
+          {
+            "term": "ovulation test",
+            "chinese": "排卵试纸",
+            "ipa": "/ˌɑvjəˈleɪʃən ˌtɛst/",
+            "originalMeaning": "A home urine test that detects the surge of luteinizing hormone that comes a day or two before ovulation, used to time sex when trying to conceive.",
+            "synonyms": [
+              "ovulation predictor kit",
+              "OPK"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My ovulation test was positive this morning.",
+              "You can buy ovulation tests in packs of twenty at most drugstores."
+            ],
+            "historicalEvolution": "Home ovulation tests appeared in the US in the 1980s, and the phrase spread with them."
+          },
+          {
+            "term": "fertile window",
+            "chinese": "易孕期；排卵期",
+            "ipa": "/ˈfɝtəl ˌwɪndoʊ/",
+            "originalMeaning": "The roughly six days in each cycle when sex can lead to pregnancy: the five days before ovulation and the day of ovulation.",
+            "synonyms": [
+              "fertile period",
+              "fertile days"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The app predicts my fertile window based on my last six cycles.",
+              "Sperm can survive several days, which is why the fertile window starts before ovulation."
+            ],
+            "historicalEvolution": "A late 20th-century phrase from reproductive medicine and fertility awareness, now common in American fertility apps."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌɑ vju ˈleɪ ʃən",
-          "fastIpa": "ˌɑvjuˈleɪʃən",
-          "notes": "主重音在 -la- 一节；首音节美式读 /ɑ/，别按英式读成圆唇 /ɒ/。"
+          "slowIpa": "/ˌɑv.jə.ˈleɪ.ʃən/",
+          "fastIpa": "/ˌɑvjəˈleɪʃən/",
+          "carefulSpeakerGuide": "ahv-yuh-LAY-shun: four syllables, main stress on LAY. Americans start with 'ahv' as in 'father' or 'ohv' as in 'over'; both are standard. Use a true v and a y-glide: 'v-yuh'.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to 'yə'.",
+            "The '-tion' ending is 'shən' with a schwa."
+          ],
+          "intonationAndChunking": "ovuLAtion ↘. 'ovuLAtion test ↘', 'around ovuLAtion ↘'. Verb: 'I'm OVulating ↘'.",
+          "keyDifference": "Main stress on LAY, with a clear v-y sequence: 'ahv-yuh-LAY-shun', not 'o-woo-LAY-shun'."
         },
-        "usageNotes": "⚠️ 海报标音首音节为英式，已按美式重标。排卵发生在下次月经前约 14 天，而不是『周期第 14 天』人人如此；排卵前后几天是 fertile window（易孕期）。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ovulation",
+              "explanation": "Uncountable: 'at ovulation', 'track ovulation', 'signs of ovulation'. Verb: 'ovulate' ('She ovulates around day 14'); adjective 'ovulatory'. Prepositions: 'at ovulation', 'around ovulation', 'before ovulation'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman sitting on the edge of a bathtub looking hopefully at a home test strip in her hand, its result window blurred, soft morning light through a frosted bathroom window. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌɑvjəˈleɪʃən/"
       }
     },
     {
       "id": "17",
       "word": "placenta",
       "chinese": "胎盘",
-      "ipa": "pləˈsentə",
+      "ipa": "/pləˈsɛnə/",
       "image": "vocab/gynecology/17.webp",
       "analysis": {
-        "sense": "The organ that grows in the uterus during pregnancy and supplies the fetus with oxygen and nutrients through the umbilical cord.",
-        "definition": "The temporary organ linking mother and baby: it delivers oxygen and food to the fetus, removes waste, and makes pregnancy hormones; it is delivered after the baby.",
-        "examples": [
-          "The placenta provides oxygen to the baby.",
-          "Problems with the placenta can affect the baby's growth."
-        ],
-        "forms": [
-          "placentas",
-          "placentae"
-        ],
-        "wordFamily": [
-          {
-            "word": "placental",
-            "pos": "adjective",
-            "chinese": "胎盘的"
-          },
-          {
-            "word": "umbilical cord",
-            "pos": "noun",
-            "chinese": "脐带"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "placental"
-        ],
-        "history": "源自拉丁语 placenta（扁平的饼），来自希腊语 plakous（平板蛋糕），因为它的形状像一块圆扁的饼；分娩后娩出的胎盘在英语里也叫 afterbirth。",
-        "mnemonic": "placenta 的词源是『扁饼』：圆圆扁扁贴在子宫壁上给宝宝送饭的，就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Placenta' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "产科核心术语；日常孕产讨论里也直接使用，没有通俗替代词。"
-        },
+        "translation": "胎盘",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音基本合美式，仅弱读符号不规范，本卡按标准美式 pləˈsentə 收录。",
+          "explanation": "Yes — 'placenta' is the standard medical and everyday word in American English; in childbirth it is also informally called the 'afterbirth'.",
           "evidence": [
-            "产科短语 placenta previa（前置胎盘）",
-            "分娩语境 deliver the placenta（娩出胎盘）"
+            "American obstetric terms include 'placenta previa', 'placental abruption' and 'delivering the placenta'.",
+            "Some American parents ask to keep the placenta; 'placenta encapsulation' is a niche US trend.",
+            "'Afterbirth' is older and plainer, used for the placenta and membranes expelled after the baby."
           ]
         },
+        "terms": [
+          {
+            "term": "placenta",
+            "chinese": "胎盘",
+            "ipa": "/pləˈsɛntə/",
+            "originalMeaning": "The temporary organ that grows on the wall of the uterus during pregnancy and connects to the fetus by the umbilical cord, supplying oxygen and nutrients and removing waste.",
+            "synonyms": [
+              "afterbirth"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The placenta is delivered a few minutes after the baby is born.",
+              "The ultrasound showed the placenta was low, near the cervix."
+            ],
+            "historicalEvolution": "From Latin 'placenta', 'flat cake', from Greek 'plakous'. Anatomists used it in the 1600s for the organ's flat, round shape."
+          },
+          {
+            "term": "placenta previa",
+            "chinese": "前置胎盘",
+            "ipa": "/pləˈsɛntə ˈpriviə/",
+            "originalMeaning": "A pregnancy complication in which the placenta partly or completely covers the cervix, which can cause bleeding and usually requires a cesarean delivery.",
+            "synonyms": [
+              "low-lying placenta"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Because of placenta previa, her doctor scheduled a C-section.",
+              "Placenta previa found early in pregnancy often resolves as the uterus grows."
+            ],
+            "historicalEvolution": "Modern Latin, 'placenta going before', because it lies ahead of the baby in the birth canal; used in English medicine since the 1700s. British spelling is 'praevia'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "plə ˈsen tə",
-          "fastIpa": "pləˈsentə",
-          "notes": "重音在第二音节 -cen-，读 /sen/；首尾两个 a 都弱读成 /ə/。"
+          "slowIpa": "/plə.ˈsɛn.tə/",
+          "fastIpa": "/pləˈsɛnə/",
+          "carefulSpeakerGuide": "pluh-SEN-tuh: three syllables, stress on SEN. The first syllable is a weak 'pluh' with the pl cluster kept together; the stressed vowel is ɛ as in 'bed'; the c is soft.",
+          "fastSpeechFeatures": [
+            "After n, the t often drops in casual American speech: 'pluh-SEN-uh'.",
+            "The first vowel is a very short schwa."
+          ],
+          "intonationAndChunking": "plaCENta ↘. 'plaCENta PREvia ↘', 'deLIVer the plaCENta ↘'.",
+          "keyDifference": "Weak first syllable and stress on SEN: 'pluh-SEN-tuh', not 'PLA-sen-ta'."
         },
-        "usageNotes": "胎盘是『临时器官』：怀孕时才长，宝宝出生后随即娩出。placenta previa（前置胎盘）是产检报告里要留意的关键词。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "placenta",
+              "explanation": "Countable; usually 'the placenta'. Plural 'placentas' (medical 'placentae'). Adjective 'placental' ('placental abruption'). Typical verbs: 'deliver', 'examine', 'the placenta detaches'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of an obstetrician and a midwife in a hospital delivery room checking a monitor while a tired, smiling new mother holds her newborn, soft warm lighting. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/pləˈsɛnə/"
       }
     },
     {
       "id": "18",
       "word": "fetus",
       "chinese": "胎儿",
-      "ipa": "ˈfitəs",
+      "ipa": "/ˈfiɾəs/",
       "image": "vocab/gynecology/18.webp",
       "analysis": {
-        "sense": "An unborn baby in the later stage of development in the uterus, from about the ninth week of pregnancy until birth.",
-        "definition": "The developing human inside the uterus after the embryonic stage (after about week 8); before that stage it is called an embryo.",
-        "examples": [
-          "The fetus can hear sounds in the third trimester.",
-          "The scan showed the fetus moving."
-        ],
-        "forms": [
-          "fetuses"
-        ],
-        "wordFamily": [
-          {
-            "word": "fetal",
-            "pos": "adjective",
-            "chinese": "胎儿的"
-          },
-          {
-            "word": "embryo",
-            "pos": "noun",
-            "chinese": "胚胎"
-          }
-        ],
-        "synonyms": [
-          "unborn baby"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "embryo"
-        ],
-        "history": "源自拉丁语 fetus（生育、后代），与 fecund（多产的）同源；美式拼写 fetus 是美国医学界 20 世纪统一后的标准拼法，英式传统拼 foetus 在美国出版物里已基本不用。",
-        "mnemonic": "fetus 是美式拼法：美国医学写作不用 foetus，看到 oe 就知道是英式旧拼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Fetus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学与法律文本用词；日常谈孕期美国人多说 the baby，超声和产检报告则写 fetus / fetal。"
-        },
+        "translation": "胎儿",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式拼写 fetus；英式传统拼 foetus。海报用美式拼写，标音与美式一致，本卡按标准美式收录。",
+          "explanation": "Yes — 'fetus' is the American spelling and the standard medical word; British usage also spelled it 'foetus', though 'fetus' is now common there too. In everyday talk Americans usually just say 'the baby'.",
           "evidence": [
-            "美式拼写 fetus 对比英式 foetus",
-            "产检报告里的 fetal heartbeat（胎心）"
+            "American obstetrics uses 'fetal heartbeat', 'fetal development' and 'fetal monitoring'.",
+            "Pregnant Americans nearly always say 'the baby', even early on; 'fetus' sounds clinical.",
+            "The word is common in US political debate, which gives it extra charge in some contexts."
           ]
         },
+        "terms": [
+          {
+            "term": "fetus",
+            "chinese": "胎儿",
+            "ipa": "/ˈfitəs/",
+            "originalMeaning": "An unborn offspring developing in the uterus, in humans from about the ninth week of pregnancy until birth; before that it is called an embryo. Clinical register.",
+            "synonyms": [
+              "unborn baby",
+              "unborn child"
+            ],
+            "antonyms": [
+              "newborn"
+            ],
+            "examples": [
+              "By twenty weeks, the fetus can hear sounds from outside the womb.",
+              "The scan checks that the fetus is growing at a normal rate."
+            ],
+            "historicalEvolution": "From Latin 'fetus', 'offspring, bearing young'. The spelling 'foetus' arose from a mistaken idea about its Latin form; American English kept the original 'fetus'."
+          },
+          {
+            "term": "fetal heartbeat",
+            "chinese": "胎心",
+            "ipa": "/ˈfitəl ˈhɑrtˌbit/",
+            "originalMeaning": "The heartbeat of a developing baby, heard by Doppler or seen on ultrasound, usually detectable from about six weeks.",
+            "synonyms": [
+              "baby's heartbeat",
+              "fetal heart rate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We heard the fetal heartbeat for the first time at our eight-week appointment.",
+              "The nurse used a Doppler to check the fetal heartbeat."
+            ],
+            "historicalEvolution": "A standard obstetric collocation; listening to fetal heartbeats with a stethoscope dates from the early 1800s, and Doppler devices from the 1960s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfi təs",
-          "fastIpa": "ˈfitəs",
-          "notes": "重音在第一音节，fe- 读长音 /fi/；词尾 -tus 轻读 /təs/。"
+          "slowIpa": "/ˈfi.təs/",
+          "fastIpa": "/ˈfiɾəs/",
+          "carefulSpeakerGuide": "FEE-tus: two syllables, stress on FEE, with a long ee. The second syllable is weak, 'təs' with a schwa. Use f, not h.",
+          "fastSpeechFeatures": [
+            "The t between vowels is a flap, so it sounds like 'FEE-dəs'.",
+            "In 'fetal' the same flap occurs: 'FEE-dl'."
+          ],
+          "intonationAndChunking": "FEtus ↘. 'FEtal HEARTbeat ↘', 'the FEtus is GROWing ↘'.",
+          "keyDifference": "Long ee and a flapped t: 'FEE-dus', not 'FE-tus' with a short e."
         },
-        "usageNotes": "阶段词要分清：embryo（胚胎，约第 8 周前）→ fetus（胎儿，之后到出生）；形容词是 fetal，如 fetal heartbeat（胎心）、fetal movement（胎动）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fetus",
+              "explanation": "Countable; plural 'fetuses' (not 'feti'). Adjective 'fetal' ('fetal position', 'fetal development'). Stage words: 'embryo' (up to about eight weeks), then 'fetus', then 'baby' or 'newborn' after birth."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of an expectant couple watching an ultrasound monitor in a dim exam room, the woman lying on the table and the man holding her hand, both smiling at a grainy grayscale image, soft monitor glow. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfiɾəs/"
       }
     },
     {
       "id": "19",
       "word": "pregnancy",
       "chinese": "妊娠；怀孕",
-      "ipa": "ˈpreɡnənsi",
+      "ipa": "/ˈpɹɛɡnənsi/",
       "image": "vocab/gynecology/19.webp",
       "analysis": {
-        "sense": "The condition of having a developing baby growing inside the uterus, lasting about forty weeks from the last period to birth.",
-        "definition": "The state of being pregnant — carrying an embryo or fetus — and the period of about nine months during which the baby develops.",
-        "examples": [
-          "Her pregnancy was confirmed by a blood test.",
-          "Exercise is safe during most pregnancies."
-        ],
-        "forms": [
-          "pregnancies"
-        ],
-        "wordFamily": [
-          {
-            "word": "pregnant",
-            "pos": "adjective",
-            "chinese": "怀孕的"
-          },
-          {
-            "word": "prenatal",
-            "pos": "adjective",
-            "chinese": "产前的；孕期的"
-          }
-        ],
-        "synonyms": [
-          "gestation (technical)"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pregnant"
-        ],
-        "history": "源自拉丁语 praegnans（怀着的），由 prae-（在前）加 gnasci（出生）构成的词族演变而来，字面与『即将出生者』有关；形容词 pregnant 是它最常用的词形，美国人说怀孕先学 pregnant。",
-        "mnemonic": "先认形容词 pregnant（怀孕的），名词 pregnancy 就是『怀孕这件事』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about gynecology showing the English word 'Pregnancy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；pregnancy test（验孕棒/妊娠试验）是美国药店最高频的 pregnancy 搭配。"
-        },
+        "translation": "妊娠；怀孕",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音与美式一致，本卡按标准美式 ˈpreɡnənsi 收录，海报中文 gloss『妊娠』偏书面，卡面补上日常说法『怀孕』。",
+          "explanation": "Yes — 'pregnancy' is the standard word in American medicine and everyday life alike.",
           "evidence": [
-            "日常搭配 pregnancy test（验孕）",
-            "产检说法 prenatal care（产前护理）"
+            "Common American phrases: 'pregnancy test', 'during pregnancy', 'a healthy pregnancy'.",
+            "Americans announce it with the adjective: 'I'm pregnant' or 'We're expecting'.",
+            "Clinical terms include 'high-risk pregnancy' and 'ectopic pregnancy'."
           ]
         },
+        "terms": [
+          {
+            "term": "pregnancy",
+            "chinese": "妊娠；怀孕",
+            "ipa": "/ˈprɛɡnənsi/",
+            "originalMeaning": "The condition of carrying a developing embryo or fetus in the uterus, lasting about forty weeks from the last menstrual period to birth; also one instance of it.",
+            "synonyms": [
+              "gestation",
+              "being pregnant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She felt nauseous for the first three months of her pregnancy.",
+              "Avoid alcohol completely during pregnancy."
+            ],
+            "historicalEvolution": "From 'pregnant', from Latin 'praegnans', probably 'before birth' ('prae-' + a root meaning 'to be born'). 'Pregnancy' is recorded from the 1500s."
+          },
+          {
+            "term": "pregnancy test",
+            "chinese": "验孕；验孕棒",
+            "ipa": "/ˈprɛɡnənsi ˌtɛst/",
+            "originalMeaning": "A urine or blood test that detects the pregnancy hormone hCG; at home, usually a stick you pee on.",
+            "synonyms": [
+              "home pregnancy test",
+              "hCG test"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She bought a pregnancy test on the way home from work.",
+              "Wait until your period is late for the most accurate pregnancy test."
+            ],
+            "historicalEvolution": "Home pregnancy tests went on sale in the US in 1977, and the phrase became an everyday American term."
+          },
+          {
+            "term": "ectopic pregnancy",
+            "chinese": "宫外孕；异位妊娠",
+            "ipa": "/ɛkˈtɑpɪk ˈprɛɡnənsi/",
+            "originalMeaning": "A pregnancy in which the fertilized egg implants outside the uterus, usually in a fallopian tube; it cannot continue and can be life-threatening if the tube ruptures.",
+            "synonyms": [
+              "tubal pregnancy",
+              "extrauterine pregnancy"
+            ],
+            "antonyms": [
+              "intrauterine pregnancy"
+            ],
+            "examples": [
+              "Sharp one-sided pain in early pregnancy can be a sign of an ectopic pregnancy.",
+              "She had emergency surgery for an ectopic pregnancy."
+            ],
+            "historicalEvolution": "'Ectopic' comes from Greek 'ektopos', 'out of place'; the term entered English medicine in the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpreɡ nən si",
-          "fastIpa": "ˈpreɡnənsi",
-          "notes": "重音在第一音节；中间的 g 要发出来 /ɡ/，别吞掉读成『普瑞南西』。"
+          "slowIpa": "/ˈprɛɡ.nən.si/",
+          "fastIpa": "/ˈpɹɛɡnənsi/",
+          "carefulSpeakerGuide": "PREG-nun-see: three syllables, stress on PREG. Keep the pr cluster together and make the g a full stop before n; the second syllable is a weak 'nən'.",
+          "fastSpeechFeatures": [
+            "The g is often unreleased before n: the tongue closes for g and the air goes through the nose for n.",
+            "The middle vowel reduces to schwa or disappears: 'PREG-nn-see'."
+          ],
+          "intonationAndChunking": "PREGnancy ↘. 'PREGnancy test ↘', 'HIGH-risk PREGnancy ↘', 'during PREGnancy ↘'.",
+          "keyDifference": "Keep the g before n: 'PREG-nun-see', not 'PRE-nan-see'."
         },
-        "usageNotes": "海报 gloss 只写书面的『妊娠』，本卡补『怀孕』为日常义。最实用搭配：pregnancy test（验孕）、pregnant（怀孕的，形容词）、prenatal care（产检/产前护理）。"
+        "grammar": {
+          "structure": "Countable and uncountable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pregnancy",
+              "explanation": "Uncountable for the condition in general ('during pregnancy', 'pregnancy and childbirth') and countable for one instance ('her second pregnancy', 'two pregnancies'). The adjective 'pregnant' is more common in speech: 'She's pregnant', not 'She has pregnancy'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling pregnant woman in her third trimester cradling her belly while sitting in a sunlit nursery beside a crib, her partner kneeling to assemble a dresser, warm natural afternoon light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpɹɛɡnənsi/"
       }
     }
   ]

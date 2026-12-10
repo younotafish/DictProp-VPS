@@ -12,1299 +12,1885 @@
       "id": "01",
       "word": "smuggler",
       "chinese": "走私者",
-      "ipa": "ˈsmʌɡlɚ",
+      "ipa": "/ˈsmʌɡlɚ/",
       "image": "vocab/bad-people/01.webp",
       "analysis": {
-        "sense": "A person who secretly brings goods, drugs, or people into or out of a country illegally.",
-        "definition": "A person who moves illegal or untaxed goods — or people — across a border in secret, breaking customs and immigration laws.",
-        "examples": [
-          "Border officers arrested a smuggler who was hiding cash and drugs in his truck.",
-          "The smugglers charged desperate families thousands of dollars to cross the border."
-        ],
-        "forms": [
-          "smugglers"
-        ],
-        "wordFamily": [
-          {
-            "word": "smuggle",
-            "pos": "verb",
-            "chinese": "走私；偷运"
-          },
-          {
-            "word": "smuggling",
-            "pos": "noun",
-            "chinese": "走私活动"
-          }
-        ],
-        "synonyms": [
-          "trafficker",
-          "bootlegger"
-        ],
-        "antonyms": [
-          "lawful importer"
-        ],
-        "confusables": [
-          "mugger",
-          "juggler"
-        ],
-        "history": "源自低地德语 smuggeln（偷偷摸摸地做事），17 世纪末进入英语；美国禁酒时期（1920s）走私酒的 smugglers 和 bootleggers 泛滥，这个词也随之彻底进入美国日常词汇。",
-        "mnemonic": "smuggler 里藏着 snuggle 的近亲感？不对——记 smug（得意洋洋）加 -gler：偷偷把货运过边境还暗自得意的人，就是走私者。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Smuggler' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻和执法语境的标准词，口语书面都通用；指人时是明确的犯罪指控，不是骂人话。"
-        },
+        "translation": "走私者；走私犯",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻里边境、毒品语境出现频率极高，美式发音词尾是儿化的 /lɚ/。",
+          "explanation": "Yes — \"smuggler\" is the standard word in American and British English for someone who moves goods or people across a border illegally.",
           "evidence": [
-            "美国边境新闻中的高频词，如 drug smuggler / human smuggler",
-            "禁酒时期走私酒的故事是美国流行文化母题"
+            "U.S. news uses \"drug smuggler,\" \"arms smuggler\" and \"human smuggler.\"",
+            "Along the U.S.–Mexico border, a smuggler of migrants is often called a \"coyote\" informally.",
+            "Officials distinguish \"human smuggling\" (illegal transport with consent) from \"human trafficking\" (exploitation)."
           ]
         },
+        "terms": [
+          {
+            "term": "smuggler",
+            "chinese": "走私者",
+            "ipa": "/ˈsmʌɡlɚ/",
+            "originalMeaning": "A person who secretly and illegally moves goods, drugs or people into or out of a country, avoiding customs, taxes or immigration law.",
+            "synonyms": [
+              "trafficker",
+              "runner",
+              "bootlegger"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Border agents arrested a smuggler with fifty pounds of fentanyl in his truck.",
+              "The documentary follows the smugglers who move migrants across the desert."
+            ],
+            "historicalEvolution": "From Low German or Dutch smuggeln, to transport goods secretly, recorded in English from the 17th century. Smuggling boomed in the 18th century to dodge high import duties on tea, brandy and tobacco."
+          },
+          {
+            "term": "smuggle in",
+            "chinese": "偷偷带进",
+            "ipa": "/ˌsmʌɡəl ˈɪn/",
+            "originalMeaning": "Phrasal verb: to bring something into a place secretly, illegally or against the rules; often used lightly for small things.",
+            "synonyms": [
+              "sneak in",
+              "slip in"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We smuggled snacks into the movie theater in my backpack.",
+              "The gang smuggled in weapons hidden in shipping containers."
+            ],
+            "historicalEvolution": "The verb \"smuggle\" took adverb particles like \"in\" and \"out\" from its first use in the 17th century; the playful use for sneaking snacks or pets is modern."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsmʌɡ lɚ",
-          "fastIpa": "ˈsmʌɡlɚ",
-          "notes": "重音在第一音节；-gler 读成一个儿化弱音节 /ɡlɚ/，不要逐字读成『格勒』。"
+          "slowIpa": "/ˈsmʌɡ.lɚ/",
+          "fastIpa": "/ˈsmʌɡlɚ/",
+          "carefulSpeakerGuide": "SMUG-gler. Stress on the first syllable, with the short /ʌ/ of \"cup.\" Keep /sm/ together with no vowel between. The ending is /ɡlɚ/ with an r-colored schwa; don't add a vowel between /ɡ/ and /l/.",
+          "fastSpeechFeatures": [
+            "The /ɡ/ is lightly released into /l/: /ˈsmʌɡlɚ/.",
+            "The final /ɚ/ is short and r-colored, never \"-la.\""
+          ],
+          "intonationAndChunking": "In \"a DRUG smuggler\" and \"HUMAN smuggler,\" the first word of the compound takes the main stress.",
+          "keyDifference": "Finish with an American r-colored /ɚ/: SMUG-lur, not \"smug-gla.\""
         },
-        "usageNotes": "smuggler 强调『跨境偷运』：运毒品或人口时新闻里常说 drug/human smuggler；和 trafficker 的区别是 trafficker 更强调贩运交易链条，smuggler 更强调把东西（或人）偷偷运过边境这个动作。"
+        "grammar": {
+          "structure": "Countable noun (agent noun from the regular verb \"smuggle\")",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "smuggler",
+              "explanation": "\"Smuggler\" is countable (a smuggler, smugglers) and is formed with the agent suffix -er. What is smuggled usually goes before it: \"drug smuggler,\" \"cigarette smuggler.\" The verb is regular (smuggle, smuggled) and the activity is \"smuggling.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a nervous man at a border checkpoint at night as a customs officer pulls hidden packages out of a secret compartment in his car door; harsh floodlights, documentary style. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈsmʌɡlɚ/"
       }
     },
     {
       "id": "02",
       "word": "villain",
       "chinese": "恶棍",
-      "ipa": "ˈvɪlən",
+      "ipa": "/ˈvɪlən/",
       "image": "vocab/bad-people/02.webp",
       "analysis": {
-        "sense": "A bad person who harms others; in a story or movie, the main evil character who opposes the hero.",
-        "definition": "Someone who does cruel or criminal things; also the standard word for the bad guy in a film, novel, or comic who fights the hero.",
-        "examples": [
-          "Every superhero movie needs a villain the audience loves to hate.",
-          "He played the villain in his own story by lying to everyone who trusted him."
-        ],
-        "forms": [
-          "villains"
-        ],
-        "wordFamily": [
-          {
-            "word": "villainous",
-            "pos": "adjective",
-            "chinese": "邪恶的；卑鄙的"
-          }
-        ],
-        "synonyms": [
-          "bad guy",
-          "evildoer",
-          "antagonist"
-        ],
-        "antonyms": [
-          "hero",
-          "protagonist"
-        ],
-        "confusables": [
-          "village",
-          "villein"
-        ],
-        "history": "源自古法语 vilain（农奴、乡下人），来自拉丁语 villa（农庄）；中世纪英语里先指『身份低下的农人』，后因贵族偏见一路贬义化成『恶棍』，是英语里著名的词义堕落案例。",
-        "mnemonic": "villain 和 village 同源：记住『从农庄（villa）来的人被贵族看不起』这段冤案，villain 的恶棍义就忘不掉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Villain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常口语和影视评论都常用；说真人是 villain 语气较重，多用于新闻叙事或带戏剧感的评价。"
-        },
+        "translation": "恶棍；反派",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；好莱坞电影工业让 villain 的『反派』义成为全球英语的默认义。",
+          "explanation": "Yes — \"villain\" is standard in American and British English, most often for the bad guy in a story or movie, and figuratively for anyone blamed for a problem.",
           "evidence": [
-            "美国影视评论里的固定说法，如 the villain of the movie",
-            "美式发音第二音节弱化为 /ən/"
+            "Americans talk about \"the villain\" of a movie, comic book or TV show; casually, \"the bad guy.\"",
+            "News and opinion pieces use it figuratively: \"Big Pharma is the villain here.\"",
+            "Online slang like \"villain era\" refers playfully to putting oneself first."
           ]
         },
+        "terms": [
+          {
+            "term": "villain",
+            "chinese": "恶棍；反派",
+            "ipa": "/ˈvɪlən/",
+            "originalMeaning": "A cruel or wicked person who harms others; especially the main evil character in a story, movie or game who opposes the hero.",
+            "synonyms": [
+              "bad guy",
+              "antagonist",
+              "evildoer"
+            ],
+            "antonyms": [
+              "hero",
+              "protagonist",
+              "good guy"
+            ],
+            "examples": [
+              "The Joker is probably the most famous villain in comic book history.",
+              "In the divorce, he painted his ex-wife as the villain."
+            ],
+            "historicalEvolution": "From Old French vilein, a peasant or farm worker, from Late Latin villanus, a farmhand on a villa. Upper-class contempt for peasants turned the word into \"low, base person\" and then \"criminal\" by the 14th to 16th centuries."
+          },
+          {
+            "term": "the bad guy",
+            "chinese": "坏人；反派",
+            "ipa": "/ðə ˈbæd ˌɡaɪ/",
+            "originalMeaning": "Informal: the villain in a story, or the person seen as wrong or to blame in a real situation.",
+            "synonyms": [
+              "villain",
+              "baddie"
+            ],
+            "antonyms": [
+              "the good guy"
+            ],
+            "examples": [
+              "I don't want to be the bad guy, but someone has to tell him no.",
+              "In old Westerns, the bad guy always wore a black hat."
+            ],
+            "historicalEvolution": "\"Guy\" as a word for a man is American, from the 19th century; \"bad guy\" and \"good guy\" became standard in the 20th century through Westerns and crime films."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvɪ lən",
-          "fastIpa": "ˈvɪlən",
-          "notes": "重音在第一音节；第二音节是弱音 /ən/，海报标音把第二音节写丢了，本卡按标准美式 IPA 重标。"
+          "slowIpa": "/ˈvɪl.ən/",
+          "fastIpa": "/ˈvɪlən/",
+          "carefulSpeakerGuide": "VIL-lun. Two syllables, stress on the first. Start with /v/ (top teeth on lower lip), not /w/. The second syllable is a weak schwa: say \"VIL-un,\" not \"vil-LAIN.\"",
+          "fastSpeechFeatures": [
+            "The second syllable reduces strongly; some speakers say /ˈvɪln̩/ with a syllabic n."
+          ],
+          "intonationAndChunking": "In \"He's the VILlain of the story,\" stress the first syllable and let the second fade.",
+          "keyDifference": "Don't pronounce the spelling \"-ain\" as /eɪn/; it is a weak /ən/."
         },
-        "usageNotes": "villain 有两条线：现实里指作恶的人（恶棍），虚构作品里指反派角色；夸张说法 the villain of the piece 指『某件事里的罪魁祸首』。海报 IPA 写作 ['vllan] 不完整，已订正为 ˈvɪlən。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "villain",
+              "explanation": "\"Villain\" is countable (a villain, villains) and often takes \"the\" for the main bad character: \"the villain of the movie.\" Word family: \"villainous\" (adjective), \"villainy\" (wicked behavior). The phrase \"cast someone as the villain\" means to blame them."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a man in a dark tailored coat standing in a shadowy warehouse with a cold smirk, while a frightened hostage sits tied to a chair in the background; dramatic low-key lighting like a film still. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈvɪlən/"
       }
     },
     {
       "id": "03",
       "word": "criminal",
       "chinese": "罪犯",
-      "ipa": "ˈkrɪmɪnəl",
+      "ipa": "/ˈkrɪmənl̩/",
       "image": "vocab/bad-people/03.webp",
       "analysis": {
-        "sense": "A person who has committed a crime; as an adjective, relating to crime or illegal activity.",
-        "definition": "A person who breaks the law and commits crimes; the word is used by police, courts, and news reports as the neutral, official label.",
-        "examples": [
-          "The police caught the criminal two days after the robbery.",
-          "He has a criminal record, so the company could not hire him for the job."
-        ],
-        "forms": [
-          "criminals"
-        ],
-        "wordFamily": [
-          {
-            "word": "crime",
-            "pos": "noun",
-            "chinese": "罪行；犯罪"
-          },
-          {
-            "word": "criminally",
-            "pos": "adverb",
-            "chinese": "刑事上；犯罪地"
-          }
-        ],
-        "synonyms": [
-          "offender",
-          "felon",
-          "lawbreaker"
-        ],
-        "antonyms": [
-          "law-abiding citizen"
-        ],
-        "confusables": [
-          "criminal vs crime（名词是 crime）"
-        ],
-        "history": "源自拉丁语 crimen（指控、罪行），经古法语进入英语；14 世纪起就是法律体系的核心词，美国法典、警局通报和新闻标题至今都以 criminal 为『罪犯』的标准称呼。",
-        "mnemonic": "criminal = crime（罪行）+ -inal：和罪行绑在一起的人就是罪犯；记住 crime 这个词根，criminal、crime scene 一串都通了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Criminal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "正式与日常通用的标准词，新闻、法律、口语都能用；比 crook 中性，比 felon 范围宽（felon 专指重罪犯）。"
-        },
+        "translation": "罪犯",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用法律词；美式发音三音节中间弱化，词尾带弱音 /əl/。",
+          "explanation": "Yes — \"criminal\" is the standard, neutral word in American and British English for a person who commits crimes, used by police, courts and news reports.",
           "evidence": [
-            "美国新闻与警情通报的标准用词，如 a wanted criminal",
-            "固定搭配 criminal record（犯罪记录）在美国求职背景调查中高频出现"
+            "U.S. news uses phrases like \"career criminal\" and \"violent criminals.\"",
+            "In criminal justice, \"offender\" or \"suspect\" are more precise official terms.",
+            "As an adjective it appears in \"criminal record,\" \"criminal charges\" and \"criminal justice.\""
           ]
         },
+        "terms": [
+          {
+            "term": "criminal",
+            "chinese": "罪犯",
+            "ipa": "/ˈkrɪmənəl/",
+            "originalMeaning": "A person who has committed a crime or regularly breaks the law; the general neutral label for a lawbreaker.",
+            "synonyms": [
+              "offender",
+              "lawbreaker",
+              "crook"
+            ],
+            "antonyms": [
+              "law-abiding citizen"
+            ],
+            "examples": [
+              "The police said the criminals escaped in a stolen car.",
+              "He went from petty thief to career criminal by his thirties."
+            ],
+            "historicalEvolution": "From Late Latin criminalis, from crimen, accusation or offense. It entered English as an adjective in the 15th century, and the noun for a person who commits crimes followed in the early 17th century."
+          },
+          {
+            "term": "criminal record",
+            "chinese": "犯罪记录",
+            "ipa": "/ˌkrɪmənəl ˈrɛkɚd/",
+            "originalMeaning": "An official record of a person's past arrests and convictions, which can affect jobs, housing and travel.",
+            "synonyms": [
+              "rap sheet",
+              "record"
+            ],
+            "antonyms": [
+              "clean record"
+            ],
+            "examples": [
+              "Having a criminal record made it hard for him to find a job.",
+              "The background check showed she had no criminal record."
+            ],
+            "historicalEvolution": "Formal criminal records grew with modern police forces in the 19th century; \"rap sheet\" is the informal American equivalent from the 20th century."
+          },
+          {
+            "term": "career criminal",
+            "chinese": "惯犯",
+            "ipa": "/kəˌrɪr ˈkrɪmənəl/",
+            "originalMeaning": "A person who commits crimes repeatedly over many years, as a way of life.",
+            "synonyms": [
+              "repeat offender",
+              "habitual offender"
+            ],
+            "antonyms": [
+              "first-time offender"
+            ],
+            "examples": [
+              "The suspect is a career criminal with twelve prior convictions.",
+              "Tougher sentences were aimed at career criminals."
+            ],
+            "historicalEvolution": "An American phrase from the early 20th century, using \"career\" for a lifelong occupation; it became common in sentencing debates in the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkrɪ mɪ nəl",
-          "fastIpa": "ˈkrɪmɪnəl",
-          "notes": "重音在第一音节；海报标音 ['krimmel] 把音节写错了，本卡订正为 ˈkrɪmɪnəl，三音节别读成两音节。"
+          "slowIpa": "/ˈkrɪ.mə.nəl/",
+          "fastIpa": "/ˈkrɪmənl̩/",
+          "carefulSpeakerGuide": "CRIM-i-nal. Stress on the first syllable. Keep /kr/ together. The middle and final vowels are weak schwas; end with a dark /l/, not \"nao.\"",
+          "fastSpeechFeatures": [
+            "The last syllable becomes a syllabic dark l: /ˈkrɪmənl̩/.",
+            "Some speakers shorten it to two beats: /ˈkrɪmnl̩/."
+          ],
+          "intonationAndChunking": "In \"a CAREER criminal\" the stress pattern is ca-REER CRIM-i-nal, with the strongest fall on CRIM; in \"criminal REcord,\" the noun \"record\" takes the main stress.",
+          "keyDifference": "Stress only the first syllable and reduce the rest: CRIM-uh-nl."
         },
-        "usageNotes": "criminal 既是名词（罪犯）也是形容词（犯罪的、刑事的）：criminal law 是刑法，a criminal act 是犯罪行为；日常口语里还会夸张地说 Prices here are criminal（贵得离谱），那是幽默用法，不是真指控。"
+        "grammar": {
+          "structure": "Countable noun; also an adjective",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "criminal",
+              "explanation": "As a person, \"criminal\" is countable (a criminal, criminals). As an adjective it means related to crime (\"criminal law,\" \"criminal charges\") or, informally, shockingly wrong (\"It's criminal that they charge that much\"). The adverb is \"criminally\" and the noun for the act is \"crime.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a handcuffed man in a hooded sweatshirt being led out of a building by two police officers at night, red and blue lights reflecting on wet pavement; documentary news style. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈkrɪmənl̩/"
       }
     },
     {
       "id": "04",
       "word": "scoundrel",
       "chinese": "无赖",
-      "ipa": "ˈskaʊndrəl",
+      "ipa": "/ˈskaʊndrəl/",
       "image": "vocab/bad-people/04.webp",
       "analysis": {
-        "sense": "A dishonest, unprincipled person — a rascal who treats others badly and cannot be trusted.",
-        "definition": "An old-fashioned word for a man who behaves in a dishonest or immoral way; today it often sounds literary, humorous, or deliberately old-timey.",
-        "examples": [
-          "The old movie's hero called the scoundrel out in front of the whole town.",
-          "He's a charming scoundrel — fun at dinner, but never lend him money."
-        ],
-        "forms": [
-          "scoundrels"
-        ],
-        "wordFamily": [
-          {
-            "word": "scoundrelly",
-            "pos": "adjective",
-            "chinese": "无赖的；卑鄙的"
-          }
-        ],
-        "synonyms": [
-          "rascal",
-          "rogue",
-          "villain"
-        ],
-        "antonyms": [
-          "gentleman",
-          "hero"
-        ],
-        "confusables": [
-          "scandal",
-          "counsel"
-        ],
-        "history": "来源不明的词，16 世纪出现在英语里，可能与古法语 escondre（躲藏）有关——躲躲藏藏的人；18–19 世纪小说里是骂人的高频词，如今带明显的复古色彩。",
-        "mnemonic": "scoundrel 开头的 scound- 听起来像『斯康的混蛋』？换个画面：一个总躲在阴影里使坏的人（躲藏说）——躲着使坏的就是无赖。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Scoundrel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气偏老派、文学化；现代美国人日常骂人更常用 jerk 或 crook，说 scoundrel 往往带一点幽默或复古腔，影视和小说里更常见。"
-        },
+        "translation": "无赖；恶棍",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用但都偏老派；美式发音第一音节是双元音 /aʊ/，海报标音把 aʊ 写成了 aa，本卡已订正。",
+          "explanation": "Yes — but \"scoundrel\" is old-fashioned in present-day American English; it now sounds literary or playfully dramatic, and most people would say \"jerk,\" \"creep\" or \"crook\" instead.",
           "evidence": [
-            "美国西部片和经典小说里常见的骂人词",
-            "美式发音中 -drel 弱化为 /drəl/"
+            "It appears mostly in historical novels, period dramas and jokes, as in \"You scoundrel!\"",
+            "Everyday American alternatives depend on the offense: \"jerk,\" \"sleazeball,\" \"crook.\"",
+            "It is traditionally applied to men; \"Patriotism is the last refuge of a scoundrel\" (Samuel Johnson) is a well-known quotation."
           ]
         },
+        "terms": [
+          {
+            "term": "scoundrel",
+            "chinese": "无赖；恶棍",
+            "ipa": "/ˈskaʊndrəl/",
+            "originalMeaning": "A dishonest, unprincipled person, usually a man, who cheats or treats others badly; now old-fashioned, literary or humorous.",
+            "synonyms": [
+              "rogue",
+              "rascal",
+              "cad",
+              "crook"
+            ],
+            "antonyms": [
+              "gentleman",
+              "saint"
+            ],
+            "examples": [
+              "In the novel, the charming scoundrel steals the heiress's fortune.",
+              "My grandpa jokingly calls my little brother a scoundrel whenever he steals the last cookie."
+            ],
+            "historicalEvolution": "Of uncertain origin; it appears in English in the late 16th century. Suggested links to an Old French word for hiding or to Anglo-Norman scoundre, to mock, are unproven."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskaʊn drəl",
-          "fastIpa": "ˈskaʊndrəl",
-          "notes": "重音在第一音节；ou 读双元音 /aʊ/（像『斯考』），不要按海报标音读成平直的长 a。"
+          "slowIpa": "/ˈskaʊn.drəl/",
+          "fastIpa": "/ˈskaʊndrəl/",
+          "carefulSpeakerGuide": "SCOUN-drel. Two syllables, stress on the first. \"Scoun-\" has /aʊ/ as in \"cloud\"; the /k/ after /s/ is unaspirated. The second syllable is /drəl/ with a weak vowel and dark /l/.",
+          "fastSpeechFeatures": [
+            "The /dr/ is affricated, sounding like /dʒr/.",
+            "The final /l/ is dark: /ˈskaʊndrəl/ often sounds like \"SCOUN-jruhl.\""
+          ],
+          "intonationAndChunking": "Exclaimed as \"You SCOUNdrel!\" the first syllable gets a strong rise-fall.",
+          "keyDifference": "Use /aʊ/ (as in \"how\"), not /oʊ/, and end with a dark /l/."
         },
-        "usageNotes": "scoundrel 现在多带戏谑或复古味：认真指控坏人时用 criminal/crook，写小说、开玩笑或评价历史人物时 scoundrel 很传神；它几乎只指男性。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scoundrel",
+              "explanation": "\"Scoundrel\" is countable (a scoundrel, scoundrels) and is often used in address (\"You scoundrel!\") or with \"old\" for humor (\"that old scoundrel\"). The rare adjective \"scoundrelly\" exists but is rarely used in modern American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a period-drama style 19th-century parlor, a smug man in a top hat pockets a wallet from a gentleman's coat while bowing politely; warm candle-like light, film still look. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈskaʊndrəl/"
       }
     },
     {
       "id": "05",
       "word": "rogue",
       "chinese": "流氓",
-      "ipa": "roʊɡ",
+      "ipa": "/ˈroʊɡ/",
       "image": "vocab/bad-people/05.webp",
       "analysis": {
-        "sense": "A dishonest, unprincipled person; also used for someone or something that breaks away from the group and acts unpredictably.",
-        "definition": "Originally a wandering beggar or vagrant; today it means a dishonest or mischievous person, and in phrases like go rogue, anyone who stops following the rules or the group.",
-        "examples": [
-          "The plan failed because one rogue member of the team went off and did his own thing.",
-          "In the old novel, a lovable rogue charms his way out of every trouble he causes."
-        ],
-        "forms": [
-          "rogues"
-        ],
-        "wordFamily": [
-          {
-            "word": "roguish",
-            "pos": "adjective",
-            "chinese": "流氓气的；调皮捣蛋的"
-          }
-        ],
-        "synonyms": [
-          "scoundrel",
-          "rascal",
-          "renegade"
-        ],
-        "antonyms": [
-          "team player"
-        ],
-        "confusables": [
-          "rouge（口红，法语借词，拼写近）"
-        ],
-        "history": "16 世纪出现在英语里，本是流浪汉和乞丐的黑话词，来源已不可考；从『脱离群体的流浪者』一路引申出『不守规矩、我行我素』的现代核心义。",
-        "mnemonic": "rogue 的画面是一个人脱队独行：流氓、不守规矩的人、rogue state（流氓国家）都是『不跟大家一队』——抓住『脱队』这个画面就够了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Rogue' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "指人时可贬可谑：a lovable rogue 是『让人又爱又恨的淘气鬼』；政治新闻里的 rogue state 则是严肃贬义。go rogue 是美式口语高频短语。"
-        },
+        "translation": "流氓；无赖",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；go rogue 的用法经美国政治与流行文化（如电影标题 Rogue One）扩散，是当代美式英语的招牌短语之一。",
+          "explanation": "Yes — \"rogue\" is standard but a bit literary for a dishonest person; in present-day American English it is much more common as an adjective (\"rogue state,\" \"rogue employee\") and in \"go rogue.\"",
           "evidence": [
-            "美式口语高频短语 go rogue（擅自行动、不听指挥）",
-            "美国新闻用语 rogue state（流氓国家）"
+            "For a dishonest person, Americans more often say \"crook\" or \"con man\"; \"rogue\" can sound charming, as in \"a lovable rogue.\"",
+            "News uses \"rogue\" for someone acting against their organization: \"a rogue trader,\" \"rogue officer.\"",
+            "\"Go rogue\" is a popular informal phrase for breaking away from the group's rules."
           ]
         },
+        "terms": [
+          {
+            "term": "rogue",
+            "chinese": "流氓；无赖",
+            "ipa": "/ˈroʊɡ/",
+            "originalMeaning": "A dishonest or unprincipled person, sometimes playfully a likable rascal; as an adjective, acting independently and against the rules or the group.",
+            "synonyms": [
+              "scoundrel",
+              "rascal",
+              "crook"
+            ],
+            "antonyms": [
+              "straight arrow"
+            ],
+            "examples": [
+              "Han Solo is the classic lovable rogue of the movies.",
+              "A rogue employee leaked the company's customer data."
+            ],
+            "historicalEvolution": "Recorded in the 1560s for a wandering beggar or vagrant, possibly from canting slang; its origin is uncertain. It shifted to \"dishonest person,\" then to the adjective for an animal or person that acts alone and dangerously, as in \"rogue elephant.\""
+          },
+          {
+            "term": "go rogue",
+            "chinese": "擅自行动；脱离控制",
+            "ipa": "/ˌɡoʊ ˈroʊɡ/",
+            "originalMeaning": "Informal: to stop following orders or rules and act independently, often unpredictably.",
+            "synonyms": [
+              "break ranks",
+              "go off script"
+            ],
+            "antonyms": [
+              "fall in line",
+              "follow orders"
+            ],
+            "examples": [
+              "The intern went rogue and posted a joke on the company's official account.",
+              "In the movie, an agent goes rogue to hunt down the people who framed him."
+            ],
+            "historicalEvolution": "Built on the adjective \"rogue\" for a wild animal living apart from its herd; \"go rogue\" spread in American politics and pop culture around 2008 to 2010."
+          },
+          {
+            "term": "rogue state",
+            "chinese": "流氓国家",
+            "ipa": "/ˌroʊɡ ˈsteɪt/",
+            "originalMeaning": "A country seen as breaking international law and threatening world peace; a political label, used mainly by Western governments and media.",
+            "synonyms": [
+              "pariah state",
+              "outlaw state"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The senator warned about rogue states getting nuclear weapons.",
+              "Critics say the term rogue state is used selectively."
+            ],
+            "historicalEvolution": "Popularized in U.S. foreign-policy language in the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "roʊɡ",
-          "fastIpa": "roʊɡ",
-          "notes": "只有一个音节；ou 读 /oʊ/，结尾 g 要发出来；海报标音 [roog] 用 oo 表示长音，不标准，已订正为 roʊɡ。"
+          "slowIpa": "/ˈroʊɡ/",
+          "fastIpa": "/ˈroʊɡ/",
+          "carefulSpeakerGuide": "ROHG. One syllable. Start with an American /r/ (lips rounded, tongue not touching the roof), not /l/. The vowel is the glide /oʊ/; end with a voiced /ɡ/ and don't add a vowel after it (\"ro-gue\" is wrong). The -ue is silent.",
+          "fastSpeechFeatures": [
+            "In \"go rogue,\" the two /oʊ/ vowels give a rhyming rhythm: /ɡoʊ ˈroʊɡ/.",
+            "The final /ɡ/ may be unreleased before a consonant, as in \"rogue state\": /roʊɡ̚ steɪt/."
+          ],
+          "intonationAndChunking": "In \"go ROGUE\" the stress falls on \"rogue\"; in \"rogue STATE\" and \"rogue EMployee,\" the noun takes the main stress.",
+          "keyDifference": "Say a single syllable with a silent -ue and a voiced final /ɡ/."
         },
-        "usageNotes": "rogue 的现代高频用法不是单独骂人，而是 go rogue（脱离控制、擅自行动）和作定语：rogue employee、rogue wave（疯狗浪）。海报 gloss『流氓』对应的是它最老的指人义项。"
+        "grammar": {
+          "structure": "Countable noun; also an adjective",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "rogue",
+              "explanation": "As a person, \"rogue\" is countable (a rogue, rogues), often with \"lovable\" or \"charming.\" As an adjective it goes before a noun (\"a rogue wave,\" \"rogue AI\") or after \"go.\" Related words: \"roguish\" (playfully mischievous), \"rogues' gallery\" (a collection of photos of criminals or villains)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a charming man in a leather jacket winking as he slips a playing card out of his sleeve at a poker table, the other players unaware; warm dim saloon-style lighting, film still look. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈroʊɡ/"
       }
     },
     {
       "id": "06",
       "word": "thief",
       "chinese": "小偷",
-      "ipa": "θif",
+      "ipa": "/ˈθif/",
       "image": "vocab/bad-people/06.webp",
       "analysis": {
-        "sense": "A person who steals things that belong to someone else, usually secretly and without violence.",
-        "definition": "Someone who takes another person's property without permission; unlike a robber, a thief usually avoids being seen and does not use force.",
-        "examples": [
-          "A thief stole her bike from outside the station.",
-          "The store installed cameras to catch thieves who were taking merchandise."
-        ],
-        "forms": [
-          "thieves"
-        ],
-        "wordFamily": [
-          {
-            "word": "theft",
-            "pos": "noun",
-            "chinese": "盗窃"
-          },
-          {
-            "word": "steal",
-            "pos": "verb",
-            "chinese": "偷窃"
-          }
-        ],
-        "synonyms": [
-          "burglar",
-          "shoplifter",
-          "pickpocket"
-        ],
-        "antonyms": [
-          "owner"
-        ],
-        "confusables": [
-          "thief vs robber（抢劫用暴力）",
-          "thief vs theft（人 vs 行为）"
-        ],
-        "history": "源自古英语 theof，是日耳曼语族的古老词根，与德语 Dieb 同源；一千多年来一直是英语里『偷东西的人』的基本词，复数的不规则变化 thieves 保留至今。",
-        "mnemonic": "thief 的复数是 thieves：f 变 v 再加 es——偷东西的人连拼写都要『变个样』，记住这个不规则复数就记住了这个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Thief' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常最基本的『偷东西的人』，口语书面都通用；语气是直白的事实指控，不带脏字。"
-        },
+        "translation": "小偷；窃贼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；开头 th 读清辅音 /θ/，海报标音把 θ 写成了 B 形符号，本卡按标准 IPA 写作 θif。",
+          "explanation": "Yes — \"thief\" is the standard word in all English for someone who steals, especially secretly and without violence.",
           "evidence": [
-            "美国日常新闻与生活对话中的基本词，如 car thief",
-            "固定说法 Stop, thief! 是影视里的经典喊句"
+            "Americans say \"car thief,\" \"identity thief\" and \"porch pirate\" (a modern slang word for package thieves).",
+            "U.S. law separates theft (larceny) from robbery, which involves force or threats.",
+            "\"Thief\" is also an insult for someone who overcharges: \"That mechanic is a thief.\""
           ]
         },
+        "terms": [
+          {
+            "term": "thief",
+            "chinese": "小偷；窃贼",
+            "ipa": "/ˈθif/",
+            "originalMeaning": "A person who steals someone else's property, usually secretly and without using force or threats.",
+            "synonyms": [
+              "burglar",
+              "shoplifter",
+              "pickpocket"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A thief broke into my car and took my laptop.",
+              "Police caught the identity thief after he used a stolen card at a gas station."
+            ],
+            "historicalEvolution": "From Old English þeof, a Germanic word shared with German Dieb. It has meant someone who steals since the earliest English records."
+          },
+          {
+            "term": "identity theft",
+            "chinese": "身份盗窃",
+            "ipa": "/aɪˈdɛnəɾi ˌθɛft/",
+            "originalMeaning": "The crime of stealing someone's personal information, such as a Social Security number, to open accounts, borrow money or commit fraud in their name.",
+            "synonyms": [
+              "identity fraud"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After the data breach, thousands of customers were at risk of identity theft.",
+              "She spent months fixing her credit after an identity theft."
+            ],
+            "historicalEvolution": "The term arose in the U.S. in the 1960s to 1990s and became a federal crime in 1998, as credit records and online banking spread."
+          },
+          {
+            "term": "like a thief in the night",
+            "chinese": "神不知鬼不觉地",
+            "ipa": "/laɪk ə ˈθif ɪn ðə ˈnaɪt/",
+            "originalMeaning": "Idiom: suddenly, secretly and without warning.",
+            "synonyms": [
+              "without warning",
+              "on the sly"
+            ],
+            "antonyms": [
+              "openly"
+            ],
+            "examples": [
+              "The landlord moved out like a thief in the night, leaving unpaid bills.",
+              "Middle age crept up on me like a thief in the night."
+            ],
+            "historicalEvolution": "From the New Testament, where the day of the Lord is said to come \"as a thief in the night\"; the phrase entered general English through the King James Bible of 1611."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "θif",
-          "fastIpa": "θif",
-          "notes": "只有一个音节；开头是咬舌的清辅音 /θ/，舌尖要轻触上齿；结尾 f 别读成汉语式的『夫』重音。"
+          "slowIpa": "/ˈθif/",
+          "fastIpa": "/ˈθif/",
+          "carefulSpeakerGuide": "THEEF. One syllable. Start with /θ/: put the tongue tip lightly between the teeth and blow, not /s/ (\"sief\") or /f/ (\"fief\"). Long tense /i/, ending in a clear /f/.",
+          "fastSpeechFeatures": [
+            "The plural \"thieves\" changes /f/ to /v/: /θivz/.",
+            "In \"car thief,\" the /r/ runs into /θ/ with no break."
+          ],
+          "intonationAndChunking": "In \"CAR thief\" and \"iDENtity thief,\" the first part of the compound carries the stress.",
+          "keyDifference": "Make a real /θ/ with the tongue between the teeth; \"sief\" or \"tief\" is the main error."
         },
-        "usageNotes": "thief 家族要分清：thief 泛指小偷，burglar 是入室盗窃者，shoplifter 是在商店顺手牵羊的人，pickpocket 是扒手，robber 则是用暴力或威胁抢劫的人——thief 本人通常不出面用强。"
+        "grammar": {
+          "structure": "Countable noun with an irregular plural",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "thief",
+              "explanation": "\"Thief\" has an irregular plural: \"thieves\" (f becomes v). The verb is \"steal\" (steal, stole, stolen), not \"thieve,\" which is rare. The crime is \"theft,\" and a theft without force differs from \"robbery\" (force or threat) and \"burglary\" (breaking into a building)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a man in a hoodie quietly lifting a package off a suburban front porch and glancing over his shoulder, captured from a slightly high doorbell-camera angle; natural afternoon light. No illustration, animation, 3D render, text, captions, logos or watermarks; no timestamp overlay.",
+        "naturalSpeechIpa": "/ˈθif/"
       }
     },
     {
       "id": "07",
       "word": "liar",
       "chinese": "说谎者",
-      "ipa": "ˈlaɪɚ",
+      "ipa": "/ˈlaɪɚ/",
       "image": "vocab/bad-people/07.webp",
       "analysis": {
-        "sense": "A person who tells lies — someone you cannot trust to tell the truth.",
-        "definition": "A person who habitually tells lies; liar attacks someone's honesty directly and is a serious accusation in any setting.",
-        "forms": [
-          "liars"
-        ],
-        "wordFamily": [
-          {
-            "word": "lie",
-            "pos": "verb/noun",
-            "chinese": "说谎；谎言"
-          },
-          {
-            "word": "lying",
-            "pos": "noun/adjective",
-            "chinese": "说谎（行为）"
-          }
-        ],
-        "synonyms": [
-          "fibber（小谎者，语气轻）",
-          "deceiver"
-        ],
-        "antonyms": [
-          "truth-teller",
-          "honest person"
-        ],
-        "confusables": [
-          "liar vs lyre（里拉琴）",
-          "liar vs lawyer（近音误听）"
-        ],
-        "examples": [
-          "He's a liar — don't believe a word he says.",
-          "She called him a liar to his face in front of everyone."
-        ],
-        "history": "源自古英语 leogere，由动词 leogan（说谎）派生，是英语里最古老的『说谎者』一词；一千多年来词形几乎没变，因为指控别人说谎这件事，从古至今都是最伤信任的指控之一。",
-        "mnemonic": "liar 的核心是 lie（谎言）加 -ar：满嘴 lie 的人就是 liar——注意结尾是 -ar 不是 -er，这是它最容易拼错的地方，记住『说谎者的结尾与众不同』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Liar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "不是脏话，但属于严肃指控：当面说 You're a liar 等于公开宣战，职场和法庭语境里都可能引发严重后果。"
-        },
+        "translation": "说谎者；骗子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美式发音词尾是儿化弱音 /ˈlaɪɚ/，海报标音用的是英式式写法，本卡已按美式订正。",
+          "explanation": "Yes — \"liar\" is the standard word in all English for someone who tells lies; in America, calling someone a liar to their face is a strong accusation.",
           "evidence": [
-            "美国口语里 Liar, liar, pants on fire 是儿童押韵嘲谑语",
-            "政治和新闻语境里 liar 是高频指控词"
+            "Americans say \"You're a liar!\" in heated arguments; in polite settings they soften it to \"That's not true.\"",
+            "Fixed phrases include \"pathological liar,\" \"compulsive liar\" and \"liar, liar, pants on fire\" (a children's taunt).",
+            "Softer American alternatives: \"He's not being honest,\" \"She stretched the truth.\""
           ]
         },
+        "terms": [
+          {
+            "term": "liar",
+            "chinese": "说谎者；骗子",
+            "ipa": "/ˈlaɪɚ/",
+            "originalMeaning": "A person who tells lies, especially habitually, so that they cannot be trusted to tell the truth.",
+            "synonyms": [
+              "fibber",
+              "deceiver",
+              "fabricator"
+            ],
+            "antonyms": [
+              "truth-teller"
+            ],
+            "examples": [
+              "I can't believe I trusted him; he's a total liar.",
+              "Kids who are caught lying once aren't necessarily liars."
+            ],
+            "historicalEvolution": "From Old English leogere, from leogan, to tell a lie. The spelling with -ar instead of the usual agent ending -er became standard in early modern English."
+          },
+          {
+            "term": "pathological liar",
+            "chinese": "病态说谎者",
+            "ipa": "/ˌpæθəˈlɑdʒɪkəl ˈlaɪɚ/",
+            "originalMeaning": "A person who lies constantly, often for no clear reason; used loosely in everyday speech and more strictly in psychology.",
+            "synonyms": [
+              "compulsive liar",
+              "habitual liar"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My ex was a pathological liar; he even lied about what he ate for lunch.",
+              "The detective realized the witness was a pathological liar."
+            ],
+            "historicalEvolution": "The idea of \"pathological lying\" was described by German psychiatrists in the 1890s; the English phrase became common in American speech in the 20th century."
+          },
+          {
+            "term": "call someone a liar",
+            "chinese": "指责某人说谎",
+            "ipa": "/ˈkɔl ˌsʌmwʌn ə ˈlaɪɚ/",
+            "originalMeaning": "To openly accuse someone of lying; often heard as \"Are you calling me a liar?\"",
+            "synonyms": [
+              "accuse someone of lying"
+            ],
+            "antonyms": [
+              "take someone at their word"
+            ],
+            "examples": [
+              "Are you calling me a liar?",
+              "I'm not calling you a liar, but your story doesn't add up."
+            ],
+            "historicalEvolution": "\"Call\" with a noun meaning to name someone as that, as in \"call someone a fool,\" is old English usage; \"Are you calling me a liar?\" is a stock confrontational line in modern American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlaɪ ɚ",
-          "fastIpa": "ˈlaɪɚ",
-          "notes": "重音在第一音节；li- 读双元音 /aɪ/，词尾弱化带 r 音。"
+          "slowIpa": "/ˈlaɪ.ɚ/",
+          "fastIpa": "/ˈlaɪɚ/",
+          "carefulSpeakerGuide": "LIE-er. Two syllables in careful speech: the /aɪ/ of \"lie\" then an r-colored schwa /ɚ/. Start with a clear /l/. It sounds the same as \"lyre.\"",
+          "fastSpeechFeatures": [
+            "In fast speech it can sound like one syllable: /laɪɚ/ → /lɑɪr/.",
+            "In \"calling me a liar,\" \"a\" reduces to a schwa that links: /ə ˈlaɪɚ/."
+          ],
+          "intonationAndChunking": "In \"Are you calling me a LIAR?\" the final word gets a rising, challenging intonation.",
+          "keyDifference": "Finish with an American r-colored /ɚ/, not \"lie-ya.\""
         },
-        "usageNotes": "⚠️ 海报 gloss 写『骗子』，不准确：骗子更接近 cheat/con artist（骗取财物），liar 只指『说谎的人』，本卡 chinese 订正为『说谎者』，IPA 亦按美式重标为 ˈlaɪɚ。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "liar",
+              "explanation": "\"Liar\" is countable (a liar, liars) and is spelled -ar, a common spelling error. It comes from \"lie\" (to say something false: lie, lied, lied). Adjectives before it intensify: \"a terrible liar\" means someone bad at lying, while \"a big liar\" means someone who lies a lot."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a woman at a kitchen table holding up her phone showing a photo to her husband, who looks away guiltily with his hands raised; natural evening light, tense mood. No illustration, animation, 3D render, text, captions, logos or watermarks; the phone screen shows no readable text.",
+        "naturalSpeechIpa": "/ˈlaɪɚ/"
       }
     },
     {
       "id": "08",
       "word": "cheat",
       "chinese": "欺骗者",
-      "ipa": "tʃit",
+      "ipa": "/ˈtʃit̚/",
       "image": "vocab/bad-people/08.webp",
       "analysis": {
-        "sense": "A person who cheats — who breaks the rules in a game, exam, or relationship to gain an unfair advantage.",
-        "definition": "As a noun, a person who acts dishonestly to win or gain something; as a verb, to break rules or be unfaithful in a relationship.",
-        "forms": [
-          "cheats"
-        ],
-        "wordFamily": [
-          {
-            "word": "cheater",
-            "pos": "noun",
-            "chinese": "作弊者（美式口语更常用）"
-          },
-          {
-            "word": "cheating",
-            "pos": "noun",
-            "chinese": "作弊；出轨"
-          }
-        ],
-        "synonyms": [
-          "cheater",
-          "fraud",
-          "con artist（骗财时）"
-        ],
-        "antonyms": [
-          "fair player",
-          "honest person"
-        ],
-        "confusables": [
-          "cheat vs cheap",
-          "sheet（床单，近音）"
-        ],
-        "examples": [
-          "Nobody plays cards with him anymore — he's a cheat.",
-          "She found out he was cheating on her and left."
-        ],
-        "history": "源自中古英语 cheten，与 escheat（无主财产充公）同源，本是法律词，指财产被没收；因为经手充公财产的官员常被怀疑从中渔利，cheat 逐渐沾上『不诚实』义，17 世纪后固定为『作弊（者）』。",
-        "mnemonic": "cheat 和 eat 只差一个 ch：考试时偷偷『吃』小抄的人就是 cheat——把『偷吃答案』的画面和这个词绑在一起。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Cheat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性贬义词，学校、比赛、感情语境都常用；指控作弊是严肃指控，说出口前要有把握。"
-        },
+        "translation": "作弊者；骗子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；提醒一句：指『作弊的人』时美国口语更常说 cheater，cheat 作名词指人在美式日常对话里稍少，但完全能懂、考试作弊语境里很常见。",
+          "explanation": "Yes — \"cheat\" as a noun for a dishonest person is understood in American English, but Americans much more often say \"cheater,\" especially for someone who cheats in games, school or relationships.",
           "evidence": [
-            "美国校园语境里 cheat sheet 是合法的『小抄（备忘单）』，与作弊义要分清",
-            "美式口语里 cheat on someone 是『感情出轨』的高频说法"
+            "\"Cheater\" is the dominant American noun: \"He's a cheater,\" \"cheaters never win.\"",
+            "The noun \"cheat\" for a person is more common in British English, though Americans use it too.",
+            "For an unfaithful partner, Americans say \"He cheated on me\" and \"a cheater.\""
           ]
         },
+        "terms": [
+          {
+            "term": "cheat",
+            "chinese": "作弊者；骗子",
+            "ipa": "/ˈtʃit/",
+            "originalMeaning": "As a noun, a person who acts dishonestly to gain an advantage, as in games, exams or business; as a verb, to break rules dishonestly or to be unfaithful to a partner.",
+            "synonyms": [
+              "cheater",
+              "swindler",
+              "con artist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The poker player was exposed as a cheat and banned from the casino.",
+              "She refused to cheat on the final, even though everyone else had the answers."
+            ],
+            "historicalEvolution": "A shortening of \"escheat,\" the reversion of property to the crown or a lord; officials' dishonest seizures of such property led to the sense of defrauding by the 16th century."
+          },
+          {
+            "term": "cheat on",
+            "chinese": "对……不忠；出轨",
+            "ipa": "/ˈtʃit ˌɑn/",
+            "originalMeaning": "To be sexually or romantically unfaithful to a partner; also, informally, to stray from a diet or plan (\"cheat on my diet\").",
+            "synonyms": [
+              "be unfaithful to",
+              "two-time",
+              "step out on"
+            ],
+            "antonyms": [
+              "be faithful to"
+            ],
+            "examples": [
+              "He found out his girlfriend had been cheating on him for months.",
+              "I cheated on my diet with a slice of cheesecake."
+            ],
+            "historicalEvolution": "The sense of being unfaithful to a partner is American, from the early 20th century; it is now the most common meaning of \"cheat\" in casual speech."
+          },
+          {
+            "term": "cheater",
+            "chinese": "作弊者；出轨的人",
+            "ipa": "/ˈtʃiɾɚ/",
+            "originalMeaning": "The usual American noun for a person who cheats, in games, school or relationships.",
+            "synonyms": [
+              "cheat",
+              "two-timer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Nobody wants to play cards with a cheater.",
+              "Once a cheater, always a cheater, my mom says."
+            ],
+            "historicalEvolution": "Middle English chetour meant an escheat officer; the general sense of a person who cheats developed later, and \"cheater\" became the dominant American noun in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʃit",
-          "fastIpa": "tʃit",
-          "notes": "只有一个音节；开头 ch 读 /tʃ/，海报的 tj 写法是自创记音，本卡按标准 IPA 重标。"
+          "slowIpa": "/ˈtʃit/",
+          "fastIpa": "/ˈtʃit̚/",
+          "carefulSpeakerGuide": "CHEET. One syllable with a long, tense /i/, so it never sounds like \"chit.\" Start with a clear /tʃ/ and end with /t/.",
+          "fastSpeechFeatures": [
+            "The final /t/ is often unreleased: /tʃit̚/.",
+            "In \"cheater\" and \"cheating,\" the /t/ flaps: /ˈtʃiɾɚ/, /ˈtʃiɾɪŋ/."
+          ],
+          "intonationAndChunking": "In \"He CHEATed on me,\" the verb carries the stress; \"on\" stays light.",
+          "keyDifference": "Keep the /i/ long and tense, and flap the t in \"cheater\" and \"cheating.\""
         },
-        "usageNotes": "⚠️ 海报 IPA 写 [tjiːt] 为自创标音，本卡订正为 tʃit。cheat 的三个高频义要分清：考试作弊（cheat on a test）、游戏作弊（cheat in a game）、感情出轨（cheat on your partner）。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cheat",
+              "explanation": "As a person, \"cheat\" is countable (a cheat, cheats), but Americans more often use \"cheater.\" The verb is regular (cheat, cheated, cheating), takes \"on\" for a test or partner (\"cheat on a test,\" \"cheat on her\"), and \"out of\" for what is lost (\"cheated me out of $500\"). \"Cheat sheet\" and \"cheat code\" are common compounds."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a high school student during an exam secretly reading notes hidden under his sleeve while a teacher walks up behind him; bright classroom daylight, shallow depth of field. No illustration, animation, 3D render, text, captions, logos or watermarks; any notes are blurred and unreadable.",
+        "naturalSpeechIpa": "/ˈtʃit̚/"
       }
     },
     {
       "id": "09",
       "word": "fraud",
       "chinese": "骗子",
-      "ipa": "frɔd",
+      "ipa": "/ˈfrɑd/",
       "image": "vocab/bad-people/09.webp",
       "analysis": {
-        "sense": "A person who is not what they claim to be — someone who deceives others, especially to take their money or trust.",
-        "definition": "Used about a person, a fraud is someone whose identity, skills, or claims are fake: an impostor who pretends to be qualified, honest, or successful in order to gain money, work, or admiration.",
-        "examples": [
-          "The 'doctor' turned out to be a fraud — he had never been to medical school.",
-          "She worried that everyone would find out she was a fraud who didn't deserve the job."
-        ],
-        "forms": [
-          "frauds"
-        ],
-        "wordFamily": [
-          {
-            "word": "fraudulent",
-            "pos": "adjective",
-            "chinese": "欺诈的；冒牌的"
-          },
-          {
-            "word": "defraud",
-            "pos": "verb",
-            "chinese": "诈骗；骗取"
-          },
-          {
-            "word": "fraudster",
-            "pos": "noun",
-            "chinese": "诈骗犯"
-          }
-        ],
-        "synonyms": [
-          "impostor",
-          "con artist",
-          "fake"
-        ],
-        "antonyms": [
-          "genuine expert"
-        ],
-        "confusables": [
-          "fraud（行为/罪名）vs fraud（人）",
-          "fraud vs frog（近音玩笑）"
-        ],
-        "history": "源自拉丁语 fraus（欺骗、伤害），经古法语 fraude 进入英语；本是法律词，指欺诈行为本身，后来英语把『搞欺诈的人』也直接叫 a fraud，是典型的行为转指人的用法。",
-        "mnemonic": "fraud 先记行为（欺诈），再转一格记人：整个人就是一场骗局的人，本身就是 a fraud——『人即骗局』是这个义项的画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fraud' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "指人时语气严厉但不是脏话，新闻、自嘲（imposter syndrome 语境）都常见；指行为时则是正式法律词。"
-        },
+        "translation": "骗子；冒牌货",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；本卡收的是『人』的义项，美式职场和媒体里 I feel like a fraud（冒名顶替感）是非常高频的自嘲说法。",
+          "explanation": "Yes — \"fraud\" for a person who pretends to be something they are not is common in American English, from casual insults to news coverage.",
           "evidence": [
-            "美式职场语境高频说法 feel like a fraud（冒名顶替综合征）",
-            "美国新闻里把假专家、假富豪称为 a fraud"
+            "Americans say \"He's a fraud\" for fake experts, faith healers or self-help gurus.",
+            "\"I feel like a fraud\" is how people describe impostor syndrome at work.",
+            "\"Fraud\" also names the crime itself (wire fraud, insurance fraud), which context separates from the person."
           ]
         },
+        "terms": [
+          {
+            "term": "fraud",
+            "chinese": "骗子；冒牌货",
+            "ipa": "/ˈfrɔd/",
+            "originalMeaning": "A person who deceives others by pretending to be what they are not, such as qualified, honest or successful, usually to gain money, work or admiration.",
+            "synonyms": [
+              "impostor",
+              "fake",
+              "phony",
+              "con artist"
+            ],
+            "antonyms": [
+              "the real deal"
+            ],
+            "examples": [
+              "The so-called financial guru turned out to be a fraud.",
+              "Even after the promotion, she sometimes felt like a fraud."
+            ],
+            "historicalEvolution": "From Latin fraus, fraud-, deceit or injury, through Old French. It entered English in the 14th century for deceit; the use for a person who is an impostor dates from the 19th century."
+          },
+          {
+            "term": "con artist",
+            "chinese": "骗子",
+            "ipa": "/ˈkɑn ˌɑrɾɪst/",
+            "originalMeaning": "A person who tricks people out of money by first gaining their trust; the everyday American word for a swindler.",
+            "synonyms": [
+              "con man",
+              "scammer",
+              "swindler"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The con artist posed as a contractor and took the deposit.",
+              "My grandparents almost lost their savings to a con artist on the phone."
+            ],
+            "historicalEvolution": "\"Con\" is short for \"confidence,\" from the 19th-century American \"confidence man,\" who won a victim's trust before cheating them; \"con artist\" is recorded from the 1930s."
+          },
+          {
+            "term": "commit fraud",
+            "chinese": "实施诈骗",
+            "ipa": "/kəˌmɪt ˈfrɔd/",
+            "originalMeaning": "To carry out the crime of fraud, gaining money or advantage through deliberate deception.",
+            "synonyms": [
+              "defraud",
+              "scam"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The CEO was charged with conspiracy to commit fraud.",
+              "Lying on an insurance claim is a way to commit fraud."
+            ],
+            "historicalEvolution": "\"Commit\" with crimes (commit murder, commit fraud) is standard legal English from the 16th century on."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "frɔd",
-          "fastIpa": "frɔd",
-          "notes": "单音节；au 读 /ɔ/，海报标音 [fro:d] 是英式长音写法，美式读法同为 frɔd，本卡按美式 IPA 标注。"
+          "slowIpa": "/ˈfrɔd/",
+          "fastIpa": "/ˈfrɑd/",
+          "carefulSpeakerGuide": "FRAWD. One syllable. Start with /fr/ (no vowel between f and r). The vowel is /ɔ/ or, for many Americans, /ɑ/ as in \"father\"; it is not /aʊ/ like \"loud.\" End with a voiced /d/.",
+          "fastSpeechFeatures": [
+            "Many Americans merge /ɔ/ and /ɑ/, so it sounds like \"frahd.\"",
+            "The final /d/ is often unreleased before a consonant, as in \"fraud case.\""
+          ],
+          "intonationAndChunking": "In \"He's a FRAUD,\" the word takes the final, falling stress; in \"WIRE fraud\" the first part of the compound is stressed.",
+          "keyDifference": "Don't read \"au\" as /aʊ/; say \"frawd\" or \"frahd.\""
         },
-        "usageNotes": "⚠️ 本卡收的是 fraud 指『人』的义项（骗子、冒牌货），与已上线《诈骗》《贪污贿赂》主题中 fraud『欺诈』（行为/罪名）义项不同：说行为用 commit fraud，说人用 be a fraud。说自己是冒牌货的固定自嘲是 I feel like such a fraud。"
+        "grammar": {
+          "structure": "Countable noun (person); uncountable noun (crime)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fraud",
+              "explanation": "For a person, \"fraud\" is countable: \"a fraud,\" \"frauds.\" For the crime it is usually uncountable: \"accused of fraud,\" \"tax fraud.\" Word family: \"fraudulent\" (adjective), \"defraud\" (verb: \"defraud investors\"), \"fraudster\" (British-leaning word for a criminal who commits fraud)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a smiling man in a flashy suit on a seminar stage holding out his hands to an audience, while an investigator in the back row quietly photographs him with a phone; stage lighting, documentary feel. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈfrɑd/"
       }
     },
     {
       "id": "10",
       "word": "gangster",
       "chinese": "黑帮成员",
-      "ipa": "ˈɡæŋstɚ",
+      "ipa": "/ˈɡæŋstɚ/",
       "image": "vocab/bad-people/10.webp",
       "analysis": {
-        "sense": "A member of an organized group of criminals, especially one involved in violence, drugs, or illegal business.",
-        "definition": "A member of a criminal gang; the word is tied to organized crime — mafias, cartels, and street gangs — rather than to a lone person doing something bad.",
-        "examples": [
-          "The movie follows a young gangster who rises through the ranks of the mob.",
-          "Police arrested several gangsters after a year-long investigation."
-        ],
-        "forms": [
-          "gangsters"
-        ],
-        "wordFamily": [
-          {
-            "word": "gang",
-            "pos": "noun",
-            "chinese": "帮派；一伙人"
-          },
-          {
-            "word": "mobster",
-            "pos": "noun",
-            "chinese": "黑手党成员"
-          }
-        ],
-        "synonyms": [
-          "mobster",
-          "hoodlum",
-          "thug"
-        ],
-        "antonyms": [
-          "law-abiding citizen"
-        ],
-        "confusables": [
-          "gangster vs gangsta（嘻哈文化拼法）"
-        ],
-        "history": "由 gang（帮派）加 -ster 构成，20 世纪初随美国城市黑帮兴起而流行；禁酒时期的芝加哥黑帮（如 Al Capone）让 gangster 成为美国犯罪文化的标志词。",
-        "mnemonic": "gangster = gang（帮派）+ ster（……的人）：在帮派里混的人——先记住 gang，gangster 和 mobster 一起拿下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Gangster' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻、影视语境的标准词；日常对话里也可开玩笑地形容打扮或做派很『黑帮范儿』，但指真人时是严肃的犯罪指控。"
-        },
+        "translation": "黑帮成员；歹徒",
         "americanEnglish": {
           "status": "american",
-          "explanation": "这个词的文化原型就是美国黑帮：禁酒时期的芝加哥黑帮和好莱坞黑帮片（gangster movie）把它固定为美式英语的代表词。",
+          "explanation": "Yes — \"gangster\" is an American word that recalls the Prohibition-era Mafia of Al Capone; for present-day street crime Americans more often say \"gang member\" or \"gangbanger.\"",
           "evidence": [
-            "好莱坞 gangster film（黑帮片）是美国经典片种",
-            "美国新闻中 gang member / gangster 为执法语境常用词"
+            "The word is American in origin (late 19th century) and central to Hollywood \"gangster movies.\"",
+            "News reports on modern street crime usually say \"gang member\" or \"gang-affiliated.\"",
+            "In slang, \"gangsta\" or \"gangster\" can mean tough or cool, as in hip-hop."
           ]
         },
+        "terms": [
+          {
+            "term": "gangster",
+            "chinese": "黑帮成员；歹徒",
+            "ipa": "/ˈɡæŋstɚ/",
+            "originalMeaning": "A member of an organized group of violent criminals, especially in the Mafia or a similar crime organization.",
+            "synonyms": [
+              "mobster",
+              "gang member",
+              "thug"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Al Capone was the most famous gangster in Chicago.",
+              "The film follows a young gangster who wants out of the mob."
+            ],
+            "historicalEvolution": "Formed in American English in the 1890s from \"gang\" plus the suffix -ster. It became famous during Prohibition in the 1920s, when bootlegging gangs fought over territory."
+          },
+          {
+            "term": "mobster",
+            "chinese": "黑手党成员",
+            "ipa": "/ˈmɑbstɚ/",
+            "originalMeaning": "A member of the Mob, meaning organized crime such as the American Mafia.",
+            "synonyms": [
+              "gangster",
+              "mafioso",
+              "wiseguy"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The mobster was sentenced to life in prison for racketeering.",
+              "My uncle loves old mobster movies like The Godfather."
+            ],
+            "historicalEvolution": "From \"the mob,\" American slang for organized crime by the 1920s, plus -ster; \"mobster\" is recorded from the 1910s to 1920s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡæŋ stɚ",
-          "fastIpa": "ˈɡæŋstɚ",
-          "notes": "重音在第一音节；ng 读 /ŋ/ 不要读成 n+g 两个音；海报标音把 æ 写成了 ee，已订正为 ˈɡæŋstɚ。"
+          "slowIpa": "/ˈɡæŋ.stɚ/",
+          "fastIpa": "/ˈɡæŋstɚ/",
+          "carefulSpeakerGuide": "GANG-ster. Stress the first syllable, with the open /æ/ of \"cat\" before /ŋ/ (many Americans raise it toward \"gayng\"). Go from /ŋ/ straight to /st/ with no /ɡ/ sound in between. End with r-colored /ɚ/.",
+          "fastSpeechFeatures": [
+            "Before /ŋ/, American /æ/ is often raised toward /eɪ/: /ˈɡeɪŋstɚ/.",
+            "In slang, the ending can be pronounced /stə/, written \"gangsta.\""
+          ],
+          "intonationAndChunking": "In \"a GANGster movie,\" the first syllable carries the main stress of the compound.",
+          "keyDifference": "Say /ŋst/ without a hard /ɡ/: GANG-ster, not \"gang-ga-ster.\""
         },
-        "usageNotes": "⚠️ 海报 gloss 写『歹徒』太宽泛：歹徒可以是任何坏人，gangster 特指有组织的帮派成员，本卡 chinese 订正为『黑帮成员』。近义词 mobster 专指黑手党（the Mob）成员，thug 则指打手型的暴徒。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "gangster",
+              "explanation": "\"Gangster\" is countable (a gangster, gangsters) and often works as a noun modifier: \"gangster movie,\" \"gangster rap.\" The suffix -ster marks a person linked to an activity, as in \"mobster,\" \"trickster,\" \"fraudster.\" The group is a \"gang\" or \"the mob.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a 1920s-style man in a pinstriped suit and fedora standing beside a vintage black car in a dark alley, flanked by two bodyguards; moody streetlight, film still look. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈɡæŋstɚ/"
       }
     },
     {
       "id": "11",
       "word": "bandit",
       "chinese": "强盗",
-      "ipa": "ˈbændɪt",
+      "ipa": "/ˈbændɪt̚/",
       "image": "vocab/bad-people/11.webp",
       "analysis": {
-        "sense": "An outlaw who robs people, especially travelers, often as part of a group operating outside towns.",
-        "definition": "A robber who lives outside the law, traditionally in wild or rural areas; the classic image is the armed bandit of Westerns and adventure stories who ambushes travelers.",
-        "examples": [
-          "In the old story, bandits stopped the coach and demanded everyone's gold.",
-          "Armed bandits robbed a bus on the mountain road last night."
-        ],
-        "forms": [
-          "bandits"
-        ],
-        "wordFamily": [
-          {
-            "word": "outlaw",
-            "pos": "noun",
-            "chinese": "法外之徒；逃犯"
-          }
-        ],
-        "synonyms": [
-          "outlaw",
-          "robber",
-          "highwayman"
-        ],
-        "antonyms": [
-          "lawman",
-          "sheriff"
-        ],
-        "confusables": [
-          "bandit vs bandage（绷带）"
-        ],
-        "history": "源自意大利语 bandito（被放逐的人），来自 bandire（宣布放逐）；被官方放逐、流落山野的人靠抢劫为生，bandit 的『占山为王的强盗』画面就是这么来的。",
-        "mnemonic": "bandit 里藏着 ban（禁止、放逐）：被放逐（ban）出城的人落草为寇——ban 加上『人』，就是强盗。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Bandit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "现代新闻里仍用于武装抢劫团伙，但日常语境更多带西部片、冒险故事的画面感；美国人日常说抢劫者更常用 robber。"
-        },
+        "translation": "土匪；强盗",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国西部片文化让 bandit 的强盗形象深入人心，美式发音重音在第一音节。",
+          "explanation": "Yes — \"bandit\" is standard in American and British English for an armed robber operating outside towns, but today it sounds historical or foreign-setting; Americans also use it jokingly and in \"make out like a bandit.\"",
           "evidence": [
-            "美国西部片中的经典角色形象，如 masked bandit",
-            "美式英语习语 make out like a bandit（大捞一笔）"
+            "Americans picture Western outlaws or mountain robbers; for modern crime they say \"robber\" or \"armed robber.\"",
+            "\"One-armed bandit\" is a joking name for a slot machine.",
+            "\"Make out like a bandit\" (to profit hugely) is a common American idiom."
           ]
         },
+        "terms": [
+          {
+            "term": "bandit",
+            "chinese": "土匪；强盗",
+            "ipa": "/ˈbændɪt/",
+            "originalMeaning": "A robber, usually one of an armed gang, who attacks travelers in wild or remote areas and lives outside the law.",
+            "synonyms": [
+              "outlaw",
+              "brigand",
+              "highwayman"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bandits ambushed the stagecoach on the mountain pass.",
+              "The travel warning mentions bandits on remote rural roads."
+            ],
+            "historicalEvolution": "From Italian bandito, an outlaw, past participle of bandire, to banish or proclaim. It entered English in the late 16th century for an outlaw banished by public proclamation who lived by robbery."
+          },
+          {
+            "term": "make out like a bandit",
+            "chinese": "大赚一笔",
+            "ipa": "/ˌmeɪk ˈaʊt laɪk ə ˈbændɪt/",
+            "originalMeaning": "Informal American idiom: to gain a lot of money or benefit, especially easily or at others' expense.",
+            "synonyms": [
+              "clean up",
+              "rake it in",
+              "hit the jackpot"
+            ],
+            "antonyms": [
+              "lose your shirt"
+            ],
+            "examples": [
+              "We made out like a bandit at the yard sale.",
+              "Investors who bought early made out like bandits."
+            ],
+            "historicalEvolution": "American slang from the mid-20th century, combining \"make out\" (to do well) with the image of a robber escaping with loot."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbæn dɪt",
-          "fastIpa": "ˈbændɪt",
-          "notes": "重音在第一音节；海报标音把 æ 写成长音 ee、把 ɪ 写成 i，已按标准美式 IPA 订正为 ˈbændɪt。"
+          "slowIpa": "/ˈbæn.dɪt/",
+          "fastIpa": "/ˈbændɪt̚/",
+          "carefulSpeakerGuide": "BAN-dit. Stress on the first syllable with the open /æ/ of \"cat,\" nasalized before /n/. The second syllable is a short /ɪ/, ending in /t/.",
+          "fastSpeechFeatures": [
+            "The final /t/ is often unreleased: /ˈbændɪt̚/.",
+            "In \"like a bandit,\" \"like a\" links: /laɪkə ˈbændɪt/."
+          ],
+          "intonationAndChunking": "In \"make out like a BANdit,\" the last stress falls on BAN.",
+          "keyDifference": "Use the wide American /æ/ in BAN, not /a/ or /e/."
         },
-        "usageNotes": "bandit 和 robber 的分工：robber 是现代城市语境的抢劫者（bank robber），bandit 偏野外、团伙、法外之地的强盗，自带西部片滤镜；习语 make out like a bandit 则是褒义的『满载而归』。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bandit",
+              "explanation": "\"Bandit\" is countable (a bandit, bandits) and often plural for a gang. The plural \"banditti\" is archaic. Related words: \"banditry\" (robbery by bandits). In the idiom, both \"like a bandit\" and \"like bandits\" are used."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: three masked riders on horseback blocking a dusty desert trail in front of a halted wagon, one pointing a rifle, Western film style; harsh late-afternoon sun and long shadows. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈbændɪt̚/"
       }
     },
     {
       "id": "12",
       "word": "robber",
       "chinese": "抢劫犯",
-      "ipa": "ˈrɑbɚ",
+      "ipa": "/ˈrɑbɚ/",
       "image": "vocab/bad-people/12.webp",
       "analysis": {
-        "sense": "A person who steals from a person or place by using force or threats of violence.",
-        "definition": "Someone who commits robbery: taking money or property from a bank, store, or person by threatening or using violence — the force or threat is what separates a robber from a thief.",
-        "examples": [
-          "The robber pointed a gun at the cashier and demanded the money.",
-          "Police are looking for two robbers who hit three stores in one night."
-        ],
-        "forms": [
-          "robbers"
-        ],
-        "wordFamily": [
-          {
-            "word": "rob",
-            "pos": "verb",
-            "chinese": "抢劫"
-          },
-          {
-            "word": "robbery",
-            "pos": "noun",
-            "chinese": "抢劫（行为）"
-          }
-        ],
-        "synonyms": [
-          "bandit",
-          "mugger",
-          "holdup man"
-        ],
-        "antonyms": [
-          "victim"
-        ],
-        "confusables": [
-          "robber vs thief（偷 vs 抢）",
-          "robber vs burglar（入室盗窃者）"
-        ],
-        "history": "源自古法语 robeor，来自 rober（抢掠），再上溯日耳曼语源『夺走战利品』；英语里 rob 从一开始就带着暴力夺取的含义，与偷偷摸摸的 steal 分工明确。",
-        "mnemonic": "robber 的核心是 rob（抢）：当面抢、当面夺——记住『rob 是面对面硬抢』，robber 和 robbery 一起记牢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Robber' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常和新闻里『抢劫者』的标准词，口语书面都通用；是事实性指控用词，不带脏字色彩。"
-        },
+        "translation": "抢劫犯；强盗",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音第一音节读 /rɑ/、词尾儿化，海报标音把开头的 rɑ 整个写丢了（只剩 'mber），已订正为 ˈrɑbɚ。",
+          "explanation": "Yes — \"robber\" is the standard word in all English for someone who steals by force or threat, as in \"bank robber.\"",
           "evidence": [
-            "美国新闻固定说法 bank robber（银行劫匪）",
-            "美式口语习语 robber baron（强盗大亨，指垄断资本家）"
+            "U.S. news reports say \"bank robber,\" \"armed robber\" and \"the robber fled on foot.\"",
+            "U.S. law separates robbery (force or threat) from theft and from burglary (breaking into a building).",
+            "Children's games and stories use \"cops and robbers.\""
           ]
         },
+        "terms": [
+          {
+            "term": "robber",
+            "chinese": "抢劫犯",
+            "ipa": "/ˈrɑbɚ/",
+            "originalMeaning": "A person who steals money or property from a person or place by using force or threatening violence.",
+            "synonyms": [
+              "mugger",
+              "holdup man",
+              "armed robber"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bank robber escaped with forty thousand dollars.",
+              "A robber pulled a knife on the cashier and demanded the cash."
+            ],
+            "historicalEvolution": "From Old French robeor, from rober, to rob or plunder, of Germanic origin and related to \"reave\" and \"robe\" (originally clothing taken as booty). It entered English in the 12th century."
+          },
+          {
+            "term": "armed robbery",
+            "chinese": "持械抢劫",
+            "ipa": "/ˌɑrmd ˈrɑbəri/",
+            "originalMeaning": "Robbery committed with a weapon such as a gun or knife; a serious felony in the U.S.",
+            "synonyms": [
+              "holdup",
+              "stickup"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He served ten years for armed robbery.",
+              "Police are investigating an armed robbery at a gas station on Main Street."
+            ],
+            "historicalEvolution": "The legal phrase became standard in the 19th and 20th centuries as statutes began to treat robbery with a weapon as a more serious offense."
+          },
+          {
+            "term": "cops and robbers",
+            "chinese": "警察抓小偷",
+            "ipa": "/ˌkɑps ən ˈrɑbɚz/",
+            "originalMeaning": "A children's chase game in which some players are police and others criminals; also used for any simple good-versus-bad crime story.",
+            "synonyms": [
+              "good guys versus bad guys"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids played cops and robbers in the backyard all afternoon.",
+              "The show is more than a simple cops-and-robbers drama."
+            ],
+            "historicalEvolution": "American from the early 20th century, after \"cop\" became slang for a police officer in the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɑ bɚ",
-          "fastIpa": "ˈrɑbɚ",
-          "notes": "重音在第一音节；美式读法 o 读 /ɑ/、词尾是儿化弱音 /bɚ/；海报标音残缺，本卡已补全。"
+          "slowIpa": "/ˈrɑ.bɚ/",
+          "fastIpa": "/ˈrɑbɚ/",
+          "carefulSpeakerGuide": "ROB-ber. Stress the first syllable with the open American /ɑ/ of \"father,\" not a rounded British /ɒ/. Start with an American /r/, not /l/, and end with r-colored /ɚ/.",
+          "fastSpeechFeatures": [
+            "In \"cops and robbers,\" \"and\" reduces to /ən/: /ˌkɑps ən ˈrɑbɚz/.",
+            "The two r-sounds frame the word, so keep the tongue curled for both."
+          ],
+          "intonationAndChunking": "In \"a BANK robber,\" the first part of the compound is stressed; in \"cops and ROBbers,\" the last noun is.",
+          "keyDifference": "Make both r's clear and the first vowel an open /ɑ/: RAH-ber."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『抢动犯』，是『抢劫犯』的形近误字，本卡已订正。用法上 rob 的宾语是人或地点：rob a bank、rob someone；说『抢走了某物』要用 rob someone of something，别说 rob something。"
+        "grammar": {
+          "structure": "Countable noun (agent noun from the regular verb \"rob\")",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "robber",
+              "explanation": "\"Robber\" is countable and doubles the b from \"rob.\" Note the verb pattern: you rob a person or place (\"rob a bank\") but steal a thing (\"steal money\"); \"rob money\" is a common learner error. The crime is \"robbery.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a masked man in a dark jacket holding out a duffel bag across a convenience store counter while a frightened cashier raises her hands; harsh fluorescent store lighting, security-camera-like angle. No illustration, animation, 3D render, text, captions, logos or watermarks; no visible weapon, store signs or readable labels.",
+        "naturalSpeechIpa": "/ˈrɑbɚ/"
       }
     },
     {
       "id": "13",
       "word": "murderer",
       "chinese": "杀人犯",
-      "ipa": "ˈmɝdɚɚ",
+      "ipa": "/ˈmɝdrɚ/",
       "image": "vocab/bad-people/13.webp",
       "analysis": {
-        "sense": "A person who illegally and intentionally kills another person.",
-        "definition": "Someone who commits murder — the unlawful, planned or intentional killing of another person; the word is used in courtrooms, news, and everyday speech for the most serious kind of killer.",
-        "examples": [
-          "The murderer was sentenced to life in prison.",
-          "Detectives spent two years hunting the murderer before they found him."
-        ],
-        "forms": [
-          "murderers"
-        ],
-        "wordFamily": [
-          {
-            "word": "murder",
-            "pos": "noun/verb",
-            "chinese": "谋杀；谋杀（动词）"
-          },
-          {
-            "word": "murderous",
-            "pos": "adjective",
-            "chinese": "杀气腾腾的；致命的"
-          }
-        ],
-        "synonyms": [
-          "killer",
-          "slayer"
-        ],
-        "antonyms": [
-          "victim"
-        ],
-        "confusables": [
-          "murderer vs killer（killer 范围更宽）",
-          "murderer vs assassin（受雇/政治刺杀）"
-        ],
-        "history": "源自古英语 morðor（秘密杀害），是日耳曼语的古老词；法律上 murder 从中世纪起就专指『非法且蓄意的杀人』，与过失、战争、正当防卫造成的死亡严格区分。",
-        "mnemonic": "murderer = murder（谋杀）+ -er：干谋杀这件事的人；先记住 murder 是『蓄意杀人』而不是泛泛的 kill，murderer 的分量就出来了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Murderer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "正式与日常通用的标准词，法庭和新闻用语；指控极重，只能用于确有谋杀事实的人。"
-        },
+        "translation": "杀人犯；凶手",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音里两个 r 都儿化，读作 /ˈmɝdɚɚ/，海报标音是英式无 r 读法，本卡已按美式订正。",
+          "explanation": "Yes — \"murderer\" is the standard word in all English for a person who has deliberately and unlawfully killed someone.",
           "evidence": [
-            "美国犯罪新闻与法庭报道的标准用词",
-            "美式发音的双儿化音是典型美式特征"
+            "U.S. courts and news say \"convicted murderer\" and \"accused murderer.\"",
+            "\"Killer\" is a more common everyday word and also appears in \"serial killer.\"",
+            "Before conviction, news reports use \"suspect\" or \"alleged killer\" to avoid accusing someone."
           ]
         },
+        "terms": [
+          {
+            "term": "murderer",
+            "chinese": "杀人犯；凶手",
+            "ipa": "/ˈmɝdɚɚ/",
+            "originalMeaning": "A person who unlawfully and intentionally kills another person.",
+            "synonyms": [
+              "killer",
+              "slayer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The murderer was sentenced to life without parole.",
+              "Detectives believe the murderer knew the victim."
+            ],
+            "historicalEvolution": "From Old English morþor, secret killing, with the agent ending -er; Anglo-Norman spellings with -d- influenced the modern form. \"Murderer\" has been used since Middle English."
+          },
+          {
+            "term": "serial killer",
+            "chinese": "连环杀手",
+            "ipa": "/ˌsɪriəl ˈkɪlɚ/",
+            "originalMeaning": "A person who murders three or more people in separate incidents over a period of time.",
+            "synonyms": [
+              "mass murderer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The podcast is about an unsolved serial killer case from the 1970s.",
+              "Police feared a serial killer was behind the string of disappearances."
+            ],
+            "historicalEvolution": "The term was popularized by FBI investigators in the U.S. in the 1970s and 1980s; \"mass murderer\" strictly means many victims in one incident."
+          },
+          {
+            "term": "get away with murder",
+            "chinese": "做了坏事却逍遥法外",
+            "ipa": "/ɡɛt əˌweɪ wɪð ˈmɝdɚ/",
+            "originalMeaning": "Idiom: to do something wrong or annoying without being punished; usually used for minor misbehavior, not real killing.",
+            "synonyms": [
+              "get off scot-free",
+              "get away with anything"
+            ],
+            "antonyms": [
+              "face the music",
+              "pay the price"
+            ],
+            "examples": [
+              "The youngest kid in our family gets away with murder.",
+              "That player gets away with murder because the referees love him."
+            ],
+            "historicalEvolution": "Recorded in American English in the early 20th century; the exaggeration makes small offenses sound outrageous."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɝ dɚ ɚ",
-          "fastIpa": "ˈmɝdɚɚ",
-          "notes": "重音在第一音节；美式读法有连续的儿化音，舌尖轻卷但不要逐个硬读；别按英式读法把 r 吞掉。"
+          "slowIpa": "/ˈmɝ.dɚ.ɚ/",
+          "fastIpa": "/ˈmɝdrɚ/",
+          "carefulSpeakerGuide": "MUR-der-er. Three syllables, stress on the first, and every vowel is r-colored: /ɝ/, /ɚ/, /ɚ/. Keep the tongue curled through the whole word; don't say \"ma-da-ra.\"",
+          "fastSpeechFeatures": [
+            "The last two syllables often merge, giving two beats: /ˈmɝdrɚ/.",
+            "The /d/ is lightly tapped between r-colored vowels."
+          ],
+          "intonationAndChunking": "In \"a convicted MURderer,\" the main stress falls on MUR.",
+          "keyDifference": "Keep all three vowels r-colored; this word is mostly /r/."
         },
-        "usageNotes": "murderer 与 killer 的区别：killer 是任何『致人死亡的人或物』（包括意外、疾病、动物），murderer 只指非法蓄意杀人的人；serial killer 是连环杀手，定罪后报道里常改称 serial murderer。"
+        "grammar": {
+          "structure": "Countable noun (agent noun from the regular verb \"murder\")",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "murderer",
+              "explanation": "\"Murderer\" is countable (a murderer, murderers). The crime \"murder\" is countable for one case (\"two murders\") and uncountable for the offense (\"charged with murder\"). The verb is regular: murder, murdered. Use \"murderer\" for deliberate killing; \"killer\" is broader and also used for accidents and animals."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a man in an orange jumpsuit and handcuffs sitting in a courtroom as a jury foreperson stands to read the verdict, family members of the victim tearful in the gallery; natural courtroom lighting. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈmɝdrɚ/"
       }
     },
     {
       "id": "14",
       "word": "assassin",
       "chinese": "刺客",
-      "ipa": "əˈsæsɪn",
+      "ipa": "/əˈsæsn̩/",
       "image": "vocab/bad-people/14.webp",
       "analysis": {
-        "sense": "A person who murders an important or famous person, usually for political reasons or for money.",
-        "definition": "A killer who targets a specific important person — a political leader, official, or public figure — typically by plan, and often hired or driven by a cause.",
-        "examples": [
-          "The president's assassin was captured within hours of the attack.",
-          "In the game, you play an assassin hired to take out a corrupt king."
-        ],
-        "forms": [
-          "assassins"
-        ],
-        "wordFamily": [
-          {
-            "word": "assassinate",
-            "pos": "verb",
-            "chinese": "暗杀；刺杀"
-          },
-          {
-            "word": "assassination",
-            "pos": "noun",
-            "chinese": "暗杀事件"
-          }
-        ],
-        "synonyms": [
-          "hitman",
-          "killer"
-        ],
-        "antonyms": [
-          "bodyguard"
-        ],
-        "confusables": [
-          "assassin vs murderer（对象与动机不同）"
-        ],
-        "history": "源自阿拉伯语 ḥashshāshīn（哈沙什派），十字军时期一个以暗杀闻名的伊斯兰教派；经意大利语 assassino 进入欧洲语言，英语里从此专指刺杀要人的人。",
-        "mnemonic": "assassin 里有两组双写字母（ss、ss）：刺客出手快如双影——记住『双 s 双 s 的暗杀派』，拼写和词源一起拿下。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Assassin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻、历史和游戏语境的常用词，专指刺杀政要名流；日常小案子的凶手不用这个词。"
-        },
+        "translation": "刺客；暗杀者",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国历史语境里总统刺杀事件（林肯、肯尼迪）让 assassin/assassination 成为美国新闻的高频词。",
+          "explanation": "Yes — \"assassin\" is standard in American and British English for someone who kills an important person, usually for political reasons or for pay.",
           "evidence": [
-            "美国新闻中总统刺杀报道的固定用词 assassin",
-            "动词 assassinate 专用于要人遇刺，如 assassinate the president"
+            "American history and news use it for the killers of Lincoln and Kennedy and for attempts on presidents.",
+            "Films and games use it for professional killers; casual alternatives are \"hit man\" and \"hired gun.\"",
+            "The killing is an \"assassination,\" a word reserved for prominent targets."
           ]
         },
+        "terms": [
+          {
+            "term": "assassin",
+            "chinese": "刺客；暗杀者",
+            "ipa": "/əˈsæsən/",
+            "originalMeaning": "A person who murders an important or famous person, such as a political leader, usually by plan and for political reasons or for money.",
+            "synonyms": [
+              "hit man",
+              "hired killer",
+              "gunman"
+            ],
+            "antonyms": [
+              "bodyguard"
+            ],
+            "examples": [
+              "Lincoln's assassin was John Wilkes Booth.",
+              "The movie's hero is a retired assassin pulled back into one last job."
+            ],
+            "historicalEvolution": "From Medieval Latin assassinus, from Arabic hashishi, a name for members of the medieval Nizari Ismaili sect known for killing enemy leaders. The story that they used hashish is likely a hostile legend. The word entered English in the 16th century."
+          },
+          {
+            "term": "hit man",
+            "chinese": "职业杀手",
+            "ipa": "/ˈhɪt ˌmæn/",
+            "originalMeaning": "Informal: a person paid to kill someone, especially for organized crime.",
+            "synonyms": [
+              "contract killer",
+              "hired gun",
+              "assassin"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Police say she hired a hit man to kill her business partner.",
+              "The mob's hit man was finally caught after twenty years."
+            ],
+            "historicalEvolution": "American slang from the mid-20th century, from \"hit\" meaning a planned killing in organized-crime slang."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈsæ sɪn",
-          "fastIpa": "əˈsæsɪn",
-          "notes": "重音在第二音节；海报标音把 æ 写成了 ee，已订正为 əˈsæsɪn；开头弱音节读 /ə/ 别读重。"
+          "slowIpa": "/ə.ˈsæ.sən/",
+          "fastIpa": "/əˈsæsn̩/",
+          "carefulSpeakerGuide": "a-SASS-in. Stress on the second syllable, with the open /æ/ of \"cat.\" The first syllable is a weak schwa. Both s's are voiceless /s/, never /z/.",
+          "fastSpeechFeatures": [
+            "The last syllable reduces to a syllabic n: /əˈsæsn̩/.",
+            "In \"the assassin,\" \"the\" becomes /ði/ before the vowel."
+          ],
+          "intonationAndChunking": "In \"the president's asSASSin,\" the strongest stress is on SASS.",
+          "keyDifference": "Stress SASS, not the first syllable, and keep the s's voiceless."
         },
-        "usageNotes": "assassin 的门槛是『目标是要人』：刺杀总统、政客、名人叫 assassination，普通谋杀案的凶手是 murderer；职业杀手为钱杀人则多说 hitman。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "assassin",
+              "explanation": "\"Assassin\" is countable (an assassin, assassins). The verb is \"assassinate\" (regular), and the act is \"assassination\"; all three require a prominent victim, so an ordinary killing is not an assassination. Watch the spelling: two double s's."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a man in a dark suit and earpiece standing in a crowded political rally, coldly watching a politician on a distant stage while everyone else cheers; daylight, telephoto compression, documentary tension. No illustration, animation, 3D render, text, captions, logos or watermarks; no visible weapon or readable signs.",
+        "naturalSpeechIpa": "/əˈsæsn̩/"
       }
     },
     {
       "id": "15",
       "word": "traitor",
       "chinese": "叛徒",
-      "ipa": "ˈtreɪtɚ",
+      "ipa": "/ˈtreɪɾɚ/",
       "image": "vocab/bad-people/15.webp",
       "analysis": {
-        "sense": "A person who betrays their country, a cause, or people who trust them.",
-        "definition": "Someone who switches loyalty and helps the enemy — betraying their own country, group, or friends; one of the strongest words of condemnation in politics and in everyday arguments.",
-        "examples": [
-          "The spy was branded a traitor and sentenced to life in prison.",
-          "Fans called him a traitor for joining their biggest rival team."
-        ],
-        "forms": [
-          "traitors"
-        ],
-        "wordFamily": [
-          {
-            "word": "treason",
-            "pos": "noun",
-            "chinese": "叛国罪"
-          },
-          {
-            "word": "betray",
-            "pos": "verb",
-            "chinese": "背叛；出卖"
-          }
-        ],
-        "synonyms": [
-          "turncoat",
-          "betrayer",
-          "defector"
-        ],
-        "antonyms": [
-          "patriot",
-          "loyalist"
-        ],
-        "confusables": [
-          "traitor vs trader（商人，近音）"
-        ],
-        "history": "源自拉丁语 traditor（交出者、背叛者），来自 tradere（交出）——和 tradition（传统，交传下来的东西）同根；一个是把东西传下去，一个是把自己人交出去，正反同源。",
-        "mnemonic": "traitor 和 tradition 是亲戚：tradition 是把文化『交传』给下一代，traitor 是把自己人『交出』给敌人——同根 trad-，一正一反。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Traitor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "政治与日常都可用；指控极重（叛国是美国宪法里唯一定义的罪名），日常多用于夸张的站队指责，如球迷骂转会球员。"
-        },
+        "translation": "叛徒；卖国贼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音词尾儿化为 /tɚ/，海报标音的 -ter 已按美式读法收录为 ˈtreɪtɚ。",
+          "explanation": "Yes — \"traitor\" is the standard word in all English for someone who betrays their country, cause or friends; it is a very strong condemnation in American politics.",
           "evidence": [
-            "美国政治话语中的高频指控词，如 traitor to the country",
-            "美式口语里球迷骂转投死敌的球员 a traitor"
+            "U.S. history uses it for Benedict Arnold, whose name is itself a byword for a traitor.",
+            "Political arguments use \"traitor\" as a heavy insult; legally, the crime is \"treason.\"",
+            "In everyday life, people call a friend a \"traitor\" jokingly for small betrayals, such as rooting for a rival team."
           ]
         },
+        "terms": [
+          {
+            "term": "traitor",
+            "chinese": "叛徒；卖国贼",
+            "ipa": "/ˈtreɪɾɚ/",
+            "originalMeaning": "A person who betrays their country, a cause or people who trusted them, especially by helping an enemy.",
+            "synonyms": [
+              "turncoat",
+              "betrayer",
+              "Judas"
+            ],
+            "antonyms": [
+              "loyalist",
+              "patriot"
+            ],
+            "examples": [
+              "Benedict Arnold is remembered as America's most famous traitor.",
+              "You're switching to the Yankees? Traitor!"
+            ],
+            "historicalEvolution": "From Old French traitor, from Latin traditor, one who hands over, from tradere, to hand over or betray. It entered English in the 13th century."
+          },
+          {
+            "term": "turn traitor",
+            "chinese": "叛变",
+            "ipa": "/ˌtɝn ˈtreɪɾɚ/",
+            "originalMeaning": "To betray your side and change loyalty to the other side.",
+            "synonyms": [
+              "defect",
+              "switch sides",
+              "sell out"
+            ],
+            "antonyms": [
+              "stay loyal"
+            ],
+            "examples": [
+              "One of the gang members turned traitor and testified for the prosecution.",
+              "The general turned traitor and handed the plans to the enemy."
+            ],
+            "historicalEvolution": "\"Turn\" plus a noun meaning to become that (turn traitor, turn professional) is long-standing English usage; \"turncoat,\" from changing one's coat or colors, has a similar image."
+          },
+          {
+            "term": "stab someone in the back",
+            "chinese": "背后捅刀",
+            "ipa": "/ˈstæb ˌsʌmwʌn ɪn ðə ˈbæk/",
+            "originalMeaning": "Idiom: to betray someone who trusts you, often secretly.",
+            "synonyms": [
+              "betray",
+              "double-cross",
+              "sell out"
+            ],
+            "antonyms": [
+              "have someone's back"
+            ],
+            "examples": [
+              "I can't believe my best friend stabbed me in the back like that.",
+              "He stabbed his partners in the back and sold the company."
+            ],
+            "historicalEvolution": "The figurative sense of a treacherous attack is recorded from the 19th century; \"backstabber\" for a betrayer is common in modern American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtreɪ tɚ",
-          "fastIpa": "ˈtreɪtɚ",
-          "notes": "重音在第一音节；tr 连读时听感接近 /tʃr/ 是正常连读，别刻意分开读。"
+          "slowIpa": "/ˈtreɪ.tɚ/",
+          "fastIpa": "/ˈtreɪɾɚ/",
+          "carefulSpeakerGuide": "TRAY-ter. Stress the first syllable, with /eɪ/. The /tr/ cluster sounds close to \"chr.\" The middle t flaps, so it sounds like \"TRAY-der.\" End with r-colored /ɚ/.",
+          "fastSpeechFeatures": [
+            "The middle /t/ is flapped: /ˈtreɪɾɚ/.",
+            "The initial /tr/ is affricated: /tʃr/."
+          ],
+          "intonationAndChunking": "Shouted as \"TRAItor!\" it carries a sharp falling tone; in \"turn TRAItor\" stress lands on TRAI.",
+          "keyDifference": "Flap the middle t and end with /ɚ/: TRAY-der."
         },
-        "usageNotes": "traitor 搭国家时说 a traitor to his country；对应的罪名是 treason（叛国罪）。和 defector 的区别：defector 是『脱离投奔者』（中性报道词），traitor 是带道德审判的骂法。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "traitor",
+              "explanation": "\"Traitor\" is countable and takes \"to\" for the person or thing betrayed: \"a traitor to his country.\" Word family: \"treason\" (the crime against one's country), \"treacherous\" (disloyal, also dangerous), \"betray\" (the verb). \"Traitorous\" is the adjective."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a dim parking garage, a uniformed military officer secretly hands a thick envelope to a man in a trench coat, both glancing around nervously; cold fluorescent light, film still look. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈtreɪɾɚ/"
       }
     },
     {
       "id": "16",
       "word": "spy",
       "chinese": "间谍",
-      "ipa": "spaɪ",
+      "ipa": "/ˈspaɪ/",
       "image": "vocab/bad-people/16.webp",
       "analysis": {
-        "sense": "A person who secretly collects information about another country, company, or group.",
-        "definition": "Someone employed by a government or organization to secretly watch others and report back information; as a verb, to watch secretly or to notice something suddenly.",
-        "examples": [
-          "He was arrested for working as a spy for a foreign government.",
-          "The movie is about a spy who has to hide her identity from everyone."
-        ],
-        "forms": [
-          "spies"
-        ],
-        "wordFamily": [
-          {
-            "word": "espionage",
-            "pos": "noun",
-            "chinese": "间谍活动"
-          },
-          {
-            "word": "spyware",
-            "pos": "noun",
-            "chinese": "间谍软件"
-          }
-        ],
-        "synonyms": [
-          "agent",
-          "mole",
-          "informant"
-        ],
-        "antonyms": [
-          "counterintelligence officer"
-        ],
-        "confusables": [
-          "spy vs shy（近音）"
-        ],
-        "history": "源自古法语 espier（窥探），再上溯日耳曼语源『瞭望、窥视』，和德语 spähen 同源；espionage（间谍活动）是它的法语长兄，spy 则是英语里短促利落的日常词。",
-        "mnemonic": "spy 只有三个字母，像一只偷看的眼睛：I spy（我看到了）——儿童游戏 I Spy 的名字就是这个词，短、小、鬼祟，正合间谍本色。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Spy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常和新闻都最常用的『间谍』说法；正式文件里间谍活动叫 espionage，但指人时 spy 依然通用。"
-        },
+        "translation": "间谍；特务",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国语境里 spy 还高频出现在儿童游戏 I Spy 和 spyware（间谍软件）等日常词里。",
+          "explanation": "Yes — \"spy\" is the standard word in all English for a person who secretly gathers information for a government or organization.",
           "evidence": [
-            "美国儿童经典游戏 I Spy（我看见了……）",
-            "科技新闻常用词 spyware（间谍软件）"
+            "U.S. news covers \"Russian spies\" and \"spy balloons\"; formal terms are \"intelligence officer\" and \"agent.\"",
+            "\"Spy\" is also a verb: \"spy on someone.\"",
+            "Corporate cases are called \"industrial espionage\" or \"corporate spying.\""
           ]
         },
+        "terms": [
+          {
+            "term": "spy",
+            "chinese": "间谍",
+            "ipa": "/ˈspaɪ/",
+            "originalMeaning": "A person employed to secretly collect information about an enemy, rival country, company or group and report it back.",
+            "synonyms": [
+              "secret agent",
+              "operative",
+              "mole"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The engineer was arrested as a spy for a foreign government.",
+              "My kids love old spy movies with gadgets and car chases."
+            ],
+            "historicalEvolution": "From Old French espie, a watcher, from espier, to watch, of Germanic origin; related to \"espionage.\" It entered English in the 13th century."
+          },
+          {
+            "term": "spy on",
+            "chinese": "暗中监视",
+            "ipa": "/ˈspaɪ ˌɑn/",
+            "originalMeaning": "To watch someone secretly, or collect information about them without their knowledge.",
+            "synonyms": [
+              "watch secretly",
+              "snoop on",
+              "keep tabs on"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She felt her ex was spying on her through social media.",
+              "Some apps can spy on your location without your permission."
+            ],
+            "historicalEvolution": "The verb \"spy\" has been used with \"on\" or \"upon\" since the 16th century; worries about apps and devices spying on users made the phrase common in the 2010s."
+          },
+          {
+            "term": "double agent",
+            "chinese": "双面间谍",
+            "ipa": "/ˌdʌbəl ˈeɪdʒənt/",
+            "originalMeaning": "A spy who pretends to work for one side while actually working for its enemy.",
+            "synonyms": [
+              "mole",
+              "turncoat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The CIA officer turned out to be a double agent working for Moscow.",
+              "The plot twist reveals the hero's partner is a double agent."
+            ],
+            "historicalEvolution": "Recorded from the early 20th century, especially around the World Wars and the Cold War."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "spaɪ",
-          "fastIpa": "spaɪ",
-          "notes": "单音节；sp 连读要干脆，y 在这里读双元音 /aɪ/；海报标音 [spai] 是拼音式写法，已按 IPA 写作 spaɪ。"
+          "slowIpa": "/ˈspaɪ/",
+          "fastIpa": "/ˈspaɪ/",
+          "carefulSpeakerGuide": "SPY. One syllable. The /p/ after /s/ is unaspirated, so it sounds a bit like \"sbye.\" Keep /sp/ together with no vowel between and glide fully through /aɪ/.",
+          "fastSpeechFeatures": [
+            "In \"spy on,\" a /j/ glide links the words: /ˈspaɪjɑn/."
+          ],
+          "intonationAndChunking": "In \"a SPY movie\" the first word of the compound is stressed; in \"spying on HER\" the object may take the focus.",
+          "keyDifference": "Don't insert a vowel: one syllable, not \"si-pai.\""
         },
-        "usageNotes": "spy 作动词有两个高频义：秘密监视（spy on someone）和突然看见（I spy a coffee shop!）。组织内部潜伏的间谍另有一个词 mole（鼹鼠），新闻里说 a mole inside the agency。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "spy",
+              "explanation": "\"Spy\" is countable with the plural \"spies\" (y becomes ies). As a verb it is regular (spy, spied, spying) and takes \"on\" for the target. A literary sense is \"to notice\": \"I spied a coin on the floor,\" and the children's game \"I spy\" uses it. The activity is \"spying\" or, formally, \"espionage.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a man in a gray coat on a park bench pretending to read a newspaper while secretly photographing a building across the street with a small camera; overcast daylight, telephoto look. No illustration, animation, 3D render, text, captions, logos or watermarks; the newspaper is blank or unreadable.",
+        "naturalSpeechIpa": "/ˈspaɪ/"
       }
     },
     {
       "id": "17",
       "word": "hypocrite",
       "chinese": "伪君子",
-      "ipa": "ˈhɪpəkrɪt",
+      "ipa": "/ˈhɪpəkrɪt̚/",
       "image": "vocab/bad-people/17.webp",
       "analysis": {
-        "sense": "A person who pretends to have moral beliefs or standards that they do not actually live by.",
-        "definition": "Someone who publicly preaches values — honesty, kindness, discipline — while privately doing the opposite; the word attacks the gap between what a person says and what they do.",
-        "examples": [
-          "He tells everyone to save money but spends like crazy himself — what a hypocrite.",
-          "Voters called the politician a hypocrite after the scandal broke."
-        ],
-        "forms": [
-          "hypocrites"
-        ],
-        "wordFamily": [
-          {
-            "word": "hypocrisy",
-            "pos": "noun",
-            "chinese": "虚伪；伪善"
-          },
-          {
-            "word": "hypocritical",
-            "pos": "adjective",
-            "chinese": "虚伪的；伪善的"
-          }
-        ],
-        "synonyms": [
-          "phony",
-          "fraud",
-          "pretender"
-        ],
-        "antonyms": [
-          "person of integrity"
-        ],
-        "confusables": [
-          "hypocrite vs Hippocrates（希波克拉底，近形）"
-        ],
-        "history": "源自希腊语 hypokritēs（舞台演员），来自 hypokrinesthai（在台上应答、表演）；本义是『演戏的人』，经《圣经》译本引申为『假装虔诚的人』，词义从舞台走进了道德审判。",
-        "mnemonic": "hypocrite 的老本行是演员：在台上演好人、台下另一副面孔——记住『演出来的好人』，这个词就活了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Hypocrite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和政治话语里都很常见，是严厉的道德指控但不是脏话；当面说别人 hypocrite 很容易引发正面冲突。"
-        },
+        "translation": "伪君子；虚伪的人",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音中间音节弱化为 /ə/，海报标音把弱音写成了 a，已订正为 ˈhɪpəkrɪt。",
+          "explanation": "Yes — \"hypocrite\" is the standard word in all English for someone whose actions contradict the morals they preach; Americans use it often in political and personal arguments.",
           "evidence": [
-            "美国政治评论中的高频指控词",
-            "美式口语固定句式 What a hypocrite!（真虚伪！）"
+            "\"What a hypocrite!\" and \"Don't be a hypocrite\" are common everyday reactions.",
+            "Political commentary frequently accuses opponents of being hypocrites.",
+            "It is stronger and more moral than \"two-faced,\" which stresses deceitful friendliness."
           ]
         },
+        "terms": [
+          {
+            "term": "hypocrite",
+            "chinese": "伪君子；虚伪的人",
+            "ipa": "/ˈhɪpəkrɪt/",
+            "originalMeaning": "A person who claims to hold moral beliefs or standards but behaves in ways that contradict them.",
+            "synonyms": [
+              "phony",
+              "fake",
+              "pharisee"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He lectures everyone about saving money, then buys a new car every year; what a hypocrite.",
+              "I'd be a hypocrite if I told you not to eat junk food."
+            ],
+            "historicalEvolution": "From Greek hypokrites, a stage actor, one who plays a part, through Latin and Old French. Biblical use for people who pretend to be pious gave the English word its moral sense in the 13th century."
+          },
+          {
+            "term": "practice what you preach",
+            "chinese": "言行一致",
+            "ipa": "/ˈpræktɪs ˌwʌt ju ˈpritʃ/",
+            "originalMeaning": "To behave in the way you tell others to behave; the opposite of being a hypocrite.",
+            "synonyms": [
+              "walk the talk",
+              "lead by example"
+            ],
+            "antonyms": [
+              "say one thing and do another"
+            ],
+            "examples": [
+              "If you want your kids to read, you have to practice what you preach.",
+              "Our CEO practices what he preaches and flies economy."
+            ],
+            "historicalEvolution": "The idea goes back to the Gospel of Matthew, criticizing those who preach but do not practice; the English phrase is recorded from the 17th century."
+          },
+          {
+            "term": "double standard",
+            "chinese": "双重标准",
+            "ipa": "/ˌdʌbəl ˈstændɚd/",
+            "originalMeaning": "A rule or principle applied more strictly to one person or group than to another.",
+            "synonyms": [
+              "hypocrisy",
+              "unfairness"
+            ],
+            "antonyms": [
+              "level playing field"
+            ],
+            "examples": [
+              "It's a double standard to punish her for being late when he does it every day.",
+              "Critics pointed out the double standard in how the athletes were treated."
+            ],
+            "historicalEvolution": "Recorded from the 19th century, especially in discussions of different moral rules for men and women."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhɪ pə krɪt",
-          "fastIpa": "ˈhɪpəkrɪt",
-          "notes": "重音在第一音节；h 要送气，三音节中间弱读；结尾 -crite 读 /krɪt/ 别读成『克莱特』。"
+          "slowIpa": "/ˈhɪ.pə.krɪt/",
+          "fastIpa": "/ˈhɪpəkrɪt̚/",
+          "carefulSpeakerGuide": "HIP-o-crit. Stress the first syllable. The first vowel is short /ɪ/, not the /aɪ/ of \"hyper.\" The middle vowel is a weak schwa. The last syllable is /krɪt/, not \"-crite.\"",
+          "fastSpeechFeatures": [
+            "The final /t/ is often unreleased: /ˈhɪpəkrɪt̚/.",
+            "Compare \"hypocrisy\": stress moves to the second syllable, /hɪˈpɑkrəsi/."
+          ],
+          "intonationAndChunking": "In \"What a HYPocrite!\" the first syllable carries a strong rise-fall.",
+          "keyDifference": "Say HIP, not HIGH: the y is short /ɪ/, and the ending is \"-crit.\""
         },
-        "usageNotes": "hypocrite 的核心是『说一套做一套』，不只是撒谎：liar 是说假话，hypocrite 是拿高标准要求别人、自己却不遵守。形容词是 hypocritical，名词『虚伪』是 hypocrisy。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hypocrite",
+              "explanation": "\"Hypocrite\" is countable (a hypocrite, hypocrites). Word family: \"hypocrisy\" (uncountable noun, stress on -POC-), \"hypocritical\" (adjective, stress on -CRIT-). Learners often confuse the person (\"He's a hypocrite\") with the quality (\"That's hypocrisy\") and adjective (\"That's hypocritical\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a man who has just given an anti-smoking talk, still wearing a speaker's lanyard, secretly smoking a cigarette behind the community center while an attendee spots him from a doorway; natural evening light. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈhɪpəkrɪt̚/"
       }
     },
     {
       "id": "18",
       "word": "bully",
       "chinese": "恶霸",
-      "ipa": "ˈbʊli",
+      "ipa": "/ˈbʊli/",
       "image": "vocab/bad-people/18.webp",
       "analysis": {
-        "sense": "A person who uses their strength or power to hurt, frighten, or control weaker people, again and again.",
-        "definition": "Someone who repeatedly picks on people who are weaker or lower in status — at school, at work, or online; also used as a verb for that behavior.",
-        "examples": [
-          "The older kids acted like bullies and took his lunch money every day.",
-          "A good manager shuts down a bully on the team instead of looking the other way."
-        ],
-        "forms": [
-          "bullies"
-        ],
-        "wordFamily": [
-          {
-            "word": "bullying",
-            "pos": "noun",
-            "chinese": "霸凌；欺凌"
-          },
-          {
-            "word": "bully",
-            "pos": "verb",
-            "chinese": "欺负；霸凌"
-          }
-        ],
-        "synonyms": [
-          "tormentor",
-          "intimidator"
-        ],
-        "antonyms": [
-          "protector",
-          "defender"
-        ],
-        "confusables": [
-          "bully vs bullet（子弹，近形）"
-        ],
-        "history": "源自荷兰语 boel（爱人、兄弟），16 世纪进入英语时本是亲昵称呼，后经『情人→横行霸道的人』一路贬义化；19 世纪固定为『恃强凌弱者』，是英语词义大反转的又一案例。",
-        "mnemonic": "bully 的祖上居然是『亲爱的』：从亲昵词堕落成恶霸——记住这个反转故事，比死记硬背牢得多；发音上 u 读短音 /ʊ/ 像 bull（公牛）的蛮横劲。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Bully' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "学校、职场、网络语境的日常高频词；美国学校系统里 anti-bullying 是固定议题词，语气是明确的贬义但不带脏字。"
-        },
+        "translation": "恶霸；欺凌弱小者",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国校园与职场语境里 bullying/bully 是制度性高频词，美式发音 u 读短音 /ʊ/，海报标音读成了 /o/，已订正。",
+          "explanation": "Yes — \"bully\" is the standard word in American and British English for someone who repeatedly hurts or intimidates weaker people, at school, at work or online.",
           "evidence": [
-            "美国学校固定用语 anti-bullying program（反霸凌项目）",
-            "职场语境 workplace bully（职场恶霸）"
+            "American schools run \"anti-bullying\" programs, and \"cyberbullying\" is a common term.",
+            "\"Bully\" is both noun and verb: \"He was bullied in middle school.\"",
+            "In politics, \"bully pulpit\" (a position for persuasion) uses an old positive sense of \"bully\" meaning excellent."
           ]
         },
+        "terms": [
+          {
+            "term": "bully",
+            "chinese": "恶霸；欺凌弱小者",
+            "ipa": "/ˈbʊli/",
+            "originalMeaning": "A person who repeatedly uses strength, power or status to hurt, frighten or control people who are weaker.",
+            "synonyms": [
+              "tormentor",
+              "intimidator",
+              "thug"
+            ],
+            "antonyms": [
+              "protector",
+              "defender"
+            ],
+            "examples": [
+              "The school bully took his lunch money every day.",
+              "My manager is a bully who yells at junior staff."
+            ],
+            "historicalEvolution": "Probably from Dutch boel, lover or brother. In the 16th century \"bully\" meant sweetheart or fine fellow, then a blusterer, and by the late 17th century someone who harasses the weak."
+          },
+          {
+            "term": "pick on",
+            "chinese": "欺负；找茬",
+            "ipa": "/ˈpɪk ˌɑn/",
+            "originalMeaning": "Phrasal verb: to repeatedly treat someone unfairly, tease or criticize them, especially someone weaker.",
+            "synonyms": [
+              "bully",
+              "harass",
+              "torment"
+            ],
+            "antonyms": [
+              "stand up for",
+              "stick up for"
+            ],
+            "examples": [
+              "The older kids used to pick on him because of his accent.",
+              "Pick on someone your own size!"
+            ],
+            "historicalEvolution": "\"Pick on\" in the sense of singling someone out for unfair treatment is recorded in the 19th century and is especially common in American English."
+          },
+          {
+            "term": "stand up to",
+            "chinese": "勇敢对抗",
+            "ipa": "/ˌstænd ˈʌp tu/",
+            "originalMeaning": "Phrasal verb: to refuse to accept unfair treatment from someone more powerful and resist them.",
+            "synonyms": [
+              "confront",
+              "defy",
+              "push back against"
+            ],
+            "antonyms": [
+              "give in to",
+              "back down"
+            ],
+            "examples": [
+              "She finally stood up to the bully in front of the whole class.",
+              "It takes courage to stand up to your boss."
+            ],
+            "historicalEvolution": "The sense of resisting someone stronger is recorded from the 18th century, building on \"stand up\" meaning to hold one's ground."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʊ li",
-          "fastIpa": "ˈbʊli",
-          "notes": "重音在第一音节；u 是短音 /ʊ/（嘴唇微拢的短促音），不要读成长音 /u/ 或海报标音的 /o/。"
+          "slowIpa": "/ˈbʊ.li/",
+          "fastIpa": "/ˈbʊli/",
+          "carefulSpeakerGuide": "BULL-ee. Stress the first syllable. The vowel is /ʊ/ as in \"book\" and \"pull,\" not /ʌ/ as in \"but.\" The /l/ is light, and the end is a short /i/.",
+          "fastSpeechFeatures": [
+            "In \"bullying,\" a /j/ glide joins the vowels: /ˈbʊlijɪŋ/."
+          ],
+          "intonationAndChunking": "In \"the school BULly\" and \"anti-BULlying,\" stress stays on BUL.",
+          "keyDifference": "Use /ʊ/ as in \"pull\": BULL-ee, not \"BUH-lee.\""
         },
-        "usageNotes": "bully 的关键特征是『反复 + 以强凌弱』：一次冲突不算 bully。作动词时说 bully someone into doing something（逼迫某人做某事）；网络霸凌是 cyberbullying。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bully",
+              "explanation": "As a person, \"bully\" is countable, with the plural \"bullies.\" As a verb it is regular (bully, bullied, bullying) and is common in the passive: \"She was bullied at school.\" \"Bully someone into doing something\" means to force them by intimidation. The behavior is \"bullying\" (uncountable)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: in a school hallway, a tall teenager shoves a smaller boy against the lockers while other students watch uneasily; natural fluorescent school lighting, shallow depth of field. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈbʊli/"
       }
     },
     {
       "id": "19",
       "word": "tyrant",
       "chinese": "暴君",
-      "ipa": "ˈtaɪrənt",
+      "ipa": "/ˈtaɪrənt/",
       "image": "vocab/bad-people/19.webp",
       "analysis": {
-        "sense": "A ruler who uses power cruelly and unfairly, giving orders that everyone must obey without question.",
-        "definition": "A leader who holds total power and rules through fear and cruelty; by extension, anyone in authority — a boss, a parent — who controls others in a harsh, unreasonable way.",
-        "examples": [
-          "The people rose up and drove the tyrant out of the country.",
-          "My old boss was a tyrant who yelled at someone every single day."
-        ],
-        "forms": [
-          "tyrants"
-        ],
-        "wordFamily": [
-          {
-            "word": "tyranny",
-            "pos": "noun",
-            "chinese": "暴政；专制"
-          },
-          {
-            "word": "tyrannical",
-            "pos": "adjective",
-            "chinese": "暴虐的；专制的"
-          }
-        ],
-        "synonyms": [
-          "dictator",
-          "despot",
-          "oppressor"
-        ],
-        "antonyms": [
-          "benevolent leader"
-        ],
-        "confusables": [
-          "tyrant vs tycoon（大亨，近音）"
-        ],
-        "history": "源自希腊语 tyrannos（僭主、独揽大权者），本是中性词，指非世袭上位的统治者；经柏拉图等人的批判和后世暴政史，逐渐固定为贬义的『暴君』，名词 tyranny（暴政）同源。",
-        "mnemonic": "tyrant 和 tyranny 是一家：记 -rant 别和 rant（咆哮）混——暴君的日常就是咆哮着下令，画面感有了，拼写也对了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Tyrant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "历史、政治语境的常用词；日常里多用于夸张地形容专横的上司或家长，语气戏剧化。"
-        },
+        "translation": "暴君；专横的人",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音第一音节带 r 化色彩 /ˈtaɪrənt/，海报标音写成了双 r 的 'tarrent，已订正。",
+          "explanation": "Yes — \"tyrant\" is standard in American and British English for a cruel ruler with total power, and in everyday speech for a harsh, controlling boss or parent.",
           "evidence": [
-            "美国历史叙述中形容英王乔治三世的常用词 tyrant",
-            "美式口语夸张用法 a little tyrant（形容专横的小孩）"
+            "History and news use it for dictators; Americans also say \"dictator\" or \"despot.\"",
+            "Casually, people call a strict boss or toddler \"a little tyrant.\"",
+            "The word carries weight in American political culture, which grew out of a revolt against a king the colonists called a tyrant."
           ]
         },
+        "terms": [
+          {
+            "term": "tyrant",
+            "chinese": "暴君；专横的人",
+            "ipa": "/ˈtaɪrənt/",
+            "originalMeaning": "A ruler with total power who uses it cruelly and unfairly; by extension, anyone in authority who controls others harshly and unreasonably.",
+            "synonyms": [
+              "dictator",
+              "despot",
+              "autocrat"
+            ],
+            "antonyms": [
+              "democrat",
+              "benevolent ruler"
+            ],
+            "examples": [
+              "The tyrant jailed anyone who criticized his government.",
+              "Our old coach was a tyrant who made us run laps for being one minute late."
+            ],
+            "historicalEvolution": "From Greek tyrannos, a ruler who took power outside the law, not necessarily cruel. Through Latin and Old French it entered English in the 13th century, by then meaning a cruel, oppressive ruler."
+          },
+          {
+            "term": "rule with an iron fist",
+            "chinese": "铁腕统治",
+            "ipa": "/ˈrul wɪð ən ˌaɪɚn ˈfɪst/",
+            "originalMeaning": "Idiom: to control a country, group or family in a very strict, harsh way that allows no disagreement.",
+            "synonyms": [
+              "rule with an iron hand",
+              "crack the whip"
+            ],
+            "antonyms": [
+              "give free rein"
+            ],
+            "examples": [
+              "The dictator ruled with an iron fist for thirty years.",
+              "My grandmother ruled the kitchen with an iron fist."
+            ],
+            "historicalEvolution": "\"Iron hand\" for harsh control is recorded from the 18th century; \"iron fist\" became the usual American variant in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtaɪ rənt",
-          "fastIpa": "ˈtaɪrənt",
-          "notes": "重音在第一音节；ty- 读 /taɪ/，中间是弱音节；不要按海报标音读成『塔伦特』。"
+          "slowIpa": "/ˈtaɪ.rənt/",
+          "fastIpa": "/ˈtaɪrənt/",
+          "carefulSpeakerGuide": "TIE-runt. Two syllables, stress on the first, with /aɪ/ as in \"tie.\" The second vowel is a weak schwa; end with /nt/, keeping both consonants.",
+          "fastSpeechFeatures": [
+            "The final /t/ is often unreleased or glottalized: /ˈtaɪrən(t)/.",
+            "In \"tyranny,\" the vowel changes to short /ɪ/: /ˈtɪrəni/."
+          ],
+          "intonationAndChunking": "In \"a little TYrant,\" TY carries the main stress.",
+          "keyDifference": "Use /aɪ/ in \"tyrant\" but /ɪ/ in \"tyranny\"; don't mix them up."
         },
-        "usageNotes": "tyrant 与 dictator 的分工：dictator 强调『独裁的制度位置』（中性偏贬），tyrant 强调『残暴的统治方式』（纯贬义）；形容词是 tyrannical，名词『暴政』是 tyranny。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tyrant",
+              "explanation": "\"Tyrant\" is countable (a tyrant, tyrants). Word family: \"tyranny\" (uncountable, the cruel use of power), \"tyrannical\" (adjective), \"tyrannize\" (verb). Note the vowel change in pronunciation between \"tyrant\" (/aɪ/) and \"tyranny\" (/ɪ/)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a stern older man in a military-style uniform standing on a palace balcony above silent soldiers in formation, his hand raised commandingly; overcast light, desaturated tones. No illustration, animation, 3D render, text, captions, logos or watermarks; no real flags or insignia.",
+        "naturalSpeechIpa": "/ˈtaɪrənt/"
       }
     },
     {
       "id": "20",
       "word": "oppressor",
       "chinese": "压迫者",
-      "ipa": "əˈprɛsɚ",
+      "ipa": "/əˈprɛsɚ/",
       "image": "vocab/bad-people/20.webp",
       "analysis": {
-        "sense": "A person or group that uses power to treat others cruelly and unfairly over a long period of time.",
-        "definition": "Someone — a ruler, a regime, or a dominant group — that keeps other people down through unjust laws, violence, or control; the word belongs to the language of history, politics, and human rights.",
-        "examples": [
-          "The novel tells how ordinary people resisted their oppressors.",
-          "History remembers him not as a hero but as an oppressor."
-        ],
-        "forms": [
-          "oppressors"
-        ],
-        "wordFamily": [
-          {
-            "word": "oppress",
-            "pos": "verb",
-            "chinese": "压迫；压制"
-          },
-          {
-            "word": "oppression",
-            "pos": "noun",
-            "chinese": "压迫；压制"
-          },
-          {
-            "word": "oppressive",
-            "pos": "adjective",
-            "chinese": "压迫的；压抑的"
-          }
-        ],
-        "synonyms": [
-          "tyrant",
-          "dictator",
-          "persecutor"
-        ],
-        "antonyms": [
-          "liberator",
-          "defender"
-        ],
-        "confusables": [
-          "oppressor vs opponent（对手，中性）"
-        ],
-        "history": "源自拉丁语 opprimere（压下去），由 ob-（对着）加 premere（压）构成，与 press 同根；字面就是『把人压在下面的人』，16 世纪起固定用于政治与宗教压迫语境。",
-        "mnemonic": "oppressor 里藏着 press（压）：像液压机一样长期把人压着的人——press 的画面就是 oppressor 的全部含义。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Oppressor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式、宏大，多用于历史、政治和人权叙述；日常小事不用这个词，形容专横的上司用 tyrant 或 bully 更贴切。"
-        },
+        "translation": "压迫者",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音词尾儿化为 /sɚ/，海报标音的英式 -ar 写法已按美式订正为 əˈprɛsɚ。",
+          "explanation": "Yes — \"oppressor\" is standard English in American and British use, but it belongs to formal and political language about history, civil rights and human rights, not casual talk about one person.",
           "evidence": [
-            "美国民权与历史叙述中的常用词，如 fight the oppressor",
-            "美式发音双弱音节加儿化尾是典型美式读法"
+            "It appears in civil rights writing, history books and speeches, often paired with \"the oppressed.\"",
+            "In casual speech Americans would say \"tyrant,\" \"bully\" or describe the behavior instead.",
+            "It often refers to a group, government or system rather than an individual."
           ]
         },
+        "terms": [
+          {
+            "term": "oppressor",
+            "chinese": "压迫者",
+            "ipa": "/əˈprɛsɚ/",
+            "originalMeaning": "A person, group or government that uses power to treat others cruelly and unjustly over a long time, keeping them down through laws, force or control.",
+            "synonyms": [
+              "tyrant",
+              "persecutor",
+              "subjugator"
+            ],
+            "antonyms": [
+              "liberator",
+              "the oppressed"
+            ],
+            "examples": [
+              "For decades the dictator's family acted as the country's oppressor, jailing journalists and seizing land.",
+              "The rebels saw the colonial government as a foreign oppressor."
+            ],
+            "historicalEvolution": "From Latin oppressor, from opprimere, to press down, through Old French. It entered English in the 14th century; the language of oppression became central to abolitionist and civil rights rhetoric in the U.S."
+          },
+          {
+            "term": "the oppressed",
+            "chinese": "受压迫者",
+            "ipa": "/ði əˈprɛst/",
+            "originalMeaning": "People who are treated cruelly and unjustly by those in power; an adjective used as a plural noun.",
+            "synonyms": [
+              "the downtrodden",
+              "the persecuted"
+            ],
+            "antonyms": [
+              "the oppressors",
+              "the powerful"
+            ],
+            "examples": [
+              "Her songs gave a voice to the oppressed.",
+              "The book argues that the oppressed often lose their own history."
+            ],
+            "historicalEvolution": "Adjectives used as group nouns with \"the\" (the poor, the oppressed) are old English usage; this phrase is common in religious and political writing from the 16th century on."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈprɛ sɚ",
-          "fastIpa": "əˈprɛsɚ",
-          "notes": "重音在第二音节；开头和结尾都是弱音，结尾带儿化 /ɚ/；pp 是双写，别漏读成一个轻飘的 p。"
+          "slowIpa": "/ə.ˈprɛs.ɚ/",
+          "fastIpa": "/əˈprɛsɚ/",
+          "carefulSpeakerGuide": "o-PRESS-er. Stress on the second syllable. The first syllable is a weak schwa, not a full \"oh.\" The vowel in PRESS is /ɛ/; end with r-colored /ɚ/.",
+          "fastSpeechFeatures": [
+            "The first syllable is very short: /ə/.",
+            "In \"the oppressed,\" \"the\" becomes /ði/ before the vowel, and -ed is /t/."
+          ],
+          "intonationAndChunking": "In \"the opPRESSor and the opPRESSED,\" both stress the second syllable, with contrast on the endings.",
+          "keyDifference": "Reduce the first vowel to a schwa and stress PRESS."
         },
-        "usageNotes": "oppressor 强调『系统性、长期性』的压迫，通常是掌权者对群体；受压迫的一方是 the oppressed（被压迫者）。形容天气闷热难耐也用 oppressive（oppressive heat），那是引申义。"
+        "grammar": {
+          "structure": "Countable noun (agent noun from the regular verb \"oppress\")",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "oppressor",
+              "explanation": "\"Oppressor\" is countable and is spelled -or, not -er. Word family: \"oppress\" (regular verb), \"oppression\" (uncountable noun), \"oppressive\" (adjective, also used for heat: \"oppressive humidity\"), \"the oppressed\" (plural group noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot: armored riot police in a line pushing back peaceful protesters holding hands on a city street, tear gas haze in the air; overcast daylight, documentary photojournalism style. No illustration, animation, 3D render, text, captions, logos or watermarks; protest signs are blank.",
+        "naturalSpeechIpa": "/əˈprɛsɚ/"
       }
     },
     {
       "id": "21",
       "word": "saboteur",
       "chinese": "破坏者",
-      "ipa": "ˌsæbəˈtɝ",
+      "ipa": "/ˌsæbəˈtɝ/",
       "image": "vocab/bad-people/21.webp",
       "analysis": {
-        "sense": "A person who deliberately damages or destroys property, equipment, or plans, especially for a political cause or an enemy.",
-        "definition": "Someone who secretly wrecks machinery, infrastructure, or an organization's efforts from the inside or behind enemy lines; the act itself is called sabotage.",
-        "examples": [
-          "During the war, saboteurs blew up the railway line behind enemy lines.",
-          "Managers wondered if a saboteur inside the team was leaking the plans."
-        ],
-        "forms": [
-          "saboteurs"
-        ],
-        "wordFamily": [
-          {
-            "word": "sabotage",
-            "pos": "noun/verb",
-            "chinese": "蓄意破坏；蓄意破坏（动词）"
-          }
-        ],
-        "synonyms": [
-          "wrecker",
-          "infiltrator",
-          "agent provocateur"
-        ],
-        "antonyms": [
-          "loyal member"
-        ],
-        "confusables": [
-          "saboteur vs sabotage（人 vs 行为）"
-        ],
-        "history": "源自法语 saboteur，由 sabotage 派生；流行说法称 sabot 是木鞋，工人把木鞋扔进机器搞破坏——此说广为流传但证据不足，更可靠的来源是法语 saboter（笨拙地干活、搞砸）。",
-        "mnemonic": "saboteur 的行为叫 sabotage：先记短的 sabotage（破坏），干这件事的人加 -eur 就是 saboteur——法语尾巴 -eur 等于英语的 -er。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Saboteur' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "新闻、战争与职场语境的用词，指人时是严肃指控；日常口语里普通搞破坏的人更常说 wrecker 或直接描述行为。"
-        },
+        "translation": "破坏者；蓄意破坏者",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，源自法语；美式发音重音在最后一音节、带儿化元音 /ɝ/，海报标音完全失真，本卡已按标准美式 IPA 重标。",
+          "explanation": "Yes — \"saboteur\" is a standard French loanword in American and British English for someone who deliberately damages property, equipment or plans; it is somewhat formal and often historical or military.",
           "evidence": [
-            "美国新闻中形容基础设施破坏者的常用词",
-            "职场语境 self-sabotage（自我破坏）是美式心理类内容高频词"
+            "History and news use it for wartime saboteurs and attacks on pipelines or power grids.",
+            "In everyday American speech, people more often say someone \"sabotaged\" a plan or project.",
+            "The act is \"sabotage,\" and \"self-sabotage\" is a common pop-psychology term."
           ]
         },
+        "terms": [
+          {
+            "term": "saboteur",
+            "chinese": "破坏者",
+            "ipa": "/ˌsæbəˈtɝ/",
+            "originalMeaning": "A person who deliberately damages or destroys equipment, infrastructure or plans, often secretly, for an enemy or a cause.",
+            "synonyms": [
+              "wrecker",
+              "subversive",
+              "fifth columnist"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Saboteurs cut the fiber-optic cables and knocked out phone service.",
+              "Police are treating the fire at the substation as the work of a saboteur."
+            ],
+            "historicalEvolution": "From French saboteur, from saboter, to bungle or wreck, from sabot, a wooden clog. The popular story that workers threw clogs into machines is unproven. The word entered English in the early 20th century."
+          },
+          {
+            "term": "sabotage",
+            "chinese": "蓄意破坏",
+            "ipa": "/ˈsæbəˌtɑʒ/",
+            "originalMeaning": "Noun or verb: the deliberate damaging of property or plans; figuratively, secretly undermining someone's efforts.",
+            "synonyms": [
+              "undermine",
+              "wreck",
+              "derail"
+            ],
+            "antonyms": [
+              "support",
+              "help along"
+            ],
+            "examples": [
+              "A coworker tried to sabotage my presentation by deleting the slides.",
+              "Investigators haven't ruled out sabotage in the train derailment."
+            ],
+            "historicalEvolution": "Borrowed from French in the early 20th century, first in labor disputes; its figurative use for ruining someone's plans followed soon after."
+          },
+          {
+            "term": "self-sabotage",
+            "chinese": "自我破坏",
+            "ipa": "/ˌsɛlfˈsæbəˌtɑʒ/",
+            "originalMeaning": "Behavior that undermines one's own goals or success, often unconsciously.",
+            "synonyms": [
+              "self-defeating behavior",
+              "getting in your own way"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Procrastinating on applications was his way of self-sabotage.",
+              "Therapy helped her notice when she was starting to self-sabotage in relationships."
+            ],
+            "historicalEvolution": "A later 20th-century coinage in psychology and self-help writing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌsæ bə ˈtɝ",
-          "fastIpa": "ˌsæbəˈtɝ",
-          "notes": "重音在最后一音节；词尾 -teur 读儿化的 /tɝ/，不要按海报标音读成『塔尔』式的英式长音。"
+          "slowIpa": "/ˌsæ.bə.ˈtɝ/",
+          "fastIpa": "/ˌsæbəˈtɝ/",
+          "carefulSpeakerGuide": "sab-o-TEUR. Main stress on the last syllable, which sounds like \"tur\" with r-colored /ɝ/. The first syllable has open /æ/; the middle is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to a schwa: /ˌsæbəˈtɝ/.",
+            "Compare \"sabotage\": stress on the first syllable and a soft /ʒ/ ending: /ˈsæbəˌtɑʒ/."
+          ],
+          "intonationAndChunking": "In \"a wartime saboTEUR,\" the final syllable carries the main stress.",
+          "keyDifference": "Stress the last syllable of \"saboteur\" but the first of \"sabotage.\""
         },
-        "usageNotes": "saboteur 的搭档词是 sabotage（行为）：commit sabotage 是搞破坏，saboteur 是搞破坏的人。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "saboteur",
+              "explanation": "\"Saboteur\" is countable (a saboteur, saboteurs) and keeps the French -eur ending, as in \"entrepreneur.\" The related \"sabotage\" is both an uncountable noun and a regular verb (sabotage, sabotaged)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot: a figure in dark clothing at night cutting a wire inside an open electrical cabinet at a rail yard, lit by a small headlamp; cold moonlight and sodium lights in the background, documentary tension. No illustration, animation, 3D render, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˌsæbəˈtɝ/"
       }
     }
   ]

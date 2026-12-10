@@ -12,1233 +12,2002 @@
       "id": "01",
       "word": "distinguished",
       "chinese": "杰出",
-      "ipa": "dɪˈstɪŋɡwɪʃt",
+      "ipa": "/dɪˈstɪŋɡwɪʃt/",
       "image": "vocab/describing-premium/01.webp",
       "analysis": {
-        "sense": "Respected and admired for excellence or achievement; also, looking important and impressive, especially an older person with gray hair and a serious air.",
-        "definition": "Successful and greatly respected in a field; also used for an appearance that looks important, mature, and impressive.",
-        "examples": [
-          "She's a distinguished professor at Stanford with forty years of research.",
-          "With his gray hair and tailored suit, he looked very distinguished."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "distinguish",
-            "pos": "verb",
-            "chinese": "区分；使出众"
-          },
-          {
-            "word": "distinct",
-            "pos": "adjective",
-            "chinese": "明显不同的"
-          }
-        ],
-        "synonyms": [
-          "eminent",
-          "renowned",
-          "esteemed"
-        ],
-        "antonyms": [
-          "ordinary",
-          "unknown",
-          "undistinguished"
-        ],
-        "confusables": [
-          "extinguished"
-        ],
-        "history": "来自动词 distinguish（区分开），源自拉丁语 distinguere（标记出、分辨）；distinguished 的字面是『被从人群中标出来的人』——杰出，就是被命运圈出来的那一个。",
-        "mnemonic": "distinguish 是『把人从人群里分出来』：distinguished 就是那个被分出来、站在前排的人——杰出感来自『被区分』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Distinguished' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式，多用于学术、职业成就和正式介绍；形容外貌时指成熟显赫的气场。"
-        },
+        "translation": "卓越的；有威望的；气度不凡的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 字符失真（ɪ 多处印成近 r 的形状），本卡按标准美式读法订正为 dɪˈstɪŋɡwɪʃt。",
+          "explanation": "Yes — Americans use 'distinguished' for people and careers that command respect, and for a dignified, mature appearance ('a distinguished-looking man'); it is formal and complimentary.",
           "evidence": [
-            "美国大学与机构介绍学者的标准用词，如 a distinguished professor",
-            "美国正式场合介绍嘉宾的常用头衔式形容词"
+            "Standard in American institutional language: 'Distinguished Professor', 'a distinguished career', 'distinguished guests'.",
+            "'Distinguished-looking' is a common polite compliment for an older man with gray hair.",
+            "In casual speech people more often say 'respected' or 'accomplished'; 'distinguished' sounds formal or ceremonial.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "distinguished",
+            "chinese": "卓越的；有威望的；气度不凡的",
+            "ipa": "/dɪˈstɪŋɡwɪʃt/",
+            "originalMeaning": "Highly respected for excellence or long achievement; also, having a dignified, impressive appearance. Formal and complimentary.",
+            "synonyms": [
+              "eminent",
+              "illustrious",
+              "esteemed",
+              "dignified",
+              "respected"
+            ],
+            "antonyms": [
+              "obscure",
+              "undistinguished",
+              "unremarkable"
+            ],
+            "examples": [
+              "The award went to a distinguished surgeon who trained half the doctors in the state.",
+              "With his gray beard and tailored coat, he looked very distinguished."
+            ],
+            "historicalEvolution": "From the verb 'distinguish', from Latin 'distinguere' (to separate, mark off). The participle meaning marked out as excellent, and so eminent, is recorded from the 1600s; the sense of dignified appearance developed later."
+          },
+          {
+            "term": "distinguished career",
+            "chinese": "卓越的职业生涯",
+            "ipa": "/dɪˈstɪŋɡwɪʃt kəˈrɪr/",
+            "originalMeaning": "A long working life marked by notable achievement and respect, a stock phrase in tributes, obituaries, and introductions.",
+            "synonyms": [
+              "illustrious career",
+              "stellar career",
+              "long and accomplished career"
+            ],
+            "antonyms": [
+              "undistinguished career",
+              "lackluster career"
+            ],
+            "examples": [
+              "She retired last spring after a distinguished career in the Foreign Service.",
+              "The senator's distinguished career began in a small-town law office."
+            ],
+            "historicalEvolution": "A formal English collocation common since the 19th century in official and journalistic writing."
+          },
+          {
+            "term": "distinguished-looking",
+            "chinese": "气度不凡的；仪表堂堂的",
+            "ipa": "/dɪˈstɪŋɡwɪʃt ˌlʊkɪŋ/",
+            "originalMeaning": "Having a dignified, mature, impressive appearance, typically said of an older man; a polite compliment.",
+            "synonyms": [
+              "dignified",
+              "stately",
+              "refined"
+            ],
+            "antonyms": [
+              "scruffy",
+              "disheveled"
+            ],
+            "examples": [
+              "A distinguished-looking man in a gray suit took the seat next to me.",
+              "My dad insists the gray hair makes him distinguished-looking, not old."
+            ],
+            "historicalEvolution": "A compound adjective formed with '-looking', a productive English pattern since the 18th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈstɪŋ ɡwɪʃt",
-          "fastIpa": "dɪˈstɪŋɡwɪʃt",
-          "notes": "重音在第二音节；-guished 读 /ɡwɪʃt/，g 和 w 都要带出，别吞音。"
+          "slowIpa": "/dɪ.ˈstɪŋ.ɡwɪʃt/",
+          "fastIpa": "/dɪˈstɪŋɡwɪʃt/",
+          "carefulSpeakerGuide": "Three syllables: dih-STING-gwisht. Stress the second. The 'ng' is followed by a real g and a w ('gw'). End with 'sh' plus t: the -ed is a t sound, not a separate syllable.",
+          "fastSpeechFeatures": [
+            "The -ed ending is just /t/ after 'sh': /ɪʃt/.",
+            "The t of 'st' is unaspirated after s: /dɪˈstɪŋ/.",
+            "Before a consonant the final t may be unreleased: 'distinguished guests' /dɪˈstɪŋɡwɪʃt̚ ɡɛsts/."
+          ],
+          "intonationAndChunking": "In 'a diSTINGuished caREER' the main fall is on REER; in 'he looks diSTINGuished' it falls on STING.",
+          "keyDifference": "Say 'gw' after the ng and end with '-isht', not 'dis-tin-gwi-shed'."
         },
-        "usageNotes": "海报 gloss 为『杰出』，取的正是成就与地位义（a distinguished professor / a distinguished career）；它另可形容外貌气质显赫（a distinguished look），两个义项靠搭配区分。"
+        "grammar": {
+          "structure": "Participial adjective (gradable)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "distinguished",
+              "explanation": "Before a noun ('a distinguished scholar') or after 'be' or 'look' ('He looks distinguished'). Gradable: 'very distinguished', 'more distinguished'. Often with 'for' or 'as': 'distinguished for her research'. The verb 'distinguish' means tell apart ('distinguish A from B'); 'distinguishing' means characteristic ('distinguishing features'). Opposite: 'undistinguished'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: at a formal university ceremony, a silver-haired professor in an academic gown stands at a wooden podium receiving warm applause from a seated audience; medium shot, warm stage lighting in a wood-paneled hall. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪˈstɪŋɡwɪʃt/"
       }
     },
     {
       "id": "02",
       "word": "luxury",
       "chinese": "奢华",
-      "ipa": "ˈlʌɡʒəri",
+      "ipa": "/ˈlʌkʃri/",
       "image": "vocab/describing-premium/02.webp",
       "analysis": {
-        "sense": "Great comfort and expensive, beautiful things; also, something enjoyable that is not necessary and not everyone can afford.",
-        "definition": "Expensive comfort and elegance beyond what is necessary — fine hotels, designer goods, and first-class travel; as an adjective in compounds like luxury brands, it marks the top tier of the market.",
-        "examples": [
-          "They spent their honeymoon in luxury at a five-star resort.",
-          "A good mattress is a small luxury she refuses to give up."
-        ],
-        "forms": [
-          "luxuries"
-        ],
-        "wordFamily": [
-          {
-            "word": "luxurious",
-            "pos": "adjective",
-            "chinese": "奢华的"
-          },
-          {
-            "word": "luxuriate",
-            "pos": "verb",
-            "chinese": "尽情享受"
-          }
-        ],
-        "synonyms": [
-          "opulence",
-          "indulgence",
-          "extravagance"
-        ],
-        "antonyms": [
-          "necessity",
-          "poverty",
-          "simplicity"
-        ],
-        "confusables": [
-          "luxurious（词性勿混）"
-        ],
-        "history": "源自拉丁语 luxuria（奢侈、放纵），来自 luxus（过度、华丽）；中古英语里 luxury 一度指『淫欲』，后才收窄为今天的『奢华享受』，词义从贬义漂向中性偏褒义。",
-        "mnemonic": "luxury 里有 lux（光）：奢华的东西自带光泽感——灯一打就发亮的，才配叫 luxury。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Luxury' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；商业语境里 luxury 是品类定位词（luxury brand 奢侈品牌），日常夸东西高级也常用。"
-        },
+        "translation": "奢华；奢侈品；豪华的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 ʃ 印成 ∫ 形且尾音节失真，本卡按标准美式 ˈlʌɡʒəri 收录。",
+          "explanation": "Yes — 'luxury' is the standard American word for expensive comfort and for the top tier of products, both as a noun and before other nouns ('luxury car', 'luxury brand').",
           "evidence": [
-            "美国零售与酒店业通用的 luxury segment（高端细分市场）",
-            "美式读法中 -xury 读 /ɡʒəri/，是高频难点发音"
+            "American marketing uses 'luxury' constantly: 'luxury SUV', 'luxury condos', 'luxury travel'.",
+            "Before a noun it works like an adjective; 'luxurious' is the true adjective for describing how something feels.",
+            "'The luxury of' (time, choice) is common for something you are lucky to have.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "luxury",
+            "chinese": "奢华；奢侈品；豪华的",
+            "ipa": "/ˈlʌkʃəri/",
+            "originalMeaning": "Great comfort and elegance provided by expensive things; also something pleasant but not necessary. Before a noun it marks the most expensive tier.",
+            "synonyms": [
+              "opulence",
+              "extravagance",
+              "indulgence",
+              "splendor",
+              "affluence"
+            ],
+            "antonyms": [
+              "necessity",
+              "poverty",
+              "austerity"
+            ],
+            "examples": [
+              "They spent their anniversary in a luxury resort in Maui.",
+              "A hot shower felt like pure luxury after a week of camping."
+            ],
+            "historicalEvolution": "From Latin 'luxuria' (excess, rankness, lust), via Old French 'luxurie'. In Middle English it meant lechery; by the 1600s it had shifted to mean costly indulgence and great comfort."
+          },
+          {
+            "term": "luxury brand",
+            "chinese": "奢侈品牌",
+            "ipa": "/ˈlʌkʃəri ˌbrænd/",
+            "originalMeaning": "A company or label known for very expensive, high-status products such as designer fashion, watches, or cars.",
+            "synonyms": [
+              "high-end brand",
+              "designer label",
+              "premium brand"
+            ],
+            "antonyms": [
+              "budget brand",
+              "discount brand",
+              "store brand"
+            ],
+            "examples": [
+              "Luxury brands rarely put their bags on sale.",
+              "The startup wants its watch to compete with luxury brands at half the price."
+            ],
+            "historicalEvolution": "A marketing term that spread in the late 20th century with the growth of global designer labels."
+          },
+          {
+            "term": "the luxury of",
+            "chinese": "能有……的余裕",
+            "ipa": "/ðə ˈlʌkʃəri əv/",
+            "originalMeaning": "A rare advantage or freedom that you are fortunate to have, often time or choice; usually in 'have / can't afford the luxury of'.",
+            "synonyms": [
+              "the privilege of",
+              "the freedom of",
+              "the benefit of"
+            ],
+            "antonyms": [
+              "the burden of"
+            ],
+            "examples": [
+              "As a single parent, she doesn't have the luxury of sleeping in.",
+              "We don't have the luxury of waiting until next quarter."
+            ],
+            "historicalEvolution": "A figurative extension of the 'non-essential pleasure' sense of 'luxury', common in English since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlʌɡ ʒə ri",
-          "fastIpa": "ˈlʌɡʒəri",
-          "notes": "重音在第一音节；x 读 /ɡʒ/ 连读，别读成『拉克瑟瑞』逐字拼。"
+          "slowIpa": "/ˈlʌk.ʃə.ri/",
+          "fastIpa": "/ˈlʌkʃri/",
+          "carefulSpeakerGuide": "Three syllables: LUCK-shuh-ree. Stress the first. Many Americans also say LUG-zhuh-ree /ˈlʌɡʒəri/; both are standard. The adjective 'luxurious' moves the stress: lug-ZHUR-ee-us.",
+          "fastSpeechFeatures": [
+            "The middle schwa often drops: /ˈlʌkʃri/.",
+            "In 'luxurious' the x is usually voiced: /lʌɡˈʒʊriəs/."
+          ],
+          "intonationAndChunking": "In 'a LUXury CAR' the main fall is on CAR; in 'pure LUXury' the fall lands on LUX.",
+          "keyDifference": "Stress the first syllable of 'luxury' (LUCK-shuh-ree), but the second of 'luxurious'."
         },
-        "usageNotes": "luxury 作名词是『奢华』，作定语（luxury car / luxury hotel）相当于形容词『奢华的、高端的』；形容词形式是 luxurious。"
+        "grammar": {
+          "structure": "Noun (uncountable and countable), also used attributively",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "luxury",
+              "explanation": "Uncountable for the state of comfort ('live in luxury'); countable for a specific non-essential thing ('Cable TV is a luxury we can skip'; plural 'luxuries'). Before a noun it acts like an adjective ('luxury hotel'), but to describe a quality use 'luxurious' ('The hotel was luxurious', not 'was luxury'). Verb 'luxuriate' (to enjoy something lazily)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple in white bathrobes relax on loungers beside an infinity pool overlooking the ocean at a luxury resort, a server bringing drinks on a silver tray; wide shot, warm golden-hour sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlʌkʃri/"
       }
     },
     {
       "id": "03",
       "word": "premium",
       "chinese": "高级；优质",
-      "ipa": "ˈprimiəm",
+      "ipa": "/ˈprimjəm/",
       "image": "vocab/describing-premium/03.webp",
       "analysis": {
-        "sense": "Top quality, better than the standard version; also, an extra amount of money paid, such as for insurance or above a regular price.",
-        "definition": "Of the highest quality or value in its category — premium fuel, premium seats; as a noun, the regular payment for an insurance policy, or an extra amount paid above the usual price.",
-        "examples": [
-          "The airline charges more for premium economy seats with extra legroom.",
-          "She pays a monthly premium for her health insurance."
-        ],
-        "forms": [
-          "premiums"
-        ],
-        "wordFamily": [
-          {
-            "word": "premium",
-            "pos": "adjective",
-            "chinese": "高级的；优质的"
-          }
-        ],
-        "synonyms": [
-          "high-end",
-          "top-quality",
-          "superior"
-        ],
-        "antonyms": [
-          "standard",
-          "basic",
-          "economy"
-        ],
-        "confusables": [
-          "premiere"
-        ],
-        "history": "源自拉丁语 praemium（奖赏、报酬），由 prae-（在前）加 emere（取得）构成；本义是『先拿到的奖赏』，后引申为额外付的钱，再到『优质、高级』的定位词。",
-        "mnemonic": "premium 的源头是『奖赏』：要多付一点、或品质高一档，才够格叫 premium。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Premium' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；商业与保险语境高频，美国生活中每月都会遇到的词（insurance premium）。"
-        },
+        "translation": "优质的；高档的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；海报 IPA 把尾音节误写成 miem，本卡按标准美式 ˈprimiəm 重标。",
+          "status": "american",
+          "explanation": "Yes — 'premium' is the everyday American marketing word for a top-quality, higher-priced version: premium gas, premium seating, premium subscription.",
           "evidence": [
-            "美国人每月要付的 insurance premium（保费）",
-            "加油站的 premium gasoline（高标号汽油）是日常说法"
+            "US gas stations label their highest grade 'Premium'; Americans say 'I only put premium in it'.",
+            "Airlines, streaming services, and apps sell 'premium' tiers ('Premium Economy', 'YouTube Premium').",
+            "As a noun Americans also use it for an insurance payment ('monthly premium') and an extra charge ('pay a premium').",
+            "Common in British English too, but especially pervasive in American commerce."
           ]
         },
+        "terms": [
+          {
+            "term": "premium",
+            "chinese": "优质的；高档的",
+            "ipa": "/ˈprimiəm/",
+            "originalMeaning": "Of higher quality and price than the standard version in its category; as a noun, an insurance payment or an extra amount paid above the usual price.",
+            "synonyms": [
+              "top-quality",
+              "high-end",
+              "superior",
+              "deluxe",
+              "top-tier"
+            ],
+            "antonyms": [
+              "standard",
+              "basic",
+              "budget",
+              "economy"
+            ],
+            "examples": [
+              "The premium plan removes ads and lets you download songs.",
+              "We sprang for premium seats so we could see the whole stage."
+            ],
+            "historicalEvolution": "From Latin 'praemium' (reward, profit, booty). In English from the early 1600s for a reward or a sum paid for insurance; the adjective sense of superior quality, from the idea of commanding a higher price, developed in the 20th century, especially in American marketing."
+          },
+          {
+            "term": "pay a premium",
+            "chinese": "支付溢价；多花钱",
+            "ipa": "/ˈpeɪ ə ˈprimiəm/",
+            "originalMeaning": "To pay more than the usual price, especially for better quality, convenience, or something scarce.",
+            "synonyms": [
+              "pay extra",
+              "pay top dollar",
+              "pay a markup"
+            ],
+            "antonyms": [
+              "get a bargain",
+              "pay a discount price"
+            ],
+            "examples": [
+              "People will pay a premium for a house in a good school district.",
+              "You pay a premium for nonstop flights, but it saves hours."
+            ],
+            "historicalEvolution": "From the noun sense of 'premium' as a sum paid over a base price, used in finance and trade since the 18th century."
+          },
+          {
+            "term": "at a premium",
+            "chinese": "稀缺；供不应求",
+            "ipa": "/æt ə ˈprimiəm/",
+            "originalMeaning": "Scarce and therefore valuable or expensive; also, priced above the normal level.",
+            "synonyms": [
+              "scarce",
+              "in short supply",
+              "hard to come by"
+            ],
+            "antonyms": [
+              "plentiful",
+              "abundant",
+              "a dime a dozen"
+            ],
+            "examples": [
+              "In a studio apartment, closet space is at a premium.",
+              "Tickets were at a premium once the band announced it was their last tour."
+            ],
+            "historicalEvolution": "Originally a stock-market phrase for shares selling above their face value (18th century), later generalized to anything scarce."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpri mi əm",
-          "fastIpa": "ˈprimiəm",
-          "notes": "重音在第一音节；尾音节读弱化的 /miəm/，别按海报误读成『米姆』。"
+          "slowIpa": "/ˈpri.mi.əm/",
+          "fastIpa": "/ˈprimjəm/",
+          "carefulSpeakerGuide": "Three syllables: PREE-mee-um. Stress the first. Long 'ee' in the first syllable (not 'preh'), a quick 'mee', and a weak 'um'.",
+          "fastSpeechFeatures": [
+            "The second and third syllables often merge into a y-glide: /ˈprimjəm/.",
+            "'Pay a premium' links smoothly: /ˈpeɪ jə ˈprimiəm/ with a y-glide after 'pay'."
+          ],
+          "intonationAndChunking": "In 'PREmium GAS' both words are stressed with the fall on GAS; in 'at a PREmium' the fall is on PRE.",
+          "keyDifference": "Use the long 'ee': PREE-mee-um, not 'PREH-mi-um'."
         },
-        "usageNotes": "⚠️ 海报只给形容词义『高级』，本卡补全：premium 作名词最常用是『保费』与『溢价』。at a premium 表示『价格高于平常、紧俏』。"
+        "grammar": {
+          "structure": "Adjective (attributive) and countable noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "premium",
+              "explanation": "As an adjective it is mostly attributive: 'premium coffee', 'premium membership'; after 'be' it sounds like marketing ('This version is premium'). Not normally graded ('very premium' is informal ad-speak). As a countable noun: 'insurance premiums', 'a 20 percent premium'. Fixed phrases: 'at a premium', 'put/place a premium on' (value highly)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an airline passenger stretches out in a wide leather seat in a premium cabin, a flight attendant pouring sparkling water into a glass on her armrest; medium shot, soft warm cabin lighting with window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprimjəm/"
       }
     },
     {
       "id": "04",
       "word": "elite",
       "chinese": "精英",
-      "ipa": "ɪˈlit",
+      "ipa": "/ɪˈlit/",
       "image": "vocab/describing-premium/04.webp",
       "analysis": {
-        "sense": "The richest, most powerful, best-trained, or most skilled group of people in a society or field; as an adjective, belonging to that top group.",
-        "definition": "The small top group of people with the most power, money, skill, or training in an area — elite athletes, the political elite; also used for things reserved for that group.",
-        "examples": [
-          "Only elite runners finish the marathon in under two hours ten minutes.",
-          "The school trains an elite of young violinists."
-        ],
-        "forms": [
-          "elites"
-        ],
-        "wordFamily": [
-          {
-            "word": "elitism",
-            "pos": "noun",
-            "chinese": "精英主义"
-          },
-          {
-            "word": "elitist",
-            "pos": "adjective",
-            "chinese": "精英主义的"
-          }
-        ],
-        "synonyms": [
-          "top-tier",
-          "cream of the crop",
-          "A-list"
-        ],
-        "antonyms": [
-          "ordinary people",
-          "the masses",
-          "amateurs"
-        ],
-        "confusables": [
-          "elect"
-        ],
-        "history": "源自法语 élite（精选出来的），来自拉丁语 eligere（挑选）；字面就是『被挑出来的那一小撮』——精英的本质是经过筛选的少数人。",
-        "mnemonic": "elite 和 elect（选举）同根：都是『挑出来』——被挑到最前面的，就是 elite。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Elite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；体育、教育、政治报道里高频，语气可褒可中性，接 elitist 时转贬义。"
-        },
+        "translation": "精英的；顶尖的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 首音节误写成 er，本卡按标准美式 ɪˈlit 重标。",
+          "explanation": "Yes — 'elite' is common in American English for the top group in a field ('elite athletes', 'elite universities') and, in politics, often negatively for a privileged class ('coastal elites').",
           "evidence": [
-            "美国体育语境的 elite athlete（精英运动员）",
-            "大学招生讨论中的 elite colleges（顶尖大学）"
+            "Sports and military usage: 'elite runners', 'an elite unit', 'Elite Eight' in college basketball.",
+            "Airline status tiers in the US are called 'elite status'.",
+            "In political talk 'the elites' and 'elitist' are often critical, implying snobbery.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "elite",
+            "chinese": "精英的；顶尖的",
+            "ipa": "/ɪˈlit/",
+            "originalMeaning": "Belonging to the small group regarded as the best, most skilled, richest, or most powerful in a field or society; as a noun, that group itself.",
+            "synonyms": [
+              "top",
+              "select",
+              "top-tier",
+              "world-class",
+              "premier"
+            ],
+            "antonyms": [
+              "ordinary",
+              "mass-market",
+              "amateur"
+            ],
+            "examples": [
+              "Only elite runners get to start at the front of the Boston Marathon.",
+              "She frequent-flies enough to have elite status on two airlines."
+            ],
+            "historicalEvolution": "From French 'élite' (selection, choice), past participle of 'élire' (to choose), from Latin 'eligere'. Borrowed in the late 1700s for a choice selection of people; the adjective use became common in the 20th century."
+          },
+          {
+            "term": "elite athlete",
+            "chinese": "精英运动员；顶尖运动员",
+            "ipa": "/ɪˈlit ˈæθlit/",
+            "originalMeaning": "An athlete competing at the highest professional or international level.",
+            "synonyms": [
+              "world-class athlete",
+              "top athlete",
+              "pro"
+            ],
+            "antonyms": [
+              "amateur",
+              "weekend warrior",
+              "recreational athlete"
+            ],
+            "examples": [
+              "Elite athletes often train twice a day, six days a week.",
+              "The study compared elite athletes with recreational runners."
+            ],
+            "historicalEvolution": "A 20th-century sports-science and journalism collocation using 'elite' as an adjective."
+          },
+          {
+            "term": "the elite",
+            "chinese": "精英阶层；上流社会",
+            "ipa": "/ði ɪˈlit/",
+            "originalMeaning": "The group with the most power, wealth, or prestige in a society; in American political talk often 'the elites' or 'coastal elites', with a critical tone.",
+            "synonyms": [
+              "the upper class",
+              "the establishment",
+              "the privileged"
+            ],
+            "antonyms": [
+              "the masses",
+              "ordinary people",
+              "the working class"
+            ],
+            "examples": [
+              "The candidate accused Washington's elite of ignoring small towns.",
+              "Polo was once a sport mainly for the social elite."
+            ],
+            "historicalEvolution": "Used in English for a socially select group from the early 19th century; the plural 'elites' as a political label grew common in late 20th-century American discourse."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪ ˈlit",
-          "fastIpa": "ɪˈlit",
-          "notes": "重音在第二音节；首音节读短促的 /ɪ/，别读成『厄』。"
+          "slowIpa": "/ɪ.ˈlit/",
+          "fastIpa": "/ɪˈlit/",
+          "carefulSpeakerGuide": "Two syllables: ih-LEET (some Americans say ay-LEET). Stress the second. Long 'ee' and a clear final t.",
+          "fastSpeechFeatures": [
+            "Before a vowel the final t flaps: 'elite athlete' /ɪˈliɾ ˈæθlit/.",
+            "Before a consonant it is often unreleased: 'elite status' /ɪˈlit̚ ˈsteɪɾəs/."
+          ],
+          "intonationAndChunking": "In 'eLITE ATHlete' the main fall is on ATH; in 'the eLITE' it falls on LITE.",
+          "keyDifference": "Stress the second syllable: ih-LEET, not EE-light."
         },
-        "usageNotes": "elite 可作名词（精英群体）也可作形容词（elite schools 精英学校）；说人『精英主义、瞧不起普通人』要用 elitist，那是贬义，别混用。"
+        "grammar": {
+          "structure": "Adjective (attributive) and noun (collective)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "elite",
+              "explanation": "Mostly before a noun: 'elite schools', 'an elite unit'; after 'be' it is possible ('The program is very elite'). As a collective noun, 'the elite' takes a singular or plural verb; 'elites' (plural) refers to elite groups. Related: 'elitist' (adjective/noun, snobbish), 'elitism' (noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a group of lean professional marathon runners in racing kits sprint shoulder to shoulder at the front of a city race, crowds lining the barriers; telephoto medium shot, crisp morning sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪˈlit/"
       }
     },
     {
       "id": "05",
       "word": "superior",
       "chinese": "优越；更胜一筹",
-      "ipa": "suˈpɪriɚ",
+      "ipa": "/səˈpɪriɚ/",
       "image": "vocab/describing-premium/05.webp",
       "analysis": {
-        "sense": "Better in quality, rank, or ability than someone or something else; higher in standard or position.",
-        "definition": "Higher in quality or rank than others — a superior product is simply better made; also a person who ranks above you at work, your boss.",
-        "examples": [
-          "This camera produces superior image quality in low light.",
-          "The hotel offers superior service at the same price as its rivals."
-        ],
-        "forms": [
-          "superiors"
-        ],
-        "wordFamily": [
-          {
-            "word": "superiority",
-            "pos": "noun",
-            "chinese": "优越；优势"
-          },
-          {
-            "word": "superior",
-            "pos": "noun",
-            "chinese": "上级；上司"
-          }
-        ],
-        "synonyms": [
-          "better",
-          "higher-quality",
-          "first-rate"
-        ],
-        "antonyms": [
-          "inferior",
-          "worse",
-          "substandard"
-        ],
-        "confusables": [
-          "senior"
-        ],
-        "history": "源自拉丁语 superior（更高的），是 superus（在上的）的比较级；字面是『位置更高』——用在品质上，就是比别家高出一截。",
-        "mnemonic": "super- 是『在上面』：品质站在上面、压过对手，就是 superior。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Superior' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；产品评测与酒店、服务评价里是标准褒义词，名词义『上司』在职场也常见。"
-        },
+        "translation": "更好的；优质的；上乘的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 后半段严重失真（prerier），本卡按标准美式 suˈpɪriɚ 重标，词尾带儿化音。",
+          "explanation": "Yes — Americans use 'superior' for better quality or higher rank, common in advertising ('superior quality') and formal comparison; in conversation 'better' or 'way better' is more usual.",
           "evidence": [
-            "美国产品评测高频句 superior quality / superior performance",
-            "美式词典标注 superior 为 /suˈpɪriɚ/"
+            "American ads promise 'superior performance' or 'superior sound'.",
+            "It is followed by 'to', not 'than': 'superior to the old model'.",
+            "As a noun, 'your superior' means your boss, mostly in formal, military, or workplace contexts.",
+            "Calling a person 'superior' can imply arrogance: 'She has a superior attitude'."
           ]
         },
+        "terms": [
+          {
+            "term": "superior",
+            "chinese": "更好的；优质的；上乘的",
+            "ipa": "/suˈpɪriɚ/",
+            "originalMeaning": "Better in quality, ability, or value than others, or simply of high quality; also higher in rank. Of a person's manner, it can mean arrogant.",
+            "synonyms": [
+              "better",
+              "finer",
+              "first-rate",
+              "high-quality",
+              "excellent"
+            ],
+            "antonyms": [
+              "inferior",
+              "second-rate",
+              "substandard"
+            ],
+            "examples": [
+              "The new battery offers superior performance in cold weather.",
+              "He reported the problem to his superior instead of fixing it himself."
+            ],
+            "historicalEvolution": "From Latin 'superior' (higher), comparative of 'superus' (above), from 'super' (over). It entered English in the late 1300s meaning higher in position; the sense of better in quality developed by the 1500s."
+          },
+          {
+            "term": "superior to",
+            "chinese": "优于；胜过",
+            "ipa": "/suˈpɪriɚ tə/",
+            "originalMeaning": "Better than something else; 'superior' is a Latin comparative, so it takes 'to', never 'than'.",
+            "synonyms": [
+              "better than",
+              "preferable to",
+              "ahead of"
+            ],
+            "antonyms": [
+              "inferior to",
+              "worse than"
+            ],
+            "examples": [
+              "Most chefs think fresh basil is far superior to dried.",
+              "The reviewers said the sequel was superior to the original."
+            ],
+            "historicalEvolution": "Latin comparatives borrowed into English (superior, inferior, senior, junior, prior) take 'to'; this pattern has been standard since Early Modern English."
+          },
+          {
+            "term": "superior quality",
+            "chinese": "上乘质量；优质",
+            "ipa": "/suˈpɪriɚ ˈkwɑlɪti/",
+            "originalMeaning": "Better-than-average quality, a stock phrase in product descriptions and advertising.",
+            "synonyms": [
+              "top quality",
+              "premium quality",
+              "high quality"
+            ],
+            "antonyms": [
+              "inferior quality",
+              "poor quality"
+            ],
+            "examples": [
+              "The higher price reflects the superior quality of the leather.",
+              "Customers pay more because they trust the brand's superior quality."
+            ],
+            "historicalEvolution": "A commercial collocation in use since the 18th century and now standard in marketing copy."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "su ˈpɪ ri ɚ",
-          "fastIpa": "suˈpɪriɚ",
-          "notes": "重音在第二音节；词尾 -ior 美式读儿化的 /iɚ/。"
+          "slowIpa": "/su.ˈpɪ.ri.ɚ/",
+          "fastIpa": "/səˈpɪriɚ/",
+          "carefulSpeakerGuide": "Four syllables: soo-PEER-ee-er. Stress the second. The first vowel is 'soo' in careful speech, a schwa in fast speech. End with the r-colored schwa 'er'.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces: /səˈpɪriɚ/.",
+            "The last two syllables can blend: /səˈpɪrjɚ/."
+          ],
+          "intonationAndChunking": "In 'suPERior QUALity' the main fall is on QUAL; in 'far suPERior to the ORiginal' it falls on OR, with a secondary stress on PE.",
+          "keyDifference": "Stress PEER and keep the American r: soo-PEER-ee-er, not 'SU-pe-ri-or'."
         },
-        "usageNotes": "⚠️ 本条与《傲慢》主题的 superior 不同义：那条指『居高临下、有优越感』的态度义（a superior tone）；本条是品质义『更胜一筹』（a superior product），两条不要互相替换。搭配介词是 to：superior to，不是 than。"
+        "grammar": {
+          "structure": "Adjective (comparative in meaning) and countable noun",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "superior",
+              "explanation": "It already means 'better', so do not say 'more superior'; use 'far/vastly/much superior'. The comparison takes 'to': 'superior to X'. Before a noun ('superior quality') or after 'be'. As a countable noun: 'my superiors' (people above me in rank). Noun 'superiority'; opposite 'inferior'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a workshop, a craftsman holds two leather wallets side by side, one finely stitched and glossy, the other cheap and frayed, examining them under a lamp; close-up of hands and wallets, warm directional workshop light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈpɪriɚ/"
       }
     },
     {
       "id": "06",
       "word": "exclusive",
       "chinese": "独家；专属",
-      "ipa": "ɪkˈsklusɪv",
+      "ipa": "/ɪkˈsklusɪv/",
       "image": "vocab/describing-premium/06.webp",
       "analysis": {
-        "sense": "Available to only one person, group, or outlet; not shared with others; also, high-end and restricted to a select clientele.",
-        "definition": "Limited to a particular person, group, or media outlet — an exclusive interview is given to one outlet only; for clubs, brands, and neighborhoods it signals select, high-end, and not open to everyone.",
-        "examples": [
-          "The magazine got an exclusive interview with the actress.",
-          "It's an exclusive club — members only, no walk-ins."
-        ],
-        "forms": [
-          "exclusives"
-        ],
-        "wordFamily": [
-          {
-            "word": "exclude",
-            "pos": "verb",
-            "chinese": "排除；排斥"
-          },
-          {
-            "word": "exclusively",
-            "pos": "adverb",
-            "chinese": "专门地；独家地"
-          },
-          {
-            "word": "exclusivity",
-            "pos": "noun",
-            "chinese": "独家性；专属性"
-          }
-        ],
-        "synonyms": [
-          "sole",
-          "private",
-          "members-only"
-        ],
-        "antonyms": [
-          "inclusive",
-          "public",
-          "shared"
-        ],
-        "confusables": [
-          "expensive"
-        ],
-        "history": "源自拉丁语 excludere（关在门外），由 ex-（外）加 claudere（关闭）构成；exclusive 的画面就是『把大多数人关在门外』——门里的人，才享受独家。",
-        "mnemonic": "exclusive 的门是关着的：ex- 是『往外』，把外人挡在门外，里面的就叫独家专属。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Exclusive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；媒体（独家报道）、会员制与高端零售语境高频，美国生活中常见 members-only 式说法。"
-        },
+        "translation": "高档的；会员专享的；只对少数人开放的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 用长音 u: 标注，本卡按标准美式 ɪkˈsklusɪv 收录。",
+          "explanation": "Yes — Americans use 'exclusive' for places, clubs, and products that are high-end and open only to a select few ('an exclusive neighborhood'), as well as for content given to only one outlet.",
           "evidence": [
-            "美国媒体的 exclusive interview / exclusive report",
-            "零售语境的 exclusive to members（会员专享）"
+            "Real estate and travel ads in the US: 'an exclusive gated community', 'exclusive resort'.",
+            "Retail: 'exclusive offer for members', 'online exclusive'.",
+            "News: 'an exclusive interview' given to one network only.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "exclusive",
+            "chinese": "高档的；会员专享的；只对少数人开放的",
+            "ipa": "/ɪkˈsklusɪv/",
+            "originalMeaning": "Restricted to a select, usually wealthy group and therefore high-status; also, available to only one person, group, or outlet.",
+            "synonyms": [
+              "select",
+              "upscale",
+              "elite",
+              "private",
+              "members-only"
+            ],
+            "antonyms": [
+              "public",
+              "open",
+              "mass-market",
+              "accessible"
+            ],
+            "examples": [
+              "They live in an exclusive neighborhood where houses rarely come on the market.",
+              "Members get exclusive access to the sale a day early."
+            ],
+            "historicalEvolution": "From Medieval Latin 'exclusivus', from Latin 'excludere' (to shut out). In English from the early 1500s meaning shutting out; the sense of fashionable and restricted to a select few is recorded from the early 1800s."
+          },
+          {
+            "term": "exclusive club",
+            "chinese": "高级会所；排外的俱乐部",
+            "ipa": "/ɪkˈsklusɪv ˈklʌb/",
+            "originalMeaning": "A private club that admits only selected, usually wealthy or well-connected members; figuratively, any small privileged group.",
+            "synonyms": [
+              "private club",
+              "members-only club",
+              "inner circle"
+            ],
+            "antonyms": [
+              "public facility",
+              "open membership"
+            ],
+            "examples": [
+              "The golf course belongs to an exclusive club with a ten-year waiting list.",
+              "With that win, she joined an exclusive club of three-time champions."
+            ],
+            "historicalEvolution": "Common since the 19th century for gentlemen's and country clubs; the figurative 'join an exclusive club' is frequent in modern American sportswriting."
+          },
+          {
+            "term": "exclusive access",
+            "chinese": "专属权限；独享使用权",
+            "ipa": "/ɪkˈsklusɪv ˈæksɛs/",
+            "originalMeaning": "The right to use or see something that others cannot, often offered as a perk to members or premium customers.",
+            "synonyms": [
+              "VIP access",
+              "private access",
+              "special access"
+            ],
+            "antonyms": [
+              "general admission",
+              "public access"
+            ],
+            "examples": [
+              "Platinum cardholders get exclusive access to airport lounges.",
+              "Subscribers have exclusive access to behind-the-scenes videos."
+            ],
+            "historicalEvolution": "A late 20th-century marketing and business phrase built on the 'available only to some' sense of 'exclusive'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈsklu sɪv",
-          "fastIpa": "ɪkˈsklusɪv",
-          "notes": "重音在第二音节；clu 读 /klu/ 一带而过，别拖成长音逐字念。"
+          "slowIpa": "/ɪk.ˈsklu.sɪv/",
+          "fastIpa": "/ɪkˈsklusɪv/",
+          "carefulSpeakerGuide": "Three syllables: ik-SKLOO-siv. Stress the second. The 'x' plus 'c' gives 'ks-kl': say 'ik', then 'skloo' with no vowel between s, k, and l. End with a voiced v.",
+          "fastSpeechFeatures": [
+            "The k after s is unaspirated: /ˈsklu/.",
+            "The middle 's' is voiceless (s, not z), and the final v links into a vowel: 'exclusive access' /ɪkˈsklusɪ ˈvæksɛs/."
+          ],
+          "intonationAndChunking": "In 'an exCLUsive NEIGHborhood' the main fall goes on NEIGH; in 'it's very exCLUsive' it falls on CLU.",
+          "keyDifference": "Keep 'sk-l' together with no added vowel and end with v, not f: ik-SKLOO-siv."
         },
-        "usageNotes": "海报 gloss『独家』只覆盖媒体义；本卡补『专属、（场所）高档排外』义。新闻里 an exclusive 单独作名词就是一篇独家报道。"
+        "grammar": {
+          "structure": "Adjective (gradable in the 'select' sense)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "exclusive",
+              "explanation": "In the 'select, high-end' sense it is gradable: 'very exclusive', 'one of the most exclusive clubs'. With 'to': 'exclusive to members', 'an Amazon exclusive'. Adverb 'exclusively' (only). Noun 'exclusivity'. As a countable noun, 'an exclusive' is a news story or product only one outlet has. 'Mutually exclusive' means unable to both be true."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a doorman in a dark uniform holds open the heavy wooden door of a private members' club for a well-dressed woman, a velvet rope and brass railings at the entrance; medium shot, warm evening streetlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈsklusɪv/"
       }
     },
     {
       "id": "07",
       "word": "deluxe",
       "chinese": "豪华",
-      "ipa": "dɪˈlʌks",
+      "ipa": "/dəˈlʌks/",
       "image": "vocab/describing-premium/07.webp",
       "analysis": {
-        "sense": "Of a higher quality and more luxurious than the standard version of something — a room, edition, or package with extra comfort and features.",
-        "definition": "A step above the standard version: a deluxe hotel room, deluxe edition, or deluxe burger costs more because it includes better materials, more space, or extra features.",
-        "examples": [
-          "They upgraded to a deluxe room with an ocean view.",
-          "The deluxe edition of the game includes two extra maps."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "deluxe",
-            "pos": "noun",
-            "chinese": "豪华版（少用）"
-          }
-        ],
-        "synonyms": [
-          "luxury",
-          "premium",
-          "high-end"
-        ],
-        "antonyms": [
-          "standard",
-          "basic",
-          "economy"
-        ],
-        "confusables": [
-          "delicious"
-        ],
-        "history": "源自法语 de luxe（奢华的），luxe 来自拉丁语 luxus（华丽、过度）；20 世纪初被美国酒店与出版业用作版本定位词，专指『加料升级的那一档』。",
-        "mnemonic": "deluxe 是法语『de luxe（论奢华）』：比标准版多一层料、多一分排场，就是豪华版。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Deluxe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；酒店房型、产品版本、菜单命名里高频，是美国商业命名里最常见的升级标签之一。"
-        },
+        "translation": "豪华的；高级版的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，源头是法语借词；海报 IPA 首音节字符失真，本卡按标准美式 dɪˈlʌks 重标。",
+          "status": "american",
+          "explanation": "Yes — 'deluxe' is very common in American English for an upgraded, fancier version of a product or service, and is spelled as one word in the US (British sometimes 'de luxe').",
           "evidence": [
-            "美国酒店房型的 deluxe room（豪华房）",
-            "快餐与游戏版本的 deluxe edition（豪华版）"
+            "American menus and hotels: 'deluxe burger', 'deluxe room', 'deluxe king'.",
+            "Media and games sell a 'deluxe edition' with extras.",
+            "It sounds commercial and slightly old-fashioned-cheerful; for truly high-end items Americans say 'luxury' or 'premium'.",
+            "Written as one word in American usage."
           ]
         },
+        "terms": [
+          {
+            "term": "deluxe",
+            "chinese": "豪华的；高级版的",
+            "ipa": "/dəˈlʌks/",
+            "originalMeaning": "Of a version better, larger, or more luxurious than the standard one, with extra comfort or features; mainly a commercial label.",
+            "synonyms": [
+              "luxury",
+              "upgraded",
+              "premium",
+              "fancy",
+              "top-of-the-line"
+            ],
+            "antonyms": [
+              "standard",
+              "basic",
+              "economy",
+              "no-frills"
+            ],
+            "examples": [
+              "We upgraded to a deluxe room with a view of the bay.",
+              "The deluxe car wash includes waxing and tire shine."
+            ],
+            "historicalEvolution": "From French 'de luxe', literally 'of luxury'. Borrowed into English in the early 1800s; in American English it was fused into one word and became a standard product label in the 20th century."
+          },
+          {
+            "term": "deluxe edition",
+            "chinese": "豪华版",
+            "ipa": "/dəˈlʌks ɪˈdɪʃən/",
+            "originalMeaning": "A special version of a book, album, game, or film released with extra content, better materials, or bonus items at a higher price.",
+            "synonyms": [
+              "special edition",
+              "collector's edition",
+              "expanded edition"
+            ],
+            "antonyms": [
+              "standard edition",
+              "basic edition"
+            ],
+            "examples": [
+              "The deluxe edition of the album has five bonus tracks.",
+              "I bought the deluxe edition of the game for the extra maps."
+            ],
+            "historicalEvolution": "A publishing term from the late 19th century for finely bound books, later applied to records, video games, and streaming releases."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dɪ ˈlʌks",
-          "fastIpa": "dɪˈlʌks",
-          "notes": "重音在第二音节；luxe 读 /lʌks/，一个音节收尾干净。"
+          "slowIpa": "/də.ˈlʌks/",
+          "fastIpa": "/dəˈlʌks/",
+          "carefulSpeakerGuide": "Two syllables: duh-LUCKS. Stress the second. The first is a weak schwa. The second rhymes with 'ducks' (some Americans say 'dee-LOOKS'); end with 'ks'.",
+          "fastSpeechFeatures": [
+            "The first vowel is very short or almost dropped: /dəˈlʌks/.",
+            "'Deluxe edition' links the s into the vowel: /dəˈlʌk sɪˈdɪʃən/."
+          ],
+          "intonationAndChunking": "In 'a deLUXE ROOM' the main fall is on ROOM; in 'the deLUXE ediTION' it falls on DI.",
+          "keyDifference": "Stress LUX, not DE: duh-LUCKS."
         },
-        "usageNotes": "deluxe 永远是『同系列里更高的一档』，言下之意是还有个标准版在下面比着；单独夸顶级奢华时 luxury 更到位。"
+        "grammar": {
+          "structure": "Adjective (mostly attributive)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "deluxe",
+              "explanation": "Almost always before a noun: 'a deluxe package', 'deluxe model'. Not usually graded ('very deluxe' is jokey). It can follow a noun in product names ('Burger Deluxe', 'Edition Deluxe'), copying French word order. Spelled as one word in American English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hotel bellhop opens the door to a spacious deluxe hotel room with a king bed, plush robes, and a wide window overlooking a city skyline, a traveler with a suitcase smiling at the doorway; wide shot, bright afternoon daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəˈlʌks/"
       }
     },
     {
       "id": "08",
       "word": "sophisticated",
       "chinese": "精致",
-      "ipa": "səˈfɪstɪˌkeɪtɪd",
+      "ipa": "/səˈfɪstəˌkeɪɾɪd/",
       "image": "vocab/describing-premium/08.webp",
       "analysis": {
-        "sense": "Finely designed, complex, and advanced — for products, technology, and tastes that show refined detail rather than simple flashiness.",
-        "definition": "Made with fine detail, complexity, and advanced technique: sophisticated design, engineering, or flavor is intricate and refined, the opposite of crude or basic.",
-        "examples": [
-          "The watch has a sophisticated movement with over two hundred parts.",
-          "The restaurant serves sophisticated dishes with layered flavors."
-        ],
-        "forms": [
-          "sophisticatedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "sophistication",
-            "pos": "noun",
-            "chinese": "精致；精密；老练"
-          },
-          {
-            "word": "sophisticate",
-            "pos": "verb",
-            "chinese": "使精密；使老练"
-          }
-        ],
-        "synonyms": [
-          "advanced",
-          "refined",
-          "intricate"
-        ],
-        "antonyms": [
-          "crude",
-          "basic",
-          "unsophisticated"
-        ],
-        "confusables": [
-          "sophistication（词性勿混）"
-        ],
-        "history": "源自希腊语 sophistes（智者、诡辩家），经拉丁语 sophisticare（使复杂、掺杂）进入英语；词义从『世故』逐渐扩展到器物与技术的『精密复杂』，精致感来自这份复杂度。",
-        "mnemonic": "sophisticated 的远祖是希腊『智者』：做工和设计里藏着门道、经得起细看，就是 sophisticated。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Sophisticated' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；产品、科技与美食评论里高频，夸设计与工艺时比 fancy 更显专业。"
-        },
+        "translation": "精致考究的；有品位的；精密复杂的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把开头误写成 se、中间音节失真，本卡按标准美式 səˈfɪstɪˌkeɪtɪd 重标。",
+          "explanation": "Yes — 'sophisticated' is standard American English both for refined, worldly taste and style ('a sophisticated palate') and for advanced, complex design or technology.",
           "evidence": [
-            "美国科技报道形容系统先进的 sophisticated technology",
-            "美食评论里的 sophisticated flavors（层次丰富的味道）"
+            "Common in American lifestyle writing: 'a sophisticated cocktail bar', 'sophisticated décor'.",
+            "Tech and business usage: 'sophisticated software', 'a sophisticated cyberattack'.",
+            "Calling a person sophisticated praises worldliness and cultivated taste; it is not about money alone.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "sophisticated",
+            "chinese": "精致考究的；有品位的；精密复杂的",
+            "ipa": "/səˈfɪstɪˌkeɪtɪd/",
+            "originalMeaning": "Showing worldly experience and refined, cultivated taste; of design or technology, highly developed and complex.",
+            "synonyms": [
+              "refined",
+              "cultivated",
+              "polished",
+              "worldly",
+              "advanced"
+            ],
+            "antonyms": [
+              "crude",
+              "naive",
+              "unsophisticated",
+              "basic"
+            ],
+            "examples": [
+              "The restaurant has a sophisticated wine list and a dress code.",
+              "Modern cars use sophisticated sensors to keep you in your lane."
+            ],
+            "historicalEvolution": "From Medieval Latin 'sophisticare' (to adulterate, tamper with), from Greek 'sophistēs' (a clever reasoner, a sophist). Until the 1800s it meant adulterated or falsified; the sense of worldly and refined appeared around 1900, and the sense of technically advanced by the mid-20th century."
+          },
+          {
+            "term": "sophisticated taste",
+            "chinese": "高雅的品味",
+            "ipa": "/səˈfɪstɪˌkeɪtɪd ˈteɪst/",
+            "originalMeaning": "Refined, discerning preferences in food, art, fashion, or design, shaped by experience and knowledge.",
+            "synonyms": [
+              "refined taste",
+              "discerning palate",
+              "good taste"
+            ],
+            "antonyms": [
+              "unrefined taste",
+              "lowbrow taste"
+            ],
+            "examples": [
+              "For a ten-year-old, she has surprisingly sophisticated taste in music.",
+              "The hotel caters to travelers with sophisticated taste and big budgets."
+            ],
+            "historicalEvolution": "A 20th-century collocation following the shift of 'sophisticated' toward cultivated refinement."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sə ˈfɪ stɪ ˌkeɪ tɪd",
-          "fastIpa": "səˈfɪstɪˌkeɪtɪd",
-          "notes": "重音在第二音节；开头 so- 弱读 /sə/，别读成『色』。"
+          "slowIpa": "/sə.ˈfɪs.tɪ.ˌkeɪ.tɪd/",
+          "fastIpa": "/səˈfɪstəˌkeɪɾɪd/",
+          "carefulSpeakerGuide": "Five syllables: suh-FIS-tih-kay-tid. Primary stress on FIS, secondary on KAY. The first syllable is a weak schwa; the f is a real f, not p.",
+          "fastSpeechFeatures": [
+            "The t in '-cated' is flapped: /ˌkeɪɾɪd/.",
+            "The third syllable reduces to a schwa: /səˈfɪstəˌkeɪɾɪd/."
+          ],
+          "intonationAndChunking": "In 'soPHIsticated TASTE' the main fall is on TASTE; in 'it's very soPHIsticated' it falls on PHIS.",
+          "keyDifference": "Put the main stress on the second syllable: suh-FIS-tih-kay-did, not SO-phis-ti-cated."
         },
-        "usageNotes": "⚠️ 本条与《气质修养》主题的 sophisticated 不同义：那条指人『老练、品味成熟』；本条指产品、设计、技术『精致精密』，例句与搭配（sophisticated design/technology）也不同，两条不要互相替换。海报 gloss『精致』取的正是器物义。"
+        "grammar": {
+          "structure": "Participial adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "sophisticated",
+              "explanation": "Comparative 'more sophisticated', superlative 'most sophisticated'. Used before a noun ('a sophisticated design') or after 'be/look/sound'. Noun 'sophistication'; opposite 'unsophisticated'. The verb 'sophisticate' is rare; 'a sophisticate' (noun) means a worldly person. Do not confuse with 'complicated', which suggests confusing rather than refined."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a dimly lit modern cocktail bar with dark wood and brass fixtures, a bartender carefully garnishes a crystal coupe with a citrus twist for an elegantly dressed couple; medium shot, warm low ambient lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈfɪstəˌkeɪɾɪd/"
       }
     },
     {
       "id": "09",
       "word": "sumptuous",
       "chinese": "华丽",
-      "ipa": "ˈsʌmptʃuəs",
+      "ipa": "/ˈsʌmʃuəs/",
       "image": "vocab/describing-premium/09.webp",
       "analysis": {
-        "sense": "Very luxurious and impressive-looking, showing great richness in materials, decoration, or food; splendid and costly in appearance.",
-        "definition": "Richly splendid in appearance — sumptuous fabrics, banquets, and interiors look expensive, lush, and made without cutting corners on materials.",
-        "examples": [
-          "The ballroom was decorated with sumptuous red velvet curtains.",
-          "They served a sumptuous feast with ten courses."
-        ],
-        "forms": [
-          "sumptuously"
-        ],
-        "wordFamily": [
-          {
-            "word": "sumptuousness",
-            "pos": "noun",
-            "chinese": "华丽；奢华"
-          }
-        ],
-        "synonyms": [
-          "luxurious",
-          "lavish",
-          "opulent"
-        ],
-        "antonyms": [
-          "plain",
-          "sparse",
-          "modest"
-        ],
-        "confusables": [
-          "sumptuary"
-        ],
-        "history": "源自拉丁语 sumptuosus（花费巨大的），来自 sumptus（开支），与 consumption 的词根相通；字面就是『砸了大钱的』——华丽的外表，是开支堆出来的。",
-        "mnemonic": "sumptuous 的根是『花销』：钱花到位、料用到极致，看上去自然华丽。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Sumptuous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式、书面色彩强，多见于酒店、美食与室内设计评论；日常口语夸华丽更常用 gorgeous 或 fancy。"
-        },
+        "translation": "奢华的；华丽丰盛的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 ʃ 印成竖线形字符，本卡按标准美式 ˈsʌmptʃuəs 重标。",
+          "explanation": "Yes — Americans understand and use 'sumptuous', but it is literary or promotional, typical of food writing, hotel descriptions, and reviews rather than everyday talk.",
           "evidence": [
-            "美国酒店评论里的 sumptuous suites",
-            "美食写作的 sumptuous feast（盛宴）"
+            "Common in American restaurant and travel writing: 'a sumptuous feast', 'sumptuous velvet drapes'.",
+            "In conversation people say 'fancy', 'lavish', or 'amazing' instead.",
+            "Most often modifies meals, fabrics, interiors, and visuals in film reviews ('sumptuous cinematography').",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "sumptuous",
+            "chinese": "奢华的；华丽丰盛的",
+            "ipa": "/ˈsʌmptʃuəs/",
+            "originalMeaning": "Splendid and expensive-looking, rich in materials, decoration, or food; literary or descriptive in register.",
+            "synonyms": [
+              "lavish",
+              "opulent",
+              "luxurious",
+              "lush",
+              "magnificent"
+            ],
+            "antonyms": [
+              "plain",
+              "meager",
+              "spartan",
+              "austere"
+            ],
+            "examples": [
+              "The wedding ended with a sumptuous dessert table that stretched across the room.",
+              "The hotel lobby was all sumptuous velvet sofas and gold-framed mirrors."
+            ],
+            "historicalEvolution": "From Latin 'sumptuosus' (costly), from 'sumptus' (expense), from 'sumere' (to take, spend). It entered English in the late 1400s for costly and magnificent things."
+          },
+          {
+            "term": "sumptuous feast",
+            "chinese": "丰盛的盛宴",
+            "ipa": "/ˈsʌmptʃuəs ˈfist/",
+            "originalMeaning": "A large, rich, elaborate meal with many fine dishes, a stock phrase in food and event writing.",
+            "synonyms": [
+              "lavish banquet",
+              "spread",
+              "gourmet feast"
+            ],
+            "antonyms": [
+              "light snack",
+              "meager meal"
+            ],
+            "examples": [
+              "Grandma turned a few chickens and a pile of vegetables into a sumptuous feast.",
+              "The film opens with a sumptuous feast in a candlelit palace."
+            ],
+            "historicalEvolution": "A traditional literary pairing of 'sumptuous' and 'feast', found in English since the 16th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsʌmp tʃu əs",
-          "fastIpa": "ˈsʌmptʃuəs",
-          "notes": "重音在第一音节；中间有个不易察觉的 /p/，读 sump-chu-əs 三段，别吞成两段。"
+          "slowIpa": "/ˈsʌmp.tʃu.əs/",
+          "fastIpa": "/ˈsʌmʃuəs/",
+          "carefulSpeakerGuide": "Three syllables: SUMP-choo-us. Stress the first. The 'pt' plus 'u' gives 'p-ch': say 'sump', then 'choo', then a weak 'us'.",
+          "fastSpeechFeatures": [
+            "The p is often dropped in fast speech, and 'tu' sounds like 'chu' or 'shu': /ˈsʌmʃuəs/.",
+            "The last two syllables can merge: /ˈsʌmptʃwəs/."
+          ],
+          "intonationAndChunking": "In 'a SUMPtuous FEAST' the main fall goes on FEAST; alone it falls: SUMPtuous↘.",
+          "keyDifference": "Say 'ch' for the 'tu': SUMP-choo-us, not 'sump-too-us' or 'sump-tee-ous'."
         },
-        "usageNotes": "sumptuous 夸的是『看得见的华丽』（材质、摆盘、装潢），不指人的品味；语气比 luxurious 更文学化。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "sumptuous",
+              "explanation": "Usually before a noun: 'a sumptuous meal', 'sumptuous fabrics'. Can follow 'be' ('The banquet was sumptuous'). Comparative 'more sumptuous'. Adverb 'sumptuously' ('sumptuously decorated'). Do not confuse with 'scrumptious' (informal, very tasty) or 'presumptuous' (arrogantly overconfident)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a long banquet table in a candlelit hall laden with roasted meats, fruit towers, silver platters, and crystal glasses, guests in evening wear taking their seats; wide shot, warm candlelight and chandeliers. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsʌmʃuəs/"
       }
     },
     {
       "id": "10",
       "word": "elegant",
       "chinese": "优雅",
-      "ipa": "ˈɛlɪɡənt",
+      "ipa": "/ˈɛləɡənt/",
       "image": "vocab/describing-premium/10.webp",
       "analysis": {
-        "sense": "Graceful and stylish in appearance or manner, with simple, refined good taste.",
-        "definition": "A compliment for someone whose look or manner is polished, tasteful, and understated rather than flashy; it praises taste as much as beauty.",
-        "examples": [
-          "She looked elegant in a simple black dress.",
-          "He has an elegant way of speaking."
-        ],
-        "forms": [
-          "elegantly"
-        ],
-        "wordFamily": [
-          {
-            "word": "elegance",
-            "pos": "noun",
-            "chinese": "优雅；高雅"
-          }
-        ],
-        "synonyms": [
-          "graceful",
-          "refined",
-          "stylish"
-        ],
-        "antonyms": [
-          "clumsy",
-          "gaudy",
-          "awkward"
-        ],
-        "confusables": [
-          "eloquent"
-        ],
-        "history": "源自拉丁语 elegans（讲究的、精选的），与 eligere（挑选）同源；本义是『会挑、挑得好』，引申为品味出众的优雅——优雅的底子是选择力。",
-        "mnemonic": "elegant 的核心是『会挑』：不堆砌、只留最对的几样——记住『精选感』，就抓住了优雅和浮夸的区别。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Elegant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气稳重、带品味感，正式与日常都合适；夸穿搭、举止、谈吐都自然，是很得体的赞美词。"
-        },
+        "translation": "优雅的；高雅的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是两地共同的标准赞美词。",
+          "explanation": "Yes — 'elegant' is a common American compliment for something graceful and tastefully simple, from clothes and rooms to solutions and writing.",
           "evidence": [
-            "美国时尚评论里 elegant 是夸造型品味的高频词",
-            "夸人举止时说 elegant manners 很常见"
+            "Fashion and events: 'an elegant black dress', 'an elegant wedding'.",
+            "Engineering and math use: 'an elegant solution' means simple and clever.",
+            "It suggests understated refinement, not flashiness, which separates it from 'flashy' or 'opulent'.",
+            "Shared across English varieties."
           ]
         },
+        "terms": [
+          {
+            "term": "elegant",
+            "chinese": "优雅的；高雅的",
+            "ipa": "/ˈɛlɪɡənt/",
+            "originalMeaning": "Graceful and stylish in a simple, tasteful, understated way; of an idea or design, pleasingly simple and clever.",
+            "synonyms": [
+              "graceful",
+              "stylish",
+              "refined",
+              "tasteful",
+              "chic"
+            ],
+            "antonyms": [
+              "clumsy",
+              "tacky",
+              "gaudy",
+              "inelegant"
+            ],
+            "examples": [
+              "She wore an elegant navy dress and simple pearl earrings.",
+              "The engineer found an elegant fix that needed only one line of code."
+            ],
+            "historicalEvolution": "From Latin 'elegans' (choice, fine, tasteful), related to 'eligere' (to select). It entered English in the late 1400s via French, first for refined taste and manners; the scientific sense of neat simplicity dates from the 17th century."
+          },
+          {
+            "term": "elegant solution",
+            "chinese": "简洁巧妙的解决方案",
+            "ipa": "/ˈɛlɪɡənt səˈluʃən/",
+            "originalMeaning": "A solution that solves a problem simply, neatly, and cleverly, without unnecessary complexity; common in engineering, math, and business.",
+            "synonyms": [
+              "neat solution",
+              "clever fix",
+              "simple answer"
+            ],
+            "antonyms": [
+              "clumsy workaround",
+              "brute-force solution",
+              "kludge"
+            ],
+            "examples": [
+              "Using one shared calendar was an elegant solution to the scheduling chaos.",
+              "Her proof was praised as the most elegant solution to the problem."
+            ],
+            "historicalEvolution": "Mathematicians have called proofs 'elegant' since at least the 17th century; the phrase spread into engineering and business in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛ lɪ ɡənt",
-          "fastIpa": "ˈɛlɪɡənt",
-          "notes": "重音在第一音节；g 要轻轻发出来，别吞成『艾利恩特』。"
+          "slowIpa": "/ˈɛ.lɪ.ɡənt/",
+          "fastIpa": "/ˈɛləɡənt/",
+          "carefulSpeakerGuide": "Three syllables: EL-ih-gunt. Stress the first. Short 'e' as in 'bed', a light 'ih', a hard g, and a weak '-gunt' ending in a clear t.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to a schwa: /ˈɛləɡənt/.",
+            "The final t is often unreleased or glottalized before a consonant: 'elegant dress' /ˈɛləɡənʔ drɛs/."
+          ],
+          "intonationAndChunking": "In 'an ELegant DRESS' the main fall is on DRESS; in 'that's ELegant' it falls on EL.",
+          "keyDifference": "Stress the first syllable and use a hard g: EL-ih-gunt, not 'e-LE-gant' or 'ele-jant'."
         },
-        "usageNotes": "elegant 夸的是品味与分寸，不是浓艳；它也能形容方案、设计（an elegant solution 是『优雅的解法』），在科技语境里是明确的褒义。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "elegant",
+              "explanation": "Comparative 'more elegant', superlative 'most elegant'. Before a noun ('an elegant hotel') or after 'be/look' ('She looks elegant'). Adverb 'elegantly' ('elegantly dressed'); noun 'elegance'; opposite 'inelegant'. Used for people, objects, places, and ideas."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a simple, well-cut black dress and pearl earrings walks down the grand staircase of a classic hotel lobby with marble floors and soft chandeliers; full-body medium shot, warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛləɡənt/"
       }
     },
     {
       "id": "11",
       "word": "grand",
       "chinese": "宏伟",
-      "ipa": "ɡrænd",
+      "ipa": "/ɡrænd/",
       "image": "vocab/describing-premium/11.webp",
       "analysis": {
-        "sense": "Impressive in size, appearance, or scope; magnificent and intended to impress — also, in informal American use, a thousand dollars.",
-        "definition": "Large, impressive, and splendid in design or scale: a grand hotel or grand canyon-scale view aims to awe; in everyday plans it can simply mean big and ambitious, as in a grand plan.",
-        "examples": [
-          "The grand lobby has marble columns and a sweeping staircase.",
-          "They have grand plans to renovate the whole house."
-        ],
-        "forms": [
-          "grander",
-          "grandest"
-        ],
-        "wordFamily": [
-          {
-            "word": "grandeur",
-            "pos": "noun",
-            "chinese": "宏伟；壮丽"
-          },
-          {
-            "word": "grandly",
-            "pos": "adverb",
-            "chinese": "宏伟地；盛大地"
-          }
-        ],
-        "synonyms": [
-          "magnificent",
-          "majestic",
-          "impressive"
-        ],
-        "antonyms": [
-          "modest",
-          "humble",
-          "small-scale"
-        ],
-        "confusables": [
-          "grande（星巴克杯型，勿混）"
-        ],
-        "history": "源自古法语 grand（大的），来自拉丁语 grandis（巨大的、宏伟的）；英语里它从『大』长出『排场大、气势大』，所以 grand 的高级感首先来自体量与气势。",
-        "mnemonic": "grand 的根就是『大』：大体量、大排场、大气势，三样占齐就是宏伟。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Grand' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；酒店与建筑命名高频（grand hotel），日常口语里还作俚语指一千美元。"
-        },
+        "translation": "宏伟的；气派的；盛大的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 æ 误写成 ee，本卡按标准美式 ɡrænd 重标。",
+          "explanation": "Yes — Americans use 'grand' for things that are large, impressive, and splendid ('a grand ballroom', 'grand opening'); in casual speech 'a grand' also means a thousand dollars.",
           "evidence": [
-            "美国地名与酒店名 Grand Canyon、Grand Hotel",
-            "美式俚语 five grand 指五千美元"
+            "Store and restaurant signs across the US announce a 'Grand Opening'.",
+            "Hotels and venues use it in names and descriptions: 'grand ballroom', 'grand staircase'.",
+            "'Ten grand' for $10,000 is common informal American speech.",
+            "Unlike some British and Irish speech, Americans rarely use 'grand' to mean just 'fine' or 'okay'."
           ]
         },
+        "terms": [
+          {
+            "term": "grand",
+            "chinese": "宏伟的；气派的；盛大的",
+            "ipa": "/ɡrænd/",
+            "originalMeaning": "Large, splendid, and impressive in size, appearance, or style, designed to make a strong impression; also ambitious in scope.",
+            "synonyms": [
+              "magnificent",
+              "impressive",
+              "majestic",
+              "stately",
+              "splendid"
+            ],
+            "antonyms": [
+              "modest",
+              "humble",
+              "small-scale",
+              "shabby"
+            ],
+            "examples": [
+              "The old hotel still has a grand lobby with marble columns.",
+              "They threw a grand party for their fiftieth anniversary."
+            ],
+            "historicalEvolution": "From Old French 'grant, grand' (large, great), from Latin 'grandis' (big, full-grown). In English from around 1200 in titles ('grand duke'), and from the 1500s for things of great size and splendor."
+          },
+          {
+            "term": "grand opening",
+            "chinese": "盛大开业",
+            "ipa": "/ˈɡrænd ˈoʊpənɪŋ/",
+            "originalMeaning": "The official, publicized first opening of a new business or building, usually with a ceremony, sales, or a ribbon cutting.",
+            "synonyms": [
+              "launch",
+              "inauguration",
+              "debut"
+            ],
+            "antonyms": [
+              "closing",
+              "going-out-of-business sale"
+            ],
+            "examples": [
+              "The new bakery is giving out free cupcakes at its grand opening on Saturday.",
+              "The mayor cut the ribbon at the library's grand opening."
+            ],
+            "historicalEvolution": "A characteristically American commercial phrase that became standard in the early 20th century."
+          },
+          {
+            "term": "in the grand scheme of things",
+            "chinese": "从大局来看",
+            "ipa": "/ɪn ðə ˈɡrænd ˈskim əv ˈθɪŋz/",
+            "originalMeaning": "When considering the overall situation or the bigger picture, usually to show that something is less important than it seems.",
+            "synonyms": [
+              "in the big picture",
+              "all things considered",
+              "in the long run"
+            ],
+            "antonyms": [
+              "in the moment",
+              "up close"
+            ],
+            "examples": [
+              "A bad grade on one quiz doesn't matter much in the grand scheme of things.",
+              "In the grand scheme of things, a fender bender is just an inconvenience."
+            ],
+            "historicalEvolution": "'Grand scheme' meant a comprehensive plan from the 18th century; this fixed idiom grew common in late 20th-century American speech."
+          },
+          {
+            "term": "a grand",
+            "chinese": "一千美元",
+            "ipa": "/ə ˈɡrænd/",
+            "originalMeaning": "Informal American (and British) slang for one thousand dollars; the plural is also 'grand' ('five grand').",
+            "synonyms": [
+              "a thousand bucks",
+              "a G",
+              "a K"
+            ],
+            "antonyms": [
+              "pocket change"
+            ],
+            "examples": [
+              "Fixing the transmission is going to cost about three grand.",
+              "He paid a grand for that bike and barely rides it."
+            ],
+            "historicalEvolution": "American slang recorded from the early 1900s, short for 'grand' as in a 'grand' (large) sum."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡrænd",
-          "fastIpa": "ɡrænd",
-          "notes": "单音节；a 读 /æ/，嘴巴张开，别读成『格兰德』两段。"
+          "slowIpa": "/ˈɡrænd/",
+          "fastIpa": "/ɡrænd/",
+          "carefulSpeakerGuide": "One syllable: GRAND. Hard g, r with no vowel between, the wide American 'a' (often slightly raised before n), then nd. Keep the d.",
+          "fastSpeechFeatures": [
+            "The vowel before n is nasalized and often raised in American speech: /ɡreənd/.",
+            "In 'grand opening' the d links into the vowel: /ˈɡræn ˈdoʊpənɪŋ/; in 'grand scheme' the d is often dropped: /ˈɡræn ˈskim/."
+          ],
+          "intonationAndChunking": "In 'GRAND OPening' both are stressed with the fall on OP; in 'in the GRAND SCHEME of THINGS' the fall lands on THINGS.",
+          "keyDifference": "Use the 'a' of 'cat' and keep the r cluster tight: GRAND, not 'grund' or 'guh-rand'."
         },
-        "usageNotes": "海报 gloss『宏伟』是本词最贴切的义项；注意 a grand 老式英式口语还可表示『极好的』，美式日常更常见的是体量义与俚语『一千美元』义。"
+        "grammar": {
+          "structure": "Adjective (gradable); also an informal noun for a thousand dollars",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "grand",
+              "explanation": "Comparative 'grander', superlative 'grandest'. Usually before a noun ('a grand entrance', 'grand plans'); after 'be' it is less common ('The house was grand'). In titles and fixed terms: 'grand jury', 'grand piano', 'Grand Canyon'. Noun 'grandeur'; adverb 'grandly'. Informal noun 'grand' (pl. 'grand') = $1,000."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a vast hotel ballroom with soaring ceilings, crystal chandeliers, and a sweeping double staircase, guests in formal wear gathering below; wide shot, warm glowing chandelier light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡrænd/"
       }
     },
     {
       "id": "12",
       "word": "refined",
       "chinese": "考究",
-      "ipa": "rɪˈfaɪnd",
+      "ipa": "/rəˈfaɪnd/",
       "image": "vocab/describing-premium/12.webp",
       "analysis": {
-        "sense": "Polished in manners and taste; free of roughness or vulgarity, in a quiet, well-bred way.",
-        "definition": "Having polished manners, sensitive feelings, and good taste; also, for a substance or method, purified or improved by removing unwanted elements.",
-        "examples": [
-          "Her refined manners made every guest feel comfortable.",
-          "He has a refined sense of humor — clever, never crude."
-        ],
-        "forms": [
-          "refinedly"
-        ],
-        "wordFamily": [
-          {
-            "word": "refine",
-            "pos": "verb",
-            "chinese": "提炼；使优雅"
-          },
-          {
-            "word": "refinement",
-            "pos": "noun",
-            "chinese": "优雅；精炼"
-          }
-        ],
-        "synonyms": [
-          "polished",
-          "cultured",
-          "elegant"
-        ],
-        "antonyms": [
-          "crude",
-          "vulgar",
-          "unrefined"
-        ],
-        "confusables": [
-          "defined",
-          "confined"
-        ],
-        "history": "源自 refine（再加工、提纯），由 re- 加 fine（精细的）构成；本义是把杂质去掉、只留精华——举止的 refined 就是『去掉了粗糙的那部分』。",
-        "mnemonic": "refined = fine 了又 fine：像精炼油一样滤掉杂质，剩下的举止和品味自然纯净讲究。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Refined' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "语气正面、略偏正式；夸人品味与举止时很稳妥，也用于食物、方法的『精制』义。"
-        },
+        "translation": "高雅的；精致考究的；有教养的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国人夸品味与教养时的常用词。",
+          "explanation": "Yes — Americans use 'refined' for polished taste, manners, and style, and for food or design that is subtle and carefully finished; it is slightly formal.",
           "evidence": [
-            "美国日常夸品味的说法，如 refined taste",
-            "食品与工艺语境的 refined（精制的）为共有义项"
+            "Restaurant and design writing: 'refined Italian cooking', 'a refined, minimalist interior'.",
+            "Of people it suggests good manners and taste, sometimes with a hint of being upper-class.",
+            "It also means processed and purified ('refined sugar', 'refined oil'), which is the most frequent use on American food labels.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "refined",
+            "chinese": "高雅的；精致考究的；有教养的",
+            "ipa": "/rɪˈfaɪnd/",
+            "originalMeaning": "Elegant and polished, free of anything crude, showing cultivated taste or manners; of a substance, purified by removing unwanted elements.",
+            "synonyms": [
+              "polished",
+              "cultivated",
+              "elegant",
+              "sophisticated",
+              "genteel"
+            ],
+            "antonyms": [
+              "crude",
+              "coarse",
+              "vulgar",
+              "unrefined"
+            ],
+            "examples": [
+              "The chef's menu is refined but not fussy.",
+              "He has refined manners and never raises his voice."
+            ],
+            "historicalEvolution": "From the verb 'refine' (re- + 'fine', to make pure), recorded from the late 1500s for purifying metals and sugar. The figurative sense of polished taste and manners developed in the 1600s."
+          },
+          {
+            "term": "refined taste",
+            "chinese": "高雅的品味",
+            "ipa": "/rɪˈfaɪnd ˈteɪst/",
+            "originalMeaning": "A cultivated, discerning appreciation of quality and subtlety in food, art, fashion, or design.",
+            "synonyms": [
+              "sophisticated taste",
+              "discerning taste",
+              "good taste"
+            ],
+            "antonyms": [
+              "crude taste",
+              "unrefined taste"
+            ],
+            "examples": [
+              "The gallery attracts collectors with refined taste and deep pockets.",
+              "You can tell from the furniture that she has refined taste."
+            ],
+            "historicalEvolution": "A collocation dating from the 18th century, when 'taste' became the standard word for aesthetic judgment."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈfaɪnd",
-          "fastIpa": "rɪˈfaɪnd",
-          "notes": "重音在第二音节；海报标音『n'faɪnd』把首音节印残，本卡按 rɪˈfaɪnd 完整重标。"
+          "slowIpa": "/rɪ.ˈfaɪnd/",
+          "fastIpa": "/rəˈfaɪnd/",
+          "carefulSpeakerGuide": "Two syllables: rih-FINED. Stress the second. A light 'rih', then f (teeth on lip), the 'eye' diphthong, and end with nd. The -ed is just a d sound.",
+          "fastSpeechFeatures": [
+            "The first vowel reduces to a schwa: /rəˈfaɪnd/.",
+            "Before a consonant the final d is often unreleased or dropped: 'refined taste' /rəˈfaɪn ˈteɪst/."
+          ],
+          "intonationAndChunking": "In 'reFINED TASTE' the main fall is on TASTE; in 'very reFINED' it falls on FINED.",
+          "keyDifference": "Stress the second syllable and keep the d: rih-FINED, not 'RE-fine'."
         },
-        "usageNotes": "⚠️ 海报 IPA 首音节残缺（印成 n'faɪnd），已订正。本帖 gloss『考究』取的是品味与做工义（refined taste）；refined 也可夸人举止优雅，还可指物（refined sugar 精制糖），义项都来自『提纯』这条线。"
+        "grammar": {
+          "structure": "Participial adjective (gradable)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "refined",
+              "explanation": "Before a noun ('refined cuisine', 'refined sugar') or after 'be' ('Her style is refined'). Gradable in the taste sense ('very refined', 'more refined'); not in the processed sense. Verb 'refine' (to improve or purify: 'refine a plan'); nouns 'refinement' and 'refinery' (a plant that processes oil or sugar). Opposite 'unrefined'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a quiet fine-dining restaurant, a waiter in a white jacket sets down a small, precisely plated dish before a well-dressed diner at a linen-covered table; medium close-up, soft warm overhead light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈfaɪnd/"
       }
     },
     {
       "id": "13",
       "word": "chic",
       "chinese": "时尚；别致",
-      "ipa": "ʃik",
+      "ipa": "/ʃik/",
       "image": "vocab/describing-premium/13.webp",
       "analysis": {
-        "sense": "Stylish and elegant in a smart, understated way; fashionable without trying too hard, especially for outfits, interiors, and neighborhoods.",
-        "definition": "Fashionable in a neat, tasteful way — chic describes a look or place that is current and elegant at the same time, with nothing loud or overdone.",
-        "examples": [
-          "She wore a chic little black dress to the gallery opening.",
-          "The café has a chic, minimalist interior."
-        ],
-        "forms": [
-          "chicer",
-          "chicest"
-        ],
-        "wordFamily": [
-          {
-            "word": "chic",
-            "pos": "noun",
-            "chinese": "时髦；别致的风格"
-          }
-        ],
-        "synonyms": [
-          "stylish",
-          "fashionable",
-          "elegant"
-        ],
-        "antonyms": [
-          "tacky",
-          "dowdy",
-          "outdated"
-        ],
-        "confusables": [
-          "chick"
-        ],
-        "history": "源自法语 chic（时髦、别致），19 世纪进入英语时尚语汇；它在法语里本指『精巧的品味』，英语借来后专指那种不费力的时髦感。",
-        "mnemonic": "chic 是法语来的『时髦』：短短一个音节，讲究的是干净利落、不堆砌。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Chic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "时尚与生活方式语境高频，口语书面都用；夸穿搭、店面、街区时自然，夸人时多指整体造型感。"
-        },
+        "translation": "时髦雅致的；别致的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "源自法语、美英通用，美国时尚媒体与日常穿搭讨论里是标准词；海报 IPA 把 ʃ 误印成 l，本卡按标准美式 ʃik 重标。",
+          "explanation": "Yes — Americans use 'chic' (borrowed from French) for stylish, tasteful fashion, interiors, and places; it is common in fashion and lifestyle writing and sounds slightly fashionable in speech.",
           "evidence": [
-            "美国时尚评论的 chic outfit / chic look",
-            "室内设计语境的 shabby chic 等固定说法"
+            "American fashion magazines and stores: 'effortlessly chic', 'a chic little bistro'.",
+            "Compounds are common in US decorating: 'shabby chic', 'boho chic', 'industrial chic'.",
+            "In everyday talk many Americans say 'stylish' or 'cute'; 'chic' signals a fashion-aware speaker.",
+            "Pronounced 'sheek'; saying 'chick' is a common error."
           ]
         },
+        "terms": [
+          {
+            "term": "chic",
+            "chinese": "时髦雅致的；别致的",
+            "ipa": "/ʃik/",
+            "originalMeaning": "Elegantly stylish and fashionable in a tasteful, understated way; as a noun, stylishness itself.",
+            "synonyms": [
+              "stylish",
+              "elegant",
+              "fashionable",
+              "smart",
+              "sleek"
+            ],
+            "antonyms": [
+              "frumpy",
+              "dowdy",
+              "unfashionable",
+              "tacky"
+            ],
+            "examples": [
+              "She looked chic in a white shirt, black pants, and red lipstick.",
+              "They opened a chic little wine bar in an old warehouse."
+            ],
+            "historicalEvolution": "From French 'chic' (skill, knack, style), of uncertain origin, possibly from German 'Schick' (skill, tact). Borrowed into English in the mid-1800s, first as a noun for artistic skill, then style; the adjective became common in the 20th century."
+          },
+          {
+            "term": "effortlessly chic",
+            "chinese": "随性又时髦",
+            "ipa": "/ˈɛfɚtləsli ˈʃik/",
+            "originalMeaning": "Stylish in a way that looks natural and unforced, a favorite phrase in American fashion writing.",
+            "synonyms": [
+              "effortlessly stylish",
+              "naturally elegant",
+              "understated"
+            ],
+            "antonyms": [
+              "trying too hard",
+              "overdressed"
+            ],
+            "examples": [
+              "French women are often described as effortlessly chic.",
+              "With just jeans and a blazer, he managed to look effortlessly chic."
+            ],
+            "historicalEvolution": "A late 20th-century fashion-journalism collocation."
+          },
+          {
+            "term": "shabby chic",
+            "chinese": "做旧风；复古旧式风",
+            "ipa": "/ˈʃæbi ˈʃik/",
+            "originalMeaning": "A decorating style using worn, faded, or antique-looking furniture and soft colors to create a charming, lived-in look.",
+            "synonyms": [
+              "vintage style",
+              "farmhouse style",
+              "distressed look"
+            ],
+            "antonyms": [
+              "sleek modern",
+              "minimalist"
+            ],
+            "examples": [
+              "The café is decorated in shabby chic, with chipped white tables and mismatched chairs.",
+              "She painted the dresser and sanded the edges for a shabby chic look."
+            ],
+            "historicalEvolution": "Coined in the 1980s in British design journalism and popularized in the US in the 1990s by designer Rachel Ashwell."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃik",
-          "fastIpa": "ʃik",
-          "notes": "单音节；开头是 /ʃ/（嘘声），别按海报误读成『利克』。"
+          "slowIpa": "/ˈʃik/",
+          "fastIpa": "/ʃik/",
+          "carefulSpeakerGuide": "One syllable: SHEEK, exactly like 'sheik' in American speech. Despite the spelling, 'ch' is 'sh' (French origin), and the vowel is a long 'ee'. End with a clear k.",
+          "fastSpeechFeatures": [
+            "The final k links into a following vowel: 'chic outfit' /ˈʃi ˈkaʊtfɪt/.",
+            "Before a consonant the k may be unreleased: 'chic dress' /ʃik̚ drɛs/."
+          ],
+          "intonationAndChunking": "In 'a CHIC little BIStro' the main fall is on BIS; in 'SHABby CHIC' the fall lands on CHIC.",
+          "keyDifference": "Say SHEEK, never 'chick' (which means a young bird or is slang for a girl)."
         },
-        "usageNotes": "⚠️ 海报 IPA [li:k] 把 ʃ 印成了 l，已订正。chic 名词形容词同形；发音与 chick（小鸡）完全不同，别读混。"
+        "grammar": {
+          "structure": "Adjective (gradable); also an uncountable noun",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "chic",
+              "explanation": "Before a noun ('a chic boutique') or after 'be/look' ('She looks chic'). Comparative 'more chic' (sometimes 'chicer', informal); superlative 'most chic'. As an uncountable noun: 'Parisian chic'. Adverb 'chicly' is rare. It often follows another word in style names: 'boho chic', 'urban chic'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a stylish woman in a tailored camel coat, white shirt, and sunglasses walks past the window of a small boutique on a tree-lined city street, carrying a leather tote; full-body medium shot, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃik/"
       }
     },
     {
       "id": "14",
       "word": "opulent",
       "chinese": "豪华",
-      "ipa": "ˈɑpjələnt",
+      "ipa": "/ˈɑpjələnt/",
       "image": "vocab/describing-premium/14.webp",
       "analysis": {
-        "sense": "Showing great wealth and luxury; richly decorated and made with expensive materials, in a way that displays abundance.",
-        "definition": "Luxuriously rich in appearance — opulent rooms, fabrics, and lifestyles display wealth openly through gold, velvet, marble, and sheer abundance.",
-        "examples": [
-          "The hotel's opulent lobby is full of gold trim and crystal chandeliers.",
-          "They lived an opulent lifestyle with staff and a private jet."
-        ],
-        "forms": [
-          "opulently"
-        ],
-        "wordFamily": [
-          {
-            "word": "opulence",
-            "pos": "noun",
-            "chinese": "豪华；富丽"
-          }
-        ],
-        "synonyms": [
-          "luxurious",
-          "sumptuous",
-          "lavish"
-        ],
-        "antonyms": [
-          "austere",
-          "plain",
-          "modest"
-        ],
-        "confusables": [
-          "opinion"
-        ],
-        "history": "源自拉丁语 opulentus（富有的），来自 ops（财富、资源）；罗马人用它形容家底厚实的人家——opulent 的豪华，底气是实打实的财富。",
-        "mnemonic": "opulent 的根是『财富』：金玉满堂、富得外露，就是 opulent。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Opulent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式、书面色彩强，多见于酒店、地产与生活方式报道；日常口语夸豪华更常用 fancy 或 luxurious。"
-        },
+        "translation": "富丽堂皇的；豪华的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 首元音与中间音节失真，本卡按标准美式 ˈɑpjələnt 重标。",
+          "explanation": "Yes — Americans understand 'opulent' for openly rich, lavish luxury, but it is a written or descriptive word, common in design, travel, and film writing rather than in casual talk.",
           "evidence": [
-            "美国地产报道的 opulent mansions（豪宅）",
-            "酒店评论里的 opulent decor"
+            "Typical in American journalism: 'an opulent mansion', 'the opulent Gilded Age interiors'.",
+            "It implies a visible display of wealth (gold, marble, velvet), sometimes with mild criticism of excess.",
+            "In speech people say 'fancy', 'over-the-top', or 'super luxurious'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "opulent",
+            "chinese": "富丽堂皇的；豪华的",
+            "ipa": "/ˈɑpjələnt/",
+            "originalMeaning": "Ostentatiously rich and luxurious, displaying great wealth through costly materials and abundant decoration; formal or descriptive.",
+            "synonyms": [
+              "lavish",
+              "sumptuous",
+              "luxurious",
+              "palatial",
+              "extravagant"
+            ],
+            "antonyms": [
+              "austere",
+              "plain",
+              "modest",
+              "spartan"
+            ],
+            "examples": [
+              "The casino's opulent lobby is all gold leaf and marble.",
+              "The movie recreates the opulent parties of 1920s Long Island."
+            ],
+            "historicalEvolution": "From Latin 'opulentus' (wealthy, rich), from 'ops' (power, resources, wealth). It entered English in the early 1500s meaning wealthy, and later came to describe lavish surroundings and lifestyles."
+          },
+          {
+            "term": "opulent lifestyle",
+            "chinese": "奢靡的生活方式",
+            "ipa": "/ˈɑpjələnt ˈlaɪfˌstaɪl/",
+            "originalMeaning": "A way of living marked by conspicuous wealth, such as mansions, yachts, and private jets, often mentioned critically.",
+            "synonyms": [
+              "lavish lifestyle",
+              "luxurious lifestyle",
+              "high life"
+            ],
+            "antonyms": [
+              "frugal lifestyle",
+              "simple living"
+            ],
+            "examples": [
+              "The reality show follows the opulent lifestyle of Beverly Hills families.",
+              "Investigators asked how a city clerk could afford such an opulent lifestyle."
+            ],
+            "historicalEvolution": "A modern journalistic collocation; 'lifestyle' itself dates only from the early 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɑ pjə lənt",
-          "fastIpa": "ˈɑpjələnt",
-          "notes": "重音在第一音节；开头 o 读 /ɑ/，中间 -pu- 读 /pjə/ 连带滑过。"
+          "slowIpa": "/ˈɑ.pjə.lənt/",
+          "fastIpa": "/ˈɑpjələnt/",
+          "carefulSpeakerGuide": "Three syllables: AH-pyuh-lunt. Stress the first. Open 'ah' vowel, then 'pyuh' with a y-glide after p, then a weak 'lunt' with a clear t.",
+          "fastSpeechFeatures": [
+            "The y-glide after p stays: /ˈɑpjələnt/, not /ˈɑpələnt/.",
+            "The final t is often glottalized before a consonant: 'opulent lobby' /ˈɑpjələnʔ ˈlɑbi/."
+          ],
+          "intonationAndChunking": "In 'an OPulent MANsion' the main fall is on MAN; alone, OPulent↘ falls on the first syllable.",
+          "keyDifference": "Stress the first syllable with 'ah' and include the 'y' sound: AH-pyuh-lunt, not 'o-PU-lent'."
         },
-        "usageNotes": "opulent 与 sumptuous 近义：opulent 更强调『财富外露』，sumptuous 更强调『材质与排场的华丽』；两者都不指人的内在品味。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "opulent",
+              "explanation": "Usually before a noun ('opulent décor', 'an opulent hotel'), also after 'be'. Comparative 'more opulent'. Noun 'opulence' ('the opulence of the palace'); adverb 'opulently' ('opulently furnished'). It describes things and lifestyles, rarely a person directly ('an opulent man' is unusual)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a palatial drawing room with gilded ceilings, red velvet sofas, marble floors, and an enormous crystal chandelier, a butler setting a silver tea service on a carved table; wide shot, warm golden interior lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɑpjələnt/"
       }
     },
     {
       "id": "15",
       "word": "classy",
       "chinese": "有品位",
-      "ipa": "ˈklæsi",
+      "ipa": "/ˈklæsi/",
       "image": "vocab/describing-premium/15.webp",
       "analysis": {
-        "sense": "Stylish and sophisticated in a tasteful, understated way; having good taste and quiet elegance rather than flashy showiness.",
-        "definition": "Elegant, stylish, and showing good taste; also used for a person whose behavior is gracious and admirable.",
-        "examples": [
-          "She wore a classy black dress that never goes out of style.",
-          "He handled the criticism in a really classy way — no drama at all."
-        ],
-        "forms": [
-          "classier",
-          "classiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "class",
-            "pos": "noun",
-            "chinese": "品位；档次"
-          }
-        ],
-        "synonyms": [
-          "elegant",
-          "sophisticated",
-          "stylish"
-        ],
-        "antonyms": [
-          "tacky",
-          "trashy",
-          "crude"
-        ],
-        "confusables": [
-          "classic"
-        ],
-        "history": "由 class（档次、品位）加 -y 构成，19 世纪末先在美国俚语里出现，形容『有档次的』，后来成为通用的品位赞美词。",
-        "mnemonic": "classy = 有 class（档次）：记住『档次感』三个字——不张扬、但一看就有品位，就是 classy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Classy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常口语高频词，夸穿搭、装修、做事方式都自然；正式写作可用 elegant 替代。"
-        },
+        "translation": "有格调的；有品位的；高雅的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "源自美国俚语：19 世纪末在美国口语中先流行起来形容『有档次』，是美式英语向外输出的品位词。",
+          "explanation": "Yes — 'classy' is very common in informal American English for something or someone stylish and tasteful, and for gracious behavior ('a classy move').",
           "evidence": [
-            "美国口语中夸穿搭与做事方式的高频词，如 a classy outfit",
-            "美国影视与日常对话里夸人处事得体的常用词，如 a classy move"
+            "Everyday American speech: 'a classy restaurant', 'She always looks classy'.",
+            "Used for behavior: 'That was a classy thing to do' praises graciousness.",
+            "Used sarcastically too: 'Real classy' means the opposite.",
+            "Informal; in formal writing 'elegant' or 'sophisticated' is preferred."
           ]
         },
+        "terms": [
+          {
+            "term": "classy",
+            "chinese": "有格调的；有品位的；高雅的",
+            "ipa": "/ˈklæsi/",
+            "originalMeaning": "Stylish, tasteful, and of high quality; of a person or action, gracious and admirable. Informal.",
+            "synonyms": [
+              "stylish",
+              "elegant",
+              "tasteful",
+              "upscale",
+              "sophisticated"
+            ],
+            "antonyms": [
+              "tacky",
+              "trashy",
+              "cheap",
+              "classless"
+            ],
+            "examples": [
+              "For our anniversary we went to a classy steakhouse downtown.",
+              "It was classy of the losing coach to shake every player's hand."
+            ],
+            "historicalEvolution": "From 'class' in the sense of high quality or social standing, plus '-y'. Recorded in American English from the late 1800s and long considered slang; now standard informal usage."
+          },
+          {
+            "term": "classy move",
+            "chinese": "有风度的举动",
+            "ipa": "/ˈklæsi ˈmuv/",
+            "originalMeaning": "An action that shows good manners, generosity, or sportsmanship, especially in a situation where it is not required.",
+            "synonyms": [
+              "gracious gesture",
+              "class act",
+              "gentlemanly move"
+            ],
+            "antonyms": [
+              "low blow",
+              "cheap shot",
+              "classless move"
+            ],
+            "examples": [
+              "Sending flowers to the rival team's injured player was a classy move.",
+              "Admitting the mistake publicly was a classy move by the CEO."
+            ],
+            "historicalEvolution": "A 20th-century American informal collocation, common in sports commentary and on social media."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈklæ si",
-          "fastIpa": "ˈklæsi",
-          "notes": "只有一个重读音节在 cla-；a 读 /æ/，嘴巴要张开，别读成『克拉西』。"
+          "slowIpa": "/ˈklæ.si/",
+          "fastIpa": "/ˈklæsi/",
+          "carefulSpeakerGuide": "Two syllables: CLASS-ee. Stress the first. Aspirated k, l with no vowel between, the American 'a' of 'cat' (not the British 'ah'), then a quick 'see'.",
+          "fastSpeechFeatures": [
+            "The American 'a' is often slightly raised and lengthened before s: /ˈkleəsi/.",
+            "The double s is a single short s sound."
+          ],
+          "intonationAndChunking": "In 'a CLASSy RESTaurant' the main fall is on REST; sarcastically, 'REAL CLASSy' rises and falls on CLASS.",
+          "keyDifference": "Use the American 'a' as in 'cat': CLASS-ee, not 'CLAH-see'."
         },
-        "usageNotes": "classy 还可以夸行为：a classy move（做得漂亮、得体）；反义词 tacky（俗气廉价）是日常对话里最常配对出现的词。注意别和 classic（经典的）混淆。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "classy",
+              "explanation": "Comparative 'classier', superlative 'classiest'. Before a noun ('a classy hotel') or after 'be/look' ('That dress looks classy'). With 'of' plus a person to judge behavior: 'That was classy of him'. Related: 'class act' (a gracious person), 'classless' (rude, tasteless)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple in tasteful evening clothes clink wine glasses at a candlelit table in a dark-wood steakhouse with white tablecloths; medium shot, warm low lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈklæsi/"
       }
     },
     {
       "id": "16",
       "word": "lavish",
       "chinese": "奢华",
-      "ipa": "ˈlævɪʃ",
+      "ipa": "/ˈlævɪʃ/",
       "image": "vocab/describing-premium/16.webp",
       "analysis": {
-        "sense": "Very generous, expensive, and impressive in amount or quality; given or spent in large, extravagant quantities.",
-        "definition": "Rich and extravagant in a showy, generous way — lavish parties, gifts, and praise are all given in amounts well beyond what is necessary.",
-        "examples": [
-          "They threw a lavish wedding with five hundred guests.",
-          "The movie received lavish praise from critics."
-        ],
-        "forms": [
-          "lavishes",
-          "lavished",
-          "lavishing"
-        ],
-        "wordFamily": [
-          {
-            "word": "lavishly",
-            "pos": "adverb",
-            "chinese": "奢华地；慷慨地"
-          },
-          {
-            "word": "lavishness",
-            "pos": "noun",
-            "chinese": "奢华；慷慨"
-          }
-        ],
-        "synonyms": [
-          "extravagant",
-          "opulent",
-          "generous"
-        ],
-        "antonyms": [
-          "modest",
-          "sparse",
-          "stingy"
-        ],
-        "confusables": [
-          "lavender"
-        ],
-        "history": "源自古法语 lavasse（倾盆大雨、倾泻），来自 laver（洗、冲）；字面是『像暴雨一样泼出去』——lavish 的花法，就是不计数量地往外倒。",
-        "mnemonic": "lavish 的画面是暴雨倾盆：钱、礼物、夸奖都像雨点一样砸下来，就是 lavish。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Lavish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；婚礼、派对、礼物报道里高频，动词义『慷慨给予』在新闻里也常见。"
-        },
+        "translation": "奢华的；铺张的；慷慨大方的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 把 æ 误写成 ee 且词尾失真，本卡按标准美式 ˈlævɪʃ 重标。",
+          "explanation": "Yes — Americans use 'lavish' for spending, parties, and gifts that are generous and extravagant ('a lavish wedding'), often in news and lifestyle writing; it can carry a hint of excess.",
           "evidence": [
-            "美国媒体的 lavish wedding / lavish lifestyle",
-            "动词搭配 lavish praise on someone（大加赞扬）"
+            "Common in American news: 'a lavish lifestyle', 'lavish spending', 'a lavish gala'.",
+            "Also a verb: 'lavish praise/attention on someone'.",
+            "Often implies criticism when public money or debt is involved.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "lavish",
+            "chinese": "奢华的；铺张的；慷慨大方的",
+            "ipa": "/ˈlævɪʃ/",
+            "originalMeaning": "Very rich, elaborate, and expensive, or given in great generous quantities, often more than is necessary.",
+            "synonyms": [
+              "extravagant",
+              "sumptuous",
+              "opulent",
+              "generous",
+              "lush"
+            ],
+            "antonyms": [
+              "modest",
+              "frugal",
+              "meager",
+              "stingy"
+            ],
+            "examples": [
+              "Their lavish wedding had a live orchestra and fireworks over the lake.",
+              "The company was criticized for lavish spending on executive travel."
+            ],
+            "historicalEvolution": "From Old French 'lavasse' (a downpour of rain), from 'laver' (to wash). In English from the late 1400s, first as a noun for profusion, then as an adjective meaning extravagant or abundant."
+          },
+          {
+            "term": "lavish lifestyle",
+            "chinese": "奢靡的生活",
+            "ipa": "/ˈlævɪʃ ˈlaɪfˌstaɪl/",
+            "originalMeaning": "A way of living with constant expensive spending on homes, travel, clothes, and entertainment; often used in news reports with a critical tone.",
+            "synonyms": [
+              "luxurious lifestyle",
+              "high life",
+              "opulent lifestyle"
+            ],
+            "antonyms": [
+              "frugal lifestyle",
+              "modest living"
+            ],
+            "examples": [
+              "Prosecutors say he used investors' money to fund a lavish lifestyle.",
+              "Her social media shows a lavish lifestyle of yachts and five-star hotels."
+            ],
+            "historicalEvolution": "A 20th-century journalistic collocation combining 'lavish' with 'lifestyle'."
+          },
+          {
+            "term": "lavish praise on",
+            "chinese": "对……大加赞扬",
+            "ipa": "/ˈlævɪʃ ˈpreɪz ɑn/",
+            "originalMeaning": "To give someone a great deal of praise, generously and perhaps excessively; 'lavish' here is a verb, also used with attention, gifts, or money.",
+            "synonyms": [
+              "heap praise on",
+              "shower with praise",
+              "rave about"
+            ],
+            "antonyms": [
+              "criticize",
+              "withhold praise"
+            ],
+            "examples": [
+              "Critics lavished praise on her first novel.",
+              "Grandparents tend to lavish attention on the youngest grandchild."
+            ],
+            "historicalEvolution": "The verb 'lavish' (to spend or give freely) is recorded from the 1500s; 'lavish praise/attention on' is its most common modern pattern."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlæ vɪʃ",
-          "fastIpa": "ˈlævɪʃ",
-          "notes": "重音在第一音节；a 读 /æ/ 嘴巴张开，词尾 -vish 轻收，别读成『拉维什』三段重读。"
+          "slowIpa": "/ˈlæ.vɪʃ/",
+          "fastIpa": "/ˈlævɪʃ/",
+          "carefulSpeakerGuide": "Two syllables: LAV-ish. Stress the first. Use the 'a' of 'cat', a real v (teeth on lower lip, not w), then a short 'ish'.",
+          "fastSpeechFeatures": [
+            "The v is fully voiced between vowels: /ˈlævɪʃ/.",
+            "'Lavish praise' joins sh to p with no added vowel: /ˈlævɪʃ ˈpreɪz/."
+          ],
+          "intonationAndChunking": "In 'a LAVish WEDding' the main fall is on WED; in 'they LAVished PRAISE on her' it falls on PRAISE.",
+          "keyDifference": "Say v, not w: LAV-ish, not 'law-ish'."
         },
-        "usageNotes": "⚠️ 海报 IPA [ˈleevi]] 严重失真，已订正。lavish 还可作动词：lavish attention/praise on 人，表示毫不吝惜地给予。"
+        "grammar": {
+          "structure": "Adjective (gradable) and transitive verb",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "lavish",
+              "explanation": "Comparative 'more lavish', superlative 'most lavish'. Before a noun ('a lavish dinner') or after 'be' ('The reception was lavish'). With 'in/with': 'lavish in her praise'. Adverb 'lavishly' ('lavishly decorated'). As a regular transitive verb: 'lavish X on Y' or 'lavish Y with X' ('They lavished gifts on her' / 'lavished her with gifts')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a lavish outdoor wedding reception at dusk with long flower-covered tables, hanging lights, a string orchestra, and guests raising champagne glasses beside a lake; wide shot, warm twilight glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlævɪʃ/"
       }
     },
     {
       "id": "17",
       "word": "prestigious",
       "chinese": "享有盛誉的",
-      "ipa": "prɛˈstɪdʒəs",
+      "ipa": "/prəˈstɪdʒəs/",
       "image": "vocab/describing-premium/17.webp",
       "analysis": {
-        "sense": "Respected and admired for success, quality, or importance; having a high reputation that makes people want to be associated with it.",
-        "definition": "Having prestige — prestigious universities, awards, and firms are known to be excellent, and winning or joining them raises a person's status.",
-        "examples": [
-          "She won a prestigious award for her research.",
-          "He got into a prestigious law school in New York."
-        ],
-        "forms": [
-          "more prestigious",
-          "most prestigious"
-        ],
-        "wordFamily": [
-          {
-            "word": "prestige",
-            "pos": "noun",
-            "chinese": "声望；威望"
-          },
-          {
-            "word": "prestigiously",
-            "pos": "adverb",
-            "chinese": "享有盛誉地"
-          }
-        ],
-        "synonyms": [
-          "renowned",
-          "esteemed",
-          "distinguished"
-        ],
-        "antonyms": [
-          "unknown",
-          "obscure",
-          "disreputable"
-        ],
-        "confusables": [
-          "prestige（词性勿混）"
-        ],
-        "history": "源自法语 prestige（声望），再上溯拉丁语 praestigiae（戏法、障眼法）；词义从『障眼法』漂移到『光环』，再到今天实打实的『盛誉』，是词义翻身的典型例子。",
-        "mnemonic": "prestige 原是『障眼法』：名校名奖的光环看久了成了真声望——prestigious 就是自带光环的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Prestigious' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气正式，新闻、教育与职场语境高频；日常口语夸有名气更常用 well-known，prestigious 多一层『档次与认可』。"
-        },
+        "translation": "有名望的；享有盛誉的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报 IPA 尾音节把 ə 误写成 e，本卡按标准美式 prɛˈstɪdʒəs 重标。",
+          "explanation": "Yes — 'prestigious' is the standard American word for institutions, awards, and jobs with high status and reputation ('a prestigious university').",
           "evidence": [
-            "美国教育语境的 prestigious universities",
-            "颁奖报道的 prestigious award"
+            "Very common in American education and career talk: 'prestigious schools', 'a prestigious internship'.",
+            "Used for awards and firms: 'a prestigious fellowship', 'a prestigious law firm'.",
+            "It describes status and reputation, not physical luxury; you would not call a sofa prestigious.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "prestigious",
+            "chinese": "有名望的；享有盛誉的",
+            "ipa": "/prɛˈstɪdʒəs/",
+            "originalMeaning": "Having high status and an excellent reputation, so that being connected with it brings respect; used for institutions, awards, jobs, and addresses.",
+            "synonyms": [
+              "esteemed",
+              "renowned",
+              "reputable",
+              "elite",
+              "distinguished"
+            ],
+            "antonyms": [
+              "obscure",
+              "lowly",
+              "humble",
+              "disreputable"
+            ],
+            "examples": [
+              "She got into a prestigious law school on a full scholarship.",
+              "The prize is one of the most prestigious in architecture."
+            ],
+            "historicalEvolution": "From Latin 'praestigiosus' (deceitful, full of tricks), from 'praestigiae' (conjuring tricks, illusions). Until the 1800s it meant deceptive; the modern sense, from 'prestige' (reputation, influence), took over in the early 20th century."
+          },
+          {
+            "term": "prestigious university",
+            "chinese": "名校",
+            "ipa": "/prɛˈstɪdʒəs ˌjunəˈvɝsəti/",
+            "originalMeaning": "A university with an outstanding reputation and high selectivity, whose degrees carry social and professional status.",
+            "synonyms": [
+              "elite university",
+              "top school",
+              "Ivy League school"
+            ],
+            "antonyms": [
+              "community college",
+              "lesser-known school"
+            ],
+            "examples": [
+              "Going to a prestigious university doesn't guarantee a good job.",
+              "Her parents pushed her to apply to every prestigious university on the East Coast."
+            ],
+            "historicalEvolution": "A 20th-century collocation; American discussion of 'prestigious universities' grew with competitive college admissions after World War II."
+          },
+          {
+            "term": "prestigious award",
+            "chinese": "重要奖项；殊荣",
+            "ipa": "/prɛˈstɪdʒəs əˈwɔrd/",
+            "originalMeaning": "An honor that is highly respected in its field and brings great recognition to the person who wins it.",
+            "synonyms": [
+              "coveted award",
+              "top honor",
+              "major prize"
+            ],
+            "antonyms": [
+              "minor award",
+              "token prize"
+            ],
+            "examples": [
+              "The documentary won a prestigious award at Sundance.",
+              "Receiving such a prestigious award at 30 surprised even her mentors."
+            ],
+            "historicalEvolution": "A modern journalistic collocation, frequent in American arts, science, and business reporting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prɛ ˈstɪ dʒəs",
-          "fastIpa": "prɛˈstɪdʒəs",
-          "notes": "重音在第二音节；-stigious 读 /stɪdʒəs/ 连成一串，别逐字硬拼。"
+          "slowIpa": "/prɛ.ˈstɪ.dʒəs/",
+          "fastIpa": "/prəˈstɪdʒəs/",
+          "carefulSpeakerGuide": "Three syllables: preh-STIH-jus. Stress the second. Some Americans say preh-STEE-jus. The 'gi' is a 'j' sound; end with a weak 'jus'.",
+          "fastSpeechFeatures": [
+            "The first vowel often reduces: /prəˈstɪdʒəs/.",
+            "The t after s is unaspirated: /ˈstɪ/."
+          ],
+          "intonationAndChunking": "In 'a presTIgious uniVERsity' the main fall goes on VER; in 'very presTIgious' it falls on STI.",
+          "keyDifference": "Stress the second syllable and use 'j': preh-STIH-jus, not 'PRES-ti-gi-ous'."
         },
-        "usageNotes": "海报 gloss『享有盛誉』是短语式 gloss，本卡订正为形容词『享有盛誉的』。prestigious 夸的是『声誉带来的档次』，对象多为机构、奖项、职位。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "prestigious",
+              "explanation": "Comparative 'more prestigious', superlative 'most prestigious' ('one of the most prestigious...'). Before a noun or after 'be'. Noun 'prestige' (uncountable: 'a job with prestige'); 'prestige' also works before nouns in marketing ('prestige brands'). It describes reputation, not appearance."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: graduates in black caps and gowns walk across a historic ivy-covered university quad with Gothic stone buildings, families photographing them; wide shot, bright late-spring sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prəˈstɪdʒəs/"
       }
     },
     {
       "id": "18",
       "word": "upscale",
       "chinese": "高档",
-      "ipa": "ˌʌpˈskeɪl",
+      "ipa": "/ˈʌpskeɪɫ/",
       "image": "vocab/describing-premium/18.webp",
       "analysis": {
-        "sense": "Aimed at higher-income customers; more expensive and of higher quality than average, for stores, neighborhoods, brands, and services.",
-        "definition": "Positioned at the top of the market: upscale stores, hotels, and neighborhoods charge more and promise better quality, design, and service to wealthier customers.",
-        "examples": [
-          "The mall is full of upscale boutiques and fine dining.",
-          "They moved to an upscale neighborhood with tree-lined streets."
-        ],
-        "forms": [
-          "more upscale",
-          "most upscale"
-        ],
-        "wordFamily": [
-          {
-            "word": "upscale",
-            "pos": "verb",
-            "chinese": "扩大规模；升级（少用）"
-          }
-        ],
-        "synonyms": [
-          "high-end",
-          "premium",
-          "upmarket"
-        ],
-        "antonyms": [
-          "downscale",
-          "budget",
-          "mass-market"
-        ],
-        "confusables": [
-          "upgrade"
-        ],
-        "history": "由 up（向上）加 scale（刻度、等级）构成，20 世纪中叶在美国商业英语里固定下来，专指『往价格带上端走』的市场定位；英式对应说法是 upmarket。",
-        "mnemonic": "upscale 就是 scale（等级）往 up 走：站到价格带的最高一格，就是高档。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Upscale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "美国商业与生活语境高频词，地产、零售、餐饮报道里几乎是标准定位词；口语里夸店高级也常用。"
-        },
+        "translation": "高档的；高端的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式英语词：upscale 是美国商业英语的产物，英国人更常说 upmarket；海报 IPA 词尾字符失真，本卡按标准美式 ˌʌpˈskeɪl 重标。",
+          "explanation": "Yes — 'upscale' is the standard American word for stores, restaurants, and neighborhoods aimed at wealthier customers; British English usually says 'upmarket'.",
           "evidence": [
-            "美国地产广告的 upscale neighborhood",
-            "零售定位说法 upscale brands / upscale mall"
+            "American journalism and real estate: 'an upscale neighborhood', 'an upscale mall'.",
+            "British English prefers 'upmarket'; 'upscale' is recognized there as American.",
+            "Neutral, descriptive register, less flashy than 'luxury' and less informal than 'fancy'.",
+            "Also a verb in marketing ('to upscale a brand'), though less common."
           ]
         },
+        "terms": [
+          {
+            "term": "upscale",
+            "chinese": "高档的；高端的",
+            "ipa": "/ˈʌpˌskeɪl/",
+            "originalMeaning": "Designed for or used by people with higher incomes; more expensive and of better quality than average.",
+            "synonyms": [
+              "high-end",
+              "upmarket",
+              "luxury",
+              "posh",
+              "fancy"
+            ],
+            "antonyms": [
+              "downscale",
+              "budget",
+              "low-end",
+              "cheap"
+            ],
+            "examples": [
+              "They opened a second location in an upscale shopping center.",
+              "The neighborhood has gotten much more upscale in the last ten years."
+            ],
+            "historicalEvolution": "An American coinage from the mid-1960s, from 'up' plus 'scale' (as in a socioeconomic scale), originally in marketing for higher-income consumers."
+          },
+          {
+            "term": "upscale neighborhood",
+            "chinese": "高档社区",
+            "ipa": "/ˈʌpˌskeɪl ˈneɪbɚˌhʊd/",
+            "originalMeaning": "A residential area where wealthier people live, with expensive homes and high-end shops and restaurants.",
+            "synonyms": [
+              "affluent area",
+              "well-to-do neighborhood",
+              "posh area"
+            ],
+            "antonyms": [
+              "working-class neighborhood",
+              "rundown area"
+            ],
+            "examples": [
+              "Rents in this upscale neighborhood start at four thousand a month.",
+              "The coffee shop moved to an upscale neighborhood near the park."
+            ],
+            "historicalEvolution": "A collocation of American real-estate and news writing from the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌʌp ˈskeɪl",
-          "fastIpa": "ˌʌpˈskeɪl",
-          "notes": "主重音在第二音节 scale；up- 带次重音，读成一个连贯的词，别拆成两个词重读。"
+          "slowIpa": "/ˈʌp.ˌskeɪl/",
+          "fastIpa": "/ˈʌpskeɪɫ/",
+          "carefulSpeakerGuide": "Two syllables: UP-scale. Primary stress on UP, secondary on SCALE (some Americans stress SCALE after 'be'). The k after s is unaspirated; end with a dark l after the 'ay' diphthong.",
+          "fastSpeechFeatures": [
+            "The p of 'up' is unreleased before s: /ˈʌp̚skeɪɫ/.",
+            "The final l is dark: /skeɪɫ/."
+          ],
+          "intonationAndChunking": "In 'an UPscale RESTaurant' the main fall is on REST; after 'be', 'it's pretty upSCALE' can shift the stress to SCALE.",
+          "keyDifference": "Keep the dark l at the end: UP-scale, not 'up-scay'."
         },
-        "usageNotes": "upscale 是定位词：它说的是『卖给高收入人群』，不直接保证品质，广告里尤其要留心；英式场合可替换为 upmarket。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "upscale",
+              "explanation": "Before a noun ('an upscale hotel') or after 'be' ('The area is upscale'). Gradable: 'more upscale', 'very upscale'. Opposite 'downscale'. Written as one word. British English typically uses 'upmarket' in the same positions."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a tree-lined street of upscale boutiques and an outdoor café with stylish customers, a luxury sedan parked at the curb and well-kept storefronts with awnings; wide shot, bright late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʌpskeɪɫ/"
       }
     },
     {
       "id": "19",
       "word": "high-end",
       "chinese": "高端",
-      "ipa": "ˈhaɪˌɛnd",
+      "ipa": "/ˌhaɪˈjɛnd/",
       "image": "vocab/describing-premium/19.webp",
       "analysis": {
-        "sense": "At the most expensive, highest-quality end of a product range; designed for customers who want and can pay for the best.",
-        "definition": "The top tier of a market — high-end phones, hotels, and audio gear carry the highest prices in their category and promise the best materials, performance, and service.",
-        "examples": [
-          "She sells high-end skincare to department stores.",
-          "High-end hotels in Manhattan charge over a thousand dollars a night."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "high-end",
-            "pos": "noun",
-            "chinese": "高端市场（the high end）"
-          }
-        ],
-        "synonyms": [
-          "premium",
-          "upscale",
-          "top-tier"
-        ],
-        "antonyms": [
-          "low-end",
-          "budget",
-          "entry-level"
-        ],
-        "confusables": [],
-        "history": "由 high（高）加 end（端、末端）构成，出自价格谱的比喻：一条产品线像一根带子，high end 就是带子最贵的那一端，20 世纪后半叶随消费电子与零售业普及。",
-        "mnemonic": "把产品线想成一根带子：最贵的那一头就是 high end——记住『带子的高端』，就不会和 low-end 搞反。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'High-end' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；科技、零售、酒店语境里是美国人最顺口的高端定位词之一。"
-        },
+        "translation": "高端的；高档的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，美国消费报道里尤其高频；海报 IPA 把 aɪ 误写成 ar 且无重音，本卡按标准美式 ˈhaɪˌɛnd 重标。",
+          "explanation": "Yes — 'high-end' is very common in American English for the most expensive, best-quality products and services in a market ('high-end audio', 'high-end clients').",
           "evidence": [
-            "美国科技报道的 high-end phones / high-end laptops",
-            "酒店业说法 high-end hotels"
+            "American retail and tech: 'high-end laptops', 'high-end appliances', 'high-end real estate'.",
+            "Neutral business register; 'top-of-the-line' is a common alternative.",
+            "Hyphenated before a noun ('high-end brands'); as a phrase, 'the high end of the market'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "high-end",
+            "chinese": "高端的；高档的",
+            "ipa": "/ˌhaɪˈɛnd/",
+            "originalMeaning": "At the most expensive and highest-quality level of a market or product range, aimed at buyers who want the best.",
+            "synonyms": [
+              "top-of-the-line",
+              "upscale",
+              "premium",
+              "luxury",
+              "top-tier"
+            ],
+            "antonyms": [
+              "low-end",
+              "budget",
+              "entry-level",
+              "bargain"
+            ],
+            "examples": [
+              "He spent a fortune on high-end headphones for his home studio.",
+              "The firm designs kitchens for high-end clients in Manhattan."
+            ],
+            "historicalEvolution": "From 'the high end' of a scale or price range, a business phrase that became a compound adjective in late 20th-century American English."
+          },
+          {
+            "term": "the high end of the market",
+            "chinese": "高端市场",
+            "ipa": "/ðə ˈhaɪ ˈɛnd əv ðə ˈmɑrkɪt/",
+            "originalMeaning": "The most expensive segment of a market, where products are aimed at wealthy or demanding buyers.",
+            "synonyms": [
+              "the luxury segment",
+              "the top of the market",
+              "the premium segment"
+            ],
+            "antonyms": [
+              "the low end of the market",
+              "the mass market"
+            ],
+            "examples": [
+              "The company is moving away from cheap phones toward the high end of the market.",
+              "Homes at the high end of the market are taking longer to sell."
+            ],
+            "historicalEvolution": "A business phrase from the mid-20th century, from the image of a price scale with high and low ends."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhaɪ ˌɛnd",
-          "fastIpa": "ˈhaɪˌɛnd",
-          "notes": "重音在第一音节 high；end 带次重音，两段连读，别读成『哈恩德』。"
+          "slowIpa": "/ˌhaɪ.ˈɛnd/",
+          "fastIpa": "/ˌhaɪˈjɛnd/",
+          "carefulSpeakerGuide": "Two syllables: HIGH-END. On its own, stress END; before a noun the stress shifts forward: HIGH-end HEADphones. Use the 'eye' diphthong, then a short 'e' as in 'bed' and a clear nd.",
+          "fastSpeechFeatures": [
+            "A y-glide links the two vowels: /haɪ jɛnd/.",
+            "Before a consonant the d is often dropped: 'high-end brands' /ˈhaɪˌɛn ˈbrændz/."
+          ],
+          "intonationAndChunking": "Before a noun, 'HIGH-end CLIents' puts the first stress on HIGH and the main fall on CLI; after 'be', 'it's pretty high-END' falls on END.",
+          "keyDifference": "Link the vowels with a light 'y' and keep the short 'e': high-yend, not 'high-and'."
         },
-        "usageNotes": "作定语修饰名词时要带连字符（high-end products）；它的反义 low-end（低端）同样高频，两词成对记最稳。"
+        "grammar": {
+          "structure": "Compound adjective (attributive)",
+          "points": [
+            {
+              "label": "Compound adjective",
+              "excerpt": "high-end",
+              "explanation": "Hyphenated before a noun ('high-end jewelry'); after 'be' it is often still hyphenated ('These speakers are high-end'). Comparative 'higher-end' is used ('a higher-end model'). Opposite 'low-end'. As a noun phrase without a hyphen: 'at the high end'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a customer in a minimalist audio showroom listens through expensive over-ear headphones beside polished floor-standing speakers, a salesperson adjusting a sleek amplifier; medium shot, soft gallery-style spot lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌhaɪˈjɛnd/"
       }
     },
     {
       "id": "20",
       "word": "exquisite",
       "chinese": "精美",
-      "ipa": "ɪkˈskwɪzɪt",
+      "ipa": "/ɪkˈskwɪzɪt/",
       "image": "vocab/describing-premium/20.webp",
       "analysis": {
-        "sense": "Extremely beautiful and delicate, made or done with great care and fine detail.",
-        "definition": "A compliment for beauty that is refined and detailed — features, taste, craftsmanship, or a whole look executed with unusual care.",
-        "examples": [
-          "She has exquisite taste in jewelry.",
-          "The bride wore an exquisite lace gown."
-        ],
-        "forms": [
-          "exquisitely"
-        ],
-        "wordFamily": [
-          {
-            "word": "exquisiteness",
-            "pos": "noun",
-            "chinese": "精致；精美"
-          }
-        ],
-        "synonyms": [
-          "delicate",
-          "refined",
-          "flawless"
-        ],
-        "antonyms": [
-          "crude",
-          "coarse",
-          "rough"
-        ],
-        "confusables": [],
-        "history": "源自拉丁语 exquisitus（精心搜求的），由 ex- 加 quaerere（寻找）构成；本义是『千挑万选出来的』，精致感来自这份挑剔。",
-        "mnemonic": "exquisite 是『千挑万选』的结果：每一处细节都挑过、筛过——记住『挑剔出来的美』，就不会和普通的 pretty 混。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about describing premium showing the English word 'Exquisite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "语气偏正式、带鉴赏感，多用于品味、手艺、细节的赞美；日常口语里用会显得郑重其事。"
-        },
+        "translation": "精美的；精致的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；夸品味与工艺的赞美词，美国评论界与婚纱、珠宝语境里高频。",
+          "explanation": "Yes — Americans use 'exquisite' for beauty, craftsmanship, and taste that are extremely fine and delicate; it is a strong, somewhat formal compliment.",
           "evidence": [
-            "美国评论界常用 exquisite taste 夸品味",
-            "婚纱与珠宝语境里 exquisite 是高频赞美词"
+            "Common in American reviews and descriptions: 'exquisite craftsmanship', 'an exquisite meal', 'exquisite detail'.",
+            "Formal-to-literary register; in casual talk people say 'gorgeous' or 'beautiful'.",
+            "Also used for intense sensations: 'exquisite pain', in literary writing.",
+            "Both ek-SKWIZ-it and EK-skwiz-it are heard in the US; the first is more common now."
           ]
         },
+        "terms": [
+          {
+            "term": "exquisite",
+            "chinese": "精美的；精致的",
+            "ipa": "/ɛkˈskwɪzɪt/",
+            "originalMeaning": "Extremely beautiful, delicate, and finely made or done, showing great care and skill; formal or descriptive.",
+            "synonyms": [
+              "beautiful",
+              "delicate",
+              "fine",
+              "exceptional",
+              "elegant"
+            ],
+            "antonyms": [
+              "crude",
+              "coarse",
+              "shoddy",
+              "ugly"
+            ],
+            "examples": [
+              "The bride's dress had exquisite lace sleeves made by hand.",
+              "We had an exquisite tasting menu at a tiny restaurant in Napa."
+            ],
+            "historicalEvolution": "From Latin 'exquisitus' (carefully sought out), past participle of 'exquirere' (to search out). In English from the early 1400s meaning carefully chosen or elaborate; the sense of extremely beautiful and refined became central by the 1600s."
+          },
+          {
+            "term": "exquisite craftsmanship",
+            "chinese": "精湛的工艺",
+            "ipa": "/ɛkˈskwɪzɪt ˈkræftsmənˌʃɪp/",
+            "originalMeaning": "Extremely skillful, careful work in making something by hand, visible in its fine details.",
+            "synonyms": [
+              "fine craftsmanship",
+              "meticulous workmanship",
+              "masterful work"
+            ],
+            "antonyms": [
+              "shoddy workmanship",
+              "sloppy work"
+            ],
+            "examples": [
+              "The antique clock shows exquisite craftsmanship down to the tiniest gear.",
+              "Buyers pay a premium for the exquisite craftsmanship of Japanese knives."
+            ],
+            "historicalEvolution": "A collocation of descriptive and auction-catalog English, common since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪk ˈskwɪ zɪt",
-          "fastIpa": "ɪkˈskwɪzɪt",
-          "notes": "重音在第二音节；ex- 读 /ɪk/，-quisite 读 /skwɪzɪt/，别逐字硬拼。"
+          "slowIpa": "/ɛk.ˈskwɪ.zɪt/",
+          "fastIpa": "/ɪkˈskwɪzɪt/",
+          "carefulSpeakerGuide": "Three syllables: ek-SKWIZ-it. Stress the second (EK-skwiz-it, with first-syllable stress, is also correct and more traditional). Say 'skw' with no added vowels, a z sound in the middle, and a clear final t.",
+          "fastSpeechFeatures": [
+            "The first vowel often reduces: /ɪkˈskwɪzɪt/.",
+            "The k after s is unaspirated: /ˈskwɪ/.",
+            "The final t is often unreleased or glottalized before a consonant: 'exquisite lace' /ɪkˈskwɪzɪʔ leɪs/."
+          ],
+          "intonationAndChunking": "In 'exQUIsite CRAFTSmanship' the main fall is on CRAFTS; alone, 'abSOlutely exQUIsite' falls on QUI.",
+          "keyDifference": "Use a z in the middle and no vowels inside 'skw': ek-SKWIZ-it, not 'ex-qui-SITE'."
         },
-        "usageNotes": "海报 gloss 为『精美』，与本词『细节与工艺出众』的核心义一致。exquisite 强调细节与工艺，夸人时多接 taste/features 这类词；语气较重，日常闲聊夸人优先用 pretty/beautiful。另注意：exquisite 在旧式用法里还能形容疼痛等感觉的『剧烈』（exquisite pain），现代日常已少用，读老文本时见到不要按『精美』去理解。"
+        "grammar": {
+          "structure": "Adjective (gradable, but often used as an extreme adjective)",
+          "points": [
+            {
+              "label": "Adjective",
+              "excerpt": "exquisite",
+              "explanation": "Before a noun ('exquisite detail') or after 'be' ('The view was exquisite'). Because it already means 'extremely fine', it pairs with 'absolutely' or 'truly' rather than 'very'. Adverb 'exquisitely' ('exquisitely carved'). The ending '-ite' is pronounced /ɪt/, not like 'site'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a jeweler at a wooden workbench examines a delicate gold filigree necklace set with tiny gems through a magnifying loupe; close-up on his hands and the necklace, warm focused lamp light against a dark background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈskwɪzɪt/"
       }
     }
   ]

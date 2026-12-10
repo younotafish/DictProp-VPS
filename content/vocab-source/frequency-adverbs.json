@@ -12,1052 +12,1683 @@
       "id": "01",
       "word": "never",
       "chinese": "从不",
-      "ipa": "ˈnɛvɚ",
+      "ipa": "/ˈnɛvɚ/",
       "image": "vocab/frequency-adverbs/01.webp",
       "analysis": {
-        "sense": "At no time; not ever, not on any occasion.",
-        "definition": "A frequency adverb meaning at no time in the past or future; it makes the whole sentence negative by itself, so the verb stays in its plain form.",
-        "examples": [
-          "She never drinks coffee after noon.",
-          "I have never seen snow in April."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "ever",
-            "pos": "adverb",
-            "chinese": "曾经；究竟（疑问/否定句中）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "always"
-        ],
-        "confusables": [],
-        "history": "never 由古英语 nāfre（nā『不』+ ǣfre『总是、永远』）缩合而来，字面就是『永远不』，和 ever 同源、一正一反。",
-        "mnemonic": "n + ever：把 ever 前面堵上一个 n，就是『永远不』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'never' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "频率副词里最极端的一端，口语书面都高频；单独答一句 Never. 就是斩钉截铁的『绝不』。"
-        },
+        "translation": "从不；永不",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常对话和标语里 never 都是最高频的否定副词之一。",
+          "explanation": "Yes — 'never' is the core everyday word for 'at no time' in American English, used in every register from texting to legal writing; it is the same in British English.",
           "evidence": [
-            "美国人常说 Never give up",
-            "问句 Have you ever…? 的否定回答就是 Never"
+            "It is one of the most frequent adverbs in spoken American English.",
+            "Americans use it alone as an emphatic reply ('Never.') and in set phrases like 'never mind' and 'never again'.",
+            "In casual speech 'never' sometimes replaces 'didn't' for a single past event ('He never called me back'), which is fully natural in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "never",
+            "chinese": "从不；永不",
+            "ipa": "/ˈnɛvɚ/",
+            "originalMeaning": "At no time in the past, present, or future; not once. In casual speech it can also mean simply 'did not' about one past event.",
+            "synonyms": [
+              "not ever",
+              "at no time",
+              "not once"
+            ],
+            "antonyms": [
+              "always",
+              "ever"
+            ],
+            "examples": [
+              "I've never been to Alaska, but it's at the top of my list.",
+              "She never checks her voicemail, so just text her."
+            ],
+            "historicalEvolution": "From Old English 'nǣfre', a blend of 'ne' (not) and 'ǣfre' (ever). It has meant 'not ever' since Old English, and the emphatic use as a one-word refusal is long established."
+          },
+          {
+            "term": "never mind",
+            "chinese": "没关系；算了；别在意",
+            "ipa": "/ˌnɛvɚ ˈmaɪnd/",
+            "originalMeaning": "A fixed phrase meaning 'forget it' or 'it doesn't matter', used to drop a request, cancel what you just said, or tell someone not to worry.",
+            "synonyms": [
+              "forget it",
+              "it doesn't matter",
+              "don't worry about it"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you grab my charger? Oh, never mind, it's in my bag.",
+              "Never mind the dishes; we'll do them in the morning."
+            ],
+            "historicalEvolution": "Built from 'never' plus the verb 'mind' (to care about, pay attention to). The phrase has been used as a dismissive imperative since at least the 1700s."
+          },
+          {
+            "term": "never again",
+            "chinese": "再也不",
+            "ipa": "/ˌnɛvɚ əˈɡɛn/",
+            "originalMeaning": "Not one more time in the future; often said as a firm vow after a bad experience.",
+            "synonyms": [
+              "not anymore",
+              "not ever again"
+            ],
+            "antonyms": [
+              "once more",
+              "again"
+            ],
+            "examples": [
+              "I flew a budget airline with a six-hour layover once. Never again.",
+              "After that hangover, he swore he'd never again mix wine and tequila."
+            ],
+            "historicalEvolution": "A plain combination of 'never' and 'again' used for centuries; its stand-alone use as an exclamation after a bad experience is common in modern speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnɛ vɚ",
-          "fastIpa": "ˈnɛvɚ",
-          "notes": "两音节，重音在第一音节；词尾是弱读的 /ɚ/，美式带卷舌色彩，别读成『内沃』。"
+          "slowIpa": "/ˈnɛ.vɚ/",
+          "fastIpa": "/ˈnɛvɚ/",
+          "carefulSpeakerGuide": "Two syllables: NEV-er. Stress the first syllable. The middle sound is a real 'v' with the top teeth on the lower lip, not a 'w'. The second syllable is an r-colored schwa, not 'ah'.",
+          "fastSpeechFeatures": [
+            "The unstressed ending is a short r-colored vowel /ɚ/, never a full 'er' or British 'uh'.",
+            "In 'never mind' the two words link smoothly: /ˌnɛvɚ ˈmaɪnd/, with the main stress on 'mind'."
+          ],
+          "intonationAndChunking": "In 'I've NEVER been there' it often takes strong stress for emphasis. In 'never MIND' the stress moves to 'mind'. As a one-word reply: NEVer↘.",
+          "keyDifference": "Make the 'v' with teeth on lip so it doesn't sound like 'newer' or 'nawer', and end with an American r-colored vowel."
         },
-        "usageNotes": "海报标音 ['nevə(r)] 是英式式写法，本卡按美式重标 ˈnɛvɚ，词尾 r 要带出来。never 本身已含否定，句子里不要再加 not：说 I never go，不说 I don't never go。"
+        "grammar": {
+          "structure": "Adverb of frequency (negative)",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "never",
+              "explanation": "Goes before the main verb ('I never drink coffee'), after 'be' ('She's never late'), and after the first auxiliary ('I have never seen it'). It already makes the sentence negative, so don't add 'not' or 'don't': say 'I never go', not 'I don't never go'. Use 'ever' instead when there is another negative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man sitting on a plane seat in a cramped economy row, holding his head with a weary, done-with-it expression after a long delay, crumpled snack wrappers on the tray table; medium close-up, flat cabin lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɛvɚ/"
       }
     },
     {
       "id": "02",
       "word": "ever",
       "chinese": "曾经",
-      "ipa": "ˈɛvɚ",
+      "ipa": "/ˈɛvɚ/",
       "image": "vocab/frequency-adverbs/02.webp",
       "analysis": {
-        "sense": "At any time; used mainly in questions and negative sentences.",
-        "definition": "An adverb meaning at any time up to now; in everyday speech it lives mostly in questions (Have you ever…?) and after negatives or superlatives.",
-        "examples": [
-          "Have you ever tried sushi?",
-          "This is the best meal I have ever had."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "never",
-            "pos": "adverb",
-            "chinese": "从不"
-          },
-          {
-            "word": "forever",
-            "pos": "adverb",
-            "chinese": "永远"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "never"
-        ],
-        "confusables": [],
-        "history": "ever 源自古英语 ǣfre（总是、永远），never 就是在它前面加了否定前缀；ever 的『曾经』义是它在疑问句里弱化出来的用法。",
-        "mnemonic": "ever 问『有没有过』，never 答『从来没有』，一对反义词一起记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'ever' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语里几乎只出现在疑问、否定和最高级句中；肯定句里单用 ever 说『曾经』不自然。"
-        },
+        "translation": "曾经；在任何时候",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；Have you ever…? 是美国人闲聊开场最常见的句型之一。",
+          "explanation": "Yes — 'ever' is standard in American English, used in questions ('Have you ever…?'), after negatives ('hardly ever'), after superlatives ('the best ever'), and in comparisons ('more than ever').",
           "evidence": [
-            "美国人聊天常问 Have you ever been to…?",
-            "最高级句 the best I have ever seen 很常见"
+            "'Have you ever…?' is the everyday way Americans ask about life experience.",
+            "'The best … ever' and the stand-alone 'Best day ever!' are very common in casual American speech and social media.",
+            "In affirmative statements Americans don't use bare 'ever' for 'once': they say 'I once lived there', not 'I ever lived there'."
           ]
         },
+        "terms": [
+          {
+            "term": "ever",
+            "chinese": "曾经；在任何时候",
+            "ipa": "/ˈɛvɚ/",
+            "originalMeaning": "At any time, especially up to now; used mainly in questions, after negatives, after superlatives, and in comparisons.",
+            "synonyms": [
+              "at any time",
+              "at all"
+            ],
+            "antonyms": [
+              "never"
+            ],
+            "examples": [
+              "Have you ever tried Korean barbecue?",
+              "That was the worst customer service I've ever had."
+            ],
+            "historicalEvolution": "From Old English 'ǣfre' (always, at any time), of uncertain further origin. Its older meaning 'always' survives in 'forever', 'ever since', and 'ever-growing'."
+          },
+          {
+            "term": "ever since",
+            "chinese": "从那以后一直",
+            "ipa": "/ˌɛvɚ ˈsɪns/",
+            "originalMeaning": "Continuously from a particular past time until now; used as an adverb or before a clause or noun.",
+            "synonyms": [
+              "from then on",
+              "since then"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We met in college and have been best friends ever since.",
+              "Ever since I moved to Denver, I've been hiking every weekend."
+            ],
+            "historicalEvolution": "Keeps the older sense of 'ever' as 'always, continuously', combined with 'since'; the phrase has been in English since Middle English."
+          },
+          {
+            "term": "than ever",
+            "chinese": "比以往任何时候都",
+            "ipa": "/ðən ˈɛvɚ/",
+            "originalMeaning": "Used after a comparative to mean 'more than at any earlier time'.",
+            "synonyms": [
+              "than before",
+              "than at any time"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Rent in this city is higher than ever.",
+              "After the break, the team came back stronger than ever."
+            ],
+            "historicalEvolution": "A comparative pattern combining 'than' with 'ever' in its 'at any time' sense, used since early Modern English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɛ vɚ",
-          "fastIpa": "ˈɛvɚ",
-          "notes": "两音节，重音在第一音节；词尾弱读 /ɚ/ 带卷舌，和 never 只差词首的 n。"
+          "slowIpa": "/ˈɛ.vɚ/",
+          "fastIpa": "/ˈɛvɚ/",
+          "carefulSpeakerGuide": "Two syllables: EV-er. Stress the first. Start with the short 'e' of 'bed', use a true 'v' with teeth on lip, and end with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "After a word ending in a consonant it links smoothly: 'Have you ever' sounds like /həv jə ˈwɛvɚ/ with a light glide from 'you'.",
+            "In 'ever since' the ending /ɚ/ runs straight into the 's'."
+          ],
+          "intonationAndChunking": "In 'Have you EVer been to Japan?' it carries the main stress before a final rise. In 'BEST day EVer' both content words are stressed with a fall on 'ever'.",
+          "keyDifference": "Keep the first vowel short like 'bed', not 'ay', and use a clear 'v' so it doesn't sound like 'eh-wer'."
         },
-        "usageNotes": "海报标音 ['evə(r)] 是英式式写法，本卡按美式重标 ˈɛvɚ。⚠️ ever 不是肯定句里的『曾经』：『我曾经去过』要说 I went there once 或 I have been there，不能说 I ever went。"
+        "grammar": {
+          "structure": "Adverb (non-assertive frequency/time)",
+          "points": [
+            {
+              "label": "Non-assertive adverb",
+              "excerpt": "ever",
+              "explanation": "Used mainly in questions, negatives ('not ever', 'hardly ever'), conditionals ('if you ever need help'), superlatives ('the best ever'), and comparisons ('than ever'). It goes before the main verb: 'Have you ever met him?' In a plain positive statement use 'once' or 'before' instead."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends at a casual restaurant table, one tasting a skewer of unfamiliar street food for the first time while the other watches, curious and amused; medium shot, warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛvɚ/"
       }
     },
     {
       "id": "03",
       "word": "always",
       "chinese": "总是",
-      "ipa": "ˈɔlˌweɪz",
+      "ipa": "/ˈɔlwɪz/",
       "image": "vocab/frequency-adverbs/03.webp",
       "analysis": {
-        "sense": "At all times; on every occasion, without exception.",
-        "definition": "A frequency adverb meaning every time or all the time; it sits before the main verb, or after the verb be.",
-        "examples": [
-          "He always takes the bus to work.",
-          "She is always on time."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [
-          "never"
-        ],
-        "confusables": [],
-        "history": "always 由 all（全部）+ way（路、方式）的属格形式演变而来，本义是『在所有情况下』，后来固定成『总是』。",
-        "mnemonic": "all + ways：所有路子都走遍了，就是『总是』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'always' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的频率副词，口语书面通用；放在 be 动词之后、实义动词之前。"
-        },
+        "translation": "总是；一直；永远",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常作息描述里 always 是默认的『总是』。",
+          "explanation": "Yes — 'always' is the everyday American word for 'every time' or 'all the time', and also for 'forever' ('I'll always love you'). The same in British English.",
           "evidence": [
-            "美国人常说 I always wake up at seven",
-            "标语 As always 表示『一如既往』"
+            "Extremely frequent in conversation and writing.",
+            "With the progressive ('You're always interrupting me') it voices annoyance, a common pattern in American speech.",
+            "'Not always' is the usual polite way to soften a claim."
           ]
         },
+        "terms": [
+          {
+            "term": "always",
+            "chinese": "总是；一直；永远",
+            "ipa": "/ˈɔlweɪz/",
+            "originalMeaning": "On every occasion, without exception; also at all times continuously, or forever.",
+            "synonyms": [
+              "every time",
+              "all the time",
+              "invariably",
+              "forever"
+            ],
+            "antonyms": [
+              "never"
+            ],
+            "examples": [
+              "I always set two alarms before an early flight.",
+              "My dad is always losing his reading glasses."
+            ],
+            "historicalEvolution": "From Middle English 'alles weis' and Old English 'ealne weg', literally 'all the way'. The sense moved from distance to time, giving 'at all times'."
+          },
+          {
+            "term": "as always",
+            "chinese": "一如既往",
+            "ipa": "/əz ˈɔlweɪz/",
+            "originalMeaning": "In the same way as on every other occasion; often used warmly or ironically.",
+            "synonyms": [
+              "as usual",
+              "as ever"
+            ],
+            "antonyms": [
+              "for once"
+            ],
+            "examples": [
+              "Thanks for your help, as always.",
+              "As always, the line at the DMV was out the door."
+            ],
+            "historicalEvolution": "A comparative use of 'as' with 'always'; its role as a sign-off in emails ('As always, let me know if you have questions') is a modern convention."
+          },
+          {
+            "term": "not always",
+            "chinese": "并不总是",
+            "ipa": "/ˌnɑt ˈɔlweɪz/",
+            "originalMeaning": "Usually but with exceptions; a common way to soften or correct a general claim.",
+            "synonyms": [
+              "not necessarily",
+              "sometimes not"
+            ],
+            "antonyms": [
+              "always",
+              "without exception"
+            ],
+            "examples": [
+              "Expensive doesn't always mean better.",
+              "The bus is usually on time, but not always."
+            ],
+            "historicalEvolution": "A plain negation of 'always'; it remains the standard hedge in everyday English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔl ˌweɪz",
-          "fastIpa": "ˈɔlˌweɪz",
-          "notes": "两音节，主重音在第一音节，次重音在第二音节；词尾是浊音 /z/，别读成 /s/。"
+          "slowIpa": "/ˈɔl.weɪz/",
+          "fastIpa": "/ˈɔlwɪz/",
+          "carefulSpeakerGuide": "Two syllables: ALL-ways. Stress the first. Use a dark 'l' at the end of the first syllable, then a 'w', and finish with a voiced 'z', not 's'.",
+          "fastSpeechFeatures": [
+            "In quick speech the second vowel often weakens: /ˈɔlwɪz/ or /ˈɔlwiz/.",
+            "The 'l' is dark, made with the back of the tongue raised; it is not dropped.",
+            "Many Americans with the cot-caught merger say /ˈɑlweɪz/."
+          ],
+          "intonationAndChunking": "In 'she's ALways late' it often gets strong stress for complaint. In 'as ALways' the stress stays on 'al'.",
+          "keyDifference": "Pronounce the dark 'l' and end with a buzzing 'z'; don't say 'ow-ways' or 'all-wace'."
         },
-        "usageNotes": "海报标音 ['ɔ:lweiz] 方向对，本卡按美式去掉长音符号写 ˈɔlˌweɪz。注意位置：She is always late（be 后），She always arrives late（实义动词前）。"
+        "grammar": {
+          "structure": "Adverb of frequency",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "always",
+              "explanation": "Goes before the main verb ('I always walk'), after 'be' ('He's always late'), and after the first auxiliary ('I've always wanted to'). With the present progressive ('You're always complaining') it criticizes a repeated habit. It does not normally start a sentence except in commands ('Always lock the door')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man at the front door of a house in the morning, patting his pockets while his partner holds up his forgotten keys with a patient smile; medium shot, soft daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔlwɪz/"
       }
     },
     {
       "id": "04",
       "word": "usually",
       "chinese": "通常",
-      "ipa": "ˈjuʒəli",
+      "ipa": "/ˈjuʒəli/",
       "image": "vocab/frequency-adverbs/04.webp",
       "analysis": {
-        "sense": "Most of the time; in the way that happens most often.",
-        "definition": "A frequency adverb meaning most of the time but not always; it describes a normal routine with room for exceptions.",
-        "examples": [
-          "We usually eat dinner at home.",
-          "The store usually closes at nine."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "usual",
-            "pos": "adjective",
-            "chinese": "通常的；惯常的"
-          },
-          {
-            "word": "unusually",
-            "pos": "adverb",
-            "chinese": "异常地"
-          }
-        ],
-        "synonyms": [
-          "normally",
-          "generally"
-        ],
-        "antonyms": [
-          "rarely"
-        ],
-        "confusables": [],
-        "history": "usually 来自 usual（惯常的），usual 源自拉丁语 ūsuālis（日常使用的），和 use 同源——用惯了的，就是通常的。",
-        "mnemonic": "usual（惯常的）+ ly：惯常地发生，就是『通常』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'usually' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "谈日常习惯的第一选择，比 normally 更口语；句首句中都可放。"
-        },
+        "translation": "通常；一般",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人描述作息时 usually 是最高频的『通常』。",
+          "explanation": "Yes — 'usually' is the standard everyday American word for 'most of the time', common in speech and writing.",
           "evidence": [
-            "美国人常说 I usually drive to work",
-            "问句 What do you usually do on weekends? 很常见"
+            "It is the default word for routines: 'I usually get up at seven.'",
+            "More conversational than 'generally' or 'typically', and more frequent than 'normally' in this sense.",
+            "Pronunciation varies in the US from four careful syllables to a quick 'yoozh-lee'."
           ]
         },
+        "terms": [
+          {
+            "term": "usually",
+            "chinese": "通常；一般",
+            "ipa": "/ˈjuʒuəli/",
+            "originalMeaning": "In most cases or most of the time, but not always; describes a normal routine or expected pattern.",
+            "synonyms": [
+              "normally",
+              "generally",
+              "typically",
+              "as a rule"
+            ],
+            "antonyms": [
+              "rarely",
+              "seldom",
+              "unusually"
+            ],
+            "examples": [
+              "I usually work from home on Fridays.",
+              "The pharmacy is usually less crowded after lunch."
+            ],
+            "historicalEvolution": "From 'usual' plus '-ly'. 'Usual' came through Old French from Late Latin 'usualis', from 'usus' (use, custom), so the word first meant 'by custom'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈju ʒə li",
-          "fastIpa": "ˈjuʒəli",
-          "notes": "三音节，重音在第一音节；中间是 /ʒ/ 音（measure 里的音），别读成 /ʃ/ 或『朱』。"
+          "slowIpa": "/ˈju.ʒu.ə.li/",
+          "fastIpa": "/ˈjuʒəli/",
+          "carefulSpeakerGuide": "YOO-zhoo-uh-lee, stress on the first syllable. The middle consonant is the voiced 'zh' in 'measure', not 'z' or 'r'. The last syllable is a light 'lee'.",
+          "fastSpeechFeatures": [
+            "In normal speech the middle vowels collapse: /ˈjuʒəli/ or even /ˈjuʒli/.",
+            "The 'zh' stays voiced and soft, never a hard 'j' as in 'judge'."
+          ],
+          "intonationAndChunking": "In 'I USually take the BUS' it is often lightly stressed at the start of the routine. Sentence-initially it forms its own chunk: 'USually↗ / I walk'.",
+          "keyDifference": "Use the 'zh' sound of 'measure' and let the middle shrink to 'YOOZH-uh-lee'; don't say 'you-zoo-al-ly' with every syllable full."
         },
-        "usageNotes": "海报标音 ['ju:ʒuəli] 多标了一个音节，本卡按美式重标 ˈjuʒəli（三音节）。usually 是『大多数时候』，不是『总是』，留了例外空间。"
+        "grammar": {
+          "structure": "Adverb of frequency",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "usually",
+              "explanation": "Normally goes before the main verb or after 'be' ('She usually drives'; 'It's usually quiet'). It can also start a sentence for emphasis ('Usually, I walk'). Related forms: 'usual' (adjective), 'as usual' (fixed phrase), 'unusually' (opposite, often meaning 'extremely')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a home office on a weekday morning, coffee mug beside her laptop, settled into a familiar routine with a cat curled on the windowsill; medium wide shot, soft natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjuʒəli/"
       }
     },
     {
       "id": "05",
       "word": "often",
       "chinese": "经常",
-      "ipa": "ˈɔfən",
+      "ipa": "/ˈɔfən/",
       "image": "vocab/frequency-adverbs/05.webp",
       "analysis": {
-        "sense": "Many times; frequently, on many occasions.",
-        "definition": "A frequency adverb meaning many times or in many cases; it is the everyday word for something that happens a lot but not always.",
-        "examples": [
-          "We often go hiking on Saturdays.",
-          "How often do you exercise?"
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [
-          "frequently"
-        ],
-        "antonyms": [
-          "rarely",
-          "seldom"
-        ],
-        "confusables": [],
-        "history": "often 源自古英语 oft（屡次），-en 是后来加上的后缀；它的 t 在口语中常被吞掉，两种读法都通行。",
-        "mnemonic": "How often 问频率，often 答『经常』，问答一对一起记。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'often' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语里比 frequently 更常用；How often…? 是问频率的固定问法。"
-        },
+        "translation": "经常；常常",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语中 often 的 t 多数人不发音，读 /ˈɔfən/。",
+          "explanation": "Yes — 'often' is the standard American word for 'many times'; in casual speech Americans also say 'a lot', and in questions 'how often'.",
           "evidence": [
-            "美国人常问 How often do you…?",
-            "I often see her at the gym 是日常说法"
+            "Both /ˈɔfən/ and /ˈɔftən/ are accepted in the US; the 't'-less form is more common.",
+            "In casual speech 'a lot' often replaces it at the end of a sentence ('We go there a lot').",
+            "'How often…?' is the everyday question about frequency."
           ]
         },
+        "terms": [
+          {
+            "term": "often",
+            "chinese": "经常；常常",
+            "ipa": "/ˈɔfən/",
+            "originalMeaning": "Many times, or in many cases; happening frequently but not always.",
+            "synonyms": [
+              "frequently",
+              "a lot",
+              "regularly"
+            ],
+            "antonyms": [
+              "rarely",
+              "seldom"
+            ],
+            "examples": [
+              "How often do you get your oil changed?",
+              "First-time buyers often underestimate closing costs."
+            ],
+            "historicalEvolution": "From Middle English 'ofte', from Old English 'oft'; the '-en' ending was added in Middle English. The 't' was silent for centuries and is now sometimes pronounced again under the influence of the spelling."
+          },
+          {
+            "term": "every so often",
+            "chinese": "偶尔；时不时",
+            "ipa": "/ˌɛvri soʊ ˈɔfən/",
+            "originalMeaning": "Occasionally; from time to time, without a fixed schedule.",
+            "synonyms": [
+              "now and then",
+              "once in a while",
+              "from time to time"
+            ],
+            "antonyms": [
+              "constantly",
+              "all the time"
+            ],
+            "examples": [
+              "Every so often I treat myself to a fancy brunch.",
+              "Stir the sauce every so often so it doesn't burn."
+            ],
+            "historicalEvolution": "A fixed phrase built from 'every', 'so', and 'often', in use since the 1800s."
+          },
+          {
+            "term": "more often than not",
+            "chinese": "多半；往往",
+            "ipa": "/ˌmɔr ˈɔfən ðən ˈnɑt/",
+            "originalMeaning": "Usually; in more than half of the cases.",
+            "synonyms": [
+              "usually",
+              "most of the time",
+              "as a rule"
+            ],
+            "antonyms": [
+              "rarely",
+              "seldom"
+            ],
+            "examples": [
+              "More often than not, the cheapest flight leaves at 6 a.m.",
+              "He's late more often than not, so we tell him to come early."
+            ],
+            "historicalEvolution": "A comparative idiom in use since at least the 1700s, literally 'more times than not'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɔ fən",
-          "fastIpa": "ˈɔfən",
-          "notes": "两音节，重音在第一音节；t 可以不发音读 /ˈɔfən/，发音读 /ˈɔftən/ 也完全可以。"
+          "slowIpa": "/ˈɔ.fən/",
+          "fastIpa": "/ˈɔfən/",
+          "carefulSpeakerGuide": "Two syllables: AW-fun, stress on the first. The 't' is usually silent. The second syllable is a weak schwa plus 'n'.",
+          "fastSpeechFeatures": [
+            "The second syllable may become a syllabic 'n': /ˈɔfn̩/.",
+            "Speakers with the cot-caught merger say /ˈɑfən/."
+          ],
+          "intonationAndChunking": "In 'how OFten' the stress falls on 'of'. In 'more OFten than NOT' the stresses fall on 'of' and 'not'.",
+          "keyDifference": "Keep the second syllable weak ('fun', not 'fen' or 'ten'), and don't stress the ending."
         },
-        "usageNotes": "海报标音 ['of(ə)n] 方向对，本卡按美式重标 ˈɔfən。often 的 t 读不读都对，美国人多半不读，不必纠结。"
+        "grammar": {
+          "structure": "Adverb of frequency",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "often",
+              "explanation": "Usually before the main verb or after 'be' ('We often eat out'; 'He's often busy'). It can come at the end with a modifier ('We see them quite often'), but bare 'often' at the end sounds formal; casual speech uses 'a lot' there. Comparatives: 'more often', 'most often' (also 'oftener', which is rare)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a barista greeting a familiar regular customer by name at a neighborhood coffee shop counter, the drink already being made; medium shot, warm morning light through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔfən/"
       }
     },
     {
       "id": "06",
       "word": "frequently",
       "chinese": "频繁地",
-      "ipa": "ˈfrikwəntli",
+      "ipa": "/ˈfrikwənli/",
       "image": "vocab/frequency-adverbs/06.webp",
       "analysis": {
-        "sense": "Very often; happening many times in a short period.",
-        "definition": "A frequency adverb meaning very often or repeatedly over a short time; slightly more formal than often, common in writing and instructions.",
-        "examples": [
-          "Flights are frequently delayed in winter.",
-          "He checks his phone frequently during meetings."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "frequent",
-            "pos": "adjective",
-            "chinese": "频繁的；常见的"
-          },
-          {
-            "word": "frequency",
-            "pos": "noun",
-            "chinese": "频率"
-          }
-        ],
-        "synonyms": [
-          "often"
-        ],
-        "antonyms": [
-          "rarely"
-        ],
-        "confusables": [],
-        "history": "frequently 来自 frequent（频繁的），源自拉丁语 frequēns（拥挤的、众多的）——人挤人出现的地方，就是频繁。",
-        "mnemonic": "frequent（频繁的）+ ly，词根 frequ- 就是『频』，frequency 频率同源。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'frequently' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "比 often 稍正式，书面、说明文、新闻里更常见；口语里 often 更自然。"
-        },
+        "translation": "频繁地；经常",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国药品说明和新闻报道里 frequently 是标准用词。",
+          "explanation": "Yes — 'frequently' is natural American English, a little more formal than 'often'; it is common in writing, news, instructions, and workplace speech.",
           "evidence": [
-            "美国机场与新闻里常说 flights are frequently delayed",
-            "新闻里 frequently asked questions 就是 FAQ"
+            "'Frequently asked questions' (FAQ) is a standard label on American websites.",
+            "In casual talk Americans more often say 'often' or 'a lot'.",
+            "Common in medical and technical contexts: 'Wash your hands frequently.'"
           ]
         },
+        "terms": [
+          {
+            "term": "frequently",
+            "chinese": "频繁地；经常",
+            "ipa": "/ˈfrikwəntli/",
+            "originalMeaning": "Very often; many times, or at short intervals. Slightly more formal than 'often'.",
+            "synonyms": [
+              "often",
+              "regularly",
+              "repeatedly"
+            ],
+            "antonyms": [
+              "rarely",
+              "infrequently",
+              "seldom"
+            ],
+            "examples": [
+              "This route is frequently closed for construction in the summer.",
+              "Patients on this medication should drink water frequently."
+            ],
+            "historicalEvolution": "From 'frequent' plus '-ly'. 'Frequent' comes from Latin 'frequens' (crowded, repeated), and first meant 'crowded' or 'common' in English before 'happening often' took over."
+          },
+          {
+            "term": "frequently asked questions",
+            "chinese": "常见问题",
+            "ipa": "/ˈfrikwəntli ˌæskt ˈkwɛstʃənz/",
+            "originalMeaning": "A list of common questions with answers, usually on a website; abbreviated FAQ.",
+            "synonyms": [
+              "FAQ",
+              "common questions"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Check the frequently asked questions before you email support.",
+              "The airline updated its frequently asked questions about baggage fees."
+            ],
+            "historicalEvolution": "The phrase and its abbreviation FAQ spread with early internet mailing lists and newsgroups in the 1980s, then became a standard web page section."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfri kwənt li",
-          "fastIpa": "ˈfrikwəntli",
-          "notes": "三音节，重音在第一音节；qu 读 /kw/，别把 frequent 读成『弗瑞昆特』式逐字母拼读。"
+          "slowIpa": "/ˈfri.kwənt.li/",
+          "fastIpa": "/ˈfrikwənli/",
+          "carefulSpeakerGuide": "FREE-kwunt-lee, stress on the first syllable. 'Fr' is a blend with no vowel between. 'Qu' is 'kw'. The middle vowel is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The 't' before 'ly' is often a glottal stop or dropped: /ˈfrikwənʔli/ or /ˈfrikwənli/.",
+            "The middle vowel reduces fully to schwa."
+          ],
+          "intonationAndChunking": "In 'FREquently ASKED QUEStions' each content word is stressed, with the main fall on 'questions'.",
+          "keyDifference": "Keep 'fr' together without inserting a vowel ('fu-ree'), and make the middle syllable weak: FREE-kwunt-lee."
         },
-        "usageNotes": "海报标音 ['fri:kwəntli] 方向对，本卡按美式去掉长音符号写 ˈfrikwəntli。frequently 强调『次数密』，often 只是『经常』，程度略高一档。"
+        "grammar": {
+          "structure": "Adverb of frequency",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "frequently",
+              "explanation": "Goes before the main verb, after 'be', or at the end ('Trains run frequently'). Word family: 'frequent' (adjective /ˈfrikwənt/; verb /friˈkwɛnt/, meaning to visit often), 'frequency' (noun), 'infrequently' (opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a busy city subway platform as a train pulls in while another departs on the opposite track, commuters stepping on and off; wide shot, cool fluorescent station lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfrikwənli/"
       }
     },
     {
       "id": "07",
       "word": "sometimes",
       "chinese": "有时",
-      "ipa": "ˈsʌmˌtaɪmz",
+      "ipa": "/ˈsʌmtaɪmz/",
       "image": "vocab/frequency-adverbs/07.webp",
       "analysis": {
-        "sense": "On some occasions but not others; occasionally.",
-        "definition": "A frequency adverb meaning on some occasions; it sits in the middle of the frequency scale, between often and rarely.",
-        "examples": [
-          "Sometimes I walk to work instead of driving.",
-          "She sometimes forgets her keys."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sometime",
-            "pos": "adverb",
-            "chinese": "某个时候（将来）"
-          }
-        ],
-        "synonyms": [
-          "occasionally"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "sometimes 由 some（一些）+ times（时候）拼成，字面就是『有些时候』；词尾的 s 是副词化的老标记。",
-        "mnemonic": "some + times：有些时候发生，就是『有时』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'sometimes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最基础的『有时』，可放句首、句中、句尾，位置最灵活。"
-        },
+        "translation": "有时；有时候",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 sometimes 是中段频率的默认词。",
+          "explanation": "Yes — 'sometimes' is the standard everyday American word for 'on some occasions'.",
           "evidence": [
-            "美国人常说 Sometimes I just stay home",
-            "歌词和日常对话里 sometimes 无处不在"
+            "Very common in all registers.",
+            "It moves freely: start, middle, or end of a sentence, unlike most frequency adverbs.",
+            "It is easily confused with 'sometime' (at an unspecified time) and 'some time' (a period of time)."
           ]
         },
+        "terms": [
+          {
+            "term": "sometimes",
+            "chinese": "有时；有时候",
+            "ipa": "/ˈsʌmˌtaɪmz/",
+            "originalMeaning": "On some occasions but not on others; occasionally.",
+            "synonyms": [
+              "at times",
+              "occasionally",
+              "now and then",
+              "from time to time"
+            ],
+            "antonyms": [
+              "always",
+              "never"
+            ],
+            "examples": [
+              "Sometimes I just need a quiet night in.",
+              "The Wi-Fi here sometimes drops during video calls."
+            ],
+            "historicalEvolution": "From 'sometime' plus the adverbial '-s', in use since the 1500s. Older 'sometime' could mean 'formerly' or 'at some time', and 'sometimes' took over the 'on some occasions' sense."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsʌm ˌtaɪmz",
-          "fastIpa": "ˈsʌmˌtaɪmz",
-          "notes": "两音节，主重音在第一音节，次重音在第二音节；some 读 /sʌm/，别读成『桑』。"
+          "slowIpa": "/ˈsʌm.taɪmz/",
+          "fastIpa": "/ˈsʌmtaɪmz/",
+          "carefulSpeakerGuide": "SUM-tymz, stress on the first syllable. The first vowel is the short 'u' of 'cup'. Close the lips for 'm', then a clear 't', and end with a voiced 'mz'.",
+          "fastSpeechFeatures": [
+            "The 'm' and 't' run together with no vowel between: /ˈsʌmtaɪmz/.",
+            "The final 's' is voiced /z/ after 'm'."
+          ],
+          "intonationAndChunking": "At the start it often forms its own chunk with a slight rise: 'SOMEtimes↗ / I just need a break'. Mid-sentence it is lightly stressed.",
+          "keyDifference": "Don't drop the final 'mz', and keep the first vowel short like 'cup', not 'some' with 'o'."
         },
-        "usageNotes": "海报标音 ['sumtaimz] 把 /ʌ/ 写成了 u，本卡按美式重标 ˈsʌmˌtaɪmz。⚠️ 和 sometime 分清：sometimes 是『有时』，sometime 是『将来某个时候』（Let's meet sometime）。"
+        "grammar": {
+          "structure": "Adverb of frequency",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "sometimes",
+              "explanation": "Can go at the start ('Sometimes I walk'), before the main verb ('I sometimes walk'), after 'be' ('It's sometimes cold'), or at the end ('I walk sometimes'). Distinguish 'sometimes' (on some occasions), 'sometime' (at an unknown time: 'Let's meet sometime'), and 'some time' (a while: 'It took some time')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman curled on a couch under a blanket with a book and a cup of tea on a rainy evening, enjoying a quiet night alone; medium shot, warm lamp light against blue dusk at the window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsʌmtaɪmz/"
       }
     },
     {
       "id": "08",
       "word": "occasionally",
       "chinese": "偶尔",
-      "ipa": "əˈkeɪʒənəli",
+      "ipa": "/əˈkeɪʒnəli/",
       "image": "vocab/frequency-adverbs/08.webp",
       "analysis": {
-        "sense": "Once in a while; not often, but now and then.",
-        "definition": "A frequency adverb meaning now and then, less often than sometimes; it suggests something happens from time to time without a regular pattern.",
-        "examples": [
-          "We occasionally order takeout on Fridays.",
-          "He occasionally works from a coffee shop."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "occasional",
-            "pos": "adjective",
-            "chinese": "偶尔的"
-          },
-          {
-            "word": "occasion",
-            "pos": "noun",
-            "chinese": "场合；时机"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "frequently"
-        ],
-        "confusables": [],
-        "history": "occasionally 来自 occasional（偶尔的），源自拉丁语 occāsiō（时机、机会）——碰上时机才发生，所以是偶尔。",
-        "mnemonic": "occasion（时机）+ ally：碰上时机才来一次，就是『偶尔』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'occasionally' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "比 sometimes 稍书面，频率也更低；口语里 once in a while 是同义的更口语说法。"
-        },
+        "translation": "偶尔；有时",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国书面语和口语都用 occasionally 表示低频。",
+          "explanation": "Yes — 'occasionally' is natural American English for 'not often, now and then'; in casual speech Americans also say 'once in a while' or 'every now and then'.",
           "evidence": [
-            "美国人会说 We eat out occasionally",
-            "once in a while 是口语版的 occasionally"
+            "Common in both speech and writing, slightly more neutral-formal than 'once in a while'.",
+            "It signals lower frequency than 'sometimes'.",
+            "It is frequently misspelled; it has two c's and one s."
           ]
         },
+        "terms": [
+          {
+            "term": "occasionally",
+            "chinese": "偶尔；有时",
+            "ipa": "/əˈkeɪʒənəli/",
+            "originalMeaning": "Now and then; at irregular times and not often, less frequently than 'sometimes'.",
+            "synonyms": [
+              "once in a while",
+              "now and then",
+              "from time to time",
+              "every so often"
+            ],
+            "antonyms": [
+              "often",
+              "frequently",
+              "regularly"
+            ],
+            "examples": [
+              "I still occasionally text my old roommate.",
+              "The trail is usually dry, but it occasionally floods in spring."
+            ],
+            "historicalEvolution": "From 'occasional' plus '-ly'. 'Occasion' comes through Old French from Latin 'occasio' (opportunity, fitting time), from 'occidere' (to fall down), the idea being things that happen to fall out."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈkeɪ ʒə nə li",
-          "fastIpa": "əˈkeɪʒənəli",
-          "notes": "五音节，重音在第二音节 /keɪ/；中间的 si 读 /ʒ/，别逐字母读成『欧卡西奥纳利』。"
+          "slowIpa": "/ə.ˈkeɪ.ʒə.nə.li/",
+          "fastIpa": "/əˈkeɪʒnəli/",
+          "carefulSpeakerGuide": "uh-KAY-zhuh-nuh-lee, stress on the second syllable. Start with a weak schwa, then 'KAY', then the 'zh' sound of 'measure', not 'sh' or 'z'.",
+          "fastSpeechFeatures": [
+            "The schwa after 'zh' often drops: /əˈkeɪʒnəli/.",
+            "The first syllable is so weak it can nearly disappear: /ˈkeɪʒnəli/."
+          ],
+          "intonationAndChunking": "In 'I still ocCASionally text him' the stress falls on 'ca'. It is often said in its own short chunk at the start: 'ocCASionally↗ / we eat out'.",
+          "keyDifference": "Stress the second syllable (KAY) and use the voiced 'zh', not 'oh-ka-shun-al-ly'."
         },
-        "usageNotes": "海报标音 [ə'keɪʒənali] 少了一个弱音节，本卡按美式重标 əˈkeɪʒənəli。频率上 occasionally < sometimes：sometimes 是『时不时』，occasionally 是『偶尔一次』。"
+        "grammar": {
+          "structure": "Adverb of frequency",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "occasionally",
+              "explanation": "Goes before the main verb, after 'be', at the start, or at the end ('We eat out occasionally'). Word family: 'occasion' (noun), 'occasional' (adjective: 'an occasional glass of wine'). Spelling: double c, single s."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man smiling at his phone as he reads a message from an old friend while waiting at a bus stop; medium close-up, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈkeɪʒnəli/"
       }
     },
     {
       "id": "09",
       "word": "periodically",
       "chinese": "定期地",
-      "ipa": "ˌpɪriˈɑdɪkli",
+      "ipa": "/ˌpɪriˈɑɾɪkli/",
       "image": "vocab/frequency-adverbs/09.webp",
       "analysis": {
-        "sense": "At regular intervals; from time to time on a repeating schedule.",
-        "definition": "A frequency adverb meaning at regular intervals over time, like every month or every year; used for checks, updates, and reviews that repeat on a cycle.",
-        "examples": [
-          "The system is updated periodically.",
-          "You should back up your files periodically."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "periodic",
-            "pos": "adjective",
-            "chinese": "周期性的"
-          },
-          {
-            "word": "period",
-            "pos": "noun",
-            "chinese": "时期；周期"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "periodically 来自 periodic（周期性的），源自希腊语 periodos（绕行一周）——绕一圈回来一次，就是定期。",
-        "mnemonic": "period（周期）+ ically：按周期回来，就是『定期地』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'periodically' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "偏书面和技术语境，软件提示、说明书、报告里常见；日常口语多说 every so often。"
-        },
+        "translation": "定期地；周期性地",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国软件和设备说明里 periodically 是标准用词。",
+          "explanation": "Yes — 'periodically' is natural American English, somewhat formal; it is common in instructions, workplace writing, and technical or medical contexts.",
           "evidence": [
-            "美国软件提示常写 check periodically for updates",
-            "说明书里 inspect periodically 表示定期检查"
+            "Typical in product manuals and policies: 'Check the filter periodically.'",
+            "In conversation Americans often say 'every so often' or 'from time to time' instead.",
+            "It implies repetition over time, sometimes at regular intervals, sometimes just now and then."
           ]
         },
+        "terms": [
+          {
+            "term": "periodically",
+            "chinese": "定期地；周期性地",
+            "ipa": "/ˌpɪriˈɑdɪkli/",
+            "originalMeaning": "From time to time, especially at more or less regular intervals; often used for checks, updates, or maintenance.",
+            "synonyms": [
+              "from time to time",
+              "at intervals",
+              "regularly"
+            ],
+            "antonyms": [
+              "constantly",
+              "continuously"
+            ],
+            "examples": [
+              "The app checks for updates periodically in the background.",
+              "You should periodically review your credit report."
+            ],
+            "historicalEvolution": "From 'periodic' plus '-ally'. 'Periodic' comes from French 'périodique', from Greek 'periodikos', from 'periodos' (a cycle, literally 'a going around')."
+          },
+          {
+            "term": "check periodically",
+            "chinese": "定期检查",
+            "ipa": "/ˈtʃɛk ˌpɪriˈɑdɪkli/",
+            "originalMeaning": "To examine something at intervals to make sure it is still working, correct, or safe; a frequent collocation in instructions.",
+            "synonyms": [
+              "check regularly",
+              "monitor"
+            ],
+            "antonyms": [
+              "neglect",
+              "ignore"
+            ],
+            "examples": [
+              "Check the tire pressure periodically, especially in cold weather.",
+              "Teachers check periodically to make sure students are on task."
+            ],
+            "historicalEvolution": "A modern instructional collocation; 'periodically' is now most often paired with verbs like check, review, update, and inspect."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌpɪ ri ˈɑ dɪk li",
-          "fastIpa": "ˌpɪriˈɑdɪkli",
-          "notes": "五音节，主重音在第三音节 /ɑ/，第一音节是次重音；别把重音放错到第一音节读成『皮尔奥迪克利』。"
+          "slowIpa": "/ˌpɪr.i.ˈɑ.dɪ.kli/",
+          "fastIpa": "/ˌpɪriˈɑɾɪkli/",
+          "carefulSpeakerGuide": "peer-ee-AH-dik-lee, main stress on the third syllable 'AH'. The spelling '-ically' is said as 'ik-lee'; the 'a' is silent.",
+          "fastSpeechFeatures": [
+            "The 'd' between vowels becomes a quick flap: /ˌpɪriˈɑɾɪkli/.",
+            "The '-ically' ending is two syllables, 'ik-lee', not three."
+          ],
+          "intonationAndChunking": "In 'check it periOdically' the main stress falls on 'o' near the end of the phrase.",
+          "keyDifference": "Put the main stress on the 'AH' syllable and say '-ically' as 'ik-lee', not 'pe-RI-o-di-cal-ly'."
         },
-        "usageNotes": "海报标音 [,preri'odikli] 首音节少了元音，本卡按美式重标 ˌpɪriˈɑdɪkli。periodically 强调『按周期重复』，和 occasionally 的『偶尔碰上』不同。"
+        "grammar": {
+          "structure": "Adverb of frequency",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "periodically",
+              "explanation": "Usually goes at the end of the clause or before the main verb ('Check it periodically'; 'We periodically review it'). Word family: 'period' (noun), 'periodic' (adjective: 'periodic updates'), 'periodical' (noun: a magazine or journal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a mechanic in a garage kneeling beside a car and checking the tire pressure with a gauge; medium shot, natural daylight through an open bay door. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌpɪriˈɑɾɪkli/"
       }
     },
     {
       "id": "10",
       "word": "repeatedly",
       "chinese": "反复地",
-      "ipa": "rɪˈpitɪdli",
+      "ipa": "/rɪˈpiɾɪdli/",
       "image": "vocab/frequency-adverbs/10.webp",
       "analysis": {
-        "sense": "Again and again; many times over.",
-        "definition": "A frequency adverb meaning again and again, often with a sense that it keeps happening, sometimes annoyingly.",
-        "examples": [
-          "He repeatedly asked for a refund.",
-          "The alarm went off repeatedly during the night."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "repeat",
-            "pos": "verb",
-            "chinese": "重复"
-          },
-          {
-            "word": "repeated",
-            "pos": "adjective",
-            "chinese": "反复的"
-          }
-        ],
-        "synonyms": [
-          "over and over"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "repeatedly 来自 repeat（重复），源自拉丁语 repetere（再次去取、重来）——一遍遍重来，就是反复地。",
-        "mnemonic": "repeat（重复）+ edly：重复了又重复，就是『反复地』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'repeatedly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "书面口语都可用，常带一点『没完没了』的语气；口语同义说法是 over and over。"
-        },
+        "translation": "反复地；一再",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻和投诉语境里 repeatedly 很常见。",
+          "explanation": "Yes — 'repeatedly' is natural American English for 'again and again', common in news, formal writing, and serious complaints; in casual speech Americans also say 'over and over' or 'again and again'.",
           "evidence": [
-            "美国新闻常写 repeatedly denied 表示一再否认",
-            "口语版说法是 over and over again"
+            "News reports use it constantly: 'He repeatedly denied the allegations.'",
+            "It often carries frustration or seriousness that 'often' does not.",
+            "In conversation, 'over and over (again)' is more common."
           ]
         },
+        "terms": [
+          {
+            "term": "repeatedly",
+            "chinese": "反复地；一再",
+            "ipa": "/rɪˈpitɪdli/",
+            "originalMeaning": "Many times in a row; again and again, often with a sense of persistence or annoyance.",
+            "synonyms": [
+              "again and again",
+              "over and over",
+              "time and again",
+              "persistently"
+            ],
+            "antonyms": [
+              "once",
+              "seldom"
+            ],
+            "examples": [
+              "I repeatedly asked the landlord to fix the heater.",
+              "The senator repeatedly refused to answer the question."
+            ],
+            "historicalEvolution": "From 'repeated' plus '-ly'. 'Repeat' comes through Old French from Latin 'repetere' (to attack again, seek again), from 're-' (again) and 'petere' (to seek)."
+          },
+          {
+            "term": "repeatedly denied",
+            "chinese": "一再否认",
+            "ipa": "/rɪˈpitɪdli dɪˈnaɪd/",
+            "originalMeaning": "Said no to an accusation or claim many times; a standard collocation in American news writing.",
+            "synonyms": [
+              "consistently denied",
+              "flatly denied"
+            ],
+            "antonyms": [
+              "admitted",
+              "confessed"
+            ],
+            "examples": [
+              "The company has repeatedly denied any wrongdoing.",
+              "She repeatedly denied leaking the memo to the press."
+            ],
+            "historicalEvolution": "A journalistic collocation; 'repeatedly' commonly pairs with verbs of speaking such as denied, warned, asked, and refused."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈpi tɪd li",
-          "fastIpa": "rɪˈpitɪdli",
-          "notes": "四音节，重音在第二音节 /pi/；词首是弱读 /rɪ/，别读成『瑞皮特得利』式重读首音节。"
+          "slowIpa": "/rɪ.ˈpi.tɪd.li/",
+          "fastIpa": "/rɪˈpiɾɪdli/",
+          "carefulSpeakerGuide": "rih-PEE-tid-lee, stress on the second syllable. Use an American 'r' with no trill, a long 'ee' in the stressed syllable, and a light 'tid'.",
+          "fastSpeechFeatures": [
+            "The 't' between vowels becomes a flap: /rɪˈpiɾɪdli/, so it sounds close to 'ri-PEE-did-lee'.",
+            "The first syllable reduces to a short 'rih' or 'ruh'."
+          ],
+          "intonationAndChunking": "In 'he rePEATedly deNIED it' the stresses fall on 'peat' and 'nied'.",
+          "keyDifference": "Stress PEE, not the first syllable, and flap the 't' instead of a hard 'tee'."
         },
-        "usageNotes": "海报标音首音节写成无元音的 rr，本卡按美式重标 rɪˈpitɪdli，首音节是弱读的 /rɪ/。repeatedly 常带负面色彩（反复催、反复出错），中性陈述次数用 frequently 更稳。"
+        "grammar": {
+          "structure": "Adverb of frequency (manner of repetition)",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "repeatedly",
+              "explanation": "Usually before the main verb or at the end ('She called repeatedly'). It modifies actions, especially verbs of speaking, asking, and trying. Word family: 'repeat' (verb, noun), 'repeated' (adjective: 'repeated warnings'), 'repetition' (noun), 'repetitive' (adjective)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a frustrated tenant in a chilly apartment wearing a coat indoors, holding a phone to her ear and pointing at an old radiator; medium shot, cool winter daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪˈpiɾɪdli/"
       }
     },
     {
       "id": "11",
       "word": "regularly",
       "chinese": "有规律地",
-      "ipa": "ˈrɛɡjəlɚli",
+      "ipa": "/ˈrɛɡjɚli/",
       "image": "vocab/frequency-adverbs/11.webp",
       "analysis": {
-        "sense": "At regular times or intervals; as part of a steady routine.",
-        "definition": "A frequency adverb meaning at regular intervals or as a steady habit, like exercising three times a week; it stresses the pattern, not just the count.",
-        "examples": [
-          "She exercises regularly, three times a week.",
-          "We meet regularly to review progress."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "regular",
-            "pos": "adjective",
-            "chinese": "有规律的；定期的"
-          },
-          {
-            "word": "irregularly",
-            "pos": "adverb",
-            "chinese": "不规律地"
-          }
-        ],
-        "synonyms": [
-          "routinely"
-        ],
-        "antonyms": [
-          "irregularly"
-        ],
-        "confusables": [],
-        "history": "regularly 来自 regular（有规律的），源自拉丁语 rēgula（尺子、规则）——按尺子量着来，就是有规律。",
-        "mnemonic": "regular（有规律的）+ ly：按规矩来，就是『有规律地』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'regularly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "健康、习惯、工作安排语境的高频词；强调节奏稳定，不只是次数多。"
-        },
+        "translation": "定期地；经常；有规律地",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国医生和健身语境里 regularly 是标准说法。",
+          "explanation": "Yes — 'regularly' is natural everyday American English for 'often and as a steady habit' or 'at fixed intervals'.",
           "evidence": [
-            "美国医生常说 exercise regularly",
-            "regularly scheduled meetings 指定期会议"
+            "Standard in health advice: 'exercise regularly', 'see your doctor regularly'.",
+            "In American usage it often just means 'often' ('I regularly shop there'), not strictly 'at equal intervals'.",
+            "Common in both speech and writing."
           ]
         },
+        "terms": [
+          {
+            "term": "regularly",
+            "chinese": "定期地；经常；有规律地",
+            "ipa": "/ˈrɛɡjəlɚli/",
+            "originalMeaning": "Often and as part of a steady habit, or at fixed, evenly spaced times.",
+            "synonyms": [
+              "routinely",
+              "often",
+              "consistently",
+              "at regular intervals"
+            ],
+            "antonyms": [
+              "irregularly",
+              "occasionally",
+              "rarely"
+            ],
+            "examples": [
+              "She runs regularly and just signed up for her first half marathon.",
+              "Back up your phone regularly so you don't lose your photos."
+            ],
+            "historicalEvolution": "From 'regular' plus '-ly'. 'Regular' comes through Old French from Late Latin 'regularis' (containing rules), from 'regula' (rule, straight stick); it first described monks living under a religious rule."
+          },
+          {
+            "term": "exercise regularly",
+            "chinese": "经常锻炼；规律运动",
+            "ipa": "/ˈɛksɚˌsaɪz ˈrɛɡjəlɚli/",
+            "originalMeaning": "To do physical exercise as a steady habit; the standard phrasing in American health advice.",
+            "synonyms": [
+              "work out consistently",
+              "stay active"
+            ],
+            "antonyms": [
+              "lead a sedentary life"
+            ],
+            "examples": [
+              "People who exercise regularly tend to sleep better.",
+              "My doctor told me to exercise regularly and cut back on salt."
+            ],
+            "historicalEvolution": "A modern health collocation that became standard with public health campaigns in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛɡ jə lɚ li",
-          "fastIpa": "ˈrɛɡjəlɚli",
-          "notes": "四音节，重音在第一音节；中间 g 读 /ɡj/ 连读，别读成『瑞古拉利』。"
+          "slowIpa": "/ˈrɛɡ.jə.lɚ.li/",
+          "fastIpa": "/ˈrɛɡjɚli/",
+          "carefulSpeakerGuide": "REG-yuh-ler-lee, stress on the first syllable. Four syllables in careful speech. Note the 'y' glide after 'g', and the clear contrast between the 'r' at the start and the two 'l' sounds.",
+          "fastSpeechFeatures": [
+            "In quick speech the '-lar-' is often squeezed: /ˈrɛɡjɚli/ or /ˈrɛɡəli/.",
+            "The 'r' and 'l' near the end run together, which is hard for many learners."
+          ],
+          "intonationAndChunking": "In 'exercise REGularly' the main stress falls on 'reg'. In 'I go there REGularly' it carries the sentence focus.",
+          "keyDifference": "Keep the 'r' and 'l' distinct and stress only the first syllable: REG-yuh-ler-lee."
         },
-        "usageNotes": "海报标音 ['regjələli] 方向对，本卡按美式重标 ˈrɛɡjəlɚli。regularly 是『有节奏地』，frequently 是『次数密』：每周三次是 regularly，一天十次是 frequently。"
+        "grammar": {
+          "structure": "Adverb of frequency",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "regularly",
+              "explanation": "Usually at the end of the clause or before the main verb ('I check it regularly'; 'I regularly check it'). Word family: 'regular' (adjective and noun: 'a regular at the bar'), 'regularity' (noun), 'irregularly' (opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in running gear jogging along a riverside path at sunrise, wearing a fitness watch, part of her morning routine; wide shot, golden early light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛɡjɚli/"
       }
     },
     {
       "id": "12",
       "word": "normally",
       "chinese": "通常",
-      "ipa": "ˈnɔrməli",
+      "ipa": "/ˈnɔrməli/",
       "image": "vocab/frequency-adverbs/12.webp",
       "analysis": {
-        "sense": "Usually; in the normal or expected way.",
-        "definition": "A frequency adverb meaning usually or as things normally go; it can also mean in a normal manner, as in behaving normally.",
-        "examples": [
-          "Normally, the office opens at eight.",
-          "He normally drives, but today he took the train."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "normal",
-            "pos": "adjective",
-            "chinese": "正常的；通常的"
-          },
-          {
-            "word": "abnormally",
-            "pos": "adverb",
-            "chinese": "异常地"
-          }
-        ],
-        "synonyms": [
-          "usually",
-          "generally"
-        ],
-        "antonyms": [
-          "rarely"
-        ],
-        "confusables": [],
-        "history": "normally 来自 normal（正常的），源自拉丁语 nōrma（木匠的直角尺）——合乎尺度的，就是正常、通常。",
-        "mnemonic": "normal（正常）+ ly：按正常情况，就是『通常』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'normally' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "和 usually 意思接近，normally 更强调『按常理/惯例』，句首使用很常见。"
-        },
+        "translation": "通常；一般情况下",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人说 Normally, … 开头交代惯例很自然。",
+          "explanation": "Yes — 'normally' is natural American English for 'usually, under ordinary conditions', often used to contrast with an exception ('I normally drive, but today I took the train').",
           "evidence": [
-            "美国人常说 Normally I work from home",
-            "act normally 表示表现得正常"
+            "Very common in speech when an exception follows.",
+            "It also means 'in a normal way' ('Try to act normally'), so context decides the sense.",
+            "'Usually' is slightly more frequent for plain routines."
           ]
         },
+        "terms": [
+          {
+            "term": "normally",
+            "chinese": "通常；一般情况下",
+            "ipa": "/ˈnɔrməli/",
+            "originalMeaning": "Usually, or under ordinary conditions; often used to set up a contrast with what is happening now. Also: in a normal way.",
+            "synonyms": [
+              "usually",
+              "ordinarily",
+              "typically"
+            ],
+            "antonyms": [
+              "unusually",
+              "exceptionally"
+            ],
+            "examples": [
+              "I normally don't eat breakfast, but I'm starving today.",
+              "Normally the drive takes 20 minutes, but traffic was terrible."
+            ],
+            "historicalEvolution": "From 'normal' plus '-ly'. 'Normal' comes from Latin 'normalis' (made with a carpenter's square), from 'norma' (square, rule); the sense 'usual, standard' developed in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈnɔr mə li",
-          "fastIpa": "ˈnɔrməli",
-          "notes": "三音节，重音在第一音节；or 读 /ɔr/ 带卷舌，别吞掉 r。"
+          "slowIpa": "/ˈnɔr.mə.li/",
+          "fastIpa": "/ˈnɔrməli/",
+          "carefulSpeakerGuide": "NOR-muh-lee, stress on the first syllable. Pronounce the American 'r' after the vowel, then a quick schwa before 'lee'.",
+          "fastSpeechFeatures": [
+            "The schwa may drop: /ˈnɔrmli/.",
+            "The 'r' is fully pronounced, not dropped as in British English."
+          ],
+          "intonationAndChunking": "Sentence-initially it often gets its own chunk with a contrastive rise: 'NORmally↗ / it's quiet, but…'.",
+          "keyDifference": "Keep the American 'r' in 'NOR' and don't confuse 'n' with 'l' at the start."
         },
-        "usageNotes": "海报标音 ['no:məli] 把元音写成长 o，本卡按美式重标 ˈnɔrməli。normally 还有『正常地』一义（breathe normally 正常呼吸），靠语境区分。"
+        "grammar": {
+          "structure": "Adverb (frequency and manner)",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "normally",
+              "explanation": "As a frequency adverb it goes before the main verb, after 'be', or at the start ('Normally, I walk'). As a manner adverb it follows the verb ('breathe normally', 'act normally'). Word family: 'normal' (adjective), 'normality' or American 'normalcy' (noun), 'abnormally' (opposite)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a commuter sitting in a car stuck in heavy traffic on a highway, looking at the long line of brake lights ahead with resignation; medium shot through the side window, late afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɔrməli/"
       }
     },
     {
       "id": "13",
       "word": "generally",
       "chinese": "一般地",
-      "ipa": "ˈdʒɛnrəli",
+      "ipa": "/ˈdʒɛnrəli/",
       "image": "vocab/frequency-adverbs/13.webp",
       "analysis": {
-        "sense": "In most cases; as a general rule.",
-        "definition": "A frequency adverb meaning in most cases or as a general rule; it softens a statement so it holds broadly without claiming it is always true.",
-        "examples": [
-          "Generally, winters here are mild.",
-          "People generally prefer to pay by card."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "general",
-            "pos": "adjective",
-            "chinese": "一般的；总体的"
-          }
-        ],
-        "synonyms": [
-          "usually",
-          "normally"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "generally 来自 general（一般的），源自拉丁语 generālis（属于全体的）——对全体成立的，就是一般地。",
-        "mnemonic": "general（一般）+ ly：generally speaking 就是『一般来说』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'generally' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏书面和正式陈述，给结论留余地时常用；口语里 usually 更顺口。"
-        },
+        "translation": "一般地；通常；大体上",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国报告和新闻里 generally 是常见的限定词。",
+          "explanation": "Yes — 'generally' is natural American English for 'in most cases' or 'as a general rule'; it is slightly more formal than 'usually' and often used to hedge a claim.",
           "evidence": [
-            "美国新闻常写 generally considered 表示普遍认为",
-            "generally speaking 是演讲开场常用语"
+            "Common in advice and explanations: 'It's generally a good idea to…'.",
+            "'Generally speaking' is a frequent sentence opener in speech.",
+            "It can also mean 'by most people' ('It's generally accepted that…')."
           ]
         },
+        "terms": [
+          {
+            "term": "generally",
+            "chinese": "一般地；通常；大体上",
+            "ipa": "/ˈdʒɛnərəli/",
+            "originalMeaning": "In most cases or as a general rule; also, by most people, or without going into details.",
+            "synonyms": [
+              "usually",
+              "as a rule",
+              "in general",
+              "for the most part"
+            ],
+            "antonyms": [
+              "specifically",
+              "rarely"
+            ],
+            "examples": [
+              "I generally avoid driving downtown during rush hour.",
+              "Hotel prices are generally lower on weeknights."
+            ],
+            "historicalEvolution": "From 'general' plus '-ly'. 'General' comes through Old French from Latin 'generalis' (relating to a whole kind), from 'genus' (kind, class)."
+          },
+          {
+            "term": "generally speaking",
+            "chinese": "一般来说",
+            "ipa": "/ˌdʒɛnərəli ˈspikɪŋ/",
+            "originalMeaning": "A sentence opener meaning 'in most cases, without considering exceptions'.",
+            "synonyms": [
+              "in general",
+              "by and large",
+              "on the whole"
+            ],
+            "antonyms": [
+              "strictly speaking",
+              "specifically"
+            ],
+            "examples": [
+              "Generally speaking, the earlier you book, the cheaper the flight.",
+              "Generally speaking, kids adjust to a new school within a few weeks."
+            ],
+            "historicalEvolution": "Parallel to 'strictly speaking' and 'roughly speaking', a pattern of adverb plus 'speaking' used since early Modern English."
+          },
+          {
+            "term": "generally accepted",
+            "chinese": "普遍认可的",
+            "ipa": "/ˌdʒɛnərəli əkˈsɛptɪd/",
+            "originalMeaning": "Agreed or believed by most people or experts.",
+            "synonyms": [
+              "widely accepted",
+              "commonly held"
+            ],
+            "antonyms": [
+              "controversial",
+              "disputed"
+            ],
+            "examples": [
+              "It's generally accepted that sleep affects memory.",
+              "The company follows generally accepted accounting principles."
+            ],
+            "historicalEvolution": "A formal collocation; it gained a technical sense in American accounting with 'generally accepted accounting principles' (GAAP) in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒɛn rə li",
-          "fastIpa": "ˈdʒɛnrəli",
-          "notes": "三音节，重音在第一音节；g 读 /dʒ/，中间弱读成 /rə/，别读成『杰内拉利』四音节。"
+          "slowIpa": "/ˈdʒɛ.nə.rə.li/",
+          "fastIpa": "/ˈdʒɛnrəli/",
+          "carefulSpeakerGuide": "JEN-uh-ruh-lee, stress on the first syllable. Start with 'j' as in 'jet'. The middle syllables are weak.",
+          "fastSpeechFeatures": [
+            "One middle vowel drops: /ˈdʒɛnrəli/, three syllables.",
+            "The 'r' and 'l' are close together; keep them distinct."
+          ],
+          "intonationAndChunking": "'GENerally SPEAKing↗ / …' forms its own opening chunk with a slight rise before the main point.",
+          "keyDifference": "Say three quick syllables, JEN-ruh-lee, not five, and keep the 'r' separate from the 'l'."
         },
-        "usageNotes": "海报标音 ['dʒenrəli] 方向对，本卡按美式重标 ˈdʒɛnrəli。generally 是给判断留余地（大体如此），usually 是讲习惯频率，两者别完全混用。"
+        "grammar": {
+          "structure": "Adverb of frequency and degree",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "generally",
+              "explanation": "Goes before the main verb, after 'be', or at the start ('Generally, prices drop in January'). Before a past participle it means 'by most people' ('generally considered'). Word family: 'general' (adjective), 'in general' (phrase), 'generalize' (verb), 'generalization' (noun)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a traveler at a kitchen table comparing flight options on a laptop whose screen faces away from the camera, a calendar and passport beside her; medium shot, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒɛnrəli/"
       }
     },
     {
       "id": "14",
       "word": "commonly",
       "chinese": "普遍地",
-      "ipa": "ˈkɑmənli",
+      "ipa": "/ˈkɑmənli/",
       "image": "vocab/frequency-adverbs/14.webp",
       "analysis": {
-        "sense": "Very often and widely; in a way shared by many people.",
-        "definition": "A frequency adverb meaning very often or widely; it describes something many people do, use, or believe, not just one person's habit.",
-        "examples": [
-          "This plant is commonly found near rivers.",
-          "The word is commonly used in everyday speech."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "common",
-            "pos": "adjective",
-            "chinese": "常见的；共同的"
-          },
-          {
-            "word": "uncommonly",
-            "pos": "adverb",
-            "chinese": "罕见地"
-          }
-        ],
-        "synonyms": [
-          "generally",
-          "widely"
-        ],
-        "antonyms": [
-          "rarely"
-        ],
-        "confusables": [],
-        "history": "commonly 来自 common（共同的、常见的），源自拉丁语 commūnis（大家共享的）——大家都这样，就是普遍地。",
-        "mnemonic": "common（共同）+ ly：大家都如此，就是『普遍地』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'commonly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "多用于描述群体现象和普遍做法，个人习惯一般不用 commonly。"
-        },
+        "translation": "普遍地；通常",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国科普和说明文里 commonly known as 是固定搭配。",
+          "explanation": "Yes — 'commonly' is natural American English, a bit formal; it describes what many people do, use, or say, not one person's habit.",
           "evidence": [
-            "美国文章常写 commonly known as 表示俗称",
-            "commonly used 表示普遍使用"
+            "Typical in writing and explanations: 'commonly used', 'commonly known as'.",
+            "Americans don't use it for personal routines; 'I commonly eat lunch at noon' sounds odd, while 'I usually eat…' is natural.",
+            "Frequent in health and science: 'commonly prescribed', 'commonly mistaken for'."
           ]
         },
+        "terms": [
+          {
+            "term": "commonly",
+            "chinese": "普遍地；通常",
+            "ipa": "/ˈkɑmənli/",
+            "originalMeaning": "Very often or by many people; widely, as a general practice rather than as one person's habit.",
+            "synonyms": [
+              "widely",
+              "often",
+              "generally",
+              "typically"
+            ],
+            "antonyms": [
+              "rarely",
+              "uncommonly"
+            ],
+            "examples": [
+              "Ibuprofen is commonly used to reduce swelling.",
+              "This mushroom is commonly mistaken for a poisonous one."
+            ],
+            "historicalEvolution": "From 'common' plus '-ly'. 'Common' comes through Old French from Latin 'communis' (shared by all), the same root as 'community' and 'communicate'."
+          },
+          {
+            "term": "commonly known as",
+            "chinese": "俗称；通称",
+            "ipa": "/ˌkɑmənli ˈnoʊn æz/",
+            "originalMeaning": "Called by most people by this name, usually a simpler or informal name than the official one.",
+            "synonyms": [
+              "also known as",
+              "popularly called",
+              "better known as"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Pertussis, commonly known as whooping cough, is spreading again.",
+              "Rubella, commonly known as German measles, is rare in the US today."
+            ],
+            "historicalEvolution": "A formal phrase used in reference and legal writing since early Modern English to give the everyday name next to the official one."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑ mən li",
-          "fastIpa": "ˈkɑmənli",
-          "notes": "三音节，重音在第一音节；o 读 /ɑ/，别读成『科门利』的长 o。"
+          "slowIpa": "/ˈkɑ.mən.li/",
+          "fastIpa": "/ˈkɑmənli/",
+          "carefulSpeakerGuide": "KAH-mun-lee, stress on the first syllable. The first vowel is the open American 'ah' as in 'father', not 'oh'.",
+          "fastSpeechFeatures": [
+            "The middle vowel is a weak schwa or disappears: /ˈkɑmn̩li/.",
+            "The 'n' and 'l' link closely with no vowel between."
+          ],
+          "intonationAndChunking": "In 'COMmonly KNOWN as' the stresses fall on 'com' and 'known'; 'as' is weak.",
+          "keyDifference": "Use 'ah' in the first syllable (KAH-mun-lee), not British 'o' or 'koh'."
         },
-        "usageNotes": "海报标音 ['komənli] 把元音写成 o，本卡按美式重标 ˈkɑmənli。⚠️ commonly 讲的是『大家普遍』，不是个人『经常』：我经常跑步说 I often run，不说 I commonly run。"
+        "grammar": {
+          "structure": "Adverb of frequency (general practice)",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "commonly",
+              "explanation": "Usually placed before a past participle ('commonly used', 'commonly called') or before the main verb ('People commonly confuse them'). It describes general practice, not one person's routine. Word family: 'common' (adjective), 'uncommonly' (opposite, also meaning 'unusually': 'uncommonly kind')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a pharmacist at a drugstore counter handing a small box of pain reliever to a customer and explaining the dose; medium shot, bright clean store lighting, packaging blank with no text. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑmənli/"
       }
     },
     {
       "id": "15",
       "word": "habitually",
       "chinese": "习惯性地",
-      "ipa": "həˈbɪtʃuəli",
+      "ipa": "/həˈbɪtʃəli/",
       "image": "vocab/frequency-adverbs/15.webp",
       "analysis": {
-        "sense": "As a habit; regularly and almost automatically.",
-        "definition": "A frequency adverb meaning as a settled habit, done regularly and almost without thinking; slightly formal, often used about behavior patterns.",
-        "examples": [
-          "He habitually checks his phone at the table.",
-          "She habitually arrives a few minutes early."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "habit",
-            "pos": "noun",
-            "chinese": "习惯"
-          },
-          {
-            "word": "habitual",
-            "pos": "adjective",
-            "chinese": "习惯性的"
-          }
-        ],
-        "synonyms": [
-          "routinely"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "habitually 来自 habitual（习惯性的），源自拉丁语 habitus（状态、习性），和 habit（习惯）同源——成了习性的，就是习惯性地。",
-        "mnemonic": "habit（习惯）+ ually：成了习惯地做，就是『习惯性地』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'habitually' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "偏书面，描述行为模式时用；日常口语多说 always 或 has a habit of。"
-        },
+        "translation": "习惯性地；惯常地",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国书面语里 habitually late 表示习惯性迟到。",
+          "explanation": "Yes — 'habitually' is correct American English but formal; it is used in writing, news, and psychology rather than everyday speech, where Americans say 'always' or 'out of habit'.",
           "evidence": [
-            "美国文章里 habitually late 是常见搭配",
-            "口语版说法是 He has a habit of…"
+            "Common in news and legal contexts: 'habitually late', 'a habitual offender'.",
+            "Often critical, describing a bad habit.",
+            "In casual speech 'I always…' or 'out of habit' sounds more natural."
           ]
         },
+        "terms": [
+          {
+            "term": "habitually",
+            "chinese": "习惯性地；惯常地",
+            "ipa": "/həˈbɪtʃuəli/",
+            "originalMeaning": "By habit; regularly and almost automatically, as a fixed pattern of behavior. Formal, and often used about bad habits.",
+            "synonyms": [
+              "by habit",
+              "routinely",
+              "chronically",
+              "always"
+            ],
+            "antonyms": [
+              "occasionally",
+              "rarely"
+            ],
+            "examples": [
+              "He's habitually ten minutes late to every meeting.",
+              "People who habitually skip breakfast often snack more later."
+            ],
+            "historicalEvolution": "From 'habitual' plus '-ly'. 'Habitual' comes from Medieval Latin 'habitualis', from Latin 'habitus' (condition, appearance), from 'habere' (to have, hold)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hə ˈbɪ tʃu ə li",
-          "fastIpa": "həˈbɪtʃuəli",
-          "notes": "五音节，重音在第二音节；tu 连读成 /tʃu/，别读成『哈比特尤阿里』。"
+          "slowIpa": "/hə.ˈbɪ.tʃu.ə.li/",
+          "fastIpa": "/həˈbɪtʃəli/",
+          "carefulSpeakerGuide": "huh-BITCH-oo-uh-lee, stress on the second syllable. The 't' before 'u' becomes 'ch'. The 'h' at the start is breathy.",
+          "fastSpeechFeatures": [
+            "The vowels after 'ch' merge: /həˈbɪtʃəli/ or /həˈbɪtʃli/.",
+            "The first syllable is a weak 'huh'."
+          ],
+          "intonationAndChunking": "In 'he's haBITually LATE' the stresses fall on 'bit' and 'late'.",
+          "keyDifference": "Stress the second syllable, BIT, and use 'ch', not 'ha-bi-tu-al-ly' with a plain 't'."
         },
-        "usageNotes": "海报标音多出一个 /ɪ/、重音落在后面的 /uə/ 上，本卡按美式重标 həˈbɪtʃuəli，重音在第二音节 /bɪ/。habitually 带一点评判色彩（习惯性迟到、习惯性刷手机），中性习惯用 regularly。"
+        "grammar": {
+          "structure": "Adverb of frequency",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "habitually",
+              "explanation": "Goes before the main verb or adjective it modifies ('habitually late', 'He habitually exaggerates'). Word family: 'habit' (noun), 'habitual' (adjective: 'a habitual liar'), 'out of habit' (phrase)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man hurrying into an office conference room with coffee in hand while colleagues already seated around the table glance up; medium wide shot, bright office lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/həˈbɪtʃəli/"
       }
     },
     {
       "id": "16",
       "word": "rarely",
       "chinese": "很少",
-      "ipa": "ˈrɛrli",
+      "ipa": "/ˈrɛrli/",
       "image": "vocab/frequency-adverbs/16.webp",
       "analysis": {
-        "sense": "Not often; almost never.",
-        "definition": "A frequency adverb meaning not often, close to never but not quite; it already carries a negative sense, so the verb stays plain.",
-        "examples": [
-          "We rarely eat out these days.",
-          "She rarely complains about anything."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "rare",
-            "pos": "adjective",
-            "chinese": "稀有的；罕见的"
-          }
-        ],
-        "synonyms": [
-          "seldom"
-        ],
-        "antonyms": [
-          "often",
-          "frequently"
-        ],
-        "confusables": [
-          "really"
-        ],
-        "history": "rarely 来自 rare（稀有的），源自拉丁语 rārus（稀疏的）——稀疏到几乎碰不上，就是很少。",
-        "mnemonic": "rare（稀有）+ ly：稀有地发生，就是『很少』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'rarely' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语书面都高频，是『很少』的第一选择；本身含否定意味，不再加 not。"
-        },
+        "translation": "很少；难得",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国日常对话里 rarely 是低频的默认词。",
+          "explanation": "Yes — 'rarely' is natural American English for 'not often'; it is common in speech and writing, though casual speech also uses 'hardly ever' or 'not very often'.",
           "evidence": [
-            "美国人常说 I rarely watch TV",
-            "rarely seen 表示很少见"
+            "More common than 'seldom' in modern American speech.",
+            "Sentence-initial 'Rarely' triggers inversion ('Rarely do we see…'), which sounds formal or journalistic.",
+            "'Rarely, if ever' is a common emphatic phrase."
           ]
         },
+        "terms": [
+          {
+            "term": "rarely",
+            "chinese": "很少；难得",
+            "ipa": "/ˈrɛrli/",
+            "originalMeaning": "Not often; on very few occasions, close to never.",
+            "synonyms": [
+              "seldom",
+              "hardly ever",
+              "infrequently"
+            ],
+            "antonyms": [
+              "often",
+              "frequently",
+              "usually"
+            ],
+            "examples": [
+              "I rarely watch TV anymore; I mostly stream shows on my laptop.",
+              "It rarely snows in Atlanta, so a few inches shut the city down."
+            ],
+            "historicalEvolution": "From 'rare' plus '-ly'. 'Rare' comes through French from Latin 'rarus' (thin, scattered, infrequent); 'rare' meaning lightly cooked meat is a different word."
+          },
+          {
+            "term": "rarely, if ever",
+            "chinese": "即便有也极少",
+            "ipa": "/ˈrɛrli | ɪf ˈɛvɚ/",
+            "originalMeaning": "Almost never, and possibly never at all; an emphatic hedge.",
+            "synonyms": [
+              "almost never",
+              "seldom if ever",
+              "hardly ever"
+            ],
+            "antonyms": [
+              "often",
+              "routinely"
+            ],
+            "examples": [
+              "He rarely, if ever, admits he's wrong.",
+              "These birds are rarely, if ever, seen this far north."
+            ],
+            "historicalEvolution": "A pattern of adverb plus 'if ever' (as in 'seldom, if ever') used since the 1700s to soften 'never' into 'almost never'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛr li",
-          "fastIpa": "ˈrɛrli",
-          "notes": "两音节，重音在第一音节；ar 读 /ɛr/，别和 really 的 /ˈrɪli/ 混读。"
+          "slowIpa": "/ˈrɛr.li/",
+          "fastIpa": "/ˈrɛrli/",
+          "carefulSpeakerGuide": "RAIR-lee, two syllables, stress on the first. Start and end the first syllable with the American 'r', then a clear 'l'.",
+          "fastSpeechFeatures": [
+            "The 'r' and 'l' sit side by side; the tongue moves from a bunched 'r' to touch the ridge behind the teeth for 'l'."
+          ],
+          "intonationAndChunking": "In 'I RAREly go out' it is stressed as the key information. In 'RAREly, | if EVer' each part forms its own chunk.",
+          "keyDifference": "Separate the 'r' and the 'l' clearly; don't say 'rare-ry' or 'lare-ly'."
         },
-        "usageNotes": "海报标音 ['reəli] 是英式式写法，本卡按美式重标 ˈrɛrli，r 要带出来。⚠️ rarely 和 really 只差一个音：rarely 是『很少』，really 是『真的』，听力里靠重音和元音区分。"
+        "grammar": {
+          "structure": "Adverb of frequency (negative meaning)",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "rarely",
+              "explanation": "Goes before the main verb or after 'be' ('I rarely cook'; 'He's rarely home'). It is negative in meaning, so don't add 'not', and use 'ever' or 'any' after it ('I rarely have any time'). Tag questions are positive: 'You rarely go there, do you?' Sentence-initial 'Rarely' inverts subject and auxiliary: 'Rarely have I seen…'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a suburban street in Atlanta lightly covered in snow, with a few cars stuck and a resident in a light jacket looking surprised on the sidewalk; wide shot, flat gray winter light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛrli/"
       }
     },
     {
       "id": "17",
       "word": "seldom",
       "chinese": "不常",
-      "ipa": "ˈsɛldəm",
+      "ipa": "/ˈsɛldəm/",
       "image": "vocab/frequency-adverbs/17.webp",
       "analysis": {
-        "sense": "Not often; rarely.",
-        "definition": "A frequency adverb meaning not often; a slightly more formal or old-fashioned partner of rarely, still common in writing.",
-        "examples": [
-          "He seldom writes letters anymore.",
-          "Such chances seldom come twice."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [
-          "rarely"
-        ],
-        "antonyms": [
-          "often"
-        ],
-        "confusables": [],
-        "history": "seldom 源自古英语 seldan（罕见地），和德语 selten 同源。",
-        "mnemonic": "seldom 和 rarely 一对：rarely 口语，seldom 稍书面，意思都是『不常』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'seldom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "比 rarely 稍正式、带一点书面腔；日常口语美国人更常说 rarely 或 hardly ever。"
-        },
+        "translation": "很少；不常",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国书面语和格言里 seldom 仍常见，口语频率低于 rarely。",
+          "explanation": "Yes — 'seldom' is correct American English but sounds somewhat formal or literary; in everyday speech Americans more often say 'rarely', 'hardly ever', or 'not very often'.",
           "evidence": [
-            "格言 Seldom seen, soon forgotten 流传很广",
-            "书面句 He seldom spoke 表示他很少说话"
+            "Appears in writing, news, and formal speech more than in casual conversation.",
+            "'Seldom, if ever' is a common fixed pattern.",
+            "Younger speakers may find it a little old-fashioned in casual talk."
           ]
         },
+        "terms": [
+          {
+            "term": "seldom",
+            "chinese": "很少；不常",
+            "ipa": "/ˈsɛldəm/",
+            "originalMeaning": "Not often; rarely. Somewhat formal or literary in modern American English.",
+            "synonyms": [
+              "rarely",
+              "hardly ever",
+              "infrequently"
+            ],
+            "antonyms": [
+              "often",
+              "frequently"
+            ],
+            "examples": [
+              "The road is seldom used now that the highway bypass is open.",
+              "She seldom talks about her years in the Army."
+            ],
+            "historicalEvolution": "From Old English 'seldum', earlier 'seldan' (rarely), related to German 'selten'. It has kept the same meaning for over a thousand years."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsɛl dəm",
-          "fastIpa": "ˈsɛldəm",
-          "notes": "两音节，重音在第一音节；词尾弱读 /dəm/，别读成『塞尔多姆』。"
+          "slowIpa": "/ˈsɛl.dəm/",
+          "fastIpa": "/ˈsɛldəm/",
+          "carefulSpeakerGuide": "SEL-dum, stress on the first syllable. Use a dark 'l' after the short 'e', then a voiced 'd', and a weak 'dum' ending with closed lips.",
+          "fastSpeechFeatures": [
+            "The 'l' is dark, with the back of the tongue raised; don't turn it into a vowel like 'seo-dum'.",
+            "The second vowel is a schwa: /dəm/."
+          ],
+          "intonationAndChunking": "In 'she SELdom TALKS about it' the stresses fall on 'sel' and 'talks'.",
+          "keyDifference": "Pronounce the dark 'l' and finish with a closed-lip 'm'; don't say 'sel-dome'."
         },
-        "usageNotes": "海报标音 ['seldəm] 方向对，本卡按美式重标 ˈsɛldəm。seldom 放句首要倒装（Seldom do we see…），日常使用放动词前即可。"
+        "grammar": {
+          "structure": "Adverb of frequency (negative meaning)",
+          "points": [
+            {
+              "label": "Adverb of frequency",
+              "excerpt": "seldom",
+              "explanation": "Goes before the main verb or after 'be' ('He seldom complains'; 'It's seldom quiet here'). Negative in meaning, so tag questions are positive ('You seldom go, do you?'). At the start it causes inversion: 'Seldom have I been so tired.' It has no -ly form and no comparative in normal use."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a quiet, empty two-lane country road with weeds growing through cracks in the asphalt, a busy highway visible in the distance; wide shot, late afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛldəm/"
       }
     },
     {
       "id": "18",
       "word": "hardly",
       "chinese": "几乎不",
-      "ipa": "ˈhɑrdli",
+      "ipa": "/ˈhɑrdli/",
       "image": "vocab/frequency-adverbs/18.webp",
       "analysis": {
-        "sense": "Almost not; barely, used to downplay or deny something.",
-        "definition": "An adverb meaning almost not or only just; it says something barely happens or is barely true, close to never but not quite.",
-        "examples": [
-          "He hardly said a word during the whole meeting.",
-          "We hardly ever eat out anymore."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "hard",
-            "pos": "adjective",
-            "chinese": "困难的；坚硬的"
-          },
-          {
-            "word": "hard",
-            "pos": "adverb",
-            "chinese": "努力地；猛烈地"
-          },
-          {
-            "word": "hardship",
-            "pos": "noun",
-            "chinese": "艰难；困苦"
-          }
-        ],
-        "synonyms": [
-          "barely",
-          "scarcely"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "hardly 由 hard 加 -ly 构成，古英语里本义是『有力地、勇敢地』，后来语义漂移成『几乎不』，是英语里著名的『假朋友』：和 hard 的现代义几乎反着来。",
-        "mnemonic": "hardly 不是『很 hard』，而是『硬是够不着』——几乎不、差一点都不算。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'hardly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "本身是中性副词，书面和口语都常用；hardly ever 是『几乎从不』的固定搭配。"
-        },
+        "translation": "几乎不；简直不",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用副词，用法无差异；美式读法带 r 音 /ˈhɑrdli/。",
+          "explanation": "Yes — 'hardly' is everyday American English for 'almost not', especially in 'hardly ever', 'hardly any', and 'can hardly'. It does not mean 'in a hard way'.",
           "evidence": [
-            "美式发音 hardly 带 r 音 /ˈhɑrdli/",
-            "美国日常对话中 hardly ever 表示几乎从不"
+            "'Hardly ever' is the most common casual way to say 'almost never'.",
+            "'I can hardly wait' and 'I can hardly hear you' are common spoken patterns.",
+            "Sarcastic 'Hardly.' as a reply means 'not at all'."
           ]
         },
+        "terms": [
+          {
+            "term": "hardly",
+            "chinese": "几乎不；简直不",
+            "ipa": "/ˈhɑrdli/",
+            "originalMeaning": "Almost not; only just, or to a very small degree. It does not mean 'with effort', which is 'hard'.",
+            "synonyms": [
+              "barely",
+              "scarcely",
+              "almost not"
+            ],
+            "antonyms": [
+              "fully",
+              "completely"
+            ],
+            "examples": [
+              "I could hardly hear the speaker over the noise.",
+              "There's hardly any coffee left; can you grab some on your way home?"
+            ],
+            "historicalEvolution": "From 'hard' plus '-ly'. In Old and Middle English it meant 'with difficulty' or 'firmly'; the sense 'only with difficulty' shifted to 'almost not' in the 1500s."
+          },
+          {
+            "term": "hardly ever",
+            "chinese": "几乎从不",
+            "ipa": "/ˌhɑrdli ˈɛvɚ/",
+            "originalMeaning": "Almost never; very rarely. The usual informal way to say it.",
+            "synonyms": [
+              "almost never",
+              "rarely",
+              "seldom"
+            ],
+            "antonyms": [
+              "often",
+              "all the time"
+            ],
+            "examples": [
+              "We hardly ever eat out since the baby was born.",
+              "It hardly ever rains in Phoenix in June."
+            ],
+            "historicalEvolution": "A combination of 'hardly' with 'ever' in its 'at any time' sense, common since the 1800s."
+          },
+          {
+            "term": "hardly any",
+            "chinese": "几乎没有",
+            "ipa": "/ˌhɑrdli ˈɛni/",
+            "originalMeaning": "Almost none; very little or very few.",
+            "synonyms": [
+              "almost no",
+              "very little",
+              "very few"
+            ],
+            "antonyms": [
+              "plenty of",
+              "a lot of"
+            ],
+            "examples": [
+              "Hardly anyone showed up to the early session.",
+              "My phone has hardly any battery left."
+            ],
+            "historicalEvolution": "Pairs 'hardly' with 'any', the normal form after negatives, giving a softer version of 'no' or 'none'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhɑr dli",
-          "fastIpa": "ˈhɑrdli",
-          "notes": "重音在第一音节；美式 r 音要卷舌，海报标音 ['hàrdli] 方向接近但元音字形不规范，本卡按标准 IPA 重标。"
+          "slowIpa": "/ˈhɑrd.li/",
+          "fastIpa": "/ˈhɑrdli/",
+          "carefulSpeakerGuide": "HARD-lee, stress on the first syllable. Breathy 'h', open 'ah', American 'r', then 'd' straight into 'lee'.",
+          "fastSpeechFeatures": [
+            "The 'd' before 'l' is barely released and may be nearly silent: /ˈhɑrdli/ sounds like 'har-lee' with a tiny stop.",
+            "In 'hardly ever' the words link: /ˌhɑrdli ˈɛvɚ/."
+          ],
+          "intonationAndChunking": "In 'I can HARDly WAIT' both 'hard' and 'wait' are stressed. In 'hardly EVer' the main stress falls on 'ev'.",
+          "keyDifference": "Keep the 'r' and the tiny 'd' stop: HARD-lee, not 'ha-lee' or 'hard-er-ly'."
         },
-        "usageNotes": "最大的坑：hardly ≠ 『努力地』。work hard 才是努力工作；hardly work 是几乎不工作。hardly ever（几乎从不）、hardly any（几乎没有）是必学搭配。"
+        "grammar": {
+          "structure": "Adverb of degree (negative meaning)",
+          "points": [
+            {
+              "label": "Adverb of degree",
+              "excerpt": "hardly",
+              "explanation": "Goes before the main verb, after the first auxiliary or modal ('I can hardly see'), or before 'any/ever'. It is negative, so don't add 'not' ('I can hardly breathe', not 'I can't hardly breathe' in standard English). Don't confuse it with 'hard' (with effort): 'She works hard' versus 'She hardly works'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a crowded, noisy conference reception cupping her hand behind her ear, leaning in to hear the person talking to her; medium close-up, warm event lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhɑrdli/"
       }
     },
     {
       "id": "19",
       "word": "scarcely",
       "chinese": "几乎不",
-      "ipa": "ˈskɛrsli",
+      "ipa": "/ˈskɛrsli/",
       "image": "vocab/frequency-adverbs/19.webp",
       "analysis": {
-        "sense": "Almost not; barely, only just.",
-        "definition": "A frequency adverb meaning almost not or only just; a slightly formal partner of hardly and barely, common in writing.",
-        "examples": [
-          "There was scarcely any time left.",
-          "She scarcely slept the night before the trip."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "scarce",
-            "pos": "adjective",
-            "chinese": "稀缺的；不足的"
-          },
-          {
-            "word": "scarcity",
-            "pos": "noun",
-            "chinese": "稀缺；不足"
-          }
-        ],
-        "synonyms": [
-          "hardly",
-          "barely"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "scarcely 来自 scarce（稀缺的），经古法语源自通俗拉丁语 scarpsus（摘选过的、少量的）——少到几乎没有，就是几乎不。",
-        "mnemonic": "scarce（稀缺）+ ly：稀缺到几乎没有，就是『几乎不』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'scarcely' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "比 hardly 稍书面；scarcely any、scarcely ever 是常见搭配，口语里 hardly 更自然。"
-        },
+        "translation": "几乎不；简直不",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国书面语里 scarcely 是 hardly 的正式版。",
+          "explanation": "Yes — 'scarcely' is correct American English but more formal or literary than 'hardly' and 'barely'; it appears mainly in writing and careful speech.",
           "evidence": [
-            "书面句 scarcely any left 表示几乎没剩下",
-            "scarcely ever 表示几乎从不"
+            "In conversation Americans usually say 'barely' or 'hardly' instead.",
+            "Common in literary or journalistic writing: 'She could scarcely believe it.'",
+            "The pattern 'scarcely… when' ('Scarcely had we sat down when…') is formal written style."
           ]
         },
+        "terms": [
+          {
+            "term": "scarcely",
+            "chinese": "几乎不；简直不",
+            "ipa": "/ˈskɛrsli/",
+            "originalMeaning": "Almost not; only just, or by a very small margin. More formal than 'hardly' or 'barely'.",
+            "synonyms": [
+              "hardly",
+              "barely",
+              "almost not"
+            ],
+            "antonyms": [
+              "fully",
+              "easily"
+            ],
+            "examples": [
+              "The new hire had scarcely unpacked her desk when the company announced layoffs.",
+              "The old bridge is scarcely wide enough for two cars."
+            ],
+            "historicalEvolution": "From 'scarce' plus '-ly'. 'Scarce' comes from Old North French 'escars' (scanty), from a Vulgar Latin form related to 'excerpere' (to pick out). The sense 'barely' appeared in the 1500s."
+          },
+          {
+            "term": "scarcely believe",
+            "chinese": "简直不敢相信",
+            "ipa": "/ˈskɛrsli bɪˈliv/",
+            "originalMeaning": "To find something almost impossible to believe because it is surprising; usually 'can/could scarcely believe'.",
+            "synonyms": [
+              "can hardly believe",
+              "can't believe"
+            ],
+            "antonyms": [
+              "fully expect"
+            ],
+            "examples": [
+              "I could scarcely believe how much the neighborhood had changed.",
+              "Fans could scarcely believe the team had come back from twenty points down."
+            ],
+            "historicalEvolution": "A frequent pairing of 'scarcely' with verbs of perception and belief, found in writing since early Modern English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskɛrs li",
-          "fastIpa": "ˈskɛrsli",
-          "notes": "两音节，重音在第一音节；ar 读 /ɛr/ 带卷舌，词尾 /sli/ 连读别拖长。"
+          "slowIpa": "/ˈskɛrs.li/",
+          "fastIpa": "/ˈskɛrsli/",
+          "carefulSpeakerGuide": "SKAIRS-lee, two syllables, stress on the first. Start with 'sk' with no vowel before it, then the American 'r', then 's' and 'lee'.",
+          "fastSpeechFeatures": [
+            "The 'sk' cluster is unaspirated: the 'k' after 's' has no puff of air.",
+            "The 'rs' then 'l' sequence stays tight with no added vowel."
+          ],
+          "intonationAndChunking": "In 'I could SCARCEly beLIEVE it' the stresses fall on 'scarce' and 'lieve'.",
+          "keyDifference": "Don't add a vowel before or inside 'sk' ('e-scarce' or 'su-kair'); say SKAIRS-lee in two syllables."
         },
-        "usageNotes": "海报标音 ['skeəsli] 是英式式写法，本卡按美式重标 ˈskɛrsli。scarcely、hardly、barely 三词同义：口语优先 hardly，书面可用 scarcely。"
+        "grammar": {
+          "structure": "Adverb of degree (negative meaning)",
+          "points": [
+            {
+              "label": "Adverb of degree",
+              "excerpt": "scarcely",
+              "explanation": "Goes before the main verb or after a modal or auxiliary ('I could scarcely move'). Negative in meaning, so no 'not'. Formal pattern: 'had scarcely … when' (not 'than'): 'We had scarcely arrived when it started to rain', or with inversion, 'Scarcely had we arrived when…'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a narrow old stone bridge over a creek with two cars carefully passing each other, their side mirrors almost touching; wide shot, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskɛrsli/"
       }
     },
     {
       "id": "20",
       "word": "barely",
       "chinese": "几乎不；勉强",
-      "ipa": "ˈbɛrli",
+      "ipa": "/ˈbɛrli/",
       "image": "vocab/frequency-adverbs/20.webp",
       "analysis": {
-        "sense": "Almost not; only just, with nothing to spare.",
-        "definition": "A frequency adverb meaning almost not or only just barely enough; it stresses that something just reaches the line, like barely passing or barely enough time.",
-        "examples": [
-          "We barely caught the last train.",
-          "There is barely enough room for everyone."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "bare",
-            "pos": "adjective",
-            "chinese": "裸露的；光秃的"
-          }
-        ],
-        "synonyms": [
-          "hardly",
-          "scarcely"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "barely 来自 bare（裸露的、光秃的），本义是『光秃秃地』，引申为『只剩一点点、勉强』——刮到只剩底，就是勉强够。",
-        "mnemonic": "bare（光秃）+ ly：只剩光秃秃一点，就是『勉强、几乎不』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'barely' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语高频，barely enough、barely made it 是日常固定说法；强调『差一点就不够』。"
-        },
+        "translation": "几乎不；勉强",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 barely 是『勉强』的第一选择。",
+          "explanation": "Yes — 'barely' is the most common everyday American word for 'almost not' or 'only just'; British English uses it the same way, but Americans reach for it far more than 'scarcely' in speech.",
           "evidence": [
-            "美国人常说 We barely made it 表示勉强赶上",
-            "barely enough 表示勉强够用"
+            "Very common in casual speech: 'I barely slept', 'We barely made it'.",
+            "It is the usual casual choice where formal writing might use 'scarcely'.",
+            "'Barely there' (very light or thin, as in makeup or sandals) is a common phrase in American marketing."
           ]
         },
+        "terms": [
+          {
+            "term": "barely",
+            "chinese": "几乎不；勉强",
+            "ipa": "/ˈbɛrli/",
+            "originalMeaning": "Only just; by a very small margin, or almost not at all. It stresses that something just reaches or just misses a limit.",
+            "synonyms": [
+              "only just",
+              "hardly",
+              "scarcely",
+              "narrowly"
+            ],
+            "antonyms": [
+              "easily",
+              "amply",
+              "comfortably"
+            ],
+            "examples": [
+              "I barely slept last night because the neighbors were partying.",
+              "She barely passed the driving test on her second try."
+            ],
+            "historicalEvolution": "From 'bare' plus '-ly'. In Old English 'bærlīce' meant 'openly, plainly'; the sense 'only just, with nothing extra' developed later, from the idea of something stripped to the minimum."
+          },
+          {
+            "term": "barely make it",
+            "chinese": "勉强赶上；险些没成功",
+            "ipa": "/ˌbɛrli ˈmeɪk ɪt/",
+            "originalMeaning": "To just manage to arrive in time or succeed, with almost no margin.",
+            "synonyms": [
+              "just make it",
+              "squeak by",
+              "scrape by"
+            ],
+            "antonyms": [
+              "miss it",
+              "make it with time to spare"
+            ],
+            "examples": [
+              "We barely made it to the gate before they closed the doors.",
+              "The bill barely made it through the Senate."
+            ],
+            "historicalEvolution": "Combines 'barely' with the informal 'make it' (to arrive or succeed), an American-flavored phrase common since the 20th century."
+          },
+          {
+            "term": "barely enough",
+            "chinese": "勉强够",
+            "ipa": "/ˌbɛrli ɪˈnʌf/",
+            "originalMeaning": "Just the minimum needed, with nothing extra.",
+            "synonyms": [
+              "just enough",
+              "only just sufficient"
+            ],
+            "antonyms": [
+              "more than enough",
+              "plenty"
+            ],
+            "examples": [
+              "His paycheck is barely enough to cover rent.",
+              "There was barely enough time to grab a sandwich between classes."
+            ],
+            "historicalEvolution": "A common modern collocation in which 'barely' marks the smallest possible margin before 'enough'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbɛr li",
-          "fastIpa": "ˈbɛrli",
-          "notes": "两音节，重音在第一音节；ar 读 /ɛr/ 带卷舌，和 rarely 押韵。"
+          "slowIpa": "/ˈbɛr.li/",
+          "fastIpa": "/ˈbɛrli/",
+          "carefulSpeakerGuide": "BAIR-lee, two syllables, stress on the first. Use the American 'r' after the vowel, then move cleanly to 'l'.",
+          "fastSpeechFeatures": [
+            "In 'barely made it' the 't' in 'made it' becomes a flap or glottal stop: /ˌbɛrli ˈmeɪɾɪt/.",
+            "The 'r' and 'l' stay distinct even in fast speech."
+          ],
+          "intonationAndChunking": "In 'we BARELY MADE it' both 'bare' and 'made' are stressed, with the fall on 'made'. In 'BARELY eNOUGH' the main stress falls on 'nough'.",
+          "keyDifference": "Separate the 'r' and the 'l' (BAIR-lee), so it doesn't sound like 'belly' or 'barry'."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『仅仅』不准确，本卡订正为『几乎不；勉强』：barely 不是 only（仅仅），而是『差一点就不』。海报标音 ['beəli] 是英式式写法，本卡按美式重标 ˈbɛrli。"
+        "grammar": {
+          "structure": "Adverb of degree (negative meaning)",
+          "points": [
+            {
+              "label": "Adverb of degree",
+              "excerpt": "barely",
+              "explanation": "Goes before the main verb, after a modal or auxiliary, or before an adjective or quantity ('barely awake', 'barely ten minutes'). Negative in meaning, so no 'not'. Use 'any' and 'ever' after it ('barely any money'). Comes from the adjective 'bare' (uncovered, minimum)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two breathless travelers with rolling suitcases rushing up to an airport gate just as an agent prepares to close the jet bridge door; medium wide shot, bright terminal lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɛrli/"
       }
     }
   ]

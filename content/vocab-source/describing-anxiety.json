@@ -1,1342 +1,1834 @@
 {
- "id": "describing-anxiety",
- "theme": "形容焦虑",
- "themeEn": "Describing Anxiety",
- "title": "词汇量暴涨|分类记单词|形容焦虑的英语词汇",
- "accent": "emerald",
- "sourceKind": "video",
- "sourceLabel": "分类记单词 · 小红书",
- "sourceUrl": "https://www.rednote.com/discovery/item/6ae2b83e000000001f0375f2?type=video&xsec_token=ABoD16a3MNgKH0zA4JipaEqs2bzF0bwOw7lm6-V69r7AQ=&xsec_source=pc_share",
- "words": [
-  {
-   "id": "01",
-   "word": "dread",
-   "chinese": "恐惧；深惧",
-   "ipa": "drɛd",
-   "image": "vocab/describing-anxiety/01.webp",
-   "analysis": {
-    "sense": "Great fear or anxiety about something that will or might happen; also a verb meaning to fear greatly.",
-    "definition": "To fear something that is about to happen, or the strong fear itself; dread is heavier and more lingering than a quick scare.",
-    "forms": [
-     "dreads",
-     "dreaded",
-     "dreading"
-    ],
-    "wordFamily": [
-     {
-      "word": "dreadful",
-      "pos": "adjective",
-      "chinese": "可怕的；糟糕的"
-     }
-    ],
-    "synonyms": [
-     "fear",
-     "apprehension",
-     "anxiety"
-    ],
-    "antonyms": [
-     "calm",
-     "confidence",
-     "relief"
-    ],
-    "confusables": [
-     "dead",
-     "dreadful"
-    ],
-    "examples": [
-     "I dread going to the dentist every single time.",
-     "She felt a sense of dread before opening the results."
-    ],
-    "history": "源自古英语 drædan（惧怕），词源不完全确定，可能与古高地德语有关；从中世纪起 dread 就专指『对将要发生之事的深重恐惧』，比 fear 更沉、更持久。",
-    "mnemonic": "dread 和 dead 只差一个 r：还没发生的事就先把人『吓个半死』，那种提前到来的恐惧就是 dread。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Dread' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "名词、动词都常用，语气比 fear 重；日常口语里 dread 做动词尤其高频，如 I dread Mondays。"
+  "id": "describing-anxiety",
+  "theme": "形容焦虑",
+  "themeEn": "Describing Anxiety",
+  "title": "词汇量暴涨|分类记单词|形容焦虑的英语词汇",
+  "accent": "emerald",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ae2b83e000000001f0375f2?type=video&xsec_token=ABoD16a3MNgKH0zA4JipaEqs2bzF0bwOw7lm6-V69r7AQ=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "dread",
+      "chinese": "恐惧；深惧",
+      "ipa": "/dʒɹɛd/",
+      "image": "vocab/describing-anxiety/01.webp",
+      "analysis": {
+        "translation": "恐惧；惧怕；害怕将要发生的事",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — dread is natural American English as both a noun and a verb for heavy, lingering fear of something coming, and is especially common as a verb in casual speech.",
+          "evidence": [
+            "I'm dreading Monday and I dread going to the dentist are everyday American sentences.",
+            "The noun appears in phrases like a sense of dread and a feeling of dread, common in writing and news.",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dread",
+            "chinese": "恐惧；惧怕",
+            "ipa": "/drɛd/",
+            "originalMeaning": "As a verb, to fear something that is going to happen and think about it with heavy anxiety; as a noun, that deep, lingering fear itself.",
+            "synonyms": [
+              "fear",
+              "be terrified of",
+              "apprehension",
+              "foreboding"
+            ],
+            "antonyms": [
+              "look forward to",
+              "anticipation",
+              "eagerness"
+            ],
+            "examples": [
+              "I dread the drive home on Friday afternoons.",
+              "She opened the hospital letter with a growing sense of dread."
+            ],
+            "historicalEvolution": "From Old English drædan, a shortened form of ondrædan or adrædan 'to fear, be afraid of'. The verb is the older use; the noun meaning 'great fear' is recorded from around 1200."
+          },
+          {
+            "term": "dread doing something",
+            "chinese": "害怕做某事；一想到做某事就发怵",
+            "ipa": "/ˈdrɛd ˈduɪŋ ˈsʌmθɪŋ/",
+            "originalMeaning": "To feel anxious and reluctant about having to do something in the future. The verb is followed by an -ing form.",
+            "synonyms": [
+              "not look forward to",
+              "be anxious about",
+              "fear"
+            ],
+            "antonyms": [
+              "look forward to"
+            ],
+            "examples": [
+              "I'm dreading telling my parents I failed the class.",
+              "Most people dread filing their taxes."
+            ],
+            "historicalEvolution": "The pattern of dread plus a gerund became standard in modern English, parallel to look forward to doing."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/drɛd/",
+          "fastIpa": "/dʒɹɛd/",
+          "carefulSpeakerGuide": "DRED: one syllable. The d and r form a tight cluster with no vowel between them. The vowel is the short e of 'bed', and the final d must be voiced.",
+          "fastSpeechFeatures": [
+            "Before r, the d sounds close to j: a slight jred.",
+            "The final d is often unreleased before another consonant, as in dread going."
+          ],
+          "intonationAndChunking": "In I'm DREAD-ing it, the verb carries the main fall; in a sense of DREAD, the noun takes it.",
+          "keyDifference": "Do not say it like dead or add a vowel: DRED, with the r right after the d."
+        },
+        "grammar": {
+          "structure": "Regular verb (transitive) and uncountable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "dread",
+              "explanation": "Forms: dread, dreads, dreaded, dreading. Takes a noun or an -ing form: dread Monday, dread going. Often progressive for a specific upcoming event: I'm dreading the meeting. Dreaded is also an adjective: the dreaded phone call."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "dread",
+              "explanation": "Common frames: a sense of dread, a feeling of dread, filled with dread, live in dread of something. An article is used only with a modifying phrase like a sense of. Word family: dreadful, dreadfully."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young man sitting in his parked car outside an office building on a gray morning, hands on the wheel, staring at the entrance with a heavy, reluctant expression; medium shot through the side window, cool overcast light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/dʒɹɛd/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，是两地共有的核心恐惧词，无英式专有色彩。",
-     "evidence": [
-      "美国日常口语高频句 I dread going to work",
-      "美剧与新闻中 dread 表示预期性恐惧的常见用法"
-     ]
+    {
+      "id": "02",
+      "word": "angst",
+      "chinese": "焦虑不安",
+      "ipa": "/ɑŋkst/",
+      "image": "vocab/describing-anxiety/02.webp",
+      "analysis": {
+        "translation": "焦虑；苦闷；忧惧",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — angst is used by educated Americans for deep, unfocused anxiety, especially about life, identity or the world, and often with a light, slightly ironic tone.",
+          "evidence": [
+            "Teen angst and existential angst are fixed phrases in American speech and pop-culture writing.",
+            "Used jokingly for small worries: all the angst over what to wear.",
+            "Borrowed from German and used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "angst",
+            "chinese": "焦虑；苦闷",
+            "ipa": "/ɑŋst/",
+            "originalMeaning": "A deep, general feeling of anxiety or dread, usually about life, the future or oneself rather than a specific danger. Often a little humorous or ironic in casual use.",
+            "synonyms": [
+              "anxiety",
+              "anguish",
+              "turmoil",
+              "existential dread"
+            ],
+            "antonyms": [
+              "contentment",
+              "peace of mind",
+              "serenity"
+            ],
+            "examples": [
+              "Her early songs are full of heartbreak and angst.",
+              "There's a lot of angst in my office about the coming layoffs."
+            ],
+            "historicalEvolution": "Borrowed from German Angst 'fear, anxiety', related to English anger and anxious through a root meaning 'tight, narrow'. It spread in English in the 20th century through psychoanalysis and existentialist philosophy, then into everyday and pop-culture use."
+          },
+          {
+            "term": "teen angst",
+            "chinese": "青春期的苦闷",
+            "ipa": "/ˌtin ˈɑŋst/",
+            "originalMeaning": "The moody, intense emotional distress typical of teenagers, about identity, parents, love and the future. Informal and often affectionate or mocking.",
+            "synonyms": [
+              "adolescent turmoil",
+              "teenage moodiness"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My old diary is pure teen angst; I can't read it without laughing.",
+              "The movie captures teen angst without making fun of it."
+            ],
+            "historicalEvolution": "A late 20th-century American phrase, strongly associated with 1990s grunge music and teen films."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɑŋst/",
+          "fastIpa": "/ɑŋkst/",
+          "carefulSpeakerGuide": "AHNGST: one syllable. The vowel is the open ah of 'father' (some Americans use the a of 'cat'). Then ng, s and t together, with no vowel added at the end.",
+          "fastSpeechFeatures": [
+            "Many speakers insert a light k between ng and s: AHNGKST.",
+            "Before a consonant, the final t may be very light or unreleased."
+          ],
+          "intonationAndChunking": "In teen ANGST, the main stress falls on angst.",
+          "keyDifference": "Hold the whole cluster ngst without adding a vowel after it."
+        },
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "angst",
+              "explanation": "Normally used without a or an: full of angst, a lot of angst. Adjective form: angsty (informal) or angst-ridden. Common prepositions: angst about or over something. Not capitalized in English, unlike German nouns."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a teenage girl sitting on her bedroom floor against the bed, headphones on, knees pulled up, staring out a rain-streaked window with a brooding expression; medium shot, dim gray daylight. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ɑŋkst/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "drɛd",
-     "fastIpa": "drɛd",
-     "notes": "只有一个音节，ea 读短音 /ɛ/，别读成 /iː/。"
-    },
-    "usageNotes": "dread 后面常接名词或动名词：dread doing something；形容坏事时用 dreadful，别把 dread 本身当形容词硬用。"
-   }
-  },
-  {
-   "id": "02",
-   "word": "angst",
-   "chinese": "焦虑不安",
-   "ipa": "ɑŋkst",
-   "image": "vocab/describing-anxiety/02.webp",
-   "analysis": {
-    "sense": "A deep, lingering feeling of anxiety and unease, often about life, the future, or existence itself.",
-    "definition": "A strong, diffuse anxiety — not about one specific event, but a nagging worry about life, decisions, or the state of the world.",
-    "forms": [],
-    "wordFamily": [
-     {
+    {
+      "id": "03",
       "word": "anxious",
-      "pos": "adjective",
-      "chinese": "焦虑的"
-     }
-    ],
-    "synonyms": [
-     "anxiety",
-     "unease",
-     "worry"
-    ],
-    "antonyms": [
-     "calm",
-     "contentment",
-     "peace of mind"
-    ],
-    "confusables": [
-     "anger",
-     "angsty"
-    ],
-    "examples": [
-     "Teen angst is a real thing — everything feels huge at that age.",
-     "He felt a wave of angst about his career choices."
-    ],
-    "history": "直接借自德语 Angst（恐惧、焦虑），19 世纪经哲学与心理学著作进入英语，基尔克果、弗洛伊德的文本让它带上了『存在性焦虑』的色彩，后来口语化指泛泛的焦虑不安。",
-    "mnemonic": "angst 是从德语整词搬来的：记住德国哲学家谈的那种『说不清道不明的焦虑』，就是 angst 的画面。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Angst' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "略带书面与心理色彩，口语里常带一点自嘲，如 teen angst；日常聊天可用，但比 anxious 更文气。"
+      "chinese": "焦虑的",
+      "ipa": "/ˈæŋʃəs/",
+      "image": "vocab/describing-anxiety/03.webp",
+      "analysis": {
+        "translation": "焦虑的；担忧的",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — anxious is the core everyday American adjective for worry and unease, and in recent years it is also widely used for the mental-health condition of anxiety.",
+          "evidence": [
+            "I'm anxious about the results and it makes me anxious are common in American speech.",
+            "American mental-health language has made anxious and anxiety very frequent words.",
+            "Anxious to, meaning eager, is also common in American usage, though some style guides prefer eager."
+          ]
+        },
+        "terms": [
+          {
+            "term": "anxious",
+            "chinese": "焦虑的；担忧的",
+            "ipa": "/ˈæŋkʃəs/",
+            "originalMeaning": "Feeling worried, nervous or uneasy about something with an uncertain outcome; also used for a person prone to anxiety.",
+            "synonyms": [
+              "worried",
+              "nervous",
+              "uneasy",
+              "apprehensive"
+            ],
+            "antonyms": [
+              "calm",
+              "relaxed",
+              "at ease"
+            ],
+            "examples": [
+              "He gets anxious when he has to speak up in meetings.",
+              "We spent an anxious night waiting for news from the hospital."
+            ],
+            "historicalEvolution": "From Latin anxius 'uneasy, troubled', from angere 'to choke, squeeze', the same root as anguish. It entered English in the 1620s, and the extra sense 'eager' developed in the 1700s."
+          },
+          {
+            "term": "anxious about",
+            "chinese": "为……焦虑",
+            "ipa": "/ˈæŋkʃəs əˌbaʊt/",
+            "originalMeaning": "Worried about a specific thing that might happen.",
+            "synonyms": [
+              "worried about",
+              "nervous about",
+              "concerned about"
+            ],
+            "antonyms": [
+              "relaxed about",
+              "unconcerned about"
+            ],
+            "examples": [
+              "A lot of students are anxious about finding jobs after graduation.",
+              "I was anxious about flying until I tried breathing exercises."
+            ],
+            "historicalEvolution": "About has long been the most common preposition after anxious for the cause of worry; anxious for and anxious over also occur."
+          },
+          {
+            "term": "anxious to",
+            "chinese": "急于；渴望",
+            "ipa": "/ˈæŋkʃəs tə/",
+            "originalMeaning": "Eager and impatient to do something, sometimes with a trace of nervousness.",
+            "synonyms": [
+              "eager to",
+              "keen to",
+              "impatient to"
+            ],
+            "antonyms": [
+              "reluctant to",
+              "hesitant to"
+            ],
+            "examples": [
+              "The new owners are anxious to move in before school starts.",
+              "I'm anxious to hear what the doctor says."
+            ],
+            "historicalEvolution": "The 'eager' sense dates from the 18th century; it is common in American English, though careful writers sometimes keep anxious for worry and eager for desire."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈæŋk.ʃəs/",
+          "fastIpa": "/ˈæŋʃəs/",
+          "carefulSpeakerGuide": "ANK-shus: two syllables, stress on the first. The first vowel is the a of 'cat'. The x is spelled but sounds like ngk followed by sh. The second syllable is a weak -shus.",
+          "fastSpeechFeatures": [
+            "The k often disappears in fast speech: ANG-shus.",
+            "The ending -ious is one weak syllable, not two."
+          ],
+          "intonationAndChunking": "In I'm REAL-ly ANX-ious about it, the main fall lands on ANX-.",
+          "keyDifference": "Say ANK-shus, not ANG-zee-us; the x here is not ks or gz."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "anxious",
+              "explanation": "Comparatives: more anxious, most anxious. Patterns: anxious about something, anxious for someone, anxious to do something (eager), anxious that something happen. Word family: anxiety (noun; anxieties), anxiously. Pronunciation shifts in anxiety: ang-ZY-uh-tee."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman sitting in a hospital waiting room, hands clasped tightly, knee bouncing, watching the swinging doors for a doctor; medium shot, flat fluorescent light, empty chairs around her. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈæŋʃəs/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "源自德语外来词，美英知识界与日常口语都用，在美国流行文化里尤其常见。",
-     "evidence": [
-      "美国流行文化常用词组 teen angst",
-      "美式英语词典收录为常用名词，无英式标记"
-     ]
+    {
+      "id": "04",
+      "word": "worried",
+      "chinese": "担心的",
+      "ipa": "/ˈwɝid/",
+      "image": "vocab/describing-anxiety/04.webp",
+      "analysis": {
+        "translation": "担心的；发愁的",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — worried is one of the most frequent emotion words in everyday American speech, used for everything from mild concern to serious fear.",
+          "evidence": [
+            "I'm worried about you, don't look so worried and worried sick are everyday American phrases.",
+            "It is less clinical than anxious and less formal than concerned.",
+            "Natural in every register, from texting to news."
+          ]
+        },
+        "terms": [
+          {
+            "term": "worried",
+            "chinese": "担心的；发愁的",
+            "ipa": "/ˈwɝid/",
+            "originalMeaning": "Feeling unhappy and uneasy because you think something bad might happen or has happened.",
+            "synonyms": [
+              "concerned",
+              "anxious",
+              "nervous",
+              "troubled"
+            ],
+            "antonyms": [
+              "relieved",
+              "unconcerned",
+              "carefree"
+            ],
+            "examples": [
+              "My mom gets worried if I don't text her when I land.",
+              "Investors are worried that interest rates will rise again."
+            ],
+            "historicalEvolution": "From worry, Old English wyrgan 'to strangle'. It came to mean 'to harass, as a dog worries sheep', and in the early 1800s 'to cause or feel mental distress'; worried as an adjective followed."
+          },
+          {
+            "term": "worried sick",
+            "chinese": "担心死了；急坏了",
+            "ipa": "/ˌwɝid ˈsɪk/",
+            "originalMeaning": "Extremely worried, to the point of feeling ill. Informal and very common.",
+            "synonyms": [
+              "worried to death",
+              "frantic",
+              "beside oneself"
+            ],
+            "antonyms": [
+              "completely relaxed"
+            ],
+            "examples": [
+              "Where have you been? I was worried sick!",
+              "Her parents were worried sick when she didn't come home."
+            ],
+            "historicalEvolution": "A 20th-century intensifying phrase in which sick works like an adverb meaning 'to the point of sickness'."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwɝ.id/",
+          "fastIpa": "/ˈwɝid/",
+          "carefulSpeakerGuide": "WUR-eed: two syllables, stress on the first. Round the lips for w, then go straight into the r-colored vowel of 'her'. The -ied ending is ee plus a voiced d.",
+          "fastSpeechFeatures": [
+            "The two syllables blend smoothly: WUR-eed.",
+            "The final d is often unreleased before another consonant, as in worried sick."
+          ],
+          "intonationAndChunking": "In I was WOR-ried SICK, the main fall lands on SICK.",
+          "keyDifference": "Use the vowel of 'her', not of 'war': WUR-eed, not WOR-eed."
+        },
+        "grammar": {
+          "structure": "Participial adjective (from the verb worry)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "worried",
+              "explanation": "Patterns: worried about something, worried for someone, worried that something will happen. Compare worried (how you feel) with worrying (what causes it): a worrying sign. Avoid saying I am worry; use I'm worried or I worry."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a mother standing at a dark living-room window late at night, phone in hand, watching the street for headlights; medium shot from behind and to the side, lamp light and blue night outside. No illustration, no visible screen content, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈwɝid/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ɑŋkst",
-     "fastIpa": "ɑŋkst",
-     "notes": "美式读 /ɑŋkst/：a 读 /ɑ/，词尾四辅音连读要一口气带过，别加元音。"
+    {
+      "id": "05",
+      "word": "nervous",
+      "chinese": "紧张的",
+      "ipa": "/ˈnɝvəs/",
+      "image": "vocab/describing-anxiety/05.webp",
+      "analysis": {
+        "translation": "紧张的；不安的",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — nervous is the standard everyday American word for the tense, jittery feeling before or during something important.",
+          "evidence": [
+            "I'm so nervous, nervous about the interview and a nervous laugh are everyday American phrases.",
+            "It suggests short-term tension, while anxious often suggests longer worry.",
+            "A nervous wreck is a common informal intensifier."
+          ]
+        },
+        "terms": [
+          {
+            "term": "nervous",
+            "chinese": "紧张的；不安的",
+            "ipa": "/ˈnɝvəs/",
+            "originalMeaning": "Feeling worried and slightly frightened, especially before or during something important; also describes a person easily made anxious.",
+            "synonyms": [
+              "anxious",
+              "jittery",
+              "tense",
+              "on edge"
+            ],
+            "antonyms": [
+              "calm",
+              "confident",
+              "relaxed"
+            ],
+            "examples": [
+              "I always get nervous before a job interview.",
+              "The dog is nervous around loud noises."
+            ],
+            "historicalEvolution": "From Latin nervosus 'sinewy, vigorous', from nervus 'sinew, nerve', in English from the late 1300s. By the 1700s it referred to disorders of the nerves, and the modern 'easily agitated, anxious' sense grew from that."
+          },
+          {
+            "term": "nervous wreck",
+            "chinese": "紧张得要命的人",
+            "ipa": "/ˌnɝvəs ˈrɛk/",
+            "originalMeaning": "A person who is extremely anxious and unable to stay calm. Informal.",
+            "synonyms": [
+              "bundle of nerves",
+              "basket case",
+              "mess"
+            ],
+            "antonyms": [
+              "cool customer"
+            ],
+            "examples": [
+              "I was a nervous wreck the night before my driving test.",
+              "Waiting for the biopsy results turned him into a nervous wreck."
+            ],
+            "historicalEvolution": "An informal 20th-century combination of nervous with wreck, meaning something badly damaged."
+          },
+          {
+            "term": "nervous about",
+            "chinese": "对……感到紧张",
+            "ipa": "/ˈnɝvəs əˌbaʊt/",
+            "originalMeaning": "Feeling tense or worried about a particular upcoming event or thing.",
+            "synonyms": [
+              "anxious about",
+              "worried about",
+              "apprehensive about"
+            ],
+            "antonyms": [
+              "confident about"
+            ],
+            "examples": [
+              "She's nervous about meeting her boyfriend's parents.",
+              "Are you nervous about the move?"
+            ],
+            "historicalEvolution": "About is the standard preposition after nervous for the thing that causes the feeling; nervous of also exists but is more British."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnɝ.vəs/",
+          "fastIpa": "/ˈnɝvəs/",
+          "carefulSpeakerGuide": "NUR-vus: two syllables, stress on the first. The first vowel is the r-colored vowel of 'her'. Use a true v with teeth on the lower lip. The second syllable is a weak schwa plus s.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a quick vus.",
+            "In nervous wreck, the s links into the r."
+          ],
+          "intonationAndChunking": "In I'm SO NER-vous, the main fall is on NER-; in a nervous WRECK, on wreck.",
+          "keyDifference": "Keep the r-colored vowel and a real v: NUR-vus, not NAR-wus."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "nervous",
+              "explanation": "Comparatives: more nervous, most nervous. Patterns: nervous about something, nervous around someone, get or feel nervous. Word family: nerve, nerves (as in a case of nerves), nervously, nervousness. Nervous system is a separate, medical use."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman in a business outfit sitting outside an interview room, holding her résumé folder with both hands and taking a deep breath; medium shot, bright modern office hallway. No illustration, no readable text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈnɝvəs/"
+      }
     },
-    "usageNotes": "angst 是不可数名词，指弥漫性的焦虑；具体为某件事担心时美国人更常说 anxiety 或直接用 anxious，别把 angst 用得太具体。"
-   }
-  },
-  {
-   "id": "03",
-   "word": "anxious",
-   "chinese": "焦虑的",
-   "ipa": "ˈæŋkʃəs",
-   "image": "vocab/describing-anxiety/03.webp",
-   "analysis": {
-    "sense": "Worried and uneasy about something uncertain; feeling anxiety about what might happen.",
-    "definition": "Feeling worried, nervous, or uneasy about something with an uncertain outcome; the core everyday adjective for anxiety.",
-    "forms": [
-     "anxiously"
-    ],
-    "wordFamily": [
-     {
-      "word": "anxiety",
-      "pos": "noun",
-      "chinese": "焦虑"
-     },
-     {
-      "word": "anxiousness",
-      "pos": "noun",
-      "chinese": "焦虑感"
-     }
-    ],
-    "synonyms": [
-     "worried",
-     "nervous",
-     "uneasy"
-    ],
-    "antonyms": [
-     "calm",
-     "relaxed",
-     "confident"
-    ],
-    "confusables": [
-     "anxious vs eager (usage note)"
-    ],
-    "examples": [
-     "I'm anxious about the interview tomorrow.",
-     "She gave me an anxious look when the phone rang."
-    ],
-    "history": "源自拉丁语 anxius（焦虑的），来自 angere（勒紧、使窒息）——焦虑在词源里就是『被勒住、喘不过气』的感觉，17 世纪进入英语后一直是核心情绪词。",
-    "mnemonic": "anxious 里有 ang-（勒紧）：焦虑就是心里像被绳子勒住一样发紧——身体感觉就是记忆点。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Anxious' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "美式日常口语与书面语都高频，是表达焦虑最默认的形容词，任何场合都安全。"
+    {
+      "id": "06",
+      "word": "apprehensive",
+      "chinese": "忧虑的",
+      "ipa": "/ˌæpɹəˈhɛnsɪv/",
+      "image": "vocab/describing-anxiety/06.webp",
+      "analysis": {
+        "translation": "忧虑的；担心的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — apprehensive is natural in educated American speech and writing for mild fear about something coming, though it is more formal than nervous or worried.",
+          "evidence": [
+            "I was a little apprehensive about the surgery is a typical educated American sentence.",
+            "In casual talk Americans more often say nervous or worried.",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "apprehensive",
+            "chinese": "忧虑的；担心的",
+            "ipa": "/ˌæprɪˈhɛnsɪv/",
+            "originalMeaning": "Somewhat worried or afraid that something unpleasant may happen; uneasy about the future. Slightly formal.",
+            "synonyms": [
+              "uneasy",
+              "nervous",
+              "anxious",
+              "wary"
+            ],
+            "antonyms": [
+              "confident",
+              "unafraid",
+              "assured"
+            ],
+            "examples": [
+              "Many employees are apprehensive about the new management.",
+              "I was apprehensive at first, but the hike turned out to be easy."
+            ],
+            "historicalEvolution": "From Medieval Latin apprehensivus, from apprehendere 'to seize, grasp', in English from the late 1300s for the ability to grasp ideas. By the 1700s it meant anxiously expecting harm, as if seizing on a fear of what is coming."
+          },
+          {
+            "term": "apprehensive about",
+            "chinese": "对……感到忧虑",
+            "ipa": "/ˌæprɪˈhɛnsɪv əˌbaʊt/",
+            "originalMeaning": "Uneasy about a specific future event or situation.",
+            "synonyms": [
+              "wary of",
+              "nervous about",
+              "uneasy about"
+            ],
+            "antonyms": [
+              "confident about"
+            ],
+            "examples": [
+              "She's apprehensive about moving to a new city alone.",
+              "Parents are apprehensive about the new school schedule."
+            ],
+            "historicalEvolution": "About is the most common preposition; apprehensive of and apprehensive that also occur, mainly in formal writing."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌæ.prɪ.ˈhɛn.sɪv/",
+          "fastIpa": "/ˌæpɹəˈhɛnsɪv/",
+          "carefulSpeakerGuide": "ap-ri-HEN-siv: four syllables, main stress on the third, secondary on the first. The h is pronounced. End with a voiced v.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a schwa: ap-ruh-HEN-siv.",
+            "The final v is short but voiced."
+          ],
+          "intonationAndChunking": "In a LIT-tle ap-pre-HEN-sive, the main fall lands on HEN.",
+          "keyDifference": "Put the main stress on HEN, and keep the h audible."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "apprehensive",
+              "explanation": "Comparatives: more apprehensive, most apprehensive. Usually predicative: be or feel apprehensive about something. Word family: apprehension (uncountable, worry), apprehensively. Note that apprehend means to arrest in modern use, and apprehension can also mean arrest."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in a hospital gown sitting on the edge of a bed before surgery, looking at the door with a cautious, uneasy expression while a nurse prepares equipment; medium shot, soft clinical light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˌæpɹəˈhɛnsɪv/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地共同的默认焦虑词。",
-     "evidence": [
-      "美国日常高频说法 anxious about the test",
-      "心理健康语境通用词 anxiety 的形容词形式"
-     ]
+    {
+      "id": "07",
+      "word": "restless",
+      "chinese": "坐立不安的",
+      "ipa": "/ˈrɛsləs/",
+      "image": "vocab/describing-anxiety/07.webp",
+      "analysis": {
+        "translation": "坐立不安的；焦躁的；不得安宁的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — restless is natural American English for being unable to stay still or relax, and for a night of poor sleep.",
+          "evidence": [
+            "A restless night, restless kids and feeling restless are everyday American phrases.",
+            "It covers boredom and pent-up energy as well as anxiety.",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "restless",
+            "chinese": "坐立不安的；焦躁的",
+            "ipa": "/ˈrɛstləs/",
+            "originalMeaning": "Unable to stay still or relax because of worry, boredom or excess energy; also, of sleep, disturbed and broken.",
+            "synonyms": [
+              "fidgety",
+              "uneasy",
+              "agitated",
+              "antsy"
+            ],
+            "antonyms": [
+              "calm",
+              "relaxed",
+              "settled"
+            ],
+            "examples": [
+              "The kids got restless after two hours in the car.",
+              "After a few years in the same job, she started feeling restless."
+            ],
+            "historicalEvolution": "From Old English restleas 'without rest, sleepless', from rest plus -less. The sense has stayed close to the original for more than a thousand years."
+          },
+          {
+            "term": "restless night",
+            "chinese": "辗转难眠的一夜",
+            "ipa": "/ˌrɛstləs ˈnaɪt/",
+            "originalMeaning": "A night when you sleep badly, tossing and turning or waking often.",
+            "synonyms": [
+              "sleepless night",
+              "bad night",
+              "fitful sleep"
+            ],
+            "antonyms": [
+              "good night's sleep"
+            ],
+            "examples": [
+              "I had a restless night before the exam.",
+              "The baby had a restless night because of her new tooth."
+            ],
+            "historicalEvolution": "A long-established English combination, common since at least the 18th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈrɛst.ləs/",
+          "fastIpa": "/ˈrɛsləs/",
+          "carefulSpeakerGuide": "REST-lus: two syllables, stress on the first. Begin with an American r, lips slightly rounded, not an l. The second syllable is a weak -lus.",
+          "fastSpeechFeatures": [
+            "The t usually drops between s and l: RESS-lus.",
+            "The ending -less reduces to a schwa, never a full 'less'."
+          ],
+          "intonationAndChunking": "In I felt REST-less, the main fall lands on REST; in a restless NIGHT, on night.",
+          "keyDifference": "Distinguish r from l at the start, and keep -less weak."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "restless",
+              "explanation": "Formed from rest plus -less. Comparatives: more restless, most restless. Used for people, animals, crowds and sleep. Word family: restlessly, restlessness. Restless legs syndrome is a medical term."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman lying awake in bed at night, tangled in sheets, turned toward a glowing bedside clock; overhead medium shot, dim blue moonlight from the window. No illustration, no readable numbers, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈrɛsləs/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈæŋk ʃəs",
-     "fastIpa": "ˈæŋkʃəs",
-     "notes": "重音在第一音节；x 在这里读 /kʃ/，连读成一个整体，别拆成两个词。"
+    {
+      "id": "08",
+      "word": "jittery",
+      "chinese": "紧张不安的",
+      "ipa": "/ˈdʒɪɾɚi/",
+      "image": "vocab/describing-anxiety/08.webp",
+      "analysis": {
+        "translation": "紧张不安的；神经过敏的；发抖的",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — jittery is a common informal American word for the shaky, nervous feeling caused by anxiety or by too much caffeine.",
+          "evidence": [
+            "Too much coffee makes me jittery is an everyday American sentence.",
+            "The noun the jitters, as in pre-wedding jitters, is American slang from the 1920s.",
+            "Business news often uses jittery for nervous markets: jittery investors."
+          ]
+        },
+        "terms": [
+          {
+            "term": "jittery",
+            "chinese": "紧张不安的；发抖的",
+            "ipa": "/ˈdʒɪtəri/",
+            "originalMeaning": "Nervous and shaky, unable to keep still, from anxiety or a stimulant like caffeine. Informal.",
+            "synonyms": [
+              "jumpy",
+              "shaky",
+              "nervous",
+              "on edge"
+            ],
+            "antonyms": [
+              "calm",
+              "steady",
+              "composed"
+            ],
+            "examples": [
+              "Three espressos left me jittery all afternoon.",
+              "Stocks fell as jittery investors waited for the jobs report."
+            ],
+            "historicalEvolution": "From jitters, American slang recorded in the 1920s, of uncertain origin, perhaps related to chitter 'to shiver'. The adjective jittery followed in the early 1930s."
+          },
+          {
+            "term": "the jitters",
+            "chinese": "紧张；心慌",
+            "ipa": "/ðə ˈdʒɪtɚz/",
+            "originalMeaning": "A feeling of extreme nervousness, especially before an important event. Informal.",
+            "synonyms": [
+              "butterflies",
+              "nerves",
+              "the shakes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I always get the jitters right before I go onstage.",
+              "Pre-wedding jitters are completely normal."
+            ],
+            "historicalEvolution": "Recorded in American English from the 1920s, of uncertain origin; it remains informal."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdʒɪ.tɚ.i/",
+          "fastIpa": "/ˈdʒɪɾɚi/",
+          "carefulSpeakerGuide": "JIT-er-ee: three syllables, stress on the first. The first vowel is short i. The middle is a weak r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped, so it sounds like JID-er-ee.",
+            "Often compressed to two syllables: JID-ree."
+          ],
+          "intonationAndChunking": "In it makes me JIT-ter-y, the main fall lands on JIT.",
+          "keyDifference": "Use a flap for the t and a short first vowel: JID-er-ee, not JEE-ter-ree."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable), informal",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "jittery",
+              "explanation": "Comparatives: more jittery, most jittery (jitterier is rare). Common frames: feel jittery, make someone jittery, jittery markets. Word family: the jitters (plural noun), jitter (verb, rare)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young man at a café table holding a coffee cup with a visibly trembling hand, three empty espresso cups beside his laptop, eyes wide; close-up, warm morning light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈdʒɪɾɚi/"
+      }
     },
-    "usageNotes": "anxious about 是『为……焦虑』；美式口语里 anxious to do 还可表示『急切想做』（偏 eager 义），读语境区分，正式写作慎用后一义。"
-   }
-  },
-  {
-   "id": "04",
-   "word": "worried",
-   "chinese": "担心的",
-   "ipa": "ˈwɝid",
-   "image": "vocab/describing-anxiety/04.webp",
-   "analysis": {
-    "sense": "Feeling anxious because you think something bad might happen or has happened to someone or something.",
-    "definition": "Thinking a lot about problems or about what might go wrong, in a way that makes you feel uneasy and unhappy.",
-    "forms": [
-     "worriedly"
-    ],
-    "wordFamily": [
-     {
-      "word": "worry",
-      "pos": "verb",
-      "chinese": "担心；担忧"
-     },
-     {
-      "word": "worry",
-      "pos": "noun",
-      "chinese": "担忧；烦恼"
-     }
-    ],
-    "synonyms": [
-     "anxious",
-     "concerned",
-     "troubled"
-    ],
-    "antonyms": [
-     "calm",
-     "unworried",
-     "relaxed"
-    ],
-    "confusables": [
-     "worrying",
-     "worrisome"
-    ],
-    "examples": [
-     "I'm worried about my dad's health.",
-     "She looked worried when she heard the news."
-    ],
-    "history": "worry 源自古英语 wyrgan（勒死、掐住），本义是动物咬住喉咙不放；词义从『掐住』演变为『揪心地想』，worried 就是心里被问题死死咬住的状态。",
-    "mnemonic": "worry 最早是『咬住喉咙』：担心的感觉就是问题咬着你不放——画面越具体，词记得越牢。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Worried' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "最口语、最日常的担心词，语气亲切具体，多为具体的人和事担心。"
+    {
+      "id": "09",
+      "word": "on edge",
+      "chinese": "紧张不安的",
+      "ipa": "/ɑˈnɛdʒ/",
+      "image": "vocab/describing-anxiety/09.webp",
+      "analysis": {
+        "translation": "紧张不安；烦躁易怒；神经紧绷",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — on edge is a very common everyday American phrase for being tense, jumpy and easily irritated while waiting for something stressful.",
+          "evidence": [
+            "I've been on edge all week and everyone's a little on edge are natural American sentences.",
+            "It combines nervousness with irritability, which nervous alone does not.",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "on edge",
+            "chinese": "紧张不安；神经紧绷",
+            "ipa": "/ɑn ˈɛdʒ/",
+            "originalMeaning": "Nervous, tense and easily startled or irritated, usually because you are waiting for something stressful or feel unsafe.",
+            "synonyms": [
+              "tense",
+              "jumpy",
+              "edgy",
+              "keyed up"
+            ],
+            "antonyms": [
+              "relaxed",
+              "at ease",
+              "calm"
+            ],
+            "examples": [
+              "I've been on edge since the layoffs were announced.",
+              "The strange noises in the house kept us on edge all night."
+            ],
+            "historicalEvolution": "From edge, Old English ecg 'sharp side of a blade'. The image of nerves sharpened or balanced on a blade, and of teeth set on edge, gave the 19th-century sense of being tense and irritable."
+          },
+          {
+            "term": "set someone's teeth on edge",
+            "chinese": "让人很不舒服；令人心烦",
+            "ipa": "/ˌsɛt ˈsʌmˌwʌnz ˈtiθ ɑn ˈɛdʒ/",
+            "originalMeaning": "To irritate someone intensely or make them feel uncomfortable, as a grating sound does.",
+            "synonyms": [
+              "grate on someone",
+              "get on someone's nerves",
+              "make someone cringe"
+            ],
+            "antonyms": [
+              "soothe"
+            ],
+            "examples": [
+              "The sound of chalk squeaking on a board sets my teeth on edge.",
+              "His fake laugh really sets my teeth on edge."
+            ],
+            "historicalEvolution": "From the King James Bible, where eating sour grapes sets the children's teeth on edge, describing the raw, tingling feeling in the teeth. It later came to mean any grating irritation."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɑn ˈɛdʒ/",
+          "fastIpa": "/ɑˈnɛdʒ/",
+          "carefulSpeakerGuide": "on EDGE: two words, stress on edge. The vowel of on is the ah of 'lot' (some Americans say aw). Edge has the short e of 'bed' and ends in a voiced j sound.",
+          "fastSpeechFeatures": [
+            "The n links into edge, so it sounds like ah-NEDGE.",
+            "The final dg is voiced, not ch."
+          ],
+          "intonationAndChunking": "In I've been on EDGE all WEEK, edge and week carry stress, with the main fall on week.",
+          "keyDifference": "Link the words and end with a voiced j sound; do not say on-etch."
+        },
+        "grammar": {
+          "structure": "Prepositional phrase used as a predicative adjective",
+          "points": [
+            {
+              "label": "Prepositional phrase",
+              "excerpt": "on edge",
+              "explanation": "Used after be, feel, seem or with keep and put: keep someone on edge, put someone on edge. It has no article; on the edge means at the border of something. Compare edgy, which can mean nervous or, about art and style, daring."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman alone in a dark living room at night, sitting upright on the sofa, gripping a cushion and turning sharply toward a sound from the hallway; medium shot, light from a single lamp. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ɑˈnɛdʒ/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用；海报给的读法偏英式，本卡按美式儿化读法 /ˈwɝid/ 收录。",
-     "evidence": [
-      "美国日常高频句 I'm worried about you",
-      "美式发音中 orr 读儿化元音 /ɝ/"
-     ]
+    {
+      "id": "10",
+      "word": "agitated",
+      "chinese": "焦躁不安的",
+      "ipa": "/ˈædʒəˌteɪɾɪd/",
+      "image": "vocab/describing-anxiety/10.webp",
+      "analysis": {
+        "translation": "焦躁不安的；激动的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — agitated is standard American English for visibly upset and restless behavior, common in news, medical and police language as well as speech.",
+          "evidence": [
+            "The patient became agitated and the man appeared agitated are common in American medical and police reports.",
+            "In conversation it describes someone pacing, talking fast or snapping at people.",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "agitated",
+            "chinese": "焦躁不安的；激动的",
+            "ipa": "/ˈædʒɪˌteɪtɪd/",
+            "originalMeaning": "Visibly anxious, upset or angry, so that you cannot stay calm and may pace, fidget or speak sharply.",
+            "synonyms": [
+              "worked up",
+              "flustered",
+              "distraught",
+              "riled up"
+            ],
+            "antonyms": [
+              "calm",
+              "composed",
+              "tranquil"
+            ],
+            "examples": [
+              "He got agitated when the airline said his bag was lost.",
+              "My grandfather becomes agitated in the evenings, so we keep the house quiet."
+            ],
+            "historicalEvolution": "From Latin agitare 'to set in motion, drive', a frequentative of agere 'to do, drive'. Agitate meant to shake physically in the 1500s, then to disturb the mind; agitated for an upset person followed."
+          },
+          {
+            "term": "become agitated",
+            "chinese": "变得焦躁；情绪激动起来",
+            "ipa": "/bɪˌkʌm ˈædʒɪˌteɪtɪd/",
+            "originalMeaning": "To start acting visibly upset or restless; a typical phrase in medical, police and news reports.",
+            "synonyms": [
+              "get worked up",
+              "get upset",
+              "lose one's composure"
+            ],
+            "antonyms": [
+              "calm down",
+              "settle down"
+            ],
+            "examples": [
+              "The suspect became agitated and refused to answer questions.",
+              "Some dogs become agitated during thunderstorms."
+            ],
+            "historicalEvolution": "A standard formal frame with become, while get agitated is more conversational."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈæ.dʒɪ.ˌteɪ.tɪd/",
+          "fastIpa": "/ˈædʒəˌteɪɾɪd/",
+          "carefulSpeakerGuide": "AJ-i-tay-tid: four syllables, main stress on the first, secondary on the third. The g is soft, like j. The -ted ending has a short i.",
+          "fastSpeechFeatures": [
+            "The second t is flapped: AJ-uh-tay-did.",
+            "The second syllable reduces to a schwa."
+          ],
+          "intonationAndChunking": "In he got REAL-ly AG-i-tat-ed, the main fall lands on AG.",
+          "keyDifference": "Stress the first syllable and use a soft g: AJ-, not ag-GI-."
+        },
+        "grammar": {
+          "structure": "Participial adjective (from the verb agitate)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "agitated",
+              "explanation": "A past participle used as an adjective with get, become, seem and appear. Compare agitated (the person) with agitating (rare for causes). Word family: agitate (verb, also to campaign: agitate for reform), agitation, agitator."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man at an airport service desk gesturing sharply and leaning forward while a calm agent explains something; medium shot, bright terminal lighting, travelers blurred behind. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈædʒəˌteɪɾɪd/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈwɝ id",
-     "fastIpa": "ˈwɝid",
-     "notes": "重音在第一音节；美式读法带明显的 r 儿化音 /ɝ/，不要读成英式的长音 /ɜː/。"
+    {
+      "id": "11",
+      "word": "panicky",
+      "chinese": "恐慌的",
+      "ipa": "/ˈpænɪki/",
+      "image": "vocab/describing-anxiety/11.webp",
+      "analysis": {
+        "translation": "惊慌的；恐慌的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — panicky is natural, informal American English for feeling or acting as if panic is starting, though many Americans just say I started to panic.",
+          "evidence": [
+            "I got a little panicky and a panicky feeling are common in American conversation.",
+            "Panic attack, panic mode and don't panic are the most frequent related phrases.",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "panicky",
+            "chinese": "惊慌的；恐慌的",
+            "ipa": "/ˈpænɪki/",
+            "originalMeaning": "Feeling or showing sudden, overwhelming fear that makes you act hurriedly or irrationally. Informal.",
+            "synonyms": [
+              "frantic",
+              "alarmed",
+              "frightened",
+              "hysterical"
+            ],
+            "antonyms": [
+              "calm",
+              "composed",
+              "level-headed"
+            ],
+            "examples": [
+              "I got panicky when I couldn't find my passport at the gate.",
+              "Her voice sounded panicky on the phone."
+            ],
+            "historicalEvolution": "From panic plus -y, recorded in the 1860s. Panic comes from Greek panikos 'of Pan', the god whose sudden shouts were believed to cause groundless terror."
+          },
+          {
+            "term": "panic attack",
+            "chinese": "惊恐发作",
+            "ipa": "/ˈpænɪk əˌtæk/",
+            "originalMeaning": "A sudden episode of intense fear with physical symptoms such as a racing heart, shaking and trouble breathing. A medical term in common everyday use.",
+            "synonyms": [
+              "anxiety attack"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She had a panic attack on the subway and had to get off.",
+              "Breathing slowly can help you get through a panic attack."
+            ],
+            "historicalEvolution": "A 20th-century term from psychiatry, now very common in everyday American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpæ.nɪ.ki/",
+          "fastIpa": "/ˈpænɪki/",
+          "carefulSpeakerGuide": "PAN-i-kee: three syllables, stress on the first. The first vowel is the a of 'cat'. The middle syllable is a short i, and the k must be clear.",
+          "fastSpeechFeatures": [
+            "The middle syllable is very short: PAN-ih-kee.",
+            "In panic attack, the stress is on PAN, and the k links into a-."
+          ],
+          "intonationAndChunking": "In I got a LIT-tle PAN-ick-y, the main fall lands on PAN.",
+          "keyDifference": "Use the vowel of 'cat', not of 'pen' or 'pun'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable), informal",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "panicky",
+              "explanation": "Comparatives: more panicky, most panicky. Note the spelling: panic adds k before -y, -ed and -ing (panicky, panicked, panicking). Word family: panic (noun and verb), panic-stricken."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a traveler at a busy airport gate frantically digging through an open backpack, papers spilling out, face tight with alarm; medium shot, bright terminal light, other passengers boarding in the background. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈpænɪki/"
+      }
     },
-    "usageNotes": "worried about someone/something 是固定搭配；worrying 是『令人担心的』，别把 I'm worried（我担心）和 I'm worrying 混用，前者最自然。"
-   }
-  },
-  {
-   "id": "05",
-   "word": "nervous",
-   "chinese": "紧张的",
-   "ipa": "ˈnɝvəs",
-   "image": "vocab/describing-anxiety/05.webp",
-   "analysis": {
-    "sense": "Feeling worried and slightly frightened about something you have to do; tense and easily alarmed.",
-    "definition": "Anxious and tense, especially before or during something important like a test, a speech, or a first meeting.",
-    "forms": [
-     "nervously"
-    ],
-    "wordFamily": [
-     {
-      "word": "nerve",
-      "pos": "noun",
-      "chinese": "神经；勇气"
-     },
-     {
-      "word": "nervousness",
-      "pos": "noun",
-      "chinese": "紧张；神经质"
-     }
-    ],
-    "synonyms": [
-     "anxious",
-     "tense",
-     "jittery"
-    ],
-    "antonyms": [
-     "calm",
-     "confident",
-     "relaxed"
-    ],
-    "confusables": [
-     "nervous system (medical term)"
-    ],
-    "examples": [
-     "I always get nervous before a big presentation.",
-     "He gave a nervous laugh and looked away."
-    ],
-    "history": "源自拉丁语 nervus（肌腱、神经），nervous 本义与神经有关；18 世纪起从『神经的』引申为『神经过敏、容易紧张』，现代义就是上场前的那种发紧感。",
-    "mnemonic": "nervous 的根是 nerve（神经）：一紧张，神经先绷起来——从身体的神经记到心情的紧张。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Nervous' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语高频词，尤其指临场前的紧张；医学语境里 nervous system 是『神经系统』，靠语境区分。"
+    {
+      "id": "12",
+      "word": "stressed",
+      "chinese": "有压力的",
+      "ipa": "/stʃɹɛst/",
+      "image": "vocab/describing-anxiety/12.webp",
+      "analysis": {
+        "translation": "有压力的；压力大的；紧张的",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — stressed, and especially stressed out, is everyday American English for being under mental pressure from work, school or life.",
+          "evidence": [
+            "I'm so stressed and I'm stressed out about finals are among the most common American complaints.",
+            "Stressed out is an American phrase from the 1980s that is now used everywhere.",
+            "Natural in speech, texting and casual writing."
+          ]
+        },
+        "terms": [
+          {
+            "term": "stressed",
+            "chinese": "有压力的；紧张的",
+            "ipa": "/strɛst/",
+            "originalMeaning": "Feeling worried and tense because of too many demands or problems, so that you cannot relax.",
+            "synonyms": [
+              "stressed out",
+              "under pressure",
+              "frazzled",
+              "overwrought"
+            ],
+            "antonyms": [
+              "relaxed",
+              "laid-back",
+              "chill"
+            ],
+            "examples": [
+              "I've been really stressed since I started the new job.",
+              "Don't ask Mom about the trip right now; she's stressed about the move."
+            ],
+            "historicalEvolution": "From stress, from Old French estrece 'narrowness, oppression', from Latin strictus 'tight'. The physics sense of force on a material dates from the 1600s, and the psychological sense spread from the work of the endocrinologist Hans Selye in the mid-20th century."
+          },
+          {
+            "term": "stressed out",
+            "chinese": "压力山大；累垮了",
+            "ipa": "/ˌstrɛst ˈaʊt/",
+            "originalMeaning": "Very stressed, to the point of feeling exhausted or overwhelmed. Informal and very common.",
+            "synonyms": [
+              "frazzled",
+              "burned out",
+              "overwhelmed"
+            ],
+            "antonyms": [
+              "relaxed",
+              "chilled out"
+            ],
+            "examples": [
+              "Everyone in the office is stressed out before the deadline.",
+              "She was so stressed out that she forgot to eat lunch."
+            ],
+            "historicalEvolution": "American slang from the early 1980s that quickly became mainstream informal English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/strɛst/",
+          "fastIpa": "/stʃɹɛst/",
+          "carefulSpeakerGuide": "STREST: one syllable. Start with the cluster str with no vowels between the consonants. The -ed ending is a voiceless t, not a separate syllable.",
+          "fastSpeechFeatures": [
+            "The t in str often sounds close to ch: SCHREST.",
+            "In stressed out, the final t links into out and is flapped: STRES-dout."
+          ],
+          "intonationAndChunking": "In I'm so STRESSED OUT, out carries the main fall, with stressed also strong.",
+          "keyDifference": "Keep it one syllable: STREST, not STRES-sed or se-TRES-tuh."
+        },
+        "grammar": {
+          "structure": "Participial adjective (from the verb stress)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "stressed",
+              "explanation": "Patterns: stressed about something, stressed out, get stressed. Compare stressed (the person) with stressful (the situation): a stressful job makes me stressed. The -ed is pronounced t. Stressed can also mean emphasized, as in a stressed syllable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman at a cluttered desk late at night with her head in her hands, surrounded by sticky notes, open textbooks and a laptop; medium shot, warm desk lamp light against a dark room. No illustration, no readable text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/stʃɹɛst/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报标音为英式无 r 读法，本卡按美式儿化 /ˈnɝvəs/ 收录。",
-     "evidence": [
-      "美国日常高频说法 get nervous before a test",
-      "美式发音中 er 读儿化音 /ɝ/"
-     ]
+    {
+      "id": "13",
+      "word": "overwhelmed",
+      "chinese": "不堪重负的",
+      "ipa": "/ˌoʊvɚˈwɛɫmd/",
+      "image": "vocab/describing-anxiety/13.webp",
+      "analysis": {
+        "translation": "不堪重负的；招架不住的",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — overwhelmed is very common in everyday American speech, especially in work, parenting and mental-health contexts, for having more than you can handle.",
+          "evidence": [
+            "I feel so overwhelmed and I'm overwhelmed with work are everyday American sentences.",
+            "It is also used for strong positive emotion: overwhelmed with gratitude.",
+            "Very frequent in American therapy and self-help language."
+          ]
+        },
+        "terms": [
+          {
+            "term": "overwhelmed",
+            "chinese": "不堪重负的；招架不住的",
+            "ipa": "/ˌoʊvɚˈwɛlmd/",
+            "originalMeaning": "Feeling unable to cope because there are too many tasks, problems or emotions at once; also, deeply affected by a strong emotion.",
+            "synonyms": [
+              "swamped",
+              "snowed under",
+              "stressed out",
+              "overloaded"
+            ],
+            "antonyms": [
+              "in control",
+              "on top of things",
+              "calm"
+            ],
+            "examples": [
+              "New parents often feel overwhelmed in the first few weeks.",
+              "I'm overwhelmed with emails after a week off."
+            ],
+            "historicalEvolution": "From overwhelm, around 1300, from over plus whelm 'to turn upside down, cover over', as a wave covers a boat. The emotional sense of being overpowered appears by the 1500s."
+          },
+          {
+            "term": "overwhelmed with",
+            "chinese": "被……压得喘不过气；充满……",
+            "ipa": "/ˌoʊvɚˈwɛlmd wɪð/",
+            "originalMeaning": "Having too much of something, such as work or requests, or filled with a strong emotion. By is also used, especially for a cause or agent.",
+            "synonyms": [
+              "swamped with",
+              "buried in",
+              "flooded with"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The clinic was overwhelmed with patients during flu season.",
+              "She was overwhelmed with emotion at her daughter's wedding."
+            ],
+            "historicalEvolution": "With and by both follow overwhelmed in modern English; with is more common for amounts and emotions, by for forces and agents."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌoʊ.vɚ.ˈwɛlmd/",
+          "fastIpa": "/ˌoʊvɚˈwɛɫmd/",
+          "carefulSpeakerGuide": "oh-ver-WELMD: three syllables, main stress on the third, secondary on the first. The -ed adds only a d sound after lm, not a new syllable. Most Americans start whelm with w, not hw.",
+          "fastSpeechFeatures": [
+            "The l before m is dark.",
+            "The final lmd cluster is pronounced together with no added vowel."
+          ],
+          "intonationAndChunking": "In I feel SO o-ver-WHELMED, the main fall lands on WHELMED.",
+          "keyDifference": "End with lmd in one syllable; do not add a vowel to make over-WHEL-med."
+        },
+        "grammar": {
+          "structure": "Participial adjective (from the verb overwhelm)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "overwhelmed",
+              "explanation": "Used with feel, be and get: feel overwhelmed, be overwhelmed with or by something. Compare overwhelmed (the person) with overwhelming (the cause): an overwhelming workload. Word family: overwhelm (verb), overwhelmingly (very strongly: overwhelmingly positive)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a tired father in a messy kitchen holding a crying baby on one arm while a pot boils over and a toddler tugs at his leg; medium-wide shot, warm evening light, chaotic but realistic. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˌoʊvɚˈwɛɫmd/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈnɝ vəs",
-     "fastIpa": "ˈnɝvəs",
-     "notes": "重音在第一音节；美式读法第一个音节是儿化音 /nɝ/，别读成英式的 /nɜː/ 长音。"
+    {
+      "id": "14",
+      "word": "fidgety",
+      "chinese": "坐立不安的",
+      "ipa": "/ˈfɪdʒəɾi/",
+      "image": "vocab/describing-anxiety/14.webp",
+      "analysis": {
+        "translation": "坐立不安的；小动作不停的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — fidgety is natural American English for constantly making small restless movements, though many Americans also say antsy for the restless feeling.",
+          "evidence": [
+            "Fidgety kids and I get fidgety in long meetings are common American phrases.",
+            "Antsy is the more distinctly American informal word for restless impatience.",
+            "The verb fidget and the noun fidget toy are common in American schools and parenting talk."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fidgety",
+            "chinese": "坐立不安的；小动作不停的",
+            "ipa": "/ˈfɪdʒɪti/",
+            "originalMeaning": "Unable to keep still, constantly making small movements with the hands, feet or body, because of nervousness, boredom or impatience. Informal.",
+            "synonyms": [
+              "restless",
+              "antsy",
+              "jittery",
+              "twitchy"
+            ],
+            "antonyms": [
+              "still",
+              "calm",
+              "composed"
+            ],
+            "examples": [
+              "The kids got fidgety halfway through the wedding ceremony.",
+              "He's always fidgety before a big presentation, clicking his pen nonstop."
+            ],
+            "historicalEvolution": "From fidget plus -y, recorded in the 1700s. Fidget comes from the 1670s, from an obsolete verb fidge 'to move restlessly', possibly of Scandinavian origin."
+          },
+          {
+            "term": "fidget with",
+            "chinese": "摆弄；不停地拨弄",
+            "ipa": "/ˈfɪdʒɪt wɪð/",
+            "originalMeaning": "To keep touching or moving something with your fingers because you are nervous or bored.",
+            "synonyms": [
+              "play with",
+              "fiddle with",
+              "toy with"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She fidgeted with her ring while she waited for the results.",
+              "Stop fidgeting with your phone and listen."
+            ],
+            "historicalEvolution": "With marks the object handled, as in the parallel phrase fiddle with; the pattern is standard in modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfɪ.dʒɪ.ti/",
+          "fastIpa": "/ˈfɪdʒəɾi/",
+          "carefulSpeakerGuide": "FIJ-i-tee: three syllables, stress on the first. The dg is a j sound. Both i vowels are short.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: FIJ-uh-dee.",
+            "The middle vowel reduces to a schwa."
+          ],
+          "intonationAndChunking": "In the kids got FID-get-y, the main fall lands on FID.",
+          "keyDifference": "Keep the first vowel short: FIJ-, not FEEJ-."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable), informal",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "fidgety",
+              "explanation": "Comparatives: more fidgety, most fidgety. Word family: fidget (verb: fidget, fidgeted, fidgeting; also a countable noun for a restless person or a fidget toy), fidgetiness. The t is not doubled: fidgeted, not fidgetted."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young boy in a church pew during a ceremony, twisting in his seat, swinging his legs and tugging at his tie while his mother gently holds his arm; medium shot, soft stained-glass light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈfɪdʒəɾi/"
+      }
     },
-    "usageNotes": "get nervous / feel nervous 是最自然的说法；nervous about 是为具体事紧张，nervous of 在美式里少用，别套英式搭配。"
-   }
-  },
-  {
-   "id": "06",
-   "word": "apprehensive",
-   "chinese": "忧虑的",
-   "ipa": "ˌæprɪˈhɛnsɪv",
-   "image": "vocab/describing-anxiety/06.webp",
-   "analysis": {
-    "sense": "Slightly afraid or worried that something unpleasant will happen; uneasy about the future.",
-    "definition": "Worried or fearful that something bad might happen, especially about a future event you cannot control.",
-    "forms": [
-     "apprehensively"
-    ],
-    "wordFamily": [
-     {
-      "word": "apprehension",
-      "pos": "noun",
-      "chinese": "忧虑；担忧"
-     },
-     {
-      "word": "apprehend",
-      "pos": "verb",
-      "chinese": "理解；逮捕"
-     }
-    ],
-    "synonyms": [
-     "anxious",
-     "uneasy",
-     "worried"
-    ],
-    "antonyms": [
-     "confident",
-     "calm",
-     "optimistic"
-    ],
-    "confusables": [
-     "comprehensive",
-     "apprehend"
-    ],
-    "examples": [
-     "She felt apprehensive about starting her new job.",
-     "I'm a little apprehensive about the surgery, to be honest."
-    ],
-    "history": "源自拉丁语 apprehendere（抓住、理解），先有『抓住、领会』义，再引申出『预感到坏事而忧虑』；apprehension 一词同时保留了『忧虑』和『逮捕』两个看似无关的义项。",
-    "mnemonic": "apprehend 是『抓住』：apprehensive 就是心里先『抓住』了一个坏预感，放不下，于是忧虑。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Apprehensive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "语气比 anxious 正式、克制一档，书面和较正式的口语里常见，日常闲聊用 worried 更随意。"
+    {
+      "id": "15",
+      "word": "uneasy",
+      "chinese": "不安的",
+      "ipa": "/ʌˈnizi/",
+      "image": "vocab/describing-anxiety/15.webp",
+      "analysis": {
+        "translation": "不安的；不自在的；心神不宁的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — uneasy is natural American English for a quiet, nagging worry or discomfort, especially in the phrase an uneasy feeling.",
+          "evidence": [
+            "I had an uneasy feeling about him and uneasy about the plan are common in American speech and writing.",
+            "It is milder and vaguer than anxious or scared.",
+            "News writing also uses an uneasy truce and an uneasy alliance."
+          ]
+        },
+        "terms": [
+          {
+            "term": "uneasy",
+            "chinese": "不安的；心神不宁的",
+            "ipa": "/ʌnˈizi/",
+            "originalMeaning": "Slightly worried or uncomfortable, often because you sense something is wrong without knowing exactly what; also describes a tense, fragile situation.",
+            "synonyms": [
+              "uncomfortable",
+              "apprehensive",
+              "unsettled",
+              "ill at ease"
+            ],
+            "antonyms": [
+              "comfortable",
+              "at ease",
+              "relaxed"
+            ],
+            "examples": [
+              "I felt uneasy leaving my laptop with a stranger.",
+              "The two countries signed an uneasy truce."
+            ],
+            "historicalEvolution": "From un- plus easy, recorded around 1300 for physical discomfort. The sense of mental unease, anxious and troubled, became common by the 1600s."
+          },
+          {
+            "term": "an uneasy feeling",
+            "chinese": "一种不安的感觉；不祥的预感",
+            "ipa": "/ən ʌnˌizi ˈfilɪŋ/",
+            "originalMeaning": "A vague sense that something is wrong or that something bad may happen.",
+            "synonyms": [
+              "a bad feeling",
+              "a gut feeling",
+              "a sense of foreboding"
+            ],
+            "antonyms": [
+              "a good feeling"
+            ],
+            "examples": [
+              "I had an uneasy feeling as soon as we walked into the empty house.",
+              "She got an uneasy feeling when her son didn't answer his phone."
+            ],
+            "historicalEvolution": "A long-established English combination, common in fiction and conversation."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ʌn.ˈi.zi/",
+          "fastIpa": "/ʌˈnizi/",
+          "carefulSpeakerGuide": "un-EE-zee: three syllables, stress on the second. The middle consonant is a voiced z. The un- keeps its own vowel.",
+          "fastSpeechFeatures": [
+            "The n links into the stressed syllable: uh-NEE-zee.",
+            "The z stays voiced between vowels."
+          ],
+          "intonationAndChunking": "In an un-EAS-y FEEL-ing, the main fall lands on FEEL.",
+          "keyDifference": "Stress the second syllable and voice the z: un-EE-zee, not UN-ee-see."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "uneasy",
+              "explanation": "Forms: uneasier, uneasiest, or more uneasy. Patterns: feel uneasy, uneasy about something, uneasy with someone. Word family: unease (uncountable noun), uneasily, uneasiness. It is not the opposite of easy meaning simple; for that use difficult."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman pausing in the open front door of a dark, silent house, hand still on the doorknob, peering inside with a hesitant expression; medium shot from the porch, dusk light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ʌˈnizi/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，是两地共有的较正式忧虑词。",
-     "evidence": [
-      "美国职场与新闻写作常用词，如 apprehensive about the economy",
-      "词典标注为通用词，无英式专有标记"
-     ]
+    {
+      "id": "16",
+      "word": "tense",
+      "chinese": "紧张的",
+      "ipa": "/tɛnts/",
+      "image": "vocab/describing-anxiety/16.webp",
+      "analysis": {
+        "translation": "紧张的；紧绷的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — tense is standard American English for nervous people, tight muscles and strained atmospheres.",
+          "evidence": [
+            "A tense moment, a tense meeting and you seem tense are common in American speech.",
+            "Tense up is a common American phrasal verb for muscles or people tightening with stress.",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "tense",
+            "chinese": "紧张的；紧绷的",
+            "ipa": "/tɛns/",
+            "originalMeaning": "Nervous and unable to relax, with tight muscles or strained thoughts; of a situation or atmosphere, full of strain and possible conflict. Literally, stretched tight.",
+            "synonyms": [
+              "strained",
+              "uptight",
+              "on edge",
+              "stressed"
+            ],
+            "antonyms": [
+              "relaxed",
+              "calm",
+              "loose"
+            ],
+            "examples": [
+              "You seem tense; is everything okay at work?",
+              "The last five minutes of the game were incredibly tense."
+            ],
+            "historicalEvolution": "From Latin tensus 'stretched', past participle of tendere 'to stretch', in English from the 1660s. The sense 'nervous, strained' appears in the 1800s. It is unrelated to the grammar word tense, which comes from Latin tempus 'time'."
+          },
+          {
+            "term": "tense up",
+            "chinese": "绷紧；紧张起来",
+            "ipa": "/ˌtɛns ˈʌp/",
+            "originalMeaning": "Of a person or muscles, to become tight and stiff, especially from fear or stress.",
+            "synonyms": [
+              "stiffen",
+              "clench",
+              "freeze up"
+            ],
+            "antonyms": [
+              "relax",
+              "loosen up"
+            ],
+            "examples": [
+              "I always tense up when the dentist starts drilling.",
+              "Try not to tense up your shoulders when you type."
+            ],
+            "historicalEvolution": "A 20th-century phrasal verb formed from tense used as a verb, with up adding completeness."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/tɛns/",
+          "fastIpa": "/tɛnts/",
+          "carefulSpeakerGuide": "TENSS: one syllable. Aspirated t, short e as in 'bed', then n and a voiceless s.",
+          "fastSpeechFeatures": [
+            "Many Americans insert a light t between n and s, so tense sounds like tents.",
+            "In tense up, the s links into up: TEN-sup."
+          ],
+          "intonationAndChunking": "In you SEEM TENSE, the main fall is on TENSE; in tense UP, the stress moves to up.",
+          "keyDifference": "End with a voiceless s, not z, and add no final vowel."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable); also a regular verb",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "tense",
+              "explanation": "Forms: tenser, tensest, or more tense. Used for people, muscles, situations and atmospheres. Word family: tension (noun), tensely. As a verb (tense, tensed, tensing), often with up. Do not confuse with the noun tense in grammar."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a conference room where two executives sit across the table glaring at each other while colleagues avoid eye contact, shoulders stiff; medium-wide shot, cool overcast light from tall windows. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/tɛnts/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˌæ prɪ ˈhɛn sɪv",
-     "fastIpa": "ˌæprɪˈhɛnsɪv",
-     "notes": "重音在第三音节 -hen-；开头 ap- 轻读，整体四音节别拖沓。"
+    {
+      "id": "17",
+      "word": "fretful",
+      "chinese": "烦躁的",
+      "ipa": "/ˈfɹɛʔfəɫ/",
+      "image": "vocab/describing-anxiety/17.webp",
+      "analysis": {
+        "translation": "烦躁不安的；焦躁的；闹脾气的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — fretful is correct American English, but it is literary or old-fashioned; in speech Americans say fussy for a baby and worried or anxious for an adult, while the verb fret is still common.",
+          "evidence": [
+            "A fretful baby and a fretful night appear in American writing more than in speech.",
+            "Fussy, cranky and antsy are the everyday American words for restless irritability.",
+            "The verb fret, as in don't fret and fret about money, is common in American conversation and news."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fretful",
+            "chinese": "烦躁不安的；焦躁的",
+            "ipa": "/ˈfrɛtfəl/",
+            "originalMeaning": "Anxious and irritable at the same time, worrying or complaining restlessly and hard to comfort. Literary; most often used of babies, children or a restless night.",
+            "synonyms": [
+              "fussy",
+              "irritable",
+              "restless",
+              "anxious"
+            ],
+            "antonyms": [
+              "calm",
+              "content",
+              "placid"
+            ],
+            "examples": [
+              "The baby was fretful all night because of a new tooth.",
+              "He spent a fretful week waiting to hear about the job."
+            ],
+            "historicalEvolution": "From fret plus -ful, recorded in the 1590s; Shakespeare wrote of the 'fretful porpentine'. Fret comes from Old English fretan 'to devour, gnaw', and moved from gnawing away to the mental sense of worry eating at someone."
+          },
+          {
+            "term": "fret about",
+            "chinese": "为……发愁；为……操心",
+            "ipa": "/ˈfrɛt əˌbaʊt/",
+            "originalMeaning": "To worry continually and restlessly about something, often more than necessary.",
+            "synonyms": [
+              "worry about",
+              "stew over",
+              "agonize over"
+            ],
+            "antonyms": [
+              "shrug off"
+            ],
+            "examples": [
+              "Stop fretting about the party; everything is ready.",
+              "Parents often fret about how much time their kids spend online."
+            ],
+            "historicalEvolution": "The verb fret in the 'worry' sense dates from the 1500s; about and over are its usual prepositions today."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfrɛt.fəl/",
+          "fastIpa": "/ˈfɹɛʔfəɫ/",
+          "carefulSpeakerGuide": "FRET-ful: two syllables, stress on the first. Start with fr, no vowel between. The -ful is weak: a schwa and a dark l.",
+          "fastSpeechFeatures": [
+            "The t before f is usually a glottal stop or unreleased: FREH'-ful.",
+            "The final l is dark."
+          ],
+          "intonationAndChunking": "In a FRET-ful BA-by, the main fall lands on BA.",
+          "keyDifference": "Keep -ful weak (fuhl), not a full 'full'."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable), literary",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "fretful",
+              "explanation": "Formed from the verb fret plus -ful. Comparatives: more fretful, most fretful. Word family: fret (verb: fretted, fretting), fretfully, fretfulness. Note the doubled t in fretted and fretting but not in fretful."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a tired mother pacing a dim nursery at night, gently bouncing a fussing, red-faced baby on her shoulder; medium shot, soft glow from a night-light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈfɹɛʔfəɫ/"
+      }
     },
-    "usageNotes": "apprehensive about 是固定搭配；注意 apprehension 还有『逮捕』义，新闻里 police apprehension 与本词无关，别混淆。"
-   }
-  },
-  {
-   "id": "07",
-   "word": "restless",
-   "chinese": "坐立不安的",
-   "ipa": "ˈrɛstləs",
-   "image": "vocab/describing-anxiety/07.webp",
-   "analysis": {
-    "sense": "Unable to stay still or relax because you are worried, bored, or full of unspent energy.",
-    "definition": "Moving around or unable to settle because of anxiety, impatience, or discomfort; also used for a night of poor sleep.",
-    "forms": [
-     "restlessly"
-    ],
-    "wordFamily": [
-     {
-      "word": "restlessness",
-      "pos": "noun",
-      "chinese": "坐立不安"
-     },
-     {
-      "word": "rest",
-      "pos": "noun",
-      "chinese": "休息"
-     }
-    ],
-    "synonyms": [
-     "fidgety",
-     "uneasy",
-     "agitated"
-    ],
-    "antonyms": [
-     "calm",
-     "relaxed",
-     "settled"
-    ],
-    "confusables": [
-     "restful",
-     "rested"
-    ],
-    "examples": [
-     "He felt restless the night before the flight.",
-     "The kids got restless during the long drive."
-    ],
-    "history": "由 rest（休息）加否定后缀 -less 构成，字面『没有休息的』；16 世纪起固定指『静不下来』，身体的动与心里的不安在词里合而为一。",
-    "mnemonic": "restless = rest（休息）+ less（没有）：坐立不安就是『怎么也休息不下来』的状态，构词本身就是释义。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Restless' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语常用，既形容人坐不住，也形容睡眠不好（a restless night），适用面很广。"
+    {
+      "id": "18",
+      "word": "distressed",
+      "chinese": "苦恼的",
+      "ipa": "/dɪˈstʃɹɛst/",
+      "image": "vocab/describing-anxiety/18.webp",
+      "analysis": {
+        "translation": "痛苦的；苦恼的；忧伤的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — distressed is natural American English for someone deeply upset or suffering, though it sounds formal or clinical; in conversation Americans say really upset or freaking out.",
+          "evidence": [
+            "Common in American news, medical and legal language: the caller sounded distressed.",
+            "In fashion and business it has separate meanings: distressed jeans, distressed assets.",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "distressed",
+            "chinese": "痛苦的；苦恼的",
+            "ipa": "/dɪˈstrɛst/",
+            "originalMeaning": "Very upset, anxious or in pain, often visibly so; stronger than worried. Somewhat formal.",
+            "synonyms": [
+              "upset",
+              "distraught",
+              "anguished",
+              "troubled"
+            ],
+            "antonyms": [
+              "calm",
+              "untroubled",
+              "content"
+            ],
+            "examples": [
+              "Neighbors called 911 after hearing a distressed woman screaming for help.",
+              "He was deeply distressed by the news of his friend's death."
+            ],
+            "historicalEvolution": "From distress, from Old French destrece 'narrowness, difficulty', from Latin districtus, past participle of distringere 'to draw apart, hinder'. The adjective distressed has meant 'afflicted, troubled' since the 1500s."
+          },
+          {
+            "term": "in distress",
+            "chinese": "处于困境；遇险；痛苦中",
+            "ipa": "/ɪn dɪˈstrɛs/",
+            "originalMeaning": "Suffering, or in danger and needing help, such as a person, animal, ship or aircraft.",
+            "synonyms": [
+              "in trouble",
+              "in danger",
+              "suffering"
+            ],
+            "antonyms": [
+              "safe",
+              "out of danger"
+            ],
+            "examples": [
+              "The Coast Guard rescued a fishing boat in distress off the coast.",
+              "Call a vet if your dog seems to be in distress."
+            ],
+            "historicalEvolution": "An old English phrase, familiar from a damsel in distress in romance stories and from distress signals at sea."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dɪ.ˈstrɛst/",
+          "fastIpa": "/dɪˈstʃɹɛst/",
+          "carefulSpeakerGuide": "di-STREST: two syllables, stress on the second. The first syllable is a short di. The -ed is a voiceless t, not a new syllable.",
+          "fastSpeechFeatures": [
+            "The t in str sounds close to ch: di-SCHREST.",
+            "The final st may be simplified before a consonant."
+          ],
+          "intonationAndChunking": "In she was VER-y dis-TRESSED, the main fall lands on TRESSED.",
+          "keyDifference": "Keep it two syllables: di-STREST, not dis-TRES-sed."
+        },
+        "grammar": {
+          "structure": "Participial adjective (from the verb distress)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "distressed",
+              "explanation": "Patterns: distressed by or about something, deeply distressed. Compare distressed (the person) with distressing (the cause): distressing news. Word family: distress (uncountable noun and verb). Other senses: distressed jeans (artificially worn), distressed property (in financial trouble)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an elderly woman sitting on a park bench crying into her hands while a young passerby kneels beside her offering a tissue; medium shot, soft afternoon light, autumn trees behind. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/dɪˈstʃɹɛst/"
+      }
     },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地共有的日常词。",
-     "evidence": [
-      "美国日常说法 a restless night",
-      "儿科与睡眠语境通用词 restless sleep"
-     ]
+    {
+      "id": "19",
+      "word": "tormented",
+      "chinese": "受折磨的",
+      "ipa": "/tɚˈmɛnɪd/",
+      "image": "vocab/describing-anxiety/19.webp",
+      "analysis": {
+        "translation": "饱受折磨的；痛苦不堪的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — tormented is natural American English for long, intense mental suffering, but it is dramatic and mostly written, used in fiction, reviews and serious journalism.",
+          "evidence": [
+            "A tormented soul and tormented by guilt are common in American writing and film reviews.",
+            "In conversation it sounds strong; Americans more often say it's eating me up or I can't stop thinking about it.",
+            "Used the same way in British English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "tormented",
+            "chinese": "饱受折磨的；痛苦不堪的",
+            "ipa": "/tɔrˈmɛntɪd/",
+            "originalMeaning": "Suffering severe mental or physical pain over a long time, as if tortured, often by guilt, fear or memories. Dramatic in tone.",
+            "synonyms": [
+              "anguished",
+              "haunted",
+              "tortured",
+              "agonized"
+            ],
+            "antonyms": [
+              "at peace",
+              "untroubled",
+              "serene"
+            ],
+            "examples": [
+              "The film is about a tormented veteran who can't adjust to life at home.",
+              "She was tormented by the thought that she could have saved him."
+            ],
+            "historicalEvolution": "From torment, from Latin tormentum 'twisted siege engine; instrument of torture', from torquere 'to twist'. The word reached English through Old French around 1300, first meaning torture and then severe suffering of any kind."
+          },
+          {
+            "term": "tormented by",
+            "chinese": "被……折磨",
+            "ipa": "/tɔrˈmɛntɪd baɪ/",
+            "originalMeaning": "Suffering because of a particular cause, such as guilt, doubts, memories or pain.",
+            "synonyms": [
+              "haunted by",
+              "plagued by",
+              "consumed by"
+            ],
+            "antonyms": [
+              "free of"
+            ],
+            "examples": [
+              "He was tormented by doubts about whether he'd made the right choice.",
+              "For years she was tormented by migraines."
+            ],
+            "historicalEvolution": "By introduces the cause, as with other passive participles; the pattern is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/tɔr.ˈmɛn.tɪd/",
+          "fastIpa": "/tɚˈmɛnɪd/",
+          "carefulSpeakerGuide": "tor-MEN-tid: three syllables, stress on the second. Note the adjective and verb stress the second syllable, while the noun TOR-ment stresses the first.",
+          "fastSpeechFeatures": [
+            "The t after n is often dropped: tor-MEN-id.",
+            "The first syllable can reduce to ter-."
+          ],
+          "intonationAndChunking": "In a tor-MENT-ed SOUL, the main fall lands on SOUL.",
+          "keyDifference": "Stress MEN, not TOR, in the adjective."
+        },
+        "grammar": {
+          "structure": "Participial adjective (from the verb torment)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "tormented",
+              "explanation": "Used before nouns (a tormented soul) or after be and seem, often with by plus a cause. The verb torment is stressed on the second syllable and the noun torment on the first. Word family: tormentor, tormenting."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a middle-aged man sitting alone at a kitchen table at night, staring at an old framed photograph, face drawn and eyes red; close-up, single overhead pendant light, dark surroundings. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/tɚˈmɛnɪd/"
+      }
     },
-    "pronunciation": {
-     "slowIpa": "ˈrɛst ləs",
-     "fastIpa": "ˈrɛstləs",
-     "notes": "重音在第一音节；-less 弱读成 /ləs/，别读成独立的重音节。"
+    {
+      "id": "20",
+      "word": "frazzled",
+      "chinese": "焦头烂额的",
+      "ipa": "/ˈfræzɫ̩d/",
+      "image": "vocab/describing-anxiety/20.webp",
+      "analysis": {
+        "translation": "疲惫不堪的；焦头烂额的",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — frazzled is a common informal American word for being worn out and nervy after rushing and dealing with too much.",
+          "evidence": [
+            "A frazzled mom, frazzled nerves and I'm totally frazzled are everyday American phrases.",
+            "Frazzle spread from American and British dialect use in the 19th century.",
+            "It describes both how you feel and how you look, such as messy hair."
+          ]
+        },
+        "terms": [
+          {
+            "term": "frazzled",
+            "chinese": "疲惫不堪的；焦头烂额的",
+            "ipa": "/ˈfræzəld/",
+            "originalMeaning": "Exhausted, stressed and nervy from too much rushing, pressure or chaos; often also looking messy and disheveled. Informal.",
+            "synonyms": [
+              "stressed out",
+              "worn out",
+              "harried",
+              "frayed"
+            ],
+            "antonyms": [
+              "calm",
+              "collected",
+              "refreshed"
+            ],
+            "examples": [
+              "By the end of the holiday rush, the store clerks looked completely frazzled.",
+              "I'm too frazzled to cook tonight; let's order pizza."
+            ],
+            "historicalEvolution": "From the verb frazzle, recorded in the 1820s in American and English dialect use, meaning to fray or unravel; it is probably from an East Anglian word fazle 'to unravel', influenced by fray. The image of frayed thread moved to frayed nerves."
+          },
+          {
+            "term": "worn to a frazzle",
+            "chinese": "累得筋疲力尽",
+            "ipa": "/ˌwɔrn tu ə ˈfræzəl/",
+            "originalMeaning": "Completely exhausted, physically or mentally, after a long period of effort or stress. Informal.",
+            "synonyms": [
+              "worn out",
+              "run ragged",
+              "burned out"
+            ],
+            "antonyms": [
+              "well rested",
+              "refreshed"
+            ],
+            "examples": [
+              "Three kids under five have me worn to a frazzle.",
+              "The nurses were worn to a frazzle after a double shift."
+            ],
+            "historicalEvolution": "Uses the noun frazzle, a frayed or worn-out state, recorded from the 19th century in American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfræ.zəld/",
+          "fastIpa": "/ˈfræzɫ̩d/",
+          "carefulSpeakerGuide": "FRAZ-uld: two syllables, stress on the first. The vowel is the a of 'cat'. The zz is a voiced z, and the ending is a syllabic l plus d.",
+          "fastSpeechFeatures": [
+            "The -zled ending becomes a syllabic dark l: FRAZ-ld.",
+            "The final d is often unreleased."
+          ],
+          "intonationAndChunking": "In I'm TOT-al-ly FRAZ-zled, the main fall lands on FRAZ.",
+          "keyDifference": "Voice the z and do not add a vowel at the end: FRAZ-ld, not FRA-si-led."
+        },
+        "grammar": {
+          "structure": "Participial adjective (from the verb frazzle)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "frazzled",
+              "explanation": "Used after be, feel, look and get, and before nouns: frazzled parents, frazzled nerves. Word family: frazzle (verb, and noun in worn to a frazzle)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman rushing out of her front door at dawn with messy hair, a coffee in one hand, a laptop bag sliding off her shoulder and a child's lunchbox in the other hand; medium shot, cool early light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈfræzɫ̩d/"
+      }
     },
-    "usageNotes": "restless 强调『停不下来』的身体状态；a restless night 是『辗转难眠的一夜』，是美国人说睡不好的地道说法。"
-   }
-  },
-  {
-   "id": "08",
-   "word": "jittery",
-   "chinese": "紧张不安的",
-   "ipa": "ˈdʒɪtəri",
-   "image": "vocab/describing-anxiety/08.webp",
-   "analysis": {
-    "sense": "Feeling nervous and shaky, as if your body cannot quite keep still; on edge with nervous energy.",
-    "definition": "Nervous, anxious, and shaky — the jumpy feeling you get before something big, or after too much coffee.",
-    "forms": [
-     "jitteriness"
-    ],
-    "wordFamily": [
-     {
-      "word": "jitters",
-      "pos": "noun",
-      "chinese": "紧张不安；心慌"
-     },
-     {
-      "word": "jitter",
-      "pos": "verb",
-      "chinese": "抖动；紧张"
-     }
-    ],
-    "synonyms": [
-     "nervous",
-     "on edge",
-     "shaky"
-    ],
-    "antonyms": [
-     "calm",
-     "steady",
-     "composed"
-    ],
-    "confusables": [
-     "jitterbug"
-    ],
-    "examples": [
-     "I get jittery before every job interview.",
-     "Too much coffee makes me feel jittery."
-    ],
-    "history": "20 世纪初出现在美国英语中，可能源自方言词 chitter（发抖）或拟声构词；先以名词 the jitters 指『紧张发抖』，再派生出形容词 jittery，是地道的美式口语词。",
-    "mnemonic": "jitter 是细碎的抖：jittery 就是紧张到微微发抖、心跳乱拍的状态——抖，就是这个词的画面。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Jittery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "美式口语色彩浓，语气随意生动；正式写作中应换用 nervous 或 anxious。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "紧张发抖义是地道的美式口语用法，源自 20 世纪初的美国英语，如今是美式日常表达的代表词。",
-     "evidence": [
-      "美国口语高频说法 get the jitters",
-      "咖啡因语境常用句 coffee makes me jittery"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈdʒɪ tə ri",
-     "fastIpa": "ˈdʒɪtəri",
-     "notes": "重音在第一音节；中间的 t 在美式口语里常读成闪音，听感接近 /ˈdʒɪɾəri/。"
-    },
-    "usageNotes": "the jitters 是固定名词短语，指一阵紧张心慌；jittery 还能形容喝咖啡后的手抖心慌，不全是心理焦虑。"
-   }
-  },
-  {
-   "id": "09",
-   "word": "on edge",
-   "chinese": "紧张不安的",
-   "ipa": "ɑn ɛdʒ",
-   "image": "vocab/describing-anxiety/09.webp",
-   "analysis": {
-    "sense": "Nervous, irritable, and ready to react; tense because you are waiting for something stressful.",
-    "definition": "In a state of nervous tension — jumpy, irritable, and easily startled, as if balanced on a knife's edge.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "edgy",
-      "pos": "adjective",
-      "chinese": "紧张焦虑的；易怒的"
-     }
-    ],
-    "synonyms": [
-     "jittery",
-     "tense",
-     "nervous"
-    ],
-    "antonyms": [
-     "relaxed",
-     "calm",
-     "at ease"
-    ],
-    "confusables": [
-     "on the edge (different meaning)"
-    ],
-    "examples": [
-     "Everyone's been on edge since the layoff announcement.",
-     "Sorry I snapped — I've been on edge all day."
-    ],
-    "history": "edge 是刀刃、边缘；on edge 字面是『站在刃口上』，19 世纪起在英语里固定比喻神经绷紧、一触即发的状态，后来成为美式口语的高频短语。",
-    "mnemonic": "想象站在刀刃上：脚下稍一晃就出事——on edge 的紧张感就是这种『随时会炸』的画面。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'On edge' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "地道的口语短语，常作表语 be/feel on edge；语气随意，正式写作少用。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英口语都用，在美国日常对话里频率尤其高，是共有的口头短语。",
-     "evidence": [
-      "美国日常高频句 I've been on edge all day",
-      "美剧对白中表示绷紧易怒的常用短语"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ɑn ɛdʒ",
-     "fastIpa": "ɑn ɛdʒ",
-     "notes": "on 与 edge 连读，听感像一个词；edge 的 dge 读 /dʒ/，别读成 /ɡ/。"
-    },
-    "usageNotes": "on edge 是『紧张易怒』，on the edge of 是『濒临……』，多一个 the 意思完全不同；派生词 edgy 还可指『前卫的』，靠语境区分。"
-   }
-  },
-  {
-   "id": "10",
-   "word": "agitated",
-   "chinese": "焦躁不安的",
-   "ipa": "ˈædʒɪteɪtɪd",
-   "image": "vocab/describing-anxiety/10.webp",
-   "analysis": {
-    "sense": "Feeling anxious, restless, and upset in a way that shows in your behavior; unable to calm down.",
-    "definition": "Nervous and troubled so visibly that you pace, fidget, or speak sharply; anxiety that has become restless and outward.",
-    "forms": [
-     "agitatedly"
-    ],
-    "wordFamily": [
-     {
-      "word": "agitate",
-      "pos": "verb",
-      "chinese": "使焦躁；搅动"
-     },
-     {
-      "word": "agitation",
-      "pos": "noun",
-      "chinese": "焦躁不安"
-     }
-    ],
-    "synonyms": [
-     "restless",
-     "disturbed",
-     "worked up"
-    ],
-    "antonyms": [
-     "calm",
-     "composed",
-     "serene"
-    ],
-    "confusables": [
-     "aggressive",
-     "animated"
-    ],
-    "examples": [
-     "He became increasingly agitated while waiting for the verdict.",
-     "The patient was agitated and couldn't sit still."
-    ],
-    "history": "源自拉丁语 agitare（反复驱动、搅动），是 agere（驱动）的反复体；词义从『物理搅动』转到『情绪被搅得不得安宁』，agitated 就是内心被反复搅动的状态。",
-    "mnemonic": "agitate 本义是『搅』：agitated 就是心里像被勺子不停搅动，越搅越坐不住——搅，就是记忆点。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Agitated' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语与医学语境都用；语气比 nervous 强，指已经外显的坐立难安，病历里也是常用描述词。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，医学与日常语境都是标准词；海报 gloss『激动的』不准确，本卡已订正。",
-     "evidence": [
-      "美国医疗记录常用描述 agitated patient",
-      "日常口语说法 get agitated"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈæ dʒɪ ˌteɪ tɪd",
-     "fastIpa": "ˈædʒɪteɪtɪd",
-     "notes": "重音在第一音节，次重音在 -tate；-tated 结尾轻读，别逐字硬读。"
-    },
-    "usageNotes": "⚠️ 海报把 agitated 译作『激动的』，易误解为兴奋；它实际指焦虑引发的焦躁不安，本卡 gloss 已订正为『焦躁不安的』。agitated 比 nervous 程度更重、更外显。"
-   }
-  },
-  {
-   "id": "11",
-   "word": "panicky",
-   "chinese": "恐慌的",
-   "ipa": "ˈpænɪki",
-   "image": "vocab/describing-anxiety/11.webp",
-   "analysis": {
-    "sense": "Feeling or showing sudden, uncontrolled fear; acting as if panic has taken over.",
-    "definition": "Anxious to the point of panic — frightened in a sudden, hurried, not-quite-rational way.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "panic",
-      "pos": "noun",
-      "chinese": "恐慌"
-     },
-     {
-      "word": "panic",
-      "pos": "verb",
-      "chinese": "惊慌失措"
-     }
-    ],
-    "synonyms": [
-     "frantic",
-     "fearful",
-     "hysterical"
-    ],
-    "antonyms": [
-     "calm",
-     "collected",
-     "unfazed"
-    ],
-    "confusables": [
-     "panick (misspelling)"
-    ],
-    "examples": [
-     "She felt panicky when she couldn't find her passport.",
-     "Don't get panicky — we'll figure it out."
-    ],
-    "history": "panic 源自希腊神话牧神 Pan（潘）：传说他会在山野间发出怪声使人畜无端惊恐，panic 就是『潘神式的无端恐慌』；panicky 是其口语形容词，19 世纪后常用。",
-    "mnemonic": "panic 的词源是牧神 Pan 的恶作剧怪声：panicky 就是被那种无端恐惧攥住的感觉——神话故事帮你记住它。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Panicky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语词，语气比 panicked 随意；正式写作更常用 panicked 或 in a panic。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英口语通用，是两地都自然的日常词。",
-     "evidence": [
-      "美国日常口语说法 don't get panicky",
-      "口语中形容突发心慌的常用形容词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈpæ nɪ ki",
-     "fastIpa": "ˈpænɪki",
-     "notes": "重音在第一音节；注意拼写里有 k（panicky），由 panic 加 -y 时插入 k，别漏写。"
-    },
-    "usageNotes": "panicky 偏口语、带一点『慌张失态』的色彩；描述临床恐慌发作时用 panicked / panic attack 更准确。"
-   }
-  },
-  {
-   "id": "12",
-   "word": "stressed",
-   "chinese": "有压力的",
-   "ipa": "strɛst",
-   "image": "vocab/describing-anxiety/12.webp",
-   "analysis": {
-    "sense": "Feeling worried and tense because of pressure from work, school, money, or life in general.",
-    "definition": "Under mental or emotional pressure that leaves you tense, tired, and unable to fully relax.",
-    "forms": [
-     "stressed out"
-    ],
-    "wordFamily": [
-     {
-      "word": "stress",
-      "pos": "noun",
-      "chinese": "压力"
-     },
-     {
-      "word": "stressful",
-      "pos": "adjective",
-      "chinese": "压力大的（指事物）"
-     }
-    ],
-    "synonyms": [
-     "overwhelmed",
-     "tense",
-     "pressured"
-    ],
-    "antonyms": [
-     "relaxed",
-     "calm",
-     "carefree"
-    ],
-    "confusables": [
-     "stressful",
-     "distressed"
-    ],
-    "examples": [
-     "I've been really stressed about money lately.",
-     "She looks stressed — let's give her a break."
-    ],
-    "history": "stress 源自拉丁语 strictus（拉紧的），经古法语 estrece（压迫）进入英语，先作物理学『应力』讲，20 世纪心理学兴起后固定指心理压力，stressed 随之成为日常词。",
-    "mnemonic": "stress 的词根是『拉紧』：stressed 就是人被生活拉到最紧的那根弦的状态——紧，就是它的本义。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Stressed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "美式日常口语超高频词，口语里常说 stressed out，语气随意亲切，任何非正式场合都自然。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；stressed out 这一强化说法在美式口语里尤其高频。",
-     "evidence": [
-      "美国口语高频短语 stressed out",
-      "职场日常说法 stressed about work"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "strɛst",
-     "fastIpa": "strɛst",
-     "notes": "只有一个音节，str- 三辅音连读要干脆，别在中间加元音读成『斯特』两拍。"
-    },
-    "usageNotes": "人『有压力』用 stressed，事『压力大』用 stressful：I'm stressed / The job is stressful，这组主客区别是考试与口语的双重高频点。"
-   }
-  },
-  {
-   "id": "13",
-   "word": "overwhelmed",
-   "chinese": "不堪重负的",
-   "ipa": "ˌoʊvɚˈwɛlmd",
-   "image": "vocab/describing-anxiety/13.webp",
-   "analysis": {
-    "sense": "Feeling buried under too much to do, feel, or handle at once; unable to cope with it all.",
-    "definition": "So loaded with tasks, emotions, or information that you feel you cannot deal with everything at the same time.",
-    "forms": [
-     "overwhelmingly"
-    ],
-    "wordFamily": [
-     {
-      "word": "overwhelm",
-      "pos": "verb",
-      "chinese": "使不堪重负；淹没"
-     },
-     {
-      "word": "overwhelming",
-      "pos": "adjective",
-      "chinese": "压倒性的；令人不堪重负的"
-     }
-    ],
-    "synonyms": [
-     "stressed",
-     "swamped",
-     "buried"
-    ],
-    "antonyms": [
-     "calm",
-     "in control",
-     "on top of things"
-    ],
-    "confusables": [
-     "overwhelming (for things)"
-    ],
-    "examples": [
-     "I feel overwhelmed by all these deadlines.",
-     "She was overwhelmed with emails after her vacation."
-    ],
-    "history": "由 over（过度）加古英语 whelm（淹没、翻转）构成，本义是『被浪头整个盖住』；词义从海浪淹没船只引申为任务与情绪把人整个压住。",
-    "mnemonic": "whelm 是『淹没』：overwhelmed 就是被任务的大浪从头盖住、透不过气——海浪画面就是记忆点。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Overwhelmed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语与职场语境都高频，语气真诚；是美国人表达『忙不过来、情绪满溢』的首选词之一。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式读法带儿化音 /oʊvɚ/，本卡按美式收录，海报标音为简化英式写法。",
-     "evidence": [
-      "美国职场高频句 I feel overwhelmed",
-      "美式发音 over- 读 /oʊvɚ/ 带 r 音"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˌoʊ vɚ ˈwɛlmd",
-     "fastIpa": "ˌoʊvɚˈwɛlmd",
-     "notes": "重音在第三音节 -whelmed；over 部分轻读带儿化，别读成两个分开的词。"
-    },
-    "usageNotes": "overwhelmed 既可指负面不堪重负，也可指正面感动满溢（overwhelmed by your kindness）；overwhelming 则多形容事物本身压倒性。"
-   }
-  },
-  {
-   "id": "14",
-   "word": "fidgety",
-   "chinese": "坐立不安的",
-   "ipa": "ˈfɪdʒɪti",
-   "image": "vocab/describing-anxiety/14.webp",
-   "analysis": {
-    "sense": "Restless in small movements — tapping, shifting, playing with things — because you are nervous, bored, or impatient.",
-    "definition": "Unable to keep still, making constant small movements with your hands or body because of nervousness or impatience.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "fidget",
-      "pos": "verb",
-      "chinese": "坐立不安；不停摆弄"
-     },
-     {
-      "word": "fidget",
-      "pos": "noun",
-      "chinese": "坐立不安的人"
-     }
-    ],
-    "synonyms": [
-     "restless",
-     "jittery",
-     "antsy"
-    ],
-    "antonyms": [
-     "still",
-     "calm",
-     "relaxed"
-    ],
-    "confusables": [
-     "fidget spinner (related object)"
-    ],
-    "examples": [
-     "The kids get fidgety on long flights.",
-     "He was fidgety during the meeting, tapping his pen nonstop."
-    ],
-    "history": "fidget 源自古诺斯语 fikja（急切地动来动去）或中古英语 fichen 一类表示小动作的词，词源带『手脚停不下来』的画面；fidgety 18 世纪起固定指这种小动作不断的状态。",
-    "mnemonic": "fidget 的画面是手脚的小动作：抖腿、转笔、抠手指——fidgety 就是这种停不下来的小动作成串的状态。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fidgety' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语词，多形容孩子或等待中的人；语气带一点生动的画面感，不用于正式写作。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英口语通用；美国还常用近义词 antsy 表同样的坐立不安。",
-     "evidence": [
-      "美国日常说法 kids get fidgety",
-      "课堂语境常用词 fidgety students"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈfɪ dʒɪ ti",
-     "fastIpa": "ˈfɪdʒɪti",
-     "notes": "重音在第一音节；-dgety 三音节轻快带过，别读得拖沓。"
-    },
-    "usageNotes": "fidgety 与 restless 同译『坐立不安』，区别在尺度：fidgety 是小动作（转笔、抖腿），restless 是整个人待不住、想走动；本主题两词互相区分，见各自 usageNotes。"
-   }
-  },
-  {
-   "id": "15",
-   "word": "uneasy",
-   "chinese": "不安的",
-   "ipa": "ʌnˈizi",
-   "image": "vocab/describing-anxiety/15.webp",
-   "analysis": {
-    "sense": "Feeling slightly worried or uncomfortable, as if something is not quite right, without a clear reason.",
-    "definition": "A quiet, nagging discomfort — worried and not at ease, often about something you cannot quite name.",
-    "forms": [
-     "uneasily",
-     "uneasiness"
-    ],
-    "wordFamily": [
-     {
-      "word": "unease",
-      "pos": "noun",
-      "chinese": "不安；忧虑"
-     },
-     {
-      "word": "easy",
-      "pos": "adjective",
-      "chinese": "容易的；自在的"
-     }
-    ],
-    "synonyms": [
-     "anxious",
-     "uncomfortable",
-     "restless"
-    ],
-    "antonyms": [
-     "at ease",
-     "comfortable",
-     "relaxed"
-    ],
-    "confusables": [
-     "easy",
-     "queasy"
-    ],
-    "examples": [
-     "I felt uneasy walking home alone that night.",
-     "There's an uneasy silence in the room."
-    ],
-    "history": "由否定前缀 un- 加 easy（自在的）构成，字面『不自在』；easy 本有『安适』义，uneasy 自 13 世纪起就指心里不踏实，是英语里最古老的『不安』说法之一。",
-    "mnemonic": "uneasy = un-（不）+ easy（自在）：心里不自在、坐卧不踏实，就是 uneasy——构词即释义。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Uneasy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语常用，语气比 anxious 轻、更含蓄，常指说不清缘由的隐隐不安。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地共有的基础情绪词。",
-     "evidence": [
-      "美国日常说法 feel uneasy about it",
-      "搭配 uneasy feeling 是高频组合"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ʌn ˈi zi",
-     "fastIpa": "ʌnˈizi",
-     "notes": "重音在第二音节；un- 读 /ʌn/ 短音，别读成长音。"
-    },
-    "usageNotes": "uneasy 常与 about 或直接作表语连用；an uneasy feeling 是『隐隐觉得不对劲』的地道说法，比 anxious 更轻、更模糊。"
-   }
-  },
-  {
-   "id": "16",
-   "word": "tense",
-   "chinese": "紧张的",
-   "ipa": "tɛns",
-   "image": "vocab/describing-anxiety/16.webp",
-   "analysis": {
-    "sense": "Feeling nervous and unable to relax, with your body or mind stretched tight; also used for a strained atmosphere.",
-    "definition": "Stretched tight like a wire — nervous, stressed, and unable to relax, in body, mind, or the mood of a room.",
-    "forms": [
-     "tensely"
-    ],
-    "wordFamily": [
-     {
-      "word": "tension",
-      "pos": "noun",
-      "chinese": "紧张；张力"
-     },
-     {
-      "word": "tense up",
-      "pos": "phrasal verb",
-      "chinese": "绷紧；紧张起来"
-     }
-    ],
-    "synonyms": [
-     "nervous",
-     "stressed",
-     "on edge"
-    ],
-    "antonyms": [
-     "relaxed",
-     "loose",
-     "easygoing"
-    ],
-    "confusables": [
-     "tense (grammar: 时态)"
-    ],
-    "examples": [
-     "My shoulders get tense whenever I'm stressed.",
-     "It was a tense moment before the results came out."
-    ],
-    "history": "源自拉丁语 tensus（被拉紧的），是 tendere（拉伸）的过去分词；本义是物理的『拉紧』，引申到肌肉、神经与气氛的紧张，是『紧绷』这一隐喻的源头词。",
-    "mnemonic": "tense 的画面是一根拉满的弦：身体、心情、气氛都可以被『拉紧』——一根弦记住全部用法。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Tense' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "日常口语高频词，身体、心情、气氛都能修饰；注意它在语法书里还是『时态』，靠语境区分。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英完全通用，是两地共有的基础词。",
-     "evidence": [
-      "美国日常说法 my shoulders are tense",
-      "搭配 a tense moment 高频出现"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "tɛns",
-     "fastIpa": "tɛns",
-     "notes": "只有一个音节，e 读短音 /ɛ/，词尾 ns 连读干脆，别加尾音。"
-    },
-    "usageNotes": "tense 修饰人是『紧张』，修饰局势是『剑拔弩张』（a tense standoff）；语法义『时态』（past tense）是同形异义，阅读时靠语境判断。"
-   }
-  },
-  {
-   "id": "17",
-   "word": "fretful",
-   "chinese": "烦躁的",
-   "ipa": "ˈfrɛtfəl",
-   "image": "vocab/describing-anxiety/17.webp",
-   "analysis": {
-    "sense": "Feeling worried and unhappy in an irritable, complaining way; unable to settle or be comforted.",
-    "definition": "Anxious and irritable at the same time — worrying in a fussy, restless way, like a tired child who cannot settle.",
-    "forms": [
-     "fretfully"
-    ],
-    "wordFamily": [
-     {
-      "word": "fret",
-      "pos": "verb",
-      "chinese": "烦躁；担忧"
-     },
-     {
-      "word": "fret",
-      "pos": "noun",
-      "chinese": "烦躁；吉他品丝"
-     }
-    ],
-    "synonyms": [
-     "irritable",
-     "restless",
-     "anxious"
-    ],
-    "antonyms": [
-     "content",
-     "calm",
-     "peaceful"
-    ],
-    "confusables": [
-     "fret (guitar part)"
-    ],
-    "examples": [
-     "The baby was fretful all night and wouldn't sleep.",
-     "He spent a fretful night worrying about the exam."
-    ],
-    "history": "fret 源自古英语 fretan（啃食、侵蚀），本义是像虫子一样一点点啃；心情被担忧一点点啃噬，就是 fret——fretful 是这种被啃得烦躁不安的状态。",
-    "mnemonic": "fret 最早是『啃』：担忧像小虫子一点点啃心，啃得人烦躁不安，就是 fretful 的画面。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fretful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "略带书面与古典色彩，日常口语里多形容婴儿或病人；成年人自述时用 anxious 更口语。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用，但两地日常口语频率都不算高，更多见于叙述与育儿语境。",
-     "evidence": [
-      "育儿语境常用说法 a fretful baby",
-      "文学叙述中形容辗转难眠的常用词"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈfrɛt fəl",
-     "fastIpa": "ˈfrɛtfəl",
-     "notes": "重音在第一音节；-ful 弱读成 /fəl/，别读成独立的 full 重音。"
-    },
-    "usageNotes": "fretful 强调『带烦躁的担忧』，常形容婴儿、病人或难眠之夜；成年人日常自述焦虑优先用 anxious/worried，fretful 更像旁观描述。"
-   }
-  },
-  {
-   "id": "18",
-   "word": "distressed",
-   "chinese": "苦恼的",
-   "ipa": "dɪˈstrɛst",
-   "image": "vocab/describing-anxiety/18.webp",
-   "analysis": {
-    "sense": "Feeling deeply upset, worried, or suffering because of pain, trouble, or bad news.",
-    "definition": "Extremely upset and anxious, to the point of visible suffering; stronger and sadder than simply worried.",
-    "forms": [
-     "distressing"
-    ],
-    "wordFamily": [
-     {
-      "word": "distress",
-      "pos": "noun",
-      "chinese": "苦恼；危难"
-     },
-     {
-      "word": "distress",
-      "pos": "verb",
-      "chinese": "使苦恼"
-     }
-    ],
-    "synonyms": [
-     "upset",
-     "tormented",
-     "anguished"
-    ],
-    "antonyms": [
-     "calm",
-     "relieved",
-     "content"
-    ],
-    "confusables": [
-     "distress signal (emergency term)"
-    ],
-    "examples": [
-     "She was distressed to hear about the accident.",
-     "He sounded distressed on the phone."
-    ],
-    "history": "源自拉丁语 districtus（被拉开的），经古法语 destresse（困境）进入英语；本义是被命运『拉扯挤压』到困境里，词义始终带着痛苦与危难的重量。",
-    "mnemonic": "distress 的词根是『被拉开、被挤压』：distressed 就是人被坏消息压到喘不过气、明显痛苦的状态。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Distressed' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "口语书面都用，语气较重；注意 distress signal 是『求救信号』这一固定术语，与情绪义并存。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；海报 gloss『痛苦的』方向正确但偏宽，本卡收紧为『苦恼的』以贴合焦虑主题语境。",
-     "evidence": [
-      "美国新闻常用说法 visibly distressed",
-      "心理语境通用词 emotional distress"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "dɪ ˈstrɛst",
-     "fastIpa": "dɪˈstrɛst",
-     "notes": "重音在第二音节；开头 di- 读 /dɪ/ 短音，别读成 /daɪ/。"
-    },
-    "usageNotes": "distressed 程度重于 worried，指已经明显痛苦难受；家具广告里的 distressed jeans/furniture 是『做旧的』同形异义，别混淆。"
-   }
-  },
-  {
-   "id": "19",
-   "word": "tormented",
-   "chinese": "受折磨的",
-   "ipa": "tɔrˈmɛntɪd",
-   "image": "vocab/describing-anxiety/19.webp",
-   "analysis": {
-    "sense": "Suffering greatly in mind or body, as if being tortured by pain, worry, or guilt over a long time.",
-    "definition": "In severe mental or physical suffering for a long time; haunted and worn down by something you cannot escape.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "torment",
-      "pos": "verb",
-      "chinese": "折磨"
-     },
-     {
-      "word": "torment",
-      "pos": "noun",
-      "chinese": "折磨；痛苦"
-     }
-    ],
-    "synonyms": [
-     "distressed",
-     "anguished",
-     "haunted"
-    ],
-    "antonyms": [
-     "at peace",
-     "relieved",
-     "untroubled"
-    ],
-    "confusables": [
-     "tormentor"
-    ],
-    "examples": [
-     "He was tormented by guilt for years.",
-     "She looked tormented by the decision she had to make."
-    ],
-    "history": "源自拉丁语 tormentum（绞刑架、拷问器械），本与 torquere（扭转）有关，指拧绞式的刑罚；tormented 把这种极刑般的痛苦用到了长期的精神煎熬上。",
-    "mnemonic": "torment 本是拧绞的刑具：tormented 就是心被反复拧绞、长期受煎熬——痛苦的强度全在词源里。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Tormented' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "语气很重，多用于书面叙述与较严肃的口语；日常小事用它会显得夸张，美国人也会因此带一点戏剧化效果。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式读法带 r 音 /tɔr-/，本卡按美式收录，海报标音已是带 r 写法但格式不规范。",
-     "evidence": [
-      "美国叙述常用说法 tormented by guilt",
-      "美式发音 tor- 读 /tɔr/ 带儿化色彩"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "tɔr ˈmɛn tɪd",
-     "fastIpa": "tɔrˈmɛntɪd",
-     "notes": "重音在第二音节；美式读法开头 tor- 带 r 音，别读成英式的无 r 长音。"
-    },
-    "usageNotes": "tormented 是本主题程度最重的词之一，指长期、深重的精神折磨；tormented by + 愧疚/回忆/抉择 是最常见的搭配。"
-   }
-  },
-  {
-   "id": "20",
-   "word": "frazzled",
-   "chinese": "焦头烂额的",
-   "ipa": "ˈfræzəld",
-   "image": "vocab/describing-anxiety/20.webp",
-   "analysis": {
-    "sense": "Completely exhausted and frazzled in nerves by stress, hurry, and too much to handle; worn out and on edge.",
-    "definition": "Tired, stressed, and mentally frayed — the worn-out feeling after a chaotic day of rushing and dealing with problems.",
-    "forms": [],
-    "wordFamily": [
-     {
-      "word": "frazzle",
-      "pos": "verb",
-      "chinese": "使筋疲力尽；使焦躁"
-     },
-     {
-      "word": "frazzle",
-      "pos": "noun",
-      "chinese": "筋疲力尽（的状态）"
-     }
-    ],
-    "synonyms": [
-     "exhausted",
-     "overwhelmed",
-     "worn out"
-    ],
-    "antonyms": [
-     "fresh",
-     "calm",
-     "energized"
-    ],
-    "confusables": [
-     "frizzled",
-     "frazzled nerves"
-    ],
-    "examples": [
-     "I was totally frazzled after dealing with three deadlines at once.",
-     "Parents of toddlers often look a little frazzled."
-    ],
-    "history": "19 世纪出现在美国方言中，可能由 fray（磨损）与 fazle 一类方言词拼合而成，本义是布料磨毛、磨散；引申到人就是神经被磨毛、累到焦躁，是地道的美式口语词。",
-    "mnemonic": "frazzle 的画面是布边磨毛：人的神经被忙乱磨到起毛、散丝，就是 frazzled——磨毛的神经最好记。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Frazzled' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "日常口语",
-     "explanation": "美式口语色彩浓，语气生动带一点幽默；正式写作中应换用 exhausted 或 overwhelmed。"
-    },
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "疲惫焦躁义是地道的美式口语用法，源自 19 世纪美国方言，美国日常对话里尤其高频。",
-     "evidence": [
-      "美国口语高频说法 I feel frazzled",
-      "育儿与职场语境常用形容词 frazzled parents"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈfræ zəld",
-     "fastIpa": "ˈfræzəld",
-     "notes": "重音在第一音节；zz 读 /z/，-zled 连读成一拍，别拆成两个音节硬读。"
-    },
-    "usageNotes": "⚠️ 海报把 frazzled 只译作『疲惫不堪的』，漏掉了焦虑烦躁的一面，本卡 gloss 已订正为『焦头烂额的』。frazzled = 累 + 烦 + 神经紧，是忙乱一天后的典型状态。"
-   }
-  },
-  {
-   "id": "21",
-   "word": "fearful",
-   "chinese": "害怕的",
-   "ipa": "ˈfɪrfəl",
-   "image": "vocab/describing-anxiety/21.webp",
-   "analysis": {
-    "sense": "Feeling afraid or anxious about something; also, in formal use, very great or terrible in scale.",
-    "definition": "Afraid that something bad will happen; a slightly formal, written counterpart to afraid, common in stories and reports.",
-    "forms": [
-     "fearfully"
-    ],
-    "wordFamily": [
-     {
-      "word": "fear",
-      "pos": "noun",
-      "chinese": "恐惧"
-     },
-     {
-      "word": "fear",
-      "pos": "verb",
-      "chinese": "害怕；担忧"
-     }
-    ],
-    "synonyms": [
-     "afraid",
-     "anxious",
-     "frightened"
-    ],
-    "antonyms": [
-     "brave",
-     "fearless",
-     "confident"
-    ],
-    "confusables": [
-     "fearless",
-     "fearsome"
-    ],
-    "examples": [
-     "She was fearful that the storm would knock out the power.",
-     "The children grew fearful as the sky darkened."
-    ],
-    "history": "由 fear（恐惧，源自古英语 fær『突发危险』）加后缀 -ful（充满）构成，字面『充满恐惧』；古英语的 fær 本指突如其来的危险，fearful 保留了这份对危险的警觉感。",
-    "mnemonic": "fearful = fear + -ful（装满）：心里装满了恐惧，就是 fearful——构词透明，记一次就不会忘。",
-    "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Fearful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-    "register": {
-     "level": "中性",
-     "explanation": "略偏书面与叙述语气，日常口语里美国人更常说 afraid 或 scared；新闻与故事叙述中很常见。"
-    },
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "美英通用；美式读法带 r 音 /ˈfɪrfəl/，本卡按美式收录，海报标音为简化写法。",
-     "evidence": [
-      "美国新闻叙述常用说法 fearful of retaliation",
-      "美式发音 fear- 读 /fɪr/ 带 r 音"
-     ]
-    },
-    "pronunciation": {
-     "slowIpa": "ˈfɪr fəl",
-     "fastIpa": "ˈfɪrfəl",
-     "notes": "重音在第一音节；美式读法带明显的 r 音，-ful 弱读成 /fəl/。"
-    },
-    "usageNotes": "日常对话首选 afraid/scared，fearful 更像叙述用词；fearful 后接 that 从句或 of 短语：fearful of failure 是地道搭配。"
-   }
-  }
- ]
+    {
+      "id": "21",
+      "word": "fearful",
+      "chinese": "害怕的",
+      "ipa": "/ˈfɪɹfəɫ/",
+      "image": "vocab/describing-anxiety/21.webp",
+      "analysis": {
+        "translation": "害怕的；担心的",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — fearful is correct American English but more formal or written than afraid or scared; it is common in news and stories, especially in fearful of and fearful that.",
+          "evidence": [
+            "News writing uses phrases like residents fearful of more flooding.",
+            "In conversation Americans usually say afraid, scared or worried.",
+            "The older sense 'terrible', as in a fearful noise, is now rare in American English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fearful",
+            "chinese": "害怕的；担心的",
+            "ipa": "/ˈfɪrfəl/",
+            "originalMeaning": "Feeling afraid or anxious that something bad will happen; slightly formal. An older sense, 'causing fear, terrible', is now rare.",
+            "synonyms": [
+              "afraid",
+              "scared",
+              "frightened",
+              "apprehensive"
+            ],
+            "antonyms": [
+              "fearless",
+              "unafraid",
+              "confident"
+            ],
+            "examples": [
+              "The rescued dog was fearful of men at first.",
+              "Many small business owners are fearful that the new tax will force them to close."
+            ],
+            "historicalEvolution": "From fear plus -ful, in use since the 1300s with both meanings, 'full of fear' and 'causing fear'. Fear comes from Old English fær 'calamity, sudden danger'; the 'afraid' sense is now the main one."
+          },
+          {
+            "term": "fearful of",
+            "chinese": "害怕……；担心……",
+            "ipa": "/ˈfɪrfəl əv/",
+            "originalMeaning": "Afraid of a person, thing or possible event; a more formal equivalent of afraid of.",
+            "synonyms": [
+              "afraid of",
+              "wary of",
+              "scared of"
+            ],
+            "antonyms": [
+              "unafraid of"
+            ],
+            "examples": [
+              "Employees are fearful of speaking up after the last round of firings.",
+              "Some patients are fearful of needles."
+            ],
+            "historicalEvolution": "Of has long marked the thing feared after fearful, in parallel with afraid of."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfɪr.fəl/",
+          "fastIpa": "/ˈfɪɹfəɫ/",
+          "carefulSpeakerGuide": "FEER-ful: two syllables, stress on the first. The vowel before r is between ee and short i, followed by a full American r. The -ful is weak with a dark l.",
+          "fastSpeechFeatures": [
+            "The final l is dark.",
+            "The -ful reduces to fuhl."
+          ],
+          "intonationAndChunking": "In FEAR-ful of NEE-dles, the main fall lands on NEE.",
+          "keyDifference": "Pronounce the r clearly and keep -ful weak; do not say FEE-ah-full."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable), slightly formal",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "fearful",
+              "explanation": "Comparatives: more fearful, most fearful. Patterns: fearful of something, fearful that plus a clause, fearful for someone's safety. Word family: fear, fearless, fearfully. Unlike afraid, it can come before a noun: a fearful child."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a newly adopted shelter dog cowering in the corner of a living room while a man kneels a few feet away, holding out a treat patiently; medium shot, soft window light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈfɪɹfəɫ/"
+      }
+    }
+  ]
 }

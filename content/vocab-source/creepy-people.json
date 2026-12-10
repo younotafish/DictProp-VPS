@@ -13,1347 +13,1659 @@
       "id": "01",
       "word": "indecent",
       "chinese": "不雅的；下流的",
-      "ipa": "ɪnˈdisənt",
+      "ipa": "/ɪnˈdisn̩t/",
       "image": "vocab/creepy-people/01.webp",
       "analysis": {
-        "sense": "Offensive to accepted standards of decency; sexually improper or rude in a way that shocks people.",
-        "definition": "Not conforming to accepted standards of morality or modesty; usually about sexual jokes, gestures, clothing, or behavior that people consider offensive in public.",
-        "forms": [
-          "more indecent",
-          "most indecent"
-        ],
-        "wordFamily": [
-          {
-            "word": "indecency",
-            "pos": "noun",
-            "chinese": "不雅、下流"
-          },
-          {
-            "word": "indecently",
-            "pos": "adverb",
-            "chinese": "不雅地、下流地"
-          },
-          {
-            "word": "decency",
-            "pos": "noun",
-            "chinese": "体面、正派"
-          }
-        ],
-        "synonyms": [
-          "obscene",
-          "vulgar",
-          "lewd"
-        ],
-        "antonyms": [
-          "decent",
-          "proper",
-          "modest"
-        ],
-        "confusables": [
-          "decent",
-          "indiscreet"
-        ],
-        "examples": [
-          "He got fired for making indecent comments to a coworker.",
-          "The comedian's indecent jokes made half the audience uncomfortable."
-        ],
-        "history": "源自拉丁语 indecentem，in-（不）加 decens（得体的、合适的），字面就是『不得体』；英语 16 世纪借入后逐渐专指在性方面越界的言行。",
-        "mnemonic": "indecent = in（不）+ decent（得体的）：不得体到下流，就是 indecent。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'indecent' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和新闻、职场规范里都常见，如 indecent exposure 是法律用语；语气比脏话克制，但指控意味很强。"
-        },
+        "translation": "下流的；猥亵的；不雅的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国职场与法律语境高频，如 indecent exposure（猥亵暴露）是正式罪名。",
+          "explanation": "Yes — Americans use indecent for sexually improper behavior, clothing or remarks, though it sounds formal or legal next to everyday words like inappropriate or gross.",
           "evidence": [
-            "美国新闻里常见的罪名 indecent exposure",
-            "职场守则里 prohibit indecent behavior"
+            "It is the standard legal word in US law: indecent exposure, indecent assault, and the FCC's rules on indecent broadcasts.",
+            "In casual speech Americans more often say inappropriate, gross or creepy about a person's sexual comments.",
+            "Used equally in British English, so it is natural but not distinctively American."
           ]
         },
+        "terms": [
+          {
+            "term": "indecent",
+            "chinese": "下流的；猥亵的",
+            "ipa": "/ɪnˈdisənt/",
+            "originalMeaning": "Offending accepted standards of sexual morality or modesty, especially by showing or referring to sex or the body in public. Formal; common in legal and news language.",
+            "synonyms": [
+              "lewd",
+              "improper",
+              "obscene",
+              "inappropriate"
+            ],
+            "antonyms": [
+              "decent",
+              "modest",
+              "proper"
+            ],
+            "examples": [
+              "The comedian's late-night set was too indecent for the network to air uncut.",
+              "My aunt thought the dress was practically indecent, but my cousin wore it to prom anyway."
+            ],
+            "historicalEvolution": "Borrowed in the late 1500s from French indécent and Latin indecens, from in- 'not' plus decens 'fitting, proper'. It first meant simply unbecoming or in bad taste, and the narrower sexual sense became dominant over the following centuries."
+          },
+          {
+            "term": "indecent exposure",
+            "chinese": "猥亵暴露；露阴罪",
+            "ipa": "/ɪnˌdisənt ɪkˈspoʊʒɚ/",
+            "originalMeaning": "The criminal offense of deliberately showing one's genitals in public or to someone who has not consented. The standard US legal and news term.",
+            "synonyms": [
+              "public lewdness",
+              "flashing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The man on the subway platform was arrested for indecent exposure.",
+              "Skinny-dipping at a public beach can technically get you charged with indecent exposure."
+            ],
+            "historicalEvolution": "The phrase took shape in 19th-century English criminal law, where exposing the person indecently in public was made an offense. American statutes kept the wording, and it remains the usual charge name in police reports."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪn ˈdi sənt",
-          "fastIpa": "ɪnˈdisənt",
-          "notes": "重音在第二音节；词首 in- 读弱化的 /ɪn/，别读成『因』。"
+          "slowIpa": "/ɪn.ˈdi.sənt/",
+          "fastIpa": "/ɪnˈdisn̩t/",
+          "carefulSpeakerGuide": "in-DEE-sent: three syllables, stress on the second. The middle vowel is a long, tense ee, not the short i of 'did'. The last syllable is a weak schwa, and the final t must be audible or at least stopped.",
+          "fastSpeechFeatures": [
+            "The unstressed -cent reduces to a syllabic n, so it sounds like DEE-snt.",
+            "The final t is often unreleased before another consonant, as in indecent proposal."
+          ],
+          "intonationAndChunking": "In indecent exposure the main stress falls on the noun: in-dee-cent ex-PO-sure, with secondary stress kept on DEE.",
+          "keyDifference": "Do not stress the first syllable or say IN-de-sent; the stress sits on DEE, just as in decent."
         },
-        "usageNotes": "⚠️ 海报 IPA 把词首写成 m 的音，系排版乱码；标准美式 /ɪnˈdisənt/。indecent 多指涉性越界，比 rude 重、比 obscene 轻；说人时带道德指控，慎用。"
+        "grammar": {
+          "structure": "Adjective (gradable), used attributively and predicatively",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "indecent",
+              "explanation": "Takes very, utterly, practically or almost: practically indecent. Comparative forms are more indecent and most indecent. Word family: decent, decency, indecency (noun), indecently (adverb). A common learner slip is using it for 'not good enough'; for that sense say not decent or not acceptable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a crowded city subway car where a woman steps away with a disgusted, alarmed expression while other commuters turn to stare at an unseen man off-frame; medium shot, fluorescent train lighting, realistic tension. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ɪnˈdisn̩t/"
       }
     },
     {
       "id": "02",
       "word": "awkward",
       "chinese": "尴尬的",
-      "ipa": "ˈɔkwɚd",
+      "ipa": "/ˈɑkwɚd/",
       "image": "vocab/creepy-people/02.webp",
       "analysis": {
+        "translation": "尴尬的；别扭的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — awkward is one of the most frequent words in everyday American speech for socially uncomfortable moments and people, from casual chat to writing.",
           "evidence": [
-            "awkward silence 是美式口语的固定搭配",
-            "美剧社交场景中形容冷场和窘境的常用词"
-          ],
-          "explanation": "美英通用；社交尴尬义在两地都是最常用义项，美式口语尤为高频。",
-          "status": "shared"
+            "Phrases like awkward silence, an awkward moment and that was awkward are everyday American English.",
+            "Younger Americans often say it alone as a comment: Well, this is awkward.",
+            "Used across all registers, from texting to news writing."
+          ]
         },
-        "antonyms": [
-          "comfortable",
-          "smooth",
-          "graceful"
-        ],
-        "confusables": [
-          "backward",
-          "clumsy"
-        ],
-        "definition": "Describing a moment, silence, or interaction that feels uncomfortable and embarrassing; also used for clumsy, ungraceful movement.",
-        "examples": [
-          "There was an awkward silence after his joke fell flat.",
-          "I felt awkward standing alone at the party, not knowing anyone."
-        ],
-        "forms": [
-          "awkwardly",
-          "awkwardness"
-        ],
-        "history": "由 awk（笨拙的、反着的，源自古诺斯语 afugr『背向的』）加 -ward（朝向）构成，字面是『朝反方向去』；做事拧巴、场面拧巴，都归这个词管。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Awkward' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "mnemonic": "awk- 是『反着来』：awkward 的场面就是一切都拧着来——话接不上、站也不是坐也不是，浑身不对劲。",
-        "pronunciation": {
-          "fastIpa": "ˈɔkwɚd",
-          "notes": "重音在第一音节；美式词尾 -ward 读儿化的 /wɚd/；海报标音把首元音写成长音 a: 又无儿化，已按美式 ˈɔkwɚd 订正。",
-          "slowIpa": "ˈɔ kwɚd"
-        },
-        "register": {
-          "explanation": "美式日常口语描述社交场面的核心词，美剧和日常对话里出现频率极高。",
-          "level": "日常口语"
-        },
-        "sense": "Making you feel embarrassed and uncomfortable, especially in social situations where you don't know what to say or do.",
-        "synonyms": [
-          "uncomfortable",
-          "embarrassing",
-          "uneasy"
-        ],
-        "usageNotes": "⚠️ 先说清：awkward 不等于『猥琐』。本帖给它的 gloss 是『尴尬的』——它的核心义是社交场合的尴尬、不自在（awkward silence = 尴尬的沉默），也可指动作笨拙；和本帖其他词的『猥琐感』不是一回事，只是同帖收录，千万别把 awkward 当猥琐的同义词用。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "尴尬；笨拙",
-            "pos": "noun",
-            "word": "awkwardness"
+            "term": "awkward",
+            "chinese": "尴尬的；令人不自在的",
+            "ipa": "/ˈɔkwɚd/",
+            "originalMeaning": "Causing or feeling embarrassment and discomfort in a social situation; also describes a person who handles social situations clumsily. A second sense is physically clumsy or hard to handle.",
+            "synonyms": [
+              "uncomfortable",
+              "embarrassing",
+              "uneasy",
+              "cringey"
+            ],
+            "antonyms": [
+              "comfortable",
+              "relaxed",
+              "smooth"
+            ],
+            "examples": [
+              "There was an awkward pause when she asked if anyone had read her report.",
+              "Running into my ex at the grocery store was so awkward."
+            ],
+            "historicalEvolution": "From Middle English awk 'turned the wrong way, backhanded', borrowed from Old Norse, plus the suffix -ward. It meant 'in the wrong direction' in the 1300s, then 'clumsy' by the 1500s, and the modern 'embarrassing, uncomfortable' social sense grew strong in the 19th and 20th centuries."
+          },
+          {
+            "term": "awkward silence",
+            "chinese": "尴尬的沉默；冷场",
+            "ipa": "/ˌɔkwɚd ˈsaɪləns/",
+            "originalMeaning": "A pause in conversation that makes everyone uncomfortable because nobody knows what to say next.",
+            "synonyms": [
+              "uncomfortable silence",
+              "dead air",
+              "lull"
+            ],
+            "antonyms": [
+              "easy conversation"
+            ],
+            "examples": [
+              "After his joke about the boss fell flat, there was a long awkward silence.",
+              "First dates are easier if you have a few questions ready to fill any awkward silences."
+            ],
+            "historicalEvolution": "A natural combination of awkward in its social sense with silence. It became a fixed, almost proverbial phrase in the 20th century, and is now a stock description in fiction and everyday talk."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɔk.wɚd/",
+          "fastIpa": "/ˈɑkwɚd/",
+          "carefulSpeakerGuide": "AWK-werd: two syllables, stress on the first. The first vowel is an open aw (or ah for many Americans). The second syllable is a weak r-colored schwa, never a full 'ward'. End with a clear d.",
+          "fastSpeechFeatures": [
+            "Many Americans with the cot-caught merger say AHK-werd with the vowel of 'lot'.",
+            "The k is often unreleased before w, so the two syllables flow together."
+          ],
+          "intonationAndChunking": "In that was AWK-ward, the word carries the main fall; in an awkward SI-lence, the noun takes the main stress.",
+          "keyDifference": "Reduce the second syllable to -werd; saying a full 'ward' with a clear vowel sounds foreign."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable), attributive and predicative",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "awkward",
+              "explanation": "Comparatives are usually more awkward and most awkward, though awkwarder is occasionally heard. Common frames: an awkward moment, feel awkward about something, it's awkward to ask. Word family: awkwardly, awkwardness. Learners sometimes say I am embarrassing when they mean I feel awkward or I am embarrassed."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of two coworkers standing side by side in an office elevator, both staring straight ahead and avoiding eye contact, one clutching a coffee cup tightly; medium shot, soft overhead light, uncomfortable body language. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈɑkwɚd/"
       }
     },
     {
       "id": "03",
       "word": "creepy",
       "chinese": "令人毛骨悚然的",
-      "ipa": "ˈkripi",
+      "ipa": "/ˈkripi/",
       "image": "vocab/creepy-people/03.webp",
       "analysis": {
-        "sense": "Making you feel uneasy and uncomfortable, as if something bad or strange is about to happen; often used for people whose behavior feels threatening.",
-        "definition": "Causing an unpleasant feeling of fear or unease; in everyday American English it very often describes a person whose staring, comments, or behavior feels sexually threatening or just wrong.",
-        "forms": [
-          "creepier",
-          "creepiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "creep",
-            "pos": "noun/verb",
-            "chinese": "怪人、猥琐男；爬行"
-          },
-          {
-            "word": "creepily",
-            "pos": "adverb",
-            "chinese": "令人发毛地"
-          },
-          {
-            "word": "creepiness",
-            "pos": "noun",
-            "chinese": "令人发毛的感觉"
-          }
-        ],
-        "synonyms": [
-          "eerie",
-          "spooky",
-          "unsettling"
-        ],
-        "antonyms": [
-          "comforting",
-          "friendly",
-          "normal"
-        ],
-        "confusables": [
-          "creep",
-          "sleepy"
-        ],
-        "examples": [
-          "That guy kept staring at us on the train — it was really creepy.",
-          "Don't be creepy; if she stops replying, take the hint."
-        ],
-        "history": "源自古英语 crēopan（爬行）衍生出的 creep，本义是『爬行感』；19 世纪起 creepy 用来形容那种像有东西在皮肤上爬的发毛感，后来成为形容人的核心词。",
-        "mnemonic": "creepy 的画面是小虫在皮肤上 creep（爬）：浑身发毛，就是 creepy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'creepy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语核心词，尤其常用来形容言行让人不舒服的男性；语气直白，说人时是明确负面评价。"
-        },
+        "translation": "令人毛骨悚然的；让人发毛的；猥琐的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "现代『形容人猥琐、让人不舒服』的用法在美国口语里最主流，是美式日常警告语的核心词。",
+          "explanation": "Yes — creepy is the everyday American word for a person whose staring, touching or comments make you feel unsafe, and also for eerie places.",
           "evidence": [
-            "美国日常说法 Don't be creepy",
-            "网络与校园语境里 a creepy guy 是固定表达"
+            "A creepy guy, a creepy old house and that's so creepy are extremely common in American speech.",
+            "The related noun creep is standard American slang for a man who behaves in a sexually unsettling way.",
+            "It is informal but not rude, so it works in conversation, reviews and journalism."
           ]
         },
+        "terms": [
+          {
+            "term": "creepy",
+            "chinese": "令人毛骨悚然的；让人发毛的",
+            "ipa": "/ˈkripi/",
+            "originalMeaning": "Causing an unpleasant feeling of fear or unease; about a person, behaving in a strange or sexually inappropriate way that makes others feel unsafe. Informal.",
+            "synonyms": [
+              "eerie",
+              "unsettling",
+              "sinister",
+              "skin-crawling"
+            ],
+            "antonyms": [
+              "reassuring",
+              "comforting",
+              "wholesome"
+            ],
+            "examples": [
+              "Some guy at the bar kept staring at us, and it was really creepy.",
+              "The abandoned amusement park looks creepy after dark."
+            ],
+            "historicalEvolution": "Formed from creep plus -y in the 19th century, first meaning 'creeping' and then 'causing a creeping sensation of the flesh', the feeling of fear. The sense of a person who is sexually unsettling grew in 20th-century American usage alongside the noun creep."
+          },
+          {
+            "term": "give someone the creeps",
+            "chinese": "让某人起鸡皮疙瘩；让人发毛",
+            "ipa": "/ˌɡɪv ˈsʌmˌwʌn ðə ˈkrips/",
+            "originalMeaning": "To make someone feel nervous, frightened or disgusted, especially in an eerie or uncomfortable way. Informal.",
+            "synonyms": [
+              "creep someone out",
+              "make someone's skin crawl",
+              "unnerve"
+            ],
+            "antonyms": [
+              "put someone at ease"
+            ],
+            "examples": [
+              "My new neighbor gives me the creeps; he always watches me park.",
+              "That doll with the cracked face gives my daughter the creeps."
+            ],
+            "historicalEvolution": "The creeps, meaning a shivering feeling of fear, is recorded from the mid-1800s and was popularized by Charles Dickens. Give someone the creeps became the usual frame for it."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkri pi",
-          "fastIpa": "ˈkripi",
-          "notes": "重音在第一音节；ee 读长音 /i/，别读成短促的『克里皮』。"
+          "slowIpa": "/ˈkri.pi/",
+          "fastIpa": "/ˈkripi/",
+          "carefulSpeakerGuide": "CREE-pee: two syllables, stress on the first. The k is aspirated, and the r follows straight after it without a vowel in between. The first vowel is long and tense.",
+          "fastSpeechFeatures": [
+            "In give me the creeps, me and the reduce: GIV-mee-thuh-CREEPS.",
+            "The final s in creeps is voiceless after p."
+          ],
+          "intonationAndChunking": "In that's so CREEP-y, the word takes the main falling stress; in he gives me the CREEPS, the stress lands on creeps.",
+          "keyDifference": "Do not insert a vowel between k and r (not ke-ree-pee); say the kr cluster in one movement."
         },
-        "usageNotes": "本帖主题词本尊：形容人时指其言行（盯人、搭讪、发暧昧消息）让人本能不适；形容地方或氛围时指阴森发毛，如 a creepy basement。名词 creep 可直接指『猥琐怪人』。"
+        "grammar": {
+          "structure": "Adjective (gradable), informal",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "creepy",
+              "explanation": "Forms: creepier, creepiest. Used before nouns (a creepy guy) and after linking verbs (he seems creepy). Word family: creep (verb and noun), creep out (phrasal verb), creepiness. Compare scared (how you feel) with creepy (what causes the feeling)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman on a nearly empty night bus glancing uneasily over her shoulder at a man several seats behind who is staring at her; medium shot from the aisle, dim sodium-orange street light through the windows. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈkripi/"
       }
     },
     {
       "id": "04",
       "word": "coarse",
       "chinese": "粗糙的；粗俗的",
-      "ipa": "kɔrs",
+      "ipa": "/kɔɹs/",
       "image": "vocab/creepy-people/04.webp",
       "analysis": {
-        "sense": "Rough in texture, or rude and vulgar in language and manners.",
-        "definition": "Rough or harsh in texture, like sandpaper; when used for people or language, it means crude, unrefined, and somewhat offensive.",
-        "forms": [
-          "coarser",
-          "coarsest"
-        ],
-        "wordFamily": [
-          {
-            "word": "coarsely",
-            "pos": "adverb",
-            "chinese": "粗糙地、粗俗地"
-          },
-          {
-            "word": "coarseness",
-            "pos": "noun",
-            "chinese": "粗糙、粗俗"
-          }
-        ],
-        "synonyms": [
-          "rough",
-          "crude",
-          "vulgar"
-        ],
-        "antonyms": [
-          "fine",
-          "smooth",
-          "refined"
-        ],
-        "confusables": [
-          "course",
-          "hoarse"
-        ],
-        "examples": [
-          "His coarse jokes made everyone at the table uncomfortable.",
-          "The fabric felt coarse against her skin."
-        ],
-        "history": "源自中古英语 cours（普通的、次等的），最初指质量低下的普通货，后来同时发展出『质地粗糙』和『言行粗俗』两个义项。",
-        "mnemonic": "coarse 和 course 同音：跑偏了正 course（轨道）的普通货，就是粗糙又粗俗的 coarse。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'coarse' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，写质地时无感情色彩；形容言行时是温和的批评，比 vulgar 轻。"
-        },
+        "translation": "粗俗的；粗鲁的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；与 course 完全同音是美式英语里经典的拼写易混点。",
+          "explanation": "Yes — coarse is understood everywhere for rough, vulgar language or manners, but in American speech it sounds somewhat literary; people more often say crude or vulgar.",
           "evidence": [
-            "美式拼写练习里 coarse vs. course 是经典题",
-            "日常搭配 coarse language（粗话）"
+            "Coarse language and coarse humor appear in American reviews and journalism, as in the coarsening of public discourse.",
+            "In everyday talk Americans tend to say crude, vulgar or gross instead.",
+            "The texture sense, as in coarse salt or coarse sandpaper, is very common on American product labels."
           ]
         },
+        "terms": [
+          {
+            "term": "coarse",
+            "chinese": "粗俗的；粗鲁的",
+            "ipa": "/kɔrs/",
+            "originalMeaning": "Of language, jokes or manners: rough, rude and lacking refinement, often in a mildly sexual or offensive way. Literally, having a rough texture or large grains.",
+            "synonyms": [
+              "crude",
+              "vulgar",
+              "uncouth",
+              "boorish"
+            ],
+            "antonyms": [
+              "refined",
+              "polite",
+              "genteel"
+            ],
+            "examples": [
+              "His coarse remarks about the waitress made the whole table uncomfortable.",
+              "The show's humor got coarser in later seasons, and many families stopped watching."
+            ],
+            "historicalEvolution": "Originally a spelling of course, in the sense of 'ordinary, in the usual course', around 1400. Ordinary cloth was rough, so the word came to mean rough in texture and then rough in manners; the spelling coarse settled in the 1600s."
+          },
+          {
+            "term": "coarse language",
+            "chinese": "粗话；粗俗的语言",
+            "ipa": "/ˌkɔrs ˈlæŋɡwɪdʒ/",
+            "originalMeaning": "Rude words and swearing; a fairly formal, polite way to refer to profanity, used in content ratings and reviews.",
+            "synonyms": [
+              "profanity",
+              "foul language",
+              "crude language",
+              "swearing"
+            ],
+            "antonyms": [
+              "clean language"
+            ],
+            "examples": [
+              "The movie is rated PG-13 for violence and some coarse language.",
+              "The coach apologized for the coarse language he used in the locker room."
+            ],
+            "historicalEvolution": "A combination of coarse in its 'unrefined' sense with language. Its use in content advisories made it a fixed, neutral label for swearing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kɔrs",
-          "fastIpa": "kɔrs",
-          "notes": "单音节，与 course 完全同音；美式发音带卷舌 r，别读成英式的 /kɔːs/。"
+          "slowIpa": "/kɔrs/",
+          "fastIpa": "/kɔɹs/",
+          "carefulSpeakerGuide": "KORSS: one syllable, sounds exactly like course. Open o followed by a strong American r, then a voiceless s, not z.",
+          "fastSpeechFeatures": [
+            "It is a homophone of course, so of course and coarse salt share the vowel.",
+            "The r is fully pronounced in General American, coloring the vowel."
+          ],
+          "intonationAndChunking": "In some COARSE LAN-guage, both words carry stress, with the main fall on LAN-.",
+          "keyDifference": "Keep the r and end with a voiceless s; do not drop the r or add a final vowel."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式无 r 读法，美式 /kɔrs/。形容人时 coarse 指粗鲁没教养，不专指猥琐；和同音词 course（课程、路线）拼写务必分清。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "coarse",
+              "explanation": "Forms: coarser, coarsest. Used for texture (coarse salt, coarse hair) and for manners or language (coarse jokes). Word family: coarsely, coarseness, coarsen (to become rougher or cruder). Do not confuse it with the noun course, which has the same sound."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a loud man at a sports bar leaning back and laughing at his own joke while two women at the next table exchange irritated, offended looks; medium shot, warm bar lighting, televisions blurred in the background. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/kɔɹs/"
       }
     },
     {
       "id": "05",
       "word": "sleazy",
       "chinese": "肮脏的；低劣的",
-      "ipa": "ˈslizi",
+      "ipa": "/ˈslizi/",
       "image": "vocab/creepy-people/05.webp",
       "analysis": {
-        "sense": "Dirty, cheap, and morally questionable; used for places, businesses, and men who seem dishonest or sexually inappropriate.",
-        "definition": "Low-quality, dirty, and dishonest in a way that feels immoral; a sleazy person, especially a man, seems untrustworthy and often sexually inappropriate.",
-        "forms": [
-          "sleazier",
-          "sleaziest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sleaze",
-            "pos": "noun",
-            "chinese": "肮脏下流的人或事"
-          },
-          {
-            "word": "sleazily",
-            "pos": "adverb",
-            "chinese": "下流地、卑劣地"
-          },
-          {
-            "word": "sleazeball",
-            "pos": "noun",
-            "chinese": "下流坯子（口语）"
-          }
-        ],
-        "synonyms": [
-          "seedy",
-          "shady",
-          "slimy"
-        ],
-        "antonyms": [
-          "upscale",
-          "respectable",
-          "clean"
-        ],
-        "confusables": [
-          "sleazy",
-          "easy"
-        ],
-        "examples": [
-          "He's a sleazy salesman who hits on every female customer.",
-          "They met at some sleazy bar on the edge of town."
-        ],
-        "history": "词源不确定，可能源自 Silesia（西里西亚）一词——当地出产的薄劣亚麻布曾是廉价次品的代名词，于是 sleazy 引申为『廉价低劣、道德可疑』。",
-        "mnemonic": "sleazy 听起来像 slimy + easy 的混合：又滑腻又随便，就是下流低劣的 sleazy。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'sleazy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语贬义词，形容男人时常带『好色又不老实』的意味；正式写作中少用。"
-        },
+        "translation": "下三滥的；猥琐的；低俗的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "形容『下流、卑劣』的用法在美国口语和新闻里极常见，如 sleazy salesman、sleazy motel。",
+          "explanation": "Yes — sleazy is a common American word for a man, business or place that seems cheap, dishonest and sexually seedy.",
           "evidence": [
-            "美国新闻标题里的 sleazy landlord",
-            "日常口语 He's so sleazy"
+            "Common American collocations: a sleazy motel, a sleazy lawyer, a sleazy guy hitting on someone.",
+            "The nouns sleaze, sleazebag and sleazeball are everyday American slang.",
+            "Informal but widely used in journalism, especially about politics and scandals."
           ]
         },
+        "terms": [
+          {
+            "term": "sleazy",
+            "chinese": "猥琐的；下三滥的",
+            "ipa": "/ˈslizi/",
+            "originalMeaning": "Dishonest, cheap and morally dubious, often with a sexual edge; used for men who make unwanted advances, for shady businesses and for run-down places. Informal.",
+            "synonyms": [
+              "seedy",
+              "sordid",
+              "disreputable",
+              "slimy"
+            ],
+            "antonyms": [
+              "respectable",
+              "classy",
+              "upstanding"
+            ],
+            "examples": [
+              "The landlord made sleazy comments every time she paid her rent.",
+              "We ended up spending the night at a sleazy motel off the highway."
+            ],
+            "historicalEvolution": "First recorded in the 1600s for thin, flimsy cloth, of uncertain origin; one guess links it to cloth from Silesia. The idea of something cheap and shoddy shifted to people and places, and the 'squalid, disreputable' sense became common in the mid-20th century."
+          },
+          {
+            "term": "sleazeball",
+            "chinese": "下流胚；猥琐男",
+            "ipa": "/ˈslizˌbɔl/",
+            "originalMeaning": "A person, usually a man, who is dishonest, slimy and sexually inappropriate. Informal and insulting.",
+            "synonyms": [
+              "sleazebag",
+              "creep",
+              "slimeball",
+              "lowlife"
+            ],
+            "antonyms": [
+              "gentleman"
+            ],
+            "examples": [
+              "Her new boss turned out to be a total sleazeball.",
+              "Don't buy a car from that sleazeball; he lied about the mileage."
+            ],
+            "historicalEvolution": "Formed in late 20th-century American slang from sleaze plus -ball, on the pattern of words like screwball and oddball."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈsli zi",
-          "fastIpa": "ˈslizi",
-          "notes": "重音在第一音节；ea 读长音 /i/，词尾 -zy 读 /zi/ 不是 /si/。"
+          "slowIpa": "/ˈsli.zi/",
+          "fastIpa": "/ˈslizi/",
+          "carefulSpeakerGuide": "SLEE-zee: two syllables, stress on the first. The middle consonant is a voiced z, not s. Start with a clean sl cluster with no vowel between s and l.",
+          "fastSpeechFeatures": [
+            "The z is fully voiced between the two vowels.",
+            "In sleazeball, the l at the end is a dark l."
+          ],
+          "intonationAndChunking": "In a SLEAZ-y MO-tel, both content words take stress, with the main fall on MO-.",
+          "keyDifference": "Voice the middle consonant: SLEE-zee, not SLEE-see."
         },
-        "usageNotes": "sleazy 是本帖形容『猥琐男』的第二核心词：creepy 强调让人发毛，sleazy 强调廉价下流、不老实。海报 gloss『低劣的』准确，比『低级的』更贴切。"
+        "grammar": {
+          "structure": "Adjective (gradable), informal",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "sleazy",
+              "explanation": "Forms: sleazier, sleaziest. Used before nouns and after linking verbs: The place felt sleazy. Word family: sleaze (uncountable noun for the quality, or countable for a person), sleazily, sleaziness, sleazebag, sleazeball."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a middle-aged man in a shiny suit leaning too close over a young woman's desk with a smirk while she leans back uncomfortably; office setting, medium shot, flat fluorescent light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈslizi/"
       }
     },
     {
       "id": "06",
       "word": "crude",
       "chinese": "粗糙的；粗鲁的",
-      "ipa": "krud",
+      "ipa": "/kɹud/",
       "image": "vocab/creepy-people/06.webp",
       "analysis": {
-        "sense": "Rude and offensive in a rough, unrefined way, especially about sexual jokes or language; also means raw or roughly made.",
-        "definition": "Offensive and unrefined, especially sexual humor or language; more generally, made or done in a simple, rough way without skill or polish.",
-        "forms": [
-          "cruder",
-          "crudest"
-        ],
-        "wordFamily": [
-          {
-            "word": "crudely",
-            "pos": "adverb",
-            "chinese": "粗鲁地、粗糙地"
-          },
-          {
-            "word": "crudeness",
-            "pos": "noun",
-            "chinese": "粗鲁、粗糙"
-          },
-          {
-            "word": "crude oil",
-            "pos": "noun",
-            "chinese": "原油"
-          }
-        ],
-        "synonyms": [
-          "vulgar",
-          "coarse",
-          "raw"
-        ],
-        "antonyms": [
-          "refined",
-          "polite",
-          "sophisticated"
-        ],
-        "confusables": [
-          "crude",
-          "rude"
-        ],
-        "examples": [
-          "He kept making crude jokes in front of the kids.",
-          "They built a crude shelter out of branches and tarps."
-        ],
-        "history": "源自拉丁语 crudus（生的、未加工的、带血的），和 cruor（血）同源；『生的』先引申为粗糙未加工，再引申为言行粗鲁未开化。",
-        "mnemonic": "crude 就是『生』的：没煮熟的肉粗糙，没教养的话粗鲁，都是 crude。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'crude' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏口语；形容笑话和语言时是明确批评，但程度比 obscene 轻。"
-        },
+        "translation": "粗俗的；下流的；粗糙的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；crude oil（原油）是美式能源新闻的高频固定搭配。",
+          "explanation": "Yes — crude is the everyday American word for jokes, gestures or language that are rudely sexual or bodily, and also for anything roughly made.",
           "evidence": [
-            "新闻搭配 crude oil prices",
-            "日常批评 crude jokes"
+            "Crude jokes, crude humor and a crude gesture are common in American speech and reviews.",
+            "The same word names crude oil, which is constantly in US business news.",
+            "Used the same way in British English, so it is natural rather than uniquely American."
           ]
         },
+        "terms": [
+          {
+            "term": "crude",
+            "chinese": "粗俗的；下流的",
+            "ipa": "/krud/",
+            "originalMeaning": "Offensive in a rough, unsophisticated way, especially about sex or bodily functions. Also: simple and roughly made, or in a raw, unprocessed state.",
+            "synonyms": [
+              "vulgar",
+              "coarse",
+              "lewd",
+              "tasteless"
+            ],
+            "antonyms": [
+              "refined",
+              "tasteful",
+              "sophisticated"
+            ],
+            "examples": [
+              "He made a crude gesture at the driver who cut him off.",
+              "The kids built a crude raft out of plastic bottles and rope."
+            ],
+            "historicalEvolution": "From Latin crudus 'raw, rough, bloody', related to cruor 'blood'. It entered English in the late 1300s meaning raw or unripe, and the senses 'rough, unpolished' and later 'vulgar' followed."
+          },
+          {
+            "term": "crude humor",
+            "chinese": "低俗笑话；粗俗幽默",
+            "ipa": "/ˌkrud ˈhjumɚ/",
+            "originalMeaning": "Jokes based on sex, bodily functions or insults, rather than wit; a standard phrase in American movie ratings and reviews.",
+            "synonyms": [
+              "toilet humor",
+              "bathroom humor",
+              "lowbrow comedy"
+            ],
+            "antonyms": [
+              "sophisticated humor",
+              "dry wit"
+            ],
+            "examples": [
+              "The movie is rated PG-13 for crude humor and brief language.",
+              "My brothers love crude humor, but my mom hates it at dinner."
+            ],
+            "historicalEvolution": "A combination of crude in its 'vulgar' sense with humor. It became a fixed phrase in American culture through content descriptors for films and TV shows."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "krud",
-          "fastIpa": "krud",
-          "notes": "单音节；u 读长音 /u/，开头 cr 连读别加元音读成『克鲁德』两拍。"
+          "slowIpa": "/krud/",
+          "fastIpa": "/kɹud/",
+          "carefulSpeakerGuide": "KROOD: one syllable. The k and r form a tight cluster with no vowel between them. The vowel is a long oo as in food, and the final d must be voiced.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased before a consonant, as in crude joke.",
+            "Lip rounding for the oo starts already on the r."
+          ],
+          "intonationAndChunking": "In some CRUDE HU-mor, the main fall is on HU-, with crude still stressed.",
+          "keyDifference": "End with a voiced d so it does not sound like a crude t; keep the vowel long."
         },
-        "usageNotes": "crude jokes 特指带性暗示的粗俗笑话，是职场里最容易踩线的那类玩笑；形容人时 crude 指粗鲁没教养，不专指好色。"
+        "grammar": {
+          "structure": "Adjective (gradable); also an uncountable noun for crude oil",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "crude",
+              "explanation": "Forms: cruder, crudest. Used before nouns (crude jokes) and after linking verbs (his humor was crude). Word family: crudely, crudeness, crudity. As a noun, crude means crude oil: the price of crude."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young man at a backyard party laughing and making a rude hand gesture while a nearby couple frowns in disapproval; medium shot, late-afternoon sunlight, casual summer setting, gesture partly obscured. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/kɹud/"
       }
     },
     {
       "id": "07",
       "word": "shifty",
       "chinese": "狡滑的；不可靠的",
-      "ipa": "ˈʃɪfti",
+      "ipa": "/ˈʃɪfti/",
       "image": "vocab/creepy-people/07.webp",
       "analysis": {
-        "sense": "Looking or behaving as if you are hiding something; not to be trusted.",
-        "definition": "Appearing dishonest or evasive, especially in the way someone moves their eyes or avoids giving straight answers; used for people who seem to be hiding something.",
-        "forms": [
-          "shiftier",
-          "shiftiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "shift",
-            "pos": "verb/noun",
-            "chinese": "移动；轮班"
-          },
-          {
-            "word": "shiftily",
-            "pos": "adverb",
-            "chinese": "鬼祟地"
-          },
-          {
-            "word": "shiftiness",
-            "pos": "noun",
-            "chinese": "狡滑"
-          }
-        ],
-        "synonyms": [
-          "evasive",
-          "sneaky",
-          "devious"
-        ],
-        "antonyms": [
-          "honest",
-          "straightforward",
-          "trustworthy"
-        ],
-        "confusables": [
-          "shifty",
-          "fifty"
-        ],
-        "examples": [
-          "He gave me a shifty look and changed the subject.",
-          "The salesman seemed shifty, so I walked away from the deal."
-        ],
-        "history": "由 shift（移动、变换）加 -y 构成，字面是『总在变换的』：眼神游移、说辞多变，自然引申为狡滑、靠不住，19 世纪起在英语里流行。",
-        "mnemonic": "shifty 的人眼神和说法一直在 shift（变换）：飘忽不定，就是狡滑。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'shifty' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，多形容眼神和举止；语气带怀疑但不算重话。"
-        },
+        "translation": "鬼鬼祟祟的；贼眉鼠眼的；靠不住的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；shifty-eyed 是两地都常见的固定搭配。",
+          "explanation": "Yes — shifty is understood by Americans for someone who looks evasive and untrustworthy, though in casual speech sketchy or shady is more common.",
           "evidence": [
-            "固定搭配 shifty eyes / shifty-eyed",
-            "日常说法 He looks shifty"
+            "Fixed phrases like shifty eyes and a shifty-looking guy are familiar in American fiction and crime reporting.",
+            "Younger Americans more often say sketchy or shady about suspicious people.",
+            "Common in British English too, so it is not distinctively American."
           ]
         },
+        "terms": [
+          {
+            "term": "shifty",
+            "chinese": "鬼鬼祟祟的；靠不住的",
+            "ipa": "/ˈʃɪfti/",
+            "originalMeaning": "Looking or acting as if you are hiding something or being dishonest, especially through restless eyes or evasive answers. Informal.",
+            "synonyms": [
+              "evasive",
+              "furtive",
+              "sketchy",
+              "untrustworthy"
+            ],
+            "antonyms": [
+              "open",
+              "candid",
+              "straightforward"
+            ],
+            "examples": [
+              "The guy selling watches out of his trunk looked a little shifty.",
+              "When I asked where the money went, he got all shifty and changed the subject."
+            ],
+            "historicalEvolution": "From shift 'a trick or expedient' plus -y. In the 1500s it meant resourceful, full of tricks, and by the 1800s it had come to mean evasive and untrustworthy in appearance."
+          },
+          {
+            "term": "shifty-eyed",
+            "chinese": "眼神闪烁的；贼眉鼠眼的",
+            "ipa": "/ˈʃɪftiˌaɪd/",
+            "originalMeaning": "Having eyes that keep moving and avoid direct contact, in a way that suggests guilt or dishonesty.",
+            "synonyms": [
+              "furtive",
+              "evasive",
+              "shifty-looking"
+            ],
+            "antonyms": [
+              "clear-eyed",
+              "direct"
+            ],
+            "examples": [
+              "A shifty-eyed man kept glancing at the cash register.",
+              "The witness was shifty-eyed and nervous on the stand."
+            ],
+            "historicalEvolution": "A compound of shifty and eyed, recorded from the 19th century, building on the old belief that a liar cannot meet your eyes."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃɪf ti",
-          "fastIpa": "ˈʃɪfti",
-          "notes": "重音在第一音节；sh 读 /ʃ/，i 读短音 /ɪ/，别读成『西夫提』。"
+          "slowIpa": "/ˈʃɪf.ti/",
+          "fastIpa": "/ˈʃɪfti/",
+          "carefulSpeakerGuide": "SHIF-tee: two syllables, stress on the first. Use the short i of 'ship', not a long ee. The ft cluster needs both sounds, and the t stays a real t after f.",
+          "fastSpeechFeatures": [
+            "The t is not flapped here because it follows f.",
+            "In shifty-eyed, the final y links straight into eyed: SHIF-tee-YIDE."
+          ],
+          "intonationAndChunking": "In a SHIFT-y-looking GUY, the main fall lands on guy, with shifty also stressed.",
+          "keyDifference": "Keep the first vowel short and lax; SHEEF-tee sounds wrong."
         },
-        "usageNotes": "⚠️ 海报 IPA 首字母误写成 j 的音，正确为 /ʃ/。shifty 最典型的画面是 shifty eyes（眼神游移不定），形容的是『像在撒谎』，不涉及好色义。"
+        "grammar": {
+          "structure": "Adjective (gradable), informal",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "shifty",
+              "explanation": "Forms: shiftier, shiftiest. Common frames: look shifty, a shifty character, get shifty (become evasive). Word family: shiftily, shiftiness. It is not related in meaning to the work shift."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in a hooded jacket standing in a convenience store aisle, eyes darting sideways toward the cashier while his hand hovers near his pocket; medium close-up, harsh fluorescent store lighting. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈʃɪfti/"
       }
     },
     {
       "id": "08",
       "word": "vulgar",
       "chinese": "粗俗的；庸俗的",
-      "ipa": "ˈvʌlɡɚ",
+      "ipa": "/ˈvʌɫɡɚ/",
       "image": "vocab/creepy-people/08.webp",
       "analysis": {
-        "sense": "Rude, offensive, and lacking good taste, especially about sexual language or jokes.",
-        "definition": "Offensive and in bad taste, especially language or humor about sex; more broadly, showy and lacking refinement, as in expensive taste displayed without class.",
-        "forms": [
-          "more vulgar",
-          "most vulgar"
-        ],
-        "wordFamily": [
-          {
-            "word": "vulgarity",
-            "pos": "noun",
-            "chinese": "粗俗、下流"
-          },
-          {
-            "word": "vulgarly",
-            "pos": "adverb",
-            "chinese": "粗俗地"
-          }
-        ],
-        "synonyms": [
-          "crude",
-          "obscene",
-          "tacky"
-        ],
-        "antonyms": [
-          "tasteful",
-          "refined",
-          "classy"
-        ],
-        "confusables": [
-          "vulgar",
-          "bulgar"
-        ],
-        "examples": [
-          "He was fired for sending vulgar messages to coworkers.",
-          "The decorations were loud, gold, and honestly kind of vulgar."
-        ],
-        "history": "源自拉丁语 vulgaris（平民的、大众的），来自 vulgus（平民大众）；最初只是『通俗的』，后来贵族视角让它滑向『粗俗、没品味』，是典型的词义贬降。",
-        "mnemonic": "vulgar 的老祖宗是『平民的』：被贵族看不起，就慢慢变成了粗俗庸俗。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'vulgar' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式，新闻和评论里常用；形容语言时程度介于 crude 和 obscene 之间。"
-        },
+        "translation": "粗俗的；下流的；庸俗的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音词尾带卷舌 /ɚ/，与英式读法不同。",
+          "explanation": "Yes — vulgar is standard American English for crude, sexual or profane language and gestures, and in a more formal register for showy bad taste.",
           "evidence": [
-            "美式读法 /ˈvʌlɡɚ/ 词尾卷舌",
-            "日常搭配 vulgar jokes / vulgar language"
+            "Vulgar language, a vulgar gesture and vulgar jokes are common in American schools' rules, news and reviews.",
+            "The 'showy, tasteless' sense, as in vulgar displays of wealth, sounds more formal or literary.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "vulgar",
+            "chinese": "粗俗的；下流的",
+            "ipa": "/ˈvʌlɡɚ/",
+            "originalMeaning": "Rude and offensive, especially in referring to sex or the body in a crude way; also, showing a lack of good taste, as in flashy displays of money.",
+            "synonyms": [
+              "crude",
+              "coarse",
+              "obscene",
+              "tasteless"
+            ],
+            "antonyms": [
+              "refined",
+              "tasteful",
+              "polite"
+            ],
+            "examples": [
+              "The principal sent him home for writing something vulgar on the whiteboard.",
+              "Some people found the gold-plated sports car a bit vulgar."
+            ],
+            "historicalEvolution": "From Latin vulgaris 'of the common people', from vulgus 'the crowd'. In the late 1300s it meant common or ordinary, as in vulgar tongue for everyday language; by the 1600s it meant lacking refinement, and the sense 'crudely indecent' developed later."
+          },
+          {
+            "term": "vulgar language",
+            "chinese": "粗话；脏话",
+            "ipa": "/ˌvʌlɡɚ ˈlæŋɡwɪdʒ/",
+            "originalMeaning": "Swear words and crude sexual or bodily expressions; a formal label often used in rules and policies.",
+            "synonyms": [
+              "profanity",
+              "foul language",
+              "obscenities"
+            ],
+            "antonyms": [
+              "clean language",
+              "polite speech"
+            ],
+            "examples": [
+              "The pool's rules ban running, glass bottles and vulgar language.",
+              "The streamer was suspended for using vulgar language on air."
+            ],
+            "historicalEvolution": "A combination of vulgar in its 'offensive' sense with language, used widely in American codes of conduct and broadcast standards."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈvʌl ɡɚ",
-          "fastIpa": "ˈvʌlɡɚ",
-          "notes": "重音在第一音节；词尾 -gar 美式读 /ɡɚ/ 带卷舌，海报标音为英式无 r 读法，已按美式订正。"
+          "slowIpa": "/ˈvʌl.ɡɚ/",
+          "fastIpa": "/ˈvʌɫɡɚ/",
+          "carefulSpeakerGuide": "VUL-gur: two syllables, stress on the first. Start with a real v, with top teeth on the lower lip, not a w. The l is dark. The second syllable is a weak r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The l before g is dark, pronounced with the back of the tongue raised.",
+            "The ending -gar reduces to an r-colored schwa."
+          ],
+          "intonationAndChunking": "In VUL-gar LAN-guage, the main fall lands on LAN-.",
+          "keyDifference": "Use a true v, not w, and keep the l before g; do not say WUL-ga."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式读法，美式 /ˈvʌlɡɚ/。vulgar 有两副面孔：语言下流（vulgar jokes）和品味庸俗（vulgar display of wealth 炫富），看搭配区分。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "vulgar",
+              "explanation": "Comparatives are usually more vulgar and most vulgar. Word family: vulgarity (countable for a rude word, uncountable for the quality), vulgarly, vulgarize. Phrases: vulgar language, a vulgar gesture, a vulgar display of wealth."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a school hallway where a teacher points sternly at a crude drawing scribbled on a locker, its contents not visible, while two teenage boys smirk nearby; medium shot, daylight from windows. No illustration, no readable text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈvʌɫɡɚ/"
       }
     },
     {
       "id": "09",
       "word": "slimy",
       "chinese": "黏滑的；谄媚的",
-      "ipa": "ˈslaɪmi",
+      "ipa": "/ˈslaɪmi/",
       "image": "vocab/creepy-people/09.webp",
       "analysis": {
-        "sense": "Covered in slime; as an insult, describes a person who is overly flattering and dishonest in a way that feels disgusting.",
-        "definition": "Covered with or resembling slime; figuratively, a person who is unpleasantly friendly, flattering, and dishonest — the kind of smooth talker who makes your skin crawl.",
-        "forms": [
-          "slimier",
-          "slimiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "slime",
-            "pos": "noun",
-            "chinese": "黏液"
-          },
-          {
-            "word": "sliminess",
-            "pos": "noun",
-            "chinese": "黏滑、谄媚"
-          }
-        ],
-        "synonyms": [
-          "sleazy",
-          "oily",
-          "unctuous"
-        ],
-        "antonyms": [
-          "genuine",
-          "upfront",
-          "clean"
-        ],
-        "confusables": [
-          "slightly"
-        ],
-        "examples": [
-          "That slimy car salesman kept calling me 'buddy' and dodging my questions.",
-          "The rocks near the water were slimy and hard to grip."
-        ],
-        "history": "由 slime（黏液，源自古英语 slīm）加 -y 构成；黏液的触感引申到人身上，就是那种油滑谄媚、让人起鸡皮疙瘩的讨好。",
-        "mnemonic": "slimy 的人像抹了 slime（黏液）：抓不住、滑溜溜，还让人恶心。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'slimy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语贬义词，形容人时指油滑谄媚、不真诚；是本帖里『油腻猥琐』的代表词。"
-        },
+        "translation": "虚伪谄媚的；油腻的；黏滑的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国口语里形容推销员、政客的 slimy 是高频骂法。",
+          "status": "american",
+          "explanation": "Yes — Americans commonly call a fake, overly flattering and untrustworthy person slimy, and the noun slimeball is everyday slang.",
           "evidence": [
-            "日常说法 a slimy salesman",
-            "儿童史莱姆玩具也叫 slime，同源"
+            "A slimy salesman, a slimy politician and a slimy ex are common American insults.",
+            "Slimeball is widely used in American speech for a disgusting, dishonest person.",
+            "The literal sense, as in slimy slugs or slimy hands, is used in all English."
           ]
         },
+        "terms": [
+          {
+            "term": "slimy",
+            "chinese": "虚伪谄媚的；黏滑的",
+            "ipa": "/ˈslaɪmi/",
+            "originalMeaning": "Of a person: unpleasantly smooth, flattering and dishonest, in a way that feels disgusting. Literally, covered with or like slime. Informal and insulting.",
+            "synonyms": [
+              "oily",
+              "smarmy",
+              "sleazy",
+              "unctuous"
+            ],
+            "antonyms": [
+              "sincere",
+              "genuine",
+              "upfront"
+            ],
+            "examples": [
+              "The slimy recruiter kept calling her 'sweetheart' and promising a raise that never came.",
+              "The rocks by the creek were slimy with algae, so we had to walk carefully."
+            ],
+            "historicalEvolution": "From slime, Old English slim, plus -y, recorded in the 1300s for things covered in mud or ooze. The figurative sense of a repulsive, morally dirty person developed early, and the modern 'slick, fake and flattering' use is common in 20th-century American slang."
+          },
+          {
+            "term": "slimeball",
+            "chinese": "人渣；下三滥",
+            "ipa": "/ˈslaɪmˌbɔl/",
+            "originalMeaning": "A dishonest, morally repellent person, especially a man who manipulates or exploits others. Informal and insulting.",
+            "synonyms": [
+              "sleazeball",
+              "scumbag",
+              "creep",
+              "dirtbag"
+            ],
+            "antonyms": [
+              "stand-up guy"
+            ],
+            "examples": [
+              "That slimeball sold my grandmother a warranty she didn't need.",
+              "In the movie he plays a slimeball producer who takes credit for everyone's work."
+            ],
+            "historicalEvolution": "A late 20th-century American slang compound of slime and -ball, like sleazeball and screwball."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈslaɪ mi",
-          "fastIpa": "ˈslaɪmi",
-          "notes": "重音在第一音节；i 读双元音 /aɪ/，别读成 /i/ 的『斯利米』。"
+          "slowIpa": "/ˈslaɪ.mi/",
+          "fastIpa": "/ˈslaɪmi/",
+          "carefulSpeakerGuide": "SLY-mee: two syllables, stress on the first. The first vowel is the long i of 'my'. Start with sl, with no vowel between the s and the l.",
+          "fastSpeechFeatures": [
+            "The m links straight into the final ee.",
+            "In slimeball, the final l is dark."
+          ],
+          "intonationAndChunking": "In a SLIM-y SALES-man, the main fall is on SALES-.",
+          "keyDifference": "Keep the diphthong in the first syllable: SLY-mee, not SLEE-mee or SLIM-ee."
         },
-        "usageNotes": "⚠️ 海报 IPA 完全乱码（写成 starmi），标准美式 /ˈslaɪmi/。slimy 形容人 = 油滑谄媚、假热情，和 greasy 的『油腻』义接近，但 slimy 更强调让人恶心的不真诚。另注意：slimy 的本义是『表面黏滑的』，说食物变质时摸上去黏滑，见《食物变质》主题的 slimy，与本条的人喻义不要互相替换。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "slimy",
+              "explanation": "Forms: slimier, slimiest. Used before nouns (a slimy lawyer) and after linking verbs (the floor was slimy). Word family: slime (uncountable noun), slimeball, sliminess. Note the spelling: the final e of slime drops before -y."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a used-car salesman with slicked-back hair and an exaggerated grin, hand on a hesitant young customer's shoulder as he gestures toward a car on a dealership lot; medium shot, harsh midday sun. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈslaɪmi/"
       }
     },
     {
       "id": "10",
       "word": "obscene",
       "chinese": "淫秽的；可憎的",
-      "ipa": "əbˈsin",
+      "ipa": "/əbˈsin/",
       "image": "vocab/creepy-people/10.webp",
       "analysis": {
-        "sense": "Offensive or disgusting by accepted standards of decency, especially about sex; also used for amounts so large they feel wrong.",
-        "definition": "Extremely offensive in a sexual way, beyond what society accepts in public; also used loosely for anything shockingly excessive, like an obscene amount of money.",
-        "forms": [
-          "more obscene",
-          "most obscene"
-        ],
-        "wordFamily": [
-          {
-            "word": "obscenity",
-            "pos": "noun",
-            "chinese": "淫秽、下流话"
-          },
-          {
-            "word": "obscenely",
-            "pos": "adverb",
-            "chinese": "淫秽地；惊人地"
-          }
-        ],
-        "synonyms": [
-          "indecent",
-          "filthy",
-          "lewd"
-        ],
-        "antonyms": [
-          "decent",
-          "clean",
-          "proper"
-        ],
-        "confusables": [
-          "obscene",
-          "obscure"
-        ],
-        "examples": [
-          "He was banned from the forum for posting obscene content.",
-          "They paid an obscene amount of money for that tiny apartment."
-        ],
-        "history": "源自拉丁语 obscenus（不祥的、令人厌恶的），16 世纪进入英语后专指违背道德尺度的性内容，后来成为美国法律里判断色情内容的关键词之一。",
-        "mnemonic": "obscene 想成 off-scene：不该搬上 scene（台面）的东西，就是淫秽的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'obscene' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏正式，法律和新闻常用（obscenity 是法律概念）；日常口语里也可夸张地形容金额大得离谱。"
-        },
+        "translation": "淫秽的；猥亵的；过分得离谱的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国最高法院判例围绕 obscenity 展开，是美式法律英语关键词。",
+          "explanation": "Yes — obscene is standard American English for sexually offensive material or gestures, and is very commonly used for amounts of money that seem morally excessive.",
           "evidence": [
-            "美国法律术语 obscene material",
-            "口语夸张用法 an obscene amount of money"
+            "US law and courts use obscene and obscenity, as in obscene material and obscenity laws.",
+            "An obscene amount of money and obscene profits are frequent in American news and conversation.",
+            "Making an obscene gesture usually means giving someone the middle finger."
           ]
         },
+        "terms": [
+          {
+            "term": "obscene",
+            "chinese": "淫秽的；猥亵的",
+            "ipa": "/əbˈsin/",
+            "originalMeaning": "Offensive by accepted standards of decency, especially in showing or describing sex explicitly; also, so excessive that it seems morally wrong.",
+            "synonyms": [
+              "indecent",
+              "lewd",
+              "pornographic",
+              "outrageous"
+            ],
+            "antonyms": [
+              "decent",
+              "clean",
+              "modest"
+            ],
+            "examples": [
+              "He was fined for shouting obscene insults at the referee.",
+              "The CEO's bonus was obscene compared with what the workers made."
+            ],
+            "historicalEvolution": "From French obscène and Latin obscenus 'offensive, ill-omened', of uncertain origin, entering English in the 1590s. The legal sense of sexually explicit material grew from the 19th century, and the exaggerated sense of 'outrageously excessive' became common in the 20th."
+          },
+          {
+            "term": "obscene gesture",
+            "chinese": "下流手势",
+            "ipa": "/əbˌsin ˈdʒɛstʃɚ/",
+            "originalMeaning": "A rude hand sign meant to insult, especially the raised middle finger. Neutral, slightly formal reporting language.",
+            "synonyms": [
+              "rude gesture",
+              "the finger",
+              "flipping someone off"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The driver made an obscene gesture and sped away.",
+              "The pitcher was suspended for making an obscene gesture at fans."
+            ],
+            "historicalEvolution": "A descriptive combination common in police reports, sports news and school discipline, where writers avoid naming the gesture directly."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "əb ˈsin",
-          "fastIpa": "əbˈsin",
-          "notes": "重音在第二音节；词首读弱化 /əb/，sc 读 /s/ 不读 /sk/。"
+          "slowIpa": "/əb.ˈsin/",
+          "fastIpa": "/əbˈsin/",
+          "carefulSpeakerGuide": "ub-SEEN: two syllables, stress on the second. The first syllable is a weak schwa (some speakers say ahb-). The second rhymes with scene and ends in a clear n.",
+          "fastSpeechFeatures": [
+            "The b is often unreleased before s.",
+            "Some Americans use a full ah vowel in the first syllable: ahb-SEEN."
+          ],
+          "intonationAndChunking": "In an ob-SCENE a-MOUNT of MON-ey, the main fall lands on money, with obscene also strongly stressed.",
+          "keyDifference": "Stress the second syllable; OB-scene with first-syllable stress is wrong."
         },
-        "usageNotes": "⚠️ 海报 gloss 第二义误写『可惜的』，应为『可憎的』（令人厌恶），卡面已订正。obscene 是本帖涉性词汇里程度最重的一个，且带法律色彩，正式场合慎用。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "obscene",
+              "explanation": "Comparatives are more obscene and most obscene. Word family: obscenity (uncountable for the quality, countable for an obscene word: shouting obscenities), obscenely (obscenely rich). Used for material, language, gestures and excessive amounts."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young woman on a city sidewalk recoiling in shock and disgust from her phone after receiving an offensive message from a stranger, screen angled away from the camera; medium close-up, overcast daylight. No illustration, no visible screen content, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/əbˈsin/"
       }
     },
     {
       "id": "11",
       "word": "greasy",
       "chinese": "油腻的；圆滑的",
-      "ipa": "ˈɡrisi",
+      "ipa": "/ˈɡrisi/",
       "image": "vocab/creepy-people/11.webp",
       "analysis": {
-        "sense": "Covered in or full of grease; about a person, unpleasantly smooth and insincere, like a pushy salesman.",
-        "definition": "Covered with grease or oil, or containing a lot of it; used about a person, it means smooth-talking and insincere in a way that feels unpleasantly slick.",
-        "forms": [
-          "greasier",
-          "greasiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "grease",
-            "pos": "noun/verb",
-            "chinese": "油脂；涂油"
-          },
-          {
-            "word": "greasiness",
-            "pos": "noun",
-            "chinese": "油腻"
-          }
-        ],
-        "synonyms": [
-          "oily",
-          "slimy",
-          "slick"
-        ],
-        "antonyms": [
-          "dry",
-          "genuine",
-          "upfront"
-        ],
-        "confusables": [
-          "easy"
-        ],
-        "examples": [
-          "A greasy guy at the bar kept trying to buy her drinks.",
-          "The pizza was so greasy it soaked through the box."
-        ],
-        "history": "由 grease（油脂，源自古法语 graisse、拉丁语 crassus『肥厚的』）加 -y 构成；油脂的滑腻感引申到人身上，就是油滑、不真诚。",
-        "mnemonic": "greasy 的人满身 grease（油）：头发油、话也油，滑得让人想躲。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'greasy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，本义说食物和头发油腻；形容人时是明确的贬义，指油滑讨好。"
-        },
+        "translation": "油腻的；油滑的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国快餐语境 greasy food 是高频搭配，形容人的用法两地都懂。",
+          "explanation": "Yes for oily food, hair, skin and hands; but for an insincere, smooth-talking person Americans more often say slick, smarmy or slimy, and greasy usually suggests a grimy, unwashed look rather than the Chinese idea of a self-satisfied middle-aged man.",
           "evidence": [
-            "日常搭配 greasy food / greasy hair",
-            "形容人 a greasy salesman"
+            "Greasy fries, greasy hair and greasy fingers are everyday American phrases.",
+            "A greasy salesman is understood, but slick salesman and smarmy guy are the more common descriptions of insincere charm.",
+            "Greasy spoon is a distinctively American name for a cheap diner."
           ]
         },
+        "terms": [
+          {
+            "term": "greasy",
+            "chinese": "油腻的；油滑的",
+            "ipa": "/ˈɡrisi/",
+            "originalMeaning": "Covered with or containing a lot of grease or oil; about a person, looking unwashed and oily, or being unpleasantly smooth and insincere.",
+            "synonyms": [
+              "oily",
+              "slick",
+              "smarmy",
+              "grimy"
+            ],
+            "antonyms": [
+              "clean",
+              "fresh",
+              "sincere"
+            ],
+            "examples": [
+              "His hair looked greasy, like he hadn't showered in days.",
+              "I love the greasy burgers at that place, but I always regret them later."
+            ],
+            "historicalEvolution": "From grease plus -y, recorded around 1500; grease came from Old French craisse, from Latin crassus 'thick, fat'. Figurative uses for flattering or underhanded people followed, building on the image of something slippery."
+          },
+          {
+            "term": "greasy spoon",
+            "chinese": "廉价小餐馆；苍蝇馆子",
+            "ipa": "/ˌɡrisi ˈspun/",
+            "originalMeaning": "A small, cheap, often run-down diner serving fried food; informal and usually affectionate in American speech.",
+            "synonyms": [
+              "diner",
+              "dive",
+              "hole-in-the-wall"
+            ],
+            "antonyms": [
+              "fine-dining restaurant"
+            ],
+            "examples": [
+              "We grabbed eggs and hash browns at a greasy spoon near the highway.",
+              "That greasy spoon downtown has the best pancakes in the city."
+            ],
+            "historicalEvolution": "American slang recorded from the early 20th century, from the idea that the cutlery in such places is never quite clean."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡri si",
-          "fastIpa": "ˈɡrisi",
-          "notes": "重音在第一音节；美式多读 /ˈɡrisi/，也有人读 /ˈɡrizi/，两种都被接受，卡面取前者。"
+          "slowIpa": "/ˈɡri.si/",
+          "fastIpa": "/ˈɡrisi/",
+          "carefulSpeakerGuide": "GREE-see: two syllables, stress on the first. Most Americans use a voiceless s in the middle; in the South many say GREE-zee, which is also correct.",
+          "fastSpeechFeatures": [
+            "The middle consonant is s for most speakers and z for many Southern speakers.",
+            "In greasy spoon, the y links smoothly into the s of spoon."
+          ],
+          "intonationAndChunking": "In a GREAS-y SPOON, the main fall is on SPOON.",
+          "keyDifference": "Keep the gr cluster tight with no vowel between g and r, and the first vowel long: GREE-, not GRI-."
         },
-        "usageNotes": "中文网络说的『油腻中年』和 greasy guy 的画面高度重合：外形油、言行更油。注意它和 slimy 的分工：greasy 偏外形和油滑感，slimy 偏谄媚恶心。食物义（油大、吃起来腻）见《食物口感》《描述味道》主题的 greasy。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "greasy",
+              "explanation": "Forms: greasier, greasiest. Used for food (greasy fries), body (greasy hair), surfaces (a greasy pan) and people's manner. Word family: grease (uncountable noun and verb), greasiness. Elbow grease means hard physical effort."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a smug man with oily, slicked-back hair leaning on a diner counter, winking at an unimpressed waitress who is pouring coffee; medium shot, warm diner lighting, chrome and vinyl booths behind. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈɡrisi/"
       }
     },
     {
       "id": "12",
       "word": "perverted",
       "chinese": "变态的；歪曲的",
-      "ipa": "pɚˈvɝtɪd",
+      "ipa": "/pɚˈvɝɾɪd/",
       "image": "vocab/creepy-people/12.webp",
       "analysis": {
-        "sense": "Sexually abnormal or unacceptable in a disturbing way; also, twisted away from what is right or intended.",
-        "definition": "Having sexual interests or behavior that people consider abnormal and disturbing; more broadly, distorted or corrupted from its original, proper form.",
-        "forms": [
-          "more perverted",
-          "most perverted"
-        ],
-        "wordFamily": [
-          {
-            "word": "pervert",
-            "pos": "noun/verb",
-            "chinese": "变态者；歪曲"
-          },
-          {
-            "word": "perversion",
-            "pos": "noun",
-            "chinese": "变态；歪曲"
-          },
-          {
-            "word": "perversely",
-            "pos": "adverb",
-            "chinese": "反常地"
-          }
-        ],
-        "synonyms": [
-          "twisted",
-          "depraved",
-          "sick"
-        ],
-        "antonyms": [
-          "normal",
-          "healthy",
-          "wholesome"
-        ],
-        "confusables": [
-          "perverted",
-          "converted"
-        ],
-        "examples": [
-          "He made a perverted comment that made everyone go silent.",
-          "That's a perverted version of what the law was meant to do."
-        ],
-        "history": "源自拉丁语 pervertere（彻底翻转、颠覆），per-（完全）加 vertere（转）；『被彻底扭转的』先指思想被歪曲，后专指性心理扭曲。",
-        "mnemonic": "perverted = 被 per-（彻底）vert（翻转）过的：整个翻面扭曲了，就是变态。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'perverted' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性偏重口的贬义词，指控性很强；名词 pervert 直接骂人时非常冒犯，非正式玩笑场合才偶尔出现。"
-        },
+        "translation": "变态的；性变态的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音两个 r 都卷舌，是典型的美式连读样本。",
+          "explanation": "Yes — perverted is understood everywhere for disturbing sexual behavior, but in casual American speech people more often use the nouns pervert or perv, or say creepy.",
           "evidence": [
-            "美式读法 /pɚˈvɝtɪd/ 双卷舌",
-            "法律与新闻里 perverted justice 等搭配"
+            "Calling someone a pervert or a perv is the most common informal American usage.",
+            "Perverted also appears in formal phrases like a perverted sense of justice, meaning twisted or corrupted.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "perverted",
+            "chinese": "变态的；性变态的",
+            "ipa": "/pɚˈvɝtɪd/",
+            "originalMeaning": "Having or showing sexual interests or behavior that are considered abnormal and offensive; more broadly, twisted away from what is right, natural or originally intended.",
+            "synonyms": [
+              "deviant",
+              "depraved",
+              "twisted",
+              "sick"
+            ],
+            "antonyms": [
+              "wholesome",
+              "normal",
+              "decent"
+            ],
+            "examples": [
+              "The police warned parents about a man sending perverted messages to teenagers online.",
+              "The dictator had a perverted idea of what justice meant."
+            ],
+            "historicalEvolution": "From the verb pervert, from Latin pervertere 'turn around, overturn, corrupt' (per- 'away, wrongly' plus vertere 'to turn'), in English since the late 1300s. The sexual sense of pervert and perverted became prominent in late 19th-century psychology and medicine."
+          },
+          {
+            "term": "pervert",
+            "chinese": "变态；色狼",
+            "ipa": "/ˈpɝvɚt/",
+            "originalMeaning": "A person whose sexual behavior is considered abnormal and offensive. Insulting; the short form perv is very informal.",
+            "synonyms": [
+              "perv",
+              "creep",
+              "deviant",
+              "lecher"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She yelled 'Pervert!' when she caught him taking photos up her skirt.",
+              "Some pervert keeps leaving gross comments on her videos."
+            ],
+            "historicalEvolution": "The noun originally meant someone who had turned away from a religious faith, in the 1600s. The sexual meaning dates from the late 19th century; note the noun stresses the first syllable while the verb stresses the second."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pɚ ˈvɝ tɪd",
-          "fastIpa": "pɚˈvɝtɪd",
-          "notes": "重音在第二音节；美式两个 r 音节都卷舌：/pɚ-/ 和 /-vɝ-/，海报标音近似但漏了弱读细节。"
+          "slowIpa": "/pɚ.ˈvɝ.tɪd/",
+          "fastIpa": "/pɚˈvɝɾɪd/",
+          "carefulSpeakerGuide": "pur-VUR-tid: three syllables, stress on the second. Both of the first two syllables have an r-colored vowel. Use a true v, then the ending -ted with a short i.",
+          "fastSpeechFeatures": [
+            "The t between the stressed vowel and -ed becomes a flap, so it sounds like pur-VUR-did.",
+            "The first syllable reduces to a weak r-colored schwa."
+          ],
+          "intonationAndChunking": "In some per-VERT-ed GUY, the main fall is on GUY, with VERT also stressed.",
+          "keyDifference": "Keep the stress on the second syllable for the adjective; the noun PER-vert is stressed on the first."
         },
-        "usageNotes": "perverted 是本帖骂人最重的词之一：形容行为或言论尚可，直接称呼人 pervert 等于当面定性『变态』，在美国职场和社交中极易引发冲突，慎用。"
+        "grammar": {
+          "structure": "Participial adjective (from the verb pervert)",
+          "points": [
+            {
+              "label": "Participial adjective",
+              "excerpt": "perverted",
+              "explanation": "A past participle used as an adjective: a perverted joke, he's perverted. The verb pervert means to distort or corrupt, as in pervert the course of justice. The noun pervert has stress on the first syllable, the verb and adjective on the second. Word family: perversion, perverse (contrary, unreasonable; not usually sexual)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman on a crowded escalator turning around angrily to confront a man holding his phone low behind her, other riders noticing; medium shot, bright subway-station lighting. No illustration, no visible screen content, text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/pɚˈvɝɾɪd/"
       }
     },
     {
       "id": "13",
       "word": "sketchy",
       "chinese": "粗略的；可疑的",
-      "ipa": "ˈskɛtʃi",
+      "ipa": "/ˈskɛtʃi/",
       "image": "vocab/creepy-people/13.webp",
       "analysis": {
-        "sense": "Not complete or detailed; in everyday American English, also describes people, places, or deals that seem unsafe or dishonest.",
-        "definition": "Lacking detail, as if only sketched; in American slang, shady and possibly unsafe or illegal — used for neighborhoods, websites, offers, and people you should be careful around.",
-        "forms": [
-          "sketchier",
-          "sketchiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "sketch",
-            "pos": "noun/verb",
-            "chinese": "素描、草图；勾勒"
-          },
-          {
-            "word": "sketchily",
-            "pos": "adverb",
-            "chinese": "粗略地、可疑地"
-          }
-        ],
-        "synonyms": [
-          "shady",
-          "dubious",
-          "questionable"
-        ],
-        "antonyms": [
-          "legit",
-          "solid",
-          "trustworthy"
-        ],
-        "confusables": [
-          "sketchy",
-          "stretchy"
-        ],
-        "examples": [
-          "Some sketchy guy was hanging around the parking lot at midnight.",
-          "The details of his story were pretty sketchy."
-        ],
-        "history": "由 sketch（素描、草图）加 -y 构成：像草图一样只有轮廓、细节缺失，先引申为『粗略的』，再在美国口语里滑向『可疑、不安全』。",
-        "mnemonic": "sketchy 的东西像 sketch（草图）：只有轮廓没细节，看不清的自然可疑。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'sketchy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，年轻人尤其常用；形容人时是实用的安全提醒用语，不算脏话。"
-        },
+        "translation": "可疑的；不靠谱的；不安全的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "『可疑、不安全』的义项是美式口语的标志性用法，在美国日常安全提醒里极高频。",
+          "explanation": "Yes — sketchy is extremely common in informal American English for people, places, websites and deals that seem unsafe, dishonest or possibly illegal.",
           "evidence": [
-            "日常说法 a sketchy neighborhood",
-            "网络用语 That link looks sketchy"
+            "A sketchy neighborhood, a sketchy website and that guy seems sketchy are everyday American phrases, especially among younger speakers.",
+            "This slang sense spread from American college and youth slang in the late 20th century.",
+            "The older sense, 'lacking detail' as in sketchy information, is used in all English."
           ]
         },
+        "terms": [
+          {
+            "term": "sketchy",
+            "chinese": "可疑的；不靠谱的",
+            "ipa": "/ˈskɛtʃi/",
+            "originalMeaning": "Informal: seeming unsafe, dishonest or of doubtful quality, so you should be careful. Older and neutral: incomplete and lacking detail, like a rough sketch.",
+            "synonyms": [
+              "shady",
+              "dodgy",
+              "suspicious",
+              "iffy"
+            ],
+            "antonyms": [
+              "legit",
+              "trustworthy",
+              "safe"
+            ],
+            "examples": [
+              "That website looks sketchy; I wouldn't put your credit card in there.",
+              "The details of the accident are still sketchy, according to police."
+            ],
+            "historicalEvolution": "From sketch plus -y, used in the early 1800s for something done like a sketch, without detail. The slang meaning of 'shady, unsafe' arose in American speech in the late 20th century and is now the most common everyday use."
+          },
+          {
+            "term": "sketchy part of town",
+            "chinese": "治安不好的街区",
+            "ipa": "/ˌskɛtʃi ˈpɑrt əv ˈtaʊn/",
+            "originalMeaning": "An area of a city that feels unsafe, with crime, drug activity or run-down buildings. Informal.",
+            "synonyms": [
+              "bad neighborhood",
+              "rough area",
+              "seedy part of town"
+            ],
+            "antonyms": [
+              "safe neighborhood",
+              "nice area"
+            ],
+            "examples": [
+              "The cheap apartment was in kind of a sketchy part of town.",
+              "Don't park in that sketchy part of town after dark."
+            ],
+            "historicalEvolution": "A natural combination of the slang sketchy with part of town, a common American way to talk about urban neighborhoods."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈskɛ tʃi",
-          "fastIpa": "ˈskɛtʃi",
-          "notes": "重音在第一音节；e 读短音 /ɛ/，tch 读 /tʃ/，别读成海报标音里的 /sketli/。"
+          "slowIpa": "/ˈskɛ.tʃi/",
+          "fastIpa": "/ˈskɛtʃi/",
+          "carefulSpeakerGuide": "SKETCH-ee: two syllables, stress on the first. The k after s is not aspirated. The vowel is the short e of 'bed', and the ch is a clear affricate.",
+          "fastSpeechFeatures": [
+            "The k after s has no puff of air, so it sounds close to a g.",
+            "In kind of sketchy, kind of reduces to KIND-uh."
+          ],
+          "intonationAndChunking": "In that's kind of SKETCH-y, the word takes the main fall; in a sketchy part of TOWN, the fall moves to town.",
+          "keyDifference": "Do not add a vowel before s (not e-sketchy) or between s and k."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 tch 误写成 tl，标准美式 /ˈskɛtʃi/。sketchy 两副面孔：说信息是『粗略不全』，说人、地点、交易是『可疑危险』——在美国生活里后者更常用，是本帖最实用的词之一。"
+        "grammar": {
+          "structure": "Adjective (gradable), informal in the 'shady' sense",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "sketchy",
+              "explanation": "Forms: sketchier, sketchiest. Often softened with kind of or a little: kind of sketchy. Used before nouns and after linking verbs: The deal seemed sketchy. Word family: sketch (noun and verb), sketchily, sketchiness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a young couple walking quickly down a dim alley with graffiti-free brick walls and a flickering streetlight, glancing at a man loitering in a doorway; wide shot, night, cool tones. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈskɛtʃi/"
       }
     },
     {
       "id": "14",
       "word": "lecherous",
       "chinese": "好色的",
-      "ipa": "ˈlɛtʃɚəs",
+      "ipa": "/ˈlɛtʃɹəs/",
       "image": "vocab/creepy-people/14.webp",
       "analysis": {
-        "sense": "Showing an offensive, excessive sexual interest in other people, especially through looks and comments.",
-        "definition": "Having or showing strong sexual desire in a way that is offensive and makes others uncomfortable, typically an older man looking at or commenting on younger people.",
-        "forms": [
-          "more lecherous",
-          "most lecherous"
-        ],
-        "wordFamily": [
-          {
-            "word": "lecher",
-            "pos": "noun",
-            "chinese": "好色之徒"
-          },
-          {
-            "word": "lechery",
-            "pos": "noun",
-            "chinese": "好色、淫荡"
-          },
-          {
-            "word": "lecherously",
-            "pos": "adverb",
-            "chinese": "好色地"
-          }
-        ],
-        "synonyms": [
-          "lustful",
-          "lewd",
-          "lascivious"
-        ],
-        "antonyms": [
-          "modest",
-          "respectful",
-          "chaste"
-        ],
-        "confusables": [
-          "lecherous",
-          "lecturer"
-        ],
-        "examples": [
-          "The lecherous old man kept making comments about the waitresses.",
-          "She quit because of her boss's lecherous behavior."
-        ],
-        "history": "源自古法语 lechier（放纵欲望、舔），经中古英语演变为 lecher（好色之徒），再加 -ous 成形容词；从一开始就专指令人反感的性欲外露。",
-        "mnemonic": "lecherous 记 lecher（好色之徒）+ -ous：满脑子那点事还写在脸上，就是好色的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'lecherous' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "正式",
-          "explanation": "偏正式、偏书面的贬义词，日常口语更常说 creepy 或 a perv；但在新闻和投诉信里 lecherous 很常见。"
-        },
+        "translation": "好色的；色眯眯的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用书面词；美国职场投诉与新闻报道里常用来形容上级的好色行为。",
+          "explanation": "Yes — lecherous is understood by educated Americans, but it is a literary or humorous word; in speech people usually say creepy, pervy or a dirty old man.",
           "evidence": [
-            "新闻与投诉用语 lecherous behavior",
-            "名词 a lecher 指好色之徒"
+            "It appears mainly in writing, reviews and jokey exaggeration, as in a lecherous old boss.",
+            "Everyday American alternatives are creepy, pervy, sleazy and leering.",
+            "Equally used in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "lecherous",
+            "chinese": "好色的；色眯眯的",
+            "ipa": "/ˈlɛtʃɚəs/",
+            "originalMeaning": "Showing excessive and offensive sexual desire, especially through leering looks and suggestive comments; typically used of men. Literary or humorous in tone.",
+            "synonyms": [
+              "lustful",
+              "lewd",
+              "leering",
+              "lascivious"
+            ],
+            "antonyms": [
+              "chaste",
+              "respectful"
+            ],
+            "examples": [
+              "The play's villain is a lecherous old judge who preys on young women.",
+              "She quit after months of lecherous comments from her manager."
+            ],
+            "historicalEvolution": "From Old French lecheros, from lecheor 'a lecher, debauched person', from lechier 'to lick; to live in debauchery', a word of Germanic origin. It has meant lustful in English since about 1300."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɛ tʃɚ əs",
-          "fastIpa": "ˈlɛtʃɚəs",
-          "notes": "重音在第一音节；ch 读 /tʃ/，中段带卷舌 /ɚ/；海报标音把音节写乱了，已按标准美式重标。"
+          "slowIpa": "/ˈlɛ.tʃɚ.əs/",
+          "fastIpa": "/ˈlɛtʃɹəs/",
+          "carefulSpeakerGuide": "LETCH-er-us: three syllables, stress on the first. The vowel is the short e of 'let'. The middle syllable is a weak r-colored schwa and the last a weak -us.",
+          "fastSpeechFeatures": [
+            "In fast speech the middle syllable often collapses, giving LETCH-rus."
+          ],
+          "intonationAndChunking": "In a LECH-er-ous OLD MAN, the main fall comes on MAN, with LECH strongly stressed.",
+          "keyDifference": "Put all the stress on the first syllable; the rest is reduced."
         },
-        "usageNotes": "⚠️ 海报 IPA 拼写混乱（ares 段完全错位），标准美式 /ˈlɛtʃɚəs/。lecherous 是本帖最精准的『好色的』：专指以目光和言语外露的性欲，比 creepy 更聚焦于性，比 perverted 语气稍轻。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "lecherous",
+              "explanation": "Comparatives are more lecherous and most lecherous. Usually describes people, looks or remarks: a lecherous grin. Word family: lecher (countable noun, a lecherous man), lechery (uncountable), lecherously."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an older man at an office party leering at a young female colleague who stands stiffly, holding her drink close and looking away; medium shot, warm party lighting, string lights blurred behind. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈlɛtʃɹəs/"
       }
     },
     {
       "id": "15",
       "word": "shady",
       "chinese": "阴暗的；可疑的",
-      "ipa": "ˈʃeɪdi",
+      "ipa": "/ˈʃeɪɾi/",
       "image": "vocab/creepy-people/15.webp",
       "analysis": {
-        "sense": "Protected from the sun; in slang, dishonest, questionable, or not to be trusted.",
-        "definition": "Giving shade from the sun; in everyday American English, describes people, deals, and businesses that seem dishonest or illegal — the kind you should stay away from.",
-        "forms": [
-          "shadier",
-          "shadiest"
-        ],
-        "wordFamily": [
-          {
-            "word": "shade",
-            "pos": "noun",
-            "chinese": "阴凉；树荫"
-          },
-          {
-            "word": "shadiness",
-            "pos": "noun",
-            "chinese": "可疑、见不得光"
-          }
-        ],
-        "synonyms": [
-          "sketchy",
-          "suspicious",
-          "shifty"
-        ],
-        "antonyms": [
-          "honest",
-          "legit",
-          "aboveboard"
-        ],
-        "confusables": [
-          "shady",
-          "shadowy"
-        ],
-        "examples": [
-          "He runs a shady business selling fake watches online.",
-          "Let's sit somewhere shady — the sun is brutal today."
-        ],
-        "history": "由 shade（阴影）加 -y 构成；本义『有阴影的』，阴影让人看不清，于是 19 世纪起在口语里引申为『见不得光的、可疑的』。",
-        "mnemonic": "shady 的东西藏在 shade（阴影）里：看不清，自然不可信。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'shady' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词，俚语义（可疑）远比本义常用；语气轻松，提醒意味大于指控。"
-        },
+        "translation": "可疑的；不正当的；见不得光的",
         "americanEnglish": {
           "status": "american",
-          "explanation": "『可疑、见不得光』的俚语义在美国口语里极主流，是日常防骗和吐槽的标配词。",
+          "explanation": "Yes — shady is the everyday American word for people, businesses and deals that seem dishonest or possibly illegal; younger speakers also use it for someone being sneaky or petty.",
           "evidence": [
-            "日常说法 a shady deal / shady people",
-            "流行文化里 shady 常指背地里搞小动作"
+            "A shady guy, shady business practices and shady deals are common in American speech and news.",
+            "In current informal use, that's shady can also mean sneakily disrespectful, linked to the slang throw shade.",
+            "The literal 'giving shade' sense, as in a shady spot, is used in all English."
           ]
         },
+        "terms": [
+          {
+            "term": "shady",
+            "chinese": "可疑的；见不得光的",
+            "ipa": "/ˈʃeɪdi/",
+            "originalMeaning": "Seeming dishonest, untrustworthy or illegal; literally, sheltered from the sun. Informal in the figurative sense.",
+            "synonyms": [
+              "sketchy",
+              "dodgy",
+              "crooked",
+              "questionable"
+            ],
+            "antonyms": [
+              "legitimate",
+              "aboveboard",
+              "honest"
+            ],
+            "examples": [
+              "The repair shop charged for parts they never installed; they're really shady.",
+              "Let's find a shady spot under the trees for the picnic."
+            ],
+            "historicalEvolution": "From shade plus -y, meaning 'giving shade' in the 1500s. The sense 'of doubtful honesty' appears in the mid-1800s, from the idea of things done out of the light, and American slang later added the 'sneakily insulting' sense."
+          },
+          {
+            "term": "shady character",
+            "chinese": "可疑人物",
+            "ipa": "/ˌʃeɪdi ˈkɛrəktɚ/",
+            "originalMeaning": "A person who seems dishonest or involved in crime; a slightly old-fashioned but still common phrase.",
+            "synonyms": [
+              "sketchy guy",
+              "crook",
+              "lowlife"
+            ],
+            "antonyms": [
+              "upstanding citizen"
+            ],
+            "examples": [
+              "A few shady characters were hanging around the parking lot.",
+              "Her uncle was a shady character who always seemed to have cash and no job."
+            ],
+            "historicalEvolution": "A combination of shady in its 'dishonest' sense with character meaning 'a person', in use since the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃeɪ di",
-          "fastIpa": "ˈʃeɪdi",
-          "notes": "重音在第一音节；a 读双元音 /eɪ/，别读成海报标音里的 /e/ 平读。"
+          "slowIpa": "/ˈʃeɪ.di/",
+          "fastIpa": "/ˈʃeɪɾi/",
+          "carefulSpeakerGuide": "SHAY-dee: two syllables, stress on the first. The first vowel is a full diphthong ay. Start with sh, not s.",
+          "fastSpeechFeatures": [
+            "The d between vowels is a flap, so it sounds like a quick tapped d.",
+            "In shady character, the y links into the k sound."
+          ],
+          "intonationAndChunking": "In that's SHAD-y, the word takes the fall; in a shady CHAR-ac-ter, the fall moves to character.",
+          "keyDifference": "Use a full diphthong in the first syllable: SHAY-, not SHEH-."
         },
-        "usageNotes": "⚠️ 海报 IPA 元音标注不准，标准美式 /ˈʃeɪdi/。shady 和 sketchy 是美国口语防骗双子星：shady 偏『人或交易不老实』，sketchy 偏『整体感觉不安全』。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "shady",
+              "explanation": "Forms: shadier, shadiest. Used before nouns (shady deals) and after linking verbs (that seems shady). Word family: shade (noun and verb), shadiness. Related slang: throw shade at someone, meaning to insult them subtly."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of two men in a dim parking garage, one handing a thick envelope to the other while glancing around nervously; medium-wide shot, cold fluorescent light, deep shadows. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈʃeɪɾi/"
       }
     },
     {
       "id": "16",
       "word": "furtive",
       "chinese": "偷偷摸摸的",
-      "ipa": "ˈfɝtɪv",
+      "ipa": "/ˈfɝɾɪv/",
       "image": "vocab/creepy-people/16.webp",
       "analysis": {
-        "sense": "Done secretly and guiltily, as if trying not to be noticed or caught.",
-        "definition": "Attempting to avoid attention because of guilt or fear; describes glances, movements, and behavior that look secretive and suspicious.",
-        "forms": [
-          "more furtive",
-          "most furtive"
-        ],
-        "wordFamily": [
-          {
-            "word": "furtively",
-            "pos": "adverb",
-            "chinese": "偷偷摸摸地"
-          },
-          {
-            "word": "furtiveness",
-            "pos": "noun",
-            "chinese": "鬼祟"
-          }
-        ],
-        "synonyms": [
-          "sneaky",
-          "stealthy",
-          "secretive"
-        ],
-        "antonyms": [
-          "open",
-          "bold",
-          "aboveboard"
-        ],
-        "confusables": [
-          "furtive",
-          "fertile"
-        ],
-        "examples": [
-          "He cast a furtive glance at her phone when she looked away.",
-          "The furtive way he left the office made everyone suspicious."
-        ],
-        "history": "源自拉丁语 furtivus（偷来的），来自 fur（小偷）；字面就是『像小偷一样的』，天生带着做贼心虚的鬼祟感。",
-        "mnemonic": "furtive 的词根 fur 在拉丁语里就是『小偷』：像小偷一样行动，就是偷偷摸摸。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'furtive' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "正式",
-          "explanation": "偏正式、偏书面的词，小说和新闻里常见；日常口语里大家更爱用 sneaky。"
-        },
+        "translation": "偷偷摸摸的；鬼鬼祟祟的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用书面词；美式发音首音节卷舌 /fɝ-/ 是与英式的最大区别。",
+          "explanation": "Yes — furtive is natural in educated American writing, but it is a literary word; in conversation Americans usually say sneaky or say someone was acting suspicious.",
           "evidence": [
-            "美式读法 /ˈfɝtɪv/ 带卷舌",
-            "新闻与小说常见 a furtive glance"
+            "Typical phrases are a furtive glance and furtive movements, common in novels and crime reporting.",
+            "In speech, sneaky, shifty or kind of suspicious are more usual.",
+            "Equally used in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "furtive",
+            "chinese": "偷偷摸摸的；鬼鬼祟祟的",
+            "ipa": "/ˈfɝtɪv/",
+            "originalMeaning": "Done quickly and secretly to avoid being noticed, often because of guilt; describes looks, movements and behavior. Literary in register.",
+            "synonyms": [
+              "stealthy",
+              "surreptitious",
+              "secretive",
+              "sneaky"
+            ],
+            "antonyms": [
+              "open",
+              "brazen",
+              "unconcealed"
+            ],
+            "examples": [
+              "He kept stealing furtive looks at her phone while she was talking.",
+              "The officer noticed the driver's furtive movements toward the glove box."
+            ],
+            "historicalEvolution": "From French furtif and Latin furtivus 'stolen, hidden', from furtum 'theft' and fur 'thief'. It entered English in the early 1600s and moved from 'stolen' to 'done secretly, like a thief'."
+          },
+          {
+            "term": "furtive glance",
+            "chinese": "偷偷瞥一眼",
+            "ipa": "/ˌfɝtɪv ˈɡlæns/",
+            "originalMeaning": "A quick, secret look at someone or something, made so as not to be noticed.",
+            "synonyms": [
+              "sidelong glance",
+              "sneak peek",
+              "stolen glance"
+            ],
+            "antonyms": [
+              "open stare"
+            ],
+            "examples": [
+              "She cast a furtive glance at the clock during the meeting.",
+              "The two suspects exchanged furtive glances when the detective walked in."
+            ],
+            "historicalEvolution": "A long-standing literary combination of furtive with glance or look, used since at least the 19th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfɝ tɪv",
-          "fastIpa": "ˈfɝtɪv",
-          "notes": "重音在第一音节；美式 fur- 读 /fɝ/ 强卷舌，海报标音为英式无 r 读法，已订正。"
+          "slowIpa": "/ˈfɝ.tɪv/",
+          "fastIpa": "/ˈfɝɾɪv/",
+          "carefulSpeakerGuide": "FUR-tiv: two syllables, stress on the first. Start with f, then a strong r-colored vowel as in 'fur'. The second syllable has a short i and ends in a voiced v.",
+          "fastSpeechFeatures": [
+            "The t after r and before an unstressed vowel is often flapped: FUR-div.",
+            "The final v is short but still voiced."
+          ],
+          "intonationAndChunking": "In a FUR-tive GLANCE, the main fall lands on GLANCE.",
+          "keyDifference": "End with v, not f; do not say FUR-tif."
         },
-        "usageNotes": "⚠️ 海报 IPA 为英式读法，美式 /ˈfɝtɪv/。furtive 最经典的搭配是 a furtive glance（鬼祟的一瞥）；它形容的是『怕被发现』的鬼祟，不带好色义，与 sneaky 相比更书面。"
+        "grammar": {
+          "structure": "Adjective (mainly attributive)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "furtive",
+              "explanation": "Mostly used before nouns: a furtive look, furtive movements; predicative use (he was furtive) is less common. Comparatives are more furtive and most furtive. Word family: furtively, furtiveness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man in a library reading room glancing sideways over the top of a book at a woman's open handbag on the next chair; medium close-up, soft window light, quiet tense atmosphere. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈfɝɾɪv/"
       }
     },
     {
       "id": "17",
       "word": "suspicious",
       "chinese": "可疑的；多疑的",
-      "ipa": "səˈspɪʃəs",
+      "ipa": "/səˈspɪʃəs/",
       "image": "vocab/creepy-people/17.webp",
       "analysis": {
-        "sense": "Making you feel that something is wrong, dishonest, or dangerous; also feeling doubt about something.",
-        "definition": "Having a feeling that something is wrong or someone is lying; also describing a person, package, or message that looks wrong and makes others feel that way.",
-        "forms": [
-          "more suspicious",
-          "most suspicious"
-        ],
-        "wordFamily": [
-          {
-            "word": "suspicion",
-            "pos": "noun",
-            "chinese": "怀疑、嫌疑"
-          },
-          {
-            "word": "suspect",
-            "pos": "verb/noun",
-            "chinese": "怀疑；嫌疑人"
-          },
-          {
-            "word": "suspiciously",
-            "pos": "adverb",
-            "chinese": "可疑地"
-          }
-        ],
-        "synonyms": [
-          "fishy",
-          "doubtful",
-          "shady"
-        ],
-        "antonyms": [
-          "trustworthy",
-          "normal"
-        ],
-        "confusables": [
-          "suspicion",
-          "delicious (rhyme look-alike)"
-        ],
-        "examples": [
-          "If a deal looks suspicious, trust your gut and walk away.",
-          "Report any suspicious activity around your account to the bank right away."
-        ],
-        "history": "源自拉丁语 suspicere（偷偷往上看、不信任地打量），sus-（在下面）加 spicere（看）；这个『暗中打量』的画面正是 suspicious 的核心：觉得不对劲，忍不住多看两眼。",
-        "mnemonic": "sus-picious 的老祖宗是『从下面偷偷打量』：觉得可疑时你正是这样眯着眼多看两眼的。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'suspicious' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "形容词，日常和正式场合都通用；银行和警方防骗宣传里出现频率极高。"
-        },
+        "translation": "可疑的；形迹可疑的",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，美国防骗宣传标配词 suspicious activity / suspicious link。",
+          "status": "american",
+          "explanation": "Yes — suspicious is the standard everyday American word both for something that looks wrong and for a person who doubts others.",
           "evidence": [
-            "银行提醒 report suspicious activity",
-            "日常口语口头禅 That looks suspicious"
+            "Phrases like suspicious activity, a suspicious package and report anything suspicious are everywhere in US public signage and police language.",
+            "In casual speech Americans often use it adverbially: he was acting suspicious.",
+            "The 'distrustful' sense, as in suspicious of strangers, is equally common."
           ]
         },
+        "terms": [
+          {
+            "term": "suspicious",
+            "chinese": "可疑的；多疑的",
+            "ipa": "/səˈspɪʃəs/",
+            "originalMeaning": "Causing a feeling that something is wrong, dishonest or dangerous; also, feeling that someone may be guilty or lying.",
+            "synonyms": [
+              "fishy",
+              "questionable",
+              "shady",
+              "distrustful"
+            ],
+            "antonyms": [
+              "innocent",
+              "trusting",
+              "aboveboard"
+            ],
+            "examples": [
+              "Airport staff evacuated the gate because of a suspicious bag.",
+              "My dog is suspicious of anyone wearing a hat."
+            ],
+            "historicalEvolution": "From Anglo-French suspicious and Latin suspiciosus, from suspicio 'mistrust', from suspicere 'to look up at; to look at secretly'. It entered English around 1300 meaning both 'causing suspicion' and 'feeling suspicion'."
+          },
+          {
+            "term": "suspicious of",
+            "chinese": "怀疑；对……起疑心",
+            "ipa": "/səˈspɪʃəs əv/",
+            "originalMeaning": "Not trusting someone or something; thinking they may be dishonest or harmful.",
+            "synonyms": [
+              "distrustful of",
+              "wary of",
+              "skeptical of"
+            ],
+            "antonyms": [
+              "trusting of",
+              "confident in"
+            ],
+            "examples": [
+              "She became suspicious of her roommate when money went missing.",
+              "Voters are suspicious of politicians who promise everything."
+            ],
+            "historicalEvolution": "Of has been the standard preposition after suspicious for centuries, marking the person or thing that is distrusted."
+          },
+          {
+            "term": "suspicious-looking",
+            "chinese": "看起来可疑的",
+            "ipa": "/səˈspɪʃəsˌlʊkɪŋ/",
+            "originalMeaning": "Having an appearance that suggests something wrong or dishonest.",
+            "synonyms": [
+              "shifty",
+              "sketchy",
+              "fishy"
+            ],
+            "antonyms": [
+              "innocent-looking"
+            ],
+            "examples": [
+              "A suspicious-looking van has been parked outside for three days.",
+              "Delete any suspicious-looking email attachments without opening them."
+            ],
+            "historicalEvolution": "A compound adjective of the common English type adjective plus -looking, as in good-looking."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sə ˈspɪ ʃəs",
-          "fastIpa": "səˈspɪʃəs",
-          "notes": "重音在第二音节；-cious 读 /ʃəs/，别读成『皮舍斯』四拍。"
+          "slowIpa": "/sə.ˈspɪ.ʃəs/",
+          "fastIpa": "/səˈspɪʃəs/",
+          "carefulSpeakerGuide": "suh-SPISH-us: three syllables, stress on the second. The first and last syllables are weak schwas. The middle has a short i and sh, not s.",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick weak suh.",
+            "The p after s is unaspirated."
+          ],
+          "intonationAndChunking": "In a sus-PI-cious PACK-age, the main fall lands on PACK-; in suspicious of STRAN-gers, on strangers.",
+          "keyDifference": "Stress the second syllable and use sh: suh-SPISH-us, not SUS-pi-see-us."
         },
-        "usageNotes": "⚠️ 海报 IPA『se sprʃes』音节错位（多了 r、元音不准），标准美式为 /səˈspɪʃəs/。双重身份：a suspicious package 是『可疑的包裹』（让人起疑），a suspicious look 是『怀疑的目光』（心怀怀疑），看主语区分。口语里同义的还有 fishy、shady。"
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "suspicious",
+              "explanation": "Two meanings with different patterns: something suspicious (causing suspicion) and be suspicious of someone (feeling suspicion). Comparatives: more suspicious, most suspicious. Word family: suspect, suspicion, suspiciously. In standard writing use the adverb: acting suspiciously."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an unattended backpack on a bench in a busy train station while a security officer approaches it cautiously and travelers keep their distance; wide shot, bright station lighting. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/səˈspɪʃəs/"
       }
     },
     {
       "id": "18",
       "word": "sneaky",
       "chinese": "鬼鬼祟祟的",
-      "ipa": "ˈsniki",
+      "ipa": "/ˈsniki/",
       "image": "vocab/creepy-people/18.webp",
       "analysis": {
+        "translation": "鬼鬼祟祟的；狡猾的",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — sneaky is very common in everyday American speech for people or actions that are secretive and slightly dishonest, often with a playful tone.",
           "evidence": [
-            "美国口语里形容偷偷摸摸行为的高频词，如 a sneaky trick",
-            "动词 sneak 的美式口语过去式 snuck 是典型的美式用法"
-          ],
-          "explanation": "美英通用；其动词 sneak 在美国口语里常用不规则过去式 snuck，这是很美式的说法。",
-          "status": "shared"
+            "You sneaky little... and that was sneaky are common, sometimes affectionate, American phrases.",
+            "It covers mild cases like a sneaky snack as well as real dishonesty.",
+            "The related verb sneak has the American past tense snuck alongside sneaked."
+          ]
         },
-        "antonyms": [
-          "open",
-          "honest",
-          "aboveboard"
-        ],
-        "confusables": [
-          "snaky",
-          "sneaker"
-        ],
-        "definition": "Doing things secretly or in a dishonest way, hoping not to be noticed; behaving in an underhanded, furtive manner.",
-        "examples": [
-          "That was a sneaky way to read my messages without asking.",
-          "He took a sneaky photo of the whiteboard before the meeting ended."
-        ],
-        "forms": [
-          "sneakily",
-          "sneakier",
-          "sneakiest"
-        ],
-        "history": "sneak 源自古英语 snican（爬行、潜行），本义是像蛇一样贴地爬行接近目标；sneaky 保留了这份『贴着墙根、怕被看见』的动作画面。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Sneaky' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "sneak 是踮着脚偷偷走：sneaky 的人做事永远踮着脚，生怕发出一点声音被你发现。",
-        "pronunciation": {
-          "fastIpa": "ˈsniki",
-          "notes": "重音在第一音节；ea 读长音 /i/；sn- 连读，别在中间加元音。",
-          "slowIpa": "ˈsni ki"
-        },
-        "register": {
-          "explanation": "日常口语高频词，语气可轻（小调皮）可重（不光彩），是美国人形容鬼鬼祟祟的第一反应词。",
-          "level": "日常口语"
-        },
-        "sense": "Secretive and underhanded; doing things quietly so nobody notices.",
-        "synonyms": [
-          "furtive",
-          "sly",
-          "underhanded"
-        ],
-        "usageNotes": "美式口语特色：sneak 的过去式除了 sneaked，美国人日常更爱说 snuck（He snuck out）；sneaky 夸小孩可以是『小机灵鬼』式的玩笑，形容同事则是不光彩的指控，看对象定轻重。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "偷偷地做；潜行",
-            "pos": "verb",
-            "word": "sneak"
+            "term": "sneaky",
+            "chinese": "鬼鬼祟祟的；狡猾的",
+            "ipa": "/ˈsniki/",
+            "originalMeaning": "Doing things secretly and in a slightly dishonest way so others won't notice; can be disapproving or playful. Informal.",
+            "synonyms": [
+              "sly",
+              "underhanded",
+              "furtive",
+              "crafty"
+            ],
+            "antonyms": [
+              "open",
+              "honest",
+              "upfront"
+            ],
+            "examples": [
+              "My sneaky little brother read my diary while I was out.",
+              "The fees were hidden in the fine print, which felt really sneaky."
+            ],
+            "historicalEvolution": "From sneak plus -y, recorded in the early 1800s. Sneak itself appears in the 1550s, of uncertain origin, possibly related to Old English snican 'to creep'."
+          },
+          {
+            "term": "sneak a peek",
+            "chinese": "偷看一眼",
+            "ipa": "/ˌsnik ə ˈpik/",
+            "originalMeaning": "To take a quick, secret look at something you are not supposed to see yet. Informal.",
+            "synonyms": [
+              "take a peek",
+              "steal a glance",
+              "peek"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I tried to sneak a peek at my birthday present before dinner.",
+              "Fans snuck a peek at the new phone before its launch."
+            ],
+            "historicalEvolution": "A rhyming combination of sneak and peek, popular in American English in the 20th century; sneak peek also became a noun for a preview."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsni.ki/",
+          "fastIpa": "/ˈsniki/",
+          "carefulSpeakerGuide": "SNEE-kee: two syllables, stress on the first. Start with a tight sn cluster, no vowel between. The first vowel is long and tense.",
+          "fastSpeechFeatures": [
+            "The k is fully released between the vowels.",
+            "In sneak a peek, sneak links into a: SNEE-kuh-PEEK."
+          ],
+          "intonationAndChunking": "In that was SNEAK-y, the word takes the fall; in sneak a PEEK, the stress falls on peek.",
+          "keyDifference": "Do not insert a vowel between s and n; keep the ee long."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable), informal",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "sneaky",
+              "explanation": "Forms: sneakier, sneakiest. Used for people and actions: a sneaky move, he's sneaky. Word family: sneak (verb; past sneaked or, very commonly in American English, snuck), sneakily, sneakiness. Sneakers, the shoes, come from the same verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a boy tiptoeing in a home kitchen at night, reaching into a cookie jar while glancing back toward the hallway; medium shot, light from an open refrigerator. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈsniki/"
       }
     },
     {
       "id": "19",
       "word": "devious",
       "chinese": "狡滑的；迂回的",
-      "ipa": "ˈdiviəs",
+      "ipa": "/ˈdivjəs/",
       "image": "vocab/creepy-people/19.webp",
       "analysis": {
+        "translation": "狡诈的；心术不正的；不择手段的",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — devious is natural in educated American speech and writing for someone who uses clever, indirect and dishonest methods; it is slightly more formal than sneaky.",
           "evidence": [
-            "美国日常与新闻语境形容不诚实手段的常用词，如 devious tactics",
-            "美式词典标 ˈdiviəs，无英式专有义项"
-          ],
-          "explanation": "美英通用，按美式读法 ˈdiviəs 收录。",
-          "status": "shared"
+            "A devious plan, a devious mind and a devious smile are common American collocations.",
+            "It suggests calculated scheming, stronger than sneaky and more formal than shady.",
+            "Used the same way in British English."
+          ]
         },
-        "antonyms": [
-          "honest",
-          "straightforward",
-          "frank"
-        ],
-        "confusables": [
-          "deviate",
-          "device"
-        ],
-        "definition": "Dishonest and underhanded; achieving your aims by indirect, tricky, or misleading methods instead of being open and direct.",
-        "examples": [
-          "He took a devious route to the top, spreading rumors about his rivals.",
-          "Don't be devious — just tell me what you really want."
-        ],
-        "forms": [
-          "deviously"
-        ],
-        "history": "源自拉丁语 devius（偏离大路的），由 de-（离开）加 via（路）构成；字面就是『不走正道、抄小路』，词义从绕路引申为做事不光明正大。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'Devious' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about scheming people.",
-        "mnemonic": "devious = de（离开）+ via（路）：不走大路、专绕小道接近目标的人，做事自然不光明——记住『离路』就记住它。",
-        "pronunciation": {
-          "fastIpa": "ˈdiviəs",
-          "notes": "重音在第一音节，三音节；-vious 读 /viəs/ 连读，别逐字读成四个音节。",
-          "slowIpa": "ˈdi vi əs"
-        },
-        "register": {
-          "explanation": "口语书面通用，贬义；语气比 sneaky 正式一档，评论手段、策略时常用 devious tactics/methods。",
-          "level": "中性"
-        },
-        "sense": "Not straightforward or honest; using indirect, sneaky methods to get what you want.",
-        "synonyms": [
-          "underhanded",
-          "deceitful",
-          "sneaky"
-        ],
-        "usageNotes": "海报 gloss『狡滑的；迂回的』抓住了核心：devious 的核心是『不诚实、绕弯子耍手段』，实际使用时按『不走正道』理解即可。",
-        "wordFamily": [
+        "terms": [
           {
-            "chinese": "狡猾；不诚实",
-            "pos": "noun",
-            "word": "deviousness"
+            "term": "devious",
+            "chinese": "狡诈的；心术不正的",
+            "ipa": "/ˈdiviəs/",
+            "originalMeaning": "Clever in a dishonest way, using indirect or deceptive methods to get what you want; scheming. Literally and formally, not following a direct route.",
+            "synonyms": [
+              "scheming",
+              "cunning",
+              "underhanded",
+              "conniving"
+            ],
+            "antonyms": [
+              "straightforward",
+              "honest",
+              "aboveboard"
+            ],
+            "examples": [
+              "She came up with a devious plan to get her rival fired.",
+              "The puzzle designer has a devious mind; the last level took me hours."
+            ],
+            "historicalEvolution": "From Latin devius 'out of the way, straying', from de- 'off' plus via 'road', entering English in the 1590s for remote or winding paths. The moral sense of scheming grew from the idea of leaving the straight path."
           }
-        ]
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdi.vi.əs/",
+          "fastIpa": "/ˈdivjəs/",
+          "carefulSpeakerGuide": "DEE-vee-us: three syllables, stress on the first. Both i sounds are tense ee. Use a true v, not w or b. The last syllable is a weak -us.",
+          "fastSpeechFeatures": [
+            "In fast speech the last two syllables can merge into DEEV-yus."
+          ],
+          "intonationAndChunking": "In a DE-vi-ous PLAN, the main fall lands on PLAN, with DE strongly stressed.",
+          "keyDifference": "Stress the first syllable only and keep a clear v."
+        },
+        "grammar": {
+          "structure": "Adjective (gradable)",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "devious",
+              "explanation": "Comparatives: more devious, most devious. Describes people, minds, plans and methods. Word family: deviously, deviousness; related to deviate and deviation through Latin via 'road'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a woman in an open-plan office smiling slyly as she quietly slides a document into a coworker's drawer while others are distracted; medium shot, soft overhead light. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ˈdivjəs/"
       }
     },
     {
       "id": "20",
       "word": "untrustworthy",
       "chinese": "不可信赖的",
-      "ipa": "ʌnˈtrʌstˌwɝði",
+      "ipa": "/ʌnˈtʃɹʌsˌwɝði/",
       "image": "vocab/creepy-people/20.webp",
       "analysis": {
-        "sense": "Not able to be trusted or relied on; likely to lie, cheat, or break promises.",
-        "definition": "Not deserving of trust; describes a person, source, or company that lies, breaks promises, or cannot be relied on to do what they said they would do.",
-        "forms": [
-          "more untrustworthy",
-          "most untrustworthy"
-        ],
-        "wordFamily": [
-          {
-            "word": "trustworthy",
-            "pos": "adjective",
-            "chinese": "值得信赖的"
-          },
-          {
-            "word": "trust",
-            "pos": "noun/verb",
-            "chinese": "信任；信赖"
-          },
-          {
-            "word": "distrust",
-            "pos": "verb/noun",
-            "chinese": "不信任"
-          }
-        ],
-        "synonyms": [
-          "unreliable",
-          "dishonest",
-          "shady"
-        ],
-        "antonyms": [
-          "trustworthy",
-          "reliable",
-          "dependable"
-        ],
-        "confusables": [
-          "untrustworthy",
-          "unworthy"
-        ],
-        "examples": [
-          "After he lied twice, everyone saw him as untrustworthy.",
-          "That website is untrustworthy — never enter your card details there."
-        ],
-        "history": "由 un-（不）加 trustworthy（值得信任的）构成，而 trustworthy 又来自古诺斯语 traust（信任）加 worthy（值得）；构词透明：不值得信任，一望而知。",
-        "mnemonic": "untrustworthy 不用背：un-（不）+ trust（信任）+ worthy（值得），拼起来就是『不值得信任』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English word 'untrustworthy' in bold black type, with its phonetic transcription and the Chinese translation beneath it, from a poster about creepy, sleazy people.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，正式与日常都可用；是对品行的直接否定，语气比 shady、sketchy 更定性、更重。"
-        },
+        "translation": "不可信的；靠不住的",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音 -worthy 的 wor 带卷舌 /wɝ/，与英式不同。",
+          "explanation": "Yes — untrustworthy is standard American English for people, sources or companies that cannot be trusted, though it sounds a bit formal next to can't be trusted or shady.",
           "evidence": [
-            "美式读法 /ʌnˈtrʌstˌwɝði/ 卷舌",
-            "评价人与网站的通用词"
+            "Common in American news, polls and reviews: voters see him as untrustworthy.",
+            "In conversation Americans often say I don't trust him or he's shady instead.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "untrustworthy",
+            "chinese": "不可信的；靠不住的",
+            "ipa": "/ʌnˈtrʌstˌwɝði/",
+            "originalMeaning": "Not able to be trusted or relied on to be honest, keep promises or give accurate information.",
+            "synonyms": [
+              "unreliable",
+              "dishonest",
+              "shady",
+              "deceitful"
+            ],
+            "antonyms": [
+              "trustworthy",
+              "reliable",
+              "dependable"
+            ],
+            "examples": [
+              "I stopped using that app after I read it was selling users' data; the company seems untrustworthy.",
+              "Polls showed most voters found both candidates untrustworthy."
+            ],
+            "historicalEvolution": "Formed in the 19th century from un- plus trustworthy, which itself was formed in the early 1800s from trust plus worthy. Trust comes from Old Norse traust 'confidence, help'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʌn ˈtrʌst ˌwɝ ði",
-          "fastIpa": "ʌnˈtrʌstˌwɝði",
-          "notes": "主重音在 trust 上；-worthy 读 /wɝði/ 带卷舌，海报标音把 wor 写错且漏卷舌，已订正。"
+          "slowIpa": "/ʌn.ˈtrʌst.ˌwɝ.ði/",
+          "fastIpa": "/ʌnˈtʃɹʌsˌwɝði/",
+          "carefulSpeakerGuide": "un-TRUST-wor-thee: four syllables, main stress on the second, secondary on the third. The wor has an r-colored vowel. The th is voiced, as in 'this', made with the tongue between the teeth.",
+          "fastSpeechFeatures": [
+            "The t in trust sounds close to ch before r.",
+            "The t at the end of trust usually drops before w: TRUSS-wor-thee."
+          ],
+          "intonationAndChunking": "In she's com-PLETE-ly un-TRUST-wor-thy, the main fall lands on TRUST.",
+          "keyDifference": "Make the th voiced and dental, not z or d: -wor-thee, not -wor-zee."
         },
-        "usageNotes": "⚠️ 海报 IPA 中段拼写错误（tmstwe），标准美式 /ʌnˈtrʌstˌwɝði/。untrustworthy 是结论性评价：shady/sketchy 是『感觉不对』，untrustworthy 是『已经判定不可信』，公开说人时分量最重。"
+        "grammar": {
+          "structure": "Adjective (gradable), formed by prefix and compounding",
+          "points": [
+            {
+              "label": "Adjective (gradable)",
+              "excerpt": "untrustworthy",
+              "explanation": "Formed from un- plus trustworthy. Comparatives: more untrustworthy, most untrustworthy. Used before nouns and after linking verbs. Word family: trust, trustworthy, trustworthiness, untrustworthiness. Do not confuse with distrustful, which describes the person who does not trust."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a man shaking hands with a client while his other hand is crossed behind his back with fingers crossed, visible to the camera; medium shot in a modern office, soft daylight. No illustration, no text, captions, logos or watermarks.",
+        "naturalSpeechIpa": "/ʌnˈtʃɹʌsˌwɝði/"
       }
     }
   ]

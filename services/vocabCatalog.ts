@@ -1,5 +1,5 @@
 import catalogSource from '../content/vocab-catalog.json';
-import type { WordAnalysis } from '../types';
+import type { SentenceAnalysis } from '../types';
 import type { RealLifeAccent } from './realLifeCatalog';
 
 export type VocabSourceKind = 'video' | 'note';
@@ -13,7 +13,13 @@ interface RawWord {
   chinese: string;
   /** The picture to show beside the word, a public path under vocab/<theme id>/. */
   image: string;
-  analysis: WordAnalysis;
+  /**
+   * The word's detailed analysis in the sentence-lesson contract (the one RedNote lines carry), its text the
+   * word itself: a word opens in the same lesson as an episode line (views/detail), so it reads the same shape.
+   */
+  analysis: SentenceAnalysis;
+  /** A short hash of `analysis`, stamped by the catalog build: a rewritten analysis reaches the learner's records. */
+  analysisRev?: string;
 }
 
 interface RawTheme {
@@ -41,11 +47,14 @@ export interface VocabWord {
   id: string;
   themeId: string;
   themeTitle: string;
+  /** The theme's Chinese name (VocabTheme.theme), as the word's source label says it. */
+  themeName: string;
   word: string;
   ipa: string;
   chinese: string;
   image: string;
-  analysis: WordAnalysis;
+  analysis: SentenceAnalysis;
+  analysisRev?: string;
   position: number;
 }
 
@@ -84,11 +93,13 @@ export function buildCatalog(source: RawCatalog): VocabTheme[] {
         id,
         themeId: theme.id,
         themeTitle: theme.title,
+        themeName: theme.theme,
         word: word.word,
         ipa: word.ipa,
         chinese: word.chinese,
         image: word.image,
         analysis: word.analysis,
+        ...(word.analysisRev ? { analysisRev: word.analysisRev } : {}),
         position,
       };
     });
@@ -96,4 +107,9 @@ export function buildCatalog(source: RawCatalog): VocabTheme[] {
   });
 }
 
-export const VOCAB_THEMES = buildCatalog(catalogSource as RawCatalog);
+export const VOCAB_THEMES = buildCatalog(catalogSource as unknown as RawCatalog);
+
+/** Every catalog word by its id, for the lesson's records (their analysis refresh). */
+export const VOCAB_WORDS_BY_ID: ReadonlyMap<string, VocabWord> = new Map(
+  VOCAB_THEMES.flatMap(theme => theme.words.map(word => [word.id, word] as const)),
+);

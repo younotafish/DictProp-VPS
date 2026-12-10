@@ -12,964 +12,1771 @@
       "id": "01",
       "word": "overcoat",
       "chinese": "大衣",
-      "ipa": "ˈoʊvɚˌkoʊt",
+      "ipa": "/ˈoʊvɚkoʊt̚/",
       "image": "vocab/types-of-clothes/01.webp",
       "analysis": {
-        "sense": "A long, heavy coat worn over other clothes in cold weather.",
-        "definition": "A warm outer coat, usually reaching below the knees, worn over a suit or other clothing for protection against cold weather.",
-        "examples": [
-          "He buttoned his overcoat against the wind.",
-          "She hung her wool overcoat by the door."
-        ],
-        "forms": [
-          "overcoats"
-        ],
-        "wordFamily": [
-          {
-            "word": "coat",
-            "pos": "noun",
-            "chinese": "外套"
-          },
-          {
-            "word": "over",
-            "pos": "preposition",
-            "chinese": "在……上面；覆盖"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "over（在上面）+ coat（外套）的复合词，19 世纪已常用：套在所有衣服最外层、最长最厚的那件，就是大衣。",
-        "mnemonic": "over（罩在外面）+ coat（外套）：罩住全身的大外套，就是大衣。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'overcoat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，偏长款、偏正式；日常短款外套多说 coat 或 jacket。"
-        },
+        "translation": "大衣；外套",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国冬季服装店里 overcoat 指长款呢大衣。",
+          "explanation": "Yes — Americans know and use 'overcoat' for a long, heavy, tailored coat worn over a suit, but it sounds a bit formal or old-fashioned; in everyday speech most people just say 'coat', 'winter coat', or name the style ('topcoat', 'trench coat', 'peacoat').",
           "evidence": [
-            "美国男装店 overcoat 指长款大衣",
-            "a wool overcoat 是固定搭配"
+            "Menswear stores and catalogs list 'overcoats' and 'topcoats' as tailored outerwear.",
+            "Everyday speech prefers 'Grab your coat' or 'my winter coat' over 'overcoat'.",
+            "Strongly associated with men's formal and business wear and with older films."
           ]
         },
+        "terms": [
+          {
+            "term": "overcoat",
+            "chinese": "大衣",
+            "ipa": "/ˈoʊvɚˌkoʊt/",
+            "originalMeaning": "A long, warm outer coat, usually reaching to the knee or below, worn over a suit or other clothes in cold weather; slightly formal or traditional.",
+            "synonyms": [
+              "topcoat",
+              "greatcoat",
+              "winter coat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He wore a charcoal wool overcoat over his suit on the walk to the office.",
+              "My grandfather's camel overcoat still hangs in the hall closet."
+            ],
+            "historicalEvolution": "A compound of 'over' and 'coat', recorded from the early 1800s for a coat worn over the rest of one's clothing. It was standard men's wear through the mid-twentieth century and now sounds traditional."
+          },
+          {
+            "term": "wool overcoat",
+            "chinese": "羊毛大衣",
+            "ipa": "/ˌwʊl ˈoʊvɚˌkoʊt/",
+            "originalMeaning": "An overcoat made of heavy wool or wool blend, the classic fabric for tailored winter coats.",
+            "synonyms": [
+              "wool topcoat",
+              "cashmere coat"
+            ],
+            "antonyms": [
+              "raincoat",
+              "puffer jacket"
+            ],
+            "examples": [
+              "A navy wool overcoat goes with almost any suit.",
+              "She found a vintage wool overcoat at a thrift store for forty dollars."
+            ],
+            "historicalEvolution": "A descriptive pairing; wool has been the standard overcoat fabric since overcoats became common in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ vɚ ˌkoʊt",
-          "fastIpa": "ˈoʊvɚˌkoʊt",
-          "notes": "重音在 over，coat 带次重音；over 的 v 后是弱读儿化 /vɚ/，别读成『欧沃考特』四平八稳。"
+          "slowIpa": "/ˈoʊ.vɚ.ˌkoʊt/",
+          "fastIpa": "/ˈoʊvɚkoʊt̚/",
+          "carefulSpeakerGuide": "Three syllables: OH-ver-coat, main stress on OH, lighter stress on COAT. Both 'o' sounds are the diphthong 'oh', the v uses teeth on lip, and 'ver' is one r-colored syllable.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased or glottalized: /ˈoʊvɚkoʊʔ/.",
+            "The middle syllable is reduced to /vɚ/."
+          ],
+          "intonationAndChunking": "Alone: O↘vercoat. In 'a wool OVercoat' the stress stays on O.",
+          "keyDifference": "Stress the first syllable, not 'over-COAT', and say a real v, not w."
         },
-        "usageNotes": "海报标音把双元音写成 oo，应按美式重标 ˈoʊvɚˌkoʊt。overcoat 比 coat 更长更厚，专为严寒套在西装外层。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "overcoat",
+              "explanation": "Plural 'overcoats'. Written as one word. You 'put on', 'wear', 'take off', or 'button up' an overcoat. Usually described by fabric and color: 'a black cashmere overcoat'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a businessman in a long charcoal wool overcoat walks along a snowy city sidewalk carrying a briefcase, breath visible in the cold air; full-length medium shot, soft gray winter daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊvɚkoʊt̚/"
       }
     },
     {
       "id": "02",
       "word": "shirt",
       "chinese": "衬衫",
-      "ipa": "ʃɝt",
+      "ipa": "/ʃɝt̚/",
       "image": "vocab/types-of-clothes/02.webp",
       "analysis": {
-        "sense": "A garment for the upper body, usually with sleeves, a collar, and buttons down the front.",
-        "definition": "A piece of clothing worn on the upper body, typically with a collar, sleeves, and a row of buttons; in everyday American use it also covers T-shirts and similar tops in compounds.",
-        "examples": [
-          "He ironed a white shirt for the interview.",
-          "This shirt is too tight around the neck."
-        ],
-        "forms": [
-          "shirts"
-        ],
-        "wordFamily": [
-          {
-            "word": "T-shirt",
-            "pos": "noun",
-            "chinese": "T 恤"
-          },
-          {
-            "word": "sweatshirt",
-            "pos": "noun",
-            "chinese": "卫衣"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "skirt",
-          "shorts"
-        ],
-        "history": "源自古英语 scyrte（短衣），与 skirt 本是同源词，后来 shirt 专指上衣、skirt 专指裙子，一词分了家。",
-        "mnemonic": "shirt 和 skirt 是失散亲戚：一个穿上身，一个围下身，别读混。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'shirt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；dress shirt 指正装衬衫，button-down shirt 指纽扣领衬衫。"
-        },
+        "translation": "衬衫；上衣",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国服装店 shirt 涵盖衬衫与各类上衣。",
+          "status": "american",
+          "explanation": "Yes — 'shirt' is the everyday American word for a top worn on the upper body; it covers button-down dress shirts and, in casual speech and compounds, T-shirts and polo shirts too.",
           "evidence": [
-            "美国面试着装说法 a dress shirt",
-            "button-down shirt 是美国固定品类名"
+            "Stores label sections 'dress shirts', 'button-downs', 'T-shirts', and 'polos'.",
+            "Casual signs say 'No shirt, no shoes, no service', where any top counts.",
+            "For a woman's dressy shirt, Americans may say 'blouse' or 'top', though 'shirt' is fine."
           ]
         },
+        "terms": [
+          {
+            "term": "shirt",
+            "chinese": "衬衫；上衣",
+            "ipa": "/ʃɝt/",
+            "originalMeaning": "A garment for the upper body, typically with sleeves, and often with a collar and buttons down the front; in casual use, any top such as a T-shirt.",
+            "synonyms": [
+              "top",
+              "button-down",
+              "tee"
+            ],
+            "antonyms": [
+              "pants",
+              "skirt"
+            ],
+            "examples": [
+              "He ironed a white shirt for the job interview.",
+              "Can I borrow a clean shirt? I spilled coffee all over mine."
+            ],
+            "historicalEvolution": "From Old English 'scyrte', from a Germanic root meaning 'short'; 'skirt' comes from the same root through Old Norse. It first meant a short garment and settled on the upper-body sense in Middle English."
+          },
+          {
+            "term": "dress shirt",
+            "chinese": "正装衬衫",
+            "ipa": "/ˈdrɛs ˌʃɝt/",
+            "originalMeaning": "A collared shirt with buttons down the front and buttoned cuffs, worn with a tie or under a suit for work or formal occasions.",
+            "synonyms": [
+              "button-down shirt",
+              "button-up shirt"
+            ],
+            "antonyms": [
+              "T-shirt",
+              "casual shirt"
+            ],
+            "examples": [
+              "He wears a dress shirt and tie to the office every day.",
+              "Dress shirts are sold by neck size and sleeve length."
+            ],
+            "historicalEvolution": "A nineteenth-century American and British compound for a shirt worn with formal dress; it is now the standard American retail term."
+          },
+          {
+            "term": "keep your shirt on",
+            "chinese": "别着急；冷静点",
+            "ipa": "/ˌkip jɚ ˈʃɝt ˌɑn/",
+            "originalMeaning": "Stay calm and be patient; an informal, somewhat old-fashioned American idiom said to someone who is getting angry or impatient.",
+            "synonyms": [
+              "calm down",
+              "hold your horses",
+              "chill out"
+            ],
+            "antonyms": [
+              "lose your temper",
+              "flip out"
+            ],
+            "examples": [
+              "Keep your shirt on, I'm almost ready to leave.",
+              "Okay, keep your shirt on; I'll fix the Wi-Fi in a minute."
+            ],
+            "historicalEvolution": "American slang recorded from the mid-1800s, probably from the habit of taking off one's shirt before a fistfight. It sounds playful and a little dated today."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃɝt",
-          "fastIpa": "ʃɝt",
-          "notes": "只有一个音节；ir 读重读儿化元音 /ɝ/，舌头卷起，别读成 /ʃɑrt/。"
+          "slowIpa": "/ˈʃɝt/",
+          "fastIpa": "/ʃɝt̚/",
+          "carefulSpeakerGuide": "One syllable: SHURT. Start with 'sh', then the r-colored vowel of 'her' (no separate 'i' sound), and end with t.",
+          "fastSpeechFeatures": [
+            "The final t is unreleased or glottalized: /ʃɝʔ/.",
+            "Before a vowel it flaps: 'shirt on' /ˈʃɝɾ ɑn/."
+          ],
+          "intonationAndChunking": "In 'a DRESS shirt' and 'a T-shirt' the first element takes the stress; in 'keep your SHIRT on' the noun carries the main beat.",
+          "keyDifference": "Use the r-colored /ɝ/, not 'shit' or 'shot'; the vowel must sound like 'her'."
         },
-        "usageNotes": "海报标音 [ʃɜ:rt] 方向对，应按美式重标 ʃɝt。⚠️ shirt（衬衫）与 skirt（半身裙）只差一个音，听和说都要分清。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "shirt",
+              "explanation": "Plural 'shirts'. You 'put on', 'wear', 'tuck in', 'button (up)', and 'iron' a shirt. Compounds: 'T-shirt', 'dress shirt', 'polo shirt', 'sweatshirt'. 'Shirtless' means without a shirt."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man stands in a bright bedroom buttoning a crisp light-blue dress shirt in front of a mirror, a tie draped over a chair; medium shot, soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃɝt̚/"
       }
     },
     {
       "id": "03",
       "word": "pants",
       "chinese": "裤子",
-      "ipa": "pænts",
+      "ipa": "/pænts/",
       "image": "vocab/types-of-clothes/03.webp",
       "analysis": {
-        "sense": "Clothing that covers the body from the waist to the ankles, with a separate part for each leg.",
-        "definition": "An outer garment covering the lower body from the waist down, divided into two legs; the everyday American word for trousers.",
-        "examples": [
-          "These pants are too long for me.",
-          "She wore black pants to the office."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "sweatpants",
-            "pos": "noun",
-            "chinese": "运动裤；卫裤"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "panties"
-        ],
-        "history": "pants 是 pantaloons（18 世纪一种紧身长裤）的缩略，源自意大利喜剧人物 Pantalone 的名字；缩短后成了美式日常词。",
-        "mnemonic": "pants 永远带 s、两条裤腿成对：量词说 a pair of pants。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'pants' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；pants 是复数形名词，一条裤子说 a pair of pants。"
-        },
+        "translation": "裤子；长裤",
         "americanEnglish": {
           "status": "american",
-          "explanation": "裤子义是美式说法：美国日常就说 pants，英国说 trousers，英式 pants 指内裤。",
+          "explanation": "Yes — 'pants' is the everyday American word for trousers; in British English 'pants' means underwear, and 'trousers' is the normal word there.",
           "evidence": [
-            "美国服装店裤装区统称 pants",
-            "a pair of pants 是美式固定量词搭配"
+            "American stores and speech use 'pants' for all leg garments: 'khaki pants', 'dress pants', 'sweatpants'.",
+            "In the UK, 'pants' means underpants, so the word can cause confusion.",
+            "'Trousers' sounds British or formal to most Americans; 'slacks' is a dated American word for dress pants."
           ]
         },
+        "terms": [
+          {
+            "term": "pants",
+            "chinese": "裤子；长裤",
+            "ipa": "/pænts/",
+            "originalMeaning": "A garment covering the body from the waist to the ankles, with a separate part for each leg; the standard American word for trousers.",
+            "synonyms": [
+              "trousers",
+              "slacks",
+              "khakis"
+            ],
+            "antonyms": [
+              "shorts",
+              "skirt"
+            ],
+            "examples": [
+              "I need a pair of black pants for the wedding.",
+              "These pants are too long, so I'm getting them hemmed."
+            ],
+            "historicalEvolution": "Short for 'pantaloons', from Pantalone, a stock character in Italian comedy who wore long tight trousers. 'Pants' appeared in American English in the 1840s, while British English took it to mean underpants."
+          },
+          {
+            "term": "a pair of pants",
+            "chinese": "一条裤子",
+            "ipa": "/ə ˌpɛr əv ˈpænts/",
+            "originalMeaning": "One item of pants; the usual way to count them, since 'pants' is a plural-only noun.",
+            "synonyms": [
+              "one pair of trousers"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I bought two pairs of pants on sale.",
+              "Pack an extra pair of pants in case it rains."
+            ],
+            "historicalEvolution": "Follows the old English pattern for two-part garments and tools ('a pair of scissors', 'a pair of trousers'), reflecting that such items were once made in two pieces."
+          },
+          {
+            "term": "wear the pants",
+            "chinese": "当家做主",
+            "ipa": "/ˌwɛr ðə ˈpænts/",
+            "originalMeaning": "To be the person who makes the decisions in a relationship or household; informal and slightly old-fashioned.",
+            "synonyms": [
+              "call the shots",
+              "be the boss",
+              "rule the roost"
+            ],
+            "antonyms": [
+              "take a back seat"
+            ],
+            "examples": [
+              "Everyone knows his wife wears the pants in that family.",
+              "Don't let him fool you; his little sister wears the pants."
+            ],
+            "historicalEvolution": "Adapted from the older 'wear the breeches', recorded from the 1500s, when only men wore breeches; the 'pants' version is American."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pænts",
-          "fastIpa": "pænts",
-          "notes": "只有一个音节；a 读 /æ/ 张大嘴，词尾 -nts 三个辅音要收干净。"
+          "slowIpa": "/ˈpænts/",
+          "fastIpa": "/pænts/",
+          "carefulSpeakerGuide": "One syllable: PANTS. The vowel is the wide /æ/ of 'cat', slightly nasal before n, and the ending 'nts' is a tight cluster.",
+          "fastSpeechFeatures": [
+            "The t in 'nts' is often barely heard: /pæn(t)s/, sounding close to 'pance'.",
+            "The /æ/ before n is raised and nasal in most American accents: /pɛənts/."
+          ],
+          "intonationAndChunking": "In 'a PAIR of pants' and 'black PANTS', the stress falls on the most informative word; in 'wear the PANTS' the noun carries the fall.",
+          "keyDifference": "Use the open /æ/ of 'cat', not 'pents' or 'punts', and keep the final 's'."
         },
-        "usageNotes": "海报标音 [pænts] 与美式一致。⚠️ 在美国 pants 是裤子；去英国说 pants 容易被理解成内裤，那边裤子叫 trousers。"
+        "grammar": {
+          "structure": "Plural-only noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "pants",
+              "explanation": "Always plural with a plural verb: 'These pants are too tight' (not 'this pant is'). Count with 'pair': 'a pair of pants', 'three pairs of pants'. The singular 'pant' appears only in fashion talk ('a wide-leg pant') and before nouns ('pant leg', 'pant size')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a clothing store, a woman holds up a pair of tan pants against her waist in front of a mirror while a friend gives a thumbs-up; medium shot, warm retail lighting, racks softly blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pænts/"
       }
     },
     {
       "id": "04",
       "word": "dress",
       "chinese": "连衣裙",
-      "ipa": "drɛs",
+      "ipa": "/drɛs/",
       "image": "vocab/types-of-clothes/04.webp",
       "analysis": {
-        "sense": "A one-piece garment for women or girls that covers the body and extends down over the legs.",
-        "definition": "A garment with a top and skirt joined as one piece, worn by women and girls; styles range from casual sundresses to formal evening gowns.",
-        "examples": [
-          "She wore a red dress to the party.",
-          "That dress looks great on you."
-        ],
-        "forms": [
-          "dresses",
-          "dressed",
-          "dressing"
-        ],
-        "wordFamily": [
-          {
-            "word": "dressy",
-            "pos": "adjective",
-            "chinese": "正式的；讲究的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "press"
-        ],
-        "history": "dress 源自古法语 dresser（整理、使就绪），本义是『把自己收拾整齐』，后来专指一整件的女装裙。",
-        "mnemonic": "dress 本义是『收拾整齐』：一件套上就整齐出门，就是连衣裙。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'dress' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；sundress 是夏日连衣裙，evening dress 是晚礼服。"
-        },
+        "translation": "连衣裙；裙子",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国服装店 dress 区专指连衣裙。",
+          "status": "american",
+          "explanation": "Yes — 'dress' is the everyday American word for a one-piece garment combining a top and a skirt, used in every register.",
           "evidence": [
-            "美国婚礼着装说法 cocktail dress",
-            "sundress 是美国夏装固定品类"
+            "Common types in stores: 'sundress', 'maxi dress', 'cocktail dress', 'wedding dress'.",
+            "Distinct from 'skirt' (waist down only); Chinese learners often use one word for both, but English always separates them.",
+            "Also an uncountable noun and verb about clothing in general ('dress code', 'get dressed')."
           ]
         },
+        "terms": [
+          {
+            "term": "dress",
+            "chinese": "连衣裙",
+            "ipa": "/drɛs/",
+            "originalMeaning": "A one-piece garment for women or girls that covers the upper body and hangs down over the legs, combining a top and a skirt.",
+            "synonyms": [
+              "gown",
+              "frock",
+              "sundress"
+            ],
+            "antonyms": [
+              "pantsuit"
+            ],
+            "examples": [
+              "She wore a simple black dress to the gallery opening.",
+              "I found the perfect summer dress at the farmers market."
+            ],
+            "historicalEvolution": "From Old French 'dresser' (to arrange, put straight), from Latin 'directus' (straight). The verb meant to prepare or arrange and then to clothe oneself; the noun for a woman's one-piece garment dates from the 1600s."
+          },
+          {
+            "term": "little black dress",
+            "chinese": "小黑裙",
+            "ipa": "/ˌlɪɾəl ˌblæk ˈdrɛs/",
+            "originalMeaning": "A simple, elegant short black dress that suits many occasions; often called an 'LBD' in fashion writing.",
+            "synonyms": [
+              "LBD",
+              "cocktail dress"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Every closet needs a little black dress for last-minute parties.",
+              "She dressed up her little black dress with red heels."
+            ],
+            "historicalEvolution": "Associated with Coco Chanel's simple black dress design, which American Vogue praised in 1926; the phrase became a fashion staple in the twentieth century."
+          },
+          {
+            "term": "dress up",
+            "chinese": "盛装打扮；穿得正式",
+            "ipa": "/ˌdrɛs ˈʌp/",
+            "originalMeaning": "To put on clothes more formal or elegant than usual, or to wear a costume; phrasal verb from the verb 'dress'.",
+            "synonyms": [
+              "get dressed up",
+              "dress to the nines"
+            ],
+            "antonyms": [
+              "dress down"
+            ],
+            "examples": [
+              "Do we need to dress up for dinner, or is it casual?",
+              "The kids dressed up as superheroes for Halloween."
+            ],
+            "historicalEvolution": "Built on the verb 'dress' with the intensifying particle 'up'; the phrasal verb dates from the 1600s, and the costume sense became common later."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "drɛs",
-          "fastIpa": "drɛs",
-          "notes": "只有一个音节；e 读短音 /ɛ/，别读成 /dreɪs/。"
+          "slowIpa": "/ˈdrɛs/",
+          "fastIpa": "/drɛs/",
+          "carefulSpeakerGuide": "One syllable: DRESS. The 'dr' cluster sounds close to 'jr', the vowel is the short 'e' of 'bed', and it ends on a long hissing s.",
+          "fastSpeechFeatures": [
+            "The 'dr' cluster is affricated: /dʒrɛs/.",
+            "In 'dress up' the s links into the vowel: /drɛ‿sʌp/."
+          ],
+          "intonationAndChunking": "In 'a little black DRESS' the noun carries the main fall; in 'dress UP' the particle is stressed.",
+          "keyDifference": "Don't insert a vowel between d and r ('de-ress'); 'dr' is one cluster."
         },
-        "usageNotes": "海报标音 [dres] 与美式一致。dress 还可作动词『穿衣、打扮』：Get dressed 是『穿好衣服』。"
+        "grammar": {
+          "structure": "Countable noun (also a verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dress",
+              "explanation": "Plural 'dresses' /ˈdrɛsɪz/. You 'wear', 'put on', or 'try on' a dress. Uncountable 'dress' means clothing of a type ('formal dress', 'casual dress'). Verb: 'get dressed' (put clothes on), 'dress up / dress down'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a flowing floral sundress laughs as she walks through a sunny outdoor farmers market holding a basket of produce; full-length medium shot, golden late-morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/drɛs/"
       }
     },
     {
       "id": "05",
       "word": "uniform",
       "chinese": "制服",
-      "ipa": "ˈjunəˌfɔrm",
+      "ipa": "/ˈjunəfɔrm/",
       "image": "vocab/types-of-clothes/05.webp",
       "analysis": {
-        "sense": "A special set of clothes worn by members of a school, company, or organization so they look alike.",
-        "definition": "Matching clothing worn by all members of a group such as students, nurses, police officers, or soldiers, showing that they belong to that organization.",
-        "examples": [
-          "Students wear a uniform at this school.",
-          "He put on his police uniform."
-        ],
-        "forms": [
-          "uniforms"
-        ],
-        "wordFamily": [
-          {
-            "word": "uniformity",
-            "pos": "noun",
-            "chinese": "一致性"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 uniformis：uni-（一）+ forma（形式），字面是『同一种样式』——所有人穿成一个样，就是制服。",
-        "mnemonic": "uni（一）+ form（样式）：人人一个样式，就是制服。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'uniform' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；school uniform、police uniform 是固定搭配。"
-        },
+        "translation": "制服；校服",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国私立学校和服务行业普遍要求 uniform。",
+          "explanation": "Yes — 'uniform' is the standard American word for the matching clothes worn by members of a group such as police, nurses, soldiers, sports teams, or students at schools that require them.",
           "evidence": [
-            "美国学校 dress code 里 school uniform 是固定说法",
-            "in uniform 表示穿着制服"
+            "Common phrases: 'in uniform', 'police uniform', 'school uniform', 'team uniform'.",
+            "Most American public schools have no uniform, so 'school uniform' suggests private or Catholic schools.",
+            "Medical workers often call theirs 'scrubs' rather than a uniform."
           ]
         },
+        "terms": [
+          {
+            "term": "uniform",
+            "chinese": "制服",
+            "ipa": "/ˈjunəˌfɔrm/",
+            "originalMeaning": "A distinctive set of clothes worn by all members of an organization or group, such as police officers, soldiers, or a team, to identify them.",
+            "synonyms": [
+              "outfit",
+              "kit",
+              "regalia"
+            ],
+            "antonyms": [
+              "civilian clothes",
+              "plain clothes"
+            ],
+            "examples": [
+              "The officers arrived in full uniform for the ceremony.",
+              "Players have to wear the team uniform even at practice games."
+            ],
+            "historicalEvolution": "From French 'uniforme', from Latin 'uniformis' (having one form), from 'unus' (one) and 'forma' (shape). The adjective came first in English in the 1500s; the noun for matching military dress dates from the 1700s."
+          },
+          {
+            "term": "school uniform",
+            "chinese": "校服",
+            "ipa": "/ˈskul ˌjunəˌfɔrm/",
+            "originalMeaning": "The required matching clothes that students wear at some schools; in the US mostly at private, Catholic, or charter schools.",
+            "synonyms": [
+              "dress code clothing"
+            ],
+            "antonyms": [
+              "casual clothes"
+            ],
+            "examples": [
+              "Her school uniform is a plaid skirt, a white polo, and a navy sweater.",
+              "Some parents like school uniforms because they save time every morning."
+            ],
+            "historicalEvolution": "A compound common in British English since the 1800s; in American English it spread more recently as some public and charter schools adopted uniforms from the 1990s."
+          },
+          {
+            "term": "in uniform",
+            "chinese": "穿着制服；服役中",
+            "ipa": "/ɪn ˈjunəˌfɔrm/",
+            "originalMeaning": "Wearing an official uniform; often implies serving in the military or police.",
+            "synonyms": [
+              "on duty",
+              "in service"
+            ],
+            "antonyms": [
+              "out of uniform",
+              "in plain clothes"
+            ],
+            "examples": [
+              "Men and women in uniform get a discount at this restaurant.",
+              "He looked so much older in uniform."
+            ],
+            "historicalEvolution": "A prepositional phrase in use since the 1700s; 'men and women in uniform' is a common respectful American phrase for service members."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈju nə ˌfɔrm",
-          "fastIpa": "ˈjunəˌfɔrm",
-          "notes": "重音在第一音节；uni- 读 /ju/，中间弱读 /nə/，form 带次重音读 /fɔrm/。"
+          "slowIpa": "/ˈju.nə.ˌfɔrm/",
+          "fastIpa": "/ˈjunəfɔrm/",
+          "carefulSpeakerGuide": "Three syllables: YOO-nuh-form, main stress on YOO, lighter stress on FORM. It starts with a y-glide, the middle vowel is a weak schwa, and 'form' has a clear American r.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to /ə/ or nearly disappears.",
+            "After 'a', the article stays 'a', not 'an', because the word starts with a y sound: 'a uniform' /ə ˈjunəfɔrm/."
+          ],
+          "intonationAndChunking": "In 'a SCHOOL uniform' the first word carries the stress; in 'in UNiform' the stress falls on U.",
+          "keyDifference": "Start with 'yoo', not 'oo', and say 'a uniform', never 'an uniform'."
         },
-        "usageNotes": "海报标音把 form 的元音写成长音，应按美式重标 ˈjunəˌfɔrm。uniform 还可作形容词『统一的』。"
+        "grammar": {
+          "structure": "Countable noun (also uncountable after 'in')",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "uniform",
+              "explanation": "Plural 'uniforms'. Patterns: 'wear a uniform', 'a police/school/team uniform', 'in uniform' (no article). Adjective 'uniformed' ('uniformed officers'). Article is 'a', not 'an', because it begins with /j/."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a line of students in matching navy-and-white school uniforms walks up the steps of a brick school building in the morning, backpacks on; wide shot, soft early sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjunəfɔrm/"
       }
     },
     {
       "id": "06",
       "word": "jacket",
       "chinese": "夹克",
-      "ipa": "ˈdʒækɪt",
+      "ipa": "/ˈdʒækɪt̚/",
       "image": "vocab/types-of-clothes/06.webp",
       "analysis": {
-        "sense": "A short coat that reaches to the waist or hips, worn over other clothes.",
-        "definition": "A hip-length outer garment with sleeves, lighter and shorter than a coat; common types include denim jackets, leather jackets, and suit jackets.",
-        "examples": [
-          "Grab a jacket — it's chilly outside.",
-          "His leather jacket has seen better days."
-        ],
-        "forms": [
-          "jackets"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "racket"
-        ],
-        "history": "源自古法语 jaquette（小外衣），是 jaque（一种短上衣）的指小形式；词尾 -et 就是『小』的意思。",
-        "mnemonic": "jacket 是『小外衣』：比 coat 短、比大衣轻，就是夹克。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'jacket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；denim jacket、leather jacket、suit jacket 按材质和用途细分。"
-        },
+        "translation": "夹克；短外套",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人日常说的外套多半是 jacket。",
+          "status": "american",
+          "explanation": "Yes — 'jacket' is the everyday American word for a lighter or shorter outer garment than a coat; Americans often say 'jacket' for almost any outerwear in mild weather.",
           "evidence": [
-            "美国日常说法 Grab a jacket",
-            "leather jacket 是固定搭配"
+            "Common types: 'denim jacket', 'leather jacket', 'rain jacket', 'puffer jacket', 'suit jacket'.",
+            "American parents say 'Take a jacket' for a cool evening and 'Wear your coat' in winter.",
+            "Also the jacket of a suit ('sport coat' or 'blazer' for a separate one)."
           ]
         },
+        "terms": [
+          {
+            "term": "jacket",
+            "chinese": "夹克；短外套",
+            "ipa": "/ˈdʒækɪt/",
+            "originalMeaning": "An outer garment with sleeves, usually reaching to the waist or hips, lighter or shorter than a coat; also the top half of a suit.",
+            "synonyms": [
+              "coat",
+              "windbreaker",
+              "blazer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It gets chilly at night, so bring a light jacket.",
+              "He hung his suit jacket on the back of his chair before the meeting."
+            ],
+            "historicalEvolution": "From Old French 'jaquet', a diminutive of 'jaque' (a short tunic), possibly from the name Jacques, used for peasants. It entered English in the 1400s for a short coat."
+          },
+          {
+            "term": "leather jacket",
+            "chinese": "皮夹克",
+            "ipa": "/ˌlɛðɚ ˈdʒækɪt/",
+            "originalMeaning": "A jacket made of leather, often associated with motorcyclists, rock musicians, and a cool, rebellious style.",
+            "synonyms": [
+              "biker jacket",
+              "bomber jacket"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He rode up on his motorcycle in a beat-up leather jacket.",
+              "A black leather jacket looks good over almost anything."
+            ],
+            "historicalEvolution": "Leather jackets were military and aviator gear in the early 1900s; Marlon Brando and James Dean made them a symbol of youthful rebellion in 1950s America."
+          },
+          {
+            "term": "suit jacket",
+            "chinese": "西装外套",
+            "ipa": "/ˈsut ˌdʒækɪt/",
+            "originalMeaning": "The jacket that is part of a matching suit, as opposed to a separate 'sport coat' or 'blazer'.",
+            "synonyms": [
+              "suit coat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can take off your suit jacket once dinner starts.",
+              "The tailor took in the waist of my suit jacket."
+            ],
+            "historicalEvolution": "A descriptive compound used since the twentieth century to distinguish the jacket of a suit from its trousers and from separate jackets."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdʒæk ɪt",
-          "fastIpa": "ˈdʒækɪt",
-          "notes": "重音在第一音节；a 读 /æ/，第二音节弱读 /ɪt/，别读成『夹克特』。"
+          "slowIpa": "/ˈdʒæk.ɪt/",
+          "fastIpa": "/ˈdʒækɪt̚/",
+          "carefulSpeakerGuide": "Two syllables: JAK-it, stress on the first. The j is /dʒ/, the vowel is the wide /æ/ of 'cat', and the second syllable is a short 'it'.",
+          "fastSpeechFeatures": [
+            "The final t is unreleased or glottalized: /ˈdʒækɪʔ/.",
+            "Before a vowel it flaps: 'jacket on' /ˈdʒækɪɾ ɑn/."
+          ],
+          "intonationAndChunking": "In 'a leather JACKet' the head noun takes the stress; in 'a SUIT jacket' the first word does.",
+          "keyDifference": "Say the second syllable as a short 'it' /ɪt/, not 'ket' with a full e."
         },
-        "usageNotes": "海报标音方向对，标准美式为 ˈdʒækɪt。jacket 还指西装上衣（suit jacket）和书的护封（dust jacket）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "jacket",
+              "explanation": "Plural 'jackets'. You 'put on', 'zip up', 'take off', and 'throw on' a jacket. Usually modified by material or use: 'a denim/rain/ski jacket'. Also the paper cover of a book ('dust jacket')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man zips up a navy rain jacket on a front porch as light rain falls on the street behind him; medium shot, cool overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒækɪt̚/"
       }
     },
     {
       "id": "07",
       "word": "pajamas",
       "chinese": "睡衣",
-      "ipa": "pəˈdʒɑməz",
+      "ipa": "/pəˈdʒɑməz/",
       "image": "vocab/types-of-clothes/07.webp",
       "analysis": {
-        "sense": "Loose, comfortable clothes worn for sleeping, usually a top and pants.",
-        "definition": "A set of loose garments worn in bed, typically a buttoned or pullover top with matching long pants; often shortened to PJs in casual speech.",
-        "examples": [
-          "The kids are already in their pajamas.",
-          "She changed into her pajamas and went to bed."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [
-          "PJs"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "panamas"
-        ],
-        "history": "源自波斯语 pāy-jāmeh（腿衣），经印度传入英语；美国拼 pajamas，英国拼 pyjamas，读音相近。",
-        "mnemonic": "pajamas 老家是『腿衣』：宽松长裤配上衣，专为睡觉穿。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'pajamas' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；pajamas 是复数形，一套说 a pair of pajamas，口语常缩略为 PJs。"
-        },
+        "translation": "睡衣",
         "americanEnglish": {
           "status": "american",
-          "explanation": "pajamas 是美式拼写，英国拼 pyjamas；美国日常也常说 PJs。",
+          "explanation": "Yes — 'pajamas' is the American spelling and the everyday word for clothes worn to sleep in; British English spells it 'pyjamas', and Americans often shorten it to 'PJs'.",
           "evidence": [
-            "美国睡衣品类拼写 pajamas",
-            "口语缩略 PJs 在美国日常高频"
+            "American stores and speech use 'pajamas', 'pajama pants', and 'PJs'.",
+            "'Pajama day' and 'pajama party' are common American school and kids' events.",
+            "British spelling 'pyjamas' looks foreign to Americans."
           ]
         },
+        "terms": [
+          {
+            "term": "pajamas",
+            "chinese": "睡衣",
+            "ipa": "/pəˈdʒɑməz/",
+            "originalMeaning": "Loose, comfortable clothes for sleeping, usually a matching top and long pants.",
+            "synonyms": [
+              "PJs",
+              "sleepwear",
+              "nightclothes"
+            ],
+            "antonyms": [
+              "street clothes",
+              "day clothes"
+            ],
+            "examples": [
+              "I worked from home all day in my pajamas.",
+              "The kids put on their pajamas and brushed their teeth before story time."
+            ],
+            "historicalEvolution": "From Hindi and Urdu 'pājāma', from Persian 'pā' (leg) and 'jāma' (garment), loose trousers worn in South Asia. British colonists brought them to England in the 1800s, where they became sleepwear."
+          },
+          {
+            "term": "PJs",
+            "chinese": "睡衣",
+            "ipa": "/ˌpiˈdʒeɪz/",
+            "originalMeaning": "Informal short form of 'pajamas', common with children and in casual speech.",
+            "synonyms": [
+              "jammies",
+              "pajamas"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Go put your PJs on; it's almost bedtime.",
+              "I'm already in my PJs, so I'm not going out tonight."
+            ],
+            "historicalEvolution": "An abbreviation of 'pajamas' from its initials, recorded from the mid-twentieth century in American English."
+          },
+          {
+            "term": "pajama party",
+            "chinese": "睡衣派对",
+            "ipa": "/pəˈdʒɑmə ˌpɑrti/",
+            "originalMeaning": "A party where guests, usually children or teens, wear pajamas and often stay overnight; also called a slumber party or sleepover.",
+            "synonyms": [
+              "slumber party",
+              "sleepover"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My daughter is having a pajama party for her tenth birthday.",
+              "They watched movies and ate popcorn all night at the pajama party."
+            ],
+            "historicalEvolution": "An American term from the mid-twentieth century; 'sleepover' is now the more common word for the same event."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pə ˈdʒɑ məz",
-          "fastIpa": "pəˈdʒɑməz",
-          "notes": "重音在第二音节；第一音节弱读 /pə/，ja 读 /dʒɑ/ 张大嘴。"
+          "slowIpa": "/pə.ˈdʒɑ.məz/",
+          "fastIpa": "/pəˈdʒɑməz/",
+          "carefulSpeakerGuide": "Three syllables: puh-JAH-muz, stress on the second. Many Americans say puh-JAM-uz with the vowel of 'cat'; both are standard. The ending is a voiced z.",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick schwa: /pə/.",
+            "The final s is voiced /z/."
+          ],
+          "intonationAndChunking": "In 'in my paJAmas' the main stress falls on JA; in 'paJAma party' it stays on JA.",
+          "keyDifference": "Stress the second syllable, not 'PA-jamas', and end on /z/."
         },
-        "usageNotes": "海报标音把重读音节写成长音，应按美式重标 pəˈdʒɑməz。⚠️ 美式拼 pajamas，英式拼 pyjamas，写邮件时别混。"
+        "grammar": {
+          "structure": "Plural-only noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "pajamas",
+              "explanation": "Takes a plural verb: 'My pajamas are in the dryer.' Count with 'pair': 'a pair of pajamas', or 'a set of pajamas'. The singular 'pajama' is used only before another noun: 'pajama pants', 'pajama top'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two young children in matching striped pajamas sit on a bed while a parent reads them a bedtime story under a warm bedside lamp; medium shot, cozy evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pəˈdʒɑməz/"
       }
     },
     {
       "id": "08",
       "word": "skirt",
       "chinese": "半身裙",
-      "ipa": "skɝt",
+      "ipa": "/skɝt̚/",
       "image": "vocab/types-of-clothes/08.webp",
       "analysis": {
-        "sense": "A garment that hangs from the waist and covers part of the legs, worn mainly by women and girls.",
-        "definition": "A piece of clothing fastened at the waist that hangs down over the hips and legs, separate from a top; lengths range from mini to maxi.",
-        "examples": [
-          "She paired the skirt with a white blouse.",
-          "This skirt falls just below the knee."
-        ],
-        "forms": [
-          "skirts"
-        ],
-        "wordFamily": [
-          {
-            "word": "miniskirt",
-            "pos": "noun",
-            "chinese": "迷你裙"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "shirt"
-        ],
-        "history": "源自古诺尔斯语 skyrta（衬衫），与 shirt 同源；后来在英语里专指下身的裙子，与 shirt 分工。",
-        "mnemonic": "skirt 与 shirt 同源分家：shirt 在上身，skirt 围腰间。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'skirt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；mini skirt、pencil skirt、maxi skirt 按款式细分。"
-        },
+        "translation": "半身裙；裙子",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国服装店 skirt 指半身裙，与 dress 区分。",
+          "status": "american",
+          "explanation": "Yes — 'skirt' is the everyday American word for a garment that hangs from the waist over the legs, distinct from a 'dress', which includes a top.",
           "evidence": [
-            "美国服装品类 pencil skirt 是固定说法",
-            "skirt 与 top 搭配出售"
+            "Common types: 'pencil skirt', 'miniskirt', 'maxi skirt', 'A-line skirt'.",
+            "Americans never use 'skirt' for a dress; the distinction matters in stores.",
+            "Figurative verb: 'skirt the issue' means avoid it."
           ]
         },
+        "terms": [
+          {
+            "term": "skirt",
+            "chinese": "半身裙",
+            "ipa": "/skɝt/",
+            "originalMeaning": "A garment fastened at the waist that hangs down over the hips and part or all of the legs, worn mainly by women and girls; separate from any top.",
+            "synonyms": [
+              "miniskirt",
+              "kilt"
+            ],
+            "antonyms": [
+              "pants",
+              "trousers"
+            ],
+            "examples": [
+              "She paired a denim skirt with a white T-shirt.",
+              "This skirt has pockets, which I love."
+            ],
+            "historicalEvolution": "From Old Norse 'skyrta' (shirt), from the same Germanic root as English 'shirt', meaning a short garment. In Middle English the Norse form came to mean the lower part of a garment, and then the separate garment."
+          },
+          {
+            "term": "pencil skirt",
+            "chinese": "铅笔裙",
+            "ipa": "/ˈpɛnsəl ˌskɝt/",
+            "originalMeaning": "A slim, straight, close-fitting skirt that usually ends at or just below the knee, common in office wear.",
+            "synonyms": [
+              "straight skirt",
+              "sheath skirt"
+            ],
+            "antonyms": [
+              "full skirt",
+              "A-line skirt"
+            ],
+            "examples": [
+              "She wore a gray pencil skirt and a silk blouse to the interview.",
+              "Pencil skirts are hard to walk fast in."
+            ],
+            "historicalEvolution": "Named for its narrow, straight shape like a pencil; the style became popular in the 1940s and 1950s."
+          },
+          {
+            "term": "skirt the issue",
+            "chinese": "回避问题",
+            "ipa": "/ˌskɝt ði ˈɪʃu/",
+            "originalMeaning": "To avoid dealing with a difficult subject directly; uses the verb 'skirt' (to go around the edge of).",
+            "synonyms": [
+              "sidestep",
+              "dodge the question",
+              "beat around the bush"
+            ],
+            "antonyms": [
+              "address the issue",
+              "face it head-on"
+            ],
+            "examples": [
+              "The senator kept skirting the issue of where the money came from.",
+              "Stop skirting the issue and tell me what happened."
+            ],
+            "historicalEvolution": "The verb 'skirt' (to go along the edge of something) comes from the noun's sense of an edge or border; the figurative 'skirt an issue' developed in the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skɝt",
-          "fastIpa": "skɝt",
-          "notes": "只有一个音节；ir 读重读儿化元音 /ɝ/，与 shirt 同韵。"
+          "slowIpa": "/ˈskɝt/",
+          "fastIpa": "/skɝt̚/",
+          "carefulSpeakerGuide": "One syllable: SKURT. After s, the k is unaspirated; the vowel is the r-colored /ɝ/ of 'her', and it ends in t.",
+          "fastSpeechFeatures": [
+            "The final t is unreleased or glottalized: /skɝʔ/.",
+            "Before a vowel it flaps: 'skirt and' /ˈskɝɾ ən/."
+          ],
+          "intonationAndChunking": "In 'a PENcil skirt' the first word carries the stress; in 'skirt the ISsue' the noun takes the fall.",
+          "keyDifference": "Use one r-colored vowel /ɝ/, not 'sket' or 'skut'; it rhymes with 'shirt' and 'hurt'."
         },
-        "usageNotes": "海报标音把元音写成 a 长音，应按美式重标 skɝt。⚠️ skirt 与 shirt 只差一个音：半身裙是 skirt，衬衫是 shirt。"
+        "grammar": {
+          "structure": "Countable noun (also a transitive verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "skirt",
+              "explanation": "Plural 'skirts'. Patterns: 'a long/short/pleated skirt', 'wear a skirt'. Verb: 'skirt something' (go around its edge; avoid it): 'The road skirts the lake.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a navy pencil skirt and white blouse walks briskly across a sunlit office lobby holding a laptop; full-length medium shot, bright natural light through glass walls. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skɝt̚/"
       }
     },
     {
       "id": "09",
       "word": "swimsuit",
       "chinese": "泳衣",
-      "ipa": "ˈswɪmˌsut",
+      "ipa": "/ˈswɪmsut̚/",
       "image": "vocab/types-of-clothes/09.webp",
       "analysis": {
-        "sense": "Clothing worn for swimming, usually one piece for women or trunks for men.",
-        "definition": "A garment designed to be worn in the water for swimming; the general term covering one-piece suits, bikinis, and swim trunks.",
-        "examples": [
-          "Don't forget to pack your swimsuit.",
-          "She bought a new swimsuit for the beach trip."
-        ],
-        "forms": [
-          "swimsuits"
-        ],
-        "wordFamily": [
-          {
-            "word": "swim",
-            "pos": "verb",
-            "chinese": "游泳"
-          }
-        ],
-        "synonyms": [
-          "bathing suit"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "swim（游泳）+ suit（一套衣服）的复合词，20 世纪初随海滨度假流行而定型，字面就是『游泳穿的一套』。",
-        "mnemonic": "swim（游泳）+ suit（一套）：下水穿的那一套，就是泳衣。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'swimsuit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；男式泳裤更常说 swim trunks，女式连体泳衣就说 swimsuit。"
-        },
+        "translation": "泳衣",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国海滩和泳池用品区统一用 swimsuit。",
+          "status": "american",
+          "explanation": "Yes — 'swimsuit' is the standard American general term for clothing worn for swimming; Americans also say 'bathing suit' (very common, a bit older-sounding), and specific words like 'bikini', 'one-piece', and 'swim trunks'.",
           "evidence": [
-            "美国泳装区品类名 swimsuits",
-            "bathing suit 是美式同义说法"
+            "American stores label the section 'Swimwear' or 'Swimsuits'.",
+            "'Bathing suit' is equally natural in everyday American speech; British speakers more often say 'swimming costume' or 'cossie'.",
+            "Men's are usually called 'swim trunks' rather than a swimsuit."
           ]
         },
+        "terms": [
+          {
+            "term": "swimsuit",
+            "chinese": "泳衣",
+            "ipa": "/ˈswɪmˌsut/",
+            "originalMeaning": "A garment designed to be worn for swimming, especially a woman's one-piece or bikini; the general term for swimwear.",
+            "synonyms": [
+              "bathing suit",
+              "swimwear",
+              "one-piece"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't forget to pack a swimsuit; the hotel has a pool.",
+              "She bought a new swimsuit for her trip to Hawaii."
+            ],
+            "historicalEvolution": "A compound of 'swim' and 'suit' recorded from the 1920s, when swimwear became lighter and more practical; it largely replaced older words like 'bathing costume' in American English."
+          },
+          {
+            "term": "bathing suit",
+            "chinese": "泳衣",
+            "ipa": "/ˈbeɪðɪŋ ˌsut/",
+            "originalMeaning": "A swimsuit; very common everyday American term, slightly more traditional in tone.",
+            "synonyms": [
+              "swimsuit",
+              "swimwear"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids changed into their bathing suits and ran into the lake.",
+              "My bathing suit is still wet from yesterday."
+            ],
+            "historicalEvolution": "From 'bathing' in the older sense of swimming in the sea, as at nineteenth-century seaside resorts; 'bathing suit' is recorded from the 1880s."
+          },
+          {
+            "term": "swim trunks",
+            "chinese": "男士泳裤",
+            "ipa": "/ˈswɪm ˌtrʌŋks/",
+            "originalMeaning": "Men's loose shorts for swimming; the usual American term for men's swimwear.",
+            "synonyms": [
+              "board shorts",
+              "swim shorts"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He forgot his swim trunks, so he swam in his gym shorts.",
+              "These swim trunks dry fast and have a zip pocket."
+            ],
+            "historicalEvolution": "'Trunks' meant short breeches from the 1600s; 'swimming trunks', later 'swim trunks', became standard American terms in the twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈswɪm ˌsut",
-          "fastIpa": "ˈswɪmˌsut",
-          "notes": "重音在 swim，suit 带次重音；swim 的 i 是短音 /ɪ/，suit 读 /sut/。"
+          "slowIpa": "/ˈswɪm.ˌsut/",
+          "fastIpa": "/ˈswɪmsut̚/",
+          "carefulSpeakerGuide": "Two syllables: SWIM-soot, main stress on SWIM. 'Suit' is 'soot' with a long 'oo', not 'sweet' and not 'su-it'.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: /ˈswɪmsut̚/.",
+            "The m links straight into s with no gap."
+          ],
+          "intonationAndChunking": "Alone: SWIMsuit↘. In 'a new SWIMsuit' the stress stays on SWIM.",
+          "keyDifference": "Say 'suit' as one syllable /sut/, not 'sweet' or 'soo-it'."
         },
-        "usageNotes": "海报标音方向对，标准美式为 ˈswɪmˌsut。男式泳裤美国人多说 swim trunks。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "swimsuit",
+              "explanation": "Plural 'swimsuits'. Written as one word. Patterns: 'wear/put on a swimsuit', 'a one-piece swimsuit'. Compare plural-only 'swim trunks' ('a pair of swim trunks')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a red one-piece swimsuit stands at the edge of an outdoor pool adjusting her goggles before diving in; full-length medium shot, bright summer sunlight sparkling on the water. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈswɪmsut̚/"
       }
     },
     {
       "id": "10",
       "word": "sweater",
       "chinese": "毛衣",
-      "ipa": "ˈswɛtɚ",
+      "ipa": "/ˈswɛɾɚ/",
       "image": "vocab/types-of-clothes/10.webp",
       "analysis": {
-        "sense": "A knitted garment worn on the upper body to keep warm, usually pulled on over the head.",
-        "definition": "A warm knitted top with long sleeves, worn over a shirt in cold weather; the button-front type is usually called a cardigan instead.",
-        "examples": [
-          "It's cold — put on a sweater.",
-          "She knitted a sweater for her grandson."
-        ],
-        "forms": [
-          "sweaters"
-        ],
-        "wordFamily": [
-          {
-            "word": "sweat",
-            "pos": "noun",
-            "chinese": "汗"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sweatshirt"
-        ],
-        "history": "源自 sweat（出汗）：19 世纪运动员在比赛前穿厚毛衣捂汗减重，sweater 因此得名，后来泛指一切针织毛衣。",
-        "mnemonic": "sweater 来自 sweat：原是捂汗的厚毛衣，如今就是保暖毛衣。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'sweater' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；开衫式毛衣叫 cardigan，套头式才多说 sweater。"
-        },
+        "translation": "毛衣；针织衫",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，美国日常以 sweater 为主；英国日常更常说 jumper。",
+          "status": "american",
+          "explanation": "Yes — 'sweater' is the everyday American word for a knitted top worn for warmth; British English says 'jumper' for the pullover kind.",
           "evidence": [
-            "美国秋冬服装品类 sweaters",
-            "sweater weather 是美式固定说法"
+            "Americans say 'sweater', 'pullover', 'cardigan', and 'crewneck sweater'; 'jumper' in the US means a sleeveless dress worn over a shirt.",
+            "American holiday tradition: 'ugly Christmas sweater' parties.",
+            "Distinct from 'sweatshirt', which is cotton fleece, not knitted."
           ]
         },
+        "terms": [
+          {
+            "term": "sweater",
+            "chinese": "毛衣；针织衫",
+            "ipa": "/ˈswɛtɚ/",
+            "originalMeaning": "A warm knitted garment for the upper body with long sleeves, usually pulled on over the head; a button-front one is a cardigan.",
+            "synonyms": [
+              "pullover",
+              "jumper",
+              "cardigan"
+            ],
+            "antonyms": [
+              "T-shirt",
+              "tank top"
+            ],
+            "examples": [
+              "Bring a sweater; the office air-conditioning is freezing.",
+              "My grandma knitted me a wool sweater for my birthday."
+            ],
+            "historicalEvolution": "Formed from 'sweat' plus '-er' in the 1500s for a person who sweats; by the 1880s it meant a heavy wool garment worn by athletes to make them sweat and lose weight, and then any knitted top."
+          },
+          {
+            "term": "ugly Christmas sweater",
+            "chinese": "丑圣诞毛衣",
+            "ipa": "/ˌʌɡli ˈkrɪsməs ˌswɛtɚ/",
+            "originalMeaning": "A deliberately gaudy holiday sweater with reindeer, snowflakes, or lights, worn as a joke at December parties in the US.",
+            "synonyms": [
+              "holiday sweater",
+              "tacky Christmas sweater"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our office is having an ugly Christmas sweater contest next Friday.",
+              "He won first prize with a sweater that actually lit up."
+            ],
+            "historicalEvolution": "Festive sweaters were sincere fashion in the 1980s; by the early 2000s Americans began wearing them ironically, and 'ugly Christmas sweater' parties became a mainstream tradition."
+          },
+          {
+            "term": "sweater weather",
+            "chinese": "适合穿毛衣的天气",
+            "ipa": "/ˈswɛtɚ ˌwɛðɚ/",
+            "originalMeaning": "Cool but pleasant weather, especially in fall, when a sweater is just warm enough; informal and cozy in tone.",
+            "synonyms": [
+              "fall weather",
+              "crisp weather"
+            ],
+            "antonyms": [
+              "heat wave",
+              "beach weather"
+            ],
+            "examples": [
+              "I love October; it's finally sweater weather.",
+              "Pumpkin spice lattes are back, so it must be sweater weather."
+            ],
+            "historicalEvolution": "A rhyming informal phrase popular in American social media since the 2010s, boosted by the 2013 song of that name."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈswɛ tɚ",
-          "fastIpa": "ˈswɛtɚ",
-          "notes": "重音在第一音节；ea 读短音 /ɛ/，词尾弱读儿化 /tɚ/。"
+          "slowIpa": "/ˈswɛt.ɚ/",
+          "fastIpa": "/ˈswɛɾɚ/",
+          "carefulSpeakerGuide": "Two syllables: SWET-er, stress on the first. The vowel is the 'e' of 'bed' (not 'sweet'), 'sw' is one cluster, and the ending is an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps to a quick d-like tap: /ˈswɛɾɚ/, sounding like 'swedder'.",
+            "The ending is /ɚ/, never 'ta'."
+          ],
+          "intonationAndChunking": "In 'a wool SWEATer' the noun takes the stress; in 'ugly CHRISTmas sweater' the main stress falls on CHRIST.",
+          "keyDifference": "Flap the t and finish with an American r: 'SWED-er', not 'swee-ta'."
         },
-        "usageNotes": "海报标音把第二音节写成 ter，应按美式重标 ˈswɛtɚ。⚠️ 英国人日常把毛衣叫 jumper，在美国 jumper 多指连衣裙式工装裙，别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sweater",
+              "explanation": "Plural 'sweaters'. You 'put on', 'pull on', 'wear', or 'knit' a sweater. Modifiers: 'wool/cashmere/crewneck/V-neck/turtleneck sweater'. Don't confuse it with 'sweatshirt' (cotton fleece) or 'sweater vest' (sleeveless)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman in a chunky cream knitted sweater holds a mug of coffee on a porch surrounded by orange autumn leaves; medium shot, soft golden afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈswɛɾɚ/"
       }
     },
     {
       "id": "11",
       "word": "underwear",
       "chinese": "内衣",
-      "ipa": "ˈʌndɚˌwɛr",
+      "ipa": "/ˈʌndɚwɛr/",
       "image": "vocab/types-of-clothes/11.webp",
       "analysis": {
-        "sense": "Clothing worn next to the skin under other clothes, such as underpants, bras, and undershirts.",
-        "definition": "Garments worn beneath outer clothing, directly against the skin, including underpants, bras, and undershirts; an uncountable collective noun.",
-        "examples": [
-          "Pack enough underwear for the trip.",
-          "He bought a three-pack of underwear."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "underpants",
-            "pos": "noun",
-            "chinese": "内裤"
-          },
-          {
-            "word": "undershirt",
-            "pos": "noun",
-            "chinese": "汗衫；内衣上衣"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "under（在下面）+ wear（穿着）的复合词，19 世纪定型：穿在所有衣服最里面一层，就是内衣。",
-        "mnemonic": "under（底下）+ wear（穿）：穿在最底下的，就是内衣。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'underwear' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；underwear 是不可数总称，泛指时说 some underwear；具体一件内裤说 a pair of underpants，不要把 a pair of 套到所有内衣上。"
-        },
+        "translation": "内衣；内衣裤",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国服装店 underwear 区涵盖内裤、文胸与汗衫。",
+          "status": "american",
+          "explanation": "Yes — 'underwear' is the everyday American word for clothing worn next to the skin under other clothes; it is neutral and used by everyone.",
           "evidence": [
-            "美国超市 underwear 货架品类",
-            "a pair of underpants 指一条内裤"
+            "American stores label the section 'Underwear' or, for women, 'Intimates' or 'Lingerie'.",
+            "Specific items: 'boxers', 'briefs', 'panties', 'bra', 'undershirt'.",
+            "British 'pants' means underwear; in the US 'pants' means trousers, so Americans say 'underwear' or 'underpants'."
           ]
         },
+        "terms": [
+          {
+            "term": "underwear",
+            "chinese": "内衣；内衣裤",
+            "ipa": "/ˈʌndɚˌwɛr/",
+            "originalMeaning": "Clothing worn next to the skin beneath outer clothes, such as underpants, bras, and undershirts.",
+            "synonyms": [
+              "underclothes",
+              "undergarments",
+              "underpants"
+            ],
+            "antonyms": [
+              "outerwear"
+            ],
+            "examples": [
+              "Pack enough underwear and socks for a week.",
+              "He bought a three-pack of cotton underwear at Target."
+            ],
+            "historicalEvolution": "A compound of 'under' and 'wear' (clothing), recorded from the 1870s, during the period when ready-made undergarments became common."
+          },
+          {
+            "term": "thermal underwear",
+            "chinese": "保暖内衣",
+            "ipa": "/ˌθɝməl ˈʌndɚˌwɛr/",
+            "originalMeaning": "Warm long-sleeved tops and long bottoms worn under clothes in very cold weather; also called 'long underwear' or 'thermals'.",
+            "synonyms": [
+              "long underwear",
+              "long johns",
+              "thermals"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wear thermal underwear under your ski pants; it gets cold up there.",
+              "She sleeps in thermal underwear when the heat goes out."
+            ],
+            "historicalEvolution": "Uses 'thermal' (from Greek 'thermē', heat) in its modern sense of heat-retaining; the phrase spread in the mid-twentieth century with waffle-knit fabrics."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʌn dɚ ˌwɛr",
-          "fastIpa": "ˈʌndɚˌwɛr",
-          "notes": "重音在 under，wear 带次重音；under 中间弱读儿化 /dɚ/，wear 读 /wɛr/。"
+          "slowIpa": "/ˈʌn.dɚ.ˌwɛr/",
+          "fastIpa": "/ˈʌndɚwɛr/",
+          "carefulSpeakerGuide": "Three syllables: UN-der-wear, main stress on UN, lighter stress on WEAR. 'Der' is one r-colored syllable, and 'wear' rhymes with 'air', with rounded lips for w.",
+          "fastSpeechFeatures": [
+            "In casual speech the d may soften or the n and d blend: /ˈʌnɚwɛr/.",
+            "The two r sounds stay pronounced: /ɚ/ and /ɛr/."
+          ],
+          "intonationAndChunking": "Alone: UNderwear↘. In 'THERmal underwear' the main stress moves to THER.",
+          "keyDifference": "Put stress on UN, not 'under-WEAR', and make 'wear' with w, not v."
         },
-        "usageNotes": "海报标音把 wear 写成 wer，应按美式重标 ˈʌndɚˌwɛr。underwear 是总称不可数，别说 an underwear。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "underwear",
+              "explanation": "No plural and a singular verb: 'My underwear is in the drawer' (not 'underwears'). Count with 'pair' for underpants ('a pair of underwear', informal) or name the item ('two pairs of boxers', 'a bra'). Related: 'underpants' (plural-only), 'undershirt' (countable)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man packs neatly folded white undershirts and boxer shorts into an open suitcase on a bed, socks rolled beside them; overhead medium shot, bright natural bedroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʌndɚwɛr/"
       }
     },
     {
       "id": "12",
       "word": "coat",
       "chinese": "外套",
-      "ipa": "koʊt",
+      "ipa": "/koʊt̚/",
       "image": "vocab/types-of-clothes/12.webp",
       "analysis": {
-        "sense": "A heavy outer garment with sleeves, worn over other clothes to keep warm.",
-        "definition": "An outer garment with sleeves reaching to the hips or below, worn over indoor clothing for warmth or protection from weather.",
-        "examples": [
-          "Put on your coat before you go out.",
-          "She left her coat on the chair."
-        ],
-        "forms": [
-          "coats",
-          "coated",
-          "coating"
-        ],
-        "wordFamily": [
-          {
-            "word": "overcoat",
-            "pos": "noun",
-            "chinese": "大衣"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "goat"
-        ],
-        "history": "源自古法语 cote（外衣），中世纪起就是套在外面的长衣；后来 coat 还引申为『一层覆盖物』，如 a coat of paint（一层油漆）。",
-        "mnemonic": "coat 是『罩在外面的一层』：外套是一层，油漆也是一 coat。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'coat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；winter coat、raincoat、lab coat 按用途细分。"
-        },
+        "translation": "外套；大衣",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人冬天出门第一句常是 Grab your coat。",
+          "status": "american",
+          "explanation": "Yes — 'coat' is the everyday American word for a warm outer garment worn outdoors, usually longer and heavier than a jacket.",
           "evidence": [
-            "美国日常说法 winter coat",
-            "raincoat 是固定复合词"
+            "Common phrases: 'winter coat', 'raincoat', 'Grab your coat', 'coat closet', 'coat check'.",
+            "Americans generally use 'jacket' for lighter or shorter outerwear and 'coat' for winter.",
+            "'Sport coat' names a tailored jacket worn without matching pants."
           ]
         },
+        "terms": [
+          {
+            "term": "coat",
+            "chinese": "外套；大衣",
+            "ipa": "/koʊt/",
+            "originalMeaning": "An outer garment with sleeves, worn over other clothes outdoors for warmth or protection, usually reaching to the hips or below.",
+            "synonyms": [
+              "overcoat",
+              "jacket",
+              "parka"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It's below freezing, so wear your heavy coat.",
+              "You can hang your coat in the closet by the front door."
+            ],
+            "historicalEvolution": "From Old French 'cote' (tunic), from a Frankish word of uncertain origin. It entered English around 1300 for an outer garment; it also came to mean a layer covering something, as in 'a coat of paint'."
+          },
+          {
+            "term": "winter coat",
+            "chinese": "冬季大衣；棉衣",
+            "ipa": "/ˈwɪntɚ ˌkoʊt/",
+            "originalMeaning": "A heavy, warm coat for cold weather, such as a parka, down coat, or wool coat.",
+            "synonyms": [
+              "parka",
+              "down coat",
+              "puffer coat"
+            ],
+            "antonyms": [
+              "light jacket"
+            ],
+            "examples": [
+              "I finally pulled my winter coat out of storage.",
+              "Kids outgrow their winter coats almost every year."
+            ],
+            "historicalEvolution": "A simple descriptive compound; in American retail it covers any coat sold for cold weather."
+          },
+          {
+            "term": "coat check",
+            "chinese": "衣帽寄存处",
+            "ipa": "/ˈkoʊt ˌtʃɛk/",
+            "originalMeaning": "A place in a restaurant, theater, or event hall where guests leave their coats with an attendant and get a ticket; the usual American term.",
+            "synonyms": [
+              "coatroom",
+              "cloakroom"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let's leave our coats at the coat check before the concert starts.",
+              "I lost my coat check ticket, but they found my jacket anyway."
+            ],
+            "historicalEvolution": "An American compound from the twentieth century using 'check' (to deposit for safekeeping, as with baggage); British English prefers 'cloakroom'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "koʊt",
-          "fastIpa": "koʊt",
-          "notes": "只有一个音节；oa 读双元音 /oʊ/，别读成海报标的长音。"
+          "slowIpa": "/ˈkoʊt/",
+          "fastIpa": "/koʊt̚/",
+          "carefulSpeakerGuide": "One syllable: KOHT. Aspirated k, the gliding diphthong 'oh' /oʊ/, and a final t.",
+          "fastSpeechFeatures": [
+            "The final t is unreleased or glottalized: /koʊʔ/.",
+            "Before a vowel it flaps: 'coat on' /koʊɾ ɑn/."
+          ],
+          "intonationAndChunking": "In 'a WINter coat' and 'COAT check' the first element takes the main stress.",
+          "keyDifference": "Glide the vowel 'oh-oo' /oʊ/; a flat 'kot' sounds like 'cot' or 'caught'."
         },
-        "usageNotes": "海报标音把双元音写成 oo，应按美式重标 koʊt。coat 还指一层覆盖物：a coat of paint 是一层油漆。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "coat",
+              "explanation": "Plural 'coats'. You 'put on', 'wear', 'take off', 'button/zip up', and 'hang up' a coat. Also 'a coat of paint' (a layer) and an animal's fur ('the dog's coat'). Verb: 'coat something in/with' (cover)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in a long red winter coat and scarf walks down a snowy residential street, holding the hand of a small child in a puffy coat; full-length wide shot, soft overcast winter light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/koʊt̚/"
       }
     },
     {
       "id": "13",
       "word": "leggings",
       "chinese": "紧身裤",
-      "ipa": "ˈlɛɡɪŋz",
+      "ipa": "/ˈlɛɡɪnz/",
       "image": "vocab/types-of-clothes/13.webp",
       "analysis": {
-        "sense": "Very tight, stretchy pants worn for exercise or as casual clothing.",
-        "definition": "Form-fitting stretch pants that hug the legs from waist to ankle, worn for workouts, yoga, or everyday casual outfits.",
-        "examples": [
-          "She wears leggings to yoga class.",
-          "These leggings are squat-proof."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "leg",
-            "pos": "noun",
-            "chinese": "腿"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "legends"
-        ],
-        "history": "源自 leg（腿）加 -ings：18 世纪 leggings 指绑腿式的护腿，后来演变为今天贴身弹力的紧身裤，名字始终围着『腿』打转。",
-        "mnemonic": "leggings 就是『裹腿的』：贴身弹力、从腰到脚踝，就是紧身裤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'leggings' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；leggings 是复数形，一条说 a pair of leggings。"
-        },
+        "translation": "紧身裤；打底裤",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国健身与休闲服装里 leggings 是核心品类。",
+          "status": "american",
+          "explanation": "Yes — 'leggings' is the everyday American word for tight, stretchy pants worn for exercise or as casual wear; brands and stores use it constantly.",
           "evidence": [
-            "美国健身服品类 leggings",
-            "a pair of leggings 是固定量词搭配"
+            "Athleisure brands sell 'yoga leggings', 'workout leggings', and 'fleece-lined leggings'.",
+            "Americans also say 'yoga pants' for a similar, sometimes flared, style.",
+            "Debates like 'Are leggings pants?' are a running joke in American culture."
           ]
         },
+        "terms": [
+          {
+            "term": "leggings",
+            "chinese": "紧身裤；打底裤",
+            "ipa": "/ˈlɛɡɪŋz/",
+            "originalMeaning": "Close-fitting stretch pants that cover the legs from the waist to the ankle, worn for exercise or casually; historically, protective coverings for the lower legs.",
+            "synonyms": [
+              "yoga pants",
+              "tights",
+              "workout pants"
+            ],
+            "antonyms": [
+              "baggy pants",
+              "sweatpants"
+            ],
+            "examples": [
+              "She went straight from yoga class to the grocery store in her leggings.",
+              "I like wearing leggings under a long sweater in the fall."
+            ],
+            "historicalEvolution": "From 'legging', recorded from the 1700s for a protective cover worn over the lower legs, from 'leg' plus '-ing'. The modern sense of stretchy full-length pants dates from the 1960s and grew with spandex and athleisure."
+          },
+          {
+            "term": "high-waisted leggings",
+            "chinese": "高腰紧身裤",
+            "ipa": "/ˌhaɪˈweɪstɪd ˈlɛɡɪŋz/",
+            "originalMeaning": "Leggings whose waistband rises above the navel, a popular style for workouts because it stays in place.",
+            "synonyms": [
+              "high-rise leggings"
+            ],
+            "antonyms": [
+              "low-rise leggings"
+            ],
+            "examples": [
+              "High-waisted leggings don't slide down when I squat.",
+              "She bought two pairs of high-waisted leggings for running."
+            ],
+            "historicalEvolution": "Uses 'high-waisted' (with a raised waistline), a fashion term since the 1800s, with the modern word 'leggings'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɛ ɡɪŋz",
-          "fastIpa": "ˈlɛɡɪŋz",
-          "notes": "重音在第一音节；e 读短音 /ɛ/，-ings 读 /ɪŋz/，g 不单独爆破。"
+          "slowIpa": "/ˈlɛɡ.ɪŋz/",
+          "fastIpa": "/ˈlɛɡɪnz/",
+          "carefulSpeakerGuide": "Two syllables: LEG-ingz, stress on the first. The l is clear, the vowel is the 'e' of 'bed', and the ending is 'ngz' with a voiced z.",
+          "fastSpeechFeatures": [
+            "In casual speech '-ings' may become /ɪnz/.",
+            "The final s is voiced /z/."
+          ],
+          "intonationAndChunking": "In 'black LEGgings' the noun takes the stress; in 'high-WAISTed leggings' the stress shifts to WAIST.",
+          "keyDifference": "Don't drop the final z, and keep a hard g: 'LEG-ingz', not 'lejings'."
         },
-        "usageNotes": "海报标音方向对，标准美式为 ˈlɛɡɪŋz。leggings 永远带 s，说 a pair of leggings。"
+        "grammar": {
+          "structure": "Plural-only noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "leggings",
+              "explanation": "Plural verb: 'These leggings are see-through.' Count with 'pair': 'a pair of leggings'. The singular 'legging' appears only in fashion copy or before a noun ('legging length')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in black leggings and a sports top rolls out a yoga mat in a sunlit studio with wooden floors; full-length medium shot, soft natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛɡɪnz/"
       }
     },
     {
       "id": "14",
       "word": "shorts",
       "chinese": "短裤",
-      "ipa": "ʃɔrts",
+      "ipa": "/ʃɔrts/",
       "image": "vocab/types-of-clothes/14.webp",
       "analysis": {
-        "sense": "Pants that end above the knee, worn in warm weather or for sports.",
-        "definition": "Short pants reaching to the thigh or just above the knee, worn in hot weather, for exercise, or as casual summer clothing.",
-        "examples": [
-          "He wore shorts and a T-shirt to the beach.",
-          "These gym shorts have pockets."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "short",
-            "pos": "adjective",
-            "chinese": "短的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "shirts"
-        ],
-        "history": "short（短）加复数 s：把长裤截短就是 shorts，与 pants 一样以复数形出现，量词用 a pair of。",
-        "mnemonic": "short（短）+ s：截短的裤子，就是短裤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'shorts' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；gym shorts、cargo shorts、denim shorts 按用途和款式细分。"
-        },
+        "translation": "短裤",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国夏季服装 shorts 是基本品类。",
+          "status": "american",
+          "explanation": "Yes — 'shorts' is the everyday American word for pants that end above the knee, worn in warm weather or for sports.",
           "evidence": [
-            "美国夏季说法 shorts and a T-shirt",
-            "gym shorts 是固定搭配"
+            "Common types: 'cargo shorts', 'gym shorts', 'board shorts', 'denim shorts', 'running shorts'.",
+            "American speech: 'It's shorts weather', 'He wears shorts year-round.'",
+            "In the US 'shorts' means outerwear; 'boxer shorts' is underwear."
           ]
         },
+        "terms": [
+          {
+            "term": "shorts",
+            "chinese": "短裤",
+            "ipa": "/ʃɔrts/",
+            "originalMeaning": "Pants that end at or above the knee, worn in hot weather, for sports, or casually.",
+            "synonyms": [
+              "cutoffs",
+              "trunks",
+              "gym shorts"
+            ],
+            "antonyms": [
+              "pants",
+              "trousers"
+            ],
+            "examples": [
+              "It's ninety degrees out; I'm wearing shorts today.",
+              "He packed three pairs of shorts for the beach trip."
+            ],
+            "historicalEvolution": "From the adjective 'short', used as a plural noun in the 1820s for short breeches. Shorts became everyday casual wear for American adults in the mid-twentieth century."
+          },
+          {
+            "term": "cargo shorts",
+            "chinese": "工装短裤",
+            "ipa": "/ˈkɑrɡoʊ ˌʃɔrts/",
+            "originalMeaning": "Loose, knee-length shorts with large pockets on the sides of the legs; casual and often joked about as unfashionable.",
+            "synonyms": [
+              "utility shorts"
+            ],
+            "antonyms": [
+              "tailored shorts"
+            ],
+            "examples": [
+              "My dad wears cargo shorts with about ten things in the pockets.",
+              "Cargo shorts are practical for hiking."
+            ],
+            "historicalEvolution": "Named after 'cargo pants', based on military field trousers with bellows pockets; the shorts version was hugely popular in 1990s America."
+          },
+          {
+            "term": "gym shorts",
+            "chinese": "运动短裤",
+            "ipa": "/ˈdʒɪm ˌʃɔrts/",
+            "originalMeaning": "Light, loose shorts for exercise or sports, usually of athletic fabric with an elastic waistband.",
+            "synonyms": [
+              "athletic shorts",
+              "running shorts"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He changed into gym shorts before basketball practice.",
+              "I sleep in old gym shorts and a T-shirt."
+            ],
+            "historicalEvolution": "An American compound from the twentieth century, from 'gym' (short for gymnasium) and 'shorts'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ʃɔrts",
-          "fastIpa": "ʃɔrts",
-          "notes": "只有一个音节；or 读 /ɔr/ 带儿化色彩，词尾 -ts 收干净。"
+          "slowIpa": "/ˈʃɔrts/",
+          "fastIpa": "/ʃɔrts/",
+          "carefulSpeakerGuide": "One syllable: SHORTS. 'Sh', the vowel of 'or' with a clear American r, then the tight cluster 'rts'.",
+          "fastSpeechFeatures": [
+            "The t in 'rts' is short but present; it should not be dropped to 'shors'.",
+            "The r colors the vowel strongly: /ɔr/."
+          ],
+          "intonationAndChunking": "In 'CARgo shorts' and 'GYM shorts' the first element takes the main stress.",
+          "keyDifference": "Pronounce the American r before ts; 'shots' without r is a different word."
         },
-        "usageNotes": "海报标音把元音写成长音，应按美式重标 ʃɔrts。shorts 是复数形，一条说 a pair of shorts；与 shirts（衬衫）别听混。"
+        "grammar": {
+          "structure": "Plural-only noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "shorts",
+              "explanation": "Plural verb: 'My shorts are dirty.' Count with 'pair': 'a pair of shorts', 'three pairs of shorts'. Before another noun Americans usually keep the s ('shorts weather', 'shorts season'). 'Short shorts' means very short shorts."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family in T-shirts and shorts walks along a sunny boardwalk by the beach eating ice cream; full-length wide shot, bright midday summer light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃɔrts/"
       }
     },
     {
       "id": "15",
       "word": "hoodie",
       "chinese": "连帽衫",
-      "ipa": "ˈhʊdi",
+      "ipa": "/ˈhʊɾi/",
       "image": "vocab/types-of-clothes/15.webp",
       "analysis": {
-        "sense": "A sweatshirt with a hood attached, often with a front pocket.",
-        "definition": "A casual hooded sweatshirt, usually with long sleeves, a drawstring hood, and a kangaroo pocket; a staple of American casual dress.",
-        "examples": [
-          "He pulled his hoodie over his head.",
-          "College students live in hoodies."
-        ],
-        "forms": [
-          "hoodies"
-        ],
-        "wordFamily": [
-          {
-            "word": "hood",
-            "pos": "noun",
-            "chinese": "兜帽；连衣帽"
-          },
-          {
-            "word": "hooded",
-            "pos": "adjective",
-            "chinese": "带兜帽的"
-          }
-        ],
-        "synonyms": [
-          "hooded sweatshirt"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "hood（兜帽）加口语后缀 -ie：20 世纪后期随街头与校园文化流行开来，字面就是『带帽子的那件』。",
-        "mnemonic": "hood（帽子）+ ie：卫衣上缝个帽子，就是连帽衫。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'hoodie' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，偏休闲；拉链款叫 zip-up hoodie。"
-        },
+        "translation": "连帽衫；卫衣",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，美国校园与街头文化里 hoodie 是标志性单品。",
+          "status": "american",
+          "explanation": "Yes — 'hoodie' is the everyday American word for a hooded sweatshirt, informal but used by stores, media, and everyone in conversation.",
           "evidence": [
-            "美国校园日常单品 hoodie",
-            "zip-up hoodie 是固定品类名"
+            "Retailers sell 'pullover hoodies' and 'zip-up hoodies'.",
+            "'Hooded sweatshirt' is the more formal name; 'hoodie' is what people say.",
+            "Associated in American culture with tech founders, students, and casual style."
           ]
         },
+        "terms": [
+          {
+            "term": "hoodie",
+            "chinese": "连帽衫；卫衣",
+            "ipa": "/ˈhʊdi/",
+            "originalMeaning": "A casual sweatshirt with an attached hood, often with a drawstring and a front pouch pocket; informal.",
+            "synonyms": [
+              "hooded sweatshirt",
+              "sweatshirt",
+              "zip-up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He threw on a hoodie and ran out to get coffee.",
+              "My college hoodie is the most comfortable thing I own."
+            ],
+            "historicalEvolution": "From 'hood' plus the informal suffix '-ie'. Hooded sweatshirts were made for cold-weather workers and athletes in the US in the 1930s; the word 'hoodie' spread from the 1990s with hip-hop and skate culture."
+          },
+          {
+            "term": "zip-up hoodie",
+            "chinese": "拉链连帽衫",
+            "ipa": "/ˈzɪpˌʌp ˈhʊdi/",
+            "originalMeaning": "A hoodie that opens all the way down the front with a zipper, as opposed to a pullover hoodie.",
+            "synonyms": [
+              "zip hoodie",
+              "hooded jacket"
+            ],
+            "antonyms": [
+              "pullover hoodie"
+            ],
+            "examples": [
+              "A zip-up hoodie is easier to take off when the gym gets warm.",
+              "She wore a gray zip-up hoodie over her tank top."
+            ],
+            "historicalEvolution": "Combines the adjective 'zip-up' (fastened with a zipper, mid-twentieth century) with 'hoodie'; a standard retail distinction in the US."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhʊ di",
-          "fastIpa": "ˈhʊdi",
-          "notes": "重音在第一音节；oo 读短音 /ʊ/，别读成 /huːdi/。"
+          "slowIpa": "/ˈhʊd.i/",
+          "fastIpa": "/ˈhʊɾi/",
+          "carefulSpeakerGuide": "Two syllables: HOOD-ee, stress on the first. The vowel is the short 'oo' of 'good', not the long 'oo' of 'food'.",
+          "fastSpeechFeatures": [
+            "The d between vowels becomes a quick flap: /ˈhʊɾi/.",
+            "The final 'ie' is a short, light /i/."
+          ],
+          "intonationAndChunking": "In 'a gray HOODie' and 'zip-up HOODie' the noun carries the main stress.",
+          "keyDifference": "Use the short /ʊ/ of 'good', not /u/ of 'food'; 'who-dee' sounds off."
         },
-        "usageNotes": "海报标音 [hudi] 把元音写成长音，应按美式重标 ˈhʊdi。hoodie 也有拼写变体 hoody，美国主流拼 hoodie。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "hoodie",
+              "explanation": "Plural 'hoodies'. You 'wear', 'throw on', 'zip up', and 'pull up the hood of' a hoodie. Adjective 'hooded' is used in formal style ('a hooded figure'). Spelling 'hoody' exists but 'hoodie' is standard."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a college student in a gray hoodie sits on campus steps with a laptop on her knees, hood down, coffee cup beside her; medium shot, soft autumn afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhʊɾi/"
       }
     },
     {
       "id": "16",
       "word": "vest",
       "chinese": "背心；马甲",
-      "ipa": "vɛst",
+      "ipa": "/vɛst/",
       "image": "vocab/types-of-clothes/16.webp",
       "analysis": {
-        "sense": "A sleeveless garment worn over a shirt, such as a suit vest or a puffer vest.",
-        "definition": "In American use, a sleeveless upper-body garment worn as an outer layer: a formal vest with a suit, or a casual puffer or fleece vest over other clothes.",
-        "examples": [
-          "He wore a vest with his three-piece suit.",
-          "She layered a puffer vest over her sweater."
-        ],
-        "forms": [
-          "vests"
-        ],
-        "wordFamily": [
-          {
-            "word": "vestment",
-            "pos": "noun",
-            "chinese": "礼服；法衣"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "best",
-          "west"
-        ],
-        "history": "源自拉丁语 vestis（衣服），经法语进入英语；本义泛指衣物，后来在美式英语里专指无袖的上衣或马甲。",
-        "mnemonic": "vest 的老家是『衣服』：如今专指没袖子的那件——背心或马甲。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'vest' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；西装马甲、羽绒背心（puffer vest）、救生衣（life vest）都用 vest。"
-        },
+        "translation": "背心；马甲",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英都用，但所指不同：美国 vest 多指马甲或无袖外搭，英国 vest 多指贴身背心，西装马甲在英国叫 waistcoat。",
+          "status": "american",
+          "explanation": "Yes — in American English a 'vest' is a sleeveless outer layer worn over a shirt, such as a suit vest or a puffer vest; in British English 'vest' means an undershirt, and the American vest is a 'waistcoat' or 'gilet'.",
           "evidence": [
-            "美国三件套西装说法 three-piece suit with a vest",
-            "puffer vest 是美国秋冬固定品类"
+            "American stores sell 'puffer vests', 'fleece vests', and 'suit vests'.",
+            "British speakers call the suit kind a 'waistcoat' and the puffer kind a 'gilet'.",
+            "For an undershirt Americans say 'undershirt' or 'tank top', not 'vest'."
           ]
         },
+        "terms": [
+          {
+            "term": "vest",
+            "chinese": "背心；马甲",
+            "ipa": "/vɛst/",
+            "originalMeaning": "A sleeveless garment worn over a shirt or sweater as an outer layer, such as part of a three-piece suit or a padded casual vest.",
+            "synonyms": [
+              "waistcoat",
+              "gilet",
+              "sweater vest"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He wore a gray vest over a white shirt at his brother's wedding.",
+              "A puffer vest keeps your core warm without making your arms hot."
+            ],
+            "historicalEvolution": "From French 'veste' and Italian 'veste' (robe), from Latin 'vestis' (garment), the root of 'vestment'. It entered English in the 1600s; Americans kept it for the sleeveless garment while British English shifted it to an undershirt."
+          },
+          {
+            "term": "puffer vest",
+            "chinese": "羽绒背心；棉马甲",
+            "ipa": "/ˈpʌfɚ ˌvɛst/",
+            "originalMeaning": "A sleeveless, quilted, insulated vest filled with down or synthetic fill, worn over a shirt or sweater in cool weather.",
+            "synonyms": [
+              "down vest",
+              "quilted vest"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In San Francisco, half the tech workers seem to wear a puffer vest.",
+              "Throw a puffer vest over your flannel for the hike."
+            ],
+            "historicalEvolution": "'Puffer' refers to the puffed, quilted look of down outerwear, popular since the 1970s; 'puffer vest' became a mainstream American term in the 2000s."
+          },
+          {
+            "term": "play it close to the vest",
+            "chinese": "守口如瓶；不露底牌",
+            "ipa": "/ˌpleɪ ɪt ˌkloʊs tə ðə ˈvɛst/",
+            "originalMeaning": "To keep one's plans or feelings secret; an American variant of 'play it close to the chest', from holding cards near the body in poker.",
+            "synonyms": [
+              "keep your cards close to your chest",
+              "keep it under wraps"
+            ],
+            "antonyms": [
+              "show your hand",
+              "wear your heart on your sleeve"
+            ],
+            "examples": [
+              "The CEO is playing it close to the vest about the merger.",
+              "She plays things close to the vest, so I had no idea she was quitting."
+            ],
+            "historicalEvolution": "From card playing, where a player holds cards close to the body so no one can see them; the 'vest' version is American and dates from the early twentieth century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "vɛst",
-          "fastIpa": "vɛst",
-          "notes": "只有一个音节；e 读短音 /ɛ/，词尾 -st 收干净。"
+          "slowIpa": "/ˈvɛst/",
+          "fastIpa": "/vɛst/",
+          "carefulSpeakerGuide": "One syllable: VEST. Start with a real v (top teeth on lower lip, voiced), the short 'e' of 'bed', and end with a full 'st'.",
+          "fastSpeechFeatures": [
+            "Before a consonant the final t may drop: 'vest pocket' /ˈvɛs ˌpɑkɪt/.",
+            "Before a vowel the t is kept and links: 'vest on' /vɛs‿tɑn/."
+          ],
+          "intonationAndChunking": "In 'a PUFFer vest' the first word carries the stress; in 'close to the VEST' the noun takes the fall.",
+          "keyDifference": "Say /v/, not /w/; 'west' is a different word."
         },
-        "usageNotes": "⚠️ 海报 gloss『背心』之外，这里还标『马甲』：美国 vest 还指西装马甲和羽绒背心；贴身背心美国人更常说 tank top。英国 vest 指贴身背心，马甲叫 waistcoat。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "vest",
+              "explanation": "Plural 'vests'. Patterns: 'wear a vest over a shirt', 'a suit/puffer/fleece/sweater vest', 'a bulletproof vest', 'a life vest'. Related: 'vested interest' comes from a different legal sense (to give rights)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a navy puffer vest over a flannel shirt walks a dog along a leafy park path in autumn; full-length medium shot, crisp morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/vɛst/"
       }
     },
     {
       "id": "17",
       "word": "suit",
       "chinese": "西装",
-      "ipa": "sut",
+      "ipa": "/sut̚/",
       "image": "vocab/types-of-clothes/17.webp",
       "analysis": {
-        "sense": "A set of matching jacket and pants, worn for formal or business occasions.",
-        "definition": "A matching set of clothes, typically a jacket with pants or a skirt made from the same fabric, worn for business or formal events.",
-        "examples": [
-          "He wore a navy suit to the wedding.",
-          "She bought a suit for job interviews."
-        ],
-        "forms": [
-          "suits",
-          "suited",
-          "suiting"
-        ],
-        "wordFamily": [
-          {
-            "word": "suitcase",
-            "pos": "noun",
-            "chinese": "行李箱"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "suite",
-          "soot"
-        ],
-        "history": "源自拉丁语 sequi（跟随）：一整套衣服的各件『跟随』彼此、成套出现，就是 suit；扑克的花色也叫 suit，同理成套。",
-        "mnemonic": "suit 的老家是『成套跟随』：上衣裤子同布成套，就是西装。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'suit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；business suit、three-piece suit 是固定搭配。"
-        },
+        "translation": "西装；套装",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国职场与婚礼着装 suit 是核心词。",
+          "status": "american",
+          "explanation": "Yes — 'suit' is the everyday American word for a matching jacket and pants (or skirt) made from the same fabric, worn for business or formal occasions.",
           "evidence": [
-            "美国面试着装说法 wear a suit",
-            "three-piece suit 指三件套西装"
+            "Common phrases: 'wear a suit', 'suit and tie', 'a navy suit', 'pantsuit', 'three-piece suit'.",
+            "'The suits' is informal American slang for executives or management.",
+            "Learners often use 'suit' for the jacket alone; in English a 'suit' is the full matching set, and the top half is a 'suit jacket'."
           ]
         },
+        "terms": [
+          {
+            "term": "suit",
+            "chinese": "西装；套装",
+            "ipa": "/sut/",
+            "originalMeaning": "A set of clothes made from the same fabric, usually a jacket with matching pants or a skirt, worn for business or formal events.",
+            "synonyms": [
+              "business suit",
+              "pantsuit",
+              "tuxedo"
+            ],
+            "antonyms": [
+              "casual wear"
+            ],
+            "examples": [
+              "He bought a navy suit for his first job interview.",
+              "Do I need to wear a suit to the wedding, or is a blazer enough?"
+            ],
+            "historicalEvolution": "From Anglo-French 'siute' (a following, a set), from Latin 'sequi' (to follow), the same root as 'suite' and 'sequence'. It meant a matching set of things and, from the 1400s, a set of clothes."
+          },
+          {
+            "term": "suit and tie",
+            "chinese": "西装领带；正装",
+            "ipa": "/ˌsut ən ˈtaɪ/",
+            "originalMeaning": "Formal business clothing for men; a set phrase for dressing formally or for office culture.",
+            "synonyms": [
+              "business attire",
+              "formal wear"
+            ],
+            "antonyms": [
+              "business casual",
+              "jeans and a T-shirt"
+            ],
+            "examples": [
+              "Most tech companies don't expect a suit and tie anymore.",
+              "He showed up in a suit and tie to a backyard barbecue."
+            ],
+            "historicalEvolution": "A natural pairing that became the standard image of the office worker in twentieth-century America."
+          },
+          {
+            "term": "follow suit",
+            "chinese": "跟着做；效仿",
+            "ipa": "/ˌfɑloʊ ˈsut/",
+            "originalMeaning": "To do the same thing someone else has just done; from card games, where 'suit' means one of the four sets of cards.",
+            "synonyms": [
+              "do the same",
+              "copy",
+              "follow someone's lead"
+            ],
+            "antonyms": [
+              "go your own way"
+            ],
+            "examples": [
+              "When one airline raised its fees, the others quickly followed suit.",
+              "She ordered dessert, so I followed suit."
+            ],
+            "historicalEvolution": "From card games, where players must play a card of the same suit as the leader; the figurative sense dates from the 1800s. The card 'suit' shares the Latin root meaning 'set'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sut",
-          "fastIpa": "sut",
-          "notes": "只有一个音节；ui 读长音 /u/，别读成 /swɪt/。"
+          "slowIpa": "/ˈsut/",
+          "fastIpa": "/sut̚/",
+          "carefulSpeakerGuide": "One syllable: SOOT, rhyming with 'boot'. It is not 'sweet' and not 'su-it'; the 'ui' is one long 'oo'.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: /sut̚/.",
+            "In 'suit and tie', t flaps before the vowel: /ˈsuɾ ən ˈtaɪ/."
+          ],
+          "intonationAndChunking": "In 'a NAvy suit' the color takes the stress; in 'suit and TIE' and 'follow SUIT' the last word carries the fall.",
+          "keyDifference": "Say /sut/, one syllable; 'sweet' /swit/ and 'suite' /swit/ are different words."
         },
-        "usageNotes": "海报标音 [su:t] 方向对，标准美式去掉长音符号写 sut。⚠️ suite（套房）读 /swit/，与 suit 只差拼写和读音，别混。"
+        "grammar": {
+          "structure": "Countable noun (also a verb meaning to be convenient or to look good on)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "suit",
+              "explanation": "Plural 'suits'. Patterns: 'wear/put on a suit', 'a two-piece/three-piece suit', 'a suit jacket'. Verb: 'That color suits you' (looks good), 'Does Friday suit you?' (is convenient). Also a lawsuit ('file suit')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man in a well-fitted navy suit stands in front of a tailor's three-way mirror while the tailor pins the jacket sleeve; medium shot, warm boutique lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sut̚/"
       }
     },
     {
       "id": "18",
       "word": "jeans",
       "chinese": "牛仔裤",
-      "ipa": "dʒinz",
+      "ipa": "/dʒinz/",
       "image": "vocab/types-of-clothes/18.webp",
       "analysis": {
-        "sense": "Pants made of denim, usually blue, worn as casual clothing.",
-        "definition": "Casual pants made from sturdy denim cotton, traditionally blue with riveted pockets; a staple of everyday American dress.",
-        "examples": [
-          "She wore jeans and sneakers.",
-          "These jeans fit perfectly."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "genes"
-        ],
-        "history": "jeans 源自意大利热那亚（Genoa）的法语名 Gênes：当地出产的结实棉布被做成裤子，布和裤子一起以产地命名。",
-        "mnemonic": "jeans 以产地热那亚命名：结实蓝布做的裤子，就是牛仔裤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'jeans' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；jeans 是复数形，一条说 a pair of jeans。"
-        },
+        "translation": "牛仔裤",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用，美国是牛仔裤的发源地，日常穿着率极高。",
+          "status": "american",
+          "explanation": "Yes — 'jeans' is the everyday American word for casual denim pants, an iconic American garment; 'denim' names the fabric, and 'blue jeans' is a slightly older-sounding variant.",
           "evidence": [
-            "美国日常搭配 jeans and a T-shirt",
-            "a pair of jeans 是固定量词搭配"
+            "Common types: 'skinny jeans', 'straight-leg jeans', 'mom jeans', 'ripped jeans'.",
+            "'Jeans and a T-shirt' is the stock phrase for casual dress in America.",
+            "Brands like Levi's made jeans a symbol of American work and youth culture."
           ]
         },
+        "terms": [
+          {
+            "term": "jeans",
+            "chinese": "牛仔裤",
+            "ipa": "/dʒinz/",
+            "originalMeaning": "Casual pants made of sturdy cotton denim, usually blue, with riveted pockets.",
+            "synonyms": [
+              "denims",
+              "blue jeans",
+              "Levi's"
+            ],
+            "antonyms": [
+              "dress pants",
+              "slacks"
+            ],
+            "examples": [
+              "I wear jeans to work every Friday.",
+              "These jeans are a little tight since the holidays."
+            ],
+            "historicalEvolution": "From 'jean', a sturdy cotton twill named after Genoa (Middle French 'Jannes'). In 1873 Levi Strauss and Jacob Davis patented riveted denim work pants in the US, which became 'jeans' for miners and later for everyone."
+          },
+          {
+            "term": "skinny jeans",
+            "chinese": "紧身牛仔裤；小脚牛仔裤",
+            "ipa": "/ˈskɪni ˌdʒinz/",
+            "originalMeaning": "Very tight-fitting jeans that hug the legs down to the ankle.",
+            "synonyms": [
+              "slim-fit jeans",
+              "jeggings"
+            ],
+            "antonyms": [
+              "baggy jeans",
+              "wide-leg jeans"
+            ],
+            "examples": [
+              "Skinny jeans were everywhere in the 2010s.",
+              "He can't bend his knees in those skinny jeans."
+            ],
+            "historicalEvolution": "Tight jeans were worn by 1950s rock and 1970s punk musicians; the term 'skinny jeans' became mainstream in the mid-2000s."
+          },
+          {
+            "term": "jeans and a T-shirt",
+            "chinese": "牛仔裤配T恤；便装",
+            "ipa": "/ˌdʒinz ən ə ˈtiˌʃɝt/",
+            "originalMeaning": "Very casual clothing; a set phrase for dressing down.",
+            "synonyms": [
+              "casual clothes",
+              "street clothes"
+            ],
+            "antonyms": [
+              "suit and tie",
+              "dressed up"
+            ],
+            "examples": [
+              "The party is casual; jeans and a T-shirt are fine.",
+              "He gave the presentation in jeans and a T-shirt."
+            ],
+            "historicalEvolution": "Became the iconic casual American outfit after World War II, popularized by Marlon Brando and James Dean in 1950s films."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dʒinz",
-          "fastIpa": "dʒinz",
-          "notes": "只有一个音节；ea 读长音 /i/，词尾 z 发音清晰。"
+          "slowIpa": "/ˈdʒinz/",
+          "fastIpa": "/dʒinz/",
+          "carefulSpeakerGuide": "One syllable: JEENZ. Voiced /dʒ/, the long 'ee', and a voiced z at the end, not s.",
+          "fastSpeechFeatures": [
+            "The vowel is long before the voiced cluster nz.",
+            "In 'jeans and', z links into the reduced 'and': /dʒinz‿ən/."
+          ],
+          "intonationAndChunking": "In 'SKINny jeans' the first word takes the stress; in 'jeans and a T-shirt' the main fall lands on T.",
+          "keyDifference": "End on /nz/, not /ns/, and start with /dʒ/, not /z/ or /tʃ/."
         },
-        "usageNotes": "海报标音把元音写成长音，标准美式为 dʒinz。⚠️ genes（基因）与 jeans 同音，靠语境区分。"
+        "grammar": {
+          "structure": "Plural-only noun",
+          "points": [
+            {
+              "label": "Plural-only noun",
+              "excerpt": "jeans",
+              "explanation": "Plural verb: 'My jeans are ripped.' Count with 'pair': 'a pair of jeans', 'two pairs of jeans'. Before another noun use 'jean' or 'denim': 'a jean jacket', 'a denim skirt'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young couple in blue jeans and white T-shirts sit on the tailgate of a pickup truck at a country roadside, laughing; full-length wide shot, warm golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒinz/"
       }
     },
     {
       "id": "19",
       "word": "blouse",
       "chinese": "女式衬衫",
-      "ipa": "blaʊs",
+      "ipa": "/blaʊs/",
       "image": "vocab/types-of-clothes/19.webp",
       "analysis": {
-        "sense": "A loose shirt-like top worn by women, often dressier than a T-shirt.",
-        "definition": "A woman's upper-body garment resembling a shirt, often made of softer, drapier fabric and worn tucked into a skirt or pants for work or dressy occasions.",
-        "examples": [
-          "She wore a silk blouse with black pants.",
-          "This blouse goes with everything."
-        ],
-        "forms": [
-          "blouses"
-        ],
-        "wordFamily": [
-          {
-            "word": "blousy",
-            "pos": "adjective",
-            "chinese": "宽松垂坠的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "house"
-        ],
-        "history": "源自法语 blouse，原指法国工人穿的宽松罩衫；19 世纪进入英语后专指女式上衣，宽松垂坠是它的标志。",
-        "mnemonic": "blouse 原是工人的宽松罩衫，如今是垂坠感的女式衬衫。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'blouse' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词，偏女装与职场；silk blouse、button-up blouse 是常见搭配。"
-        },
+        "translation": "女式衬衫",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国女装店 blouse 指女式衬衫，与 shirt 区分。",
+          "status": "american",
+          "explanation": "Yes — Americans use 'blouse' for a woman's dressier shirt-like top, especially in stores and fashion; in casual speech many women simply say 'top' or 'shirt'.",
           "evidence": [
-            "美国女装品类 blouses",
-            "silk blouse 是固定搭配"
+            "American retailers list 'blouses' alongside 'tops' and 'tees' in women's sections.",
+            "Younger speakers often prefer 'top' ('a silk top'), so 'blouse' can sound a little traditional or office-wear.",
+            "Never used for men's shirts."
           ]
         },
+        "terms": [
+          {
+            "term": "blouse",
+            "chinese": "女式衬衫",
+            "ipa": "/blaʊs/",
+            "originalMeaning": "A woman's loose-fitting shirt-like top, often of soft or drapey fabric and somewhat dressy, worn with a skirt or pants.",
+            "synonyms": [
+              "top",
+              "shirt",
+              "tunic"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She wore a cream silk blouse with black trousers for the presentation.",
+              "This blouse wrinkles easily, so I hang it right away."
+            ],
+            "historicalEvolution": "Borrowed from French 'blouse' in the early 1800s, first for a loose smock worn by French workers and peasants; its earlier origin is uncertain. By the late 1800s it meant a woman's loose top."
+          },
+          {
+            "term": "silk blouse",
+            "chinese": "真丝衬衫",
+            "ipa": "/ˌsɪlk ˈblaʊs/",
+            "originalMeaning": "A blouse made of silk, a classic dressy piece for work or evening.",
+            "synonyms": [
+              "satin top",
+              "silk top"
+            ],
+            "antonyms": [
+              "cotton tee"
+            ],
+            "examples": [
+              "A silk blouse can make jeans look dressy.",
+              "Dry-clean that silk blouse; don't throw it in the washer."
+            ],
+            "historicalEvolution": "A descriptive pairing; silk blouses became staples of women's office wear in the US in the 1970s and 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "blaʊs",
-          "fastIpa": "blaʊs",
-          "notes": "只有一个音节；ou 读双元音 /aʊ/，词尾 s 是清音，别读成 /blaʊz/。"
+          "slowIpa": "/ˈblaʊs/",
+          "fastIpa": "/blaʊs/",
+          "carefulSpeakerGuide": "One syllable: BLOUSS, rhyming with 'house'. 'Bl' is one cluster, the vowel is the diphthong 'ow' /aʊ/. Some Americans say BLOUZ with a z; both are standard.",
+          "fastSpeechFeatures": [
+            "The vowel glides from 'ah' to 'oo': /aʊ/.",
+            "Plural 'blouses' adds a syllable: /ˈblaʊsɪz/."
+          ],
+          "intonationAndChunking": "In 'a silk BLOUSE' the noun takes the main stress.",
+          "keyDifference": "Don't split the cluster ('buh-louse'); start straight with 'bl' and glide 'ow'."
         },
-        "usageNotes": "海报标音 [blaʊs] 与美式一致。blouse 专指女式上衣；男式衬衫说 shirt。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "blouse",
+              "explanation": "Plural 'blouses'. Patterns: 'wear a blouse with a skirt', 'a silk/white/sleeveless blouse', 'tuck in a blouse'. Used only for women's and girls' tops."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a professional woman in a cream silk blouse tucked into dark trousers presents to colleagues around a conference table; medium shot, bright natural office light from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/blaʊs/"
       }
     }
   ]

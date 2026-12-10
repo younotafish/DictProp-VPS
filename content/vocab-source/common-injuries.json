@@ -12,1231 +12,1683 @@
       "id": "01",
       "word": "bite",
       "chinese": "咬伤",
-      "ipa": "baɪt",
+      "ipa": "/baɪt̚/",
       "image": "vocab/common-injuries/01.webp",
       "analysis": {
-        "sense": "An injury where teeth break or press into the skin; also the act of using the teeth to cut into something.",
-        "definition": "A wound caused by teeth — from a dog, an insect, or another person — that can range from a small itchy mark to a deep puncture needing medical care.",
-        "examples": [
-          "The dog bite broke the skin, so we went to urgent care.",
-          "Put some cream on that mosquito bite to stop the itching."
-        ],
-        "forms": [
-          "bites",
-          "bit",
-          "bitten",
-          "biting"
-        ],
-        "wordFamily": [
-          {
-            "word": "bite",
-            "pos": "verb",
-            "chinese": "咬；叮"
-          },
-          {
-            "word": "biting",
-            "pos": "adjective",
-            "chinese": "刺痛的；尖刻的"
-          }
-        ],
-        "synonyms": [
-          "nip",
-          "sting"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "byte"
-        ],
-        "history": "源自古英语 bītan（咬），与德语 beißen 同源，是日耳曼语的核心动词之一；『一口之伤』的义与『咬』的动作义在英语里从未分家，狗咬、虫叮都归它管。",
-        "mnemonic": "bite 里咬住 it 不放：牙齿咬住不松口，留下的痕迹就是 bite（咬伤）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Bite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；dog bite、bug bite 是美国人描述这类伤的默认说法，急诊分诊时也直接用 bite。"
-        },
+        "translation": "咬伤；咬痕",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国急诊与兽医语境里 bite 是标准用词。",
+          "explanation": "Yes — 'bite' is the ordinary American word for a wound or mark left by teeth, a stinger or a biting insect; British speakers use it the same way.",
           "evidence": [
-            "美国急诊常说 dog bite wound，需评估狂犬病风险",
-            "bug bite 是美式日常说法，如 mosquito bite"
+            "Americans name the source in front of it: 'dog bite', 'bug bite', 'mosquito bite', 'spider bite'.",
+            "Urgent-care and pediatric sites in the US use 'animal bites' and 'insect bites' as standard headings.",
+            "'Bug bite' is the especially American everyday phrase; 'insect bite' is the neutral, written one."
           ]
         },
+        "terms": [
+          {
+            "term": "bite",
+            "chinese": "咬伤；叮咬的包",
+            "ipa": "/baɪt/",
+            "originalMeaning": "A wound, puncture or itchy bump made when an animal's teeth or an insect's mouthparts break or pierce the skin. Countable and everyday in tone.",
+            "synonyms": [
+              "bite wound",
+              "sting",
+              "puncture"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The dog bite on her calf needed a tetanus shot and antibiotics.",
+              "I came back from the lake covered in bites and couldn't stop scratching."
+            ],
+            "historicalEvolution": "From Old English bītan, 'to bite', and the related noun bite, with cognates across Germanic such as German beißen. The noun has meant both the act of biting and the wound it leaves since Middle English."
+          },
+          {
+            "term": "bug bite",
+            "chinese": "蚊虫叮咬（的包）",
+            "ipa": "/ˈbʌɡ ˌbaɪt/",
+            "originalMeaning": "A small red, often itchy bump left by a mosquito, flea, chigger or other small insect. Casual American English; 'insect bite' is the neutral equivalent.",
+            "synonyms": [
+              "insect bite",
+              "mosquito bite"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put some hydrocortisone cream on that bug bite so you stop picking at it.",
+              "The kids came home from summer camp with dozens of bug bites on their ankles."
+            ],
+            "historicalEvolution": "Built from 'bug', which in American English broadened to mean almost any small insect by the 1800s, plus 'bite'. The compound is a natural everyday American formation."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "baɪt",
-          "fastIpa": "baɪt",
-          "notes": "单音节；双元音 /aɪ/ 一滑到位，结尾 /t/ 收干净。"
+          "slowIpa": "/ˈbaɪt/",
+          "fastIpa": "/baɪt̚/",
+          "carefulSpeakerGuide": "BITE: one syllable with the diphthong aɪ as in 'my', then a final t. Do not add a vowel after the t ('bai-tuh'), and do not drop it, or it sounds like 'buy'.",
+          "fastSpeechFeatures": [
+            "Final t is often unreleased or glottalized: 'a bug bite' ends in a quiet stop, not a puff.",
+            "Before a vowel the t flaps: 'bite it' sounds like 'bai-dit'.",
+            "The aɪ is slightly shortened because a voiceless t follows it."
+          ],
+          "intonationAndChunking": "In compounds the first word takes the stress: a DOG bite ↘, a BUG bite ↘, a MOSquito bite ↘. As a verb in a sentence: 'The dog BIT him ↘.'",
+          "keyDifference": "Keep the final t short and clean instead of dropping it or adding a vowel after it, so 'bite' is not heard as 'buy' or 'bai-tuh'."
         },
-        "usageNotes": "虫咬美国人多说 bug bite；被咬破皮要说 The bite broke the skin。bite 兼指『咬』的动作与咬出的伤口本身。"
+        "grammar": {
+          "structure": "Countable noun (also a verb: bite, bit, bitten)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bite",
+              "explanation": "Countable: 'a bite', 'two bites', 'covered in bites'. The cause goes in front as a noun modifier ('a tick bite', 'a dog bite'). The verb is irregular: bite, bit, bitten ('I got bitten by a mosquito'); 'bitten' after 'got' or 'was' is common in speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman's forearm on a picnic table outdoors in summer, showing three small red mosquito bite bumps while her other hand dabs on anti-itch cream, soft late-afternoon sunlight, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/baɪt̚/"
       }
     },
     {
       "id": "02",
       "word": "scratch",
       "chinese": "抓伤",
-      "ipa": "skrætʃ",
+      "ipa": "/skrætʃ/",
       "image": "vocab/common-injuries/02.webp",
       "analysis": {
-        "sense": "A thin, shallow mark or cut on the skin made by nails, claws, or something sharp dragging across it.",
-        "definition": "A light surface injury caused by fingernails, animal claws, thorns, or a sharp edge scraping across the skin; usually shallow, but it can sting and get infected.",
-        "examples": [
-          "The cat left a long scratch on my arm.",
-          "It's just a scratch — wash it and put a bandage on it."
-        ],
-        "forms": [
-          "scratches",
-          "scratched",
-          "scratching"
-        ],
-        "wordFamily": [
-          {
-            "word": "scratch",
-            "pos": "verb",
-            "chinese": "抓；搔"
-          },
-          {
-            "word": "scratchy",
-            "pos": "adjective",
-            "chinese": "粗糙扎人的；沙沙作响的"
-          }
-        ],
-        "synonyms": [
-          "graze",
-          "claw mark"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scrape"
-        ],
-        "history": "源自中古英语 scracchen（抓、搔），可能受斯堪的纳维亚语源影响；本义就是指甲或爪子划过表面，几百年来一直专指这种线状浅表伤。",
-        "mnemonic": "联想 cat scratch（猫抓）：猫爪子划过手臂，留下一道细长的 scratch。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Scratch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；美国人安慰小伤时常说 It's just a scratch。"
-        },
+        "translation": "抓伤；划痕",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式医疗与日常都用 scratch 指抓痕伤。",
+          "explanation": "Yes — 'scratch' is the everyday American word for a thin, shallow mark on the skin made by nails, claws or a sharp point; it is used the same way in British English.",
           "evidence": [
-            "美式口头禅 It's just a scratch",
-            "cat scratch fever（猫抓病）是美国常见病名"
+            "Americans say 'a cat scratch' and the medical name 'cat scratch disease' uses the same word.",
+            "'Just a scratch' is the standard way to say an injury is minor.",
+            "The idiom 'without a scratch' (completely unhurt) is common in American news reports about crashes."
           ]
         },
+        "terms": [
+          {
+            "term": "scratch",
+            "chinese": "抓伤；划伤",
+            "ipa": "/skrætʃ/",
+            "originalMeaning": "A thin, shallow line on the skin where nails, claws, thorns or a sharp edge have dragged across it, usually breaking only the surface. Lighter than a cut.",
+            "synonyms": [
+              "scrape",
+              "nick",
+              "graze"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our new kitten left a long scratch down the back of my hand.",
+              "It's only a scratch, so wash it and put a bandage on it."
+            ],
+            "historicalEvolution": "Recorded from late Middle English; probably a blend of two older dialect verbs, scrat and cratch, both meaning to scrape with the nails. The noun for the mark left behind followed the verb."
+          },
+          {
+            "term": "without a scratch",
+            "chinese": "毫发无伤",
+            "ipa": "/wɪˈðaʊt ə ˈskrætʃ/",
+            "originalMeaning": "Completely unhurt, especially after an accident where injury would be expected. Literally, without even the smallest surface mark.",
+            "synonyms": [
+              "unscathed",
+              "unharmed",
+              "without a mark on him"
+            ],
+            "antonyms": [
+              "badly hurt",
+              "seriously injured"
+            ],
+            "examples": [
+              "The car was totaled, but the driver walked away without a scratch.",
+              "Somehow our toddler fell down the whole flight of stairs without a scratch."
+            ],
+            "historicalEvolution": "An intensifying use of 'scratch' as the least possible injury, current since at least the 1800s. It is most common with 'walk away', 'escape' or 'come out'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skrætʃ",
-          "fastIpa": "skrætʃ",
-          "notes": "skr- 连读一气呵成，中间是短促的 /æ/；结尾 /tʃ/ 收干净。"
+          "slowIpa": "/ˈskrætʃ/",
+          "fastIpa": "/skrætʃ/",
+          "carefulSpeakerGuide": "SCRATCH: one syllable. Start with the cluster s-k-r with no vowel between the consonants (not 'si-ku-ratch'); the k after s has no puff of air. The vowel is æ as in 'cat', and it ends with a clear tʃ.",
+          "fastSpeechFeatures": [
+            "After s, the k is unaspirated, so 'scr-' sounds closer to 'sgr-'.",
+            "The r rounds the lips and colors the start of æ.",
+            "In 'without a scratch', 'without a' links as 'with-OUT-uh', with the t often flapped or glottalized."
+          ],
+          "intonationAndChunking": "As a noun alone: SCRATCH ↘. In the idiom: 'He walked aWAY / without a SCRATCH ↘', with the main fall on 'scratch'.",
+          "keyDifference": "Say the s-k-r cluster as one tight onset with no added vowels, and keep the open æ of 'cat' rather than the e of 'bed'."
         },
-        "usageNotes": "⚠️ 海报 IPA 元音标得含混（[skreætʃ] 一类），标准美式为 skrætʃ。scratch 偏『线状浅伤』（指甲、爪子），与 scrape 的『面状擦伤』区分。 与《手部动作》主题的 scratch（动词，抓挠）区分：本条是名词，指皮肤上的抓伤或划痕。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scratch",
+              "explanation": "Countable: 'a scratch', 'scratches' (plural adds -es, pronounced /ɪz/). As a verb it is regular: scratch, scratched, scratching. 'Scratch' also means rubbing an itch, so 'stop scratching' usually means stop rubbing your skin, not that you are injuring it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young man sitting on a couch holding a playful orange kitten, looking at a thin fresh red scratch across the back of his hand, warm indoor window light, natural home setting, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/skrætʃ/"
       }
     },
     {
       "id": "03",
       "word": "wound",
       "chinese": "伤口",
-      "ipa": "wund",
+      "ipa": "/wund/",
       "image": "vocab/common-injuries/03.webp",
       "analysis": {
-        "sense": "An injury where the skin or body tissue is cut, torn, or damaged, especially a serious one from violence or an accident.",
-        "definition": "A general, serious word for bodily injury — a cut, tear, or damage to tissue, often from a weapon, an accident, or surgery; also used figuratively for emotional hurt.",
-        "examples": [
-          "The soldier was treated for a gunshot wound.",
-          "Clean the wound and cover it with a sterile bandage."
-        ],
-        "forms": [
-          "wounds",
-          "wounded",
-          "wounding"
-        ],
-        "wordFamily": [
-          {
-            "word": "wound",
-            "pos": "verb",
-            "chinese": "使受伤"
-          },
-          {
-            "word": "wounded",
-            "pos": "adjective",
-            "chinese": "受伤的"
-          }
-        ],
-        "synonyms": [
-          "injury",
-          "lesion"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 wund（伤口、溃疡），是英语最古老的身体词汇之一；名词读 /wuːnd/，与 wind 的过去式同形不同音，是著名的同形异音词。",
-        "mnemonic": "wound 读『乌恩德』不读『万德』：读对了是伤口，读成 waʊnd 就变成『缠绕』了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Wound' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；新闻与医疗语境里是『伤口』的正式总称，日常小伤口美国人更常说 cut。"
-        },
+        "translation": "伤口；创伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新闻与医疗里 wound 是标准词。",
+          "explanation": "Yes — 'wound' is standard American English, but it sounds serious or formal; for a small everyday injury Americans usually say 'cut' or 'scrape'.",
           "evidence": [
-            "美国新闻高频词 gunshot wound",
-            "wound care 是美国医疗标准术语"
+            "It is the normal word in medical and news contexts: 'gunshot wound', 'stab wound', 'wound care'.",
+            "Calling a paper cut a 'wound' sounds overly dramatic in casual conversation.",
+            "Do not confuse it with 'wound' /waʊnd/, the past tense of 'wind' (to turn); the injury is /wund/."
           ]
         },
+        "terms": [
+          {
+            "term": "wound",
+            "chinese": "伤口；创伤",
+            "ipa": "/wund/",
+            "originalMeaning": "An injury in which skin or other tissue is cut, pierced or torn, especially from a weapon, an accident or surgery. More serious and clinical than 'cut'; also used figuratively for emotional hurt.",
+            "synonyms": [
+              "injury",
+              "cut",
+              "gash",
+              "laceration"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse showed him how to clean the wound and change the dressing every day.",
+              "He was treated for a stab wound to the shoulder and released the next morning."
+            ],
+            "historicalEvolution": "From Old English wund, with Germanic relatives such as German Wunde. The figurative sense of hurt feelings is also old, appearing in Middle English."
+          },
+          {
+            "term": "flesh wound",
+            "chinese": "皮肉伤；轻伤",
+            "ipa": "/ˈflɛʃ ˌwund/",
+            "originalMeaning": "A wound that goes into the skin and muscle but does not damage bones or vital organs, so it is not life-threatening. Often used jokingly to downplay an injury.",
+            "synonyms": [
+              "minor wound",
+              "superficial wound"
+            ],
+            "antonyms": [
+              "mortal wound",
+              "fatal wound"
+            ],
+            "examples": [
+              "The bullet grazed his arm, and the doctors said it was just a flesh wound.",
+              "He held a towel to his finger and joked that it was only a flesh wound."
+            ],
+            "historicalEvolution": "A compound in English since at least the 1600s, used by surgeons and soldiers to separate wounds of the flesh from bone or organ injuries. Its jokey use was boosted by a famous 1975 comedy film scene."
+          },
+          {
+            "term": "dress a wound",
+            "chinese": "包扎伤口",
+            "ipa": "/ˈdrɛs ə ˈwund/",
+            "originalMeaning": "To clean a wound and cover it with a sterile pad and bandage. A somewhat formal first-aid and nursing phrase.",
+            "synonyms": [
+              "bandage a wound",
+              "clean and cover a wound"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The EMT dressed the wound before loading her into the ambulance.",
+              "Our first-aid class practiced dressing wounds on each other's arms."
+            ],
+            "historicalEvolution": "Uses an older sense of 'dress', from Old French dresser 'to arrange, prepare', meaning to treat or prepare. The same sense survives in 'dressing' for a wound covering."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "wund",
-          "fastIpa": "wund",
-          "notes": "ou 在这里读 /u/ 长音，别读成 /aʊ/；这是 wound 最容易读错的地方。"
+          "slowIpa": "/ˈwund/",
+          "fastIpa": "/wund/",
+          "carefulSpeakerGuide": "WOUND (injury): one syllable, rhymes with 'tuned', with the long u of 'moon'. Round the lips for w; it is not v. End with n and a light d. Do not say 'wownd', which is the past tense of 'wind'.",
+          "fastSpeechFeatures": [
+            "The final d is often barely released before a consonant: 'wound care' sounds like 'woon care'.",
+            "Before a vowel the d links forward: 'wound on his arm' sounds like 'woon-don his arm'."
+          ],
+          "intonationAndChunking": "Compound nouns stress the first word: a GUNshot wound ↘, a FLESH wound ↘. In 'dress the WOUND ↘' the stress falls on 'wound'.",
+          "keyDifference": "Use the vowel of 'moon' (/wund/) for the injury; /waʊnd/ means 'wound up' or 'wound the clock' and confuses listeners."
         },
-        "usageNotes": "wound 是伤口的总称，涵盖枪伤、刀伤等较重伤情；小割伤说 cut 就够了，别把小伤说成 wound 吓人。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb: wound, wounded)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "wound",
+              "explanation": "Countable: 'a wound', 'multiple wounds'. Prepositions: 'a wound to the head' or 'a head wound'. As a verb it is regular and often passive: 'He was wounded in the leg.' 'The wounded' (adjective used as a plural noun) means wounded people."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a nurse in blue scrubs carefully placing a sterile gauze dressing over a wound on a seated patient's forearm in a bright clinic exam room, gloved hands in focus, soft daylight from a window. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/wund/"
       }
     },
     {
       "id": "04",
       "word": "cut",
       "chinese": "割伤",
-      "ipa": "kʌt",
+      "ipa": "/kʌt̚/",
       "image": "vocab/common-injuries/04.webp",
       "analysis": {
-        "sense": "An opening in the skin made by something sharp, like a knife, glass, or the edge of a sheet of paper; also the act of making that opening.",
-        "definition": "A wound caused by a sharp object slicing the skin — from a kitchen knife to a sheet of paper — and one of the most common everyday injuries there is.",
-        "examples": [
-          "I got a cut on my finger while chopping onions.",
-          "That cut looks deep — you might need stitches."
-        ],
-        "forms": [
-          "cuts",
-          "cutting"
-        ],
-        "wordFamily": [
-          {
-            "word": "cut",
-            "pos": "verb",
-            "chinese": "切；割"
-          },
-          {
-            "word": "cutter",
-            "pos": "noun",
-            "chinese": "切刀；切割工具"
-          }
-        ],
-        "synonyms": [
-          "nick",
-          "slice"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scrape"
-        ],
-        "history": "源自中古英语 cutten（切），来源不完全确定，可能与斯堪的纳维亚语有关；动词三态同形 cut-cut-cut，是英语里最常用的『切』，名词义『割伤』由动词直接转化。",
-        "mnemonic": "cut 短促有力，就像刀落下的一瞬间：一下切开皮肤，就是一个 cut（割伤）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Cut' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的外伤词；从厨房到办公室，美国人描述小割伤只用 cut。"
-        },
+        "translation": "割伤；划破的口子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；paper cut 是英语世界共同的日常词。",
+          "explanation": "Yes — 'cut' is the most common everyday American word for an opening in the skin made by something sharp; British English uses it the same way.",
           "evidence": [
-            "美式日常高频词 paper cut（纸割伤）",
-            "口语常说 I cut my finger"
+            "Everyday phrases include 'a paper cut', 'a deep cut' and 'cuts and bruises'.",
+            "First-aid guides in the US commonly group minor injuries as 'cuts and scrapes'.",
+            "'Cut' is neutral in register; doctors switch to 'laceration' in charts."
           ]
         },
+        "terms": [
+          {
+            "term": "cut",
+            "chinese": "割伤；切口",
+            "ipa": "/kʌt/",
+            "originalMeaning": "An opening in the skin made by something sharp, such as a knife, glass or the edge of paper. Neutral and everyday; it can be shallow or deep.",
+            "synonyms": [
+              "nick",
+              "gash",
+              "laceration",
+              "slice"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got a nasty cut on my thumb while chopping onions.",
+              "That cut on your forehead might need a couple of stitches."
+            ],
+            "historicalEvolution": "Middle English cutten, probably of Scandinavian origin, though the exact source is uncertain; it replaced older Old English verbs for cutting. The noun for the resulting wound developed from the verb."
+          },
+          {
+            "term": "paper cut",
+            "chinese": "纸割伤",
+            "ipa": "/ˈpeɪpɚ ˌkʌt/",
+            "originalMeaning": "A small, shallow but painful cut made by the thin edge of a sheet of paper or cardboard, usually on a finger.",
+            "synonyms": [
+              "nick",
+              "small cut"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Opening all that mail gave me a paper cut on my index finger.",
+              "A paper cut hurts way more than you'd expect from something so tiny."
+            ],
+            "historicalEvolution": "A transparent modern compound of 'paper' and 'cut', common in American English through the 20th century as office work and envelopes spread."
+          },
+          {
+            "term": "cuts and bruises",
+            "chinese": "皮外伤；擦伤和瘀青",
+            "ipa": "/ˈkʌts ən ˈbruzɪz/",
+            "originalMeaning": "Minor injuries in general, used especially in news reports to say that people were hurt only slightly.",
+            "synonyms": [
+              "minor injuries",
+              "bumps and bruises",
+              "cuts and scrapes"
+            ],
+            "antonyms": [
+              "serious injuries"
+            ],
+            "examples": [
+              "Both drivers were treated for cuts and bruises at the scene.",
+              "The hikers came back with a few cuts and bruises but nothing broken."
+            ],
+            "historicalEvolution": "A fixed pairing in English, especially frequent in journalism. Its fixed order, with the shorter word first, is typical of English binomial phrases."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kʌt",
-          "fastIpa": "kʌt",
-          "notes": "单音节；/ʌ/ 是短促的中央元音，别读成『卡特』的 /ɑ/。"
+          "slowIpa": "/ˈkʌt/",
+          "fastIpa": "/kʌt̚/",
+          "carefulSpeakerGuide": "CUT: one syllable with the short ʌ of 'cup', not the a of 'cart' or the o of 'cot'. Aspirate the k and end with a short t without adding a vowel.",
+          "fastSpeechFeatures": [
+            "Final t is usually unreleased or glottalized: 'a deep cut' ends in a quiet stop.",
+            "Before a vowel it flaps: 'cut it' sounds like 'cuh-dit'.",
+            "In 'cuts and bruises', 'and' reduces to /ən/: 'cuts-n-bruises'."
+          ],
+          "intonationAndChunking": "Compound: a PAper cut ↘. Binomial: CUTS and BRUISes ↘, with stress on both nouns and 'and' weak.",
+          "keyDifference": "Use the central vowel ʌ (as in 'cup'); 'cart' or 'caught'-like vowels make the word hard to recognize."
         },
-        "usageNotes": "纸割伤固定说 paper cut；割伤深到要缝针时说 need stitches。cut 的动词三态同形：cut, cut, cut。cut 作动词『切；割』见《常见动作》主题。"
+        "grammar": {
+          "structure": "Countable noun (also an irregular verb: cut, cut, cut)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cut",
+              "explanation": "Countable: 'a cut', 'several cuts'. Use 'on' for location: 'a cut on my finger'. The verb has the same form in present, past and past participle: 'I cut myself yesterday'; 'I've cut my hand'. Learners often add -ed ('cutted'), which is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a home kitchen of a person holding a paper towel to a small bleeding cut on their thumb beside a cutting board with a knife and half-chopped onion, warm natural window light, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kʌt̚/"
       }
     },
     {
       "id": "05",
       "word": "scrape",
       "chinese": "擦伤",
-      "ipa": "skreɪp",
+      "ipa": "/skreɪp̚/",
       "image": "vocab/common-injuries/05.webp",
       "analysis": {
-        "sense": "An injury where the skin is rubbed or dragged against a rough surface, taking off the top layer; also the act of causing it.",
-        "definition": "A surface wound from skin dragging across pavement, gravel, or another rough surface — the classic skinned knee from a fall off a bike.",
-        "examples": [
-          "He fell off his bike and scraped his knee.",
-          "It's a nasty scrape, but it doesn't need stitches."
-        ],
-        "forms": [
-          "scrapes",
-          "scraped",
-          "scraping"
-        ],
-        "wordFamily": [
-          {
-            "word": "scrape",
-            "pos": "verb",
-            "chinese": "擦；刮"
-          },
-          {
-            "word": "scraper",
-            "pos": "noun",
-            "chinese": "刮刀；铲具"
-          }
-        ],
-        "synonyms": [
-          "graze",
-          "abrasion"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scratch"
-        ],
-        "history": "源自古诺尔斯语 skrapa（刮擦），与 scratch 同源；本义是硬物拖过表面，皮肤版就是身体在粗糙地面上蹭过去、把表皮蹭掉一层。",
-        "mnemonic": "scrape 的画面是膝盖在地上蹭过去：皮蹭掉一层、火辣辣的，就是擦伤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Scrape' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美国人说 scraped knee、skinned knee 的默认词，比它的医学名 abrasion 口语得多。"
-        },
+        "translation": "擦伤；蹭破皮",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；儿童摔伤语境里 scrape 是最常见的说法。",
+          "status": "american",
+          "explanation": "Yes — 'scrape' is the usual American word for skin rubbed off by a rough surface; British speakers more often say 'graze'.",
           "evidence": [
-            "美式日常说法 scrape your knee",
-            "美式育儿常说 He scraped his elbow"
+            "American parents and first-aid guides talk about 'cuts and scrapes' and a 'scraped knee'.",
+            "'Graze' for this injury is understood in the US but sounds British.",
+            "Americans also say 'skinned knee' for the same playground injury."
           ]
         },
+        "terms": [
+          {
+            "term": "scrape",
+            "chinese": "擦伤",
+            "ipa": "/skreɪp/",
+            "originalMeaning": "A shallow injury where skin is dragged against a rough surface such as pavement or gravel and the top layer is rubbed off. The everyday word for a medical 'abrasion'.",
+            "synonyms": [
+              "abrasion",
+              "graze",
+              "scratch"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She fell off her scooter and came home with a big scrape on her elbow.",
+              "Clean the scrape with soap and water to get the gravel out."
+            ],
+            "historicalEvolution": "Middle English, from Old Norse skrapa and the related Old English scrapian, both meaning to scratch or scrape. The noun for a scraped spot followed the verb."
+          },
+          {
+            "term": "cuts and scrapes",
+            "chinese": "割伤和擦伤；小外伤",
+            "ipa": "/ˈkʌts ən ˈskreɪps/",
+            "originalMeaning": "Minor skin injuries in general, the kind treated at home with soap, ointment and a bandage. A common label on first-aid products.",
+            "synonyms": [
+              "minor cuts",
+              "cuts and bruises",
+              "bumps and scrapes"
+            ],
+            "antonyms": [
+              "serious injuries"
+            ],
+            "examples": [
+              "Keep antibiotic ointment in the car for cuts and scrapes.",
+              "Soccer practice always ends with a few cuts and scrapes."
+            ],
+            "historicalEvolution": "A fixed American pairing of two everyday injury words, made popular by first-aid packaging and pediatric advice."
+          },
+          {
+            "term": "scrape your knee",
+            "chinese": "蹭破膝盖",
+            "ipa": "/ˈskreɪp jɚ ˈni/",
+            "originalMeaning": "To injure the skin of your knee by falling on a rough surface. Very common for children; 'skin your knee' means the same.",
+            "synonyms": [
+              "skin your knee",
+              "graze your knee"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He tripped on the sidewalk and scraped his knee.",
+              "Every kid scrapes a knee learning to ride a bike."
+            ],
+            "historicalEvolution": "A natural verb phrase using 'scrape' with a body part as the object; English uses a possessive here ('my knee'), not 'the knee'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skreɪp",
-          "fastIpa": "skreɪp",
-          "notes": "skr- 三连辅音别加元音，别读成『斯克瑞普』；ei 双元音滑到位。"
+          "slowIpa": "/ˈskreɪp/",
+          "fastIpa": "/skreɪp̚/",
+          "carefulSpeakerGuide": "SCRAPE: one syllable, s-k-r cluster with no added vowels, the diphthong eɪ as in 'day', then a final p. Close the lips fully for p; do not add 'uh'.",
+          "fastSpeechFeatures": [
+            "The k after s is unaspirated.",
+            "Final p is often unreleased at the end of a phrase.",
+            "In 'scraped his knee', the -ed is /t/ and 'his' loses its h: 'scrape-tiz knee'."
+          ],
+          "intonationAndChunking": "She SCRAPED her KNEE ↘: stress on the verb and the body part. In 'CUTS and SCRAPES ↘', 'and' is weak.",
+          "keyDifference": "Keep eɪ as a full glide (like 'day') and close the lips for the final p; otherwise it can sound like 'scrap' or 'scrape-uh'."
         },
-        "usageNotes": "⚠️ 海报把 scrape 与 abrasion 都 gloss 为『擦伤』：scrape 是日常说法（摔倒蹭伤），abrasion 是同一伤的医学名（见本主题 abrasion 条），场合不同、词不能混着场合用。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scrape",
+              "explanation": "Countable: 'a scrape', 'cuts and scrapes'. The verb is regular: scraped (/skreɪpt/), scraping. With body parts, use a possessive object: 'I scraped my elbow.' Informally, 'a scrape' can also mean an awkward situation ('get into a scrape')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a mother kneeling on a suburban sidewalk beside a young boy sitting next to his bicycle, gently cleaning a red scraped knee with a wipe, bright afternoon daylight, natural candid moment. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/skreɪp̚/"
       }
     },
     {
       "id": "06",
       "word": "scab",
       "chinese": "结痂",
-      "ipa": "skæb",
+      "ipa": "/skæb̚/",
       "image": "vocab/common-injuries/06.webp",
       "analysis": {
-        "sense": "The hard, dry crust that forms over a healing wound or sore, protecting the new skin growing underneath it.",
-        "definition": "A dry, rough layer of dried blood and tissue that covers a cut or scrape while it heals; picking at it slows healing and can leave a scar.",
-        "examples": [
-          "Don't pick at the scab or it'll start bleeding again.",
-          "A scab formed over the scrape within two days."
-        ],
-        "forms": [
-          "scabs",
-          "scabbed",
-          "scabbing"
-        ],
-        "wordFamily": [
-          {
-            "word": "scabby",
-            "pos": "adjective",
-            "chinese": "结痂的；痂皮粗糙的"
-          }
-        ],
-        "synonyms": [
-          "crust"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scar"
-        ],
-        "history": "源自古诺尔斯语 skabbr（痂），经中古英语进入英语；本义就是伤口表面的硬壳。scab 后来还引申出『工贼』的俚语义，与伤口义同形，靠语境区分。",
-        "mnemonic": "scab 是伤口自己盖上的『小盖子』：盖子揭早了，底下的新皮还没长好，伤口又要重来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Scab' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词；家长对孩子说 Don't pick at it 时指的就是 scab。"
-        },
+        "translation": "痂；结痂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；伤口护理语境里 scab 是通用词。",
+          "explanation": "Yes — 'scab' is the normal American word for the dry crust that forms over a healing cut or scrape; it is shared with British English.",
           "evidence": [
-            "美式育儿常说 Don't pick your scab",
-            "美式急救指南里 scab 是伤口愈合阶段的常用词"
+            "'Don't pick your scab' is a standard thing American parents tell children.",
+            "Medical sites use 'scab' in plain-language wound-care advice.",
+            "In labor contexts 'scab' also means a worker who crosses a picket line, an insulting American and British sense."
           ]
         },
+        "terms": [
+          {
+            "term": "scab",
+            "chinese": "痂",
+            "ipa": "/skæb/",
+            "originalMeaning": "The hard, dry crust of dried blood and fluid that forms over a healing cut or scrape and protects the new skin underneath.",
+            "synonyms": [
+              "crust",
+              "eschar"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The scab on my knee finally fell off, and the skin underneath is pink.",
+              "Try not to scratch the scab, or it might leave a scar."
+            ],
+            "historicalEvolution": "Middle English, from Old Norse skabb; the related Old English sceabb gave 'shabby'. The insulting labor sense of a strikebreaker dates from the 18th century."
+          },
+          {
+            "term": "pick at a scab",
+            "chinese": "抠痂",
+            "ipa": "/ˈpɪk ət ə ˈskæb/",
+            "originalMeaning": "To keep pulling at a scab with your fingers. Figuratively, to keep revisiting a painful subject instead of letting it heal.",
+            "synonyms": [
+              "pick a scab",
+              "reopen old wounds"
+            ],
+            "antonyms": [
+              "leave it alone",
+              "let it heal"
+            ],
+            "examples": [
+              "Stop picking at that scab, or it'll start bleeding again.",
+              "Bringing up their divorce at dinner was like picking at a scab."
+            ],
+            "historicalEvolution": "'Pick at' means to touch or pull at something repeatedly in small motions; the figurative use for reopening emotional hurt grew from the literal habit."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skæb",
-          "fastIpa": "skæb",
-          "notes": "/æ/ 要张口到位；结尾 /b/ 是浊音，别吞掉读成 /p/。"
+          "slowIpa": "/ˈskæb/",
+          "fastIpa": "/skæb̚/",
+          "carefulSpeakerGuide": "SCAB: one syllable, s-k cluster with no vowel between, the open æ of 'cat', and a voiced final b. Keep the vowel slightly longer before b; that length signals the b.",
+          "fastSpeechFeatures": [
+            "The k after s is unaspirated, so it sounds close to 'sgab'.",
+            "Final b is often unreleased at the end of a phrase, with the longer vowel carrying the voicing cue.",
+            "In 'pick at a scab', 'at a' links and flaps: 'pi-ka-da SCAB'."
+          ],
+          "intonationAndChunking": "Stop PICKing at that SCAB ↘: stress on 'picking' and 'scab', with 'at that' weak.",
+          "keyDifference": "End with a voiced b and a slightly longer æ; a short vowel with a p sound gives 'scap', which is not a word."
         },
-        "usageNotes": "⚠️ 海报 IPA 元音误标（[skeæb] 一类），标准美式为 skæb。注意：scab 另有俚语义指罢工期间的顶替者（工贼），与本义无关，阅读时靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb: scab over)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scab",
+              "explanation": "Countable: 'a scab', 'scabs'. The verb is mostly used as the phrasal verb 'scab over' ('The cut scabbed over in two days'), doubling the b: scabbed, scabbing. The adjective 'scabby' describes skin covered with scabs."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a child's knee resting on a wooden floor, showing a small healing scab surrounded by pink new skin, the child's fingers hovering near it as if tempted to pick, soft natural indoor daylight, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/skæb̚/"
       }
     },
     {
       "id": "07",
       "word": "bruise",
       "chinese": "瘀伤",
-      "ipa": "bruz",
+      "ipa": "/bruz/",
       "image": "vocab/common-injuries/07.webp",
       "analysis": {
-        "sense": "A dark, painful mark on the skin where tiny blood vessels under the surface broke from a hit or bump, without the skin itself breaking.",
-        "definition": "A discolored, tender area — usually purple, blue, or yellow-green — caused by an impact that damages tiny blood vessels under unbroken skin.",
-        "examples": [
-          "I walked into the table and got a big bruise on my thigh.",
-          "The bruise turned yellow as it healed."
-        ],
-        "forms": [
-          "bruises",
-          "bruised",
-          "bruising"
-        ],
-        "wordFamily": [
-          {
-            "word": "bruise",
-            "pos": "verb",
-            "chinese": "撞伤；使青紫"
-          },
-          {
-            "word": "bruised",
-            "pos": "adjective",
-            "chinese": "青紫的；碰伤的"
-          }
-        ],
-        "synonyms": [
-          "contusion",
-          "black-and-blue mark"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "contusion"
-        ],
-        "history": "源自古法语 bruisier（压碎、撞伤），并与古英语 brȳsan（压碎）交融而成；词源画面是『隔着皮肤把里面撞碎』——所以皮不破，却青紫一片。",
-        "mnemonic": "bruise 是『皮没破、里面青』：撞一下，颜色先替你喊疼。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Bruise' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常说法；它在病历上的名字是 contusion（见本主题 contusion 条）。"
-        },
+        "translation": "瘀伤；瘀青",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；口语习语 black and blue 在美国尤其常见。",
+          "explanation": "Yes — 'bruise' is the everyday American word for a dark mark under unbroken skin; 'contusion' is the clinical term, and 'black and blue' is the casual description.",
           "evidence": [
-            "美式口语习语 black and blue（打得青一块紫一块）",
-            "美国急救指南用 bruise 指闭合性撞伤"
+            "Americans say 'I bruise easily' and 'a bad bruise' in ordinary conversation.",
+            "Doctors' notes say 'contusion', but they say 'bruise' to patients.",
+            "The phrase 'black and blue' (heavily bruised) is idiomatic in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "bruise",
+            "chinese": "瘀伤；青紫",
+            "ipa": "/bruz/",
+            "originalMeaning": "A purple, blue or yellowish mark where a blow has broken small blood vessels under the skin without breaking the skin itself. Everyday word for a contusion.",
+            "synonyms": [
+              "contusion",
+              "black-and-blue mark"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I have no idea where this huge bruise on my shin came from.",
+              "The bruise turned yellow and green as it started to heal."
+            ],
+            "historicalEvolution": "From Old English brȳsan, 'to crush or pound', later influenced by Old French bruisier, 'to break or smash'. The noun for the mark left by a blow appears in the 16th century."
+          },
+          {
+            "term": "bruise easily",
+            "chinese": "容易瘀青",
+            "ipa": "/ˈbruz ˈizəli/",
+            "originalMeaning": "To develop bruises from even minor bumps. Also said of fruit, and figuratively of people whose feelings are easily hurt.",
+            "synonyms": [
+              "be prone to bruising"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She bruises easily, so even bumping into a table leaves a mark.",
+              "Peaches bruise easily, so put them on top of the grocery bag."
+            ],
+            "historicalEvolution": "An ordinary verb-adverb collocation using the intransitive verb 'bruise', meaning to become bruised, which developed alongside the transitive sense."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bruz",
-          "fastIpa": "bruz",
-          "notes": "ui 读长音 /u/；词尾 -se 读 /z/ 浊音，别读成 /s/。"
+          "slowIpa": "/ˈbruz/",
+          "fastIpa": "/bruz/",
+          "carefulSpeakerGuide": "BRUISE: one syllable, rhymes with 'choose'. Long u as in 'moon', and the ending is a voiced z, not s. Do not pronounce the i; it is silent spelling.",
+          "fastSpeechFeatures": [
+            "The final z often devoices at the end of a phrase but keeps the longer vowel before it.",
+            "In 'bruises', the plural adds a syllable: /ˈbruzɪz/.",
+            "Before a vowel, z links: 'bruise easily' sounds like 'brue-zeasily'."
+          ],
+          "intonationAndChunking": "I BRUISE EASily ↘; a HUGE BRUISE ↘ on my SHIN ↘.",
+          "keyDifference": "End with z, not s: 'bruise' /bruz/ versus 'Bruce' /brus/ is a real minimal pair."
         },
-        "usageNotes": "bruise 是日常词，contusion 是它的医学名，两者指同一种伤（见本主题 contusion 条）；撞青了口语常说 black and blue。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bruise",
+              "explanation": "Countable: 'a bruise', 'bruises'. Location takes 'on': 'a bruise on my arm'. The verb is regular and both transitive ('I bruised my knee') and intransitive ('I bruise easily'). 'Bruised' as an adjective covers fruit and feelings too: 'a bruised ego'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman sitting on the edge of a bed examining a purple-blue bruise on her shin, one hand pressing a bag of frozen peas next to it, soft morning window light in a bedroom, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/bruz/"
       }
     },
     {
       "id": "08",
       "word": "bleeding",
       "chinese": "流血",
-      "ipa": "ˈblidɪŋ",
+      "ipa": "/ˈbliɾɪŋ/",
       "image": "vocab/common-injuries/08.webp",
       "analysis": {
-        "sense": "Losing blood from a wound or body opening; the flow of blood itself, and, as an adjective, describing a wound that is actively losing blood.",
-        "definition": "The process or state of blood escaping from damaged vessels — the very first thing first aid aims to stop, usually by applying firm pressure.",
-        "examples": [
-          "Apply pressure to stop the bleeding.",
-          "His nose wouldn't stop bleeding."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "bleed",
-            "pos": "verb",
-            "chinese": "流血；出血"
-          },
-          {
-            "word": "blood",
-            "pos": "noun",
-            "chinese": "血；血液"
-          }
-        ],
-        "synonyms": [
-          "blood loss",
-          "hemorrhage（严重大出血）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "breeding"
-        ],
-        "history": "源自古英语 blēdan（流血），与 blood 同根（古英语 blōd）；bleeding 是 bleed 的 -ing 形式作名词，美国急救课的第一课就是 stop the bleeding（止血）。",
-        "mnemonic": "bleeding 里藏着 bleed 加 ing：血正在往外流的进行时状态，就是流血。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Bleeding' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语与急救语境通用；严重大出血的医学词是 hemorrhage，日常止血话题只用 bleeding。"
-        },
+        "translation": "流血；出血",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；急救术语 stop the bleeding 两边一致。",
+          "explanation": "Yes — 'bleeding' is the normal American word both for the act of losing blood and as an adjective for a wound that is losing blood; British slang 'bleeding' as a swear word is not American.",
           "evidence": [
-            "美式急救高频句 Stop the bleeding",
-            "美国红十字急救指南的标准用语 bleeding control"
+            "First-aid instructions in the US say 'apply pressure to stop the bleeding'.",
+            "Doctors use 'bleeding' for the plain term and 'hemorrhage' for heavy bleeding; 'internal bleeding' is standard.",
+            "British intensifier 'bleeding' ('a bleeding nuisance') sounds foreign in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "bleeding",
+            "chinese": "流血；出血",
+            "ipa": "/ˈblidɪŋ/",
+            "originalMeaning": "The loss of blood from a damaged blood vessel, through a wound or from inside the body; as an adjective, losing blood.",
+            "synonyms": [
+              "blood loss",
+              "hemorrhage"
+            ],
+            "antonyms": [
+              "clotting"
+            ],
+            "examples": [
+              "Press a clean cloth on the cut until the bleeding stops.",
+              "My gums started bleeding after the dentist cleaned my teeth."
+            ],
+            "historicalEvolution": "From the verb bleed, Old English blēdan, which is formed from blōd, 'blood'. The -ing form serves as both a noun and an adjective."
+          },
+          {
+            "term": "stop the bleeding",
+            "chinese": "止血",
+            "ipa": "/ˈstɑp ðə ˈblidɪŋ/",
+            "originalMeaning": "To make blood stop flowing from a wound, usually with firm pressure. Figuratively, in business news, to stop ongoing losses.",
+            "synonyms": [
+              "stanch the bleeding",
+              "control the bleeding"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hold firm pressure for ten minutes to stop the bleeding.",
+              "The new CEO's first job is to stop the bleeding and win back customers."
+            ],
+            "historicalEvolution": "The literal first-aid phrase gave rise to a common American business metaphor in the late 20th century for halting financial losses."
+          },
+          {
+            "term": "internal bleeding",
+            "chinese": "内出血",
+            "ipa": "/ɪnˈtɝnl̩ ˈblidɪŋ/",
+            "originalMeaning": "Bleeding inside the body, into organs or body cavities, with no visible external wound. A serious medical emergency.",
+            "synonyms": [
+              "internal hemorrhage"
+            ],
+            "antonyms": [
+              "external bleeding"
+            ],
+            "examples": [
+              "After the crash, doctors checked her for internal bleeding.",
+              "Severe pain in the abdomen after a fall can be a sign of internal bleeding."
+            ],
+            "historicalEvolution": "A standard medical collocation pairing 'internal', from Latin internus, with the everyday 'bleeding'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbli dɪŋ",
-          "fastIpa": "ˈblidɪŋ",
-          "notes": "重音在第一音节；词尾 -ding 的 /ŋ/ 是后鼻音，别读成『丁』的 /n/。"
+          "slowIpa": "/ˈbli.dɪŋ/",
+          "fastIpa": "/ˈbliɾɪŋ/",
+          "carefulSpeakerGuide": "BLEED-ing: two syllables, stress on the first. Long i as in 'see', then a clear l, which many Chinese speakers blur toward r or n. End with ŋ, not n.",
+          "fastSpeechFeatures": [
+            "The d between vowels is often tapped, so it sounds like 'blee-ring' with a quick flap.",
+            "Casual speech may say 'bleedin'' /ˈblidn̩/ with -in instead of -ing.",
+            "In 'stop the bleeding', the p is unreleased before 'the'."
+          ],
+          "intonationAndChunking": "STOP the BLEEDing ↘; inTERnal BLEEDing ↘, with the main fall on 'bleeding'.",
+          "keyDifference": "Make the l clear at the start of the stressed syllable and keep the vowel long; 'breeding' with an r means something entirely different."
         },
-        "usageNotes": "海报 IPA 把尾音 /ŋ/ 写成变体字形，本卡按 ˈblidɪŋ 收录。止血固定搭配：stop the bleeding / control the bleeding。"
+        "grammar": {
+          "structure": "Gerund noun, uncountable (also a present participle adjective)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "bleeding",
+              "explanation": "As a noun it is uncountable: 'the bleeding stopped', 'heavy bleeding', not 'a bleeding'. As an adjective: 'a bleeding wound'. The verb is irregular: bleed, bled, bled ('He bled a lot'). 'Hemorrhage' is the count-noun medical term for a single serious episode."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a first-aid instructor pressing a folded white cloth firmly onto a volunteer's forearm to stop bleeding during a training session, gloved hands in focus, bright classroom daylight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈbliɾɪŋ/"
       }
     },
     {
       "id": "09",
       "word": "blister",
       "chinese": "水泡",
-      "ipa": "ˈblɪstɚ",
+      "ipa": "/ˈblɪstɚ/",
       "image": "vocab/common-injuries/09.webp",
       "analysis": {
-        "sense": "A small raised bubble of skin filled with clear fluid, caused by rubbing, burning, or friction.",
-        "definition": "A small pocket of fluid that forms under the skin after friction, a burn, or an infection; also the verb for forming one.",
-        "examples": [
-          "New shoes gave her a blister on her heel.",
-          "Don't pop that blister — let it heal on its own."
-        ],
-        "forms": [
-          "blisters",
-          "blistered",
-          "blistering"
-        ],
-        "wordFamily": [
-          {
-            "word": "blistering",
-            "pos": "adjective",
-            "chinese": "起泡的；极热的"
-          }
-        ],
-        "synonyms": [
-          "bubble",
-          "sore"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "blizzard"
-        ],
-        "history": "源自中古英语 blister，与古法语 blestre（肿块、疙瘩）有关，可能来自日耳曼语源的『膨胀』一词；核心画面是皮肤被顶起一个鼓包。",
-        "mnemonic": "blister 像被吹起的『鼓包』：皮肤下面顶着一包水，鼓起来就是水泡。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Blister' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频，新鞋磨脚、烫伤话题里最常用。"
-        },
+        "translation": "水泡；水疱",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式发音带儿化尾音 /tɚ/，本卡已按美式重标。",
+          "explanation": "Yes — 'blister' is the standard American word for a fluid-filled bubble under the skin from friction or a burn; there is no competing American term.",
           "evidence": [
-            "美国人常说 a blister on my heel",
-            "急救建议里常见的 don't pop a blister"
+            "Runners, hikers and shoe stores in the US talk about 'blisters' and sell 'blister bandages'.",
+            "Medical sites say 'friction blister' and 'burn blister'.",
+            "'Pop a blister' is the common verb phrase."
           ]
         },
+        "terms": [
+          {
+            "term": "blister",
+            "chinese": "水泡；水疱",
+            "ipa": "/ˈblɪstɚ/",
+            "originalMeaning": "A small raised bubble of skin filled with clear fluid, caused by friction, a burn or some infections. Also a verb for forming one.",
+            "synonyms": [
+              "bubble",
+              "vesicle",
+              "blood blister"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My new hiking boots gave me a blister on my heel.",
+              "Breaking in those dress shoes left blisters on both of her pinky toes."
+            ],
+            "historicalEvolution": "Middle English, probably from Old French blestre, perhaps influenced by Middle Dutch bluyster 'swelling'; the precise source is uncertain."
+          },
+          {
+            "term": "pop a blister",
+            "chinese": "挑破水泡",
+            "ipa": "/ˈpɑp ə ˈblɪstɚ/",
+            "originalMeaning": "To break a blister so the fluid drains. Doctors usually advise against it because the intact skin protects against infection.",
+            "synonyms": [
+              "drain a blister",
+              "lance a blister"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Don't pop the blister; just cover it with a bandage.",
+              "He popped a blister on his palm halfway through the rowing race."
+            ],
+            "historicalEvolution": "Uses 'pop', an imitative English verb for a short bursting sound, applied to bursting something small and round."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈblɪ stɚ",
-          "fastIpa": "ˈblɪstɚ",
-          "notes": "重音在第一音节；词尾 -ter 美式读 /tɚ/ 带儿化，别读成英式的 /tə/。"
+          "slowIpa": "/ˈblɪs.tɚ/",
+          "fastIpa": "/ˈblɪstɚ/",
+          "carefulSpeakerGuide": "BLIS-ter: two syllables, stress on the first. Short ɪ as in 'sit' (not 'bleester'), a clear l, and an r-colored final ɚ with the tongue curled, not 'blis-ta'.",
+          "fastSpeechFeatures": [
+            "The t after s is unaspirated, so it sounds soft.",
+            "The second syllable is reduced to a quick ɚ.",
+            "In 'pop a blister', 'pop a' links: 'pah-puh BLIS-ter'."
+          ],
+          "intonationAndChunking": "Don't POP the BLISter ↘; a BLISter on my HEEL ↘.",
+          "keyDifference": "Keep the first vowel short (ɪ) and finish with a real American r sound; 'bleester' or 'blista' marks a foreign accent."
         },
-        "usageNotes": "海报 IPA 词尾写作非儿化的 -er，本卡按美式 ˈblɪstɚ 收录。水泡由烫伤引起时与 burn、scald 相关，但 blister 本身专指『泡』这个形态。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "blister",
+              "explanation": "Countable: 'a blister', 'blisters'. Use 'on' for location: 'a blister on my heel'. As a verb it is regular and usually intransitive: 'My feet blistered.' The adjective 'blistering' is figurative: 'blistering heat', 'a blistering pace'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a hiker sitting on a rock beside a trail, boot and sock off, applying a bandage to a fluid-filled blister on her heel, forest background softly blurred, natural daylight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈblɪstɚ/"
       }
     },
     {
       "id": "10",
       "word": "swelling",
       "chinese": "肿胀",
-      "ipa": "ˈswɛlɪŋ",
+      "ipa": "/ˈswɛɫɪŋ/",
       "image": "vocab/common-injuries/10.webp",
       "analysis": {
-        "sense": "An area of the body that has become larger than normal because of injury, infection, or fluid buildup; also the process of becoming larger.",
-        "definition": "Enlargement of a body part after a sprain, bite, or infection, as fluid collects in the tissues — one of the classic signs of inflammation.",
-        "examples": [
-          "Put ice on it to bring down the swelling.",
-          "The swelling around his ankle went down after two days."
-        ],
-        "forms": [
-          "swellings"
-        ],
-        "wordFamily": [
-          {
-            "word": "swell",
-            "pos": "verb",
-            "chinese": "肿起；膨胀"
-          },
-          {
-            "word": "swollen",
-            "pos": "adjective",
-            "chinese": "肿胀的"
-          }
-        ],
-        "synonyms": [
-          "puffiness",
-          "inflammation",
-          "edema（医学）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "swallowing"
-        ],
-        "history": "源自古英语 swellan（膨胀、肿起）；swelling 是它的名词形式，指『肿起来的状态或部位』。医学上的组织水肿另用希腊词源的 edema，但词根画面相同：液体把组织撑起来了。",
-        "mnemonic": "swelling 就是 swell（肿起）加 ing：正在肿、已经肿出来的那一块，就是肿胀。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Swelling' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语与医疗通用；医生记录里指组织液水肿时更常写 edema。"
-        },
+        "translation": "肿胀；肿块",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；急救口诀 RICE 针对的就是扭伤后的 swelling。",
+          "explanation": "Yes — 'swelling' is the standard American word for a body part becoming larger after an injury or infection; in casual speech people also just say a part is 'swollen'.",
           "evidence": [
-            "美式急救说法 reduce the swelling",
-            "RICE 原则（rest, ice, compression, elevation）是美国处理肿胀的常识"
+            "American first-aid advice says 'ice it to bring down the swelling'.",
+            "Doctors use 'swelling' with patients and 'edema' in charts.",
+            "In speech, 'My ankle is swollen' is often more natural than a sentence built on the noun."
           ]
         },
+        "terms": [
+          {
+            "term": "swelling",
+            "chinese": "肿胀；肿起",
+            "ipa": "/ˈswɛlɪŋ/",
+            "originalMeaning": "An area of the body that has become larger than normal because fluid has collected in the tissues after an injury, infection or allergy; also the process of becoming larger.",
+            "synonyms": [
+              "inflammation",
+              "puffiness",
+              "edema",
+              "lump"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The swelling around her ankle made it hard to get her shoe back on.",
+              "After the wisdom tooth surgery, the swelling lasted about three days."
+            ],
+            "historicalEvolution": "From the verb swell, Old English swellan, with Germanic relatives such as German schwellen. 'Swelling' has named a swollen part of the body since Old English."
+          },
+          {
+            "term": "bring down the swelling",
+            "chinese": "消肿",
+            "ipa": "/ˈbrɪŋ ˈdaʊn ðə ˈswɛlɪŋ/",
+            "originalMeaning": "To reduce swelling, usually with ice, rest, elevation or medicine. 'The swelling went down' is the matching intransitive phrase.",
+            "synonyms": [
+              "reduce the swelling",
+              "get the swelling down"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put some ice on it to bring down the swelling.",
+              "Ibuprofen helped bring down the swelling in his knee overnight."
+            ],
+            "historicalEvolution": "Uses the separable phrasal verb 'bring down' in its sense of reducing an amount, as in 'bring down prices'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈswɛ lɪŋ",
-          "fastIpa": "ˈswɛlɪŋ",
-          "notes": "重音在第一音节；we 读短音 /wɛ/，别读成长音。"
+          "slowIpa": "/ˈswɛl.ɪŋ/",
+          "fastIpa": "/ˈswɛɫɪŋ/",
+          "carefulSpeakerGuide": "SWELL-ing: two syllables, stress on the first. Start with s plus a rounded w (not v), use the e of 'bed', and make a clear l before the ending ŋ.",
+          "fastSpeechFeatures": [
+            "The l is dark (velarized) in 'swell', then it links into the ending: 'swel-ling'.",
+            "Casual speech often says 'swellin'' with -in."
+          ],
+          "intonationAndChunking": "ICE it / to bring DOWN the SWELLing ↘. The SWELLing went DOWN ↘.",
+          "keyDifference": "Round your lips for w right after the s; 'svelling' with a v sound is a common Chinese-speaker error."
         },
-        "usageNotes": "处理扭伤肿胀的口诀 RICE 在美国急救文化里家喻户晓；形容词形是 swollen，如 a swollen ankle（肿起的脚踝）。"
+        "grammar": {
+          "structure": "Uncountable or countable noun (gerund of swell)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "swelling",
+              "explanation": "Usually uncountable for the condition ('some swelling', 'the swelling went down'), but countable for a particular lump ('a swelling on his neck'). The verb is swell, swelled, swollen; the adjective 'swollen' is the most natural everyday form: 'a swollen ankle'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a couch with his visibly swollen ankle propped on pillows, holding an ice pack wrapped in a towel against it, living room in soft daylight, natural colors. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈswɛɫɪŋ/"
       }
     },
     {
       "id": "11",
       "word": "burn",
       "chinese": "烧伤",
-      "ipa": "bɝn",
+      "ipa": "/bɝn/",
       "image": "vocab/common-injuries/11.webp",
       "analysis": {
-        "sense": "An injury to the skin or body caused by heat, fire, chemicals, electricity, or the sun.",
-        "definition": "Damage to skin or tissue from heat, flame, chemicals, or radiation; as a verb, to be injured or to injure this way, or to be on fire.",
-        "examples": [
-          "He got a burn on his hand from the hot pan.",
-          "Be careful — that soup will burn your tongue."
-        ],
-        "forms": [
-          "burns",
-          "burned",
-          "burning"
-        ],
-        "wordFamily": [
-          {
-            "word": "burning",
-            "pos": "adjective",
-            "chinese": "灼热的；燃烧的"
-          }
-        ],
-        "synonyms": [
-          "scald",
-          "singe"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "barn"
-        ],
-        "history": "源自古英语 byrnan / beornan（燃烧），是日耳曼语老词；动词『燃烧』与名词『烧伤』同形，烧伤就是被燃烧伤到的结果。",
-        "mnemonic": "burn 一个词两头通：火在 burn（烧），皮肤被烧到的伤也叫 burn。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Burn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频；烫伤程度用 first-degree / second-degree burn 描述。"
-        },
+        "translation": "烧伤；烫伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；烧伤分级用语 first-degree burn 两边一致。",
+          "explanation": "Yes — 'burn' is the everyday American word for an injury from heat, fire, chemicals, electricity or the sun; Americans also use it for scalds from hot liquid.",
           "evidence": [
-            "美式常见词 sunburn（晒伤）",
-            "first-degree burn 是美国医疗标准分级用语"
+            "American hospitals have 'burn units' and 'burn centers'.",
+            "Doctors and news reports classify injuries as 'first-degree', 'second-degree' and 'third-degree burns'.",
+            "'Sunburn', 'rug burn' and 'razor burn' are everyday American compounds."
           ]
         },
+        "terms": [
+          {
+            "term": "burn",
+            "chinese": "烧伤；灼伤",
+            "ipa": "/bɝn/",
+            "originalMeaning": "An injury to the skin or deeper tissue caused by heat, flame, hot liquid, chemicals, electricity or radiation such as sunlight.",
+            "synonyms": [
+              "scald",
+              "sunburn",
+              "blister"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got a small burn on my wrist from the oven rack.",
+              "Run cool water over a minor burn for at least ten minutes."
+            ],
+            "historicalEvolution": "From Old English birnan 'to be on fire' and bærnan 'to set on fire', which merged in Middle English. The noun for an injury caused by burning is recorded from the 16th century."
+          },
+          {
+            "term": "first-degree burn",
+            "chinese": "一度烧伤",
+            "ipa": "/ˈfɝst dɪˌɡri ˈbɝn/",
+            "originalMeaning": "The mildest burn, affecting only the outer layer of skin, causing redness and pain but no blisters. Second- and third-degree burns go deeper.",
+            "synonyms": [
+              "superficial burn"
+            ],
+            "antonyms": [
+              "third-degree burn"
+            ],
+            "examples": [
+              "Most sunburns are first-degree burns that heal in about a week.",
+              "Touching the hot pan only gave him a first-degree burn."
+            ],
+            "historicalEvolution": "Burn degrees go back to a classification by early 19th-century surgeons. Modern medicine increasingly says 'superficial' and 'full-thickness', but the degree terms remain everyday American usage."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bɝn",
-          "fastIpa": "bɝn",
-          "notes": "只有一个音节，核心是儿化元音 /ɝ/，嘴唇收圆、舌尖微卷。"
+          "slowIpa": "/ˈbɝn/",
+          "fastIpa": "/bɝn/",
+          "carefulSpeakerGuide": "BURN: one syllable. The vowel is the r-colored ɝ, as in 'her' and 'bird': curl or bunch the tongue right away. Do not say 'bun' or 'bern' with a plain e.",
+          "fastSpeechFeatures": [
+            "The vowel and r merge into one long r-colored sound.",
+            "In 'first-degree burn', the t of 'first' usually drops before d: 'firs-degree'."
+          ],
+          "intonationAndChunking": "a FIRST-degree BURN ↘; RUN COOL WAter / over the BURN ↘.",
+          "keyDifference": "Make the whole vowel r-colored (ɝ); without it, 'burn' sounds like 'bun' or 'ban'."
         },
-        "usageNotes": "⚠️ 海报 IPA [be:rn] 元音误标，标准美式为 bɝn。burn 是热伤总称，scald 专指热水与蒸汽烫伤，两条互参。 与《形容疼痛》主题的 burn（灼痛，疼痛质地义）区分：本条指烧伤这一损伤本身。"
+        "grammar": {
+          "structure": "Countable noun (also a verb: burned or burnt)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "burn",
+              "explanation": "Countable: 'a burn', 'severe burns'. Location takes 'on': 'a burn on my hand'. As a verb, Americans normally use 'burned' for the past tense and participle ('I burned my finger'); 'burnt' is mostly an adjective in American English ('burnt toast')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a home kitchen of a woman holding the back of her hand under cool running tap water, a small red burn visible, a baking sheet and oven mitt on the counter behind her, warm natural light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/bɝn/"
       }
     },
     {
       "id": "12",
       "word": "contusion",
       "chinese": "挫伤",
-      "ipa": "kənˈtuʒən",
+      "ipa": "/kənˈtuʒn̩/",
       "image": "vocab/common-injuries/12.webp",
       "analysis": {
-        "sense": "The medical word for a bruise — tissue damage under unbroken skin from a blunt impact, with bleeding into the tissue underneath.",
-        "definition": "A bruise in clinical language: an injury from a direct blow that crushes small blood vessels and muscle fibers without breaking the skin.",
-        "examples": [
-          "The scan showed a deep muscle contusion in his thigh.",
-          "Doctors called it a contusion, but it was basically a bad bruise."
-        ],
-        "forms": [
-          "contusions"
-        ],
-        "wordFamily": [
-          {
-            "word": "contuse",
-            "pos": "verb",
-            "chinese": "使挫伤（较少用）"
-          }
-        ],
-        "synonyms": [
-          "bruise"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "concussion"
-        ],
-        "history": "源自拉丁语 contusio（撞碎、挫伤），来自 contundere（捣碎、猛击）；医学界沿用拉丁词根，所以 contusion 听起来比它的日常版 bruise 正式得多。",
-        "mnemonic": "contusion 和 concussion 只差几个字母：一个是身上的挫伤，一个是头里的脑震荡，别写混。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Contusion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "病历、影像报告与体育伤情通报用语；日常交流美国人只说 bruise。"
-        },
+        "translation": "挫伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医疗通用；美国职业体育的伤病名单尤其爱用 contusion。",
+          "explanation": "Yes — 'contusion' is standard American medical language for a bruise, but it is clinical; in ordinary conversation Americans say 'bruise'.",
           "evidence": [
-            "美式体育伤情报告高频词 thigh contusion",
-            "NFL、NBA 伤病名单常用 contusion"
+            "It appears in ER charts, injury reports and sports news ('a knee contusion', 'a bone bruise' or 'bone contusion').",
+            "Team injury reports in American sports often list players as out with a contusion.",
+            "Saying 'I have a contusion on my arm' in casual talk sounds technical or jokey."
           ]
         },
+        "terms": [
+          {
+            "term": "contusion",
+            "chinese": "挫伤；瘀伤",
+            "ipa": "/kənˈtuʒən/",
+            "originalMeaning": "The medical term for a bruise: damage to small blood vessels and tissue from a blunt blow, without a break in the skin. Clinical register.",
+            "synonyms": [
+              "bruise",
+              "bone bruise"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The X-ray showed no fracture, just a deep thigh contusion.",
+              "The quarterback missed one game with a shoulder contusion."
+            ],
+            "historicalEvolution": "Late Middle English, from Latin contusio, from contundere 'to beat or bruise' (con- 'together' plus tundere 'to beat'). It has stayed mainly a medical word."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kən ˈtu ʒən",
-          "fastIpa": "kənˈtuʒən",
-          "notes": "重音在第二音节；tu 美式读 /tu/，不带 /j/ 音，别读成英式的『秋』。"
+          "slowIpa": "/kən.ˈtu.ʒən/",
+          "fastIpa": "/kənˈtuʒn̩/",
+          "carefulSpeakerGuide": "con-TU-sion: three syllables, stress on the second. The first syllable is a weak 'kun', the middle has the long u of 'too' (Americans normally drop the y, not 'tyoo'), and 'sion' is ʒən as in 'vision', not ʃən.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /kən/.",
+            "The final syllable can become a syllabic n: /ʒn̩/.",
+            "The t is aspirated because it starts the stressed syllable."
+          ],
+          "intonationAndChunking": "a THIGH conTUsion ↘ or a conTUsion to the THIGH ↘.",
+          "keyDifference": "Put the stress on TU and voice the ʒ ('vision'), rather than stressing the first syllable or saying 'shun'."
         },
-        "usageNotes": "⚠️ 海报 IPA 首音节标成 [kæn] 一类，已按 kənˈtuʒən 重标。contusion 就是 bruise 的医学名（见本主题 bruise 条）：报告上写 contusion，对家人解释就说 bruise。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "contusion",
+              "explanation": "Countable: 'a contusion', 'multiple contusions'. Medical writing uses 'a contusion to the knee' or 'a knee contusion'. The related verb 'contuse' is rare; in speech use 'bruise' as the verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a team doctor examining a football player's bruised thigh on a treatment table in a locker-room clinic, the player wincing, a dark purple bruise visible, bright fluorescent and window light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/kənˈtuʒn̩/"
       }
     },
     {
       "id": "13",
       "word": "scald",
       "chinese": "烫伤",
-      "ipa": "skɔld",
+      "ipa": "/skɑɫd/",
       "image": "vocab/common-injuries/13.webp",
       "analysis": {
-        "sense": "A burn caused by hot liquid or steam; also the act of burning skin in this way.",
-        "definition": "A heat injury specifically from boiling water, hot drinks, or steam — common in kitchens and with young kids — as opposed to a burn from dry heat or flame.",
-        "examples": [
-          "She scalded her hand pouring the pasta water.",
-          "A scald from hot coffee sent him to urgent care."
-        ],
-        "forms": [
-          "scalds",
-          "scalded",
-          "scalding"
-        ],
-        "wordFamily": [
-          {
-            "word": "scald",
-            "pos": "verb",
-            "chinese": "烫伤"
-          },
-          {
-            "word": "scalding",
-            "pos": "adjective",
-            "chinese": "滚烫的"
-          }
-        ],
-        "synonyms": [
-          "burn（热伤总称）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "scold"
-        ],
-        "history": "源自古法语 eschalder（用热水烫），来自拉丁语 ex- 加 calidus（热的），与 calorie 的词根 cal-（热）遥相呼应；从词源起它就专管『湿热』这一路烫伤。",
-        "mnemonic": "scald 里有 cal（热，calorie 的 cal）：热水泼上去的那种伤，就是烫伤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Scald' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用，但义域很专：只指热水与蒸汽，干热与火焰伤归 burn。"
-        },
+        "translation": "烫伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国儿童安全宣传里 scald 是关键词。",
+          "explanation": "Yes — 'scald' is correct American English for a burn from hot liquid or steam, but in casual speech most Americans just call it a 'burn'; 'scald' is more common in medical and safety writing.",
           "evidence": [
-            "美国安全提示常写 scald prevention（把热水器调低防烫伤）",
-            "美式育儿安全材料高频词 scald"
+            "US safety campaigns warn about 'scald burns' from bath water and hot drinks.",
+            "In conversation, 'I burned my hand with boiling water' is more typical than 'I scalded my hand'.",
+            "The adjective 'scalding' ('scalding hot coffee') is very common in everyday American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "scald",
+            "chinese": "烫伤",
+            "ipa": "/skɔld/",
+            "originalMeaning": "A burn to the skin caused by very hot liquid or steam rather than dry heat or flame. Also a verb meaning to burn with hot liquid.",
+            "synonyms": [
+              "burn",
+              "steam burn"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most scalds in young kids happen when they pull a hot drink off a table.",
+              "He scalded his fingers on the steam from the kettle."
+            ],
+            "historicalEvolution": "Middle English, from Old Northern French escalder, from Late Latin excaldare 'to wash in hot water' (ex- plus calidus 'hot'). In cooking it also means heating milk to just below boiling."
+          },
+          {
+            "term": "scalding hot",
+            "chinese": "滚烫的",
+            "ipa": "/ˈskɔldɪŋ ˈhɑt/",
+            "originalMeaning": "So hot that it could burn the skin; used for liquids, food and surfaces. Common everyday intensifier.",
+            "synonyms": [
+              "boiling hot",
+              "piping hot",
+              "burning hot"
+            ],
+            "antonyms": [
+              "ice-cold",
+              "lukewarm"
+            ],
+            "examples": [
+              "Careful, the coffee is scalding hot.",
+              "The car's seat belt buckle was scalding hot after sitting in the sun."
+            ],
+            "historicalEvolution": "Uses the present participle of 'scald' as an intensifier before 'hot', a pattern also seen in 'freezing cold' and 'boiling hot'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "skɔld",
-          "fastIpa": "skɔld",
-          "notes": "au 读 /ɔ/ 长音；结尾 -ld 连读，/d/ 别吞掉。"
+          "slowIpa": "/ˈskɔld/",
+          "fastIpa": "/skɑɫd/",
+          "carefulSpeakerGuide": "SCALD: one syllable, s-k cluster, the vowel of 'call', a dark l, and a final d. Many Americans use the ɑ of 'father' instead of ɔ; both are standard.",
+          "fastSpeechFeatures": [
+            "The l is dark (back of the tongue raised) before d.",
+            "Speakers with the cot-caught merger say /skɑld/.",
+            "In 'scalding hot', the d between vowels flaps lightly: 'scal-ding' with a quick tap."
+          ],
+          "intonationAndChunking": "The COFfee is SCALDing HOT ↘, with stress on both 'scalding' and 'hot'.",
+          "keyDifference": "Keep the l clearly before the final d; dropping it makes 'scald' sound like 'scod'."
         },
-        "usageNotes": "burn 与 scald 的分工：热水、蒸汽、热汤 → scald；火焰、热锅、电 → burn（见本主题 burn 条）。别把所有烫伤都说成 burn 就完事，急诊描述时分清热源更有用。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "scald",
+              "explanation": "Countable: 'a scald', 'scalds'. The verb is regular: scalded, scalding. It takes the injured part or person as object: 'She scalded her arm.' 'Scalding' is also an adjective meaning extremely hot or, figuratively, harshly critical ('a scalding review')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a man in a kitchen jerking his hand back from a cloud of steam rising from a just-boiled kettle as he pours water into a mug, motion slightly blurred, warm morning light. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/skɑɫd/"
       }
     },
     {
       "id": "14",
       "word": "abrasion",
       "chinese": "擦伤",
-      "ipa": "əˈbreɪʒən",
+      "ipa": "/əˈbreɪʒn̩/",
       "image": "vocab/common-injuries/14.webp",
       "analysis": {
-        "sense": "The medical word for a scrape — an area where the surface of the skin has been rubbed or worn away by friction.",
-        "definition": "A superficial wound where friction removes the top layer of skin; charts and first-aid manuals call a skinned knee an abrasion.",
-        "examples": [
-          "The nurse cleaned the abrasion and covered it with gauze.",
-          "He had abrasions on both elbows after the fall."
-        ],
-        "forms": [
-          "abrasions"
-        ],
-        "wordFamily": [
-          {
-            "word": "abrade",
-            "pos": "verb",
-            "chinese": "磨损；擦伤"
-          },
-          {
-            "word": "abrasive",
-            "pos": "adjective",
-            "chinese": "磨蚀的；粗糙的"
-          }
-        ],
-        "synonyms": [
-          "scrape",
-          "graze"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "abrasive"
-        ],
-        "history": "源自拉丁语 abrasio（刮掉），由 ab-（离开）加 radere（刮）构成，与 razor（剃刀）同根；字面就是『把表面刮掉一层』，用在皮肤上正是擦伤的画面。",
-        "mnemonic": "abrasion 的词根 rad- 是『刮』（razor 剃刀同根）：皮肤被刮掉表层，就是擦伤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Abrasion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "病历与急救手册用语；日常口头说法是 scrape（见本主题 scrape 条）。"
-        },
+        "translation": "擦伤；表皮擦破",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医疗通用；急救手册里 abrasion 是标准条目。",
+          "explanation": "Yes — 'abrasion' is standard American medical and first-aid language for a scrape; in everyday talk Americans say 'scrape'.",
           "evidence": [
-            "美式急救手册标准词 abrasion",
-            "美式病历常见 skin abrasion"
+            "ER notes and first-aid manuals list 'abrasions' alongside 'lacerations' and 'contusions'.",
+            "'Corneal abrasion', a scratch on the eye's surface, is a common US diagnosis.",
+            "Calling a kid's skinned knee an 'abrasion' outside a clinic sounds formal."
           ]
         },
+        "terms": [
+          {
+            "term": "abrasion",
+            "chinese": "擦伤；磨损",
+            "ipa": "/əˈbreɪʒən/",
+            "originalMeaning": "A superficial wound where friction has scraped or worn away the outer layer of skin. The clinical word for a scrape; in other contexts, wearing away by rubbing.",
+            "synonyms": [
+              "scrape",
+              "graze",
+              "scratch"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The cyclist had abrasions on his arms and legs but no broken bones.",
+              "The doctor cleaned the abrasion and covered it with a non-stick pad."
+            ],
+            "historicalEvolution": "From Medieval Latin abrasio, from abradere 'to scrape off' (ab- 'off' plus radere 'to scrape'), recorded in English from the 17th century."
+          },
+          {
+            "term": "corneal abrasion",
+            "chinese": "角膜擦伤",
+            "ipa": "/ˈkɔrniəl əˈbreɪʒən/",
+            "originalMeaning": "A scratch on the cornea, the clear front surface of the eye, often from a fingernail, contact lens or dust. Painful but usually heals in days.",
+            "synonyms": [
+              "scratched cornea",
+              "scratched eye"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My son poked his eye with a branch and ended up with a corneal abrasion.",
+              "Sleeping in contact lenses can cause a corneal abrasion."
+            ],
+            "historicalEvolution": "A medical collocation pairing 'corneal', from Latin cornea, literally 'horny' tissue, with 'abrasion'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ə ˈbreɪ ʒən",
-          "fastIpa": "əˈbreɪʒən",
-          "notes": "重音在第二音节；-sion 读 /ʒən/，不是 /ʃən/。"
+          "slowIpa": "/ə.ˈbreɪ.ʒən/",
+          "fastIpa": "/əˈbreɪʒn̩/",
+          "carefulSpeakerGuide": "a-BRA-sion: three syllables, stress on the second. Weak schwa first, then 'bray' with eɪ, and the ending ʒən as in 'vision', not 'shun'.",
+          "fastSpeechFeatures": [
+            "The first syllable is a quick schwa that can link to a preceding word: 'an abrasion' sounds like 'a-nuh-BRAY-zhun'.",
+            "The ending often becomes a syllabic n: /ʒn̩/."
+          ],
+          "intonationAndChunking": "ABrasions on his ARMS ↘; a CORneal aBRAsion ↘.",
+          "keyDifference": "Stress BRAY and voice the ʒ; the stress on the first syllable or a 'shun' ending makes it sound unfamiliar."
         },
-        "usageNotes": "abrasion 就是 scrape 的医学名（见本主题 scrape 条）：摔伤蹭破皮，对朋友说 scrape，报告上写 abrasion。海报 IPA 把 /ʒ/ 写成 3 一类字形，本卡已重标。"
+        "grammar": {
+          "structure": "Countable noun (uncountable for the process of wearing away)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "abrasion",
+              "explanation": "For injuries it is countable: 'an abrasion', 'minor abrasions'. For the process of rubbing away it is uncountable: 'resistant to abrasion'. Related words: the verb 'abrade' (formal) and the adjective 'abrasive', which can also describe a harsh personality."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of an urgent care doctor gently cleaning a fresh scrape on a cyclist's forearm with gauze, the cyclist still in a helmet and jersey, bright clinic lighting, realistic skin detail. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/əˈbreɪʒn̩/"
       }
     },
     {
       "id": "15",
       "word": "puncture",
       "chinese": "刺伤",
-      "ipa": "ˈpʌŋktʃɚ",
+      "ipa": "/ˈpʌŋtʃɚ/",
       "image": "vocab/common-injuries/15.webp",
       "analysis": {
-        "sense": "A small, deep hole made in the body by a sharp pointed object like a nail, a needle, or a thorn; also the act of making such a hole.",
-        "definition": "A wound where a pointed object pierces straight in — a nail through a shoe, a deep splinter — carrying infection risk because the wound is deep while the opening stays small.",
-        "examples": [
-          "Stepping on a nail can cause a puncture wound.",
-          "The tire got a puncture from a piece of glass."
-        ],
-        "forms": [
-          "punctures",
-          "punctured",
-          "puncturing"
-        ],
-        "wordFamily": [
-          {
-            "word": "puncture",
-            "pos": "verb",
-            "chinese": "刺穿"
-          },
-          {
-            "word": "punctual",
-            "pos": "adjective",
-            "chinese": "准时的"
-          }
-        ],
-        "synonyms": [
-          "piercing",
-          "perforation"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "punctual"
-        ],
-        "history": "源自拉丁语 punctura（刺、扎），来自 pungere（刺），与 point（点、尖）同源——刺伤就是尖物在身上扎出的一个『点』状深洞，口小底深。",
-        "mnemonic": "puncture 的 punct- 就是 point（尖点）：一个尖点扎进去留下的深洞，就是刺伤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Puncture' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语与医疗通用；固定说法 puncture wound（刺伤伤口）。"
-        },
+        "translation": "刺伤；穿刺伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；踩钉子后打破伤风针是两边共同的常识处理。",
+          "explanation": "Yes — for injuries Americans normally say 'puncture wound'; bare 'puncture' is understood, and 'a puncture' meaning a flat tire is British, where Americans say 'a flat'.",
           "evidence": [
-            "美式急救术语 puncture wound",
-            "美国急诊对 puncture wound 常规评估破伤风（tetanus）风险"
+            "US medical sites and ERs use 'puncture wound' for stepping on a nail or being bitten.",
+            "British 'I've got a puncture' (flat tire) sounds foreign in the US; Americans say 'I got a flat'.",
+            "As a verb, 'puncture' is shared: 'a punctured lung', 'punctured a tire'."
           ]
         },
+        "terms": [
+          {
+            "term": "puncture",
+            "chinese": "刺伤；刺孔",
+            "ipa": "/ˈpʌŋktʃɚ/",
+            "originalMeaning": "A small, deep hole made in the skin by a sharp pointed object such as a nail, needle, thorn or tooth. Also the verb for making such a hole.",
+            "synonyms": [
+              "puncture wound",
+              "stab",
+              "prick",
+              "hole"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse checked the small puncture on his foot for signs of infection.",
+              "A broken rib can puncture a lung."
+            ],
+            "historicalEvolution": "Late Middle English, from Latin punctura, from pungere 'to prick', the same root as 'pungent' and 'point'. The British sense of a flat tire dates from the late 19th century."
+          },
+          {
+            "term": "puncture wound",
+            "chinese": "刺伤；穿刺伤",
+            "ipa": "/ˈpʌŋktʃɚ ˌwund/",
+            "originalMeaning": "A wound that is deeper than it is wide, made by something pointed piercing the skin; risky because dirt is pushed deep inside.",
+            "synonyms": [
+              "stab wound",
+              "puncture"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Stepping on a rusty nail can cause a puncture wound that needs a tetanus shot.",
+              "Cat bites leave puncture wounds that often get infected."
+            ],
+            "historicalEvolution": "A medical compound joining 'puncture' and 'wound', now the standard American term for this type of injury."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpʌŋk tʃɚ",
-          "fastIpa": "ˈpʌŋktʃɚ",
-          "notes": "重音在第一音节；/ŋk/ 连读别拆成两拍；词尾 -ture 读儿化 /tʃɚ/。"
+          "slowIpa": "/ˈpʌŋk.tʃɚ/",
+          "fastIpa": "/ˈpʌŋtʃɚ/",
+          "carefulSpeakerGuide": "PUNC-ture: two syllables, stress on the first. The vowel is ʌ of 'cup'; n becomes ŋ before k; '-ture' is tʃɚ ('cher'), not 'tyoo-er'.",
+          "fastSpeechFeatures": [
+            "In fast speech the k between ŋ and tʃ is often lost: 'pung-cher'.",
+            "The ending '-ture' is a single reduced syllable /tʃɚ/."
+          ],
+          "intonationAndChunking": "a PUNCture wound ↘: compound stress on the first word. As a verb: it PUNCtured his LUNG ↘.",
+          "keyDifference": "Say '-ture' as 'cher' with an American r; the spelling tempts learners to say 'punk-tyoo-ah'."
         },
-        "usageNotes": "海报 IPA 词尾标作 [ər] 一类，本卡按美式 ˈpʌŋktʃɚ 收录。刺伤口小但深，美国急救建议特别提醒破伤风风险，别只看表面没事就忽略。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "puncture",
+              "explanation": "Countable: 'a puncture', 'punctures'. More often used as a noun modifier ('puncture wound') or as a verb: puncture, punctured, puncturing ('The nail punctured his foot'). Figuratively, 'puncture someone's ego or confidence' means to deflate it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a construction worker sitting on a bench outside an urgent care clinic, boot off, as a nurse examines a small puncture wound on the sole of his foot, a rusty nail in a plastic bag beside him, bright daylight. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈpʌŋtʃɚ/"
       }
     },
     {
       "id": "16",
       "word": "laceration",
       "chinese": "撕裂伤",
-      "ipa": "ˌlæsəˈreɪʃən",
+      "ipa": "/ˌlæsəˈreɪʃn̩/",
       "image": "vocab/common-injuries/16.webp",
       "analysis": {
-        "sense": "A deep, jagged cut or tear in the skin or flesh, usually from an accident, that often needs stitches to close.",
-        "definition": "A torn, irregular wound — deeper and rougher than a clean cut — caused by blunt force, glass, or machinery, and a standard ER term for wounds that need closure.",
-        "examples": [
-          "He needed twelve stitches for the laceration on his forehead.",
-          "The ER treated her for a deep laceration on her arm."
-        ],
-        "forms": [
-          "lacerations"
-        ],
-        "wordFamily": [
-          {
-            "word": "lacerate",
-            "pos": "verb",
-            "chinese": "撕裂；割破"
-          }
-        ],
-        "synonyms": [
-          "gash",
-          "deep cut"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "incision"
-        ],
-        "history": "源自拉丁语 laceratio（撕裂），来自 lacerare（撕碎）；词源画面是布被扯烂的样子——伤口边缘参差不整齐，正是撕裂伤区别于干净刀口的标志。",
-        "mnemonic": "laceration 像 lace（蕾丝）被扯烂：边缘毛毛糙糙的深口子，就是撕裂伤。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Laceration' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "急诊与病历用语；日常说法是 a deep cut 或 gash（见本主题 gash 条）。"
-        },
+        "translation": "撕裂伤；裂伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医疗通用；美国事故新闻报道伤情时也常用 lacerations。",
+          "explanation": "Yes — 'laceration' is standard American medical language for a cut or tear in the skin; in everyday talk Americans say 'cut' or 'gash'.",
           "evidence": [
-            "美式急诊记录高频词 laceration",
-            "美国新闻报道事故伤情常用 lacerations"
+            "ER charts and injury reports in the US use 'laceration' and 'lac repair' for any cut needing closure.",
+            "News reports say a victim was treated for 'lacerations to the face'.",
+            "Strictly, doctors use it for any cut in the skin, not only jagged ones, though popular usage implies a rough tear."
           ]
         },
+        "terms": [
+          {
+            "term": "laceration",
+            "chinese": "撕裂伤；裂口",
+            "ipa": "/ˌlæsəˈreɪʃən/",
+            "originalMeaning": "A cut or tear in the skin and the tissue beneath it, often irregular and deep enough to need stitches. Medical and formal register.",
+            "synonyms": [
+              "cut",
+              "gash",
+              "wound",
+              "tear"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She needed six stitches for a laceration above her eyebrow.",
+              "The driver was treated for minor lacerations from the broken glass."
+            ],
+            "historicalEvolution": "Late 16th century, from Latin laceratio, from lacerare 'to tear or mangle', from lacer 'mangled'. The verb 'lacerate' also has a figurative sense of wounding feelings."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌlæ sə ˈreɪ ʃən",
-          "fastIpa": "ˌlæsəˈreɪʃən",
-          "notes": "主重音在第三音节 -ra-；开头 læ 是 /æ/ 张口音，别读成『雷』。"
+          "slowIpa": "/ˌlæs.ə.ˈreɪ.ʃən/",
+          "fastIpa": "/ˌlæsəˈreɪʃn̩/",
+          "carefulSpeakerGuide": "las-uh-RAY-shun: four syllables, main stress on the third, light secondary stress on the first. Clear l at the start, æ of 'cat', a quick schwa, then 'RAY' with an American r.",
+          "fastSpeechFeatures": [
+            "The second syllable reduces to a schwa: 'las-uh'.",
+            "The ending is often a syllabic n: /ʃn̩/."
+          ],
+          "intonationAndChunking": "a laceRAtion above her EYEbrow ↘; main stress on RAY.",
+          "keyDifference": "Keep l and r distinct: clear l at the start, American r in RAY; mixing them makes 'laceration' hard to recognize."
         },
-        "usageNotes": "与 gash 的关系：gash 是口语版的深长伤口，laceration 是医学版，且强调边缘是撕开的、不整齐（两条互参）。干净的手术切口叫 incision，别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "laceration",
+              "explanation": "Countable: 'a laceration', 'multiple lacerations'. Common pattern: 'lacerations to the face' or 'a scalp laceration'. The verb is 'lacerate', usually passive: 'His hand was badly lacerated.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a hospital emergency room of a doctor in gloves stitching a cut above a calm patient's eyebrow, surgical lamp light, sterile blue drape, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌlæsəˈreɪʃn̩/"
       }
     },
     {
       "id": "17",
       "word": "gash",
       "chinese": "深长的伤口",
-      "ipa": "ɡæʃ",
+      "ipa": "/ɡæʃ/",
       "image": "vocab/common-injuries/17.webp",
       "analysis": {
-        "sense": "A long, deep cut or wound, especially one made by something sharp in an accident.",
-        "definition": "A deep, open wound — longer than a nick and deeper than a scrape — that often needs stitches; the everyday word for what medical charts call a laceration.",
-        "examples": [
-          "The broken glass left a gash in his leg.",
-          "She had a nasty gash above her eyebrow."
-        ],
-        "forms": [
-          "gashes",
-          "gashed",
-          "gashing"
-        ],
-        "wordFamily": [
-          {
-            "word": "gash",
-            "pos": "verb",
-            "chinese": "划开深口子"
-          }
-        ],
-        "synonyms": [
-          "laceration",
-          "deep cut"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "gush"
-        ],
-        "history": "源自古法语 garser（划开、切伤）的变体，中古英语作 garsen；几百年来一直指那种又长又深、皮肉翻开的伤口，语气比 cut 重得多。",
-        "mnemonic": "gash 短而狠，像刀划开的一声：一下拉出一条深口子，就是 gash。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Gash' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语与新闻常用；医学场合换成 laceration（见本主题 laceration 条）。"
-        },
+        "translation": "深长的伤口；大口子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；事故报道里 a deep gash 是常见搭配。",
+          "explanation": "Yes — 'gash' is a vivid everyday American word for a long, deep cut; it is informal and dramatic compared with 'laceration'.",
           "evidence": [
-            "美式新闻事故报道常用 a deep gash",
-            "口语常说 a nasty gash"
+            "Americans say 'a nasty gash' or 'a deep gash' for a cut that clearly needs stitches.",
+            "It is common in news and sports writing: 'He left the game with a gash on his chin.'",
+            "It also describes damage to objects, such as a gash in a ship's hull or a car door."
           ]
         },
+        "terms": [
+          {
+            "term": "gash",
+            "chinese": "深长的伤口；大口子",
+            "ipa": "/ɡæʃ/",
+            "originalMeaning": "A long, deep, open cut in the skin or in a surface, usually from an accident with something sharp. Bigger than a cut, smaller in register than 'laceration'.",
+            "synonyms": [
+              "laceration",
+              "deep cut",
+              "slash",
+              "wound"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He slipped on the rocks and got a deep gash on his shin.",
+              "The iceberg tore a long gash in the ship's hull."
+            ],
+            "historicalEvolution": "From Middle English garse, from Old French garcer 'to scarify or chap', of uncertain earlier origin. The modern spelling 'gash' appears in the 16th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɡæʃ",
-          "fastIpa": "ɡæʃ",
-          "notes": "/æ/ 张口音；结尾 /ʃ/ 收音别拖长。"
+          "slowIpa": "/ˈɡæʃ/",
+          "fastIpa": "/ɡæʃ/",
+          "carefulSpeakerGuide": "GASH: one syllable, voiced g, the open æ of 'cat' and a long ʃ at the end. Do not say 'gesh' with the e of 'bed'.",
+          "fastSpeechFeatures": [
+            "Before a vowel the ʃ links forward: 'gash on his shin' sounds like 'ga-shon his shin'.",
+            "In 'a deep gash', p is unreleased before g."
+          ],
+          "intonationAndChunking": "a DEEP GASH ↘ on his SHIN ↘.",
+          "keyDifference": "Open the mouth wide for æ; 'gesh' or 'gahsh' blurs it with other words."
         },
-        "usageNotes": "海报 gloss『深长的伤口』准确，本卡沿用。gash 是 laceration 的日常说法，多指被利器划开的深口子；只是浅浅一道痕时别用 gash，那是 scratch。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "gash",
+              "explanation": "Countable: 'a gash', 'gashes' (/ˈɡæʃɪz/). Use 'on' for the body ('a gash on his forehead') and 'in' for objects ('a gash in the tire'). As a verb it is regular: 'He gashed his leg on the rocks.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a hiker sitting on a rocky creek bank pressing a red-stained bandana against a deep cut on his shin while a friend opens a first-aid kit beside him, overcast natural light, forest background. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ɡæʃ/"
       }
     },
     {
       "id": "18",
       "word": "dislocation",
       "chinese": "脱臼",
-      "ipa": "ˌdɪsloʊˈkeɪʃən",
+      "ipa": "/ˌdɪsloʊˈkeɪʃn̩/",
       "image": "vocab/common-injuries/18.webp",
       "analysis": {
-        "sense": "An injury where a bone is forced out of its normal position in a joint, so the joint stops working properly.",
-        "definition": "When the ends of the bones in a joint — shoulder, finger, kneecap — are displaced by force or a fall; it is very painful and needs a professional to put the bone back in place.",
-        "examples": [
-          "He suffered a shoulder dislocation during the game.",
-          "The doctor put her dislocated finger back into place."
-        ],
-        "forms": [
-          "dislocations"
-        ],
-        "wordFamily": [
-          {
-            "word": "dislocate",
-            "pos": "verb",
-            "chinese": "使脱臼"
-          },
-          {
-            "word": "dislocated",
-            "pos": "adjective",
-            "chinese": "脱臼的"
-          }
-        ],
-        "synonyms": [
-          "joint displacement"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fracture"
-        ],
-        "history": "由拉丁语 dis-（分开、偏离）加 locus（位置）构成，字面就是『离开位置』；骨头离开了关节里该在的位置，这个词本身就是一张说明书。",
-        "mnemonic": "dis（离开）加 location（位置）：骨头离开了位置，就是 dislocation（脱臼）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Dislocation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗与体育伤情用语；口语里美国人常说 My shoulder popped out。"
-        },
+        "translation": "脱臼；脱位",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医疗通用；肩关节脱臼是最常见的类型，两边术语一致。",
+          "explanation": "Yes — 'dislocation' is the standard American medical term, but in conversation Americans more often use the verb or adjective: 'I dislocated my shoulder', 'a dislocated finger'.",
           "evidence": [
-            "美式体育伤情报告高频词 shoulder dislocation",
-            "美式急诊常用语 dislocation reduction（复位）"
+            "Sports reporting and ER notes use 'shoulder dislocation' and 'dislocated shoulder' interchangeably.",
+            "'Pop it back in' is the casual American way to describe a reduction.",
+            "In nonmedical writing 'dislocation' also means disruption, as in 'economic dislocation'."
           ]
         },
+        "terms": [
+          {
+            "term": "dislocation",
+            "chinese": "脱臼；脱位",
+            "ipa": "/ˌdɪsloʊˈkeɪʃən/",
+            "originalMeaning": "An injury in which the end of a bone is forced out of its normal position in a joint. Figuratively, serious disruption to a system or way of life.",
+            "synonyms": [
+              "dislocated joint",
+              "displacement",
+              "luxation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Shoulder dislocations are common in football and rock climbing.",
+              "The ER doctor put the dislocation back in place in a few seconds."
+            ],
+            "historicalEvolution": "Late Middle English, from Medieval Latin dislocatio, from dislocare 'to put out of place' (dis- plus locare 'to place'). The figurative sense of disruption is later."
+          },
+          {
+            "term": "dislocated shoulder",
+            "chinese": "肩膀脱臼",
+            "ipa": "/ˌdɪsloʊˌkeɪtɪd ˈʃoʊldɚ/",
+            "originalMeaning": "A shoulder in which the top of the upper-arm bone has slipped out of its socket. The most common major-joint dislocation.",
+            "synonyms": [
+              "shoulder dislocation",
+              "popped-out shoulder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He fell off his snowboard and ended up with a dislocated shoulder.",
+              "A dislocated shoulder is excruciating until it's put back in."
+            ],
+            "historicalEvolution": "Uses the past participle of 'dislocate' as an adjective. The same pattern gives 'dislocated finger' and 'dislocated kneecap'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌdɪs loʊ ˈkeɪ ʃən",
-          "fastIpa": "ˌdɪsloʊˈkeɪʃən",
-          "notes": "主重音在 -ca-；lo 美式读双元音 /loʊ/，别读成长音 /lu/。"
+          "slowIpa": "/ˌdɪs.loʊ.ˈkeɪ.ʃən/",
+          "fastIpa": "/ˌdɪsloʊˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "dis-lo-CA-tion: four syllables, main stress on the third ('KAY'), secondary stress on 'dis'. The middle vowel is oʊ as in 'go'. Many Americans stress the verb as DIS-lo-cate.",
+          "fastSpeechFeatures": [
+            "The ending is often syllabic n: /ʃn̩/.",
+            "In 'dislocated', the t between vowels is flapped: 'DIS-lo-kay-did'."
+          ],
+          "intonationAndChunking": "a SHOULder disloCAtion ↘; a DISlocated SHOULder ↘, with the main fall on 'shoulder'.",
+          "keyDifference": "Put the main stress on KAY in the noun and use oʊ (not ɑ) in the second syllable."
         },
-        "usageNotes": "⚠️ 海报 IPA 把 /loʊ/ 误写成 [loo] 一类，已按美式重标。脱臼不要自己硬掰回位，美国急救建议是固定住、尽快就医复位。"
+        "grammar": {
+          "structure": "Countable noun (from the verb dislocate)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dislocation",
+              "explanation": "Countable for injuries: 'a dislocation', 'repeated dislocations'. In speech the verb is more common, with a possessive object: 'I dislocated my finger.' In economics it is often uncountable: 'social dislocation'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young snowboarder sitting in a ski patrol hut, supporting his injured arm close to his body with a pained expression while a patroller in a red jacket checks his shoulder, soft daylight from a window, snowy slope visible outside. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˌdɪsloʊˈkeɪʃn̩/"
       }
     },
     {
       "id": "19",
       "word": "fracture",
       "chinese": "骨折",
-      "ipa": "ˈfræktʃɚ",
+      "ipa": "/ˈfræktʃɚ/",
       "image": "vocab/common-injuries/19.webp",
       "analysis": {
-        "sense": "A break or crack in a bone, from a fall, an impact, or repeated stress; the medical word for a broken bone.",
-        "definition": "Any crack or break in a bone — from a hairline stress fracture to a complete snap — diagnosed by X-ray and treated with a cast, a splint, or surgery.",
-        "examples": [
-          "The X-ray showed a fracture in her wrist.",
-          "He was in a cast for six weeks with a leg fracture."
-        ],
-        "forms": [
-          "fractures",
-          "fractured",
-          "fracturing"
-        ],
-        "wordFamily": [
-          {
-            "word": "fracture",
-            "pos": "verb",
-            "chinese": "使骨折；使破裂"
-          },
-          {
-            "word": "fractured",
-            "pos": "adjective",
-            "chinese": "骨折的；破裂的"
-          }
-        ],
-        "synonyms": [
-          "broken bone",
-          "break"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fraction"
-        ],
-        "history": "源自拉丁语 fractura（破裂），来自 frangere（打碎），与 fragment（碎片）同根；医学上哪怕只是 hairline（发丝样）骨裂也叫 fracture，不存在『只是裂了、没断』的另一类。",
-        "mnemonic": "fracture 与 fragment（碎片）同根：骨头裂出碎片感的伤，就是骨折。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Fracture' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医疗正式用语；日常美国人说 broken bone 或 broke his arm。"
-        },
+        "translation": "骨折",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英医疗通用；口语版 broken bone 两边都说。",
+          "explanation": "Yes — 'fracture' is standard American medical language for a broken or cracked bone; in conversation Americans usually say 'a broken arm' or 'I broke my wrist'.",
           "evidence": [
-            "美式病历标准词 fracture",
-            "美式口语对应说法 broken bone"
+            "Doctors use 'fracture' for any crack or break, so a 'fracture' and a 'break' are the same thing.",
+            "Common US collocations: 'stress fracture', 'hairline fracture', 'compound fracture'.",
+            "Many patients wrongly think a fracture is milder than a break; doctors often correct this."
           ]
         },
+        "terms": [
+          {
+            "term": "fracture",
+            "chinese": "骨折",
+            "ipa": "/ˈfræktʃɚ/",
+            "originalMeaning": "A crack or break in a bone, from a fall, impact or repeated stress; the medical word for a broken bone. Also used for cracks in hard materials.",
+            "synonyms": [
+              "break",
+              "crack",
+              "broken bone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The X-ray showed a small fracture in her wrist.",
+              "He fractured his collarbone in a bike crash last summer."
+            ],
+            "historicalEvolution": "Late Middle English, from Latin fractura, from frangere 'to break', the same root as 'fragile' and 'fraction'."
+          },
+          {
+            "term": "stress fracture",
+            "chinese": "应力性骨折；疲劳性骨折",
+            "ipa": "/ˈstrɛs ˌfræktʃɚ/",
+            "originalMeaning": "A tiny crack in a bone caused by repeated force over time, such as long-distance running, rather than one impact.",
+            "synonyms": [
+              "fatigue fracture"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Training for the marathon too fast gave her a stress fracture in her foot.",
+              "Stress fractures often don't show up on the first X-ray."
+            ],
+            "historicalEvolution": "A 20th-century medical compound joining 'stress', in its engineering sense of repeated load, with 'fracture'."
+          },
+          {
+            "term": "hairline fracture",
+            "chinese": "细微骨裂",
+            "ipa": "/ˈhɛrˌlaɪn ˈfræktʃɚ/",
+            "originalMeaning": "A very thin crack in a bone that does not separate it into pieces; in everyday American speech, often a synonym for stress fracture.",
+            "synonyms": [
+              "stress fracture",
+              "small crack"
+            ],
+            "antonyms": [
+              "compound fracture"
+            ],
+            "examples": [
+              "It's just a hairline fracture, so he'll wear a boot for six weeks.",
+              "She played the whole season with a hairline fracture in her toe."
+            ],
+            "historicalEvolution": "Combines 'hairline', meaning a line as thin as a hair, with 'fracture'; used for thin cracks in other materials too."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfræk tʃɚ",
-          "fastIpa": "ˈfræktʃɚ",
-          "notes": "重音在第一音节；词尾 -ture 美式读 /tʃɚ/，别读成英式的 /tjʊə/。"
+          "slowIpa": "/ˈfræk.tʃɚ/",
+          "fastIpa": "/ˈfræktʃɚ/",
+          "carefulSpeakerGuide": "FRAC-ture: two syllables, stress on the first. Open æ of 'cat', a k, then '-ture' as 'cher' with an American r. Keep f (upper teeth on lower lip) clearly different from h.",
+          "fastSpeechFeatures": [
+            "The k before tʃ is often unreleased: 'frak-cher' runs together.",
+            "The second syllable reduces to /tʃɚ/."
+          ],
+          "intonationAndChunking": "a STRESS fracture ↘; a HAIRline FRACture ↘. As a verb: he FRACtured his COLlarbone ↘.",
+          "keyDifference": "Say '-ture' as one quick 'cher' syllable with r-coloring, not 'frak-tyoo-ah'."
         },
-        "usageNotes": "海报 IPA 词尾标作 [ar] 一类，本卡按美式 ˈfræktʃɚ 收录。医生说 fracture、家人说 broken bone，是同一件事，不必被术语吓住。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "fracture",
+              "explanation": "Countable: 'a fracture', 'multiple fractures'. Prepositions: 'a fracture in/of the wrist' or 'a wrist fracture'. The verb is regular: 'She fractured her ankle.' In conversation 'broke' is more common: 'She broke her ankle.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a doctor in a clinic pointing at a wrist X-ray on a lightbox while a teenage patient with a temporary splint on her forearm listens, bright clinical lighting, realistic medical setting. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/ˈfræktʃɚ/"
       }
     },
     {
       "id": "20",
       "word": "strain",
       "chinese": "拉伤",
-      "ipa": "streɪn",
+      "ipa": "/streɪn/",
       "image": "vocab/common-injuries/20.webp",
       "analysis": {
-        "sense": "An injury to a muscle or tendon caused by overstretching or overuse; also the effort or pressure that causes it.",
-        "definition": "Damage to a muscle, or to the tendon attaching it to bone — from lifting something heavy or pushing too hard in a workout — causing pain, stiffness, and weakness.",
-        "examples": [
-          "I strained my back lifting the box.",
-          "A hamstring strain kept him out for two weeks."
-        ],
-        "forms": [
-          "strains",
-          "strained",
-          "straining"
-        ],
-        "wordFamily": [
-          {
-            "word": "strain",
-            "pos": "verb",
-            "chinese": "拉伤；使劲"
-          },
-          {
-            "word": "strained",
-            "pos": "adjective",
-            "chinese": "拉伤的；紧张的"
-          }
-        ],
-        "synonyms": [
-          "muscle pull",
-          "overstretch"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "sprain"
-        ],
-        "history": "源自古法语 estreindre（拉紧），来自拉丁语 stringere（系紧、拉紧），与 stress 同源；肌肉或肌腱被拉过了头，就是 strain，词源里自带『拉』的画面。",
-        "mnemonic": "strain 与 sprain 只差一个 p：没有 p 的 strain 管肌肉（拉伤），有 p 的 sprain 管韧带（扭伤）。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Strain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语与体育医疗通用；口语版是 pulled a muscle。"
-        },
+        "translation": "拉伤；肌肉拉伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；体育伤情里 hamstring strain 是高频搭配。",
+          "explanation": "Yes — 'strain' is the standard American term for an overstretched or torn muscle or tendon, but in casual speech Americans usually say 'I pulled a muscle'.",
           "evidence": [
-            "美式体育伤情高频词 hamstring strain",
-            "美式口头说法 pulled a muscle"
+            "Doctors and athletic trainers say 'muscle strain', 'hamstring strain' and 'groin strain'.",
+            "Sports injury reports routinely list a 'hamstring strain' or 'oblique strain'.",
+            "'Strain' (muscle or tendon) and 'sprain' (ligament) are distinct in US medicine, though laypeople often mix them up."
           ]
         },
+        "terms": [
+          {
+            "term": "strain",
+            "chinese": "拉伤；劳损",
+            "ipa": "/streɪn/",
+            "originalMeaning": "An injury to a muscle or tendon from overstretching or overuse, ranging from a mild pull to a tear. Different from a sprain, which affects a ligament.",
+            "synonyms": [
+              "pulled muscle",
+              "pull",
+              "muscle tear"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He's out for two weeks with a hamstring strain.",
+              "Lifting that couch by yourself is a good way to get a back strain."
+            ],
+            "historicalEvolution": "Middle English, from Old French estreindre, from Latin stringere 'to draw tight'. The sense of an injury from overstretching a muscle developed from the idea of stretching something too tight."
+          },
+          {
+            "term": "muscle strain",
+            "chinese": "肌肉拉伤",
+            "ipa": "/ˈmʌsəl ˌstreɪn/",
+            "originalMeaning": "A stretched or torn muscle; the clinical name for what people casually call a pulled muscle.",
+            "synonyms": [
+              "pulled muscle",
+              "strained muscle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most muscle strains heal with rest, ice and gentle stretching.",
+              "The trainer said it was a mild muscle strain, not a tear."
+            ],
+            "historicalEvolution": "A transparent modern medical compound; 'muscle' itself comes from Latin musculus 'little mouse', from the look of a flexing muscle."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "streɪn",
-          "fastIpa": "streɪn",
-          "notes": "str- 三连辅音一气呵成；/eɪ/ 双元音滑到位。"
+          "slowIpa": "/ˈstreɪn/",
+          "fastIpa": "/streɪn/",
+          "carefulSpeakerGuide": "STRAIN: one syllable, the cluster s-t-r with no vowels in between (not 'si-tu-rain'), then eɪ as in 'day' and a final n. The t after s has no puff.",
+          "fastSpeechFeatures": [
+            "In s-t-r, the t often sounds close to 'ch' because of the following r: 'schrain'.",
+            "In 'hamstring strain', the ŋ and s run together without a pause."
+          ],
+          "intonationAndChunking": "a HAMstring strain ↘; a MUScle strain ↘, with compound stress on the first word.",
+          "keyDifference": "Pronounce s-t-r as one tight cluster and keep strain (muscle) distinct from sprain (ligament) in meaning."
         },
-        "usageNotes": "strain vs sprain 是经典易混对：strain 伤肌肉与肌腱（拉伤），sprain 伤韧带（扭伤）——见本主题 sprain 条，两条不要混用。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "strain",
+              "explanation": "Countable for the injury: 'a strain', 'a groin strain'. Uncountable for pressure or effort: 'under a lot of strain'. The verb is regular: 'I strained my back'; the adjective form 'strained' also means tense, as in 'a strained relationship'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a runner on a park track bent over and clutching the back of his thigh in pain while a teammate kneels beside him, morning sunlight, natural athletic setting, shallow depth of field. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/streɪn/"
       }
     },
     {
       "id": "21",
       "word": "sprain",
       "chinese": "扭伤",
-      "ipa": "spreɪn",
+      "ipa": "/spreɪn/",
       "image": "vocab/common-injuries/21.webp",
       "analysis": {
-        "sense": "An injury to a ligament — the tissue connecting bones in a joint — caused by twisting or turning the joint suddenly.",
-        "definition": "Damage to the ligaments around a joint, most often the ankle, when it twists beyond its normal range; symptoms are pain, swelling, and bruising.",
-        "examples": [
-          "She sprained her ankle stepping off the curb.",
-          "A bad sprain can hurt worse than a break."
-        ],
-        "forms": [
-          "sprains",
-          "sprained",
-          "spraining"
-        ],
-        "wordFamily": [
-          {
-            "word": "sprain",
-            "pos": "verb",
-            "chinese": "扭伤"
-          },
-          {
-            "word": "sprained",
-            "pos": "adjective",
-            "chinese": "扭伤的"
-          }
-        ],
-        "synonyms": [
-          "twisted ankle（口语）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "strain"
-        ],
-        "history": "一般认为源自古法语 espraindre（挤压、扭转）或拉丁语 ex- 加 premere（压）；17 世纪起固定指关节韧带被猛扭的伤，脚踝扭伤是最典型的场景。",
-        "mnemonic": "sprain 里多一个 p：p 像一副拐杖——扭伤脚踝要拄拐的画面，就是 sprain。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common injuries showing the English word 'Sprain' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语与医疗通用；sprained ankle 是美国人最熟悉的伤情说法之一。"
-        },
+        "translation": "扭伤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；急救口诀 RICE 最初就是为 sprain 这类伤总结的。",
+          "explanation": "Yes — 'sprain' is the normal American word for an injured ligament from twisting a joint, and 'sprained ankle' is one of the most common injury phrases in American English.",
           "evidence": [
-            "美式日常高频说法 sprained ankle",
-            "美式急救 RICE 原则多针对 sprain"
+            "Americans say 'I sprained my ankle' or 'It's just a sprain' in everyday conversation.",
+            "Urgent care and sports medicine sites distinguish 'sprain' (ligament) from 'strain' (muscle or tendon).",
+            "'Roll your ankle' is the casual American way to describe how it happens."
           ]
         },
+        "terms": [
+          {
+            "term": "sprain",
+            "chinese": "扭伤",
+            "ipa": "/spreɪn/",
+            "originalMeaning": "An injury to a ligament, the tissue joining bones at a joint, caused by suddenly twisting the joint too far. Causes pain, swelling and bruising.",
+            "synonyms": [
+              "twisted ankle",
+              "torn ligament"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It's not broken, just a bad sprain, so keep it elevated.",
+              "She has a wrist sprain from catching herself when she fell."
+            ],
+            "historicalEvolution": "Recorded from the early 17th century, of unknown origin; it may be related to Old French espreindre 'to squeeze', but that link is not established."
+          },
+          {
+            "term": "sprained ankle",
+            "chinese": "脚踝扭伤",
+            "ipa": "/ˈspreɪnd ˈæŋkəl/",
+            "originalMeaning": "An ankle whose ligaments have been stretched or torn by rolling or twisting the foot. The most common sprain.",
+            "synonyms": [
+              "twisted ankle",
+              "rolled ankle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He missed the playoffs with a sprained ankle.",
+              "I stepped off the curb wrong and ended up with a sprained ankle."
+            ],
+            "historicalEvolution": "Uses the past participle of 'sprain' as an adjective. 'Twisted ankle' and 'rolled ankle' are casual near-synonyms in American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "spreɪn",
-          "fastIpa": "spreɪn",
-          "notes": "spr- 连读别加元音；注意与 strain 区分：sprain 中间有清脆的 /p/。"
+          "slowIpa": "/ˈspreɪn/",
+          "fastIpa": "/spreɪn/",
+          "carefulSpeakerGuide": "SPRAIN: one syllable, the cluster s-p-r without added vowels, the p unaspirated, then eɪ as in 'day' and a final n.",
+          "fastSpeechFeatures": [
+            "After s, the p has no puff, so it sounds close to 'sbrain'.",
+            "In 'sprained ankle', the d links into the vowel: 'sprain-dankle'."
+          ],
+          "intonationAndChunking": "a SPRAINED ANkle ↘, with the main fall on 'ankle'. I SPRAINED my ANkle ↘.",
+          "keyDifference": "Keep the s-p-r cluster tight and remember the -ed in 'sprained' is just a d linked to the next vowel."
         },
-        "usageNotes": "sprain 伤的是韧带（关节处），strain 伤的是肌肉与肌腱（见本主题 strain 条）；最常见的说法是 sprained ankle（扭伤脚踝），肿胀处理同样用 RICE。"
+        "grammar": {
+          "structure": "Countable noun (also a regular verb)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sprain",
+              "explanation": "Countable: 'a sprain', 'an ankle sprain'. The verb is regular and takes a possessive object: 'I sprained my wrist.' Do not say 'I sprained' without the body part. 'Sprained' is the common adjective: 'a sprained knee'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman sitting on a basketball court sideline holding her swollen ankle while a coach wraps it with an elastic bandage, indoor gym lighting, teammates blurred in the background. No text, letters, captions, logos or watermarks; no illustration, animation or 3D render.",
+        "naturalSpeechIpa": "/spreɪn/"
       }
     }
   ]

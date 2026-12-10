@@ -13,970 +13,1782 @@
       "id": "01",
       "word": "buyer",
       "chinese": "买家",
-      "ipa": "ˈbaɪɚ",
+      "ipa": "/ˈbaɪɚ/",
       "image": "vocab/online-shopping/01.webp",
       "analysis": {
-        "sense": "A person who buys something, especially from a seller or an online store.",
-        "definition": "Someone who purchases goods or services; in online shopping, the customer who places and pays for an order.",
-        "examples": [
-          "The buyer asked the seller for a refund.",
-          "Online buyers can compare prices in seconds."
-        ],
-        "forms": [
-          "buyers"
-        ],
-        "wordFamily": [
-          {
-            "word": "buy",
-            "pos": "verb",
-            "chinese": "购买"
-          }
-        ],
-        "synonyms": [
-          "purchaser"
-        ],
-        "antonyms": [
-          "seller"
-        ],
-        "confusables": [],
-        "history": "buyer 是 buy 加后缀 -er：buy 源自古英语 bycgan（买），-er 表示做事的人，所以 buyer 字面就是『买东西的人』。",
-        "mnemonic": "buy（买）+ -er（的人）= buyer 买家，和 seller（卖家）正好成对。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'buyer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "购物与商务场合通用；日常口语里指具体某位顾客时美国人也常说 customer。"
-        },
+        "translation": "买家；购买者",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国电商平台的订单页面里 buyer 与 seller 是固定的一对说法。",
+          "explanation": "Yes — 'buyer' is the normal word for the person who buys, standard on marketplaces like eBay and Etsy and in real estate; for an ordinary store Americans more often say 'customer' or 'shopper'.",
           "evidence": [
-            "美国电商订单页的 buyer / seller 对照栏",
-            "房产交易里 buyer 指买方"
+            "eBay and Etsy pages say 'buyer' and 'seller', and policies speak of 'buyer protection'.",
+            "In a store or on Amazon, everyday speech prefers 'customer' or 'shopper'.",
+            "In retail jobs a 'buyer' is also the employee who chooses what the store stocks.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "buyer",
+            "chinese": "买家；购买者",
+            "ipa": "/ˈbaɪɚ/",
+            "originalMeaning": "A person who buys something, especially the party paying in a sale between two people or businesses; also, in retail, an employee who selects and purchases stock for a store.",
+            "synonyms": [
+              "purchaser",
+              "customer",
+              "shopper"
+            ],
+            "antonyms": [
+              "seller",
+              "vendor"
+            ],
+            "examples": [
+              "The buyer left a note asking me to ship the jacket in a box, not an envelope.",
+              "We had three buyers interested in the house within a week of listing it."
+            ],
+            "historicalEvolution": "From the verb 'buy' (Old English 'bycgan') plus the agent suffix '-er'; recorded from the 1200s. The retail-job sense dates from the 1800s with the rise of department stores."
+          },
+          {
+            "term": "buyer's remorse",
+            "chinese": "买后后悔",
+            "ipa": "/ˈbaɪɚz rɪˈmɔrs/",
+            "originalMeaning": "The regret or anxiety a person feels after making a purchase, especially an expensive or impulsive one; informal and very common in American speech.",
+            "synonyms": [
+              "post-purchase regret",
+              "second thoughts"
+            ],
+            "antonyms": [
+              "satisfaction",
+              "no regrets"
+            ],
+            "examples": [
+              "I had serious buyer's remorse after spending $400 on headphones.",
+              "The 30-day return window is there for customers with buyer's remorse."
+            ],
+            "historicalEvolution": "An American expression from the mid-20th century, used first in sales and real estate; it has since spread to describe regret over any decision."
+          },
+          {
+            "term": "buyer beware",
+            "chinese": "买者自负；买家当心",
+            "ipa": "/ˈbaɪɚ bɪˈwɛr/",
+            "originalMeaning": "A warning that the purchaser is responsible for checking the quality of goods before buying; the English form of the Latin legal principle 'caveat emptor'.",
+            "synonyms": [
+              "caveat emptor",
+              "you get what you pay for"
+            ],
+            "antonyms": [
+              "satisfaction guaranteed"
+            ],
+            "examples": [
+              "Those deals on random websites look great, but buyer beware.",
+              "When you buy a used car from a stranger, it's buyer beware."
+            ],
+            "historicalEvolution": "Translates the Latin legal maxim 'caveat emptor', used in English law from the 1500s; the English phrase is common in American consumer advice."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbaɪ ɚ",
-          "fastIpa": "ˈbaɪɚ",
-          "notes": "重音在第一音节；baɪ 是双元音，词尾 -er 弱读成儿化音 /ɚ/。"
+          "slowIpa": "/ˈbaɪ.ɚ/",
+          "fastIpa": "/ˈbaɪɚ/",
+          "carefulSpeakerGuide": "Two syllables, BUY-er, stress on the first. 'Buy' is the 'eye' diphthong. The ending is an r-colored schwa ɚ, with the tongue curled back, not 'ya'.",
+          "fastSpeechFeatures": [
+            "The two syllables glide together through a light y-like transition: /ˈbaɪjɚ/.",
+            "In 'buyer's remorse' the possessive s is voiced z: /ˈbaɪɚz/."
+          ],
+          "intonationAndChunking": "Alone: BUYer↘. In 'buyer's reMORSE↘' the main stress falls on MORSE.",
+          "keyDifference": "End with an American r-colored 'er', not 'buy-ya' or 'buy-ah'."
         },
-        "usageNotes": "海报标音 ['barər] 把双元音 /aɪ/ 误标成 ar，本卡订正为 ˈbaɪɚ。⚠️ buyer 强调『买方』这一角色，和 seller 相对；泛指顾客、消费者时更常用 customer / shopper。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "buyer",
+              "explanation": "Plural 'buyers'. Agent noun from 'buy' (buy, bought, bought). Common phrases: 'first-time buyer', 'home buyer', 'potential buyer'. Possessive 'buyer's' in 'buyer's market' (prices favor buyers) and 'buyer's remorse'. Opposite: 'seller'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman on her couch holding her phone and a credit card, comparing listings on a laptop with a small stack of delivered packages beside her; medium shot, warm natural afternoon light from a window, screen contents blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbaɪɚ/"
       }
     },
     {
       "id": "02",
       "word": "shopping cart",
       "chinese": "购物车",
-      "ipa": "ˈʃɑpɪŋ ˌkɑrt",
+      "ipa": "/ˈʃɑpɪŋˌkɑrt/",
       "image": "vocab/online-shopping/02.webp",
       "analysis": {
-        "sense": "The online basket where you collect items before checking out; also the wheeled cart used in a supermarket.",
-        "definition": "On a shopping website, the virtual place that holds the items you have chosen until you pay; in a store, the large wheeled basket you push around.",
-        "examples": [
-          "I added two pairs of shoes to my shopping cart.",
-          "Your shopping cart is empty."
-        ],
-        "forms": [
-          "shopping carts"
-        ],
-        "wordFamily": [
-          {
-            "word": "cart",
-            "pos": "noun",
-            "chinese": "购物车（简说）"
-          }
-        ],
-        "synonyms": [
-          "cart"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "shopping 是 shop（商店，源自古英语 sceoppa）的动名词，cart 源自古诺尔斯语 kartr（车）。带轮超市购物车据传是 1937 年在美国发明的，网购时代这个词被搬到了网页上，指虚拟的购物篮。",
-        "mnemonic": "shopping（购物）+ cart（推车）：实体店里推的车，搬到网上就是装待买商品的购物车。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'shopping cart' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "网购和超市都用；网站界面上常简说成 cart，图标就是一辆小推车。"
-        },
+        "translation": "购物车",
         "americanEnglish": {
           "status": "american",
-          "explanation": "美式说法：美国人说 shopping cart，英国人说 shopping trolley；网上购物车在美国网站上也叫 cart。",
+          "explanation": "Yes — 'shopping cart' is the American term, both for the wheeled basket in a supermarket and for the online cart; British English says 'trolley' in stores and 'basket' on many websites.",
           "evidence": [
-            "美国超市门口的 shopping cart",
-            "美国电商网站的 Add to Cart 按钮"
+            "American sites like Amazon, Target, and Walmart label the icon 'Cart' and the button 'Add to Cart'.",
+            "In stores Americans push a 'shopping cart' or just a 'cart'; 'trolley' is British.",
+            "UK retailers such as Tesco use 'basket' or 'trolley' online."
           ]
         },
+        "terms": [
+          {
+            "term": "shopping cart",
+            "chinese": "购物车",
+            "ipa": "/ˈʃɑpɪŋ ˌkɑrt/",
+            "originalMeaning": "On a shopping website or app, the list where chosen items wait until you pay; in a store, the wheeled metal or plastic basket you push around.",
+            "synonyms": [
+              "cart",
+              "basket"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I left three things in my shopping cart for a week and then they went on sale.",
+              "Please return your shopping cart to the corral after unloading."
+            ],
+            "historicalEvolution": "The wheeled shopping cart was invented in 1937 by Oklahoma grocer Sylvan Goldman. When online stores appeared in the 1990s, they borrowed the term for their virtual version."
+          },
+          {
+            "term": "add to cart",
+            "chinese": "加入购物车",
+            "ipa": "/ˈæd tə ˈkɑrt/",
+            "originalMeaning": "To put an item into your online shopping cart; the standard button label on American shopping sites, also used as a verb phrase in speech.",
+            "synonyms": [
+              "put in your cart",
+              "add to basket"
+            ],
+            "antonyms": [
+              "remove from cart"
+            ],
+            "examples": [
+              "I added the shoes to my cart but couldn't decide on the size.",
+              "Hit 'Add to Cart' before the flash sale ends."
+            ],
+            "historicalEvolution": "The phrase spread with e-commerce software in the late 1990s and is now so familiar that people use it jokingly about anything they want."
+          },
+          {
+            "term": "abandoned cart",
+            "chinese": "被放弃的购物车",
+            "ipa": "/əˈbændənd ˈkɑrt/",
+            "originalMeaning": "An online cart that a shopper filled but left without buying; a retail-marketing term, behind the reminder emails stores send.",
+            "synonyms": [
+              "unfinished order"
+            ],
+            "antonyms": [
+              "completed purchase"
+            ],
+            "examples": [
+              "The store sent me an abandoned cart email with a 10 percent coupon.",
+              "About 70 percent of online carts end up as abandoned carts."
+            ],
+            "historicalEvolution": "An e-commerce industry term from the 2000s, when retailers began measuring and targeting shoppers who did not complete checkout."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈʃɑ pɪŋ ˌkɑrt",
-          "fastIpa": "ˈʃɑpɪŋ ˌkɑrt",
-          "notes": "主重音在 shopping 的第一音节，cart 带次重音；cart 的 ar 是卷舌的 /ɑr/。"
+          "slowIpa": "/ˈʃɑ.pɪŋ | ˈkɑrt/",
+          "fastIpa": "/ˈʃɑpɪŋˌkɑrt/",
+          "carefulSpeakerGuide": "Three syllables, SHOP-ping cart, main stress on SHOP. 'Shop' uses the open ɑ of 'father' in American English. '-ping' ends with ng, not n plus g. 'Cart' has an r-colored vowel and a final t.",
+          "fastSpeechFeatures": [
+            "The ng of 'shopping' runs straight into the k of 'cart': /ˈʃɑpɪŋkɑrt/.",
+            "The final t of 'cart' is often unreleased: 'cart total' → /kɑr(t) ˈtoʊɾəl/."
+          ],
+          "intonationAndChunking": "As a compound: SHOPping cart↘. In 'add to CART↘' the noun takes the stress and 'to' reduces to /tə/.",
+          "keyDifference": "Use the open American ɑ in 'shop' and keep the r in 'cart'; avoid 'shopping card'."
         },
-        "usageNotes": "海报标音 ['ʃopɪŋ kā:t] 中 cart 的元音与 r 都标错，本卡订正为 ˈʃɑpɪŋ ˌkɑrt。⚠️ 英式说法是 shopping trolley，在美国网站上找购物车认准 cart。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "shopping cart",
+              "explanation": "Countable: 'a shopping cart', 'shopping carts'. Main stress on 'shopping'. Prepositions: 'in my cart', 'add something to your cart', 'remove it from your cart'. Often shortened to 'cart'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hand holding a smartphone over a kitchen counter, thumb about to tap a button on a shopping app, with a coffee mug and a grocery list nearby; close-up shot, soft morning light, screen contents blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃɑpɪŋˌkɑrt/"
       }
     },
     {
       "id": "03",
       "word": "coupon",
       "chinese": "优惠券",
-      "ipa": "ˈkuˌpɑn",
+      "ipa": "/ˈkupɑn/",
       "image": "vocab/online-shopping/03.webp",
       "analysis": {
-        "sense": "A ticket or code that gives you a discount or a free item when you buy something.",
-        "definition": "A coupon is a printed or digital ticket or code you present or enter at checkout to pay less, get a free item, or unlock a deal.",
-        "examples": [
-          "I used a coupon and saved five dollars.",
-          "Do you have any coupons for this store?"
-        ],
-        "forms": [
-          "coupons"
-        ],
-        "wordFamily": [
-          {
-            "word": "coupon code",
-            "pos": "noun",
-            "chinese": "优惠码"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "coupon 来自法语 coupon『剪下的一段』（couper『剪』），19 世纪指债券上剪下来兑息的票根，后来引申为一切『剪下来抵钱』的券；今天电子券不用剪，名字留了下来。",
-        "mnemonic": "coupon 本是『剪下来的一段』：把券剪下来抵钱，就是优惠券。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'coupon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物日常词；超市、电商结账都用，电子券常说 digital coupon、coupon code。"
-        },
+        "translation": "优惠券；折扣券",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国超市和电商结账页都有 coupon / coupon code 一栏。",
+          "status": "american",
+          "explanation": "Yes — 'coupon' is the everyday American word for a printed or digital discount, from Sunday-paper clippings to online 'coupon codes'; British English more often says 'voucher' or 'discount code'.",
           "evidence": [
-            "美国超市的 Sunday coupons 剪报优惠",
-            "结账页的 coupon code 输入框"
+            "American checkout pages have a box for a 'coupon code' or 'promo code'.",
+            "'Clipping coupons' from the Sunday paper and apps like Target Circle are a staple of American shopping culture.",
+            "In the UK, 'voucher' or 'money-off coupon' is more usual.",
+            "Two American pronunciations are both standard: KOO-pon and KYOO-pon."
           ]
         },
+        "terms": [
+          {
+            "term": "coupon",
+            "chinese": "优惠券；折扣券",
+            "ipa": "/ˈkupɑn/",
+            "originalMeaning": "A printed ticket or digital code that gives a discount, a free item, or a special deal when presented or entered at checkout.",
+            "synonyms": [
+              "voucher",
+              "promo code",
+              "discount code"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I had a coupon for 20 percent off, so the vacuum ended up being pretty cheap.",
+              "My mom still cuts coupons out of the Sunday paper every week."
+            ],
+            "historicalEvolution": "From French 'coupon' (a piece cut off), from 'couper' (to cut). In 1800s English it meant a detachable part of a bond or ticket; the discount sense spread in the U.S. after Coca-Cola's free-drink coupons in the 1880s."
+          },
+          {
+            "term": "coupon code",
+            "chinese": "优惠码",
+            "ipa": "/ˈkupɑn ˌkoʊd/",
+            "originalMeaning": "A word or string of letters and numbers you type at online checkout to get a discount or free shipping.",
+            "synonyms": [
+              "promo code",
+              "discount code",
+              "voucher code"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Always search for a coupon code before you check out.",
+              "The coupon code didn't work because it expired yesterday."
+            ],
+            "historicalEvolution": "The phrase arose with online shopping in the late 1990s, combining the old paper coupon with the codes typed into checkout forms."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈku ˌpɑn",
-          "fastIpa": "ˈkuˌpɑn",
-          "notes": "主重音在第一音节，第二音节带次重音；第一音节读 /ku/，也有人读 /kju/，两种都可接受。"
+          "slowIpa": "/ˈku.pɑn/",
+          "fastIpa": "/ˈkupɑn/",
+          "carefulSpeakerGuide": "Two syllables, KOO-pon, stress on the first; KYOO-pon /ˈkjupɑn/ is equally American. The second syllable is 'pahn' with the open ɑ of 'father', not 'pong'. End cleanly with n.",
+          "fastSpeechFeatures": [
+            "The second vowel keeps its full ɑ quality even though unstressed.",
+            "In 'coupon code' the final n links smoothly into k."
+          ],
+          "intonationAndChunking": "Alone: COUpon↘. In 'Do you have a COUpon?↗' the question rises after the stressed first syllable.",
+          "keyDifference": "End with n, not 'ng'; Chinese speakers often say 'koo-pong'."
         },
-        "usageNotes": "海报标音 ['ku:pon] 第二音节元音标错，本卡订正为 ˈkuˌpɑn。⚠️ 网上输入的那串字符常叫 coupon code 或 promo code；coupon 本身既可指券，也可泛指优惠。coupon 是抵扣券或优惠码，结账时输入或出示；voucher 偏英式或正式抵扣凭证，美国日常购物先说 coupon。和按比例打折的 discount 分工不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "coupon",
+              "explanation": "Plural 'coupons'. Prepositions: 'a coupon for 20% off', 'a coupon for a free drink', 'use a coupon on', 'with a coupon'. Verbs: 'use', 'redeem', 'apply', 'clip' a coupon. Informal noun 'couponing' and 'couponer' refer to collecting coupons as a hobby."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a kitchen table cutting discount coupons out of a newspaper insert with scissors, a small coupon organizer and a grocery list beside her; medium close shot, warm natural window light, all printed text blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkupɑn/"
       }
     },
     {
       "id": "04",
       "word": "discount",
       "chinese": "折扣",
-      "ipa": "ˈdɪskaʊnt",
+      "ipa": "/ˈdɪskaʊnt/",
       "image": "vocab/online-shopping/04.webp",
       "analysis": {
-        "sense": "A reduction in the price of something, often shown as a percentage or an amount taken off.",
-        "definition": "A reduction in the usual price of something; the amount taken off the original price.",
-        "examples": [
-          "Students get a ten percent discount at this store.",
-          "The store gave me a discount on my first purchase."
-        ],
-        "forms": [
-          "discounts",
-          "discounted",
-          "discounting"
-        ],
-        "wordFamily": [
-          {
-            "word": "discount code",
-            "pos": "noun",
-            "chinese": "折扣码"
-          }
-        ],
-        "synonyms": [
-          "price cut"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "discount 一般认为来自中世纪拉丁语 discomputare『从账目中扣除』（dis-『除去』加 computare『计算』），经古法语 desconter / 意大利语 scontare 进入英语：本义就是『从总价里算掉一块』，后来逐渐成为零售业表示减价的标准词。",
-        "mnemonic": "dis-（拿掉）加 count（计算）：从要算的钱里拿掉一块，就是 discount。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'discount' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "购物和商务场合全通用，是『打折』最标准的说法，美国人问折扣就问 Is there a discount?"
-        },
+        "translation": "折扣；减价",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式说法 a 20% discount / 20% off 两者都常见，off 的口语感更强。",
+          "explanation": "Yes — 'discount' is the normal word for a price reduction in American stores and online, alongside 'sale' and 'deal'.",
           "evidence": [
-            "美国结账页固定栏目 discount code",
-            "英式英语同样用 discount，无变体"
+            "American stores advertise a 'student discount', 'military discount', or 'employee discount'.",
+            "Checkout pages show a line for 'Discount' and a field for a 'discount code'.",
+            "'Discount store' (Walmart, Dollar General) is a common American retail category.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "discount",
+            "chinese": "折扣；减价",
+            "ipa": "/ˈdɪsˌkaʊnt/",
+            "originalMeaning": "A reduction in the usual price of something, given as an amount or a percentage; as a verb, to reduce a price, or to treat something as unimportant.",
+            "synonyms": [
+              "markdown",
+              "price cut",
+              "reduction"
+            ],
+            "antonyms": [
+              "markup",
+              "surcharge"
+            ],
+            "examples": [
+              "The store gives a 15 percent discount if you sign up for their emails.",
+              "They discounted all the winter coats in March."
+            ],
+            "historicalEvolution": "From Old French 'desconter' (to count off), from Medieval Latin 'discomputare'. It entered English in the 1600s, first in banking for a deduction from a bill's value; the retail sense followed."
+          },
+          {
+            "term": "at a discount",
+            "chinese": "打折地；以折扣价",
+            "ipa": "/ət ə ˈdɪsˌkaʊnt/",
+            "originalMeaning": "For less than the usual or full price; a fixed prepositional phrase.",
+            "synonyms": [
+              "on sale",
+              "at a reduced price",
+              "marked down"
+            ],
+            "antonyms": [
+              "at full price",
+              "at a premium"
+            ],
+            "examples": [
+              "Outlet stores sell last season's items at a discount.",
+              "You can get tickets at a discount if you buy them a month ahead."
+            ],
+            "historicalEvolution": "The phrase comes from finance, where bonds and bills sold below face value were 'at a discount'; it spread to retail in the 1800s."
+          },
+          {
+            "term": "student discount",
+            "chinese": "学生折扣",
+            "ipa": "/ˈstudənt ˈdɪsˌkaʊnt/",
+            "originalMeaning": "A reduced price offered to students who show a student ID or verify their status online; extremely common in the U.S. for software, transit, and movie tickets.",
+            "synonyms": [
+              "student pricing",
+              "student rate"
+            ],
+            "antonyms": [
+              "full price"
+            ],
+            "examples": [
+              "Spotify has a student discount, so I only pay half.",
+              "Don't forget your ID if you want the student discount at the museum."
+            ],
+            "historicalEvolution": "Student fares and prices have existed for over a century; the phrase became standard marketing language in the later 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɪs kaʊnt",
-          "fastIpa": "ˈdɪskaʊnt",
-          "notes": "重音在第一音节（名词）；aʊ 双元音要滑开；作动词时重音可后移，但购物语境里它几乎总是名词。"
+          "slowIpa": "/ˈdɪs.ˌkaʊnt/",
+          "fastIpa": "/ˈdɪskaʊnt/",
+          "carefulSpeakerGuide": "Two syllables, DIS-count, with stress on the first for the noun. The verb is often dis-COUNT, but many Americans stress the first syllable for both. 'Count' has the 'ow' diphthong of 'cow' and ends in nt.",
+          "fastSpeechFeatures": [
+            "The t at the end is usually unreleased or glottalized: /ˈdɪskaʊn(t)/.",
+            "In 'discounted' the nt sequence often loses its t: /ˈdɪskaʊnɪd/."
+          ],
+          "intonationAndChunking": "Alone: DIScount↘. In 'a fifteen percent DIScount↘' the noun carries the final fall.",
+          "keyDifference": "Stress DIS for the noun, and say 'count' with a clear 'ow', not 'cont'."
         },
-        "usageNotes": "海报标音 ['dıskaont] 把双元音 /aʊ/ 误标成 ao，本卡订正为 ˈdɪskaʊnt。搭配：get a discount、a discount on your order、discount code。美式口语里 fifty percent off 和 a 50% discount 意思相同，前者是副词说法、后者是名词说法。和 coupon 的区别：coupon 是凭券或码抵扣，discount 是直接按比例或金额减价。口语里 a good deal 指划算的交易，不是折扣本身；voucher 是凭券抵扣的凭证，和按比例减价的 discount 不同。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "discount",
+              "explanation": "Plural 'discounts'. Prepositions: 'a discount on something', 'a discount of 20%', 'at a discount', 'give someone a discount'. Also used as a modifier: 'discount code', 'discount store', 'discount airline'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "discount",
+              "explanation": "discount, discounted, discounted. 'They discounted the TV by $100.' Figurative: 'Don't discount her experience' means do not dismiss it. Adjective 'discounted' ('discounted tickets')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shopper at a store register smiling as a cashier scans a sweater and applies a price reduction, with a red sale rack of clothes behind them; medium shot, bright natural store lighting, all signs and tags blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɪskaʊnt/"
       }
     },
     {
       "id": "05",
       "word": "free shipping",
       "chinese": "包邮",
-      "ipa": "ˌfri ˈʃɪpɪŋ",
+      "ipa": "/ˌfriˈʃɪpɪŋ/",
       "image": "vocab/online-shopping/05.webp",
       "analysis": {
-        "sense": "Delivery at no extra cost to the buyer; the seller or store pays the shipping fee.",
-        "definition": "An offer where the cost of sending your order to you is waived, often above a minimum order amount.",
-        "examples": [
-          "Orders over $35 get free shipping.",
-          "The shoes were on sale with free shipping."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "shipping",
-            "pos": "noun",
-            "chinese": "运费；配送"
-          },
-          {
-            "word": "ship",
-            "pos": "verb",
-            "chinese": "寄送；发货"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "free 源自古英语 freo（自由的、免费的），shipping 来自 ship（船，古英语 scip）——最早货物靠船运，shipping 就成了『运送、发货』的统称，free shipping 就是运费全免。",
-        "mnemonic": "free（免费）+ shipping（运送）= 运费不要钱，也就是包邮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'free shipping' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "电商促销的标准说法，商品页和结账页随处可见；口语里也说 free delivery。"
-        },
+        "translation": "包邮；免运费",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国电商把 free shipping 当作核心卖点，常带最低消费门槛。",
+          "status": "american",
+          "explanation": "Yes — 'free shipping' is the standard American phrase; British retailers usually say 'free delivery' or 'free postage'.",
           "evidence": [
-            "美国电商常见的 free shipping on orders over $35",
-            "结账页 shipping 一栏显示 FREE"
+            "American sites advertise 'Free shipping on orders over $35' and Amazon Prime's 'free two-day shipping'.",
+            "Americans call the delivery charge 'shipping' even for small parcels; British English uses 'shipping' mainly for sea freight.",
+            "UK sites like ASOS show 'Free Delivery'."
           ]
         },
+        "terms": [
+          {
+            "term": "free shipping",
+            "chinese": "包邮；免运费",
+            "ipa": "/ˈfri ˈʃɪpɪŋ/",
+            "originalMeaning": "An offer in which the seller pays the delivery cost, often only above a minimum order amount or for members.",
+            "synonyms": [
+              "free delivery",
+              "no shipping fee"
+            ],
+            "antonyms": [
+              "paid shipping",
+              "shipping charges"
+            ],
+            "examples": [
+              "I added a pair of socks just to get free shipping.",
+              "Members get free shipping on everything, no minimum."
+            ],
+            "historicalEvolution": "'Shipping' meant sending goods by ship, then by any carrier, in American usage of the 1800s. 'Free shipping' became a central retail promise with catalog sales and then e-commerce in the 1990s and 2000s."
+          },
+          {
+            "term": "qualify for free shipping",
+            "chinese": "满足包邮条件",
+            "ipa": "/ˈkwɑləˌfaɪ fɚ ˈfri ˈʃɪpɪŋ/",
+            "originalMeaning": "To meet the conditions, usually a minimum order total, that make delivery free; standard wording on American checkout pages.",
+            "synonyms": [
+              "get free shipping",
+              "hit the free shipping minimum"
+            ],
+            "antonyms": [
+              "pay for shipping"
+            ],
+            "examples": [
+              "Your order needs $8 more to qualify for free shipping.",
+              "Bulky items don't qualify for free shipping."
+            ],
+            "historicalEvolution": "Retail wording that spread with online shopping carts in the 2000s, when sites began showing how close a shopper was to the threshold."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌfri ˈʃɪ pɪŋ",
-          "fastIpa": "ˌfri ˈʃɪpɪŋ",
-          "notes": "主重音在 shipping 的第一音节，free 带次重音；ship 的元音是短促的 /ɪ/。"
+          "slowIpa": "/ˈfri | ˈʃɪ.pɪŋ/",
+          "fastIpa": "/ˌfriˈʃɪpɪŋ/",
+          "carefulSpeakerGuide": "Three syllables, free SHIP-ping. Both words carry stress, with the stronger beat on SHIP. 'Free' has a long 'ee'. 'Ship' has the short ɪ of 'sit', not 'sheep'.",
+          "fastSpeechFeatures": [
+            "'Free' runs into 'shipping' with no pause.",
+            "The ng at the end is a single nasal sound with no hard g."
+          ],
+          "intonationAndChunking": "In an ad: FREE SHIPping↘, both stressed. In 'Is there free SHIPping?↗' the question rises on SHIP.",
+          "keyDifference": "Keep 'ship' short and lax; 'free sheeping' changes the word."
         },
-        "usageNotes": "海报标音 [fri: 'ʃɪpɪŋ] 重音在 shipping，本卡按美式去掉长音符号写 ˌfri ˈʃɪpɪŋ。⚠️ free shipping 常有门槛，如满 35 美元包邮；结账时认准 shipping 一栏是否为 FREE。"
+        "grammar": {
+          "structure": "Uncountable noun phrase",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "free shipping",
+              "explanation": "Uncountable: no 'a' and no plural ('We offer free shipping', not 'a free shipping'). 'Shipping' is the gerund of 'ship'. Prepositions: 'free shipping on orders over $50', 'free shipping to the U.S.'. Related: 'shipping and handling', 'shipping cost', 'expedited shipping'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a delivery driver handing a cardboard box to a smiling man at the front door of a suburban house, a small stack of packages on the porch; medium shot, bright natural daylight. No company branding on the box or uniform. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌfriˈʃɪpɪŋ/"
       }
     },
     {
       "id": "06",
       "word": "freight",
       "chinese": "运费；货运",
-      "ipa": "freɪt",
+      "ipa": "/freɪt/",
       "image": "vocab/online-shopping/06.webp",
       "analysis": {
-        "sense": "Goods carried by truck, train, ship or plane, and the charge for carrying them, usually in bulk or business shipping.",
-        "definition": "Cargo transported in large quantities, or the cost of that transport; in everyday online shopping the delivery charge is usually called shipping instead.",
-        "examples": [
-          "The furniture is shipped by freight, so delivery takes two weeks.",
-          "Freight charges are calculated by weight."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "freight 经中古荷兰语 vracht（货物、运费）进入英语，和德语 Fracht 同源，本义就是大宗运输的货物及其费用。",
-        "mnemonic": "freight 是『大货车拉的那种货运』：家具、建材走 freight，小包裹走 shipping。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'freight' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏物流与商务用语；买大件家具、建材时美国商家会说 freight delivery。"
-        },
+        "translation": "货运；运费",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国物流业固定说法 freight shipping（大宗货运）、freight charge（运费）。",
+          "status": "not_american",
+          "explanation": "No — for the delivery charge on an ordinary online order Americans say 'shipping'; 'freight' is the word for bulk cargo moved by truck, train, ship, or plane, and for the delivery of large items like furniture.",
           "evidence": [
-            "美国家具电商的 freight delivery 说明",
-            "物流单据上的 freight charge 一栏"
+            "Checkout pages say 'Shipping: $5.99', never 'Freight: $5.99'.",
+            "'Freight' appears when a retailer ships a sofa or appliance by truck: 'freight delivery', 'ships via freight'.",
+            "Business English uses it widely: 'freight trains', 'freight costs', 'freight forwarder'.",
+            "In American English 'freight' covers land transport too; older British usage limited it more to sea and air cargo."
           ]
         },
+        "terms": [
+          {
+            "term": "freight",
+            "chinese": "货运；货物；运费",
+            "ipa": "/freɪt/",
+            "originalMeaning": "Goods transported in bulk by truck, train, ship, or aircraft; also the transport of such goods and the charge for it. Business and logistics register.",
+            "synonyms": [
+              "cargo",
+              "shipment",
+              "goods"
+            ],
+            "antonyms": [
+              "passengers"
+            ],
+            "examples": [
+              "The warehouse handles freight from three trucking companies every morning.",
+              "Because the dresser weighs 200 pounds, it ships by freight and takes two weeks."
+            ],
+            "historicalEvolution": "From Middle Dutch or Middle Low German 'vracht' (a load, a ship's charge), borrowed into English in the 1400s for the hire of a ship and its cargo; American usage extended it to rail and truck cargo in the 1800s."
+          },
+          {
+            "term": "freight train",
+            "chinese": "货运列车",
+            "ipa": "/ˈfreɪt ˌtreɪn/",
+            "originalMeaning": "A train that carries goods rather than passengers; also used in American similes for something loud or unstoppable, as in 'sounded like a freight train'.",
+            "synonyms": [
+              "goods train",
+              "cargo train"
+            ],
+            "antonyms": [
+              "passenger train"
+            ],
+            "examples": [
+              "We waited at the crossing while a mile-long freight train rolled by.",
+              "Tornado survivors often say it sounded like a freight train."
+            ],
+            "historicalEvolution": "An American term from the mid-1800s; British English traditionally says 'goods train'."
+          },
+          {
+            "term": "freight charges",
+            "chinese": "运费",
+            "ipa": "/ˈfreɪt ˌtʃɑrdʒɪz/",
+            "originalMeaning": "The fees for transporting goods as freight, common on invoices between businesses and on orders of oversized items.",
+            "synonyms": [
+              "shipping costs",
+              "carriage fees"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The quote for the patio set didn't include freight charges.",
+              "Freight charges went up sharply when fuel prices rose."
+            ],
+            "historicalEvolution": "A standard commercial phrase since the 1800s, now common in B2B ordering and furniture retail."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "freɪt",
-          "fastIpa": "freɪt",
-          "notes": "单音节词；ei 是双元音 /eɪ/，gh 不发音，词尾 t 要读清。"
+          "slowIpa": "/ˈfreɪt/",
+          "fastIpa": "/freɪt/",
+          "carefulSpeakerGuide": "One syllable, FRATE, rhyming with 'eight' and 'weight'. The 'gh' is silent. Start with f plus r, with no vowel between them, and end with a clear t.",
+          "fastSpeechFeatures": [
+            "The final t is usually unreleased or glottalized before a consonant: 'freight train' → /ˈfreɪʔtreɪn/.",
+            "Before a vowel it may flap: 'freight is' → /ˈfreɪɾɪz/."
+          ],
+          "intonationAndChunking": "Alone: FREIGHT↘. In 'ships by FREIGHT↘' the word carries the final fall. In 'freight train' stress FREIGHT.",
+          "keyDifference": "Rhyme it with 'eight' and drop the gh; do not say 'fright' or 'fu-reit'."
         },
-        "usageNotes": "海报标音 [freɪt] 方向正确，本卡规范为 freɪt。⚠️ 海报把 freight 译成『运费』只对了一半：日常网购的小包裹运费美国人说 shipping / delivery fee，freight 指大宗货运及其费用，买家具时才会碰到。"
+        "grammar": {
+          "structure": "Uncountable noun",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "freight",
+              "explanation": "Uncountable: 'a lot of freight', 'freight is', not 'freights' for the goods. Prepositions: 'by freight', 'freight from Asia'. Modifier use is very common: 'freight train', 'freight costs', 'freight elevator'. Verb 'freight' (to transport) exists but is rare in everyday speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a long freight train of shipping containers moving through open countryside past a loading yard where forklifts move pallets onto a semi-truck; wide shot, golden late-afternoon light, no visible branding. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/freɪt/"
       }
     },
     {
       "id": "07",
       "word": "address",
       "chinese": "地址",
-      "ipa": "ˈæˌdrɛs",
+      "ipa": "/ˈædrɛs/",
       "image": "vocab/online-shopping/07.webp",
       "analysis": {
-        "sense": "The details of where a building is — street, number, city — used so mail or deliveries can find it.",
-        "definition": "An address is the written location of a home or business, given so that letters or packages can be brought to the right place.",
-        "examples": [
-          "Please double-check your shipping address.",
-          "What's your home address?"
-        ],
-        "forms": [
-          "addresses"
-        ],
-        "wordFamily": [
-          {
-            "word": "address",
-            "pos": "verb",
-            "chinese": "处理；向……讲话"
-          },
-          {
-            "word": "email address",
-            "pos": "noun",
-            "chinese": "电子邮箱地址"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "address 经古法语来自拉丁语 directus『笔直的、直接的』一系，本义是『把话或东西径直送向某人』，后来专指信件和包裹要送达的地点。",
-        "mnemonic": "address 是『径直送达的去向』：写清地址，信件包裹才送得到。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'address' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常和表单都高频；shipping address（收货地址）、home address（家庭地址）都是固定说法。"
-        },
+        "translation": "地址",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国地址格式为街道、城市、州缩写加 ZIP code。",
+          "explanation": "Yes — 'address' is the normal word; Americans distinctively stress the noun on the first syllable, AD-dress, while the verb is ad-DRESS.",
           "evidence": [
-            "美国结账页的 shipping address 表单",
-            "包裹面单上的 delivery address"
+            "Checkout pages ask for a 'shipping address' and a 'billing address'.",
+            "AD-dress for the noun is typical American speech; British speakers usually say ad-DRESS for both.",
+            "American addresses are written number-street-city-state-ZIP: '123 Main St, Austin, TX 78701'."
           ]
         },
+        "terms": [
+          {
+            "term": "address",
+            "chinese": "地址",
+            "ipa": "/ˈædrɛs/",
+            "originalMeaning": "The details of where a home or business is located, such as number, street, city, and ZIP code, used so mail and packages reach it; also an email address.",
+            "synonyms": [
+              "location",
+              "street address",
+              "mailing address"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you text me your address? I'll send you the wedding invitation.",
+              "The package went to my old address because I forgot to update my account."
+            ],
+            "historicalEvolution": "From Old French 'adresser' (to direct, straighten), from Latin 'directus'. The verb came first in the 1300s; the noun meaning the directions written on a letter dates from the 1700s, and the place itself from the 1800s."
+          },
+          {
+            "term": "shipping address",
+            "chinese": "收货地址",
+            "ipa": "/ˈʃɪpɪŋ ˌædrɛs/",
+            "originalMeaning": "The address where an online order should be delivered, which may differ from the buyer's home or billing address.",
+            "synonyms": [
+              "delivery address"
+            ],
+            "antonyms": [
+              "billing address"
+            ],
+            "examples": [
+              "I used my office as the shipping address so the package wouldn't sit on my porch.",
+              "Double-check your shipping address before you place the order."
+            ],
+            "historicalEvolution": "An e-commerce and catalog-sales phrase from the 20th century, standard in American online checkouts."
+          },
+          {
+            "term": "billing address",
+            "chinese": "账单地址",
+            "ipa": "/ˈbɪlɪŋ ˌædrɛs/",
+            "originalMeaning": "The address linked to a credit or debit card, which online stores check to verify a payment.",
+            "synonyms": [
+              "card address"
+            ],
+            "antonyms": [
+              "shipping address"
+            ],
+            "examples": [
+              "My payment was declined because the billing address didn't match my card.",
+              "Check the box if your billing address is the same as your shipping address."
+            ],
+            "historicalEvolution": "From 'bill' (a statement of charges); the phrase became standard with credit cards in the mid-20th century and with online address verification in the 1990s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈæ ˌdrɛs",
-          "fastIpa": "ˈæˌdrɛs",
-          "notes": "名词重音在首音节 /ˈæ/，第二音节带次重音；不要按动词的后重音读。"
+          "slowIpa": "/ˈæ.drɛs/",
+          "fastIpa": "/ˈædrɛs/",
+          "carefulSpeakerGuide": "Two syllables. For the noun most Americans say AD-dress, stress on the first, with the wide æ of 'cat'; ad-DRESS /əˈdrɛs/ is also heard. For the verb it is always ad-DRESS. The dr sounds close to 'jr'.",
+          "fastSpeechFeatures": [
+            "The d and r blend so 'dr' sounds almost like 'jr': /ˈædʒrɛs/.",
+            "In 'email address' the l links directly to the vowel: /ˈimeɪlˌædrɛs/."
+          ],
+          "intonationAndChunking": "In 'What's your ADdress?↘' the noun carries the fall on AD. In 'shipping address' stress SHIP and AD.",
+          "keyDifference": "Use the American AD-dress for the noun and keep æ open; learners often say 'uh-DRESS' for everything."
         },
-        "usageNotes": "海报标音 [e'dres] 首音节元音标错，本卡订正为 ˈæˌdrɛs。⚠️ 美国地址顺序是门牌街道、城市、州、ZIP code，和中文地址从大到小正好相反，填错顺序包裹会寄丢。"
+        "grammar": {
+          "structure": "Countable noun; also a verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "address",
+              "explanation": "Plural 'addresses'. Prepositions: 'at this address', 'send it to my address', 'live at 42 Oak Street'. Do not say 'in this address'. Types: 'home address', 'email address', 'IP address'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "address",
+              "explanation": "As a verb, ad-DRESS means to write an address on something ('addressed the envelope'), to speak to ('address the crowd'), or to deal with ('address the problem'). Past 'addressed' is pronounced /əˈdrɛst/."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman sitting at a home desk carefully typing her home details into a checkout form on a laptop, a coffee mug beside her and a dog asleep at her feet; medium shot from the side, soft natural window light, screen blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈædrɛs/"
       }
     },
     {
       "id": "08",
       "word": "courier",
       "chinese": "快递员；骑手（平台用语）",
-      "ipa": "ˈkʊriɚ",
+      "ipa": "/ˈkʊriɚ/",
       "image": "vocab/online-shopping/08.webp",
       "analysis": {
-        "sense": "A person or company that delivers packages and documents quickly to customers.",
-        "definition": "A person or company that delivers packages, documents or messages quickly, traditionally urgent parcels and documents rather than meals.",
-        "examples": [
-          "The courier dropped off the signed documents this morning.",
-          "She works as a bike courier downtown."
-        ],
-        "forms": [
-          "couriers"
-        ],
-        "wordFamily": [
-          {
-            "word": "courier service",
-            "pos": "noun",
-            "chinese": "快递服务"
-          }
-        ],
-        "synonyms": [
-          "messenger"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "courier 源自意大利语 corriere『跑腿送信的人』，由 correre『跑』加职业后缀构成，再往上是拉丁语 currere『跑』（印欧语根 *kers-『跑』，current、course 都是同根亲戚）；16 世纪进入英语时指『快马信使』，词源里自带『跑腿赶路』的画面。",
-        "mnemonic": "courier 的词根是『跑』（currere）：古代骑马狂奔送信的信使，就是 courier 的祖先。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'courier' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "偏商务和物流用语：说文件、包裹速递时正式自然；指送餐的人时美国日常口语更常用 delivery driver。"
-        },
+        "translation": "快递员；快递公司",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "英美通用；美国人说 courier 首先想到 FedEx 式的快递员、文件速递和自行车信使，送餐的人一般叫 delivery driver 或 delivery rider。",
+          "status": "not_american",
+          "explanation": "No — for an ordinary online order Americans say 'delivery driver', 'mail carrier', or name the 'carrier' (UPS, FedEx, USPS); 'courier' suggests a special, fast service for documents, legal papers, or medical samples, and British English uses it far more for parcel delivery.",
           "evidence": [
-            "美国人说 The courier brought the contract，不说 courier 送餐",
-            "DoorDash 的送餐员官方称呼是 Dasher / delivery driver，不是 courier"
+            "American tracking pages say 'carrier: UPS', and people say 'the UPS guy dropped it off'.",
+            "'Courier' in the U.S. means services like bike messengers in Manhattan or a firm that rushes legal papers or lab samples.",
+            "In the UK, 'courier' is the everyday word for parcel delivery companies and drivers.",
+            "Food-delivery apps like DoorDash call their workers 'Dashers', and the companies call them 'couriers' in official wording; customers say 'delivery driver'."
           ]
         },
+        "terms": [
+          {
+            "term": "courier",
+            "chinese": "快递员；快递公司",
+            "ipa": "/ˈkʊriɚ/",
+            "originalMeaning": "A person or company that delivers packages, documents, or messages quickly and directly, often for an extra fee; in American usage associated with urgent or high-value items.",
+            "synonyms": [
+              "delivery driver",
+              "messenger",
+              "carrier"
+            ],
+            "antonyms": [
+              "recipient"
+            ],
+            "examples": [
+              "The law firm sent the signed contract over by courier.",
+              "A courier rushed the blood samples to the hospital lab."
+            ],
+            "historicalEvolution": "From Old French 'courier' and Italian 'corriere' (a runner), from Latin 'currere' (to run). It meant a running messenger in the 1300s; the sense of a delivery company developed in the 20th century."
+          },
+          {
+            "term": "by courier",
+            "chinese": "通过快递",
+            "ipa": "/baɪ ˈkʊriɚ/",
+            "originalMeaning": "Sent through a courier service rather than ordinary mail; often implies speed or security.",
+            "synonyms": [
+              "by messenger",
+              "by express delivery"
+            ],
+            "antonyms": [
+              "by regular mail",
+              "by snail mail"
+            ],
+            "examples": [
+              "The new passport will be returned to you by courier.",
+              "They sent the original documents by courier to be safe."
+            ],
+            "historicalEvolution": "A fixed prepositional pattern like 'by mail' and 'by hand', in use since couriers carried official dispatches."
+          },
+          {
+            "term": "courier service",
+            "chinese": "快递服务",
+            "ipa": "/ˈkʊriɚ ˌsɝvɪs/",
+            "originalMeaning": "A business that picks up and delivers items, usually same-day or overnight, door to door.",
+            "synonyms": [
+              "delivery service",
+              "messenger service"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The office uses a courier service to send checks downtown.",
+              "Same-day courier services are expensive but fast."
+            ],
+            "historicalEvolution": "A 20th-century business term; in the U.S. it is most often used for local same-day delivery of documents and small parcels."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʊ ri ɚ",
-          "fastIpa": "ˈkʊriɚ",
-          "notes": "重音在第一音节；ʊ 是短促的『乌』音，不要读成 u 长音；词尾弱读成儿化音 /ɚ/。"
+          "slowIpa": "/ˈkʊr.i.ɚ/",
+          "fastIpa": "/ˈkʊriɚ/",
+          "carefulSpeakerGuide": "Three syllables, KUR-ee-er, stress on the first. Americans say the first vowel as the ʊ of 'book' or as ɝ like 'her' (/ˈkɝiɚ/). The ending is 'ee' plus an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The last two syllables glide together through a y-like sound: /ˈkʊrijɚ/.",
+            "In fast speech it can sound almost two syllables: 'KUR-yer'."
+          ],
+          "intonationAndChunking": "Alone: COUrier↘. In 'sent it by COUrier↘' the word takes the final fall.",
+          "keyDifference": "Do not say 'koo-ree-AY' as in French; stress the first syllable and end with an American 'er'."
         },
-        "usageNotes": "海报标音 ['kəriər] 首音节元音误标，本卡订正为 ˈkʊriɚ。⚠️ courier 是送包裹、文件的快递员；『骑手』是平台用语的套用，点外卖时送餐的人在美国叫 delivery driver，不要混用。听到 a courier is coming，先想到的是包裹文件。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "courier",
+              "explanation": "Plural 'couriers'. Pattern: 'send something by courier' (no article), 'a courier delivered it'. Also used as a modifier: 'courier service', 'courier company'. Verb use ('I'll courier it to you') is informal and more British."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bike messenger with a shoulder bag handing a sealed document envelope to a receptionist in a modern downtown office lobby; medium shot, bright natural daylight from tall windows, no visible branding or writing. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʊriɚ/"
       }
     },
     {
       "id": "09",
       "word": "tracking number",
       "chinese": "快递单号",
-      "ipa": "ˈtrækɪŋ ˌnʌmbɚ",
+      "ipa": "/ˈtrækɪŋˌnʌmbɚ/",
       "image": "vocab/online-shopping/09.webp",
       "analysis": {
-        "sense": "The unique code given to a package so you can follow its delivery online.",
-        "definition": "A series of letters and numbers assigned by the carrier that lets the buyer check where a shipment is and when it will arrive.",
-        "examples": [
-          "You can check the tracking number on the carrier's website.",
-          "The seller emailed me the tracking number this morning."
-        ],
-        "forms": [
-          "tracking numbers"
-        ],
-        "wordFamily": [
-          {
-            "word": "track",
-            "pos": "verb",
-            "chinese": "追踪；查物流"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "track 源自古法语 trac（足迹、车辙），number 来自拉丁语 numerus（数目）；tracking number 就是给包裹编的号，顺着号查它的『足迹』。",
-        "mnemonic": "tracking（追踪）+ number（号码）= 顺着这个号就能追踪包裹到哪了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'tracking number' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "网购日常词；发货邮件和订单页里都会给出，查物流时输入它。"
-        },
+        "translation": "快递单号；追踪号码",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国 USPS、UPS、FedEx 都用 tracking number 指包裹单号。",
+          "explanation": "Yes — 'tracking number' is the standard American term used by USPS, UPS, FedEx, and every online store.",
           "evidence": [
-            "USPS 官网的 tracking number 查询框",
-            "发货邮件里的 tracking number 一行"
+            "Shipping confirmation emails say 'Your tracking number is…' with a 'Track package' button.",
+            "People say 'Can you send me the tracking number?' in everyday conversation.",
+            "Same term in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "tracking number",
+            "chinese": "快递单号；追踪号码",
+            "ipa": "/ˈtrækɪŋ ˌnʌmbɚ/",
+            "originalMeaning": "A unique string of letters and numbers that a carrier assigns to a shipment so the sender and buyer can follow its progress and expected delivery online.",
+            "synonyms": [
+              "tracking code",
+              "shipment number"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The seller finally sent me a tracking number, and the package is already in Ohio.",
+              "If you enter the tracking number on the UPS site, it shows the delivery window."
+            ],
+            "historicalEvolution": "From 'track' (to follow the path of) plus 'number'. Carriers began barcode tracking in the 1980s, and the phrase became an everyday word with online shopping in the late 1990s."
+          },
+          {
+            "term": "track a package",
+            "chinese": "追踪包裹",
+            "ipa": "/ˈtræk ə ˈpækɪdʒ/",
+            "originalMeaning": "To check online where a shipment is and when it will arrive, using its tracking number.",
+            "synonyms": [
+              "follow a shipment",
+              "check delivery status"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've been tracking the package all day and it still says out for delivery.",
+              "You can track your package in the app."
+            ],
+            "historicalEvolution": "The verb 'track' (to follow footprints or a trail) dates from the 1500s; its use for following shipments became common in the 1990s with carrier websites."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtræ kɪŋ ˌnʌm bɚ",
-          "fastIpa": "ˈtrækɪŋ ˌnʌmbɚ",
-          "notes": "主重音在 tracking 的第一音节，number 的第一音节带次重音；track 的元音是 /æ/，要张大嘴。"
+          "slowIpa": "/ˈtræ.kɪŋ | ˈnʌm.bɚ/",
+          "fastIpa": "/ˈtrækɪŋˌnʌmbɚ/",
+          "carefulSpeakerGuide": "Four syllables, TRACK-ing NUM-ber, main stress on TRACK. 'Track' has the wide æ of 'cat'. 'Number' has the short ʌ and ends in an r-colored schwa; the b is pronounced.",
+          "fastSpeechFeatures": [
+            "The ng of 'tracking' runs straight into the n of 'number'.",
+            "The 'tr' sounds close to 'chr': /tʃr/."
+          ],
+          "intonationAndChunking": "As a compound: TRACKing number↘. In 'What's the TRACKing number?↘' the fall comes on TRACK.",
+          "keyDifference": "Keep the æ in 'track' open; 'trek-king' is a common learner sound."
         },
-        "usageNotes": "海报标音 ['treekɪŋ 'nʌmber] 把 /æ/ 误标成 ee、词尾误标，本卡订正为 ˈtrækɪŋ ˌnʌmbɚ。⚠️ tracking number 是单号本身，查到的物流状态叫 tracking；单号刚生成时可能几小时后才查得到。"
+        "grammar": {
+          "structure": "Countable compound noun",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "tracking number",
+              "explanation": "Countable: 'a tracking number', 'tracking numbers'. Stress on 'tracking'. Verbs: 'send', 'get', 'enter', 'look up' a tracking number. Related: 'tracking info', 'tracking link'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man standing on his front porch checking his phone with a puzzled look, looking up the street for a delivery truck; medium shot, late-afternoon natural light, phone screen blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtrækɪŋˌnʌmbɚ/"
       }
     },
     {
       "id": "10",
       "word": "stock",
       "chinese": "库存",
-      "ipa": "stɑk",
+      "ipa": "/stɑk/",
       "image": "vocab/online-shopping/10.webp",
       "analysis": {
-        "sense": "The supply of goods a store has available to sell.",
-        "definition": "The quantity of a product kept in a warehouse or store ready for sale; online, whether an item can still be ordered.",
-        "examples": [
-          "We only have three left in stock.",
-          "The store keeps a large stock of winter coats."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [
-          "inventory"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "stock 源自古英语 stocc（树干、木桩），中世纪引申为『储备的物资』，再发展出商店存货的意思；股票义也是从『投入的本钱储备』来的。",
-        "mnemonic": "stock 是仓库里『囤着的货』：有 stock 就能下单，没了就是 out of stock。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'stock' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "购物与商务通用；商品页的 in stock / out of stock 是最常见的搭配。"
-        },
+        "translation": "库存；存货",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商品页固定显示 In Stock 或 Out of Stock。",
+          "explanation": "Yes — 'stock' is the normal word for the goods a store has available, used constantly in phrases like 'in stock' and 'out of stock'; businesses also say 'inventory'.",
           "evidence": [
-            "美国电商商品页的 In Stock 提示",
-            "仓库盘点时说的 stock count"
+            "American product pages say 'In stock', 'Only 3 left in stock', or 'Back in stock'.",
+            "Retail staff say 'Let me check if we have that in stock' or 'check the back'.",
+            "'Inventory' is the more formal American business word; British English uses 'stock' there too.",
+            "Beware the other common sense, shares of a company, as in 'the stock market'."
           ]
         },
+        "terms": [
+          {
+            "term": "stock",
+            "chinese": "库存；存货",
+            "ipa": "/stɑk/",
+            "originalMeaning": "The supply of goods that a store or warehouse has available for sale; as a verb, to keep a product available for sale.",
+            "synonyms": [
+              "inventory",
+              "supply",
+              "merchandise"
+            ],
+            "antonyms": [
+              "shortage"
+            ],
+            "examples": [
+              "We don't have your size on the floor, but there might be more stock in the back.",
+              "Does this store stock gluten-free bread?"
+            ],
+            "historicalEvolution": "From Old English 'stocc' (tree trunk, post). The sense of a store of goods developed in the 1400s, perhaps from the idea of a fund or base supply; the financial sense is separate and later."
+          },
+          {
+            "term": "in stock",
+            "chinese": "有货",
+            "ipa": "/ɪn ˈstɑk/",
+            "originalMeaning": "Available in the store or warehouse and ready to sell or ship now.",
+            "synonyms": [
+              "available",
+              "on hand",
+              "in store"
+            ],
+            "antonyms": [
+              "out of stock",
+              "sold out",
+              "backordered"
+            ],
+            "examples": [
+              "The website says the blue one is in stock at the store near my office.",
+              "We only have two in stock, so I'd grab one now."
+            ],
+            "historicalEvolution": "The fixed phrase dates from the 1600s, from 'stock' meaning a merchant's supply."
+          },
+          {
+            "term": "stock up on",
+            "chinese": "囤货；大量购买",
+            "ipa": "/ˈstɑk ˈʌp ɑn/",
+            "originalMeaning": "To buy a large amount of something so you have plenty for later, often before a storm, a holiday, or a sale ends.",
+            "synonyms": [
+              "load up on",
+              "stockpile",
+              "hoard"
+            ],
+            "antonyms": [
+              "run out of",
+              "run low on"
+            ],
+            "examples": [
+              "Everyone stocked up on water and batteries before the hurricane.",
+              "I stocked up on coffee when it was buy one get one free."
+            ],
+            "historicalEvolution": "The phrasal verb developed from the verb 'stock' (to supply) in the 1800s and is now very common in American speech."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "stɑk",
-          "fastIpa": "stɑk",
-          "notes": "单音节词；元音是开口的 /ɑ/，不要读成 o 的圆唇音。"
+          "slowIpa": "/ˈstɑk/",
+          "fastIpa": "/stɑk/",
+          "carefulSpeakerGuide": "One syllable, STAHK. American English uses the open ɑ of 'father', not the rounded British ɒ. After s, the t is unaspirated and sounds close to d. End with a clear k.",
+          "fastSpeechFeatures": [
+            "In 'in stock' the n of 'in' links straight to s.",
+            "In 'stock up' the k links to the vowel: /stɑˈkʌp/."
+          ],
+          "intonationAndChunking": "In 'Is it in STOCK?↗' the question rises on STOCK. In 'out of STOCK↘' the fall is on STOCK.",
+          "keyDifference": "Use the open American ɑ: 'stahk', not 'stoke' or a rounded 'stawk'."
         },
-        "usageNotes": "海报标音 [stok] 元音标错，本卡订正为 stɑk。⚠️ stock 还可指股票（stocks），在购物语境里是库存；in stock 是有货，out of stock 是缺货。"
+        "grammar": {
+          "structure": "Uncountable noun (also countable for supplies); regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "stock",
+              "explanation": "In the retail sense usually uncountable: 'We have plenty of stock', 'low stock'. Phrases: 'in stock', 'out of stock', 'back in stock', 'take stock' (to assess a situation). Countable 'stocks' means shares in companies or supplies of natural resources."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "stock",
+              "explanation": "stock, stocked, stocked. 'This store stocks organic produce.' 'The fridge is well stocked.' Phrasal verb 'stock up on' (buy a lot of)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a store employee in a warehouse aisle scanning boxes on tall metal shelves with a handheld scanner, pallets of products around her; wide shot, bright industrial lighting, all labels blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/stɑk/"
       }
     },
     {
       "id": "11",
       "word": "out of stock",
       "chinese": "缺货",
-      "ipa": "aʊt əv ˈstɑk",
+      "ipa": "/ˌaʊɾəˈstɑk/",
       "image": "vocab/online-shopping/11.webp",
       "analysis": {
-        "sense": "Not available to buy because the store has sold all of it.",
-        "definition": "A phrase shown on a product page when the item has temporarily run out and cannot be ordered.",
-        "examples": [
-          "The size I want is out of stock.",
-          "This model has been out of stock for weeks."
-        ],
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [
-          "sold out"
-        ],
-        "antonyms": [
-          "in stock"
-        ],
-        "confusables": [],
-        "history": "out of 是『脱离、没有了』，stock 是库存；out of stock 字面就是『库存里没有了』，是零售业固定说法。",
-        "mnemonic": "out of（没了）+ stock（库存）= 库存见底，就是缺货。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'out of stock' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "商品页和客服对话里的固定说法；口语里也说 sold out。"
-        },
+        "translation": "缺货；无货",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商品页缺货时直接显示 Out of Stock。",
+          "explanation": "Yes — 'out of stock' is the standard American phrase on product pages and in stores; in speech people also say 'sold out' or 'they're out of it'.",
           "evidence": [
-            "美国电商商品页的 Out of Stock 标签",
-            "客服回复 temporarily out of stock"
+            "Amazon, Target, and Best Buy label unavailable items 'Out of stock' or 'Temporarily out of stock'.",
+            "Store clerks say 'We're out of that right now' or 'That's sold out'.",
+            "Shoppers can often sign up to be notified when an item is 'back in stock'."
           ]
         },
+        "terms": [
+          {
+            "term": "out of stock",
+            "chinese": "缺货；无货",
+            "ipa": "/ˌaʊt əv ˈstɑk/",
+            "originalMeaning": "Not available for sale at the moment because the store or seller has none left; may be temporary or permanent.",
+            "synonyms": [
+              "sold out",
+              "unavailable",
+              "backordered"
+            ],
+            "antonyms": [
+              "in stock",
+              "available"
+            ],
+            "examples": [
+              "The size I wanted was out of stock, so I signed up for a restock alert.",
+              "Baby formula was out of stock at every store in town for weeks."
+            ],
+            "historicalEvolution": "Formed from 'out of' (lacking) and 'stock' (a merchant's supply); in use since the 1700s and now a fixed label in online retail."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "aʊt əv ˈstɑk",
-          "fastIpa": "aʊt əv ˈstɑk",
-          "notes": "重音落在最后的 stock 上，of 弱读成 /əv/；out 是双元音 /aʊ/。"
+          "slowIpa": "/ˈaʊt | əv | ˈstɑk/",
+          "fastIpa": "/ˌaʊɾəˈstɑk/",
+          "carefulSpeakerGuide": "Three words said as one unit, out-uv-STOCK, with the main stress on STOCK. 'Out' has the 'ow' diphthong. 'Of' is weak, just 'uv' or 'uh'. 'Stock' uses the open American ɑ.",
+          "fastSpeechFeatures": [
+            "The t of 'out' flaps before the vowel of 'of': /aʊɾə/, sounding like 'ow-duh'.",
+            "'Of' often loses its v before s: /ə/."
+          ],
+          "intonationAndChunking": "One chunk with the fall on the last word: out of STOCK↘. As a modifier: 'an OUT-of-stock item', where stress shifts toward OUT.",
+          "keyDifference": "Weaken 'of' and flap the t; saying 'out OF stock' word by word sounds robotic."
         },
-        "usageNotes": "海报标音 [ast əv stok] 把 out 误标成 ast、stock 元音标错，本卡订正为 aʊt əv ˈstɑk。⚠️ out of stock 多指暂时缺货、还会补货；sold out 更偏向卖完不再补。"
+        "grammar": {
+          "structure": "Adjective phrase (prepositional phrase)",
+          "points": [
+            {
+              "label": "Prepositional phrase",
+              "excerpt": "out of stock",
+              "explanation": "Used after 'be' or 'go': 'It's out of stock', 'It went out of stock in an hour'. Hyphenated before a noun: 'out-of-stock items'. The person or store can also be the subject with 'out of': 'We're out of that model'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a disappointed shopper standing in a supermarket aisle in front of a completely empty shelf section, holding an empty basket, with fully stocked shelves on either side; medium-wide shot, bright store lighting, all labels blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌaʊɾəˈstɑk/"
       }
     },
     {
       "id": "12",
       "word": "refund",
       "chinese": "退款",
-      "ipa": "ˈriˌfʌnd",
+      "ipa": "/ˈrifʌnd/",
       "image": "vocab/online-shopping/12.webp",
       "analysis": {
-        "sense": "Money given back to a buyer who returns an item or cancels an order.",
-        "definition": "The amount a store returns to your original payment method when you send something back or a purchase is canceled.",
-        "examples": [
-          "I got a full refund for the damaged shoes.",
-          "Refunds take five to seven business days to appear."
-        ],
-        "forms": [
-          "refunds"
-        ],
-        "wordFamily": [
-          {
-            "word": "refundable",
-            "pos": "adjective",
-            "chinese": "可退款的"
-          },
-          {
-            "word": "non-refundable",
-            "pos": "adjective",
-            "chinese": "不可退款的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "refund 来自拉丁语 refundere，由 re-（回）加 fundere（倾倒）构成，本义是『把倒出去的再倒回来』，钱退回买家手里就是 refund。",
-        "mnemonic": "re-（回来）+ fund（资金）：钱流回你手里，就是退款。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'refund' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物与客服场景的核心词；名词指退回的钱，动词指退款这个动作。"
-        },
+        "translation": "退款",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商家退货政策里 full refund、refund to original payment method 是固定说法。",
+          "explanation": "Yes — 'refund' is the standard word in American stores and online for money given back after a return or cancellation.",
           "evidence": [
-            "美国商家退货页的 refund policy",
-            "银行账单上的 refund 入账记录"
+            "American store policies say 'full refund within 30 days' and 'refunded to your original payment method'.",
+            "Customers ask 'Can I get a refund?' and companies 'issue a refund'.",
+            "The noun is stressed REE-fund; the verb is often re-FUND.",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "refund",
+            "chinese": "退款",
+            "ipa": "/ˈriˌfʌnd/",
+            "originalMeaning": "Money paid back to a customer who returns an item, cancels an order, or was overcharged; as a verb, to give that money back.",
+            "synonyms": [
+              "reimbursement",
+              "money back",
+              "repayment"
+            ],
+            "antonyms": [
+              "charge",
+              "payment"
+            ],
+            "examples": [
+              "The refund showed up on my credit card about five days after the store got the return.",
+              "The airline refunded our tickets after the flight was canceled."
+            ],
+            "historicalEvolution": "From Latin 'refundere' (to pour back), through Old French. The verb meaning to pay back appears in English in the 1500s; the noun followed in the 1800s."
+          },
+          {
+            "term": "full refund",
+            "chinese": "全额退款",
+            "ipa": "/ˈfʊl ˈriˌfʌnd/",
+            "originalMeaning": "Return of the entire amount paid, with no fees or deductions; a common promise in American return policies.",
+            "synonyms": [
+              "money-back guarantee",
+              "complete reimbursement"
+            ],
+            "antonyms": [
+              "partial refund",
+              "store credit"
+            ],
+            "examples": [
+              "If you're not happy, we'll give you a full refund, no questions asked.",
+              "I only got a partial refund because I'd opened the box."
+            ],
+            "historicalEvolution": "A standard retail phrase from the 20th century, often contrasted with 'partial refund' and 'store credit'."
+          },
+          {
+            "term": "issue a refund",
+            "chinese": "办理退款",
+            "ipa": "/ˈɪʃu ə ˈriˌfʌnd/",
+            "originalMeaning": "Of a company, to process and send money back to a customer; formal customer-service wording.",
+            "synonyms": [
+              "process a refund",
+              "refund"
+            ],
+            "antonyms": [
+              "deny a refund"
+            ],
+            "examples": [
+              "Once we receive the item, we'll issue a refund within three business days.",
+              "The seller issued a refund as soon as I sent a photo of the damage."
+            ],
+            "historicalEvolution": "Corporate wording that became standard in American customer-service emails and policies in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈri ˌfʌnd",
-          "fastIpa": "ˈriˌfʌnd",
-          "notes": "名词重音在第一音节，第二音节带次重音；作动词时重音也可落在第二音节。"
+          "slowIpa": "/ˈri.ˌfʌnd/",
+          "fastIpa": "/ˈrifʌnd/",
+          "carefulSpeakerGuide": "Two syllables. Noun: REE-fund, stress on the first. Verb: re-FUND /rɪˈfʌnd/ for many speakers, though some stress the first syllable for both. 'Fund' has the short ʌ of 'fun' and ends in nd.",
+          "fastSpeechFeatures": [
+            "The final d is often unreleased or dropped before a consonant: 'refund policy' → /ˈrifʌn ˈpɑləsi/.",
+            "In 'refunded' the stress is on the second syllable: /rɪˈfʌndɪd/."
+          ],
+          "intonationAndChunking": "In 'I'd like a REfund↘' the noun carries the fall on RE. In 'They reFUNDed me↘' the verb stresses FUND.",
+          "keyDifference": "Start with an American r, lips slightly rounded and tongue not touching the roof, not an l-like sound."
         },
-        "usageNotes": "海报标音 ['ri:fʌnd] 方向接近，本卡规范为 ˈriˌfʌnd。⚠️ refund 是把钱退回原支付方式；换成店内余额叫 store credit，不算真正的 refund，下单前看清退货政策。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "refund",
+              "explanation": "Plural 'refunds'. Patterns: 'get a refund', 'ask for a refund', 'a refund on/for an item', 'a refund of $50'. Do not say 'refund money back'; 'refund' already means pay back."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "refund",
+              "explanation": "refund, refunded, refunded. Patterns: 'refund the money', 'refund someone' ('They refunded me'), 'refund someone the cost'. Adjective 'refundable' and the opposite 'nonrefundable' are common on tickets and deposits."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a customer at a store's returns counter handing over a boxed blender while a smiling clerk processes the transaction on a register terminal; medium shot, bright natural store lighting, no visible text or branding. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrifʌnd/"
       }
     },
     {
       "id": "13",
       "word": "return",
       "chinese": "退货",
-      "ipa": "rɪˈtɝn",
+      "ipa": "/rəˈtɝn/",
       "image": "vocab/online-shopping/13.webp",
       "analysis": {
-        "sense": "Sending an item back to the store, usually to get your money back or exchange it.",
-        "definition": "The act of giving back a purchased product within the store's return window, often with a return label and the original receipt.",
-        "examples": [
-          "I need to return these shoes; they're too small.",
-          "Free returns within 30 days."
-        ],
-        "forms": [
-          "returns"
-        ],
-        "wordFamily": [
-          {
-            "word": "return policy",
-            "pos": "noun",
-            "chinese": "退货政策"
-          },
-          {
-            "word": "return label",
-            "pos": "noun",
-            "chinese": "退货标签"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "return 经古法语 retourner 来自拉丁语 re-（回）加 tornare（转动），本义是『转回来』，商品转回商家手里就是退货。",
-        "mnemonic": "re-（回）+ turn（转）：把商品转回去，就是 return 退货。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'return' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物核心词；名词和动词同形，free returns（免费退货）是美国电商常见卖点。"
-        },
+        "translation": "退货",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国商家普遍提供 30 天左右的 return window（退货期限）。",
+          "explanation": "Yes — 'return' is the everyday American noun and verb for sending or bringing an item back; American stores are known for generous return policies.",
           "evidence": [
-            "美国电商的 free returns 卖点",
-            "包裹里的 return label 退货标签"
+            "Stores have a 'returns' counter and a 'return policy', and online orders come with a prepaid 'return label'.",
+            "Americans say 'I need to return this' or 'make a return'.",
+            "Retail news covers the surge of 'holiday returns' every January.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "return",
+            "chinese": "退货",
+            "ipa": "/rɪˈtɝn/",
+            "originalMeaning": "The act of bringing or sending back something you bought, usually for a refund, store credit, or exchange; also the item sent back.",
+            "synonyms": [
+              "send-back"
+            ],
+            "antonyms": [
+              "purchase",
+              "keep"
+            ],
+            "examples": [
+              "I have three returns to drop off at the UPS store.",
+              "You can return it to any of their stores within 30 days."
+            ],
+            "historicalEvolution": "From Old French 'retorner' (to turn back), from Latin 're-' plus 'tornare' (to turn). The verb is from the 1300s; the retail sense of a returned purchase is from the 1800s."
+          },
+          {
+            "term": "return policy",
+            "chinese": "退货政策",
+            "ipa": "/rɪˈtɝn ˌpɑləsi/",
+            "originalMeaning": "A store's rules about whether, how, and for how long customers can return items, and what they get back.",
+            "synonyms": [
+              "returns policy",
+              "return terms"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Check the return policy before you buy anything on final sale.",
+              "Costco's return policy is famous for being very generous."
+            ],
+            "historicalEvolution": "A standard American retail term since the mid-20th century; British English often says 'returns policy'."
+          },
+          {
+            "term": "return label",
+            "chinese": "退货标签",
+            "ipa": "/rɪˈtɝn ˌleɪbəl/",
+            "originalMeaning": "A shipping label, often prepaid by the seller, that you print or show on your phone to send an item back.",
+            "synonyms": [
+              "prepaid label",
+              "shipping label"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The box came with a return label, so I just taped it up and dropped it off.",
+              "They emailed me a QR code instead of a printed return label."
+            ],
+            "historicalEvolution": "Grew with online shopping in the 2000s; newer services use a QR code scanned at the drop-off point."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈtɝn",
-          "fastIpa": "rɪˈtɝn",
-          "notes": "重音在第二音节；turn 的元音是重读儿化音 /ɝ/，第一音节弱读 /rɪ/。"
+          "slowIpa": "/rɪ.ˈtɝn/",
+          "fastIpa": "/rəˈtɝn/",
+          "carefulSpeakerGuide": "Two syllables, ri-TURN, stress on the second for both noun and verb. The first syllable is weak. 'Turn' has the r-colored vowel ɝ of 'her' and an aspirated t.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces toward /rə/ in fast speech.",
+            "In 'returned it' the d links to the vowel: /rəˈtɝndɪt/."
+          ],
+          "intonationAndChunking": "In 'I need to make a reTURN↘' the fall comes on TURN. In 'return policy' stress TURN and POL.",
+          "keyDifference": "Stress the second syllable and say a full American ɝ: 'ri-TURN', not 'REE-turn' or 'ri-TAN'."
         },
-        "usageNotes": "海报标音 [n 'ts:n] 与实际读音相去甚远，本卡订正为 rɪˈtɝn。⚠️ return 是退货动作，refund 是退回的钱：先 return 商品，商家收到后才 refund。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "return",
+              "explanation": "Plural 'returns'. Patterns: 'make a return', 'process a return', 'returns are accepted within 30 days'. Modifier: 'return window', 'return shipping', 'return policy'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "return",
+              "explanation": "return, returned, returned. Transitive: 'return the shoes', 'return it to the store'. Avoid the redundant 'return back'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman at a shipping store counter handing a taped cardboard box to an employee who scans a code on her phone, a bin of other returned packages behind the counter; medium shot, bright natural indoor light, no visible text or branding. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈtɝn/"
       }
     },
     {
       "id": "14",
       "word": "exchange",
       "chinese": "换货",
-      "ipa": "ɪksˈtʃeɪndʒ",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
       "image": "vocab/online-shopping/14.webp",
       "analysis": {
-        "sense": "Returning an item and getting a different size, color or product instead of your money back.",
-        "definition": "Swapping a purchased item for another one, typically because the size or color was wrong.",
-        "examples": [
-          "Can I exchange this shirt for a medium?",
-          "Exchanges are free within 30 days."
-        ],
-        "forms": [
-          "exchanges"
-        ],
-        "wordFamily": [
-          {
-            "word": "exchange rate",
-            "pos": "noun",
-            "chinese": "汇率"
-          }
-        ],
-        "synonyms": [
-          "swap"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "exchange 经古法语 eschangier 来自拉丁语 ex-（出）加 cambiare（交换、易货），本义就是以物换物，退换货场景里指换一件新的。",
-        "mnemonic": "ex-（换出）+ change（改变）：把手里的换成另一件，就是 exchange。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'exchange' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "购物场景常用；和 return、refund 组成退换货三件套。"
-        },
+        "translation": "换货；调换",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国服装店柜台常设 returns and exchanges 区域。",
+          "explanation": "Yes — 'exchange' is the normal American word for swapping a purchase for a different size, color, or item; stores advertise 'returns and exchanges'.",
           "evidence": [
-            "美国服装店的 returns & exchanges 柜台",
-            "订单页的 exchange for a different size 选项"
+            "American store policies cover 'returns and exchanges', and online stores offer 'free exchanges'.",
+            "Customers say 'I'd like to exchange this for a medium'.",
+            "Same word in British English, which also says 'swap' informally."
           ]
         },
+        "terms": [
+          {
+            "term": "exchange",
+            "chinese": "换货；调换",
+            "ipa": "/ɪksˈtʃeɪndʒ/",
+            "originalMeaning": "The act of giving back a purchased item and receiving a different one instead of money, usually because of size, color, or a defect; also the verb.",
+            "synonyms": [
+              "swap",
+              "trade"
+            ],
+            "antonyms": [
+              "refund"
+            ],
+            "examples": [
+              "The jeans were too tight, so I did an exchange for the next size up.",
+              "Can I exchange this lamp? It doesn't match the room."
+            ],
+            "historicalEvolution": "From Old French 'eschangier', from Latin 'ex-' (out) plus 'cambiare' (to change). It entered English in the 1300s for trading one thing for another; the retail sense is a modern application."
+          },
+          {
+            "term": "exchange it for",
+            "chinese": "把它换成……",
+            "ipa": "/ɪksˈtʃeɪndʒ ɪt fɚ/",
+            "originalMeaning": "To give something back and take a specified other item in its place; the preposition 'for' introduces the new item.",
+            "synonyms": [
+              "swap it for",
+              "trade it in for"
+            ],
+            "antonyms": [
+              "return it for a refund"
+            ],
+            "examples": [
+              "The box was dented, so they let me exchange it for a new one.",
+              "You can exchange it for any item of equal value."
+            ],
+            "historicalEvolution": "The 'exchange X for Y' pattern has been standard since Middle English, the same pattern as 'trade X for Y'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ɪks ˈtʃeɪndʒ",
-          "fastIpa": "ɪksˈtʃeɪndʒ",
-          "notes": "重音在第二音节；中间是 /tʃ/ 的音，词尾 -ge 读 /dʒ/。"
+          "slowIpa": "/ɪks.ˈtʃeɪndʒ/",
+          "fastIpa": "/ɪksˈtʃeɪndʒ/",
+          "carefulSpeakerGuide": "Two syllables, iks-CHANGE, stress on the second. The x is 'ks' and the ch follows it directly. 'Change' rhymes with 'range' and ends in a voiced 'j' sound.",
+          "fastSpeechFeatures": [
+            "The cluster k-s-ch is said smoothly with no vowel inserted.",
+            "The final dʒ links to a following vowel: 'exchange it' → /ɪksˈtʃeɪndʒɪt/."
+          ],
+          "intonationAndChunking": "In 'I'd like to exCHANGE this↘' the stress is on CHANGE. In 'returns and exCHANGes' both nouns get stress.",
+          "keyDifference": "Do not add a vowel in 'ks-ch' ('ek-si-change'), and end with a voiced dʒ."
         },
-        "usageNotes": "海报标音 [ɪks 'tʃeɪndʒ] 方向接近，本卡规范为 ɪksˈtʃeɪndʒ。⚠️ exchange 是换货不退钱，refund 是退钱不要货；另外 exchange rate 是汇率，和换货无关。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "exchange",
+              "explanation": "Plural 'exchanges'. Patterns: 'do/make an exchange', 'an exchange for a different size', 'returns and exchanges'. Other common senses: 'a cultural exchange', 'currency exchange', 'an exchange of ideas'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "exchange",
+              "explanation": "exchange, exchanged, exchanged. Pattern: 'exchange something for something': 'exchange the shirt for a larger one'. With people: 'exchange gifts', 'exchange numbers'. Do not say 'exchange to' a new item."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a customer at a clothing store counter handing back a folded sweater while a clerk holds up the same sweater in a different color for her to compare; medium shot, warm natural store lighting, no visible text or branding. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪksˈtʃeɪndʒ/"
       }
     },
     {
       "id": "15",
       "word": "review",
       "chinese": "评价",
-      "ipa": "rɪˈvju",
+      "ipa": "/rəˈvju/",
       "image": "vocab/online-shopping/15.webp",
       "analysis": {
-        "sense": "A written evaluation by a customer describing their experience with a product, service, or business.",
-        "definition": "A written opinion about a product, service, or business, usually posted online for other customers to read.",
-        "examples": [
-          "I always read the reviews before buying electronics online.",
-          "She left a five-star review saying the shoes fit perfectly."
-        ],
-        "forms": [
-          "reviews",
-          "reviewed",
-          "reviewing"
-        ],
-        "wordFamily": [
-          {
-            "word": "reviewer",
-            "pos": "noun",
-            "chinese": "评论者；影评人"
-          },
-          {
-            "word": "review site",
-            "pos": "noun",
-            "chinese": "点评网站"
-          }
-        ],
-        "synonyms": [
-          "feedback"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "rating"
-        ],
-        "history": "review 经法语 revue 来自拉丁语 revidere『再看一遍』（re-『再』加 videre『看』）：本义是『重新检视』，先用于军队检阅和书刊评论，互联网时代扩展到消费者点评——写评价，本质就是把自己的体验『再看一遍』讲给别人听。",
-        "mnemonic": "re-（再）加 view（看）：把体验在脑子里『再看一遍』，写下来就是 review。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'review' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "日常和正式场合都通用；Yelp、Google 上的顾客评价统称 reviews，是美式消费生活的核心词。"
-        },
+        "translation": "评价；评论",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美国电商和点评网站上的顾客评价统称 reviews。",
+          "explanation": "Yes — 'review' is the standard American word for a customer's written opinion on Amazon, Yelp, Google, and app stores.",
           "evidence": [
-            "Google 和 Yelp 的顾客评价在英美都叫 reviews",
-            "无拼写差异，仅转写符号体系不同"
+            "Americans say 'read the reviews', 'leave a review', and 'it has great reviews'.",
+            "Product pages show 'customer reviews' with star ratings and 'verified purchase' tags.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "review",
+            "chinese": "评价；评论",
+            "ipa": "/rɪˈvju/",
+            "originalMeaning": "A written opinion about a product, service, or business, usually posted online with a star rating for other customers to read; also a critic's evaluation of a film, book, or restaurant.",
+            "synonyms": [
+              "customer feedback",
+              "rating",
+              "write-up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I always sort the reviews by most critical before I buy anything expensive.",
+              "The restaurant got a glowing review in the Times."
+            ],
+            "historicalEvolution": "From Middle French 'revue' (a seeing again), from 'revoir'. It meant a formal inspection in the 1500s, then a critical article in the 1700s; the online customer review spread in the late 1990s."
+          },
+          {
+            "term": "leave a review",
+            "chinese": "留下评价",
+            "ipa": "/ˈliv ə rɪˈvju/",
+            "originalMeaning": "To write and post a review, usually after buying something or using a service; the standard request wording from American businesses.",
+            "synonyms": [
+              "write a review",
+              "post a review",
+              "rate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you enjoyed your stay, please leave us a review on Google.",
+              "I never leave reviews unless something goes really wrong."
+            ],
+            "historicalEvolution": "'Leave' here means to deposit for others, as in 'leave a comment'; the phrase became standard on review platforms in the 2000s."
+          },
+          {
+            "term": "five-star review",
+            "chinese": "五星好评",
+            "ipa": "/ˈfaɪv ˌstɑr rɪˈvju/",
+            "originalMeaning": "A review with the highest possible rating, used as shorthand for strong praise.",
+            "synonyms": [
+              "rave review",
+              "glowing review"
+            ],
+            "antonyms": [
+              "one-star review",
+              "bad review"
+            ],
+            "examples": [
+              "The plumber asked us to give him a five-star review if we were happy.",
+              "The book has thousands of five-star reviews."
+            ],
+            "historicalEvolution": "The star scale goes back to travel guides like Michelin in the early 1900s; online platforms made 'five-star review' an everyday phrase."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rɪ ˈvju",
-          "fastIpa": "rɪˈvju",
-          "notes": "重音在第二音节 -view；第一音节 rɪ 弱读；ju 连读成一个滑音，不要拆成『吉乌』。"
+          "slowIpa": "/rɪ.ˈvju/",
+          "fastIpa": "/rəˈvju/",
+          "carefulSpeakerGuide": "Two syllables, ri-VYOO, stress on the second. The second syllable starts with a voiced v, teeth on the lower lip, followed by 'yoo'. Do not say w.",
+          "fastSpeechFeatures": [
+            "The first syllable reduces to /rə/ in quick speech.",
+            "In 'leave a review' the v of 'leave' links to the weak 'a': /ˈlivə/."
+          ],
+          "intonationAndChunking": "In 'leave us a reVIEW↘' the fall comes on VIEW. In 'five-star review' FIVE and VIEW both carry stress.",
+          "keyDifference": "Make a true v in 'view'; 'ri-wyu' is a common learner sound."
         },
-        "usageNotes": "海报标音 [n'vju:] 把首音节 /rɪ/ 误标成 n，本卡订正为 rɪˈvju。⚠️ review 与 rating 分工：给星是 rating，写文字是 review；实际使用中常连说 ratings and reviews。review 还可作动词，表示核对、审查。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "review",
+              "explanation": "Plural 'reviews'. Patterns: 'a review of/for a product', 'read reviews', 'good/bad/mixed reviews'. With media: 'the film got rave reviews'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "review",
+              "explanation": "review, reviewed, reviewed. 'She reviewed the restaurant on Yelp.' Other senses: 'review a document' (check it carefully), 'review for a test' (study again). The adjective 'well-reviewed' means praised in reviews."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man on a sofa writing a product review on his phone while holding a new pair of wireless headphones in his other hand, a shipping box beside him; medium shot, cozy evening lamp light, phone screen blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈvju/"
       }
     },
     {
       "id": "16",
       "word": "rating",
       "chinese": "评分",
-      "ipa": "ˈreɪtɪŋ",
+      "ipa": "/ˈreɪɾɪŋ/",
       "image": "vocab/online-shopping/16.webp",
       "analysis": {
-        "sense": "A score, often shown as stars or a number, that customers give a product or seller.",
-        "definition": "A score or grade, often shown as stars or a number, that shows how good customers judge something to be.",
-        "examples": [
-          "This jacket has a 4.9 rating from over two thousand buyers.",
-          "Sellers need to keep a high rating to stay on the platform."
-        ],
-        "forms": [
-          "ratings"
-        ],
-        "wordFamily": [
-          {
-            "word": "rate",
-            "pos": "verb",
-            "chinese": "评价；给……打分"
-          }
-        ],
-        "synonyms": [
-          "score"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "review"
-        ],
-        "history": "rating 是 rate 的动名词：rate『估价、评级』义在 15 世纪中叶出现，源头经盎格鲁-法语与拉丁语 rata（固定份额，按比例算出的部分）相关；rating『评级结果』的用法在 16 世纪定型，20 世纪又被广播业拿去指收视率（Crossley ratings），今天 app 里的星级评分是同一逻辑的数字化。",
-        "mnemonic": "rate 是『按比例估价』：把一堆评价按比例算成一个数，就是 rating。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'rating' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "app 界面、商务和日常对话都通用，是评分体系的标准词。"
-        },
+        "translation": "评分；评级",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美式 app 里 a 4.9-star rating 是固定说法，英国同样用 rating 表示星级。",
+          "explanation": "Yes — 'rating' is the normal word for the score customers give, usually stars, and Americans use it for products, sellers, drivers, and restaurants.",
           "evidence": [
-            "美国 Yelp、DoorDash 都用 rating 指星级分",
-            "无英美拼写差异"
+            "Product pages show '4.6 out of 5 stars' as the 'average rating'.",
+            "Rideshare apps give both drivers and riders a 'rating'.",
+            "Americans also use 'rating' for movie classifications (rated PG-13) and credit scores.",
+            "Same in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "rating",
+            "chinese": "评分；评级",
+            "ipa": "/ˈreɪtɪŋ/",
+            "originalMeaning": "A score, usually shown as stars or a number, that indicates how good customers or experts judge something to be; also an official classification, such as a movie's age rating.",
+            "synonyms": [
+              "score",
+              "grade",
+              "star rating"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I won't buy anything with less than a four-star rating.",
+              "My Uber rating dropped after I made a driver wait ten minutes."
+            ],
+            "historicalEvolution": "From the verb 'rate' (to estimate the value of), from Medieval Latin 'rata' (fixed amount). 'Rating' as a classification dates from the 1500s; consumer and online ratings spread in the 20th and 21st centuries."
+          },
+          {
+            "term": "star rating",
+            "chinese": "星级评分",
+            "ipa": "/ˈstɑr ˌreɪtɪŋ/",
+            "originalMeaning": "A rating expressed as a number of stars, usually from one to five.",
+            "synonyms": [
+              "star score"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sort the results by star rating to see the best-reviewed options first.",
+              "The hotel's star rating doesn't always match the guest reviews."
+            ],
+            "historicalEvolution": "Taken from hotel and restaurant guides that awarded stars in the early 1900s and adopted by online shops and apps."
+          },
+          {
+            "term": "highly rated",
+            "chinese": "评价很高的",
+            "ipa": "/ˈhaɪli ˈreɪtɪd/",
+            "originalMeaning": "Given high ratings by many customers or critics; used after a verb ('The app is highly rated') or before a noun ('a highly rated app'), with no hyphen in American style.",
+            "synonyms": [
+              "top-rated",
+              "well-reviewed",
+              "acclaimed"
+            ],
+            "antonyms": [
+              "poorly rated",
+              "low-rated"
+            ],
+            "examples": [
+              "We booked a highly rated taco place near the hotel.",
+              "The app is highly rated, but I found it confusing."
+            ],
+            "historicalEvolution": "Formed from 'highly' plus the past participle 'rated'; very frequent in American consumer writing since the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈreɪ tɪŋ",
-          "fastIpa": "ˈreɪtɪŋ",
-          "notes": "重音在第一音节；eɪ 双元音要滑开；词尾 -ting 美式口语常读成闪音加 ŋ，标音保留 tɪŋ。"
+          "slowIpa": "/ˈreɪ.tɪŋ/",
+          "fastIpa": "/ˈreɪɾɪŋ/",
+          "carefulSpeakerGuide": "Two syllables, RAY-ting, stress on the first. In American speech the t between vowels becomes a quick flap, so it sounds like 'RAY-ding'. End with ng, no hard g.",
+          "fastSpeechFeatures": [
+            "The t is flapped: /ˈreɪɾɪŋ/.",
+            "In 'highly rated' the t of 'rated' is also flapped: /ˈreɪɾɪd/."
+          ],
+          "intonationAndChunking": "In 'a four-star RAting↘' the fall comes on RAY. In 'highly RAted' stress HIGH and RAY.",
+          "keyDifference": "Use the American flap t: 'RAY-ding', not a hard 'RAY-tting'."
         },
-        "usageNotes": "海报标音 ['rettɪŋ] 把双元音 /eɪ/ 误标成 e，本卡订正为 ˈreɪtɪŋ。⚠️ rating 是数字或星级分数，review 是文字评价：4.9 stars 是 rating，写下的那段话是 review。搭配：star rating、average rating。grade 多指成绩或等级，星级评分说 rating。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "rating",
+              "explanation": "Plural 'ratings'. Patterns: 'a rating of 4.5', 'a five-star rating', 'have a high/low rating', 'give something a rating'. Plural 'ratings' also means TV audience figures ('the show's ratings dropped'). Verb 'rate': 'rate the seller', 'rated R'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman sitting in the back seat of a car at the curb, smiling and tapping her phone to rate her ride as the driver waves goodbye through the window; medium shot, bright natural daylight, phone screen blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈreɪɾɪŋ/"
       }
     },
     {
       "id": "17",
       "word": "pre-order",
       "chinese": "预订；预购",
-      "ipa": "ˌpriˈɔrdɚ",
+      "ipa": "/ˈpriˌɔrɾɚ/",
       "image": "vocab/online-shopping/17.webp",
       "analysis": {
-        "sense": "Ordering and often paying for a product before it is officially released, so it ships to you on release day.",
-        "definition": "A purchase made in advance of a product's launch, common for phones, games and books, guaranteeing you a copy when it comes out.",
-        "examples": [
-          "I pre-ordered the new phone two weeks early.",
-          "Pre-orders ship on the release date."
-        ],
-        "forms": [
-          "pre-orders",
-          "pre-ordered",
-          "pre-ordering"
-        ],
-        "wordFamily": [
-          {
-            "word": "order",
-            "pos": "noun",
-            "chinese": "订单；订购"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "pre- 是拉丁语前缀『在……之前』，order 来自拉丁语 ordo（次序、安排）；pre-order 就是在正式发售之前先下单，20 世纪零售业兴起的说法。",
-        "mnemonic": "pre-（提前）+ order（下单）= 提前下单锁定，就是预订。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'pre-order' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "电商与数码产品发售场景常用；连字符可有可无，连写 preorder 也常见。"
-        },
+        "translation": "预订；预购",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国新品发售时 pre-order now 是固定促销语。",
+          "explanation": "Yes — Americans pre-order phones, video games, books, and sneakers all the time; American publications often spell it closed as 'preorder', while many retailers write 'pre-order'.",
           "evidence": [
-            "美国电商新品页的 pre-order 按钮",
-            "游戏发售前的 pre-order bonus"
+            "Apple, Amazon, and game stores invite customers to 'pre-order' or 'preorder' new releases.",
+            "AP style and many U.S. newspapers write 'preorder' without a hyphen.",
+            "Used as both noun ('my pre-order shipped') and verb ('I pre-ordered it').",
+            "Same in British English, which favors the hyphen."
           ]
         },
+        "terms": [
+          {
+            "term": "pre-order",
+            "chinese": "预订；预购",
+            "ipa": "/ˈpriˌɔrdɚ/",
+            "originalMeaning": "An order placed, and often paid for, before a product is released, so it is reserved and ships on or near release day; also the verb, to order in advance.",
+            "synonyms": [
+              "advance order",
+              "reservation"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I pre-ordered the new phone at midnight so it would arrive on launch day.",
+              "My pre-order was canceled because the store ran out of stock."
+            ],
+            "historicalEvolution": "Formed from the prefix 'pre-' (before) plus 'order'. It was used in publishing and retail in the late 20th century and became everyday vocabulary with online game and phone launches in the 2000s."
+          },
+          {
+            "term": "available for pre-order",
+            "chinese": "可预订",
+            "ipa": "/əˈveɪləbəl fɚ ˈpriˌɔrdɚ/",
+            "originalMeaning": "Able to be ordered now even though it has not yet been released; standard retail announcement wording.",
+            "synonyms": [
+              "up for pre-order",
+              "open for pre-orders"
+            ],
+            "antonyms": [
+              "available now",
+              "in stock"
+            ],
+            "examples": [
+              "The author's new novel is available for pre-order and ships in May.",
+              "The console will be available for pre-order starting Friday at 9 a.m."
+            ],
+            "historicalEvolution": "Standard marketing wording from the late 1990s onward, used by bookstores, game publishers, and electronics makers."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌpri ˈɔr dɚ",
-          "fastIpa": "ˌpriˈɔrdɚ",
-          "notes": "主重音在 order 的第一音节，pre- 带次重音；order 的 or 是 /ɔr/，词尾弱读儿化音 /ɚ/。"
+          "slowIpa": "/ˈpri.ˌɔr.dɚ/",
+          "fastIpa": "/ˈpriˌɔrɾɚ/",
+          "carefulSpeakerGuide": "Three syllables, PREE-or-der, main stress on PREE, a second stress on OR. 'Pre' has a long 'ee'. 'Order' has the r-colored 'or' and ends in an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The d in 'order' is often a light flap after r: /ˈɔrɾɚ/.",
+            "In 'pre-ordered it' the d links to the vowel: /ˈpriˌɔrɾɚdɪt/."
+          ],
+          "intonationAndChunking": "Alone: PRE-order↘. In 'It's available for PRE-order↘' the final fall lands on PRE.",
+          "keyDifference": "Keep both r-sounds in 'order' and stress PRE; avoid 'pree-AW-dah'."
         },
-        "usageNotes": "海报标音 [,pri: 'sırder] 中 order 部分误标严重，本卡订正为 ˌpriˈɔrdɚ。⚠️ 海报把 pre-order 译成『预售』不准确：pre-order 是买家提前预订，预售是卖家角度的说法；pre-order 常要先付全款或定金，取消规则下单前看清。"
+        "grammar": {
+          "structure": "Countable noun; also a regular verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "pre-order",
+              "explanation": "Plural 'pre-orders'. Patterns: 'place a pre-order', 'cancel a pre-order', 'pre-orders open Friday', 'available for pre-order'."
+            },
+            {
+              "label": "Regular verb",
+              "excerpt": "pre-order",
+              "explanation": "pre-order, pre-ordered, pre-ordered. Transitive: 'I pre-ordered the game'. Spelled 'preorder' by AP style; either form is acceptable, but be consistent."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a line of excited customers waiting outside an electronics store at dawn on a product launch day, one young man holding his phone with an order confirmation and a coffee; wide shot, early morning natural light, no visible store branding or readable text. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpriˌɔrɾɚ/"
       }
     },
     {
       "id": "18",
       "word": "warranty",
       "chinese": "保修",
-      "ipa": "ˈwɔrənti",
+      "ipa": "/ˈwɔrəni/",
       "image": "vocab/online-shopping/18.webp",
       "analysis": {
-        "sense": "A written promise from the maker or seller to repair or replace a product free of charge if it breaks within a set period.",
-        "definition": "Coverage that comes with a product, usually for one or more years, under which defects are fixed or the item is replaced at no cost.",
-        "examples": [
-          "The laptop comes with a one-year warranty.",
-          "Is the screen still under warranty?"
-        ],
-        "forms": [
-          "warranties"
-        ],
-        "wordFamily": [
-          {
-            "word": "extended warranty",
-            "pos": "noun",
-            "chinese": "延保"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "warranty 经古法语 warantie 来自日耳曼语的『担保、保证』，和 guarantee 是亲戚；现代指厂家对产品质量的书面承诺。",
-        "mnemonic": "warranty 是厂家拍胸脯的『保证书』：保修期内坏了它负责修或换。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'warranty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "购物与售后场景通用；电子产品、家电、汽车都带 warranty。"
-        },
+        "translation": "保修；保修单",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国商品说明里 limited warranty、under warranty 是固定说法。",
+          "status": "american",
+          "explanation": "Yes — 'warranty' is the standard American word for a manufacturer's or seller's promise to repair or replace a defective product; British consumers more often say 'guarantee'.",
           "evidence": [
-            "美国电子产品的一年 limited warranty",
-            "客服问的 Is it under warranty?"
+            "American electronics come with a 'one-year limited warranty', and stores sell 'extended warranties' at checkout.",
+            "People say 'It's still under warranty' when something breaks.",
+            "British English uses 'guarantee' for the same everyday promise, with 'warranty' more for cars and contracts."
           ]
         },
+        "terms": [
+          {
+            "term": "warranty",
+            "chinese": "保修；保修单",
+            "ipa": "/ˈwɔrənti/",
+            "originalMeaning": "A written promise from a manufacturer or seller to repair or replace a product free of charge if it develops a defect within a set period.",
+            "synonyms": [
+              "guarantee",
+              "coverage",
+              "protection plan"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The laptop comes with a one-year warranty that covers parts and labor.",
+              "Opening the case yourself will void the warranty."
+            ],
+            "historicalEvolution": "From Old North French 'warantie', a form of 'garantie' (guarantee), of Germanic origin. In the 1300s it was a legal promise about land; the consumer-product sense dates from the 19th and 20th centuries."
+          },
+          {
+            "term": "under warranty",
+            "chinese": "在保修期内",
+            "ipa": "/ˈʌndɚ ˈwɔrənti/",
+            "originalMeaning": "Still covered by a warranty, so repairs or replacement are free.",
+            "synonyms": [
+              "covered",
+              "in warranty"
+            ],
+            "antonyms": [
+              "out of warranty"
+            ],
+            "examples": [
+              "My headphones stopped charging, but luckily they're still under warranty.",
+              "The fridge is still under warranty, so the repair should be free."
+            ],
+            "historicalEvolution": "A fixed prepositional phrase from the 20th century, parallel to 'under contract' and 'under guarantee'."
+          },
+          {
+            "term": "extended warranty",
+            "chinese": "延长保修",
+            "ipa": "/ɪkˈstɛndɪd ˈwɔrənti/",
+            "originalMeaning": "Optional extra coverage, sold for a fee, that lasts beyond the manufacturer's standard warranty.",
+            "synonyms": [
+              "protection plan",
+              "service contract"
+            ],
+            "antonyms": [
+              "standard warranty"
+            ],
+            "examples": [
+              "The cashier tried to sell me a three-year extended warranty on a $30 toaster.",
+              "Consumer experts say extended warranties are rarely worth it."
+            ],
+            "historicalEvolution": "Retailers popularized extended warranties in the U.S. in the 1980s as a profitable add-on to electronics and appliance sales."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɔ rən ti",
-          "fastIpa": "ˈwɔrənti",
-          "notes": "重音在第一音节；第一音节元音是 /ɔ/，中间音节弱读 /rən/。"
+          "slowIpa": "/ˈwɔr.ən.ti/",
+          "fastIpa": "/ˈwɔrəni/",
+          "carefulSpeakerGuide": "Three syllables, WOR-un-tee, stress on the first. Start with rounded lips for w, then the r-colored 'or'; many Americans say /ˈwɑr-/ instead. The middle is a weak schwa. The end is 'tee'.",
+          "fastSpeechFeatures": [
+            "The t after n is often dropped: /ˈwɔrəni/, sounding like 'WOR-uh-nee'.",
+            "In 'under warranty' the r of 'under' links to the w."
+          ],
+          "intonationAndChunking": "In 'It's still under WARranty↘' the fall comes on WAR. In 'extended WARranty↘' stress TEN and WAR.",
+          "keyDifference": "Start with a rounded w, not v, and keep the r after it; avoid 'va-ran-ty' or 'wo-ren-tee' with even stress."
         },
-        "usageNotes": "海报标音 ['worenti] 元音标错，本卡订正为 ˈwɔrənti。⚠️ warranty 是厂家保修承诺，人为损坏通常不在保修内；结账时推销的 extended warranty（延保）要另外付费，看清再买。guarantee 更泛指保证、担保，厂家保修承诺说 warranty。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "warranty",
+              "explanation": "Plural 'warranties'. Patterns: 'a two-year warranty on/for the product', 'under warranty', 'out of warranty', 'void the warranty', 'file a warranty claim'. Related verb 'warrant' (to justify) has drifted to a different meaning."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a repair technician at a service counter opening a broken laptop while the customer watches, a new replacement box waiting on the counter beside them; medium shot, bright natural shop lighting, no visible text or branding. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɔrəni/"
       }
     },
     {
       "id": "19",
       "word": "merchant",
       "chinese": "商家",
-      "ipa": "ˈmɝtʃənt",
+      "ipa": "/ˈmɝtʃənt/",
       "image": "vocab/online-shopping/19.webp",
       "analysis": {
-        "sense": "A person or business that buys and sells goods, especially in large quantities or as a trade.",
-        "definition": "A merchant is a person or company whose business is buying and selling goods; in everyday speech it can also mean the seller or store you bought from.",
-        "examples": [
-          "She is a wine merchant with shops in three cities.",
-          "Local merchants support the farmers market."
-        ],
-        "forms": [
-          "merchants"
-        ],
-        "wordFamily": [
-          {
-            "word": "merchandise",
-            "pos": "noun",
-            "chinese": "商品；货品"
-          },
-          {
-            "word": "merchant services",
-            "pos": "noun",
-            "chinese": "商户（支付）服务"
-          }
-        ],
-        "synonyms": [
-          "seller",
-          "vendor"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "merchant 来自中古英语 marchant，经盎格鲁-法语来自俗拉丁语 *mercatant-（动词 mercatare『做买卖』的现在分词），再往上是拉丁语 mercari『交易』、merx『货物』——和 market、merchandise 是同一个『买卖』家族。",
-        "mnemonic": "merchant 和 market 是亲戚：都是拉丁语『买卖（merx 货物）』家族里的人——在 market 里卖货的人就是 merchant。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about online shopping showing the English word 'merchant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "偏商务和书面用语：指以买卖为业的人或商家；日常口语里指具体店铺更常说 the store，指卖家说 seller。"
-        },
+        "translation": "商家；商户",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用；美国支付行业固定说法 merchant account（商户账户）、电商文件里的 merchant（商家）都是标准用法。",
+          "explanation": "Yes — but in everyday American shopping talk people say 'seller', 'store', or 'retailer'; 'merchant' sounds formal and appears mainly in payments and banking contexts, or in the historical sense of a trader.",
           "evidence": [
-            "美国支付行业的 merchant account（商户账户）是固定说法",
-            "电商结账页的 merchant（商家）信息栏"
+            "Credit card statements and payment processors refer to the 'merchant', as in 'merchant fees' and 'merchant account'.",
+            "Amazon and eBay pages say 'third-party seller' or 'sold by', not 'merchant', in customer-facing text.",
+            "The historical sense survives in phrases like 'merchant ship' and Shakespeare's 'The Merchant of Venice'."
           ]
         },
+        "terms": [
+          {
+            "term": "merchant",
+            "chinese": "商家；商户",
+            "ipa": "/ˈmɝtʃənt/",
+            "originalMeaning": "A person or business that sells goods; in modern American usage, especially a business viewed from a payment system's side, such as the store that receives your card payment. Formal register.",
+            "synonyms": [
+              "seller",
+              "retailer",
+              "vendor",
+              "trader"
+            ],
+            "antonyms": [
+              "customer",
+              "buyer"
+            ],
+            "examples": [
+              "If the charge looks wrong, contact the merchant before you dispute it with your bank.",
+              "Local merchants complained that the road construction was hurting business."
+            ],
+            "historicalEvolution": "From Old French 'marchant', from Vulgar Latin 'mercatantem', related to Latin 'mercari' (to trade). It meant a wholesale trader in the 1200s; the payments sense grew with credit cards in the 20th century."
+          },
+          {
+            "term": "merchant account",
+            "chinese": "商户账户",
+            "ipa": "/ˈmɝtʃənt əˌkaʊnt/",
+            "originalMeaning": "A business bank account that allows a company to accept credit and debit card payments; a payments-industry term.",
+            "synonyms": [
+              "payment account"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You need a merchant account before your store can take credit cards.",
+              "Services like Square let small businesses skip setting up a traditional merchant account."
+            ],
+            "historicalEvolution": "A banking term from the spread of credit cards in the 1960s and 1970s, now common in e-commerce setup guides."
+          },
+          {
+            "term": "merchant fee",
+            "chinese": "商户手续费",
+            "ipa": "/ˈmɝtʃənt ˌfi/",
+            "originalMeaning": "The fee a card network or payment processor charges a business for each card transaction, usually a small percentage.",
+            "synonyms": [
+              "processing fee",
+              "swipe fee",
+              "transaction fee"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some small shops add a surcharge to cover merchant fees.",
+              "The coffee shop has a $5 card minimum because of merchant fees."
+            ],
+            "historicalEvolution": "Common in American business and news writing since the late 20th century, often called 'swipe fees' in the press."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɝ tʃənt",
-          "fastIpa": "ˈmɝtʃənt",
-          "notes": "重音在第一音节；第一音节是重读儿化音 /ɝ/；中间 tʃ 是『吃』的近似音，不要读成 mɝ-kənt。"
+          "slowIpa": "/ˈmɝ.tʃənt/",
+          "fastIpa": "/ˈmɝtʃənt/",
+          "carefulSpeakerGuide": "Two syllables, MUR-chunt, stress on the first. The first vowel is the r-colored ɝ of 'her', not 'mar'. The second syllable is a weak schwa plus nt.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottalized: /ˈmɝtʃən(t)/.",
+            "In 'merchant account' the t can flap or link: /ˈmɝtʃənəˈkaʊnt/."
+          ],
+          "intonationAndChunking": "Alone: MERchant↘. In 'contact the MERchant↘' the noun takes the fall.",
+          "keyDifference": "Say the first syllable with American ɝ ('mur'), not 'mah-chant' or 'mer-CHANT'."
         },
-        "usageNotes": "海报标音 ['mə:tʃent] 把重读儿化音误标，本卡订正为 ˈmɝtʃənt。⚠️ 在美国购物 app 界面上你几乎看不到 merchant，店铺就叫 store、卖家叫 seller；merchant 主要出现在商务文件和支付语境里，如 merchant account。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "merchant",
+              "explanation": "Plural 'merchants'. Common modifiers: 'local merchants', 'online merchants'. Used as a modifier itself: 'merchant account', 'merchant fee', 'merchant services', 'merchant ship'. Related: 'merchandise' (goods for sale), 'merch' (informal, band or brand goods)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a small boutique owner behind her shop counter handing a paper bag to a customer who has just tapped a card on a payment terminal; medium shot, warm natural light from the shop window, no visible text or branding. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɝtʃənt/"
       }
     }
   ]

@@ -13,1480 +13,2519 @@
       "id": "01",
       "word": "push",
       "chinese": "推",
-      "ipa": "pʊʃ",
+      "ipa": "/pʊʃ/",
       "image": "vocab/common-actions/01.webp",
       "analysis": {
-        "sense": "To press against something so it moves away from you.",
-        "definition": "To apply force to an object so it moves away from the person pushing; the opposite of pull, and the word printed on doors everywhere.",
-        "examples": [
-          "Push the door — it doesn't pull open.",
-          "She pushed the stroller up the hill."
-        ],
-        "forms": [
-          "pushes",
-          "pushed",
-          "pushing"
-        ],
-        "wordFamily": [
-          {
-            "word": "push-up",
-            "pos": "noun",
-            "chinese": "俯卧撑"
-          },
-          {
-            "word": "pushy",
-            "pos": "adjective",
-            "chinese": "咄咄逼人的"
-          }
-        ],
-        "synonyms": [
-          "shove"
-        ],
-        "antonyms": [
-          "pull"
-        ],
-        "confusables": [
-          "bush"
-        ],
-        "history": "源自拉丁语 pulsare（敲打、推动），经古法语 pousser 进入英语。门上的 PUSH 标识是英语世界最常见的单词之一。",
-        "mnemonic": "push 是把东西推离自己：门上写 PUSH 就推，别拉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'push' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词之一；push-up（俯卧撑）是健身固定词。"
-        },
+        "translation": "推；按",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；u 读短音 /ʊ/。",
+          "explanation": "Yes — 'push' is the everyday word in American and British English for pressing something so it moves away from you.",
           "evidence": [
-            "美国公共场所门上 PUSH 标识",
-            "健身词 push-up"
+            "It is the standard label on US doors and on buttons, as in push-button phones and push notifications.",
+            "Americans also say 'press' for buttons, but 'push' is equally common in speech for buttons and doors.",
+            "Neutral register; fine in any situation."
           ]
         },
+        "terms": [
+          {
+            "term": "push",
+            "chinese": "推；按",
+            "ipa": "/pʊʃ/",
+            "originalMeaning": "To use force, usually with the hands or body, to make something move away from you; also to press a button or key. Neutral everyday verb.",
+            "synonyms": [
+              "shove",
+              "press",
+              "nudge",
+              "thrust"
+            ],
+            "antonyms": [
+              "pull",
+              "drag"
+            ],
+            "examples": [
+              "Can you push the stroller for a while? My arms are tired.",
+              "Just push the red button and the machine will start."
+            ],
+            "historicalEvolution": "From Old French 'pousser' (to push, thrust), from Latin 'pulsare' (to beat, strike), a frequentative of 'pellere' (to drive). It entered English around 1300 and kept the core sense of driving something forward by pressure."
+          },
+          {
+            "term": "push for",
+            "chinese": "力争；极力要求",
+            "ipa": "/ˈpʊʃ fɚ/",
+            "originalMeaning": "To try hard and persistently to get something, especially a change, decision or benefit. Common in news, politics and the workplace.",
+            "synonyms": [
+              "press for",
+              "lobby for",
+              "campaign for",
+              "fight for"
+            ],
+            "antonyms": [
+              "oppose",
+              "resist"
+            ],
+            "examples": [
+              "Parents are pushing for later school start times.",
+              "She pushed for a raise after landing the company's biggest client."
+            ],
+            "historicalEvolution": "A figurative extension of physical pushing to applying pressure on people or institutions, established in the 1800s; 'for' marks the goal."
+          },
+          {
+            "term": "push back",
+            "chinese": "反对；抵制；推迟",
+            "ipa": "/ˌpʊʃ ˈbæk/",
+            "originalMeaning": "To resist or object to an idea, plan or demand; also to move an event to a later time. Very common in American workplace talk.",
+            "synonyms": [
+              "resist",
+              "object",
+              "postpone",
+              "delay"
+            ],
+            "antonyms": [
+              "go along with",
+              "move up"
+            ],
+            "examples": [
+              "The team pushed back on the new deadline because it wasn't realistic.",
+              "The launch got pushed back to March."
+            ],
+            "historicalEvolution": "Literal 'push back' (force something backward) gave the military sense of driving an enemy back; the 'resist' and 'postpone' senses spread in American business English in the late 1900s, along with the noun 'pushback'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pʊʃ",
-          "fastIpa": "pʊʃ",
-          "notes": "单音节，u 读短促的 /ʊ/，结尾 sh 读 /ʃ/。海报标音字形失真，这里按美式标音。"
+          "slowIpa": "/pʊʃ/",
+          "fastIpa": "/pʊʃ/",
+          "carefulSpeakerGuide": "One syllable: PUSH. The vowel is the short, relaxed 'oo' of 'book', not the long 'oo' of 'food'. End with a clear 'sh' and no extra vowel after it.",
+          "fastSpeechFeatures": [
+            "In 'push it' the 'sh' links straight into the next vowel: /ˈpʊʃɪt/.",
+            "In 'push back' the vowel stays short and 'back' takes the stronger stress: /ˌpʊʃ ˈbæk/."
+          ],
+          "intonationAndChunking": "In 'push the BUTton' the main stress moves to the object; in the phrasal verb 'push BACK' the particle carries the stress.",
+          "keyDifference": "Use the short 'book' vowel /ʊ/, not /u/ as in 'pool', and don't add a vowel after the final 'sh'."
         },
-        "usageNotes": "海报 gloss『推』正确。与 pull 成对：push away（推开）、push-ups（俯卧撑）。push 还可指『催促、逼迫』（Don't push me 别逼我）。"
+        "grammar": {
+          "structure": "Regular verb (transitive and intransitive); also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "push",
+              "explanation": "Forms: push, pushes, pushed, pushing. Transitive ('push the cart') or intransitive ('Don't push!'). Patterns: 'push something open', 'push someone to do something' (pressure them), 'push for something'. Noun: 'a push' (give the door a push). Adjective 'pushy' means annoyingly insistent."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young father pushing a stroller up a gentle slope on a tree-lined suburban sidewalk, arms extended and leaning forward; medium-wide side view, warm late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pʊʃ/"
       }
     },
     {
       "id": "02",
       "word": "pull",
       "chinese": "拉",
-      "ipa": "pʊl",
+      "ipa": "/pʊɫ/",
       "image": "vocab/common-actions/02.webp",
       "analysis": {
-        "sense": "To draw something toward you or in the direction you are moving.",
-        "definition": "To exert force on an object so it moves toward you; the opposite of push, printed on doors that open toward you.",
-        "examples": [
-          "Pull the handle toward you to open it.",
-          "He pulled the suitcase behind him."
-        ],
-        "forms": [
-          "pulls",
-          "pulled",
-          "pulling"
-        ],
-        "wordFamily": [
-          {
-            "word": "pull-up",
-            "pos": "noun",
-            "chinese": "引体向上"
-          },
-          {
-            "word": "pullover",
-            "pos": "noun",
-            "chinese": "套头毛衣"
-          }
-        ],
-        "synonyms": [
-          "drag",
-          "tug"
-        ],
-        "antonyms": [
-          "push"
-        ],
-        "confusables": [
-          "pool"
-        ],
-        "history": "源自古英语 pullian（拉、拔），是英语本土词。pull-up（引体向上）就是把身体『拉』上去。",
-        "mnemonic": "pull 是把东西拉向自己：门上写 PULL 就往怀里拉。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'pull' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词之一。"
-        },
+        "translation": "拉；拽",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；u 读短音 /ʊ/，与 pool 的长音 /u/ 不同。",
+          "explanation": "Yes — 'pull' is the ordinary word everywhere English is spoken for drawing something toward you.",
           "evidence": [
-            "美国公共场所门上 PULL 标识",
-            "健身词 pull-up"
+            "It is the standard label on US doors that open toward you.",
+            "It also drives many everyday American phrasal verbs, such as pull over, pull up and pull off.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "pull",
+            "chinese": "拉；拽",
+            "ipa": "/pʊl/",
+            "originalMeaning": "To hold something and use force to move it toward you or along behind you. Neutral everyday verb.",
+            "synonyms": [
+              "tug",
+              "drag",
+              "draw",
+              "yank"
+            ],
+            "antonyms": [
+              "push",
+              "shove"
+            ],
+            "examples": [
+              "Pull the drawer all the way out to find the batteries.",
+              "My dog pulls on the leash every time he sees a squirrel."
+            ],
+            "historicalEvolution": "From Old English 'pullian' (to pluck, snatch), of uncertain further origin. The general sense 'draw toward oneself with force' was established by the 1300s."
+          },
+          {
+            "term": "pull over",
+            "chinese": "靠边停车",
+            "ipa": "/ˌpʊl ˈoʊvɚ/",
+            "originalMeaning": "To drive a vehicle to the side of the road and stop; 'get pulled over' means to be stopped by the police. Everyday American driving vocabulary.",
+            "synonyms": [
+              "stop",
+              "pull off the road"
+            ],
+            "antonyms": [
+              "pull out",
+              "drive on"
+            ],
+            "examples": [
+              "Pull over at the next gas station so I can use the restroom.",
+              "He got pulled over for speeding on the way to work."
+            ],
+            "historicalEvolution": "Originally of drawing a horse and carriage to the side; transferred to cars in the 1900s, and the police sense became especially common in American English."
+          },
+          {
+            "term": "pull off",
+            "chinese": "成功完成（难事）",
+            "ipa": "/ˌpʊl ˈɔf/",
+            "originalMeaning": "To succeed in doing something difficult or unexpected. Informal; also 'pull off a look' means to wear something bold and look good in it.",
+            "synonyms": [
+              "manage",
+              "accomplish",
+              "carry off",
+              "nail"
+            ],
+            "antonyms": [
+              "fail",
+              "botch"
+            ],
+            "examples": [
+              "I can't believe we pulled off a surprise party without her finding out.",
+              "Not everyone can pull off bright yellow pants."
+            ],
+            "historicalEvolution": "From the literal 'pull off' (remove by pulling); the 'succeed' sense, first used of winning races and prizes, developed in the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pʊl",
-          "fastIpa": "pʊl",
-          "notes": "单音节，u 读短促的 /ʊ/，别读成 pool 的 /u/。海报标音方向对，与美式标音一致。"
+          "slowIpa": "/pʊl/",
+          "fastIpa": "/pʊɫ/",
+          "carefulSpeakerGuide": "One syllable: PULL. Short 'book' vowel, then a dark 'l' made with the back of the tongue raised. Don't turn the 'l' into 'o' or drop it.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /pʊɫ/.",
+            "Before a vowel it links across: 'pull over' sounds like /pʊˈloʊvɚ/."
+          ],
+          "intonationAndChunking": "In phrasal verbs the particle is stressed: 'pull OVer', 'pull OFF'. Alone: PULL↘.",
+          "keyDifference": "Keep the vowel short /ʊ/ (not 'pool') and finish with a real dark 'l' instead of an 'o' sound."
         },
-        "usageNotes": "海报 gloss『拉』正确。与 push 成对。pull 还可指肌肉拉伤（pull a muscle 拉伤肌肉）、拔牙（pull a tooth）。"
+        "grammar": {
+          "structure": "Regular verb (transitive and intransitive); also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "pull",
+              "explanation": "Forms: pull, pulls, pulled, pulling. Transitive ('pull the rope') and intransitive ('pull harder'). Many phrasal verbs: pull over, pull up (arrive and stop), pull off, pull through (recover). Noun: 'a pull' (a tug; also influence, as in 'She has a lot of pull with the boss')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman pulling a heavy rolling suitcase behind her across a bright airport terminal floor, her arm stretched back holding the handle; medium side shot, soft daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pʊɫ/"
       }
     },
     {
       "id": "03",
       "word": "cut",
       "chinese": "切；割",
-      "ipa": "kʌt",
+      "ipa": "/kʌʔ/",
       "image": "vocab/common-actions/03.webp",
       "analysis": {
-        "sense": "To divide or open something with a sharp tool like a knife or scissors.",
-        "definition": "To use a sharp edge to slice into or through something — food, paper, hair; one of the most basic kitchen and everyday verbs.",
-        "examples": [
-          "Cut the onion into small pieces.",
-          "Can you cut this paper in half for me?"
-        ],
-        "forms": [
-          "cuts",
-          "cut",
-          "cutting"
-        ],
-        "wordFamily": [
-          {
-            "word": "cutter",
-            "pos": "noun",
-            "chinese": "切刀；切割工具"
-          },
-          {
-            "word": "haircut",
-            "pos": "noun",
-            "chinese": "理发；发型"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cat"
-        ],
-        "history": "源自中古英语 cutten（切），来源不完全确定，可能与斯堪的纳维亚语有关；动词三态同形 cut-cut-cut，是英语里最常用的『切』。",
-        "mnemonic": "cut 短促有力，就像刀落下的一瞬间：一下切开。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'cut' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "厨房与日常最高频动词之一。"
-        },
+        "translation": "切；割；剪",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；三态同形。",
+          "explanation": "Yes — 'cut' is the basic word in all varieties of English for dividing something with a blade.",
           "evidence": [
-            "美国食谱 cut into pieces",
-            "日常说法 cut it out（别闹了）"
+            "Americans use it for food, paper, hair and wounds alike ('get a haircut', 'cut yourself').",
+            "It is also very common figuratively: cut costs, cut class, cut in line.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "cut",
+            "chinese": "切；割；剪",
+            "ipa": "/kʌt/",
+            "originalMeaning": "To divide, open, shorten or remove part of something with a knife, scissors or another sharp edge. Neutral everyday verb.",
+            "synonyms": [
+              "slice",
+              "chop",
+              "trim",
+              "snip"
+            ],
+            "antonyms": [
+              "join",
+              "attach"
+            ],
+            "examples": [
+              "Cut the sandwich in half so the kids can share it.",
+              "I cut my finger opening a can of tuna."
+            ],
+            "historicalEvolution": "Middle English 'cutten', probably from a Scandinavian source; it largely replaced Old English words such as 'snīþan' and 'ceorfan' (carve) as the general word for cutting."
+          },
+          {
+            "term": "cut back on",
+            "chinese": "减少；削减",
+            "ipa": "/ˌkʌt ˈbæk ɑn/",
+            "originalMeaning": "To reduce how much of something you use, eat, spend or do. Everyday and common in health and money talk.",
+            "synonyms": [
+              "reduce",
+              "cut down on",
+              "scale back"
+            ],
+            "antonyms": [
+              "increase",
+              "step up"
+            ],
+            "examples": [
+              "I'm trying to cut back on sugar this month.",
+              "The company cut back on travel to save money."
+            ],
+            "historicalEvolution": "From the gardening sense 'cut back' (prune a plant), extended in the 1900s to reducing spending and consumption."
+          },
+          {
+            "term": "cut corners",
+            "chinese": "偷工减料；走捷径",
+            "ipa": "/ˌkʌt ˈkɔrnɚz/",
+            "originalMeaning": "To do something cheaply or carelessly to save time or money, often lowering quality or safety. Literally, to take a shorter route by not going all the way around a corner.",
+            "synonyms": [
+              "skimp",
+              "take shortcuts",
+              "do a sloppy job"
+            ],
+            "antonyms": [
+              "go the extra mile",
+              "do it by the book"
+            ],
+            "examples": [
+              "The contractor cut corners, and now the roof leaks.",
+              "Don't cut corners on safety gear."
+            ],
+            "historicalEvolution": "From the literal idea of cutting across a corner instead of going around it; the figurative sense of saving effort at the cost of quality was common by the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kʌt",
-          "fastIpa": "kʌt",
-          "notes": "单音节；/ʌ/ 是短促的中央元音，别读成『卡特』的 /ɑ/。海报标音方向对，与美式标音一致。"
+          "slowIpa": "/kʌt/",
+          "fastIpa": "/kʌʔ/",
+          "carefulSpeakerGuide": "One syllable: CUT, with the short 'uh' vowel. The final t is usually held, not released with a puff, and never followed by an extra vowel.",
+          "fastSpeechFeatures": [
+            "Final t often becomes a glottal stop: 'cut' /kʌʔ/.",
+            "Between vowels the t flaps: 'cut it out' /ˌkʌɾɪˈɾaʊt/."
+          ],
+          "intonationAndChunking": "In 'cut it OUT' and 'cut BACK on' the particle takes the stress; in 'cut CORners' the noun does.",
+          "keyDifference": "Use /ʌ/, not /a/ as in 'cart', and stop the t cleanly instead of saying 'cut-uh'."
         },
-        "usageNotes": "海报 gloss『切』正确，《常见动作》里收的是动词义。⚠️ cut 作名词是『割伤』（a paper cut 纸割伤），见《常见外伤》《各种创伤》；动词三态同形：cut, cut, cut。cut 还可指『剪头发』（get a haircut 理发）、『削减』（cut costs）。 ⚠️ 海报上只标『切』，中文释义写作『切；割』，多出的『割』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Irregular verb (cut–cut–cut); also a countable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "cut",
+              "explanation": "Forms: cut, cuts, cut (past), cut (past participle), cutting (double t). Past and present look the same, so context shows the tense: 'I cut my hair yesterday.' Patterns: 'cut something in half / into pieces', 'cut yourself'. Noun: 'a cut' (a wound, a share, a reduction)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: close-up of hands cutting a ripe red bell pepper into strips with a chef's knife on a wooden cutting board in a home kitchen; shallow depth of field, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʌʔ/"
       }
     },
     {
       "id": "04",
       "word": "run",
       "chinese": "跑",
-      "ipa": "rʌn",
+      "ipa": "/rʌn/",
       "image": "vocab/common-actions/04.webp",
       "analysis": {
-        "sense": "To move fast on foot, faster than walking, with both feet off the ground at times.",
-        "definition": "To move at a speed faster than a walk, by taking quick steps; also to operate a machine or business, or for liquid to flow.",
-        "examples": [
-          "She runs five miles every morning.",
-          "We had to run to catch the bus."
-        ],
-        "forms": [
-          "runs",
-          "ran",
-          "run",
-          "running"
-        ],
-        "wordFamily": [
-          {
-            "word": "runner",
-            "pos": "noun",
-            "chinese": "跑步者"
-          },
-          {
-            "word": "running",
-            "pos": "noun",
-            "chinese": "跑步"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 rinnan/iernan（跑、流淌）。过去式 ran、过去分词 run，三态元音轮换。",
-        "mnemonic": "run-ran-run：元音先变成 a、再变回 u，像冲刺出去又收回来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'run' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频动词之一；义项极多，靠搭配区分。"
-        },
+        "translation": "跑；奔跑",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；过去式 ran。",
+          "explanation": "Yes — 'run' is the standard word in all English for moving fast on foot.",
           "evidence": [
-            "美国日常 go for a run（去跑步）",
-            "run a business（经营生意）"
+            "Americans say 'go for a run' or 'go running' for jogging as exercise.",
+            "It is one of the most polysemous verbs in American English: run a business, run errands, run late.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "run",
+            "chinese": "跑；奔跑",
+            "ipa": "/rʌn/",
+            "originalMeaning": "To move on foot faster than walking, with both feet off the ground for a moment in each stride. Neutral; it also has many extended senses such as manage or operate.",
+            "synonyms": [
+              "sprint",
+              "jog",
+              "dash",
+              "race"
+            ],
+            "antonyms": [
+              "walk",
+              "stroll"
+            ],
+            "examples": [
+              "I run three miles before work most mornings.",
+              "We had to run to catch the bus."
+            ],
+            "historicalEvolution": "From Old English 'rinnan' and Old Norse 'rinna' (to flow, run), with the vowel later reshaped. Its many extended senses (machines running, rivers running, running a company) grew out of the idea of continuous movement."
+          },
+          {
+            "term": "run out of",
+            "chinese": "用完；耗尽",
+            "ipa": "/ˌrʌn ˈaʊt əv/",
+            "originalMeaning": "To use all of something so that none is left. Extremely common in everyday speech.",
+            "synonyms": [
+              "use up",
+              "exhaust",
+              "be out of"
+            ],
+            "antonyms": [
+              "stock up on",
+              "have plenty of"
+            ],
+            "examples": [
+              "We ran out of milk, so I'll stop at the store.",
+              "My phone is about to run out of battery."
+            ],
+            "historicalEvolution": "From 'run out' meaning to flow out or come to an end, as sand runs out of an hourglass; the pattern with 'of' for the supply became standard in the 1700s and 1800s."
+          },
+          {
+            "term": "run into",
+            "chinese": "偶遇；碰到（问题）",
+            "ipa": "/ˌrʌn ˈɪntu/",
+            "originalMeaning": "To meet someone by chance, or to encounter a problem or difficulty unexpectedly. Literally, to crash into something.",
+            "synonyms": [
+              "bump into",
+              "come across",
+              "encounter",
+              "hit"
+            ],
+            "antonyms": [
+              "avoid",
+              "steer clear of"
+            ],
+            "examples": [
+              "I ran into my old roommate at Target yesterday.",
+              "We ran into some traffic on the way."
+            ],
+            "historicalEvolution": "Literal 'run into' (collide with) is old; the chance-meeting sense developed in the 1800s, paralleling 'bump into'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rʌn",
-          "fastIpa": "rʌn",
-          "notes": "单音节，开头 r 卷舌；/ʌ/ 短促。海报标音方向对，与美式标音一致。"
+          "slowIpa": "/rʌn/",
+          "fastIpa": "/rʌn/",
+          "carefulSpeakerGuide": "One syllable: RUN. Round the lips slightly for the American r without touching the roof of the mouth, then the short 'uh' vowel and a clear final n.",
+          "fastSpeechFeatures": [
+            "Final n links to a following vowel: 'run out' sounds like /rʌˈnaʊt/.",
+            "'of' reduces to /əv/ or /ə/: 'run out of time' /ˌrʌˈnaʊɾə ˈtaɪm/."
+          ],
+          "intonationAndChunking": "In 'run OUT of TIME' stress falls on 'out' and the noun; 'run into' stresses 'IN'.",
+          "keyDifference": "Start with an American /r/, not an l-like or Chinese 'r' sound, and keep the vowel /ʌ/ rather than 'ran'."
         },
-        "usageNotes": "海报 gloss『跑』正确。⚠️ 不规则变化：run-ran-run。run 还可指『经营』（run a company）、『运转』（the engine is running）、『流淌』（the water is running）；go for a run 是『去跑步』的固定说法。"
+        "grammar": {
+          "structure": "Irregular verb (run–ran–run), intransitive and transitive; also a countable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "run",
+              "explanation": "Forms: run, runs, ran (past), run (past participle), running (double n). Common error: 'I have ran' instead of 'I have run'. Intransitive for moving on foot; transitive for managing or operating ('run a store', 'run the dishwasher'). Noun: 'a run' ('go for a run')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman in athletic clothes running along a riverside path at sunrise, mid-stride with both feet off the ground; side tracking shot, golden morning light, slight motion in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rʌn/"
       }
     },
     {
       "id": "05",
       "word": "walk",
       "chinese": "走；步行",
-      "ipa": "wɔk",
+      "ipa": "/wɑk/",
       "image": "vocab/common-actions/05.webp",
       "analysis": {
-        "sense": "To move on foot at a moderate pace, one foot on the ground at all times.",
-        "definition": "To travel on foot at a natural pace; the most basic way humans get around, and a common form of exercise in the US.",
-        "examples": [
-          "We walk to work when the weather is nice.",
-          "Let's take a walk after dinner."
-        ],
-        "forms": [
-          "walks",
-          "walked",
-          "walking"
-        ],
-        "wordFamily": [
-          {
-            "word": "walker",
-            "pos": "noun",
-            "chinese": "步行者；助行器"
-          },
-          {
-            "word": "walkway",
-            "pos": "noun",
-            "chinese": "人行道；走道"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "woke"
-        ],
-        "history": "源自古英语 wealcan（滚动、漫游），后来专指步行。l 在词中不发音，是历史拼写遗留。",
-        "mnemonic": "walk 里的 l 不发音：读作『沃克』，一步一步走。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'walk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词；take a walk（散步）是固定说法。"
-        },
+        "translation": "走；步行",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式读 /wɔk/，l 不发音。",
+          "explanation": "Yes — 'walk' is the standard word in all English for moving on foot at a normal pace.",
           "evidence": [
-            "美国日常 take a walk",
-            "遛狗 walk the dog"
+            "Americans say 'take a walk' or 'go for a walk'; 'take a walk' is the more American form, while British speakers often say 'have a walk'.",
+            "'Walk the dog' is a fixed everyday phrase.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "walk",
+            "chinese": "走；步行",
+            "ipa": "/wɔk/",
+            "originalMeaning": "To move along on foot at a normal pace, lifting each foot in turn and always keeping one on the ground. Neutral everyday verb.",
+            "synonyms": [
+              "stroll",
+              "stride",
+              "go on foot",
+              "hike"
+            ],
+            "antonyms": [
+              "run",
+              "ride",
+              "drive"
+            ],
+            "examples": [
+              "I usually walk to work when the weather's nice.",
+              "Can you walk the dog tonight?"
+            ],
+            "historicalEvolution": "From Old English 'wealcan', which meant to roll or toss; by Middle English it had replaced 'gān' (go) for travel on foot, possibly via a sense like 'roam about'."
+          },
+          {
+            "term": "go for a walk",
+            "chinese": "去散步",
+            "ipa": "/ˌɡoʊ fɚ ə ˈwɔk/",
+            "originalMeaning": "To walk for pleasure or exercise rather than to get somewhere. Everyday American phrase; 'take a walk' is equally common.",
+            "synonyms": [
+              "take a walk",
+              "take a stroll",
+              "stretch your legs"
+            ],
+            "antonyms": [
+              "stay in"
+            ],
+            "examples": [
+              "Let's go for a walk after dinner.",
+              "She goes for a walk every morning to clear her head."
+            ],
+            "historicalEvolution": "Built on the noun 'walk' (an outing on foot), common since the 1700s; the 'go for a + noun' pattern also gives 'go for a run' and 'go for a swim'."
+          },
+          {
+            "term": "walk someone through",
+            "chinese": "一步步指导某人",
+            "ipa": "/ˈwɔk ˌsʌmwʌn ˈθru/",
+            "originalMeaning": "To explain a process to someone step by step, often while they do it. Common in American workplace and tech-support talk.",
+            "synonyms": [
+              "guide through",
+              "talk through",
+              "show how"
+            ],
+            "antonyms": [
+              "leave someone to figure it out"
+            ],
+            "examples": [
+              "Can you walk me through how to file this expense report?",
+              "The tech support agent walked her through resetting the router."
+            ],
+            "historicalEvolution": "From theater, where a 'walk-through' was a rehearsal in which actors moved through their positions; the 'explain step by step' sense spread in American English in the late 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "wɔk",
-          "fastIpa": "wɔk",
-          "notes": "单音节，l 不发音；元音 /ɔ/ 嘴型圆。海报标音带长音符号，这里按美式标音。"
+          "slowIpa": "/wɔk/",
+          "fastIpa": "/wɑk/",
+          "carefulSpeakerGuide": "One syllable: WALK. The 'l' is silent. Start with rounded lips for w (not v), then an open 'aw' or 'ah' vowel and a final k.",
+          "fastSpeechFeatures": [
+            "Many Americans merge the vowel with 'ah': /wɑk/, so 'walk' rhymes with 'rock'.",
+            "Final k links to a vowel: 'walk in' /wɔˈkɪn/."
+          ],
+          "intonationAndChunking": "In 'go for a WALK' the noun carries the stress; in 'walk me THROUGH it' the particle does.",
+          "keyDifference": "Don't pronounce the l, and keep 'walk' /wɔk/ distinct from 'work' /wɝk/, which has an r-colored vowel."
         },
-        "usageNotes": "海报 gloss『走』正确。⚠️ walk 里的 l 不发音。walk the dog 是『遛狗』；走路的各种方式各有专词：stroll（漫步）、stride（大步走）、march（行军式走）、tiptoe（踮脚走）、limp（一瘸一拐）、stagger（踉跄），见《步伐动词》。 ⚠️ 海报上只标『走』，中文释义写作『走；步行』，多出的『步行』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Regular verb (intransitive and transitive); also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "walk",
+              "explanation": "Forms: walk, walks, walked, walking. Intransitive ('walk to school') and transitive ('walk the dog', 'walk someone home'). Noun: 'a walk' (go for a walk, a 10-minute walk). Note 'walk to' a place, but 'walk home' with no preposition."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: an older couple walking hand in hand along a leafy park path in autumn, relaxed pace, fallen leaves underfoot; wide shot from behind at a slight angle, soft golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɑk/"
       }
     },
     {
       "id": "06",
       "word": "jump",
       "chinese": "跳",
-      "ipa": "dʒʌmp",
+      "ipa": "/dʒʌmp/",
       "image": "vocab/common-actions/06.webp",
       "analysis": {
-        "sense": "To push off the ground with your feet and rise into the air.",
-        "definition": "To spring off the ground using the legs; also a sudden movement or a sharp increase in price or number.",
-        "examples": [
-          "The kids jumped into the pool.",
-          "He jumped over the fence."
-        ],
-        "forms": [
-          "jumps",
-          "jumped",
-          "jumping"
-        ],
-        "wordFamily": [
-          {
-            "word": "jumper",
-            "pos": "noun",
-            "chinese": "跳跃者"
-          },
-          {
-            "word": "jump rope",
-            "pos": "noun",
-            "chinese": "跳绳"
-          }
-        ],
-        "synonyms": [
-          "leap",
-          "hop"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "dump"
-        ],
-        "history": "来源不完全确定，可能源自拟声或低地德语的跳跃词。jump rope（跳绳）是美国儿童与健身的固定说法。",
-        "mnemonic": "jump 的 mp 收尾像落地一顿：起跳、腾空、落地。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'jump' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频；jump rope 在美国指跳绳这项运动与绳子本身。"
-        },
+        "translation": "跳；跳跃",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；jump rope 是美式说法（英式 skipping rope）。",
+          "explanation": "Yes — 'jump' is the ordinary word in all English for pushing off the ground into the air.",
           "evidence": [
-            "美国健身 jump rope / jump squat",
-            "日常说法 jump to conclusions（妄下结论）"
+            "Common in American speech for sudden increases too: prices jump, sales jump.",
+            "'Jump-start a car' and 'jump rope' are everyday American compounds.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "jump",
+            "chinese": "跳；跳跃",
+            "ipa": "/dʒʌmp/",
+            "originalMeaning": "To push yourself off the ground with your legs so that you rise into the air, often to go over or onto something. Neutral; also used for sudden increases or starts.",
+            "synonyms": [
+              "leap",
+              "hop",
+              "spring",
+              "bound"
+            ],
+            "antonyms": [
+              "land",
+              "fall"
+            ],
+            "examples": [
+              "The kids jumped into the pool as soon as we got there.",
+              "My cat can jump onto the top of the fridge."
+            ],
+            "historicalEvolution": "First recorded in the early 1500s, of uncertain origin, possibly imitative of the sound of landing. It gradually took over much of the ground of older 'leap'."
+          },
+          {
+            "term": "jump to conclusions",
+            "chinese": "仓促下结论",
+            "ipa": "/ˌdʒʌmp tə kənˈkluʒənz/",
+            "originalMeaning": "To decide something is true too quickly, before you have all the facts. Common and neutral.",
+            "synonyms": [
+              "assume too quickly",
+              "rush to judgment",
+              "jump the gun"
+            ],
+            "antonyms": [
+              "wait and see",
+              "keep an open mind"
+            ],
+            "examples": [
+              "Don't jump to conclusions; maybe his phone just died.",
+              "The manager jumped to conclusions before hearing both sides."
+            ],
+            "historicalEvolution": "The image of 'leaping' over the steps of reasoning to a conclusion dates to the 1700s; 'jump to conclusions' became the fixed form in the 1800s."
+          },
+          {
+            "term": "jump in",
+            "chinese": "插话；主动加入",
+            "ipa": "/ˌdʒʌmp ˈɪn/",
+            "originalMeaning": "To join a conversation or activity quickly or eagerly, sometimes interrupting. Informal and very common in meetings.",
+            "synonyms": [
+              "chime in",
+              "cut in",
+              "pitch in"
+            ],
+            "antonyms": [
+              "hold back",
+              "stay out of it"
+            ],
+            "examples": [
+              "Feel free to jump in if you have questions.",
+              "When the team fell behind, everyone jumped in to help."
+            ],
+            "historicalEvolution": "From the literal sense of jumping into water or a vehicle; the conversational and 'start helping' senses are 20th-century extensions."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dʒʌmp",
-          "fastIpa": "dʒʌmp",
-          "notes": "单音节，开头 j 读 /dʒ/；/ʌ/ 短促。海报标音方向对，与美式标音一致。"
+          "slowIpa": "/dʒʌmp/",
+          "fastIpa": "/dʒʌmp/",
+          "carefulSpeakerGuide": "One syllable: JUMP. Start with 'j' as in 'judge', short 'uh' vowel, then close the lips for m and release a light p.",
+          "fastSpeechFeatures": [
+            "In 'jumped' the ending is /t/: /dʒʌmpt/, often with the p barely released.",
+            "'jump in' links: /dʒʌmˈpɪn/."
+          ],
+          "intonationAndChunking": "In 'jump IN' the particle is stressed; in 'jump to conCLUsions' the stress lands on 'CLU'.",
+          "keyDifference": "Keep the vowel /ʌ/, not 'jahmp', and say the past 'jumped' as one syllable ending in /pt/, not 'jump-ed'."
         },
-        "usageNotes": "海报 gloss『跳』正确。jump 还可指『吓一跳』（You made me jump）、价格『跳涨』；jump to conclusions 是『没弄清就下结论』。"
+        "grammar": {
+          "structure": "Regular verb (mostly intransitive); also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "jump",
+              "explanation": "Forms: jump, jumps, jumped, jumping. Usually followed by a direction: 'jump into / onto / over / off'. Transitive in a few uses: 'jump a fence', 'jump the line'. Noun: 'a jump' ('a big jump in prices')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a boy jumping off the end of a wooden dock into a calm lake on a summer day, knees tucked and arms out, frozen mid-air; side view from the shore, bright midday sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒʌmp/"
       }
     },
     {
       "id": "07",
       "word": "swim",
       "chinese": "游泳",
-      "ipa": "swɪm",
+      "ipa": "/swɪm/",
       "image": "vocab/common-actions/07.webp",
       "analysis": {
-        "sense": "To move through water by moving your arms and legs.",
-        "definition": "To propel yourself through water with body movements; a basic life skill and popular low-impact exercise in the US.",
-        "examples": [
-          "She swims laps at the pool every weekend.",
-          "Can your kids swim yet?"
-        ],
-        "forms": [
-          "swims",
-          "swam",
-          "swum",
-          "swimming"
-        ],
-        "wordFamily": [
-          {
-            "word": "swimmer",
-            "pos": "noun",
-            "chinese": "游泳者"
-          },
-          {
-            "word": "swimming pool",
-            "pos": "noun",
-            "chinese": "游泳池"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 swimman（游泳、漂浮）。不规则变化 swim-swam-swum，与 sing-sang-sung 同型。",
-        "mnemonic": "swim-swam-swum：元音轮换，像在水里换气。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'swim' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频；swim laps（游圈）是美国泳池固定说法。"
-        },
+        "translation": "游泳；游",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；过去式 swam。",
+          "explanation": "Yes — 'swim' is the standard verb in all English for moving through water.",
           "evidence": [
-            "美国日常 swim laps",
-            "go swimming（去游泳）"
+            "Americans say 'go swimming' or 'go for a swim'; 'swimming pool' is often just 'the pool'.",
+            "'Swimsuit' and 'bathing suit' are the usual US words; British 'swimming costume' sounds foreign to Americans.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "swim",
+            "chinese": "游泳；游",
+            "ipa": "/swɪm/",
+            "originalMeaning": "To move through water by moving your arms, legs or body. Neutral; also used of fish and other animals.",
+            "synonyms": [
+              "paddle",
+              "do laps",
+              "go for a swim"
+            ],
+            "antonyms": [
+              "sink",
+              "drown"
+            ],
+            "examples": [
+              "She swims laps at the Y three times a week.",
+              "Our son learned to swim when he was four."
+            ],
+            "historicalEvolution": "From Old English 'swimman', a Germanic word related to Dutch 'zwemmen' and German 'schwimmen'. Its irregular past forms 'swam' and 'swum' reflect the old strong-verb vowel pattern."
+          },
+          {
+            "term": "sink or swim",
+            "chinese": "自生自灭；成败全靠自己",
+            "ipa": "/ˌsɪŋk ɚ ˈswɪm/",
+            "originalMeaning": "A situation where you must succeed by your own efforts or fail, with no help. Literally, to either swim or drown.",
+            "synonyms": [
+              "make it or break it",
+              "do or die",
+              "trial by fire"
+            ],
+            "antonyms": [
+              "hand-holding",
+              "safety net"
+            ],
+            "examples": [
+              "New hires were thrown in on day one; it was sink or swim.",
+              "College can feel like sink or swim if you don't ask for help."
+            ],
+            "historicalEvolution": "Recorded since the 1500s; often linked to the old practice of throwing a person into water as a test, though the phrase may simply describe someone left to save themselves."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "swɪm",
-          "fastIpa": "swɪm",
-          "notes": "单音节，i 读短音 /ɪ/。海报标音方向对，与美式标音一致。"
+          "slowIpa": "/swɪm/",
+          "fastIpa": "/swɪm/",
+          "carefulSpeakerGuide": "One syllable: SWIM. Blend s and w together without a vowel between them, use the short 'ih' of 'sit', and close the lips for the final m.",
+          "fastSpeechFeatures": [
+            "In 'swimming' the double m is one sound: /ˈswɪmɪŋ/.",
+            "In 'sink or swim', 'or' reduces to /ɚ/: /ˌsɪŋkɚˈswɪm/."
+          ],
+          "intonationAndChunking": "In 'go SWIMming' and 'go for a SWIM' the main stress falls on 'swim'.",
+          "keyDifference": "Don't insert a vowel in 'sw' ('suh-wim') and keep the vowel short /ɪ/, not 'sweem'."
         },
-        "usageNotes": "海报 gloss『游泳』正确。⚠️ 不规则变化：swim-swam-swum。go swimming 是『去游泳』；swimsuit 是泳衣（美式说法）。"
+        "grammar": {
+          "structure": "Irregular verb (swim–swam–swum), mostly intransitive; also a countable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "swim",
+              "explanation": "Forms: swim, swims, swam (past), swum (past participle), swimming (double m). Common error: 'I have swam' instead of 'I have swum'. Intransitive ('swim in the ocean'), transitive for distances or strokes ('swim a mile', 'swim laps'). Noun: 'a swim' ('go for a swim')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a swimmer doing freestyle in a clear outdoor pool lane, one arm reaching forward and water splashing around the head; slightly elevated side angle, bright summer sunlight on blue water. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/swɪm/"
       }
     },
     {
       "id": "08",
       "word": "close",
       "chinese": "关闭；关上",
-      "ipa": "kloʊz",
+      "ipa": "/kloʊz/",
       "image": "vocab/common-actions/08.webp",
       "analysis": {
-        "sense": "To shut something — a door, window, book or shop — so it is no longer open.",
-        "definition": "To move something into a position that covers an opening; also for a business to stop operating for the day or permanently.",
-        "examples": [
-          "Close the door behind you, please.",
-          "The store closes at nine tonight."
-        ],
-        "forms": [
-          "closes",
-          "closed",
-          "closing"
-        ],
-        "wordFamily": [
-          {
-            "word": "closed",
-            "pos": "adjective",
-            "chinese": "关闭的"
-          },
-          {
-            "word": "closure",
-            "pos": "noun",
-            "chinese": "关闭；了结"
-          }
-        ],
-        "synonyms": [
-          "shut"
-        ],
-        "antonyms": [
-          "open"
-        ],
-        "confusables": [
-          "clothes"
-        ],
-        "history": "源自拉丁语 claudere（关闭、封锁），与 include、conclude 同源。动词读 /kloʊz/，形容词『近的』读 /kloʊs/，同形异音。",
-        "mnemonic": "close 关门读 z 音：把门推上、锁好，就是 close。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'close' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词之一。"
-        },
+        "translation": "关；关上；关闭",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；动词词尾读浊音 /z/。",
+          "explanation": "Yes — 'close' is standard in all English for shutting something or ending business; Americans use it interchangeably with 'shut' for doors and windows.",
           "evidence": [
-            "美国日常 close the door",
-            "商店标识 Open / Closed"
+            "'Close' is slightly more neutral and polite than 'shut', which can sound blunt.",
+            "Stores 'close at nine' and businesses 'close down'; 'closed' is the usual US shop sign.",
+            "Americans also 'close' deals, accounts and apps."
           ]
         },
+        "terms": [
+          {
+            "term": "close",
+            "chinese": "关；关上；关闭",
+            "ipa": "/kloʊz/",
+            "originalMeaning": "To move a door, lid, window, book or similar so that it covers an opening; also for a business to stop operating for the day or for good. Neutral.",
+            "synonyms": [
+              "shut",
+              "seal",
+              "lock up"
+            ],
+            "antonyms": [
+              "open"
+            ],
+            "examples": [
+              "Could you close the window? It's freezing in here.",
+              "The pharmacy closes at nine on weekdays."
+            ],
+            "historicalEvolution": "From Old French 'clos-', the stem of 'clore' (to shut), from Latin 'claudere' (to shut). It entered English around 1200; the adjective 'close' (near), pronounced with /s/, comes from the same root."
+          },
+          {
+            "term": "close down",
+            "chinese": "倒闭；停业",
+            "ipa": "/ˌkloʊz ˈdaʊn/",
+            "originalMeaning": "For a business or organization to stop operating permanently, or to make it do so.",
+            "synonyms": [
+              "shut down",
+              "go out of business",
+              "fold"
+            ],
+            "antonyms": [
+              "open up",
+              "launch"
+            ],
+            "examples": [
+              "My favorite bookstore closed down last year.",
+              "The city closed down the factory after the spill."
+            ],
+            "historicalEvolution": "'Down' adds the sense of completion, as in 'shut down' and 'wind down'; the business sense was established by the early 1900s."
+          },
+          {
+            "term": "close the deal",
+            "chinese": "成交；谈成生意",
+            "ipa": "/ˌkloʊz ðə ˈdil/",
+            "originalMeaning": "To finalize an agreement or sale; figuratively, to succeed in winning someone over. Common in American business and sales talk.",
+            "synonyms": [
+              "seal the deal",
+              "clinch the deal",
+              "finalize"
+            ],
+            "antonyms": [
+              "lose the deal",
+              "walk away"
+            ],
+            "examples": [
+              "She closed the deal with a new client over lunch.",
+              "The free delivery is what closed the deal for me."
+            ],
+            "historicalEvolution": "From the sense of 'close' meaning to bring to an end or conclude, applied to bargains since the 1700s; 'closer' for a skilled salesperson is American."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kloʊz",
-          "fastIpa": "kloʊz",
-          "notes": "单音节，o 读双元音 /oʊ/，词尾 s 读浊音 /z/。⚠️ 形容词 close（近的）读 /kloʊs/ 清音，同形异音靠词性区分。海报标音方向对，这里按美式标音。"
+          "slowIpa": "/kloʊz/",
+          "fastIpa": "/kloʊz/",
+          "carefulSpeakerGuide": "One syllable: CLOZE. The verb ends in a buzzing z sound, unlike the adjective 'close' (near), which ends in s. The vowel is the gliding 'oh' /oʊ/.",
+          "fastSpeechFeatures": [
+            "Final z often devoices slightly before a pause but stays distinct from s.",
+            "Before a vowel it links: 'close it' /ˈkloʊzɪt/."
+          ],
+          "intonationAndChunking": "In 'close the DOOR' the object takes the stress; in 'close DOWN' the particle does.",
+          "keyDifference": "Say the verb with /z/ (close the door) and the adjective with /s/ (close to home); many learners use /s/ for both."
         },
-        "usageNotes": "海报 gloss『关闭』正确，与 open 成对。⚠️ 同形异音：动词 close /kloʊz/（关），形容词 close /kloʊs/（近的，如 close friend 密友）。close 还可指商店打烊、账户注销。 ⚠️ 海报上只标『关闭』，中文释义写作『关闭；关上』，多出的『关上』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Regular verb (transitive and intransitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "close",
+              "explanation": "Forms: close, closes, closed, closing. Transitive ('close the door') and intransitive ('The store closes at 6'). The adjective 'closed' describes the state: 'The museum is closed on Mondays' (not 'is close'). The same spelling is also the adjective 'close' /kloʊs/ meaning near."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a shop owner closing the glass front door of a small bakery at dusk, one hand on the handle and keys in the other; medium shot from the sidewalk, warm interior light against the blue evening outside. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kloʊz/"
       }
     },
     {
       "id": "09",
       "word": "fly",
       "chinese": "飞；飞行",
-      "ipa": "flaɪ",
+      "ipa": "/flaɪ/",
       "image": "vocab/common-actions/09.webp",
       "analysis": {
-        "sense": "To move through the air, like a bird or a plane; also to travel by plane.",
-        "definition": "To move through the air with wings or in an aircraft; as travel, to go somewhere by plane instead of driving.",
-        "examples": [
-          "Birds fly south for the winter.",
-          "We're flying to Chicago on Friday."
-        ],
-        "forms": [
-          "flies",
-          "flew",
-          "flown",
-          "flying"
-        ],
-        "wordFamily": [
-          {
-            "word": "flight",
-            "pos": "noun",
-            "chinese": "航班；飞行"
-          },
-          {
-            "word": "flyer",
-            "pos": "noun",
-            "chinese": "传单；飞行者"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "fry"
-        ],
-        "history": "源自古英语 flēogan（飞），不规则变化 fly-flew-flown。名词 fly『苍蝇』与动词同源，指会飞的小虫；裤子门襟也叫 fly，指裤子前面那片可开合的遮片，与苍蝇义无关，不要混为一谈。",
-        "mnemonic": "fly-flew-flown：像鸟一样，元音也飞着变。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'fly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常与旅行高频；fly to + 地点是美国人说坐飞机的标准说法。"
-        },
+        "translation": "飞；飞行；坐飞机",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；过去式 flew。",
+          "explanation": "Yes — 'fly' is the standard word in all English for moving through the air and for traveling by plane.",
           "evidence": [
-            "美国日常 fly home for the holidays",
-            "flight（航班）是机场高频词"
+            "Americans routinely say 'fly to Chicago' or 'fly out of LAX' rather than 'take a plane'.",
+            "'Fly in' and 'fly out' are everyday American travel phrasal verbs.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "fly",
+            "chinese": "飞；飞行；坐飞机",
+            "ipa": "/flaɪ/",
+            "originalMeaning": "To move through the air using wings or an aircraft; also to travel somewhere by plane, or to pilot one. Neutral everyday verb.",
+            "synonyms": [
+              "soar",
+              "glide",
+              "take a plane",
+              "travel by air"
+            ],
+            "antonyms": [
+              "land",
+              "drive"
+            ],
+            "examples": [
+              "We're flying to Denver for Thanksgiving.",
+              "A hawk flew low over the field."
+            ],
+            "historicalEvolution": "From Old English 'flēogan', a Germanic verb related to German 'fliegen'. The insect name 'fly' comes from the same root; the sense 'travel by aircraft' arrived in the early 1900s."
+          },
+          {
+            "term": "time flies",
+            "chinese": "时光飞逝",
+            "ipa": "/ˌtaɪm ˈflaɪz/",
+            "originalMeaning": "Time seems to pass very quickly. Often in 'Time flies when you're having fun.' Conversational.",
+            "synonyms": [
+              "time goes by fast",
+              "where did the time go"
+            ],
+            "antonyms": [
+              "time drags"
+            ],
+            "examples": [
+              "Your daughter is starting college already? Time flies.",
+              "It's been ten years since we graduated; time really flies."
+            ],
+            "historicalEvolution": "A translation of the Latin proverb 'tempus fugit' (time flees), from the Roman poet Virgil; used in English since the 1300s."
+          },
+          {
+            "term": "fly off the handle",
+            "chinese": "突然大发雷霆",
+            "ipa": "/ˌflaɪ ˌɔf ðə ˈhændl̩/",
+            "originalMeaning": "To suddenly become very angry and lose your temper, often over something small. Informal and somewhat old-fashioned but still widely understood.",
+            "synonyms": [
+              "lose it",
+              "blow up",
+              "lose your temper",
+              "snap"
+            ],
+            "antonyms": [
+              "keep your cool",
+              "stay calm"
+            ],
+            "examples": [
+              "He flew off the handle when I asked him to turn the music down.",
+              "I try not to fly off the handle when the kids spill something."
+            ],
+            "historicalEvolution": "American, first recorded in the 1820s: the image is an axe head flying loose from its handle, sudden and dangerous."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "flaɪ",
-          "fastIpa": "flaɪ",
-          "notes": "单音节，fl 连读无元音间隔，y 读双元音 /aɪ/；与 fry 只差 l/r。海报标音方向对，与美式标音一致。"
+          "slowIpa": "/flaɪ/",
+          "fastIpa": "/flaɪ/",
+          "carefulSpeakerGuide": "One syllable: FLY. Blend f and l with no vowel between them, then the 'eye' diphthong. Make a clear light l, not an r.",
+          "fastSpeechFeatures": [
+            "Past tense 'flew' is /flu/; participle 'flown' is /floʊn/.",
+            "In 'fly out' a glide links the words: /ˌflaɪjˈaʊt/."
+          ],
+          "intonationAndChunking": "In 'fly to DENver' the destination takes the stress; in 'time FLIES' the verb does.",
+          "keyDifference": "Keep 'fl' as one cluster with a real l: 'fly', not 'fry' or 'fuh-lie'."
         },
-        "usageNotes": "⚠️ 海报 gloss 的『飞』字字形已损坏，这里按『飞』订正。《常见动作》里收的是动词『飞』；fly 作名词另有『苍蝇』义，裤子上的『门襟』也叫 fly（your fly is down 拉链没拉），见《衣服部件》。⚠️ 不规则变化：fly-flew-flown。 ⚠️ 海报上只标『飞』，中文释义写作『飞；飞行』，多出的『飞行』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Irregular verb (fly–flew–flown); also a countable noun (the insect)",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "fly",
+              "explanation": "Forms: fly, flies, flew (past), flown (past participle), flying. Common error: 'I have flew'. Intransitive ('Birds fly south'), transitive for airlines, aircraft or cargo ('fly Delta', 'fly a plane'). The noun 'fly' (plural 'flies') is the insect."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a commercial jet climbing into a clear blue sky just after takeoff, seen from beyond the airport fence with grass in the foreground; wide shot, bright midday light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/flaɪ/"
       }
     },
     {
       "id": "10",
       "word": "open",
       "chinese": "打开；开启",
-      "ipa": "ˈoʊpən",
+      "ipa": "/ˈoʊpm̩/",
       "image": "vocab/common-actions/10.webp",
       "analysis": {
-        "sense": "To move something so it is no longer closed; also for a shop to start business.",
-        "definition": "To make something accessible by moving a door, lid or cover; the opposite of close, and the word on shop signs during business hours.",
-        "examples": [
-          "Open the window — it's stuffy in here.",
-          "The bakery opens at seven in the morning."
-        ],
-        "forms": [
-          "opens",
-          "opened",
-          "opening"
-        ],
-        "wordFamily": [
-          {
-            "word": "opening",
-            "pos": "noun",
-            "chinese": "开口；开幕；职位空缺"
-          },
-          {
-            "word": "opener",
-            "pos": "noun",
-            "chinese": "开瓶器；开场白"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "close",
-          "shut"
-        ],
-        "confusables": [
-          "oven"
-        ],
-        "history": "源自古英语 open（敞开的），是英语本土词。形容词与动词同形：an open door / open the door。",
-        "mnemonic": "open 是 close 的反面：门敞开、店开张，都用它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'open' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常词；商店标识 Open/Closed。"
-        },
+        "translation": "打开；开；开门营业",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；首音节读双元音 /oʊ/。",
+          "explanation": "Yes — 'open' is standard in all English for making something no longer closed and for a business starting operation.",
           "evidence": [
-            "美国商店标识 Open",
-            "日常说法 open a bank account（开户）"
+            "Americans open doors, jars, apps, accounts and businesses with the same verb.",
+            "For devices Americans say 'turn on', not 'open': you turn on the TV or the lights.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "open",
+            "chinese": "打开；开",
+            "ipa": "/ˈoʊpən/",
+            "originalMeaning": "To move a door, lid or cover so that something is no longer closed; also for a store or business to begin operating. Neutral everyday verb.",
+            "synonyms": [
+              "unlock",
+              "unseal",
+              "unwrap",
+              "uncover"
+            ],
+            "antonyms": [
+              "close",
+              "shut"
+            ],
+            "examples": [
+              "Can you open this jar for me? The lid's stuck.",
+              "The new coffee shop opens next Monday."
+            ],
+            "historicalEvolution": "From Old English 'openian' (verb) and 'open' (adjective), a Germanic word related to 'up'. The adjective is older; the verb developed from it."
+          },
+          {
+            "term": "open up",
+            "chinese": "敞开心扉；坦诚说出",
+            "ipa": "/ˌoʊpən ˈʌp/",
+            "originalMeaning": "To start talking honestly about your feelings or private life; also to become available or accessible. Common in conversation and therapy talk.",
+            "synonyms": [
+              "confide",
+              "let your guard down",
+              "come out of your shell"
+            ],
+            "antonyms": [
+              "shut down",
+              "clam up"
+            ],
+            "examples": [
+              "It took a few months before he opened up about his divorce.",
+              "A spot opened up in the Tuesday yoga class."
+            ],
+            "historicalEvolution": "'Up' adds completeness to literal 'open'; the emotional sense of revealing oneself became common in 20th-century American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈoʊ pən",
-          "fastIpa": "ˈoʊpən",
-          "notes": "两音节，重音在第一音节；第二音节弱读 /pən/。海报标音字形失真，这里按美式标音。"
+          "slowIpa": "/ˈoʊ.pən/",
+          "fastIpa": "/ˈoʊpm̩/",
+          "carefulSpeakerGuide": "Two syllables: OH-pun. Stress the first syllable with the gliding 'oh'; the second is a weak schwa plus n.",
+          "fastSpeechFeatures": [
+            "The second syllable can reduce to a syllabic m after p: /ˈoʊpm̩/.",
+            "'open up' links: /ˌoʊpəˈnʌp/."
+          ],
+          "intonationAndChunking": "In 'OPen the DOOR' both the verb and the object are stressed; in 'open UP' the particle carries the main stress.",
+          "keyDifference": "Stress the first syllable and reduce the second to a schwa: OH-pun, not oh-PEN."
         },
-        "usageNotes": "海报 gloss『打开』正确，与 close 成对。open 还可指开户（open an account）、开店营业、职位空缺（job opening）。 ⚠️ 海报上只标『打开』，中文释义写作『打开；开启』，多出的『开启』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Regular verb (transitive and intransitive); also an adjective",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "open",
+              "explanation": "Forms: open, opens, opened, opening (no doubled n, because the stress is on the first syllable). Transitive ('open the box') and intransitive ('The door opened'). The adjective describes the state: 'The store is open until 10' (not 'is opened'). For machines and lights use 'turn on'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman opening the front door of a bright apartment to greet a friend, the door swung wide and both smiling; medium shot from inside the hallway, soft afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊpm̩/"
       }
     },
     {
       "id": "11",
       "word": "eat",
       "chinese": "吃",
-      "ipa": "it",
+      "ipa": "/iʔ/",
       "image": "vocab/common-actions/11.webp",
       "analysis": {
-        "sense": "To put food in your mouth, chew and swallow it.",
-        "definition": "To consume food; one of the first verbs every English learner needs, used for meals and snacks alike.",
-        "examples": [
-          "We eat dinner around six thirty.",
-          "Have you eaten yet?"
-        ],
-        "forms": [
-          "eats",
-          "ate",
-          "eaten",
-          "eating"
-        ],
-        "wordFamily": [
-          {
-            "word": "eater",
-            "pos": "noun",
-            "chinese": "吃东西的人"
-          },
-          {
-            "word": "eating out",
-            "pos": "noun",
-            "chinese": "外出就餐"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 etan（吃），与德语 essen 同源。不规则变化 eat-ate-eaten；ate 在美式口语常读 /eɪt/。",
-        "mnemonic": "eat-ate-eaten：吃完一顿，元音也换了一轮。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'eat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词之一。"
-        },
+        "translation": "吃",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；ate 美式常读 /eɪt/。",
+          "explanation": "Yes — 'eat' is the basic verb in all English for taking food.",
           "evidence": [
-            "美国日常 eat out（下馆子）",
-            "Have you eaten?（你吃了吗）"
+            "Americans use 'eat' for meals and snacks; 'have' is also common ('have lunch', 'have a snack').",
+            "'Eat out' and 'grab a bite' are everyday US phrasing for restaurant or quick meals.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "eat",
+            "chinese": "吃",
+            "ipa": "/it/",
+            "originalMeaning": "To put food in your mouth, chew it and swallow it. Neutral everyday verb.",
+            "synonyms": [
+              "have",
+              "consume",
+              "snack on",
+              "grab a bite"
+            ],
+            "antonyms": [
+              "fast",
+              "starve"
+            ],
+            "examples": [
+              "Have you eaten yet? There's leftover pizza in the fridge.",
+              "I try not to eat after 8 p.m."
+            ],
+            "historicalEvolution": "From Old English 'etan', an ancient Germanic verb related to German 'essen' and Latin 'edere'. Its irregular forms 'ate' and 'eaten' preserve the old strong-verb pattern."
+          },
+          {
+            "term": "eat out",
+            "chinese": "下馆子；在外面吃饭",
+            "ipa": "/ˌit ˈaʊt/",
+            "originalMeaning": "To have a meal at a restaurant instead of at home. Everyday American phrase.",
+            "synonyms": [
+              "dine out",
+              "go out to eat"
+            ],
+            "antonyms": [
+              "eat in",
+              "cook at home"
+            ],
+            "examples": [
+              "We eat out on Fridays because nobody wants to cook.",
+              "Eating out every day gets expensive fast."
+            ],
+            "historicalEvolution": "Formed with 'out' meaning away from home, as in 'go out'; common since the early 1900s."
+          },
+          {
+            "term": "eat into",
+            "chinese": "侵占；消耗掉（一部分）",
+            "ipa": "/ˌit ˈɪntu/",
+            "originalMeaning": "To use up part of something valuable, such as time, money or savings, gradually and usually unwelcomely.",
+            "synonyms": [
+              "cut into",
+              "use up",
+              "deplete"
+            ],
+            "antonyms": [
+              "add to",
+              "boost"
+            ],
+            "examples": [
+              "Rising rent is eating into our savings.",
+              "Long meetings eat into the time I have for real work."
+            ],
+            "historicalEvolution": "From the literal sense of acid or rust eating into metal (corroding it), extended to money and time in the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "it",
-          "fastIpa": "it",
-          "notes": "单音节，ea 读长音 /i/。海报标音带长音符号，这里按美式标音。"
+          "slowIpa": "/it/",
+          "fastIpa": "/iʔ/",
+          "carefulSpeakerGuide": "One syllable: EAT, with a long, tense 'ee' and a final t. Keep it distinct from 'it', which has the short vowel /ɪ/.",
+          "fastSpeechFeatures": [
+            "Final t is often a glottal stop before consonants: 'eat lunch' /iʔ ˈlʌntʃ/.",
+            "Between vowels it flaps: 'eat out' /ˌiˈɾaʊt/."
+          ],
+          "intonationAndChunking": "In 'eat OUT' the particle is stressed; in 'Have you EATen?' the verb carries the focus.",
+          "keyDifference": "Use the long /i/ so 'eat' doesn't sound like 'it', and say the past 'ate' /eɪt/."
         },
-        "usageNotes": "海报 gloss『吃』正确。⚠️ 不规则变化：eat-ate-eaten。eat out 是『在外面吃/下馆子』；grab a bite 是更口语的『随便吃点』。"
+        "grammar": {
+          "structure": "Irregular verb (eat–ate–eaten), transitive and intransitive",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "eat",
+              "explanation": "Forms: eat, eats, ate (past), eaten (past participle), eating. Transitive ('eat breakfast') or intransitive ('Let's eat'). Common error: 'I have ate'. For meals Americans also say 'have': 'have dinner'. Medicine is 'taken', not 'eaten'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a family eating dinner together at a wooden kitchen table, a girl lifting a forkful of pasta to her mouth while her parents chat; medium shot at table height, warm evening indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/iʔ/"
       }
     },
     {
       "id": "12",
       "word": "hold",
       "chinese": "拿；握住",
-      "ipa": "hoʊld",
+      "ipa": "/hoʊɫd/",
       "image": "vocab/common-actions/12.webp",
       "analysis": {
-        "sense": "To have something in your hand or arms and keep it there; to support its weight without letting go.",
-        "definition": "To grip or carry something in your hands; also to keep a position, contain something, or wait — as in 'hold on' on the phone.",
-        "examples": [
-          "Hold the baby with both arms.",
-          "Can you hold my bag for a second?"
-        ],
-        "forms": [
-          "holds",
-          "held",
-          "holding"
-        ],
-        "wordFamily": [
-          {
-            "word": "hold",
-            "pos": "noun",
-            "chinese": "握法；抓握处"
-          },
-          {
-            "word": "holder",
-            "pos": "noun",
-            "chinese": "持有者；支架"
-          }
-        ],
-        "synonyms": [
-          "grip",
-          "clasp"
-        ],
-        "antonyms": [
-          "release"
-        ],
-        "confusables": [
-          "cold"
-        ],
-        "history": "源自古英语 healdan（持有、守护、照管）；从『手里拿着』到『守住、坚持住』，都是同一个『不放手』的画面。",
-        "mnemonic": "hold 的画面是双手稳稳托住：东西在手里不掉、位置不变，就是 hold。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'hold' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语最高频的手部动词之一；hold on（等一下、抓紧）是电话和日常对话的必备短语。"
-        },
+        "translation": "拿着；握住；抱着",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人打电话时 Hold on a second 出现频率极高。",
+          "explanation": "Yes — 'hold' is standard in all English for having something in your hands or arms.",
           "evidence": [
-            "Hold on! 是美国日常口头禅级短语",
-            "体育里的 hold the lead（守住领先）"
+            "On the phone Americans say 'hold on' or 'Can you hold?'; 'hang on' is the casual form.",
+            "'Hold' also covers containing ('The stadium holds 70,000') and keeping ('hold a meeting').",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "hold",
+            "chinese": "拿着；握住；抱着",
+            "ipa": "/hoʊld/",
+            "originalMeaning": "To have something in your hand or arms and keep it there, supporting it or not letting it go. Neutral; also to contain, or to keep in a position.",
+            "synonyms": [
+              "grip",
+              "carry",
+              "clutch",
+              "grasp"
+            ],
+            "antonyms": [
+              "let go",
+              "drop",
+              "release"
+            ],
+            "examples": [
+              "Can you hold my coffee while I find my keys?",
+              "She held the baby while I set up the crib."
+            ],
+            "historicalEvolution": "From Old English 'healdan' (to grasp, keep, guard), related to German 'halten'. The senses of keeping, containing and conducting (hold a meeting) all branch from 'keep in one's grasp'."
+          },
+          {
+            "term": "hold on",
+            "chinese": "等一下；稍等；抓紧",
+            "ipa": "/ˌhoʊld ˈɑn/",
+            "originalMeaning": "To wait for a short time, especially on the phone; also to grip something tightly so you don't fall. Conversational.",
+            "synonyms": [
+              "hang on",
+              "wait a sec",
+              "hold tight"
+            ],
+            "antonyms": [
+              "hang up",
+              "let go"
+            ],
+            "examples": [
+              "Hold on, I'm getting another call.",
+              "Hold on to the railing; the steps are icy."
+            ],
+            "historicalEvolution": "Literal 'hold on' (keep a grip) is old; the 'wait' sense, especially in telephone talk, spread in the late 1800s and 1900s."
+          },
+          {
+            "term": "hold off on",
+            "chinese": "暂缓；推迟做",
+            "ipa": "/ˌhoʊld ˈɔf ɑn/",
+            "originalMeaning": "To delay doing something until a later time, often until more information is available.",
+            "synonyms": [
+              "put off",
+              "postpone",
+              "wait on"
+            ],
+            "antonyms": [
+              "go ahead with",
+              "move forward with"
+            ],
+            "examples": [
+              "Let's hold off on booking flights until prices drop.",
+              "The doctor told him to hold off on running until his knee heals."
+            ],
+            "historicalEvolution": "From 'hold off' meaning keep at a distance (hold off an attacker); the 'delay' sense developed in the 1800s and is especially common in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hoʊld",
-          "fastIpa": "hoʊld",
-          "notes": "只有一个音节；o 读双元音 /oʊ/ 要滑满；结尾 ld 连读，别吞掉 d。海报标音字形失真，这里按美式标音。"
+          "slowIpa": "/hoʊld/",
+          "fastIpa": "/hoʊɫd/",
+          "carefulSpeakerGuide": "One syllable: HOLD. Gliding 'oh', then a dark l with the back of the tongue raised, then a light d. Don't drop the l or the d.",
+          "fastSpeechFeatures": [
+            "The l is dark: /hoʊɫd/.",
+            "Before a consonant the d is often unreleased: 'hold tight' /ˌhoʊɫ ˈtaɪt/.",
+            "'hold on' links: /ˌhoʊlˈdɑn/."
+          ],
+          "intonationAndChunking": "In 'hold ON' the particle is stressed; in 'hold my COFfee' the object is.",
+          "keyDifference": "Keep both the dark l and the final d: 'hold', not 'hoe' or 'hole'."
         },
-        "usageNotes": "海报 gloss『拿』正确。hold 是持续地『拿着、握着』（状态），grab 是瞬间『一把抓住』（动作）；hold on 有『等一下』和『抓紧』两个高频义，靠语境区分。 ⚠️ 海报上只标『拿』，中文释义写作『拿；握住』，多出的『握住』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Irregular verb (hold–held–held); also a countable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "hold",
+              "explanation": "Forms: hold, holds, held (past and past participle), holding. Mostly transitive ('hold a cup', 'hold someone's hand'). Also 'hold a meeting / party' (organize it) and 'hold' meaning contain. Noun: 'a hold' (a grip; 'on hold' on the phone)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a father holding his sleeping newborn against his chest in a sunlit living room, both arms cradling the baby; close-medium shot, soft diffuse window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hoʊɫd/"
       }
     },
     {
       "id": "13",
       "word": "drink",
       "chinese": "喝",
-      "ipa": "drɪŋk",
+      "ipa": "/drɪŋk/",
       "image": "vocab/common-actions/13.webp",
       "analysis": {
-        "sense": "To take liquid into your mouth and swallow it.",
-        "definition": "To consume a liquid — water, coffee, juice; also, in social contexts, to drink alcohol.",
-        "examples": [
-          "Drink more water on hot days.",
-          "She drinks coffee every morning."
-        ],
-        "forms": [
-          "drinks",
-          "drank",
-          "drunk",
-          "drinking"
-        ],
-        "wordFamily": [
-          {
-            "word": "drinker",
-            "pos": "noun",
-            "chinese": "喝酒的人"
-          },
-          {
-            "word": "drinking water",
-            "pos": "noun",
-            "chinese": "饮用水"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 drincan（喝）。不规则变化 drink-drank-drunk；名词 drink 指一杯饮料，酒吧语境专指酒。",
-        "mnemonic": "drink-drank-drunk：喝下去，元音也沉下去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'drink' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词；名词 a drink 在社交语境常指酒。"
-        },
+        "translation": "喝；饮",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；nk 前读鼻音 /ŋ/。",
+          "explanation": "Yes — 'drink' is the basic verb in all English for swallowing liquid; used alone it often means drinking alcohol.",
           "evidence": [
-            "美国日常 grab a drink（去喝一杯）",
-            "drinking water（饮用水）"
+            "'Do you drink?' asks about alcohol in American conversation.",
+            "For soup Americans say 'eat', not 'drink'; for medicine they say 'take'.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "drink",
+            "chinese": "喝；饮",
+            "ipa": "/drɪŋk/",
+            "originalMeaning": "To take a liquid into your mouth and swallow it; used without an object, to drink alcohol, especially regularly. Neutral.",
+            "synonyms": [
+              "sip",
+              "gulp",
+              "have",
+              "chug"
+            ],
+            "antonyms": [
+              "abstain"
+            ],
+            "examples": [
+              "Make sure you drink plenty of water on the hike.",
+              "I don't drink, so I'll just have a soda."
+            ],
+            "historicalEvolution": "From Old English 'drincan', a Germanic verb related to German 'trinken'. The specific sense of drinking alcohol is recorded from the 1500s."
+          },
+          {
+            "term": "drink to",
+            "chinese": "为……干杯",
+            "ipa": "/ˈdrɪŋk tu/",
+            "originalMeaning": "To raise a glass and drink in honor of someone or something; to make a toast.",
+            "synonyms": [
+              "toast",
+              "raise a glass to"
+            ],
+            "antonyms": [
+              "boo"
+            ],
+            "examples": [
+              "Let's drink to the happy couple!",
+              "We drank to Grandpa's memory at the reunion."
+            ],
+            "historicalEvolution": "Toasting is an old custom; 'drink to someone' (in their honor) is recorded since Middle English, and 'I'll drink to that' (I agree) is a 20th-century spoken extension."
+          },
+          {
+            "term": "have a drink",
+            "chinese": "喝一杯（酒）",
+            "ipa": "/ˌhæv ə ˈdrɪŋk/",
+            "originalMeaning": "To drink one alcoholic beverage, often socially; 'grab a drink' is the casual American version.",
+            "synonyms": [
+              "grab a drink",
+              "get a drink",
+              "have a beer"
+            ],
+            "antonyms": [
+              "stay sober"
+            ],
+            "examples": [
+              "Want to have a drink after work?",
+              "They had a drink at the hotel bar before dinner."
+            ],
+            "historicalEvolution": "Uses the noun 'drink', which since Old English has meant a beverage and, by the 1700s, specifically an alcoholic one."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "drɪŋk",
-          "fastIpa": "drɪŋk",
-          "notes": "单音节，i 读短音 /ɪ/，n 在 k 前读鼻音 /ŋ/。海报标音把 ŋ 写成了 n，这里按美式标音。"
+          "slowIpa": "/drɪŋk/",
+          "fastIpa": "/drɪŋk/",
+          "carefulSpeakerGuide": "One syllable: DRINK. Start with 'dr' blended (it sounds close to 'jr'), short 'ih', then the back-of-tongue 'ng' flowing into k.",
+          "fastSpeechFeatures": [
+            "'dr' is affricated: the d sounds close to /dʒ/, as in /dʒrɪŋk/.",
+            "The n is pronounced /ŋ/ before k: no separate n sound.",
+            "Past 'drank' /dræŋk/, participle 'drunk' /drʌŋk/."
+          ],
+          "intonationAndChunking": "In 'have a DRINK' the noun takes the stress; in 'Let's DRINK to that' the verb does.",
+          "keyDifference": "Use /ŋ/ before k and the short /ɪ/: DRINK, not 'dreen-k' or 'dring-guh'."
         },
-        "usageNotes": "海报 gloss『喝』正确。⚠️ 不规则变化：drink-drank-drunk。a drink 作名词在社交场合常指酒（Let's grab a drink 去喝一杯）；drunk 是形容词『喝醉的』。"
+        "grammar": {
+          "structure": "Irregular verb (drink–drank–drunk); also a countable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "drink",
+              "explanation": "Forms: drink, drinks, drank (past), drunk (past participle), drinking. Common error: 'I have drank'. Transitive ('drink coffee') and intransitive ('She doesn't drink' = alcohol). The adjective 'drunk' means intoxicated, which is why some speakers avoid the participle. Noun: 'a drink'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hiker on a mountain trail drinking water from a bottle, head tilted back, valley and peaks behind; medium shot, bright clear morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/drɪŋk/"
       }
     },
     {
       "id": "14",
       "word": "touch",
       "chinese": "触摸；碰",
-      "ipa": "tʌtʃ",
+      "ipa": "/tʌtʃ/",
       "image": "vocab/common-actions/14.webp",
       "analysis": {
-        "sense": "To put your hand or finger on something or someone, making physical contact, even for a moment.",
-        "definition": "To come into contact with something using your hand; figuratively, to affect someone emotionally, or to deal with a topic briefly.",
-        "examples": [
-          "Don't touch the wet paint!",
-          "The story really touched everyone in the room."
-        ],
-        "forms": [
-          "touches",
-          "touched",
-          "touching"
-        ],
-        "wordFamily": [
-          {
-            "word": "touch",
-            "pos": "noun",
-            "chinese": "触感；联系；少许"
-          },
-          {
-            "word": "touching",
-            "pos": "adjective",
-            "chinese": "感人的"
-          },
-          {
-            "word": "touchy",
-            "pos": "adjective",
-            "chinese": "敏感易怒的"
-          }
-        ],
-        "synonyms": [
-          "feel"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "tough"
-        ],
-        "history": "源自古法语 tochier（碰、敲），可能源于拟声的轻触声；从『指尖碰到』出发，引申出『心被碰到』的感动义。",
-        "mnemonic": "touch 的终点是『碰到』：指尖刚接触到的那一瞬，就是 touch；心被打动也是同一种『被碰到』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'touch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语最高频的接触类动词；keep in touch（保持联系）是告别时的标准说法。"
-        },
+        "translation": "摸；触摸；碰",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人告别时 Keep in touch! 是最常见的收尾语之一。",
+          "explanation": "Yes — 'touch' is standard in all English for making physical contact; it is also common figuratively in American speech.",
           "evidence": [
-            "Keep in touch! 是美式告别标配",
-            "博物馆展品旁的 Do not touch"
+            "'Keep in touch' and 'touch base' are everyday American phrases.",
+            "'Touched' meaning emotionally moved is common and neutral.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "touch",
+            "chinese": "摸；触摸；碰",
+            "ipa": "/tʌtʃ/",
+            "originalMeaning": "To put your hand, finger or another part of your body on something or someone, making contact. Neutral; figuratively, to affect someone's feelings.",
+            "synonyms": [
+              "feel",
+              "tap",
+              "brush",
+              "handle"
+            ],
+            "antonyms": [
+              "avoid",
+              "leave alone"
+            ],
+            "examples": [
+              "Don't touch the stove; it's still hot.",
+              "The museum asks visitors not to touch the paintings."
+            ],
+            "historicalEvolution": "From Old French 'touchier' (to touch, strike), probably of imitative origin, entering English around 1300. Emotional 'touched' (moved) dates from the 1500s."
+          },
+          {
+            "term": "keep in touch",
+            "chinese": "保持联系",
+            "ipa": "/ˌkip ɪn ˈtʌtʃ/",
+            "originalMeaning": "To continue communicating with someone you don't see often, by phone, text or messages. Common farewell phrase.",
+            "synonyms": [
+              "stay in touch",
+              "stay in contact",
+              "keep up with"
+            ],
+            "antonyms": [
+              "lose touch",
+              "drift apart"
+            ],
+            "examples": [
+              "Let's keep in touch after graduation.",
+              "We've kept in touch for twenty years, mostly by text."
+            ],
+            "historicalEvolution": "From the military phrase 'in touch' (in contact with neighboring units), it took on the social sense of continued communication in the 1800s."
+          },
+          {
+            "term": "touch base",
+            "chinese": "（简短地）联系一下；碰个头",
+            "ipa": "/ˌtʌtʃ ˈbeɪs/",
+            "originalMeaning": "To briefly contact someone to share updates or check in. Very American workplace phrase, slightly corporate.",
+            "synonyms": [
+              "check in",
+              "catch up",
+              "follow up"
+            ],
+            "antonyms": [
+              "lose contact"
+            ],
+            "examples": [
+              "Let's touch base on Friday about the budget.",
+              "I'm just touching base to see if you got my email."
+            ],
+            "historicalEvolution": "From baseball, where a runner must touch each base; the 'brief check-in' sense became common in American business English from the 1960s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tʌtʃ",
-          "fastIpa": "tʌtʃ",
-          "notes": "只有一个音节；ou 读短促的 /ʌ/，不是『奥』；结尾 tch 读 /tʃ/。海报标音字形失真，这里按美式标音。"
+          "slowIpa": "/tʌtʃ/",
+          "fastIpa": "/tʌtʃ/",
+          "carefulSpeakerGuide": "One syllable: TUTCH. A clear aspirated t, short 'uh' vowel, and the 'ch' of 'church' at the end. It rhymes with 'much'.",
+          "fastSpeechFeatures": [
+            "In 'touch it' the ch links into the vowel: /ˈtʌtʃɪt/.",
+            "Initial t is aspirated: a small puff of air, /tʰʌtʃ/."
+          ],
+          "intonationAndChunking": "In 'keep in TOUCH' and 'touch BASE' the last word takes the main stress.",
+          "keyDifference": "Use /ʌ/ as in 'much', not /u/ or 'tooch', and end with a full 'ch' without adding a vowel."
         },
-        "usageNotes": "海报 gloss『触摸』正确。touch 是最泛义的『碰』：只要有接触就算；tap 强调轻敲一下，stroke 强调来回抚摸。don't touch 是禁止触摸的标准告示语。 ⚠️ 海报上只标『触摸』，中文释义写作『触摸；碰』，多出的『碰』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Regular verb (transitive and intransitive); also a countable and uncountable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "touch",
+              "explanation": "Forms: touch, touches, touched, touching. Transitive ('touch the screen'); intransitive for two things in contact ('The wires are touching'). 'Touched' is also an adjective (emotionally moved). Noun: 'a touch' (a light contact; a small amount, as in 'a touch of salt'), 'in touch'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a toddler reaching out to gently touch the nose of a calm golden retriever in a backyard, fingers just making contact; low eye-level close-medium shot, soft afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tʌtʃ/"
       }
     },
     {
       "id": "15",
       "word": "sleep",
       "chinese": "睡觉",
-      "ipa": "slip",
+      "ipa": "/slip/",
       "image": "vocab/common-actions/15.webp",
       "analysis": {
-        "sense": "To rest with your eyes closed, unconscious, usually at night in bed.",
-        "definition": "To be in the natural resting state in which the body and mind recover; also the noun for that rest itself.",
-        "examples": [
-          "I didn't sleep well last night.",
-          "The baby sleeps through the night now."
-        ],
-        "forms": [
-          "sleeps",
-          "slept",
-          "sleeping"
-        ],
-        "wordFamily": [
-          {
-            "word": "sleepy",
-            "pos": "adjective",
-            "chinese": "困的"
-          },
-          {
-            "word": "asleep",
-            "pos": "adjective",
-            "chinese": "睡着的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [
-          "wake up"
-        ],
-        "confusables": [
-          "slip"
-        ],
-        "history": "源自古英语 slǣpan（睡觉）。不规则变化 sleep-slept-slept；fall asleep 是『入睡』，be asleep 是『睡着状态』。",
-        "mnemonic": "sleep-slept：睡过去，元音也短下去。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'sleep' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词；sleep in（睡懒觉）是美国周末固定说法。"
-        },
+        "translation": "睡觉；睡",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；过去式 slept。",
+          "explanation": "Yes — 'sleep' is standard in all English for resting unconscious.",
           "evidence": [
-            "美国日常 sleep in on weekends",
-            "get some sleep（睡一觉）"
+            "Americans say 'go to sleep' or 'go to bed', and 'sleep in' for staying in bed late.",
+            "'Sleep on it' (wait before deciding) is everyday advice.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "sleep",
+            "chinese": "睡觉；睡",
+            "ipa": "/slip/",
+            "originalMeaning": "To be in the natural state of rest in which your eyes are closed, your body is relaxed and your mind is unconscious. Neutral; also the noun for that rest.",
+            "synonyms": [
+              "doze",
+              "nap",
+              "snooze",
+              "rest"
+            ],
+            "antonyms": [
+              "wake",
+              "stay up"
+            ],
+            "examples": [
+              "I slept for ten hours after that long flight.",
+              "The baby finally fell asleep around midnight."
+            ],
+            "historicalEvolution": "From Old English 'slǣpan', related to German 'schlafen' and Dutch 'slapen', possibly from a root meaning slack or limp."
+          },
+          {
+            "term": "sleep in",
+            "chinese": "睡懒觉；晚起",
+            "ipa": "/ˌslip ˈɪn/",
+            "originalMeaning": "To stay in bed later than usual in the morning, on purpose. The usual American phrase; British speakers also say 'have a lie-in'.",
+            "synonyms": [
+              "sleep late",
+              "stay in bed"
+            ],
+            "antonyms": [
+              "get up early"
+            ],
+            "examples": [
+              "I love sleeping in on Saturdays.",
+              "We slept in and missed breakfast at the hotel."
+            ],
+            "historicalEvolution": "Originally meant to sleep at one's place of work (servants who 'slept in'); the 'stay in bed late' sense became standard in the 20th century."
+          },
+          {
+            "term": "sleep on it",
+            "chinese": "考虑一晚再决定",
+            "ipa": "/ˈslip ˌɑn ɪt/",
+            "originalMeaning": "To wait until the next day before making a decision, so you can think it over. Conversational.",
+            "synonyms": [
+              "think it over",
+              "mull it over",
+              "take time to decide"
+            ],
+            "antonyms": [
+              "decide on the spot"
+            ],
+            "examples": [
+              "The offer sounds good, but let me sleep on it.",
+              "Don't sign anything tonight; sleep on it first."
+            ],
+            "historicalEvolution": "Reflects the old belief that a night's rest brings clearer judgment; recorded in English since the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "slip",
-          "fastIpa": "slip",
-          "notes": "单音节，ee 读长音 /i/；与 slip（滑倒）的短音 /ɪ/ 不同。海报标音带长音符号，这里按美式标音。"
+          "slowIpa": "/slip/",
+          "fastIpa": "/slip/",
+          "carefulSpeakerGuide": "One syllable: SLEEP. Blend s and l, hold a long tense 'ee', and close the lips for p. Contrast with 'slip', which has the short vowel.",
+          "fastSpeechFeatures": [
+            "Past 'slept' has a short vowel: /slɛpt/.",
+            "'sleep in' links: /sliˈpɪn/."
+          ],
+          "intonationAndChunking": "In 'sleep IN' the particle takes the stress; in 'SLEEP on it' the verb does.",
+          "keyDifference": "Make the vowel long /i/ so 'sleep' doesn't sound like 'slip'."
         },
-        "usageNotes": "海报 gloss『睡觉』正确。⚠️ 不规则变化：sleep-slept-slept。分清：go to bed（上床）、fall asleep（入睡）、sleep in（睡懒觉）；nap 是小睡一会儿。"
+        "grammar": {
+          "structure": "Irregular verb (sleep–slept–slept), intransitive; also an uncountable noun",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "sleep",
+              "explanation": "Forms: sleep, sleeps, slept (past and past participle), sleeping. Intransitive ('sleep well'). 'Asleep' is a predicate adjective ('She's asleep', not 'an asleep girl'). 'Fall asleep' describes the moment of starting. Noun: 'sleep' is usually uncountable ('I need more sleep')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young man sleeping peacefully in bed under a white duvet, face relaxed and one arm over the pillow, early morning light filtering through sheer curtains; medium overhead-angle shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/slip/"
       }
     },
     {
       "id": "16",
       "word": "smell",
       "chinese": "闻；有气味",
-      "ipa": "smɛl",
+      "ipa": "/smɛɫ/",
       "image": "vocab/common-actions/16.webp",
       "analysis": {
-        "sense": "To sense odor with your nose; also to give off a particular odor.",
-        "definition": "To detect a scent through the nose, or for something to have a scent — good or bad; one of the five senses.",
-        "examples": [
-          "Smell this flower — it's amazing.",
-          "Something smells burnt in the kitchen."
-        ],
-        "forms": [
-          "smells",
-          "smelled",
-          "smelling"
-        ],
-        "wordFamily": [
-          {
-            "word": "smelly",
-            "pos": "adjective",
-            "chinese": "有臭味的"
-          },
-          {
-            "word": "smell",
-            "pos": "noun",
-            "chinese": "气味；嗅觉"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "smile"
-        ],
-        "history": "源自中古英语 smellen（闻、散发气味），来源不完全确定。美式过去式多用 smelled，英式也用 smelt。",
-        "mnemonic": "smell 是鼻子的工作：主动闻、被动有味，都是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'smell' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频感官动词。"
-        },
+        "translation": "闻；嗅；发出气味",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美式过去式 smelled 为主。",
+          "explanation": "Yes — 'smell' is standard in all English both for sensing odors and for giving them off.",
           "evidence": [
-            "美国日常 smells good（闻起来香）",
-            "smell test（嗅一嗅判断）"
+            "Used alone, 'It smells' usually means it smells bad.",
+            "Americans say 'smells like' plus a noun ('smells like smoke') in everyday speech.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "smell",
+            "chinese": "闻；嗅；发出气味",
+            "ipa": "/smɛl/",
+            "originalMeaning": "To notice an odor with your nose, or to have a particular odor. As a linking verb it takes an adjective ('smells good'). Neutral.",
+            "synonyms": [
+              "sniff",
+              "scent",
+              "detect"
+            ],
+            "antonyms": [
+              "be odorless"
+            ],
+            "examples": [
+              "I can smell something burning in the kitchen.",
+              "These towels smell like fresh laundry."
+            ],
+            "historicalEvolution": "First recorded in early Middle English with no known Old English form; its origin is uncertain. It soon displaced older 'stench' as the neutral word for odor."
+          },
+          {
+            "term": "smell like",
+            "chinese": "闻起来像",
+            "ipa": "/ˈsmɛl ˌlaɪk/",
+            "originalMeaning": "To have the odor of something; used with a noun or noun phrase. Everyday American usage.",
+            "synonyms": [
+              "smell of",
+              "have a scent of",
+              "reek of"
+            ],
+            "antonyms": [
+              "be odorless"
+            ],
+            "examples": [
+              "Your car smells like french fries.",
+              "The whole house smelled like cinnamon rolls."
+            ],
+            "historicalEvolution": "'Smell of' is the older pattern; 'smell like' became the more common choice in modern American speech."
+          },
+          {
+            "term": "smell fishy",
+            "chinese": "可疑；不对劲",
+            "ipa": "/ˌsmɛl ˈfɪʃi/",
+            "originalMeaning": "To seem suspicious, dishonest or not quite right. Informal; literally, to smell of fish that may have gone bad.",
+            "synonyms": [
+              "seem suspicious",
+              "sound off",
+              "seem shady"
+            ],
+            "antonyms": [
+              "seem legit",
+              "check out"
+            ],
+            "examples": [
+              "The deal sounds too good to be true; something smells fishy.",
+              "His excuse smelled fishy to me."
+            ],
+            "historicalEvolution": "'Fishy' meaning suspicious dates from the 1800s, from the idea that stale fish smells bad and can't be trusted."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "smɛl",
-          "fastIpa": "smɛl",
-          "notes": "单音节，e 读短音 /ɛ/。海报标音方向对，与美式标音一致。"
+          "slowIpa": "/smɛl/",
+          "fastIpa": "/smɛɫ/",
+          "carefulSpeakerGuide": "One syllable: SMELL. Blend s and m with no vowel between them, use the 'eh' of 'bed', and end with a dark l.",
+          "fastSpeechFeatures": [
+            "Final l is dark: /smɛɫ/.",
+            "'smells like' runs together: /ˈsmɛɫz ˌlaɪk/."
+          ],
+          "intonationAndChunking": "In 'it smells GREAT' or 'smells like SMOKE' the adjective or noun after the verb takes the stress.",
+          "keyDifference": "Don't add a vowel in 'sm' ('suh-mell'), and keep the final dark l instead of 'smeo'."
         },
-        "usageNotes": "海报 gloss『闻』正确。⚠️ smell 两个方向：人 smell 花（主动闻），花 smells good（散发香味，后接形容词）。It smells（有臭味）单独说多为贬义。 ⚠️ 海报上只标『闻』，中文释义写作『闻；有气味』，多出的『有气味』是 smell 的另一方向（散发气味）。"
+        "grammar": {
+          "structure": "Regular verb (transitive and linking); also a countable noun",
+          "points": [
+            {
+              "label": "Linking verb",
+              "excerpt": "smell",
+              "explanation": "As a linking verb it takes an adjective, not an adverb: 'It smells good', not 'It smells well'. Transitive for perceiving: 'I smell gas'; 'can' is usual with perception ('I can smell it'). Forms: smell, smells, smelled (American; British also 'smelt'), smelling. Noun: 'a smell'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman leaning over a steaming pot on a stove with eyes closed, smelling the aroma of simmering soup, a wooden spoon in hand; close-medium side shot, warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/smɛɫ/"
       }
     },
     {
       "id": "17",
       "word": "read",
       "chinese": "读；阅读",
-      "ipa": "rid",
+      "ipa": "/rid/",
       "image": "vocab/common-actions/17.webp",
       "analysis": {
-        "sense": "To look at written words and understand them, silently or aloud.",
-        "definition": "To interpret written text; also to say written words aloud for others, as in reading a story to a child.",
-        "examples": [
-          "She reads for an hour before bed.",
-          "Read the instructions before you start."
-        ],
-        "forms": [
-          "reads",
-          "read",
-          "reading"
-        ],
-        "wordFamily": [
-          {
-            "word": "reader",
-            "pos": "noun",
-            "chinese": "读者"
-          },
-          {
-            "word": "reading",
-            "pos": "noun",
-            "chinese": "阅读"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "reed"
-        ],
-        "history": "源自古英语 rǣdan（解读、猜测、劝告），本义是『解谜』——读懂符号就像解开谜题。过去式 read 拼写不变、读 /rɛd/。",
-        "mnemonic": "read 的老家是『解谜』：把符号解开，就是读。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'read' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词之一。"
-        },
+        "translation": "读；阅读；朗读",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；过去式 read 读 /rɛd/。",
+          "explanation": "Yes — 'read' is standard in all English for understanding written words.",
           "evidence": [
-            "美国日常 read the news",
-            "bedtime reading（睡前阅读）"
+            "Americans also use it for signs and messages ('Did you read my text?').",
+            "'Read up on' (research) and 'read between the lines' are common.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "read",
+            "chinese": "读；阅读；朗读",
+            "ipa": "/rid/",
+            "originalMeaning": "To look at written words and understand them, silently or aloud. Neutral everyday verb.",
+            "synonyms": [
+              "peruse",
+              "skim",
+              "scan",
+              "look over"
+            ],
+            "antonyms": [
+              "write"
+            ],
+            "examples": [
+              "I read about twenty pages before bed every night.",
+              "Can you read the instructions to me while I drive?"
+            ],
+            "historicalEvolution": "From Old English 'rǣdan', which meant to advise, interpret or guess (compare German 'raten', to advise). The sense 'interpret written symbols' became dominant in English."
+          },
+          {
+            "term": "read up on",
+            "chinese": "（为了解而）研读；查阅资料",
+            "ipa": "/ˌrid ˈʌp ɑn/",
+            "originalMeaning": "To read a lot about a subject so you understand it, usually to prepare for something.",
+            "synonyms": [
+              "research",
+              "study up on",
+              "look into"
+            ],
+            "antonyms": [
+              "go in blind"
+            ],
+            "examples": [
+              "I read up on the company before my interview.",
+              "She's reading up on sleep training for the baby."
+            ],
+            "historicalEvolution": "Formed with 'up' meaning thoroughly, as in 'study up'; common since the 1800s."
+          },
+          {
+            "term": "read between the lines",
+            "chinese": "体会言外之意",
+            "ipa": "/ˌrid bɪˌtwin ðə ˈlaɪnz/",
+            "originalMeaning": "To understand a meaning that is hinted at but not stated directly.",
+            "synonyms": [
+              "pick up on",
+              "infer",
+              "get the hint"
+            ],
+            "antonyms": [
+              "take it literally"
+            ],
+            "examples": [
+              "She said she was fine, but I could read between the lines.",
+              "Reading between the lines, they're not going to approve the budget."
+            ],
+            "historicalEvolution": "From a cryptographic practice: a hidden message could be written in every second line of a letter, so you had to read between the lines; figurative use is from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "rid",
-          "fastIpa": "rid",
-          "notes": "单音节，ea 读长音 /i/。⚠️ 过去式/过去分词仍拼 read，但读 /rɛd/（与 red 同音），靠时态语境区分。海报标音带长音符号，这里按美式标音。"
+          "slowIpa": "/rid/",
+          "fastIpa": "/rid/",
+          "carefulSpeakerGuide": "Present tense: REED, with a long 'ee'. Past and past participle are spelled the same but sound like 'red' /rɛd/. Start with an American r, lips slightly rounded.",
+          "fastSpeechFeatures": [
+            "The final d often goes unreleased before a consonant: 'read books' /rid ˈbʊks/.",
+            "Between vowels the d flaps: 'read it' /ˈriɾɪt/."
+          ],
+          "intonationAndChunking": "In 'read UP on it' the particle is stressed; in 'read between the LINES' the last noun carries the main stress.",
+          "keyDifference": "Say present 'read' /rid/ and past 'read' /rɛd/; many learners use one form for both."
         },
-        "usageNotes": "海报 gloss『读』正确。⚠️ 同形异音：现在时 read /rid/，过去时 read /rɛd/。read aloud 是『朗读』；read someone's mind 是『看穿心思』。 ⚠️ 海报上只标『读』，中文释义写作『读；阅读』，多出的『阅读』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Irregular verb (read–read–read), transitive and intransitive",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "read",
+              "explanation": "Forms: read /rid/, reads, read /rɛd/ (past and past participle), reading. The spelling never changes, but the past is pronounced 'red'. Transitive ('read a book') and intransitive ('She loves to read'). Patterns: 'read something to someone', 'read about something'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman curled up in an armchair by a rainy window reading a thick paperback, a mug of tea on the side table; medium shot, soft gray daylight and a warm lamp. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rid/"
       }
     },
     {
       "id": "18",
       "word": "hear",
       "chinese": "听到；听见",
-      "ipa": "hɪr",
+      "ipa": "/hɪɚ/",
       "image": "vocab/common-actions/18.webp",
       "analysis": {
-        "sense": "To perceive sound with your ears, whether you try to or not.",
-        "definition": "To receive sound through the ears; hearing is passive — sounds reach you — unlike listening, which is active and intentional.",
-        "examples": [
-          "Did you hear that noise?",
-          "I can't hear you — you're breaking up."
-        ],
-        "forms": [
-          "hears",
-          "heard",
-          "hearing"
-        ],
-        "wordFamily": [
-          {
-            "word": "hearing",
-            "pos": "noun",
-            "chinese": "听力；听证会"
-          },
-          {
-            "word": "overhear",
-            "pos": "verb",
-            "chinese": "无意中听到"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "here"
-        ],
-        "history": "源自古英语 hīeran（听），与德语 hören 同源。不规则变化 hear-heard-heard，heard 读 /hɝd/。",
-        "mnemonic": "hear 是耳朵被动接收：声音自己找上门。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'hear' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频感官动词；电话里 I can't hear you 极常用。"
-        },
+        "translation": "听到；听见",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；词尾 r 卷舌。",
+          "explanation": "Yes — 'hear' is standard in all English for perceiving sound, as opposed to 'listen', which is deliberate.",
           "evidence": [
-            "美国日常 Can you hear me?",
-            "hear back from（收到回复）"
+            "Americans also use it for receiving news: 'I heard you got a new job.'",
+            "'Can you hear me?' is the standard check on video calls.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "hear",
+            "chinese": "听到；听见",
+            "ipa": "/hɪr/",
+            "originalMeaning": "To notice a sound with your ears, whether or not you are trying to; also to be told a piece of news. Neutral.",
+            "synonyms": [
+              "catch",
+              "pick up",
+              "make out"
+            ],
+            "antonyms": [
+              "miss",
+              "be deaf to"
+            ],
+            "examples": [
+              "Did you hear that noise in the attic?",
+              "I heard they're opening a Trader Joe's downtown."
+            ],
+            "historicalEvolution": "From Old English 'hīeran', related to German 'hören'. The sense of being informed (hear news) is as old as the physical sense."
+          },
+          {
+            "term": "hear from",
+            "chinese": "收到……的消息",
+            "ipa": "/ˈhɪr ˌfrʌm/",
+            "originalMeaning": "To receive a message, call or letter from someone.",
+            "synonyms": [
+              "get word from",
+              "be contacted by"
+            ],
+            "antonyms": [
+              "lose touch with"
+            ],
+            "examples": [
+              "Have you heard from the landlord about the repairs?",
+              "We look forward to hearing from you."
+            ],
+            "historicalEvolution": "An old pattern in which 'from' marks the source of the news; 'look forward to hearing from you' became a standard letter closing in the 1900s."
+          },
+          {
+            "term": "hear someone out",
+            "chinese": "听某人把话说完",
+            "ipa": "/ˈhɪr ˌsʌmwʌn ˈaʊt/",
+            "originalMeaning": "To listen to everything someone wants to say before you respond or judge.",
+            "synonyms": [
+              "listen to",
+              "give someone a chance to explain"
+            ],
+            "antonyms": [
+              "cut someone off",
+              "interrupt"
+            ],
+            "examples": [
+              "Just hear me out before you say no.",
+              "The manager heard both sides out before deciding."
+            ],
+            "historicalEvolution": "'Out' here means to the end, as in 'see it out'; the phrase dates from the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "hɪr",
-          "fastIpa": "hɪr",
-          "notes": "单音节，ea 读 /ɪ/ 后接卷舌 r；与 here 同音。海报标音方向对，与美式标音一致。"
+          "slowIpa": "/hɪr/",
+          "fastIpa": "/hɪɚ/",
+          "carefulSpeakerGuide": "One syllable: HEER. Breathe out a soft h, glide through the 'ih' vowel and finish with an American r. Same sound as 'here'.",
+          "fastSpeechFeatures": [
+            "The vowel often sounds like a glide into r: /hɪɚ/.",
+            "Past 'heard' /hɝd/ has a different vowel, like 'bird'."
+          ],
+          "intonationAndChunking": "In 'Can you HEAR me?' the verb takes the focus; in 'hear me OUT' the particle does.",
+          "keyDifference": "Pronounce the past 'heard' /hɝd/ (rhymes with 'word'), not 'heered'."
         },
-        "usageNotes": "海报 gloss『听到』正确。⚠️ 与 listen 分工：hear 是被动『听见』（声音传到耳朵），listen 是主动『倾听』。hear from someone 是『收到某人消息』。 ⚠️ 海报上只标『听到』，中文释义写作『听到；听见』，多出的『听见』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Irregular verb (hear–heard–heard), transitive",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "hear",
+              "explanation": "Forms: hear, hears, heard /hɝd/ (past and past participle), hearing. A stative perception verb: usually 'I can hear it', not 'I am hearing it'. Patterns: 'hear someone do / doing something', 'hear about something', 'hear from someone'. Compare 'listen to' for deliberate attention."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman on a quiet forest trail stopping with her head turned and hand cupped behind her ear, hearing a distant bird call; medium shot, soft green-filtered morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɪɚ/"
       }
     },
     {
       "id": "19",
       "word": "write",
       "chinese": "写",
-      "ipa": "raɪt",
+      "ipa": "/raɪʔ/",
       "image": "vocab/common-actions/19.webp",
       "analysis": {
-        "sense": "To form letters or words on paper or a screen with a pen or keyboard.",
-        "definition": "To produce text by hand or typing — from a quick note to a whole book; the partner skill to reading.",
-        "examples": [
-          "Write your name at the top of the form.",
-          "She writes a blog about cooking."
-        ],
-        "forms": [
-          "writes",
-          "wrote",
-          "written",
-          "writing"
-        ],
-        "wordFamily": [
-          {
-            "word": "writer",
-            "pos": "noun",
-            "chinese": "作家；写作者"
-          },
-          {
-            "word": "handwriting",
-            "pos": "noun",
-            "chinese": "笔迹；书写"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "right"
-        ],
-        "history": "源自古英语 wrītan（刻、划），最早是在木头石头上刻字。不规则变化 write-wrote-written；w 不发音。",
-        "mnemonic": "write 的 w 不发音，老家是『刻字』：刻下来、写下来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'write' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词；write down（记下来）极常用。"
-        },
+        "translation": "写；书写",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；w 不发音，与 right 同音。",
+          "explanation": "Yes — 'write' is standard in all English for producing text by hand or keyboard.",
           "evidence": [
-            "美国日常 write it down",
-            "writing an email（写邮件）"
+            "Americans write to someone or, informally, write someone ('Write me when you get there'), which British speakers usually avoid.",
+            "'Write down' and 'write off' are common phrasal verbs.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "write",
+            "chinese": "写；书写",
+            "ipa": "/raɪt/",
+            "originalMeaning": "To form letters, words or numbers on a surface or screen; also to compose a text such as an email, book or song. Neutral.",
+            "synonyms": [
+              "jot",
+              "type",
+              "compose",
+              "draft"
+            ],
+            "antonyms": [
+              "read",
+              "erase"
+            ],
+            "examples": [
+              "Write your name at the top of the page.",
+              "She's writing a novel about her grandparents."
+            ],
+            "historicalEvolution": "From Old English 'wrītan', which originally meant to scratch or carve, as runes were carved into wood or stone; related to German 'reißen' (to tear)."
+          },
+          {
+            "term": "write down",
+            "chinese": "写下；记下",
+            "ipa": "/ˌraɪt ˈdaʊn/",
+            "originalMeaning": "To put something on paper so you have a record of it.",
+            "synonyms": [
+              "jot down",
+              "note down",
+              "take down"
+            ],
+            "antonyms": [
+              "memorize"
+            ],
+            "examples": [
+              "Let me write down your number.",
+              "I write down everything I spend for a month."
+            ],
+            "historicalEvolution": "'Down' here means onto the page, a sense used since the 1500s; 'put down in writing' is related."
+          },
+          {
+            "term": "write off",
+            "chinese": "把……当作失败；勾销",
+            "ipa": "/ˌraɪt ˈɔf/",
+            "originalMeaning": "To decide that someone or something is a failure or not worth attention; in accounting and taxes, to deduct a cost or cancel a debt.",
+            "synonyms": [
+              "dismiss",
+              "give up on",
+              "deduct"
+            ],
+            "antonyms": [
+              "count on",
+              "take seriously"
+            ],
+            "examples": [
+              "Critics wrote the team off, but they made the playoffs.",
+              "You can write off your home office on your taxes."
+            ],
+            "historicalEvolution": "From bookkeeping, where a debt was 'written off' the books as unrecoverable; the figurative 'dismiss as a failure' sense followed in the 1900s, and the tax sense is common in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "raɪt",
-          "fastIpa": "raɪt",
-          "notes": "单音节，w 不发音，i 读双元音 /aɪ/；与 right、rite 同音。海报标音方向对，与美式标音一致。"
+          "slowIpa": "/raɪt/",
+          "fastIpa": "/raɪʔ/",
+          "carefulSpeakerGuide": "One syllable: RITE. The w is silent. Start with an American r, then the 'eye' diphthong and a final t.",
+          "fastSpeechFeatures": [
+            "Final t is often a glottal stop: /raɪʔ/.",
+            "Between vowels it flaps: 'write it down' /ˌraɪɾɪt ˈdaʊn/, and 'writer' sounds close to 'rider'."
+          ],
+          "intonationAndChunking": "In 'write it DOWN' and 'write them OFF' the particle takes the main stress.",
+          "keyDifference": "Don't pronounce the w; 'write' sounds exactly like 'right'."
         },
-        "usageNotes": "海报 gloss『写』正确。⚠️ 不规则变化：write-wrote-written，w 不发音。write down 是『写下来/记下』；text someone 是发短信，比 write a message 更口语。"
+        "grammar": {
+          "structure": "Irregular verb (write–wrote–written), transitive and intransitive",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "write",
+              "explanation": "Forms: write, writes, wrote (past), written (past participle), writing (one t). Common error: 'I have wrote'. Patterns: 'write something', 'write to someone', American 'write someone', 'write about something'. Noun forms: 'writer', 'writing'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a close-up of a hand writing in a notebook with a fountain pen at a wooden café table, coffee cup beside it, ink lines visible but no readable words; shallow depth of field, warm morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/raɪʔ/"
       }
     },
     {
       "id": "20",
       "word": "see",
       "chinese": "看见；看到",
-      "ipa": "si",
+      "ipa": "/si/",
       "image": "vocab/common-actions/20.webp",
       "analysis": {
-        "sense": "To perceive with your eyes; also to understand, or to meet someone.",
-        "definition": "To notice or observe with the eyes; seeing is passive like hearing, while watching and looking are active and intentional.",
-        "examples": [
-          "I can see the mountains from my window.",
-          "See you tomorrow!"
-        ],
-        "forms": [
-          "sees",
-          "saw",
-          "seen",
-          "seeing"
-        ],
-        "wordFamily": [
-          {
-            "word": "sight",
-            "pos": "noun",
-            "chinese": "视力；景象"
-          },
-          {
-            "word": "see-through",
-            "pos": "adjective",
-            "chinese": "透明的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sea"
-        ],
-        "history": "源自古英语 sēon（看）。不规则变化 see-saw-seen；引申义『明白』（I see 我懂了）是日常口头禅。",
-        "mnemonic": "see 是眼睛被动接收：景象自己进入视野。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'see' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频动词之一；I see、See you 都是口头禅级说法。"
-        },
+        "translation": "看见；看到",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；过去式 saw。",
+          "explanation": "Yes — 'see' is standard in all English for perceiving with the eyes, as opposed to 'look' and 'watch', which are deliberate.",
           "evidence": [
-            "美国日常 See you later",
-            "I see what you mean（我懂你的意思）"
+            "Americans use 'see' for understanding ('I see what you mean') and for meeting or dating ('Are you seeing anyone?').",
+            "'See you' is a standard casual goodbye.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "see",
+            "chinese": "看见；看到",
+            "ipa": "/si/",
+            "originalMeaning": "To notice or perceive something with your eyes, without necessarily trying; also to understand, or to meet or visit someone. Neutral.",
+            "synonyms": [
+              "spot",
+              "notice",
+              "catch sight of",
+              "observe"
+            ],
+            "antonyms": [
+              "miss",
+              "overlook"
+            ],
+            "examples": [
+              "I saw a deer in the backyard this morning.",
+              "Can you see the screen from back there?"
+            ],
+            "historicalEvolution": "From Old English 'sēon', related to German 'sehen'. The sense 'understand' is recorded in Old English too, reflecting the common link between seeing and knowing."
+          },
+          {
+            "term": "I see",
+            "chinese": "我明白了；原来如此",
+            "ipa": "/aɪ ˈsi/",
+            "originalMeaning": "A response meaning you understand what someone has explained; with a flat tone it can show doubt or disappointment.",
+            "synonyms": [
+              "got it",
+              "I understand",
+              "makes sense"
+            ],
+            "antonyms": [
+              "I don't get it"
+            ],
+            "examples": [
+              "Oh, I see. So the meeting moved to Thursday.",
+              "I see why you were upset."
+            ],
+            "historicalEvolution": "Uses the old sense of 'see' as 'understand', common in English since the Middle Ages."
+          },
+          {
+            "term": "see to it",
+            "chinese": "务必做到；确保",
+            "ipa": "/ˈsi tu ɪt/",
+            "originalMeaning": "To make sure that something happens, usually followed by a 'that' clause. Slightly formal.",
+            "synonyms": [
+              "make sure",
+              "ensure",
+              "take care of"
+            ],
+            "antonyms": [
+              "neglect",
+              "overlook"
+            ],
+            "examples": [
+              "I'll see to it that everyone gets a copy.",
+              "Please see to it that the doors are locked."
+            ],
+            "historicalEvolution": "From 'see to' meaning attend to or look after, recorded since the 1500s; 'see to it that' became a fixed pattern."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "si",
-          "fastIpa": "si",
-          "notes": "单音节，ee 读长音 /i/；与 sea 同音。海报标音带长音符号，这里按美式标音。"
+          "slowIpa": "/si/",
+          "fastIpa": "/si/",
+          "carefulSpeakerGuide": "One syllable: SEE. A clean s and a long tense 'ee'. Don't let the s become 'sh'; 'see' and 'she' are different words.",
+          "fastSpeechFeatures": [
+            "'See you' often becomes /ˈsijə/.",
+            "Past 'saw' /sɔ/ (often /sɑ/), participle 'seen' /sin/."
+          ],
+          "intonationAndChunking": "In 'I SEE' the verb carries a falling tone; in 'see to it that…' the stress falls on 'SEE'.",
+          "keyDifference": "Keep s and sh apart: 'see' /si/, not 'she' /ʃi/."
         },
-        "usageNotes": "海报 gloss『看见』正确。⚠️ 不规则变化：see-saw-seen。与 look/watch 分工：see 被动看见，look at 主动看向，watch 持续观看（watch TV）。I see = 我明白了。 ⚠️ 海报上只标『看见』，中文释义写作『看见；看到』，多出的『看到』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Irregular verb (see–saw–seen), transitive",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "see",
+              "explanation": "Forms: see, sees, saw (past), seen (past participle), seeing. Common errors: 'I seen it' and 'I have saw'. A stative perception verb: 'I can see it', not 'I am seeing it' (but 'I'm seeing someone' = dating). Patterns: 'see someone do / doing something'. Compare deliberate 'look at' and 'watch'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a child at a car window pointing and wide-eyed as she sees a herd of elk in a mountain meadow; shot from inside the car over her shoulder, crisp morning light outside. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/si/"
       }
     },
     {
       "id": "21",
       "word": "listen",
       "chinese": "听；倾听",
-      "ipa": "ˈlɪsən",
+      "ipa": "/ˈlɪsn̩/",
       "image": "vocab/common-actions/21.webp",
       "analysis": {
-        "sense": "To pay attention to sound — music, a speaker, a podcast — on purpose.",
-        "definition": "To give attention to what you hear; active and intentional, unlike hearing, which happens whether you try or not.",
-        "examples": [
-          "Listen to this song — you'll love it.",
-          "She listened carefully to the instructions."
-        ],
-        "forms": [
-          "listens",
-          "listened",
-          "listening"
-        ],
-        "wordFamily": [
-          {
-            "word": "listener",
-            "pos": "noun",
-            "chinese": "听众；倾听者"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "lesson"
-        ],
-        "history": "源自古英语 hlysnan（倾听），与 hear 同族但强调主动。t 在词中不发音，是历史拼写遗留。",
-        "mnemonic": "listen 里的 t 不发音：竖起耳朵主动听，就是 listen。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'listen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词；listen to music/podcast 是日常搭配。"
-        },
+        "translation": "听；倾听",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；t 不发音。",
+          "explanation": "Yes — 'listen' is standard in all English for paying attention to sound on purpose.",
           "evidence": [
-            "美国日常 listen to a podcast",
-            "Listen up!（听好了）"
+            "'Listen to' is required before an object: listen to music, listen to me.",
+            "'Listen up' is a common American way to call a group to attention.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "listen",
+            "chinese": "听；倾听",
+            "ipa": "/ˈlɪsən/",
+            "originalMeaning": "To pay attention to a sound, a speaker or music on purpose, trying to hear it; also to take advice seriously. Neutral.",
+            "synonyms": [
+              "pay attention",
+              "tune in",
+              "lend an ear"
+            ],
+            "antonyms": [
+              "ignore",
+              "tune out"
+            ],
+            "examples": [
+              "I listen to podcasts on my commute.",
+              "You never listen when I tell you to bring a jacket."
+            ],
+            "historicalEvolution": "From Old English 'hlysnan' (to listen), related to archaic 'list' (to listen). The t appeared in Middle English spellings, probably by influence of 'list', but it is not pronounced in modern English."
+          },
+          {
+            "term": "listen up",
+            "chinese": "注意听；听好了",
+            "ipa": "/ˌlɪsən ˈʌp/",
+            "originalMeaning": "A command telling a group to pay attention to an announcement. Informal, American, used by coaches, teachers and leaders.",
+            "synonyms": [
+              "pay attention",
+              "heads up",
+              "everyone, listen"
+            ],
+            "antonyms": [
+              "tune out"
+            ],
+            "examples": [
+              "Listen up, everyone: the bus leaves at seven sharp.",
+              "The coach told the team to listen up."
+            ],
+            "historicalEvolution": "An American 20th-century formation, probably military, with 'up' adding urgency as in 'speak up'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlɪ sən",
-          "fastIpa": "ˈlɪsən",
-          "notes": "两音节，重音在第一音节；t 不发音，第二音节弱读 /sən/。海报标音方向对，这里按美式标音。"
+          "slowIpa": "/ˈlɪs.ən/",
+          "fastIpa": "/ˈlɪsn̩/",
+          "carefulSpeakerGuide": "Two syllables: LIS-en. The t is silent. Stress the first syllable with the short 'ih'; the second is a weak syllable, often just n.",
+          "fastSpeechFeatures": [
+            "The second syllable becomes a syllabic n: /ˈlɪsn̩/.",
+            "'listen to me' reduces 'to': /ˈlɪsn̩ tə mi/."
+          ],
+          "intonationAndChunking": "In 'LISten to ME' the verb and the object take stress; 'to' is weak /tə/.",
+          "keyDifference": "Never pronounce the t, and don't drop 'to' before an object: 'listen to music', not 'listen music'."
         },
-        "usageNotes": "⚠️ 海报 gloss『听』正确，但要与 hear 分清：listen 是主动倾听（listen to music），hear 是被动听见。listen 后接宾语必须加 to：listen to me。t 不发音，别读成『利斯腾』。 ⚠️ 海报上只标『听』，中文释义写作『听；倾听』，多出的『倾听』强调主动去听。"
+        "grammar": {
+          "structure": "Regular verb (intransitive; 'listen to' + object)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "listen",
+              "explanation": "Forms: listen, listens, listened, listening. Intransitive: it needs 'to' before an object ('listen to the radio'). Without an object: 'Listen!'. A dynamic verb, so 'I'm listening' is normal, unlike stative 'hear'. Noun: 'listener'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a teenager on a bus seat listening to music through over-ear headphones, eyes closed and head slightly tilted; close-medium shot, soft daylight through the bus window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɪsn̩/"
       }
     },
     {
       "id": "22",
       "word": "talk",
       "chinese": "说话；交谈",
-      "ipa": "tɔk",
+      "ipa": "/tɑk/",
       "image": "vocab/common-actions/22.webp",
       "analysis": {
-        "sense": "To speak with someone, exchanging words in conversation.",
-        "definition": "To communicate by speaking, usually informally with another person; also to discuss a topic.",
-        "examples": [
-          "We talked for hours last night.",
-          "Can I talk to you for a minute?"
-        ],
-        "forms": [
-          "talks",
-          "talked",
-          "talking"
-        ],
-        "wordFamily": [
-          {
-            "word": "talkative",
-            "pos": "adjective",
-            "chinese": "健谈的"
-          },
-          {
-            "word": "small talk",
-            "pos": "noun",
-            "chinese": "闲聊；寒暄"
-          }
-        ],
-        "synonyms": [
-          "chat",
-          "speak"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "walk"
-        ],
-        "history": "源自中古英语 talken（交谈），与 tale（故事）同源。l 不发音，与 walk 同型。small talk 是美国社交寒暄的固定说法。",
-        "mnemonic": "talk 和 tale 同源：你一言我一语讲故事，就是交谈；l 不发音。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'talk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最高频日常动词；small talk 是美国职场社交必备词。"
-        },
+        "translation": "说话；交谈；谈论",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；l 不发音，读 /tɔk/。",
+          "explanation": "Yes — 'talk' is standard in all English for speaking in conversation; it is more informal than 'speak'.",
           "evidence": [
-            "美国日常 talk to you later",
-            "small talk（寒暄闲聊）"
+            "Americans say 'talk to' far more than 'talk with', though both are fine.",
+            "'We need to talk' signals a serious conversation in American speech.",
+            "Neutral to informal register."
           ]
         },
+        "terms": [
+          {
+            "term": "talk",
+            "chinese": "说话；交谈；谈论",
+            "ipa": "/tɔk/",
+            "originalMeaning": "To speak in order to exchange ideas or information, usually informally with another person. Neutral, less formal than 'speak'.",
+            "synonyms": [
+              "chat",
+              "speak",
+              "converse",
+              "discuss"
+            ],
+            "antonyms": [
+              "be silent",
+              "listen"
+            ],
+            "examples": [
+              "We talked for hours on our first date.",
+              "Can I talk to you for a minute?"
+            ],
+            "historicalEvolution": "Middle English 'talken', probably a frequentative of 'tell' or related to 'tale', meaning to tell in small pieces; it has always been the more conversational word beside 'speak'."
+          },
+          {
+            "term": "talk someone into",
+            "chinese": "说服某人做",
+            "ipa": "/ˈtɔk ˌsʌmwʌn ˈɪntu/",
+            "originalMeaning": "To persuade someone to do something, often something they didn't want to do.",
+            "synonyms": [
+              "persuade",
+              "convince",
+              "coax"
+            ],
+            "antonyms": [
+              "talk someone out of",
+              "dissuade"
+            ],
+            "examples": [
+              "My friends talked me into running a half marathon.",
+              "She talked her dad into buying a dog."
+            ],
+            "historicalEvolution": "Built on the pattern 'verb + someone + into + -ing' (trick into, scare into), productive since the 1700s."
+          },
+          {
+            "term": "talk back",
+            "chinese": "顶嘴",
+            "ipa": "/ˌtɔk ˈbæk/",
+            "originalMeaning": "To answer someone in authority, such as a parent or teacher, rudely. Common in American family talk.",
+            "synonyms": [
+              "mouth off",
+              "sass",
+              "answer back"
+            ],
+            "antonyms": [
+              "obey",
+              "be respectful"
+            ],
+            "examples": [
+              "Don't talk back to your mother.",
+              "He got detention for talking back to the teacher."
+            ],
+            "historicalEvolution": "American usage since the late 1800s; British English prefers 'answer back'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "tɔk",
-          "fastIpa": "tɔk",
-          "notes": "单音节，l 不发音，元音 /ɔ/ 嘴型圆；与 walk 押韵。海报标音带长音符号，这里按美式标音。"
+          "slowIpa": "/tɔk/",
+          "fastIpa": "/tɑk/",
+          "carefulSpeakerGuide": "One syllable: TAWK. The l is silent. An aspirated t, the open 'aw' or 'ah' vowel, then k.",
+          "fastSpeechFeatures": [
+            "Many Americans say /tɑk/, rhyming with 'clock'.",
+            "'talk to' reduces 'to': /ˈtɑk tə/."
+          ],
+          "intonationAndChunking": "In 'Can I TALK to you?' the verb is stressed and 'to' is weak; in 'talk BACK' the particle is stressed.",
+          "keyDifference": "Don't pronounce the l, and keep 'talk' /tɔk/ distinct from 'took' /tʊk/ and 'tuck'."
         },
-        "usageNotes": "海报 gloss『说话』正确。talk to someone 是『和某人谈』；talk about 是『谈论某事』。与 speak 分工：talk 更口语、重交流，speak 更正式、重语言能力（speak English）。 ⚠️ 海报上只标『说话』，中文释义写作『说话；交谈』，多出的『交谈』强调你来我往地聊。"
+        "grammar": {
+          "structure": "Regular verb (intransitive; 'talk to/with/about'); also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "talk",
+              "explanation": "Forms: talk, talks, talked, talking. Usually intransitive with prepositions: 'talk to / with someone', 'talk about something'. Transitive only in set uses ('talk business', 'talk sense'). Compare 'speak' (more formal, used for languages: 'speak Chinese'). Noun: 'a talk' (a conversation; a lecture)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: two friends talking animatedly over coffee at a sidewalk café table, one gesturing mid-sentence while the other laughs; medium shot, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tɑk/"
       }
     },
     {
       "id": "23",
       "word": "dance",
       "chinese": "跳舞",
-      "ipa": "dæns",
+      "ipa": "/dæns/",
       "image": "vocab/common-actions/23.webp",
       "analysis": {
-        "sense": "To move your body rhythmically to music.",
-        "definition": "To move in rhythm to music, alone or with a partner; also the social event where people do this.",
-        "examples": [
-          "They danced all night at the wedding.",
-          "She takes dance classes on Saturdays."
-        ],
-        "forms": [
-          "dances",
-          "danced",
-          "dancing"
-        ],
-        "wordFamily": [
-          {
-            "word": "dancer",
-            "pos": "noun",
-            "chinese": "舞者"
-          },
-          {
-            "word": "dancing",
-            "pos": "noun",
-            "chinese": "跳舞"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "dense"
-        ],
-        "history": "源自古法语 danser（跳舞），更早来源不确定。美式读 /dæns/，英式读 /dɑːns/，是经典的美英发音差异词。",
-        "mnemonic": "dance 在美国读『丹斯』的 æ 音：跟着音乐跳起来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'dance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频；dance class、dance floor 都是固定搭配。"
-        },
+        "translation": "跳舞",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用词，但发音不同：美式 /dæns/（æ 音），英式 /dɑːns/。海报标音正是美式读法。",
+          "explanation": "Yes — 'dance' is standard in all English; Americans pronounce it with the vowel of 'cat', not the British 'ah'.",
           "evidence": [
-            "美国日常 dance class",
-            "美式发音 dæns 见于美国词典"
+            "A school 'dance' (prom, homecoming) is a central American social event.",
+            "'Dance around' an issue means to avoid it.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "dance",
+            "chinese": "跳舞",
+            "ipa": "/dæns/",
+            "originalMeaning": "To move your body rhythmically to music, usually following a set of steps or freely. Neutral; also the noun for the activity or a social event.",
+            "synonyms": [
+              "boogie",
+              "groove",
+              "bust a move"
+            ],
+            "antonyms": [
+              "sit still"
+            ],
+            "examples": [
+              "We danced all night at my cousin's wedding.",
+              "She's been taking salsa dance classes on Thursdays."
+            ],
+            "historicalEvolution": "From Old French 'dancer', of uncertain origin, possibly from a Frankish word; it entered English around 1300."
+          },
+          {
+            "term": "dance around",
+            "chinese": "回避（问题）；绕圈子",
+            "ipa": "/ˌdæns əˈraʊnd/",
+            "originalMeaning": "To avoid talking about something directly, usually an awkward topic or question.",
+            "synonyms": [
+              "sidestep",
+              "dodge",
+              "skirt",
+              "beat around the bush"
+            ],
+            "antonyms": [
+              "address",
+              "tackle head-on"
+            ],
+            "examples": [
+              "The senator danced around the question about taxes.",
+              "Stop dancing around it and tell me what happened."
+            ],
+            "historicalEvolution": "From the image of moving around something without touching it; a 20th-century figurative use, especially in American political talk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "dæns",
-          "fastIpa": "dæns",
-          "notes": "单音节，a 读 /æ/（张口短元音），是美式读法；英式读 /dɑːns/。海报标音正确，与美式标音一致。"
+          "slowIpa": "/dæns/",
+          "fastIpa": "/dæns/",
+          "carefulSpeakerGuide": "One syllable: DANCE, with the flat American 'a' of 'cat', often slightly raised before n. End with n and a clean s, no vowel after it.",
+          "fastSpeechFeatures": [
+            "The vowel before n is often raised and nasal, close to /dɛəns/.",
+            "A tiny t can appear between n and s: /dænts/."
+          ],
+          "intonationAndChunking": "In 'Do you want to DANCE?' the verb carries the focus; in 'dance aROUND it' the stress moves to 'round'.",
+          "keyDifference": "Use the American /æ/, not British /ɑ/ ('dahnce'), and don't add a vowel after the s."
         },
-        "usageNotes": "海报 gloss『跳舞』正确，标音是美式 /dæns/。dance 还可作名词指舞会（school dance 学校舞会）；dance floor 是舞池。"
+        "grammar": {
+          "structure": "Regular verb (intransitive and transitive); also a countable noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "dance",
+              "explanation": "Forms: dance, dances, danced, dancing (drop the e). Intransitive ('dance with someone', 'dance to a song'), transitive for named dances ('dance the tango'). Noun: 'a dance' (a set of moves; a school event); 'dancer'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a couple dancing on a wooden floor at an evening wedding reception, the woman mid-spin under her partner's raised hand, string lights above; medium-wide shot, warm festive light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dæns/"
       }
     },
     {
       "id": "24",
       "word": "sing",
       "chinese": "唱歌",
-      "ipa": "sɪŋ",
+      "ipa": "/sɪŋ/",
       "image": "vocab/common-actions/24.webp",
       "analysis": {
-        "sense": "To make musical sounds with your voice, usually with words.",
-        "definition": "To produce music with the voice, following a melody; from shower singing to professional performance.",
-        "examples": [
-          "She sings in a choir on Sundays.",
-          "Let's sing Happy Birthday together."
-        ],
-        "forms": [
-          "sings",
-          "sang",
-          "sung",
-          "singing"
-        ],
-        "wordFamily": [
-          {
-            "word": "singer",
-            "pos": "noun",
-            "chinese": "歌手"
-          },
-          {
-            "word": "song",
-            "pos": "noun",
-            "chinese": "歌曲"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "sin"
-        ],
-        "history": "源自古英语 singan（唱）。不规则变化 sing-sang-sung，与 swim、drink 同型；名词 song 是唱出来的歌。",
-        "mnemonic": "sing-sang-sung：唱着唱着，元音也跟着旋律变。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'sing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频；sing along（跟着唱）是固定说法。"
-        },
+        "translation": "唱；唱歌",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；词尾读鼻音 /ŋ/。",
+          "explanation": "Yes — 'sing' is standard in all English for making music with the voice.",
           "evidence": [
-            "美国日常 sing along",
-            "sing karaoke（唱卡拉OK）"
+            "Americans 'sing along' to songs and 'sing karaoke'.",
+            "'Sing someone's praises' is a common idiom in American speech and writing.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "sing",
+            "chinese": "唱；唱歌",
+            "ipa": "/sɪŋ/",
+            "originalMeaning": "To make musical sounds with your voice, usually words following a tune. Neutral; birds also sing.",
+            "synonyms": [
+              "croon",
+              "hum",
+              "belt out",
+              "serenade"
+            ],
+            "antonyms": [
+              "be silent"
+            ],
+            "examples": [
+              "She sings in a church choir on Sundays.",
+              "We sang 'Happy Birthday' as he blew out the candles."
+            ],
+            "historicalEvolution": "From Old English 'singan', a Germanic verb related to German 'singen'; its forms 'sang' and 'sung' keep the old strong-verb vowel changes."
+          },
+          {
+            "term": "sing along",
+            "chinese": "跟着唱",
+            "ipa": "/ˌsɪŋ əˈlɔŋ/",
+            "originalMeaning": "To sing together with a recording or with other people. Informal.",
+            "synonyms": [
+              "join in",
+              "sing with"
+            ],
+            "antonyms": [
+              "listen silently"
+            ],
+            "examples": [
+              "The whole stadium sang along to the chorus.",
+              "My kids sing along to every song in the car."
+            ],
+            "historicalEvolution": "A 20th-century American phrasal verb; the noun 'sing-along' for a group singing event dates from the 1950s."
+          },
+          {
+            "term": "sing someone's praises",
+            "chinese": "对某人赞不绝口",
+            "ipa": "/ˌsɪŋ ˌsʌmwʌnz ˈpreɪzɪz/",
+            "originalMeaning": "To praise someone or something enthusiastically and often.",
+            "synonyms": [
+              "rave about",
+              "speak highly of",
+              "praise"
+            ],
+            "antonyms": [
+              "criticize",
+              "badmouth"
+            ],
+            "examples": [
+              "My sister keeps singing the praises of her new air fryer.",
+              "The reviewers sang her praises."
+            ],
+            "historicalEvolution": "From religious language, where hymns 'sing the praises' of God; applied to people and things since the 1600s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪŋ",
-          "fastIpa": "sɪŋ",
-          "notes": "单音节，i 读短音 /ɪ/，词尾 ng 读鼻音 /ŋ/，不要读成 n。海报标音把 ŋ 写成了 n，这里按美式标音。"
+          "slowIpa": "/sɪŋ/",
+          "fastIpa": "/sɪŋ/",
+          "carefulSpeakerGuide": "One syllable: SING. Short 'ih' and the back-of-tongue 'ng' at the end, with no hard g sound after it.",
+          "fastSpeechFeatures": [
+            "Before a vowel 'ng' links without a g: 'sing along' /ˌsɪŋəˈlɔŋ/.",
+            "Past 'sang' /sæŋ/, participle 'sung' /sʌŋ/."
+          ],
+          "intonationAndChunking": "In 'sing aLONG' the particle takes the stress; in 'sing her PRAISes' the noun does.",
+          "keyDifference": "End with /ŋ/ only, not 'sing-g' or 'sin', and keep the short /ɪ/."
         },
-        "usageNotes": "海报 gloss『唱歌』正确。⚠️ 不规则变化：sing-sang-sung。sing a song 是『唱一首歌』；singer 是歌手，songwriter 是词曲作者。"
+        "grammar": {
+          "structure": "Irregular verb (sing–sang–sung), intransitive and transitive",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "sing",
+              "explanation": "Forms: sing, sings, sang (past), sung (past participle), singing. Common error: 'I have sang'. Intransitive ('She sings well') and transitive ('sing a song', 'sing someone to sleep'). Nouns: 'singer', 'singing'. Don't confuse with 'sign' /saɪn/."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young woman singing into a microphone on a small stage at a cozy music bar, eyes closed and one hand raised; medium shot from the audience, warm spotlight against a dim background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɪŋ/"
       }
     },
     {
       "id": "25",
       "word": "draw",
       "chinese": "画；绘制",
-      "ipa": "drɔ",
+      "ipa": "/drɑ/",
       "image": "vocab/common-actions/25.webp",
       "analysis": {
-        "sense": "To make a picture with a pen, pencil or crayon, using lines.",
-        "definition": "To create an image by making lines on a surface; also to pull something toward you, or to attract attention.",
-        "examples": [
-          "The kids drew pictures of their family.",
-          "Can you draw a map for me?"
-        ],
-        "forms": [
-          "draws",
-          "drew",
-          "drawn",
-          "drawing"
-        ],
-        "wordFamily": [
-          {
-            "word": "drawing",
-            "pos": "noun",
-            "chinese": "图画；素描"
-          },
-          {
-            "word": "drawer",
-            "pos": "noun",
-            "chinese": "抽屉"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 dragan（拉、拖），画画是『拖着笔走』，故引申为绘制。不规则变化 draw-drew-drawn；抽屉 drawer 也是『拉出来』的东西。",
-        "mnemonic": "draw 的老家是『拉』：拖着笔拉出线条，就是画。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'draw' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频；drawing 是儿童与艺术语境固定词。"
-        },
+        "translation": "画；绘制",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；过去式 drew。",
+          "explanation": "Yes — 'draw' is standard in all English for making pictures with lines, as opposed to 'paint', which uses paint and brushes.",
           "evidence": [
-            "美国日常 draw a picture",
-            "drawing class（绘画课）"
+            "Americans also use it to mean pull or attract ('draw a crowd', 'draw the curtains').",
+            "'Draw the line' and 'draw a blank' are everyday idioms.",
+            "Neutral register."
           ]
         },
+        "terms": [
+          {
+            "term": "draw",
+            "chinese": "画；绘制",
+            "ipa": "/drɔ/",
+            "originalMeaning": "To make a picture or diagram by making lines on a surface with a pencil, pen or crayon. Neutral; it also means to pull or attract.",
+            "synonyms": [
+              "sketch",
+              "doodle",
+              "trace",
+              "outline"
+            ],
+            "antonyms": [
+              "erase"
+            ],
+            "examples": [
+              "My daughter drew a picture of our family for the fridge.",
+              "Can you draw me a quick map to the restaurant?"
+            ],
+            "historicalEvolution": "From Old English 'dragan' (to drag, pull), the same root as 'drag'. The picture sense comes from 'drawing' a pen or line across a surface, recorded from the 1200s."
+          },
+          {
+            "term": "draw the line",
+            "chinese": "划清界限；（坚持）底线",
+            "ipa": "/ˌdrɔ ðə ˈlaɪn/",
+            "originalMeaning": "To set a limit on what you are willing to do or accept. Often 'draw the line at something'.",
+            "synonyms": [
+              "set a limit",
+              "put your foot down",
+              "set boundaries"
+            ],
+            "antonyms": [
+              "go along with anything"
+            ],
+            "examples": [
+              "I'll help you move, but I draw the line at carrying the piano.",
+              "Parents have to draw the line somewhere with screen time."
+            ],
+            "historicalEvolution": "Possibly from marking a boundary line on a field or in sport; figurative use is recorded from the late 1700s."
+          },
+          {
+            "term": "draw a blank",
+            "chinese": "（突然）想不起来；一无所获",
+            "ipa": "/ˌdrɔ ə ˈblæŋk/",
+            "originalMeaning": "To be unable to remember something or to get any result from an effort.",
+            "synonyms": [
+              "blank",
+              "go blank",
+              "forget",
+              "come up empty"
+            ],
+            "antonyms": [
+              "remember",
+              "recall"
+            ],
+            "examples": [
+              "I recognized her face but drew a blank on her name.",
+              "Police searched for witnesses but drew a blank."
+            ],
+            "historicalEvolution": "From lotteries, where 'drawing a blank' meant pulling a ticket that won nothing; figurative use is from the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "drɔ",
-          "fastIpa": "drɔ",
-          "notes": "单音节，aw 读 /ɔ/ 嘴型圆；与 talk、walk 押韵。海报标音带长音符号，这里按美式标音。"
+          "slowIpa": "/drɔ/",
+          "fastIpa": "/drɑ/",
+          "carefulSpeakerGuide": "One syllable: DRAW. Blend 'dr' (it sounds close to 'jr'), then an open 'aw' or 'ah'. There is no r at the end in American English.",
+          "fastSpeechFeatures": [
+            "Many Americans say /drɑ/, rhyming with 'spa'.",
+            "Before a vowel no r is added: 'draw it' /ˈdrɔ.ɪt/, not 'draw-r-it'.",
+            "Past 'drew' /dru/, participle 'drawn' /drɔn/."
+          ],
+          "intonationAndChunking": "In 'draw the LINE' and 'draw a BLANK' the final noun takes the main stress.",
+          "keyDifference": "Don't add an r at the end ('drawr'), and blend 'dr' tightly without a vowel between."
         },
-        "usageNotes": "海报 gloss『画』正确。⚠️ 不规则变化：draw-drew-drawn。draw 还可指『拉上（窗帘）』（draw the curtains）、『吸引』（draw attention）、比赛『打平』（a draw 平局）。drawer（抽屉）读 /drɔr/，与 draw 拼写相近别混。 ⚠️ 海报上只标『画』，中文释义写作『画；绘制』，多出的『绘制』是同一动作的另一说法。"
+        "grammar": {
+          "structure": "Irregular verb (draw–drew–drawn), transitive and intransitive",
+          "points": [
+            {
+              "label": "Irregular verb",
+              "excerpt": "draw",
+              "explanation": "Forms: draw, draws, drew (past), drawn (past participle), drawing. Common error: 'I have drew'. Transitive ('draw a cat') and intransitive ('She loves to draw'). Noun: 'a drawing' (the picture). 'Draw' uses lines; 'paint' uses paint."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young girl at a kitchen table drawing a house and a tree with colored pencils on white paper, tongue out in concentration; slightly overhead medium shot, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/drɑ/"
       }
     }
   ]

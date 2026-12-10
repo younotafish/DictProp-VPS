@@ -13,931 +13,1515 @@
       "id": "01",
       "word": "aphid",
       "chinese": "蚜虫",
-      "ipa": "ˈeɪfɪd",
+      "ipa": "/ˈeɪfɪd/",
       "image": "vocab/insects/01.webp",
       "analysis": {
-        "sense": "A tiny soft-bodied insect that feeds on plant sap and often clusters on stems and leaves.",
-        "definition": "A very small, pear-shaped insect that sucks sap from plants; aphids multiply fast and are a common garden pest, often tended by ants for their sweet honeydew.",
-        "examples": [
-          "Aphids covered the underside of the rose leaves.",
-          "Ladybugs help keep aphids under control in the garden."
-        ],
-        "forms": [
-          "aphids"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "aphid 是 18 世纪博物学家造出的学名式词，来源说法不一，可能与希腊语里『丰饶、大量』的意思有关——正合它一窝蜂繁殖的样子；年代与词源都只能说『可能』。",
-        "mnemonic": "aphid 读起来像 a kid 的近亲：小小一只、成群结队，专吸植物汁液。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'aphid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "园艺和农事语境里的标准词；日常闲聊不常用，种菜、养花的人会说。"
-        },
+        "translation": "蚜虫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国园艺店的杀虫剂标签和种植指南里 aphid 是固定词。",
+          "explanation": "Yes — 'aphid' is the standard American word for these sap-sucking garden pests, used by gardeners, extension services, and garden centers alike.",
           "evidence": [
-            "美国园艺指南里 aphids on roses 是常见搭配",
-            "杀虫剂标签常写 controls aphids"
+            "American garden centers sell sprays and ladybugs labeled 'for aphids'.",
+            "University extension guides and gardening columns use 'aphids' as the everyday term, not just the scientific one.",
+            "Casual speakers sometimes say 'plant lice' or 'greenflies', but 'greenfly' is chiefly British and rare in the US.",
+            "Shared with British English in meaning; no register restriction."
           ]
         },
+        "terms": [
+          {
+            "term": "aphid",
+            "chinese": "蚜虫",
+            "ipa": "/ˈeɪfɪd/",
+            "originalMeaning": "A tiny, soft-bodied insect that sucks sap from plant stems and leaves, often in dense green or black clusters; a common garden and crop pest. Usually used in the plural.",
+            "synonyms": [
+              "plant louse",
+              "greenfly"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The undersides of my rose leaves are covered in aphids again.",
+              "We released a few hundred ladybugs in the greenhouse to keep the aphids under control."
+            ],
+            "historicalEvolution": "Coined in modern Latin as the genus name 'Aphis' by Linnaeus in the 1750s; the source of 'Aphis' is uncertain. English 'aphid' was formed from it in the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈeɪ fɪd",
-          "fastIpa": "ˈeɪfɪd",
-          "notes": "两个音节，重音在第一音节；ph 读 /f/，词尾 -id 是短促的 /ɪd/。"
+          "slowIpa": "/ˈeɪ.fɪd/",
+          "fastIpa": "/ˈeɪfɪd/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: AY-fid. The first vowel is the diphthong in 'day', not a short 'a'. The 'ph' is a plain f, and the final d must be voiced and audible.",
+          "fastSpeechFeatures": [
+            "The second vowel reduces toward a short, lax /ɪ/ or schwa: AY-fəd.",
+            "In the plural 'aphids' the final /dz/ cluster stays voiced: /ˈeɪfɪdz/."
+          ],
+          "intonationAndChunking": "Alone it falls on the first syllable: AY↘-fid. In 'an APHID infestation' or 'covered in APHIDS', the word carries the main stress of its phrase.",
+          "keyDifference": "Keep the final d: Chinese speakers often drop it or devoice it, so 'aphid' sounds like 'AY-fi' or 'AY-fit'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈeɪfɪd。蚜虫常和蚂蚁共生，英文里说 ants farm aphids（蚂蚁『放牧』蚜虫）。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "aphid",
+              "explanation": "Plural 'aphids', which is the form people use most because aphids appear in groups: 'The kale has aphids.' Common collocations: 'an aphid infestation', 'get rid of aphids', 'spray for aphids'. Some older texts use the plural 'aphides' of the Latin 'aphis', but 'aphids' is standard."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro photograph of a dense cluster of tiny pale-green aphids on a tender rose stem in a backyard garden, one ant tending them, soft morning sunlight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈeɪfɪd/"
       }
     },
     {
       "id": "02",
       "word": "cicada",
       "chinese": "蝉",
-      "ipa": "sɪˈkeɪdə",
+      "ipa": "/səˈkeɪɾə/",
       "image": "vocab/insects/02.webp",
       "analysis": {
-        "sense": "A large insect with transparent wings that makes a loud, buzzing song in summer.",
-        "definition": "A stout insect with clear, veined wings; males sing loudly in hot weather, and some North American broods emerge only every 13 or 17 years.",
-        "examples": [
-          "Cicadas were singing in the trees all afternoon.",
-          "She found an empty cicada shell on the fence."
-        ],
-        "forms": [
-          "cicadas",
-          "cicadae"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 cicada，古罗马人就用这个词指蝉，词形几乎原样进入英语；它响亮的鸣声在地中海文学里被写了两千多年。",
-        "mnemonic": "cicada 里藏着 sing 的影子：夏天一到，它就在树上开演唱会。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'cicada' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "自然与新闻语境词；美国东部周期蝉大爆发年份，cicada 会上全国新闻。"
-        },
+        "translation": "蝉；知了",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国有著名的 17 年周期蝉（periodical cicadas），是本土自然话题。",
+          "explanation": "Yes — 'cicada' is the normal American word for this loud summer insect, and periodical cicada emergences are national news in the US.",
           "evidence": [
-            "美国新闻常报 periodical cicada emergence",
-            "夏季天气预报会提 cicada chorus（蝉鸣合唱）"
+            "American news outlets cover 13- and 17-year 'cicada broods' and 'cicada season' every time one emerges.",
+            "In parts of the US people loosely and incorrectly call cicadas 'locusts', but 'cicada' is the standard and correct term.",
+            "Both /sɪˈkeɪdə/ and /sɪˈkɑdə/ are heard in the US; the 'KAY' version is very common.",
+            "No register restriction; shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "cicada",
+            "chinese": "蝉；知了",
+            "ipa": "/sɪˈkeɪdə/ or /sɪˈkɑdə/",
+            "originalMeaning": "A stout insect with large, clear, veined wings whose males make a loud, droning buzz in hot weather; some North American species emerge in huge numbers every 13 or 17 years.",
+            "synonyms": [
+              "periodical cicada",
+              "dog-day cicada"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The cicadas were so loud last night that we had to close the windows.",
+              "My kids collected a whole jar of empty cicada shells from the oak tree."
+            ],
+            "historicalEvolution": "Borrowed directly from Latin 'cicada', the Roman name for the insect, in the late Middle Ages. The Latin word may be imitative of its sound, but its origin is uncertain."
+          },
+          {
+            "term": "cicada brood",
+            "chinese": "周期蝉群",
+            "ipa": "/sɪˈkeɪdə ˌbrud/",
+            "originalMeaning": "A population of periodical cicadas that emerges from the ground in the same region in the same year, every 13 or 17 years; broods are numbered with Roman numerals.",
+            "synonyms": [
+              "cicada emergence",
+              "periodical cicadas"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A massive cicada brood is expected to emerge across Illinois this spring.",
+              "The last time this cicada brood came out, I was still in high school."
+            ],
+            "historicalEvolution": "'Brood' comes from Old English 'brōd', young hatched at one time. American entomologists in the 1890s began numbering the separate periodical cicada populations as 'broods', and the term spread into news coverage."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪ ˈkeɪ də",
-          "fastIpa": "sɪˈkeɪdə",
-          "notes": "三个音节，重音在第二音节 /keɪ/；首音节是弱读的 /sɪ/，别读成『西卡达』。"
+          "slowIpa": "/sɪ.ˈkeɪ.də/",
+          "fastIpa": "/səˈkeɪɾə/",
+          "carefulSpeakerGuide": "Three syllables, stress on the middle: si-KAY-duh (or si-KAH-duh). The first syllable is short and weak, the last is a schwa. Start with a clear s, not 'sh'.",
+          "fastSpeechFeatures": [
+            "The d between vowels is flapped: /səˈkeɪɾə/, close to 'suh-KAY-ruh'.",
+            "The unstressed first vowel reduces to schwa: 'suh-', not 'see-'."
+          ],
+          "intonationAndChunking": "Stress the middle syllable: si-KA↘-da. In 'cicada SEAson' or 'a cicada BROOD', the following noun takes the phrase stress and 'cicada' is said quickly.",
+          "keyDifference": "Put the stress on the second syllable; saying 'SEE-ka-da' with first-syllable stress sounds foreign."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 sɪˈkeɪdə。美国口语里也有人把第二音节读作 /kɑ/，两种都通。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cicada",
+              "explanation": "Plural 'cicadas'. Often used attributively: 'cicada season', 'cicada shell', 'cicada song', 'cicada brood'. The insect 'sings', 'buzzes', or 'drones'; nymphs 'emerge' and adults 'molt'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photograph of a red-eyed periodical cicada with clear veined wings clinging to the bark of an oak tree beside its empty brown nymph shell, suburban backyard, warm late-afternoon summer light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/səˈkeɪɾə/"
       }
     },
     {
       "id": "03",
       "word": "ant",
       "chinese": "蚂蚁",
-      "ipa": "ænt",
+      "ipa": "/ænt/",
       "image": "vocab/insects/03.webp",
       "analysis": {
-        "sense": "A small social insect that lives in colonies and is known for carrying loads many times its weight.",
-        "definition": "A small insect that lives in organized colonies with a queen and workers; ants forage in trails and can lift many times their own body weight.",
-        "examples": [
-          "Ants were marching across the picnic blanket.",
-          "He watched an ant drag a crumb twice its size."
-        ],
-        "forms": [
-          "ants"
-        ],
-        "wordFamily": [
-          {
-            "word": "anthill",
-            "pos": "noun",
-            "chinese": "蚁丘"
-          },
-          {
-            "word": "anteater",
-            "pos": "noun",
-            "chinese": "食蚁兽"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "aunt"
-        ],
-        "history": "源自古英语 æmette，一千多年里慢慢缩短成 ant；anteater（食蚁兽）、anthill（蚁丘）都是在它身上长出来的复合词。",
-        "mnemonic": "ant 和 aunt 在很多美国人口中同音：蚂蚁阿姨傻傻分不清，靠语境。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'ant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；野餐、厨房、院子话题里天天出现，fire ants（火蚁）是美国南方生活词。"
-        },
+        "translation": "蚂蚁",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国南方 fire ants、carpenter ants 都是日常害虫词。",
+          "explanation": "Yes — 'ant' is the only everyday word Americans use for this insect, in every register.",
           "evidence": [
-            "美国野餐文化里 ants at a picnic 是固定笑话",
-            "灭虫公司广告常写 ant control"
+            "Everyday American compounds include 'fire ants', 'carpenter ants', 'ant bait', and 'ant hill'.",
+            "The idiom 'ants in your pants' is common in American speech, especially to and about restless kids.",
+            "Shared with British English; no alternative word competes with it."
           ]
         },
+        "terms": [
+          {
+            "term": "ant",
+            "chinese": "蚂蚁",
+            "ipa": "/ænt/",
+            "originalMeaning": "A small insect that lives in organized colonies with a queen and workers, typically following scent trails to find and carry food.",
+            "synonyms": [
+              "pismire",
+              "emmet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We have ants in the kitchen again, so don't leave any crumbs on the counter.",
+              "The kids spent half an hour watching a line of ants carry a cracker across the patio."
+            ],
+            "historicalEvolution": "From Old English 'ǣmete', which became Middle English 'amete' and then 'ampte' and 'ant'; the older form survives in dialect 'emmet'. It is related to German 'Ameise'."
+          },
+          {
+            "term": "ants in your pants",
+            "chinese": "坐立不安；坐不住",
+            "ipa": "/ˈænts ɪn jɚ ˈpænts/",
+            "originalMeaning": "Informal: unable to sit still because of restlessness, impatience, or excitement. Playful and casual, often said to children.",
+            "synonyms": [
+              "fidgety",
+              "restless",
+              "antsy"
+            ],
+            "antonyms": [
+              "calm",
+              "settled"
+            ],
+            "examples": [
+              "You've got ants in your pants today — what's going on?",
+              "By the third hour of the flight, every kid on the plane had ants in their pants."
+            ],
+            "historicalEvolution": "An American rhyming expression recorded from the 1920s and 1930s, picturing someone squirming as if ants were crawling inside their clothes. The related adjective 'antsy' (restless) is also American."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ænt",
-          "fastIpa": "ænt",
-          "notes": "单音节；元音是开口的 /æ/，词尾 nt 两个辅音都要带出来，别吞掉 t。"
+          "slowIpa": "/ˈænt/",
+          "fastIpa": "/ænt/",
+          "carefulSpeakerGuide": "One syllable: ANT, with the wide, open 'a' of 'cat' (lower the jaw), then n and a crisp t. It sounds the same as 'aunt' for most Americans.",
+          "fastSpeechFeatures": [
+            "Before a consonant the t is often unreleased or glottalized: 'ant bait' sounds like /ænʔ beɪt/.",
+            "In 'ants' the t can nearly vanish between n and s: /æns/ ~ /ænts/.",
+            "The vowel /æ/ before a nasal is raised and slightly gliding in many American accents: close to 'ee-ant'."
+          ],
+          "intonationAndChunking": "In compounds the first part usually gets the stress: 'FIRE ants', 'ANT hill'. In the idiom: 'ANTS in your PANTS', with the two rhyming words stressed.",
+          "keyDifference": "Use the open /æ/, not the 'e' of 'bet'; 'ant' said with /ɛ/ sounds like 'ent'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ænt。注意与 aunt（阿姨）同音：My aunt saw an ant。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ant",
+              "explanation": "Plural 'ants'. Usually spoken of in the plural: 'There are ants in the pantry.' Collocations: 'an ant colony', 'an ant trail', 'an ant bite', 'fire ants'. Related adjective: 'antsy' (informal, restless)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro photograph of a line of small black ants carrying cookie crumbs along the edge of a white kitchen countertop, soft daylight from a window, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ænt/"
       }
     },
     {
       "id": "04",
       "word": "bee",
       "chinese": "蜜蜂",
-      "ipa": "bi",
+      "ipa": "/bi/",
       "image": "vocab/insects/04.webp",
       "analysis": {
-        "sense": "A flying insect that collects nectar and pollen from flowers and makes honey.",
-        "definition": "A social flying insect that gathers nectar and pollen, pollinates flowers, and, in the honeybee's case, produces honey and wax in a hive.",
-        "examples": [
-          "A bee landed on the sunflower.",
-          "Bees were buzzing around the hive."
-        ],
-        "forms": [
-          "bees"
-        ],
-        "wordFamily": [
-          {
-            "word": "beehive",
-            "pos": "noun",
-            "chinese": "蜂巢；蜂箱"
-          },
-          {
-            "word": "beekeeper",
-            "pos": "noun",
-            "chinese": "养蜂人"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "be"
-        ],
-        "history": "源自古英语 bēo，与德语 Biene 同源；beehive、beekeeper、honeybee 都是围绕它的复合词，busy as a bee 的比喻也用了几百年。",
-        "mnemonic": "bee 和 be 同音：To bee or not to bee，蜜蜂版的生存问题。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'bee' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；花园、蜂蜜、过敏话题都离不开，bee sting（蜂蜇）是生活词。"
-        },
+        "translation": "蜜蜂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国农业和环保新闻里 save the bees 是固定口号。",
+          "explanation": "Yes — 'bee' is the everyday American word; 'honeybee' and 'bumblebee' name the main kinds, and Americans also use 'bee' for a social contest or gathering, as in 'spelling bee'.",
           "evidence": [
-            "美国农场靠 rented bees 给杏树授粉",
-            "蜂蜜标签常写 raw honey from local bees"
+            "Common American phrases include 'bee sting', 'busy as a bee', and 'make a beeline for'.",
+            "'Spelling bee' is a distinctly American institution, televised every year as the Scripps National Spelling Bee.",
+            "Americans often loosely call any yellow-and-black stinging insect a 'bee', though wasps and yellow jackets are different insects."
           ]
         },
+        "terms": [
+          {
+            "term": "bee",
+            "chinese": "蜜蜂",
+            "ipa": "/bi/",
+            "originalMeaning": "A flying insect with a stinger that collects nectar and pollen from flowers; the honeybee lives in hives and makes honey and wax.",
+            "synonyms": [
+              "honeybee",
+              "bumblebee"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My son got stung by a bee at the park and his hand swelled up.",
+              "We planted lavender along the fence to attract more bees to the garden."
+            ],
+            "historicalEvolution": "From Old English 'bēo', related to Dutch 'bij' and German 'Biene'. The sense of a social gathering for work or competition ('quilting bee', 'spelling bee') arose in America in the 1700s, comparing people working together to bees in a hive."
+          },
+          {
+            "term": "make a beeline for",
+            "chinese": "径直奔向",
+            "ipa": "/ˌmeɪk ə ˈbilaɪn fɚ/",
+            "originalMeaning": "To go straight and quickly toward something or someone, usually because you want it badly. Informal and very common.",
+            "synonyms": [
+              "head straight for",
+              "go directly to",
+              "rush to"
+            ],
+            "antonyms": [
+              "wander",
+              "meander toward"
+            ],
+            "examples": [
+              "As soon as we walked into the party, my brother made a beeline for the food.",
+              "The toddler made a beeline for the puppy the moment she saw it."
+            ],
+            "historicalEvolution": "'Beeline' is an American coinage from the early 1800s, based on the belief that a bee flies straight back to its hive. 'Make a beeline for' has been the usual phrase ever since."
+          },
+          {
+            "term": "busy as a bee",
+            "chinese": "忙得团团转",
+            "ipa": "/ˈbɪzi əz ə ˈbi/",
+            "originalMeaning": "Very busy and active, working steadily at many tasks; a cheerful, slightly folksy simile.",
+            "synonyms": [
+              "swamped",
+              "on the go",
+              "hard at work"
+            ],
+            "antonyms": [
+              "idle",
+              "lazy"
+            ],
+            "examples": [
+              "Mom has been busy as a bee getting the house ready for Thanksgiving.",
+              "I've been busy as a bee at work since the new project started."
+            ],
+            "historicalEvolution": "The comparison of hard work to bees goes back to Chaucer in the late 1300s; the alliterative fixed form 'busy as a bee' became a common saying in later centuries."
+          },
+          {
+            "term": "spelling bee",
+            "chinese": "拼字比赛",
+            "ipa": "/ˈspɛlɪŋ ˌbi/",
+            "originalMeaning": "A competition in which contestants, usually schoolchildren, are eliminated one by one when they misspell a word they are given aloud.",
+            "synonyms": [
+              "spelling contest",
+              "spelling competition"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She won her school spelling bee by correctly spelling 'chrysanthemum'.",
+              "We stayed up to watch the final rounds of the national spelling bee."
+            ],
+            "historicalEvolution": "Recorded in the US from the 1870s, it uses the American sense of 'bee' as a community gathering or contest, as in older 'husking bee' and 'quilting bee'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "bi",
-          "fastIpa": "bi",
-          "notes": "单音节，长音 /i/ 读满；与 be 完全同音。"
+          "slowIpa": "/ˈbi/",
+          "fastIpa": "/bi/",
+          "carefulSpeakerGuide": "One syllable: BEE, a long tense 'ee' with the lips spread. The b is a lightly voiced stop, not a p.",
+          "fastSpeechFeatures": [
+            "In 'beeline' the vowel stays tense and the l is clear before the vowel: /ˈbilaɪn/.",
+            "In 'make a beeline for', 'a' and 'for' reduce: /meɪk ə ˈbilaɪn fɚ/."
+          ],
+          "intonationAndChunking": "In compounds the first element is stressed: 'SPELLing bee', 'BUMblebee', 'HONeybee'. In the simile: 'BUSY as a BEE'.",
+          "keyDifference": "Keep the vowel long and tense; a short, lax vowel makes 'bee' sound like the start of 'bit'."
         },
-        "usageNotes": "海报标音 [bi:] 方向对，本卡按美式去掉长音符号写 bi。泛指蜜蜂用 bee，专指产蜜的西方蜜蜂是 honeybee。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bee",
+              "explanation": "Plural 'bees'. Bees 'buzz', 'sting', and 'pollinate'; you 'get stung by a bee' (not 'bitten'). Collective words: 'a swarm of bees', 'a hive of bees'. Compounds: 'honeybee', 'bumblebee', 'beehive', 'beeswax', 'beeline'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photograph of a honeybee with pollen-covered legs landing on a purple lavender blossom in a sunny backyard garden, other bees blurred in the background, bright midday light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bi/"
       }
     },
     {
       "id": "05",
       "word": "butterfly",
       "chinese": "蝴蝶",
-      "ipa": "ˈbʌtɚˌflaɪ",
+      "ipa": "/ˈbʌɾɚˌflaɪ/",
       "image": "vocab/insects/05.webp",
       "analysis": {
-        "sense": "An insect with large, often colorful wings that develops from a caterpillar.",
-        "definition": "A flying insect with two pairs of broad, often brightly patterned wings; it begins life as a caterpillar, pupates in a chrysalis, and feeds on nectar.",
-        "examples": [
-          "A monarch butterfly rested on the milkweed.",
-          "Butterflies drifted over the flower bed."
-        ],
-        "forms": [
-          "butterflies"
-        ],
-        "wordFamily": [
-          {
-            "word": "butterfly",
-            "pos": "verb",
-            "chinese": "切开摊平（如 butterfly a chicken）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 buttorflēoge，字面是『黄油苍蝇』；为什么叫黄油，民间说法很多——有人说源于它淡黄的翅色，有人说源于偷吃黄油的传说，都只能算传说。",
-        "mnemonic": "butter（黄油）+ fly（飞）：一块会飞的黄油，就是蝴蝶。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'butterfly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；花园、儿童读物、纹身图案里都常见。"
-        },
+        "translation": "蝴蝶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国的 monarch butterfly 迁徙是全国性自然话题。",
+          "explanation": "Yes — 'butterfly' is the everyday American word, and Americans use it in common figurative phrases like 'social butterfly' and 'butterflies in my stomach'.",
           "evidence": [
-            "美国学校常养 caterpillars 看它们变成 butterflies",
-            "monarch butterfly migration 是新闻固定词组"
+            "American nature talk centers on the 'monarch butterfly' and its migration.",
+            "'I've got butterflies' is a very common way Americans describe nervousness before an event.",
+            "'Social butterfly' is everyday American speech for an outgoing person.",
+            "Shared with British English; no competing word."
           ]
         },
+        "terms": [
+          {
+            "term": "butterfly",
+            "chinese": "蝴蝶",
+            "ipa": "/ˈbʌtɚˌflaɪ/",
+            "originalMeaning": "A flying insect with two pairs of large, often brightly colored wings, active by day; it develops from a caterpillar through a chrysalis.",
+            "synonyms": [
+              "monarch",
+              "swallowtail"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A monarch butterfly landed on the milkweed right outside our kitchen window.",
+              "The museum has a glass butterfly house where they fly all around you."
+            ],
+            "historicalEvolution": "From Old English 'buttorfleoge', literally 'butter-fly'. The reason is uncertain: possibly the yellow color of common species, or an old belief that butterflies stole butter or milk."
+          },
+          {
+            "term": "have butterflies in your stomach",
+            "chinese": "心里七上八下；紧张得发慌",
+            "ipa": "/ˈhæv ˈbʌtɚˌflaɪz ɪn jɚ ˈstʌmək/",
+            "originalMeaning": "To feel a fluttering, nervous feeling in the stomach before something important or exciting; often shortened to 'have butterflies'.",
+            "synonyms": [
+              "be nervous",
+              "have the jitters",
+              "be on edge"
+            ],
+            "antonyms": [
+              "be calm",
+              "be relaxed"
+            ],
+            "examples": [
+              "I always have butterflies in my stomach right before a job interview.",
+              "She said she still gets butterflies every time she goes on stage."
+            ],
+            "historicalEvolution": "Recorded from the early 1900s, comparing the fluttery sensation of nerves to butterflies moving inside you; the short form 'get butterflies' is now very common."
+          },
+          {
+            "term": "social butterfly",
+            "chinese": "交际花；社交达人",
+            "ipa": "/ˌsoʊʃəl ˈbʌtɚˌflaɪ/",
+            "originalMeaning": "An outgoing person who enjoys mingling and moves easily from one person or group to another at social events. Usually friendly, sometimes implying shallowness.",
+            "synonyms": [
+              "people person",
+              "extrovert",
+              "mingler"
+            ],
+            "antonyms": [
+              "wallflower",
+              "introvert",
+              "loner"
+            ],
+            "examples": [
+              "My daughter is a real social butterfly — she knows every kid in her grade.",
+              "He spent the whole wedding reception being a social butterfly and barely ate."
+            ],
+            "historicalEvolution": "'Butterfly' has meant a flighty, frivolous person since the 1500s, from the insect flitting from flower to flower. 'Social butterfly' became a common fixed phrase in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbʌ tɚ ˌflaɪ",
-          "fastIpa": "ˈbʌtɚˌflaɪ",
-          "notes": "三个音节，重音在第一音节，fly 带次重音；中间的 -ter- 弱化成 /tɚ/，t 还会闪音化，听起来接近 /d/。"
+          "slowIpa": "/ˈbʌt.ɚ.ˌflaɪ/",
+          "fastIpa": "/ˈbʌɾɚˌflaɪ/",
+          "carefulSpeakerGuide": "Three syllables: BUT-er-fly, main stress on the first, secondary stress on 'fly'. The middle syllable is an r-colored schwa, not 'ah'. Use a clear l in 'fly'.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: /ˈbʌɾɚ/, sounding like 'budder'.",
+            "In the plural 'butterflies' the ending is a voiced /z/: /ˈbʌɾɚˌflaɪz/."
+          ],
+          "intonationAndChunking": "BUT↘-ter-fly, with the first syllable highest. In 'social BUTterfly' the noun carries the phrase stress; in 'have BUTterflies' the stress lands on 'butterflies' too.",
+          "keyDifference": "Flap the t and color the middle vowel with r: 'BUD-er-fly', not 'ba-ta-fly'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈbʌtɚˌflaɪ。⚠️ 与已上线的《网络热词》social butterfly（社交达人）区分：那是比喻义，本卡是真蝴蝶。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "butterfly",
+              "explanation": "Plural 'butterflies' (y changes to ies). Also used attributively for things shaped like spread wings: 'butterfly stroke' (swimming), 'butterfly bandage', 'butterfly chair'. Figurative: 'social butterfly', 'butterflies' (nervousness, always plural)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an orange-and-black monarch butterfly resting with open wings on a pink milkweed flower in a sunny meadow, close-up, soft late-summer light, shallow depth of field with green bokeh. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌɾɚˌflaɪ/"
       }
     },
     {
       "id": "06",
       "word": "mantis",
       "chinese": "螳螂",
-      "ipa": "ˈmæntɪs",
+      "ipa": "/ˈmænɪs/",
       "image": "vocab/insects/06.webp",
       "analysis": {
-        "sense": "A predatory insect with folded, spiny front legs that it holds up as if praying.",
-        "definition": "A long-bodied predatory insect whose grasping front legs fold up like hands in prayer; it ambushes other insects and can turn its triangular head to watch prey.",
-        "examples": [
-          "A mantis sat motionless on the porch rail.",
-          "The mantis turned its head and looked straight at us."
-        ],
-        "forms": [
-          "mantises",
-          "mantes"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自希腊语 mantis，意思是『先知、预言家』——古人觉得它合十前足的样子像在祈祷或占卜，praying mantis（祈祷的螳螂）由此得名。",
-        "mnemonic": "mantis 是『先知』：合着手、转着头，像在预言下一只猎物。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'mantis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "自然观察词；日常口语里更常说全称 praying mantis，单说 mantis 也通。"
-        },
+        "translation": "螳螂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国花园指南把 praying mantis 列为益虫出售。",
+          "explanation": "Yes — Americans understand 'mantis', but in everyday speech they almost always say 'praying mantis'; bare 'mantis' sounds more technical.",
           "evidence": [
-            "美国园艺店卖 praying mantis egg cases 治虫",
-            "儿童自然读物里 mantis 是常客"
+            "Kids, gardeners, and nature shows in the US typically say 'praying mantis'.",
+            "Bare 'mantis' appears in scientific writing, insect guides, and compounds like 'mantis shrimp'.",
+            "Garden centers sell 'praying mantis egg cases' for natural pest control.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "mantis",
+            "chinese": "螳螂",
+            "ipa": "/ˈmæntɪs/",
+            "originalMeaning": "A long-bodied predatory insect that holds its spiny front legs folded up, ready to snatch prey, and can turn its triangular head to watch.",
+            "synonyms": [
+              "praying mantis",
+              "mantid"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There was a bright green mantis on the porch screen this morning.",
+              "The mantis stayed perfectly still until a fly landed within reach."
+            ],
+            "historicalEvolution": "From Greek 'mántis', 'prophet' or 'seer', because its raised front legs suggested a person praying or prophesying. It entered English scientific use in the 1600s."
+          },
+          {
+            "term": "praying mantis",
+            "chinese": "螳螂",
+            "ipa": "/ˌpreɪɪŋ ˈmæntɪs/",
+            "originalMeaning": "The everyday name for a mantis, especially the common European and Chinese species, from the way it holds its front legs together as if in prayer.",
+            "synonyms": [
+              "mantis",
+              "mantid"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My nephew caught a praying mantis and kept it in a jar for a day.",
+              "Some gardeners buy praying mantis egg cases to control pests naturally."
+            ],
+            "historicalEvolution": "A translation of the Greek idea behind 'mantis', recorded in English from the early 1800s; it is now the usual everyday name in American English."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmæn tɪs",
-          "fastIpa": "ˈmæntɪs",
-          "notes": "两个音节，重音在第一音节；元音 /æ/ 开口读，词尾 -tis 是 /tɪs/。"
+          "slowIpa": "/ˈmæn.tɪs/",
+          "fastIpa": "/ˈmænɪs/",
+          "carefulSpeakerGuide": "Two syllables: MAN-tis, stress on the first, with the open 'a' of 'man'. The second syllable is short and weak, ending in a clear s.",
+          "fastSpeechFeatures": [
+            "In fast American speech the t after n often drops: 'mantis' can sound like 'MAN-iss' /ˈmænɪs/.",
+            "In 'praying mantis', the -ing links smoothly into m: /ˌpreɪɪŋ ˈmæntɪs/."
+          ],
+          "intonationAndChunking": "In the phrase the main stress falls on the noun: 'praying MANtis↘'.",
+          "keyDifference": "Keep the first vowel as open /æ/ and keep the second syllable short; do not say 'man-TEES'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈmæntɪs。日常说法常加 praying：a praying mantis。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mantis",
+              "explanation": "Plural 'mantises'; 'mantids' is a technical alternative, and 'mantes' is rare and old. Usually preceded by 'praying' in everyday speech. Compound: 'mantis shrimp' (a different, marine animal)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photograph of a bright green praying mantis perched on a garden leaf with its front legs folded up, head turned toward the camera, soft morning light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmænɪs/"
       }
     },
     {
       "id": "07",
       "word": "dragonfly",
       "chinese": "蜻蜓",
-      "ipa": "ˈdræɡənˌflaɪ",
+      "ipa": "/ˈdræɡənˌflaɪ/",
       "image": "vocab/insects/07.webp",
       "analysis": {
-        "sense": "A slender insect with two pairs of long transparent wings that hunts other insects near water.",
-        "definition": "A fast, slender insect with huge compound eyes and two pairs of clear wings held out flat; it darts over ponds catching mosquitoes and other small insects in flight.",
-        "examples": [
-          "A dragonfly hovered over the pond.",
-          "Dragonflies skimmed the surface of the lake at dusk."
-        ],
-        "forms": [
-          "dragonflies"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "dragon（龙）+ fly（飞）的复合词，近代英语才定型；它细长的身体和透明翅膀被比作小龙，民间还有 devil's darning needle 之类的旧称。",
-        "mnemonic": "dragon（龙）+ fly（飞）：一条会飞的小龙，就是蜻蜓。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'dragonfly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常自然词；池塘、湖边、夏日话题里常见，也是常见装饰图案。"
-        },
+        "translation": "蜻蜓",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国自然中心和儿童读物里 dragonfly 都是标准词。",
+          "explanation": "Yes — 'dragonfly' is the standard American word for this insect, used in everyday talk and nature writing.",
           "evidence": [
-            "美国池塘边常见 dragonflies catching mosquitoes",
-            "dragonfly 是常见园艺装饰主题"
+            "Americans commonly see and name dragonflies around ponds, lakes, and backyard water features.",
+            "Older regional American names like 'darning needle' or 'snake doctor' survive in some areas but are dated and rural.",
+            "Shared with British English; no register restriction."
           ]
         },
+        "terms": [
+          {
+            "term": "dragonfly",
+            "chinese": "蜻蜓",
+            "ipa": "/ˈdræɡənˌflaɪ/",
+            "originalMeaning": "A fast-flying insect with a long slender body, huge eyes, and two pairs of clear wings held out flat at rest; it hunts mosquitoes and other insects near water.",
+            "synonyms": [
+              "darner",
+              "skimmer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A blue dragonfly kept landing on the end of my fishing rod.",
+              "Dragonflies were darting over the pond, picking off mosquitoes."
+            ],
+            "historicalEvolution": "Recorded from the 1620s, a compound of 'dragon' and 'fly'; the reason for 'dragon' is uncertain, possibly its fierce look or predatory habits."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdræ ɡən ˌflaɪ",
-          "fastIpa": "ˈdræɡənˌflaɪ",
-          "notes": "三个音节，重音在第一音节，fly 带次重音；中间 -gon- 弱读 /ɡən/。"
+          "slowIpa": "/ˈdræɡ.ən.ˌflaɪ/",
+          "fastIpa": "/ˈdræɡənˌflaɪ/",
+          "carefulSpeakerGuide": "Three syllables: DRAG-on-fly, main stress first, lighter stress on 'fly'. Begin with a tight 'dr' cluster, use the open 'a' of 'drag', and make the middle syllable a schwa.",
+          "fastSpeechFeatures": [
+            "The middle syllable reduces to a syllabic n: /ˈdræɡn̩ˌflaɪ/.",
+            "The 'dr' cluster sounds close to 'jr' in natural speech: the d is slightly affricated before r."
+          ],
+          "intonationAndChunking": "DRAG-on-fly↘; in 'a BLUE dragonfly' the adjective can take the contrastive stress.",
+          "keyDifference": "Don't insert a vowel between d and r ('duh-ragon'); keep 'dr' as one cluster."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈdræɡənˌflaɪ。注意与 damselfly（豆娘）区分：豆娘更细小，停歇时翅膀合拢。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "dragonfly",
+              "explanation": "Plural 'dragonflies' (y changes to ies). Dragonflies 'dart', 'hover', and 'skim' over water. It is a closed compound, written as one word; 'dragon fly' is outdated."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a blue dragonfly with outstretched clear wings perched on a cattail stem above a calm pond, close-up, golden late-afternoon light reflecting on the water, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdræɡənˌflaɪ/"
       }
     },
     {
       "id": "08",
       "word": "termite",
       "chinese": "白蚁",
-      "ipa": "ˈtɝmaɪt",
+      "ipa": "/ˈtɝmaɪt/",
       "image": "vocab/insects/08.webp",
       "analysis": {
-        "sense": "A pale social insect that feeds on wood and can seriously damage houses.",
-        "definition": "A soft, pale insect that lives in large colonies and eats wood and other plant material; in warm regions termites are a major cause of structural damage to homes.",
-        "examples": [
-          "The inspector found termite damage in the garage.",
-          "Termites had hollowed out the fence post."
-        ],
-        "forms": [
-          "termites"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自拉丁语 termes（蛀木的虫），经法语进入英语；它和蚂蚁长得像，亲缘却更接近蟑螂，是个常见的冷知识。",
-        "mnemonic": "termite 里有 mite（小虫）：专啃木头的小虫，就是白蚁。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'termite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "房产与害虫防治语境词；美国买房验房报告里 termite inspection 是固定项。"
-        },
+        "translation": "白蚁",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国南部和西部房屋买卖常要求 termite report。",
+          "explanation": "Yes — 'termite' is the standard American word, and termites are a familiar homeowner worry, especially in the South and West.",
           "evidence": [
-            "美国验房清单里有 termite inspection",
-            "灭虫广告常写 termite control"
+            "Termite inspections are a routine part of buying a house in many US states.",
+            "American pest-control companies advertise 'termite treatment' and 'termite bonds'.",
+            "Calling them 'white ants' is a translation habit; Americans don't use it.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "termite",
+            "chinese": "白蚁",
+            "ipa": "/ˈtɝˌmaɪt/",
+            "originalMeaning": "A pale, soft-bodied social insect that lives in large colonies and eats wood, which can cause serious damage to buildings.",
+            "synonyms": [
+              "white ant"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The inspector found termites in the crawl space, so the sale was delayed.",
+              "Termites had eaten through most of the old porch beams."
+            ],
+            "historicalEvolution": "From Late Latin 'termes, termit-', a woodworm, altered from earlier Latin 'tarmes'. It entered English in the late 1700s through scientific naming."
+          },
+          {
+            "term": "termite inspection",
+            "chinese": "白蚁检查",
+            "ipa": "/ˈtɝˌmaɪt ɪnˌspɛkʃən/",
+            "originalMeaning": "A professional check of a building for termite activity or damage, commonly required when a house is sold in the US.",
+            "synonyms": [
+              "pest inspection",
+              "wood-destroying insect inspection"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our lender wouldn't approve the loan until we got a termite inspection.",
+              "The termite inspection came back clean, so we closed on the house."
+            ],
+            "historicalEvolution": "A 20th-century American real-estate term, built from 'termite' and 'inspection', that spread as lenders began requiring pest checks before home sales."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɝ maɪt",
-          "fastIpa": "ˈtɝmaɪt",
-          "notes": "两个音节，重音在第一音节；第一音节是重读 r 化元音 /tɝ/，第二音节 /maɪt/ 读满。"
+          "slowIpa": "/ˈtɝ.ˌmaɪt/",
+          "fastIpa": "/ˈtɝmaɪt/",
+          "carefulSpeakerGuide": "Two syllables: TER-mite, main stress first, with the r-colored vowel of 'her'. The second syllable has the 'eye' diphthong and a final t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottalized before another consonant: 'termite damage' sounds like /ˈtɝmaɪʔ ˈdæmɪdʒ/.",
+            "The r-colored vowel /ɝ/ is held as one sound, not 'tuh-er'."
+          ],
+          "intonationAndChunking": "TER↘-mite. In 'TERmite inspection' and 'TERmite damage', the stress stays on 'termite'.",
+          "keyDifference": "Make the first vowel a full American /ɝ/ with the tongue curled, not 'tah-mite' or 'tea-mite'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈtɝmaɪt。白蚁不是蚂蚁，英文里别说 white ant。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "termite",
+              "explanation": "Plural 'termites', which is the usual form. Common phrases: 'termite damage', 'termite infestation', 'termite treatment', 'have termites'. Termites 'eat', 'chew through', or 'swarm'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photograph of pale termites crawling through tunnels in a damaged wooden beam that a pest inspector has just pried open with a screwdriver, flashlight beam in a dim crawl space, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɝmaɪt/"
       }
     },
     {
       "id": "09",
       "word": "grasshopper",
       "chinese": "蚱蜢",
-      "ipa": "ˈɡræsˌhɑpɚ",
+      "ipa": "/ˈɡræsˌhɑpɚ/",
       "image": "vocab/insects/09.webp",
       "analysis": {
-        "sense": "A jumping insect with long hind legs that feeds on grass and other plants.",
-        "definition": "An insect with powerful hind legs for jumping and short antennae; grasshoppers feed on grasses and crops, and some species swarm as locusts.",
-        "examples": [
-          "A grasshopper jumped out of the tall grass.",
-          "Grasshoppers clicked and leaped around our feet."
-        ],
-        "forms": [
-          "grasshoppers"
-        ],
-        "wordFamily": [
-          {
-            "word": "hop",
-            "pos": "verb",
-            "chinese": "跳跃"
-          },
-          {
-            "word": "hopper",
-            "pos": "noun",
-            "chinese": "跳跃者；料斗"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "grass（草）+ hopper（跳跃者）的复合词，中世纪英语已有；hopper 来自 hop（跳），字面就是『草丛里的跳跳虫』。",
-        "mnemonic": "grass（草）+ hopper（跳的）：在草里蹦来蹦去的，就是蚱蜢。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'grasshopper' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常自然词；草地、农场、儿童读物里常见，也是一杯鸡尾酒的名字。"
-        },
+        "translation": "蚱蜢；蝗虫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国西部历史上 grasshopper swarms 是农业新闻词。",
+          "explanation": "Yes — 'grasshopper' is the everyday American word for this jumping insect.",
           "evidence": [
-            "美国儿童读物 The Grasshopper and the Ants 广为人知",
-            "grasshopper 也是薄荷味鸡尾酒名"
+            "Americans call the jumping insects in lawns and fields 'grasshoppers'; 'locust' is used for swarming species and for the Bible.",
+            "'Grasshopper' is also a familiar American name for a mint cocktail and a mint-chocolate pie.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "grasshopper",
+            "chinese": "蚱蜢；蝗虫",
+            "ipa": "/ˈɡræsˌhɑpɚ/",
+            "originalMeaning": "A plant-eating insect with long, powerful hind legs for jumping and short antennae; some species form destructive swarms called locusts.",
+            "synonyms": [
+              "locust",
+              "hopper"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grasshoppers jumped out of the tall grass with every step we took.",
+              "The drought brought so many grasshoppers that they ate half the farmer's corn."
+            ],
+            "historicalEvolution": "From Middle English 'gresshoppere', a compound of 'grass' and 'hopper', recorded from the 1300s and replacing Old English 'gærshoppa'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈɡræs ˌhɑ pɚ",
-          "fastIpa": "ˈɡræsˌhɑpɚ",
-          "notes": "三个音节，重音在第一音节，hopper 带次重音；词尾 -per 弱化成 /pɚ/。"
+          "slowIpa": "/ˈɡræs.ˌhɑp.ɚ/",
+          "fastIpa": "/ˈɡræsˌhɑpɚ/",
+          "carefulSpeakerGuide": "Three syllables: GRASS-hop-per, main stress first. Use the open 'a' of 'grass', the American 'ah' vowel in 'hop', and end with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The h is kept but light, and s links straight into it: /ˈɡræsˌhɑpɚ/.",
+            "The last syllable is a weak r-colored vowel /ɚ/, never 'pah'."
+          ],
+          "intonationAndChunking": "GRASS↘-hop-per, with the first syllable clearly the strongest.",
+          "keyDifference": "Say 'hop' with the open American /ɑ/ ('hahp'), and end with -er, not '-pa'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈɡræsˌhɑpɚ。成群成灾的蝗虫是 locust，单只蹦跶的蚱蜢用 grasshopper。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "grasshopper",
+              "explanation": "Plural 'grasshoppers'. Written as one word. Grasshoppers 'jump', 'hop', and 'chirp'. A swarming grasshopper species is called a 'locust'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photograph of a green grasshopper perched on a tall blade of grass in a sunny Midwestern field, long hind legs visible, warm late-summer light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡræsˌhɑpɚ/"
       }
     },
     {
       "id": "10",
       "word": "flea",
       "chinese": "跳蚤",
-      "ipa": "fli",
+      "ipa": "/fli/",
       "image": "vocab/insects/10.webp",
       "analysis": {
-        "sense": "A tiny wingless jumping insect that feeds on the blood of mammals and birds.",
-        "definition": "A very small, wingless insect with powerful hind legs for jumping; fleas feed on the blood of pets and people and are a common household pest.",
-        "examples": [
-          "The dog kept scratching because of fleas.",
-          "Flea season starts early this year."
-        ],
-        "forms": [
-          "fleas"
-        ],
-        "wordFamily": [
-          {
-            "word": "flea market",
-            "pos": "noun",
-            "chinese": "跳蚤市场"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "flee"
-        ],
-        "history": "源自古英语 flēa，与 flee（逃跑）只是同音、并非同源（flee 源自古英语 flēon）；它一跳能跳出自身体长几十倍，flea market（跳蚤市场）据传因旧货市场跳蚤多而得名，属民间说法。",
-        "mnemonic": "flea 和 flee（逃）同音：跳蚤一来，你就想 flee。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'flea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常宠物词；flea collar（驱蚤项圈）、flea treatment 是养宠家庭高频词。"
-        },
+        "translation": "跳蚤",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国宠物店 flea and tick prevention 是固定货架名。",
+          "explanation": "Yes — 'flea' is the standard American word, heard constantly in pet care and in the compound 'flea market'.",
           "evidence": [
-            "美国兽医常问 flea prevention",
-            "flea market 在美国指二手旧货市场"
+            "American pet owners talk about 'flea and tick' treatments and 'flea collars'.",
+            "'Flea market' is the common American term for an open-air secondhand market.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "flea",
+            "chinese": "跳蚤",
+            "ipa": "/fli/",
+            "originalMeaning": "A tiny wingless insect with strong hind legs for jumping that lives on mammals and birds and feeds on their blood.",
+            "synonyms": [
+              "parasite",
+              "pest"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The dog keeps scratching, so I think he might have fleas.",
+              "We had to treat the whole house after the cat brought in fleas."
+            ],
+            "historicalEvolution": "From Old English 'flēa', related to German 'Floh'; probably connected with the verb 'flee', from the insect's quick jumps, though this is uncertain."
+          },
+          {
+            "term": "flea market",
+            "chinese": "跳蚤市场",
+            "ipa": "/ˈfli ˌmɑrkɪt/",
+            "originalMeaning": "An open-air or indoor market where people sell secondhand goods, antiques, and cheap items at stalls.",
+            "synonyms": [
+              "swap meet",
+              "secondhand market"
+            ],
+            "antonyms": [
+              "department store",
+              "boutique"
+            ],
+            "examples": [
+              "I found this vintage lamp for ten bucks at a flea market.",
+              "Every Sunday the high school parking lot turns into a flea market."
+            ],
+            "historicalEvolution": "A translation of French 'marché aux puces', the name of a famous Paris secondhand market; it appeared in English in the 1920s."
+          },
+          {
+            "term": "flea collar",
+            "chinese": "防跳蚤项圈",
+            "ipa": "/ˈfli ˌkɑlɚ/",
+            "originalMeaning": "A collar for a dog or cat that releases chemicals to kill or repel fleas and ticks.",
+            "synonyms": [
+              "flea and tick collar"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The vet suggested a flea collar before we take the dog camping.",
+              "Her cat hates wearing a flea collar and keeps trying to pull it off."
+            ],
+            "historicalEvolution": "A 20th-century compound of 'flea' and 'collar', widespread in American pet care from the 1960s with the spread of insecticide collars."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "fli",
-          "fastIpa": "fli",
-          "notes": "单音节，长音 /i/ 读满；与 flee 完全同音。"
+          "slowIpa": "/ˈfli/",
+          "fastIpa": "/fli/",
+          "carefulSpeakerGuide": "One syllable: FLEE, the same as 'flee'. Make f with the top teeth on the lower lip, then a clear l and a long, tense 'ee'.",
+          "fastSpeechFeatures": [
+            "The l is clear and sits right after f with no vowel between: /fl/.",
+            "In 'flea market', 'market' has a flapped-free t but a weak final syllable: /ˈfli ˌmɑrkɪt/."
+          ],
+          "intonationAndChunking": "In compounds the stress falls on 'flea': 'FLEA market', 'FLEA collar'.",
+          "keyDifference": "Don't insert a vowel between f and l ('fuh-lee'), and don't replace l with r ('free')."
         },
-        "usageNotes": "海报标音 [fli:] 方向对，本卡按美式去掉长音符号写 fli。注意与 flee（逃跑）同音不同义，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "flea",
+              "explanation": "Plural 'fleas'. A pet 'has fleas' or 'gets fleas'; fleas 'bite'. Compounds: 'flea market', 'flea collar', 'flea bite', 'flea treatment'. Homophone: 'flee' (to run away)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a golden retriever scratching behind its ear on a living-room rug while its owner kneels nearby holding a flea comb, medium shot, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fli/"
       }
     },
     {
       "id": "11",
       "word": "ladybug",
       "chinese": "瓢虫",
-      "ipa": "ˈleɪdiˌbʌɡ",
+      "ipa": "/ˈleɪɾiˌbʌɡ/",
       "image": "vocab/insects/11.webp",
       "analysis": {
-        "sense": "A small round beetle, often red with black spots, that eats aphids and is considered lucky.",
-        "definition": "A small, dome-shaped beetle, typically red or orange with black spots; ladybugs feed on aphids and other plant pests, so gardeners welcome them.",
-        "examples": [
-          "A ladybug landed on her sleeve.",
-          "Ladybugs were feasting on the aphids."
-        ],
-        "forms": [
-          "ladybugs"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "lady（圣母玛利亚的尊称 Our Lady）+ bug（虫）：中世纪农民把瓢虫看作圣母派来吃害虫的使者，红翅黑点被联想成圣母的斗篷；英国叫它 ladybird。",
-        "mnemonic": "lady（淑女）+ bug（虫）：穿红裙子的小淑女，就是瓢虫。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'ladybug' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；儿童、园艺、好运话题里都常见。"
-        },
+        "translation": "瓢虫",
         "americanEnglish": {
           "status": "american",
-          "explanation": "ladybug 是美式说法；英式日常叫 ladybird，美国人几乎只说 ladybug。",
+          "explanation": "Yes — 'ladybug' is the American word; British English says 'ladybird'.",
           "evidence": [
-            "美国儿童读物和园艺指南一律用 ladybug",
-            "美国园艺店出售 live ladybugs 治蚜虫"
+            "American garden centers sell live 'ladybugs' for aphid control; 'ladybird' would sound British to Americans.",
+            "Scientists in the US also say 'lady beetle' or 'ladybird beetle', but 'ladybug' is the everyday word.",
+            "American children's books, toys, and costumes all use 'ladybug'."
           ]
         },
+        "terms": [
+          {
+            "term": "ladybug",
+            "chinese": "瓢虫",
+            "ipa": "/ˈleɪdiˌbʌɡ/",
+            "originalMeaning": "A small, round, dome-shaped beetle, usually red or orange with black spots, that eats aphids and other garden pests.",
+            "synonyms": [
+              "lady beetle",
+              "ladybird beetle",
+              "ladybird"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A ladybug landed on my daughter's hand and she wouldn't let anyone move.",
+              "Thousands of ladybugs crowd onto our windows every October."
+            ],
+            "historicalEvolution": "'Ladybird' dates from the late 1600s, the 'lady' being the Virgin Mary, often pictured in red. 'Ladybug' is the American variant, which had become the usual US word by the 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈleɪ di ˌbʌɡ",
-          "fastIpa": "ˈleɪdiˌbʌɡ",
-          "notes": "三个音节，重音在第一音节，bug 带次重音；中间 -dy- 弱读 /di/。"
+          "slowIpa": "/ˈleɪ.di.ˌbʌɡ/",
+          "fastIpa": "/ˈleɪɾiˌbʌɡ/",
+          "carefulSpeakerGuide": "Three syllables: LAY-dee-bug, main stress first, lighter stress on 'bug'. 'Bug' has the short, central 'uh' vowel and a voiced g at the end.",
+          "fastSpeechFeatures": [
+            "The d between vowels is flapped: /ˈleɪɾi/, close to 'lay-ree'.",
+            "The final g is often unreleased but still voiced: the vowel before it stays slightly longer."
+          ],
+          "intonationAndChunking": "LA↘-dy-bug, with the first syllable highest.",
+          "keyDifference": "End clearly with g, not k: 'bug', not 'buck'; keep the vowel in 'bug' as /ʌ/, not 'bag'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈleɪdiˌbʌɡ。⚠️ 英式说法是 ladybird，在美国说 ladybug 才自然。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "ladybug",
+              "explanation": "Plural 'ladybugs'. Written as one word. Ladybugs 'land', 'crawl', and 'eat aphids'. The British equivalent 'ladybird' takes the same grammar."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro photograph of a red ladybug with black spots crawling on a child's open palm in a backyard garden, soft afternoon light, shallow depth of field with green leaves behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈleɪɾiˌbʌɡ/"
       }
     },
     {
       "id": "12",
       "word": "cricket",
       "chinese": "蟋蟀",
-      "ipa": "ˈkrɪkɪt",
+      "ipa": "/ˈkrɪkɪt/",
       "image": "vocab/insects/12.webp",
       "analysis": {
-        "sense": "A jumping insect whose males make a chirping sound by rubbing their wings together.",
-        "definition": "A brown or black jumping insect related to grasshoppers, with long antennae; males chirp by rubbing their forewings, a classic sound of summer nights.",
-        "examples": [
-          "Crickets chirped outside the tent all night.",
-          "A cricket got into the garage and sang for hours."
-        ],
-        "forms": [
-          "crickets"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 criquet，是拟声词，模仿它的鸣叫声；与板球运动 cricket 拼写相同、来源不同，纯属撞名。",
-        "mnemonic": "cricket 拟声而来：cri-cri-cri，夜里叫个不停的就是蟋蟀。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'cricket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常自然词；夏夜、露营、宠物饲料（喂爬宠的活蟋蟀）话题里常见。"
-        },
+        "translation": "蟋蟀",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国宠物店卖 live crickets 喂蜥蜴。",
+          "explanation": "Yes — 'cricket' is the everyday American word for this chirping insect, and Americans also use 'crickets' as slang for an awkward silence.",
           "evidence": [
-            "美国夏夜背景音常被形容为 crickets chirping",
-            "宠物店货架有 live crickets"
+            "The sound of crickets is a standard image of a quiet American summer night.",
+            "Pet stores sell live crickets as food for reptiles.",
+            "'Crickets' as slang for no response is common in current American speech and online.",
+            "The sport called 'cricket' is a separate word and little played in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "cricket",
+            "chinese": "蟋蟀",
+            "ipa": "/ˈkrɪkɪt/",
+            "originalMeaning": "A jumping insect related to the grasshopper, with long antennae, whose males make a chirping sound by rubbing their wings together.",
+            "synonyms": [
+              "house cricket",
+              "field cricket"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We sat on the porch listening to the crickets after the sun went down.",
+              "There's a cricket somewhere in the basement, and it's been chirping all night."
+            ],
+            "historicalEvolution": "From Old French 'criquet', from 'criquer', to creak or crackle, imitating the insect's sound; recorded in English from the 1300s."
+          },
+          {
+            "term": "crickets",
+            "chinese": "冷场；没人回应",
+            "ipa": "/ˈkrɪkɪts/",
+            "originalMeaning": "Informal: complete silence or no response, especially after a question, joke, or request; used as an exclamation.",
+            "synonyms": [
+              "silence",
+              "radio silence",
+              "dead air"
+            ],
+            "antonyms": [
+              "uproar",
+              "flood of replies"
+            ],
+            "examples": [
+              "I asked who wanted to volunteer for the cleanup and got crickets.",
+              "She posted the job in the group chat, and so far — crickets."
+            ],
+            "historicalEvolution": "From the movie and TV convention of playing cricket sounds to show an awkward silence; the one-word exclamation became common in American slang in the 2000s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkrɪ kɪt",
-          "fastIpa": "ˈkrɪkɪt",
-          "notes": "两个音节，重音在第一音节；两个音节都是短促的 /ɪ/，别读成『克里克特』。"
+          "slowIpa": "/ˈkrɪk.ɪt/",
+          "fastIpa": "/ˈkrɪkɪt/",
+          "carefulSpeakerGuide": "Two syllables: KRIK-it, stress on the first. Both vowels are short and lax like in 'kick'. Begin with a tight 'kr' cluster and finish with t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or glottalized: /ˈkrɪkɪʔ/.",
+            "In 'crickets' the t is released into s: /ˈkrɪkɪts/."
+          ],
+          "intonationAndChunking": "CRICK↘-et. As slang it is usually said alone with a flat or falling tone after a pause: '... CRICKets.'",
+          "keyDifference": "Keep both vowels short and lax; avoid 'cree-keet' with long 'ee' sounds."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈkrɪkɪt。注意 cricket 也是板球运动，靠语境区分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cricket",
+              "explanation": "Plural 'crickets'. Crickets 'chirp'. The slang sense is always the plural and works like an exclamation or object: 'All I got was crickets.' Homonym: the sport 'cricket' (uncountable)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photograph of a brown field cricket with long antennae sitting on a weathered wooden porch step at dusk, warm porch light glowing behind, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkrɪkɪt/"
       }
     },
     {
       "id": "13",
       "word": "mosquito",
       "chinese": "蚊子",
-      "ipa": "məˈskitoʊ",
+      "ipa": "/məˈskiɾoʊ/",
       "image": "vocab/insects/13.webp",
       "analysis": {
-        "sense": "A small flying insect whose females bite people and animals to feed on blood.",
-        "definition": "A slender flying insect; females of most species pierce skin to drink blood, leaving itchy bites, and some species spread diseases such as malaria and West Nile virus.",
-        "examples": [
-          "Mosquitoes ate us alive at the lake.",
-          "She slapped a mosquito on her arm."
-        ],
-        "forms": [
-          "mosquitoes",
-          "mosquitos"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自西班牙语 mosquito，是 mosca（苍蝇）的小称，字面『小苍蝇』；16 世纪经探险者带入英语，如今是全球通用词。",
-        "mnemonic": "mosquito 是西班牙语『小苍蝇』：小小一只，专咬人。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'mosquito' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；夏天、露营、防蚊液话题离不开，mosquito bite 是生活词。"
-        },
+        "translation": "蚊子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国疾病防控新闻里 mosquito control 是固定词组。",
+          "explanation": "Yes — 'mosquito' is the standard American word; Americans often just say 'bugs' or 'skeeters' informally.",
           "evidence": [
-            "美国超市防蚊液标 insect repellent for mosquitoes",
-            "县政府夏季发 mosquito spraying 通知"
+            "Americans talk about 'mosquito bites', 'mosquito season', and 'bug spray' for keeping them away.",
+            "US health agencies warn about mosquito-borne West Nile virus every summer.",
+            "'Skeeter' is a folksy, mainly Southern informal word.",
+            "The standard American plural is 'mosquitoes'."
           ]
         },
+        "terms": [
+          {
+            "term": "mosquito",
+            "chinese": "蚊子",
+            "ipa": "/məˈskitoʊ/",
+            "originalMeaning": "A small, slender flying insect whose females pierce skin to suck blood, leaving itchy bites; some species spread diseases such as malaria.",
+            "synonyms": [
+              "skeeter",
+              "gnat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The mosquitoes were brutal at the lake, so we stayed inside after dark.",
+              "I could hear a mosquito buzzing by my ear all night."
+            ],
+            "historicalEvolution": "Borrowed in the 1580s from Spanish or Portuguese 'mosquito', a diminutive of 'mosca', fly, from Latin 'musca'."
+          },
+          {
+            "term": "mosquito bite",
+            "chinese": "蚊子包；蚊子叮咬",
+            "ipa": "/məˈskitoʊ ˌbaɪt/",
+            "originalMeaning": "An itchy red bump on the skin caused by a mosquito feeding on blood.",
+            "synonyms": [
+              "bug bite",
+              "bite"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My legs are covered in mosquito bites from the barbecue last night.",
+              "Try not to scratch that mosquito bite or it'll get worse."
+            ],
+            "historicalEvolution": "A plain compound of 'mosquito' and 'bite', in common use since the 1800s; Americans say a mosquito 'bites', not 'stings'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mə ˈski toʊ",
-          "fastIpa": "məˈskitoʊ",
-          "notes": "三个音节，重音在第二音节 /ski/；首音节弱读 /mə/，词尾 -to 读 /toʊ/。"
+          "slowIpa": "/mə.ˈski.toʊ/",
+          "fastIpa": "/məˈskiɾoʊ/",
+          "carefulSpeakerGuide": "Three syllables: muh-SKEE-toe, stress on the middle. The first syllable is a weak schwa. End with the 'oh' diphthong of 'go'.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: /məˈskiɾoʊ/, close to 'muh-SKEE-doh'.",
+            "The first vowel reduces to schwa: 'muh', never 'moss'."
+          ],
+          "intonationAndChunking": "mos-QUI↘-to. In 'mosQUIto bite' and 'mosQUIto season', the stress stays on the middle of 'mosquito'.",
+          "keyDifference": "Stress the middle syllable and flap the t: 'muh-SKEE-doh', not 'MOS-ki-to'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 məˈskitoʊ。复数 mosquitoes 是最常见拼法。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mosquito",
+              "explanation": "Plural usually 'mosquitoes' in American English ('mosquitos' also appears). A mosquito 'bites' you; you 'get bitten by mosquitoes'. Collocations: 'mosquito net', 'mosquito repellent', 'mosquito season', 'mosquito-borne disease'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro photograph of a mosquito perched on the skin of a forearm at dusk on a lakeside dock, a woman's other hand raised to swat it, warm low sunset light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/məˈskiɾoʊ/"
       }
     },
     {
       "id": "14",
       "word": "wasp",
       "chinese": "黄蜂",
-      "ipa": "wɑsp",
+      "ipa": "/wɑsp/",
       "image": "vocab/insects/14.webp",
       "analysis": {
-        "sense": "A stinging flying insect with a narrow waist, often yellow and black, that can sting repeatedly.",
-        "definition": "A predatory or scavenging flying insect with a pinched waist and a smooth stinger; unlike honeybees, wasps can sting more than once and often gather around sweet food.",
-        "examples": [
-          "A wasp kept circling our soda cans.",
-          "Wasps built a nest under the eaves."
-        ],
-        "forms": [
-          "wasps"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 wæps，与拉丁语 vespa 同源，Vespa 摩托车的名字也来自这里——车身形状被比作黄蜂的细腰。",
-        "mnemonic": "wasp 细腰带刺：野餐桌上抢汽水的就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'wasp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；野餐、院子、过敏话题里常见，常与 bee 混淆。"
-        },
+        "translation": "黄蜂；胡蜂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国灭虫广告 wasp nest removal 是固定服务名。",
+          "explanation": "Yes — 'wasp' is the general American word, though for the common yellow-and-black kind Americans often say 'yellow jacket', and for large ones 'hornet'.",
           "evidence": [
-            "美国野餐常被 wasps 骚扰",
-            "wasp sting 过敏是急救话题"
+            "American picnic and backyard talk often names 'yellow jackets' specifically; British English says 'wasp' for the same insect.",
+            "Hardware stores sell 'wasp and hornet spray' for nests under eaves.",
+            "Paper wasps build the umbrella-shaped nests Americans find on porches.",
+            "'WASP' in capitals is an unrelated acronym for White Anglo-Saxon Protestant."
           ]
         },
+        "terms": [
+          {
+            "term": "wasp",
+            "chinese": "黄蜂；胡蜂",
+            "ipa": "/wɑsp/",
+            "originalMeaning": "A flying insect with a narrow waist and a smooth stinger, often banded yellow and black; unlike honeybees, many wasps can sting repeatedly.",
+            "synonyms": [
+              "yellow jacket",
+              "hornet",
+              "paper wasp"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a wasp nest under the deck, so keep the kids away from it.",
+              "A wasp kept hovering over my soda can at the picnic."
+            ],
+            "historicalEvolution": "From Old English 'wæps', 'wæsp', related to Latin 'vespa'; the root probably meant 'to weave', from the papery nests that many wasps build."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "wɑsp",
-          "fastIpa": "wɑsp",
-          "notes": "单音节；元音是 /ɑ/，词尾 sp 两个辅音连读收尾。"
+          "slowIpa": "/ˈwɑsp/",
+          "fastIpa": "/wɑsp/",
+          "carefulSpeakerGuide": "One syllable: WAHSP. Round the lips for w (not v), open to the American 'ah' vowel, then a clear 's-p' cluster with no vowel after it.",
+          "fastSpeechFeatures": [
+            "The final p is often unreleased before a consonant: 'wasp nest' sounds like /wɑsp̚ nɛst/.",
+            "In the plural 'wasps' the cluster /sps/ is kept but compressed: /wɑsps/."
+          ],
+          "intonationAndChunking": "In compounds the first part is stressed: 'WASP nest', 'WASP sting'.",
+          "keyDifference": "Start with a rounded w, not v, and don't add a vowel at the end ('wasp-uh')."
         },
-        "usageNotes": "海报标音 [wosp] 元音有误，本卡按美式重标 wɑsp。⚠️ wasp 泛指黄蜂类，蜜蜂是 bee；被黄蜂蜇了说 wasp sting。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "wasp",
+              "explanation": "Plural 'wasps'. A wasp 'stings' (not 'bites'); you 'get stung by a wasp'. Collocations: 'wasp nest', 'wasp sting', 'wasp spray'. Adjective: 'waspish' (irritable, sharp-tongued; literary)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up photograph of a yellow-and-black wasp crawling on a gray papery nest under the wooden eave of a suburban porch, soft overcast daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɑsp/"
       }
     },
     {
       "id": "15",
       "word": "cockroach",
       "chinese": "蟑螂",
-      "ipa": "ˈkɑkˌroʊtʃ",
+      "ipa": "/ˈkɑkroʊtʃ/",
       "image": "vocab/insects/15.webp",
       "analysis": {
-        "sense": "A flat-bodied insect that lives in warm buildings and is a common household pest.",
-        "definition": "A flattened, fast-running insect with long antennae that hides in kitchens and walls; cockroaches are hardy household pests and can trigger allergies and asthma.",
-        "examples": [
-          "A cockroach darted under the fridge.",
-          "The apartment had a cockroach problem."
-        ],
-        "forms": [
-          "cockroaches"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "roach"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自西班牙语 cucaracha，17 世纪进入英语后被民间词源改造成 cock（公鸡）+ roach（鲤鱼）的拼法——和公鸡、鱼其实毫无关系。",
-        "mnemonic": "cockroach 名字是误会：既不是鸡也不是鱼，就是蟑螂。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'cockroach' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常害虫词；租房、卫生话题高频，口语里常缩略成 roach。"
-        },
+        "translation": "蟑螂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国租房投诉里 roaches 是高频词。",
+          "explanation": "Yes — 'cockroach' is standard American English, but in everyday speech Americans more often say 'roach'.",
           "evidence": [
-            "美国公寓灭虫服务常写 roach treatment",
-            "口语缩略 roach 比全称更常见"
+            "Americans commonly say 'We have roaches' and buy 'roach traps' or 'roach motels'.",
+            "Pest-control ads and news reports use both 'cockroach' and 'roach'.",
+            "In Florida and the South, large species are euphemistically called 'palmetto bugs'."
           ]
         },
+        "terms": [
+          {
+            "term": "cockroach",
+            "chinese": "蟑螂",
+            "ipa": "/ˈkɑkˌroʊtʃ/",
+            "originalMeaning": "A flat, fast-running brown insect with long antennae that hides in warm, dark places in buildings and is a hardy household pest.",
+            "synonyms": [
+              "roach",
+              "palmetto bug"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I turned on the kitchen light and a cockroach ran under the fridge.",
+              "The landlord finally sent an exterminator after tenants complained about cockroaches."
+            ],
+            "historicalEvolution": "From Spanish 'cucaracha', reshaped in English in the early 1600s into the familiar words 'cock' and 'roach' by folk etymology, though neither has to do with the insect."
+          },
+          {
+            "term": "roach",
+            "chinese": "蟑螂",
+            "ipa": "/roʊtʃ/",
+            "originalMeaning": "Informal short form of 'cockroach', the usual everyday word in American English.",
+            "synonyms": [
+              "cockroach",
+              "palmetto bug"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our first apartment in the city had roaches, so we never left food out.",
+              "He put roach traps behind the stove and under the sink."
+            ],
+            "historicalEvolution": "A clipping of 'cockroach' recorded in American English from the 1830s; it is now far more common in US speech than the full word."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkɑk ˌroʊtʃ",
-          "fastIpa": "ˈkɑkˌroʊtʃ",
-          "notes": "两个音节，重音在第一音节，roach 带次重音；词尾 -ch 读 /tʃ/。"
+          "slowIpa": "/ˈkɑk.ˌroʊtʃ/",
+          "fastIpa": "/ˈkɑkroʊtʃ/",
+          "carefulSpeakerGuide": "Two syllables: KAHK-roach, main stress first. Use the open American 'ah' in the first syllable and the 'oh' diphthong in the second; finish with 'ch'.",
+          "fastSpeechFeatures": [
+            "The first k is unreleased before r: the two syllables run together as /ˈkɑk̚roʊtʃ/.",
+            "In the plural, 'cockroaches' adds a syllable: /ˈkɑkˌroʊtʃɪz/."
+          ],
+          "intonationAndChunking": "COCK↘-roach. In 'ROACH trap' or 'ROACH spray', the stress falls on 'roach'.",
+          "keyDifference": "Keep the American r in 'roach' (lips slightly rounded, tongue not touching), not l: 'roach', not 'loach'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈkɑkˌroʊtʃ。日常口语常只说 roach：There are roaches in the kitchen。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cockroach",
+              "explanation": "Plural 'cockroaches' (add -es after ch). A home 'has cockroaches' or 'is infested with cockroaches'. Often figurative for something that survives anything: 'It'll outlive us all, like a cockroach.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a brown cockroach scurrying across a kitchen tile floor toward the gap under a refrigerator at night, lit by the cold light from an open fridge door, low camera angle, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑkroʊtʃ/"
       }
     },
     {
       "id": "16",
       "word": "moth",
       "chinese": "蛾",
-      "ipa": "mɔθ",
+      "ipa": "/mɔθ/",
       "image": "vocab/insects/16.webp",
       "analysis": {
-        "sense": "An insect like a butterfly that mostly flies at night and is attracted to light.",
-        "definition": "A mostly nocturnal insect related to butterflies, usually with dull coloring and feathery antennae; many moths are drawn to lights, and clothes moths damage woolens.",
-        "examples": [
-          "A moth kept bumping against the porch light.",
-          "Moths had eaten holes in the wool sweater."
-        ],
-        "forms": [
-          "moths"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "month"
-        ],
-        "history": "源自古英语 moððe，本义就与『啃咬』有关——蛀衣蛾啃羊毛的形象刻进了词里；mothball（樟脑丸）由此而来。",
-        "mnemonic": "moth 爱啃衣服、爱扑灯：夜里围着灯转的就是蛾。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'moth' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常词；衣柜防蛀、夜灯话题常见，mothball 是生活词。"
-        },
+        "translation": "蛾；飞蛾",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国衣柜用品 mothballs、cedar blocks 防蛀是固定搭配。",
+          "explanation": "Yes — 'moth' is the everyday American word, used for both the night insects around lights and the ones that damage clothes.",
           "evidence": [
-            "美国超市卖 mothballs 防蛀",
-            "like a moth to a flame 是常用比喻"
+            "Americans speak of 'moths around the porch light' and 'moth holes' in sweaters.",
+            "'Mothballs' and 'mothball' as a verb (to shelve a plan or a ship) are common in American English.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "moth",
+            "chinese": "蛾；飞蛾",
+            "ipa": "/mɔθ/",
+            "originalMeaning": "A mostly night-flying insect related to butterflies, usually dull-colored with feathery antennae, often drawn to lights; some larvae eat wool.",
+            "synonyms": [
+              "clothes moth",
+              "miller"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A big moth kept bumping against the porch light all evening.",
+              "Moths got into the closet and ate holes in my favorite sweater."
+            ],
+            "historicalEvolution": "From Old English 'moððe', related to German 'Motte'; at first it meant mainly the larva that eats cloth, and later the adult insect."
+          },
+          {
+            "term": "like a moth to a flame",
+            "chinese": "飞蛾扑火般；不由自主地被吸引",
+            "ipa": "/ˌlaɪk ə ˈmɔθ tə ə ˈfleɪm/",
+            "originalMeaning": "Drawn irresistibly toward someone or something, often something dangerous or harmful; a common simile.",
+            "synonyms": [
+              "irresistibly",
+              "magnetically"
+            ],
+            "antonyms": [
+              "repelled"
+            ],
+            "examples": [
+              "He's drawn to bad investments like a moth to a flame.",
+              "Shoppers flocked to the clearance rack like moths to a flame."
+            ],
+            "historicalEvolution": "Based on moths flying into candle flames; the image appears in Shakespeare ('the moth... in the flame') and became a fixed simile in later centuries."
+          },
+          {
+            "term": "mothball",
+            "chinese": "樟脑丸；（计划等）搁置",
+            "ipa": "/ˈmɔθˌbɔl/",
+            "originalMeaning": "A small ball of strong-smelling chemical stored with clothes to keep moths away; as a verb, to put a plan, building, or ship aside without ending it.",
+            "synonyms": [
+              "shelve",
+              "put on hold",
+              "put on ice"
+            ],
+            "antonyms": [
+              "revive",
+              "relaunch"
+            ],
+            "examples": [
+              "Grandma's coat closet always smelled like mothballs.",
+              "The company mothballed the factory when orders dried up."
+            ],
+            "historicalEvolution": "The noun dates from the late 1800s; the figurative verb sense, from storing unused warships 'in mothballs', became common in American English after World War II."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mɔθ",
-          "fastIpa": "mɔθ",
-          "notes": "单音节；元音 /ɔ/ 圆唇，词尾是咬舌的 /θ/，别读成 /s/ 或 /f/。"
+          "slowIpa": "/ˈmɔθ/",
+          "fastIpa": "/mɔθ/",
+          "carefulSpeakerGuide": "One syllable: MAWTH (many Americans say MAHTH). End with the 'th' of 'thin': put the tongue tip between the teeth and blow air, with no voice.",
+          "fastSpeechFeatures": [
+            "In the plural 'moths' the /θs/ cluster is often simplified, sounding close to /mɔs/ or /mɔθs/.",
+            "Many speakers with the cot-caught merger say /mɑθ/."
+          ],
+          "intonationAndChunking": "In the simile: 'like a MOTH to a FLAME', with stress on the two nouns. In compounds: 'MOTHball', 'MOTH hole'.",
+          "keyDifference": "End with a true /θ/, not s or f: 'moth', not 'moss' or 'moff'."
         },
-        "usageNotes": "海报标音 [mo:θ] 元音有误，本卡按美式重标 mɔθ。注意与 month（月份）只差一个音，别听混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "moth",
+              "explanation": "Plural 'moths'. Moths 'flutter' around lights and 'eat holes in' wool. Related words: 'mothball' (noun and verb), 'moth-eaten' (adjective: damaged by moths, or figuratively shabby and old)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of several pale moths fluttering around a glowing porch light on a summer night outside a wooden house, medium close-up, warm light against a dark blue sky, slight motion blur on wings. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/mɔθ/"
       }
     },
     {
       "id": "17",
       "word": "firefly",
       "chinese": "萤火虫",
-      "ipa": "ˈfaɪɚˌflaɪ",
+      "ipa": "/ˈfaɪɚˌflaɪ/",
       "image": "vocab/insects/17.webp",
       "analysis": {
-        "sense": "A beetle that produces flashes of light from its abdomen on summer evenings.",
-        "definition": "A soft-bodied beetle that makes its own light through a chemical reaction in its abdomen; fireflies flash in species-specific patterns to attract mates on warm summer nights.",
-        "examples": [
-          "Fireflies blinked over the lawn at dusk.",
-          "The kids caught fireflies in a jar and let them go."
-        ],
-        "forms": [
-          "fireflies"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "lightning bug"
-        ],
-        "antonyms": [],
-        "confusables": [],
-        "history": "fire（火）+ fly（飞）的复合词，17 世纪已有；它其实是甲虫不是苍蝇，美国中西部和南部也叫它 lightning bug（闪电虫）。",
-        "mnemonic": "fire（火）+ fly（飞）：屁股带灯飞的，就是萤火虫。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'firefly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常夏日词；童年回忆、夏夜话题高频，也是常见文艺意象。"
-        },
+        "translation": "萤火虫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国口语里 lightning bug 是同义的地区说法，firefly 全国都通。",
+          "explanation": "Yes — 'firefly' is the standard American word, though many Americans, especially in the Midwest and South, also call them 'lightning bugs'.",
           "evidence": [
-            "美国夏夜 fireflies 是童年记忆标配",
-            "lightning bug 在美国中西部口语常见"
+            "Surveys of American dialects show 'lightning bug' dominant in much of the Midwest and South and 'firefly' in the West and Northeast.",
+            "Catching fireflies in a jar is a classic American summer childhood memory.",
+            "'Glowworm' usually means the larva or a wingless female, not the flying adult."
           ]
         },
+        "terms": [
+          {
+            "term": "firefly",
+            "chinese": "萤火虫",
+            "ipa": "/ˈfaɪɚˌflaɪ/",
+            "originalMeaning": "A soft-bodied beetle that produces flashing light from its abdomen through a chemical reaction, used to attract mates on warm summer nights.",
+            "synonyms": [
+              "lightning bug",
+              "glowworm"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids ran around the backyard catching fireflies in a mason jar.",
+              "Fireflies were blinking all over the field as it got dark."
+            ],
+            "historicalEvolution": "A compound of 'fire' and 'fly', recorded from the 1650s. 'Lightning bug' is an American alternative from the 1700s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈfaɪɚ ˌflaɪ",
-          "fastIpa": "ˈfaɪɚˌflaɪ",
-          "notes": "两个部分，重音在 fire，fly 带次重音；fire 读 /faɪɚ/ 一口气带过，别拆成两个词顿开。"
+          "slowIpa": "/ˈfaɪ.ɚ.ˌflaɪ/",
+          "fastIpa": "/ˈfaɪɚˌflaɪ/",
+          "carefulSpeakerGuide": "FIRE-fly, main stress on 'fire', lighter stress on 'fly'. 'Fire' is 'eye' plus an r-colored vowel, said as one or two quick beats. Both words start with f.",
+          "fastSpeechFeatures": [
+            "'Fire' is often compressed to one syllable: /ˈfaɪrˌflaɪ/.",
+            "The plural 'fireflies' ends in a voiced /z/."
+          ],
+          "intonationAndChunking": "FIRE↘-fly; in 'catching FIREflies' the main stress falls on 'fire'.",
+          "keyDifference": "Keep the r after 'fi-': 'FIRE-fly', not 'FIE-fly'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈfaɪɚˌflaɪ。同义词 lightning bug 在美国口语里也很常见。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "firefly",
+              "explanation": "Plural 'fireflies' (y changes to ies). Fireflies 'glow', 'blink', 'flash', or 'light up'. Written as one word."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of fireflies glowing as tiny yellow points over a grassy backyard at dusk while a child holds up a glass jar, wide shot, deep blue twilight, long exposure softening the glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfaɪɚˌflaɪ/"
       }
     },
     {
       "id": "18",
       "word": "caterpillar",
       "chinese": "毛毛虫",
-      "ipa": "ˈkætɚˌpɪlɚ",
+      "ipa": "/ˈkæɾɚˌpɪlɚ/",
       "image": "vocab/insects/18.webp",
       "analysis": {
-        "sense": "The larva of a butterfly or moth, with a long segmented body and many small legs.",
-        "definition": "The worm-like larval stage of a butterfly or moth; caterpillars feed heavily on leaves, then pupate and transform into the adult insect.",
-        "examples": [
-          "A fuzzy caterpillar inched along the branch.",
-          "The caterpillar will turn into a butterfly."
-        ],
-        "forms": [
-          "caterpillars"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古法语 chatepelose，字面大意『毛茸茸的猫』，中世纪英语里慢慢变形为 caterpillar——毛毛虫被比作小毛猫，画面感十足。",
-        "mnemonic": "caterpillar 老家是『毛茸茸的小猫』：毛乎乎爬着的就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'caterpillar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常自然词；儿童读物《好饿的毛毛虫》让它家喻户晓。"
-        },
+        "translation": "毛毛虫；毛虫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国儿童书 The Very Hungry Caterpillar 是国民级绘本。",
+          "explanation": "Yes — 'caterpillar' is the everyday American word for a butterfly or moth larva.",
           "evidence": [
-            "美国幼儿园常养 caterpillars 观察变态",
-            "绘本 The Very Hungry Caterpillar 人人皆知"
+            "American children learn the word early from books like 'The Very Hungry Caterpillar'.",
+            "Gardeners in the US talk about caterpillars eating tomato plants and cabbage leaves.",
+            "'Caterpillar' is also the name of a big American heavy-equipment brand, often shortened to 'Cat'."
           ]
         },
+        "terms": [
+          {
+            "term": "caterpillar",
+            "chinese": "毛毛虫；毛虫",
+            "ipa": "/ˈkætɚˌpɪlɚ/",
+            "originalMeaning": "The worm-like larva of a butterfly or moth, with a soft segmented body and many legs, which eats leaves before turning into a pupa.",
+            "synonyms": [
+              "larva",
+              "inchworm"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Caterpillars ate holes in nearly every leaf of our kale.",
+              "My daughter found a fuzzy caterpillar and named it Fred."
+            ],
+            "historicalEvolution": "Probably from Old North French 'catepelose', literally 'hairy cat', reshaped in English in the 1400s under the influence of 'piller', one who plunders, from its appetite for leaves."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkæ tɚ ˌpɪ lɚ",
-          "fastIpa": "ˈkætɚˌpɪlɚ",
-          "notes": "四个音节，重音在第一音节，pillar 部分带次重音；两个 -er 都弱化成 /ɚ/。"
+          "slowIpa": "/ˈkæt.ɚ.ˌpɪl.ɚ/",
+          "fastIpa": "/ˈkæɾɚˌpɪlɚ/",
+          "carefulSpeakerGuide": "Four syllables: CAT-er-pil-ler, main stress on the first, lighter stress on 'pil'. Both '-er' syllables are r-colored schwas. Use the open 'a' of 'cat'.",
+          "fastSpeechFeatures": [
+            "The t between vowels is flapped: /ˈkæɾɚ/, close to 'cadder'.",
+            "Some Americans say the second syllable as a plain schwa: /ˈkæɾəˌpɪlɚ/."
+          ],
+          "intonationAndChunking": "CAT↘-er-pil-ler, with a strong first beat and a weaker beat on 'pil'.",
+          "keyDifference": "Flap the t and say both -er syllables with r: 'CAD-er-pil-er', not 'ka-ta-pi-la'."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈkætɚˌpɪlɚ。蝴蝶的蛹是 chrysalis，毛毛虫阶段才是 caterpillar。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "caterpillar",
+              "explanation": "Plural 'caterpillars'. A caterpillar 'crawls', 'eats leaves', 'spins a cocoon' (moth) or 'forms a chrysalis' (butterfly), and 'turns into' a butterfly or moth."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro photograph of a striped green-yellow-black monarch caterpillar chewing the edge of a milkweed leaf in a garden, soft natural light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkæɾɚˌpɪlɚ/"
       }
     },
     {
       "id": "19",
       "word": "beetle",
       "chinese": "甲虫",
-      "ipa": "ˈbitəl",
+      "ipa": "/ˈbiɾl̩/",
       "image": "vocab/insects/19.webp",
       "analysis": {
-        "sense": "An insect with a hard shell-like pair of front wings that cover the flying wings.",
-        "definition": "An insect whose front wings form a hard protective shell over the folded flying wings; beetles are the largest order of insects, from ladybugs to scarabs.",
-        "examples": [
-          "A shiny green beetle crawled across the path.",
-          "Beetles were munching the garden leaves."
-        ],
-        "forms": [
-          "beetles"
-        ],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 bitela，意思是『咬人的小东西』，与 bite（咬）同源；瓢虫、圣甲虫、金龟子都属于甲虫大家族。",
-        "mnemonic": "beetle 和 bite 同源：带硬壳、会咬叶子的，就是甲虫。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'beetle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常自然词；花园、儿童读物常见，也容易联想到乐队 The Beatles 的谐音梗。"
-        },
+        "translation": "甲虫",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国园艺话题 Japanese beetles 是常见害虫名。",
+          "explanation": "Yes — 'beetle' is the standard American word for any hard-shelled insect of this group.",
           "evidence": [
-            "美国花园害虫 Japanese beetles 常上园艺专栏",
-            "beetle 与 Beatles 谐音是经典笑话"
+            "Americans name common species with it: 'Japanese beetle', 'June beetle', 'dung beetle'.",
+            "In casual speech Americans may just call one a 'bug'.",
+            "'Beetle' is also the familiar nickname for the classic Volkswagen car."
           ]
         },
+        "terms": [
+          {
+            "term": "beetle",
+            "chinese": "甲虫",
+            "ipa": "/ˈbitəl/",
+            "originalMeaning": "An insect whose hard front wings form a shell covering its folded flying wings; beetles are the largest group of insects.",
+            "synonyms": [
+              "bug",
+              "scarab"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Japanese beetles have been eating the leaves off our roses all summer.",
+              "A shiny black beetle crawled across the hiking trail in front of us."
+            ],
+            "historicalEvolution": "From Old English 'bitela', 'little biter', from 'bītan', to bite. The spelling with 'ee' became standard in the 1500s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbi təl",
-          "fastIpa": "ˈbitəl",
-          "notes": "两个音节，重音在第一音节；词尾 -tle 是成音节的 /təl/，别读成『比特』。"
+          "slowIpa": "/ˈbi.təl/",
+          "fastIpa": "/ˈbiɾl̩/",
+          "carefulSpeakerGuide": "Two syllables: BEE-tl, stress on the first. The first vowel is long 'ee'; the second syllable is a syllabic l with almost no vowel.",
+          "fastSpeechFeatures": [
+            "The t before the syllabic l is flapped: /ˈbiɾl̩/, close to 'BEE-dl'.",
+            "The final l is dark, made with the back of the tongue raised."
+          ],
+          "intonationAndChunking": "BEE↘-tle; in species names the modifier often takes stress: 'JAPanese beetle', 'DUNG beetle'.",
+          "keyDifference": "Don't add a full vowel at the end ('bee-tuh-lo'); finish with a dark l."
         },
-        "usageNotes": "海报标音 ['bi:tl] 接近，本卡按美式重标 ˈbitəl。瓢虫 ladybug 其实也是甲虫的一种。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "beetle",
+              "explanation": "Plural 'beetles'. Beetles 'crawl' and 'scuttle'. Many species names are compounds: 'ladybug' is a beetle, as are 'June beetles' and 'stag beetles'. Not to be confused with 'Beatles', the band, spelled differently on purpose."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro photograph of a shiny metallic green Japanese beetle crawling on a rose leaf in a garden, soft morning light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbiɾl̩/"
       }
     },
     {
       "id": "20",
       "word": "spider",
       "chinese": "蜘蛛",
-      "ipa": "ˈspaɪdɚ",
+      "ipa": "/ˈspaɪɾɚ/",
       "image": "vocab/insects/20.webp",
       "analysis": {
-        "sense": "An eight-legged arachnid that spins webs to catch prey; not an insect.",
-        "definition": "An arachnid with eight legs and two body parts, most of which spin silk webs to trap insects; spiders are not insects, which have six legs and three body parts.",
-        "examples": [
-          "A spider spun its web across the corner of the porch.",
-          "She gently carried the spider outside in a cup."
-        ],
-        "forms": [
-          "spiders"
-        ],
-        "wordFamily": [
-          {
-            "word": "spiderweb",
-            "pos": "noun",
-            "chinese": "蜘蛛网"
-          },
-          {
-            "word": "spidery",
-            "pos": "adjective",
-            "chinese": "细长如蛛腿的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自古英语 spīthra，意思是『纺织者』，与 spin（纺纱）同源——蜘蛛就是那个自己纺丝织网的工匠。",
-        "mnemonic": "spider 是『纺织者』：自己纺丝、自己织网，就是蜘蛛。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'spider' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常高频词；家里、院子、万圣节装饰话题都常见。"
-        },
+        "translation": "蜘蛛",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国万圣节 spider webs 是固定装饰词。",
+          "explanation": "Yes — 'spider' is the standard American word; strictly a spider is an arachnid, not an insect, but Americans casually call it a 'bug'.",
           "evidence": [
-            "美国万圣节装饰 spider webs 无处不在",
-            "spider bite 是日常医疗话题"
+            "Americans say 'spider web' or 'spiderweb' and 'cobweb' for a dusty old web.",
+            "Common American species names include 'black widow', 'brown recluse', and 'daddy longlegs'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "spider",
+            "chinese": "蜘蛛",
+            "ipa": "/ˈspaɪdɚ/",
+            "originalMeaning": "A small eight-legged arachnid with a two-part body, most kinds of which spin silk webs to catch insects; not technically an insect.",
+            "synonyms": [
+              "arachnid",
+              "tarantula"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a huge spider in the bathtub — can you get it out?",
+              "A spider built a web across the garage door overnight."
+            ],
+            "historicalEvolution": "From Old English 'spīþra', from the verb 'spinnan', to spin; literally 'spinner'. The modern spelling settled in the 1500s."
+          },
+          {
+            "term": "spider web",
+            "chinese": "蜘蛛网",
+            "ipa": "/ˈspaɪdɚ ˌwɛb/",
+            "originalMeaning": "The net of fine silk threads a spider spins to trap insects; also written 'spiderweb'.",
+            "synonyms": [
+              "web",
+              "cobweb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I walked straight into a spider web on the way to the car.",
+              "The morning dew made every spider web in the yard sparkle."
+            ],
+            "historicalEvolution": "A compound of 'spider' and 'web', in use since the 1500s; 'cobweb' is older, from Middle English 'coppe', spider, and now usually means a dusty, abandoned web."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈspaɪ dɚ",
-          "fastIpa": "ˈspaɪdɚ",
-          "notes": "两个音节，重音在第一音节；sp- 连读开头，词尾 -der 弱化成 /dɚ/。"
+          "slowIpa": "/ˈspaɪ.dɚ/",
+          "fastIpa": "/ˈspaɪɾɚ/",
+          "carefulSpeakerGuide": "Two syllables: SPY-der, stress on the first. The p after s is unaspirated, so it sounds close to a b. End with an r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The d between vowels is flapped: /ˈspaɪɾɚ/.",
+            "The p after s has no puff of air: /sp/ sounds softer than p alone."
+          ],
+          "intonationAndChunking": "SPI↘-der; in 'SPIder web' and 'black WIDow spider', the stress follows the compound pattern.",
+          "keyDifference": "No vowel before or inside the 'sp' cluster: 'SPY-der', not 'si-pai-da'; finish with -er."
         },
-        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈspaɪdɚ。⚠️ 蜘蛛有八条腿，是蛛形纲，不是昆虫；海报把它放进昆虫主题是分类小误，词本身照常学。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "spider",
+              "explanation": "Plural 'spiders'. Spiders 'spin' or 'weave' webs and 'crawl'. Related words: 'spiderweb', 'spidery' (thin and spread out, like spidery handwriting). Fear of spiders is 'arachnophobia'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of an orange garden spider sitting at the center of a large dew-covered web strung between two shrubs, early morning backlight making the threads glow, close-up, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspaɪɾɚ/"
       }
     }
   ]

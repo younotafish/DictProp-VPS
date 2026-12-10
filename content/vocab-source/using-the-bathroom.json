@@ -12,1065 +12,1438 @@
       "id": "01",
       "word": "mirror",
       "chinese": "镜子",
-      "ipa": "ˈmɪrɚ",
+      "ipa": "/ˈmɪrɚ/",
       "image": "vocab/using-the-bathroom/01.webp",
       "analysis": {
-        "sense": "A smooth surface, usually glass coated with metal, that reflects a clear image of whatever is in front of it.",
-        "definition": "A piece of glass with a reflective backing that shows your reflection; in a bathroom it hangs above the sink for shaving, brushing teeth, and checking your face.",
-        "examples": [
-          "Wipe the mirror after your shower — the steam fogged it up.",
-          "She checked her teeth in the bathroom mirror before leaving."
-        ],
-        "forms": [
-          "mirrors",
-          "mirrored",
-          "mirroring"
-        ],
-        "wordFamily": [
-          {
-            "word": "mirror",
-            "pos": "verb",
-            "chinese": "照；映出；反映"
-          },
-          {
-            "word": "mirrored",
-            "pos": "adjective",
-            "chinese": "装有镜子的；镜像的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "error"
-        ],
-        "history": "源自拉丁语 mirari（惊奇地看、凝视），经古法语 mireor 进入英语；本义与『对着看』有关——镜子最初就是让人端详自己的工具，与 miracle、admire 同根。",
-        "mnemonic": "mirror 和 admire 是远亲：站在镜子前 admire（欣赏）一下自己，就记住了 mirror。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Mirror' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；bathroom mirror（浴室镜）、rearview mirror（后视镜）都是固定搭配。"
-        },
+        "translation": "镜子",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用词，无拼写或用法差异。",
+          "explanation": "Yes — 'mirror' is the only everyday word for this object in American English, and it is identical in British English.",
           "evidence": [
-            "美国人常说 bathroom mirror 和 rearview mirror（后视镜）",
-            "check yourself in the mirror 是日常说法"
+            "Home-goods stores sell 'bathroom mirrors', 'vanity mirrors' and 'medicine cabinet mirrors' under this name.",
+            "No regional alternative exists; 'looking glass' is archaic or literary."
           ]
         },
+        "terms": [
+          {
+            "term": "mirror",
+            "chinese": "镜子",
+            "ipa": "/ˈmɪrɚ/",
+            "originalMeaning": "A flat piece of glass with a reflective metal coating on the back that shows a clear image of whatever is in front of it; in a bathroom it usually hangs above the sink.",
+            "synonyms": [
+              "looking glass",
+              "vanity mirror"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bathroom mirror fogs up every time I take a hot shower.",
+              "She checked her teeth in the rearview mirror before walking into the interview."
+            ],
+            "historicalEvolution": "From Old French 'mireor', based on Latin 'mirari' (to wonder at, look at). It entered English around 1200 for any polished reflecting surface; glass mirrors with metal backing became common later."
+          },
+          {
+            "term": "look in the mirror",
+            "chinese": "照镜子；（比喻）自我反省",
+            "ipa": "/ˈlʊk ɪn ðə ˈmɪrɚ/",
+            "originalMeaning": "Literally, to look at your reflection; figuratively, to examine your own behavior honestly instead of blaming others.",
+            "synonyms": [
+              "check yourself out",
+              "reflect on yourself",
+              "take a hard look at yourself"
+            ],
+            "antonyms": [
+              "blame others"
+            ],
+            "examples": [
+              "He looked in the mirror and noticed he really needed a haircut.",
+              "Before criticizing the team, the coach needs to look in the mirror."
+            ],
+            "historicalEvolution": "The literal phrase is as old as mirrors; the figurative 'self-examination' use became a common American sports and political cliché in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmɪr ɚ",
-          "fastIpa": "ˈmɪrɚ",
-          "notes": "两音节但读起来接近一个滑音；美式词尾是儿化弱音 /ɚ/，别读成两个清清楚楚的音节。"
+          "slowIpa": "/ˈmɪr.ɚ/",
+          "fastIpa": "/ˈmɪrɚ/",
+          "carefulSpeakerGuide": "Two syllables: MIR-er. Stress the first. Short 'i' as in 'sit', then an r-colored schwa; the tongue stays curled for both r sounds.",
+          "fastSpeechFeatures": [
+            "The two syllables blend into one long r-colored stretch: /ˈmɪrɚ/, almost 'meer-r'.",
+            "In 'the mirror' the article reduces to /ðə/: /ðəˈmɪrɚ/."
+          ],
+          "intonationAndChunking": "In 'look in the MIRror' the main stress falls on MIR; 'in the' is unstressed and linked: look-in-the MIRror↘.",
+          "keyDifference": "Do not say 'mee-ruh': keep the vowel short /ɪ/ and finish with a strong American /ɚ/, not a flat 'a'."
         },
-        "usageNotes": "开车语境里 mirror 还指后视镜/侧镜（rearview mirror / side mirror）；动词 mirror 可表示『如实反映』，如 The results mirror public opinion。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "mirror",
+              "explanation": "Plural 'mirrors'. Takes 'in', not 'on', for looking: 'look in the mirror', 'see yourself in the mirror'. Also a verb, 'to mirror' (to reflect or copy closely): 'Her mood mirrored his'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a man in a T-shirt leans toward a slightly fogged bathroom mirror above a white sink, wiping a clear patch with his hand to see his face; medium shot from behind his shoulder, soft morning light from a small window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɪrɚ/"
       }
     },
     {
       "id": "02",
       "word": "stall",
       "chinese": "（卫生间）隔间",
-      "ipa": "stɔl",
+      "ipa": "/stɔɫ/",
       "image": "vocab/using-the-bathroom/02.webp",
       "analysis": {
-        "sense": "One of the small enclosed compartments inside a public restroom, each with its own toilet and a door that locks.",
-        "definition": "In a public bathroom, a private cubicle with walls and a locking door around a single toilet; the word also means a small stand or booth at a market, or an engine stopping suddenly.",
-        "examples": [
-          "All the stalls were taken, so I had to wait.",
-          "He ducked into the last stall to change his shirt."
-        ],
-        "forms": [
-          "stalls",
-          "stalled",
-          "stalling"
-        ],
-        "wordFamily": [
-          {
-            "word": "stall",
-            "pos": "verb",
-            "chinese": "拖延；熄火；停顿"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "stale"
-        ],
-        "history": "源自古英语 steall（牲口棚里的隔栏、站位），本义是牲口各自站的格子；卫生间的隔间、集市的摊位都从『一个个分隔开的小格子』这层意思发展出来。",
-        "mnemonic": "stall 原本是马厩里一匹马站的格子：卫生间里一格一格的小间，就是人的『格子』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Stall' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "口语书面通用；说公共卫生间隔间时 bathroom stall 是最自然的搭配。"
-        },
+        "translation": "厕所隔间；卫生间隔间",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国公共卫生间里隔间一律叫 stall，英国人则常说 cubicle。",
+          "status": "american",
+          "explanation": "Yes — 'stall' is the normal American word for an enclosed toilet compartment in a public restroom; British English usually says 'cubicle'.",
           "evidence": [
-            "美国人排队时会说 All the stalls are occupied",
-            "机场、商场卫生间标牌语境中 stall 是标准词"
+            "Americans say 'bathroom stall', 'restroom stall' and 'the handicapped/accessible stall'; British signs and speech use 'toilet cubicle'.",
+            "Building codes and restroom-partition suppliers in the US call the units 'toilet stalls' or 'toilet partitions'."
           ]
         },
+        "terms": [
+          {
+            "term": "stall",
+            "chinese": "（卫生间）隔间",
+            "ipa": "/stɔl/",
+            "originalMeaning": "One of the small compartments in a public restroom, enclosed by partitions and a lockable door, each containing a single toilet.",
+            "synonyms": [
+              "toilet stall",
+              "cubicle",
+              "compartment"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Every stall was taken, so I waited by the sinks.",
+              "The lock on the second stall is broken, so knock first."
+            ],
+            "historicalEvolution": "From Old English 'steall', a place or a compartment for an animal in a stable. It later meant a booth at a market, and in the US by the 20th century a partitioned compartment for a shower or toilet."
+          },
+          {
+            "term": "bathroom stall",
+            "chinese": "厕所隔间",
+            "ipa": "/ˈbæθrum ˌstɔl/",
+            "originalMeaning": "A partitioned toilet compartment in a public restroom; the most common American way to name it explicitly.",
+            "synonyms": [
+              "restroom stall",
+              "toilet stall"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Someone had scratched their initials into the bathroom stall door.",
+              "The new airport has bathroom stalls with floor-to-ceiling doors for privacy."
+            ],
+            "historicalEvolution": "A 20th-century American compound of 'bathroom' and 'stall', reflecting the US habit of calling any toilet room a bathroom."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "stɔl",
-          "fastIpa": "stɔl",
-          "notes": "单音节；aw 读 /ɔ/ 嘴巴张圆，词尾 l 是深色 l，舌尖轻抵齿龈。"
+          "slowIpa": "/ˈstɔl/",
+          "fastIpa": "/stɔɫ/",
+          "carefulSpeakerGuide": "One syllable: STAWL. The 't' after 's' has no puff of air, so it sounds close to a 'd'. End with a dark l, tongue tip touching behind the teeth.",
+          "fastSpeechFeatures": [
+            "The final l is dark: /stɔɫ/, a hollow 'uhl' sound.",
+            "Many Americans merge the vowel with 'ah': /stɑɫ/; both are standard."
+          ],
+          "intonationAndChunking": "In 'the BATHroom stall' the compound stress falls on BATH; 'stall' is lower. Alone: STALL↘.",
+          "keyDifference": "Pronounce the final l clearly instead of dropping it or adding a vowel ('stall-uh'); it should not sound like 'staw'."
         },
-        "usageNotes": "⚠️ 本卡 gloss 已按场景补明『卫生间』：stall 单说容易被理解成摊位或熄火；指隔间时说 bathroom stall 最清楚。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "stall",
+              "explanation": "Plural 'stalls'. You go 'into' or are 'in' a stall: 'She's in the last stall'. The same word means a market booth ('a fruit stall') and, as a verb, to stop suddenly ('the engine stalled') or to delay on purpose ('stop stalling')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a clean public restroom with a row of gray metal toilet stalls, one door slightly open showing a toilet inside, a woman walking toward the empty stall; wide shot from the sink area, bright even overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/stɔɫ/"
       }
     },
     {
       "id": "03",
       "word": "toilet",
       "chinese": "厕所；马桶",
-      "ipa": "ˈtɔɪlət",
+      "ipa": "/ˈtɔɪlət/",
       "image": "vocab/using-the-bathroom/03.webp",
       "analysis": {
-        "sense": "The fixture you sit on and flush after use; by extension, the room that contains it, especially in homes and public places.",
-        "definition": "A bowl-shaped ceramic fixture connected to plumbing, used for urination and defecation and cleaned by flushing water; also used loosely for the bathroom itself.",
-        "examples": [
-          "Please flush the toilet when you're done.",
-          "The toilet in the guest bathroom keeps running all night."
-        ],
-        "forms": [
-          "toilets"
-        ],
-        "wordFamily": [
-          {
-            "word": "toilet",
-            "pos": "adjective",
-            "chinese": "洗漱的（如 toilet articles 洗漱用品）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "violet"
-        ],
-        "history": "源自法语 toilette（小布、梳妆布），原指梳妆打扮用的布和台子，后来指梳妆洗漱这件事，再转指盥洗室和马桶本身——从『梳妆』到『马桶』的委婉演变。",
-        "mnemonic": "toilet 的祖先是 toilette（梳妆）：古人不好意思直说，就拿『梳妆洗漱』来代指，最后连马桶也叫了这个名字。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Toilet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性直白词；正式场合或对服务员提问时，美国人更常用委婉的 restroom / bathroom 代替直接说 toilet（指房间时）。"
-        },
+        "translation": "马桶；厕所",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；但用法侧重不同：美国人说 toilet 多指马桶本身，指房间更爱说 bathroom / restroom，英国人说 toilet 指房间更常见。",
+          "explanation": "Yes — Americans use 'toilet' for the fixture itself, but for the room they say 'bathroom' or 'restroom'; asking 'Where's the toilet?' sounds blunt or British in the US.",
           "evidence": [
-            "美国人会说 The toilet is clogged（马桶堵了）",
-            "问路时美国人问 Where's the bathroom? 而不是 toilet"
+            "US speech: 'flush the toilet', 'the toilet is clogged', 'a new toilet' all mean the fixture.",
+            "For the room, American signs and questions use 'restroom' or 'bathroom'; British English freely says 'the toilet' or 'the loo' for the room.",
+            "'Toilet' for the room is understood in the US but heard mainly from visitors and on some building plans."
           ]
         },
+        "terms": [
+          {
+            "term": "toilet",
+            "chinese": "马桶；厕所",
+            "ipa": "/ˈtɔɪlət/",
+            "originalMeaning": "A plumbing fixture with a bowl and seat, used for getting rid of urine and feces and emptied by flushing water; in British use also the room that contains it.",
+            "synonyms": [
+              "commode",
+              "john",
+              "loo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our toilet keeps running after we flush, so I need to replace the flapper.",
+              "Please don't put paper towels in the toilet."
+            ],
+            "historicalEvolution": "From French 'toilette', a small cloth used while dressing. It came to mean the process of dressing and grooming, then the room for it, and by the 19th century a room with a lavatory and finally the fixture itself."
+          },
+          {
+            "term": "flush the toilet",
+            "chinese": "冲马桶",
+            "ipa": "/ˈflʌʃ ðə ˈtɔɪlət/",
+            "originalMeaning": "To push the handle or button that sends water through the toilet bowl to carry waste away.",
+            "synonyms": [
+              "flush"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Remind your little brother to flush the toilet and wash his hands.",
+              "The automatic sensor flushed the toilet before I even stood up."
+            ],
+            "historicalEvolution": "'Flush' meaning to cleanse with a rush of water dates from the 1500s; with flush toilets spreading in the late 1800s, 'flush the toilet' became the fixed everyday phrase."
+          },
+          {
+            "term": "go down the toilet",
+            "chinese": "付诸东流；完蛋",
+            "ipa": "/ˌɡoʊ ˈdaʊn ðə ˈtɔɪlət/",
+            "originalMeaning": "Informal idiom: to be wasted or ruined completely; literally, to be flushed away with the waste.",
+            "synonyms": [
+              "go down the drain",
+              "go to waste",
+              "be ruined"
+            ],
+            "antonyms": [
+              "pay off",
+              "take off"
+            ],
+            "examples": [
+              "All that money we spent on the renovation went down the toilet when the basement flooded.",
+              "His chances of getting promoted went down the toilet after that meeting."
+            ],
+            "historicalEvolution": "A 20th-century informal extension of the literal image of flushing something away; 'go down the drain' is the older, slightly politer version."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɔɪ lət",
-          "fastIpa": "ˈtɔɪlət",
-          "notes": "重音在第一音节；oi 读 /ɔɪ/ 双元音要滑满，第二音节弱读 /lət/。"
+          "slowIpa": "/ˈtɔɪ.lət/",
+          "fastIpa": "/ˈtɔɪlət/",
+          "carefulSpeakerGuide": "Two syllables: TOY-lit. Stress the first. The second vowel is a weak schwa or short 'i', and the final t is light or unreleased.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or a glottal stop: /ˈtɔɪləʔ/.",
+            "Before a vowel the t flaps: 'toilet is' /ˈtɔɪləɾɪz/."
+          ],
+          "intonationAndChunking": "In 'FLUSH the TOIlet' stresses fall on FLUSH and TOI; in 'the TOIlet's CLOGGED' the news is on CLOGGED.",
+          "keyDifference": "Keep the second syllable short and weak ('lit'), not 'toy-LET' with a full 'e'."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『厕所』；在美式英语里 toilet 最常指马桶本身，本卡已补为『厕所；马桶』。马桶堵了说 The toilet is clogged / backed up。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "toilet",
+              "explanation": "Plural 'toilets'. With the fixture use 'in' for things inside ('in the toilet') and 'on' for sitting ('he's on the toilet'). Related compounds: 'toilet paper', 'toilet seat', 'toilet bowl', 'toilet training'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a plumber kneels beside a white porcelain toilet in a small home bathroom, lid of the tank removed as he adjusts the parts inside; medium shot at eye level, warm overhead light and tiled walls. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɔɪlət/"
       }
     },
     {
       "id": "04",
       "word": "restroom",
       "chinese": "洗手间",
-      "ipa": "ˈrɛstˌrum",
+      "ipa": "/ˈrɛsrum/",
       "image": "vocab/using-the-bathroom/04.webp",
       "analysis": {
-        "sense": "A room in a public place — a restaurant, store, office, or airport — with toilets and sinks, provided for customers and visitors.",
-        "definition": "The standard polite American word for a public toilet room; unlike bathroom, a restroom usually has no bath or shower and exists in commercial and public buildings.",
-        "examples": [
-          "Excuse me, where's the restroom?",
-          "The restroom is down the hall, next to the elevators."
-        ],
-        "forms": [
-          "restrooms"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "bathroom",
-          "washroom",
-          "men's room / ladies' room"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "restaurant"
-        ],
-        "history": "rest（休息）加 room（房间）的复合词，19 世纪末在美国出现：最初真是供人稍坐休息的房间，后来成了公共厕所的委婉说法，并被全美公共场所采用。",
-        "mnemonic": "restroom 字面是『休息室』：美国人把上厕所说得像去休息一下，礼貌又含蓄。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Restroom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "礼貌、中性的公共用语；在餐厅、商场问路时的首选词，比 toilet 得体。"
-        },
+        "translation": "洗手间；公共厕所",
         "americanEnglish": {
           "status": "american",
-          "explanation": "restroom 是地道的美式委婉说法，美国公共场所标牌几乎一律写 Restrooms；英国人一般不用这个词指厕所。",
+          "explanation": "Yes — 'restroom' is the standard polite American word for a toilet room in a public place such as a restaurant, store or airport; British English says 'toilets' or 'the gents/ladies'.",
           "evidence": [
-            "美国餐厅服务员会说 The restrooms are in the back",
-            "美国公共建筑标牌标准用词就是 Restroom / Restrooms"
+            "American signs read 'Restrooms' with arrows; British signs read 'Toilets'.",
+            "Servers and store staff say 'The restrooms are in the back'; at home Americans say 'bathroom' instead.",
+            "Seldom heard in British English, where it sounds distinctly American."
           ]
         },
+        "terms": [
+          {
+            "term": "restroom",
+            "chinese": "洗手间；公共厕所",
+            "ipa": "/ˈrɛstˌrum/",
+            "originalMeaning": "A room with toilets and sinks provided for customers or the public in a building such as a restaurant, store, office or airport; the polite American term.",
+            "synonyms": [
+              "bathroom",
+              "public toilet",
+              "men's room",
+              "ladies' room"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Excuse me, do you have a restroom customers can use?",
+              "The restrooms are past the food court on the left."
+            ],
+            "historicalEvolution": "An American euphemism from the late 1800s: originally a lounge in a public building where people could rest, which usually included toilets. The toilet sense took over in the 20th century."
+          },
+          {
+            "term": "use the restroom",
+            "chinese": "上洗手间",
+            "ipa": "/ˈjuz ðə ˈrɛstˌrum/",
+            "originalMeaning": "A polite, neutral way to say you need to go to the toilet, especially in public or at work.",
+            "synonyms": [
+              "use the bathroom",
+              "go to the bathroom"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I use your restroom before we head out?",
+              "Passengers may not use the restroom while the plane is taxiing."
+            ],
+            "historicalEvolution": "A 20th-century American polite formula; 'use the' plus a room name lets speakers avoid naming the bodily function."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈrɛst ˌrum",
-          "fastIpa": "ˈrɛstˌrum",
-          "notes": "重音在第一音节；rest 的 e 读 /ɛ/，别读成『莱斯特』；room 读 /rum/。"
+          "slowIpa": "/ˈrɛst.ˌrum/",
+          "fastIpa": "/ˈrɛsrum/",
+          "carefulSpeakerGuide": "Two syllables: REST-room. Strong stress on REST, lighter on room. 'Room' has the long 'oo' of 'food'.",
+          "fastSpeechFeatures": [
+            "The t between s and r is usually dropped: 'restroom' sounds like 'ress-room' /ˈrɛsrum/.",
+            "The two r sounds are both strong American r with rounded lips."
+          ],
+          "intonationAndChunking": "Compound stress on the first part: REST-room. In 'Where's the RESTroom?' the rise or fall lands on REST.",
+          "keyDifference": "Stress REST, not room, and make the r in 'room' a real American r, not an l or a tap."
         },
-        "usageNotes": "在公共场所找厕所，问 Where's the restroom? 是最稳妥的说法；家里则不用 restroom，要说 bathroom。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "restroom",
+              "explanation": "Plural 'restrooms'; signs often use the plural for a pair of men's and women's rooms. Spelled as one word in American English (occasionally 'rest room'). Use 'the' when it is a known place: 'Where's the restroom?'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a busy American diner, a server points down a short hallway toward two restroom doors with gender pictogram signs, a customer following her gesture; medium shot, warm diner lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛsrum/"
       }
     },
     {
       "id": "05",
       "word": "hand dryer",
       "chinese": "干手机",
-      "ipa": "ˈhænd ˌdraɪɚ",
+      "ipa": "/ˈhæn ˌdraɪɚ/",
       "image": "vocab/using-the-bathroom/05.webp",
       "analysis": {
-        "sense": "An electric machine, usually mounted on a restroom wall, that blows warm air to dry your wet hands after washing them.",
-        "definition": "A wall-mounted electric device in public restrooms that blows hot air so you can dry your hands without paper towels.",
-        "examples": [
-          "The hand dryer was so loud it scared my toddler.",
-          "Hold your hands under the hand dryer for about ten seconds."
-        ],
-        "forms": [
-          "hand dryers"
-        ],
-        "wordFamily": [
-          {
-            "word": "dry",
-            "pos": "verb",
-            "chinese": "弄干；变干"
-          },
-          {
-            "word": "dryer",
-            "pos": "noun",
-            "chinese": "烘干机；吹风机"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "hair dryer"
-        ],
-        "history": "复合词：hand（手）加 dryer（烘干器，来自 dry 使干燥，源自古英语 dryge）；为公共卫生间发明的电动干手设备，20 世纪初在美国推广开来。",
-        "mnemonic": "hand dryer 就是给 hand 用的 dryer：洗完手伸到出风口下，热风一吹就干。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Handdryer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性实物词，说明书、标牌和日常对话都通用。"
-        },
+        "translation": "干手机；烘手器",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；标准写法是两个词 hand dryer（也可连写带连字符 hand-dryer），海报上连成一个词的写法不规范。",
+          "explanation": "Yes — 'hand dryer' is the normal term for the wall-mounted air dryer in American restrooms, and British English uses the same word.",
           "evidence": [
-            "美国公共卫生间里 Dyson Airblade 一类产品统称 hand dryers",
-            "美式拼写以 hand dryer 两词分写为准"
+            "US restroom suppliers and manufacturers market 'hand dryers' and 'high-speed hand dryers'.",
+            "In casual speech Americans may also say 'the air dryer' or just 'the dryer' when the context is clear."
           ]
         },
+        "terms": [
+          {
+            "term": "hand dryer",
+            "chinese": "干手机；烘手器",
+            "ipa": "/ˈhænd ˌdraɪɚ/",
+            "originalMeaning": "An electric machine mounted on a restroom wall that blows warm or fast air to dry wet hands after washing.",
+            "synonyms": [
+              "air dryer",
+              "electric hand dryer"
+            ],
+            "antonyms": [
+              "paper towels"
+            ],
+            "examples": [
+              "The hand dryer was so loud it made my toddler cry.",
+              "There were no paper towels, so I waited in line for the hand dryer."
+            ],
+            "historicalEvolution": "A 20th-century compound; electric hand dryers spread in American public restrooms from the 1940s and 1950s as a replacement for cloth and paper towels."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhænd ˈdraɪ ɚ",
-          "fastIpa": "ˈhænd ˌdraɪɚ",
-          "notes": "hand 的 a 读 /æ/；dryer 是两个音节 /ˈdraɪ.ɚ/，词尾儿化，别读成一个音。"
+          "slowIpa": "/ˈhænd ˌdraɪ.ɚ/",
+          "fastIpa": "/ˈhæn ˌdraɪɚ/",
+          "carefulSpeakerGuide": "HAND-dry-er: three syllables, main stress on HAND. Wide 'a' as in 'cat', then 'dry' with the 'eye' glide, then a weak r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The d of 'hand' merges into the d of 'dryer': /ˈhænˌdraɪɚ/.",
+            "The 'dr' cluster often sounds close to 'jr': /dʒraɪɚ/."
+          ],
+          "intonationAndChunking": "Compound noun stress on the first word: HAND dryer. In 'the HAND dryer's BROken' the second stress lands on BRO.",
+          "keyDifference": "Stress HAND, not dryer, and keep the American /æ/ in 'hand' open and wide."
         },
-        "usageNotes": "⚠️ 海报上印作 handdryer（连写），标准美式写法是两个词 hand dryer，本卡已订正。注意别和 hair dryer（吹风机）混：一个烘手，一个吹头发。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "hand dryer",
+              "explanation": "Written as two words; plural 'hand dryers'. 'Hand' acts as a noun modifier and stays singular. 'Dryer' is the usual US spelling; 'drier' is mostly the comparative of 'dry'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman holds her wet hands under a stainless-steel hand dryer mounted on a tiled restroom wall, water droplets blowing off her fingers; close-medium shot from the side, cool bright overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhæn ˌdraɪɚ/"
       }
     },
     {
       "id": "06",
       "word": "bathroom",
       "chinese": "浴室；卫生间",
-      "ipa": "ˈbæθˌrum",
+      "ipa": "/ˈbæθrum/",
       "image": "vocab/using-the-bathroom/06.webp",
       "analysis": {
-        "sense": "The room in a home with a toilet, sink, and usually a bathtub or shower; in American English, the everyday word for the room you go to when you need the toilet.",
-        "definition": "A room containing a toilet and sink, typically also a shower or tub. In the US it is the normal, polite everyday word for the toilet room, even when there is no bath in it.",
-        "examples": [
-          "I need to use the bathroom before we leave.",
-          "Their new apartment has two bathrooms and a half bath."
-        ],
-        "forms": [
-          "bathrooms"
-        ],
-        "wordFamily": [
-          {
-            "word": "bath",
-            "pos": "noun",
-            "chinese": "洗澡；浴缸"
-          },
-          {
-            "word": "bathe",
-            "pos": "verb",
-            "chinese": "洗澡；沐浴"
-          }
-        ],
-        "synonyms": [
-          "restroom",
-          "washroom"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "bedroom"
-        ],
-        "history": "bath（洗澡，源自古英语 bæth）加 room 的复合词；19 世纪室内水管普及后在美国固定下来，并很快兼指『带马桶的房间』，哪怕里面根本没有浴缸。",
-        "mnemonic": "bathroom 字面是『洗澡间』，但在美国它早就兼管上厕所——没浴缸的半卫也叫 bathroom。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Bathroom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "家庭场景的日常口语词；在家里或朋友家说 bathroom 最自然，公共场所则多用 restroom。"
-        },
+        "translation": "卫生间；浴室",
         "americanEnglish": {
           "status": "american",
-          "explanation": "bathroom 指『厕所所在房间』是典型美式用法：美国人问 Where's the bathroom? 就是找厕所；英国人听到 bathroom 会先想到真有浴缸的浴室。",
+          "explanation": "Yes — 'bathroom' is the everyday American word for any room with a toilet, at home or in public, even when it has no bath; British English says 'toilet' or 'loo' for that use.",
           "evidence": [
-            "美国房产广告里的 2 bed, 2 bath 说的就是卫生间数量",
-            "小孩子在学校举手说 I need to go to the bathroom"
+            "Americans ask 'Where's the bathroom?' in restaurants and homes alike; 'go to the bathroom' is the standard polite way to mean using the toilet.",
+            "Real-estate listings count 'bathrooms' (with 'half bath' for a toilet and sink only).",
+            "In British English 'bathroom' usually means a room with a bath, so a British speaker would ask for 'the toilet'."
           ]
         },
+        "terms": [
+          {
+            "term": "bathroom",
+            "chinese": "卫生间；浴室",
+            "ipa": "/ˈbæθˌrum/",
+            "originalMeaning": "A room containing a toilet and sink and often a bathtub or shower; in American English, also the everyday name for any toilet room.",
+            "synonyms": [
+              "restroom",
+              "washroom",
+              "half bath"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our apartment has two bedrooms and one bathroom.",
+              "Can you watch my bag? I need to run to the bathroom."
+            ],
+            "historicalEvolution": "Compound of 'bath' and 'room', recorded from the late 1700s for a room for bathing. As indoor toilets were placed in the same room, American English extended it to mean any toilet room by the early 20th century."
+          },
+          {
+            "term": "go to the bathroom",
+            "chinese": "上厕所",
+            "ipa": "/ˌɡoʊ tə ðə ˈbæθˌrum/",
+            "originalMeaning": "A polite American euphemism for using the toilet to urinate or defecate; also used for animals and small children.",
+            "synonyms": [
+              "use the bathroom",
+              "use the restroom",
+              "relieve yourself"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Make sure you go to the bathroom before we get in the car.",
+              "The puppy still goes to the bathroom on the kitchen floor sometimes."
+            ],
+            "historicalEvolution": "An American euphemism of the 20th century; it shifted from naming a place to naming the act itself, so even a dog can 'go to the bathroom' outdoors."
+          },
+          {
+            "term": "bathroom break",
+            "chinese": "上厕所的休息时间",
+            "ipa": "/ˈbæθrum ˌbreɪk/",
+            "originalMeaning": "A short pause in a meeting, class, trip or work shift so people can use the toilet.",
+            "synonyms": [
+              "restroom break",
+              "pit stop"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let's take a five-minute bathroom break and then finish the agenda.",
+              "We stopped at a gas station for a bathroom break halfway to Denver."
+            ],
+            "historicalEvolution": "A late-20th-century American compound; it is common in workplaces, schools and road-trip talk."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbæθ ˌrum",
-          "fastIpa": "ˈbæθˌrum",
-          "notes": "重音在第一音节；ba 读 /bæ/ 嘴巴张大，th 是清齿擦音 /θ/，舌尖轻触上齿。"
+          "slowIpa": "/ˈbæθ.ˌrum/",
+          "fastIpa": "/ˈbæθrum/",
+          "carefulSpeakerGuide": "BATH-room: stress BATH. Open American 'a' as in 'cat', then a real 'th' with the tongue between the teeth, not 's' or 'f'. 'Room' rhymes with 'broom'.",
+          "fastSpeechFeatures": [
+            "'Room' often shortens toward /rʊm/: /ˈbæθrʊm/.",
+            "In 'to the bathroom', 'to' reduces to /tə/ and 'the' to /ðə/: /təðəˈbæθrum/."
+          ],
+          "intonationAndChunking": "Compound stress on BATH. In 'I need to go to the BATHroom' the whole phrase leads up to BATH: I NEED to go to the BATHroom↘.",
+          "keyDifference": "Say a true /θ/ in 'bath' and the American /æ/; 'bass-room' or 'baff-room' are the typical errors."
         },
-        "usageNotes": "⚠️ 海报 gloss 只写『浴室』；美式里 bathroom 首先是家里上厕所的房间，本卡已补『卫生间』。go to the bathroom 是『去上厕所』的固定委婉说法。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "bathroom",
+              "explanation": "Plural 'bathrooms'. Use 'the' for the one in a known place ('the bathroom'), 'a' when counting rooms ('a house with a bathroom upstairs'). 'Go to the bathroom' can mean the act itself, not just walking to the room."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a bright American home bathroom with a white sink vanity, mirror, toilet and a shower with a glass door, folded towels on a rack; wide shot from the doorway, soft daylight from a frosted window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbæθrum/"
       }
     },
     {
       "id": "07",
       "word": "hand soap",
       "chinese": "洗手液",
-      "ipa": "ˈhænd ˈsoʊp",
+      "ipa": "/ˈhæn ˌsoʊp/",
       "image": "vocab/using-the-bathroom/07.webp",
       "analysis": {
-        "sense": "Soap made for washing your hands, usually liquid soap in a pump bottle next to a sink, though it can also be a bar.",
-        "definition": "Soap — most often liquid soap from a dispenser or pump bottle by the sink — used specifically for washing hands, as opposed to dish soap or body wash.",
-        "examples": [
-          "We're out of hand soap in the downstairs bathroom.",
-          "Pump some hand soap and scrub for twenty seconds."
-        ],
-        "forms": [],
-        "wordFamily": [
-          {
-            "word": "soap",
-            "pos": "noun",
-            "chinese": "肥皂；皂液"
-          },
-          {
-            "word": "soapy",
-            "pos": "adjective",
-            "chinese": "满是肥皂泡的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "hand soup（读音玩笑，勿混）"
-        ],
-        "history": "复合词：hand（手）加 soap（肥皂，源自古英语 sape，本指涂在头发上的膏剂）；液态洗手液随公共卫生间的水槽在 20 世纪成为家庭和商场标配。",
-        "mnemonic": "hand soap 就是专门给 hand 用的 soap：按一下泵头，搓出泡泡洗手。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Handsoap' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性日常词，购物清单和日常对话都常用。"
-        },
+        "translation": "洗手液；洗手皂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；标准写法是两个词 hand soap，海报连写成一个词不规范。洗手液在美国超市货架上就标 hand soap。",
+          "explanation": "Yes — 'hand soap' is the normal American product term for soap meant for washing hands, most often liquid soap in a pump bottle.",
           "evidence": [
-            "美国超市里 liquid hand soap 是固定品类名",
-            "餐厅后厨标牌 Wash hands with soap and water"
+            "US store aisles and brands label pump bottles 'hand soap' or 'liquid hand soap', separate from 'dish soap' and 'body wash'.",
+            "In conversation Americans often just say 'soap': 'We're out of soap in the bathroom'."
           ]
         },
+        "terms": [
+          {
+            "term": "hand soap",
+            "chinese": "洗手液；洗手皂",
+            "ipa": "/ˈhænd ˌsoʊp/",
+            "originalMeaning": "Soap made for washing hands, usually a liquid in a pump bottle or dispenser by the sink, though it can also be a bar.",
+            "synonyms": [
+              "liquid soap",
+              "hand wash"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you grab a refill of hand soap when you're at Target?",
+              "The restroom's hand soap dispenser was empty again."
+            ],
+            "historicalEvolution": "A descriptive compound used since the 1800s for toilet soap; it became the main US retail name once liquid pump soaps took over in the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈhænd ˈsoʊp",
-          "fastIpa": "ˈhænd ˈsoʊp",
-          "notes": "soap 读 /soʊp/，是双元音 /oʊ/ 不是长音 /uː/——海报把它标成 soop 就读成 soup（汤）了，本卡已订正。"
+          "slowIpa": "/ˈhænd ˌsoʊp/",
+          "fastIpa": "/ˈhæn ˌsoʊp/",
+          "carefulSpeakerGuide": "HAND-soap: stress HAND. 'Soap' has the 'oh' glide /oʊ/ and ends in a clear closed-lip p.",
+          "fastSpeechFeatures": [
+            "The d of 'hand' drops before s: /ˈhænsoʊp/.",
+            "The final p is often unreleased: lips close without a puff."
+          ],
+          "intonationAndChunking": "Compound stress on HAND: HAND soap. In 'We're OUT of hand soap' the focus is on OUT.",
+          "keyDifference": "Use the gliding /oʊ/ in 'soap', not a flat 'so', and close the lips for the final p."
         },
-        "usageNotes": "⚠️ 海报上印作 handsoap（连写）且标音 soop 有误，标准写法 hand soap、读音 /soʊp/。区分：hand soap 洗手液、dish soap 洗洁精、body wash 沐浴露。"
+        "grammar": {
+          "structure": "Uncountable noun (compound)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "hand soap",
+              "explanation": "Usually uncountable: 'some hand soap', 'a bottle of hand soap'. Count it with containers or 'a bar of'. As a product type it can be plural: 'scented hand soaps'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hand pressing the pump of a plain glass bottle of hand soap beside a bathroom sink, foam landing in the other palm; close-up, soft natural window light on a white counter. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhæn ˌsoʊp/"
       }
     },
     {
       "id": "08",
       "word": "lavatory",
       "chinese": "厕所",
-      "ipa": "ˈlævəˌtɔri",
+      "ipa": "/ˈlævəˌtɔri/",
       "image": "vocab/using-the-bathroom/08.webp",
       "analysis": {
-        "sense": "A room or compartment with a toilet and washbasin; a formal word for a bathroom, used especially on airplanes and in hotels and older buildings.",
-        "definition": "A formal term for a room with a toilet and sink. You will see it most on airplanes ('the lavatory is occupied'), in hotels, and in plumbing and building contexts.",
-        "examples": [
-          "The forward lavatory is out of order, please use the one in the back.",
-          "Passengers may not smoke in the lavatory."
-        ],
-        "forms": [
-          "lavatories"
-        ],
-        "wordFamily": [
-          {
-            "word": "lavage",
-            "pos": "noun",
-            "chinese": "（医学）灌洗"
-          }
-        ],
-        "synonyms": [
-          "restroom",
-          "bathroom",
-          "washroom"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "laboratory"
-        ],
-        "history": "源自拉丁语 lavatorium（洗濯的场所），来自 lavare（洗），与 laundry、lava 同根；本义是修道院里洗手洗脸的地方，后成为厕所的正式委婉称呼。",
-        "mnemonic": "lavatory 的根 lav- 是『洗』（和 laundry 同根）：字面就是『洗漱的地方』，说起来格外正式。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Lavatory' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "正式",
-          "explanation": "正式用语；日常生活中美国人很少这么说，多见于飞机广播、酒店和正式标牌，口语说它会显得过分文绉绉。"
-        },
+        "translation": "厕所；盥洗室",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用词，美国航空和酒店业把它当正式标准词使用。",
+          "explanation": "Yes, but only in formal or technical settings — Americans meet 'lavatory' mainly on airplanes and in plumbing and building language; in conversation they say 'bathroom' or 'restroom'.",
           "evidence": [
-            "美国航班上乘务员说 the lavatory 指飞机厕所",
-            "建筑与管道行业里 lavatory 还可指洗脸盆"
+            "US flight attendants and cabin signs say 'the lavatory' or 'lav'; passengers still say 'bathroom'.",
+            "In the US plumbing trade a 'lavatory' or 'lav' is the bathroom sink itself.",
+            "Saying 'I need the lavatory' in an American home sounds stiff or British."
           ]
         },
+        "terms": [
+          {
+            "term": "lavatory",
+            "chinese": "厕所；盥洗室",
+            "ipa": "/ˈlævəˌtɔri/",
+            "originalMeaning": "A formal word for a room or compartment with a toilet and washbasin, used especially on airplanes and trains and in official or technical language.",
+            "synonyms": [
+              "restroom",
+              "bathroom",
+              "lav"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Please remain seated while the fasten-seatbelt sign is on; the lavatories are closed.",
+              "The forward lavatory is reserved for first-class passengers."
+            ],
+            "historicalEvolution": "From Late Latin 'lavatorium', a place for washing, from 'lavare' (to wash). In Middle English it meant a washbasin; by the 1600s a room for washing, and by the 1800s a toilet room."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈlæ və ˌtɔ ri",
-          "fastIpa": "ˈlævəˌtɔri",
-          "notes": "重音在第一音节，第三音节有次重音；中间 va 弱读 /və/，别把每个音节都读满。"
+          "slowIpa": "/ˈlæv.ə.ˌtɔr.i/",
+          "fastIpa": "/ˈlævəˌtɔri/",
+          "carefulSpeakerGuide": "Four syllables: LAV-uh-tor-ee. Main stress on LAV, secondary on TOR. American English keeps the full 'tor' syllable; British English shrinks it to 'LAV-uh-tree'.",
+          "fastSpeechFeatures": [
+            "The second syllable is a quick schwa: 'lav-uh'.",
+            "The 'tor' keeps a full /ɔr/ in American speech: /ˌtɔri/."
+          ],
+          "intonationAndChunking": "Alone: LAVatory↘. In 'the LAVatory is OCcupied' the second stress lands on OC.",
+          "keyDifference": "Use a clear /v/ with teeth on the lower lip (not 'w'), and keep the American secondary stress on 'tor'."
         },
-        "usageNotes": "在飞机上找厕所认准 lavatory 这个词就行；日常对话里说 bathroom 更自然。注意它和 laboratory（实验室）只差一个字母，别读混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "lavatory",
+              "explanation": "Plural 'lavatories' (y changes to ies). Often shortened to 'lav' in airline and trade talk. Related: 'lavatory sink', 'lavatory faucet' in American plumbing catalogs."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a narrow airplane lavatory with a small stainless-steel sink, compact toilet and folding door, a passenger in the aisle waiting outside; medium shot from the cabin aisle, cool cabin lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlævəˌtɔri/"
       }
     },
     {
       "id": "09",
       "word": "sink",
       "chinese": "洗手池",
-      "ipa": "sɪŋk",
+      "ipa": "/sɪŋk/",
       "image": "vocab/using-the-bathroom/09.webp",
       "analysis": {
-        "sense": "A fixed basin with faucets and a drain, set into a counter or mounted on a wall, used for washing hands, face, dishes, and brushing teeth.",
-        "definition": "The basin you wash at — in a bathroom it sits under the mirror with the faucet, and in a kitchen it is where dishes are washed. As a verb, sink means to go down below the surface.",
-        "examples": [
-          "Rinse your cup and leave it in the sink.",
-          "He leaned over the sink and splashed cold water on his face."
-        ],
-        "forms": [
-          "sinks",
-          "sank",
-          "sinking"
-        ],
-        "wordFamily": [
-          {
-            "word": "sink",
-            "pos": "verb",
-            "chinese": "下沉；沉没"
-          }
-        ],
-        "synonyms": [
-          "basin",
-          "washbasin"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "sync"
-        ],
-        "history": "源自古英语 sincan（下沉、沉入）；水池得名于它『凹下去、能盛水再排走』的形状——动词『下沉』和名词『水池』是同一个词的两面。",
-        "mnemonic": "sink 本义是『沉下去』：水池就是台面上那个沉下去、接住水的盆。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Sink' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性日常词，口语书面都通用。"
-        },
+        "translation": "洗手池；水槽",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人口语里卫生间和厨房的水池都叫 sink，洗脸盆式的 washbasin 反而少见。",
+          "status": "american",
+          "explanation": "Yes — Americans call the bathroom basin a 'sink', the same word as in the kitchen; British English often says 'basin' or 'washbasin' for the bathroom one.",
           "evidence": [
-            "美国人常说 bathroom sink / kitchen sink",
-            "成语 everything but the kitchen sink（应有尽有）是美式口头禅"
+            "US speech and home stores: 'bathroom sink', 'vanity sink', 'pedestal sink'.",
+            "British speakers more often say 'basin' or 'washbasin' in the bathroom and keep 'sink' for the kitchen."
           ]
         },
+        "terms": [
+          {
+            "term": "sink",
+            "chinese": "洗手池；水槽",
+            "ipa": "/sɪŋk/",
+            "originalMeaning": "A fixed basin with a faucet and drain, set into a counter or mounted on a wall, used for washing hands, faces or dishes.",
+            "synonyms": [
+              "basin",
+              "washbasin",
+              "vanity"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a pile of dirty dishes in the sink again.",
+              "Rinse your toothbrush and leave it by the sink."
+            ],
+            "historicalEvolution": "From the verb 'sink' (Old English 'sincan', to go down). As a noun it first meant a pit or drain for waste water in the 1400s, then the basin that empties into it."
+          },
+          {
+            "term": "everything but the kitchen sink",
+            "chinese": "几乎所有东西；一应俱全",
+            "ipa": "/ˈɛvriθɪŋ bət ðə ˈkɪtʃən ˈsɪŋk/",
+            "originalMeaning": "Informal idiom: almost every possible thing, often too much; literally, all items except the one fixed to the wall.",
+            "synonyms": [
+              "the works",
+              "everything under the sun"
+            ],
+            "antonyms": [
+              "the bare minimum"
+            ],
+            "examples": [
+              "She packed everything but the kitchen sink for a two-day camping trip.",
+              "The burrito comes with everything but the kitchen sink."
+            ],
+            "historicalEvolution": "Recorded from the early 20th century, popularized in World War II slang for bombing with everything available; the sink stands for the one thing too fixed to take."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɪŋk",
-          "fastIpa": "sɪŋk",
-          "notes": "单音节；i 读短音 /ɪ/，nk 读 /ŋk/，舌根抬起收尾，别读成『辛克』两个音。"
+          "slowIpa": "/ˈsɪŋk/",
+          "fastIpa": "/sɪŋk/",
+          "carefulSpeakerGuide": "One syllable: SINK. Short 'i' as in 'sit'; the n is pronounced at the back of the mouth as /ŋ/ before k, and the final k is clear.",
+          "fastSpeechFeatures": [
+            "The final k is often unreleased before another consonant: 'sink drain' /sɪŋk̚ dreɪn/.",
+            "Before a vowel the k links: 'sink is' /ˈsɪŋkɪz/."
+          ],
+          "intonationAndChunking": "In 'the BATHroom sink' the compound stress falls on BATH; in 'in the SINK' the noun takes the stress.",
+          "keyDifference": "Keep /ɪ/ short so it does not sound like 'seenk', and do not drop the final k."
         },
-        "usageNotes": "海报标音用了无点 ı 的变形字符，本卡按标准 sɪŋk 收录。sink in 还是个常用短语动词，意为『被理解、领会』，如 Let that sink in。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "sink",
+              "explanation": "Plural 'sinks'. Things are 'in the sink' (dishes) or 'at the sink' (a person washing). As an irregular verb, 'sink, sank, sunk' means to go down below a surface: 'The boat sank'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a child on a step stool brushing teeth at a white bathroom sink below a mirror, faucet running; medium shot from the side, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/sɪŋk/"
       }
     },
     {
       "id": "10",
       "word": "washroom",
       "chinese": "洗手间",
-      "ipa": "ˈwɑʃˌrum",
+      "ipa": "/ˈwɑʃrʊm/",
       "image": "vocab/using-the-bathroom/10.webp",
       "analysis": {
-        "sense": "A room with toilets and sinks for washing up; used for public restrooms in some regions and older buildings, though restroom and bathroom are more common in most of the US.",
-        "definition": "A room equipped with toilets and washbasins. In American English it is understood everywhere but heard less often than restroom; it is the everyday word in Canada and appears in the US in some regions, schools, and older signage.",
-        "examples": [
-          "The washroom is just past the front desk.",
-          "Kids, wash your hands when you come out of the washroom."
-        ],
-        "forms": [
-          "washrooms"
-        ],
-        "wordFamily": [
-          {
-            "word": "wash",
-            "pos": "verb",
-            "chinese": "洗；清洗"
-          },
-          {
-            "word": "washable",
-            "pos": "adjective",
-            "chinese": "可洗的"
-          }
-        ],
-        "synonyms": [
-          "restroom",
-          "bathroom",
-          "lavatory"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "mushroom"
-        ],
-        "history": "wash（洗）加 room 的复合词，19 世纪随室内盥洗设施普及而出现；字面就是『洗漱的房间』，后来在加拿大成为厕所的标准说法，在美国则逐渐让位于 restroom。",
-        "mnemonic": "washroom 字面最直白：进去 wash（洗手）的地方，就是洗手间。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Washroom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性词，美国人都能听懂，但日常口头使用频率明显低于 restroom / bathroom，略带老派或地域色彩。"
-        },
+        "translation": "洗手间；卫生间",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英加通用，但在美国属于次常用：加拿大以 washroom 为标准说法，美国则以 restroom 为主，本词在美国部分地区、学校和老建筑标牌上仍常见。",
+          "status": "not_american",
+          "explanation": "No — 'washroom' is the everyday word in Canada; most Americans say 'restroom' in public and 'bathroom' at home, though they understand 'washroom' and see it on some older or institutional signs.",
           "evidence": [
-            "芝加哥等美国中西部地区不少老建筑标牌写 Washroom",
-            "美国人听到 washroom 不会误解，只是自己较少这样说"
+            "Canadian signs and speech use 'washroom' as the default; American signs overwhelmingly read 'Restrooms'.",
+            "In the US it lingers mainly in some schools, factories and older buildings, and sounds a little old-fashioned.",
+            "An American asking for directions would say 'Where's the restroom?' or 'Where's the bathroom?'"
           ]
         },
+        "terms": [
+          {
+            "term": "washroom",
+            "chinese": "洗手间；卫生间",
+            "ipa": "/ˈwɑʃˌrum/",
+            "originalMeaning": "A room with toilets and sinks for washing, especially in a public or work building; standard in Canada, less common in the US.",
+            "synonyms": [
+              "restroom",
+              "bathroom",
+              "lavatory"
+            ],
+            "antonyms": [],
+            "examples": [
+              "When we drove up to Toronto, every gas station had a sign for the washroom.",
+              "The old factory still has a long washroom with a row of metal sinks."
+            ],
+            "historicalEvolution": "Compound of 'wash' and 'room', recorded in American English from the early 1800s for a room for washing up. It became the polite toilet word in Canada, while the US moved to 'restroom' and 'bathroom'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɑʃ ˌrum",
-          "fastIpa": "ˈwɑʃˌrum",
-          "notes": "重音在第一音节；wa 读 /wɑ/，sh 读 /ʃ/ 一带而过；room 读 /rum/。"
+          "slowIpa": "/ˈwɑʃ.ˌrum/",
+          "fastIpa": "/ˈwɑʃrʊm/",
+          "carefulSpeakerGuide": "WASH-room: stress WASH. Start with rounded lips for w, an open 'ah' vowel, and a 'sh' sound; then 'room' with an American r.",
+          "fastSpeechFeatures": [
+            "'Room' often shortens to /rʊm/.",
+            "Some Americans say /wɔʃ/ with a rounder vowel; both are standard."
+          ],
+          "intonationAndChunking": "Compound stress on the first part: WASHroom. In 'Where's the WASHroom?' the pitch moves on WASH.",
+          "keyDifference": "Start with a rounded w, not a v, and stress WASH, not room."
         },
-        "usageNotes": "在美国首选 restroom 问路；看到 Washroom 标牌知道是同一回事即可。这个词的常用程度请以 restroom 为准，勿当成美国人的首选说法。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "washroom",
+              "explanation": "Plural 'washrooms'. Written as one word. Used with 'the' like 'restroom': 'go to the washroom'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a long institutional washroom in an old brick school building with a row of white porcelain sinks under mirrors, a student washing her hands; wide shot, cool daylight from high windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɑʃrʊm/"
       }
     },
     {
       "id": "11",
       "word": "urinal",
       "chinese": "小便池",
-      "ipa": "ˈjʊrənəl",
+      "ipa": "/ˈjʊrənɫ̩/",
       "image": "vocab/using-the-bathroom/11.webp",
       "analysis": {
-        "sense": "A wall-mounted plumbing fixture in men's public restrooms, designed for urinating while standing, flushed with water after use.",
-        "definition": "A fixed, usually porcelain bowl or trough attached to the wall of a men's room at standing height, used only for urination and flushed automatically or by hand.",
-        "examples": [
-          "The urinals were out of order, so there was a line for the stalls.",
-          "He stepped up to the urinal and unzipped."
-        ],
-        "forms": [
-          "urinals"
-        ],
-        "wordFamily": [
-          {
-            "word": "urine",
-            "pos": "noun",
-            "chinese": "尿液"
-          },
-          {
-            "word": "urinate",
-            "pos": "verb",
-            "chinese": "排尿"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "urine（词形相近）"
-        ],
-        "history": "源自拉丁语 urina（尿），经古法语进入英语；urinal 最早指验尿的玻璃瓶，19 世纪城市公共卫生间普及后转指墙上的小便池。",
-        "mnemonic": "urinal 和 urine（尿）同根：名字直来直去，就是站着小便用的池子。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Urinal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性实物词，直白但不粗俗；标牌、维修和日常叙述都可用。"
-        },
+        "translation": "小便池",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音把中间音节压成了不存在的 ml 组合，美式标准读法为 ˈjʊrənəl。",
+          "explanation": "Yes — 'urinal' is the only standard word for this men's-room fixture in American English, and British English uses it too.",
           "evidence": [
-            "美国男洗手间里 urinal 是固定设施名称",
-            "维修工说 The urinal won't flush 是日常工作用语"
+            "US plumbing catalogs and building codes list 'urinals' alongside toilets and lavatories.",
+            "In conversation it is neutral, neither slangy nor clinical."
           ]
         },
+        "terms": [
+          {
+            "term": "urinal",
+            "chinese": "小便池",
+            "ipa": "/ˈjʊrənəl/",
+            "originalMeaning": "A plumbing fixture, usually mounted on the wall in a men's restroom, for urinating while standing and flushed with water after use.",
+            "synonyms": [
+              "wall urinal",
+              "trough urinal"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The stadium restroom had a long line for the stalls but none for the urinals.",
+              "The new office building installed waterless urinals to save water."
+            ],
+            "historicalEvolution": "From Latin 'urinal', a vessel for urine, from 'urina' (urine). In Middle English it meant a glass flask doctors used to examine urine; the plumbing-fixture sense dates from the 1800s."
+          },
+          {
+            "term": "urinal cake",
+            "chinese": "小便池除臭块",
+            "ipa": "/ˈjʊrənəl ˌkeɪk/",
+            "originalMeaning": "A small disinfectant and deodorizing block placed in a urinal to reduce odor; an American everyday term.",
+            "synonyms": [
+              "urinal block",
+              "urinal deodorizer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The janitor replaced the urinal cakes every Monday morning.",
+              "The bar's restroom smelled strongly of cherry urinal cakes."
+            ],
+            "historicalEvolution": "A 20th-century American compound; 'cake' here means a small compressed block, as in 'a cake of soap'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈjʊ rə nəl",
-          "fastIpa": "ˈjʊrənəl",
-          "notes": "重音在第一音节；开头读 /jʊr/ 带轻微 r 音，后两音节都弱读成 /ə/。"
+          "slowIpa": "/ˈjʊr.ə.nəl/",
+          "fastIpa": "/ˈjʊrənɫ̩/",
+          "carefulSpeakerGuide": "Three syllables: YUR-uh-nul. Stress the first. It starts with a 'y' glide like 'you', and the last syllable is a weak syllabic l.",
+          "fastSpeechFeatures": [
+            "The final syllable becomes a syllabic dark l: /ˈjʊrənɫ̩/.",
+            "Some speakers say /ˈjɝənəl/ with a merged 'yur' sound."
+          ],
+          "intonationAndChunking": "Alone: Urinal↘ with stress on the first syllable. In 'urinal CAKE' the compound keeps main stress on U.",
+          "keyDifference": "Begin with /j/ ('you'), not a plain 'oo', and keep the stress on the first syllable, not 'u-RI-nal'."
         },
-        "usageNotes": "⚠️ 海报标音 [/'joərml/] 已失真（多出 m、丢了中间音节），本卡按标准美式 ˈjʊrənəl 重标。urinal 只出现在男洗手间，女士用 stall。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "urinal",
+              "explanation": "Plural 'urinals'. Related forms: 'urine' (noun), 'urinate' (verb), 'urinary' (adjective, as in 'urinary tract')."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a clean modern men's restroom with a row of white wall-mounted urinals separated by gray privacy dividers and a tiled floor, no people; wide angled shot, bright even lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjʊrənɫ̩/"
       }
     },
     {
       "id": "12",
       "word": "poop",
       "chinese": "大便（口语）",
-      "ipa": "pup",
+      "ipa": "/pup/",
       "image": "vocab/using-the-bathroom/12.webp",
       "analysis": {
-        "sense": "Solid waste that comes out of the body when you go to the bathroom; a childish, informal word, also used as a verb meaning to defecate.",
-        "definition": "Feces, in informal and child-friendly American speech. Parents, kids, and dog owners use it constantly ('The dog pooped on the rug'), while adults switch to more polite or clinical words in formal settings.",
-        "examples": [
-          "The baby has a dirty diaper — she pooped again.",
-          "Don't forget to pick up after your dog when it poops."
-        ],
-        "forms": [
-          "poops",
-          "pooped",
-          "pooping"
-        ],
-        "wordFamily": [
-          {
-            "word": "pooped",
-            "pos": "adjective",
-            "chinese": "累坏了的（口语）"
-          },
-          {
-            "word": "poop",
-            "pos": "verb",
-            "chinese": "排便"
-          }
-        ],
-        "synonyms": [
-          "feces（正式/医学）",
-          "stool（医学）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pop"
-        ],
-        "history": "拟声来源的儿童语汇，20 世纪初在美国口语里流行开来（模仿排便时的噗声）；本是船尾甲板 poop deck 的同形词只是巧合，两者来源不同。",
-        "mnemonic": "poop 是学小朋友说话：噗的一声就出来了——记住这个声音就记住这个词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Poop' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语、儿童化用词；跟孩子、宠物说话时很自然，正式场合和跟医生描述时要换成 stool 或 bowel movement。"
-        },
+        "translation": "大便；拉屎",
         "americanEnglish": {
           "status": "american",
-          "explanation": "poop 作为『大便』的口语词源于美国口语，如今在英语世界广泛使用，但在美国日常对话（尤其育儿和宠物语境）里出现频率最高。",
+          "explanation": "Yes — 'poop' is the standard informal American word for feces and for defecating, used by parents, children and dog owners; British English prefers 'poo'.",
           "evidence": [
-            "美国家长常问 Did the baby poop today?",
-            "宠物主人说法 scoop the poop（铲屎）是美式日常表达"
+            "American dog-park signs and products say 'pick up your dog's poop' and 'poop bags'; British versions say 'dog poo'.",
+            "Parents and pediatricians use it naturally with kids: 'Did he poop today?'",
+            "It is informal and childish, but not vulgar; 'stool' or 'bowel movement' replace it in medical talk."
           ]
         },
+        "terms": [
+          {
+            "term": "poop",
+            "chinese": "大便；拉屎",
+            "ipa": "/pup/",
+            "originalMeaning": "Informal, child-friendly word for feces, and as a verb, to defecate; used freely with family, children and pets, avoided in formal speech.",
+            "synonyms": [
+              "poo",
+              "number two",
+              "bowel movement"
+            ],
+            "antonyms": [
+              "pee"
+            ],
+            "examples": [
+              "Don't forget to bring bags so you can pick up the dog's poop.",
+              "The baby pooped right after I changed her diaper."
+            ],
+            "historicalEvolution": "Of imitative origin: in Middle English 'poop' meant to toot or make a short blowing sound. It later came to mean breaking wind, and the sense 'feces' was common in American nursery talk by the mid-20th century."
+          },
+          {
+            "term": "pooped",
+            "chinese": "累坏了；筋疲力尽",
+            "ipa": "/pupt/",
+            "originalMeaning": "Informal American adjective meaning extremely tired; unrelated in feeling to the bathroom sense and safe to say to anyone.",
+            "synonyms": [
+              "exhausted",
+              "worn out",
+              "beat",
+              "wiped out"
+            ],
+            "antonyms": [
+              "energized",
+              "refreshed"
+            ],
+            "examples": [
+              "After hiking all day, the kids were completely pooped.",
+              "I'm too pooped to go out tonight; let's just order pizza."
+            ],
+            "historicalEvolution": "American slang from the 1930s, probably from an older sense of 'poop' meaning to run out of breath; often heard as 'pooped out'."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pup",
-          "fastIpa": "pup",
-          "notes": "单音节；oo 读长音 /u/，双唇 p 开头 p 结尾，干脆利落。"
+          "slowIpa": "/ˈpup/",
+          "fastIpa": "/pup/",
+          "carefulSpeakerGuide": "One syllable: POOP, with the long 'oo' of 'food'. Both p's are real; the first has a puff of air, the last closes the lips.",
+          "fastSpeechFeatures": [
+            "The final p is often unreleased: lips close quietly.",
+            "Past tense 'pooped' ends in /pt/: /pupt/."
+          ],
+          "intonationAndChunking": "In 'pick up the dog's POOP' the final noun carries the stress; in 'I'm so POOPED' the adjective does.",
+          "keyDifference": "Make the vowel long /u/ and finish the final p; do not add a vowel after it ('poo-puh')."
         },
-        "usageNotes": "大人之间说 poop 显得幼稚可爱，朋友间开玩笑可以；正式描述请用 stool / bowel movement。形容词 pooped 则是『累瘫了』，别混。"
+        "grammar": {
+          "structure": "Uncountable noun; regular verb",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "poop",
+              "explanation": "As a noun it is usually uncountable: 'some poop', 'dog poop', 'a pile of poop'. As a regular verb: poop, poops, pooped, pooping; intransitive ('The dog pooped on the lawn'), with 'poop on/in' for the place."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a dog owner bends down on a suburban sidewalk holding a small green plastic bag over the grass to pick up after a golden retriever on a leash; medium shot, warm afternoon sunlight, trees in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pup/"
       }
     },
     {
       "id": "13",
       "word": "toilet bowl",
       "chinese": "马桶缸体；抽水马桶",
-      "ipa": "ˈtɔɪlət boʊl",
+      "ipa": "/ˈtɔɪləʔ ˌboʊɫ/",
       "image": "vocab/using-the-bathroom/13.webp",
       "analysis": {
-        "sense": "The bowl-shaped part of a toilet that holds water and receives waste, below the seat and connected to the tank and drain.",
-        "definition": "Specifically the porcelain bowl of the toilet — the part with water in it under the seat — rather than the whole fixture; cleaning products and repairs often refer to the bowl alone.",
-        "examples": [
-          "Scrub the toilet bowl with a brush and cleaner.",
-          "The toilet bowl had a stubborn blue ring stain."
-        ],
-        "forms": [
-          "toilet bowls"
-        ],
-        "wordFamily": [
-          {
-            "word": "bowl",
-            "pos": "noun",
-            "chinese": "碗；盆状物"
-          },
-          {
-            "word": "toilet tank",
-            "pos": "noun",
-            "chinese": "马桶水箱"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "toilet tank"
-        ],
-        "history": "复合词：toilet（马桶）加 bowl（碗、盆）；马桶下半部本就是个碗形陶瓷缸，英语便直呼其形——bowl 指缸体，tank 指背后水箱，一套马桶就此拆成两个词。",
-        "mnemonic": "把马桶想成一只大 bowl（碗）：坐在碗沿上，水在碗里，冲水从碗里走——toilet bowl 就是这只碗。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Toilet Bowl' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性实物词，清洁、维修语境高频。"
-        },
+        "translation": "马桶座盆；马桶池",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；海报标音后半用了英式 /əʊ/，美式 bowl 读 /boʊl/，本卡已重标。",
+          "explanation": "Yes — 'toilet bowl' is the standard American term for the water-holding bowl of a toilet, especially in cleaning and repair contexts.",
           "evidence": [
-            "美国超市清洁剂常标 toilet bowl cleaner（洁厕剂）",
-            "维修说法 a cracked toilet bowl（马桶缸裂了）"
+            "US stores sell 'toilet bowl cleaner' and 'toilet bowl brushes' under exactly this name.",
+            "Plumbers distinguish the 'bowl' from the 'tank' and the 'seat'."
           ]
         },
+        "terms": [
+          {
+            "term": "toilet bowl",
+            "chinese": "马桶座盆；马桶池",
+            "ipa": "/ˈtɔɪlət ˌboʊl/",
+            "originalMeaning": "The bowl-shaped porcelain part of a toilet that holds water and receives waste, below the seat and in front of the tank.",
+            "synonyms": [
+              "bowl"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She scrubbed the stains off the toilet bowl with a brush.",
+              "My phone slipped out of my pocket and landed right in the toilet bowl."
+            ],
+            "historicalEvolution": "A descriptive compound from the late 1800s, once flush toilets with ceramic bowls became standard in homes."
+          },
+          {
+            "term": "toilet bowl cleaner",
+            "chinese": "洁厕剂",
+            "ipa": "/ˈtɔɪlət boʊl ˌklinɚ/",
+            "originalMeaning": "A liquid or gel cleaning product squeezed under the rim of a toilet bowl and scrubbed with a brush to remove stains and germs.",
+            "synonyms": [
+              "toilet cleaner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're almost out of toilet bowl cleaner, so add it to the list.",
+              "Never mix toilet bowl cleaner with bleach; the fumes are toxic."
+            ],
+            "historicalEvolution": "A 20th-century American product name that settled into everyday speech as a generic term."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɔɪ lət boʊl",
-          "fastIpa": "ˈtɔɪlət boʊl",
-          "notes": "toilet 重音在第一音节；bowl 单音节 /boʊl/，双元音滑到位，词尾 l 是深色 l。"
+          "slowIpa": "/ˈtɔɪ.lət ˌboʊl/",
+          "fastIpa": "/ˈtɔɪləʔ ˌboʊɫ/",
+          "carefulSpeakerGuide": "TOY-lit-bowl: main stress on TOY. 'Bowl' has the 'oh' glide and a dark l, and rhymes with 'hole'.",
+          "fastSpeechFeatures": [
+            "The t of 'toilet' becomes a glottal stop before b: /ˈtɔɪləʔ boʊɫ/.",
+            "The final l is dark, almost 'bohw-l'."
+          ],
+          "intonationAndChunking": "Compound stress on the first word: TOIlet bowl. In 'TOIlet bowl cleaner' the stress still falls on TOI.",
+          "keyDifference": "Say 'bowl' with /oʊ/ and a final dark l, not 'ball' and not 'bow' without the l."
         },
-        "usageNotes": "⚠️ 海报 gloss 写『抽水马桶』指整机；严格说 toilet bowl 只指马桶的缸体部分，整机就叫 toilet，本卡 gloss 已订正。洁厕剂就是 toilet bowl cleaner。"
+        "grammar": {
+          "structure": "Countable noun (compound)",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "toilet bowl",
+              "explanation": "Written as two words; plural 'toilet bowls'. 'Toilet' works as a noun modifier and stays singular. Things fall 'into' or are 'in' the toilet bowl."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a gloved hand scrubbing a white porcelain toilet bowl with a toilet brush, blue cleaning gel running under the rim; close-up from above, bright bathroom lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɔɪləʔ ˌboʊɫ/"
       }
     },
     {
       "id": "14",
       "word": "pee",
       "chinese": "小便（口语）",
-      "ipa": "pi",
+      "ipa": "/pi/",
       "image": "vocab/using-the-bathroom/14.webp",
       "analysis": {
-        "sense": "To pass urine out of the body; also the urine itself. An informal, everyday word used by adults casually and by children as their standard term.",
-        "definition": "Urinate, in informal speech. Pee is the word kids learn first and adults keep using with family and friends ('I really need to pee'), while urinate is the formal or medical version of the same act.",
-        "examples": [
-          "Hold on, I need to pee before we get on the freeway.",
-          "The cat peed outside the litter box again."
-        ],
-        "forms": [
-          "pees",
-          "peed",
-          "peeing"
-        ],
-        "wordFamily": [
-          {
-            "word": "pee",
-            "pos": "noun",
-            "chinese": "尿；小便"
-          }
-        ],
-        "synonyms": [
-          "urinate（正式/医学）",
-          "go to the bathroom（委婉）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pea"
-        ],
-        "history": "来自字母 P 的委婉缩略：piss 的首字母说法（pee = letter P），19 世纪起在英语口语中流行，因不直说脏词而成为老少皆宜的口语词。",
-        "mnemonic": "pee 就是把不好意思直说的词只说个首字母 P：读出来 pee，就成了人人能说的『小便』。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Pee' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "口语词，家人朋友间自然；正式场合改说 use the restroom，跟医生则说 urinate。"
-        },
+        "translation": "小便；撒尿",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用口语词，美国孩子和成人都日常使用。",
+          "explanation": "Yes — 'pee' is the everyday informal word Americans of all ages use for urinating and for urine; it is equally common in British English.",
           "evidence": [
-            "美国家长问小朋友 Do you need to go pee?",
-            "口语固定说法 I have to pee so bad"
+            "Adults say 'I really have to pee' with friends and family; kids learn it as their standard word.",
+            "It is informal but not rude; doctors switch to 'urinate' or 'urine' in clinical talk.",
+            "British English shares it, alongside 'wee', which Americans rarely use."
           ]
         },
+        "terms": [
+          {
+            "term": "pee",
+            "chinese": "小便；撒尿",
+            "ipa": "/pi/",
+            "originalMeaning": "Informal: to pass urine from the body; as a noun, urine or an act of urinating. Casual but not vulgar.",
+            "synonyms": [
+              "urinate",
+              "take a leak",
+              "number one"
+            ],
+            "antonyms": [
+              "poop"
+            ],
+            "examples": [
+              "Can we stop at the next exit? I have to pee.",
+              "The puppy peed on the rug while we were at work."
+            ],
+            "historicalEvolution": "A euphemism formed from the first letter of 'piss', recorded from the late 1700s. It replaced the cruder word in polite informal speech."
+          },
+          {
+            "term": "have to pee",
+            "chinese": "想尿尿；憋尿",
+            "ipa": "/ˈhæf tə ˈpi/",
+            "originalMeaning": "To feel an urgent need to urinate; the usual casual American way to say so.",
+            "synonyms": [
+              "need to go",
+              "have to go"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I drank way too much coffee and now I have to pee every twenty minutes.",
+              "The kids always have to pee right after we leave the house."
+            ],
+            "historicalEvolution": "An everyday combination of modal 'have to' with 'pee', common in American speech since the mid-20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "pi",
-          "fastIpa": "pi",
-          "notes": "单音节长音 /i/，读得短促；别读成中文的『皮』带尾音。"
+          "slowIpa": "/ˈpi/",
+          "fastIpa": "/pi/",
+          "carefulSpeakerGuide": "One syllable: PEE, with a long tense 'ee' and a puff of air on the p.",
+          "fastSpeechFeatures": [
+            "In 'have to pee', 'have to' becomes 'hafta': /ˈhæftə ˈpi/.",
+            "Past tense 'peed' ends in a soft d: /pid/."
+          ],
+          "intonationAndChunking": "In 'I have to PEE' the verb takes the main stress; 'hafta' is quick and unstressed.",
+          "keyDifference": "Aspirate the p with a puff of air so it does not sound like 'bee'."
         },
-        "usageNotes": "need to pee / have to pee 是最常用的说法；名词 pee 指尿本身。跟陌生人或正式场合别用，改用 restroom 句式。"
+        "grammar": {
+          "structure": "Regular verb (intransitive); noun",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "pee",
+              "explanation": "Forms: pee, pees, peed, peeing. Intransitive: 'pee on/in something'. As a noun it is uncountable for urine ('dog pee') and countable for the act ('go for a pee', more British)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a young boy in the back seat of a car squirms and crosses his legs while his mother turns from the passenger seat toward him, a highway rest stop visible through the window; medium shot inside the car, daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pi/"
       }
     },
     {
       "id": "15",
       "word": "toilet paper",
       "chinese": "卫生纸",
-      "ipa": "ˈtɔɪlət ˈpeɪpɚ",
+      "ipa": "/ˈtɔɪləʔ ˌpeɪpɚ/",
       "image": "vocab/using-the-bathroom/15.webp",
       "analysis": {
-        "sense": "Soft paper on a roll, made to be torn off sheet by sheet and used to clean yourself after using the toilet, then flushed away.",
-        "definition": "Thin, soft paper sold in rolls and kept beside the toilet for wiping after urination or a bowel movement; it dissolves in water so it can be flushed, unlike facial tissue.",
-        "examples": [
-          "We're almost out of toilet paper — add it to the grocery list.",
-          "He replaced the empty toilet paper roll."
-        ],
-        "forms": [
-          "toilet paper rolls"
-        ],
-        "wordFamily": [
-          {
-            "word": "toilet roll",
-            "pos": "noun",
-            "chinese": "卫生纸卷（英式常用）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "paper towel"
-        ],
-        "history": "复合词：toilet（马桶）加 paper（纸）；19 世纪末卷筒卫生纸在美国量产上市（Scott 兄弟 1890 年代推广卷筒装），toilet paper 从此成为美国家庭的标准叫法。",
-        "mnemonic": "toilet 旁边专用的 paper：不用记，画面就是词义——马桶边的那卷纸。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Toilet Paper' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性日常词，购物和日常对话都通用，无任何不雅色彩。"
-        },
+        "translation": "卫生纸；厕纸",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；美国人日常就说 toilet paper，英国人更常说 toilet roll 指整卷。海报标音词尾 er 未儿化，本卡按美式 ˈpeɪpɚ 收录。",
+          "status": "american",
+          "explanation": "Yes — 'toilet paper' is the standard American term; British English more often says 'toilet roll' or 'loo roll' for the same product.",
           "evidence": [
-            "美国超市货架品类名就是 toilet paper",
-            "口语缩略 TP 也指 toilet paper"
+            "US stores and shoppers say 'toilet paper' (often 'TP'); 'toilet roll' sounds British.",
+            "'Bathroom tissue' is the polite packaging term on some American brands."
           ]
         },
+        "terms": [
+          {
+            "term": "toilet paper",
+            "chinese": "卫生纸；厕纸",
+            "ipa": "/ˈtɔɪlət ˌpeɪpɚ/",
+            "originalMeaning": "Thin, soft paper sold in rolls, used for wiping yourself after using the toilet and designed to break down when flushed.",
+            "synonyms": [
+              "TP",
+              "bathroom tissue",
+              "toilet tissue"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're out of toilet paper; can you pick up a pack on the way home?",
+              "There was a run on toilet paper at the start of the pandemic."
+            ],
+            "historicalEvolution": "Commercial toilet paper was introduced in the US in 1857, and rolled perforated paper became common by the 1890s; the compound has been the standard American name since then."
+          },
+          {
+            "term": "roll of toilet paper",
+            "chinese": "一卷卫生纸",
+            "ipa": "/ˈroʊl əv ˈtɔɪlət ˌpeɪpɚ/",
+            "originalMeaning": "The usual way to count toilet paper, which is uncountable on its own.",
+            "synonyms": [
+              "toilet paper roll"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's an extra roll of toilet paper under the sink.",
+              "Someone left an empty roll of toilet paper on the holder again."
+            ],
+            "historicalEvolution": "Follows the paper-on-a-roll format that replaced loose sheets in the late 1800s."
+          },
+          {
+            "term": "TP",
+            "chinese": "（俚）用卫生纸缠满（房子或树）",
+            "ipa": "/ˌtiˈpi/",
+            "originalMeaning": "American slang: to throw rolls of toilet paper over a house and trees as a prank; also short for the paper itself.",
+            "synonyms": [
+              "toilet-paper (verb)",
+              "roll a house"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some high school kids TP'd our neighbor's oak tree on Halloween.",
+              "Grab some TP from the closet when you get a chance."
+            ],
+            "historicalEvolution": "An American abbreviation of 'toilet paper' from the mid-20th century; the prank verb is especially linked to high school pranks and football rivalries."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɔɪ lət ˈpeɪ pɚ",
-          "fastIpa": "ˈtɔɪlət ˈpeɪpɚ",
-          "notes": "两个词各有一个重音，paper 重音在第一音节；词尾 per 读儿化 /pɚ/，别读成『佩帕』。"
+          "slowIpa": "/ˈtɔɪ.lət ˌpeɪ.pɚ/",
+          "fastIpa": "/ˈtɔɪləʔ ˌpeɪpɚ/",
+          "carefulSpeakerGuide": "TOY-lit PAY-per: main stress on TOY, secondary on PAY. 'Paper' ends in an American r-colored schwa.",
+          "fastSpeechFeatures": [
+            "The t of 'toilet' becomes a glottal stop before p: /ˈtɔɪləʔ peɪpɚ/.",
+            "'Paper' ends in /ɚ/, not 'puh'."
+          ],
+          "intonationAndChunking": "Compound stress on TOIlet: TOIlet paper. In 'We're OUT of toilet paper' the focus moves to OUT.",
+          "keyDifference": "Finish 'paper' with a real American r, and keep 'toilet' short: 'TOY-lit', not 'toy-LET'."
         },
-        "usageNotes": "区分：toilet paper 是卫生纸（可冲水分解），paper towel 是厨房纸巾，tissue 是面巾纸——后两者都不能冲进马桶。"
+        "grammar": {
+          "structure": "Uncountable noun (compound)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "toilet paper",
+              "explanation": "Uncountable: 'some toilet paper', 'a roll / a pack of toilet paper'; not 'a toilet paper'. As a verb ('toilet-paper a house', 'TP a house') it is regular: TP'd, TPing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hand pulling a sheet from a white roll of toilet paper on a brushed-nickel wall holder beside a toilet, spare rolls stacked in a basket below; close-medium shot, soft bathroom lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɔɪləʔ ˌpeɪpɚ/"
       }
     },
     {
       "id": "16",
       "word": "tissue",
       "chinese": "纸巾",
-      "ipa": "ˈtɪʃu",
+      "ipa": "/ˈtɪʃu/",
       "image": "vocab/using-the-bathroom/16.webp",
       "analysis": {
-        "sense": "A soft, thin sheet of paper used for blowing your nose, wiping your face or hands, or cleaning up small messes; sold in boxes as facial tissue.",
-        "definition": "Disposable soft paper for the nose and face — the box of tissues on a desk or nightstand. In a bathroom context it means facial tissue, which is softer than toilet paper but must go in the trash, not the toilet.",
-        "examples": [
-          "Grab a tissue and wipe your nose.",
-          "She pulled a tissue from the box and dabbed her eyes."
-        ],
-        "forms": [
-          "tissues"
-        ],
-        "wordFamily": [
-          {
-            "word": "tissue paper",
-            "pos": "noun",
-            "chinese": "薄包装纸；拷贝纸"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "toilet paper"
-        ],
-        "history": "源自古法语 tissu（织物），来自拉丁语 texere（编织），与 text、textile 同根；本指薄织物，后转指薄纸——纸巾得名于它像薄纱一样的质地。",
-        "mnemonic": "tissue 的祖先是『织出来的薄布』：抽纸薄得像纱，所以沿用了织物的名字。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Tissue' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性日常词；美国人说 tissue 默认指面巾纸，常连盒一起说 a box of tissues。"
-        },
+        "translation": "纸巾；面巾纸",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；品牌名 Kleenex 在美国常被当普通名词代指 tissue。海报标音用了无点 ı 的变形字符，本卡按标准 ˈtɪʃu 重标。",
+          "explanation": "Yes — 'tissue' is the standard American word for a soft paper face tissue, though many Americans just say 'Kleenex' as a generic.",
           "evidence": [
-            "美国人感冒时会说 Pass me a tissue",
-            "Kleenex 已成为 tissue 的代名词（商标泛化）"
+            "Americans say 'a box of tissues' or 'Can you hand me a Kleenex?' interchangeably.",
+            "Packaging uses 'facial tissue'; 'bathroom tissue' on toilet paper packs is a different product."
           ]
         },
+        "terms": [
+          {
+            "term": "tissue",
+            "chinese": "纸巾；面巾纸",
+            "ipa": "/ˈtɪʃu/",
+            "originalMeaning": "A thin, soft disposable sheet of paper used for blowing your nose or wiping your face or hands; sold in boxes.",
+            "synonyms": [
+              "Kleenex",
+              "facial tissue",
+              "paper hankie"
+            ],
+            "antonyms": [
+              "handkerchief"
+            ],
+            "examples": [
+              "She grabbed a tissue from the box on the desk and blew her nose.",
+              "Bring tissues; that movie made everyone cry."
+            ],
+            "historicalEvolution": "From Old French 'tissu', a woven fabric, from 'tistre' (to weave). It moved from fine cloth to thin 'tissue paper' in the 1700s; the disposable face tissue dates from the 1920s, when Kleenex was introduced."
+          },
+          {
+            "term": "box of tissues",
+            "chinese": "一盒纸巾",
+            "ipa": "/ˈbɑks əv ˈtɪʃuz/",
+            "originalMeaning": "A cardboard box from which tissues are pulled one at a time; the usual way to count them.",
+            "synonyms": [
+              "tissue box",
+              "box of Kleenex"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a box of tissues on the nightstand if you need one.",
+              "Teachers often ask parents to send a box of tissues at the start of the school year."
+            ],
+            "historicalEvolution": "A 20th-century everyday phrase that followed the pop-up tissue box sold from the late 1920s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtɪ ʃu",
-          "fastIpa": "ˈtɪʃu",
-          "notes": "重音在第一音节；i 读短音 /ɪ/，ss 读 /ʃ/，别读成『提秀』。"
+          "slowIpa": "/ˈtɪʃ.u/",
+          "fastIpa": "/ˈtɪʃu/",
+          "carefulSpeakerGuide": "Two syllables: TISH-oo. Stress the first. American English uses 'sh', not 'ss-you'.",
+          "fastSpeechFeatures": [
+            "The second vowel is short and light: /ˈtɪʃu/, sometimes near /ˈtɪʃə/.",
+            "Plural 'tissues' ends in /z/: /ˈtɪʃuz/."
+          ],
+          "intonationAndChunking": "In 'a BOX of tissues' the stresses fall on BOX and TIS. Alone: TISsue↘.",
+          "keyDifference": "Say 'TISH-oo' with a short /ɪ/, not 'tee-shoo' and not 'tiss-you'."
         },
-        "usageNotes": "关键区别：tissue（面巾纸）擦完扔垃圾桶，冲进马桶容易堵；toilet paper（卫生纸）才可以冲。生物课里的 tissue 则是『组织』，同词异义靠语境分。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "tissue",
+              "explanation": "In this sense countable: 'a tissue', 'two tissues', 'a box of tissues'. 'Tissue paper' (wrapping paper) and body 'tissue' (biology) are uncountable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a woman with a cold sits on a couch pulling a tissue from a box on the coffee table, a mug of tea beside it; medium shot, soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɪʃu/"
       }
     },
     {
       "id": "17",
       "word": "urinate",
       "chinese": "排尿",
-      "ipa": "ˈjʊrəˌneɪt",
+      "ipa": "/ˈjʊrəneɪt/",
       "image": "vocab/using-the-bathroom/17.webp",
       "analysis": {
-        "sense": "To pass urine out of the body; the formal, medical word for what informal speech calls peeing.",
-        "definition": "The clinical term for discharging urine. Doctors, forms, and drug tests use urinate; in everyday conversation Americans almost always say pee or use the bathroom instead.",
-        "examples": [
-          "The doctor asked him to urinate into a sample cup.",
-          "Frequent need to urinate at night can be a symptom worth checking."
-        ],
-        "forms": [
-          "urinates",
-          "urinated",
-          "urinating"
-        ],
-        "wordFamily": [
-          {
-            "word": "urine",
-            "pos": "noun",
-            "chinese": "尿液"
-          },
-          {
-            "word": "urinal",
-            "pos": "noun",
-            "chinese": "小便池"
-          },
-          {
-            "word": "urination",
-            "pos": "noun",
-            "chinese": "排尿（行为）"
-          }
-        ],
-        "synonyms": [
-          "pee（口语）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "urine（词性勿混）"
-        ],
-        "history": "源自拉丁语 urina（尿）加动词后缀 -ate 构成，16 世纪进入英语医学词汇；从诞生起就是医生和文书的词，没进过日常口语。",
-        "mnemonic": "urinate = urine（尿）+ ate（动词尾）：把 urine 排出体外，就是排尿。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Urinate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学/正式用语；体检表、化验单和医生问诊时用，日常对话说它会显得像在念病历。"
-        },
+        "translation": "排尿；小便",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；海报标音把 n 误写成 m（joərmeɪt），美式标准读法为 ˈjʊrəˌneɪt，本卡已订正。",
+          "explanation": "Yes — 'urinate' is correct American English but clinical and formal; in everyday conversation Americans say 'pee' or 'go to the bathroom'.",
           "evidence": [
-            "美国体检常见指令 Please urinate in the cup",
-            "药检文件里的 urinate 一词是标准表述"
+            "Doctors, nurses, medical forms and drug labels use 'urinate' ('Do you urinate more often at night?').",
+            "Public signs and laws use it: 'urinating in public' is a common US citation.",
+            "Using it with friends sounds stiff or clinical."
           ]
         },
+        "terms": [
+          {
+            "term": "urinate",
+            "chinese": "排尿；小便",
+            "ipa": "/ˈjʊrəˌneɪt/",
+            "originalMeaning": "To pass urine out of the body; the formal and medical word for what everyday speech calls peeing.",
+            "synonyms": [
+              "pee",
+              "void",
+              "relieve yourself"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor asked whether it hurts when I urinate.",
+              "He got a ticket for urinating behind a bar downtown."
+            ],
+            "historicalEvolution": "From Medieval Latin 'urinare', from Latin 'urina' (urine). It entered English in the late 1500s and has kept a formal, medical tone."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈjʊ rə ˌneɪt",
-          "fastIpa": "ˈjʊrəˌneɪt",
-          "notes": "重音在第一音节，nate 有次重音；中间两音节弱读，最后 -nate 读 /neɪt/ 清清楚楚。"
+          "slowIpa": "/ˈjʊr.ə.ˌneɪt/",
+          "fastIpa": "/ˈjʊrəneɪt/",
+          "carefulSpeakerGuide": "Three syllables: YUR-uh-nate. Main stress on YUR, secondary on NATE. Start with the 'y' glide of 'you'.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased: /ˈjʊrəneɪt̚/.",
+            "In 'urinating' the t flaps: /ˈjʊrəneɪɾɪŋ/."
+          ],
+          "intonationAndChunking": "Alone: Urinate↘ with stress on the first syllable. In 'it HURTS when I urinate' the focus is on HURTS.",
+          "keyDifference": "Stress the first syllable, not 'u-RI-nate', and start with /j/."
         },
-        "usageNotes": "⚠️ 海报标音 [/'joərmeɪt/] 把 /n/ 写成了 m，已订正。日常说话用 pee 就好；urinate 留给医生和表格。"
+        "grammar": {
+          "structure": "Regular verb (intransitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "urinate",
+              "explanation": "Forms: urinate, urinates, urinated, urinating; noun 'urination'. Intransitive: no object ('He urinated'), with 'on/in' for the place. Avoid it in casual speech, where it sounds clinical."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: in a bright clinic exam room, a doctor in a white coat hands a patient a clear plastic specimen cup while explaining, both seated; medium shot, soft clinical lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjʊrəneɪt/"
       }
     },
     {
       "id": "18",
       "word": "defecate",
       "chinese": "排便",
-      "ipa": "ˈdɛfəˌkeɪt",
+      "ipa": "/ˈdɛfəkeɪt/",
       "image": "vocab/using-the-bathroom/18.webp",
       "analysis": {
-        "sense": "To pass solid waste out of the body through the bowels; the formal, medical word for what informal speech calls pooping.",
-        "definition": "The clinical term for discharging feces. It appears in medical charts, biology texts, and veterinary records, while everyday American speech uses poop or a euphemism like go to the bathroom.",
-        "examples": [
-          "The patient had not defecated in three days after surgery.",
-          "Puppies need to go outside to defecate after meals."
-        ],
-        "forms": [
-          "defecates",
-          "defecated",
-          "defecating"
-        ],
-        "wordFamily": [
-          {
-            "word": "defecation",
-            "pos": "noun",
-            "chinese": "排便（行为）"
-          },
-          {
-            "word": "feces",
-            "pos": "noun",
-            "chinese": "粪便"
-          }
-        ],
-        "synonyms": [
-          "poop（口语）"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "dedicate"
-        ],
-        "history": "源自拉丁语 defaecare（把渣滓清除出去），由 de-（去掉）加 faex（渣滓、沉淀）构成；字面是『把体内的渣滓排出去』，17 世纪起用作医学正式词。",
-        "mnemonic": "defecate 的拉丁根是『清渣滓』：身体把 faex（渣滓）de-（排掉），就是排便。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Defecate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "医学/专业",
-          "explanation": "医学/正式用语；病历、生物课本和宠物医院记录里用，日常对话绝不用它聊天。"
-        },
+        "translation": "排便；大便",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用医学词；海报标音后半段失真（defakert），美式标准读法为 ˈdɛfəˌkeɪt，本卡已订正。",
+          "explanation": "Yes — 'defecate' is correct American English but strictly clinical or legal; in everyday speech Americans say 'poop', 'have a bowel movement' or 'go to the bathroom'.",
           "evidence": [
-            "美国病历常见动词短语 defecate normally",
-            "兽医记录里 defecate 是标准用词"
+            "It appears in medical charts, biology textbooks, veterinary notes and city ordinances.",
+            "In conversation it sounds overly technical; doctors talking to patients usually say 'have a bowel movement'."
           ]
         },
+        "terms": [
+          {
+            "term": "defecate",
+            "chinese": "排便；大便",
+            "ipa": "/ˈdɛfəˌkeɪt/",
+            "originalMeaning": "To pass solid waste out of the body through the anus; the formal, medical word for having a bowel movement.",
+            "synonyms": [
+              "have a bowel movement",
+              "poop",
+              "relieve yourself"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The vet asked how often the cat had defecated since the surgery.",
+              "The city fined owners who let their dogs defecate on the beach."
+            ],
+            "historicalEvolution": "From Latin 'defaecare', to remove dregs, from 'faex' (dregs). In the 1500s English 'defecate' meant to purify a liquid; the bodily sense became dominant in the 1800s."
+          },
+          {
+            "term": "bowel movement",
+            "chinese": "排便",
+            "ipa": "/ˈbaʊəl ˌmuvmənt/",
+            "originalMeaning": "The act of passing stool; the polite medical phrase Americans use with doctors instead of 'defecate'.",
+            "synonyms": [
+              "BM",
+              "stool"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The nurse asked when I'd last had a bowel movement.",
+              "Fiber helps keep your bowel movements regular."
+            ],
+            "historicalEvolution": "A 19th-century medical phrase; 'bowel' comes via Old French from Latin 'botellus' (small sausage, intestine)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdɛ fə ˌkeɪt",
-          "fastIpa": "ˈdɛfəˌkeɪt",
-          "notes": "重音在第一音节；de 读 /dɛ/ 嘴巴张开，结尾 -cate 读 /keɪt/ 有次重音。"
+          "slowIpa": "/ˈdɛf.ə.ˌkeɪt/",
+          "fastIpa": "/ˈdɛfəkeɪt/",
+          "carefulSpeakerGuide": "Three syllables: DEF-uh-kate. Main stress on DEF, secondary on KATE. The middle vowel is a weak schwa.",
+          "fastSpeechFeatures": [
+            "The final t is unreleased: /ˈdɛfəkeɪt̚/.",
+            "In 'defecating' the t flaps: /ˈdɛfəkeɪɾɪŋ/."
+          ],
+          "intonationAndChunking": "Alone: DEFecate↘. Inside a sentence it usually takes the focus: 'let their dogs DEFecate on the beach'.",
+          "keyDifference": "Stress the first syllable and use short /ɛ/ ('def'), not 'dee-FEE-kate'."
         },
-        "usageNotes": "⚠️ 海报标音 [/'defakert/] 已失真，已重标。日常表达用 poop 或 bowel movement；defecate 只在医学语境出现，聊天时用会引人发笑。"
+        "grammar": {
+          "structure": "Regular verb (intransitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "defecate",
+              "explanation": "Forms: defecate, defecates, defecated, defecating; noun 'defecation'. Intransitive, with 'on/in' for the place. A register word: right for medical or legal writing, odd in conversation."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a veterinarian in scrubs takes notes on a clipboard while talking with a dog owner in an exam room, a beagle sitting on the steel table; medium shot, bright clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɛfəkeɪt/"
       }
     },
     {
       "id": "19",
       "word": "flush",
       "chinese": "冲水",
-      "ipa": "flʌʃ",
+      "ipa": "/flʌʃ/",
       "image": "vocab/using-the-bathroom/19.webp",
       "analysis": {
-        "sense": "To clean a toilet by causing a rush of water to flow through the bowl; also the rush of water itself, and the handle or button that starts it.",
-        "definition": "When you flush, water surges from the tank through the bowl and carries waste away. Americans say flush the toilet as the standard instruction, and the word also describes blushing or a sudden rush of feeling.",
-        "examples": [
-          "Don't forget to flush after you use the bathroom.",
-          "The toilet won't flush — the handle is broken."
-        ],
-        "forms": [
-          "flushes",
-          "flushed",
-          "flushing"
-        ],
-        "wordFamily": [
-          {
-            "word": "flush",
-            "pos": "noun",
-            "chinese": "（一阵）脸红；冲水声"
-          },
-          {
-            "word": "flushed",
-            "pos": "adjective",
-            "chinese": "脸红的；兴奋的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "flash"
-        ],
-        "history": "来源不确定，可能来自拉丁语 fluxus（流动）经法语演变，并受拟声影响；16 世纪起兼指水流猛冲——冲水时哗啦一声的水势，就是 flush 的本义画面。",
-        "mnemonic": "flush 的画面是水『哗』地涌出：马桶冲水、脸唰地红了，都是同一股猛劲。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about using the bathroom showing the English word 'Flush' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "中性日常词，口语书面通用；flush the toilet 是家家户户的标准说法。"
-        },
+        "translation": "冲水；冲马桶",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人提醒孩子冲水就说 Flush! 或 Remember to flush。",
+          "explanation": "Yes — 'flush' is the standard word in American and British English for sending water through a toilet to empty it.",
           "evidence": [
-            "美式口语 Did you flush? 是家长日常问话",
-            "水管工说 The toilet flushes fine 说明冲水正常"
+            "Americans say 'flush the toilet' and 'Don't forget to flush'; restroom fixtures are 'auto-flush'.",
+            "'Flushable wipes' on US packaging uses the same verb."
           ]
         },
+        "terms": [
+          {
+            "term": "flush",
+            "chinese": "冲水；冲马桶",
+            "ipa": "/flʌʃ/",
+            "originalMeaning": "To clean or empty a toilet by making a rush of water flow through the bowl; as a noun, the act or the rush of water itself.",
+            "synonyms": [
+              "flush the toilet",
+              "rinse out"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The toilet won't flush; I think it's clogged.",
+              "Please flush after you use the bathroom."
+            ],
+            "historicalEvolution": "Probably imitative, first used in the 1300s for birds flying up suddenly; by the 1500s it meant a sudden rush of water, and the toilet sense followed flush toilets in the 1800s."
+          },
+          {
+            "term": "flush something down the toilet",
+            "chinese": "把某物冲进马桶",
+            "ipa": "/ˈflʌʃ ˌsʌmθɪŋ ˌdaʊn ðə ˈtɔɪlət/",
+            "originalMeaning": "To get rid of something by flushing it away; figuratively, to waste money, effort or a chance.",
+            "synonyms": [
+              "flush away",
+              "throw away",
+              "waste"
+            ],
+            "antonyms": [
+              "save",
+              "keep"
+            ],
+            "examples": [
+              "Never flush wipes down the toilet, even if the package says flushable.",
+              "Quitting now would flush two years of work down the toilet."
+            ],
+            "historicalEvolution": "A 20th-century extension of the literal toilet sense to the idea of total waste."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "flʌʃ",
-          "fastIpa": "flʌʃ",
-          "notes": "单音节；u 读短音 /ʌ/，sh 收尾 /ʃ/，别读成『弗拉什』两个音。"
+          "slowIpa": "/ˈflʌʃ/",
+          "fastIpa": "/flʌʃ/",
+          "carefulSpeakerGuide": "One syllable: FLUSH, with the short 'uh' of 'cup' and a final 'sh'. The fl cluster has no vowel between f and l.",
+          "fastSpeechFeatures": [
+            "In 'flush the toilet' the sh links into 'the': /ˈflʌʃðəˈtɔɪlət/.",
+            "Past tense 'flushed' ends in /ʃt/: /flʌʃt/."
+          ],
+          "intonationAndChunking": "In 'FLUSH the TOIlet' both content words are stressed; in 'Don't forget to FLUSH' the verb takes the final fall.",
+          "keyDifference": "Use the short /ʌ/ ('uh'), not 'floosh', and do not insert a vowel in 'f-l'."
         },
-        "usageNotes": "flush 还有『脸红』义（Her cheeks flushed）和扑克里的『同花』义；在本主题里专指冲水。公厕自动感应冲水叫 automatic flush。"
+        "grammar": {
+          "structure": "Regular verb (transitive and intransitive)",
+          "points": [
+            {
+              "label": "Regular verb",
+              "excerpt": "flush",
+              "explanation": "Forms: flush, flushes, flushed, flushing. Transitive ('flush the toilet', 'flush it away') and intransitive ('The toilet won't flush'). Also a countable noun: 'one flush', 'a weak flush'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo: a hand pressing the chrome handle of a white toilet tank, water swirling in the bowl below; close-up from a slight high angle, bright bathroom lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/flʌʃ/"
       }
     }
   ]

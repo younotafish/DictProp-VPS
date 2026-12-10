@@ -13,1065 +13,1575 @@
       "id": "01",
       "word": "crepe",
       "chinese": "可丽饼",
-      "ipa": "kreɪp",
+      "ipa": "/kreɪp/",
       "image": "vocab/desserts/01.webp",
       "analysis": {
-        "sense": "A very thin pancake, usually folded or rolled around a sweet or savory filling, eaten as a dessert or snack.",
-        "definition": "An extremely thin French-style pancake served folded with fillings such as Nutella, fruit, whipped cream, or ham and cheese.",
-        "examples": [
-          "I'll have a crepe with strawberries and whipped cream.",
-          "The food truck sells both sweet and savory crepes."
-        ],
-        "forms": [
-          "crepes"
-        ],
-        "wordFamily": [
-          {
-            "word": "crepe paper",
-            "pos": "noun",
-            "chinese": "皱纹纸（同名异物）"
-          }
-        ],
-        "synonyms": [
-          "thin pancake",
-          "French pancake"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "pancake"
-        ],
-        "history": "源自法语 crêpe，来自拉丁语 crispus（卷曲的），指煎好后边缘微微卷起的薄饼；19 世纪末随法式小餐馆进入美国，如今在美国的市集和餐车上非常常见。",
-        "mnemonic": "crepe 的画面是『薄到透光、边缘卷边』：记住 crispus 的『卷曲』，薄饼卷起来就是 crepe。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Crepe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "咖啡馆和餐车菜单上的日常词；甜口的叫 sweet crepe，咸口的叫 savory crepe。"
-        },
+        "translation": "可丽饼；法式薄饼",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；法式薄饼在美国饮食里早已本土化，美国人点单时直接说 crepe。",
+          "explanation": "Yes — 'crepe' is the normal American word for a very thin French-style pancake, used on menus, at food trucks, and in grocery stores.",
           "evidence": [
-            "美国餐车和早午餐菜单上的常见词，如 a Nutella crepe",
-            "美式发音为 /kreɪp/，与 grape 押韵"
+            "American menus and creperies write 'crepe' or 'crêpe'; the accent is usually dropped in everyday print.",
+            "Most Americans say it to rhyme with 'grape' (/kreɪp/); the French-like /krɛp/ is also heard, especially from food professionals.",
+            "Americans distinguish it from 'pancake', which in the US means a thick, fluffy breakfast cake.",
+            "Same word and meaning in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "crepe",
+            "chinese": "可丽饼；法式薄饼",
+            "ipa": "/kreɪp/",
+            "originalMeaning": "A very thin pancake made from a runny batter of flour, eggs, and milk, cooked in a flat pan and folded or rolled around a sweet or savory filling.",
+            "synonyms": [
+              "French pancake",
+              "thin pancake"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We grabbed Nutella and banana crepes from a cart near the farmers market.",
+              "My roommate makes savory crepes with ham and Swiss cheese on Sunday mornings."
+            ],
+            "historicalEvolution": "From French 'crêpe', from Old French 'crespe' (curly, wrinkled), from Latin 'crispus' (curled), describing the lacy, ruffled edges of the cooked batter. English borrowed it for the fabric 'crepe' first; the pancake sense appears in English in the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "kreɪp",
-          "fastIpa": "kreɪp",
-          "notes": "只有一个音节；读 /kreɪp/，和 grape 同韵，别读成『克雷普』两拍。"
+          "slowIpa": "/kreɪp/",
+          "fastIpa": "/kreɪp/",
+          "carefulSpeakerGuide": "One syllable: KRAYP, rhyming with 'grape'. Keep 'kr' as one tight cluster with no vowel slipped in, glide the vowel from 'eh' to 'ee', and close the lips fully on the final p.",
+          "fastSpeechFeatures": [
+            "Final p is often unreleased before a consonant: 'crepe stand' sounds like /kreɪp̚ stænd/.",
+            "Before a vowel the p links forward: 'a crepe and coffee' sounds like /ə ˈkreɪ pən ˈkɔfi/."
+          ],
+          "intonationAndChunking": "In noun phrases the filling usually takes the stress: 'a NUTella crepe', 'a strawberry CREPE' in contrast with a waffle.",
+          "keyDifference": "Do not add a vowel after the p ('crepe-uh') or between k and r ('ke-rape'); it is one clipped syllable."
         },
-        "usageNotes": "crepe 可甜可咸：甜点语境多指果酱、奶油馅的甜薄饼；拼写也可作 crêpe，美式菜单上不带符号的 crepe 更常见。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "crepe",
+              "explanation": "Plural 'crepes': 'two crepes', 'a stack of crepes'. Often modified by the filling ('a lemon-sugar crepe') or type ('sweet crepes', 'savory crepes'). Related words: 'creperie' (a crepe restaurant). Don't confuse it with 'crêpe paper' or 'crepe' fabric, which are uncountable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up at a street-food cart: a vendor's hands fold a thin golden crepe filled with sliced strawberries and chocolate spread on a round flat griddle, steam rising, soft afternoon daylight, shallow depth of field; no text, letters, logos, or captions; not an illustration or 3D render.",
+        "naturalSpeechIpa": "/kreɪp/"
       }
     },
     {
       "id": "02",
       "word": "sorbet",
       "chinese": "雪葩",
-      "ipa": "sɔrˈbeɪ",
+      "ipa": "/sɚˈbeɪ/",
       "image": "vocab/desserts/02.webp",
       "analysis": {
-        "sense": "A frozen dessert made from fruit juice or puree, sugar, and water, with no milk or cream in it.",
-        "definition": "A dairy-free frozen dessert of sweetened fruit puree or juice, churned like ice cream but lighter and icier in texture.",
-        "examples": [
-          "The lemon sorbet was the perfect light dessert after a heavy meal.",
-          "She ordered a scoop of raspberry sorbet."
-        ],
-        "forms": [
-          "sorbets"
-        ],
-        "wordFamily": [
-          {
-            "word": "sorbetto",
-            "pos": "noun",
-            "chinese": "意式雪葩（意大利语借词）"
-          }
-        ],
-        "synonyms": [
-          "fruit ice"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "sherbet",
-          "gelato"
-        ],
-        "history": "源自阿拉伯语 sharbat（饮料），经土耳其语和意大利语 sorbetto、法语 sorbet 进入英语；本是宫廷里的冰镇果饮，后来固定指无奶的冰冻果泥甜点。",
-        "mnemonic": "sorbet 和 sherbet 只差一口气：sorbet 完全无奶、更清爽，记住『sorbet 里没有奶』就不会混。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Sorbet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "菜单和甜点店用词，语气中性；比 ice cream 更显精致、清淡。"
-        },
+        "translation": "雪葩；果汁冰糕",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国甜点菜单上 sorbet 是标准词，指无奶冰冻甜点。",
+          "explanation": "Yes — Americans use 'sorbet' for a dairy-free frozen fruit dessert; note that American 'sherbet' is a different, milk-containing product.",
           "evidence": [
-            "美国餐厅菜单常用 a scoop of mango sorbet",
-            "美式发音重音在第二音节 /sɔrˈbeɪ/"
+            "US grocery freezers and ice cream shops label dairy-free fruit ices 'sorbet'.",
+            "In the US 'sherbet' (often mispronounced 'sherbert') contains a little milk or cream; in Britain 'sherbet' is a fizzy candy powder.",
+            "Most Americans say /sɔrˈbeɪ/ with a silent t, following French; /ˈsɔrbət/ is a less common variant.",
+            "Fine-dining menus also use it for a small palate cleanser between courses."
           ]
         },
+        "terms": [
+          {
+            "term": "sorbet",
+            "chinese": "雪葩；果汁冰糕",
+            "ipa": "/sɔrˈbeɪ/",
+            "originalMeaning": "A frozen dessert made from sweetened fruit juice or purée (sometimes wine or tea) churned with no milk or cream, lighter and icier than ice cream.",
+            "synonyms": [
+              "fruit ice",
+              "water ice",
+              "sorbetto"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm lactose intolerant, so I always order the mango sorbet.",
+              "The restaurant served a tiny scoop of lemon sorbet before the main course."
+            ],
+            "historicalEvolution": "From French 'sorbet', from Italian 'sorbetto', from Turkish 'şerbet', from Arabic 'sharba' (a drink). It first meant a chilled fruit drink in the Middle East; Europeans later froze it, and English took the frozen-dessert sense by the late 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "sɔr ˈbeɪ",
-          "fastIpa": "sɔrˈbeɪ",
-          "notes": "重音在第二音节；sor- 带 r 音读 /sɔr/，-bet 读 /beɪ/，不要读成『索贝特』。"
+          "slowIpa": "/sɔr.ˈbeɪ/",
+          "fastIpa": "/sɚˈbeɪ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: sor-BAY. The final t is silent. The first syllable has a full American r: 'sor' as in 'sort'.",
+          "fastSpeechFeatures": [
+            "The unstressed first syllable can weaken to /sɚ/: /sɚˈbeɪ/.",
+            "The final vowel glides fully to /eɪ/ because no consonant follows."
+          ],
+          "intonationAndChunking": "In flavor phrases the flavor and the noun share stress, with the main fall on the noun: 'raspberry sor-BAY', 'a scoop of LEMon sorbet' when contrasting flavors.",
+          "keyDifference": "Do not pronounce the t, and do not stress the first syllable like 'SOR-bet'; say sor-BAY."
         },
-        "usageNotes": "⚠️ 海报标音 ['sörrbei] 用了 ö 和双 r 等自创符号，已按标准美式重标为 sɔrˈbeɪ。sorbet 与 sherbet 不同：sherbet 含少量乳脂，sorbet 完全无奶。"
+        "grammar": {
+          "structure": "Noun (uncountable; countable for a type or serving)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "sorbet",
+              "explanation": "Used uncountably for the substance ('I'd like some sorbet', 'a scoop of sorbet') and countably for kinds or servings ('three sorbets on the menu'). Usually takes a flavor before it: 'mango sorbet', 'blood orange sorbet'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of three scoops of bright fruit sorbet, raspberry, mango, and lemon, in a chilled glass bowl on a marble café table, light frost on the scoops, a hand holding a small spoon, soft natural window light; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/sɚˈbeɪ/"
       }
     },
     {
       "id": "03",
       "word": "cake",
       "chinese": "蛋糕",
-      "ipa": "keɪk",
+      "ipa": "/keɪk/",
       "image": "vocab/desserts/03.webp",
       "analysis": {
-        "sense": "A sweet baked food made from flour, sugar, eggs, and butter, often frosted and served at celebrations.",
-        "definition": "A soft, sweet baked dessert, usually in layers with frosting or filling, served sliced at birthdays, weddings, and parties.",
-        "examples": [
-          "We had chocolate cake at her birthday party.",
-          "Would you like another piece of cake?"
-        ],
-        "forms": [
-          "cakes",
-          "caked",
-          "caking"
-        ],
-        "wordFamily": [
-          {
-            "word": "cupcake",
-            "pos": "noun",
-            "chinese": "纸杯蛋糕"
-          },
-          {
-            "word": "pancake",
-            "pos": "noun",
-            "chinese": "煎饼；松饼"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "coke"
-        ],
-        "history": "源自古诺尔斯语 kaka（饼、糕），经中古英语进入日常词汇；维多利亚时代后，带糖霜的分层 cake 成为英美庆祝场合的中心甜点，美国更发展出各式本土口味。",
-        "mnemonic": "cake 的画面是『生日蜡烛插在上面』：一切开分给大家的甜糕，就是 cake。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Cake' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "最日常的甜点词之一；a piece of cake 还引申为『小菜一碟』。"
-        },
+        "translation": "蛋糕",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国庆祝文化里 birthday cake 是核心意象。",
+          "explanation": "Yes — 'cake' is the everyday American word for a sweet baked dessert, especially a frosted layer or sheet cake at celebrations.",
           "evidence": [
-            "美国人常说 a piece of cake 表示很容易",
-            "美式发音单音节 /keɪk/"
+            "American birthdays center on 'birthday cake'; bakeries sell 'sheet cakes', 'layer cakes', and 'bundt cakes'.",
+            "Americans say 'frosting' where British speakers often say 'icing' for the topping.",
+            "Idioms like 'a piece of cake' and 'takes the cake' are very common in everyday American speech.",
+            "Same core meaning in all varieties of English."
           ]
         },
+        "terms": [
+          {
+            "term": "cake",
+            "chinese": "蛋糕",
+            "ipa": "/keɪk/",
+            "originalMeaning": "A sweet baked food made from a batter of flour, sugar, eggs, and fat, usually soft and spongy, often layered and covered with frosting.",
+            "synonyms": [
+              "sponge cake",
+              "layer cake",
+              "gateau"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We ordered a chocolate cake with her name written in frosting for the office party.",
+              "Can you pick up a slice of carrot cake on your way home?"
+            ],
+            "historicalEvolution": "From Old Norse 'kaka', recorded in English from the 1200s. It first meant a small flat loaf of bread baked hard on both sides; the modern sense of a sweet, light, risen dessert developed as sugar and leavening became common in the 1700s and 1800s."
+          },
+          {
+            "term": "piece of cake",
+            "chinese": "小菜一碟；轻而易举的事",
+            "ipa": "/ˌpis əv ˈkeɪk/",
+            "originalMeaning": "Something very easy to do. Informal; literally, a slice of cake.",
+            "synonyms": [
+              "a breeze",
+              "a snap",
+              "a cinch",
+              "no sweat"
+            ],
+            "antonyms": [
+              "a nightmare",
+              "an uphill battle"
+            ],
+            "examples": [
+              "Don't worry about the driving test; parallel parking is a piece of cake once you practice.",
+              "After all that studying, the final exam was a piece of cake."
+            ],
+            "historicalEvolution": "Recorded from the 1930s, possibly from American usage likening something easy to something pleasant to eat; it became widespread through Royal Air Force and American slang in the 1940s. The exact origin is uncertain."
+          },
+          {
+            "term": "take the cake",
+            "chinese": "最离谱；首屈一指",
+            "ipa": "/ˌteɪk ðə ˈkeɪk/",
+            "originalMeaning": "To be the most remarkable, outrageous, or annoying example of something; usually said with irritation or ironic amazement. Mostly American; British English also uses 'take the biscuit'.",
+            "synonyms": [
+              "beat everything",
+              "top it all"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've heard a lot of excuses, but blaming the dog for a missed Zoom call takes the cake.",
+              "Our landlord has done some cheap things, but charging us for light bulbs really takes the cake."
+            ],
+            "historicalEvolution": "Linked to 19th-century American cakewalk contests in which a cake was the prize for the best couple, so 'take the cake' meant 'win the prize'. The ironic sense, 'be the most outrageous', grew from that by the early 1900s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "keɪk",
-          "fastIpa": "keɪk",
-          "notes": "只有一个音节；a 读双元音 /eɪ/，别读成短音。"
+          "slowIpa": "/keɪk/",
+          "fastIpa": "/keɪk/",
+          "carefulSpeakerGuide": "One syllable: KAYK. Aspirate the first k with a puff of air, glide the vowel from 'eh' to 'ee', and finish with a clear k without adding a vowel.",
+          "fastSpeechFeatures": [
+            "Final k is often unreleased before a consonant: 'cake pan' sounds like /keɪk̚ pæn/.",
+            "In 'piece of cake', 'of' reduces to /əv/ or /ə/ and links: /ˈpisəˈkeɪk/."
+          ],
+          "intonationAndChunking": "In 'a PIECE of CAKE' the last word carries the main fall; in compounds the first part is stressed: 'BIRTHday cake', 'CHEESEcake', 'CUPcake'.",
+          "keyDifference": "Make the vowel a full glide /eɪ/ (not a short 'eh' as in 'check'), and keep the final k crisp rather than swallowing it or adding 'kuh'."
         },
-        "usageNotes": "cake 作动词还有『结块、裹满』义，如 mud caked on his shoes；甜点义最常用。a piece of cake（小菜一碟）是必学美式习语。"
+        "grammar": {
+          "structure": "Noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "cake",
+              "explanation": "Countable for whole cakes ('She baked two cakes'), uncountable for cake as food ('Would you like some cake?'). For portions use 'a piece of cake' or 'a slice of cake', not 'a cake' unless you mean the whole thing. Common verbs: bake, frost, cut, decorate a cake."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo at a family birthday party in a sunlit kitchen: a frosted two-layer chocolate cake with lit candles on the table, a child leaning in to blow them out while relatives watch, medium shot, warm natural light; no text, letters, numbers, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/keɪk/"
       }
     },
     {
       "id": "04",
       "word": "cookie",
       "chinese": "饼干",
-      "ipa": "ˈkʊki",
+      "ipa": "/ˈkʊki/",
       "image": "vocab/desserts/04.webp",
       "analysis": {
-        "sense": "A small, flat, sweet baked treat, often with chocolate chips, nuts, or raisins, eaten as a snack or dessert.",
-        "definition": "A small baked sweet, typically round and flat, that is crisp or chewy; the standard American word for what Britain calls a biscuit.",
-        "examples": [
-          "She baked a batch of chocolate chip cookies.",
-          "Can I have another cookie with my coffee?"
-        ],
-        "forms": [
-          "cookies"
-        ],
-        "wordFamily": [
-          {
-            "word": "cookie cutter",
-            "pos": "noun",
-            "chinese": "饼干模具"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "biscuit"
-        ],
-        "history": "源自荷兰语 koekje（小蛋糕），由荷兰移民带入北美殖民地，在美国英语里固定指甜味小圆饼；英国对应的词是 biscuit，美式 biscuit 却是松软的小面包（常配 gravy），极易混淆。",
-        "mnemonic": "cookie 是荷兰移民的 koekje（小蛋糕）：小小一枚、甜甜的，记住『小蛋糕变小饼』就对了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Cookie' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "美式日常高频词；chocolate chip cookie 是国民点心，圣诞季还有 cookie exchange。"
-        },
+        "translation": "曲奇；饼干",
         "americanEnglish": {
           "status": "american",
-          "explanation": "cookie 指甜饼干是典型的美式用法；英国人把同类食品叫 biscuit，美国人说 biscuit 时指的却是松软小面包。",
+          "explanation": "Yes — 'cookie' is the standard American word for a small flat sweet baked treat; British English usually says 'biscuit' for most of these.",
           "evidence": [
-            "chocolate chip cookie 是美国国民点心",
-            "美国儿童给圣诞老人留 cookies and milk"
+            "In the US 'biscuit' means a soft, flaky bread roll served with butter or gravy, not a cookie.",
+            "American brand names and staples: Oreo cookies, Girl Scout cookies, chocolate chip cookies.",
+            "British speakers use 'cookie' mainly for large, chewy American-style ones; for the rest they say 'biscuit'.",
+            "Also American idioms: 'tough cookie', 'cookie-cutter', 'caught with your hand in the cookie jar'."
           ]
         },
+        "terms": [
+          {
+            "term": "cookie",
+            "chinese": "曲奇；饼干",
+            "ipa": "/ˈkʊki/",
+            "originalMeaning": "A small, flat, sweet baked food, crisp or chewy, often containing chocolate chips, oats, or nuts. The American equivalent of British 'biscuit'.",
+            "synonyms": [
+              "biscuit",
+              "bar cookie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She left a plate of chocolate chip cookies cooling on the counter.",
+              "Our neighbor's daughter came by selling Girl Scout cookies."
+            ],
+            "historicalEvolution": "From Dutch 'koekje', 'little cake', a diminutive of 'koek' (cake). Dutch settlers brought the word to New Amsterdam (New York), and it was in American English by the early 1700s; it later became the standard US term while Britain kept 'biscuit'."
+          },
+          {
+            "term": "tough cookie",
+            "chinese": "硬骨头；意志坚强的人",
+            "ipa": "/ˌtʌf ˈkʊki/",
+            "originalMeaning": "A person who is strong, determined, and hard to discourage or defeat. Informal and usually admiring.",
+            "synonyms": [
+              "tough customer",
+              "fighter",
+              "survivor"
+            ],
+            "antonyms": [
+              "pushover",
+              "softie"
+            ],
+            "examples": [
+              "My grandma beat cancer twice; she's one tough cookie.",
+              "The new manager is a tough cookie, so come to the meeting with real numbers."
+            ],
+            "historicalEvolution": "American slang from the 1920s and 1930s, when 'cookie' was used for a person, much like 'customer' or 'egg'. It has softened from 'hard, unfriendly person' to its mainly admiring modern use."
+          },
+          {
+            "term": "cookie-cutter",
+            "chinese": "千篇一律的；模式化的",
+            "ipa": "/ˈkʊkiˌkʌtɚ/",
+            "originalMeaning": "Lacking originality because it is made exactly like many others. Literally, a metal or plastic shape used to cut cookie dough into identical forms. Used before a noun, often disapproving.",
+            "synonyms": [
+              "generic",
+              "formulaic",
+              "one-size-fits-all"
+            ],
+            "antonyms": [
+              "unique",
+              "distinctive",
+              "custom"
+            ],
+            "examples": [
+              "The suburb is full of cookie-cutter houses with the same beige siding.",
+              "Recruiters can spot a cookie-cutter cover letter in seconds."
+            ],
+            "historicalEvolution": "The kitchen tool name dates from the 1800s in American English. The figurative adjective, 'mass-produced and identical', became common in the mid-20th century, especially for postwar suburban housing."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʊ ki",
-          "fastIpa": "ˈkʊki",
-          "notes": "重音在第一音节；oo 读短音 /ʊ/，别读成长音 /u/。"
+          "slowIpa": "/ˈkʊ.ki/",
+          "fastIpa": "/ˈkʊki/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: COOK-ee. The first vowel is the short vowel in 'book' and 'look', not the long 'oo' of 'food'.",
+          "fastSpeechFeatures": [
+            "In 'chocolate chip cookie' the phrase is stress-timed: /ˈtʃɔklət ˌtʃɪp ˈkʊki/.",
+            "Before 'jar' or 'dough' the second syllable stays a full /i/ and links smoothly: 'cookie dough' /ˈkʊki doʊ/."
+          ],
+          "intonationAndChunking": "Compounds stress the first part: 'COOKie jar', 'COOKie dough', 'FORtune cookie'; in 'tough COOKie' the noun takes the main fall.",
+          "keyDifference": "Use the short /ʊ/ of 'book': COOK-ee, not 'KOO-kee' with a long /u/."
         },
-        "usageNotes": "⚠️ 海报标音 ['kūki] 用长音 ū，已按美式短音重标为 ˈkʊki。在美国点 biscuit 拿到的是咸松饼，不是甜饼干——要甜饼干就说 cookie。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cookie",
+              "explanation": "Plural 'cookies': 'a batch of cookies', 'bake cookies'. Also used before nouns as a modifier: 'cookie jar', 'cookie sheet', 'cookie dough'. In computing, a 'cookie' is a small data file a website stores in your browser; context makes the sense clear."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo in a home kitchen: a baking sheet of freshly baked chocolate chip cookies on a cooling rack, a child's hand reaching for one, warm late-afternoon window light, shallow depth of field; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈkʊki/"
       }
     },
     {
       "id": "05",
       "word": "ice cream",
       "chinese": "冰淇淋",
-      "ipa": "ˈaɪs ˌkrim",
+      "ipa": "/ˈaɪskrim/",
       "image": "vocab/desserts/05.webp",
       "analysis": {
-        "sense": "A sweet frozen dessert made from cream and milk, flavored in countless ways and eaten in scoops or cones.",
-        "definition": "A frozen dairy dessert churned from cream, milk, and sugar, served by the scoop in cups or cones; America's favorite frozen treat.",
-        "examples": [
-          "Two scoops of vanilla ice cream, please.",
-          "The kids are screaming for ice cream."
-        ],
-        "forms": [
-          "ice creams"
-        ],
-        "wordFamily": [
-          {
-            "word": "ice-cream cone",
-            "pos": "noun",
-            "chinese": "冰淇淋蛋筒"
-          },
-          {
-            "word": "sundae",
-            "pos": "noun",
-            "chinese": "圣代（冰淇淋甜点）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "gelato",
-          "sundae"
-        ],
-        "history": "由 ice（冰）加 cream（奶油）构成的复合词，18 世纪起在英美上层流行，19 世纪美国实现量产后迅速平民化；美国人均冰淇淋消费量长期居世界前列，蛋筒和圣代都是美国发明的吃法。",
-        "mnemonic": "ice cream 就是字面拼图：冰过的奶油——把 ice 和 cream 冻在一起，画面一出词就记住。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Ice cream' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；点单单位是 scoop（一勺/一球），如 two scoops。"
-        },
+        "translation": "冰淇淋",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；但蛋筒、圣代、量产冰淇淋文化都发源于美国，是美式饮食的标志之一。",
+          "explanation": "Yes — 'ice cream' is the everyday American word for the frozen dairy dessert, sold by the scoop, pint, or carton.",
           "evidence": [
-            "美国点单常说 two scoops of ice cream",
-            "ice cream cone 和 sundae 均为美国发明"
+            "Americans order 'a scoop of ice cream' in 'a cone' or 'a cup' at an 'ice cream shop' or 'ice cream parlor'.",
+            "Grocery stores sell it by the 'pint' and the 'half gallon'.",
+            "Soft-serve, gelato, and frozen yogurt are named separately in American usage.",
+            "Same word in all varieties of English; written as two words, hyphenated only before a noun in some styles ('ice-cream cone')."
           ]
         },
+        "terms": [
+          {
+            "term": "ice cream",
+            "chinese": "冰淇淋",
+            "ipa": "/ˈaɪs ˌkrim/",
+            "originalMeaning": "A sweet frozen food made from cream or milk, sugar, and flavorings, churned while freezing so it is smooth and soft enough to scoop.",
+            "synonyms": [
+              "frozen dessert",
+              "soft-serve",
+              "gelato"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We got ice cream on the boardwalk after dinner.",
+              "There's a pint of cookie dough ice cream in the freezer if you want some."
+            ],
+            "historicalEvolution": "Shortened from 'iced cream', recorded in English from the late 1600s and early 1700s. Once a luxury for the wealthy, it became an everyday American treat in the 1800s with hand-cranked freezers and commercial ice."
+          },
+          {
+            "term": "ice cream cone",
+            "chinese": "蛋筒冰淇淋",
+            "ipa": "/ˈaɪs krim ˌkoʊn/",
+            "originalMeaning": "A crisp, cone-shaped wafer that holds scoops of ice cream so it can be eaten by hand; also the cone with the ice cream in it.",
+            "synonyms": [
+              "cone",
+              "waffle cone",
+              "sugar cone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids dripped melted ice cream cones all over the back seat.",
+              "Do you want a cup or an ice cream cone?"
+            ],
+            "historicalEvolution": "Edible cones existed in the 1800s but were popularized in the US after the 1904 St. Louis World's Fair. Several people claimed to have invented them, and the true origin is uncertain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈaɪs ˌkrim",
-          "fastIpa": "ˈaɪs ˌkrim",
-          "notes": "主重音在 ice 上；cream 读 /krim/ 长音，别读成短音。"
+          "slowIpa": "/ˈaɪs ˌkrim/",
+          "fastIpa": "/ˈaɪskrim/",
+          "carefulSpeakerGuide": "Two words, ICE cream, with main stress usually on ICE. 'Ice' ends with a clean s, then go straight into the 'kr' cluster of 'cream' with a long 'ee' and a closed m.",
+          "fastSpeechFeatures": [
+            "The two words run together with no pause: /ˈaɪskrim/.",
+            "Many Americans also stress both words equally ('ice CREAM'), especially when listing desserts."
+          ],
+          "intonationAndChunking": "As a chunk: 'a SCOOP of ICE cream'; with a flavor the flavor is stressed: 'VANilla ice cream', 'ROCKy Road ice cream'.",
+          "keyDifference": "Do not insert a vowel between s and kr ('eye-suh-cream'); the s slides directly into 'cream'."
         },
-        "usageNotes": "⚠️ 海报标音 [ais kri:m] 为简化记音，已重标为 ˈaɪs ˌkrim。注意与 sorbet 区分：ice cream 含奶油，sorbet 无奶。"
+        "grammar": {
+          "structure": "Compound noun (uncountable; countable for servings)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "ice cream",
+              "explanation": "Normally uncountable: 'some ice cream', 'two scoops of ice cream', 'a pint of ice cream'. In casual speech it can be countable for a serving: 'Can I get two ice creams?'. Used as a modifier: 'ice cream truck', 'ice cream sandwich'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo outside a small-town ice cream shop on a summer evening: a teenager hands a double-scoop strawberry and chocolate cone across the counter window to a smiling child, medium shot, golden-hour light; no text, signs with lettering, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈaɪskrim/"
       }
     },
     {
       "id": "06",
       "word": "profiterole",
       "chinese": "泡芙",
-      "ipa": "prəˈfɪtəˌroʊl",
+      "ipa": "/prəˈfɪɾəroʊl/",
       "image": "vocab/desserts/06.webp",
       "analysis": {
-        "sense": "A small round choux pastry puff filled with cream or ice cream, often topped with warm chocolate sauce.",
-        "definition": "A bite-size cream puff made of baked choux pastry, filled with whipped cream, custard, or ice cream and usually served with chocolate sauce.",
-        "examples": [
-          "The profiteroles came with warm chocolate sauce poured over them.",
-          "She ordered profiteroles filled with vanilla ice cream."
-        ],
-        "forms": [
-          "profiteroles"
-        ],
-        "wordFamily": [
-          {
-            "word": "choux pastry",
-            "pos": "noun",
-            "chinese": "泡芙面糊"
-          }
-        ],
-        "synonyms": [
-          "cream puff"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "eclair"
-        ],
-        "history": "源自法语 profiterole，本义与 profit（小收益、小礼物）有关，原指小份的赠品点心；它以法式泡芙面糊烤成空心小球再填馅，19 世纪后成为法式甜点的代表，也进入美国的法式餐厅菜单。",
-        "mnemonic": "profiterole 里藏着 profit（小收获）：一口一个的小泡芙，就是餐后的一份小收获。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Profiterole' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "餐厅和甜点店菜单词，语气中性偏精致；美国日常口语里人们也常直接说 cream puff。"
-        },
+        "translation": "泡芙；奶油小泡芙",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国法式餐厅和高级超市甜点柜里 profiterole 是标准叫法。",
+          "explanation": "Yes — Americans use 'profiterole' on restaurant and bakery menus, but in everyday talk they more often call the same pastry a 'cream puff'.",
           "evidence": [
-            "美国法式餐厅菜单上的经典甜点 profiteroles",
-            "美式发音为四音节 /prəˈfɪtəˌroʊl/"
+            "'Profiteroles' usually means a plated dessert of small filled puffs drizzled with chocolate sauce, typical of French-style restaurants.",
+            "Supermarkets and home bakers more often say 'cream puffs'; the dough is called 'choux pastry' or 'pâte à choux'.",
+            "An 'éclair' is the long, finger-shaped version of the same pastry.",
+            "Used the same way in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "profiterole",
+            "chinese": "泡芙；奶油小泡芙",
+            "ipa": "/prəˈfɪtəˌroʊl/",
+            "originalMeaning": "A small, hollow ball of baked choux pastry filled with whipped cream, pastry cream, or ice cream, usually served several to a plate under warm chocolate sauce.",
+            "synonyms": [
+              "cream puff",
+              "choux bun"
+            ],
+            "antonyms": [],
+            "examples": [
+              "For dessert we split a plate of profiteroles with hot fudge sauce.",
+              "She filled the profiteroles with vanilla ice cream right before the guests arrived."
+            ],
+            "historicalEvolution": "From French 'profiterole', apparently a diminutive of 'profit', so originally something like 'a small gift or bonus'. In the 1500s it named a small roll baked under ashes; the cream-filled choux-pastry sense developed later in French cooking, and the exact path is uncertain."
+          },
+          {
+            "term": "cream puff",
+            "chinese": "奶油泡芙",
+            "ipa": "/ˈkrim ˌpʌf/",
+            "originalMeaning": "The everyday American name for a round choux pastry filled with whipped cream or custard; informally also a weak or timid person, or a used car in very good condition.",
+            "synonyms": [
+              "profiterole",
+              "choux puff"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The bakery's cream puffs sell out by ten every Saturday.",
+              "The dealer swore the old convertible was a cream puff, garage-kept with low miles."
+            ],
+            "historicalEvolution": "Recorded in American English from the mid-1800s for the pastry. The slang senses, a weakling and a well-kept used car, followed in the 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "prə ˈfɪ tə ˌroʊl",
-          "fastIpa": "prəˈfɪtəˌroʊl",
-          "notes": "主重音在第二音节 -fit-；开头 pro- 弱读 /prə/，词尾 -role 读 /roʊl/。"
+          "slowIpa": "/prə.ˈfɪ.tə.ˌroʊl/",
+          "fastIpa": "/prəˈfɪɾəroʊl/",
+          "carefulSpeakerGuide": "Four syllables, stress on the second: pruh-FIT-uh-role. The first and third syllables are weak schwas; the last syllable rhymes with 'roll' and ends in a dark l.",
+          "fastSpeechFeatures": [
+            "The t between vowels flaps: 'fit-uh' becomes /ˈfɪɾə/.",
+            "The final l is dark, with the back of the tongue raised: /roʊɫ/."
+          ],
+          "intonationAndChunking": "In 'a plate of profiteroles' the main stress falls on FIT: 'a PLATE of pro-FIT-eroles'.",
+          "keyDifference": "Put the stress on FIT, not on the first syllable or the end, and do not drop the final l."
         },
-        "usageNotes": "⚠️ 海报标音 [pra'fitarool] 把弱读音节写满、oo 代替 /oʊ/，已按标准美式重标。profiterole 是小球形泡芙，长条形的是 eclair（闪电泡芙），别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "profiterole",
+              "explanation": "Usually plural because they are served several at once: 'a plate of profiteroles', 'order the profiteroles'. Singular is used for one piece: 'a single profiterole'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, overhead close-up in a bistro: a white plate of four small cream-filled choux pastry puffs as a waiter pours warm dark chocolate sauce over them from a small pitcher, soft warm restaurant light; no text, letters, logos, or captions; not an illustration or 3D render.",
+        "naturalSpeechIpa": "/prəˈfɪɾəroʊl/"
       }
     },
     {
       "id": "07",
       "word": "churro",
       "chinese": "吉事果",
-      "ipa": "ˈtʃʊroʊ",
+      "ipa": "/ˈtʃʊroʊ/",
       "image": "vocab/desserts/07.webp",
       "analysis": {
-        "sense": "A long, ridged stick of fried dough rolled in cinnamon sugar, often dipped in chocolate or dulce de leche.",
-        "definition": "A Spanish and Mexican fried-dough pastry, crisp outside and soft inside, coated with cinnamon sugar and eaten warm, often with a chocolate dip.",
-        "examples": [
-          "We shared an order of churros with chocolate sauce.",
-          "The churro stand at the fair always has a long line."
-        ],
-        "forms": [
-          "churros"
-        ],
-        "wordFamily": [
-          {
-            "word": "cinnamon sugar",
-            "pos": "noun",
-            "chinese": "肉桂糖"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自西班牙语 churro，相传因形状像当地 churra 羊的角而得名；经墨西哥传遍美洲，在美国的游乐场、球场和迪士尼乐园里是国民级小吃，常配肉桂糖和巧克力酱。",
-        "mnemonic": "churro 的画面是『撒满肉桂糖的金黄长条』：在美国集市上排队买的那根热乎油条状甜点就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Churro' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；美国集市、影院和主题乐园的高频小吃，复数 churros 最常见。"
-        },
+        "translation": "吉事果；西班牙油条",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "源自西班牙语，但已完全融入美国日常饮食词汇，美英菜单上都直接写 churro。",
+          "explanation": "Yes — 'churro' is the standard American word for this fried cinnamon-sugar pastry, familiar from Mexican bakeries, theme parks, stadiums, and wholesale stores.",
           "evidence": [
-            "美国游乐场和球场小吃摊的常驻品种 churros",
-            "美式发音 /ˈtʃʊroʊ/，ch 读 /tʃ/"
+            "Borrowed from Spanish and fully naturalized in US English; Americans rarely know another name for it.",
+            "Commonly sold at Disneyland, ballparks, Costco food courts, and Mexican panaderías.",
+            "Plural is simply 'churros'.",
+            "Americans usually anglicize the Spanish trilled r into an American r."
           ]
         },
+        "terms": [
+          {
+            "term": "churro",
+            "chinese": "吉事果；西班牙油条",
+            "ipa": "/ˈtʃʊroʊ/",
+            "originalMeaning": "A long stick of fried dough with ridges, piped from a star-shaped nozzle, crisp outside and soft inside, rolled in cinnamon sugar and often dipped in chocolate.",
+            "synonyms": [
+              "fried dough stick"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We bought warm churros from a cart outside the stadium.",
+              "The taqueria serves churros with a little cup of chocolate for dipping."
+            ],
+            "historicalEvolution": "From Spanish 'churro'. One common theory links it to the horns of the Churra sheep of Spain, which the ridged dough resembles, but the origin is uncertain. It reached American English through Mexican and Spanish cooking and became widespread in the late 20th century."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃʊ roʊ",
-          "fastIpa": "ˈtʃʊroʊ",
-          "notes": "重音在第一音节；ch 读 /tʃ/，-ro 读 /roʊ/ 带 r 音，别读成『出肉』。"
+          "slowIpa": "/ˈtʃʊ.roʊ/",
+          "fastIpa": "/ˈtʃʊroʊ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: CHOO-roh. Begin with a strong 'ch' as in 'church', use the short vowel of 'book' (many speakers also say 'CHUR-oh'), and use an American r rather than a trill.",
+          "fastSpeechFeatures": [
+            "The r links the two vowels smoothly with no break: /ˈtʃʊroʊ/.",
+            "In the plural the s is voiced: 'churros' /ˈtʃʊroʊz/."
+          ],
+          "intonationAndChunking": "In 'churros and CHOColate' the second noun usually takes the main fall; alone, stress CHU.",
+          "keyDifference": "Keep the first sound a clear 'ch', not 'ts' or 'sh', and end with the glide /oʊ/ rather than a flat 'o'."
         },
-        "usageNotes": "⚠️ 海报标音 ['tt-roō] 系乱码式自创记音，已重标为 ˈtʃʊroʊ。中文也常称它『西班牙油条』；海报 gloss『吉事果』是其常见商品名。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "churro",
+              "explanation": "Plural 'churros': 'a bag of churros', 'two churros'. Often modified by filling or topping: 'cream-filled churros', 'cinnamon-sugar churros'. Used as a modifier: 'churro stand', 'churro bites'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo at an outdoor fair: a vendor lifts long ridged golden churros from hot oil and rolls them in cinnamon sugar while a customer waits with a small cup of chocolate dip, medium close-up, bright daylight; no text, signs with lettering, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈtʃʊroʊ/"
       }
     },
     {
       "id": "08",
       "word": "mousse",
       "chinese": "慕斯",
-      "ipa": "mus",
+      "ipa": "/mus/",
       "image": "vocab/desserts/08.webp",
       "analysis": {
-        "sense": "A light, airy dessert made by folding whipped cream or beaten egg whites into chocolate, fruit, or other flavorings.",
-        "definition": "A chilled dessert with a foamy, melt-in-the-mouth texture, most famously chocolate mousse, set with whipped cream or egg whites.",
-        "examples": [
-          "The chocolate mousse was rich but incredibly light.",
-          "For dessert we had a mango mousse."
-        ],
-        "forms": [
-          "mousses"
-        ],
-        "wordFamily": [
-          {
-            "word": "moussey",
-            "pos": "adjective",
-            "chinese": "慕斯般轻盈的"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "mouse",
-          "moose"
-        ],
-        "history": "源自法语 mousse（泡沫），本义就是『一团泡沫』；法式厨师把打发的奶油和蛋清折进巧克力里，得到这种入口即化的甜点，20 世纪传入美国后成为餐厅甜点的常客。",
-        "mnemonic": "mousse 在法语里就是『泡沫』：一勺下去全是空气感，记住『泡沫做的甜点』就对了。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Mousse' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "菜单词，语气中性；chocolate mousse 是最经典的搭配。"
-        },
+        "translation": "慕斯",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国餐厅菜单上 chocolate mousse 是标准甜点。",
+          "explanation": "Yes — Americans use 'mousse' for this light, airy chilled dessert, most often in 'chocolate mousse'.",
           "evidence": [
-            "美国餐厅菜单常见 chocolate mousse",
-            "美式发音单音节 /mus/，与 moose 同音"
+            "Common on American restaurant menus and in grocery-store dessert cups ('chocolate mousse', 'lemon mousse').",
+            "Pronounced exactly like 'moose' the animal, which Americans sometimes joke about.",
+            "Also used for savory dishes ('salmon mousse') and for a foamy hair-styling product.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "mousse",
+            "chinese": "慕斯",
+            "ipa": "/mus/",
+            "originalMeaning": "A chilled dessert with a light, foamy texture made by folding whipped cream or beaten egg whites into a flavored base such as chocolate or fruit purée.",
+            "synonyms": [
+              "whip",
+              "Bavarian cream"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The dessert menu has a dark chocolate mousse topped with raspberries.",
+              "I made a quick strawberry mousse in glasses the night before the party."
+            ],
+            "historicalEvolution": "From French 'mousse' (foam, froth), probably from Late Latin 'mulsa', a honey-and-water drink, though the link is uncertain. English used it for frothy dishes from the late 1800s; the hair-product sense came in the 1980s."
+          },
+          {
+            "term": "chocolate mousse",
+            "chinese": "巧克力慕斯",
+            "ipa": "/ˈtʃɔklət ˈmus/",
+            "originalMeaning": "The classic version of the dessert: melted chocolate lightened with whipped cream or beaten egg whites, chilled until set but still airy.",
+            "synonyms": [
+              "mousse au chocolat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The chocolate mousse came in a small glass jar with a dollop of whipped cream.",
+              "Julia Child's chocolate mousse recipe is still a favorite at dinner parties."
+            ],
+            "historicalEvolution": "French 'mousse au chocolat' became popular in France in the 1800s and spread in the US in the mid-20th century, helped by cookbooks such as Julia Child's 'Mastering the Art of French Cooking' (1961)."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "mus",
-          "fastIpa": "mus",
-          "notes": "只有一个音节；ou 读长音 /u/，与 mouse 的 /aʊ/ 完全不同，别混。"
+          "slowIpa": "/mus/",
+          "fastIpa": "/mus/",
+          "carefulSpeakerGuide": "One syllable: MOOSS, the same as the animal 'moose'. Long tense 'oo' as in 'food', then a clear voiceless s, not z.",
+          "fastSpeechFeatures": [
+            "In 'chocolate mousse' the t of 'chocolate' is often unreleased or glottalized before m: /ˈtʃɔklət̚ ˈmus/.",
+            "The final s links into a following vowel: 'mousse and berries' /ˈmu sən ˈbɛriz/."
+          ],
+          "intonationAndChunking": "In 'chocolate MOUSSE' both words are stressed, with the main fall on 'mousse'.",
+          "keyDifference": "End with a voiceless s; do not say 'mooz' or add a vowel ('moo-suh')."
         },
-        "usageNotes": "mousse 与 mouse（老鼠）拼写只差一个 s，发音差在元音：mousse 读 /mus/，mouse 读 /maʊs/——点单时读错会闹笑话。发胶义的 mousse 是同一词的另一用法。"
+        "grammar": {
+          "structure": "Noun (uncountable; countable for kinds or servings)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "mousse",
+              "explanation": "Uncountable for the food ('Have some mousse'), countable for types or individual portions ('The bakery makes three mousses', 'two chocolate mousses, please'). The plural is 'mousses' /ˈmusɪz/."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a glass cup of airy dark chocolate mousse topped with fresh raspberries and a mint leaf on a wooden table, a spoon lifting a soft spoonful to show its foamy texture, soft natural side light, shallow depth of field; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/mus/"
       }
     },
     {
       "id": "09",
       "word": "tiramisu",
       "chinese": "提拉米苏",
-      "ipa": "ˌtɪrəmiˈsu",
+      "ipa": "/ˌtɪrəˈmisu/",
       "image": "vocab/desserts/09.webp",
       "analysis": {
-        "sense": "An Italian coffee-flavored dessert of ladyfinger biscuits soaked in espresso, layered with mascarpone cream and dusted with cocoa.",
-        "definition": "A chilled layered dessert from Italy: espresso-soaked ladyfingers, sweet mascarpone cream, and a cocoa topping, served in squares or cups.",
-        "examples": [
-          "A slice of tiramisu is the perfect end to an Italian dinner.",
-          "This cafe makes its tiramisu fresh every morning."
-        ],
-        "forms": [
-          "tiramisus"
-        ],
-        "wordFamily": [
-          {
-            "word": "mascarpone",
-            "pos": "noun",
-            "chinese": "马斯卡彭奶酪"
-          },
-          {
-            "word": "ladyfinger",
-            "pos": "noun",
-            "chinese": "手指饼干"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "panna cotta"
-        ],
-        "history": "源自意大利语 tirami sù（把我拉起来、让我振作），因含咖啡和可可、吃完提神而得名；20 世纪下半叶从意大利威尼托传遍世界，是美国意式餐厅菜单上的头号甜点。",
-        "mnemonic": "tiramisu 的原义是『把我拉起来』：咖啡因和糖一起把人从困倦里拉起来，词义自带故事。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Tiramisu' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "餐厅菜单词，语气中性；在美国几乎所有意式餐厅都有供应。"
-        },
+        "translation": "提拉米苏",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "意大利借词，已完全进入美式英语菜单词汇，美英通用。",
+          "explanation": "Yes — 'tiramisu' is the normal American name for this Italian layered coffee dessert, a fixture of Italian-American restaurant menus.",
           "evidence": [
-            "美国意式餐厅菜单的标配甜点 tiramisu",
-            "美式发音 /ˌtɪrəmiˈsu/，重音在最后一节"
+            "Appears on most Italian restaurant dessert menus in the US and in grocery-store bakery cases.",
+            "American pronunciation varies: tir-uh-MEE-soo and tir-uh-mee-SOO are both common.",
+            "Usually written without an accent in the US; the Italian spelling is 'tiramisù'.",
+            "Popular in the US since the late 1980s."
           ]
         },
+        "terms": [
+          {
+            "term": "tiramisu",
+            "chinese": "提拉米苏",
+            "ipa": "/ˌtɪrəˈmisu/",
+            "originalMeaning": "An Italian dessert of ladyfingers dipped in espresso, layered with a sweet cream of mascarpone cheese and eggs, chilled, and dusted with cocoa powder.",
+            "synonyms": [
+              "Italian trifle"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We ordered one tiramisu and two forks to share.",
+              "She makes tiramisu the day before so the ladyfingers soak up the coffee."
+            ],
+            "historicalEvolution": "From Italian 'tira mi sù', literally 'pick me up', likely a nod to its coffee and sugar. It seems to have been created in the Veneto or Friuli region of Italy in the 1960s or 1970s, though several towns claim it; it entered American English in the 1980s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌtɪ rə mi ˈsu",
-          "fastIpa": "ˌtɪrəmiˈsu",
-          "notes": "重音在最后一音节 -su；开头的 ti 读 /tɪ/ 带 r 音，别按海报标音读出双 t。"
+          "slowIpa": "/ˌtɪ.rə.ˈmi.su/",
+          "fastIpa": "/ˌtɪrəˈmisu/",
+          "carefulSpeakerGuide": "Four syllables: tir-uh-MEE-soo, main stress on MEE (tir-uh-mee-SOO is also common). The second syllable is a weak schwa; the first uses the short vowel of 'sit'.",
+          "fastSpeechFeatures": [
+            "The unstressed 'ra' reduces to a schwa: /tɪrə/.",
+            "The final vowel stays a full long /u/ rather than shortening."
+          ],
+          "intonationAndChunking": "In 'a slice of tiramisu' the main stress lands on MEE (or SOO): 'a SLICE of tira-MI-su'.",
+          "keyDifference": "Reduce the second syllable to a quick 'uh' and keep a single clear stress; do not give all four syllables equal weight."
         },
-        "usageNotes": "⚠️ 海报标音 [ˌttrami'su:] 开头多写一个 t 且丢了弱读音节，已按美式重标为 ˌtɪrəmiˈsu。注意拼写是 tiramisu，一个词、结尾没有多余字母。"
+        "grammar": {
+          "structure": "Noun (uncountable; countable for servings)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "tiramisu",
+              "explanation": "Uncountable for the dessert ('a piece of tiramisu', 'some tiramisu'); countable for portions when ordering ('two tiramisus, please'). Also a modifier: 'tiramisu cake', 'tiramisu flavor'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a square slice of tiramisu on a small white plate showing distinct layers of coffee-soaked ladyfingers and mascarpone cream under a cocoa dusting, an espresso cup beside it on a trattoria table, warm evening light; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˌtɪrəˈmisu/"
       }
     },
     {
       "id": "10",
       "word": "soufflé",
       "chinese": "舒芙蕾",
-      "ipa": "suˈfleɪ",
+      "ipa": "/suˈfleɪ/",
       "image": "vocab/desserts/10.webp",
       "analysis": {
-        "sense": "A light baked dish made with egg yolks and beaten egg whites, served as a sweet dessert or a savory main, famous for rising high and falling fast.",
-        "definition": "A delicate baked egg dish that puffs up in the oven; the dessert version is sweetened and flavored with chocolate, lemon, or fruit and must be served at once.",
-        "examples": [
-          "Order the chocolate soufflé — it takes twenty minutes to bake.",
-          "Her lemon soufflé rose beautifully."
-        ],
-        "forms": [
-          "soufflés"
-        ],
-        "wordFamily": [
-          {
-            "word": "soufflé dish",
-            "pos": "noun",
-            "chinese": "舒芙蕾烤盅"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [],
-        "history": "源自法语 soufflé，是 souffler（吹气）的过去分词，字面是『被吹起来的』；打发的蛋白在烤箱里膨胀，把这道点心顶得高高的，出炉几分钟就会塌，所以餐厅总提醒趁热吃。",
-        "mnemonic": "soufflé 的法语原义是『吹起来的』：蛋白像气球一样把蛋糕顶起来——出炉就塌，动作要快。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Soufflé' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "中性",
-          "explanation": "餐厅菜单词，略显精致；美国高档餐厅常需提前点、现烤现上。"
-        },
+        "translation": "舒芙蕾；蛋奶酥",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "法语借词，美英通用；美国餐厅菜单上直接写 soufflé，重音符号常保留。",
+          "explanation": "Yes — Americans use 'soufflé' for this puffed baked egg dish, often written 'souffle' without the accent.",
           "evidence": [
-            "美国法式餐厅菜单常见 chocolate soufflé",
-            "美式发音 /suˈfleɪ/，重音在第二音节"
+            "Found on upscale American menus as 'chocolate soufflé' or 'Grand Marnier soufflé', often with a note that it takes 20 minutes.",
+            "Also used for savory versions such as 'cheese soufflé'.",
+            "Americans use it as a byword for something that collapses easily: 'It fell like a soufflé'.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "soufflé",
+            "chinese": "舒芙蕾；蛋奶酥",
+            "ipa": "/suˈfleɪ/",
+            "originalMeaning": "A light baked dish made by folding stiffly beaten egg whites into a flavored base, which puffs up high in the oven and sinks soon after; sweet or savory.",
+            "synonyms": [
+              "baked mousse",
+              "puffed custard"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Order the chocolate soufflé when you sit down; it takes twenty-five minutes.",
+              "My cheese soufflé collapsed the moment I opened the oven door."
+            ],
+            "historicalEvolution": "From French 'soufflé', the past participle of 'souffler' (to blow, to puff up), from Latin 'sufflare'. The dish was developed by French cooks in the 1700s and the word appears in English in the early 1800s."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "su ˈfleɪ",
-          "fastIpa": "suˈfleɪ",
-          "notes": "重音在第二音节；souf- 读 /su/ 长音，-flé 读 /fleɪ/。"
+          "slowIpa": "/su.ˈfleɪ/",
+          "fastIpa": "/suˈfleɪ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: soo-FLAY. Keep the 'fl' cluster tight, with a clear light l, and end on the glide 'ay'.",
+          "fastSpeechFeatures": [
+            "The first vowel may shorten slightly in fast speech but stays /u/: /suˈfleɪ/.",
+            "In 'a chocolate soufflé' the t of chocolate is unreleased before s: /ˈtʃɔklət̚ suˈfleɪ/."
+          ],
+          "intonationAndChunking": "In 'a cheese souf-FLÉ' or 'chocolate souf-FLÉ' the main fall goes on FLAY.",
+          "keyDifference": "Stress the second syllable, soo-FLAY, and do not drop the l or say 'soo-fay'."
         },
-        "usageNotes": "⚠️ 海报标音 ['su:flei] 把重音标在第一音节，已按美式重标为 suˈfleɪ（重音在后）。拼写中的 é 在美式菜单里常保留，也可写作 souffle。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "soufflé",
+              "explanation": "Plural 'soufflés'. Usually countable: 'a chocolate soufflé', 'individual soufflés'. The verbs are 'rise' and 'fall' or 'collapse': 'The soufflé rose beautifully'. Related noun: 'soufflé dish' (the straight-sided baking dish)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a tall golden chocolate soufflé rising above its white ramekin, dusted with powdered sugar, being set on a restaurant table by a server, steam visible, warm low light, shallow depth of field; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/suˈfleɪ/"
       }
     },
     {
       "id": "11",
       "word": "waffle",
       "chinese": "华夫饼",
-      "ipa": "ˈwɑfəl",
+      "ipa": "/ˈwɑfəɫ/",
       "image": "vocab/desserts/11.webp",
       "analysis": {
-        "sense": "A crisp batter cake cooked in a patterned iron that gives it a grid of squares, eaten for breakfast or as a dessert base.",
-        "definition": "A gridded, crisp-edged cake made from batter pressed in a waffle iron, served with syrup, fruit, or ice cream; a diner breakfast staple in the US.",
-        "examples": [
-          "Chicken and waffles is a classic Southern combo.",
-          "She topped her waffle with berries and whipped cream."
-        ],
-        "forms": [
-          "waffles"
-        ],
-        "wordFamily": [
-          {
-            "word": "waffle iron",
-            "pos": "noun",
-            "chinese": "华夫饼机"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "wafer"
-        ],
-        "history": "源自荷兰语 wafel，与 wafer（薄脆饼）同源，指蜂窝格纹的烤饼；由荷兰移民带到北美，美国人又加上枫糖浆、炸鸡等本土吃法，成为早餐馆的标志食品。",
-        "mnemonic": "waffle 的记忆点是表面的格子：像蜂窝一样的方格纹，就是它和 pancake 最大的区别。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Waffle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；美式早餐语境里与 pancake 并列出现。"
-        },
+        "translation": "华夫饼；格子松饼",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；但 chicken and waffles、早餐馆 waffle 是很有代表性的美式吃法。",
+          "status": "american",
+          "explanation": "Yes — 'waffle' is the everyday American word for this gridded batter cake, a breakfast staple at diners and at home.",
           "evidence": [
-            "美国早餐馆菜单必备 waffle",
-            "美式发音 /ˈwɑfəl/，a 读 /ɑ/"
+            "Americans eat waffles for breakfast with butter and maple syrup; chains like Waffle House and frozen brands like Eggo make the word universal.",
+            "Americans also say 'Belgian waffle' for the thicker, deeper-pocketed kind.",
+            "As a verb, American English commonly uses 'waffle' for being indecisive ('waffle on an issue'); British English uses it more for talking at length without saying much.",
+            "Dishes like 'chicken and waffles' are distinctively American."
           ]
         },
+        "terms": [
+          {
+            "term": "waffle",
+            "chinese": "华夫饼；格子松饼",
+            "ipa": "/ˈwɑfəl/",
+            "originalMeaning": "A crisp cake made by cooking batter between two hot, hinged plates with a grid pattern, leaving square pockets on both sides; eaten with syrup, fruit, or ice cream.",
+            "synonyms": [
+              "Belgian waffle",
+              "gaufre"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We make waffles every Saturday and drown them in maple syrup.",
+              "The food truck serves fried chicken on a waffle with hot honey."
+            ],
+            "historicalEvolution": "From Dutch 'wafel', related to 'wafer' and to the idea of a honeycomb pattern. Dutch settlers brought the word to colonial America in the 1700s; Belgian waffles became popular in the US after the 1964 New York World's Fair."
+          },
+          {
+            "term": "waffle iron",
+            "chinese": "华夫饼机",
+            "ipa": "/ˈwɑfəl ˌaɪɚn/",
+            "originalMeaning": "A hinged cooking appliance with two patterned metal plates that heat batter into a waffle; now usually electric.",
+            "synonyms": [
+              "waffle maker"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Spray the waffle iron with oil so the batter doesn't stick.",
+              "We got a waffle iron as a wedding gift and actually use it every week."
+            ],
+            "historicalEvolution": "Hand-held waffle irons were used over open fires in Europe from the Middle Ages. In the US, Cornelius Swartwout patented a stovetop waffle iron in 1869, and electric models followed in the early 1900s."
+          },
+          {
+            "term": "waffle on",
+            "chinese": "犹豫不决；摇摆不定",
+            "ipa": "/ˈwɑfəl ɑn/",
+            "originalMeaning": "In American usage, to keep changing your position or avoid making a clear decision about an issue; in British usage, to talk or write at length without saying much.",
+            "synonyms": [
+              "flip-flop",
+              "vacillate",
+              "hedge",
+              "dither"
+            ],
+            "antonyms": [
+              "commit",
+              "take a stand"
+            ],
+            "examples": [
+              "The senator has waffled on gun control for years.",
+              "Stop waffling on the date and just book the flights."
+            ],
+            "historicalEvolution": "This verb is unrelated to the food: it comes from an older dialect verb 'waff' (to yelp like a small dog), which by the 1800s meant to talk foolishly. The American sense of vacillating developed in the 20th century, especially in political reporting."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈwɑ fəl",
-          "fastIpa": "ˈwɑfəl",
-          "notes": "重音在第一音节；a 读 /ɑ/ 不是 /æ/，词尾 -fle 读 /fəl/ 弱化。"
+          "slowIpa": "/ˈwɑ.fəl/",
+          "fastIpa": "/ˈwɑfəɫ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: WAH-fuhl. Start with rounded lips for w (not v), use the open 'ah' vowel of 'father' (some Americans say 'aw'), and end in a dark l.",
+          "fastSpeechFeatures": [
+            "The second syllable is often a syllabic l: /ˈwɑfl̩/.",
+            "Final l is dark, with the tongue back: /ˈwɑfəɫ/."
+          ],
+          "intonationAndChunking": "Compounds stress the first part: 'WAFfle iron', 'WAFfle cone'; in 'chicken and WAFfles' the last noun takes the main fall.",
+          "keyDifference": "Use a true w with rounded lips, not v, and make the final l audible rather than turning it into 'o' (not 'wa-fo')."
         },
-        "usageNotes": "⚠️ 海报标音 ['wa.fl] 的 a 不准确，已重标为 ˈwɑfəl。waffle 作动词还有『摇摆不定、含糊其辞』义，美式英语同样常用，本卡只收食物义；与薄脆的 wafer 别混。"
+        "grammar": {
+          "structure": "Countable noun; also an intransitive verb",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "waffle",
+              "explanation": "Plural 'waffles': 'a stack of waffles'. Used as a modifier: 'waffle cone', 'waffle fries' (lattice-cut fries), 'waffle-knit'. As a verb (unrelated meaning), 'waffle, waffled, waffling', often with 'on' or 'about': 'He waffled about the offer'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo at a diner breakfast table: a golden Belgian waffle with deep square pockets topped with butter, strawberries, and syrup being poured from a small pitcher, a mug of coffee nearby, morning window light, close-up; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈwɑfəɫ/"
       }
     },
     {
       "id": "12",
       "word": "croissant",
       "chinese": "牛角面包",
-      "ipa": "krəˈsɑnt",
+      "ipa": "/krəˈsɑnt/",
       "image": "vocab/desserts/12.webp",
       "analysis": {
-        "sense": "A flaky, buttery pastry shaped like a crescent, made of layered yeast dough, eaten for breakfast or as a light snack.",
-        "definition": "A crescent-shaped French pastry with dozens of crisp, buttery layers; in the US it is a bakery and coffee-shop breakfast staple and a sandwich base.",
-        "examples": [
-          "I'll have a butter croissant and a latte.",
-          "She made sandwiches on fresh croissants."
-        ],
-        "forms": [
-          "croissants"
-        ],
-        "wordFamily": [
-          {
-            "word": "crescent",
-            "pos": "noun",
-            "chinese": "新月形"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "crescent"
-        ],
-        "history": "源自法语 croissant（新月），因弯月造型得名；这种千层酥皮面包经法国传遍世界，在美国被咖啡馆发扬光大，还衍生出杏仁、巧克力等夹心版本。",
-        "mnemonic": "croissant 在法语里就是『新月』：弯弯的月亮形状 + 一层层的酥皮，看到形状就想起词。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Croissant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "咖啡馆和面包房日常词；美国人常把法语发音简化为 /krəˈsɑnt/。"
-        },
+        "translation": "牛角面包；可颂",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "法语借词，美英通用；美式发音已本土化，不照搬法语鼻化音。",
+          "explanation": "Yes — 'croissant' is the standard American word for this crescent-shaped flaky pastry, sold in bakeries, coffee shops, and as a sandwich bread.",
           "evidence": [
-            "美国咖啡馆点单常说 a butter croissant",
-            "美式简化发音 /krəˈsɑnt/ 是日常标准"
+            "Most Americans say kruh-SAHNT with a pronounced t; the French-style krwah-SAHN can sound affected in casual speech.",
+            "American chains sell 'croissant sandwiches' and 'breakfast croissants' with egg and cheese.",
+            "Variants on American menus: 'almond croissant', 'chocolate croissant' (French 'pain au chocolat').",
+            "Same word in British English."
           ]
         },
+        "terms": [
+          {
+            "term": "croissant",
+            "chinese": "牛角面包；可颂",
+            "ipa": "/krəˈsɑnt/",
+            "originalMeaning": "A rich, flaky, crescent-shaped pastry made from yeast dough folded many times with butter so it bakes into thin crisp layers.",
+            "synonyms": [
+              "French pastry",
+              "viennoiserie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I grabbed a coffee and an almond croissant on my way to the train.",
+              "The café makes its breakfast sandwich on a croissant instead of a bagel."
+            ],
+            "historicalEvolution": "French 'croissant' means 'crescent', from the present participle of 'croître' (to grow), describing the waxing moon. Its ancestor is the Austrian 'kipferl'; the laminated-dough croissant developed in France in the 1800s and early 1900s. Stories tying it to a siege of Vienna are legends."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "krə ˈsɑnt",
-          "fastIpa": "krəˈsɑnt",
-          "notes": "重音在第二音节；开头 croi- 弱读 /krə/，-ssant 读 /sɑnt/，不要读出法语鼻音。"
+          "slowIpa": "/krə.ˈsɑnt/",
+          "fastIpa": "/krəˈsɑnt/",
+          "carefulSpeakerGuide": "Two syllables, stress on the second: kruh-SAHNT. The first syllable is a quick weak 'kruh'; the second has the open 'ah' vowel and ends with n and a light t.",
+          "fastSpeechFeatures": [
+            "The final t is often unreleased or dropped before a consonant: 'croissant sandwich' sounds like /krəˈsɑn ˈsænwɪtʃ/.",
+            "The first vowel reduces to schwa: /krə/."
+          ],
+          "intonationAndChunking": "In 'an ALmond croissant' or 'a chocolate croiSSANT' the main stress depends on contrast; alone, stress SAHNT.",
+          "keyDifference": "Stress the second syllable and reduce the first to 'kruh'; do not say 'CROSS-ant' with stress on the first syllable."
         },
-        "usageNotes": "⚠️ 海报标音 ['krwa'sāñ] 带法语式鼻化符号 ñ，不合美式读法，已重标为 krəˈsɑnt。它严格说是酥皮面包，在美国多作早餐，本帖把它归入甜品类。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "croissant",
+              "explanation": "Plural 'croissants'. Modified by flavor or filling: 'a butter croissant', 'a ham and cheese croissant'. Used as a modifier: 'croissant dough', 'croissant sandwich'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo at a bakery counter in the morning: a barista slides a golden flaky croissant on a small plate next to a latte toward a customer, flakes visible on the plate, soft natural window light, medium close-up; no text, signs with lettering, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/krəˈsɑnt/"
       }
     },
     {
       "id": "13",
       "word": "chocolate",
       "chinese": "巧克力",
-      "ipa": "ˈtʃɔklət",
+      "ipa": "/ˈtʃɑklət/",
       "image": "vocab/desserts/13.webp",
       "analysis": {
-        "sense": "A sweet food made from roasted cacao beans, eaten as bars and candies or used to flavor cakes, drinks, and desserts.",
-        "definition": "The beloved brown sweet made from cacao, sold as bars, chips, and drinks; also the flavor itself, and a rich brown color.",
-        "examples": [
-          "A box of chocolates is a classic Valentine's gift.",
-          "Hot chocolate with marshmallows is perfect in winter."
-        ],
-        "forms": [
-          "chocolates"
-        ],
-        "wordFamily": [
-          {
-            "word": "chocolaty",
-            "pos": "adjective",
-            "chinese": "巧克力味浓的"
-          },
-          {
-            "word": "chocolatier",
-            "pos": "noun",
-            "chinese": "巧克力师"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cocoa"
-        ],
-        "history": "源自纳瓦特尔语 chocolatl（巧克力饮），经西班牙语 chocolate 进入欧洲语言；原是中美洲的苦味饮品，加糖并工业化后风靡全球，美国的好时等品牌把它做成了大众零食。",
-        "mnemonic": "chocolate 的老家在中美洲的 chocolatl：从祭祀苦饮到情人节礼盒，这个词一路甜过来。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Chocolate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；可作名词、口味名和颜色名（chocolate brown）。"
-        },
+        "translation": "巧克力",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用；美国巧克力文化（Hershey's、hot chocolate）是其日常语境的重要部分。",
+          "explanation": "Yes — 'chocolate' is the universal American word for the food made from cacao; Americans also often say 'candy bar' for a packaged chocolate bar.",
           "evidence": [
-            "美国人冬天常喝 hot chocolate",
-            "美式口语常读两音节 /ˈtʃɔklət/"
+            "Americans usually say it in two syllables, CHAWK-lit, not three.",
+            "In the US a Hershey's or Snickers is commonly called a 'candy bar'; 'chocolate bar' is also used, especially for plain chocolate.",
+            "Common American collocations: 'hot chocolate', 'chocolate chip cookies', 'chocolate milk'.",
+            "Shared with British English, though Britain uses 'sweets' where the US says 'candy'."
           ]
         },
+        "terms": [
+          {
+            "term": "chocolate",
+            "chinese": "巧克力",
+            "ipa": "/ˈtʃɔklət/",
+            "originalMeaning": "A food made from roasted and ground cacao beans, usually sweetened, eaten as bars or candies and used to flavor desserts and drinks; also its flavor and color.",
+            "synonyms": [
+              "cocoa",
+              "cacao"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I keep a bar of dark chocolate in my desk drawer for emergencies.",
+              "Do you want chocolate or vanilla frosting on the cupcakes?"
+            ],
+            "historicalEvolution": "Via Spanish 'chocolate' from Nahuatl, the language of the Aztecs; the exact source word is debated ('xocolatl' is often cited but not well attested). It meant a bitter cacao drink, and the solid sweetened bar developed in Europe in the 1800s."
+          },
+          {
+            "term": "hot chocolate",
+            "chinese": "热巧克力",
+            "ipa": "/ˌhɑt ˈtʃɔklət/",
+            "originalMeaning": "A warm drink made with chocolate or cocoa powder, milk or water, and sugar, often topped with whipped cream or marshmallows.",
+            "synonyms": [
+              "hot cocoa",
+              "cocoa"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After sledding, the kids warmed up with mugs of hot chocolate and marshmallows.",
+              "Starbucks has a peppermint hot chocolate every winter."
+            ],
+            "historicalEvolution": "Drinking chocolate came to Europe from Mesoamerica in the 1500s and was the main way chocolate was consumed for centuries. 'Hot chocolate' and 'hot cocoa' are used almost interchangeably in the US today."
+          },
+          {
+            "term": "dark chocolate",
+            "chinese": "黑巧克力",
+            "ipa": "/ˌdɑrk ˈtʃɔklət/",
+            "originalMeaning": "Chocolate with a high percentage of cacao and little or no milk, less sweet and more bitter than milk chocolate.",
+            "synonyms": [
+              "bittersweet chocolate",
+              "semisweet chocolate"
+            ],
+            "antonyms": [
+              "milk chocolate",
+              "white chocolate"
+            ],
+            "examples": [
+              "This bar is 85 percent dark chocolate, so it's pretty bitter.",
+              "My doctor said a square of dark chocolate a day is fine."
+            ],
+            "historicalEvolution": "Plain chocolate was originally all 'dark'; the term became necessary after Swiss chocolatiers invented milk chocolate in the 1870s. US labels also use 'semisweet' and 'bittersweet' for dark chocolate."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃɔk lət",
-          "fastIpa": "ˈtʃɔklət",
-          "notes": "口语里通常读两音节 /ˈtʃɔklət/，中间的 o 弱化消失；重音在第一音节。"
+          "slowIpa": "/ˈtʃɔk.lət/",
+          "fastIpa": "/ˈtʃɑklət/",
+          "carefulSpeakerGuide": "Usually two syllables, stress on the first: CHAWK-lit (three-syllable CHAW-kuh-lit also exists but is less common). The second syllable is a weak schwa, and the final t is light.",
+          "fastSpeechFeatures": [
+            "The middle vowel is dropped: three syllables become two, /ˈtʃɔklət/.",
+            "Many Americans with the cot-caught merger say /ˈtʃɑklət/.",
+            "Final t is often glottalized or unreleased before a consonant: 'chocolate chip' /ˈtʃɑklət̚ tʃɪp/."
+          ],
+          "intonationAndChunking": "In compounds and phrases: 'hot CHOColate', 'CHOColate chip cookies', 'dark CHOColate'.",
+          "keyDifference": "Say it in two syllables, CHAWK-lit, with a weak second vowel; do not pronounce every letter as 'cho-co-late' with a full 'late'."
         },
-        "usageNotes": "⚠️ 海报标音 ['tjrklat] 把 ch 写成 tj 且丢了元音，已重标为 ˈtʃɔklət。注意 cocoa 是可可（粉/饮），chocolate 是成品巧克力，两者别混。"
+        "grammar": {
+          "structure": "Noun (uncountable; countable for individual candies); also an adjective-like modifier",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "chocolate",
+              "explanation": "Uncountable for the substance ('a bar of chocolate', 'a piece of chocolate'); countable for individual filled candies ('a box of chocolates'). Very common as a modifier: 'chocolate cake', 'chocolate milk'. Related: 'chocolatey' (adjective), 'chocolatier' (maker)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a person breaking a thick bar of dark chocolate into squares on a wooden board, scattered cacao nibs and a few whole cacao pods beside it, soft natural side light, close-up; no text, letters, wrappers with writing, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈtʃɑklət/"
       }
     },
     {
       "id": "14",
       "word": "pudding",
       "chinese": "布丁",
-      "ipa": "ˈpʊdɪŋ",
+      "ipa": "/ˈpʊɾɪŋ/",
       "image": "vocab/desserts/14.webp",
       "analysis": {
-        "sense": "In American English, a soft, creamy cooked dessert, usually made with milk, sugar, and flavorings like chocolate or vanilla, eaten with a spoon.",
-        "definition": "A spoonable, custard-like dessert served chilled in cups; classic American flavors include chocolate, vanilla, tapioca, and rice pudding.",
-        "examples": [
-          "The kids each got a chocolate pudding cup.",
-          "Banana pudding is a Southern favorite."
-        ],
-        "forms": [
-          "puddings"
-        ],
-        "wordFamily": [
-          {
-            "word": "pudding cup",
-            "pos": "noun",
-            "chinese": "布丁杯"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "custard"
-        ],
-        "history": "源自古法语 boudin（香肠）一脉的词，原指咸味蒸煮食物；在美国英语里词义收窄，专指奶制、勺吃的软嫩甜点，如巧克力布丁和香蕉布丁，英式泛指甜点的用法不在本卡范围。",
-        "mnemonic": "pudding 在美国的画面是『小杯子里颤巍巍的奶冻』：拿勺子挖着吃的那杯，就是美式 pudding。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Pudding' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；美国超市里 pudding cup 是儿童零食的经典品类。"
-        },
+        "translation": "布丁",
         "americanEnglish": {
           "status": "american",
-          "explanation": "词本身美英共有，但义项分工明显：本卡只收美式义——奶制勺吃甜点；英式把 pudding 泛指餐后甜点、甚至包括约克郡布丁等咸食，那些义项不按美式收。",
+          "explanation": "Yes — in American English 'pudding' means a soft, creamy, spoonable milk dessert, usually chocolate or vanilla; British 'pudding' is broader and can mean any dessert or even savory dishes.",
           "evidence": [
-            "美国超市零食 pudding cups",
-            "南方名点 banana pudding 是美式经典"
+            "Americans buy 'pudding cups' (Snack Pack, Jell-O pudding) and make it from boxed mixes.",
+            "In Britain 'pudding' or 'pud' can mean the dessert course in general, or dishes like Yorkshire pudding and black pudding, which are not sweet.",
+            "Classic American types: chocolate pudding, banana pudding, rice pudding, tapioca pudding, bread pudding.",
+            "The idiom 'the proof is in the pudding' is common in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "pudding",
+            "chinese": "布丁",
+            "ipa": "/ˈpʊdɪŋ/",
+            "originalMeaning": "In American usage, a sweet, soft, creamy dessert made by cooking milk with sugar, a thickener such as cornstarch or eggs, and flavoring, served chilled and eaten with a spoon.",
+            "synonyms": [
+              "custard",
+              "pudding cup"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My mom packed a chocolate pudding cup in my lunch every day.",
+              "The barbecue place has banana pudding with vanilla wafers on top."
+            ],
+            "historicalEvolution": "Middle English 'poding' meant a kind of sausage made in an animal's stomach or intestine; it may come from French 'boudin' (sausage), though the origin is uncertain. It broadened to dishes boiled in a cloth, then to sweet desserts; the creamy milk-dessert sense became dominant in the US in the 1900s."
+          },
+          {
+            "term": "the proof is in the pudding",
+            "chinese": "空谈不如实践；好坏要看结果",
+            "ipa": "/ðə ˈpruf ɪz ɪn ðə ˈpʊdɪŋ/",
+            "originalMeaning": "The real value or quality of something can be judged only by trying it or seeing the results. Shortened from 'the proof of the pudding is in the eating'.",
+            "synonyms": [
+              "results speak for themselves",
+              "seeing is believing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new training program sounds great, but the proof is in the pudding.",
+              "They say this app will save us hours a week; well, the proof is in the pudding."
+            ],
+            "historicalEvolution": "The full proverb, 'the proof of the pudding is in the eating', is recorded from the early 1600s, when 'proof' meant 'test'. The shortened American form became common in the 20th century."
+          },
+          {
+            "term": "rice pudding",
+            "chinese": "米布丁",
+            "ipa": "/ˌraɪs ˈpʊdɪŋ/",
+            "originalMeaning": "A dessert of rice slowly cooked in milk with sugar, often flavored with cinnamon, vanilla, or raisins; served warm or cold.",
+            "synonyms": [
+              "arroz con leche"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The diner's rice pudding comes with a sprinkle of cinnamon on top.",
+              "My grandmother made rice pudding with whatever leftover rice we had."
+            ],
+            "historicalEvolution": "Versions of rice cooked in milk and sugar have existed across Asia, the Middle East, and Europe for centuries. In English the name is recorded from the 1600s, and it remains a classic American diner dessert."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈpʊ dɪŋ",
-          "fastIpa": "ˈpʊdɪŋ",
-          "notes": "重音在第一音节；u 读短音 /ʊ/，-ding 读 /dɪŋ/ 鼻音收尾。"
+          "slowIpa": "/ˈpʊ.dɪŋ/",
+          "fastIpa": "/ˈpʊɾɪŋ/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: PUD-ing. The first vowel is the short vowel of 'put' and 'book', not 'puh' or 'poo'. End with the -ng sound, not n or a hard g.",
+          "fastSpeechFeatures": [
+            "The d between vowels flaps: /ˈpʊɾɪŋ/, sounding close to a quick 'pudding' with a tapped d.",
+            "In casual speech the ending can become /ɪn/: 'puddin'' /ˈpʊɾɪn/."
+          ],
+          "intonationAndChunking": "With a flavor: 'chocolate PUDding', 'BANana pudding'; in the proverb: 'the PROOF is in the PUDding'.",
+          "keyDifference": "Use /ʊ/ as in 'put', not /ʌ/ as in 'but'; 'pudding' does not rhyme with 'budding'."
         },
-        "usageNotes": "⚠️ 海报标音 ['pūdiñ] 用长音 ū 和 ñ，已重标为 ˈpʊdɪŋ。在美国菜单上 pudding 就是布丁本尊；去英国看到 pudding 要先问清是甜点统称还是具体菜品。"
+        "grammar": {
+          "structure": "Noun (uncountable; countable for kinds or servings)",
+          "points": [
+            {
+              "label": "Uncountable noun",
+              "excerpt": "pudding",
+              "explanation": "Uncountable for the food ('some pudding', 'a bowl of pudding'), countable for types or individual cups ('two puddings', 'Christmas puddings'). Modifier uses: 'pudding cup', 'pudding mix'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo at a kitchen table: a child eats creamy chocolate pudding from a small glass cup with a spoon, a few more cups chilling on a tray nearby, soft afternoon window light, medium close-up; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈpʊɾɪŋ/"
       }
     },
     {
       "id": "15",
       "word": "donut",
       "chinese": "甜甜圈",
-      "ipa": "ˈdoʊˌnʌt",
+      "ipa": "/ˈdoʊnət/",
       "image": "vocab/desserts/15.webp",
       "analysis": {
-        "sense": "A ring-shaped (or filled) piece of sweet fried dough, usually glazed, frosted, or dusted with sugar.",
-        "definition": "America's iconic fried-dough ring, sold glazed or frosted in coffee shops everywhere; the simplified spelling of doughnut.",
-        "examples": [
-          "He grabbed a glazed donut and coffee on his way to work.",
-          "The bakery sells a dozen donuts for ten bucks."
-        ],
-        "forms": [
-          "donuts"
-        ],
-        "wordFamily": [
-          {
-            "word": "donut hole",
-            "pos": "noun",
-            "chinese": "甜甜圈球（中心小球）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "bagel"
-        ],
-        "history": "由 dough（面团）加 nut（小团）构成，原拼 doughnut，20 世纪美国连锁店（尤以 Dunkin'）推广简化拼写 donut 后成为美式标准写法之一；甜甜圈与咖啡的搭配是美国通勤文化的符号。",
-        "mnemonic": "donut = dough（面团）做的 nut（小圆团）：记住拼写故事——美国人嫌 doughnut 太长，直接缩成了 donut。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Donut' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；a dozen donuts 是办公室常见福利。"
-        },
+        "translation": "甜甜圈",
         "americanEnglish": {
           "status": "american",
-          "explanation": "donut 这一简化拼写是美式产物，由美国甜甜圈连锁推广并进入日常书写；传统拼写 doughnut 两地都认。",
+          "explanation": "Yes — 'donut' is the common American spelling of 'doughnut', the ring-shaped or filled fried pastry; both spellings are pronounced the same.",
           "evidence": [
-            "美国连锁品牌 Dunkin' Donuts 使用 donut 拼写",
-            "美式发音 /ˈdoʊˌnʌt/"
+            "American chains spell it 'donut' (Dunkin', Krispy Kreme's menus, local donut shops); dictionaries and formal writing still often prefer 'doughnut'.",
+            "British English almost always writes 'doughnut' and often means a jam-filled ball without a hole.",
+            "American types: glazed, frosted, jelly-filled, Boston cream, old-fashioned, crullers.",
+            "The 'donut hole' is a small fried ball sold separately in the US."
           ]
         },
+        "terms": [
+          {
+            "term": "donut",
+            "chinese": "甜甜圈",
+            "ipa": "/ˈdoʊˌnʌt/",
+            "originalMeaning": "A small cake of sweetened dough, usually ring-shaped or filled, deep-fried and then glazed, frosted, or coated with sugar. A simplified spelling of 'doughnut'.",
+            "synonyms": [
+              "doughnut",
+              "cruller"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Whoever is late to the meeting has to bring a dozen donuts.",
+              "I'll take a glazed donut and a medium iced coffee."
+            ],
+            "historicalEvolution": "'Doughnut', literally a 'nut' (small lump) of dough, is recorded in American English in the early 1800s, from Dutch 'olykoek' traditions in New York. The simplified spelling 'donut' appeared around 1900 and spread through chains such as Dunkin' Donuts after 1950."
+          },
+          {
+            "term": "donut hole",
+            "chinese": "甜甜圈球",
+            "ipa": "/ˈdoʊnʌt ˌhoʊl/",
+            "originalMeaning": "A small ball of fried donut dough, originally the piece cut from the center of a ring donut, sold by the box or bag.",
+            "synonyms": [
+              "Munchkin",
+              "Timbit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I brought a box of donut holes for the kids' soccer team.",
+              "Grab a few donut holes from the break room before they're gone."
+            ],
+            "historicalEvolution": "Shops began frying and selling the cut-out centers in the mid-20th century; brand names include Dunkin' 'Munchkins' (1972) and Tim Hortons 'Timbits' in Canada."
+          },
+          {
+            "term": "do donuts",
+            "chinese": "原地漂移转圈",
+            "ipa": "/ˌdu ˈdoʊnʌts/",
+            "originalMeaning": "To spin a car or motorcycle in tight circles, usually on a parking lot, field, or snow, leaving circular tire marks. Informal American slang.",
+            "synonyms": [
+              "spin out",
+              "do circles"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Some kids did donuts in the school parking lot after the first snow.",
+              "He got pulled over for doing donuts in an empty intersection."
+            ],
+            "historicalEvolution": "Named in American slang of the later 20th century for the ring-shaped tire tracks, which resemble a donut. The exact first use is uncertain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈdoʊ ˌnʌt",
-          "fastIpa": "ˈdoʊˌnʌt",
-          "notes": "重音在第一音节；do- 读双元音 /doʊ/，-nut 读 /nʌt/。"
+          "slowIpa": "/ˈdoʊ.ˌnʌt/",
+          "fastIpa": "/ˈdoʊnət/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: DOH-nut. The first vowel is the glide 'oh'; the second syllable sounds like 'nut' with a light final t.",
+          "fastSpeechFeatures": [
+            "The second vowel often reduces: /ˈdoʊnət/.",
+            "Final t flaps before a vowel ('donut and coffee' /ˈdoʊnəɾən ˈkɔfi/) and is unreleased before a consonant ('donut shop' /ˈdoʊnət̚ ʃɑp/)."
+          ],
+          "intonationAndChunking": "Compounds stress the first part: 'DOnut shop', 'DOnut hole'; with a type: 'a GLAZED donut'.",
+          "keyDifference": "Use the full glide /oʊ/ in the first syllable (not a flat 'daw'), and keep the stress on the first syllable."
         },
-        "usageNotes": "⚠️ 海报标音 ['doōnnt] 双写 n 且用 ō，已重标为 ˈdoʊˌnʌt。拼写提示：donut 是美式简化拼法，正式写作也可用 doughnut；它和咸味的 bagel 外形像、口味完全不同。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "donut",
+              "explanation": "Plural 'donuts': 'a dozen donuts', 'a box of donuts'. 'Donut' and 'doughnut' are the same word; choose one spelling and keep it consistent. Modifier uses: 'donut shop', 'donut hole', 'donut run' (a trip to buy donuts)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of an open pink box of assorted glazed, frosted, and sprinkle-topped donuts on an office break-room table, coworkers' hands reaching in, bright overhead morning light, medium shot; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈdoʊnət/"
       }
     },
     {
       "id": "16",
       "word": "muffin",
       "chinese": "麦芬",
-      "ipa": "ˈmʌfɪn",
+      "ipa": "/ˈmʌfn̩/",
       "image": "vocab/desserts/16.webp",
       "analysis": {
-        "sense": "A small, dome-topped quick bread baked in a cup-shaped pan, often with blueberries, chocolate chips, or bran; eaten for breakfast or as a snack.",
-        "definition": "An individual-sized baked good with a cracked golden top, moister and less sweet than a cupcake and usually served without frosting.",
-        "examples": [
-          "A blueberry muffin and coffee is my go-to breakfast.",
-          "She baked bran muffins for the week."
-        ],
-        "forms": [
-          "muffins"
-        ],
-        "wordFamily": [
-          {
-            "word": "muffin top",
-            "pos": "noun",
-            "chinese": "麦芬顶部（最酥香的部分）"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "cupcake"
-        ],
-        "history": "词源不确定，可能来自法语 moufflet（柔软的面包）；在美国，muffin 指烤盘里单个成型的圆顶小面包，蓝莓麦芬是咖啡馆标配，与带糖霜的 cupcake 是两回事。",
-        "mnemonic": "muffin 的画面是『圆顶裂开、无糖霜』：比 cupcake 朴素、比面包小巧，早餐桌上那一个就是它。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Muffin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；blueberry muffin 是美国咖啡馆的经典款。"
-        },
+        "translation": "麦芬；松饼",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用此义；提醒：那种扁平酵母饼在美国叫 English muffin，在英国通常就叫 muffin，别和本卡的麦芬混。",
+          "status": "american",
+          "explanation": "Yes — in the US 'muffin' means the cup-shaped, dome-topped quick bread; the flat, yeasted British muffin is called an 'English muffin' in America.",
           "evidence": [
-            "美国咖啡馆标配 blueberry muffin",
-            "美式发音 /ˈmʌfɪn/"
+            "American coffee shops sell 'blueberry muffins', 'bran muffins', and 'banana nut muffins' baked in a 'muffin tin'.",
+            "Americans say 'English muffin' (Thomas' brand) for the split-and-toasted bread used in egg sandwiches.",
+            "A muffin is less sweet than a cupcake and is not frosted.",
+            "Informal 'muffin top' (fat bulging over tight jeans) is American slang from the early 2000s."
           ]
         },
+        "terms": [
+          {
+            "term": "muffin",
+            "chinese": "麦芬；松饼",
+            "ipa": "/ˈmʌfən/",
+            "originalMeaning": "A small, single-serving quick bread baked in a cup-shaped pan, with a rounded top, often containing fruit, nuts, or chocolate chips; eaten for breakfast or as a snack.",
+            "synonyms": [
+              "quick bread",
+              "breakfast pastry"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I grabbed a blueberry muffin and a coffee before my eight o'clock class.",
+              "She baked a dozen banana muffins for the bake sale."
+            ],
+            "historicalEvolution": "Recorded in English from the early 1700s for a flat yeast cake (today's English muffin); the origin is uncertain, possibly from Low German 'muffen' (small cakes). In 19th-century America, baking powder created the cup-shaped quick-bread muffin."
+          },
+          {
+            "term": "English muffin",
+            "chinese": "英式松饼",
+            "ipa": "/ˌɪŋɡlɪʃ ˈmʌfən/",
+            "originalMeaning": "The American name for a flat, round yeast bread cooked on a griddle, split with a fork and toasted, with a nooks-and-crannies texture.",
+            "synonyms": [
+              "breakfast muffin"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I had an egg and cheese on a toasted English muffin.",
+              "Split the English muffin with a fork, not a knife, so the inside stays craggy."
+            ],
+            "historicalEvolution": "Called simply 'muffins' in Britain. Samuel Bath Thomas, an English immigrant, sold them in New York from the 1880s, and the name 'English muffin' distinguished them from American cup-style muffins."
+          },
+          {
+            "term": "muffin top",
+            "chinese": "腰间赘肉；游泳圈",
+            "ipa": "/ˈmʌfən ˌtɑp/",
+            "originalMeaning": "Informal, often humorous: a roll of belly fat that bulges over the waistband of tight pants, like the top of a muffin over its paper cup. Also literally the crusty top of a muffin.",
+            "synonyms": [
+              "love handles",
+              "spare tire"
+            ],
+            "antonyms": [],
+            "examples": [
+              "These low-rise jeans give me a muffin top, so I'm returning them.",
+              "Honestly, the muffin top is the best part of a blueberry muffin."
+            ],
+            "historicalEvolution": "The body sense became popular in American slang in the early 2000s, during the low-rise jeans trend. It plays on the image of a muffin's dome spilling over its cup."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈmʌ fɪn",
-          "fastIpa": "ˈmʌfɪn",
-          "notes": "重音在第一音节；u 读 /ʌ/，-fin 读 /fɪn/。"
+          "slowIpa": "/ˈmʌ.fən/",
+          "fastIpa": "/ˈmʌfn̩/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: MUFF-in. The first vowel is the short 'uh' of 'cup'; the second is a weak schwa or syllabic n.",
+          "fastSpeechFeatures": [
+            "The second syllable often becomes a syllabic n: /ˈmʌfn̩/.",
+            "In 'blueberry muffin' the main stress moves to the flavor when contrasting: /ˈbluˌbɛri ˈmʌfn̩/."
+          ],
+          "intonationAndChunking": "With a flavor: 'a BLUEberry muffin'; in compounds: 'MUFfin tin', 'MUFfin top'; in 'English MUFfin' the noun takes the main stress.",
+          "keyDifference": "Use the short /ʌ/ of 'cup', not /u/ or 'mah'; MUFF-in."
         },
-        "usageNotes": "⚠️ 海报 gloss 把 muffin 误写成『甜甜圈』——那是 donut；muffin 是麦芬，本卡已订正为『麦芬』。与 cupcake 的区别：muffin 顶部无糖霜、甜度低，多作早餐。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "muffin",
+              "explanation": "Plural 'muffins': 'a dozen muffins', 'a batch of muffins'. Modifier uses: 'muffin tin' or 'muffin pan', 'muffin liner'. Usually named by its main ingredient: 'corn muffin', 'bran muffin'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo at a coffee shop counter: a tray of fresh blueberry muffins with tall cracked golden tops in paper liners, a barista placing one in a paper bag for a customer, soft morning window light, close-up; no text, signs with lettering, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈmʌfn̩/"
       }
     },
     {
       "id": "17",
       "word": "brownie",
       "chinese": "布朗尼",
-      "ipa": "ˈbraʊni",
+      "ipa": "/ˈbraʊni/",
       "image": "vocab/desserts/17.webp",
       "analysis": {
-        "sense": "A dense, chewy chocolate baked square, richer than cake and usually cut from a flat pan, sometimes with nuts or frosting.",
-        "definition": "A fudgy chocolate bar cookie invented in the US, baked in a shallow pan and cut into squares; served plain, with nuts, or warm with ice cream.",
-        "examples": [
-          "Warm brownie with vanilla ice cream is hard to beat.",
-          "She cut the brownies into squares for the bake sale."
-        ],
-        "forms": [
-          "brownies"
-        ],
-        "wordFamily": [
-          {
-            "word": "brownie mix",
-            "pos": "noun",
-            "chinese": "布朗尼预拌粉"
-          },
-          {
-            "word": "blondie",
-            "pos": "noun",
-            "chinese": "金色布朗尼（白巧版）"
-          }
-        ],
-        "synonyms": [
-          "fudge square",
-          "chocolate bar cookie"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "fudge"
-        ],
-        "history": "19 世纪末诞生于美国（芝加哥 Palmer House 酒店的说法最流行），因深棕色得名 brownie（棕色的小东西）；它介于蛋糕与软糖之间，是美国家庭烘焙和义卖 bake sale 的头号选手。",
-        "mnemonic": "brownie 就是 brown（棕色）加小后缀：棕色的小方块——颜色就是它的名字。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Brownie' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语词；brownie sundae（布朗尼圣代）是美国甜品店经典。"
-        },
+        "translation": "布朗尼",
         "americanEnglish": {
           "status": "american",
-          "explanation": "布朗尼是美国人发明的甜点，词与实物都源自美国，后传遍世界。",
+          "explanation": "Yes — 'brownie' is an American word and an American invention, the standard name for a dense chocolate square cut from a pan.",
           "evidence": [
-            "布朗尼 1893 年芝加哥 Palmer House 起源说",
-            "美国 bake sale 的经典品种 brownies"
+            "A staple of American bake sales, potlucks, and boxed mixes; often served warm 'à la mode' with ice cream.",
+            "Americans debate 'fudgy' versus 'cakey' brownies and 'edge' versus 'middle' pieces.",
+            "A 'blondie' is the vanilla and brown-sugar version.",
+            "The idiom 'brownie points' is common in American speech."
           ]
         },
+        "terms": [
+          {
+            "term": "brownie",
+            "chinese": "布朗尼",
+            "ipa": "/ˈbraʊni/",
+            "originalMeaning": "A small, dense, rich square of chocolate cake, baked in a flat pan and cut into pieces; fudgy or cakey, sometimes with nuts or frosting.",
+            "synonyms": [
+              "chocolate square",
+              "bar cookie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She brought a pan of fudgy brownies to the potluck.",
+              "I'll have the warm brownie with a scoop of vanilla ice cream."
+            ],
+            "historicalEvolution": "Named for its brown color, from 'brown' plus '-ie'. Chocolate brownies appeared in American cookbooks in the 1890s and early 1900s; a popular story credits the Palmer House Hotel in Chicago, but that is not firmly documented. Earlier, 'brownie' meant a helpful household sprite in Scottish folklore."
+          },
+          {
+            "term": "brownie points",
+            "chinese": "讨好的印象分；表现加分",
+            "ipa": "/ˈbraʊni ˌpɔɪnts/",
+            "originalMeaning": "Imaginary credit for doing something that pleases someone, especially a boss, teacher, or partner. Informal, often slightly mocking.",
+            "synonyms": [
+              "credit",
+              "goodwill",
+              "points"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Offering to drive my mother-in-law to the airport earned me major brownie points.",
+              "He stays late just to score brownie points with the boss."
+            ],
+            "historicalEvolution": "American usage from the mid-20th century. It is often linked to the Brownies, the junior Girl Scouts, who earned badges; the exact origin is uncertain."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈbraʊ ni",
-          "fastIpa": "ˈbraʊni",
-          "notes": "重音在第一音节；brow- 读双元音 /braʊ/，和 brown 同韵。"
+          "slowIpa": "/ˈbraʊ.ni/",
+          "fastIpa": "/ˈbraʊni/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: BROWN-ee. Start with a tight 'br' cluster, glide 'ow' as in 'now', then a clear n and a light 'ee'.",
+          "fastSpeechFeatures": [
+            "The n links straight into the final vowel: /ˈbraʊni/.",
+            "In 'brownie points' the final /i/ glides into p with no break."
+          ],
+          "intonationAndChunking": "In compounds the first word takes stress: 'BROWNie points', 'BROWNie mix'; in 'a warm BROWNie' the noun takes the main fall.",
+          "keyDifference": "Keep the 'br' cluster clean with no vowel between b and r, and do not swap the r for an l ('blownie')."
         },
-        "usageNotes": "⚠️ 海报标音 ['brauni] 的 au 是简化记音，已重标为 ˈbraʊni。brownie 另有『小精灵』和女童军（Brownies）义，甜点语境靠搭配区分；与 fudge（纯软糖、不烘烤）别混。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "brownie",
+              "explanation": "Plural 'brownies': 'a pan of brownies', 'a brownie'. Modifier uses: 'brownie mix', 'brownie batter', 'brownie sundae'. Spelled with '-ie', not '-y'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a baking pan of fudgy chocolate brownies being cut into squares with a knife on a kitchen counter, crackly tops and moist centers visible, warm afternoon window light, close-up; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈbraʊni/"
       }
     },
     {
       "id": "18",
       "word": "macaron",
       "chinese": "马卡龙",
-      "ipa": "ˌmɑkəˈrɑn",
+      "ipa": "/ˌmɑkəˈroʊn/",
       "image": "vocab/desserts/18.webp",
       "analysis": {
-        "sense": "A delicate French sandwich cookie of two almond meringue shells with a ganache or buttercream filling, in many colors and flavors.",
-        "definition": "A round, pastel-colored almond cookie with a crisp shell, chewy center, and creamy filling, sold in patisseries and gift boxes.",
-        "examples": [
-          "She bought a box of pastel macarons as a gift.",
-          "Pistachio macarons are my favorite."
-        ],
-        "forms": [
-          "macarons"
-        ],
-        "wordFamily": [],
-        "synonyms": [
-          "French sandwich cookie",
-          "meringue cookie"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "macaroon"
-        ],
-        "history": "源自意大利语 maccarone，经法语定型为 macaron；这种杏仁蛋白夹心饼在法国 Ladurée 等名店手里成为精致甜点的象征，21 世纪在美国甜品店和社交媒体上大火。",
-        "mnemonic": "macaron 的记忆点是『两片杏仁圆壳夹奶油』：小小一枚、颜色 pastel——和椰蓉堆成的 macaroon 是两回事。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Macaron' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "甜品店和送礼语境的日常词；美国都市甜品店里按盒出售，常按口味逐个点。"
-        },
+        "translation": "马卡龙",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "法语借词，美英通用；美国人常把它与 macaroon 混读，本卡按标准美式 /ˌmɑkəˈrɑn/ 收录。",
+          "explanation": "Yes — Americans use 'macaron' for the French almond sandwich cookie, but many confuse it with 'macaroon', which in the US means a chewy coconut mound.",
           "evidence": [
-            "美国甜品店按盒出售 macarons",
-            "美式发音词尾 -ron 读 /rɑn/ 带 r 音"
+            "Bakeries and stores such as Trader Joe's and Costco sell boxes of 'French macarons'.",
+            "In the US a 'macaroon' is usually a dense coconut cookie, often dipped in chocolate, and popular at Passover.",
+            "Careful speakers say mah-kuh-ROHN for macaron and mack-uh-ROON for macaroon; in casual speech the two are often mixed up.",
+            "Shared with British English."
           ]
         },
+        "terms": [
+          {
+            "term": "macaron",
+            "chinese": "马卡龙",
+            "ipa": "/ˌmɑkəˈroʊn/",
+            "originalMeaning": "A small round French sandwich cookie of two crisp, smooth almond-meringue shells with a chewy interior, joined by a filling of ganache, buttercream, or jam; made in many colors.",
+            "synonyms": [
+              "French macaron",
+              "Parisian macaron"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She brought a box of pastel macarons back from the French bakery.",
+              "Making macarons at home is tricky because the shells crack easily."
+            ],
+            "historicalEvolution": "French 'macaron' comes from Italian 'maccarone' or 'macarone' (a paste or dumpling), the same source as 'macaroni' and English 'macaroon'. The almond cookie is old, but the filled double-shell version was popularized in Paris in the 1900s, notably by Ladurée."
+          },
+          {
+            "term": "macaroon",
+            "chinese": "椰丝蛋白饼",
+            "ipa": "/ˌmækəˈrun/",
+            "originalMeaning": "In current American usage, a chewy mound-shaped cookie made mostly of shredded coconut and egg whites, sometimes dipped in chocolate; older usage also covers almond versions.",
+            "synonyms": [
+              "coconut macaroon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My aunt always buys a can of coconut macaroons for Passover.",
+              "The bakery's chocolate-dipped macaroons are crisp outside and chewy inside."
+            ],
+            "historicalEvolution": "Borrowed into English from French 'macaron' in the 1600s, with an anglicized spelling. Coconut versions became standard in the US in the 1800s, and today the two spellings usually name two different cookies."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˌmɑ kə ˈrɑn",
-          "fastIpa": "ˌmɑkəˈrɑn",
-          "notes": "主重音在最后一音节；词尾带 r 音 /rɑn/，别读成不带 r 的法语鼻音。"
+          "slowIpa": "/ˌmɑ.kə.ˈroʊn/",
+          "fastIpa": "/ˌmɑkəˈroʊn/",
+          "carefulSpeakerGuide": "Three syllables, main stress on the last: mah-kuh-ROHN. The middle syllable is a weak schwa; end on the glide 'oh' plus n.",
+          "fastSpeechFeatures": [
+            "The middle vowel reduces to schwa: /mɑkə/.",
+            "In the plural the s is voiced: /ˌmɑkəˈroʊnz/."
+          ],
+          "intonationAndChunking": "In 'a box of macarons' the main stress falls on ROHN: 'a BOX of maca-RONS'.",
+          "keyDifference": "End with 'rohn', not 'roon'; 'roon' names the coconut cookie."
         },
-        "usageNotes": "⚠️ 海报标音用长音符号 ǝ̄ 一类自创记法，已重标为 ˌmɑkəˈrɑn。拼写只差一个 o：macaron 是马卡龙（杏仁夹心），macaroon 是椰蓉蛋白饼——美国人自己也常混，点单要看清。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "macaron",
+              "explanation": "Plural 'macarons': 'a box of macarons', 'pistachio macarons'. Don't confuse it with 'macaroon' (coconut cookie) or 'macaroni' (pasta). Parts: 'shells', 'feet' (the ruffled base), and 'filling'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a gift box of pastel French macarons in pink, pistachio green, lavender, and pale yellow, with a hand lifting one to show the filling between two smooth shells, soft diffused daylight in a patisserie, close-up; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˌmɑkəˈroʊn/"
       }
     },
     {
       "id": "19",
       "word": "cheesecake",
       "chinese": "芝士蛋糕",
-      "ipa": "ˈtʃizˌkeɪk",
+      "ipa": "/ˈtʃiskeɪk/",
       "image": "vocab/desserts/19.webp",
       "analysis": {
-        "sense": "A rich cake with a sweet cream-cheese filling on a crumb crust, often topped with fruit, baked or chilled until set.",
-        "definition": "A dense, creamy dessert of sweetened cream cheese over a graham-cracker crust; New York-style is the famous baked version.",
-        "examples": [
-          "New York cheesecake is rich, dense, and unforgettable.",
-          "She topped the cheesecake with fresh strawberries."
-        ],
-        "forms": [
-          "cheesecakes"
-        ],
-        "wordFamily": [
-          {
-            "word": "cream cheese",
-            "pos": "noun",
-            "chinese": "奶油奶酪"
-          },
-          {
-            "word": "graham cracker crust",
-            "pos": "noun",
-            "chinese": "全麦饼干底"
-          }
-        ],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "shortcake"
-        ],
-        "history": "由 cheese 加 cake 构成；现代奶油奶酪版 19 世纪末在美国定型，纽约 Lindy's 等餐厅把它做成 New York cheesecake 的招牌，是美国最具代表性的蛋糕之一。",
-        "mnemonic": "cheesecake 就是字面拼图：奶酪做的蛋糕——记住纽约式的浓密口感，词和味道一起记住。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Cheesecake' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；New York cheesecake 是菜单上的固定说法。"
-        },
+        "translation": "芝士蛋糕；奶酪蛋糕",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；但奶油奶酪版芝士蛋糕是美国定型的产物，纽约式是其代表。",
+          "status": "american",
+          "explanation": "Yes — 'cheesecake' is the everyday American word for this cream-cheese dessert, and New York-style cheesecake is an American classic.",
           "evidence": [
-            "New York cheesecake 是美国甜点名片",
-            "美式发音 /ˈtʃizˌkeɪk/"
+            "Typical American versions use cream cheese on a graham-cracker crust; 'New York cheesecake' is the dense, baked style.",
+            "The Cheesecake Factory restaurant chain makes the word familiar nationwide.",
+            "'No-bake cheesecake' is a common home-recipe category.",
+            "Older slang 'cheesecake' for glamorous pin-up photos of women is dated."
           ]
         },
+        "terms": [
+          {
+            "term": "cheesecake",
+            "chinese": "芝士蛋糕；奶酪蛋糕",
+            "ipa": "/ˈtʃizˌkeɪk/",
+            "originalMeaning": "A rich dessert of sweetened soft cheese, usually cream cheese, mixed with eggs and sugar, set on a crust of crushed cookies or graham crackers and baked or chilled.",
+            "synonyms": [
+              "New York cheesecake"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We split a slice of strawberry cheesecake for dessert.",
+              "My sister makes a no-bake cheesecake every Fourth of July."
+            ],
+            "historicalEvolution": "Cheese-based cakes go back to ancient Greece and Rome, and 'cheesecake' is recorded in English from the 1400s. American cream cheese, developed in New York in the 1870s, led to the dense New York style of the early 1900s."
+          },
+          {
+            "term": "New York cheesecake",
+            "chinese": "纽约芝士蛋糕",
+            "ipa": "/nu ˌjɔrk ˈtʃizˌkeɪk/",
+            "originalMeaning": "A dense, smooth, rich baked cheesecake made with cream cheese and sometimes sour cream, served plain or with fruit topping.",
+            "synonyms": [
+              "New York-style cheesecake"
+            ],
+            "antonyms": [],
+            "examples": [
+              "That deli in Midtown is famous for its New York cheesecake.",
+              "Do you want the New York cheesecake plain or with cherry topping?"
+            ],
+            "historicalEvolution": "The style is associated with New York delis and restaurants such as Lindy's and Junior's in the early-to-mid 1900s. The name spread to menus across the US as a label for dense, baked cream-cheese cakes."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈtʃiz ˌkeɪk",
-          "fastIpa": "ˈtʃizˌkeɪk",
-          "notes": "主重音在 cheese 上；ch 读 /tʃ/，cheese 读 /tʃiz/ 长音带浊音 z。"
+          "slowIpa": "/ˈtʃiz.ˌkeɪk/",
+          "fastIpa": "/ˈtʃiskeɪk/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: CHEEZ-cake. Long 'ee', then a voiced z in careful speech, then 'cake' with a glide vowel and a clean k.",
+          "fastSpeechFeatures": [
+            "The z often devoices to s before k: /ˈtʃiskeɪk/.",
+            "Final k is unreleased before a consonant: 'cheesecake slice' /ˈtʃizkeɪk̚ slaɪs/."
+          ],
+          "intonationAndChunking": "As a compound it is stressed on the first part: CHEESEcake. With a flavor: 'STRAWberry cheesecake', 'New York CHEESEcake'.",
+          "keyDifference": "Stress CHEESE, not cake, and make the 'ee' long and tense rather than short like 'chis'."
         },
-        "usageNotes": "⚠️ 海报标音 ['tji:zkeik] 把 ch 写成 tj，已重标为 ˈtʃizˌkeɪk。中文 gloss『芝士蛋糕』无误；美式经典款用 graham cracker 饼底。"
+        "grammar": {
+          "structure": "Compound noun (countable and uncountable)",
+          "points": [
+            {
+              "label": "Countable and uncountable noun",
+              "excerpt": "cheesecake",
+              "explanation": "Written as one word. Countable for whole cakes ('She baked two cheesecakes'), uncountable for the food ('a slice of cheesecake', 'some cheesecake'). Modifier use: 'cheesecake crust', 'cheesecake bars'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo of a thick wedge of New York cheesecake with a golden graham-cracker crust and a spoonful of strawberry topping, on a white plate at a diner counter with a fork beside it, soft overhead light, close-up; no text, letters, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈtʃiskeɪk/"
       }
     },
     {
       "id": "20",
       "word": "cupcake",
       "chinese": "纸杯蛋糕",
-      "ipa": "ˈkʌpˌkeɪk",
+      "ipa": "/ˈkʌpkeɪk/",
       "image": "vocab/desserts/20.webp",
       "analysis": {
-        "sense": "A small individual cake baked in a paper cup, usually topped with frosting and sprinkles, made for one person.",
-        "definition": "A single-serving mini cake in a liner, crowned with frosting; a birthday-party and bake-sale favorite in the US.",
-        "examples": [
-          "Each kid got a cupcake with pink frosting.",
-          "The bakery's red velvet cupcakes sell out by noon."
-        ],
-        "forms": [
-          "cupcakes"
-        ],
-        "wordFamily": [
-          {
-            "word": "cupcake liner",
-            "pos": "noun",
-            "chinese": "纸杯托"
-          },
-          {
-            "word": "frosting",
-            "pos": "noun",
-            "chinese": "糖霜"
-          }
-        ],
-        "synonyms": [
-          "mini cake"
-        ],
-        "antonyms": [],
-        "confusables": [
-          "muffin"
-        ],
-        "history": "由 cup 加 cake 构成：19 世纪美国食谱里既指用杯子量配料的蛋糕，也指在小杯中烘烤的单人蛋糕；20 世纪后固定指带纸托和糖霜的小蛋糕，成为美国生日会与烘焙店的宠儿。",
-        "mnemonic": "cupcake 的画面是『杯子里的蛋糕』：一个纸托、一个人、一口糖霜——单人份就是它的身份。",
-        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about desserts showing the English word 'Cupcake' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
-        "register": {
-          "level": "日常口语",
-          "explanation": "日常口语高频词；cupcake shop 在美国城市里一度遍地开花。"
-        },
+        "translation": "纸杯蛋糕",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；单人纸杯蛋糕的现代流行由美国烘焙文化推动。",
+          "status": "american",
+          "explanation": "Yes — 'cupcake' is the standard American word for a single-serving frosted cake baked in a paper liner; British English traditionally says 'fairy cake', though 'cupcake' is now common there too.",
           "evidence": [
-            "美国生日会常备 cupcakes",
-            "美式发音 /ˈkʌpˌkeɪk/"
+            "Cupcakes are a fixture of American kids' birthday parties, classroom treats, and bake sales.",
+            "American cupcake bakeries and shows like 'Cupcake Wars' made them a trend in the 2000s and 2010s.",
+            "Britain's 'fairy cake' is smaller and usually more lightly iced.",
+            "Informally, 'cupcake' is also a pet name for a loved one."
           ]
         },
+        "terms": [
+          {
+            "term": "cupcake",
+            "chinese": "纸杯蛋糕",
+            "ipa": "/ˈkʌpˌkeɪk/",
+            "originalMeaning": "A small cake for one person, baked in a cup-shaped paper or foil liner and usually topped with frosting and sprinkles.",
+            "synonyms": [
+              "fairy cake",
+              "mini cake"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We brought two dozen cupcakes to school for my son's birthday.",
+              "The new bakery downtown sells red velvet cupcakes with cream cheese frosting."
+            ],
+            "historicalEvolution": "Recorded in American cookbooks from the early 1800s. The name may refer to cakes baked in cups or teacups, or to recipes measured by the cup (as in 'one cup butter, two cups sugar'); both explanations are found."
+          },
+          {
+            "term": "cupcake liner",
+            "chinese": "纸杯蛋糕纸托",
+            "ipa": "/ˈkʌpkeɪk ˌlaɪnɚ/",
+            "originalMeaning": "A pleated paper or foil cup placed in each hole of a muffin pan so cupcakes don't stick and are easy to carry.",
+            "synonyms": [
+              "baking cup",
+              "cupcake wrapper"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put a cupcake liner in each cup of the pan before you pour the batter.",
+              "She bought gold foil cupcake liners for the wedding shower."
+            ],
+            "historicalEvolution": "Paper baking cups were commercially produced in the US in the mid-20th century, making cupcakes easier to bake and share. 'Liner' is the usual American term in recipes."
+          }
+        ],
         "pronunciation": {
-          "slowIpa": "ˈkʌp ˌkeɪk",
-          "fastIpa": "ˈkʌpˌkeɪk",
-          "notes": "主重音在 cup 上；u 读 /ʌ/ 不是 /u/，cake 读 /keɪk/。"
+          "slowIpa": "/ˈkʌp.ˌkeɪk/",
+          "fastIpa": "/ˈkʌpkeɪk/",
+          "carefulSpeakerGuide": "Two syllables, stress on the first: CUP-cake. 'Cup' has the short 'uh' vowel; 'cake' has the glide 'ay'.",
+          "fastSpeechFeatures": [
+            "The p is unreleased before k: /ˈkʌp̚keɪk/.",
+            "In the plural the s is voiceless after k: /ˈkʌpkeɪks/."
+          ],
+          "intonationAndChunking": "As a compound: CUPcake. With a flavor: 'red VELvet cupcakes', 'a CHOColate cupcake'.",
+          "keyDifference": "Stress CUP, not cake, and don't add a vowel after p ('cup-uh-cake')."
         },
-        "usageNotes": "⚠️ 海报标音 ['kupkeik] 的 u 写错，已重标为 ˈkʌpˌkeɪk。与 muffin 的区别：cupcake 有糖霜、更甜，是甜点；muffin 无糖霜，多作早餐。"
+        "grammar": {
+          "structure": "Countable noun",
+          "points": [
+            {
+              "label": "Countable noun",
+              "excerpt": "cupcake",
+              "explanation": "Written as one word; plural 'cupcakes': 'a dozen cupcakes', 'frost the cupcakes'. Modifier uses: 'cupcake liner', 'cupcake tower', 'cupcake stand'."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo at a child's birthday party: a tray of cupcakes with swirls of pink and white frosting and rainbow sprinkles on a table, a child reaching for one, colorful balloons softly blurred in the background, bright daylight, medium close-up; no text, letters, numbers, logos, or captions; not an illustration.",
+        "naturalSpeechIpa": "/ˈkʌpkeɪk/"
       }
     }
   ]
